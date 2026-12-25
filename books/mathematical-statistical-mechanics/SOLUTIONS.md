@@ -1600,3 +1600,416 @@ $$
 **解。** 写 $M_N(u)=\int(1+u/\zeta)/(1-u/\zeta)\,d\rho_N$。在实段 $z=e^{-2h}\le u\le1$ 上有 $|1-u|\le1-e^{-2h}<2h<\delta/2$，故 $|u-\zeta|\ge\delta-|1-u|>\delta/2$。对 $u$ 求导，$|M_N'(u)|\le\int 2/|u-\zeta|^2\,d\rho_N\le8/\delta^2$。由自旋翻转，$M_N(1)=m_N(0)=0$；沿这条实段积分导数得到 $|m_N(h)|\le(8/\delta^2)(1-z)\le16h/\delta^2$。
 
 </div>
+
+## 第三十二章
+
+[返回第三十二章习题](32_lee_yang_angular_mass_and_spontaneous_magnetization.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 置 $z=e^{-s}$，并写 $\cos\theta=\operatorname{Re}\zeta$。Poisson 核分母是 $1-2e^{-s}\cos\theta+e^{-2s}$；分子是 $1-e^{-2s}$。除以 $2e^{-s}$ 后分别得 $\cosh s-\cos\theta$ 与 $\sinh s$。分母随角度增加，故最大值在零处，为 $\sinh(2h)/(\cosh(2h)-1)=\coth h$；最小值在 $\pi$ 处，为 $\tanh h$。最大值按 $1/h$ 发散：只在固定的正场上，整个角区间的核才可用有限常数控制。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** 密度非负且积分为一。代入几何级数，余弦正交性使所有 $k\ne1$ 的修正项积分为零；$k=1$ 时 $\int_0^\pi\cos^2\theta\,d\theta=\pi/2$，故 $\mathcal M_s=1+2ae^{-s}$。积分密度也给
+$$
+       A(t)=\frac{t+2a\sin t}{\pi}
+              =\frac{1+2a}{\pi}t+O(t^3).
+$$
+因此 $\mathcal M_{0+}=1+2a$，与 (32.5) 相符。若 $a>0$，每个有限正 $s$ 都有 $\mathcal M_s>1$，与自旋上界不相容；$-1/2\le a\le0$ 不违反此上界，但仅由这个条件不能断言可实现。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** 直接在 (32.3) 取 $\alpha=1$、$c=0$。也可逐段估计：任给 $\epsilon>0$，取 $\delta>0$ 使 $A(t)\le\epsilon t$ 对 $0<t<\delta$ 成立。由 (32.4) 及该式证明中的分母界，小角积分至多
+$$
+      C\epsilon\int_0^\delta \frac{s t^2}{(s^2+t^2)^2}\,dt
+        \le C\epsilon\int_0^\infty\frac{u^2}{(1+u^2)^2}\,du .
+$$
+在 $t\ge\delta$ 的积分和端点项为 $O_\delta(s)$，因为分母离零有正距离。先令 $s\downarrow0$，再令 $\epsilon\downarrow0$。只用到了 $A(t)/t\to0$，从未要求余量还能由某个严格更高次的幂控制。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** 按重数计，$k/N\le A_N(t)$。结合 (32.2) 即得 $k/N\le(\cosh t-\cos t)/\sinh t$。若 $0<t\le1$，积分两次 $\cosh''t=\cosh t\le\cosh 1$ 给 $\cosh t-1\le t^2\cosh 1/2$；同理，或用 $\sin(t/2)\le t/2$，有 $1-\cos t\le t^2/2$。又 $\sinh t\ge t$，故
+$$
+                      \frac{k}{N}\le\frac{1+\cosh 1}{2}\,t .
+$$
+这里没有把 $t$ 固定后再取体积极限，所以该不等式也适用于随 $N$ 缩小的区间。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** 取 $t_0>0$ 使给定估计在 $t\le t_0$ 成立。$t\ge t_0$ 的积分和 $K_s(\pi)$ 都为 $O(s)$。对 $t\le t_0$，用 $\sin t\le t$ 和 $\cosh s-\cos t\ge c_0(s^2+t^2)$ 得到上界为常数乘
+$$
+   \int_0^{t_0}\frac{s t^{2+\beta}}{(s^2+t^2)^2}\,dt
+      \le s^\beta \int_0^\infty\frac{u^{2+\beta}}{(1+u^2)^2}\,du .
+$$
+由于 $\beta<1$，积分在无穷远可积；由于 $\beta>0$，它在原点也可积。并且 $s=O(s^\beta)$ 当 $s\downarrow0$。故只需幂律上界就能推出 $O(s^\beta)$，但不能得到非零的首项系数。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章习题](33_zero_field_susceptibility_and_uniform_integrability.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解。** 核积分就是 $K_{2h}(\theta_0)$，由 $\sinh(2h)/h\to2$ 和分母 $\cosh(2h)-\cos\theta_0\to1-\cos\theta_0>0$，斜率为 $2/(1-\cos\theta_0)$。当 $\theta_0=\pi$ 时，$K_{2h}(\pi)=\tanh h$ 且斜率为一。若 $\theta_0\downarrow0$，斜率为 $4/\theta_0^2+O(1)$，因为 $1-\cos\theta_0=\theta_0^2/2+O(\theta_0^4)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解。** 角密度为 $\alpha\theta^{\alpha-1}/\pi^\alpha$。由于 $W(\theta)=4\theta^{-2}+O(1)$ 当 $\theta\downarrow0$，其加权密度的主项是 $4\alpha\theta^{\alpha-3}/\pi^\alpha$，而余项 $O(\theta^{\alpha-1})$ 在零附近可积。故总积分有限当且仅当 $\alpha>2$。在 $\alpha=2$ 时，主项为 $(8/\pi^2)\theta^{-1}$，从 $\delta$ 积到固定正角度后再计入远处的有限贡献，得到 $(8/\pi^2)\log(1/\delta)+O(1)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解。** 三种情形的弱极限都为 $\delta_\pi$。然而
+$$
+   \int W\,d\nu_N
+      =1+\epsilon_N[W(\theta_N)-1]
+      =1+4\epsilon_N/\theta_N^2+O(\epsilon_N).
+$$
+所以极限分别为 $1$、$1+4L$、$+\infty$。在后两种情形，任一固定 $\delta>0$ 最终都涵盖原子 $\theta_N$，因而 (33.3) 不成立。第一种情形的加权质量趋零，尽管角距离也趋零。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解。** 因 $m_N^\ast/N\to0$，极限磁化仍是 $\tanh h$，在原点斜率为一。用 (33.5) 且固定 $t=\tanh J>0$，线性项除以 $N$ 后趋零，二次项渐近 $t^2 N^{2\gamma-1}$。故在 $\gamma<1/2,\gamma=1/2,\gamma>1/2$ 时，磁化率极限分别为 $1,1+t^2,+\infty$。对簇单独计算，令 $m=m_N^\ast$，总方差至少 $[1+(m-1)t]^2\ge m^2t^2$，所以簇内归一化的 $\int W\,d\nu_{\rm star}\ge mt^2$。最大 $W$ 至少等于平均，故有一个 $\sin(\theta/2)\le1/(t\sqrt m)$ 的零点。由 $\sin(\theta/2)\ge\theta/\pi$ 得 $\theta\le\pi/(t\sqrt m)$，包括这个上界大于 $\pi$ 的小簇情形。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解。** 将给定界代入 (33.4) 的中间式。第一项不超过 $C/[1+\log(\delta_0/\delta)]^{1+\eta}$，积分项除去常数至多
+$$
+  \int_0^\delta \frac{dt}{t[1+\log(\delta_0/t)]^{1+\eta}}
+       =\frac{[1+\log(\delta_0/\delta)]^{-\eta}}{\eta}.
+$$
+最后一步令 $v=1+\log(\delta_0/t)$。两项都趋零，与 $N$ 无关，故 (33.3) 成立。若 $\eta=0$，变换后的积分为从固定下限到无穷的 $dv/v$，发散，此上界无法给出一致控制。这不表示任何符合较弱上界的测度都失败，只表示这个估计不足以保证成功。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** 若方格只穿 $x$ 接缝，按一条水平边、竖直边、另一水平边、竖直边依次走，符号为 $(-1)^{\varepsilon_x},1,(-1)^{\varepsilon_x},1$，乘积为一。只穿 $y$ 接缝时交换方向同理。若两个接缝皆穿，两条水平边各取 $(-1)^{\varepsilon_x}$，两条竖直边各取 $(-1)^{\varepsilon_y}$，乘积仍一。水平整行绕一圈只穿一次 $x$ 接缝，所以总乘积可为负，确切为 $(-1)^{\varepsilon_x}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** 固定一个水平整行 $L_x$ 和一个竖直整列 $L_y$，它们都是偶图。将任意 $F$ 变为 $F\triangle (h_x L_x)\triangle(h_y L_y)$，其中系数为零表示不取该环，为一表示取；这个映射把零扇区送到 $h=(h_x,h_y)$ 扇区。重复一次回到原图，故是双射。总偶图数为 $2^{V+1}$，由四扇区等分得每个为 $2^{V-1}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** 水平整行上所有 $\tau_e\sigma_u\sigma_v$ 的乘积为 $-1$，所以每行至少有一条不满足的边，总数至少 $N$。达到下界时，竖直边全满足，而它们没有扭曲，因此每一列的自旋随 $y$ 不变，各行的唯一不满足边也必须在同一水平位置。这个位置有 $M$ 种；每种指定所有水平边满足与否，只差根自旋的两种选法，且沿整行相乘的闭合要求已由唯一不满足边和唯一负号保证。故有 $2M$ 幅配置达到下界，$Z_{10}(K)\sim 2M e^{K(E-2N)}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** $h_x=1$ 保证每一条竖直切缝都穿过奇数条水平选边。共有 $M$ 条不同切缝，每条水平边只归一条，故至少选 $M$ 条边。取任意一整行的水平环即可达到。等号时不能再有竖直边；有偶度的每一行子图只能全取或全不取，否则在取与不取相接处会出现奇数度。总边数为 $M$ 因而只取一行，共 $N$ 种，首项是 $N x^M$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** 令 $g_u=-1$ 当 $u$ 落在两条竖直切缝之间选定的整个条带内，外部取 $+1$。对于横跨条带边界的水平边，$g_u g_v=-1$；其余水平边和所有竖直边均为 $+1$。设新边符号 $\tau'_e=\tau_e g_u g_v$，则负号从旧切缝搬到新切缝，竖直方向的原符号保持。变换 $\sigma'_u=g_u\sigma_u$ 自反，且 $\tau'_e\sigma'_u\sigma'_v=\tau_e\sigma_u\sigma_v$ 逐边成立，所以是等权双射。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1　解。** 设 $q=\tanh K=e^{-2K^*}$，则
+$$
+ \tanh K^*=\frac{1-q}{1+q}=e^{-2K},\qquad
+ \sinh(2K^*)=\frac{q^{-1}-q}{2}
+            =\frac1{2\sinh K\cosh K}=\frac1{\sinh(2K)}.
+$$
+故换两次回到 $K$。正固定点必有 $\sinh(2K)=1$。反过来若正参数满足这式，$\sinh(2K^*)=1$ 且 $\sinh$ 严格递增，故固定点唯一并等于 $\frac12\operatorname{arsinh}(1)=\frac12\log(1+\sqrt2)$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2　解。** 当 $\varepsilon=(1,0)$ 时符号是 $(-1)^{\nu_y}$，依次为 $+,+,-,-$。令 $P(i,j)=(j,i)$，则
+$$
+ (H^2)_{\varepsilon,\eta}
+  =\frac14\sum_{\nu\in\mathbb F_2^2}
+      (-1)^{\nu\cdot P(\varepsilon+\eta)}.
+$$
+若 $\varepsilon=\eta$，四项都为一；否则 $P(\varepsilon+\eta)$ 的某个坐标为一，成对翻动 $\nu$ 的对应坐标使两项抵消。故和除以四后就是单位阵元素。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3　解。** 在自对偶点 $\sinh(2K)=1$，$\widehat Z=Z$ 且 $HZ=Z$。第一行给 $2 Z_{00}=Z_{00}+Z_{10}+Z_{01}+Z_{11}$，即 (35.3)。由于 $H^2=I$，本征值只能为 $\pm1$；痕迹是二，维数为四，所以正本征值的重数为三，负本征值的重数为一。固定点向量只需落在三维子空间，四行条件合起来恰有一条线性独立约束。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4　解。** 逐自旋配置翻 $N$ 条边的耦合符号，指数相对原指数最多减少 $2KN$，给下界。高温式中周期时所有偶图权非负，而水平反周期只改变某些项的符号，给上界。周期对偶行因而可写成
+$$
+ \frac{Z_{00}(K)}{(\sinh 2K)^V Z_{00}(K^*)}
+ =\frac12\sum_{\nu}\frac{Z_\nu(K^*)}{Z_{00}(K^*)}\in[1/2,2].
+$$
+这里已有周期项的贡献一，其余为正且至多一。不需要确定每个比值的更细量级；整行取对数再除以 $V$ 即给 $\log 2/V$ 的误差界。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5　解。** 取 $q(K)=c+\tfrac12\log\sinh(2K)$，任意常数 $c$。正半轴上这函数解析，且 $\sinh(2K^*)=1/\sinh(2K)$ 正好使 $q(K)-q(K^*)=\log\sinh(2K)$。所以等式本身不强迫奇点。若实际 $p$ 在 $K_{\rm sd}$ 可微，对等式在该点求导。由 $K^*(K)=-\tfrac12\log\tanh K$，有 $(K^*)'=-1/\sinh(2K)$，固定点的值为 $-1$。故 $2p'(K_{\rm sd})=2\coth(2K_{\rm sd})=2\sqrt2$，即条件下 $p'(K_{\rm sd})=\sqrt2$。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+东转北转角为 $+\pi/2$，相位 $B=e^{i\pi/4}$，北转东为 $-\pi/2$，相位 $\bar B$。相邻东、北的主子式为 $XY-BY\,\bar B X=0$；东、西的转移被禁，所以二阶主子式为 $X\bar X=x^2$。如选东、北、西三列，除各列权重后得到
+$$
+ \begin{pmatrix}1&B&0\\ \bar B&1&B\\ 0&\bar B&1\end{pmatrix};
+$$
+行列式为 $1-2 B\bar B=-1$。其他三列沿环重排，仍是同一个形状。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$A^2-(b+c)^2=(1+b^2)(1+c^2)-(b+c)^2=(1-bc)^2$。分母 $A+b+c>0$，所以 $A-b-c$ 是 (36.4) 所写的非负分式。两个量 $1-\cos\theta$、$1-\cos\phi$ 非负，且在基本角区间内只在各自零点为零。临界时 $m=0$，用 $1-\cos u\asymp u^2$，$|\log S|\le C+2|\log r|$ 于小圆内成立（$r=(\theta^2+\phi^2)^{1/2}$）；$\int_0^{r_0} r|\log r|\,dr$ 有限。圆外分母有正下界且有上界，不产生其他奇性。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+代 $K=0$，得 $S=\cosh2L-\sinh2L\cos\phi$，而 (36.5) 中的根号是 $1$，对数平均等于 $\log[(\cosh2L+1)/2]=2\log\cosh L$，故压强为 $\log(2\cosh L)$。独立线链的转移矩阵是
+$$
+ \begin{pmatrix}e^L&e^{-L}\\ e^{-L}&e^L\end{pmatrix},
+$$
+本征值为 $2\cosh L$、$2\sinh L$，前者更大；周期长度趋无穷时每格对数配分函数就是它的对数。$L=0$ 时两个方法都给 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+交换方向后的 $b'=1/c,\ c'=1/b,\ A'=A/(bc)$。因此
+$$
+ S'(\theta,\phi)=A'-b'\cos\theta-c'\cos\phi
+                   =\frac{S(\theta,\phi)}{bc}.
+$$
+将 $\log S=\log S'+\log(bc)$ 代回归一平均便得到所需差。各向同性时 $bc=s^2$，退成差值 $\log s$；不应误以为有限环面的单个全周期配分函数就满足没有扇区修正的同一恒等式。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+临界时 $s=1$；把 $\phi$ 积掉得 $\frac12\log2+(2\pi)^{-1}\int_0^\pi\operatorname{arcosh}(2-\cos\theta)d\theta$。用 $\cosh(2\operatorname{arsinh} z)=1+2z^2$，积分变成 $4 F(1)$。$F'(t)$ 可由有界的被积导数求得；换 $v=\cos u$ 后积分为 $\arcsin(t/\sqrt{1+t^2})/t=\arctan(t)/t$。在 $t<1$ 展开 $\arctan(t)/t=\sum_{n\ge0}(-1)^n t^{2n}/(2n+1)$。每项在 $[0,1]$ 上的绝对积分是 $1/(2n+1)^2$，总和有限，可逐项积分得到 $F(1)=\mathcal G$。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+极坐标给两个未归一的圆内积分
+$$
+ \pi\log\frac{m+R_0^2}{m},
+ \qquad
+ \pi\left(\frac1m-\frac1{m+R_0^2}\right).
+$$
+原积分有 $\tfrac12(2\pi)^{-2}$，换到 $x,y$ 后再乘 $2/\sqrt{bc}$，所以两个领先系数分别为 $1/(4\pi\sqrt{bc})$ 与 $1/(4\pi\sqrt{bc})$。$I_{mm}$ 来自对倒数求导，要给第二个系数加负号。圆外及用真实 $q_{b,c}$ 替换 $r^2$ 的余项受引理中的界控制。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+这里只改变 $b$，故 $D_0=2c_0\cosh(2K_0)$，$\mu=D_0^2/[2(b_0+c_0)]=2c_0^2(1+b_0^2)/(b_0+c_0)=2c_0$，最后利用了 $b_0c_0=1$。所以对数系数为 $2c_0/\pi$。在各向同性临界点，一向固定与两向同调分别给 $2/\pi$ 和 $8/\pi$；两向同调令 $(bc)'$ 翻倍，而系数对这个导数是二次的。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由 $s(K^*(K))s(K)=1$ 在 $K_c$ 上求导，得 $K^{*\,\prime}(K_c)=-1$。对 $p_\square(K)-p_\square(K^*(K))=\log s(K)$ 在固定点求一阶导，得到 $2p_\square'(K_c)=s'(K_c)/s(K_c)=2\sqrt2$。这里只需压强一阶可微，无需二阶；因此 $u_c=-Jp_\square'(K_c)=-\sqrt2 J$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+对 $\beta=1/(k_B T)$ 有 $K=\beta J$，故 $u=-\partial_\beta p_\square(\beta J)=-Jp_\square'(K)$。再对 $T$ 求导，$dK/dT=-K/T$，遂有 $C_V=JKp_\square''(K)/T=k_B K^2p_\square''(K)$。$K=K_c/(1+\varepsilon)$ 给 $\log(1/|K-K_c|)=\log(1/|\varepsilon|)+O(1)$，乘上 $K^2=K_c^2+O(\varepsilon)$ 不改领先阶。对数系数 $8K_c^2/\pi=(2/\pi)\log^2(1+\sqrt2)>0$，因此从两侧接近时是正发散。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+由 (36.4)，$m(t)=d^2t^4/[2(b_0+c_0)]+O(t^5)$。设领先系数为 $a>0$，解析性给 $m'=4at^3+O(t^4)$，$m''=12at^2+O(t^3)$。故 $I_m m''=O(t^2\log(1/|t|))$，$I_{mm}(m')^2=O(t^2)$，含 $m'$ 的其他混合项也趋零。只对 $b,c$ 求导的积分及一阶量由支配收敛趋向 $I(0,b,c)$ 的相应导数；因此 $P''(t)$ 有有限极限，就是平滑背景沿路径的二阶导。余项 $P(t)-\log2-I(0,b(t),c(t))=O(t^4\log(1/|t|))$，它不贡献二阶 Taylor 项。横穿时 $m''(0)>0$，乘上同一个对数才不消失；两条结论考察的是不同路径。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1　解。** $\tfrac12\log(1-\lambda z^{-1})=-\sum_{n\ge1}\lambda^n z^{-n}/(2n)$，而 $-\tfrac12\log(1-\lambda z)=\sum_{n\ge1}\lambda^n z^n/(2n)$。没有常数项，正负次系数分别是一正一负。$z\mapsto z^{-1}$ 交换所有下标 $n$ 与 $-n$，使 Toeplitz 矩阵转置，不改行列式；$V_nV_{-n}$ 也仅交换乘法顺序，不改 Szegő 常数。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2　解。** 各向同性时 $S=\sinh^2(2K)$，$S'(K)=4\sinh(2K)\cosh(2K)$，故 $S'(K_c)=4\sqrt2$。于是
+$$
+ 1-S^{-2}=8\sqrt2\,(K-K_c)+O((K-K_c)^2),\qquad
+ m_+=(8\sqrt2)^{1/8}(K-K_c)^{1/8}(1+O(K-K_c)).
+$$
+正相的远距相关先取 $N\to\infty$ 后得 $m_+^2$，因此其首项是 $(8\sqrt2)^{1/4}(K-K_c)^{1/4}$。这不是先固定 $K_c$ 再量空间衰减的指数，虽然后一章的对角空间指数在数值上也为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3　解。** $C_1=a_0(\lambda)$ 是 $(1-\lambda z^{-1})^{1/2}(1-\lambda z)^{-1/2}$ 的常数项。两因子的首三项分别为 $1-\lambda z^{-1}/2-\lambda^2 z^{-2}/8$ 和 $1+\lambda z/2+3\lambda^2z^2/8$，只将指标相反的项相乘，故
+$$
+  C_1=1-\frac{\lambda^2}{4}-\frac{3\lambda^4}{64}+O(\lambda^6).
+$$
+而远距相关 $(1-\lambda^2)^{1/4}=1-\lambda^2/4-3\lambda^4/32+O(\lambda^6)$。二者从四阶开始不同；不是有了相同二阶项就能将一个局部相关当成磁化平方。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4　解。** 全局变号使 $\mu^-$ 的单点磁化为 $-m_+$，但不改两点乘积；混合律的磁化因此为 $(2p-1)m_+$，而远距的原始两点相关仍为 $m_+^2$。连通量极限得
+$$
+ m_+^2-\bigl((2p-1)m_+\bigr)^2=4p(1-p)m_+^2 .
+$$
+在 $S>1$ 时 $m_+>0$，所以只在 $p=0$ 或 $p=1$ 消失。缺乏簇分解来自整体相标签的随机性。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5　解。** 如果先对有限截断置 $\lambda=1$，和为 $-\frac14\sum_{n=1}^M1/n=-\frac14\log M+O(1)$。强 Szegő 的本章版本需要解析对数，此处其环域消失且全和发散。形式截断显示了可能的对数标度，却不能令 $M=N$ 后当作证明，因为原行列式余项在靠近临界符号时没有这个保证。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1　解。** 对 $0<\theta<2\pi$，$1-e^{i\theta}$ 的实部非负、辐角为 $\theta/2-\pi/2$。另一因子为它的共轭，所以由 $\lambda<1$ 的支路取极限，因子之比的平方根为 $\exp[i(\pi/2-\theta/2)]$。乘 $e^{-ij\theta}$ 作平均，出现频率 $j+1/2$，其端点相位差是 $-1$，给 $a_j(1)=1/[\pi(j+1/2)]$。前三个所问值为 $2/\pi,2/(3\pi),-2/\pi$。实系数不表示 $a_{-j}=a_j$；转置整体虽不改行列式，矩阵本身却可以不对称。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2　解。** 行列式为
+$$
+ C_2^{\mathrm c}=\det\begin{pmatrix}2/\pi&-2/\pi\\2/(3\pi)&2/\pi\end{pmatrix}
+       =\frac{16}{3\pi^2},\qquad r_1=\frac{8}{3\pi}.
+$$
+在乘积式取 $N=2$ 只有 $d=1$ 一对，附加因子 $(1-1/4)^{-1}=4/3$，所以同样得到 $(2/\pi)^2(4/3)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3　解。** (39.3) 的每个尾乘积在 $(0,1)$，故 $C_{N+1}^{\mathrm c}=r_NC_N^{\mathrm c}<C_N^{\mathrm c}$。增加 $N$ 会从乘积中剔除一个小于一的因子，所以 $r_N>r_{N-1}$。 将 $C_{N+1}^{\mathrm c}/C_N^{\mathrm c}>C_N^{\mathrm c}/C_{N-1}^{\mathrm c}$ 交叉相乘就是所需不等式，即序列严格对数凸。这里「越来越慢」指每多走一格的相对损失 $1-r_N$ 变小，不取决于观测时怎样画坐标轴。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4　解。** 对给定的两个分式从 $d=N+1$ 起望远镜相加，得到
+$$
+ \sum_{d>N}\frac1{d^2}=\frac{1}{N+1/2}+O(N^{-3})
+ =\frac1N-\frac1{2N^2}+O(N^{-3}) .
+$$
+由 $\log(1+1/N)=1/N-1/(2N^2)+O(N^{-3})$，推得
+$\log r_N+\tfrac14\log(1+1/N)=O(N^{-3})$；这里 $\log(1-1/(4d^2))$ 的二阶尾项为 $O(N^{-3})$。将增量从 $N$ 加至无穷，归一化对数距极限为 $O(N^{-2})$，取指数便得同阶的相对余项。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5　解。** 由 (39.4)，将 $C_N^{\mathrm c}$ 换成 $\mathcal A N^{-1/4}$ 的总误差为 $O(\sum_{N=1}^\infty N^{-5/4})=O(1)$。积分比较给 $\sum_{N=1}^L N^{-1/4}=\tfrac43 L^{3/4}+O(1)$，所以所问量为
+$$
+        \frac{8\mathcal A}{3}L^{3/4}+O(1).
+$$
+它把 $2L+1$ 个共线位置纳入统计；二维磁化率还需要不同方向和整层格点的相关，还要区分临界有限截断与温度趋近临界时的无限网格求和。这条单线计算不包含那些量。
+
+</div>
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1　解。** 每个自由叶的腔比值是 $\lambda$。根被占据时只能所有叶空，给总权 $\lambda$；根空时独立求和给 $(1+\lambda)^q$。故原概率为 $\lambda/[(1+\lambda)^q+\lambda]$。固定一个叶为占据则根必空，概率零；固定一个叶为空时该叶的因子取一，概率变为 $\lambda/[(1+\lambda)^{q-1}+\lambda]$。固定空叶后它不给树的其余部分任何约束，也不给非恒定权重，所以关于剩余顶点的分布与删除该叶和连边相同。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2　解。** $f(x)=4/(1+x)^2$，故三个区间依次为 $[0,4]$、$[4/25,4]$、$[4/25,2500/841]$。第三步的下值来自前一步未动的上值 $4$，自己不动；上值才减小。唯一腔固定点 $r_c=1$，若只看有两条子枝的腔顶，概率为 $1/2$。完整树的中心有第三条枝，根的占据比值是 $4/(1+1)^3=1/2$，故概率是 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3　解。** 当 $d=1$，(40.5) 是两个取值在 $(0,1)$ 的数的乘积再开平方，因此对每个内点严格小于一；有限正 $\lambda$ 时在两侧端点也趋零，所以全局内点最大值严格小于一。用变换坐标的收缩夹逼，$L=U$，边界不可能分成两个根密度。按第 2 节同样的有限核权重论证，在双向链上 Gibbs 测度对任意有限正活动度唯一。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4　解。** 若 $z_1<z_2$，积分估计 $|H(z_2)-H(z_1)|\le\int_{z_1}^{z_2}|H'(z)|dz<z_2-z_1$。严格号来自非零长度区间内总有一小段被连续的 $|H'|$ 压在 $1$ 以下。若两点交换，其像距必须还等于原距离，矛盾。反过来 $H(z)=-z$ 在 $[-1,1]$ 上确有固定点 $0$ 且导数 $-1$，却把每对 $\pm z$ 交换。局部一个导数值不能代替全区间的严格长度性质。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5　解。** 将边两侧的腔权重都除以各自空状态的配分函数，得到单点权重 $1,r$；硬核联接把 $(1,1)$ 的权重置零，留下 $1,r,r,0$，归一化分母为 $1+2r$。所以每端边缘占据率为 $r/(1+2r)$。用 $\lambda=r(1+r)^d$ 代入 (40.3)，得到 $p(r)=r/(1+r+r)$，吻合。
+
+</div>
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1　解。** $f(1+z)=(1+z/2)^{-2}=1-z+3z^2/4-z^3/2+O(z^4)$。直接代回第二次，三次系数为 $-2(-1/2+(3/4)^2)=-1/8$。所以 $C_2=1/8$。中心 $p'(1)=-1/3$，两侧和为 $2/(\sqrt{n/8})$ 的首项，乘 $1/3$ 得 $4\sqrt2/(3\sqrt n)$。所求极限为 $4\sqrt2/3$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2　解。** 对趋零的 $z_j$，有 $z_{j+1}/z_j=1-cz_j^\alpha+o(z_j^\alpha)$. 在 $1$ 处把 $y^{-\alpha}$ 作一阶展开，得 $z_{j+1}^{-\alpha}-z_j^{-\alpha}=\alpha c+o(1)$。求和并除以 $j$，Cesàro 平均给 $z_j^{-\alpha}/j\to\alpha c$，即结论。如果还没证明 $z_j\to0$，就不能保证余项真的进入趋零区间。例如一个在零附近有给定展开、但在别处另有稳定固定点的映射，起点落在那个固定点上时完全不会趋零。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3　解。** $d=2$ 时 $a=1/u,\ b=u$，活动度为 $(1+u)^2/u=a+b+2$，而 $ab=1$。故 $b-a=\sqrt{(\lambda-2)^2-4}=\sqrt{\lambda(\lambda-4)}$，根密度差为 $\sqrt{\lambda(\lambda-4)}/(\lambda-1)$。写 $\lambda=4(1+\varepsilon)$，首项 $(4/3)\sqrt{\varepsilon}$，与 (41.4) 在 $d=2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4　解。** 设 $\sigma^2=\pi_1(1-\pi_1)$，半径 $\ell\ge1$ 的球面和是 $\sigma^2(d+1)d^{\ell-1}(-\theta)^\ell$。临界时为 $\sigma^2(d+1)(-1)^\ell/d$；加上根自己的方差，整球有符号和为 $\sigma^2[1+(d+1)\sum_{\ell=1}^N(-1)^\ell/d]$，即偶 $N$ 为 $\sigma^2$，奇 $N$ 为 $-\sigma^2/d$。绝对和值没有符号抵消，等于 $\sigma^2[1+N(d+1)/d]$。有符号和是根与球内总占据数的协方差，而非总占据数自身的方差，允许为负。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5　解。** $\lambda<\lambda_c$ 时 $r<r_c$，所以 $d\theta<1$。加绝对值的球面项得几何和 $\pi_1(1-\pi_1)[1+(d+1)\theta/(1-d\theta)]$。隐式式 $\lambda=r(1+r)^d$ 给 $d\theta/d(\log\lambda)=r/[(1+r)(1+(d+1)r)]$，在阈值是 $(d-1)/(2d^2)$。因此 $1-d\theta\sim (d-1)(1-\lambda/\lambda_c)/(2d)$。这个量是无固定外边界的唯一 Gibbs 分布中、一个根与不同顶点的相关绝对值求和；(41.2) 则比较距离固定的一整层外部限制对根条件概率的两个极端，两者相当于不同观测。
+
+</div>

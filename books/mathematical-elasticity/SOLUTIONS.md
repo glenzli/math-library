@@ -1396,3 +1396,645 @@ $$
 虽然待调的模量差在各阶相同，高阶角模对距离更敏感；要维持同一 $f_n^n=z$，壳就得随阶数升高而变薄。
 
 </div>
+
+## 第二十八章
+
+[返回第二十八章习题](28_rayleigh_surface_wave_secular_equation_and_unique_speed.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1 解。** 取 $u=a e^{i(\xi\cdot X-\omega t)}$，其中 $X$ 现在表示平面的坐标向量。式 (28.1) 化为
+$$
+  \rho\omega^2 a=\mu|\xi|^2 a+(\lambda+\mu)\xi(\xi\cdot a).
+$$
+若 $a$ 平行 $\xi$，第二项和第一项合成 $(\lambda+2\mu)|\xi|^2a$；若 $a$ 垂直，则第二项为零。所以两种 $\omega/|\xi|$ 分别为 $c_P,c_S$。用这两个方向可分解任意位移振幅。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2 解。** 纵势的散度为 $\Delta\phi=k^2(p^2-1)\phi=-k^2\eta x\phi$；横势对散度无贡献。另有
+$$
+ u_{y,y}=k^2[p^2 A e^{-kpy}+i q B e^{-kqy}]e^{i(kX-\omega t)}.
+$$
+在 $y=0$ 代入法向应力，再除共同因子 $\mu k^2 e^{i(kX-\omega t)}$，得到 $(2p^2-(\lambda/\mu)\eta x)A+2iq B$。因 $p^2=1-\eta x$、$\eta(\lambda/\mu+2)=1$，第一系数化为 $2-x$，与第二行一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3 解。** $x=0$ 时 $p=q=1$，第一行给 $B=iA$。回代两分量，$u_X$ 的系数是 $ikA-kB=0$，$u_y$ 的系数是 $-kA-ikB=0$；二者还有同一个深度指数。因此这并不是一支振幅非零的波。正根的论证本就取 $0<x<1$，不能把两指数合并后的零位移算入。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4 解。** 当 $\eta=1/3$，
+$$
+ P_\eta(x)=x^3-8x^2+\frac{56}{3}x-\frac{32}{3}.
+$$
+代入求得 $P_\eta(4/5)=-128/375$、$P_\eta(9/10)=1147/3000$。由唯一根和连续性，$4/5<x<9/10$，故 $\sqrt{4/5}<c/c_S<\sqrt{9/10}$。这里只给可手算的界，不把夹逼点当实际波速。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5 解。** 固定 $c_S$ 时，提高 $c_P$ 会减小 $\eta=c_S^2/c_P^2$。定理 28.1 给 $x$ 随 $\eta$ 严格下降，所以此时 $x$ 提高，$c=c_S\sqrt x$ 也提高。若两种体波速度同时变，比例变化只是一个因素，还要计入 $c_S$ 本身，不能沿用这个单参数结论。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章习题](29_rayleigh_wave_polarization_and_depth_reversal.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1 解。** 表面的切向半轴 $kA x/2$，法向半轴 $kA p x/(2-x)$。其比值为 $2p/(2-x)$；平方是 $4p^2/(2-x)^2=p/q$，取正根。由于 $0<x<1$、$0<\eta<1$，有 $p^2=1-\eta x>1-x=q^2$，故比大于一，没有正频圆形表面轨迹。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2 解。** 波长 $2\pi/k$ 翻倍使 $k$ 减半，而固定材料时无量纲速度根 $x$ 及 $p,q$ 不变。由 (29.4)，$y_*$ 翻倍。表面半轴的共同尺度可能随幅度约定改变，但两者的比值只由 $p/q$ 决定，故不变。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3 解。** 提出 $e^{-kqy}$ 后，$H$ 趋于系数 $-(2-x)/2$，$V$ 趋于 $2p/(2-x)$；这里说的是提出指数后的系数。故正半轴比趋
+$$
+      \frac{2p/(2-x)}{(2-x)/2}
+       =\frac{4p}{(2-x)^2}=\frac1q.
+$$
+两个慢项都来自横势 $\chi$；纵势的指数 $kp$ 更大，在这个比值的极限中消失。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4 解。** $x=3/4$ 给 $q=1/2$。由 $4pq=(2-x)^2$ 得 $p=25/32$，故
+$$
+      \eta=\frac{1-p^2}{x}=\frac{133}{256}.
+$$
+表面半轴比 $\sqrt{p/q}=5/4$。且 $p-q=9/32$、$2/(2-x)=8/5$，所以 $k y_*=(32/9)\log(8/5)$。这些都是给定半平面模型内的无量纲关系。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5 解。** 由 (29.2)，两个乘积之差是
+$$
+ U_X\dot U_y-U_y\dot U_X
+    =-(kA)^2 H(y)V(y)\,\omega(\sin^2\omega t+\cos^2\omega t).
+$$
+乘一半、积一周期 $2\pi/\omega$，有向面积为 $-\pi(kA)^2 H(y)V(y)$。由于 $V>0$，符号由 $-H$ 决定：浅侧为负，深侧为正，中间为零。这份符号依赖所规定的 $X,y$ 轴方向；换坐标朝向会同时给两个符号取反，但翻转本身不变。
+
+</div>
+
+## 第三十章
+
+[回到本章习题](30_thermoelastic_isothermal_adiabatic_stiffness_and_reciprocity.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$\Delta E=T_0b^2/c_e=1$，故 $E_S=11$。固定应力下 $c_\sigma=4+4/10=22/5$，热膨胀系数为 $b/E_T=1/5$。两项比例分别为 $11/10$ 和 $(22/5)/4=11/10$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+等熵要求 $0=ds=b\,de+(c_e/T_0)d\theta$，所以 $d\theta=-(T_0b/c_e)de>0$。等熵应力与等温应力的增量之差为 $-b\,d\theta=(T_0b^2/c_e)de<0$，即同样压缩下等熵应力增量更负。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$\mathsf C_S=\begin{pmatrix}9/4&-1/2\\-1/2&7\end{pmatrix}$；$b^{\mathsf T}\mathsf C_T^{-1}b=1/2+4/6=7/6$，故 $c_\sigma=31/6$。$\det\mathsf C_S=31/2$、$\det\mathsf C_T=12$，所以两个倍率恰为 $31/24$。方向 $v=(2,1)^{\mathsf T}$ 与 $b$ 正交，沿它的刚度二次型保持不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+任意 $v$ 的增加量为 $(T_0/c_\varepsilon)(b^{\mathsf T}v)^2$。因前因子严格正，方向刚度不变当且仅当 $b^{\mathsf T}v=0$。两矩阵完全相等当且仅当这个平方对所有 $v$ 为零，等价于 $b=0$；若 $b\ne0$，至少沿 $b$ 会严格增加。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+由 $\sigma=\partial_e\psi$、$s=-\partial_\theta\psi$，光滑自由能的混合偏导可交换，故 $(\partial_\theta\sigma)_e=-(\partial_e s)_\theta$。若前者测为 $-3$，后者应为 $+3$；给出的两个同号的非零系数不能同时来自这套自由能约定。
+
+</div>
+
+## 第三十一章
+
+[回到本章习题](31_thermoelastic_diffusive_modulus_and_acoustic_modes.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+峰频是 $Dk^2=2\cdot3^2=18$。在 $\omega=Dk^2$ 时，(31.2) 的实部增量和虚部都是 $\Delta E/2=1/2$，所以 $E^*=10.5+0.5i$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+固定 $\omega>0$ 令 $k\to0$，则 $Dk^2/\omega\to0$，模量趋于 $E_S$；再令 $\omega\downarrow0$ 保持这一值。固定 $k\ne0$ 先令 $\omega\downarrow0$，模量趋于 $E_T$；随后 $k\to0$ 保持 $E_T$。前者是扩散时间 $1/(Dk^2)$ 先变得远长于振动时间，热难以及时重新分布；后者是振动时间先变得远长于扩散时间，热先均匀化。式 (31.2) 在两个参数都严格为零处不能用比值直接定义。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+取温度幅值的模平方：
+$$
+        |\widehat\theta|^2=\frac{T_0^2b^2}{c_e^2}
+          \frac{\omega^2}{(Dk^2)^2+\omega^2}|\widehat e|^2.
+$$
+乘 $\kappa k^2/(2T_0)$ 后，利用 $\kappa=c_eD$、$\Delta E=T_0b^2/c_e$，结果是
+$$
+    \frac{\omega}{2}
+           \frac{\Delta E\,Dk^2\omega}{(Dk^2)^2+\omega^2}|\widehat e|^2,
+$$
+即 (31.3)。只出现 $b^2$ 而不是 $b$；耦合符号会改变温度起伏的符号，不改变耗散的非负性。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$b=0$ 时 (31.4) 分解成 $(\lambda+Dk^2)(\rho_m\lambda^2+E_Tk^2)=0$，故热指数为 $-Dk^2$，弹性指数为 $\pm i|k|\sqrt{E_T/\rho_m}$。热模式可让温度衰减而位移为零；弹性模式的位移振荡而温度为零，因为两个方程已经分离。在给定的观测量中看不见某个模式，并不等于它已从整体系统中消失。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+除以 $\rho_m$ 并写 $\lambda=kz$ 后得到
+$$
+               z^3+c_S^2 z+kD(z^2+c_T^2)=0 .
+$$
+零阶简单根为 $z_0=0,\pm i c_S$。隐函数微分给
+$$
+            z'(0)=-\frac{D(z_0^2+c_T^2)}{3z_0^2+c_S^2}.
+$$
+因此热指数为 $-D(c_T^2/c_S^2)k^2+O(k^3)$，两条声学指数为
+$$
+   \lambda_\pm(k)=\pm ic_S k-
+               \frac{D(c_S^2-c_T^2)}{2c_S^2}k^2+O(k^3).
+$$
+在这个长波极限，主传播速度是等熵速度，热传导在下一阶给出衰减；若 $b=0$，$c_S=c_T$，这对声学根的耗散项相应消失。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** Hessian 为 $\operatorname{diag}(\kappa,0)$，迹为 $\kappa$。能量密度为 $D[(1-\nu)\kappa^2+\nu\kappa^2]/2=D\kappa^2/2$。因此 $\mathsf M_{xx}=D\kappa$、$\mathsf M_{yy}=D\nu\kappa$、$\mathsf M_{xy}=0$。在 $\nu\ne0$ 且 $\kappa\ne0$ 时，维持 $y$ 曲率为零所对应的 $y$ 向弯矩仍非零，是本构中的迹项造成的。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** 有
+$$
+ \nabla^2w=\begin{pmatrix}0&\gamma\\\gamma&0\end{pmatrix},\qquad
+ \mathsf M=D(1-\nu)\nabla^2w .
+$$
+迹为零而 Frobenius 模平方为 $2\gamma^2$，故能量密度为 $D(1-\nu)\gamma^2$。两个主方向为 $(1,1)/\sqrt2,(1,-1)/\sqrt2$，曲率分别为 $\gamma,-\gamma$，所以坐标轴上都没有曲率不代表板面不弯。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 径向函数的 Hessian 在径向和切向的分量分别为 $w''(r)$ 与 $w'(r)/r$。边上 $n$ 为径向，故简支要求 $w(R)=0$ 与
+$$
+ \mathsf M_{nn}(R)=D\big[w''(R)+\nu w'(R)/R\big]=0 .
+$$
+Laplace 则包含 $w''(R)+w'(R)/R$，条件不同。若已满足弯矩条件，则 $\Delta w(R)=(1-\nu)w'(R)/R$；物理参数下仅当 $w'(R)=0$ 才额外为零。即使沿圆周的函数迹恒零，切向的 Hessian 分量也未必为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 对每个仿射试验函数，Hessian 为零。因此自由板的弱式要求 $\int_\Omega q=0$、$\int_\Omega x q=0$、$\int_\Omega y q=0$。若有仿射函数 $v$ 使 $\int qv\ne0$，沿 $w+s v$ 改变位移时弯曲能不变，总势能的载荷项变化为 $-s\int qv$。选取合适符号并令 $|s|\to\infty$，总势能无下界。没有外加支撑或边缘载荷时，不能通过给位移随便指定一个常数来弥补整体失衡。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 令矩形为 $(0,L)\times(0,W)$。由 32.2，矩阵只有非零的两个混合分量，记其值为 $M_0=D(1-\nu)\gamma$。所以每条直边内部的 $\mathsf M_{nn}=0$，$\operatorname{div}\mathsf M=0$，且 $\mathsf M_{nt}$ 在单条边上为常数，从而 $Q_n=0$。但对光滑试验函数有
+$$
+ \int_\Omega\mathsf M:\nabla^2v
+ =2M_0\int_0^L\int_0^W v_{xy}\,dy\,dx
+ =2M_0[v(L,W)-v(L,0)-v(0,W)+v(0,0)] .
+$$
+差出的正是切向分部积分在各直边的端点项，四个角上的载荷不能只靠边内部的零条件消掉。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** 唯一非零的载荷系数是 $q_{23}=Q$，故 $w=Qe_{23}/(D\lambda_{23}^2)$，其中 $\lambda_{23}=(2\pi/L)^2+(3\pi/W)^2$。弯曲能等于
+$$
+ \tfrac12 a(w,w)=\frac{Q^2}{2D\lambda_{23}^2}.
+$$
+正弦在四边为零，而 $\Delta w=-\lambda_{23}w$，因此四边的 $w$ 和 $\Delta w$ 都为零，满足矩形直边简支条件。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** $e_{mn}(p)=2\sin(m\pi/2)\sin(n\pi/2)/\sqrt{LW}$，任一索引为偶数时系数为零，两个索引都为奇数时其平方恰为 $4/(LW)$。把场点也取在中心，由 (33.1) 得
+$$
+ w(p)=\frac{4F}{D LW}
+ \sum_{\substack{m,n\ge1\\m,n\text{ 均为奇数}}}
+ \frac1{[(m\pi/L)^2+(n\pi/W)^2]^2}.
+$$
+所以 $w(p)/F$（$F\ne0$）由正项组成；挠度符号跟随载荷符号，而不是随不同奇数模态交替。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** 令 $f=\log(r/\ell)$，取测试函数 $\varphi$。在去除 $\epsilon$ 小圆的区域里 $\Delta f=0$，Green 公式给内边界项 $\int_{r=\epsilon}(f\partial_n\varphi-\varphi\partial_n f)ds$，这里区域的外法向指向圆心，因此 $\partial_n f=-1/\epsilon$。第一项绝对值为 $O(\epsilon|\log\epsilon|)$，第二项为 $\int_0^{2\pi}\varphi(p+\epsilon(\cos\theta,\sin\theta))d\theta\to2\pi\varphi(p)$，即 $\Delta f=2\pi\delta_p$。换成 $r^2\log(r/\ell)$ 后，两项因为函数值为 $O(\epsilon^2|\log\epsilon|)$、法向导数为 $O(\epsilon|\log\epsilon|)$ 而都消失，第一次 Laplace 只留下局部可积的经典公式。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** 新位置为 $sp$，长度为 $sL,sW$。归一化使新模态 $\tilde e_{mn}(sx)=s^{-1}e_{mn}(x)$，新本征值 $\tilde\lambda_{mn}=s^{-2}\lambda_{mn}$。在 Green 级数中分子乘 $s^{-2}$，分母乘 $s^{-4}$，所以 $\tilde w(sp)=s^2 w(p)$，其实对所有相应场点都有 $\tilde w(sx)=s^2 w(x)$。这里固定的是总点载荷，不是每单位面积的载荷密度。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 记 $G_p,G_q$ 分别为单位点荷载的弱解。由定义 $a(G_p,G_q)=G_q(p)$、$a(G_q,G_p)=G_p(q)$，而左侧由双线性型对称性相等，故 $G_p(q)=G_q(p)$。再取同一点，$G_p(p)=a(G_p,G_p)>0$：点荷载泛函非零，故其解非零；刚度对该空间的非零位移为正。对于总荷载 $F$，位移为 $F G_p$，所以 $F w(p)=F^2 G_p(p)>0$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解。** 各向同性刚度为 $C_{ij\ell m}=\lambda\delta_{ij}\delta_{\ell m}+\mu(\delta_{i\ell}\delta_{jm}+\delta_{im}\delta_{j\ell})$。与 $n_jn_m$ 缩并得 $A(n)=\mu I+(\lambda+\mu)nn^{\mathsf T}$。沿 $n$ 的本征值为 $\lambda+2\mu$，垂直于 $n$ 的本征值为 $\mu$，因而 $v_L=\sqrt{(\lambda+2\mu)/\rho}$、$v_T=\sqrt{\mu/\rho}$。两支相速分别不随方向变，频率梯度为 $v_L n$、$v_T n$。即使横波特征值为重根，也可把任意横向极化直接代入 (34.3) 的能流比，得到相同的 $v_T n$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解。** 令 $\varphi=k\cdot x-\omega t$。由于 $u_t=\omega p\sin\varphi$，动能密度为 $\rho\omega^2|p|^2\sin^2\varphi/2$。应变为 $-\operatorname{sym}(p\otimes k)\sin\varphi$。小对称性使应变能为 $(p^{\mathsf T}B(k)p)\sin^2\varphi/2$，而本征方程令 $p^{\mathsf T}B(k)p=\rho\omega^2|p|^2$，故同一个表达式也等于势能密度。取周期平均才把 $\sin^2$ 换成 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解。** $\omega=\sqrt5$，$|k|=\sqrt2$，故 $v=\sqrt{5/2}$。群速为 $(4,0,1)/\sqrt5$，其方向不是 $(1,0,1)$，但与 $n=(1,0,1)/\sqrt2$ 内积为 $5/\sqrt{10}=\sqrt{5/2}$。若 $c_{66}=c_{44}$，频率是 $x_1x_3$ 平面内的固定速度乘 $|k|$；群速在该平面里沿 $k$，偏折消失。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解。** 记 $n'=n'(0)$，于是 $n\cdot n'=0$、$v'=\nabla_{S^2}v\cdot n'$，且
+$$
+\gamma'(0)=\frac{n'}v-\frac{v'}{v^2}n.
+$$
+与 $v_g=vn+\nabla_{S^2}v$ 取内积, 得 $\nabla_{S^2}v\cdot n'/v-v'/v=0$。群速径向分量为非零的 $v$，所以它给出法向；恰在 $\nabla_{S^2}v=0$ 时法向沿径向。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解。** 三个本征值都是 $\rho\omega_a^2$，故 $\rho\sum_a\omega_a^2=\operatorname{tr}B(k)$。对 $k$ 微分后除以 $2\rho$ 即得所求。第 $j$ 个分量为
+$$
+  \frac1{2\rho}\partial_{k_j}\left(\sum_{i,\ell,m}C_{i\ell im}k_\ell k_m\right)
+     =\frac1{\rho}\sum_{i,m}C_{ijim}k_m ;
+$$
+大对称性给 $C_{i\ell ij}=C_{ij i\ell}$，使两项相等。这是全部模式共同满足的关系，而不是说每个模式的能流都沿这个缩并后的方向。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解。** 对 $n=(1,1,0)/\sqrt2$，对角部分在 $x_1x_2$ 平面上为 $(c+\eta/2)I$，秩一项沿 $n$ 增加 $\xi$。于是 $(1,1,0)/\sqrt2$ 的本征值为 $c+\eta/2+\xi$，$(1,-1,0)/\sqrt2$ 为 $c+\eta/2$，$(0,0,1)$ 为 $c$。最后一条是面外横向极化，独立于平面内的刚度改变量。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解。** $\eta=3,\ \xi=5$，故 $\lambda_T=2+3/3=3$，公共相速为 $\sqrt3$。两条特征值分支分别是 $3\pm\sqrt2|t|+O(t^2)$。对平方根在 $3$ 处展开，得到 $v_\pm=\sqrt3\pm\sqrt2|t|/(2\sqrt3)+O(t^2)$，所以相速裂隙是 $\sqrt{2/3}|t|+O(t^2)$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解。** 面内块减 $cI$ 后，其对角元为 $(a-c)n_1^2,(a-c)n_2^2$，非对角元为 $\xi n_1n_2$。行列式为 $n_1^2n_2^2\eta(\eta+2\xi)\ne0$，所以面外模态 $c$ 不在面内谱上。面内块的非对角元非零，所以自身没有重根。若 $\eta=0$，矩阵是 $cI+\xi nn^{\mathsf T}$，面内极化 $(-n_2,n_1,0)$ 与 $n$ 垂直，其刚度等于 $c$，与面外极化重合。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解。** $\eta=3,\xi=5,a-c=8$。由二维块减去 $cI$ 的两个特征值之积，在近 $a$ 的一项保持非零时可写
+$$
+  \lambda_{\rm in}-c=\frac{3(3+10)}8 t^2+O(t^4)
+                    =\frac{39}{8}t^2+O(t^4).
+$$
+因此小非零 $t$ 时面内横波的特征值和相速都较大。面外值始终恰是 $c=2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解。** 令 $Av=dv$。前两个分量中 $D-dI$ 都为零，因 $\xi n_1\ne0$，得到 $n^{\mathsf T}v=0$。第三个对角元不同于 $d$，所以 $v_3=0$。仅剩 $n_1v_1+n_2v_2=0$，所有特征向量是 $(n_2,-n_1,0)$ 的倍数。对应空间一维，矩阵实对称，故重数为一。对角部分出现两次的值没有在原矩阵留下重根。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+柱面弯曲将 Hessian 与 Laplace 的二次项都约成 $w_{xx}^2$。对作用量的被积式 $\tfrac12m w_t^2-\tfrac12D w_{xx}^2-\tfrac12N w_x^2+p w$ 变分，分别分部积分一次（时间）、两次（弯曲）、一次（张力），给 $-m w_{tt}-D w_{xxxx}+N w_{xx}+p=0$。所以弯曲与张力分别产生四次、二次的波数因子。由 (36.3)，$(N+2Dk^2)/(N+Dk^2)=3/2$ 等价于 $Dk^2=N$，故 $k=\sqrt{N/D}$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+记 $\varphi=kx-\omega t$。有 $w_t=A\omega\sin\varphi,\ w_{xxx}=A k^3\sin\varphi,\ w_{tx}=A\omega k\cos\varphi,\ w_{xx}=-A k^2\cos\varphi$。两项功率 $D w_tw_{xxx}$、$-D w_{tx}w_{xx}$ 都平均为 $DA^2\omega k^3/2$，总功率是其和。只保留一项时，除以 $\overline e=m\omega^2 A^2/2$ 得 $Dk^3/(m\omega)=\sqrt{D/m}\,k=c_p$，只是真实群速度的一半。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+用 $p_0=\pi^2/a^2$，三个 $s$ 值依次为 $2p_0,5p_0,5p_0$，所以第一个 $\omega^2$ 是 $(4Dp_0^2+2Np_0)/m$，其余两个是 $(25Dp_0^2+5Np_0)/m$。正整数平方和在 $2$ 后的最小值是 $5$，只由 $(1,2),(2,1)$ 取得，故这组频率重数恰为二。更高时不同的数对（不只互换）也可能同平方和，例如 $1^2+7^2=5^2+5^2$，而 $n=j$ 的转置并不增加重数。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$D>0$ 时 $s(W)=(\sqrt{N^2+4DmW^2}-N)/(2D)$。若 $N>0$，定义 $\zeta=4DmW^2/N^2$。当 $\zeta\ll1$，展开 $\sqrt{1+\zeta}-1=\zeta/2+O(\zeta^2)$，得 $s\sim mW^2/N$；当 $\zeta\gg1$，主根号为 $2\sqrt{Dm}\,W$，得 $s\sim\sqrt{m/D}\,W$。$N=0$ 时第二个式子精确。格距 $\delta$ 所给的误差还要求 $\sqrt s\gg\delta$ 才能由此估计模态数的近似幂律。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+载荷与一个正弦乘积同向，其他模态的零初值保持零。记 $w=u(t)\sin(n\pi x/a)\sin(j\pi y/b)$，时间系数满足 $u''+\omega_{nj}^2 u=(P/m)\cos(\Omega t)$，且初值及初速度为零。当 $\Omega\ne\omega_{nj}$，
+$$
+ u(t)=\frac{P}{m}\frac{\cos(\Omega t)-\cos(\omega_{nj}t)}{\omega_{nj}^2-\Omega^2}.
+$$
+在正共振频率处取极限得 $P t\sin(\omega_{nj}t)/(2m\omega_{nj})$。若 $\Omega=0$，突然施加的恒载则使位移绕静态系数 $P/(m\omega_{nj}^2)$ 作有界振荡；没有阻尼时不会自己停在静态解上。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+作用量是 $\int\frac12[mw_t^2+J\vartheta_t^2-D\vartheta_x^2-S(w_x-\vartheta)^2]\,dx\,dt$。对 $w$ 变分，用 $-S(w_x-\vartheta)\delta w_x$ 分部积分，得 $-mw_{tt}+S(w_x-\vartheta)_x=0$；对 $\vartheta$ 则从同一剪切项得到 $+S(w_x-\vartheta)\delta\vartheta$，加弯曲与惯量项即为 (37.2)。令空间均匀，$w''=0$ 所以 $w=w_0+v_0 t$，而 $\vartheta''+(S/J)\vartheta=0$，故 $\vartheta=\vartheta_0\cos(\Omega_0 t)+r_0\sin(\Omega_0t)/\Omega_0$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+取任意 $W\ne0$ 及 $\Theta=ikW$。剪切能为零，刚度二次型为 $Dk^4|W|^2$；质量二次型是 $(m+Jk^2)|W|^2$。小本征值是所有非零向量此比值的最小值，所以
+$$
+ \lambda_-\le\frac{D k^4}{m+Jk^2}<\frac{Dk^4}{m}
+$$
+对 $k\ne0$ 成立。末项是无张力经典薄板频率平方；小波数两者领先项相同，但保留转动惯量与剪切后频率严格更低。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+在 $a_s=a_b=a$ 时，
+$$
+ \lambda_\pm=a k^2+\tfrac12\Omega_0^2
+              \ \pm\tfrac12\sqrt{\Omega_0^4+4a\Omega_0^2k^2}.
+$$
+正负两支总不同；其展开是 $a k^2\pm\Omega_0\sqrt a\,|k|+\Omega_0^2/2+O(1/|k|)$。所以除以 $k^2$ 得同一极限，相速度也趋同，但平方频率的分裂仍为 $|k|$ 级。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+对 $a(t)=R+c_*t$ 右段导数为 $j(a,t)-a'e(a,t)$，对 $b(t)=-R-c_*t$ 左段导数为 $-j(b,t)+b'e(b,t)$。它们分别因 $j\le c_*e$、$-j\le c_*e$ 而非正。初始各段能量为零，能量密度因正参数非负，故演化后仍在各自外域恒零；移动边界的 $-c_*e$ 是关键，单靠全线总能量守恒不能约束支撑。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+记 $u=(W,\Theta)^\top$、$M=\operatorname{diag}(m,J)$。对简单分支 $Hu=\omega^2 M u$ 求导，再用同一个本征方程消掉 $u'$，得 $2\omega\omega'=(u^*H'u)/(u^*Mu)$。正弦平均的能量为
+$$
+ \overline e=\tfrac14(\omega^2 u^* M u+u^* H u)=\tfrac12\omega^2 u^* M u .
+$$
+把振幅 $v=-i\omega W,\ r=-i\omega\Theta,\ \gamma=ikW-\Theta,\ \chi=ik\Theta$ 代 (37.5)，用两个实场乘积的平均是复幅相乘取实部的一半，得 $\overline j=\omega\,u^*H'u/4$。两式相除恰为 $\omega'$。因为逐时刻 $|j|\le c_* e$，周期平均仍给 $|\omega'|\le c_*$。这不要求选定振型的任意整体相位。
+
+</div>
+
+## 第三十八章
+
+[返回第三十八章](38_free_plate_edge_wave_and_poisson_loss_of_localization.md#习题)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$M_{nn}=M_{yy}=D(w_{yy}+\nu w_{xx})$，$M_{nt}=-D(1-\nu)w_{xy}$。又 $(\operatorname{div}\mathsf M)\cdot n=-D\partial_y\Delta w$，故
+$$
+ Q_n=-D\partial_y\Delta w-D(1-\nu)\partial_x w_{xy}
+     =-D[w_{yyy}+(2-\nu)w_{xxy}].
+$$
+两个自由边条件分别消去 $D\kappa^2$ 与 $-D\kappa^3$ 的非零倍数，并以 $w_{xx}=-k^2w$，得到 $F''-\nu F=0$ 与 $F'''-(2-\nu)F'=0$。体方程除以 $D\kappa^4$ 后为 $[(\partial_\xi^2-1)^2-s^2]F=0$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+此时 $a=2/3$，$6a^2-4a=0$、$a^4-4a^3=-80/81$。唯一正根是 $z_0=\sqrt{80}/9$，故 $s_0=(80/81)^{1/4}$，略小于 $1$。在 $0<s<1$ 两个被平方的项非负，所以相等与平方后相等完全等价；不需要给其中一个添负号。负根 $z=-\sqrt{80}/9$ 不可能是 $s^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+$s=1$ 的特征方程给 $\pm\sqrt2$ 和重复根 $0$。衰减解只能是 $c e^{-\sqrt2\xi}$，其 $\nu=0$ 时的弯矩正比于 $2c$，故 $c=0$。若允许不衰减的项，零根给常数和线性项：弯矩仍消去指数，剪力令线性项的斜率为零，但常数横向振幅可以保留。这是阈值波而非局域波。$s>1$ 时零根代替为一对纯虚根，惟一衰减项仍是快指数，弯矩系数 $a+s>0$ 排除它；纯虚根的振荡不算衰减。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+由 $Au+Bv=0,\ u+v=1$，且 $A-B=2s_0>0$，得
+$$
+  u=-\frac{B}{2s_0},\qquad v=\frac{A}{2s_0}.
+$$
+若 $B<0$，二者均为正；若 $B>0$，快项系数反而为负。无论两项相加还是部分抵消，都有 $\alpha>\beta$ 且 $v\ne0$，所以深处总由 $\beta$ 的慢项控制，$F(\xi)e^{\beta\xi}\to v$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+记 $\gamma=\sqrt{D/\mu}$。无限板沿同方向的体弯曲波满足 $\omega=\gamma \kappa_{\rm bulk}^2$，边缘波则满足 $\omega=\gamma s_0\kappa_{\rm edge}^2$，比值为 $s_0^{-1/2}>1$。用 $(1-\epsilon)^{-1/2}=1+\epsilon/2+O(\epsilon^2)$ 与 (38.5)，
+$$
+ \frac{\kappa_{\rm edge}}{\kappa_{\rm bulk}}
+       =1+\frac{\nu^4}{16}+o(\nu^4).
+$$
+比较的是同一材料同一频率的波数，不是固定波数下的频率大小。
+
+</div>
+
+## 第三十九章
+
+[返回第三十九章](39_plate_strip_even_odd_edge_splitting_and_beam_limit.md#习题)
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+在奇基函数 $\sinh(\alpha\xi),\sinh(\beta\xi)$ 下，右边两行是
+$$
+ \begin{pmatrix}
+ A\sinh(\alpha L)& B\sinh(\beta L)\\
+ -\alpha B\cosh(\alpha L)&-\beta A\cosh(\beta L)
+ \end{pmatrix}.
+$$
+分别除以两个非零的 $\sinh$ 值，就在第二行得到 $\coth$ 比值；取行列式并去整体负号，得 $F_{\mathrm o}$。对奇振幅，弯矩型组合是奇函数、剪力型是偶函数，故右端两者为零时左端也为零。对偶振幅则两个奇偶性互换。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+两支移位方向相反，故差的系数为 $4J_0/|F_\infty'(s_0)|$。以 (39.2) 消去导数，得到
+$$
+ s_{\mathrm o}-s_{\mathrm e}\sim
+     \frac{2J_0^2}{s_0^2P'(s_0^2)}e^{-2\beta_0L}.
+$$
+同一 $k$ 下，$\omega_{\mathrm o}-\omega_{\mathrm e}$ 等于这项频率比间距乘 $\sqrt{D/\mu}|k|^2$。两衰减尺度都来自同一 $k$，不能在相减时改成固定 $\omega$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+奇支的 $F(0)=0$。偶支在右边归一后，令 $u_{\mathrm e}=-B/(2s_{\mathrm e}),v_{\mathrm e}=A/(2s_{\mathrm e})$，其中 $A,B$ 在偶根处取值。中线处的振幅是
+$$
+ F_{\mathrm e,\mathrm{profile}}(0)=
+    \frac{u_{\mathrm e}}{\cosh(\alpha_{\mathrm e}L)}
+   +\frac{v_{\mathrm e}}{\cosh(\beta_{\mathrm e}L)}
+ \sim\frac{a+s_0}{s_0}e^{-\beta_0L}.
+$$
+因为 $\alpha_0>\beta_0$ 而 $v_{\mathrm e}\to(a+s_0)/(2s_0)>0$，只需保留慢项，且 $(\beta_{\mathrm e}-\beta_0)L=O(L e^{-2\beta_0L})\to0$，可将指数中的速率换为 $\beta_0$。从右边到中线只经过半宽；两条边相互影响要跨过全宽，因而指数差一倍。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+用 $\tanh x=x-x^3/3+O(x^5)$，得到
+$$
+ \frac{F_{\mathrm e}(s,L)}{L}
+   =2s(1-\nu^2-s^2)-\frac{L^2}{3}\big[(1-s)^2 A^2-(1+s)^2 B^2\big]+O(L^4).
+$$
+在 $s=s_{\mathrm b}$，方括号等于 $(1-s_{\mathrm b})T_0-(1+s_{\mathrm b})T_0=-2s_{\mathrm b}T_0$。设 $s=s_{\mathrm b}+dL^2+O(L^4)$，消去 $L^2$ 系数得 $-4s_{\mathrm b}^2 d+2s_{\mathrm b}T_0/3=0$，故 $d=T_0/(6s_{\mathrm b})>0$。对固定 $k$、小正 $L$，本模型的偶支频率比梁极限略高。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$\beta_0=\sqrt{1-s_0}\sim\nu^2/(2\sqrt2)$。第一条路径 $\beta_0 L\sim|\nu|/(2\sqrt2)\to0$，第二条 $\beta_0 L\sim1/(2\sqrt2|\nu|)\to\infty$。第二条路径使 $\tanh(\beta_0L)$、$\coth(\beta_0L)$ 在半平面根**处**分别逼近 $1$，第一条做不到。宽板定理还用到根附近的统一导数控制和隔离。但现在 $s_0$ 也在逼近 $1$，可供固定邻域的宽度消失，导数和系数也随材料变化；因此仅检查 $\beta_0L$ 不足以证明联合极限的公式。
+
+</div>
+
+## 第四十章
+
+[返回第四十章](40_lamb_waves_traction_determinants_and_thickness_cutoffs.md#习题)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+在 $s=0$，$C(0,z)=1,\ S(0,z)=z$。若 $s=-\kappa^2$、$\kappa>0$，级数里的 $(-s)^j$ 都变成 $\kappa^{2j}$，因此
+$$
+ C(-\kappa^2,z)=\cosh(\kappa z),\qquad S(-\kappa^2,z)=\sinh(\kappa z)/\kappa.
+$$
+两者始终满足 $u''+su=0$，Wronskian $CS'-C'S$ 的导数为 $CS''-C''S=0$。在 $z=0$，$C=1,S'=1,S=0,C'=0$，所以行列式恒为 $1$，包括正、负和零三种 $s$ 的交接点。直接使用未经除以 $\sqrt{s}$ 的正弦在 $s=0$ 却会变成零函数。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+对称时 $U$ 偶、$W$ 奇，故 $B=ikU+W'$ 偶，$\sigma_{xz}=\mu(U'+ikW)$ 奇，$\sigma_{zz}=\lambda B+2\mu W'$ 偶。反对称时 $U$ 奇、$W$ 偶，故 $B$ 奇、$\sigma_{xz}$ 偶、$\sigma_{zz}$ 奇。对每一类，任一应力在 $-a$ 的值至多与 $+a$ 相差符号，顶面都为零就足够。底面外法向反转导致牵引整体多一个负号，但仍然为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+将 (40.4) 第一式乘 $q/(C_p C_q)$、第二式乘 $p/(C_p C_q)$，得
+$$
+ \begin{aligned}
+ 4k^2pq\tan(pa)+\delta^2\tan(qa)&=0,\\
+ 4k^2pq\tan(qa)+\delta^2\tan(pa)&=0.
+ \end{aligned}
+$$
+若还把两式分别改成 $\tan(qa)/\tan(pa)=-4k^2pq/\delta^2$ 和 $\tan(qa)/\tan(pa)=-\delta^2/(4k^2pq)$，都需要 $\tan(pa)\neq0$；第二式还需 $k\neq0$。这些条件不能在原始行列式中默认，特别是求截止频率时 $k=0$ 正是要考察的情形。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+由 $c_L=2c_T$，纵支的对称截止频率为 $(2j+1)\pi c_T/a$；它们对应横支 $n=2j+1$，而横支的偶指标不相等。在 $j=0,n=1$ 时，$p=\pi/(2a),q=\pi/a$。纵势的导数产生 $U=0,\ W=\sin(\pi z/(2a))$（非零常数可吸收），横势的导数产生 $U=\cos(\pi z/a),W=0$。二者的相应法向导数在 $z=\pm a$ 都为零，确为自由驻波。此时 $C_p=0,S_q=0$ 且 $k=0$，$M_S$ 是零矩阵，有二维核；正切式要除以 $C_p$，并不能记录这个事实。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+记沿 $y$ 的振幅为 $V(z)$。因 $\partial_y V=0$，散度是零，Navier 方程简化成 $V''+q^2V=0$。表面上唯一可能非零的牵引是 $\sigma_{yz}=\mu V'$；故 $V'(-a)=V'(a)=0$。区间 Neumann 谱给 $q^2=(n\pi/(2a))^2,\ n=0,1,2,\ldots$，可取 $V(z)=\cos[n\pi(z+a)/(2a)]$。所以
+$$
+ \omega_n=c_T\sqrt{k^2+(n\pi/(2a))^2}.
+$$
+其中 $k=n=0$ 给刚体平移；其余是沿板水平剪切支。前章的行列式只含 $U,W$ 以及由 $\sigma_{xz},\sigma_{zz}$ 约束的平面应变振动，这个第三分量本来就不在其中。
+
+</div>
+
+## 第四十一章
+
+[返回第四十一章](41_lamb_long_wave_extensional_and_flexural_corrections.md#习题)
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$s=0$ 时 $P=Q=-t$。两式第一项均为 $-4t^2 C(-t)S(-t)$，第二项均为 $4t^2 C(-t)S(-t)$，恒为零。对于实际位移，对静力平衡 $\nabla\cdot\sigma=0$ 乘共轭位移积分。两自由面的牵引为零，$2\pi/|k|$ 的周期两边的边界项互消，故 $\int \sigma:\overline{\epsilon}=0$。由 $\mu>0,\ 3\lambda+2\mu>0$，三维弹性二次式严格正定，限制在平面应变仍正定，所以 $\epsilon=0$。$\epsilon_{xx}=ikU=0$ 先给 $U=0$，$\epsilon_{xz}=(U'+ikW)/2=0$ 再给 $W=0$。$k=0$ 则 $U',W'$ 都为零，允许任意常 $U$ 和常 $W$，是两个刚体平移。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$\gamma=1/2$ 对应 $\lambda=0$。代 $s=2t$ 得 $P=0$ 和 $s-2t=0$，故 $\mathcal D_S(t,2t)=0$。物理频率为 $\omega=\sqrt2 c_T|k|$。取 $U$ 为非零常振幅、$W=0$，则只有 $\epsilon_{xx}=ikU$ 可非零，$\sigma_{xz}=\sigma_{zz}=0$（第二式使用 $\lambda=0$），$\sigma_{xx}=2\mu ikU$。第一动量式给 $-\rho\omega^2 U=ik\sigma_{xx}=-2\mu k^2U$，而第二式两边都为零。它不只在小 $k$ 处是近似。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+用 $C=1-z/2+z^2/24+O(z^3)$、$S=1-z/6+z^2/120+O(z^3)$ 得
+$$
+ CS'=-\tfrac16+\tfrac1{10}z+O(z^2),\qquad
+ SC'=-\tfrac12+\tfrac16 z+O(z^2).
+$$
+差为 $1/3-z/15+O(z^2)$。在 $\mathcal D_A$ 的第一项，三次中的 $ts^2$ 系数来自 $4tQ(-P/2-Q/6)$，为 $-2\gamma-2/3$。第二项来自 $(s-2t)^2(-P/6-Q/2)$，为 $8/3+2\gamma/3$；相加得 $2-4\gamma/3$。因此 $F_A(t,0)=-b t^2(1+t/5+O(t^2))$，其中 $b=4(1-\gamma)/3$。以 (41.4) 令 $F_A=0$，
+$$
+ s_A=b t^2\big[1+(\tfrac15-2+\tfrac{4\gamma}3)t+O(t^2)\big],
+$$
+即 $t^3$ 系数为 $-b(9/5-4\gamma/3)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+记 $B=9/5-4\gamma/3>0$、$A=\sqrt{D/(\rho d)}$。对 $k>0$，反对称支平方根为 $\omega_A=A k^2[1-(B/2)(ka)^2+O((ka)^4)]$，故
+$$
+ v_{\mathrm p}=Ak[1-\tfrac12 B(ka)^2+O((ka)^4)],\qquad
+ v_{\mathrm g}=2Ak[1-B(ka)^2+O((ka)^4)].
+$$
+取比得到 $2-B(ka)^2+O((ka)^4)$，在 $k>0$ 而 $ka$ 足够小时低于 $2$。命题 41.1 给 $s_A(t)/t^2$ 的解析性和正的常数项，所以正平方根也解析；以上逐项微分并非对任意 $O$ 余项直接求导。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+由 (41.5)，$L_A=L_Sd^2/12$，所以 $d=\sqrt{12L_A/L_S}$、$a=d/2$。若测得次项为 $Jk^2$，则 $J=-(9/5-4\gamma/3)a^2$，所以
+$$
+ \gamma=\frac34\left(\frac95+\frac{J}{a^2}\right),\qquad
+ \frac{\mu}{\rho}=\frac{L_S}{4(1-\gamma)},\qquad
+ \frac{\lambda}{\rho}=\left(\frac1\gamma-2\right)\frac{\mu}{\rho}.
+$$
+这些可同时检验测量是否与材料范围 $0<\gamma<3/4$ 相容。若同时把 $\lambda,\mu,\rho$ 乘以同一个正常数，全部上述数值都不动，所以不能用这组运动数据把三个常数分别测出来；还要独立的密度或模量测量。
+
+</div>

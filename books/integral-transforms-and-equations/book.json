@@ -179,6 +179,16 @@
       "title": "第三十三章　分数 Volterra 方程的正预解核与强迫响应"
     },
     {
+      "id": "inverse-stable-clock-and-laplace-mixture",
+      "file": "34_inverse_stable_clock_and_laplace_mixture.md",
+      "title": "第三十四章　用一个走走停停的时钟，怎样解释分数阶衰减"
+    },
+    {
+      "id": "fractional-heat-kernel-mass-scaling-and-memory",
+      "file": "35_fractional_heat_kernel_mass_scaling_and_memory.md",
+      "title": "第三十五章　分数热核守恒，但为什么不能把两段时间各自扩散再相接"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

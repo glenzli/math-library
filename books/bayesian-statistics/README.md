@@ -54,6 +54,20 @@
 44. [替代先验在零点消失，为什么会改变模型证据的幂次](44_nonlocal_prior_order_and_bayes_factor_asymptotics.md)
 45. [有限错设模型的后验集中与 KL 距离](45_finite_misspecified_bayes_model_kl_concentration.md)
 46. [等 KL 模型之间的随机后验选择](46_equal_kl_models_and_random_posterior_selection.md)
+47. [凸包预测的对数风险与验证堆叠](47_predictive_stacking_convex_hull_and_validation.md)
+48. [混合权重的贝叶斯预测、累计比较与内点积分](48_bayesian_simplex_predictive_regret_and_laplace.md)
+49. [只有模拟器没有似然表，拒绝抽样到底近似了哪一个后验](49_abc_rejection_and_exact_noisy_summary_models.md)
+50. [容忍度越小越接近后验，为什么不能直接缩到零](50_abc_smoothing_bias_acceptance_and_simulation_budget.md)
+51. [第五十一章　均值是参数的平方时，后验为什么不按平方根样本量收缩](51_square_mean_singular_posterior_and_quartic_evidence.md)
+52. [第五十二章　两个参数只通过乘积出现，证据为何又多一个对数](52_product_mean_logarithmic_evidence_and_factor_scale_allocation.md)
+53. [第五十三章　平均分布函数与平均分位数，为什么不是同一次决策](53_predictive_cdf_mixture_and_wasserstein_bayes_act.md)
+54. [第五十四章　高斯重心的带子很整齐，为什么可能漏掉未来观测](54_gaussian_barycenters_and_predictive_interval_calibration.md)
+55. [第五十五章　无限高斯序列先验：后验为何缩成一团](55_infinite_gaussian_sequence_prior_and_contraction.md)
+56. [第五十六章　报告一个线性读数：可信区间为什么也会漏掉真值](56_gaussian_linear_functional_credible_interval_bias.md)
+57. [第五十七章　不重复抽样，只给已见记录换权重：贝叶斯自助法](57_bayesian_bootstrap_dirichlet_weights_and_small_prior_mass.md)
+58. [第五十八章　贝叶斯自助什么时候能校准均值，什么时候会完全错过稀有事件](58_bayesian_bootstrap_mean_calibration_and_rare_events.md)
+59. [给一整条分布安排先验：每次二分只更新一个比例](59_dyadic_polya_tree_conjugacy_and_weak_consistency.md)
+60. [平均是均匀的，单次抽到的分布却可能没有密度](60_polya_tree_density_and_singularity_threshold.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -96,3 +110,17 @@
 第四十三章在正态点原假设中推出Bayes因子分数矩、原假设精确尾部及中间信号检测边界。第四十四章由先验零点消失阶推导局部证据幂次、二次矩先验精确因子和相应中间效应边界。
 
 第四十五章证明有限错设候选的KL后验赔率、指数集中和Hoeffding证书，以及模型平均顺序预测的确定后悔界。第四十六章以CLT/重对数律刻画等KL双候选随机端点、多候选高斯赢家、局部差异与预测风险。
+
+第四十七章区分固定模型选择与预测凸包上的风险最小化，证明堆叠权重条件、验证风险界和留出预测扰动控制。第四十八章给混合权重设置先验，推导逐步预测的有限样本累计界、错设集中与内点积分首项，并与边界直接计算对照。
+
+第四十九章区分拒绝模拟的接受分布、带噪摘要的精确后验与摘要的信息损失；第五十章用球平均的平滑性、接受量及有限预算的均方风险推导容忍度选择。
+
+第五十一章从平方均值模型的精确似然换元推导四次后验形状及证据惩罚。第五十二章计算乘积均值的零点对数诱导密度，证明证据的对数修正、可识别乘积的正态后验与因子尺度分摊。
+
+第五十三章区分合乎预测评分的后验混合与平方 Wasserstein 重心，用分位数证明两类决策；第五十四章计算高斯位置尺度的方差差异、预测区间覆盖和额外 CRPS 损失。
+
+第五十五章把无限高斯序列先验的后验风险拆为偏差、中心方差与后验散布；第五十六章用正态线性泛函的精确覆盖公式，分离区间宽度和中心偏差，并给出光滑度阈值与固定真值反例。
+
+第五十七章以小浓度 Dirichlet 后验和总变差耦合导出贝叶斯自助，并与普通自助比较均值散布。第五十八章证明条件均值正态与频率覆盖，给未观察稀有事件在局部尺度上的退化反例。
+
+第五十九章构造二分 Pólya 树，用逐节点条件比例证明精确共轭和任意固定真实分布下的弱后验一致性。第六十章用平方范数与平方根亲和度给出对称树的平方可积密度／奇异性分界，并量化截断误差。

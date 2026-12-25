@@ -194,6 +194,46 @@
       "title": "第三十六章　成对距离尺度何时爆炸或塌缩，为什么四分位点特别稳健"
     },
     {
+      "id": "replacement-uniform-cdf-and-quantile-bands",
+      "file": "37_replacement_uniform_cdf_and_quantile_bands.md",
+      "title": "第三十七章　坏读数不知在哪，整条分布仍能圈出多宽"
+    },
+    {
+      "id": "trimmed-transport-estimation-under-replacements",
+      "file": "38_trimmed_transport_estimation_under_replacements.md",
+      "title": "第三十八章　分布带对远处坏点稳健，运输距离为什么还要截断"
+    },
+    {
+      "id": "halfspace-depth-regions-and-finite-centerpoints",
+      "file": "39_halfspace_depth_regions_and_finite_centerpoints.md",
+      "title": "第三十九章　点云没有一条天然排序，怎样定义一个多元中间点"
+    },
+    {
+      "id": "halfspace-depth-replacement-and-directional-approximation",
+      "file": "40_halfspace_depth_replacement_and_directional_approximation.md",
+      "title": "第四十章　少数记录被换掉时，半空间中位数会不会跟着跑"
+    },
+    {
+      "id": "minimum-covariance-determinant-breakdown",
+      "file": "41_minimum_covariance_determinant_breakdown.md",
+      "title": "第四十一章　只看一团最紧的点，协方差能承受多少替换"
+    },
+    {
+      "id": "mcd-concentration-steps-and-gaussian-trimming-scale",
+      "file": "42_mcd_concentration_steps_and_gaussian_trimming_scale.md",
+      "title": "第四十二章　椭圆一步比一步紧，为什么还可能选错一团点"
+    },
+    {
+      "id": "spatial-sign-covariance-and-elliptical-shape-inversion",
+      "file": "43_spatial_sign_covariance_and_elliptical_shape_inversion.md",
+      "title": "第四十三章　只留下每个点的方向，还能认出椭圆的形状吗"
+    },
+    {
+      "id": "spatial-sign-pca-under-replacement-and-center-error",
+      "file": "44_spatial_sign_pca_under_replacement_and_center_error.md",
+      "title": "第四十四章　不让一个极远的点拽走主轴"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

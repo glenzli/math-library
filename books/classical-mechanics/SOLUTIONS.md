@@ -1596,3 +1596,343 @@ $$
 **解。** 由 $\zeta=r\sin t+\mathrm i r\cos t=\mathrm i r e^{-\mathrm i t}$，连续辐角从 $\pi/2$ 走到 $\pi/2-2\pi$，即在复平面转了一个负圈。分支对数改变量为 $-2\pi\mathrm i$，因此 (28.4) 中的实部变化为 $\operatorname{Re}(2\pi\mathrm i\zeta)=-2\pi j$。除以 $2\pi$ 后，作用量的整数偏移是 $-j$，与底图逆时针而同调圈变为 $\beta-\alpha$ 的约定相符。
 
 </div>
+
+## 第二十九章
+
+[返回第二十九章习题](29_linear_foucault_pendulum_and_rotating_ellipse.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1 解。** $\sin(\pm\pi/6)=\pm1/2$，所以转速 $-f$ 分别为 $-\Omega_E/2$ 和 $\Omega_E/2$，符号相反。带方向的参考线要转满 $2\pi$ 才回到相同方向，所需 $4\pi/\Omega_E$；若只跟踪无向直线，则一半时间已相同。赤道 $f=0$，该理想水平模型没有进动，不能给它一项有限的返转周期。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2 解。** $w=e^{ift}z$ 给 $w_0=A,w'_0=ifA$。因此 $w=A\cos\nu t+iAf\sin\nu t/\nu$，半轴是 $A$ 与 $A|f|/\nu$，比值 $|f|/\nu$。非零 $f$ 使短轴非零，虽然常见系统中这个比很小。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3 解。** 取 $z'_0=-ifA$（在此初点只有 $y$ 向速度），使 $w'_0=z'_0+ifA=0$。于是 $w=A\cos\nu t$，回到地板得 $z=Ae^{-ift}\cos\nu t$。摆锤的位置在每一刻落在方位 $-ft$ 的线，但该初始速度不是完全静止释放。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4 解。** $\nu>|f|$，所以 $e^{i(\nu-f)t}$ 与 $e^{-i(\nu+f)t}$ 给相反绕向、正频率大小分别为 $\nu-f$ 与 $\nu+f$。后者减前者是 $2f$，只取大小时为 $2|f|$。只有一个圆模时半径不变且没有长轴，无从定义一个转动的摆线；慢转轴是两种快运动组合后的性质。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5 解。** 令 $E=(|\dot q|^2+\omega_0^2|q|^2)/2$。由方程，
+$$
+ \dot E=\dot q^{\mathsf T}(\ddot q+\omega_0^2q)
+       =-2f\,\dot q^{\mathsf T}J\dot q=0 .
+$$
+$J$ 反对称，故最后配对恒为零；但 $J\dot q$ 当速度非零时不是零向量，它可以改变速度的方向，不改变这份能量账。
+
+</div>
+
+## 第三十章
+
+[返回第三十章习题](30_foucault_anisotropic_frequency_splitting_and_polarization.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1 解。** 一阶导数乘 $-i\omega$，第一式的 $-2f\dot y$ 成为 $+2if\omega Y$，第二式的 $+2f\dot x$ 成为 $-2if\omega X$。两非对角元乘积为 $4f^2\omega^2$，按行列式要减去它。令 $u=\omega^2$，便得
+$$
+ u^2-(\omega_x^2+\omega_y^2+4f^2)u+\omega_x^2\omega_y^2=0.
+$$
+这是 (30.3) 的二次方程，速度项的平方与刚度平方出现在中间系数。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2 解。** 当 $f=0$，两方程独立，所以正频率为 $\omega_x,\omega_y$，模态分别在各自主轴上作直线振动。式 (30.4) 也给它们的差按大小为 $|\omega_x-\omega_y|$。这一差不需要任何 Coriolis 力就能存在。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3 解。** (30.4) 给 $4f^2=d^2-b^2$，故 $|f|=\frac12\sqrt{d^2-b^2}$。若 $b$ 未知，仅有 $0\le |f|\le d/2$；例如 $b=0$ 可由转动产生整份频差，$b=d$ 则可全由刚度差产生。即使知道 $b$，这一读数也给不出 $f$ 的符号。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4 解。** $D=F>0$ 时，$\sqrt{D^2+F^2}=\sqrt2F$，故 $R_+\to1-\sqrt2$、$R_-\to1+\sqrt2$。符号相反，仍是反方向绕；但绝对值一个小于一、另一个大于一，都不是圆。这是刚度差和速度耦合留下的可分辨极化差。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5 解。** 正频率公式 (30.3) 只含 $f^2,f^4$，所以 $f$ 取反不动频率。极化比 (30.5) 的分母线性含 $f$，因此每一模的 $R_\pm$ 同时反号，半轴长度比例保留但有向绕行反转。在 $f=0$ 时此比值公式不使用；题意所说取反和方向改变适用于非零的 $f$。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 设置 $H=0$，得 $p=\pm q\sqrt{1-q^2/2}$，其中 $0\le q\le\sqrt2$。最大位移是 $q=\sqrt2$，此处速度为零。在 (31.2) 中，$t<0$ 有 $\tanh t<0$，故 $p_h>0$，位移从零增加到折返点；$t>0$ 有 $p_h<0$，位移逐渐减回零。由于 $q_h$ 在两段分别严格单调，完整覆盖两支。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 左环由 $(q_h,p_h)$ 同时变号得到。阻尼积分用的是 $p_h^2$，没有变化；外力积分只含一次 $p_h$，因此变号。故左环的函数是 $M_-(t_0)=-4d/3-A\sin(\omega t_0)$，可视为右环相位平移半周期，临界幅值仍由 $A=4d/3$ 决定。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** 因 $dq_h/dt=p_h$，$\int p_h^2dt=\int p_h\,dq_h$。外去一段积分为 $\int_0^{\sqrt2}q\sqrt{1-q^2/2}\,dq$；返程的 $p_h$ 与 $dq_h$ 都为负，贡献相同。令 $s=1-q^2/2$，两段之和为 $2\int_0^1 s^{1/2}ds=4/3$，与双曲函数积分一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 临界幅值是
+$$
+ g_{\rm cr}(\omega)=\frac{4d}{3\sqrt2\pi}\frac{\cosh(\pi\omega/2)}{\omega}.
+$$
+对它的对数求导得 $(\pi/2)\tanh(\pi\omega/2)-1/\omega$。设 $x=\pi\omega/2$，驻点条件就是 $x\tanh x=1$；左边从零严格升到无穷，唯一正解。靠近零频时 $g_{\rm cr}$ 如常数除以 $\omega$ 发散；趋向高频时如常数乘 $e^{\pi\omega/2}/\omega$ 发散，因此唯一驻点为全局最小。这里比较的是一阶条件，不是对有限扰动的精确阈值测绘。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** 令 $r=4d/(3A)\in(0,1)$。零点相位 $\theta=\omega t_0$ 在一周期内得到 $\theta_1=\arcsin r$、$\theta_2=\pi-\arcsin r$。因为 $M'=A\omega\cos\theta$，在两点处的绝对值同为 $\omega\sqrt{A^2-(4d/3)^2}>0$。在 $A=4d/3$ 时两点合并到 $\pi/2$，导数为零且二阶导严格负，成为切触。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** 把时钟原点固定在驱动余弦的峰值，代入后比较一阶项得 $q_1''-q_1=g\cos(\omega t)$；立方弹力从三阶起，阻尼因另有 $\varepsilon$ 也不出现在一阶式。齐次解 $c_1e^t+c_2e^{-t}$ 不能取非零周期形式，故唯一周期解是
+$$
+ q_1(t)=-\frac{g}{1+\omega^2}\cos(\omega t),\qquad
+ p_1(t)=\frac{g\omega}{1+\omega^2}\sin(\omega t).
+$$
+对于非零驱动，靠近鞍点的有界参考本身随相位摆动，不应一直用旧原点作参考来积半无限时间的真实功率。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** 在无扰动折返点，$H_q=-q+q^3=\sqrt2$，$\dot p=q-q^3=-\sqrt2$。第二个非零值意味着轨道穿过而非相切于 $p=0$，因此可跟踪附近的截面交点；第一个非零值意味着截面上 $q\mapsto H(q,0)$ 局部单调可逆，能量相等就是同一个截面位置，能量差的一阶导数也可检测相交曲线的斜率差。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 令 $B^u(t)=H(z^u(t))-H(\Gamma(t+t_0))$，$B^s$ 同理。两者导数都是 $\varepsilon$ 乘对应的 $G$ 差。因 $B^u(-\infty)=0$，有 $B^u(0)=\varepsilon \int_{-\infty}^0(G_u-G_\Gamma)\,dt$；因 $B^s(\infty)=0$，有 $B^s(0)=-\varepsilon\int_0^\infty(G_s-G_\Gamma)\,dt$。截面差是 $B^u(0)-B^s(0)$，这里的减号与稳定半轨道那一项的负号相消，故两个积分都带正号。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 速度场为 $(p,q-q^3-\varepsilon d p+\varepsilon g\cos(\omega t))$，散度为 $\partial_q p+\partial_p(q-q^3-\varepsilon d p+\varepsilon g\cos(\omega t))=-\varepsilon d$。由变分系统行列式的 Liouville 公式，一周期 $\mathcal T$ 的映射导数行列式为 $e^{-\varepsilon d\mathcal T}<1$，所以小面积元收缩。横截同宿定理给的是局部不变集及其符号动力学，不要求此集覆盖一个保持面积的开放区域。耗散映射也可一向扩张得足以产生拉伸，同时另一向收缩得更强。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 阈值时 $M$ 在相位 $t_*$ 处取局部严格最大值零，且 $M''(t_*)<0$。那么 $M-\varepsilon$ 在该邻域始终为负，无零点。$M+\varepsilon$ 在中心为正，固定小邻域两端仍为负，两侧导数分别严格正、严格负，故有两个简单零点。两族都同样 $C^1$ 趋于 $M$，所以仅有一阶切触并不决定真正分裂函数的交点。
+
+</div>
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** $q_0=\pi/2$ 时 $\sin q_0=1$，因此 $p_0=\dot q_0-\gamma\sin\tau_0$。初相 $0$ 给 $p_0=0$，初相 $\pi/2$ 给 $p_0=-\gamma$；平均系统中 $\dot{\bar q}_0=\bar p_0$，所以其初始角速度分别为 $0,-\gamma$。若第二种初相也想给 $p_0=0$，须把真实 $\dot q_0$ 改为 $\gamma$。这不是改重力势，而是让同一个慢初值配合不同的即时快运动。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** 同样的拉氏量给 $p=\dot q-\gamma s(\tau)\sin q$，Hamilton 函数是 $\tfrac12[p+\gamma s(\tau)\sin q]^2-c\cos q$。因 $\langle s\rangle=0$，交叉项在平均后消去；平均势为 $-c\cos q+\tfrac12\gamma^2\langle s^2\rangle\sin^2 q$。倒立曲率为 $-c+\gamma^2\langle s^2\rangle$，故条件 $\gamma^2\langle s^2\rangle>c$。窄脉冲和宽波的最高速度即使一样，一个周期内快速度平方的累积也可明显不同；平均势取的是后者。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** 写极大点为 $\pi\pm x$，$\cos x=c/(c+\delta)=1-\delta/c+O(\delta^2)$，故 $x\sim\sqrt{2\delta/c}$。求导有 $\bar U''=\cos q(c+B\cos q)-B\sin^2q$，在极大点化为 $-B(1-c^2/B^2)=-2\delta+O(\delta^2)$。势垒为 $\delta^2/[2(c+\delta)]\sim\delta^2/(2c)$。角宽按平方根、曲率按一次、势垒按二次变化，不能把三种尺度混为一谈。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** 初相只平移快参数，向量场的周期平均不变。定理 33.2 的积分原函数仍有同一上界，两条轨迹都以 $O_T(\varepsilon)$ 逼近从共同正则初值出发的唯一平均轨迹，故用三角不等式得到所求。若取共同 $q_0=\pi/2,p_0=0$，初相 $0$ 给 $\dot q_0=0$，初相 $\pi/2$ 给 $\dot q_0=\gamma$，二者差 $\gamma$ 与 $\varepsilon$ 无关。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** $\bar U(\pi+x)=c\cos x+(c/2)\sin^2 x$。展开后常数是 $c$，二次项 $-cx^2/2+cx^2/2=0$，四次项 $cx^4/24-cx^4/6=-cx^4/8$，所以是四阶平顶。这个结论属于平均系统的非线性势能；实际线性方程需看每一快周期的单周期矩阵，平均的一阶曲率抵消后，遗漏的小量会决定长期是否增长。
+
+</div>
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** 对二阶矩阵有 $\det(M-I)=\det M-\operatorname{tr}M+1$。当 $\det M=1$ 时，$\operatorname{tr}M=2-\det(M-I)$。由 $M-I=T(A+O(T))$，其行列式为 $T^2\det A+O(T^3)$，立即得到公式。若不保证行列式，取 $M(T)=(1+T^2)I$，则 $A=0$ 但迹为 $2+2T^2$。所以正是体积保持把未知的二阶迹约束住。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** 写归一化的周期特征函数 $1+\delta x_1+O(\delta^2)$、$\langle x_1\rangle=0$。一阶平均给 $\lambda_0'(0)=-\langle v\rangle=0$，其余部分为 $-x_1''=v$。二阶将方程对一个周期积分得系数 $-\langle vx_1\rangle=-\sum_{n\ne0}|v_n|^2/n^2$，其中 $(x_1)_n=v_n/n^2$。对 $v=\cos\tau+\kappa\cos2\tau$，平方和为 $1/2+\kappa^2/8$，故 $\lambda_0=-(1/2+\kappa^2/8)\delta^2+O(\delta^3)$。取零均值原函数 $s=\sin\tau+(\kappa/2)\sin2\tau$，正好 $\langle s^2\rangle=1/2+\kappa^2/8$。若 $\dot Y/\ell=-\gamma s$，向上谱判据的二阶号即由 $\gamma^2\langle s^2\rangle-c$ 决定，核对上一章。对一般 $v$ 不一定有半周期反号，不能直接声称三次项总消失。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** (34.3) 改写为 $x_{\tau\tau}+(\lambda+\delta\cos\tau)x=0$。令 $\tau=2z$，有 $x_{\tau\tau}=x_{zz}/4$，故 $a=4\lambda$，$q_{\rm m}=-2\delta$。于是
+$a_0(-2\delta)/4=-(4\delta^2)/(8)+(7\cdot16\delta^4)/(128\cdot4)+O(\delta^6)=-\delta^2/2+7\delta^4/32+O(\delta^6)$。原来的 $7/128$ 是以 $q_{\rm m}$ 为自变量、以 $a$ 为谱值的系数；两尺度都换过来以后才能代入阈值关系。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** 在 $\gamma^2=2c$，$\lambda-\lambda_0=-7\gamma^4\varepsilon^4/32+O(\varepsilon^6)$。由 $\Delta(\lambda_0,\delta)=2$ 及中值定理，
+$\Delta-2=4\pi^2(7\gamma^4/32)\varepsilon^4+o(\varepsilon^4)$。写 $\Delta=2\cosh(2\pi\varepsilon\,\nu)$，其中 $\nu$ 是单位物理时间增长指数。用 $2\cosh y=2+y^2+O(y^4)$ 得 $\nu=\sqrt{7/32}\,\gamma^2\varepsilon+o(\varepsilon)$。它趋零，显著增长要观察约 $\varepsilon^{-1}$ 的物理时间；固定时长的平均误差界不覆盖这个增长尺度。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** 由 (34.5) 开平方，
+$\gamma_c(\varepsilon)=\sqrt{2c}[1+(7/16)c\varepsilon^2+O(\varepsilon^4)]$。所以
+$a_c(\Omega)=\frac{\sqrt{2g\ell}}{\Omega}[1+\frac{7g}{16\ell\Omega^2}+O(\Omega^{-4})]$。阈值的支点速度幅度 $\Omega a_c$ 趋于 $\sqrt{2g\ell}$，而位移幅度趋零，首项按 $\Omega^{-1}$ 变化。两者不同，正是高频、小位移且有限快速度的设定。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由 (35.2)，
+$$
+ W(U)=\frac{T_0}{\pi\sqrt{2m}}\int_0^U(U-E)^{-1/2}\,dE
+ =\frac{2T_0}{\pi\sqrt{2m}}\sqrt U .
+$$
+偶对称使 $x_\pm(U)=\pm W(U)/2$。解 $|x|=T_0\sqrt U/(\pi\sqrt{2m})$ 得
+$$
+ V(x)=\frac{2m\pi^2}{T_0^2}x^2=\frac\kappa2x^2,\qquad
+ \kappa=\frac{4\pi^2m}{T_0^2}.
+$$
+这就是频率 $2\pi/T_0$ 的普通谐振子。若事先不知道偶对称性，不能从同一宽度唯一得到这条势。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+将周期代入 (35.2)，并用
+$$
+ \int_0^U (U-E)^{-1/2}\,dE=2\sqrt U,\qquad
+ \int_0^U E(U-E)^{-1/2}\,dE=\frac43U^{3/2},
+$$
+得到 $W(U)=(2T_0/(\pi\sqrt{2m}))\sqrt U(1+2\lambda U/3)$。它的导数为 $T_0( U^{-1/2}+2\lambda\sqrt U)/(\pi\sqrt{2m})>0$。对偶势，取正负参数 $s=\operatorname{sgn}(x)\sqrt U$，可写
+$$
+ x=\frac{T_0}{\pi\sqrt{2m}}\left(s+\frac{2\lambda}{3}s^3\right),\qquad
+ V(x)=s^2.
+$$
+$x(s)$ 的导数处处正，尤其在零点非零，故其逆在零点解析，$V$ 也光滑、有非退化最小值。最后把刚求出的 $W'$ 代回 (35.1)，用 $\int_0^E v^{1/2}(E-v)^{-1/2}\,dv=\pi E/2$ 和对应的 $\pi$ 常数积分，确实得到 $T_0(1+\lambda E)$，不是仅从待求势假定了这个周期。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+令 $s_U=\sqrt{2U/\kappa}$。由 (35.5)，
+$$
+ x_\pm(U)=\pm s_U+\delta(\sqrt{d^2+s_U^2}-d),\qquad
+ S(U)=\delta(\sqrt{d^2+s_U^2}-d).
+$$
+$X_{-\delta}(s)=-X_\delta(-s)$，所以其逆满足 $X_{-\delta}^{-1}(x)=-X_\delta^{-1}(-x)$，平方后得到 $V_{-\delta}(x)=V_\delta(-x)$。当 $\delta\ne0$，对于每个 $U>0$ 的中点 $S(U)$ 都不是零，且符号随 $\delta$ 改变，两势不同。如果允许常数位置平移，但要求平移后的唯一最低点仍为零，则平移常数只能是零，不能把这两势变成同一个势。它们的周期仍相同，因为中点的变化完全没有进入宽度。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$X'(s)=1+2cs$，所以在整个开对称区间 $(-a,a)$ 内严格正当且仅当 $2|c|a\le1$：等号时只在某个未包含的端点导数为零，若希望在闭区间内也有正导数则需要严格小于。取这样的区间，$X$ 具有光滑逆，将势定义为 $V(X(s))=\kappa s^2/2$。这给出局部势阱，转折位置的能量范围为 $0<U<\kappa a^2/2$，并且 $X(s)-X(-s)=2s$，由定理 35.3 其周期恒为 $2\pi/\omega$。当 $c\ne0$ 时，$1+2cs$ 在全实轴上必然改变符号，故 $X$ 不能扩张为全实轴的单调逆坐标；要获得全局等时势必须另选剪切函数，如例 35.4。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+从正向运动的 $p=+\sqrt{2m(E-V)}$ 与反向运动的 $p=-\sqrt{2m(E-V)}$ 同时贡献正积分，可得
+$$
+ I(E)=\frac{\sqrt{2m}}{\pi}\int_{x_-(E)}^{x_+(E)}
+        \sqrt{E-V(x)}\,dx
+ =\frac{\sqrt{2m}}{\pi}\int_0^E \sqrt{E-v}\,W'(v)\,dv.
+$$
+第二式在两个转折分支各自换元获得，积分有限。若两势的周期函数相同，(35.2) 给出它们的宽度函数相同，并且宽度在正能量区间可微，故宽度导数也相同；代入上式即得作用量相同。也可通过将 $\sqrt{E-v}=\int_v^E( z-v)^{-1/2}dz/2$ 代入并交换积分，得到 $I(E)=\int_0^E T(z)\,dz/(2\pi)$，更直接地说明它们的周期与零能量作用量一旦相同，完整的作用量函数相同。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+取 $\alpha=0$，由 (36.4) 有 $D=-3\beta/(8\kappa)$，因此
+$$
+ T(E)=\frac{2\pi}{\omega}\left(1-\frac{3\beta}{8\kappa}\mathfrak a^2+O(\mathfrak a^4)\right)
+ =\frac{2\pi}{\omega}\left(1-\frac{3\beta E}{4\kappa^2}+O(E^2)\right)
+$$
+和
+$$
+ \Omega(E)=\omega\left(1+\frac{3\beta}{8\kappa}\mathfrak a^2+O(\mathfrak a^4)\right)
+ =\omega\left(1+\frac{3\beta E}{4\kappa^2}+O(E^2)\right).
+$$
+故对充分小的正能量，$\beta>0$ 时周期短、频率高于线性振子，$\beta<0$ 则反过来。负四次项的势在极远位置可能不再上升，本结论只使用零点附近的局部势阱，不能延伸到越过势阱的能量。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+由 $5\alpha^2/(12\kappa^2)=3\beta/(8\kappa)$，得到 $\beta=10\alpha^2/(9\kappa)$。对 $X(s)=s+c s^2$，令 $s(x)=x+p x^2+q x^3+O(x^4)$ 代回 $x=s+c s^2$，得到 $p=-c,q=2c^2$。所以
+$$
+ V(x)=\frac\kappa2s(x)^2=\frac\kappa2x^2-\kappa c x^3
+                       +\frac{5\kappa c^2}{2}x^4+O(x^5).
+$$
+比较 (36.3) 的规范，$\alpha=-3\kappa c,\ \beta=10\kappa c^2=10\alpha^2/(9\kappa)$。这个局部剪切具有恒定周期，所以它当然满足首阶抵消条件。一般只知道该三次、四次系数关系，并不能保证五次以上的各项仍形成等时剪切。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+此时 $s(x)=x\sqrt{1+\gamma x^4/(3\kappa)}=x+\gamma x^5/(6\kappa)+O(x^9)$，反解为 $X(s)=s-\gamma s^5/(6\kappa)+O(s^9)$（可将此候选代回验证到八阶）。所以 $c_3=0$、$c_5=-\gamma/(6\kappa)$。代入命题 36.1 的 $j=2$ 项得到
+$$
+ \frac{T(E)}{2\pi/\omega}
+ =1+5\left(-\frac{\gamma}{6\kappa}\right)\frac{\binom42}{4^2}\mathfrak a^4
+   +O(\mathfrak a^8)
+ =1-\frac{5\gamma}{16\kappa}\mathfrak a^4+O(\mathfrak a^8).
+$$
+没有三次逆坐标系数，故没有 $\mathfrak a^2$ 修正。此势对应 $\alpha=\beta=0$，与定理 36.2 的零首阶频移一致；但 $\gamma\ne0$ 时仍然不等时。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+在足够小的区间，两个 $X$ 都满足 $X'>0$ 且在零点导数为 $1$，所以势具有解析非退化最小点。对 $X(s)=s+c s^{2j+1}$，(36.2) 只保留常数及第 $j$ 项，精确得到
+$$
+ T(E)=\frac{2\pi}{\omega}\left[1+(2j+1)c\frac{\binom{2j}{j}}{4^j}
+          \mathfrak a^{2j}\right].
+$$
+在 $c\ne0$ 时，周期显然随能量改变，尽管第 $j$ 阶以前的全部修正都为零。对 $X(s)=s+c s^{2j}$，新增项完全是偶函数，由定理 35.3 或 (36.2) 直接得周期恒为 $2\pi/\omega$。这种对比显示在逆坐标中，只有奇数阶系数进入周期，即使偶数阶剪切使原势曲线变得十分不对称。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+在 $\alpha=0,\beta>0$ 时，$D=-3\beta/(8\kappa)$。因此 (36.6) 为
+$$
+ E(I)=\omega I+\frac{3\beta}{8\kappa m}I^2+O(I^3),\qquad
+ \frac{dE}{dI}=\omega+\frac{3\beta}{4\kappa m}I+O(I^2).
+$$
+另一方面练习 36.1 已得 $\Omega(E)=\omega[1+3\beta E/(4\kappa^2)+O(E^2)]$。代入 $E=\omega I+O(I^2)$、$\omega^2=\kappa/m$ 后，得到的 $I$ 一次系数同为 $3\beta/(4\kappa m)$。若是精确等时势，则 $T(E)=2\pi/\omega$ 在其能量范围内恒定，由 (36.5) 直接积分 $I=E/\omega$。反函数 $E(I)=\omega I$ 精确成立，所有更高阶作用量系数都为零（而非仅二次系数消失）。
+
+</div>

@@ -43,6 +43,20 @@
 33. [熵损失下的协方差估计与三角收缩](33_entropy_loss_and_triangular_covariance_estimators.md)
 34. [只知道相互重叠的协方差子块，怎样补成一个完整高斯模型](34_gaussian_separator_conditional_independence_and_covariance_completion.md)
 35. [可分解高斯图为什么只需要计算局部团的似然](35_decomposable_gaussian_clique_tree_and_exact_mle.md)
+36. [第三十六章　同时估几个正态均值，为什么适当向零收反而更准](36_james_stein_gaussian_mean_and_positive_part.md)
+37. [第三十七章　不想把所有读数都往零拉，怎样只缩减一个方向组](37_affine_target_shrinkage_and_estimated_variance.md)
+38. [第三十八章　只知道各部分占比时，距离为什么要从比值定义](38_compositional_data_logratio_geometry_and_balances.md)
+39. [第三十九章　在对数比值空间里拟合正态，怎样换回比例的密度](39_logistic_normal_likelihood_and_multinomial_logratio_noise.md)
+40. [第四十章　从响应倒看特征，能不能找回真正用到的方向](40_sliced_inverse_regression_and_mean_subspace.md)
+41. [第四十一章　正负的作用互相抵消时，条件散布还能告诉我们什么](41_save_conditional_covariance_and_symmetric_signal.md)
+42. [第四十二章　两批数据均值和方差相同，还能怎样看出分布不同](42_euclidean_energy_distance_and_distribution_identification.md)
+43. [第四十三章　两列数据没有线性相关，还能怎样检验独立](43_distance_covariance_and_independence_permutations.md)
+44. [第四十四章　白化之后，怎样从第四累积量找回独立成分](44_independent_components_fourth_cumulant_contractions.md)
+45. [第四十五章　独立成分的特征值太接近时，样本误差会把方向转多远](45_independent_components_random_eigengaps_and_sampling_error.md)
+46. [第四十六章　同一时刻看不出来的成分，可以用多个滞后分开](46_lag_covariance_profiles_and_second_order_source_identification.md)
+47. [第四十七章　联合对角化的残差，能保证方向离真值多远](47_joint_diagonalization_residual_and_sample_whitening.md)
+48. [第四十八章　四指标积差在共同因子变弱时，为什么不再是普通的正态误差](48_tetrad_influence_factorization_and_diagonal_singularity.md)
+49. [第四十九章　共同因子随样本量变弱，正态和双指数极限之间如何过渡](49_weak_factor_tetrad_limits_and_nonuniform_calibration.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -75,3 +89,17 @@
 第三十二章由Schur补与高斯旋转证明逆Wishart固定方向的精确逆卡方枢轴、置信区间、无偏修正及两种矩门槛。第三十三章由Bartlett三角分解推导协方差熵损失的最佳标量和逐列三角改进、置换平均的凸性风险以及精度目标最优标量。
 
 第三十四章证明两高斯局部模型共享分隔组时的正定最大行列式补全、条件独立及精度拼接；第三十五章由运行交集团序列推导全局团/分隔集行列式和密度、精度显式公式及唯一高斯图最大似然估计。
+
+第三十六章由高斯分部积分证明 James–Stein 总风险、三维门槛及正部改进，并写出风险的无偏读数。第三十七章分出固定仿射目标的法向维数，计算独立方差估计需要的自由度修正，展示正态样本如何提供该独立性。
+
+第三十八章从归一化组成的对数比值推导等距坐标、子组成界和几何均值中心。第三十九章推导逻辑正态在比例坐标里的雅可比与极大似然，并用多项计数区分采样噪声和样本间实际组成差异。
+
+第四十章在高斯特征模型下证明分片逆回归的均值子空间与秩限制；第四十一章用 SAVE 恢复对称平方信号，并给出非高斯越界识别和前两阶条件矩共同失明的例子。
+
+第四十二章用欧氏距离的频率积分刻画两批分布是否相同。第四十三章用双重中心化距离识别独立，还原样本矩阵算法并给出处理并列的精确置换检验。
+
+第四十四章用白化和第四累积量的矩阵收缩识别独立成分，区分相同峰度与零峰度。第四十五章控制随机谱隙、样本矩估计误差和方向偏角，并解释多候选选择后的保证。
+
+第四十六章以多滞后相关轮廓识别混合成分，说明何时二阶矩能分开高斯源。第四十七章将非对角残差写成轮廓方差，控制方向与样本白化后的解混误差。
+
+第四十八章补足第29章未覆盖的弱锚点：单因子四指标积差的一阶影响因式分解与完全对角总体的二次 Laplace 极限。第四十九章计算随样本量缩小的因子载荷临界分布族，以两个非中心卡方的差和 Poisson 长度 Laplace 和解释对角阈值的邻域失准及二次极限。

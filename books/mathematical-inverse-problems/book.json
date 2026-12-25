@@ -129,6 +129,46 @@
       "title": "第二十三章　凸 Bregman 误差、源条件与稀疏支撑的定量稳定"
     },
     {
+      "id": "one-dimensional-tv-denoising-and-prefix-certificates",
+      "file": "24_one_dimensional_tv_denoising_and_prefix_certificates.md",
+      "title": "第二十四章　相邻温度读数有噪声，怎样抹去毛刺而不抹掉台阶"
+    },
+    {
+      "id": "taut-string-geometry-and-tv-comparison-principle",
+      "file": "25_taut_string_geometry_and_tv_comparison_principle.md",
+      "title": "第二十五章　把累计数据画成一条管，为什么里面最短的折线就是去噪结果"
+    },
+    {
+      "id": "krylov-least-squares-and-residual-orthogonal-polynomials",
+      "file": "26_krylov_least_squares_and_residual_orthogonal_polynomials.md",
+      "title": "第二十六章　用共轭梯度逐步消残差，实际选出了什么滤波多项式"
+    },
+    {
+      "id": "cgls-filter-roots-chebyshev-and-discrepancy-examples",
+      "file": "27_cgls_filter_roots_chebyshev_and_discrepancy_examples.md",
+      "title": "第二十七章　残差越小为什么不一定越接近真解，迭代停止保护了哪些谱点"
+    },
+    {
+      "id": "backward-heat-sobolev-logarithmic-minimax-constant",
+      "file": "28_backward_heat_sobolev_logarithmic_minimax_constant.md",
+      "title": "第二十八章　热扩散把初温细节抹掉后，测量精度究竟能换回多少"
+    },
+    {
+      "id": "intermediate-heat-recovery-holder-envelope-and-spectral-gaps",
+      "file": "29_intermediate_heat_recovery_holder_envelope_and_spectral_gaps.md",
+      "title": "第二十九章　只回看一半的扩散时间，为什么误差有幂律上界却没有统一的幂律等价"
+    },
+    {
+      "id": "radial-abel-projection-and-half-order-inversion",
+      "file": "30_radial_abel_projection_and_half_order_inversion.md",
+      "title": "第三十章　一张半径对称的投影，怎样还原每层圆环的密度"
+    },
+    {
+      "id": "abel-uniform-noise-regularization-and-sharp-holder-rate",
+      "file": "31_abel_uniform_noise_regularization_and_sharp_holder_rate.md",
+      "title": "第三十一章　有噪的 Abel 投影应当在多宽的范围上作差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -139,6 +139,36 @@
       "title": "第二十五章　E 最优设计的最小特征值、谱证书与二次回归"
     },
     {
+      "id": "two-period-crossover-randomization-and-drift",
+      "file": "26_two_period_crossover_randomization_and_drift.md",
+      "title": "第二十六章　同一个单位做两次实验，怎样消掉共同的时段漂移"
+    },
+    {
+      "id": "crossover-carryover-and-four-history-identification",
+      "file": "27_crossover_carryover_and_four_history_identification.md",
+      "title": "第二十七章　先做的处理留下痕迹时，怎样把残留与当期效应分开"
+    },
+    {
+      "id": "paired-design-variance-and-effect-heterogeneity",
+      "file": "28_paired_design_variance_and_effect_heterogeneity.md",
+      "title": "第二十八章　每对只抽一次，怎样估配对试验的抽签方差"
+    },
+    {
+      "id": "leave-pair-out-adjustment-and-covariance",
+      "file": "29_leave_pair_out_adjustment_and_covariance.md",
+      "title": "第二十九章　借别的配对调整基线，为什么不偏却可能更吵"
+    },
+    {
+      "id": "incomplete-block-information-and-effective-resistance",
+      "file": "30_incomplete_block_information_and_effective_resistance.md",
+      "title": "第三十章　区组装不下所有处理，怎样知道两个处理还能比较"
+    },
+    {
+      "id": "balanced-incomplete-blocks-and-pair-update-optimality",
+      "file": "31_balanced_incomplete_blocks_and_pair_update_optimality.md",
+      "title": "第三十一章　哪种不完全区组最公平：成对平衡与加一组时的取舍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

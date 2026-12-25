@@ -30,6 +30,15 @@
 21. [只改端点：半链局域谱的完整门槛](21_half_chain_boundary_shift_complete_bound_state_thresholds.md)
 22. [半链 Jacobi 局部谱矩与系数反演](22_jacobi_boundary_spectral_moments_and_reconstruction.md)
 23. [有限链 Gauss 求积与端点 Green 函数误差](23_finite_chain_gauss_quadrature_and_local_resolvent_error.md)
+24. [固定势链的平衡协方差与相关长度](24_pinned_harmonic_chain_thermal_correlations.md)
+25. [无固定势链的梯度与布朗桥](25_unpinned_chain_gradients_and_brownian_bridges.md)
+
+26. [只有两端接着热浴，为什么整条谐振链能形成稳态热流](26_boundary_langevin_chain_stationary_gaussian_heat_current.md)
+27. [把热流分到各个频率上，为什么把链条夹得更紧不一定传热更多](27_harmonic_heat_transmission_and_two_mass_bath_matching.md)
+28. [声学低频态密度与晶格色散修正](28_acoustic_density_low_frequency_and_lattice_correction.md)
+29. [量子声子热容、Debye 幂律和钉扎激活](29_quantized_phonon_heat_capacity_debye_and_pin_gap.md)
+30. [弹道声子热导：慢声子为什么也能给出同一个量子](30_quantum_phonon_landauer_heat_and_conductance_quanta.md)
+31. [改一颗质点的质量，和把它拴住，为什么是两种低温热导](31_mass_defect_pin_scattering_and_low_temperature_crossover.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -44,3 +53,9 @@
 第十八章用递推判定交替弹簧链的界面中隙模；第十九章算出有限端模的指数劈裂常数，并与闭隙的反比衰减比较。
 
 第二十二章由局部谱矩及正交多项式反演半链 Jacobi 系数；第二十三章证明主子矩阵截断的前 (2N-1) 阶矩精确性与 Gauss 求积、端点 Green 函数误差界。
+
+第二十六章给谐振链两端接 Langevin 热浴，证明平稳协方差存在并求稳态能流；第二十七章从因果响应求频率传输，核对单频单位界及双质点的最佳浴耦合。
+
+第二十八章用精确相位变换算低频态密度及首个离散修正；第二十九章把它转成量子声子的 Debye 热容及晶格修正，并比较固定间隙的激活和弱钉扎过渡。
+
+第三十章从方向计数推导弹道声子热导量子及带边激活；第三十一章精确解单点质量缺陷与钉扎，比较低温线性、立方和联合标度。

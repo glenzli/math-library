@@ -64,6 +64,12 @@
 48. [当分形测度真的具有 Fourier 衰减，几份分形相加何时产生平方可积密度甚至一个开区间](48_salem_convolution_sobolev_smoothing_and_sumset_thresholds.md)
 49. [把所有差向量只记长度，为什么球面平均 Fourier 强度能够证明距离集有正长度](49_radialized_distance_measures_spherical_fourier_and_product_salem.md)
 
+50. [坏投影不仅角平均很少，它们还能有多大的 Hausdorff 维数](50_exceptional_projection_directions_via_fourier_localization.md)
+51. [固定一个中心只量别人到它的距离，什么时候仍得到平方可积的距离密度](51_pinned_distance_l2_frostman_trace_and_dyadic_spheres.md)
+
+52. [Cantor 集的数字频率若永不收敛，为什么 Hausdorff 维数取决于振荡中最小的熵](52_cantor_oscillation_frequency_hausdorff_entropy_minimum.md)
+53. [频率振荡的 packing 维数为什么读出最大的熵，而 Baire 典型与概率典型为何完全不同](53_cantor_oscillation_packing_entropy_maximum_and_residuality.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -97,3 +103,7 @@
 第四十六、四十七章在完整b进区间随机保留下构造密度鞅，以条件集中、周期频率网格和sinc分解证明逐样本Salem衰减；精确平均Fourier强度及期望能量，并以共同小区间覆盖证明任何非零测度的临界能量发散。
 
 第四十八章用任意维 Gaussian–Riesz 能量恒等式证明卷积 Sobolev 平滑、Salem 多重和正体积与内点阈值并区分端点条件；第四十九章将差测度旋转平均后用 Plancherel 推出距离测度平方可积判据，再精确计算坐标乘积的球面 Gamma 积分，给出乘积 Salem 距离集正长度。
+
+第五十、五十一章用Frostman角度放射层与紧支撑Fourier局部化证明投影例外方向维数上界；再以频带迹估计和球面驻相衰减证明固定中心距离的局部L²及例外中心界，并明示临界未覆盖。
+
+第五十二、五十三章以数字频率稀有尺度覆盖和极长独立块测度证明振荡集Hausdorff最小熵谱；用可数上盒覆盖与Borel–Cantelli证明packing最大熵谱，进一步区分全振荡Baire剩余、Bernoulli零测、零Hausdorff维和满packing维。

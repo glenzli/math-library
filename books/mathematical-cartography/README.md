@@ -35,6 +35,8 @@
 25. [球面最近点网格的面积和最远空白怎样精确计算](25_spherical_voronoi_area_and_covering_radius.md)
 26. [球面区域的向量面积与代表点的质心改进](26_spherical_vector_area_and_centroidal_quantization.md)
 27. [给球面分区预定面积：加权最近胞的凸对偶](27_weighted_spherical_cells_and_prescribed_area_duality.md)
+28. [站点权重动一点，面积从哪一条边换过去](28_spherical_cell_boundary_derivatives_and_graph_laplacian.md)
+29. [要求一个球面区域多分一点，代价和权重要改多少](29_prescribed_spherical_area_sensitivity_and_transport_cost.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +51,5 @@
 第十四章计算墨卡托展开中不同绕数的实地弧长；第十五章用旋转对称性求椭球测地线的转点及连续经差。
 
 第二十二章用凸投影将椭球法线高的逆换算化为单调方程；第二十三章区分站心天坐标与椭球高，并求出东西、南北方向的局部弓高。
+
+第二十八章把球面分区的面积导数写成活动分界组成的图 Laplace 矩阵；第二十九章求目标面积的权重灵敏度及最小分配误差的边际代价。

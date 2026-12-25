@@ -33,6 +33,8 @@
 25. [采样混叠、最低递推及 Hankel 秩](25_sampled_exponentials_aliasing_and_exact_hankel_rank.md)
 26. [Abel 坐标与实参数迭代](26_abel_coordinates_and_fractional_interval_iterations.md)
 27. [归一化迭代与 Schröder 共轭](27_schroeder_conjugacy_by_normalized_iterations.md)
+28. [缓慢收缩标量递推的幂律与临界外力](28_harmonic_step_recurrences_and_power_law_forcing.md)
+29. [幂零链的对数放大与两模态共振](29_jordan_blocks_and_logarithms_in_harmonic_step_recurrences.md)
 
 [习题解答](SOLUTIONS.md)
 

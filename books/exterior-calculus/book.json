@@ -189,6 +189,16 @@
       "title": "第三十五章　沿一张子流形做纤维积分，怎样得到其补空间里的链接形式"
     },
     {
+      "id": "exact-vorticity-forms-helicity-and-boundary-gauges",
+      "file": "36_exact_vorticity_forms_helicity_and_boundary_gauges.md",
+      "title": "第三十六章　同一个涡量有不同的势，螺旋度会随选择改变吗"
+    },
+    {
+      "id": "euler-vorticity-transport-kelvin-and-helicity-balance",
+      "file": "37_euler_vorticity_transport_kelvin_and_helicity_balance.md",
+      "title": "第三十七章　不可压流搬动涡量时，为什么环流和螺旋度能保持"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,8 @@
 
 45. [把持久图投影到每条直线上，怎样用对角线补点得到真正的距离](45_sliced_wasserstein_signed_projection_metric_and_stability.md)
 46. [切片距离为何自然生成正定核，又怎样把无穷多个投影方向化成有限个角区间](46_sliced_wasserstein_negative_type_exact_angles_and_compactness.md)
+47. [只看见有限样本，什么时候能找回分开的连通部分](47_sample_coverage_and_exact_component_recovery.md)
+48. [不只问点连不连，还要问它们在多高的密度处连上](48_density_merge_heights_and_weighted_sample_graphs.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -93,3 +95,5 @@
 第四十三、四十四章从上链杯积与 Leibniz 公式建立持久像环、杯长和乘积秩；用空间交错的两端向内收缩证明侵蚀与持续长度稳定，再以环面/球圆楔和的锥化滤过区分完全相同的普通条形码。
 
 第四十五章以持久图对角补偿有符号测度、一维累积差和投影排序证明切片Wasserstein度量及W1稳定性；第四十六章从整数阈值获得平方Hilbert表示与严格正定核，建立有限角区间积分和紧有界图族的逆拓扑连续性。
+
+第四十七章用小球质量和覆盖半径给分离连通分支的有限样本恢复及遗漏下界；第四十八章以分数超水平集定义合并高度，分开估计分数偏差与图的几何虚接误差。

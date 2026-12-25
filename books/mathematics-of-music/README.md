@@ -36,6 +36,8 @@
 28. [共同音和弦图的最短路径与 Fourier 谱](28_triadic_plr_graph_distances_and_fourier_spectrum.md)
 29. [加权三和弦游走：奇偶约束与惰性混合的精确谱](29_weighted_triadic_walks_parity_and_lazy_spectral_mixing.md)
 30. [加权三和弦图的生成树多项式与边型出现概率](30_weighted_triadic_spanning_trees_and_edge_inclusion_polynomial.md)
+31. [三点音级统计与移调唯一性](31_pitch_class_triple_correlations_and_bispectrum.md)
+32. [双谱切片的相位闭合与误差证书](32_pitch_class_bispectral_phase_error_and_cycle_closure.md)
 
 [习题解答](SOLUTIONS.md)
 

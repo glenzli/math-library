@@ -2136,3 +2136,195 @@ $$
 **49.5 解。** $A,B$ 是 $L=\mathcal O(2)$ 的四次、六次幂截面，因此零截面自交 $-2$。判别式与 $t^{24}-4s^{24}$ 成非零常数倍，有二十四个互异根，且根中两系数均非零，所以恰二十四个 $I_1$ 型纤维，没有额外的可约分量方向。式 (49.7) 精确给 $\operatorname{rank}E(\mathbb C(t))=\rho(S)-2$，因此仅能直接推出 $0\le\operatorname{rank}\le18$。由于未计算该具体 K3 曲面的 Néron–Severi 群秩，不能无条件把上界当作实际秩。
 
 </div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** 简单零点给 $a=8,b=12$，额外分歧 $R_*=3$。式 (50.5) 给 $r=2\cdot2+2+3=9$。由第四十九章自由秩上界 $r-2d-2=9-4-2=3$。仅凭这些数据仍不能断言秩达到三。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** $\deg J=12$，$r=4=2d+2$ 达下界。故 (50.5) 所有三项非负余量为零，$a=4,b=6,R_*=0$。零上方分拆为 $(3,3,3,3)$，一上方为 $(2,2,2,2,2,2)$，已花去分歧数八及六；无穷远贡献十二减四等于八，总二十二，恰是射影直线十二次覆盖的 Riemann–Hurwitz 预算。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** $r\ge2d-2g+2=4$。取等则 $a=8,b=12,R_*=0$；覆盖次数二十四，分歧在零、一、无穷远上方依次为 $24-8=16,\ 24-12=12,\ 24-4=20$，总四十八。由 Riemann–Hurwitz，$2g-2=0=-2\cdot24+48$，吻合。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** $J=4/(4-z^{12})$，所以 $J'=48z^{11}/(4-z^{12})^2$。在 $z=0$，$J-1=z^{12}/(4-z^{12})$，局部度十二；在无穷远，以 $w=1/z$ 记 $J=4w^{12}/(4w^{12}-1)$，同为十二度。极点为十二个简单根，局部度一。其他有限非极点的导数非零，因此总分歧 $11+11=22$，正好符合十二次覆盖预算。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 六个分量循环总次数 $6+6+4\cdot3=24=12d$；$r=6=2d+2$，因此 Hodge 上界给 Mordell–Weil 自由秩零并迫使 $\rho=20$。分支预算还要求二十四次 j 覆盖在零上有八个三度点、在一上有十二个二度点、仅三分支值。但整数分拆并不自动给出传递置换数据及对应光滑底的实际覆盖，更不自动给出半稳定 Weierstrass 系数；第 51 章将通过底变换实际构造出该分拆。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** 原判别式消失阶四，乘局部度二和一分别得八和四，所以新纤维是 $I_8,I_4$，贡献 $8+4=12$，恰为三倍原来的四。两者是不同底点，不能合并成一个 $I_{12}$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** 每个奇异底点均未分歧，各有两个不同原像，因此共有八个 $I_3$，而分歧的两个光滑底点仍给光滑纤维。$d'=2$，K3 的截面限制核秩为 $2+8(3-1)=18$，故 $\operatorname{rank}\operatorname{MW}=\rho-18\le2$。这里 $r'=8>2d'+2$，单靠 Hodge 界不能迫使截面群自由秩为零。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** $C_4$ 与 $C_3$ 交一次，自交负二，与其他非零分量不交，故加权交数为 $3-8=-5$，模五为零。由剩余指标同态，两截面相加的编号为 $2+4\equiv1\pmod5$，即接 $C_1$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 三阶点在 $I_6$ 上的非零编号只能为二或四，修正均为 $2\cdot4/6=4/3$，两处和为 $8/3$。每个 $I_3$ 的最大修正为 $2/3$，四处和至多 $8/3$，所以总修正至多 $16/3$。由挠点高度为零，$4+2P\cdot O\le16/3$，即 $P\cdot O\le2/3$。交数为非负整数（$P\ne O$），故 $P\cdot O=0$。实际高度等号还要求修正总和恰四，不必在四个 $I_3$ 全取最大。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 同秩格的指标等于有限截面群的阶；注入九个点只说明该阶是九的倍数，不能排除新增挠点改变指标。已证分量同态单射、排除二阶点并由三阶点上界确定阶为九。$T$ 的行列式绝对值 $6^2 3^4=2916$，故 $\operatorname{NS}$ 的行列式绝对值为 $2916/9^2=36$；由于签名 $(1,19)$，带符号行列式为 $-36$。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 当 $k\ge2$ 时 $kQ+B=(2k-3)H$，截面数为 $\binom{2k-1}{2}=(2k-1)(2k-2)/2=2k^2-3k+1$。$Q^2=4$，故二次首项为 $(Q^2/2)k^2=2k^2$，符合 (52.2)。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** $P=2H$ nef，$N=3E$ 负定，与 $P$ 正交，所以是 Zariski 分解。于是 $D^2=4-9=-5$，但体积 $P^2=4$。沿例外曲线的固定重数扣除 $3m$ 后即拉回 $\mathcal O_{\mathbb P^2}(2m)$，所以 $h^0(mD)=\binom{2m+2}{2}=2m^2+3m+1$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** 与 $E$ 的交数为一；其他不可约曲线是次数 $e$、中心重数 $r\le e$ 的平面曲线严格变换，与 $D$ 的交数为 $2e-r\ge e>0$。故 $D$ nef，体积 $D^2=4-1=3$。次数 $2m$ 的平面多项式需在中心消失至少 $m$ 阶，条件去掉所有局部总次数小于 $m$ 的单项式，共 $m(m+1)/2$ 个独立条件。因此截面数 $\binom{2m+2}{2}-m(m+1)/2=(3m^2+5m+2)/2$，二倍除以 $m^2$ 趋于三。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 在实际有效除子表示中，$D=L+F+G,\ P=L+F/2+G,\ N=F/2$。故 $\lfloor2kP\rfloor=k(2L+F+2G)$，而 $\lfloor(2k+1)P\rfloor=k(2L+F+2G)+(L+G)$。固定平移分别为零及 $L+G$，定理 52.1 给两者关于 $k$ 的首项均为 $(2P)^2k^2/2=k^2$。分别除以 $(2k)^2$ 或 $(2k+1)^2$ 再乘二，都得到体积 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** 固定足够大的 ample $A$ 使 $A-B$ 线性等价于有效除子且 $A-K_X$ ample。则 $h^0(kQ+B)\le h^0(kQ+A)=\chi(\mathcal O_X)+\tfrac12(kQ+A)\cdot(kQ+A-K_X)$，由 $Q$ 数值平凡直接化为与 $k$ 无关的常数。这个上界只控制截面数量，不决定某个次数是否有截面；例如 $Q$ 平凡时每次都有常量截面，而非平凡零度线丛在限制等情形中可能完全无非零截面。二者均不违反有界性。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** $K_X=-3H+\sum_iE_i=-C$，所以 $K_X^2=C^2=9-12=-3$；$D^2=16-12=4,\ D\cdot K_X=-12+12=0$。Riemann–Roch 给 $\chi(mD)=1+\tfrac12(m^2D^2-mD\cdot K_X)=1+2m^2$。这只是 Euler 特征；不能无条件将其等同于 $h^0$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 若六个经过的点集合为 $S$，则 $B=2H-\sum_{i\in S}E_i$，$D\cdot B=8-6=2$，$C\cdot B=6-6=0$。这说明其与 $C$ 的平面交点可全部在所爆破的六点处，但依旧与 $D$ 的交数为正。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 若零度线丛 $L$ 有非零全局截面，截面的零除子为有效零度除子，只能为空；它处处不零给出 $\mathcal O_C\simeq L$，与非平凡矛盾。若 $L_0$ 为 $k$ 阶挠元，则当 $k\mid m$ 时 $L_0^{\otimes m}\simeq\mathcal O_C$ 并有非零常量截面。因此不能再证明限制空间为零，更不能仅靠这个论证排除所有正倍数的无基点性；还需分析全局限制映射。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** $2D-C=(8H-2\sum E_i)-(3H-\sum E_i)=5H-\sum E_i$，平方 $25-12=13$，与 $C$ 交数 $15-12=3$，与每个 $E_i$ 交数一。和正文同样用 Bézout 可知它与其它不可约曲线的交数也为正，故 ample。限制到 $C$ 的线丛度三、全局截面维数三。由 $2D-2C=K_X+(2D-C)$ 及 Kodaira 消失知限制满射，于是存在 $2D-C$ 截面在 $C$ 上非零；乘 $C$ 的典范截面后沿 $C$ 消失恰一次。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 任意次数十六的生成元单项式至少含 $\lceil16/5\rceil=4$ 个生成元（计重数），每一个都沿 $C$ 消失至少一次，故单项式消失阶至少四。任意线性组合不会降低最小消失阶，所以所有非零次数十六的元素也至少消失四次；然而 (53.6) 给次数十六有消失阶恰一的元素，矛盾。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** $L^2-M^2=(L+M)\cdot F=0$。nef 类对有效 $F$ 的交数非负，故 $L\cdot F=M\cdot F=0$。再用 $F=L-M$ 得 $F^2=L\cdot F-M\cdot F=0$。由 $L^2>0$ 和 Hodge 指标定理，$L$ 的数值正交补负定，故 $F$ 的类必须为零。但是 $F$ 非零有效时与 ample 类交数为正，所以不可能。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 若有效除子 $B\sim mC$，则 $B\cdot C=mC^2<0$，故 $B$ 必含 $C$（否则不同有效曲线交数非负）。减去一份 $C$ 并归纳，直至零次数时仅有零有效除子（非零有效除子与 ample 类交数正，不能线性平凡）。故 $B=mC$，每个正次数截面空间都是一维，生成元为 $\mathcal O_X(C)$ 的典范非零截面 $s$，环为 $\mathbb C[s]$。但所有正倍数都以 $C$ 为固定分量，且 $C^2<0$，所以 $C$ 不 nef 也不半丰，不违反定理 54.1。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 不能。定理表明有限生成等价于存在至少一个无基点正倍数，而不是每个正倍数都无基点。例如若 $D$ ample，则充分高倍数很 ample，截面环有限生成，但低次可能仍有基点。必须排除所有正倍数的基点消失可能，才能判定非半丰并由此推出截面环非有限生成。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 对任意不可约曲线 $B$，若收缩则 $D\cdot B=0$，若映到曲线则 $D\cdot B=A\cdot g_*B>0$，因 $A$ ample。因此 $D$ nef，零曲线恰为被收缩曲线。双有理投影公式给 $D^2=A^2>0$，nef 的体积公式给 big；另一方面某个 $mA$ 很 ample，它的无基点截面拉回也无基点，故 $D$ 半丰。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** nef big 给 $D^2>0$；题设还给 $D\cdot B>0$ 对所有不可约曲线。因此直接用曲面 Nakai–Moishezon 判据得 $D$ ample，半丰假设其实多余。ample 要求存在一个正倍数很 ample，而不是 $D$ 自身必然无基点，故与仅知道某个倍数无基点并无冲突。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 在选定原点后把 $C_0$ 识别为其 Abel–Jacobi 椭圆群，前十点及目标线丛固定后，最后两点必须满足 $p_{11}+p_{12}=a$（其中 $a$ 是固定群元素）。对任取 $p_{11}=p$，$p_{12}=a-p$ 唯一确定；排除 $p$ 与前十点或 $a-p$ 与前十点重合，只排除有限多个 $p$。两点自身相合等价于 $2p=a$，二倍映射有限，亦仅排除有限集合。余下仍有无穷多个选择，故任一指定挠元均可实现。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** 三的倍数恰使 $L_0^{\otimes m}$ 平凡。由 (55.3)，相应 $m=2,3,4,5,6$ 的固定阶依次为 $1,0,1,1,0$。这里只是 $C$ 的固定阶，并不自动说明这几个线性系都无其他基点。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** $A_3^2=4\cdot9-3=33$，$A_3\cdot C=3$，$A_3\cdot E_i=2$；和其他曲线的交数至少是其平面次数的三倍，因此 $A_3$ ample。因 $3D-2C=K_X+A_3$，Kodaira 消失给 $H^1(X,3D-2C)=0$。限制到 $C$ 的 $(3D-C)|_C$ 度三，故由 Serre 对偶负度逆线丛无截面，$H^1=0$。长正合序列得到 $H^1(X,3D-C)=0$，从而 $H^0(X,3D)\to H^0(C,L_0^{\otimes3})$ 满射。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** 把原 $p$ 换为 $5p$（很 ample 线丛的正张量幂仍很 ample），于是 $m=2(5p)$ 是五的倍数。对 $x\notin C$，取 $(5p)A_2$ 在该点不消失的截面，乘 $(5p)C$ 的典范截面；所得 $mD$ 截面仍不消失。对 $x\in C$，$L_0^{\otimes m}$ 平凡，由 (55.2) 提升不消失的常数截面即可。两种点均有所需截面，故完整系无基点。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 若 $z$ 光滑，取邻域上的不消失全纯二形式 $\omega$。拉回 $g^*\omega$ 是全纯二形式且在 $C$ 外不消失，故在该邻域零除子为 $aC$，其中 $a\ge0$。限制其典范线丛到 $C$，得到 $K_X\cdot C=aC^2=-3a\le0$，与 $K_X=-C$ 给出的 $K_X\cdot C=3$ 矛盾。所以 $z$ 奇异。若 $g$ 在 $C$ 外不是同构，二形式可能还沿别的曲线消失，零除子不一定只为 $aC$，不能仅从 $C^2$ 判断相同的符号。
+
+</div>

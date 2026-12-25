@@ -259,6 +259,36 @@
       "title": "第四十九章　十二份判别式消失预算怎样同时限制椭圆曲面的典范类、拓扑数和截面群秩"
     },
     {
+      "id": "semistable-j-map-ramification-and-belyi-equality",
+      "file": "50_semistable_j_map_ramification_and_belyi_equality.md",
+      "title": "第五十章　半稳定椭圆曲面的 j 映射，为什么也能数出最少需要多少个奇异底点"
+    },
+    {
+      "id": "semistable-base-change-hesse-k3-torsion-and-discriminant",
+      "file": "51_semistable_base_change_hesse_k3_torsion_and_discriminant.md",
+      "title": "第五十一章　给 Hesse 椭圆铅笔做一次二次底变换，怎样得到六个奇异纤维的 K3 曲面"
+    },
+    {
+      "id": "nef-surface-volume-and-zariski-positive-part",
+      "file": "52_nef_surface_volume_and_zariski_positive_part.md",
+      "title": "第五十二章　在光滑曲面上，截面数的二次增长为什么只由 Zariski 正部的自交决定"
+    },
+    {
+      "id": "cubic-blowup-nef-big-nonsemiample-section-ring",
+      "file": "53_cubic_blowup_nef_big_nonsemiample_section_ring.md",
+      "title": "第五十三章　一条除子已有正体积，为什么它的所有倍数仍可能带着固定曲线"
+    },
+    {
+      "id": "nef-big-finite-generation-and-semiample-contraction",
+      "file": "54_nef_big_finite_generation_and_semiample_contraction.md",
+      "title": "第五十四章　为什么 nef big 除子的有限生成性能够排除所有基点"
+    },
+    {
+      "id": "torsion-cubic-blowup-semiample-elliptic-contraction",
+      "file": "55_torsion_cubic_blowup_semiample_elliptic_contraction.md",
+      "title": "第五十五章　同一个十二点爆破交数矩阵，为什么挠线丛决定能否收缩那条椭圆曲线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

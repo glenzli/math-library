@@ -45,6 +45,8 @@
 
 32. [Mittag–Leffler 松弛为什么是正指数函数的混合](32_mittag_leffler_positive_mixtures_and_tail_asymptotics.md)
 33. [分数 Volterra 方程的正预解核与强迫响应](33_fractional_volterra_positive_forcing_resolvents.md)
+34. [用一个走走停停的时钟，怎样解释分数阶衰减](34_inverse_stable_clock_and_laplace_mixture.md)
+35. [分数热核守恒，但为什么不能把两段时间各自扩散再相接](35_fractional_heat_kernel_mass_scaling_and_memory.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -77,3 +79,5 @@
 第三十一章用前后区间平均证明单调密度定理，恢复生成函数部分和/单项并构造非负振荡反例。
 
 第三十二章由割线 Stieltjes 表示证明 Mittag–Leffler 正混合、完全单调及导数尾项；第三十三章推出正 Volterra 预解核、强迫响应、精确幅度界及有限输入偏离的长时间渐近。
+
+第三十四章构造逆稳定时钟并推导其概率变换；第三十五章用该时钟混合普通热核，核对分数扩散的守恒、尺度和非半群性。

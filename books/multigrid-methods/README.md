@@ -27,6 +27,8 @@
 19. [加权链的格林矩阵、行列式与分层协方差](19_weighted_chain_green_kernel_and_hierarchical_covariances.md)
 20. [图聚合加权近似与两网格收缩](20_graph_aggregation_weak_approximation_and_two_grid_convergence.md)
 21. [谱聚合自适应特征方向与高对比度证书](21_adaptive_aggregate_eigenmodes_and_contrast_independent_bounds.md)
+22. [平滑聚合基的局部性与逼近界](22_smoothed_aggregation_locality_and_approximation.md)
+23. [Galerkin 粗矩阵的符号及预条件](23_signed_galerkin_coarse_edges_and_preconditioning.md)
 
 [习题解答](SOLUTIONS.md)
 

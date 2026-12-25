@@ -31,6 +31,15 @@
 23. [平衡构象时间平均与积分相关时间](23_equilibrium_conformation_time_average_and_correlation_time.md)
 24. [Hookean 构象平方时间积分的有限窗指数矩](24_hookean_quadratic_time_integral_and_riccati_transform.md)
 25. [平衡构象时间平均的长窗大偏差](25_hookean_conformation_time_mean_large_deviations.md)
+26. [整张构象张量偏离平衡，怎样计算概率代价](26_hookean_empirical_covariance_matrix_large_deviations.md)
+27. [被倾斜挑中的构象路径，窗内与窗端为什么不同](27_hookean_driven_ou_and_boundary_marginals.md)
+
+28. [Maxwell 材料既能传波也能像扩散，区别到底在哪个尺度](28_maxwell_wave_energy_cone_and_diffusive_scaling.md)
+29. [同一块黏弹材料里，为什么慢波和快波看见不同的弹簧](29_standard_linear_solid_low_high_frequency_wave_modes.md)
+30. [一个材料有无数个松弛时钟，最快的信号由谁决定](30_positive_relaxation_spectrum_and_wavefront_speed.md)
+31. [信号已经到了，为什么曲线还能平滑得像什么都没发生](31_square_root_wave_number_and_smooth_front.md)
+32. [第三十二章　卸掉所有外力之后，分数阶材料为什么还能慢慢恢复](32_fractional_creep_pulses_and_moment_cancellation.md)
+33. [第三十三章　恢复很慢和永久拉长，到底是不是一回事](33_positive_retardation_spectra_recovery_and_work.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -45,3 +54,11 @@
 第二十章从 Hookean 布朗哑铃推出构象矩、正定性与平衡判据；第二十一章精确计算 FENE 平衡径向矩，比较 Peterlin 迹闭合和全张量误差。
 
 第二十二章推导 Hookean 高斯构象的有限独立样本矩误差；第二十三章计算平衡链的二次构象时间相关、平均方差与有效样本数。
+
+第二十四、二十五章用标量 Riccati 变换连接有限窗矩和长窗大偏差；第二十六章保留完整张量，第二十七章通过正函数变换区分倾斜路径的窗内与两端。
+
+第二十八章把 Maxwell 应力松弛与空间动量守恒联立，区分有限传播与长波扩散；第二十九章给标准线性固体的耗散、低高波数速度及时间衰减。
+
+第三十章把正松弛连续谱联入空间动量守恒，分别用谱总量和一阶矩控制最早波前与阶跃跳幅；第三十一章给出具有连续前沿的可精确反演模型，区分真实到达与仪器阈值对应的延迟。
+
+第三十二章反解分数阶蠕变及有限脉冲，证明加载积分矩抵消如何加速晚期恢复；第三十三章从正迟滞谱分离永久应变和慢恢复，证明长加载使相对衰减速率降低，推导幂律尾部与脉冲总功。

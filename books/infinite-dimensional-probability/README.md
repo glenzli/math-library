@@ -32,6 +32,18 @@
 24. [从后验的小球概率读出众数](24_posterior_small_ball_modes_and_penalized_estimation.md)
 25. [高斯相对协方差的有限秩扰动与非交换情形](25_gaussian_relative_covariance_finite_rank_perturbations.md)
 26. [紧相对协方差扰动的等价门槛与重整化密度](26_gaussian_compact_relative_covariance_equivalence.md)
+27. [第二十七章　两个高斯云团相差多远，配对时为什么不能各坐标随便对](27_gaussian_quadratic_transport_and_covariance_geometry.md)
+28. [第二十八章　平均只搬一点点，为什么两份无限维高斯律仍会完全奇异](28_hilbert_gaussian_transport_and_singularity.md)
+29. [第二十九章　每个坐标都可以有布朗运动，合起来还是 Hilbert 向量吗](29_hilbert_wiener_trace_threshold_and_cylindrical_noise.md)
+30. [第三十章　热扩散把柱状噪声抹平以后，哪些空间终于装得下它](30_heat_stochastic_convolution_dimension_and_sobolev_paths.md)
+31. [第三十一章　只掷独立高斯数，怎样逐层长出一条布朗路径](31_haar_schauder_brownian_construction_and_midpoints.md)
+32. [第三十二章　布朗曲线离采样折线有多远，误差为何多出一个对数](32_brownian_bridge_interpolation_error_and_gumbel_limit.md)
+33. [两个高斯混沌相乘，哪些指标被缩并掉了](33_wiener_chaos_product_and_contraction_moments.md)
+34. [定阶高斯混沌逼近正态，为什么只需检查第四矩](34_fourth_moment_theorem_and_gaussian_stein_bound.md)
+35. [第三十五章　每一层平均都保质量，为什么随机细分还是会归零](35_dyadic_lognormal_cascade_martingales_and_critical_collapse.md)
+36. [第三十六章　按随机质量捡一个点：局部维数与二点能量为何不同](36_cascade_mass_biased_paths_and_local_dimensions.md)
+37. [第三十七章　协方差谱按幂次衰减，整个高斯向量靠近原点的代价有多大](37_gaussian_polynomial_spectrum_small_ball_constants.md)
+38. [第三十八章　当谱衰减非常快，小球概率为什么改成对数的幂](38_gaussian_stretched_exponential_spectra_and_log_small_balls.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -52,3 +64,15 @@
 第二十三章比较 Hilbert 高斯移心小球，证明 Cameron–Martin 代价、同支撑下的零极限比及中心尾部上界。第二十四章用尾部紧性控制半径改变时的竞争中心，证明强小球众数等同于后验代价最小点，并比较线性高斯和对称非线性观测。
 
 第二十五章构造共同可测标量白化坐标，通过高斯级数推送及恢复证明非交换有限秩相对扰动的密度与信息距离。第二十六章推广紧严格正相对扰动的 Hilbert–Schmidt 等价/奇异门槛、中心化对数密度及两向相对熵收敛。
+
+第二十七章用正定矩阵配方证明有限维高斯二次运输的精确距离和唯一线性配对。第二十八章在共同对角的Hilbert空间给无限坐标距离，说明范数接近与概率律奇异可同时成立。
+
+第二十九章以迹和路径最大不等式区分 Hilbert Wiener 过程与柱状噪声；第三十章用热谱给出随机卷积的尖锐空间门槛、时间连续性及平稳律。
+
+第三十一章从 Haar 帐篷构造布朗路径，以独立正态逐层补中点。第三十二章用条件布朗桥和反射给出最大插值误差的有限尾界、Gumbel 极限及路径上的对数尺度。
+
+第三十三章由 Hermite 生成函数推导 Wiener 混沌乘积和第四矩差的缩并平方和。第三十四章用 OU 谱权重及 Stein 方程给出定阶四阶矩总变差界，并用混合阶反例刻画其边界。
+
+第三十五章给二叉对数正态级联的非零阈值、临界崩塌和随机测度构造。第三十六章用按质量取样的高斯倾斜求精确局部维数，并区分典型点与平均二点能量的指数。
+
+第三十七章从一般幂律协方差谱的 Laplace 指数及倾斜后的独立高斯坐标，推出 Hilbert 小球概率的指数和显式常数。第三十八章对伸缩指数谱用有效坐标 Riemann 和证明对数幂率，比较有限秩、无穷秩小球和截断近似的极限次序。

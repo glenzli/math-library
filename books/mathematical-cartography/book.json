@@ -149,6 +149,16 @@
       "title": "第二十七章　给球面分区预定面积：加权最近胞的凸对偶"
     },
     {
+      "id": "spherical-cell-boundary-derivatives-and-graph-laplacian",
+      "file": "28_spherical_cell_boundary_derivatives_and_graph_laplacian.md",
+      "title": "第二十八章　站点权重动一点，面积从哪一条边换过去"
+    },
+    {
+      "id": "prescribed-spherical-area-sensitivity-and-transport-cost",
+      "file": "29_prescribed_spherical_area_sensitivity_and_transport_cost.md",
+      "title": "第二十九章　要求一个球面区域多分一点，代价和权重要改多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

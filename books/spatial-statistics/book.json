@@ -184,6 +184,46 @@
       "title": "第三十四章　稀疏高斯预测与邻域选择的边际收益"
     },
     {
+      "id": "gaussian-inducing-points-and-residual-uncertainty",
+      "file": "35_gaussian_inducing_points_and_residual_uncertainty.md",
+      "title": "第三十五章　只保留少数高斯站点时，预测区间为什么会变窄"
+    },
+    {
+      "id": "gaussian-inducing-variational-bound-and-trace-gap",
+      "file": "36_gaussian_inducing_variational_bound_and_trace_gap.md",
+      "title": "第三十六章　低秩高斯似然漏掉的部分怎样用迹补回来"
+    },
+    {
+      "id": "intrinsic-graph-gaussians-gauges-and-contrasts",
+      "file": "37_intrinsic_graph_gaussians_gauges_and_contrasts.md",
+      "title": "第三十七章　地图的高低差可以有分布，为什么整张地图还不能直接归一化"
+    },
+    {
+      "id": "intrinsic-spatial-posteriors-and-data-anchoring",
+      "file": "38_intrinsic_spatial_posteriors_and_data_anchoring.md",
+      "title": "第三十八章　带噪读数能否固定基准，要看它观察到了哪些方向"
+    },
+    {
+      "id": "gaussian-observation-information-and-greedy-sensor-design",
+      "file": "39_gaussian_observation_information_and_greedy_sensor_design.md",
+      "title": "第三十九章　可以多测几个位置时，总信息为什么有边际递减"
+    },
+    {
+      "id": "target-variance-design-suppressor-effects-and-greedy-limits",
+      "file": "40_target_variance_design_suppressor_effects_and_greedy_limits.md",
+      "title": "第四十章　只想知道一个量时，按当前最大收益选点可能会失灵"
+    },
+    {
+      "id": "exact-gaussian-grid-sampling-by-circulant-embedding",
+      "file": "41_exact_gaussian_grid_sampling_by_circulant_embedding.md",
+      "title": "第四十一章　用 FFT 抽高斯空间场，怎样保证原来的协方差没变"
+    },
+    {
+      "id": "circulant-embedding-negative-modes-and-spectral-clipping",
+      "file": "42_circulant_embedding_negative_modes_and_spectral_clipping.md",
+      "title": "第四十二章　圆环里出了负频率，裁成零是不是就没事了"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

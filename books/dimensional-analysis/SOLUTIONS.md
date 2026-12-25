@@ -1341,3 +1341,109 @@ $$
 它恰等于两个原变换之积；由于所有积分均为正且有限，Tonelli 与换元都合法。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_positive_measure_laplace_tauberian_and_scaled_mass.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 每个 $j=0,1,\ldots$ 对变换贡献 $e^{-sj}$，所以几何级数给
+$$
+H(s)=\frac{1}{1-e^{-s}}\sim s^{-1},\qquad U(t)=\lfloor t\rfloor+1\sim t.
+$$
+这是 $\rho=1$、$C=1$、$L=1$；$\Gamma(2)=1$。固定 $x>0$，$\lfloor tx\rfloor+1$ 除以 $t$ 也趋于 $x$，与 (24.2) 相符。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 当 $s\downarrow0$ 时，$e^{-su}$ 非减地趋向一，故 $H(s)\uparrow M$。这是指数 $\rho=0$、正常数 $M$ 的情形。所有目标矩等于一，故 $R=\delta_1$；它表示缩放后的 $u$ 质量集中在零，不表示原来的测度本来就集中在零。直接考察累计量也有 $U(t)\uparrow M$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 由 (24.2)，$U(t)\sim (3/2)t^2\log t$。因此
+$$
+\frac{\mu((t,2t])}{U(t)}
+=\frac{U(2t)}{U(t)}-1\longrightarrow 2^2-1=3.
+$$
+对数项的倍率趋于一，平方项的倍率为四；区间长度只够描述密度不变时的情况。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 当 $\rho=1$，目标的 $u$ 概率有密度 $e^{-u}$，所以 $y^k$ 的期望为 $\int_0^\infty e^{-(k+1)u}\,du=1/(k+1)$。当 $\rho=2$，密度为 $ue^{-u}$，一轮分部积分给
+$$
+\int_0^\infty ue^{-(k+1)u}\,du
+=\frac{1}{k+1}\int_0^\infty e^{-(k+1)u}\,du
+=\frac{1}{(k+1)^2}.
+$$
+在 $k=0$ 时两积分都等于一，也核对了归一化。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 因为核满足 $e^{-2u/t}\le e^{-u/t}$ 且测度为正，$H(2/t)/H(1/t)\le1$。若 (24.1) 在 $\rho<0$ 仍成立，慢变因子的倍率趋于一，该比例反而趋于 $2^{-\rho}>1$，矛盾。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_monotone_density_recovery_and_oscillation_obstruction.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 此处 $C=12$、$\rho=4$、$L=1$。由 $\Gamma(5)=24$ 和 $\Gamma(4)=6$，
+$$
+U(x)\sim\frac{12}{24}x^4=\frac{x^4}{2},
+\qquad
+f(x)\sim\frac{12}{6}x^3=2x^3 .
+$$
+两个常数相差四倍，正是累计量指数给出的因子。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 由夹逼结论 $f(x)\sim\rho U(x)/x$，得 $f$ 最终正，且固定 $\lambda>1$ 时
+$$
+\frac{f(\lambda x)}{f(x)}\longrightarrow\lambda^{\rho-1}.
+$$
+若最终非增，左端至多为一，排除 $\rho>1$。若最终非减，左端至少为一，排除 $0<\rho<1$。在 $\rho=1$ 时该比较不区分两个方向。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 取复指数积分的虚部，得 $\int_0^\infty e^{-st}\sin t\,dt=\operatorname{Im}(1/(s-i))=1/(1+s^2)$，该项在 $s\downarrow0$ 时有界，远小于常数项的 $s^{-1}$。但在 $t=\pi/2+2\pi n$ 时 $f(t)=3/2$，在 $t=3\pi/2+2\pi n$ 时 $f(t)=1/2$，两列都趋于无穷，所以 $f$ 没有点态极限。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 积分得 $U(x)=\log(1+x)$，故
+$$
+\frac{xf(x)}{U(x)}=\frac{x}{(1+x)\log(1+x)}\longrightarrow0.
+$$
+这只说明 $f(x)$ 比尺度 $U(x)/x$ 更小一个渐近阶，并没有令 $f(x)$ 在任何有限的 $x\ge0$ 消失。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 固定 $\lambda>1$ 并取 $m=\lfloor n/\lambda\rfloor$、$N=\lfloor\lambda n\rfloor$。当 $n$ 够大，三点都进入单调区间，且 $m<n<N$。若非减，则
+$$
+\frac{U_n-U_m}{n-m}\le a_n\le\frac{U_N-U_n}{N-n}.
+$$
+若非增，则交换两个界。都除以 $U_n/n$，左右差商的极限分别是
+$$
+\frac{1-\lambda^{-\rho}}{1-\lambda^{-1}},\qquad
+\frac{\lambda^{\rho}-1}{\lambda-1};
+$$
+取整误差除以 $n$ 趋零。先用固定 $\lambda$ 取得上下极限之界，再令 $\lambda\downarrow1$，两个界同趋于 $\rho>0$，故 $a_n\sim \rho U_n/n$。
+
+</div>

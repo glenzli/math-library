@@ -1459,3 +1459,104 @@ $$
 第一胞面积过大，应降低 $w_1$、升高 $w_2$；在零和约束下恢复等面积的唯一解为两权重均零。这个方向也就是当前的负梯度方向。
 
 </div>
+
+## 第二十八章
+
+[返回第二十八章习题](28_spherical_cell_boundary_derivatives_and_graph_laplacian.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1 解。** 对每对 $i,j$，其两侧质量增量分别有 $c_{ij}(v_i-v_j)$ 和 $c_{ji}(v_j-v_i)$，因对称而抵消。故所有胞质量变化总和为零。若 $v=t e_j$ 且 $i\ne j$，则 $DM_i[v]=-t c_{ij}$。没有活动弧时 $c_{ij}=0$，所以没有一级变化；某些构型中仍可能有二阶或更高变化。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2 解。** 第一胞为 $t\ge-\delta/d$，其中 $t=x\cdot(p_1-p_2)/d$。因此
+$$
+ M_1(\delta)=
+ \begin{cases}
+ 0,&\delta\le-d,\\
+ 2\pi(1+\delta/d),&-d\le\delta\le d,\\
+ 4\pi,&\delta\ge d.
+ \end{cases}
+$$
+在 $\delta=d$，左导数 $2\pi/d$、右导数零；第二胞退化为至多一个点，二点并列平面此时与球面相切。这正是定理 28.1 特意排除的几何情形。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3 解。** 三个站点的评分在固定非极点纬度上，都等于共同的赤道投影长度乘其方向余弦。因此每对活动分界选取一个从北极到南极的经线半圆，长度 $\pi$，而不是整个包含反方向的经线圆。两点弦长 $\sqrt3$，并列阈值 $q=0$，故 $c_{ij}=\pi/\sqrt3=c$。矩阵 $L=c(3I_3-\mathbf1\mathbf1^{\mathsf T})$，在零和空间的两个本征值均为 $3c=\sqrt3\pi$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4 解。** 在并列小圆上 $t=q$，密度为常数 $1+bq$；用带权面积元或 (28.1) 得
+$$
+     c_{12}=\frac{2\pi}{d}(1+bq).
+$$
+第一胞质量为 $2\pi\int_q^1(1+bt)\,dt$。对 $q$ 求导给 $-2\pi(1+bq)$，而权重差 $w_1-w_2$ 的增量令 $q$ 以速率 $-1/d$ 改变。两负相乘，正说明加大第一权重会增加第一胞质量。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5 解。** 若间隙至少为 $\gamma>0$，对每个权重的扰动绝对值小于 $\gamma/2$，任意两评分之差的变化都小于 $\gamma$；该站点仍不可能赢。因此它和其他任何站点都没有活动分界。若 $L$ 在此由定理 28.1 给出，它的第 $i$ 行及第 $i$ 列都为零，$e_i$ 是一个零方向。只有在还存在别的站点时这才是相对于公共方向的额外零方向；该条件下确有至少一个其他站点。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章习题](29_prescribed_spherical_area_sensitivity_and_transport_cost.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1 解。** $d=2$，故 $c=2\pi/d=\pi$。在零和空间，$L$ 的唯一特征值为 $2c$。方向 $\delta=(1,-1)$ 范数平方为二，给
+$$
+ \frac{d^2 E_*}{dm_1^2}=2\delta^{\mathsf T}L_V^{-1}\delta=2/c=2/\pi.
+$$
+由第二十七章，$q=1-m_1/(2\pi)$ 且 $E_*=4\pi(1+q^2)$，直接二次求导也为 $4\pi\cdot2/(2\pi)^2=2/\pi$。两边都只在两个目标质量严格正的区间内部比较。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2 解。** 令 $c=\pi/\sqrt3$。有 $L_V^{-1}=(3c)^{-1}I$，故
+$$
+ w(m_0+s(e_1-e_2))
+     =\frac{s}{3c}(1,-1,0)^{\mathsf T}+o(|s|).
+$$
+零权重使一级代价为零，误差差为 $2s^2/(3c)+o(s^2)$。若错误地只用直接边 $12$，会给 $s^2/c$；绕经第三站点的两条边使实际二阶系数更小，虽然第三胞的净目标变化为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3 解。** 沿一条路径，有 $v_i-v_j=\sum_e\Delta_e v$。由 Cauchy–Schwarz，
+$$
+ (v_i-v_j)^2\le\left(\sum_{\text{路径}}c_e^{-1}\right)
+                     \sum_{\text{路径}}c_e(\Delta_e v)^2 ,
+$$
+后一能量不超过全图能量，代入 (29.3) 得上界。若跨组切口分开 $i,j$，取一组电位一、另一组零，再减去平均来满足零和，则分子为一，分母恰为跨组总权，得到下界。
+
+对只有两条边的路径，取 $v_1-v_2=c_1^{-1}$、$v_2-v_3=c_2^{-1}$ 使上式等号成立，再减去平均不会改变这些差，因此 $R_{13}=c_1^{-1}+c_2^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4 解。** 因 $L_V$ 是正定实对称矩阵，$L_V^{-1}$ 的谱范数正是 $1/\lambda_*$。选 $\delta m$ 为相应最小 $L_V$ 本征值的非零本征向量，(29.1) 的两边之比等于该范数。它在 $V$ 内故总面积不改；原来每个 $m_{0,i}>0$，选择足够小的比例即可保持所有分量正，所以不是只在代数上可取的方向。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5 解。** 残差 $g=M(w)-m\in V$。取 $\Delta w=-L_V(w)^{-1}g$，则线性模型给 $M(w)+L(w)\Delta w=m$。如果 $g\ne0$，
+$$
+ D\Phi_m(w)[\Delta w]=-g^{\mathsf T}L_V(w)^{-1}g<0,
+$$
+所以沿 $\Delta w$ 走充分小的正比例必降低目标。完整一步可能越出局部近似有效区，不能仅按符号保证它的结果；若 $g=0$，已经满足目标，修正为零。每步均在 $V$ 内，公共规范不变。
+
+</div>

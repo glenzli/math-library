@@ -29,6 +29,8 @@
 21. [二阶混合势及坐标自适应凸后悔](21_second_order_mixture_potential_and_coordinate_adaptation.md)
 22. [延迟反馈并行线程及块下界](22_delayed_feedback_parallel_learners_and_block_lower_bound.md)
 23. [到达序梯度更新与累积重叠界](23_arrival_order_gradient_updates_and_overlap_delay_bounds.md)
+24. [固定分享与专家切换路径的先验](24_fixed_share_switching_experts_and_path_prior.md)
+25. [未知切换数的均匀混合与计数下界](25_unknown_switch_counts_beta_mixture_and_log_loss_lower_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 

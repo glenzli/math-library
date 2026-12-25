@@ -164,6 +164,54 @@
       "title": "第三十章　核均值二次统计量什么时候退化，怎样用交换配对来检验"
     },
     {
+      "id": "sign-randomization-local-power-and-monte-carlo-ranks",
+      "file": "31_sign_randomization_local_power_and_monte_carlo_ranks.md",
+      "title": "第三十一章　符号检验能看见多小的均值差"
+    },
+    {
+      "id": "sign-invariant-covariance-whitening-and-exact-tests",
+      "file": "32_sign_invariant_covariance_whitening_and_exact_tests.md",
+      "title": "第三十二章　能不能先估方向噪声，再做符号检验"
+    },
+    {
+      "id": "kuiper-circular-arc-discrepancy-and-bridge-limit",
+      "file": "33_kuiper_circular_arc_discrepancy_and_bridge_limit.md",
+      "title": "第三十三章　在圆周上比较均匀性，选哪个零点不该影响检验"
+    },
+    {
+      "id": "brownian-bridge-range-law-via-heat-trace",
+      "file": "34_brownian_bridge_range_law_via_heat_trace.md",
+      "title": "第三十四章　布朗桥的极差分布，为什么可以从热核的迹得到"
+    },
+    {
+      "id": "two-sample-cvm-rank-paths-and-exact-ties",
+      "file": "35_two_sample_cvm_rank_paths_and_exact_ties.md",
+      "title": "第三十五章　两条经验分布曲线相差多少：把平方距离交给秩路径"
+    },
+    {
+      "id": "two-sample-cvm-bridge-modes-and-local-alternatives",
+      "file": "36_two_sample_cvm_bridge_modes_and_local_alternatives.md",
+      "title": "第三十六章　当两组分布只差一点点，平方秩距离看到的是哪一段偏离"
+    },
+    {
+      "id": "sequential-empirical-distribution-hilbert-limit",
+      "file": "37_sequential_empirical_distribution_hilbert_limit.md"
+    },
+    {
+      "id": "distribution-change-scan-and-permutation-calibration",
+      "file": "38_distribution_change_scan_and_permutation_calibration.md"
+    },
+    {
+      "id": "degenerate-u-statistics-hilbert-schmidt-spectrum",
+      "file": "39_degenerate_u_statistics_hilbert_schmidt_spectrum.md",
+      "title": "第三十九章　单点影响消失后，配对统计落到哪一种极限"
+    },
+    {
+      "id": "degenerate-u-wild-bootstrap-and-resampling-failure",
+      "file": "40_degenerate_u_wild_bootstrap_and_resampling_failure.md",
+      "title": "第四十章　重抽样本怎样保住退化，而不产生假的一阶波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1732,3 +1732,214 @@ $$
 于是 $Q_dR-(1-Q_d)m_d=cX+O(d)-(dX+O(d^2))(c/d+O(1))=O(d)$，余项对全部周期取值一致成立。由（34.4），$\operatorname{Var}(Y_d)=O(d^2)/(1-A_{2d})=O(d)$。另一方面，（35.4）后的首段条件均值 $H_d$ 满足 $|H_d-m_d|\le K+b|dm_d|$，对小 $d$ 一致有界。由（35.5），平稳方差至多是 $O(d)$ 的原始方差加一个常数上界，故一致有界。
 
 </div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+每个时刻，第一与第二列分别更新的独立概率为 $1/4,2/5$。共同更新的概率为 $(1/4)(2/5)=1/10$，各时刻的共同成功指标独立，所以 $T$ 是成功率 $1/10$ 的几何等待，均值 10。两边格距均 1、均值为 4 与 $5/2$，式（36.5）给 $4(5/2)=10$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+共同点只在公倍数格点上，最小公倍数是 12。最大公约数为 2，所以首次正共同间隔的均值为 $8\cdot9/2=36$。12 是可能相遇的日历格距，不能当成每次必响的间隔。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+第一列可能日期满足 $n\equiv1\pmod4$，必为奇数。第二列从第 2 天开始时，其可能日期满足 $n\equiv2\pmod6$，为偶数，根本无法相遇。从第 3 天开始时，两条件的余数在模 $g=2$ 下一致，解为 $n\equiv9\pmod{12}$。有限均值下由定理 36.3 的延迟结论，几乎处处有一次有限共同更新，不断上推该等差类并不意味着第一次必在第 9 天。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$L=4$，故 $T=\infty$ 的概率 $1/4$。每次共同点后再相遇的概率 $3/4$，于是 $\mathbb P(N=k)=(3/4)^{k-1}/4$，$k=1,2,\ldots$；尾和得 $\mathbb EN=4$。另一方面 $\mathbb EN=\sum_n\mathbb P(n\text{ 为共同点})$，也是给定的 4。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+同时从 0 开始，正共同点是 2 与 3 的正公倍数，首次为 6。若第二列从 1 开始，共同日期满足偶数且模 3 余 1，最小非负解是 4，之后每隔 6 再出现一次。首次等待由绝对相位决定，而发生一次共同更新后两列的相位相对该点重置；后续间隔只由两个周期决定。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+由（37.1）的二项系数，三个首质量依次是 $1/2,1/8,1/16$。由（37.2）的更新系数，$u(0)=1,u(1)=1/2,u(2)=3/8$。时刻 2 更新可由第一间隔长 2 实现，也可由连续两个长 1 的间隔实现，概率 $1/8+(1/2)^2=3/8$；间隔质量只计第一种条件，故不同。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$\alpha+\beta=1/2<1$，代（37.3）得
+$$
+ \mathbb P(T=\infty)=\frac{\Gamma(3/4)^2}{\Gamma(1/2)}.
+$$
+这是正概率，且严格小于 1：公式等于 $\sum_n v_n$ 的倒数，$v_0=1$、$v_1>0$，分母大于 1。首个间隔同时为 1 的事件已经具有严格正概率。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+指数和等于 1，在临界线；共同点几乎处处无限多，但等到下一个共同点的均值无限。$C=1/(\Gamma(1/2)^2)=1/\pi$，所以 $\mathbb P(T>n)\sim \pi/\log n$。该式是大 $n$ 的首项，不是对每个 $n$ 的概率上界。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$r=3/4+2/3-1=5/12$，于是共同等待尾主项为
+$$
+ \frac{\Gamma(3/4)\Gamma(2/3)}
+      {\Gamma(5/12)\Gamma(7/12)}\,n^{-5/12}.
+$$
+由于 $5/12<1$，这个尾的级数发散，所以虽几乎处处再相遇，期望等待仍为无穷。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+在固定 $n$，所有时钟都更新的概率等于 $\prod_{i=1}^k u_{\alpha_i}(n)$，渐近于正系数乘 $n^{\sum_i\alpha_i-k}$。共同点后再生的证明按各列到该点所用的索引同时细分，余下的 $k$ 列仍独立；因此（36.3）的总和判据不变。总和发散恰当 $\sum_i\alpha_i\ge k-1$，此时共同再次更新以概率一发生。取三列各 $\alpha_i=3/5$，每一对指数和 $6/5>1$ 都几乎处处再相遇，但三列指数和 $9/5<2$，有正概率永不再全体同步。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+单状态时 $A_s=\mathbb E e^{-sH}$、$B_s=b_s=\mathbb E(e^{-sH}R)$、$c_s=\mathbb E(e^{-sH}R^2)$ 都是标量。式（38.1）化为 $m_d=b_d/(1-A_d)$ 与 $q_{d,e}=[c_{d+e}+B_{d+e}(m_d+m_e)]/(1-A_{d+e})$。$b_s$ 与 $c_s$ 仍用到 $H,R$ 的联合律，只消去了状态转移的影响。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+两种入口的条件方差均为零，故总方差为两点条件均值的方差，等于 $[m_d(0)-m_d(1)]^2/4$。将 $z=e^{-d}$ 的表达式代入，得
+$$
+ \frac14\left(\frac{z-3z^2+2z^3}{1-z^3}\right)^2.
+$$
+给定入口时记录确定，随机抽入口才会在两个总量之间切换；而某些特殊折现率使这两个总量恰好相等，总方差也可为零。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+所有支付时间都是 $1,2,\ldots$，所以 $Y_d=r\sum_{k\ge1}e^{-dk}=r/(e^d-1)$，无论状态怎么变都相同。矩阵核写成 $A_d=e^{-d}P$、$b_d=e^{-d}r\mathbf1$，用 $P\mathbf1=\mathbf1$ 得同一个常向量解。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+不同段的中心化报酬独立且不相关，因此只有相同段的乘积对协方差有贡献。由绝对可和的权重，
+$$
+ \operatorname{Cov}(Y_d,Y_e)=\sigma^2\sum_{k\ge1}e^{-(d+e)k}
+ =\frac{\sigma^2}{e^{d+e}-1}.
+$$
+若换成两份独立记录，则两个折现总量独立，协方差为零；不同的折现率不等于不同的样本。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+第 $k$ 段结束时刻 $S_k\ge k\ell$，且报酬绝对值至多 $B$，故截断尾绝对值至多 $B\sum_{k>N}e^{-dk\ell}=B e^{-d\ell(N+1)}/(1-e^{-d\ell})$。这个界逐条路径成立，使用的上下界适用于所有入口，和状态或支付正负都无关。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+因 $r=ch$，$\rho=c$，所以 $g=0$，规范解 $v=0$，进而 $U_k=0$。长期方差系数为零。实际累计 $C(t)=cS_{N(t)}$，与确定量 $ct$ 的差绝对值至多 $|c|u$，因为 $t$ 位于这个完成时刻和下一结束时刻之间。持续时间的随机性只改变最后一小段尚未支付的部分。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+平稳两个状态各半，$\bar h=1,\rho=0$。对函数 $i\mapsto i$，$P i=(1-2q)i$，故规范解 $v(i)=i/(2q)$。若留下，$U_1=i$；若换，$U_1=i(1-1/q)$。因此 $a_i=(1-q)+q(1-1/q)^2=(1-q)/q$，与 $i$ 无关，长期方差系数同为 $(1-q)/q$。若 $q=1$，过程确定性交替，系数为零；周期性没有阻碍这个结果。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$A_\delta=e^{-\delta h_0}P$，所以 $\pi A_\delta^k=e^{-\delta h_0 k}\pi$。将矩阵逆展开成级数，就得 $\pi\,\delta(I-A_\delta)^{-1}z=\delta\pi z/(1-e^{-\delta h_0})$，极限为 $\pi z/h_0$。因为 $\bar h=h_0$，这与定理的左平稳平均一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$\mathbb ER=0$，所以 $\rho=0$，$v=0$，$U_1=R_1$。$S_0=0$，第一种指标恒一，期望为零；$S_1=H_1$，第二种指标恰在取 $(1,1)$ 时为一，期望为 $1/2$。后一指标看了同一段的耗时，而耗时也包含报酬的信息，从而破坏了原鞅差的零条件均值。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+三种链的平稳状态都是公平的正负一，所以单段报酬方差皆为一。长期每单位时间方差由 $(1-q)/q$ 给出，分别是三、一和三分之一。留在同一状态的概率变化了，连续报酬之间的关系随之改变；只看单段边际看不到这种变化。
+
+</div>
+
+
+## 第四十章　固定截止与剩余完成时间
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$d=1$ 时每次尝试都花 1，成功率 $1/2$，另有期望重开代价 $1/2$，故总均值为 3。$d=3$ 时尝试平均花 $(1+3)/2=2$，成功率仍为 $1/2$，故总均值为 5。$d=4$ 时永不重开，均值为 $(1+4)/2=5/2$，是这三者中的最小值。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$\mu=2$，$e(d)=d$，所以与 $\mu+c=3$ 比较可知 $d=2$ 更慢、$d=3$ 一样、$d=4$ 更快。$m(4)=1+\int_1^4 s^{-2}\,ds=7/4$，$S(4)=1/16$，分子为 $29/16$、分母为 $15/16$，故总均值 $29/15<2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$m(d)=(1-e^{-\lambda d})/\lambda$，$S(d)=e^{-\lambda d}$，故 $M(d)=1/\lambda+c/(e^{\lambda d}-1)$。当 $c>0$ 时它随 $d$ 严格下降，趋于不重开时的 $1/\lambda$；若 $c=0$，它对所有 $d>0$ 恒为 $1/\lambda$，与指数寿命的无记忆性一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+在 $0<d\le2$，$F(d)=d/2$，$m(d)=d-d^2/4$，故 $M(d)=2-d/2+c(2/d-1)$，在 $d=2$ 取不重开的均值 1。$d<2$ 时，逾期剩余时间条件分布在 $[0,2-d]$ 上均匀，所以均值 $(2-d)/2<1=\mu$，一定达不到有益于重开的条件 $e(d)>\mu+c$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+$\int_1^\infty t^{-1}\,dt$ 发散，所以 $\mu=\infty$。然而 $d=2$ 时 $m(2)=1+\log2$、$F(2)=1/2$，故总均值为 $2(1+\log2)$。有限截止使单次资源耗时有界，而每次保有正成功率，这与无限长的原始尾部不矛盾。
+
+</div>
+
+## 第四十一章　随机截止、历史规则与小重启率
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+固定截止 1 的均值是 $1/(1/2)=2$，不设截止的均值是 $5/2$。随机方案的单次平均花费为 $(1+5/2)/2=7/4$，成功率为 $(1/2+1)/2=3/4$，故总均值为 $7/3$。直接算术平均两个固定均值只得 $9/4$，不是 $7/3$：总均值应按各截止的成功率再加权。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+第一次必花 1；只有一半概率会失败，失败后独立重新抽一份任务并等到完成，期望再花 $5/2$。所以均值为 $1+(1/2)(5/2)=9/4$，比每次固定在 1 截止得出的 2 更高。失败表明上次抽到了慢任务，不表明下次也更可能慢。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+两截止的单次耗时分别为 $1/2$、1，平均为 $3/4$；成功率分别为 0、$1/2$，平均为 $1/4$。总均值为 3。前一个截止不产生成功，却每次都花掉 $1/2$；删除它会从分子漏记这些白花的时间。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$L(\gamma)=\lambda/(\lambda+\gamma)$，故 $(1-L)/L=\gamma/\lambda$，总均值是 $(1+c\gamma)/\lambda$。指数变量的方差恰是均值平方，故（41.4）的一阶系数是 $c\mu=c/\lambda$，和精确式吻合。零重开时间时，任何 $\gamma>0$ 都不改变均值。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+不重启均值为 $2$，二阶矩为 $13$，方差为 $9$。代入（41.4）的一阶系数得 $(4-9)/2+2\cdot2=3/2>0$，所以很小的正指数重开率会让均值变大。固定在 1 截止，单次平均代价为 $1+2/10=6/5$、成功率为 $9/10$，总均值是 $4/3$，反而更好。指数重开在零率附近的局部结论不能用来判定固定截止的全局比较。
+
+</div>

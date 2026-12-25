@@ -1865,3 +1865,104 @@ $$
 正核保证没有绝对值估计损失的必要性：取 $f_1-f_2\equiv c>0$，两解之差精确等于 $c(1-U(t))/\lambda$，恰达到该界。因而对统一有界输入差类，这个每个时刻的 Lipschitz 常数不能降低。
 
 </div>
+
+## 第三十四章
+
+[回到本章习题](34_inverse_stable_clock_and_laplace_mixture.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 大于 $\varepsilon$ 的跳跃率为
+$$
+ \frac{\alpha}{\Gamma(1-\alpha)}\int_\varepsilon^\infty r^{-1-\alpha}\,dr
+ =\frac{\varepsilon^{-\alpha}}{\Gamma(1-\alpha)}.
+$$
+而小于 $\varepsilon$ 的跳幅和的期望为
+$$
+ \frac{\alpha}{\Gamma(1-\alpha)}\int_0^\varepsilon r^{-\alpha}\,dr
+ =\frac{\alpha\,\varepsilon^{1-\alpha}}{(1-\alpha)\Gamma(1-\alpha)} .
+$$
+当阈值趋零，第一式的计数率发散，第二式的总幅期望反而趋零。这两件事并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 由逆事件关系，任何 $\mu>0$ 都有
+$$
+ \mathbb P(E_t>s)\le\mathbb P(D_s\le t)
+    \le e^{\mu t}\mathbb E e^{-\mu D_s}
+    =e^{\mu t-s\mu^\alpha}.
+$$
+对非负变量，$m$ 阶矩等于 $\int_0^\infty m s^{m-1}\mathbb P(E_t>s)\,ds$；选固定 $\mu>0$，右侧被有限的多项式乘指数衰减的积分所控制。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** $(34.4)$ 乘 $s$ 后在运行时间上积分，得 $\mu^{\alpha-1}(\mu^\alpha)^{-2}=\mu^{-1-\alpha}$；乘 $s^2$ 则得 $2\mu^{-1-2\alpha}$。用 $\mathcal L_t[t^\beta/\Gamma(1+\beta)]=\mu^{-1-\beta}$，逆回分别为 $t^\alpha/\Gamma(1+\alpha)$ 与 $2t^{2\alpha}/\Gamma(1+2\alpha)$。因此不能用“把物理时间当作运行时间”来代替求平均。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** $s^{1/\alpha}D_1$ 对参数 $\mu$ 的变换为 $e^{-(\mu s^{1/\alpha})^\alpha}=e^{-s\mu^\alpha}$，与 $D_s$ 一致，故分布相同。取 $s,t>0$，
+$$
+ \mathbb P(E_t>s)=\mathbb P(s^{1/\alpha}D_1<t)
+ =\mathbb P((s/t^\alpha)^{1/\alpha}D_1<1)
+ =\mathbb P(E_1>s/t^\alpha).
+$$
+从而得到目标分布关系；两式对 $t=0$ 也按初值一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 设 $F(s)=\int_0^\infty t^{-1/2}e^{-t-s^2/(4t)}\,dt$。对 $s>0$ 求导后出现 $-(s/2)\int_0^\infty t^{-3/2}e^{-t-s^2/(4t)}\,dt$。代换 $u=s^2/(4t)$，后积分恰为 $2F(s)/s$，所以 $F'=-F$。由 $F(0)=\sqrt\pi$，得 $F(s)=\sqrt\pi e^{-s}$。再在一般 $\mu$ 下令 $v=\mu t$，有
+$$
+ \int_0^\infty e^{-\mu t}\frac{e^{-s^2/(4t)}}{\sqrt{\pi t}}\,dt
+ =\mu^{-1/2}e^{-s\sqrt\mu},
+$$
+即 (34.4)。候选密度在 $s>0$ 积分为一；对任意有界连续的 $s$ 测试函数积分，时间变换与 $\nu_t$ 一致，两边在 $t>0$ 都弱连续，因此由变换唯一性，每个正时刻的概率分布都相同。
+
+</div>
+
+## 第三十五章
+
+[回到本章习题](35_fractional_heat_kernel_mass_scaling_and_memory.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** $\Gamma(3/2)=\sqrt\pi/2$，故二阶矩为 $(8/\sqrt\pi)t^{1/2}$。均方根宽度为 $\sqrt{8/\sqrt\pi}\,t^{1/4}$，幂次为 $1/4$，不是普通二维热核的 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 由 Tonelli 和普通高斯质量一，$\|q_t\|_1=1$。卷积的 Young 不等式给 $\|q_t*u_0\|_p\le\|q_t\|_1\|u_0\|_p=\|u_0\|_p$，对两个端点 $p=1,\infty$ 也成立。不必要求核在每个空间点都有有限值，只需它作为 $L^1$ 密度存在。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** 两个独立的中心对称位移相加后，二阶矩正好相加，所以 $q_t*q_t$ 的二阶矩为 $4d\,t^\alpha/\Gamma(1+\alpha)$。$q_{2t}$ 则为 $2d(2t)^\alpha/\Gamma(1+\alpha)$。两值之比为 $2^{1-\alpha}>1$，所以独立拼接两段的分布更宽，不能等同于原时间演化。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 条件于 $E_t=s$，两个坐标是独立的中心高斯，其方差各为 $2s$。所以 $\mathbb E[X_1^2X_2^2]=4\mathbb E E_t^2$，而 $\mathbb E[X_i^2]=2\mathbb E E_t$，故协方差为
+$$
+ 4\operatorname{Var}(E_t)=4t^{2\alpha}
+       \left(\frac{2}{\Gamma(1+2\alpha)}
+                    -\frac{1}{\Gamma(1+\alpha)^2}\right).
+$$
+对固定 $t>0$、足够小的 $s>0$，因 $D_s$ 几乎处处趋向零，$\mathbb P(E_t>s)>0$。同时长度超过 $t$ 的跳跃在任意正运行时间窗有正概率出现，故 $\mathbb P(E_t\le s)>0$。于是 $E_t$ 不恒定，协方差严格正，说明混合后两坐标并不独立。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 普通周期热算子在该模态的乘子是 $e^{-s\eta}$，故混合后为 $\mathbb E e^{-\eta E_t}$。其 Laplace 变换由 (34.4) 给 $\mu^{\alpha-1}/(\mu^\alpha+\eta)$，也可认作 $E_\alpha(-\eta t^\alpha)$ 的变换。当 $\eta=0$，随机指数恒为一，因此周期常数模态保持不变，变换退化为 $1/\mu$。
+
+</div>

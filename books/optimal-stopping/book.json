@@ -124,6 +124,16 @@
       "title": "第二十二章　读数越高越容易回落，值得等到哪一条线"
     },
     {
+      "id": "poisson-arrival-reservation-value-equation",
+      "file": "23_poisson_arrival_reservation_value_equation.md",
+      "title": "第二十三章　候选项随机到来时，接受门槛怎样随剩余时间变化"
+    },
+    {
+      "id": "poisson-selection-upper-endpoint-gap-asymptotics",
+      "file": "24_poisson_selection_upper_endpoint_gap_asymptotics.md",
+      "title": "第二十四章　等待很久以后，离最高分还会差多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

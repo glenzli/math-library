@@ -1177,3 +1177,76 @@ $$
 **21.5 解。** 局部能量是各内部边权乘值差平方之和，所以其零空间恰为每个连通分量上独立取常数的向量。三个分量可以分别取独立的常数，有三维零空间。在 $D_Q>0$ 的广义特征问题中，零特征空间与 $\ker L_Q$ 相同，因此任何正阈值都保留全部三个零方向，粗空间在该块的维数至少为三。若阈值从 $\theta_1$ 增至 $\theta_2$，且 $0<\theta_1\le\theta_2\le1$，原先所有小于 $\theta_1$ 的方向仍小于 $\theta_2$，故粗空间维数不减。收缩上界 $1-\theta/2$ 随阈值增大而变小，理论证书改善；这可能增加一次粗求解的代价，不能只据收缩界判断总运行时间。
 
 </div>
+
+## 第二十二章
+
+[回到本章习题](22_smoothed_aggregation_locality_and_approximation.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$D=2I$，$p(H)=I-A/4$，故 $P_p=(1/2,1/4)^{\mathsf T}$。原基列能量为 $2$，新基列能量为 $2(1/2)^2+2(1/4)^2-2(1/2)(1/4)=3/8$。这里算的是能量平方范数，并非用同样比例估计对任意细向量的粗逼近误差。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+取紧谱窗 $[0,1]$ 时，$\sigma_p=1$（在零取到）。但实际谱只有 $1$，$p(1)=0$，所以 $p(H)=0$，把单列消掉后秩为零。一个保持满列秩的充分条件是 $p$ 在 $H$ 的实际谱上处处非零；若没有这个充分条件，必须直接核对 $p(H)$ 在原粗空间上是否单射。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+在 $0<t\le\Lambda$，比值为 $\omega\sqrt{t}(2-\omega t)$。其导数为 $\omega(2-3\omega t)/(2\sqrt t)$，故若 $\Lambda\le2/(3\omega)$，最大值是 $\omega\sqrt\Lambda(2-\omega\Lambda)$；若 $\Lambda\ge2/(3\omega)$，最大值是 $(4/3)\sqrt{2\omega/3}$。临界情形两式相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+用 $I-A/4$ 作用到 $(0,0,1,1,0,0)^{\mathsf T}$，得 $(0,1/4,3/4,3/4,1/4,0)^{\mathsf T}$。支持只新增了第 2、5 点，正是块的外侧一层。原列跨块只有两条单位跳跃，能量为 $2$；新列从左到右的非零边差大小是 $1/4,1/2,1/2,1/4$，能量为 $2/16+2/4=5/8$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+$P_0\mathbf1=\mathbf1$，且 $L\mathbf1=0$，所以 $H\mathbf1=0$。因此 $P_p\mathbf1=p(H)\mathbf1=p(0)\mathbf1$；$p(0)=1$ 时仍恰好再现常向量。即使每行的和保持为一，也不自动保证每个粗基函数的取值非负。
+
+</div>
+
+## 第二十三章
+
+[回到本章习题](23_signed_galerkin_coarse_edges_and_preconditioning.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+展开 $L=2I-T-T^{-1}$ 得
+$$
+ L^2=6I-4(T+T^{-1})+(T^2+T^{-2}),\qquad
+ L^3=20I-15(T+T^{-1})+6(T^2+T^{-2})-(T^3+T^{-3}).
+$$
+八点环上这些距离在对应项没有重合。由 $SLS=L-\omega L^2+(\omega^2/4)L^3$，距离二的项为 $-\omega+3\omega^2/2$，距离三的项为 $-\omega^2/4$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$-1+4\omega-15\omega^2/4=-(15/4)(\omega-2/5)(\omega-2/3)$。故在题设范围内，恰有 $2/5<\omega<1/2$ 时为正。对任何粗向量，$x^{\mathsf T}A_cx=(SP_0x)^{\mathsf T}L(SP_0x)\ge0$。保留常值且不失秩时，只有常值方向能取零。单项正号并不妨碍整个二次型半正定。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+令 $a=x_1-x_2$、$b=x_2-x_3$。只要 $x$ 不是常值，减项与保留项的比为 $\beta(a+b)^2/(a^2+b^2)\le2\beta$，在 $a=b\ne0$ 达到等号，且这个方向可取成零均值。因此 $\theta=2\beta$。答案是 $0\le\beta<1/2$；等于 $1/2$ 时有非常值零模，再大时同一方向的能量变为负。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+在零均值超平面上，$L_+=wbb^{\mathsf T}$，$b=e_i-e_j$。归一矩阵为 $w(L_-^{-1/2}b)(L_-^{-1/2}b)^{\mathsf T}$，唯一可能非零的特征值是 $wR$，故 (23.4) 取等。取非零零均值向量 $x=L_-^{-1}b$；当 $wR=1$ 时，$(L_--L_+)x=b-wb(b^{\mathsf T}x)=0$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+在单位权三点路径上 $L_-f=f$；端点间减项给 $L_+f=2\beta f$。故 $x=f/(1-2\beta)$ 而 $y=f$，两者均为零均值且在各自方程中唯一。用 $L_-$ 近似逆作用以加速解原方程时，可以保留 $A_c$ 的残差并用 (23.3) 估计谱；若直接以 $y$ 为答案，便漏掉了 $(1-2\beta)^{-1}$ 的放大。
+
+</div>

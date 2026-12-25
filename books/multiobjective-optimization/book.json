@@ -129,6 +129,16 @@
       "title": "第二十三章　越来越重视小分量时，离最大最小改善还有多少差距"
     },
     {
+      "id": "lexicographic-max-min-and-universal-bottlenecks",
+      "file": "24_lexicographic_max_min_and_universal_bottlenecks.md",
+      "title": "第二十四章　最小分量已经提不高，为什么还要继续找下一层瓶颈"
+    },
+    {
+      "id": "polyhedral-power-fairness-convergence-to-leximin",
+      "file": "25_polyhedral_power_fairness_convergence_to_leximin.md",
+      "title": "第二十五章　幂效用的权重越来越偏向小分量，会走到哪一个分层最优点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

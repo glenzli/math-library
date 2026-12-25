@@ -6137,3 +6137,2951 @@ $$
 所以新坐标 $x_{1,+}=(1-\widetilde\alpha)x_1$、$x_{2,+}=(1-2\widetilde\alpha)x_2$ 皆非零，归纳每一步仍两坐标非零。唯一解是零点，故任何有限步均未到达它。此例仅表明记忆长度为零的边界情形不具有普遍有限终止，不排除特定正记忆长度或特殊二次问题下存在有限终止。
 
 </div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+若 $\lambda\ge0$、$(B+\lambda I)p=-g$、$B+\lambda I\succeq0$、$\|p\|\le\Delta$ 且 $\lambda(\Delta-\|p\|)=0$，则对任意可行 $q$ 展开二次型有
+$$
+m(q)-m(p)=\tfrac12(q-p)^T(B+\lambda I)(q-p)+\tfrac\lambda2(\|p\|^2-\|q\|^2)\ge0.
+$$
+后项在 $\lambda=0$ 时为零，$\lambda>0$ 时因 $\|p\|=\Delta$ 也非负，故充分。
+
+若 $p$ 为全局最小点且在球内，方向任意的一阶和二阶必要条件给 $Bp=-g$、$B\succeq0$，取 $\lambda=0$ 即可。若在边界，因为约束梯度 $2p\ne0$，KKT 条件给 $\lambda\ge0$ 且 $(B+\lambda I)p=-g$。任取单位 $v$、$p^Tv\ne0$，取 $q=p-2(p^Tv)v$，则 $\|q\|=\|p\|$，由全局极小性与上述展开得
+$$
+0\le m(q)-m(p)=2(p^Tv)^2v^T(B+\lambda I)v.
+$$
+除以正因子，知非垂直于 $p$ 的所有方向二次型非负；用连续性取极限，垂直方向亦非负，故矩阵半正定。这说明仅使用切平面的二阶条件不足，要利用整个球面的反射竞争点。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+写 $B=U\operatorname{diag}(\theta_i)U^T$、$h=U^Tg$、$\lambda_0=\max(0,-\min_i\theta_i)$。对 $\lambda>\lambda_0$，驻点向量为 $p=-U(h_i/(\theta_i+\lambda))_i$，平方长度
+$$
+\psi(\lambda)=\sum_i h_i^2/(\theta_i+\lambda)^2.
+$$
+当 $g\ne0$，其导数为 $-2\sum_i h_i^2/(\theta_i+\lambda)^3<0$，且 $\psi\to0$ 于无穷。因此下端极限大于 $\Delta^2$ 时，恰有一个 $\lambda>\lambda_0$ 使 $\psi(\lambda)=\Delta^2$；此时 $B+\lambda I$ 正定，由全局判据得到唯一最优解。
+
+若下端极限有限并不大于 $\Delta^2$，则 $g$ 必垂直于 $A=B+\lambda_0I$ 的零空间（若无零特征值则自动满足）。方程 $Ap=-g$ 的最小范数解 $p_0=-A^\dagger g$ 满足 $\|p_0\|\le\Delta$。若 $\lambda_0=0$，$p_0$ 本身满足判据；若 $\lambda_0>0$，须达到边界，取 $z\in\ker A$、$\|z\|=\sqrt{\Delta^2-\|p_0\|^2}$。由于 $p_0\perp z$，$p_0+z$ 满足全局条件。当 $g=0$，零向量在正半定模型最优；负特征值时按相同补足构造沿最小特征向量到达边界。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+$B=\operatorname{diag}(-2,1)$，$g=(0,1)^T$，故 $\lambda_0=2$，$B+2I=\operatorname{diag}(0,3)$。方程最小范数解是 $p_0=(0,-1/3)^T$。当 $\Delta=1$，补足第一坐标的平方长度为 $1-1/9=8/9$，两全局最优解为 $(\pm2\sqrt2/3,-1/3)^T$，模型值
+$$
+m=-1/3-8/9+1/18=-7/6.
+$$
+当 $\Delta=1/4$，下端最小范数 $1/3$ 大于半径，必须选择 $\lambda>2$。驻点方程给 $p=(0,-1/(1+\lambda))^T$，要求 $\|p\|=1/4$ 得 $\lambda=3$。$B+3I$ 正定，故全局最优步唯一，等于 $(0,-1/4)^T$，模型值 $-1/4+1/32=-7/32$。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+$g\ne0$ 时将 $p=-tg$ 代入，得到 $m=-t\|g\|^2+t^2g^TBg/2$，约束 $t\in[0,\Delta/\|g\|]$。若 $g^TBg>0$，一变量抛物线极小点 $t=\|g\|^2/(g^TBg)$，截在该区间；若 $g^TBg\le0$，目标随 $t$ 严格下降，取右端点。这给 Cauchy 步。
+
+若 $M=\|B\|>0$，令 $d=-g/\|g\|$，$\ell=\min(\Delta,\|g\|/M)$。此步可行且在同一射线上，故
+$$
+-m(p_C)\ge-m(\ell d)
+=\ell\|g\|-\ell^2d^TBd/2
+\ge\ell\|g\|/2.
+$$
+若 $B=0$，直接取 $p_C=-\Delta g/\|g\|$，减少量为 $\Delta\|g\|$，下界依然成立（约定 $\|g\|/M=+\infty$）。非正曲率只会增加上述下降，证明不需要正定性。$g=0$ 时 Cauchy 步定义为零，不能据此排除负曲率。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+令 $\alpha=\|g\|^2/(g^TBg)$，$p_U=-\alpha g$ 与 $p_N=-B^{-1}g$。Cauchy–Schwarz 应用于 $B^{1/2}g$ 和 $B^{-1/2}g$，得
+$$
+(g^TBg)(g^TB^{-1}g)\ge\|g\|^4.
+$$
+故 $p_U^T(p_N-p_U)=\alpha g^TB^{-1}g-\alpha^2\|g\|^2\ge0$。设 $v=p_N-p_U$，第二段长度平方为 $\|p_U\|^2+2tp_U^Tv+t^2\|v\|^2$，单调非递减，非退化时严格递增。第一段显然范数递增，模型因 $p_U$ 是射线极小点而递减。第二段 $g+B(p_U+tv)=-(1-t)Bv$，故模型导数为 $-(1-t)v^TBv\le0$。若半径在第一段内截断，恰为 Cauchy 步；否则 Cauchy 步已经为 $p_U$，第二段及牛顿终点都不增模型，故至少达到 Cauchy 下降。
+
+</div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+由线积分，
+$$
+f(x+p)-f(x)-g^Tp=\int_0^1(\nabla f(x+tp)-g)^Tp\,dt,
+$$
+其绝对值至多 $L\|p\|^2/2$。模型的二次附加项绝对值至多 $M\|p\|^2/2$，故真实减少和预测减少之差的绝对值至多 $(L+M)\Delta_k^2/2$，即 $|\rho_k-1|\le(L+M)\Delta_k^2/(2D_k)$。当 $\Delta_k\le\|g_k\|/M$，由下降证书，$D_k\ge\kappa\|g_k\|\Delta_k$。因此若
+$$
+\Delta_k\le a\|g_k\|,\qquad a=\min(1/M,2\kappa(1-\eta_2)/(L+M)),
+$$
+则 $|\rho_k-1|\le1-\eta_2$，故 $\rho_k\ge\eta_2$，达到高质量接受阈值。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+令 $\delta_\varepsilon=\min(\Delta_0,\gamma_-a\varepsilon)$。未达到容差时 $\|g_k\|>\varepsilon$。归纳：初始半径不小于 $\delta_\varepsilon$；若接受则半径保持或扩大（且维持上限），仍不小于它；若拒绝，因 $\Delta_k\le a\|g_k\|$ 必接受，必有 $\Delta_k>a\|g_k\|>a\varepsilon$，所以 $\Delta_{k+1}=\gamma_-\Delta_k>\gamma_-a\varepsilon\ge\delta_\varepsilon$。因此在达标前半径有正下界。
+
+若固定点梯度非零并连续拒绝，则经过 $r$ 次拒绝半径成为 $\gamma_-^r\Delta_k$，趋于零。由于点不变，梯度范数也不变，有限次后必小于或等于 $a\|g_k\|$，高质量接受条件成立，矛盾。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+由第2题的半径下界，$\delta_\varepsilon\le \gamma_-a\varepsilon\le\varepsilon/M$，故达标前每个接受步的目标减少量至少
+$$
+\eta_1\kappa\varepsilon\min(\delta_\varepsilon,\varepsilon/M)
+=\eta_1\kappa\varepsilon\delta_\varepsilon.
+$$
+目标总减少至多 $F=f(x_0)-f_{\inf}$，因此 $A_K\le F/(\eta_1\kappa\varepsilon\delta_\varepsilon)$。接受时半径增长因子至多 $\gamma_+$，拒绝时恰为 $\gamma_-$，所以
+$$
+\delta_\varepsilon\le \Delta_K\le\Delta_0\gamma_+^{A_K}\gamma_-^{R_K}.
+$$
+取对数并用 $\log\gamma_-<0$，得 $R_K\le(\log(\Delta_0/\delta_\varepsilon)+A_K\log\gamma_+)/(-\log\gamma_-)$. 加上接受次数即给有限试探上界。因此不可能永远不达标；当 $\varepsilon$ 充分小时 $\delta_\varepsilon=\gamma_-a\varepsilon$，总上界为 $O(\varepsilon^{-2}+\log(1/\varepsilon))=O(\varepsilon^{-2})$，只计外层试探。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+若 $\|g_k\|\ge b>0$，接受时目标下降至少 $\eta_1\kappa b\min(\Delta_k,b/M)$。由 $\Delta_k\le\Delta_{\max}$ 和步长界，
+$$
+f(x_k)-f(x_{k+1})\ge
+\eta_1\kappa b\min(1,b/(M\Delta_{\max}))\|x_{k+1}-x_k\|.
+$$
+拒绝时两边均零。函数有下界，因此求和给大梯度处位移总和有限。
+
+若梯度范数不趋零，则由 $\liminf\|g_k\|=0$ 可取 $\varepsilon>0$，有无穷多个不交指标区间 $[s_j,t_j)$，起点范数 $\ge2\varepsilon$，终点范数 $<\varepsilon$，且各区间内范数均 $\ge\varepsilon$。由梯度 Lipschitz，
+$$
+\varepsilon<L\|x_{s_j}-x_{t_j}\|\le L\sum_{k=s_j}^{t_j-1}\|x_{k+1}-x_k\|.
+$$
+如此无穷多个不交区间使大梯度位置的位移总和无穷，矛盾。故全序列梯度趋零。此处没有声称迭代点本身收敛。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+在 $x\ne0$，模型 $m(p)=xp+p^2/2$，无约束极小步 $-x$。截断到 $[-\Delta,\Delta]$ 得 $p=-\operatorname{sgn}(x)\min(|x|,\Delta)$。模型恰等于 $f(x+p)-f(x)$，且 $D>0$，故 $\rho=1$，接受并把半径乘 $\gamma_+$ 后截于上限。给定数据下，
+$$
+\begin{array}{c|c|c|c|c}
+k&x_k&\Delta_k&p_k&x_{k+1}\\\hline
+0&1&1/4&-1/4&3/4\\
+1&3/4&1/2&-1/2&1/4\\
+2&1/4&1&-1/4&0
+\end{array}
+$$
+前三步验收比均为一；第四次检查发现梯度为零而停止。没有必要在驻点上再计算分母为零的验收比。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+模型连续且 $\sigma\|p\|^3/3$ 在无穷处压倒二次和一次项，故有全局最小点。该点一阶必要条件为 $g+Bp+\sigma\|p\|p=0$，记 $\lambda=\sigma\|p\|$。若 $p=0$，则 $g=0$，三次项在零点 Hessian 为零，二阶必要条件给 $B\succeq0$。若 $p\ne0$，任取单位向量 $v$ 使 $p^Tv\ne0$，令 $q=p-2(p^Tv)v$，两者范数相等，模型差为
+$$
+m(q)-m(p)=\tfrac12(q-p)^T(B+\lambda I)(q-p)=2(p^Tv)^2v^T(B+\lambda I)v .
+$$
+由最小性及连续性推出所有方向二次型非负，即 $B+\lambda I\succeq0$。
+
+反之，若三条证书成立，令 $r=\|p\|,t=\|q\|$，利用驻点关系展开得
+$$
+m(q)-m(p)=\tfrac12(q-p)^T(B+\lambda I)(q-p)
++\tfrac{\sigma}{6}(t-r)^2(2t+r)\ge0 .
+$$
+故全局最优，且移位矩阵正定时解唯一。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+令 $\theta_i$ 为 $B$ 特征值，$b=U^Tg$，$\lambda_0=\max(0,-\min\theta_i)$。当 $\lambda>\lambda_0$，$p(\lambda)=-U(b_i/(\theta_i+\lambda))_i$，长度平方为 $\sum_i b_i^2/(\theta_i+\lambda)^2$，并必须满足 $\|p(\lambda)\|=\lambda/\sigma$。若 $g\ne0$，左侧严格递减到零、右侧严格递增至无穷；若下端极限大于 $\lambda_0/\sigma$，由连续性有唯一开区间根，移位矩阵正定使全局解唯一。
+
+若下端极限不大于 $\lambda_0/\sigma$，则 $g$ 在 $B+\lambda_0I$ 的零空间投影必为零。记 $p_0=-(B+\lambda_0I)^\dagger g$，其范数不超过 $\lambda_0/\sigma$。当 $\lambda_0>0$，在零空间中选 $z$ 使 $\|z\|^2=(\lambda_0/\sigma)^2-\|p_0\|^2$，并令 $p=p_0+z$；正交性保证长度条件，方程和半正定性也自动满足。若 $\lambda_0=0$ 且下端范数为零，则 $p=0,g=0,B\succeq0$。对于 $g=0$ 的负曲率情形，取最小特征方向并补足长度即可。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+$B=\operatorname{diag}(-2,1),g=(0,1)^T,\sigma=2$，故 $\lambda_0=2$，$B+2I=\operatorname{diag}(0,3)$，$p_0=(0,-1/3)^T$，所需长度 $\lambda_0/\sigma=1$。第一坐标可取 $\pm\sqrt{1-1/9}=\pm2\sqrt2/3$，故两全局解 $p=(\pm2\sqrt2/3,-1/3)^T$。计算
+$$
+g^Tp+\tfrac12p^TBp=-7/6,\qquad(\sigma/3)\|p\|^3=2/3,
+$$
+模型值 $-1/2$。若 $g=0$，$B$ 最小特征值为 $-\nu<0$，取任一对应单位向量 $v$，令 $p=(\nu/\sigma)v$，则 $(B+\nu I)p=0$、$\sigma\|p\|=\nu$、$B+\nu I\succeq0$，故全局最优，值为 $-\nu^3/(6\sigma^2)$。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+令 $r=\|p\|,\lambda=\sigma r$，由 $g=-(B+\lambda I)p$，
+$$
+-m(p)=p^T(B+\lambda I)p-\tfrac12p^TBp-\tfrac\sigma3 r^3
+=\tfrac12p^T(B+\lambda I)p+\tfrac{\sigma}{6}r^3
+\ge \sigma r^3/6.
+$$
+若 $B$ 的最小特征值为 $-\nu<0$，则半正定条件迫使 $\lambda=\sigma r\ge\nu$，于是 $-m(p)\ge\nu^3/(6\sigma^2)$。另可取对应单位特征向量 $v$ 的符号使 $g^Tv\le0$，用比较步 $q=\nu v/\sigma$，直接得 $m(q)\le-\nu^3/(6\sigma^2)$。特别当 $g=0$ 且用该最小特征方向，$B+\lambda I$ 在 $p$ 上为零，模型减少恰为 $\sigma r^3/6$，故常数 $1/6$ 可达。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+若 $g\ne0$，对固定 $r=|p|$，一次项最小的符号为 $p=-\operatorname{sgn}(g)r$。沿该符号，驻点正根化为 $\sigma r^2+br=|g|$，所以
+$$
+r=\frac{-b+\sqrt{b^2+4\sigma|g|}}{2\sigma}>0.
+$$
+此时移位 $b+\sigma r=(b+\sqrt{b^2+4\sigma|g|})/2>0$，故满足全局最优性证书并唯一。代入 $g=1,b=-1,\sigma=1$，得 $p=-(1+\sqrt5)/2$，$\lambda=r$，$b+\lambda=(\sqrt5-1)/2>0$。若 $g=0,b\ge0$，三次非负且仅零点最小，$b<0$ 时 $p=\pm(-b/\sigma)$ 两点满足证书。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+记 $g=\nabla f(x),B=\nabla^2f(x)$。梯度差通过积分
+$$
+\nabla f(x+p)-g-Bp=\int_0^1(\nabla^2f(x+tp)-B)p\,dt
+$$
+得到绝对范数至多 $L\|p\|^2/2$。对 $tp$ 同样应用该界，再沿线段积分其和一次、二次项后的差，得函数余量至多 $\int_0^1(L/2)t^2\|p\|^3dt=L\|p\|^3/6$。若 $\sigma\ge L/2$，$L/6\le\sigma/3$，故
+$$
+f(x+p)-f(x)\le g^Tp+\tfrac12p^TBp+\tfrac\sigma3\|p\|^3=m_\sigma(p).
+$$
+这对任意 $p$ 成立，并非只对小步的形式近似。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+精确全局步的证书给 $g+Bp=-\sigma\|p\|p$、$B+\sigma\|p\|I\succeq0$。记 $r=\|p\|$，将梯度 Taylor 余量相加，
+$$
+\|\nabla f(x+p)\|\le\|g+Bp\|+Lr^2/2=(\sigma+L/2)r^2 .
+$$
+任一单位 $v$ 由 Hessian Lipschitz，有 $v^T\nabla^2f(x+p)v\ge v^TBv-Lr\ge-(\sigma+L)r$，取最小即得二阶证书。若新点梯度 $>\varepsilon_g$，则 $r>\sqrt{\varepsilon_g/(\sigma+L/2)}$；若最小 Hessian 特征值 $<-\varepsilon_H$，则 $r>\varepsilon_H/(\sigma+L)$。至少一个失败即给两阈值最小值的严格下界。零步则直接满足 $g=0,B\succeq0$。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+固定 $\sigma\ge L/2$，模型为上界，且每步 $D_k=-m_\sigma(p_k)\ge\sigma\|p_k\|^3/6$，故 $f(x_k)-f(x_{k+1})\ge\sigma\|p_k\|^3/6$。累加得到 $\sum_k\|p_k\|^3\le6F/\sigma$，$F=f(x_0)-f_{\inf}$。给定容差并置
+$$
+r_*=\min(\sqrt{\varepsilon_g/(\sigma+L/2)},\varepsilon_H/(\sigma+L)).
+$$
+若前 $N$ 步新点均不达标，则由第2题各步长 $>r_*$，于是 $N\sigma r_*^3/6\le F$，首次达标最多再一步。对固定 $F,\sigma,L$，复杂度阶为 $\max(\varepsilon_g^{-3/2},\varepsilon_H^{-3})$。
+
+若迭代无限，则三次和有限使 $\|p_k\|\to0$。第2题给新点梯度趋零、负曲率残差趋零。由梯度和 Hessian 的连续性，每个有限聚点满足 $\nabla f=0,\nabla^2f\succeq0$，但此非充分局部极小条件，且未证明位置序列自身收敛。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+若 $\sigma_k\ge L/2$，模型为目标上界，必有 $\rho_k\ge1>\eta$，不会拒绝。因此拒绝时 $\sigma_k<L/2$ 并更新 $\gamma\sigma_k<\gamma L/2$；接受时更新不超过原参数。归纳得全部参数介于 $\sigma_{\min}$ 和 $\sigma_{\max}=\max(\sigma_0,\gamma L/2)$。若连续拒绝，每次乘 $\gamma>1$，会超出此上界，矛盾。
+
+在前 $N$ 次试探，拒绝每次精确增长 $\gamma$ 倍，接受因截断最多降低 $\gamma$ 倍，因此
+$$
+\sigma_N\ge\sigma_0\gamma^{R_N-A_N}.
+$$
+结合参数上界，取对数得到 $R_N\le A_N+\log(\sigma_{\max}/\sigma_0)/\log\gamma$。从而总失败试探数有明确预算。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+每个接受步的函数下降至少 $\eta D_k\ge \eta\sigma_{\min}\|p_k\|^3/6$。所以接受步的长度三次和至多 $6F/(\eta\sigma_{\min})$。令
+$$
+\widehat r_*=\min(\sqrt{\varepsilon_g/(\sigma_{\max}+L/2)},\varepsilon_H/(\sigma_{\max}+L)).
+$$
+若接受后的新点仍未达到联合容差，由第2题及 $\sigma_k\le\sigma_{\max}$ 得 $\|p_k\|>\widehat r_*$。每个这种步消耗至少 $\eta\sigma_{\min}\widehat r_*^3/6$ 的目标预算，故未达标接受步次数上界为 $6F/(\eta\sigma_{\min}\widehat r_*^3)$，最多再一次达标接受步。第4题失败试探数量由接受次数加固定常数控制，所以总外层复杂度也是 $O(\max(\varepsilon_g^{-3/2},\varepsilon_H^{-3}))$。
+
+若无限迭代，则不能从某步起永远拒绝，所以存在无限接受步。三次和有限使这些步长度趋零；新点梯度及负曲率残差由第2题和参数上界趋零。所有在两接受之间的拒绝迭代保持最近接受点不变，因而完整迭代点序列的两残差也趋零。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+若 $D$ 正生成，对单位 $g$，若所有 $g^Td\ge0$，则每个非负组合与 $g$ 内积亦非负；而 $-g$ 有此表示且内积 $-1$，矛盾。所以每个单位 $g$ 的 $\max_{d\in D}(-g^Td)>0$，连续函数在紧单位球上达到正最小值 $\kappa$。反向若 $\kappa>0$ 而 $0$ 不在凸包内部，由有限维分离或支撑超平面定理存在非零 $g$ 使 $g^Td\ge0$ 对所有 $d$，归一化即违背 $\kappa>0$。因此凸包含原点某邻域；对任意 $y\ne0$，取小的 $t>0$，使 $ty\in\operatorname{conv} D$，写 $ty=\sum\alpha_id_i$（$\alpha_i\ge0,\sum\alpha_i=1$），除以 $t$ 得非负线性组合。零向量自动可表示。对于坐标正负方向，$\max_d(-g^Td)=\max_i|g_i|$；单位向量满足 $1=\sum g_i^2\le n\max_i|g_i|^2$ 故 $\kappa\ge1/\sqrt n$，由 $(1,\ldots,1)/\sqrt n$ 取到等号。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+沿单位方向 $d$ 用微积分基本定理，
+$$
+f(x+\Delta d)-f(x)
+=\int_0^\Delta\nabla f(x+td)^Td\,dt
+\le\Delta\nabla f(x)^Td+\int_0^\Delta Lt\,dt
+=\Delta\nabla f(x)^Td+L\Delta^2/2.
+$$
+由题1，取 $d$ 使 $\nabla f(x)^Td\le-\kappa\|\nabla f(x)\|$（零梯度时结论自动成立），方向下降量至少为 $\kappa\|\nabla f(x)\|\Delta-L\Delta^2/2$。完整轮询失败意味着所有方向下降量小于 $\sigma\Delta^2$，所以前式小于 $\sigma\Delta^2$，除以 $\kappa\Delta>0$ 得
+$$
+\|\nabla f(x)\|\le(\sigma+L/2)\Delta/\kappa.
+$$
+该结论使用了整个轮询的失败，单个方向失败不足以保证覆盖最陡下降的方向也失败。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+令 $\delta_\varepsilon=\kappa\varepsilon/(\sigma+L/2)$，在尺度 $\le\delta_\varepsilon$ 的失败点停下，题2保证目标。步长初始为 $\Delta_0$，只在非终止失败时从 $\Delta>\delta_\varepsilon$ 缩小至 $\theta\Delta>\theta\delta_\varepsilon$，所以每次尝试都至少 $\underline\Delta=\min(\Delta_0,\theta\delta_\varepsilon)$。每成功步至少降低 $\sigma\underline\Delta^2$，目标值有下界，故 $N_s\le(f(x_0)-f_*)/(\sigma\underline\Delta^2)$。失败次数每累计一次尺度乘 $\theta$；首次不超过 $\delta_\varepsilon$ 所需缩小次数至多
+$$
+M=\max(0,\lceil\log(\Delta_0/\delta_\varepsilon)/\log(1/\theta)\rceil).
+$$
+其后下一个失败终止，所以失败次数 $N_f\le M+1$。总迭代次数既然有有限上界，必终止。每次全轮询用 $m$ 次新评价并缓存基点值，初次另用一次，评价数 $\le1+m(N_s+N_f)$，即书中界。实际认证停点需要已知 $\kappa>0$ 的下界以及 $L$ 的上界；$f_*$ 只用于复杂度分析，并非每次迭代所需输入。若固定方向集、$\Delta_0,\theta,L,\sigma$，当 $\varepsilon$ 足够小时 $\underline\Delta=\theta\delta_\varepsilon$ 正比于 $\varepsilon$，于是成功次数 $O(\varepsilon^{-2})$、失败次数 $O(\log(1/\varepsilon))$。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+假如失败次数有限，则此后步长固定正且每步成功，函数按固定正量无限下降，与有下界矛盾。故失败无限、$\Delta_k\to0$，由失败证书可找到梯度趋零的失败子序列。再利用完整轮询选择实际函数值最小的候选，成功下降量至少为覆盖方向的 $\kappa\|\nabla f(x_i)\|\Delta_i-L\Delta_i^2/2$。
+
+若全序列梯度不趋零，则存在 $\varepsilon>0$ 与任意晚的 $k$ 使梯度范数 $\ge\varepsilon$。在失败子序列中必有后续梯度 $<\varepsilon/2$ 的点；记首个如此的下标为 $j>k$。令 $k$ 足够晚使 $\Delta_i\le\kappa\varepsilon/(2L)$ 对 $i\ge k$。则每个 $k\le i<j$ 的成功步下降至少 $\kappa\varepsilon\Delta_i/4$。由反三角和 Lipschitz 梯度，
+$$
+\varepsilon/2<\|\nabla f(x_k)-\nabla f(x_j)\|\le L\|x_k-x_j\|
+\le L\sum_{\substack{k\le i<j\\i\text{ 成功}}}\Delta_i .
+$$
+失败不移动，故将成功下降求和得到 $f(x_k)-f(x_j)>\kappa\varepsilon^2/(8L)$。而全部目标值单调有界，趋于有限极限，足够晚的差不可能达到该正下界。由反证得 $\|\nabla f(x_k)\|\to0$。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+对 $d=\pm e_i$，真实下降精确为
+$$
+f(x)-f(x+\Delta d)=-\Delta x^Td-\Delta^2/2.
+$$
+于是最佳方向的真实下降为 $\Delta\max_i|x_i|-\Delta^2/2$。成功恰好当 $\max_i|x_i|\ge(\sigma+1/2)\Delta$；失败则各分量绝对值 $<(\sigma+1/2)\Delta$，故 $\|\nabla f(x)\|=\|x\|<\sqrt n(\sigma+1/2)\Delta$。这里 $L=1$、$\kappa=1/\sqrt n$，就是一般证书的右端。取 $a=(\sigma+1/2)\Delta-h>0$，$h>0$ 任意小，令 $x=(a,\ldots,a)$。每个方向的下降最多 $\sigma\Delta^2-h\Delta$，轮询失败，而 $\|\nabla f(x)\|/\Delta=\sqrt n(\sigma+1/2-h/\Delta)$ 任意接近 $\sqrt n(\sigma+1/2)$。因此在这个模型和成功判据下，不能将失败证书中的该常数统一改为任何更小的常数。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+设真实下降 $A_d=f(x)-f(x+\Delta d)$，测得下降 $\widetilde A_d=\widetilde f(x)-\widetilde f(x+\Delta d)$。基点与试探点的绝对误差各至多 $\eta$，故 $|A_d-\widetilde A_d|\le2\eta$。接受条件 $\widetilde A_d\ge\sigma\Delta^2+2\eta$ 保证 $A_d\ge\sigma\Delta^2$，这是第一项 $2\eta$ 的来源。若完整轮询失败，则所有 $\widetilde A_d<\sigma\Delta^2+2\eta$；从测得下降推回真实下降又需另加 $2\eta$，所以所有 $A_d<\sigma\Delta^2+4\eta$。而覆盖方向下降至少 $\kappa\|\nabla f(x)\|\Delta-L\Delta^2/2$，故
+$$
+\|\nabla f(x)\|\le \frac{(\sigma+L/2)\Delta+4\eta/\Delta}{\kappa}.
+$$
+若误差不是均值零或相互独立，这个确定性推导仍然成立。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+令 $B=\sigma+L/2$。对 $\eta>0,\Delta>0$，$B\Delta+4\eta/\Delta\ge2\sqrt{4B\eta}=4\sqrt{B\eta}$，等号当 $B\Delta=4\eta/\Delta$，即 $\Delta_*=2\sqrt{\eta/B}$。故最小证书容差为 $4\sqrt{B\eta}/\kappa$。固定此尺度进行轮询，每成功步实际下降至少 $\sigma\Delta_*^2$，由下界得成功次数 $\le F_0B/(4\sigma\eta)$。不可能无限成功，所以首次失败终止（失败一次），每次基点和候选最多 $m+1$ 次评价，总评价数至多 $(m+1)(1+F_0B/(4\sigma\eta))$。
+
+要求证书不超过 $\varepsilon$ 等价于 $B\Delta^2-\kappa\varepsilon\Delta+4\eta\le0$，因二次项正，区间非空当且仅当 $\kappa^2\varepsilon^2\ge16B\eta$；此时两根由二次公式给 $(\kappa\varepsilon\pm\sqrt{\kappa^2\varepsilon^2-16B\eta})/(2B)$，均正，根之间的闭区间恰为所求。若判别式为零，可行区间退化为恰一个尺度 $\Delta_*$。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+在 $\eta_k=\gamma\Delta_k^2$ 下，失败证书为 $\|\nabla f(x_k)\|\le(B+4\gamma)\Delta_k/\kappa$。设 $\delta_\varepsilon=\kappa\varepsilon/(B+4\gamma)$，首次在 $\Delta_k\le\delta_\varepsilon$ 失败即终止。与第109章相同，所有尺度至少 $\underline\Delta=\min(\Delta_0,\theta\delta_\varepsilon)$，因为缩小只发生在较大尺度的非终止失败；每成功步下降至少 $\sigma\underline\Delta^2$，故 $N_s\le F_0/(\sigma\underline\Delta^2)$。失败次数
+$$
+N_f\le1+\max(0,\lceil\log(\Delta_0/\delta_\varepsilon)/\log(1/\theta)\rceil).
+$$
+总评价次数不超过 $(m+1)(N_s+N_f)$，因基点可能需以新精度重新求值。$\varepsilon$ 足够小且其余参数固定时为 $O(\varepsilon^{-2})$。在每次评价成本至多 $C\eta_k^{-p}$ 的假设下，因 $\eta_k=\gamma\Delta_k^2\ge\gamma\underline\Delta^2>0$，每次成本至多 $C\gamma^{-p}\underline\Delta^{-2p}$，总工作量乘上评价次数得到 $O(\varepsilon^{-2-2p})$。此式针对按预算请求精度，若误差上界仅为 $\eta_k\le\gamma\Delta_k^2$ 却可能花成本取得更小的 $\eta_k$，不能由此推出相同的实际工作量上界。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+真实最佳方向 $d_*$ 与测得最佳方向 $\widehat d$ 不一定相同。但误差界和测得最优性给 $A_{\widehat d}\ge\widetilde A_{\widehat d}-2\eta_k\ge\widetilde A_{d_*}-2\eta_k\ge A_{d_*}-4\eta_k$。由覆盖方向下界与 $\eta_k\le\gamma\Delta_k^2$，实际成功下降至少
+$$
+\kappa\|\nabla f(x_k)\|\Delta_k-(L/2+4\gamma)\Delta_k^2.
+$$
+认证充分下降又保证成功至少减少 $\sigma\Delta_k^2$。若无限运行，固定正尺度不能无限成功，因此失败无限、$\Delta_k\to0$，且失败梯度依证书趋零。若任意晚存在梯度 $\ge\varepsilon>0$ 的点 $k$，记下一首次梯度 $<\varepsilon/2$ 的点为 $j$（由失败子序列必存在）。可令 $k$ 足够晚使 $(L/2+4\gamma)\Delta_i\le\kappa\varepsilon/4$，于是在 $k\le i<j$ 的成功步下降至少 $\kappa\varepsilon\Delta_i/4$。Lipschitz 梯度迫使该区间成功步长度和至少大于 $\varepsilon/(2L)$，因为两端梯度差模大于 $\varepsilon/2$。故这段实际函数值下降超过 $\kappa\varepsilon^2/(8L)$，与沿成功和失败单调收敛的函数值相矛盾。结论为全序列梯度趋零。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+取 $\omega=\sqrt{L/\eta}$、$f_1(x)=\eta\sin(\omega x)$ 及 $f_2(x)=\eta\cos(\omega x)$。两函数均光滑且有下界 $-\eta$，二阶导模最多 $\eta\omega^2=L$。对两者同一个返回函数 $\widetilde f(x)=0$ 满足逐点绝对误差不超过 $\eta$，所以任何只接收这个函数值记录的确定性算法，若返回点，必是同一个 $x$。而
+$$
+|f_1'(x)|^2+|f_2'(x)|^2=L\eta(\cos^2(\omega x)+\sin^2(\omega x))=L\eta.
+$$
+至少一个导数平方 $\ge L\eta/2$。因此不存在对全部允许函数及误差记录的统一确定性保证，要求输出点导数模严格小于 $\sqrt{L\eta/2}$；这里可以按算法输出选择造成坏情况的真实函数，但不是说对两种函数都必然失败。
+
+对于随机化算法，固定共同返回记录，令输出 $X$ 的分布由它自己的随机性决定。两种潜在真实函数下该分布相同。对上述逐点平方和式取期望，至少一个固定 $i$ 满足 $\mathbb E|f_i'(X)|^2\ge L\eta/2$，故最坏函数的均方根梯度保证不能严格低于平方根尺度。它不意味着每个随机结果都在同一个固定函数上失败。高维只需以第一坐标替换自变量，两种函数的梯度和 Hessian 范数界保持，故信息下界仍成立。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+在 $x$ 和 $x+\Delta v_i$ 插值，斜率满足 $Vg=(y_i-y_0)_i/\Delta=d$。由梯度 Lipschitz 的线积分，
+$$
+f(x+\Delta v_i)-f(x)=\Delta v_i^T\nabla f(x)+r_i,\qquad |r_i|\le (L/2)\Delta^2\|v_i\|^2.
+$$
+设 $e_i,e_0$ 为绝对值至多 $\eta$ 的评价误差，则 $V(g-\nabla f)=(r_i+e_i-e_0)_i/\Delta$。乘 $V^{-1}$ 并分别用三角不等式、逐项界，
+$$
+\|g-\nabla f\|\le\|V^{-1}\|_2\left(\frac{L\Delta}{2}(\sum_i\|v_i\|^4)^{1/2}+\frac{2\eta\sqrt n}{\Delta}\right).
+$$
+若计算出的 $\widetilde g$ 不完全解方程，其残差 $r_{\rm lin}=V\widetilde g-d$，有 $\widetilde g-g=V^{-1}r_{\rm lin}$，故只需在原证书右侧另加 $\|V^{-1}\|_2\|r_{\rm lin}\|$。由于 $\|V^{-1}\|_2=1/\sigma_{\min}(V)$，当几何近退化时同样大小的余项、数据噪声和求解残差将被大幅放大；仿射独立只说明最小奇异值严格正，并不能保证它足够大。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+中心 Taylor 余项给 $|f(x+s)-f(x)-\nabla f(x)^Ts|\le L\|s\|^2/2$，故对 $\|s\|\le\Delta$，
+$$
+|f(x+s)-m(x+s)|\le\eta+\Delta\|g-\nabla f(x)\|+L\Delta^2/2,\quad
+\|\nabla f(x+s)-g\|\le L\Delta+\|g-\nabla f(x)\|.
+$$
+若 $\|V^{-1}\|\le K$、$\eta\le\gamma\Delta^2$，则中心梯度误差 $\le A\Delta$，$A=K\sqrt n(L/2+2\gamma)$，所以函数与梯度统一界分别为 $(\gamma+A+L/2)\Delta^2$ 和 $(L+A)\Delta$。固定 $\eta>0$ 时，算术几何均值给 $L\Delta/2+2\eta/\Delta\ge2\sqrt{L\eta}$，在 $\Delta=2\sqrt{\eta/L}$ 取等，故此简化证书的最优尺度与误差为所述公式。
+
+取 $v_1=(1,0),v_2=(\cos\vartheta,\sin\vartheta)$，$0<\vartheta<\pi/2$，$f=0$，合法噪声返回 $0,\eta,-\eta$。插值方程给 $g_1=\eta/\Delta$、$\cos\vartheta\,g_1+\sin\vartheta\,g_2=-\eta/\Delta$，所以 $g_2=-\eta(1+\cos\vartheta)/(\Delta\sin\vartheta)$。当固定 $\Delta,\eta>0$ 而 $\vartheta\downarrow0$，该值绝对值趋无穷。所有点都在采样球内且每次几何可逆，却没有统一梯度误差界，这证明控制几何形状不可少。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+在 $\mathbb R^{n+1}$ 令 $a_i=e_i-\mathbf1/(n+1)$，则 $a_i\perp\mathbf1$、$\sum_i a_i=0$、$\|a_i\|^2=n/(n+1)$、$a_i^Ta_j=-1/(n+1)$（$i\ne j$）。又 $\sum_i a_i a_i^T=I-\mathbf1\mathbf1^T/(n+1)$ 是在 $\mathbf1^\perp$ 上的恒等投影。将 $a_i$ 乘 $\sqrt{(n+1)/n}$ 后经过等距坐标识别至 $\mathbb R^n$，即得到单位向量 $w_i$，其和为零、互相内积 $-1/n$ 以及框架恒等式 $\sum_iw_iw_i^T=(n+1)I/n$。若仿射插值满足 $y_i=a+\Delta g^Tw_i$，求和及乘 $w_i$ 后求和分别得
+$$
+a=\frac{\sum_i y_i}{n+1},\qquad
+g=\frac{n}{(n+1)\Delta}\sum_i y_i w_i.
+$$
+反过来把这两个值代到第 $j$ 个插值条件：$\Delta g^Tw_j=[ny_j-\sum_{i\ne j}y_i]/(n+1)=y_j-a$。因此确实满足所有采样点；而任何解必须具有上述表达式，所以唯一。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+写 $y_i=f(x)+\Delta\nabla f(x)^Tw_i+r_i+e_i$，$|r_i+e_i|\le B_\Delta=L\Delta^2/2+\eta$。由方向和为零，$a-f(x)=\frac1{n+1}\sum_i(r_i+e_i)$，故绝对值 $\le B_\Delta$。令 $W=(w_0,\ldots,w_n)$，则 $WW^T=(n+1)I/n$，所以 $\|W\|=\sqrt{(n+1)/n}$。积分余项向量的 Euclidean 范数至多 $\sqrt{n+1}B_\Delta$，代斜率表达式得
+$$
+\|g-\nabla f(x)\|\le\frac{n}{(n+1)\Delta}\|W\|\sqrt{n+1}\,B_\Delta=\sqrt n(L\Delta/2+\eta/\Delta).
+$$
+$a$ 为截距，球内函数模型误差取 $\|s\|\le\Delta$，有 $\le B_\Delta+\Delta\|g-\nabla f(x)\|+L\Delta^2/2$，而梯度误差 $\le L\Delta+\|g-\nabla f(x)\|$。若 $\eta\le\gamma\Delta^2$，令 $A=\sqrt n(L/2+\gamma)$，上述两者成为 $(L+\gamma+A)\Delta^2$ 与 $(L+A)\Delta$，即 fully linear。对固定 $\eta>0$，$L\Delta/2+\eta/\Delta\ge\sqrt{2L\eta}$，在 $\Delta=\sqrt{2\eta/L}$ 取等，比起以中心为顶点的简化证书，噪声项系数少了一半，且无需方向矩阵逆的几何上界。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+仿射 $f(x+s)=f(x)+b^Ts$ 在精确评价下余项及噪声皆为零，由插值的唯一性即 $a=f(x),g=b$。球对称二次型 $f(z)=a_0+b^Tz+L\|z\|^2/2$ 在点 $x+\Delta w_i$ 的 Taylor 余项等于 $L\Delta^2\|w_i\|^2/2=L\Delta^2/2$，对每个方向完全相同。由 $\sum_iw_i=0$，该统一余项对斜率的贡献为零，所以 $g=b+Lx=\nabla f(x)$；截距为 $f(x)+L\Delta^2/2$。在 $n=1$ 时正单纯形是 $w_0=1,w_1=-1$，显式公式为
+$$
+a=(y_++y_-)/2,\qquad
+g=(y_+-y_-)/(2\Delta).
+$$
+这正是中心差分，其梯度误差由上一题界为 $L\Delta/2+\eta/\Delta$（若两点的余项相消或有更高阶光滑性，可更好，但不由当前条件自动得出）。截距误差至多 $L\Delta^2/2+\eta$，精确球对称二次型中截距误差恰为 $L\Delta^2/2$。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+证书 $\|g-\nabla f(x)\|\le A\Delta$ 使 $\|\nabla f(x)\|\le\|g\|+A\Delta$，所以第一条件一旦成立，输出点必满足容差。令 $\delta_*=\theta\varepsilon/[A(1+\theta)]$。若 $\Delta\le\delta_*$ 而第一条件不成立，则 $\|g\|>\varepsilon-A\Delta\ge\varepsilon/(1+\theta)$，从而 $A\Delta\le\theta\varepsilon/(1+\theta)<\theta\|g\|$，第二条件成立。缩小动作只发生在两条件均不成立时，故每次缩小前 $\Delta>\delta_*$，而连续乘 $\rho<1$ 的序列有限次即可到 $\delta_*$ 以下。内循环必结束。特别若 $\nabla f(x)=0$，证书给 $\|g\|\le A\Delta$，当 $2A\Delta\le\varepsilon$ 时必终止，而不是错误要求在零梯度处仍满足相对误差条件。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+接受条件 $A\Delta\le\theta\|g\|$ 联合证书给 $\|\nabla f-g\|\le\theta\|g\|$。因此 $\langle\nabla f,g\rangle\ge\|g\|^2-\|\nabla f-g\|\|g\|\ge(1-\theta)\|g\|^2$。取 $\alpha=(1-\theta)/L$，用 $L$-光滑性，
+$$
+f(x-\alpha g)\le f(x)-\alpha(1-\theta)\|g\|^2+L\alpha^2\|g\|^2/2
+=f(x)-\frac{(1-\theta)^2}{2L}\|g\|^2.
+$$
+而尚未终止使 $\|g\|+A\Delta>\varepsilon$，接受条件让左边至多 $(1+\theta)\|g\|$，故 $\|g\|>\varepsilon/(1+\theta)$。由此实际函数下降严格大于 $(1-\theta)^2\varepsilon^2/[2L(1+\theta)^2]$。证明只需要前述梯度证书和已知光滑度上界，不需要用新点的带噪返回值判定下降，所以不存在该比较环节的额外评价误差。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+令 $F_0=f(x_0)-f_*$，题2说明每个非终止接受动作至少下降 $D=(1-\theta)^2\varepsilon^2/[2L(1+\theta)^2]>0$，缩小动作不移动点。因此接受次数 $N_s\le F_0/D$。由于每次移动保持半径，整个算法中 $\Delta$ 只有在缩小动作处乘 $\rho$，并在 $\Delta\le\delta_*$ 时不能再缩小。故全程缩小次数
+$$
+N_r\le\max(0,\lceil \log(\Delta_0/\delta_*)/\log(1/\rho)\rceil).
+$$
+每次缩小后的半径 $>\rho\delta_*$，初始半径为 $\Delta_0$，所以全部已测试半径均不小于 $\underline\Delta=\min(\Delta_0,\rho\delta_*)$。每一次模型计算若非终止就必发生接受或缩小；两类动作总数有限，故必终止，最末一次模型用于输出证书。模型次数至多 $N_s+N_r+1$，每次最多 $m$ 个函数值，总评价界为 $m(N_s+N_r+1)$，代入即正文。其他参数固定下 $\delta_*$ 正比 $\varepsilon$，故成功为平方反比，缩小仅对数，评价 $O(m\varepsilon^{-2})$。全程保持半径而不每次外迭代重置，是缩小只计一次总账本的关键。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+中心正单纯形每个点请求误差 $\eta=\gamma\Delta^2$ 后，上一章保证 $\|g-\nabla f\|\le\sqrt n(L/2+\gamma)\Delta$，故可取 $A=\sqrt n(L/2+\gamma)$。若 $\gamma>0$ 且每次评价成本至多 $K\eta^{-p}$，题3得到所有已测试尺度 $\Delta\ge\underline\Delta$，从而单评价成本至多 $K\gamma^{-p}\underline\Delta^{-2p}$。总工作量上界为该数乘 $N_{\rm eval}$，在其他参数固定、$\varepsilon$ 足够小时 $\underline\Delta=\rho\delta_*\asymp\varepsilon$，$N_{\rm eval}=O(m\varepsilon^{-2})$，所以工作量 $O(m\varepsilon^{-2-2p})$。若固定绝对误差 $\eta>0$，中心证书 $\sqrt n(L\Delta/2+\eta/\Delta)$ 的最小值为 $\sqrt{2nL\eta}$，并不趋零；继续缩小时噪声反被除以更小的 $\Delta$ 放大。故不能由固定噪声导出任意精度的绝对 $A\Delta$ 证书，也就不能无条件保证很小 $\varepsilon$ 的内循环结束。应先降低噪声或改变精度目标，第110章的信息下界说明平方根分辨率在一般情况下不可避免。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+由强凸性，$f(y)\ge f(x)+\nabla f(x)^T(y-x)+\mu\|y-x\|^2/2$；对 $y$ 取下确界得 $f(x)-f(x_*)\le\|\nabla f(x)\|^2/(2\mu)$。在已接受模型下 $\|\nabla f(x)\|\le(1+\theta)\|g\|$，题2下降式给
+$$
+f(x^+)-f(x_*)\le f(x)-f(x_*)-\frac{(1-\theta)^2}{2L(1+\theta)^2}\|\nabla f(x)\|^2
+\le q(f(x)-f(x_*)),
+$$
+其中 $q=1-\mu(1-\theta)^2/[L(1+\theta)^2]\in(0,1)$。所以经过 $N$ 次接受步函数差至多 $q^NF_0$。另一方面，将 $y=x-\nabla f/L$ 代入光滑上界，得 $f(x_*)\le f(y)\le f(x)-\|\nabla f(x)\|^2/(2L)$，即 $\|\nabla f(x)\|^2\le2L(f(x)-f(x_*))$。非终止接受模型必须有 $\|\nabla f(x)\|\ge(1-\theta)\|g\|>(1-\theta)\varepsilon/(1+\theta)$，因此当
+$$
+q^NF_0\le\frac{(1-\theta)^2\varepsilon^2}{2L(1+\theta)^2}
+$$
+时已无下一次非终止接受的可能；题1的有限内循环保证算法终止。故接受次数至多相应的非负对数上取整（$F_0=0$ 时零次），全程缩小次数仍对数级，总评价次数 $O(m\log(1/\varepsilon))$。真实梯度已小并不自动推出当前 $g$ 的停止判定：例如 $\|\nabla f(x)\|\le\varepsilon/2$ 且已把采样缩至 $A\Delta\le\varepsilon/4$ 时，才可直接利用 $\|g\|+A\Delta\le\|\nabla f(x)\|+2A\Delta\le\varepsilon$ 认证终止。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+沿坐标直线积分给
+$$
+\frac{f(x+he_i)-f(x-he_i)}{2h}
+=\frac1{2h}\int_{-h}^h\partial_i f(x+te_i)dt .
+$$
+写 $\partial_i f(x+te_i)=\partial_i f(x)+t\partial_{ii} f(x)+R_i(t)$，由 Hessian Lipschitz 条件和积分余项 $|R_i(t)|\le L_H|t|^2/2$。线性项在对称区间积分为零，截断误差至多 $L_H/(4h)\int_{-h}^h t^2dt=L_H h^2/6$。两带噪评价的差除以 $2h$，误差绝对值至多 $2\nu/(2h)=\nu/h$，所以平方和再开根给 $\|g-\nabla f(x)\|\le\sqrt d(L_Hh^2/6+\nu/h)$。梯度与 Hessian 对角共用 $x\pm he_i$ 的 $2d$ 次评价，所有对角再共用中心一次，每对不同坐标的混合分量需四个角点，共 $4\binom d2$ 次。总计 $1+2d+2d(d-1)=2d^2+1$；此账本假定同一点的已得评价值复用。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+对一元函数 $\varphi(t)=f(x+te_i)$，两次积分给 $\varphi(h)-\varphi(0)-h\varphi'(0)=\int_0^h(h-t)\varphi''(t)dt$，负向同理，求和得对称二阶差分为 $\int_{-h}^h(h-|t|)\partial_{ii}f(x+te_i)dt/h^2$。权积分为一，且 $\int_{-h}^h |t|(h-|t|)dt/h^2=h/3$，故截断至多 $L_H h/3$。噪声绝对系数之和为 $4/h^2$，于是合计 $L_Hh/3+4\nu/h^2$。对不等坐标，先对 $t$ 积分差分，再对 $u$ 积分差分，
+$$
+\sum_{\sigma,\tau}\sigma\tau f(x+\sigma he_i+\tau he_j)=
+\int_{-h}^h\int_{-h}^h\partial_{ij}f(x+te_i+ue_j)du\,dt.
+$$
+除以 $4h^2$，中心 Hessian 分量的差由 Lipschitz 乘最大半径 $\sqrt2h$ 控制，噪声至多 $4\nu/(4h^2)=\nu/h^2$。所有矩阵分量误差均不超过 $\sqrt2L_Hh+4\nu/h^2$，所以 Frobenius 范数、进而算子范数不超过 $d$ 倍。若单位向量 $v$ 满足 $v^THv<-\eta$ 且误差矩阵算子范数 $\le\eta$，则 $v^T\nabla^2f(x)v\le v^THv+\eta<0$，证实真实负曲率。对所有单位向量取最小二次型同样得到最小本征值误差至多 $\eta$。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+对 $L_H,\nu>0$，梯度误差中的两项 $L_H h^2,\nu/h$ 具有相同数量级要求 $h^3=\nu/L_H$；Hessian 中的两项 $L_Hh,\nu/h^2$ 也要求同一关系。代入 $h=(\nu/L_H)^{1/3}$，
+$$
+L_Hh^2=L_H^{1/3}\nu^{2/3},\quad \nu/h=L_H^{1/3}\nu^{2/3},\quad
+L_Hh=L_H^{2/3}\nu^{1/3},\quad \nu/h^2=L_H^{2/3}\nu^{1/3}.
+$$
+带入前两题的常数，梯度误差至多 $(7/6)\sqrt d L_H^{1/3}\nu^{2/3}$、Hessian 误差至多 $(\sqrt2+4)d L_H^{2/3}\nu^{1/3}$。固定正噪声时，$h$ 越小截断越小，却会使 $\nu/h,\nu/h^2$ 无界放大；所以不能以步长趋零代替提升评价精度。这里求数量阶的共同平衡，并不声称同一半径使两个有不同常数的上界各自取得精确最小值。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+由 $a\le\sqrt{3\eta/(\sqrt d\,\overline L)}$、$\overline L\ge L_H$，有 $\sqrt d L_H a^2/6\le\eta/2$；由 $b\le\eta a/(2\sqrt d)$，有 $\sqrt d b/a\le\eta/2$。代入 $h=a\sqrt\varepsilon,\ \nu\le b\varepsilon^{3/2}$，
+$$
+\sqrt d(L_Hh^2/6+\nu/h)\le\varepsilon\sqrt d(L_Ha^2/6+b/a)\le\eta\varepsilon.
+$$
+另一方面 $a\le\eta/(2\sqrt2d\,\overline L)$ 给 $d\sqrt2L_H a\le\eta/2$，$b\le\eta a^2/(8d)$ 给 $4db/a^2\le\eta/2$，故
+$$
+d(\sqrt2L_Hh+4\nu/h^2)\le\sqrt\varepsilon\,d(\sqrt2 L_Ha+4b/a^2)\le\eta\sqrt\varepsilon.
+$$
+两参数 $a,b$ 完全由固定的 $\eta,d,L_H$ 决定，均为正，并不随 $\varepsilon$ 改变。$\overline L\ge1$ 使 $L_H=0$ 时也有定义。于是同一组评价可以同时满足两个误差要求。
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+设 $h_*=(\nu/L_H)^{1/3}$，以 $f_\pm(t)=\pm\nu\sin(t/h_*)$ 为两种可能的真实函数。函数有界、三阶导数绝对值至多 $\nu/h_*^3=L_H$，所以属于同一 Lipschitz Hessian 类。允许评价 oracle 在一切输入返回零：误差 $-f_\pm(t)$ 的绝对值均至多 $\nu$，故两函数在所有查询记录上不可区分。真实导数在零点分别为 $\pm\nu/h_*$，任意相同估计 $a$ 对两者的误差和至少 $2\nu/h_*$，所以最坏误差至少 $\nu/h_*=L_H^{1/3}\nu^{2/3}$。换 $f_\pm$ 为 $\pm\nu\cos(t/h_*)$，二阶导数在零点分别为 $\mp\nu/h_*^2$，其余性质不变，得到 Hessian 最坏误差至少 $L_H^{2/3}\nu^{1/3}$。随机算法在共同应答下输出具有相同分布，由每次输出两误差之和的三角不等式，再取期望，至少一方的期望绝对误差不小于相应半间隔。该论证只要求指定点评价导数，不预设查询点或查询数；不应直接外推成任意优化策略的完整复杂度结论。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+模型 $m(p)=g^Tp+\tfrac12p^THp+M\|p\|^3/6$，取全局最小点 $p$，$r=\|p\|$。第107章（$\sigma=M/2$）给
+$$
+(H+(M/2)rI)p=-g,\quad H+(M/2)rI\succeq0 .
+$$
+由驻点关系代入得 $-m(p)=\tfrac12p^T(H+(M/2)rI)p+Mr^3/12\ge Mr^3/12$。真实函数的 Taylor 上界，利用 Hessian Lipschitz 条件、$M\ge L_H$ 和估计误差，
+$$
+f(x+p)-f(x)\le m(p)+\eta\delta^2r+(\eta\delta/2)r^2 .
+$$
+若 $r>c\delta$，则两误差项之和至多 $(\eta/c^2+\eta/(2c))r^3$。由于 $\eta\le Mc^2/96$ 且 $\eta\le Mc/48$，和系数至多 $M/96+M/96=M/48$。从模型下降 $M/12$ 减去该损失得到真实下降 $\ge Mr^3/16>Mc^3\delta^3/16$。若 $r=0$ 无法用 $r$ 作分母，则不应使用此大步论证，直接按小步证书判定返回。
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+真实梯度余项为 $\|\nabla f(x+p)-\nabla f(x)-\nabla^2 f(x)p\|\le L_H r^2/2$，代入估计后
+$$
+\|\nabla f(x+p)\|\le\|g+Hp\|+\eta\delta^2+\eta\delta r+(L_H/2)r^2
+\le\eta\delta^2+\eta\delta r+(M+L_H)r^2/2.
+$$
+全局证书给 $v^THv\ge-Mr/2$ 对每个单位 $v$。再比较真 Hessian 的当前误差和位移变化，得 $v^T\nabla^2 f(x+p)v\ge-Mr/2-\eta\delta-L_H r$，故最小本征值至少 $-\eta\delta-(M/2+L_H)r$。当 $r\le c\delta$，设 $S=M+L_H$，则 $c=1/(2(1+S))$，$\eta\le1/8$。梯度系数 $\eta+\eta c+Sc^2/2\le1/8+1/16+1/8<1$；负曲率系数 $\eta+(M/2+L_H)c\le1/8+S/(2(1+S))<1$。于是新点梯度至多 $\delta^2\le\varepsilon_g$，最小本征值至少 $-\delta\ge-\varepsilon_H$。当 $r=0$，全局证书使估计梯度零、估计 Hessian 半正定，但真实导数可能仍有误差。上述不等式仍成立，给出的是近似二阶驻点，而非未经证明的精确二阶驻点。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+令 $B=f(x_0)-f_{\inf}$。若进行 $J$ 次大步，第一题给累积真实下降至少 $JMc^3\delta^3/16$，不能超过 $B$，故 $J\le\lfloor16B/(Mc^3\delta^3)\rfloor$。算法不会无限进行大步，至多再做一次小步模型便返回。所以模型计算次数至多该整数加一。每个模型需估计梯度与 Hessian，模板点数 $2d^2+1$（第113章），又三次模型仅依赖数值矩阵、向量及 $M$，所以函数评价次数至多
+$$
+(2d^2+1)\left(1+\left\lfloor 16B/(Mc^3\delta^3)\right\rfloor\right).
+$$
+其中 $\delta=\min\{\sqrt{\varepsilon_g},\varepsilon_H,1\}$，所以 $\delta^{-3}=\max\{\varepsilon_g^{-3/2},\varepsilon_H^{-3},1\}$。这是目标函数调用账本，内层线性代数成本并未计入。若目标一阶容差与二阶容差存在特殊比例，应由两者中更严格的尺度决定迭代数，而不是把 $\varepsilon_g$ 与 $\varepsilon_H$ 当成相同单位直接比较。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+第113章对任意 $\varepsilon>0$ 选正的固定 $a,b$（依赖 $\eta,d,\overline L$），只要半径 $h=a\sqrt\varepsilon$ 且绝对函数值误差 $\nu\le b\varepsilon^{3/2}$，则 $\|g-\nabla f\|\le\eta\varepsilon$、$\|H-\nabla^2 f\|\le\eta\sqrt\varepsilon$。本算法取 $\varepsilon=\delta^2$，得到 $h=a\delta$、$\nu\le b\delta^3$ 和两类模型误差 $\eta\delta^2,\eta\delta$。也可直接核对：梯度截断与放大分别为 $O(L_H a^2\delta^2)$ 和 $O(b\delta^3/(a\delta))=O((b/a)\delta^2)$；Hessian 分别为 $O(L_Ha\delta)$ 和 $O(b\delta^3/(a^2\delta^2))=O((b/a^2)\delta)$，所有固定常数由第113章具体预算控制。若可以随目标容差调节评价精度，便能保持此条件；若评价固定误差 $\nu>0$，则 $\delta$ 至少应为 $(\nu/b)^{1/3}$（且不超过一才能按本算法选取）。在更小容差下无权宣称本复杂度结论仍然有效。指定点导数估计的最坏阶与此缩放吻合，但它不是所有优化算法复杂度的下界证明。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+$f(x)=q x^2/2$、$q>0$，无噪声任意半径的中心差分精确给 $g=qx,H=q$。若 $x>0$，模型证书 $q+Mr/2>0$，步 $p=-r$，其中
+$$
+(q+Mr/2)r=qx,\qquad r=(\sqrt{q^2+2Mqx}-q)/M.
+$$
+它满足 $r>0$、$r<x$；$q(x-r)=Mr^2/2$，故返回点真实梯度绝对值正为 $Mr^2/2$，正合零估计误差、$L_H=0$ 时梯度余项的公式。若 $x<0$ 可用对称性，步方向翻转，长度公式用 $|x|$；$x=0$ 时 $r=0$。在一般非凸函数中，即便真实梯度为零也可能存在负曲率（如一维有界下方函数 $\cos x$ 在 $x=0$，其梯度零而 Hessian 为 $-1$），更何况估计梯度有噪声。全局三次模型证书显式包含半正定移位，因而在小步时同时限制真实梯度与负曲率；不应只以估计梯度零作为一般终止判据。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+由 $f_\delta(x)=(2\delta)^{-1}\int_{x-\delta}^{x+\delta}f(t)\,dt$，微积分基本定理给出 $f_\delta'(x)=[f(x+\delta)-f(x-\delta)]/(2\delta)$。一维球面只有 $u=\pm1$，两种方向下的乘积 $D_\delta(x;u)u$ 都等于上述同一个标量，所以估计无随机方差；它与 $f'(x)$ 仍可能有差分偏差。
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+完全展开得 $D_\delta(x;u)=3x_1^2u_1+\delta^2u_1^3$。乘 $du$ 后求期望，由二阶、四阶矩及坐标反射对称性得
+
+$$
+\mathbb E G_\delta(x;u)=\left(3x_1^2+\frac{3\delta^2}{d+2}\right)e_1.
+$$
+
+另一方面，均匀球体有 $\mathbb Ez_1^2=1/(d+2)$，故 $f_\delta(x)=x_1^3+3x_1\delta^2/(d+2)$，其梯度一致。$x_1^3$ 的 Hessian 第一对角元为 $6x_1$，不受全局常数控制，所以不是全局 Lipschitz 梯度函数；期望恒等式仅依赖局部光滑，而全局误差和下降结论不能直接使用在此例。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+记 $g$ 的长度为 $r>0$。由协方差公式，
+
+$$
+\operatorname{Cov}(G_0)=\frac{d}{d+2}r^2 I+\frac{d-2}{d+2}gg^T.
+$$
+
+沿 $g$ 的特征值为 $2(d-1)r^2/(d+2)$；每个垂直方向的特征值为 $dr^2/(d+2)$，重数 $d-1$。迹为 $(2+d)(d-1)r^2/(d+2)=(d-1)r^2$，与总方差一致。这还说明高维时沿梯度方向与垂直方向并非具有相同的方差。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+噪声差商为 $(\nu/\delta)\operatorname{sgn}(u_1)$，因此其他坐标分量均值因反射对称性为零，第一坐标均值是 $(d\nu/\delta)\mathbb E|u_1|$。用 Hölder 插值，$\mathbb E|u_1|^2\le(\mathbb E|u_1|)^{2/3}(\mathbb E|u_1|^4)^{1/3}$，于是
+
+$$
+\mathbb E|u_1|
+\ge \frac{(\mathbb Eu_1^2)^{3/2}}{(\mathbb Eu_1^4)^{1/2}}
+=\frac{\sqrt{d+2}}{\sqrt3\,d}.
+$$
+
+上界由 Cauchy–Schwarz 为 $1/\sqrt d$。故均值长度介于 $(\nu/\delta)\sqrt{(d+2)/3}$ 与 $(\nu/\delta)\sqrt d$ 之间，有确定的 $\sqrt d$ 维数阶。均值上界的维数因子一般不可去掉。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+设 $c=\sqrt d\nu$，要最小化 $h(\delta)=M\delta^2/2+c/\delta$。它在两端均趋于无穷，导数 $h'(\delta)=M\delta-c/\delta^2$ 只有一处零点，且二阶导数 $M+2c/\delta^3>0$。故
+
+$$
+\delta_*=(c/M)^{1/3},\qquad h(\delta_*)=\frac32 M^{1/3}c^{2/3}=\frac32 M^{1/3}d^{1/3}\nu^{2/3}.
+$$
+
+这是特定误差上界的最小化，不等同于对所有函数及误差实现的精确最优化下界。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+设 $A$ 为独立标准高斯列组成的 $d\times k$ 矩阵。对于任意正交矩阵 $Q$，$QA$ 与 $A$ 同分布。高斯矩阵列满秩几乎必然（退化集合为某非零多项式零集），而 Gram–Schmidt 的投影、范数和归一化均与左乘 $Q$ 相交换，故得到的框架与其左旋转同分布。于是 $\mathbb E P=Q(\mathbb E P)Q^T$。用坐标反射令非对角元为零、坐标置换令对角元相等，再取迹 $\operatorname{tr}P=k$，得 $\mathbb EP=kI/d$。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+这里 $L=1$、$g=x$，理想正交估计的方差是 $(2/k-1)\|x\|^2$。中心差分对二次函数精确，故每步查询 $2k$ 次即可实现理想估计。取 $\alpha=k/8$，有
+
+$$
+\mathbb E f(x-\alpha G_{0,k})
+=\frac{\|x\|^2}{2}\left(1-2\alpha+\frac{2\alpha^2}{k}\right)
+=f(x)\left(1-\frac{7k}{32}\right).
+$$
+
+所以 $k=1$ 的方差是 $\|x\|^2$，期望比例为 $25/32$，需两次查询；$k=2$ 方差为零，期望比例 $9/16$，需四次查询。第二种方案恰为确定性梯度下降，而第一种只有期望保证。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+此时 $\widetilde G_{\delta,k}=(d\nu/(k\delta))\sum_j u_j$。正交性给出
+
+$$
+\|\widetilde G_{\delta,k}\|^2=\frac{d^2\nu^2}{k\delta^2}
+$$
+
+逐样本成立，不需要列独立，事实上正交列通常不独立。噪声差商可由每对函数值分别加 $\nu$ 与 $-\nu$ 实现；这说明正交批次误差平方范数界在 $L=0$ 的这个例子中可取等号。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+从下降引理和均值方向误差界出发，保持 $\alpha$ 未指定，得到
+
+$$
+\mathbb E_i f(x_{i+1})\le f(x_i)-\alpha\left(\frac34-\frac{L\alpha d}{k}\right)\|g_i\|^2
++\alpha B^2+\frac{L\alpha^2d^2}{k}e^2.
+$$
+
+梯度平方系数为正的充分范围是 $0<\alpha<3k/(4Ld)$。记 $c=3/4-L\alpha d/k>0$，取全期望并望远镜求和，有
+
+$$
+\frac1N\sum_{i=0}^{N-1}\mathbb E\|g_i\|^2
+\le \frac{\Delta}{N\alpha c}+\frac{B^2+L\alpha d^2e^2/k}{c}.
+$$
+
+原章选择使 $c=1/2$，恰恢复原结论。超出该区间不意味着算法必然发散，只是不再由这个特定不等式确认下降系数为正。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+取内部精度 $\varepsilon'=\sqrt\rho\,\varepsilon$，按照正文选 $\delta=\sqrt\rho\,\varepsilon/(8L\sqrt d)$，要求 $\nu\le\rho\varepsilon^2/(64Ld)$，并取 $N=\max\{1,\lceil4\Delta/(\alpha\rho\varepsilon^2)\rceil\}$。则 $\mathbb E\|g_J\|^2\le\rho\varepsilon^2$，由 Markov 不等式，
+
+$$
+\mathbb P(\|g_J\|>\varepsilon)\le\frac{\mathbb E\|g_J\|^2}{\varepsilon^2}\le\rho.
+$$
+
+评价次数不超过 $2k+32Ld\Delta/(\rho\varepsilon^2)$。这是无需计算真实梯度来挑选迭代点的随机输出保证，且固定噪声上界必须足够小才能使用。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+若 $g=\nabla f(x)$，光滑下降引理给
+
+$$
+f(x-g/L)\le f(x)+g^T(-g/L)+\frac L2\|g/L\|^2
+=f(x)-\frac{\|g\|^2}{2L}.
+$$
+
+全局极小值 $f_* $ 不大于左端，故 $\|g\|^2\le2L(f(x)-f_*)$。反例取 $f(x)=(x+1)^2/2$、$C=[0,1]$。它是凸、$1$-光滑，约束极小点 $x_*=0$，$f(x_*)=1/2$。在 $x=0$ 真梯度为 $1$，而 $f(x)-f(x_*)=0$。因此不等式失败，原因正是约束边界使梯度下降试验点 $-1$ 不可行；若误用约束极小值下界该函数值，便得到错误证明。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+沿用投影估计而不固定步长，得到
+
+$$
+\mathbb E_i\|x_{i+1}-x_*\|^2\le
+\|x_i-x_*\|^2-\left(2a-\frac{4a^2Ld}{k}\right)F_i+2aBR+\frac{2a^2d^2}{k}e^2.
+$$
+
+记 $c_a=2a-4a^2Ld/k$。当 $0<a<k/(2Ld)$ 时它为正，望远镜求和与凸性得
+
+$$
+\mathbb E[f(\bar x_N)-f_*]\le
+\frac{\|x_0-x_*\|^2}{Nc_a}+
+\frac{2aBR+2a^2d^2e^2/k}{c_a}.
+$$
+
+若希望 $c_a\ge a$，且 $a>0$，等价于 $a\le k/(4Ld)$。正文用等号取步长以获得直接的常数，但该范围内较小的步长也保留至少 $a$ 的函数差系数。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+逐项代入得
+
+$$
+a=\frac{2}{4\cdot4\cdot8}=\frac1{64},\qquad
+\delta=\frac{1/4}{16\cdot4\sqrt8}=\frac1{512\sqrt2},
+\qquad \nu\le\frac{(1/4)^2}{256\cdot4\cdot8}=\frac1{131072}.
+$$
+
+正文指定 $N=\lceil2/(a\varepsilon)\rceil=512$，故按此选择的实际查询预算为 $2kN=2048$ 次（每步四个函数值）。若使用正文避免取整的通用上界，则为 $2k+16LdR^2/\varepsilon=2052$ 次，这是稍宽松的预算。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+设 $\mathcal M=(dM^2+d^2e^2)/k>0$。一般约束情形的期望误差界为 $R\sqrt{2\mathcal M/N}+BR$，所以在 $BR\le\varepsilon/2$ 时，取
+
+$$
+N=\max\left\{1,\left\lceil\frac{8R^2\mathcal M}{\varepsilon^2}\right\rceil\right\}
+$$
+
+使根号项不超过 $\varepsilon/2$，总误差不超过 $\varepsilon$。每步 $2k$ 个函数值，预算至多
+
+$$
+2k+\frac{16R^2(dM^2+d^2e^2)}{\varepsilon^2}.
+$$
+
+若 $\mathcal M=0$，梯度在 $C$ 上为零，沿任意可行线段目标恒定，故无需迭代即可最优。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+函数误差非负，故 Markov 不等式给 $\mathbb P(f(\bar x_N)-f_*>\varepsilon)\le\varepsilon'/\varepsilon$。要失败概率至多 $\rho\in(0,1)$，内部期望目标选 $\varepsilon'=\rho\varepsilon$。在第3节条件下取
+
+$$
+\delta=\frac{\rho\varepsilon}{16LR\sqrt d},\qquad
+\nu\le\frac{\rho^2\varepsilon^2}{256LdR^2},\qquad
+N=\max\{1,\lceil 2R^2/(a\rho\varepsilon)\rceil\}.
+$$
+
+则以至少 $1-\rho$ 的概率函数误差不超过 $\varepsilon$，查询数至多 $2k+16LdR^2/(\rho\varepsilon)$。这是一个置信保证，不声称算法知道某次输出是否落在成功事件内。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+因为 $f$ 凸可微，$h(y)=f(y)-g^Ty$ 也凸可微，且 $\nabla h(x)=0$，所以 $x$ 是 $h$ 的全局极小点。$h$ 的梯度 Lipschitz 常数仍为 $L$。在 $x_*$ 处用第117章的下降引理推导，$\|\nabla h(x_*)\|^2\le2L(h(x_*)-h(x))$。因 $\nabla h(x_*)=-g$，变为
+
+$$
+\frac{\|g\|^2}{2L}\le f(x_*)-f(x)+\langle g,r\rangle.
+$$
+
+又对 $f$ 自身使用同一界，$f(x)-f(x_*)\ge\|g\|^2/(2L)$，二式合得 $\langle g,r\rangle\ge\|g\|^2/L$。另一方面，强凸性意味着梯度强单调，$\langle g,r\rangle\ge\mu\|r\|^2$。取二者平均，联合界为 $\langle g,r\rangle\ge\mu\|r\|^2/2+\|g\|^2/(2L)$。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+固定 $\delta,\nu$ 时 $B,e$ 为常数，递推为 $D_{i+1}\le qD_i+C_0$，其中 $q=1-a\mu/2$、$C_0=2aB^2/\mu+2a^2d^2e^2/k$。精确求和得
+
+$$
+D_N\le q^N D_0+\frac{C_0}{1-q}(1-q^N)\le q^ND_0+\frac{4B^2}{\mu^2}+\frac d{L\mu}e^2.
+$$
+
+若额外的估计性质使偏差上界 $B$ 较小，或者二阶矩中的误差项 $2d^2e^2/k$ 可降低，则同一距离势函数产生更小的累积误差项；前述几何求和仍适用。比如对精确值的二次函数，中心差分无有限半径误差，可直接用理想估计的期望与二阶矩（并不是藉固定 $\delta$ 的一般上界断言存在偏差）。因此一般式中的误差底是保证上界，不是每个问题实际都必达到的精确极限。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+精确值二次函数的中心差分等于方向导数，故 $G=(d/k)P(\lambda x)$。记极小点 $0$。用 $P^TP=P$ 与 $\mathbb E P=(k/d)I$，
+
+$$
+\mathbb E_i\|x-aG\|^2
+=\big(1-2a\lambda+a^2\lambda^2d/k\big)\|x\|^2
+=\left(1-\frac{7k}{16d}\right)\|x\|^2,
+$$
+
+其中第二式用了 $a=k/(4\lambda d)$。因这里实际均值偏差与差分误差均为零，可在第2节证明中选 $B=e=0$，它会给较宽松的因子 $1-a\mu/2=1-k/(8d)$。普通通用界没有利用二次函数的精确结构，故较宽松。两种因子均严格小于一，且无固定噪声底。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+光滑性给 $\mathbb E[f(x_N)-f_*]\le LD_N/2$，因此只需令距离容差 $\varepsilon=\sqrt{2\eta/L}$，以保证 $D_N\le2\eta/L$。若 $R\le\varepsilon$，初点已满足目标。否则采用第3节分阶段方案，取
+
+$$
+m=\left\lceil\log_2(R\sqrt{L/(2\eta)})\right\rceil,\qquad
+N_0=\left\lceil 2\log8/(a\mu)\right\rceil .
+$$
+
+第 $m$ 阶段的差分半径、噪声上界均按 $\varepsilon_m=2^{-m}R$ 设置，最后 $D\le\varepsilon_m^2\le2\eta/L$。查询数 $2kN_0m$ 与 $(Ld/\mu)\log(LR^2/\eta)$ 同阶（另有取整常数），但前提是实际函数值精度能够随阶段提升到所给要求。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+由正文的不可辨识构造，至少一个真实函数的输出满足 $\mathbb E|\hat x-x_*|^2\ge\nu(L-\mu)/(2L^2)$。强凸性从全局极小点展开给
+
+$$
+f(\hat x)-f_*\ge\frac\mu2|\hat x-x_*|^2.
+$$
+
+所以至少一个函数的期望函数误差不小于 $\mu\nu(L-\mu)/(4L^2)$。共同 oracle 在所有实坐标上都返回 $mx^2/2$，且这种观测在两个函数下均合乎绝对噪声限制。因此哪怕算法能够无限增加查询数、改变位置和使用内部随机性，都不能仅由这串相同观测区分两个相反的极小点；必须额外限制噪声模型或提高函数值精度。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+对任意 $v\in C$，凸性给 $f(v)\ge f(x)+g^T(v-x)$。线性极小化的结果满足 $g^Tv\ge g^Ts$，所以 $f(v)\ge f(x)-g^T(x-s)=f(x)-\mathcal G(x)$。取极小点 $v=x_*$，便有 $f(x)-\mathcal G(x)\le f_*\le f(x)$。若间隙零，上下界相等即最优。反之若 $x$ 最优，沿线段到任何 $v$ 的单侧方向导数 $g^T(v-x)\ge0$，取 $s$ 便知 $-\mathcal G(x)\ge0$；已经知道间隙非负，故恰为零。
+
+例如 $C=[0,1]$、$f(x)=(x+1)^2$，约束极小点为 $0$、梯度为 $2$。线性极小点仍是 $0$，所以间隙零。可见约束最优点不必满足梯度为零。
+
+</div>
+
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+递推为 $h_{t+1}\le(1-\gamma_t)h_t+\mathcal C\gamma_t^2/2$。在 $t=0$，$\gamma_0=1$，故 $h_1\le\mathcal C/2\le2\mathcal C/3$。假设 $h_t\le2\mathcal C/(t+2)$，则
+
+$$
+h_{t+1}\le\frac{t}{t+2}\frac{2\mathcal C}{t+2}+
+\frac{2\mathcal C}{(t+2)^2}
+=\frac{2\mathcal C(t+1)}{(t+2)^2}
+\le\frac{2\mathcal C}{t+3}.
+$$
+
+末不等式由 $(t+1)(t+3)=(t+2)^2-1$。归纳完成。已知的是 $h_t\le\mathcal G(x_t)$，方向相反，不能由函数差的上界推出间隙上界。例如在区间 $[-1,1]$ 上最小化 $f(x)=x^2/2$，当 $x>0$ 很小时，$h=x^2/2$，间隙为 $x(x+1)$，相对于 $h$ 的比值趋无穷。
+
+</div>
+
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+在 $t=N,\ldots,2N-1$ 每步线搜索至少不差于 $\gamma=1/N$，故 $h_{t+1}-h_t\le-\mathcal G(x_t)/N+\mathcal C/(2N^2)$。求和后左端为 $h_{2N}-h_N$，移项并利用 $h_{2N}\ge0$，
+
+$$
+\min_{N\le t<2N}\mathcal G(x_t)
+\le \frac1N\sum_{t=N}^{2N-1}\mathcal G(x_t)
+\le h_N+\mathcal C/(2N)
+\le \frac{5\mathcal C}{2N}.
+$$
+
+取 $N=\max(1,\lceil5\mathcal C/(2\epsilon)\rceil)$ 即保证间隙不超过 $\epsilon$。运行 $2N$ 次迭代并记录相应最小间隙，最多进行 $2N$ 次线性极小化（若前面已最优可提前结束）。这不声称最后一个间隙必满足该界，而是某个已计算的后半程迭代点可以提供证书。
+
+</div>
+
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+加性误差递推为 $h_{t+1}\le(1-\gamma_t)h_t+\gamma_t\bar\delta+\mathcal C\gamma_t^2/2$。令 $e_t=h_t-\bar\delta$，则 $e_{t+1}\le(1-\gamma_t)e_t+\mathcal C\gamma_t^2/2$。对 $\gamma_t=2/(t+2)$ 重复经典归纳（递推不要求 $e_t\ge0$），得到 $e_t\le2\mathcal C/(t+2)$，即
+
+$$
+h_t\le\bar\delta+\frac{2\mathcal C}{t+2}.
+$$
+
+近似间隙 $\tilde{\mathcal G}_t\le\mathcal G_t\le\tilde{\mathcal G}_t+\delta_t$，故真实函数差满足 $h_t\le\tilde{\mathcal G}_t+\delta_t$。若只能得到统一 $\bar\delta$，则可用 $\tilde{\mathcal G}_t+\bar\delta$，只是更保守。这一证书依赖线性子问题误差确实已知，而不是在近似求解后虚构一个未验证的误差上界。
+
+</div>
+
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+此时 $g=x-v$。选择 $i\in\arg\min_j g_j$，取 $s=e_i$ 为线性极小点。在方向 $d=s-x$ 上，
+
+$$
+f(x+\gamma d)=f(x)+\gamma g^Td+\frac{\gamma^2}2\|d\|^2.
+$$
+
+若 $d\ne0$，无约束一维最小点为 $\gamma_*=-g^Td/\|d\|^2=\mathcal G(x)/\|d\|^2$，再截断至 $[0,1]$ 得精确线搜索步长。若 $d=0$，间隙零，当前点最优，不必移动。每一步是原向量与一个标准基向量的凸组合，最多使一个原先零坐标变为非零；从单顶点开始，$t$ 次后至多 $\min(d,t+1)$ 个非零坐标。
+
+</div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+对活动坐标 $j=i_-$ 的远离步 $x'=x+\gamma(x-e_j)$，若 $i\ne j$ 则 $x_i'=(1+\gamma)x_i$，对 $\gamma\ge0$ 保持非负且不改变正零状态。所选坐标 $x_j'=x_j-\gamma(1-x_j)$，总坐标和仍为一。若 $0<x_j<1$，非负条件恰给 $\gamma\le x_j/(1-x_j)$。取等号时 $x_j'=0$，其他原活动坐标仍严格为正，且原零坐标保持零，因此恰好删除一个原活动坐标而不产生新坐标。若 $x_j=1$，方向为零，无实际远离移动。
+
+</div>
+
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+令 $r=x-x_*$。正负部分质量相同，为 $m=\|r\|_1/2$。若 $r_i>0$，则 $x_i>x_{*,i}\ge0$，所以 $i$ 在当前支撑内，$g_i\le g_{i_-}$。若 $r_i<0$，有 $g_i\ge g_{i_+}$。故
+
+$$
+\langle g,r\rangle\le m(g_{i_-}-g_{i_+})=\tfrac12G_P\|r\|_1.
+$$
+
+由强凸性 $h\le\langle g,r\rangle-\mu\|r\|^2/2$，再用 $\|r\|_1\le\sqrt d\|r\|_2$ 完成平方，得到 $h\le dG_P^2/(8\mu)$。因所选间隙 $G=\max(G_F,G_A)\ge(G_F+G_A)/2=G_P/2$，遂有 $h\le dG^2/(2\mu)$，或 $G^2\ge2\mu h/d$。该证明允许 $x_*$ 位于任何面上，因为只要求正差坐标在当前支撑内。
+
+</div>
+
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+未截断好步有 $\gamma=G/(2L)$，由光滑模型下降 $\gamma G-L\gamma^2=G^2/(4L)$，再用 $G^2\ge2\mu h/d$ 得下降至少 $\mu h/(2Ld)$。若朝向步截断到一，则 $G\ge2L$，模型下降为 $G-L\ge G/2\ge h/2$，因为朝向间隙控制函数差。由于 $\mu/(2Ld)\le1/2$，两种好步均满足 $h^+\le(1-\mu/(2Ld))h$。
+
+对远离删除步，$\gamma_{\max}=x_{i_-}/(1-x_{i_-})$ 可能任意小（若即将删除的系数很小），所以即使间隙满足平方根界，也不能由此保证同一固定相对下降量。只能确定 $\gamma\le G/(2L)$，进而目标不增；再借助活动支撑计数控制这类步的频率。
+
+</div>
+
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+由 $N_d\le N_g+s_0-1=N_g+3$，且 $N_g+N_d=20$，得到 $2N_g\ge17$，故整数好步数至少为 $9$，删除步至多 $11$。因此
+
+$$
+h_{20}\le\left(1-\frac{\mu}{2Ld}\right)^9h_0 .
+$$
+
+正文用连续指数 $(20-4+1)/2=8.5$ 也得到合法但稍松的界；这里整数计数给出了更精确的最小好步数。提前最优的情形误差当然为零，本题特指全部 $20$ 步未提前终止。
+
+</div>
+
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+梯度 $g=(-0.01,-0.01,0.02)$，$g^Tx=-0.0049-0.0049+0.0004=-0.0094$。因此朝向间隙 $G_F=-0.0094-(-0.01)=0.0006$，远离间隙 $G_A=0.02-(-0.0094)=0.0294$，选择远离 $e_3$。最大步长为 $\gamma_{\max}=0.02/0.98=1/49$，短步取 $\min(1/49,0.0294/2)=0.0147$。它未碰到删除边界。
+
+沿远离方向 $d=(0.49,0.49,-0.98)$，精确二次线搜索 $\gamma_*=-g^Td/\|d\|^2$。因为 $x_* -x=(0.01,0.01,-0.02)=d/49$，所需步长恰为 $1/49=\gamma_{\max}$，在可行边界达到 $x_*$。因此这一精确线搜索会删除第三坐标并一步得到全局极小点。短步的较保守选择则保留一个较小的第三坐标。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+展开三个散度，函数值全部抵消，线性项给
+
+$$
+D(u,x)-D(u,x^+)-D(x^+,x)
+=\langle\nabla\omega(x^+)-\nabla\omega(x),u-x^+\rangle.
+$$
+
+子问题目标为 $\eta\langle g,u\rangle+\omega(u)-\omega(x)-\langle\nabla\omega(x),u-x\rangle$。在可微极小点 $x^+$，对任意可行比较点 $u$，沿线段从 $x^+$ 向 $u$ 的单侧导数非负，故 $\langle\eta g+\nabla\omega(x^+)-\nabla\omega(x),u-x^+\rangle\ge0$。把梯度差项移至右侧，利用刚推导的三点恒等式，即
+
+$$
+\eta\langle g,x^+-u\rangle\le D(u,x)-D(u,x^+)-D(x^+,x).
+$$
+
+特别比较点可以在边界，因为求导在极小点而不是比较点进行。
+
+</div>
+
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+第一题不等式改写为
+
+$$
+\eta_k\langle g_k,x_k-u\rangle
+\le D(u,x_k)-D(u,x_{k+1})-D(x_{k+1},x_k)
++\eta_k\langle g_k,x_k-x_{k+1}\rangle .
+$$
+
+最后一项用对偶范数不等式和 Young 控制为 $\tfrac12\|x_k-x_{k+1}\|^2+\tfrac12\eta_k^2\|g_k\|_*^2$，前半项由一强凸散度抵消。再用 $f(x_k)-f(u)\le\langle g_k,x_k-u\rangle$，对 $k$ 求和望远镜消项，丢弃非负的末端散度，得 $\sum_k\eta_k(f(x_k)-f(u))\le D(u,x_0)+\frac12\sum_k\eta_k^2\|g_k\|_*^2$。令 $\bar x=\sum\eta_kx_k/\sum\eta_k$，凸性给 $f(\bar x)-f(u)$ 不超过左侧除以 $\sum\eta_k$。若统一步长、$D(u,x_0)\le R^2$、次梯度范数至多 $M$，则上界为 $R^2/(K\eta)+\eta M^2/2$。当 $R,M>0$，其正步长极小点 $\eta=\sqrt2R/(M\sqrt K)$，代入得 $\sqrt2RM/\sqrt K$。
+
+</div>
+
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+对正概率基点 $z$ 和正坐标目标 $p$，令 $h=p-z$、$p(t)=z+th$，则沿线段 $\omega''(p(t))=\sum_i h_i^2/p_i(t)$。因坐标和一，Cauchy–Schwarz 给 $\omega''(p(t))\ge(\sum_i|h_i|)^2=\|h\|_1^2$。积分 Taylor 余项 $D(p,z)=\int_0^1(1-t)\omega''(p(t))dt$，得 $D(p,z)\ge\tfrac12\|p-z\|_1^2$。边界目标由从内部逼近及 $0\log0=0$ 延拓。再令 $Z=\sum_i z_i e^{-\eta g_i}$，$p_i^+=z_i e^{-\eta g_i}/Z$，各坐标严格正。使用 $\log(p_i/p_i^+)=\log(p_i/z_i)+\eta g_i+\log Z$，对坐标乘 $p_i$ 求和得
+
+$$
+\eta\langle g,p\rangle+D(p,z)=D(p,p^+)-\log Z.
+$$
+
+由散度非负且只有两点相同才为零，极小点唯一为 $p^+$。从内部出发后续各步保持内部。
+
+</div>
+
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+均匀初值 $p_{0,i}=1/d$ 有
+
+$$
+D(p,p_0)=\sum_i p_i\log(dp_i)
+=\log d+\sum_i p_i\log p_i\le\log d,
+$$
+
+因为所有 $p_i\in[0,1]$，末项非正。第二题的一步不等式在使用函数凸性之前就已证明
+
+$$
+\eta\langle g_k,p_k-p\rangle\le D(p,p_k)-D(p,p_{k+1})+\tfrac12\eta^2\|g_k\|_\infty^2 .
+$$
+
+对任意线性损失序列求和，不要求 $g_k$ 来自同一势函数。若 $M>0$、$\|g_k\|_\infty\le M$，除以 $\eta K$ 得平均遗憾至多 $\log d/(\eta K)+\eta M^2/2$。选择 $\eta=\sqrt{2\log d}/(M\sqrt K)$，上界为 $M\sqrt{2\log d/K}$。若 $M=0$，所有损失恒零，原遗憾也恒零，无需用零作分母。
+
+</div>
+
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+相对光滑性与凸性相减给 $f(x^+)-f(u)\le\langle\nabla f(x),x^+-u\rangle+LD(x^+,x)$。步长 $\eta=1/L$，第一题的三点不等式正好消去 $LD(x^+,x)$，故
+
+$$
+f(x^+)-f(u)\le L[D(u,x)-D(u,x^+)] .
+$$
+
+取 $u=x$ 得 $f(x^+)-f(x)\le -LD(x,x^+)\le0$。取 $u=x_*$ 对 $K$ 步求和，因每项 $f(x_k)-f(x_*)$（$1\le k\le K$）不小于末迭代误差，遂得 $f(x_K)-f(x_*)\le LD(x_*,x_0)/K$。若同时相对强凸，第一行额外出现 $-\mu D(u,x)$，最终
+
+$$
+f(x^+)-f(x_*)\le(L-\mu)D(x_*,x)-L D(x_*,x^+).
+$$
+
+左端非负，所以 $D(x_*,x^+)\le(1-\mu/L)D(x_*,x)$。迭代得几何界 $D(x_*,x_K)\le(1-\mu/L)^K D(x_*,x_0)$；再用 $D\ge\|x_*-x_K\|^2/2$ 可得范数距离收敛。
+
+</div>
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+对任意 $z\in Q$，在 $\operatorname{Gap}(z)=\sup_{u\in Q}\langle F(u),z-u\rangle$ 中取 $u=z$，所以该量非负。如果 $z$ 是 VI 解，则 $\langle F(z),u-z\rangle\ge0$；单调性给 $\langle F(u),z-u\rangle\le\langle F(z),z-u\rangle\le0$，故上确界为零。反之若 $\operatorname{Gap}(z)=0$，给任意 $w\in Q$，令 $u_t=z+t(w-z)$ 对 $0<t\le1$，可行集凸保证 $u_t\in Q$。间隙不等式给 $-t\langle F(u_t),w-z\rangle\le0$，故 $\langle F(u_t),w-z\rangle\ge0$。令 $t\downarrow0$，$F$ 连续给 $\langle F(z),w-z\rangle\ge0$。因 $w$ 任意，$z$ 确为原 VI 解。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+简记 $x=x_k,y=y_k,x^+=x_{k+1}$。对修正子问题三点式取比较点 $u$，对预测子问题取比较点 $x^+$，分别为
+
+$$
+\begin{aligned}
+\eta\langle F(y),x^+-u\rangle&\le D(u,x)-D(u,x^+)-D(x^+,x),\\
+\eta\langle F(x),y-x^+\rangle&\le D(x^+,x)-D(x^+,y)-D(y,x).
+\end{aligned}
+$$
+
+相加后再加 $\eta\langle F(y)-F(x),y-x^+\rangle$，左端恰变为 $\eta\langle F(y),y-u\rangle$。右端 $D(x^+,x)$ 抵消，剩两个方向的负散度和一个算子差。由 Lipschitz、对偶范数及 $2ab\le a^2+b^2$，
+
+$$
+\eta\langle F(y)-F(x),y-x^+\rangle
+\le \frac{\eta L}2(\|y-x\|^2+\|y-x^+\|^2).
+$$
+
+又两个负散度各不大于对应负平方的一半，因此最终上界为 $D(u,x)-D(u,x^+)-\frac{1-\eta L}2(\|y-x\|^2+\|y-x^+\|^2)$。当 $\eta L\le1$ 可丢弃负余项得到基本式；严格小于一时该余项仍提供额外控制。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+允许 $0<\eta_k\le1/L$，第二题给 $\eta_k\langle F(y_k),y_k-u\rangle\le D(u,x_k)-D(u,x_{k+1})$。对 $k=0,\ldots,K-1$ 求和，散度望远镜消项且最后非负，得 $\sum_k\eta_k\langle F(y_k),y_k-u\rangle\le D(u,x_0)$。由单调性，左侧每项不小于 $\eta_k\langle F(u),y_k-u\rangle$，故对于 $\bar y=(\sum_k\eta_k y_k)/\sum_k\eta_k$，
+
+$$
+\langle F(u),\bar y-u\rangle\le D(u,x_0)/\sum_k\eta_k .
+$$
+
+若 $R^2=\sup_{u\in Q}D(u,x_0)<\infty$，取上确界即 $\operatorname{Gap}(\bar y)\le R^2/\sum_k\eta_k$。统一步长给普通平均，取 $\eta=1/L$ 时上界为 $LR^2/K$。这一论证比较的是预测点均值，没有推导单个末迭代具有同一速率。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+对两点差 $h=p-p'$、$k=q-q'$，有 $F(z)-F(z')=(Ak,-A^\mathsf Th)$，与差向量配对得 $h^\mathsf TAk-k^\mathsf TA^\mathsf Th=0$，故单调。对偶乘积范数的公式由 $\langle a,h\rangle+\langle b,k\rangle\le\|a\|_\infty\|h\|_1+\|b\|_\infty\|k\|_1$ 再用 Cauchy–Schwarz 得，且在各块最大坐标上按相应比例选择向量即可取等。因此若 $M=\max_{ij}|A_{ij}|$，
+
+$$
+\|F(z)-F(z')\|_*^2
+=\|Ak\|_\infty^2+\|A^\mathsf Th\|_\infty^2
+\le M^2(\|k\|_1^2+\|h\|_1^2).
+$$
+
+由上一章负熵的一强凸性，两个块 KL 散度之和至少 $\tfrac12\|p-p'\|_1^2+\tfrac12\|q-q'\|_1^2=\tfrac12\|z-z'\|^2$，故为匹配乘积范数的一强凸生成函数。从正概率基点出发，两块乘法权重更新保持正坐标，满足本章可微性要求。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+预测步把两个块的算子值 $(Aq_k,-A^\mathsf T p_k)$ 代入 KL 镜像线性子问题，故 $\widetilde p_{k,i}\propto p_{k,i}e^{-\eta(Aq_k)_i}$、$\widetilde q_{k,j}\propto q_{k,j}e^{+\eta(A^\mathsf T p_k)_j}$。修正步使用算子值 $(A\widetilde q_k,-A^\mathsf T\widetilde p_k)$，仍以当前 $(p_k,q_k)$ 为基点，所以 $p_{k+1,i}\propto p_{k,i}e^{-\eta(A\widetilde q_k)_i}$、$q_{k+1,j}\propto q_{k,j}e^{+\eta(A^\mathsf T\widetilde p_k)_j}$；每一个 $\propto$ 都表示用本块坐标总和归一。对任意比较 $(p,q)$，弱间隙内积化为
+
+$$
+\langle(Aq,-A^\mathsf T p),(\bar p-p,\bar q-q)\rangle
+=\bar p^\mathsf T A q-p^\mathsf T A\bar q .
+$$
+
+两块独立取上确界，支付对策略线性，故在单纯形顶点达极值，得到 $\operatorname{Gap}=\max_j(A^\mathsf T\bar p)_j-\min_i(A\bar q)_i$。均匀初值到任意块比较点的 KL 散度分别不超过 $\log d,\log m$，故 $R^2\le\log d+\log m$。由第三题、取 $\eta=1/M$（$M>0$），得到预测均值间隙至多 $M(\log d+\log m)/K$。因实际支付 $\bar p^\mathsf TA\bar q$ 在最大和最小支付之间，任一玩家的单边改进量不超过该差值，故是可直接计算的鞍点证书。$M=0$ 时支付恒零，证书直接为零。
+
+</div>
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+坐标光滑上界为 $f(x+he_i)\le f(x)+h\nabla_i f(x)+L_i h^2/2$。取 $h=-\nabla_i f(x)/L_i$ 得 $y^+=x-\nabla_i f(x)e_i/L_i$，且 $f(y^+)\le f(x)-\nabla_i f(x)^2/(2L_i)$。以概率 $p_i$ 取期望，
+
+$$
+\mathbb E_i f(y^+)\le f(x)-\tfrac12\sum_i(p_i/L_i)\nabla_i f(x)^2 .
+$$
+
+另定义 $g=\nabla_i f(x)e_i/p_i$，计算 $\mathbb E_i g=\sum_i\nabla_i f(x)e_i=\nabla f(x)$，以及 $\mathbb E_i\|g\|^2=\sum_i p_i\nabla_i f(x)^2/p_i^2=\sum_i \nabla_i f(x)^2/p_i$。对 $z^+=z-ag$ 展开，
+
+$$
+\tfrac12\mathbb E_i\|z^+-u\|^2
+=\tfrac12\|z-u\|^2-a\langle\nabla f(x),z-u\rangle+\tfrac{a^2}2\sum_i\nabla_i f(x)^2/p_i .
+$$
+
+这些公式均在当前评价点和历史固定、只对本轮随机坐标取条件期望成立。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+若对任意梯度向量都要有 $\sum_i g_i^2/p_i\le C\sum_i(p_i/L_i)g_i^2$，取仅第 $i$ 个坐标非零的向量，必须 $C\ge L_i/p_i^2$；反过来若这些逐项条件成立，加和即得所需比例，所以最佳常数恰为 $\max_iL_i/p_i^2$。对给定所有正概率，设此最大值为 $C$，则 $p_i\ge\sqrt{L_i/C}$。求和得 $1\ge S/\sqrt C$，其中 $S=\sum_i\sqrt{L_i}$，故 $C\ge S^2$。若取
+
+$$
+p_i=\frac{\sqrt{L_i}}S,
+$$
+
+则每项 $L_i/p_i^2=S^2$，取到下界。取其他分布若仍能达到下界，就需对所有逐项概率下界取等（否则和大于一），所以在所有 $L_i>0$ 时该最优分布亦唯一。这给精确恒等式 $\sum_i g_i^2/p_i=S^2\sum_i(p_i/L_i)g_i^2$。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+简记 $A^+=A+a$、$x=(Ay+az)/A^+$。则 $a(z-x_*)=A(x-y)+a(x-x_*)$。由凸性，
+
+$$
+a\langle\nabla f(x),z-x_*\rangle
+\ge A(f(x)-f(y))+a(f(x)-f(x_*))
+=A^+f(x)-Af(y)-a f(x_*).
+$$
+
+第一题的梯度下降界乘 $A^+$、再加镜像平方展开，右端得到
+
+$$
+\begin{aligned}
+&A^+[f(x)-f(x_*)]-a\langle\nabla f(x),z-x_*\rangle+\tfrac12\|z-x_*\|^2\\
+&\quad-\tfrac{A^+}2\sum_i(p_i/L_i)\nabla_i f(x)^2
++\tfrac{a^2}2\sum_i\nabla_i f(x)^2/p_i .
+\end{aligned}
+$$
+
+由第二题的精确比例和 $A^+=S^2a^2$，最后两项相消。余下部分用开头的凸性下界代换负梯度配对，至多为 $A[f(y)-f(x_*)]+\frac12\|z-x_*\|^2$。故条件期望下新势 $A^+(f(y^+)-f(x_*))+\|z^+-x_*\|^2/2$ 不超过旧势。上述实现让两个更新共享同一评价点和随机坐标；抵消使用相同的评价点及条件分布，不需要第二个独立查询。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+由 $A^+-A=a$、$A^+=S^2 a^2$ 得
+
+$$
+\sqrt{A^+}-\sqrt A
+=\frac{a}{\sqrt{A^+}+\sqrt A}
+=\frac{\sqrt{A^+}}{S(\sqrt{A^+}+\sqrt A)}\ge\frac1{2S}.
+$$
+
+从 $A_0=0$ 累加 $K$ 次可得 $\sqrt{A_K}\ge K/(2S)$，故 $A_K\ge K^2/(4S^2)$。上一题势条件期望非增，反复用塔式期望并利用初值 $A_0=0,z_0=y_0$，得到
+
+$$
+A_K\mathbb E[f(y_K)-f(x_*)]+\tfrac12\mathbb E\|z_K-x_*\|^2
+\le\tfrac12\|y_0-x_*\|^2.
+$$
+
+第二项非负，除以 $A_K>0$ 并用其下界，得 $\mathbb E[f(y_K)-f(x_*)]\le2S^2\|y_0-x_*\|^2/K^2$。这是 $y_K$ 的期望误差界，不需要额外输出全迭代均值。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+强凸参数 $\mu$ 给 $f(y_0)\ge f(x_*)+\mu\|y_0-x_*\|^2/2$，因为可微无约束极小点梯度为零。因此第四题界可写成 $\mathbb E[f(y_K)-f(x_*)]\le4S^2(f(y_0)-f(x_*))/(\mu K^2)$。取 $K_0=\lceil\sqrt8 S/\sqrt\mu\rceil$ 后系数至多 $1/2$。每个阶段以过去输出作为新 $y_0=z_0$ 并重置 $A_0=0$；条件于阶段开始历史，新起点为确定值且同样的采样概率仍适用，所以上述减半关系在条件期望下仍成立。再反复取全期望得
+
+$$
+\mathbb E[f(y^{(r)})-f(x_*)]\le2^{-r}(f(y^{(0)})-f(x_*)).
+$$
+
+取 $r=\lceil\log_2(1/\epsilon)\rceil$，总单坐标查询次数为 $K_0r=O((1+S/\sqrt\mu)\log(1/\epsilon))$。在假设下每个坐标的 $L_i\ge\mu$（强凸下界和坐标上界比较），故 $S/\sqrt\mu\ge1$，可吸收加一项。于是常用次数写作 $O((S/\sqrt\mu)\log(1/\epsilon))$。
+
+</div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+将 $h$ 替换为掩码 $h_{[\mathcal S]}$，对全局二次上界求期望。其线性项 $\mathbb E\langle\nabla f(x),h_{[\mathcal S]}\rangle=\sum_i p_i\nabla_i f(x)h_i$；二次项为
+
+$$
+\mathbb E\sum_{i,j} h_i\mathbf1_{\{i\in\mathcal S\}}M_{ij}h_j\mathbf1_{\{j\in\mathcal S\}}
+=\sum_{i,j}P_{ij} M_{ij} h_i h_j
+=h^\mathsf T(P\odot M)h.
+$$
+
+若 $P\odot M\preceq\operatorname{diag}(p_i v_i)$，该项不超过 $\sum_i p_i v_i h_i^2$，从而得到 ESO。这里 $P_{ii}=p_i$，不同坐标的 $P_{ij}$ 未必等于 $p_ip_j$；公式正确保留了全部二阶包含概率，故不能用独立抽样公式无条件替换。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+对于总数 $\binom d\tau$ 的等可能子集，含指定坐标的个数为 $\binom{d-1}{\tau-1}$，所以 $p=\tau/d$；含指定两个不同坐标的个数为 $\binom{d-2}{\tau-2}$（$\tau=1$ 时为零），所以 $\pi=\tau(\tau-1)/(d(d-1))$。令某一行的 $b_i=B_{ji}h_i$，至多 $\omega$ 项非零。展开随机平方，
+
+$$
+\mathbb E(\sum_{i\in\mathcal S}b_i)^2
+=(p-\pi)\sum_i b_i^2+\pi(\sum_i b_i)^2
+\le[p+\pi(\omega-1)]\sum_i b_i^2.
+$$
+
+Cauchy–Schwarz 给最后不等式。对所有矩阵行求和，$\sum_j\sum_i b_i^2=\sum_i L_i h_i^2$，且 $M=B^\mathsf TB$，于是 $\mathbb E h_{[\mathcal S]}^\mathsf TMh_{[\mathcal S]}\le p[1+(\omega-1)(\tau-1)/(d-1)]\sum_i L_i h_i^2$。代回第一题得到 $v_i=\beta_\tau L_i$。当 $d=1$ 时只有 $\tau=1$，无需计算成对概率，直接 $v_1=L_1$。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+在 ESO 中取 $h_i=-\nabla_i f(x)/v_i$，线性项减去 $\sum_i p_i\nabla_i f(x)^2/v_i$，二次项加回其一半，故 $\mathbb E f(y^+)\le f(x)-\tfrac12\sum_i p_i\nabla_i f(x)^2/v_i$。令 $\widehat g_i=\mathbf1_{\{i\in\mathcal S\}}\nabla_i f(x)/p_i$，其期望为 $\nabla_i f(x)$。$D_i=v_i/p_i^2$，则
+
+$$
+\mathbb E\widehat g^\mathsf TD^{-1}\widehat g
+=\sum_i \frac{p_i\nabla_i f(x)^2}{p_i^2}\frac{p_i^2}{v_i}
+=\sum_i p_i\nabla_i f(x)^2/v_i.
+$$
+
+无需独立性，因为二次型为对角且每个事件指标的平方等于本身。定义 $z^+=z-aD^{-1}\widehat g$，展开 $D$ 平方范数并取期望，
+
+$$
+\tfrac12\mathbb E\|z^+-u\|_D^2=
+\tfrac12\|z-u\|_D^2-a\langle\nabla f(x),z-u\rangle
++\tfrac{a^2}2\sum_i p_i\nabla_i f(x)^2/v_i .
+$$
+
+该二阶项与梯度步下降中的加权梯度平方恰相同；这就是匹配度量的作用。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+令 $A^+=A+a=a^2$、$x=(Ay+az)/A^+$。耦合关系给 $a(z-x_*)=A(x-y)+a(x-x_*)$，由凸性 $a\langle\nabla f(x),z-x_*\rangle\ge A^+f(x)-Af(y)-af(x_*)$。用 $A^+$ 乘第三题的并行下降界、再加其镜像平方展开，右边最后的梯度平方系数为 $(a^2-A^+)/2=0$。用上述配对下界处理剩余项，得到条件期望
+
+$$
+\mathbb E[A^+(f(y^+)-f(x_*))+\tfrac12\|z^+-x_*\|_D^2\mid\text{过去}]
+\le A(f(y)-f(x_*))+\tfrac12\|z-x_*\|_D^2.
+$$
+
+取全期望并望远镜求和，结合 $A_0=0,z_0=y_0$ 得 $A_K\mathbb E[f(y_K)-f(x_*)]\le\|y_0-x_*\|_D^2/2$。此外 $\sqrt{A^+}-\sqrt A=a/(\sqrt{A^+}+\sqrt A)=\sqrt{A^+}/(\sqrt{A^+}+\sqrt A)\ge1/2$，故 $A_K\ge K^2/4$。代回得 $\mathbb E[f(y_K)-f(x_*)]\le2\|y_0-x_*\|_D^2/K^2$，即书中式子。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+固定大小均匀采样中 $p=\tau/d$、$v_i=\beta_\tau L_i$，故 $D_i=\beta_\tau d^2L_i/\tau^2$。第四题给
+
+$$
+\mathbb E[f(y_K)-f(x_*)]\le
+\frac{2\beta_\tau d^2}{\tau^2 K^2}\sum_iL_i|(y_0-x_*)_i|^2.
+$$
+
+设加权初始距离平方为 $R_L^2=\sum_iL_i|(y_0-x_*)_i|^2$，要上界至多 $\epsilon$ 可选 $K\ge(d/\tau)\sqrt{2\beta_\tau R_L^2/\epsilon}$。与单坐标 $\tau=1,\beta_1=1$ 的相同理论界相比，轮数标度改善约 $\tau/\sqrt{\beta_\tau}$（整数取整和极小初始距离可能使实际轮数不按比例变化）。若 $\omega=1$，$\beta_\tau=1$，于是理想轮数改善为 $\tau$；若 $\omega=d$，$\beta_\tau=1+(d-1)(\tau-1)/(d-1)=\tau$，改善为 $\sqrt\tau$。每轮实际查询 $\tau$ 个坐标，总单坐标查询数为 $\tau K$，所以该轮数分析并不自动带来同样比例的串行工作减少。在并行机器上还需考虑梯度查询是否可并行、数据维护、通信和耦合点计算成本，才可从轮数估计推导实际时间收益。
+
+</div>
+
+
+## 第一百二十五章
+
+[返回本章](125_randomized_composite_block_proximal_coordinate_descent.md)
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+给定 $x$，用新变量 $z=x_i+h$。模型中与 $z$ 有关的部分由配方可写成
+
+$$
+g_i(z)+\frac{L_i}{2}\|z-(x_i-L_i^{-1}\nabla_i f(x))\|^2+\text{常数}.
+$$
+
+因此唯一极小点是 $z=\operatorname{prox}_{g_i/L_i}(x_i-L_i^{-1}\nabla_i f(x))$，更新增量为 $h_i=z-x_i$。模型由二次项正定得到 $L_i$ 强凸，又闭凸且有仿射下界，所以极小点存在唯一。由极小点的强凸下界，$\phi_i(0;x)\ge\phi_i(h_i;x)+L_i\|h_i\|^2/2$。因为左侧零，得 $\phi_i(h_i;x)\le-L_i\|h_i\|^2/2$。
+
+块光滑上界控制 $f$ 的变化，其他块 $g_j$ 不变，故 $F(x+U_ih_i)\le F(x)+\phi_i(h_i;x)\le F(x)-L_i\|h_i\|^2/2$。在给定当前历史条件下以概率 $p_i$ 选块，乘各不等式以 $p_i$ 再相加，得到
+
+$$
+\mathbb E[F(x^+)\mid x]\le F(x)-\tfrac12\sum_i p_iL_i\|h_i(x)\|^2.
+$$
+
+每次真实更新均可行且目标不增，残差下降则是更明确的大小估计。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+令 $d_i=(\theta/p_i)(x_{*,i}-x_i)$。因 $0\le\theta\le p_{\min}$，新试探点为当前点与最优块之间的凸组合，仍在定义域且
+
+$$
+g_i(x_i+d_i)-g_i(x_i)\le (\theta/p_i)(g_i(x_{*,i})-g_i(x_i)).
+$$
+
+模型最优性给 $\phi_i(h_i;x)\le\phi_i(d_i;x)$。在单块真实下降估计中换用右端试探值，取条件期望，并逐项相加。一次项中的 $p_i$ 与 $\theta/p_i$ 相消，二次项变为
+
+$$
+\tfrac12\theta^2\sum_i L_i/p_i\,\|x_i-x_{*,i}\|^2=\tfrac12\theta^2\|x-x_*\|_M^2.
+$$
+
+其余项为 $\theta(\langle\nabla f(x),x_*-x\rangle+g(x_*)-g(x))$，由凸性不超过 $\theta(F_*-F(x))$。所以 $\mathbb E[\Delta(x^+)\mid x]\le(1-\theta)\Delta(x)+\theta^2\|x-x_*\|_M^2/2$。若 $\theta>p_{\min}$，某块试探系数可能大于一，凸组合的可行性和凸性上界均不再保证；该限制属于 **比较步骤**，算法本身并不计算这个试探点。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+由真实目标单调下降，所有 $x^k$ 都在初始子水平集，按假设 $\|x^k-x_*\|_M\le R$。取全期望后第2题给
+
+$$
+\Delta_{k+1}\le(1-\theta_k)\Delta_k+\theta_k^2 R^2/2.
+$$
+
+设 $k_0\ge2/p_{\min}$，$\theta_k=2/(k+k_0)$ 满足允许范围。取 $C=\max(k_0\Delta_0,2R^2)$。归纳：初始 $\Delta_0\le C/k_0$，若 $\Delta_k\le C/t$、$t=k+k_0\ge2$，则
+
+$$
+\Delta_{k+1}\le(1-2/t)C/t+2R^2/t^2
+\le C/t-C/t^2\le C/(t+1).
+$$
+
+最后不等式等价于 $(t-1)(t+1)\le t^2$。故 $\Delta_k\le C/(k+k_0)$，达到期望精度 $\epsilon>0$ 的充分迭代数可取 $\max(0,\lceil C/\epsilon-k_0\rceil)$。$x_*,R,C,\theta_k$ 都仅出现在分析和预算中，真实算法仍是按概率做选中的块的模型最小化，不需要提前知道最优点。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+若 $F$ 关于 $\|\cdot\|_M$ 为 $\mu$ 强凸，将强凸公式用于 $(1-t)x_*+t x$，最优性给 $F_*\le(1-t)F_*+tF(x)-\mu t(1-t)\|x-x_*\|_M^2/2$，除以 $t>0$ 令 $t\to0$，得 $\Delta(x)\ge\mu\|x-x_*\|_M^2/2$。在第2题代入，$\mathbb E[\Delta(x^+)\mid x]\le(1-\theta+\theta^2/\mu)\Delta(x)$。取 $\theta=\min(p_{\min},\mu/2)$，有 $\theta^2/\mu\le\theta/2$，反复条件取期望得 $\mathbb E\Delta(x^k)\le(1-\theta/2)^k\Delta_0$。
+
+无论是否强凸，第1题的下降求和给 $\sum_{k<K}\mathbb E\mathcal R(x^k)^2\le2\Delta_0$。令 $K\to\infty$，Tonelli 给非负随机和的期望有限，所以该和几乎处处有限，$\mathcal R(x^k)\to0$。每个 $p_iL_i>0$，故各 $h_i(x^k)\to0$。在有界子水平集上有聚点，近端映射非扩张、梯度连续，使 $h_i$ 连续；任意聚点 $x^\infty$ 的每块近端残差零。近端最优性给 $-\nabla_i f(x^\infty)\in\partial g_i(x^\infty_i)$，各块同时成立，故 $0\in\partial F(x^\infty)$；由凸性是全局极小点。若有强凸性，距离下界还保证子水平集有界，最优点唯一，所有聚点一致，故全序列几乎处处收敛。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+对于 $f(x)=\|Bx-y\|^2/2$，第 $i$ 个标量坐标的梯度 $s=B_i^\mathsf T(Bx-y)$，沿该坐标的二阶系数为 $L_i=\|B_i\|^2$。取 $B_i\ne0$，模型配方令 $z=x_i-s/L_i$，需最小化
+
+$$
+\tfrac{L_i}2(u-z)^2+\lambda|u|.
+$$
+
+若 $u>0$，导数方程 $L_i(u-z)+\lambda=0$ 给 $u=z-\lambda/L_i$，须 $z>\lambda/L_i$。若 $u<0$，方程给 $u=z+\lambda/L_i$，须 $z<-\lambda/L_i$。若 $u=0$，次梯度条件 $0\in-L_i z+\lambda[-1,1]$ 等价于 $|z|\le\lambda/L_i$。合并得到软阈值公式，且等号时两条分支一致为零。
+
+在原复合问题的某点若 $x_i=0$，该块驻点要求 $0\in s+\lambda[-1,1]$，即 $|B_i^\mathsf T(Bx-y)|\le\lambda$，而非要求 $s=0$。对非零坐标则要求 $s+\lambda\operatorname{sgn}(x_i)=0$。全部坐标条件共同成立才是完整凸问题的最优性证书。零列情况下可任选正 $L_i$，其梯度为零，模型仍合法。
+
+</div>
+
+## 第一百二十六章
+
+[返回本章](126_randomized_block_averaged_fixed_point_fejer_convergence.md)
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+若 $T=(1-\alpha)I+\alpha N$ 且 $Tz=z$，因 $\alpha>0$ 必有 $Nz=z$。设 $r=Tx-x=\alpha(Nx-x)$，于是 $Nx-z=(x-z)+r/\alpha$。$N$ 非扩张给 $\|Nx-z\|^2\le\|x-z\|^2$。展开后消去两边共有项，
+
+$$
+\frac2\alpha\langle x-z,r\rangle+\frac1{\alpha^2}\|r\|^2\le0,
+$$
+
+乘 $\alpha$ 即 $2\langle x-z,r\rangle\le-\alpha^{-1}\|r\|^2$。当使用全残差松弛 $\theta$ 时，展开平方产生 $2\theta\langle x-z,r\rangle+\theta^2\|r\|^2$，由上式至多 $-\theta(\alpha^{-1}-\theta)\|r\|^2$。若 $0<\theta<1/\alpha$，系数严格正，能提供残差下降；到端点仅有非增，没有这个严格系数。下一题证明随机坐标下在适当加权范数中产生完全相同的系数。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+在 $M$ 范数 $\|v\|_M^2=\sum_i p_i^{-1}\|v_i\|^2$ 中，只更新块 $i$ 时
+
+$$
+\|x+\theta U_i r_i-z\|_M^2-\|x-z\|_M^2
+=\frac{2\theta}{p_i}\langle x_i-z_i,r_i\rangle+\frac{\theta^2}{p_i}\|r_i\|^2 .
+$$
+
+条件给定历史后，$x,r$ 已确定，选块概率为 $p_i$；乘概率相加，得到精确增量
+
+$$
+\mathbb E[\|x^+-z\|_M^2\mid\mathcal F]-\|x-z\|_M^2
+=2\theta\langle x-z,r\rangle+\theta^2\|r\|^2.
+$$
+
+应用第1题，右端 $\le-\nu\|r\|^2$，其中 $\nu=\theta(\alpha^{-1}-\theta)>0$。使用 $p_i^{-1}$ 才能对非均匀概率完整抵消；未经加权一般出现 $\sum_i p_i\langle x_i-z_i,r_i\rangle$，无法直接使用原欧氏非扩张性得到的总内积界。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+对第2题取期望并累加，距离平方项望远镜相消，得到
+
+$$
+\sum_{k=0}^{K-1}\mathbb E\|r(x^k)\|^2\le\frac{\|x^0-z\|_M^2}{\nu}.
+$$
+
+故至少一个期望平方残差满足右侧除以 $K$ 的界，独立均匀选择过去点也满足同一界。令 $K\to\infty$，Tonelli 保证随机非负和 $\sum_k\|r(x^k)\|^2$ 有限期望，因此该和几乎处处有限、残差趋零。
+
+对任一固定 $z\in C$，第2题说明其距离平方是非负超鞅；由非负超鞅收敛定理，该距离几乎处处有有限极限。选一个固定不动点，其距离极限有限即得到样本路径有界。有限维下，每个有界路径有聚点；因 $T$ 连续且残差消失，每个聚点均为不动点。
+
+再选 $C$ 内可数稠密集 $\{z_j\}$，对每个固定 $z_j$ 应用超鞅距离收敛，取可数交得统一满概率事件。在该事件上设某子列收敛于 $z_*\in C$。对每个 $z_j$，距离的全序列极限等于该子列的极限 $\|z_*-z_j\|_M$。于是
+
+$$
+\limsup_k\|x^k-z_*\|_M
+\le\lim_k\|x^k-z_j\|_M+\|z_j-z_*\|_M=2\|z_j-z_*\|_M.
+$$
+
+由稠密性让右端趋零，证明全序列收敛于 $z_*$。这解决了不动点可能不唯一时只凭残差趋零无法直接保证全序列收敛的问题。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+因 $p_i\ge p_{\min}$，对任意 $z\in C$，$\|x-z\|_M^2\le p_{\min}^{-1}\|x-z\|^2$。取下确界，再用假设 $\operatorname{dist}(x,C)\le\kappa\|r(x)\|$，得
+
+$$
+\operatorname{dist}_M(x,C)^2\le \frac{\kappa^2}{p_{\min}}\|r(x)\|^2.
+$$
+
+第2题对于任何固定 $z$ 给期望距离平方的上界。新点到 $C$ 的距离不超过它到任一 $z$ 的距离，故先将左侧换成新点的 $\operatorname{dist}_M^2$，再在右侧对 $z$ 取下确界（可对可数稠密 $z$ 取统一事件）。得到条件递推
+
+$$
+\mathbb E[\operatorname{dist}_M(x^+,C)^2\mid\mathcal F]
+\le\operatorname{dist}_M(x,C)^2-\nu\|r(x)\|^2
+\le(1-\chi)\operatorname{dist}_M(x,C)^2,
+$$
+
+其中 $\chi=\min(1,\nu p_{\min}/\kappa^2)$。反复取全期望即得到几何因子 $(1-\chi)^k$。系数 $\nu=\theta/\alpha-\theta^2$ 在 $0<\theta<1/\alpha$ 是凹二次式，导数 $\alpha^{-1}-2\theta=0$ 给最大点 $\theta=1/(2\alpha)$、值 $1/(4\alpha^2)$。这是此证明给出的速度常数最优，不排除某个特定问题在其他 $\theta$ 下真实收敛更快。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+仿射子空间写为 $z_0+L$，$P_Cx=z_0+P_L(x-z_0)$。反射 $2P_C-I$ 对任意两点的差作用为 $2P_L-I$，其中 $P_L$ 是正交投影。由正交分解 $h=P_Lh+(I-P_L)h$，反射后两分量只将后一分量取负，长度不变，所以非扩张。故 $P_C=\frac12 I+\frac12(2P_C-I)$ 为 $1/2$ 平均，且投影残差长度就是到 $C$ 的欧氏距离。在第4题取 $\kappa=1,\theta=1$，$\nu=1$，得平方加权距离期望速度因子至多 $1-p_{\min}$。
+
+对求和约束，单位法向为 $\mathbf1/\sqrt B$，投影残差 $r=-(\sum_i x_i-b)\mathbf1/B$。选任一坐标并更新全部该坐标残差，求和误差恰减少其 $1/B$，即乘 $1-1/B$。欧氏距离为 $|\sum_i x_i-b|/\sqrt B$，故实际平方距离缩放因子为 $(1-1/B)^2$，与选择下标无关。若均匀概率，$M$ 范数平方等于 $B$ 倍欧氏平方，故相应加权距离也按同一精确因子收缩。对 $B>1$，该因子严格小于一般证书的 $1-1/B$，所以一般界是保证而非精确预测。
+
+</div>
+
+
+## 第一百二十七章
+
+[返回本章](127_asynchronous_random_block_fixed_point_history_lyapunov.md)
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+若第 $i$ 块取读数 $\hat x_i^k=x_i^{k-d_i}$，其中 $d_i\in\{0,\ldots,\tau\}$，则望远镜求和得到 $x_i^k-\hat x_i^k=\sum_{j=1}^{d_i}\Delta_i^{k-j}$。对每个 $j$，令 $P_j$ 在 $d_i\ge j$ 的块上为恒等，在其余块上为零。由于块为欧氏正交分解，$P_j$ 是正交投影，$\|P_jv\|\le\|v\|$。按块重组得到
+
+$$
+x^k-\hat x^k=\sum_{j=1}^\tau P_j\Delta^{k-j}.
+$$
+
+取欧氏范数及三角不等式，
+
+$$
+\|x^k-\hat x^k\|\le\sum_{j=1}^\tau\|\Delta^{k-j}\|,\qquad
+\|x^k-\hat x^k\|^2\le\tau\sum_{j=1}^\tau\|\Delta^{k-j}\|^2.
+$$
+
+最后用了有限和的 Cauchy–Schwarz；无延迟时差与两端均为零。这个界允许各个块的延迟不同，而无需存在一个共同的旧迭代时刻。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+$T=(1-\alpha)I+\alpha N$，所以 $Nx=x-\alpha^{-1}Sx$ 且 $Nz=z$ 对 $z\in C$。非扩张性 $\|Nx-z\|^2\le\|x-z\|^2$ 展开并消掉共同平方项，得到 $2\langle x-z,Sx\rangle\ge\alpha^{-1}\|Sx\|^2$。
+
+令 $r=S\hat x^k$，条件于 $\mathcal F_k$。更新第 $i$ 块时距离平方变化是
+
+$$
+-2\eta p_i^{-1}\langle x^k_i-z_i,r_i\rangle+\eta^2p_i^{-1}\|r_i\|^2.
+$$
+
+按概率 $p_i$ 加权，各分母消失，得到 $-2\eta\langle x^k-z,r\rangle+\eta^2\|r\|^2$。将内积拆为 $\hat x^k-z$ 和 $x^k-\hat x^k$ 两项，在第一项使用平均算子界、第二项使用 Cauchy–Schwarz 及上一题界，有
+
+$$
+\begin{aligned}
+\mathbb E[\|x^{k+1}-z\|_M^2\mid\mathcal F_k]
+&\le\|x^k-z\|_M^2-\eta(\alpha^{-1}-\eta)\|r\|^2\\
+&\quad+2\eta\sum_{j=1}^\tau\|\Delta^{k-j}\|\|r\|\\
+&\le\|x^k-z\|_M^2-\eta(\alpha^{-1}-\eta-\epsilon\tau)\|r\|^2+
+(\eta/\epsilon)D_k .
+\end{aligned}
+$$
+
+最后逐项用了 Young 不等式。实际更新增量为 $-\eta U_i r_i$，其欧氏平方为 $\eta^2\|r_i\|^2$；条件期望恰为 $\eta^2\sum_i p_i\|r_i\|^2\le\eta^2P\|r\|^2$。这些重组需要读数是抽样前已知的，否则不能把同一 $r$ 用在所有抽样值上。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+记 $H_k=\sum_{j=1}^\tau(\tau-j+1)\|\Delta^{k-j}\|^2$。把下一步的第一项单独提出，再把余项指标减一，得到
+
+$$
+H_{k+1}=\tau\|\Delta^k\|^2+
+\sum_{j=1}^{\tau-1}(\tau-j)\|\Delta^{k-j}\|^2.
+$$
+
+两式相减得 $H_{k+1}-H_k=\tau\|\Delta^k\|^2-D_k$（若 $\tau=0$ 两边都是零）。给第2题距离势增加 $AH_k$。条件期望下降中的历史系数成为 $\eta/\epsilon-A$，残差下降系数成为 $\eta(\alpha^{-1}-\eta-\epsilon\tau)-A\tau\eta^2P$。取 $A=\eta/\epsilon$，历史项消失，残差下降系数为
+
+$$
+\eta\left[\alpha^{-1}-\eta-\tau\left(\epsilon+\frac{\eta^2P}{\epsilon}\right)\right].
+$$
+
+算术几何平均不等式给括号内被扣除的两项最小为 $2\eta\sqrt P$，在 $\epsilon=\eta\sqrt P$ 达到，故 $A=P^{-1/2}$。只要
+
+$$
+0<\eta<\frac1{\alpha(1+2\tau\sqrt P)}
+$$
+
+就得到正下降常数 $\nu=\eta[\alpha^{-1}-\eta(1+2\tau\sqrt P)]$。均匀抽样时 $P=1/B$，因此安全上界为 $1/[\alpha(1+2\tau/\sqrt B)]$；无延迟时 $\tau=0$，恢复 $\eta<1/\alpha$，历史项空和为零。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+对第3题的联合势不等式取全期望，再累加，因 $V_K(z)\ge0$ 且 $H_0=0$，得
+
+$$
+\sum_{k=0}^{K-1}\mathbb E\|r^k\|^2
+\le\frac{\|x^0-z\|_M^2}{\nu}.
+$$
+
+将右端除以 $K$ 就界定最小的过去期望陈旧残差平方。由 $S$ 是 $2\alpha$-Lipschitz、读数差平方界，$\|Sx^k\|^2\le2\|r^k\|^2+8\alpha^2\tau D_k$。累加 $D_k$ 时，每个非负索引的旧增量平方出现最多 $\tau$ 次，由第2题的增量期望估计，
+
+$$
+\sum_{k<K}\mathbb E D_k\le\tau\eta^2 P\sum_{k<K}\mathbb E\|r^k\|^2.
+$$
+
+所以真实残差最佳过去期望平方不超过 $(2+8\alpha^2\tau^2\eta^2P)\|x^0-z\|_M^2/(\nu K)$。
+
+令 $K\to\infty$，由单调收敛有 $\sum_k\|r^k\|^2<\infty$ 几乎处处。实际增量满足 $\|\Delta^k\|^2\le\eta^2\|r^k\|^2$，于是 $H_k,D_k\to0$，并且 $\|Sx^k\|\to0$。对于任一固定 $z\in C$，非负超鞅收敛定理使 $V_k(z)$ 有有限极限，因 $H_k\to0$，到 $z$ 的距离也收敛。选 $C$ 的可数稠密子集，对这些事件取可数交，才可确保它们在同一个概率一事件上成立。利用 $\big|\|x^k-z\|_M-\|x^k-z'\|_M\big|\le\|z-z'\|_M$，将距离收敛传到任意 $z\in C$：给任一精度用邻近的稠密点提供统一的 Cauchy 控制。
+
+这时路径有界，故有限维下存在子序列趋于某点 $x^\infty$；残差趋零及其连续性使 $Sx^\infty=0$。到 $x^\infty$ 的距离已经证明有极限，且子序列上极限为零，故全序列收敛。这一步并不要求 $x^\infty$ 预先确定，也没有把对固定点的概率一结论未经处理地推广为不可数个点同时成立。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+$T=0$ 满足 $T=(I+N)/2$，$N=-I$ 非扩张，故取 $\alpha=1/2$。无延迟时 $x^{k+1}=(1-\eta)x^k$，对所有非零初值收敛到零恰需 $|1-\eta|<1$，即 $0<\eta<2$。延迟一步时 $\hat x^k=x^{k-1}$，所以递推为 $x^{k+1}=x^k-\eta x^{k-1}$，特征根
+
+$$
+\lambda_\pm=\frac{1\pm\sqrt{1-4\eta}}2.
+$$
+
+当 $0<\eta<1/4$ 时两根位于 $(0,1)$；等于 $1/4$ 时双根 $1/2$，解为 $(c_1+c_2 k)2^{-k}$，仍趋零。当 $1/4<\eta<1$ 时两复根为共轭，由根积 $\eta$ 得模长 $\sqrt{\eta}<1$，所有初始状态均趋零。$\eta=1$ 时根模长为一，存在非零周期状态；$\eta>1$ 时根模皆大于一，状态矩阵与模长大于一的旋转伸缩矩阵相似，任何非零状态都不会趋零。故正松弛值对所有初始状态的精确收敛区间为 $(0,1)$。
+
+通用充分界是 $\eta<1/[(1/2)(1+2)]=2/3$，它保守但覆盖所有本章假设的算子。取 $\eta=3/2$，无延迟因子为 $-1/2$ 而收敛；延迟一步的根模为 $\sqrt{3/2}>1$，因此失败，即使初始旧读数规定为 $x^{-1}=x^0\ne0$ 也如此。
+
+</div>
+
+## 第一百二十八章
+
+[返回本章](128_asynchronous_block_error_bound_linear_convergence.md)
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+设 $u,v\in C$、$w=(1-t)u+tv$，$0<t<1$。因 $Tu=u,Tv=v$ 且 $T$ 非扩张，有
+
+$$
+\|Tw-u\|\le t\|u-v\|,\quad
+\|Tw-v\|\le(1-t)\|u-v\|.
+$$
+
+两式相加得 $\|Tw-u\|+\|Tw-v\|\le\|u-v\|$，而三角不等式给反向。必须全部取等。如果 $u=v$ 就有 $w=u\in C$；否则两向量 $Tw-u$ 与 $v-Tw$ 同向非负比例，故 $Tw=u+t(v-u)=w$。于是 $C$ 凸，且连续性使它闭。
+
+令 $z=\Pi_C^M(x)$。由于 $C$ 非空闭凸，距离极小点存在（限制在有限维的有界闭次水平集）、唯一（平方范数严格凸）。沿线段 $z+t(y-z)$ 微分得到 $\langle x-z,y-z\rangle_M\le0$ 对所有 $y\in C$ 成立。对 $x,x'$ 的投影 $z,z'$ 分别取 $y=z'$ 与 $y=z$，相加得
+
+$$
+\|z-z'\|_M^2\le\langle x-x',z-z'\rangle_M\le\|x-x'\|_M\|z-z'\|_M.
+$$
+
+所以投影非扩张且连续。$x^k$ 对 $\mathcal F_k$ 可测，因而 $z_k=\Pi_C^M(x^k)$ 亦可测；第127章的条件估计逐点对所有不动点成立，可在每个历史中选择此 $z_k$，并用下一步到集合的距离不超过其到 $z_k$ 的距离。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+距离势的条件变化上界为
+
+$$
+-\eta(\alpha^{-1}-\eta-\epsilon\tau)\|r^k\|^2+(\eta/\epsilon)D_k.
+$$
+
+历史势乘 $A$ 的条件变化上界为 $A\tau\eta^2P\|r^k\|^2-AD_k$。将距离换为到集合的平方距离时，第1题说明可以选择最近点作为比较点，故两个变化界仍可相加。代入 $\epsilon=\eta\sqrt P$、$A=2/\sqrt P$，得到
+
+$$
+\mathbb E[V_{k+1}\mid\mathcal F_k]\le V_k-\nu\|r^k\|^2-\beta D_k,
+\qquad
+\nu=\eta[\alpha^{-1}-\eta(1+3\tau\sqrt P)],\quad
+\beta=P^{-1/2}.
+$$
+
+正性由 $0<\eta<[\alpha(1+3\tau\sqrt P)]^{-1}$ 保证。指定参数中 $P=p_*=1/4$、$\sqrt P=1/2$，于是 $A=4,\beta=2$。代入其余值，
+
+$$
+\nu=\frac14\left[2-\frac14(1+3\cdot2\cdot\frac12)\right]=\frac14.
+$$
+
+安全上界为 $1/2$，指定 $\eta=1/4$ 严格小于它。这给 $\mathbb E[V_{k+1}\mid\mathcal F_k]\le V_k-\|r^k\|^2/4-2D_k$。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+误差界 $\operatorname{dist}(x,C)\le\kappa\|Sx\|$ 与 $\|v\|_M^2\le p_*^{-1}\|v\|^2$ 给
+
+$$
+\operatorname{dist}_M(x^k,C)^2\le p_*^{-1}\kappa^2\|Sx^k\|^2
+\le \frac{2\kappa^2}{p_*}(\|r^k\|^2+L_S^2\tau D_k).
+$$
+
+因为 $H_k\le\tau D_k$（无延迟时均为零），定义 $c_r=2\kappa^2/p_*$、$c_D=2\kappa^2 L_S^2\tau/p_*+A\tau$，就有 $V_k\le c_r\|r^k\|^2+c_DD_k$。当 $\tau\ge1$，取 $\rho=\min(1/2,\nu/c_r,\beta/c_D)>0$；无延迟时 $c_D=0$，去掉最后一个比率，避免除零。此时 $\rho V_k\le \nu\|r^k\|^2+\beta D_k$，由第2题不等式，
+
+$$
+\mathbb E[V_{k+1}\mid\mathcal F_k]\le(1-\rho)V_k.
+$$
+
+取期望递推得 $\mathbb E V_k\le(1-\rho)^kV_0$，因此同样界定末次迭代到集合的期望平方距离。初始历史零时 $V_0=\operatorname{dist}_M(x^0,C)^2$。若 $V_0=0$，初值为固定点且读数历史相同，更新永远为零。若 $V_0>0$，用 $(1-\rho)^k\le e^{-\rho k}$，令整数 $k$ 不小于 $\max(0,\rho^{-1}\log(V_0/\delta))$，就能保证期望平方距离不超过 $\delta>0$。这是块更新次数，不能等同于每次全算子评估次数。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+$S$ 在 $C$ 上为零，且为 $L_S$-Lipschitz。故
+
+$$
+\|r^k\|\le L_S\operatorname{dist}(\hat x^k,C)
+\le L_S(\operatorname{dist}(x^k,C)+\|x^k-\hat x^k\|).
+$$
+
+平方并利用 $\operatorname{dist}(x^k,C)^2\le V_k$，读数差平方界 $\tau D_k\le\tau H_k\le(\tau/A)V_k$，得到 $\|r^k\|^2\le2L_S^2(1+\tau/A)V_k$。结合第127章更新增量条件期望，令 $K_0=2\eta^2PL_S^2(1+\tau/A)$，有 $\mathbb E\|\Delta^k\|^2\le K_0(1-\rho)^kV_0$。置 $\vartheta=\sqrt{1-\rho}$，Minkowski 给
+
+$$
+\big(\mathbb E\|x^m-x^k\|^2\big)^{1/2}
+\le\sum_{j=k}^{m-1}\big(\mathbb E\|\Delta^j\|^2\big)^{1/2}
+\le\frac{\sqrt{K_0V_0}}{1-\vartheta}\vartheta^k.
+$$
+
+由第127章已经知道 $x^m\to x^\infty\in C$ 几乎处处，令 $m$ 趋向无穷并使用 Fatou，得
+
+$$
+\mathbb E\|x^\infty-x^k\|^2\le\frac{K_0V_0}{(1-\vartheta)^2}(1-\rho)^k.
+$$
+
+对 $\zeta\in(1-\rho,1)$，Markov 给 $\mathbb P(\|x^\infty-x^k\|^2>\zeta^k)\le [K_0V_0/(1-\vartheta)^2][(1-\rho)/\zeta]^k$。最后一个比值小于一，级数可和，所以 Borel–Cantelli 说明超过阈值的事件只发生有限次，几乎处处从某个路径相关的时刻以后 $\|x^\infty-x^k\|^2\le\zeta^k$。这里已控制实际极限点，不仅是到固定点集合的距离；并未断言随机极限为某个预设投影。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+对于 $T(x)=Bx+b$，设 $R=I-B$，取一个固定点 $z$，则 $Rz=b$ 且 $Sx=R(x-z)$，固定点集为 $z+\ker R$。将 $x-z=v+w$ 正交分解，$v\in\ker R,w\perp\ker R$。最近点取在 $z+v$，距离为 $\|w\|$，而 $\|Sx\|=\|Rw\|\ge\sigma_{\min}^+(R)\|w\|$ 由非零奇异值下界得到。故若 $R\ne0$，取 $\kappa=(\sigma_{\min}^+(R))^{-1}$。若 $R=0$，固定点非空说明 $b=0$，故 $C=X$ 且误差界平凡成立。
+
+现在 $T=x-\mu A^\mathsf T(Ax-b)$，设 $\alpha=\mu\|A\|^2/2$，其中 $0<\mu<2/\|A\|^2$ 保证 $0<\alpha<1$。写 $N=(T-(1-\alpha)I)/\alpha$，其线性部分 $I-2A^\mathsf TA/\|A\|^2$ 是对称矩阵，谱位于 $[-1,1]$，故 $N$ 非扩张。$R=\mu A^\mathsf TA$ 的非零特征值（亦奇异值）为 $\mu$ 乘 $A$ 的非零奇异值平方，故 $\kappa=[\mu(\sigma_{\min}^+(A))^2]^{-1}$。一致时固定点就是原方程的解：若 $A^\mathsf T(Ax-b)=0$，又因 $b$ 在 $\operatorname{ran}A$ 中，残差既在该值域也与之正交，只能为零。
+
+对于 $A=(1,1),b=1,\mu=1/2$，有 $\|A\|=\sigma_{\min}^+(A)=\sqrt2$，$\alpha=1/2,\kappa=1,L_S=1$。$P=p_*=1/2,\tau=1,\eta=1/2$ 时，
+
+$$
+A_{\mathrm{hist}}=2\sqrt2,\quad
+\beta=\sqrt2,\quad
+\nu=\frac34-\frac{3}{4\sqrt2},\qquad
+c_r=4,\qquad c_D=4+2\sqrt2 .
+$$
+
+因此
+
+$$
+\rho=\min\left(\frac12,\frac{3}{16}(1-1/\sqrt2),\frac{\sqrt2}{4+2\sqrt2}\right)
+=\frac3{16}(1-1/\sqrt2)>0 .
+$$
+
+核对最后一个比率等于 $(\sqrt2-1)/2$，而第二个是 $3(\sqrt2-1)/(16\sqrt2)$，所以第二个更小，也小于 $1/2$。步长 $1/2$ 满足安全上界 $2/(1+3/\sqrt2)$，可用这一具体的线性率，即 $\mathbb E\operatorname{dist}_M(x^k,C)^2\le(1-\rho)^k\operatorname{dist}_M(x^0,C)^2$。解直线非单点，因而第4题的实际随机极限控制是独立且有用的补充。
+
+</div>
+
+
+## 第一百二十九章
+
+[返回本章](129_anderson_acceleration_gmres_stagnation_equivalence.md)
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+对于仿射映射 $F(x)=Gx+c$，若 $\sum_i\alpha_i=1$，则
+
+$$
+\sum_i\alpha_i F(x^i)=G\sum_i\alpha_i x^i+c=F(\bar x),\quad
+\sum_i\alpha_i r(x^i)=c-A\bar x=r(\bar x),
+$$
+
+其中 $\bar x=\sum_i\alpha_i x^i$。因此全记忆 Anderson 的残差最小二乘等价于寻找 $\bar x$ 在历史仿射包 $\mathcal A_k$ 中使 $\|c-A\bar x\|$ 最小。$A$ 可逆，所以 $A\mathcal A_k$ 是闭仿射子空间；欧氏最近点在此子空间唯一，逆映射后 $\bar x$ 唯一，随后的状态 $F(\bar x)$ 亦唯一。也可从目标平方的严格凸性看出唯一性，因为二次项 Hessian $2A^\mathsf TA$ 正定。
+
+系数 $\alpha$ 可能不唯一：当历史状态存在仿射依赖（例如两个历史点重合），有非零 $\beta$ 使 $\sum_i\beta_i=0,\sum_i\beta_ix^i=0$。则在任意最小系数上加任意实倍 $\beta$ 仍给相同组合点及残差。故算法的组合点有唯一性，不意味着每个仿射系数唯一。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+历史仿射包为 $x^k+\operatorname{Ran}D_k$，因为历史各点与 $x^k$ 的差均是相邻增量的有限和，而任一增量也是两历史点之差。令 $\bar x=x^k-D_k\gamma$。由于 $r=c-Ax$，有 $Y_k=-A D_k$，所以
+
+$$
+r(\bar x)=r(x^k)+A D_k\gamma=r(x^k)-Y_k\gamma .
+$$
+
+于是求 $\min_\gamma\|r(x^k)-Y_k\gamma\|^2$。其满列秩时唯一解为 $(Y_k^\mathsf TY_k)^{-1}Y_k^\mathsf T r(x^k)$，在秩亏时 $Y_k^\dagger r(x^k)$ 是最小范数的最小化解（其他最小解由它加任意 $\ker Y_k$ 向量得到）。由于 $A$ 可逆，$\ker Y_k=\ker D_k$，故秩亏也不会影响组合点。再做 $F(\bar x)=\bar x+r(\bar x)$ 得
+
+$$
+x^{k+1}=x^k+r(x^k)-(D_k+Y_k)\gamma.
+$$
+
+在使用最小范数解时写 $H_k=I-(D_k+Y_k)Y_k^\dagger$，则更新是 $x^k+H_k r(x^k)$。当 $Y_k$ 满列秩，$Y_k^\dagger Y_k=I$，所以 $H_kY_k=Y_k-(D_k+Y_k)=-D_k$，与理想逆 $A^{-1}Y_k=A^{-1}(-A D_k)=-D_k$ 相容。这是多个割线关系，不代表这个矩阵在任意新方向上已有理想逆的作用。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+$\mathcal K_k=\operatorname{span}\{r_0,Ar_0,\ldots,A^{k-1}r_0\}$。任意候选 $z=x^0+b(A)r_0$，次数 $\deg b\le k-1$，有
+
+$$
+r(z)=r_0-A b(A)r_0=p(A)r_0,\qquad p(t)=1-tb(t).
+$$
+
+因此 $p(0)=1,\deg p\le k$，反向任一这类多项式的 $1-p(t)$ 都为 $t$ 整除，得到对应 $b$。所以最小残差恰是这些多项式作用于初始残差的最小范数。子空间嵌套直接推出残差范数非增。$k=0$ 对应唯一常数多项式 $1$，即初始状态。
+
+令 $g$ 为首次 $\mathcal K_{g+1}=\mathcal K_g$ 的正整数。因为 Krylov 子空间每次最多加一维，故 $g\le d$，且在此之前每一步维数严格增加。$\mathcal K_g$ 中的所有生成元经 $A$ 作用后均落在 $\mathcal K_{g+1}=\mathcal K_g$，所以其在 $A$ 下不变。$A$ 可逆使该有限维限制单射，故满射到自身，因此 $A^{-1}r_0\in\mathcal K_g$。于是 $x^0+A^{-1}r_0=A^{-1}c$ 属于 $x^0+\mathcal K_g$，残差为零，最小化的 $z^g$ 就是精确解。这一结论不要求此前每一步都严格改善（GMRES 可以暂时停滞）。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+令历史包为 $\mathcal A_k$。由 $\bar x^k\in\mathcal A_k$ 与 $x^{k+1}=F(\bar x^k)=\bar x^k+r_0-A(\bar x^k-x^0)$，若 $\mathcal A_k\subset x^0+\mathcal K_k$，就有 $x^{k+1}\in x^0+\mathcal K_{k+1}$，故包含关系按归纳始终成立。初始 $x^1=F(x^0)=x^0+r_0$ 给 $\mathcal A_1=x^0+\mathcal K_1$。
+
+假设 $1\le k<g$ 且 $\mathcal A_k=x^0+\mathcal K_k$，则唯一最小组合点 $\bar x^k=z^k$。若 $\|r(z^k)\|<\|r(z^{k-1})\|$，$z^k-x^0$ 不可能属于 $\mathcal K_{k-1}$，否则违反该子空间上的最优性。故在 Krylov 基中
+
+$$
+z^k-x^0=\sum_{j=0}^{k-1}\beta_jA^jr_0,\qquad\beta_{k-1}\ne0.
+$$
+
+那么
+
+$$
+x^{k+1}-x^0=(z^k-x^0)+r_0-A(z^k-x^0)
+$$
+
+的 $A^kr_0$ 系数为 $-\beta_{k-1}\ne0$。因为 $k<g$，$\mathcal K_{k+1}$ 中的这一基向量独立于 $\mathcal K_k$，故 $x^{k+1}\notin\mathcal A_k$。新的仿射包增加一维，且仍包含于 $x^0+\mathcal K_{k+1}$，所以两者相等。归纳得到在首次停滞（若有）之前的各阶都有 $\bar x^k=z^k$、$x^{k+1}=F(z^k)$。若严格改善持续至精确解所在阶数 $g$，就有 $\bar x^g=z^g=x^\star$，故 $x^{g+1}=x^\star$。需要区分组合点与下一实际状态，它们一般不是同一标号的 GMRES 点。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+给定 $A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$、$c=e_1$、$x^0=0$。真解是 $-e_2$，$r_0=e_1$。GMRES 的 $z^0=0$，$\mathcal K_1=\operatorname{span}(e_1)$ 时残差 $r(\tau e_1)=e_1-\tau e_2$，平方为 $1+\tau^2$，故 $z^1=0$、第一步停滞。$\mathcal K_2=\operatorname{span}(e_1,e_2)=\mathbb R^2$，所以 $z^2=-e_2$、残差零（以后的解保持相同）。
+
+Anderson 初始实际点 $x^0=0$，组合 $\bar x^0=0$，得 $x^1=F(0)=e_1$。历史包是 $\operatorname{span}(e_1)$，与第一阶 GMRES 包相同，故 $\bar x^1=0$，$x^2=F(0)=e_1=x^1$。此时多了一个重复历史点，没有改变仿射包，所以 $\bar x^2=0$，$x^3=e_1$。归纳以后 $\bar x^k=0$、$x^{k+1}=e_1$ 恒成立（$k\ge1$），从而始终非零残差。注意实际点 $e_1$ 的残差为 $e_1-e_2$，范数 $\sqrt2$，而最小化组合点的残差范数是一。
+
+一般首次 GMRES 停滞时，因最小点唯一且两个搜索空间包含关系，$z^k=z^{k-1}$。已建立的仿射包等式说明下一 Anderson 实际点重复上一点，历史包不再增加。此例以二维显式计算显示，即使系统可逆，不能无条件说两算法永远等价。
+
+</div>
+
+## 第一百三十章
+
+[返回本章](130_safeguarded_anderson_nonlinear_residual_model.md)
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+记历史点差为 $D_k$、残差差为 $Y_k$。把仿射组合写成 $\bar x=x^k-D_k\gamma$ 后，其仿射残差模型由同一系数写成 $\tilde r=r(x^k)-Y_k\gamma$（这里只是线性组合的望远镜恒等式，不用 $r$ 为仿射）。因此通常 Anderson 候选
+
+$$
+y_A=\sum_i\alpha_i F(x^i)
+=\bar x+\tilde r=x^k+r(x^k)-(D_k+Y_k)\gamma.
+$$
+
+而 $F(\bar x)=\bar x+r(\bar x)$，两者差为 $\tilde r-r(\bar x)$。一般非线性时不能将该差置零。
+
+若 $Dr$ 在包含所有线段 $[\bar x,x^i]$ 的凸邻域为 $L$-Lipschitz，利用积分型 Taylor 得
+
+$$
+r(x^i)-r(\bar x)-Dr(\bar x)(x^i-\bar x)
+=\int_0^1[Dr(\bar x+t(x^i-\bar x))-Dr(\bar x)](x^i-\bar x)\,dt.
+$$
+
+右侧范数至多 $(L/2)\|x^i-\bar x\|^2$。按 $\alpha_i$ 求和，因 $\sum_i\alpha_i=1$ 且 $\sum_i\alpha_i(x^i-\bar x)=0$，其线性项完全消失。因此
+
+$$
+\|\tilde r-r(\bar x)\|\le\frac L2\sum_i|\alpha_i|\|x^i-\bar x\|^2.
+$$
+
+若各历史点距某中心 $z$ 不超过 $\rho$ 且 $\sum_i|\alpha_i|\le M$，则 $\|\bar x-z\|\le M\rho$，故右侧至多 $(L/2)M(1+M)^2\rho^2$，前提是 Jacobian 界在所涉及线段上有效。这表明非线性模型误差虽然为二阶，但系数过大可以放大它。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+岭目标 $\|r(x^k)-Y_k\gamma\|^2+\lambda\|\gamma\|^2$ 的梯度为 $2Y_k^\mathsf T(Y_k\gamma-r(x^k))+2\lambda\gamma$。因为 $\lambda>0$，矩阵 $Y_k^\mathsf TY_k+\lambda I$ 正定可逆，唯一最小解为
+
+$$
+\gamma_\lambda=(Y_k^\mathsf TY_k+\lambda I)^{-1}Y_k^\mathsf T r(x^k).
+$$
+
+比较目标值在 $\gamma_\lambda$ 与 $\gamma=0$ 处，得 $\|r(x^k)-Y_k\gamma_\lambda\|^2+\lambda\|\gamma_\lambda\|^2\le\|r(x^k)\|^2$。两项非负，故模型残差范数不大于当前真实残差，且 $\|\gamma_\lambda\|\le\|r(x^k)\|/\sqrt\lambda$。
+
+在 $\bar x=x^k-\sum_{j=1}^m\gamma_j(x^{k-m+j}-x^{k-m+j-1})$ 中，每个差向量给两个历史系数分别减和加 $\gamma_j$，所以系数绝对和至多原来的 1 加 $2\sum_j|\gamma_j|$。Cauchy–Schwarz 给
+
+$$
+\sum_i|\alpha_i|\le1+2\sqrt m\,\|\gamma_\lambda\|
+\le1+2\sqrt m\,\|r(x^k)\|/\sqrt\lambda .
+$$
+
+在残差非零时选择 $\lambda=\lambda_0\|r(x^k)\|^2$、$\lambda_0>0$，并令记忆长度 $m$ 有一致上界，就得到不依赖残差大小的系数界。残差为零可直接停止。这个选择并不保证模型残差已是当前残差的小量，只提供有界系数。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+设 $F$ 全局 $q$-收缩，$q<1$。Banach 定理给唯一固定点 $x^\star$。Picard 点 $y_P=F(x^k)$ 的残差满足
+
+$$
+\|r(y_P)\|=\|F(F(x^k))-F(x^k)\|\le q\|r(x^k)\|.
+$$
+
+评价它和 Anderson 点 $y_A$ 的实际残差，选择较小者作为 $x^{k+1}$，就有 $\|r(x^{k+1})\|\le q\|r(x^k)\|$，归纳得 $\|r(x^k)\|\le q^k\|r(x^0)\|$。该选择过程不依赖 $q$ 的已知数值。
+
+由 $F(x^\star)=x^\star$，
+
+$$
+\|x-x^\star\|\le\|r(x)\|+\|F(x)-x^\star\|
+\le\|r(x)\|+q\|x-x^\star\|,
+$$
+
+所以 $(1-q)\|x-x^\star\|\le\|r(x)\|$。反向由 $\|r(x)\|\le\|F(x)-x^\star\|+\|x-x^\star\|\le(1+q)\|x-x^\star\|$。故全局误差满足 $\|x^k-x^\star\|\le q^k\|r(x^0)\|/(1-q)$，且若 $q$ 已知，任一当前真实残差都给后验证书 $\|r(x)\|/(1-q)$。
+
+若只根据仿射残差模型选择，$\tilde r$ 不一定等于 $r(\bar x)$，更不等于 $r(y_A)$。即使模型很小，Taylor 误差可由大的系数及外推距离放大。因此不作实际残差测试就无法从 Picard 收缩性推导加速候选的同一上界，而验收恰好补足了这一点。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+固定历史，设 $e=\tilde r-r(\bar x)$，则 $y_A=F(\bar x)+e$。因为 $F$ 为 $q$-收缩、$r$ 为 $(1+q)$-Lipschitz，
+
+$$
+\begin{aligned}
+\|r(y_A)\|
+&\le\|r(F(\bar x))\|+(1+q)\|e\|\\
+&\le q\|r(\bar x)\|+(1+q)\|e\|\\
+&\le q\|\tilde r\|+(1+2q)\|e\|.
+\end{aligned}
+$$
+
+第1题给 $\|e\|\le (L/2)\sum_i|\alpha_i|\|x^i-\bar x\|^2$，代入得到正文的实际残差上界。若在迭代趋近固定点时 $\|\tilde r\|=o(\|r(x^k)\|)$、$\sum_i|\alpha_i|\|x^i-\bar x\|^2=o(\|r(x^k)\|)$，并且统一的 $L$ 界有效，那么 $\|r(y_A)\|=o(\|r(x^k)\|)$。因验收总选择两个候选的较小真实残差，即使最终采用 Picard，也有 $\|r(x^{k+1})\|\le\|r(y_A)\|$，故上述小量性质传给实际序列。
+
+第3题的范数比较给
+
+$$
+\frac{\|x^{k+1}-x^\star\|}{\|x^k-x^\star\|}
+\le\frac{1+q}{1-q}
+\frac{\|r(x^{k+1})\|}{\|r(x^k)\|}\longrightarrow0.
+$$
+
+若某残差为零则已达唯一解，否则证明了条件性的逐步超线性率。这些小量假设需要实际额外论证，并不能从普通岭正则化的有界系数条件单独推出。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+仿射 $F(x)=Gx+c$ 时 $r(x)=c-Ax$，$A=I-G$，故满足仿射组合条件时 $r(\bar x)=\tilde r$、$y_A=F(\bar x)$。又 $r(F(x))=G r(x)$（由 $A=I-G$ 可直接展开），所以 Anderson 候选残差为 $G\tilde r$。若 $\|G\|\le q$ 且 $\|\tilde r\|\le\|r(x^k)\|$，则 $\|r(y_A)\|\le q\|r(x^k)\|$；Picard 候选则有 $\|r(y_P)\|=\|G r(x^k)\|$。前者有同一最坏情形保证，但模型最小化的是 $\|\tilde r\|$ 而不是 $\|G\tilde r\|$，所以并未证明其真实残差总不大于 Picard。
+
+给一个有限记忆不自动改善的具体例子。取二维 $F(x)=Gx$，$G=q R_\theta$，$q\in(0,1)$，$R_\theta$ 是旋转矩阵，选择 $\cos\theta=q$（例如 $q=1/2,\theta=\pi/3$）。取任意非零初值，记忆只保留一步差。初步为 Picard；假定上一步实际也是 Picard，则 $r_k=G r_{k-1}$，而
+
+$$
+\langle r_k,r_k-r_{k-1}\rangle
+=q^2\|r_{k-1}\|^2-q\cos\theta\|r_{k-1}\|^2=0.
+$$
+
+于是小最小二乘 $\min_\gamma\|r_k-\gamma(r_k-r_{k-1})\|^2$ 的唯一最小系数为 $\gamma=0$（因 $G-I$ 可逆，且当前非零残差差不为零）。所以 Anderson 候选恰为 Picard。归纳所有迭代均如此，全程真实残差比值为 $q$。该例为全局线性收缩且模型完全精确，有限记忆的精确最小残差组合仍没有获得超线性或任何比 Picard 更好的速度。实际残差验收保留其正确性，但不会凭空创造历史子空间中不存在的加速方向。
+
+</div>
+
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+写 $s\ne0$、$q=y-Bs$、$P_s=ss^\mathsf T/\|s\|^2$，任何可行改变量 $D$ 满足 $Ds=q$，故 $D P_s=qs^\mathsf T/\|s\|^2$。分解 $D=DP_s+D(I-P_s)$，两项在 Frobenius 内积下正交，因为 $P_s(I-P_s)=0$。所以
+
+$$
+\|D\|_F^2=\frac{\|q\|^2}{\|s\|^2}+\|D(I-P_s)\|_F^2
+$$
+
+在且仅在第二项为零时达到最小。得到唯一更新 $B_+=B+qs^\mathsf T/\|s\|^2$。设 $H=B^{-1}$，Sherman–Morrison 给
+
+$$
+B_+^{-1}=H-\frac{Hq s^\mathsf TH}{\|s\|^2+s^\mathsf THq}
+=H+\frac{(s-Hy)s^\mathsf TH}{s^\mathsf THy},
+$$
+
+因为 $Hq=Hy-s$。若 $s^\mathsf THy=0$，则 $\|s\|^2+s^\mathsf THq=0$，特别 $Hq\ne0$；计算 $B_+Hq=q+q(s^\mathsf THq)/\|s\|^2=0$，故 $B_+$ 奇异，不能使用逆公式。若分母非零，前式通过直接乘法可验证确为逆。
+
+</div>
+
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+由 $E=B-J$、$\eta=y-Js$，更新等于
+
+$$
+E_+=E+\frac{(\eta-Es)s^\mathsf T}{\|s\|^2}
+=E(I-P_s)+\frac{\eta s^\mathsf T}{\|s\|^2}.
+$$
+
+两项 Frobenius 正交，且 $\|E(I-P_s)\|_F^2=\|E\|_F^2-\|EP_s\|_F^2$，$\|EP_s\|_F^2=\|Es\|^2/\|s\|^2$，故得精确账本
+$\|E_+\|_F^2=\|E\|_F^2-\|Es\|^2/\|s\|^2+\|\eta\|^2/\|s\|^2$。当迭代线段在所述球内时，
+
+$$
+\eta=\int_0^1(F'(x+ts)-J)sdt,\qquad
+\|\eta\|\le L\max(\|x-x_*\|,\|x+s-x_*\|)\|s\|,
+$$
+
+利用球凸性及线段距离的凸性即可。类似地，$F(x_*)=0$，故 $F(x)-Je=\int_0^1[F'(x_*+te)-J]e\,dt$，被积分项范数至多 $Lt\|e\|^2$，积分给 $L\|e\|^2/2$。此外平方账本丢掉非正项再取平方根，利用 $\sqrt{a^2+b^2}\le a+b$ 即得有界劣化估计。
+
+</div>
+
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+设 $\beta=\|J^{-1}\|$、$\gamma=1/(4\beta)$、$\|e_0\|\le R$、$\|E_0\|_F\le\gamma/2$、$\beta LR\le1/16$。若当前 $\|E_k\|_F\le\gamma$，则 $\|J^{-1}E_k\|\le1/4$，$B_k=J(I+J^{-1}E_k)$ 可逆，逆范数至多 $4\beta/3$。由精确拟 Newton 方程与第2题 Taylor 界，
+
+$$
+\|e_{k+1}\|=\|B_k^{-1}(E_ke_k+Je_k-F(x_k))\|
+\le\frac{4\beta}{3}(\gamma+LR/2)\|e_k\|\le\tfrac38\|e_k\|.
+$$
+
+于是新点留在球中、割线估计合法；若步为零，同一误差式强制当前误差零。否则更新并用第2题有界劣化估计，结合已经归纳得到的误差折半，
+
+$$
+\|E_{k+1}\|_F\le\|E_0\|_F+L\sum_{i=0}^k\|e_i\|
+\le\gamma/2+2LR\le\gamma .
+$$
+
+初始矩阵和点满足归纳前提，故每一步都可逆且误差至少折半衰减。无限进行时收敛到根；有限终止时亦精确达到指定根。小邻域条件同时作用于点及近似 Jacobian，不给任意初始值全局保证。
+
+</div>
+
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+第3题给 $\sum_k\|e_k\|^2\le(4/3)R^2$。在无限迭代且未到根时，$s_k\ne0$。将误差账本求和，并利用 $\|\eta_k\|/\|s_k\|\le L\|e_k\|$，得
+
+$$
+\sum_{k\ge0}\frac{\|E_ks_k\|^2}{\|s_k\|^2}
+\le\|E_0\|_F^2+L^2\sum_{k\ge0}\|e_k\|^2<\infty .
+$$
+
+故方向误差比趋零。由 $B_ks_k=-F(x_k)$，
+$Je_{k+1}=Je_k-F(x_k)-E_ks_k$，于是
+
+$$
+\frac{\|e_{k+1}\|}{\|e_k\|}
+\le\beta\left(\frac L2\|e_k\|+
+\frac{\|E_ks_k\|}{\|s_k\|}\frac{\|s_k\|}{\|e_k\|}\right)\to0 ,
+$$
+
+这里后一个步长比至多 $3/2$。反向，对于一般精确拟 Newton 序列，若 $\|e_{k+1}\|/\|e_k\|\to0$，则由 $s_k=e_{k+1}-e_k$ 的上下三角不等式，$\|s_k\|/\|e_k\|\to1$。将上面恒等式改写为 $E_ks_k=Je_k-F(x_k)-Je_{k+1}$，根据在根的可微性，$\|Je_k-F(x_k)\|=o(\|e_k\|)$，以及超线性假设，除以 $\|s_k\|$ 即得方向条件。该必要条件及已知线性收敛下的充分性均仅约束实际步方向。
+
+</div>
+
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+$F(x)=x$、$x_*=(0,0)$，第一步解 $\operatorname{diag}(2,4)s_0=-(3,0)^\mathsf T$，所以 $s_0=(-3/2,0)$、$x_1=(3/2,0)$。真实割线向量 $y_0=s_0$，更新后的矩阵 $B_1=\operatorname{diag}(1,4)$：因为 $y_0-B_0s_0=(3/2,0)$，秩一修正只有第一对角元 $-1$。第二步解 $B_1s_1=-x_1$ 得 $s_1=(-3/2,0)$、$x_2=(0,0)$，这一步的割线已经满足，$B_2=B_1$。矩阵误差分别为 $E_0=\operatorname{diag}(1,3)$、$E_1=E_2=\operatorname{diag}(0,3)$。第一步沿步长去掉第一方向误差，第二方向从未参与迭代，故虽然已经精确求根，$B_2$ 仍不等于 Jacobian $I$。平方误差账本在第一步从 $10$ 降为 $9$，移除量 $\|E_0s_0\|^2/\|s_0\|^2=1$，割线偏差为零，完全吻合恒等式。
+
+</div>
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+设真实割线偏差 $\eta=F(x+s)-F(x)-Js$，污染为 $w$，则更新后
+
+$$
+E_+=E(I-P_s)+(\eta+w)s^\mathsf T/\|s\|^2 .
+$$
+
+两项右作用空间正交，因此 Frobenius 平方精确分解，给
+$\|E_+\|_F^2=\|E\|_F^2-\|Es\|^2/\|s\|^2+\|\eta+w\|^2/\|s\|^2$。Lipschitz Jacobian 和线段积分给 $\|\eta\|/\|s\|\le L\max(\|e\|,\|e_+\|)$，若本步已知 $\|e_+\|\le\|e\|$，结合 $\|w\|/\|s\|\le\epsilon$ 得 $\|\eta+w\|/\|s\|\le L\|e\|+\epsilon$。最后 $(a+b)^2\le2a^2+2b^2$，所以
+
+$$
+\|E_+\|_F^2
+\le\|E\|_F^2-\|Es\|^2/\|s\|^2+2L^2\|e\|^2+2\epsilon^2.
+$$
+
+这一上界依赖已证明的本步非增误差；局部定理须先证明每步误差变小，再对账本应用它。
+
+</div>
+
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+令 $\beta,\Gamma,M,R$ 如正文。初始矩阵误差至多 $1/(8\beta)<\Gamma$。若归纳假设 $\|E_k\|_F\le\Gamma$，则 $\|J^{-1}E_k\|\le1/4$，从 Neumann 级数知 $B_k$ 可逆，$\|B_k^{-1}\|\le4\beta/3$。泰勒界给 $\|Je_k-F(x_k)\|\le L\|e_k\|^2/2$ 和 $\|F(x_k)\|\le(M+LR/2)\|e_k\|$。由不精确方程，
+$B_k e_{k+1}=E_ke_k+Je_k-F(x_k)+r_k$，故
+
+$$
+\|e_{k+1}\|\le\frac43
+\left(\frac14+\frac1{32}+\frac1{16}\right)\|e_k\|
+=\frac{11}{24}\|e_k\|<\tfrac12\|e_k\|.
+$$
+
+新点仍在球中，第1题账本合法。若 $F(x_k)\ne0$，由强迫参数约束及 $\beta M\ge1$，知 $\theta_k<1$，故 $s_k\ne0$。将截至本步的账本求和、去掉方向误差负项，并使用折半得到的 $\sum_{i=0}^k\|e_i\|^2\le4R^2/3$，有
+
+$$
+\begin{aligned}
+\beta^2\|E_{k+1}\|_F^2
+&\le\beta^2\|E_0\|_F^2+\tfrac83\beta^2L^2R^2+
+2\beta^2\sum_{i=0}^k\epsilon_i^2\\
+&\le 1/64+8/(3\cdot256)+2/256
+=13/384<1/16.
+\end{aligned}
+$$
+
+故下一矩阵仍在 $\Gamma$ 邻域，归纳完成。若遇 $F(x_k)=0$ 且 $e_k\ne0$，泰勒估计给 $\|e_k\|\le(\beta L/2)\|e_k\|^2$，从而 $1\le \beta LR/2$ 与约束矛盾，故停止时也已经达到 $x_*$。
+
+</div>
+
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+上一题保证误差折半，所以 $\sum\|e_k\|^2<\infty$。将第1题的平方账本求和，移项、丢掉最终非负矩阵误差平方，得到
+
+$$
+\sum_{k\ge0}\frac{\|E_ks_k\|^2}{\|s_k\|^2}
+\le\|E_0\|_F^2+2L^2\sum\|e_k\|^2+2\sum\epsilon_k^2<\infty.
+$$
+
+因此方向误差比趋零。用 $B_ks_k=-F(x_k)+r_k$，误差递推式为
+$Je_{k+1}=Je_k-F(x_k)-E_ks_k+r_k$。除以 $\|e_k\|$、乘 $\beta$，得到
+
+$$
+\frac{\|e_{k+1}\|}{\|e_k\|}
+\le\beta\left[L\|e_k\|/2+
+\frac{\|E_ks_k\|}{\|s_k\|}
+\frac{\|s_k\|}{\|e_k\|}+\theta_k(M+LR/2)\right].
+$$
+
+折半保证步长比不超过 $3/2$，其余因子分别由误差趋零、方向条件以及额外的 $\theta_k\to0$ 趋零。所以相邻误差比趋零，即 Q-超线性。若已有限到根则直接终止，不需要对零误差除法。
+
+</div>
+
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+由 $\|\widetilde F_k-F(x_k)\|\le\tau_k$，真实线性残差 $r_k=B_ks_k+F(x_k)$ 与可观测残差 $\widetilde r_k=B_ks_k+\widetilde F_k$ 之差的范数至多 $\tau_k$。如果 $\|\widetilde r_k\|\le a_k\|\widetilde F_k\|$ 且 $\tau_k\le b_k\|\widetilde F_k\|$、$0\le b_k<1$，则
+
+$$
+\|r_k\|\le(a_k+b_k)\|\widetilde F_k\|,
+\qquad\|F(x_k)\|\ge(1-b_k)\|\widetilde F_k\|.
+$$
+
+因此 $\theta_k=(a_k+b_k)/(1-b_k)$ 是合法真实强迫参数；如果 $a_k,b_k\to0$，则它也趋零。若使用近似值差 $\widetilde F_{k+1}-\widetilde F_k$，相对真实割线的误差为
+$(\widetilde F_{k+1}-F(x_{k+1}))-(\widetilde F_k-F(x_k))$，其范数不超过 $\tau_{k+1}+\tau_k$。所以当 $s_k\ne0$，检查其与 $\|s_k\|$ 的比不超过预订 $\epsilon_k$ 即可确保相对割线控制。步长变小时两个绝对误差也需相应变小，固定绝对精度不能自动满足这一检查。这些只是由已知误差证书给出的充分条件，并非对求值成本的承诺。
+
+</div>
+
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+在一维令 $F(x)=x$、$x_*=0,J=1$。若 $B_k=1$、$r_k=\theta x_k$ 且 $0<\theta<1$，则 $s_k=-(1-\theta)x_k$，故 $x_{k+1}=\theta x_k$。准确割线 $y_k=s_k$ 让更新仍为 $B_{k+1}=1$，但误差比恒为 $\theta$，不趋零。若 $r_k=0$ 而使用 $\widetilde y_k=(1+\delta)s_k$，$\delta>0$ 固定，从 $B_0=1+\delta$ 出发，标量 Broyden 更新即 $B_{k+1}=\widetilde y_k/s_k=1+\delta$。所以 $s_k=-x_k/(1+\delta)$，$x_{k+1}=\delta x_k/(1+\delta)$，误差比仍为固定正数，且 $\|w_k\|/\|s_k\|=\delta$ 不平方可和。
+
+最后取 $\epsilon_k=c(k+1)^{-3/4}$，$c>0$。级数 $\sum(k+1)^{-3/2}$ 收敛而 $\sum(k+1)^{-3/4}$ 发散，故仅有平方可和。选
+$c\le[16\beta(\sum_{j\ge1}j^{-3/2})^{1/2}]^{-1}$，即可满足正文的 $\beta^2\sum\epsilon_k^2\le1/256$。这说明以平方账本控制相对割线误差比直接要求绝对和小更灵活。
+
+</div>
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+从 $f=\frac12\sum_i r_i^2$ 得 $\partial_j f=\sum_i r_i\partial_jr_i$；再对 $x_k$ 求导，
+
+$$
+\partial_{kj}f=\sum_i\partial_k r_i\partial_jr_i+\sum_i r_i\partial_{kj} r_i .
+$$
+
+第一项为 $G=J^TJ$，第二项为 $S$。薄 QR 给出 $\|r+QRs\|^2=\|Q^Tr+Rs\|^2+\|(I-QQ^T)r\|^2$，第二项与 $s$ 无关，故令第一项等于零得到 $Rs=-Q^Tr$。由 $J=U\Sigma V^T$ 可得 $G=V\Sigma^2 V^T$，从正奇异值之比得 $\kappa_2(G)=\kappa_2(J)^2$。当 $g\ne0$ 且列满秩，$g^Ts=-s^TGs<0$，所以充分小正步长下降。但残差模型省略 $S$ 及高阶项，长度一未必下降。例如取第4节 $ac>1$，附近非零点的整步使 $|x|$ 增大，而 $f$ 对 $|x|$ 严格递增，所以实际目标反而增加。
+
+</div>
+
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+令 $e=x-x_*$，由 $r(x_*)=0$ 及微积分基本定理，
+
+$$
+r(x)-J(x)e=\int_0^1[J(x_*+te)-J(x)]e\,dt .
+$$
+
+Lipschitz 界给 $\|r-J(x)e\|\le L\|e\|^2\int_0^1(1-t)dt=L\|e\|^2/2$。若 $LR\le\sigma_*/2$，球内最小奇异值至少 $\sigma_*/2$，故 $\|J^\dagger\|\le2/\sigma_*$。由 $J^\dagger J=I$，
+
+$$
+\|e_+\|=\|J^\dagger(r-Je)\|\le L\|e\|^2/\sigma_*.
+$$
+
+进一步令 $LR/\sigma_*\le1/2$，便逐步折半并使下一步仍在球内，归纳完成收敛性及二阶界。若 $r=x^2$，$J=2x$，$J^\dagger=1/(2x)$ 对 $x\ne0$ 成立，故 $x_+=x/2$。在根处 $J=0$ 导致左逆范数无统一界，正是上述证明失效的原因。
+
+</div>
+
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+设 $T=x-G^{-1}g$。对方向 $v$ 求导，在 $g(x_*)=0$ 时逆矩阵导数项消失，于是
+
+$$
+DT(x_*)v=v-G_*^{-1}(G_*+S_*)v=-G_*^{-1}S_*v.
+$$
+
+加权算子范数通过变量 $z=G_*^{1/2}v$ 变为普通二范数，故 $\|DT(x_*)\|_{G_*}=\|G_*^{-1/2}S_*G_*^{-1/2}\|_2=\rho$。当 $\rho<1$，任选 $q\in(\rho,1)$，导数连续性保证小加权球中导数范数不超过 $q$。对连接 $x$ 与 $x_*$ 的线段积分得 $\|T(x)-x_*\|_{G_*}\le q\|x-x_*\|_{G_*}$，每一步留在球中并至少按 $q$ 收缩。另对任意非零 $v$，令 $w=G_*^{1/2}v$，则
+
+$$
+v^T(G_*+S_*)v\ge(1-\rho)\|w\|^2>0 .
+$$
+
+所以驻点的 Hessian 正定。这个充分条件的反向不成立，因为 Hessian 正定仅要求归一化的 $S_*$ 特征值大于 $-1$，无须小于 $1$。
+
+</div>
+
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+计算 $J=(1,ax)^T$，所以 $G=1+a^2x^2$，$g=x+ax(c+ax^2/2)$。精确化简得
+
+$$
+T(x)=x-g/G=\frac{-ac+a^2x^2/2}{1+a^2x^2}x .
+$$
+
+若 $ac>1$，取 $1<b<ac$。分式在零点处连续且绝对值为 $ac$，故充分小穿孔邻域内 $|T(x)|\ge b|x|$。从该邻域非零点起步，若永远留在其中，则 $|x_k|\ge b^k|x_0|$，与有界性矛盾。这证明局部排斥而不是仅报告导数大于一。
+
+若 $ac=1$，且 $0<a^2x^2<2$，比值
+
+$$
+|T(x)|/|x|=\frac{1-a^2x^2/2}{1+a^2x^2}<1.
+$$
+
+取小非零初值，绝对值严格递减且保持非零。极限若为 $\ell>0$，连续性会使下一步绝对值极限严格小于 $\ell$，不可能；故趋零。比值却趋于一，并无固定小于一的 Q-线性收缩系数。此例边界行为说明严格收缩判据只是充分判据。
+
+</div>
+
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+若 $d=G\widetilde s+g$，则 $\widetilde s=s_{\rm GN}+G^{-1}d$。在零残差球内，$g=J^Tr=O(\|e\|)$，取常数 $C_g$ 使 $\|g\|\le C_g\|e\|$，又有 $\|G^{-1}\|\le4/\sigma_*^2$，所以
+
+$$
+\frac{\|\widetilde e_+\|}{\|e\|}
+\le (L/\sigma_*)\|e\|+
+(4C_g/\sigma_*^2)\eta,\qquad
+\|d\|\le\eta\|g\|.
+$$
+
+令初始半径和所有 $\eta_k$ 足够小，使右侧不超过 $1/2$，便得到局部收敛。以后若 $\eta_k\to0$，相邻误差比趋零；若 $\eta_k\le C'\|g(x_k)\|$，右侧整体不超过常数乘 $\|e_k\|$，得到二阶收敛。固定强迫参数反例取 $r=x$，$G=1$，$d=\eta x$，$0<\eta<1$；解 $\widetilde s=-(1-\eta)x$，所以每步误差恰乘 $\eta$，不是超线性。
+
+</div>
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+把步写在由正奇异值的右奇异向量和 $\ker J$ 的正交分解中。方程 $(J^TJ+\lambda I)s=-J^Tr$ 在正奇异向量 $v_i$ 方向给分量 $-\sigma_i(u_i^Tr)/(\sigma_i^2+\lambda)$，在核方向给零。由 $2\sqrt\lambda\,\sigma_i\le\sigma_i^2+\lambda$，系数绝对值至多 $1/(2\sqrt\lambda)$，Bessel 不等式给 $\|s\|\le\|r\|/(2\sqrt\lambda)$。由矩阵最小特征值至少 $\lambda$ 又有 $\|s\|\le\|g\|/\lambda$。固定矩阵时让 $\lambda\downarrow0$，每个正奇异值系数趋于 $1/\sigma_i$，核分量仍零，恰为最小范数最小二乘解。
+
+利用方程 $-g^Ts=s^TGs+\lambda\|s\|^2$，可得
+
+$$
+P=-g^Ts-\tfrac12s^TGs
+=\tfrac12s^TGs+\lambda\|s\|^2
+=\tfrac12g^T(G+\lambda I)^{-1}g+\tfrac\lambda2\|s\|^2.
+$$
+
+因此非零梯度时预测下降严格为正。
+
+</div>
+
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+内层阻尼试值为 $\lambda_j=\lambda_{\min}\tau^j$。若 $\lambda_j\ge\Lambda=\max\{\lambda_{\min},B/R,L/[2(1-\eta)]\}$，则 $\|s\|\le B/\lambda_j\le R$，故整个线段有题设的梯度 Lipschitz 界，积分得到 $A\ge-g^Ts-(L/2)\|s\|^2$。再用 $G\succeq0$ 得 $A-P\ge-(L/2)\|s\|^2$，且 $P\ge\lambda_j\|s\|^2>0$，所以
+
+$$
+A/P\ge1-L/(2\lambda_j)\ge\eta.
+$$
+
+第一个不小于 $\Lambda$ 的试值的下标是 $j_*=\lceil\log(\Lambda/\lambda_{\min})/\log\tau\rceil$，因此至多 $j_*+1$ 次试步。接受有可能更早发生；且 $\lambda_{j_*}\le\tau\Lambda$（若 $j_*=0$ 则直接成立；否则前一次小于 $\Lambda$）。所有接受步都让目标严格下降，因而新点仍属于子水平集，下一外层可用相同参数界。
+
+</div>
+
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+由 $\|J\|\le M$，$G+\lambda I\preceq (M^2+\overline\lambda)I$。利用预测下降表示，
+
+$$
+f(x)-f(x_+)\ge\eta P
+\ge\frac{\eta\|g(x)\|^2}{2(M^2+\overline\lambda)}.
+$$
+
+对前 $N$ 步求和得到 $\sum_{k<N}\|g(x_k)\|^2\le C=2(M^2+\overline\lambda)(f(x_0)-f_{\inf})/\eta$。右侧有限且各项非负，故未停机时全序列梯度趋零；任何聚点由连续性满足梯度为零。前 $N$ 项中最小值的平方至多平均值 $C/N$，所以 $N\ge\max(1,\lceil C/\varepsilon^2\rceil)$ 足够。秩亏反例取一维变量 $x$、残差 $r=(x^2+1,2)^T$。在 $x=0$，$J=0$，因此 $g=0$ 而 $r=(1,2)^T$，目标不为零。LM 在该点给零步，这是正确的驻点停止，不是求解了残差方程。
+
+</div>
+
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+设 $e=x-x_*$。利用 $g=J^Tr$，
+
+$$
+(G+\lambda I)e_+=(G+\lambda I)e-g
+=\lambda e-J^T(r-Je).
+$$
+
+局部 $\|r-Je\|\le L_r\|e\|^2/2$，$\|J\|\le M_*$，$\|(G+\lambda I)^{-1}\|\le4/\sigma_*^2$。由于 $\lambda=c\|g\|=O(\|e\|)$，得 $\|e_+\|\le C\|e\|^2$。从而 $\|s\|\le\|e\|+\|e_+\|=O(\|e\|)$，足够小邻域使整个试步线段处于局部 Lipschitz 区域。令 $d=r(x+s)-(r+Js)$，则 $\|d\|\le L_r\|s\|^2/2$。实际目标与模型之间的差恰是 $(r+Js)^Td+\|d\|^2/2$，因此
+
+$$
+\frac{|A-P|}{P}\le\frac{8}{\sigma_*^2}
+\left(\tfrac{L_r}{2}\|r+Js\|+\tfrac{L_r^2}{8}\|s\|^2\right)\to0.
+$$
+
+这里用 $P\ge\sigma_*^2\|s\|^2/8$，且附近非驻点 $s\ne0$。故当误差充分小时局部候选总能通过 $\rho\ge\eta$，二阶界使其后续仍留在小球。全局若首候选失败，固定正阻尼下界搜索提供有限次后备方案；首候选若成功，它的阻尼也不超过 $cB$，所以第3节以 $\max(\overline\lambda,cB)$ 代替 $\overline\lambda$ 后所有接受步仍有相同形式的统一下降界。求和得到原先的梯度平方复杂度，只增加每个外层最多一次试点评价。
+
+</div>
+
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+固定阻尼映射在驻点导数为 $D=I-W^{-1}H_*$，其中 $W=G_*+\lambda I$。由合同变换，
+
+$$
+W^{1/2}DW^{-1/2}=I-W^{-1/2}H_*W^{-1/2}.
+$$
+
+后者实对称，故 $\|D\|_W<1$ 当且仅当括号后的正定曲率矩阵特征值全在 $(0,2)$。即 $H_*\succ0$、$H_*\prec2W$。导数连续性给小加权球中统一收缩。特例 $H_*=1+ac$、$W=1+\lambda$，条件 $0<(1+ac)/(1+\lambda)<2$ 等价 $\lambda>(ac-1)/2$（并保留 $\lambda>0$）。取 $\lambda=ac$ 时代入准确公式：
+
+$$
+T_\lambda(x)=
+\frac{(\lambda-ac)x+a^2x^3/2}{1+\lambda+a^2x^2},\qquad
+\frac{|T_{ac}(x)|}{|x|^3}\to\frac{a^2}{2(1+ac)}>0 .
+$$
+
+所以这个例子从足够小的非零初值严格三阶收敛。稳定参数阈值在这里指严格导数收缩，不包括导数绝对值等于一时需另作高阶分析的边界。
+
+</div>
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+记 $\phi(t)=f(x+td)$，$\phi'(0)<0$，$\phi$ 下有界。函数 $F(t)=\phi(t)-\phi(0)-c_1t\phi'(0)$ 在零点为零且 $F'(0)=(1-c_1)\phi'(0)<0$，故短正区间严格为负。由于 $\phi$ 有下界，而 $-c_1t\phi'(0)$ 随 $t$ 线性趋于正无穷，$F(t)\to+\infty$。由连续性有第一个退出负区间的正时刻 $\tau$，$F(\tau)=0$，在 $0<t<\tau$ 有 $F<0$。左侧差商给 $F'(\tau)\ge0$，即 $\phi'(\tau)\ge c_1\phi'(0)>c_2\phi'(0)$。由 $\phi'(0)<c_2\phi'(0)$ 及导数连续性，某 $\alpha\in(0,\tau)$ 满足 $\phi'(\alpha)=c_2\phi'(0)$。因此 $F(\alpha)<0$ 给 Armijo，且 $|\phi'(\alpha)|=c_2|\phi'(0)|$ 给强 Wolfe 曲率条件。前者负责目标充分下降，后者控制沿原方向的新导数；存在性本身不约束搜索评价次数。
+
+</div>
+
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+对 $B\succ0$ 二次函数，沿 $d_k$ 的一维精确极小步为 $\alpha_k=-g_k^Td_k/(d_k^TBd_k)$，故 $g_{k+1}=g_k+\alpha_kBd_k$，$g_{k+1}^Td_k=0$。归纳假定 $d_0,\ldots,d_k$ 两两共轭，$g_k$ 对更早方向正交，且方向和梯度此前的跨度相同。初始化 $d_0=-g_0$ 成立。由于 $d_k=-g_k+\beta_kd_{k-1}$，有 $g_k^Td_k=-\|g_k\|^2$。对 $i<k$，
+
+$$
+g_{k+1}^Td_i=g_k^Td_i+\alpha_kd_k^TBd_i=0 ,
+$$
+
+并由线搜索对 $d_k$ 也正交，所以新梯度正交于先前全部梯度。对 $i<k$，$g_{k+1}^TBd_i=g_{k+1}^T(g_{i+1}-g_i)/\alpha_i=0$；与上一方向 $d_k$ 的配对为 $g_{k+1}^TBd_k=\|g_{k+1}\|^2/\alpha_k$。同时 $d_k^TBd_k=\|g_k\|^2/\alpha_k$。故取 FR 比值 $\beta_{k+1}$ 使 $d_{k+1}^TBd_k=0$，而对 $i<k$ 的配对也为零。未遇根时，由与新梯度的内积非零知新方向非零，三角递推继续保持两类向量的跨度相同。这完成归纳。非零共轭向量在正定内积下正交，因此至多 $d$ 个线性无关方向；$g_d$ 正交于它们必为零。又 $x_k\in x_0+\operatorname{span}(d_0,\ldots,d_{k-1})$，且其梯度在该跨度的每个方向内积为零，限制后的二次型仍正定，所以该点是此仿射子空间中唯一最小点。
+
+</div>
+
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+由 $d_{k+1}=-g_{k+1}+\|g_{k+1}\|^2 d_k/\|g_k\|^2$，除以 $-\|g_{k+1}\|^2$ 得
+
+$$
+a_{k+1}=1-\frac{g_{k+1}^Td_k}{\|g_k\|^2}.
+$$
+
+若 $a_k>0$，强 Wolfe 曲率给 $|a_{k+1}-1|\le c_2a_k$。初始 $a_0=1$，满足 $a_{\min}\le a_0\le a_{\max}$，其中 $a_{\min}=(1-2c_2)/(1-c_2)$、$a_{\max}=1/(1-c_2)$。若上一项在该范围，则 $a_{k+1}\le1+c_2a_{\max}=a_{\max}$、$a_{k+1}\ge1-c_2a_{\max}=a_{\min}$，归纳完成。因为 $c_2<1/2$ 时 $a_{\min}>0$，每一步都是下降方向，可继续搜索。若 $c_2\ge1/2$，这个同样的归纳下界非正，不能再据此取得充分下降；这不是说所有这类参数下的每个实例都必失败。
+
+</div>
+
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+下降方向满足 $g_k^Td_k<0$，强曲率条件给 $g_{k+1}^Td_k\ge c_2g_k^Td_k$。故 $(g_{k+1}-g_k)^Td_k\ge(1-c_2)(-g_k^Td_k)$。另一方面，接受步线段上的 Lipschitz 梯度界与 Cauchy–Schwarz 给 $(g_{k+1}-g_k)^Td_k\le L\alpha_k\|d_k\|^2$，所以 $\alpha_k\ge(1-c_2)(-g_k^Td_k)/(L\|d_k\|^2)$。由 Armijo，
+
+$$
+f(x_k)-f(x_{k+1})\ge
+c_1\alpha_k(-g_k^Td_k)
+\ge\frac{c_1(1-c_2)}{L}\frac{(g_k^Td_k)^2}{\|d_k\|^2}.
+$$
+
+对前 $N$ 步求和，左端望远镜不超过 $f(x_0)-f_{\inf}$，令 $N\to\infty$ 得该非负级数有限。被加的量是 $\|g_k\|^2\cos^2\theta_k$；若 $\cos\theta_k$ 没有统一正常数下界，级数有限只控制这个乘积，不能直接推出 $\sum_k\|g_k\|^2<\infty$。
+
+</div>
+
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+反设未有限停机且梯度范数的下极限为正，取 $\gamma>0$ 为所有项的统一下界（有限前缀梯度也非零）。令 $B_k=\|d_k\|^2/\|g_k\|^4$。展开方向递推并用 $|g_{k+1}^Td_k|\le c_2a_{\max}\|g_k\|^2$，得到
+
+$$
+\|d_{k+1}\|^2\le
+(1+2c_2a_{\max})\|g_{k+1}\|^2+\beta_{k+1}^2\|d_k\|^2.
+$$
+
+由 $\beta_{k+1}=\|g_{k+1}\|^2/\|g_k\|^2$，除以 $\|g_{k+1}\|^4$ 给
+$B_{k+1}\le B_k+(1+2c_2a_{\max})/\|g_{k+1}\|^2\le B_k+C'$。故 $B_k\le C(k+1)$。充分下降 $-g_k^Td_k\ge a_{\min}\|g_k\|^2$ 使 Zoutendijk 被加项等于 $a_k^2/B_k\ge a_{\min}^2/[C(k+1)]$，求和发散，矛盾。于是梯度下极限为零。若迭代点相对紧，从梯度趋零的子列抽取收敛子列，由梯度连续性其极限为驻点。这还不意味着原全序列收敛，或驻点是全局极小点。
+
+</div>
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+取 $f(x)=x^2/2,x=1,g=1,d=-1,\alpha=7/5$，则 $x_+=-2/5$、$g_+=-2/5$、$y=-7/5$。Armijo 要求
+$f(x_+)=2/25\le f(1)+c_1\alpha gd=1/2-7/50=9/25$，满足；强 Wolfe 要求 $|g_+d|=2/5\le9/20$，也满足。可是
+
+$$
+\beta_{\rm PRP+}=\max(0,(-2/5)(-7/5))=14/25,\qquad
+d_+=2/5-14/25=-4/25 .
+$$
+
+故 $g_+d_+=8/125>0$。这是合法前步后出现上升方向的反例。一般下降方向下，强曲率给 $g_+^Td\ge c_2g^Td$，故 $d^Ty\ge(c_2-1)g^Td=(1-c_2)(-g^Td)>0$，可以安全定义含 $d^Ty$ 的系数。
+
+</div>
+
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+设 $q=d^Ty>0,z=g_+^Td/q$，直接展开 HZ 递推内积得到
+
+$$
+g_+^T\widehat d_+=-\|g_+\|^2+z\,y^Tg_+-2z^2\|y\|^2 .
+$$
+
+因 $y\ne0$，后两项完成平方为 $-2\|y\|^2(z-y^Tg_+/(4\|y\|^2))^2+(y^Tg_+)^2/(8\|y\|^2)$，不超过 $\|g_+\|^2/8$（Cauchy–Schwarz）。故 $g_+^T\widehat d_+\le-7\|g_+\|^2/8$，新梯度非零时严格下降。在解答1中 $q=7/5$，$y-2d|y|^2/q=-7/5+14/5=7/5$，所以 $\beta_{\rm HZ}=((7/5)(-2/5))/(7/5)=-2/5$。候选为 $2/5+2/5=4/5$，内积 $(-2/5)(4/5)=-8/25<0$。注意 HZ 系数可以为负而方向仍下降。
+
+</div>
+
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+初始化和任何重启方向 $d=-g$ 都有 $-g^Td=\|g\|^2\ge(7/8)\|g\|^2$，$\|d\|=\|g\|\le D\|g\|$。若接受 HZ 候选，解答2保证下降内积，接受测试保证长度界；若分母非正或候选过长，规则重启，前述两界仍成立。只要新梯度非零，任何一种情况的新方向都严格下降。实际精确强 Wolfe 下正分母由解答1得到，因此非正分母重启是有限精度保护分支而不是精确迭代必有的步骤。对于所有未停机点，
+
+$$
+\cos\theta=\frac{-g^Td}{\|g\|\,\|d\|}
+\ge\frac{c\|g\|^2}{D\|g\|^2}=c/D,\qquad c=7/8 .
+$$
+
+该正常数角度界与目标是否凸无关，是长度保护与 HZ 下降内积共同给出的。
+
+</div>
+
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+第135章的强 Wolfe 下降估计与解答3给
+
+$$
+f(x_k)-f(x_{k+1})\ge
+\frac{c_1(1-c_2)}L\frac{(g_k^Td_k)^2}{\|d_k\|^2}
+\ge\gamma \|g_k\|^2,\quad
+\gamma=\frac{c_1(1-c_2)c^2}{LD^2}.
+$$
+
+求和得 $\sum_{k<N}\|g_k\|^2\le (f(x_0)-f_{\inf})/\gamma=C_0$。令 $N\to\infty$，非负级数有限，故整个梯度序列趋零。最小平方不超过平均 $C_0/N$，故 $\max(1,\lceil C_0/\varepsilon^2\rceil)$ 个外层点内有梯度范数不超过 $\varepsilon$ 的点（有限提前停止则已得到驻点）。强凸时，对 $x_*$ 的强凸下界完成平方给 $f(x)-f(x_*)\le\|\nabla f(x)\|^2/(2\mu)$。所以 $f(x_{k+1})-f(x_*)\le(1-2\mu\gamma)(f(x_k)-f(x_*))$，而 $\mu\le L$、$c_1(1-c_2)<1/4$、$c\le1,D\ge1$ 给系数严格在零与一之间。最后 $\|x_k-x_*\|\le[2(f(x_0)-f(x_*))/\mu]^{1/2}(1-2\mu\gamma)^{k/2}$，这是位置误差的 R-线性上界。
+
+</div>
+
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+在正定二次目标的精确搜索共轭梯度轨道中，第135章给新梯度对旧方向正交、相邻梯度正交，且 $g^Td=-\|g\|^2$。因此 $q=d^Ty=d^T(g_+-g)=\|g\|^2$，同时 $g_+^Ty=\|g_+\|^2$。HZ 中纠正项与 $g_+^Td=0$ 相乘而消失，令 $\beta=\|g_+\|^2/\|g\|^2$，则四个系数 FR、PRP、HS、HZ 均等于 $\beta$。所以从相同初始化出发，如果所有搜索精确且保护从未触发，归纳得相同方向、相同步长、相同迭代点，保留正定二次的共轭有限步终止。若保护切换为 $-g_+$，就没有在新方向上加入维持 $B$-共轭所需的 $\beta d$，因而一般不能证明此前全方向两两共轭，原有限维终止论证不再适用；保护的作用是保证一般目标上的角度与下降，而非在所有实例中无条件保存二次特殊结构。
+
+</div>
+
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+对于 $f=x^2/2,x_0=1,M=1,\sigma=0.1$，取 $\alpha_0=0.8$，得 $f_1=0.02\le C_0-0.1\cdot0.8=0.42$；再取 $\alpha_1=3$，得 $x_2=-0.4,f_2=0.08>f_1$，而 $f_2\le C_1-0.1\cdot3\cdot0.04=0.488$，确实接受。一般地，沿下降线积分梯度得
+
+$$
+f(x-\alpha g)\le f(x)-\alpha\|g\|^2+(L/2)\alpha^2\|g\|^2.
+$$
+
+以 $C_k\ge f_k$，当 $\alpha\le a_{\rm safe}=2(1-\sigma)/L$ 时必满足判据。初试上界 $\overline a$，回溯 $j$ 次后不超过 $\beta^j\overline a$，故回溯次数至多 $J=\max(0,\lceil\log(\overline a/a_{\rm safe})/\log(1/\beta)\rceil)$。若初试立即接受则步长至少 $\underline a$，否则上一试探被拒必大于安全区上界，故当前步大于 $\beta a_{\rm safe}$；得到统一下界 $\min(\underline a,\beta a_{\rm safe})$。
+
+</div>
+
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+接受给 $f_{k+1}\le C_k-h\|g_k\|^2\le C_k$，旧窗口仍保留的点也不大于 $C_k$，所以 $C_{k+1}\le C_k$。$q=M+1$ 时，$C_{k+q}$ 的窗口为 $f_{k+1},\ldots,f_{k+q}$，对各项有 $f_{i+1}\le C_i-h\|g_i\|^2\le C_k-h\|g_i\|^2$，取最大得所求分块下降。对 $k=rq$ 的 $N$ 个块求和，左端望远镜为 $C_0-C_{Nq}\le f_0-f_{\inf}$，因此
+
+$$
+\min_{0\le i<Nq}\|g_i\|^2\le
+\frac{1}{N}\sum_{r<N}\min_{rq\le i<(r+1)q}\|g_i\|^2
+\le\frac{f_0-f_{\inf}}{hN}.
+$$
+
+取 $N$ 为不小于 $(f_0-f_{\inf})/(h\epsilon^2)$ 的正整数（若初始已达下确界则无需迭代），得到至多 $Nq$ 个梯度步骤内梯度范数 $\le\epsilon$。每步最多 $J+1$ 次候选目标计算，因而新目标评价不超过 $Nq(J+1)$；另计初始目标值、梯度及任何停机检查。
+
+</div>
+
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+解答2给各块最小梯度平方之和有限，所以取块最小指标 $j_r\in[rq,(r+1)q)$ 有 $\|g_{j_r}\|\to0$。梯度 Lipschitz 性及迭代式给 $\|g_{i+1}\|-\|g_i\|\le L\alpha_i\|g_i\|\le L\overline a\|g_i\|$，因此向前传播 $d$ 步的上界为 $(1+L\overline a)^d$ 倍起始范数。任意第 $r+1$ 块的指标 $k$ 都位于 $j_r$ 之后至多 $2q-1$ 步，故 $\|g_k\|\le(1+L\overline a)^{2q-1}\|g_{j_r}\|\to0$。全梯度序列因此收敛至零。若子水平集有界，则由于闭性和 $f_k\le C_k\le f_0$，点列有聚点；任一收敛子列的梯度也收敛至该点的梯度，故聚点驻定。这本身不排除多个聚点，未证明点列整体收敛。
+
+</div>
+
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+对全局光滑目标，下降引理取步长 $1/L$，得 $f_{\inf}\le f(x-g/L)\le f(x)-\|g\|^2/(2L)$，所以 $\|g\|^2\le2L(f-f_{\inf})$。另一方面实际步的下降引理略去负项，给 $f_{i+1}-f_{\inf}\le D_0(f_i-f_{\inf})$，其中 $D_0=1+L^2\overline a^2$。在块始点 $k$，设 $\Delta=C_k-f_{\inf}$。若块内某点 $f_i-f_{\inf}\le\Delta/(2D_0)$，增长界给下一值 $\le f_{\inf}+\Delta/2$；若大于该阈值，则 $\|g_i\|^2\ge2\mu(f_i-f_{\inf})>\mu\Delta/D_0$，由接受得 $f_{i+1}\le C_i-h\|g_i\|^2\le f_{\inf}+(1-h\mu/D_0)\Delta$。两情况的统一界为 $f_{i+1}-f_{\inf}\le(1-\theta)\Delta$，$\theta=\min(1/2,h\mu/D_0)$。在整个新窗口取最大即 $C_{k+q}-f_{\inf}\le(1-\theta)(C_k-f_{\inf})$，迭代并用参考值单调性，即得任意 $k$ 的块线性率。
+
+</div>
+
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+$\mu$-强凸给 $f(y)\ge f(x)+g^T(y-x)+\frac{\mu}2\|y-x\|^2$，对 $y-x$ 的右边取极小（$y-x=-g/\mu$），得到 $f_{\inf}\ge f(x)-\|g\|^2/(2\mu)$，即梯度支配。强凸又给全局二次下界及强制性，连续函数因此达到唯一极小值 $x_*$；$\nabla f(x_*)=0$，故 $f(x)-f_{\inf}\ge\mu\|x-x_*\|^2/2$。结合解答4，
+
+$$
+\|x_k-x_*\|\le\sqrt{2(f_0-f_{\inf})/\mu}\,
+(1-\theta)^{\lfloor k/q\rfloor/2}.
+$$
+
+仅有梯度支配时，块线性率仍保证目标值趋于下确界；不能由强凸的距离二次下界推到某一预先指定的唯一极小点。事实上在这里全局光滑、步长有界和块线性率也可通过 $\|g_k\|\le\sqrt{2L(C_k-f_{\inf})}$ 证明步长绝对和有限，得到某个全局极小点的收敛，但其唯一性不由梯度支配保证。
+
+</div>
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+$\|\vartheta s-y\|^2=\vartheta^2s^Ts-2\vartheta s^Ty+y^Ty$，对 $\vartheta$ 求导给极小点 $\vartheta=s^Ty/(s^Ts)$，正曲率时其逆为 $\alpha_{\rm BB1}$。同理 $\|s-\alpha y\|^2$ 对 $\alpha$ 的极小比值为 $\alpha_{\rm BB2}=s^Ty/(y^Ty)$；由 $(s^Ty)^2\le(s^Ts)(y^Ty)$ 及分母为正可得 BB2 不超过 BB1，取等当且仅当非零两向量共线。若 Hessian 满足 $\mu I\preceq\nabla^2 f\preceq LI$，沿相邻迭代线段积分得 $y=Hs$，$H$ 服从同一谱界。于是 $\alpha_{\rm BB1}^{-1}=s^THs/s^Ts$ 在 $[\mu,L]$；又 $\mu H\preceq H^2\preceq LH$，故 $\alpha_{\rm BB2}^{-1}=s^TH^2s/(s^THs)$ 亦在此区间，取倒数即得所需的 $[1/L,1/\mu]$。
+
+</div>
+
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+由 $Q_0=1$ 和 $Q_{k+1}=1+\eta_kQ_k$，若 $1\le Q_k\le1/(1-\bar\eta)$，则 $1\le Q_{k+1}\le1+\bar\eta/(1-\bar\eta)=1/(1-\bar\eta)$，归纳成立。初始 $C_0=f_0$，若 $C_k\ge f_k$，则下降引理保证任何安全步长 $\alpha\le2(1-\sigma)/L$ 通过判据，因此回溯有有限终止且接受点 $f_{k+1}\le C_k$。下一参考值是 $C_k,f_{k+1}$ 的凸组合，故 $f_{k+1}\le C_{k+1}\le C_k$，归纳闭合。因为 BB 试探已裁剪至 $[\underline a,\overline a]$（无正曲率时也选区间内值），第137章的回溯下界 $a_{\min}=\min(\underline a,2\beta(1-\sigma)/L)$ 与候选次数上界完全保持，无需 BB 原始公式在非凸情形保持正值。
+
+</div>
+
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+由权重定义，
+
+$$
+C_{k+1}=C_k-(C_k-f_{k+1})/Q_{k+1}.
+$$
+
+由接受式和统一权重上界，差值 $C_k-C_{k+1}\ge h(1-\bar\eta)\|g_k\|^2=a_*\|g_k\|^2$。求和得 $a_*\sum_{k<N}\|g_k\|^2\le C_0-C_N\le f_0-f_{\inf}$，取最小值得 $\min_{k<N}\|g_k\|^2\le(f_0-f_{\inf})/(Na_*)$。令 $N\to\infty$，平方和有限，所以 $\|g_k\|\to0$。又 $f_k\le C_k\le f_0$，若子水平集有界，聚点存在且均驻定。由 $\|x_{k+1}-x_k\|\le\overline a\|g_k\|$ 得增量平方和有限；一个简单的数列例子 $1/k$ 平方可和而绝对和发散，说明不能仅由平方和证明所有路径具有有限长度。
+
+</div>
+
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+光滑反向界 $\|g_k\|^2\le2L(f_k-f_{\inf})$ 来自第137章，因此 $f_{k+1}-f_{\inf}\le D_0(f_k-f_{\inf})$。设 $\Delta_k=C_k-f_{\inf}$，若 $f_k-f_{\inf}\le\Delta_k/(2D_0)$，下一目标不超过 $f_{\inf}+\Delta_k/2$；否则梯度支配给 $\|g_k\|^2>\mu\Delta_k/D_0$，从而 $C_k-f_{k+1}\ge h\mu\Delta_k/D_0$。统一得到 $C_k-f_{k+1}\ge\theta_0\Delta_k$，$\theta_0=\min(1/2,h\mu/D_0)$。除以 $Q_{k+1}\le1/(1-\bar\eta)$ 即 $\Delta_{k+1}\le t_0\Delta_k$，$t_0=1-(1-\bar\eta)\theta_0\in(0,1)$。归纳，$\Delta_k\le t_0^k\Delta_0$。再次使用光滑反向界和 $f_k\le C_k$，得
+
+$$
+\sum_k\|x_{k+1}-x_k\|\le
+\overline a\sqrt{2L\Delta_0}\sum_{k\ge0}t_0^{k/2}<\infty .
+$$
+
+因此点列 Cauchy，在 $\mathbb R^d$ 有极限，连续性及函数值收敛说明极限达到下确界。整个论证并未使用强凸；所以即使目标不强凸，也可对满足这些假设的每条迭代路径证明向某个全局极小点收敛，但极小点可能不唯一，不同初值可能不同。
+
+</div>
+
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+若 $f(x)=a x^2/2$，则 $g=ax$、$y=as$；对 $s\ne0$，两比值均为 $1/a$。若未裁剪，试探更新为0，其目标0；若 $\sigma\le1/2$，$C_k-\sigma(1/a)\|g\|^2\ge a x_k^2(1/2-\sigma)\ge0$，因此接受。若 $\sigma>1/2$ 且 $C_k=f_k$、$x_k\ne0$，右侧严格负而新目标为0，故拒绝该试探并回溯。对于 $\eta_k\equiv1$，递推 $Q_{k+1}=Q_k+1$ 给 $Q_k=k+1$，不再有统一上界。精确账本仅保证 $h\sum_{k<N}\|g_k\|^2/(k+2)\le f_0-f_{\inf}$。加权和有限不推出无权和有限，例如在 $k=2^j$ 处取平方值1、其余取0，则加权和有限而无权和发散，甚至平方值不趋零。这个例子仅说明原账本逻辑不足，不宣称它必是该优化算法真实产生的梯度序列。
+
+</div>
+
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+投影刻画 $x-ag-y_a\in N_C(y_a)$ 意味着对 $x\in C$ 有 $(x-ag-y_a)^T(x-y_a)\le0$。令 $d_a=y_a-x$，即 $\|d_a\|^2+a g^T d_a\le0$，得下降方向界。若 $d_a=0$，则投影刻画是 $-ag\in N_C(x)$，由于法锥是锥，等价于 $-g\in N_C(x)$；反向此条件亦使投影点为 $x$。所以零位移等价于可行驻点，独立于正尺度。$C=[0,1],f(x)=x$ 时 $x=0$ 是最小点，原导数1不为零，但 $P_C(-a)=0$，投影梯度映射为零。若 $d_a\ne0$，其与梯度内积严格负，且任意 $x+\tau d_a,\tau\in[0,1]$ 由凸性可行。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+两个投影刻画各用对方的投影点作测试，除以各尺度，得 $\langle d_a/a+g,d_b-d_a\rangle\ge0$ 与 $\langle d_b/b+g,d_a-d_b\rangle\ge0$。相加即
+
+$$
+(1/a+1/b)\langle d_a,d_b\rangle\ge\|d_a\|^2/a+\|d_b\|^2/b.
+$$
+
+若其中某位移为零，另一也必须为零。非零时令 $A_0=\|d_a\|,B_0=\|d_b\|$，Cauchy–Schwarz 给 $(B_0-A_0)(a B_0-b A_0)\le0$。$0<a\le b$ 使两个根按 $A_0\le bA_0/a$ 排序，故 $A_0\le B_0\le bA_0/a$，也即 $B_0/b\le A_0/a$。对于 $a\le1$，有 $\|\mathcal G_1(x)\|\le\|\mathcal G_a(x)\|=\|d_a\|/a\le\|d_a\|/\underline a$；$a\ge1$ 时 $\|\mathcal G_1(x)\|=\|d_1\|\le\|d_a\|$。综合得固定尺度比较 $\|\mathcal G_1\|\le\max(1,1/\underline a)\|d_a\|$。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+由光滑下降引理及 $g^Td\le-\|d\|^2/a$，若 $\tau\le2(1-\sigma)/(L\overline a)$，则 $(L/2)\tau^2\|d\|^2\le(1-\sigma)\tau(-g^Td)$，故 $f(x+\tau d)\le f(x)+\sigma\tau g^Td\le C+\sigma\tau g^Td$。从1按 $\beta$ 回溯，终会进入上述安全区；若初试接受则 $\tau=1$，否则前一试探未通过，必超过安全上界，故 $\tau\ge\min(1,2\beta(1-\sigma)/(L\overline a))$。同理回溯次数上界是使 $\beta^j$ 不超过安全上界的最小非负整数。由于 $C$ 凸，所有 $\tau\in[0,1]$ 对应的候选可行。初始 $C_0=f_0$，任一接受步给 $f_{k+1}\le C_k$，而新参考是 $f_{k+1},C_k$ 两者的凸组合，故 $f_{k+1}\le C_{k+1}\le C_k$，完成归纳。由 $Q_{k+1}=1+\eta_kQ_k$ 与 $0\le\eta_k\le\bar\eta$，又得 $1\le Q_k\le1/(1-\bar\eta)$。因此每一步都有定义。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+$C_k-C_{k+1}=(C_k-f_{k+1})/Q_{k+1}$，结合接受判据、投影下降和统一上下界，
+
+$$
+C_k-C_{k+1}\ge\sigma\tau_k(-g_k^Td_k)/Q_{k+1}
+\ge \frac{\sigma\tau_{\min}(1-\bar\eta)}{\overline a}\|d_k\|^2=c_0\|d_k\|^2 .
+$$
+
+由于 $C_k\ge f_{\inf}$，求和得 $c_0\sum_{k<N}\|d_k\|^2\le f(x_0)-f_{\inf}$，故整个 $\|d_k\|\to0$。解答2给 $\|\mathcal G_1(x_k)\|\le C_a\|d_k\|$，由最小值不超过均值，
+
+$$
+\min_{k<N}\|\mathcal G_1(x_k)\|^2\le
+\frac{C_a^2(f(x_0)-f_{\inf})}{c_0N}.
+$$
+
+因此选足够的 $N$ 得固定尺度驻点量 $\le\epsilon$ 的 $O(\epsilon^{-2})$ 保证。若可行初始子水平集有界，它闭且含整个点列，故有聚点；投影非扩张性和梯度连续性保证 $\mathcal G_1$ 连续，任一聚点的映射值为零，即一阶驻点。多个聚点不能仅用这条结论排除。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+在 $y_a=P_C(x-ag)$ 处有 $x-ag-y_a=-d_a-ag\in N_C(y_a)$，故 $n_a=-g-d_a/a\in N_C(y_a)$。以这一具体可行法向量估计，
+
+$$
+\operatorname{dist}(0,\nabla f(y_a)+N_C(y_a))
+\le\|\nabla f(y_a)+n_a\|
+\le L\|d_a\|+\|d_a\|/a .
+$$
+
+该公式所用的法向量确实属于 $y_a$ 处法锥。若线搜索只接受 $\tau<1$，实际新点是 $x+\tau d_a$，该点的法锥可能变化，$n_a$ 不自动属于它；不能直接把上式当成接受点的法锥距离证书。要对当前点验证固定尺度驻点量可用解答2，对投影点输出可用前式作为实际上界，并在需要时另算其原目标。
+
+</div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+在可行位移集合 $\{d:x_k+d\in C\}$ 中，模型 $\langle g_k,d\rangle+\|d\|^2/(2a_k)$ 乘 $2a_k$ 并完成平方，等价于最小化 $\|(x_k+d)-(x_k-a_kg_k)\|^2$，两式仅差常数。因此其唯一极小为 $d_k=P_C(x_k-a_kg_k)-x_k$。凸性给 $g_k^T(x_*-x_k)\le f_*-f_k=-\Delta_k$；对任意 $\theta\in[0,1]$，位移 $\theta(x_*-x_k)$ 可行。用模型最小性，
+
+$$
+-h_k+\|d_k\|^2/(2a_k)\le
+-\theta\Delta_k+\theta^2\|x_k-x_*\|^2/(2a_k).
+$$
+
+将非负正则项移到下界中或舍去，得到 $h_k\ge\theta\Delta_k-\theta^2\|x_k-x_*\|^2/(2a_k)$。这是由凸性和最优值比较给出的目标进展估计。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+设 $\|x_k-x_*\|\le R$、$a_k\ge\underline a$，且 $\Delta_k\le D_0=f(x_0)-f_*$。$D_0=0$ 时已最优，因此假设 $D_0>0,R>0$。取 $\theta_k=\min(1,\underline a\Delta_k/R^2)$。若第二分支较小，$\theta_k R^2/a_k\le\Delta_k$；若取1，则 $\underline a\Delta_k\ge R^2$ 一样给该不等式。因此解答1推得 $h_k\ge\theta_k\Delta_k/2=\min(\Delta_k,\underline a\Delta_k^2/R^2)/2$。又 $\Delta_k\ge\Delta_k^2/D_0$，即
+
+$$
+h_k\ge c_1\Delta_k^2,\qquad
+c_1=\tfrac12\min(1/D_0,\underline a/R^2).
+$$
+
+该常数正且与迭代步数无关。距离界可由初始可行子水平集有界以及所有 $f_k\le C_k\le f_0$ 得到。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+设 $R_k=C_k-f_*$、$T_k=C_k-f_{k+1}$。接受式给 $T_k\ge q_0h_k$，$q_0=\sigma\tau_{\min}$；下降引理由于 $\tau_k\le1,\|d_k\|^2\le\overline a h_k$ 得 $f_{k+1}\le f_k+B_0h_k$，其中 $B_0=L\overline a/2$。所以 $T_k\ge R_k-\Delta_k-B_0h_k$，再用 $h_k\le T_k/q_0$，得 $T_k\ge\omega_0(R_k-\Delta_k)$、$\omega_0=q_0/(q_0+B_0)$。如果 $\Delta_k\ge R_k/2$，解答2给 $T_k\ge q_0c_1 R_k^2/4$；否则 $T_k\ge\omega_0 R_k/2\ge\omega_0 R_k^2/(2D_0)$。定义 $c_2$ 为两个常数的最小值，则 $T_k\ge c_2 R_k^2$。由于 $R_{k+1}=R_k-T_k/Q_{k+1}$、$Q_{k+1}\le(1-\bar\eta)^{-1}$，得 $R_{k+1}\le R_k-\gamma R_k^2$，$\gamma=(1-\bar\eta)c_2>0$。若参考尚正，取倒数给
+
+$$
+R_{k+1}^{-1}\ge[R_k(1-\gamma R_k)]^{-1}\ge R_k^{-1}+\gamma .
+$$
+
+归纳得 $R_k\le(D_0^{-1}+\gamma k)^{-1}$；降至零后保持零。又 $\Delta_k\le R_k$，所以原目标误差亦服从该 $O(1/k)$ 上界。证明只用参考单调，没有假定相邻原目标值单调。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+强凸使闭凸可行集上目标有二次强制下界，连续性给达到最小值，强凸使极小点唯一。强凸一阶下界给 $g_k^T(x_*-x_k)\le-\Delta_k-\mu\|x_k-x_*\|^2/2$。取 $\theta=\min(1,\mu\underline a)$ 的模型候选，得 $-h_k+\|d_k\|^2/(2a_k)\le-\theta\Delta_k+(\theta/2)(\theta/a_k-\mu)\|x_k-x_*\|^2\le-\theta\Delta_k$，所以 $h_k\ge\theta\Delta_k$。解答3前两参考进展界于是为 $T_k\ge A_0\Delta_k$、$T_k\ge\omega_0(R_k-\Delta_k)$，其中 $A_0=q_0\theta$。分别除以各自正系数再相加得 $R_k\le(1/A_0+1/\omega_0)T_k$，即所需线性参考进展。利用 $Q_{k+1}$ 上界，
+
+$$
+R_{k+1}\le(1-\gamma_s)R_k,\qquad
+\gamma_s=(1-\bar\eta)A_0\omega_0/(A_0+\omega_0).
+$$
+
+因此 $\Delta_k\le D_0(1-\gamma_s)^k$。最优点沿任一可行线段的单侧导数非负，给 $\nabla f(x_*)^T(x_k-x_*)\ge0$，再用强凸性得 $\Delta_k\ge(\mu/2)\|x_k-x_*\|^2$，故点列范数误差 $\le\sqrt{2D_0/\mu}(1-\gamma_s)^{k/2}$。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+$D_0=f(x_0)-f_*$ 与当前误差都依赖未知 $f_*$。若已有可验证的下界 $\ell\le f_*$，则 $f(x_k)-\ell\ge f(x_k)-f_*\ge0$，可以用这一实际数值作为绝对误差上界；若没有下界，不能把未知最优值当作已算出的停机量。固定尺度梯度映射及投影点法锥误差可由第139章直接求界，给驻点意义的实用证书。第139章的回溯和本章速率证明只用 $a_k$ 在固定正区间内、参考判据成立和模型比较，并没有用 BB 割线公式的某个更强性质；因此不能从这两个速率定理断言 BB 一定优于任意其他试探尺度。约束情况下 $d_k=P_C(x_k-a_kg_k)-x_k$ 不是 $-a_k g_k$ 的同义词，证明依靠投影变分及可行线段，因此必须保留映射而非用原梯度替代。普通凸目标下即便函数值趋最优，也未自动识别哪一个最优点，不能把目标速率当成唯一点列距离速率。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+固定 $b>0$，令 $y_b=P_C(x-b\nabla f(x))$。投影变分式用 $x$ 作试探点得到 $\nabla f(x)^T(y_b-x)\le-\|y_b-x\|^2/b$。由下降引理和 $b\le1/L$，
+
+$$
+f(y_b)\le f(x)-(1/b-L/2)\|y_b-x\|^2
+\le f(x)-\|y_b-x\|^2/(2b).
+$$
+
+所以若 $x\in\mathcal L$，$y_b$ 仍在该子水平集，且 $f(x)-f_*\ge f(x)-f(y_b)\ge(b/2)\|\mathcal G_b(x)\|^2$。例取 $f(x_1,x_2)=x_1^2/2$，$C=\mathbb R^2$，则 $X_*=\{0\}\times\mathbb R$，距离平方为 $x_1^2$，二次增长以 $\mu=1$ 恰取等号。因为沿 $x_2$ 方向函数恒定，不可能强凸；存在无界最优集合也说明二次增长不要求子水平集有界。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+投影条件给 $n_b=(x-y_b)/b-\nabla f(x)\in N_C(y_b)$；令 $v_b=\nabla f(y_b)+n_b$，有 $\|v_b\|\le(1+bL)\|\mathcal G_b(x)\|$。令 $z=P_{X_*}y_b$。凸性及法锥符号给 $f(z)\ge f(y_b)+v_b^T(z-y_b)$，故
+
+$$
+f(y_b)-f_*\le\|v_b\|\operatorname{dist}(y_b,X_*).
+$$
+
+由解答1，$y_b\in\mathcal L$，可用二次增长将左侧从下界为 $\mu\operatorname{dist}(y_b,X_*)^2/2$。若距离非零，约去它得到距离至多 $2\|v_b\|/\mu$；若为零显然。最后 $\operatorname{dist}(x,X_*)\le\|x-y_b\|+\operatorname{dist}(y_b,X_*)$，且 $\|x-y_b\|=b\|\mathcal G_b(x)\|$，得
+
+$$
+\operatorname{dist}(x,X_*)\le[b+2(1+bL)/\mu]\|\mathcal G_b(x)\|.
+$$
+
+右侧可计算而不需要最优目标值，只控制距集合的最小距离。除非解唯一或另有指定点的误差界，否则不能用此确认距任意某个最优点同样近。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+假设 $\operatorname{dist}(x,X_*)\le B\|\mathcal G_b(x)\|$。由解答1，在 $x\in\mathcal L$ 时 $\Delta(x)\ge(b/2)\|\mathcal G_b(x)\|^2\ge b\operatorname{dist}(x,X_*)^2/(2B^2)$，故二次增长常数可取 $b/B^2$。对于其他尺度，若 $a\le b$，第139章梯度映射范数非增给 $\|\mathcal G_b(x)\|\le\|\mathcal G_a(x)\|$；若 $a>b$，投影位移范数非减给 $\|\mathcal G_b(x)\|=\|d_b\|/b\le\|d_a\|/b=(a/b)\|\mathcal G_a(x)\|$。两者合并并用 $a\le\overline a$，得 $\operatorname{dist}(x,X_*)\le B\max(1,\overline a/b)\|\mathcal G_a(x)\|$。这里只是转移驻点量，不是声称任意 $a$ 的整投影步均使目标下降。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+令 $z_k=P_{X_*}x_k$；凸性给 $\nabla f(x_k)^T(z_k-x_k)\le-\Delta_k$。投影方向是局部线性平方正则模型极小者，用可行位移 $\theta(z_k-x_k)$ 比较，舍去极小模型中的非负平方项，得 $h_k\ge\theta\Delta_k-\theta^2\|x_k-z_k\|^2/(2a_k)$。二次增长给 $\|x_k-z_k\|^2\le2\Delta_k/\mu$，故取 $\theta=\min(1,\mu\underline a/2)$，有 $h_k\ge\theta\Delta_k/2$。取 $A_0=q_0\theta/2$，第140章的两条参考下降界成为 $T_k\ge A_0\Delta_k$ 和 $T_k\ge\omega_0(R_k-\Delta_k)$，所以
+
+$$
+R_k=\Delta_k+(R_k-\Delta_k)\le T_k(1/A_0+1/\omega_0).
+$$
+
+再用 $R_{k+1}=R_k-T_k/Q_{k+1}$ 及 $Q_{k+1}\le1/(1-\bar\eta)$，即 $R_{k+1}\le(1-\gamma)R_k$，其中 $\gamma=(1-\bar\eta)A_0\omega_0/(A_0+\omega_0)>0$。这些常数使 $\gamma<1$，且 $f(x_k)-f_*\le R_k$，归纳得线性目标率。全证明并不要求每步目标值单调。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+记 $D_0=f(x_0)-f_*$、$q=\sqrt{1-\gamma}$。由增长条件和解答4，$\operatorname{dist}(x_k,X_*)\le\sqrt{2D_0/\mu}\,q^k$。任取最近最优点 $z_k$，始终有 $z_k=P_C(z_k-a_k\nabla f(z_k))$；则
+
+$$
+\|y_{a_k}(x_k)-z_k\|\le
+\|x_k-z_k-a_k(\nabla f(x_k)-\nabla f(z_k))\|
+\le(1+\overline aL)\|x_k-z_k\|.
+$$
+
+所以 $\|x_{k+1}-x_k\|=\tau_k\|d_{a_k}\|\le(2+\overline aL)\operatorname{dist}(x_k,X_*)\le M_0q^k$，其中 $M_0=(2+\overline aL)\sqrt{2D_0/\mu}$。步长几何级数可和，故点列 Cauchy，极限 $x_\infty\in C$ 且由目标连续性与 $\Delta_k\to0$ 知 $x_\infty\in X_*$。从第 $k$ 步起求尾和给 $\|x_k-x_\infty\|\le M_0q^k/(1-q)$。此收敛结果未决定解集合中的哪一个点是极限。
+
+</div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+对下界严格互补坐标，$l_i-z_{a,i}(x_*)=a\partial_i f(x_*)\ge\underline a\partial_i f(x_*)>0$；上界坐标的超出量为 $-a\partial_i f(x_*)$，也有统一正下界；内部坐标投影前恰为最优点坐标，离两端距离均严格正。取所有坐标的最小余量 $\gamma_*>0$，并用 $\|z_a(x_k)-z_a(x_*)\|\le(1+\overline aL)\|x_k-x_*\|\to0$，充分晚每个投影前坐标保持正确类别，故投影端点有限识别。实际点 $x_{k+1}=(1-\tau_k)x_k+\tau_k y_k$。例如下界活动坐标有 $x_{k+1,i}-l_i=(1-\tau_k)(x_{k,i}-l_i)$，而上界同理。因此活动距离几何率至多 $1-\tau_{\min}$。充分晚某次 $\tau_k=1$ 会使活动坐标精确到端点；如果原活动坐标距离正而所有分数严格小于1，则有限次乘积始终正，不能推断实际点有限取等。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+$f(x,y)=x+x^2/2+19y^2/10$ 的梯度为 $(1+x,19y/5)$，Hessian 对角为 $1,19/5$，故强凸；唯一箱极小点 $(0,0)$ 且下界 $x$ 的梯度为1。谱尺度1 的投影端点为 $(0,-14y/5)$，当 $|y|\le1/10$ 时后者内部。若 $0<x/y^2\le1/10$，尝试整步时目标增长 $3249y^2/250-x-x^2/2>0$，因 $x/y^2\le1/10$、$x\le1/1000$，故单调 Armijo 必拒。半步到 $(x/2,-9y/10)$，两个坐标的实际下降分别为 $x/2+3x^2/8$、$361y^2/1000$。要求的下降分别为 $(x+x^2)/50$、$(19/5)^2 y^2/50$，均不超过各自实际下降，故接受。比值 $x/y^2$ 乘 $50/81<1$，初始比值恰为 $1/10$，所以归纳每步回溯都接受半步，并有 $x_k=2^{-k}/1000>0$、$y_k=(-9/10)^k/10$。真实点从未达到活动端点，即使投影端点从第一步就正确。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+若已知距指定最优点上界 $D_x$，梯度 Lipschitz 性给每个投影前坐标误差 $|z_{a,i}(x)-z_{a,i}(x_*)|\le(1+aL)D_x=:E_a$。若误差区间上端小于 $l_i$，则 $z_{a,i}(x_*)<l_i$，其投影恰为下界；若下端大于 $u_i$，则投影恰为上界；若整个区间严格在两边界内部，投影位于内部。由最优点的固定点式，这便认证对应类别。充分晚严格互补轨道有统一余量且 $D_x\to0$，所有类别最终可认证。对于唯一最优点，第141章的残差误差界直接给 $D_x$；多最优点时该界只保证距解集的距离，使用它认证的是相应最近最优点（或另有同面性质的解集）而非任意指定最优点。未通过严格不等式时不能宣布该类已识别。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+吸附 $\widehat x$ 将活动坐标改为已知正确端点、自由坐标保持不变，因此可行；逐坐标比较知 $\|\widehat x-x_*\|\le\|x-x_*\|$，二者线段亦近于 $x_*$。严格互补使充分小邻域内下界活动坐标梯度正、上界梯度负，下界吸附位移非正、上界非负，自由位移为零。因此
+
+$$
+f(\widehat x)-f(x)=\int_0^1\nabla f(x+t(\widehat x-x))^T(\widehat x-x)dt\le0.
+$$
+
+任何活动坐标确有非零位移时，严格梯度符号给严格下降。固定活动面后自由系统为 $\phi(z)$，$z_*$ 内部且 $\nabla\phi(z_*)=0$。若 $H(z)=\nabla^2\phi(z)$ 局部严格正定，Newton 误差 $e=z-z_*$ 满足
+
+$$
+e^+=e-H(z)^{-1}\nabla\phi(z)
+=H(z)^{-1}\int_0^1[H(z)-H(z_*+\theta e)]e\,d\theta ,
+$$
+
+最后一步使用梯度沿线段积分。无自由坐标时吸附已经到达最优点，无需 Newton 系统。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+约化 Hessian 在近邻有 $H(z)\succeq mI$ 且 $L_H$-Lipschitz。解答4误差式给 $\|e^+\|\le m^{-1}\int_0^1 L_H(1-\theta)\|e\|^2d\theta=(L_H/2m)\|e\|^2$。取足够小的初始半径，使右侧至多 $\|e\|/2$ 且邻域内所有自由坐标严格内部，则归纳得到可行、二次收敛的完整 Newton 步。若 $p=-H(z)^{-1}\nabla\phi(z)$，则 $\nabla\phi(z)^Tp=-p^TH(z)p\le-m\|p\|^2$。Taylor 余项由 Hessian 的 Lipschitz 性至多 $L_H\|p\|^3/6$，故
+
+$$
+\phi(z+p)-\phi(z)\le\tfrac12\nabla\phi(z)^Tp+L_H\|p\|^3/6.
+$$
+
+对 $0<\sigma_N<1/2$，当 $\|p\|$ 足够小，最后项 $\le(1/2-\sigma_N)m\|p\|^2\le-(1/2-\sigma_N)\nabla\phi(z)^Tp$，于是满足整步 Armijo 下降式。由于单调规则已通过，更大的非单调参考也通过。若 $p=0$ 则已约化驻点。这些结论依赖正确活动面、自由解内部、局部正定且 Lipschitz 的约化 Hessian；未证明从任意远处切换到 Newton 的全局安全性。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+若 $F(x)=0$，则 $x=P_C(x-a\nabla f(x))\in C$，欧氏投影的最优性条件是 $(-a\nabla f(x))^T(y-x)\le0$ 对所有 $y\in C$，等价于 $\nabla f(x)^T(y-x)\ge0$。反向如果 $x\in C$ 满足该变分不等式，投影条件充分且投影唯一，故 $P_C(x-a\nabla f(x))=x$。若 $f$ 凸，凸函数切线下界令该条件充分保证全局最小；必要性则由沿可行线段的单边方向导数得出。写 $w=x-a\nabla f(x)$，截断斜率在 $l_i<w_i<u_i$ 时为1，在 $w_i<l_i$ 或 $w_i>u_i$ 时为0，在 $w_i=l_i$ 或 $u_i$ 时可取 $[0,1]$。令 $D=\operatorname{diag}(d_i)$，无折点处按链式法则 $\nabla T(x)=D(I-aH(x))$，故 $F$ 的 Jacobian 恰为 $I-D+aDH(x)$。在折点处保留这些允许斜率的模型矩阵，不声称每个都是普通导数。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+设 $Jv=0$，$J=I-D+aDH$。对 $d_i=0$ 的行，有 $v_i=0$。设 $I_+$ 为剩余坐标集合，除各行以正数 $d_i$ 得
+$[aH_{I_+I_+}+\operatorname{diag}_{i\in I_+}((1-d_i)/d_i)]v_{I_+}=0$。因为正定矩阵主子矩阵正定且对角项非负，方括号正定，所以 $v_{I_+}=0$，故零空间为零、方阵可逆；若集合为空，则 $J=I$。对参数 $H$ 满足 $mI\preceq H\preceq LI$ 和 $D$ 对角在 $[0,1]$ 的全部组合，参数集紧，映射到 $J$ 连续且其值全可逆。逆映射连续，故逆范数在该紧集有有限最大值。另当 $0<a<2/L$，谱范数 $\|I-aH\|\le q=\max(|1-am|,|1-aL|)<1$，从而 $\|D(I-aH)\|\le q$，由 Neumann 级数 $\|J^{-1}\|\le\sum_{j\ge0}q^j=1/(1-q)$。较大步长时继续使用前面的紧集界，不再使用可能发散的级数。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+固定根的投影前坐标 $w_{*,i}$。若它严格落在内部或严格落在外部，邻近当前点仍在同一截断线性区域，差值恰由固定斜率乘坐标差。若恰为 $l_i$，取邻域不碰 $u_i$，当前值低于 $l_i$ 时投影差为0、斜率0；当前值高于 $l_i$ 时投影差为坐标差、斜率1；当前值恰为折点时坐标差和投影差均为0，故任意允许斜率均成立。上界折点同理。坐标有限且 $w$ 连续，故所有关系在统一根邻域成立。于是 $T(x)-T(x_*)=D[e-a(\nabla f(x)-\nabla f(x_*))]$，$e=x-x_*$。由 $F(x_*)=0$，
+
+$$
+F(x)-J_D(x)e=aD\int_0^1[H(x_*+\theta e)-H(x)]e\,d\theta .
+$$
+
+若 Hessian Lipschitz，右端模至多 $aL_H\|e\|^2\int_0^1(1-\theta)d\theta=aL_H\|e\|^2/2$。若只连续，线段上的 Hessian 与 $H(x)$ 的最大差模趋零，因此余项为 $o(\|e\|)$。这是一条固定根邻域的关系，任意两个远点之间路径可能跨越多个折点，不可直接套用。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+$H(x_*)\succ0$ 与连续性保证一个小邻域中的谱上下界 $mI\preceq H(x)\preceq LI$，解答2给所有允许 $D$ 的统一逆界 $M$。准确 Newton 方程 $J_D p=-F(x)$ 的下一误差为
+
+$$
+x+p-x_*=-J_D^{-1}(F(x)-J_D e).
+$$
+
+代解答3得 $\|x+p-x_*\|\le aM L_H\|e\|^2/2$，或者仅连续 Hessian 时为 $o(\|e\|)$。若再投影到箱上，因 $P_Cx_*=x_*$ 和投影非扩张，误差范数不会变大，所以同样估计成立。起点足够近可使每步误差比至多 $1/2$，保持迭代于估计邻域并收敛；二阶余项给二次收敛，小 $o$ 余项给超线性（若有限步到根则精确终止）。投影折点即使对应退化活动坐标，解答3仍对所有允许斜率成立；因此不要求严格互补。若 Newton 矩阵逆无界，余项本身很小也未必产生小的下一误差，所以不能省去逆界条件。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+$t=1/4$ 时 $x=(1/4,-1/4)^T$，$Hx=(1/4,-1/4)^T$，故 $w=x-Hx=0$、$T(x)=0$、$F(x)=x$。对 $D=\operatorname{diag}(\delta,1)$，
+$J_D=\begin{pmatrix}1+\delta&\delta\\1&2\end{pmatrix}$。三个选择分别给
+
+$$
+\begin{pmatrix}1&0\\1&2\end{pmatrix},\qquad
+\begin{pmatrix}3/2&1/2\\1&2\end{pmatrix},\qquad
+\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+$$
+
+其行列式依次为 $2,5/2,3$，均非零。每个矩阵乘 $x$ 结果恰为 $(1/4,-1/4)^T$，所以解 $J_Dp=-F(x)$ 均为 $p=(-1/4,1/4)^T$，候选均为0，箱投影不改变它。最优点下界坐标的梯度为0，确属严格互补失效的例子，但允许斜率的任意选择丝毫不妨碍这一步准确终止。
+
+</div>
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+对 $x,y\in C$，平均 Hessian $\overline H=\int_0^1 H(y+t(x-y))dt$ 对称且 $mI\preceq\overline H\preceq LI$，因为线段可行且谱序对积分保持。梯度差为 $\overline H(x-y)$，故投影前的差为 $(I-a\overline H)(x-y)$，范数不超过 $q\|x-y\|$，$q=\max(|1-am|,|1-aL|)<1$；投影不扩张，得到收缩。由 $F(x)=x-x_*-(T(x)-T(x_*))$，用正反三角不等式得 $(1-q)\|x-x_*\|\le\|F(x)\|\le(1+q)\|x-x_*\|$。再将收缩应用于 $x,T(x)$，得 $\|F(T(x))\|\le q\|F(x)\|$。若 $a\le2/(m+L)$，则 $1-am\ge aL-1$ 且 $1-am\ge0$，所以 $q=1-am$；若 $a\ge2/(m+L)$，则 $aL-1\ge1-am$ 且 $aL-1\ge0$，故 $q=aL-1$。这也涵盖两个绝对值另一侧，因为 $m\le L$。前一分支下降、后一分支上升，故最小处为 $a=2/(L+m)$，$q=(L-m)/(L+m)$。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+强凸目标在紧凸箱内具有唯一最优点，并由第143章等价于唯一固定点。若候选投影后通过 $\|F(y_k)\|\le\rho\|F_k\|$，取其作为下一点；否则取 $T(x_k)$，由解答1，后备残差至多 $q\|F_k\|\le\rho\|F_k\|$。故每步可行且都满足同一收缩界，不依赖 Newton 候选本身有什么性质。逐步归纳得 $\|F(x_k)\|\le\rho^k\|F(x_0)\|$，再用双侧比较给 $\|x_k-x_*\|\le\rho^k\|F(x_0)\|/(1-q)$。若 $\|F(x_k)\|\le(1-q)\varepsilon$，距离误差不超过 $\varepsilon$。凸性切线下界 $f(x_*)\ge f(x_k)+\nabla f(x_k)^T(x_*-x_k)$，于是 $f(x_k)-f(x_*)\le\|\nabla f(x_k)\|\|F(x_k)\|/(1-q)$，该上界若不超过目标公差 $\tau$ 即可停机。后验终止条件均可由当前量计算，不使用未知最优点。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+解答2先保证 $x_k\to x_*$。充分晚时第143章的根邻域半光滑余项可用，且上一章显式逆界为 $1/(1-q)$，投影不扩大误差，故准确候选 $y_k$ 有 $\|y_k-x_*\|\le C_N\|x_k-x_*\|^2$，其中 $C_N=aL_H/(2(1-q))$。对未到根的迭代，
+
+$$
+\frac{\|F(y_k)\|}{\|F(x_k)\|}
+\le\frac{(1+q)C_N}{1-q}\|x_k-x_*\|\to0 .
+$$
+
+于是任取正的固定验收因子 $\rho$，从某一步起所有准确 Newton 候选都满足残差验收，不再调用后备步；之后直接由候选误差界得到二次收敛。若 Hessian 只连续，上一章把二阶余项换为 $o(\|x_k-x_*\|)$，同样使残差比趋0，故仍最终接受并超线性，但没有足够条件保证二次速度。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+设 $e_k=x_k-x_*$、$r_k=J_kp_k+F_k$ 且 $\|r_k\|\le\eta_k\|F_k\|$。则 $e_k+p_k=J_k^{-1}(J_ke_k-F_k+r_k)$。投影不增加到可行根的距离，上一章的二阶余项及逆界与解答1的 $\|F_k\|\le(1+q)\|e_k\|$ 给
+
+$$
+\|y_k-x_*\|\le C_N\|e_k\|^2+
+\frac{1+q}{1-q}\eta_k\|e_k\|.
+$$
+
+若 $\eta_k\to0$，右端为 $o(\|e_k\|)$，故按解答3残差比趋零、最终接受并超线性。若 $\eta_k=O(\|F_k\|)$，由残差上界得第二项亦为 $O(\|e_k\|^2)$，因此最终接受并二次收敛。若 Hessian 仅连续，则第一项只能保证小 $o$，$\eta_k\to0$ 仍足以给超线性，但二次结论需额外正则性。若不限制 $\eta_k$，Newton 候选可能始终被拒或不够快速；不过只要每步严格执行真实残差检查和后备投影步，解答2的全局线性保证完全保持。这说明内层误差控制影响快速阶段，而外层保护负责全局可靠性。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+$x>0$ 时 $f'=1-1/(1+x)=x/(1+x)$，$x<0$ 时 $f'=-1+1/(1-x)=x/(1-x)$，且原点导数为0，统一为 $x/(1+|x|)$。其导数在两侧为 $(1+|x|)^{-2}$，在0处差商亦为1，连续且 Lipschitz（函数 $r\mapsto(1+r)^{-2}$ 在 $r\ge0$ 上导数绝对值至多2，与 $|x|$ 复合仍 Lipschitz）。箱上最小 Hessian 为1/16、最大为1，故强凸。$a=1$ 给 $q=15/16$，投影前 $x-f'(x)=x|x|/(1+|x|)$ 始终在箱内，所以残差正是 $f'(x)$。从 $x_0=3/2$，有 $F_0=3/5$、$H=4/25$，Newton 方向 $-(3/5)/(4/25)=-15/4$，候选 $y=-9/4$，残差模为 $9/13$，大于原来的 $3/5$，故被 $\rho=31/32$ 拒绝。后备点 $T(x_0)=9/10$，残差模 $9/19$，不超过 $q(3/5)$。由解答2全局距离误差界为
+$\lvert x_k-x_*\rvert\le (3/5)(1-15/16)^{-1}(31/32)^k=(48/5)(31/32)^k$，其中根 $x_*=0$；此为保守统一界，不是实际误差的等式。
+
+</div>
+
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+**解答。** 取准确实现 $I$ 的点 $x_I$，令 $L_I=\ker A_I$。对任意 $x\in F_I$，$A_I(x-x_I)=0$，所以 $F_I\subset x_I+L_I$。由于每个非活动约束在 $x_I$ 有正余量，有限多个非活动约束在充分小的球内仍成立；故对任何充分小的 $v\in L_I$，$x_I+v\in F_I$。若 $L_I=\{0\}$ 也成立。因此仿射张成为 $x_I+L_I$。法向量 $w\in N_C(x_I)$ 满足对每个 $v\in L_I$、足够小 $\epsilon>0$ 有 $w^T(\pm\epsilon v)\le0$，从而 $w^Tv=0$。对任意 $x\in F_I$，$w^T(x-x_I)=0$，所以 $w^T(y-x)=w^T(y-x_I)\le0$ 对任意 $y\in C$，故 $w\in N_C(x)$。如果 $x$ 准确实现同一 $I$，也可交换 $x,x_I$ 得反包含。所有论证仅依赖非活动余量和线性等式，允许 $C$ 不满维与活动约束冗余。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+**解答。** 对 $z=x+w\in F_I+N_I$，$w\perp L_I$ 说明 $x=P_{x_I+L_I}z$；上题证明 $w\in N_C(x)$，所以 $x=P_Cz$。于是 $P_Cz=x_I+P_{L_I}(z-x_I)$。设 $z_k\in F_I+N_I$ 趋于 $z$，分解 $x_k+w_k=z_k$，则 $x_k=P_{x_I+L_I}z_k$ 趋到 $x=P_{x_I+L_I}z$，$w_k=z_k-x_k$ 趋到 $w=z-x$。由于 $F_I$ 和 $N_I$ 闭，$x\in F_I,w\in N_I$，故 $z$ 在同一片区。最后对任意 $z$ 令 $x=P_Cz,I=I(x)$；投影不等式给 $w=z-x\in N_C(x)=N_I$，所以 $z$ 被覆盖。准确活动索引集的数量不超过 $2^m$，由此得到有限闭仿射片区覆盖。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+**解答。** 固定 $z_*$，对不含 $z_*$ 的各闭片区取一个和它不交的开球，再取其有限半径最小值；若没有此种片区，半径任取。于是该球中的任意 $z$，所有包含 $z$ 的片区必同时包含 $z_*$。用上题仿射式得 $P_Cz-P_Cz_*=P_{L_I}(z-z_*)$，对全部当前片区任取凸组合仍成立。对任意向量 $v$，
+
+$$
+0\le v^TDv=\sum_I\theta_I\|P_{L_I}v\|^2\le\|v\|^2.
+$$
+
+各 $P_{L_I}$ 对称，故 $D^T=D$。但 $0\preceq D\preceq I$ 不足以判定当前片区：例如 $C=\mathbb R^d$，唯一投影片区的斜率是 $I$，虽然零矩阵也满足谱区间条件，却不能表示非零位移的投影增量。片区成员判定需要原投影的活动几何。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+**解答。** 取 $z=x-a\nabla f(x),z_*=x_*-a\nabla f(x_*)$，令 $e=x-x_*$。在上述固定参考点邻域中，
+
+$$
+R(x)=(I-D)e+aD(\nabla f(x)-\nabla f(x_*)).
+$$
+
+设 $J=I-D+aDH(x)$。将 $D$ 正交对角化为 $\operatorname{diag}(d_i)$ 并把 $H$ 同余变换，记变换后仍为 $H$。若 $Ju=0$，$d_i=0$ 的行给 $u_i=0$；在 $S=\{i:d_i>0\}$ 余下方程为
+
+$$
+\left[aH_{SS}+\operatorname{diag}_{i\in S}(d_i^{-1}-1)\right]u_S=0.
+$$
+
+括号内严格正定，故核为零（若 $S$ 为空，$J=I$）。在紧参数集 $0\preceq D\preceq I,mI\preceq H\preceq LI$ 上最小奇异值连续且正，具有正最小值，设倒数为 $M_{a,m,L}$。若 $0<a<2/L$，另可由 $J=I-D(I-aH)$ 和 $\|D(I-aH)\|\le q<1$ 得 $M\le(1-q)^{-1}$，其中 $q=\max(|1-am|,|1-aL|)$。
+
+令 $Jp=-R(x)$，则 $e+p=-J^{-1}(R(x)-Je)$。从沿线段的梯度积分与 Hessian Lipschitz 界，
+
+$$
+\|R(x)-Je\|
+\le a L_H\|e\|^2\int_0^1(1-s)\,ds
+=\tfrac12 a L_H\|e\|^2.
+$$
+
+投影非扩张且 $P_Cx_*=x_*$ 给 $\|P_C(x+p)-x_*\|\le aM L_H\|e\|^2/2$。取初始邻域充分小即得到局部二次收敛。若仅 Hessian 连续，同一积分用局部连续模给超线性余项。
+
+若全局 Hessian 上下界成立，则任意两可行点间平均 Hessian 有同一谱界，由此 $T(x)=P_C(x-a\nabla f(x))$ 为 $q$-收缩。强凸二次下界使 $f$ 在闭 $C$ 上强制，因此即使 $C$ 无界也有唯一最优点，且是 $T$ 的固定点。因为 $R(x)=x-Tx$，$\|R(Tx)\|=\|Tx-T^2x\|\le q\|R(x)\|$，而 $(1-q)\|e\|\le\|R(x)\|\le(1+q)\|e\|$。选固定 $\theta\in(q,1)$；只有在真实候选残差不超过 $\theta\|R(x)\|$ 时接受 Newton 候选，否则取 $Tx$。每步残差至多乘 $\theta$，迭代全局趋于根；局部二次误差与双边残差界说明候选最终满足验收条件并进入快速阶段。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+**解答。** 令 $L=\{z:z_1+z_2=0\}$，若 $z_1+z_2\le0$，$P_Cz=z$，否则 $P_Cz=P_Lz=\frac12(z_1-z_2,z_2-z_1)^T$。因 $x-a\nabla f(x)=x/2$，在内侧残差 $R=x/2$，$D=I,J=I/2$；在外侧残差 $R=(I-P_L/2)x$，$D=P_L$，且
+
+$$
+J=\begin{pmatrix}3/4&1/4\\1/4&3/4\end{pmatrix}.
+$$
+
+因此除边界外均有 $R=Jx$（在边界两式也一致）。当 $x=(1,-2)^T$，$R=(1/2,-1)^T$，$p=(-1,2)^T$。当 $x=(1,2)^T$，$P_C(x/2)=(-1/4,1/4)^T$，$R=(5/4,7/4)^T$，矩阵乘 $x$ 恰为 $R$，故 $p=(-1,-2)^T$。两者的直接候选皆为0，投影后仍为0。第二种初始点虽不可行，但本例目标在全空间定义，故残差与直接 Newton 候选计算有效；带全局保护的可行算法仍应由可行初始点开始。
+
+</div>
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+**解答。** 如果 $x_*+tv\in C$ 且 $t>0$，对于活动约束 $i\in I_*$ 有 $t a_i^Tv\le0$，故 $v\in T=\{v:a_i^Tv\le0,\ i\in I_*\}$。反之，对任意固定 $v\in T$，活动不等式在所有 $t\ge0$ 成立，非活动且 $a_i^Tv>0$ 的约束只需 $t\le(b_i-a_i^Tx_*)/(a_i^Tv)$；非活动且 $a_i^Tv\le0$ 者无额外限制。有限多个正的上界可取正最小值，得到充分小的正可行步。若 $w\in N_C(x_*)$，这样的步满足 $tw^Tv\le0$，所以 $w^Tv\le0$ 在 $T$ 上成立。由此临界锥是闭凸锥 $K=T\cap w^\perp$，它筛选出法向分量为零的局部可行方向。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+**解答。** 令 $x_*=P_Cz_*,w=z_*-x_*$，$h_t\to h,t\downarrow0$，$x_t=P_C(z_*+th_t)$，$v_t=(x_t-x_*)/t$。由非扩张，$\|v_t\|\le\|h_t\|$；又 $v_t\in T$，所以 $w^Tv_t\le0$。对任意 $v\in K$，$x_*+tv$ 在小 $t$ 时可行。比较距离平方并消去公共项，
+
+$$
+-2t w^Tv_t+t^2\|v_t-h_t\|^2\le t^2\|v-h_t\|^2 .
+$$
+
+取 $v=0$ 得 $0\le -w^Tv_t\le t\|h_t\|^2/2$，故每个聚点 $u$ 属于 $K$。再对任意固定 $v\in K$，除以 $t^2$、去掉非负第一项并沿聚点子列取极限，得到 $\|u-h\|\le\|v-h\|$，所以 $u=P_Kh$。有界且唯一聚点保证沿任意这样的扰动序列 $v_t\to P_Kh$，即为 Hadamard 方向导数。它是正齐次的，但例如半轴 $C=[0,\infty)$ 在 $z_*=0$ 时 $K=C$，方向导数 $h\mapsto\max(h,0)$ 不是线性映射，故一般不能称为普通线性导数。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+**解答。** 对固定参数 $b$、可行参考点 $y$，目标有下界
+
+$$
+f(x)-b^Tx\ge f(y)-b^Ty+(\nabla f(y)-b)^T(x-y)+\tfrac m2\|x-y\|^2.
+$$
+
+所以在 $C$ 上强制，闭性及连续性给最小点存在，强凸性给唯一性。记 $x=x(b),x'=x(b')$，令 $e=x-x'$。由变分不等式 $(\nabla f(x)-b)^T(x'-x)\ge0$、$(\nabla f(x')-b')^T(x-x')\ge0$，相加整理得
+
+$$
+m\|e\|^2\le(\nabla f(x)-\nabla f(x'))^Te\le(b-b')^Te\le\|b-b'\|\|e\|.
+$$
+
+第一步由平均 Hessian 下界。若 $e=0$ 结论显然，否则除以 $m\|e\|$ 得全局 $1/m$-Lipschitz 界。证明未用 $C$ 的有界性。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+**解答。** 令 $g_*=\nabla f(x_*),H_*=\nabla^2 f(x_*)$，$x_t=x(t d_t)$，$v_t=(x_t-x_*)/t$，其中 $t\downarrow0,d_t\to d$。上一题给 $\|v_t\|\le\|d_t\|/m$。原最优性给 $g_*^T v_t\ge0$，且 $v_t\in T$。任取 $v\in K_*=T\cap g_*^\perp$，小 $t$ 时 $x_*+tv$ 可行。比较 $x_t$ 与该点在扰动目标中的值，作二阶 Taylor 展开并消去公共的 $f(x_*)-td_t^Tx_*$，得
+
+$$
+\frac{g_*^Tv_t}{t}+\tfrac12 v_t^TH_*v_t-d_t^Tv_t+o(1)
+\le \tfrac12v^TH_*v-d_t^Tv+o(1).
+$$
+
+余项在有界方向上为 $o(1)$，来自 Hessian 在 $x_*$ 连续。取 $v=0$，由 $v_t,d_t$ 有界及首项非负，得到 $0\le g_*^Tv_t=O(t)$，所以任何聚点 $u\in K_*$。对任意固定可行 $v$ 去掉左首项并沿聚点取极限，得 $\frac12u^TH_*u-d^Tu\le\frac12v^TH_*v-d^Tv$。严格正定性与 $K_*$ 闭凸非空使极小点唯一，故所有差商趋于该极小点 $v(d)$。它还是 $H_*$-内积中 $H_*^{-1}d$ 到 $K_*$ 的投影。
+
+从原固定点 $x_t=P_C(x_t-a\nabla f(x_t)+atd_t)$，基准 $z_*=x_*-ag_*$ 对应的法向量为 $-ag_*$，因此临界锥正是 $K_*$。投影输入差商为 $v_t-aH_*v_t+ad_t+o(1)$，趋于 $v(d)-a(H_*v(d)-d)$。用第二题的方向导数得到
+
+$$
+v(d)=P_{K_*}(v(d)-a(H_*v(d)-d)).
+$$
+
+反过来此式的投影最优条件恰为 $(H_*v(d)-d)^T(u-v(d))\ge0$ 对任意 $u\in K_*$，所以等价于该二次规划。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+**解答。** 原点的梯度 $g_*=(1,0)^T$，Hessian 为 $\operatorname{diag}(1,2)$；切锥为第一象限，临界锥为 $\{0\}\times[0,\infty)$。在更大的第一象限上，扰动目标可分离为 $\frac12x_1^2+(1-td_1)x_1$ 与 $x_2^2-td_2x_2$，故其唯一极小点坐标是
+
+$$
+x_1=\max(td_1-1,0),\qquad x_2=\max(td_2/2,0).
+$$
+
+对任何固定 $d$，充分小 $t>0$ 有 $td_1<1$ 且 $\max(td_2/2,0)<1$，上述点自然属于原三角形（因此也在更小约束集合中最优）。准确表达为 $x(td)=(0,t\max(d_2/2,0))^T$，除以 $t$ 得 $v(d)=(0,\max(d_2/2,0))^T$，也正是约束 $v_1=0,v_2\ge0$ 下令 $v_2^2-d_2v_2$ 最小的解。若 $d=(0,1)^T$，方向导数为 $(0,1/2)^T$；若 $d=(0,-1)^T$，方向导数为0，不等于前者的负向量。所以这不是线性响应。
+
+</div>

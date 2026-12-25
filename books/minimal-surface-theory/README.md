@@ -62,6 +62,8 @@
 
 46. [二维特殊 Lagrange 图经过旋转，为什么非零相位的整域解只能是平面](46_special_lagrangian_lewy_rotation_and_plane_bernstein.md)
 47. [在平坦复环面上绕一圈，为什么特殊 Lagrange 图只允许仿射截面](47_special_lagrangian_flat_torus_sections_and_volume_gap.md)
+48. [近仿射环面图的定量面积差证书](48_quantitative_volume_gap_for_near_affine_torus_graphs.md)
+49. [Lagrange 相位的余子式变分与面积耗散](49_lagrangian_phase_piola_identity_and_area_dissipation.md)
 
 [习题解答](SOLUTIONS.md)
 

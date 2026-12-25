@@ -65,6 +65,12 @@
 48. [把平方梯度能量换成任意正幂，怎样在可能有奇异水平集时仍证明 Talenti 比较](48_p_laplacian_talenti_rearrangement_and_distribution_inequality.md)
 49. [让梯度能量的指数从一走向无穷，扭转泛函怎样连接 Cheeger 常数与离边界的距离](49_p_torsion_variational_comparisons_and_cheeger_infinity_limits.md)
 
+50. [平面凸域的 Cheeger 集为什么由内平行体加圆角得到](50_planar_convex_cheeger_inner_parallel_rounding.md)
+51. [矩形和外切多边形的 Cheeger 常数怎样精确计算，又为何不是整块区域的周长面积比](51_rectangle_tangential_polygon_cheeger_exact_shape_comparisons.md)
+
+52. [截面大小不一样的一维区间，为什么仍有只依赖长度的 Neumann 谱隙下界](52_logconcave_weighted_neumann_interval_schrodinger_gap.md)
+53. [凸域的首个非零 Neumann 特征值为何有直径下界，什么形状会逼近最坏情形](53_convex_neumann_diameter_localization_and_thin_box_sharpness.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -102,3 +108,7 @@
 第四十六、四十七章以层通量和累计载荷推出高维Talenti逐体积重排比较与严格域形状；二维精确幂载荷通量给Payne–Rayner首振型反向范数、非线性幂积分及热含量最低谱权和逆矩下界。
 
 第四十八章用弱截断、余面积与分布测度而不假定临界值零测，证明任意 p-Laplace 非线性 Talenti 重排及单位载荷严格等号；第四十九章由扭转变分、Picone 谱界与精确球尺度推导 Cheeger 幂归一极限和无穷指数的一致边界距离极限。
+
+第五十、五十一章由连通凸化、内平行周长与面积预算证明平面凸Cheeger精确半径及凸最优唯一；再求矩形、外切和正多边形闭公式、同面积比较及薄条/趋圆渐近。
+
+第五十二、五十三章由带权Neumann求导及Schrödinger共轭证明对数凹区间尖锐谱隙、退化密度积分极限；再明确引入保持均值零的凸定位定理证明Payne–Weinberger直径界、薄盒尖锐性和非凸细走廊反例。

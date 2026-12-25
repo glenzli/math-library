@@ -139,6 +139,74 @@
       "title": "第二十五章　复 Wishart 的 Laguerre 核与最小特征值精确分布"
     },
     {
+      "id": "wishart-log-determinant-cumulants-and-gaussian-limits",
+      "file": "26_wishart_log_determinant_cumulants_and_gaussian_limits.md",
+      "title": "第二十六章　样本协方差的对数行列式，为什么在快成方阵时更不稳定"
+    },
+    {
+      "id": "log-covariance-determinant-pivot-and-asymmetric-bounds",
+      "file": "27_log_covariance_determinant_pivot_and_asymmetric_bounds.md",
+      "title": "第二十七章　不用等矩阵变大，能否给总体对数行列式一条误差区间"
+    },
+    {
+      "id": "haar-diagonal-dirichlet-moments-and-orthogonal-trace-probes",
+      "file": "28_haar_diagonal_dirichlet_moments_and_orthogonal_trace_probes.md",
+      "title": "第二十八章　把矩阵旋到随机正交基里，对角线为什么会一起变动"
+    },
+    {
+      "id": "haar-diagonal-clt-and-finite-eigenvalue-spikes",
+      "file": "29_haar_diagonal_clt_and_finite_eigenvalue_spikes.md",
+      "title": "第二十九章　随机对角元何时近似高斯，何时会记住一两个尖峰"
+    },
+    {
+      "id": "haar-hyperplane-compression-and-vandermonde-density",
+      "file": "30_haar_hyperplane_compression_and_vandermonde_density.md",
+      "title": "第三十章　删去一个随机方向，特征值怎样落进原来的间隙"
+    },
+    {
+      "id": "unitary-corners-interlacing-flags-and-gaussian-marginals",
+      "file": "31_unitary_corners_interlacing_flags_and_gaussian_marginals.md",
+      "title": "第三十一章　一层层删去方向：交错谱三角形何时均匀"
+    },
+    {
+      "id": "unitary-orbital-integral-from-interlacing",
+      "file": "32_unitary_orbital_integral_from_interlacing.md",
+      "title": "第三十二章　把两个谱随机配对，什么时候能积出一个行列式"
+    },
+    {
+      "id": "confluent-orbital-integrals-and-rank-one-edges",
+      "file": "33_confluent_orbital_integrals_and_rank_one_edges.md",
+      "title": "第三十三章　当许多特征值相等，轨道积分的零分母怎样消掉"
+    },
+    {
+      "id": "gaussian-matrix-ratio-and-spherical-ensemble-kernel",
+      "file": "34_gaussian_matrix_ratio_and_spherical_ensemble_kernel.md"
+    },
+    {
+      "id": "spherical-ensemble-caps-and-boundary-count-variance",
+      "file": "35_spherical_ensemble_caps_and_boundary_count_variance.md"
+    },
+    {
+      "id": "complex-jacobi-matrix-beta-and-projection-roots",
+      "file": "36_complex_jacobi_matrix_beta_and_projection_roots.md",
+      "title": "第三十六章　两份复高斯散布作比值，为什么得到 Jacobi 谱"
+    },
+    {
+      "id": "jacobi-counting-determinants-and-joint-hard-edges",
+      "file": "37_jacobi_counting_determinants_and_joint_hard_edges.md",
+      "title": "第三十七章　Jacobi 谱一个区间里有几个根，两端的最近根又如何变化"
+    },
+    {
+      "id": "maximum-null-correlations-and-poisson-exceedances",
+      "file": "38_maximum_null_correlations_and_poisson_exceedances.md",
+      "title": "第三十八章　许多无关方向中，为什么也会找到一对很相似的方向"
+    },
+    {
+      "id": "high-dimensional-correlation-extremes-and-phase-transitions",
+      "file": "39_high_dimensional_correlation_extremes_and_phase_transitions.md",
+      "title": "第三十九章　维数和列数同时增长，最大相关在哪里发生相变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -34,6 +34,22 @@
 25. [给圆夹杂裹一层材料，能不能让远处察觉不到它](25_coated_circular_inclusion_and_bulk_neutrality.md)
 26. [圆夹杂遇到面内剪切，哪几种径向项真正留下](26_circular_inclusion_in_plane_shear_and_m2_modes.md)
 27. [面外剪切只剩一个标量，但环壳并不会抹去所有角向模式](27_coated_antiplane_modes_neutrality_and_radial_screening.md)
+28. [自由表面不受牵引，为什么还能留住一束弹性波](28_rayleigh_surface_wave_secular_equation_and_unique_speed.md)
+29. [表面波下方某个深度，质点椭圆为什么会换转向](29_rayleigh_wave_polarization_and_depth_reversal.md)
+30. [热弹性的等温绝热刚度与热容量互易](30_thermoelastic_isothermal_adiabatic_stiffness_and_reciprocity.md)
+31. [热扩散的频率模量和声学模态](31_thermoelastic_diffusive_modulus_and_acoustic_modes.md)
+32. [薄板不只是把许多梁并排摆放，边缘也会传递扭曲](32_kirchhoff_love_plate_energy_and_natural_boundaries.md)
+33. [给简支矩形板一个点载荷，为什么挠度有限而曲率无界](33_simply_supported_rectangle_sine_green_function_and_point_load.md)
+
+- [第三十四章　晶体里的波前朝这里走，能量却可以流去别处](34_christoffel_modes_group_velocity_and_energy_flux.md)
+- [第三十五章　立方晶体里的两条剪切波，在哪些方向会走出同一个相速](35_cubic_crystal_acoustic_axes_and_conical_splitting.md)
+
+- [第三十六章　薄板的弯曲波，为什么短波可以追上长波](36_kirchhoff_love_flexural_dispersion_and_energy_flux.md)
+- [第三十七章　让截面可以转动，薄板为什么多出一个振动分支](37_mindlin_plate_two_branches_and_finite_propagation.md)
+- [第三十八章　没有加装导轨，薄板的自由边为什么也能导波](38_free_plate_edge_wave_and_poisson_loss_of_localization.md)
+- [第三十九章　两条自由边彼此听得到时，弯曲波怎样分岔](39_plate_strip_even_odd_edge_splitting_and_beam_limit.md)
+40. [第四十章　上下都没有载荷，一块有厚度的板能让哪些波通过](40_lamb_waves_traction_determinants_and_thickness_cutoffs.md)
+41. [第四十一章　薄板为什么一支近似直线，另一支却近似抛物线](41_lamb_long_wave_extensional_and_flexural_corrections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -52,3 +68,15 @@
 第八章已展开各向异性刚度、材料轴旋转和强椭圆；第九章从三维能量比较平面应力与平面应变，并用 Schur 补给出清楚的块矩阵换算。
 
 第十章从有限转动推到小应变；第十一章给出平面多凸能量的直接法，并说明行列式约束及仿射边界的含义。
+
+第二十八章证明自由半平面 Rayleigh 表面速度的存在与唯一；第二十九章求质点的椭圆极化、深度翻转和长尾。
+
+第三十二章从薄板能量读出夹紧、简支与自由边及角上扭转；第三十三章证明矩形简支模态、点荷载 Green 函数及局部曲率对数奇性。
+
+第三十四章从功率守恒与 Christoffel 特征值推导群速度，区分相位和能量的传播方向；第三十五章判定一组立方材料的声轴，并比较坐标轴和体对角线附近的剪切支分裂。
+
+第三十六章比较张力膜和弯曲薄板的相速、能流和简支模态数；第三十七章加入截面转动惯量与剪切，推导两条色散分支和有限信号锥。
+
+第三十八章从自由边缘的弯矩和有效剪力推导经典弯曲边缘波，说明泊松比趋零时的长尾；第三十九章比较宽条带上奇偶边缘波的指数分裂与窄条带的梁极限。
+
+第四十章从全厚度弹性与自由牵引导出两组无极点的 Lamb 行列式，识别厚度驻波截止；第四十一章去掉静态势的零因子，求伸缩、弯曲波的长波首项和首个修正。

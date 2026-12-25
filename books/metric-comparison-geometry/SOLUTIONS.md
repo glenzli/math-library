@@ -2117,3 +2117,195 @@ $$
 这在不知有限步投影分裂是否能量单调的情况下仍成立。若想在长时间下使上界趋零，不仅要让 $t$ 趋无穷，还应让 $th$ 趋零；固定 $h$ 的情况下正文反例已说明不能从此式推断有限步算法收敛到极小点。
 
 </div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** (50.1) 在 $t=1/2$ 时两系数相同，均为 $\sin(L/2)/\sin L=1/(2\cos(L/2))$。因此与 $\bar z$ 作点积并使用 CAT(1) 比较，给实际中点 $m$ 满足 $\cos d(z,m)\ge(\cos d(z,x)+\cos d(z,y))/(2\cos(L/2))$。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** 三边均 $\pi/3$，周长 $\pi<2\pi$。由中点公式 $\cos d(o,m)\ge (1/2+1/2)/(2\cos(\pi/6))=1/\sqrt3$，所以 $d(o,m)\le\arccos(1/\sqrt3)<\pi/3$，因为 $1/\sqrt3>1/2$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** $c_R=2R\cot(2R)=(\pi/3)\cot(\pi/3)=\pi/(3\sqrt3)$。对球内 $x,y,z$，在 (50.5) 取 $t=1/2$，得到 $d(z,m)^2\le(d(z,x)^2+d(z,y)^2)/2-\pi d(x,y)^2/(12\sqrt3)$。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 距离 $r(s)=\arccos(\cos r\cos s)$，在 $s=0$ 有 $r'(0)=0$。再对余弦求导得 $-\sin r\,r''(0)=-\cos r$，故 $r''(0)=\cot r$，距离平方二阶导数为 $2r\cot r$。当 $r=2\pi/3$，值为 $-4\pi/(3\sqrt3)<0$，是局部凹而非凸。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** $\sqrt\kappa=2$，凸球限制 $R<\pi/4$，强凸限制 $R<\pi/8$，给定 $\pi/12$ 同时满足。$2\sqrt\kappa R=\pi/3$，故 $c_{\kappa,R}=\pi/(3\sqrt3)$。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** 设 $L=d(x,y)$，任意竞争点 $z$ 的距离记 $a=d(z,x),b=d(z,y)$，有 $a+b\ge L$。恒等式 $(1-t)a^2+t b^2=t(1-t)(a+b)^2+((1-t)a-tb)^2$ 给下界 $t(1-t)L^2$。比例 $t$ 的短段点具有 $a=tL,b=(1-t)L$ 且在 $\mathcal B$ 中，恰取等；由唯一性为重心。$t=0,1$ 时直接取对应端点，同样成立。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** $R=\pi/6,c=\pi/(3\sqrt3)$，所以 $4R/c=2\sqrt3$。按同下标耦合有 $W_1\le\delta/16=1/160$，从 (51.5) 得平方位移至多 $2\sqrt3/160=\sqrt3/80$。这是保证上界，并非实际位移的精确值。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** $c=2R\cot(2R)=(\pi/4)\cot(\pi/4)=\pi/4$。若最小点为 $p$，由 (51.6)，$c d(p,y)^2\le d(z,y)^2-d(z,p)^2\le\varepsilon$，故 $d(p,y)\le2\sqrt{\varepsilon/\pi}$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 任意候选 $q$ 由三角不等式满足 $\max(d(q,x),d(q,y))\ge d(x,y)/2$。短段中点达到此下界，而且由定理 50.1 在 $\mathcal B$ 内。由 (51.8) 的唯一性，中点即约束包围球中心（若两点重合，即该共同点）。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 两纬度点可写为 $(\cos\phi,0,\sin\phi)$ 与 $(\cos\phi\cos\theta,\cos\phi\sin\theta,\sin\phi)$。距离 $d$ 满足 $\cos d=\cos^2\phi\cos\theta+\sin^2\phi$，所以 $1-\cos d\sim\cos^2\phi\,\theta^2/2$，即 $d\sim\cos\phi|\theta|$。投影到赤道的最近点保持经度（点积最大），其距离为 $|\theta|$。故投影距与原距的比趋 $1/\cos\phi>1$，确实不非扩张。令 $\phi,|\theta|$ 足够小并选含投影点的小赤道闭段，原点和投影都在同一个半径小于 $\pi/4$ 的球内。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 对起点 $x$ 的单位方向 $v$，夹角余弦满足 $d(x,y)\cos\angle_x(v,y-x)=\langle v,y-x\rangle$，故左侧为 $\langle v,m-x\rangle$，其中 $m=\int y\,d\mu(y)$。由于前提也允许 $-v$，二者皆非正只能为零；所有单位向量均测试则 $m=x$。反之向量均值使所有方向导数恰为零。相反单位方向的一阶导数互为相反数，不可能二者都严格正。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 分支矩为 $2/4=1/2,3/4,1/2$，全矩 $M_o=7/4$。故不平衡量 $2m_j-M_o$ 依次为 $-3/4,-1/4,-3/4$，全为负，中心为唯一重心。最大可用统一余量为 $\delta=1/4$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** 若 $y,z$ 同在 $C$，值差绝对值等于 $|d(x,y)-d(x,z)|\le d(y,z)$；两点同不在 $C$ 时仍为这个绝对值。若一个在分支一个不在，实树中两点测地经过 $x$，值差绝对值为 $d(x,y)+d(x,z)=d(y,z)$。故 $\psi_C$ 是 $1$-Lipschitz。任意耦合 $\pi$ 给两测度的积分差 $\int(\psi_C(z)-\psi_C(y))d\pi$，其绝对值至多 $\int d(y,z)d\pi$；取下确界即为 $W_1$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 全矩为一，分支不平衡量分别为零、$-1/2,-1/2$，所以当前中心为重心但非严格粘滞。把第一支路的点向外移动 $\epsilon>0$，其余两点位置和三项概率都不变，则新全矩 $1+\epsilon/2$，第一分支矩 $(1+\epsilon)/2$，不平衡变为 $\epsilon/2>0$，新重心不在中心。对应逐点耦合成本 $\epsilon/2$，故 $W_1\le\epsilon/2$，可任意小。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** 若一列不同分支的矩趋于 $1/2$，其中至少五个的矩会大于 $1/4$，由于分支互不相交，其矩之和将超过全矩一，矛盾。满足矩 $\ge1/4$ 的分支其实至多四个，且每个矩严格小于 $1/2$，故它们的 $1-2M_C$ 有正最小值；其他分支的余量 $1-2M_C>1/2$。取有限组最小值与 $1/2$ 的较小者即统一正余量。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** 分支矩依次为 $2,2/5,2/5$，全矩为 $14/5$。所以 $a_1=6/5>0$，$a_2=a_3=-2$，(53.4) 给重心位于第一条射线上，距离中心恰为 $6/5$。它不必等于第一支路上样本点自身的位置。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** $L=1,\ a_j=-1/3$，可取 $\delta=1/3$。由 (53.6) 得概率至多 $3e^{-n/18}$。要求小于 $0.01$，等价 $n>18\log300\approx102.6681$，最小整数为 $103$。这只是由该上界给出的充分样本量，真实概率可以更小。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 全矩一，$a_1=0,a_2=a_3=-1/2$。随机变量 $Z_1$ 等概率取 $1,-1$，故均值零、方差一。由 (53.7)，缩放后的半径弱收敛到 $\max(G,0)$，其中 $G$ 为标准正态；零半径质量为 $1/2$，正半轴密度 $(2\pi)^{-1/2}e^{-s^2/2}$，在负半轴无质量。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 令 $N_1(n)$ 为落在第一支路的样本数，其余均在第二支路（几乎必然）。以第一支路作正方向，经验重心的有符号坐标为 $\bar Z_{1,n}=(2N_1(n)-n)/n$，正负决定支路。因为 $N_1(n)$ 服从 $\operatorname{Bin}(n,1/2)$，独立 Bernoulli 样本的 CLT 给 $\sqrt n\,\bar Z_{1,n}\Rightarrow N(0,1)$，不做正部变换。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** $a_1=2\cdot3/4-1=1/2$，另外两个为 $-3/4$。故总体重心在第一支路距中心 $1/2$，经验重心最终几乎必然在同一支路，半径等于 $\bar Z_{1,n}$。$Z_1$ 以概率 $3/4,1/4$ 取 $1,-1$，方差为 $1-(1/2)^2=3/4$，所以缩放后的有符号误差收敛到 $N(0,3/4)$。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** 以零为根，在 $0<x<1$ 上 $a_\mu=1/2,a_\nu=1$，质量差 $-1/2$；在 $1<x<3$ 上差 $+1/2$。故 $W_1=(1/2)\cdot1+(1/2)\cdot2=3/2$。直接运输将两个质量各半的端点都送到唯一目标点一，总代价 $(1/2)|1-0|+(1/2)|3-1|=3/2$，一致。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 以分叉点为根，三个下游净余量分别 $1/4,1/2,-3/4$，所以前两边朝根流，最后一边从根朝叶流。总代价为 $1/4+2\cdot1/2+3\cdot3/4=7/2$。在第一叶点本地匹配质量 $1/4$，将第一叶余下 $1/4$ 及第二叶全部 $1/2$ 送至第三叶；代价为 $(1/4)(1+3)+(1/2)(2+3)=7/2$，达到下界。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 细分至所有支持点都是顶点，开边内切点不带原子，切开给两块互补子树。换根只可能令根所在侧改变，于是下游集合从 $S$ 变为 $T\setminus S$，总质量相等给 $\mu(T\setminus S)-\nu(T\setminus S)=-(\mu(S)-\nu(S))$。绝对值相同，因此各条边的积分相同。顶点集合长度零，在这些点无论选哪一侧的取值都不会改变积分。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 对非根顶点 $v$，子树净量为 $\Delta_{(p,v)}=b_v+\sum_w\Delta_{(v,w)}$，其中 $w$ 走遍子点，所以带符号净流出为 $\Delta_{(p,v)}-\sum_w\Delta_{(v,w)}=b_v$；根处 $\sum b_v=0$ 给同样守恒。对某边下游子树 $S$，任意耦合 $\pi$ 的跨边流出为 $\pi(S\times S^c)$、流入为 $\pi(S^c\times S)$，二者之差为 $\mu(S)-\nu(S)$，即 $\Delta_e$，不依赖耦合。最优流构造正是使每条边没有相互抵消的反向运输。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 对 $0<x<1$ 两下游质量均为一，差为零；对 $1<x<2$ 差为负一。故 $f(y)=-(y-1)_+$ 在 $[0,2]$ 上是一 Lipschitz 函数，$f(1)=0,f(2)=-1$。对偶值 $\int f\,d(\mu-\nu)=1$，等于 $\delta_1$ 至 $\delta_2$ 的运输距离一。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 中心指示函数为零（仅根点，长度零），每个叶的指示函数为整条各自支路的指示函数。三条支路只在零测根点相交，每条长度一，因此按中心在前排序，Gram 矩阵为 $\operatorname{diag}(0,1,1,1)$。中心到叶的平方范数差为一，不同叶的平方范数差为 $1+1=2$，与原树距离吻合。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** 在 $(0,1)$ 上质量差为 $-1/2$，在 $(1,2)$ 上为 $1/2$，因此 $W_1=1$，$\mathcal E_T=2(1/4+1/4)=1$。$Y$ 到固定点一的距离恒为一，故 $\mathbb E d(Y,Z)=1$；两个独立端点样本以概率一半不同且距离二，故 $\mathbb E d(Y,Y')=1$；$Z=Z'=1$ 导致末项零。能量量为 $2-1=1$，吻合。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** 假设 $0\le\epsilon\le1$。对长度 $L$ 的整个开区间，$h=\epsilon$，从而 $W_1=\epsilon L,\mathcal E_T=2\epsilon^2 L$。下界 $(2/L)W_1^2$ 恒等于该值；上界 $2W_1=2\epsilon L$ 等于该值当且仅当 $\epsilon^2=\epsilon$，即 $\epsilon=0$ 或一。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** 记非零符号测度 $\sigma=\sum_i b_i\delta_{y_i}$，将重复点的系数合并。总质量零意味着 Jordan 正负部分有同样正质量 $m$；置 $\mu=\sigma^+/m,\nu=\sigma^-/m$，则为不同的概率测度。由 (55.4) 及命题 55.1，$\iint d(y,z)d\sigma(y)d\sigma(z)=-2m^2\int |a_\mu-a_\nu|^2d\ell<0$。这正是有限系数和。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 不同叶的距离均为二，令 $q=e^{-2\tau}$，则 Gram 矩阵为 $(1-q)I_3+qJ_3$，其中 $J_3$ 是全一矩阵。常数向量的特征值为 $1+2q$，和为零的二维子空间上特征值为 $1-q$（重二）。对 $\tau>0$，$0<q<1$，两者均正，故在这三个点上甚至严格正定。
+
+</div>

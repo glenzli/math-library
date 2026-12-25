@@ -47,6 +47,18 @@
 36. [一组总体矩共同约束参数时，剩下的似然差为什么能检验模型](36_empirical_likelihood_linear_moments_and_overidentification.md)
 37. [分位数经验似然与精确秩区间](37_quantile_empirical_likelihood_and_exact_rank_inversion.md)
 38. [联合分位数经验似然与多项概率格子](38_joint_quantile_empirical_likelihood_and_multinomial_cells.md)
+39. [第三十九章　已经把参数信息汇总好了，剩下的形状还会跟这份汇总一起变吗](39_basu_complete_sufficiency_and_ancillary_independence.md)
+40. [第四十章　一次特别长的读数，占总量多少才算不寻常](40_exponential_proportions_spacings_and_exact_maximum_test.md)
+41. [第四十一章　横坐标也有误差时，回归斜率为什么会变平](41_classical_measurement_error_and_regression_attenuation.md)
+42. [第四十二章　同一个真实值测两遍，怎样从交叉协方差找回斜率](42_replicate_measurements_and_covariance_ratio_inference.md)
+43. [第四十三章　抽了这么多次，还有多少种类根本没见到](43_occupancy_empty_classes_and_poissonization.md)
+44. [第四十四章　集齐最后一种标签，为什么要抽到类别数乘上对数](44_coupon_collector_waiting_stages_and_coverage_threshold.md)
+45. [第四十五章　单次偏差的概率很小，为什么还可能反复发生](45_borel_cantelli_and_second_moment_recurrence.md)
+46. [第四十六章　平均值怎样沿每一条路径稳定：强大数律只需一阶矩](46_integrable_iid_strong_law_by_truncation_and_maximal_control.md)
+47. [第四十七章　正态尺度只是单时刻的，反复走到边界需要重对数](47_brownian_iterated_logarithm_two_geometric_grids.md)
+48. [第四十八章　有界的独立增量没有正态尾，怎样仍得到同一重对数常数](48_bounded_iid_iterated_logarithm_and_moderate_tilts.md)
+49. [第四十九章　顺序不重要，不等于样本是条件独立的](49_finite_exchangeability_and_sampling_with_replacement.md)
+50. [第五十章　一小段可交换的零一序列，怎样判断能否无限延长](50_binary_extendibility_and_truncated_hausdorff_moment_tests.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -83,3 +95,15 @@
 第三十五、三十六章建立均值经验似然的有限样本权重乘子、严证有界非退化抽样的 Wilks 极限，推广到向量矩约束与线性矩模型，利用相对熵定位全局解并证明参数与过识别检验的独立卡方极限。
 
 第三十七章将单分位数经验似然化为二格权重闭式，区分空格可行性与二项参数似然，证明精确秩反演和局部 Wilks。第三十八章推广至多项格子，严证联合秩反演、累积概率协方差的三对角精度及统一局部卡方近似。
+
+第三十九章证明完备充分统计量与辅助统计量独立，并用变换唯一性核对正态位置和指数尺度。第四十章建立指数比例与均匀间距的对应，精确求最大份额分布、均值和无尺度尾检验。
+
+第四十一章区分经典与 Berkson 测量误差，推导衰减、预测校准与观测分布不能识别的反例。第四十二章用重复独立读数的交叉协方差识别斜率，推导一阶波动、两次测量顺序的方差差及共享漂移的偏差。
+
+第四十三章计算固定抽样的空类数与负协方差，并给 Poisson 随机化的独立计数；第四十四章分阶段计算集齐时间，再把随机样本量夹回固定样本量，得到完整覆盖的过渡律。
+
+第四十五章区分边缘概率与反复发生，证明 Borel–Cantelli 和二阶矩判据；第四十六章用截断、最大不等式和分部求和，从一阶矩建立 iid 强大数律与边界。
+
+第四十七章用两套几何网格证明布朗重对数律，区分最大值上界与独立块下界。第四十八章由指数鞅和中偏差倾斜证明有界独立和的重对数律，并解释样本均值的长期包络。
+
+第四十九章用配额和碰撞耦合区分有限可交换与独立混合，给有限二元延拓方程。第五十章证明二元无限延拓的两块矩阵判据，并构造正相关、短前缀可延拓却不能无限延拓的反例。

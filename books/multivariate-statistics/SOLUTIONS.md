@@ -1554,3 +1554,470 @@ $$
 对任意保持图零模式的对称扰动 $H$，方向导数为 $(n/2)\operatorname{tr}((K^{-1}-S)H)$。自由位置均匹配，受限位置则 $H$ 为零，所以导数为零。参数空间是正定锥与图零线性子空间的交集，故凸；而 $\log\det K-\operatorname{tr}(SK)$ 沿任意非零对称方向的二阶导严格负。因此可行驻点是全局严格最大值，并是唯一最优解。此结论本身不需要图可分解；可分解条件在定理 35.4 中用来构造这样一个驻点。
 
 </div>
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\partial_jg_j=-a/r^2+2a x_j^2/r^4$。对 $j$ 求和，第一项得 $-ap/r^2$，第二项因 $\sum_jx_j^2=r^2$ 得 $2a/r^2$。正是分母随坐标变化带出的第二项，把 $p$ 改成了 $p-2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$a_*=\sigma^2(p-2)=6$，不改动的风险是 $p\sigma^2=10$。若 $V\sim\chi^2_5$，对 Gamma 密度积分得 $\mathbb EV^{-1}=\Gamma(5/2-1)/(2\Gamma(5/2))=1/3$。因 $\|X\|^2=2V$ 同分布，有 $\mathbb E\|X\|^{-2}=1/6$，故（36.2）的改变量是 $-36/6=-6$，风险为 4。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+令 $r=\|x\|$。当 $r$ 小到 $r^2+r\|\theta\|\le a/2$，三角不等式给 $\|\delta_a(x)-\theta\|\ge a/r-r-\|\theta\|\ge a/(2r)$。正态密度在该小圆内有严格正下界，所以二阶损失积分至少是正常数乘 $\int_0^\varepsilon r^{-2}r\,dr=\infty$。正部估计在 $r^2<a$ 上恒等于零，原点附近不再出现逆半径项，这个下界便不成立。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+在 $r^2=1$，用（36.3）的内侧式得到 $1-4=-3$。在 $r^2=4$，外侧式得到 $4+(2^2-2(2)(4-2))/4=3$。$\widehat R$ 无偏只规定它的抽样平均等于真正风险，不要求每次观测的读数非负。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+令 $x=0,h=y$，立即得到 $\delta(y)=y+\delta(0)$，所以这个类只允许加固定向量 $b$。其风险为 $p\sigma^2+\|b\|^2$，最小点 $b=0$。缩减估计偏重参照点零，其改变量 $-ax/\|x\|^2$ 不是常向量，因此不属于这个平移等变的类，不与此结论冲突。
+
+</div>
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+令 $\mathbf1=(1,1,1,1)^\top$，$\bar x$ 为四个坐标的平均，$Z=X-\bar x\mathbf1$。此时 $d=3$、$a_*=\sigma^2$，估计为 $\bar x\mathbf1+(1-\sigma^2/\|Z\|^2)Z$，在 $Z=0$ 时第二项置零。$Z$ 各坐标和为零，所以估计前后坐标均值保持 $\bar x$。若 $p=3$，剩余法向只有 $d=2$，适用维数条件失败；原始非零缩减尤其会出现上一章的奇点发散。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$d=9$，$c_*=7/(1+2/8)=28/5$。真均值落在目标内时，式（37.4）给风险 $10-7(8/10)=22/5$，直接用 $X$ 的风险是 $10$。这里的最优指这个原始缩减族内；正部改进可另行做。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+将 $c=d-2$ 代入（37.3）括号，得到 $(d-2)^2(2/\nu-1)$。其他因子都正，所以 $\nu>2$ 时严格改进，$\nu=2$ 时持平，$0<\nu<2$ 时严格变差。无偏方差读数并不能免去它的二阶矩。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$U=\tfrac14\sum_{j=1}^4\|Y_j-\bar Y\|^2$，$\nu=5(4-1)=15$，$V=U/15$。因为样本编号空间里有三条正交残差方向，而每一方向内有五个独立正态坐标，平方和共有十五个标准正态平方。式（37.3）之前的矩公式给 $\mathbb EV^2/\sigma^4=1+2/15=17/15$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+将 $cV(X)/\|X\|^2=c/p$ 化掉，实际估计就是 $(1-c/p)X$（在零点取同样的值）。其风险为 $(1-c/p)^2p\sigma^2+(c/p)^2\|\theta\|^2$；前一项来自方差，后一项来自固定比例缩减的偏差。只要 $c>0$，第二项随 $\|\theta\|$ 变大而无界，故不可能对所有 $\theta$ 改进常数风险 $p\sigma^2$。这种用法既让 $V$ 与 $X$ 有依赖，也没有全参数无偏性。
+
+</div>
+
+
+## 第三十八章　组成、对数比值与距离
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+闭合不改变任一对数比值。因此未闭合的两个向量取对数差，在忽略公共平移后，可记为 $(\log2,0,0)$。均值为 $(\log2)/3$，去均值平方和为 $2(\log2)^2/3$。只保留第 2、3 项时，两者都归一为 $(3/8,5/8)$，距离为零。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+第一个坐标是 $\log(x_1/x_2)/\sqrt2$，第二个是 $\log(x_1x_2/x_3^2)/\sqrt6$。在给出的两例，前一坐标依次为 $\sqrt2\log2,-\sqrt2\log2$，后一坐标都为 0，所以距离是 $2\sqrt2\log2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+两个对数比值坐标正好互为相反数，坐标中心是零，闭合回到 $(1/3,1/3,1/3)$。原始两组成都是将总量为 7 的向量闭合，直接在比例空间取算术平均得 $(5/14,5/14,2/7)$，不等于组成中心；二者使用的平方距离不同。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+将 $S$ 内的 $u_i-\bar u$ 分解为 $u_i-\bar u_S$ 加上 $\bar u_S-\bar u$，交叉项和为零。故差值为
+$$
+ |S|(\bar u_S-\bar u)^2+\sum_{i\notin S}(u_i-\bar u)^2 .
+$$
+取 $x=\mathcal C(2,1/2,1)$、$y=(1/3,1/3,1/3)$ 及 $S=\{1,2\}$。扣除一个不影响差值的公共平移后，$u=(\log2,-\log2,0)$，两个均值都为零，且第 3 项等于其均值；差值恰为零而距离非零。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+忽略共同平移后，对数差为 $(\log\varepsilon,0,0)$。按（38.2）去平均，结果为 $d_A(x_\varepsilon,y)=\sqrt{2/3}\,|\log\varepsilon|$。任意小的正 $\varepsilon$ 都仍可用对数比值描述，但当其趋于零时，距离趋于无穷，不是靠近某个有限的边界比值点。
+
+</div>
+
+## 第三十九章　逻辑正态密度与计数噪声
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$z=\log[x/(1-x)]/\sqrt2$，所以 $0<x<1$ 上密度是
+$$
+ \frac{\varphi_{0,\sigma^2}(\log[x/(1-x)]/\sqrt2)}{\sqrt2\,x(1-x)}.
+$$
+把 $Z$ 换成 $-Z$ 不改变分布，却把闭合构成的第一项换成 $1-X_1$。两者期望相等且合计为 1，故 $\mathbb EX_1=1/2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+两项加性比值的导数矩阵为 $\operatorname{diag}(2,3)+6\mathbf1\mathbf1^\top$，即对角 8、9，两个非对角元均为 6，行列式 $8\cdot9-6^2=36$。从等距坐标到加性坐标的绝对行列式为 $\sqrt3$，所以从 $(x_1,x_2)$ 到等距坐标的绝对雅可比为 $36/\sqrt3=12\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+三个坐标各为 $(\sqrt2a,0)^\top$，平均为零，$S_n=\operatorname{diag}(4/3,0)$。令 $\Sigma_\varepsilon=\operatorname{diag}(4/3,\varepsilon)$，则迹项等于 1，而 $\log\det\Sigma_\varepsilon=\log(4/3)+\log\varepsilon\to-\infty$。因此似然沿这列正定协方差无界增大，即使样本数已经达到维数所要求的最低值。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$p_i=1/d$ 时 $\operatorname{diag}(1/p_i)=dI_d$，乘上 $H^\top$、$H$ 得 $dI_{d-1}$。极限协方差在正交换基下不变，所以任一单位方向的极限方差都为 $d$，且任意两个相互正交的比值对比的极限高斯噪声不相关（因而独立）。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+待压缩的对角矩阵是 $\operatorname{diag}(2,3,6)$。两个方差分别为 $(2+3)/2=5/2$ 与 $(2+3+4\cdot6)/6=29/6$，交叉项为 $(2-3)/\sqrt{12}=-1/\sqrt{12}$。矩阵对称，且交叉项非零，所以这两个坐标的高斯极限不独立。正交基消除了坐标表示的线性约束，没有消除不均匀计数导致的误差相关。
+
+</div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$S$ 是 $Y$ 的函数，所以由塔式性质，$\mathbb E[X\mid S]=\mathbb E[\mathbb E[X\mid Y]\mid S]=\mathbb E[B\mathbb E[U\mid Y]\mid S]=B\mathbb E[U\mid S]$。也可用 $V$ 独立于 $(U,Y)$ 从而独立于 $S$，且 $\mathbb E V=0$ 直接得到。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+标准正态密度 $\varphi$ 满足 $\varphi'(u)=-u\varphi(u)$，故 $\int_0^\infty u\varphi(u)\,du=\varphi(0)=1/\sqrt{2\pi}$。除以正半轴的概率 $1/2$ 得 $\sqrt{2/\pi}$，负半轴由对称性取负值。两片中心为 $\pm b\sqrt{2/\pi}$，分别占一半，故 $M_S=(2/\pi)bb^\top$，非零特征值 $2/\pi$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+对任一有界 $h$，$u h(u^2)\varphi(u)$ 为奇函数，积分为零，故 $\mathbb E[U\mid U^2]=0$。于是整个逆回归向量恒零。但 $Y$ 是 $U$ 的函数且非退化；若它还与 $U$ 独立，事件 $\{Y\le1\}$ 将与自身独立，概率只能为零或一，和正态平方的概率矛盾。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+片中心 $m_1,m_2,m_3$ 满足 $p_1m_1+p_2m_2+p_3m_3=\mathbb E X=0$，其中三个 $p_j>0$，故它们的张成空间至多二维。$M_S=\sum_jp_jm_jm_j^\top$ 的值域包含于这个张成空间，最多有两个非零方向，无法仅由三片恢复四维关联空间。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由细化关系，$\mathbb E[\mathbb E[X\mid T]\mid S]=\mathbb E[X\mid S]$。对随机向量 $\mathbb E[X\mid T]$ 作总协方差分解，得 $M_T-M_S=\mathbb E[\operatorname{Cov}(\mathbb E[X\mid T]\mid S)]\succeq0$。等号当且仅当 $\mathbb E[X\mid T]=\mathbb E[X\mid S]$ 几乎处处：若其差的平均条件方差迹为零，向量平方范数的期望为零；反向直接成立。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+给定任一符号，$U^2$ 的条件均值仍是 1，因为平方与符号独立。条件均值的平方为 $2/\pi$，所以条件方差是 $1-2/\pi$。差 $H(Y)=2/\pi$ 为常数，SAVE 为 $(2/\pi)^2bb^\top$；上一章的逆回归矩阵为 $(2/\pi)bb^\top$。两个强度不同，但此例选中同一方向。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$H(Y)=1-Y$，所以未平方的期望因 $\mathbb E Y=1$ 而为零。平方的期望是 $\operatorname{Var}(U^2)=\mathbb E U^4-(\mathbb E U^2)^2=3-1=2$。乘上秩一投影 $bb^\top$ 后，仅 $b$ 方向有非零特征值 2。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$\mathbb E[U\mid Y]=(U_1,0)^\top$，故在两方向坐标下 $M=\operatorname{diag}(1,0)$。条件协方差为 $\operatorname{diag}(0,U_2^2)$，第一方向已被 $Y$ 直接知道，第二方向只知道平方。于是 $\mathbb E[H(Y)^2]=\operatorname{diag}(1,2)$。SIR 漏掉了第二方向，但 SAVE 在此例找回了它。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$Y=2\cos^2\Theta=1+\cos(2\Theta)$，均匀角度给 $\mathbb EY=1$、$\mathbb E(\cos^2(2\Theta))=1/2$，所以 $\operatorname{Var}Y=1/2$。第 41.2 节的条件矩阵差平方为 $(1-Y)^2I_2$，取均值后两个特征值均为 $1/2$，不是只有真正用到的第一方向为正。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+$t\varphi(t)$ 在 $0<t<1$ 上严格递增，在 $t>1$ 上严格递减到零，因此存在唯一所需的 $b>1$。两个组都保持符号对称，给定 $Y$ 的 $U$ 均值为零。又有
+$\mathbb E[(U^2-1)\mathbf1\{a<|U|<b\}]=2\int_a^b(u^2-1)\varphi(u)\,du=2[a\varphi(a)-b\varphi(b)]=0$，
+其中原函数是 $-u\varphi(u)$。无条件总体期望也为零，故另一个组的对应积分同样为零。两个条件方差都为 1，两个矩因而都是零。事件本身是 $U$ 的非平凡函数，概率在零与一之间，故 $Y$ 与 $U$ 并不独立。这说明即便是在高斯特征下，前两阶条件矩合用也可能漏掉响应。
+
+</div>
+
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+两种批内距离都为零，跨批距离恒为 $\|a-b\|$，故 $\mathcal E=2\|a-b\|$。在一维，两个分布函数恰在两个原子之间相差绝对值 1，所以 (42.2) 的积分也是 $2|a-b|$；若 $a=b$，区间长为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+从左到右 $F-G$ 依次为 $-1/4,1/4,-1/4,1/4$，外部为零。总区间长 $2\sqrt2$，故 $\mathcal E=2(1/16)(2\sqrt2)=\sqrt2/4$。对称性给零均值；$P$ 的二阶矩是 $1$，$Q$ 的二阶矩为 $(1/4)2+(1/4)2=1$，方差均为 1。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+平移在距离差里消去，旋转不改范数，乘 $a$ 将每个距离乘 $|a|$。所以能量距离同乘 $|a|$。反例取 $B=\operatorname{diag}(2,1)$，并分别用 $\delta_0$ 对比 $\delta_{(1,0)}$ 或 $\delta_{(0,1)}$；原距离均为 2，变换后分别为 4 和 2，不能共用一个因子。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+跨批四个距离为 $0,2,2,0$，均值 1。每个批内全对的平均也是 1，插件统计量为 $2-1-1=0$。去除各批内两个对角值后，两个批内平均都变成 2，故无偏统计量给 $2-2-2=-2$；它不是两个经验分布的能量。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+取正、负权重各自的总量 $a$（相等）。若 $a=0$，所有权重为零。否则归一化得两个概率分布 $P=\sum_{w_j>0}w_j\delta_{z_j}/a$、$Q=\sum_{w_j<0}(-w_j)\delta_{z_j}/a$。题中的和按符号展开就是 $-a^2\mathcal E(P,Q)\le0$。等号要求 $P=Q$，即在每个不同的位置将重复点的权重相加后都为零；不要求每条记录的原始权重单独为零。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$9A$ 的三行依次为 $(-10,2,8),(2,-4,2),(8,2,-10)$；$9B$ 的三行依次为 $(-2,4,-2),(4,-8,4),(-2,4,-2)$。对应项乘积的总和为 72，所以 $T_3=72/(81\cdot9)=8/81$。$\bar X=0$，而 $XY$ 三项依次为 $-1,0,1$，平均为零；协方差为零并不等于独立。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$J\mathbf1=0$ 且 $\mathbf1^{\mathsf T}J=0$，所以 $A\mathbf1=\mathbf1^{\mathsf T}A=0$，$B$ 同理。将两列分别乘常数时，各自的距离矩阵乘 $|c_1|,|c_2|$，中心化线性不影响这个比例，故 $T_n$ 乘 $|c_1c_2|$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+$X,Y$ 独立且两个观测对独立，使 $(X,X')$ 与 $(Y,Y')$ 独立。固定 $X$ 的条件下，$a(X,X')$ 期望为零，故无条件也为零；$b$ 同理。乘积期望因独立分解为零。
+
+在实值有限支撑情形，设 $I_u(x)=\mathbf1_{\{x\le u\}}$。距离展开为 $\int[I_u(x)+I_u(x')-2I_u(x)I_u(x')]\,du$。双重中心化消去只依赖一个端点的项，留下 $a(x,x')=-2\int[I_u(x)-F_X(u)][I_u(x')-F_X(u)]\,du$，$b$ 同理。求乘积期望时，副本独立使二重积分内变为 $4(\mathbb E[(I_u(X)-F_X(u))(I_v(Y)-F_Y(v))])^2$，即所求的联合分布函数差平方；被积函数在有限矩形外为零，交换积分与期望合法。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+令 $Y$ 的零分别处于左、中、右，按重新排列的 $B$ 与同一个 $A$ 做内积，给 $20/81,8/81,20/81$。原始配对的值为最小，所有 6 个置换都不小于它，保守 $p=1$。若零放左边达到最大，零放左或右的共 4 个带标签置换达到最大，故保守 $p=4/6=2/3$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+观测恒满足 $Y_1=X_2,Y_2=X_1$。当 $U\ne V$ 时，交换两个 $Y$ 会使它们变成 $Y_1=X_1,Y_2=X_2$，与原条件分布不同。因此即使每行内配对是独立的，跨行联系也能破坏给定 $X$ 列后的置换不变性；具体检验是否有效要另行证明。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+置 $S_i=(V_i-m_i)/\sigma_i$，则 $X-EX=A\operatorname{diag}(\sigma_i)S$。混合矩阵换成 $A'=A\operatorname{diag}(\sigma_i)$，且 $EX=Am+b$。只用中心协方差白化即可，不必先知道各个 $\sigma_i$。白化后若找到了 $o_i$，乘回 $\Sigma^{1/2}$ 得到 $A'e_i$ 的方向，和原混合矩阵第 $i$ 列方向相同。标准化前的分量尺度不能只靠独立轴恢复；正负和顺序同样无法仅凭模型消除。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+对角第 $i$ 项为 $\sum_{k\ne i}w_k^2+w_i^2ES_i^4=\|w\|^2+(2+\kappa_i)w_i^2$，其他混合项含有中心独立单例而为零。非对角 $(i,j)$ 项只有展开 $(w^\top S)^2$ 的两个 $w_iw_j S_iS_j$ 项贡献，合为 $2w_iw_j$。因此整个矩阵是 $\|w\|^2I+2ww^\top+\operatorname{diag}(\kappa_iw_i^2)$。乘以 $O,O^\top$，再减去定义中的两项得到（44.1）。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+三个对应值是 $-2,-8,-18$，分别唯一确定三条轴的无向直线。第二次改为 $-2,-2,-18$；最后一条轴仍唯一，但单看这一矩阵只能恢复前两条轴张成的二维特征子空间，无法区分该子空间内的两个坐标。其他收缩可以消除这个偶然重根。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$EA^2=EB^2=1$，但独立性更强。$P(A=0)=P(S_1=-S_2)=4/9+2/36=1/2$，对称性也有 $P(B=0)=1/2$。两者同为零意味着两个源都为零，概率 $4/9\ne1/4$，所以不独立。每个源四阶矩为 $9/3=3$，同源第四累积量为零，混合第四累积量也为零。多线性使任意旋转后仍全部为零。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+把（44.1）在 $u=e_j$ 上求和。对每一 $i$，加权因子的和 $\sum_j(o_i^\top e_j)^2=\|o_i\|^2=1$，因而矩阵为 $O\operatorname{diag}(\kappa_i)O^\top$。峰度两两不同时，直接对该矩阵做特征分解即得独立轴。两个非零峰度相等时，这个矩阵只提供一个二维空间；若总体至多一个零峰度，定理 44.1 则保证用一条独立高斯方向的收缩，几乎必然一并分开这些相等峰度的方向。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+求 $\det(T+E-\lambda I)=\lambda^2-g\lambda-b^2=0$，得 $\lambda_\pm=(g\pm\sqrt{g^2+4b^2})/2$。把旋转后的非对角元设为零，最小无向角为 $\theta=\tfrac12\arctan(2|b|/g)$。因此小扰动时 $\sin\theta\sim |b|/g$；矩阵误差是 $|b|$，故（45.2）在 $|b|<g/2$ 时给 $|b|/(g-|b|)$，具有相同的一阶尺度。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$p=4$ 有六对，故上界不超过 $12\sqrt{t/(2\pi)}$。令其等于 $1/10$，得到 $t=2\pi/(120)^2=\pi/7200$，任意更小正数亦可。这只利用了对密度的上界和并集界，真实概率可以远低于 $1/10$，不表示对应分位点就在该值。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+取容许算子范数误差 $\eta=t/4$，此时 $\eta<t/2$ 且 $\eta/(t-\eta)=1/3$。由（45.3）使 $16K/(nt^2)\le\alpha$ 即可，例如 $n\ge\lceil16K/(\alpha t^2)\rceil$ 且 $n\ge1$。这一充分预算假定已知总体白化，而且方向不是根据本批噪声选出的。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+选第二个方向。真实谱隙至少 $0.42-2(0.03)=0.36$，所以由（45.2）得到 $\sin\theta_i\le0.03/(0.36-0.03)=1/11$。记候选真实最佳为 $\Delta_*$，其估计值至少 $\Delta_*-2\eta$，选择的估计值不小于此，再减 $2\eta$ 约束所选真实谱隙，得到差距至多 $4\eta=0.12$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+对独立新观测，条件于拟合得到的方向，$S_i=o_i^\top Z$ 且 $E ZZ^\top=I_p$。于是选正负 $s\in\{-1,1\}$ 后的误差为 $\|\widehat o_i-so_i\|^2=2-2s\,\widehat o_i^\top o_i$，选择符号得所求。再用 $1-|c|\le1-c^2$ 和（45.2），均方误差不超过 $2\eta^2/(\Delta-\eta)^2$。方向未必能自带原标签，计算时是在匹配好的分量对上比较。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$QQ^\top=I$，故 $\Sigma=\operatorname{diag}(4,9)$、$W=\operatorname{diag}(1/2,1/3)$、$O=Q$。白化滞后矩是一半乘第一列的外积：
+$$
+C_h=\frac1{50}\begin{pmatrix}9&12\\12&16\end{pmatrix}.
+$$
+解混为 $Q^\top W=\begin{pmatrix}3/10&4/15\\-2/5&1/5\end{pmatrix}$，它与 $A$ 的积是单位阵。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+三值按同乘四写成 $b_1,b_1+b_2,b_2$。第一与第二碰撞对应 $b_2=0$，第二与第三对应 $b_1=0$，第一与第三对应 $b_1=b_2$。相同权重落在最后一条线上，第一与第三还不能区分。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+一般参数 $c\in(-1,1)$ 的平稳递推创新独立于过去，故 $\mathbb E[S_{t+h}S_t]=c\,\mathbb E[S_{t+h-1}S_t]$ 对 $h\ge1$ 成立，从单位方差递推得 $c^h$，双边记为 $c^{|h|}$。两源在滞后 $2$ 都为 $a^2$，无法分开；滞后 $1$ 是 $a$ 与 $-a$，可以分开。两源的单时刻高斯分布却完全相同。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+乘积相减为 $\left(\begin{smallmatrix}0&1/8\\-1/8&0\end{smallmatrix}\right)$。若为精确总体矩，这不符合本章模型。若只为样本矩，则估计误差也会使原本对易的矩阵出现非零交换子；没有误差界不能由一个非零数排除总体模型。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+对任意时刻 $s,t$，两条源的跨时协方差矩阵为 $g(t-s)I_2$，对任一正交 $R$ 同时左乘 $R$、右乘 $R^\top$ 后不变。任意有限时刻的联合高斯分布由中心与这些块矩阵决定，且跨源块为零，故旋转后完整过程仍同律、两源仍独立。观测表示可同时改成 $AR^\top(RS_t)$，所以即便拿到完整观测过程的分布也无从挑出原轴；选定滞后恰好相同只说明这部分矩不足。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+在真轴坐标里，旋转后每个非对角元大小为 $|\rho_1(h)-\rho_2(h)|\,|\sin\theta\cos\theta|$，对称矩阵有两个这样的元。平方求和得 $2\|r_1-r_2\|^2\sin^2\theta\cos^2\theta=\tfrac12\|r_1-r_2\|^2\sin^2(2\theta)$。给定轮廓的平方距离为 $1/4$，且 $\sin^2(\pi/4)=1/2$，故残差 $1/16$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+$d=2(0.02)+0.01=0.05<0.2=\delta/2$，所以列匹配唯一，角平方和至多 $2(0.05)^2/(0.4)^2=1/32$，Frobenius 误差至多 $2(0.05)/0.4=1/4$。角误差是锐角正弦的平方，并非角度本身平方。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$B=\operatorname{diag}(10/11,10/9)$，所以 $BC_hB=\operatorname{diag}(50/121,25/81)$。矩阵仍在同一套轴上，但白化将两条轴上的尺度分别乘 $10/11$ 和 $10/9$；只控制正交方向不足以消除整个解混矩阵的尺度误差。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+失败概率至多 $10/(10^7\cdot0.01^2)+20/(10^7\cdot0.02^2)=0.015$，所以概率至少 $0.985$ 时两界一起成立。此时 $\varepsilon_*\le0.04+0.04\sqrt2$，故 $2\varepsilon_*\le0.08+0.08\sqrt2<0.25=\delta/2$。代入定理给误差至多 $0.32+0.33\sqrt2<0.787$。这是保守上界，不是样本估计值的实际误差。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+写 $[A,B]=AB-BA$、$\widehat C_i=C_i+E_i$。样本交换子是 $[C_i,E_j]+[E_i,C_j]+[E_i,E_j]$。其中第一、第二项分别至多 $2e_j,2e_i$，第三项至多 $2e_ie_j$，因为 $\|E_i\|_{\rm op}\le\|E_i\|_F$ 且乘法范数可用算子范数乘 Frobenius 范数控制。这个不等式是逐结果成立的，没有独立性要求。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+两个括号的误差方差都是 $2a^2$，故 $V=4a^4$，其平方根为 $2a^2$。当 $a\to0$ 时方差趋零，表明固定非零因子的正态尺度在逐渐接近对角模型时需要额外分析，不能把相应的中心化方差直接设成正的常数。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+第一组误差方差为 $0^2\cdot1+2^2\cdot4=16$，第二组为 $1^2\cdot3+0^2\cdot2=3$，故 $V=48>0$。改为 $\lambda=(2,0,0,1)$ 后，第二组载荷 $\lambda_2,\lambda_3$ 均为零，第二括号恒零，所以 $V=0$，平方根尺度退化。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+写 $U_\pm=(G_1\pm G_2)/\sqrt2$、$V_\pm=(G_3\pm G_4)/\sqrt2$，这四个仍为独立标准正态。所求差为 $(U_+^2+V_-^2)/2-(U_-^2+V_+^2)/2$，前、后两项独立且均为自由度二卡方的一半，也即单位指数。设它们为 $A,B$，则 $A-B$ 在 $x\ge0$ 的密度为 $\int_0^\infty e^{-(x+y)}e^{-y}dy=\tfrac12e^{-x}$，在 $x<0$ 因对称性为 $\tfrac12e^{x}$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+标准化阈值 $q=-\log(0.05)=\log20$。$\sqrt{1\cdot4\cdot9\cdot16}=24$，所以未经标准化的 $|T(S)|$ 阈值为 $24\log20/n$。它给完全对角高斯总体下一条积差的渐近错误概率 $5\%$，而不是全因子模型的通用水平。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+定理48.2给 $nT(S)=O_{\mathbb P}(1)$，因为正的分母为常数且极限分布是紧的。于是 $\sqrt n\,T(S)=n^{-1/2}[nT(S)]\to0$（依概率），极限为点质量。提取其非零的随机波动需要保留二次项并使用 $n$ 尺度。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+此时四个 $\mu_j=c^2$，所以 $\eta=2c^4$、$\operatorname{Var}(W)=2+4c^4$。当 $c=1$，特征函数为 $(1+s^2)^{-1}\exp[-2s^2/(1+s^2)]$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+四个使用的平移量 $\mu_{12},\mu_{34},\mu_{13},\mu_{24}$ 均为零，故 $\eta=0$，临界积差极限依然为单位 Laplace 分布。非零交叉协方差位于第14项，该项没有进入这一积差直接使用的四项；第14项的总体变化也趋零，在中心化高斯极限的协方差中没有留下固定非零项。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+乘积的均值分别为 $\mu_1\mu_2$ 与 $\mu_3\mu_4$，所以 $\mathbb E W=\mu_1\mu_2-\mu_3\mu_4$。两乘积独立、各自方差为一加上两个平移量的平方和，故 $\operatorname{Var}(W)=2+\sum_j\mu_j^2$。正交变换给非中心量 $\eta_+=[(\mu_1+\mu_2)^2+(\mu_3-\mu_4)^2]/2$、$\eta_-=[(\mu_1-\mu_2)^2+(\mu_3+\mu_4)^2]/2$，差为 $2(\mu_1\mu_2-\mu_3\mu_4)$，因此恰在积差平移为零时两非中心量相同。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+两变量和的密度为 $\tfrac14\int_{\mathbb R}\exp(-|y|-|x-y|)\,dy$。当 $x\ge0$，分别在 $y<0,0\le y\le x,y>x$ 积分，得到 $\tfrac14(x+1)e^{-x}$；由对称性一般密度为 $\tfrac14(|x|+1)e^{-|x|}$。故双侧尾为
+$$
+\tfrac12\int_q^\infty (x+1)e^{-x}\,dx=(q+2)e^{-q}/2> e^{-q}.
+$$
+随机个数表示中增加独立的非零 Laplace 噪声，会把中心区的部分概率移到尾部。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+新 $\mu_j$ 乘 $c^2$，故新参数为 $\eta_c=c^4\eta$，方差为 $2(1+c^4\eta)$。原 $\eta>0$，所以 $c\to\infty$ 使其趋无穷，按第49.3节的特征函数极限，除以该标准差后趋单位正态。该推断是在已经固定 $a$、完成 $n\to\infty$ 的极限族内进行，不能无条件交换 $n\to\infty$ 与 $c\to\infty$；若原实验中直接令 $a=a_n\to\infty$，需另外控制协方差及分布近似误差。
+
+</div>

@@ -56,6 +56,8 @@
 
 42. [两条可交换的二次 Hamilton 流，一条伸缩、另一条旋转，怎样产生奇异 Lagrange 纤维](42_focus_focus_quadratic_model_and_lagrangian_annuli.md)
 43. [把焦点–焦点环带的两侧辛拼接后，绕奇异值为什么多出一条周期](43_focus_focus_symplectic_gluing_and_period_monodromy.md)
+44. [辛极分解与倒数配对的伸缩](44_symplectic_polar_decomposition_and_paired_squeezes.md)
+45. [兼容复结构、正定尺子与保辛插值](45_compatible_complex_structures_and_symplectic_positive_interpolation.md)
 
 [习题解答](SOLUTIONS.md)
 

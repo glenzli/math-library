@@ -194,6 +194,64 @@
       "title": "第三十六章　指数等待的定时删失与定数删失"
     },
     {
+      "id": "cure-fraction-and-finite-followup-identification",
+      "file": "37_cure_fraction_and_finite_followup_identification.md",
+      "title": "第三十七章　随访结束时还没坏，不等于以后永远不坏"
+    },
+    {
+      "id": "tail-restriction-and-exponential-cure-identification",
+      "file": "38_tail_restriction_and_exponential_cure_identification.md",
+      "title": "第三十八章　对晚期失效速度有把握时，长期不失效能估到多窄"
+    },
+    {
+      "id": "predictable-exposure-and-immortal-time-bias",
+      "file": "39_predictable_exposure_and_immortal_time_bias.md",
+      "title": "第三十九章　把后来才发生的维护贴到起点，故障风险会怎样算错"
+    },
+    {
+      "id": "landmark-survival-standardization-and-later-censoring",
+      "file": "40_landmark_survival_standardization_and_later_censoring.md",
+      "title": "第四十章　给定机器已经运行到检修日，怎样比较两种检修方案"
+    },
+    {
+      "id": "shared-gamma-frailty-survival-copula",
+      "file": "41_shared_gamma_frailty_survival_copula.md",
+      "title": "第四十一章　单件寿命看不出的共同脆弱性，为什么两件一起看就有了线索"
+    },
+    {
+      "id": "frailty-kendall-ordering-and-censoring-weights",
+      "file": "42_frailty_kendall_ordering_and_censoring_weights.md",
+      "title": "第四十二章　共同脆弱性能从寿命排序估出多少，删失又会改变什么"
+    },
+    {
+      "id": "competing-failure-latent-marginal-sharp-bounds",
+      "file": "43_competing_failure_latent_marginal_sharp_bounds.md",
+      "title": "第四十三章　只看到第一个故障，另一个故障时间还能知道多少"
+    },
+    {
+      "id": "independent-competing-clock-representations-and-net-risk",
+      "file": "44_independent_competing_clock_representations_and_net_risk.md",
+      "title": "第四十四章　竞争故障总能写成独立时钟，但这不证明独立"
+    },
+    {
+      "id": "current-status-fixed-grid-and-gaussian-order-projection",
+      "file": "45_current_status_fixed_grid_and_gaussian_order_projection.md"
+    },
+    {
+      "id": "current-status-continuous-inspections-and-cube-root-limit",
+      "file": "46_current_status_continuous_inspections_and_cube_root_limit.md"
+    },
+    {
+      "id": "gehan-rank-loss-for-censored-aft",
+      "file": "47_gehan_rank_loss_for_censored_aft.md",
+      "title": "第四十七章　只知道一些试验什么时候停了，还能比较失效速度吗"
+    },
+    {
+      "id": "gehan-u-statistic-expansion-and-sandwich-inference",
+      "file": "48_gehan_u_statistic_expansion_and_sandwich_inference.md",
+      "title": "第四十八章　几万次成对比较，为什么仍只有几百份独立信息"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

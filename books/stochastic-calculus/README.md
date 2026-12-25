@@ -39,6 +39,26 @@
 31. [补上平方增量以后，为什么还可能缺一块面积](31_scalar_milstein_and_missing_levy_area.md)
 32. [有反射边界的扩散，怎样直接求平衡密度和时间平均](32_reflected_diffusion_invariant_density_and_neumann_poisson.md)
 33. [反射扩散的时间平均怎样波动，边界推动又有多快](33_reflected_diffusion_occupation_clt_and_regulator_rates.md)
+34. [第三十四章　给整条布朗路径加一个趋势，什么时候只是重新称重](34_deterministic_brownian_shifts_and_energy_singularity.md)
+35. [第三十五章　指定布朗路径的终点，为什么每个前缀都可重新称重而整条不行](35_brownian_bridge_prefix_density_and_endpoint_singularity.md)
+36. [函数没有导数，扩散为什么还能给出初值的变化率](36_diffusion_initial_derivatives_by_path_steering.md)
+37. [有些坐标没有直接噪声，扩散仍能沿哪些方向变平滑](37_linear_gaussian_diffusion_gramian_and_sharp_smoothing.md)
+38. [第三十八章　两个端点都在界内，布朗路径中间越界的概率是多少](38_brownian_bridge_barrier_reflection_and_killed_kernels.md)
+39. [第三十九章　只有一串离散读数，怎样精确补回漏看的越界](39_bridge_grid_crossing_and_conditional_simulation.md)
+40. [第四十章　单条模拟轨迹有误差，为什么平均读数可能更准](40_euler_weak_error_generator_and_semigroup_telescope.md)
+41. [第四十一章　让数值过程跑很久，平稳方差会不会也跟着对](41_ou_time_discretization_invariant_bias_and_trapezoid.md)
+42. [第四十二章　用折线逼近布朗运动，普通微分方程会选中哪个随机方程](42_scalar_smooth_approximation_and_stratonovich_correction.md)
+43. [第四十三章　两条噪声路径看起来一样，为什么记下的面积会不同](43_planar_loops_and_iterated_area_corrections.md)
+44. [第四十四章　看着一段没碰零的布朗路径，前后两个零点在哪里](44_brownian_straddling_zero_times_via_excursion_gaps.md)
+45. [第四十五章　只知道最后零点，与知道前后零点，看到的高度不同](45_brownian_excursion_observed_height_and_two_sided_bridge.md)
+46. [第四十六章　在零点偏向一侧，怎样修改布朗运动而不改它的距离](46_skew_brownian_excursion_signs_and_interface_kernel.md)
+47. [第四十七章　每次游程偏向正侧，整段占用比例就接近这个概率吗](47_skew_brownian_occupation_and_generalized_arcsine.md)
+48. [从零出发却在一段时间里保持正值](48_brownian_meander_and_endpoint_change_of_measure.md)
+49. [给正布朗路径指定末端高度，为什么能用三维桥来抽样](49_meander_endpoint_bridges_and_excursion_limits.md)
+50. [第五十章　平面布朗路绕过多少有向面积：从随机积分到双曲余弦](50_levy_planar_area_radial_transform_and_endpoint_kernel.md)
+51. [第五十一章　只知道布朗路的终点，怎样补出它没有记录的面积](51_brownian_bridge_area_and_independent_series_simulation.md)
+52. [第五十二章　轨道不在零点等一整段，却能在那里花掉正时间](52_sticky_brownian_local_time_clock_and_interface.md)
+53. [第五十三章　把钟停在一个随机时刻，能否真的捉到零点](53_sticky_brownian_resolvent_and_zero_atom.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -67,3 +87,23 @@
 第三十章用同一布朗驱动的插值、二阶最大估计和 Gronwall 证明 Euler–Maruyama 强半阶，并给精确锐例。第三十一章以局部条件均值和方差证明标量 Milstein 强一阶，再用双布朗积分的条件投影给仅看网格增量的信息下界。
 
 第三十二章求正则区间反射扩散的零通量密度及Neumann Poisson方程，并由实际占据误差论证唯一不变分布。第三十三章由鞅时钟求任意初值的时间平均CLT、显式渐近方差/协方差和两端推动的长期增长率。
+
+第三十四章以二进网格能量、有限增量似然和几乎必然分离证明布朗确定平移的平方可积导数判据。第三十五章证布朗桥的热核前缀密度、桥漂移与终点处失去等价。
+
+第三十六章通过同终点路径的 Girsanov 权重为有界读数估计初值梯度；第三十七章用线性末端协方差与最小能量刻画退化噪声的尖锐方向性平滑。
+
+第三十八章用反射推导给定布朗桥端点后的单边越界公式和双边镜像热核。第三十九章证明条件桥段独立，将多网格的连续越界化为概率乘积，并检查无偏模拟、最先越界段和条件方差改善。
+
+第四十章以局部生成元展开与不交换的半群望远镜求和证明弱一阶；第四十一章在 OU 的精确线性递推中比较显式 Euler 稳态偏差、梯形漂移的时间协方差与平稳方差外推。
+
+第四十二章以标量坐标变换证明折线逼近的 Stratonovich 修正；第四十三章用平面小回路证明驱动坐标一致收敛仍可能产生不同的迭代积分漂移。
+
+第四十四章利用逆局部时的跨时刻跳导出布朗最后与下一零点的联合密度；第四十五章以半线边界通量区分单侧零点条件的 Rayleigh 高度和双侧条件的 Maxwell 高度。
+
+第四十六章给反射游程独立赋号，证明偏斜布朗热核、Markov 性和界面斜率条件。第四十七章由指数观察窗与半柯西变换推导偏斜占用时间的广义反正弦律。
+
+第四十八章以 Imhof 端点权重构造有限时域的 Brownian meander，并证明路径弱收敛、入口核和时变漂移。第四十九章给终端高度下的三维桥耦合、正游程与高终点极限，并区分条件和无条件平方相关。
+
+第五十章用径向 Itô 鞅求平面 Lévy 面积的联合变换和加权终点核。第五十一章推出固定终点下的面积律、独立随机级数与均方截断误差，解释离散步长未观测到的面积。
+
+第五十二章以局部时变换证明粘性布朗运动的实际占用与接口条件，并计算出界时间。第五十三章由折扣鞅求带原子的对称预解核，再经半群连续性与 Laplace 反演确定固定时刻点质量。

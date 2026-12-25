@@ -46,6 +46,12 @@
 37. [固定规模树中节点分类计数的高斯波动为何少一个自由方向](37_conditioned_tree_degree_count_gaussian_projection.md)
 38. [有界后代分枝的近临界生存时钟](38_near_critical_bounded_offspring_survival_clock.md)
 39. [近临界存活规模与多祖先复合 Poisson 极限](39_near_critical_conditional_mass_and_compound_poisson_limit.md)
+40. [第四十章　每一份对象在不同时刻分裂，怎样从代数转到日历时间](40_age_dependent_branching_and_mean_renewal.md)
+41. [第四十一章　出生时间不整齐时，增长率和典型年龄怎样从更新方程里读出](41_malthusian_tilt_and_mean_age_distribution.md)
+42. [第四十二章　两型都临界，只许单向转型，存活率为何变慢](42_decomposable_critical_two_type_survival.md)
+43. [第四十三章　临界类型再接上几层，最后是谁活到了今天](43_one_way_critical_type_cascades_and_terminal_types.md)
+44. [有周期的多类型分枝，各个相位分别趋向哪里](44_periodic_multitype_perron_limits_and_phase_masses.md)
+45. [个体各自在连续时间分枝，为什么周期会消失](45_continuous_time_multitype_clock_and_primitive_skeleton.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -78,3 +84,9 @@
 第三十六章由循环引理推出固定规模树的条件度数计数、指数倾斜下的完整树律不变性与临界规模局部渐近。第三十七章以受整数和约束的Fourier反演证明度数计数条件CLT，给出秩一投影协方差和零方向。
 
 第三十八章用统一有界后代生成函数的倒数递推严格控制近临界有限比例生存时钟与一致误差。第三十九章以小初值 Laplace 递推证明存活条件指数极限、独立阶乘矩复核及多祖先复合 Poisson 质量与灭绝原子。
+
+第四十章分开分枝代次与年龄时钟，证明有限时间不爆炸、灭绝事件与均值更新方程。第四十一章用指数倾斜证明非格点均值常数和年龄比例极限，比较格点相位。
+
+第四十二章用平方根平衡证明二型单向临界分枝的生存指数。第四十三章逐层传播这个指数，并用截断链比较存活条件下的末型组成和平均规模。
+
+第四十四章用周期类和骨架分解超临界多类型分枝的各相位增长极限，区别时间平均与单一比例。第四十五章证明独立指数寿命的连续时间均值正性、全时刻构成极限及共同随机钟与个体时钟的区别。

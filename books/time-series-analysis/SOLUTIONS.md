@@ -1723,3 +1723,483 @@ $$
 **解。** 六点均值为 $7/2$，平方残差和为 $91-21^2/6=35/2<20$。所有前缀的不切残差不超过这个值，因为全段最优常数用在前缀上已经不超过全段损失，而前缀可另优化常数；任何有切点的成本至少 $20$，所以各前缀都不切最优。对 $s>0$，严格递增造成两段均值不同，式 (36.3) 严格，$V(s)+c(s,t)<V(t)$。$s=0$ 时同样因 $V(0)=-20$ 不能剪。故第 $t$ 个终点比较 $t$ 条边，总计 $1+2+\cdots+6=21$ 条。
 
 </div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+累积和依次为 $0,\log2,\log4$；似然和依次为 $1/2,(1+1/2)\cdot2=3,(1+3)\cdot2=8$。似然和在第 2 步达到 3 即停，累积和到第 3 步才达到 $\log3$。两规则都取达到阈值即停，不必严格越过它。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$e^b=1000$，故 $\mathbb E_\infty T_C\ge1000$。头二十步的误报概率 $\mathbb P_\infty(T_C\le20)\le20/1000=1/50$。不能推出整个无限运行期的误报概率至多千分之一；定理的固定窗上界随 $N$ 变大，最终不再给小于 1 的控制，而平均时间大也不排斥最终必停。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+从 0 等第一次上行的平均时间是 3，所以 $u_0=3+u_1$。从 1 走一步，以 $1/3$ 到 2 停、以 $2/3$ 回 0，故 $u_1=1+(2/3)u_0$。合解为 $u_0=12,u_1=9$。通用下界是 $e^{2\log2}=4$；它控制的是最小可保证时间，不等于此链的精确值。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+变化后的对数似然均值为 $(2/3-1/3)\log2=\log2/3$。首达 $3\log2$ 时一步只可能上移 $\log2$，格点性给 $S_{H_b}=3\log2$。由命题 37.3 证明中的停止恒等式 $\mathbb E H_b=3\log2/(\log2/3)=9$。在线规则还比较真实起点前后的其他候选，并可能在变化前已停；对延迟的逐路径比较是上界，不是等号。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+把前 $km$ 次读数分为 $k$ 个不相交的 $m$ 长块。任一块全是 1 的概率为 $(1/3)^m$，各块独立。一旦某块全为 1，累积和从非负初值连升 $m$ 步，块结束时必达到阈值。因此
+$$
+ \mathbb P_\infty(T_C>km)\le(1-3^{-m})^k.
+$$
+令 $k\to\infty$，右边趋零，故最终误报概率是 1，尽管平均误报间隔随 $m$ 增加。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+初始优势比为零。按（38.2），$O_1=[(1/4)/(3/4)]\cdot2=2/3$，故 $p_1=2/5$。第二步 $O_2=[(2/3+1/4)/(3/4)]\cdot(1/2)=11/18$，故 $p_2=11/29$。第二条读数自身偏向未变化，尽管风险时钟又推进一步，此例综合后验仍下降。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+在第 2 步停，误报事件是 $\nu>2$，概率 $(3/4)^2=9/16$。只有 $\nu=1$ 才产生正延迟，此时晚一周期，故 $\mathbb E(2-\nu)^+=1/4$。合计风险为 $9/16+(1/2)(1/4)=11/16$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+界（38.6）给 $p_*\in[2/5,10/13]$。当 $p=0.2<2/5$ 时严格应等；当 $p=0.8>10/13$ 时立即停可达最优风险；当 $p=0.65$ 时在这两个界之间，不能只靠界决定，须知观测密度所给的继续价值。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+阈值 $r/(r+c)=1/2$，$p_2=7/16<1/2$、$p_3=37/64>1/2$，故第 3 步是第一个最优日期。风险为 $27/64+(1/4)(0+1/4+7/16)=19/32$。由于 $p_t$ 严格递增并在 2 与 3 之间严格越过阈值，风险差在此前严格为负，之后严格为正，没有另一个确定日期能取同一最小值。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+对任意整数 $t\ge0$，在 $\{\nu>t\}$ 下，停止判据 $\{T=t\}$ 只看截至 $t$ 的数据与独立内部随机量，其律与无变化模型一致。因此 $\mathbb P_p(T=t,\nu>t)=(1-r)^t\mathbb P_\infty(T=t)$。对有限 $t$ 求和得到题式。若无变化律下期望有限，则 $T<\infty$ 几乎处处。函数 $x\mapsto(1-r)^x$ 严格凸，Jensen 不等式给 $\mathbb E_\infty[(1-r)^T]\ge (1-r)^{\mathbb E_\infty T}$，若 $T$ 非恒定即为严格不等；因此平均误报时间与几何先验下的误报概率不同。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$A_t=\beta$ 是常数，故（39.2）给 $V_t=\omega\sum_{k\ge0}\beta^k=\omega/(1-\beta)$。于是 $X_t$ 只是同一常尺度乘独立的创新，严格平稳时不会出现由过去反馈产生的波动聚集。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+几何平均为 $\sqrt{(1/4)(9/4)}=3/4$，算术平均为 $5/4$。沿典型路径，乘积的对数每步平均趋于几何平均的对数，是负数，故级数收敛；但乘积期望由独立性等于 $(5/4)^k$，非负级数的均值发散。两种结论可以同时成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$a=\alpha+\beta=1/2$。用 $\kappa=3$ 得 $a_2=\beta^2+2\alpha\beta+\alpha^2\kappa=3/8$。因此 $\mathbb EV_t=2$，由（39.3），$\mathbb EV_t^2=(1+2(1/2)2)/(1-3/8)=24/5$；当期创新独立，又有 $\mathbb EX_t^4=3(24/5)=72/5$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$A$ 等概率为 $1/10$ 和 $17/10$，所以几何平均平方为 $17/100<1$，即平均对数为负，严格平稳解存在。$\mathbb EA=9/10<1$，故 $\mathbb EX_t^2=\mathbb EV_t=10\omega$。然而 $\mathbb EA^2=[(1/10)^2+(17/10)^2]/2=29/20>1$，因此 $\mathbb EV_t^2=\infty$，虽然创新四阶矩有限，$X_t$ 的四阶矩仍无穷。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+两个递推的常数项抵消，第 $m$ 步之差为初始差乘以 $\prod_{j=0}^{m-1}A_j$。在平均对数为负时该乘积几乎必然趋零，故任意有限初始差都会消失。若初始差是确定的非零常数，绝对差的期望却为其绝对值乘 $(\mathbb EA)^m$；当算术均值大于一时，它反而增长。这不与路径收缩冲突。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+由 $\mathcal F_{t-1}$ 的可测性，$\mathbb E[X_tX_{t-1}]=\mathbb E[X_{t-1}\mathbb E(X_t\mid\mathcal F_{t-1})]=0$，且两个均值都是零。若 $\alpha>0$、$\kappa>1$ 且有定理所需有限矩，$\gamma_1>0$，即两个平方正相关。独立的原变量不可能产生非零平方协方差，因此这时原变量虽不相关却不独立。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+正滞后之间每期乘 $\phi=1/2$，故 $\gamma_3=\gamma_1\phi^2=(14/5)/4=7/10$。除以 $\gamma_0=52/5$，第三期平方自相关等于 $7/104$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+正滞后之间的比例为 $\phi=\alpha+\beta$，因此认出和为 $0.8$。对于固定的和，不同的 $\alpha,\beta$ 可以带来同样的衰减比例；首期协方差相对于零阶方差的大小等另外信息才有可能进一步区分二者。不能由比例一个数读出两个参数。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+创新平方恒为一，故 $A_t=\phi$ 也是常数，严格平稳解 $V_t=\omega/(1-\phi)$，进而 $X_t^2=V_t$ 是常量。$\kappa=1$，$\sigma_\eta^2=(\kappa-1)\mathbb EV_t^2=0$。虽然方差方程里仍写有反馈系数，实际没有平方大小冲击可以反馈。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+此时 $\phi=\alpha$，故 $Z_t=\alpha Z_{t-1}+\eta_t$，二阶上是 AR(1)。几何级数给 $\gamma_0=\sigma_\eta^2/(1-\alpha^2)$，$\gamma_k=\gamma_0\alpha^k$。若 $\gamma_0>0$，第 $k$ 期自相关就是 $\alpha^k$；若平方序列方差为零，则自相关没有定义，不能仅把比值形式照抄。
+
+</div>
+
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$1-B^4=(1-B)(1+B)(1+B^2)$。$1-B$ 去掉常数频率的单位根；$1+B$ 消掉每格换号的方向（$BX_t=-X_t$ 时，$(1+B)X_t=0$）。剩下 $1+B^2$ 对应两个共轭根 $\pm i$。仅做普通差分不会消掉其余三个根。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+从末次位置水平出发，两步误差含两个未来冲击，三步误差含三个；它们共享前两个。方差为 $2\sigma^2$、$3\sigma^2$，协方差为 $2\sigma^2$，相关系数为 $2/\sqrt6=\sqrt{2/3}$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$X_{3,2}$ 与 $X_{5,2}$ 同属位置 2 的随机游走，共享前三个冲击，所以协方差是 $3\sigma^2$。$X_{5,3}$ 属于位置 3，两个位置的冲击相互独立，故第二项为零。是否共享同一位置的冲击，不能只靠相隔多少原始时钟格判断。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+季节差分是 $W_t-W_{t-s}$，方差为 $2\tau^2$。与下一次同位置差分 $W_{t+s}-W_t$ 比较，唯一共有的噪声 $W_t$ 以相反符号进入，协方差为 $-\tau^2$，相关系数为 $-1/2$。减去已知均值后残差为 $W_t$，其该滞后相关为零。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+第二位置的普通差分为 $X_{q,2}-X_{q,1}$。两者独立且各累积 $q$ 个同方差冲击，所以差的方差为 $2q\sigma^2$，不是随时间恒定的。季节差分则直接产生 $\varepsilon_{q,r}$；合回时序是原始互相独立、中心、同方差的白噪声。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$O=2^{-1/2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$，对称且正交，故逆等于本身。以 $Y_+,Y_-$ 表示两个新坐标，则原位置依次为 $(Y_++Y_-)/\sqrt2,(Y_+-Y_-)/\sqrt2$。第一个方向随两位置同向变动，第二个随它们反向变动。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+每个周期的增量协方差为 $\sigma^2 I_s$，而不同周期独立。两个水平的和共享前 $\min(q,v)$ 个周期的增量，因此协方差为 $\mathbf1\{i=j\}\sigma^2\min(q,v)$。不同坐标的水平彼此不相关，但没有额外分布假设时，不能据此宣称它们独立。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+原增量相同时，平均方向非零、交替方向为零；相反时，平均方向为零、交替方向非零。两坐标同时非零的概率为零，而各自非零的概率均为 $1/2$，不等于独立情况下的乘积 $1/4$。因此虽然由正交变换在该例中协方差为零，两个新方向仍有依赖。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+平均噪声为 $(W_{q,1}+W_{q,2})/\sqrt2$，方差为 $\tau^2$；交替方向的方差是 $2q\sigma^2+\tau^2$，因为随机游走与对比噪声独立。平均噪声跨周期是白噪声，差分后的相邻项共享一项符号相反的噪声，故一阶自协方差为 $-\tau^2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+相应行向量为 $(1,1,1,1)/2$、$(1,0,-1,0)/\sqrt2$、$(0,1,0,-1)/\sqrt2$ 和 $(1,-1,1,-1)/2$。内积给新向量 $(5,-\sqrt2,-\sqrt2,-1)^\top$。其平方范数 $25+2+2+1=30$，等于原向量的 $1+4+9+16$，与正交性一致。
+
+</div>
+
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$A(3h)=(1/2)^3=1/8$，所以 $q(3h)=(1-1/64)/(2\theta)=63/(128\theta)$。由两段组合，$q(h)=3/(8\theta)$、$q(2h)=15/(32\theta)$，较早噪声乘 $A(2h)=1/4$ 后方差乘 $1/16$；相加得 $[3/128+60/128]/\theta=63/(128\theta)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+第 $i$ 段残差恰是只在 $[t_{i-1},t_i]$ 上积分的布朗增量函数。区间除端点外互不重叠，使这些确定性核的高斯积分独立；各自均值零、方差 $\sigma^2q(h_i)$，除以标准差即为独立标准正态。原始读数仍包含此前噪声，故不需要独立。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+零回复速度下 $A\equiv1,q(h)=h$，所以均值为 $x+h(y-x)/(h+k)$，方差为 $\sigma^2hk/(h+k)$。取题中数值给均值 $1$、方差 $2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+残差平方除以相应 $q$ 后是 $2,6$，故 $\widehat\sigma^2=(2+6)/2=4$。若两残差都为零，负对数似然只余 $\log\sigma^2$ 加常数，随 $\sigma^2\downarrow0$ 趋于负无穷；不存在正的极大似然估计。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+比值为 $q(2h)/q(3h)=[15/(32\theta)]/[63/(128\theta)]=20/21$。在联合高斯的投影中，扣去与右端残差成比例的一部分后，剩余噪声独立于右端残差；右端取何值只改条件均值，不改独立剩余噪声的方差。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+基准为 $X_s=2+2B_s$，故 $\mathbb E_0X_s^2=4+4s$。积分得 $4\cdot3+2\cdot9=30$，前置系数为 $(1/2)^2/(2\cdot4)=1/32$，极限 $15/16$。零起点的表达式缺少由 $x_0^2$ 积分带来的 $12/32$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+每段 $r-1=O(h_i)$，而函数 $r-1-\log r$ 在 $r=1$ 处值和一阶导数均为零，所以每段贡献 $O(h_i^2)$，总和是 $O(T|\pi|)$。条件均值差的平方除以方差则是 $O(h_i)$，前系数与左端状态平方相关；累加后的 Riemann 和一般不会消失。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$e^{-C}=3/4$，故和至少为 $1-\sqrt{1-3/4}=1/2$。例如总判 $P$ 的规则在 $P$ 下错误率为零，在 $Q$ 下为 1；不等式约束的是两种错误相加，不是每项单独的下限。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+独立增量平方的方差为 $2h_i^2$，估计量的方差是 $\tfrac12\sum_i h_i^2\le\tfrac12(\max_i h_i)\sum_i h_i\le1/n$。用到的只有每段独立且总长为 2；各段等长不是条件。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+比值为 $\sigma_0^2q_0(h)/[\sigma_1^2q_1(h)]$，随 $h\downarrow0$ 趋于 $r_\star=\sigma_0^2/\sigma_1^2\ne1$。因 $r_\star-1-\log r_\star>0$，细划分的每段相对熵都有一个与段数无关的正下界（均值项非负），段数至少 $T/|\pi|$，故总相对熵趋于无穷。用增量平方和得到 $\widehat\sigma_\pi^2$，再选择离它较近的 $\sigma_j^2$；命题 44.1 保证这个规则在任一真模型下的错误概率都趋于零。
+
+</div>
+
+
+## 第四十五章　给一段有限时间序列挑窗：多少个窗能把能量留在同一频带
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+矩阵对角为 $2W$，非对角为 $\sin(2\pi W)/\pi>0$。单位和方向 $(1,1)/\sqrt2$ 与单位差方向 $(1,-1)/\sqrt2$ 分别为特征向量，特征值 $2W\pm\sin(2\pi W)/\pi$。取 $W=1/4$，带内能量分别为 $1/2+1/\pi$ 和 $1/2-1/\pi$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+此时一阶对角线为 $1/\pi$、二阶为零，故最大特征值 $1/2+\sqrt2/\pi$，对应窗 $(1,\sqrt2,1)/2$，直接矩阵乘法可核对，其余特征值为 $1/2$ 和 $1/2-\sqrt2/\pi$。矩形窗 $(1,1,1)/\sqrt3$ 给 $1/2+4/(3\pi)$，因 $4/3<\sqrt2$，其漏量比最佳窗大。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+正位移中只有奇数有贡献，故
+$$
+D_n=\frac{2}{\pi^2}\left(\sum_{\substack{1\le r\le n\\ r\text{ 奇}}}r^{-1}
++n\sum_{\substack{r>n\\ r\text{ 奇}}}r^{-2}\right).
+$$
+前一项的和由总调和级数减去偶数项，等于 $\frac12\log n+O(1)$。后一项有界，得所求结果。它的首项系数是统一上界对数系数的一半，不矛盾；统一界没有利用这个特殊带宽消掉所有偶数项的事实。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+将原窗 $v_t$ 改为 $\widetilde v_t=e^{2\pi i\omega t}v_t$，则 $F_{\widetilde v}(\xi)=F_v(\xi-\omega)$。这是单位变换，既将原带平移到新带，也保留正交性；对应的集中矩阵酉共轭，故最佳带内能量不变。新窗一般是复的，正是移动到单个非零中心频带时所需的相位变化。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+若其中有 $J$ 个窗漏量超过 $\delta$，则 $J\delta\le\sum_{j\le m}(1-\lambda_j)=m\bar L_m$，所以 $J/m\le\bar L_m/\delta\le4D_n/(m\delta)$。当 $m/\log n$ 足够大，这说明坏窗的比例小；平均界没保证每个窗都小漏量，尤其不能用它宣称最后一条窗与第一条一样好。
+
+</div>
+
+## 第四十六章　多条窗平均以后，漏进来的频率和随机误差各剩多少
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+由独立复高斯平方模，$2m\widehat f_m/f_0\sim\chi^2_{2m}$：每条复窗给两个实高斯平方的自由度。以 $\chi^2_{\nu,p}$ 表示第 $p$ 分位数，反解枢轴不等式得到
+$$
+\left[\frac{2m\widehat f_m}{\chi^2_{2m,1-\delta/2}},
+\frac{2m\widehat f_m}{\chi^2_{2m,\delta/2}}\right].
+$$
+这里 $f_0>0$，且白噪声和圆对称条件都用在独立指数表示中。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+零频输出 $Y_j$ 由于正交而独立，各为实 $\mathcal N(0,f_0)$，故 $m\widehat f_m/f_0\sim\chi^2_m$，方差为 $2f_0^2/m$；复白噪声的方差为 $f_0^2/m$。在零频，实序列没有另一条独立虚部供计数，虽然计算过程也沿用傅里叶记号，随机自由度却只有 $m$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+全圆周上的 Lipschitz 常数至多 $2\pi|b|$，振幅为 $2|b|$，故偏差上界为 $2\pi|b|W+2|b|\bar L_m$。取 $W_n=n^{-1/3}$，有 $m_n\asymp n^{2/3}$、$\bar L_m=O(n^{-2/3}\log n)=o(n^{-1/3})$。所以偏差平方 $O(n^{-2/3})$，两类高斯方差界都为 $O(n^{-2/3})$，从而同阶的均方误差上界对频率统一成立（这不是同时置信带）。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+同一时点方差为 $a$、相邻协方差为 $b/2$，调制只改变非对角项的相位，模仍为 $|b|/2$。故 $\operatorname{tr}C^2=2a^2+2(b/2)^2$，估计方差为 $a^2/2+b^2/8$。当 $b\ne0$ 时两个输出相关；仅有输入窗的正交性不足以证明独立。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+有 $m_n\asymp n^{2\gamma/(2\gamma+1)}$，因而漏量偏差上界为 $O(\log n\,n^{-2\gamma/(2\gamma+1)})$，比带内上界 $W_n^\gamma\asymp n^{-\gamma/(2\gamma+1)}$ 低阶。带内偏差平方和方差均为 $O(n^{-2\gamma/(2\gamma+1)})$，得到相同数量级的均方误差上界。这个计算没有给最优性下界，不能将其称作已证明的极小极大率。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+设 $\bar\varepsilon=n^{-1}\sum_t\varepsilon_t=O_p(n^{-1/2})$。交叉项为
+$-\bar\varepsilon n^{-1}\sum_{t=h+1}^n(\varepsilon_t+\varepsilon_{t-h})$，
+其中两个部分和各等于全和减去固定数目的端项，各除以 $n$ 后均为 $O_p(n^{-1/2})$。常数项为 $(1-h/n)\bar\varepsilon^2=O_p(n^{-1})$。相加得所求；固定有限个 $h$ 时可以同时成立。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+$A_h$ 在 $|i-j|=h$ 的位置取 $1/2$，共有 $2(n-h)$ 个。$\operatorname{tr}(A_hA_g)=\sum_{i,j}(A_h)_{ij}(A_g)_{ij}$，异滞后支撑不重合得零，同滞后为 $(n-h)/2$。由（47.2），
+$$
+ EQ_{\mathrm{BP}}=\sum_{h=1}^m\frac{n-h}{n+2}
+ =\frac{mn-m(m+1)/2}{n+2},
+ \qquad EQ_{\mathrm{LB}}=m.
+$$
+两者在固定 $m$ 的大样本中趋同，但 BP 的有限样本期望严格小于 $m$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+中心化后方向在 $\mathbf1^\perp$ 的单位球面均匀，维数 $n-1$，故二次型均值为 $\operatorname{tr}(PA_hP)/(n-1)$。利用 $P^2=P$ 及迹循环，
+$\operatorname{tr}(PA_hP)=\operatorname{tr}(A_h)-\mathbf1^\top A_h\mathbf1/n=-(n-h)/n$。所以期望为 $-(n-h)/[n(n-1)]$。这不是命题 47.2 中无中心化的零均值情形。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+对所用的中心化或未中心化观测向量 $x$，由 Cauchy–Schwarz，
+$|\sum_{t=h+1}^n x_t x_{t-h}|\le(\sum_{t=h+1}^n x_t^2)^{1/2}(\sum_{t=h+1}^n x_{t-h}^2)^{1/2}\le\sum_{t=1}^n x_t^2$。于是固定 $n>m$ 的统计量至多 $n(n+2)\sum_{h=1}^m1/(n-h)$，而正自由度卡方分布无有限上界。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+相邻噪声平方的乘积期望为 $E\xi_t^2 E\xi_{t-1}^4 E\xi_{t-2}^2=3$，高于两个平方期望的乘积一，因此这两个噪声不独立。非零滞后的普通积还带有只出现一次的中心因子，期望为零。不相关并没有控制积的二阶矩；第一滞后的积方差正是 $\operatorname{Var}(\varepsilon_t\varepsilon_{t-1})=3$，所以归一化后仍多出这一倍数。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+若 $w\perp v$，则 $vv^\top w=0$，协方差将 $w$ 送回自己。单位拟合方向 $v/\|v\|$ 则有方差 $1-(1-\phi^2)\|v\|^2=\phi^{2m}$。负 $\phi$ 使方向的各个非零坐标交替改变符号，正 $\phi$ 则同号；用相同 $|\phi|$ 时范数及特征值完全相同。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$v=(1,1/2)^\top$，所以矩阵为
+$$
+ \begin{pmatrix}1/4&-3/8\\-3/8&13/16\end{pmatrix}.
+$$
+其两个特征值是 $1$ 与 $(1/2)^4=1/16$。于是联合统计量的极限均值 $17/16$，高于简单 $\chi_1^2$ 的均值一，差来自未被完全消去的拟合方向。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+$\phi=0$ 时 $v=e_1$，式（48.1）的协方差矩阵是 $\operatorname{diag}(0,1,\ldots,1)$。第一滞后在 $\sqrt n$ 尺度趋零，其余组成独立标准正态极限；联合统计量是 $\chi_{m-1}^2$。若参数已知且不拟合，残差直接等于 $\varepsilon_t$，没有从每个滞后中减去估计误差的项，故恢复第 47 章的 $\chi_m^2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+期望是 $(m-1)+\phi^{2m}$，方差是 $2(m-1)+2\phi^{4m}$，由独立卡方的均值、方差和缩放直接计算。弱收敛只保证对有界连续函数的期望收敛；一阶与二阶矩对应的函数无界。除非另外证明足够的均匀可积性或定量尾界，不能据此宣称样本矩依同一公式收敛。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+在同一概率空间上 $U+c_n V\to U+cV$ 几乎必然。$m\ge2$ 时，$U$ 在正轴有处处正的密度，卷积后分布函数在正轴连续且严格增（$c=0$ 时仍由 $U$ 保证）。用真实分位数的左右任两点夹住水平，弱收敛使充分大的 $n$ 的分位数也落在其间，所以分位数收敛。把估计权重代入得阈值依概率收敛，联合统计量的连续极限允许使用该阈值。$m=1,c=0$ 时 $U=0$、$Q(0)=0$，临界点正是全部概率聚集之处；即使阈值趋零，也无法靠弱收敛断定两件趋零的量之间比较的概率。
+
+</div>
+
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+$n=9$ 只有零频一个单实坐标，其余 8 个格点为 4 个共轭对；自由度是 $1+4\cdot2=9$。$n=10$ 有零频和 Nyquist 两个单实坐标，其余 8 个格点也是 4 对；自由度为 $2+4\cdot2=10$。共轭对的二自由度来自同一正频的余弦和正弦，不是两个独立周期图。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+$h=2$ 时绕环引入 $r-s=-3$ 的对角线，元素数为 2，$r-s=2$ 的对角线已经属于 $T_n$。$h=5$ 时仅有 $r-s=0$，元素数为 5。$h=7$ 时有 $r-s=2,-3$，元素数各为 3、2，合计 5；两条对角线对应的是各自不同的绕环次数。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+固定谱的协方差系数只有 $\gamma(0)=v$ 非零，故两个矩阵都是 $vI$。Parseval 给 $\sum_j I_n(\omega_j)=\sum_{t=1}^n x_t^2$；两种负对数似然都是 $\tfrac n2\log v+\tfrac1{2v}\sum x_t^2$（扣除相同常数）。这是对每个数据向量的代数等式，单个周期图可以离 $v$ 很远。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+真实第一差分能量为 $1-\phi^2=3/4$，循环第一差分能量为 $(1-\phi)^2=1/4$，给负对数似然差 $-1/4$。归一化差为 $-\log(31/32)+\tfrac12\log(3/4)$，故总差是这三项之和。内部差分在两边恰好相消，改变中间数据不会改变这一差值。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+非零的绕环项只能由 $1\le|h|\le q$ 进入 $|r-s|\ge n-q$ 的两片角区：非零行只可能是前 $q$ 行和后 $q$ 行，故秩至多 $2q$。矩阵差在时间坐标的非零行受限，不等于在 Fourier 坐标只涉及少数坐标；变换过去后，角块的一行或一列通常扩散到全部频率上。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+$\ell_W=\frac n2\log\theta+\frac1{2\theta}\sum_j I_n(\omega_j)$，故 $\widehat\theta_n=n^{-1}\sum_j I_n(\omega_j)=n^{-1}\sum_t X_t^2$，除全零外为正的唯一最小点。$w=1/\theta$，所以 $\mathcal I=1/(2\theta^2)$，渐近方差为 $2\theta^2$。另一方面 $X_t^2/\theta$ 独立服从 $\chi_1^2$，直接中心极限定理也给相同方差。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+展开对数得 $\log f=\eta+2\sum_{j\ge1}\phi^j\cos(j\omega)/j$；微分得到 $w_\phi=2\sum_{j\ge1}\phi^{j-1}\cos(j\omega)$，$w_\eta=1$。每个余弦的积分为零，故交叉项为零；不同正频余弦正交，平方积分都是 $1/2$。于是 $\mathcal I_{\phi\phi}=\sum_{j\ge1}\phi^{2j-2}=1/(1-\phi^2)$、$\mathcal I_{\eta\eta}=1/2$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+不同 $\theta$ 的立方不同，且 $\cos\omega$ 不在几乎处处为零，故谱可识别。但 $w_\theta=3\theta^2\cos\omega$ 在真值处全零，$\mathcal I_\theta=0$。改用 $\eta$ 后，谱信息是 $\tfrac12\int\cos^2\omega\,dm=1/4$，故 $\sqrt n\,\widehat\eta_n\Rightarrow N(0,4)$。因为立方为双射，最小化结果对应 $n^{1/6}\widehat\theta_n=(\sqrt n\,\widehat\eta_n)^{1/3}$，极限是 $N(0,4)$ 变量的实立方根，不是正态。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+方向得分的期望恰为 $-\tfrac12\operatorname{tr}[D_{n,a}(T_0-C_0)]$，因为 $\operatorname{tr}(D_{n,a}C_0)=\sum_j a^\mathsf{T}w(\omega_j)$。头尾处理不同可能使这个迹非零，但 $\|D_{n,a}\|_{\mathrm{op}}$ 一致有界，且 $\|T_0-C_0\|_*=O(1)$，所以得分期望除 $\sqrt n$ 后趋零。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+$\min(n,|h|)/n\le1$ 且逐个 $h$ 趋零，第一式用支配收敛。又有 $\min(n,|h|)/\sqrt n\le\sqrt{|h|}$，且对固定 $h$ 也趋零，给第二式。第一式让目标和 Hessian 的归一化迹替换仍无误差，已足以保证定理 50.1；定理 50.2 另要求真值处的得分期望除 $\sqrt n$ 后消失，第二式刚好让这步成立。所有其他假设照旧。
+
+</div>

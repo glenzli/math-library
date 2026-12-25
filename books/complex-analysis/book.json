@@ -709,6 +709,216 @@
       "title": "第一百三十九章 有理复合中的亏值传递、分歧预算与指数锐族"
     },
     {
+      "id": "marty-zalcman-rescaling-normality",
+      "file": "140_marty_zalcman_rescaling_normality.md",
+      "title": "第一百四十章 Marty 判据与 Zalcman 非正规族缩放引理"
+    },
+    {
+      "id": "ramified-normality-spherical-derivative",
+      "file": "141_ramified_normality_spherical_derivative.md",
+      "title": "第一百四十一章 有界球面导数的增长界与分歧正规性判据"
+    },
+    {
+      "id": "schottky-root-normality-landau-derivative",
+      "file": "142_schottky_root_normality_landau_derivative.md",
+      "title": "第一百四十二章 Schottky 根归一化增长界与 Landau 型导数限制"
+    },
+    {
+      "id": "ramified-big-picard-circular-oscillation",
+      "file": "143_ramified_big_picard_circular_oscillation.md",
+      "title": "第一百四十三章 穿孔圆盘的球面振荡判据与分歧型大 Picard"
+    },
+    {
+      "id": "moving-rational-nevanlinna-characteristic-resultants",
+      "file": "144_moving_rational_nevanlinna_characteristic_resultants.md",
+      "title": "第一百四十四章 变系数有理复合的特征增长与结式证书"
+    },
+    {
+      "id": "finite-order-malmquist-riccati-differential-equations",
+      "file": "145_finite_order_malmquist_riccati_differential_equations.md",
+      "title": "第一百四十五章 有限阶超越亚纯解的 Malmquist 型 Riccati 分类"
+    },
+    {
+      "id": "clunie-finite-order-differential-polynomial-growth",
+      "file": "146_clunie_finite_order_differential_polynomial_growth.md",
+      "title": "第一百四十六章 有限阶微分多项式的对数导数与 Clunie 型增长引理"
+    },
+    {
+      "id": "mohonko-differential-equations-rational-targets-deficiency",
+      "file": "147_mohonko_differential_equations_rational_targets_deficiency.md",
+      "title": "第一百四十七章 有理移动目标、微分方程与 Mohon'ko 型亏值限制"
+    },
+    {
+      "id": "difference-logarithmic-derivative-finite-order-shift",
+      "file": "148_difference_logarithmic_derivative_finite_order_shift.md",
+      "title": "第一百四十八章 有限阶亚纯函数的平移特征与差分对数导数引理"
+    },
+    {
+      "id": "difference-malmquist-clunie-mohonko-finite-order",
+      "file": "149_difference_malmquist_clunie_mohonko_finite_order.md",
+      "title": "第一百四十九章 有限阶差分方程的次数阻碍、Clunie 与 Mohon'ko 判据"
+    },
+    {
+      "id": "periodic-entire-fourier-growth-coefficients",
+      "file": "150_periodic_entire_fourier_growth_coefficients.md",
+      "title": "第一百五十章 周期整函数的指数频谱与增长"
+    },
+    {
+      "id": "periodic-meromorphic-linear-characteristic-rationality",
+      "file": "151_periodic_meromorphic_linear_characteristic_rationality.md",
+      "title": "第一百五十一章 周期亚纯函数的线性特征增长与有理分类"
+    },
+    {
+      "id": "single-period-floquet-meromorphic-polynomial-difference",
+      "file": "152_single_period_floquet_meromorphic_polynomial_difference.md",
+      "title": "第一百五十二章 单周期 Floquet 乘子与多项式强迫差分"
+    },
+    {
+      "id": "double-period-constant-multipliers-sigma-divisor-characteristic",
+      "file": "153_double_period_constant_multipliers_sigma_divisor_characteristic.md",
+      "title": "第一百五十三章 双周期常乘子、Sigma 除子重构与特征首项"
+    },
+    {
+      "id": "higher-theta-automorphy-fourier-dimension",
+      "file": "154_higher_theta_automorphy_fourier_dimension.md",
+      "title": "第一百五十四章 高阶 theta 准周期空间的 Fourier 基与零点度数"
+    },
+    {
+      "id": "theta-divisor-balance-jet-interpolation",
+      "file": "155_theta_divisor_balance_jet_interpolation.md",
+      "title": "第一百五十五章 Theta 零点除子平衡、合流插值与评价秩"
+    },
+    {
+      "id": "theta-projective-maps-degree-two-and-embeddings",
+      "file": "156_theta_projective_maps_degree_two_and_embeddings.md",
+      "title": "第一百五十六章 Theta 函数的射影映射、二阶双覆盖与高阶嵌入"
+    },
+    {
+      "id": "theta-degree-three-weierstrass-cubic-chord-law",
+      "file": "157_theta_degree_three_weierstrass_cubic_chord_law.md",
+      "title": "第一百五十七章 三阶 Theta 的 Weierstrass 平面三次嵌入与弦切群法"
+    },
+    {
+      "id": "elliptic-pole-filtration-section-ring-normal-generation",
+      "file": "158_elliptic_pole_filtration_section_ring_normal_generation.md",
+      "title": "第一百五十八章 椭圆函数的极点滤过与 Theta 截面环的乘法生成"
+    },
+    {
+      "id": "degree-four-elliptic-curve-two-quadrics",
+      "file": "159_degree_four_elliptic_curve_two_quadrics.md",
+      "title": "第一百五十九章 四阶 Theta 的空间椭圆曲线与两个二次曲面"
+    },
+    {
+      "id": "complex-torus-holomorphic-maps-isogenies-cm",
+      "file": "160_complex_torus_holomorphic_maps_isogenies_cm.md",
+      "title": "第一百六十章 复环面之间的全纯映射、同源与复乘结构"
+    },
+    {
+      "id": "sigma-division-functions-torsion-recurrence",
+      "file": "161_sigma_division_functions_torsion_recurrence.md",
+      "title": "第一百六十一章 Sigma 除法函数、挠点零集与乘法有理式递推"
+    },
+    {
+      "id": "elliptic-quotient-lattice-velu-invariant-sums",
+      "file": "162_elliptic_quotient_lattice_velu_invariant_sums.md",
+      "title": "第一百六十二章 椭圆曲线的有限子群商、格包含与 Vélu 求和公式"
+    },
+    {
+      "id": "dual-isogeny-lattes-branch-periodic-points",
+      "file": "163_dual_isogeny_lattes_branch_periodic_points.md",
+      "title": "第一百六十三章 对偶同源、Lattès 有理映射的分歧和周期点"
+    },
+    {
+      "id": "lattes-preimage-periodic-equidistribution-lattice",
+      "file": "164_lattes_preimage_periodic_equidistribution_lattice.md",
+      "title": "第一百六十四章 Lattès 映射的逆像等分布、周期点与格网误差"
+    },
+    {
+      "id": "lattes-transfer-mixing-balanced-measure",
+      "file": "165_lattes_transfer_mixing_balanced_measure.md",
+      "title": "第一百六十五章 Lattès 转移算子、Fourier 模式混合与平衡概率唯一性"
+    },
+    {
+      "id": "lattes-flat-quotient-metric-invariant-density",
+      "file": "166_lattes_flat_quotient_metric_invariant_density.md",
+      "title": "第一百六十六章 Lattès 映射的平坦商度量、四个锥点与不变测度密度"
+    },
+    {
+      "id": "lattes-inverse-coupling-wasserstein-concentration",
+      "file": "167_lattes_inverse_coupling_wasserstein_concentration.md",
+      "title": "第一百六十七章 Lattès 逆像的距离配对、Wasserstein 收缩与轨道统计集中"
+    },
+    {
+      "id": "lattes-central-limit-reverse-martingale",
+      "file": "168_lattes_central_limit_reverse_martingale.md",
+      "title": "第一百六十八章 Lattès 轨道的中心极限定理：逆向鞅分解与精确方差"
+    },
+    {
+      "id": "lattes-fourier-variance-periodic-coboundary",
+      "file": "169_lattes_fourier_variance_periodic_coboundary.md",
+      "title": "第一百六十九章 Lattès 渐近方差的 Fourier 公式与周期余边界判据"
+    },
+    {
+      "id": "lattes-analytic-pressure-spectral-perturbation",
+      "file": "170_lattes_analytic_pressure_spectral_perturbation.md",
+      "title": "第一百七十章 Lattès 观测的解析谱压力与累积量生成函数"
+    },
+    {
+      "id": "lattes-moderate-deviation-local-large-deviation",
+      "file": "171_lattes_moderate_deviation_local_large_deviation.md",
+      "title": "第一百七十一章 Lattès 轨道的中偏差原理与小斜率大偏差率"
+    },
+    {
+      "id": "lattes-global-weighted-transfer-spectral-gap",
+      "file": "172_lattes_global_weighted_transfer_spectral_gap.md",
+      "title": "第一百七十二章 Lattès 全实参数加权转移的正本征函数与耦合谱隙"
+    },
+    {
+      "id": "lattes-global-pressure-large-deviations",
+      "file": "173_lattes_global_pressure_large_deviations.md",
+      "title": "第一百七十三章 Lattès 全局实压力、严格曲率与完整轨道大偏差"
+    },
+    {
+      "id": "lattes-twisted-transfer-nonlattice-spectral-gap",
+      "file": "174_lattes_twisted_transfer_nonlattice_spectral_gap.md",
+      "title": "第一百七十四章 Lattès 振荡加权转移的单位圆谱与非格点判据"
+    },
+    {
+      "id": "lattes-local-limit-and-precise-tilted-deviation",
+      "file": "175_lattes_local_limit_and_precise_tilted_deviation.md",
+      "title": "第一百七十五章 Lattès 非格点局部极限与精确指数倾斜偏差"
+    },
+    {
+      "id": "lattes-vector-pressure-covariance-degenerate-directions",
+      "file": "176_lattes_vector_pressure_covariance_degenerate_directions.md",
+      "title": "第一百七十六章 Lattès 多观测压力、协方差矩阵及固有退化方向"
+    },
+    {
+      "id": "lattes-vector-large-deviation-convex-domain",
+      "file": "177_lattes_vector_large_deviation_convex_domain.md",
+      "title": "第一百七十七章 Lattès 向量轨道大偏差的凸定义域、边界与退化空间"
+    },
+    {
+      "id": "lattes-rotation-set-rate-domain-periodic-closing",
+      "file": "178_lattes_rotation_set_rate_domain_periodic_closing.md",
+      "title": "第一百七十八章 Lattès 旋转向量集、有限速率定义域与周期闭合"
+    },
+    {
+      "id": "lattes-periodic-pressure-exposed-face-zero-temperature",
+      "file": "179_lattes_periodic_pressure_exposed_face_zero_temperature.md",
+      "title": "第一百七十九章 Lattès 周期轨道压力、暴露面与大倾斜选择"
+    },
+    {
+      "id": "lattes-uniform-finite-pressure-periodic-deviation-counts",
+      "file": "180_lattes_uniform_finite_pressure_periodic_deviation_counts.md",
+      "title": "第一百八十章 Lattès 有限长度统一压力误差与周期点偏差计数"
+    },
+    {
+      "id": "lattes-joint-large-tilt-long-orbit-exposed-face-selection",
+      "file": "181_lattes_joint_large_tilt_long_orbit_exposed_face_selection.md",
+      "title": "第一百八十一章 Lattès 同时大倾斜与长轨道极限的暴露面选择"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

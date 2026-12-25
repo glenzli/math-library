@@ -29,6 +29,14 @@
 21. [带原子的上尾均值与两类稳定性界](21_atom_aware_upper_tail_means_and_stability_bounds.md)
 22. [次序统计量容忍区间与原子](22_order_statistic_tolerance_intervals_and_atoms.md)
 23. [同时容忍窗口与间隔筛选](23_simultaneous_tolerance_windows_and_spacing_selection.md)
+24. [第二十四章　让每个坐标都把各段走一遍，为什么不一定总比独立抽样好](24_latin_hypercube_pair_covariance_and_exact_variance.md)
+25. [第二十五章　分段越来越细以后，多元积分的剩余误差来自哪一部分](25_latin_hypercube_main_effects_and_asymptotic_variance.md)
+26. [第二十六章　只测几个位置时，怎样给函数积分一个可检验的误差](26_kernel_quadrature_rkhs_error_and_gaussian_conditioning.md)
+27. [第二十七章　布朗桥给出一把尺子：等距取点到底有多准](27_brownian_bridge_trapezoid_error_and_minimax_meshes.md)
+28. [第二十八章　给分布一点移动自由，最坏的平均损失怎样计算](28_transport_budgets_and_worst_case_expectations.md)
+29. [第二十九章　最坏的超限概率，由离边界最近的概率质量决定](29_worst_event_probability_by_transport_distances.md)
+30. [第三十章　知道每一段等待的分布，仍然不知道总等待的分布](30_fixed_marginals_sharp_sum_bounds_by_nested_matching.md)
+31. [第三十一章　总量分位数如何反演，为什么最坏值有时只能逼近](31_marginal_sum_quantile_inversion_and_continuous_nonattainment.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +57,11 @@
 第二十章将有限概率网和广义逆耦合用于任意分布的统一置信带、分位数区间与局部斜率误差；第二十一章用阈值凸优化解释原子上尾均值，给出分布函数带和一次耦合误差的稳定性。
 
 第二十二章用均匀间隔与广义逆推导固定秩容忍区间的精确及保守内容保证；第二十三章校准数据依赖窗口选择，并计算均匀最小间隔的精确分布。
+
+第二十四章从拉丁超立方两行条件平均推导投影协方差与交互反例。第二十五章证明固定维数下一阶方差恰等主效应剥离后的能量，并给平滑加性函数的三次方差速率。
+
+第二十六章对核积分分别给出确定函数的最坏误差证书和高斯后验方差，并处理噪声与新增观测。第二十七章从布朗桥独立区间残差和平方导数范数推导等距梯形求积的精确误差，证明无噪确定性自适应求点也不能改善最坏界。
+
+第二十八章用紧凸代价损失图证明 Wasserstein 预算下的最坏期望与价格对偶；第二十九章把闭事件最坏概率化成可拆质量的排序问题，并区分开事件上确界与是否达到。
+
+第三十章借嵌套邻列与最大流证明两个固定边缘之和的有限锐界；第三十一章给出可达的分位反演、连续反例及有限网格误差。

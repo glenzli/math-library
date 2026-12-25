@@ -109,6 +109,36 @@
       "title": "第十九章　周期点晶格的单调谱带与积分态密度"
     },
     {
+      "id": "lattice-green-function-and-single-defect-bound-state",
+      "file": "20_lattice_green_function_and_single_defect_bound_state.md",
+      "title": "第二十章　周期链只改一个点，为什么会多出一个局域振型"
+    },
+    {
+      "id": "two-lattice-defects-parity-threshold-and-splitting",
+      "file": "21_two_lattice_defects_parity_threshold_and_splitting.md",
+      "title": "第二十一章　两个缺陷靠得太近时，为什么可能只剩一个束缚态"
+    },
+    {
+      "id": "side-coupled-impurity-and-fano-transmission-zero",
+      "file": "22_side_coupled_impurity_and_fano_transmission_zero.md",
+      "title": "第二十二章　主链没有断，为什么接上一个旁支就能让透射归零"
+    },
+    {
+      "id": "multi-mode-side-graph-dark-states-and-perfect-transmission",
+      "file": "23_multi_mode_side_graph_dark_states_and_perfect_transmission.md",
+      "title": "第二十三章　两个旁支之间为什么反而能全通过，暗态又藏在哪里"
+    },
+    {
+      "id": "random-lattice-transfer-and-exponential-transmission",
+      "file": "24_random_lattice_transfer_growth_and_exponential_transmission.md",
+      "title": "第二十四章　每个格点只散射一点，为什么一条随机链会几乎不透射"
+    },
+    {
+      "id": "random-dimer-resonance-and-transparency",
+      "file": "25_random_dimer_resonance_and_exact_finite_transparency.md",
+      "title": "第二十五章　只把无序格点两两绑在一起，为什么会出现一个全透射的能量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

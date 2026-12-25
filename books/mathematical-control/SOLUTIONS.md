@@ -904,3 +904,262 @@ $$
 分母非零，因为齐次闭环 Hurwitz 时平衡线性方程可逆；也可直接由其行列式 $a_c(1+k_c)+b_c$ 验证。非零 $r$ 因而不可能零误差。若允许单独读入参考，取 $u=r$（或 $u=r-k_0(x-r)$ 且 $1+k_0>0$），则 $\dot e=-(1+k_0)e$（第一种对应 $k_0=0$）且不需要积分状态。这并不属于命题 18.4 只读误差的结构。
 
 </div>
+
+## 第十九章
+
+[回到本章习题](19_sinusoidal_temperature_reference_and_resonant_internal_model.md#习题)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+有 $G(i)=(1-i)/2$，取 $h=(1/2,-1/2)^\mathsf T$，两个新增根的导数均为 $-|G(i)|^2/2=-1/4$。把 (19.2) 乘上 $s+1$ 得完整特征多项式
+$$
+ (s+1)(s^2+1)+\epsilon(s-1)/2
+ =s^3+s^2+(1+\epsilon/2)s+1-\epsilon/2 .
+$$
+也可直接对三维齐次矩阵取行列式，因此乘法没有给这个多项式添额外特征值。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+把 $h$ 变号会把两根的导数一起从 $-1/4$ 改为 $+1/4$。在零增益时这对共轭根的实部均为零，所以取充分小的正 $\epsilon$ 时它们都进入右半平面。这里不仅失去了上一题的证书，还确实失稳。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+无论热负荷是加在状态还是读数上，稳定闭环对同频强迫都产生一个唯一的同频稳态。此时 $\widehat e=-C\widehat x-\widehat d_y$，且 $(i\omega I-S)\widehat z=g\widehat e$。左乘 $(1,i)$ 后得到 $0=\widehat e$。所以模型中的测量误差趋于零；存在读数偏置时，不能由此断言真实温度同样没有偏差。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+分母在 $\pm i\omega$ 都不为零，但分子在两处均为零。式 (19.2) 的无增益部分 $s^2+\omega^2$ 和有增益部分在这两点都为零，因而无论取何种 $\epsilon,h$，该对虚轴特征值都留下。原模型的极点安稳并不保证输入对每个频率的输出有效。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+由于 $\nu>0$ 且 $\nu\ne\omega$，可解出 $\widehat z=(i\nu I-S)^{-1}g\widehat e$。代入 $\widehat y=\epsilon G(i\nu)h^\mathsf T\widehat z$ 及 $\widehat e=\widehat r-\widehat y$，对非零参考得到
+$$
+    \frac{\widehat e}{\widehat r}
+    =\left[1+\epsilon G(i\nu)h^\mathsf T(i\nu I-S)^{-1}g\right]^{-1}.
+$$
+分母有限，而且若为零，则消去状态后的齐次方程给出闭环在 $i\nu$ 有特征值，与稳定矛盾。这一比值不为零，不是共振节点上的消去现象。
+
+</div>
+
+## 第二十章
+
+[回到本章习题](20_finitely_many_input_frequencies_and_internal_model_dimension.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+$G(0)=1/2$、$G(i)=(2-i)/5$、$G(2i)=(1-i)/4$。故三个块按常值、频率一、频率二排列是 $1/2$、$(2/5,-1/5)$、$(1/4,-1/4)$。常值特征值的导数为 $-(1/2)^2=-1/4$，另两对特征值的实部变化率是 $-1/10$ 与 $-1/16$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+令 $\ell=(1,i,-1,-i)$。两个局部行各自都是 $i\omega$ 的左特征行，而 $\ell g=1-1=0$。于是 $(0,\ell)M=(-\ell gC,\ell S)=(0,i\omega\ell)$，与控制器输出的反馈权重无关。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+非零频率需要三对共轭特征值，零频率还需要一个零特征值，所以任何满足题意的实控制器至少七维。如果频率二的分量出现两次，这两项的复幅相相加仍是频率二的一项，参考函数的集合没有变，因此不需要提高下界。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+只取频率 $\omega_2$ 的非零参考，外扰置零。若闭环稳定并实现零误差，在同频稳态必有 $\widehat r=\widehat y=G(i\omega_2)H\widehat z=0$，矛盾。别的模态怎样选择并不改变这个等式，因为线性定常模型对单频强迫的稳态不混合频率。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+代 $s=i\eta$ 到上一章的多项式，实虚部分别给出
+$$
+   \eta^2=1-\epsilon/2,\qquad \eta(1+\epsilon/2-\eta^2)=0 .
+$$
+对 $0<\epsilon<2$，第一式迫使 $\eta\ne0$。两式一起要求 $\epsilon=0$，矛盾。根连续；充分小的正增益已经严格稳定，在此区间内又无穿越虚轴，故整个区间内都稳定。$\epsilon=2$ 时有零根；$\epsilon>2$ 时常数项为负，而多项式沿正实轴最终为正，因此有正实根，不稳定。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1　解。** 形式相乘得 $T(s)=1/(s+a)$。但单位阶跃给实际输入的变换
+$$
+ \frac{U(s)}s=\frac{s+a}{s(s-z)}
+ =-\frac{a}{z}\frac1s+\left(1+\frac a z\right)\frac1{s-z}.
+$$
+于是 $u(t)=-a/z+(1+a/z)e^{zt}$ 在 $t\ge0$ 发散。输出的稳定极点掩盖了内部输入的不稳定；(21.1) 的证明要求 $U$ 在 $z$ 解析，恰好排除了这一做法。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2　解。** 当 $s$ 大时 $T(s)=a^3/(z^2s)+O(s^{-2})$，系数是连续冲激响应在 $0^+$ 的值，也就是阶跃输出初始斜率。可直接核对：$T(s)$ 中二次项与 $(s+a)^{-3}$ 相乘时产生系数 $a^3/z^2$ 的 $(s+a)^{-1}$ 项，其他项的冲激响应在零点为零。因此 $y'(0^+)=a^3/z^2>0$，正向起步。最终值 $T(0)=1$，且 $T(z)=0$；由 (21.1) 指数平均仍为零，须有负段。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3　解。** 每个零点都给 $\int_0^\infty e^{-z_jt}y(t)dt=0$。由第一个可知必有负值，正值又因最终为正而存在。若没有“较早的正值、较晚的负值”，取一个分界 $c$，使全部负值位于其左、全部正值位于其右。令 $d=z_2-z_1>0$，由两条积分等式得到
+$$
+ 0=\int_0^\infty e^{-z_1t}(e^{-dt}-e^{-dc})y(t)\,dt .
+$$
+括号在 $c$ 左正右负，因此整个被积函数非正，在 $c$ 右的正尾段还严格为负。矛盾，所以某个负值之前必须也有一个正值。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4　解。** 联合 $M\ge m\ge b/(e^{zt_s}-1)$，可得 $e^{zt_s}\ge1+b/M$，于是 $t_s\ge z^{-1}\log(1+b/M)$。在给定参数下，$1+b/M=20$，从而 $t_s\ge2\log20\approx5.9915$，时间单位随 $z$ 的单位而定。这是必要的最早时间，不等于达到该时间已可实现。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5　解。** 从 (21.3) 得
+$$
+ y_a'(t)=\frac{a^2}{z}e^{-at}\big[(a+z)t-1\big].
+$$
+导数先负后正，唯一最低点为 $t_*=(a+z)^{-1}$，代回得 $y_{\min}=1-(1+a/z)e^{-a/(a+z)}$。固定 $z$ 并增大 $a$，$t_*$ 严格减小。令 $x=a/z$，则反向深度 $m=(1+x)e^{-x/(1+x)}-1$ 的导数是 $e^{-x/(1+x)}x/(1+x)>0$，反向更深。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1　解。** 对复参考 $e^{i\omega t}$，第一条逆公式积分为
+$$
+ \int_0^\infty e^{-z\theta}(a+i\omega)e^{i\omega(t+\theta)}\,d\theta
+ =\frac{a+i\omega}{z-i\omega}e^{i\omega t}.
+$$
+取实部给余弦参考的命令，振幅为 $\sqrt{(a^2+\omega^2)/(z^2+\omega^2)}$。若预先约定参考一定是这条正弦，未来可由模型外推，不必重新读取；但一般有界参考允许过去相同而未来不同，正弦例子不能改变这一更大参考类的最坏情况。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2　解。** 对 $t<0$，未来参考从 $\theta=-t$ 起才为一，故 $u_*=(a+z)e^{zt}/z$。对 $t>0$，无求导公式给 $u_*=-1+(a+z)/z=a/z$。令 $K(t)=\int_0^\infty e^{-a\theta}u_*(t-\theta)\,d\theta$。在 $t<0$，$K=e^{zt}/z$，所以 $-u_*+(a+z)K=0$。在 $t>0$，按 $\theta=t$ 分段得
+$$
+ K(t)=\frac{1-e^{-at}}{z}+\frac{e^{-at}}{z}=\frac1z ,
+$$
+故 $-u_*+(a+z)K=1$。阶跃以前对象输入已有指数预作用，但两项在输出上恰好抵消。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3　解。** 常值参考的有界逆是 $u_*=(a/z)C$。直接截断无求导公式得到
+$$
+ u_P=\left[\frac a z-\frac{a+z}{z}e^{-zP}\right]C,\qquad
+ V_P=\frac a z(1-e^{-zP})C .
+$$
+通过直流增益 $G(0)=z/a$ 后，直接截断的输出误差为 $-[(a+z)/a]e^{-zP}C$，加终端值的输出误差为 $-e^{-zP}C$。在这条参考上，后者的输出误差绝对值更小；结论并不否定截断公式在一般参考类上的输入极小极大性质。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4　解。** (22.4) 给 $\|y_P-r\|_\infty=e^{-zP}\|r\|_\infty$，因为整轴上的平移不改变上确界。参考类包含常值 $R$，所以最坏误差确为 $R e^{-zP}$。要求它不超过 $\eta$ 等价于 $P\ge z^{-1}\log(R/\eta)$。这对 (22.3) 的输出误差是确切阈值。输入重建误差则是相对于 $u_*$ 来量，单位和算子都不同，见 (22.2)。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5　解。** 取 $r_1$ 恒零，$r_2$ 为支撑在 $(t+P+1,t+P+2)$ 内的一段光滑非负凸起，非恒零，且其幅度不超过 $R$。直到 $t+P$，两参考完全相同；但 (22.1) 给 $u_{*,1}(t)=0$，给 $u_{*,2}(t)=(a+z)\int_0^\infty e^{-z\theta}r_2(t+\theta)d\theta>0$。因此任何只知共同可见数据的规则，至少无法精确匹配其中一条。令 $P=0$ 就得到纯因果的情形。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 令 $g(t)=\tfrac12\log(a^2+t^2)$。对有限 $R$，$b$ 从 $0$ 变到固定值造成的积分差为
+$$
+ \int_0^b [g(R+u)-g(R-u)]\,du.
+$$
+在有界 $u$ 区间上，两个端点与 $R$ 的差有界，且 $g'=O(1/R)$，所以积分差趋零。单个非实根的分子移位后，比值对数在 $\omega\to+\infty$ 可以有 $-b/\omega$ 的项，不能把它当成正半轴绝对可积；负半轴恰好抵消这部分。实系数传递函数的共轭根成对出现，处理完整 $\log|S|$ 后既偶对称又有 $O(\omega^{-2})$ 衰减，才可将整条实轴的积分除以二。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 每个因子在无穷远写成 $s(1-z_j/s)$ 或 $s(1-p_j/s)$，乘积分别给 $1-\sum z_j/s$ 与 $1-\sum p_j/s$ 的首项，取比即 $c_\infty=\sum p_j-\sum z_j$。对于 $L=2/(s+3)$，$S=(s+3)/(s+5)$、$c_\infty=-2$，且没有右半平面零点，所以积分为 $-\pi$。全频率 $|S(i\omega)|^2=(\omega^2+9)/(\omega^2+25)<1$，在无穷远才趋于一。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 模平方的分母减分子为 $6(8-2\omega^2)$，唯一正交点为 $\omega=2$。低于 $2$ 时分母大于分子，故 $|S|<1$；高于 $2$ 时反之。$S$ 的零点均为 $-1$，两个稳定极点为 $-1\pm i\sqrt6$，都没有右半平面零点，且两根和相同使 $c_\infty=0$，所以对数积分为零。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $S=(s-1)(s+3)/(s+1)^2$。零点的绝对实部和为 $1+3=4$，极点的为 $1+1=2$，用公式得到半轴积分 $\pi(4-2)/2=\pi$。$S$ 的极点可以判断这个从输出扰动到输出的传递函数稳定；若原有互联还存在未体现在该传递函数中的内部状态，仅由 $S$ 不能判断它们是否都稳定。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 总积分为 $\pi p$，低频部分至多为 $\omega_0\log\epsilon$，所以
+$$
+ \int_{\omega_0}^\infty\log|S(i\omega)|\,d\omega
+                    \ge\pi p+\omega_0\log(1/\epsilon).
+$$
+这是普通面积下界，不给上方积分区间的有效宽度。只考虑这一个约束，较大的面积可以由较小的高度乘较宽的频带提供；因此不能单凭它得到大于一的统一峰值下界，还需额外的形状、频宽或插值限制。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 写 $p=u+iv,s=x+iy$，$u>0$。则
+$$
+ |s+\bar p|^2-|s-p|^2=(x+u)^2+(y-v)^2-(x-u)^2-(y-v)^2=4xu.
+$$
+在 $x=0$ 刚好为零，故边界模相同；$x>0$ 时严格为正，所以 $|b_p|<1$。每个因子的零点正好除去 $S$ 的一个右半平面零点；虚轴上模不变。去掉因子后 $\log|S_{\rm out}|$ 在开半平面内没有对数奇点，且延伸到边界有界，所以可以使用 Poisson 表示。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** $|B(x)|=|(x-3x)/(x+3x)|=1/2$，所以 $G_x=\log2$。频带止于 $x$，其权重为 $\theta=(2/\pi)\arctan1=1/2$。由 (24.3)，$M_s\ge\exp[2\log2+\log3]=12$。若不再有这颗右半平面零点且没有别的，$B=1$，原来约束中的 $G_x$ 变为零。同一公式则给 $M_s\ge3$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 用 $w_x$ 在保护频段的积分重新定义
+$$
+ \theta=\frac2\pi\left[\arctan(\omega_2/x)-\arctan(\omega_1/x)\right].
+$$
+在频段中仍有 $\log|S|\le\log\epsilon$，其外（此时有低频和高频两部分）总权重仍为 $1-\theta$，对数至多 $\log M_s$。于是仍有 $G_x\le\theta\log\epsilon+(1-\theta)\log M_s$，峰值公式结构不变，只替换频带权重。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 有 $B(x)=(x-p)/(x+p)$、$S_{\rm out}(x)=(x+p)/(x+b)$，所以加权积分为 $\log[(x+p)/(x+b)]$。亦可观察边界上 $|i\omega-p|=|i\omega+p|$，积分无法区别处在边界两侧的这对镜像根。内部的 $\log|S(x)|=\log[|x-p|/(x+b)]$ 还含 $\log|B(x)|<0$，故不等于加权积分。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 权重为
+$$
+  \frac1\pi\left[
+      \arctan\frac{W-y}{x}+\arctan\frac{W+y}{x}\right].
+$$
+它关于 $y$ 偶对称。在 $y>0$，对第一项求导为 $-x/[x^2+(W-y)^2]$，第二项为 $x/[x^2+(W+y)^2]$；前者绝对值更大，所以和严格下降。该权重在 $y=0$ 最大。若插值点不在实轴，移除核中的 $y$ 就会把权重错放到以零为中心的频带，进而把其他频段的抑制误算为与该插值条件最相关。
+
+</div>

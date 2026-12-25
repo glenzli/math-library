@@ -37,6 +37,8 @@
 26. [山路形变与 Palais–Smale 紧性](26_mountain_pass_deformation_and_palais_smale.md)
 27. [梯度不等式与连续有限长度](27_gradient_inequality_continuous_finite_length_and_rates.md)
 28. [充分下降及相对误差的离散有限长度](28_descent_relative_error_and_discrete_gradient_inequality.md)
+29. [线性约束只差一点时，离可行集合真的只有一点吗](29_polyhedral_hoffman_error_bounds_from_active_cones.md)
+30. [可行性残差能罚到完全可行，平坦的最优解集也能线性收敛](30_exact_penalties_and_quadratic_growth_in_polyhedral_least_squares.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -63,3 +65,5 @@
 第二十五章以闭的下降集合证明 Ekeland 原理，区分近极小、近驻点和完备性；第二十六章以能量带形变构造山路近临界点，再单独处理 Palais–Smale 紧性。
 
 第二十七章以幂次梯度不等式控制梯度流有限长度及三类时间速率；第二十八章结合充分下降与相对误差证明离散迭代有限长度、驻点收敛和能量及位置速率。
+
+第二十九章由活跃法向锥给多面体 Hoffman 距离界；第三十章推导精确罚、非严格凸最小二乘的解集二次增长及近端几何收敛。

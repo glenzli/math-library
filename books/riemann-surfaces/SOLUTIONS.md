@@ -2341,3 +2341,195 @@ $$
 **51.5 解。** (51.8) 给 $2g-2=168/42=4$，故 $g=3$。三处圆锥点阶数为二、三、七，原像数分别 $168/2=84$、$168/3=56$、$168/7=24$。总分歧贡献为 $84(2-1)+56(3-1)+24(7-1)=340$。Riemann–Hurwitz 得 $2g-2=-2\cdot168+340=4$，一致。这些数值只是给定无挠子群指数的必要结果；还需另证其存在，若要获得阶 $168$ 的自同构群作用还须子群正规。
 
 </div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 共同映射次数整除 $\gcd(3,5)=1$，所以为一。由 (52.5)，$g(X)\le(3-1)(5-1)=8$，不需要另外假设两函数独立。若像光滑则达到此双次数的算术亏格。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 双次数 $(4,3)$ 的除子类为 $4F_1+3F_2$，故第一投影次数三、第二投影次数四。算术亏格 $(4-1)(3-1)=6$；普通结点各有正规化差额一，所以正规化亏格 $6-2=4$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** $p=3$，$(p-1)(p-2)=2$，题给亏格六大于二，已有次数三函数，因此由 (52.6) 最小映射次数为三。又 $6>(3-1)^2=4$，两三次函数的共同映射次数不能为一，只能为三，像正规化的两个投影均次数一，所以二者仅差 Möbius 变换。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** $g/f=z^3$，同时两者均为 $z^3$ 的幂，故 $\mathbb C(f,g)=\mathbb C(z^3)$。共同映射次数 $[\mathbb C(z):\mathbb C(z^3)]=3$，像正规化上的两个投影分别为 $w^2,w^3$，次数二和三。原次数六和九有公因数三，并非互素，不能直接使用 $e=1$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** 素数五，有 $17>(5-1)(5-2)=12$，故已有五次映射的曲面最小映射次数为五。且 $17>(5-1)^2=16$，由推论 52.2 所有五次映射仅差目标 Möbius 变换。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** $m=5,n=3$ 互素，$g=(5-1)(3-1)/2=4$，在唯一无穷远 $x,y$ 的极点阶为三、五。半群为 $\langle3,5\rangle$，最大缺口 $15-5-3=7$；在小于或等于七的正整数中，三、五、六在半群内，故缺口为 $1,2,4,7$，共有四个，核对亏格。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 要求 $3i+5j\le8,\ 0\le j<3$。$j=0$ 时 $i=0,1,2$，$j=1$ 时 $i=0,1$，$j=2$ 时无解。故基为 $1,x,x^2,y,xy$，维数五。因 $8>2g-2=6$，Riemann–Roch 的特殊项为零，维数 $8+1-4=5$，相符。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** $\omega_0=dx/y^2$，零阶六；允许乘的单项式满足 $3i+5j\le6,\ 0\le j<3$，即 $1,x,x^2,y$。因其极点阶分别为 $0,3,6,5$，对应微分基为 $\omega_0,x\omega_0,x^2\omega_0,y\omega_0$，在无穷远的零阶分别为 $6,3,0,1$，共四条，与 $g=4$ 一致。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** $m=11,n=5$，亏格 $(11-1)(5-1)/2=20$。因 $n=5$ 素数且 $m=11\ge2n-2=8$，由 (53.11) 最小映射次数为五。更有 $m\ge2n=10$ 或直接 $20>(5-1)^2$，所有五次映射都只与 $x$ 相差一个目标 Möbius 变换。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** $x-a$ 在上方的阶为五，$y$ 的阶为一，故 $r_2(x)y^2$ 的总阶为 $5(-1)+2=-3$，存在三阶极点。若原函数在所有有限点全纯，其角色投影 (53.5) 由有限次自同构作用与线性组合得到，同样在所有有限点全纯；该投影恰等于 $r_2(x)y^2$，与负阶矛盾。因此不能靠其它角色项抵消来允许这一分式系数。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** $m\in\mathbb Z^g$ 时每项乘 $e^{2\pi in^Tm}=1$，故 $\theta(z+m)=\theta(z)$。对 $z+\Omega l$，指数 $\pi i n^T\Omega n+2\pi i n^Tz+2\pi i n^T\Omega l$ 等于 $\pi i(n+l)^T\Omega(n+l)+2\pi i(n+l)^Tz-\pi i l^T\Omega l-2\pi i l^Tz$。重标得到第二式；加整数平移不改变它，所以 $m+\Omega l$ 的因子为 $e^{-\pi i l^T\Omega l-2\pi i l^Tz}$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 每个指数项对 $z_1,z_2$ 各求导给乘子 $(2\pi in_1)(2\pi in_2)=-4\pi^2 n_1n_2$。独立对称坐标 $\Omega_{12}$ 在 $n^T\Omega n$ 中的系数为 $2n_1n_2$，两处矩阵条目同时变化，故偏导乘子 $2\pi i n_1n_2$；再乘 $2\pi i$ 恰等于 $-4\pi^2n_1n_2$。对角项没有这个双计数，所以对应系数不同。紧集正常收敛保证可以逐项求导。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** $Y=b$，写 $z=x+iy$，由 $dz\wedge d\bar z=-2i\,dx\wedge dy$，(54.5) 给 $\omega_L=(1/b)\,dx\wedge dy$。基本矩形取 $0\le x<1,\ 0\le y<b$，积分为 $(1/b)\cdot1\cdot b=1$。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 代入 $z=(1+\tau)/2$ 得 $\sum_{n\in\mathbb Z}(-1)^n e^{\pi i\tau(n^2+n)}$。重标 $n\mapsto-n-1$ 后指数不变、符号翻转，故和为零。取 $q=\theta'/\theta$，准周期性给 $q(z+1)=q(z)$ 和 $q(z+\tau)=q(z)-2\pi i$。平行四边形水平对边贡献 $\int_0^1(q(z+s)-q(z+\tau+s))ds=2\pi i$，另两边因整数周期抵消，故辐角计数为一。已知一个零点，因而它在环面上是唯一零点并为单根。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 写 $\omega=du_1\wedge dv_1+du_2\wedge dv_2$，每个简单二形式的平方零，两个交叉项因偶数度可交换，故 $\omega^2=2\,du_1\wedge dv_1\wedge du_2\wedge dv_2$，在格基本域积分为二。整数交替型矩阵 $\begin{pmatrix}0&I_2\\-I_2&0\end{pmatrix}$ 的平方为 $-I_4$，也可以把基重新按每个 $(u_j,v_j)$ 成对排列得到两个行列式一的标准二阶交替块，所以行列式一。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 将任意频率写为 $n=a+3l$，$a\in\{0,1,2\}$，由 (55.3) 给 $c_{a+3l}=\exp(3\pi i l^2\tau+2\pi i a\tau l)c_a$。故只需这三个基础系数。取 $a=1,l=1$，$c_4=e^{5\pi i\tau}c_1$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** $\zeta=-1$，由 (55.7) 得 $T_1=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$，$S_1=\begin{pmatrix}0&1\\1&0\end{pmatrix}$。二者乘积依次为 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ 和 $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，互为相反，故 $T_1S_1=-S_1T_1$，且二者各自平方为单位矩阵。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** $\zeta=e^{2\pi i/3}$，(55.9) 的作用乘子为 $\frac19\sum_{b_1,b_2=0}^2\zeta^{(a_1-1)b_1+(a_2-2)b_2}$。两项求和相互分解，每一项在相应差值模三为零时等于三，否则为零，故仅当 $a=(1,2)$ 时乘子一。它的像恰是 $\mathbb C\theta_{(1,2),3}$，核是其余八个基方向，是秩一投影。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** $k^g=2^2=4$。$2kY=\operatorname{diag}(4,16)$，行列式 $64$，由 (55.11) 平方范数均为 $1/\sqrt{64}=1/8$。故范数 $1/\sqrt8$，每个截面乘 $\sqrt8=2\sqrt2$ 即得归一基。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 若 $B$ 与所有 $T_i$ 交换，则它与 (55.9) 的每个 $P_a$ 交换，因而保持一维像 $\mathbb C\theta_{a,k}$，写 $B\theta_{a,k}=c_a\theta_{a,k}$。又与 $S_j$ 交换给 $c_{a+e_j}=c_a$；所有指标由 $e_j$ 的加法贯通，故所有 $c_a$ 相同。即 $B$ 为同一复标量乘单位算子。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1 解。** 若 $m,n$ 同奇偶，则 $m+n,m-n$ 都为偶数，所以 $p=(m+n)/2,q=(m-n)/2$ 都在 $\mathbb Z$；若异奇偶，则二者都是半整数 $\mathbb Z+1/2$。反之对两个整数 $p,q$，$m=p+q,n=p-q$ 均为整数且同奇偶；若两个都是半整数，$m,n$ 仍为整数而异奇偶。这两类不交，恰覆盖原始二维格点集合。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2 解。** 令 $w=0$ 得 $\theta(z)^2=\sum_\epsilon\Theta_\epsilon(z)\Theta_\epsilon(0)$。令 $w=z$ 得 $\theta(2z)\theta(0)=\sum_\epsilon\Theta_\epsilon(z)^2$。一般矩阵 $\Omega$ 所定义的高维 Theta 零除子可能包含原点，因而不能假定 $\theta(0)\ne0$。若它为零，第二式仍为正确恒等式，右侧也恒为零，但无法由该式除法得倍角函数。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3 解。** 令 $q=f'/f$。对于一维 $k$ 层非零截面，(55.1) 给 $q(z+1)=q(z)$，$q(z+\tau)=q(z)-2\pi ik$。选不遇零点的基本平行四边形，左右对边积分相消，上下对边相差 $2\pi ik$。辐角原理给 $\oint q\,dz/(2\pi i)=k$，所以零点计重数恰为 $k$，且截面整函数没有极点。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4 解。** 非二挠点 $z$ 与 $-z$ 不同而同像，次数二迫使各占一重，故不分歧。若为二挠点，在局部坐标 $\xi$ 中反演是 $\xi\mapsto-\xi$，故目标局部坐标的拉回是偶函数，首次非零项至少二阶；映射次数二迫使恰二阶，分歧指数二。四个二挠点为原点、两个半周期及其和。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5 解。** 分块二层坐标按 (56.5) 为两个各自二层坐标的 Segre 乘积。Segre 射影坐标决定两个射影因子：非零秩一张量的两个线因子唯一。第一个因子为二挠点，其反演纤维只有自身；第二个因子不是二挠点，有两个不同的相反点。因此全部纤维恰有 $1\cdot2=2$ 个不同点。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**57.1 解。** 各 $q_j=(\partial_{z_j}R)/R$ 整且准周期常因子在求对数导数后抵消，故双周期，下降为紧复环面上的全纯函数而为常数。因而 $R(z)=C e^{b^Tz}$；实周期令 $b=2\pi in$ 且 $n$ 整数。虚周期给 $\exp(2\pi il^T(\Omega n+a))=1$ 对所有整数 $l$，所以 $\Omega n+a\in\mathbb Z^g$，即 $a\in\Lambda$。正定虚部使格的实基 $e_j,\Omega e_j$ 实线性无关并形成离散满秩格，保证商为紧复环面。这是应用紧性全纯常值的基础。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**57.2 解。** 将 $y=0$ 代入 (57.4)，得 $(\mathcal D-z)+(\mathcal D+z)=2\mathcal D$。左侧每个平移仍不可约且约化，右侧仅有不可约成分 $\mathcal D$，故 $\mathcal D-z=\mathcal D$。稳定子命题迫使 $z=0$ 于商环面。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**57.3 解。** 三个因子相乘的虚周期因子为 $\exp[-3\pi il^T\Omega l-6\pi il^Tz-2\pi il^T(a+b+c)]$。要使这个原样整函数满足标准 $L^3$ 的准周期式，附加因子必须对任意 $l\in\mathbb Z^g$ 等于一，即 $a+b+c\in\mathbb Z^g$（逐个取标准基）。第五十七章取 $c=-a-b$ 是最直接的方式；若允许另乘全纯指数或改变标架，则可重新考虑格平移，但不在本题原样整函数的要求内。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**57.4 解。** $\mathcal D-x$ 和 $\mathcal D-y$ 是不同的不可约约化除子；若相等稳定子命题给 $x=y$。因而前者支撑非后者的子集（同维不可约解析集合包含只能相等），选 $a$ 属于前者但不属于后者，即满足所需第一个因子条件。随后 $y+b$ 或 $y-a-b$ 落入 $\mathcal D$ 的禁集是两个真解析子集，有限并集不能覆盖环面，故可选择 $b$ 在其外。所得三层截面在 $x$ 为零而在 $y$ 非零。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**57.5 解。** 令 $q=(1+\tau)/2$ 是一维第一层 Theta 的唯一单根点，取 $a=q-x$ 的某个提升。则首个因子 $\theta(z+a)$ 在 $x$ 具有单零点。再令 $b$ 避开两个条件 $x+b=q$、$x-a-b=q$（模格），只排除有限个点；其余因子在 $x$ 非零。乘积在 $x$ 的零阶恰一，导数非零。再除以任一个在 $x$ 非零的三层截面，得到射影局部坐标中的非零导数，故切向量可分离。
+
+</div>

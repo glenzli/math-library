@@ -34,6 +34,8 @@
 26. [加热后，什么时候能看出远端是恒温还是绝热](26_finite_heat_chain_boundaries_and_diffusive_crossover.md)
 27. [无限格热核与统一局部极限](27_lattice_heat_kernel_fourier_local_limit.md)
 28. [格点复返与质量 Green 渐近](28_lattice_recurrence_and_massive_green_asymptotics.md)
+29. [只在原点放一个热汇，怎样求整个格上的剩余质量](29_single_site_heat_sink_and_survival_resolvent.md)
+30. [同样会被完全吸收，为什么一维和二维要等不同长的时间](30_recurrent_heat_sink_tauberian_survival_asymptotics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -56,3 +58,5 @@
 第二十五章计算半无限热链的平方根导纳和正谱阶跃尾；第二十六章比较固定与绝热远端的长链响应、静态极限及扩散时间尺度。
 
 第二十七章从 Poisson 跳跃及 Fourier 积分严格推导无限整格热核的统一局部极限；第二十八章用访问次数几何律判断复返，并推导质量 Green 值的维数依赖渐近。
+
+第二十九章求单点热汇的秩一剩余量变换；第三十章用单调密度逆向结论，给出一维、二维剩余质量的不同长尾及常数。

@@ -2109,3 +2109,195 @@ $$
 **50.5 解。** $H^{-1/2}$ 可逆，故 $\operatorname{rank}W=\operatorname{rank}R=4$，正规形恰有两个非零二维块。令 $c=w(T)\det H>0$、$u=r_1^2>0,v=r_2^2>0$，则 $P_G(t)=c(1+ut)(1+vt)$。三个系数分别 $a_0=c,a_1=c(u+v),a_2=cuv$，均正，后续次数为零。因此三种亏格零、一、二都实现，亏格三不实现。并有 $a_1^2-4a_0a_2=c^2(u-v)^2\ge0$，即对应次数二的归一化 Newton 不等式。
 
 </div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** $(G^A)^{A^c}=G^{A\triangle A^c}=G^E=G^*$。而 $(G^A)^*= (G^A)^E=G^{A\triangle E}=G^{A^c}$，所以二者是完整几何对偶，亏格相同。两个等式都可读作同半边标记上的置换等式。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** 对任意子集及补集，交错主矩阵都为零，故按 (51.7) 全部亏格零。两边有四个子集，手术计数为 $P_G^\partial(t)=4$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 每个标准二阶反对称块在两条边同属一侧时有贡献秩二、即亏格一（两种选择）；若分别选入两侧，两个块限制都是零、贡献亏格零（也两种选择）。两个交错对彼此独立，主子阵秩可加，所以多项式为 $(2+2t)^2=4+8t+4t^2$，系数和十六正是四条边全部子集数。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 由 (51.4)，$g=1+(5-2-1)/2=2$。边界数改为三和二，故新亏格 $1+(5-3-2)/2=1$，恰减少一，与 (51.9) 一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 取 $t=1$，每个边子集贡献一，得到 $2^m$。当 $m>0$，每个子集与其补集不同且亏格相同，故非零系数偶数且至少二。连接亏格一与四对应的两个子集，逐条切换其对称差，每步亏格变化至多一，必中途出现亏格二及三；再用补集对应知两者至少各两次。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 树的任意子集均为森林，$r(A)=|A|$ 且 $r(A^c)=|A^c|$，而 $r(E)=6$。所以 (52.2) 恒为零，全部 $2^6$ 个部分对偶平面，多项式为常数六十四。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 三边圈、四边圈为两个不同圈类，桥是单独一类，故 $c(G)=3$，零次项 $2^3=8$。由一顶点和乘法，$P_G^\partial=2(2+6t)(2+14t)=8+80t+168t^2$，系数和二百五十六也等于八条边的状态数。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** $m=6,U=(2-1)+(4-1)+(8-1)=11$。代入 (52.9) 得 $P_G^\partial=2+22t+40t^2$。二次判别式 $22^2-4\cdot2\cdot40=164>0$，故两根均为负实数（两系数正，实根之和负、积正）。这与长度均二的 Theta 图形成对照。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 每条路径有一边各在两组，故两组都不含完整路径，即 $a=b=0$。两圈空间均零维，全图圈空间为二维，(52.4) 给亏格二。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** (52.4) 为 $\lambda_G(A)=\beta-\dim Z(A)-\dim Z(A^c)\le\beta$。树的 $\beta=0$，每个部分对偶亏格恰零，故取等。若原图仅有一个顶点且两条无交错自环（平面花束），$\beta=2$，但所有部分对偶亏格都为零（主交错矩阵为零，亦可直接由秩公式），说明上界不必达到。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** 两个简单分支点各使二层 Euler 特征减少一，故覆盖曲面 $\chi=2\cdot1-2=0$。绕边界是两次交换，故两个提升边界分量；覆盖连通且定向，$0=2-2g-2$ 给 $g=0$，所以它是环带。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** $[2,2]=2+1/2=5/2$，故 $(p,q)=(5,2)$。$B(2)^2=\begin{pmatrix}5&2\\2&1\end{pmatrix}$，再乘 $B(0)$ 得 $\begin{pmatrix}2&5\\1&2\end{pmatrix}$，第二列即所求斜率，且 $\gcd(5,2)=1$。后一矩阵行列式为负一，对应反向标记的允许构造。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 先用 $U^{-1}$ 得 $(3,2)\mapsto(1,2)$，再用 $S$ 得 $(-2,1)$，再用 $U^2$ 得 $(0,1)$。所以逆序使用 $U^{-2},S^{-1},U$ 就由参考子午线得到 $(3,2)$。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 同调 $H_1(Y(8,3);\mathbb Z)=\mathbb Z/8$。参考配对差为 $(0,1/2)$，另一侧为 $(4,3/2)$ 模整数格也等于 $(0,1/2)$，所以配对相同，原链环有两个分量。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 两者第一参数均奇，故分别为单分量纽结。二层分支覆盖一阶同调皆为 $\mathbb Z/5$，纽结行列式均为 $5$。这两个量只使用参数 $p$，而不涉及 $q$ 的几何拓扑差异。不能由两个纽结不变量相同就反推出同位；下一章给出这两个具体覆盖不同的挠链接配对。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** 由 (54.3)，$\lambda(g,g)=-2/7\equiv5/7$，$\lambda(3g,2g)=-12/7\equiv2/7$，$\lambda(4g,4g)=-32/7\equiv3/7$，均在 $\mathbb Q/\mathbb Z$ 中取值。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 若某 $ag$ 与所有元素配对为零，特别与 $g$ 的配对为 $-qa/p$ 模整数为零，故 $p\mid qa$。若 $p,q$ 互素即推出 $p\mid a$，而 $ag=0$。若互素性去掉、设 $d=\gcd(p,q)>1$，则非零类 $(p/d)g$ 与所有元素的配对均为整数，故形式会退化；此时原始子午线的拓扑条件也已失败。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 模十三单位平方集合为 $\{1,3,4,9,10,12\}$（平方到六即可，其余互为负数得到相同平方）。负号保持此集合，因为 $12=-1$ 已是平方。将各元素乘二得到非平方集合 $\{2,5,6,7,8,11\}$，不含一。所以 $q=1$ 不可能等于 $\pm 2u^2$，即使允许反向的同胚也被排除。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 模七平方为 $\{1,2,4\}$。乘三得 $\{3,6,5\}$，不含一，故定向保持同胚被排除。但是再取负号会给 $\{4,1,2\}$，包含一（例如 $u^2=2$ 时 $-3u^2\equiv1$）。故允许反向后该配对无法排除同胚；不能据此断言反向同胚实际存在。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** $3\cdot4=12\equiv1\pmod{11}$，故 $q^{-1}=4$。取新生成元 $4g$，自链接为 $-3\cdot4^2/11=-48/11\equiv-4/11$，恰为所要求的逆参数链接型。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 一次 universal coefficient 定理给 $H^1(Y;\mathbb Q/\mathbb Z)\simeq\mathbb Q/\mathbb Z\oplus\mathbb Z/4$，因为自由生成元的像可任取模整数有理数，阶四生成元须送到四分之一整数群。$H^1(Y;\mathbb Q)=\mathbb Q$，向前者的像为第一分量 $\mathbb Q/\mathbb Z\oplus0$，因为有理数加法群无非零挠元。故商群为 $\mathbb Z/4$，正是挠群对偶。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** 呈示群为 $\mathbb Z/3\oplus\mathbb Z/5$，阶十五。$-Q^{-1}=\operatorname{diag}(-1/3,-1/5)$，故两个分量的生成元分别取自链接 $-1/3,-1/5$，交叉配对零。$\lambda((1,1),(1,1))=-1/3-1/5=-8/15\equiv7/15$。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** 关系由两列给出 $2u_1-u_2=0$ 及 $-u_1+3u_2=0$，故 $u_2=2u_1$、$5u_1=0$。负逆矩阵给 $\lambda(u_1,u_2)=-1/5$，而用 $u_2=2u_1$ 得 $2(-3/5)=-6/5\equiv-1/5$，一致。再有 $4(-3/5)=-12/5\equiv-2/5$，也符合第二个自链接。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** 若 $\lambda([u],[v])=0$ 对所有 $[v]$ 成立，则对每个整数标准基向量 $v=e_i$，值 $-u^TQ^{-1}e_i$ 均为整数。因 $Q$ 对称，这意味着 $Q^{-1}u\in\mathbb Z^n$。于是 $u=Q(Q^{-1}u)$ 属于 $Q\mathbb Z^n$，所以 $[u]=0$。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 定义 $\mathbb Z^n/Q'\mathbb Z^n\to\mathbb Z^n/Q\mathbb Z^n$ 为 $[u]\mapsto[P^{-T}u]$。它良定义，因为 $P^{-T}Q'z=QPz$；$P$ 幺模使其逆为 $[w]\mapsto[P^Tw]$。且 $-(P^{-T}u)^TQ^{-1}(P^{-T}v)=-u^T P^{-1}Q^{-1}P^{-T}v=-u^T(Q')^{-1}v$，故配对一致。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1 解。** 分支内胞腔在相对链群中贡献零，覆盖及底各一维，投影为同构。分支外胞腔贡献一维相对链，提升后覆盖有二维链群，投影为 $(x,y)\mapsto x+y$，其核正好由 $(1,1)$ 生成，因为模二中 $1+1=0$，传递将底相对胞腔变成该元素。传递沿分支边界面也会给两份相同面并相消，因而确为链映射。在一般特征中，两个提升之和并不位于投影核，所以此具体序列依赖模二。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2 解。** 令 $a=12,b=2$，由 (56.2) 与 PL 对偶的阶数关系，$|M|=a/b=6$，$|i_*G|=a/b=6$。故边界挠群阶 $|G|=36$；(56.5)–(56.6) 给该阶六的核是自身正交补，即 metabolizer。不能由阶数确定其循环结构。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3 解。** 取 $M=\{t(1,2):t\in\mathbb Z/5\}$。它有五个元素，任意两者配对为 $ts(1+4)/5=ts\equiv0$。因为配对完美且群阶二十五，正交补亦有五个元素，故 $M=M^\perp$。这里模五中 $-1\equiv4$ 为平方，所以存在非零解 $a^2+b^2=0$；模三的 $-1$ 则不是平方，因此 (56.7) 不存在类似子群。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4 解。** 对角子群 $M=\{(t,t):t\in\mathbb Z/7\}$ 的配对总为 $(ts-ts)/7=0$。而 $x=(a,b)$ 与所有 $(t,t)$ 配对为 $(a-b)t/7$，故属于 $M^\perp$ 当且仅当 $a=b$，即 $M^\perp=M$。它满足代谢型这一必要条件；但该条件并非本章证明的充分条件，所以不能由此断言确有有理同调球填充，也不能由本障碍排除填充。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5 解。** 阶六的唯一子群为 $M=6\mathbb Z/36$。在 $6a,6b$ 间配对 $5(6a)(6b)/36=5ab$ 为整数，故 $M$ 自正交包含于 $M^\perp$。而元素 $x$ 与 $6$ 配对为 $5x/6\bmod\mathbb Z$，因五与六互素，零值恰在 $x$ 被六整除时成立，所以 $M^\perp=M$。
+
+</div>

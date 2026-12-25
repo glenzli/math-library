@@ -539,6 +539,216 @@
       "title": "第一百零三章 Airy 的调制分解、Bourgain 空间转移与低正则度时空界"
     },
     {
+      "id": "linear-airy-kato-smoothing-and-moving-trace",
+      "file": "104_linear_airy_kato_smoothing_and_moving_trace.md",
+      "title": "第一百零四章 实线 Airy 波的 Kato 平滑与移动观察线"
+    },
+    {
+      "id": "airy-retarded-resolvent-smoothing",
+      "file": "105_airy_retarded_resolvent_smoothing.md",
+      "title": "第一百零五章 Airy 迟后 Duhamel 的双导数平滑与三次预解核"
+    },
+    {
+      "id": "real-line-airy-oscillatory-kernel-dispersion",
+      "file": "106_real_line_airy_oscillatory_kernel_dispersion.md",
+      "title": "第一百零六章 实线 Airy 的三次振荡核和色散衰减"
+    },
+    {
+      "id": "airy-mixed-strichartz-ttstar-retarded",
+      "file": "107_airy_mixed_strichartz_ttstar_retarded.md",
+      "title": "第一百零七章 Airy 的混合 Strichartz、TT* 与迟后时间积分"
+    },
+    {
+      "id": "real-airy-bilinear-jacobian-exact-weighted-identity",
+      "file": "108_real_airy_bilinear_jacobian_exact_weighted_identity.md",
+      "title": "第一百零八章 实线 Airy 双线性频率映射与精确加权恒等式"
+    },
+    {
+      "id": "airy-bilinear-bourgain-modulation-transfer-endpoint-failure",
+      "file": "109_airy_bilinear_bourgain_modulation_transfer_endpoint_failure.md",
+      "title": "第一百零九章 Airy 双线性 Bourgain 调制转移与临界时间指数失败"
+    },
+    {
+      "id": "airy-maximal-estimate-oscillatory-kernel",
+      "file": "110_airy_maximal_estimate_oscillatory_kernel.md",
+      "title": "第一百一十章 Airy 逐点时间极大函数与振荡核"
+    },
+    {
+      "id": "airy-pointwise-convergence-and-sharp-wave-packets",
+      "file": "111_airy_pointwise_convergence_and_sharp_wave_packets.md",
+      "title": "第一百一十一章 Airy 初值逐点恢复与锐频率波包"
+    },
+    {
+      "id": "airy-baire-generic-pointwise-divergence",
+      "file": "112_airy_baire_generic_pointwise_divergence.md",
+      "title": "第一百一十二章 Airy 极大估计的 Baire 反演与一般初值的逐点发散"
+    },
+    {
+      "id": "power-dispersion-sharp-global-maximal-local-threshold",
+      "file": "113_power_dispersion_sharp_global_maximal_local_threshold.md",
+      "title": "第一百一十三章 一般幂色散的全时间极大估计及锐局部阈值"
+    },
+    {
+      "id": "fractional-dispersion-dyadic-curvature-sharp-kernel",
+      "file": "114_fractional_dispersion_dyadic_curvature_sharp_kernel.md",
+      "title": "第一百一十四章 幂色散的二进曲率估计与全频核的临界差异"
+    },
+    {
+      "id": "fractional-dispersion-strichartz-derivative-loss",
+      "file": "115_fractional_dispersion_strichartz_derivative_loss.md",
+      "title": "第一百一十五章 幂色散的 Strichartz 估计及锐导数损失"
+    },
+    {
+      "id": "power-dispersion-bilinear-velocity-transversality",
+      "file": "116_power_dispersion_bilinear_velocity_transversality.md",
+      "title": "第一百一十六章 幂色散的双线性速度差与全频加权恒等式"
+    },
+    {
+      "id": "fractional-odd-dispersion-resonance-normal-form",
+      "file": "117_fractional_odd_dispersion_resonance_normal_form.md",
+      "title": "第一百一十七章 一般奇幂色散的共振因子与二次正常形"
+    },
+    {
+      "id": "periodic-fractional-dispersion-cesaro-fourth-moment",
+      "file": "118_periodic_fractional_dispersion_cesaro_fourth_moment.md",
+      "title": "第一百一十八章 周期分数幂色散的 Cesàro 四次矩与偶奇几何"
+    },
+    {
+      "id": "periodic-fractional-dispersion-finite-time-windows",
+      "file": "119_periodic_fractional_dispersion_finite_time_windows.md",
+      "title": "第一百一十九章 周期分数幂色散的有限时间窗与离散曲率估计"
+    },
+    {
+      "id": "multidimensional-stationary-phase-quadratic-expansion",
+      "file": "120_multidimensional_stationary_phase_quadratic_expansion.md",
+      "title": "第一百二十章 多维非退化驻相法的精确二次公式与渐近展开"
+    },
+    {
+      "id": "morse-bott-clean-stationary-phase-normal-hessian",
+      "file": "121_morse_bott_clean_stationary_phase_normal_hessian.md",
+      "title": "第一百二十一章 Morse–Bott 驻相、临界流形的法向 Hessian 与余维衰减"
+    },
+    {
+      "id": "sphere-fourier-restriction-dyadic-ttstar-knapp",
+      "file": "122_sphere_fourier_restriction_dyadic_ttstar_knapp.md",
+      "title": "第一百二十二章 球面 Fourier 限制、二进 TT* 估计与 Knapp 必要条件"
+    },
+    {
+      "id": "paraboloid-extension-sharp-l4-convolution-gaussian",
+      "file": "123_paraboloid_extension_sharp_l4_convolution_gaussian.md",
+      "title": "第一百二十三章 二维抛物面的锐利四次延拓界、卷积密度与 Gaussian 取等"
+    },
+    {
+      "id": "sphere-analytic-distribution-family-endpoint-kernel",
+      "file": "124_sphere_analytic_distribution_family_endpoint_kernel.md",
+      "title": "第一百二十四章 球面限制的解析分布族及端点核界"
+    },
+    {
+      "id": "tomas-stein-endpoint-three-lines-bilinear-interpolation",
+      "file": "125_tomas_stein_endpoint_three_lines_bilinear_interpolation.md",
+      "title": "第一百二十五章 Tomas–Stein 端点限制：从两条竖线到双线性三线插值"
+    },
+    {
+      "id": "sharp-strichartz-tensor-collision-projection-deficit",
+      "file": "126_sharp_strichartz_tensor_collision_projection_deficit.md",
+      "title": "第一百二十六章 锐利 Strichartz 不等式的张量碰撞投影与精确亏损恒等式"
+    },
+    {
+      "id": "sharp-strichartz-all-gaussian-extremizers-smoothing",
+      "file": "127_sharp_strichartz_all_gaussian_extremizers_smoothing.md",
+      "title": "第一百二十七章 临界 Strichartz 全体复 Gaussian 极值的平滑反推证明"
+    },
+    {
+      "id": "sphere-l4-collision-symmetrization-weighted-bound",
+      "file": "128_sphere_l4_collision_symmetrization_weighted_bound.md",
+      "title": "第一百二十八章 二维球面四次延拓的碰撞测度、反极点对称化与带权估计"
+    },
+    {
+      "id": "sphere-l4-sharp-distance-negative-type",
+      "file": "129_sphere_l4_sharp_distance_negative_type.md",
+      "title": "第一百二十九章 球面对径距离的严格负型与四次延拓锐常数"
+    },
+    {
+      "id": "sphere-chordal-kernels-legendre-spectral-exactness",
+      "file": "130_sphere_chordal_kernels_legendre_spectral_exactness.md",
+      "title": "第一百三十章 球面弦长与逆弦长核的精确球谐谱"
+    },
+    {
+      "id": "sphere-l4-complex-hessian-local-phase-stability",
+      "file": "131_sphere_l4_complex_hessian_local_phase_stability.md",
+      "title": "第一百三十一章 球面四次延拓的复值二阶谱与平面波相位局部稳定性"
+    },
+    {
+      "id": "sphere-extension-measurable-phase-rigidity",
+      "file": "132_sphere_extension_measurable_phase_rigidity.md",
+      "title": "第一百三十二章 球面四次延拓的全部复极值：可测相位与碰撞旋转刚性"
+    },
+    {
+      "id": "sphere-extension-deficit-and-compact-class-stability",
+      "file": "133_sphere_extension_deficit_and_compact_class_stability.md",
+      "title": "第一百三十三章 球面延拓亏损的分层证书与紧正则类上的全局稳定性"
+    },
+    {
+      "id": "finite-field-parabola-sharp-extension",
+      "file": "134_finite_field_parabola_sharp_extension.md",
+      "title": "第一百三十四章 有限素域抛物线的 Fourier 延拓：精确四次恒等式与全部极值"
+    },
+    {
+      "id": "finite-field-nonsplit-paraboloid-sharp-phase",
+      "file": "135_finite_field_nonsplit_paraboloid_sharp_phase.md",
+      "title": "第一百三十五章 非分裂有限域抛物面的锐四次延拓与复相位分类"
+    },
+    {
+      "id": "finite-paraboloid-collision-hessian-local-stability",
+      "file": "136_finite_paraboloid_collision_hessian_local_stability.md",
+      "title": "第一百三十六章 有限非分裂抛物面的碰撞投影 Hessian 与统一局部稳定性"
+    },
+    {
+      "id": "finite-paraboloid-quantitative-phase-correction",
+      "file": "137_finite_paraboloid_quantitative_phase_correction.md",
+      "title": "第一百三十七章 有限非分裂抛物面的定量模相位纠错与全局稳定性"
+    },
+    {
+      "id": "finite-field-sphere-gauss-fourier-spectrum",
+      "file": "138_finite_field_sphere_gauss_fourier_spectrum.md",
+      "title": "第一百三十八章 有限素域球面的 Gauss 和、Fourier 谱与距离图"
+    },
+    {
+      "id": "odd-dimensional-sphere-salie-distance-mixing",
+      "file": "139_odd_dimensional_sphere_salie_distance_mixing.md",
+      "title": "第一百三十九章 奇维有限域球面的 Salié 显式谱与距离混合"
+    },
+    {
+      "id": "even-dimensional-zero-sphere-strongly-regular-graph",
+      "file": "140_even_dimensional_zero_sphere_strongly_regular_graph.md",
+      "title": "第一百四十章 偶维有限域零球面的精确谱与强正则图"
+    },
+    {
+      "id": "finite-quadratic-isotropic-cliques-hoffman-bound",
+      "file": "141_finite_quadratic_isotropic_cliques_hoffman_bound.md",
+      "title": "第一百四十一章 有限二次空间的各向同性子空间、零距离团与 Hoffman 界"
+    },
+    {
+      "id": "finite-quadratic-isotropic-flag-counts-clique-incidence",
+      "file": "142_finite_quadratic_isotropic_flag_counts_clique_incidence.md",
+      "title": "第一百四十二章 有限二次空间的各向同性旗计数与最大团关联谱"
+    },
+    {
+      "id": "finite-split-quadratic-independent-transversal-coloring",
+      "file": "143_finite_split_quadratic_independent_transversal_coloring.md",
+      "title": "第一百四十三章 分裂二次空间的独立集横截条件、线性构造与染色"
+    },
+    {
+      "id": "finite-quadratic-distance-polynomial-rank-independence",
+      "file": "144_finite_quadratic_distance_polynomial_rank_independence.md",
+      "title": "第一百四十四章 有限二次距离的多项式秩界与高维独立集障碍"
+    },
+    {
+      "id": "ternary-zero-distance-exact-modular-rank",
+      "file": "145_ternary_zero_distance_exact_modular_rank.md",
+      "title": "第一百四十五章 三元域零距离矩阵的精确秩与系数域差异"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

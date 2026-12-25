@@ -119,6 +119,48 @@
 101. [第一百零一章 周期 Airy 的二次相互作用、正常形与一阶平滑](101_periodic_airy_quadratic_normal_form_smoothing.md)
 102. [第一百零二章 周期 Airy 波的三元共振、三因子计数与六次矩估计](102_periodic_airy_sixth_moment_divisor.md)
 103. [第一百零三章 Airy 的调制分解、Bourgain 空间转移与低正则度时空界](103_airy_bourgain_modulation_transfer.md)
+104. [第一百零四章 实线 Airy 波的 Kato 平滑与移动观察线](104_linear_airy_kato_smoothing_and_moving_trace.md)
+105. [第一百零五章 Airy 迟后 Duhamel 的双导数平滑与三次预解核](105_airy_retarded_resolvent_smoothing.md)
+106. [第一百零六章 实线 Airy 的三次振荡核和色散衰减](106_real_line_airy_oscillatory_kernel_dispersion.md)
+107. [第一百零七章 Airy 的混合 Strichartz、TT* 与迟后时间积分](107_airy_mixed_strichartz_ttstar_retarded.md)
+108. [第一百零八章 实线 Airy 双线性频率映射与精确加权恒等式](108_real_airy_bilinear_jacobian_exact_weighted_identity.md)
+109. [第一百零九章 Airy 双线性 Bourgain 调制转移与临界时间指数失败](109_airy_bilinear_bourgain_modulation_transfer_endpoint_failure.md)
+110. [第一百一十章 Airy 逐点时间极大函数与振荡核](110_airy_maximal_estimate_oscillatory_kernel.md)
+111. [第一百一十一章 Airy 初值逐点恢复与锐频率波包](111_airy_pointwise_convergence_and_sharp_wave_packets.md)
+112. [第一百一十二章 Airy 极大估计的 Baire 反演与一般初值的逐点发散](112_airy_baire_generic_pointwise_divergence.md)
+113. [第一百一十三章 一般幂色散的全时间极大估计及锐局部阈值](113_power_dispersion_sharp_global_maximal_local_threshold.md)
+114. [第一百一十四章 幂色散的二进曲率估计与全频核的临界差异](114_fractional_dispersion_dyadic_curvature_sharp_kernel.md)
+115. [第一百一十五章 幂色散的 Strichartz 估计及锐导数损失](115_fractional_dispersion_strichartz_derivative_loss.md)
+116. [第一百一十六章 幂色散的双线性速度差与全频加权恒等式](116_power_dispersion_bilinear_velocity_transversality.md)
+117. [第一百一十七章 一般奇幂色散的共振因子与二次正常形](117_fractional_odd_dispersion_resonance_normal_form.md)
+118. [第一百一十八章 周期分数幂色散的 Cesàro 四次矩与偶奇几何](118_periodic_fractional_dispersion_cesaro_fourth_moment.md)
+119. [第一百一十九章 周期分数幂色散的有限时间窗与离散曲率估计](119_periodic_fractional_dispersion_finite_time_windows.md)
+120. [第一百二十章 多维非退化驻相法的精确二次公式与渐近展开](120_multidimensional_stationary_phase_quadratic_expansion.md)
+121. [第一百二十一章 Morse–Bott 驻相、临界流形的法向 Hessian 与余维衰减](121_morse_bott_clean_stationary_phase_normal_hessian.md)
+122. [第一百二十二章 球面 Fourier 限制、二进 TT* 估计与 Knapp 必要条件](122_sphere_fourier_restriction_dyadic_ttstar_knapp.md)
+123. [第一百二十三章 二维抛物面的锐利四次延拓界、卷积密度与 Gaussian 取等](123_paraboloid_extension_sharp_l4_convolution_gaussian.md)
+124. [第一百二十四章 球面限制的解析分布族及端点核界](124_sphere_analytic_distribution_family_endpoint_kernel.md)
+125. [第一百二十五章 Tomas–Stein 端点限制：从两条竖线到双线性三线插值](125_tomas_stein_endpoint_three_lines_bilinear_interpolation.md)
+126. [第一百二十六章 锐利 Strichartz 不等式的张量碰撞投影与精确亏损恒等式](126_sharp_strichartz_tensor_collision_projection_deficit.md)
+127. [第一百二十七章 临界 Strichartz 全体复 Gaussian 极值的平滑反推证明](127_sharp_strichartz_all_gaussian_extremizers_smoothing.md)
+128. [第一百二十八章 二维球面四次延拓的碰撞测度、反极点对称化与带权估计](128_sphere_l4_collision_symmetrization_weighted_bound.md)
+129. [第一百二十九章 球面对径距离的严格负型与四次延拓锐常数](129_sphere_l4_sharp_distance_negative_type.md)
+130. [第一百三十章 球面弦长与逆弦长核的精确球谐谱](130_sphere_chordal_kernels_legendre_spectral_exactness.md)
+131. [第一百三十一章 球面四次延拓的复值二阶谱与平面波相位局部稳定性](131_sphere_l4_complex_hessian_local_phase_stability.md)
+132. [第一百三十二章 球面四次延拓的全部复极值：可测相位与碰撞旋转刚性](132_sphere_extension_measurable_phase_rigidity.md)
+133. [第一百三十三章 球面延拓亏损的分层证书与紧正则类上的全局稳定性](133_sphere_extension_deficit_and_compact_class_stability.md)
+134. [第一百三十四章 有限素域抛物线的 Fourier 延拓：精确四次恒等式与全部极值](134_finite_field_parabola_sharp_extension.md)
+135. [第一百三十五章 非分裂有限域抛物面的锐四次延拓与复相位分类](135_finite_field_nonsplit_paraboloid_sharp_phase.md)
+136. [第一百三十六章 有限非分裂抛物面的碰撞投影 Hessian 与统一局部稳定性](136_finite_paraboloid_collision_hessian_local_stability.md)
+137. [第一百三十七章 有限非分裂抛物面的定量模相位纠错与全局稳定性](137_finite_paraboloid_quantitative_phase_correction.md)
+138. [第一百三十八章 有限素域球面的 Gauss 和、Fourier 谱与距离图](138_finite_field_sphere_gauss_fourier_spectrum.md)
+139. [第一百三十九章 奇维有限域球面的 Salié 显式谱与距离混合](139_odd_dimensional_sphere_salie_distance_mixing.md)
+140. [第一百四十章 偶维有限域零球面的精确谱与强正则图](140_even_dimensional_zero_sphere_strongly_regular_graph.md)
+141. [第一百四十一章 有限二次空间的各向同性子空间、零距离团与 Hoffman 界](141_finite_quadratic_isotropic_cliques_hoffman_bound.md)
+142. [第一百四十二章 有限二次空间的各向同性旗计数与最大团关联谱](142_finite_quadratic_isotropic_flag_counts_clique_incidence.md)
+143. [第一百四十三章 分裂二次空间的独立集横截条件、线性构造与染色](143_finite_split_quadratic_independent_transversal_coloring.md)
+144. [第一百四十四章 有限二次距离的多项式秩界与高维独立集障碍](144_finite_quadratic_distance_polynomial_rank_independence.md)
+145. [第一百四十五章 三元域零距离矩阵的精确秩与系数域差异](145_ternary_zero_distance_exact_modular_rank.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -221,3 +263,45 @@
 第一百章建立 Airy 周期三次共振的精确第四矩及锐常数；第一百零一章推导二次正常形、一阶锐平滑及均值共振障碍。
 
 第一百零二章推导周期 Airy 三元共振除数界与六范数小幂次估计；第一百零三章建立 Bourgain 调制转移、二进频段及时间迹临界反例。
+
+第一百零四章证明实线 Airy 精确 Kato 平滑与移动观察线的多支锐界；第一百零五章以三次预解核证明迟后双导数混合范数平滑。
+
+第一百零六章证明实线 Airy 三次振荡核、色散插值与时间幂锐性；第一百零七章建立 Airy 混合 Strichartz（含空间一致端点）与迟后界。
+
+第一百零八章建立实线 Airy 双线性速度差 Jacobian 精确加权恒等式与反射频率退化；第一百零九章建立 Bourgain 调制双线性转移、临界指数失败及有限带对数锐代价。
+
+第一百一十章建立带权三次振荡核一致估计及全时间极大函数的锐空间导数界；第一百一十一章证明临界初值逐点恢复、局部高频波包障碍及锐调制转移。
+
+第一百一十二章由局部波包与 Baire 类别证明低阶 Airy 泛型初值的几乎处处发散；第一百一十三章建立一般幂色散的全时间锐极大界及逐点临界阈值。
+
+第一百一十四章建立幂色散二进曲率锐核界、全频二次门槛与高频包障碍；第一百一十五章证明环带及全频 Strichartz、齐次导数损失和迟后时间界。
+
+第一百一十六章建立幂色散双线性速度差、全频锐加权恒等式与共速退化；第一百一十七章证明奇幂二次共振因子、周期正常形锐导数阶及时间积分分部恒等式。
+
+第一百一十八章建立圆周分数幂色散长时 Cesàro 第四矩；第一百一十九章建立有限三角时间窗 Gram 矩阵、离散能量间隔与偶幂匹配量级。
+
+第一百二十章建立多维二次驻相精确公式、任意阶展开及非退化主项；第一百二十一章建立 Morse–Bott 临界流形法向驻相与球面余维衰减。
+
+第一百二十二章建立球面严格次临界 Fourier 限制、二进 TT* 估计与 Knapp 阈值；第一百二十三章建立二维抛物面锐利四次延拓及 Gaussian 取等。
+
+第一百二十四章建立球面规范化解析分布族与端点竖线核界；第一百二十五章通过双线性三线插值完成 Tomas–Stein 球面端点限制及完整指数范围。
+
+第一百二十六章建立临界 Strichartz 张量碰撞正交投影、精确亏损；第一百二十七章以 Gaussian 平滑和分维数微分反推完整分类非零复极值。
+
+第一百二十八章建立三维球面 L4 碰撞测度、反极点对称与距离核上界；第一百二十九章通过距离核严格负型证明四次延拓锐常数、非负极值与复输入模刚性。
+
+第一百三十章建立球面弦长及逆弦长全部精确球谐谱和负阶能量亏损；第一百三十一章计算球面四次延拓复值二阶谱隙及复常数与线性相位调参下的局部平方稳定性。
+
+第一百三十二章建立球面四次延拓可测相位的碰撞旋转弱导数分类；第一百三十三章建立条件圆相位亏损、定量反极点模差、谱插值及紧正则类全局平方稳定性。
+
+第一百三十四章建立有限素域抛物线精确四次延拓、全部模极值及双线性恒等式；第一百三十五章建立非分裂二维抛物面的圆纤维计数、锐常数和正交矩形相位完整分类。
+
+第一百三十六章建立有限非分裂抛物面碰撞投影全谱与统一局部二次稳定；第一百三十七章建立定量循环相位纠错及显式素域大小依赖的全局稳定性。
+
+第一百三十八章建立有限素域球面 Gauss Fourier 变换、距离图谱及密度修正混合；第一百三十九章建立奇维 Salié 显式谱、距离实现与异常中心筛选。
+
+第一百四十章建立偶维零球面 Fourier 两值谱及强正则图精确参数；第一百四十一章建立有限二次空间 Witt 指数、最大零距离团结构及 Hoffman 独立集界。
+
+第一百四十二章建立有限二次空间约化商、零型旗计数及最大团关联谱；第一百四十三章建立分裂图独立集横截 Fourier 判据、低维锐构造及线性染色限制。
+
+第一百四十四章建立有限二次距离多项式秩分割与高维独立数颜色数障碍；第一百四十五章建立三元零距离矩阵精确有限域秩、二次块亏损及复 Fourier 秩对比。

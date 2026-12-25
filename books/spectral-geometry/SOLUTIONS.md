@@ -2451,3 +2451,195 @@ $$
 推论 50.4 已证明此点在固定正方形格的相位空间中为唯一最大者。
 
 </div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** Euclidean 坐标下 $j=1,u_0=1$。若 $u_{k-1}$ 常值，$(\Delta-c)u_{k-1}=-cu_{k-1}$，由 (51.4) 积分权 $s^{k-1}$ 给 $u_k=-cu_{k-1}/k$。归纳得到 $u_k=(-c)^k/k!$，所以各阶正好为 $e^{-tc}$ 的 Taylor 系数。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** $\partial_tG=G(-n/(2t)+r^2/(4t^2))$。径向微分或链式法则给 $\Delta G=G(-\Delta r^2/(4t)+|\nabla r^2|^2/(16t^2))$；$|\nabla r^2|^2=4r^2$，故二次时间负幂项消掉，差为 $G(\Delta r^2-2n)/(4t)=G r\partial_r\log j_y/(2t)$，即 (51.1)。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** $N-n/2=4-2=2$，残余核的上界为 $Cs^2$。半群估计给误差为 $O(\int_0^t s^2ds)=O(t^3)$，乘 $(4\pi t)^2$ 后为 $O(t^5)$，恰为四阶括号展开后的下一个余项阶数。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 单位 $S^2$ 面积 $4\pi$，标量曲率二。由 (51.10)，热迹为 $(4\pi t)^{-1}(4\pi+t\cdot4\pi/3+O(t^2))=t^{-1}+1/3+O(t)$；常势 $c$ 时一次括号项减 $4\pi c$，故常数项变为 $1/3-c$。也可用全谱平移使热迹乘 $e^{-tc}$ 核对。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 无势时 $\widetilde H=a^{-2}H$，所以新热迹为旧热迹在 $a^{-2}t$ 的值。代入 (51.10) 得 $(4\pi t)^{-n/2}[a^n|M|+t a^{n-2}\int\operatorname{Scal}/6+O(t^2)]$，由渐近系数唯一性，新体积为 $a^n|M|$、新总标量曲率为 $a^{n-2}\int\operatorname{Scal}$，与曲率逐点按 $a^{-2}$ 缩放一致。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 对 (52.2) 关于 $x$ 求一次导数带出 $s$，再令 $x=y$ 得 $-\nabla V(y)\int_0^1s\,ds=-\nabla V(y)/2$。求二次导数带出 $s^2$，取迹得 $-\Delta V(y)/3$。若直接对 $u_1(y,y)=-V(y)$ 求导，相当于两变量一起变化，会得 $-\nabla V$ 与 $-\Delta V$，无法代入输运递推的第一变量导数。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 所有 $V$ 空间导数为零，所以 $u_2=c^2/2,u_3=-c^3/6$。连同 $u_0=1,u_1=-c$，正是 $e^{-tc}=1-ct+c^2t^2/2-c^3t^3/6+O(t^4)$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** $\int V=4\pi,\ \int V^2=2\pi\cdot4+\pi=9\pi,\ \int V^3=2\pi\cdot8+3\pi\cdot2=22\pi,\ \int|V'|^2=9\pi$。故括号中三项系数依次为 $-4\pi,9\pi/2,-(22\pi/6+9\pi/12)=-53\pi/12$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 设 $c=\int V/|T|$，题设给 $\int(V-c)^2=\int V^2-(\int V)^2/|T|=0$，由连续性及实值平方非负，得 $V\equiv c$。记括号一次系数为 $A_1=-\int V$，二次系数为 $A_2=\tfrac12\int V^2$，则该等号是 $2|T|A_2=A_1^2$，一般 Cauchy 不等式给 $\ge$。热迹可以独立核查等号而不求本征函数。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** 前两项相同给 $c=\widetilde c,a^2=\widetilde a^2$。三次矩 $2\pi c^3+3\pi c a^2$ 因之前等式相同，故第三系数相同迫使梯度能量 $\pi k^2 a^2=\pi\widetilde k^2\widetilde a^2$，由振幅非零及频率正整数得 $k=\widetilde k$。振幅符号不必相同：平移 $\theta\mapsto\theta+\pi/k$ 把 $\cos(k\theta)$ 变成负值，产生酉等价的算子，全部谱系数及全谱均不变。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** $(\sinh r\,u)''=\sinh r\,u''+2\cosh r\,u'+\sinh r\,u$，减去 $\sinh r\,u$ 后正好为 $\sinh r(u''+2\coth r\,u')$。在欧氏三维，$(rv)''=rv''+2v'$。取 $u=rv/\sinh r$，则双曲式给 $\sinh r\,\Delta u=(rv)''-rv=r(\Delta_{\mathbb R^3}^{\rm rad}v-v)$，除以 $\sinh r$ 即得所求。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 分部积分给 $\int_0^\infty r\sinh r\,e^{-r^2/(4t)}dr=2t\int_0^\infty\cosh r\,e^{-r^2/(4t)}dr$。右端积分为全轴偶函数积分的一半，由配方 $-r^2/(4t)\pm r=-(r\mp2t)^2/(4t)+t$，全轴两项积分均为 $2\sqrt{\pi t}\,e^t$，取 $\cosh$ 的平均再除以二得到 $\sqrt{\pi t}\,e^t$。乘 $2t$ 为 $2\sqrt\pi t^{3/2} e^t$。进而总质量 $4\pi(4\pi t)^{-3/2}e^{-t}\cdot2\sqrt\pi t^{3/2}e^t=1$。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** $r>0$ 固定时，$\log K_t(r)=-\frac32\log(4\pi t)-t-r^2/(4t)+\log(r/\sinh r)$，故导数为 $-\frac3{2t}-1+\frac{r^2}{4t^2}$。在 $r=0$ 取连续值，导数为 $-\frac3{2t}-1$，始终负。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 对角括号为 $e^{-t}=1-t+t^2/2-t^3/6+O(t^4)$，前三个非零阶数系数为 $-1,1/2,-1/6$。双曲三维的截面曲率均为负一，标量曲率是 $3\cdot2\cdot(-1)=-6$，故 $-1=\operatorname{Scal}/6$。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** $r\ge\epsilon$ 且 $8t\le\epsilon$ 时，$\sinh r\le e^r/2$，且 $r\le r^2/(8t)$，因此总逆尾质量上界为 $2\pi(4\pi t)^{-3/2}e^{-t}\int_\epsilon^\infty r e^{-r^2/(8t)}dr=2\pi(4\pi t)^{-3/2}e^{-t}(4t)e^{-\epsilon^2/(8t)}$。等于 $(\pi t)^{-1/2}e^{-t-\epsilon^2/(8t)}$，在 $t\downarrow0$ 时趋零，确立初始点源集中性。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** 对 $X$ 求 $z$ 导数，前两分量变为 $\cosh\rho\sinh z,\cosh\rho\cosh z$，Lorentz 范数平方为 $\cosh^2\rho$。$\theta$ 导数在末两分量，范数平方为 $\sinh^2\rho$。径向导数的范数平方为 $-\sinh^2\rho+\cosh^2\rho=1$，三个偏导交叉内积均为零。计算 $-\langle X(\rho,z,\theta),X(\rho,z+\ell,\theta+\alpha)\rangle_L$ 得 $\cosh^2\rho(\cosh z\cosh(z+\ell)-\sinh z\sinh(z+\ell))-\sinh^2\rho\cos\alpha=\cosh^2\rho\cosh\ell-\sinh^2\rho\cos\alpha$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 第 $k$ 次幂的长度 $kL$，角度仍零，中央化子正生成元长度仍 $L$。故 $I_{\gamma^k}(t)=L\,e^{-t-k^2L^2/(4t)}/[2(\cosh(kL)-1)\sqrt{4\pi t}]$。原始长度不随迭代次数乘 $k$，因为基本域仍应按最小生成元作商。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 两项有相同轨道指数 $e^{-t-L^2/(4t)}$ 和原始长度 $L$。旋转零的系数 $L/[2(\cosh L-1)]$，半周旋转的为 $L/[2(\cosh L+1)]$，故前者更大，比为 $(\cosh L+1)/(\cosh L-1)>1$。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 首项指数 $-1/t=-4/(4t)$ 给长度 $2$，归一化后首项系数为三。减去 $3e^{-1/t}$，下一项指数 $-9/(4t)$ 给长度三、总权四。余项指数 $-4/t=-16/(4t)$ 比上述两项衰减更快，故不改变两个极限。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 去掉最短长度全部共轭类的总贡献后，仍是所有其它类的正系数指数和，对固定 $t_0$ 的和有限。若其全为空则函数零；否则长度局部有限保证有新的最小长度，用相同夹逼和支配收敛即可求得它和总权。逆元素可能对应不同的群共轭类（本例保向无固定点的群中，反向轴且共轭到逆元素的等距若存在会在轴上固定一点，故非平凡元素与其逆不共轭）。幂迭代具有完整长度与原始长度不同的情况；求和不应将它们与原始类合并或误将完整长度写作中央化子基本域长度，否则系数及指数都会错。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** $e^{-\ell}=1/2$，$e^{i\alpha}=i$，左侧 $(1-i/2)(1+i/2)=5/4$。$\cosh(\log 2)=(2+1/2)/2=5/4$ 且 $\cos\alpha=0$，故右侧也为 $5/4$。原始类的 $\ell_{\gamma,0}=\ell_\gamma=\log2$，因此 $c_\gamma=(\log2)/(5/2)=2\log2/5$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** 对该原始类的 $(j,k)$ 因子展开对数，先对幂指数 $m$ 再对 $j,k$ 求和。得 $-\sum_{m\ge1}e^{-sm\ell_P}/[m(1-e^{-m\ell_P+im\alpha_P})(1-e^{-m\ell_P-im\alpha_P})]$。分母中的相位乘积由 (55.1) 化为 $2e^{-m\ell_P}D_{P^m}$，故每项成为 $-(1/m)e^{-(s-1)m\ell_P}/(2D_{P^m})$。由于 $c_{P^m}/\ell_{P^m}=\ell_P/(2D_{P^m}m\ell_P)=1/(2mD_{P^m})$，与 (55.3) 的对应部分完全相同，所用四重求和在初始半平面绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** 对实 $s>2$，(55.4) 给导数 $\sum c_\gamma e^{-(s-1)\ell_\gamma}>0$，而二阶导数为 $-\sum \ell_\gamma c_\gamma e^{-(s-1)\ell_\gamma}<0$（所有系数、长度正，且存在非平凡类）。固定任一 $s_0>2$，用该处的绝对收敛对数和支配 $s\ge s_0$ 的和，逐项趋于零，故 $\log Z_M(s)\to0$，$Z_M(s)\to1$。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** 令 $\psi=t^{-1/2}e^{-a^2t-\ell^2/(4t)}$。计算 $\partial_\ell^2\psi=(-1/(2t)+\ell^2/(4t^2))\psi=\partial_t\psi+a^2\psi$。在固定 $\ell>0$ 的紧邻域，微分产生的 $t^{-1},t^{-2}$ 因子被两端指数衰减一致控制。积分得 $F''=a^2F+[\psi]_{0}^{\infty}=a^2F$；因 $\ell>0$，下端点的 $e^{-\ell^2/(4t)}$ 压倒 $t^{-1/2}$，上端 $e^{-a^2t}$ 衰减，边界均为零。$F$ 趋零且 $F(0)=\sqrt\pi/a$，于是 $F=(\sqrt\pi/a)e^{-a\ell}$。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** $a=2,b=3$，故迹为 $|M|/(4\pi)+Z_M'(3)/(4Z_M(3))-Z_M'(4)/(6Z_M(4))$。谱侧每项为 $1/(\lambda_j+3)-1/(\lambda_j+8)=5/[(\lambda_j+3)(\lambda_j+8)]>0$，因此这个组合严格为正。该级数按 Weyl 律绝对收敛。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1 解。** $\Gamma(1/2)=(-1/2)\Gamma(-1/2)$，故 $\Gamma(-1/2)=-2\sqrt\pi$；再由 $\Gamma(-1/2)=(-3/2)\Gamma(-3/2)$ 得 $\Gamma(-3/2)=4\sqrt\pi/3$。因 $1/\Gamma(w)=w+O(w^2)$，零点导数为 $|M|a^3(4\sqrt\pi/3)/(8\pi^{3/2})=|M|a^3/(6\pi)$。行列式定义是 $\exp(-\zeta'(0))$，所以相应指数取负。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2 解。** 对 (55.6) 求 $\ell$ 导数，得到 $-(\ell/2)\int_0^\infty t^{-3/2}e^{-a^2t-\ell^2/(4t)}dt=-\sqrt\pi e^{-a\ell}$；除以 $-\ell/2$ 即是 (56.4)。在几何热项乘 $1/t$ 的积分中，此值再乘 $c_\gamma/\sqrt{4\pi}$，得到 $(c_\gamma/\ell_\gamma)e^{-a\ell_\gamma}$，于是行列式的几何对数（取负号后）恰为 (55.3)。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3 解。** $dc/ds=2(s-1)=2a$，$da/dc=1/(2a)$，故对数行列式关于 $c$ 的导数是 $-|M|a/(4\pi)+Z_M'(s)/(2aZ_M(s))$。换参数 $r$ 的同式用 $b$ 替代 $a$，前者减后者得 $|M|(b-a)/(4\pi)+Z_M'(s)/(2aZ_M(s))-Z_M'(r)/(2bZ_M(r))$，与 (55.7) 完全一致。单个导数是正规化的量，不是普通迹。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4 解。** $s(s-2)/(s-2)=s\to2$，因此所求极限为 $2e^{|M|/(6\pi)}\det'_\zeta A$。同体积的两个流形中这一正比例系数相同，所以两极限之比就是去零行列式 $\det'_\zeta A/\det'_\zeta A'$ 之比。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5 解。** 对数导数相同，故 (55.4) 的正指数和相同。令 $x=s-1\to\infty$，从和的对数斜率读出最短长度，乘相应指数后取极限读出该长度的总系数；其余长度逐次剥离，绝对收敛使每步可由固定 $x_0>1$ 的收敛级数支配。长度离散且有限区间只有有限类，故得到所有不同长度和各自总系数。相同体积及这些总权代入 (54.8)，得到相同 $\Theta(t)$。谱也是离散且有限区间有限重数，由 $t\to\infty$ 从正指数和 $\Theta(t)=\sum e^{-t\lambda_j}$ 逐一恢复最小本征值及重数，再减去已确定项。于是所有 Laplace 本征值连同重数一致。
+
+</div>

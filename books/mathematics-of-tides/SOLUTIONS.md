@@ -1096,3 +1096,201 @@ $$
 是周期特解。任取常数 $C$，$w_p(t)+Ce^{-\mathrm i ft}$ 仍是解，且两项都以 $2\pi/f$ 为周期。因此没有阻尼时齐次转动不衰减，周期解一般不唯一，不同初值可以保留不同的自由旋转分量。
 
 </div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_rayleigh_damped_poincare_geostrophic_and_long_wave_roots.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 当 $f=0$，
+$$
+ p_{\gamma,K}(\lambda)=(\lambda+\gamma)(\lambda^2+\gamma\lambda+c^2K^2).
+$$
+纯横向速度对应 $\lambda=-\gamma$，另外两根是
+$$
+ \lambda=-\gamma/2\pm\sqrt{\gamma^2/4-c^2K^2}.
+$$
+当 $0<K<\gamma/(2c)$ 时，这两根不等且均为负实数；等于门槛时重根，仍无正弦振荡；大于门槛时才为含非零虚部的共轭根。恰在重根处，纵向振子一般包含 $t e^{-\gamma t/2}$ 项，不能当成两个独立的纯指数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 归一化后，静止模态的动能占比为
+$$
+ \frac{|v|^2}{|e|^2+|v|^2}=\frac{c^2K^2}{f^2+c^2K^2}.
+$$
+对以 $e^{-i\omega t}$ 振荡的模态，$\omega=\pm\Omega$，质量式和横向动量式给 $u=\omega e/(cK)$、$v=-if u/\omega$。于是 $|u|^2+|v|^2=(\Omega^2+f^2)|e|^2/(c^2K^2)$。除以总平方范数后，占比为
+$$
+ \frac{\Omega^2+f^2}{c^2K^2+\Omega^2+f^2}
+ =\frac{2f^2+c^2K^2}{2\Omega^2}.
+$$
+两种占比恰为 (22.5) 中相应实部一阶变化的负系数。能量按振幅平方变化，所以比较的是振幅衰减率，若写能量衰减率则另有二倍因子。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 设 $D(\gamma)=c^2\gamma/(\gamma^2+f^2)$。求导得
+$$
+ D'(\gamma)=c^2(f^2-\gamma^2)/(\gamma^2+f^2)^2.
+$$
+因此在 $\gamma<|f|$ 时递增，在 $\gamma>|f|$ 时递减；最大值 $c^2/(2|f|)$ 在 $\gamma=|f|$ 达到。$D$ 描述的是耦合水位和速度后，固定 $\gamma$ 再取长波的那个慢根，不是动量方程的直接速度衰减项。即便 $\gamma$ 越大，单独作用于速度的耗散越强，也不推出所有耦合波数的谱实部单调；本题已给出长波慢支领先系数的反方向变化。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 均匀态的散度与水位梯度都为零，所以 $\eta(t)=\eta(0)$。把平面向量识别成复数时 $J$ 乘以 $i$，于是 $w'(t)=-(\gamma+if)w(t)$，即 $w(t)=w(0)e^{-(\gamma+if)t}$。因为旋度仍为零，$Q(t)=-(f/H)\eta(0)$ 是常量，和 (22.3) 右端为零相符。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 先取弱阻尼，$\gamma$ 的一阶系数是 $-c^2K^2/(f^2+c^2K^2)$，随后展开为 $-(c^2/f^2)K^2+O(K^4)$。反过来先取长波，$K^2$ 的一阶系数是 $-c^2\gamma/(\gamma^2+f^2)$，随后展开为 $-(c^2/f^2)\gamma+O(\gamma^3)$。两种次序给出同一混合项 $-c^2\gamma K^2/f^2$，但单参数公式中的余项各自只在另一参数固定时成立；单凭二者不能写出统一余量。若需统一展开，可视三次式为 $\lambda,\gamma,K^2$ 的解析函数，从 $\partial_\lambda p_{0,0}(0)=f^2\ne0$ 另作二参数隐函数论证。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_rotating_tidal_potential_susceptibility_and_low_frequency_crossover.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 当 $f=0$，横向方程与其余两式解耦；因 $\gamma>0$，可以消去 (23.2) 分子分母公因子 $s+\gamma$，得到
+$$
+  \mathcal T_\gamma=\frac{c^2K^2}{s^2+\gamma s+c^2K^2}.
+$$
+这就是第七章单个水位模态的阻尼振子传递式，本征频率 $cK$、速度阻尼 $\gamma$。它在 $(\omega,\gamma)=(0,0)$ 的分母为 $c^2K^2>0$，故两个次序极限同为一，不再有不交换现象。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 在 $s=0$ 且 $K>0$，质量方程先给 $U_\parallel=0$，横向方程给 $\gamma U_\perp=0$，最后纵向方程给 $gE+\Phi_0=0$。当 $K=0$ 时，势梯度恰为零，从一开始就没有这个驱动；均匀水位由总水量守恒确定，而非由给势加了多少空间常数来确定。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 将 $\alpha=1/2,\nu=1$ 代入 (23.4) 得
+$$
+ \frac{(1-i)/2}{1/2-i}=\frac{3+i}{5},\qquad
+ \left|\frac{3+i}{5}\right|=\frac{\sqrt{10}}5 .
+$$
+它有非零虚部，既不同于先令外势静止得到的 $1$，也不同于先令摩擦消失得到的 $1/2$。连振幅也确实与这两个值都不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 记 $q=c^2K^2$，在 $\omega=\Omega$ 时，(23.2) 分母展开为
+$$
+ -\gamma(2f^2+q)-i\Omega\gamma^2,
+$$
+而分子为 $q(\gamma-i\Omega)$。取模并约去分母的 $\gamma>0$，得
+$$
+ \gamma|\mathcal T_\gamma|
+ =\frac{q\sqrt{\gamma^2+\Omega^2}}{\sqrt{(2f^2+q)^2+\Omega^2\gamma^2}}
+ \longrightarrow \frac{q\Omega}{2f^2+q}>0.
+$$
+因此该频点的振幅按 $\gamma^{-1}$ 放大。这里 $\omega$ 固定为正，所以 $\omega/\gamma\to\infty$ 但 $\omega$ 本身不趋零，不能代入低频定理。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 用质量方程写 $U_\parallel=\omega E/(HK)$，用横向方程写 $U_\perp=-fU_\parallel/(\gamma-i\omega)$。再用 $E=-\mathcal T_\gamma\Phi_0/g$，结果是
+$$
+ |U_\parallel|^2+|U_\perp|^2
+  =\frac{\omega^2|\Phi_0|^2}{H^2 K^2 g^2}
+        |\mathcal T_\gamma|^2\left(1+\frac{f^2}{\gamma^2+\omega^2}\right).
+$$
+由 (23.5) 除去共同的量，并用 $c^2=gH$，得到
+$$
+ \frac{\operatorname{Im}\mathcal T_\gamma}{|\mathcal T_\gamma|^2}
+ =\frac{\gamma\omega}{c^2K^2}
+              \left(1+\frac{f^2}{\gamma^2+\omega^2}\right)>0.
+$$
+分母不为零：传递函数分子为 $c^2K^2(\gamma-i\omega)\ne0$，且分母不是谱根。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+质量条件是 $[q-sh]=[h(u-s)]=0$，故令共同值为 $j$。动量条件是 $[h u(u-s)+gh^2/2]=0$。在括号中用 $u=s+v$ 展开，得到 $sj+hv^2+gh^2/2$；$sj$ 在两侧同值，故剩下 $[j^2/h+gh^2/2]=0$。若 $h_+\ne h_-$，
+$$
+             j^2\frac{h_+-h_-}{h_-h_+}
+                    =\frac g2 (h_+^2-h_-^2),
+$$
+可约去非零差 $h_+-h_-$，即 $j^2=g h_-h_+(h_-+h_+)/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$h_+>h_-$，从 (24.4) 取 $j=\sqrt3>0$。相对速度为 $v_-=\sqrt3,v_+=\sqrt3/2$，实验室速度为 $u_-=\sqrt3-1/2,u_+=\sqrt3/2-1/2$。用相对速度除以各侧 $\sqrt{gh}$ 得 $\mathrm{Fr}_-=\sqrt3,\mathrm{Fr}_+=\sqrt3/(2\sqrt2)$。能量缺口为 $\sqrt3(2-1)^3/(4\cdot1\cdot2)=\sqrt3/8$，正号表明这道波前在机械能意义下可接受。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+只交换左右时，原来两处的 $h(u-s)$ 相等，故共同通量仍是同一个 $j$；但 $h_+-h_-$ 反号，$\mathcal D$ 也反号，原来的耗能间断变为增能间断。空间镜像则不只交换左右，$u,s$ 也都反号，因此 $j$ 与深度差同时反号。式 (24.4) 中它们各贡献一次变号，能量缺口保持不变；同一物理间断的可接受性不应取决于横坐标朝哪边。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+由 $\mathrm{Fr}_-^2=r(1+r)/2$，取正根
+$$
+                   r=\frac{\sqrt{1+8\mathrm{Fr}_-^2}-1}{2}.
+$$
+令 $r=1+\delta$，得 $\mathrm{Fr}_-^2=1+\tfrac32\delta+\tfrac12\delta^2$，所以 $\mathrm{Fr}_--1=\tfrac34\delta+O(\delta^2)$。把机械能通量缺口除以正质量通量 $j$，给每单位质量的能量损失 $g h_-\delta^3/[4(1+\delta)]$。若以水头长度计，再除以 $g$，首项为 $h_-\delta^3/4$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+若强行要求 $s[u]=[u^2/2+gh]$，就有 $[u^2/2-su+gh]=0$，等价于 $[v^2/2+gh]=0$，差的常数只是 $-s^2/2$。但机械能通量缺口等于 $-j[v^2/2+gh]$，于是它必须为零；而满足动量跳跃条件且 $h_+\ne h_-$ 时，(24.3) 给 $j\ne0$，(24.4) 给缺口非零。这说明光滑解上的乘除与链式恒等式，不自动给出等价的间断弱形式。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+稀疏支的导数为 $\sqrt{g/h}$，在 $h_K$ 的左极限为 $\sqrt{g/h_K}$。压缩侧写成 $(h-h_K)S(h)$，其中 $S(h)=\sqrt{g(1/h+1/h_K)/2}$ 在 $h_K$ 连续光滑，其右导数在接头处就是 $S(h_K)=\sqrt{g/h_K}$，因为乘在 $S'(h)$ 前的 $h-h_K$ 为零。两支在接头都取零，且一阶导数相同。因而换波型时方程不会出现一阶折角，但这不要求两支曲线在全部深度上相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+在 $h=2$，左边为 $2(\sqrt2-2)+\sqrt3/2<0$；在 $h=3$，左边为 $2(\sqrt3-2)+2\sqrt{2/3}>0$。例如首个不等式可用 $\sqrt2<3/2$、$\sqrt3/2<1$，第二个用 $\sqrt3>3/2$、$2\sqrt{2/3}>1$。由严格单调性有 $2<h_*<3$。第一支是稀疏波，第二支是压缩波。第一支扇头为 $u_L-c_L=-2$，扇尾为 $u_*-c_*=4-3\sqrt{h_*}<4-3\sqrt2<0$；整个扇形处在负的 $\xi$ 上。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+对 $a=0$ 初值无间断，$h_*=1,u_*=0$。对 $0<a<2$，两侧的 $f$ 相同，正根小于一，故用两个稀疏支。式 (25.4) 成为 $4(\sqrt h-1)+2a=0$，解得 $h_*=(1-a/2)^2$，代回任一速度式得 $u_*=0$。$a=2$ 时没有正深度中态，两扇的干边都在零速处相遇；$a>2$ 时左干边为 $2-a$、右干边为 $a-2$，中间有宽度 $(2a-4)t$ 的干区。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$c_L=2,c_R=1$，左干边速度 $A_L=-4+4=0$，右干边速度 $A_R=3-2=1$。故 $0<x<t$ 是干区，宽度为 $t$（在所给无量纲坐标中）。若只改右速度，令 $u_R-2=A_L=0$，得 $u_R=2$；这时 $u_R-u_L=6=2(c_L+c_R)$，两扇恰在零深点相接。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+按新参数记波曲线为 $\widetilde f_K$。稀疏支中的平方根按 $\sqrt\lambda$ 变化；压缩支中的深度差乘 $\lambda$，根号中的逆深度除 $\lambda$，变化同样为 $\sqrt\lambda$。故 $\widetilde f_K(\lambda h)=\sqrt\lambda f_K(h)$，(25.4) 整体乘 $\sqrt\lambda$，有 $\widetilde h_*=\lambda h_*,\widetilde u_*=\sqrt\lambda u_*$（若中态存在）。干区条件中两侧也同乘 $\sqrt\lambda$，所以不改变波型；两条干边和扇边速度都乘 $\sqrt\lambda$。由 (24.2)，间断速度也乘 $\sqrt\lambda$，因为 $q$ 乘 $\lambda^{3/2}$、$h$ 乘 $\lambda$。新剖面为
+$$
+          \widetilde h(\xi)=\lambda h(\xi/\sqrt\lambda),
+                \qquad \widetilde q(\xi)=\lambda^{3/2}q(\xi/\sqrt\lambda);
+$$
+湿区 $\widetilde u(\xi)=\sqrt\lambda u(\xi/\sqrt\lambda)$，干区无需指定 $u$。
+
+</div>

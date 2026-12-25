@@ -39,6 +39,8 @@
 30. [不必把整张等时线画出来，也能算一推的相位响应](30_adjoint_phase_response_and_finite_time_forcing.md)
 31. [只在整周期读数，怎样让慢方程再准一阶](31_periodic_averaging_primitives_and_slow_time_errors.md)
 32. [周期驱动之后，什么时候会锁住相位而不是继续滑动](32_forced_phase_locking_and_return_map_tongues.md)
+33. [迭代终于会离开零点附近，为什么等待时间还能很长](33_neutral_fixed_point_escape_and_intermittency_tails.md)
+34. [从稳态随便挑一个时刻，为什么看到的等待会更长](34_induced_towers_and_stationary_forward_return_tails.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +67,5 @@
 第二十九章显式求连续稳定振子的等时线与渐近相位；第三十章用伴随方程核对相位梯度，计算瞬时扰动和有限时间弱输入。
 
 第三十一章扣除慢流自身位移，以交换子构造二阶整周期修正并恢复圈内快振动；第三十二章用相位返回映射及导数证明锁定、舌区边界和平均漂移。
+
+第三十三章从中性固定点的反幂坐标得到间歇逃逸尾；第三十四章构造诱导回返塔，区分基底回返与稳态前向等待的指数。

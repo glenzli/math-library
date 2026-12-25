@@ -129,6 +129,16 @@
       "title": "第二十三章　按梯度实际到达顺序更新，后悔能否只随累积延迟增加"
     },
     {
+      "id": "fixed-share-switching-experts-and-path-prior",
+      "file": "24_fixed_share_switching_experts_and_path_prior.md",
+      "title": "第二十四章　最好的专家中途换过，为什么权重更新也要允许换人"
+    },
+    {
+      "id": "unknown-switch-counts-beta-mixture-and-log-loss-lower-bounds",
+      "file": "25_unknown_switch_counts_beta_mixture_and_log_loss_lower_bounds.md",
+      "title": "第二十五章　不知道会换几次专家，能否只多付一点描述代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

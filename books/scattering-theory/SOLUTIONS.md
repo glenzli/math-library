@@ -938,3 +938,253 @@ $$
 这里微分量为能量，若直接把波数判别式的导数当成能量导数会给错误的前置常数。
 
 </div>
+
+## 第二十章
+
+[回到本章习题](20_lattice_green_function_and_single_defect_bound_state.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** $r=-1/2$，平方根 $\sqrt{E^2-4}=3/2$，所以 $g_0=-2/3$、$g_1=1/3$、$g_2=-1/6$。除零点外，$E=r+r^{-1}$ 保证递推；零点有 $Eg_0-g_1-g_{-1}=5/3-2/3=1$，符合单位点源。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** 格点整体平移是保持 $\ell^2$ 范数的酉算子，并且和自由链 $H_0$ 交换。它把零点缺陷搬到 $m$，所以 $E$ 仍为 $\operatorname{sgn}(v)\sqrt{4J^2+v^2}$，归一化向量改为
+$$
+u_n=\sqrt{\frac{1-r_*^2}{1+r_*^2}}\,r_*^{|n-m|}.
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 写 $p=|r_*|\in(0,1)$。由带外递推和标量缺陷条件，
+$$
+p+p^{-1}=\frac{|E_*|}{J},\qquad
+p^{-1}-p=\frac{|v|}{J}.
+$$
+因此 $|u_0|^2=(1-p^2)/(1+p^2)=|v|/|E_*|$。小改动时该比例趋零，振型分布在很多格点；强改动时该比例趋一，归一化的平方质量留在缺陷点。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** $W=W^{-1}$。任意相邻的指数 $n,n+1$ 奇偶相反，所以 $WH_0 W=-H_0$。零点投影与 $W$ 交换，给 $WH_vW=-H_0+v(\delta_0\delta_0^\ast)=-H_{-v}$。本征值随之变号；乘上 $(-1)^n$ 把 $r_*^{|n|}$ 变成 $(-r_*)^{|n|}$，不改振幅的绝对值和范数。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 在所有缺陷之外的一段右尾，$E=2J$ 的自由递推重根是 $1$，故 $u_n=a+bn$；$E=-2J$ 时重根为 $-1$，故 $u_n=(-1)^n(a+bn)$。两者只有 $a=b=0$ 才平方可和。任意位置的方程
+$$
+ J u_{n-1}=(E-v_n)u_n-Ju_{n+1}
+$$
+允许从两个连续的零点向左推到任何格点，因为始终有 $J>0$。于是整个向量为零；不需对各 $v_n$ 的符号加限制。
+
+</div>
+
+## 第二十一章
+
+[回到本章习题](21_two_lattice_defects_parity_threshold_and_splitting.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 方程为 $J(r^{-1}-r)=v(1\pm r)$。在 $0<r<1$，可分别约去 $1+r$ 和 $1-r$，得 $r_+=J/(J+v)$，以及存在时的 $r_-=J/(v-J)$。后者在 $(0,1)$ 当且仅当 $v>2J$。代入给定参数，$r_+=1/4$、$r_-=1/2$，所以 $E_+=17/4$，$E_-=5/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** $J(r^{-1}-r)=v(1-r^2)$。于 $0<r<1$ 约去 $1-r^2$，得到 $r=J/v$，因此反相态需要 $v>J$。在 $v=J$ 恰算到 $r=1$，已经离开约分时允许的区间，也是带边而非带外。即便试在原始递推上找解，带边的自由尾部也不可能非零且平方可和。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 在 $\kappa_*$，$vK_+(\kappa_*)=1+e^{-L\kappa_*}>1$，$vK_-(\kappa_*)=1-e^{-L\kappa_*}<1$。由于两通道函数严格递减，回到一的根满足 $\kappa_-<\kappa_*<\kappa_+$。能量 $2J\cosh\kappa$ 在正半轴严格递增，故有结论。点间 Green 响应为正，两处同相时把响应加到本地点源上，反相时则相减，因而两根分处单点根两侧。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 对带外 $E$，取第零点和第 $L$ 点方程，得到
+$$
+ \begin{pmatrix}
+ 1-v_1g_0&-v_2g_L\\
+ -v_1g_L&1-v_2g_0
+ \end{pmatrix}
+ \binom{u_0}{u_L}=0.
+$$
+因此行列式 $(1-v_1g_0)(1-v_2g_0)-v_1v_2 g_L^2$ 必为零。反过来非零矩阵解恢复 $u_n=v_1u_0g_n+v_2u_Lg_{n-L}$；该向量在两个缺陷点的取值仍是原来的非零矩阵解，所以也确是非零本征向量。条件是充要的。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 单点能量 $E_*=5/2$，衰减因子 $e^{-\kappa_*}=1/2$，于是
+$$
+ 2^L(E_+-E_-)\longrightarrow \frac{2v^2}{E_*}=\frac95.
+$$
+远距离公式要求两根都已出现；此参数下反相门槛 $3/2>2/L$ 在整数 $L\ge2$ 时成立，但 $L=1$ 时不成立。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1　解。** 因 $\dot u_n=iJ(u_{n+1}+u_{n-1})$，所以
+$$
+ \partial_t|u_n|^2=2\operatorname{Re}(\bar u_n\dot u_n)
+  =-2J\operatorname{Im}(\bar u_n u_{n+1})+2J\operatorname{Im}(\bar u_{n-1}u_n)
+  =j_{n-1}-j_n.
+$$
+对 $u_n=e^{ikn}+r e^{-ikn}$，乘积 $\bar u_nu_{n+1}$ 的两个对角项为 $e^{ik}$ 和 $|r|^2e^{-ik}$，两个交叉项为 $r e^{-ik(2n+1)}$ 和它的共轭，其和实数。故 $j_n=2J\sin k(1-|r|^2)$，没有交叉流量。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2　解。** 在 $E=\varepsilon$，侧支方程变成 $0=\gamma u_0$，故 $u_0=t=1+r=0$，于是 $t=0$、$r=-1$。零点的主链方程给出 $\gamma a=iv r=-iv$，所以 $a=-iv/\gamma$，不必用除以 $E-\varepsilon$ 的消元。左端入射与反射流量分别为 $v$ 与 $-v$，净流量为零，右端透射流量也为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3　解。** 由于 $|\varepsilon|>2J$，传播带内 $v>0$ 且 $\Delta\ne0$。在 $T=v^2\Delta^2/(v^2\Delta^2+\gamma^4)$ 中，分子正、分母严格更大，故 $0<T<1$。两边取 $E\to\pm2J$ 的带内极限均有 $v\to0$、$\Delta$ 有界，故 $T\to0$。这是可传播通道趋向零流速的极限；带内没有 $T=0$ 的能量。带内共振零点的入射速度正，不能用同一个理由解释。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4　解。** 在带内，$T=1/2$ 当且仅当 $|E-\varepsilon|v(E)=\gamma^2$。令 $g(E)=(E-\varepsilon)v(E)$，则 $g(\varepsilon)=0$、$g'(\varepsilon)=v_0>0$。因 $v$ 在该内点附近光滑，选一个固定小邻域使 $g'>0$，并让 $\gamma^2$ 足够小到 $\pm\gamma^2$ 都在该邻域的像内。两方程 $g(E)=\pm\gamma^2$ 各有唯一解。局部逆的展开为 $g^{-1}(y)=\varepsilon+y/v_0+O(y^2)$，代入 $y=\pm\gamma^2$ 即得所求。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5　解。** 令 $j_{\rm side}=2\gamma\operatorname{Im}(\bar a u_0)$，取正方向为从主链零格流往旁支。用 $i\dot a=\varepsilon a+\gamma u_0$ 及零格的演化式可得
+$$
+ \partial_t |a|^2=j_{\rm side},\qquad
+ \partial_t|u_0|^2=j_{-1}-j_0-j_{\rm side}.
+$$
+加和时旁支流量抵消。实能量定态的幅度只乘相位，故 $\partial_t|a|^2=0$，即 $j_{\rm side}=0$。也可直接核对：$E\ne\varepsilon$ 时 $a$ 为 $u_0$ 的实倍数；$E=\varepsilon$ 时 $u_0=0$。没有净流不等于振幅为零。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1　解。** 只有一个可见能量 $\lambda$，其权重是 $\|w\|^2$，所以 $\Sigma(E)=\|w\|^2/(E-\lambda)$，只有 $E=\lambda$ 全反射。暗空间为 $w^\perp$，维数 $m-1$。在 $E\ne\lambda$ 时 $a=w t/(E-\lambda)$ 唯一；在 $E=\lambda$ 时 $t=0$，并且所有散射解的侧支部分为 $a=-iv w/\|w\|^2+d$，其中 $d\in w^\perp$ 任意。增添 $d$ 不改变 $w^*a$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2　解。** 可见权重分别为 $4,1$，所以 $\Sigma(E)=4/(E+1)+1/(E-1)$。令它为零，得 $5E-3=0$，即 $E=3/5$ 在带内。由 (23.3) 有 $t=1$，于是
+$$
+ a=(EI-A)^{-1}w
+   =\begin{pmatrix}2/(8/5)\\1/(-2/5)\end{pmatrix}
+   =\begin{pmatrix}5/4\\-5/2\end{pmatrix}.
+$$
+反馈恰为 $2(5/4)-5/2=0$，但两个旁支振幅都非零。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3　解。** 若半链尾为 $u_n=C e^{ikn}+D e^{-ikn}$，则 $N$ 项模平方的平均为 $|C|^2+|D|^2$ 加上
+$$
+ 2\operatorname{Re}\!\left(C\bar D\frac1N\sum_{n=1}^N e^{2ikn}\right).
+$$
+因 $0<k<\pi$，几何和有界，交叉项趋零。平方可和要求整个平均为零，故 $C=D=0$。左尾同理。在 $E=\pm2J$，特征方程重根为 $\mp1$，半链尾形为 $(C+Dn)(\mp1)^n$。若 $D\ne0$ 则增长，若 $D=0,C\ne0$ 则模为常数，均不平方可和。故带边也没有带非零主链分量的平方可和本征态；侧支自身仍可有恰在边缘的暗态。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4　解。** 侧支第二个坐标对应 $E=0$，与 $w$ 正交，因此主链为零、侧支 $a=(0,1,0)^\mathsf T$ 是本征态，并张成这一带内暗空间。可见极点为 $-1$ 和 $1$，即两个透射零点。反馈 $\Sigma(E)=1/(E+1)+4/(E-1)$ 的唯一零点是 $E=-3/5$，所以那里完全透射。在 $E=0$，$\Sigma(0)=-3$ 而 $v=2$，故 $T(0)=4/(4+9)=4/13$。暗态的存在并没有迫使透射在该能量处取得极值。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5　解。** 令 $C=v_0/(2\gamma^2)$，代 $x=C\delta^2 y$ 入反馈式，得到
+$$
+ \frac{\Sigma}{v}
+ =-\frac{v_0}{v}\frac{y}{1-C^2\delta^2 y^2}.
+$$
+在固定的有界 $y$ 区间，$\delta\to0$ 时能量留在带内，$v_0/v$ 一致趋一，另一个分母也一致趋一，因此该比值一致趋于 $-y$，代入 $T=1/[1+(\Sigma/v)^2]$ 即有结论。任意足够小的正 $\delta$ 都有 $T(\varepsilon)=1$；若直接取 $\delta=0$，反馈在 $\varepsilon$ 有一个权重 $2\gamma^2$ 的可见极点，且有一个暗态，此时 $T(\varepsilon)=0$。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 记 $\delta=v-v_0$。在行波基中，导线转移 $T(v_0,E)$ 是对角阵；其余只有左上元增量 $\delta$。把这个增量施加到第一列 $(e^{ik},1)^{\mathsf T}$，再用 $Z_k^{-1}$ 的第二行 $(-1,e^{ik})/(2i\sin k)$，可得 $\beta=-\delta e^{ik}/(2i\sin k)$。因此
+$$
+                    \mathcal T_1=\frac1{1+\delta^2/(4\sin^2 k)}.
+$$
+势值不改时 $\delta=0$，没有反射；离近带边时固定势差的反射一般变强。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 令 $(t,0)^{\mathsf T}=M(1,r)^{\mathsf T}$。第二行给 $r=-\beta/\bar\alpha$；代入第一行并用行列式为一，得 $t=1/\bar\alpha$。因此 $|t|^2=|\alpha|^{-2}$，且 $|r|^2+|t|^2=(|\beta|^2+1)/|\alpha|^2=1$，这两项是同势导线上的流比。Frobenius 范数平方为 $2|\alpha|^2+2|\beta|^2=4|\alpha|^2-2$，所以透射率是 $4/(\|M\|_F^2+2)$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** $T(v_B,E)^{-1}=\begin{pmatrix}0&1\\-1&v_B-E\end{pmatrix}$，乘以 $T(v_A,E)$ 得 $\begin{pmatrix}1&v_A-v_B\\0&1\end{pmatrix}$。对 $y\ne0$，方向比 $x/y$ 在迭代下等差改变，步长非零，故其轨道不可能包含在有限不变集中。剩下的唯一候选 $[1:0]$ 被 $T(v_A,E)$ 送到 $[v_A-E:1]$，不是同一方向。因此不存在非空有限不变集。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** $E-v_0$ 不变，所以导线波数 $k$ 不变；每个格点的 $v_n-E$ 也不变，故转移矩阵和完整乘积不变。由范数极限，Lyapunov 指数在相应平移后的新能量上等于原值。由共轭矩阵公式，有限样本的透射率恰好也不变。这是加同一个势能常数不会改变相对波动的离散版本。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 在 $E=v$，$T(v,v)=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，故两个相邻同势格点的矩阵积为 $-I$。在导线基下仍是 $-I$，没有反向波，透射率为一。单个格点因 $v\ne v_0$ 而有 $\mathcal T_1=[1+(v-v_0)^2/(4\sin^2 k)]^{-1}<1$，两次相乘就小于一。实际并非乘概率，而是先乘带相位的矩阵。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $T(v_A,v_A)=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，平方后为 $-I$，故与任何 $B$ 单元矩阵对易。完整样本在共振点的乘积为 $(-1)^{m_A}T(v_B,v_A)^{2m_B}$，不依赖排列。若从中间截断，有一张 $T(v_A,v_A)$ 没有与另一张同类矩阵结对；它不是标量矩阵，并且一般会引入反射，因此不能把它算进 $(-1)^{m_A}$ 再随意重排。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** $v_0=1$ 与 $B$ 势匹配，$T_B$ 在导线的行波基中对角，所以 $D_B$ 也对角，$\mathcal T=1$。$v_0=0$ 时导线波数为 $k=\pi/2$，单个 $B$ 格点在导线基中的 $|\beta|=1/2$。又因 $\operatorname{tr}T_B=1$、$\det T_B=1$，有 $T_B^2=T_B-I$，左下元的模仍为 $1/2$。因此 $\mathcal T=1/(1+1/4)=4/5$，说明共振时不匹配的导线仍可有反射。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** $T_B=\begin{pmatrix}2&-1\\1&0\end{pmatrix}=I+K$，$K=\begin{pmatrix}1&-1\\1&-1\end{pmatrix}$、$K^2=0$，故 $T_B^{2m_B}=I+2m_BK$。导线 $k=\pi/2$ 时单个 $B$ 的 $|\beta|=|2-0|/(2\sin(\pi/2))=1$；减去恒等矩阵不改左下元，所以 $\beta$ 在总乘积中的模是 $2m_B$。于是 $\mathcal T_{2N}=1/(1+4m_B^2)$，$N^2\mathcal T_{2N}\to1/(4p_B^2)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** $T_B$ 的绝对半迹是 $3/2$，增长每个 $B$ 格点为 $\lambda=\operatorname{arcosh}(3/2)$。长度 $2N$ 中有 $2m_B$ 个这样的格点，所以 $\gamma_{\rm site}=(2/5)\lambda$，且 $\log\mathcal T_{2N}/(2N)\to-(4/5)\lambda$。如果把 $\log\|P_{2N}\|$ 除以 $N$ 而不是 $2N$，所得每单元指数是 $(4/5)\lambda$，恰多一倍；这不是物理衰减变快，只是长度单位不同。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 共振处 $D_A=-I$，在所有基下都是等距矩阵。$T_B$ 的两根为不同的共轭单位模复数；由一个复特征向量的实部和虚部得到固定实基，使 $T_B$ 变成实旋转，于是 $D_B$ 的范数也为一。在同一基下，失谐 $\varepsilon$ 造成的矩阵差范数至多为 $C|\varepsilon|$，故乘积范数至多为 $(1+C|\varepsilon|)^N$，换回物理基只多固定常数。这个证明不比较不同单元的累积相位如何抵消，也没有给出增长下界，只能控制上界，不能决定更精细的首项。
+
+</div>

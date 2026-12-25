@@ -35,6 +35,100 @@
 25. [Gaussian Fock 核与最小范数解](25_gaussian_fock_kernel_and_canonical_dbar_solution.md)
 26. [局部函数在重叠处有差，怎样补成全空间的解](26_global_smooth_dbar_and_additive_cousin_gluing.md)
 27. [过渡函数不能直接取对数，怎样拼出全纯的非零截面](27_radial_transport_and_multiplicative_cousin_gluing.md)
+28. [全纯芽环的有限生成](28_noetherian_rings_of_holomorphic_germs.md)
+29. [首一方程的有限投影和判别式](29_finite_hypersurface_projections_and_discriminants.md)
+30. [根的循环与收敛 Puiseux 参数](30_convergent_puiseux_parametrization.md)
+31. [二项曲线的归一化与导子](31_binomial_curves_normalization_and_conductor.md)
+32. [全纯芽的不可约分解与唯一性](32_unique_factorization_of_holomorphic_germs.md)
+33. [亚纯芽、零与极点的局部除子](33_meromorphic_germs_and_local_divisors.md)
+34. [解析集上的有界全纯延拓](34_bounded_extension_across_analytic_sets.md)
+35. [无共同局部因子的 Hartogs 延拓](35_hartogs_extension_without_common_factors.md)
+36. [全纯凸包的 Cauchy 余量和边界距离](36_cauchy_margins_of_holomorphic_hulls.md)
+37. [Cartan–Thullen 判据与不能延拓的函数](37_cartan_thullen_and_generic_nonextension.md)
+38. [解析圆盘的连续性原理](38_continuity_principle_for_analytic_discs.md)
+39. [Oka 距离引理及多重次调和穷竭](39_oka_distance_lemma_and_psh_exhaustions.md)
+40. [光滑最大值与严格 psh 穷竭](40_regularized_maximum_and_smooth_exhaustions.md)
+41. [Levi 边界的必要条件与严格正情形](41_levi_boundary_tests_and_strict_psh_collars.md)
+42. [带边界的加权基本恒等式](42_weighted_dbar_identity_with_boundary.md)
+43. [局部化的带权解估计与 Levi 问题](43_localized_dbar_and_the_levi_problem.md)
+44. [Oka–Weil 逼近与加权修正](44_oka_weil_approximation_by_weighted_dbar.md)
+45. [Runge 包含与全纯凸包判据](45_runge_pairs_and_holomorphic_hulls.md)
+46. [拟凸域的加法 Cousin 问题与亚纯主部](46_global_additive_cousin_on_pseudoconvex_domains.md)
+47. [全纯线丛的乘法拼接及其拓扑障碍](47_holomorphic_line_bundles_and_topological_obstructions.md)
+48. [高次数 Dolbeault 求解与内部正则性](48_higher_dolbeault_solvability_and_regularities.md)
+49. [拟凸域上的全纯 de Rham 复形](49_holomorphic_de_rham_on_pseudoconvex_domains.md)
+50. [复射影空间、齐次坐标与线丛 O(k)](50_projective_space_and_homogeneous_line_bundles.md)
+51. [典范丛与 Fubini–Study 形式](51_canonical_bundle_and_fubini_study_form.md)
+52. [光滑射影超曲面的法丛与伴随公式](52_smooth_projective_hypersurfaces_and_adjunction.md)
+53. [Poincaré 留数与平面射影曲线上的微分](53_poincare_residue_and_plane_curves.md)
+54. [射影标准图上的齐次 Laurent 展开](54_laurent_cochains_on_projective_charts.md)
+55. [射影线丛的 Čech 上同调](55_cech_cohomology_of_projective_line_bundles.md)
+56. [全纯延拓与射影超曲面的截面限制](56_holomorphic_extension_and_projective_restriction.md)
+57. [平面曲线的次数与全纯微分](57_degree_and_canonical_forms_of_plane_curves.md)
+58. [射影线丛的 Čech–Dolbeault 比较](58_cech_dolbeault_comparison_on_projective_space.md)
+59. [光滑射影超曲面的 Čech 限制列](59_cech_restriction_sequence_for_projective_hypersurfaces.md)
+60. [射影 Euler 正合列与全局向量场](60_projective_euler_sequence_and_vector_fields.md)
+61. [Chern 联络与射影切丛的第一曲率形式](61_chern_connections_and_projective_first_curvature.md)
+62. [Chern–Weil 形式与联络的迁移](62_chern_weil_forms_and_transgression.md)
+63. [Poincaré–Lelong 公式与射影超曲面的陈数](63_hypersurface_chern_numbers_and_poincare_lelong.md)
+64. [Kähler 势与全纯正规坐标](64_kahler_potentials_and_normal_coordinates.md)
+65. [Kähler 恒等式与 Laplace 算子](65_kahler_identities_and_laplacians.md)
+66. [调和代表与紧致 Kähler Hodge 分解](66_hodge_decomposition_and_harmonic_representatives.md)
+67. [原始形式与 Hard Lefschetz](67_primitive_forms_and_hard_lefschetz.md)
+68. [ddᶜ 引理与整体 Kähler 势](68_ddc_lemma_and_global_kahler_potentials.md)
+69. [紧致 Kähler 流形的形式性](69_formality_of_compact_kahler_manifolds.md)
+70. [复流形的光滑点爆破](70_blowing_up_a_smooth_point.md)
+71. [爆破的严格变换与典范丛差异](71_strict_transforms_and_canonical_discrepancy.md)
+72. [点爆破的 Kähler 度量](72_kahler_metrics_on_point_blowups.md)
+73. [例外交数、典范数和爆破体积](73_exceptional_intersections_and_blowup_volumes.md)
+74. [光滑点爆破的 de Rham 上同调环](74_de_rham_cohomology_ring_of_a_point_blowup.md)
+75. [爆破下的 Hodge 数与典范截面](75_hodge_numbers_and_canonical_sections_under_blowup.md)
+76. [Carathéodory 和 Kobayashi 内蕴伪距离](76_caratheodory_and_kobayashi_distances.md)
+77. [单位球和多圆盘的内蕴距离与无穷小量](77_intrinsic_metrics_on_ball_and_polydisc.md)
+78. [张紧性与超凸域](78_tautness_and_hyperconvex_domains.md)
+79. [极值圆盘与内蕴度量拓扑](79_extremal_discs_and_intrinsic_metric_topology.md)
+80. [凸域的完备性与穿孔球](80_kobayashi_completeness_and_punctured_balls.md)
+81. [实强凸边界的切球与各向异性估计](81_anisotropic_boundary_bounds_from_tangent_balls.md)
+82. [多复 Green 函数与圆盘内蕴界](82_pluricomplex_green_function_and_intrinsic_bounds.md)
+83. [Green 包络正则化与超凸边界值](83_green_envelopes_and_hyperconvex_boundary_values.md)
+84. [光滑复 Monge–Ampère 比较原理](84_smooth_complex_monge_ampere_and_comparison.md)
+85. [径向 Monge–Ampère 与单点质量](85_radial_monge_ampere_and_dirac_mass.md)
+86. [局部混合 Monge–Ampère 质量估计](86_local_mixed_monge_ampere_mass_estimates.md)
+87. [连续势 Monge–Ampère 与一致逼近](87_continuous_psh_monge_ampere_by_uniform_approximation.md)
+88. [连续势比较与最大多重次调和函数](88_continuous_comparison_and_maximality.md)
+89. [相对 Monge–Ampère 容量与同心球](89_relative_monge_ampere_capacity_of_balls.md)
+90. [Bergman 导数极值与完备性](90_bergman_derivative_extremals_and_completeness.md)
+91. [Bergman 度量的 Kähler 曲率](91_curvature_of_bergman_metrics.md)
+92. [Bergman 射影嵌入与 diastasis](92_bergman_projective_embedding_and_diastasis.md)
+93. [Berezin 变换与边界集中](93_berezin_transform_and_boundary_concentration.md)
+94. [单项式奇点与可积性临界值](94_monomial_singularities_and_integrability_thresholds.md)
+95. [乘子理想与 Newton 多面体](95_monomial_multiplier_ideals_and_newton_polyhedra.md)
+96. [正规交叉修改下的积分判据](96_integrability_under_normal_crossing_modifications.md)
+97. [尖点逐次爆破与奇异指数](97_cusp_resolution_and_singular_exponents.md)
+98. [正流与对数奇点迹质量](98_positive_currents_and_logarithmic_trace_mass.md)
+99. [显式修改下的 Poincaré–Lelong 公式](99_poincare_lelong_via_explicit_modifications.md)
+100. [Lelong 数与径向质量单调性](100_lelong_numbers_and_radial_mass_monotonicity.md)
+101. [Lelong–Jensen 球面均值与解析消失阶](101_lelong_jensen_spherical_means_and_analytic_order.md)
+102. [Lelong 数的上半连续性与弱极限](102_lelong_upper_semicontinuity_and_weak_limits.md)
+103. [球面最大值斜率与 Lelong 奇性比较](103_radial_suprema_and_lelong_comparison.md)
+104. [紧 Kähler Monge–Ampère 与 Calabi 唯一性](104_compact_kahler_monge_ampere_and_calabi_uniqueness.md)
+105. [Aubin–Mabuchi 能量与变分方程](105_aubin_mabuchi_energy_and_variational_equation.md)
+106. [Kähler 势测地线与齐次 Monge–Ampère](106_kahler_potential_geodesics_and_homogeneous_monge_ampere.md)
+107. [Mabuchi K-能量与常标量曲率](107_mabuchi_k_energy_and_constant_scalar_curvature.md)
+108. [Kähler 标量曲率的线性化](108_kahler_scalar_curvature_linearization.md)
+109. [Kähler–Ricci 流的势方程与比较](109_kahler_ricci_flow_potential_and_comparison.md)
+110. [环面对称 Kähler 势与矩坐标](110_toric_kahler_potentials_and_moment_coordinates.md)
+111. [Legendre 测地线与射影空间例子](111_legendre_geodesics_and_projective_examples.md)
+112. [矩坐标中的 Abreu 标量曲率公式](112_abreu_scalar_curvature_formula_in_moment_coordinates.md)
+113. [射影直线矩边界条件与常曲率](113_toric_projective_line_boundary_and_constant_curvature.md)
+114. [Hopf 流形与非 Kähler 几何](114_hopf_manifolds_and_non_kahler_geometry.md)
+115. [平衡、Gauduchon 与共形 Hermitian 几何](115_balanced_gauduchon_and_conformal_hermitian_geometry.md)
+116. [Bott–Chern、Aeppli 与 ddᶜ 障碍](116_bott_chern_aeppli_and_ddbar_obstructions.md)
+117. [Hopf 全纯线丛与 Gauduchon 度数](117_hopf_holomorphic_line_bundles_and_gauduchon_degree.md)
+118. [带线丛 Kähler 恒等式与 Kodaira 消失](118_twisted_kahler_identities_and_kodaira_vanishing.md)
+119. [Dolbeault–Serre 对偶与负线丛消失](119_dolbeault_serre_duality_and_negative_bundles.md)
+120. [Nakano 正性与向量丛消失](120_nakano_positivity_and_vector_bundle_vanishing.md)
+121. [Griffiths 正性与 Demailly–Skoda 扭转](121_griffiths_positivity_and_demailly_skoda_twist.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -57,3 +151,97 @@
 第二十四章从带权伴随和 Levi 交换子得到全空间 Hörmander 解估计，并交代共同图范数的逼近；第二十五章用 Gaussian 单项式算出 Fock 再生核和整函数系数形式的精确最小解。
 
 第二十六章用可加权的球壳控制得到全空间光滑解，再解决加法 Cousin 问题；第二十七章用径向平行搬运造出光滑非零截面，校正为全纯截面，实现已相容的局部零除子。
+
+第二十八章用首一除法与有限自由模的子模降维，证明全纯芽的理想有限生成；第二十九章以乘法矩阵计算重根参数，再比较有限覆盖中两根交换与两根各自有全局解析表达的情形。
+
+第三十章沿回路延续根，用循环长度读出使局部方程单值化的最小换变量次数，并得到收敛展开；第三十一章区分二项曲线的参数和原有全纯函数，计算其归一化、导子及缺失次数。
+
+第三十二章由 Gauss 引理与首一除法证明全纯芽的唯一分解；第三十三章将不可约方程的几何消失还原为整除，再按各因子计数亚纯芽的零与极点。
+
+第三十四章在固定圆周上把逐层可去奇点变成参数全纯的延拓，并处理受控的极点增长；第三十五章用首一余式与 Bézout 等式，在局部方程无公共不可约因子时直接从完整层得到无界延拓。
+
+第三十六章用导数测试与乘方把 Cauchy 估计传入全纯凸包，并证明全纯域必全纯凸；第三十七章对边界交集的各分支使用幂次扰动与 Baire 定理，给出 Cartan–Thullen 判据的反方向。
+
+第三十八章用全纯凸包或多重次调和次水平集约束移动圆盘，补齐连续 psh 的全纯拉回；第三十九章用三角近似构造全纯半径扰动，得到 Oka 距离引理和拟凸穷竭。
+
+第四十章用逐壳光滑最大值构造严格 psh 穷竭；第四十一章用补偿二次项的移动圆盘排除负 Levi 切向读数，并从有界域的严格正边界造出穷竭。
+
+第四十二章从伴随条件推导带边界的加权恒等式；第四十三章经光滑子域穷竭得到拟凸域上的估计，用对数奇权实现全纯分离，完成 Levi 判据的反向推导。
+
+第四十四章用有限全纯分离函数组和带权截断修正证明 Oka–Weil 逼近；第四十五章以全纯凸包刻画两个拟凸域之间的 Runge 包含，并区别内域不拟凸时的逼近。
+
+第四十六章由增长适配的带权解推广加法 Cousin 拼接与亚纯主部指定；第四十七章将光滑平凡化校正为全纯平凡，并给出去心平面积上的显式非平凡线丛。
+
+第四十八章区分高次数的弱存在和光滑求解，借最小范数解的内部椭圆方程完成 Dolbeault 消失；第四十九章逐型消去反全纯次数，证明全纯 de Rham 与光滑 de Rham 在拟凸域上的比较。
+
+第五十章用齐次坐标构造复射影空间，从 Hartogs 延拓识别各整数次线丛的全纯截面；第五十一章计算典范丛的换图因子，再由对数势构造 Fubini–Study 形式并核对曲率与积分归一化。
+
+第五十二章把齐次式的一阶读数拼成法丛映射，经最高外幂得到伴随公式；第五十三章从横向极点提取留数，在三次曲线上写出可跨越图边界的全纯微分。
+
+第五十四章证明齐次 Laurent 子级数可以跨图使用，解出射影直线上的差值拼接；第五十五章按负指标构造 Čech 降阶算子，计算标准覆盖上的各阶障碍。
+
+第五十六章用可除的光滑接缝和 Čech 消失证明超曲面截面限制满射；第五十七章由伴随与直线交点重数分别计算平面曲线的解析亏格和典范丛次数。
+
+第五十八章沿双复形的两个方向消元，比较射影线丛的 Čech 类与全局 Dolbeault 类；第五十九章对超曲面限制构造连接映射，再用全负系数配对计算顶次障碍。
+
+第六十章从直线的无穷小变化得 Euler 列并提升全局向量场；第六十一章用度量定出 Chern 联络，取曲率的迹并和射影切丛的行列式计算核对。
+
+第六十二章以 Bianchi 恒等式和联络路径证明高阶 Chern 类不依赖联络；第六十三章把横向对数奇点归一为一次零点，再计算射影超曲面的总 Chern 类与陈数。
+
+第六十四章从局部 Dolbeault 引理求 Kähler 势并用二次变换消去度量一阶导数；第六十五章以楔乘、收缩和局部分部积分证明 Kähler 交叉恒等式，比较三种 Laplace 算子。
+
+第六十六章从明确的紧致椭圆输入取得唯一调和代表，进而比较复类型；第六十七章用原始调和形式的加幂链证明 Hard Lefschetz 同构。
+
+第六十八章以 Green 算子和交叉伴随关系证明 ddᶜ 引理及同类 Kähler 形式的全局势；第六十九章把它用于保乘法的拟同构，区分形式性与调和代表逐点相乘。
+
+第七十章以方向图像闭包造出光滑点爆破并计算例外法丛；第七十一章区分 Jacobian 和方程的例外重数，通过节点与尖点比较平滑和横交。
+
+第七十二章截断对数势来补足例外方向，计算修正类的符号；第七十三章由例外积分公式统一计算体积、典范数和严格变换交数。
+
+第七十四章借两开集的 Mayer–Vietoris 列计算点爆破的 de Rham 环；第七十五章逐型计算 Hodge 数，并用 Hartogs 与 Jacobian 的阶数比较正、负次典范截面。
+
+第七十六章从 Schwarz–Pick 关系定义两种内蕴伪距离；第七十七章用球与多圆盘的显式自同构计算两种距离、无穷小范数与完备性。
+
+第七十八章区分有界映射极限和张紧性，以负的多重次调和穷竭与凸边界距离排除混合极限；第七十九章证明极值圆盘、局部链控制及 Carathéodory 极值函数存在。
+
+第八十章通过支撑半平面证明凸域完备，再以横向扰动构造穿孔球的等距反例；第八十一章以明确的实二次弯曲条件建立切球夹逼，比较复法向和复切尺度。
+
+第八十二章用对数极点和单圆盘代价夹住多复 Green 函数；第八十三章证明上包络保持多重次调和性，并用负穷竭确定边界极限。
+
+第八十四章以复 Hessian 行列式得到非线性体积算子，证明光滑点态与正则比较集积分比较；第八十五章明确计算径向球质量及对数正则化的 Dirac 极限。
+
+第八十六章用截断和闭形式积分分部建立光滑混合质量估计；第八十七章以逐因子差分证明测试积分稳定性，构建连续多重次调和势的混合测度。
+
+第八十八章以严格间隔与正则水平集通过弱极限推广比较原理，并由零质量推出最大性；第八十九章计算截平对数势的球面质量以及连续测试势的相对容量。
+
+第九十章用取值零子空间上的导数泛函比较 Bergman 与 Carathéodory 距离，推出凸域完备性；第九十一章计算球与多圆盘的曲率张量和 Einstein 归一化。
+
+第九十二章以全纯平方可和坐标建立射影嵌入、Fubini–Study 拉回及两点势；第九十三章利用核概率平均得到 Toeplitz 符号并计算单位球的边界集中行为。
+
+第九十四章以对数半径和非负方向衰减判据确定单项式解析奇点的可积阈值；第九十五章用 Newton 多面体内点、角向正交及有限极小指标计算乘子理想。
+
+第九十六章以 proper 修改的复 Jacobian 变换处理正规交叉数据，得到局部严格可积判据；第九十七章以三次显式爆破计算尖点的临界值与乘子理想。
+
+第九十八章由分布型二阶导数得到闭正流与迹测度，计算两个对数模型的局部质量；第九十九章利用正规交叉计算和 proper 推前建立奇异除子的 Poincaré–Lelong 公式，并应用于尖点。
+
+第一百章通过环域 Stokes 恒等式及正流卷积证明归一化质量单调并定义 Lelong 数；第一百零一章推广球面均值的积分关系，并以齐次项和圆盘次平均计算解析奇点的 Lelong 数。
+
+第一百零二章以固定半径的迹质量控制证明 Lelong 数对流与中心的联合上半连续性；第一百零三章结合径向凸性和 Poisson 核比较最大值斜率，推导最大值、坐标变换及全纯复合下的奇性规则。
+
+第一百零四章以紧流形积分分部证明固定 Kähler 类体积与 Calabi 唯一性，归约指定 Ricci 形式；第一百零五章推导 Aubin–Mabuchi 能量的一阶变分、直线凹性以及方程与极大点的等价。
+
+第一百零六章变分推导光滑 Kähler 势测地线，以 Schur 补对应齐次方程；第一百零七章由熵与混合能量导数建立 Mabuchi K-能量，将临界点识别为常标量曲率度量。
+
+第一百零八章求体积、Ricci 和标量曲率的精确线性化，检验 Einstein 情形的核；第一百零九章将固定类 Ricci 流化为抛物型势方程，并证明光滑比较、速度界与固定点识别。
+
+第一百一十章化环面对称复 Hessian 为实 Hessian 与矩映射，计算射影单纯形；第一百一十一章用 Legendre 变换线性化测地线方程并计算显式射影路径的能量和速度。
+
+第一百一十二章由三阶 Hessian 对称性推导标量曲率双重散度公式；第一百一十三章从紧化两端光滑正定性得到矩边界斜率，求出射影直线的全部旋转对称常标量曲率度量。
+
+第一百一十四章构造 Hopf 商流形并用拓扑和 Lee 周期区分 Kähler 与局部共形几何；第一百一十五章证明 Gauduchon 共形唯一性和 Hopf 模型的平衡障碍。
+
+第一百一十六章定义 Bott–Chern 与 Aeppli 类及积分配对，用 Hopf 精确正形式检测 ddᶜ 障碍；第一百一十七章计算 Hopf 伸缩特征线丛的全纯截面、陈形式和 Gauduchon 度数。
+
+第一百一十八章推广 Kähler 交换子，计算曲率特征值并推出 Kodaira 消失；第一百一十九章由调和代表与积分配对建立 Serre 对偶，给出负线丛和射影空间上同调的解析证明。
+
+第一百二十章计算高秩曲率交换子的精确形式，证明 Nakano 消失；第一百二十一章用反对称张量区分正性，并以 Gaussian 四阶矩证明行列式扭转定理。

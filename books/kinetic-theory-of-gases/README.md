@@ -29,6 +29,16 @@
 21. [总和与能量双约束的经验涨落投影](21_joint_momentum_energy_constraints_and_projected_fluctuations.md)
 22. [能量球面的增长维边际及高斯近似的比例极限](22_growing_sphere_marginal_total_variation_and_macroscopic_limit.md)
 23. [分块能量的 Dirichlet 分布与向量涨落](23_partitioned_sphere_energy_dirichlet_and_vector_fluctuations.md)
+24. [分到过多能量的宏观块，要付出多大概率代价](24_sphere_block_energy_large_deviations.md)
+25. [越过稀有阈值之后，超出的能量通常有多少](25_rare_block_energy_conditioning_and_endpoint_fluctuations.md)
+26. [Gaussian 连续速度、秩一色散与临界波数](26_gaussian_bgk_rank_one_dispersion_and_critical_wavenumber.md)
+27. [阈值两侧的密度更新与谱投影](27_gaussian_bgk_density_renewal_and_projection_divergence.md)
+28. [第二十八章　没有碰撞，密度条纹为什么也能渐渐消失](28_free_transport_phase_mixing_and_reversible_rephasing.md)
+29. [第二十九章　一点速度扩散，为什么能那么快抹掉空间上的不均匀](29_kinetic_velocity_diffusion_sharp_enhanced_decay.md)
+30. [速度有摩擦也有随机扰动时，空间模到底能衰减多快](30_kinetic_ornstein_uhlenbeck_joint_kernel_and_sharp_norm.md)
+31. [本征值看似很快，为什么非正规速度模仍能慢慢衰减](31_kinetic_ou_hermite_spectrum_and_nonnormal_projections.md)
+32. [第三十二章　许多随机碰撞之后，如何把一个速度分布一步步构造出来](32_kac_collision_wild_series_and_exact_moment_relaxation.md)
+33. [第三十三章　完整速度分布如何趋向高斯，而不只是几个矩趋对](33_kac_fourier_metric_contractivity_and_gaussian_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -38,4 +48,14 @@
 
 从壁面压强读到分布的动能矩，再从 Maxwell 分布的刻画读到齐次碰撞的守恒和熵耗散。第四章加入空间输运，计算局部通量及 Maxwell 闭合；第五章用 BGK 模型把守恒与松弛写成平衡附近的速度投影。第六、七章用只保留质量的双速模型分清有限速输运、短时通量松弛和扩散极限。第八章从可逆速度链和时间相关推出各向异性扩散张量，第九章证明多速度的周域扩散极限并分离初始层。第十章用修正能量证明有限速度周期模型的均匀平衡衰减；第十一章由双速入射数据得到稳态外推长度和瞬态扩散误差。
 
-第二十章用相对熵数据处理证明投影测量熵界及互无偏基取等情形；第二十一章证明总和与能量双约束的经验涨落投影，并比较纯纠缠与经典记录。
+第二十章由球面归一化的高斯坐标推导经验多项式中心极限；第二十一章处理总和与能量双约束下的经验涨落投影。第二十二章区分增长维边际的高斯近似与固定比例极限；第二十三章计算分块能量的联合密度与协方差。
+
+第二十四章证明宏观分块能量的大偏差，比较组总量与组内分配的成本；第二十五章区分稀有阈值后的指数余量与组内的中心极限波动。
+
+第二十六章计算 Gaussian 连续速度下的密度慢模和临界波数；第二十七章用更新方程求阈值两侧的密度衰减，并比较它与速度谱投影的稳定性。
+
+第二十八章区分自由输运的弱相混合、强范数守恒和可逆相位重合；第二十九章加入速度扩散，用 Fourier 与联立高斯转移核求锐的增强耗散。
+
+第三十章计算动理 OU 联合高斯核、精确模范数及相关信号；第三十一章给 Hermite 奇异值、复平移生成元谱和非正规首投影。
+
+第三十二章对空间均匀一维 Kac 概率碰撞方程构造 Wild 级数、随机树和四阶六阶精确矩演化；第三十三章在共同能量的概率测度上证明 Fourier 距离收缩、高斯平衡极限及四阶距离的尖锐指数。

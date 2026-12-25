@@ -184,6 +184,16 @@
       "title": "第三十四章　加权 Legendre 尾项界与一维 hp Ritz 逼近"
     },
     {
+      "id": "gauss-lobatto-quadrature-and-top-legendre-mode",
+      "file": "35_gauss_lobatto_quadrature_and_top_legendre_mode.md",
+      "title": "第三十五章　求积点就是插值点时，集中质量究竟改了哪个模态"
+    },
+    {
+      "id": "rank-one-exact-mass-and-tensor-product-spectrum",
+      "file": "36_rank_one_exact_mass_and_tensor_product_spectrum.md",
+      "title": "第三十六章　不组装完整矩阵，怎样补回高阶单元丢掉的质量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

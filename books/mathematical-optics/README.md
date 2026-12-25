@@ -31,6 +31,24 @@
 22. [绕过三种偏振后，干涉条纹为何移位](22_polarization_triangle_and_pancharatnam_phase.md)
 23. [圆环瞳孔的重叠几何与归一化反差差异](23_annular_pupil_overlap_and_normalized_contrast_tradeoff.md)
 24. [光瞳相位差方差与小像差时的传递函数](24_pupil_phase_variance_and_small_aberration_transfer.md)
+25. [圆孔离焦时，接近截止的条纹为何又接近理想反差比例](25_circular_pupil_defocus_and_cutoff_scaling.md)
+26. [按哪一段条纹对焦，决定应补多少二次相位](26_weighted_contrast_focus_and_aberration_projection.md)
+27. [圆孔点像的包围能量和长尾](27_circular_pupil_encircled_energy_and_long_tails.md)
+28. [均方光斑宽度与圆孔的 Dirichlet 基态](28_apodized_pupil_rms_width_and_dirichlet_ground_state.md)
+
+29. [在圆光瞳上，怎样把倾斜、离焦和高阶像差真正分开](29_zernike_disk_orthogonality_and_aberration_projection.md)
+30. [为什么一张对焦照片看不出某些像差的一阶符号](30_zernike_fourier_bessel_transform_and_focus_diversity.md)
+
+- [第三十一章　粗糙面上的亮暗颗粒，为什么多看几个像素也未必能平均掉](31_gaussian_speckle_siegert_relation_and_detector_averaging.md)
+- [第三十二章　把曝光时间拉长，怎样从斑点变淡读出场的涨落](32_speckle_exposure_kernel_shot_noise_and_correlation_recovery.md)
+33. [强度输运与加权相位反演](33_transport_of_intensity_and_weighted_phase_inversion.md)
+34. [对称离焦的相位传递与盲频](34_symmetric_defocus_contrast_transfer_and_blind_frequencies.md)
+35. [第三十五章　光束的一条边向哪走，能不能用同一张图看到位置和方向](35_paraxial_wigner_marginals_and_exact_quadratic_transport.md)
+36. [第三十六章　光束越收越窄时，最小的束腰为什么不一定在焦距处](36_beam_second_moments_emittance_and_finite_focus.md)
+37. [把发散的光束缩回同一尺度，Gouy 相位就变成振子谱](37_paraxial_lens_transform_hermite_gaussian_modes_and_gouy_phase.md)
+38. [涡旋模的圆环不会转，两种角向模的干涉条纹却会](38_laguerre_gaussian_vortex_basis_and_interference_rotation.md)
+39. [第三十九章　笔直的遮光边缘，为什么不能给出一条笔直的明暗分界](39_fresnel_halfplane_edge_and_oscillatory_tail.md)
+40. [第四十章　为什么一块圆形不透明遮挡的影子正中间会有亮点](40_fresnel_disk_aperture_babinet_and_poisson_spot.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +61,17 @@
 第十一章把相干平片的多程反射算成透射谱，区分半高宽与相位平均；第十二章在两侧不同的单层膜上证明零反射条件，再辨认相位与膜料失配。
 
 第二十一章从复矩阵导出偏振球转动与波片的合成轴；第二十二章把三个偏振态之间的相角连接到球面三角形与干涉读数。
+
+第二十三、二十四章比较瞳孔面积与相位扰动对传递的作用；第二十五章计算圆瞳离焦在截止附近的比例和绝对量；第二十六章用相位方差投影区分中心强度与加权条纹反差的最佳焦点。
+
+第二十九章构造均匀圆光瞳的 Zernike 正交基和像差投影；第三十章精确计算模态的 Fourier–Bessel 图样，解释焦面强度的偶相位盲区与已知离焦的作用。
+
+第三十一章从适当复高斯场得到散斑强度的相关、有效样本数和空间相关面积；第三十二章求出曝光时间的三角核，分离光子散粒噪声，并说明反推强度相关能辨认什么。
+
+第三十三章从亮度沿光轴的变化求周期视场的相位，并分清绕转与暗区的限制；第三十四章分离对称离焦的振幅与相位，比较有限差分偏差、传递零点和多距反演稳定性。
+
+第三十五章从 Wigner 两点数据恢复强度和角谱，并推导二次系统的精确光线输运；第三十六章求二阶矩守恒、衍射极限、实际束腰和不相干混合的发射度。
+
+第三十七章把自由旁轴传播精确变为振子演化，建立 Hermite–Gaussian 基及 Gouy 相位；第三十八章构造 Laguerre–Gaussian 基，比较角动量和相干干涉旋转。
+
+第三十九章从有截断极限的 Fresnel 积分求直边精确场、互补关系与亮暗两侧渐近；第四十章计算圆孔轴上振荡、圆片的 Babinet 互补泊松亮斑以及近轴 Taylor 系数和环形孔径。

@@ -38,6 +38,14 @@
 29. [多期轮换的协方差衰减与重复均值的合并](29_multiwave_panel_covariance_and_gls_means.md)
 30. [从一个有限总体的样本怎样估计分布及其中的分位点](30_finite_population_cdf_and_exact_quantile_rank_intervals.md)
 31. [无放回样本怎样给整个固定总体分布同时加上置信带](31_without_replacement_uniform_cdf_bands_and_quantile_inversion.md)
+32. [独立不等概率抽样的分布估计与最大偏差带](32_unequal_bernoulli_cdf_and_maximal_design_band.md)
+33. [分层超几何的最坏分配反演与分位区间](33_stratified_hypergeometric_total_and_quantile_inversion.md)
+34. [第三十四章　只知道两套总体边际，怎样逐步补正一张交叉表](34_raking_kl_projections_and_positive_table_convergence.md)
+35. [第三十五章　有些格子本来就不能出现，怎样判断两套边际能否放在一起](35_raking_structural_zeros_and_margin_feasibility.md)
+36. [第三十六章　每层抽了两个单位，怎样用少量半样本算方差](36_balanced_half_sample_replication_and_design_variance.md)
+37. [第三十七章　比例的分母也会动：Fay 重复何时接近线性化](37_fay_replication_ratio_linearization_and_antipodal_error.md)
+38. [第三十八章　按权重一次抽一项，为什么可以让独立时钟同时赛跑](38_successive_pps_exponential_races_and_exact_inclusion.md)
+39. [第三十九章　不放回样本的最后响钟，何时接近一条确定的纳入阈值](39_successive_pps_threshold_coupling_and_proxy_weights.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -68,3 +76,11 @@
 第二十八章对固定重叠的两期轮换样本证明边际均匀、跨期协方差和变化差值方差，比较成对与完整样本的估计。第二十八章将轮换写成 Markov 转移并迭代线性入样特征函数，得到精确任意滞后协方差、重复均值渐近方差与最优线性无偏合并，以及完全互补的退化边界。
 
 第三十章给出简单随机无放回有限总体CDF设计协方差、超几何单阈值反演与固定总体分位点的精确秩覆盖。第三十一章以对称多项式平均证明无放回指数矩界，利用补集提高高抽样比例的统一置信带，并反演所有分位点。
+
+第三十二章给不等概率独立入样的 HT 阈值协方差、前缀最大带与归一化误差。第三十三章在分层超几何分配的层内未知量上取最坏尾完成固定阈值反演，并将各层同时带合成总体分位区间。
+
+第三十四章将边际配平写成相对熵投影，证明正表的唯一解与收敛、交叉乘积比不变；第三十五章用邻接容量判定结构零下的边际可行性，并给一个只能以代数速度逼近边界的例子。
+
+第三十六章构造两单位分层设计的平衡重复符号表，区分有放回和不放回方差；第三十七章以比率为例给出 Fay 重复的一阶分母误差界，以及反号配对后的二阶界。
+
+第三十八章用指数赛跑刻画逐次 PPS 设计及精确纳入概率，区别条件 Bernoulli。第三十九章用门槛集中和同钟耦合区分局部独立近似、全体相依，以及近似权重的均值误差。

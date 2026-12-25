@@ -129,6 +129,56 @@
       "title": "第二十三章　分块能量的 Dirichlet 分布与向量涨落"
     },
     {
+      "id": "sphere-block-energy-large-deviations",
+      "file": "24_sphere_block_energy_large_deviations.md",
+      "title": "第二十四章　分到过多能量的宏观块，要付出多大概率代价"
+    },
+    {
+      "id": "rare-block-energy-conditioning-and-endpoint-fluctuations",
+      "file": "25_rare_block_energy_conditioning_and_endpoint_fluctuations.md",
+      "title": "第二十五章　越过稀有阈值之后，超出的能量通常有多少"
+    },
+    {
+      "id": "gaussian-bgk-critical-wave-number",
+      "file": "26_gaussian_bgk_rank_one_dispersion_and_critical_wavenumber.md",
+      "title": "第二十六章　连续速度能把扩散本征模吞到哪里去"
+    },
+    {
+      "id": "gaussian-bgk-density-renewal",
+      "file": "27_gaussian_bgk_density_renewal_and_projection_divergence.md",
+      "title": "第二十七章　速度本征模消失以后，为什么密度仍能呈指数衰减"
+    },
+    {
+      "id": "free-transport-phase-mixing-and-reversible-rephasing",
+      "file": "28_free_transport_phase_mixing_and_reversible_rephasing.md",
+      "title": "第二十八章　没有碰撞，密度条纹为什么也能渐渐消失"
+    },
+    {
+      "id": "kinetic-velocity-diffusion-sharp-enhanced-decay",
+      "file": "29_kinetic_velocity_diffusion_sharp_enhanced_decay.md",
+      "title": "第二十九章　一点速度扩散，为什么能那么快抹掉空间上的不均匀"
+    },
+    {
+      "id": "kinetic-ornstein-uhlenbeck-joint-kernel-and-sharp-norm",
+      "file": "30_kinetic_ornstein_uhlenbeck_joint_kernel_and_sharp_norm.md",
+      "title": "第三十章　速度有摩擦也有随机扰动时，空间模到底能衰减多快"
+    },
+    {
+      "id": "kinetic-ou-hermite-spectrum-and-nonnormal-projections",
+      "file": "31_kinetic_ou_hermite_spectrum_and_nonnormal_projections.md",
+      "title": "第三十一章　本征值看似很快，为什么非正规速度模仍能慢慢衰减"
+    },
+    {
+      "id": "kac-collision-wild-series-and-exact-moment-relaxation",
+      "file": "32_kac_collision_wild_series_and_exact_moment_relaxation.md",
+      "title": "第三十二章　许多随机碰撞之后，如何把一个速度分布一步步构造出来"
+    },
+    {
+      "id": "kac-fourier-metric-contractivity-and-gaussian-limit",
+      "file": "33_kac_fourier_metric_contractivity_and_gaussian_limit.md",
+      "title": "第三十三章　完整速度分布如何趋向高斯，而不只是几个矩趋对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

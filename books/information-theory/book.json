@@ -134,6 +134,36 @@
       "title": "第二十四章　二元随机观测怎样精确收缩相对熵，重复观察又为何能找回区分能力"
     },
     {
+      "id": "lossless-compression-with-decoder-side-information",
+      "file": "25_lossless_compression_with_decoder_side_information.md",
+      "title": "第二十五章　解码的一边知道另一份记录，压缩能省到什么程度"
+    },
+    {
+      "id": "distributed-lossless-source-coding-rate-region",
+      "file": "26_distributed_lossless_source_coding_rate_region.md",
+      "title": "第二十六章　两份记录各自编码，接收端怎样把它们一起解出来"
+    },
+    {
+      "id": "lossy-source-coding-with-decoder-side-information",
+      "file": "27_lossy_source_coding_with_decoder_side_information.md",
+      "title": "第二十七章　只有解码端知道另一份记录，有损压缩怎样省码率"
+    },
+    {
+      "id": "gaussian-decoder-side-information-and-no-rate-loss",
+      "file": "28_gaussian_decoder_side_information_and_no_rate_loss.md",
+      "title": "第二十八章　高斯辅助记录只在解码端，为什么没有额外码率"
+    },
+    {
+      "id": "state-at-transmitter-causal-strategies-and-binning",
+      "file": "29_state_at_transmitter_causal_strategies_and_binning.md",
+      "title": "第二十九章　发送端知道信道状态，什么时候要把整块状态提前看完"
+    },
+    {
+      "id": "gaussian-known-transmitter-offset-and-costa-capacity",
+      "file": "30_gaussian_known_transmitter_offset_and_costa_capacity.md",
+      "title": "第三十章　发送端知道高斯偏置，为什么不必用功率先把它扣掉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

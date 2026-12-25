@@ -264,6 +264,36 @@
       "title": "第五十章　给准树随机加权，为什么亏格分布竟然等价于若干独立的硬币"
     },
     {
+      "id": "partial-dual-permutations-and-genus-rank",
+      "file": "51_partial_dual_permutations_and_genus_rank.md",
+      "title": "第五十一章　只把一部分边变为对偶边，闭曲面的亏格怎样从两个状态的边界读出"
+    },
+    {
+      "id": "planar-partial-dual-matroid-connectivity-and-theta-polynomials",
+      "file": "52_planar_partial_dual_matroid_connectivity_and_theta_polynomials.md",
+      "title": "第五十二章　平面图的部分对偶为什么只读出图的连通秩，Theta 图又怎样否定实根猜想"
+    },
+    {
+      "id": "rational-tangle-pillowcase-slopes-and-lens-double-covers",
+      "file": "53_rational_tangle_pillowcase_slopes_and_lens_double_covers.md",
+      "title": "第五十三章　四个端点的有理缠结为什么能用一条整数斜率表示，二层分支覆盖又怎样拼成透镜空间"
+    },
+    {
+      "id": "lens-space-torsion-linking-form-and-two-bridge-distinction",
+      "file": "54_lens_space_torsion_linking_form_and_two_bridge_distinction.md",
+      "title": "第五十四章　都是五阶一阶同调的二层分支覆盖，为什么分式链接数还能分辨两个纽结"
+    },
+    {
+      "id": "bockstein-linking-pairing-and-intersection-matrix",
+      "file": "55_bockstein_linking_pairing_and_intersection_matrix.md",
+      "title": "第五十五章　挠链接型为什么一定非退化，又怎样由一个四维整数交数矩阵的逆读出"
+    },
+    {
+      "id": "slice-double-cover-rational-ball-linking-metabolizer",
+      "file": "56_slice_double_cover_rational_ball_linking_metabolizer.md",
+      "title": "第五十六章　如果纽结能在四维球中张成圆盘，为什么它的二层覆盖必须有一个自正交的挠子群"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1242,3 +1242,453 @@ $$
 累加瞬时功率 $f_\theta\dot\theta+f_\phi\dot\phi=0$。这说明联络速度项可以改变形状加速度方向，却不直接改变总能量；仅用修正势判断完整线性稳定时忽略的，正是这种力。
 
 </div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_parabolic_and_hyperbolic_kepler_time.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** $\nu=\pi/2$ 对应 $D=\tan(\pi/4)=1$。所以 $\rho=q(1+D^2)=2q$，而时间为
+$$
+       t-t_{\mathrm p}=\tfrac43 \sqrt{2q^3/\kappa}.
+$$
+即使只问转一个直角，也不能以近点的瞬时角速在全段作线性换算。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** $\cosh(\log2)=5/4$、$\sinh(\log2)=3/4$，故 $\rho/a=2(5/4)-1=3/2$。从 (25.3)，$\tanh((\log2)/2)=1/3$，所以 $D=\sqrt3/3$、$\nu=2\arctan D=\pi/3$。时间除以 $\sqrt{a^3/\kappa}$ 后为 $2(3/4)-\log2=3/2-\log2$。结果在出行支上，三者的符号一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 抛物情形 $D$ 取反，(25.1) 的时差取反，$\rho$ 不变；由半角公式得 $X=q(1-D^2)$ 不变、$Y=2qD$ 取反。双曲情形 $H$ 取反，$\cosh H$ 不变、$\sinh H$ 取反，故 (25.2) 的 $X$ 不变、$Y$ 取反，距离也不变；(25.4) 同样是奇函数。两支互为近点轴镜像，时间以同一个近点为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 从参数求导再取比，
+$$
+    \frac{d\rho}{dt}=\sqrt{\kappa/a}\,
+                \frac{e\sinh H}{e\cosh H-1}
+          \longrightarrow \sqrt{\kappa/a}.
+$$
+因 $\rho$ 趋无穷，切向速率由面积律为 $h/\rho$，趋零。因而此支的速度大小也趋 $\sqrt{\kappa/a}$。这里的 $a$ 是正的双曲尺度而不是负的椭圆记号。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** $H\to+\infty$ 时 $\tanh(H/2)\to1$，故 $D^2\to(e+1)/(e-1)$。由 $\cos\nu=(1-D^2)/(1+D^2)$，其极限为 $-1/e$。同一过程中 $\rho=a(e\cosh H-1)\to\infty$；在极坐标式中正是分母 $1+e\cos\nu$ 从正侧趋零的位置。虽然 $\nu$ 的极限有限，(25.4) 告诉我们到极限方向需要无限时间。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_near_parabolic_time_of_flight_uniform_anomaly_expansion.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1 解。** $D=1$，由 (26.2) 得
+$$
+ T(1,1)=\tfrac43\sqrt{2q^3/\kappa},\qquad
+ \partial_e T(1,1)=\tfrac15\sqrt{2q^3/\kappa}.
+$$
+这是沿近点距离保持 $q$ 的参数族取的导数，此时角动量会按 $h^2=\kappa q(1+e)$ 改变。若保持 $h$ 不变，$q=h^2/[\kappa(1+e)]$ 会随 $e$ 变，时间前因子还要多贡献一项，不能照抄这个值。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2 解。** $D_0=1$ 时，(26.3) 给 $D'(1)=-(1/5)/2=-1/10$。而 $\nu=2\arctan D$，所以 $\nu'(1)=2D'(1)/(1+D_0^2)=-1/10$（弧度每单位偏心率）。固定角度到达的时间随 $e$ 略增，固定时刻下的角度则略减，方向相容。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3 解。** 由 (25.3)，$H=2\operatorname{artanh}(\sqrt{\delta/(2+\delta)}\,D)$，故 $H/\sqrt\delta\to\sqrt2D$。写
+$$
+ e\sinh H-H=\delta H+(1+\delta)H^3/6+O(H^5),
+$$
+在固定 $D$ 时除以 $\delta^{3/2}$ 得极限 $\sqrt2(D+D^3/3)$。再用 $a=q/\delta$，(25.4) 的 $\sqrt{a^3/\kappa}$ 正好抵消这份 $\delta^{3/2}$，留下 (25.1)。没有把两个几乎相同的小量当作彼此独立的极限计算。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4 解。** 在涵盖近点的允许区间中，
+$$
+ \partial_D T=\frac{2q^{3/2}}{\sqrt{\kappa(1+e)}}
+                \frac{1+D^2}{(1+\lambda_e D^2)^2}>0 .
+$$
+故 $T$ 对同一分支上的 $D$ 严格递增，任何已由隐函数定理找到的 $T_0$ 解在该分支都是唯一的。椭圆额外经过整圈是另一个时间标签，不是同一分支里的第二解。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5 解。** $D^2=1/\delta<(2+\delta)/\delta$，所以仍在允许双曲分支内。此时 $\lambda_eD^2=-1/(2+\delta)\to-1/2$，不是趋零的小量。式 (26.2) 的一致余量建立在固定 $M$ 的区间，$D=\delta^{-1/2}$ 离开任何这种区间，故不能用它覆盖无穷远尺度。这不否定固定近处角度的结论。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** $\dot\theta=h u^2$，且 $\dot r=-u^{-2}u'\dot\theta=-hu'$，故 $\ddot r=-h^2u^2u''$。此外 $r\dot\theta^2=h^2u^3$；代入 $\ddot r-r\dot\theta^2=-V'(1/u)$ 并除以 $-h^2u^2$，得 $u''+u=V'(1/u)/(h^2u^2)$。令 $u=u_0$ 常量并取 $r_0=1/u_0$，即 $h^2=r_0^3V'(r_0)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** $V'=C/r>0$，$3V'+rV''=2C/r>0$，所以每个圆都满足假设。由 $rV''/V'=-1$，$k=2$，$\Theta(A)/(2\pi)\to1/\sqrt2$。若全部足够小的非零振幅闭合，则比值为连续的有理值函数，在一个区间内恒为同一个有理数，而它的极限理应仍是该有理数。$1/\sqrt2$ 无理，矛盾。这里不是简单用“有理数的极限必有理”这样的错误命题，而是先证明整段函数常值。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 有效势 $V_{\rm eff}(r)=V(r)+h^2/(2r^2)$ 的导数在 $r_0$ 为零，二阶导数为
+$$
+ \omega_r^2=V''(r_0)+3h^2/r_0^4
+ =V''(r_0)+3V'(r_0)/r_0>0 .
+$$
+近圆径向的线性方程是 $\ddot{\Delta r}+\omega_r^2\Delta r=0$。圆轨道方位频率为 $\omega_\theta=h/r_0^2$，平方为 $V'(r_0)/r_0$。于是 $\omega_r^2/\omega_\theta^2=3+r_0V''/V'=k(r_0)$；由于二者均正，频率比为 $\sqrt{k(r_0)}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 例如 $f(A)=1+A$ 在 $A_n=1/n$ 上全部取有理值，也在这些点外取无理值，所以显然不恒定。命题 27.2 先需要每个固定 $r_0$ 上存在整个区间 $(0,A_0)$，使 $\Theta(A)/(2\pi)$ 处处有理，才可借介值定理排除两个不同值。仅有一列振幅，即便无限且趋零，也没有这种区间论证。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** $V'=C r^6$、$V''=6C r^5$，故 $k=9$，零振幅角周期为 $2\pi/3$。这是趋向圆轨道的极限，并不排除正振幅下的周期修正。若某条正振幅的角周期比恰为 $2/5$，则第 $m$ 次径向往返后角度增加 $2\pi(2m/5)$。首次成为完整圈数要 $m=5$，此时总计两圈。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 从
+$$
+ (1+x)^{1-k}
+ =1+(1-k)x+\frac{(1-k)(-k)}2x^2
+       +\frac{(1-k)(-k)(-k-1)}6x^3+O(x^4)
+$$
+减去并移到左侧后，一次项系数是 $k$，二、三次项系数恰为 $a=-k(k-1)/2$、$b=k(k^2-1)/6$。$k=1$ 时右边恒一，确切方程 $x''+x=0$。$k=4$ 时是 $x''+1+x=(1+x)^{-3}$，局部 $x''+4x-6x^2+10x^3+O(x^4)=0$；虽有非线性，两项在角周期的二次修正中相互抵消。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 写 $x=z+c_2z^2+c_3z^3+O(z^4)$。代回式子，二次系数为 $c_2+p$，三次系数为 $c_3+2pc_2+q$，均须为零。故 $c_2=-p,c_3=2p^2-q$。在 $\chi'$ 中，常数为一，二次项 $3c_3 z^2$；一次项平均为零，而 $z=A\sin s$ 的平方平均为 $A^2/2$，所以在 $\Theta/(2\pi/\sqrt{k})$ 中二次系数为 $(3/2)(2p^2-q)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 系数为 $(9-1)(9-4)/24=5/3$，故
+$$
+ \frac{\Theta(A)}{2\pi}
+   =\frac13\left[1+\frac53 A^2+O(A^4)\right].
+$$
+积分里的解析逆函数有在固定小邻域内一致的幂级数，积分后仍解析。因此对足够小 $A>0$，其导数的领先项为 $10A/9>0$；在任何落在其中的非空开区间内，角比的值域也含一个区间，从而有无理数，对应不闭合轨道。这个论证允许另外某些振幅取有理值，不宣称每一条非圆轨道都不闭合。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 解是可逆线性映射 $L$ 作用在 $(\cos\omega t,\sin\omega t)$ 上，$L$ 的两列为 $P,Q$。正角动量意味着 $\det L>0$，轨道是一条绕原点逆时针走一次的简单椭圆。半周期把相位点变成负向量，$\boldsymbol r$ 与 $\dot{\boldsymbol r}$ 一起变号，$r$ 与 $\dot r$ 则同时复原。由中心对称性两段半周期的方位增量相同，它们相加为 $2\pi$，故每段为 $\pi$。非圆的情况下，$r^2$ 有一个非零的两倍频率谐波，因此这个半周期还是最短的径向周期；位置仍与起点相反，所以状态未复原。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 以 $V_0=-C/r$ 为基势，挑任意非零光滑扰动 $\phi$，紧支持在 $(2r_0,3r_0)$ 中；令 $V=V_0+\varepsilon\phi$。对 $V_0$，(27.1) 的两个左端均为 $C/r^2$。在扰动支持上它们有正下界 $C/(3r_0)^2$；取非零 $\varepsilon$ 足够小，使 $|\varepsilon\phi'|$ 和 $|\varepsilon(3\phi'+r\phi'')|$ 都低于该下界，便仍满足 (27.1)。在 $r_0$ 邻域势完全没变，足够小的正振幅轨道进不了支持集，仍为闭合 Kepler 椭圆。然而全局势并非两种纯形式中的任一个，因此不可能在所有圆轨道旁都有整段小振幅闭合。全局结论确实用了所有半径的条件。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 在 $r=0$，直接势的梯度为 $-\mu n/R^2$，所以给出朝向外天体的加速度 $\mu n/R^2$。间接势为 $+\mu r\cdot n/R^2$，给等量反向加速度，故相对摄动为零。展开 $|Rn-r|^{-1}$ 可写成 $R^{-1}(1-2(n\cdot r)/R+|r|^2/R^2)^{-1/2}$，用二项式得到常数、一阶 $(n\cdot r)/R^2$ 和二阶 $[3(n\cdot r)^2-|r|^2]/(2R^3)$。若漏掉间接势，该一次项给一个对中央天体和粒子共同有效、但被错误保留在相对方程里的均匀加速度。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 设 $r=(x,y,z)$，$(n\cdot r)^2=(x\cos\theta+y\sin\theta)^2$。平方项的角均值各有因子 $1/2$，交叉项均值为零，故为 $(x^2+y^2)/2=(|r|^2-z^2)/2$。乘上四极势的系数便得到 $\mu(3z^2-|r|^2)/(4R^3)$。外圆面上为 $-\mu|r|^2/(4R^3)$，$z$ 轴上为 $+\mu z^2/(2R^3)$。将外角平移 $\pi$ 会把 $n$ 反号，外圆平均势因此是 $r$ 的偶函数，Taylor 展开中奇次项为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 乘以正确权重后，$r_p^2/a^2$ 的平均为
+$$
+ \langle(\cos\chi-e)^2(1-e\cos\chi)\rangle_\chi
+    =1/2+e^2+2e^2(1/2)=1/2+2e^2 .
+$$
+对 $r_q^2/a^2=(1-e^2)\sin^2\chi$，附加的 $-e\cos\chi$ 项积分为零，得 $(1-e^2)/2$。交叉项含一份 $\sin\chi$，对 $\chi\mapsto-\chi$ 是奇函数，均值为零。错用均匀偏近点角只会算到 $1/2+e^2$，少了 $a^2 e^2$ 的近远点耗时不对称贡献。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 平面内有 $p=p_\rho\hat e_r+(G/\rho)\hat e_t$，因而 $p\cdot dr=p_\rho d\rho+G\hat e_t\cdot d\hat e_r$。转动升交点时 $\partial_h\hat e_r=\hat e_z\times\hat e_r$，与 $\hat e_t$ 取内积给 $\hat e_z\cdot(\hat e_r\times\hat e_t)=\cos i$。改变倾角则绕升交线转动，该轴在当前轨道面内，与 $\hat e_r\times\hat e_t$ 垂直，因而没有一形式项。用平面的一形式化简后，$h$ 配 $H=G\cos i$，$\ell$ 配 $\Lambda$。双重平均移除了 $\ell$，外圆轴对称移除了 $h$，两者都是循环坐标。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** $e=0.6$ 时 $j=0.8$，$\cos i=k/j=0.75$，故 $i=\arccos(0.75)\approx41.4^\circ$。$e=0.9$ 时 $j=\sqrt{0.19}<0.6$，于是 $|k|/j>1$，不存在这样的倾角。前一个只是满足法向角动量约束，是否真的到达还要检查同一条能量曲线。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 由 $e^2=(q^2+p^2)/\Lambda+O((q^2+p^2)^2)$、$e^2\sin^2g=p^2/\Lambda+O((q^2+p^2)^2)$，二次项为 $[-6(q^2+p^2)+15(1-k^2)p^2]/\Lambda$，即 (30.1)。由 $\dot q=2C(9-15k^2)p/\Lambda$、$\dot p=12C q/\Lambda$，特征值平方为 $24C^2(9-15k^2)/\Lambda^2$。圆轨道上 $k^2=\cos^2 i_0$，$25^\circ$ 时大于 $3/5$，为椭圆型；$55^\circ$ 时小于 $3/5$，为双曲鞍点。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 当 $k^2=3/5$ 时，用 $\sin^2g\le1$，得到 $K-K_c\le e^2[9-9/(1-e^2)]=-9e^4/(1-e^2)$。允许的每个非零 $e$ 都给严格负值，所以圆点是严格局部极大。取 $g=\pi/2$ 时不等式成为等式，最低非零阶是 $-9e^4$；在这一方向上二次型确实漏掉了决定稳定性的首项。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 在 $K=K_c$ 的非圆部分，除以 $e^2$ 得 $15(1-k^2/(1-e^2))\sin^2 g=6$。使用 $\sin^2g\le1$，给出 $e^2\le1-5k^2/3$，取等时 $g=\pi/2$ 或 $3\pi/2$。在 $q=p=0$ 处 Hamilton 向量场为零，唯一性使严格圆轨道保持圆形。对存在的非圆分界枝，取 $0<g<\pi/2$ 时 $\dot G<0$，偏心率向上端演化；在上端 $\dot G=0$ 但 $\dot g\ne0$，所以这里是能达到的转折点而不是需要无限等待的平衡。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** $k=1/2$；分界上 $e_{\max}=\sqrt{1-5/12}=\sqrt{7/12}\approx0.764$。其 $1-e_{\max}^2=5/12$，所以 $\cos i=k/\sqrt{1-e_{\max}^2}=\sqrt{3/5}$，给 $i\approx39.2^\circ$。两个中心在 $g=\pi/2,3\pi/2$，有 $e_*=\sqrt{1-\sqrt{5/12}}\approx0.595$，严格小于上端约 $0.764$。中心是定点，不等于分界轨的转折。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 沿 $g=\pi/2$，
+$$
+ K=1-3k^2+(1-\nu)(9-15k^2/\nu),\qquad
+ \partial_\nu K=-9+15k^2/\nu^2 .
+$$
+写 $\nu_s=5k^2/3\in(0,1)$，在分界转折处的导数是 $9(1/\nu_s-1)>0$；在 $\nu_*=\sqrt{\nu_s}$ 则为零。两个点的 $\partial_g K$ 都是零，故当场都有 $\dot G=0$。但因 $d\nu/dG=2G/\Lambda^2>0$，前一处 $\dot g\ne0$，沿能量曲线继续走；后一处 $\dot g=0$，两个 Hamilton 速度同时为零，才是定点。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 每圈角度乘以 $n/(2\pi)$ 给 $3n\kappa/(ac^2j^2)$。由于 $\partial_Gj=1/\Lambda$，$\partial_G(-3\kappa^2/(a^2c^2j))=3\kappa^2/(a^2c^2\Lambda j^2)$，与上述值一致，因为 $\kappa/(a\Lambda)=n$。代入 $C=\mu a^2/(8R^3)$ 得 $\gamma=24\kappa^2 R^3/(\mu a^4 c^2)$，同参数下随 $R^3/a^4$ 变化。这个修正不含 $g$，只保留它时 $\dot G=-\partial_g\mathcal H_{\rm GR}=0$，所以 $j$ 不变，只有 $g$ 向前进动。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 失稳要求 $k^2<(9-\gamma/2)/15=7/15$。因此顺行侧从 $\arccos\sqrt{7/15}$ 起（严格大于此倾角）进入失稳，等号是退化极大而不是正增长。在 $k=1/2$，$\delta=7-15/4=13/4$，$6+\gamma/2=8$。最大线性增长率为 $(2C/\Lambda)\sqrt{8(13/4)}=(2C/\Lambda)\sqrt{26}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** 在 $g=\pi/2$ 时 (31.3) 取等号。$W_{\gamma_c}(1)=0$，而
+$$
+  W_{\gamma_c}'(1)=30k^2+3\gamma_c/4=(27+15k^2)/2 .
+$$
+用 $j=1-e^2/2+O(e^4)$，得 $U_\gamma-U_0=-(27+15k^2)e^4/4+O(e^6)$。在相同 $j$，角方向只把 $\sin^2g$ 从一减小，所乘系数非负，因此能量偏差不可能比这个展开给的值更大。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 代 $k^2=1/4$ 和 $j_s=3/4$ 入 (31.4)，得
+$$
+ \gamma=\left(9-\frac{15/4}{9/16}\right)\frac34\frac74
+       =\frac{49}{16}.
+$$
+它小于 $\gamma_c=18-30/4=21/2$，所以此处确有分界枝。进动存在时 $e_{\max}=\sqrt{1-9/16}=\sqrt7/4$；无进动时 $e_{\max}=\sqrt{1-5/12}=\sqrt{7/12}$，比前者大。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** 对 $W_\gamma(j_s)=0$ 隐式求导，得
+$$
+     \frac{d j_s}{d\gamma}
+      =\frac{1}{j_s(1+j_s)W_\gamma'(j_s)}>0 .
+$$
+固定 $\gamma>0$ 时，方程要求 $\gamma/[j_s(1+j_s)]\le9$，把所有根一致挡在零以上；且 $\gamma<18$ 保证对充分小的 $|k|$ 仍有内部根。任何极限点都满足 $9=\gamma/[j_s(1+j_s)]$，所以唯一极限是 $(\sqrt{1+4\gamma/9}-1)/2\in(0,1)$。只推了 $k\to0$ 的极限，不是在 $k=0$ 坐标退化处另建了相图。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** $D_\gamma(j_c)=0$ 等价于 $18j_c^4-\gamma j_c-30k^2=0$。当 $\gamma=0$，$j_c=(5k^2/3)^{1/4}$，所以 $\nu_c=j_c^2=\sqrt{5k^2/3}$，与第三十章一致；分界轨的 $\nu_s=5k^2/3$。由于 $5k^2/3<1$，它小于 $\nu_c$，即分界轨可比中心更偏。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** $\partial_\gamma D_\gamma(j)=-j^{-2}$，从隐函数定理得 $d j_c/d\gamma=j_c^{-2}/D_\gamma'(j_c)>0$。在 $j_s,g=\pi/2$，因 $U_\gamma-U_0=(1-j^2)W_\gamma(j)$，且 $W_\gamma(j_s)=0$，故 $-D_\gamma(j_s)=\partial_j U_\gamma(j_s)=(1-j_s^2)W_\gamma'(j_s)>0$。$D_\gamma$ 严格增加且在 $j_c$ 为零，所以 $j_s<j_c$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 分界轨上从 (31.3) 的等式解角，令 $j\uparrow1$ 给
+$$
+ \sin^2 g_{\rm dep}
+   =\frac{6+\gamma/2}{15(1-k^2)}
+   =1-\frac{\delta}{15(1-k^2)} .
+$$
+距最近的 $\pi/2$ 或 $3\pi/2$ 的角距离 $\varphi_{\rm dep}$ 满足 $\sin^2\varphi_{\rm dep}=\delta/[15(1-k^2)]$，故
+$\varphi_{\rm dep}\sim\sqrt{\delta/[15(1-k^2)]}$，单位为弧度。它描述圆点附近非圆分界枝的方向，不是给圆点本身指定近心角。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 当 $\delta\downarrow0$，$1-j_c^2=\delta/M+O(\delta^2)$、$1-k^2/j_c^2=1-k^2+O(\delta)$、$D_\gamma'(j_c)=4M+O(\delta)$，故 $\omega_c^2\sim(C/\Lambda)^2 120(1-k^2)\delta$。而 $6+\gamma/2\to15(1-k^2)$，所以 $\lambda_s^2\sim(C/\Lambda)^2 60(1-k^2)\delta$，比值平方趋于二。周期与指数增长时间的比为 $(2\pi/\omega_c)/(\lambda_s^{-1})=2\pi\lambda_s/\omega_c\to 2\pi/\sqrt2$；这是近定点的小振动，不是分界轨的周期。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 写 $\xi=1-j$，那么
+$$
+ D_\gamma(1-\xi)=2\delta-4M\xi+O(\delta\xi+\xi^2).
+$$
+$U_\gamma(1-\xi,\pi/2;k)-U_0=\int_0^\xi D_\gamma(1-u)\,du$，故差为 $2\delta\xi-2M\xi^2+O(\delta\xi^2+\xi^3)$。代 $\xi=1-j_c=\delta/(2M)+O(\delta^2)$，得中心高出 $\delta^2/(2M)+O(\delta^3)$。保守运动用的是 $C U_\gamma$，同一 $\Lambda,k$ 下比较物理约化能量差只需乘 $C$，其他常数和不变量依赖的项均相消。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章](33_isochrone_potential_exact_radial_action_and_period.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$w'=r/w$，故 $\Phi'(r)=\mu r/[w(b+w)^2]$，球面通量给 $M(<r)=r^2\Phi'(r)/G$。微分通量：
+$$
+ \frac1{r^2}\left(\frac{r^3}{w(b+w)^2}\right)'
+ =\frac{3}{w(b+w)^2}
+  -\frac{r^2}{w^3(b+w)^2}
+  -\frac{2r^2}{w^2(b+w)^3}
+ =\frac{b(b+2w)}{w^3(b+w)^2},
+$$
+末步用 $r^2=w^2-b^2$。所以 $\rho$ 的中心首项是 $3\mu/(16\pi G b^3)$，远处首项是 $\mu b/(2\pi G r^4)$。在原点 $r^2\Phi'=0$，没有一个遗漏的点质量；全空间的密度积分等于无穷远球面通量 $\mu/G=M$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+将条件写成 $\mu w^2-(2\mu b+L^2)w+\mu b^2=0$。在 $w>b$ 的根是
+$$
+ w_c=b+\frac{L^2+L\sqrt{L^2+4\mu b}}{2\mu}=\frac{\ell(L)^2}{\mu}.
+$$
+因为 $(w-b)^2/w$ 的导数为 $1-b^2/w^2>0$，这也是唯一符合的根。用圆轨道条件代入 $E=L^2/[2(w^2-b^2)]-\mu/(b+w)$，得 $E_c=-\mu/(2w_c)$。有效势导数的符号由 $\mu(w-b)^2/w-L^2$ 决定，故在 $r_c$ 前减、之后增；左端因离心项趋 $+\infty$，右端趋 $0^-$。因此 $E_c<E<0$ 截到左右两支各一次，两交点均非平台点。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+置 $A=m_s-c>d_s$，变换后的积分除以 $\pi$ 为
+$$
+ \frac1\pi\int_0^\pi\frac{d_s^2\sin^2\chi}{A+d_s\cos\chi}\,d\chi
+ =A-\frac{A^2-d_s^2}{\pi}\int_0^\pi\frac{d\chi}{A+d_s\cos\chi}.
+$$
+以 $z=\tan(\chi/2)$，末积分成为 $\int_0^\infty 2\,dz/[(A+d_s)+(A-d_s)z^2]=\pi/\sqrt{A^2-d_s^2}$，故得 $A-\sqrt{(s_--c)(s_+-c)}$。原作用量需要两个不同极点 $c=0,2b$；当 $b>0$ 且 $s\in(s_-,s_+)$ 时，$1/[s(s-2b)]>1/s^2$，对任何正的动量核乘以 $(s-b)$ 积分都将改变数值，转向点相同不能弥补权重的改变。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+有效势导数为 $[\mu(w-b)^2/w-L^2]/r^3$，在圆轨道上分子为零。所以
+$$
+ V_{\mathrm{eff}}''(r_c)=\frac{\mu}{r_c^3}
+   (1-b^2/w_c^2)\frac{r_c}{w_c}
+ =\frac{\mu}{w_c^3}.
+$$
+径向线性方程为 $\ddot \xi+(\mu/w_c^3)\xi=0$，角频率 $\sqrt{\mu/w_c^3}$。由 $E_c=-\mu/(2w_c)$，(33.7) 给圆极限频率 $(-2E_c)^{3/2}/\mu=\sqrt{\mu/w_c^3}$，确实相同。它是微小径向扰动的频率；严格的圆轨道本身没有可观测的径向起伏。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$b\to0$ 时 $\ell(L)\to L$；$k=\sqrt{-2E}$ 保持不变，所以 $J_r\to \mu/k-L$，且周期一直等于 $2\pi\mu/k^3$。这时 $s=r$，$m_s\to\mu/k^2$，Vieta 给 $s_-s_+\to L^2/k^2$。因此半长轴 $a_K=\mu/k^2=-\mu/(2E)$，离心率为
+$$
+ e_K=\frac{(s_+-s_-)/2}{a_K}
+     =\sqrt{1-\frac{k^2L^2}{\mu^2}} .
+$$
+假定的非圆束缚条件使根正、且 $0<e_K<1$，所以不是把两个转向点合并的退化极限。
+
+</div>
+
+## 第三十四章
+
+[返回第三十四章](34_isochrone_anomaly_apsidal_advances_and_frequency_twist.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+向外半周期 $0<\chi<\pi$ 有 $\sin\chi>0$、$\dot r>0$；向内半周期 $\pi<\chi<2\pi$ 则二者都负。因此
+$$
+ \dot r=\frac{k d_s\sin\chi}{r},\qquad
+ \frac{dr}{d\chi}=\frac{(s-b)d_s\sin\chi}{r},
+$$
+相除后两程统一给 $dt/d\chi=(s-b)/k$。在 $\chi=0,\pi$ 时分别连续趋于 $(s_--b)/k,(s_+-b)/k$，均为正。亦可由 (34.2) 看出导数 $({\mu}/{k^3})(1-e_{\mathrm i}\cos\chi)>0$；对连续展开的所有 $\chi$，$t$ 随 $\chi$ 严格增，并在两端趋向 $\pm\infty$，所以能单值反求。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+对常数 $c>d_s$，有 $\int_0^{2\pi}(c-d_s\cos\chi)^{-1}d\chi=2\pi/\sqrt{c^2-d_s^2}$，可在两半圈分别作半角换元。代进 (34.3) 的 $c=m_s,m_s-2b$ 两项，给
+$$
+ \Delta\varphi=\pi\frac{L}{k}\left[\frac{k}{\sqrt{L^2+4\mu b}}+\frac{k}{L}\right],
+$$
+即 (34.5)。$b>0$ 固定、$L\downarrow0$ 时极限为 $\pi$；固定 $L>0$ 令 $b\downarrow0$，则极限是 $2\pi$。严格 $L=0$ 时没有离心屏障，径向轨道可穿过 $r=0$，中心处平面极角不定义；此前是非径向轨道的极角返回极限，并不是那条径向线的角速度公式。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$\omega_\varphi/\omega_r=3/4$ 意味着 $L/\sqrt{L^2+4\mu b}=1/2$，即 $L=2\sqrt{\mu b/3}$。此时 $\ell(L)=\sqrt{3\mu b}$、$E_c=-\mu/(6b)$，应选 $-\mu/(6b)<E<0$ 才是允许的非圆束缚轨道。一次径向周期转 $3/4$ 圈，四次之后恰好转三圈，分子分母已互素，不会再有更小的正整数径向周期就回到初态。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+记 $\beta=\omega_\varphi/\omega_r$、$m=2\beta-1$。需要 $0<m<1$，然后
+$$
+ I=(\mu^2/\omega_r)^{1/3},\quad
+ E=-\frac{\mu^2}{2I^2},\quad
+ L=\frac{2\sqrt{\mu b}\,m}{\sqrt{1-m^2}},\quad
+ J_r=I-\ell(L).
+$$
+还必须 $I>\ell(L)$；等号是圆轨道极限，小于则给了负的径向作用量。条件满足即有 $E_c(L)<E<0$ 和 $L>0$。$b=0$ 的 Kepler 模型中 $\beta=1$ 对每个 $L>0$ 都成立，$\omega_r$ 决定 $I=J_r+L$，不再决定 $L$ 和 $J_r$ 各自的分配。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+设 $F(I)=-\mu^2/(2I^2)$。有
+$E_{J_rJ_r}=F''$、$E_{J_r L}=F''\ell'$、$E_{LL}=F''(\ell')^2+F'\ell''$。
+行列式相减后仅留 $F'F''\ell''=-3\mu^4\ell''/I^7$。固定能量等价于固定 $I$，此时径向频率不变，而频率比对 $L$ 的导数为
+$\ell''=2\mu b/(L^2+4\mu b)^{3/2}>0$。因此可调一个方向只改方位推进，另一方向改径向时钟；当 $b=0$ 且 $L>0$，$\ell=L$，固定能量改变 $L$ 对两种频率都没有影响，这个第二方向的频率响应便消失。
+
+</div>

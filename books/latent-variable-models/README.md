@@ -33,6 +33,8 @@
 25. [潜在成功概率并未完全识别，下一次试验还能预测到什么程度](25_binomial_mixture_next_trial_sharp_predictive_bounds.md)
 26. [非参数混合似然的有限支撑与最优性证书](26_nonparametric_mixture_likelihood_support_certificates.md)
 27. [两次试验的二项混合似然与单原子边界](27_two_trial_binomial_mixture_likelihood_boundary.md)
+28. [几个读数一起起伏，何时能认出同一个潜在因子](28_one_factor_covariance_tetrads_and_identification.md)
+29. [多个潜在因子时，怎样靠不重叠的通道找回共享方差](29_disjoint_blocks_factor_covariance_and_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +61,5 @@
 第二十四章建立固定二项混合计数与截断矩的等价、连续密度不可识别与有限原子辨识所需的精确重复次数。第二十五章将同组追加试验的预测化为共享未知高阶矩，并推导前一、二阶矩下可达的锐界及联合预测约束。
 
 第二十六章从紧凸包与仿射相关消元证明非参数混合似然存在、拟合概率唯一、有限支撑与全局方向证书。第二十七章解出两次试验的完整可行矩区域、负经验超额离散下单原子最大似然及内部混合表示非唯一性。
+
+第二十八章从协方差三角比值辨认单因子载荷，区分模型检验、噪声非负和退化情况；第二十九章用不重叠的交叉块还原多因子共享方差，给出正交不定性和扰动界。

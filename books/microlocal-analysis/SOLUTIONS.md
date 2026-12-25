@@ -1435,3 +1435,91 @@ $$
 这当然是 $o(h)$，所以取测试符号为 $p$ 即得到足够小的准模残差。对任意紧空间支撑的测试符号，同样的估计给二次型趋零，故极限测度为零。归一化状态序列在每个 $h$ 上都具有质量一；但是紧支撑测试函数不能看到越来越远的平移位置，而弱极限的定义并没有要求序列的质量在一个共同紧集内。零能量壳包括 $p$ 支撑之外的无穷远区域，因而状态与极限测度的质量差并不矛盾。
 
 </div>
+
+## 第二十六章
+
+[回到本章习题](26_free_schrodinger_wigner_shear_and_packet_spreading.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+协方差矩阵为
+$$
+       \frac h2\begin{pmatrix}1+(t/m)^2&t/m\\t/m&1\end{pmatrix},
+$$
+其行列式为 $h^2/4$。已知 $P_t=p$ 时，$tP_t/m$ 只是一个确定的平移，原位移 $X_0$ 又与 $P_t=P_0$ 独立，因此 $X_t$ 的条件方差仍为 $h/2$。增长的无条件方差正来自未知动量产生的平移差。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+位置方差只依赖 $t^2$，动量方差与时间无关，所以二者在 $\pm t$ 时相同。互协方差为 $ht/(2m)$，反向时变号。一旦 $t\ne0$，居中的相空间图的倾斜方向不同，但两个边缘的宽度不能给出这个符号。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$\bar x_{t_h}=x_0+\tau p_0/(m\sqrt h)$ 因 $p_0\ne0$ 离开任何固定有界区间，而位置方差为 $h/2+\tau^2/(2m^2)$，有统一上界。若区间包含于 $[-R,R]$，落在区间要求 $|X_{t_h}-\bar x_{t_h}|\ge |\bar x_{t_h}|-R$，切比雪夫不等式给概率趋零。减去平均位置后，推论 26.2 给方差 $\tau^2/(2m^2)$ 的概率高斯，并非零测度；差别在于测试区间是否跟着质心移动。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+用独立的 $Z_1,Z_2\sim N(0,1/2)$ 表示居中位置 $\sigma_h Z_1+(t_h h/(m\sigma_h))Z_2$。第一项趋零，第二项在 $t_h\asymp\sigma_h/h=h^{\alpha-1}$ 开始不容忽略。更精确地，取 $t_h h/\sigma_h\to\tau\in(0,\infty)$，则移动位置弱收敛到 $N(0,\tau^2/(2m^2))$。动量扰动 $hZ_2/\sigma_h$ 仍趋零，因为 $\alpha<1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+Lipschitz 不等式配合 Cauchy–Schwarz 给
+$$
+ \big|\mathbb E\,a(X_t,P_t)-a(\bar x_t,p_0)\big|
+      \le L\!\left(\sqrt{\operatorname{Var}(X_t)}
+                  +\sqrt{\operatorname{Var}(P_t)}\right)
+      = L\sqrt{h/2}\left(\sqrt{1+(t/m)^2}+1\right).
+$$
+当 $\sqrt h\,t_h\to0$ 时右边趋零。即便 $\bar x_{t_h}$ 正在离开固定空间窗口，这个与当地质心相比的估计仍成立。
+
+</div>
+
+## 第二十七章
+
+[回到本章习题](27_quadratic_dilation_and_logarithmic_packet_scale.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+两次应用 (27.1) 使振幅因子相乘、位置缩放相乘，得到 $e^{-\gamma(t+s)/2}u(e^{-\gamma(t+s)}x)$。在范数平方中用 $y=e^{-\gamma t}x$ 得 $dx=e^{\gamma t}dy$，恰抵消平方振幅 $e^{-\gamma t}$。在零处的导数为 $-\gamma u/2-\gamma x u'$，所以 $ih$ 乘该导数得到 $-ih\gamma(x\partial_x+1/2)u$。省去 $1/2$ 就省去了抵消体积伸长所需的振幅。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$A_h=h^{1/2-\gamma c}$、$B_h=h^{1/2+\gamma c}$。当 $c<(2\gamma)^{-1}$ 时两者都趋零，极限是原点点质量。当 $c=(2\gamma)^{-1}$ 时 $A_h=1,B_h=h$，用 (27.3) 的 $s=0$ 得 $|\psi(x)|^2\,dx\otimes\delta_0(dp)$。当 $c>(2\gamma)^{-1}$，$A_h$ 趋无穷，紧支撑测试趋零，范数并未因此损失。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$\operatorname{Var}(X_t)=e^{4s}/2$、$\operatorname{Var}(P_t)=h^2 e^{-4s}/2$，乘积为 $h^2/4$。在同一个 $h$ 的临界时刻附近多走 $s$，只按相反的倍率改变两方向方差，保持乘积。沿临界时间族把 $h$ 变小，位置方差不变、动量方差按 $h^2$ 下降，乘积也随之变小。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+(27.2) 把中心送到
+$$
+      (e^{\gamma s}x_0/\sqrt h,\ \sqrt h\,e^{-\gamma s}p_0).
+$$
+位置中心离开任何固定有界区间，方差却仍为 $e^{2\gamma s}/2$；用切比雪夫不等式，位置在固定区间内的质量趋零，故相空间紧支撑读数也趋零（此时高斯 Wigner 为正）。减去位置中心后，位置保持该方差的中心高斯，动量中心和方差都趋零，得到非零概率极限 $N(0,e^{2\gamma s}/2)\otimes\delta_0$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$|\psi(X)|^2=2X^2 e^{-X^2}/\sqrt\pi$；归一化来自 $\int X^2 e^{-X^2}\,dX=\sqrt\pi/2$。按 (27.3)，临界位置密度为
+$$
+        \frac{2e^{-3\gamma s}}{\sqrt\pi}x^2
+                              e^{-e^{-2\gamma s}x^2}.
+$$
+它在中心恰为零而在中心两侧有峰；中心高斯则在零处最大。这是初始位置形状在临界时标仍可见的一个例子。
+
+</div>

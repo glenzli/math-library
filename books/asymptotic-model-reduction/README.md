@@ -29,6 +29,10 @@
 21. [Duffing 分界线上，阻尼和周期推力哪一项占上风](21_duffing_separatrix_integrals_and_transverse_homoclinic.md)
 22. [单摆周期的小振幅展开与分界对数渐近](22_pendulum_period_small_amplitude_and_separatrix_asymptotics.md)
 23. [慢变谐振子的作用量与长时间相位近似](23_slow_harmonic_oscillator_action_and_uniform_phase_approximation.md)
+24. [非线性振子的作用量，怎样同时读出周期和参数响应](24_nonlinear_action_period_and_parameter_derivatives.md)
+25. [把非线性势阱慢慢改形，什么量能在许多个周期内保持](25_adiabatic_invariance_in_slowly_varying_single_wells.md)
+26. [第二十六章　扫过一个窄能隙，原来的两态振幅会留下多少](26_two_level_avoided_crossing_and_weber_scattering.md)
+27. [第二十七章　扫过能隙再扫回来，为什么两个概率不能直接相乘](27_coherent_double_pass_phase_and_finite_window_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +45,7 @@
 第八章在静态折叠找出恢复率与临界尺度，第九章由 Riccati 方程刻画动态离开延迟。后续可研究含高阶项的通用折叠、匹配误差和多快变量的临界情形。
 
 第十章用积分区分稳定性换号与可见振荡的出现；第十一章以三次饱和模型连接延迟区、窄过渡和有限半径。
+
+第二十四章在非线性单阱中由作用量读出周期与势参数响应；第二十五章构造冻结轨道修正，证明慢变阱中的长时间绝热不变量界。
+
+第二十六章由 Weber 联结完整求两态线性避免交叉的复散射振幅；第二十七章计算反向双通过的相干干涉、随机相位及有限窗误差。

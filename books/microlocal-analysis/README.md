@@ -33,6 +33,8 @@
 
 24. [Weyl–Moyal 乘积与 Fourier 矩交换子界](24_weyl_moyal_products_and_fourier_moment_commutators.md)
 25. [有界 Egorov、准模的能量壳及不变测度](25_bounded_egorov_and_invariant_semiclassical_measures.md)
+26. [自由 Wigner 剪切与波包展开时标](26_free_schrodinger_wigner_shear_and_packet_spreading.md)
+27. [二次伸缩的对数时间与临界形状](27_quadratic_dilation_and_logarithmic_packet_scale.md)
 
 [习题解答](SOLUTIONS.md)
 

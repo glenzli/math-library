@@ -51,6 +51,8 @@
 
 38. [从矩阵幂到正交旗标：对称正定矩阵的 QR 迭代](38_symmetric_qr_iteration_and_flag_convergence.md)
 39. [移位的多项式滤波和对称三对角矩阵的精确分离](39_shifted_qr_polynomial_filters_and_deflation.md)
+40. [没有解完整的线性系统，怎样把逆矩阵读数夹住](40_lanczos_gauss_radau_inverse_quadratic_bounds.md)
+41. [同一次 Lanczos 循环，怎样同时给一族矩阵函数读数上下界](41_monotone_stieltjes_matrix_function_quadratic_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -83,3 +85,5 @@
 第三十六章将列行插值扩展到一般矩形矩阵，由最大体积子块的余子式控制逐元素误差；第三十七章用 Frobenius 正交投影确定 CUR 最小范数核心与双侧误差分解，控制二次压缩中的残差耦合。
 
 第三十八章将普通对称正定 QR 迭代还原为矩阵幂的正交旗标，证明图坐标谱间隙界；第三十九章从移位多项式得到滤波界，证明对称三对角保持、精确移位后的独立末尾块及近似分离误差。
+
+第四十章以 Lanczos 前块和固定左节点给逆二次型做双边包围；第四十一章将夹逼单调推广到正 Stieltjes 混合和逆平方根读数。

@@ -1531,3 +1531,771 @@ $$
 若源角直径及其角密度固定，换元后的权是 $\lambda^2 S(\lambda y)$ 而不再是 $S(y)$，入射剖面在变换中也改变响应，不能只把原平均的频率改名就结束。是否能据此唯一确定质量片仍依赖已知亮度剖面、频段、时间尺度与其它模型参数。
 
 </div>
+
+## 第三十章
+
+[返回第三十章习题](30_schwarzschild_fall_from_rest_and_proper_time.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1 解。** 对径向 Lagrange 函数，$\partial_{\dot r}L=-F^{-1}\dot r$、$\partial_rL=F'\dot t^2/2+F'\dot r^2/(2F^2)$。Euler–Lagrange 式推出
+$$
+ \ddot r=\frac{F'}{2F}(\dot r^2-F^2\dot t^2)
+         =-\frac{F'}2,
+$$
+最后用了固有时归一。因 $F'=r_s/r^2>0$，释放瞬间加速度朝向更小的 $r$；仅在该时刻 $\dot r=0$，并没有使整条曲线保持在同一半径。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2 解。** 在 $r_0=2r_s$ 时 $C=\sqrt2\,r_s$，$\eta_s=\pi/2$。由 (30.3)，释放到地平线为 $C(\pi/2+1)$，地平线到 $r\downarrow0$ 为
+$$
+                 C\pi-C(\pi/2+1)=\sqrt2\,r_s(\pi/2-1).
+$$
+后一个较短，因为常数 $C$ 相同而括号少了二。区别的是落体的固有时，不是外部静态钟走到地平线所需时间。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3 解。** 对 $E=1$，向内积分的正时间差为
+$$
+     \int_0^{r_s}\sqrt{r/r_s}\,dr=\frac{2r_s}3 .
+$$
+上一题落体在 $r_0=2r_s$ 静止，$E=1/\sqrt2<1$；同一半径上它的 $|\dot r|=\sqrt{E^2-F}$ 小于本题的径向速率，因而后段固有用时更长。初始能量不一样即使比较同样的两个半径，答案也不必相同。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4 解。** 对外部落体，$w^2=E^2-F$，故
+$$
+        \frac{dt}{dr}+\frac1F
+        =\frac{w-E}{F w}
+        =-\frac{1}{w(E+w)}\longrightarrow -\frac1{2E^2}.
+$$
+这个有界项的积分在地平线附近也有限。留下的 $-1/F=-1-r_s/(r-r_s)$ 积分产生 $-r_s\log[(r-r_s)/r_s]$，因此外部 $t$ 的对数发散不会被有界积分取消。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5 解。** 在地平线 $F=0$，并且无角速度，所以给定度量的二次型极限是
+$$
+ F\dot v^2-2\dot v\dot r \longrightarrow
+       -2\cdot\frac1{2E}\cdot(-E)=1.
+$$
+在时间正号约定下，值一正是以固有时参数化的单位类时。$\dot v$ 和 $\dot r$ 同时有限，可与第十三章的非退化延拓图共同使用。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章习题](31_radial_light_frequency_for_falling_observers.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1 解。** 取 $e_0=F^{-1/2}\partial_t$、$e_1=F^{1/2}\partial_r$，配对分别为 $+1,-1$，且相互正交。光的向量可写作 $k=(\epsilon/\sqrt F)(e_0+\sigma e_1)$；落体 $U=(E/\sqrt F)(e_0-(w/E)e_1)$。两者配对时径向分量先由负号度量相乘，所以
+$$
+ g(k,U)=(\epsilon/\sqrt F)(E/\sqrt F)(1+\sigma w/E)
+       =\epsilon(E+\sigma w)/F .
+$$
+入射 $\sigma=-1$ 时运动因子减小而非增大。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2 解。** 入射式为 $\omega_-=\epsilon/(1+\sqrt{r_s/r})$，故极限 $\epsilon/2$。静态接收者在同半径的读数却是 $\epsilon/\sqrt F$，趋于无穷。后者依赖在各个半径放置不同的静态钟，其参考系和落体的速度关系也随半径改变，不能替代落体读数。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3 解。** 发射端给 $\epsilon=\omega_{\mathrm e}(E-w)$；接收静态钟 $\omega_R=\epsilon/\sqrt{F(r_R)}$，故频率比为 $(E-w)/\sqrt{F(r_R)}$。当 $\Delta\downarrow0$，用 $E-w=F/(E+w)$、$F\sim E\Delta/r_s$、$w\to E$，得到
+$$
+           \frac{\omega_R}{\omega_{\mathrm e}}
+                 \sim\frac{\Delta}{2r_s\sqrt{F(r_R)}}.
+$$
+有限接收半径仅改这一共同标度，未改趋零的一阶幂。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4 解。** 松手的一瞬间 $w=0$、$E=\sqrt{F(r_0)}$，所以 (31.3) 给 $\omega_\infty/\omega_{\mathrm e}=\sqrt{F(r_0)}$。这和第十三章在接收半径趋无穷的静态频率比相同。两条世界线后续加速度不同，不影响在交点具有同一瞬时四速度时的频率读数。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5 解。** 两标签中共同的 $C_0$ 和距离标尺 $r_s$ 消掉，剩
+$$
+   u_{\rm ret}(\Delta/2)-u_{\rm ret}(\Delta)
+      =-2r_s\log(1/2)+O(\Delta)
+      \longrightarrow 2r_s\log 2 .
+$$
+两次本地发射只间隔 $\Delta/2\to0$，远处到达却还隔一个正时间。有限半径静态钟的固有间隔需再乘 $\sqrt{F(r_R)}$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 在测地线族中参数偏导交换，由无挠性 $\nabla_UY=\nabla_YU$。再用 $\nabla_UU=0$，
+$$
+ \nabla_U^2Y=\nabla_U\nabla_YU
+   =R(U,Y)U+\nabla_Y\nabla_UU=R(U,Y)U.
+$$
+对于 $Y=cU$（$c$ 恒定），左端为零，右端由曲率对前两个输入反对称也为零。这种切向场描述同一条轨道上重选时标原点的无穷小变化，不是与 $U$ 正交的空间分离，不能据它的零值推断潮汐为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** $\dot v=1/(E-\dot r)=1/(2E)$。写 $u=1/(2E)$，两向量的 $(v,r)$ 分量为 $(u,-E)$、$(u,E)$。地平线上 $g(A,B)=-(A^vB^r+A^rB^v)$，所以
+$$
+ g(U,U)=2uE=1,\qquad g(U,e_1)=-uE+Eu=0,\qquad g(e_1,e_1)=-2uE=-1 .
+$$
+虽然地平面在外部 $t$ 图内有坐标奇性，在这张图里归一的两个径向向量仍完全良定。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** (32.1) 中的三个系数只依赖 $r_s,r$，两条参考线在同一 $r$ 上读数完全相同。然而按各自的固有时读数，$\dot r=-\sqrt{E^2-1+r_s/r}$。例如取共同初始半径 $r_0>r_s$、$E=1$ 与 $E=\sqrt2$，二者初始 $\dot r$ 不同。径向潮汐系数在各自时钟下的初始斜率是 $-3r_s\dot r/r_0^4$，也不同。相同的逐半径系数并不意味着相同的时间函数。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** $T-EU$ 的两分量为 $(1-E\dot v,-E\dot r)$；由 $(E-\dot r)\dot v=1$，前者为 $-\dot r\,\dot v$，所以它是 $-\dot r e_1$ 且空间正交。$T$ 生成等距变换，沿参考测地线由这族等距变换求导，便是 Jacobi 场；$EU$ 因 $E$ 恒定而也是 Jacobi 场，故差仍满足方程。静止释放的瞬间 $\dot r=0$，差场在那里为零，但其协变导数为
+$$
+ -\ddot r\,e_1-\dot r\,\nabla_Ue_1=\frac{r_s}{2r_0^2}e_1 ,
+$$
+并不为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** 由 $v=t+r_*$ 且 $r_*'=1/F$，有 $U^t=\dot v-\dot r/F=E/F$，$e_1^t=\dot v-E/F=\dot r/F$。因此
+$$
+ U=\frac{E}{\sqrt F}\,u_0+\frac{\dot r}{\sqrt F}\,u_1,\qquad
+ e_1=\frac{\dot r}{\sqrt F}\,u_0+\frac{E}{\sqrt F}\,u_1.
+$$
+两系数 $A=E/\sqrt F>0$、$B=\dot r/\sqrt F$ 满足 $A^2-B^2=1$；写 $A=\cosh\chi,\ B=\sinh\chi$ 即是保持时向和径向取向的 Lorentz 推动。$r\downarrow r_s$ 时 $A\to+\infty,B\to-\infty$，静态架无法继续为地平线处的静态观察者；入射图中这两个向量的分量却趋于 $(1/(2E),-E)$ 和 $(1/(2E),E)$。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解。** 积分 $\sqrt r\,(-dr)=\sqrt{r_s}\,d\tau$ 至 $\tau_*$，得 $2r^{3/2}/3=\sqrt{r_s}s$。因此径向系数 $r_s/r^3=4/(9s^2)$，横向系数为 $-2/(9s^2)$。代入 $s^p$，径向根为 $(-1/3,4/3)$，横向根为 $(1/3,2/3)$。只有径向 $s^{-1/3}$ 无界；另三种均趋零。某初值会不会无界，取决于径向解中这一支的系数是否为零。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解。** 令 $\lambda=s/s_0$。径向写成 $x/x_0=A\lambda^{-1/3}+B\lambda^{4/3}$，初始值与初始导数要求 $A+B=1$、$-A+4B=0$，故 $A=4/5,B=1/5$。横向写成 $y/y_0=C\lambda^{1/3}+D\lambda^{2/3}$，要求 $C+D=1,C+2D=0$，故 $C=2,D=-1$；对 $z/z_0$ 同样。计算体积领先项，三个指数相加为 $-1/3+1/3+1/3=1/3$，系数为
+$$
+ \frac45\cdot2\cdot2\,x_0y_0z_0=\frac{16}5\,x_0y_0z_0.
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解。** 只保留径向衰减模态，归一解必须为 $x=x_0\lambda^{4/3}$，所以 $\dot x(\tau_0)=-4x_0/(3s_0)$。只保留横向较快衰减模态，须有 $y=y_0\lambda^{2/3}$，故 $\dot y(\tau_0)=-2y_0/(3s_0)$。负号来自 $d\lambda/d\tau=-1/s_0$。反过来具有这些初值的纯模态已经满足 ODE，按唯一性，另一支确实不出现。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解。** 定义 $W(u,v)=u\dot v-\dot u\,v$。若 $v=u h$，则 $W(u,v)=u^2\dot h$。在径向，积分的 $\tau$ 是下限，所以 $W(X_1,X_2)=-1$；在横向，$\tau$ 是上限，故 $W(Y_1,Y_2)=+1$。横向的固定下限换成另一点，只给积分增加一个常数，于是第二支只加了第一支的恒定倍数；这不会改变生成空间。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解。** 静止释放时 $\dot r(\tau_0)=0$，两支归一化横向解 $y/y_0=z/z_0=r/r_0$ 既满足方程，又满足一开始相对速度为零，由唯一性为所求解。它们均与正倍数的 $s^{2/3}$ 等价。径向 $x_0>0$ 时，由 $\ddot x=(r_s/r^3)x$、初始导数零，$x$ 在所有剩余正半径段上不小于 $x_0$，不能是纯 $X_2$。故 $x$ 与正倍数的 $s^{-1/3}$ 等价，乘三项得
+$$
+ |xyz|\sim C s^{2/3+2/3-1/3}=Cs,\qquad C>0.
+$$
+仅看方程系数的符号，无法知道横向的较慢模态恰因这组初值而消失。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** 固定半径的观察者有 $a^r=F'/2=M/r^2-\Lambda r/3$，所以加速度为零当且仅当 $r=r_m=(3M/\Lambda)^{1/3}$。这正是 $F$ 的唯一极大点，在双视界时位于正区间内部。在 $r<r_m$ 的一侧，维持固定半径所需的加速度沿 $r$ 增大方向；在 $r>r_m$ 的一侧，沿 $r$ 减小方向。这里说的是静止世界线的四加速度方向，不是自由落体在自身坐标系中的固有加速度。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** 从静态区靠近 $r_b$ 时，$F'(r_b)>0$，故 $r_*\sim\log(r-r_b)/F'(r_b)\to-\infty$。靠近 $r_c$ 时，$F'(r_c)<0$，故 $r_*\sim\log(r_c-r)/F'(r_c)\to+\infty$。变换成 $(v,r)$ 后，径向度规矩阵是 $\begin{pmatrix}-F&1\\1&0\end{pmatrix}$，行列式恒为 $-1$，故两根处都不会因为 $F=0$ 而退化。球面部分在 $r>0$ 也是正常的，极点只是普通球坐标的图册问题。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** 在小根令 $r_b=2M h$，则根方程为 $h-1=(4\Lambda M^2/3)h^3$。在 $M=0,h=1$ 附近可隐式求解，$h=1+O(\Lambda M^2)$，代回可得 $r_b=2M+O(\Lambda M^3)$，所以首项为 $2M$。大根在 $M=0$ 时取 $R=\sqrt{3/\Lambda}$。在此点，$F_M=-2/R$、$F_r=-2/R$，由隐式求导 $dr_c/dM=-F_M/F_r=-1$，故 $r_c=R-M+O(M^2)$（固定 $\Lambda$）。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** 第三根为 $-(r_b+r_c)$，比较三次式的一次项给 $r_b^2+r_b r_c+r_c^2=3/\Lambda$。由于 $r_b\ne r_c$，左边等于 $3r_b r_c+(r_c-r_b)^2$，严格大于 $3r_b r_c$，于是 $r_b r_c<1/\Lambda$。而
+$\kappa_b-\kappa_c=(r_b+r_c)(1/(r_b r_c)-\Lambda)/2$，所以必为正。在这族中，同一时间轴归一的两者不能在两个不同的正单根上相等；等号条件要求根合并。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** $F(r_m)$ 大于任意其他静态半径的 $F(r_o)>0$。故 $\omega_o/\omega_s=\sqrt{F(r_m)/F(r_o)}>1$，即由中点最高的 $F$ 往任一侧接收都表现为蓝移。若 $r_o$ 趋近视界，这个比值趋于无穷；但静止四速度的因子 $1/\sqrt F$ 也在发散，固定半径的 Killing 轨道在视界变成零方向，根上不存在对应的单位类时静止观察者。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1　解。** 三根积为 $(r_0-\delta)(r_0+\delta)(-2r_0)=-6M/\Lambda$，故 $M=(\Lambda/3)r_0(r_0^2-\delta^2)$。用 $r_0^2=\Lambda^{-1}-\delta^2/3$，可写
+$$
+ \frac{M}{M_e}=\sqrt{1-\Lambda\delta^2/3}\,(1-4\Lambda\delta^2/3)
+             =1-\frac32\Lambda\delta^2+O(\delta^4).
+$$
+因 $M_e=1/(3\sqrt\Lambda)$，于是 $M_e-M\sim(\sqrt\Lambda/2)\delta^2$，根距 $2\delta$ 缩成一半时，质量差按首项约缩成四分之一。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2　解。** 令 $y=uX$，逐项相乘 $\sqrt{1+y}$ 与 $(1+y/3)^{-1/2}$，得
+$$
+ a_\delta^{-1/2}=1+\tfrac13 uX-\tfrac16u^2X^2+O(u^3).
+$$
+实际上在 $|u|\le1/2$ 可一致展开到三次，三次项也是关于 $X$ 的奇函数；它与一次项都不贡献对称积分。又 $\int_{-1}^1(1-X^2)^{-1/2}dX=\pi$、$\int_{-1}^1X^2(1-X^2)^{-1/2}dX=\pi/2$，故
+$$
+ L_\delta=\frac{\pi}{\sqrt\Lambda}\left(1-\frac{u^2}{12}+O(u^4)\right).
+$$
+在足够近的非退化情形，它从低于该有限长度的一侧逼近。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3　解。** 时间部分变为 $-\Lambda(1-X^2)a_\delta(X) C^{-2}\delta^{2-2p}d\widetilde T^2$。在固定的内点，除 $\delta$ 的幂以外，其余系数趋于非零值。$p<1$ 时趋零；$p>1$ 时发散；只有 $p=1$ 保持有限非零。$C=\Lambda$ 的选择只是使两个径向系数共享 $1/\Lambda$ 的方便归一。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4　解。** 有
+$$
+ \frac{dF}{dr}=\Lambda\delta[-2X a_\delta(X)+(1-X^2)a_\delta'(X)] .
+$$
+故在 $X=-1,+1$ 分别给正、负斜率，半斜率大小为 $\Lambda\delta a_\delta(\mp1)$。中点的 $\sqrt{F(r_0)}=\sqrt\Lambda\,\delta$，以其静止钟归一就是将半斜率除以这个因子，成为 $\sqrt\Lambda\,a_\delta(\mp1)\to\sqrt\Lambda$。这里是两个共同归一的极限，不是给每条视界单独任意选一根时间轴后再比较。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5　解。** 在 $f>0$ 的区间，非零 Christoffel 分量为
+$\Gamma^T_{TX}=\Gamma^T_{XT}=f'/(2f)$、$\Gamma^X_{TT}=ff'/2$、$\Gamma^X_{XX}=-f'/(2f)$。代入 Ricci 公式得 $R_{TT}=ff''/2$、$R_{XX}=-f''/(2f)$，交叉项为零，故标量为 $-f''$。代 $f=1-X^2$ 得未缩放的标量为二；将度规乘 $\Lambda^{-1}$ 后，标量变为 $2\Lambda$，二维 Ricci 因而等于 $\Lambda$ 乘缩放后的度规。半径 $\Lambda^{-1/2}$ 的二球面也有 Gaussian 曲率 $\Lambda$，其 Ricci 也是 $\Lambda$ 乘球面度规。乘积的混合 Ricci 分量为零，所以整个 (35.2) 满足 $R_{\mu\nu}=\Lambda g_{\mu\nu}$。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解。** 环向和时间部分为 $\tfrac12(g_{tt}\dot t^2+2g_{t\phi}\dot t\dot\phi+g_{\phi\phi}\dot\phi^2)$，交叉项的因子二来自对称的 $t\phi$ 与 $\phi t$ 两项。固定半径时，径向方程要求此部分对 $r$ 的偏导数为零；除以 $\dot t^2/2$，并用 $\Omega=\dot\phi/\dot t$，得到
+$$
+ -2/r^2+4a\Omega/r^2+(2r-2a^2/r^2)\Omega^2=0 .
+$$
+乘 $r^2/2$ 后解二次式，有 $\Omega=(-a\pm r^{3/2})/(r^3-a^2)$，分别化简为 $1/(r^{3/2}+a)$ 与 $-1/(r^{3/2}-a)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解。** 令 $L=u^t(g_{t\phi}+g_{\phi\phi}\Omega)=0$，给 $\omega_{\rm z}=-g_{t\phi}/g_{\phi\phi}=2a/(r^3+a^2r+2a^2)$。在 $r=r_+$，$\Delta=0$ 意味 $a^2=2r_+-r_+^2$，分母化为 $4r_+$，角速度极限为 $a/(2r_+)$。但是 $\partial_t+\omega_{\rm z}\partial_\phi$ 的范数平方为 $-\Delta/g_{\phi\phi}$，趋到零而不是一个负数；环周世界线的类时归一化在那里退化，所以不能把极限当作停在视界上的类时观察者。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解。** $a=0$ 时 $D_\sigma=\sqrt r(r-3)$，且 $x^{3/2}\sqrt{D_\sigma}=r\sqrt{r-3}$。因此 $u^t=\sqrt{r/(r-3)}$、$E=(r-2)/\sqrt{r(r-3)}$、$L=\sigma r/\sqrt{r-3}$。类时要求 $r>3$。在 $r=3$ 圆轨道的切向量范数变为零，给出光子圆轨道；两种绕行方向有同一个半径。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解。** 将 $x=\sqrt2$ 代入同向根条件，$D_+=-\sqrt2+2a$，故 $a=1/\sqrt2$。对应 $r_+=1+1/\sqrt2<2$，确在外区。反向分支在该半径的 $D_-=-\sqrt2-2a=-2\sqrt2<0$，且 $D_-$ 在物理区单调递增，故反向光子轨道位于更大的半径。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解。** $L=u^t g_{\phi\phi}(\Omega-\omega_{\rm z})$，其中未来方向的 $u^t>0$、$g_{\phi\phi}>0$。在 (36.4) 中，$x^4-2\sigma a x+a^2=(a-\sigma x)^2+x^2(x^2-1)>0$，所以 $L$ 的符号恰为 $\sigma$。由此同向 $\Omega_+>\omega_{\rm z}$、反向 $\Omega_-<\omega_{\rm z}$。一般观察者的坐标角速度可以为正却低于 $\omega_{\rm z}$，说明两种符号不是定义上等价的。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解。** 设 $\zeta=E^2-1,\ B=a^2\zeta-L^2,\ P=\zeta r^3+2r^2+Br+2(L-aE)^2$。展开 (37.1) 给 $\mathcal R=rP$。圆轨道上 $\mathcal R=\mathcal R'=0$，由 $r>0$ 得 $P=P'=0$，所以 $\mathcal R''=2P'+rP''=r(6\zeta r+4)$。沿圆轨道族改变半径时，两个守恒量也跟着变，$\mathcal R$ 会一直为零；这样漏掉的是同一组守恒量下的径向势曲率，也漏掉恢复和失稳的区别。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解。** $a=0$ 时 $D_\sigma=x(x^2-3)$，物理的光子边界为 $r=3$。径向稳定因子是 $1-6/r$，故 ISCO 半径为 $6$。在 $r=8$ 该因子等于 $1/4$，所以 $\kappa_r/|\Omega|=1/2$。小径向振荡的一周期约为 $2\pi/\kappa_r$，同一时间内的角周数为 $|\Omega|/\kappa_r=2$；绕行正负只改变转动方向，不改变这个计数。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解。** 设 $P(r,a)=r^2-6r+8\sigma a\sqrt r-3a^2$，在 $(6,0)$ 处有 $P_r=6$，$P_a=8\sigma\sqrt6$。隐式微分得到 $dr/da=-P_a/P_r=-4\sigma\sqrt6/3$。因此
+$$
+                   r_{\rm ms,\sigma}=6-\frac{4\sqrt6}{3}\sigma a+O(a^2).
+$$
+同向分支向内移，反向分支向外移。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解。** 在 $a=1$ 时同向式为 $(x-1)^3(x+3)$。代入 $a=1-\delta,\ x=1+e$，把增量 $-8\delta x+6\delta-3\delta^2$ 加进去，得 $(4+e)e^3=(2+8e)\delta+3\delta^2$。根 $x$ 趋向 $1$，故 $e^3/\delta\to1/2$，并且 $r_{\rm ms,+}-1=2e+e^2\sim (4\delta)^{1/3}$。而 $r_+-1\sim\sqrt{2\delta}=o(\delta^{1/3})$，相减保留同一个领先项。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解。** $a=1$ 时
+$$
+             F_-(x)=x^4-6x^2-8x-3=(x+1)^3(x-3).
+$$
+子极限的反向根在 $x>\sqrt6$；它们也一致有界，例如 $F_-(\sqrt{10})=40-8a\sqrt{10}-3a^2>0$，所以根在 $\sqrt{10}$ 以内。令 $a\uparrow1$，任意极限点都在该区间内且必须使极限多项式为零，只有 $x=3$，故半径趋于 $9$。坐标半径的差不是固有距离，后者还要选定空间切片并用其诱导度规积分。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+在 $2\Sigma H$ 中，三个系数依次为
+$$
+ E^2:\ -\frac{(r^2+a^2)^2}{\Delta}+a^2\sin^2\vartheta,\qquad
+ E L_z:\ \frac{2a(r^2+a^2)}{\Delta}-2a=\frac{4aMr}{\Delta},\qquad
+ L_z^2:\ \frac1{\sin^2\vartheta}-\frac{a^2}{\Delta}.
+$$
+所以与动量有关的部分可以配成一个整体的径向负平方和一个单独的角向正平方；$E,L_z$ 都守恒，两部分只共享这些常数。再加上 $\Delta p_r^2$、$p_\vartheta^2$ 即得分离式。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$A=0$ 与 $A^2=\Delta B$ 会推出 $B=0$，因为在外视界外 $\Delta>0$。但 $B=\mathcal K/E^2$ 是两个实平方之和，故 $p_\vartheta=0$、$\xi=a\sin^2\vartheta$。这样 $A=r_0^2+a^2\cos^2\vartheta>0$，矛盾。于是先用 $B=A^2/\Delta$ 代进 $4r_0A=\Delta'B$ 并约去非零 $A$，得 $A=4r_0\Delta/\Delta'=2r_0\Delta/(r_0-M)$；再代回第一式得 $B=4r_0^2\Delta/(r_0-M)^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+常数不随求导改变，因此 $\mathcal R''=4A+8r_0^2-2B$。将 (38.4) 代入，
+$$
+ \mathcal R''=8r_0\left[r_0-\frac{M\Delta(r_0)}{(r_0-M)^2}\right]
+             =8r_0\left[r_0-M+\frac{M(M^2-a^2)}{(r_0-M)^2}\right].
+$$
+第二步用 $\Delta(r_0)=(r_0-M)^2-(M^2-a^2)$。令 $z=r-r_0$，在离开的分支上 $z_\tau=\sqrt{\mathcal R''(r_0)/2}\,z+O(z^2)$（对左右分别选外离的正负根）。因此线性扰动按 $e^{\sqrt{\mathcal R''(r_0)/2}\,\tau}$ 增长。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+(38.3) 在外部的分母非零，由 $\eta=0$ 得 $r(r-3M)^2=4Ma^2$。写 $r=3M+a v$，则 $(3M+a v)v^2=4M$，两近 $3M$ 的根有 $v=\pm2/\sqrt3+O(a/M)$；第三个靠近零，约为 $4a^2/(9M)$，不在外视界外。因此外部两支为 $3M\mp2a/\sqrt3+O(a^2/M)$。由 $\xi=-(9M/2)v+O(a)$，半径偏小一支的 $L_z/E$ 为正，顺自旋；偏大一支为负，逆自旋。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+取 $r=0$，$\mathcal R(0)=a^2(a-\xi)^2-a^2B=-a^2\eta$，所以 $d=-a^2\eta/r_0^2$。视界处 $\Delta=0$，故 $\mathcal R(r_+)=(r_+^2+a^2-a\xi)^2\ge0$；因 $r_+\ne r_0$，这也意味着二次因子在 $r_+$ 非负。其导数 $2(r+r_0)$ 在外部为正，故在 $r_+<r<r_0$ 二次因子严格正，而 $(r-r_0)^2$ 也严格正，不会出现第二道禁区。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+在远处，横向和纵向小角度分别近似为 $-p_{\hat\varphi}/E_{\rm obs}$、$p_{\hat\vartheta}/E_{\rm obs}$（弧度，无量纲）。乘回 $r_{\rm obs}$，再用 $p_{\hat\varphi}\sim L_z/(r_{\rm obs}\sin\iota)$、$p_{\hat\vartheta}\sim p_\vartheta/r_{\rm obs}$ 及 $p_\vartheta^2/E^2=\Theta(\iota)$，得到长度坐标 (39.1)。重排后 $\xi=-\alpha\sin\iota$，且
+$$
+ (\xi-a)^2+\eta
+   =\beta^2+\xi^2/\sin^2\iota-2a\xi+a^2\sin^2\iota
+   =(\alpha+a\sin\iota)^2+\beta^2 .
+$$
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+写 $B=\xi^2+\eta$。双根要求 $r^4=(r^2-2Mr)B$ 和 $4r^3=(2r-2M)B$，正根在视界之外，约去 $r$ 后两式给 $r=3M,B=27M^2$。在 $a=0$ 时 (39.1) 给 $\alpha^2+\beta^2=B$；因此用无穷远坐标 $r_{\rm obs}$ 的领先角半径为 $3\sqrt3 M/r_{\rm obs}$，不是 $2M/r_{\rm obs}$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+对固定 $a$，每个允许的同一 $(\xi,\eta)$ 有两种 $\beta$ 符号，故关于横轴（$\beta=0$）对称。改取 $a\mapsto-a$，保持方位坐标不反转，在 (38.3) 中 $\xi\mapsto-\xi$、$\eta$ 不变，视界及允许的 $r_0$ 集合也不变。由 (39.1) 得 $\alpha\mapsto-\alpha$ 而 $\beta^2$ 不变，表现为左右镜像。实际发光物质未必随追迹曲线具有这两种对称。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+写
+$$
+ B(r,a)=4r^2\left[1-\frac{M^2-a^2}{(r-M)^2}\right].
+$$
+在 $r=3M,a=0$，值为 $27M^2$，$\partial_aB=0$；$\partial_r$ 的两项是 $8r(1-M^2/(r-M)^2)=18M$ 和 $8r^2 M^2/(r-M)^3=9M$，和为 $27M$。而 $r-3M=-(2a/(9M))\xi+O(a^2/M)$，故 $B=27M^2-6a\xi+O(a^2)$。代屏面关系，$\alpha^2+\beta^2=B+2a\xi-a^2\sin^2\iota=27M^2+4a\alpha\sin\iota+O(a^2)$，配方可见中心在一阶横移到坐标 $2a\sin\iota$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$r_0=3M$ 时 (38.3) 给 $\xi=-2a$、$\eta=27M^2$，代入 $\sin\iota=1,\cos\iota=0$ 得
+$$
+              (\alpha,\beta)=(2a,\ \pm3\sqrt3 M).
+$$
+由于 $r_0>r_+$，径向确有定义中的外部双根，(38.5) 说明其非退化；观察角度的 $\Theta(\pi/2)=\eta>0$，两种极向方向都允许。因此这两个点都属于临界曲线；这本身未断言它们是任意倾角下影缘的最大、最小纵坐标。
+
+</div>
+
+## 第四十章
+
+[返回第四十章](40_near_extremal_kerr_equatorial_shadow_and_vertical_segment.md#习题)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+(38.4) 的分母 $r_0-M$ 等于 $Mu$，$\Delta(r_0)=M^2(u^2-\epsilon^2)$，故
+$$
+ \frac{A}{M^2}=\frac{2(1+u)(u^2-\epsilon^2)}{u},
+ \qquad B_*=\frac{4(1+u)^2(u^2-\epsilon^2)}{u^2}.
+$$
+第一式从 $(1+u)^2+a_*^2$ 中减掉，得到 $a_*X=2-u^2+\epsilon^2+2\epsilon^2/u$。在 $u$ 固定时两种逆幂项都消失；若 $u=\epsilon R$，$\epsilon^2/u^2=R^{-2}$ 不消失，不能沿用固定半径的余项估计。虽 $\epsilon^2/u=\epsilon/R$ 仍趋零，它是横坐标的第一阶位置校正。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+写 $u_{\min}=\epsilon v$，方程变成 $3v^2-\epsilon v^3=4$。在 $\epsilon=0$ 正根 $v_0=2/\sqrt3$，对 $v$ 的导数 $6v_0$ 不为零，故可用隐函数定理。令 $v=v_0+v_1\epsilon+O(\epsilon^2)$，一次系数给 $6v_0v_1-v_0^3=0$，所以
+$$
+ u_{\min}=\frac2{\sqrt3}\epsilon+\frac29\epsilon^2+O(\epsilon^3).
+$$
+这根在小 $\epsilon$ 时是靠近视界的第一个零点，因为 (40.5) 的左端在 $0<u<2$ 严格递增。它比视界高出 $M(2/\sqrt3-1)\epsilon+O(M\epsilon^2)>0$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+若取 $u=u_{\min}$，(40.5) 的角条件取等，$y=0$。若要 $|y|\to1$，取 $R=\sqrt2$，则 $3-4/R^2=1>0$，$u=\epsilon\sqrt2$ 的两符号都最终可见。若要 $|y|\to\sqrt3$，取 $u=\sqrt\epsilon$；此时 $u\to0$ 而 $\epsilon/u\to0$，所以 $H\to3>0$。有限的 $R$ 总留下 $4/R^2>0$ 的扣减，无法直接达到接缝高度。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+固定 $R>2/\sqrt3$，(40.3) 给 $H\to3-4/R^2$，(40.7) 给 $\widetilde{\mathcal R}''\to8/R^2$。改取 $u=\sqrt\epsilon$ 时，$\epsilon/u=\sqrt\epsilon$，两式分别给 $H\to3$ 和 $\widetilde{\mathcal R}''\to0$。这条路径径向坐标同样趋向视界，但相对尺度 $u/\epsilon$ 趋于无穷：极限只保留纵坐标线段的端点，而不是有限比例所给的内部。两种近视界路径不产生同一个屏幕位置，也不能用同一个无量纲径向二阶导极限替代。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+上弧 $y^2=3+8u+O(u^2)$，故 $y-\sqrt3=(4/\sqrt3)u+O(u^2)$。这个变换的一阶导数不为零，可平滑反解出 $u=(\sqrt3/4)(y-\sqrt3)+O((y-\sqrt3)^2)$。于是外弧侧 $x+2=\tfrac3{16}(y-\sqrt3)^2+O((y-\sqrt3)^3)$，一、二阶端点导数分别为 $0,3/8$；线段侧 $x=-2$ 则两阶都为零。左右值和一阶导数都接得上，二阶导数发生跳变。
+
+</div>
+
+## 第四十一章
+
+[返回第四十一章](41_kerr_shadow_inclination_threshold_and_critical_layer.md#习题)
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$30^\circ$ 时 $\cos^2\iota=3/4$、$\cot^2\iota=3$，所以 $C=3+3/4-12=-33/4<0$，无近视界线段。$60^\circ$ 时 $\cos^2\iota=1/4$、$\cot^2\iota=1/3$，$C=23/12>0$，无量纲线段为
+$$
+ x=-4/\sqrt3,\qquad
+ -\sqrt{23/12}\le y\le\sqrt{23/12}.
+$$
+$\iota$ 自自旋轴量起，$90^\circ$ 才是在赤道平面内观察。求有量纲的屏幕位置时要把两个坐标都乘回 $M$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$F_\iota'(0)=8$，$F_\iota''=2(6+4q)-12(1+q)u^2$ 在正轴恰从正变负一次。故 $F_\iota'$ 直到该变号位置一直增加，之后严格下降并趋向负无穷，只有一个正零点。$F_\iota$ 因而先升再降，$F_\iota(0)=C<0$，又趋于负无穷，但 $u=\sqrt2$ 时 $X=0$ 且 $y^2=11+8\sqrt2+\cos^2\iota>0$。于是恰有两个正零点，非负区间就是二者之间。对屏幕而言上、下两个平方根在两端 $y=0$ 接合，而非有两段不相连的半径区间。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+在临界角，$w_0=2^{-1/3}$，由 (40.1) 对 $u_{\min}/\epsilon^{2/3}\to w_0$ 展开，
+$$
+ x-x_*(\iota_c)
+ \sim \frac{w_0^2-2/w_0}{\sin\iota_c}\epsilon^{4/3}
+ =-\frac{3\cdot2^{-2/3}}{\sin\iota_c}\epsilon^{4/3}.
+$$
+负号表示最内可见点在极限竖线位置的左侧。这个内端点由连续的角向判据从负变到非负决定，正好有 $y^2=0$，故 $y=0$。不能用固定正 $C$ 的比例律来替代该 $\epsilon^{4/3}$ 水平位移。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$C$ 在 $\iota_c$ 附近光滑，展开得 $d=\sigma C'(\iota_c)$，而
+$$
+ C'(\iota_c)=2\cos\iota_c
+       \left(\frac4{\sin^3\iota_c}-\sin\iota_c\right)>0 .
+$$
+对 $d+8w_0-4/w_0^2=0$ 求隐导数，得 $dw_0/dd=-1/(8+8/w_0^3)<0$。所以 $\sigma$ 增大（朝赤道转），$d$ 增大，最内可见轨道的径向比例 $w_0$ 变小。结论来自角向可达性而不是改变质量或视界位置。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+临界角 $y^2=8u+O(u^2)$，故 $u=y^2/8+O(y^4)$，并由 $x-x_*=u^2/\sin\iota_c$ 得
+$$
+ x-x_*=\frac{y^4}{64\sin\iota_c}+O(y^6).
+$$
+若 $C>0$，上接缝满足 $y^2=C+8u+O(u^2)$，等价于 $y-\sqrt C=(4/\sqrt C)u+O(u^2)$。代回得 $x-x_*=\frac{C}{16\sin\iota}(y-\sqrt C)^2+O((y-\sqrt C)^3)$。线段高度降为零后，极端外弧最左端附近由二次关系换成四次关系。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1　解。** 令 $r=2M+s$，$s>0$。$x=2M+s+2M\log(s/(2M))$，故 $s\sim 2M e^{(x-2M)/(2M)}$，于是 $f=s/(2M+s)=O(e^{x/(2M)})$，而势括号内趋于 $[\ell(\ell+1)+1]/(4M^2)>0$。左端 $V_\ell$ 指数衰减。右端 $x/r\to1$、$f\to1$，对于 $\ell\ge1$，$V_\ell\sim\ell(\ell+1)x^{-2}$；对 $\ell=0$ 则 $V_0\sim2M x^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2　解。** $r^2 f\partial_r(u/r)=f(r u_r-u)$，再求导出现 $f'r u_r-f'u+fru_{rr}$。在乘上 $rf$ 后，$-f'u$ 贡献 $-ff'u/r$，移到正势中为 $ff'/r=f\,2M/r^3$。其余的 $f^2u_{rr}+ff'u_r$ 正是 $u_{xx}$，球谐本征值才给 $f\ell(\ell+1)/r^2$。若 $f=1$，$f'=0$，这个额外项不在，只剩平坦空间的角动量势。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3　解。** $\ell=0$ 时 $V_0=2M(r-2M)/r^4$，其导数为 $2M(8M-3r)/r^5$，从正变负处 $r=8M/3$ 是极大。对 $L$ 大，令 $r_{\rm peak}=3M+\epsilon$。驻值要求 $0=L^2[U_{rr}(3M)\epsilon+O(\epsilon^2)]+W_r(3M)+O(\epsilon)$。其中 $U_{rr}(3M)=-2/(81M^4)$、$W_r(3M)=-2/(243M^3)$，后者的 $-U_r/4$ 项在该点为零。由非退化驻点的隐函数得到
+$$
+ r_{\rm peak}=3M-\frac{M}{3L^2}+O(M L^{-4}).
+$$
+此处二阶导数仍为负，故是势顶的小位移，而不是光子球自己的半径变动。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4　解。** 右端的相反传播项分别给 $-\omega$ 与 $\omega|R|^2$，交叉项加在一起只贡献实部、不进入 $J$。左端单支给 $-\omega|T|^2$。令两端 $J$ 相等、除以 $\omega>0$，得 $|R|^2+|T|^2=1$。无入射时右端的 $-\omega$ 不在，右出的正流和左出的负流就无法靠一个入射源平衡。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5　解。** 以 $\lambda_{\rm aff}$ 为仿射参数，$E=f\,dt/d\lambda_{\rm aff}$、$J_z=r^2 d\phi/d\lambda_{\rm aff}$。零线元给 $(dr/d\lambda_{\rm aff})^2=E^2-fJ_z^2/r^2$。又 $dx/dr=f^{-1}$，故 $dx/dt=(dr/d\lambda_{\rm aff})/E$；同理 $d\phi/dt=fJ_z/(E r^2)$。写 $b=J_z/E$ 即得所需式，$b_c=1/\sqrt{U(3M)}=3\sqrt3 M$。在圆轨道本身 $dt/d\lambda_{\rm aff}=E/f(3M)$，故用仿射参数量的线性速率还要乘这一换算因子；更改仿射参数的归一化也会改其数值。正文的两种速率都相对于同一外部坐标时间。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1　解。** 对 $u$ 求对数导数得 $u_x/u=i\omega\tanh(\alpha x)$，于是 $u_{xx}/u=i\alpha\omega\operatorname{sech}^2(\alpha x)-\omega^2\tanh^2(\alpha x)$。代入 (43.3)，剩下 $[\omega^2+i\alpha\omega-V_{\rm p}]\operatorname{sech}^2(\alpha x)=0$，故 $\omega=-i\alpha/2\pm\sqrt{V_{\rm p}-\alpha^2/4}$。又 $\operatorname{sech}(\alpha x)\sim 2e^{-\alpha|x|}$，$u$ 在两端分别与 $e^{-i\omega x}$、$e^{i\omega x}$ 成正比，是恰当的纯出射支。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2　解。** 右端 $1-\eta\sim e^{-2\alpha x}$，且 $\eta^{-iq/2}\to1$，所以公共因子是 $e^{i\omega x}$。$F$ 的零次项保留这个指数；带 $(1-\eta)^{iq}$ 的一项又乘上 $e^{-2i\omega x}$，结果为 $e^{-i\omega x}$，即右入射。若指数差成了整数，原来的两个 Frobenius 幂支不再按同一非退化公式分开，Gamma 公式出现极点或对数项也须另作延拓处理；因此不能凭「分母有极点」就判定这一类频率。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3　解。** 匹配给 $\alpha=\sqrt{-U_{xx}(x_c)/(2U(x_c))}=1/(3\sqrt3 M)$，且 $V_{\rm p}=L^2/(27M^2)$。在 $\ell\ge1$ 的这一参数范围，替代模型的正实部根是
+$$
+ \omega_{n,+}=\frac{\sqrt{L^2-1/4}-i(n+1/2)}{3\sqrt3 M}.
+$$
+这整个式子只对替代势垒精确。固定 $n$、$L$ 很大时，它的实部 $L/(3\sqrt3 M)+O(L^{-1}/M)$ 和虚部首项 $-(n+1/2)/(3\sqrt3 M)$ 是与原势势顶近似比较的两项；更高阶不能仅靠顶点匹配获得。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4　解。** $y=e^{i\pi/4}s$ 使 $\partial_y^2=-i\partial_s^2$、$y^2=i s^2$，故 $-\partial_y^2-a^2 y^2=-i(-\partial_s^2+a^2s^2)$。Hermite 谐振子的本征值是 $(2n+1)a$，所以 $z_n=-i(2n+1)a$，平方根的正实部支随之给 $\Im\omega<0$，符合时间衰减。若错把 $e^{-ia y^2/2}$ 当作出射，它在实 $y$ 上的相位导数实际朝向两边的内侧；使它转成衰减 Gaussian 需改用 $y=e^{-i\pi/4}s$，此时整体因子是 $+i$。所得增长号对应相反的边界支，而不是同一物理问题变得不稳定。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5　解。** 写 $\omega=\omega_R-i\kappa$、$\kappa=\alpha(n+1/2)>0$。则右支的模长 $|e^{i\omega x}|=e^{\kappa x}$，左支的模长 $|e^{-i\omega x}|=e^{-\kappa x}$，均向自己的无穷端增长，故径向函数不是平方可积驻波。若 $u$ 解实势方程，$\overline u$ 解平方频率 $\overline\omega^2=(-\overline\omega)^2$；共轭右端指数为 $e^{i(-\overline\omega)x}$，左端为 $e^{-i(-\overline\omega)x}$，仍是新频率的出射支。故 $\omega$ 与 $-\overline\omega$ 成对，实部相反、衰减率相同。
+
+</div>
+
+## 第四十四章
+
+[返回第四十四章](44_plane_wave_brinkmann_rosen_and_vacuum_focusing.md#习题)
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$g^{ij}=\delta^{ij}$ 且 $g_{uu}=K=x^THx$ 是唯一随横向坐标变的度规分量，故 $\Gamma^i_{uu}=-\partial_i K/2=-(Hx)_i$。取曲率分量 $R^i{}_{u j u}$，仅 $\partial_j\Gamma^i_{uu}$ 留下，值是 $-H_{ij}$。利用横向度规和曲率的成对对称性得 $R_{uiuj}=-H_{ij}$；对横向指标求和得 $\operatorname{Ric}_{uu}=-\operatorname{tr}H$。例如 $H=\operatorname{diag}(d,-d)$、$d>0$ 时是真空且非平直，沿 $x_1$ 方向 $x_1''=d x_1$，沿 $x_2$ 方向则相对加速度与位移反号。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+对 $-2v'+|x'|^2+K=\chi$ 求导，
+$$
+ 2v''=2x'^Tx''+\partial_u K+(\partial_x K)^Tx'
+      =4x'^THx+\partial_u K .
+$$
+另一方面 $v$ 测地线方程是 $v''+\Gamma^v_{uu}+2\sum_i\Gamma^v_{ui}x_i'=0$，右侧移项并用 (44.2) 也得到 $v''=\tfrac12\partial_u K+2x'^T Hx$。在 $\chi$ 没有随时间变的前提下，只需先解横向，再用一次积分补出 $v$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+设 $M=E^TE'$，$S=(M+M^T)/2$。由 $x=Ey$，横向微分平方的混合项为 $2\,dy^T M y\,du$，而 $v=w+y^T M y/2$ 的混合项为 $-2\,dy^T S y\,du$，因为二次型只看得到对称部分。合计是 $dy^T(M-M^T)y\,du$，它对所有 $y,dy$ 为零当且仅当 $M=M^T$。$E(0)$ 可逆时可选择任意 $E'(0)=B_0E(0)$，其中 $B_0$ 对称，这就使 $E(0)^TE'(0)$ 对称；随后 Wronskian 守恒让条件一直成立。例如 $E(0)=I$ 时任一实对称的非零初始收缩率都可用。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+由两条常系数方程，
+$$
+ E=\operatorname{diag}(\cosh\omega u,\cos\omega u),\quad
+ G=\operatorname{diag}(\cosh^2\omega u,\cos^2\omega u),
+ \quad
+ \theta=\omega\tanh(\omega u)-\omega\tan(\omega u).
+$$
+第一次焦点在 $u=\pi/(2\omega)$：$\det E$ 和 $\det G$ 同时成为零，$\theta$ 从左侧趋于负无穷。但原 Brinkmann 的 $K=\omega^2(x_1^2-x_2^2)$ 没有奇点，四维度规仍有行列式 $-1$，曲率分量也有限。这里在变换中丢失的是落体标签的可逆性。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+对于恒定 $H$，$E=I+\tfrac12 H u^2+\tfrac1{24}H^2u^4+O(u^6)$。因此
+$B=E'E^{-1}=Hu-\tfrac13 H^2u^3+O(u^5)$。取迹后一次项为零，留下
+$$
+ \theta=-\tfrac13\operatorname{tr}(H^2)u^3+O(u^5),\qquad
+ \det E=1-\tfrac1{12}\operatorname{tr}(H^2)u^4+O(u^6),
+$$
+第二式来自对 $\theta=(\log\det E)'$ 积分后取指数（起点行列式为一）。$H$ 的本征值虽相反，平方却同号；$H\ne0$ 时二次迹严格正，所以面积在这一阶变小。
+
+</div>
+
+## 第四十五章
+
+[返回第四十五章](45_sandwich_gravitational_wave_symplectic_velocity_memory.md#习题)
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+将 $M^TJM$ 按块相乘，左上角为 $A^TC-C^TA$，右上角为 $A^TD-C^TB$，右下角为 $B^TD-D^TB$。与 $J$ 比较即得三式。第一式左右分别乘 $A^{-T}$ 和 $A^{-1}$，得到 $C A^{-1}=A^{-T}C^T$，所以它是对称的。即使 $A$ 奇异，$M^TJM=J$ 也蕴含 $\det M^2=1$，全传递仍可逆；$A$ 只描述零入波速度的一簇轨迹向「位置」投影的行为，不能代表全相空间映射。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+按 (45.3)，初始单位向量 $e_1$ 对应出波速度 $\omega\sinh(\pi/4)e_1$，$e_2$ 对应 $-\omega e_2/\sqrt2$。对后者，出波位置是 $e_2/\sqrt2$，故后区在 $u-T=1/\omega$ 消成零。第一方向为 $\cosh(\pi/4)+\omega(u-T)\sinh(\pi/4)$，从出波开始严格为正且递增，在后区永远不消成零。$u=T+1/\omega$ 的测地线束第一次在第二方向会聚，并不要求两轴同时为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+因 $\chi$ 在两端附近为零，$Q=\chi\operatorname{diag}(1,-1)$。故
+$$
+ A=I+\varepsilon\operatorname{diag}(1,-1)\int_0^T\chi\,du+O(\varepsilon^2),
+ \qquad
+ C=-\varepsilon^2 \left(\int_0^T\chi^2\,du\right)I+O(\varepsilon^3).
+$$
+若 $\int\chi=0$，位移的一阶系数也消失；但只要 $\chi$ 不恒为零，速度的二阶系数仍严格为负的标量倍数。一阶零面积的条件不会消掉平方积分。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+两个独立的无迹矩阵基取 $Z=\operatorname{diag}(1,-1)$、$X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，有 $[Z,X]\ne0$。因 $K(u)=a'(u)Z+b'(u)X$，
+$$
+ [K(u),K(s)]=[a'(u)b'(s)-b'(u)a'(s)]\,[Z,X].
+$$
+若导数向量在两个时刻不共线，该对不交换，例如 $a,b$ 是支撑不相交且各自非零的光滑凸起。可是二阶系数只用 $Q(u)^2=(a(u)^2+b(u)^2)I$ 的积分，本来就不需要把不同时刻的矩阵交换。只要两个函数不都恒为零，$c_2>0$，相位差不能使它消失。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+由零积分条件 $C=-c_2\varepsilon^2 I+O(\varepsilon^3)$ 且 $A=I+O(\varepsilon)$，故对称矩阵 $C A^{-1}$ 的两个特征值都满足 $\lambda_j=-c_2\varepsilon^2+O(\varepsilon^3)$。这里 $c_2>0$，所以在小非零 $\varepsilon$ 下两者均负。解 $\det[I+(u-T)C A^{-1}]=0$ 得 $u_j-T=-1/\lambda_j=(c_2\varepsilon^2)^{-1}(1+O(|\varepsilon|))$。将 $\varepsilon$ 取负不改变这个首项；本征方向和高阶误差可能变。如果去掉零平均条件，$C A^{-1}=\varepsilon\int K+O(\varepsilon^2)$，非零实无迹对称首项的两个特征值符号相反。此时后区一般只有负特征值给正的焦距，正特征值对应继续分开，不再有两个后区焦点。
+
+</div>
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1　解。** 令 $a=HU$，则 $t=H^{-1}\log(HU)$，$\mathbf x=(X_1,X_2,X_3)/(HU)$。约束为 $-UV+X_1^2+X_2^2+X_3^2=H^{-2}$，所以 $V=(a^2|\mathbf x|^2-H^{-2})/U=Ha|\mathbf x|^2-1/(Ha)$。由 $X_0=(U+V)/2$、$X_4=(U-V)/2$ 可复原 (46.4)。当 $U<0$ 时 $HU$ 为负，不能由指数尺度 $e^{Ht}$ 给出，故不是这张图中的点。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2　解。** 非平凡零轨道满足 $dt/ds=|\mathbf P|/a$；在 $a(t_0)=1$ 取它为一，得 $|\mathbf P|=1$。过去仿射长度就是 $H^{-1}$。共动四速度为 $\partial_t$，光线切向量按题设的仿射规范，其所测频率是 $-g(\partial_t,\dot X)=dt/ds=1/a$，在 $a\downarrow0$ 时增长。这个频率是光线相对于特定观测者的量，不能代替曲率不变量；此处的 $R$ 和 Riemann 张量平方分别恒等于 $12H^2$ 和 $24H^4$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3　解。** 记 $a_0=a(t_0)$、$p=|\mathbf P|>0$，时长为 $H^{-1}\operatorname{arsinh}(a_0/p)$。小 $p$ 时 $\operatorname{arsinh}y=\log(2y)+O(y^{-2})$（$y\to\infty$），时长为 $H^{-1}\log(2a_0/p)+O((p/a_0)^2/H)$，趋无穷；大 $p$ 时 $\operatorname{arsinh}y=y+O(y^3)$，所以时长首项 $a_0/(Hp)$。对任何固定非零 $p$，无论多小，过去长度仍有限；只有恰 $p=0$ 才在平直片内有无限过去固有时。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4　解。** 环境内积给 $\langle X_I,X_I\rangle=1$、$\langle V_I,V_I\rangle=-1+1=0$、$\langle X_I,V_I\rangle=0$。因此 $X(s)=X_I+sV_I=(s,s,0,0,1)$ 处处满足约束，且环境二阶导数为零，由 (46.3) 是零测地线。此时 $U=s+1$，在 $s=-1$ 越过平直图边界；$s<-1$ 时已在图外但轨道仍为无障碍的直线，全实数 $s$ 都有定义。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5　解。** $g_{tt}=-1$、$g_{ij}=a^2\delta_{ij}$，其非零联络为 $\Gamma^t_{ij}=a\dot a\,\delta_{ij}$、$\Gamma^i_{tj}=\Gamma^i_{jt}=(\dot a/a)\delta^i_j$。Ricci 时间分量为 $R_{tt}=-3\partial_t(\dot a/a)-3(\dot a/a)^2=-3\ddot a/a$；空间分量的导数项为 $\partial_t(a\dot a)\delta_{ij}$，两类联络乘积合起来加 $\dot a^2\delta_{ij}$，故 $R_{ij}=(a\ddot a+2\dot a^2)\delta_{ij}$，交叉分量为零。代 $a=e^{Ht}$ 得 $R_{tt}=-3H^2$、$R_{ij}=3H^2a^2\delta_{ij}$，即 $R_{ab}=3H^2g_{ab}$ 和 $R=12H^2$。
+
+</div>
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1　解。** 由 (47.1)，给定 $\eta_e<\eta_o$ 的信号最多能跨 $\eta_o-\eta_e$ 的空间角距，两时刻在开区间内，故此差小于 $\pi$。沿最短大圆的零轨道恰到这个角距。让发射时刻趋向 $\eta_e=-\pi/2$，角距上确界为 $\eta_o+\pi/2$（不是在端点真的发出信号）。而同一 $\eta_o$ 的未来事件视界角度为 $\pi/2-\eta_o$，二者之和为 $\pi$，仅在 $\eta_o=0$ 两角相等。前者描述过去可见性，后者描述事件能否在未来到达。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2　解。** 距离为 $d_h=H^{-1}(\pi/2-\eta)/\cos\eta$。在 $\eta=0$ 为 $\pi/(2H)$。令 $\delta=\pi/2-\eta\downarrow0$，则 $\cos\eta=\sin\delta\sim\delta$，故未来极限 $H^{-1}$；当 $\eta\to-\pi/2$，分子趋 $\pi$ 而分母趋零，所以距离趋正无穷。不过每个有限切片内的面积半径都是 $H^{-1}\sec\eta\sin(\pi/2-\eta)=H^{-1}$，两端取极限也同样。不能只从面积半径直接读长路径的空间距离。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3　解。** 在 $X_4>|X_0|$，$r=\sqrt{X_1^2+X_2^2+X_3^2}$，$t_s=H^{-1}\operatorname{artanh}(X_0/X_4)$。静态域在全局切片的角距上限是 $\pi/2-|\eta|$，依次取 $\pi/4,\pi/2,\pi/4$。当 $\eta=-\pi/4$ 时，小的上限是过去事件视界 $\pi/2+\eta$；在 $\eta=0$ 两界重合；当 $\eta=\pi/4$ 时，小的上限由未来事件视界 $\pi/2-\eta$ 决定。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4　解。** 由守恒式 $f\,dt_s/d\lambda=E$ 和径向零条件得 $dr/d\lambda=E$。仿射增量为 $(r-r_0)/E$，而 $dt_s/dr=1/f$，所以静态时间增量是 $H^{-1}[\operatorname{artanh}(Hr)-\operatorname{artanh}(Hr_0)]$。当 $r\to H^{-1}$，前者趋有限的 $(H^{-1}-r_0)/E$，后者发散。静态图无限的坐标距离并不代表轨道在那里遭遇曲率奇点；全局超曲面已给出其延伸。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5　解。** 由度量，$\Gamma^r_{t_s t_s}=f f'/2$。静止四速度只含 $u^{t_s}=f^{-1/2}$，故加速度径向分量为 $a^r=f'/2=-H^2r$，指向内，大小 $\sqrt{g_{rr}(a^r)^2}=H^2r/\sqrt f$。对光线守恒量 $E=-g(\partial_{t_s},k)$，静止观测者测频 $\omega(r)=-g(u,k)=E/\sqrt f$，中心 $f(0)=1$ 给 $\omega(0)=E$；所以中心收频与当地发频之比为 $\sqrt{f(r)}$。当 $r\uparrow H^{-1}$，维持静止的加速度发散，而固定当地发频所对应的中心收频趋零，两者反映的是静态观测者族，不表示曲率在该处发散。
+
+</div>

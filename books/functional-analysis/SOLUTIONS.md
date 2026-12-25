@@ -7271,3 +7271,3073 @@ $$
 因 $\sum\alpha_k=\infty$，乘积不超过 $e^{-\sum_{k=K}^{N-1}\alpha_k}\to0$。得 $\limsup A_N\le\epsilon$，再令 $\epsilon\downarrow0$，由非负性 $A_N\to0$，即强收敛到 $p$。
 
 </div>
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+对两图点 $(x_i,a_i)$，令 $u_i=x_i+\lambda a_i$、$v_i=x_i-\lambda a_i$，直接相减两个平方范数得
+$$
+\|u_1-u_2\|^2-\|v_1-v_2\|^2=4\lambda\langle x_1-x_2,a_1-a_2\rangle.
+$$
+因此原图单调当且仅当坐标图满足 $\|v_1-v_2\|\le\|u_1-u_2\|$。特别两个 $u$ 相同时 $v$ 相同，故新图为定义在 $D=\operatorname{ran}(I+\lambda A)$ 上的单值非扩张映射。坐标反变换是 $x=(u+v)/2,a=(u-v)/(2\lambda)$，所以任何该形式的非扩张映射的图都反变换为单调关系。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+有限给定 $u_i$，写 $v_i=F(u_i),r_i=\|u_i-u_0\|$。在有限维张成空间最小化 $\Phi(v)=\max_i(\|v-v_i\|^2-r_i^2)$，投影到该空间不增加目标，且目标随范数趋无穷而增长，故有最小点 $v_*$。若 $v_*$ 不属于活动点凸包，取其最近点 $w$；投影不等式给
+$$
+\langle v_*-v_i,v_*-w\rangle\ge\|v_*-w\|^2>0
+$$
+对活动 $i$ 成立。向 $w$ 走小步使所有活动项下降；非活动项有限且有严格间隙，连续性使它们不超过原最大值，矛盾。故有活动权 $\alpha_i\ge0$、和为一，$v_*=\sum_i\alpha_iv_i$。
+
+令 $\bar u=\sum_i\alpha_i u_i$，由方差公式，
+$$
+\Phi(v_*)=\tfrac12\sum_{i,j}\alpha_i\alpha_j(\|v_i-v_j\|^2-\|u_i-u_j\|^2)-\|u_0-\bar u\|^2\le0 .
+$$
+这里使用了各活动项相等与非扩张性。即有限个闭球都有交。固定一个球，它是弱紧集，其余球在弱拓扑中闭，因此有限交性质给所有闭球的公共点 $v_0$。令 $F(u_0)=v_0$ 后保持非扩张，所求单点延拓成立。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+若 $A$ 极大单调，其 Cayley 图对应定义于 $D=\operatorname{ran}(I+\lambda A)$ 的非扩张函数。若 $D\ne H$，取 $u_0\notin D$，由上一题延拓 $F$ 到此点。将新坐标图反变换即得保持单调的严格图扩张，与极大性矛盾，故满射。
+
+反之，若满射而 $(x,a)$ 与所有原图点满足单调相容性，存在 $(y,b)\in\operatorname{gra}A$ 使 $y+\lambda b=x+\lambda a$，因此
+$$
+0\le\langle x-y,a-b\rangle=-\|x-y\|^2/\lambda .
+$$
+故 $x=y,a=b$，所以 $(x,a)$ 属于原图。任意相容点都已在图中，故 $A$ 极大单调。只要某 $\lambda>0$ 满射即得极大性，正向定理随即推出所有 $\lambda>0$ 满射。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+满射性给每个 $u$ 至少一个 $p$ 使 $(u-p)/\lambda\in Ap$。若有两个，则以它们作单调配对，得到 $0\le-\|p-q\|^2/\lambda$，故唯一。令 $p=Ju,q=Jv$，单调性给
+$$
+\|p-q\|^2\le\langle p-q,u-v\rangle.
+$$
+设 $e=u-v,d=p-q$，则 $\|d\|^2+\|e-d\|^2\le\|e\|^2$ 等价于 $\|d\|^2\le\langle d,e\rangle$。此二次范数和对 $d$ 与 $e-d$ 对称，故 $J$ 及 $I-J$ 都坚定非扩张。
+
+反向，给全空间坚定非扩张 $J$，定义图点 $(Ju,(u-Ju)/\lambda)$。上述配对不等式确保其单调；每个 $u=Ju+\lambda[(u-Ju)/\lambda]$，故 $I+\lambda A$ 满射。Minty 定理给 $A$ 极大单调；按图定义，$J$ 是其预解，且预解的唯一性表明没有其他值。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+有界自伴 $B\succeq0$ 单调。令 $T=I+\lambda B$，则 $\langle Tx,x\rangle\ge\|x\|^2$，故 $\|Tx\|\ge\|x\|$。因此 $T$ 单射且值域闭：若 $Tx_n$ 收敛，则 $x_n$ Cauchy 并收敛，由有界性得极限在值域。因 $T$ 自伴，值域正交补等于 $\ker T=\{0\}$，所以值域也稠密，遂为全空间，Minty 给极大性，预解是有界线性逆 $(I+\lambda B)^{-1}$。
+
+对 $N_C$，取 $a\in N_C(x),b\in N_C(y)$。由 $\langle a,y-x\rangle\le0,\langle b,x-y\rangle\le0$ 得 $\langle a-b,x-y\rangle\ge0$，故单调。任意 $u\in H$ 的最近点 $p=P_Cu$ 满足 $\langle u-p,y-p\rangle\le0$ 对所有 $y\in C$，故 $(u-p)/\lambda\in N_C(p)$；这使 $I+\lambda N_C$ 满射，故极大单调，其预解正是 $P_C$。
+
+</div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+令 $A_\lambda=\lambda^{-1}(I-J_\lambda)$。由预解定义 $x\in J_\lambda x+\lambda A(J_\lambda x)$，故 $A_\lambda x\in A(J_\lambda x)$。由 $I-J_\lambda$ 坚定非扩张，
+$$
+\lambda^2\|A_\lambda x-A_\lambda y\|^2\le\lambda\langle A_\lambda x-A_\lambda y,x-y\rangle.
+$$
+除以 $\lambda>0$ 得余强制性，继而单调；若差非零，使用 Cauchy–Schwarz 再除以 $\lambda\|A_\lambda x-A_\lambda y\|$，得 Lipschitz 常数 $1/\lambda$，若差为零则直接成立。
+
+取 $x\in\operatorname{dom}A,a\in Ax$，与图点 $(J_\lambda x,A_\lambda x)$ 作单调配对，由 $J_\lambda x-x=-\lambda A_\lambda x$，
+$$
+\|A_\lambda x\|^2\le\langle A_\lambda x,a\rangle\le\|A_\lambda x\|\|a\|.
+$$
+故 $\|A_\lambda x\|\le\|a\|$，特别取最小范数元 $A^0x$ 得所求上界。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+若 $x_n\to x,a_n\rightharpoonup a$，且图归属 $a_n\in Ax_n$，则对所有图点 $(y,b)$ 有 $\langle x_n-y,a_n-b\rangle\ge0$。由于 $a_n$ 有界，配对中的强误差项趋零，剩余固定 $x-y$ 的配对按弱收敛取极限，得与全图单调相容的 $(x,a)$。极大性给 $a\in Ax$。交换强弱变量，利用 $x_n$ 有界作同样论证，得到弱强闭性。
+
+对 $x\in\operatorname{dom}A$，$A_\lambda x$ 统一有界于 $\|A^0x\|$，且 $J_\lambda x=x-\lambda A_\lambda x\to x$。沿任意 $\lambda_n\downarrow0$，取 $A_{\lambda_n}x$ 的弱收敛子列，极限 $a$ 属于 $Ax$，$\|a\|\le\liminf\|A_{\lambda_n}x\|\le\|A^0x\|$，故最小范数元唯一性给 $a=A^0x$。该子列范数也收敛至 $\|a\|$，故强收敛。若整个族不强趋近 $A^0x$，可选距离始终不小于某正数的降零序列，以上强收敛子列与此矛盾。
+
+若定义域外不发散，存在降零序列使 $A_{\lambda_n}x$ 有界。于是 $J_{\lambda_n}x\to x$，取弱收敛子列及强弱图闭性即得 $Ax\ne\varnothing$，矛盾。因此范数趋正无穷。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+对零点 $z$，$J_{\lambda_k}z=z$，坚定非扩张范数和不等式给
+$$
+\|x_{k+1}-z\|^2+\|x_{k+1}-x_k\|^2\le\|x_k-z\|^2 .
+$$
+累加得到 $\sum_k\|x_{k+1}-x_k\|^2\le\|x_0-z\|^2$，故位移趋零，迭代有界，任意零点距离存在极限。在 $\lambda_k\ge\lambda_*>0$ 下，$a_{k+1}=(x_k-x_{k+1})/\lambda_k\in Ax_{k+1}$ 强趋零。沿任意弱趋向 $w$ 的子列 $x_{k_j}$，下一点 $x_{k_j+1}$ 同样弱趋 $w$；弱强图闭性给 $0\in Aw$。
+
+若 $w,v$ 是两个弱聚点，均为零点，则距离平方差有极限；由
+$$
+\|x_k-w\|^2-\|x_k-v\|^2=2\langle x_k,v-w\rangle+\|w\|^2-\|v\|^2
+$$
+沿两子列分别给极限 $-\|w-v\|^2$ 与 $\|w-v\|^2$，故 $w=v$。Hilbert 有界列具有弱收敛子列，任一不弱趋唯一聚点的子列可在弱邻域外再取弱收敛子列，矛盾，故全列弱收敛。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+由平方位移预算与 $\lambda_*>0$，
+$$
+\sum_{k=0}^\infty\|a_{k+1}\|^2\le\lambda_*^{-2}\|x_0-z\|^2.
+$$
+取前 $N$ 项平均即得最好残差不超过 $\|x_0-z\|/(\lambda_*\sqrt N)$。固定 $\lambda$ 时，由预解非扩张性
+$$
+\|x_{k+2}-x_{k+1}\|=\|J_\lambda x_{k+1}-J_\lambda x_k\|\le\|x_{k+1}-x_k\|.
+$$
+故 $b_k=\|a_k\|^2$ 非递增，同一平均界适用于末项。又对 $N\ge2$，
+$$
+(N-\lfloor N/2\rfloor)b_N\le\sum_{j=\lfloor N/2\rfloor+1}^N b_j\to0 .
+$$
+因为 $b$ 可和，得 $Nb_N\to0$，即 $\|a_N\|=o(N^{-1/2})$。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+若 $A$ 是 $\mu$-强单调，对 $p=J_\lambda u,q=J_\lambda v$，
+$$
+\left\langle p-q,\frac{u-p-v+q}{\lambda}\right\rangle
+\ge\mu\|p-q\|^2 .
+$$
+故 $\langle p-q,u-v\rangle\ge(1+\lambda\mu)\|p-q\|^2$。由 Cauchy–Schwarz，$J_\lambda$ 的 Lipschitz 常数至多 $(1+\lambda\mu)^{-1}<1$。在完备 $H$ 上，压缩映射定理给唯一不动点 $z_*$，等价于唯一零点。随步长迭代得
+$$
+\|x_N-z_*\|\le\|x_0-z_*\|\prod_{k=0}^{N-1}(1+\mu\lambda_k)^{-1}.
+$$
+正下界 $\lambda_*$ 给几何率 $(1+\mu\lambda_*)^{-N}$。
+
+对绝对值关系，方程 $y=x+\lambda a$ 按 $y>\lambda$、$y<-\lambda$ 与 $|y|\le\lambda$ 三种情形给 $x=y-\lambda,y+\lambda,0$，分别对应 $a=1,-1,y/\lambda$，都满足图归属。因此 $A_\lambda y=\operatorname{sgn}(y)\min(|y|/\lambda,1)$，且 $J_\lambda y=\operatorname{sgn}(y)\max(|y|-\lambda,0)$。迭代绝对值为 $\max(|x_0|-N\lambda,0)$，故达到零所需的最小非负迭代次数为 $\lceil |x_0|/\lambda\rceil$。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+取 $x_0\in\operatorname{dom}f$、$z_0=(x_0,f(x_0)-1)$，它不在闭凸上图集内。令 $w$ 为上图集到 $z_0$ 的最近点，以 $(a,b)=z_0-w$ 为分离向量，则最近点性质给
+$$
+\langle a,x\rangle+bt\le c:=\langle z_0-w,w\rangle
+<\langle z_0-w,z_0\rangle
+$$
+对所有上图点 $(x,t)$ 成立，最后严格不等式由 $\|z_0-w\|^2>0$。上图集包含从任一有效点向上的整条射线，故 $b\le0$；若 $b=0$，取 $(x_0,f(x_0))$ 矛盾，所以 $b<0$。令 $t=f(x)$ 得 $f(x)\ge(c-\langle a,x\rangle)/b$。
+
+因此 $F_u(y)=f(y)+\|y-u\|^2/(2\lambda)$ 有有限下界，且强制增长；任一极小序列有界，取弱收敛子列。上图集闭凸，由 Hahn–Banach 分离弱闭，给 $f$ 弱下半连续；平方范数也弱下半连续，所以弱极限达到最小值。因平方距离严格凸、$f$ 凸，若两个不同点同时极小，则中点严格降低目标，矛盾，故极小点唯一。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+若 $p=P_\lambda u$，用 $p+t(y-p)$ 比较目标，对 $f(y)<\infty$ 及 $t\in(0,1]$，
+$$
+0\le F_u(p+t(y-p))-F_u(p)
+\le t(f(y)-f(p))+\frac t\lambda\langle p-u,y-p\rangle+\frac{t^2}{2\lambda}\|y-p\|^2 .
+$$
+除 $t$ 令趋零得 $f(y)\ge f(p)+\langle(u-p)/\lambda,y-p\rangle$，无效 $y$ 的不等式自动成立，故 $(u-p)/\lambda\in\partial f(p)$。反之若次梯度关系成立，展开平方并结合次梯度不等式，
+$$
+F_u(y)-F_u(p)\ge\frac1{2\lambda}\|y-p\|^2\ge0,
+$$
+所以 $p$ 为唯一极小点。这证明 $P_\lambda=(I+\lambda\partial f)^{-1}$。次梯度两不等式相加给单调性；每个 $u$ 的近端点存在意味着 $I+\lambda\partial f$ 全空间满射，由第139章 Minty 定理即得极大单调。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+令 $p=P_\lambda u,q=P_\lambda v$，对 $\theta u+(1-\theta)v$ 的包络极小化，用 $\theta p+(1-\theta)q$ 作为候选。$f$ 凸及平方范数凸性给
+$$
+f_\lambda(\theta u+(1-\theta)v)\le\theta f_\lambda(u)+(1-\theta)f_\lambda(v),
+$$
+故凸。令现在 $v=u+h$、$a=(u-p)/\lambda,b=(u+h-q)/\lambda$。在 $v$ 处比较候选 $p$，得到 $f_\lambda(v)-f_\lambda(u)\le\langle a,h\rangle+\|h\|^2/(2\lambda)$；在 $u$ 处比较候选 $q$，得到 $f_\lambda(v)-f_\lambda(u)\ge\langle b,h\rangle-\|h\|^2/(2\lambda)$。由 $I-P_\lambda$ 坚定非扩张，$\|b-a\|\le\|h\|/\lambda$，因此
+$$
+-\tfrac{3}{2\lambda}\|h\|^2\le f_\lambda(u+h)-f_\lambda(u)-\langle a,h\rangle
+\le\tfrac1{2\lambda}\|h\|^2.
+$$
+右左都为 $o(\|h\|)$，故 Fréchet 梯度为 $(u-P_\lambda u)/\lambda$，即 Yosida 近似。其 $1/\lambda$-Lipschitz 性由同一补预解非扩张性立得。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+由 $f^*(a)=\sup_y(\langle a,y\rangle-f(y))$，故 $f(x)+f^*(a)\ge\langle a,x\rangle$。对有效 $x$，等号当且仅当任意 $y$ 有 $\langle a,y\rangle-f(y)\le\langle a,x\rangle-f(x)$，即 $a\in\partial f(x)$。等号时对所有 $b$，
+$$
+f^*(b)\ge\langle b,x\rangle-f(x)=f^*(a)+\langle b-a,x\rangle,
+$$
+故 $x\in\partial f^*(a)$。
+
+取 $p=P_\lambda u$、$a=(u-p)/\lambda\in\partial f(p)$，上式给 $p\in\partial f^*(a)$。因为 $p=(u/\lambda-a)/(1/\lambda)$，近端判据说明 $a=\operatorname{prox}_{(1/\lambda)f^*}(u/\lambda)$。代入 $p+\lambda a=u$ 即得 Moreau 分解。共轭可用于近端判据，因为它凸下半连续且原函数仿射下界保证共轭某点有限、从不取负无穷，故为正常凸函数。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+$f^*(a)=\sup_x(ax-|x|)$。若 $|a|\le1$，被积表达至多零且 $x=0$ 达零；若 $a>1$ 取 $x\to+\infty$，若 $a<-1$ 取 $x\to-\infty$，则趋无穷。故共轭为 $[-1,1]$ 的凸集指标。其近端为区间投影，Moreau 分解给
+$$
+P_\lambda u=u-\lambda P_{[-1,1]}(u/\lambda)=\operatorname{sgn}(u)(|u|-\lambda)_+.
+$$
+若 $|u|\le\lambda$，近端为零，因此包络为 $u^2/(2\lambda)$；若 $|u|>\lambda$，近端的绝对值为 $|u|-\lambda$，距离为 $\lambda$，故包络为 $|u|-\lambda/2$。梯度在中间为 $u/\lambda$，外部为 $\operatorname{sgn}(u)$，在 $u=\lambda$ 两侧同为一，在 $u=-\lambda$ 两侧同为负一，因此连续，也与 $(u-P_\lambda u)/\lambda$ 完全一致。
+
+</div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+$A+B$ 单调，因为任意和图点可拆成 $A$ 图点及 $B$ 值，配对内积各自非负。取 $\lambda L<1$，对任意 $u\in H$ 定义 $\Phi(x)=J_{\lambda A}(u-\lambda Bx)$。由預解非扩张，
+$$
+\|\Phi(x)-\Phi(y)\|\le\lambda L\|x-y\|,
+$$
+故压缩映射定理给固定点 $p$。关系 $p=J_{\lambda A}(u-\lambda Bp)$ 意味 $u-\lambda Bp\in p+\lambda Ap$，即 $u\in p+\lambda(A+B)p$。因此对该 $\lambda$ 全空间满射，由 Minty 得 $A+B$ 极大单调。小步长只为了使用收缩原理得到一个满射的正 $\lambda$；既然极大性已证，Minty 定理又保证任何正步长预解均存在。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+余强制不等式 $\beta\|Bx-By\|^2\le\langle Bx-By,x-y\rangle$ 与 Cauchy–Schwarz 合用，若 $Bx\ne By$，约去 $\|Bx-By\|>0$，得到 $\|Bx-By\|\le\|x-y\|/\beta$；否则亦成立。展开范数，
+$$
+\|(I-\gamma B)x-(I-\gamma B)y\|^2
+=\|x-y\|^2-2\gamma\langle Bx-By,x-y\rangle+\gamma^2\|Bx-By\|^2
+\le\|x-y\|^2-\gamma(2\beta-\gamma)\|Bx-By\|^2.
+$$
+当 $0<\gamma<2\beta$，最后系数为正。例取 $\mathbb R^2$ 的 $Bx=(-x_2,x_1)$，其为等距线性旋转，且 $\langle Bx-By,x-y\rangle=0$，故单调 Lipschitz；但当 $x\ne y$，$Bx\ne By$，余强制右端严格正，任何 $\beta>0$ 都不成立。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+由 $z=J_{\gamma A}(z-\gamma Bz)$ 等价于 $-\!Bz\in Az$，故固定点就是和零点。对 $p=J_{\gamma A}(x-\gamma Bx)$ 及该 $z$，坚定非扩张范数和式给
+$$
+\|p-z\|^2+\|(x-p)-\gamma(Bx-Bz)\|^2
+\le\|(x-z)-\gamma(Bx-Bz)\|^2.
+$$
+使用上一题右端的余强制展开，得到
+$$
+\|p-z\|^2+\|(x-p)-\gamma(Bx-Bz)\|^2
++\gamma(2\beta-\gamma)\|Bx-Bz\|^2\le\|x-z\|^2 .
+$$
+这里第一个残差表示预解互补部分的差，第二个为显式单值部分残差；它们的正平方系数都用于后续收敛。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+令 $r_k=x_k-x_{k+1},d_k=Bx_k-Bz$，$z$ 为任一零点。累加第3题不等式得距离非递增、迭代有界，且
+$$
+\sum_k\|r_k-\gamma_kd_k\|^2+\sum_k\gamma_k(2\beta-\gamma_k)\|d_k\|^2\le\|x_0-z\|^2 .
+$$
+由于 $\gamma_k(2\beta-\gamma_k)\ge\gamma_*(2\beta-\gamma^*)>0$，得到 $d_k\to0$、$r_k-\gamma_kd_k\to0$，结合 $\gamma_k$ 上界知 $r_k\to0$。预解方程给 $a_{k+1}=r_k/\gamma_k-Bx_k\in Ax_{k+1}$。故 $b_{k+1}=a_{k+1}+Bx_{k+1}\in(A+B)x_{k+1}$，且
+$$
+\|b_{k+1}\|\le (\gamma_*^{-1}+\beta^{-1})\|r_k\|\to0 .
+$$
+任一弱收敛子列 $x_{k_j}\rightharpoonup w$，下一点因 $r_{k_j}\to0$ 同样弱收敛到 $w$。第1题使和关系极大单调，弱强图闭性给 $0\in(A+B)w$，所以弱聚点属于 $Z$。若有两个弱聚点 $w,v$，平方距离差的极限沿两子列分别为 $\mp\|w-v\|^2$，而两距离均有全列极限，故 $w=v$。有界列具有弱收敛子列，唯一弱聚点即给全列弱收敛。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+令 $c=\gamma_*(2\beta-\gamma^*)>0$，由 $\|r_k\|^2\le2\|r_k-\gamma_kd_k\|^2+2(\gamma^*)^2\|d_k\|^2$ 及前题预算，
+$$
+\sum_k\|r_k\|^2\le2\max(1,(\gamma^*)^2/c)\|x_0-z\|^2 .
+$$
+对前 $N$ 项取平均给最好残差不超过 $\sqrt{2\max(1,(\gamma^*)^2/c)}\|x_0-z\|/\sqrt N$。固定 $\gamma$ 时，$T_\gamma$ 非扩张，故 $\|r_{k+1}\|=\|T_\gamma x_k-T_\gamma x_{k+1}\|\le\|r_k\|$；最佳界即末项界。再由非增平方项可和知 $N\|r_N\|^2\to0$（后半段的尾和控制 $N$ 倍末项），故末项 $o(N^{-1/2})$。
+
+取 $A=0$ 与 $Bx=(-x_2,x_1)$，预解 $J_{\gamma A}=I$，所以 $x_{k+1}=x_k-\gamma Bx_k$。该 $B$ 等距且 $\langle Bx,x\rangle=0$，于是 $\|x_{k+1}\|^2=(1+\gamma^2)\|x_k\|^2$。任意固定 $\gamma>0$、非零初值范数都指数发散，尽管唯一零点存在且和关系极大单调；原因是缺少余强制性。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+若 $J$ 坚定非扩张，令 $r=Jx-Jy,h=x-y$，则 $\|r\|^2\le\langle r,h\rangle$。故反射差的平方 $\|2r-h\|^2=\|h\|^2+4\|r\|^2-4\langle r,h\rangle\le\|h\|^2$。两个非扩张反射的复合 $S$ 仍非扩张，取 $T=(I+S)/2$，平方和恒等式
+$$
+\|Tx-Ty\|^2+\|(I-T)x-(I-T)y\|^2
+=\tfrac12(\|x-y\|^2+\|Sx-Sy\|^2)\le\|x-y\|^2
+$$
+等价于坚定非扩张。对 $p=J_Az,q=J_B(2p-z)$，展开 $S=R_BR_A$ 得 $Sz=2q-2p+z$，所以 $Tz=z+q-p$。令 $a=(z-p)/\gamma,b=(2p-z-q)/\gamma$，预解定义给 $a\in Ap,b\in Bq$。固定点恰当 $p=q$，此时 $b=-a$，$p$ 解原包含且 $z=p+\gamma a$。反过来若 $a\in Ap,-a\in Bp$，则 $z=p+\gamma a$ 满足 $J_Az=p,J_B(2p-z)=J_B(p-\gamma a)=p$，是固定点。一个固定点唯一决定 $(p,a)$，该解及关系值对也唯一决定固定点；这不是声称固定点与没有指定分解的原解一一对应。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+记 $U=(1-\lambda/2)I+(\lambda/2)S$，$0<\lambda/2<1$，所以 $U$ 非扩张并有与 $S$ 同样的固定点。对任意固定点 $\bar z$，展开凸组合平方：
+$$
+\|Uz-\bar z\|^2=(1-\lambda/2)\|z-\bar z\|^2+
+(\lambda/2)\|Sz-\bar z\|^2-(\lambda/2)(1-\lambda/2)\|z-Sz\|^2.
+$$
+用 $S$ 非扩张和 $z-Sz=2(p-q)$，即得
+$$
+\|z_{k+1}-\bar z\|^2+\lambda(2-\lambda)\|p_k-q_k\|^2\le\|z_k-\bar z\|^2.
+$$
+从零到 $N-1$ 求和，消去中间距离并去掉非负的末距离，得 $\lambda(2-\lambda)\sum_{k<N}\|p_k-q_k\|^2\le\|z_0-\bar z\|^2$。令 $N$ 趋无穷说明残差平方可和、趋零；距离不增给 $z_k$ 有界。又 $z_{k+1}=Uz_k$ 与 $U$ 非扩张给 $\|z_{k+2}-z_{k+1}\|\le\|z_{k+1}-z_k\|$，常数 $\lambda$ 除去后知 $\|p_k-q_k\|$ 不增。所以 $N\|p_{N-1}-q_{N-1}\|^2\le\sum_{k<N}\|p_k-q_k\|^2$，开平方得 $\|p_{N-1}-q_{N-1}\|\le\|z_0-\bar z\|/\sqrt{\lambda(2-\lambda)N}$。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+序列有界，任何弱收敛子列 $z_{k_j}\rightharpoonup u$ 满足 $z_{k_j}-Sz_{k_j}=2(p_{k_j}-q_{k_j})\to0$。由有界性，
+$$
+\|z_{k_j}-Su\|^2=\|Sz_{k_j}-Su\|^2+o(1)\le\|z_{k_j}-u\|^2+o(1).
+$$
+展开左侧减右侧为 $\|u-Su\|^2+2\langle z_{k_j}-u,u-Su\rangle$，混合项由弱收敛趋零，所以 $Su=u$。由此全部弱聚点都是固定点。若有两个 $u,v$，因 Fejér 性，距离差 $\|z_k-u\|^2-\|z_k-v\|^2$ 有唯一实极限。展开为 $2\langle z_k,v-u\rangle+\|u\|^2-\|v\|^2$，沿弱收敛至 $u$ 的子列时极限 $-\|u-v\|^2$，至 $v$ 时极限 $+\|u-v\|^2$，等式逼迫 $u=v$。有界序列至少有一个弱收敛子列。若全序列不弱收敛到唯一聚点 $u$，存在一个连续线性泛函及偏差正数，使某子列的泛函值与 $u$ 值持续相差该正数。再取弱收敛子列，其弱极限必为 $u$，矛盾。因此 $z_k\rightharpoonup z_*$，且 $z_*$ 为固定点。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+若极大单调关系 $C$ 的图点 $(u_j,v_j)$ 弱收敛到 $(u,v)$ 且 $\limsup\langle u_j,v_j\rangle\le\langle u,v\rangle$，取任一 $(s,t)\in\operatorname{gra}C$，单调性给
+$$
+0\le\langle u_j-s,v_j-t\rangle
+=\langle u_j,v_j\rangle-\langle u_j,t\rangle-\langle s,v_j\rangle+\langle s,t\rangle .
+$$
+对右侧取上极限，后面混合项弱收敛，故 $0\le\langle u-s,v-t\rangle$。由极大性 $(u,v)\in\operatorname{gra}C$。积关系 $A\times B$ 逐分量单调、$I+\gamma(A\times B)$ 满射，故极大单调。
+
+取任意弱聚点子列 $p_{k_j}\rightharpoonup p$（预解非扩张给有界），则由残差强趋零及 $z_k\rightharpoonup z_*$，有 $q_{k_j}\rightharpoonup p,a_{k_j}\rightharpoonup a=(z_*-p)/\gamma,b_{k_j}\rightharpoonup-a$。图点在积关系中，且
+$$
+\langle p_k,a_k\rangle+\langle q_k,b_k\rangle
+=\langle p_k-q_k,a_k\rangle+\langle q_k,a_k+b_k\rangle\to0
+$$
+（两残差强零，其余有界），等于弱极限的配对和 $\langle p,a\rangle+\langle p,-a\rangle=0$。故上面图闭性准则推出 $a\in Ap,-a\in Bp$。由 $z_*=p+\gamma a$ 得 $p=J_Az_*$。有界 $p_k$ 的弱聚点因而唯一，得全序列弱收敛到 $p_*$，$q_k-p_k\to0$ 使第二影子同弱极限。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+若 $A$ 为 $\mu$-强单调，两原解 $p,p'$ 的关系值分解 $(a,-a),(a',-a')$ 满足 $0=\langle p-p',a-a'\rangle+\langle p-p',-a+a'\rangle\ge\mu\|p-p'\|^2$，故原解唯一。取固定点 $z_*$ 对应 $(p_*,a_*,-a_*)$，则
+$$
+\mu\|p_k-p_*\|^2
+\le\langle p_k-p_*,a_k-a_*\rangle+\langle q_k-p_*,b_k+a_*\rangle
+=\langle p_k-q_k,a_k-a_*\rangle+\langle q_k-p_*,a_k+b_k\rangle .
+$$
+右边因残差趋零、其余项有界趋零，于是 $p_k\to p_*$。$q_k-p_k\to0$ 又给 $q_k\to p_*$。若 $B$ 强单调，则同一个右端控制 $\mu\|q_k-p_*\|^2$，先得到 $q_k$ 强收敛再得 $p_k$。由于 $z_k=p_k+\gamma a_k$，影子强收敛只确定其原变量部分，关系值 $a_k$ 只已知弱收敛，不能由这一步断言主变量强收敛。
+
+</div>
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+在 $\mathcal H=H^m$ 取加权内积，$X=(x_i)$ 的加权平均 $z=\sum_i\omega_i x_i$，对任意 $(u,\ldots,u)\in D$ 有
+$$
+\left\langle X-(z,\ldots,z),(u,\ldots,u)\right\rangle_\omega
+=\left\langle\sum_i\omega_ix_i-z,u\right\rangle=0 .
+$$
+所以 $P_DX=(z,\ldots,z)$，而 $D^\perp_\omega=\{Y:\sum_i\omega_i y_i=0\}$。法锥在 $D$ 上恰是此正交补，域外为空。任意图点的配对差为零，故单调；任意 $X$ 可分解成 $P_DX+(X-P_DX)$，第二项在 $D^\perp_\omega$，故 $I+\gamma N_D$ 满射且 $J_{\gamma N_D}=P_D$，由 Minty 极大单调。对 $\mathcal A=(\omega_i^{-1}A_i)_i$，图点加权配对为 $\sum_i\langle x_i-y_i,a_i-b_i\rangle\ge0$，其中 $a_i\in A_ix_i,b_i\in A_iy_i$。各坐标的 $I+(\gamma/\omega_i)A_i$ 满射，故积关系满足 Minty，且预解逐坐标为 $J_{(\gamma/\omega_i)A_i}$。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+若积问题 $0\in N_D(X)+\mathcal A(X)$ 成立，必有 $X=(u,\ldots,u)$ 且存在 $b_i\in\omega_i^{-1}A_i u$、$(-b_i)_i\in D^\perp_\omega$。取 $a_i=\omega_i b_i\in A_i u$，正交条件是 $\sum_i a_i=0$，故原包含成立。反过来若原包含有分解 $a_i\in A_i u,\sum_i a_i=0$，则 $(a_i/\omega_i)_i\in\mathcal A(X)$，其负正交于 $D$，因此积问题成立。如果遗漏 $\omega_i^{-1}$，则原来积关系的 $b_i$ 直接为 $A_i u$ 的元素，而正交条件仍为 $\sum_i\omega_i b_i=0$，变成 $0\in\sum_i\omega_i A_i u$。不等权重时一般改变问题；等权时总和整体乘同一正常数，解集才保持。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+对积问题按第143章，第一预解是 $P_DX_k=(z_k,\ldots,z_k)$，其中 $z_k=\sum_i\omega_i x_{i,k}$；第二预解在各坐标 $q_{i,k}=J_{(\gamma/\omega_i)A_i}(2z_k-x_{i,k})$，松弛更新为 $x_{i,k+1}=x_{i,k}+\lambda(q_{i,k}-z_k)$。由预解定义
+$$
+a_{i,k}=(\omega_i/\gamma)(2z_k-x_{i,k}-q_{i,k})\in A_iq_{i,k}.
+$$
+加权平均关系遂有 $\sum_i a_{i,k}=(z_k-\sum_i\omega_i q_{i,k})/\gamma$。记 $\rho_k^2=\sum_i\omega_i\|q_{i,k}-z_k\|^2$，则加权 Cauchy–Schwarz 给 $\|\sum_i a_{i,k}\|\le\rho_k/\gamma$，逐项非负性给 $\|q_{i,k}-z_k\|\le\rho_k/\sqrt{\omega_i}$。第143章在加权 Hilbert 范数下末次界为 $\rho_{N-1}\le\|X_0-X_*\|_\omega/\sqrt{\lambda(2-\lambda)N}$。
+
+固定点满足 $q_i=z=u_*$，故 $a_i=(\omega_i/\gamma)(u_*-x_{i,*})\in A_i u_*$ 且 $\sum_i a_i=0$。若给出任一可行分解，则 $x_{i,*}=u_*-\gamma a_i/\omega_i$ 的平均为 $u_*$，由预解定义其各第二影子皆为 $u_*$，故得到固定点。这些有限步证据是关系值在各 $q_{i,k}$ 处的分解；一般不能将其误写为公共点 $z_k$ 的关系值。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+若 $A_j$ 为 $\mu$-强单调，任意两原解的分解 $(u,a_i)$、$(v,b_i)$ 满足
+$$
+\mu\|u-v\|^2\le\sum_i\langle u-v,a_i-b_i\rangle
+=\langle u-v,\sum_i(a_i-b_i)\rangle=0,
+$$
+故唯一。取固定点对应的 $u_*,a_i^*$，用第 $j$ 个强单调不等式和其他单调不等式加总：
+$$
+\mu\|q_{j,k}-u_*\|^2
+\le\sum_i\langle q_{i,k}-u_*,a_{i,k}-a_i^*\rangle
+=\sum_i\langle q_{i,k}-z_k,a_{i,k}-a_i^*\rangle+
+\left\langle z_k-u_*,\sum_i a_{i,k}\right\rangle .
+$$
+因 $\sum_i a_i^*=0$ 得后一等式。迭代量有界（非扩张预解作用于有界主变量），关系值也由其公式有界；题3的两种残差趋零，右边强趋零，故 $q_{j,k}\to u_*$。而所有 $\|q_{i,k}-z_k\|\to0$，所以先有 $z_k\to u_*$，再有每个 $q_{i,k}\to u_*$。论证只需一个强单调分量，完整积空间可能存在其他方向上配对为零，并不必强单调；一致性残差把一个分量的强收敛传播到公共变量。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+$A_1u=u,\ A_2u=2(u-3)$，原包含给 $3u-6=0$，即 $u_*=2$。关系值 $a_1=2,a_2=-2$ 之和为零。固定点公式给 $x_{1,*}=2-2/(1/3)=-4$、$x_{2,*}=2-(-2)/(2/3)=5$。加权平均为 $(-4)/3+10/3=2$。预解 $J_{3A_1}r=r/4$；第二预解参数 $3/2$，故 $J_{(3/2)A_2}r=(r+9)/4$。两个输入 $2z_*-x_{1,*}=8$、$2z_*-x_{2,*}=-1$，预解输出均为二，松弛更新不动，证毕。若用未缩放的积关系，目标变为 $(1/3)A_1+(2/3)A_2$，方程 $(1/3)u+(4/3)(u-3)=0$ 给 $u=12/5\ne2$。对应凸目标变为 $(1/3)f_1+(2/3)f_2$，与原来的 $f_1+f_2$ 不是只差一个共同常数倍，所以不等权重时遗漏缩放改变原问题。
+
+</div>
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+假设在 $\lambda_0>0$ 有强预解收敛。对任意 $(p,a)\in\operatorname{gra}A$，令 $z=p+\lambda_0a$，则 $p=J_{\lambda_0}z$。取 $p_j=J_{j,\lambda_0}z$、$a_j=(z-p_j)/\lambda_0$，由预解定义 $a_j\in A_jp_j$，且 $p_j\to p$、$a_j\to a$ 强收敛，因此图点可强恢复。反过来假设图点强恢复，对任意固定 $\lambda>0,z$ 取 $p=J_\lambda z,a=(z-p)/\lambda$。恢复点给 $z_j=p_j+\lambda a_j\to z$ 且 $J_{j,\lambda}z_j=p_j$。由非扩张性，
+$$
+\|J_{j,\lambda}z-J_\lambda z\|\le\|z-z_j\|+\|p_j-p\|\to0 .
+$$
+故全部尺度强预解收敛，当然蕴涵一个尺度的收敛，三条件等价。若输入也随 $j$ 强收敛为 $v_j\to v$，同一估计给 $\|J_{j,\lambda}v_j-J_\lambda v\|\le\|v_j-v\|+\|J_{j,\lambda}v-J_\lambda v\|\to0$。固定尺度下 Yosida 近似因 $A_{j,\lambda}v_j=(v_j-J_{j,\lambda}v_j)/\lambda$ 也强收敛。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+设 $(x_j,y_j)\in\operatorname{gra}A_j$ 双弱收敛到 $(x,y)$，且 $\limsup\langle x_j,y_j\rangle\le\langle x,y\rangle$。对任一 $(p,a)\in\operatorname{gra}A$，题1提供强恢复点 $(p_j,a_j)$。单调性给
+$$
+0\le\langle x_j-p_j,y_j-a_j\rangle
+=\langle x_j,y_j\rangle-\langle x_j,a_j\rangle-\langle p_j,y_j\rangle+\langle p_j,a_j\rangle .
+$$
+后三项收敛，因为强收敛的图恢复点与有界弱收敛序列的混合配对收敛。取上极限并用配对假设，得 $\langle x-p,y-a\rangle\ge0$。对全部图点如此，由极大单调性即 $(x,y)\in\operatorname{gra}A$。若例如 $x_j\to x$ 强而 $y_j\rightharpoonup y$，则 $\langle x_j,y_j\rangle=\langle x,y_j\rangle+\langle x_j-x,y_j\rangle\to\langle x,y\rangle$（$y_j$ 有界），故假设自动成立；另一列强收敛同理。双弱则没有这条配对收敛保证。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+在 $\ell^2$ 中 $f(x)=\|x\|^4/4$ 是连续凸函数，由范数平方的微分或直接展开可得 Fréchet 梯度 $\nabla f(x)=\|x\|^2x$，所以 $\partial f(x)=\{\|x\|^2x\}$，由第141章为极大单调。令 $j\ge2$、$x_j=e_1+e_j$。标准基 $e_j\rightharpoonup0$，故 $x_j\rightharpoonup e_1$；又 $\|x_j\|^2=2$，所以 $y_j=Ax_j=2e_1+2e_j\rightharpoonup2e_1$。而 $A(e_1)=e_1$，极限图点不在图内。配对 $\langle x_j,y_j\rangle=4$，弱极限配对 $\langle e_1,2e_1\rangle=2$，恰违背 $\limsup\langle x_j,y_j\rangle\le\langle x,y\rangle$。固定关系的强预解收敛当然成立，所以失效的是双弱情况下额外的配对条件，不是极大性。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+令 $z_j^{k+1}=J_{j,\lambda}z_j^k,z^{k+1}=J_\lambda z^k$，固定 $\lambda>0$。由非扩张性，
+$$
+\|z_j^{k+1}-z^{k+1}\|
+\le\|J_{j,\lambda}z_j^k-J_{j,\lambda}z^k\|+\|J_{j,\lambda}z^k-J_\lambda z^k\|
+\le\|z_j^k-z^k\|+\|J_{j,\lambda}z^k-J_\lambda z^k\|.
+$$
+迭代求和得 $\|z_j^k-z^k\|\le\|z_j^0-z^0\|+\sum_{i=0}^{k-1}\|J_{j,\lambda}z^i-J_\lambda z^i\|$，每项对固定 $i$ 趋零，初始项趋零，故固定有限 $k$ 强收敛。若步数 $k=k(j)\to\infty$，有限和项数随 $j$ 增加，没有统一收敛率时不能断言和趋零。可给具体例子：在实线取 $A_j u=1/j$ 的常值单调关系、$A=0$，预解 $J_{j,\lambda}z=z-\lambda/j$ 强趋恒等映射。初值零时固定步误差 $k\lambda/j\to0$，但取 $k=j$ 时近似迭代为 $-\lambda$，而原迭代仍为零。因此固定步的结论不能无条件交换两个极限。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+给 $p=J_{j,\lambda}z,q=J_{j,\lambda}w$，分别关系值 $a=(z-p)/\lambda,b=(w-q)/\lambda$。由 $\mu$-强单调性，
+$$
+\langle p-q,z-w\rangle=\|p-q\|^2+\lambda\langle p-q,a-b\rangle
+\ge(1+\lambda\mu)\|p-q\|^2.
+$$
+Cauchy–Schwarz 即得 $\|p-q\|\le q_\lambda\|z-w\|$，$q_\lambda=1/(1+\lambda\mu)<1$。预解在完备 Hilbert 全空间压缩，故每个唯一固定点 $u_j$ 存在，并由预解定义为零点。取固定输入的强极限，原预解 $J_\lambda$ 也为相同压缩，故有唯一零点 $u$。两不动点比较给
+$$
+\|u_j-u\|\le q_\lambda\|u_j-u\|+\|J_{j,\lambda}u-J_\lambda u\|,
+$$
+除以 $1-q_\lambda>0$ 即为定量收敛上界。反例 $A_jx=x/j-1/\sqrt j$ 的预解为 $(z+\lambda/\sqrt j)/(1+\lambda/j)$，逐点趋 $z$，故极限关系为 $A=0$；而 $A_j$ 的唯一零点满足 $x/j=1/\sqrt j$，即 $\sqrt j$。它发散并且强单调常数为 $1/j\downarrow0$，不属于一致强单调假设。极限关系处处为零，不妨碍近似解全部逃向无穷。
+
+</div>
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+固定 $z,\lambda>0$，令 $F_j(x)=f_j(x)+\|x-z\|^2/(2\lambda)$，近端点为其极小点 $p_j$。由 $f$ 适当，存在 $y$ 使 $f(y)<\infty$；Mosco 强恢复给 $y_j\to y$ 且 $f_j(y_j)\to f(y)$，所以 $F_j(p_j)\le F_j(y_j)\le M$ 对充分大 $j$。若 $p_j$ 不有界，沿子列有 $\|p_j\|\to\infty$，从而
+$$
+f_j(p_j)\le M-\|p_j-z\|^2/(2\lambda).
+$$
+在该子列定义 $t_j=1/\|p_j-y_j\|$（充分大 $j$ 时介于零和一），$q_j=(1-t_j)y_j+t_jp_j$，则 $\|q_j-y_j\|=1$，故 $q_j$ 有界。凸性给
+$$
+f_j(q_j)\le (1-t_j)f_j(y_j)+t_j M-
+\frac{\|p_j-z\|^2}{2\lambda\|p_j-y_j\|}\to-\infty.
+$$
+因为 $y_j,z$ 有界，最后商的数量级为 $\|p_j\|$。提取 $q_j$ 的弱收敛子列到 $q$，Mosco 弱下界（对它也成立）给 $f(q)\le\liminf f_j(q_j)=-\infty$，违反适当性。故近端点有界。整个证明使用了一处恢复序列和二次惩罚、凸性，未要求 $f_j$ 共享统一仿射下界。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+设 $F=f+\|\cdot-z\|^2/(2\lambda)$、$p=\arg\min F$。对 $p$ 选强恢复点 $v_j$，则 $F_j(v_j)\to F(p)$，由极小性有 $\limsup F_j(p_j)\le F(p)$。由题1有界，在实现下极限的子列再取 $p_j\rightharpoonup q$。Mosco 弱下界及范数平方弱下半连续给
+$$
+F(p)\le F(q)\le \liminf_j F_j(p_j)\le F(p).
+$$
+故极小值趋 $F(p)$，极限极小点由严格凸性唯一。更强的是，$F_j$ 为 $1/\lambda$ 强凸且 $p_j$ 最小化，故 $F_j(v_j)\ge F_j(p_j)+\|v_j-p_j\|^2/(2\lambda)$。这一式可由对强凸不等式中两点 $(p_j,v_j)$ 取极小性，除以线段参数再令参数趋零得到。左侧与第一项都趋 $F(p)$，故 $\|v_j-p_j\|\to0$，结合 $v_j\to p$ 得 $p_j\to p$ 强收敛。最后 $f_j(p_j)=F_j(p_j)-\|p_j-z\|^2/(2\lambda)\to F(p)-\|p-z\|^2/(2\lambda)=f(p)$。极小值正是包络值，所以同时证明包络收敛。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+令 $G_j=e_{\lambda_0}f_j,G=e_{\lambda_0}f$。强近端收敛给 $\nabla G_j(z)=(z-P_{\lambda_0}f_j(z))/\lambda_0\to\nabla G(z)$ 强收敛，且梯度 Lipschitz 上界统一 $1/\lambda_0$。于是对固定线段 $z_0+t(z-z_0)$，有 $\|\nabla G_j(z_0+t(z-z_0))\|\le\|\nabla G_j(z_0)\|+\|z-z_0\|/\lambda_0$，右侧一致有界。线积分及支配收敛给
+$$
+G_j(z)-G_j(z_0)\to\int_0^1\langle\nabla G(z_0+t(z-z_0)),z-z_0\rangle dt=G(z)-G(z_0).
+$$
+加上 $G_j(z_0)\to G(z_0)$，得到所有点的值收敛。
+
+对任一 $(p,a)\in\operatorname{gra}\partial f$，令 $z=p+\lambda_0a$，则 $p=P_{\lambda_0}f(z)$。取 $p_j=P_{\lambda_0}f_j(z),a_j=(z-p_j)/\lambda_0$，由近端最优性 $a_j\in\partial f_j(p_j)$ 且 $p_j\to p,a_j\to a$ 强。又
+$$
+f_j(p_j)=G_j(z)-\|p_j-z\|^2/(2\lambda_0)
+\to G(z)-\|p-z\|^2/(2\lambda_0)=f(p).
+$$
+因此得到每个次微分图点的强恢复数据，且额外具有函数值收敛。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+由近端定义 $e_\lambda f(x)$ 随 $\lambda\downarrow0$ 单调不减且 $\le f(x)$（后者有限时）。若该极限有限，记统一上界 $M$。取连续仿射下界 $f(y)\ge\langle b,y\rangle+c$。对 $p_\lambda=P_\lambda f(x)$，令 $r_\lambda=\|p_\lambda-x\|$，则
+$$
+M\ge e_\lambda f(x)\ge\langle b,x\rangle+c-\|b\|r_\lambda+r_\lambda^2/(2\lambda).
+$$
+利用 $\|b\|r_\lambda\le r_\lambda^2/(4\lambda)+\lambda\|b\|^2$（平方非负），得 $r_\lambda^2\le4\lambda(M-\langle b,x\rangle-c+\lambda\|b\|^2)$，故 $p_\lambda\to x$。下半连续给 $\liminf e_\lambda f(x)\ge f(x)$，若 $f(x)=+\infty$ 则否定有限极限假设。因此 $e_\lambda f(x)\uparrow f(x)$ 总成立；有限值时 $f(p_\lambda)\le e_\lambda f(x)\le f(x)$，下半连续再给 $f(p_\lambda)\to f(x)$。由 $a_\lambda=(x-p_\lambda)/\lambda\in\partial f(p_\lambda)$，相应的次微分支撑值
+$$
+f(p_\lambda)+\langle a_\lambda,x-p_\lambda\rangle
+=e_\lambda f(x)+\|x-p_\lambda\|^2/(2\lambda)\ge e_\lambda f(x).
+$$
+所有次微分支撑值都 $\le f(x)$，故取上确界并令 $\lambda\downarrow0$ 证明支撑公式。
+
+在第3节带值恢复假设下，若 $x_j\rightharpoonup x$，任给图点 $(p,a)$ 及强恢复 $(p_j,a_j)$，次微分不等式给 $f_j(x_j)\ge f_j(p_j)+\langle a_j,x_j-p_j\rangle$。右侧趋于 $f(p)+\langle a,x-p\rangle$，强弱配对收敛由有界性保证。取所有支撑上确界，就得 $\liminf f_j(x_j)\ge f(x)$。若 $f(x)<\infty$，取 $\lambda_k\downarrow0$，$p^k=P_{\lambda_k}f(x)\to x$、$f(p^k)\to f(x)$，并对每个图点 $(p^k,(x-p^k)/\lambda_k)$ 取带值强恢复 $(p_j^k,a_j^k)$。逐个选择严格递增 $J_k$，保证 $j\ge J_k$ 时 $\|p_j^k-p^k\|\le1/k$、$|f_j(p_j^k)-f(p^k)|\le1/k$。令 $x_j=p_j^k$ 于 $J_k\le j<J_{k+1}$，则随 $j\to\infty$，$k$ 也趋无穷，三角界给 $x_j\to x,f_j(x_j)\to f(x)$。若 $f(x)=+\infty$，常值序列满足恢复条件。故 Mosco 两条件均成立。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+若 $f_j=f+j$，每个近端极小点因加法常数而不变，预解收敛自动成立，但 $e_\lambda f_j(z)=e_\lambda f(z)+j$ 不收敛。取 $f(x)<\infty$ 的点，对任何 $x_j\to x$，下半连续给 $\liminf f(x_j)\ge f(x)>-\infty$，故 $f_j(x_j)\to+\infty$，无法满足向 $f$ 的强恢复。说明需要归一化。
+
+对于实线 $f_j(x)=j x^2/2$，设 $f=\iota_{\{0\}}$。若 $x_j\rightharpoonup x$，在一维即普通收敛。$x\ne0$ 时充分大 $j$ 有 $|x_j|\ge|x|/2$，故 $f_j(x_j)\to+\infty=f(x)$；$x=0$ 时 $f_j\ge0=f(0)$。对 $x=0$ 取 $x_j=0$ 精确恢复，$x\ne0$ 时恢复条件自动成立。所以 Mosco 收敛到 $f$。直接求导二次最小问题得
+$$
+P_\lambda f_j(z)=z/(1+\lambda j),\qquad
+e_\lambda f_j(z)=\frac{j z^2}{2(1+\lambda j)}.
+$$
+它们分别趋于零和 $z^2/(2\lambda)$，正是 $P_\lambda f(z)=0$、$e_\lambda f(z)=z^2/(2\lambda)$。这核对了定义中函数恰在一个点有限的退化极限情形，也说明包络归一化条件自动由 Mosco 正向成立。
+
+</div>
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+$A_\lambda$ 全局 $1/\lambda$-Lipschitz，故在长度小于 $\lambda$ 的区间以连续函数空间的积分映射 $u\mapsto x-\int_0^\cdot A_\lambda u$ 使用 Banach 不动点定理取得唯一解，再以端点为下一初值无限接续，得到全时间 $C^1$ 解。自治与唯一性给 $S_\lambda(t+s)=S_\lambda(t)S_\lambda(s)$。对两个初值的解差平方范数求导，
+$$
+\frac12\frac d{dt}\|S_\lambda(t)x-S_\lambda(t)y\|^2
+=-\langle S_\lambda(t)x-S_\lambda(t)y,A_\lambda S_\lambda(t)x-A_\lambda S_\lambda(t)y\rangle\le0
+$$
+由 $A_\lambda$ 单调，故收缩。再应用半群律，
+$$
+\|S_\lambda(t+h)x-S_\lambda(t)x\|
+=\|S_\lambda(t)S_\lambda(h)x-S_\lambda(t)x\|\le\|S_\lambda(h)x-x\|.
+$$
+除以正 $h$ 并趋零，取两侧导数向量范数，得到 $\|A_\lambda S_\lambda(t)x\|\le\|A_\lambda x\|$。如果 $x\in D(A),a\in Ax$，原单调关系的两个图点 $(x,a)$ 与 $(x-\lambda A_\lambda x,A_\lambda x)$ 比较给 $\langle A_\lambda x-a,-\lambda A_\lambda x\rangle\ge0$，即 $\|A_\lambda x\|^2\le\langle a,A_\lambda x\rangle\le\|a\|\|A_\lambda x\|$，因此 $\|A_\lambda S_\lambda(t)x\|\le\|a\|$。这对全部时间和正则化参数成立；不需要对 $a$ 取到最小范数。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+固定 $x\in D(A)$ 且选择 $a\in Ax$，令 $M=\|a\|$，记 $u_\lambda,u_\mu,p=A_\lambda u_\lambda,q=A_\mu u_\mu$。图点 $(u_\lambda-\lambda p,p),(u_\mu-\mu q,q)$ 的单调性给
+$$
+\langle p-q,u_\lambda-u_\mu\rangle
+\ge\lambda\|p\|^2+\mu\|q\|^2-(\lambda+\mu)\langle p,q\rangle
+\ge-(\lambda+\mu)M^2.
+$$
+因 $u_\lambda'=-p,u_\mu'=-q$，故差的平方范数导数的一半至多 $(\lambda+\mu)M^2$。初点相同，积分给 $\|u_\lambda(t)-u_\mu(t)\|^2\le2t(\lambda+\mu)M^2$。对 $t\in[0,T]$ 上界一致趋零，所以轨道族 Cauchy 于完备的连续函数空间，存在连续极限 $S(t)x$；令 $\mu\to0$ 得 $\|S_\lambda(t)x-S(t)x\|\le M\sqrt{2t\lambda}$。又各轨道均为 $M$-Lipschitz，极限同样；$J_\lambda u_\lambda(t)\in D(A)$ 且距 $u_\lambda(t)$ 至多 $\lambda M$，故每个极限值属于定义域闭包。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+在固定 $[0,T]$，$p_j=A_{\lambda_j}u_{\lambda_j}$ 一致有界于 $L^2(0,T;H)$，取弱收敛子列至 $p$。$u_{\lambda_j}\to u$ 一致，且 $u_{\lambda_j}(t)=x-\int_0^t p_j(s)ds$。弱收敛与 Bochner 积分在固定子区间的有界线性性，给 $u(t)=x-\int_0^t p(s)ds$，于是 $u'=-p$ 几乎处处。集合 $\{v:\|v(t)\|\le M\ {\rm a.e.}\}$ 在 $L^2$ 中闭凸因而弱闭，故 $p$ 也满足统一速度界。
+
+令 $v_j=u_{\lambda_j}-\lambda_j p_j$，它强收敛到 $u$，且 $p_j\in A v_j$。取
+$$
+z=J_1(u+p),\qquad b=u+p-z\in A z .
+$$
+作为时间函数，$z,b$ 由 Lipschitz 映射构成并同在 $L^2$。对每个 $j$ 图上的单调性给 $\int\langle v_j-z,p_j-b\rangle\ge0$。由强弱配对取极限得 $\int\langle u-z,p-b\rangle\ge0$，但 $p-b=z-u$，故 $-\int\|u-z\|^2\ge0$，即 $u=z,p=b$ 几乎处处。这证明 $p\in Au$，从而 $u'+Au\ni0$ 几乎处处且 $u(0)=x$，是绝对连续强解。对任意两强解，平方差导数几乎处处为 $-2\langle u-v,(-u')-(-v')\rangle\le0$，积分给收缩性，同一初点时距离始终零，证明唯一性。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+对 $x\in\overline{D(A)}$，取 $x_m\in D(A)$ 趋 $x$。两正则化轨道之差统一有
+$$
+\|S_\lambda(t)x-S_\mu(t)x\|\le2\|x-x_m\|+\|S_\lambda(t)x_m-S_\mu(t)x_m\|.
+$$
+先选 $m$ 大，再使用定义域初点的一致 Cauchy 性，得到在任意 $[0,T]$ 上的强一致极限 $S(t)x$。极限保留收缩性，$S(0)=I$，并由 $S(t)x_m\in\overline{D(A)}$ 及闭性知 $S(t)x$ 也在该闭包。半群律由
+$$
+\|S_\lambda(t+s)x-S(t)S(s)x\|
+\le \|S_\lambda(s)x-S(s)x\|+\|S_\lambda(t)S(s)x-S(t)S(s)x\|\to0
+$$
+得到，因 $S_\lambda$ 在全空间收缩、$S(s)x$ 已属于极限定义域闭包。若 $A$ 是 $\alpha$-强单调，真实强解的平方距离导数至多 $-2\alpha\|u-v\|^2$。乘积分因子 $e^{2\alpha t}$ 并积分即得 $\|S(t)x-S(t)y\|\le e^{-\alpha t}\|x-y\|$ 对定义域初点；稠密性与收缩延拓到闭包。无须预设闭包初点的速度界。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+求 $J_\lambda z$ 即解 $z-y\in\lambda\partial|y|$。若 $z>\lambda$，$y=z-\lambda>0$；若 $z<-\lambda$，$y=z+\lambda<0$；若 $|z|\le\lambda$，$y=0$。故
+$$
+J_\lambda z=\operatorname{sgn}z\max(|z|-\lambda,0),\qquad
+A_\lambda z=\operatorname{sgn}z\min(1,|z|/\lambda).
+$$
+对 $x\ge0$，若 $x\ge\lambda$，解先按 $u_\lambda(t)=x-t$ 下降至 $\lambda$，到达时刻 $x-\lambda$；之后满足 $u_\lambda'=-u_\lambda/\lambda$，为 $\lambda e^{-(t-(x-\lambda))/\lambda}$。若 $0\le x<\lambda$，全程 $u_\lambda(t)=x e^{-t/\lambda}$。负初点通过奇性得到。对固定 $x$ 与趋零的 $\lambda$，上述与 $\max(x-t,0)$ 一致误差至多 $\lambda$：在线性阶段完全相同，达到 $\lambda$ 后两个函数均在 $[0,\lambda]$。因此 $S(t)x=\operatorname{sgn}x\max(|x|-t,0)$。它在到达零点前速度为负符号，到达之后速度零，而零点的次微分包含零，故满足原包含几乎处处。唯一性也确认此强解。
+
+</div>
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+$x_{k+1}=J_hx_k$ 等价于 $a_{k+1}=(x_k-x_{k+1})/h\in A x_{k+1}$。选择 $a_0\in Ax$ 后，每一对相邻图点单调性给
+$$
+0\le\langle x_{k+1}-x_k,a_{k+1}-a_k\rangle=-h(\|a_{k+1}\|^2-\langle a_{k+1},a_k\rangle).
+$$
+若 $a_{k+1}\ne0$，Cauchy–Schwarz 并除以其范数得 $\|a_{k+1}\|\le\|a_k\|$；为零时不等式自动。归纳均不超过 $M=\|a_0\|$。插值 $U_h(t)=x_k-(t-kh)a_{k+1}$ 在 $t\in[kh,(k+1)h]$，因 $x_{k+1}=x_k-ha_{k+1}$，有
+$$
+U_h(t)-x_{k+1}=((k+1)h-t)a_{k+1}.
+$$
+故 $\|U_h-\overline U_h\|\le hM$（右端插值 $\overline U_h=x_{k+1}$），导数 $U_h'=-P_h$ 几乎处处且 $P_h=a_{k+1}\in A\overline U_h$。全局时间 Lipschitz 常数至多 $M$。这里 $P_h$ 不一定属于 $A U_h(t)$，只能在误差受控的实际图点上使用单调性。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+记连续强解 $u=S(t)x$、$p=-u'\in Au$ 几乎处处，$\|p\|\le M$；离散图插值满足 $P_h\in A\overline U_h,\ \|P_h\|\le M$。由平方距离求导和图单调性，
+$$
+\begin{aligned}
+\tfrac12(\|U_h-u\|^2)'&=-\langle\overline U_h-u,P_h-p\rangle-\langle U_h-\overline U_h,P_h-p\rangle\\
+&\le hM(2M)=2hM^2.
+\end{aligned}
+$$
+从同一初值开始积分得 $\|U_h(t)-u(t)\|\le2M\sqrt{ht}$。取 $h=t/n$，$t$ 是网格终点，插值为 $(J_{t/n})^nx$，误差 $\le2Mt/\sqrt n$，对 $t\in[0,T]$ 一致趋零。闭包初点 $x$ 取定义域初点 $x_m\to x$，由两个算子都收缩，
+$$
+\|(J_{t/n})^nx-S(t)x\|\le2\|x-x_m\|+2\|a_m\|t/\sqrt n,\quad a_m\in Ax_m .
+$$
+先选 $m$ 再令 $n$ 大，得到闭包上一致收敛。固定步长插值亦对初值收缩，所以同一稠密性论证让插值收敛适用于闭包；但如果没有初点的图值界，不能保持上面明确的 $M$ 常数。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+先假设 $x\in D(A)$、取 $a\in Ax$。定义 $y_j=J_1^j(x+a)$、$b_j=x+a-y_j\in A_j y_j$。强预解收敛与 $J_1(x+a)=x$ 给 $y_j\to x,b_j\to a$，因此可取统一 $M_0$ 控制所有 $\|b_j\|$ 和 $\|a\|$。固定步长 $h$，若 $z_j\to z$，则
+$$
+\|J_h^j z_j-J_hz\|\le\|z_j-z\|+\|J_h^jz-J_hz\|\to0 .
+$$
+逐次归纳，有限个网格值 $(J_h^j)^k y_j$ 强收敛到 $(J_h)^k x$，故在 $[0,T]$ 上有限段线性插值 $U_h^j,U_h$ 一致收敛。第二题比较连续和离散轨道给两项误差之和依 $M_0$ 至多 $4M_0\sqrt{hT}$，于是 $\limsup_j\sup_{[0,T]}\|S_j(t)y_j-S(t)x\|\le4M_0\sqrt{hT}$；令 $h\downarrow0$ 得稳定性。再用收缩性替回实际初点 $x_j$，多出的距离至多 $\|x_j-y_j\|\to0$。
+
+若 $x\in\overline{D(A)}$，用 $z_m\in D(A)$ 逼近，选 $a_m\in A z_m$，定义 $y_j^{(m)}=J_1^j(z_m+a_m)$。对于固定 $m$，上段已给 $S_j(\cdot)y_j^{(m)}\to S(\cdot)z_m$ 一致。两端分别用收缩性比较 $x_j$ 与 $y_j^{(m)}$、$z_m$ 与 $x$，取 $j\to\infty$ 的上极限至多 $2\|z_m-x\|$，令 $m\to\infty$ 完成证明。图恢复初点的必要性在于提供统一速度界，而给定的 $x_j$ 本来未必有图值甚至不在 $D(A_j)$，仅在闭包内；不能直接使用无界的初点速度常数。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+$a_{k+1}\in\partial\phi(x_{k+1})$ 给 $h(\phi(x_{k+1})-\phi(v))\le\langle x_k-x_{k+1},x_{k+1}-v\rangle$。按平行四边形展开，右侧为
+$$
+\tfrac12\|x_k-v\|^2-\tfrac12\|x_{k+1}-v\|^2-\tfrac12\|x_k-x_{k+1}\|^2,
+$$
+移项即离散 EVI。专取 $v=x_k$，两平方项合为 $\|x_k-x_{k+1}\|^2$，得到 $\phi(x_{k+1})+h\|a_{k+1}\|^2\le\phi(x_k)$。迭代累加即 $\phi(x_n)+h\sum\|a_k\|^2\le\phi(x)$。连续情形 $-u'\in\partial\phi(u)$ 几乎处处，故 $\phi(u)-\phi(v)\le\langle-u',u-v\rangle=-\tfrac12(\|u-v\|^2)'$，即 EVI。
+
+固定 $T$，取 $h=T/n$，由第二题 $U_h\to u$ 一致，且 $U_h'=-P_h$ 在 $L^2$ 统一有界。若取弱极限子列，通过分布求导识别其为 $u'$，所以 $\int_0^T\|u'\|^2\le\liminf\int_0^T\|U_h'\|^2=\liminf h\sum_k\|a_k\|^2$（对实现下极限的子列再取弱子列）。$x_n=U_h(T)\to u(T)$，故下半连续性给 $\phi(u(T))\le\liminf\phi(x_n)$；后者因 $\phi$ 正常且下半连续而不能为 $-\infty$。将两下极限合并累加不等式，得到 $\phi(u(T))+\int_0^T\|u'\|^2\le\phi(x)$。这已保证 $\phi(u(T))$ 有限，不需要事先证明在每个时刻选取次梯度的连续性。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+当 $A=\partial|x|$，上一章算得 $J_h z=\operatorname{sgn}z\max(|z|-h,0)$，每次减少绝对值最多 $h$，符号不变直至归零。故 $(J_h)^n x=\operatorname{sgn}x\max(|x|-nh,0)$，取 $h=t/n$ 后恰等于 $S(t)x$，任意 $n$ 均无误差。这说明一般 $2Mt/\sqrt n$ 上界并不要求在每个算子上达到该阶。对于对称正半定矩阵 $B$，正交本征分解 $B=U\operatorname{diag}(\beta_i)U^T,\ \beta_i\ge0$ 给
+$$
+(J_{t/n})^n x=U\operatorname{diag}((1+t\beta_i/n)^{-n})U^Tx
+\longrightarrow U\operatorname{diag}(e^{-t\beta_i})U^Tx .
+$$
+后者满足 $u'=-Bu$，故等于 $S(t)x$。对每个固定 $t\in[0,T]$，有限本征值有统一 $z=t\beta_i$ 有界，$-n\log(1+z/n)=-z+z^2/(2n)+O(n^{-2})$ 一致于这些有界 $z$，指数差即 $O(n^{-1})$；故有限矩阵情形也常优于一般的 $n^{-1/2}$ 保证。该更快速率依赖有限谱有界性，不应未经证明推广到无界多值关系。
+
+</div>
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+取 $p(t)=\operatorname{sgn}t$（$t=0$ 任选，例如 $0$）。则 $p\in L^2(-1,1)$，$p(t)\in\partial|\cdot|(u(t))$ 且 $u'=1$。对任意 $-1\le s\le t\le1$，
+
+$$
+\int_s^t p(r)u'(r)\,dr=\int_s^t\operatorname{sgn}r\,dr=|t|-|s|.
+$$
+
+例如 $s<0<t$ 时积分为 $s+t=|t|-|s|$。能量 $|t|$ 在零点没有导数；定理结论是绝对连续和几乎处处导数恒等式，并非处处可微。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+定义 $I_C(z)=0$ 当 $z\in C$，否则 $+\infty$。由于 $C$ 闭凸且非空，$I_C$ 正常下半连续凸，其在 $C$ 上的次微分恰为法锥 $N_C(z)=\{p:\langle p,v-z\rangle\le0\ \forall v\in C\}$。设 $u\in W^{1,2}$ 且取连续代表，$u(t)\in C$ 对几乎处处时刻成立；闭性使其对所有时刻成立。任取 $p\in L^2$、$p(t)\in N_C(u(t))$ 几乎处处，由链式法则，
+
+$$
+0=I_C(u(t))-I_C(u(s))=\int_s^t\langle p,u'\rangle
+$$
+
+对每个子区间成立。可积函数的任意区间积分为零，说明其几乎处处为零，即法向与轨道速度正交。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+在 $[0,1]$ 依次布置长度 $\ell_n=2^{-n}$ 的相邻区间 $I_n$。令 $u$ 在每个区间两端为零，中点为 $a_n=n^{-2}$，分两段线性连接；令 $u(1)=0$。它连续且绝对连续：分段常值导数的绝对值积分为 $\sum_n2a_n<\infty$，而从 $0$ 积分该导数恰得到 $u$。
+
+在每个脉冲内部 $u>0$，取 $p=-1/(2\sqrt u)$，端点任意（它们仅构成零测集）。函数 $-\sqrt x$ 在 $x>0$ 二阶导数正，连续延拓至 $0$，加上区间外无穷值是正常下半连续凸函数。故该 $p$ 是有效的次梯度选择。直接积分线性上升和下降两段，有
+
+$$
+\int_{I_n}|p|=\frac{\ell_n}{\sqrt{a_n}},\qquad
+\int_{I_n}|pu'|=2\sqrt{a_n}.
+$$
+
+第一式总和 $\sum_n n2^{-n}<\infty$；第二式总和 $2\sum_n1/n=+\infty$。能量 $\phi(u(t))$ 也因为每次脉冲产生 $2/n$ 的全变差而非绝对连续。只假设轨道绝对连续及次梯度可积，不足以保证链式法则的可积导数结论。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+在正文的平方可积假设下，$u'+p=h$ 给点态恒等式
+
+$$
+\langle p,u'\rangle=\frac12(\|h\|^2-\|u'\|^2-\|p\|^2).
+$$
+
+所有项均可积。将其代入链式法则的积分表达并移项，得到
+
+$$
+\phi(u(t))+\frac12\int_s^t(\|u'\|^2+\|p\|^2)
+=\phi(u(s))+\frac12\int_s^t\|h\|^2.
+$$
+
+这是平方范数的代数恒等式和链式法则的直接后果，不需要另行假定外力与速度正交。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+唯一轨道为 $u(t)=\max(x_0-t,0)$：在 $t<x_0$，有 $p=1$、$u'=-1$；在 $t>x_0$，取 $p=0\in[-1,1]$、$u'=0$。在单一连接点无需指定导数。由此
+
+$$
+\phi(u(t))=\max(x_0-t,0),\qquad
+\int_0^t|u'(r)|^2dr=\min(t,x_0).
+$$
+
+相加为 $x_0=\phi(u(0))$，对所有 $t\ge0$ 成立。停滞阶段能量不再变化，耗散积分也不再增长。
+
+</div>
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+对强解及极小点 $\bar x$，积分 EVI 得
+
+$$
+\frac12\|u(t)-\bar x\|^2-\frac12\|x-\bar x\|^2+\int_0^tE(s)ds\le0.
+$$
+
+由能量不增及 $E\ge0$，有 $tE(t)\le\int_0^t E(s)ds\le\|x-\bar x\|^2/2$。对 $x\in X$，取图初值 $x_n\to x$。半群收缩性使 $S(t)x_n\to S(t)x$ 强收敛，$\phi$ 下半连续，于是
+
+$$
+E(t)\le\liminf_n(\phi(S(t)x_n)-\phi(\bar x))
+\le\lim_n\frac{\|x_n-\bar x\|^2}{2t}.
+$$
+
+所以任意正时间能量有限，且同一界成立；未将初始无限能量当作可积函数值。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+用半群收缩性比较同一轨道在时间 $s,r$ 的前向差商，$s<r$ 时后者范数不大于前者。令差分增量趋零便知速度在几乎处处存在的时刻范数非增。固定 $t>0$，则在几乎所有 $r\ge t$，
+
+$$
+\|u'(r)\|^2\le\frac2t\int_{t/2}^t\|u'(s)\|^2ds
+=\frac2t(E(t/2)-E(t))\le\frac{2R^2}{t^2}.
+$$
+
+取有效时刻 $r_j\downarrow t$，对应 $p_j=-u'(r_j)\in Au(r_j)$，范数一致有界，取弱极限 $p_*$. 由 $u(r_j)\to u(t)$ 及极大单调图的强弱闭性，$p_*\in Au(t)$；弱下半连续性给 $\|p_*\|\le\sqrt2R/t$。最小范数元素不超过该元素范数，故对每个正时间成立。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+近端最优性有
+
+$$
+\phi(x_n)+\frac n2\|x_n-x\|^2\le\phi(x)<\infty.
+$$
+
+又因 $x\in X$，对任意图点 $z$ 选 $w\in Az$，由 $J_{1/n}(z+w/n)=z$ 和预解非扩张性，$\|J_{1/n}z-z\|\le\|w\|/n$。于是 $\limsup_n\|x_n-x\|\le 2\|x-z\|$，取图点逼近得 $x_n\to x$。下半连续性给 $\phi(x)\le\liminf\phi(x_n)$，与近端上界合并即能量收敛。若 $\phi(x)=+\infty$，下半连续性反而推出 $\liminf\phi(x_n)=+\infty$；这时只能从正时间 EVI 建立新的能量上界，不能依赖初值能量。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+极小点为 $0$，方程为 $u'=-\mu u$，故 $u(t)=e^{-\mu t}x$，$R=\|x\|$。距离指数率恰取等号，能量为 $E(t)=\mu R^2e^{-2\mu t}/2$，故 $E(t)=E(s)e^{-2\mu(t-s)}$。令 $y=e^{\mu t}>1$；依赖初始距离的界要求 $y^{-2}\le (y-1)^{-1}$，它由 $y^2-y+1>0$ 成立。普通凸界要求 $\mu t e^{-2\mu t}\le1$，因为对 $r=\mu t\ge0$ 有 $e^{2r}\ge1+2r\ge r$。两种上界都成立，但非精确等号，和已知初始能量时的指数等号有区别。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+各坐标速度为 $-ne^{-n^2r}$，所以 $\|u'(r)\|^2=\sum_{n\ge1}n^2e^{-2n^2r}$。用 Tonelli 对非负项交换级数与积分，
+
+$$
+\int_s^t \|u'(r)\|^2dr
+=\frac12\sum_{n\ge1}(e^{-2n^2s}-e^{-2n^2t})
+=\phi(u(s))-\phi(u(t)).
+$$
+
+当 $s>0$ 时两级数分别收敛；当 $s=0$ 时 Tonelli 同样适用，但所得级数 $\frac12\sum_{n\ge1}(1-e^{-2n^2t})$ 对任意 $t>0$ 发散（项趋 $1/2$）。因此正时间能量等式不意味着能从无限初能量开始积分出有限耗散。
+
+</div>
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+记 $J_\lambda^A=(I+\lambda A)^{-1}$。要求 $y=J_\lambda^{A-b}x$ 等价于存在 $p\in Ay$ 使 $x=y+\lambda(p-b)$，即 $x+\lambda b=y+\lambda p$。故
+
+$$
+J_\lambda^{A-b}(x)=J_\lambda^A(x+\lambda b).
+$$
+
+原关系极大单调使右端对所有 $x\in H$ 有定义。平移的是关系值而非自变量，故 $D(A-b)=D(A)$，定义域闭包仍为 $X$。这一点保证常外力变化时轨道拼接的状态空间不变。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+设 $r=u-v$，则 $r$ 绝对连续，平方范数导数为 $2\langle r,r'\rangle$ 几乎处处。由单调性，
+
+$$
+\langle r,r'\rangle
+=\langle r,b-c\rangle-\langle r,p-q\rangle
+\le\|r\|\|b-c\|.
+$$
+
+取 $R_\epsilon=\sqrt{\|r\|^2+\epsilon^2}$，其导数为 $R_\epsilon'=\langle r,r'\rangle/R_\epsilon$，所以 $R_\epsilon'\le(\|r\|/R_\epsilon)\|b-c\|\le\|b-c\|$。积分至 $t$，再令正数 $\epsilon\downarrow0$ 得 $\|r(t)\|\le\|r(0)\|+\int_0^t\|b-c\|$。直接除以 $\|r\|$ 会在两轨道相交的时刻失去定义，且这些时刻可能形成正测度集合；正则化使证明无须单独分析零集。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+$A=0$ 时 $A-b$ 是恒向量关系 $-b$，其常外力流为 $S_b(t)x=x+tb$。阶梯外力拼接恰为 $x+\int_0^t b(s)ds$；Bochner $L^1$ 收敛保证积分在 $t$ 上一致收敛，故任意外力轨道
+
+$$
+U_b(t)x=x+\int_0^t b(s)ds.
+$$
+
+例如取一个固定单位向量 $v$，令 $x-y=\alpha v$、$b(s)-c(s)=\lambda(s)v$，其中 $\alpha\ge0,\lambda(s)\ge0$ 可积，则轨道差始终沿同一正向射线，范数正好是 $\alpha+\int_0^t\lambda(s)ds$，比较式取等号。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+第一段常外力为 $b_0$，从图元素 $p_0\in Ax$ 得速度上界 $M_0=\|p_0-b_0\|$。第一段末取图元素 $p_1$，由终点性质满足 $\|p_1-b_0\|\le M_0$；故第二段速度至多
+
+$$
+\|p_1-b_1\|\le M_0+\|b_1-b_0\|=:M_1.
+$$
+
+第二段末同理取 $p_2$，其与 $b_1$ 的差范数至多 $M_1$，第三段速度至多 $M_2=M_1+\|b_2-b_1\|$。三段的速度都不超过 $M_2$，轨道在接口连续，因此跨任意两个时刻的距离可通过分段长度求和控制于 $M_2$ 乘总时间差，得到所求全局 Lipschitz 常数。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+当 $u>0$，$p=1$，方程 $u'+p=\beta$ 变为 $u'=\beta-1<0$。故轨道在 $t_*=x/(1-\beta)$ 首次到达零。之后取 $u=0$、$p=\beta\in[-1,1]=\partial|0|$，方程仍成立。因此
+
+$$
+u(t)=\max(x-(1-\beta)t,0).
+$$
+
+停止后速度为零，外力完全由次微分中选择的关系值 $p=\beta$ 抵消。连接时刻的方程只需在几乎处处意义成立；比较式保证这条连续轨道是唯一解。
+
+</div>
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+对 $0\le t\le T$，$e^{-\eta T}\le e^{-\eta t}\le1$，故
+
+$$
+e^{-\eta T}\|w-z\|_\infty\le d_\eta(w,z)\le\|w-z\|_\infty.
+$$
+
+这给等价且完备的度量。由外力比较，
+
+$$
+e^{-\eta t}\|\mathcal F_xw(t)-\mathcal F_xz(t)\|
+\le L\,d_\eta(w,z)\int_0^t e^{-\eta(t-s)}ds
+\le (L/\eta)d_\eta(w,z).
+$$
+
+若 $\eta>L$，收缩因子严格小于一，与 $T$ 无关。因而即使 $LT\ge1$ 使普通一致距离下的粗略估计未呈收缩，指数权仍然给任意有限时间固定点。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+方程为 $u'=\lambda u$，所以 $P(t)x=e^{\lambda t}x$。映射 $B(x)=-\lambda x$ 的 Lipschitz 常数是 $\lambda=L$，但它反单调。任意两个不同起点满足
+
+$$
+\|P(t)x-P(t)y\|=e^{Lt}\|x-y\|.
+$$
+
+因此一般非单调扰动的稳定因子 $e^{Lt}$ 在此例取等号。若错误地把 $A+B$ 当成极大单调并推得非扩张，就会和显式解直接矛盾。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+法锥关系 $N_C(x)$ 在 $x\in C$ 时总含零（定义为满足 $\langle p,y-x\rangle\le0$ 对所有 $y\in C$ 的向量），域外为空，故 $D(N_C)=C$。其无外力流在 $C$ 上为恒等映射：常轨道、关系值零即是唯一强解。若 $C=[0,\infty)$、$x=0$、$B(x)=1$，显式漂移 $x-hB(x)=-h$ 不属于 $C$，无外力半群在该初值处没有定义。冻结漂移则使用 $S_{-B(x)}(h)x$，其平移关系 $N_C+B(x)$ 极大单调、定义域仍为 $C$，所以对所有 $x\in C$ 定义且取值于 $C$。在该具体例中，它甚至在 $0$ 停留，因为 $-1\in N_C(0)$ 可抵消冻结漂移。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+$A=0$ 时冻结常外力 $-\lambda x_j$ 给线性段 $u_h(t_j+\tau)=(1-\lambda\tau)x_j$，故网格 $x_N=(1-\lambda h)^N x_0$。精确解为 $u(T)=e^{-\lambda T}x_0$。当 $h\downarrow0,N=T/h$，
+
+$$
+N\log(1-\lambda h)=-\lambda T-\frac{\lambda^2T}{2}h+O(h^2).
+$$
+
+指数展开得 $x_N-u(T)=-e^{-\lambda T}(\lambda^2T/2)x_0h+O(h^2)$。所以当 $x_0\ne0$、$T>0$ 时误差确实是一阶而非二阶，与一般误差上界的阶数一致。若 $x_0=0$ 则两者恒等，属于可显著更好的特殊情况。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+图初值强解在有限时间区间有有界速度，$B(u)$ 连续有界，$p=-u'-B(u)$ 平方可积，故第149章凸链式法则适用：
+
+$$
+\phi(u(t))+\int_0^t\|u'\|^2
+=\phi(x)-\int_0^t\langle B(u),u'\rangle.
+$$
+
+若 $B=\nabla\psi$，并且 $\psi$ 在 $H$ 上连续 Fréchet 可微（或在含轨道的邻域内具有该性质），则连续梯度与绝对连续 Lipschitz 轨道给普通链式法则 $\psi(u(t))-\psi(x)=\int_0^t\langle\nabla\psi(u),u'\rangle$。将其移至左侧得
+
+$$
+(\phi+\psi)(u(t))+\int_0^t\|u'\|^2=(\phi+\psi)(x).
+$$
+
+所以即使 $\psi$ 非凸，总能量沿该强解仍单调耗散；非凸性影响流的距离收缩，而非这个已存在强解的能量恒等式。
+
+</div>
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+由 $J_h^A$ 的非扩张性，
+
+$$
+\begin{aligned}
+\|F_h^E(x)-F_h^E(y)\|
+&\le\|x-y-h(B(x)-B(y))\|\\
+&\le(1+hL)\|x-y\|.
+\end{aligned}
+$$
+
+若 $p_0\in Ax_0$，由预解定义 $J_h^A(x_0+hp_0)=x_0$。于是
+
+$$
+\|x_1-x_0\|
+=\|J_h^A(x_0-hB(x_0))-J_h^A(x_0+hp_0)\|
+\le h\|p_0+B(x_0)\|.
+$$
+
+即使试验点不属于 $X$，该计算仍合法，因为预解定义于整个 $H$。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+令 $M_0=\|p_0+B(x_0)\|$。第一步由上一题得 $\|x_1-x_0\|\le hM_0$；后续反复用一步 Lipschitz 性，
+
+$$
+\|x_{j+1}-x_j\|\le(1+hL)^j hM_0\le h e^{L T}M_0=h M_T
+$$
+
+当 $jh\le T$。累加并用 $h\le1$ 说明所有相关网格点距 $x_0$ 至多 $(T+1)M_T$。由 $B$ Lipschitz，$\|B(x_j)\|\le\|B(x_0)\|+L(T+1)M_T$。而离散方程选出了
+
+$$
+a_{j+1}=(x_j-x_{j+1})/h-B(x_j)\in Ax_{j+1},
+$$
+
+因此 $\|a_{j+1}\|\le M_T+\|B(x_0)\|+L(T+1)M_T$。这里只控制离散包含中实际使用的图元素；即使某个 $Ax_{j+1}$ 还含有范数任意大的元素，也不影响该选择和比较证明。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+在每段有 $U_h'=-a_{j+1}-B(x_j)$、$u'=-p-B(u)$，故 $\frac12E'=-\langle e,a_{j+1}-p\rangle-\langle e,B(x_j)-B(u)\rangle$。分解第一配对的 $e=x_{j+1}-u+(U_h-x_{j+1})$。$A$ 单调给
+
+$$
+-\langle x_{j+1}-u,a_{j+1}-p\rangle\le0,
+$$
+
+而剩余第一项的绝对值至多 $h M_T(K_A+K_u)$。第二配对由 Lipschitz 性及 $\|x_j-U_h\|\le hM_T$，
+
+$$
+-\langle e,B(x_j)-B(u)\rangle\le L\|e\|^2+LhM_T\|e\|
+\le(3L/2)E+(L/2)h^2M_T^2.
+$$
+
+两式乘二并合并即 $E'\le3LE+2hM_T(K_A+K_u)+Lh^2M_T^2$。若没有图上的单调性，就不能丢弃第一块配对，无法通过这一途径获得统一小时间步误差。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+预解为 $\arg\min_y(|y|+(y-z)^2/(2h))$。由次梯度方程 $z-y\in h\partial|y|$，得到软阈值
+
+$$
+J_h^A(z)=\operatorname{sgn}(z)\max(|z|-h,0).
+$$
+
+若 $x_0=x\ge0$，隐显离散为 $x_{j+1}=\max(x_j-h,0)$，故 $x_j=\max(x-jh,0)$。精确连续流 $u(t)=\max(x-t,0)$，因此网格时刻解完全一致。分段线性插值仅在跨越停止时刻的区间可能不同：其误差不超过该区间长度 $h$。此例有比一般 $\sqrt h$ 上界更好的实际结果，甚至网格误差为零。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+$J_h^A=(1+\alpha h)^{-1}I$，所以隐显乘子为
+
+$$
+F_h^E=\frac{1-h\beta}{1+h\alpha}I,\qquad
+x_n=\left(\frac{1-h\beta}{1+h\alpha}\right)^n x_0.
+$$
+
+对充分小的正 $h$，乘子为正。Taylor 展开给 $\log(1-h\beta)-\log(1+h\alpha)=-(\alpha+\beta)h+O(h^2)$。若 $nh=t$，指数化后乘子趋于 $e^{-(\alpha+\beta)t}$。精确微分方程 $u'=-(\alpha+\beta)u$ 正有 $u(t)=e^{-(\alpha+\beta)t}x_0$，所以离散极限一致。若 $\alpha+\beta<0$，真实流具有指数扩张，不能错误地要求所有扰动问题的数值极限是收缩流。
+
+</div>
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+任取 $c=a+B(x)\in Cx$、$d=b+B(y)\in Cy$。$A$ 单调给 $\langle a-b,x-y\rangle\ge0$，$B$ Lipschitz 给 $\langle B(x)-B(y),x-y\rangle\ge-L\|x-y\|^2$，故加上线性位移后 $\langle c+Lx-d-Ly,x-y\rangle\ge0$。
+
+方程 $z\in y+\lambda(C+LI)y$ 等价于 $z\in(1+\lambda L)y+\lambda Ay+\lambda B(y)$。除以 $1+\lambda L$ 并置 $\gamma=\lambda/(1+\lambda L)$，得到
+
+$$
+y=J_\gamma^A(z/(1+\lambda L)-\gamma B(y)).
+$$
+
+映射从闭空间 $X$ 到 $D(A)\subset X$，其 Lipschitz 常数至多 $\gamma L=\lambda L/(1+\lambda L)<1$，故有唯一不动点。于是对任意 $z$ 有解，结合 Minty 判据得 $C+LI$ 极大单调。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+设 $y=J_h^C z$、$v=J_h^C w$，则 $z-y=hc$、$w-v=hd$，其中 $c\in Cy,d\in Cv$。取差并与 $y-v$ 配对：
+
+$$
+\langle z-w,y-v\rangle=\|y-v\|^2+h\langle c-d,y-v\rangle
+\ge(1-hL)\|y-v\|^2.
+$$
+
+当 $y\ne v$ 且 $hL<1$，由 Cauchy–Schwarz 后除 $\|y-v\|$，得到 $\|y-v\|\le\|z-w\|/(1-hL)$；$y=v$ 时自动成立。若 $C$ 强单调常数为 $\alpha>0$，改用 $\langle c-d,y-v\rangle\ge\alpha\|y-v\|^2$，右端变为 $(1+h\alpha)\|y-v\|^2$，得到因子 $(1+h\alpha)^{-1}$。在此强单调情形已有小步长满射和单调性，由 Minty 可推广到任意 $h>0$ 存在预解。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+此时 $C=-LI$，$I+hC=(1-hL)I$，故 $J_h^C=(1-hL)^{-1}I$，Lipschitz 常数恰为 $(1-hL)^{-1}$。令 $h=t/n$，$n>tL$，则
+
+$$
+(J_{t/n}^C)^n x=(1-tL/n)^{-n}x\longrightarrow e^{Lt}x.
+$$
+
+而精确演化为 $u'-Lu=0$，解 $u(t)=e^{Lt}x$，正好一致。这个例子也说明未加位移的拟单调关系预解未必收缩，并且步长条件具有实际意义：在 $hL=1$ 时 $I+hC$ 为零算子，预解不可能在整个空间单值存在。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+令 $e=U_h-u$，$E=\|e\|^2$，在第 $j$ 段 $U_h'=-c_{j+1}$、$u'=-c(t)$。故
+
+$$
+\tfrac12E'=-\langle x_{j+1}-u,c_{j+1}-c\rangle
+-\langle U_h-x_{j+1},c_{j+1}-c\rangle.
+$$
+
+拟单调性给第一项至多 $L\|x_{j+1}-u\|^2$。第二项利用到右网格点距离不超过 $hM_T$ 及两关系值界，至多 $hM_T(M_T+K_T)$。又
+
+$$
+\|x_{j+1}-u\|^2\le2\|U_h-u\|^2+2\|x_{j+1}-U_h\|^2
+\le2E+2h^2M_T^2.
+$$
+
+合并并乘二便得 $E'\le4LE+4Lh^2M_T^2+2hM_T(M_T+K_T)$。从零初始平方误差作 Gronwall，即得固定时间平方误差 $O(h)$。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+令内部误差导致的网格差为 $d_j=\|\tilde x_j-x_j\|$。由假设和预解稳定性，
+
+$$
+d_{j+1}\le Dh^{3/2}+(1-hL)^{-1}d_j,\qquad d_0=0.
+$$
+
+当 $jh\le T+1$，由几何求和及 $(1-hL)^{-j}\le e^{2L(T+1)}$，
+
+$$
+d_j\le D h^{3/2} j e^{2L(T+1)}
+\le D(T+1)e^{2L(T+1)}\sqrt h .
+$$
+
+因此固定时间内内部误差累积仍为 $O(\sqrt h)$，不会破坏图初值的时间离散上界。若每步只保证固定正误差 $\epsilon$（与 $h$ 无关），同一估计成为 $O(\epsilon/h)$，不能保证网格差趋零；甚至 $C=0$ 时若每次人为加同向误差 $+\epsilon$，网格差恰为 $j\epsilon$，真实累积问题确实存在。
+
+</div>
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+固定某个同时满足两个包含式的时刻 $t$，因为 $u,v$ 均属于 $C(t)$，将比较点 $v$ 代入 $-u'\in N_{C(t)}(u)$ 得 $\langle-u',v-u\rangle\le0$，即 $\langle-u',u-v\rangle\ge0$。同样由 $-v'\in N_{C(t)}(v)$ 得 $\langle-v',u-v\rangle\le0$。两式相减得到 $\langle-u'+v',u-v\rangle\ge0$，故绝对连续函数的链式法则给
+
+$$
+\frac12\frac{d}{dt}\|u-v\|^2=\langle u'-v',u-v\rangle\le0
+$$
+
+几乎处处成立。积分得 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|$。法锥定义只使用所有可行比较点的内积不等式，不需要集合任何内点，即使 $C(t)$ 是仿射子空间或单点仍成立。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+由 $u_i\in C(t_i)$，Hausdorff 假设给 $\operatorname{dist}(u_i,C(t_{i+1}))\le L(t_{i+1}-t_i)$。追赶更新 $u_{i+1}=P_{C(t_{i+1})}u_i$ 达到距离，故节点位移具同一界。投影最优性给 $u_i-u_{i+1}\in N_{C(t_{i+1})}(u_{i+1})$，法锥为锥，再除以正步长，得到 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$。线性插值速度为 $(u_{i+1}-u_i)/(t_{i+1}-t_i)$，范数不超过 $L$。故 $\|u_h-\bar u_h\|\le Lh$。取 $\bar u_h\in C(\theta_h)$，用三角不等式和时刻差 $|\theta_h-t|\le h$ 得
+
+$$
+\operatorname{dist}(u_h(t),C(t))
+\le\|u_h(t)-\bar u_h(t)\|+d_H(C(\theta_h(t)),C(t))
+\le2Lh.
+$$
+
+各节点符合可行性；节点间插值虽然未必恰好可行，但距离误差一致趋零。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+设两个网格右端点函数为 $\theta_h,\theta_k$，其差不超过 $h+k$。因 $\bar u_k\in C(\theta_k)$，投影 $z=P_{C(\theta_h)}\bar u_k$ 距 $\bar u_k$ 至多 $L(h+k)$。由 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$，得到
+
+$$
+\langle u_h',\bar u_h-\bar u_k\rangle
+=\langle-u_h',\bar u_k-\bar u_h\rangle
+\le\langle-u_h',\bar u_k-z\rangle
+\le L^2(h+k).
+$$
+
+交换两网格得到另一项同样的上界。加和给 $\langle u_h'-u_k',\bar u_h-\bar u_k\rangle\le2L^2(h+k)$，再由 $\|u_h'-u_k'\|\le2L$ 及端点插值差之和至多 $L(h+k)$，得
+
+$$
+\tfrac12(\|u_h-u_k\|^2)'=\langle u_h'-u_k',u_h-u_k\rangle\le4L^2(h+k).
+$$
+
+相同初值使距离初始零，积分至任意 $t\le T$ 得 $\|u_h(t)-u_k(t)\|^2\le8L^2 T(h+k)$。论证仅使用两个时刻差及各自最大步长，没有用到网格包含关系，所以上确界界对任意两划分成立。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+固定时刻 $t_*$ 及 $z_*\in C(t_*)$。投影 $z_h(t)=P_{C(\theta_h(t))}z_*$ 满足 $\|z_h-z_*\|\le L(|t-t_*|+h)$。因此
+
+$$
+\langle-u_h',z_*-u_h\rangle\le
+L^2(|t-t_*|+2h).
+$$
+
+在固定时间区间 $I$ 积分，可把 $u_h$ 替换成 $u$：其误差绝对值至多 $L|I|\sup_t\|u_h(t)-u(t)\|\to0$。随后将 $-u_h'$ 与固定强可测测试 $\mathbf1_I(z_*-u(t))\in L^2(0,T;H)$ 配对，用导数在 Bochner $L^2$ 的弱收敛得
+
+$$
+\int_I\langle-u',z_*-u\rangle\le L^2\int_I|t-t_*|dt.
+$$
+
+选 $t_*$ 为 $u'$ 的 Bochner Lebesgue 点，并在 $t_*$ 两侧半径 $\varepsilon$ 的区间内除以长度，利用 $u$ 的连续性和导数平均在范数中趋于 $u'(t_*)$，左侧平均趋于 $\langle-u'(t_*),z_*-u(t_*)\rangle$，右侧趋零。因此该内积非正。Lebesgue 点的满测度集合仅依赖导数函数 $u'$，与固定比较点 $z_*$ 无关；在任意这一集合内的 $t_*$ 上，前述论证对所有 $z_*\in C(t_*)$ 都成立，从而确实得到整个法锥条件而非每个比较点各自的不同几乎处处结论。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+取 $u(t)=\max(u_0,a(t))$。因 $a$ 非减且 Lipschitz，$u$ 同样是非减 Lipschitz 函数，满足初值、始终 $u(t)\ge a(t)$。若严格大于 $a(t)$，则局部仍严格大于，故 $u\equiv u_0$ 在此附近，导数为零，法锥 $\{0\}$ 满足包含式；若 $u(t)=a(t)$，法锥为 $(-\infty,0]$，而 $u'\ge0$ 几乎处处，故 $-u'\in N_{C(t)}u$。这证明 $u$ 为扫掠解，由唯一性是所求显式解。离散更新 $u_{i+1}=\max(u_i,a(t_{i+1}))$，若 $u_i=\max(u_0,a(t_i))$，则因 $a$ 非减，有 $u_{i+1}=\max(u_0,a(t_{i+1}))$，初始条件给归纳起点。因此每个网格点与精确解都一致。
+
+</div>
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+给定外力 $g$，令 $a(t)=\int_0^t g(s)ds$，则 $\|a(t)-a(s)\|\le M|t-s|$。对 $D(t)=C(t)-a(t)$，任意 $x-a(t)$（$x\in C(t)$）到 $D(s)$ 的距离至多 $\operatorname{dist}(x,C(s))+\|a(t)-a(s)\|$；交换 $t,s$ 给反向距离，所以 $d_H(D(t),D(s))\le (L+M)|t-s|$。应用无外力扫掠定理得 $z(t)\in D(t)$、$-z'(t)\in N_{D(t)}(z(t))$、$\|z'\|\le L+M$。置 $u=z+a$，有 $u\in C(t)$，因为平移后所有比较向量差不变，法锥 $N_{D(t)}z=N_{C(t)}u$，且 $g-u'=-z'$，故满足受力包含式。反向变换同样成立，因此唯一；速度界 $\|u'\|\le\|z'\|+\|g\|\le L+2M$，法向作用力界 $\|g-u'\|=\|z'\|\le L+M$。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+在同一集合上，法锥单调性给 $\frac12(\|u-v\|^2)'\le\langle g-h,u-v\rangle\le\|g-h\|\|u-v\|$。令 $r_\varepsilon=\sqrt{\|u-v\|^2+\varepsilon^2}$，则 $r_\varepsilon'\le\|g-h\|\|u-v\|/r_\varepsilon\le\|g-h\|$。积分、令 $\varepsilon\downarrow0$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\int_0^t\|g-h\|$。对状态依赖外力定义 $\mathcal T w$ 为给定 $g(t)=f(t,w(t))$ 的受力解，初值固定；连续 $w$ 可由简单函数一致逼近，所以可测性和 Lipschitz 性保证此外力 Bochner 可测，且范数不超过 $M$。在时间长度 $\tau$ 上，
+
+$$
+\|\mathcal T w_1-\mathcal T w_2\|_\infty
+\le\int_0^\tau\ell\|w_1(s)-w_2(s)\|ds
+\le\ell\tau\|w_1-w_2\|_\infty .
+$$
+
+取 $\ell\tau<1$（$\ell=0$ 不限制），得到连续函数空间上的压缩映射固定点，并以其末值为下一段初值重复有限次，得到全区间解。对同一 $f$ 的两个初值，在积分稳定性中取 $g=f(t,u),h=f(t,v)$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\ell\int_0^t\|u-v\|ds$，由 Gronwall 得指数稳定性。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+令 $z=P_Cv$，由 $n\in N_Cu$，
+
+$$
+\langle n,v-u\rangle=\langle n,z-u\rangle+\langle n,v-z\rangle\le\|n\|\delta.
+$$
+
+再对 $z'=P_Du$ 和 $m\in N_Dv$ 同样得到 $\langle m,u-v\rangle\le\|m\|\delta$。两式分别改写符号再相加，得 $\langle n-m,u-v\rangle\ge-\delta(\|n\|+\|m\|)$。对无外力解，$n=-u'$、$m=-v'$，由上一章速度界 $\|n\|\le L_C,\|m\|\le L_D$，于是
+
+$$
+\tfrac12(\|u-v\|^2)'=-\langle n-m,u-v\rangle\le\delta(t)(L_C+L_D).
+$$
+
+积分得 $\|u(t)-v(t)\|^2\le\|u(0)-v(0)\|^2+2(L_C+L_D)\int_0^t\delta(s)ds$。该证明只需 Hausdorff 距离有界，不要求集合之间存在任何特定匹配映射或共同内点。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+在一步中记 $C_+=C(t_{i+1})$、$f_i=f(t_i,x_i)$。由投影非扩张，
+
+$$
+\begin{aligned}
+\|x_{i+1}-x_i\|
+&=\|P_{C_+}(x_i+h_if_i)-x_i\|\\
+&\le \|P_{C_+}(x_i+h_if_i)-P_{C_+}(x_i)\|+\|P_{C_+}(x_i)-x_i\|\\
+&\le h_iM+h_i L=V h_i .
+\end{aligned}
+$$
+
+又投影最优性给 $x_i+h_i f_i-x_{i+1}\in N_{C_+}(x_{i+1})$，除以 $h_i$ 得离散法向作用力 $n_h=f_i-(x_{i+1}-x_i)/h_i$ 属于该法锥。其范数恰为到 $C_+$ 的距离除以 $h_i$，而
+
+$$
+\operatorname{dist}(x_i+h_i f_i,C_+)
+\le h_i\|f_i\|+\operatorname{dist}(x_i,C_+)\le Vh_i .
+$$
+
+所以两种量都由同一个 $V=L+M$ 控制。这比仅使用 $n_h=f_h-u_h'$ 的三角不等式更紧；线性插值速度最多 $V$，到右端点差不超过 $Vh$。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+令 $E_h=\|u_h-u\|^2$，$V=L+M$，$n_h=f_h-u_h'$、$n=f(t,u)-u'$。两法锥分别属于 $C(\theta_h)$ 与 $C(t)$，Hausdorff 差至多 $Lh$；且 $\|n_h\|,\|n\|\le V$。第三题给 $\langle-n_h+n,\bar u_h-u\rangle\le2VLh$，而 $\|u_h-\bar u_h\|\le Vh$，所以
+
+$$
+\langle-n_h+n,u_h-u\rangle
+\le 2VLh+2V^2h.
+$$
+
+由 $t-t_i\le h$、$\|x_i-u_h(t)\|\le Vh$，时间和空间 Lipschitz 性给 $\|f_h-f(t,u(t))\|\le(B+\ell V)h+\ell\sqrt{E_h}$。代入 $E_h'/2=\langle f_h-f(t,u)-n_h+n,u_h-u\rangle$，设置 $C_0=B+\ell V$，得到
+
+$$
+\tfrac12 E_h'\le\ell E_h+C_0h\sqrt{E_h}+2V(L+V)h
+\le(\ell+\tfrac12)E_h+\tfrac12 C_0^2 h^2+2V(L+V)h.
+$$
+
+最后一步使用 Young 不等式。由 $E_h(0)=0$，乘 $e^{-(2\ell+1)t}$ 积分，利用 $t\le T$ 得 $E_h(t)\le e^{(2\ell+1)T}T[C_0^2h^2+4V(L+V)h]$。取平方根即 $\sup_t\|u_h-u\|=O(\sqrt h)$，所有常数独立于网格划分。该结果的时间 Lipschitz 假设用于估计显式点值外力差，不能无理由删除。
+
+</div>
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+令 $\ell(t)=\int_0^t m(r)dr$，因为 $m\ge0$ 且可积，$\ell$ 连续非减并覆盖整个 $[0,L]$（$L=\ell(T)$）。若 $\ell(t)=\ell(s)$（不妨 $s\le t$），原假设给 $d_H(C(t),C(s))\le\ell(t)-\ell(s)=0$，闭集合的 Hausdorff 距离零蕴涵相等。故对于给定 $r$，定义 $\widetilde C(r)=C(t)$、$\ell(t)=r$ 不依赖选哪个原像。若 $r_1<r_2$，相应原像 $t_1,t_2$ 必有 $t_1<t_2$，否则与 $\ell$ 非减矛盾。于是
+
+$$
+d_H(\widetilde C(r_2),\widetilde C(r_1))
+=d_H(C(t_2),C(t_1))\le\ell(t_2)-\ell(t_1)=r_2-r_1.
+$$
+
+若两个时钟值相同，距离当然为零。因此新路径一 Lipschitz。当时钟有平坦区间时，原集合在整个平坦区间恒定，故无需在原像中另行选择某个特殊时间；$L=0$ 则整条集合路径固定。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+对新路径用第155章构造一 Lipschitz 解 $v(r)$，令 $u(t)=v(\ell(t))$。因为 $\widetilde C(\ell(t))=C(t)$，$u$ 可行；又
+
+$$
+\|u(t)-u(s)\|\le|\ell(t)-\ell(s)|=\int_s^t m(r)dr\quad(s\le t),
+$$
+
+所以 $u$ 绝对连续且在 Hilbert 空间几乎处处有 Bochner 导数，其速度由 Lebesgue 微分定理至多 $m(t)$。令 $E$ 为 $v'$ 不存在或其法锥包含式失效的零测集合。非减绝对连续函数的换元公式给 $\int_0^T\mathbf1_E(\ell(t))\ell'(t)dt=|E|=0$。因此在 $\ell'(t)>0$ 的部分几乎处处 $\ell(t)$ 避开 $E$；再排除 $\ell$ 自身不微分的零测集，链式法则给 $u'(t)=v'(\ell(t))m(t)$。由于 $-v'(\ell(t))\in N_{C(t)}u(t)$，且法锥对非负数乘封闭，得 $-u'(t)\in N_{C(t)}u(t)$。若 $m(t)=0$，速度界给 $u'=0$ 几乎处处，零向量也属于法锥。故全时间包含式几乎处处成立。唯一性仍由同路径法锥单调性给距离平方非增。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+原时间网格 $t_i$ 映成 $r_i=\ell(t_i)$，若时钟重复，则 $C(t_i)=C(t_{i+1})$，投影不改变可行的旧位置，可删去重复时钟点。剩余严格递增时钟网格的追赶节点与原追赶方案相同。记 $h_\ell=\max_i(r_{i+1}-r_i)$、时钟线性插值 $v_h$，对一 Lipschitz 路径 $\widetilde C$ 用第155章估计，有 $\sup_{r\in[0,L]}\|v_h(r)-v(r)\|\le\sqrt{8Lh_\ell}$。在任意原时间区间，物理线性插值 $u_h(t)$ 和 $v_h(\ell(t))$ 都位于同一线段 $[u_i,u_{i+1}]$，故距离不超过节点位移 $\|u_{i+1}-u_i\|\le d_H(C(t_i),C(t_{i+1}))\le r_{i+1}-r_i$。合并，
+
+$$
+\|u_h(t)-u(t)\|\le\|u_h(t)-v_h(\ell(t))\|+\|v_h(\ell(t))-v(\ell(t))\|
+\le h_\ell+\sqrt{8Lh_\ell}.
+$$
+
+因 $\ell$ 是紧区间上的连续函数，当最大原时间步长趋零，最大时钟步长 $h_\ell$ 由一致连续性趋零，所以得到一致收敛。这个误差尺度不要求控制函数 $m$ 有界。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+令重新参数后的路径 $D(t)=C(\theta(t))$。因 $\theta$ 非减绝对连续，对给定可积速度 $m$ 的换元公式给 $\int_{\theta(s)}^{\theta(t)}m(r)dr=\int_s^t m(\theta(v))\theta'(v)dv$；在 $\theta'=0$ 时乘积取零。这既提供新路径的可积速度控制，又给 $w(t)=v(\theta(t))$ 的绝对连续性和速度界。对 $v$ 的导数、法锥关系的零测例外集 $E$，换元同样给 $\int\mathbf1_E(\theta(t))\theta'(t)dt=0$。故几乎处处在 $\theta'>0$ 的时刻，$w'=\theta'v'(\theta)$，由法锥的锥性质 $-w'\in N_{D(t)}w(t)$。若 $\theta'=0$，速度控制给 $w'=0$ 几乎处处，也满足法锥。初值与可行性均成立，故唯一性确定 $u_D(t)=v(\theta(t))$。特别暂停时钟不会使状态发生自主变化。若 $\theta$ 反向，乘数可能为负，而法锥一般不对负数乘闭合，所以不能这样推导反向路径。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+在每个连续段上使用第2题定理，从前一段末态（首段用给定初值）解到下一个跳点左极限。跳时按约定 $u(t_j)=P_{C(t_j)}u(t_j^-)$，闭凸集投影唯一且可行，再以该值作为下一段初值。由于跳点有限，拼接得到唯一右连续分段绝对连续状态。连续段的变差不超过 $\int m$，而跳量
+
+$$
+\|u(t_j)-u(t_j^-)\|=\operatorname{dist}(u(t_j^-),C(t_j))
+\le d_H(C(t_j^-),C(t_j)),
+$$
+
+因 $u(t_j^-)\in C(t_j^-)$。求和得总变差不超过连续段速度积分加全部 Hausdorff 跳量。对同一路径两个不同起点的状态，连续段距离非增；跳点因两个状态都投影到同一个新闭凸集，距离由投影非扩张性仍不增。故全程初值距离压缩。仅有 a.e. 包含式无法决定跳时取值，例如集合始终固定为区间，若允许分段绝对连续并在跳点任意跳到区间内另一点，每段状态可保持常值且 a.e. 导数零，仍满足包含式，但不再唯一。额外的投影跳跃约定恰排除此类自由跳跃。
+
+</div>
+
+## 第一百五十八章
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+因为 $u\in[r-a,r+a]$，定义 $v=r-u$ 有 $|v|\le a$。在区间内部法锥为 $\{0\}$，故 $-u'\in N_C(u)$ 蕴涵 $u'=0$。在下端点 $u=r-a$，法锥为非正半轴，允许 $u'\ge0$；在上端点 $u=r+a$，法锥为非负半轴，允许 $u'\le0$。所以若 $u'>0$，只能在下端点，此时 $v=a$；若 $u'<0$，只能在上端点，此时 $v=-a$。这些关系在有导数的几乎处处时刻成立。内部状态保持正是因为只要位置没有触到移动约束的边界，法锥中唯一的力方向为零，故输入自身小幅变化不必使状态跟随。这产生了迟滞记忆。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+闭区间投影为 $\operatorname{clip}(x;l,h)=\min(\max(x,l),h)$。若 $x\le x'$、$l\le l'$、$h\le h'$，先有 $\max(x,l)\le\max(x',l')$，再取对应 $\min$ 得 $\operatorname{clip}(x;l,h)\le\operatorname{clip}(x';l',h')$。对两个有序输入和有序初值，选同一时间网格，两区间端点有序，通过这一单调性归纳得所有离散节点有序，线性插值仍有序。由追赶方案一致收敛得到真实状态的序保持。平移输入和初值同一个常数 $c$ 时，截取投影也相应平移，极限中状态变为 $u+c$。设 $\delta=\max(\|r_1-r_2\|_\infty,|u_{1,0}-u_{2,0}|)$，则 $r_1\le r_2+\delta,u_{1,0}\le u_{2,0}+\delta$，故 $u_1\le u_2+\delta$。交换二者得 $u_2\le u_1+\delta$，合并即
+
+$$
+\|u_1-u_2\|_\infty\le\delta .
+$$
+
+由 $v_i=r_i-u_i$ 及三角不等式，stop 误差不超过 $\|r_1-r_2\|_\infty+\delta$。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+对任意连续输入 $r$，取分段线性插值 $r_n$ 逐渐细化，使 $r_n\to r$ 一致，且 $r_n(0)=r(0)$。初值 $u_0$ 因此在每个初始区间内。各 $r_n$ 绝对连续，已有唯一状态 $u_n$。由第二题，固定初值时 $\|u_n-u_m\|_\infty\le\|r_n-r_m\|_\infty$，故 $u_n$ 在完备的连续函数空间中一致收敛到 $u$。对任何另一列 $r_n',u_n'$，同一估计给 $\|u_n-u_n'\|_\infty\le\|r_n-r_n'\|_\infty\to0$，故极限与逼近列无关。定义连续输入的 play 为该极限。可行性由 $|r_n-u_n|\le a$ 一致取极限得到，统一范数稳定性同样取极限保留。序保持亦可用同一网格对两个输入插值从而保留输入顺序，再由第二题和极限得到。如果原输入已绝对连续，其唯一扫掠解 $u_r$ 可与 $u_n$ 直接比较，$\|u_n-u_r\|\le\|r_n-r\|\to0$，所以连续扩展与原解一致。这不意味着一般连续输入的输出必然可作经典时间导数。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+若 $r$ 非减，令 $u=\max(u_0,r-a)$。有 $u\ge r-a$，而 $u_0\le r(0)+a\le r(t)+a$，故也满足上界。若 $u>r-a$，则局部为 $u_0$ 常数，导数零；若贴下端点，$u$ 非减所以 $u'\ge0$，符合下端法锥；上端点只能落在严格大于下端点的情形，所以也满足零导数要求。初值正确、状态绝对连续，唯一性证明它是 play。若 $r$ 非增，同样论证 $u=\min(u_0,r+a)$，或把所有变量取负后直接利用非减公式。
+
+对 $0\to H\to0$、初值 $u_0=0$、$H>2a$，上升段输出 $u=\max(0,r-a)$，顶点状态 $H-a$。下降段输出 $u=\min(H-a,r+a)$，最终为 $\min(H-a,a)=a$，不是初始零。因此相同输入零在不同历史下对应不同 play 状态，迟滞不可由一个关于当前输入的单值静态函数表示。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+按第一题，若 $u'>0$，$v=a$；若 $u'<0$，$v=-a$；若 $u'=0$，乘积为零。因此 $v u'=a|u'|$ 几乎处处。绝对连续的 $v=r-u$ 满足 $r'=v'+u'$，从而 $v r'=v v'+a|u'|$。积分并用 $(v^2/2)'=vv'$，得
+
+$$
+\int_0^T v r' dt=\tfrac12[v(T)^2-v(0)^2]+a\operatorname{Var}u.
+$$
+
+对循环 $-H\to H\to-H$、$H>a$，取起始状态 $u_0=-H+a$，则 $v_0=-a$。上升段用第四题公式，末值 $u=H-a$，因为 $H-a>-H+a$。下降段末值 $\min(H-a,-H+a)=-H+a$，于是 $v_T=-a$。两个单调段状态变差分别为 $2(H-a)$，总变差 $4(H-a)$，储能变化零。因此净工作为 $4a(H-a)>0$，正是按 $\int v\,dr$ 定义的闭合迟滞环的耗散面积。这个结果只由幅度及阈值确定，与段内运动速度无关。
+
+</div>
+
+
+## 第一百五十九章
+
+[返回本章](159_scalar_play_composition_threshold_return_point_memory.md)
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+截取函数 $\operatorname{clip}(x;l,h)=\min(\max(x,l),h)$ 在三个参数上分别非减，且同时加常数 $c$ 后输出也加 $c$。若两组三参数的逐项差绝对值均不超过 $D$，则第一组逐项不超过第二组加 $D$，故第一输出不超过第二输出加 $D$。交换二者，得到两输出差绝对值不超过 $D$。
+
+对于阈值 $a,b$、输入 $r,s$，对应端点差分别满足
+
+$$
+|(r-a)-(s-b)|,\ |(r+a)-(s+b)|\le\|r-s\|_\infty+|a-b|.
+$$
+
+取 $D=\max(\|r-s\|_\infty+|a-b|,|u_0-v_0|)$。在同一物理时间网格，初始差不超过 $D$，并且每步投影截取的三参数差都不超过 $D$，由归纳所有节点状态差也不超过 $D$。以线性插值并用第157章对绝对连续输入的追赶一致收敛，传递到真实解。阈值为零时截取到单点，插值也一致趋于输入。若输入仅连续，使用保持初值的同网格分段线性逼近及第158章的连续扩展，最后得到
+
+$$
+\|P_a[r;u_0]-P_b[s;v_0]\|_\infty\le D.
+$$
+
+这同时覆盖输入、阈值和初始状态的扰动。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+绝对连续 $h$ 几乎处处可微；又由 Lebesgue 密度定理，其零集合的几乎每个点是密度点。若 $t$ 同时是零集合密度点和可微点，在其邻域中有不同于 $t$ 的零点 $t_n\to t$。因此差商 $(h(t_n)-h(t))/(t_n-t)$ 恒为零，而导数存在，故导数零。于是对两个绝对连续函数 $g,h$，在 $g=h$ 的集合上对 $g-h$ 使用结论，得到 $g'=h'$ 几乎处处。
+
+令 $u=P_b[r;u_0]$、$z=P_a[u;z_0]$ 且两级初值可行。三角不等式给 $|r-z|\le a+b$。在 $z'>0$ 的几乎处处时刻，由第二层方向律 $z=u-a$，上述接触集合事实给 $z'=u'>0$；第一层方向律再给 $u=r-b$，故 $z=r-(a+b)$。在 $z'<0$ 时同理有 $z=u+a$、$u'=z'<0$、$u=r+b$，所以 $z=r+(a+b)$。如果 $z'=0$，法锥包含式对任意区间内状态成立。故 $z$ 的绝对连续状态满足阈值 $a+b$ 的扫掠方程与合法初值 $z_0$，唯一性给
+
+$$
+P_a[P_b[r;u_0];z_0]=P_{a+b}[r;z_0].
+$$
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+若 $r$ 连续，取分段线性 $r_n\to r$ 一致，且 $r_n(0)=r(0)$。给定相容初值 $|r(0)-u_0|\le b$、$|u_0-z_0|\le a$，对所有 $n$ 仍可用同一初值。第一层 $u_n=P_b[r_n;u_0]$ 绝对连续，且由第158章稳定性 $u_n\to u=P_b[r;u_0]$ 一致。初值 $u_n(0)=u_0$ 保持第二层合法；再次稳定性给 $P_a[u_n;z_0]\to P_a[u;z_0]$ 一致。第2题对每个 $n$ 给相等式，而右侧 $P_{a+b}[r_n;z_0]$ 同样一致趋于 $P_{a+b}[r;z_0]$，故一般连续输入也成立。
+
+若 $b=0$，第一层只有合法初值 $u_0=r(0)$，且 $u=r$，恒等式退化为 $P_a[r;z_0]=P_a[r;z_0]$；若 $a=0$，只允许 $z_0=u_0$，第二层直接输出 $u=P_b[r;u_0]$，同样成立。合法性必须保证层层初值，不只保证总阈值的初值，否则某一层算子本身尚无定义。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+对输入 $A\to H\to L\to H$ 且 $A\le L\le H$，显式单调更新给
+
+$$
+u_H=\max(u_A,H-a),\quad u_L=\min(u_H,L+a),\quad
+u_H^{\rm ret}=\max(u_L,H-a).
+$$
+
+若 $u_H=H-a$，由 $u_L\le u_H$，末式立即给 $u_H^{\rm ret}=u_H$。若 $u_H>H-a$，则 $u_H=u_A\le A+a\le L+a$，所以 $u_L=u_H$，且再取最大值后不变。这证恢复。若先从上方 $A$ 下降到 $L$，再升到 $H$ 且 $L\le H\le A$，最后回到 $L$，把所有输入和状态取相反数，原区间经反射仍为同阈值区间，法锥包含式协变，于是转为刚证明的情形。
+
+反例取 $a>0,r(0)=u_0=0$，先升至 $H>2a$ 再降回 $0$。首段状态 $H-a$，回到零时 $\min(H-a,a)=a$，非零。这个虽然是输入闭合环，但没有满足返回前已经完成包围该环幅度的前置单调分支，故不违反回返点结论。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+每次上升用 $\max(u,r-a)$，下降用 $\min(u,r+a)$。按顺序有
+
+$$
+\begin{array}{c|rrrrrrrr}
+r&0&9&2&7&3&7&2&9\\
+u&0&8&3&6&4&6&3&8
+\end{array}
+$$
+
+具体：从零到九变为 $\max(0,8)=8$；降至二变为 $\min(8,3)=3$；升至七为六；降至三为 $\min(6,4)=4$；再升七恢复为六；降至二为三；最终升九为八。
+
+最内环 $7\to3\to7$ 位于此前从二到七的单调分支范围内，故回到七状态恢复六。因未来状态由当前输入和 play 状态以及后续输入确定，删去这个环不会改变后续状态；之后 $2\to7\to2$ 又位于从九降到二的分支范围内，应用对称结论恢复状态三，也可擦除；最外环 $9\to2\to9$ 位于从零到九的已完成分支内，恢复八。逐层擦除只论未来状态，并没有否认内环中从六到四再到六的真实滑移和相应耗散。
+
+</div>
+
+## 第一百六十章
+
+[返回本章](160_prandtl_ishlinskii_stop_superposition_energy_identification.md)
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+对固定输入 $r$，上一章的统一稳定性表明合法参数 $(a,u_0)$ 到连续函数 $u_a$ 的映射，关于阈值和初值联合连续。可测初值族与其复合，得到 $a\mapsto u_a$ 在连续函数统一范数拓扑中的可测性。连续函数与时间的求值映射是联合连续的，故 $(a,t)\mapsto u_a(t)$ 和 $v_a(t)=r(t)-u_a(t)$ 联合可测。由于 $|v_a|\le a$，积分 $S_\mu(t)=\int v_a(t)d\mu(a)$ 有限且模至多 $\int a\,d\mu\le A\mu([0,A])$。对 $t_n\to t$，每个 $v_a(t_n)\to v_a(t)$，有共同可积支配 $a$，故总函数连续。
+
+两输入 $r,s$ 与各自合法初值定义 $\delta=\max(\|r-s\|_\infty,\sup_a|u_{a,0}-\widetilde u_{a,0}|)$。固定阈值稳定性给 $\|u_a-\widetilde u_a\|_\infty\le\delta$，所以
+
+$$
+|v_a(t)-\widetilde v_a(t)|\le\|r-s\|_\infty+\delta .
+$$
+
+积分取绝对值并取时间上确界，得到 $\|S_\mu[r]-S_\mu[s]\|_\infty\le\mu([0,A])(\|r-s\|_\infty+\delta)$，特别初值族固定时至多 $2\mu([0,A])\|r-s\|_\infty$。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+对绝对连续输入 $r$ 及非减绝对连续的重参数 $\theta$，其端点保持且沿同一输入方向。第157章无外力扫掠的速率无关性给 $u_a^{\,r\circ\theta}(t)=u_a^{\,r}(\theta(t))$，此处各阈值初值不变。于是 stop 也满足 $v_a^{\,r\circ\theta}=v_a^{\,r}\circ\theta$；对 $\mu$ 积分得到 $S_\mu[r\circ\theta]=S_\mu[r]\circ\theta$。
+
+若 $r$ 与非减 $\theta$ 仅连续，用分段线性 $r_n,\theta_n$ 一致逼近，保持首尾值和 $\theta_n$ 的非减性。由 $r$ 在紧时间区间一致连续，$r_n\circ\theta_n\to r\circ\theta$ 一致；第1题稳定性使 $S_\mu[r_n]\to S_\mu[r]$ 和 $S_\mu[r_n\circ\theta_n]\to S_\mu[r\circ\theta]$ 一致，再由总输出连续性使复合右端也趋于 $S_\mu[r]\circ\theta$，所以恒等式传递。
+
+满足上一章的返回环条件时，每个阈值 play 的状态回到原值；输入也相同，故 $v_a$ 对每个 $a$ 恢复。积分的总输出因此恢复，且若后续输入相同，每个内部状态相同，未来输出也相同。这不意味着环中能量耗散为零。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+绝对连续输入下，每个 $u_a$ 的速度界 $|u_a'|\le|r'|$ 给 $|v_a'|\le2|r'|$，故对 $s\le t$，
+
+$$
+|S_\mu(t)-S_\mu(s)|\le\int |v_a(t)-v_a(s)|d\mu\le2\mu([0,A])\int_s^t|r'(\tau)|d\tau .
+$$
+
+所以总输出绝对连续。对每个阈值使用第158章能量式（零阈值左右均零），
+
+$$
+\int_0^T v_ar'\,dt=\tfrac12[v_a(T)^2-v_a(0)^2]+a\operatorname{Var}u_a.
+$$
+
+阈值—时间联合可测性已在第1题证明，变差是连续函数在有理分割并加时间端点上的变差和的可数上确界，亦可测。由于 $|v_ar'|\le A|r'|$、储能项模至多 $A^2$、$a\operatorname{Var}u_a\le A\int|r'|$，且 $\mu$ 有限，这些量皆绝对可积。Fubini 交换阈值和时间后得到
+
+$$
+\int_0^T S_\mu r'\,dt=\tfrac12\int(v_a(T)^2-v_a(0)^2)d\mu
++\int a\operatorname{Var}u_a\,d\mu.
+$$
+
+最后一项非负，因为阈值、变差及测度均非负；若各 stop 首尾一致，储能变化零，净工作完全等于耗散。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+初始输入和各 play 状态零，单调增加到 $x$ 后有 $u_a(x)=\max(0,x-a)$，故 $v_a(x)=x-u_a(x)=\min(a,x)$。叠加得到
+
+$$
+L(x)=\int\min(a,x)d\mu(a).
+$$
+
+每个被积函数关于 $x\ge0$ 非减凹，且两点差商模至多一，有限正测度积分保留凹性和单调性。对 $x>0$，$\min(a,x)$ 在 $a>x$ 时右导数一，其余为零；左导数在 $a\ge x$ 时一，其余零。支配收敛给
+
+$$
+L'_+(x)=\mu((x,A]),\qquad L'_-(x)=\mu([x,A]).
+$$
+
+在零点右导数为 $\mu((0,A])$，超过 $A$ 导数零。故 $\mu((x,y])=L'_+(x)-L'_+(y)$，而 $\mu(\{x\})=L'_-(x)-L'_+(x)$ 对正 $x$。这些半开区间与单点确定正阈值上的 Borel 测度；若存在连续密度，在相应区间求导即 $L''(x)=-m(x)$。零阈值贡献 $\min(0,x)=0$ 始终为零，所以无法由曲线识别其原子，即使曲线完全精确也如此。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+输入 $-H\to H\to-H$。当 $0<a\le H$，初始 $u=-H+a$，上升全段末 $u=H-a$（因 $H-a\ge-H+a$），下降全段末 $\min(H-a,-H+a)=-H+a$。状态回到初值，两段变差皆 $2(H-a)$，储能零变化，故单阈值工作为 $4a(H-a)$。当 $a>H$，取初值零且所有区间包含零，所以 $u$ 恒零，$v=r$，完整循环积分 $\int r\,dr=0$。$a=0$ 也零贡献。积分得到
+
+$$
+D(H)=4\int a(H-a)_+\,d\mu(a).
+$$
+
+差商模至多 $4a\le4A$，可支配收敛。给定 $0<H\le A$，$(H-a)_+$ 的右导数在 $a\le H$ 为一，左导数在 $a<H$ 为一，故
+
+$$
+D'_+(H)=4\int_{[0,H]}a\,d\mu(a),\qquad
+D'_-(H)=4\int_{[0,H)}a\,d\mu(a).
+$$
+
+对 $0<H_1<H_2$，右斜率的差除以四就是 $\int_{(H_1,H_2]}a\,d\mu$，左右斜率跳量除以 $4H$ 给 $\mu(\{H\})$。因此可恢复加权测度 $a\mu(da)$，再在任意远离零的阈值区间上乘以 $1/a$ 就得到原测度；这些区间穷尽正阈值。零阈值不可识别。初值族为本题规定的闭合循环状态，不能把此工作公式无条件用于别的初始历史。
+
+</div>
+
+
+## 第一百六十一章
+
+[返回本章](161_prandtl_ishlinskii_finite_play_inverse_positive_slopes.md)
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+对从零开始非减的输入，阈值 $a_i$ 的 play 从零起步，故由单调更新公式 $P_{a_i}x=(x-a_i)_+$。所以在输入达到 $t\ge0$ 时总输出
+
+$$
+F(t)=ct+\sum_{i=1}^m w_i(t-a_i)_+.
+$$
+
+对 $a_j<t<a_{j+1}$（最后一段延至正无穷），仅前 $j$ 个正部函数有导数一，故斜率为 $m_j=c+\sum_{i\le j}w_i$，第一段斜率为 $m_0=c$。所有这些斜率严格正时，函数从零严格递增且最后以正斜率无界增长，所以是 $[0,\infty)$ 到自身的双射。因为 $F$ 连续并分段线性，逐段累积增量给
+
+$$
+F(a_j)=\sum_{k=1}^j m_{k-1}(a_k-a_{k-1})=b_j.
+$$
+
+每段长度与斜率均正，所以 $b_j$ 严格递增。例如 $c=2,w_1=-1,w_2=3$，任取 $0<a_1<a_2$，累计斜率为 $2,1,4$ 均正，但第一项的权重为负。这说明正累计斜率条件严格弱于所有单项权重非负。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+记 $u_j=P_{a_j}x,u_0=x$。阈值相加公式应用于共同零初值，给 $P_{a_j-a_{j-1}}u_{j-1}=P_{a_j}x=u_j$，所以可行性推出 $|u_{j-1}-u_j|\le a_j-a_{j-1}$。同样对任意 $k>j$，有 $u_k=P_{a_k-a_j}u_j$。
+
+在分段线性输入的某个非减片段 $[t_0,t_1]$ 上，$u_j=\max(u_j(t_0),x-a_j)$；非增时 $u_j=\min(u_j(t_0),x+a_j)$。因此几乎处处导数为零或 $x'$。若 $x'\ne0$ 且较大阈值的 $u_k'$ 非零，由复合式知 $u_k$ 处在 $u_j$ 的某个约束端点（相差常数 $a_k-a_j$），故在该处两者导数相等，$u_j'=u_k'=x'$。严格地说，两个绝对连续函数在接触集合上相等（减去常数后），其导数在该集合上几乎处处相等，由第159章的零集合导数事实。因此所有运动的指标是一个前缀 $0,\ldots,l$。固定此时刻求导，
+
+$$
+(\Phi x)'=cx'+\sum_{j=1}^l w_jx'=m_lx'.
+$$
+
+若 $x'=0$，各 play 导数为零，输出导数亦为零。若运动前缀至少包含 $j$，由 play 方向律，$x-u_i=\operatorname{sgn}(x')a_i$ 对 $i\le j$ 成立，所以
+
+$$
+u_{i-1}-u_i=\operatorname{sgn}(x')(a_i-a_{i-1})
+$$
+
+对这些 $i$ 同时成立。最后，$m_l>0$ 保证了输出在每个输入单调片段上保留同方向的单调性，即使某些 $w_i<0$。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+令 $y=\Phi x$、$q_j=m_j u_j+\sum_{i>j}w_i u_i$。利用 $w_i=m_i-m_{i-1}$ 和 $m_0=c$，对相邻状态差加权望远镜求和，
+
+$$
+y-q_j=cu_0+\sum_{i<j}w_iu_i-m_{j-1}u_j
+=\sum_{k=1}^j m_{k-1}(u_{k-1}-u_k).
+$$
+
+每个 $m_{k-1}$ 为正，由第2题差上界得 $|y-q_j|\le\sum_{k=1}^j m_{k-1}(a_k-a_{k-1})=b_j$。这不需要每个 $w_i$ 为正，累计系数的正性正是关键。
+
+先对分段线性输入。若运动前缀 $l<j$，$u_j,\ldots,u_m$ 全都静止，故 $q_j'=0$。若 $l\ge j$，由第2题有 $q_j'=(m_j+\sum_{i=j+1}^l w_i)x'=m_lx'$，并由于 $1\le k\le j$ 的相邻状态差都饱和且符号一致，$y-q_j=\operatorname{sgn}(x')b_j$。所以 $q_j$ 的导数正或负时分别符合 play 下端或上端的方向关系；导数零时先前的可行性足够。零初始状态 $q_j(0)=0$ 亦合法。由标量 play 唯一性，
+
+$$
+P_{b_j}y=q_j=m_jP_{a_j}x+\sum_{i>j}w_iP_{a_i}x.
+$$
+
+最后对任何 $x\in\mathcal X$，以同首值分段线性 $x_n$ 一致逼近；由于固定初值的所有 play 一 Lipschitz、$\Phi$ Lipschitz，两个等式侧均一致收敛到对应原输入的表达。故恒等式对任意连续零首值路径成立，而无需其绝对连续。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+定义 $v_j=1/m_j-1/m_{j-1}$，设 $\Psi y=y/c+\sum_jv_j P_{b_j}y$。把第3题的表达代入。原始输入 $x$ 的系数恰为一，而 $P_{a_i}x$ 的系数为
+
+$$
+\frac{w_i}{c}+\sum_{j<i}v_jw_i+v_i m_i
+=\frac{w_i}{m_{i-1}}+
+\left(\frac1{m_i}-\frac1{m_{i-1}}\right)m_i=0.
+$$
+
+利用的是 $m_i-m_{i-1}=w_i$。所以 $\Psi\Phi=I$。为了证明反向，注意 $\Psi$ 的各累计斜率正是 $1/m_j>0$，它与原模型属于同一正累计斜率类。它的初次加载曲线由从零出发、在 $b_j$ 之后斜率 $1/m_j$ 的连续折线组成，故为原来的 $F^{-1}$；特别将每个 $b_j$ 变回 $a_j$。对 $\Psi$ 再应用同一个左逆构造，基准系数 $1/(1/c)=c$，相邻累计斜率的倒数差为 $m_j-m_{j-1}=w_j$，阈值为 $a_j$，所以其左逆恰是 $\Phi$，即 $\Phi\Psi=I$。
+
+固定阈值的 play 是一 Lipschitz，故 $\Psi$ 的 Lipschitz 常数至多 $1/c+\sum_j|v_j|$。若 $w_j\ge0$，所有 $m_j$ 非减，故 $v_j\le0$，且
+
+$$
+\sum_j|v_j|=-\sum_j v_j=\frac1c-\frac1{m_m}.
+$$
+
+于是逆常数至多 $2/c-1/m_m\le 2/c$。由于 $\Psi\Phi=I$，也可反推出原算子的下 Lipschitz 界，不仅是单调加载路径的逆曲线界。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+给定 $\Phi x=x+2P_1x-P_2x$，累计斜率 $1,3,2$ 正，加载曲线在 1、2 处转折，对应阈值 $F(1)=1,F(2)=1+3=4$，逆系数 $1/3-1=-2/3$ 与 $1/2-1/3=1/6$。
+
+输入按 $0\to4\to1\to3$，单调上升时对旧状态与输入减阈值取最大，下降时与输入加阈值取最小，故各端点的 play 状态为
+
+| 输入端点 | 0 | 4 | 1 | 3 |
+| --- | --- | --- | --- | --- |
+| $P_1x$ | 0 | 3 | 2 | 2 |
+| $P_2x$ | 0 | 2 | 2 | 2 |
+| $y=\Phi x$ | 0 | 8 | 3 | 5 |
+
+例如第一次下降至 1 时，阈值1状态为 $\min(3,1+1)=2$、阈值2为 $\min(2,1+2)=2$。各段内输出与输入同方向单调，故仍可用相同递推求 $P_1y$ 和 $P_4y$：
+
+| 输出端点 | 0 | 8 | 3 | 5 |
+| --- | --- | --- | --- | --- |
+| $P_1y$ | 0 | 7 | 4 | 4 |
+| $P_4y$ | 0 | 4 | 4 | 4 |
+
+于是逆输出在端点分别为 $0$、$8-14/3+4/6=4$、$3-8/3+4/6=1$、$5-8/3+4/6=3$。第4题的全路径逆证明确保各端点间也被准确恢复，不只是这个端点表正确。
+
+若只是用初次加载曲线逐点反变换，在 $y=3$ 处因 $1\le3\le4$，会得到 $F^{-1}(3)=1+(3-1)/3=5/3$，与实际输入 1 不同。原因是下降片段带有前一极值的内部状态，而单调初次加载曲线只对应尚未反转的状态。
+
+</div>
+
+## 第一百六十二章
+
+[返回本章](162_prandtl_ishlinskii_measure_play_inverse_stieltjes.md)
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+对于 $0\le s<t$，对任意阈值 $a$ 有 $0\le(t-a)_+-(s-a)_+\le t-s$。对非负测度 $\mu$ 积分并加上线性项，得到
+
+$$
+c(t-s)\le F(t)-F(s)\le(c+M)(t-s).
+$$
+
+于是 $F$ 连续严格递增、$F(0)=0$、$F(t)\ge ct$ 无界，故为双射，反函数满足 $1/(c+M)\le(G(v)-G(u))/(v-u)\le1/c$（$v>u\ge0$）。对 $F$ 求右差商，正部函数差商处在 $[0,1]$ 且当增量趋零时趋向 $1_{\{a\le t\}}$，由支配收敛得到 $F'_+(t)=c+\mu((0,t])$，其中 $t>A$ 后累计为 $M$。$t=0$ 时由于阈值在 $(0,A]$、没有零阈值原子，右导数为 $c$。
+
+给定 $s=F(t)$，令 $h>0$ 并趋零，$G(s+h)>t$ 且趋向 $t$。将反函数的差商写成
+
+$$
+\frac{G(s+h)-G(s)}h
+=\left(\frac{F(G(s+h))-F(t)}{G(s+h)-t}\right)^{-1}.
+$$
+
+由于分母中的差商下界为 $c>0$，可取倒数极限，得到 $G'_+(s)=1/F'_+(G(s))$。原导数随着 $t$ 非减，$G$ 递增，于是 $G'_+$ 非增，且从 $1/c$ 变至 $1/(c+M)$。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+令 $B=F(A)$，$g(s)=1/[c+\mu((0,G(s)])]$，由第1题它为 $G$ 的右导函数。累计测度右连续，$G$ 连续递增，所以 $g$ 右连续非增。$g(0)=1/c,g(B)=1/(c+M)$，在 $B$ 后常值。由右连续有界变差函数的 Stieltjes 测度构造，$\nu((u,v])=g(v)-g(u)$ 定义有限非正测度，支撑在 $(0,B]$，其总变差为
+
+$$
+|\nu|((0,B])=g(0)-g(B)=\frac1c-\frac1{c+M}.
+$$
+
+设原测度在 $a$ 处有原子质量 $\Delta>0$，令 $b=F(a)$、$m_-=c+\mu((0,a))$。由 $G(s)\uparrow a$ 当 $s\uparrow b$，左极限 $g(b-)=1/m_-$，右值 $g(b)=1/(m_-+\Delta)$。因此
+
+$$
+\nu(\{b\})=g(b)-g(b-)=\frac1{m_-+\Delta}-\frac1{m_-}
+=-\frac{\Delta}{m_-(m_-+\Delta)}.
+$$
+
+这与离散逆系数完全一致。$G$ Lipschitz 因而绝对连续，其导数几乎处处为 $g$。利用 $g(s)=1/c+\int_{(0,B]}1_{\{b\le s\}}d\nu(b)$，对 $s\in[0,t]$ 积分；交换积分合法，因为绝对值双重积分至多 $t|\nu|((0,B])$。于是
+
+$$
+G(t)=\int_0^t g(s)ds=\frac tc+\int_{(0,B]}(t-b)_+d\nu(b).
+$$
+
+这说明逆加载曲线具有相同的 PI 形式，但阈值权重已经变成非正测度。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+对网格每个区间 $I_j=(t_{j-1},t_j]$，将其质量放在 $t_j$，即 $\mu_n=\sum_j\mu(I_j)\delta_{t_j}$。共同初值为零，第159章阈值稳定性给 $\|P_a x-P_{t_j}x\|_\infty\le |a-t_j|\le h_n$ 当 $a\in I_j$。由三角不等式及非负测度，
+
+$$
+\|\Phi_\mu x-\Phi_nx\|_\infty
+\le\sum_j\int_{I_j}\|P_a x-P_{t_j}x\|_\infty d\mu(a)
+\le Mh_n.
+$$
+
+这个界不含 $\|x\|_\infty$，对任意路径统一成立。初次加载曲线中改用 $(t-a)_+$ 的阈值 Lipschitz 界，同样得 $|F(t)-F_n(t)|\le Mh_n$ 对所有非负 $t$ 成立。
+
+两个初次加载曲线的斜率均至少是 $c$，所以 $F_n$ 的下 Lipschitz 界应用于 $G_n(s)$ 和 $G(s)$ 得
+
+$$
+c|G_n(s)-G(s)|\le|F_n(G_n(s))-F_n(G(s))|
+=|F(G(s))-F_n(G(s))|\le Mh_n.
+$$
+
+因此反函数的统一误差至多 $Mh_n/c$。这里并不需要 $s$ 或原输入振幅限制在紧区间。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+每个有限正权 PI 的逆由第161章构造。其逆测度 $\nu_n$ 非正，总变差固定为 $1/c-1/(c+M)$，支撑统一位于 $[0,B_*]$，可取 $B_*=(c+M)A$。由 Riesz 表示、Banach–Alaoglu 及 $C([0,B_*])$ 的可分性，测度序列在弱星拓扑具有收敛子列，任意子列亦如此。设任一子列极限为 $\tilde\nu$，用测试函数 $(t-b)_+$，由第3题的 $G_n(t)\to G(t)$ 得
+
+$$
+G(t)=t/c+\int (t-b)_+d\tilde\nu(b).
+$$
+
+对积分求右导数（差商由总变差可积的常数一控制），得 $G'_+(t)-1/c=\tilde\nu([0,t])$。累计值唯一决定有限带符号测度，且第2题的 $\nu$ 也有这个表示，故 $\tilde\nu=\nu$；所有收敛子列同极限，结合相对紧性得 $\nu_n\to\nu$ 弱星。
+
+固定 $y$，阈值 Lipschitz 与时间连续性说明 $(b,t)\mapsto(P_by)(t)$ 联合连续，故 $\{b\mapsto(P_by)(t):0\le t\le T\}$ 是 $C([0,B_*])$ 中的紧集。对每个误差取有限统一范数网，网点的配对差因弱星收敛趋零，其他点靠总变差一致界控制与网点的差。因此测度配对在该紧集上一致收敛，即 $\|\Psi_n y-\Psi_\nu y\|_\infty\to0$。
+
+逆算子 Lipschitz 常数统一不超过 $L=2/c-1/(c+M)$；原算子 Lipschitz 常数统一不超过 $c+M$。利用有限模型的反向复合，分别有
+
+$$
+\begin{aligned}
+\|\Psi_\nu(\Phi_\mu x)-x\|_\infty
+&\le\|\Psi_\nu(\Phi_\mu x)-\Psi_n(\Phi_\mu x)\|_\infty+LMh_n,\\
+\|\Phi_\mu(\Psi_\nu y)-y\|_\infty
+&\le Mh_n+(c+M)\|\Psi_\nu y-\Psi_n y\|_\infty .
+\end{aligned}
+$$
+
+两边趋零，故双向复合均为恒等。进一步对任意 $y$，
+
+$$
+\|\Psi_n y-\Psi_\nu y\|_\infty
+=\|\Psi_n(\Phi_\mu\Psi_\nu y)-\Psi_n(\Phi_n\Psi_\nu y)\|_\infty
+\le LMh_n.
+$$
+
+这是对所有连续零首值输入统一的全路径量化误差，区别于仅对固定路径的逐点极限。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+若 $\mu(da)=m\,da$ 在 $(0,A]$ 上且 $m>0$，当 $t\le A$，积分 $\int_0^t m(t-a)da=mt^2/2$，故 $F(t)=ct+mt^2/2$；当 $t\ge A$，积分为 $mAt-mA^2/2$，所以 $F(t)=(c+mA)t-mA^2/2$。令 $B=F(A)=cA+mA^2/2$，解对应两段方程得到
+
+$$
+G(s)=
+\begin{cases}
+(\sqrt{c^2+2ms}-c)/m,&0\le s\le B,\\
+(s+mA^2/2)/(c+mA),&s\ge B .
+\end{cases}
+$$
+
+两段在 $B$ 处都等于 $A$；右导数为内部的 $(c^2+2ms)^{-1/2}$ 与外部的 $(c+mA)^{-1}$，亦在 $B$ 处连续。故连续逆密度无端点原子，且
+
+$$
+d\nu(s)=-m(c^2+2ms)^{-3/2}1_{(0,B)}(s)\,ds .
+$$
+
+其总变差由直接积分
+
+$$
+\int_0^B \frac{m\,ds}{(c^2+2ms)^{3/2}}
+=\frac1c-\frac1{\sqrt{c^2+2mB}}=\frac1c-\frac1{c+mA}.
+$$
+
+由第4题的全路径逆证明，逆算子为 $y/c-\int_0^B m(c^2+2ms)^{-3/2}P_sy\,ds$，Lipschitz 常数至多线性系数加密度总变差，即 $2/c-1/(c+mA)$，与一般公式代入 $M=mA$ 一致。这个公式适用于反转路径，不是只把初次加载逆曲线逐点用于 $y$。
+
+</div>
+
+
+## 第一百六十三章
+
+[返回本章](163_vector_play_stop_convex_yield_energy_stability.md)
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+令 $D(t)=r(t)-C$，设 $u=r-v,v\in C$。对任意 $z\in C$，$r-z\in D$，且 $(r-z)-u=v-z$。于是
+
+$$
+\begin{aligned}
+w\in N_D(u)
+&\Longleftrightarrow \langle w,v-z\rangle\le0\quad\forall z\in C\\
+&\Longleftrightarrow \langle-w,z-v\rangle\le0\quad\forall z\in C\\
+&\Longleftrightarrow -w\in N_C(v).
+\end{aligned}
+$$
+
+这给 $N_D(u)=-N_C(v)$。原扫掠过程要求 $u(t)\in D(t),-u'(t)\in N_D(u(t))$，因此等价于
+
+$$
+v=r-u\in C,\qquad r'-v'=u'\in N_C(v).
+$$
+
+对于绝对连续输入，因任一 $r(t)-z$ 可由同一个 $z$ 在另一个时刻产生对应点，有 $d_H(D(t),D(s))\le\|r(t)-r(s)\|\le\int_s^t\|r'\|$。这正是第157章的绝对连续型 Hausdorff 控制条件，且 $D(t)$ 非空闭凸，初值可行，满足其全部假设。因此存在唯一绝对连续扫掠解 $u$，速度满足 $\|u'\|\le\|r'\|$；再由 $v=r-u$ 得唯一绝对连续 stop 解。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+若 $u'\in N_C(v)$，则 $\langle u',z-v\rangle\le0$ 对所有 $z\in C$ 成立，故支持函数 $\sigma_C(u')\le\langle u',v\rangle$；又 $v\in C$，所以也有反向不等式，二者相等。由 $0\in C$ 且 $\sup_{z\in C}\|z\|\le M$，有 $0\le\sigma_C(w)\le M\|w\|$。同时 $r'=v'+u'$，故
+
+$$
+\langle v,r'\rangle=\langle v,v'\rangle+\sigma_C(u')
+=\frac12\frac d{dt}\|v\|^2+\sigma_C(u').
+$$
+
+积分得到
+
+$$
+\int_0^T\langle v,r'\rangle dt
+=\frac12[\|v(T)\|^2-\|v(0)\|^2]+\int_0^T\sigma_C(u')dt.
+$$
+
+积分均有限，因为 $v$ 有界、速度可积且支持函数连续有线性上界。若 $C=a\overline B$，由 Cauchy–Schwarz $\sigma_C(w)\le a\|w\|$，取 $z=aw/\|w\|$ 达到（$w=0$ 时值为零），故耗散项是 $a\int\|u'\|=a\operatorname{Var}u$。闭循环若 $v(T)=v(0)$，则储能变化为零，功等于非负耗散；事实上只需 $\|v(T)\|=\|v(0)\|$ 就可消去该储能项。仅有 $r(T)=r(0)$ 并不保证 $v(T)$ 与 $v(0)$ 范数相等或状态相等，因此不能无条件视为闭合的内状态循环。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+两条输入在同一屈服集上分别满足 $u'\in N_C(v)$、$\tilde u'\in N_C(\tilde v)$。利用法锥单调性，$\langle v-\tilde v,u'-\tilde u'\rangle\ge0$。因为 $v'-\tilde v'=r'-\tilde r'-(u'-\tilde u')$，得
+
+$$
+\frac12\frac d{dt}\|v-\tilde v\|^2
+\le\langle v-\tilde v,r'-\tilde r'\rangle
+\le\|v-\tilde v\|\,\|r'-\tilde r'\|.
+$$
+
+为合法得到范数而非平方范数的界，令 $d_\varepsilon=\sqrt{\|v-\tilde v\|^2+\varepsilon^2}$。绝对连续链式法则给
+
+$$
+d_\varepsilon'
+=\frac{\langle v-\tilde v,v'-\tilde v'\rangle}{d_\varepsilon}
+\le\frac{\|v-\tilde v\|}{d_\varepsilon}\|r'-\tilde r'\|
+\le\|r'-\tilde r'\|.
+$$
+
+这避免距离为零时除零。积分并令 $\varepsilon\downarrow0$ 得
+$\|v(t)-\tilde v(t)\|\le\|v(0)-\tilde v(0)\|+\int_0^t\|r'-\tilde r'\|$。相同输入时右端仅是初始差，故 stop 距离非增（对任意起点时间应用同理）；相同输入下 play 距离与其相等，因为 $u-\tilde u=-(v-\tilde v)$。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+令 $d=u-\tilde u=(r-\tilde r)-(v-\tilde v)$。法锥单调性给 $\langle v-\tilde v,u'-\tilde u'\rangle\ge0$，因此
+
+$$
+\begin{aligned}
+\frac12(\|d\|^2)'
+&=\langle r-\tilde r,u'-\tilde u'\rangle-
+\langle v-\tilde v,u'-\tilde u'\rangle\\
+&\le \|r-\tilde r\|_\infty(\|u'\|+\|\tilde u'\|).
+\end{aligned}
+$$
+
+由第1题的速度控制，$\int_0^T\|u'\|\le\operatorname{Var}r$，另一项同理。积分到任意时刻 $t$ 再取上确界得到
+
+$$
+\|u-\tilde u\|_\infty^2\le
+\|u_0-\tilde u_0\|^2+2\|r-\tilde r\|_\infty
+(\operatorname{Var}r+\operatorname{Var}\tilde r).
+$$
+
+对 stop，直接由三角不等式
+
+$$
+\|v-\tilde v\|_\infty\le\|r-\tilde r\|_\infty+
+\sqrt{\|u_0-\tilde u_0\|^2+2\|r-\tilde r\|_\infty(\operatorname{Var}r+\operatorname{Var}\tilde r)}.
+$$
+
+若初值相同，且总变差分别有共同上界 $V$，play 的统一扰动界为 $2\sqrt{V\|r-\tilde r\|_\infty}$，stop 再多输入的统一误差。该估计不是对所有连续路径的一 Lipschitz 结论，因为它明确依赖共同变差控制。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+对连续 BV 输入 $r$ 选择最大网格长度趋零的分段线性 $r_n$，由一致连续性得 $r_n\to r$ 一致；它们的变差是各网格端点增量和，至多 $\operatorname{Var}r$，且首值相同。取相同可行初值，由第4题，
+
+$$
+\|u_n-u_m\|_\infty^2\le4\operatorname{Var}r\,\|r_n-r_m\|_\infty\to0.
+$$
+
+故 $u_n$ 一致趋向连续函数 $u$。$v=r-u$ 为连续，且 $v(t)\in C$ 由 $v_n(t)\in C$ 和闭性保持。对 $u$ 任取有限分割，每个增量和是对应 $u_n$ 的增量和的极限，而后者不超过 $\operatorname{Var}r_n\le\operatorname{Var}r$，所以取上确界得 $\operatorname{Var}u\le\operatorname{Var}r$。由三角不等式 $\operatorname{Var}v\le2\operatorname{Var}r$。
+
+若用另一列首值相同、变差有共同上界的绝对连续输入近似 $r$，比较两列输入并使用第4题，得到对应解差的统一范数趋零，因此延拓与近似选取无关。对已经绝对连续的输入，比对近似解与唯一原解可确认一致。
+
+令 $\ell(t)=\operatorname{Var}_{[0,t]}r$。连续 BV 路径的变差函数连续非减；若两个时刻的 $\ell$ 相等，则它们之间变差为零，所以 $r$ 相同。这使得 $\bar r(\ell(t))=r(t)$ 良定义，且 $\|\bar r(s')-\bar r(s)\|\le|s'-s|$，故 $\bar r$ 为一 Lipschitz 路径。零总变差时状态固定；非零时对变差时间上的输入 $\bar r$ 取原 AC 解 $\bar u$，再用保持端点、非减分段线性 $\ell_n$ 一致近似 $\ell$。$r_n^*=\bar r\circ\ell_n$ 为 AC 且总变差至多 $\ell(T)$，一致趋于 $r$；根据第157章速率无关性，其解为 $\bar u\circ\ell_n$。由上述延拓唯一性，极限即 $u=\bar u\circ\ell$，显示状态依赖输入路径的几何顺序，而不是物理时间的速度。此结果不要求在 BV 物理时间变量下逐点定义导数。
+
+</div>
+
+## 第一百六十四章
+
+[返回本章](164_vector_ball_play_straight_loading_threshold_failure.md)
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+若 $\|v\|<a$ 且 $w\in N_C(v)$，球内在任意方向都能作足够小的正负扰动，故 $\langle w,z-v\rangle\le0$ 迫使 $w=0$。若 $\|v\|=a$ 且 $w\ne0$，正常性要求 $\langle w,v\rangle$ 是 $w$ 在线性函数 $\langle w,z\rangle$ 关于球的最大值 $a\|w\|$，由 Cauchy–Schwarz 等号条件，$v=a w/\|w\|$，即 $w=\lambda v,\lambda>0$；反向也成立，加上 $w=0$ 得边界法锥 $\{\lambda v:\lambda\ge0\}$。
+
+由向量 play–stop 表述 $u'=r'-v'\in N_C(v)$。内部有 $u'=0,v'=r'$，即固定 play。边界若轨道保持 $\|v\|=a$，则 $u'=\lambda v$，$v'=r'-\lambda v$，对平方范数求导得 $0=\langle v,v'\rangle=\langle v,r'\rangle-\lambda a^2$，故 $\lambda=\langle v,r'\rangle/a^2$，而保持法锥合法必须 $\lambda\ge0$。于是这段轨道满足
+
+$$
+v'=r'-a^{-2}\langle v,r'\rangle v .
+$$
+
+若接触点处 $\langle v,r'\rangle<0$，公式会产生负系数，说明不能这样保持边界；需要考虑进入球内的弹性运动。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+对单位方向 $e$ 的直线输入 $r=r_0+t e$，令初始 stop 为 $v_0=\zeta_0 e+w_0$ 且 $w_0\perp e$。若 $u$ 暂时不动，则 $v=v_0+t e$，其可行条件为 $(\zeta_0+t)^2+\|w_0\|^2\le a^2$，等价于
+
+$$
+-\sqrt{a^2-\|w_0\|^2}\le \zeta_0+t\le \sqrt{a^2-\|w_0\|^2}.
+$$
+
+由于初值可行且 $t$ 非减，从零到 $t_*=-\zeta_0+\sqrt{a^2-\|w_0\|^2}$ 可行，$t_*\ge0$。在整个弹性段 $u'=0\in N_C(v)$，因此为合法解，直到正向边界点 $v_*=\sqrt{a^2-\|w_0\|^2}\,e+w_0$。
+
+若初值在边界且 $\zeta_0>0$，则 $\sqrt{a^2-\|w_0\|^2}=\zeta_0$，$t_*=0$，朝外加载直接进入边界阶段；若 $\zeta_0=0$（切向加载），同样 $t_*=0$；若 $\zeta_0<0$（朝内加载），则平方根为 $-\zeta_0$，故 $t_*=-2\zeta_0>0$，可先弹性穿过球，再到达另一侧。初值严格在内部时 $t_*>0$。这样完整区分了初始边界的三个运动方向。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+令 $\tau=t-t_*$。第2题给 $v_*=az_* e+w_0$，$z_*=\sqrt{a^2-\|w_0\|^2}/a\in[0,1]$。令 $v=a(ze+w)$，$w\perp e$，由第1题的边界方程 $v'=e-(z/a)v$，得到
+
+$$
+z'=(1-z^2)/a,\qquad w'=-(z/a)w.
+$$
+
+若 $z_*=1$，取 $v=ae$ 常量即可。若 $z_*<1$，取 $c=\operatorname{arctanh}(z_*),\widehat w=w_0/\|w_0\|$。解第一式得到 $z=\tanh(\tau/a+c)$，并观察 $\frac d{dt}\log\operatorname{sech}(\tau/a+c)=-z/a$，得 $w=\operatorname{sech}(\tau/a+c)\widehat w$。初始 $z(0)=z_*,w(0)=w_0/a$，两项符合 $z^2+\|w\|^2=1$，所以轨道保持边界。
+
+再令 $u=r-v$，就有 $u'=(z/a)v$，因为 $z\ge0$，满足 $u'\in N_C(v)$，与弹性解在撞击时刻连续拼接。由上一章唯一性，它即为真实球形 play–stop 状态。边界阶段的功是 $\int\langle v,e\rangle=a\int_0^\tau\tanh(s/a+c)ds$，等于
+
+$$
+a^2\log\frac{\cosh(\tau/a+c)}{\cosh c}.
+$$
+
+而 $\|u'\|=(z/a)\|v\|=z$，故耗散 $a\int\|u'\|$ 与功相同，储能恒定。$z_*=1$ 时 $v=ae,u'=e$，两者均为 $a\tau$。弹性阶段 $u'=0$，所以其耗散为零，功仅为 stop 储能变化。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+令 $e_1,e_2$ 为二维正交单位向量，$r(t)=t e_1$。取初值 $u_b(0)=-b e_2$、外层状态 $z(0)=-(a+b)e_2$，直接大半径状态初值同为 $-(a+b)e_2$。初始内层 stop 长度 $b$、外层初始差长度 $a$、直接大半径 stop 长度 $a+b$，均合法。由于两个直接输入初始均横向饱和，第3题取 $c=0,t_*=0$ 得
+
+$$
+v_b(t)=b[\tanh(t/b)e_1+\operatorname{sech}(t/b)e_2],\qquad
+v_{a+b}(t)=(a+b)[\tanh(t/(a+b))e_1+\operatorname{sech}(t/(a+b))e_2].
+$$
+
+对 $t>0$，两个单位方向的 $e_1$ 分量严格不同，故内积严格小于 $b(a+b)$。若外层 play 恰等于直接大半径 play，则其 stop 差应为 $u_b-u_{a+b}=v_{a+b}-v_b$，长度平方却为
+
+$$
+(a+b)^2+b^2-2\langle v_{a+b},v_b\rangle>a^2.
+$$
+
+这违反外层半径 $a$ 的可行性，故阈值相加等式不成立，哪怕初值相容。
+
+为从零记忆开始，先输入从零沿 $e_2$ 增大到 $H e_2$，其中 $H>a+b$。在这一直线段，球形包含式与标量沿直线候选一致，由唯一性及标量单调公式，内层 play 终值为 $(H-b)e_2$，外层及直接大半径 play 都为 $(H-a-b)e_2$。随后以相对时间 $t$ 继续输入 $H e_2+t e_1$，此时内层和直接 stop 初值分别为 $b e_2,(a+b)e_2$，所以刚才的轨道与严格距离矛盾原样出现。因此即使全体零初值并经合法预加载，也会破坏标量的阈值相加公式。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+设输入始终位于仿射直线 $L=x_0+\mathbb R e$（$\|e\|=1$），初始 play 状态也在该直线，写 $r=x_0+\rho e,u_0=x_0+\eta_0e$。$\|r(0)-u_0\|\le a$ 等价于 $|\rho(0)-\eta_0|\le a$。取标量 play 输出 $\eta=P_a[\rho;\eta_0]$ 并令 $u=x_0+\eta e$，则 $v=(\rho-\eta)e$ 属于球。在 $|\rho-\eta|<a$ 时，标量条件给 $\eta'=0$，故 $u'=0$ 满足球内法锥；若 $\eta'>0$，$\rho-\eta=a$，所以 $v=ae$ 且 $u'=\eta'e$ 为 $v$ 的非负倍；若 $\eta'<0$，$v=-ae$，同理 $u'$ 仍为 $v$ 的非负倍。导数为零时亦合法。因此该标量候选满足整个球形向量包含式及正确初值；由唯一性它就是球形 play，方向始终不逸出该直线。
+
+若内、外及直接 play 都在该直线上具有相容初值，限制后就是第159章的标量复合，故阈值可相加。但是第4题中的输入在预加载后转向正交方向，不满足固定直线条件。不同半径的 stop 方向不仅长度不同，还出现方向差，使两层差超过小半径。故单直线退化不能推广为多方向路径的阈值相加证明。
+
+</div>
+
+
+## 第一百六十五章
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+对 $v\in a\overline B$，若 $\|v\|<a$，法锥只能含零向量，因为任意方向都可以做小幅可行扰动。若 $\|v\|=a$，$u'\in N_C(v)$ 意味着 $v$ 最大化 $\langle u',z\rangle$ 于球上；当 $u'\ne0$，球上该线性函数的唯一极大点为 $a u'/\|u'\|$，故 $u'=(\|u'\|/a)v$。取 $\lambda=\|u'\|/a\ge0$，包括 $u'=0$ 的情况，即可把状态方程写成 $v'=r'-\lambda v$。设 $r(t)=R Q(t)e_1$，$Q'=QJ$，则 $r'=RQ e_2$。以 $w=Q(-t)v$ 求导，
+
+$$
+w'= -JQ(-t)v + Q(-t)v'
+= -Jw+R e_2-\lambda w.
+$$
+
+由于正交旋转保持长度，$\|w\|\le a$，若 $\lambda>0$ 则 $w$ 在半径 $a$ 的边界上。反向若上述旋转坐标方程满足这些约束，则取 $v=Qw$、$u=r-v$，有 $u'=\lambda v\in N_C(v)$，所以与真实状态方程等价。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+常旋转坐标满足 $(\lambda I+J)w=R e_2$、$\|w\|=a$，因 $J^\mathsf T=-J$、$J^2=-I$，两侧范数平方给 $(1+\lambda^2)a^2=R^2$。超临界 $R>a$ 时唯一合法非负 $\lambda$ 为 $\lambda_p=\sqrt{(R/a)^2-1}>0$。逆矩阵 $(\lambda_p I+J)^{-1}=(\lambda_p I-J)/(1+\lambda_p^2)$，故
+
+$$
+w_p=\frac{R}{1+\lambda_p^2}(\lambda_p e_2+e_1)
+=\frac{a^2}{R}(e_1+\lambda_p e_2).
+$$
+
+它长度恰为 $a$。令 $v_p=Q(t)w_p,u_p=r-v_p$，则 $u'_p=Q(t)(R e_2-Jw_p)=\lambda_p v_p$，正倍数合法边界法锥，故由第163章解唯一性确为真实响应。其相对径向角为 $\arctan\lambda_p$（$w_p$ 两分量正）；play 向量 $Q(t)(R e_1-w_p)$ 长度平方为 $R^2+a^2-2R(a^2/R)=R^2-a^2$，所以 play 圆周半径是 $\sqrt{R^2-a^2}$。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+对任意合法解 $(u,v)$，因输入相同，$v'-v_p'=-(u'-u_p')$，且法锥不等式 $\langle u',v_p-v\rangle\le0$。故
+
+$$
+\frac12\frac d{dt}\|v-v_p\|^2
+\le\lambda_p\langle v-v_p,v_p\rangle
+=-\lambda_p(a^2-\langle v,v_p\rangle).
+$$
+
+再由 $\|v\|\le a=\|v_p\|$，有 $a^2-\langle v,v_p\rangle=(\|v-v_p\|^2+a^2-\|v\|^2)/2\ge\|v-v_p\|^2/2$，所以平方距离满足 $D'\le-\lambda_p D$。乘 $e^{\lambda_p t}$ 并积分，得到
+$\|v(t)-v_p(t)\|\le e^{-\lambda_p t/2}\|v(0)-v_p(0)\|$。play 差的范数相同，因 $u-u_p=-(v-v_p)$。此证未要求任意解在边界，只需它始终在球内。若另有周期解，其在 $2\pi k$ 的初差不变，但右侧随 $k\to\infty$ 趋零，故初差为零；由初值唯一性即同一解。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+沿周期解 $r'=RQe_2,v_p=Qw_p$，正交变换保持内积，故 $\langle v_p,r'\rangle=R\langle w_p,e_2\rangle=a^2\lambda_p$ 与转角无关。直接积分一圈得
+
+$$
+W=2\pi a^2\lambda_p=2\pi a\sqrt{R^2-a^2}.
+$$
+
+另由第2题 play 圆周半径 $\sqrt{R^2-a^2}$，所以一圈变差等于周长 $2\pi\sqrt{R^2-a^2}$。球的支持函数为 $a\|\cdot\|$，第163章精确功等式中 stop 储能一圈差为零，耗散为 $a$ 乘这个变差，亦得同一 $W$。若 $R=a+\delta$、$\delta>0$ 趋零，则
+$\sqrt{R^2-a^2}=\sqrt{2a\delta+\delta^2}\sim\sqrt{2a\delta}$，故 $W\sim2\pi a\sqrt{2a\delta}$。指数系数 $\lambda_p/2=\sqrt{2a\delta+\delta^2}/(2a)\to0$，临界时不能拿固定正超临界指数率作统一保证。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+在平面里 $\sup_t\|r(t)-c\|=R+\|c\|$：三角不等式给上界，取与 $c$ 反向的圆周点达到，若 $c=0$ 或 $R=0$ 同样成立。所以 $u_c=c$、$v_c=r-c$ 合法当且仅当 $\|c\|\le a-R$，因 $u_c'=0$ 必满足法锥包含式，且周期。
+
+若 $R\le a$，选 $c=0$ 作为这样的参考。对任何周期 play $u$，由 $\|r\|\le a$，当 $u'\ne0$ 时 $u'=\|u'\|v/a,\|v\|=a$，故
+$\langle v-r,u'\rangle\ge\|u'\|\|v-r\|^2/(2a)$。当 $u'=0$ 时同样成立。用 $v-r=-u$，得到 $\frac12(\|u\|^2)'\le-\|u'\|\|u\|^2/(2a)$。周期积分左端为零，故右端非负损失积分为零，于是 $u'=0$ 几乎处处于 $u\ne0$ 的集合。在 $u=0$ 集合上的可微非孤立点，各坐标由零点序列得到导数零；孤立点至多可数且绝对连续函数几乎处处可微，故该集合上导数也几乎处处为零。由绝对连续性 $u$ 为常数，之前的可行性给 $\|u\|\le a-R$。因此当 $R<a$ 时周期解一般非唯一，而 $R=a$ 时唯一常零 play；均无塑性耗散，与超临界唯一持续旋转的响应不同。
+
+</div>
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+由第163章对同一输入的初值稳定性，
+
+$$
+\|\mathcal P(v_0)-\mathcal P(\widetilde v_0)\|
+=\|v(T;v_0)-v(T;\widetilde v_0)\|
+\le\|v_0-\widetilde v_0\|.
+$$
+
+所以 $\mathcal P$ 连续，并因状态约束映射球 $C$ 到自身。在有限维球紧凸，使用 Brouwer 定理得固定点 $v_p^0$。令从该点出发的唯一解为 $v_p$，则 $v_p(T)=v_p(0)$。由于 $r(t+T)=r(t)$ 且两条路径 $t\mapsto v_p(t+T)$、$v_p(t)$ 满足同一包含式与同初值，唯一性推出二者相等。于是 $u_p=r-v_p$ 亦周期存在。反之周期解显然给固定点。有限维用于紧球上的 Brouwer 不动点定理，也将在后面的子列抽取证明中用到；这里没有直接主张无限维球具有这些相同的紧性性质。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+若 $u'\ne0$ 则 $\|v\|=a$、$u'=(\|u'\|/a)v$，从而
+
+$$
+\langle v-\widetilde v,u'\rangle
+=\frac{\|u'\|}{2a}
+\left(\|v-\widetilde v\|^2+a^2-\|\widetilde v\|^2\right)
+\ge\frac{\|u'\|}{2a}\|v-\widetilde v\|^2.
+$$
+
+若 $u'=0$ 则两边为零。同理
+$\langle\widetilde v-v,\widetilde u'\rangle\ge\|\widetilde u'\|\|v-\widetilde v\|^2/(2a)$。相加，由同输入 $v'-\widetilde v'=-(u'-\widetilde u')$，平方距离 $D(t)$ 满足 $D'(t)\le-(\|u'\|+\|\widetilde u'\|)D(t)/a$。因各导数可积、$D$ 绝对连续，乘积分因子 $\exp(a^{-1}\int_0^t(\|u'\|+\|\widetilde u'\|))$ 得非增函数。因此
+
+$$
+\|v(t)-\widetilde v(t)\|
+\le\|v_0-\widetilde v_0\|
+\exp[-(\operatorname{Var}_{[0,t]}u+\operatorname{Var}_{[0,t]}\widetilde u)/(2a)].
+$$
+
+证明在距离为零时也有效，因为未除以距离。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+假设 $D_*=\varnothing$。第1题存在周期解 $v_p,u_p$，且 $L_p=\operatorname{Var}_{[0,T]}u_p>0$，否则绝对连续 $u_p$ 为常数 $c$，状态约束将给 $c\in D_*$。第2题比较任意初始解和它，仅保留周期解的累计变差，得在 $kT$ 时差至多 $e^{-kL_p/(2a)}\|v_0-v_p(0)\|$。若另一周期解存在，其差每圈重复，但界趋零，故初差零，唯一性得同解。对于圈内 $\tau\in[0,T]$，应用同输入非扩张性，得到整个第 $k$ 圈上的最大差同样不超过上述界。play 差也相同。
+
+令 $\rho=\inf_c\sup_t\|r(t)-c\|$。后者关于 $c$ 为连续、且随 $\|c\|$ 趋无穷的函数，在有限维达到极小值，故 $D_*=\varnothing$ 等价于 $\rho>a$。因 $u_p(t)$ 周期，$\|u_p(t)-u_p(0)\|$ 不超过沿本周期从初值至时刻 $t$ 前向及反向两段路径长度的较小者，至多 $L_p/2$。对任意 $t$，
+
+$$
+\|r(t)-u_p(0)\|\le\|v_p(t)\|+\|u_p(t)-u_p(0)\|
+\le a+L_p/2.
+$$
+
+因此 $\rho\le a+L_p/2$，即 $L_p\ge2(\rho-a)$。代入指数界即得到仅从轨迹包围球半径可确定的逐圈因子上界 $e^{-k(\rho-a)/a}$。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+取 $c\in D_*$，$u_c=c,v_c=r-c$ 是合法参考解，且 $\mathcal P$ 固定初值 $z=r(0)-c$。由加强距离控制，
+
+$$
+\frac12(\|u-c\|^2)'\le-\|u'\|\|u-c\|^2/(2a).
+$$
+
+若 $u$ 周期，则一圈积分左端为零，故 $\|u'\|\|u-c\|^2=0$ 几乎处处；在 $u\ne c$ 时 $u'=0$，在 $u=c$ 时由绝对连续函数的零集合导数性质同样为零。所以 $u$ 必为常数，再由约束知该值属于 $D_*$。反向各 $c\in D_*$ 都给弹性周期解。
+
+对任意初始 $v_0$，写 $v_k=\mathcal P^kv_0$。其到任意固定点的距离非增。选择上述固定点 $z$，因球紧取 $v_{k_j}\to\bar v$；连续性给 $v_{k_j+1}\to\mathcal P(\bar v)$。由于两个子列到 $z$ 的距离都趋于原距离单调序列的同一极限，$\|\bar v-z\|=\|\mathcal P(\bar v)-z\|$。从初值 $\bar v$ 出发，与参考比较并在一圈上积分上述微分不等式，左端正为零，于是与周期情形相同的论证给该轨道在整圈的 play 为常数。因输入周期，stop 圈首圈末相同，即 $\bar v$ 自身为固定点。此后以 $\bar v$ 为参考，$\|v_k-\bar v\|$ 非增，且子列趋零，所以整列趋零。以常数 $\bar c=r(0)-\bar v$ 的周期解比较，圈内非扩张保证
+
+$$
+\sup_{0\le\tau\le T}\|u(kT+\tau)-\bar c\|\le\|v_k-\bar v\|\to0 .
+$$
+
+因此从任意初值逐圈趋于某个弹性周期解；无需也没有证明它必为初始状态到交集的度量投影。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+每一圈的输入导数是 $r'(\tau)$ 的周期平移。对任一目标周期解 $v_*$，定义 $W_*=\int_0^T\langle v_*,r'\rangle$，由 Cauchy–Schwarz 和积分，
+
+$$
+|W_k-W_*|\le\operatorname{Var}_{[0,T]}r\,
+\sup_{0\le\tau\le T}\|v(kT+\tau)-v_*(\tau)\|.
+$$
+
+当交集为空，取第3题唯一周期解，右端指数趋零。第163章精确功等式中的储能差在周期上为零，故 $W_*=a\operatorname{Var}u_p=aL_p\ge2a(\rho-a)>0$。因而实际逐圈功趋于该正耗散。若交集非空，第4题的目标为 $v_*(\tau)=r(\tau)-\bar c$，其功为
+$\frac12(\|r(T)-\bar c\|^2-\|r(0)-\bar c\|^2)=0$，上述估计右端也趋零。且圈首状态 $v_k$ 收敛，所以实际每圈储能差 $\frac12(\|v_{k+1}\|^2-\|v_k\|^2)\to0$。利用精确等式
+$W_k=\frac12(\|v_{k+1}\|^2-\|v_k\|^2)+a\operatorname{Var}_{[kT,(k+1)T]}u$，得到每圈 play 的实际变差趋零。这不仅给圈首极限，也给持续运动的耗散消失。
+
+</div>
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+在内部时刻 $t$ 处，法锥元素 $n$ 对所有 $w(t+h)\in C$ 满足 $\langle n,w(t+h)-w(t)\rangle\le0$。正的 $h$ 除法并取极限给 $\langle n,w'\rangle\le0$，负的 $h$ 除法得到 $\langle n,w'\rangle\ge0$，于是为零。对于同输入的两条解，法锥分别给 $\langle u',v-\widetilde v\rangle\ge0$、$\langle\widetilde u',\widetilde v-v\rangle\ge0$，而
+
+$$
+\frac12(\|v-\widetilde v\|^2)'=
+-\langle u',v-\widetilde v\rangle
+-\langle\widetilde u',\widetilde v-v\rangle.
+$$
+
+若端点距离相同，则距离全段恒定，导数几乎处处为零，两个非负量都为零。于是对任意 $z\in C$，$\langle u',z-\widetilde v\rangle=\langle u',z-v\rangle\le0$，即 $u'\in N_C(\widetilde v)$；同理 $\widetilde u'\in N_C(v)$。切向正交事实对两个路径和两个法锥元素同时成立，给 $\langle u'-\widetilde u',v'-\widetilde v'\rangle=0$。而 $v'-\widetilde v'=-(u'-\widetilde u')$，所以 $u'=\widetilde u'$ 几乎处处。绝对连续性再给 $v-\widetilde v$ 为常向量。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+非扩张性使 $\mathcal P$ 连续；由有限维紧凸集上的 Brouwer 定理存在不动点 $z$。对任意 $x$，有 $\|\mathcal P x-z\|\le\|x-z\|$。若相等，则以 $x,z$ 为初值的 stop 轨道在一圈中保持距离不变，解答1给常偏移，因此
+
+$$
+\mathcal P x-z=\mathcal P x-\mathcal P z=x-z,
+$$
+
+即 $\mathcal P x=x$。故任何非固定点到任一固定点距离严格下降。该性质只比较固定点距离，并不要求不同初值之间每圈距离都按统一系数 $q<1$ 缩小。Banach 收缩会排除多个不动点，但本问题的矩形反例保留整段不动点，故后者不是所需条件。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+取任一 $z\in\operatorname{Fix}\mathcal P$。非扩张性给 $\|x_{k+1}-z\|\le\|x_k-z\|$，故该距离有极限 $\ell$。有限维紧性用于从 $x_k\in C$ 提取强收敛子列 $x_{k_j}\to x_\infty$；连续性给 $x_{k_j+1}\to\mathcal P x_\infty$。取极限得 $\|\mathcal P x_\infty-z\|=\|x_\infty-z\|=\ell$，解答2给 $x_\infty=\mathcal P x_\infty$。现在改用 $x_\infty$ 为参考，则 $\|x_k-x_\infty\|$ 非增，且沿 $k_j$ 趋于零，故全序列趋零。时间平移后同一圈的输入相同，所以
+
+$$
+\sup_{t\in[0,T]}\|v(kT+t;x_0)-v(t;x_\infty)\|
+\le\|x_k-x_\infty\|\to0.
+$$
+
+由于 $u=r-v$ 且输入周期，play 轨道也整圈一致收敛。一般无限维有界闭集未必强紧，不能用这一步直接得出同样结论。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+任意两周期初值的首尾距离相同，由等距刚性有 $v_q=v_p+c$，$u_q=u_p-c$；可行性给 $c\in C-v_p(t)$ 对所有 $t$，零配对给 $\langle u_p',c\rangle=0$ 几乎处处。反过来，若这两个条件成立，则对任意 $z\in C$，
+
+$$
+\langle u_p',z-v_p-c\rangle=\langle u_p',z-v_p\rangle\le0.
+$$
+
+所以移位后的轨道仍满足包含式且周期，故由唯一性就是新的初值解。可行偏移为闭凸集的任意交；第二个条件定义线性子空间，且闭：若 $c_j\to c$，取所有条件成立的共同满测集（可数交），点态内积连续性给极限条件。这个交包含零且受 $C-v_p(0)$ 有界性控制。若弹性交集含 $b$，存在周期解 $u\equiv b$；其他周期解与它速度一致，因而也恒定，反向则由可行性知其常值在交集中。最后所有周期解的共同速度给相同的 $W_p=\int_0^T\sigma_C(u_p')dt$。对任意初值，第3节所得极限周期解为 $v_\infty$，每圈功与其功差不超过 $\sup_{t\in[0,T]}\|v(kT+t)-v_\infty(t)\|\int_0^T\|r'\|dt$，故趋零。这说明长期功不依赖初值。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+矩形法锥解逐坐标独立。第一坐标在上升半圈为 $\min(a,q+w)$，由于 $q+L>a$，末端到 $a$；在下降半圈为 $\max(-a,a+w-L)$，由于 $a-L<-a$，末端到 $-a$。第二输入坐标为零，常值 stop $z$、常值 play $-z$ 满足关系且由唯一性是唯一解。故 $\mathcal P(q,z)=(-a,z)$，固定点恰是 $\{-a\}\times[-b,b]$。在周期初值 $(-a,z)$，上升中的 stop 从 $-a$ 移到 $a$ 后，余下输入变化 $L-2a$ 全进入 play；下降中 play 的净变化为 $-(L-2a)$。每圈总变差为 $2(L-2a)$，而支持函数为 $\sigma_C(n)=a|n_1|+b|n_2|$，所以周期功为 $2a(L-2a)$。弹性交集为空，因为在第一坐标，一个固定常数不能同时使 $0$ 和 $L$ 的输入残差处于 $[-a,a]$。可是周期不动点不唯一。反驳的是把球形“空交集蕴含唯一塑性吸引子”直接推广到所有凸集的说法。
+
+</div>
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+对固定 $s>0$，满足 $v,w\in C$、$\|v-w\|\ge s$ 的二元组构成非空紧集。中点运算连续，故像紧；严格凸性使其包含于 $C$ 的内部，因而到闭补集 $\mathbb R^d\setminus\operatorname{int} C$ 的距离具有正最小值。以该最小值的一半为半径，所有中点闭球都包含于 $C$，所以 $\delta_C(s)>0$。若 $n\ne0$，根据内缩量定义及半径可行集闭性，
+
+$$
+\frac{v+w}{2}+\delta_C(\|v-w\|)n/\|n\|\in C .
+$$
+
+对这个点用 $n\in N_C(v)$，得到 $-\langle n,v-w\rangle/2+\delta_C(\|v-w\|)\|n\|\le0$，即加强法锥不等式。$n=0$ 或 $v=w$ 时不等式也成立。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+分别把加强不等式用于两个配对 $(v,\widetilde v,u')$ 和 $(\widetilde v,v,\widetilde u')$，再与距离平方导数恒等式相加，得
+
+$$
+(d^2)'=-2\langle u',v-\widetilde v\rangle
+-2\langle\widetilde u',\widetilde v-v\rangle
+\le-4\delta_C(d)(\|u'\|+\|\widetilde u'\|).
+$$
+
+第167章给周期解存在。若弹性交集为空，任一周期 play 都非恒定，因此其绝对连续路径长度 $L_p>0$。若两周期解不同，则 $d$ 非增又首尾相等，故 $d\equiv d_0>0$；积分一圈得 $0\le-4\delta_C(d_0)L_p<0$，矛盾。于是周期解唯一，第167章的一般收敛结论给所有初值吸引。另一方面如果弹性交集非空，则每个交集元素对应一条合法弹性周期解。例如恒为零的输入和单位闭球给交集为单位闭球，严格凸但有无穷多常 play 周期解。故严格凸性加空交集才保证塑性唯一。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+因为 $D(t)=r(t)-C$，$|\operatorname{dist}(a,D(t))-\operatorname{dist}(b,D(s))|\le\|a-b\|+\|r(t)-r(s)\|$。故最大距离关于 $t$ 取到，关于 $a$ 为连续函数，最小值在紧集 $D(0)$ 内取到。若交集中存在 $a$ 则最大距离为零；若最小值为零，达到最小的 $a$ 到闭集 $D(t)$ 距离对每个 $t$ 为零，所以在交集中，证明等价性。对周期 play 轨道，从起点走到 $t$ 及从 $t$ 走回终点的位移均等于 $\|u_p(t)-u_p(0)\|$，故它不超过两段长度较小者，至多 $L_p/2$。而 $\operatorname{dist}(u_p(0),D(t))$ 不超过该位移，取最大、再利用最小值定义得到 $\Delta\le L_p/2$。若 $a_0\overline B\subset C$，取向量 $a_0 n/\|n\|$（$n=0$ 单独处理）便给 $\sigma_C(n)\ge a_0\|n\|$。周期能量式得到 $W_p\ge a_0L_p\ge2a_0\Delta$。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+置 $h=d^2$，则 $h'\le-4\beta\|u_p'\|h^{p/2}$，其中 $h$ 绝对连续且非增。若 $p=2$，令积分因子 $E(t)=\exp(4\beta\int_0^t\|u_p'\|)$，有 $(Eh)'\le0$，所以
+
+$$
+d(kT)\le d(0)e^{-2\beta k L_p}\le d(0)e^{-4\beta k\Delta}.
+$$
+
+若 $p>2$，记 $\alpha=p/2-1$，只在 $h$ 正的闭时段使用链式法则（此时最小值为正），得 $(h^{-\alpha})'\ge4\alpha\beta\|u_p'\|$。积分后
+$h(t)^{-\alpha}\ge h(0)^{-\alpha}+4\alpha\beta V_p(t)$，取负幂并开平方即
+
+$$
+d(kT)\le[d(0)^{-(p-2)}+2\beta(p-2)kL_p]^{-1/(p-2)}
+\le[d(0)^{-(p-2)}+4\beta(p-2)k\Delta]^{-1/(p-2)} .
+$$
+
+初始距离为零则非增性直接给恒零；有限时刻首次变成零以后亦恒零，因此不需要在零处对负幂求导。非增性同时使 $kT$ 的上界控制随后整圈的最大误差。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+对椭球令 $u=A^{-1}v,z=A^{-1}w$，平行四边形恒等式给 $\|(u+z)/2\|\le\sqrt{1-\|u-z\|^2/4}$。因 $1-\sqrt{1-b}\ge b/2$（$0\le b\le1$），单位球内缩半径至少 $\|u-z\|^2/8$。线性变换把这个球映成包含半径乘 $m$ 的 Euclidean 球，因为 $\|A^{-1}\|=1/m$。而 $\|u-z\|\ge\|v-w\|/M$，故 $\delta_C(s)\ge ms^2/(8M^2)$。当 $\Delta>0$，指数界为 $d(0)\exp[-mk\Delta/(2M^2)]$。
+
+对 $\ell^p$ 球，设 $x=|(a+b)/2|,y=|(a-b)/2|$ 并交换使 $x\ge y$，则 $\{|a|,|b|\}=\{x+y,x-y\}$，函数
+
+$$
+F(x)=(x+y)^p+(x-y)^p-2x^p-2y^p
+$$
+
+具有 $F'(x)\ge0$（由 $t^{p-1}$ 凸性），且 $F(y)=(2^p-4)y^p\ge0$。于是逐坐标求和给 $\|(v+w)/2\|_p^p+2^{-p}\|v-w\|_p^p\le1$。凹幂不等式 $(1-t)^{1/p}\le1-t/p$ 给中点剩余 $\ell^p$ 半径至少 $2^{-p}\|v-w\|_p^p/p$。任意 Euclidean 半径相同的扰动，其 $\ell^p$ 范数不超过该半径，因此也在可行球内。应用 Hölder 的 $\|v-w\|_p\ge d^{1/p-1/2}\|v-w\|_2$，得 $\beta=2^{-p}d^{1-p/2}/p$ 是合法常数。对 $p>2$、$d(0)>0$ 的超临界周期输入，代入解答4得到
+
+$$
+d(kT)\le
+[d(0)^{-(p-2)}+2^{2-p}(p-2)d^{1-p/2} k\Delta/p]^{-1/(p-2)}.
+$$
+
+它是至少达到的误差衰减上界；不必声称每条周期输入都精确达到这一阶。
+
+</div>
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+对同一凸集投影 $x^+=P_Cx,p^+=P_Cp$，由法锥刻画，$a=x-x^+\in N_C(x^+)$、$b=p-p^+\in N_C(p^+)$，故 $\langle a-b,x^+-p^+\rangle\ge0$。展开 $x-p=(x^+-p^+)+(a-b)$ 得
+
+$$
+\|x-p\|^2-\|x^+-p^+\|^2
+=\|a-b\|^2+2\langle a-b,x^+-p^+\rangle\ge0 .
+$$
+
+在同一节点集合序列的两个轨道上应用并求和，得到第2节的精确账本；若首尾距离相等，则和的每项都非负，所以每个 $\|a_i-b_i\|^2=0$。这使 $x_{i-1}-p_{i-1}=x_i-p_i$，因而相对偏移全圈恒定。取 $p$ 为周期轨道起点，若 $\|\mathcal P_hx-p\|=\|x-p\|$，便有 $x_N-p_N=x_0-p_0$，$p_N=p_0$ 给 $x_N=x_0$。故任何非固定点到任一固定点距离严格下降。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+一圈映射由非扩张投影复合而连续非扩张，且映射紧凸集 $C_0$ 到自身，由 Brouwer 定理有不动点 $p$。给初值轨道的周期起点 $x^{(k)}$，到 $p$ 的距离非增而收敛；紧性抽强收敛子列到 $a$，其后继子列趋 $\mathcal P_h a$，两者到 $p$ 的距离相等，解答1给 $\mathcal P_h a=a$。以 $a$ 为参考的距离也非增且沿子列趋零，故全序列趋 $a$。圈内每一投影非扩张，所以每个节点误差不超过周期起点误差。
+
+对于固定参考周期轨道 $p_i$，任另一周期轨道首尾距离相同，解答1给 $x_i=p_i+c$ 且 $a_i=b_i$。必要条件为 $p_i+c\in C_i$，以及同一 $b_i$ 同时位于 $N_{C_i}(p_i)$ 与 $N_{C_i}(p_i+c)$，互相代入法锥不等式得 $\langle b_i,c\rangle=0$。反过来若这些条件成立，则对 $z\in C_i$ 有 $\langle b_i,z-p_i-c\rangle=\langle b_i,z-p_i\rangle\le0$，故 $b_i\in N_{C_i}(p_i+c)$，新节点正是从 $p_{i-1}+c$ 投影来的。$p_N=p_0$ 知其周期。得到准确的偏移集合。若共同交集非空，任一交集元素形成常轨道；所有周期轨道与它每步位移相同，故也全为常轨道。反方向常轨道必须在所有集合中，故固定点集就是共同交集。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+对两轨道的第 $i$ 步，利用第168章加强法锥比较于平移后的同一凸体 $C_i$，得到
+
+$$
+\langle a_i,x_i-p_i\rangle\ge2\|a_i\|\delta_C(d_i),\quad
+\langle b_i,p_i-x_i\rangle\ge2\|b_i\|\delta_C(d_i).
+$$
+
+相加并代入解答1的距离恒等式，有 $d_{i-1}^2-d_i^2\ge\|a_i-b_i\|^2+4\delta_C(d_i)(\|a_i\|+\|b_i\|)$。若交集为空，周期参考轨道的位移不能全为零，故 $L_p>0$。若另一个不同的周期轨道存在，首尾距离相同，由解答1等距刚性及非增性，全部节点距离恒为某个 $d_0>0$。逐项求和并仅保留参考残差范数项得到 $0\ge4\delta_C(d_0)L_p$，严格凸性使右端严格正，矛盾。结合 Brouwer 存在性给唯一性，解答2给所有初值的吸引。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+由于有限个距离函数连续、$C_0$ 紧，$\Delta_h$ 的最小值达到，且值为零当且仅当有共同交集元素。任一轨道 $x_i\in C_i$，所以 $\operatorname{dist}(x_0,C_i)\le\|x_i-x_0\|\le\sum_{j\le i}\|a_j\|\le L_x$。取最大再用 $\Delta_h$ 的最小值性质得到 $L_x\ge\Delta_h$。若轨道周期，相同位移可沿两个方向各自上界，最短弧长不超过总长度的一半，故 $L_p\ge2\Delta_h$。当 $\delta_C(s)\ge\beta s^2$，解答3的距离式给 $d_{i-1}^2\ge(1+4\beta\|b_i\|)d_i^2$，相乘得
+
+$$
+d_N\le d_0[\prod_i(1+4\beta\|b_i\|)]^{-1/2}
+\le d_0(1+4\beta L_p)^{-1/2}.
+$$
+
+对参考轨道任意（不必周期），仍有 $L_p\ge\Delta_h$，故 $\|\mathcal P_hx-\mathcal P_hp\|\le(1+4\beta\Delta_h)^{-1/2}\|x-p\|$。在 $\Delta_h>0$ 时为统一收缩；对周期参考还可使用较强的 $L_p\ge2\Delta_h$。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+设 $z_k$ 为第 $k$ 圈起点到固定周期轨道的距离平方。由解答3的距离非增及 $\delta_C(s)\ge\beta s^p$，第 $k$ 圈每个节点的距离至少为终点距离 $z_{k+1}^{1/2}$，逐步求和给 $z_k-z_{k+1}\ge A z_{k+1}^{1+\alpha}$，其中 $A=4\beta L_p>0$，$\alpha=(p-2)/2>0$。若某项为零，则非增性使以后恒零。正的情形，若 $z_{k+1}\ge z_k/2$，则
+
+$$
+z_{k+1}^{-\alpha}-z_k^{-\alpha}
+=\alpha\int_{z_{k+1}}^{z_k}t^{-\alpha-1}dt
+\ge\alpha z_k^{-\alpha-1}A z_{k+1}^{1+\alpha}
+\ge \alpha A 2^{-1-\alpha}.
+$$
+
+若 $z_{k+1}<z_k/2$，差严格大于 $(2^\alpha-1)z_k^{-\alpha}$，由 $z_k\le z_0$ 又不小于 $(2^\alpha-1)z_0^{-\alpha}$。取两下界较小值 $c_*>0$，逐圈求和得 $z_k^{-\alpha}\ge z_0^{-\alpha}+kc_*$。开平方得距离 $\le(z_0^{-\alpha}+kc_*)^{-1/(2\alpha)}=O(k^{-1/(p-2)})$。圈内距离不超过相应起点距离，所以也受同一界控制。
+
+</div>
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+由第157章，输入变差时钟长度 $V_r$，最大时钟网格宽度 $h$，物理时间追赶插值满足 $\sup_{0\le t\le T}\|u_h(t;x)-u(t;x)\|\le e_h=\sqrt{8V_rh}+h$，且常数不依赖初值 $x\in D(0)$。取 $t=T$ 即 $\sup_x\|P_h(x)-P(x)\|\le e_h$。若 $a_j=P_{h_j}a_j$、$h_j\to0$，取紧集 $D(0)$ 中任一收敛子列 $a_j\to a$。非扩张性给
+
+$$
+\|P(a)-a\|\le \|P(a)-P(a_j)\|+\|P(a_j)-P_{h_j}(a_j)\|+\|a_j-a\|
+\le2\|a_j-a\|+e_{h_j}\to0 .
+$$
+
+故聚点为连续固定点。若连续固定点唯一 $a_*$，全部选取的离散固定点必须趋于它，否则从有正下界偏差的子列取聚点矛盾。再对同一固定网格从 $a_j$ 的连续轨道使用一圈误差，并对连续轨道应用初值非扩张性，即
+$\sup_t\|u_{h_j}(t;a_j)-u(t;a_*)\|\le e_{h_j}+\|a_j-a_*\|\to0$。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+节点是连续时刻的子集，故 $\Delta_h\le\Delta$。对任意 $t$，在其网格区间选左端点 $t_i$，由输入变差界 $d_H(D(t),D(t_i))\le h$，得 $\operatorname{dist}(a,D(t))\le\operatorname{dist}(a,D(t_i))+h$。依次取最大与最小，得 $\Delta\le\Delta_h+h$。因此 $h\le\Delta/2$ 时 $\Delta_h\ge\Delta/2>0$。反射平移不改变中点内缩量，由第169章离散统一收缩给 $q_h=(1+4\beta\Delta_h)^{-1/2}\le(1+2\beta\Delta)^{-1/2}$。连续情况下任一从 $y\in D(0)$ 出发的参考轨道 $p(t)$ 满足 $p(t)\in D(t)$，故其一圈变差至少为 $\max_t\|p(t)-y\|\ge\max_t\operatorname{dist}(y,D(t))\ge\Delta$。第168章二次内缩距离式给两个任意同输入解间的终点距离不超过初始距离乘 $\exp(-2\beta\int_0^T\|p'\|dt)\le e^{-2\beta\Delta}$，故 $q=e^{-2\beta\Delta}<1$ 是连续一圈映射的统一收缩常数。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+第3节条件下两种一圈映射均收缩（离散需 $h<\Delta$），所以各有唯一不动点。利用固定点方程并加减 $P(a_h)$，
+
+$$
+\|a_h-a_*\|=\|P_h(a_h)-P(a_*)\|\le e_h+q\|a_h-a_*\|,
+$$
+
+即 $\|a_h-a_*\|\le e_h/(1-q)$。任意起点的周期轨道满足 $y_{k+1}=P_hy_k,x_{k+1}=Px_k$，同一三角估计给 $\|y_{k+1}-x_{k+1}\|\le e_h+q\|y_k-x_k\|$，递推求和得
+
+$$
+\|y_k-x_k\|\le q^k\|y_0-x_0\|+(1-q^k)e_h/(1-q).
+$$
+
+相同起点时所有圈末误差不超过 $e_h/(1-q)$，圈内加 $e_h$ 即得整时间一致界。正几何间隙和二次内缩确保 $q<1$，从而可以几何求和；若仅知非扩张（$q=1$），这一递推至多给 $k e_h$ 的累加误差，不能用于无限时间一致界。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+投影方程 $u_i=P_{D(t_i)}u_{i-1}$ 给 $u_{i-1}-u_i\in N_{D(t_i)}(u_i)$。由 $D(t_i)=r_i-C$，其法锥为 $-N_C(v_i)$，故 $\Delta u_i\in N_C(v_i)$、$\langle v_i,\Delta u_i\rangle=\sigma_C(\Delta u_i)$，因为此内积在 $C$ 上达到支持函数。又 $\Delta r_i=\Delta u_i+\Delta v_i$，且
+
+$$
+\langle v_i,\Delta v_i\rangle
+=\tfrac12(\|v_i\|^2-\|v_{i-1}\|^2+\|\Delta v_i\|^2).
+$$
+
+代入离散功并求和，
+
+$$
+W_h=\sum_i\langle v_i,\Delta r_i\rangle
+=\sum_i\sigma_C(\Delta u_i)
++\tfrac12(\|v_N\|^2-\|v_0\|^2)
++\tfrac12\sum_i\|\Delta v_i\|^2 .
+$$
+
+周期轨道有 $u_N=u_0,r_N=r_0$，故 $v_N=v_0$，中间项消失。最后一项总非负，且因 $0\in C$，支持函数耗散亦非负。有限网格中这一右端采样余量不能直接忽略。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+设唯一连续周期状态为 $u_p$，$v_p=r-u_p$。节点一致逼近给 $\xi_h=\max_i\|v_i-v_p(t_i)\|\to0$。因 $|\Delta r_i|$ 受输入变差控制，且 $u_p$ 的速度也受同一控制，所以小区间内 $\|v_p(t_i)-v_p(t)\|\le2h$。由 $\Delta r_i=\int_{t_{i-1}}^{t_i}r'(t)dt$，
+
+$$
+|W_h-\int_0^T\langle v_p,r'\rangle|
+\le\sum_i\int_{t_{i-1}}^{t_i}(\xi_h+2h)\|r'\|dt
+=V_r(\xi_h+2h)\to0 .
+$$
+
+另一方面 $u_{i-1}+\Delta r_i\in D(t_i)$，投影最近点性质得 $\|\Delta u_i\|\le\|\Delta r_i\|$，所以 $\|\Delta v_i\|\le2\|\Delta r_i\|$。因 $\max_i\|\Delta r_i\|\le h$、$\sum_i\|\Delta r_i\|\le V_r$，
+
+$$
+\tfrac12\sum_i\|\Delta v_i\|^2\le2hV_r\to0 .
+$$
+
+由解答4的周期功式，离散支持函数耗散趋于连续周期功；第163章连续功式再给其等于 $\int_0^T\sigma_C(u_p')dt$。对球 $C=a\overline B$，支持函数为 $a\|\cdot\|$，除以 $a>0$ 就得到离散周期 play 路径长度 $\sum_i\|\Delta u_i\|\to\int_0^T\|u_p'\|dt$。这是借功账本得到的总变差收敛，并非只凭一致函数收敛得到。
+
+</div>
+
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+对任一可行初值 $a\in D(0)$，解满足 $u(t)\in D(t)$，于是 $\operatorname{dist}(a,D(t))\le\|u(t)-a\|\le\int_0^T\|u'\|$。取时间最大后再用 $\Delta$ 的定义，得到任意一圈长度至少 $\Delta$。对于两解，由第168章的中点内缩法锥配对和 play、stop 距离相等，得到 $(d^2)'\le-4\beta d^p(\|u_a'\|+\|u_b'\|)$，因此 $d$ 非增。积分中用 $d(t)\ge d_1$，并仅保留第一条解的长度，得
+
+$$
+d_0^2-d_1^2\ge4\beta d_1^p\int_0^T\|u_a'\|dt\ge4\beta\Delta d_1^p=A d_1^p.
+$$
+
+因为 $a,b$ 任意，上式是全初值一圈约束，而不仅是到周期解的距离估计。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+若 $d_0=0$，解唯一性给 $d_1=0$。否则若 $d_1\ge d_0/2$，分式耗散给 $(d_0^2-d_1^2)/(d_0+d_1)\ge A(d_0/2)^p/(2d_0)=A d_0^{p-1}/2^{p+1}$；若 $d_1<d_0/2$，距离差大于 $d_0/2\ge d_0^{p-1}/(2D^{p-2})$。选择 $c$ 不超过两个系数即得 $d_1\le d_0-cd_0^{p-1}$。再限制 $c\le[(p-1)D^{p-2}]^{-1}$，$0\le d\le D$ 上有 $\Phi'(d)=1-c(p-1)d^{p-2}\ge0$，所以 $\Phi$ 非减且 $\Phi(d)\ge\Phi(0)=0$。该限制使下一题可从误差半径边界直接控制整个内部。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+由一圈偏差 $e$ 和收缩，$d_{k+1}\le\Phi(d_k)+e$。记 $R=(e/c)^{1/(p-1)}$，若 $R\ge D$ 则 $d_k\le D$ 已保证；否则 $d_k\le R$ 时由单调性 $d_{k+1}\le\Phi(R)+e=R$，若 $d_k>R$ 则 $e<cd_k^{p-1}$，所以 $d_{k+1}\le d_k$。从而总距离不超过 $\max(d_0,R)$。置 $w_k=(d_k-R)_+$，若 $w_k=0$ 则下一步仍0；若 $w_k>0$，超可加幂函数给
+
+$$
+d_{k+1}-R\le w_k-c[(R+w_k)^{p-1}-R^{p-1}]
+\le w_k-cw_k^{p-1}.
+$$
+
+后者非负因为 $cw_k^{p-2}\le1/(p-1)<1$，故亦界 $w_{k+1}$。设 $\nu=p-2$，当两步超额都为正，取负幂并用凸函数 $(1-z)^{-\nu}$ 在0处切线下界，得 $w_{k+1}^{-\nu}\ge w_k^{-\nu}+\nu c$。逐步求和即 $w_k\le(w_0^{-\nu}+\nu ck)^{-1/\nu}$；若某步降为0，则以后恒为0，仍满足该界。$w_0=0$ 单独处理，无须对0取负幂。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+由第170章，$P_h$ 与 $P$ 一圈一致差不超过 $e_h=\sqrt{8V_r h}+h$。连续轨道与重复追赶轨道的圈末点都在 $D(0)$；以相同初值应用解答3，得所有圈末差 $\le R_{e_h}=(e_h/c)^{1/(p-1)}$。对圈内任意时刻，先用连续初值非扩张性比较两个圈起点，再用同初值追赶一致误差 $e_h$，故任意时刻误差 $\le R_{e_h}+e_h=O(h^{1/[2(p-1)]})$。连续周期点 $a_*$ 唯一；离散任一固定点 $a_h$ 存在性由 Brouwer，令 $d=\|a_h-a_*\|$，由两固定点等式，
+
+$$
+d\le e_h+\|P(a_h)-P(a_*)\|\le e_h+d-c d^{p-1},
+$$
+
+故 $d\le R_{e_h}$。这只需存在并取任意离散固定点，不要求其先验唯一性。如果再用第170章细网格保持正几何间隙，则离散固定点唯一，与所求误差率相容。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+同一输入下 stop 节点差等于 play 节点差的相反数，因此周期点误差界给 $\max_i\|v_i-v_p(t_i)\|\le R_{e_h}+e_h$。由 $v_p=r-u_p$ 与 $u_p$ 的速度控制，相邻区间内 $\|v_p(t_i)-v_p(t)\|\le2h$。把输入功差写为各区间 $\int\langle v_i-v_p(t),r'(t)\rangle$，其模不超过 $V_r(R_{e_h}+e_h+2h)$。而 $\|\Delta v_i\|\le2\|\Delta r_i\|$ 使数值余项 $\frac12\sum_i\|\Delta v_i\|^2\le2hV_r$。离散周期功等于离散支持函数耗散加该余项，连续周期功恰为连续支持函数耗散，所以耗散差界 $V_r(R_{e_h}+e_h+4h)$，渐近阶 $O(h^{1/[2(p-1)]})$。一般一致收敛不蕴含总变差收敛（例如高频小振幅振荡），所以不能省略功账本及数值余项估计。
+
+</div>
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+因 $v=r-u$，原扫掠方程的法向量 $u'=r'-v'$ 属于 $N_C(v)$，两输入止动状态均在同一固定 $C$ 上。令 $z=v-\widetilde v$，$w=r-r(0)-\widetilde r+\widetilde r(0)$，法锥单调性给 $\langle z,u'-\widetilde u'\rangle\ge0$，所以 $\frac12(\|z\|^2)'\le\langle z,w'\rangle$。令 $z_\epsilon=(\|z\|^2+\epsilon^2)^{1/2}$，有 $z_\epsilon'\le\|z\|\|w'\|/z_\epsilon\le\|w'\|$，积分后 $\epsilon\downarrow0$ 得距离上界 $\|z(0)\|+\int_0^t\|r'-\widetilde r'\|$。因为固定域方程只使用输入导数，任一输入添加常向量不改变 stop 解；锚定差恰忽略这一不相关平移，而且周期输入使 $w(0)=w(T)=0$，便于下一题分部积分。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+保留导数不等式的配对并积分，由绝对连续分部积分，
+
+$$
+\frac12(\|z(t)\|^2-\|z(0)\|^2)
+\le\langle z(t),w(t)\rangle-\int_0^t\langle z',w\rangle ds .
+$$
+
+两个 stop 皆在 $C$，所以 $\|z(t)\|\le D$。又 $\|v'\|\le\|r'\|+\|u'\|\le2\|r'\|$，同理另一轨道，故 $\int_0^T\|z'\|\le2(V+\widetilde V)$。代 $\|w\|_\infty=\delta$ 得全时刻平方界 $\|z(t)\|^2\le\|z(0)\|^2+2\delta[D+2(V+\widetilde V)]$。在 $t=T$ 有 $w(T)=0$，故末端项消失，得到 $\|z(T)\|^2\le\|z(0)\|^2+4\delta(V+\widetilde V)$。同初值时取平方根，再与解答1的速度差 $\zeta$ 取最小，得到一圈误差证书 $e$ 及路径证书 $e_{\rm path}$。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+stop 初值 $a\in C$ 对应初始 play 值 $r(0)-a$，而移动集合 $D(t)=r(t)-C$，故
+
+$$
+\operatorname{dist}(r(0)-a,r(t)-C)
+=\inf_{c\in C}\|a+r(t)-r(0)-c\|
+=\operatorname{dist}(a+r(t)-r(0),C).
+$$
+
+取 $a$ 的最小和 $t$ 的最大即所需表达。距离函数满足 $|\operatorname{dist}(x,C)-\operatorname{dist}(y,C)|\le\|x-y\|$，所以两个输入对应的时刻距离函数在 $(a,t)$ 上一致差不超过 $\delta$。最大与最小运算都保持这种一致差界，得 $|\Delta_r-\Delta_{\widetilde r}|\le\delta$。若 $\Delta_r>0$ 且 $\delta<\Delta_r$，则 $\Delta_{\widetilde r}\ge\Delta_r-\delta>0$，扰动后仍无弹性交集。在严格凸条件下，因此保留唯一周期解的充分几何条件。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+第171章的 play 一圈收缩通过 $a\mapsto r(0)-a$ 的等距变换给 stop 映射的同一非线性收缩。由解答2，若基准和扰动圈末状态相距 $d_k$，下一步差 $\le e+d_k-cd_k^{p-1}$；同初值时第171章的不变区域结果给 $d_k\le R=(e/c)^{1/(p-1)}$。圈内比较时先以同一基准输入比较两起点，得非扩张界 $d_k$，再以相同初值比较输入，得 $e_{\rm path}$，故全时间界 $R+e_{\rm path}$。对周期固定点，令 $d$ 为初值差，固定点等式直接给 $d\le e+d-cd^{p-1}$，因此同样 $d\le R$，不需扰动固定点先验唯一性；整圈路径同上。若 $\zeta\to0$，$e,e_{\rm path}\le\zeta$，得到 $O(\zeta^{1/(p-1)})$；若只知 $\delta\to0$ 且变差有界，则两误差证书为 $O(\sqrt\delta)$，得到 $O(\delta^{1/[2(p-1)]})$。二次内缩直接改用 $q<1$ 的线性收缩递推 $d_{k+1}\le qd_k+e$，从相同初值误差至多 $e/(1-q)$，周期固定点差同样。相应路径阶为 $O(\zeta)$ 或 $O(\sqrt\delta)$。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+周期储能差为零，故两种输入的周期功都等于各自支持函数塑性耗散。其差写为
+
+$$
+W-\widetilde W=\int\langle v_p-\widetilde v_p,r'\rangle+
+\int\langle\widetilde v_p,w'\rangle.
+$$
+
+第一项的模不超过 $V\|v_p-\widetilde v_p\|_\infty$。第二项直接估计 $\le C_{\max}\zeta$；也可因 $w(0)=w(T)=0$ 分部积分，将其写为 $-\int\langle\widetilde v_p',w\rangle$，再由 $\int\|\widetilde v_p'\|\le2\widetilde V$ 得模不超过 $2\widetilde V\delta$。取较小者即所需功差估计。若基准正间隙不退化、凸集幂型或二次内缩条件固定、扰动输入 $\delta\to0$ 且两变差均有统一上界，则解答4给周期路径误差趋0，两功差上界亦趋0，故耗散收敛；不必要求 $\zeta\to0$。在 $\Delta_r\to0$ 时则现有收缩常数可能失效，不能不加分析地保持这项定量结论。
+
+</div>
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+正则方程等价于 $a\in z_\varepsilon+\varepsilon^{-1}A z_\varepsilon$。第139章的 Minty 定理及单调性保证其解在全空间存在且唯一，即 $z_\varepsilon=J_{(1/\varepsilon)A}a$。取 $T=J_A$，则 $Z=\operatorname{Fix}T$，而 $T$ 非扩张。由连续性可知闭性；取两个不动点 $x,y$ 及 $w=(1-\theta)x+\theta y$，$0<\theta<1$，非扩张性给 $\|Tw-x\|\le\theta\|x-y\|$、$\|Tw-y\|\le(1-\theta)\|x-y\|$。若 $x=y$ 显然，否则两上界之和恰等于 $\|x-y\|$，三角不等式强迫等号，由 Hilbert 范数严格凸性知 $Tw=w$。故 $Z$ 闭凸，存在唯一投影 $z_*$。正则方程与任意零点的单调式为 $\langle a-z_\varepsilon,z_\varepsilon-z\rangle\ge0$。展开 $\|a-z\|^2=\|(a-z_\varepsilon)+(z_\varepsilon-z)\|^2$，交叉项非负，得所需不等式。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+令 $D=\|z_*-a\|$。解答1给 $\|z_\varepsilon-a\|\le D$，且 $w_\varepsilon=\varepsilon(a-z_\varepsilon)\in A z_\varepsilon$，$\|w_\varepsilon\|\le\varepsilon D$。任取趋零正序列，从有界路径点中抽弱收敛子列 $z_{\varepsilon_j}\rightharpoonup z$；图元素强趋零。对任意 $(y,v)\in\operatorname{gra}A$ 有 $\langle w_{\varepsilon_j}-v,z_{\varepsilon_j}-y\rangle\ge0$。含 $w_{\varepsilon_j}$ 的内积由有界性趋0，固定 $v$ 的内积由弱收敛取极限，得 $\langle -v,z-y\rangle\ge0$。因此 $(z,0)$ 与整张图单调相容，由极大性知 $z\in Z$。同时弱下半连续给 $\|z-a\|\le\liminf_j\|z_{\varepsilon_j}-a\|\le D$，投影唯一性给 $z=z_*$。这时 $\|z_{\varepsilon_j}-a\|\to D$，由解答1的平方不等式知 $\|z_{\varepsilon_j}-z_*\|^2\to0$。若全路径不强收敛，就有趋零序列其距离有统一严格正下界，但上述抽取可使其中子列强趋 $z_*$，矛盾。故完整路径强选择指定最近点。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+写 $u=z_\varepsilon-a,v=z_\delta-a,d=u-v$。单调性给 $\langle-\varepsilon u+\delta v,d\rangle\ge0$。分别用 $u=v+d$、$v=u-d$ 得
+
+$$
+\varepsilon\|d\|^2\le(\delta-\varepsilon)\langle v,d\rangle,\qquad
+\delta\|d\|^2\le(\delta-\varepsilon)\langle u,d\rangle.
+$$
+
+两个右端都不超过 $|\delta-\varepsilon|D\|d\|$，取较大左端因子；$d=0$ 直接成立，否则约去 $\|d\|$，得参数比较式。从原单调式亦得 $(\varepsilon+\delta)\langle u,v\rangle\ge\varepsilon\|u\|^2+\delta\|v\|^2$；将内积表示为三项范数平方，移项即
+
+$$
+(\varepsilon+\delta)\|u-v\|^2\le(\varepsilon-\delta)(\|v\|^2-\|u\|^2).
+$$
+
+若 $\varepsilon\ge\delta$，则由此（相等参数用唯一性）有 $U:=\|u\|\le V:=\|v\|$。再用 Cauchy–Schwarz 代入内积不等式，得 $(U-V)(\varepsilon U-\delta V)\le0$。当 $U<V$ 时第二因子非负；当 $U=V$ 时也因 $\varepsilon\ge\delta$ 而非负。因此 $\delta V\le\varepsilon U$。这说明 $\|z_\varepsilon-a\|$ 在强度变小的方向非减，而 $\|w_\varepsilon\|=\varepsilon\|z_\varepsilon-a\|$ 非增。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+由静态强收敛，$z_\varepsilon$ 最终处在误差界邻域中，且其图元素满足 $\operatorname{dist}(0,A z_\varepsilon)\le\varepsilon D$。令 $\eta=\operatorname{dist}(z_\varepsilon,Z)$，于是 $\eta\le K\varepsilon D$。令 $p=P_Zz_\varepsilon$，则 $\|p-a\|\le\eta+D$；由 $z_*=P_Za$ 的投影不等式，$\|p-a\|^2\ge D^2+\|p-z_*\|^2$。合并并取平方根，
+
+$$
+\|z_\varepsilon-z_*\|\le\eta+\|p-z_*\|
+\le \eta+\sqrt{2D\eta+\eta^2}=O(\varepsilon^{1/2}).
+$$
+
+若 $D=0$，路径已恒定；若 $Z=\{z_*\}$，距离 $\eta$ 本身即所求误差，故改进为 $K\varepsilon D=O(\varepsilon)$。这里额外的平方根损失来自比较指定最近点，而非到零点集合距离的误差界退化。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+对法锥 $N_C$，$0\in N_Cx$ 当且仅当 $x\in C$，故 $Z=C$。法锥对正数缩放不变，有 $z_\varepsilon=J_{N_C}a=P_Ca$，亦可由 $\varepsilon(a-z_\varepsilon)\in N_Cz_\varepsilon$ 的投影不等式直接验证。对 $A x=Bx$，取 $B$ 的正交特征基，特征值 $\mu_i\ge0$。方程 $(B+\varepsilon I)z_\varepsilon=\varepsilon a$ 逐坐标给
+
+$$
+(z_\varepsilon)_i=\frac{\varepsilon}{\mu_i+\varepsilon}a_i.
+$$
+
+当 $\mu_i=0$ 时坐标始终为 $a_i$，当 $\mu_i>0$ 时趋0。故强极限恰为 $a$ 到 $\ker B=Z$ 的正交投影。若有正特征值且最小正特征值为 $\mu_+$，则 $\|z_\varepsilon-P_Za\|\le (\varepsilon/\mu_+)\|a-P_Za\|$；若全为零，路径恒为锚点。这里即使零点集合不唯一，特殊线性结构也给出线性正则化速率。
+
+</div>
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+隐式方程乘 $\tau_k$ 并把线性项合并，得
+
+$$
+x_k+\tau_k\varepsilon_k a
+\in(1+\tau_k\varepsilon_k)x_{k+1}+\tau_k A x_{k+1}.
+$$
+
+除以 $1+\tau_k\varepsilon_k$ 即预解公式 $T_k x$。预解非扩张性与线性输入映射的 Lipschitz 常数 $q_k=(1+\tau_k\varepsilon_k)^{-1}$ 给 $\|T_kx-T_ky\|\le q_k\|x-y\|$。代入 $x_{k+1}=x_k=z_k$，隐式项为零，剩下正是静态方程，所以 $z_k$ 是不动点。收缩因子严格小于1说明不动点唯一。若在固定参数下多次迭代，可直接连乘得 $q_k^n$ 的距离收缩，此处则移动参数导致不动点改变。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+取准确步 $y=T_k x_k$ 及其见证 $w_y\in Ay$。相减两图方程再与 $x_{k+1}-y$ 取内积，由单调性
+
+$$
+\langle r_k,x_{k+1}-y\rangle\ge
+(\varepsilon_k+\tau_k^{-1})\|x_{k+1}-y\|^2.
+$$
+
+Cauchy–Schwarz 给距离界 $\tau_k q_k\rho_k$（零差情形直接成立）。于是
+
+$$
+e_{k+1}\le\|x_{k+1}-y\|+\|y-z_k\|+\|z_k-z_{k+1}\|
+\le \tau_k q_k\rho_k+q_ke_k+d_k.
+$$
+
+令 $\alpha_k=1-q_k$，$b_k=\tau_k q_k\rho_k+d_k$。在 $\sum\alpha_k=\infty$、$d_k/\alpha_k\to0$ 和 $\rho_k/\varepsilon_k\to0$ 时，因 $\tau_k q_k/\alpha_k=1/\varepsilon_k$，有 $b_k/\alpha_k\to0$。任意 $\eta>0$，充分大的 $k$ 满足 $(e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+$。连乘趋0，所以 $\limsup e_k\le\eta$；令 $\eta\downarrow0$，得 $e_k\to0$。又 $\varepsilon_k\to0$ 时 $z_k\to z_*$，三角不等式完成强选择证明。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+在给定日程中，
+
+$$
+1-q_k=\frac{\tau_k\varepsilon_k}{1+\tau_k\varepsilon_k}
+\ge\frac{\tau_{\min}\varepsilon_0}{1+\tau_{\max}\varepsilon_0}(k+1)^{-r}.
+$$
+
+$0<r<1$ 保证下界级数发散。利用 $t\mapsto(1+t)^{-r}$ 在 $t\ge0$ 的导数模至多 $r$，相邻参数相对差 $\le r/(k+1)$，所以 $d_k/(1-q_k)=O((k+1)^{r-1})$。若 $\rho_k=O((k+1)^{-1})$，残差比例亦趋零，且递推的总扰动不超过 $C/(k+1)$，因 $\tau_kq_k\le\tau_{\max}$。记上述收缩下界常数为 $c$，则 $e_{k+1}\le(1-c(k+1)^{-r})e_k+C/(k+1)$。取 $K$ 大使 $(1-r)(k+1)^{r-1}\le c/2$ 对 $k\ge K$ 成立，再取 $M\ge2C/c$ 且 $e_K\le M(K+1)^{r-1}$。若归纳假设 $e_k\le M(k+1)^{r-1}$，递推至少减少 $(cM-C)/(k+1)\ge cM/[2(k+1)]$；候选上界的下一步减少量至多 $M(1-r)(k+1)^{r-2}\le cM/[2(k+1)]$。因此 $e_{k+1}\le M(k+2)^{r-1}$。有限起始部分不影响渐近界，得所求 $O((k+1)^{r-1})$。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+取 $A=0$、$H=\mathbb R$，静态解恒为 $a$。若 $\tau_k=1,\varepsilon_k=2^{-k-1}$ 且 $x_0\ne a$，准确步有 $x_{k+1}-a=(x_k-a)/(1+\varepsilon_k)$。极限为
+
+$$
+x_\infty=a+(x_0-a)\exp\left(-\sum_{k=0}^{\infty}\log(1+2^{-k-1})\right).
+$$
+
+因级数有限，此值与 $a$ 不同。一般选择定理的累计收缩条件在这里失效。第二个例子取 $\tau_k=1,\varepsilon_k=(k+1)^{-1/2}$、$b\ne0$ 并令实际残差恰为 $\varepsilon_k b$。残差方程解给 $x_{k+1}-(a+b)=q_k[x_k-(a+b)]$。由 $1-q_k\ge (k+1)^{-1/2}/2$ 知连乘为0的极限，故 $x_\infty=a+b\ne a$。这里 $\|r_k\|\le\varepsilon_k|b|\to0$，但与正则化强度同比例，不能消除锚点偏移。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+局部误差界给静态偏差 $O(\sqrt{\varepsilon_k})$，而解答3给移动目标跟踪偏差 $O((k+1)^{r-1})$。三角不等式得 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$，慢项指数为 $\min(1-r,r/2)$。在 $0<r<1$ 内，两线段分别下降和上升，最优平衡为 $1-r=r/2$，即 $r=2/3$，所得上界 $O(k^{-1/3})$。若零点唯一，静态偏差为 $O(\varepsilon_k)$，慢项指数改为 $\min(1-r,r)$；在 $r=1/2$ 取得最大值 $1/2$。这是对已经证明的误差上界的指数平衡，不等于证明原问题存在匹配的最坏情形下界。
+
+</div>
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+由 $\beta$-余强单调性有 $\langle Bx-By,x-y\rangle\ge\beta\|Bx-By\|^2\ge0$，故单调；若 $Bx\ne By$，再用 Cauchy–Schwarz 约去 $\|Bx-By\|$ 得 $\|Bx-By\|\le\beta^{-1}\|x-y\|$，零差显然。更一般若 $B$ 单调且 Lipschitz 常数 $L_B<\infty$，取 $\lambda L_B<1$。对任意 $v$，$J_{\lambda A}(v-\lambda Bx)$ 对 $x$ 的 Lipschitz 常数不超过 $\lambda L_B$。Banach 不动点定理给唯一 $x$，满足 $v-\lambda Bx\in x+\lambda Ax$，正是 $v\in x+\lambda(A+B)x$。所以 $I+\lambda(A+B)$ 满射；由于 $A+B$ 单调，第139章 Minty 定理给极大单调性。第173章的静态选择遂可对该和算子使用，而无需假设整个和的预解能直接廉价计算。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+从 $0\in Ay+Bx+\varepsilon(y-a)+(y-x)/\tau$ 把线性 $y$ 项集中，得到 $x-\tau Bx+\tau\varepsilon a\in(1+\tau\varepsilon)y+\tau Ay$。除正因子后即所述预解公式。前向差满足
+
+$$
+\|(x-y)-\tau(Bx-By)\|^2
+\le\|x-y\|^2-\tau(2\beta-\tau)\|Bx-By\|^2.
+$$
+
+当 $0<\tau\le2\beta$，前向映射非扩张；之后输入缩放的 Lipschitz 常数为 $(1+\tau\varepsilon)^{-1}$，预解本身非扩张，所以整个映射为收缩 $q<1$。将输入和输出都取为 $z_\varepsilon$，隐式方程恰归结为静态正则方程，故为不动点；收缩证明唯一性。一致固定尺度时反复迭代可直接连乘 $q$。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+令 $y=T_{\tau_k,\varepsilon_k}x_k$ 并取准确图元素 $w_y\in Ay$，使 $w_y+Bx_k+\varepsilon_k(y-a)+(y-x_k)/\tau_k=0$。从给定残差式减去此关系，$Bx_k$ 在两式中完全相同，故相消：
+
+$$
+r_k=(w_{k+1}-w_y)+(\varepsilon_k+\tau_k^{-1})(x_{k+1}-y).
+$$
+
+与 $x_{k+1}-y$ 取内积，单调性和 Cauchy–Schwarz 给
+
+$$
+(\varepsilon_k+\tau_k^{-1})\|x_{k+1}-y\|^2
+\le \rho_k\|x_{k+1}-y\|.
+$$
+
+差为零时直接成立，否则约去范数得到 $\|x_{k+1}-y\|\le\tau_k(1+\tau_k\varepsilon_k)^{-1}\rho_k$。如果前向计算也有误差，必须把它和后向图残差合并成原方程的真实残差才能使用此证书。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+从解答2的收缩及解答3残差界，三角不等式给 $e_{k+1}\le q_ke_k+d_k+\tau_kq_k\rho_k$，其中 $d_k$ 是第173章给和算子路径的参数漂移上界。因 $\tau_k q_k/(1-q_k)=1/\varepsilon_k$，所给三个条件使 $\sum_k(1-q_k)=\infty$、总扰动和收缩比趋零。第174章标量跟踪引理遂给 $e_k\to0$，再加上静态点 $z_{\varepsilon_k}\to P_Za$ 即完整强收敛。若 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$、$0<r<1$ 及步长有正下界且至多 $2\beta$，则
+
+$$
+1-q_k\ge\frac{\tau_{\min}\varepsilon_0}{1+2\beta\varepsilon_0}(k+1)^{-r},\qquad
+d_k\le Dr/(k+1).
+$$
+
+故累计收缩发散、漂移比 $O((k+1)^{r-1})\to0$，$\rho_k=o(\varepsilon_k)$ 足够。若 $\rho_k=O((k+1)^{-1})$，总扰动为 $O((k+1)^{-1})$，由第174章的归纳上界得动态跟踪率 $O((k+1)^{r-1})$。在和算子的局部静态误差界下，静态偏差为 $O((k+1)^{-r/2})$，平衡两指数得 $r=2/3$、总上界 $O(k^{-1/3})$。若零点唯一，静态为 $O((k+1)^{-r})$，平衡得 $r=1/2$、总上界 $O(k^{-1/2})$。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+取 $A=N_C,B=\nabla g$，若 $g$ 凸且梯度余强单调，当 $0\in N_Cx+\nabla g(x)$ 时等价于凸一阶最优条件 $g(y)\ge g(x)$（$y\in C$）；逆向由最优点的方向微分得到法锥包含。所以 $Z$ 是极小点集。利用 $J_{\eta N_C}=P_C$，公式变成投影 $(x_k-\tau_k\nabla g(x_k)+\tau_k\varepsilon_k a)/(1+\tau_k\varepsilon_k)$。二维例中 $A=0$、$B(x)=(\lambda x_1,0)$，有 $\langle Bx-By,x-y\rangle=\lambda(x_1-y_1)^2=\lambda^{-1}\|Bx-By\|^2$，故 $\beta=1/\lambda$。静态两坐标分别解 $(\lambda+\varepsilon)z_1=\varepsilon a_1$、$\varepsilon z_2=\varepsilon a_2$，于是 $z_\varepsilon=(\varepsilon a_1/(\lambda+\varepsilon),a_2)$。实际第二坐标满足 $x_{k+1,2}-a_2=q_k(x_{k,2}-a_2)$，若 $\sum(1-q_k)=\infty$，连乘趋0。故选中 $a_2$ 而非保留初始第二坐标，体现对非唯一极小点集合的选择作用。
+
+</div>
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+对 $A_\varepsilon=A+\varepsilon(I-a)$，先解 $0\in A_\varepsilon y+Bx+(y-x)/\tau$，集中线性项得到
+
+$$
+y=J_{\tau/(1+\tau\varepsilon)A}((x-\tau Bx+\tau\varepsilon a)/(1+\tau\varepsilon)).
+$$
+
+再校正显式项差，即 $x^+=y-\tau(By-Bx)$。对静态零点 $z=z_\varepsilon$，第一步输入 $x=z$ 时输出 $y=z$ 满足原方程，唯一性保证；第二步差为零，故 $x^+=z$。若 $A=N_C$，预解是投影，故 $y\in C$，但校正是一般向量加法，除非另有条件不能保证 $x^+\in C$。这里 $B$ 在全空间定义，下一步仍可实施，并可将第一步点作为可行近似。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+第一步和静态方程给 $(x-y)/\tau-Bx\in A_\varepsilon y$、$-Bz\in A_\varepsilon z$。由 $\varepsilon$-强单调，
+
+$$
+\langle x-y,y-z\rangle\ge\tau\langle Bx-Bz,y-z\rangle+
+\tau\varepsilon\|y-z\|^2.
+$$
+
+将 $Bx-Bz$ 分成 $Bx-By$ 与 $By-Bz$，后者内积非负。因此校正的范数平方
+
+$$
+\|y-z+\tau(Bx-By)\|^2
+\le\|y-z\|^2+2\langle x-y,y-z\rangle-2\tau\varepsilon\|y-z\|^2+\tau^2 L^2\|x-y\|^2.
+$$
+
+前两项等于 $\|x-z\|^2-\|x-y\|^2$，得两项平方误差下降式。设 $c=1-\tau^2 L^2>0,d=2\tau\varepsilon>0$。恒等式 $c\|r\|^2+d\|v\|^2-\frac{cd}{c+d}\|r+v\|^2=\frac1{c+d}\|cr-dv\|^2$ 用于 $r=x-y,v=y-z$，得 $\|x^+-z\|^2\le(1-cd/(c+d))\|x-z\|^2$。因 $0<cd/(c+d)<1$，收缩因子为其补数平方根。这是相对静态点的收缩，不证明任意两初点之间的差具有同一上界。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+近似第一步 $\widehat y_k$ 与精确 $y_k$ 的两图方程相减，公共的显式项 $Bx_k$ 消失，利用 $A$ 单调性，完全如第175章残差证明，有
+
+$$
+\|\widehat y_k-y_k\|\le\frac{\tau_k}{1+\tau_k\varepsilon_k}\rho_k.
+$$
+
+最终校正的差为 $(\widehat y_k-y_k)-\tau_k(B\widehat y_k-By_k)$，故其范数至多 $(1+\tau_k L)\tau_k\rho_k/(1+\tau_k\varepsilon_k)$。设 $x_{k+1}$ 为近似校正结果，精确结果为 $F_{\tau_k,\varepsilon_k}x_k$。用解答2的静态目标收缩及第173章路径相对参数界，对三段距离作三角不等式得到
+
+$$
+e_{k+1}\le q_ke_k+
+D\frac{|\varepsilon_{k+1}-\varepsilon_k|}{\max(\varepsilon_{k+1},\varepsilon_k)}
++\frac{(1+\tau_k L)\tau_k}{1+\tau_k\varepsilon_k}\rho_k.
+$$
+
+其形式正是标量跟踪引理的递推，只需验证收缩量累计和总扰动相对收缩量趋零。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+在 $\tau_k\in[\tau_{\min},\tau_{\max}]$、$\tau_{\max}L<1$、$\varepsilon_k=\varepsilon_0(k+1)^{-r}$ 时，$c_k\ge c_0=1-\tau_{\max}^2L^2>0$、$d_k=2\tau_k\varepsilon_k\ge2\tau_{\min}\varepsilon_k$、$c_k+d_k\le1+2\tau_{\max}\varepsilon_0$。故 $1-q_k=m_k/(1+\sqrt{1-m_k})\ge m_k/2\ge c_0\tau_{\min}\varepsilon_k/(1+2\tau_{\max}\varepsilon_0)$。$0<r<1$ 时累计发散；相邻参数相对差由中值估计不超过 $r/(k+1)$，与收缩之比为 $O((k+1)^{r-1})\to0$。残差位置上界为 $O(\rho_k)$，故 $\rho_k=o(\varepsilon_k)$ 情形其收缩比例也趋0。由跟踪引理及静态路径选择知 $x_k\to P_Za$。精确第一步与静态点的差由其预解非扩张性不超过 $(1+\tau_kL)e_k/(1+\tau_k\varepsilon_k)\to0$；实际第一步误差由解答3亦趋0，故 $\widehat y_k\to P_Za$。若 $\rho_k=O((k+1)^{-1})$，总扰动 $O((k+1)^{-1})$，收缩至少 $c(k+1)^{-r}$，第174章归纳法给 $e_k=O((k+1)^{r-1})$；同一估计给第一步点到静态点的距离阶。再加静态局部误差界的 $O((k+1)^{-r/2})$ 或唯一零点时 $O((k+1)^{-r})$，分别用 $r=2/3$ 或 $1/2$ 平衡，即 $O(k^{-1/3})$ 或 $O(k^{-1/2})$。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+因 $J^T=-J$ 且 $J^TJ=I$，$B=LJ$ 单调、Lipschitz 常数 $L$，但对非零差其内积为0而范数平方正，故不余强单调。$A=0,a=0$ 时普通锚定前向后向法为 $(I-\tau B)x/(1+\tau\varepsilon)$。由 $B$ 反对称、$\|Bx\|^2=L^2\|x\|^2$，其范数倍率为 $\sqrt{1+\tau^2L^2}/(1+\tau\varepsilon)$，当固定 $\tau>0$ 且 $\varepsilon$ 小时大于1。无正则化的校正法第一步 $y=(I-\tau B)x$，第二步 $y-\tau(By-Bx)$，合并为 $(I-\tau B+\tau^2B^2)x$。因 $B^2=-L^2I$，相应向量为 $(1-\tau^2L^2)x-\tau Bx$，两部分正交，故平方范数比 $(1-\tau^2 L^2)^2+\tau^2L^2=1-\tau^2 L^2+\tau^4L^4$，在 $0<\tau L<1$ 时严格小于1。故不能把余强单调前向非扩张自动推广到所有单调 Lipschitz 算子，而第二次校正可在例中恢复下降。
+
+</div>
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+由预解定义，乘回 $1+\tau\varepsilon$ 后得
+$x_k-2\tau Bx_k+\tau Bx_{k-1}+\tau\varepsilon a-(1+\tau\varepsilon)x_{k+1}\in\tau A x_{k+1}$。移项并除以 $\tau$，即 $(x_k-x_{k+1})/\tau-2Bx_k+Bx_{k-1}\in A x_{k+1}+\varepsilon(x_{k+1}-a)=A_\varepsilon x_{k+1}$。新点在 $A$ 的定义域，因为预解值具有相应图元素。初始化计算 $Bx_{-1},Bx_0$，每步保存当前前向值，下一步只需计算新的 $Bx_{k+1}$，无需在第二个校正位置额外评价。若 $x_k=x_{k-1}=z$ 且 $-Bz\in A_\varepsilon z$，则把 $x_{k+1}=z$ 代入图关系即满足，由预解唯一性此更新确为 $z$。只给 $x_k=z$ 而旧位置不同一般不能确保更新仍在 $z$。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+记 $e_k=x_k-z,d_k=x_k-x_{k-1},b_k=Bx_k-Bx_{k-1}$。比较 $(x_k-x_{k+1})/\tau-Bx_k-b_k\in A_\varepsilon x_{k+1}$ 与 $-Bz\in A_\varepsilon z$，由强单调性得
+
+$$
+\langle x_k-x_{k+1},e_{k+1}\rangle
+\ge\tau\langle Bx_k-Bz+b_k,e_{k+1}\rangle
++\tau\varepsilon\|e_{k+1}\|^2.
+$$
+
+左端的两倍是 $\|e_k\|^2-\|e_{k+1}\|^2-\|d_{k+1}\|^2$。右端写 $Bx_k-Bz=Bx_{k+1}-Bz-b_{k+1}$，因 $\langle Bx_{k+1}-Bz,e_{k+1}\rangle\ge0$，可丢弃该非负项。将含 $b_{k+1}$ 的部分移至左端，把 $e_{k+1}=e_k+d_{k+1}$ 代入含 $b_k$ 的部分，整理为
+
+$$
+\begin{aligned}
+\|e_{k+1}\|^2-2\tau\langle b_{k+1},e_{k+1}\rangle
+\le{}&\|e_k\|^2-2\tau\langle b_k,e_k\rangle\\
+&-\|d_{k+1}\|^2-2\tau\langle b_k,d_{k+1}\rangle
+-2\tau\varepsilon\|e_{k+1}\|^2.
+\end{aligned}
+$$
+
+这一式保留了历史交叉项的正确符号；随后才能用 Lipschitz 性估计它，而不应在此直接假设它非负。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+$t=\tau L<1/2$、$\nu=1/2-t$ 时，$2\tau|\langle b_k,e_k\rangle|\le2t\|d_k\|\|e_k\|\le t(\|e_k\|^2+\|d_k\|^2)$。所以历史能量 $\mathcal H_k=\|e_k\|^2-2\tau\langle b_k,e_k\rangle+\frac12\|d_k\|^2$ 位于 $(1-t)\|e_k\|^2+\nu\|d_k\|^2$ 和 $(1+t)\|e_k\|^2+(\frac12+t)\|d_k\|^2$ 之间。解答2末式的交叉项上界为 $t(\|d_k\|^2+\|d_{k+1}\|^2)$，两边加下一历史平方项并换出旧历史能量，得
+
+$$
+\mathcal H_{k+1}\le\mathcal H_k-\nu(\|d_k\|^2+\|d_{k+1}\|^2)-2\tau\varepsilon\|e_{k+1}\|^2.
+$$
+
+设 $\gamma_\varepsilon=\min(2\tau\varepsilon/(1+t),\nu/(\frac12+t))$，对 $\varepsilon>0$ 严格正。由历史能量上界，两个下一位置项 $\nu\|d_{k+1}\|^2+2\tau\varepsilon\|e_{k+1}\|^2\ge\gamma_\varepsilon\mathcal H_{k+1}$。故 $(1+\gamma_\varepsilon)\mathcal H_{k+1}\le\mathcal H_k$，取平方根并归纳即 $\sqrt{\mathcal H_k}\le q_\varepsilon^k\sqrt{\mathcal H_0}$，$q_\varepsilon=(1+\gamma_\varepsilon)^{-1/2}$。最后由下界，实际位置误差不超过此界除以 $\sqrt{1-t}$，实际历史差不超过此界除以 $\sqrt\nu$。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+在 $\varepsilon=0$ 下，对任意 $z\in Z$，解答3说明 $\mathcal H_k(z)$ 非增且非负，所以有极限；求和得 $\sum_{k\ge0}\|d_{k+1}\|^2\le\mathcal H_0(z)/\nu$。故 $d_k\to0,b_k\to0$ 且 $x_k$ 有界。由解答1的图关系加上 $Bx_{k+1}$，得到 $-d_{k+1}/\tau+b_{k+1}-b_k\in(A+B)x_{k+1}$，该元素范数趋0。任取弱聚点 $u$，因 $d_{k+1}\to0$，相应后继位置也弱趋 $u$。将上述图元素与任意固定 $(y,w)\in\operatorname{gra}(A+B)$ 比较，传极限强趋零元素和有界弱趋位置，得到 $\langle-w,u-y\rangle\ge0$，极大单调性说明 $(u,0)$ 在图中，即 $u\in Z$。又 $\mathcal H_k(z)-\|x_k-z\|^2$ 由 $d_k,b_k\to0$ 和有界性趋零，故每个 $z\in Z$ 的距离平方有极限。若弱聚点有 $u,v$ 两个，将两个距离平方作差，沿两子列其极限分别为 $-\|u-v\|^2,+\|u-v\|^2$，但全序列差有极限，于是 $u=v$。有界序列的任意子列均可进一步弱收敛，唯一弱聚点保证全序列弱收敛到它。未引入锚定强单调项的一般情形不据此宣称强收敛。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+旋转 $J(x_1,x_2)=(-x_2,x_1)$ 满足 $\langle Jv,v\rangle=0$ 且 $\|Jv\|=\|v\|$，故 $B=LJ$ 单调且 $L$-Lipschitz，但对非零差余强单调不等式右端严格正、左端为0。取 $A=0,a=0$，图方程改写为 $(1+\tau\varepsilon)x_{k+1}=x_k-2\tau L Jx_k+\tau L Jx_{k-1}$，静态点为0。$x_0=0$、$x_{-1}\ne0$ 给下一位置非零，正说明单位置误差不单调。指定参数下 $x_1=(0,1/5)$，$d_0=(-1,0),b_0=(0,-1),e_0=0$，故 $\mathcal H_0=1/2$。$d_1=e_1=(0,1/5)$、$b_1=(-1/5,0)$，交叉内积0，故 $\mathcal H_1=1/25+1/50=3/50$。此时 $t=1/4,\nu=1/4$，$\gamma_\varepsilon=\min((1/2)/(5/4),(1/4)/(3/4))=1/3$，于是 $q_\varepsilon^2=3/4$。确有 $\mathcal H_1=3/50\le(3/4)(1/2)=3/8$，历史能量收缩成立。
+
+</div>
+
+## 第一百七十八章
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+记 $d=u-v,b=Bu-Bv$、$t=\tau L$。平方完成得
+
+$$
+\Phi_z(u,v)^2=\|u-z-\tau b\|^2+g(u,v),\qquad g(u,v)=\tfrac12\|d\|^2-\tau^2\|b\|^2 .
+$$
+
+由于 $g\ge c\|d\|^2$，$c=1/2-t^2>0$，其平方根存在。故 $\Phi_z$ 是乘积向量 $(u-z-\tau b,\sqrt g)$ 的范数。固定 $u,v$ 仅改变 $z$，该向量差范数恰为 $\|z-z'\|$，由反三角不等式给1-Lipschitz 界。对于固定旧位置 $v$，令 $d'=u'-v,b'=Bu'-Bv$，利用 $\|b-b'\|\le L\|u-u'\|$、$\|b\|+\|b'\|\le L(\|d\|+\|d'\|)$ 及两次平方差的范数估计，得
+$|g(u,v)-g(u',v)|\le(\frac12+t^2)(\|d\|+\|d'\|)\|u-u'\|$。若两位移全零，平方根差为0；否则除以两个平方根之和，其下界为 $\sqrt c(\|d\|+\|d'\|)$，得到平方根差至多 $(\frac12+t^2)\|u-u'\|/\sqrt c$。第一分量的差至多 $(1+t)\|u-u'\|$，于是对乘积向量作反三角不等式得到 $C_t=\sqrt{(1+t)^2+(\frac12+t^2)^2/c}$ 的位置变动界。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+精确预解 $y_k$ 的图方程和实际 $x_{k+1}$ 的方程输入一致。当 $w_y\in Ay_k$ 为精确图元素，相减给
+$r_k=w_{k+1}-w_y+(\varepsilon_k+1/\tau)(x_{k+1}-y_k)$。同差向量取内积，单调性给 $\langle r_k,x_{k+1}-y_k\rangle\ge(\varepsilon_k+1/\tau)\|x_{k+1}-y_k\|^2$。由范数界和 Cauchy–Schwarz，位置误差至多 $\tau\rho_k/(1+\tau\varepsilon_k)$。令 $z_k=z_{\varepsilon_k}$，$E_k=\Phi_{z_k}(x_k,x_{k-1})$。第177章固定当步参数的收缩给 $\Phi_{z_k}(y_k,x_k)\le q_{\varepsilon_k} E_k$。再按解答1先改新位置、后改目标，得 $E_{k+1}\le q_{\varepsilon_k}E_k+C_t\tau\rho_k/(1+\tau\varepsilon_k)+\|z_{k+1}-z_k\|$。最后用第173章的静态比较 $\|z_{k+1}-z_k\|\le D_0|\varepsilon_{k+1}-\varepsilon_k|/\max(\varepsilon_{k+1},\varepsilon_k)$，即所求递推。固定步长确保所有历史误差都用同一个 $\Phi$，未擅自改变其系数。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+取 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$，$0<r<1$。设 $\gamma_\varepsilon=\min(2\tau\varepsilon/(1+t),\nu/(\frac12+t))$，则在 $0<\varepsilon\le\varepsilon_0$，可取 $c_0=\min(2\tau/(1+t),\nu/((\frac12+t)\varepsilon_0))>0$ 使 $\gamma_\varepsilon\ge c_0\varepsilon$。它亦有统一上界。由 $q_\varepsilon=(1+\gamma_\varepsilon)^{-1/2}$，有
+$1-q_\varepsilon=\gamma_\varepsilon/[\sqrt{1+\gamma_\varepsilon}(1+\sqrt{1+\gamma_\varepsilon})]\ge c_1\varepsilon$，故累计收缩发散。参数相对差 $1-(1+1/(k+1))^{-r}\le r/(k+1)$，所以静态漂移 $O((k+1)^{-1})=o(\varepsilon_k)$；求解误差 $\rho_k=o(\varepsilon_k)$ 使总扰动与收缩比趋零。于是第174章标量引理给 $E_k\to0$，由第177章能量下界得 $x_k-z_k\to0$；再用第173章 $z_k\to P_Za$ 的强选择，得 $x_k$ 强趋该点。
+
+若 $\rho_k=O((k+1)^{-1})$，递推从充分晚时可写作 $E_{k+1}\le[1-c_2(k+1)^{-r}]E_k+C/(k+1)$。比较序列 $U_k=M(k+1)^{r-1}$ 满足 $U_k-U_{k+1}\le (1-r)M(k+1)^{r-2}$。其每步收缩项 $c_2(k+1)^{-r}U_k=c_2M/(k+1)$，选择 $M$ 足够大使 $c_2M>C$，再选足够晚的起点使 $U_k-U_{k+1}$ 由 $(c_2M-C)/(k+1)$ 控制。扩大 $M$ 还可使初始比较成立。故归纳 $E_k\le U_k$，即 $O((k+1)^{r-1})$。这里 $r<1$ 正是让比较序列本身的相邻下降比收缩项更小的条件。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+第3节实际图残差定义可直接解出 $w_{k+1}$，再加 $Bx_{k+1}$：
+
+$$
+w_{k+1}+Bx_{k+1}
+=r_k-d_{k+1}/\tau+b_{k+1}-b_k-\varepsilon_k(x_{k+1}-a).
+$$
+
+因为 $w_{k+1}\in A x_{k+1}$，这是原和算子的真实图元素。取范数并用 $\|b_j\|\le L\|d_j\|$ 得上界 $\rho_k+(1/\tau+L)\|d_{k+1}\|+L\|d_k\|+\varepsilon_k\|x_{k+1}-a\|$。在解答3日程下，历史误差控制相邻位置差趋零，实际位置强收敛因而有界，加上 $\rho_k=o(\varepsilon_k)$，此图残差趋零。若静态局部误差界成立，第173章给 $\|z_k-z_*\|=O(\sqrt{\varepsilon_k})$，而历史位置误差为 $O((k+1)^{r-1})$（假设 $\rho_k=O((k+1)^{-1})$）。总误差通过三角不等式为 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$。所保证的慢幂次是 $\min(1-r,r/2)$，其中一项下降、一项增加，最大值在 $1-r=r/2$ 即 $r=2/3$，得 $O((k+1)^{-1/3})$；这只是两个给定上界的平衡，并未排除额外结构带来更快收敛。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+$B(x_1,x_2,x_3)=(-x_2,x_1,0)$ 单调且 Lipschitz 常数1，零点为第三轴，故 $P_Z(1,-2,3)=(0,0,3)$。静态方程第三行给 $z_3=3$，前两行是 $(\varepsilon I+J)(z_1,z_2)^T=\varepsilon(1,-2)^T$。因 $J^2=-I$，逆为 $(\varepsilon I-J)/(1+\varepsilon^2)$，故
+
+$$
+z_1=\frac{\varepsilon^2-2\varepsilon}{1+\varepsilon^2},\qquad
+z_2=\frac{-2\varepsilon^2-\varepsilon}{1+\varepsilon^2}.
+$$
+
+两分子平方和为 $5\varepsilon^2(1+\varepsilon^2)$，所以到最近零点的距离恰为 $\sqrt5\,\varepsilon/\sqrt{1+\varepsilon^2}$。取 $\varepsilon_k=\varepsilon_0(k+1)^{-1/2}$、固定 $\tau\in(0,1/2)$、$\rho_k=O((k+1)^{-1})$，由解答3历史跟踪误差 $E_k=O((k+1)^{-1/2})$，故位置到静态点的距离同阶。静态距离亦为 $O(\varepsilon_k)=O((k+1)^{-1/2})$，三角不等式给到最近零点的实际位置距离同阶。这里更快的静态率来自具体旋转结构，而非一般极大单调算子的无条件率。
+
+</div>
+
+
+## 第一百七十九章
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+取 $z\in Z$，由 $y_k-x_{k+1}\in\tau A x_{k+1}$ 和 $0\in Az$ 得 $\langle y_k-x_{k+1},x_{k+1}-z\rangle\ge0$。将 $y_k-z=(y_k-x_{k+1})+(x_{k+1}-z)$ 展开平方即得
+
+$$
+\phi_{k+1}+\|d_{k+1}-\alpha d_k\|^2
+\le\|y_k-z\|^2.
+$$
+
+由于 $y_k-z=e_k+\alpha d_k$，而 $2\langle e_k,d_k\rangle=\phi_k-\phi_{k-1}+\|d_k\|^2$，所以
+
+$$
+\|y_k-z\|^2=(1+\alpha)\phi_k-\alpha\phi_{k-1}
++\alpha(1+\alpha)\|d_k\|^2.
+$$
+
+展开速度平方后，把右侧同类项合并，得
+
+$$
+\phi_{k+1}\le(1+\alpha)\phi_k-\alpha\phi_{k-1}
++\alpha\|d_k\|^2-\|d_{k+1}\|^2+
+2\alpha\langle d_{k+1},d_k\rangle.
+$$
+
+最后用 $2\langle d_{k+1},d_k\rangle\le\|d_{k+1}\|^2+\|d_k\|^2$，得到历史速度递推 $\phi_{k+1}\le(1+\alpha)\phi_k-\alpha\phi_{k-1}+2\alpha\|d_k\|^2-(1-\alpha)\|d_{k+1}\|^2$。上述只用图单调性和预解存在，未对 $A$ 的图斜率或单值性作任何要求。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+定义 $E_k=\phi_k-\alpha\phi_{k-1}+2\alpha\|d_k\|^2$。由于 $\phi_{k-1}=\|e_k-d_k\|^2$，$E_k=(1-\alpha)\|e_k\|^2+2\alpha\langle e_k,d_k\rangle+\alpha\|d_k\|^2$。用 $2\|e\|\|d\|\le2\|e\|^2+\|d\|^2/2$，得到
+
+$$
+(1-3\alpha)\|e_k\|^2+\tfrac12\alpha\|d_k\|^2
+\le E_k\le(1+\alpha)\|e_k\|^2+\tfrac32\alpha\|d_k\|^2 .
+$$
+
+前一题递推两边减去 $\alpha\phi_k$、加上 $2\alpha\|d_{k+1}\|^2$，即得 $E_{k+1}\le E_k-(1-3\alpha)\|d_{k+1}\|^2$。正性使求和后 $\sum_{k=0}^{N-1}\|d_{k+1}\|^2\le E_0/(1-3\alpha)$。另外 $\sum_{k=0}^{N-1}\|d_k\|^2\le\|d_0\|^2+E_0/(1-3\alpha)$。图残差 $w_{k+1}=(\alpha d_k-d_{k+1})/\tau$，用平方范数两项上界，得
+
+$$
+\min_{0\le k<N}\|w_{k+1}\|
+\le\sqrt{\frac{2}{N\tau^2}
+\left[\frac{(1+\alpha^2)E_0}{1-3\alpha}+\alpha^2\|d_0\|^2\right]}.
+$$
+
+这里先对残差平方求和再取平均及平方根，是存在某一步具有此上界，不是每个后期位置都具有该速率。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+第二题给有界位置、$d_k\to0$ 及每个 $z\in Z$ 对应的能量极限 $E_k(z)\to\ell_z$。于是 $\phi_k-\alpha\phi_{k-1}=\ell_z+o(1)$。令 $\widetilde\phi_k=\phi_k-\ell_z/(1-\alpha)$，则 $\widetilde\phi_k=\alpha\widetilde\phi_{k-1}+o(1)$。给任意 $\eta>0$，充分晚时扰动绝对值不超过 $(1-\alpha)\eta$，展开几何和得 $\limsup|\widetilde\phi_k|\le\eta$；令 $\eta\downarrow0$，距离平方具有极限。
+
+位置有界，每个子列都有进一步弱收敛子列。对其中 $x_{k_j}\rightharpoonup p$，对应 $w_{k_j}\to0$。对任意图点 $(u,v)$，$\langle w_{k_j}-v,x_{k_j}-u\rangle\ge0$；因位置有界且图元素强趋零，极限为 $\langle-v,p-u\rangle\ge0$，由极大单调性 $0\in Ap$。
+
+若另有弱聚点 $q\in Z$，则 $\phi_k(p)-\phi_k(q)=2\langle x_k,q-p\rangle+\|p\|^2-\|q\|^2$ 已有极限。沿趋 $p$ 和趋 $q$ 的弱子列分别取极限，两值之差为 $2\|q-p\|^2$，所以 $q=p$。若全序列不弱收敛到 $p$，存在连续线性泛函及子列，其泛函值离目标值有固定正距离；该子列再抽取弱收敛子列必趋 $p$，矛盾。这证明全序列弱收敛，距离平方存在极限用来排除多个零点聚点，而图闭性用来确定聚点确为零点。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+若 $A$ 为 $\mu$-强单调，比较 $(x_{k+1},w_{k+1})$ 和 $(z,0)$ 给 $\langle y_k-x_{k+1},e_{k+1}\rangle\ge\tau\mu\|e_{k+1}\|^2$。第一、二题计算中保留此额外项的两倍，得
+
+$$
+E_{k+1}+(1-3\alpha)\|d_{k+1}\|^2+2\tau\mu\|e_{k+1}\|^2\le E_k .
+$$
+
+令 $\gamma=\min\{2\tau\mu/(1+\alpha),2(1-3\alpha)/(3\alpha)\}$，下降的后两项至少为 $\gamma[(1+\alpha)\|e_{k+1}\|^2+\frac32\alpha\|d_{k+1}\|^2]\ge \gamma E_{k+1}$。因此 $E_{k+1}\le E_k/(1+\gamma)$。对 $q=(1+\gamma)^{-1/2}$，归纳并用下界得到
+
+$$
+\|e_k\|\le\frac{q^k\sqrt{E_0}}{\sqrt{1-3\alpha}},
+\qquad
+\|d_k\|\le\sqrt{\frac2\alpha}\,q^k\sqrt{E_0}.
+$$
+
+强单调性也保证零点唯一，因为两个零点的强单调式左边为零。数值例 $\tau\mu=1/2,\alpha=1/4$ 给第一因子 $4/5$，第二因子 $2/3$，故 $\gamma=2/3$、$q=\sqrt{3/5}$，位置误差上界为 $2(3/5)^{k/2}\sqrt{E_0}$，速度界为 $\sqrt8(3/5)^{k/2}\sqrt{E_0}$。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+实平面识为复平面时 $A=i\omega I$ 单调（实内积为0），且 $I+\tau A$ 可逆，Minty 定理给极大单调性。唯一零点为0。令 $t=\tau\omega$，试解 $x_k=r^k$ 得特征多项式 $(1+it)r^2-(1+\alpha)r+\alpha=0$。在 $t=0$ 时根1与 $\alpha$ 不重合（$\alpha<1$），故显式根式选在0处平方根为 $1-\alpha$ 的局部解析分支，可写 $r=1+c_1t+c_2t^2+O(t^3)$。代入比较系数，依次得到
+
+$$
+c_1=-\frac{i}{1-\alpha},\qquad
+c_2=-\frac{c_1^2+2ic_1}{1-\alpha}=\frac{2\alpha-1}{(1-\alpha)^3}.
+$$
+
+一阶项纯虚，二阶项实，故
+
+$$
+|r|^2=1+(2c_2+|c_1|^2)t^2+O(t^3)
+=1+\frac{3\alpha-1}{(1-\alpha)^3}t^2+O(t^3).
+$$
+
+对固定 $1/3<\alpha<1$，二阶系数严格正，因而存在充分小 $t>0$ 时 $|r|>1$。此根非零，选择 $x_{-1}=1/r,x_0=1$，由线性递推和特征方程归纳得 $x_k=r^k$，范数指数增长。于是大于 $1/3$ 的统一惯性范围不能保证所有极大单调关系收敛；该证明不处理临界值 $1/3$。
+
+</div>
+
+## 第一百八十章
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+设 $A_\varepsilon=A+\varepsilon(I-a)$，它由单调性加上 $\varepsilon I$ 成为 $\varepsilon$-强单调关系。准确更新 $\widehat x=J_{\tau A_\varepsilon}y$ 等价于 $(y-\widehat x)/\tau-\varepsilon(\widehat x-a)\in A\widehat x$，移项即可得正文带参数的显式预解。实际点需有 $u\in Ax$，并定义 $r=u+\varepsilon(x-a)+(x-y)/\tau$，$\|r\|\le\rho$。由两图点 $(x,r+(y-x)/\tau)$ 与 $(\widehat x,(y-\widehat x)/\tau)$ 属于 $A_\varepsilon$，强单调性给
+
+$$
+\langle r-(x-\widehat x)/\tau,x-\widehat x\rangle
+\ge\varepsilon\|x-\widehat x\|^2 .
+$$
+
+移项并用 Cauchy–Schwarz，若距离非零，可除以距离得到 $\|x-\widehat x\|\le\tau\rho/(1+\tau\varepsilon)$，零距离也成立。该证书必须含真实图元素 $u\in Ax$；例如单纯相邻内层迭代变化很小，未经额外证明并不保证上述图残差小，故不能直接替代 $\rho$。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+二次型由对称双线性形式
+
+$$
+B((e,d),(f,g))
+=(1-\alpha)\langle e,f\rangle+\alpha\langle e,g\rangle+
+\alpha\langle d,f\rangle+\alpha\langle d,g\rangle
+$$
+
+诱导，第179章给其平方范数上下界，系数皆严格正，所以 $B$ 正定且定义与原乘积范数等价；原乘积空间完备因此在此内积下也完备。令 $\mathcal N$ 为这个范数，固定两历史点时把目标从 $z$ 换到 $z'$，输入向量改变 $(z-z',0)$，逆三角不等式给 $|F_k(z)-F_k(z')|\le\sqrt{1-\alpha}\|z-z'\|$。若固定 $x_k$、目标 $z$，把新点 $\widehat x$ 换成 $\widehat x+\Delta$，则输入两分量改变 $(\Delta,\Delta)$，二次型在这个方向等于 $[(1-\alpha)+2\alpha+\alpha]\|\Delta\|^2=(1+2\alpha)\|\Delta\|^2$。因此相应历史距离改变的绝对值至多 $\sqrt{1+2\alpha}\|\Delta\|$。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+固定旧目标 $z_{\varepsilon_k}$，准确候选按上章强单调能量下降满足 $\widehat F_{k+1}(z_{\varepsilon_k})\le q_k F_k$，其中 $q_k=(1+\gamma_k)^{-1/2}$，$\gamma_k=\min\{2\tau\varepsilon_k/(1+\alpha),2(1-3\alpha)/(3\alpha)\}$。以上一题将准确点替换为不精确点，再替换目标，用第一题及静态相对参数连续性：
+
+$$
+F_{k+1}\le q_kF_k+
+\sqrt{1+2\alpha}\frac{\tau\rho_k}{1+\tau\varepsilon_k}
++\sqrt{1-\alpha}D\frac{|\varepsilon_{k+1}-\varepsilon_k|}{\max(\varepsilon_{k+1},\varepsilon_k)} .
+$$
+
+记两附加项之和为 $b_k$。因为 $\varepsilon_k\to0$，晚时 $\gamma_k=2\tau\varepsilon_k/(1+\alpha)$；$1-q_k=\gamma_k/[\sqrt{1+\gamma_k}(1+\sqrt{1+\gamma_k})]$，因此有固定正的常数上下界乘 $\varepsilon_k$。条件 $\sum\varepsilon_k=\infty$ 给 $\sum(1-q_k)=\infty$，两相对误差条件给 $b_k/(1-q_k)\to0$。任取 $\eta>0$，充分晚时递推变为 $F_{k+1}\le q_k F_k+(1-q_k)\eta$，故 $(F_{k+1}-\eta)_+\le q_k(F_k-\eta)_+$。累计乘积趋零，得到 $\limsup F_k\le\eta$，所以 $F_k\to0$。历史范数下界给 $\|x_k-z_{\varepsilon_k}\|\le F_k/\sqrt{1-3\alpha}$；静态路径强趋 $P_Za$，于是 $x_k$ 也强趋 $P_Za$。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+对 $\varepsilon_k=c(k+1)^{-p}$，$0<p<1$，由 $(1+s)^{-p}\ge1-ps$ 对 $s\ge0$ 得相邻参数比值变化不超过 $p/(k+1)$；同时正则强度和发散。若 $\rho_k=O((k+1)^{-1})$，跟踪递推对晚 $k$ 有 $F_{k+1}\le(1-C(k+1)^{-p})F_k+b/(k+1)$，取 $C>0,b>0$ 且 $1-C(k+1)^{-p}\ge0$。令 $s=1-p$，比较 $G_k=M(k+1)^{-s}$，由切线下界 $G_{k+1}\ge G_k-Ms(k+1)^{-s-1}$。又
+
+$$
+(1-C(k+1)^{-p})G_k+b/(k+1)
+=G_k-(CM-b)/(k+1).
+$$
+
+在充分晚时 $Ms(k+1)^{-s}\le MC/2$，取 $M\ge2b/C$ 且覆盖起始比较点，右侧不超过 $G_{k+1}$，归纳即 $F_k=O((k+1)^{-(1-p)})$。静态误差 $O(\varepsilon_k^\beta)$ 与跟踪误差相加，给绝对误差 $O((k+1)^{-p\beta}+(k+1)^{-(1-p)})$。前一指数随 $p$ 增大，后一随 $p$ 减小，故保证的较小指数在两者相等即 $p=1/(1+\beta)$ 时最大，值为 $\beta/(1+\beta)$。
+
+同时 $u_{k+1}=r_{k+1}+(\alpha d_k-d_{k+1})/\tau-\varepsilon_k(x_{k+1}-a)\in Ax_{k+1}$，历史下界给 $d_k=O((k+1)^{-s})$，位置有界，且 $r_{k+1}=O((k+1)^{-1})$，所以 $\|u_{k+1}\|=O((k+1)^{-s}+(k+1)^{-p})$。这是实际可核对的原图元素范数，无需用未知最优点计算。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+对 $A(x_1,x_2)=(\lambda x_1,0)$，$\lambda>0$，零点集纵轴，锚点投影 $z_*=(0,a_2)$。解静态方程 $A z+\varepsilon(z-a)=0$，给 $(\lambda+\varepsilon)z_1=\varepsilon a_1$、$z_2=a_2$，故
+
+$$
+z_\varepsilon=\left(\frac{\varepsilon a_1}{\lambda+\varepsilon},a_2\right),\qquad
+\|z_\varepsilon-z_*\|\le(|a_1|/\lambda)\varepsilon .
+$$
+
+准确惯性更新满足 $(1+\tau\varepsilon_k)x_{k+1}+\tau A x_{k+1}=y_k+\tau\varepsilon_k a$，代入 $y_k=(1+\alpha)x_k-\alpha x_{k-1}$，解两坐标得到
+
+$$
+\begin{aligned}
+x_{k+1,1}&=\frac{(1+\alpha)x_{k,1}-\alpha x_{k-1,1}+\tau\varepsilon_k a_1}{1+\tau(\lambda+\varepsilon_k)},\\
+x_{k+1,2}&=\frac{(1+\alpha)x_{k,2}-\alpha x_{k-1,2}+\tau\varepsilon_k a_2}{1+\tau\varepsilon_k}.
+\end{aligned}
+$$
+
+没有正则项时第二坐标仅按惯性推进；例如两个初始第二坐标相等时它恒定，不必等于 $a_2$。正则项提供把平坦方向移动到锚点的收缩。取 $\beta=1$，$p=1/2$，且 $\rho_k=O((k+1)^{-1})$（准确求解为0），上一题给跟踪误差 $O((k+1)^{-1/2})$ 与静态偏差同阶，因此绝对位置误差为 $O((k+1)^{-1/2})$；原图元素范数也是 $O((k+1)^{-1/2})$。这里还可直接验证 $\|Ax_{k+1}\|=\lambda|x_{k+1,1}|\le\lambda\|x_{k+1}-z_*\|$。
+
+</div>

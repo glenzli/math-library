@@ -189,6 +189,36 @@
       "title": "第三十五章　平稳观察的折现报酬与长度偏倚"
     },
     {
+      "id": "independent-renewal-intersections-and-common-periods",
+      "file": "36_independent_renewal_intersections_and_common_periods.md",
+      "title": "第三十六章　两只独立更新时钟什么时候再次一起响"
+    },
+    {
+      "id": "fractional-renewal-intersection-and-critical-tails",
+      "file": "37_fractional_renewal_intersection_and_critical_tails.md",
+      "title": "第三十七章　重尾时钟交会有一个指数门槛"
+    },
+    {
+      "id": "markov-renewal-discounted-reward-resolvent",
+      "file": "38_markov_renewal_discounted_reward_resolvent.md",
+      "title": "第三十八章　更新之间有关联时，怎样精确算折现报酬的矩"
+    },
+    {
+      "id": "markov-renewal-small-discount-and-long-run-variance",
+      "file": "39_markov_renewal_small_discount_and_long_run_variance.md",
+      "title": "第三十九章　把折现率降到零，留下的是每单位时间怎样的波动"
+    },
+    {
+      "id": "fixed-deadline-restart-and-mean-residual-time",
+      "file": "40_fixed_deadline_restart_and_mean_residual_time.md",
+      "title": "第四十章　独立尝试做不完就重来，什么时候反而更快"
+    },
+    {
+      "id": "random-and-adaptive-restart-deadlines-and-small-rate-effects",
+      "file": "41_random_and_adaptive_restart_deadlines_and_small_rate_effects.md",
+      "title": "第四十一章　截止时间可以抽签或看过去，再重来会更快吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

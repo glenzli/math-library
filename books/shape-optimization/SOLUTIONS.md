@@ -2432,3 +2432,131 @@ $$
 上一题的等周下界在球上为 $d/R$，取紧含的半径 $R'<R$ 球给 $h(B_R)\le d/R'$，令 $R'\uparrow R$，知 $h(B_R)=d/R$。从 (49.5)，$p\to\infty$ 时 $q\to1$、几何常数 $d^{-1/(p-1)}\to1$，得 $T_p\to\omega_dR^{d+1}/(d+1)$。另一方面 $p\downarrow1$ 时取 $p-1$ 次幂，$R^{(d+q)(p-1)}\to R$、$\omega_d^{p-1}\to1$、$(d+q)^{p-1}\to1$、$d^{-(p-1)/(p-1)}=d^{-1}$，故归一极限 $R/d=1/h(B_R)$，恰与两端点定理一致。
 
 </div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** 内平行体为半径 $a-r$ 圆盘，(50.6) 为 $\pi(a-r)^2=\pi r^2$。因 $0<r<a$，取正平方根得到 $r=a/2$，$h=2/a$。将半径 $a/2$ 的内平行圆盘加半径 $a/2$ 的圆盘正好恢复原圆盘，原比值 $2\pi a/(\pi a^2)=2/a$。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** 对 $t<\rho(C)$，$P(C_t)\le P(C)-2\pi t$；内层面积公式积分至 $\rho(C)$，因末端中心集面积零，得 $|C|\le\rho(C)P(C)-\pi\rho(C)^2$。若 $\rho(C)\le r$，由于 $\rho(C)>0$，右端严格小于 $rP(C)$，所以 $P(C)/|C|>1/r$，不能取等。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** $|K_r|=\pi r^2$，外 Steiner 给 $|E_*|=|K_r|+rp+\pi r^2=rp+2\pi r^2$，周长 $p+2\pi r$。比值 $(p+2\pi r)/(rp+2\pi r^2)=1/r$。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 由包含关系，$K_t\subseteq K'_t$，特别在 $t=r(K)$，$|K'_t|\ge|K_t|=\pi t^2$。$|K'_t|-\pi t^2$ 随 $t$ 严格递减，其唯一零点不能早于该 $t$，故 $r(K')\ge r(K)$。缩放时 $(aK)_{at}=aK_t$，因面积乘 $a^2$，方程给 $r(aK)=a r(K)$，因此 $h(aK)=h(K)/a$。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 凸包是连接两中心、长度十的线段加单位圆盘，边界由两条各长十的平行直线和两端总长 $2\pi$ 的半圆组成，故周长 $20+2\pi$。两圆盘总周长 $4\pi$，而 $20+2\pi>4\pi$。所以直接凸化断开的集合不保证减周长，引理中必须先选择具有合适比值的连通分支。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** 由 (51.5)，$r=2/(2+\sqrt\pi)$，$h=(2+\sqrt\pi)/2$。原正方形周长为八、面积四，比值二。因 $\sqrt\pi<2$，$h<2$，故严格改善原比值。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** $(2,2)$ 情形给 $h=(2+\sqrt\pi)/2$。$(4,1)$ 情形用 (51.2) 得 $h=(5+\sqrt{9+4\pi})/4$。两个面积相同而边长和分别为四和五，(51.4) 对边长和严格增大，故后者较大。这不要求计算小数近似。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 三角形外切内切圆，且 $A=6,\rho=1$，所以 $h=1+\sqrt{\pi/6}$，原周长面积比 $P/A=2/\rho=2$，严格较大。半径 $r=(1+\sqrt{\pi/6})^{-1}<1$，先关于内切圆中心缩放三角形为 $(1-r)K$，再加半径 $r$ 的闭圆盘，得到最优圆角集合。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** $N=6$ 时 $N\tan(\pi/N)=6/\sqrt3=2\sqrt3$，所以 $h_6(\pi)=1+\sqrt{2\sqrt3/\pi}>2$（因 $\tan x>x$ 对正 $x$ 成立）。面积 $\pi$ 的圆盘半径一、Cheeger 常数二。代 $A=\pi$ 入 (51.11)，首项亏量为 $\pi^2/(6N^2)$，余项 $O(N^{-4})$。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 对凸域存在上一章构造的圆角最优凸体 $E_*$。题设使 $P(E_*)/|E_*|=2\sqrt{\pi/A}$。而等周下界及包含给 $P(E_*)/|E_*|\ge2\sqrt\pi/\sqrt{|E_*|}\ge2\sqrt\pi/\sqrt A$。两边取等，故 $|E_*|=A$ 且等周不等式取等，即 $E_*$ 为圆盘。同面积的凸体包含关系 $E_*\subseteq K$ 强制两者相等，所以原域是圆盘内部。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 因 $w'= -V'w$，原方程为 $-u''+V'u'=\lambda u$。对它求导并取 $v=u'$，得到 $-v''+V'v'+V''v=\lambda v$。再令 $v=e^{V/2}z$，则 $v'=e^{V/2}(z'+V'z/2)$，$v''=e^{V/2}(z''+V'z'+V''z/2+(V')^2z/4)$。代入后二阶算子成为 $e^{V/2}[-z''+((V')^2/4+V''/2)z]$，所以 $V''$ 系数为正的二分之一；$v$ 的两端零值等价于 $z$ 的两端零值。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** $a=2,\ell=\pi$，由 (52.8) 得 $\lambda_{j,w}=j^2+1$，前三个非零值为 $2,5,10$。均匀区间的对应值为 $1,4,9$；常漂移使非零谱整体增加一（零常数模态仍是零）。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** $V''=1$，故 (52.6) 给 $\lambda_{1,w}\ge\pi^2/4+1/2$。且 Schrödinger 势为 $t^2/4+1/2$，在开区间严格为正，即 $\lambda_{1,w}>\pi^2/4$。与均匀长度界的等号不相容。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** $V=-2\log(1+t)$，$V'=-2/(1+t),\ V''=2/(1+t)^2$。势为 $2/(1+t)^2$，在 $t=1$ 时最小为 $1/2$。因此 $\lambda_{1,w}\ge\pi^2+1/2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** $\log w=\log t+\log(1-t)$ 的二阶导数为 $-1/t^2-1/(1-t)^2<0$，故对数凹。虽然在端点 $w=0$ 导致漂移形式奇异，但在每个内部闭子区间 $[\epsilon,1-\epsilon]$ 上权重正光滑，可先应用带权 Poincaré 不等式，其常数至多 $1/\pi^2$；随后内部区间递增，带权均值和能量积分均按 (52.7) 的有限矩假设收敛，从而得到整个区间的不等式。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** 由 (53.3) 有 $\mu_1\ge\pi^2/D^2$，因 $D\le3$，故 $\mu_1\ge\pi^2/9>0$。这里不需要知道区域面积。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 最长边为二，故 $\mu_1=\pi^2/4$。直径平方 $4+1+1/4=21/4$，所以 $\mu_1D^2=21\pi^2/16$。同直径的立方体由 (53.5) 有 $\mu_1D^2=3\pi^2$，本盒明显更低但比 $\pi^2$ 严格大。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 写长边 $L$、短边 $\epsilon L$，直径平方 $L^2(1+\epsilon^2)=1$，故长边 $1/\sqrt{1+\epsilon^2}$，短边 $\epsilon/\sqrt{1+\epsilon^2}$。首谱 $\pi^2/L^2=\pi^2(1+\epsilon^2)$，当 $\epsilon\downarrow0$ 时趋至 $\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 一维 Poincaré 界控制的是 $\int |u-\bar u|^2$，而非任意函数的 $\int u^2$；若各针条件均值非零，则多出的条件均值平方无法由针内导数控制。在正方形 $(-1,1)^2$ 上，$u(x,y)=x$ 整体均值零。沿竖线固定 $x=c$ 的针上 $u$ 恒等于 $c$，纵向导数零，但当 $c\ne0$ 时条件平方积分为正，无法直接比较。定位分解保证针的条件均值逐条零，正是弥补此处的关键输入。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 对称域与奇函数的积分为零；在两个单位方块上 $u^2=1$，故全域平方积分至少二。梯度在中间走廊 $(-1,1)\times(-\epsilon,\epsilon)$ 为 $(1,0)$，其他部分为零，故平方梯度能量 $2\cdot2\epsilon=4\epsilon$。Rayleigh 商给 $\mu_1\le4\epsilon/2=2\epsilon$。域包含于一个固定长宽矩形，直径有统一上界，而谱隙趋零，说明没有凸性时不存在 (53.3) 的统一结论。
+
+</div>

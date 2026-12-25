@@ -169,6 +169,46 @@
       "title": "第三十一章　无放回样本怎样给整个固定总体分布同时加上置信带"
     },
     {
+      "id": "unequal-bernoulli-cdf-and-maximal-design-band",
+      "file": "32_unequal_bernoulli_cdf_and_maximal_design_band.md",
+      "title": "第三十二章　单位以不同概率入样时，整条分布怎样估"
+    },
+    {
+      "id": "stratified-hypergeometric-total-and-quantile-inversion",
+      "file": "33_stratified_hypergeometric_total_and_quantile_inversion.md",
+      "title": "第三十三章　分层抽样的成功数为什么不能只加成一个二项样本"
+    },
+    {
+      "id": "raking-kl-projections-and-positive-table-convergence",
+      "file": "34_raking_kl_projections_and_positive_table_convergence.md",
+      "title": "第三十四章　只知道两套总体边际，怎样逐步补正一张交叉表"
+    },
+    {
+      "id": "raking-structural-zeros-and-margin-feasibility",
+      "file": "35_raking_structural_zeros_and_margin_feasibility.md",
+      "title": "第三十五章　有些格子本来就不能出现，怎样判断两套边际能否放在一起"
+    },
+    {
+      "id": "balanced-half-sample-replication-and-design-variance",
+      "file": "36_balanced_half_sample_replication_and_design_variance.md",
+      "title": "第三十六章　每层抽了两个单位，怎样用少量半样本算方差"
+    },
+    {
+      "id": "fay-replication-ratio-linearization-and-antipodal-error",
+      "file": "37_fay_replication_ratio_linearization_and_antipodal_error.md",
+      "title": "第三十七章　比例的分母也会动：Fay 重复何时接近线性化"
+    },
+    {
+      "id": "successive-pps-exponential-races-and-exact-inclusion",
+      "file": "38_successive_pps_exponential_races_and_exact_inclusion.md",
+      "title": "第三十八章　按权重一次抽一项，为什么可以让独立时钟同时赛跑"
+    },
+    {
+      "id": "successive-pps-threshold-coupling-and-proxy-weights",
+      "file": "39_successive_pps_threshold_coupling_and_proxy_weights.md",
+      "title": "第三十九章　不放回样本的最后响钟，何时接近一条确定的纳入阈值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

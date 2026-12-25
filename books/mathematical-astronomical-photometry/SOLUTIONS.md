@@ -1147,3 +1147,451 @@ $$
 这只是该响应和 Poisson 星源模型假设下的总体矩关系，不给出单个星源的通量值。
 
 </div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_split_exposure_covariance_estimator_and_finite_sample_variance.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 分子不变，把 $n-1$ 改为 $n$ 就把 $\widehat V$ 乘 $(n-1)/n$。若从差值形式重新计算，每项期望 $2\sigma^2$，共有 $n(n-1)/2$ 项，新的系数是 $1/n^2$，所以期望为 $(n-1)\sigma^2/n$，偏差 $-\sigma^2/n$。这不是扣背景造成的偏差，而是估计两个同一数据集的均值时产生的校正。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** $D=0,\ \sigma^2=0$，$a_h=(J+B_h)/t_h$ 是常数，所以 $m_{22}=a_1a_2$、$v_xv_y=a_1a_2$。代入 (26.2) 得 $\operatorname{Var}(\widehat V)=a_1a_2/(n-1)$。只要两个曝光都可能有光子噪声，方差就严格正；条件独立只说明总体真协方差为零，并不强制任意有限样本相乘之后正负项恰相消。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** $\mu=2$，$D=\pm1$，故估计均值为 $\sigma^2=1$。$L=J+1$ 取二和四，$\mathbb EL=3$、$\mathbb EL^2=10$。由 (26.4)，$v_x=5/2,\ v_y=7/4$，且
+$$
+   m_{22}-\sigma^4=0+3(1/2+1/4)+10/(2\cdot4)=7/2 .
+$$
+所以 (26.2) 给精确方差 $(7/2)/5+[35/8+1]/20=31/32$。这里 $\mathbb ED^4-\sigma^4=0$，但并不代表源场不存在涨落；两个可能值只是恰具有相同的平方偏差。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 在固定 $T$ 下，(26.2) 的方差可写成与分配无关的一项加上固定非负系数乘 $1/(t_1t_2)$。等分的乘积是 $T^2/4$，一比三的乘积为 $3T^2/16$，故后者使与分配相关的方差项乘上 $4/3$。与分配无关的部分为 $(\mathbb ED^4-\sigma^4)/n+2\sigma^4/[n(n-1)]$，不会随此选择放大。只有与分配无关部分为零时，才能把相同比例用在整个方差上。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 当每一对内的两个星野彼此独立时，$X,Y$ 的协方差为零，$m_{22}=v_xv_y$。同一个样本协方差公式一般把 $\sigma^2$ 换成真实的读数协方差，此处该值为零，所以估计期望为零、方差为 $v_xv_y/(n-1)$。即使星源总体的真实方差很大，互相独立的两片星野也不会为这份交叉估计提供相同的通量涨落。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_pooled_photon_factorials_and_variance_reduction.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 给定 $S=s$，令 $I_j=1$ 表示第 $j$ 颗光子分进第一张，$I_j$ 独立且参数 $p=t_1/T$。则 $C_1C_2=\sum_{j,k}I_j(1-I_k)$；当 $j=k$ 时，每项恒为零。余下 $s(s-1)$ 个有序对各给 $p(1-p)$，故 $\mathbb E(C_1C_2\mid S=s)=s(s-1)t_1t_2/T^2$。使用 $s^2$ 会错误地让同一颗光子同时属于两张。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** $n=2$ 时 $\bar S=(a+b)/2$，而两个离均值的偏差为 $(a-b)/2$ 及其负数，因此 $s_S^2=(a-b)^2/2$。所以
+$$
+                 \widehat V_{\rm pool}
+                        =\frac{(a-b)^2-(a+b)}{2T^2}.
+$$
+若 $a=b>0$，其值为 $-a/T^2$。两个总计数相等不保证源强在总体中恒定，它只让这次小样本的观测方差恰为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 真实方差 $\sigma^2=0$。按第二十六章 (26.2)，等分两曝的交叉估计方差为 $4L_0^2/[T^2(n-1)]$。由 (27.3)–(27.4)，合并估计方差为
+$$
+       \frac{2L_0^2}{nT^2}+\frac{2L_0^2}{n(n-1)T^2}
+                 =\frac{2L_0^2}{T^2(n-1)}.
+$$
+后者正好为前者的一半；任意真实源场若还有高阶涨落，不能直接期待总误差也减半。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 对任意实 $x$，$\max(0,x)=x+(-x)_+$。取期望，第一项为 $\sigma^2$，第二项非负且在原估计严格为负的事件上严格为正。这个事件有正概率，所以第二项的期望严格正，因而修正估计有正偏差。是否愿意用有偏的非负估计是另外的损失函数选择。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 由独立 Poisson 分箱，
+$$
+    p(J)=\frac{t_1(J+B_1)}{TJ+t_1B_1+t_2B_2}
+      \quad\Longrightarrow\quad
+    p'(J)=\frac{t_1t_2(B_2-B_1)}{(TJ+t_1B_1+t_2B_2)^2}.
+$$
+只要分母正且背景不同，导数非零。于是同一总计数条件下，落入哪张曝光的比例仍与源强有关；不能用同背景时与源强无关的 $t_1/T$ 去构造 (27.2) 的条件均值。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1　解。** 正弦列全为零，余弦列在两组上分别为 $+1$、$-1$，因此它与常数列独立，去常数后恰余一个方向。可拟合的是两组各自的常数亮度 $\mu+A$ 和 $\mu-A$，而不是一个完整的相位曲线。已知误差标准差的零假设下，$Q\sim\chi_1^2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2　解。** 数据已是零均值。两个模板为 $c=(1,0,-1,0)^{\mathsf T}$、$s=(0,1,0,1)^{\mathsf T}$，去均值后 $\tilde s=s-(1/2)\mathbf1=y$。因此正确的投影长度平方是 $\|y\|^2=1$。若只居中数据，不改模板，$y\cdot c=0$、$c\cdot s=0$，且 $y\cdot s=1,\ \|s\|^2=2$，所以错误方式只给 $(y\cdot s)^2/\|s\|^2=1/2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3　解。** 所有时刻加 $h_0$，令 $\theta=\omega h_0$，则新矩阵为
+$$
+ X'_\omega=X_\omega
+ \begin{pmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{pmatrix}.
+$$
+右侧矩阵正交可逆，所以两列张成与原模板相同的空间。由于权重、数据和常数方向不变，左乘 $CW^{1/2}$ 后的列空间仍相同，因此 $P_\omega$ 和 $Q(\omega)$ 都不变。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4　解。** 秩为二时零分布是两个独立标准正态的平方和，故对 $q\ge0$，$P(Q>q)=e^{-q/2}$，均值二、方差四。若亮度数值和标准差同乘正单位换算因子 $c$，则 $W^{1/2}$ 除以 $c$，白化数据恰好不变；白化后的常数与正弦模板只整体除以 $c$，相应列空间不变。故 $Q$ 本身以及所列三个分布量都不变。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5　解。** 设 $\|\beta\|^2=L$。在每组给定采样中，Rayleigh 商使 $\Lambda=\beta^{\mathsf T}G_\omega\beta$ 在最小特征向量方向取最小值 $L\lambda_{\min}(G_\omega)$，因此最不利相位是该特征方向。两组比较最坏情形的探测力，固定秩和同一阈值时，较大的最小特征值意味着较大的最小非中心参数。只有 $G_\omega$ 为单位阵的标量倍数时，所有振幅方向才有同一个 $\Lambda$。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1　解。** 若公共权重为 $w$，设 $\zeta=e^{2\pi\sqrt{-1}\,j/n}$，则这和为 $w\sum_{i=0}^{n-1}\zeta^i$。若 $n\mid j$，$\zeta=1$，答案为 $nw$；否则 $\zeta^n=1$ 但 $\zeta\ne1$，几何和为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2　解。** 条件是 $k\Delta/h=k/3$ 为整数，故只在这四个候选的 $k=3$ 处仍精确混叠。$k=1,2,4$ 的模板子空间不同；这只排除了精确重合，并不排除在有限噪声下分数仍会接近。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3　解。** 在八点格上，两谐波的差索引是 $3-1=2$、和索引是 $3+1=4$，都不是八的倍数，因此 (29.1) 两个重叠均为零，且两谐波自身及常数正交。实部、虚部相互的四个实内积也为零，两子空间正交，秩都为二。由定理 29.3，两个分数独立且各有尾 $e^{-q/2}$。至少一个越过门槛的概率为
+$$
+ 1-(1-e^{-q/2})^2=2e^{-q/2}-e^{-q}.
+$$
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4　解。** 在三维白化数据空间里，常数方向的正交补正好二维。三相位不同使每个 $D_\omega$ 都秩二，而且本来就落在这个正交补里，所以其像空间等于该固定二维空间。每个 $P_\omega$ 都等于 $C$，故 $Q(\omega)=\|CW^{1/2}y\|^2$ 与频率无关。权重不等只改变哪个方向是白化常数，并不改变维数推理。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5　解。** 令 $120e^{-q/2}=0.01$，得保守门槛 $q=2\log12000\approx18.79$；单个秩二频率的尾概率是 $e^{-q/2}$，故门槛仅为 $2\log100\approx9.21$。扫描的保守门槛提高了 $2\log120\approx9.57$。第一项是并集界给出的充分阈值，不是对任意实际采样序列都精确达到 $0.01$ 的阈值。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$W=3$，$\bar n=7/3$，$S=29-49/3=38/3$。三个中点恰在 $100+3n$ 上，故 $\widehat P=3$，第 $10$ 圈估计值为 $130$。但线恰好穿过这些观测并不使估计量的方差变零；给定的测量方差仍为一。预测理论中点的方差是
+$$
+          \frac13+\frac{(10-7/3)^2}{38/3}
+                =\frac{189}{38}.
+$$
+若预测一笔新的、误差同样独立且方差为一的读数，总方差再加一。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+下界 $\lceil30/3.4\rceil=9$，上界 $\lfloor30/2.7\rfloor=11$。三个候选为 $(N,P)=(9,10/3),(10,3),(11,30/11)$，其中周期以日计。每个都能让同一直线通过两个中点，因此仅靠这些数据不能排序。中间若有额外计时，或者已有更窄的可靠周期范围，才可能减少候选。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+每批 $W_g=2$、$\bar m_g=1/2$，所以 $\mu=1$，$D_N=N$、$D_t=30$。两批内部的斜率恰是 $3$，得到 $A=1,B=3,C=9$。由 (30.3)，
+$$
+        \chi_N^2=\frac{(30-3N)^2}{1+N^2}
+        \quad\Longrightarrow\quad
+        \chi_9^2=9/82,\quad\chi_{10}^2=0,\quad\chi_{11}^2=9/122 .
+$$
+三个候选的无约束周期均为正。最小的是 $N=10$，但两边都只多约 $0.1$，在给定噪声尺度下并没有强烈区分力。不能把排名第一直接当作排除了另外两种周期。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+利用 $\bar t$ 与 $\widehat P$ 的正交协方差，
+$$
+ \operatorname{Cov}(\widehat T(\nu_1),\widehat T(\nu_2))
+     =W^{-1}+\frac{(\nu_1-\bar n)(\nu_2-\bar n)}{S}.
+$$
+它们一般不独立：同一个 $\bar t$ 误差进入了两个预报。求两项之差时，$\bar t$ 在数据层面恰好抵消，只剩 $\widehat P(\nu_1-\nu_2)$，方差为 $(\nu_1-\nu_2)^2/S$。这里比较理论中点；若再加独立的两次测量误差，则两次误差方差还要相加。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+记两批截距分别为 $T_1,T_2$。第二批预测 $T_2+P(m_i+N)=(T_2+PN)+Pm_i$，而 $T_2+PN$ 可在全实线自由选择。所以对任一 $N$，拟合空间相同；每批去均值后只剩 $C-2BP+AP^2$，没有跨批均值之差的罚分。只要 $A>0$，仍可用批内的中点间隔估共同斜率 $B/A$；若 $A=0$，两批内部没有斜率信息，周期也不定。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+对给定 $a,b$，减去 $a\cos(\omega x)+b\sin(\omega x)$ 后，将中点列按带权内积投影到 $\operatorname{span}\{1,x\}$。减掉所得拟合直线，留下 $Ct-a c_\omega-b s_\omega$。对 $a,b$ 微分给
+$$
+ \begin{pmatrix}\langle c_\omega,c_\omega\rangle_w &
+                     \langle c_\omega,s_\omega\rangle_w\\
+                     \langle s_\omega,c_\omega\rangle_w &
+                     \langle s_\omega,s_\omega\rangle_w\end{pmatrix}
+ \begin{pmatrix}a\\b\end{pmatrix}
+       =\begin{pmatrix}\langle c_\omega,Ct\rangle_w\\
+                        \langle s_\omega,Ct\rangle_w\end{pmatrix}.
+$$
+在右侧内积可以把 $c_\omega,s_\omega$ 换回未投影的模板，因为 $Ct$ 已经和直线列正交；但左侧的 Gram 矩阵通常不能这样换，换了会把已被直线解释的那部分模板强度又算进去。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+对称权重使 $x^2$ 与 $x$ 正交，均值为 $5/2$，故 $v=(3,-3,-3,3)/2$，$\|v\|_w^2=9$。$x^3$ 的均值为零，扣掉的线性项为 $(\sum x^4/\sum x^2)x=(17/5)x$，故 $z=(-6,12,-12,6)/5$，$\|z\|_w^2=72/5$。$v$ 偶、$z$ 奇，内积为零，$z_\perp=z$。代入 (31.3) 得 $\lambda_{\max}\sim9\omega^4/4$、$\lambda_{\min}\sim2\omega^6/5$。实际上投影后的完整余弦仍偶、正弦仍奇，这组权重下任一频率的交叉 Gram 元都为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+所有只依赖圈号的列，都在「同一圈号的各分量相等」的三维子空间里。$1,x$ 在其中独立，减去这两列便只剩一个方向。即使每个值测许多次，改进的是该圈号测量的权重，不是模板列可以张成的维数，所以周期模型不会因此变成两个独立相位方向。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+用 $2$ 作参考，三个非零差为 $4,8,16$，最大公约数是 $4$，最近正的公共相位混叠频差为 $\pi/2$ 弧度每圈。加上 $9$ 后多一个差 $7$，新最大公约数是 $\gcd(4,7)=1$，所以该频差变为 $2\pi$。它消除了先前的 $\pi/2$ 一族中的非整数倍 $2\pi$ 别名，整数圈号留下的 $2\pi$ 等价仍不可消掉。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$C_2$ 将 $1,x,x^2$ 同时消掉，所以
+$$
+        C_2\cos(\omega x)=\frac{\omega^4}{24}C_2(x^4)+O(\omega^6),\qquad
+        C_2\sin(\omega x)=-\frac{\omega^3}{6}C_2(x^3)+O(\omega^5).
+$$
+至少五个不同编号保证这两个投影均非零：$x^4$ 或 $x^3$ 若和某个二次多项式在五点相同，相减就给出非零次数至多四的多项式有五个根。分别平方范数，纯余弦降至 $\omega^8$ 阶（原为 $\omega^4$），纯正弦仍是 $\omega^6$ 阶。不是每增加一个趋势参数都让所有相位同样难测。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** 差为 $u_+-u_-=20/216$，故 $S=(4/5)/(20/216)=216/25$，$b^2=(4/5)^2-(216/25)(7/216)=9/25$。所以 $b=3/5$、$A=3$、$\cos i=b/A=1/5$，密度组合由 (32.4) 得 $81\pi/(GP^2)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** 对两次接触式消去 $S$ 得 $r=[(1-k)^2-b^2]/[(1+k)^2-b^2]$，所以
+$$
+ b^2=\frac{(1-k)^2-r(1+k)^2}{1-r}.
+$$
+非擦边要求 $r>0$，且 $b^2\ge0$ 要求 $r\le (1-k)^2/(1+k)^2<1$。对范围内的每个 $r$，上式的 $b^2$ 都在 $[0,(1-k)^2)$，可以再选任意 $A>1+k$ 造出这样的观测。最大值在 $b=0$ 取得，即沿星盘的一条直径穿过。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 两个 $b$ 都落在 $[9/10,11/10)$，因而没有两次分立的内接触。由
+$$
+ A^2=b^2+100\bigl[(11/10)^2-b^2\bigr]
+$$
+得到 $b=1$ 时 $A^2=22$，$b=21/20$ 时 $A^2=4741/400$。两者都满足 $A>11/10$ 且复现 $\sin^2(\pi T_+/P)=1/100$；两体质量对应的密度组合与 $A^3$ 成正比，因此不同。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 对 $S=4k/[\sin(x+y)\sin(x-y)]$ 取对数微分：
+$$
+ d\log S=-\cot(x+y)(dx+dy)-\cot(x-y)(dx-dy).
+$$
+若同向 $dx=dy$，后一项为零而第一项的系数有界；若反向 $dx=-dy$，第一项为零而第二项的系数按 $1/(x-y)$ 增长。这里的微分描述局部灵敏度；若实际误差已经与 $x-y$ 同量级，不能把一阶近似当作可靠的误差界。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 写 $F(u)=\sin^2\sqrt{u}$，则
+$$
+ \frac{S_{\rm lin}}S
+   =\frac{F(x^2)-F(y^2)}{x^2-y^2}
+   =\frac1{x^2-y^2}\int_{y^2}^{x^2}F'(u)\,du .
+$$
+在小区间上 $F'(u)=1-2u/3+O(u^2)$，平均 $u$ 为 $(x^2+y^2)/2$，平均余项至多为常数乘 $x^4$。此外 $F'(u)=\sin(2\sqrt u)/(2\sqrt u)<1$ 在 $u>0$ 成立，故比例严格小于一。这只比较相同精确时长经过两种几何公式换算的 $S$，不决定带噪观测下包含方差在内的统计误差。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** $\sqrt{1-e^2}=4/5$。取 $\sin\omega=1$ 得 $g=(8/5)/(4/5)=2$，密度比为 $8$；取 $\sin\omega=-1$ 得 $g=(2/5)/(4/5)=1/2$，密度比为 $1/8$。若 $\rho_{\rm dyn}$ 相同，前者的圆轨道推断值是后者的 $64$ 倍。这里比较的是固定几何的短时长极限。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** (33.5) 给 $e_{\min}=(4-1)/(4+1)=3/5$，在过境正逢近日点的方向 $\omega=\pi/2$ 取到。若 $e=4/5$，$\sqrt{1-e^2}=3/5$，则 $\sin\omega=[2(3/5)-1]/(4/5)=1/4$。所以在 $[0,2\pi)$ 内有 $\arcsin(1/4)$ 与 $\pi-\arcsin(1/4)$ 两个解。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** 对椭圆半径随 $f$ 求导，再用 $\dot f=na^2\sqrt{1-e^2}/r^2$，得 $\dot r=nae\sin f/\sqrt{1-e^2}$。代 $f_0=\pi/2-\omega$ 和 $r_0/a=(1-e^2)/(1+e\sin\omega)$ 得
+$$
+ \beta=\frac{e\cos\omega(1+e\sin\omega)}{(1-e^2)^{3/2}}.
+$$
+对 $q$ 的两个接触，$\tau$ 上首个平均偏移都是 $-b^2\beta/(g^2 A)$；换回时间得 $-(b^2\beta)/(n g^2 A^2)+O(n^{-1}A^{-3})$。在题给三个严格条件下，$\beta>0$，所以充分大 $A$ 时这两个中点都比 $t_0$ 早。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** 圆轨道时 $g=1$，精确方程给
+$$
+ nA T_q=2A\arcsin\frac{c_q}{\sqrt{A^2-b^2}}.
+$$
+对分母展开得反正弦的自变量为 $c_q/A+c_q b^2/(2A^3)+O(A^{-5})$。利用 $\arcsin v=v+v^3/6+O(v^5)$，得
+$$
+ nA T_q=2c_q+\frac{b^2c_q+c_q^3/3}{A^2}+O(A^{-4}).
+$$
+自变量是 $A^{-1}$ 的奇解析函数，反正弦也保持奇性；外头乘 $A$ 后只剩偶次幂。因而没有 $A^{-1}$ 这一项，与 (33.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 当 $b,k$ 固定，(33.3) 的两段时长首项只通过 $nAg$ 依赖这些动力学参数。可将 $g$ 改成 $g'$、$A$ 改成 $Ag/g'$，并调整倾角使名义 $b$ 不变。因 $P$ 固定，密度组合随 $A^3$ 改变，故从 $g=1$ 改到 $g'=3/2$ 后，新旧密度比为 $(2/3)^3=8/27$。这是首项退化，不是所有观测都相同：高阶曲率、时间不对称或其他观测约束仍可区分模型。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+由例 34.3，$e^{qu}=R^{-1}-1=3$，故 $u=(\log3)/q$、$T=q/\log3$。低频定标通量为 $f_{\mathrm L}=A/(e^{qu}-1)=A/2$，因此 $A=2f_{\mathrm L}$。若比值为 $0.55>1/2$，超出有限正温度的可行范围 $(0,1/2)$，精确模型内无解。实际有噪数据可通过带物理约束的拟合另行处理，但不是将这个比值代入反函数得到一个可信的负温度。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 (34.5)，两个逆温度之差满足 $|u_2-u_1|\le2\delta/(q_{\mathrm H}-q_{\mathrm L})$。又
+$$
+ |T_2-T_1|=\frac{|u_2-u_1|}{u_1u_2}
+ =T_1T_2|u_2-u_1|.
+$$
+若 $T_i\le T_{\max}$，便有 $|T_2-T_1|\le2T_{\max}^2\delta/(q_{\mathrm H}-q_{\mathrm L})$。没有该限制时，例如取 $u_1=\epsilon,\ u_2=2\epsilon$，$\epsilon\downarrow0$，则根据 (34.5) 对数颜色差趋于零，而温度差等于 $1/(2\epsilon)$、趋于正无穷。因此不存在一个在全部正温度范围内、仅由这个颜色差所控制的统一温度误差模量。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由 (34.7)，
+$$
+ R_0=\frac{\int_3^5dq/q}{\int_1^2dq/q}
+ =\frac{\log(5/3)}{\log2}.
+$$
+这里 $b_{\mathrm H}-a_{\mathrm L}=5-1=4$ 而 $a_{\mathrm H}-b_{\mathrm L}=3-2=1$，因此 $-4\le d\log R_{\mathrm{band}}/du\le-1/2$。若两个测度各自乘以不同已知正数 $g_i$，比值及其高温极限乘以 $g_{\mathrm H}/g_{\mathrm L}$，对数仅增加常数，所以对数导数不变。其概率测度 $\pi_{i,u}$ 也在归一化时消去了各自共同乘数。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+对有限正频率支撑，$1/(e^{qu}-1)=1/(qu)-1/2+O(u)$，且除去 $1/u$ 后可在零点光滑延拓。令 $A_i=\int q^{-1}\mu_i(dq)$、$M_i=\int\mu_i(dq)$，便有
+$$
+ I_i=A_i/u-M_i/2+O(u),\qquad
+ (\log I_i)'=-1/u-M_i/(2A_i)+O(u).
+$$
+在此例 $A_{\mathrm L}=1+20/10=3,M_{\mathrm L}=21$，$A_{\mathrm H}=1/2,M_{\mathrm H}=1$。所以 $(\log R_{\mathrm{band}})'$ 在零端趋于 $(7-2)/2=5/2>0$。然而在 $u\to\infty$ 时，低频带的 $q=1$ 分量占主导，故 $I_{\mathrm H}\sim e^{-2u}$、$I_{\mathrm L}\sim e^{-u}$，比值趋零。比值本身在任意正逆温度都为正，且在靠近零的区间递增，因此既不能始终非增，也不能始终非减。这个非分离频带的例子说明，仅比较两个加权中心频率，并不足以建立颜色单调性。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+使用 $G(z)=\log z+z/2+z^2/24+O(z^4)$，
+$$
+ \log R(u)=\log(q_{\mathrm L}/q_{\mathrm H})-
+ \frac{q_{\mathrm H}-q_{\mathrm L}}2u-
+ \frac{q_{\mathrm H}^2-q_{\mathrm L}^2}{24}u^2+O(u^4).
+$$
+该展开去掉共同对数以后解析，所以可以求导，得 $u\downarrow0$ 时的斜率极限为 $-(q_{\mathrm H}-q_{\mathrm L})/2$。在冷端 $G(qu)=qu+\log(1-e^{-qu})$，第二项及其导数均趋零，故斜率极限是 $-(q_{\mathrm H}-q_{\mathrm L})$。正好分别达到 (34.4) 的两个端点极限，而在每个有限正逆温度，导数严格介于二者之间。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+此时 $q_i u=i\log2$，故 $G$ 在三个参数处的值分别为 $0,\log3,\log7$。两段频率间距都为 $q$，因此
+$$
+ H(u)=(\log7-2\log3)/q=\log(7/9)/q,\qquad
+ H_0=(\log3-2\log2)/q=\log(3/4)/q.
+$$
+由于 $3/4<7/9<1$ 且对数严格递增，$H_0<H(u)<0$，所以曲率可对应一个有限正温度。曲率可行性尚未验证非负消光，需要再求 $\tau$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+已知 $Y_1=-\log2$、$Y_2=-\log12$、$Y_3=-\log56$，故 $D_{12}=-\log6/q$、$D_{23}=-\log(14/3)/q$，从而 $C_{\mathrm{obs}}=\log(7/9)/q$。由练习 35.1 和定理 35.1 的唯一性，
+$$
+ u=\log2/q,\qquad
+ \tau=\log6/q-\log3/q=\log2/q\ge0 .
+$$
+用 $a=Y_1+\tau q+G(qu)=-\log2+\log2+0=0$ 得 $A=1$。直接代回三条通量方程均成立。每个定标通量若乘以同一正数 $D$，所有 $Y_i$ 仅加共同的 $\log D$，两段斜率及其曲率不变，故温度与消光参数保持不变，$A$ 变成 $DA$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由 (35.2)，$Y_i$ 中的直线项 $-\tau_*q_i$ 在两段斜率中相同而被消去，故曲率恒为 $H(u)$，由定理 35.1 它位于 $(H_0,0)$。反演的唯一温度正是构造的 $u$。使用 (35.5) 时恢复的候选消光必为 $\tau_*$，严格负，故它不满足物理模型的 $\tau\ge0$ 约束。由于有限正温度和候选消光都唯一，不可能通过换一个正温度获得另一组非负消光解。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+三个误差的系数为 $(-1,2,-1)/d$，因此由独立性曲率误差方差为 $(1+4+1)\sigma^2/d^2=6\sigma^2/d^2$。高温端的 $H'$ 渐近于 $(q_3-q_1)u/12=du/6$，所以内点的逆温度灵敏度 $1/H'(u)\sim6/(du)$。若做小扰动线性化，逆温度的误差标准差约为 $\sqrt6\,\sigma/[d H'(u)]$，在高温端按 $6\sqrt6\,\sigma/(d^2u)$ 的形式增大；线性化仍要求噪声相对于该内点足够小。
+
+若再加一个各带完全共同的随机漂移 $\xi$，曲率里相应系数之和为 $(-1+2-1)/d=0$，故共同漂移整项精确消失，不要求它与原误差独立。它可以影响共同幅度估计，却不影响已定义的曲率。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+若四频都符合模型，则每一组相邻三频的曲率都由同一 $u$ 的 (35.3) 给出，必要性直接成立。反过来，假定前三频已经确定可行参数，对它们的对数通量 $Y_i$，以及由该参数预测的第四频对数通量 $\widehat Y_4=a-\tau q_4-G(q_4u)$，前三值一致。后三频曲率为 $(Y_3-Y_2)/(q_3-q_2)-(Y_4-Y_3)/(q_4-q_3)$；预测值换掉实际 $Y_4$ 后，差恰为 $-(Y_4-\widehat Y_4)/(q_4-q_3)$。若实际曲率也等于同一 $H(u)$，这项只能为零，故 $Y_4=\widehat Y_4$，四频都符合模型。
+
+第四频数据于是提供模型一致性检验，而不是一个额外自由参数。若放弃仿射消光或黑体假设，则可能考虑额外物理参数，但那已是改变模型后的另一个识别问题。
+
+</div>

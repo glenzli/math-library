@@ -162,6 +162,48 @@
 137. [第一百三十七章 截断亏值、完全分歧值预算与椭圆函数的锐例](137_truncated_defects_ramification_elliptic_sharpness.md)
 138. [第一百三十八章 有理复合的 Nevanlinna 特征增长、球面势能与次数乘法](138_nevanlinna_rational_composition_characteristic.md)
 139. [第一百三十九章 有理复合中的亏值传递、分歧预算与指数锐族](139_rational_composition_ramification_defects.md)
+140. [第一百四十章 Marty 判据与 Zalcman 非正规族缩放引理](140_marty_zalcman_rescaling_normality.md)
+141. [第一百四十一章 有界球面导数的增长界与分歧正规性判据](141_ramified_normality_spherical_derivative.md)
+142. [第一百四十二章 Schottky 根归一化增长界与 Landau 型导数限制](142_schottky_root_normality_landau_derivative.md)
+143. [第一百四十三章 穿孔圆盘的球面振荡判据与分歧型大 Picard](143_ramified_big_picard_circular_oscillation.md)
+144. [第一百四十四章 变系数有理复合的特征增长与结式证书](144_moving_rational_nevanlinna_characteristic_resultants.md)
+145. [第一百四十五章 有限阶超越亚纯解的 Malmquist 型 Riccati 分类](145_finite_order_malmquist_riccati_differential_equations.md)
+146. [第一百四十六章 有限阶微分多项式的对数导数与 Clunie 型增长引理](146_clunie_finite_order_differential_polynomial_growth.md)
+147. [第一百四十七章 有理移动目标、微分方程与 Mohon'ko 型亏值限制](147_mohonko_differential_equations_rational_targets_deficiency.md)
+148. [第一百四十八章 有限阶亚纯函数的平移特征与差分对数导数引理](148_difference_logarithmic_derivative_finite_order_shift.md)
+149. [第一百四十九章 有限阶差分方程的次数阻碍、Clunie 与 Mohon'ko 判据](149_difference_malmquist_clunie_mohonko_finite_order.md)
+150. [第一百五十章 周期整函数的指数频谱与增长](150_periodic_entire_fourier_growth_coefficients.md)
+151. [第一百五十一章 周期亚纯函数的线性特征增长与有理分类](151_periodic_meromorphic_linear_characteristic_rationality.md)
+152. [第一百五十二章 单周期 Floquet 乘子与多项式强迫差分](152_single_period_floquet_meromorphic_polynomial_difference.md)
+153. [第一百五十三章 双周期常乘子、Sigma 除子重构与特征首项](153_double_period_constant_multipliers_sigma_divisor_characteristic.md)
+154. [第一百五十四章 高阶 theta 准周期空间的 Fourier 基与零点度数](154_higher_theta_automorphy_fourier_dimension.md)
+155. [第一百五十五章 Theta 零点除子平衡、合流插值与评价秩](155_theta_divisor_balance_jet_interpolation.md)
+156. [第一百五十六章 Theta 函数的射影映射、二阶双覆盖与高阶嵌入](156_theta_projective_maps_degree_two_and_embeddings.md)
+157. [第一百五十七章 三阶 Theta 的 Weierstrass 平面三次嵌入与弦切群法](157_theta_degree_three_weierstrass_cubic_chord_law.md)
+158. [第一百五十八章 椭圆函数的极点滤过与 Theta 截面环的乘法生成](158_elliptic_pole_filtration_section_ring_normal_generation.md)
+159. [第一百五十九章 四阶 Theta 的空间椭圆曲线与两个二次曲面](159_degree_four_elliptic_curve_two_quadrics.md)
+160. [第一百六十章 复环面之间的全纯映射、同源与复乘结构](160_complex_torus_holomorphic_maps_isogenies_cm.md)
+161. [第一百六十一章 Sigma 除法函数、挠点零集与乘法有理式递推](161_sigma_division_functions_torsion_recurrence.md)
+162. [第一百六十二章 椭圆曲线的有限子群商、格包含与 Vélu 求和公式](162_elliptic_quotient_lattice_velu_invariant_sums.md)
+163. [第一百六十三章 对偶同源、Lattès 有理映射的分歧和周期点](163_dual_isogeny_lattes_branch_periodic_points.md)
+164. [第一百六十四章 Lattès 映射的逆像等分布、周期点与格网误差](164_lattes_preimage_periodic_equidistribution_lattice.md)
+165. [第一百六十五章 Lattès 转移算子、Fourier 模式混合与平衡概率唯一性](165_lattes_transfer_mixing_balanced_measure.md)
+166. [第一百六十六章 Lattès 映射的平坦商度量、四个锥点与不变测度密度](166_lattes_flat_quotient_metric_invariant_density.md)
+167. [第一百六十七章 Lattès 逆像的距离配对、Wasserstein 收缩与轨道统计集中](167_lattes_inverse_coupling_wasserstein_concentration.md)
+168. [第一百六十八章 Lattès 轨道的中心极限定理：逆向鞅分解与精确方差](168_lattes_central_limit_reverse_martingale.md)
+169. [第一百六十九章 Lattès 渐近方差的 Fourier 公式与周期余边界判据](169_lattes_fourier_variance_periodic_coboundary.md)
+170. [第一百七十章 Lattès 观测的解析谱压力与累积量生成函数](170_lattes_analytic_pressure_spectral_perturbation.md)
+171. [第一百七十一章 Lattès 轨道的中偏差原理与小斜率大偏差率](171_lattes_moderate_deviation_local_large_deviation.md)
+172. [第一百七十二章 Lattès 全实参数加权转移的正本征函数与耦合谱隙](172_lattes_global_weighted_transfer_spectral_gap.md)
+173. [第一百七十三章 Lattès 全局实压力、严格曲率与完整轨道大偏差](173_lattes_global_pressure_large_deviations.md)
+174. [第一百七十四章 Lattès 振荡加权转移的单位圆谱与非格点判据](174_lattes_twisted_transfer_nonlattice_spectral_gap.md)
+175. [第一百七十五章 Lattès 非格点局部极限与精确指数倾斜偏差](175_lattes_local_limit_and_precise_tilted_deviation.md)
+176. [第一百七十六章 Lattès 多观测压力、协方差矩阵及固有退化方向](176_lattes_vector_pressure_covariance_degenerate_directions.md)
+177. [第一百七十七章 Lattès 向量轨道大偏差的凸定义域、边界与退化空间](177_lattes_vector_large_deviation_convex_domain.md)
+178. [第一百七十八章 Lattès 旋转向量集、有限速率定义域与周期闭合](178_lattes_rotation_set_rate_domain_periodic_closing.md)
+179. [第一百七十九章 Lattès 周期轨道压力、暴露面与大倾斜选择](179_lattes_periodic_pressure_exposed_face_zero_temperature.md)
+180. [第一百八十章 Lattès 有限长度统一压力误差与周期点偏差计数](180_lattes_uniform_finite_pressure_periodic_deviation_counts.md)
+181. [第一百八十一章 Lattès 同时大倾斜与长轨道极限的暴露面选择](181_lattes_joint_large_tilt_long_orbit_exposed_face_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -296,3 +338,45 @@
 第一百三十六章建立两个有限原像目标的指数有理分解及精确特征计数；第一百三十七章建立截断亏值预算并证明椭圆函数恰耗尽预算。
 
 第一百三十八章以球面有界势函数证明有理复合的精确特征比例；第一百三十九章由有理微分阶数论证分歧预算及指数复合的全部亏值。
+
+第一百四十章建立 Marty 正规判据与 Zalcman 缩放归一化；第一百四十一章证明球面面积增长、变化目标原像重数保留及分歧正规性阈值。
+
+第一百四十二章以根归一化建立 Schottky 增长及 Landau 导数界；第一百四十三章证明缩放振荡延拓判据与分歧型大 Picard。
+
+第一百四十四章用齐次结式和共同赋值账本证明变系数有理复合的 Nevanlinna 特征定律；第一百四十五章建立有限阶超越亚纯解的 Malmquist 型 Riccati 分类。
+
+第一百四十六章建立有限阶高阶对数导数、Clunie 型微分多项式邻近增长与极点限制；第一百四十七章由 Mohon'ko 型代入证明有理移动目标零亏值判据和自治 Riccati 实例。
+
+第一百四十八章建立有限阶平移特征比较和无异常半径差分对数导数估计；第一百四十九章建立有理差分方程次数障碍、差分 Clunie 与 Mohon'ko 亏值判据。
+
+第一百五十章建立周期整函数指数商、有限频谱和幂次增长与系数衰减的双向关系；第一百五十一章建立周期亚纯函数线性特征有理分类及普通与截断亏值的精确预算。
+
+第一百五十二章建立单周期常乘子 Floquet 线性特征分类、准确整函数增长及多项式强迫差分；第一百五十三章建立双周期常乘子 Sigma 除子相容与重构、二次特征首项。
+
+第一百五十四章建立高阶 theta Fourier 基、维数和零点度数；第一百五十五章建立 theta 除子平衡、jet 插值秩和临界留数相容。
+
+第一百五十六章建立 Theta 射影双覆盖、四分歧与高阶嵌入；第一百五十七章建立三阶 Theta 的 Weierstrass 三次曲线及弦切群法。
+
+第一百五十八章建立椭圆函数极点滤过与 Theta 截面环正规生成；第一百五十九章建立四阶 Theta 空间曲线的两个二次式完全交及 Hilbert 函数。
+
+第一百六十章建立复环面全纯映射、同源次数和复乘判据；第一百六十一章建立 Sigma 除法函数、挠点零集与整数乘法递推。
+
+第一百六十二章建立有限子群商格、Vélu 坐标与不变量有限和；第一百六十三章建立对偶同源、Lattès 分歧、周期点精确计数及推前不变测度。
+
+第一百六十四章建立 Lattès 计重逆像和不同周期点的定量格网等分布；第一百六十五章建立转移对偶、Fourier模式、混合及唯一逆像平衡概率。
+
+第一百六十六章建立 Lattès 平坦符号商度量、四锥点、局部扩张和不变测度密度；第一百六十七章建立计重逆像配对 Wasserstein 收缩、Lipschitz 观测与正向轨道统计集中。
+
+第一百六十八章建立 Lattès 逆向鞅差、相关方差和条件特征函数中心极限定理；第一百六十九章建立 Fourier 频率链方差、周期闭合及 Lipschitz 余边界的四重等价。
+
+第一百七十章建立 Lattès 加权转移解析谱隙、规范化累积量与倾斜方差；第一百七十一章建立中偏差完整开闭集原理、零方差退化及小斜率局部和单侧大偏差率。
+
+第一百七十二章建立 Lattès 全实指数加权正本征函数、计重耦合谱隙及完整支持；第一百七十三章建立全局解析压力、严格曲率判据及含端点的完整轨道大偏差。
+
+第一百七十四章建立 Lattès 振荡转移两范数估计、单位圆谱乘法余边界及非格点紧频率谱隙；第一百七十五章建立有限轨道倾斜非格点统一局部极限与内部斜率精确偏差前因子。
+
+第一百七十六章建立 Lattès 向量解析压力、协方差及参数独立固有退化；第一百七十七章建立有效斜率域、边界逼近与全空间向量大偏差。
+
+第一百七十八章建立 Lattès 旋转向量集、有限速率域、周期闭合及凸包逼近；第一百七十九章建立周期指数和压力、暴露面最小速率与大倾斜均值及概率选择。
+
+第一百八十章建立全实有限长度压力界、周期轨道平均耦合大偏差与准确最小周期计数；第一百八十一章建立同时大倾斜长轨道极限的暴露面选取及平均经验概率弱极限。

@@ -154,6 +154,46 @@
       "title": "第二十八章　把慢周期和转角合成一个带对数分支的作用量"
     },
     {
+      "id": "linear-foucault-pendulum-and-rotating-ellipse",
+      "file": "29_linear_foucault_pendulum_and_rotating_ellipse.md",
+      "title": "第二十九章　傅科摆的摆线在转，完全静止释放时真是一条线吗"
+    },
+    {
+      "id": "foucault-anisotropic-frequency-splitting-and-polarization",
+      "file": "30_foucault_anisotropic_frequency_splitting_and_polarization.md",
+      "title": "第三十章　两个方向的回复力不完全一样，摆面还会匀速转吗"
+    },
+    {
+      "id": "duffing-homoclinic-loop-and-melnikov-work-integral",
+      "file": "31_duffing_homoclinic_loop_and_melnikov_work_integral.md",
+      "title": "第三十一章　双井振子走一趟分界轨道，驱动力最多能补回多少阻尼损失"
+    },
+    {
+      "id": "periodic-duffing-transverse-homoclinics-and-local-horseshoe",
+      "file": "32_periodic_duffing_transverse_homoclinics_and_local_horseshoe.md",
+      "title": "第三十二章　分界环被扰动后，怎样知道稳定与非稳定曲线真的交叉"
+    },
+    {
+      "id": "kapitza-pendulum-exact-momentum-and-averaged-potential",
+      "file": "33_kapitza_pendulum_exact_momentum_and_averaged_potential.md",
+      "title": "第三十三章　卡皮查摆：把快速度吸进动量，才知道倒立为何能稳"
+    },
+    {
+      "id": "kapitza-floquet-threshold-and-mathieu-edge-correction",
+      "file": "34_kapitza_floquet_threshold_and_mathieu_edge_correction.md",
+      "title": "第三十四章　倒摆的线性阈值：平均刚好抵消时，实际仍有弱不稳定"
+    },
+    {
+      "id": "abel-period-inversion-and-isochronous-shear",
+      "file": "35_abel_period_inversion_and_isochronous_shear.md",
+      "title": "第三十五章　仅凭每种振幅的振动周期，能不能把一个势阱还原出来"
+    },
+    {
+      "id": "nonlinear-frequency-shift-and-action-coefficients",
+      "file": "36_nonlinear_frequency_shift_and_action_coefficients.md",
+      "title": "第三十六章　小振幅振子的频率怎样从势能的高阶项里冒出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

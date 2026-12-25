@@ -2423,3 +2423,200 @@ $$
 乘以 $w$ 积分，利用单位质量及分部积分，得 $C=\mathcal W+\frac n2\log(4\pi\tau)+n$。这是正光滑归一函数驻值的必要方程；反向该方程也给一阶驻值，但没有证明该驻值为全局最小或在任意给定度量上必存在。
 
 </div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** $e^{-f}Lu=\operatorname{div}(e^{-f}\nabla u)$，在无边界紧流形上积分为零，再除以 $Z$。若 $Lu=0$，用 (48.2) 取 $v=u$ 得 $\int|\nabla u|^2\,d\mu=0$，由光滑性与正密度梯度恒为零，连通性给常数。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** $a^2/n+b^2/(N-n)=36/3+16/2=20$。若 $b=-4$，$(a-b)^2/N=100/5=20$，且 $a/n=2=-b/(N-n)$。若 $b=4$，左侧仍二十，右侧 $(6-4)^2/5=4/5$，严格不等。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** 无权有效维数 $n$ 下界为 $nK/(n-1)=n/r^2$。对球上的环境坐标函数 $u=x_i$，单位速度大圆的二次导数为 $-u/r^2$，任意单位切向量都可作大圆初速度，故极化得到 Hessian 为 $-ug/r^2$，取迹 $\Delta u=-nu/r^2$。非零非恒定特征函数给上界相同，故 $\lambda_1=n/r^2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 有限维条件给 $\lambda_1\ge NK/(N-1)=4$，所以 Poincaré 常数至多 $1/4$；对紧致且 $N>n$ 情形实际严格。只使用 $\operatorname{Ric}_f\ge3g$ 得 $\lambda_1\ge3$，Poincaré 常数至多 $1/3$，较弱。有限维条件并非由无穷维下界自动推出，因为它还控制 $df\otimes df$ 减项。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** $\nabla f=Kx,\ \nabla^2 f=Kg$，原 Ricci 为零，故 $\operatorname{Ric}_f=Kg$。$Lx_i=\Delta x_i-Kx\cdot e_i=-Kx_i$，且 $\nabla^2 x_i=0,\Gamma(x_i)=1$，由 (48.5) 得 $\Gamma_2(x_i)=K$。Gaussian 加权空间非紧致，特征函数无正最大值，且零 Hessian 与非常值不矛盾，所以不违背紧流形严格界。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** (49.6) 给 $I(t)\le8e^{-4t}$，故 $I(1)\le8e^{-4}$。时刻一以后至平衡的熵降由 (49.3) 为 $\int_1^\infty I(t)\,dt\le2e^{-4}$，不必求完整的密度演化。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 记 $m_2=\int v^2\,d\mu$，则 $\int u^2=1+\varepsilon^2m_2$，$\log u^2=2\varepsilon v-\varepsilon^2v^2+O(\varepsilon^3)$，乘 $u^2$ 后积分为 $3\varepsilon^2m_2+O(\varepsilon^3)$。再减 $(\int u^2)\log(\int u^2)=\varepsilon^2m_2+O(\varepsilon^4)$，熵为 $2\varepsilon^2m_2+O(\varepsilon^3)$。紧致光滑性保证展开一致，右侧为 $(2/K)\varepsilon^2\int|\nabla v|^2$，除以 $2\varepsilon^2$ 取极限得 Poincaré 常数 $1/K$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** $p(t)=1+e^{2t}$。令 $p(t)=9$ 得 $t=(\log8)/2$，此时 $\|P_t v\|_9\le\|v\|_2$；更晚 $p(t)\ge9$，因概率测度上范数单调，也有同样估计。$p_0=1$ 时初始系数 $p_0-1=0$，公式中的指数始终为一，不能据此得到指数提升；原推导选的是 $p_0>1$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** 令 $A=\int e^{ax}\,d\mu=e^{a^2/(2K)}$，对矩母函数求导得 $\int xe^{ax}\,d\mu=(a/K)A$。所以 $\operatorname{Ent}_\mu(u^2)=a(a/K)A-A\log A=Aa^2/(2K)$；又 $u'=(a/2)u$，所以 $\int|u'|^2=a^2A/4$，乘 $2/K$ 恰等于熵，验证 Gaussian 等号，各积分皆有限。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 令 $a=e^{-Kt}$，由 Gaussian 矩母函数 $P_t\rho_0(x)=\exp(aq\cdot x-|q|^2/(2K)+(1-a^2)|q|^2/(2K))=\exp(aq\cdot x-a^2|q|^2/(2K))$。归一密度的均值为 $aq/K$，故 $\mathcal E(t)=a^2|q|^2/(2K)$；梯度 $\nabla\log\rho_t=aq$ 为常向量，$I(t)=a^2|q|^2$。微分有 $\mathcal E'(t)=-a^2|q|^2=-I(t)$，且 $I(t)=e^{-2Kt}I(0)$，两式都取等。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** 此时 $n-1=2,d=N-n=2,N-1=4$，差为 $m^2/2+q^2/2-(m-q)^2/4=(m+q)^2/4$。等号当且仅当 $q=-m$，即加权 Cauchy 不等式的两个归一分量一致。若还要求 (50.4) 中全部不等式成为等号，另须径向 Hessian 的非径向特征值全部相等且径向曲率取下界。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** $m_f=(n-1)/t,\ h=(N-1)/t$，故因 $N>n$ 比较严格。实际球体积 $\omega_n R^n$，模型 $V_{N,0}(R)=R^N/N$，体积比为 $N\omega_n R^{n-N}$，随正半径严格递减且在半径趋零时发散到正无穷。这和小球真实维数为 $n$ 一致。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** 用 (50.10) 得 $\mu(B(o,5))\le(5/2)^4\mu(B(o,2))\le3\cdot625/16=1875/16$。这里只使用了半径二的已知上界，而非将加权测度错误归一为某个模型测度。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 圆柱由平面沿第一坐标 $L$ 周期商去。从原点到 $(at,bt)$ 的最短长度由所有提升 $(at+kL,bt)$ 的最小范数给出。原提升在 $|at|\le L/2$ 时最短，所以若 $a\ne0$，$c(u)=L/(2|a|)$；若 $a=0$，切割时刻无穷。常权单位密度下，截断前 $J_f(t,u)=t$，截断为零在有限 $c(u)$ 处给一项 $-c(u)\delta_{c(u)}$ 的径向分布导数，恰为负项。一般常权只乘一个固定正系数。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 写 $s(t)=s_\kappa(t)^{N-1}$，体积比为 $Q(r)=\int_0^rHs/\int_0^rs$。由于 $H$ 非增，后续 $t>r$ 上 $H(t)\le H(r-)$，而 $H(r-)\le Q(r)$。故 $\int_r^R Hs\le Q(r)\int_r^Rs$，加到原积分即得 $Q(R)\le Q(r)$。若近基点严格递减，则在 $(0,\min(r,\epsilon))$ 的一段正测度集合上 $H(t)>H(r-)$，所以 $Q(r)>H(r-)$，后一段平均严格低于 $Q(r)$；$s>0$ 给 $Q(R)<Q(r)$。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** 由曲率假设，$\operatorname{Ric}(\gamma',\gamma')\ge(N-1)\kappa-q'+q^2/d$。代入指标型上界，积分的权重项为 $\int(q'\phi^2-q^2\phi^2/d)$。分部积分第一项为 $-2\int q\phi\phi'$，因为 $\phi$ 在端点零。于是
+$$
+ (n-1)\phi'^2-2q\phi\phi'-q^2\phi^2/d
+ =(N-1)\phi'^2-(q\phi+d\phi')^2/d.
+$$
+再减去 $(N-1)\kappa\phi^2$ 积分即得 (51.3)。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** 这里 $\kappa=5/(6-1)=1,\ d=3$，定理给 $\operatorname{diam}M<\pi$。若最短段长 $\pi$，正弦试探 $\phi=\sin t$ 使第一积分为零，平方项只能恒零，即 $q=-3\cot t$，积分给 $f(\gamma(t))=b-3\log\sin t$。它在端点趋于无穷，与权函数光滑矛盾。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 普通 Ricci 为 $(3-1)/2^2=1/2$ 倍度量，权函数常值，故最大 $\kappa=(1/2)/(9-1)=1/16$。模型上界 $4\pi$，实际直径 $2\pi$，比值二；满足严格不等式。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 此处 $f=\lambda|x|^2/2$ 对应 $\lambda=2,d=N-n=4$，故 $\operatorname{Ric}_f=2g$；有限维张量矩阵为 $2I-x\otimes x$。非径向特征值都是二，径向特征值为 $2-|x|^2$；$x=0$ 时所有方向都是二。在 $|x|\ge\sqrt2$ 时不再正定，超过此半径则径向特征值为负。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 模型密度为 $s_\kappa(t)^{N-1}=\sin^3t$，$V_{4,1}(\pi)=\int_0^\pi\sin^3t\,dt=4/3$，由关于 $\pi/2$ 的对称，$V_{4,1}(\pi/2)=2/3$。真实直径严格小于 $\pi$，故 $B(o,\pi)=M$；由相对体积界得 $\mu(M)\le a\,V_{4,1}(\pi)/V_{4,1}(\pi/2)=2a$。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** $a=e^x$，故 $da/a=dx$、$\nabla^2a/a=dx\otimes dx$，底平坦。式 (52.4) 给水平 $x,y$ 方向的 Ricci 值为 $-1,0$。圆的内在 Ricci 为零，(52.5) 给垂直值 $-\Delta a/a=-1$。总标量迹 $-1+0-1=-2$；用 (52.7) 代入 $|\nabla f|^2=1$ 亦为 $-2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 底单位球面 $\operatorname{Ric}_g=(n-1)g$，假定 $n\ge2$，常数权重使 $df,\nabla^2f$ 为零，有限维张量保持为 $(n-1)g$。纤维的曲率和尺度导数均为零，故垂直 Ricci 为零。式 (52.1) 给总高维体积 $e^{-c}\operatorname{vol}_g(S^n)\operatorname{vol}_hK$，与底加权体积之比为 $\operatorname{vol}_hK$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** 底函数沿垂直提升 $U$ 有 $Uu=0$。故 $\bar\nabla^2u(U,V)=U(Vu)-(\bar\nabla_UV)u=\bar g(U,V)\langle\nabla\log a,\nabla u\rangle$。换为垂直正交单位基，垂直块为 $-\langle\nabla f,\nabla u\rangle I_k/k$。交叉块为零，因为 $\bar\nabla_XU$ 垂直；水平块不变。对整个 Hessian 取迹得 $\Delta u-\langle\nabla f,\nabla u\rangle$，取平方范数得 $|\nabla^2u|^2+\langle\nabla f,\nabla u\rangle^2/k$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** $\bar\Delta u=4-(-6)=10$；三个垂直 Hessian 特征值均为 $-(-6)/3=2$。题设底 Hessian 为 $2g$，所以五个特征值全为二，平方范数为 $5\cdot4=20$，迹的平方除以维数为 $10^2/5=20$，等号成立。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** $a=e^{bx_1}$，$\nabla^2a/a=b^2dx_1\otimes dx_1$，故水平 $x_1$ 方向 Ricci 为 $-kb^2$，其余水平值为零。垂直值由 (52.5) 为 $-b^2-(k-1)b^2=-kb^2$。总标量为 $-k(k+1)b^2$；而 (52.7) 中 $\Delta f=0$、$|\nabla f|^2=k^2b^2$、$R_g=R_h=0$，也得到 $-(1+1/k)k^2b^2=-k(k+1)b^2$。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** $\Delta u=1$，Hessian 为 $I_n/n$，平方范数 $1/n$，Ricci 零，所以左侧为 $(n-1)\omega_nR^n/n$。边界 $z=0,v=R/n,H=(n-1)/R$。右侧为 $(n-1)R/n^2$ 乘边界面积 $n\omega_nR^{n-1}$，同样得到 $(n-1)\omega_nR^n/n$。因此平均曲率必须取迹而非除以维数的平均。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 边界 $\partial_\nu f=b$，所以 $H_f=n-1-b$。底 Ricci 零，$\nabla^2f=bI$，$df=b\,x\cdot dx$，故 $\operatorname{Ric}_f^N=bI-b^2 x\otimes x/(N-n)$（用 Euclidean 内积识别向量与余向量）。在单位球内，对于任意向量 $X$，$|\langle x,X\rangle|\le|X|$，从而张量至少为 $(b-b^2/(N-n))I$。题设 $0<b<N-n$ 保证系数正，可取 $\kappa=(b-b^2/(N-n))/(N-1)>0$。如果另有 $b\le n-1$，则边界 $H_f\ge0$，满足 Dirichlet 版本的全部条件；否则不能从此边界公式直接推出 (53.5)。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 对正特征值 $\lambda$ 的 Neumann 特征函数，$v=0$，所以右侧边界项为 $\int_{\partial M}\mathrm{II}(\nabla_\partial z,\nabla_\partial z)d\sigma_f\ge0$。将 Green 恒等式 $\int|\nabla u|^2=\lambda\int u^2$ 代入 (53.4)，得 $0\le (N-1)\lambda(\lambda/N-\kappa)\int u^2$，于是 $\lambda\ge N\kappa$。若取等，必要条件是 $\langle\nabla f,\nabla u\rangle=(N-n)\lambda u/N$。绝对值非零极大点处，即使在边界，切向梯度为零，Neumann 条件也使法向导数为零，故左侧零、右侧非零，排除等号。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 恒定正 $H_f=h$ 给 $\int_{\partial M}H_f^{-1}d\sigma_f=\sigma_f(\partial M)/h$。在光滑且 $N>n$ 的前提下，(53.6) 及其严格性推出 $\sigma_f(\partial M)>Nh\,\mu(M)/(N-1)$。无权 $N=n$ 的球有 $h=(n-1)/R$，所以右侧正好为 $n\omega_nR^{n-1}$，与面积相同；在该情形没有虚拟维额外平方带来的严格性。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 高度函数在赤道为零、半球内部为正，且 Hessian 的迹为 $\Delta u=-nu$，所以 $n$ 是 Dirichlet 特征值。单位球面的 Ricci 为 $(n-1)g$，赤道平均曲率为零，普通 Reilly 公式结合 $|\nabla^2u|^2\ge(\Delta u)^2/n$ 给任一正 Dirichlet 特征值至少为 $n$，故该函数的特征值即第一特征值。它自身 Hessian 纯迹，边界项为零，因此所有相关不等式取等。本章排除等号的条件是 $N>n$，并使用正的 $d=N-n$；这里 $d=0$，不适用该论证。
+
+</div>

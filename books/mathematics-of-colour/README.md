@@ -30,6 +30,8 @@
 21. [发出来的荧光又被吸收，怎样把每一轮的去向算清](21_fluorescent_reabsorption_paths_and_energy_accounting.md)
 22. [连续光谱反射率怎样确定物体色立体的边界](22_continuous_reflectance_zonoid_support_faces_and_discretization.md)
 23. [物体色立体的体积与最优反射带的条件](23_object_colour_solid_volume_and_conditional_optimal_spectral_bands.md)
+24. [旧照明下完全一样，换灯以后最多能差多少](24_metamer_fibre_diameter_and_row_distance.md)
+25. [旧照明还有测量误差，在哪些颜色上怎么猜都不可能更准](25_bounded_noise_minimax_colour_readout.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +44,5 @@
 第十章用两股通量计算纸层等散射材料怎样反射和透射，第十一章给出两种有效光学厚度的唯一反演、可行域和变暗时的误差界限。
 
 第二十章把纸面荧光的输入/输出波段拆成双谱表，核对光子与功率、逐行辨识；第二十一章以内部再吸收路径、出口可达性及几何尾界核对能量账。
+
+第二十四章求同色异谱在更换读数后的最大歧义；第二十五章加入有界读数误差，求全盒上的精确最坏误差与一条最优仿射规则。

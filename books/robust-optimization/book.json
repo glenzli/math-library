@@ -129,6 +129,16 @@
       "title": "第二十三章　一维分布可在 Wasserstein 球内变动时，尾部读数究竟能增加多少"
     },
     {
+      "id": "empirical-wasserstein-one-expectation-duality",
+      "file": "24_empirical_wasserstein_one_expectation_duality.md",
+      "title": "第二十四章　把经验分布挪近一点，最坏的平均读数怎样算"
+    },
+    {
+      "id": "closed-event-probabilities-and-transport-knapsack",
+      "file": "25_closed_event_probabilities_and_transport_knapsack.md",
+      "title": "第二十五章　要让更多样本落进一个区域，为什么应先移动离区域最近的质量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

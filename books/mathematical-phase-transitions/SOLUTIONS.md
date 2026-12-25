@@ -1186,3 +1186,401 @@ $$
 这一式显式体现了闭环颜色返回约束带来的非独立性。
 
 </div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_potts_ring_continuum_color_bridge.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** $p_n=(q-1)z_n/[1+(q-1)z_n]=1/2$，$\theta_n=1-qp_n/(q-1)=1/4$。返回概率为 $[1+2(1/4)^4]/3=43/128$。全程同色等同于四步都不变色，未条件化时概率为 $(1-p_n)^4=1/16$；它已经包含在返回事件中，故条件概率为 $(1/16)/(43/128)=8/43$。也等于定理25.1 中 $W=0$ 的概率。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 三个圆周间隔都等于 $1/3$。矩阵 $S(1/3)$ 每个非对角元均为 $(1-e^{-c/3})/3$。三点颜色互不相同有 $3!=6$ 种有序取法，每一种的三条配对边都用非对角元，因此
+$$
+               \Pr(\text{三色各不相同})
+                 =\frac{6[(1-e^{-c/3})/3]^3}{1+2e^{-c}}.
+$$
+若 $c=0$ 则为零；若 $c\to\infty$，趋于 $6/27=2/9$，即三个独立均匀颜色同时互异的概率。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 给定 $w$，未条件化构造独立抽取有序跳时和长度为 $w$ 的颜色跳链。此后返回事件只依赖颜色链的第零与最后一色，所以对任意时间集合 $E$，有
+$$
+ \Pr((\tau_1,\ldots,\tau_w)\in E\mid W=w,\text{返回})
+                  =\Pr((\tau_1,\ldots,\tau_w)\in E\mid W=w)
+$$
+只要返回事件在给定 $w$ 下有正概率。二色三跳不能返回，给定返回后的三跳事件为空；三色三跳可沿三个不同颜色形成三角闭步。当 $\lambda=0$ 时三跳基准自身也不发生，这里比较的是次数的可行性及在 $\lambda>0$ 时的条件律。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 若观测点 $i$ 前后的间隔为 $\ell_-,\ell_+$，将对应两因子对该点颜色求和，得到
+$$
+       \sum_{a_i}S(\ell_-)_{a_{i-1},a_i}S(\ell_+)_{a_i,a_{i+1}}
+                            =S(\ell_-+\ell_+)_{a_{i-1},a_{i+1}} .
+$$
+这正是删除该点后并成的一段，分母不变。最后只留一点时分子是 $S(1)_{a,a}$，其值不依赖颜色 $a$，且分母是所有对角元之和，所以每种颜色概率为 $1/q$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 两条路径按同样顺序过同样的颜色。只有落在至少一对对应跳时之间的时刻，两路径的颜色才可能不同；这些时间区间的总覆盖长度不超过各时刻误差的总和 $w/n$。因此积分差的绝对值不超过 $2\|f\|_\infty w/n$。当 $w=0$ 时，两条常量路径在耦合下完全相同。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_potts_bridge_occupation_spacing_mixtures.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 段数为 $(2,1,1)$，总参数为四。合并颜色二、三后，$L_1\sim\operatorname{Beta}(2,2)$，其密度为 $6u(1-u)$，均值为 $1/2$。由 (27.2)，$r_1=1/2$、$r_2=1/4$，分母 $w+2=5$，所以 $\operatorname{Cov}(L_1,L_2\mid a)=-1/40$。负关联与总占据只能等于一一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 起始色为第一色时，跳链 $1,2,1$ 给段数 $(2,1)$，第一色的占据密度为 $2u$。起始色为第二色时，段数为 $(1,2)$，密度是 $2(1-u)$。给定 $W=2$ 时两起始色仍等概率，因此两密度的平均恰为一，即 $[0,1]$ 上均匀。固定原点颜色的条件不能忽略，否则会少掉一种带相反偏置的情形。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 二色时 $c=2\lambda$，中心化指标的单点方差为 $1/4$。第二十五章给距离比例 $r=|s-t|$ 的协方差
+$$
+                  C(r)=\frac{e^{-cr}+e^{-c(1-r)}}{4(1+e^{-c})}.
+$$
+在正方形积分得 $2\int_0^1(1-r)C(r)\,dr$；因 $C(r)=C(1-r)$，这恰等于 $\int_0^1C(r)\,dr$。若 $\lambda>0$，积分为 $(1-e^{-c})/[2c(1+e^{-c})]=\tanh\lambda/(4\lambda)$。若 $\lambda=0$ 则 $C(r)$ 恒为 $1/4$，同样符合连续延拓。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 两跳返回的颜色路径是 $a,b,a$，$a\ne b$，每个有序颜色对等可能，所以访问对在 $\binom q2$ 个无序对中均匀。固定这两个颜色而不固定起始色时，两种起始选择同样可能。每种给段数 $(2,1)$ 或 $(1,2)$，混合为二维 $\operatorname{Dirichlet}(1,1)$，等价于随意指定一个颜色的比例 $U\sim\operatorname{Unif}[0,1]$，另一比例 $1-U$。其他颜色比例恒零。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 当 $\lambda\downarrow0$，$W=0$ 的概率 $1/\cosh\lambda$ 趋于一，所以 $L$ 依分布趋于 $\tfrac12\delta_0+\tfrac12\delta_1$。当 $\lambda\to\infty$，其均值恒为 $1/2$，(27.5) 方差趋零，故由 Chebyshev 不等式，$L\to1/2$ 依概率。这里先依据有限环极限得到各个有限 $\lambda$ 对应的桥族，再比较该族两端；并未证明有限环模型中任意发散的 $np_n$ 都可直接按这个桥构造作一致近似。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 若除待刷新位外的自旋和是 $T$，把该位取成 $+1,-1$ 时，总和分别变为 $T+1,T-1$。对数权重之差为
+$$
+ \frac{a_N}{2N}\bigl[(T+1)^2-(T-1)^2\bigr]+2b_N
+ =2(a_N T/N+b_N).
+$$
+因此重取正自旋的条件概率为 $[1+\tanh(a_N T/N+b_N)]/2$。原为负的那些位共有 $N(1-m)/2$ 个，移除待刷新位后 $T=Nm+1$，这给出 $r_+(m)$；原为正的位共有 $N(1+m)/2$ 个，$T=Nm-1$，用重取负值的概率给出 $r_-(m)$。$\pm1/N$ 来自去掉该位，不是在全磁化上随意加的修正。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 此时 $m=0,b_N=0$，由奇性 $\tanh(-a_N/N)=-\tanh(a_N/N)$，两个速率同为 $N[1+\tanh(a_N/N)]/4$。故
+$$
+ B_N(0)=0,\qquad D_N(0)=2[1+\tanh(a_N/N)]\to2.
+$$
+二次变差率趋于二，SDE 的噪声系数取平方根给 $\sqrt2$，不是二。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 在紧 $x$ 区间内 $r_++r_-\sim N/2$，空间跳长还是 $\delta_N=2N^{-3/4}$，换时钟后所得二次变差率为
+$$
+ N^\zeta\delta_N^2(r_++r_-)\sim2 N^{\zeta-1/2}.
+$$
+只有 $\zeta=1/2$ 给有限非零极限；更小的 $\zeta$ 给零，更大的给局部发散。这个计算选择当前空间缩放下的时间，不自动给出其他时间或空间缩放的过程极限。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 记 $z=a_Nm+b_N=N^{-1/4}x+N^{-3/4}(\alpha x+\gamma)$。于是 $z-m=N^{-3/4}(\alpha x+\gamma)$，$N^{3/4}z^3\to x^3$，且 $N^{3/4}O(z^5)\to0$。代入得到 $\gamma+\alpha x-x^3/3$。若 $\alpha>0,\gamma=0$，零点为 $0,\pm\sqrt{3\alpha}$；漂移导数在零处为 $\alpha>0$、在两非零根处为 $-2\alpha<0$。这是确定性漂移的局部性质，扩散中的噪声仍会使路径移动。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 用 $(x\pm\delta_N)^2-x^2=\pm2x\delta_N+\delta_N^2$ 乘各自的速率，直接得到 $\mathcal A_N x^2=2xB_N+D_N$。在纯临界极限，$\mathcal A x^2=2-2x^4/3$，当 $|x|<3^{1/4}$ 时为正，当 $|x|>3^{1/4}$ 时为负。纯漂移方程的平方导数只有 $-2x^4/3$，会漏掉噪声在中央提供的正贡献二。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 记其他位在 Gibbs 律下的边际为 $\nu$，该位的两个条件概率为 $q_+,q_-$。两种状态的平衡概率分别是 $\nu q_+,\nu q_-$，从 $+$ 到 $-$ 的跳率为 $q_-$，反向为 $q_+$；两边的加权率同为 $\nu q_+q_-$。钟速率统一乘二只给两边同乘二，平衡律和详细平衡不变，但时钟会变快。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** $\mathcal A v=v''+Bv'=p^{-1}(p v')'$，所以 $\int u\mathcal A v\,p=\int u(pv')'=-\int u'v'p$，边界项因紧支持而为零。能量只使用 $g'$，故 $g$ 加常数无影响。若用 $\int fg\,p$ 计算，常数的改变为该常数乘 $\int f p=0$，也是零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** $f p=-Bp=-p'$，全轴积分为零，而 $H(x)=\int_x^\infty(-p'(y))\,dy=p(x)$，故 $g'=1$，$I_f=\int p=1$。直接积分 SDE，得
+$$
+ \int_0^T f(X_t)\,dt=X_0-X_T+\sqrt2\,W_T.
+$$
+平衡时两端差项二阶矩有统一界，随机项方差为 $2T$，交叉项至多 $O(\sqrt T)$。所以方差除以 $T$ 趋于二，与 $2I_f$ 相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** $y e^{-y^4/12}$ 是奇函数，故从负 $x$ 到无穷远的尾积分与从 $|x|$ 开始的正侧尾积分相等；再除以偶对称的 $p(x)$ 得 $g'$ 为偶。令 $u=y^2/\sqrt{12}$，
+$$
+ g'(x)=\frac{\sqrt{3\pi}}2\,e^{x^4/12}
+       \operatorname{erfc}\!\left(\frac{x^2}{\sqrt{12}}\right),\qquad
+ \operatorname{erfc}(s)=\frac2{\sqrt\pi}\int_s^\infty e^{-u^2}\,du .
+$$
+由正侧积分表示，$g'(x)$ 严格为正；尾部按命题 29.2 有 $O(|x|^{-2})$，在有限区间连续有界，故平方乘 $p$ 的积分有限且严格为正。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 新的过程可写成 $Y_t=X_{2t}$，其平衡边际仍为 $p$，所以静态方差不变。但两时刻协方差变为 $C_f(2t)$，积分为原来的一半 $I_f/2$；相应时间平均方差系数等于 $I_f$，是原来 $2I_f$ 的一半。若走 Poisson 方程，新算子中 $g/2$ 解 $-(2\mathcal A)(g/2)=f$，同样得到 $\langle f,g/2\rangle_p=I_f/2$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 差分沿 $e_j$ 对模式 $e^{ik\cdot x}$ 乘以 $e^{ik_j}-1$，因此能量二次型的符号为 $\sum_j|e^{ik_j}-1|^2=D(k)$。在允许的频率上恰在 $k=0$ 处为零，这就是所有角度同时加同一个常数的方向。角差向量 $\delta_x-\delta_0$ 与常数正交，它在 $k=0$ 的分量为零，所以只对 $k\ne0$ 模式取逆便能算出角差方差；移掉零模式不会规定两点的角差。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 用几何级数将非零模式的 $2(1-\cos kr)/D(k)$ 写成 $|\sum_{s=0}^{r-1}e^{iks}|^2$。暂把 $k=0$ 补进去，再做周期频率求和，因为 $0\le s,t<r<L$，正交性给
+$$
+  \frac1L\sum_k\left|\sum_{s=0}^{r-1}e^{iks}\right|^2=r .
+$$
+补入的 $k=0$ 项为 $r^2/L$，扣掉后乘 $T/J$，得到 $V_L(r)=(T/J)r(1-r/L)$。固定 $r$ 时趋于 $Tr/J$；同时式子在 $r$ 和 $L-r$ 间对称，从两边绕到同一点的描述一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 方差写成 $2T\int(1-\cos(k\cdot x))/D_J(k)\,dk/(2\pi)^2$，其中 $D_J(k)=2\sum_{j=1}^2J_j(1-\cos k_j)$。近零处用 $J_1k_1^2+J_2k_2^2$ 替代分母，误差积分有界。令 $y_j=\sqrt{J_j}k_j$，得 Jacobian 因子 $1/\sqrt{J_1J_2}$，相位中的位置变为 $x'_j=x_j/\sqrt{J_j}$，分母变成 $|y|^2$。变换后的低频区域内可再取一个固定小圆盘，环外仍有界。由二维极坐标计算得到 $(2\pi)^{-1}\log|x'|+O(1)$；由于两刚度固定为正，$\log|x'|-\log|x|$ 有界。乘回 $2T/\sqrt{J_1J_2}$ 即得所求系数。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 去掉角向面积常数，积分为 $\int_0^\delta s^{d-3}ds$。$d=1$ 是二次倒数的发散积分，$d=2$ 是对数发散，$d=3$ 有限。于是三维可把 $1/D$ 和 $\cos(k\cdot x)/D$ 各自看成可积函数的积分，后者用 Riemann–Lebesgue 衰减。二维各项在零频分开就不再可积，且固定 $x$ 时余弦在零频附近接近一；必须在同一个分子里用 $1-\cos(k\cdot x)$ 消除奇性。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 式 (30.4) 给 $\log C(r)=-\eta\log r+O(1)$，其中 $\eta=T/(2\pi J)$。相减后
+$$
+ \log[C(r^2)/C(r)]
+   =-\eta(2\log r-\log r)+O(1)=-\eta\log r+O(1).
+$$
+故极限为 $-T/(2\pi J)$。若只知 $V(x)=O(\log|x|)$，不知道其主项的系数，也不知道在不同距离的归一值是否收敛，就不能确定相减后的极限。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 对度数 $m$，最小能量为 $\pi Jm^2\log(R/a)$。度数 $2$ 给度数 $1$ 的四倍；度数 $-1$ 和 $1$ 的代价相等。常相位的度数零，能量确为零；但例如只随半径平滑转动的相位场度数也为零，径向梯度可以非零，所以实际能量未必为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 选 $R_0$ 使以同一中心画的半径 $R_0$ 圆已包住两核，则任何半径 $R>R_0$ 的同心外圆环中，较大圆上的总度数为 $2$。由 (31.1) 圆环能量至少为 $4\pi J\log(R/R_0)$，随 $R\to\infty$ 发散。中性对的大圈总度数为零，(31.2) 的构造还给出远场梯度衰减为距离的平方倒数，因而可有有限全平面能量。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 各在两点周围取半径从 $a$ 到 $d/2$ 的圆环，除可能相接的边界点外互不交。环内每个同心圆的度数依次为 $+1$ 或 $-1$，所以能量合计至少 $2\pi J\log(d/(2a))$。反过来，定理 31.2 构造的中性涡旋对具有这两个度数，其能量为 $2\pi J\log(d/a)+O(J(a/d)^2)$。上下界夹出下确界为 $2\pi J\log(d/a)+O(J)$。这一步不要求 (31.2) 的场就是最小能量解。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 对 (31.2) 直接微分，
+$$
+ H_{\rm pair}'(d)
+  =\frac{2\pi J}{d}+\frac{2\pi J a^2}{d^3(1-a^2/d^2)}
+  =\frac{2\pi J d}{d^2-a^2}>0 \quad(d>2a).
+$$
+所以在这个场族中，分得越开就要付越多核心外能量。导数的首项为 $2\pi J/d$，余项为 $O(Ja^2/d^3)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 大尺度总权重为 $\int s^{1-b}ds$，带偶极长度平方的为 $\int s^{3-b}ds$。$b=3$ 时前者如 $s^{-2}$ 可积，后者如常数而线性增长；$b=4$ 时前者如 $s^{-3}$ 可积，后者如 $s^{-1}$ 而对数增长。有界的圆核修正不改变这些阶。这只描述孤立对的数目与响应两种不同权重；真实格点模型的多对相互作用和大尺度有效刚度并未进入计算，因此不能从这两条积分直接确定其相变温度。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由 $(K^{-1})'=-K'/K^2$，得 $x'=-\pi K'=4\pi^4 K^2 y^2$。再用 $\pi K=2-x,\ y=v/(4\pi)$，化为 $x'=(1-x/2)^2v^2$；$v'=xv$ 同时成立。将 $(1-x/2)^2=1-x+x^2/4$ 展开，舍弃的最低总次数项是 $-xv^2$（三次），并非二次的 $v^2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+取唯一的 $c>0$ 使 $x_0=-m\coth(mc)$，则
+$$
+ x(\ell)=-m\coth[m(\ell+c)],\qquad
+ v(\ell)=\frac{m}{\sinh[m(\ell+c)]}.
+$$
+它既满足 $x'=x^2-m^2$、$v^2=x^2-m^2$，也匹配初值的正活度。$x+m\sim-2m e^{-2m(\ell+c)}$，$v\sim2m e^{-m(\ell+c)}$。两率之差来自活度的平方才等于 $x^2-m^2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+对 $x_0=-v_0$，$x=-v_0/(1+v_0\ell)$、$v=v_0/(1+v_0\ell)$，正时间越长越靠近原点。对 $x_0=v_0$，$x=v=v_0/(1-v_0\ell)$，直到离开近临界范围前不断增长。这类最低阶 ODE 的发散时间 $1/v_0$ 不是把稀涡旋近似外推为真实无限活度的依据。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+对称时 $\ell_*=(2/\sqrt\delta)\arctan(b/\sqrt\delta)$，所以 $\ell_*=\pi/\sqrt\delta-2/b+O(\delta)$。若初值为零，只积正半段，得到 $\pi/(2\sqrt\delta)-1/b+O(\delta)$。主系数改变是因为少走了临界瓶颈的负半侧，不是温差发散的幂次变了。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+令 $m=\sqrt{x_0^2-v_0^2}$，有 $x_b>x_0>m$。分离变量得到
+$$
+ \ell_b=\frac1{2m}
+   \left[\log\frac{x-m}{x+m}\right]_{x_0}^{x_b}>0,
+$$
+在固定 $x_b$ 时有限。这里的 $\delta=-m^2<0$ 与流向低活度固定点的一侧相同，但 $x$ 在正半支、向右增加；当 $x_0<-v_0$ 时它却在负半支，趋近 $-m$ 而到不了正截点。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+令 $z=1-x/2$，则 $dx=-2\,dz$，$2x/F(x)=4(1-z)/z^2$。积分为 $8(1/z+\log z-1)$（减去 $x=0$ 的值）。在零点展开得 $x^2+\frac23x^3+O(x^4)$，故 $x<0$ 时
+$$
+ v=\sqrt{\Phi(x)}=-x\bigl(1+x/3+O(x^2)\bigr).
+$$
+相对于直线 $v=-x$，首个相对改动是 $x/3$。绝对改动是 $-x^2/3+O(|x|^3)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+同样作 $x=\sqrt D\,u$，但现在左端固定为 $-u_0$，右端趋向 $+\infty$。原来的支配界 $C/(1+u^2)$ 不变，故极限为
+$$
+ \int_{-u_0}^{\infty}\frac{du}{1+u^2}=\frac\pi2+\arctan u_0 .
+$$
+$u_0=0$ 仅穿过右半，给 $\pi/2$；让 $u_0$ 随后趋向无穷则逼近原定理的 $\pi$。改变的是入口在临界缩放坐标中的位置。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\Phi(x_\infty)=x_\infty^2(1+O(x_\infty))=-D$。在负根上得 $x_\infty=-\sqrt{-D}+O(|D|)$，故 $K_R=2/\pi+\sqrt{-D}/\pi+O(|D|)$。在 $D>0$ 时已经穿到正的 $x$ 并离开这段近临界区域，稀涡旋假设此后不再提供同样可靠的预测，不能由此直接算出另一侧的大尺度刚度。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+在负临界分支，$v=\sqrt{\Phi(x)}=-x[1+O(x)]$，故 (33.4) 给 $v(\ell)=\ell^{-1}+O(\log\ell/\ell^2)$。新的 $\ell$ 斜率是 $1/4+(c-1/8)/\ell$ 加可积的项；积分负对数斜率后为
+$$
+ G(R)\sim A(R/a)^{-1/4}[\log(R/a)]^{1/8-c}.
+$$
+$O(v)$ 即使趋零，也不一定可积，足以与主 $1/\ell$ 项一起修改对数幂。若只有 $O(v)$ 上界而无首项系数，更无法锁定新的对数幂。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+此时 $\Phi(x)=x^2/f_0+O(|x|^3)$，做同样换元 $x=\sqrt D\,u$ 后，归一化的积分被积函数趋于 $[f_0(1+u^2/f_0)]^{-1}=(f_0+u^2)^{-1}$。初值和截点固定在零点两侧且 $F$ 有正下界，所以仍可用 $C/(1+u^2)$ 支配。积分极限是 $\pi/\sqrt{f_0}$；原定理用 $f_0=1$。这里没有改变幂次 $D^{-1/2}$，只改变时间标度的系数。
+
+</div>
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** 由 $\varepsilon u'=(1-u^2)/\sqrt2=\sqrt{2W(u)}$，梯度密度 $\varepsilon u'^2/2=W(u)/\varepsilon$ 与势能密度处处相等。各项可作变量代换，$\int_{\mathbb R} W(u)/\varepsilon\,dx=\int_{-1}^1W(s)/\sqrt{2W(s)}\,ds=\tfrac12\int_{-1}^1\sqrt{2W(s)}ds=\sqrt2/3$。所以每一部分恰为总量的一半，合计 $2\sqrt2/3$，没有残留 $\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** 等号条件变为 $\varepsilon u'=\sqrt{\alpha}(1-u^2)/\sqrt2$，故 $u(x)=\tanh[\sqrt\alpha(x-x_0)/(\sqrt2\varepsilon)]$。过渡长度尺度由 $\varepsilon$ 变为 $\varepsilon/\sqrt\alpha$，同时界面代价 $\int_{-1}^1\sqrt{2W_\alpha(s)}ds=\sqrt\alpha\,2\sqrt2/3$。势阱越深，壁越窄，却越昂贵，而不是在宽度变小的同时能量也变小。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** 若正相长度为 $\ell_+$，则 $\ell_+-(6-\ell_+)=2$，所以 $\ell_+=4$、负相长度 $2$。在自由区间可取 $(0,4)$ 为正相、$(4,6)$ 为负相，只有一个界面，极限能量 $\sigma$。圆周上取一个长度 $4$ 的正相弧，剩下负弧长度 $2$，两弧有两个交界，极限为 $2\sigma$。对每个界面使用居中奇对称的过渡形状与拼接，两端纯相台阶的差积分为零，故严格保持平均 $1/3$；这给达到两种极限的恢复序列。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** 在更大区间 $(-1,L+1)$ 上，令每个 $u_\varepsilon$ 左外侧恒为 $b_0$、右外侧恒为 $b_L$。边界数据相同，故扩展仍在 $H^1$ 内，且新增区域的能量为零。扩展后的 $L^1$ 极限则会在端点迹不匹配时多一个从 $b_0$ 或 $b_L$ 跳到相反值的跃迁。定理 34.2 应用于扩展区域，给下界 $\sigma(\#J_u+\mathbf1_{u(0+)\ne b_0}+\mathbf1_{u(L-)\ne b_L})$。反向恢复时，原来内部的跃迁照旧；在不匹配端点内侧距端点约 $3\varepsilon|\log\varepsilon|$ 处再居中放一条同样的截断过渡，使端点一侧为指定纯相。层距端点趋零而代价为 $\sigma+o(1)$，几何上不改变内侧 $L^1$ 极限。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** 常数 $m$ 的梯度项为零，$F_\varepsilon(m)=LW(m)/\varepsilon$，其中 $W(m)>0$，故趋正无穷。若另一列有界能量函数在 $L^1$ 中趋于 $m$，定理 34.2 要求极限取值仅为 $\pm1$，矛盾。即使理想两值振荡中的比例给出了平均 $m$，每点有 $|u-m|\ge1-|m|>0$，无法在 $L^1$ 中趋于该常数；弱平均不等于强收敛到材料中间相。
+
+</div>
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1　解。** 此时 $k_n=n$，$b=1$。守恒方程的率为 $n^2(1-n^2/25)$，正增长当且仅当 $0<|n|<5$，即 $\pm1,\pm2,\pm3,\pm4$。连续最优 $k^2=25/2$，而 $3^2=9$ 与 $4^2=16$ 距 $12.5$ 相同，故 $\pm3,\pm4$ 并列最快，率皆为 $144/25$。$n=\pm5$ 中性，$n=0$ 对守恒方程也中性。非守恒 Allen–Cahn 的率 $1-n^2/25$ 在 $n=0$ 最大为一；它允许均匀地离开不稳定平衡，守恒方程却必须在正负空间变形之间补偿总量。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2　解。** 令 $z=m^2$，得到 $\dot z=2z(1-z)$。求解 logistic 方程并取正根，$m(t)=[1+(m(0)^{-2}-1)e^{-2t}]^{-1/2}$。首次达到 $1/\sqrt3$ 对应 $1+(m(0)^{-2}-1)e^{-2t}=3$，故 $t_*=\tfrac12\log[(m(0)^{-2}-1)/2]>0$。每个 Fourier 模幅 $v_n$ 满足 $\dot v_n=[1-3m(t)^2-\varepsilon^2 k_n^2]v_n$；随着 $m(t)$ 变大，系数持续减小，最终趋于 $-2-\varepsilon^2 k_n^2$。均匀轨道自己的移动不能被忽略，初始不稳定系数不是长期固定的指数。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3　解。** 例如取均匀初值 $m(0)=1/2$，Allen–Cahn 给 $\dot m(0)=m(0)(1-m(0)^2)=3/8>0$，此后向 $1$ 演化，总量 $Lm(t)$ 改变。任意有限时 $0<m(t)<1$，$\mu=m^3-m\ne0$，故 $\dot{\mathcal E}=-L(m^3-m)^2<0$。同一初值若用 Cahn–Hilliard，$\mu$ 空间上恒定，所以 $\mu_{xx}=0$、$\mu_x=0$，解保持 $1/2$ 且能量不变。一个模型要化学势本身消掉，另一个只要求它空间上不变即可停止。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4　解。** $B_2^\ast\operatorname{sech}y=3\operatorname{sech}y\tanh y$，平方积分为 $9\int_{-1}^1z^2dz=6$（令 $z=\tanh y$）。归一化函数 $\varphi=\sqrt{3/2}\operatorname{sech}y\tanh y$ 是奇函数，零核 $\operatorname{sech}^2 y$ 为偶，故正交。又 $B_2B_2^\ast\operatorname{sech}y=3\operatorname{sech}y$，作用 $B_2^\ast$ 可知 $B_2^\ast B_2\varphi=3\varphi$，所以 $\mathscr L\varphi=(3/2)\varphi$，恰达到正谱下界。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5　解。** 因 $\mathscr Lq'=0$ 且 $\mathscr L$ 自伴，线性解为 $v(t)=\alpha q'+e^{-t\mathscr L}h$，其中 $\|v(t)-\alpha q'\|_2\le e^{-3t/2}\|h\|_2$。同时 $q(x-d)-q(x)=-d q'(x)+O_{L^2}(d^2)$，余项可用 $\|q''\|_2 d^2/2$ 控制。于是 $\alpha q'$ 对应一阶的界面位移 $d=-\alpha$，并不是一个改变过渡层内部形状的增长模。这个识别只是一阶线性意义上的平移解释，不能据此确定任意大非线性扰动最终选择哪一条平移壁。
+
+</div>

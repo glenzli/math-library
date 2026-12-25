@@ -6178,3 +6178,2844 @@ $$
 只支持 $n=0$，令 $\widetilde u_N(0,\tau)=(1+\tau^2)^{-1/2}\chi(\tau/N)$，其中截断 $\chi$ 光滑、$0\le\chi\le1$、在 $[-1,1]$ 等于一、$[-2,2]$ 外零。记 $K_N=\int(1+\tau^2)^{-1/2}\chi(\tau/N)d\tau$，则 $K_N\ge\int_{-N}^N(1+\tau^2)^{-1/2}d\tau\to\infty$。$X^{s,1/2}$ 范数平方为 $\int (1+\tau^2)^{-1/2}\chi(\tau/N)^2d\tau\le K_N$，而时间零处空间常数为 $K_N/\sqrt{2\pi}$，故 $H^s$ 范数与源范数之比至少 $\sqrt{K_N/(2\pi)}\to\infty$。这否定临界连续时间点迹的统一界，也说明以同一调制 $L^1$ 控制的端点转移方法失效。但是 $L^6$ 的时空积分并不要求某个固定时刻的点迹受控，故该例本身没有否定另一种更精细的临界六范数估计。
 
 </div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+令 $\tau=\phi(\xi)$；在单调区间上 $d\tau$ 的绝对 Jacobian 为 $|\phi'|d\xi$。带权波的时间 Fourier 表达为
+$$
+h_x(\tau)=e^{ix\xi(\tau)}\widehat f(\xi(\tau))/\sqrt{|\phi'(\xi(\tau))|}
+$$
+（支像之外补零）。由时间 Plancherel 和反换元，
+$$
+\|v(x,\cdot)\|_2^2=\int_{\phi(I)}|h_x(\tau)|^2d\tau=\int_I|\widehat f(\xi)|^2d\xi.
+$$
+若有多个不交频率支 $I_j$，分别得 $h_{j,x}$。每个 $\tau$ 至多 $N$ 个非零项，故 $|\sum_jh_{j,x}|^2\le N\sum_j|h_{j,x}|^2$，积分给 $\|v(x,\cdot)\|_2^2\le N\|f\|_2^2$；当支像互不重叠时平方和逐点恰相等，故恢复单支精确式。所有公式对频率乘模一相位依然成立。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+Airy 相位 $\xi^3$ 在两半轴单调，导数为 $3\xi^2$，两个支像分别为正负半轴，故带权 $\sqrt3|\xi|$ 的波具有精确 $\|f\|_2$ 时间范数。在非零频率上 $\partial_x$ 乘子 $i\xi$ 和 $|\xi|$ 仅差单位模相位，因此
+$$
+\|\partial_x V(t)f(x)\|_{L_t^2}^2=\frac13\|f\|_2^2.
+$$
+直接换元得时间 Fourier 变换为 $ie^{ix\xi}\widehat f(\xi)/(3\xi)$、$\xi=\sqrt[3]{\tau}\ne0$。因 $d\tau=3\xi^2d\xi$，平方范数无零频发散。对 Fourier 支撑远离零且光滑紧致的 $f$ 先证此式，然后用该类在 $L^2$ 的稠密性及上界延拓到所有 $L^2$ 初值，定义固定空间点的时间 $L^2$ 迹。对于 Schwartz 初值，可截掉零频和大频率，由 $\xi\widehat f$ 可积逐点恢复普通导数，从而延拓与原波相符。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+沿 $x_0+vt$ 相位变为 $\phi_v(\xi)=\xi^3+v\xi$，导数 $3\xi^2+v$。当 $v\ge0$，相位全轴严格递增（$v=0$ 的单点导数零按两支处理），故权 $\sqrt{|3\xi^2+v|}$ 产生精确单支时间范数。若 $v<0$，令 $a=\sqrt{-v/3}$，临界点 $-a,a$ 的相位值分别为 $2a^3,-2a^3$，所以两侧增支和中间减支的像共同重合于 $(-2a^3,2a^3)$。每个普通值至多三反像，带权波时间范数至多 $\sqrt3\|f\|_2$。
+
+选非零 $h\in C_c^\infty((-2a^3,2a^3))$，在三支上取 $\widehat f(\xi)=e^{-ix_0\xi}|\phi_v'(\xi)|^{1/2}h(\phi_v(\xi))$，其余处零。每支远离临界点，时间 Fourier 变换恰为 $h$，合计为 $3h$。输入平方范数由三支换元为 $3\|h\|_2^2$，故左右范数比为 $3/\sqrt3=\sqrt3$，证明锐性。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+$\phi(\xi)=\xi^2$ 的权为 $\sqrt2|\xi|^{1/2}$。单一半轴上相位单调，故 $|D_x|^{1/2}U(t)f(x)$ 的时间范数精确为 $\|f\|_2/\sqrt2$。全频率上两个半轴的时间频率像都是正半轴，故带 $\sqrt2|\xi|^{1/2}$ 权的范数至多 $\sqrt2\|f\|_2$，除 $\sqrt2$ 即得全频率常数一。
+
+为检验锐性，取非零 $h\in C_c^\infty((0,\infty))$，固定 $x_0$，令 $\widehat f(\xi)=e^{-ix_0\xi}\sqrt{2|\xi|}h(\xi^2)$。两支带相位导数平方根权的时间变换均为 $h$，而输入范数为 $\sqrt2\|h\|_2$。故半阶导数波在 $x_0$ 的时间范数为 $2\|h\|_2/\sqrt2=\|f\|_2$，上界达到。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+$\phi(\xi)=\xi^{2m+1}$ 在全实轴严格递增，导数 $(2m+1)\xi^{2m}$ 在零点外为正。两半轴支像不相交；其平方根权为 $\sqrt{2m+1}|\xi|^m$。普通 $m$ 阶空间导数乘子 $(i\xi)^m$ 与 $|\xi|^m$ 仅差单位模相位，因此对传播 $V_m(t)$，每个固定空间点满足
+$$
+\|\partial_x^m V_m(t)f(x)\|_{L_t^2}=(2m+1)^{-1/2}\|f\|_2.
+$$
+先在非零紧频域证明再由稠密性延拓；非零初值全部给同一范数比，因此常数精确。
+
+</div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+对 $f\in L^2$ 取内积与 $\int V(-s)\partial_xF(s)ds$ 配对。先取光滑 $f,F$，利用酉伴随及空间导数的分部积分，配对绝对值至多
+$$
+\int_\mathbb R\|F(x,\cdot)\|_2\|\partial_xV(s)f(x)\|_2dx
+=\frac1{\sqrt3}\|F\|_{L_x^1L_t^2}\|f\|_2 .
+$$
+取所有单位 $f$ 上确界得到对偶估计，并可由稠密性延拓。令 $u_0=\int V(-s)\partial_xF(s)ds$，利用传播群律及导数交换（先在光滑类），
+$$
+\partial_xV(t)u_0=\partial_x^2\int_\mathbb R V(t-s)F(s)ds .
+$$
+再用齐次平滑，得其 $L_x^\infty L_t^2$ 范数至多 $\|F\|_{L_x^1L_t^2}/3$。若积分仅在 $s<t$，上述 $u_0$ 变为随输出时间变化的函数，齐次估计不再是作用于同一初值的时间积分，故不能直接以此给迟后平滑界。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+先取空间 Fourier，时间上卷积核为 $\mathbf1_{r>0}e^{-\epsilon r+i\xi^3r}$；其普通 Fourier 积分
+$$
+\int_0^\infty e^{-\epsilon r+i(\xi^3-\tau)r}dr
+=\frac1{\epsilon+i(\tau-\xi^3)}.
+$$
+空间二阶导数乘子为 $-\xi^2$，所以时空乘子为 $-\xi^2/(\epsilon+i(\tau-\xi^3))=-i\xi^2/(\xi^3-a)$，其中 $a=\tau-i\epsilon$。三个单根满足 $r_j^3=a$，对数微分给 $\xi^2/(\xi^3-a)=\sum_j(\xi-r_j)^{-1}/3$。取 $a$ 的角度 $\theta\in(-\pi,0)$，根角为 $\theta/3,\theta/3+2\pi/3,\theta/3+4\pi/3$。第一、第三根位于下半平面，第二根位于上半平面；无实根。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+若 $\operatorname{Im}r>0$，
+$$
+\int_0^\infty i e^{i(r-\xi)x}dx=1/(\xi-r);
+$$
+若 $\operatorname{Im}r<0$，则在负半轴积分 $-ie^{i(r-\xi)x}$ 也得同值。故按普通 Fourier 核卷积规范，$-i\xi^2/(\xi^3-a)$ 的空间核为
+$$
+K_{\tau,\epsilon}(x)=\frac13\mathbf1_{x>0}\sum_{\operatorname{Im}r_j>0}e^{ir_jx}
+-\frac13\mathbf1_{x<0}\sum_{\operatorname{Im}r_j<0}e^{ir_jx}.
+$$
+相应半轴每项指数均模不超过一；正半轴一项、负半轴两项，故一致上界为 $2/3$。对时间 Fourier 后的输入 $\widehat F_t$ 卷积，并逐 $\tau$ 取绝对值，
+$$
+|\mathcal F_t(\partial_x^2w_\epsilon)(x,\tau)|\le(2/3)\int|\widehat F_t(y,\tau)|dy .
+$$
+再取 $L^2_\tau$，由 Minkowski 与 Plancherel，
+$$
+\|\partial_x^2w_\epsilon(x,\cdot)\|_2\le(2/3)\int\|\widehat F_t(y,\cdot)\|_2dy
+=(2/3)\|F\|_{L_x^1L_t^2}.
+$$
+右端无关 $x,\epsilon$，故得所求混合范数界。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+在光滑且时间紧支撑、空间 Schwartz 的输入类中，对固定 $x,t$，积分只涉及有界的 $s$ 区间，且 $\partial_x^2V(t-s)F(s)(x)$ 由 $(2\pi)^{-1/2}\int|\xi^2\widehat F(\xi,s)|d\xi$ 控制；该支配量可积。阻尼因子 $e^{-\epsilon(t-s)}$ 在 $s<t$ 模不超过一，且趋向一。因此逐点强制去阻尼，得到 $\partial_x^2w_\epsilon(x,t)\to\partial_x^2\int_{-\infty}^tV(t-s)F(s)ds$。由对时间平方积分使用 Fatou，
+$$
+\left\|\partial_x^2\int_{-\infty}^tV(t-s)F(s)ds(x)\right\|_{L_t^2}
+\le(2/3)\|F\|_{L_x^1L_t^2}.
+$$
+逐 $x$ 同一上界给所求混合范数估计。光滑紧支撑类在 $L_x^1(L_t^2)$ 中稠密，输出空间 $L_x^\infty(L_t^2)$ 完备，因此光滑逼近输出为 Cauchy 列，极限不依赖逼近方式，得到唯一连续延拓。区间输入可零延拓，故常数与区间长度无关。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+对光滑数据写
+$$
+u(t)=V(t)f+\int_0^t V(t-s)\partial_xF(s)ds .
+$$
+齐次能量恰为 $\|f\|_2$，对非齐次项用 $V(t)$ 酉性将其化为 $\int_0^t V(-s)\partial_xF(s)ds$ 的范数。第一题对偶界限制于 $0\le s\le t$，故
+$$
+\sup_{0\le t\le T}\|u(t)\|_2
+\le\|f\|_2+\frac1{\sqrt3}\|F\|_{L_x^1L_t^2([0,T])}.
+$$
+齐次项的一阶导数局部时间范数由第104章精确平滑界控制（限制时间只会减小范数）。非齐次项空间导数为迟后传播的二阶导数积分，第四题估计与 $T$ 无关，故
+$$
+\|\partial_xu\|_{L_x^\infty L_t^2([0,T])}
+\le\frac1{\sqrt3}\|f\|_2+\frac23\|F\|_{L_x^1L_t^2([0,T])}.
+$$
+对一般 $L^2$ 初值和所述混合范数输入可由已有两类有界延拓定义对应输出；同样的估计成立。
+
+</div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+因 $\varphi''$ 连续且绝对值 $\ge\lambda$，符号固定，故 $\varphi'$ 严格单调。令 $h=\sqrt\lambda$，若 $|\varphi'|\le h$ 区域非空，其内任意两点间距不超过 $2h/\lambda$（导数的变化至少为 $\lambda$ 乘距离），所以该区域振荡积分绝对值至多 $2/\sqrt\lambda$。其补最多两个区间。在任一个 $[c,d]$，通过 $e^{i\varphi}=(e^{i\varphi})'/(i\varphi')$ 分部积分，
+$$
+\left|\int_c^d e^{i\varphi}dx\right|\le 2/h+\int_c^d |\varphi''|/|\varphi'|^2dx.
+$$
+最后积分为 $1/\varphi'$ 的总变差，因 $\varphi'$ 单调且固定符号，倒数同样单调、值域长度至多 $1/h$，故每一区间贡献至多 $3/h$。两种区域相加，$2/\sqrt\lambda+6/\sqrt\lambda=8/\sqrt\lambda$。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+相位 $u^3+\eta u$ 的二导数为 $6u$，故在两个外半轴 $|u|\ge1$ 的任意有限截断上，应用前题各得 $8/\sqrt6$；中间区间长度至多二。因此任意 $R>0,\eta$ 有统一积分绝对值界 $C_0=2+16/\sqrt6$。当固定 $\eta$ 而 $|u|$ 充分大，一阶导数 $3u^2+\eta\ge c u^2>0$。对尾部用分部积分，边界项至多常数乘 $A^{-2}$，剩余项界来自 $\int_A^\infty6u/(3u^2+\eta)^2du=O(A^{-2})$，另一端同理，故极限存在。在 $\eta$ 有界集合，选同一足够大的 $A$ 即得一致尾界，极限连续。
+
+当 $t>0$ 时在核内令 $u=t^{1/3}\xi$，得 $K_t(x)=t^{-1/3}K_1(xt^{-1/3})$；当 $t<0$，令 $\xi\mapsto-\xi$，将问题变为正时间 $|t|$ 且空间坐标 $-x$，故 $K_t(x)=|t|^{-1/3}K_1(\operatorname{sgn}(t)x|t|^{-1/3})$。由前面无量纲界 $\|K_t\|_\infty\le C_0|t|^{-1/3}/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+对有限频率截断，$\xi$ 的积分范围有限、$f\in L^1$，所以 Fubini 得
+$$
+K_{t,R}*f(x)=\frac1{2\pi}\int_{-R}^R e^{ix\xi+it\xi^3}\left(\int e^{-iy\xi}f(y)dy\right)d\xi
+=\frac1{\sqrt{2\pi}}\int_{-R}^R e^{ix\xi+it\xi^3}\widehat f(\xi)d\xi .
+$$
+Schwartz 初值的 $\widehat f$ 可积，故右边趋 $V(t)f(x)$。前题给 $|K_{t,R}|\le C_A|t|^{-1/3}$ 一致于空间及截断参数，所以左边通过 $C_A|t|^{-1/3}|f(y)|$ 的可积支配趋 $K_t*f(x)$。从而
+$$
+\|V(t)f\|_\infty\le\|K_t\|_\infty\|f\|_1\le C_A|t|^{-1/3}\|f\|_1 .
+$$
+通过 $L^1$ 稠密性可延拓；对于 $L^1\cap L^2$ 初值，以两范数同时收敛的 Schwartz 逼近，得到相同的卷积与酉传播极限。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+酉界为 $L^2\to L^2$ 常数一，色散边界为 $L^1\to L^\infty$ 常数 $C_A|t|^{-1/3}$。设从前者向后者的插值参数为 $\theta$，则 $1/r=(1-\theta)/2$、$1/r'=(1-\theta)/2+\theta$，故 $\theta=1-2/r$。Riesz–Thorin 得
+$$
+\|V(t)f\|_r\le(C_A|t|^{-1/3})^\theta\|f\|_{r'}
+=C_A^{1-2/r}|t|^{-(1-2/r)/3}\|f\|_{r'}.
+$$
+$r=6$ 时 $\theta=2/3$，时间幂 $-2/9$；$r=4$ 时 $\theta=1/2$，时间幂 $-1/6$。端点 $r=2,\infty$ 分别是原始酉界和色散界。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+由 $v=u^3$ 换元，
+$$
+K_1(0)=\frac1{3\pi}\int_0^\infty v^{-2/3}\cos v\,dv .
+$$
+对 $\epsilon>0$，Gamma 公式给 $\int_0^\infty v^{-2/3}e^{-(\epsilon-i)v}dv=\Gamma(1/3)(\epsilon-i)^{-1/3}$。在尾部 $[A,\infty)$，分部积分 $e^{iv}$ 后，$v^{-2/3}e^{-\epsilon v}$ 的端点值和总变差各最多 $A^{-2/3}$，故尾界统一为 $2A^{-2/3}$（含 $\epsilon=0$）。有限区间上支配收敛，故阻尼极限等于条件积分。令 $\epsilon\to0$，主支复幂趋 $e^{i\pi/6}$，取实部给
+$$
+K_1(0)=\Gamma(1/3)\cos(\pi/6)/(3\pi)>0.
+$$
+由缩放，$|K_t(0)|=|t|^{-1/3}K_1(0)$。用 $L^1$ 范数一的近似单位与连续有界核卷积，其原点值趋 $K_t(0)$，所以传播算子范数至少为该值。已有上界与之同阶，因此若声称另一时间幂且常数对所有 $t\ne0$ 统一，取 $t\to0$ 或 $\infty$ 必矛盾。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+空间色散使时间核为 $|t-s|^{-\gamma}$，$\gamma=(1-2/r)/3$。要将时间 $L^{q'}$ 送入 $L^q$，HLS 的阶取 $1-\gamma$，需 $1/q=1/q'-(1-\gamma)=\gamma-1/q$，即 $\gamma=2/q$，等价 $3/q+1/r=1/2$。当 $2<r\le\infty$，$0<\gamma\le1/3$，$q\ge6$ 且 $q'$ 在 $(1,\infty)$，有 $1/q'-(1-\gamma)=1/q>0$，故分数积分条件满足。对 $r=4$，$3/q=1/4$ 得 $q=12$；$r=6$ 时 $3/q=1/3$ 得 $q=9$；$r=\infty$ 时 $3/q=1/2$ 得 $q=6$。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+对测试 $F$，定义 $T^*F=\int_\mathbb R V(-s)F(s)ds$。用酉性保证 $L_x^2$ 积分存在并有
+$$
+V(t)T^*F=\int V(t-s)F(s)ds=TT^*F(t).
+$$
+色散估计及 Minkowski（空间无穷指数用绝对值、取上确界）给
+$$
+\|TT^*F(t)\|_r\le C_A^{1-2/r}\int |t-s|^{-\gamma}\|F(s)\|_{r'}ds .
+$$
+由前题时间 HLS，$\|TT^*F\|_{L^qL^r}\le D_r\|F\|_{L^{q'}L^{r'}}$。伴随恒等和 Hölder 给
+$$
+\|T^*F\|_2^2=\int\langle TT^*F(t),F(t)\rangle dt
+\le D_r\|F\|_{L^{q'}L^{r'}}^2.
+$$
+故 $T^*$ 范数至多 $\sqrt{D_r}$。由输入范数中的测试稠密性，该映射有唯一连续延拓至一般输入。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+由第2题，$\left|\int\langle V(t)f,F(t)\rangle dt\right|\le\sqrt{D_r}\|f\|_2\|F\|_{L^{q'}L^{r'}}$。当 $1<r,q<\infty$，混合范数对偶即给齐次估计。若 $r=\infty$，先取 Schwartz $f$，$u(t,x)$ 联合连续且全时空有界，$M(t)=\sup_{\mathbb Q}|u(t,x)|$ 可测。给任意非负有界紧支撑时间函数 $a$ 及 $\varepsilon>0$，按有理数枚举选可测的首个 $x_j(t)$ 使 $|u(t,x_j)|>M(t)-\varepsilon$，并选可测的离散小半径 $r(t)$ 使区间内值与中心差至多 $\varepsilon$。利用中心的单位相位 $\theta(t)$，取
+$$
+F(t,x)=a(t)\theta(t)\mathbf1_{\{|x-x_j(t)|\le r(t)\}}/(2r(t)).
+$$
+则 $\|F\|_{L_t^{6/5}L_x^1}=\|a\|_{6/5}$，且配对实部至少为 $\int a(M-2\varepsilon)$。该测试可在固定有界时间区间上用光滑紧支撑输入近似于 $L^{6/5}L^1$，因为 $u$ 有界，配对收敛由 Hölder 保证。因此取配对界，令 $\varepsilon\to0$，得 $\int aM\le\sqrt{D_\infty}\|f\|_2\|a\|_{6/5}$。标量对偶给 $\|u\|_{L^6L^\infty}\le\sqrt{D_\infty}\|f\|_2$；最后经 Schwartz 初值在 $L^2$ 稠密、有界估计和混合空间完备性延拓，即得所求，而没有滥用 $L^\infty$ 的 Banach 对偶。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+对迟后积分直接取空间范数，
+$$
+\|\mathcal DF(t)\|_r\le C_A^{1-2/r}\int_{s<t}|t-s|^{-\gamma}\|F(s)\|_{r'}ds .
+$$
+因被积标量非负，放宽至全实轴后应用时间 HLS，得 $\|\mathcal DF\|_{L_t^qL_x^r}\le D_r\|F\|_{L_t^{q'}L_x^{r'}}$。能量界则由
+$$
+\mathcal DF(t)=V(t)T^*(\mathbf1_{\{s<t\}}F),\qquad
+\|\mathcal DF(t)\|_2\le\sqrt{D_r}\|\mathbf1_{\{s<t\}}F\|_{L^{q'}L^{r'}}
+\le\sqrt{D_r}\|F\|_{L^{q'}L^{r'}}
+$$
+得到，对 $t$ 取上确界成立。一般输入由输入范数稠密延拓。若只研究 $[0,T]$，将 $F$ 在区间外置零，则当 $t\in[0,T]$ 时迟后积分就是从零至 $t$，两常数与 $T$ 无关。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+置 $f_\lambda(x)=\lambda^{1/2}f(\lambda x)$，空间积分换元给 $\|f_\lambda\|_2=\|f\|_2$，而 Fourier 变换为 $\lambda^{-1/2}\widehat f(\xi/\lambda)$。传播积分置 $\eta=\xi/\lambda$，得到 $V(t)f_\lambda(x)=\lambda^{1/2}V(\lambda^3t)f(\lambda x)$。逐层空间、时间换元给
+$$
+\|V(t)f_\lambda\|_{L_t^qL_x^r}
+=\lambda^{1/2-1/r-3/q}\|V(t)f\|_{L_t^qL_x^r},
+$$
+无穷指数时相应倒数取零。若所求统一界对某非零初值的所有缩放成立且其混合范数有限正，则 $\lambda$ 的这个幂必须为零，否则令 $\lambda\to0$ 或 $\infty$ 即可击破与 $\lambda$ 无关的上界。因此 $3/q+1/r=1/2$ 必要，但该尺度条件本身未证明有界估计。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+对 $\Phi(\xi,\eta)=(\xi+\eta,\xi^3+\eta^3)$，微分矩阵
+$$
+D\Phi=\begin{pmatrix}1&1\\3\xi^2&3\eta^2\end{pmatrix},
+\qquad |\det D\Phi|=3|\eta-\xi||\eta+\xi|.
+$$
+在 $\zeta=\xi+\eta\ne0$ 时 $\tau=\xi^3+\eta^3=\zeta^3-3\zeta\xi\eta$，所以给定 $(\zeta,\tau)$，积为 $P=(\zeta^3-\tau)/(3\zeta)$。两频率即 $w^2-\zeta w+P=0$ 的两根。若 $\xi\ne\eta$，判别式 $\Delta=\zeta^2-4P=(\xi-\eta)^2>0$，有序分支 $\xi<\eta$ 的逆就是
+$$
+(\xi,\eta)=\left(\frac{\zeta-\sqrt\Delta}2,\frac{\zeta+\sqrt\Delta}2\right).
+$$
+在开区域 $\zeta\ne0,\Delta>0$ 上此逆光滑，Jacobian 非零。除去同频与反射频率直线后，整个映射的两个原像是该有序分支和它的交换，因此做换元时须计入两个有序贡献。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+记 $F(\xi,\eta)=\widehat f(\xi)\widehat g(\eta)$。在原双重积分中把 $\xi>\eta$ 的部分交换坐标，得到 $\xi<\eta$ 上的 $J^{1/2}(F(\xi,\eta)+F(\eta,\xi))$；两条退化直线为零测集。可先限 $J>\epsilon$，再取极限。按题1可逆换元 $d\zeta d\tau=Jd\xi d\eta$，因此在二维酉逆 Fourier 常数 $(2\pi)^{-1}$ 下，时空 Fourier 密度为 $(F(\xi,\eta)+F(\eta,\xi))/\sqrt J$。其平方积分换回输入坐标恰消掉 $J$，得
+$$
+\|\mathcal B(f,g)\|_2^2=\int_{\Omega_0}|F(\xi,\eta)+F(\eta,\xi)|^2d\xi d\eta .
+$$
+全积分可由有序域的有限积分控制，故截断可取极限并用 Plancherel。由于被积函数交换对称，域 $\Omega_0$ 的积分为全平面的半数，展开全平面两个模平方项之和为 $2\|\widehat f\|_2^2\|\widehat g\|_2^2$，复交叉项为 $2\operatorname{Re}(\int\widehat f\overline{\widehat g}\int\widehat g\overline{\widehat f})=2|\langle f,g\rangle|^2$。因此除二即精确公式 $\|f\|_2^2\|g\|_2^2+|\langle f,g\rangle|^2$。频域光滑紧支撑初值的结论经双线性界延拓到 $L^2$，故公式仍成立。$J^{1/2}$ 内含 $\sqrt3$，若改用不含三的权，范数平方应除三。$g=f\ne0$ 时上界二取等。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+若两频段 $E,F$ 不交，则对任意有序点 $(\xi,\eta)$，$F(\xi,\eta)$ 与其交换项不可能同时非零（同一变量不可能同时落在两个支撑）。无权乘积换元后 Fourier 密度为 $(F(\xi,\eta)+F(\eta,\xi))/J$，平方换回输入坐标后权为 $J^{-1}$，而交叉项消失；两项各自输入区域重新拼回 $E\times F$，故
+$$
+\|U(t)f\,U(t)g\|_2^2=\iint_{E\times F}\frac{|\widehat f(\xi)|^2|\widehat g(\eta)|^2}{3|\xi^2-\eta^2|}d\xi d\eta.
+$$
+若 $J\ge j_0>0$，该式上界为 $\|f\|_2^2\|g\|_2^2/j_0$，以有界紧支撑频谱近似即可延拓。低频 $|\xi|\le N/2$、高频 $|\eta|\ge N$ 时 $|\eta^2-\xi^2|\ge N^2-N^2/4=3N^2/4$，故 $J\ge9N^2/4$，开平方即系数 $2/(3N)$。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+设 $\xi\in[N,N+h]$、$\eta\in[N+2h,N+3h]$，$0<h\le N$，则 $h\le\eta-\xi\le3h$、$2N\le\eta+\xi\le2N+4h\le6N$。因此 $6Nh\le J\le54Nh$。因频段不交，使用题3积分恒等式，直接压住分母得
+$$
+\frac{\|f\|_2^2\|g\|_2^2}{54Nh}\le\|U(t)fU(t)g\|_2^2\le
+\frac{\|f\|_2^2\|g\|_2^2}{6Nh}.
+$$
+对归一化初值开平方，上下界均为常数倍 $(Nh)^{-1/2}$。该结果不是说任意两个高频段都如此，而是利用明确的和频 $\sim N$ 与差频 $\sim h$；这组矩形同时表明两参数的幂次具有匹配下界。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+选 $E=[N,N+h],F=[-N+2h,-N+3h]$，$0<h<N/4$。则 $2N-3h\le|\xi-\eta|\le2N$，所以差频大；但 $2h\le\xi+\eta\le4h$，故 $0<6h(2N-3h)\le J\le24Nh$。取两个频域光滑非零函数分别支撑于两个区间的内部并归一化 $\|f\|_2=\|g\|_2=1$，由题3得到
+$$
+\|U(t)f\,U(t)g\|_2^2\ge\frac1{24Nh},\qquad
+\|U(t)f\,U(t)g\|_2\ge(24Nh)^{-1/2}.
+$$
+固定 $N$，令 $h\downarrow0$，虽然两频段的距离始终大于 $5N/4$，乘积范数却无界。若仅用差频的正下界宣称某个统一有限乘积常数，就与此反例矛盾。Airy 相位的频率导数为 $x+3t\xi^2$，一致解释了正负对称频率的传播速度相同。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+二维酉 Fourier 逆变换为 $(2\pi)^{-1}\iint e^{i(x\xi+t\tau)}\widehat u(\tau,\xi)d\tau d\xi$。令 $\tau=\lambda+\xi^3$，内层空间积分乘 $(2\pi)^{-1/2}$ 正好为 $U(t)f_\lambda$，其中 $\widehat f_\lambda(\xi)=\widehat u(\lambda+\xi^3,\xi)$，得到
+$$
+u=(2\pi)^{-1/2}\int e^{it\lambda}U(t)f_\lambda d\lambda.
+$$
+同时由 $d\tau=d\lambda$ 及 Plancherel 知 $\|u\|_{X^{0,b}}^2=\int\langle\lambda\rangle^{2b}\|f_\lambda\|_2^2d\lambda$。当 $b>1/2$，Cauchy–Schwarz 给 $\int\|f_\lambda\|_2d\lambda\le C_b\|u\|_{X^{0,b}}$，$C_b^2=\int(1+\lambda^2)^{-b}d\lambda$。用 Gamma 表示和 Tonelli，
+$$
+C_b^2=\frac1{\Gamma(b)}\int_0^\infty t^{b-1}e^{-t}\int_\mathbb R e^{-t\lambda^2}d\lambda\,dt
+=\frac{\sqrt\pi}{\Gamma(b)}\int_0^\infty t^{b-3/2}e^{-t}dt
+=\frac{\sqrt\pi\Gamma(b-1/2)}{\Gamma(b)}.
+$$
+有限性要求 $b>1/2$。$U(t)$ 酉且强连续，故调制积分的 $L^2_x$ 范数有可积主控 $\|f_\lambda\|_2$，得连续时间代表。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+分别代入两个自由叠加公式，因 $\mathfrak B$ 只作用空间频率，得
+$$
+\mathfrak B(u,v)=\frac1{2\pi}\iint e^{it(\lambda+\mu)}\mathcal B(f_\lambda,g_\mu)d\lambda d\mu .
+$$
+时间指数模为一，Minkowski 与第108章 $\|\mathcal B(f,g)\|_2\le\sqrt2\|f\|_2\|g\|_2$ 给
+$$
+\|\mathfrak B(u,v)\|_2\le\frac{\sqrt2}{2\pi}\int\|f_\lambda\|_2d\lambda\int\|g_\mu\|_2d\mu
+\le\frac{\sqrt2 C_b^2}{2\pi}\|u\|_{X^{0,b}}\|v\|_{X^{0,b}}.
+$$
+对初始光滑紧支撑的时空 Fourier 密度这些积分直接合法，由所得连续双线性界延拓到一般输入；且右边的自由波积分可在 $L^2_{t,x}$ 理解。若两输入空间支撑不交，每个切片初值也不交，第108章交叉配对项消失，故常数 $\sqrt2$ 改为一。若支撑为低高频，第108章无权乘积估计为 $2\|f_\lambda\|_2\|g_\mu\|_2/(3N)$，用同一调制叠加与 Minkowski 得 $\|uv\|_2\le(2/(3N))(C_b^2/(2\pi))\|u\|_{X^{0,b}}\|v\|_{X^{0,b}}$。由时间 $L^2_x$ 代表与局部积分收敛，所得乘积与通常乘积一致。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+令 $f_R(x)=R^{1/2}f(Rx)$，由换元 $\|f_R\|_2=\|f\|_2$、$\widehat f_R(\xi)=R^{-1/2}\widehat f(\xi/R)$，$g_R$ 同理。加权振荡积分中设 $\xi=R\xi',\eta=R\eta'$，两初值密度乘 $R^{-1}$、权 $J^{1/2}$ 乘 $R$、双频率体积乘 $R^2$，指数变为 $i(Rx(\xi'+\eta')+R^3t(\xi'^3+\eta'^3))$。因此
+$$
+\mathcal B(f_R,g_R)(t,x)=R^2\mathcal B(f,g)(R^3t,Rx).
+$$
+取平方，$R^4$ 正好与 $dt\,dx$ 变换后的 $R^{-4}$ 抵消，故全时空平方范数不变。若在 $|t|\le T_0$ 的原波平方积分为 $c_0>0$，则新波在 $|t|\le T_0/R^3$ 的平方积分仍恰为 $c_0$。取相互不交的非零初值支撑时第108章保证全时空范数平方为 $\|f\|_2^2\|g\|_2^2>0$，故确可选这样一个有限 $T_0$。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+$L>4$，取光滑 $\chi_L$ 支撑 $[1,2L]$、在 $[2,L]$ 为一且介于零和一，定义 $\widehat\psi_L=\chi_L(\lambda)/(\lambda\sqrt{\log L})$。则
+$$
+\|\psi_L\|_{H^{1/2}}^2
+=\frac1{\log L}\int_1^{2L}\frac{\langle\lambda\rangle\chi_L^2}{\lambda^2}d\lambda
+\le\sqrt2\frac{\log(2L)}{\log L}\le C.
+$$
+若 $|t|\le1/(4L)$，支撑内 $|t\lambda|\le1/2$，所以酉 Fourier 逆变换的实部至少为 $(2\pi)^{-1/2}\cos(1/2)\log(L/2)/\sqrt{\log L}\ge c\sqrt{\log L}$。取上题非零自由双线性波与 $R^3\ge4LT_0$，令 $u_L=\psi_L U(t)f_R,v_L=\psi_L U(t)g_R$，它们的时空 Fourier 密度分别是 $\widehat\psi_L(\tau-\xi^3)\widehat f_R(\xi)$ 和 $\widehat\psi_L(\tau-\xi^3)\widehat g_R(\xi)$。所以输入 $X^{0,1/2}$ 范数等于 $\|\psi_L\|_{H^{1/2}}\|f\|_2,\|\psi_L\|_{H^{1/2}}\|g\|_2$，有界。
+
+乘子不作用时间，故输出为 $\psi_L^2\mathcal B(f_R,g_R)$。集中区间 $|t|\le T_0/R^3$ 包含于 $|t|\le1/(4L)$，所以其平方范数至少为 $c^4(\log L)^2 c_0$，趋于无穷。这与假定统一端点估计矛盾。初值及时间函数均可取光滑紧频谱，故时空密度也光滑紧频谱，输入可以为 Schwartz 函数。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+在 $|\lambda|\le L$ 的调制带内，端点 Cauchy–Schwarz 给
+$$
+\int\|f_\lambda\|_2d\lambda
+\le\left(\int_{-L}^L(1+\lambda^2)^{-1/2}d\lambda\right)^{1/2}\|u\|_{X^{0,1/2}}
+=\big[2\log(L+\sqrt{1+L^2})\big]^{1/2}\|u\|_{X^{0,1/2}} .
+$$
+第二输入同样；Minkowski 双重积分及自由加权界使两次因子相乘，故对 $L\ge2$ 有 $\|\mathfrak B(u,v)\|_2\le C\log L\,\|u\|_{X^{0,1/2}}\|v\|_{X^{0,1/2}}$。上题反例的调制支撑在 $[1,2L]$，输入范数一致有界而输出范数至少为 $c^2\sqrt{c_0}\log L$。若改用统一调制半径 $2L$，其对数与 $\log L$ 同阶，故任何 $o(\log L)$ 的代价都不可能作为统一估计。对 $b<1/2$，逐点权满足 $\langle\lambda\rangle^{2b}\le\langle\lambda\rangle$，故同一个反例输入范数在 $X^{0,b}$ 下依然有界，而输出仍发散；所以不能期待任何该范围内的全频统一估计。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+在任一子区间 $[u,v]$ 上若 $\phi'$ 单调且 $|\phi'|\ge\lambda$，则
+$$
+\int_u^v e^{i\phi(y)}dy
+=\left[\frac{e^{i\phi(y)}}{i\phi'(y)}\right]_u^v
+-\int_u^v e^{i\phi(y)}\left(\frac1{i\phi'(y)}\right)'dy .
+$$
+端点项至多 $2/\lambda$，积分绝对值至多 $2/\lambda$，因为 $1/\phi'$ 单调，其总变差至多 $2/\lambda$。如果 $|\phi''|\ge\mu$ 且同号，则 $\phi'$ 单调，满足 $|\phi'|\le\sqrt{\mu}$ 的区间长度至多 $2/\sqrt{\mu}$（平均值定理）。其余两段各用第一界，故任意子区间无权积分至多 $C/\sqrt\mu$。令 $F(y)=\int_u^y e^{i\phi(z)}dz$，对可微权 $w$ 用 $\int_u^v wF'=w(v)F(v)-\int_u^v w'F$，得到加权界为对应无权界乘 $\|w\|_\infty+\int|w'|$。截短后各导数下界、单调性、权的范数或全变差都不会恶化，因而常数统一。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+令 $\eta=|a|\xi$，$d\xi\,|\xi|^{-1/2}=|a|^{-1/2}d\eta\,|\eta|^{-1/2}$，相位为 $\sigma\eta+\beta\eta^3$，其中 $\sigma=a/|a|$、$\beta=b/|a|^3$。只需证明余下积分统一有界。负轴代换为正轴时相位换号，无影响；小于一的正轴绝对积分至多二。
+
+对 $\eta\in[R,2R]$、$R=2^j\ge1$，权的上确界与全变差之和 $\le2R^{-1/2}$。记 $\gamma=|\beta|R^2$。若 $\gamma\le1/24$，则 $|\phi'|\ge1-12\gamma\ge1/2$；若 $\gamma\ge1$，$|\phi'|\ge3\gamma-1\ge2\gamma$。一阶界给每段加权积分 $\le CR^{-1/2}$。其余 $1/24<\gamma<1$ 时 $|\phi''|\ge6\gamma/R>1/(4R)$，故二阶界给每段 $\le CR^{-1/2}\sqrt R=C$。四个不同的此类二进区间将使最大 $\gamma$ 至少为最小的 $4^3=64$ 倍，而所允许范围之比不足 $24$，所以至多三个。所有非近驻点区间的和由 $\sum_{j\ge0}2^{-j/2}$ 控制，近驻点的有限个常数亦有界。还原因子得到 $|K_{\epsilon,M}(a,b)|\le C|a|^{-1/2}$；任何端点截断都只取了所估计二进区间的子区间。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+按 $2^{-j-1}r\le|x-y|<2^{-j}r$，$j\ge0$，内段每个环的积分至多
+$$
+(2^{-j-1}r)^{-1/2}\int_{|x-y|<2^{-j}r}|g(y)|dy
+\le C2^{-j/2}r^{1/2}Mg(x) .
+$$
+求和为 $Cr^{1/2}Mg(x)$。外段应用 Hölder，得到
+$$
+\int_{|x-y|\ge r}|x-y|^{-1/2}|g(y)|dy
+\le \left(\int_{|z|\ge r}|z|^{-2}dz\right)^{1/4}\|g\|_{4/3}
+=2^{1/4}r^{-1/4}\|g\|_{4/3}.
+$$
+若 $Mg(x)>0$ 且有限，令 $r=(\|g\|_{4/3}/Mg(x))^{4/3}$，两项均为常数乘 $\|g\|_{4/3}^{2/3}(Mg(x))^{1/3}$；若任一点的 $Mg=0$，其一切中心区间中 $g$ 几乎处处零，积分也为零。若 $Mg=\infty$，该集合由 Hardy–Littlewood 极大不等式为零测集。取四次方积分，利用
+$$
+\|I_{1/2}g\|_4^4\le C\|g\|_{4/3}^{8/3}\int(Mg)^{4/3}
+\le C'\|g\|_{4/3}^{8/3+4/3}=C'\|g\|_{4/3}^4 .
+$$
+即得到所需有界性，任意 $g$ 的符号不影响对绝对值的主控。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+令 $T$ 为本章有限频率算子。对 $g$ 有界且紧支撑，有限频率确保 Fubini，伴随的频率因子是 $|\xi|^{-1/4}$、相位共轭。将 $T^*g$ 代回 $T$，合成核
+$$
+(2\pi)^{-1}\int_{\epsilon<|\xi|<M}
+e^{i[(x-y)\xi+(t(x)-t(y))\xi^3]}|\xi|^{-1/2}d\xi .
+$$
+由前两题，$|TT^*g(x)|\le CI_{1/2}|g|(x)$，故 $\|T^*g\|_2^2\le C\|g\|_{4/3}^2$。显式频率积分与紧支撑试验函数配对合法，对偶、稠密性给 $\|Th\|_4\le C\|h\|_2$。常数与 $t(x)$ 无关。
+
+令 $h(\xi)=|\xi|^{1/4}\widehat f(\xi)$，$f$ 为 Schwartz，$Th$ 是在 $t(x)$ 处的截断自由波。在有限时间集合中选达到最大模的最小指标，选择集合由有限个可测不等式刻画而可测。于是 $Th$ 的模等于对应有限最大值。频率截断误差由 $\int_{|\xi|\le\epsilon\ \text{或}\ |\xi|\ge M}|\widehat f(\xi)|d\xi$ 控制，随截断消去统一趋零。Fatou 保留同一 $L^4$ 界。令有限时间集合依次包含前 $n$ 个有理数，最大值单调增到有理时间上确界；时间连续性使其等于全时间上确界，单调收敛完成证明。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+由 $\widehat f_R(\xi)=R^{-1/2}\widehat f(\xi/R)$ 和逆 Fourier 积分换元 $\xi=R\eta$，有 $U(t)f_R(x)=R^{1/2}U(R^3t)f(Rx)$。对任意实时间取上确界，$\mathcal M_A f_R(x)=R^{1/2}\mathcal M_Af(Rx)$。取四次方积分，则 $\|\mathcal M_A f_R\|_4=R^{1/4}\|\mathcal M_Af\|_4$。同样 $\|f_R\|_{\dot H^s}=R^s\|f\|_{\dot H^s}$。非零且频谱在 $[1,2]$ 的 Schwartz 函数两边均有限，且左边非零（包含 $t=0$）。若统一界成立，则 $R^{1/4-s}$ 在全部 $R>0$ 必有界，故指数只能为零。对 $N\le|\xi|\le2N$ 的频谱，
+$$
+\|f\|_{\dot H^{1/4}}^2=\int|\xi|^{1/2}|\widehat f|^2d\xi
+\le(2N)^{1/2}\|f\|_2^2 .
+$$
+代入极大界得 $CN^{1/4}\|f\|_2$；归一化尺度的非零初值经放缩也达到该数量级。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+取 $\|f_j-f\|_{H^{1/4}}\le2^{-j}$ 的 Schwartz 近似，$w_j=f_{j+1}-f_j$ 满足 $\sum \|w_j\|_{\dot H^{1/4}}<\infty$。上一章给出 $\sum_j\|\mathcal M_A w_j\|_4<\infty$；Minkowski 与单调收敛说明非负函数的和 $G=\sum \mathcal M_Aw_j$ 属于 $L^4$，故有限几乎处处。在 $G(x)<\infty$ 的点，
+$$
+\sup_t|U(t)f_k(x)-U(t)f_j(x)|\le\sum_{\ell=j}^{k-1}\mathcal M_A w_\ell(x)\to0 \quad(k\ge j\to\infty).
+$$
+故有全时间的一致极限 $u(t,x)$，每个这样的 $x$ 对时间连续。$L^2$ 酉性给 $\|U(t)(f_j-f)\|_2=\|f_j-f\|_2\to0$，固定时间取几乎处处收敛子列，得 $u(t,\cdot)=U(t)f$ 作为 $L^2$ 等价类。在零时刻特别有 $u(0,x)=f(x)$ 几乎处处。另一套近似提供的连续代表 $v$ 也在每个有理时刻与 $U(t)f$ 几乎处处相同，剔除可数个零测集以后，连续性保证 $u(t,x)=v(t,x)$ 对全时间成立。这样既有逐点初值收敛，又不会把不同时间的不可数零测集未经论证地合并。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+$W=c\sqrt N$；代换 $\xi=N+Wr$，有 $\int W^{-1}|\psi((\xi-N)/W)|^2d\xi=\|\psi\|_2^2=1$，因此 $\|f_N\|_2=1$。频谱支撑在 $[N,N+W]$；在 $N\ge1,c\le1/10$ 下，$N\le\langle\xi\rangle\le\sqrt5N$，故
+$$
+\min(1,5^{s/2})N^s\le\|f_N\|_{H^s}\le\max(1,5^{s/2})N^s,
+$$
+这对负 $s$ 也有效。对 $\xi=N+h$，
+$$
+x(N+h)+t(N+h)^3=xN+tN^3+(x+3tN^2)h+3tNh^2+th^3 .
+$$
+选 $t=-x/(3N^2)$ 恰好消除一阶项，变为 $2xN/3-xh^2/N-xh^3/(3N^2)$。残差模在 $x\in[-2,-1],0\le h\le c\sqrt N$ 上不超过 $2c^2+2c^3/(3\sqrt N)<1/4$。时间选择为正且属于 $[1/(3N^2),2/(3N^2)]$，所以趋零一致。此带宽取得二阶相位的可控常数量级。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+给定 $\delta>0$，对充分大的 $N$，上题的 $t_N(x)$ 总在 $(0,\delta)$ 中。去掉常数相位后，由 $\widehat f_N\ge0$ 和残差模不超过 $1/4$，
+$$
+\left|U(t_N(x))f_N(x)\right|
+\ge\frac{\cos(1/4)}{\sqrt{2\pi}}\int\widehat f_N(\xi)d\xi
+=\frac{\cos(1/4)}{\sqrt{2\pi}}\sqrt c\,N^{1/4}\int_0^1\psi(r)dr .
+$$
+严格正的系数与 $x,N$ 无关。因此任意 $1\le p\le\infty$ 的区间 $L^p$ 极大范数至少为 $c_0N^{1/4}$，因为区间长度为一。若统一估计 $\|\sup_{0<t<\delta}|U(t)f|\|_{L^p([-2,-1])}\le C\|f\|_{H^s}$ 成立，代入便需 $c_0N^{1/4}\le C_sN^s$，对 $s<1/4$ 矛盾。对 $1\le p\le4$，有限区间 Hölder 以及上一章全局 $L^4$ 极大界完成 $s=1/4$ 的上界。也可将 $f_N$ 除以 $N^s$ 使右端一致有界，那么左端在整个区间超过随 $N$ 趋无穷的阈值，排除了统一的相应弱型范数界。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+对紧光滑 $\widehat u$ 使用 $\tau=\xi^3+\lambda$ 换元和酉 Fourier 逆变换，
+$$
+u(t,x)=(2\pi)^{-1/2}\int e^{it\lambda}U(t)f_\lambda(x)d\lambda,\quad
+\|u\|_{X^{1/4,b}}^2=\int\langle\lambda\rangle^{2b}\|f_\lambda\|_{H^{1/4}}^2d\lambda .
+$$
+逐点取模并对 $t$ 取上确界后，积分可由 $\mathcal M_A f_\lambda$ 主控。Minkowski 和自由估计给
+$$
+\|\sup_t|u|\|_4\le C\int\|f_\lambda\|_{H^{1/4}}d\lambda
+\le C\left(\int(1+\lambda^2)^{-b}d\lambda\right)^{1/2}\|u\|_{X^{1/4,b}} .
+$$
+积分在 $b>1/2$ 有限。取光滑紧频谱的稠密近似 $u_j$，使误差 $\|u_j-u\|_{X^{1/4,b}}\le2^{-j}$。上述界使 $\sum_j\sup_t|u_{j+1}(t,x)-u_j(t,x)|$ 落在 $L^4_x$，从而几乎处处有限，在这些点 $u_j$ 对全时间一致收敛为连续极限。又因 $X^{1/4,b}$ 权至少为一，Plancherel 说明 $u_j\to u$ 于 $L^2_{t,x}$，所以所得点态极限与 $u$ 的时空函数等价。Fatou 得相同极大估计；连续代表如果均与该时空函数几乎处处相同，则 Fubini 与时间连续性使它们对几乎每个 $x$ 全时间相同。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+选择 $\widehat\theta_L=\chi_L(\lambda)/(\lambda\sqrt{\log L})$，$0\le\chi_L\le1$ 支撑 $[1,2L]$ 而在 $[2,L]$ 为一。因为 $\langle\lambda\rangle\le\sqrt2\lambda$ 于支撑上，
+$$
+\|\theta_L\|_{H^{1/2}}^2\le\frac{\sqrt2}{\log L}\int_1^{2L}\frac{d\lambda}{\lambda}\le 2\sqrt2 .
+$$
+在零时刻，$\theta_L(0)\ge(2\pi)^{-1/2}\log(L/2)/\sqrt{\log L}\ge (2\sqrt{2\pi})^{-1}\sqrt{\log L}$。设 $f$ 为一个固定非零且支撑有界光滑频谱的 Schwartz 函数，$u_L(t,x)=\theta_L(t)U(t)f(x)$。时空 Fourier 侧出现调制平移 $\widehat\theta_L(\tau-\xi^3)\widehat f(\xi)$，于是 $X^{1/4,1/2}$ 范数一致有界，但时间极大 $L^4_x$ 范数至少为 $\theta_L(0)\|f\|_4\to\infty$。输入可为全时空 Schwartz，因为上述时空频谱也是光滑紧支撑。对于 $b<1/2$，右侧权逐点减小，同一反例仍成立。
+
+若调制限制在 $|\lambda|\le L$，第4题的 Cauchy–Schwarz 因子变为
+$$
+\left(\int_{-L}^L(1+\lambda^2)^{-1/2}d\lambda\right)^{1/2}
+=\big[2\log(L+\sqrt{1+L^2})\big]^{1/2}\le C\sqrt{\log L}
+$$
+（$L\ge2$）。刚才的例子以调制半径 $2L$ 为界，输出至少为正的常数乘 $\sqrt{\log L}$，故反例与上界匹配。$\log(2L)$ 与 $\log L$ 同阶，不能用更低的对数幂代替该因子。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+对固定 $q\in\mathbb Q$，$U(q)f$ 是 $L^2$ 等价类；两代表只差一个零测集。全部有理时刻可数，零测集之并仍零测，故其点态上确界 $M_m f$ 的等价类与代表无关。对给定 $f,g$，在所有相关有理时刻线性恒等式 $U(q)(f-g)=U(q)f-U(q)g$ 几乎处处成立；去掉这些可数例外集后逐点三角再取上确界，$M_m(f-g)\le M_m f+M_m g$。
+
+若 $f_j\in\mathcal F_{m,k}(I)$ 且 $f_j\to f$ 于 $H^s$，因 $s\ge0$，也在 $L^2$ 收敛。取任意有限时刻集合并记有限最大值为 $G_N$。有 $\|G_N(f_j)-G_N(f)\|_{L^2(I)}\le\sum_{i=1}^N\|U(q_i)(f_j-f)\|_2=N\|f_j-f\|_2\to0$。由 $L^2$ 收敛可取几乎处处收敛子列，并在极限严格大于 $k$ 的点上使用 Fatou，得
+$$
+|\{G_N(f)>k\}\cap I|\le\liminf_j|\{G_N(f_j)>k\}\cap I|\le\eta
+$$
+（取适当子列已足以证明最后界）。选有限时刻集合按序穷尽全部 $(0,1/m)$ 的有理数，$G_N(f)$ 逐点非减到 $M_m f$，相应超水平集合也递增；测度连续性给其测度 $\le\eta$，因此 $f\in\mathcal F_{m,k}(I)$，证明闭性。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+第111章波包 $\widehat f_N(\xi)=(c\sqrt N)^{-1/2}\psi((\xi-N)/(c\sqrt N))$ 可取非负光滑 $\psi$，$\|f_N\|_{H^s}\le C_s N^s$。在 $x\in[-2,-1]$，取 $t_N(x)=-x/(3N^2)$，它一致趋零，且驻点相位消去一次项后，相位差绝对值 $\le1/4$，故 $|U(t_N(x))f_N(x)|\ge c_0 N^{1/4}$。对充分大 $N$，全部这些时间在 $(0,1/m)$，又由于光滑紧频谱，每个 $x$ 的时间函数连续，有理时间上确界不小于该选定时间的模。归一化 $F_N=N^{-s}f_N$ 使范数至多 $C_s$，但 $M_mF_N\ge c_0N^{1/4-s}\to\infty$ 于整个区间。对给定 $I=(a,b)$、$0<b-a\le1$，选 $A=b+1$，则 $I-A\subset[-2,-1]$；定义 $G_N(x)=F_N(x-A)$。平移乘以 Fourier 相位，保持 $H^s$ 范数并与 $U$ 交换，故 $M_mG_N(x)=M_mF_N(x-A)$ 具有同样下界于 $I$。光滑初值的直接积分代表与可数固定时刻的 $L^2$ 代表几乎处处一致，故下界在此类别证明所用的代表意义下也成立。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+若存在 $f_0,r>0$ 使整个 $B_X(f_0,r)\subset\mathcal F_{m,k}(I)$，则任意 $\|h\|_X<r$ 下，$f_0+h,f_0$ 均在该集合。由第一题次可加性，
+$$
+\{x\in I:M_mh>2k\}\subset
+\{x\in I:M_m(f_0+h)>k\}\cup\{x\in I:M_m f_0>k\}
+$$
+在剔除零测集后成立，所以左侧测度至多 $2\eta<|I|$。第二题给出 $G_N$，其范数至多 $C_s$、极大函数在 $I$ 上至少 $c_0N^{1/4-s}$。取固定乘子 $r/(2(C_s+1))$ 得 $h_N$，范数 $<r$，但 $M_mh_N$ 于 $I$ 几乎处处趋于无穷且具有与 $x$ 无关的下界，故充分大时左侧测度为 $|I|$，矛盾。故 $\mathcal F_{m,k}(I)$ 内部为空；它已闭，故无处稠密。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+固定 $I$、取 $\eta=|I|/4$。由第一、三题，$X\setminus\mathcal F_{m,k}(I)$ 开且稠密。$H^s$ 完备，故 Baire 定理断言可数交 $\mathcal R(I)=\bigcap_{m,k}(X\setminus\mathcal F_{m,k}(I))$ 仍稠密，特别非空。对于其中的任意 $f$，每个 $m,k$ 都有 $|\{M_m f>k\}\cap I|>\eta$。固定 $m$，当 $k$ 增大时这些集合递减，有限测度使其交集测度等于极限。交集为 $\{M_m f=\infty\}\cap I$，其测度至少 $\eta$。再因窗口随 $m$ 缩小，$\{M_m f=\infty\}$ 关于 $m$ 递减，同理取交得到 $|D_f\cap I|\ge\eta$，其中 $D_f=\{x:\forall m,\ M_m f(x)=\infty\}$。对每个这样的 $x$，可对任意 $j$ 选时间 $0<q<1/j$ 使 $|U(q)f(x)|>j$，因此沿趋零的有理时间绝对值上极限无穷。这是固定 $f$ 的结论，而非不同波包各自出现高峰的结论。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+有理端点且长度不超过一的非空开区间族 $\mathcal I$ 可数。对每个 $I$，$\mathcal R(I)$ 都是稠密剩余集，故它们的可数交 $\mathcal R$ 仍是稠密剩余。对 $f\in\mathcal R$，第四题保证 $|D_f\cap I|\ge |I|/4$ 对所有 $I\in\mathcal I$ 成立。若 $D_f^c$ 有正测度，取其 Lebesgue 密度点 $x_0$，存在任意小的对称区间 $J$ 使 $|D_f\cap J|/|J|$ 趋零。由有理数稠密，在每个 $J$ 内取有理端点开区间 $I\subset J$，$|I|>|J|/2$ 且长度不超过一，于是 $|D_f\cap I|/|I|\le2|D_f\cap J|/|J|\to0$，与统一四分之一界矛盾。故 $D_f^c$ 为零测集，在几乎所有空间点沿趋零的有理时间传播模上极限无穷。另一方面固定时间的 $L^2$ 强连续来自 Fourier 乘子由模一且点态连续，支配收敛给 $\|U(t)f-f\|_2\to0$。这是关于积分范数的极限，可保证挑选某些趋零子列的几乎处处收敛，却不能控制所有有理时间的逐点上确界，故无矛盾。这里稠密剩余指 Baire 类别，并非随机概率意义。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+将 $\eta=|a|\xi$ 代入，外部因子为 $|a|^{-1/2}$，相位变为 $\sigma\eta+\gamma\phi_\beta(\eta)$，$\gamma=b/|a|^\beta,\sigma=\operatorname{sgn}a$。负半轴反射后改若干符号，归为正轴 $\Phi(\eta)=\sigma\eta+\gamma\eta^\beta$。$\eta\le1$ 的积分绝对值至多二。对 $R\le\eta\le2R$、$R=2^j\ge1$，令 $v=|\gamma|R^{\beta-1}$，权范数和总变差之和 $\le2R^{-1/2}$。若 $v\le(2\beta 2^{\beta-1})^{-1}=v_0$，则 $|\Phi'|=|\sigma+\beta\gamma\eta^{\beta-1}|\ge1/2$；若 $v\ge2/\beta=v_1$，则 $|\Phi'|\ge\beta v-1\ge\beta v/2$。$\Phi'$ 均单调，故一阶振荡界乘权后给 $C_\beta R^{-1/2}$。它在所有二进区间上求和有限。
+
+其余 $v\in(v_0,v_1)$ 时，$|\Phi''|=\beta(\beta-1)|\gamma|\eta^{\beta-2}\ge\beta(\beta-1)v_0\min(1,2^{\beta-2})/R$。二阶界给无权积分 $O_\beta(\sqrt R)$，乘权为 $O_\beta(1)$。$v$ 随每个二进倍增乘 $2^{\beta-1}>1$，所以中间区间数量由 $1+\lceil\log(v_1/v_0)/((\beta-1)\log2)\rceil$ 控制。若 $\gamma=0$，全部归于小 $v$ 情形。各估计对任意子区间都成立，故可任意截断，最后恢复外部因子得到 $C_\beta|a|^{-1/2}$。当 $\beta$ 接近一，曲率及中间区间数量的常数会退化，本证明不提供统一于 $\beta$ 的界。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+对任意可测 $t(x)$ 设
+$$
+Th(x)=(2\pi)^{-1/2}\int_{\epsilon<|\xi|<M}e^{i(x\xi+t(x)\phi_\beta(\xi))}|\xi|^{-1/4}h(\xi)d\xi .
+$$
+对紧支撑有界试验函数 $g$，有限频率允许 Fubini，核为 $(2\pi)^{-1}$ 乘第一题带权振荡积分，参数 $a=x-y,b=t(x)-t(y)$。所以 $|TT^*g|\le C_\beta I_{1/2}|g|$。第110章已证明 $I_{1/2}:L^{4/3}\to L^4$ 有界，故
+$$
+\|T^*g\|_2^2=\langle TT^*g,g\rangle\le C_\beta\|g\|_{4/3}^2 .
+$$
+用 $L^4$ 对偶得 $\|Th\|_4\le C_\beta\|h\|_2$，常数与可测时间选择、频率截断无关。取 $h=|\xi|^{1/4}\widehat f(\xi)$。对有限时间集合，选择取到最大模的最小指标，构成可测时间选择；故有限最大值有同样的范数上界。Schwartz 初值的频谱可积，使截断误差一致趋零，Fatou 保持界；再逐步遍历有理时间，单调收敛及时间连续性给全时间极大估计。缩放 $\widehat f_N=N^{-1/2}\widehat f(\xi/N)$，由相位齐次性得 $U_\beta(t)f_N(x)=N^{1/2}U_\beta(N^\beta t)f(Nx)$。于是极大 $L_x^4$ 范数乘 $N^{1/4}$，$\dot H^s$ 范数乘 $N^s$。频谱远离零的非零 Schwartz $f$ 在两边有限且左侧非零，若齐次估计对所有 $N>0$ 同常数成立，则 $N^{1/4-s}$ 对所有 $N$ 有界，只有 $s=1/4$。这同时说明高低频的双向尺度限制。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+取非负非零 $\psi\in C_c^\infty((0,1)),\|\psi\|_2=1$，$W=c_\beta\sqrt N$ 且 $c_\beta\le1$。$\widehat f_N=W^{-1/2}\psi((\xi-N)/W)$ 位于 $[N,2N]$，所以 $\|f_N\|_2=1,\ \|f_N\|_{H^s}\asymp_s N^s$。对 $x\in[-2,-1]$ 设 $t=-x/(\beta N^{\beta-1})>0$，趋零一致。正轴相位为 $\xi^\beta$，其一次 Taylor 项与空间一次相位相消：
+$$
+x(N+u)+t(N+u)^\beta=xN+tN^\beta+(x+t\beta N^{\beta-1})u+t\mathcal R_N(u)
+=xN+tN^\beta+t\mathcal R_N(u).
+$$
+在 $0\le u\le W$，二阶导数的上界给 $|\mathcal R_N(u)|\le C_\beta N^{\beta-2}u^2$，所以余相位 $\le (2C_\beta/\beta)c_\beta^2$。固定足够小的 $c_\beta>0$ 使此量 $\le1/4$。乘去常数相位，积分实部至少为 $\cos(1/4)(2\pi)^{-1/2}\sqrt{c_\beta}N^{1/4}\int\psi>0$。故每个足够小窗口 $(0,\delta)$ 的极大值在整个 $x$ 区间都达到至少 $C N^{1/4}$（足够大 $N$ 时上述时间必落在窗口内）。$s<1/4$ 时用 $N^{-s}f_N$ 归一化得到有界输入而极大值无穷增长，排除统一局部估计。$1\le p\le4$ 在 $s=1/4$ 时由第二题的 $L^4$ 界和有限测度区间的 Hölder 不等式确实成立。因此该范围的统一局部估计阈值精确为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+对 $f\in H^{1/4}$，取 Schwartz 近似使 $\|f_j-f\|_{H^{1/4}}\le2^{-j}$。第二题给
+$$
+\sum_j\left\|\sup_t|U_\beta(t)(f_{j+1}-f_j)|\right\|_4
+\le C_\beta\sum_j\|f_{j+1}-f_j\|_{\dot H^{1/4}}<\infty.
+$$
+因此非负极大函数的和在 $L^4$，在同一全测集上轨道 $U_\beta(t)f_j(x)$ 关于全时间一致 Cauchy，极限为时间连续函数。对每个固定时间，酉性又使这些近似强 $L^2$ 收敛到 $U_\beta(t)f$，故连续极限是其代表；在零时刻等于 $f$ 几乎处处，得到初值的几乎处处逐点恢复。
+
+对 $0\le s<1/4$，$H^s$ 完备且每个 $U_\beta(q):H^s\to L^2$ 连续；第三题提供范数有界而局部极大值一致趋无穷的 Schwartz 波包。它们的时间传播连续，故对有理时间仍有同样下界，并且传播与空间平移交换，允许把波包放大到任何长度不超过一的区间。以上分别满足第112章闭集论证（有限时间收敛）、空内部论证（小范数波包）及有理区间稠密交的条件。因此按第112章推理，存在稠密剩余的 $H^s$ 初值，其趋零正有理时间的传播模在几乎所有空间点具有无穷上极限。负阶分布没有在此处假定 $L^2$ 值，故不纳入该代表结论。
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+取非零 Schwartz $f$ 使 $\widehat f$ 光滑紧支撑于 $[1,2]$。$\beta=1$ 时，两类相位在正轴均等于 $\xi$，因此
+$$
+U_1(t)f(x)=(2\pi)^{-1/2}\int e^{i(x+t)\xi}\widehat f(\xi)d\xi=f(x+t).
+$$
+取全体实时间，$\sup_t|f(x+t)|=\|f\|_\infty>0$，是整条实线上的非零常函数，其 $L^4$ 范数为无穷；而 $f$ 的频谱支撑远离零且紧，对任意实阶 $s$ 都有有限 $\dot H^s$ 范数。所以任何形如 $\|\sup_t|U_1(t)f|\|_4\le C\|f\|_{\dot H^s}$ 的全时间全空间界都不可能成立。第一题中 $\Phi''=\beta(\beta-1)\gamma\eta^{\beta-2}$ 的正曲率因子在 $\beta=1$ 真正消失，驻点尺度控制不再适用；相位本身的纯平移行为直接排除了所求估计，而非仅仅缺少一种证明。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+在定义积分中置 $\xi=N\eta$，由正尺度齐次性 $\phi(N\eta)=N^\beta\phi(\eta)$，
+
+$$
+K_N(t,x)=N K_1(N^\beta t,Nx).
+$$
+
+上界因而为 $CN\min(1,|N^\beta t|^{-1/2})$。两项相等恰在 $|N^\beta t|=1$；小于此尺度时主要是带宽产生的绝对积分界，大于此尺度后曲率抵消更强。该尺度由相位齐次性决定，与 $x$ 无关。
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+令 $R=|t|^{-1/4}$，取唯一 $j_0$ 使 $2^{j_0}\le R<2^{j_0+1}$。低频和满足 $\sum_{j\le j_0}2^j=2^{j_0+1}\le2R$；高频项为 $|t|^{-1/2}2^{-j}$，所以
+
+$$
+|t|^{-1/2}\sum_{j>j_0}2^{-j}
+=|t|^{-1/2}2^{-j_0}\le2|t|^{-1/2}/R=2|t|^{-1/4}.
+$$
+
+两组共同给 $\sum_j\|K_{2^j}\|_\infty\le C|t|^{-1/4}$。借助上一章正文的分布核识别，卷积与 Young 不等式得到 $\|U(t)f\|_\infty\le C|t|^{-1/4}\|f\|_1$。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+条件 $w\to\infty$ 要求 $\gamma>0$；因 $1<\beta<2$，$(2-\beta)/2<1/2$，下面所得范围会自动保证 $w/N\to0$。在移动中心处 Taylor 余项至多 $C N^{\beta-2}w^2=C N^{\beta-2+2\gamma}$，若要求上界趋零，需 $\gamma<(2-\beta)/2$。因此取
+
+$$
+0<\gamma<(2-\beta)/2.
+$$
+
+此时相位实部最终正且一致远离零，输出振幅至少与 $w$ 同阶，因而趋无穷。边界 $\gamma=(2-\beta)/2$ 时应在宽度前另加足够小常数来确保余项小，虽不趋零也能得到正文反例。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+使用正文波包 $\widehat f_N=\psi((\xi-N)/w)$，$w=\kappa N^{(2-\beta)/2}$。其频支撑离零且 $\|f_N\|_1$ 与 $N$ 无关。作用 $|D|^{-s}$ 后，在该频带上乘子是正实的，满足 $|\xi|^{-s}\ge c_s N^{-s}$。在 $x=-\phi'(N)$ 去掉常数相位，余相位绝对值至多 $\pi/3$，从而输出实部下界为
+
+$$
+|U(1)|D|^{-s} f_N(x)|\ge cN^{-s}w=c\kappa N^{(2-\beta)/2-s}.
+$$
+
+若 $s<(2-\beta)/2$，输出趋无穷，与一致界矛盾。这里只给出必要条件；在临界及更高阶时，如果还考虑任意接近零的频带，需要额外低频分析。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+在 $\beta\ge2$ 有 $\|U(t)\|_{1\to\infty}\le C|t|^{-1/\beta}$ 及 $\|U(t)\|_{2\to2}=1$。Riesz–Thorin 插值参数取 $\theta=2/r$，其定义域倒数 $1/r'=1-\theta/2$、值域倒数 $1/r=\theta/2$，得到
+
+$$
+\|U(t)h\|_r\le C^{1-2/r}|t|^{-(1-2/r)/\beta}\|h\|_{r'}.
+$$
+
+对测试 $h_\lambda(x)=h(\lambda x)$，有 $\|h_\lambda\|_{r'}=\lambda^{-1/r'}\|h\|_{r'}$，而 $\|U(t)h_\lambda\|_r=\lambda^{-1/r}\|U(\lambda^\beta t)h\|_r$。令 $\lambda=|t|^{-1/\beta}$，固定非零测试使 $U(\pm1)h$ 非零，则算子范数下界与 $|t|^{-(1/r'-1/r)/\beta}$ 同阶，正好是上式的时间幂。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+由 $2/q+1/r=1/2$，有 $\gamma=(1-2/r)/2=2/q$。插值中的带宽因子 $N^{(2-\beta)(1-2/r)/2}=N^{(2-\beta)\gamma}$，即 $N^{2(2-\beta)/q}$。时间核的分数积分阶为 $\alpha=1-\gamma=1-2/q$。输入指数 $a=q'=q/(q-1)>1$，且 $1/a=1-1/q>\alpha$，输出指数满足 $1/b=1/a-\alpha=1/q$。HLS 将标量时间核卷积映至 $L^q$，从而 $TT^*$ 的算子范数为至多 $C N^{2(2-\beta)/q}$。再用 $\|T^*F\|_2^2=\langle TT^*F,F\rangle$ 开平方，才得到原传播 $T$ 的指数 $(2-\beta)/q$。
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+当 $r=6$，二次型关系 $2/q=1/2-1/6=1/3$ 给 $q=6$，导数损失为 $(2-3/2)/6=1/12$。无导数缩放关系则要求 $(3/2)/q=1/3$，即 $q=9/2$。但固定宽度高频包在移动截面上具有统一下界，并能持续长度与 $N^{1/2}$ 同阶的时间，因此其 $L_t^{9/2}L_x^6$ 范数至少与 $N^{1/9}$ 同阶，而输入 $L^2$ 范数固定。令 $N\to\infty$ 排除所猜测的无导数估计。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+二次型关系给 $q=6$，因此 $s_\beta=(2-4)/6=-1/3$，结论是 $\|U(t)f\|_{L_t^6L_x^6}\le C\||D|^{-1/3}f\|_2$。全频无导数关系给 $4/q=1/3$，即 $q=12$，结论为 $\|U(t)f\|_{L_t^{12}L_x^6}\le C\|f\|_2$。二者时间指数不同。若在前一种结论中改用非齐次范数 $\|(1+|D|^2)^{-1/6}f\|_2$，考虑 $f_\lambda(x)=\lambda^{1/2}f(\lambda x)$，$\lambda\downarrow0$。非齐次范数趋向 $\|f\|_2$，但由缩放左侧为 $\lambda^{-1/3}\|U(t)f\|_{L_t^6L_x^6}$，趋无穷。这直接排除不经低频处理的全频非齐次替换。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+取 $\widehat f_N(\xi)=\psi(\xi-N)$，令 $I=[-bN^{2-\beta},bN^{2-\beta}]$。对所有 $t\in I$、$x\in[-t\phi'(N)-b,-t\phi'(N)+b]$，正文 Taylor 估计保证 $|U(t)f_N(x)|\ge c$。由每个时间截面的长度为 $2b$，有 $\|U(t)f_N\|_{L_x^r}\ge c(2b)^{1/r}$。再对时间积分，
+
+$$
+\|U(t)f_N\|_{L_t^qL_x^r}\ge c(2b)^{1/r+1/q}N^{(2-\beta)/q}.
+$$
+
+移动条带不是一个固定的空间区间，因为其中心速度 $|\phi'(N)|=\beta N^{\beta-1}$。若强行固定空间中心，Taylor 相位中的线性项 $(x+t\phi'(N))\eta$ 就不能统一控制，原来取实部的正下界失效。混合范数先按每个时间的空间截面计算，恰能使用移动条带。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+令 $2<r<\infty$、$\beta/q+1/r=1/2$，$\gamma=(1-2/r)/\beta=2/q$。由上一章色散插值，
+
+$$
+\left\|\int_{s<t}U(t-s)F(s)\,ds\right\|_r
+\le C\int_{s<t}|t-s|^{-\gamma}\|F(s)\|_{r'}ds
+\le C\int_{\mathbb R}|t-s|^{-\gamma}\|F(s)\|_{r'}ds.
+$$
+
+$0<\gamma<1$，HLS 如前给外层 $L^q_t$ 范数至多 $C\|F\|_{L_t^{q'}L_x^{r'}}$。先对紧时支撑、光滑空间输入做积分，再由稠密性延拓。证明直接使用非负标量核，限制积分区域后只会减小上界；没有从任意有符号时空算子的全时间有界性推出迟后有界性，因此无需额外的迟后截断定理。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+偶相位的导数为 $\beta\operatorname{sgn}(\xi)|\xi|^{\beta-1}$，严格递增，所以 $J=0$ 当且仅当 $\xi=\eta$。奇相位的导数为 $\beta|\xi|^{\beta-1}$，故 $J=0$ 当且仅当 $|\xi|=|\eta|$，即 $\xi=\eta$ 或 $\xi=-\eta$。固定输出频率 $S$ 后，$\eta=S-\xi$，剩余映射 $\tau=G_S(\xi)$，导数为 $\phi'(\xi)-\phi'(S-\xi)$。偶相位导数差符号为 $2\xi-S$ 的符号；奇相位且 $S\ne0$ 时符号为 $S(2\xi-S)$ 的符号。所以在 $\xi<S/2$、$\xi>S/2$ 上分别严格单调，且每个分支只可能有一个逆像。奇相位的 $S=0$ 对应原频率平面零测的反射线，不计入非退化换元。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+若 $\xi\in[N,2N]$、$\eta\in[M,2M]$ 且 $N\ge8M>0$，则 $\eta\le N/4$，$\xi\ge N$。两种相位在正频率相同，故
+
+$$
+\beta(1-4^{1-\beta})N^{\beta-1}
+\le J=\beta(\xi^{\beta-1}-\eta^{\beta-1})
+\le\beta 2^{\beta-1}N^{\beta-1}.
+$$
+
+两常数正且只依赖 $\beta$。因全部支撑满足 $\xi>\eta$，无权单分支 Plancherel 恒等式给精确积分 $\iint |\widehat f|^2|\widehat g|^2/J$。用上述速度差的上下界分别估计，使平方范数介于两个常数乘 $N^{1-\beta}\|f\|_2^2\|g\|_2^2$ 之间，开平方得双侧界。若只有速度下界、或存在多支干涉，则不一定有这种统一下界。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+在正频区间中 $\phi''(\xi)=\beta(\beta-1)\xi^{\beta-2}=(3/4)\xi^{-1/2}$。若频差与 $\Delta$ 同阶且两频率与 $N$ 同阶，由中值定理 $J\asymp N^{-1/2}\Delta$。单分支恒等式遂给
+
+$$
+\|U(t)f\,U(t)g\|_{L^2_{t,x}}\asymp N^{1/4}\Delta^{-1/2}\|f\|_2\|g\|_2.
+$$
+
+因此当 $\Delta$ 固定，频带越高，群速度差越小，双线性上界的常数反而随 $N^{1/4}$ 增长。这与二次相位曲率恒定或高于二次时曲率增加的情形不同。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+取正半轴区间 $I=[u,v]\subset(0,\infty)$、反射区间 $-I$，其中 $u<v$。对每个 $\xi\in(u,v)$，$-\xi$ 位于 $-I$ 的内部，故存在 $\epsilon_\xi>0$ 使 $(-\xi-\epsilon_\xi,-\xi+\epsilon_\xi)\subset-I$。于是
+
+$$
+\int_{-I}\frac{d\eta}{|\xi+\eta|}
+\ge\int_{-\xi-\epsilon_\xi}^{-\xi+\epsilon_\xi}\frac{d\eta}{|\xi+\eta|}
+=2\int_0^{\epsilon_\xi}\frac{dh}{h}=+\infty.
+$$
+
+非负性允许 Tonelli，整个双积分发散。若 $\widehat f,\widehat g$ 在这对小区间上正下界，则奇相位 $\phi'(\xi)=\beta|\xi|^{\beta-1}$，速度差与 $|\xi+\eta|$ 同阶（频率尺度固定），由单分支精确式可知无权乘积不在全时空 $L^2$。频率中心的普通距离很大，但速度只依赖绝对值，反射处速度相同；故频率间隔并不是此情形所需的条件。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+设 $f=g$，并先取光滑紧频支撑。映射 $\mathcal T(\xi,\eta)$ 关于交换 $\xi,\eta$ 不变，该交换将 $\xi<\eta$ 与 $\xi>\eta$ 对应起来。权 $J^{1/2}$ 与密度 $\widehat f(\xi)\widehat f(\eta)$ 也对称，故两分支 Fourier 密度相同。单分支平方密度积分为
+
+$$
+\iint_{\xi<\eta}|\widehat f(\xi)|^2|\widehat f(\eta)|^2d\xi d\eta
+=\tfrac12\|f\|_2^4
+$$
+
+（交换对称、对角线及退化反射线为零测）。总 Fourier 密度是该密度的两倍，因此平方范数为 $4\cdot\tfrac12\|f\|_2^4=2\|f\|_2^4$。开平方得 $\sqrt2\|f\|_2^2$，确实达到全频加权估计的常数。稠密延拓还可将等号传递给一般 $L^2$ 自乘积的加权传播。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+交换 $a,b$ 可假设 $a\le b$。令 $t=a/b\in(0,1]$，则
+
+$$
+\frac{(a+b)^\beta-a^\beta-b^\beta}{a(a+b)^{\beta-1}}
+=\frac{(1+t)^\beta-1-t^\beta}{t(1+t)^{\beta-1}}.
+$$
+
+分母正，分子由 $(1+t)^\beta-1=\int_0^t\beta(1+r)^{\beta-1}dr>\int_0^t\beta r^{\beta-1}dr=t^\beta$ 而正。当 $t\downarrow0$，分子除以 $t$ 趋于 $\beta$，其余因子趋于一。故右端在闭区间 $[0,1]$ 连续且严格正，有界于两个正数之间，即得双侧式。$\beta=2$ 时直接展开为 $2ab$，且当 $a\le b$，$ab$ 与 $a(a+b)$ 因子只差最多二，和一般估计一致。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+这里 $n=1$，$M=N$，奇相位共振为 $\Omega=1-N^\beta+(N-1)^\beta$。由总体下界，$\lvert\Omega\rvert\asymp N^{\beta-1}$，故 $|n/\Omega|\asymp N^{1-\beta}$。由于本例 $n=1$，$1/|\Omega|$ 与 $|n/\Omega|$ 数值相同；区别在一般反射高频 $k=N,\ell=-N+n$ 且 $0<|n|\ll N$ 时体现。因 $|k|\asymp|\ell|\asymp N$，有 $|\Omega|\asymp |n|N^{\beta-1}$，因而
+
+$$
+1/|\Omega|\asymp (|n|N^{\beta-1})^{-1},\qquad
+|n/\Omega|\asymp N^{1-\beta}.
+$$
+
+散度型二次项的输出因子消除了小 $|n|$ 的分母，在非零输出间距很小时尤为重要。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+$\beta=3$ 时 $\phi(k)=k^3$，直接展开 $\Omega=3k\ell(k+\ell)=3k\ell n$，故非零输入输出上的乘子恰为 $1/(3k\ell)$。因为 $|n|^{\sigma+1}\le C_\sigma(|k|^{\sigma+1}+|\ell|^{\sigma+1})$，有
+
+$$
+|n|^{\sigma+1}|1/(3k\ell)|
+\le C_\sigma(|k|^\sigma/|\ell|+|\ell|^\sigma/|k|).
+$$
+
+用 $\ell^1*\ell^2\to\ell^2$ 及 $\sum_{\ell\ne0}|\ell|^{-2-2\sigma}<\infty$ 给 $H^{\sigma+1}$ 增益。锐性取 $f_N=N^{-\sigma}e^{iNx}$、$g=e^{ix}$，输入范数均为一，输出唯一频率 $N+1$，系数 $N^{-\sigma-1}/3$。若输出范数为 $H^{\sigma+1+\epsilon}$，则与 $N^\epsilon$ 同阶，故不能统一提高指数。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+$\beta-2=-1/2$，所以当 $\sigma\ge1/2$ 时定理给
+
+$$
+\|\mathcal N_{3/2}(f,g)\|_{H^{\sigma-1/2}}
+\le C_\sigma\|f\|_{H^\sigma}\|g\|_{H^\sigma}.
+$$
+
+取高低单频测试 $f_N=N^{-\sigma}e^{iNx}$、$g=e^{ix}$，输入范数一，输出频率 $N+1$。一般符号下界给 $|(N+1)/\Omega(N,1)|\asymp N^{1/2}$，故若输出指数为 $\sigma+\theta$，输出范数与 $N^{\theta+1/2}$ 同阶。任何正 $\theta$ 都使该量发散，甚至 $\theta=0$ 也失败。事实上该族已经证明输出阶不能高于 $\sigma-1/2$。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+对有限 Galerkin 系统，交互变量满足 $a_n'=(in/2)\sum e^{-it\Omega}a_k a_\ell$。在 $n,k,\ell\ne0$ 的和式内，奇幂共振下界使 $\Omega\ne0$。用
+
+$$
+\frac{in}{2}e^{-it\Omega}=-\frac n{2\Omega}\partial_t(e^{-it\Omega})
+$$
+
+对每项积分分部，得到边界 $-\frac n{2\Omega}(e^{-it\Omega}a_k(t)a_\ell(t)-a_k(0)a_\ell(0))$，以及余项 $\frac n{2\Omega}\int_0^t e^{-ir\Omega}(a_k'a_\ell+a_k a_\ell')dr$。对有限频率求和即所需恒等式。若允许输入零频率，因 $\phi(0)=0$ 会出现 $\Omega=0$ 的共振项，不能使用该除法；若输出为零，原非线性乘子 $in$ 为零，零模保持但 $\Omega$ 也为零，所以不能形式地将其写成 $0/0$。这两个约定分别排除了输入共振和输出零模式。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+写 $U_a^\phi U_b^\phi=\sum_s e^{isx}F_s(t)$，其中 $F_s(t)=\sum_{n+m=s}a_nb_m e^{it(\phi(n)+\phi(m))}$。空间归一化 Parseval 给 $\int|U_a^\phi U_b^\phi|^2 dx/(2\pi)=\sum_s |F_s(t)|^2$。展开每一平方，再对时间积分，每两个有序对的交叉项乘上
+
+$$
+\frac{1}{2T}\int_{-T}^T e^{it(\phi(n)+\phi(m)-\phi(n')-\phi(m'))}\,dt
+=\frac{\sin(T\Delta)}{T\Delta}
+$$
+
+（$\Delta=0$ 时取连续值一）。对固定非零实数 $\Delta$，绝对值至多 $1/(T|\Delta|)$ 而趋零，不需要 $\Delta$ 是整数。由于序列有限支撑，展开有限，逐项取极限合法，最终同 $(s,E)$ 的所有项先求和、再取模平方，得到 $M_\infty^\phi=\sum_{s,E}|\sum_{n+m=s,\phi(n)+\phi(m)=E}a_nb_m|^2$。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+对任意 $u>0$，由 $\phi_e'(x)=p\operatorname{sgn}(x)|x|^{p-1}$ 严格递增得
+
+$$
+(H_s^e)'(u)=\phi_e'(s/2+u)-\phi_e'(s/2-u)>0 .
+$$
+
+所以在 $u\ge0$ 上严格单调，给定 $(s,E)$ 至多有一个无序对。对单波 $b=a$，非对角对贡献 $4|a_n|^2|a_m|^2$，对角对贡献 $|a_n|^4$。合计为 $2(\sum_n|a_n|^2)^2-\sum_n|a_n|^4$。恰有 $M$ 个等模系数且单位范数意味着每个非零模长为 $M^{-1/2}$，因而 $\sum |a_n|^4=M^{-1}$，长时四次矩为 $2-1/M$。它与非零频率位置及相位均无关。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+对 $s\ne0$、$u>0$，$|s/2+u|^2-|s/2-u|^2=2su$，所以两个绝对值的大小关系由 $s$ 的符号决定。$p-1>0$，故
+
+$$
+(H_s^o)'(u)=p(|s/2+u|^{p-1}-|s/2-u|^{p-1})
+$$
+
+的符号严格等于 $s$ 的符号。这证明非零和纤维中每个能量仍至多对应一个无序对；而 $s=0$ 时奇性使所有反号对能量均为零。若全部无序对单独计数，展开得到 $D(a,b)$，其中零和无序对贡献 $D_0=|a_0b_0|^2+\sum_{n>0}|a_nb_{-n}+a_{-n}b_n|^2$。实际零和对全部同频，因此其贡献应为 $C_0=|\sum_n a_n b_{-n}|^2$。替换这一纤维就得到 $M_\infty^{\phi_o}=D-D_0+C_0$。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+取 $a_n=(2N)^{-1/2}$ 对 $1\le |n|\le N$，其余为零。则 $\sum |a_n|^2=1$、$\sum |a_n|^4=1/(2N)$，$D_0=4N/(2N)^2=1/N$，而 $\sum_n a_na_{-n}=1$，故
+
+$$
+M_\infty^{\phi_o}(a,a)=2-1/(2N)-1/N+1=3-3/(2N).
+$$
+
+由 $D\le2\|a\|_2^4$、$D_0\ge0$、$C_0\le\|a\|_2^4$ 知单位列四次矩不超过三，上述列说明三不能降低。若只支持严格正频率，所有和为零的对系数都为零，故 $D_0=C_0=0$，矩变成 $2-\sum_n|a_n|^4$。取正频率 $1,\ldots,N$ 上等模的单位列得 $2-1/N\to2$，证明最佳常数为二。有限非零列的四次和总为正，所以上述两种最佳常数分别只在扩张支撑的极限中逼近，不精确取等。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+对 $N>1$，函数 $F(x)=x^p$ 在 $[N-1,N+1]$ 二阶连续可微。两次积分或分别对左右 Taylor 余项积分得
+
+$$
+F(N+1)+F(N-1)-2F(N)=p(p-1)\int_{-1}^1(1-|s|)(N+s)^{p-2}\,ds .
+$$
+
+将 $N^{p-2}$ 提出后，$(1+s/N)^{p-2}$ 在 $[-1,1]$ 上一致趋一，且三角权积分为一，故能量差为 $p(p-1)N^{p-2}(1+o(1))$。当 $1<p<2$ 时，它严格正且趋于零。固定 $T$ 时相应 Cesàro 核 $\sin(T\Delta)/(T\Delta)$ 随 $N\to\infty$ 趋一而不是零。因此固定时间窗上，高频相邻对可能几乎没有相位抵消，虽然对每个固定频率位置，取 $T\to\infty$ 仍得到零交叉项。这正说明两个极限不能无条件交换。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+令 $B_T(t)=T^{-1}\mathbf1_{[-T/2,T/2]}(t)$，则两个区间的交叠长度为 $(T-|t|)_+$，故 $B_T*B_T=W_T$。直接积分给 $\widehat B_T(\Delta)=\sin(T\Delta/2)/(T\Delta/2)$，卷积的 Fourier 变换为乘积，因而
+
+$$
+K_T(\Delta)=\left(\frac{\sin(T\Delta/2)}{T\Delta/2}\right)^2
+\le\min(1,4/(T^2\Delta^2)).
+$$
+
+令 $X=(T\rho)^{-1/q}$，间隔假设给第 $j$ 行非对角和至多 $C_c\sum_{l=1}^{2N+1}\min(1,(X/l)^{2q})$，其中每个距离 $l$ 最多产生两个索引。总和显然不超过 $C_c(2N+1)$。 当 $X\ge1$，前 $\lfloor X\rfloor$ 项至多 $X$，尾和不超过 $C_q X^{2q}X^{1-2q}=C_q X$；当 $X<1$，总和不超过 $C_qX^{2q}\le C_qX$。合并得 $C_{c,q}\min(N,X)$。再用 $|c_j\overline c_k|\le(|c_j|^2+|c_k|^2)/2$ 及对称的行列界，非对角二次型绝对值不超过此行和上界乘 $\sum_j |c_j|^2$。
+
+</div>
+
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+因为一阶导数局部绝对连续，
+
+$$
+(H_s^e)'(w)=p(p-1)\int_{s/2-w}^{s/2+w}|x|^{p-2}\,dx .
+$$
+
+若 $p\ge2$，长度相同的区间对偶非减函数 $|x|^{p-2}$ 的积分最小于零中心：取区间中心 $h\ge0$，积分关于 $h$ 的导数为 $|h+w|^{p-2}-|h-w|^{p-2}\ge0$（$p=2$ 时积分恒定）。故 $(H_s^e)'(w)\ge p(p-1)\int_{-w}^w|x|^{p-2}dx=2p w^{p-1}$，积分从 $v$ 至 $u$ 得 $2(u^p-v^p)\ge2(u-v)^p$，最后一步由 $(v+h)^p-v^p\ge h^p$（对 $v$ 求导非负）。若 $1<p<2$，有效区间全在 $[-N,N]$ 内，$|x|^{p-2}\ge N^{p-2}$ 几乎处处，于是导数至少为 $2p(p-1)N^{p-2}w$，再积分得到 $p(p-1)N^{p-2}(u^2-v^2)\ge p(p-1)N^{p-2}(u-v)^2$。
+
+</div>
+
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+先取正整数 $s$，设 $A=s/2+w$、$B=|s/2-w|$，则 $A-B=\min(s,2w)\ge1$ 对 $w\ge1/2$ 成立。若 $1<p<2$，在 $[B,A]\subset[0,N]$ 上积分 $(p-1)x^{p-2}$ 得 $A^{p-1}-B^{p-1}\ge (p-1)N^{p-2}(A-B)\ge(p-1)N^{p-2}$；若 $p\ge2$，幂次超加性得到 $A^{p-1}-B^{p-1}\ge(A-B)^{p-1}\ge1$。因此 $(H_s^o)'(w)\ge c_p\rho$ 对所需范围内 $w\ge1/2$ 成立。不同无序整数对的半差满足 $u-v\ge1$，所以 $[v,u]$ 至少一半在 $w\ge1/2$，积分得能量差至少 $(c_p/2)\rho (u-v)$。负 $s$ 使用奇性 $H_{-s}^o=-H_s^o$，结论对绝对值相同。$s=0$ 时 $\phi_o(n)+\phi_o(-n)=0$，整条空间零频系数恒为 $\sum_n a_n b_{-n}$，其模平方乘时间窗积分一，恰为 $C_0$，不受 $T$ 改变。
+
+</div>
+
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+对 $1,\ldots,M$ 的有序对，空间和从 $2$ 到 $2M$，计数先由一增至 $M$，再相反下降至一，因此
+
+$$
+\sum_s r_s^2=M^2+2\sum_{j=1}^{M-1}j^2
+=M^2+\frac{(M-1)M(2M-1)}3
+=\frac{M(2M^2+1)}3 .
+$$
+
+取 $a_n=M^{-1/2}$ 在这些频率，故每个有序对系数为 $1/M$，能量都在 $[0,2M^p]$ 内。若 $TM^p\le1/2$，则任意两对的 $|T\Delta|\le1$，核 $K_T(\Delta)\ge1/2$（例如 $\sin x/x\ge1-x^2/6$ 对 $|x|\le1/2$）。每个空间和内的全部 $r_s^2$ 项均非负，至少各为 $1/(2M^2)$，故 $A_T^{\phi_e}(a,a)\ge\sum_s r_s^2/(2M^2)=(2M^2+1)/(6M)\ge M/3$。这个下界同时说明短时间窗口中许多非精确共振可共同提供矩质量。
+
+</div>
+
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+在 $[N-M+1,N]$ 上 $M\le N/2$，故每个 Taylor 中间点 $\xi\ge N/2$。由 $1<p<2$，
+
+$$
+|n^p-N^p-pN^{p-1}(n-N)|
+\le\frac{p(p-1)}2(N/2)^{p-2}M^2 .
+$$
+
+固定空间和 $s$ 时，任意两对频率的常数项、线性项合计相同；四个余项的绝对值之和至多 $C_p N^{p-2}M^2$，故所有对应能量差绝对值有此上界。若 $TN^{p-2}M^2\le c_p'$，所有核值至少一半，上一题平移频带后照样推出 $A_T^{\phi_e}\ge M/3$。令 $X=\min(N,(TN^{p-2})^{-1/2})$，选足够小只依赖 $p$ 的常数 $\varepsilon\le1/2$。若 $\varepsilon X\ge2$，取 $M=\lfloor\varepsilon X\rfloor$，有 $M\le N/2$、$M\ge\varepsilon X/2$ 并满足小相位条件。于是下界至少 $c_p X$。若 $\varepsilon X<2$ 或 $N=1$，则 $1+X$ 由只依赖 $p$ 的常数控制，单频单位列给矩恰为一。因此全部参数下的单位列上确界至少 $c_p(1+X)$，与第2节上界同阶。
+
+</div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+因 $\nabla\phi$ 在振幅的紧支撑上无零，存在邻域使其范数下界为某个正数。定义 $V=\nabla\phi/|\nabla\phi|^2$ 在该邻域，并在邻域外用光滑截断延拓，则支撑上 $V\cdot\nabla e^{i\lambda\phi}=i\lambda e^{i\lambda\phi}$。所以
+
+$$
+I(\lambda)=(i\lambda)^{-1}\int(V\cdot\nabla e^{i\lambda\phi})a
+=-(i\lambda)^{-1}\int e^{i\lambda\phi}\operatorname{div}(Va).
+$$
+
+紧支撑使边界项为零。令 $\mathscr Df=\operatorname{div}(Vf)$；每次使用 $\mathscr D$ 仍是光滑紧支撑于原振幅支撑的函数，因此重复 $N$ 次合法，得 $I(\lambda)=(-1)^N(i\lambda)^{-N}\int e^{i\lambda\phi}\mathscr D^N a$，故 $|I(\lambda)|\le\lambda^{-N}\|\mathscr D^N a\|_1$。后者常数与 $\lambda$ 无关。
+
+</div>
+
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+一维 $Q(x)=hx^2/2$、$h\ne0$。将阻尼后的振幅 Fourier 反演式代入并由 Fubini，计算
+
+$$
+\int_\mathbb R e^{-(\varepsilon-i\lambda h)x^2/2+i\xi x}dx
+=\sqrt{2\pi}(\varepsilon-i\lambda h)^{-1/2}
+e^{-\xi^2/(2(\varepsilon-i\lambda h))}.
+$$
+
+正实参数的 Gaussian Fourier 公式解析延拓至 $\operatorname{Re}w>0$ 给该表达式。令 $\varepsilon\downarrow0$，若 $h>0$，$w=\varepsilon-i\lambda h$ 辐角趋 $-\pi/2$，故逆平方根的相位趋 $e^{i\pi/4}$；若 $h<0$ 则相位趋 $e^{-i\pi/4}$。指数趋于 $e^{-i\xi^2/(2\lambda h)}$。由于阻尼前的振幅可积、傅里叶变换也可积，且右侧指数模不超过一、逆平方根模不超过 $(\lambda|h|)^{-1/2}$，两侧均可支配取极限。因此得到一维精确式。多维时正交对角化 $H$，乘遍各个方向的 Gaussian 系数，累计模长 $(2\pi/\lambda)^{d/2}|\det H|^{-1/2}$、总相位 $e^{i\pi\sigma(H)/4}$，指数重组成 $-i\xi^\mathsf TH^{-1}\xi/(2\lambda)$，即所求公式。
+
+</div>
+
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+令 $v=\xi^\mathsf TH^{-1}\xi/(2\lambda)$ 为实数，利用积分 Taylor 余项（所有实参数下指数模为一），
+
+$$
+\left|e^{-iv}-\sum_{k=0}^{N-1}\frac{(-iv)^k}{k!}\right|\le |v|^N/N!.
+$$
+
+因 $\mathcal L_H=\sum (H^{-1})_{ij}\partial_i\partial_j$ 的 Fourier 乘子为 $-\xi^\mathsf TH^{-1}\xi$，有
+
+$$
+(2\pi)^{-d}\int (-i\xi^\mathsf TH^{-1}\xi)^k\widehat a(\xi)d\xi=i^k(\mathcal L_H^k a)(0).
+$$
+
+所以在精确式的积分中逐阶识别得到 $\sum_{k=0}^{N-1}(i/(2\lambda))^k(\mathcal L_H^ka)(0)/k!$。余项的绝对值受 $\|H^{-1}\|^N|\xi|^{2N}/(2^N\lambda^N N!)$ 控制，乘 $\widehat a$ 绝对值积分及外部 $O(\lambda^{-d/2})$，即得 $C_{d,H,N}\lambda^{-d/2-N}\int |\xi|^{2N}|\widehat a(\xi)|d\xi$。这证明了指定系数的符号和余项，而不是只给形式级数。
+
+</div>
+
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+先将驻点平移为零，采用二阶积分 Taylor 公式得 $\phi(x)-\phi(0)=x^\mathsf TB(x)x/2$，其中 $B(x)=2\int_0^1(1-t)D^2\phi(tx)dt$。固定正交变换使 $B(0)=H_0$ 对角，其所有顺序主子式都非零；缩小邻域后仍非零。逐次对称消元给 $B=L D L^\mathsf T$，枢轴由顺序主子式之比给出，故非零且在小邻域符号不变。消元各项仅用光滑系数的加减乘除（除数枢轴不为零），故 $L,D$ 光滑。令 $S=|D|^{1/2}L^\mathsf T$、$J=\operatorname{diag}(\operatorname{sgn}D_{ii})$，便有 $B=S^\mathsf T J S$。取 $y=S(x)x$，其在零点导数 $S(0)$ 可逆，逆函数定理给局部微分同胚，并将相位化为 $\phi(0)+y^\mathsf T Jy/2$。
+
+在零点，取行列式绝对值得 $|\det H_0|=|\det S(0)|^2$，因为 $|\det J|=1$。故换元后的振幅在零为 $b(0)=a(0)|\det S(0)^{-1}|=a(0)/\sqrt{|\det H_0|}$。二次主项的签名由 $J$ 的正负数决定，与 $H_0$ 相同，因为可逆实矩阵的合同变换保持惯性指数。这就给一般非退化驻点的准确主项因子。
+
+</div>
+
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+利用两方向分离，
+
+$$
+I(\lambda)=\int e^{-(1-i\lambda)x^2/2}dx\int e^{-(1+i\lambda)y^2/2}dy
+=\frac{2\pi}{(1-i\lambda)^{1/2}(1+i\lambda)^{1/2}}
+=\frac{2\pi}{\sqrt{1+\lambda^2}}.
+$$
+
+两个平方根互为共轭，乘积为正。$H=\operatorname{diag}(1,-1)$、$|\det H|=1$、签名零，$a(0)=1$，故主项为 $2\pi/\lambda$，与直接展开一致。进一步 $\mathcal L_H=\partial_x^2-\partial_y^2$，由于振幅对称，$(\mathcal L_H a)(0)=-1-(-1)=0$，所以首个通常可能出现的 $O(\lambda^{-2})$ 项系数消失。精确式展开为 $2\pi/\lambda-\pi/\lambda^3+O(\lambda^{-5})$，首个非零修正为 $-\pi/\lambda^3$。公式既解释主项相位互相抵消，也解释误差比任意振幅的一般界还小。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+对于临界流形上的光滑路径 $\gamma(t)$，$\nabla\phi(\gamma(t))=0$，故 $(\phi\circ\gamma)'(t)=\langle\nabla\phi,\gamma'\rangle=0$。连通光滑流形路径连通，所以相位沿分支为常数。对梯度等式沿路径求导得 $D^2\phi(\gamma(t))\gamma'(t)=0$，所有切方向都由适当路径得到，因此切空间包含于 Hessian 的核。Morse–Bott 条件恰要求核没有额外方向；由于 Hessian 对称，正交法向空间被其保持，限制矩阵可逆。该实对称法向矩阵在任何局部光滑法向标架中连续，特征值随矩阵连续，且不能通过零，故正负特征值数局部常数。在连通分支上因此全局常数；不同正交基只造成正交合同，不改变这些数和行列式绝对值。
+
+</div>
+
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+对 $\Psi(s,y)=\Gamma(s)+\sum_\alpha y_\alpha n_\alpha(s)$，在 $y=0$ 的微分列向量为 $\partial_{s_i}\Gamma(s)$ 与 $n_\alpha(s)$。前者切向、后者为正交单位法向，因此微分的 Gram 矩阵为 $\operatorname{diag}(g(s),I_r)$。欧氏体积雅可比绝对值为 Gram 行列式的平方根，故 $J_\Psi(s,0)=\sqrt{\det g(s)}$。二阶 Taylor 法向矩阵 $B(s,0)$ 恰为法向 Hessian，因为 $y$ 坐标的微分向量为 $n_\alpha$，且梯度在临界流形零。对局部平滑合同分解 $B=S^\mathsf T J S$，变换 $(s,y)\mapsto(s,v=S(s,y)y)$ 在 $y=0$ 的雅可比为分块三角矩阵，对角块 $I_k,S(s,0)$，所以绝对行列式为 $|\det S(s,0)|=\sqrt{|\det B(s,0)|}$。换回积分时乘其倒数，与第一个变换合起来正是 $\sqrt{\det g(s)}/\sqrt{|\det H^\perp(\Gamma(s))|}$。
+
+</div>
+
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+经局部单位分解和上一题的坐标变换，单个临界图贡献变为 $e^{i\lambda\phi_M}\int ds\int e^{i\lambda v^\mathsf T Jv/2}b(s,v)dv$，其中 $b$ 联合光滑紧支撑。对于每个切参数，上一章二次公式的主项为 $(2\pi/\lambda)^{r/2}e^{i\pi\sigma(J)/4}b(s,0)$，余项受 $C\lambda^{-r/2-1}\int|\xi|^2|\widehat b(s,\xi)|d\xi$ 控制。为核对一致性，取整数 $m$ 使 $2m>r+2$。因为 $b$ 支撑于固定紧集且各阶导数一致有界，用 $(1-\Delta_v)^m b$ 的 $L^1_v$ 界得 $|\widehat b(s,\xi)|\le C_m(1+|\xi|^2)^{-m}$；乘 $|\xi|^2$ 后在 $\mathbb R^r$ 可积，常数与 $s$ 无关。且切参数支撑也紧，因此积分误差仍为 $O(\lambda^{-r/2-1})$。主项积分 $\int b(s,0)ds$ 由第二题等于 $\int_M \chi a/\sqrt{|\det H^\perp|}\,d\sigma$。在所有临界图求和，单位分解使截断和为一；剩余无驻点区域重复积分分部为任意阶小量，故得到所求干净驻相公式。
+
+</div>
+
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+对 $\phi(x)=\frac12(|x|^2-1)^2$，有 $\nabla\phi=2(|x|^2-1)x$、$D^2\phi=4xx^\mathsf T+2(|x|^2-1)I$。在环带内临界集为单位球面，当 $|x|=1$，Hessian 为 $4xx^\mathsf T$，切空间 $x^\perp$ 上为零，单位法向 $x$ 对应唯一非零特征值四。故余维一、签名正一、相位值零，法向行列式平方根为二。定理给
+
+$$
+I(\lambda)=\tfrac12(2\pi/\lambda)^{1/2}e^{i\pi/4}\int_{S^{d-1}}a\,d\sigma+O(\lambda^{-3/2}).
+$$
+
+若 $a(x)=A(|x|)$，极坐标化为 $\lvert S^{d-1}\rvert\int e^{i\lambda (r^2-1)^2/2}A(r)r^{d-1}dr$，振幅紧支撑于给定正环带。在 $r=1$ 唯一驻点的二阶导数为四，振幅值为 $A(1)$，故一维公式给主项 $\lvert S^{d-1}\rvert A(1)(2\pi/\lambda)^{1/2}e^{i\pi/4}/2$ 和同阶误差，恰等于前式的球面积分。
+
+</div>
+
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+对相位 $\phi(x,y)=y^4$，梯度为 $(0,4y^3)$，临界直线 $y=0$ 上 Hessian 全为零，核维数二而切空间维数一，法向特征值为零，故 Morse–Bott 条件失败。令 $c_\lambda(y)=c_0(\lambda^{1/4}y)$，其中 $c_0\ge0$、非零、支撑于 $(-1/2,1/2)$。换元 $v=\lambda^{1/4}y$ 得
+
+$$
+\int e^{i\lambda y^4}c_\lambda(y)dy
+=\lambda^{-1/4}\int e^{iv^4}c_0(v)dv .
+$$
+
+在支撑上 $|v^4|\le1/16$，$\cos(v^4)>0$，所以常数的实部严格正。这明确展示退化相位的相干尺度 $\lambda^{-1/4}$。但此振幅随 $\lambda$ 改变，其导数范数也随 $\lambda$ 改变，因而这个精确缩放计算并没有给任意固定振幅的渐近展开，更不能证明其首项不消失（例如固定振幅在临界点附近恒零时会有无驻点快速衰减）。固定振幅需要单独的四阶导数估计或退化驻相展开，不能无条件采用非退化法向公式。
+
+</div>
+
+
+## 第一百二十二章
+
+[返回本章](122_sphere_fourier_restriction_dyadic_ttstar_knapp.md)
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+由球面有限测度和 $f$ 可积、$g\in L^2(\sigma)\subset L^1(\sigma)$，可交换积分：
+
+$$
+\int_S\widehat f(\omega)\overline{g(\omega)}\,d\sigma
+=\int f(x)\left(\int_S e^{-ix\cdot\omega}\overline{g(\omega)}\,d\sigma\right)dx
+=\int f(x)\overline{Eg(x)}dx.
+$$
+
+若延拓有界，由上式及 Hölder 取所有 $\|g\|_2\le1$ 的上确界就得限制界。反向若限制有界，则对固定 $g$，线性泛函 $f\mapsto\langle Rf,g\rangle$ 的 $L^p$ 范数至多 $C\|g\|_2$，由 $L^p$ 对偶表示得到 $L^{p'}$ 函数，且它和原连续的积分 $Eg$ 在所有 Schwartz 测试上的积分一致，因而 a.e. 相等。
+
+取 $g=Rf$ 得 $\|Rf\|_2^2=\langle f,ERf\rangle$（也可取共轭，因左端实）。直接代入 $\widehat f$ 并用 Fubini 得 $ERf=K*f$，其中 $K(x)=\int_S e^{ix\cdot\omega}d\sigma$。若 $\|K*f\|_{p'}\le C\|f\|_p$，则 $\|Rf\|_2^2\le C\|f\|_p^2$。取平方根，再使用 Schwartz 在有限 $p$ 的稠密性，便得到限制的连续延拓及其对偶延拓界。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+由球面旋转不变性取 $x=Re_d$。对 $R\le1$，核绝对值不超过球面面积。$R>1$ 时，相位为高度 $\omega_d$。其球面切梯度是 $e_d-\omega_d\omega$，只有 $\omega=\pm e_d$ 时为零，故非极点局部图上的相位梯度非零。
+
+在极点附近参数化 $\omega=(u,\pm\sqrt{1-|u|^2})$，梯度在 $0$ 为零，Hessian 为 $\mp I_{d-1}$，行列式不为零。以固定光滑分割将核积分写成这些局部图的振荡积分；极点图的振幅含光滑曲面密度 $(1-|u|^2)^{-1/2}$，支撑取在 $|u|$ 严格小于一处。第120章的非退化驻相各给阶 $R^{-(d-1)/2}$，其余有限个图由反复非驻相积分分部给任意阶 $R^{-N}$。选足够大的 $N$ 后求和即得大 $R$ 的所需界；与小 $R$ 界合并得到 $(1+R)^{-(d-1)/2}$。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+若 $B(\xi,r)$ 不与球面相交，面积为零。否则取 $\omega_0$ 在交集内，三角不等式使交集包含于 $B(\omega_0,2r)\cap S$。对小 $r$，旋转让 $\omega_0=e_d$，此球冠局部参数 $u$ 满足 $|u|\le2r$，且曲面密度在这一小图有固定上界，面积至多 $Cr^{d-1}$。对较大 $r$，总面积有限而 $r^{d-1}$ 有正下界，扩大 $C$ 同样成立。
+
+令 $R=2^j$，$\chi_j=\chi(\cdot/R)$。Fourier 缩放和 Schwartz 快速衰减给 $|\widehat\chi_j(v)|\le C_N R^d(1+R|v|)^{-N}$。由 $\widehat K_j=\int_S\widehat\chi_j(\xi-\omega)d\sigma$，距 $\xi$ 至多 $R^{-1}$ 的部分贡献至多 $C R^d R^{-(d-1)}=CR$。对距在 $2^{l-1}/R$ 与 $2^l/R$ 之间的部分，衰减因子至多 $C_N 2^{-lN}$（常数吸收 $2^N$），面积至多 $C(2^l/R)^{d-1}$，二者相乘及 $R^d$ 得
+
+$$
+C_N R\,2^{-l(N-d+1)}.
+$$
+
+取 $N>d-1$ 求和为 $O(R)$，所有估计与中心 $\xi$ 无关。因此乘子统一上界 $CR$，Plancherel 即给 $\|T_j\|_{2\to2}\le CR$。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+取 $\theta=2/p'$，则插值的输入倒数 $(1-\theta)+\theta/2=1/p$、输出倒数 $\theta/2=1/p'$。在 $L^1\to L^\infty$ 界 $CR^{-(d-1)/2}$ 与 $L^2\to L^2$ 界 $CR$ 之间作插值得指数
+
+$$
+-\frac{d-1}{2}(1-\theta)+\theta
+=-\frac{d-1}{2}+\frac{d+1}{p'}.
+$$
+
+若 $p'>2(d+1)/(d-1)$，该值为负，二进的 $R=2^j$ 形成有限几何和，低频块也有界，因此 $T=\sum T_j$ 在 $L^p\to L^{p'}$ 算子范数收敛。对 Schwartz $f$，核截断卷积由有界核和 $f\in L^1$ 逐点趋于 $K*f$，故算子范数极限等于实际卷积。第1题的二次型和对偶论证得两种有界算子。等价的输入严格范围为 $p<2(d+1)/(d+3)$，$p=1$ 也可直接由有限球面面积得到。
+
+在 $p'=2(d+1)/(d-1)$ 时每个块的估计仅为 $O(1)$，没有任何可求和衰减。不能从这些分块范数直接推全和有界；这不是一个反例，因为不同块之间可能具有比绝对求和更精细的抵消或正交结构。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+选择北极图 $|u|\le\delta$，$g_\delta$ 为其指示函数。曲面密度在这里上下有正常数界，故面积可比于 $\delta^{d-1}$，输入二范数可比于 $\delta^{(d-1)/2}$。对 $|x'|\le c/\delta$、$|x_d|\le c/\delta^2$ 的盒，乘 $e^{-ix_d}$ 后被积相位为 $x'\cdot u+x_d(\sqrt{1-|u|^2}-1)$；分别由 Cauchy–Schwarz 和有理化恒等式
+
+$$
+1-\sqrt{1-v}=\frac v{1+\sqrt{1-v}}\le v,\quad0\le v\le1
+$$
+
+得两项模长至多 $c$。取 $2c\le\pi/3$，则整个积分的实部至少面积的一半，故模长 $\gtrsim\delta^{d-1}$。盒体积可比于 $\delta^{-(d-1)}\delta^{-2}=\delta^{-(d+1)}$，于是
+
+$$
+\frac{\|Eg_\delta\|_q}{\|g_\delta\|_2}\gtrsim
+\delta^{(d-1)/2-(d+1)/q}.
+$$
+
+若指数负，右端随 $\delta\to0$ 发散。故必要条件是 $q\ge2(d+1)/(d-1)$。当 $d=3$ 得 $q\ge4$。若恰等号，该比值下界为一常数量级，不能用此例排除端点。
+
+</div>
+
+## 第一百二十三章
+
+[返回本章](123_paraboloid_extension_sharp_l4_convolution_gaussian.md)
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+对 $g_\lambda(\xi)=\lambda^{-n/2}g(\xi/\lambda)$，换元 $\xi=\lambda u$ 给 $\|g_\lambda\|_2^2=\int\lambda^{-n}|g(u)|^2\lambda^n du=\|g\|_2^2$。同样在延拓积分换元，
+
+$$
+Eg_\lambda(x,t)=\lambda^{n/2}Eg(\lambda x,\lambda^2 t).
+$$
+
+在时空范数中换 $(y,s)=(\lambda x,\lambda^2t)$，体积元 $dxdt=\lambda^{-(n+2)}dyds$。故 $\|Eg_\lambda\|_q=\lambda^{n/2-(n+2)/q}\|Eg\|_q$。假定估计成立，选非零 Schwartz 输入，其输出不为零（例如 Gaussian 在原点积分为正）且按估计有有限范数。如果指数正，令 $\lambda\to\infty$ 导致矛盾；若负，令 $\lambda\to0$。因此指数必须零，即 $q=2(n+2)/n$，它在 $n=2$ 恰等于四。本题只给必要条件，不从尺度推充分性。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+由推前定义，对非负紧支撑测试函数有
+
+$$
+\int\varphi\,d(\mu*\mu)=\iint\varphi(\xi+\eta,|\xi|^2+|\eta|^2)\,d\xi d\eta.
+$$
+
+令 $\zeta=\xi+\eta,v=(\xi-\eta)/2$，反变换每个坐标的矩阵为 $\begin{pmatrix}1/2&1\\1/2&-1\end{pmatrix}$，行列式 $-1$，绝对 Jacobian 全部相乘为一。平方和交叉项相消，得 $|\zeta|^2/2+2|v|^2$。在 $v$ 的极坐标中 $\varphi$ 不依赖角，故
+
+$$
+\iint\varphi(\zeta,|\zeta|^2/2+2|v|^2)\,dv\,d\zeta
+=2\pi\int d\zeta\int_0^\infty
+\varphi(\zeta,|\zeta|^2/2+2r^2)r\,dr.
+$$
+
+换 $s=|\zeta|^2/2+2r^2$，有 $rdr=ds/4$（零半径不影响积分），结果为
+
+$$
+\frac\pi2\int_{\mathbb R^2}\int_{|\zeta|^2/2}^\infty\varphi(\zeta,s)dsd\zeta.
+$$
+
+由于任意非负紧支撑测试函数均成立，卷积密度为 $\pi/2$ 乘抛物上方区域的指示函数，边界零测。没有额外边界质量，因为 $v=0$ 的集合在原积分中零测。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+记 $r^2=(s-|\zeta|^2/2)/2>0$，同第2题换元，加权卷积密度为
+
+$$
+G=\tfrac14\int_0^{2\pi}g(\zeta/2+r\omega)g(\zeta/2-r\omega)d\theta.
+$$
+
+$H$ 同式将乘积换成模平方。带质量 $\pi/2$ 的角测度上的 Cauchy–Schwarz 直接给 $|G|^2\le(\pi/2)H$，区域外二者均零。又
+
+$$
+\int H=\iint |g(\xi)|^2|g(\eta)|^2d\xi d\eta=\|g\|_2^4,
+$$
+
+所以 $\|G\|_2^2\le(\pi/2)\|g\|_2^4$。先取 Schwartz 输入，原测度 $g\mu$ 有限，其自卷积也有限，故密度 $G$ 可积。卷积的 Fourier 乘法说明 $(Eg)^2$ 是 $G$ 的正号 Fourier 积分；三维非单位变换的 Plancherel 给
+
+$$
+\|Eg\|_4^4=\|(Eg)^2\|_2^2
+=(2\pi)^3\|G\|_2^2\le4\pi^4\|g\|_2^4.
+$$
+
+取四次根即常数 $\sqrt2\pi$。若一般 $g\in L^2$，取 Schwartz 逼近 $g_j\to g$；差分估计保证 $Eg_j$ 在 $L^4$ 中 Cauchy，完整性给唯一极限，任意两种逼近列交错即可证明极限相同。极限保留有界性与线性，因此是全 $L^2$ 的连续延拓。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+取 $g=e^{-a|\xi|^2}$，$a>0$。能量纤维内 $\xi=\zeta/2+r\omega,\eta=\zeta/2-r\omega$，两者平方和恒为 $s$，故 $g(\xi)g(\eta)=e^{-as}$ 恒定。角积分中函数为常数，Cauchy–Schwarz 取等；因 $\|g\|_2>0$，上一题的常数不能降低。
+
+独立核对：对复 Gaussian 参数 $a-it$ 的实部正，逐坐标公式得
+
+$$
+Eg(x,t)=\frac{\pi}{a-it}\exp\left(-\frac{|x|^2}{4(a-it)}\right).
+$$
+
+取四次模得到前因子 $\pi^4/(a^2+t^2)^2$ 和指数 $-a|x|^2/(a^2+t^2)$。二维 Gaussian 积分 $\int e^{-c|x|^2}dx=\pi/c$，因此时空四次范数为
+
+$$
+\frac{\pi^5}{a}\int_\mathbb R\frac{dt}{a^2+t^2}
+=\frac{\pi^6}{a^2}.
+$$
+
+而输入二范数平方 $\int e^{-2a|\xi|^2}d\xi=\pi/(2a)$，四次方为 $\pi^2/(4a^2)$；两者比为 $4\pi^4$。取四次根为 $\sqrt2\pi$，与卷积证明一致。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+$n$ 维线性换元的每个坐标块绝对行列式仍为一，所以 $d\xi d\eta=d\zeta dv$。极坐标体积为 $|S^{n-1}|r^{n-1}dr$；对 $n=1$，两个方向各权一，公式也成立。能量为 $s=|\zeta|^2/2+2r^2$，故 $r^{n-1}dr=r^{n-2}ds/4$，代入测试函数积分给 a.e. 密度
+
+$$
+\frac{|S^{n-1}|}{4}
+\left(\frac{s-|\zeta|^2/2}{2}\right)^{(n-2)/2}
+\mathbf1_{\{s>|\zeta|^2/2\}}.
+$$
+
+对 $n=1$，幂次 $-1/2$，接近边界发散但仍是局部可积密度。对 $n>2$，幂次正，能量差趋无穷时发散。只有 $n=2$ 密度在其支撑内部为一致的非零常数，全部空间上有界。这与第一题 $q=2(n+2)/n$ 恰为四当且仅当 $n=2$ 吻合。所以其余维数不能仅通过以全域卷积密度上界作为 Cauchy–Schwarz 常数，直接复制无权 $L^4$ 定理。
+
+</div>
+
+
+## 第一百二十四章
+
+[返回本章](124_sphere_analytic_distribution_family_endpoint_kernel.md)
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+在 $\operatorname{Re}\zeta>-1$ 时，对于紧支撑光滑测试 $\varphi$，定义配对
+
+$$
+\langle D_\zeta,\varphi\rangle=\frac1{\Gamma(\zeta+1)}\int_0^\infty u^\zeta\varphi(u)du.
+$$
+
+局部一致可积性允许对复参数求导，所以解析。利用 $\partial_u u^{\zeta+1}=(\zeta+1)u^\zeta$，在此范围下 $\operatorname{Re}(\zeta+1)>0$ 使原分部积分的零端边界项消失，再利用 Gamma 递推得 $\partial_u D_{\zeta+1}=D_\zeta$。给任意复参数紧集，固定整数 $k$ 使 $\operatorname{Re}(\zeta+k)>-1$，定义
+
+$$
+\langle D_\zeta,\varphi\rangle
+=\frac{(-1)^k}{\Gamma(\zeta+k+1)}\int_0^\infty u^{\zeta+k}\varphi^{(k)}(u)du.
+$$
+
+这是解析配对，且由微分恒等式与原定义或其他选择的 $k$ 相容，故在全平面定义整解析分布族。特别 $D_{-1}=\partial_u D_0$；而 $D_0$ 为正半轴指示函数，故 $\langle D_{-1},\varphi\rangle=-\int_0^\infty\varphi'(u)du=\varphi(0)$，正是 $\delta_0$。未规范化的 $u^\zeta$ 积分在 $\zeta=-1$ 附近通常因 $\varphi(0)\int_0^1u^\zeta du=\varphi(0)/(\zeta+1)$ 而有极点，Gamma 倒数的零恰使分布延拓在该处有限。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+对测试 $\varphi(\xi)$，当 $\operatorname{Re}z>-1$ 用极坐标 $\xi=r\omega$，再换 $u=1-r^2$，有 $r^{d-1}dr=-\tfrac12(1-u)^{(d-2)/2}du$；积分成为 $u\in[0,1]$ 的正幂积分，其光滑振幅靠近零为
+
+$$
+a(u)=\tfrac12(1-u)^{(d-2)/2}
+\int_{S^{d-1}}\varphi(\sqrt{1-u}\,\omega)d\sigma.
+$$
+
+取光滑截断 $\chi(u)=1$ 于零附近，且支撑限制在 $|u|$ 小而小于一的范围。边界部分用 $\langle D_z,\chi a\rangle$ 延拓；其他球内部分直接以 $(1-\chi(1-r^2))(1-r^2)^z/\Gamma(z+1)$ 积分定义，因为其支撑远离 $1-r^2=0$，为参数整函数。两者合并在原区域与 $M_z$ 一致；由唯一性在全复参数平面上独立于截断。延拓支撑不会离开闭球（测试支撑若不交闭球，两部分恒零）。
+
+$z=-1$ 时第二部分因 $1/\Gamma(0)=0$ 而为零，第一部分由 $D_{-1}=\delta_0$ 变为 $a(0)$。因此
+
+$$
+\langle M_{-1},\varphi\rangle=\frac12\int_{S^{d-1}}\varphi(\omega)d\sigma(\omega).
+$$
+
+这证明它恰是半倍表面测度；系数 $1/2$ 来自径向变量 $u=1-r^2$ 的导数，不可省略。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+由旋转不变性令 $x=Re_1$。写 $\xi=(t,\eta)$，固定 $t\in(-1,1)$，令 $L=1-t^2$。对 $d-1$ 维 $\eta$ 用极坐标及 $r=\sqrt L\,v^{1/2}$ 换元，
+
+$$
+\int_{|\eta|^2<L}(L-|\eta|^2)^z d\eta
+=\frac{|S^{d-2}|}{2} L^{z+(d-1)/2}
+\int_0^1 v^{(d-3)/2}(1-v)^z dv.
+$$
+
+Beta 积分等于 $\Gamma((d-1)/2)\Gamma(z+1)/\Gamma(z+(d+1)/2)$，而 $|S^{d-2}|/2=\pi^{(d-1)/2}/\Gamma((d-1)/2)$，故再除以 $\Gamma(z+1)$ 后得到
+
+$$
+K_z(R)=\pi^{(d-1)/2}\int_{-1}^1 e^{iRt}
+\frac{(1-t^2)^{z+(d-1)/2}}{\Gamma(z+(d+1)/2)}dt.
+$$
+
+这个计算在 $\operatorname{Re}z>-1$ 绝对可积。令 $\zeta=z+(d-1)/2$，在右端点用 $u=1-t$ 将分布变为 $D_\zeta(u)(2-u)^\zeta$（加局部截断）；左端点用 $u=1+t$ 同样，内部直接以普通函数定义。因为端点附近 $2-u$ 正且光滑，复幂随参数整解析，与 $D_\zeta$ 的配对仍为解析分布，并与初始积分一致。两边对 $z$ 都解析，所以由唯一性恒等式延拓到所有参数，积分应解释为与光滑指数的紧支撑分布配对。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+取截断 $\chi(Ru)$，其中 $\chi$ 在 $[0,1]$ 等于一、在 $[2,\infty)$ 等于零。近零部分 $\chi(Ru)u^{i\tau}a(u)$ 的绝对积分至多 $2\|a\|_\infty/R$。另令 $b=(1-\chi(Ru))u^{i\tau}a(u)$，它平滑且紧支撑在开半轴，分两次积分部，
+
+$$
+\left|\int_0^\infty e^{\pm iRu}b(u)du\right|\le R^{-2}\int_0^\infty|b''(u)|du.
+$$
+
+令 $M=\max_{j\le2}\|a^{(j)}\|_\infty$。未触及截断导数的项，由 $u^{i\tau}$ 的模一及导数界 $|\tau|/u$、$|\tau|(|\tau|+1)/u^2$，绝对积分至多
+
+$$
+C M\left(c+|\tau|\int_{1/R}^{c}u^{-1}du
++|\tau|(|\tau|+1)\int_{1/R}^{c}u^{-2}du\right)
+\le C_c M R(1+|\tau|)^2.
+$$
+
+区间为空时按零积分。剩余项含一或二阶截断导数，其支撑在 $u\in[1/R,2/R]$，$u^{-1}\le R$，支撑长度 $1/R$。截断一阶及二阶导数分别为 $O(R)$、$O(R^2)$；故与至多一阶的其他因子导数相乘再积分，也不超过 $C MR(1+|\tau|)^2$。因此远离零部分在除以 $R^2$ 后不超过 $C_c M(1+|\tau|)^2/R$。与近零部分求和即得结论。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+当 $z=-(d+1)/2+i\tau$，第3题横截面分布指数为 $-1+i\tau$。在右端点用 $u=1-t$，乘局部光滑截断 $a_\tau(u)=\chi(u)(2-u)^{-1+i\tau}$ 后，分布配对化为（差一个单位模常相位）
+
+$$
+-\frac1{\Gamma(1+i\tau)}\int_0^\infty u^{i\tau}e^{-iRu}
+(a_\tau'(u)-iRa_\tau(u))du.
+$$
+
+因为 $2-u$ 在截断支撑内有正下界及有限上界，虚幂模一，有限阶导数满足 $\|a_\tau^{(j)}\|_\infty\le C_j(1+|\tau|)^j$。当 $R\ge1$，用第4题控制含 $R$ 的项，得到 $R\cdot R^{-1}$ 乘有限次数的 $1+|\tau|$；含 $a_\tau'$ 的项用绝对积分也只得到多项式增长。若 $R\le1$，两项直接控制。左端点同理。内部远离端点时核被积函数的绝对值由 $C/|\Gamma(i\tau)|$ 控制。利用递推 $1/\Gamma(i\tau)=i\tau/\Gamma(1+i\tau)$，所有部分合并最多为多项式乘 $|\Gamma(1+i\tau)|^{-1}$。
+
+Gamma 反射及递推给 $\Gamma(1+i\tau)\Gamma(1-i\tau)=\pi\tau/\sinh(\pi\tau)$，也就是模平方；在零处极限一。故倒数至多 $Ce^{C|\tau|}$，连同多项式因子吸收到 $C_de^{C_d(1+|\tau|)}$。估计与 $R$ 无关，旋转不变性使之为全空间核界。
+
+</div>
+
+## 第一百二十五章
+
+[返回本章](125_tomas_stein_endpoint_three_lines_bilinear_interpolation.md)
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+当 $z=i\tau$，$M_{i\tau}$ 是球内的普通有界函数，模恰为 $1/|\Gamma(1+i\tau)|$。因为逆变换按 $(2\pi)^{-d}\int e^{ix\cdot\xi}$ 定义，而 $K_z$ 的定义没有该系数，所以 $\widehat K_{i\tau}=(2\pi)^d M_{i\tau}$。对 Schwartz 函数有
+
+$$
+\widehat{T_{i\tau} f}=(2\pi)^d M_{i\tau}\widehat f.
+$$
+
+Plancherel 给 $\|T_{i\tau} f\|_2\le(2\pi)^d\|M_{i\tau}\|_\infty\|f\|_2$。第124章的 Gamma 估计使该算子范数至多 $C_d e^{C_d(1+|\tau|)}$。对紧支撑的简单测试输入（在 $L^1\cap L^2$ 内），球内乘子可积，$\widehat f$ 有界，故 Fourier 积分可交换得普通 $K_z*f$；所以它与 Plancherel 的算子扩展一致。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+令 $B=(d+1)/2$、$z=-B\zeta$。两竖线对应 $\operatorname{Re}\zeta=0,1$，而目标 $z=-1$ 对应 $\theta=B^{-1}=2/(d+1)$。互补插值输入满足
+
+$$
+1/p=(1-\theta)/2+\theta=\frac12+\frac1{d+1}=\frac{d+3}{2(d+1)}.
+$$
+
+因此 $p=2(d+1)/(d+3)$，且 $p(1+\theta)/2=1$。给归一化简单函数 $\|f\|_p=1$，令 $f_\zeta=\operatorname{sgn} f\,|f|^{p(1+\zeta)/2}$（零值设零），非零值用实对数定义复幂，所以依赖 $\zeta$ 全纯。因模长为 $|f|^{p(1+\operatorname{Re}\zeta)/2}$，在左线 $\operatorname{Re}\zeta=0$ 有 $\int|f_\zeta|^2=\int|f|^p=1$，在右线 $\operatorname{Re}\zeta=1$ 有 $\int|f_\zeta|=\int|f|^p=1$。在 $\zeta=\theta$ 恰有 $f_\theta=f$。对 $g_\zeta$ 同理。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+对有限个非零系数的简单函数 $f_\zeta,g_\zeta$，在各自紧支撑内展开双线性积分为有限项。每项的核 $K_{-B\zeta}(x-y)$ 对参数解析，$x-y$ 在固定紧集。第124章用 $D_z=\partial_u^k D_{z+k}$ 表达边界分布，在整个带内可固定 $k>B$，使 $\operatorname{Re}(z+k)>0$。把分布导数移到光滑测试振幅后，有限阶导数对于紧集 $x-y$ 一致有界、参数紧块内积分一致支配，故每项积分保持解析，亦连续到边界。球内其余部分普通积分也满足这些性质。
+
+在整带取标准竖线 Stirling 上界控制 $1/\Gamma(z+k+1)$，其参数实部在正的有界区间内；这至多为 $C e^{C|\operatorname{Im}z|}(1+|\operatorname{Im}z|)^C$。内部部分的 $1/\Gamma(z+1)$ 可由 Gamma 递推移到该实部范围并增加有限次数多项式因子。所以核在紧空间集内至多线性指数增长，简单函数系数的模在带内有界，整个 $H$ 同样。于是 $e^{\zeta^2}H(\zeta)$ 由于 $-|\operatorname{Im}\zeta|^2$ 的实指数项而在闭带有界。
+
+在 $\operatorname{Re}\zeta=0$，第1题和第2题的两个 $L^2$ 归一化给 $|H|\le C_d e^{C_d(1+|\operatorname{Im}\zeta|)}$；在另一线使用第124章左竖线核界和两个 $L^1$ 归一化得到同样形式。指数阻尼后两条边界的上界为只依赖 $d$ 的常数。依据 Hadamard 三线定理，$\theta$ 处 $|e^{\theta^2}H(\theta)|\le A_0^{1-\theta}A_1^\theta\le C_d$。由 $f_\theta=f,g_\theta=g,z=-1$ 和重新引入原范数，得
+
+$$
+\left|\iint K_{-1}(x-y)f(y)g(x)\,dy\,dx\right|
+\le C_d\|f\|_p\|g\|_p .
+$$
+
+全过程是双线性形式；若在定义 $H$ 时直接取 $\overline{g_\zeta}$，复共轭会把 $\zeta$ 变成反全纯依赖，不能对其直接应用三线定理。最终范数对偶可以自由取任意 $g$，故并不要求在中间引入共轭。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+由第124章第2题 $M_{-1}=\sigma/2$，所以 $2K_{-1}=K=\int_S e^{ix\cdot\omega}d\sigma$。对紧支撑简单测试的双线性估计从 $K_{-1}$ 换成 $K$ 只增加常数二。若 $f$ 为 Schwartz 函数，选择紧支撑简单 $f_j$ 同时在 $L^1,L^p$ 中趋近 $f$；由空间截断和有限值近似可直接构造。因为 $K$ 有界，双线性配对关于两个 $L^1$ 输入连续，所以取测试 $f_j,\overline{f_j}$ 后可令 $j\to\infty$，得到
+
+$$
+\left|\int (K*f)(x)\overline f(x)dx\right|\le C_d\|f\|_p^2 .
+$$
+
+第122章二次型关系表明左端恰为 $\int_S|\widehat f|^2d\sigma$。取平方根即限制界。Schwartz 在 $L^p$ 稠密，且目标 $L^2(\sigma)$ 完整，故限制算子唯一有界延拓到一般 $L^p$。
+
+对于 $g\in L^2(\sigma)$，它也可积，原延拓积分定义为连续有界函数。第122章配对公式将该积分与限制算子的对偶配对对应；由限制范数界和 $L^p$ 对偶表示，得到 $L^{p'}$ 函数，原延拓积分与它在 Schwartz 测试上的配对相同，故 a.e. 一致。这里 $p'=2(d+1)/(d-1)$，所以完整端点结论成立。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+临界输出指数 $q_0=2(d+1)/(d-1)$，代入 $d=2,3,4$ 分别得 $6,4,10/3$。对有限 $q\ge q_0$，已有端点延拓 $\|Eg\|_{q_0}\le C_d\|g\|_2$，而有限面积 Cauchy–Schwarz 给 $\|Eg\|_\infty\le \sigma(S^{d-1})^{1/2}\|g\|_2$。直接估计
+
+$$
+\int|Eg|^q\le\|Eg\|_\infty^{q-q_0}\int|Eg|^{q_0}
+$$
+
+并取 $q$ 次根，得到所有更高指数的有界性；$q=\infty$ 直接成立。
+
+另一方面第122章选择小球冠指示 $g_\delta$，其二范数可比于 $\delta^{(d-1)/2}$，在切向尺度 $\delta^{-1}$、法向尺度 $\delta^{-2}$ 的相干盒上延拓模至少常数倍 $\delta^{d-1}$。盒体积为 $\delta^{-(d+1)}$ 量级，故范数比至少为常数倍
+
+$$
+\delta^{(d-1)/2-(d+1)/q}.
+$$
+
+当 $q<q_0$ 指数为负，令 $\delta$ 趋零比值无界，排除更低指数的统一延拓估计。结合本章端点证明，固定 $L^2(\sigma)$ 输入下的全部输出指数范围是 $q_0\le q\le\infty$。这不提供最优数值常数。
+
+</div>
+
+
+## 第一百二十六章
+
+[返回本章](126_sharp_strichartz_tensor_collision_projection_deficit.md)
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+在两种情形下中心子空间由 $(\xi,\ldots,\xi)$ 张成，其自然单位标度坐标 $\sigma=\sum_j\xi_j/\sqrt k$。例如 $n=2,k=2$ 可令 $v=(\xi_1-\xi_2)/\sqrt2\in\mathbb R^2$，对应正交变换；$n=1,k=3$ 可选
+
+$$
+\sigma=\frac{\xi_1+\xi_2+\xi_3}{\sqrt3},\quad
+v_1=\frac{\xi_1-\xi_2}{\sqrt2},\quad
+v_2=\frac{\xi_1+\xi_2-2\xi_3}{\sqrt6}.
+$$
+
+三个坐标行向量两两正交且长度一，所以同样正交。两种情形都有 $s=\sum_j|\xi_j|^2=|\sigma|^2+|v|^2=|\zeta|^2/k+|v|^2$，正交变换绝对 Jacobian 为一，而 $d\sigma=k^{-n/2}d\zeta$，于是原空间体积元为 $k^{-n/2}d\zeta\,dv$。
+
+令 $v=r\omega(\theta)$，$dv=r\,dr\,d\theta$。当 $\zeta$ 固定时 $ds=2r\,dr$，对角度积分 $2\pi$ 消去，得到总动量能量推前的密度为
+
+$$
+C_{n,k}1_{\{s>|\zeta|^2/k\}},\qquad C_{n,k}=\pi k^{-n/2}.
+$$
+
+具体为 $C_{1,3}=\pi/\sqrt3$ 和 $C_{2,2}=\pi/2$。半径零对应原相对平面中的单点，面积为零，故推前不额外给边界原子。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+令 $Q_\theta$ 在相对坐标平面上旋转、保持中心，因正交性 $U_\theta F=F\circ Q_\theta$ 保持 $L^2$ 范数，并有 $U_\theta^*=U_{-\theta}$。它在角参数上强连续：先在连续紧支撑函数上由支配收敛，再利用密度和等距性推广。故 $PF=(2\pi)^{-1}\int U_\theta Fd\theta$ 的 Bochner 积分存在且范数不超过 $\|F\|_2$。由角度平移和周期性 $U_\alpha PF=PF$，再积分得 $P^2=P$；由伴随关系及反向角换元得 $P^*=P$。故 $P$ 是正交投影。其像在所有 $U_\alpha$ 下不变，而任一不变元素自身的旋转均值就是自身，所以值域正是共同不变子空间。
+
+展开差平方并积分，
+
+$$
+\frac1{2\pi}\int_0^{2\pi}\|U_\theta F-F\|^2\,d\theta
+=2\|F\|^2-2\operatorname{Re}\langle PF,F\rangle .
+$$
+
+由正交投影有 $\langle PF,F\rangle=\|PF\|^2$ 且 $\|F\|^2=\|PF\|^2+\|(I-P)F\|^2$。所以平均旋转差平方等于 $2\|(I-P)F\|^2$。这一公式对任意 $F\in L^2$ 成立，无需点态定义旋转平均的每个角纤维。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+先对 Schwartz 的 $g_1,\ldots,g_k$，取张量 $F=\prod_j g_j(\xi_j)$，其推前密度由第1题换元给
+
+$$
+G(\zeta,s)=\frac{k^{-n/2}}2\int_0^{2\pi}
+F(\zeta,r,\theta)d\theta=C_{n,k} PF(\zeta,r),
+\quad r=\sqrt{s-|\zeta|^2/k}.
+$$
+
+公式在内部区域成立且外部为零。因为 $PF$ 独立于角度，同样的体积换元给 $\|PF\|^2=C_{n,k}\int|PF(\zeta,r)|^2\,d\zeta ds$，而 $\|G\|_2^2=C_{n,k}^2\int|PF(\zeta,r)|^2\,d\zeta ds$。因此后者等于 $C_{n,k}\|PF\|^2$。另一方面延拓乘积是 $G$ 的正号 Fourier 积分，故在 $n+1$ 维用 Plancherel，
+
+$$
+\|\prod_j Eg_j\|_2^2=(2\pi)^{n+1}C_{n,k}\|PF\|^2.
+$$
+
+投影收缩且张量的平方范数为 $\prod_j\|g_j\|_2^2$，得到乘积界。先取所有 $g_j=g$，便有对角的 $L^2\to L^{2k}$ 延拓界，由密度定义一般 $L^2$ 输入的延拓。
+
+现在取 $g_{j,m}\to g_j$ 在 $L^2$，且每个 $g_{j,m}$ 为 Schwartz，则 $Eg_{j,m}\to Eg_j$ 在 $L^{2k}$。乘积作望远镜展开，每项中只一个因子为差，Hölder 给 $L^2$ 范数由其 $L^{2k}$ 差范数乘其余有界 $L^{2k}$ 范数控制，所以趋零。相同地，张量差望远镜展开，每一项的 $L^2$ 范数是各因子范数乘积，故趋零；再由 $P$ 连续，恒等式两侧均收敛至相应极限。这证明了全部 $L^2$ 输入的精确式。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+两种情形的常数 $A_{n,k}=(2\pi)^{n+1}C_{n,k}$ 分别为
+
+$$
+A_{1,3}=4\pi^3/\sqrt3,\qquad A_{2,2}=4\pi^4.
+$$
+
+所以延拓估计范数常数为 $(4\pi^3/\sqrt3)^{1/6}$ 和 $\sqrt2\pi$。取 $g(\xi)=e^{-|\xi|^2}$，其张量等于 $e^{-s}$，在圆旋转下不变，故 $Pg^{\otimes k}=g^{\otimes k}$ 并达到第3题上界，证明常数尖锐。
+
+由第3题对角恒等式及 $\|g^{\otimes k}\|^2=\|g\|_2^{2k}$，亏损恰为
+
+$$
+\mathcal D(g)=A_{n,k}(\|g^{\otimes k}\|^2-\|Pg^{\otimes k}\|^2)
+=A_{n,k}\|(I-P)g^{\otimes k}\|^2.
+$$
+
+代入第2题的旋转差均值式得到
+
+$$
+\mathcal D(g)=\frac{A_{n,k}}{4\pi}
+\int_0^{2\pi}\|U_\theta g^{\otimes k}-g^{\otimes k}\|^2d\theta .
+$$
+
+因此取等当且仅当 $(I-P)g^{\otimes k}=0$，等价于它属于投影的值域，即所有 $U_\theta$ 共同不变。公式精确反映张量的旋转误差，但没有直接给出原因子到 Gaussian 族的距离界。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+令 $g(\xi)=Ce^{-a|\xi|^2+b\cdot\xi}$，$\operatorname{Re}a>0$。平方模在无穷远由负二次指数支配，故平方可积。其张量为 $C^k e^{-as+b\cdot\zeta}$，只依赖旋转不变的 $(\zeta,s)$，所以 $Pg^{\otimes k}=g^{\otimes k}$，亏损零。
+
+乘以实相位 $\exp(i(r+b_0\cdot\xi+t_0|\xi|^2))$ 会使张量整体乘 $\exp(i(kr+b_0\cdot\zeta+t_0s))$，这一模长一乘子在旋转下不变，因而与 $P$ 交换且在张量 $L^2$ 中酉。因此亏损不变。频移 $g(\xi-a_0)$ 对每个张量坐标同时平移，中心改变而相对坐标不变，所以对全张量的平移酉算子与旋转和 $P$ 交换，也保持亏损。
+
+对尺度 $g_\lambda(\xi)=\lambda^{-n/2}g(\xi/\lambda)$，其张量为 $\lambda^{-nk/2}F(u/\lambda)$，由 Jacobian $\lambda^{nk}$ 可知此算子酉，且整体伸缩与任何线性旋转交换，故仍与 $P$ 交换。所以由第4题亏损恒等式，三类变换都严格保持亏损及尖锐商。它们使复 Gaussian 的参数产生频率中心、相位、尺度及传播时间等变化。
+
+</div>
+
+## 第一百二十七章
+
+[返回本章](127_sharp_strichartz_all_gaussian_extremizers_smoothing.md)
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+记 $F=g^{\otimes k}$，$h=g*\gamma_\epsilon$，其中 $\gamma_\epsilon=(4\pi\epsilon)^{-n/2}e^{-|\cdot|^2/(4\epsilon)}$。由 Young $h\in L^2$，又由 Fourier 卷积公式 $\widehat h=e^{-\epsilon|\xi|^2}\widehat g$，乘子处处非零，故 $g\ne0$ 推出 $h\ne0$。对每个实输入点，卷积绝对收敛，因为 Gaussian 的平移属于 $L^2$，可使用 Cauchy–Schwarz。
+
+将 $k$ 个卷积积分相乘，Fubini 给 $h^{\otimes k}=F*\Gamma_\epsilon$，其中 $\Gamma_\epsilon=\gamma_\epsilon^{\otimes k}$ 是 $\mathbb R^{nk}$ 上的各向同性 Gaussian。对正交 $Q$ 换元，
+
+$$
+(F*\Gamma_\epsilon)(Qu)=\int F(Qv)\Gamma_\epsilon(Q(u-v))\,dv
+=((F\circ Q)*\Gamma_\epsilon)(u).
+$$
+
+若 $F\circ Q=F$ 几乎处处，则两侧即给平滑张量同样不变。由于平滑后连续，此等式也逐点成立。
+
+为证整性，将积分核延拓为 $\exp(-\sum_j(z_j-u_j)^2/(4\epsilon))$，而不对 $z$ 取共轭。当 $z$ 在任一复紧集内，核的绝对值和任意有限阶参数导数都由常数倍多项式乘 $e^{-|u|^2/(8\epsilon)}$ 控制，属于 $L^2(du)$。与 $g\in L^2$ 相乘后可积，故允许在积分下取复导数，证明 $h$ 整。它在实域连续且不恒零，因而有一点非零，再取一个足够小的实开球或区间 $U$，其上处处非零，$L=\nabla h/h$ 于是光滑良定义。此步骤不要求全局复对数分支。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+二元碰撞保持中心 $m=(x+y)/2$，将相对向量 $(x-y)/2$ 旋转。固定 $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，微分旋转角在零处，得到两变量变化速度分别为 $J(x-y)/2,-J(x-y)/2$。不变式 $h(x)h(y)$ 的参数导数为零，乘以二，得到
+
+$$
+J(x-y)\cdot[\nabla h(x)h(y)-h(x)\nabla h(y)]=0.
+$$
+
+在 $x,y\in U$ 处除以非零乘积，得 $J(x-y)\cdot[L(x)-L(y)]=0$。对于任意实 $v$，令 $x=y+t v$ 代入并除以 $t^2$，取 $t\to0$ 得 $Jv\cdot DL(y)v=0$。若矩阵为 $\begin{pmatrix}a&b\\c&d\end{pmatrix}$，取 $v=(1,0)$ 得 $c=0$，取 $v=(0,1)$ 得 $b=0$，取 $v=(1,1)$ 得 $a=d$。故 $DL=\lambda I$。
+
+因为 $L$ 光滑，$\partial_2\lambda=\partial_2\partial_1 L_1=\partial_1\partial_2L_1=0$，同理 $\partial_1\lambda=0$。在连通球内 $\lambda$ 为常数，积分即 $L(x)=\lambda x+b$。因此
+
+$$
+\nabla\big[h(x)e^{-\lambda|x|^2/2-b\cdot x}\big]
+=e^{-\lambda|x|^2/2-b\cdot x}[\nabla h(x)-(\lambda x+b)h(x)]=0.
+$$
+
+由连通性，括号所代表的函数为常数 $C\ne0$，故 $h(x)=Ce^{\lambda|x|^2/2+b\cdot x}$ 在 $U$ 上成立。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+令
+
+$$
+B=\begin{pmatrix}0&1&-1\\-1&0&1\\1&-1&0\end{pmatrix}.
+$$
+
+显然 $B^\mathsf T=-B$ 且 $B(1,1,1)^\mathsf T=0$，故 $e^{tB}$ 正交（求导 $(e^{tB})^\mathsf T e^{tB}$ 为零）并保持中心方向。它限制在二维正交补上为连续的一参数正交群，从恒等开始，故为旋转。因 $B(x,y,z)^\mathsf T=(y-z,z-x,x-y)^\mathsf T$，张量不变式关于 $t$ 在零的导数为
+
+$$
+(y-z)h'(x)h(y)h(z)+(z-x)h(x)h'(y)h(z)+(x-y)h(x)h(y)h'(z)=0.
+$$
+
+在三个点均位于非零区间 $U$ 时，除以因子乘积，得 $(y-z)L(x)+(z-x)L(y)+(x-y)L(z)=0$。固定任意两个不同的 $y,z\in U$，解关于 $L(x)$ 的方程，
+
+$$
+L(x)=L(y)+(x-y)\frac{L(z)-L(y)}{z-y}.
+$$
+
+故在整个区间内 $L(x)=\lambda x+b$。直接微分 $h(x)e^{-\lambda x^2/2-bx}$，由 $h'=Lh$ 得零导数，所以常值 $C\ne0$。因而 $h$ 在 $U$ 上为 $Ce^{\lambda x^2/2+bx}$。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+由第2题或第3题，平滑函数在实开集上有 $h(x)=Ce^{-a|x|^2+b\cdot x}$（$a=-\lambda/2$）。两侧延拓为复整函数，其中复平方表达为 $\sum_j z_j^2$。在该实开集中选一个小矩形，固定其他实坐标并对第一个变量用一元整函数恒等定理，再固定已有延拓的变量、对下一个变量重复，最终得到全域恒等。$h\in L^2$ 且 $C\ne0$，故 $\operatorname{Re}a>0$：否则若实部为负则平方模二次增长，等于零则模平方是实线性指数乘正常数，两者均不可积。
+
+Gaussian Fourier 积分给
+
+$$
+\widehat h(\xi)=C_1 e^{-|\xi|^2/(4a)-i b\cdot\xi/(2a)}
+$$
+
+其中 $C_1\ne0$。可先对正实二次系数及实线性系数完成平方，再用全纯参数延拓；条件 $\operatorname{Re}a>0$ 确保积分绝对收敛及紧参数区间内支配。因 $\widehat h=e^{-\epsilon|\xi|^2}\widehat g$，得到
+
+$$
+\widehat g(\xi)=C_1 e^{-A|\xi|^2+B\cdot\xi},\qquad
+A=1/(4a)-\epsilon,\quad B=-ib/(2a).
+$$
+
+由 Plancherel 知 $\widehat g\in L^2$，从相同的可积性检查推出 $\operatorname{Re}A>0$，不需要把增长的逆热乘子无条件施加于任意函数。然后对这个 Gaussian 作逆 Fourier（与正号变换只相差归一化及符号），得到几乎处处 $g(\xi)=C_0e^{-a_0|\xi|^2+b_0\cdot\xi}$，其中 $a_0=1/(4A)$，故 $\operatorname{Re}a_0>0$。逆变换常数非零，因为原函数非零。这完成从平滑函数向仅平方可积输入的反推。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+两种情形的尖锐亏损等于正的常数乘 $\|(I-P)g^{\otimes k}\|^2$。所以对非零极值，张量在全部碰撞旋转下不变。第1题的 Gaussian 平滑使该不变性保存并使因子成为非零整函数。在局部非零区域，第2、3题分别对相对二维旋转求导，证明平滑函数具有仿射对数导数。第4题利用整性和平方可积性得到全域复 Gaussian，再反卷积回原输入。于是必要条件为
+
+$$
+g(\xi)=C_0e^{-a_0|\xi|^2+b_0\cdot\xi},\qquad
+C_0\ne0,\quad\operatorname{Re}a_0>0,\quad b_0\in\mathbb C^n
+$$
+
+（几乎处处）。充分性由其张量 $C_0^k e^{-a_0 s+b_0\cdot\zeta}$ 只依赖总动量和能量得到。进一步，频率平移 $\xi\mapsto\xi-\xi_0$ 在指数中仅增加线性项和常数，调制相位 $e^{i\ell\cdot\xi}$ 增加纯虚线性系数，二次相位 $e^{it_0|\xi|^2}$ 改变 $a_0$ 的虚部，均不损害 $\operatorname{Re}a_0>0$，所以这些全在已列极值族内。实正系数 Gaussian 和复相位都包括在内。
+
+本证明适用于 $(n,k)=(1,3),(2,2)$，其关键是相对频率空间二维，角积分后密度无半径幂，尖锐亏损恰为同一正交投影的范数差。在其他维数或非整数临界指数，卷积与投影结构不能照搬，因而并未由此得到那些情形的全体极值结论。
+
+</div>
+
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+固定 $\omega_1$，令 $\omega_2$ 的极轴为 $\omega_1$，则球面面积对内积 $t$ 的推前为 $2\pi\,dt$。$r=|\omega_1+\omega_2|$ 满足 $r^2=2+2t$，从而 $dt=r\,dr$；再乘自由选择 $\omega_1$ 的面积 $4\pi$，得到半径质量 $8\pi^2r\,dr$，无端点原子。共同旋转使和向量方向均匀，故与 $r^2dr\,d\sigma(\widehat\zeta)$ 比较得密度
+
+$$
+C(\zeta)=\frac{2\pi}{r}1_{\{0<r<2\}}.
+$$
+
+对于给定 $\zeta$，$|\omega_1|=|\zeta-\omega_1|=1$ 推出 $\omega_1\cdot\zeta=r^2/2$，从而
+
+$$
+(\omega_1,\omega_2)=\left(\zeta/2+\sqrt{1-r^2/4}v,\quad
+\zeta/2-\sqrt{1-r^2/4}v\right),\qquad v\perp\zeta,\ |v|=1 .
+$$
+
+严格地说，对固定半径的有序点对轨道，所有配置由共同旋转得到。用归一 Haar 群平均表示轨道上的平均，再按半径积分。群平均的和方向均匀，而固定和方向后的稳定子群对垂直圆传递，故条件分布为圆上的归一角度平均，记作 $P_\zeta$。于是对乘积测试的带权密度为 $C(\zeta)\int f_1f_2\,dP_\zeta$。连续测试决定有限测度，继而可推广至有界可测测试。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+令前两点按 $P_\zeta$、后两点按 $P_{-\zeta}$ 独立取样，再按 $C(\zeta)^2d\zeta$ 积分。这定义有限碰撞测度 $\mathscr C$，总质量
+
+$$
+\int C^2d\zeta=4\pi^2(4\pi)\int_0^2dr=32\pi^3.
+$$
+
+为证全置换对称性，取径向非负平滑近似恒等 $\rho_\epsilon$，在四点乘积面积上乘密度 $\rho_\epsilon(\sum_i\omega_i)$。每个近似测度全置换不变。对连续乘积测试 $\prod_i f_i(\omega_i)$，其积分等于 $\int G_{12}(\zeta)(G_{34}*\rho_\epsilon)(-\zeta)d\zeta$，其中 $G_{ij}=f_i\sigma*f_j\sigma$。两密度被常数倍 $C$ 控制，故在 $L^2$，近似恒等收敛与 Cauchy–Schwarz 给出极限 $\int G_{12}(\zeta)G_{34}(-\zeta)d\zeta$，恰为碰撞测度积分。取所有 $f_i=1$ 时，Cauchy–Schwarz 和 $\|\rho_\epsilon\|_1=1$ 还给近似测度总质量不超过 $\|C\|_2^2$；故可用连续乘积测试的有限线性组合一致逼近任意连续测试，将收敛和置换对称性传给极限。最后，由共同旋转不变性与球面面积唯一旋转不变概率，任一坐标边缘为 $32\pi^3\sigma/(4\pi)=8\pi^2\sigma$。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+若有一对 $(a_i,b_i)$ 同时为零，两边皆零。否则逐对除以 $\sqrt{a_i^2+b_i^2}$，因两端同次数齐次，只需证明归一情形。归一后的六项和为向量
+
+$$
+(a_1a_2,b_1b_2,a_1b_2+b_1a_2)
+$$
+
+与
+
+$$
+(b_3b_4,a_3a_4,a_3b_4+b_3a_4)
+$$
+
+的内积。第一向量范数平方为 $1+2a_1b_1a_2b_2\le3/2$，第二同理。故内积至多 $3/2$，六项平均至多 $1/4$，恰为归一后右端。若等号成立且四对均非零，范数估计须全部取等，所以每个 $a_i b_i$ 在归一化后等于 $1/2$，即每对两值相等。此条件也使六项平均恰好取等。
+
+对非负有界球面 $f$，令 $a_i=f(\omega_i),b_i=f(-\omega_i)$。碰撞测度全置换对称性把 $J(f)=\int a_1a_2b_3b_4\,d\mathscr C$ 写成六项平均，再用上述不等式，即 $J(f)\le J(f_\star)$，其中 $f_\star^2=(f^2+f(-\cdot)^2)/2$。它的 $L^2$ 范数由面积测度反极点不变性保持。若 $f_\star$ 正且为常数，四对均非零在碰撞测度下几乎处处成立；积分取等强制点态代数等号，因单坐标边缘是 $8\pi^2\sigma$，推出 $f(\omega)=f(-\omega)$ 几乎处处。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+碰撞测度支撑于 $\sum_i\omega_i=0$ 且 $|\omega_i|=1$。将平方和展开：
+
+$$
+\sum_{j=2}^4|\omega_1+\omega_j|^2
+=6+2\omega_1\cdot(\omega_2+\omega_3+\omega_4)
+=6-2=4.
+$$
+
+对非负偶 $f$，其四个因子乘积直接给 $J(f)$ 的碰撞积分；将恒等式乘该乘积再积分，三个带权项因置换对称而相等。因此
+
+$$
+J(f)=\frac34\int|\omega_1+\omega_2|^2\prod_i f(\omega_i)d\mathscr C .
+$$
+
+按定义将前后对条件化；两次乘积平均因偶性相同，也是实数。二者之积乘 $C^2$ 就是 $|(f\sigma*f\sigma)(\zeta)|^2$，故
+$J(f)=\frac34\int|\zeta|^2|(f\sigma*f\sigma)(\zeta)|^2d\zeta$。这里系数 $3/4$ 来自三个相等加权项与平方和常数四，而非估计误差。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+在条件圆概率上，
+
+$$
+(C\int f_1f_2\,dP_\zeta)^2
+\le C^2\int f_1^2f_2^2\,dP_\zeta
+$$
+
+其中 $f_i$ 为非负有界输入。当两个输入均为 $f$ 时右端正是 $C(f^2\sigma*f^2\sigma)(\zeta)$。代入第4题式子，再用 $|\zeta|^2C(\zeta)=2\pi|\zeta|$，得
+
+$$
+J(f)\le \frac{3\pi}{2}\iint|\omega+\eta|f^2(\omega)f^2(\eta)
+d\sigma(\omega)d\sigma(\eta).
+$$
+
+反转 $\eta$ 并使用 $f$ 的偶性，把加号改成减号。对任意复输入，首先有界截断其模；圆平均的三角不等式使模替换不减小 $J$，第3题的对称化也不减小 $J$，但二者均保持 $L^2$ 范数。对一般 $L^2$ 函数取保持相位的有界截断，模及其反极点二元范数均在 $L^2$ 收敛；第125章端点使延拓在 $L^4$ 收敛。平方模在 $L^1$ 收敛（Cauchy–Schwarz 估计平方差），距离核有界，所以相应二次型也收敛。由极限即得到一般输入的上界，以其反极点平均平方模代入距离二次型。
+
+</div>
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+近零有 $0\le1-\cos(\xi\cdot z)\le|\xi|^2|z|^2/2$，乘 $|\xi|^{-4}$ 后是局部可积的 $|\xi|^{-2}$；远处则至多 $2|\xi|^{-4}$，三维径向积分 $\int_1^\infty2r^{-2}dr$ 有限。故
+
+$$
+I(z)=\int(1-\cos(\xi\cdot z))|\xi|^{-4}d\xi
+$$
+
+有限。旋转不变性给 $I(z)=I(|z|e_1)$；若 $|z|=r>0$，作 $\eta=r\xi$，分母从 $|\xi|^{-4}$ 产生 $r^4$，体积元产生 $r^{-3}$，故 $I(z)=rI(e_1)$。$I(e_1)$ 非负且在余弦严格小于一的某一开集有正积分，故严格正，定义 $c_0=1/I(e_1)>0$ 即得 $|z|=c_0 I(z)$。原点两端皆零。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+设 $\nu$ 有限、紧支撑、实且总质量零。先取全变差测度，使用 Tonelli 和第1题，
+
+$$
+\int\iint(1-\cos(\xi\cdot(x-y)))|\xi|^{-4}
+d|\nu|(x)d|\nu|(y)d\xi
+=c_0^{-1}\iint |x-y|\,d|\nu|(x)d|\nu|(y)<\infty.
+$$
+
+因此对符号测度适用绝对 Fubini。内层积分常数项为 $\nu(\mathbb R^3)^2=0$，余弦项为 $|\widehat\nu(\xi)|^2$，故
+
+$$
+\mathcal E(\nu)=-c_0\int|\widehat\nu(\xi)|^2|\xi|^{-4}d\xi\le0.
+$$
+
+若等号成立，$\widehat\nu$ 几乎处处为零；有限测度变换连续，故处处为零。任意紧支撑光滑 $\varphi$ 的 Fourier 反演为绝对积分，$\widehat\varphi$ 快速衰减且 $\nu$ 有限，交换积分得 $\int\varphi d\nu=0$。利用卷积平滑可将任意紧支撑连续测试一致逼近为紧支撑光滑函数，故 $\nu$ 对全部这些测试为零。由测度的唯一性 $\nu=0$，反向显然。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+由旋转不变性固定北极 $\omega$；以 $t=\omega\cdot\eta$ 积分，
+
+$$
+\int|\omega-\eta|d\sigma(\eta)=2\pi\int_{-1}^1\sqrt{2-2t}\,dt
+=\frac{16\pi}{3}.
+$$
+
+故 $\mu_0=M\sigma/(4\pi)$ 的势在球面恒为 $4M/3$，能量为 $4M^2/3$。任何相同质量的非负球面测度 $\mu$ 可写成 $\mu_0+\nu$，其中 $\nu$ 紧支撑、实、有限且总质量零。能量展开的交叉项等于两倍恒势乘零质量，故
+
+$$
+\mathcal E(\mu)=4M^2/3+\mathcal E(\nu)\le4M^2/3.
+$$
+
+第2题等号刚性表明达到极大值当且仅当 $\nu=0$，即均匀分布。$M=0$ 时只有零非负测度，也符合结论。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+令 $g^2=(|f|^2+|f(-\cdot)|^2)/2$、$M=\|f\|_2^2$。第128章给 $J(f)\le(3\pi/2)\mathcal E(g^2\sigma)$，第3题将右边控制为 $(3\pi/2)(4M^2/3)=2\pi M^2$。于是
+
+$$
+\|Ef\|_4^4=(2\pi)^3J(f)\le16\pi^4\|f\|_2^4.
+$$
+
+取四次方根得常数 $2\pi$。对 $f=1$，卷积密度的平方积分为 $32\pi^3$，而 $\|1\|_2^4=(4\pi)^2$，比值 $J(1)/\|1\|_2^4=2\pi$，所以确实取等。也可将 $E1$ 在轴 $x/|x|$ 上直接积分：对 $r=|x|>0$，
+
+$$
+E1(x)=2\pi\int_{-1}^1e^{irt}dt=4\pi\frac{\sin r}{r},
+$$
+
+在 $r=0$ 时取连续值 $4\pi$。这确定了常数输入延拓的径向形状，并与卷积计算相符。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+若 $f\ne0$ 达到上界，链 $J(f)\le J(|f|)\le J(g)\le(3\pi/2)\mathcal E(g^2\sigma)\le2\pi M^2$ 每一项都取等。第3题严格性推出 $g^2=M/(4\pi)>0$ 几乎处处；这还蕴含 $|f|$ 本质有界，因为 $|f|^2\le2g^2$。于是第128章反极点的有界等号证明适用，并由其非零对条件和碰撞边缘刚性得到 $|f|(\omega)=|f|(-\omega)$。结合 $g^2$ 常值，$|f|=\sqrt{M/(4\pi)}$。非负输入本身就是该常数，反向由第4题成立。复相位例 $f(\omega)=c e^{ix_0\cdot\omega}$ 满足 $Ef(x)=cE1(x+x_0)$，平移的 $L^4$ 范数不变，且输入范数为 $|c|\|1\|_2$，故达到等号。这只证明给定相位族的充分性，不声称所有复相位均如此。
+
+设 $\nu=g^2\sigma-M\sigma/(4\pi)$，第2、3题给 $\frac{4M^2}{3}-\mathcal E(g^2\sigma)=c_0\int|\widehat\nu|^2|\xi|^{-4}d\xi$，代入上述链并乘上 $(2\pi)^3$，得到
+
+$$
+16\pi^4M^2-\|Ef\|_4^4
+\ge(2\pi)^3\frac{3\pi c_0}{2}
+\int|\widehat\nu(\xi)|^2|\xi|^{-4}d\xi .
+$$
+
+右侧是对平均平方模分布的非负亏损控制，而不测量输入的复相位。
+
+</div>
+
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+对 $T_H$，固定 $\omega$ 的核绝对面积积分为 $C=2\pi\int_{-1}^1|H(t)|dt$，固定 $\eta$ 同样。Cauchy–Schwarz 给
+
+$$
+|T_H f(\omega)|^2\le C\int_{S^2}|H(\omega\cdot\eta)||f(\eta)|^2d\sigma(\eta).
+$$
+
+对 $\omega$ 积分并交换非负积分，得 $\|T_H f\|_2\le C\|f\|_2$。若 $Y\in\mathcal H_l$，将其对保持 $\omega$ 的旋转群平均，不改变核积分；此平均仍为次数 $l$ 的调和齐次多项式限制并关于轴旋转不变，故为 $t=\omega\cdot\eta$ 的多项式，满足 Legendre 方程。该次数的多项式解仅有一维，归一化为 $P_l(1)=1$；平均在极轴点值仍为 $Y(\omega)$，故等于 $Y(\omega)P_l(t)$。极坐标面积积分给
+
+$$
+T_H Y=2\pi Y(\omega)\int_{-1}^1H(t)P_l(t)dt.
+$$
+
+Legendre 正交性由自伴微分方程在端点 $1-t^2$ 消失的分部积分得到。用 Rodrigues 公式，$P_l$ 的首项系数为 $a_l=(2l)!/(2^l(l!)^2)$，其 $l$ 阶导数是 $l!a_l$。将 Rodrigues 表达代入一个因子，分部积分 $l$ 次，边界项均因 $(t^2-1)^l$ 的端点零点阶数而消失，于是
+
+$$
+\int_{-1}^1 P_l(t)^2dt
+=\frac{a_l}{2^l}\int_{-1}^1(1-t^2)^l dt
+=\frac{(2l)!}{2^{2l}(l!)^2}\frac{2^{2l+1}(l!)^2}{(2l+1)!}
+=\frac2{2l+1}.
+$$
+
+其中积分数值由 Beta 积分或分部积分递推直接求得。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+对固定 $0<r<1$，生成函数可写成 $\sum_{j\ge0}r^jP_j(t)$，其 Taylor 收敛在 $t\in[-1,1]$ 上一致绝对（生成函数对于这些 $t$ 在复 $r$ 的单位圆内解析，在任意严格较小圆上一致有界）。乘 $P_l$ 积分，用第1题正交性，
+
+$$
+\int_{-1}^1(1-2rt+r^2)^{-1/2}P_l(t)dt=\frac{2r^l}{2l+1}.
+$$
+
+当 $r\ge1/2$，根号内 $(1-r)^2+2r(1-t)\ge1-t$，所以乘固定有界 $P_l$ 后受可积的 $(1-t)^{-1/2}$ 控制。令 $r\uparrow1$ 得 $I_l^-=\int (2-2t)^{-1/2}P_l(t)dt=2/(2l+1)$。由第1题球谐降维，逆弦长核本征值为 $\kappa_l^-=2\pi I_l^-=4\pi/(2l+1)>0$。正交分解中任意非零函数至少一项非零，故二次型严格正；每阶空间有限维且 $\sup_{l>n}\kappa_l^-\to0$，所以球谐有限秩截断在算子范数中逼近全算子，得紧性。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+由 $\sqrt{2-2t}=(2-2t)(2-2t)^{-1/2}$、第2题 $I_l^-=2/(2l+1)$ 及递推 $(2l+1)tP_l=(l+1)P_{l+1}+lP_{l-1}$，可知
+
+$$
+I_l^+=2I_l^--\frac{2}{2l+1}[(l+1)I_{l+1}^-+lI_{l-1}^-]
+=\frac4{2l+1}\left(1-\frac{l+1}{2l+3}-\frac l{2l-1}\right)
+=-\frac8{(2l-1)(2l+1)(2l+3)}.
+$$
+
+$l=0$ 时末项省略，数值仍相同。乘 $2\pi$ 得
+$\kappa_l^+=-16\pi/((2l-1)(2l+1)(2l+3))$。具体 $l=0$ 时直接积分 $\int_{-1}^1\sqrt{2-2t}dt=8/3$，故 $\kappa_0^+=16\pi/3$。$l=1$ 时 $P_1(t)=t$，换元 $u=1-t$，积分 $\sqrt2\int_0^2(1-u)u^{1/2}du=8/3-16/5=-8/15$，乘 $2\pi$ 为 $-16\pi/15$，与通式吻合。所有 $l\ge1$ 的三个分母因子均正，故相应谱值严格负。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+对实均值零 $h\in L^2$，$h_0=0$，用第3题谱及球谐正交性，直接有
+
+$$
+-\langle K_+h,h\rangle
+=16\pi\sum_{l\ge1}\frac{\|h_l\|_2^2}{(2l-1)(2l+1)(2l+3)}.
+$$
+
+系数为严格正且对 $l\ge1$ 与 $l^{-3}$ 双侧同阶；谱规范的 $(1+l(l+1))^{-3/2}$ 亦同阶，所以整个和与 $\|h\|_{H^{-3/2}}^2$ 双侧可比。若 $q\ge0$、$M=\int q$，分解 $q=M/(4\pi)+h$，均值零的 $h$ 与常数模式正交且 $K_+$ 保持模式，故能量交叉项零。常数能量为
+
+$$
+\kappa_0^+\|M/(4\pi)\|_2^2=(16\pi/3)\,(M^2/(4\pi))=4M^2/3.
+$$
+
+因此 $4M^2/3-\langle K_+q,q\rangle$ 恰为前述负阶能量和，$l\ge1$ 的投影正是 $q_l$，得到精确亏损。其高频权衰减，故例如在各高阶单模上单位 $L^2$ 范数的亏损趋零，不能用该二次型统一控制均值零密度的 $L^2$ 范数。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+令 $q=(|f|^2+|f(-\cdot)|^2)/2$，对于 $f\in L^4$，$q\in L^2$、$q$ 非负偶、积分 $M=\|f\|_2^2$。球谐次数 $l$ 在取负作用下变为 $(-1)^l$ 倍，故偶函数的奇数模式投影为零。第128章反极点对称及带权估计给 $J(f)\le(3\pi/2)\langle K_+q,q\rangle$。因 $2\pi M^2=(3\pi/2)(4M^2/3)$，第4题得
+
+$$
+2\pi M^2-J(f)\ge
+(3\pi/2)\,16\pi\sum_{\substack{l\ge2\\l\mathrm{\ even}}}
+\frac{\|q_l\|_2^2}{(2l-1)(2l+1)(2l+3)}.
+$$
+
+右边系数即 $24\pi^2$。这个亏损只测量反极点平均后的平方模分布；譬如 $f=ce^{ip\cdot\omega}$ 的 $q$ 是常数，不论 $p$ 取何值，右边都为零。甚至任意单位模相位代入时该右边亦零，所以只由此不能区分不同复相位的延拓能量，也不能证明全相位分类。
+
+</div>
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+对于有界球面 $h$，密度推前给
+$\int C D_h=\iint C(\omega+\eta)h(\omega)h(\eta)d\sigma^2$，其中 $C=2\pi/|\zeta|$ 在允许半径内，异常点对零测，绝对积分由逆弦长核每行有限积分保证。将 $\eta$ 反极点变换，得 $\int h KA h$。同理把其中一方 $h$ 改为常数 $1$，得 $\int C B_h=8\pi^2\int h$，因 $K1=8\pi^2$。
+
+第一式用偶近似恒等 $\rho_\epsilon$ 处理：由 $B_h\in L^2$，$\int B_h\overline{B_h*\rho_\epsilon}\to\|B_h\|^2$。将两个卷积中的无权面积变量先求差，其推前为 $C$，准确得到
+
+$$
+\int B_h\overline{B_h*\rho_\epsilon}
+=\iint h(\omega)\overline{h(\eta)}(C*\rho_\epsilon)(\omega-\eta)d\sigma^2 .
+$$
+
+为过极限，若 $|\zeta|\ge2\epsilon$，核平均至多 $4\pi/|\zeta|$；若 $|\zeta|<2\epsilon$，$\rho_\epsilon$ 上界为 $O(\epsilon^{-3})$，积分中的奇性区域包含于半径 $3\epsilon$ 球，故 $C*\rho_\epsilon\le C_0\epsilon^{-3}\int_{|u|\le3\epsilon}|u|^{-1}du=O(\epsilon^{-1})\le O(|\zeta|^{-1})$。非零、非反极点的点对上 $0<|\omega-\eta|<2$ 且密度连续，支配收敛得 $\|B_h\|_2^2=\int h\,\overline{Kh}$。
+
+对一般 $L^2$，由锐延拓估计及 Plancherel、Hölder，$\|g\sigma*h\sigma\|_2\le\sqrt{2\pi}\|g\|_2\|h\|_2$，混合卷积连续；而 $K$ 之前已证在 $L^2$ 有界，反极点变换等距。这使上述三式由有界函数密度逼近传给全部 $L^2$。
+
+</div>
+
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+$h=a+ib$、$m_a=\int a$。由 $\|1+h\|_2^2=4\pi+2m_a+\|h\|_2^2$，范数项的常数为 $32\pi^3$、一次为 $32\pi^2m_a$、二次为 $16\pi^2\|h\|_2^2+8\pi m_a^2$。卷积 $C+2B_h+D_h$ 的平方中常数 $\|C\|_2^2=32\pi^3$、一次 $4\operatorname{Re}\int C B_h=32\pi^2m_a$ 与之抵消，二次为 $4\|B_h\|_2^2+2\operatorname{Re}\int C D_h$。第1题与球谐谱给
+
+$$
+\|B_h\|^2=\sum_l k_l(\|a_l\|^2+\|b_l\|^2),\quad
+\operatorname{Re}\int C D_h=\sum_l(-1)^l k_l(\|a_l\|^2-\|b_l\|^2),\quad
+k_l=\frac{8\pi^2}{2l+1}.
+$$
+
+因 $m_a^2=4\pi\|a_0\|^2$，代入亏损二次项后 $a_0,b_0$ 系数均零。对 $l\ge1$ 的实、虚系数分别为
+
+$$
+16\pi^2\left(1-\frac{2+(-1)^l}{2l+1}\right),\qquad
+16\pi^2\left(1-\frac{2-(-1)^l}{2l+1}\right).
+$$
+
+$l=1$ 的实部系数 $32\pi^2/3$，虚部零；$l=2$ 分别为 $32\pi^2/5$、$64\pi^2/5$，后续 $l$ 递增时分数不超过 $3/(2l+1)\le3/7<3/5$，所以正系数中的最小值为 $32\pi^2/5$。零空间就是实虚常数和虚一次球谐 $\mathcal T=\{A+iB+ip\cdot\omega\}$。对实 Hilbert 内积正交于 $\mathcal T$ 的扰动，其 $a_0,b_0,b_1$ 全为零，故 $Q(h)\ge(32\pi^2/5)\|h\|^2$。
+
+</div>
+
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+在范数平方的四次展开中，二次之后仅剩 $8\pi m_a\|h\|^2+2\pi\|h\|^4$，且 $|m_a|\le\sqrt{4\pi}\|h\|$。在卷积平方中，二次之后仅剩 $4\operatorname{Re}\langle B_h,D_h\rangle+\|D_h\|^2$。由混合卷积界，$\|B_h\|\le \sqrt{2\pi}\|1\|_2\|h\|$、$\|D_h\|\le\sqrt{2\pi}\|h\|^2$，故这些项分别为 $O(\|h\|^3)$、$O(\|h\|^4)$。因此存在与 $h$ 无关的 $C>0$ 使
+
+$$
+|\mathfrak D(1+h)-Q(h)|\le C(\|h\|^3+\|h\|^4).
+$$
+
+选 $\delta>0$ 使 $C(\delta+\delta^2)\le16\pi^2/5$。若 $\|h\|\le\delta$ 且 $h\perp\mathcal T$，则第2题严格谱隙给
+$\mathfrak D(1+h)\ge(32\pi^2/5-16\pi^2/5)\|h\|^2=(16\pi^2/5)\|h\|^2$。这里所有范数只需球面 $L^2$，不需逐点小扰动。
+
+</div>
+
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+定义 $h=e^{-s-it-ip\cdot\omega}f-1$，实参数 $s,t,p_1,p_2,p_3$；为使与零空间正交，设其五个实矩条件
+
+$$
+\int\operatorname{Re}h=0,\quad
+\int\operatorname{Im}h=0,\quad
+\int\omega_i\operatorname{Im}h=0\ (1\le i\le3).
+$$
+
+记这些条件的左端组成 $\Phi$。指数乘子及其任意有限阶参数导数在紧球面上统一有界，且对参数连续，故作为 $L^2$ 乘子光滑；矩泛函是连续实线性泛函，所以 $\Phi$ 对复 $L^2$ 的实 Banach 变量及有限维参数光滑。基点 $(1,0,0,0)$ 有 $\Phi=0$，参数变化给 $dh=-ds-i dt-i dp\cdot\omega$。因为 $\int1=4\pi,\int\omega_i=0,\int\omega_i\omega_j=(4\pi/3)\delta_{ij}$，参数 Jacobian 的矩阵就是 $\operatorname{diag}(-4\pi,-4\pi,-4\pi/3,-4\pi/3,-4\pi/3)$，可逆。由隐函数定理，对于 $f$ 在 $L^2$ 的某个邻域中，存在唯一足够小且连续依赖 $f$ 的参数，使五式成立。由此得到 $f=e^{s+it+ip\cdot\omega}(1+h)$，且 $h\perp\mathcal T$、$f\to1$ 时 $h\to0$。所以已消除了复常数倍与三个空间平移相位的一阶退化方向。
+
+</div>
+
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+空间平移相位满足 $E(e^{ip\cdot\omega}f)(x)=Ef(x+p)$，所以保持 $L^4$ 延拓范数和输入 $L^2$ 范数；乘复常数 $c$ 则使两四次项均乘 $|c|^4$。由第4题，对于 $f$ 足够接近一，有 $f=c e^{ip\cdot\omega}(1+h)$，$|c|$ 足够接近一、$h$ 小且垂直零空间。第3题给
+
+$$
+\mathfrak D(f)=|c|^4\mathfrak D(1+h)
+\ge\frac{16\pi^2}{5}|c|^4\|h\|^2 .
+$$
+
+而 $c e^{ip\cdot\omega}\in\mathcal M$，所以 $\operatorname{dist}(f,\mathcal M)\le|c|\|h\|$。在一个足够小邻域内 $|c|\ge1/2$，故 $\mathfrak D(f)\ge c_*\operatorname{dist}(f,\mathcal M)^2$ 对某个正常数成立。
+
+对任意 $c_0\ne0,p_0$，如 $\|f-c_0e^{ip_0\cdot\omega}\|\le |c_0|\delta_*$，令 $g=e^{-ip_0\cdot\omega}f/c_0$，则 $\|g-1\|\le\delta_*$。相位乘法和非零复数倍使 $\mathcal M$ 双射到自身，因此 $\operatorname{dist}(f,\mathcal M)=|c_0|\operatorname{dist}(g,\mathcal M)$；亏损乘 $|c_0|^4$，遂得 $\mathfrak D(f)\ge c_*|c_0|^2\operatorname{dist}(f,\mathcal M)^2$。该结论只需靠近已知极值族，证明其局部平方稳定性；在远离此族的区域是否尚有极值函数、极小序列是否必靠近此族，都不能直接从局部隐函数及谱隙推出。
+
+</div>
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+第129章给 $|f|$ 为正常数，除以该常数使 $|f|=1$。第128章的条件圆分解将 $J(f)$ 写成 $\int C(s)^2|b(s)|^2d^3s$，其中 $b(s)=\int f(\omega)f(\eta)dP_s$，且 $C(s)=2\pi/|s|$ 在 $0<|s|<2$ 上。两点面积乘积的推前有密度 $C(s)$，所以原来的模一条件几乎处处传到条件圆。于是 $|b|\le1$，等号给 $\int C^2(1-|b|^2)=0$，故 $|b|=1$ 几乎处处。对条件圆，乘积的均方偏差恰等于 $1-|b|^2$，所以再用两点面积乘积的推前密度 $C(s)$（不是四点碰撞密度 $C(s)^2$）积分得
+
+$$
+\int_{S^2\times S^2}|f(\omega)f(\eta)-b(\omega+\eta)|^2d\sigma(\omega)d\sigma(\eta)=0.
+$$
+
+因此乘积函数方程是面积乘积几乎处处成立。两个密度在 $0<|s|<2$ 都严格正而有限，故二者所涉及的例外集一致；边界没有两点和质量。
+
+</div>
+
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+叉积分别垂直于 $\omega,\eta$，故 $V$ 切向；两分量和为零，流 $\Phi_t$ 保持两点和。固定另一变量时，每一分量均生成球面刚性旋转，旋转保持球面积，因而该分量关于自身变量的散度为零。乘积流形的总散度是二者之和，也为零。由体积 Jacobian 演化式 $\dot J_t=(\operatorname{div}V)\circ\Phi_t\,J_t$、$J_0=1$，流保面积乘积，故零测集的原像仍为零测集。设 $F=f(\omega)f(\eta)$，解答1中函数方程及保和性使固定 $t$ 时 $F\circ\Phi_t=F$ 几乎处处。于是对光滑测试 $\varphi$，变元替换得 $\int F\,\varphi\circ\Phi_t=\int F\varphi$。在紧流形上测试及其导数一致有界，$F$ 有界，所以对 $t$ 在零点求导给 $\int F V\varphi=0$。由散度零，这正是 $VF=0$ 的分布定义。
+
+</div>
+
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+由叉积三重积，$V=-\sum_j\eta_jL_j^{(\omega)}-\sum_j\omega_jL_j^{(\eta)}$。对 $F=f\otimes f$ 应用该恒等式（各项导数只作用一个变量），得 $VF=0$ 等价于
+
+$$
+\sum_j W_j(\omega)\eta_j f(\eta)+\sum_j\omega_j f(\omega)W_j(\eta)=0 .
+$$
+
+以第二个变量的光滑函数 $q$ 测试，得到 $A(q)^TW=-f D(q)^T\omega$，其中 $A(q)=\int \eta f(\eta)q(\eta)d\sigma$、$D(q)=\langle W,q\rangle$。若这些 $A(q)$ 不能张成三维复空间，取非零 $z$ 消去它们，得 $(z\cdot\eta)f(\eta)$ 对每个光滑测试为零，所以该有界函数几乎处处为零。$|f|=1$ 推出连续函数 $z\cdot\eta$ 几乎处处为零，进而处处为零，代入坐标基得 $z=0$，矛盾。故可选三个测试组成可逆矩阵 $R$（各行为 $A(q_i)^T$）。记 $Q$ 各行为 $D(q_i)^T$，解线性系统得 $W=fM\omega$，$M=-R^{-1}Q$ 为常矩阵。这时弱导数有明确的有界函数代表。
+
+</div>
+
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+把 $W=fM\omega$ 代回张量等式，两个分布都由有界函数表示。除去模一的 $f(\omega)f(\eta)$，得到
+
+$$
+0=\eta^TM\omega+\omega^TM\eta
+=\eta^T(M+M^T)\omega .
+$$
+
+左端连续且几乎处处零，所以选 $\eta,\omega$ 为任意两坐标基得 $M+M^T=0$。任意三维复反对称矩阵可写 $M\omega=\omega\times a$，其中 $a$ 固定。于是 $L_j f=f L_j(a\cdot\omega)$，对光滑乘子用分布乘积法则得 $L_j(e^{-a\cdot\omega}f)=0$。在球面每个小坐标片，两个线性独立的旋转向量场构成切空间标架，所以所有坐标偏导算子是它们的光滑系数线性组合；按散度形式的弱导数定义，该组合对分布也成立。除去局部的光滑正面积密度，可知两个普通坐标分布偏导都为零。卷积平滑后梯度为零，在较小连通坐标球上为常数，取局部 $L^1$ 极限后仍几乎处处常数。坐标球重叠加连通性得全局一个常数，故 $f=\gamma e^{a\cdot\omega}$。由模一，$|\gamma|e^{\operatorname{Re}a\cdot\omega}=1$ 处处，对反极点比较得 $\operatorname{Re}a=0$、$|\gamma|=1$。恢复归一前的模，$f=c e^{ip\cdot\omega}$，$p$ 实向量、$c\ne0$。
+
+</div>
+
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+第129章给常数是极值，延拓 $E(ce^{ip\cdot\omega})(x)=cE1(x+p)$，所以所有平面波相位函数是极值；解答4证明无其他。若 $ce^{ip\cdot\omega}=c'e^{iq\cdot\omega}$ 且非零，连续性使几乎处处等式处处成立，实函数 $(p-q)\cdot\omega$ 的值落于某个离散等差集合，球面连通性使其为常数；比较 $\omega,-\omega$ 得常数零，因此 $p=q,c=c'$。
+
+两单位模相位的内积为 $\int e^{i(p-q)\cdot\omega}d\sigma$。令 $r=|p-q|>0$，旋转 $p-q$ 到第三坐标轴后，面积元 $2\pi\,dt$，$-1<t<1$，给
+
+$$
+\int e^{i(p-q)\cdot\omega}d\sigma
+=2\pi\int_{-1}^1 e^{irt}dt=4\pi\frac{\sin r}{r}.
+$$
+
+故相距很远的相位内积趋零；相应差的平方范数趋 $8\pi$。例如取 $p_j=j\pi e_1$，任何不同两项内积精确为零，所以这些同范数极值在 $L^2$ 中无 Cauchy 子列，极值族不紧。
+
+</div>
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+第128–129章不等式链为 $J(f)\le J(F)\le J(g)\le(3\pi/2)\mathcal E(q\sigma)\le2\pi M^2$，依次相减并求和就是四项精确分解，各项非负。对有界输入在条件圆记 $H=f(\omega)f(\eta)$，$d=\mathbb E|H|$、$b=\mathbb E H$，条件卷积核给第一差为 $\int C^2(d^2-|b|^2)$。独立条件副本满足 $d^2=\mathbb E|H||H'|$、$|b|^2=\mathbb E\operatorname{Re}(H\overline{H'})$；写 $H=|H|Z,H'=|H'|Z'$，差便是 $\frac12\mathbb E(|H||H'||Z-Z'|^2)$。单位模时 $F=g=1$，锐上界等于 $J(1)$，所以其他三项差全为零；且条件均方差 $\mathbb E|H-b|^2=1-|b|^2$。因此
+
+$$
+\int_{S^2\times S^2}|H-b(\omega+\eta)|^2d\sigma^2
+=\int C(s)(1-|b(s)|^2)d^3s
+\le \pi^{-1}\int C(s)^2(1-|b(s)|^2)d^3s
+=\mathfrak D(f)/\pi ,
+$$
+
+因为 $C\ge\pi$ 于允许的两点和内。这是准确的均方近函数方程，不直接给近线性相位的距离。
+
+</div>
+
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+归一每一非零对 $(a_i,b_i)$ 使其平方和为一，令 $\epsilon_i=(a_i-b_i)^2=1-2a_ib_i$。第128章用于六项和的两个向量的范数平方为 $1+2a_1b_1a_2b_2$ 和 $1+2a_3b_3a_4b_4$。利用 $\epsilon_i\in[0,1]$，第一项为 $3/2-(\epsilon_1+\epsilon_2-\epsilon_1\epsilon_2)/2\le3/2-(\epsilon_1+\epsilon_2)/4$，第二项同样。范数乘积不超过两平方范数的算术平均，故六项和不超过 $3/2-\sum_i\epsilon_i/8$。除以六，恢复原每对的尺度 $\sqrt2g_i$，其乘积是 $4\prod_i g_i$，所以逐点亏损至少 $\frac1{12}\prod_i g_i\sum_i\epsilon_i$。当 $0<a\le g\le b$ 时，$\prod_i g_i\ge a^4$ 且 $\epsilon_i\ge(F(\omega_i)-F(-\omega_i))^2/(2b^2)$。四点测度的每个边缘为 $8\pi^2\sigma$，故积分下界为
+
+$$
+\frac1{12}\frac{a^4}{2b^2}(4)(8\pi^2)\|F-F(-\cdot)\|_2^2
+=\frac{4\pi^2a^4}{3b^2}\|F-F(-\cdot)\|_2^2.
+$$
+
+这里正常数下界依赖 $g$ 不退化；若允许 $g$ 同时趋零或无统一上界，不能用此常数直接控制奇模差。
+
+</div>
+
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+第130章的谱亏损权与 $(1+l(l+1))^{-3/2}$ 在 $l\ge1$ 同阶，故 $\|q-q_0\|_{H^{-3/2}}^2\le C_0^2\mathfrak D$。设 $r=q-q_0$、$\alpha=2s/(2s+3)$。对每个 $l$，把 $\|r_l\|_2^2$ 写成 $[(1+l(l+1))^{-3/2}\|r_l\|_2^2]^\alpha[(1+l(l+1))^s\|r_l\|_2^2]^{1-\alpha}$；两权指数相抵消。对级数用 Hölder 及开平方给 $\|r\|_2\le\|r\|_{H^{-3/2}}^\alpha\|r\|_{H^s}^{1-\alpha}\le C_0^\alpha B^{1-\alpha}\mathfrak D^{\alpha/2}$。逆三角不等式给 $\big|\|(F,F(-\cdot))/\sqrt2\|-\|(F,F)/\sqrt2\|\big|\le|F-F(-\cdot)|/\sqrt2$，即 $|g-F|$ 的上界。再有 $|g-\sqrt{q_0}|\le |r|/\sqrt{q_0}$。结合解答2及三角不等式，
+
+$$
+\|F-\sqrt{q_0}\|_2\le
+\frac{\sqrt3 b}{2\sqrt2\pi a^2}\mathfrak D^{1/2}
++\frac{C_0^\alpha}{\sqrt{q_0}}B^{1-\alpha}\mathfrak D^{\alpha/2}.
+$$
+
+两个指数分别为 $1/2$ 与 $s/(2s+3)$，所以正阶正则性提供了强范数模信息，而没有假设距离核的负阶亏损本身足够强。
+
+</div>
+
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+对 $f\in K_{s,B}$，高于阶数 $N$ 的球谐尾部平方和至多 $B^2(1+(N+1)(N+2))^{-s}$。任给序列，对有限维的低阶投影应用有界序列紧性，逐次抽取子列并取对角；每个有限投影收敛，一致尾界再使整个对角子列在 $L^2$ 中 Cauchy。其强极限仍有单位范数，而每个有限正阶谱平方和不超过 $B^2$，取上确界知极限仍在 $K_{s,B}$，所以紧。因 $\mathfrak D$ 连续，第132章给零亏损点恰属于 $\mathcal M$。对单位范数 $f$ 若距离 $d_f<\epsilon$，选 $ce^{ip\cdot\omega}$ 距离小于 $2\epsilon$，取 $\epsilon\le1/4$，得 $|c|\sqrt{4\pi}>1/2$。再取 $2\epsilon<\delta_*/(2\sqrt{4\pi})$，即可应用第131章局部界：
+
+$$
+\mathfrak D(f)\ge c_* |c|^2 d_f^2\ge c_*d_f^2/(16\pi).
+$$
+
+若 $d_f\ge\epsilon$，该子集因距离函数连续而紧，且没有零亏损点，非空时 $\mathfrak D$ 有正最小值 $\kappa$。又 $0\in\mathcal M$ 给 $d_f\le1$，所以 $\mathfrak D(f)\ge\kappa d_f^2$。取两常数较小者（远部分为空仅用近部分）即得结论。紧性只保证 $\kappa>0$，不提供其显式数值。
+
+</div>
+
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+设 $N=\|f\|_2>0$。若 $\|f\|_{H^s}\le BN$，则 $f/N$ 属于归一类。由于 $\mathcal M$ 是复标量倍封闭的锥且线性相位乘子将它双射自身，
+
+$$
+\mathfrak D(f)=N^4\mathfrak D(f/N),\quad
+\operatorname{dist}(f,\mathcal M)=N\operatorname{dist}(f/N,\mathcal M).
+$$
+
+故解答4给 $\mathfrak D(f)\ge c_{s,B}N^2\operatorname{dist}(f,\mathcal M)^2$。若 $e^{-ip\cdot\omega}f/N$ 而非 $f/N$ 满足正则性界，同样应用，因为两个量对相位乘子均不变。
+
+相位逃逸的例子 $f_p=e^{ip\cdot\omega}/\sqrt{4\pi}$ 虽不具紧性却已经在 $\mathcal M$ 内，距离和亏损都为零。为了证明它弱趋零，先取固定阶数的球谐 $Y$。对每个 $p$ 选旋转将其移到第三坐标轴，旋转后的 $Y$ 在同一有限维球谐空间，基系数一致有界。对该空间每个固定光滑基函数 $Y_j$，球面纬度坐标给
+
+$$
+\int e^{i|p|\omega_3}\overline{Y_j(\omega)}d\sigma
+=\int_{-1}^1 e^{i|p|t}\int_0^{2\pi}
+\overline{Y_j(\sqrt{1-t^2}\cos\phi,\sqrt{1-t^2}\sin\phi,t)}\,d\phi\,dt\to0
+$$
+
+由一维 Riemann–Lebesgue 引理，该内层平均有界可积。有限维系数有界即给任意原固定球谐的振荡积分趋零；由球谐有限和在 $L^2$ 稠密及序列单位范数，得全体 $L^2$ 测试下的弱零极限。不能有正阶有界子列，否则紧性给强极限，而弱极限只能为零，与单位范数矛盾。故无额外正则性的任意近极值序列还需相位调参后的紧性或直接统一距离估计，不能由本章结论自动推出。
+
+</div>
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+若 $a=0$ 则 $\sum_{t\in\mathbb F_p}\chi(at)=p$；否则 $\chi(a)\ne1$ 且 $\chi(a)^p=1$，由等比和得零。多维按坐标乘得 $\sum_\xi\chi(\xi\cdot(x-y))=p^d 1_{\{x=y\}}$。将 $\widehat h$ 定义代入反演式的右端，利用这个和恰消去非对角项，得到 $h(x)$。平方范数同样展开：
+
+$$
+\sum_\xi|\widehat h(\xi)|^2
+=\sum_{x,y}h(x)\overline{h(y)}\sum_\xi\chi(\xi\cdot(x-y))
+=p^d\sum_x|h(x)|^2.
+$$
+
+抛物线测度的每点权为 $1/p$，故 $\|f\|_{2,\sigma}^2=p^{-1}\sum|f|^2$，延拓含 $p^{-1}$ 因子。目标 $\mathbb F_p^2$ 的计数四次范数没有附加 $p^{-2}$。若目标改为概率四次范数，四次和要除以 $p^2$，范数和相应延拓常数乘 $p^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+若 $u+v=s,u^2+v^2=q$，因 $2$ 可逆，$uv=(s^2-q)/2$。所以 $u,v$ 是首一二次式 $X^2-sX+(s^2-q)/2$ 的两根，根的重数准确决定唯一无序点对。若它们不同则有两个有序点对，若相等只有一个；无根则无合法点对。展开四个 $p^{-1}$ 的延拓因子并对 $x,t$ 求和，由正交分别给 $p$ 与守恒等式，因而
+
+$$
+\|Ef\|_4^4=p^{-2}\sum_{\substack{u+v=u'+v'\\u^2+v^2=u'^2+v'^2}}
+f(u)f(v)\overline{f(u')f(v')}.
+$$
+
+对每个有序 $(u,v)$，$u\ne v$ 时恰有两种 $(u',v')$，且乘积相同，贡献 $2|f(u)|^2|f(v)|^2$；$u=v$ 时仅一次。故结果等于 $p^{-2}[2(\sum|f|^2)^2-\sum|f|^4]$，相位恰好消失。
+
+</div>
+
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+令 $M=\|f\|_{2,\sigma}^2$，Cauchy–Schwarz 给 $\sum|f|^4\ge p^{-1}(\sum|f|^2)^2=pM^2$，取等当且仅当平方模恒定。代入解答2，得 $\|Ef\|_4^4\le(2-1/p)M^2$，常数输入达到，故锐利。由于原式相位完全不出现，所有非零恒定模 $a>0$ 的复函数都是极值，并无额外相位限制。亏损
+
+$$
+\mathfrak D=p^{-2}(\sum|f|^4-pM^2)=p^{-2}\sum_u(|f(u)|^2-M)^2.
+$$
+
+若 $M>0$，在每个非零值取同一相位、改模为 $\sqrt M$，零点随意补单位相位，构造极值 $g$。由于 $||f|-\sqrt M|\le||f|^2-M|/\sqrt M$，有 $\|f-g\|_{2,\sigma}^2\le p\mathfrak D/M$，所以到极值族距离不超过该上界。这个量明确含 $p$，没有提供关于 $p$ 一致的稳定性常数。
+
+</div>
+
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+平方展开 $\|Ef\,Eg\|_2^2$ 同样受两个守恒量限制，每个不同无序点对的纤维和为 $f(u)g(v)+f(v)g(u)$，而重根点对的纤维和为 $f(u)g(u)$。故
+
+$$
+p^2\|Ef\,Eg\|_2^2=
+\sum_u|f(u)g(u)|^2+\sum_{\{u,v\},\,u\ne v}|f(u)g(v)+f(v)g(u)|^2 .
+$$
+
+将不同点对的平方两项与对角合并，得到 $(\sum|f|^2)(\sum|g|^2)$；交叉项恰为 $\sum_{u\ne v}f(u)\overline{g(u)}\overline{f(v)}g(v)=|\sum f\overline g|^2-\sum|f|^2|g|^2$。除以 $p^2$ 给
+
+$$
+\|Ef\,Eg\|_2^2=\|f\|_{2,\sigma}^2\|g\|_{2,\sigma}^2+
+|\langle f,g\rangle_\sigma|^2-p^{-2}\sum|f|^2|g|^2 .
+$$
+
+若两支撑不交，最后两项皆为零，开平方即精确乘积，不需要再引入任意域距离的概念。
+
+</div>
+
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+当 $t=0$，$E1(x,0)=p^{-1}\sum_u\chi(xu)=1_{\{x=0\}}$。若 $t\ne0$，记 $S=\sum_u\chi(tu^2+xu)$，则
+
+$$
+|S|^2=\sum_{h,v}\chi(th^2+xh)\chi(2thv).
+$$
+
+这里用 $h=u-v$；对 $h\ne0$，内层和为零，$h=0$ 的内层和为 $p$，故 $|S|=\sqrt p$。于是 $|E1(x,t)|=p^{-1/2}$ 对全部 $x$ 与 $t\ne0$ 成立，四次和为 $1+p(p-1)p^{-2}=2-1/p$。对于二维参数 $u,v$，固定和 $s$ 后置 $u=s/2+w,v=s/2-w$，二次和只给 $w\cdot w$ 的值，不再确定两个根。纤维可能有整个有限域圆的多个点，故不能把一维参数的唯一无序点对直接推广过去。
+
+</div>
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+对 $p\equiv3\bmod4$，若 $z^2=-1$，则 $z^{p-1}=-1$ 与 Fermat 小定理矛盾。所以 $x^2+y^2=0$ 时，若 $y\ne0$ 就会产生 $(x/y)^2=-1$，否则 $x=0$，故零圆仅含零向量。对 $r\ne0$，令二次字符为 $\eta$。计算满足 $z^2=x^2-r$ 的解数：每个 $x$ 可选 $1+\eta(x^2-r)$ 个 $z$，而等式亦为 $(x-z)(x+z)=r$，非零第一因子有 $p-1$ 种，第二因子唯一，并由 $2$ 可逆确定 $x,z$。故
+
+$$
+\sum_x\eta(x^2-r)=-1,\qquad
+\#\{(x,y):x^2+y^2=r\}=p+\sum_x\eta(r-x^2)=p+1.
+$$
+
+最后用 $\eta(-1)=-1$。在 $p\equiv1\bmod4$ 中，$\eta(-1)=1$（由乘法群的循环性），取 $\iota^2=-1$，零圆为 $(x-\iota y)(x+\iota y)=0$ 的两条相异直线之并，故大小 $2p-1$，非零圆的同样字符计算给 $p-1$。因此纤维计数结构发生实质变化。
+
+</div>
+
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+在给定 $s=u+v,q=Q(u)+Q(v)$ 时置 $w=u-s/2$，则 $v=s/2-w$，故二次守恒等价于 $Q(w)=q/2-Q(s)/4$。解答1证明大小一恰是 $w=0$，其他纤维均有 $p+1$ 个点对。目标空间有三个有限域坐标，字符正交贡献 $p^3$，而四个延拓因子每个含 $p^{-2}$，所以
+
+$$
+J(f)=p^{-5}\sum_{s,q}|A_f(s,q)|^2.
+$$
+
+纤维 Cauchy–Schwarz 给非对角点对权 $p+1$、对角权一，因此上界为 $p^{-5}[(p+1)(\sum|f|^2)^2-p\sum|f|^4]$。令 $M=p^{-2}\sum|f|^2$，由 $\sum|f|^4\ge p^2M^2$，得 $J(f)\le(1+1/p-1/p^2)M^2$。取常数输入时所有纤维乘积恒定且模常数，故锐利。将总亏损写为先减上述带权上界、再减实际 $J$，得到
+
+$$
+\mathfrak D(f)=p^{-4}\sum_u(|f(u)|^2-M)^2+
+p^{-5}\sum_{s,q}\left[|\mathcal F(s,q)|\sum_{\mathcal F(s,q)}|f(u)f(v)|^2-|A_f(s,q)|^2\right].
+$$
+
+第一项非负，第二项每个纤维是 Cauchy–Schwarz 差，均非负（也等于纤维大小平方乘条件方差）。零亏损恰强制模常数及每个纤维乘积恒定，反向也充分。
+
+</div>
+
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+非零极值的模为正常数，除以 $f(0)$ 后 $\zeta(0)=1$ 且 $|\zeta|=1$。若 $v\cdot w=0$，$(x,x+v+w)$ 与 $(x+v,x+w)$ 的和相同，二次和差为 $2v\cdot w=0$，由解答2纤维乘积恒定给
+
+$$
+\zeta(x)\zeta(x+v+w)=\zeta(x+v)\zeta(x+w).
+$$
+
+取 $x=0,v=(a,0),w=(0,b)$，得 $\zeta(a,b)=g(a)h(b)$，$g(a)=\zeta(a,0)$、$h(b)=\zeta(0,b)$。取 $v=(1,1),w=(1,-1)$、$x=(a,b)$，得
+
+$$
+g(a)g(a+2)h(b)^2=g(a+1)^2h(b+1)h(b-1).
+$$
+
+模一保证每个值非零，故 $\frac{g(a)g(a+2)}{g(a+1)^2}=\frac{h(b+1)h(b-1)}{h(b)^2}$。两边独立依赖 $a,b$，对于所有 $a,b$ 都等式成立，所以各为同一常数 $C$，且其模为一。右侧移一格即得到 $h$ 与 $g$ 相同的循环二阶比值条件。
+
+</div>
+
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+将 $g$ 视为整数上的 $p$ 周期模一函数且 $g(0)=1$。定义 $l_j=g(j+1)/g(j)$，二阶比值条件化为 $l_{j+1}=C l_j$，递推即 $l_j=g(1)C^j$，从而 $g(j)=g(1)^jC^{j(j-1)/2}$。由于 $l_p=l_0$ 有 $C^p=1$；再由 $g(p)=1$、$p$ 奇使 $p(p-1)/2$ 为 $p$ 的倍数，得 $g(1)^p=1$。于是 $C=\chi(2A)$、$g(1)=\chi(A+B)$ 对唯一 $A,B\in\mathbb F_p$，所以 $g(j)=\chi(Aj^2+Bj)$。函数 $h$ 具有同一 $C$，故 $h(j)=\chi(Aj^2+Dj)$，二次系数相同。恢复归一化，极值恰写为 $f(u)=c\chi(AQ(u)+b\cdot u)$，$c\ne0,b=(B,D)$。反向检验：平方模恒定，纤维上的乘积为 $c^2\chi(Aq+b\cdot s)$，因此解答2两个亏损项都为零。若两组参数产生同一非零函数，代入零得 $c$ 相同；再由字符的核仅零，二次线性多项式差在每个点为零。对坐标基的正负取值相加相减，利用 $2$ 可逆给二次系数和各个线性系数差皆零，故参数唯一。
+
+</div>
+
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+对 $f=1$，$t=0$ 时由两维字符正交有 $E1(x,0)=1_{\{x=0\}}$。若 $t\ne0$，二次指数和沿两个坐标分解为两个一维 Gauss 和的乘积，每个模为 $\sqrt p$，而延拓的前因子为 $p^{-2}$，所以 $|E1(x,t)|=1/p$。故四次和恰为 $1+p^2(p-1)/p^4=1+1/p-1/p^2$，验证锐常数。另取固定 $p$ 的任意单位范数近极值序列 $f_j$，其处于有限维复函数空间的单位球面，此集合紧。若到极值族的距离不趋零，就存在具有严格正距离下界的子列；再由紧性抽强收敛子列 $f_{j_k}\to f_\infty$，范数仍为一、亏损由有限阶多项式连续性趋零，故 $f_\infty$ 属于解答4完整极值族。这与正距离下界矛盾。因此距离趋零。这一论证依赖固定维数 $p^2$，不能为变化的素数序列提供统一的相位稳定性常数。
+
+</div>
+
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+在大小为 $n$ 的纤维，$\mathcal P F$ 为平均 $\bar F$，故 $\sum|F-\bar F|^2=\sum|F|^2-|\sum F|^2/n$。乘权 $p^{-5}n$ 再求和，得正文的投影平方；每个纤维权重恒定，常数与零平均向量正交，故这是正交投影。第135章的第一项 $p^{-4}\sum_u(|f(u)|^2-\|f\|_2^2)^2$ 正是 $p^{-2}\||f|^2-\|f\|_2^2\|_2^2$，另一项由投影公式等于 $\|\mathcal R(f\otimes f)\|_{\mathcal H}^2$。由投影压缩和纤维权不超过 $p+1$，
+
+$$
+\|\mathcal R(f\otimes g)\|_{\mathcal H}^2\le
+p^{-5}(p+1)\sum_{u,v}|f(u)|^2|g(v)|^2
+=(1+1/p)\|f\|_2^2\|g\|_2^2 .
+$$
+
+平方根即所需双线性界。
+
+</div>
+
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+平移 $u,v$ 同时加 $z$，守恒量 $s=u+v$ 变为 $s+2z$，二次和 $q$ 变为 $q+2z\cdot(u+v)+2Q(z)=q+2z\cdot s+2Q(z)$。所以每纤维双射到一个同大小的新纤维，保持权重及纤维平均，故相应平移算子是加权 Hilbert 空间的酉算子且与 $\mathcal R$ 交换。显然 $L\chi_k$ 在点对平移下乘以 $\chi(k\cdot z)$，所以 $\mathcal R L\chi_k$ 也具有此特征值。若 $k\ne k'$，取使 $\chi((k-k')\cdot z)\ne1$ 的 $z$，则由酉性两像的内积乘以该非平凡相位后必须保持不变，故内积为0。常数模式的像被 $\mathcal R$ 消去，因为 $L1=2$ 为纤维常数。
+
+</div>
+
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+$k\ne0$ 时均匀字符和为0，每点模为1，所以 $\sum_{u,v}|L\chi_k(u,v)|^2=2p^4$，对角项 $\sum_u|L\chi_k(u,u)|^2=4p^2$。权重非对角为 $p+1$、对角为1，故总权项 $p^{-5}[(p+1)2p^4-p\cdot4p^2]=2+2/p-4/p^2$。另一方面对给定纤维，参数 $w$ 的圆为 $Q(w)=r$，由 $w\mapsto-w$ 对称性，$\sum_\mathcal F L\chi_k=2\chi(k\cdot s/2)B_k(r)$。对 $r$ 作 Fourier 正交计算
+
+$$
+\sum_r|B_k(r)|^2=p^{-1}\sum_t\left|\sum_w\chi(k\cdot w+tQ(w))\right|^2.
+$$
+
+$t=0$ 项为0；$t\ne0$ 时，两个独立一维 Gauss 和大小都为 $\sqrt p$，其乘积平方模为 $p^2$，故总值 $p(p-1)$。每个 $s$ 的纤维 $q$ 与 $r$ 一一对应，因此扣去的平方项为 $p^{-5}\cdot4p^2\cdot p(p-1)=4/p-4/p^2$。差值为 $2-2/p$。对不同非零字符由解答2正交，Parseval 应用到任意 $h$ 的均值零部分，得到 $\|\mathcal RLh\|_{\mathcal H}^2=(2-2/p)\|h-\bar h\|_2^2$。
+
+</div>
+
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+$\|1+\epsilon h\|_2^2=1+2\epsilon\operatorname{Re}\bar h+\epsilon^2\|h\|_2^2$，而点态平方模为 $1+2\epsilon\operatorname{Re}h+\epsilon^2|h|^2$，故模亏损的二阶系数 $4p^{-2}\|\operatorname{Re}(h-\bar h)\|_2^2$。张量展开为 $1\otimes1+\epsilon Lh+\epsilon^2 h\otimes h$；常数张量被 $\mathcal R$ 消去，因此纤维亏损二阶系数为解答3的 $ (2-2/p)\|h-\bar h\|_2^2$。两项相加，写均值零部分为 $a+ib$ 则实方向系数 $2-2/p+4/p^2$，虚方向 $2-2/p$；真正二阶导数为这些系数的两倍。由于 $p\ge3$，非零方向二阶系数不小于 $4/3$，而整个复常数方向被两项同时消去。离散调制参数不提供新的无穷小连续方向。
+
+</div>
+
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+选最近极值并除以它，亏损在此单位模调制下不变；因可独立调整体相位，最近者变为1时 $\bar f\ge0$ 实。令 $h=f-1,d=\|h\|_2$，由单位范数有 $1=1+2\bar h+d^2$，故 $\|h-\bar h\|_2^2=d^2-d^4/4$。三角不等式和解答1、3给
+
+$$
+\sqrt{\mathfrak D(f)}\ge
+\sqrt{2-2/p}\,d\sqrt{1-d^2/4}
+-\sqrt{1+1/p}d^2\ge d/2
+$$
+
+当 $d\le1/4,p\ge3$。后一个常数可由 $\sqrt{2-2/p}\ge\sqrt{4/3}$、$\sqrt{1+1/p}\le\sqrt{4/3}$ 直接验证。反向，$\|h\|_\infty\le p d$，所以 $p^{-1}\||f|^2-1\|_2\le 2d/p+d^2\le d$；纤维投影又 $\le\sqrt2 d+\sqrt{4/3}d^2\le2d$。合并给 $\mathfrak D(f)\le d^2+4d^2=5d^2$。这里的点态上界含 $p$，但其在模亏损中被 $p^{-1}$ 抵消，碰撞双线性界本身亦与 $p$ 无关，因此不需要假设 $h$ 的最大模统一很小。
+
+</div>
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+归一输入下模亏损为 $p^{-4}\sum(|f|^2-1)^2$，故 $||f(u)|^2-1|\le p^2\sqrt\Delta$，概率 $L^2$ 模误差至多 $p\sqrt\Delta$。若 $\Delta\le1/(16p^4)$，平方模至少 $3/4$。对纤维的乘积列 $z_i$，展开 $n\sum|z_i|^2-|\sum z_i|^2=\sum_{i<j}|z_i-z_j|^2$。因此由总纤维亏损的系数 $p^{-5}$，任意两同纤维乘积 $A,B$ 差模不超过 $p^{5/2}\sqrt\Delta$；它们均有模至少 $3/4$。因为
+
+$$
+|A/|A|-B/|B||\le |A-B|/|A|+||A|-|B||/|A|
+\le2|A-B|/\min(|A|,|B|),
+$$
+
+相位乘积差至多 $(8/3)p^{5/2}\sqrt\Delta\le\varepsilon=4p^{5/2}\sqrt\Delta$。整体单位相位归一化只共同乘上一个单位因子，故该估计仍适用。正交矩形的两个对角点对守恒量相同，因此得到近似矩形方程。
+
+</div>
+
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+矩形基点0且两边沿坐标轴，$\zeta(0)=1$，故 $|\zeta(a,b)-g(a)h(b)|\le\varepsilon$。再取 $(1,1),(1,-1)$ 为正交边，矩形基点 $(a,b)$，用近似坐标分离替换四个相位。在一个二项乘积中两次替换的误差至多 $2\varepsilon$，因为所有相位模一；左右两边加原矩形错共 $\le5\varepsilon$。于是 $|g(a)g(a+2)h(b)^2-g(a+1)^2h(b+1)h(b-1)|\le5\varepsilon$，除单位模分母得到 $|G(a)-H(b)|\le5\varepsilon$。取 $C=H(0)$，$|G(a)-C|\le5\varepsilon$；用 $G(0)$ 作中介再得 $|H(b)-C|\le10\varepsilon$。将 $h$ 的中心下标平移一格，便得到两坐标共同的近似二阶比值 $C$，误差至多 $\gamma=10\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+最近 $p$ 次单位根 $z_0$ 满足 $z/z_0=e^{i\theta},|\theta|\le\pi/p$。因 $|\sin a|\ge2|a|/\pi$ 对 $|a|\le\pi/2$，得 $|z^p-1|\ge2p|\theta|/\pi$，而 $|z-z_0|\le|\theta|$，所以 $|z-z_0|\le\pi|z^p-1|/(2p)$。
+
+令 $l_j=\varphi(j+1)/\varphi(j)$，近似方程给 $|l_{j+1}-Cl_j|\le\gamma$，归纳有 $|l_j-l_0C^j|\le j\gamma$。$l_p=l_0$ 给 $|C^p-1|\le p\gamma$，故共同的最近根 $C_0$ 与 $C$ 差模不超过 $(\pi/2)\gamma$，新递推误差 $\le3\gamma$。归纳 $|l_j-l_0C_0^j|\le3j\gamma$，再望远镜估计模一乘积，得 $|\varphi(j)-l_0^jC_0^{j(j-1)/2}|\le\sum_{i<j}3i=3j(j-1)\gamma/2$。在 $j=p$ 处因 $p$ 奇及 $C_0^p=1$，得 $|l_0^p-1|\le3p(p-1)\gamma/2$；其最近根 $\lambda_\varphi$ 与 $l_0$ 的距离 $\le3p\gamma$。故再替换 $l_0^j$ 的误差至多 $3jp\gamma$，总误差对于 $0\le j<p$ 不超过 $5p^2\gamma$。
+
+</div>
+
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+选择 $A$ 使 $C_0=\chi(2A)$，并分别令 $\lambda_g=\chi(A+B_1),\lambda_h=\chi(A+B_2)$。于是解答3恢复每条精确字符 $\chi(Aj^2+B_i j)$，二次参数必须相同。用模一乘积差的三角不等式，
+
+$$
+|\zeta(a,b)-\chi(AQ(a,b)+B_1a+B_2b)|
+\le\varepsilon+10p^2\gamma
+\le101p^2\varepsilon=404p^{9/2}\sqrt\Delta.
+$$
+
+将 $f(0)/|f(0)|$ 作为整体相位，得到单位范数极值 $m$。模误差在概率范数下 $\le p\sqrt\Delta$，所以 $\|f-m\|_2\le405p^{9/2}\sqrt\Delta$。对剩余情况 $\Delta>1/(16p^4)$，单位输入到任一单位极值距离不超过2，而 $512p^{9/2}\sqrt\Delta>128p^{5/2}>2$。因此 $d(f,\mathcal M)\le512p^{9/2}\sqrt\Delta$ 对全部单位输入成立，并可平方反解为全局亏损下界。
+
+</div>
+
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+解答4给 $d\le512p^{9/2}\sqrt\Delta$，若 $\Delta\le (2048)^{-2}p^{-9}$，则必有 $d\le1/4$，进入第136章的统一局部邻域。此时由该章两侧估计 $d^2/4\le\Delta\le5d^2$，尤其 $d\le2\sqrt\Delta$，这一步的常数不依赖素数。但是进入邻域的前置阈值 $(2048)^{-2}p^{-9}$ 随 $p$ 增大趋0，因此整个证明并未获得一个固定的、与素数无关的全局亏损阈值或全局下界常数。非分裂纤维权重与极值分类是此前纠错和局部界的基础，不能直接改用于分裂素域。
+
+</div>
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+每个 $a$ 的平方根数为 $1+\eta(a)$，故 $\sum_x\chi(x^2)=\sum_a\eta(a)\chi(a)=G$，常数项由正交性消失。对 $s\ne0$ 用 $a\mapsto sa$ 代换，得 $\sum_x\chi(sx^2)=\eta(s)G$。又
+
+$$
+|G|^2=\sum_{x,y}\chi((x-y)(x+y))=\sum_{u,v}\chi(uv)=p,
+$$
+
+其中变换可逆且只有 $u=0$ 的内和非零。共轭 $\overline G=\eta(-1)G$，遂 $G^2=\eta(-1)|G|^2=\eta(-1)p$。最后 $sx^2+bx=s(x+b/(2s))^2-b^2/(4s)$，在全域平移重新求和，得 $\eta(s)G\chi(-b^2/(4s))$。
+
+</div>
+
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+由正交性 $1_{S_r}(x)=p^{-1}\sum_s\chi(s(Q(x)-r))$。插入 Fourier 和，$s=0$ 项为 $p^{-1}\sum_x\chi(\xi\cdot x)=p^{d-1}1_{\{\xi=0\}}$，其余项对每个坐标用解答1，乘积为 $G^d\eta(s)^d\chi(-Q(\xi)/(4s))$，所以
+
+$$
+F_r(\xi)=p^{d-1}1_{\{\xi=0\}}+p^{-1}G^d\sum_{s\ne0}\eta(s)^d\chi(-rs-Q(\xi)/(4s)).
+$$
+
+另一方面由于 $S_r=-S_r$，$\overline{F_r(\xi)}=\sum_{x\in S_r}\chi(-\xi\cdot x)=F_r(\xi)$，即变换为实数。即使一维和及 Gauss 因子分别可能不是实数，也不影响组合后的实谱。
+
+</div>
+
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+取 $\xi=0$。偶维 $G^d=\epsilon_dp^{d/2}$、$\epsilon_d=\eta(-1)^{d/2}$，而 $\sum_{s\ne0}\chi(-rs)$ 在 $r=0$ 时为 $p-1$，否则为 $-1$，故
+
+$$
+k_0=p^{d-1}+\epsilon_d(p-1)p^{d/2-1},\quad
+k_r=p^{d-1}-\epsilon_dp^{d/2-1}\ (r\ne0).
+$$
+
+求和得 $p^d$，因为校正项相消。奇维 $\eta(s)^d=\eta(s)$，相应一维和为 $\eta(-r)G$（含 $r=0$），再用 $G^{d+1}=\eta(-1)^{(d+1)/2}p^{(d+1)/2}$，得 $k_r=p^{d-1}+\epsilon'_d p^{(d-1)/2}\eta(-r)$，其中 $\epsilon'_d=\eta(-1)^{(d+1)/2}$。校正项在全域和为零，故总数仍为 $p^d$。偶维零半径时，对 $\xi\ne0$，若 $Q(\xi)=0$，一维和为 $p-1$；否则令 $s^{-1}$ 作变量，和为 $-1$。因此对应本征值分别为 $\epsilon_d(p-1)p^{d/2-1}$ 和 $-\epsilon_dp^{d/2-1}$。若某类频率不存在，当然不会在实际谱中出现。
+
+</div>
+
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+字符 $e_\xi(x)=p^{-d/2}\chi(\xi\cdot x)$ 由加性正交为完整正交归一基，且
+
+$$
+A_r e_\xi(x)=e_\xi(x)\sum_{z\in S_r}\chi(\xi\cdot z)=F_r(\xi)e_\xi(x).
+$$
+
+常数对应 $\xi=0$，本征值 $k_r$；其正交补上范数 $\lambda_r=\max_{\xi\ne0}|F_r(\xi)|$。对 $E,H$，记 $N=p^d$，$g_E=1_E-|E|/N$，$g_H=1_H-|H|/N$。由距离对计数 $n(E,H;r)=\langle A_r1_H,1_E\rangle$，将常数及去中心部分展开，交叉项为零，主项为 $k_r|E||H|/N$，余项 $\langle A_rg_H,g_E\rangle$。Cauchy–Schwarz 和谱界给
+
+$$
+|\langle A_rg_H,g_E\rangle|\le
+\lambda_r\sqrt{|E|(1-|E|/N)|H|(1-|H|/N)}.
+$$
+
+若 $k_r>0$、$\sqrt{|E||H|}>N\lambda_r/k_r$，则主项严格大于粗误差界 $\lambda_r\sqrt{|E||H|}$，故 $n(E,H;r)>0$。
+
+</div>
+
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+当 $k_r>0$，$P_r=A_r/k_r$ 保持常数和非负性，每点转移和为1。由自伴性均匀概率不变。展开去中心函数于 $\xi\ne0$ 的正交基，$n$ 次转移使各分量乘 $(F_r(\xi)/k_r)^n$，所以 $\|P_r^ng-\overline g\|_2\le (\lambda_r/k_r)^n\|g-\overline g\|_2$。只有 $\lambda_r/k_r<1$ 时该界保证几何收敛。当 $r=0$，每点自环的贡献为 $g(x)$，去掉后算子 $A_0-I$，度数 $k_0-1$，频率本征值 $F_0(\xi)-1$。有序距离对计数应减去 $|E\cap H|$，恰去除同一位置的对。若零球面只有原点，去自环后度数为零，不能直接除以度数定义转移。
+
+</div>
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+$b=0$ 时，$\sum_{s\ne0}\eta(s)\chi(as)$ 在 $a=0$ 为0，否则以 $as$ 作变量给 $\eta(a)G$，所以一式覆盖全部 $a$。使用 $s^{-1}$ 代换及 $\eta(s^{-1})=\eta(s)$ 得 $\mathcal S(a,b)=\mathcal S(b,a)$。对固定 $b$ 的 $a$ 变量取负号 Fourier 变换，
+
+$$
+\sum_a\mathcal S(a,b)\chi(-au)
+=\sum_{s\ne0}\eta(s)\chi(b/s)\sum_a\chi(a(s-u)).
+$$
+
+若 $u=0$，没有合法非零 $s$ 贡献；若 $u\ne0$，只有 $s=u$，其内和为 $p$，故变换为 $p\eta(u)\chi(b/u)$。零参数和对称性亦给 $a=0$ 时值为 $\eta(b)G$。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+固定 $b\ne0$，令 $H(a)=G\eta(b)\sum_{v^2=4ab}\chi(v)$。求其负号 Fourier 变换，由 $v$ 唯一确定 $a=v^2/(4b)$，得
+
+$$
+\widehat H(u)=G\eta(b)\sum_v\chi(v-uv^2/(4b)).
+$$
+
+$u=0$ 时变换为0；$u\ne0$ 时配方给 $\widehat H(u)=G^2\eta(b)\eta(-u/(4b))\chi(b/u)$。由 $G^2=\eta(-1)p$ 及字符乘法，系数正好为 $p\eta(u)$。与解答1一致，由 Fourier 反演 $H=\mathcal S(\cdot,b)$。平方根至多两个，故 $|\mathcal S(a,b)|\le2|G|=2\sqrt p$；当 $a,b\ne0$ 且 $ab$ 非平方时值为0，平方时根 $\pm v$ 给共轭相位和 $2\operatorname{Re}\chi(v)$。恰一个参数非零时由解答1或唯一零根知模为 $\sqrt p$，两个参数皆零时和为0。所有参数均被覆盖。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+令 $d=2m+1$，$\epsilon=\eta(-1)^{m+1}$。前章变换对 $\xi\ne0$ 给 $F_r(\xi)=G^d\mathcal S(-r,-Q(\xi)/4)/p$。若 $Q(\xi)=0$，零参数式给 $F_r(\xi)=\epsilon p^m\eta(-r)$；若非零，显式式给
+
+$$
+F_r(\xi)=\frac{G^{d+1}}p\eta(-Q(\xi)/4)\sum_{v^2=rQ(\xi)}\chi(v)
+=\epsilon p^m\eta(-Q(\xi))\sum_{v^2=rQ(\xi)}\chi(v).
+$$
+
+当 $r\ne0$，根数至多2，所以全频率 $\xi\ne0$ 的谱模不超过 $2p^m$；对 $r=0$，若 $Q(\xi)=0$，值为0，若 $Q(\xi)\ne0$，唯一根 $v=0$，本征值绝对值恰为 $p^m$。存在非零频率 $\xi=(1,0,\ldots,0)$ 落入后一情形，故 $\lambda_0=p^m$。零频率独立为度数 $p^{2m}+\epsilon p^m\eta(-r)$，未计入这些谱模。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+对 $r\ne0$，$k_r\ge p^{2m}(1-p^{-m})$、$\lambda_r\le2p^m$。所以 $N\lambda_r/k_r\le2p^{m+1}/(1-p^{-m})$。若 $\sqrt{|E||H|}$ 严格大于该上界，距离实现充分条件对每个非零 $r$ 同时成立。又 $P_r=A_r/k_r$ 的去中心谱模至多 $2p^m/(p^{2m}-p^m)=2/(p^m-1)$，$p^m>3$ 时它小于1，因而按该比例给出几何混合界；边界 $p^m=3$ 不可由此作严格结论。零球面 $k_0=p^{2m}$、$\lambda_0=p^m$。去自环后度数 $k_0-1>0$，余谱本征值 $F_0(\xi)-1$ 的模至多 $p^m+1$，归一化谱模至多 $(p^m+1)/(p^{2m}-1)=1/(p^m-1)<1$，得到几何混合。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+令 $g=1_E-|E|/N$，则 $D_r-\mu_r=A_rg$ 且 $\|g\|_2^2=|E|(1-|E|/N)$。由去中心谱范数，$\|D_r-\mu_r\|_2^2\le\lambda_r^2|E|(1-|E|/N)$。若 $D_r(x)=0$，差平方为 $\mu_r^2=k_r^2|E|^2/N^2$，故这类中心的个数不超过 $\lambda_r^2N^2(1-|E|/N)/(k_r^2|E|)$。对 $r\ne0$，再除以总中心数 $N=p^{2m+1}$，代 $\lambda_r\le2p^m$ 和 $k_r\ge p^{2m}(1-p^{-m})$，比例至多
+
+$$
+\frac{4p(1-|E|/N)}{(1-p^{-m})^2|E|}.
+$$
+
+其余因子有统一有限上界且 $m\ge1$，所以 $|E|/p\to\infty$ 时坏中心比例趋零。若要求同一中心实现全部非零距离，坏事件为各 $r\ne0$ 缺少该距离之并。由并集界比例至多上述上界乘 $p-1$，故 $|E|/p^2\to\infty$ 足够；没有证明这个更强规模是必要条件。
+
+</div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+第138章公式在偶维 $2m$、$r=0$ 时为 $F_0(\xi)=p^{2m-1}1_{\{\xi=0\}}+\epsilon q\sum_{t\ne0}\chi(-Q(\xi)/(4t))$，$q=p^{m-1},\epsilon=\eta(-1)^m$。若 $Q(\xi)=0$，和为 $p-1$；否则由 $t^{-1}$ 代换及正交性得 $-1$。去掉自环使每个频率值减1，故 $\xi=0$ 时为 $k=pq^2+\epsilon(p-1)q-1$，非零各向同性频率为 $r=\epsilon(p-1)q-1$，剩余频率为 $s=-\epsilon q-1$。完整字符基中零频率一个，非零各向同性频率数为零球面大小减1即 $k$，剩余 $N-1-k$。当 $m=1,\epsilon=-1$，$k=0$，零球面仅0，无自环图为空。其他情形由参数直接见两种非平凡频率类均非空，且图非空非完全。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+设 $\Pi_0=\mathbf J/N$ 为常数正交投影。由解答1，$(A-rI)(A-sI)$ 在常数正交补上为0，在常数上为 $(k-r)(k-s)$ 倍，故
+
+$$
+A^2=(r+s)A-rsI+\frac{(k-r)(k-s)}{N}\mathbf J.
+$$
+
+记最后系数为 $\mu_0$。对角元 $(A^2)_{xx}=k$，$A_{xx}=0$，所以 $k=-rs+\mu_0$。由 $r+s=\epsilon(p-2)q-2$、$rs=-(p-1)q^2-\epsilon(p-2)q+1$ 及 $k=pq^2+\epsilon(p-1)q-1$，得 $\mu_0=q^2+\epsilon q$，而 $\lambda_0=r+s+\mu_0=q^2+\epsilon(p-1)q-2$。也可用 $k-r=pq^2,\ k-s=pq(q+\epsilon)$、$N=p^2q^2$ 直接核对 $\mu_0$ 的公式。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+不同顶点 $x,y$ 的 $(A^2)_{xy}$ 等于遍历所有 $z$ 的乘积 $A_{xz}A_{zy}$ 之和，故是共同邻点数。由解答2矩阵恒等式，邻接时为 $r+s+\mu_0=\lambda_0$，非邻接为 $\mu_0$。于是非空非完全的图有固定度数及两个共同邻点常数，强正则参数为 $(p^2q^2,pq^2+\epsilon(p-1)q-1,q^2+\epsilon(p-1)q-2,q^2+\epsilon q)$。固定顶点，对其邻居和非邻居之间的边数作双计数，得到 $k(k-1-\lambda_0)=(N-k-1)\mu_0$。显式参数给 $k-1-\lambda_0=(p-1)q^2$、$N-k-1=(p-1)q(pq-\epsilon)$、$k=(pq-\epsilon)(q+\epsilon)$，因此两侧确相等。非平凡情形 $\mu_0=q(q+\epsilon)>0$，任意非邻接点均有二步路径，且图并非完全，因此连通、直径恰为2。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+当 $m=1,\epsilon=1$，取 $i^2=-1$。变换 $(u,v)=(x_1+ix_2,x_1-ix_2)$ 行列式 $-2i\ne0$，$Q(x)=uv$。零距离边对应不同点共享一个坐标，即棋盘车图。每点有 $2(p-1)$ 邻点，共享一个坐标的两点在该行列内另有 $p-2$ 个共同邻点，不共享坐标的两点有另外两角为共同邻点。一般非平凡情形，由三个谱子空间知随机游走的去常数谱范数为 $\max(|r|,|s|)/k$。正符号时两个模为 $(p-1)q-1$ 和 $q+1$，负符号时最大模为 $(p-1)q+1$；当 $m\ge2$，$q\ge p$，从 $k=pq^2+\epsilon(p-1)q-1$ 可验证均严格小于 $k$。二维正符号时 $\max(p-2,2)<2p-2$，也严格成立。因此幂次给几何混合。谱投影 $\Pi_r=[A-sI-(k-s)\Pi_0]/(r-s)$ 在 $r$ 空间为1，在常数和 $s$ 空间为0；$\Pi_s=I-\Pi_0-\Pi_r$ 对应 $s$ 空间。由正交基即得 $A^n=k^n\Pi_0+r^n\Pi_r+s^n\Pi_s$。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+令 $g=1_E-|E|/N$，因为 $g\perp1$，谱正交分解给 $e(E,E)=\langle A1_E,1_E\rangle=k|E|^2/N+r\|\Pi_rg\|^2+s\|\Pi_sg\|^2$。后两项的范数平方和为 $\|g\|^2=|E|(1-|E|/N)$，以 $\theta_-=\min(r,s)$ 及 $\theta_+=\max(r,s)$ 夹逼，即
+
+$$
+k|E|^2/N+\theta_-|E|(1-|E|/N)
+\le e(E,E)\le
+k|E|^2/N+\theta_+|E|(1-|E|/N).
+$$
+
+由于 $r\ne s$，左侧取等当且仅当 $g$ 的较大本征值空间分量为0，右侧取等当且仅当较小本征值空间分量为0。$g=0$（空集或全集）也满足两种条件。这给精确的谱取等方向而非额外假设。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+若非退化对称双线性型的全部对角值为0，极化给 $B$ 恒零，矛盾。因此存在对角值非零的向量，其一维空间非退化，正交补也非退化，归纳得到对角基及非零对角数 $a_j$。换基改变 Gram 行列式为一个非零平方因子，故 $\epsilon_W=\eta((-1)^m\det D)$ 基不变。对角基下加性正交给
+
+$$
+\#\{x:Q(x)=0\}=p^{-1}\sum_t\prod_{j=1}^{2m}\sum_u\chi(ta_ju^2).
+$$
+
+$t=0$ 项为 $p^{2m-1}$；非零 $t$ 时乘积为 $\eta(t)^{2m}\eta(\prod_j a_j)G^{2m}=\epsilon_W p^m$，因为 $G^2=\eta(-1)p$。求和得 $p^{2m-1}+\epsilon_W(p-1)p^{m-1}$。当 $m\ge2$，负符号时仍有 $p^{m-1}[p^m-(p-1)]>1$，所以总有非零各向同性向量。二维时正符号计数 $2p-1>1$，负符号仅1。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+取非零各向同性向量 $e$，由 $B$ 非退化，存在 $f$ 使 $B(e,f)=1$（对任意非零配对值缩放）。置 $f'=f-Q(f)e/2$，则 $B(e,f')=1$、$Q(f')=0$，所以其张成平面 Gram 矩阵为 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，非退化、行列式 $-1$。故 $W=H\oplus H^\perp$ 为正交直和，若余空间有根向量，它正交整个 $W$，只能为0。因为行列式平方类满足 $\det D\sim -\det D_{H^\perp}$，余空间偶维符号 $\eta((-1)^{m-1}\det D_{H^\perp})$ 等于 $\epsilon_W$。当剩余维数至少4，解答1仍给非零各向同性向量，继续分解。最后二维余空间若正符号仍可分解一双曲平面，若负符号则无非零各向同性向量。所以分别得到 $m$ 或 $m-1$ 个双曲平面；从每个平面取一个 $e$ 向量，由各平面正交，张成的空间上 $Q$ 恒零，给出所需维数下界。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+若 $L$ 全各向同性，则极化得 $B|_{L\times L}=0$，故 $L\subseteq L^\perp$。由非退化性，$W\to W^*$ 为同构，再限制到 $L^*$ 满射，核为 $L^\perp$，故 $\dim L+\dim L^\perp=2m$，有 $\dim L\le m$。若负符号且 $\dim L=m$，将 $L$ 的基延拓得到 Gram 矩阵 $D'=\begin{pmatrix}0&R\\R^T&S\end{pmatrix}$，$R$ 若奇异，就有非零 $L$ 向量正交全部基，矛盾。将前后 $m$ 列互换，行列式符号为 $(-1)^{m^2}=(-1)^m$，而所得块三角矩阵行列式为 $(\det R)^2$。于是 $\epsilon_W=\eta((-1)^m\det D')=\eta((\det R)^2)=1$，矛盾。因此负符号至多 $m-1$。与解答2匹配，正符号 Witt 指数 $m$，负符号 $m-1$。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+非空团可平移使其中一顶点成为0，因为差向量不因平移改变，邻接保持。此时每个点 $x$ 有 $Q(x)=0$，且任意两点 $Q(x-y)=0$；极化给 $B(x,y)=0$。则 $L=\operatorname{span} E$ 上所有配对均为0，故 $Q|_L=0$。解答3给 $\dim L\le w(V)$，所以 $|E|\le p^{w(V)}$。逆向取解答2构造的最大维数全各向同性子空间，全部点的差仍在子空间，故有达到 $p^{w(V)}$ 的团。标准型行列式1，符号 $\epsilon=\eta(-1)^m$，因此最大团数在两符号下分别为 $p^m$、$p^{m-1}$。若一团达到上界，其平移后的集合 $E\subseteq L$ 必满足 $|E|=|L|=p^{w(V)}$，故等于一个最大维数全各向同性子空间；平移回去便得到全部最大团恰为此类子空间的陪集。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+第140章谱下界对独立集 $E$ 给
+
+$$
+0=e(E,E)\ge k|E|^2/N+\theta|E|(1-|E|/N).
+$$
+
+若 $|E|>0$，约去 $|E|$ 并移项得到 $|E|\le N(-\theta)/(k-\theta)$。谱下界取等恰在去中心指示函数完全位于最小本征空间，所以独立集达到 Hoffman 界当且仅当这一谱条件成立。正符号时 $\theta=-q-1$，$k-\theta=pq(q+1)$、$N=p^2q^2$，即上界 $pq=p^m$。负符号非空图时 $\theta=-(p-1)q-1$，$k-\theta=pq^2$，上界 $p((p-1)q+1)$。二维正符号的车图中，主对角线共有 $p$ 个点，没有两个点同行列，故达到正符号界；二维负符号为空图，全部 $p^2$ 个点独立，和显式数值在 $q=1$ 时相容。高维没有从这里直接构造独立集达到界，不能把谱上界或全各向同性团的构造当成独立集的锐性证明。
+
+</div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+因 $U$ 全零型，极化给 $U\subset U^\perp$。定义 $\overline B([x],[y])=B(x,y)$ 对 $x,y\in U^\perp$，改代表元加 $U$ 向量不改变值。若 $[x]$ 与商的所有向量正交，则 $x\in(U^\perp)^\perp=U$，所以商型非退化；维数为 $(2m-r)-r=2(m-r)$。为证符号，若 $r>0$，取 $e\in U\setminus\{0\}$ 并构造双曲伴随 $f$，使 $B(e,f)=1,Q(f)=0$。分解 $W=H_0\oplus W'$，$H_0=\operatorname{span}(e,f)$。因 $U\subset e^\perp$，任何 $u\in U$ 在该分解下没有 $f$ 分量，写为 $a e+w'$，而 $e\in U$ 所以 $w'\in U$。令 $U'=U\cap W'$，得 $U=\mathbb F_p e\oplus U'$、$U^\perp=\mathbb F_p e\oplus(U')^\perp_{W'}$。于是 $U^\perp/U$ 等价于 $(U')^\perp_{W'}/U'$，且 $W'$ 由移去双曲平面而保持符号，归纳得商符号 $\epsilon$；零维商仅在正符号可能出现，约定符号为正。若一个全零型空间包含 $U$，它必包含于 $U^\perp$，其商像全零型；反向任意商中的全零型空间原像亦全零型，维数增加 $r$。所以两者对应。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+第141章给维数 $2j$、符号 $\epsilon$ 空间的零点数为 $p^{2j-1}+\epsilon(p-1)p^{j-1}$，除去零向量后每条零型线恰含 $p-1$ 个非零向量，故
+
+$$
+\ell_j^\epsilon=\frac{p^{2j-1}+\epsilon(p-1)p^{j-1}-1}{p-1}
+=\frac{(p^j-\epsilon)(p^{j-1}+\epsilon)}{p-1}.
+$$
+
+构造逐维零型旗，已固定 $j$ 维空间时，其延伸到 $j+1$ 维的方式恰是约化商的零型线，商维数 $2(m-j)$ 且符号 $\epsilon$，故有 $\ell_{m-j}^\epsilon$ 种。总旗数为 $\prod_{j=0}^{r-1}\ell_{m-j}^\epsilon$。固定一个 $r$ 维零型末空间，里面的任意子空间自动全零型，逐次选择普通线性商的一维空间，旗数为 $\prod_{k=1}^r(p^k-1)/(p-1)$。每旗有唯一末空间，除掉该重复数并代入 $\ell$ 得
+
+$$
+N_{m,r}^\epsilon=
+\prod_{j=0}^{r-1}(p^{m-j}-\epsilon)(p^{m-j-1}+\epsilon)/
+\prod_{k=1}^r(p^k-1).
+$$
+
+在 $r=0$ 空积均为1；若 $r$ 大于 Witt 指数，则无此空间。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+正符号 $w=m$，解答2中分子的全部 $p^{m-j}-1$ 因子与分母 $\prod_{k=1}^m(p^k-1)$ 相消，余 $\prod_{j=0}^{m-1}(p^j+1)$。负符号 $w=m-1$ 时，分子的 $p^{m-j-1}-1$ 因子与分母 $\prod_{k=1}^{m-1}(p^k-1)$ 相消，余 $\prod_{j=2}^m(p^j+1)$，$m=1$ 时解释为空积1。固定一个零型 $r$ 维空间 $U$，其约化商的 Witt 指数为 $w-r$、半维数 $m-r$ 且符号不变，故包含它的最大空间数为 $N_{m-r,w-r}^\epsilon$，若商为零维则唯一原像是 $U$ 自身。取 $m=2,p=3$，正符号最大平面数 $(1+1)(3+1)=8$，零型线数 $(9-1)(3+1)/(3-1)=16$；固定零型线约化到正符号二维，故有2个最大平面包含它。负符号最大空间恰为线，数为 $9+1=10$，零型线数 $(9+1)(3-1)/(3-1)=10$，每条线只有一个最大空间包含它。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+最大团恰为最大零型空间 $L$ 的陪集，见第141章的极化证明。每个方向有 $p^{2m-w}$ 个陪集，方向不同不可能产生相同陪集（从差集合可恢复方向），故总团数 $p^{2m-w}b_0$，其中 $b_0=N_{m,w}^\epsilon$。固定顶点 $x$ 时每个方向恰一个陪集经过它，计 $b_0$。若 $x\ne y$ 相邻，差向量张成零型线，包含该线的最大方向由约化商计数，数为 $b_1=N_{m-1,w-1}^\epsilon$；每个方向恰一个经过两点的陪集。若不相邻则无共同团。关联矩阵的 $CC^T$ 条目恰是两个点的共同团数，故对角 $b_0$、相邻 $b_1$、其余为0，即 $b_0 I+b_1A$。若 $a+L$ 和 $b+M$ 有公共点 $z$，分别可写为 $z+L,z+M$，交集为 $z+(L\cap M)$，大小 $p^{\dim(L\cap M)}$；若无公共点则大小0。后一大小正是 $C^TC$ 条目。负符号二维 $w=0$ 时 $C$ 为单位矩阵，不使用边的包含数。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+数每个最大方向所含零型线，共 $b_0(p^w-1)/(p-1)$ 个关联对；反向每条零型线有 $b_1$ 个包含它的最大方向，共 $\ell_m^\epsilon b_1$。令两数相等，代入解答2线数，正符号 $w=m$ 给比 $b_0/b_1=p^{m-1}+1$，负符号 $m\ge2,w=m-1$ 给比 $p^m+1$。对标准二次型，第140章令 $q=p^{m-1}$，正符号最小邻接本征值 $-q-1$ 恰令关联矩阵 $CC^T=b_0I+b_1A$ 的相应本征值为0，其他更大邻接本征值给严格正值。故 $\ker(CC^T)$ 正好是邻接最小本征空间；又 $\langle CC^T v,v\rangle=\|C^T v\|^2$，故等于 $\ker(C^T)$，即所有最大团求和为0的顶点函数空间。负符号非空图最小本征值为 $-(p-1)q-1$，加 $b_0/b_1=pq+1$ 后得到 $q>0$。因此 $CC^T$ 全部本征值严格正，$C$ 行满秩。$w=0$ 情形则因 $C=I$ 直接满秩。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+分裂空间最大零型空间维数 $m$，其陪集共有 $p^{2m}/p^m=p^m$ 个，且每个是团。独立集 $E$ 在每个团内至多有一点，所以 $|E|\le p^m$。若等号成立，由总点数，每个陪集恰取一点；此论证对任何最大零型方向成立。反向若 $E$ 对所有方向的全部陪集恰取一点，则大小 $p^m$。若有不同两点差为零型非零向量，差的线可扩张为最大零型空间：第142章约化商仍分裂、维数 $2(m-1)$，在商中取最大空间并取原像即得，$m=1$ 时线自身已经最大。于是两点同属这一方向的同一陪集，违反条件，故独立。仅选择一个方向并各取一点不会排除其它方向的配对，不能用较弱条件替代所有方向的横截要求。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+令 $h_L(x)=\sum_{\ell\in L}\mathbf1_E(x+\ell)$。其 Fourier 变换为
+
+$$
+\widehat h_L(\xi)=p^{-2m}\sum_{y\in W}\mathbf1_E(y)\chi(-B(\xi,y))
+\sum_{\ell\in L}\chi(B(\xi,\ell)).
+$$
+
+内和在 $\xi\in L^\perp$ 时为 $|L|$，否则由非平凡有限加性特征求和为0。最大零型 $L$ 半维且 $L\subset L^\perp$，故 $L=L^\perp$。若 $|E|=p^m$，则 $\widehat h_L(0)=|L||E|/p^{2m}=1$，由反演 $h_L=1$ 当且仅当 $\widehat{\mathbf1_E}(\xi)=0$ 在 $L$ 的全部非零频率。所有非零零型向量都在某个最大 $L$ 中，因此解答1的横截条件等价于所有非零零型频率系数消失。去中心指示函数为 $\mathbf1_E-p^{-m}\mathbf1$，在每个最大团上的和是 $1-p^{-m}p^m=0$，故在 $C^T$ 核内；反向在该核内即各团取一点。第142章证明该核为标准分裂图最小邻接本征空间，正与 Hoffman 取等条件一致。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+取双曲坐标 $W=\mathbb F_p^m\oplus\mathbb F_p^m$、$Q(x,y)=2x\cdot y$。方向 $0\oplus\mathbb F_p^m$ 的每个陪集固定第一坐标 $x$，横截条件要求唯一第二坐标 $g(x)$，故极值集合是函数图。任意两个不同第一坐标的点差二次值 $2(x-x')\cdot(g(x)-g(x'))$；由于2可逆，独立性等价于差内积非零。反向满足此条件的任意函数图自然包含 $p^m$ 点且独立。若 $g(x)=g(x')$ 而 $x\ne x'$，差内积为0，故 $g$ 单射，有限等大集合上亦双射。双射不充分，例如 $m\ge2$ 时交换前两个坐标、保持其余坐标的函数是双射，但对 $x=e_1,x'=0$ 的差，$g(e_1)-g(0)=e_2$ 与 $e_1$ 内积为0，故图不独立。$m=1$ 时则任何双射均满足非零差乘积条件。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+若一个对称型退化，则存在非零根向量与所有向量正交，尤其自身二次值0，所以各向异性迫使非退化。对非退化型按第141章对角化；维数至少3时取前三个非零对角系数 $a_1,a_2,a_3$。集合 $\{a_1x^2:x\in\mathbb F_p\}$ 和 $\{-a_3-a_2y^2:y\in\mathbb F_p\}$ 的大小都为 $(p+1)/2$，其总和为 $p+1>p$，故有相等元素，得到 $a_1x^2+a_2y^2+a_3=0$。对应向量 $(x,y,1,0,\ldots)$ 非零而各向同性，矛盾。
+
+在 $m=2$ 的分裂四维中，任选非平方 $\alpha\in\mathbb F_p^\times$，设 $g(x_1,x_2)=(x_1,-\alpha x_2)$。对非零差 $v$，$v\cdot g(v)=v_1^2-\alpha v_2^2$ 不可能为0：若 $v_2=0$，$v_1\ne0$；否则令 $\alpha=(v_1/v_2)^2$ 矛盾。函数图是线性2维空间、有 $p^2$ 个点，它独立而且大小达上界。一般仿射线性图 $g(x)=Mx+b$ 的条件等价于 $v^T S v\ne0$ 对非零 $v$，其中 $S=(M+M^T)/2$。这要求一个 $m$ 维各向异性二次型，所以 $m\ge3$ 时不可能。更高维非线性函数并未被此论证排除。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+每个最大团需要所有不同颜色，故分裂偶维至少 $p^m$ 色。若 $S$ 是各向异性 $r$ 维子空间，任意陪集内两点差都在 $S$，非零差二次值非零，因此按陪集分色可用 $p^{2m-r}$ 个颜色。分裂二维取 $y=x$ 的1维空间，其 $Q(x,x)=2x^2$ 对非零点非零，得到 $p$ 色。分裂四维取解答4的2维空间，得到 $p^2$ 色，均达到团下界。任意分裂 $2m$ 维且 $m\ge2$ 含前两个双曲平面四维直和，故含此2维空间，得 $p^m\le\chi_{\rm graph}\le p^{2m-2}$。若按线性映射 $\ell$ 的取值染色，同色差恰为 $\ker\ell$，合法当且仅当该核各向异性。解答4限制核维数至多2，故实际颜色数 $|\operatorname{im}\ell|=p^{2m-\dim\ker\ell}\ge p^{2m-2}$。取2维各向异性平面的商线性映射恰达上界，故这是最小线性色数。一般染色未要求颜色类为同一子空间的陪集，因而不能由此断言其色数相同。若一般染色恰用 $p^m$ 色，则由总顶点数和每个独立色类最多 $p^m$ 点，所有色类都达到大小上界，必满足全部横截条件；但这没有证明这些颜色类分割存在。
+
+</div>
+
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+因为 $S\subset\mathbb F_p^\times$，各 $r$ 具有乘法逆元。令 $P_S(s)=\prod_{r\in S}(1-r^{-1}s)$，则 $P_S(0)=1$，每个 $r\in S$ 使对应因子为0。对 $E$ 中任意不同点 $x,y$，已知 $Q(x-y)\in S$，故 $H_S(x,y)=P_S(Q(x-y))=0$；而 $H_S(x,x)=P_S(0)=1$。因此以 $E$ 索引的主子矩阵恰为 $I_{|E|}$，从整矩阵删行删列得到，故其秩 $|E|$ 不超过 $\operatorname{rank}_{\mathbb F_p}H_S$。当 $S=\mathbb F_p^\times$ 时，由费马小定理，$P_S(s)$ 与 $1-s^{p-1}$ 在所有 $p$ 个域点上相同，次数都至多 $p-1$，故为同一多项式。
+
+秩论证的低秩分解依赖有限域乘法、幂和插值根的性质；例如 $s^{p-1}=1$ 对非零域点成立，并非将域点代表为实整数时仍成立。即使最终矩阵恰为零一矩阵，有限域秩和复秩也可能不同，低秩证书必须在指定数域内计算。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+设 $k\ge1$，多项式展开为 $\sum_{\alpha,\gamma}c_{\alpha,\gamma}x^\alpha y^\gamma$，每项满足 $|\alpha|+|\gamma|\le2k$。将第一组 $|\alpha|\le k-1$ 的所有项按同一 $\alpha$ 合并为 $x^\alpha U_\alpha(y)$，每个求值外积矩阵秩至多1。第二组 $|\alpha|\ge k,|\gamma|\le k-1$ 按 $\gamma$ 合并为 $V_\gamma(x)y^\gamma$，同样秩至多1。第三组 $|\alpha|\ge k,|\gamma|\ge k$ 中总次数界强迫 $|\alpha|=|\gamma|=k$；按 $\alpha$ 合并，贡献不超过次数恰好为 $k$ 的多重指标数。
+
+对 $|\alpha|\le k-1$，引入非负整数 $\alpha_{d+1}=k-1-|\alpha|$，把它等价为 $d+1$ 个非负整数和为 $k-1$，隔板法得 $\binom{d+k-1}{k-1}$。对 $|\alpha|=k$，$d$ 个非负整数之和为 $k$，数量 $\binom{d+k-1}{k}$。由秩的次可加性，
+
+$$
+\operatorname{rank}H_S\le
+2\binom{d+k-1}{k-1}+\binom{d+k-1}{k}=R_{d,k}.
+$$
+
+该分解在有限域上完全有效。若不同多项式在域点上求值相关，则真实矩阵秩可能更低，但不会使秩界增大。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+固定 $r\ne0$，取 $P(s)=1-s/r$。设 $B$ 为 $Q$ 的对称极化，因 $p$ 奇，$Q(x-y)=Q(x)+Q(y)-2B(x,y)$，故
+
+$$
+H(x,y)=(1-Q(x)/r)-Q(y)/r+2B(x,y)/r.
+$$
+
+前两项各依赖一个变量，可写为两项外积（另一因子为常数1），所以秩至多2。双线性型可表示为 $B(x,y)=x^TMy=\sum_{i=1}^d x_i(My)_i$，每个求值外积秩至多1，合计最多 $d$。因此秩不超过 $d+2$，而在共同距离为 $r$ 的点集上 $H[E,E]=I_{|E|}$，得 $|E|\le d+2$。若距离集合 $S$ 为空，则任何不同点都违反给定条件，点集至多一个点，无需作插值次数分割。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+零距离独立集的所有非零差二次值在 $\mathbb F_p^\times$，令 $k=p-1$。第二题给
+
+$$
+|E|\le R_p(d)=2\binom{d+p-2}{p-2}+\binom{d+p-2}{p-1}.
+$$
+
+固定素数 $p$ 时，利用二项式表达式为 $p-1$ 阶多项式，例如 $\binom{d+p-2}{p-1}=\prod_{j=0}^{p-2}(d+j)/(p-1)!$，另一项次数 $p-2$。故 $R_p(2m)=O(m^{p-1})$，而 $m^{p-1}/p^m\to0$，可由相邻项比率趋 $1/p<1$ 证明。充分大 $m$ 时 $R_p(2m)<p^m$。分裂空间大小 $p^m$ 的横截独立集，不论其函数图是线性还是非线性，都会给大小 $p^m$ 的单位主子矩阵，与这个有限域秩上界矛盾。若正常染色使用 $K$ 色，每一颜色类至多 $R_p(d)$，所以 $p^d\le K R_p(d)$，得到 $\chi_{\mathrm{graph}}\ge\lceil p^d/R_p(d)\rceil$。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+$p=3$ 给 $k=2$，故 $R_3(d)=2(d+1)+d(d+1)/2$，代入 $d=2m$ 为 $r(m)=2m^2+5m+2$。基例 $r(4)=54<81=3^4$。又 $r(m+1)=2m^2+9m+9$，所以
+
+$$
+3r(m)-r(m+1)=4m^2+6m-3>0\qquad(m\ge4).
+$$
+
+若 $r(m)<3^m$，便有 $r(m+1)<3r(m)<3^{m+1}$，完成归纳。八维分裂图顶点数 $3^8=6561$，独立数满足 $\alpha_{\mathrm{graph}}\le54$；由各向异性平面是独立集可另得 $\alpha_{\mathrm{graph}}\ge9$。色数满足 $\chi_{\mathrm{graph}}\ge\lceil6561/54\rceil=122$（因为 $54\cdot121=6534<6561$，$54\cdot122=6588\ge6561$）；用该各向异性平面的仿射陪集划分，得 $\chi_{\mathrm{graph}}\le3^6=729$。故 $9\le\alpha_{\mathrm{graph}}\le54$ 与 $122\le\chi_{\mathrm{graph}}\le729$ 均为验证过的界，未断言其中任一端点必为最优值。
+
+</div>
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+域点满足 $x_i^3=x_i$，故每个多项式函数可降为在各变量上次数至多2的表示。若这种多项式表示零函数，固定前 $d-1$ 个坐标，把它当作最后坐标的次数不超过2的多项式；三个域点都是根，故每个系数在全部前 $d-1$ 坐标上消失。以一变量的同一根数事实为归纳基，得到所有系数为零，故标准表示唯一。
+
+非退化对角型 $Q(x)=\sum a_i x_i^2$，$a_i\ne0$。若所列特征之间有线性关系，降幂后观察四次项 $x_i^2x_j^2$（$i\ne j$），其在 $Q^2$ 中的系数 $2a_i a_j$ 非零，且其它特征最高总次数3，因此 $Q^2$ 的系数必零。然后对每个 $i$ 取 $j\ne i$，三次单项式 $x_i x_j^2$ 在 $Qx_i$ 中系数 $a_j\ne0$，其余 $Qx_{i'}$ 无该项，故全部 $Qx_i$ 系数必零。剩余特征是互不相同的一次、二次和常数标准单项式，按唯一性其系数均零。故全体特征函数线性独立，对应求值矩阵 $U$ 满列秩。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+在特征3下 $-2=1$，所以 $Q(x-y)=Q(x)+Q(y)+B(x,y)$。平方并用 $-2=1$ 再简化：
+
+$$
+\begin{aligned}
+1-Q(x-y)^2={}&1-Q(x)^2-Q(y)^2\\
+&+Q(x)B(x,y)+Q(y)B(x,y)\\
+&+Q(x)Q(y)-B(x,y)^2 .
+\end{aligned}
+$$
+
+第一行在两侧特征 $(1,Q^2)$ 上的系数矩阵为 $\begin{pmatrix}1&-1\\-1&0\end{pmatrix}$，行列式 $-1\ne0$，故秩2。第二行的 $B=\sum a_i x_i y_i$，用一次特征所有 $x_i$、三次特征所有 $Q(x)x_i$ 分块，对应系数矩阵
+
+$$
+C_{13}=\begin{pmatrix}0&D_a\\D_a&0\end{pmatrix},\qquad
+D_a=\operatorname{diag}(a_i).
+$$
+
+若 $C_{13}(u,v)^T=0$，两方程是 $D_av=0,D_au=0$，由于每个 $a_i\ne0$，只能 $u=v=0$。因此它的秩为 $2d$。第三行只涉及二次特征，不与前两块发生系数混合。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+第三行 $Q(x)Q(y)-B(x,y)^2$ 的展开为
+
+$$
+\sum_{i,j}a_i a_j x_i^2 y_j^2
+-\sum_i a_i^2 x_i^2 y_i^2
+-\sum_{i<j}2a_i a_j x_i x_j y_i y_j.
+$$
+
+混合二次特征的对角系数 $-2a_i a_j=a_i a_j$ 非零，贡献秩 $\binom d2$；平方特征块为 $D_a(\mathbf J_d-I_d)D_a$，两端对角可逆，秩为 $\operatorname{rank}(\mathbf J_d-I_d)$。若 $(\mathbf J_d-I_d)v=0$，以 $s=\sum_i v_i$ 记，则每个 $v_i=s$，这时 $s=ds$，即 $(d-1)s=0$。当 $d\not\equiv1\pmod3$，只有 $s=0$；当 $d\equiv1\pmod3$，全部常数向量都在核中且核恰一维。因此二次块秩为 $d+\binom d2-\mathbf1_{\{d\equiv1\pmod3\}}$。和前题秩相加，再用 $U$ 满列秩及下一题秩等式，得
+
+$$
+\operatorname{rank}_{\mathbb F_3}H
+=2+2d+\frac{d(d+1)}2-\mathbf1_{\{d\equiv1\pmod3\}}.
+$$
+
+由于只使用 $a_i\ne0$，该表达式与二次型正负符号无关。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+设 $U$ 为 $N\times r$ 矩阵，列秩为 $r$，因此对应 $\mathbb F_3^r\to\mathbb F_3^N$ 线性映射为单射，转置 $U^T$ 由秩与转置不变性为满射到 $\mathbb F_3^r$。故 $CU^T$ 的像恰为 $C$ 的像，把它再经单射 $U$ 映射，像维数不变，故 $\operatorname{rank}(UCU^T)=\operatorname{rank}C$，即使 $C$ 不可逆也成立。
+
+$d=1$ 时非退化二次型只有0为零点，因此 $H=I_3$，秩3。对其余维数直接使用第三题表达式：
+
+$$
+\begin{array}{c|rrrr}
+d&2&4&8&10\\ \hline
+2+2d+d(d+1)/2&9&20&54&77\\
+\mathbf1_{\{d\equiv1\pmod3\}}&0&1&0&1\\
+\operatorname{rank}_{\mathbb F_3}H&9&19&54&76
+\end{array}
+$$
+
+$d=1$ 不能代入通式，因为 $Q^2$ 与平方特征相关、三次特征降成一次特征，第二节满列秩前提失败。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+将零距离图的无自环邻接矩阵记 $A$，则 $H=A+I$。第140章的复 Fourier 完整谱经过平移1，在偶维 $d=2m$ 时为 $k+1$、$\epsilon(p-1)p^{m-1}$、$-\epsilon p^{m-1}$。空频率类忽略；实际出现的三个形式均不为零，因此在 $\mathbb C$ 上 $H$ 可逆，秩 $p^{2m}$，对 $p=3$ 即 $3^{2m}$。但特征3下 $z^3-1=(z-1)^3$，故不存在非平凡三次单位根；此外复 Fourier 变换的归一化涉及除以 $3^d$，该整数在 $\mathbb F_3$ 为0。不能把复数域上的特征值模3后就据此声称得到原模3矩阵的谱分解或秩；必须在实际系数域中另行求值分析。
+
+$d=10$ 的分裂三元图顶点数 $3^{10}=59049$，精确秩为76。独立集对应单位子矩阵，所以 $\alpha_{\mathrm{graph}}\le76$；色数至少 $\lceil59049/76\rceil=777$（$76\cdot776=58976<59049$，$76\cdot777=59052$）。各向异性平面的9点构造给 $\alpha_{\mathrm{graph}}\ge9$，其陪集给 $\chi_{\mathrm{graph}}\le3^8=6561$。这些界并非精确独立数和色数，只是精确有限域秩所给的组合后果。
+
+</div>

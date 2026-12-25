@@ -44,6 +44,14 @@
 34. [有限方差与任意替换下截尾均值的误差界](34_trimmed_mean_finite_variance_replacement_bounds.md)
 35. [用成对距离的分位点估计尺度，不必先猜出分布中心](35_pairwise_distance_quantile_scale_and_influence.md)
 36. [成对距离尺度何时爆炸或塌缩，为什么四分位点特别稳健](36_pairwise_scale_exact_implosion_explosion_and_quartile.md)
+37. [任意替换下的同时分布带与分位秩区间](37_replacement_uniform_cdf_and_quantile_bands.md)
+38. [用截断控制任意替换下的一维运输误差](38_trimmed_transport_estimation_under_replacements.md)
+39. [第三十九章　点云没有一条天然排序，怎样定义一个多元中间点](39_halfspace_depth_regions_and_finite_centerpoints.md)
+40. [第四十章　少数记录被换掉时，半空间中位数会不会跟着跑](40_halfspace_depth_replacement_and_directional_approximation.md)
+41. [只看一团最紧的点，协方差能承受多少替换](41_minimum_covariance_determinant_breakdown.md)
+42. [椭圆一步比一步紧，为什么还可能选错一团点](42_mcd_concentration_steps_and_gaussian_trimming_scale.md)
+43. [第四十三章　只留下每个点的方向，还能认出椭圆的形状吗](43_spatial_sign_covariance_and_elliptical_shape_inversion.md)
+44. [第四十四章　不让一个极远的点拽走主轴](44_spatial_sign_pca_under_replacement_and_center_error.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -76,3 +84,11 @@
 第三十三章以固定温莎化比较和随机截尾边界错位项证明固定比例截尾均值的根号极限、方差一致估计及有界单点影响。第三十四章通过尾数集中、固定截平偏差和 Bernstein 界证明有限方差普通均值对所有允许替换的非渐近误差，再以两点不可分辨构造给污染平方根门槛。
 
 第三十五章研究成对距离分位数尺度的正态归一化、Hoeffding投影与分位CLT及影响函数；第三十六章精确推导互异样本中距离次序尺度的爆炸/塌缩所需替换次数及四分位次序的有限样本和渐近双向崩溃最优性。
+
+第三十七章把任意替换分解为统一的计数误差，给分布带、同时分位反演及单分位二项秩区间；第三十八章区分小概率污染和远距离运输，用矩约束给截断误差、分尾抽样界及污染的有限样本两点下界。
+
+第三十九章从半空间的含边界计数推出凸包交描述和有限中心点。第四十章计算任意替换对深度的统一影响，给出最深点不逃离原凸包的条件，并分离有限方向、抽样与替换误差。
+
+第四十一章刻画最小协方差行列式在有限替换下的爆大与压扁门槛；第四十二章证明 C 步的行列式下降，区分局部稳定、全局最优及高斯中央截断的尺度校准。
+
+第四十三章用空间符号抵消椭圆半径，由严格凸函数证明方向谱的排序与形状反演。第四十四章分离抽样波动、任意替换与中心偏差，并用谱隙把算子误差换成主轴角度误差。

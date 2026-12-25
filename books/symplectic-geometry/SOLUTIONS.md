@@ -1930,3 +1930,80 @@ $$
 **解 43.5。** $|I_1|\le2\pi|c|$，$|I_2|\le |c|(|1+\log(\varepsilon^2)|+|\log |c||+\pi)$，二者趋零。沿 $c=a>0,b=0$ 选通常辐角零，$I_2=a(1+\log(\varepsilon^2/a))$，其关于 $a$ 的导数 $\log(\varepsilon^2/a)$ 趋于正无穷。即使其他实值辐角分支在正实轴取 $2\pi k$，因 $b=0$ 不影响这一导数。连续函数的值趋向零并不控制差商或微分的有界性，这正是 $I_2$ 连续但在此分支下无光滑作用坐标延拓的一个具体见证。
 
 </div>
+
+## 第四十四章
+
+[回到本章习题](44_symplectic_polar_decomposition_and_paired_squeezes.md#习题)
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+位置乘四、动量除以四，两者的辛配对乘数为一；直接算 $S^{\mathsf T}JS=J$ 也是同一结论。这里 $S$ 已对称正定，所以 $P=S$、$Q=I$，奇异值为 $4,1/4$。$P^{1/2}=\operatorname{diag}(2,1/2)$ 的乘积仍为一，故保辛。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$S^{\mathsf T}S=\begin{pmatrix}1&b\\b&1+b^2\end{pmatrix}$，迹为 $2+b^2$、行列式一。其两个特征值为
+$$
+             \mu_\pm=\frac{2+b^2\pm |b|\sqrt{b^2+4}}2 .
+$$
+奇异值是 $\sqrt{\mu_+},\sqrt{\mu_-}$。当 $b\ne0$，两正根互异且乘积为一，所以前者大于一、后者小于一；$b=0$ 时两者都是一。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+由 (44.4)，$S^{\mathsf T}S$ 的迹为 $\sum_i(\lambda_i^2+\lambda_i^{-2})$。每一对至少为二，且只在 $\lambda_i=1$ 时取等。故迹至少为 $2n$；等号时全部奇异值都是一，对称矩阵 $S^{\mathsf T}S$ 因而就是单位阵，即 $S$ 正交。反过来正交显然取等。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+第一位置轴特征值为二，$-J$ 送它到第一动量轴（特征值 $1/2$）。第二位置轴与第二动量轴同属特征值一的二维空间，是第二对。一般地，特征值一的空间对 $J$ 不变，而 $J^2=-I$ 使 $v,Jv$ 对任一非零实 $v$ 线性独立；在这个配对平面的正交补可继续同样分解，所以中性空间的维数为偶数。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$P^t$ 根据 (44.2) 保辛，且 $Q$ 保辛，故 $QP^t$ 保辛。$S_0=Q$、$S_1=S$；因左边的 $Q$ 正交，奇异值就是 $P^t$ 的正特征值，按配对为 $\lambda_i^t,\lambda_i^{-t}$。当 $t$ 从一降到零，各对都连续变回一。
+
+</div>
+
+## 第四十五章
+
+[回到本章习题](45_compatible_complex_structures_and_symplectic_positive_interpolation.md#习题)
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+$\mathcal I=\begin{pmatrix}0&-a^{-1}\\a&0\end{pmatrix}$，直接相乘得 $\mathcal I^2=-I$，且 $J\mathcal I=M$。在新尺度里，欧氏单位位置轴长 $\sqrt a$，欧氏单位动量轴长 $1/\sqrt a$；$a>1$ 时位置轴较长，$a<1$ 时动量轴较长，等于一时两轴等长。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+算术平均是 $(a+a^{-1})I/2$；若 $a\ne1$，其行列式 $((a+a^{-1})/2)^2>1$，且直接代入 $MJM$ 也不等于 $J$。在幂插值中 $K=\operatorname{diag}(a^{-2},a^2)$，所以 $K^{1/2}=\operatorname{diag}(a^{-1},a)$，与两个 $M_0^{1/2}$ 相乘后恰为 $I$，仍相容。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$S$ 与 $\mathcal I_0=-J$ 交换即 $SJ=JS$。因此 $J=S^{\mathsf T}JS=S^{\mathsf T}S J$，右乘 $J^{-1}$ 得 $S^{\mathsf T}S=I$。反过来，若还知道 $S$ 正交，则在 $S^{\mathsf T}JS=J$ 左乘 $S$ 得 $JS=SJ$，即保持参考复结构。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+$\Sigma=M^{-1}$ 仍正定保辛，$\det\Sigma=1$。若两边缘方差是 $a,b$，协方差为 $c$，则 $ab-c^2=1$，所以 $ab=1+c^2$，非零相关时严格大于一。例如 $\Sigma=\begin{pmatrix}1&1\\1&2\end{pmatrix}$ 正定且行列式一，在二维就是保辛的，两个边缘方差的积为二。这和主轴方差的积为一不矛盾，因为坐标轴不必是主轴。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+由保辛等式得 $JS=S^{-\mathsf T}J$。因此
+$$
+       J(S\mathcal I S^{-1})=S^{-\mathsf T}J\mathcal I S^{-1}
+                                             =S^{-\mathsf T}MS^{-1}.
+$$
+取逆得到 $SM^{-1}S^{\mathsf T}$。另一方面，若初始中心高斯协方差为 $M^{-1}$，则 $z\mapsto Sz$ 后的协方差正是 $\mathbb E[(Sz)(Sz)^{\mathsf T}]=SM^{-1}S^{\mathsf T}$，与尺子变换完全一致。
+
+</div>

@@ -45,6 +45,16 @@
 36. [导数估计的最优误差阶怎样由曲线光滑度决定](36_fixed_design_derivative_holder_minimax_rates.md)
 37. [不同坐标方向的光滑程度不同时，点估计怎样选择尺度](37_anisotropic_holder_pointwise_regression_minimax.md)
 38. [加性回归的点估计怎样避免同时在所有方向上找邻居](38_additive_regression_pointwise_rates_and_centered_weights.md)
+39. [第三十九章　背景曲线不想设成直线，主系数还能怎样估](39_partially_linear_regression_and_orthogonal_scores.md)
+40. [第四十章　背景曲线和主系数从同一批数据学，怎样让误差条可信](40_cross_fitted_partially_linear_inference.md)
+41. [先决定怎样分格，再用另一批读数估格内的平均](41_honest_partition_regression_and_exact_cell_risk.md)
+42. [用留出数据挑一棵回归树，怎样把比较的代价算进去](42_finite_holdout_regression_and_fast_oracle_bounds.md)
+43. [第四十三章　只知道密度单调递减，怎样从经验分布求极大似然](43_grenander_mle_and_pooled_empirical_slopes.md)
+44. [第四十四章　经验分布已经很准，为什么密度端点仍可能跳得很高](44_monotone_density_cdf_slope_bands_and_boundary_failure.md)
+45. [拟合一条凸曲线，哪些折点真的由数据决定](45_convex_regression_hinges_and_residual_certificates.md)
+46. [凸约束没有指定折点，为什么真值像直线时误差会小很多](46_convex_regression_affine_and_piecewise_affine_risk.md)
+47. [第四十七章　直方图每细切一层，究竟多知道了什么](47_haar_density_local_counts_and_multiscale_projection.md)
+48. [第四十八章　只在读得出信号的格子里细切](48_haar_threshold_density_and_sparse_oracles.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -83,3 +93,13 @@
 第三十五、三十六章在固定等距设计中推导局部多项式导数权重、矩再现及 Taylor 偏差方差首项，比较内点与边界斜率；建立 Hölder 导数统一均方风险并由局部扰动两点论证证明极小极大幂次达到。
 
 第三十七章建立均匀随机设计下逐方向Hölder类的矩形带宽风险及局部凸起minimax下界；第三十八章证明独立设计加性回归的中心化权重正交性与单方向最粗糙指数速率，并说明结构误设的偏差。
+
+第三十九章用背景条件投影识别部分线性系数，区分两种正交得分及其误差结构。第四十章用交叉拟合建立平方根渐近线性、异方差区间及训练点记忆的反例。
+
+第四十一章以独立分区和叶均值分解有限样本回归风险；第四十二章利用同一验证读数上的损失差与 Bernstein 界，控制选择有限候选的快风险余项。
+
+第四十三章从递减密度的约束似然推导 Grenander 估计，构造经验分布的最小凹上包络并证明合并斜率最优。第四十四章在同一累计分布置信事件下推出内点斜率区间、误差界与未经修正端点密度的不一致。
+
+第四十五章用铰链表示凸回归的斜率变化，并给出残差二重累积的充要拟合证书。第四十六章用高斯投影能量证明仿射真值的对数量级风险及分段仿射适应，含相应下界和近似结果。
+
+第四十七章把 Haar 小波写成整棵二进直方图的局部计数，算出系数协方差和精确风险。第四十八章用有限样本 Bernstein 阈值证明选择风险界，并比较孤立局部细节与统一网格。

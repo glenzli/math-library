@@ -104,6 +104,36 @@
       "title": "第十八章　积分跟踪的零频秩与鲁棒平衡"
     },
     {
+      "id": "sinusoidal-temperature-reference-and-resonant-internal-model",
+      "file": "19_sinusoidal_temperature_reference_and_resonant_internal_model.md",
+      "title": "第十九章　跟踪每天缓慢起伏的温度设定，为什么积分器之外还要一个振荡状态"
+    },
+    {
+      "id": "finitely-many-input-frequencies-and-internal-model-dimension",
+      "file": "20_finitely_many_input_frequencies_and_internal_model_dimension.md",
+      "title": "第二十章　一个温度读数要跟踪几种频率，需要多少内模状态"
+    },
+    {
+      "id": "positive-real-zero-step-undershoot-and-settling-bound",
+      "file": "21_positive_real_zero_step_undershoot_and_settling_bound.md",
+      "title": "第二十一章　温度读数最终升高，为什么中途可能非往下走一趟不可"
+    },
+    {
+      "id": "bounded-stable-inversion-preview-and-tracking-error",
+      "file": "22_bounded_stable_inversion_preview_and_tracking_error.md",
+      "title": "第二十二章　若能提前看到目标，正实零点能用多长的预见换回跟踪"
+    },
+    {
+      "id": "bode-sensitivity-area-and-high-frequency-correction",
+      "file": "23_bode_sensitivity_integral_and_high_frequency_balance.md",
+      "title": "第二十三章　一个频段的扰动压下去，另一个频段要不要付代价"
+    },
+    {
+      "id": "poisson-sensitivity-and-frequency-weighted-tradeoff",
+      "file": "24_poisson_sensitivity_weight_and_nonminimum_phase_tradeoff.md",
+      "title": "第二十四章　为什么右半平面的零点不让放大随便挪到高频"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

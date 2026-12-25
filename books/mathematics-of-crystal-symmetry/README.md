@@ -32,6 +32,8 @@
 23. [Voronoi 晶胞与第一布里渊区：六条垂直平分线如何足够](23_planar_voronoi_cells_covering_radius_and_brillouin_zones.md)
 24. [体心和面心立方格为何交换为彼此的倒格](24_bcc_fcc_reciprocal_lattices_and_voronoi_cells.md)
 25. [同样的格点密度，谁装球更满、谁离格点更近](25_cubic_lattice_packing_covering_and_second_moments.md)
+26. [晶体没有反演中心，为什么仍可能没有二次极性响应](26_quadratic_polar_tensors_and_tetrahedral_selection.md)
+27. [转一圈外场，三重旋转怎样留下六瓣图](27_axial_point_groups_and_quadratic_angular_harmonics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,6 +44,8 @@
 第六章从空间群的仿射环面作用计算原胞轨道重数、精确位点稳定子与 Wyckoff 位置；第七章用位点群求局部张量的允许分量及最近的对称拟合。后续可读子群下轨道的分裂、常规胞与原胞之间的设置转换，以及三维空间群的系统分类。
 
 第八章由位点稳定子构造轨道上的诱导表示，用互反定理分解正方形的径向与切向模式。第九章给出完备的对称分块以及带一维标签的耦合选择规则。
+
+第二十六章比较反演、四面体与立方转动对二次极性响应的约束；第二十七章用轴向旋转权重算出允许的横向谐波和角度读数。
 
 ## 补充参考
 

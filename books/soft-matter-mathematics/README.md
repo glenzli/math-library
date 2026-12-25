@@ -31,6 +31,8 @@
 23. [球面方向的 Langevin 倾斜：理想链的有限伸长与熵弹性](23_langevin_tilting_and_entropic_force_extension.md)
 24. [周期相场 Fourier Galerkin 梯度流](24_periodic_phase_field_galerkin_gradient_flow.md)
 25. [保质量凸分裂及初始失稳放大因子](25_mass_preserving_convex_splitting_and_spinodal_amplification.md)
+26. [均匀相失稳以后，只许一条波长会长到多大](26_single_mode_phase_field_equilibria_and_critical_decay.md)
+27. [给二倍频留一点位置，第一条波纹的分岔可能掉头](27_second_harmonic_relaxation_and_quartic_bifurcation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +51,5 @@
 第十八章由球面的无迹曲率推出弯曲模谱；第十九章加精确体积约束、张力与有限模热涨落。
 
 第二十四章证明周期相场的有限 Fourier 梯度流全局存在、耗散和短盒收缩；第二十五章以凸分裂实现严格质量守恒与能量耗散，并核对线性失稳区间。
+
+第二十六章求单模饱和幅度和临界慢衰减；第二十七章保留并消去第二谐波，验证小振幅分岔的方向可被改变。

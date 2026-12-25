@@ -139,6 +139,16 @@
       "title": "第二十五章　怎样离散时间才既保质量又降能量，并且不抹掉真正的初始失稳"
     },
     {
+      "id": "single-mode-phase-field-equilibria-and-critical-decay",
+      "file": "26_single_mode_phase_field_equilibria_and_critical_decay.md",
+      "title": "第二十六章　均匀相失稳以后，只许一条波长会长到多大"
+    },
+    {
+      "id": "second-harmonic-relaxation-and-quartic-bifurcation",
+      "file": "27_second_harmonic_relaxation_and_quartic_bifurcation.md",
+      "title": "第二十七章　给二倍频留一点位置，第一条波纹的分岔可能掉头"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

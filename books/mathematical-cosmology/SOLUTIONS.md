@@ -1356,3 +1356,510 @@ $$
 唯一尚未区分的情形是 $\max(X_t-H(t))=0$；由引理23.3 其概率为零。因此 $\mathbf1_{A_m}$ 逐点几乎处处递减到连续存活的指示函数，概率也单调收敛到连续存活概率。对有限网格，连续存活事件包含于端点检查事件，故后者是上界。对仿射障碍，若端点间隙均为正且段长为正，定理22.1 仍给每段严格正的连续越障条件概率；因此有限端点检查无法精确代替桥校正。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_square_root_barriers_and_logarithmic_ou_time.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 条件于 $X_t=x$，令 $D=X_{t+r}-x$。式 (24.2) 给
+$$
+ \mathbb E[D]=(e^{-r/2}-1)x=-rx/2+O_x(r^2),\quad
+ \mathbb E[D^2]=1-e^{-r}+[(e^{-r/2}-1)x]^2=r+O_x(r^2).
+$$
+由于 $D$ 由一个 $O_x(r)$ 的常量和标准差 $O(\sqrt r)$ 的正态变量相加得到，$\mathbb E|D|^3=O_x(r^{3/2})$。对 $f(x+D)$ 作二次展开，余项的期望除以 $r$ 趋零；两个保留项除以 $r$ 分别给 $-xf'(x)/2$、$f''(x)/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** $\delta(S_0e^t)$ 的均值为零、方差为 $S_0e^t$，所以 $X_t\sim N(0,1)$。若 $s\le t$，原两个时刻的协方差为 $S_0e^s$，再除以两者的标准差之积得
+$$
+ \operatorname{Cov}(X_s,X_t)=e^{-(t-s)/2}.
+$$
+交换顺序得到 $e^{-|t-s|/2}$。这计算了未经路径筛选的高斯过程。尚未越障是对整个路径的条件；至少它要求 $X_t<a$，已经排除了原正态分布在 $a$ 上方的正质量。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 将 $t=\log 2$、$-x_0=1$ 代入 (24.6)，概率为 $2\Phi(1)-1$。更一般地，记 $r=S/S_0$，就有
+$$
+ 2\Phi(1/\sqrt{r-1})-1=\sqrt{2/\pi}\,r^{-1/2}+O(r^{-3/2})
+ \qquad(r\to\infty).
+$$
+这是先展开 $\Phi$ 在零处的值，再用 $(r-1)^{-1/2}=r^{-1/2}+O(r^{-3/2})$ 得到的。领先项里的 $r^{-1/2}$ 对应对数时间里的 $e^{-t/2}$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** 分子是 $\int_{-R}^{-R/2} e^{u^2/2}\,du$，分母是把它和 $\int_{-R/2}^0e^{u^2/2}\,du$ 相加。由于被积函数在负半轴严格递减，等长的左半区积分更大，所以先命中零的概率严格大于 $1/2$。这也与 $x<0$ 时漂移 $-x/2$ 向零的方向一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 记 $z=-x_0/\sqrt{e^t-1}>0$。正态转移给 $\mathbb P(X_t<0)=\Phi(z)$。未触零必然意味着末时仍在零下，因而所求交事件的概率是
+$$
+    \mathbb P(X_t<0)-\mathbb P(\tau_0>t)
+        =\Phi(z)-[2\Phi(z)-1]=1-\Phi(z)>0 .
+$$
+这个差正是只数终点越过阈值与否会漏掉的回落路径。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_killed_ou_ground_state_and_persistence_exponents.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 由 $(\sqrt w)'=-(x/2)\sqrt w$ 得 $\sqrt w\, f'=\psi'+x\psi/2$。因此
+$$
+ Q_a(f)=\tfrac12\int_{I_a}[(\psi')^2+x\psi\psi'+x^2\psi^2/4]\,dx.
+$$
+平方的最后一项给 $x^2/8$；交叉项的积分是 $\tfrac14\int x(\psi^2)'dx=-\tfrac14\int\psi^2dx$，边项由紧支条件消失。两者相加正是 (25.4) 的势。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 高斯偶矩给 $\int_{-\infty}^0 x^2w(x)dx=1/2$，所以 $\varphi_0(x)=-\sqrt2\,x$。因为 $w'=-xw$，
+$$
+ b_0=\int_{-\infty}^0-\sqrt2\,xw(x)\,dx
+    =\sqrt2\,w(0)=1/\sqrt\pi .
+$$
+故 $b_0\varphi_0(x)=\sqrt{2/\pi}(-x)$。这恰是 (24.6) 的参数 $z=(-x)/\sqrt{e^t-1}$ 趋零时，$e^{-t/2}$ 的系数。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** $f'=2x$、$f''=2$，所以 $\mathcal L f=1-x^2=-f$，吸收算子的本征值是 $1$，只要该多项式满足相应区域的边界零值。它和导数在高斯权下平方可积；在 $a=\pm1$ 均有零迹，可作平滑截断和零迹逼近进入形式域，分部积分验证本征方程。在 $a=-1$ 的区间 $x<-1$ 上它严格正，故 $\lambda_0(-1)=1$。在 $a=1$ 的区间里它跨过内部零点 $-1$ 并变号，不可能是正的最低本征函数；也可用严格单调性得到 $\lambda_0(1)<\lambda_0(0)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 由 $-1<-1/2<0$ 及严格单调性，
+$$
+        \frac12=\lambda_0(0)<\lambda_0(-1/2)<\lambda_0(-1)=1.
+$$
+例如取两个模型共同许可的固定起点 $x<-1/2$。式 (25.6) 的系数均严格为正，而较低障碍的幂指数较大，因此其存活率除以零障碍的存活率趋零。无需知道这个指数的小数值。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 混合后的概率是 $\langle1,P_t^a1\rangle_{L^2(w)}/\Phi(a)$。把 $1$ 分为 $b_a\varphi_a+g$，其中 $g$ 与 $\varphi_a$ 正交。交叉项被正交与半群的不变子空间消掉，故
+$$
+ \mathbb P(\tau_a>t)=
+   \frac{b_a^2}{\Phi(a)}e^{-t\lambda_0(a)}
+     +O_a(e^{-t\lambda_1(a)}).
+$$
+余项由 $\|g\|^2_{L^2(w)}e^{-t\lambda_1(a)}$ 除以 $\Phi(a)>0$ 控制，不需令逐点误差对所有 $x$ 一致。前面的系数严格正，混合并没有把幂次抵消。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 令 $g=a'/a$。时间平方项展开为 $u'^2-g(u^2)'+g^2u^2$。时间积分的交叉项经分部积分给边界 $-\tfrac12\int d^3x\,[g u^2]_{\eta_1}^{\eta_2}$，内部剩 $\tfrac12g'u^2$ 的积分。$g'+g^2=a''/a$，质量项原先为 $-a^4 m^2(u/a)^2=-a^2m^2 u^2$，所以内部合成的系数为 $a''/a-a^2m^2$。固定端点作变分时可忽略该边界项。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 若 $u''=-Q(\eta)u$ 且 $Q$ 为实数，则 $(u\bar u'-u'\bar u)'=u\bar u''-u''\bar u=0$。正频极限 $u=e^{-ik\eta}/\sqrt{2k}$ 的导数是 $-iku$（用作初始条件时相应的导数也取此极限）。于是 $u\bar u'=i/2$、$u'\bar u=-i/2$，差为 $i$。取共轭就是交换两解，Wronskian 的符号随之取负，成为 $-i$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 由 $1/a=-H\eta$，
+$$
+ \varphi_k=\frac{H}{\sqrt{2k}}e^{-ik\eta}
+                          \left(-\eta+\frac{i}{k}\right)
+     \longrightarrow\frac{iH}{\sqrt{2k^3}} .
+$$
+平方模中两项一实一虚，得 $H^2(1+k^2\eta^2)/(2k^3)$。乘径向计数因子 $k^3/(2\pi^2)$，在 $|k\eta|=1$ 时功率为 $2(H/(2\pi))^2$，长波极限为 $(H/(2\pi))^2$。两者相差一倍的功率，不是一倍的场振幅差。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 从 $k_0$ 到 $5k_0$ 的积分是
+$$
+  \left(\frac H{2\pi}\right)^2
+           [\log5+12\eta^2 k_0^2].
+$$
+若固定 $k_0$ 后令 $\eta\uparrow0$，第二项消失。下一段 $5k_0$ 到 $25k_0$ 的对数宽度也是 $\log5$，所以长波极限给同一个 $(H/(2\pi))^2\log5$，虽两段的普通波数宽度不相同。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 对距 $r$ 的两点，用极轴沿它们的连线，角平均 $\tfrac12\int_{-1}^{1}e^{ikr\mu}\,d\mu=\sin(kr)/(kr)$。差方差等于两份自相关减两份交叉相关，因而为式 (26.5)。$k\to0$ 时 $\mathcal P_\varphi$ 有界，括号为 $(kr)^2/6+O(k^4r^4)$，结合 $dk/k$ 得 $O(k)\,dk$，可绝对积分。本论证固定高波数截断，不能用来保证积分上端收敛。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 因 $x=-k\eta$，可将 $\sqrt{-\eta}$ 按常数因子写作 $\sqrt x$。对 $\sqrt x\,y$ 求两次 $x$ 导数，除以 $\sqrt x$ 得 $y''+y'/x-y/(4x^2)$。模式方程中剩下 $1-(\nu^2-1/4)/x^2$，相加正好是 $y''+y'/x+(1-\nu^2/x^2)y=0$。大 $x$ 时 $H_\nu^{(1)}$ 的相位为 $x-\pi\nu/2-\pi/4$，要换成 $e^{ix}/\sqrt{2k}$，应乘 $\frac12\sqrt{-\pi\eta}\,e^{i(\pi\nu/2+\pi/4)}$。$H_\nu^{(2)}$ 带相反的振荡方向，以共轭前因子归一后匹配负频 $e^{ik\eta}/\sqrt{2k}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** $m=H$ 时 $\nu=\sqrt5/2$，共同的波数与时间指数为 $3-\sqrt5$。若 $x=m^2/H^2\ll1$，则
+$$
+ 3-2\nu=3-\sqrt{9-4x}=\frac{2x}{3}+O(x^2).
+$$
+在固定 $k$ 下，$\mathcal P_\varphi$ 的长波首项与 $|\eta|^{3-2\nu}$ 成正比，因此把 $|\eta|$ 减半后，首项乘 $2^{-(3-2\nu)}$。这一比率描述固定模式继续衰减，并不是把所比较的 $k$ 也减半。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** $p=2$，所以 $\nu=5/2$、$\epsilon=1-1/2=1/2$。$\Gamma(5/2)=\frac32\Gamma(3/2)=3\sqrt\pi/4$。代入 (27.4)，得到
+$$
+ \mathcal P_\varphi(k,\eta)\sim
+        \frac{4(9\pi/16)}{\pi^3 A^2}\,k^{-2}
+       =\frac{9}{4\pi^2 A^2}\,k^{-2}.
+$$
+这是长波首项，时间幂已抵消，波数斜率则没有抵消。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 将 $\dot H=dH/dt$ 写成 $H'/a$，并用 $H=a'/a^2$，得到
+$$
+ -\frac{\dot H}{H^2}
+ =-\frac1a\frac{a''/a^2-2a'^2/a^3}{a'^2/a^4}
+ =2-\frac{aa''}{a'^2}.
+$$
+对 $a=A(-\eta)^{-p}$，导数给 $aa''/a'^2=(p+1)/p$，故 $\epsilon=1-1/p$、$p=1/(1-\epsilon)$。$\epsilon=1/20$ 时精确倾斜为 $-2/19$，一阶近似是 $-1/10$，精确值比近似多红 $1/190$（即两者之差 $-1/190$）。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 当 $\epsilon$ 为正的常数时，$z/a=\sqrt{2\epsilon}\,M_{\mathrm{Pl}}$ 与时间无关，$z''/z=a''/a$，所以在完全相同的早期条件下 $u_k$ 和 $v_k$ 解的是同一个方程。可是 $\zeta_k=v_k/z$，$\varphi_k=u_k/a$，故前者的功率为后者除以 $2\epsilon M_{\mathrm{Pl}}^2$。在 $\epsilon=0$ 时 $z=0$，无法通过 $v/z$ 定义曲率扰动，且正则化变量变换不再可逆。测试场的变换 $\varphi=u/a$ 仍有意义，二者不能混为一谈。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+偏振张量内积翻倍后，$M_{\rm Pl}^2a^2/8$ 乘二；要写成 $\widetilde z_T^2/2$，便取 $\widetilde z_T=aM_{\rm Pl}/\sqrt2$。同一归一模式 $\mu_{s,k}$ 下，$|\widetilde h_{s,k}|^2=2|\mu_{s,k}|^2/(a^2 M_{\rm Pl}^2)$，是原来分量振幅平方的一半。张量收缩却给每个偏振乘二，即 $2\sum_s|\widetilde h_{s,k}|^2=\sum_s|h_{s,k}|^2$，总功率不变。偏振基怎么定长度，不影响实张量场的方差。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+令 $g=b'/b$。时间项是 $(u'-gu)^2/2=(u')^2/2-g(u^2)'/2+g^2u^2/2$，交叉项贡献端点项 $-[gu^2]/2$（再沿空间积分）和体项 $g'u^2/2$。固定端点变分时可丢掉端点项。空间梯度因为 $b$ 只依赖时间，变为 $-|\nabla u|^2/2$；新质量项的系数是 $g'+g^2=b''/b$，方程写成 $u_k''+(k^2-b''/b)u_k=0$。若 $b\propto(-\eta)^{-p}$，则 $g=-p/\eta$，该系数为 $p(p+1)/\eta^2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$p=5/4$，由 (28.3) 得 $n_s-1=n_t=-1/2$，故 $n_s=1/2$、$r=16/5$。若同一个 $n_t$ 直接乘 $-8$ 会得 $4$，而精确的关系还要乘 $1-\epsilon=4/5$。这项差值来自将 $1/(1-\epsilon)$ 作一阶近似，不是漏了哪一个张量偏振。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+$p=2$ 时 $\nu=5/2$、$\epsilon=1/2$，$\Gamma(5/2)=3\sqrt\pi/4$，故
+$$
+          F_2=\frac{16(9\pi/16)}{16\pi}=\frac9{16},
+                  \qquad H_*^2=\frac{16}{A^2k^2}.
+$$
+式 (28.4) 得 $\mathcal P_T=18/(\pi^2 M_{\rm Pl}^2 A^2 k^2)$，$\mathcal P_\zeta=9/(4\pi^2 M_{\rm Pl}^2 A^2 k^2)$；比值为 $8=16\epsilon$。二者的 $k^{-2}$ 也可与 $2-2p=-2$ 对照。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+常数 $c_s$ 不改变 $z''/z$，但把规范方程的 $k^2$ 换成 $c_s^2 k^2$，早期解应归一到 $e^{-ic_sk\eta}/\sqrt{2c_s k}$。因此以 (27.2) 中的正频解计算，长波 $|v_k|^2$ 相对原来乘 $c_s^{-2\nu}$。又因 $z$ 缩成原来的 $1/c_s$，$|\zeta_k|^2$ 额外乘 $c_s^2$。每对数波段仍按物理 Fourier 标签 $k$ 乘 $k^3/(2\pi^2)$，不把这个几何因子也换成 $(c_s k)^3$。于是 $\mathcal P_\zeta$ 乘 $c_s^{2-2\nu}$，而总张量功率不变，新比值是 $r=16\epsilon c_s^{2\nu-2}=16\epsilon c_s^{2p-1}$。这里比较同一个 $k$ 的冻结振幅，不需要假设两种模式在同一时刻穿越相应尺度。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+将 $z^{-2}=A_z^{-2}(-\eta)^{-2s}$ 代入 (29.2)。用 $x=-\eta$，当 $s\ne1/2$ 时原函数为 $-A_z^{-2}(-\eta)^{1-2s}/(1-2s)$，当 $s=1/2$ 为 $-A_z^{-2}\log(-\eta)$；去掉常数和平凡乘数便是两类独立的第二支曲率模。$s=1/2$ 给对数；$s=-1$ 给衰减的 $(-\eta)^3$，$s=2$ 给增长的 $(-\eta)^{-3}$。后两个都满足 $s(s-1)=2$，因此规范模式的势相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$\eta_2$ 处 $z_2=z_1e^{-2N}$，随后
+$$
+   \int_{\eta_2}^{0}z^{-2}\,d\eta
+       =\int_{\eta_2}^0 z_2^{-2}(\eta/\eta_2)^2\,d\eta
+       =\frac{|\eta_2|}{3z_2^2}
+       =\frac{|\eta_1|}{3z_1^2}e^{3N}.
+$$
+拼接时 $\zeta,J$ 都连续；这里 $k=0$，所以两段中 $J=J_1$。加上 (29.3) 给 $\zeta(0^-)=\zeta_1+J_1|\eta_1|(2e^{3N}-1)/(3z_1^2)$。后一段里它趋于一个常数，不过该常数不是前一段开始时的 $\zeta_1$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+零波数解为 $\zeta^{(0)}=1$。记 (29.5) 的双重积分算子为 $K$，则 $K1(\eta_b)=\Xi$ 且 $\|K\|\le\Xi$。所以 $\zeta_k-1=-k^2K1-k^2K(\zeta_k-1)$。用 (29.4) 给第二项估界，得
+$$
+   \left|\zeta_k(\eta_b)-1+k^2\Xi\right|
+                  \le\frac{k^4\Xi^2}{1-k^2\Xi}\qquad(k^2\Xi<1).
+$$
+常数模不是有限波数下的精确解：即使初始动量为零，梯度项也会先产生一个动量，再改变曲率。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+在这段里 $z(w)^2/z(s)^2=(w/s)^4$，所以先积 $w$ 得 $(s^5-\eta_1^5)/(5s^4)$，再积 $s$ 给
+$$
+       \Xi=|\eta_1|^2
+             \left(\frac{e^{3N}-1}{15}-\frac{1-e^{-2N}}{10}\right).
+$$
+非负性已经由原来的正值积分保证。$N$ 较大时，$\Xi\sim |\eta_1|^2e^{3N}/15$，所以即使 $k|\eta_1|$ 小，只要增长段足够久，$k^2\Xi$ 仍可不小。这个判据是控制误差的充分条件；当它失败时，须重新估计或直接解模式方程，而不是用这条界断言近似必然很差。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+写 $[f]=f(\eta_2^+)-f(\eta_2^-)$。$v=z\zeta$ 连续；因为 $z$ 连续且 $J=z^2\zeta'$ 连续，$\zeta'$ 在两侧的极限相同，所以
+$$
+       [v']=[z']\,\zeta(\eta_2)=\frac{[z']}{z_2}\,v(\eta_2).
+$$
+前段 $z'/z=2/\eta$，后段 $z'/z=-1/\eta$，故这里 $[v']=-3v(\eta_2)/\eta_2$。若把 $v''-(z''/z)v+k^2v=0$ 当作分布方程，$z''/z$ 在接点也有系数为 $[z']/z_2$ 的 Dirac 项；积分给的是同一道跳跃关系。
+
+</div>
+
+## 第三十章
+
+[返回第三十章](30_sachs_wolfe_thin_shell_and_scale_invariant_plateau.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+三维谱测度带 $(2\pi)^{-3}$，球面平面波系数每边给一个 $4\pi$，波数方向积分再由正交归一的球谐变成 Kronecker 项。因此纯几何系数是 $(4\pi)^2/(2\pi)^3=2/\pi$，径向测度为 $k^2dk$。每边的温度转移再给 $1/5$，同时 $k^2 P_{\mathcal R}\,dk=2\pi^2\mathcal P_{\mathcal R}\,dk/k$，合并便是 $4\pi/25$。若把无量纲谱错放进第一式而不补 $k^{-3}$，会把正确的 $dk/k$ 换成 $k^2dk$；即使最后把常数调回来，也改不回各波数区间的相对贡献。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$B_0=-\tfrac12[j_0(x)^2]_0^\infty=\tfrac12$。由 $B_{\ell-1}=(\ell+1)I_\ell$，$I_1=B_0/2=1/4$。再用 $B_1=I_1$、$I_2=B_1/3$ 得 $I_2=1/12$。在 $\ell=0$ 时 $j_0(x)\to1$，于是 $I_0$ 在零点像 $\int dx/x$ 一样发散。导数式里的 $\ell I_\ell$ 关系只在 $\ell\ge1$ 展开，不能拿 $0\cdot\infty$ 当成一个有限的递推起点。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+在 $x$ 小时，$j_\ell^2/x\le C_\ell x^{2\ell-1}$，积分到 $\epsilon$ 给 $O_\ell(\epsilon^{2\ell})$；在 $x$ 大时 $j_\ell^2/x\le C_\ell x^{-3}$，从 $X$ 往无穷积给 $O_\ell(X^{-2})$。若物理波数截断为 $k_{\min},k_{\max}$，则分别取 $\epsilon=k_{\min}\chi_*$、$X=k_{\max}\chi_*$，并乘回 $4\pi A_s/25$。这里的小常数与 $\ell$ 有关，不给出角阶和截断同时变化时的一致误差。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+令 $x=k\chi_*$，则
+$$
+ C_\ell=\frac{4\pi A_s}{25}(k_*\chi_*)^{-\alpha}
+                \int_0^\infty x^{\alpha-1}j_\ell(x)^2\,dx .
+$$
+零端 $j_\ell(x)=x^\ell/(2\ell+1)!!+O_\ell(x^{\ell+2})$，故当且仅当 $\alpha>-2\ell$ 才在零端收敛。高端的上界给 $\alpha<2$ 足以收敛。为证必要性，用 $j_\ell(x)=x^{-1}\sin(x-\ell\pi/2)+O_\ell(x^{-2})$：每个充分靠后的周期里，有长度固定的子区间满足 $|\sin(x-\ell\pi/2)|\ge1/2$，此时 $|j_\ell(x)|\ge1/(4x)$。在这些子区间上的下界和与 $\sum_{n\ge1} n^{\alpha-3}$ 同阶，$\alpha\ge2$ 时发散。故范围是 $-2\ell<\alpha<2$，在该范围内 $\chi_*$ 只通过 $(k_*\chi_*)^{-\alpha}$ 进入。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+球谐加法式给每个方向同样的部分方差
+$$
+ \sum_{\ell=1}^N\frac{2\ell+1}{4\pi}C_\ell
+ =\frac{A_s}{50}\sum_{\ell=1}^N
+           \left(\frac1\ell+\frac1{\ell+1}\right)
+ =\frac{A_s}{25}\log N+O(1).
+$$
+当 $N$ 趋于无穷时仍发散。单个固定模式的方差有限，与无限多模式的加权方差和有限是不同条件；删去单极只修复了低波数的那一个角模式，不会修复无限高角阶的累积。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章](31_scale_invariant_two_shell_cross_spectrum_and_radial_window.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+以 $y$ 为换元自变量，原差为
+$$
+ \int_{M d_*}^{2M d_*}j_0(y)\frac{dy}{y}
+     -\int_{\epsilon d_*}^{2\epsilon d_*}j_0(y)\frac{dy}{y}.
+$$
+第一段由 $|j_0(y)|\le1/y$ 趋零，第二段中的 $j_0(y)\to1$，故带负号的极限为 $-\log2$。参考项与角变量无关；$P_\ell$ 在 $\ell\ge1$ 与常数正交，正好把它消去。这不需要为发散的原始单极另指定一个方差。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+取 $\ell=1$ 用正核的 $z$ 形式，$\mathcal B_1=\frac18\int_{-1}^1(1-u^2)/(z-u)\,du$。分子除法给 $(1-u^2)/(z-u)=z+u+(1-z^2)/(z-u)$，所以
+$$
+ \mathcal B_1=\frac z4+\frac{1-z^2}{8}\log\!\left(\frac{z+1}{z-1}\right).
+$$
+$z\to\infty$ 时，$\log[(z+1)/(z-1)]=2/z+2/(3z^3)+O(z^{-5})$，故 $\mathcal B_1\sim1/(6z)\sim t/3$。$z\downarrow1$ 时，第二项是趋零因子乘对数发散，极限为 $0$，从而 $\mathcal B_1\to1/4$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+(31.5) 乘 $2\ell(\ell+1)$ 后给 $R_\ell(t)\sim [\sqrt{\pi(1-t^2)}/2]\sqrt\ell\,t^\ell$，所以相邻阶比值趋于 $t$。直接从正核看，其括号内比值不大于 $t$，故 $\mathcal B_\ell(t)\le t^\ell/(2\ell)$，即 $R_\ell(t)\le(\ell+1)t^\ell$。这个上界不需要先取 $\ell$ 大，也不说明它在小 $\ell$ 时比 $R_\ell\le1$ 更紧。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+前两条路径的 $a_\ell=\ell(1-t_\ell)$ 分别趋于 $0,b$，所以 $R_\ell$ 分别趋于 $1,b K_1(b)$。第三条路径 $a_\ell=b\sqrt\ell$，在 (31.6) 的换元下，括号分母等于 $1+b^2/(2t_\ell v)$。对固定 $v>0$ 它趋于大于 $1$ 的数，而分子不超过 $1$，所以整个 $\ell$ 次幂趋于零；仍使用 $e^{-v/2}$ 支配，故 $R_\ell\to0$。不能简单把第三种情形中的无穷参数代进只对有限 $a$ 证明的联合极限。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+加窗后互谱是
+$$
+ \frac{4\pi A_s}{25}\int W_1(r)W_2(s)\,
+      \mathcal B_\ell\!\left(\frac{\min(r,s)}{\max(r,s)}\right)\,dr\,ds .
+$$
+可先按截断交换积分，再用 $r,s$ 有统一正下界和有限上界时，两端球 Bessel 核一致可积，取去截断极限。核在给定支撑上严格正，两窗都是积分为一的非负权，故互谱严格正。若允许有符号权，可令一个窗为近壳 $W_{\rm near}$，另一个为 $(1+M)W_{\rm far}-MW_{\rm near}$，两者仍归一化。选两个足够窄且半径不同的正窗，连续性和 $R_\ell(t)<1$ 保证近壳自谱大于近、远互谱；逐渐增大 $M$，所求互谱就会变成负值。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由 (32.3)，相对标准差为 $\sqrt{2/(2\ell+1)}$。取 $\ell=2$ 为 $\sqrt{2/5}\approx0.63246$，取 $\ell=50$ 为 $\sqrt{2/101}\approx0.14072$。实场若使用通常的复球谐基，其复系数满足 $a_{\ell,-m}=(-1)^m\overline{a_{\ell m}}$，并且 $m=0$ 的系数为实数。因此 $m>0$ 对应两种实自由度而不是正负 $m$ 各两个；连同 $m=0$，总共是 $2\ell+1$ 个相互独立的实高斯模式。在实正交基中这个计数更加直接。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+令 $n=2\ell+1$。给定系数 $a_m$ 的对数似然为
+$$
+ \log L(C)=-\frac n2\log(2\pi C)-\frac1{2C}\sum_m a_m^2.
+$$
+所以
+$$
+ \partial_C\log L=-\frac{n}{2C}+\frac{\sum_m a_m^2}{2C^2},\qquad
+ \partial_C^2\log L=\frac n{2C^2}-\frac{\sum_m a_m^2}{C^3}.
+$$
+使用 $\mathbb E\sum_m a_m^2=nC$，Fisher 信息为 $I(C)=-\mathbb E\partial_C^2\log L=n/(2C^2)$。正态密度的支持不依参数，且对 $C$ 的局部导数可积分，故通常的单参数无偏估计 Cramér–Rao 不等式适用（也可对估计量与似然得分的协方差用 Cauchy–Schwarz 推得）。$\widehat C=\sum a_m^2/n$ 无偏，其方差 $2C^2/n$ 恰等于 $I(C)^{-1}$。因此在这个高斯、无噪、已知零均值的固定角阶模型中，它达到了单参数无偏估计的信息界。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+把 $n=2\ell+1$ 及 $C^{11}=A,C^{22}=B,C^{12}=C^{21}=D$ 代入 (32.5)，得到
+$$
+ \begin{aligned}
+ \operatorname{Cov}(\widehat C^{11},\widehat C^{22})&=2D^2/n,\\
+ \operatorname{Cov}(\widehat C^{11},\widehat C^{12})&=2AD/n,\\
+ \operatorname{Cov}(\widehat C^{22},\widehat C^{12})&=2BD/n.
+ \end{aligned}
+$$
+若 $D=0$，三项都为零；在联合高斯情况下两个原始场的该角阶系数集合还相互独立。若 $D<0$，半正定性保证 $A,B>0$，所以两个自谱估计量的协方差仍严格正，但各自与互谱估计量的协方差严格负。原始共相关为负不意味着平方量的相关变负。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+此时 $C^{11}=C^{22}=C+N$、$C^{12}=C$。由 (32.5)，互谱估计量方差为 $[(C+N)^2+C^2]/n$。使用单张图的自谱再减去已知噪声 $N$，常数不影响方差，故方差为 $2(C+N)^2/n$，比互谱多 $[(C+N)^2-C^2]/n=(2CN+N^2)/n>0$。
+
+若用两张图平均，系数 $\frac12(A_m+B_m)=X_m+(N_{1,m}+N_{2,m})/2$ 的总方差为 $C+N/2$。对其自谱减去已知的 $N/2$ 后无偏，方差为 $2(C+N/2)^2/n$。它比互谱估计量方差少 $N^2/(2n)$；但该方法依赖准确知道平均图的噪声偏差，而互谱的无偏性在题设下不要求减去噪声自谱。三种方差在 $N\to0$ 时都趋于 $2C^2/n$，因为都查看同一片天空。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+条件于 $X$，由 (32.7)，误差的条件二阶矩为 $\sigma^2/\|X\|^2$，所以无条件二阶矩（允许无穷）为
+$$
+ \sigma^2 C_X^{-1}\mathbb E[(\chi_n^2)^{-1}].
+$$
+卡方密度在零附近等价于正常数乘 $x^{n/2-1}$，乘 $1/x$ 后为 $x^{n/2-2}$。零附近积分有限当且仅当 $n/2-2>-1$，即 $n>2$。因此 $n\le2$ 时误差二阶矩无穷大。它来自极少数分母 $\sum X_m^2$ 接近零的实现；分母几乎必然正不足以保证可积倒数。若 $\sigma^2=0$，$\xi$ 恒为零而 $\widehat b=b$，误差平方恒为零，不能用不定形式 $0\times\infty$ 来推断无穷大方差。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+对原始带宽内的角阶，实球谐正交性使 $b_{\ell m}=d a_{\ell m}$，因此 $\widetilde C_\ell=d^2\widehat C_\ell$。由定理 32.1，
+$$
+ \mathbb E\widetilde C_\ell=d^2C_\ell,\qquad
+ \operatorname{Var}(\widetilde C_\ell)=\frac{2d^4 C_\ell^2}{2\ell+1}.
+$$
+因 $d\ne0$，除以 $d^2$ 恰好恢复原先的全空随机估计量，其方差 $2C_\ell^2/(2\ell+1)$ 完全相同。常量权重没有破坏任何模式，也没有混合不同角阶。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+因为 $w$ 有界，$wY_{\ell m}\in L^2(S^2)$。实球谐是完整正交基，由 Parseval 定理
+$$
+ \sum_{j\ge0}\sum_{n=-j}^j
+   \left|\int wY_{\ell m}Y_{jn}\,d\Omega\right|^2
+ =\int w^2Y_{\ell m}^2\,d\Omega .
+$$
+对 $m$ 求和再除以 $2\ell+1$，由同一角阶平方和恒等式得到 $\sum_{j\ge0}M_{\ell j}=(4\pi)^{-1}\int w^2\,d\Omega$。对所有 $j$ 的求和都是窗口乘有限的角模函数的平方可积展开，不涉及某个无限白谱天空本身。若确实让所有 $C_j$ 等于同一个非零常数且带宽趋于无穷，预期的全空 $L^2$ 范数平方 $\sum_j(2j+1)C_j$ 会发散。本题恒等式在白谱场是否具有有限方差之外独立成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+将理论谱代入 (33.7)，知
+$$
+ \mathbb E\widetilde C_0=\epsilon^2 C/3,\qquad
+ \mathbb E\widetilde C_1=C,\qquad
+ \mathbb E\widetilde C_2=2\epsilon^2 C/15.
+$$
+由 (33.8) 第二式取 $\ell=0$，得
+$$
+ \operatorname{Cov}(\widetilde C_0,\widetilde C_2)
+ =\frac{8\epsilon^4 C^2}{225}.
+$$
+直接检查 (33.6)，新天空只含 $\ell=1$ 的原始系数及其通过 $\cos\theta$ 移到 $\ell=0,2$ 的部分，所以 $\ell\ge3$ 的所有加权系数恒为零。此例中即使原本单极和四极都为零，加权后它们也可能非零，而且功率估计相互相关。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+对合法的 $m$，由 (33.6)，$b_{\ell m}$ 是三个相互独立的中心高斯系数的线性组合（非法的低角阶项为零），其方差为
+$$
+ v_m=C\{1+\epsilon^2[A_{\ell,m}^2+A_{\ell+1,m}^2]\}.
+$$
+同一个输出角阶中不同的 $m$ 依赖不同的原始方位索引集合，因此仍相互独立。每个平方的方差为 $2v_m^2$，故
+$$
+ \operatorname{Var}(\widetilde C_\ell)=
+ \frac{2C^2}{(2\ell+1)^2}\sum_{m=-\ell}^\ell
+ [1+\epsilon^2(A_{\ell,m}^2+A_{\ell+1,m}^2)]^2 .
+$$
+将 $\epsilon=0$ 后，求和等于 $2\ell+1$，回到 $2C^2/(2\ell+1)$。尽管此例中平均伪谱只有一个共同因子 $(1+\epsilon^2/3)$，平方和的方差还取决于各 $m$ 的权重是否相同，因此不能仅凭平均值就得到方差的正确修正。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+若 $M$ 列满秩，$M^{\mathsf T}M$ 正定可逆，取左逆 $R=(M^{\mathsf T}M)^{-1}M^{\mathsf T}$。则 $\widehat{\boldsymbol C}=R\widetilde{\boldsymbol C}$ 满足 $\mathbb E\widehat{\boldsymbol C}=RM\boldsymbol C=\boldsymbol C$，并有
+$$
+ \operatorname{Cov}(\widehat{\boldsymbol C})
+ =R\,\operatorname{Cov}(\widetilde{\boldsymbol C})\,R^{\mathsf T}.
+$$
+若 $M$ 很接近列秩不足，左逆可能放大原本的小方差，所以无偏性不等于估计稳定。
+
+若 $M$ 不列满秩，存在非零向量 $v$ 使 $Mv=0$。取每个分量充分大的正向量 $C_0$，使 $C_0$ 与 $C_0+v$ 都非负。它们的理论伪谱均值完全一样；任何固定的线性恢复器 $R$ 对这两个均值的输出也一样，不可能分别恢复两个不同的输入谱。这证明了不可能存在对全部非负输入谱都无偏的线性恢复器。它不否认改变观测集合、使用额外统计量，或对输入谱作先验限制可能恢复部分信息。
+
+</div>

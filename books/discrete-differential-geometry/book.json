@@ -259,6 +259,36 @@
       "title": "第四十九章　为了保留曲率方向，怎样把最近点和外法向一起记录并证明各向异性积分收敛"
     },
     {
+      "id": "prescribed-mass-power-diagrams-and-concave-dual",
+      "file": "50_prescribed_mass_power_diagrams_and_concave_dual.md",
+      "title": "第五十章　给定每个点应该分到的面积，怎样求出幂图的权重"
+    },
+    {
+      "id": "centroidal-voronoi-energy-descent-and-interval-lloyd",
+      "file": "51_centroidal_voronoi_energy_descent_and_interval_lloyd.md",
+      "title": "第五十一章　每个单元的点向质心移动，为什么能量下降，一维时又能多快收敛"
+    },
+    {
+      "id": "triangle-conformal-distortion-and-signed-area",
+      "file": "52_triangle_conformal_distortion_and_signed_area.md",
+      "title": "第五十二章　把三角形摊开时，为什么 Dirichlet 能量减掉有向面积就是共形误差"
+    },
+    {
+      "id": "anchored-least-squares-conformal-flattening-and-holonomy",
+      "file": "53_anchored_least_squares_conformal_flattening_and_holonomy.md",
+      "title": "第五十三章　只钉住一条边的两个端点，怎样把曲面尽可能共形地铺开，又为何不能保证不重叠"
+    },
+    {
+      "id": "discrete-beltrami-coefficients-and-anisotropic-tensor",
+      "file": "54_discrete_beltrami_coefficients_and_anisotropic_tensor.md",
+      "title": "第五十四章　一个三角形被拉成椭圆后，为什么 Beltrami 系数能同时记住长短轴比和主方向"
+    },
+    {
+      "id": "weighted-beltrami-least-squares-anchors-and-length-holonomy",
+      "file": "55_weighted_beltrami_least_squares_anchors_and_length_holonomy.md",
+      "title": "第五十五章　给每个三角形指定各向异性后，怎样求出最接近的整体参数图，又为何局部要求未必能够拼接"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

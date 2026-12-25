@@ -1291,3 +1291,214 @@ $$
 同时 $-\widetilde L$ 的谱隙为二，而不是一。配置空间和粒子比例未变，但时间尺度加速，故引用特征值或混合时间时必须明确交换速率的规范。
 
 </div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+两祖先相遇的总跳率为 $2+1=3$，折扣率为 $2\eta=1$，所以 $h_\eta=3/(3+1)=3/4$。两点平稳协方差为 $(1/4)(3/4)(3/4)=9/64$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+要求 $50e^{-t/5}\le0.01$，等价于 $t\ge 5\log5000$。例如取 $t=43$ 已足够。它是统一上界给出的时间，不必是实际最短混合时间。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+三站各先见重置的概率依次为 $1,10/12,10/15$。这些第一事件类型只依赖各接收站点的不同 Poisson 时钟，所以相互独立；全部先重置的概率为 $1\cdot(5/6)\cdot(2/3)=5/9$。在这个事件上直接读到三个独立重置颜色，可与乘积律一致，故两律总变差不超过 $4/9$。若只用并集界也可得 $0+2/12+5/15=1/2$ 的上界。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+站点置换对称，所以所有对角线外的 $h_\eta$ 均为同一常数 $h$。从一对不同站点出发，只有跳到对方所在站的两种跳转会把函数值由 $h$ 变为 1，速率各为一；其他跳转仍是不同站点，贡献零。于是（24.4）给 $4h=2(1-h)$，解为 $h=1/3$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+颜色变量为 $0,1$，故异色指示为 $\xi(i)+\xi(j)-2\xi(i)\xi(j)$。取期望得到 $2p-2[p^2+p(1-p)h_\eta]=2p(1-p)(1-h_\eta)$。独立情形的异色概率是 $2p(1-p)$；由于 $h_\eta\ge0$，这里不会更大。若 $0<p<1$ 且有正概率合并，则严格更小。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$\theta_N=1$，$\alpha_N=\beta_N=1/2$。由 Beta 混合，零个 1 的概率为
+$$
+ \frac{(1/2)(3/2)(5/2)}{1\cdot2\cdot3}=\frac{5}{16}.
+$$
+对称性给三个 1 的概率也为 $5/16$，剩下的概率 $6/16$ 由一个与两个 1 均分，各为 $3/16$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$\theta_N=2$、$\alpha_N=\beta_N=1$，所以 $\Theta_N$ 在 $[0,1]$ 均匀。混合后二项的第 $k$ 个概率是 $\binom Nk B(k+1,N-k+1)=1/(N+1)$，故 $K$ 在 $0,\ldots,N$ 上离散均匀。比例方差由（25.4）为 $(N+2)/(12N)$，比例依分布趋向 $[0,1]$ 上的连续均匀。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+固定速率给 $\gamma=\eta/\kappa=1/8$。由（25.6），极限方差为 $(1/4)(3/4)(1+8)=27/16$，是独立站点方差 $(1/4)(3/4)=3/16$ 的九倍。额外波动与共享比例有关，不是单站的 Bernoulli 方差变大。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+给定 $\Theta_N=t$，二项矩给 $\mathbb E[(K/N)(1-K/N)\mid t]=(1-1/N)t(1-t)$。因此其均值是
+$$
+ (1-1/N)\,p(1-p)\frac{\theta_N}{1+\theta_N}.
+$$
+事件 $d\le K/N\le1-d$ 上，左侧的被期望量至少 $d(1-d)$。用 Markov 不等式，上式除以 $d(1-d)$ 即给所求概率上界，随 $\theta_N\to0$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+固定 $N$ 时，$\kappa\downarrow0$ 仍使 $\theta_N\to\infty$，所以 Beta 混合参数的方差趋零、均值为 $p$，由 Chebyshev 界 $\Theta_N\to p$ 依概率。对每个 $k$，将有界连续函数 $\binom Nk t^k(1-t)^{N-k}$ 取期望，即得极限为 $\operatorname{Binomial}(N,p)$ 的第 $k$ 项。$\kappa=0$ 时动力学中只剩相互独立的重置时钟，各位置最终忘掉初态并保持独立 Bernoulli$(p)$，所以直接也得到同一计数律。
+
+</div>
+
+
+## 第二十六章　接触过程的图形表示与自对偶
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+从 $A=\{2\}$ 出发，清空 2 的速率为 1，两个空邻居各以速率 $\lambda$ 点亮。故 $\mathscr L f(A)=2\lambda-1$；$g$ 只有在 $2\to1$ 时由 0 变 1，故 $\mathscr Lg(A)=\lambda$。从 $A=\{1,3\}$ 出发，两点独立清空，点亮 2 的总率为 $2\lambda$，故 $\mathscr L f(A)=2\lambda-2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+从 1 出发，第一支箭头点亮 2，之后只有 1 被清空，末态为 $\{2\}$。从 3 出发，则由第二支箭头点亮 2，后清空 3，末态也为 $\{2\}$。从 $\{1,3\}$ 出发，两支箭头均可到 2，随后清去两端，仍为 $\{2\}$。两个单点初态的交集为空，其演化始终为空，但两个末态的交集含 2。末态有公共元素，只代表存在不同的两条路径，不代表存在公共起点。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+无箭头概率为 $e^{-2\cdot3\cdot(1/2)\log 2}=1/8$；四点各有清空的共同概率为 $(1-1/2)^4=1/16$。独立相乘得 $p_h=1/128$，所以第 10 段末未灭概率至多 $(127/128)^{10}$。不用假设第 1 段末与第 2 段末状态独立：用的是每段钟记录的独立性。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+设平均时间分别为 $u_1,u_2$。一个占用时：下一次有效跳跃速率为 $1+\lambda$，其中概率 $\lambda/(1+\lambda)$ 进入两个占用，否则进入空集。两个占用时：首次有效清空均值为 $1/2$，之后回到一个占用。因此
+$$
+ u_1=(1+\lambda)^{-1}+\frac{\lambda}{1+\lambda}u_2,\qquad
+ u_2=\tfrac12+u_1 .
+$$
+解得 $u_1=1+\lambda/2$，$u_2=3/2+\lambda/2$，均随 $\lambda$ 增大。这里可用已证明的有限平均寿命，故运算不需要在两边相减两个无穷量。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+从 $\{1\}$ 起步，首次把 2 置位的一阶概率是 $at$，两次及以上标记只贡献 $O(t^2)$，故第一个右导数为 $a$。同理由 $\{2\}$ 起步时，1 的占用概率的右导数为 $b$。不相同时二者不是同分布。翻转后速率应改为 $1\to2$ 取 $b$、$2\to1$ 取 $a$，清空率仍为 1。
+
+</div>
+
+## 第二十七章　无限图上的存活与上平稳律
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\lambda D=4/5$，所以 $\mathbb P(\tau>t)\le \min(1,3e^{-t/5})$。只积分后一项即可得到 $\mathbb E\tau\le15$；若还用概率不超过 1，则在 $5\log 3$ 处分段积分，得到更紧的 $5(1+\log 3)$。两种界都不需要知道初态三点的相对位置。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+令 $t=2$，则 $\lambda Dt=3$，故上界为 $3^8/8!=729/4480$。任何真实存在的开放路径，在抹掉清空标记后仍存在。这一放松只扩大事件；先在更大事件上取的概率上界，对原事件仍有效。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+写 $X_y=1_{\{y\in\eta\}}$。固定顶点 $y$ 及其邻点的有效事件率有限，短时展开发生两次及更多相关标记的概率为 $O(t^2)$（可将这些顶点及它们的入箭头钟一并列出）。故平稳时一阶变化率为
+$$
+ 0=-\rho+\lambda\sum_{x\sim y}\mathbb E[(1-X_y)X_x] .
+$$
+每项至多 $\mathbb E(1-X_y)=1-\rho$，共有 $D$ 项，故 $\rho\le\lambda D(1-\rho)$。移项即得所求。不要求相邻占用独立。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+同一钟下，$A_t^A=\bigcup_{x\in A} A_t^{\{x\}}$。若 $A$ 有限，各单点的全灭时间几乎处处都有限，取这有限多个时间的最大值后并集为空。无限个时间的上确界可能为无穷：例如 $\lambda=0$、无限图全占用，各初始点独立等一个速率 1 的清空钟。在任意固定整数 $n$，无点仍占用的概率为 $\lim_{m\to\infty}(1-e^{-n})^m=0$。对整数时刻取可数并，并用空集吸收，即知不存在有限全灭时间。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+两过程共用清空钟，每个有向边共用一只速率 $\lambda_1$ 的箭头钟，给高参数过程再独立加一只速率 $\lambda_2-\lambda_1$ 的箭头钟。每条低参数的允许路径在高参数中仍可走，因此任意相同初态和固定时刻都有低参数占用集合包含于高参数。用双侧钟构造两个 $C_n$、再交所有 $n$，仍保留包含关系。对同一有限坐标递增函数取期望，低参数上平稳律的期望不超过高参数。
+
+</div>
+
+
+## 第二十八章　复制规则没有变，为什么格点维数改变结局
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+未合并的每条线单独以速率 $1/(2d)$ 取每个方向。两线之差朝 $e_j$ 跳可以是第一条朝 $e_j$，或第二条朝 $-e_j$；两者相加得 $1/d$。对任意方向皆如此，故总速率二。对函数 $e^{ik\cdot z}$ 作用生成元，乘子为 $\frac1d\sum_j(e^{ik_j}+e^{-ik_j}-2)=-\psi(k)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+设从 $z$ 出发在零点的累计占据时间为 $O$。首次命中前没有占据，命中后未来占据的条件均值为 $G(0)$，所以 $\mathbb E_zO=\Pr_z(T_z<\infty)G(0)=G(z)$。存在一条给定长度的邻走路径可命中，概率严格正；而第 28.2 节的 $G(0)-G(z)=a(z)>0$ 对 $z\ne0$ 成立，故比值严格小于一。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+条件于祖先集合，所有初祖颜色为一或全为零的概率是 $p^{C_t(A)}+(1-p)^{C_t(A)}$，对其取期望即得。低维任一对祖先最终相遇，有限点对的并集界给 $\Pr(C_t(A)\ne1)\to0$。全为一的概率趋于 $p$，全为零的概率趋于 $1-p$，故同色概率趋于一，但同色到底是哪色仍有随机性。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+均值始终为 $p$。给任意 $\varepsilon>0$，取有限距离 $R$ 使远距离的协方差绝对值小于 $\varepsilon$。箱 $B$ 内至多 $|B|\,(2R+1)^d$ 对点相距不超过 $R$（取任一与坐标盒相容的距离，例如最大范数），各项绝对值不超过 $p(1-p)$；远点对的总贡献在除以 $|B|^2$ 后不超过 $\varepsilon$。箱边长趋无穷时近点对项消失，再令 $\varepsilon\downarrow0$ 得方差趋零。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由上一题可选同一确定的递增箱序列 $B_j$，使两律下平均值的方差均不超过 $2^{-j}/j^2$。切比雪夫不等式与 Borel–Cantelli 引理给出：在 $\mu_p$ 下这些箱均值几乎处处趋于 $p$，在 $\mu_q$ 下几乎处处趋于 $q$。于是“沿该序列趋于 $p$”是前者的满测事件、后者的零测事件，足以证明互相奇异。
+
+</div>
+
+## 第二十九章　平面终会局部同色，为什么等到最后尤其慢
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+在 $z\ge1$，首个跳跃前等候服从率二指数，之后等概率向两边跳，故 $(s+2)h_s(z)=h_s(z-1)+h_s(z+1)$，$h_s(0)=1$。特征方程有一根 $r(s)$ 在 $(0,1)$、另一根为其倒数；有界性排掉大根，再用原点边界及反射对称得 $r(s)^{|z|}$。$r(s)=1-\sqrt s+O(s)$，所以 $1-h_s(z)\sim |z|\sqrt s$（$z\ne0$）。与 $G_s(0)\sim\frac12s^{-1/2}$ 相乘，得 $a(z)=|z|/2$，零点也成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+令 $q_m(k)$ 为从零开始的 $m$ 步位移概率。反射首次命中零之前的路径段，把从 $1$ 到 $j\ge1$ 且中途碰零的路径对应到从 $-1$ 到 $j$ 的全部路径。故避开零而到 $j$ 的概率为 $q_m(j-1)-q_m(j+1)$；求和余下 $q_m(0)+q_m(1)$，恰有一个依奇偶非零，即给定二项式概率。Stirling 公式给该量 $\sim\sqrt{2/(\pi m)}$。连续时间的跳数 $N_t$ 为均值 $2t$ 的泊松变量，且独立于方向；$N_t/(2t)$ 以指数小尾概率落出任意固定相对窗口（可直接用其矩母函数与马尔可夫不等式），所以对离散概率平均仍有 $u_1(t)\sim1/\sqrt{\pi t}$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+邻点有限求和可移入已可积的势核表达式。$\mathcal L$ 作用于常数一为零，而作用于 $\cos(k\cdot z)$ 乘上 $-\psi(k)$，因此作用于 $1-\cos(k\cdot z)$ 得 $+\psi(k)\cos(k\cdot z)$，与分母约去。剩下 $(2\pi)^{-d}\int\cos(k\cdot z)\,dk$，由格点傅里叶正交正是 $\mathbf1\{z=0\}$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+所有时钟同乘 $b$ 等价于用旧规则观察时间 $bt$。一维首项成为 $2p(1-p)/\sqrt{\pi bt}$，所以系数乘 $b^{-1/2}$；二维近似为 $2\pi p(1-p)/\log(bt)$，与旧首项渐近等价，因为 $\log(bt)=\log t+\log b$。这不意味着二维在有限时间完全不受 $b$ 影响。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+积分独立指数时钟的密度得 $\Pr_z(T_z>E_s)=s\int_0^\infty e^{-st}u_z(t)\,dt$，即 $(G_s(0)-G_s(z))/G_s(0)$。一维因此为 $2a(z)\sqrt s$ 的首项，二维为 $2\pi a(z)/\log(1/s)$。一维直接代确定时刻的 $1/s$ 会漏掉因子 $\sqrt\pi$：指数观察时钟具有同阶大小的相对波动，不能用其均值取代后再算幂函数的期望。
+
+</div>

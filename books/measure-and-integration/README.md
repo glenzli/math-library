@@ -122,6 +122,48 @@
 106. [第一百零六章 反射热流的熵耗散、Fisher 信息与谱衰减](106_reflecting_heat_entropy_fisher_spectral_decay.md)
 107. [第一百零七章 加权 Neumann Poincaré、不等式的曲率证书与 Brascamp–Lieb 界](107_weighted_poincare_brascamp_lieb_neumann.md)
 108. [第一百零八章 加权反射扩散的紧预解算子、谱半群与弱解唯一性](108_weighted_reflecting_diffusion_resolvent_spectral.md)
+109. [第一百零九章 加权反射扩散的 Fisher 曲率恒等式与对数 Sobolev 界](109_reflecting_bakry_emery_fisher_log_sobolev.md)
+110. [第一百一十章 曲率对数 Sobolev 界的超收缩与 Herbst 集中](110_curvature_hypercontractivity_herbst_concentration.md)
+111. [第一百一十一章 对数 Sobolev 不等式的有界扰动稳定性与乘积张量化](111_log_sobolev_bounded_perturbation_tensorization.md)
+112. [第一百一十二章 Hopf–Lax 半群、对数 Sobolev 与运输熵不等式](112_hopf_lax_log_sobolev_transport_entropy.md)
+113. [第一百一十三章 运输熵不等式的等价对偶与平方成本张量化](113_transport_entropy_duality_t1_t2_tensorization.md)
+114. [第一百一十四章 维数无关的高斯集合集中与平方运输熵等价](114_dimension_free_gaussian_concentration_transport_equivalence.md)
+115. [第一百一十五章 平方运输熵的线性化、Poincaré 不等式与张量化](115_transport_entropy_linearization_poincare_tensorization.md)
+116. [第一百一十六章 Poincaré 谱隙的指数集中与乘积两级尾界](116_poincare_exponential_and_two_level_concentration.md)
+117. [第一百一十七章 一维加权 Hardy 不等式与 Poincaré 的 Muckenhoupt 判据](117_one_dimensional_weighted_hardy_poincare_muckenhoupt.md)
+118. [第一百一十八章 对数凹概率的风险率、Cheeger 常数与典型尾部的谱隙](118_log_concave_hazard_cheeger_poincare_tail_examples.md)
+119. [第一百一十九章 一维加权对数 Sobolev 不等式的尾部 Hardy 判据](119_weighted_log_sobolev_hardy_tail_criterion.md)
+120. [第一百二十章 拉伸指数密度的加权对数 Sobolev 阈值与尾部集中](120_weighted_log_sobolev_stretched_exponential_threshold.md)
+121. [第一百二十一章 弱 Poincaré 不等式与分位截断 Hardy 判据](121_weak_poincare_truncated_hardy_heavy_tail.md)
+122. [第一百二十二章 弱谱隙的方差衰减及重尾扩散的锐时间尺度](122_weak_poincare_semigroup_variance_decay_sharpness.md)
+123. [第一百二十三章 超 Poincaré 不等式、Nash 准则与热半群的超收缩性](123_super_poincare_nash_ultracontractivity.md)
+124. [第一百二十四章 熵控制的指数型超 Poincaré 与 Gaussian 半群的反例](124_entropy_super_poincare_gaussian_non_ultracontractivity.md)
+125. [第一百二十五章 超 Poincaré 准则的反函数积分与次指数热平滑](125_super_poincare_inverse_integral_ultracontractive_rates.md)
+126. [第一百二十六章 超收缩的热迹界与离散谱：Gaussian Hermite 反例](126_ultracontractive_heat_trace_spectrum_gaussian_hermite.md)
+127. [第一百二十七章 小集合的 Faber–Krahn 谱轮廓、截断与超 Poincaré 判据](127_spectral_profile_faber_krahn_super_poincare_truncation.md)
+128. [第一百二十八章 无限 Bernoulli 噪声、超 Poincaré 与非紧预解谱](128_infinite_bernoulli_noise_super_poincare_noncompact_spectrum.md)
+129. [第一百二十九章 加权 Bernoulli 噪声的紧预解、热迹与精确乘积准则](129_weighted_bernoulli_noise_compactness_heat_product.md)
+130. [第一百三十章 幂速率 Bernoulli 噪声的热迹渐近与谱计数](130_weighted_bernoulli_spectral_count_exponential_tilt.md)
+131. [第一百三十一章 幂速率 Bernoulli 能量的倾斜波动、中心极限定理与大偏差](131_weighted_bernoulli_tilt_cumulants_central_limit.md)
+132. [第一百三十二章 不同部件整数分拆的局部极限定理与谱重数前因子](132_distinct_partitions_spectral_local_limit_prefactor.md)
+133. [第一百三十三章 不同部件分拆的部件数与能量联合中心极限](133_distinct_partitions_joint_energy_count_clt.md)
+134. [第一百三十四章 分拆的二维一致局部极限与固定能量部件数分布](134_distinct_partitions_joint_local_limit_conditional_count.md)
+135. [第一百三十五章 不同部件分拆的双参数倾斜与一致二维局部极限](135_distinct_partitions_two_parameter_tilt_uniform_local_limit.md)
+136. [第一百三十六章 固定部件数的不同整数分拆：内部鞍点前因子与大偏差率](136_distinct_partitions_interior_count_saddle_prefactor.md)
+137. [第一百三十七章 不同部件分拆的极端尾部：固定能量与固定部件数条件下的概率解耦](137_distinct_partitions_extreme_tail_conditioning.md)
+138. [第一百三十八章 不同部件分拆的极值点过程、次大部件与间距分布](138_distinct_partitions_poisson_extreme_order_statistics.md)
+139. [第一百三十九章 不同部件分拆的条件线性统计中心极限：投影掉能量与部件数方向](139_distinct_partitions_conditional_linear_statistics_clt.md)
+140. [第一百四十章 不同部件分拆的极限形状与高度协方差核](140_distinct_partitions_limit_shape_height_covariance.md)
+141. [第一百四十一章 不同部件分拆高度波动的条件块控制与路径紧性](141_distinct_partitions_height_process_tightness.md)
+142. [第一百四十二章 固定大小及部件数分拆的 Gaussian 高度桥与面积约束](142_distinct_partitions_projected_gaussian_height_limit.md)
+143. [第一百四十三章 不同部件分拆的 Gaussian 主体与 Poisson 极值的渐近独立](143_distinct_partitions_joint_bulk_extreme_asymptotic_independence.md)
+144. [第一百四十四章 不同部件分拆极值的统一尾界、矩收敛及主体协方差](144_distinct_partitions_extreme_uniform_tails_moments.md)
+145. [第一百四十五章 不同部件分拆的稀疏观测系综等价与局部格点统计](145_distinct_partitions_sparse_observation_ensemble_equivalence.md)
+146. [第一百四十六章 不同部件分拆主体块的 Gaussian 密度校正与系综差异](146_distinct_partitions_macroscopic_block_gaussian_density.md)
+147. [第一百四十七章 不同部件分拆主体块的相对熵、Rényi 散度与逆向奇异性](147_distinct_partition_block_entropy_renyi_equivalence.md)
+148. [第一百四十八章 不同部件分拆精确约束产生的块互信息与全局信息代价](148_distinct_partition_conditioned_mutual_information.md)
+149. [第一百四十九章 凸函数散度的奇异部分、有限分割与数据处理不等式](149_convex_f_divergence_singular_perspective_partition_processing.md)
+150. [第一百五十章 数据处理等号的统计充分性与相对熵定量恢复](150_data_processing_equality_statistical_recovery_kl_deficit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -226,3 +268,45 @@
 第一百零五章构造反射热核的镜像和余弦谱半群；第一百零六章建立有限熵及正时间 Fisher 耗散、锐平方率与熵领先渐近。
 
 第一百零七章建立加权 Neumann Poincaré 与 Brascamp–Lieb 曲率证书；第一百零八章构造紧预解谱扩散半群及弱概率解唯一性。
+
+第一百零九章由反射 Fisher 曲率精确耗散证明对数 Sobolev；第一百一十章建立超收缩曲线、逆向熵判据和 Herbst 集中。
+
+第一百一十一章建立对数 Sobolev 有界扰动与张量化；第一百一十二章由 Hopf–Lax 和熵对偶证明运输熵不等式。
+
+第一百一十三章建立 T1/T2 的熵对偶、一次次高斯与平方卷积及直接张量化；第一百一十四章建立平方运输熵与维数无关高斯集合集中等价及离散反例。
+
+第一百一十五章建立平方运输熵和对数 Sobolev 的 Poincaré 线性化、方差张量化及推前稳定性；第一百一十六章建立谱隙指数递推、坐标两级集中及双边指数分布锐谱隙反例。
+
+第一百一十七章建立一维加权 Hardy 及 Muckenhoupt 谱隙判据；第一百一十八章建立对数凹风险率、Cheeger 界与拉伸指数、幂尾及 Beta 密度谱隙判别。
+
+第一百一十九章建立一维加权对数 Sobolev 尾部 Hardy 必要充分判据及熵平移估计；第一百二十章确定拉伸指数、幂尾临界权重和 Beta 端点判据，建立内在坐标集中。
+
+第一百二十一章建立弱 Poincaré 分位截断 Hardy 双侧判据与重尾精确阶；第一百二十二章建立实轴对称扩散、弱谱隙方差衰减及谱 Jensen 锐时间尺度。
+
+第一百二十三章建立多项式超 Poincaré、Nash 与超收缩等价；第一百二十四章建立熵控制指数型超 Poincaré 与 Gaussian 半群不具超收缩性的反例。
+
+第一百二十五章建立超 Poincaré 反函数积分及次指数、对数改善热平滑；第一百二十六章建立超收缩热迹谱上界及 Gaussian Hermite 紧预解反例。
+
+第一百二十七章建立小集合 Faber–Krahn 谱轮廓、截断及超 Poincaré 等价与积分平滑；第一百二十八章建立无限 Bernoulli 噪声的对数 Sobolev、超 Poincaré 及非紧预解反例。
+
+第一百二十九章建立加权 Bernoulli 噪声紧性、热迹及热平滑精确乘积判据；第一百三十章建立幂速率热迹渐近与指数倾斜谱计数精确对数渐近。
+
+第一百三十一章建立幂速率倾斜方差精确首项、中心极限与完整大偏差；第一百三十二章证明整数能量一致局部极限及不同部件整数分拆谱重数的精确前因子。
+
+第一百三十三章建立不同部件分拆部件数与能量的联合中心极限及回归方差；第一百三十四章证明二维一致局部极限、固定能量的部件数条件 Gaussian 极限与中心重数前因子。
+
+第一百三十五章建立不同部件分拆双参数倾斜及紧参数一致二维局部极限；第一百三十六章证明内部固定部件数鞍点精确前因子、参数熵严格凹性及全尺度大偏差原理。
+
+第一百三十七章建立不同部件分拆的极端尾部截断局部极限、整数条件全变差解耦及最大部件 Gumbel；第一百三十八章建立极值 Poisson 点过程、顺序统计及独立指数间距。
+
+第一百三十九章建立不同部件分拆精确约束下的线性统计条件中心极限及协方差投影；第一百四十章建立经验测度弱极限、Young 图高度一致极限及有限维协方差核。
+
+第一百四十一章建立不同部件分拆条件块支配、四阶增量及半轴一致积分路径紧性；第一百四十二章建立投影 Gaussian 高度桥完整路径中心极限及面积守恒。
+
+第一百四十三章建立不同部件分拆主体 Gaussian 路径与 Poisson 极值联合独立；第一百四十四章建立可移动阈值极端尾界、Gamma 矩收敛及主体交叉协方差。
+
+第一百四十五章建立不同部件分拆稀疏格点系综等价、移位局部极限及微观图样；第一百四十六章建立主体块微观配置 Gaussian 密度校正、非消失总变差及负相关。
+
+第一百四十七章建立不同部件分拆条件主体块 KL、Rényi 散度及反向奇异性；第一百四十八章建立全条件配置总信息代价、互补格点熵及非互补块有限互信息。
+
+第一百四十九章建立凸函数散度的奇异部分、可数透视支撑线、有限分割恢复及Markov数据处理；第一百五十章建立严格凸散度等号、共同反向核恢复及KL损失的定量证书。

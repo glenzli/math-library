@@ -249,6 +249,36 @@
       "title": "第四十七章　引入剩余时间与归一化热密度，为什么收缩孤子成为新的熵等号"
     },
     {
+      "id": "weighted-bochner-curvature-dimension-and-lichnerowicz",
+      "file": "48_weighted_bochner_curvature_dimension_and_lichnerowicz.md",
+      "title": "第四十八章　加权面积的热算子为什么读出 Hessian 修正的 Ricci 曲率，怎样给出谱隙"
+    },
+    {
+      "id": "weighted-heat-fisher-information-and-log-sobolev",
+      "file": "49_weighted_heat_fisher_information_and_log_sobolev.md",
+      "title": "第四十九章　固定加权曲率下，热流为什么使 Fisher 信息衰减，并推出对数 Sobolev 不等式"
+    },
+    {
+      "id": "weighted-radial-riccati-laplacian-and-bishop-gromov",
+      "file": "50_weighted_radial_riccati_laplacian_and_bishop_gromov.md",
+      "title": "第五十章　带权空间中的距离球为什么像另一个维数的模型增长"
+    },
+    {
+      "id": "weighted-index-form-finite-dimension-and-strict-myers",
+      "file": "51_weighted_index_form_finite_dimension_and_strict_myers.md",
+      "title": "第五十一章　有限有效维正曲率如何迫使空间闭合，又为何光滑权重无法达到虚拟维数的最大直径"
+    },
+    {
+      "id": "weighted-geometry-integer-warped-realization-and-laplacian",
+      "file": "52_weighted_geometry_integer_warped_realization_and_laplacian.md",
+      "title": "第五十二章　有限有效维究竟多出来什么：把光滑权重理解为一个收缩或膨胀的纤维"
+    },
+    {
+      "id": "weighted-reilly-boundary-eigenvalues-and-heintze-karcher",
+      "file": "53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md",
+      "title": "第五十三章　边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

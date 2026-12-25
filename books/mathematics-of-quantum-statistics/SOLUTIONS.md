@@ -1233,3 +1233,382 @@ $$
 每个边缘概率为 $1/3$，(23.4) 的独立型矩生成函数上界是 $(2/3+e^t/3)^3$，适用于 $t\ge0$。例如 $e^t=2$ 时真实矩生成函数为 $11/5$，上界为 $(4/3)^3=64/27>11/5$。由 (23.5) 在 $t=\log2$ 的单次取值，得 $\mathbb P(S_A\ge2)\le2^{-2}\cdot64/27=16/27$。真实概率恰为 $3/15=1/5$；即使使用真实矩生成函数，不优化 $t$ 而仅取同一参数也只给 $11/20$ 的 Markov 上界。因此负关联提供的是可从边缘值构造的统一概率保证，而非真实尾概率的精确公式。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_fermi_block_count_real_roots_and_bernoulli_representation.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 若 $A=\{i\}$ 且 $0<N<n$，则 $l=0,u=1,r=1$。$X$ 本身就是能级 $i$ 的占据指示变量，唯一有效硬币的成功率为
+$$
+  \mathbb P(i\in S)=w_i\,e_{N-1}(w_{-i})/e_N(w),
+$$
+其中 $w_{-i}$ 删去第 $i$ 项。$N=0$ 或 $N=n$ 时它恒为零或一，不需有效硬币。若 $A$ 是全体，则 $l=u=N$、$r=0$，计数恒是 $N$，即使具体哪些能级被占据仍可随机。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** $X=0,1,2$ 的概率分别是 $1/6,4/6,1/6$。均值为一，关于一的平方差只在两端贡献，故方差为 $1/3$。另一边两个有效参数是 $p_\pm=1/2\pm\sqrt3/6$，每个的方差为 $1/4-(\sqrt3/6)^2=1/6$。它们作为计数的独立表示，方差相加也得 $1/3$；这不是给原两占据指示变量直接相加独立方差。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 五个等权位置中恰空一个，空位均匀。空位在块内的概率是 $2/5$，这时 $X=1$；在块外的概率 $3/5$，这时 $X=2$。所以 $P_X(z)=(2z+3z^2)/5=z(2/5+3z/5)$，固定贡献 $l=1$，另有一枚参数 $3/5$ 的有效硬币。其负根 $-2/3$ 也给 $1/(1+2/3)=3/5$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** 所有物理权都同乘 $c$ 时，任一 $N$ 元子集权同乘 $c^N$，归一化即抵消，所以多项式和根都不变。只将 $A$ 的权同乘 $c$ 时，计数 $j$ 的权变为原来的 $c^j$ 倍，新的多项式为 $P_X(cz)/P_X(c)$。若存在两个不同的可行计数且 $c\ne1$，二者的概率比变化，不能约掉；确定计数时则仍无区别。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 实际计数满足 $Y=N-X$，所以 $\operatorname{Cov}(X,Y)=-\operatorname{Var}X<0$。若把各块的有效硬币分别构造后再让两块独立，所得两计数的协方差必为零，也会让它们的和具有正方差。这和固定总数矛盾。标量分布的分解不保证保留联合依赖。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_fermi_block_tilting_and_binomial_concentration.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** $r=2$、$\bar p=1/2$，满均匀的方差为 $2(1/2)(1/2)=1/2$。两参数到均值的平方差和为 $2(\sqrt3/6)^2=1/6$；式 (25.4) 给实际方差 $1/2-1/6=1/3$。真实块计数和同均值的二项模型都取 $0,1,2$，但后者未扣这项。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 按 $X=0,1,2$ 分别乘 $1,2,4$，由原来系数 $1,4,1$ 得 $1,8,4$。总和十三，故概率是 $1/13,8/13,4/13$。于是
+$$
+ \mathbb E_t X=16/13,\qquad
+ \operatorname{Var}_t X=24/13-(16/13)^2=56/169.
+$$
+均值比原来的一大，但没有越出固定总数和块容量给出的范围。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** $e^{\Lambda(\log2)}=P_X(2)=13/6$，回换因子是 $(13/6)\,2^{-2}$。乘新概率 $4/13$ 得原概率 $1/6$。有限 $t$ 下，每枚有效硬币的参数仍严格小于一，故新均值严格小于二。只有 $t\to+\infty$ 的极限才将全部质量压到分布的上端。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** $X$ 到上端 $u=l+r$ 当且仅当 $r$ 枚有效硬币全成功，因此概率为 $\prod_i p_i$，按算术—几何均值至多 $\bar p^r$。当 $q\uparrow1$，第二项 $(1-q)\log[(1-q)/(1-\bar p)]$ 趋零，第一项趋 $\log(1/\bar p)$，所以 (25.6) 右边趋 $\exp[-r\log(1/\bar p)]=\bar p^r$。这是二项矩法在边界的读数，不一定等于实际全满概率。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 目标新成功率为 $4/5$。对数倾斜让成功与失败的概率之比乘 $e^t$；原比是 $(3/5)/(2/5)=3/2$，目标比为四。故 $e^t=8/3$、$t=\log(8/3)$。新方差就是 $(4/5)(1/5)=4/25$；前面的固定一不会贡献方差。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+在 $A$ 区，空占据概率为 $1-p$，满占据概率为 $p$；在 $B$ 区二者互换，所以约化谱相同。$V_A=p(1-p)$，$S_1=h(p)$，$S_2=-\log(p^2+(1-p)^2)$。$p=0$ 或 $1$ 时粒子完全在一侧，方差与两种熵都为零；$p=1/2$ 时方差为 $1/4$，两种熵都为 $\log2$。全局粒子数在三种情形都为一。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+两组填充基张成同一个占据子空间，故
+$P=|u_1\rangle\langle u_1|+|u_2\rangle\langle u_2|$ 不变。压到 $A$ 区得
+$$
+ C_A=\tfrac12|a_1\rangle\langle a_1|+\tfrac34|a_2\rangle\langle a_2|.
+$$
+两条非零谱为 $1/2,3/4$；若另有 $A$ 轨道，谱为零。故 $V_A=1/4+3/16=7/16$，$S_1=\log2+h(3/4)$。尽管新的占据轨道在投影后未分别沿 $a_1,a_2$，谱式保持不变。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$f(v)=-\log(1-2v)$ 在 $0\le v\le1/4$ 严格凸。因此原点处切线 $2v$ 只有 $v=0$ 取等；端点割线 $4(\log2)v$ 仅在两个端点取等。$v=1/4$ 即 $\lambda=1/2$，具有最大分裂；$v=0$ 即确定空或满。由 $f(v)=2v+2v^2+O(v^3)$，$v>0$ 趋零时 $f(v)/v\to2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+两组谱的和皆为 $2$。第一组有两个 $1/4$ 的单项方差，另两项零；第二组的每项方差为 $p(1-p)=1/8$，故总方差也为 $1/2$。第一组熵为 $2\log2$，第二组为 $4h(p)>2\log2$：因为 $p$ 严格在 $0$ 与 $1/2$ 之间，证明 (26.4) 时 $h(p)>4(\log2)p(1-p)$ 的不等号严格。两种谱都可由互相正交的跨界轨道实现。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+写 $P$ 的分块为 $\begin{pmatrix}C_A&D\\D^*&C_B\end{pmatrix}$。$P^2=P$ 的左上块给 $C_A-C_A^2=DD^*$，故 $V_A=\operatorname{tr}(DD^*)=\|D\|_{\rm HS}^2$。$S_1=0$ 当且仅当每个 $\lambda_j$ 为零或一，也即 $C_A^2=C_A$、$V_A=0$、$D=0$。这时占据投影按两个区域分块，无跨界分裂轨道；Slater 态可选成区域 Slater 态的乘积（在固定占据顺序下）。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+零温动量投影乘以 $1_{[-q_F,q_F]}$，其逆 Fourier 核在格点指标差 $i-j$ 上正是 (27.1) 的积分。若 $i=j$，积分给 $q_F/\pi$；若 $i\ne j$，由正负对称区间得到 $\sin(q_F(i-j))/(\pi(i-j))$。$I+(e^{i\theta}-1)C_L$ 的符号就是 $f_\theta(q)=1+(e^{i\theta}-1)1_{[-q_F,q_F]}(q)$。从小到大扫过 $q$，在 $-q_F$ 从 $1$ 跳到 $e^{i\theta}$，在 $q_F$ 又从 $e^{i\theta}$ 回到 $1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$\Theta_2=\{-\pi/2,\pi/2\}$，$\Theta_3=\{-2\pi/3,0,2\pi/3\}$。令 $a=1-x,\ b=x$，三阶的三个因子相乘给
+$$
+ (a+b)(a+b e^{2\pi i/3})(a+b e^{-2\pi i/3})
+   =(a+b)(a^2-ab+b^2)=a^3+b^3 ,
+$$
+其中两非实单位根之和为 $-1$、乘积为 $1$。这也是三阶熵只需要一对非零计数相位的原因，因为 $\chi_L(0)=1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$\beta=1/4$，两个跳点的指数平方相加为 $2\beta^2=1/8$，且其距离为 $2\sin q_F$，合起来贡献 $(2L\sin q_F)^{-1/8}$。取相位 $\pm\pi/2$ 两项相乘，体积相位相消，故
+$$
+ S_2(L)=\frac14\log(2L\sin q_F)
+               -4\log\big[G(5/4)G(3/4)\big]+o(1).
+$$
+这里 $S_2$ 是负对数，并非仅把单个行列式的 $1/8$ 原样当作熵系数。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+减去两条 (27.5)，同阶数的 $c_n$ 与 $\log(2L)$ 抵消，留下
+$$
+ S_n(L;\pi/2)-S_n(L;\pi/6)\ \longrightarrow\
+       \frac{1+n^{-1}}6\log\frac{1}{1/2}
+       =\frac{1+n^{-1}}6\log2 .
+$$
+$q_F=0$ 时占据集的测度为零，$C_L=0$，熵精确为零；两个跳点并为同一点，已不满足固定分离的 Fisher–Hartwig 渐近条件，所以不能把 $\log\sin q_F$ 在公式中直接取零参数极限。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+固定非端点的 $q_F$，第九章给 $\operatorname{Var}N_L=\pi^{-2}\log L+O(1)$；(27.5) 给 $S_2(L)=\tfrac14\log L+O(1)$。于是比值趋于 $\pi^2/4\approx2.467$，确在 $2$ 与 $4\log2\approx2.773$ 之间。方差界说明两者有相同的对数尺度，精确的系数比仍需要计数行列式的更细渐近。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章](28_fermion_quasifree_relative_entropy_with_noncommuting_symbols.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+在 $Q$ 的本征基中 $X$ 的本征值为 $x_i=p_i/(1-p_i)$。迹是在所有占据图样 $S$ 上为 $\prod_{i\in S} x_i$ 求和，因此
+$$
+ \operatorname{Tr}\Gamma_-(X)=\prod_i(1+x_i)=\det(I+X).
+$$
+其中 $S=\varnothing$ 项为 $1$，不能漏掉。若再乘 $z^N$，同样的图样多一个 $z^{|S|}$，所以
+$$
+ \operatorname{Tr}(\rho_Q z^N)=\det(I-Q)\det(I+zX)
+                             =\det(I+(z-1)Q).
+$$
+它在改变 $Q$ 的本征轨道而不改变本征值时不变，无法由此恢复哪个方向上有较大的占据概率。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+原第一轨道在参考态的占据为 $p=1/5$，在旋转态为 $p\cos^2\theta+q\sin^2\theta=(p+q)/2=2/5$。由于 $g(q)=\log(3/2)$、$g(p)=\log(1/4)$，(28.5) 给出
+$$
+ D(\rho_Q\Vert\rho_R)=\frac15\log 6.
+$$
+在二维旋转中，$w_{12}=w_{21}$，且两态本征值列表相同。交换两态只对调两个非对角的伯努利相对熵项，故同样等于 $\tfrac15\log6$。这不是一般相对熵有对称性的证据。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+只有中间轨道的占据会变，边界判据允许去掉其余两个确定性因子。于是
+$$
+ d(3/5\Vert 2/5)=\frac35\log(3/2)+\frac25\log(2/3)
+                =\frac15\log(3/2).
+$$
+旋转后第一轨道占据为 $(3/5)\sin^2\theta>0$，但参考态在该轨道必空。旋转态在参考支撑之外有正概率，故相对熵为 $+\infty$。不管这个正占据数有多小，结论都一样。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+相加后两个自熵项 $\Phi(Q)-\Phi(R)$ 与 $\Phi(R)-\Phi(Q)$ 正好抵消，留下
+$$
+ \operatorname{tr}\big((Q-R)[g(Q)-g(R)]\big).
+$$
+这是两向之和的式子，不能推出单向相等。边界例中，全占据态对半占据态的相对熵为 $d(1\Vert1/2)=\log2$；反方向的分子态给空轨道正概率，分母态却只允许满轨道，故为 $+\infty$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+(28.2) 表明 $\log\rho_Q$ 是常数加二次量，两态的这部分期望完全相同。于是
+$$
+ D(\sigma\Vert\rho_Q)
+ =-S(\sigma)-\operatorname{Tr}(\rho_Q\log\rho_Q)
+ =S(\rho_Q)-S(\sigma).
+$$
+对一般密度矩阵，此处的非负性和取等也能从本征基核对：若两本征值表为 $s_i,r_j$，以本征基的平方重叠 $w_{ij}$ 加权，$D$ 是两个经典联合权表 $\{s_iw_{ij}\}$ 和 $\{r_jw_{ij}\}$ 的相对熵。二者均归一化；经典相对熵非负，取等时 $w_{ij}>0$ 的位置均有 $s_i=r_j$。和 (28.4) 后同样的本征子空间论证表明 $\sigma=\rho_Q$。所以给定二点矩时，$\rho_Q$ 是唯一最大熵态，不须额外要求候选态守粒子数。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章](29_fermion_symbol_hessian_and_mutual_information_bounds.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$g(3/4)-g(1/4)=2\log3$，占据自变量的间隔为 $1/2$，所以非对角差商是 $4\log3$。$Dg_M[X]=(4\log3)X$。两个非对角平方模都是 $1$，得到 $D^2\Phi_M[X,X]=8\log3$。相对熵是去掉零次和一次项的余项，故
+$$
+ D(\rho_{M+tX}\Vert\rho_M)=(4\log3)t^2+O(t^4).
+$$
+也可只写 $o(t^2)$；四阶余项来自共轭 $\operatorname{diag}(1,-1)$ 所给的偶对称。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+在任意 $r\in(0,1)$，$d(r+t\Vert r)/t^2\to \varphi''(r)/2=1/[2r(1-r)]$。先取 $r=1/2$，足够小的正 $t$ 保持给定谱界，极限为 $2$；增大下界常数就会被这组例子否定。再取 $r=\delta$，正 $t$ 小到使 $r+t<1-\delta$，极限为 $1/[2\delta(1-\delta)]$；任何更小常数都不是统一上界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+两本征值恰为 $1/2\pm|c|$。令 $h=-\varphi$，$h(1/2+x)=h(1/2-x)$，所以
+$$
+ I(A:B)=2\log2-2h(1/2+|c|)
+       =4|c|^2+\frac83|c|^4+O(|c|^6).
+$$
+这里 $h''(1/2)=-4$、$h^{(4)}(1/2)=-32$，而奇次导数为零。由于 $\|C\|_{\mathrm F}^2=|c|^2$，比值在 $c\to0$ 时趋于 $4$，不能提高普遍下界的常数。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+记 $T=T_A\oplus T_B$。在 $\Phi(Q)-\Phi(T)-\operatorname{tr}((Q-T)g(T))$ 中加减 $\Phi(Q_0)$。$g(T)$ 分块对角，$\operatorname{tr}((Q-Q_0)g(T))=0$，故所得是 $\Phi(Q)-\Phi(Q_0)$，加上等于各块相对熵之和的 $\Phi(Q_0)-\Phi(T)-\operatorname{tr}((Q_0-T)g(T))$。第一项是互信息，所以所求恒等式成立。后两个相对熵非负，且分别只有 $T_A=P$、$T_B=R$ 才为零；最近的积态是唯一的一对真实边缘的积。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+全矩阵有本征值 $s/2,3s/2$，于是 $I=2h(s)-h(s/2)-h(3s/2)$。对固定 $a>0$，
+$$
+ h(as)=-as\log s-as\log a+as+O(s^2)
+ \qquad(s\downarrow0).
+$$
+权重 $1/2+3/2=2$ 使 $\log s$ 项及线性常数项相消，留下
+$$
+ I=s\left(\tfrac12\log\tfrac12+\tfrac32\log\tfrac32\right)+O(s^2).
+$$
+括号内系数严格正，由 $a\mapsto a\log a$ 的严格凸性，或直接计算。除以 $s^2/4$ 可知比值趋于无穷。这族例子趋近谱端点，余项控制的常数不能从固定内部谱间隔的情形直接继承。
+
+</div>
+
+## 第三十章
+
+[返回第三十章](30_two_dimensional_bose_box_logarithmic_capacity.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+记 $\rho(z)=-(\pi/a)\log(1-z)$，它在 $0<z<1$ 严格递增。唯一解 $\rho(z_*)=\rho$ 是 $z_*=1-e^{-a\rho/\pi}$。任取 $0<z_-<z_*<z_+<1$，由 (30.3) 在两个固定逸度的极限，充分大 $L$ 时它们的平均粒子数分别小于、大于 $N_L$。有限盒的总平均也关于 $z$ 严格递增，故 $z_L$ 被夹在其间。令 $z_\pm\to z_*$，知 $z_L\to z_*$，基态均值 $z_L/(1-z_L)\to e^{a\rho/\pi}-1$。这是一个有限常数，不按面积增长。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+对 $r=|n|^2>0$，$e^{-hr}/r=\int_h^\infty e^{-tr}\,dt$。右端非负，交换求和、积分就得所求恒等式。对 $0<h<1$，
+$$
+ \int_h^\infty(\Theta(t)-1)dt
+ =\pi\log(1/h)+\int_h^1(\Theta(t)-1-\pi/t)dt+\int_1^\infty(\Theta(t)-1)dt.
+$$
+第一个剩余积分在零端可积，由 (30.4) 它的被积函数趋于 $-1$；后一积分指数收敛。在每一项上令 $h=0$ 后的和是 $\sum_{n\ne0}|n|^{-2}$，发散，不能直接得到有限结果。对数正是这串发散随低能截断位置移动的量级。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+热和分解为 $\Theta_\alpha(t)=\sum_{n_1}e^{-t n_1^2}\sum_{n_2}e^{-\alpha t n_2^2}$。分别用一维 Gaussian 的 Poisson 求和，每个一维和的首项分别是 $\sqrt{\pi/t}$、$\sqrt{\pi/(\alpha t)}$，误差的相对量级在 $t\downarrow0$ 指数小。故 $\Theta_\alpha(t)=\pi/(t\sqrt\alpha)+O(t^{-1}e^{-c/t})$，其中 $c>0$ 只依赖 $\alpha$。沿用定理 30.1 的拆法，$e^{-z}/z$ 一项积分出 $(\pi/\sqrt\alpha)\log(1/h)$，连续的 $R$ 项只给有界贡献。$\sqrt\alpha$ 是把格点 $(n_1,n_2)$ 拉到 $(n_1,\sqrt\alpha\,n_2)$ 后的基本格子面积；其倒数正是主项乘上的密度因子。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+对每个模式，$\mathbb E N_n=\sum_{j=1}^N\mathbb P(N_n\ge j)$。将 (30.7) 代入并对模式求和，左边为 $N$，乘 $Z_N$ 得递推。以 $Z_0=1$ 为起点，
+$$
+ Z_1=\Theta(h),\quad
+ 2Z_2=\Theta(h)Z_1+\Theta(2h),\quad
+ \mathbb E_2 N_0=\frac{Z_1+1}{Z_2}
+ =\frac{2[\Theta(h)+1]}{\Theta(h)^2+\Theta(2h)} .
+$$
+这里 $\Theta(h)$ 已包括零模式，不需再加一次基态；只有去掉基态的容量才用 $\Theta-1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+在 $a_L=c\log L$ 时 $h=a_L/L^2\to0$，故
+$$
+ \frac{M(h)}{L^2}
+ =\frac{\pi[2\log L-\log(c\log L)]+C_{\square}+o(1)}{c\log L}
+ \longrightarrow \frac{2\pi}{c}.
+$$
+现在容量和 $N_L/L^2\to\rho$ 是同一量级，就可比较 $2\pi/c$ 与 $\rho$。这个计算只给容量尺度，不单独证明某个温标下的全分布。第 30.3 节保持 $a$ 固定，其 $M(h)/L^2$ 反而按 $\log L$ 发散；让 $a_L$ 随 $L$ 增长是在同步降温，不能沿用固定温度的极限结论。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章](31_two_dimensional_bose_mesoscopic_condensate_window.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+因 $E_n$ 为均值一的指数变量，对 $j\ge0$，
+$$
+ \mathbb P\!\left(\left\lfloor E_n/(hr_n)\right\rfloor\ge j\right)
+ =\mathbb P(E_n\ge h r_n j)=e^{-h r_n j},
+$$
+得到所需几何分布。比较未居中的量，$0\le E_n/r_n-hG_{n,h}<h$；均值也相差至多 $h$，故居中差的绝对值不超过 $2h$，每个固定模式在 $L^2$ 收敛。全格点有无穷多项，$2h$ 的常数上界不能求和；远端须改用独立项方差可和性，正如定理 31.1 的截断步骤。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$r_n=1$ 的格点是 $(\pm1,0),(0,\pm1)$ 四个。每个居中指数项方差为一、第三累积量为二，所以它们分别贡献 $4$ 和 $8$，均不随盒子放大而消失。四者的和是四个独立平均为一的指数和减去 $4$，矩母函数为 $e^{-4t}(1-t)^{-4}$（$t<1$）。支持下边界为 $-4$，但等于下边界的概率为零；允许该边界任意接近的是四个指数同时接近零的事件。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+累积量是对数矩母函数在 $0$ 的导数。由 (31.4)，
+$$
+ \kappa_j(Y)=(j-1)!\sum_{n\ne0}r_n^{-j},\qquad j\ge2 .
+$$
+删掉一组模式，就直接减去对应的 $(j-1)!\sum r_n^{-j}$，因为独立和的对数矩母函数相加。在二维 $j\ge2$ 已使 $\sum|n|^{-2j}$ 可和，无需再除 $\log(1/h)$；而未居中的首阶占据的近似是 $1/(hr_n)$，相应级数只有一次方，恰好出现对数阈值。由此也可见最低模式对高阶累积量影响尤其强。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+当 $x\ge0$ 时，事件 $\theta-Y\le x$ 且 $Y\le\theta$ 等价于 $\theta-x\le Y\le\theta$。由于没有端点原子，所求分布函数是
+$$
+ 1-\frac{F_Y(\theta-x)}{F_Y(\theta)} .
+$$
+在 $x<0$ 时为零；在 $x=0$ 也为零，且从右连续，不存在原点原子。固定 $\theta$ 时分母正，条件下 $Y<\theta$ 几乎处处成立，所以极限的非负变量严格为正几乎处处。定理 31.2 的指数尾使它有有限的严格正均值。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+令 $\theta_h=h(N_h-M(h))$。由 $Y_h$ 紧性且 $\theta_h\to+\infty$，有 $\mathbb P(Y_h\le\theta_h)\to1$。原分布与按该事件条件化后的分布，对任何有界测试函数的期望差都趋零；而 (31.2) 给 $h[N_0-(N_h-M(h))]$ 恰等于 $-Y_h$ 的该条件分布。于是极限为 $-Y$，居中误差为 $O_{\mathbb P}(h^{-1})$。若 $N_h/M(h)\to\lambda>1$，则 $hN_h\sim\lambda\pi\log(1/h)\to\infty$，误差除以 $N_h$ 趋零，故
+$$
+ N_0/N_h\longrightarrow 1-\lambda^{-1}\quad\text{（依概率）}.
+$$
+但此时面密度 $N_h/L^2$ 按 $\log L$ 增长，违反第 30 章「固定有限面密度」的前提。
+
+</div>

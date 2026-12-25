@@ -1317,3 +1317,186 @@ $$
 给出 $B=(p_0-\varepsilon q_0)/\sqrt{\omega_0}$。与第三节相比，$A=X_0$ 不变，$B=Y_0-\varepsilon q_0/\sqrt{\omega_0}$，相差一阶慢变修正。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_nonlinear_action_period_and_parameter_derivatives.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $\int_0^1\sqrt{1-u^2}\,du$ 是单位圆的四分之一面积，即 $\pi/4$。代入 $C_1=(4/\pi)(\pi/4)=1$ 得 $I=E/\sqrt\lambda$，而 $I_E=1/\sqrt\lambda$，所以 $T=2\pi/\sqrt\lambda$，与频率 $\sqrt\lambda$ 一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** $m=2$ 给 $I\propto E^{3/4}\lambda^{-1/4}$，$T\propto E^{-1/4}\lambda^{-1/4}$。固定 $\lambda$，把 $E$ 加倍，作用量乘 $2^{3/4}$、周期乘 $2^{-1/4}$；固定 $E$ 把 $\lambda$ 加倍，二者都乘 $2^{-1/4}$。四次阱在同一形状下振幅越大，周期反而越短。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 由 $\dot q=p$、$\dot p=-\partial_qV$ 与齐次性，
+$$
+ (qp)'=p^2-q\partial_qV=2E-2(m+1)V .
+$$
+轨道闭合使左端在一周期的时间平均为零，所以 $\langle V\rangle=E/(m+1)$。又 $\partial_\lambda V=V/\lambda$、$I_E=[(m+1)/(2m)]I/E$；相乘取负得 $I_\lambda=-I/(2m\lambda)$，正是 (24.4) 在固定能量时的偏导。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 在零点的冻结运动是 $q(t)=\sqrt{2E}\cos(t+\phi)$，此时 $I=E$。由 (24.3)，
+$$
+ \left.\frac{dE}{d\lambda}\right|_{I,\,0+}
+   =\langle q^4\rangle=4E^2\cdot\frac38=\frac32 I^2 .
+$$
+只需取右边的参数邻域；两转向点在 $\lambda=0$ 处都非退化，所以冻结积分和定作用量曲线的右侧导数存在。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 写 $x=q/\lambda$，两转向点变为 $W(x)=E$ 的一对固定点，且 $dq=\lambda dx$。在 (24.1) 的两式中，除这个 $\lambda$ 之外其余项都不变。所以 $I_\lambda=I/\lambda$、$T=\lambda T(E,1)$。由 (24.2)，冻结平均为 $-2\pi I/(\lambda T)$。这表达了一个周期内位置变化的时间权重，不能只对允许的位置区间做等权平均。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_adiabatic_invariance_in_slowly_varying_single_wells.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 冻结流保持 $H_\lambda(z)$ 并保持 $\lambda$，所以 $\{C(H_\lambda(z),\lambda),H_\lambda\}=0$。添加项不改 $\{U,H_\lambda\}=h$。$C$ 和其固定 $z$ 的偏导，在相同的紧区域上都有界，故新修正的时间导数仍由 $\ddot\lambda$ 和 $\dot\lambda^2$ 两个二阶小因子控制，结论不变。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 固定起点正能量，$m=2$ 的能量倍率为 $2^{1/3}(1+O(\varepsilon))$。幅度由 $A=(4E/\lambda)^{1/4}$ 得倍率 $2^{-1/6}(1+O(\varepsilon))$；冻结角频率为 $2\pi/T=E/[(3/4)I]$，而 $I/I(0)=1+O(\varepsilon)$，故频率倍率是 $2^{1/3}(1+O(\varepsilon))$。势阱更硬时，能量可以上升而幅度同时变小。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 因 $\dot\lambda=0$ 在两端成立，此时 $I=J$。但 $|J(S/\varepsilon)-J(0)|\le (S/\varepsilon)\sup|\dot J|=O(\varepsilon)$，并未再多得到一阶。仅知道 $|\dot J|\le C\varepsilon^2$ 不够，因为函数 $\varepsilon^2t$ 本身就能在长度 $S/\varepsilon$ 的区间上累积到 $S\varepsilon$。若要更细的实际端点估计，需要额外的抵消论证。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** $\partial_\lambda V=q^4\le V/\lambda_-$，所以 $|\dot E|\le|\dot\lambda|E/\lambda_-$。对固定 $E(0)>0$ 应用两个方向的指数界，得到
+$$
+ E(0)e^{-M/\lambda_-}\le E(t)\le E(0)e^{M/\lambda_-},
+ \qquad M=\int_0^S|\Lambda'(s)|\,ds.
+$$
+而 $V\ge q^2/2$，故 $|q|,|p|$ 均由上界控制。这既补足了定理的环带假设，也保证解在所需有限区间内可延拓。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 写 $\alpha=(m+1)/(2m)$。由 (24.4) 和 $\dot E=(\dot\lambda/\lambda)V$，
+$$
+ \frac{d}{dt}\log I
+ =\frac{\dot\lambda}{\lambda}\left(\alpha\frac VE-\frac1{2m}\right)
+ =-\frac{\dot\lambda}{4m\lambda E}\,\dot W,
+ \qquad W=qp .
+$$
+最后一步使用 $\dot W=2E-2(m+1)V$；这条恒等式对实际慢变轨道也逐点成立。于是修正量的导数只剩 $W$ 乘以 $\dot\lambda/(4m\lambda E)$ 的导数；$W$ 有界，且该系数的导数含 $\ddot\lambda$ 或 $\dot\lambda(\dot\lambda,\dot E)$，在紧正环带上一致为 $O(\varepsilon^2)$。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_two_level_avoided_crossing_and_weber_scattering.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+左端瞬时最低能态趋于 $e_1$，右端瞬时最低能态趋于 $e_2$。$g=0$ 时矩阵始终对角，所以从左端 $e_1$ 出发，右端仍是 $e_1$（至多差相位）。固定 $g>0$ 且 $\varepsilon\downarrow0$，由定理 26.1，固定基保持概率趋零，末态主要为 $e_2$，即跟随最低能支。以能隙 $\Delta=2g$ 与裸能级差斜率 $v=2a$ 表示保持概率，是 $\exp[-\pi\Delta^2/(2\varepsilon v)]$。它不是右端最低能态的概率，后者在理想无限扫频中为其补数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+由 $f'=-i\tau f-i\lambda h$ 微分，
+$f''=-if-i\tau f'-i\lambda h'$。用 $h'=-i\lambda f+i\tau h$，交叉项 $-\tau\lambda h$ 与 $+\lambda\tau h$ 抵消，留下 $f''=-(\tau^2+\lambda^2+i)f$。$z'=e^{i\pi/4}\sqrt2$、$(z')^2=2i$，故 Weber 系数为 $1/2-i\lambda^2/2-z^2/4$，即 $\nu=-i\delta$。先对 $h'=-i\lambda f+i\tau h$ 微分则出现 $+ih$，其余计算同样消掉交叉项，最后得到 $h''+(\tau^2+\lambda^2-i)h=0$。虚常数来自时间依赖的对角项，不是额外吸收。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+右端归一化解有 $f=e^{-i(\tau^2/2+\delta\log(\sqrt2\tau))}(1+O(\tau^{-2}))$。只乘 $e^{i\tau^2/2}$ 后，前因子为 $e^{-i\delta\log(\sqrt2\tau)}$。当 $\delta>0$，沿 $\tau_n=e^{2\pi n/\delta}/\sqrt2$ 取极限为 $1$，沿 $\widetilde\tau_n=e^{(2\pi n+\pi)/\delta}/\sqrt2$ 则为 $-1$。因此虽然模可以收敛为一，复系数本身并不收敛；需要 (26.3) 的对数部分。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+由题给恒等式和 $\Gamma(-i\delta)=\overline{\Gamma(i\delta)}$，
+$$
+ |\beta|^2=\frac{4\pi}{\lambda^2}e^{-\pi\delta}
+            \frac{\delta\sinh(\pi\delta)}{\pi}
+          =2e^{-\pi\delta}\sinh(\pi\delta)=1-e^{-2\pi\delta},
+$$
+其中 $\lambda^2=2\delta$。再用 $1/\Gamma(i\delta)=i\delta+O(\delta^2)$，得 $\beta/\lambda\to-i\sqrt\pi\,e^{-i\pi/4}=\sqrt\pi\,e^{-3i\pi/4}$。这个相位是第 26.3 式的当前约定下的值；变动定相不会改变 $|\beta|^2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+将 (26.2) 两式取共轭，令 $\widetilde f=-\bar h,\ \widetilde h=\bar f$，逐式得到 $i\widetilde f'=\tau\widetilde f+\lambda\widetilde h$、$i\widetilde h'=\lambda\widetilde f-\tau\widetilde h$。两列内积为 $-\bar f\bar h+\bar h\bar f=0$，范数相同；行列式为 $|f|^2+|h|^2$，归一化后为一。以两列组成基本解 $F$，若右端去相位极限为 $I$，则左端去相位极限就是 $S_\lambda^{-1}$，其第二列由第一列的上述共轭变换唯一给定。取伴随便能还原完整的 $SU(2)$ 矩阵。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章](27_coherent_double_pass_phase_and_finite_window_bounds.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+由初值问题唯一性，$U_-(R,-R)=XU_+(R,-R)X$。又 $P_-=X P_+X$，代入 (27.3) 后中间的 $X^2=I$ 抵消，得到 $S_-(R)=XS_+(R)X$。理想情况下
+$$
+ S_-=\begin{pmatrix}\bar\alpha&\beta\\-\bar\beta&\alpha\end{pmatrix},\quad
+ S_+^{-1}=\begin{pmatrix}\bar\alpha&\bar\beta\\-\beta&\alpha\end{pmatrix}.
+$$
+两者相等当且仅当 $\beta=\bar\beta$，也就是在本相位约定中 $\beta$ 是实数（包括 $\beta=0$）。这不是一般的反扫恒等式。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+令中段矩阵 $G=P_-(-R)D(\varphi)P_+(R)^*$，实验室基的总矩阵是 $U_-(R,-R)\,G\,U_+(R,-R)$。从左乘 $P_-(R)^*$、从右乘 $P_+(-R)$，得到
+$$
+ P_-(R)^* U_- P_-(-R)\,D(\varphi)\,P_+(R)^*U_+P_+(-R)
+ =S_-(R)D(\varphi)S_+(R).
+$$
+外端因子都是对角单位模：对确定的固定基入射态，它只乘一个整体相位；对某一个固定基出射投影，也只乘一个相位。两者都不改该振幅的模方，所以无需读出外端的相位。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+写 $\sin^2(\varphi/2+\arg\beta)=[1-\operatorname{Re}(e^{i\varphi+2i\arg\beta})]/2$。高斯特征函数给 $\mathbb E e^{i\varphi}=e^{i\varphi_0-\sigma^2/2}$；按 $2\pi$ 周期取模也不改变这个特征值。因而
+$$
+ \mathbb E P_{1\to2}
+ =2p(1-p)\left[1-e^{-\sigma^2/2}\cos(\varphi_0+2\arg\beta)\right].
+$$
+$\sigma=0$ 恢复完全相干的条纹；$\sigma\to\infty$ 则只剩 $2p(1-p)$，相位起伏的条纹幅度按 $e^{-\sigma^2/2}$ 减小。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+对单窗，(27.5) 给未经去相位的演化误差至多 $\epsilon_\pm$，去相位用的因子幺正性不改范数。再加上两窗各自的截断误差 $C_\lambda/R$，以及中段误差 $\epsilon_D$。逐个替换乘积的三个因子，因其余幺正因子范数为一，得总振幅误差不超过 $2C_\lambda/R+\epsilon_++\epsilon_-+\epsilon_D$。将模方差写成模的差乘模的和，后一项不超过二，所以概率误差至多
+$$
+ 4C_\lambda/R+2(\epsilon_++\epsilon_-+\epsilon_D),
+$$
+也可与概率的显然上界 $1$ 取较小者。这里 $\epsilon_\pm$ 是矩阵范数的积分而非任意一点的系数误差。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$4p(1-p)\le1$ 当且仅当 $p=1/2$ 取等；正耦合下对应 $\lambda=\sqrt{\log 2/\pi}$。还必须使 $\sin^2(\varphi/2+\arg\beta)=1$，即 $\varphi=\pi-2\arg\beta$ 模 $2\pi$。这两项可以独立调节，因而理想双通过的确能完全翻转。相位完全随机时只能比较 $2p(1-p)$；最大值仍在 $p=1/2$，但只剩 $1/2$，不能由两次概率独立相乘来替代相干的完全翻转。
+
+</div>

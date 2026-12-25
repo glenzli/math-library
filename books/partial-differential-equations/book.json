@@ -309,6 +309,16 @@
       "title": "第五十九章　一维 Bratu 方程的精确折叠与线性化符号"
     },
     {
+      "id": "exponential-dirichlet-minimal-branch-and-stability",
+      "file": "60_exponential_dirichlet_minimal_branch_and_stability.md",
+      "title": "第六十章　同一个参数有多个正解时，最小解支为何首先能验证稳定"
+    },
+    {
+      "id": "singular-exponential-solution-hardy-dimension-and-extremality",
+      "file": "61_singular_exponential_solution_hardy_dimension_and_extremality.md",
+      "title": "第六十一章　单位球里的极限解为什么能在一点发散"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

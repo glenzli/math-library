@@ -244,6 +244,16 @@
       "title": "第四十六章　切片距离为何自然生成正定核，又怎样把无穷多个投影方向化成有限个角区间"
     },
     {
+      "id": "sample-coverage-and-exact-component-recovery",
+      "file": "47_sample_coverage_and_exact_component_recovery.md",
+      "title": "第四十七章　只看见有限样本，什么时候能找回分开的连通部分"
+    },
+    {
+      "id": "density-merge-heights-and-weighted-sample-graphs",
+      "file": "48_density_merge_heights_and_weighted_sample_graphs.md",
+      "title": "第四十八章　不只问点连不连，还要问它们在多高的密度处连上"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

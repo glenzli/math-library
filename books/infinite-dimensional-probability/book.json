@@ -144,6 +144,64 @@
       "title": "第二十六章　紧相对协方差扰动的等价门槛与重整化密度"
     },
     {
+      "id": "gaussian-quadratic-transport-and-covariance-geometry",
+      "file": "27_gaussian_quadratic_transport_and_covariance_geometry.md",
+      "title": "第二十七章　两个高斯云团相差多远，配对时为什么不能各坐标随便对"
+    },
+    {
+      "id": "hilbert-gaussian-transport-and-singularity",
+      "file": "28_hilbert_gaussian_transport_and_singularity.md",
+      "title": "第二十八章　平均只搬一点点，为什么两份无限维高斯律仍会完全奇异"
+    },
+    {
+      "id": "hilbert-wiener-trace-threshold-and-cylindrical-noise",
+      "file": "29_hilbert_wiener_trace_threshold_and_cylindrical_noise.md",
+      "title": "第二十九章　每个坐标都可以有布朗运动，合起来还是 Hilbert 向量吗"
+    },
+    {
+      "id": "heat-stochastic-convolution-dimension-and-sobolev-paths",
+      "file": "30_heat_stochastic_convolution_dimension_and_sobolev_paths.md",
+      "title": "第三十章　热扩散把柱状噪声抹平以后，哪些空间终于装得下它"
+    },
+    {
+      "id": "haar-schauder-brownian-construction-and-midpoints",
+      "file": "31_haar_schauder_brownian_construction_and_midpoints.md",
+      "title": "第三十一章　只掷独立高斯数，怎样逐层长出一条布朗路径"
+    },
+    {
+      "id": "brownian-bridge-interpolation-error-and-gumbel-limit",
+      "file": "32_brownian_bridge_interpolation_error_and_gumbel_limit.md",
+      "title": "第三十二章　布朗曲线离采样折线有多远，误差为何多出一个对数"
+    },
+    {
+      "id": "wiener-chaos-product-and-contraction-moments",
+      "file": "33_wiener_chaos_product_and_contraction_moments.md"
+    },
+    {
+      "id": "fourth-moment-theorem-and-gaussian-stein-bound",
+      "file": "34_fourth_moment_theorem_and_gaussian_stein_bound.md"
+    },
+    {
+      "id": "dyadic-lognormal-cascade-martingales-and-critical-collapse",
+      "file": "35_dyadic_lognormal_cascade_martingales_and_critical_collapse.md",
+      "title": "第三十五章　每一层平均都保质量，为什么随机细分还是会归零"
+    },
+    {
+      "id": "cascade-mass-biased-paths-and-local-dimensions",
+      "file": "36_cascade_mass_biased_paths_and_local_dimensions.md",
+      "title": "第三十六章　按随机质量捡一个点：局部维数与二点能量为何不同"
+    },
+    {
+      "id": "gaussian-polynomial-spectrum-small-ball-constants",
+      "file": "37_gaussian_polynomial_spectrum_small_ball_constants.md",
+      "title": "第三十七章　协方差谱按幂次衰减，整个高斯向量靠近原点的代价有多大"
+    },
+    {
+      "id": "gaussian-stretched-exponential-spectra-and-log-small-balls",
+      "file": "38_gaussian_stretched_exponential_spectra_and_log_small_balls.md",
+      "title": "第三十八章　当谱衰减非常快，小球概率为什么改成对数的幂"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -164,6 +164,16 @@
       "file": "30_box_tdi_polymatroids_and_greedy_dual_lifting.md"
     },
     {
+      "id": "tree-wasserstein-distance-and-edge-mass-balance",
+      "file": "31_tree_wasserstein_distance_and_edge_mass_balance.md",
+      "title": "第三十一章　树上的运输不用猜每一对点，只要核对每条边的净流量"
+    },
+    {
+      "id": "tree-wasserstein-barycenters-and-median-compatibility",
+      "file": "32_tree_wasserstein_barycenters_and_median_compatibility.md",
+      "title": "第三十二章　把几份树上的分布合成一份，为什么不能逐边取中位数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

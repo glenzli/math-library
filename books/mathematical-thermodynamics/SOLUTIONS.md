@@ -1281,3 +1281,662 @@ $$
 它只依赖给定的 Young 角；局部附着与全局偏好在不同的液滴尺寸上发生，在此模型中不会被同时翻倍的线能合并成同一个阈值。
 
 </div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_gravity_meniscus_and_young_contact_height.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 两次对 $\varepsilon$ 求导，在零处得到
+$$
+ \frac{1}{\sigma}\left.\frac{d^2}{d\varepsilon^2}
+       {\cal E}[h+\varepsilon v]\right|_{\varepsilon=0}
+   =\int_0^\infty\left[
+        \frac{(v')^2}{(1+h'^2)^{3/2}}+\frac{v^2}{\ell^2}\right]dx.
+$$
+根号项对斜率的二阶导数是 $(1+h'^2)^{-3/2}$；重力项的二阶导数给出 $\ell^{-2}$。墙能对 $h(0)$ 是线性的，因此即使 $v(0)$ 不为零，它对二阶也没有贡献。只要 $v$ 不是零函数，含 $v^2$ 的项就严格为正。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 第一面墙 $k=1/2$，$h(0)=\ell\sqrt{2-\sqrt3}$、$h'(0)=-1/\sqrt3$。第二面墙 $k=-1/2$，$h(0)=-\ell\sqrt{2-\sqrt3}$、$h'(0)=1/\sqrt3$。方程在 $(h,p)\mapsto(-h,-p)$ 下保持，墙面数据和无穷远条件也一并变换。由定理 25.1 的唯一性，第二条曲线是第一条关于水平参考面的镜像。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 对 $\theta\in(0,\pi)$，$\sin\theta=\sqrt{1-k^2}$。有
+$$
+ 2(1-\sqrt{1-k^2})=k^2+k^4/4+O(k^6),\qquad
+ h(0)/\ell=k+k^3/8+O(k^5).
+$$
+展开时 $\operatorname{sgn}(k)|k|=k$，所以两侧符号都正确。线性化取 $p\simeq h'$，得到 $h''=h/\ell^2$、$h'(0)=-k$。衰减解为 $\ell k e^{-x/\ell}$，只能给墙高的线性项，三次修正来自曲率与斜率间的非线性关系。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 记 $h_0=h(0)>0$。由 $h'=-h b(h)$ 分离变量，所求距离是
+$$
+ x_{1/2}=\int_{h_0/2}^{h_0}\frac{ds}{s b(s)} .
+$$
+令 $z=s^2/\ell^2$，则 $0<z<2$。因 $1-z/4-(1-z/2)^2=z(3-z)/4>0$，且 $1-z/2>0$，可知 $b(s)>1/\ell$。故 $x_{1/2}<\ell\log 2$，不等号严格：非线性曲线在近墙部分的相对降幅比尾部指数形更快。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 不润湿时 $p(0)=-k>0$，而 $p(\infty)=0$。所以 $\int_0^\infty h(x)dx=\ell^2[p(\infty)-p(0)]=\ell^2 k<0$。这是相对平面少掉的液体带符号面积。乘 $\Delta\rho g$ 后，因 $\Delta\rho g\,\ell^2=\sigma$，得到带符号超额重量每单位沿墙长度为 $\sigma k$，与墙处表面张力竖直分量同号、等大；负号分别表示少了重量和墙处向下的分量。若把坐标水平向左而不是向右取，坡度符号须变，但这个物理结论不变。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_parallel_plate_meniscus_area_and_width_asymptotics.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1 解。** $\cos(\pi-\theta_0)=-\cos\theta_0$，故 (26.2) 给出 $\int_0^L h\,dx=0$。若连续的 $h$ 处处非负而积分为零，就只能处处为零；可 $\theta_0\ne\pi/2$ 使 $p(0)=-\cos\theta_0\ne0$。同理不能处处非正。存在解时，它同时有高于和低于外部水位的部分。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2 解。** $B(3/5)=1-4/5=1/5$，故 $h_{\rm w}=\sqrt{7/5}$。式 (26.3) 中的被积函数严格介于其两个端点值 $1/h_{\rm w}$ 和 $1/m$ 之间（除去端点），因此
+$$
+   \frac{6}{5\sqrt{7/5}}<L<\frac65 .
+$$
+量纲在这里由 $\ell=1$ 选定。界的左端来自把整条右半曲线替换为最高的墙边值，右端则替换为最低的中心值。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3 解。** 由 (26.3)，$(h_{\rm w}-m)(h_{\rm w}+m)=2\ell^2B(k)$。用 $\mu=2\ell^2 k/L$ 写作
+$$
+ \frac{h_{\rm w}-m}{L}
+   =\frac{B(k)}{k}\frac{\mu}{h_{\rm w}+m}.
+$$
+窄缝时两者与 $\mu$ 的相对误差都趋零，所以极限为 $B(k)/(2k)$。它严格为正；两处的相对高差虽趋零，绝对高差仍有与 $L$ 成正比的首项。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4 解。** 将 (26.5) 除以 $\overline h=2\ell^2 k/L$，得
+$$
+ m/\overline h=(L/\ell)e^{C_k} e^{-L/(2\ell)}(1+o(1))\longrightarrow0 .
+$$
+同时 $\log(m/\ell)=-L/(2\ell)+\log(2k)+C_k+o(1)$，所以所求极限为 $-1/(2\ell)$。把对数里的基准长度 $\ell$ 换为其他固定正长度只给对数加常数，除以 $L$ 后没有影响；如果连 $L,\ell$ 的长度单位一起更换，所报告的倒长度数值会按单位换算，物理衰减率不变。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5 解。** 右半区积分是
+$$
+ \int_{L/2}^L h(x)\,dx=\ell^2[p(L)-p(L/2)]=\ell^2 k ,
+$$
+左半区也一样。只有带符号面积相同，液面形状仍不同：在同一正 $k$ 下，双壁墙高的平方比单壁大 $m^2>0$，并且双壁曲线在距墙有限的位置取到正的最小值 $m$ 和零斜率；单壁曲线的零高度和零斜率只在无穷远极限达到。换宽度会改变 $m$，却不改变边界斜率给出的面积。
+
+</div>
+
+## 第二十七章
+
+[回到本章习题](27_one_phase_stefan_melting_and_latent_heat_balance.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+写 $T(x,t)=F(\eta)$，则 $T_t=-\eta F'/(2t)$、$DT_{xx}=F''/(4t)$，故 $F''+2\eta F'=0$。又 $(e^{\eta^2}F')'=0$，所以 $F'=A e^{-\eta^2}$。由 $F(\lambda)-F(0)=-\Delta$，有 $A=-\Delta/\int_0^\lambda e^{-u^2}\,du$。这正是 (27.3) 温度分布的导数。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$\operatorname{erf}\lambda=(2/\sqrt\pi)(\lambda-\lambda^3/3+O(\lambda^5))$，乘 $e^{\lambda^2}=1+\lambda^2+O(\lambda^4)$ 得
+$$
+                     \mathrm{Ste}=2\lambda^2+\tfrac43\lambda^4+O(\lambda^6).
+$$
+记 $u=\lambda^2$。由 $u\sim\mathrm{Ste}/2$，代回 $u=\mathrm{Ste}/2-(2/3)u^2+O(u^3)$，得到 $u=\mathrm{Ste}/2-\mathrm{Ste}^2/6+O(\mathrm{Ste}^3)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$s(t)=2\lambda\sqrt{Dt}$ 严格增加，故第一次达到 $a$ 的时刻 $t_a=a^2/(4\lambda^2D)$。对于相同 $\lambda,D$，$t_{2a}=4t_a$ 而不是 $2t_a$，因为长出的熔层会加长导热路径。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+(27.3) 的位置温度导数含 $e^{-\eta^2}$。在 $x=0$ 时为一，在 $x=s(t)$ 时为 $e^{-\lambda^2}$，故两热流之比是 $e^{-\lambda^2}$。由 (27.1) 和 (27.4)，它们分别是潜热增长率和总储热增长率；比例为常数，且两种累计值初始都为零，所以任意 $t>0$ 的累计潜热与总吸热之比也正是 $e^{-\lambda^2}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+方程和边界数据在时间上没有显式改变，时间平移后对 $t>0$ 仍满足热方程和 Stefan 条件，$x=0$ 的温度也仍固定。但现在 $s(0)=2\lambda\sqrt{Dt_0}>0$，且这段液层在初始时已带有相似温度剖面。所以它是已有熔层的后续演化，不是原问题的未熔化初态。
+
+</div>
+
+## 第二十八章
+
+[回到本章习题](28_two_phase_stefan_similarity_and_cold_side_heat.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+在固侧界面，
+$$
+ T_s'(s^+)=-\frac{\Delta_s e^{-d^2\lambda^2}}
+                   {\sqrt{\pi D_s t}\operatorname{erfc}(d\lambda)}<0
+$$
+（当 $\Delta_s>0$）。所以 $q_s(s^+)=-\kappa_s T_s'(s^+)>0$，表示固侧从界面向右继续吸收热。用于熔化的量只能是液侧进来的正热流减去这份流向固侧的正热流。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+将 (28.3) 的右侧减左侧记为 $F(\lambda)$，在 $\lambda>0$ 严格下降。增加 $\Delta_\ell$ 会严格增加所有正 $\lambda$ 处的第一项，而其它项不变，所以新净差在旧根处严格为正，必须走到更大的 $\lambda$ 才过零。因此 $\lambda^{(2)}>\lambda^{(1)}$，固定 $t>0$ 时 $2\lambda^{(2)}\sqrt{D_\ell t}$ 也严格更大。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+对固定 $\lambda>0$，(28.3) 的净差在 $\Delta_s\downarrow0$ 时趋向单相净差。设单相根为 $\lambda_0$。在任意充分接近的两个正数 $\lambda_-<\lambda_0<\lambda_+$ 上，单相净差分别严格正和严格负；当 $\Delta_s$ 充分小，原净差保留同样符号，故正根被夹在两者之间。把两端逼近 $\lambda_0$，得根的连续极限。固相热流消失只需固体温差 $\Delta_s\to0$，并不需要消去其正的导热和热容量参数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+任取固定 $\epsilon>0$，当 $\Delta_s$ 趋无穷，(28.3) 的右减左在 $\lambda=\epsilon$ 处趋负无穷。净差严格递减，故正根最终小于 $\epsilon$，所以 $\lambda\to0$。乘 $\lambda$ 后，左边趋零；第一项用 $\operatorname{erf}\lambda\sim2\lambda/\sqrt\pi$ 得极限 $\kappa_\ell\Delta_\ell/(2\sqrt{D_\ell})$。固侧的指数与余误差函数之比趋一。因此
+$$
+       \lambda\Delta_s\longrightarrow
+                    \frac{\sqrt\pi\,\kappa_\ell\Delta_\ell\sqrt{D_s}}
+                         {2\kappa_s\sqrt{D_\ell}}.
+$$
+这一极限只属于给定的常材料系数方程，不保证可以把现实材料真正冷到任意温度。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+错写时液侧在界面取焓 $L$，固侧在界面却仍取 $c_s\Delta_s$，所以移动边界只给 $(L-c_s\Delta_s)s'$。剩下的导热项不变，用 (28.1) 后错误总储热率为 $-\kappa_\ell T_\ell'(0)-c_s\Delta_s s'$。它少计了新熔化那一层原本已经从低温加热至熔点的显热。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 移动后仍是平界面，温度在 $z=\varepsilon b$ 处为零，在 $z=d$ 处为 $Gd$。精确温度是
+$$
+  u(z)=Gd\,\frac{z-\varepsilon b}{d-\varepsilon b}.
+$$
+所以实验室速度 $V=-MGd/(d-\varepsilon b)=-MG-\varepsilon MGb/d+O(\varepsilon^2)$。旧平面的速度为 $-MG$，因此一阶位移的速度是 $-MGb/d$，等于 $\sigma_d(0)b$。冻结时 $G<0$，离冷壁更近的平面凝固得更快。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 分界在 $q_c=2$，其余正因子与 $d>0$ 的选择无关。$P=2\pi$ 时允许正波数 $1,2,3,\ldots$，只有 $1$ 增长，$2$ 中性。$P=4\pi$ 时允许正波数 $1/2,1,3/2,2,\ldots$，前三者增长，$2$ 中性。两种情形下所有大于 $2$ 的模式都衰减。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 对 $q>0$，增长率为 $\sigma(q)=2(12q-q^3)$，故临界值为 $q_c=\sqrt{12}$. 导数 $2(12-3q^2)$ 在 $q=2$ 变号，从正变负，故连续波数上的最快模式为 $q_*=2$，最大增长率是 $2(24-8)=32$。在 $q_c$ 处反而没有一阶增长。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 取相同基准梯度，温度的固定坐标扰动在下边界为 $w_k(0)=-(G+\gamma q^2)h_k-\beta h_k'$。热流因子给 $h_k'=-Mw_k'(0)=M m_d(q)w_k(0)$。两式合起来得到
+$$
+ (1+\beta M m_d(q))h_k'=-M m_d(q)(G+\gamma q^2)h_k .
+$$
+高波数下 $m_d(q)\sim q$，无动力学温差时的主项是 $-M\gamma q^3$；固定 $\beta>0$ 时分母多出 $\beta Mq$ 的主项，变为 $-\gamma q^2/\beta$。分母始终为正，增长模式不会变成衰减模式。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 由 $(vv')'=(v')^2+vv''=(v')^2+q^2v^2$，两端求差得到等式。$a\ne0$ 而 $v(d)=0$，所以该积分严格为正，即 $-v'(0)/a>0$。固定 $q>0$ 时，$\frac{d}{dd}[q\coth(qd)]=-q^2/\sinh^2(qd)<0$；减小 $d$ 增大热流因子，让同一模式的增长或衰减更快，但不改变 $-(G+\gamma q^2)$ 的符号。临界模式仍然中性。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 三维球外调和径向场为 $-\theta+C/r$。用 $u(R)=-2\gamma/R$ 得 $C=\theta R-2\gamma$，故 $-Mu'(R)=M(\theta/R-2\gamma/R^2)$。平衡条件给 $R_c=2\gamma/\theta$，半径速度函数的导数在该处为
+$$
+ M\left(-\frac{\theta}{R_c^2}+\frac{4\gamma}{R_c^3}\right)
+   =\frac{2M\gamma}{R_c^3}.
+$$
+式 (30.3) 在 $\ell=0$、$R'=0$ 时也是这个值。正号说明平衡半径两侧初始偏差会被放大，不是形状不圆的证据。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 新球面满足 $|r\omega-\varepsilon a|^2=R^2$。若 $r=R+\varepsilon f+O(\varepsilon^2)$，一阶向下比较得到 $2Rf-2R\,a\cdot\omega=0$，即 $f=a\cdot\omega$。这是 $\ell=1$ 的球谐函数，$-\Delta_{S^2}f=2f$，代入 (30.2) 正得到零曲率变化，与平移不改曲率吻合。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** $\ell=2$ 给绝对速率 $R'/R-12M\gamma/R^3$；由 (30.1) 代入 $R'/R=M(\theta R-2\gamma)/R^3$，绝对增长的条件是 $\theta R>14\gamma$，即 $R>7R_c$。相对速率总是 $-12M\gamma/R^3$。当 $R=8R_c$ 时 $\theta R=16\gamma$，绝对速率为 $+2$ 个 $M\gamma/R^3$，相对速率为 $-12$ 个 $M\gamma/R^3$。这是球整体长得比凸起高度还快，不是两种速度符号互相矛盾。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 对 $\ell\ge1$，令 $w=a r^\ell+b r^{-\ell-1}$。由 $w'(B)=0$ 得 $b/a=\ell B^{2\ell+1}/(\ell+1)$；代入计算 $-w'(R)/w(R)$，将分子分母同除以 $bR^{-\ell-1}$，便得到
+$$
+ \frac{\ell+1}{R}\,
+ \frac{1-(R/B)^{2\ell+1}}{1+\frac{\ell+1}{\ell}(R/B)^{2\ell+1}}.
+$$
+对 $\ell=0$，$w=a+b/r$，外壁绝热使 $b=0$，内外导数都为零。$B=2R,\ell=2$ 时，除以无界因子 $3/R$ 得 $(1-1/32)/(1+3/64)=62/67$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 绝热外壁无净热流，所以 $\int_\Gamma V_n=0$，即使阳面有流出、阴面有流入也不改变总固体体积。面积导数为 $-(M/\gamma)\int_{\Omega_\ell}|\nabla u|^2dx$，故只要 $\nabla u$ 不是处处为零就严格小于零；光滑性保证非零处附近有正的能量。热场梯度处处为零且液区连通，便有 $u$ 恒定。这样 $V_n=-M\partial_{\boldsymbol n}u=0$，界面温度条件同时给出 $H=-u/\gamma$ 在界面各点相同。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+热端失去 $J$，冷端得到 $J-P$，故总熵变化率为 $(J-P)/T_c-J/T_h=X_T J-P/T_c$。因 $P=VI=-T_cX_e I$，正好是 $X_TJ+X_e I$。只要 $J>0$，$\dot S\ge0$ 给 $P/J\le T_cX_T=\eta_C$。若 $q<1$，$L$ 正定，$X_T>0$ 给非零力，从而 $\dot S>0$，发电状态下严格小于 Carnot。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+短路 $X_e=0$ 时 $J=cX_T$，故热导系数为 $c/T_c^2$。开路 $I=0$ 时 $X_e=-bX_T/a$，所以 $J=(c-b^2/a)X_T$，热导为 $K_0=(c-b^2/a)/T_c^2$。开路电压 $-T_cX_e$ 的一阶温差系数为 $b/(aT_c)$；在等温时 $I=-(a/T_c)V$，电导大小 $G=a/T_c$。于是
+$$
+ \frac{GS^2T_c}{K_0}
+     =\frac{b^2}{ac-b^2}=\frac{q^2}{1-q^2}.
+$$
+除 $b=0$ 外，开路热导严格低于短路热导。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$q^2=16/25$，$u=3/5$。最大效率比是 $(1-u)/(1+u)=1/4$，在 $y=5/8$，故 $R_L/R_{\rm int}=(5/8)/(3/8)=5/3$。最大功率点在 $y=1/2$，其效率比是 $(16/25)/(4-32/25)=4/17$，$R_L/R_{\rm int}=1$。最高效率点的功率比为 $4(5/8)(3/8)=15/16$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$q=b/\sqrt{ac}$ 在 $L\mapsto2L$ 下不变，因此 $\mathcal Z$、两个最优的 $y$ 和相应归一效率都不变。功率前因子 $b^2/a$ 变为原来的二倍，故最大功率加倍。$R_{\rm int}=T_c/a$ 减半，最大功率所用匹配负载也减半；最高效率点的实际负载也同时减半而其归一比保持。这里改变的是导通量尺度，而不是耦合相对强弱。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$q=1$ 时 $J=cX_T(1-y)$，$P=T_c c X_T^2 y(1-y)$，故在 $0<y<1$ 有 $\eta/\eta_C=y$。以正功率逼近 $\eta_C$ 需要 $y\uparrow1$，届时 $P\to0$ 且 $J\to0$，不能在端点将二者之比直接取为某个有限状态的效率。$y=1/2$ 的功率最大，对应 $\eta_C/2$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+并联矩阵为 $\operatorname{diag}(2a,2c)$。两逆矩阵的和为 $\operatorname{diag}(2c,2a)/(ac-b^2)$，串联矩阵则为 $\operatorname{diag}((ac-b^2)/(2c),(ac-b^2)/(2a))$。两种矩阵的交叉元都为零，故 $q=0,\mathcal Z=0$；它们的同通道导通量却一般不同。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+一对的矩阵是 $\begin{pmatrix}1&s\\s&1\end{pmatrix}$，其中 $0\le s<1$。它的逆为 $(1-s^2)^{-1}\begin{pmatrix}1&-s\\-s&1\end{pmatrix}$；分别按两个对角元的平方根归一后，交叉项恰是 $-s$。若两个通道维数不等，奇异值分解未配对的坐标为孤立单位元，不产生交叉项，其倒数仍是自己，故最大归一耦合仍由原有的 $s$ 决定。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+设 $u_s=0,u_t=U$。由于所有边的矩阵相同且可逆，两节点方程可先消去 $L$，成 $3u_u-u_v=U,\ 3u_v-u_u=U$。相减给 $u_u=u_v=U/2$，桥边上两个流都为零。测量端的流为 $L(U-u_u)+L(U-u_v)=LU$，因此等效矩阵正好为 $L$，耦合和品质因数均不变。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+记保留坐标为 $P$、消去坐标为 $I$。极小化给 Schur 补 $M_{\rm new}=M_{PP}-M_{PI}M_{II}^{-1}M_{IP}$，且 $M_{\rm new}^{-1}=(M^{-1})_{PP}$。后者只在原来的两组内各取子坐标，所以依据 (32.1) 的向量支撑限制，其耦合不超过 $\varkappa(M^{-1})$。再用两次求逆不变性，就有 $\varkappa(M_{\rm new})\le\varkappa(M)$。这个证明不涉及每组的维数，只要求保留下来的还是原通道中的坐标；整个通道若不保留，交叉响应直接消失。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+先串联：
+$$
+ L_1^{-1}+L_2^{-1}
+  =\begin{pmatrix}5/3&-1/3\\-1/3&11/12\end{pmatrix},
+ \qquad
+ L_{12}=\begin{pmatrix}11/17&4/17\\4/17&20/17\end{pmatrix}.
+$$
+再和直连边并联，有
+$$
+ L_{\rm eff}=\begin{pmatrix}28/17&-1/68\\-1/68&37/17\end{pmatrix},
+ \qquad |q_{\rm eff}|=\frac{1}{4\sqrt{28\cdot37}} .
+$$
+单边最大 $|q|$ 为 $L_1$ 的 $1/2$；另两条为 $0$ 与 $1/4$。此处两条路径的交叉项符号相反，端口耦合的绝对值远小于最大边耦合，且端口的耦合号甚至与最强耦合边相反。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** $\theta=1/4$、$G=1$ W/K，故 $r_P=1/2$。从 (33.4) 得 $Q_h=200$ W，$Q_c=r_PQ_h=100$ W，$P=100$ W，$\eta=1/2$。由接触式 $X=400-Q_h/2=300$ K，$Y=100+Q_c/2=150$ K。接触面各自产生 $200(1/300-1/400)=1/6$ W/K、$100(1/100-1/150)=1/3$ W/K，总为 $1/2$ W/K，与 $100/100-200/400=1/2$ W/K 相符。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** 在正的温度分母条件下，
+$$
+ \frac{T_h}{1+S_0/G_h}>\frac{T_c}{1-S_0/G_c}
+ \quad\Longleftrightarrow\quad
+ S_0<\frac{T_h-T_c}{T_h/G_c+T_c/G_h}.
+$$
+该上限严格小于 $G_c$，所以分母为正不再另加限制。下端是 $S_0\to0$，$X-Y\to T_h-T_c$，但 $Q_h=S_0X\to0$；上端是 $X-Y\to0$，$S_0$ 趋向严格正的常数，$Q_h$ 仍为正。第二种没有功主要因为两内部温度没有差，而不是没有热可传。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** $P_{\max}$ 与 $G$ 成正比，所以在预算约束下最小化 $1/G=G_h^{-1}+G_c^{-1}$。Cauchy–Schwarz 给
+$$
+ B(G_h^{-1}+G_c^{-1})\ge(\sqrt{a_h}+\sqrt{a_c})^2.
+$$
+等号要求 $\sqrt{a_h}G_h=\sqrt{a_c}G_c$，故 $G_h/G_c=\sqrt{a_c/a_h}$，$G_{\max}=B/(\sqrt{a_h}+\sqrt{a_c})^2$。这改动了功率值与最优的接触温度，但 $r_P=\sqrt\theta$ 只读热库比值，因此最大功率点的效率不变。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** $1-\sqrt{1-\eta_C}=\eta_C/2+\eta_C^2/8+\eta_C^3/16+O(\eta_C^4)$。据 (33.5) 平方得
+$$
+ p_{\max}=\eta_C^2/4+\eta_C^3/8+O(\eta_C^4),\qquad
+ \frac{\eta(P_{\max})}{\eta_C}=\frac12+\frac{\eta_C}{8}+O(\eta_C^2).
+$$
+固定 $T_h,G$ 时 $\eta_C=(T_h-T_c)/T_h$，故效率本身与温差同阶，功率是温差二阶，更快消失。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 两根的和为 $1+\theta-p_0=25/24$，乘积为 $1/4$，所以 $r_-=3/8$、$r_+=2/3$。相应 $(\eta,Q_h/(G T_h))$ 分别为 $(5/8,1/3)$ 和 $(1/3,5/8)$，两项的乘积在每条支上同为 $5/24$。最大功率时 $r=1/2$，效率和无量纲吸热均为 $1/2$，产生 $p_{\max}=1/4$。要在相同的较低功率下省热，应取第一支。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** 此时 $A=1,B=1/16$，最佳 $D=1/4$，故 $r_\eta=(1/4+1/4)/(5/4)=2/5$，并有 $\eta_\ell^{\max}=(1-1/4)^2/(5/4)^2=9/25$。此处 $p=(3/5)(1-5/8)=9/40$。最大功率在 $r_P=1/2$、$p_{\max}=1/4$，热端总输入的无量纲值是 $1-\theta/r_P+\ell=3/4$，故该点效率为 $1/3<9/25$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** 热库熵变化为
+$$
+ \dot S_{\mathrm{tot}}
+  =\frac{Q_c+J_\ell}{T_c}-\frac{Q_h+J_\ell}{T_h}
+  =\frac{(1-\theta)(Q_h+J_\ell)-P}{T_c},
+$$
+第二个等号用到 $Q_c=Q_h-P$。旁路相对原工作点增加 $\dot S_\ell=J_\ell(1/T_c-1/T_h)>0$（$J_\ell>0$），保持输出 $P$ 不变，仅增加效率分母。故任一正功率工作点只要存在漏热，$\eta_\ell$ 就严格小于无漏热时的 $P/Q_h$；上述非负熵产也给整机 Carnot 界。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** 在小 $\ell$ 时，$\sqrt{\ell\theta(1+\ell-\theta)}=\sqrt{\theta\eta_C\ell}+O(\ell^{3/2})$。将其代回 $r_\eta$，用 $(1+\ell)^{-1}=1+O(\ell)$ 得第一式。最高效率的分子展开为 $\eta_C-2\sqrt{\theta\eta_C\ell}+O(\ell)$，除以 $(1+\ell)^2=1+O(\ell)$ 不改到平方根阶。设 $\delta=r_\eta-\theta$，则
+$$
+ p(r_\eta)=\frac{(\eta_C-\delta)\delta}{\theta+\delta}
+ =\frac{\eta_C^{3/2}}{\sqrt\theta}\sqrt\ell+O(\ell).
+$$
+所以最高效率在漏热去零时趋近 Carnot，但同一工作点的功率趋零。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** 在 $r_\eta$ 的分子、分母同时除以 $\ell$ 即得 $r_\eta\to\sqrt\theta$。对效率，平方根分子先提去 $\sqrt\ell$，得到 $\ell\eta_\ell^{\max}\to(1-\sqrt\theta)^2$。也可以写 $\ell\eta_\ell(r)=p(r)/(1+(1-\theta/r)/\ell)$。在 $[\theta,1]$ 上，分母一致趋向一，所以经倍率归一后的目标函数一致趋向 $p(r)$。后者只有一个最大点 $\sqrt\theta$，因此高漏热时省热与出力趋向同一位置，却都无法让未经倍率归一的效率保持非零。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** 写 $b=1-\sqrt\theta>0$。最大功率点的 $p=b^2$、无量纲机芯吸热为 $b$，故效率为 $b^2/(b+\ell)$。阈值条件等价于
+$$
+         0\le\ell\le b^2/\eta_{\min}-b .
+$$
+当 $\eta_{\min}>b$，右端为负，即使 $\ell=0$ 也做不到；若 $\eta_{\min}=b$，只允许零漏热。若低于 $b$，允许的漏热为上述有限区间，不必因此改变最大功率的设定点。
+
+</div>
+
+## 第三十五章
+
+[返回第三十五章](35_brownian_harmonic_protocols_and_gaussian_dissipation.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+两个线性方程的平衡点分别为 $b/\kappa$ 与 $\vartheta/\kappa$，积分得到
+$$
+ m(t)=\frac b\kappa+\left(m_0-\frac b\kappa\right)e^{-\kappa t/\zeta},
+ \qquad
+ s(t)=\frac{\vartheta}{\kappa}+
+       \left(s_0-\frac{\vartheta}{\kappa}\right)e^{-2\kappa t/\zeta}.
+$$
+均值的弛豫时间为 $\zeta/\kappa$，方差的为 $\zeta/(2\kappa)$，后者快一倍（时间常数为一半）。标准差是方差的正平方根，一般不是一个正好指数衰减的变量；靠近平衡时它的偏差和方差偏差成正比。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+对高斯 $p$，$\int x p=m$、$\int x^2p=m^2+\sigma^2$、$\int p\log p=-\log(\sqrt{2\pi e}\,\sigma)$。所以
+$$
+ \mathcal F=\frac{\kappa}{2}(m^2+\sigma^2)-bm+c
+             -\vartheta\log(\sqrt{2\pi e}\,\sigma).
+$$
+瞬时切换中 $m,\sigma$ 全固定，故 $\Delta\mathcal F=\frac12\Delta\kappa(m^2+\sigma^2)-m\,\Delta b+\Delta c=\int p\,\Delta U\,dx$。这里 $p$ 是跳变前后共用的分布，不是用新参数重新算的 Gibbs 分布；随后若任其弛豫，分布才开始改变。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+最佳分布均值 $m(t)=Lt/\tau$。保持宽度要求 $\kappa=\vartheta/\sigma^2$，反解恒定力为
+$$
+ b(t)=\kappa Lt/\tau+\zeta L/\tau.
+$$
+因此势中心从 $0$ 跳到偏移 $\zeta L/(\kappa\tau)$，内段与粒子均值匀速同行；末端其位置为 $L+\zeta L/(\kappa\tau)$，要跳回 $L$。两次跳幅带符号分别为 $\zeta L/(\kappa\tau)$ 和其相反数。由 (35.6)，不可逆功为 $\zeta L^2/\tau$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+在任意耦合下
+$$
+ \mathbb E(X_1-X_0)^2=(m_1-m_0)^2+\sigma_1^2+\sigma_0^2
+                       -2\operatorname{Cov}(X_0,X_1).
+$$
+协方差至多为 $\sigma_0\sigma_1$，当 $X_1=m_1+\sigma_1(X_0-m_0)/\sigma_0$ 时达到。故最小平方搬运距离是 $(m_1-m_0)^2+(\sigma_1-\sigma_0)^2$。以同一个标准正态随机变量 $Z$ 写 $X_j=m_j+\sigma_j Z$，匀速插值给 $X_r=m_r+\sigma_r Z$（$0\le r\le1$），因此中间高斯的均值和标准差都匀速改变。它匹配真实受控扩散的分布路径，而不是说真实的单条 Brown 轨迹也是匀速直线。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+连续的端点控制在平衡时满足 $b=\kappa m$、$\kappa=\vartheta/\sigma^2$，由 (35.4) 两端必有 $\dot m=\dot\sigma=0$。若端点不同，(35.8) 的等号需要非零常速度，不能同时满足该条件。取任意 $0<\delta<\tau/2$，令连续函数 $\chi_\delta$ 在起始 $\delta$ 时间内从 $0$ 线性增至 $1$，中间为 $1$，最后 $\delta$ 时间线性降至 $0$。其积分为 $\tau-\delta$，平方积分为 $\tau-4\delta/3$。令 $m,\sigma$ 各自的速度为其总变化乘 $\chi_\delta/(\tau-\delta)$，两端位置和速度正好满足条件，$\sigma$ 保持正，按 (35.7) 反解得到连续控制。代 (35.6) 得
+$$
+ \mathcal W_{\mathrm{irr}}
+ =\zeta\big[(m_1-m_0)^2+(\sigma_1-\sigma_0)^2\big]\,
+    \frac{\tau-4\delta/3}{(\tau-\delta)^2}.
+$$
+令 $\delta\downarrow0$ 即趋向 (35.8)。这里未强加非负刚度，所以每条这样的路径均允许。
+
+</div>
+
+## 第三十六章
+
+[返回第三十六章](36_nonnegative_stiffness_fastest_expansion_and_clipped_optimum.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\tau_{\min}=(4-1)/2=3/2,\ \tau_*=2$，给定时间在两者之间。由 (36.3)，
+$$
+ \sigma_c=1+\sqrt{2(13/8-3/2)}=\frac32,\qquad
+ v_c=\frac23,\qquad t_c=\frac34 .
+$$
+第二段历时 $7/8$，正好将方差从 $9/4$ 扩至 $4$。最小宽度耗散除以 $\zeta$ 为 $1/3+\log(4/3)\simeq0.6210$；未约束匀速下界是 $8/13\simeq0.6154$。前者严格更大，因为匀速路径末端要求 $\dot\sigma=8/13>D/\sigma_1=1/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+初端平衡 $\kappa_0\sigma_0^2=\vartheta$，第一步移去势做功 $-\kappa_0\sigma_0^2/2=-\vartheta/2$。自由扩散连续段势恒为零，不做外部功；末端分布方差为 $\sigma_1^2$，加回 $\kappa_1$ 做功 $\kappa_1\sigma_1^2/2=\vartheta/2$。总功为零。配分函数 $Z_j=\sqrt{2\pi\vartheta/\kappa_j}=\sqrt{2\pi}\,\sigma_j$，所以 $\Delta F=-\vartheta\log(\sigma_1/\sigma_0)$。不可逆功是
+$$
+ \mathcal W-\Delta F=\vartheta\log(\sigma_1/\sigma_0)>0.
+$$
+这与 (36.4) 的最短时间极限一致；势为零并不意味着概率流的熵产生也为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+在中间段将 (36.4) 写成
+$\mathcal D_\sigma=\zeta D[1-\sigma_0/\sigma_c+\log(\sigma_1/\sigma_c)]$。
+用 $d\tau/d\sigma_c=(\sigma_c-\sigma_0)/D$，得
+$$
+ \frac{d\mathcal D_\sigma}{d\tau}
+ =-\frac{\zeta D^2}{\sigma_c^2} .
+$$
+所以 $\tau_{\min}$ 的右导数为 $-\zeta D^2/\sigma_0^2$。在 $\tau_*$ 处左导数为 $-\zeta D^2/\sigma_1^2$；长时间公式的右导数 $-\zeta(\sigma_1-\sigma_0)^2/\tau_*^2$ 也恰是这个数。切换进入受限区时，最优值和其一阶时间导数都连续。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$\kappa>0$ 几乎处处意味着 $\sigma_1^2-\sigma_0^2=2D\tau-(2/\zeta)\int\kappa\sigma^2dt<2D\tau$，故 $\tau=\tau_{\min}$ 不可达。中间区间的原最优路径有一整段 $\kappa=0$，不能取到原最优值。不过对足够小的 $\eta>0$ 要求 $\kappa\ge\eta$，上限速度改为 $g_\eta(s)=D/s-(\eta/\zeta)s$，在端点区间内为正。取速度 $\min(c_\eta,g_\eta(s))$，通过调 $c_\eta$ 令全程时间等于 $\tau$：当 $\eta\downarrow0$，最快时间 $\int ds/g_\eta$ 趋于 $\tau_{\min}<\tau$，而选取的速度常数趋零时全程时间趋于无穷。根可取得；在中间区间里，连续且在有效部分严格递减的时间函数给 $c_\eta\to v_c$，故耗散积分 $\zeta\int\min(c_\eta,g_\eta(s))ds$ 趋于 (36.4)。因此原值仍是下确界。
+
+若 $\tau>\tau_*$，匀速路径全程刚度为正，最小值可取。若 $\tau=\tau_*$，匀速路径仅在到达末端的内段极限落到零，开区间内刚度仍正，允许最后切换回平衡刚度，故在「几乎处处」的条件下仍然可取。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+令 $J=(\sigma_1^2-\sigma_0^2)/\tau>0$。方差匀速给 $\dot\sigma=J/(2\sigma)$，所需刚度是 $\zeta(D-J/2)/\sigma^2$，在 $\tau\ge\tau_{\min}$ 时非负。耗散为
+$$
+ \zeta\int_0^\tau\dot\sigma^2\,dt
+ =\zeta\int_{\sigma_0}^{\sigma_1}\frac{J}{2s}\,ds
+ =\frac{\zeta J}{2}\log\frac{\sigma_1}{\sigma_0}.
+$$
+$\tau=\tau_{\min}$ 时 $J=2D$，它就是唯一的最快自由扩散。$\tau>\tau_{\min}$ 时 $J<2D$，此路径速度严格小于扩散上限且在整个内段缓慢下降，不含任何正长度的匀速标准差区间；而最优路径总有这样一段。由定理 36.1 的等号唯一性，方差匀速此时严格多耗功。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+用 (37.3) 得 $b=x_r^2/4-1$，而 $x_r>2$，故 $x_r=2\sqrt{1+b}$。温度关系为 $x_r=\Delta/(k_{\mathrm B}T_*)$，所以
+$$
+ \Delta=2k_{\mathrm B}T_*\sqrt{1+b},\qquad
+ r=e^{2\sqrt{1+b}}\frac{\sqrt{1+b}-1}{\sqrt{1+b}+1}.
+$$
+当 $b=3$ 时 $x_r=4$，$r=e^4/3$。这里从连续参数模型反演出了一个正实数简并比；若要求它严格来自整数简并数，$e^4/3$ 实际为无理数（$e^4$ 超越），所以精确的 $b=3$ 与有限整数简并数模型不兼容。但作为实验近似参数，或 $r>0$ 的数学连续族中的例子，该反演公式有效。不能为该精确值强行指定一对正整数状态数。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+由 (37.4)，$0<dx_r/d\log r<1$，因为 $x_r>2$。在 $\log r_1$ 至 $\log r_2$ 上积分可得所求严格不等式。由 $T_r=\Delta/(k_{\mathrm B}x_r)$，
+$$
+ \frac{d\log T_r}{d\log r}=-\frac{1}{x_r}\left(1-\frac4{x_r^2}\right).
+$$
+当 $r\downarrow0$ 时，$x_r\to2$ 且括号趋零，所以对简并比的对数灵敏度趋零，同时 $T_r\to\Delta/(2k_{\mathrm B})$。然而此时峰高也趋于零，并不意味着有一个易于测量的非零峰。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+能量方差是 $\Delta^2p(1-p)$。$p=r/(e^x+r)$ 随 $x>0$ 严格递减。若 $r>1$，$p$ 在 $x=\log r$ 处等于 $1/2$，此处方差最大为 $\Delta^2/4$；对应归一化热容为 $(\log r)^2/4$。在热容峰处由 (37.3) 知 $r<e^{x_r}$，所以 $x_r>\log r$，而温度与 $x$ 成反比，故方差峰温更高。若 $0<r\le1$，$x>0$ 时 $p<1/2$，方差随 $x$ 严格递减，在 $\beta\downarrow0$ 的极限取得上确界 $\Delta^2 r/(1+r)^2$，正逆温度区间内没有达到这个值的最大点。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+取 $L>1$。联合能级为 $0,\Delta,L\Delta,(L+1)\Delta$，每级简并数为 $1$。独立能量相加，配分函数分解为 $(1+e^{-x})(1+e^{-Lx})$（$x=\beta\Delta$），故总归一化热容
+$$
+ \mathcal C(x)=F_1(x)+F_1(Lx).
+$$
+在固定紧正 $x$ 区间上，第二项及其前两阶导数指数趋零（微分只增添 $L$ 的幂）；在 $x=y/L$ 的尺度上，第一项 $F_1(y/L)$ 及其前两阶 $y$ 导数均趋零，因为 $F_1$ 在零点光滑且 $F_1(0)=0$。因此两尺度分别连同两阶导数一致收敛到 $F_1$。利用命题 37.1 的非退化峰，在峰附近取导数异号且二阶导数负的小区间，证明每个尺度上足够大 $L$ 时都有严格极大点。两区间变回 $x$ 后分别在 $x_1$ 与 $x_1/L$ 附近，不会重叠；两个峰高均趋于 $F_1(x_1)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+依照 (37.7)，三个简并比依次是 $2/1=2$、$3/(1+2)=1$、$12/(1+2+3)=2$。故选取定理构造的三个峰随 $L\to\infty$ 满足
+$$
+ T_1\sim\frac{\Delta}{k_{\mathrm B}x_2},\qquad
+ T_2\sim\frac{L\Delta}{k_{\mathrm B}x_1},\qquad
+ T_3\sim\frac{L^2\Delta}{k_{\mathrm B}x_2}.
+$$
+它们的 $C/k_{\mathrm B}$ 极限依次为 $x_2^2/4-1$、$x_1^2/4-1$、$x_2^2/4-1$。故第一峰和第三峰的极限高度相同且高于第二峰；第三个能级的绝对简并数 $12$ 并没有直接决定更高的峰，因为此时它与下面全部已近合并的 $6$ 个状态比较。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由 (38.3) 知 $\log(1+r)=\log4$，故 $r=3$。若基态简并数为 $5$，则激发简并数为 $15$。若没有基态数据，$(g_0,g_1)=(1,3)$、$(2,6)$ 都满足同一个相对简并比。事实上对这个模型，任意 $(m,3m)$（正整数 $m$）的热容函数完全相同，这是整体计数的不唯一性。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+令
+$$
+ A(\beta)=\log(1+e^{-\beta\Delta})+\log(1+3e^{-2\beta\Delta}).
+$$
+直接求导验证 $A''=\mathcal C(\beta)/\beta^2$，且 $A$、$A'$ 在 $\beta\to\infty$ 时趋零，故由 (38.2) 它就是归一化配分函数的对数。指数化并展开得到
+$$
+ \widetilde Z=(1+e^{-\beta\Delta})(1+3e^{-2\beta\Delta})
+ =1+e^{-\beta\Delta}+3e^{-2\beta\Delta}+3e^{-3\beta\Delta}.
+$$
+能级间隔（包含基态）为 $0,\Delta,2\Delta,3\Delta$，相对简并数为 $1,1,3,3$。这个谱可以由两个独立两能级系统实现，但热容测量没有给出状态空间的子系统结构和相互作用形式；一个单独具有此能谱及简并数的模型也产生同样的热容。分解的一种实现不等于物理实现的唯一性。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+相对简并数 $r_1=6/2=3$，首个间隔为 $\epsilon_1=\Delta$，故 (38.5) 的两个极限分别为 $\Delta$ 和 $3\Delta^2$。只保留前两级并不改变这两个量，说明极低温的首项只能识别最小激发间隔与其简并比例。然而完整三能级模型的 $\int_0^\infty C(T)dT/T$ 等于 $k_{\mathrm B}\log((2+6+7)/2)=k_{\mathrm B}\log(15/2)$，截断后的两能级模型为 $k_{\mathrm B}\log4$，不同。两者并不具有同样的完整温度曲线。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+代入 $g_0=d=1,B=1,\beta_0=1,L=10$，条件 $\beta_0 L\ge2$ 满足，故
+$$
+ \sup_{\beta\ge1}|\mathcal C_{\mathrm b}-\mathcal C_{\mathrm a}|
+ \le101e^{-10}\approx0.004585<0.01.
+$$
+因此只在该窗口观察归一化热容，且逐点误差容许 $0.01$ 时，存在这样的两种模型，其整段理论曲线差异就在误差容许范围内，不能保证区分。例如将基准曲线视为观测数据，则两模型都与该容许误差相容。它并不证明任何观测方案都不能区分两个模型：重复观测降低随机误差、依靠独立谱观测、或者进入更高温度窗口仍可能有效。更不能由误差界推出两个精确曲线完全相同。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+有限指数和 $Z(\beta)$ 在实轴上实解析，并且在 $\beta>0$ 上严格正，因此在每个正点附近它的倒数及对数都是实解析。于是 $\beta^2(\log Z)''$ 实解析。两个模型之差在正半轴也是实解析函数；它在某个非空开子区间上恒零，由连通区间上的实解析恒等定理，在整个 $\beta>0$ 上恒零。这使定理 38.2 仍适用，全部间隔和相对简并数相同。
+
+定理 38.5 说的是两个不同模型的曲线能够任意接近，不是它们精确相等。实解析延拓的唯一性并不自动给出对观测误差的稳定性。两条结论分别对应严格等式及近似数据，因此一致。
+
+</div>

@@ -144,6 +144,86 @@
       "title": "第二十六章　同样的海盆能量收支，两种摩擦各拿走多少"
     },
     {
+      "id": "rossby-packet-energy-centroid-and-group-speed-range",
+      "file": "27_rossby_packet_energy_centroid_and_group_speed_range.md",
+      "title": "第二十七章　Rossby 波的条纹向西走，整包能量却可能向东"
+    },
+    {
+      "id": "rossby-wavefront-airy-scaling-and-spectral-nodes",
+      "file": "28_rossby_wavefront_airy_scaling_and_spectral_nodes.md",
+      "title": "第二十八章　两束西行射线刚合到一起，波前要放大多宽才看得清"
+    },
+    {
+      "id": "gravity-capillary-dispersion-and-wave-energy-flux",
+      "file": "29_gravity_capillary_dispersion_and_wave_energy_flux.md",
+      "title": "第二十九章　水面波的波纹在走，为什么能量未必跟它同速"
+    },
+    {
+      "id": "finite-depth-phase-speed-minimum-and-bond-threshold",
+      "file": "30_finite_depth_phase_speed_minimum_and_bond_threshold.md",
+      "title": "第三十章　水深一变，重力–毛细波的最慢相速度还在非零波数上吗"
+    },
+    {
+      "id": "eady-baroclinic-modes-boundary-buoyancy-and-exact-cutoff",
+      "file": "31_eady_baroclinic_modes_boundary_buoyancy_and_exact_cutoff.md",
+      "title": "第三十一章　内部没有位涡梯度，为什么上下边界仍能让剪切流失稳"
+    },
+    {
+      "id": "eady-growth-rate-unique-peak-and-asymptotic-edges",
+      "file": "32_eady_growth_rate_unique_peak_and_asymptotic_edges.md",
+      "title": "第三十二章　既然一整段波数都失稳，哪一种波长长得最快"
+    },
+    {
+      "id": "floating-elastic-plate-flexure-and-load-green-function",
+      "file": "33_floating_elastic_plate_flexure_and_load_green_function.md",
+      "title": "第三十三章　山脊往下压，为什么有时两侧的地面反而隆起"
+    },
+    {
+      "id": "viscous-halfspace-rebound-and-relaxation-spectrum",
+      "file": "34_viscous_halfspace_rebound_and_relaxation_spectrum.md",
+      "title": "第三十四章　冰盖移走以后，为什么最慢消失的不一定是最长的波"
+    },
+    {
+      "id": "zonal-energy-balance-legendre-modes-and-mean",
+      "file": "35_zonal_energy_balance_legendre_modes_and_mean.md",
+      "title": "第三十五章　热从低纬搬到高纬，为什么全球平均温度可以不变"
+    },
+    {
+      "id": "ice-line-feedback-equilibria-and-saddle-node",
+      "file": "36_ice_line_feedback_equilibria_and_saddle_node.md",
+      "title": "第三十六章　同一份阳光照下来，冰线为什么可以停在两个纬度"
+    },
+    {
+      "id": "equatorial-beta-plane-hermite-modes-and-rossby-cubic",
+      "file": "37_equatorial_beta_plane_hermite_modes_and_rossby_cubic.md",
+      "title": "第三十七章　没有海岸拦住，为什么有些浅水波仍贴着赤道传播"
+    },
+    {
+      "id": "equatorial-kelvin-yanai-and-exceptional-dispersion",
+      "file": "38_equatorial_kelvin_yanai_and_exceptional_dispersion.md",
+      "title": "第三十八章　赤道 Kelvin 波为什么没进三次式，最低阶又为什么多出一个假根"
+    },
+    {
+      "id": "shallow-water-polarization-and-berry-curvature",
+      "file": "39_shallow_water_polarization_and_berry_curvature.md",
+      "title": "第三十九章　旋转方向变了，为什么频率不变的波也能不同"
+    },
+    {
+      "id": "odd-viscosity-compactification-and-wave-chern-numbers",
+      "file": "40_odd_viscosity_compactification_and_wave_chern_numbers.md",
+      "title": "第四十章　波数无穷远处的极化，为什么决定另一个整数"
+    },
+    {
+      "id": "geostrophic-adjustment-helmholtz-kernel-and-energy-partition",
+      "file": "41_geostrophic_adjustment_helmholtz_kernel_and_energy_partition.md",
+      "title": "第四十一章　静止释放的水面隆起，有多少能量留在旋转平衡里"
+    },
+    {
+      "id": "geostrophic-adjustment-local-decay-and-persistent-energy",
+      "file": "42_geostrophic_adjustment_local_decay_and_persistent_energy.md",
+      "title": "第四十二章　水面渐渐安静下来，为什么不意味着波的能量消失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

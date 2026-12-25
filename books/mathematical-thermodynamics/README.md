@@ -30,6 +30,22 @@
 22. [有限蒸气里，能留下的液滴何时成为最省能的状态](22_finite_vapor_reservoir_and_droplet_thresholds.md)
 23. [同一股蒸气贴着平壁成核，为什么能少花一部分能量](23_spherical_cap_young_balance_and_heterogeneous_barrier.md)
 24. [接触线也要付费时，小液滴还能不能贴住墙](24_contact_line_tension_and_droplet_detachment_thresholds.md)
+25. [液面贴上竖直的墙，能升到多高](25_gravity_meniscus_and_young_contact_height.md)
+26. [两面墙之间，平均上升多少不必先算出液面](26_parallel_plate_meniscus_area_and_width_asymptotics.md)
+27. [单相 Stefan 融化的前沿与潜热平衡](27_one_phase_stefan_melting_and_latent_heat_balance.md)
+28. [两相 Stefan 相似解与固侧显热](28_two_phase_stefan_similarity_and_cold_side_heat.md)
+
+- [第二十九章　凝固前沿上的凸起，为什么有些会长大而有些会磨平](29_directional_freezing_morphological_stability_and_capillary_cutoff.md)
+- [第三十章　球形晶粒可以保持圆，却留不住原来的大小](30_spherical_freezing_shape_modes_and_radius_instability.md)
+
+31. [同一个热电发电器，最大功率和最高效率为什么不在同一个负载](31_onsager_thermoelectric_power_efficiency_and_tight_coupling.md)
+32. [把许多热电元件接起来，耦合能超过其中最强的吗](32_thermoelectric_network_schur_reduction_and_coupling_bound.md)
+33. [内可逆热机的接触热阻、最大功率与 Carnot 极限](33_endoreversible_heat_engine_power_and_carnot_limit.md)
+34. [旁路漏热与功率、效率的两个最优点](34_heat_leak_maximum_efficiency_and_power_tradeoff.md)
+35. [第三十五章　移动或放松一个热陷阱，怎样在规定时间里少做无用功](35_brownian_harmonic_protocols_and_gaussian_dissipation.md)
+36. [第三十六章　陷阱不许反转时，怎样尽快放宽一团热涨落](36_nonnegative_stiffness_fastest_expansion_and_clipped_optimum.md)
+37. [第三十七章　为什么一次升温过程中可能遇到好几个热容峰](37_schottky_peaks_degeneracy_and_separated_thermal_scales.md)
+38. [第三十八章　只测量热容，能够恢复一个系统的能级吗](38_heat_capacity_inverse_finite_spectra_and_temperature_window.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +62,15 @@
 第十五章以定总熵的能量极小给出有限热体最大功；第十六章引入固定环境，计算可用功、熵产损失及排量功。
 
 第十七章证明多组分相平衡的凸化、相数界与化学势支撑面；第十八章在对称溶液中分开全局凸性、局部稳定与三元试验分相。
+
+第二十五章从重力和壁面自由能推出单壁毛细液面的高度、面积及远场衰减；第二十六章推出双壁的精确平均高度和宽度两端的渐近式。
+
+第二十九章求平面凝固前沿上各波长的热流响应，区分毛细截断和最快增长波数；第三十章在球形前沿上分开大小、平移与形状模态，比较恒温热库与绝热外壁。
+
+第三十一章用 Onsager 矩阵分开热电最大功率与最高效率；第三十二章证明串并联及一般被动双通道网络的端口耦合上界。
+
+第三十三章用有限接触热导求内可逆热机的最大功率与同功率两支；第三十四章加入旁路漏热，比较最高效率与最大功率，算出小漏热的平方根损失。
+
+第三十五章从布朗谐势的概率流求有限时高斯最小耗散；第三十六章在非负刚度约束下求可达时间、分段最优协议和最短时的有限代价。
+
+第三十七章从简并比的热容峰精确关系，证明任意多个分离谱尺度可以分别形成热容极大点；第三十八章通过热容积分和有限指数和逐级识别能级，证明整谱唯一性与有限温度窗口的反演不稳定性。

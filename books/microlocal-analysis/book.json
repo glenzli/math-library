@@ -139,6 +139,16 @@
       "title": "第二十五章　经典流是非线性的，量子化后的读数还会跟着它走吗"
     },
     {
+      "id": "free-schrodinger-wigner-shear-and-packet-spreading",
+      "file": "26_free_schrodinger_wigner_shear_and_packet_spreading.md",
+      "title": "第二十六章　自由波包的动量没变，为什么位置会逐渐散开"
+    },
+    {
+      "id": "quadratic-dilation-and-logarithmic-packet-scale",
+      "file": "27_quadratic_dilation_and_logarithmic_packet_scale.md",
+      "title": "第二十七章　不稳定的二次流，为什么只要对数时间就能拉开波包"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -229,6 +229,16 @@
       "title": "第四十三章　同一线性 Poisson 张量的多项式与光滑 Casimir 可以相差多远"
     },
     {
+      "id": "three-dimensional-jacobi-frobenius-and-invariant-densities",
+      "file": "44_three_dimensional_jacobi_frobenius_and_invariant_densities.md",
+      "title": "第四十四章　三维叉积括号什么时候真是 Poisson，又什么时候能保体积"
+    },
+    {
+      "id": "two-invariant-poisson-pencils-and-time-reparametrization",
+      "file": "45_two_invariant_poisson_pencils_and_time_reparametrization.md",
+      "title": "第四十五章　两份守恒量怎样交换角色，改变括号又会不会改变走一圈的时间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -214,6 +214,66 @@
       "title": "第三十八章　联合分位数经验似然与多项概率格子"
     },
     {
+      "id": "basu-complete-sufficiency-and-ancillary-independence",
+      "file": "39_basu_complete_sufficiency_and_ancillary_independence.md",
+      "title": "第三十九章　已经把参数信息汇总好了，剩下的形状还会跟这份汇总一起变吗"
+    },
+    {
+      "id": "exponential-proportions-spacings-and-exact-maximum-test",
+      "file": "40_exponential_proportions_spacings_and_exact_maximum_test.md",
+      "title": "第四十章　一次特别长的读数，占总量多少才算不寻常"
+    },
+    {
+      "id": "classical-measurement-error-and-regression-attenuation",
+      "file": "41_classical_measurement_error_and_regression_attenuation.md",
+      "title": "第四十一章　横坐标也有误差时，回归斜率为什么会变平"
+    },
+    {
+      "id": "replicate-measurements-and-covariance-ratio-inference",
+      "file": "42_replicate_measurements_and_covariance_ratio_inference.md",
+      "title": "第四十二章　同一个真实值测两遍，怎样从交叉协方差找回斜率"
+    },
+    {
+      "id": "occupancy-empty-classes-and-poissonization",
+      "file": "43_occupancy_empty_classes_and_poissonization.md",
+      "title": "第四十三章　抽了这么多次，还有多少种类根本没见到"
+    },
+    {
+      "id": "coupon-collector-waiting-stages-and-coverage-threshold",
+      "file": "44_coupon_collector_waiting_stages_and_coverage_threshold.md",
+      "title": "第四十四章　集齐最后一种标签，为什么要抽到类别数乘上对数"
+    },
+    {
+      "id": "borel-cantelli-and-second-moment-recurrence",
+      "file": "45_borel_cantelli_and_second_moment_recurrence.md",
+      "title": "第四十五章　单次偏差的概率很小，为什么还可能反复发生"
+    },
+    {
+      "id": "integrable-iid-strong-law-by-truncation-and-maximal-control",
+      "file": "46_integrable_iid_strong_law_by_truncation_and_maximal_control.md",
+      "title": "第四十六章　平均值怎样沿每一条路径稳定：强大数律只需一阶矩"
+    },
+    {
+      "id": "brownian-iterated-logarithm-two-geometric-grids",
+      "file": "47_brownian_iterated_logarithm_two_geometric_grids.md",
+      "title": "第四十七章　正态尺度只是单时刻的，反复走到边界需要重对数"
+    },
+    {
+      "id": "bounded-iid-iterated-logarithm-and-moderate-tilts",
+      "file": "48_bounded_iid_iterated_logarithm_and_moderate_tilts.md",
+      "title": "第四十八章　有界的独立增量没有正态尾，怎样仍得到同一重对数常数"
+    },
+    {
+      "id": "finite-exchangeability-and-sampling-with-replacement",
+      "file": "49_finite_exchangeability_and_sampling_with_replacement.md",
+      "title": "第四十九章　顺序不重要，不等于样本是条件独立的"
+    },
+    {
+      "id": "binary-extendibility-and-truncated-hausdorff-moment-tests",
+      "file": "50_binary_extendibility_and_truncated_hausdorff_moment_tests.md",
+      "title": "第五十章　一小段可交换的零一序列，怎样判断能否无限延长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

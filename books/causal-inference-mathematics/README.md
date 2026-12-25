@@ -45,6 +45,16 @@
 36. [门槛只改变使用概率时，弱断点为何需要不同的比值区间](36_fuzzy_regression_discontinuity_local_compliance_and_fieller.md)
 37. [倾向分数的平衡性质与粗化偏差](37_propensity_balancing_scores_and_coarsening_bias.md)
 38. [倾向权重的校准与平衡误差证书](38_propensity_weight_calibration_and_balance_certificates.md)
+39. [第三十九章　两组原先就不同，怎样用变化量比较一次措施](39_two_period_difference_in_differences_and_parallel_trends.md)
+40. [第四十章　不同组在不同日期上线，为什么同一个回归系数可能反号](40_staggered_difference_in_differences_and_negative_weights.md)
+41. [第四十一章　历史走势拟合得再好，什么时候能可信地借来未来对照](41_synthetic_control_factor_alignment_and_extrapolation.md)
+42. [第四十二章　轮流假装每个单位受处理，什么条件下才是精确检验](42_synthetic_control_placebos_and_random_assignment_inference.md)
+43. [第四十三章　工具只轻轻推了一下，能不能不做除法就检验效应](43_anderson_rubin_exact_tests_and_inversion.md)
+44. [第四十四章　弱工具为什么会给出柯西尾，又为什么区间会无界](44_weak_instrument_ratios_and_unbounded_confidence.md)
+45. [第四十五章　不把所有人强行放进同一组，怎样估计改变分配倾向的效果](45_incremental_propensity_interventions_and_support_limits.md)
+46. [第四十六章　干预规则来自现有数据，影响函数为什么要多算一项](46_incremental_policy_influence_function_and_cross_fitting.md)
+47. [第四十七章　不必唯一重建隐状态，也可能唯一确定想要的平均值](47_proxy_target_identification_without_full_rank.md)
+48. [第四十八章　弱代理不必处处求逆，关键是平均值用到了哪些方向](48_weak_proxy_singular_directions_and_target_regularization.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -81,3 +91,13 @@
 第三十五、三十六章明确确定断点的潜在均值连续性识别与局部线性边界偏差方差及联合正态；再建立概率断点的局部服从者效应、共享两跳跃的协方差与弱分母极限/线性对比反演置信集合。
 
 第三十七章以有限协变量模型证明二元倾向平衡充要条件、可辨性及粗化的条件协方差偏差和区间宽度界。第三十八章刻画归一化目标权重唯一性、总变差最坏偏差、有限特征校准与结果残差的增强证书。
+
+第三十九章区分双重差分的反事实趋势和效应，用条件共同趋势识别背景标准化，并给趋势偏差敏感区间。第四十章为交错上线分解批次与日期的正权比较，展示双向固定效应在全部实际效应为正时也能给负系数。
+
+第四十一章将合成对照的历史拟合写为凸包投影，证明哪些未来因子受历史缺口控制，区分跨度缺失、噪声与外推放大。第四十二章按已知分配规律校准安慰剂排名，处理并列、不均匀设计与条件报告，区分精确检验与观察性对照。
+
+第四十三章通过正交投影给出高斯 Anderson–Rubin 的精确有限样本检验；第四十四章对照弱工具比率的柯西与重尾，并把置信集合的无界性归到第一阶段的变化。
+
+第四十五章用增量胜算规则保留原分配支持，识别效应曲线、导数和边界。第四十六章推导条件比值的影响函数，区分已知设计与未知分配规律，并证明交叉拟合的误差和极限。
+
+第四十七章从行空间研究不完备代理下的目标识别，构造观测目标唯一却因果不同的完整分布反例。第四十八章在已知有限矩阵高斯实验中区分目标弱方向，给出最坏线性风险最优正则和带偏差预算的区间。

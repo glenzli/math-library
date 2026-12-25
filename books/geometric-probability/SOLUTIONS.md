@@ -1784,3 +1784,404 @@ $$
 $\sup_{x\in T,y\in S}\langle g,x+y\rangle=\sup_{x\in T}\langle g,x\rangle+\sup_{y\in S}\langle g,y\rangle$，因为可以独立选择两项的最大点。取期望即证。给定长方体是各坐标线段 $[-a_i e_i,a_i e_i]$ 的 Minkowski 和；每条线段宽度为 $a_i\mathbb E|g_i|=a_i\sqrt{2/\pi}$，所以总宽度 $\sqrt{2/\pi}\sum_i a_i$。
 
 </div>
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+高斯噪声有均值零、方差一。直接平均得 $P_t x_j=e^{-t}x_j$；平方时的交叉项均值零，故 $P_t(x_j^2-1)=e^{-2t}x_j^2+(1-e^{-2t})-1=e^{-2t}(x_j^2-1)$。二次中心量的指数衰减系数是一次量的两倍。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+记 $K^2=\|b\|^2$，则 $\int e^{b\cdot x}d\gamma_d=e^{K^2/2}$；由一维正态变换求导或配方，$\int (b\cdot x)e^{b\cdot x}d\gamma_d=K^2e^{K^2/2}$。熵为 $K^2e^{K^2/2}-(K^2/2)e^{K^2/2}=(K^2/2)e^{K^2/2}$。另一方面 $\nabla h=bh$，所以 $\tfrac12\int\|\nabla h\|^2/h\,d\gamma_d$ 也是这个值。若要在定理的有界函数类中证明常数不能更小，可用 $h_C(x)=\exp(C\tanh((b\cdot x)/C))$ 逼近：指数绝对值至多 $|b\cdot x|$，其梯度范数至多 $\|b\|$，且两者逐点趋向线性指数及其梯度。高斯指数可积性允许熵和右边同时取极限。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+小 $\epsilon$ 保证 $h>0$，用 $(1+z)\log(1+z)=z+z^2/2+O(|z|^3)$，有界 $f$ 允许积分余项。将 $z=\epsilon f$ 与 $z=\epsilon\mathbb E f$ 的两式相减，左边为 $\epsilon^2\operatorname{Var}(f(G))/2+O(|\epsilon|^3)$。右边为 $\epsilon^2\mathbb E[\|\nabla f(G)\|^2/(1+\epsilon f(G))]/2$。除以 $\epsilon^2/2$ 再取极限，得到所需方差界。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+由反三角不等式，$|\|Ax+b\|-\|Ay+b\||\le\|A(x-y)\|\le\|A\|_{\rm op}\|x-y\|$。均值由 Cauchy–Schwarz 至多 $\sqrt{\mathbb E\|AG+b\|^2}=\sqrt{\|A\|_{\rm F}^2+\|b\|^2}$，因为交叉项期望为零。若 $A\ne0$，超过这条均值上界再加 $u>0$ 的概率至多 $\exp[-u^2/(2\|A\|_{\rm op}^2)]$；$A=0$ 时输出常数。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+$|\max_i x_i-\max_i y_i|\le\max_i|x_i-y_i|\le\|x-y\|$。令 $u=\sqrt{2\log(2/\delta)}$，定理 47.2 直接对整个最大值函数给 $\mathbb P(|f(G)-\mathbb Ef(G)|\ge u)\le\delta$。其中心是最大值自己的平均，已容纳方向变多带来的平均高度，不需要先将事件拆成各坐标上尾。
+
+</div>
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+两数的最大值等于和的一半加绝对差的一半，故 $\mathbb E F_T(G)=\tfrac12\mathbb E|G\cdot(u-v)|=\|u-v\|/\sqrt{2\pi}$。跨度就是该绝对差，均值为 $\sqrt{2/\pi}\|u-v\|=2w(T)$。若 $u=v$，两结果同为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+在（48.2）令右边不超过 $\delta$，取 $m\ge(2R^2/\epsilon^2)\log(2/\delta)$ 的整数即可。半跨度平均将 $R$ 换成 $D/2$，故要求 $m\ge[D^2/(2\epsilon^2)]\log(2/\delta)$。两者都还要求实际使用的样本数至少为一；零 Lipschitz 常数时相应读数是常数。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+逐点 $F_{T+b}(G_i)=F_T(G_i)+G_i\cdot b$，所以同一组样本的配对差是 $m^{-1}\sum_i G_i\cdot b$，方差 $\|b\|^2/m$。半跨度只用 $t-s$，平移完全消掉，两个估计逐样本就相同，差为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+$\sqrt nA$ 的各项是标准正态；所问事件等于 $\|\sqrt nA\|_{\rm op}$ 超过 $\sqrt n+\sqrt m+\sqrt n\,\epsilon$。将 $t=\sqrt n\,\epsilon$ 代入（48.3），上界为 $e^{-n\epsilon^2/2}$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+固定实现的 $T=\{q\}$，对另一份独立 $G'$ 平均，$\mathbb E(G'\cdot q)=0$，宽度为零。可用来选方向的原 $G$ 给 $F_{T(G)}(G)=\|G\|$。其平方是 $\chi_d^2$，故 $\|G\|^2/d$ 的均值一、方差 $2/d$，依概率趋一；于是 $\|G\|\ge\sqrt d/2$ 的概率趋一，与误用固定单位方向所得指数小尾完全不同。条件在 $T(G)$ 后，原 $G$ 改变了分布，不能套用（48.1）。
+
+</div>
+
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+$r=0.2$ 时有两个长空档 $0.4,0.35$，故有两个分量。不同块的点之间无论往圆的哪个方向走，都至少跨一个严格大于 $0.2$ 的空档，因此没有任何边能跨块。$r=0.36$ 时只剩 $0.4$ 一个长空档，其余相邻边连接所有点，图连通。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+把第一点转到 0，第二点坐标 $U$ 均匀。最短距离不超过 $r$ 当且仅当 $U\le r$ 或 $U\ge1-r$，概率 $2r$。两段间距不能都不大于 $r$，故 $\mathbb P(Z_r=0)=0$。生成函数给 $\mathbb P(Z_r=1)=2(1-r)-2(1-2r)=2r$，同样得到连通概率。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+指定一个长空档的概率为 $(2/3)^2$，指定两个同时长的概率为 $(1/3)^2$，指定三个为零。生成函数在 $0$ 取值给 $1-3(4/9)+3(1/9)=0$，一阶导数给 $3(4/9)-6(1/9)=2/3$；剩下 $Z_r=2$ 的概率为 $1/3$，$Z_r=3$ 不可能。圆周能够绕开一个空档，因此连通概率为 $2/3$，不是零。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+$\mathbb E Z_r=n(1-r)_+^{n-1}$。两个不同指示的协方差为 $(1-2r)_+^{n-1}-(1-r)_+^{2(n-1)}$。当 $0\le r\le1/2$，$1-2r\le(1-r)^2$；当 $r>1/2$，两处同长已无可能，所以协方差仍不为正。直观上，给一段较多长度，会挤占别段可用的总长度。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+最短圆周距离最多是 $1/2$，故 $r\ge1/2$ 时每对点都有边。另一方面，若两个间距都严格大于 $r$，其和严格超过 1，与总长度为 1 矛盾。因此长空档至多一个，按分量判据也必连通。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+该差的均值为零、方差为 $(\log n+x)^2/n\to0$，所以由 Chebyshev 不等式依概率趋零。在差小于 $\epsilon$ 的事件上，实际阈值不低于 $\log n+x-\epsilon$、不高于 $\log n+x+\epsilon$。阈值升高只减少超越数，故确定阈值的两个计数从两侧夹住实际计数；补事件概率趋零。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+圆周极限为 $e^{-\lambda}(1+\lambda)$，区间极限为 $e^{-\lambda}$，两者差 $\lambda e^{-\lambda}$，即恰好出现一个长空档的 Poisson 极限概率。$x=0$ 对应 $\lambda=1$，这个差为 $1/e$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+任取实常数 $M$，若 $x_n\to+\infty$，充分大 $n$ 时实际半径至少为 $(\log n+M)/n$。其连通概率的下极限因此不小于固定 $x=M$ 的极限；令 $M\to+\infty$，$\lambda\to0$，上下极限都为 1。若 $x_n\to-\infty$，类似地用固定 $M$ 给上界，再令 $M\to-\infty$ 使 $\lambda\to\infty$，两种连通概率都趋于零。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+有限样本有 $\mathbb E Z_{r_n}=n(1-r_n)^{n-1}$。取对数为 $\log n-(n-1)r_n+O(nr_n^2)=-x+o(1)$，所以均值趋于 $e^{-x}$。但均值不能决定 $Z_{r_n}\le1$ 的概率，例如一个恒等于 1 的变量与等概率取 0、2 的变量均值相同，落在 $\{0,1\}$ 的概率却分别为 1 与 $1/2$。还需计数的分布极限。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+圆上分量数是 $\max(1,Z)$，两个分量对应 $Z=2$，故极限为 $e^{-\lambda}\lambda^2/2$。直线每个内部长空档都切断一次，分量数是 $1+Z_{\rm int}$，两个分量对应内部长空档恰有一个，极限是 $e^{-\lambda}\lambda$。
+
+</div>
+
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$U$ 均匀于 $[0,3/2]$，可接纳第二辆当且仅当 $U\ge1$ 或 $3/2-U\ge1$。两个范围各长 $1/2$，互不重叠，概率为 $1/(3/2)=2/3$。最多停两辆，故 $f(5/2)=1+2/3=5/3$；代入递推也得 $1+[2/(3/2)](1/2)=5/3$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+该区间内 $f(x)=1+2(x-2)/(x-1)$，所以导数为 $2/(x-1)^2>0$。比较来自按第一辆车的位置平均后的函数，不声称两个不同街长下用同一反馈序列时，最终车数逐路径排序。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+被积非负，交换后得到 $\int_0^\infty f(u)\int_{u+1}^\infty e^{-sx}\,dx\,du=(e^{-s}/s)M(s)$。因 (51.1) 乘以 $x-1$ 的左端变换为 $-M'-M$，右端变换给 $e^{-s}/s^2+2e^{-s}M/s$，整理为 $M'+(1+2e^{-s}/s)M=-e^{-s}/s^2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+$H(u)/H(M)=(M/u)^2\exp(2\int_M^u e^{-v}\,dv/v)$。指数里的积分介于 0 与 $e^{-M}/M$，因为 $1/v\le1/M$。再用 $\int_M^\infty(M/u)^2du=M$，得到上下界。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+终局空余长度为街长减已放置单位长度之和，期望空余占比趋于 $1-c_*\approx0.252402$。一般地令 $Z_n$ 对每个 $n$ 都是公平 Bernoulli，均值恒为 $1/2$，但 $|Z_n-1/2|=1/2$ 几乎必然，不能依概率收敛到 $1/2$。同样的逻辑差别要求停车模型另证集中，而非从期望计算直接跳过去。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+全部 $E_k(0)=1$。故 (52.1) 给 $E'_1(0)=-2$、$E'_2(0)=-3$。式 (52.2) 的对数导数为 $-(k-1)-2e^{-t}$，在 0 时乘 $E_k(0)=1$ 给同样结果。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+只要某条内部边在 $t$ 以前响过，当时两端空则已接受，若未接受也已有一端被别的二聚体永久占用，两种情形都与最后整段全空矛盾。因此内部 $k-1$ 个时钟都晚于 $t$，概率为 $e^{-(k-1)t}$，这只是必要条件；外部边仍可能占据空段端点。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+三条边中每条最先响的概率均为 $1/3$。中间边最先接受时，两端边都被挡住，只接受一个；任一端边先接受时，另一端边与它不冲突且迟早接受，共两个。因此期望为 $(1/3)1+(2/3)2=5/3$，平均占用比例为 $2(5/3)/4=5/6$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+(52.2) 给 $E_2(t)\to0$，故两格同时空闲的概率为零。每格空闲概率 $e^{-2}$，于是恰有一格空闲的概率为 $2e^{-2}$，两格都占的概率 $1-2e^{-2}$。空闲指示协方差为 $0-(e^{-2})^2=-e^{-4}<0$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+写 $\gamma(r)=\operatorname{Cov}(I_0,I_r)$，平移不变性给
+$\operatorname{Var}(N^{-1}\sum_{i=1}^N I_i)=N^{-2}[N\gamma(0)+2\sum_{r=1}^{N-1}(N-r)\gamma(r)]$。取绝对值得上界 $[\gamma(0)+2\sum_{r\ge1}|\gamma(r)|]/N$。协方差趋零本身不限制这个级数的大小，不能从相同推导得到 $1/N$ 速率；例如缓慢衰减的幂次相关会在这个和中累积。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+两个点的每一坐标谁大，各自是独立公平比较。因此某一个指定点支配另一个的概率 $2^{-d}$，两种方向互斥，得 $P(M_2=1)=2^{1-d}$、$P(M_2=2)=1-2^{1-d}$。所以 $EM_2=2-2^{1-d}$。式（53.1）第一项积分展开 $1-v$，用 $\int_0^1 v^{a-1}(-\log v)^{d-1}dv=(d-1)!/a^d$，也给 $2(1-2^{-d})$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+三维时 $EM_n=ET_n^2/2$，指数间隔分别有均值 $1/k$、方差 $1/k^2$ 且互相独立，故 $ET_n^2=H_n^2+H_n^{(2)}$。对 $n=3$，$H_3=11/6$、$H_3^{(2)}=49/36$；均值为 $(121/36+49/36)/2=85/36$。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+独立纪录指示量给 $E[s^{M_n}]=\prod_{k=1}^n(1+(s-1)/k)$。只有第一项记录时，概率 $\prod_{k=2}^n(1-1/k)=1/n$。每项皆为记录时，概率 $\prod_{k=1}^n1/k=1/n!$。对 $n=1$ 两种事件相同，公式均为一。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+对于连续分布，概率积分变换使 $F(X)$ 均匀，两个独立均匀值相等的概率为零。原函数非减，故严格顺序唯一可能丢失于变换后出现并列；这在有限样本的所有对和坐标上取并集仍是零概率事件。坐标独立使变换后的点在立方体均匀，所以可以用均匀模型的全部偏序计数结果。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+每对可比较概率 $2^{1-d}$，因此存在可比较对的概率不超过 $\binom n2 2^{1-d}=n(n-1)2^{-d}$。若 $d\ge(2+\delta)\log_2 n$，该界至多 $n^{-\delta}$，所以 $P(M_n=n)\to1$。这是维数随样本增大的另一个区间，不和固定维数的对数公式矛盾。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+一维 $EM_{n+1}=1$，故 $EV_n=1/(n+1)$；二维 $EM_{n+1}=H_{n+1}$，所以 $EV_n=H_{n+1}/(n+1)$。二维前沿点数逐渐增至对数规模，而未覆盖体积的平均却以 $(\log n)/n$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+第一组 $v=w=1/2,c=1/4$。两个空置事件交概率 $(1/4)^n$ 正好等于各自概率 $(1/2)^n$ 的乘积，因此独立。第二组 $v=w=c=1/4$，两指示量实际是同一伯努利变量；协方差为 $(3/4)^n[1-(3/4)^n]$，对 $n\ge1$ 严格为正。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+$V_1=1-X_{11}X_{12}$，两个分量独立均匀。期望 $1-(1/2)^2=3/4$，方差等于乘积的方差 $(1/3)^2-(1/2)^4=7/144$。两个二维点可比较概率 $1/2$，故 $EM_2=3/2$，一半正是 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+给定原样本后，未支配的探测数量服从参数 $r,V_n$ 的二项分布；比例的条件均值 $V_n$，条件方差 $V_n(1-V_n)/r$。全方差给
+$\operatorname{Var}(\widehat V_{n,r})=\operatorname{Var}(V_n)+E[V_n(1-V_n)]/r$。
+用 $EV_n$ 的平方归一化，第一项趋零，第二项至多 $1/(rEV_n)$。所以只要 $rEV_n\to\infty$，例如 $r(\log n)^{d-1}/n\to\infty$，就有结论。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+$P(V_n>u)=(1-u)^n$（$0\le u\le1$）。积分给均值 $1/(n+1)$、二阶矩 $2/[(n+1)(n+2)]$，故方差 $n/[(n+1)^2(n+2)]$。对固定 $y\ge0$，$P(nV_n>y)=(1-y/n)^n\to e^{-y}$，得到单位指数极限。相对方差等于 $n/(n+2)\to1$，并没有趋零。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+支撑函数取各顶点投影的最大值，即 $h(\theta)=\max(0,3\cos\theta,4\sin\theta)$。横向宽度 $3$，竖向宽度 $4$。每条边的绝对投影在半圈上的积分是其长度的两倍，三条边长度是 $3,4,5$；投影总变差又等于宽度的两倍，故宽度积分是 $3+4+5=12$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+三种排列的部分和（从零起）是 $(0,3,1,2)$、$(0,-2,-1,2)$、$(0,1,4,2)$。各自最后纪录增量为 $0,2,0$，总和为 $2=(3-2+1)^+$。原来固定顺序的最后一步不抬高纪录，不能把它等同净涨幅；循环平均把起点的偏向消掉了。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+同向、反向、正交的概率依次为 $1/4,1/4,1/2$，末点半径分别为 $2,0,\sqrt2$，故 $\mathbb E\|S_2\|=(1+\sqrt2)/2$。步一半径恒一，公式给 $(5+\sqrt2)/2$。直接的凸包周长三种分别为 $4,2,2+\sqrt2$，第一、二种线段使用双倍长度；加权仍为 $(5+\sqrt2)/2$。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+由 $x^{-1/2}$ 递减，
+$$
+2\sqrt{n+1}-2\le\sum_{k=1}^n k^{-1/2}\le 1+\int_1^n x^{-1/2}\,dx=2\sqrt n-1.
+$$
+因此 $2\sqrt n-\sum k^{-1/2}$ 至少一、至多二；乘上 $\sqrt{2\pi T/n}$ 即得要求的误差尺度。公式的网格输入若非等间距，增量不再同律，这个精确求和不能照搬。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+可交换两步总是先走出一段再折回，凸周长 $2\|v\|$，右边因 $S_2=0$ 也为 $2\|v\|$。固定 $(v,-2v)$ 时凸包是 $-v$ 至 $v$ 的线段，周长 $4\|v\|$；若误套公式会得 $2(\|v\|+\|v\|/2)=3\|v\|$。循环恒等式本身照样成立，但没有可交换性不能把单一顺序的纪录均值与所有循环平均等同。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+$h'=\langle c,u_\theta^\perp\rangle$。展开 $h^2$ 时，线性交叉项因 $\int_0^{2\pi}u_\theta d\theta=0$ 消去；$\langle c,u_\theta\rangle^2$ 和 $\langle c,u_\theta^\perp\rangle^2$ 的角积分相同，因为相差平移四分之一圈。只剩常数 $R^2$ 的半积分 $\pi R^2$。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+第一象限 $h=a(\cos\theta+\sin\theta)$，$h'=a(\cos\theta-\sin\theta)$，故差为 $4a^2\sin\theta\cos\theta$。对称性给其他象限的对应绝对值。第一象限积分是 $2a^2$，乘四再乘 $1/2$，得 $4a^2$。轴向只有有限个角度，不改变积分，并不需要在那里定义导数。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+用尾积分 $\mathbb E M_G=\int_0^\infty e^{-2a^2/T}\,da=\sqrt{\pi T}/(2\sqrt2)$，以及 $\mathbb E M_G^2=\int_0^\infty e^{-2z/T}\,dz=T/2$。第一式乘 $2\pi$ 是平均周长，第二个只给面积公式里的 $\pi\mathbb E h^2$ 项，还须扣除横向平方的 $\pi T/6$。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+桥在固定 $t$ 的方差是 $t-t^2/T$。代入平均时刻得 $T/4$，但正确值是 $\mathbb E\tau_G-\mathbb E\tau_G^2/T=T/2-T/3=T/6$。代入均值会多扣 $\pi(T/4-T/6)=\pi T/12$，便把平均面积错算小为 $\pi T/4$。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+线性变换与凸包可交换，面积乘行列式 $ab$，所以 $\mathbb E A=\pi Tab/2$。沿角度 $\theta$ 的投影仍是一维布朗运动，其标准差缩放为 $\sqrt{a^2\cos^2\theta+b^2\sin^2\theta}$，故
+$$
+\mathbb E L=\sqrt{2T/\pi}\int_0^{2\pi}\sqrt{a^2\cos^2\theta+b^2\sin^2\theta}\,d\theta.
+$$
+$a=b$ 时积分是 $2\pi a$，面积与周长分别按 $a^2$ 与 $a$ 缩放，与等比例缩放一致。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+$n=3$，周长积分前系数是 $12$，而 $\int_0^1(1-d)\sin(\pi d)\,dd=1/\pi$（分部积分），故 $\mathbb E L_3=12/\pi$。面积积分前系数为 $3$，$\int_0^1(1-d)\sin(2\pi d)\,dd=1/(2\pi)$，因此 $\mathbb E A_3=3/(2\pi)$，后一积分保留全部有向面积的符号。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+等间距时 $S_{3,n}=n^{-2}$、$S_{5,n}=n^{-4}$，代入确定性 Taylor 界得到 $n^2P_n\to\pi^3/3$、$n^2B_n\to 2\pi^3/3$。随机均值的同尺度常数分别是 $2\pi^3,4\pi^3$，恰好各为对应正多边形常数的六倍。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+$\mathbb E S_{5,n}=120/[(n+1)(n+2)(n+3)(n+4)]$。所以
+$$
+\left|\mathbb E P_n-\frac{2\pi^3}{(n+1)(n+2)}\right|
+\le\frac{2\pi^5}{(n+1)(n+2)(n+3)(n+4)}.
+$$
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+由指数矩 $\mathbb E E^k=k!$，$\operatorname{Var}(E^3)=720-6^2=684$，$\operatorname{Cov}(E^3,E)=24-6=18$，$\operatorname{Var}(E)=1$。故 $\operatorname{Var}(E^3-18E)=684+324-648=360$。归一化分母 $\bar E^3$ 与分子同样随机，它的一阶 Delta 项为 $-18(\bar E-1)$；若把它错误地固定为一，就只会用分子的方差 $684$，忽略分母引入的共同约束和协方差。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+$n^2B_n\to4\pi^3$，$n^2P_n\to2\pi^3>0$，由连续映射得比值依概率趋二。由联合极限对 $(x,y)\mapsto y-2x$ 应用连续映射，中心常数也相消，可得 $n^{5/2}(B_n-2P_n)\Rightarrow0$，等价于依概率趋零。某尺度上趋零不确定其他尺度的极限；要恢复更高阶的非退化极限，需要进一步计算三次项相消后的五次项。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+正多边形的 $S_{5,n}=n/n^5=n^{-4}$，$S_{7,n}=n^{-6}$，故 $n^4H_n\to\pi^5/10$。随机多边形的常数为 $12\pi^5$，与此前相比为 $120$ 倍，正好来自单位指数的五阶矩 $5!=120$。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+$n=3,k=2$ 时，一阶矩为 $2!/(n+1)=1/2$，二阶矩为
+$$
+\frac{3\cdot4!+3\cdot2\cdot(2!)^2}{3\cdot4\cdot5\cdot6}=\frac{96}{360}=\frac4{15}.
+$$
+方差为 $4/15-1/4=1/60$。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+$\operatorname{Cov}(E^2,E^3)=120-2\cdot6=108$，$\operatorname{Cov}(E^2,E)=6-2=4$，$\operatorname{Cov}(E^3,E)=24-6=18$，故修正后的协方差为 $108-18\cdot4-4\cdot18+4\cdot18=36$。一般公式 $\Sigma_{23}=5!-(1+6)2!3!=120-84=36$，一致。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+设第一极限坐标为 $U$，第二为 $V$。相关为 $960\pi^8/\sqrt{40\pi^6\cdot32544\pi^{10}}=960/\sqrt{1301760}$，严格介于零和一。取 $V-24\pi^2U$ 后，协方差变为 $960\pi^8-(24\pi^2)40\pi^6=0$，残差方差为 $(32544-960^2/40)\pi^{10}=9504\pi^{10}>0$。联合正态经线性变换仍联合正态，所以这两个极限坐标独立。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+$2P_n-B_n=H_n$ 且 $n^4H_n\to12\pi^5$，故 $n^{5/2}(B_n-2P_n)=-n^{-3/2}n^4H_n\to0$。另一方面 $n^{9/2}H_n=\sqrt n\,n^4H_n\to+\infty$（依概率），因为后一个因子趋正数。要得到定理中的高斯极限必须减去发散的中心 $12\pi^5\sqrt n$，等价地先减去原量中心 $12\pi^5/n^4$ 再乘 $n^{9/2}$。
+
+</div>

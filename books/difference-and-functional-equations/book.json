@@ -149,6 +149,16 @@
       "title": "第二十七章　吸引固定点附近，归一化轨道怎样给出精确乘法坐标"
     },
     {
+      "id": "harmonic-step-recurrences-and-power-law-forcing",
+      "file": "28_harmonic_step_recurrences_and_power_law_forcing.md",
+      "title": "第二十八章　每步只消掉一点误差，为什么有时还会多出一个对数"
+    },
+    {
+      "id": "jordan-blocks-and-logarithms-in-harmonic-step-recurrences",
+      "file": "29_jordan_blocks_and_logarithms_in_harmonic_step_recurrences.md",
+      "title": "第二十九章　没有外力，为什么耦合模态也能产生对数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

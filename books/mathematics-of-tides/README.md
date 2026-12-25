@@ -27,6 +27,10 @@
 19. [越聚越窄的内波束，在哪里被黏性截住](19_viscous_internal_wave_spectrum_and_cubic_cutoff.md)
 20. [单频潮流椭圆与正反旋转分解](20_tidal_current_ellipse_and_rotary_decomposition.md)
 21. [阻尼与旋转受迫的潮流响应及能量](21_damped_rotating_tidal_velocity_and_rotary_resonance.md)
+22. [旋转浅水中地转模态的衰减](22_rayleigh_damped_poincare_geostrophic_and_long_wave_roots.md)
+23. [潮势传递、低频极限与耗散](23_rotating_tidal_potential_susceptibility_and_low_frequency_crossover.md)
+24. [潮波的前沿陡到成了间断，哪一笔账仍要算平](24_shallow_water_bore_jump_entropy_and_energy_loss.md)
+25. [两段浅水流突然接起来，中间的水深怎样决定](25_riemann_wave_curves_and_dry_gap_threshold.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +47,7 @@
 第十八章从相位匹配推出梯形盆地的四段回归与聚焦；第十九章将弱黏性与几何压缩化为可迭代的三次截止频谱。
 
 第二十章用矩阵和复旋转分量推导单频潮流椭圆的几何、协方差与转向；第二十一章比较阻尼旋转线性受迫的正反响应、瞬态和周期能量。
+
+第二十二章把动量摩擦放进旋转浅水方程，比较地转慢支与行波的衰减；第二十三章从潮势传递函数解释两个低频极限为何不交换。
+
+第二十四章在非线性浅水模型中推导涌潮的质量、动量跳跃条件和单位质量水头损失；第二十五章用两族波曲线求唯一正水深中态，并刻画稀疏扇交接或出现干区的阈值。

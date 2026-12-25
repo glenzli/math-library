@@ -119,6 +119,86 @@
       "title": "第二十一章　加上一点黏性后，剪切让涡量在哪个时标上真的变小"
     },
     {
+      "id": "couette-resolvent-and-sharp-forced-response",
+      "file": "22_couette_resolvent_and_sharp_forced_response.md",
+      "title": "第二十二章　不断推一个有剪切的流，稳态响应能有多大"
+    },
+    {
+      "id": "time-dependent-shear-variance-and-uniform-dissipation",
+      "file": "23_time_dependent_shear_variance_and_uniform_dissipation.md",
+      "title": "第二十三章　剪切会反向时，搅动过的时间还算不算"
+    },
+    {
+      "id": "rayleigh-shear-instability-and-howard-semicircle",
+      "file": "24_rayleigh_shear_instability_and_howard_semicircle.md",
+      "title": "第二十四章　一般平行剪切会不会放大一条波，曲率和速度范围能排除什么"
+    },
+    {
+      "id": "piecewise-linear-mixing-layer-edge-modes-and-exact-cutoff",
+      "file": "25_piecewise_linear_mixing_layer_edge_modes_and_exact_cutoff.md",
+      "title": "第二十五章　剪切层两侧各有一道涡量变化，为什么只有一段波数能长大"
+    },
+    {
+      "id": "taylor-aris-dispersion-covariance-and-channel-cell-problem",
+      "file": "26_taylor_aris_dispersion_covariance_and_channel_cell_problem.md",
+      "title": "第二十六章　管道里各层流速不同，为什么一团染料后来仍能用扩散来描述"
+    },
+    {
+      "id": "reflecting-channel-martingale-clt-and-early-time-shear-spread",
+      "file": "27_reflecting_channel_martingale_clt_and_early_time_shear_spread.md",
+      "title": "第二十七章　刚入水时染料团越拉越长，过久了为何收敛到扩散尺度"
+    },
+    {
+      "id": "shallow-water-kdv-and-solitary-pulses",
+      "file": "28_shallow_water_kdv_balance_and_exact_solitary_pulses.md",
+      "title": "第二十八章　波峰本来更快，为什么有一类浅水波可以不变形"
+    },
+    {
+      "id": "kdv-solitary-wave-orbital-stability",
+      "file": "29_kdv_solitary_wave_constrained_energy_and_orbital_stability.md",
+      "title": "第二十九章　给孤立波加一个小扰动，为什么只要找得到它的新位置"
+    },
+    {
+      "id": "kdv-hirota-two-soliton-phase-shifts",
+      "file": "30_kdv_hirota_two_soliton_collision_and_phase_shifts.md",
+      "title": "第三十章　快的孤立波追上慢波，两列波还能按原样分开吗"
+    },
+    {
+      "id": "kdv-lax-and-darboux-reflectionless-wells",
+      "file": "31_kdv_lax_spectrum_and_darboux_reflectionless_wells.md",
+      "title": "第三十一章　两支波重叠时，还能从谱上把它们分开吗"
+    },
+    {
+      "id": "miura-transform-signs-and-kink-to-soliton",
+      "file": "32_miura_transform_signs_and_kink_to_soliton.md",
+      "title": "第三十二章　一条从负值过渡到正值的波，怎样变成一座孤立峰"
+    },
+    {
+      "id": "periodic-miura-inverse-via-positive-floquet-solutions",
+      "file": "33_periodic_miura_inverse_via_positive_floquet_solutions.md",
+      "title": "第三十三章　周期势反求 Miura 变量，为什么一般有两种答案"
+    },
+    {
+      "id": "periodic-kdv-floquet-monodromy-and-isospectral-flow",
+      "file": "34_periodic_kdv_floquet_monodromy_and_isospectral_flow.md",
+      "title": "第三十四章　水面一圈圈地变形，为什么谱带的边界还在原处"
+    },
+    {
+      "id": "cnoidal-kdv-lame-one-gap-and-commuting-operator",
+      "file": "35_cnoidal_kdv_lame_one_gap_and_commuting_operator.md",
+      "title": "第三十五章　为什么这一条周期浅水波只打开一个有限谱隙"
+    },
+    {
+      "id": "three-point-vortices-side-length-reduction-and-integrals",
+      "file": "36_three_point_vortices_side_length_reduction_and_integrals.md",
+      "title": "第三十六章　三点涡的三角形怎样变形，哪些量能只用边长表示"
+    },
+    {
+      "id": "three-vortex-selfsimilar-collapse-and-logarithmic-rotation",
+      "file": "37_three_vortex_selfsimilar_collapse_and_logarithmic_rotation.md",
+      "title": "第三十七章　三角形保持形状却在有限时刻缩成一点，守恒量为什么不禁止它"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

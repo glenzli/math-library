@@ -28,6 +28,20 @@
 19. [丢掉一个因子为什么不会增加相对熵](19_joint_convexity_data_processing_and_strong_subadditivity.md)
 20. [投影测量熵不确定性及互无偏基](20_projective_entropy_uncertainty_and_mutually_unbiased_bases.md)
 21. [含量子旁信息的条件熵不确定性](21_conditional_entropy_uncertainty_with_quantum_side_information.md)
+22. [只在一个因子上转置，能看出哪些纠缠](22_partial_transpose_and_pure_state_negativity.md)
+23. [三组配对相关值，怎样围出一只可分态的八面体](23_bell_diagonal_separability_and_pauli_octahedron.md)
+24. [四个相关值合起来，怎会越过经典的二却过不了两倍根号二](24_chsh_local_bound_and_tsirelson_operator_square.md)
+25. [拿到一个两比特态，哪四个测量方向最能拉开经典界](25_two_qubit_chsh_correlation_singular_values_and_noise_threshold.md)
+26. [量子态不能先读一遍再修，怎样只知道错在哪里](26_quantum_error_correction_knill_laflamme_and_syndromes.md)
+27. [一个部件整个丢了，剩下的部件还存着完整的量子态吗](27_known_erasure_reference_decoupling_and_quantum_singleton_bound.md)
+28. [振幅阻尼通道及其可降级阈值](28_qubit_amplitude_damping_and_degradability.md)
+29. [相干信息、无辅助量子容量与阻尼阈值](29_amplitude_damping_coherent_information_and_capacity_threshold.md)
+30. [第三十章　离散能级连上长链之后，为什么有时仍然留得住一点激发](30_discrete_state_chain_resolvent_and_bound_threshold.md)
+31. [第三十一章　刚开始不按指数下降，很久之后为什么仍然不按指数下降](31_unitary_survival_band_edge_and_threshold_decay.md)
+32. [一维 Dirac 界面为什么会留住一个零能态](32_one_dimensional_dirac_mass_wall_chiral_zero_mode_and_index.md)
+33. [质量墙变宽时，零模之外还会出现多少对束缚态](33_dirac_tanh_wall_partner_potentials_and_bound_spectrum.md)
+34. [第三十四章　一维量子谐振子为什么有一列完整的离散能级](34_harmonic_oscillator_hermite_basis_and_self_adjoint_spectrum.md)
+35. [第三十五章　量子振子的波包可以转一圈回来，为什么宽度不总是圆形](35_coherent_gaussian_states_and_covariance_rotation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +56,17 @@
 第十四章刻画混态纯化的全部环境自由度和最大重叠；第十五章用效应算子和两类迹范数估计比较迹距离与保真度。
 
 第二十章用相对熵数据处理证明投影测量熵界及互无偏基取等情形；第二十一章证明含量子旁信息的条件熵不确定性，并比较纯纠缠与经典记录。
+
+第二十二章从 Schmidt 分解读出纯态部分转置的负谱；第二十三章用三轴混合给出 Bell 对角态可分区域的精确判定。
+
+第二十四章从条件局部模型与算符平方得到 CHSH 的两个界；第二十五章用两比特相关矩阵给出最优方向、退化测量约定与纠缠和违反阈值的区别。
+
+第二十六章把有限维通道的精确恢复化成可检查的码空间矩阵条件；第二十七章用部分迹和熵证明已知擦除的逻辑维数界，并构造四比特取等例子。
+
+第二十八章从单激发等距嵌入推导振幅阻尼的互补通道与降级阈值；第二十九章用相干信息证明无辅助量子容量的单次公式，并求衰减临界点左侧的容量斜率。
+
+第三十章求离散态连接半无限链的谱测度、带边阈值与束缚权重；第三十一章从幺正谱积分推出短时二次律、两类带边长尾与残余概率。
+
+第三十二章证明一维 Dirac 质量符号与手征零模、Fredholm 指标；第三十三章由伙伴势递降穷尽双曲正切界面的开隙谱并计算附加态到达带边的尺度。
+
+第三十四章建立一维谐振子的 Hermite 完备基、自伴谱与微分算子图核心；第三十五章构造相干态，从位置动量的行列式不确定性等号刻画高斯态，证明谐振演化中的协方差精确旋转。

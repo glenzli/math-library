@@ -68,6 +68,15 @@
 48. [没有向量梯度可相加，为什么轮流沿几个能量下降仍会逼近它们的总梯度流](48_cat_zero_lie_trotter_resolvent_and_semigroup_splitting.md)
 49. [先走一个无约束下降步再投影回来，能否逼近始终留在凸集内的梯度流](49_cat_zero_projected_resolvent_flows_and_convex_constraints.md)
 
+50. [正曲率上界下，中点平方距离比较怎样变成带半径限制的余弦比较](50_cat_positive_cosine_interpolation_and_local_squared_convexity.md)
+51. [在正曲率的小球内，怎样构造唯一重心、最近点与最小包围球](51_cat_positive_local_barycenters_projections_and_stability.md)
+
+52. [没有向量平均，怎样用每个方向的一阶矩精确判定重心为何会粘在树的分叉点](52_cat_zero_barycenter_directional_criterion_and_tree_stickiness.md)
+53. [三脚树上的样本均值为何有时停止波动，有时却只有半边正态极限](53_tripod_empirical_barycenters_and_critical_limit_laws.md)
+
+54. [树上的最优运输为什么能逐条边计算，而无需寻找所有点对的耦合](54_tree_wasserstein_one_cut_flux_and_transport.md)
+55. [为什么树距离可以被平方 Hilbert 距离表示，又如何从距离平均识别整个概率分布](55_tree_strong_negative_type_and_energy_distance.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -103,3 +112,9 @@
 第四十六、四十七章以双时间平方距离插值建立不同近端步长的直接比较，构造无紧性要求的连续 EVI 收缩半群；从实值距离函数证明度量速度存在，以 EVI 和离散耗散夹成能量等式并推导能量率及有限停止判据。
 
 第四十八章推广双时间 EVI 比较到有二阶容差的近端网格，证明任意次序的有限凸能量近端与连续流 Lie–Trotter 乘积及显式误差；第四十九章用凸集投影的平方距离耗散证明限制流的投影乘积，并构造固定步长假不动点与限制极小点不同的反例。
+
+第五十、五十一章由球面余弦插值证明CAT正曲率小球凸性和半径限制的平方强凸；再为完备空间中的约束重心、投影及包围中心建立存在唯一、方差及Wasserstein/Hausdorff稳定性，并给非扩张与大球失效反例。
+
+第五十二、五十三章由CAT(0)第一变分与强凸性证明全方向重心判据，转成实树分支一阶矩及Wasserstein严格粘滞；再用三脚树精确经验均值公式推导最终固定、单临界截断正态及两临界/非中心普通正态极限。
+
+第五十四、五十五章用下游切口质量、无回路路径流分解和离散逼近证明有限度量树 Wasserstein 一精确公式与最优 Lipschitz 势，再用路径指示 Hilbert 嵌入给强负型、能量距离与运输比较及指数正定核。

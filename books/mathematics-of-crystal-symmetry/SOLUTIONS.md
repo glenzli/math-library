@@ -1121,3 +1121,79 @@ $$
 **解 25.5。** 体心格的角波数倒格是 $4\pi F$，因此其第一布里渊区为放大 $4\pi$ 的菱形十二面体，最远边界点的距离为 $4\pi\cdot(1/2)=2\pi$。面心格的角波数倒格是 $4\pi B$，第一布里渊区为放大 $4\pi$ 的截角八面体，最远距离为 $4\pi\cdot(\sqrt5/4)=\pi\sqrt5$。这两个半径来自倒格原胞，而不是原晶格的同名胞。
 
 </div>
+
+## 第二十六章
+
+[回到本章习题](26_quadratic_polar_tensors_and_tetrahedral_selection.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 只有第一个输出分量在反射下变号，所以 $P_1$ 只能由 $x_1x_2,x_1x_3$ 两项组成；$P_2,P_3$ 均由 $x_1^2,x_2^2,x_3^2,x_2x_3$ 四项组成。三分量独立计数，得到 $2+4+4=10$ 个实系数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 输入 $(0,1,1)$，得到 $(a,0,0)$，只有第一分量可能非零；输入 $(1,0,1)$，得到 $(0,b,0)$，只有第二分量可能非零。若对应未知系数本来就是零，输出也为零，不能把“允许”理解成必非零。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 令 $A$ 交换前两坐标。$P(Ax)=a(x_1x_3,x_3x_2,x_2x_1)$，正好交换原输出的前两分量，故协变。每个 $P_i x_i$ 都为 $a x_1x_2x_3$，所以 $P(x)\cdot x=3a x_1x_2x_3$；任一坐标为零时，该响应在输入方向上的投影为零，不代表所有输出为零。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 第一分量中的 $a x_2x_3$ 同时来自 $Q_{123}x_2x_3$ 与 $Q_{132}x_3x_2$，两系数相等，所以各为 $a/2$。其它分量同理，得
+$$
+ Q_{123}=Q_{132}=Q_{231}=Q_{213}=Q_{312}=Q_{321}=a/2 .
+$$
+其它位置取零。若 $a=0$，当然连这六个位置也为零；$a/2$ 是在对 $j,k$ 双重求和的约定下给出的系数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 当 $A=-I$，输出因子 $(\det A)A=(-1)(-I)=I$，所以要求 $P(-x)=P(x)$，正是齐次二次项已有的偶性，并没有额外约束。例如 $P(x)=(x_1^2+x_2^2+x_3^2,0,0)$ 满足这个只含单位元与反演的轴向协变条件。若再加入其它对称，就要另行检验。
+
+</div>
+
+## 第二十七章
+
+[回到本章习题](27_axial_point_groups_and_quadratic_angular_harmonics.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 横向要权重奇数，只有 $wz$ 和 $\bar wz$，故 $p=a wz+b\bar w z$，$a,b$ 各为复数。轴向可有 $w^2,\bar w^2,w\bar w,z^2$，实值约束下可写 $P_3=c|w|^2+d z^2+\operatorname{Re}(e w^2)$，其中 $c,d$ 为实数、$e$ 为复数。两部分各四个实系数，共八个。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 取 $(w,z)=(1,0),(0,1),(1,1)$。第一份输出横向为 $b$、轴向为 $c$；第二份横向为零、轴向为 $d$；第三份横向为 $a+b$、轴向为 $c+d$。因此前两份定出 $b,c,d$，第三份横向减去 $b$ 得 $a$，轴向也提供一次一致性核查。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 横向输出为 $p=|b|R^2 e^{i(\beta-2\phi)}$。乘 $e^{-i\phi}$ 后取实部，得到同向投影 $|b|R^2\cos(\beta-3\phi)$，平方为 $|b|^2R^4\cos^2(\beta-3\phi)$。最大值出现在 $\phi=\beta/3+j\pi/3$，$j\in\mathbb Z$，在一圈中恰有六个。它不再需要某个给定的镜面方向来对齐峰位。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 在镜面坐标，输入是 $w'=e^{-i\phi_0}w$，输出为 $p'=b\bar w'^{\,2}$，且 $b$ 为实数。转回实验室坐标得
+$$
+ p=e^{i\phi_0}p'=b e^{3i\phi_0}\bar w^2 .
+$$
+所以同向投影是 $bR^2\cos\big(3(\phi-\phi_0)\big)$。这里实验室的角度和镜面角度必须用同一旋转方向度量。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 六重旋转时，可选权重范围 $[-2,2]$ 内，与一同余的只有一；与零同余的只有零。这与四重旋转在这两个输出权重的筛选相同，故同为 $p=a wz$、$P_3=c|w|^2+d z^2$。加入指定镜面后 $a$ 必实，$c,d$ 已实，故都有三个实自由度。这个一致只针对这里的二次极向量响应，不意味着两个点群所有高次响应相同。
+
+</div>

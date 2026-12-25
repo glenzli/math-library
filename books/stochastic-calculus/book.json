@@ -179,6 +179,104 @@
       "title": "第三十三章　反射扩散的时间平均怎样波动，边界推动又有多快"
     },
     {
+      "id": "deterministic-brownian-shifts-and-energy-singularity",
+      "file": "34_deterministic_brownian_shifts_and_energy_singularity.md",
+      "title": "第三十四章　给整条布朗路径加一个趋势，什么时候只是重新称重"
+    },
+    {
+      "id": "brownian-bridge-prefix-density-and-endpoint-singularity",
+      "file": "35_brownian_bridge_prefix_density_and_endpoint_singularity.md",
+      "title": "第三十五章　指定布朗路径的终点，为什么每个前缀都可重新称重而整条不行"
+    },
+    {
+      "id": "diffusion-initial-derivatives-by-path-steering",
+      "file": "36_diffusion_initial_derivatives_by_path_steering.md",
+      "title": "第三十六章　函数没有导数，扩散为什么还能给出初值的变化率"
+    },
+    {
+      "id": "linear-gaussian-diffusion-gramian-and-sharp-smoothing",
+      "file": "37_linear_gaussian_diffusion_gramian_and_sharp_smoothing.md",
+      "title": "第三十七章　有些坐标没有直接噪声，扩散仍能沿哪些方向变平滑"
+    },
+    {
+      "id": "brownian-bridge-barrier-reflection-and-killed-kernels",
+      "file": "38_brownian_bridge_barrier_reflection_and_killed_kernels.md",
+      "title": "第三十八章　两个端点都在界内，布朗路径中间越界的概率是多少"
+    },
+    {
+      "id": "bridge-grid-crossing-and-conditional-simulation",
+      "file": "39_bridge_grid_crossing_and_conditional_simulation.md",
+      "title": "第三十九章　只有一串离散读数，怎样精确补回漏看的越界"
+    },
+    {
+      "id": "euler-weak-error-generator-and-semigroup-telescope",
+      "file": "40_euler_weak_error_generator_and_semigroup_telescope.md",
+      "title": "第四十章　单条模拟轨迹有误差，为什么平均读数可能更准"
+    },
+    {
+      "id": "ou-time-discretization-invariant-bias-and-trapezoid",
+      "file": "41_ou_time_discretization_invariant_bias_and_trapezoid.md",
+      "title": "第四十一章　让数值过程跑很久，平稳方差会不会也跟着对"
+    },
+    {
+      "id": "scalar-smooth-approximation-and-stratonovich-correction",
+      "file": "42_scalar_smooth_approximation_and_stratonovich_correction.md",
+      "title": "第四十二章　用折线逼近布朗运动，普通微分方程会选中哪个随机方程"
+    },
+    {
+      "id": "planar-loops-and-iterated-area-corrections",
+      "file": "43_planar_loops_and_iterated_area_corrections.md",
+      "title": "第四十三章　两条噪声路径看起来一样，为什么记下的面积会不同"
+    },
+    {
+      "id": "brownian-straddling-zero-times-via-excursion-gaps",
+      "file": "44_brownian_straddling_zero_times_via_excursion_gaps.md",
+      "title": "第四十四章　看着一段没碰零的布朗路径，前后两个零点在哪里"
+    },
+    {
+      "id": "brownian-excursion-observed-height-and-two-sided-bridge",
+      "file": "45_brownian_excursion_observed_height_and_two_sided_bridge.md",
+      "title": "第四十五章　只知道最后零点，与知道前后零点，看到的高度不同"
+    },
+    {
+      "id": "skew-brownian-excursion-signs-and-interface-kernel",
+      "file": "46_skew_brownian_excursion_signs_and_interface_kernel.md",
+      "title": "第四十六章　在零点偏向一侧，怎样修改布朗运动而不改它的距离"
+    },
+    {
+      "id": "skew-brownian-occupation-and-generalized-arcsine",
+      "file": "47_skew_brownian_occupation_and_generalized_arcsine.md",
+      "title": "第四十七章　每次游程偏向正侧，整段占用比例就接近这个概率吗"
+    },
+    {
+      "id": "brownian-meander-and-endpoint-change-of-measure",
+      "file": "48_brownian_meander_and_endpoint_change_of_measure.md"
+    },
+    {
+      "id": "meander-endpoint-bridges-and-excursion-limits",
+      "file": "49_meander_endpoint_bridges_and_excursion_limits.md"
+    },
+    {
+      "id": "levy-planar-area-radial-transform-and-endpoint-kernel",
+      "file": "50_levy_planar_area_radial_transform_and_endpoint_kernel.md",
+      "title": "第五十章　平面布朗路绕过多少有向面积：从随机积分到双曲余弦"
+    },
+    {
+      "id": "brownian-bridge-area-and-independent-series-simulation",
+      "file": "51_brownian_bridge_area_and_independent_series_simulation.md",
+      "title": "第五十一章　只知道布朗路的终点，怎样补出它没有记录的面积"
+    },
+    {
+      "id": "sticky-brownian-local-time-clock-and-interface",
+      "file": "52_sticky_brownian_local_time_clock_and_interface.md",
+      "title": "第五十二章　轨道不在零点等一整段，却能在那里花掉正时间"
+    },
+    {
+      "id": "sticky-brownian-resolvent-and-zero-atom",
+      "file": "53_sticky_brownian_resolvent_and_zero_atom.md",
+      "title": "第五十三章　把钟停在一个随机时刻，能否真的捉到零点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

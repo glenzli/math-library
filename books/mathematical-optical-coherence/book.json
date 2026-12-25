@@ -134,6 +134,26 @@
       "title": "第二十四章　四点闭环的相干圆盘交集与闭合相位"
     },
     {
+      "id": "joint-gaussian-intensity-laplace-and-principal-minors",
+      "file": "25_joint_gaussian_intensity_laplace_and_principal_minors.md",
+      "title": "第二十五章　如果把全部亮度分布都测下来，还会忘掉什么"
+    },
+    {
+      "id": "cactus-coherence-intensity-and-independent-cycle-reversals",
+      "file": "26_cactus_coherence_intensity_and_independent_cycle_reversals.md",
+      "title": "第二十六章　两条闭环可以各自反向，亮度分布还是一模一样吗"
+    },
+    {
+      "id": "partial-coherence-transmission-cross-coefficients",
+      "file": "27_partial_coherence_transmission_cross_coefficients.md",
+      "title": "第二十七章　两个频率各自都能过镜头，为什么却不一定能合成条纹"
+    },
+    {
+      "id": "weak-object-transfer-and-opposite-illumination-phase",
+      "file": "28_weak_object_transfer_and_opposite_illumination_phase.md",
+      "title": "第二十八章　把照明方向反过来，怎样从亮度中分出物体的相位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

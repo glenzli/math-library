@@ -44,6 +44,18 @@
 33. [样本 L 矩、U 统计量与 GEV 参数推断](33_sample_l_moments_u_statistics_and_gev_inference.md)
 34. [一条 Hill 曲线的各个点为什么并不是独立估计](34_exponential_spacings_and_joint_hill_path.md)
 35. [从最极端的排序间距开始，何时停止仍能保证覆盖](35_anytime_pareto_tail_index_confidence_sequences.md)
+36. [共同冲击的隐正则变化与联合尾尺度](36_hidden_regular_variation_and_shared_shocks.md)
+37. [联合越界比值、角向来源与双阈值推断](37_joint_tail_ratio_and_threshold_inference.md)
+38. [对最大值照常重抽，为什么会反复得到同一个边界](38_full_size_bootstrap_failure_at_finite_endpoints.md)
+39. [把重抽规模降一阶，怎样恢复端点缺口的分布](39_small_bootstrap_and_subsample_endpoint_limit.md)
+40. [第四十章　不断刷新最高纪录，次数真的和读数分布无关吗](40_iid_record_indicators_and_sequential_ranks.md)
+41. [第四十一章　纪录的高度一步步升高，下一条又要等多久](41_exponential_record_values_and_waiting_mixtures.md)
+42. [第四十二章　同一个重尾尺度，能把本来不相关的高斯波动一起推大](42_common_heavy_scale_and_student_tail_dependence.md)
+43. [第四十三章　共同尺度的最大值极限：从极值 t 到近完全相关](43_extremal_t_spectral_exponent_and_near_unit_transition.md)
+44. [第四十四章　只比较三个高分位的间距，能否分清重尾、指数尾与有限端点](44_pickands_tail_index_and_location_invariant_spacings.md)
+45. [第四十五章　相邻尾部间距共享一个点，方差怎样算才不会扣错](45_pickands_joint_tail_order_limits_and_second_order_bias.md)
+46. [第四十六章　整数刻度会把一个极值极限拆成一族](46_geometric_maxima_lattice_phase_and_law_of_types.md)
+47. [第四十七章　相邻窗口都越界时，最长游程该数几次](47_bernoulli_longest_runs_and_poisson_cluster_starts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -78,3 +90,15 @@
 第三十二章以分位积分和Gamma计算GEV概率加权矩与前三L矩，证明形状比率严格单调、值域及唯一参数恢复。第三十三章把无偏秩估计写成小子集最大值U统计量，证明有限均值的一致性、有限二阶矩时的联合投影CLT和形状误差传播，区分重尾边界。
 
 第三十四章由精确Pareto对数排序间距推导Hill路径联合协方差、Gamma总量与均匀间距形状、门槛选择偏差。第三十五章构造指数间距的Gamma混合似然比鞅，建立全门槛同时置信序列及凸区间反演，明确精确模型的有限样本适用边界。
+
+第三十六章从独立及共同 Pareto 冲击分解主尾与内部联合尾，比较轴、乘积与对角测度的三种尺度。第三十七章推导共同越界后的比值混合律、严格平局概率及按实际联合越界数校准的双阈值推断。
+
+第三十八章以端点原子和随机条件尾解释等规模重抽失败；第三十九章在有限端点的幂律尾下证明小规模重抽和无放回子样本的一致性，并说明尺度估计的要求。
+
+第四十章用逐次插入秩推出纪录身份的独立性、计数分布和正态极限；第四十一章在指数尾概率刻度上分解纪录高度和等待时间，区分按时刻与按纪录编号取样。
+
+第四十二章推导椭圆共同重尾尺度的条件方向、Student 型尾相关；第四十三章从谱权重得到极值 t 指数，并区分近单位相关下的参数极限与样本量极限。
+
+第四十四章用扩展正则变化和三个中间秩证明 Pickands 尾指数一致性。第四十五章从归一化指数间距推导联合波动、明确加权方差并分离二阶尾部偏差。
+
+第四十六章用精确几何尾概率和收敛型引理证明格点最大值的相位极限与全序列仿射障碍。第四十七章以簇起点纠正重叠窗口计数，用阶乘矩证明最长游程的零起点近似，并建立有限样本递推。

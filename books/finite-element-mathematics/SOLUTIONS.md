@@ -2044,3 +2044,78 @@ $$
 **34.5** 连续真解为 $u(x)=x(1-x)$，其负二阶导为二，端点为零。它在每个人为单元上都是二次多项式，且公共节点处连续，所以只要所有 $p_j\ge2$，便有 $u\in V_h$。因此局部投影保持它不变，$\mathcal I_hu=u$。由定理 34.4 的 Ritz 等价得 $u_h=u$。也可直接由真解满足所有有限元测试方程、有限元解唯一性推出这一等式。
 
 </div>
+
+## 第三十五章
+
+[回到本章习题](35_gauss_lobatto_quadrature_and_top_legendre_mode.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 节点为 $-1,1$，$P_1(x)=x$，两个权重都为一。所以 $Q(1)=2$、$Q(x)=0$，正等于积分。$Q(P_1^2)=2$，而 $\int P_1^2=2/3$，比值为三，即 $(2p+1)/p$ 在 $p=1$ 时的值。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** $P_2=(3x^2-1)/2$，节点为 $-1,0,1$，$P_2$ 的三点值为 $1,-1/2,1$。式 (35.1) 给权重 $1/3,4/3,1/3$。于是 $Q(x^4)=2/3$，而真实积分为 $2/5$；差 $4/15$。四次已超出 $2p-1=3$，所以不违反精确度。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** $\deg(uv)\le (p-1)+p=2p-1$，命题 35.1 保证精确。若原来的两个函数都在 $\mathbb P_p$，则求导后各至多 $p-1$ 次，故 $\deg(u'v')\le2p-2$，常系数刚度项也精确。若再乘一个非常数权，不一定还在精确次数范围内。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** $u=(2/3)(1-P_2)$，最高系数是 $-2/3$。在三个节点上只有 $u(0)=1$，故 $Q(u^2)=4/3$；直接积分 $1-2x^2+x^4$ 得 $2-4/3+2/5=16/15$。差为 $4/15$，也等于 $(1-2/5)(-2/3)^2$，与 (35.2) 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 若 $x=a+(H/2)(t+1)$，则真实积分与每个求积权都乘同一个 $H/2$。参考基函数拉到物理区间后，$h_p,\gamma_p$ 都乘 $H/2$，函数在这套拉回基中的系数不变。所以平方范数差整体乘 $H/2$，两个平方范数之比及最优上下界都不变。
+
+</div>
+
+## 第三十六章
+
+[回到本章习题](36_rank_one_exact_mass_and_tensor_product_spectrum.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** $W=I$，$v=(-1,1)^\mathsf T$，$\gamma=2$、$b=2/3$，故
+$$
+ M=I-\tfrac13 vv^\mathsf T=
+ \begin{pmatrix}2/3&1/3\\1/3&2/3\end{pmatrix},
+ \qquad M^{-1}=I+vv^\mathsf T=
+ \begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
+$$
+相乘时两个对角元都是 $4/3-1/3=1$，两个非对角元均为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 对载荷 $f$，逆矩阵的修正项恰是 $\bigl(1/b-1/\gamma\bigr)v(v^\mathsf T f)$，所以条件 $v^\mathsf T f=0$ 使它消失。若 $f=Wv$，有 $W^{-1}f=v$、$v^\mathsf T f=\gamma$，故 $M^{-1}f=(\gamma/b)v$。$p=2$ 时 $\gamma=1,b=2/5$，比值为 $5/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 一维 $r=2/5$。二维归一化精确质量的特征值为 $1,2/5,4/25$，依次重数 $4,4,1$。质量差中第一组完全相同，其余五个方向有正的差，所以其秩为五。最小特征值 $4/25$ 对应两个方向都取最高模态；此时 $W_d/M_d$ 的最大 Rayleigh 商为 $25/4$，正是 (36.2) 的最优倍数。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** $K$ 在 $(1,1)$ 方向为零，在 $(-1,1)$ 方向的特征值为一。$W=I$，故集中本征值为 $0,1$；精确质量 $M$ 在 $(-1,1)$ 上的特征值为 $1/3$，故精确广义本征值为 $0,3$。本题 $r=1/3$、$d=1$，非零者满足 $1=r\cdot3$，达到下界。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 张量积分下，Legendre 多重指标基两两正交；节点求积也保持正交，因为在不同的某一维上，两个多项式次数相加至多 $2p-1$。某个固定指标的平方范数倍率是 $\prod_{j:\,k_j=p}(\gamma/b)$。空乘积为一，若有至少一个方向到 $p$，则倍率严格大于一。因此总平方范数差是若干非负项的和，仅当这些有较大倍率的指标系数全为零时取零。
+
+</div>

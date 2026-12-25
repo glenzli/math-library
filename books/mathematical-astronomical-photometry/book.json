@@ -139,6 +139,56 @@
       "title": "第二十五章　光子阶乘累积量与表面亮度涨落的尺度"
     },
     {
+      "id": "split-exposure-covariance-estimator-and-finite-sample-variance",
+      "file": "26_split_exposure_covariance_estimator_and_finite_sample_variance.md",
+      "title": "第二十六章　两份曝光的交叉协方差，怎样无偏地估出星野涨落"
+    },
+    {
+      "id": "pooled-photon-factorials-and-variance-reduction",
+      "file": "27_pooled_photon_factorials_and_variance_reduction.md",
+      "title": "第二十七章　知道总光子数后，分曝光标签还提供信息吗"
+    },
+    {
+      "id": "weighted-floating-mean-periodogram-and-fixed-frequency-null",
+      "file": "28_weighted_floating_mean_periodogram_and_fixed_frequency_null.md",
+      "title": "第二十八章　天文观测不是整点打卡时，如何给一段周期信号公平打分"
+    },
+    {
+      "id": "periodogram-spectral-window-aliases-and-scan-significance",
+      "file": "29_periodogram_spectral_window_aliases_and_scan_significance.md",
+      "title": "第二十九章　周期图上两个峰几乎一样时，是真有两个周期还是采样造成的"
+    },
+    {
+      "id": "transit-ephemerides-epoch-aliases-and-gap-cost",
+      "file": "30_transit_ephemerides_epoch_aliases_and_gap_cost.md",
+      "title": "第三十章　两次观测隔了很久，中间到底漏掉多少圈"
+    },
+    {
+      "id": "detrended-transit-timing-and-long-period-sensitivity",
+      "file": "31_detrended_transit_timing_and_long_period_sensitivity.md",
+      "title": "第三十一章　一条很慢的凌星计时波，有多少会被直线吃掉"
+    },
+    {
+      "id": "circular-transit-contact-density",
+      "file": "32_circular_transit_contact_geometry_and_stellar_density.md",
+      "title": "第三十二章　凌星的四个接触时刻，怎样量出恒星的平均密度"
+    },
+    {
+      "id": "photoeccentric-short-transit-error",
+      "file": "33_photoeccentric_density_shift_and_short_transit_error.md",
+      "title": "第三十三章　同一颗星为何能被凌星测出两种密度"
+    },
+    {
+      "id": "blackbody-color-temperature-and-ordered-bandpasses",
+      "file": "34_blackbody_color_temperature_and_ordered_bandpasses.md",
+      "title": "第三十四章　只比较两种颜色，为什么就能得到一个黑体温度"
+    },
+    {
+      "id": "three-band-planck-curvature-and-reddening-identifiability",
+      "file": "35_three_band_planck_curvature_and_reddening_identifiability.md",
+      "title": "第三十五章　星光既可能因为温度较低而偏红，也可能沿途被削弱，能不能区分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

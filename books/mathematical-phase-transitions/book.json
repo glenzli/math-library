@@ -139,6 +139,56 @@
       "title": "第二十五章　多色闭环的变色边与稀少事件的倾斜 Poisson 极限"
     },
     {
+      "id": "potts-ring-continuum-color-bridge",
+      "file": "26_potts_ring_continuum_color_bridge.md",
+      "title": "第二十六章　低温大环里，整个多色图样怎样趋向一条随机桥"
+    },
+    {
+      "id": "potts-bridge-occupation-spacing-mixtures",
+      "file": "27_potts_bridge_occupation_spacing_mixtures.md",
+      "title": "第二十七章　一圈里每种颜色占多少，不只看它出现过几次"
+    },
+    {
+      "id": "critical-curie-weiss-heat-bath-and-quartic-diffusion",
+      "file": "28_critical_curie_weiss_heat_bath_and_quartic_diffusion.md",
+      "title": "第二十八章　临界磁化的宽度变大以后，要等多久才看得见它移动"
+    },
+    {
+      "id": "quartic-diffusion-stationary-correlation-and-poisson-variance",
+      "file": "29_quartic_diffusion_stationary_correlation_and_poisson_variance.md",
+      "title": "第二十九章　四次分布只是单张照片，时间平均的误差还要看什么"
+    },
+    {
+      "id": "planar-spin-wave-log-correlation",
+      "file": "30_planar_spin_wave_log_correlations_and_dimension.md",
+      "title": "第三十章　二维的角度起伏只有对数大，为什么相关却按幂次掉下去"
+    },
+    {
+      "id": "vortex-degree-and-kosterlitz-thouless-balance",
+      "file": "31_vortex_degree_pair_energy_and_kosterlitz_thouless_balance.md",
+      "title": "第三十一章　两个相反的涡旋黏在一起，为什么拉开它们只花对数能量"
+    },
+    {
+      "id": "kt-vortex-flow-separatrix-and-essential-scale",
+      "file": "32_kt_vortex_flow_separatrix_and_essential_scale.md",
+      "title": "第三十二章　涡旋解离附近，为什么相关长度不是温差的倒数"
+    },
+    {
+      "id": "kt-nonlinear-flow-and-critical-log-corrections",
+      "file": "33_kt_nonlinear_flow_and_critical_log_corrections.md",
+      "title": "第三十三章　分界线变弯后，临界长度仍呈指数发散吗"
+    },
+    {
+      "id": "one-dimensional-phase-field-gamma-limit-and-interface-count",
+      "file": "34_one_dimensional_phase_field_gamma_limit_and_interface_count.md",
+      "title": "第三十四章　两相中间有薄过渡层，为什么能量最后只数界面的个数"
+    },
+    {
+      "id": "allen-cahn-cahn-hilliard-linearization-and-kink-spectral-gap",
+      "file": "35_allen_cahn_cahn_hilliard_linearization_and_kink_spectral_gap.md",
+      "title": "第三十五章　同一个双井能量，为什么守恒相场和非守恒相场长出不同图样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

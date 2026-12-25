@@ -41,6 +41,20 @@
 32. [预试验样本能否重新计入正式均值，取决于哪些信息决定了配置](32_adaptive_stratified_sample_recycling_and_bias.md)
 33. [高斯线性控制变量的同样本拟合与精确风险](33_gaussian_estimated_control_variates_exact_risk.md)
 34. [交叉拟合控制变量的无偏性与风险](34_cross_fitted_control_variates_bias_and_variance.md)
+35. [几种提议各抽一些时，为什么要除以总混合密度](35_multiple_importance_balance_and_fixed_mixture.md)
+36. [怎样选混合比例，以及什么时候不该把两种方差混为一谈](36_convex_random_mixture_design_and_defensive_weights.md)
+37. [第三十七章　重抽一批粒子，怎样少加一点额外的噪声](37_particle_resampling_conditional_variance_and_strata.md)
+38. [第三十八章　每层共用一个随机位置，为什么粒子的次序会左右方差](38_systematic_particle_resampling_order_and_variation.md)
+39. [第三十九章　同样的候选，少拒绝一些是否真的会算得更准](39_peskun_order_and_reversible_acceptance.md)
+40. [第四十章　先做便宜的筛选，每步差一点反而可能更省时间吗](40_delayed_acceptance_and_wall_time_variance.md)
+41. [第四十一章　对数凹密度的切线，怎样变成会自己变紧的提议](41_logconcave_adaptive_rejection_tangent_envelopes.md)
+42. [第四十二章　只想抽高斯尾部，沿着阈值右侧走多远才好](42_exact_gaussian_tail_sampling_and_optimal_exponential_envelope.md)
+43. [第四十三章　不等烧入：从过去耦合怎样给出精确的平稳样本](43_coupling_from_the_past_and_exact_stationary_sampling.md)
+44. [第四十四章　只跟踪全正和全负，自旋系统怎样产生精确样本](44_monotone_ising_perfect_sampling_and_dobrushin_cost.md)
+45. [高斯先验不用拒绝修正，怎样只按似然选择方向](45_gaussian_elliptical_slices_and_exact_angle_updates.md)
+46. [试到失败就缩小角度范围，为什么还能作反向核对](46_elliptical_angle_shrinkage_and_pathwise_reversibility.md)
+47. [第四十七章　只能无偏估计密度时，为什么拒绝后必须保留旧估计](47_pseudo_marginal_extended_targets_and_refresh_bias.md)
+48. [第四十八章　目标分布仍然准确，权重噪声却会让链停住多久](48_pseudo_marginal_noise_acceptance_and_spectral_gaps.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -73,3 +87,17 @@
 第三十一章推导独立预试验Neyman配置风险平方差与相对尺度误差界，正态卡方保证、整数分配和一阶预算最优。第三十二章利用正态均值与方差独立性证明条件无偏再利用，比较有限风险并给出一般数据依赖再利用偏差反例。
 
 第三十三章从高斯中心化设计的 Gram 逆精确期望推导同样本控制回归截距的风险、维数临界及独立先导风险。第三十四章证明一般正交残差下交叉拟合无偏、双折交叉矩精确方差、同样本偏差反例与固定多折最优一阶风险。
+
+第三十五章把重叠提议写成混合密度，分别计算平衡权重与固定标签数消掉的两种方差。第三十六章给随机混合的凸最优性证书与保底分母界，并用两点模型区分随机与固定设计的最优分配。
+
+第三十七章将加权粒子重抽的条件误差拆成多项、残差和独立分层三种方差；第三十八章给系统重抽的次序反例、确定总变差界与一维排序条件。
+
+第三十九章用可逆链的能量与逆算子变分证明 Peskun 序；第四十章给出延迟接受的精确平衡、随机步成本换算及两状态的单位工时临界点。
+
+第四十一章证明切线包络自适应更新下的精确拒绝抽样与弦筛选；第四十二章优化高斯右尾的移位指数包络，区分抽条件样本与估算尾概率。
+
+第四十三章证明固定历史的从过去耦合恰给平稳样本，并用两状态链展示刷新的停止偏差。第四十四章将保序夹逼用于有限铁磁 Ising 热浴，推导高温分歧收缩和加倍寻找窗口的成本。
+
+第四十五章用高斯旋转和高度切片构造精确均匀角度更新。第四十六章将收缩括号算法写成可以逐条反演的提议轨迹，证明多段切片下仍可逆，并区分其角度核与整片均匀抽样。
+
+第四十七章证明非负无偏权重的伪边际算法有确切边际，并给独立刷新旧估计的反例。第四十八章用两端权重的接受流量比较能量与右谱隙，推导相关高斯对数噪声的平均接受率。

@@ -124,6 +124,16 @@
       "title": "第二十二章　把网格方向适当加宽，就能表示任意二维正定扩散"
     },
     {
+      "id": "variable-tensor-positive-midpoint-fluxes",
+      "file": "23_variable_tensor_positive_midpoint_fluxes.md",
+      "title": "第二十三章　扩散方向处处不同，怎样让两格共享同一股通量"
+    },
+    {
+      "id": "implicit-variable-diffusion-comparison-and-parity-modes",
+      "file": "24_implicit_variable_diffusion_comparison_and_parity_modes.md",
+      "title": "第二十四章　隐式扩散不会过冲，为什么仍可能有永远不衰减的模式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

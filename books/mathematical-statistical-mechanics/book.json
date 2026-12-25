@@ -169,6 +169,56 @@
       "title": "第三十一章　零点都在圆上，实外场的压力就一定光滑吗"
     },
     {
+      "id": "lee-yang-angular-mass-and-spontaneous-magnetization",
+      "file": "32_lee_yang_angular_mass_and_spontaneous_magnetization.md",
+      "title": "第三十二章　靠近零外场的零点，怎样累积成自发磁化"
+    },
+    {
+      "id": "zero-field-susceptibility-and-uniform-integrability",
+      "file": "33_zero_field_susceptibility_and_uniform_integrability.md",
+      "title": "第三十三章　磁化在零场消失，为什么斜率仍可能算错"
+    },
+    {
+      "id": "torus-ising-winding-sectors-and-twisted-wall-expansions",
+      "file": "34_torus_ising_winding_sectors_and_twisted_wall_expansions.md",
+      "title": "第三十四章　方格粘成环面后，为什么有的闭环不是小方格的边界"
+    },
+    {
+      "id": "torus-kramers-wannier-four-sector-duality-and-pressure",
+      "file": "35_torus_kramers_wannier_four_sector_duality_and_pressure.md",
+      "title": "第三十五章　环面上的高温对偶，要把四种边界条件一起换过去"
+    },
+    {
+      "id": "square-ising-kac-ward-symbol-and-exact-pressure",
+      "file": "36_square_ising_kac_ward_symbol_and_exact_pressure.md",
+      "title": "第三十六章　四个行进方向，怎样给出方格 Ising 的精确压强"
+    },
+    {
+      "id": "ising-critical-heat-capacity-and-logarithmic-amplitude",
+      "file": "37_ising_critical_heat_capacity_and_logarithmic_amplitude.md",
+      "title": "第三十七章　内能连续，比热为什么还能对数发散"
+    },
+    {
+      "id": "ising-diagonal-toeplitz-magnetization",
+      "file": "38_ising_diagonal_toeplitz_and_spontaneous_magnetization.md",
+      "title": "第三十八章　两颗相隔很远的自旋，怎样量出自发磁化"
+    },
+    {
+      "id": "ising-critical-diagonal-cauchy",
+      "file": "39_ising_critical_diagonal_cauchy_product_and_exponent.md",
+      "title": "第三十九章　临界点上的相关为什么不再是常数，而是四分之一次幂"
+    },
+    {
+      "id": "hard-core-tree-messages-and-exact-uniqueness-threshold",
+      "file": "40_hard_core_tree_messages_and_exact_uniqueness_threshold.md",
+      "title": "第四十章　正则树上的硬核格气：边界影响为什么有精确阈值"
+    },
+    {
+      "id": "hard-core-tree-critical-boundary-decay-and-staggered-order",
+      "file": "41_hard_core_tree_critical_boundary_decay_and_staggered_order.md",
+      "title": "第四十一章　临界边界影响只按平方根变弱，单条路径的相关却仍是指数小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

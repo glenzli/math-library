@@ -33,6 +33,20 @@
 23. [只读谱点半径，光滑统计量的波动有多大](23_ginibre_smooth_radial_statistics_and_centering.md)
 24. [高斯 Gram 矩阵的 Bartlett 分解与行列式矩](24_gaussian_gram_bartlett_factorization_and_determinant_moments.md)
 25. [复 Wishart 的 Laguerre 核与最小特征值精确分布](25_complex_wishart_laguerre_kernel_and_smallest_eigenvalue.md)
+26. [第二十六章　样本协方差的对数行列式，为什么在快成方阵时更不稳定](26_wishart_log_determinant_cumulants_and_gaussian_limits.md)
+27. [第二十七章　不用等矩阵变大，能否给总体对数行列式一条误差区间](27_log_covariance_determinant_pivot_and_asymmetric_bounds.md)
+28. [第二十八章　把矩阵旋到随机正交基里，对角线为什么会一起变动](28_haar_diagonal_dirichlet_moments_and_orthogonal_trace_probes.md)
+29. [第二十九章　随机对角元何时近似高斯，何时会记住一两个尖峰](29_haar_diagonal_clt_and_finite_eigenvalue_spikes.md)
+30. [第三十章　删去一个随机方向，特征值怎样落进原来的间隙](30_haar_hyperplane_compression_and_vandermonde_density.md)
+31. [第三十一章　一层层删去方向：交错谱三角形何时均匀](31_unitary_corners_interlacing_flags_and_gaussian_marginals.md)
+32. [第三十二章　把两个谱随机配对，什么时候能积出一个行列式](32_unitary_orbital_integral_from_interlacing.md)
+33. [第三十三章　当许多特征值相等，轨道积分的零分母怎样消掉](33_confluent_orbital_integrals_and_rank_one_edges.md)
+34. [两块高斯矩阵取比值，特征值为什么落在球面系综里](34_gaussian_matrix_ratio_and_spherical_ensemble_kernel.md)
+35. [把特征值放回球面：球帽计数的波动为什么更小](35_spherical_ensemble_caps_and_boundary_count_variance.md)
+36. [第三十六章　两份复高斯散布作比值，为什么得到 Jacobi 谱](36_complex_jacobi_matrix_beta_and_projection_roots.md)
+37. [第三十七章　Jacobi 谱一个区间里有几个根，两端的最近根又如何变化](37_jacobi_counting_determinants_and_joint_hard_edges.md)
+38. [第三十八章　许多无关方向中，为什么也会找到一对很相似的方向](38_maximum_null_correlations_and_poisson_exceedances.md)
+39. [第三十九章　维数和列数同时增长，最大相关在哪里发生相变](39_high_dimensional_correlation_extremes_and_phase_transitions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -57,3 +71,17 @@
 第二十章用酉 Schur 体积和复单项式正交推导 Ginibre 的精确谱密度，并给高斯圆律的样本概率收敛。第二十一章用独立 Gamma 的径向表示求边缘密度、外侧点数的平方根均值与四次根波动，再比较最大半径的两种尺度。
 
 第二十二章用复 Gaussian 配对精确算出迹幂的混合矩，并从循环配对推出联合独立的高斯极限；第二十三章把光滑径向统计化成独立 Gamma 三角阵，确定常数量级的方差与中心修正。
+
+第二十六章由独立对数Gamma和求Wishart对数行列式精确累积量和两种维数制度的正态极限。第二十七章构造总体对数行列式的有限样本枢轴及不对称指数界，并校正减去样本均值的行自由度。
+
+第二十八章从归一化 Gamma 权重推出实与复 Haar 对角元的方差、负协方差及正交迹估计。第二十九章建立无主导特征值下的单列中心极限定理，并给有限尖峰留下 Gamma 成分的极限。
+
+第三十章用余子式、单纯形与 Vandermonde 换元求随机超平面压缩的交错谱密度；第三十一章把相邻各级相乘，求整旗交错多面体的体积，并独立导出高斯角子矩阵边缘。
+
+第三十二章由酉压缩的交错密度逐级积分推导 HCIZ 行列式。第三十三章用导数行处理重复谱，给出秩一二次型的指数矩、两层谱 Beta 律和顶端重数带来的幂次变化。
+
+第三十四章对高斯矩阵比逐列消元，导出球面系综的平方 Vandermonde 密度及多项式投影核。第三十五章用立体投影刻画排斥，从 Beta 径向变量求球帽计数、空帽概率及固定面积下的平方根方差量级。
+
+第三十六章从双复 Wishart 和随机子空间投影得到复 Jacobi 密度及行列式独立 Beta 乘积。第三十七章推导精确谱计数矩行列式，并在均匀端权下给出双边距的联合分布和独立极限。
+
+第三十八章用独立球面方向的森林条件独立与固定阶图计数，证明最大绝对相关的稀少超阈 Poisson 极限，并推出固定维数的 Weibull 标尺。第三十九章由精确尾积分误差界统一导出次指数、指数和超指数列数增长下的相变与涨落，区分对数变换与二次近似的条件。

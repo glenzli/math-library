@@ -1277,3 +1277,541 @@ $$
 对 $\lambda t\gg1$ 的合法时间区间，偏差接近常值 $-\varepsilon/\lambda$，正负符号与参考移动方向相反。只要 $\varepsilon\ne0$，线性参考 $r_0+\varepsilon t$ 随 $t$ 足够大就会越过零或一，不再定义概率分布，也使某条跃迁率变成负数，故不能把有限时间模型直接延拓到无穷远来宣称长期概率误差极限。$\varepsilon=0$ 时参考恒定，给定初态一直处在平衡。
 
 </div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_adiabatic_markov_tracking_and_thermodynamic_metric.md#233-习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 此时 $e(0)=-\varepsilon u_0$。对于 $0<\varepsilon<1$，选择 $s_\varepsilon=(2\varepsilon/\gamma)\log(1/\varepsilon)$，它在充分小的 $\varepsilon$ 下属于 $[0,1]$，且趋于零。代入指数因子得 $e^{-\gamma s_\varepsilon/(2\varepsilon)}=\varepsilon$，于是第一项对所有 $s\ge s_\varepsilon$ 至多 $\varepsilon^2\|u_0\|_0$。区间内的非齐次误差本来就为 $O(\varepsilon^2)$，故两项都在二阶。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 令 $d=P-r+\varepsilon r'/\lambda$。由 $\varepsilon P'=\lambda(r-P)$ 得
+$$
+        d'=-(\lambda/\varepsilon)d+(\varepsilon/\lambda)r'',\qquad d(0)=0.
+$$
+变常数得
+$$
+ |d(s)|\le\frac{\varepsilon}{\lambda}\|r''\|_\infty
+    \int_0^s e^{-\lambda(s-v)/\varepsilon}\,dv
+  \le \frac{\varepsilon^2}{\lambda^2}\|r''\|_\infty .
+$$
+这里 $\varepsilon$ 取足够小是为了保证给定初始 $P(0)$ 是合法概率，不是代数估计额外需要的步骤。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 设新时间 $\tau$ 下参数为 $s(\tau)$，则新度量速度为 $v(\tau)=\ell(s(\tau))s'(\tau)$，积分 $\int_0^1v(\tau)\,d\tau=\int_0^1\ell(s)\,ds=:L$。由 Cauchy–Schwarz，$\int_0^1v(\tau)^2\,d\tau\ge L^2$。令
+$$
+                   \tau(s)=\frac1L\int_0^s\ell(u)\,du
+$$
+并求逆，因 $\ell>0$ 得到严格递增的可微逆函数；$s'(\tau)=L/\ell(s(\tau))$，新速度恒为 $L$，恰取等号。这个优化只改变沿同一轨迹的走法，并没有改变电导状态的集合；若 $\ell$ 为 $C^1$，逆参数为 $C^2$，足以保持前章给定的 $C^1$ 生成元和 $C^2$ 参考分布。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 见 (23.3)，新的零总质量解为 $u_s/c(s)$。在固定 $s$ 的零均值函数空间上，新 $D_s$ 为 $c(s)D_s$，逆为 $D_s^{-1}/c(s)$，所以新度量为 $g_s/c(s)$。由于 $\pi_s'$ 不变，这与改变路径的时间参数不同：后一操作还需用链式法则改变切向量。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** $r'=2\pi b\cos(2\pi s)$，而 $r(1-r)=1/4-b^2\sin^2(2\pi s)$。在 $|b|$ 充分小的范围内，倒数为 $4+O(b^2)$，误差对 $s$ 一致。故
+$$
+  \int_0^1 g_s(\pi_s',\pi_s')\,ds
+      =\frac{16\pi^2b^2}{\lambda}\int_0^1\cos^2(2\pi s)\,ds+O(b^4)
+      =\frac{8\pi^2b^2}{\lambda}+O(b^4).
+$$
+(23.6) 先在固定 $b$ 下给出关于 $\varepsilon$ 的领先系数；上式再展开那个系数。此题没有声称两个参数任意联动时，原有 $O(\varepsilon^2)$ 可丢弃。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_periodic_markov_currents_and_no_pumping.md#244-习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 将 $\varepsilon p'(s,i)=-\sum_j J^\varepsilon_{ij}$ 对 $i\in A$ 求和。$A$ 内每条边正、反两项抵消，跨出的边只有从 $x$ 到 $y$ 的一条，所以 $\varepsilon p'(s,A)=-J^\varepsilon_{xy}(s)$。在 $[s_0,s_1]$ 积分给所求差。若区间为整周期，$p(s_0,A)=p(s_1,A)$，因此桥的净流严格为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 令 $G$ 为连续函数 $x\mapsto1/(1+2F(x))$ 的一个原函数。则由链式法则
+$$
+             I_0=\int_0^1G'(x(s))x'(s)\,ds=G(x(1))-G(x(0))=0.
+$$
+由慢驱动展开只能得 $I^\varepsilon=O(\varepsilon)$，不能把误差项当成恒零。若 $F$ 不恒定，相对电导一般也不固定，命题 24.1 不能据此使用。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 节点三的无源条件仍给 $j_{23}=j_{31}=b$，节点一给 $j_{12}=b-x'$。环路上的势差和为
+$$
+             (b-x')/a+b/c+b/d=0,\qquad
+             b=\frac{x'}{1+a(1/c+1/d)} .
+$$
+若 $a$ 固定，分母为常数，领先流按周期积分为零。另一方面此时全部边权固定，所以命题 24.1 给任意存在周期概率解的正 $\varepsilon$ 下，每条边的周期净流都严格为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 竖直边 $dx=0$，积分别为零。下侧边向右贡献 $(x_+-x_-)\mathcal W(a_-)$；上侧边向左贡献 $-(x_+-x_-)\mathcal W(a_+)$。总值
+$$
+         (x_+-x_-)
+            \left(\frac{1}{1+2a_-}-\frac{1}{1+2a_+}\right)>0
+$$
+因为 $\mathcal W$ 递减；反向即反号。这里只得到分段光滑路径的积分，没有把控制正则性所需的误差估计重复用于有角的协议。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 用 $j_{xy}/C_{xy}=r_s(x)-r_s(y)$，然后将每条边分成两个端点项，有
+$$
+     \sum_{\{x,y\}}\frac{j_{xy}^2}{C_{xy}}
+       =\sum_x r_s(x)\sum_y j_{xy}
+       =-\sum_x r_s(x)\pi_s'(x).
+$$
+由 $r_s=-D_s^{-1}(\pi_s'/\pi_s)$，右端为 $g_s(\pi_s',\pi_s')$。$D_s^{-1}$ 在零均值子空间上正定，所以这个值非负，并且当且仅当 $\pi'_s=0$ 时为零。在图连通的约定下，也可从代价零推出每条边势差零，再用零均值条件推出 $r_s=0$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 对每个 $i\in[r,s]$，有 $L\eta_i=j_{i-1}-j_i$。把式子从 $r$ 加到 $s$，内部的 $j_r,\ldots,j_{s-1}$ 各出现一正一负，故
+$$
+ \frac d{dt}\mathbb E\sum_{i=r}^s\eta_i
+ =\mathbb E j_{r-1}-\mathbb E j_s .
+$$
+全链取 $r=1,s=n$，右侧等于 $\alpha-m_1(t)-[m_n(t)-\beta]$。当 $n=1$ 时两次出现的平均都是同一个 $m_1$，正是两个储槽共同改变这个点的结果。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 若交换改变状态，被交换的是 $01$ 和 $10$，乘积律给两者都乘以 $\rho(1-\rho)$，其他坐标不变，且边速率正反相同。左储槽翻转从空到满时是 $a\rho$，反向 $a(1-\rho)$；两个状态的权重分别是 $u(1-\rho),u\rho$，其中 $u$ 是其余占据的共同权重。正反加权速率同为 $au\rho(1-\rho)$。右端用 $b$ 得到同样比较。于是任意正 $a,b$ 均不改变该可逆稳态，不要求 $a=b$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 令各点独立，初始 Bernoulli 参数取为 $\bar m_i+c\sin(\pi i/D)$。例如 $0<|c|<\min(\alpha,\beta,1-\alpha,1-\beta)$ 即保证这些参数都在 $(0,1)$；任何仍使参数落在 $[0,1]$ 的更大 $c$ 也可以。初始平均误差只有第一模态，因而 $\|v(t)\|_2/\|v(0)\|_2=e^{-\lambda_1t}$，所需时间
+$$
+ t_{1/2}=\frac{\log 2}{4\sin^2(\pi/(2D))}.
+$$
+这里初始乘积性只是构造平均的办法，不意味着之后仍是乘积律。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 内部边上的瞬时净流改为 $c_i(\eta_i-\eta_{i+1})$。稳态连续性方程给各边相同的 $J$，各段落差因此是左端 $J/a$、第 $i$ 条内部边 $J/c_i$、右端 $J/b$。将落差相加等于 $\alpha-\beta$，先得
+$$
+ J=\frac{\alpha-\beta}{\,a^{-1}+b^{-1}+\sum_{k=1}^{n-1}c_k^{-1}\,}
+$$
+再沿左端累计至第 $i$ 点：
+$$
+ \bar m_i=\alpha-J\left(a^{-1}+\sum_{k=1}^{i-1}c_k^{-1}\right).
+$$
+当 $i=1$ 时内部和为空；当 $n=1$ 时所有内部和都为空。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 合并后 $q(0,1)=\alpha+\beta$，$q(1,0)=2-\alpha-\beta$，故稳态满概率 $m=(\alpha+\beta)/2$。一个连接两状态的通道在稳态必有零净流，因此合并后的熵产为零。但原左通道单独的加粒子净流是 $\alpha(1-m)-(1-\alpha)m=\alpha-m=(\alpha-\beta)/2$；原右通道是其负。两个有标签的通道分别乘上化学势式的对数比后相加，得
+$$
+ \sigma=\frac{\alpha-\beta}{2}\,[\ell(\alpha)-\ell(\beta)],
+$$
+当 $\alpha\ne\beta$ 时严格为正。相同的状态顺序没有记录粒子来自哪个储槽，正是合并造成的信息损失。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 右储槽不动第 1、2 点（$n\ge3$）；左储槽把 $\eta_1\eta_2$ 的条件平均改成 $\alpha\eta_2$。内部共享边 $(1,2)$ 的交换保持乘积，$(2,3)$ 则把观测改成 $\eta_1\eta_3$。其他内部边都不改变它。因此
+$$
+ L(\eta_1\eta_2)=\alpha\eta_2+\eta_1\eta_3-2\eta_1\eta_2 .
+$$
+取稳态期望，得到 $H_{0,2}+H_{1,3}-2H_{1,2}=0$。其中平均乘积部分为 $\bar m_0\bar m_2+\bar m_1\bar m_3-2\bar m_1\bar m_2=-d^2$，故 $C_{0,2}+C_{1,3}-2C_{1,2}=d^2$，且 $C_{0,2}=0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 先由 (26.3) 算到 $p_{11}=11/48$，再从 $\bar m_1=28/48,\bar m_2=20/48$ 扣除 $p_{11}$，得 $p_{10}=17/48,p_{01}=9/48$；剩下 $p_{00}=11/48$。从 $10$ 离开的速率分别为向 $01$ 的 $1$、向 $00$ 的 $1/4$、向 $11$ 的 $1/4$。流出为 $(17/48)(3/2)$；流入为 $9/48+(3/4)(11/48)+(3/4)(11/48)$，两者都是 $51/96$。最后
+$$
+ \mathbb P(\eta_2=1\mid\eta_1=1)=\frac{11/48}{28/48}=\frac{11}{28}<\frac5{12}.
+$$
+这给出负协方差的一个直接概率解释。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 代入 $d=(\beta-\alpha)/D$，再用
+$$
+ \binom{D+1}{4}=\frac{(D+1)D(D-1)(D-2)}{24}
+$$
+消去一个 $D$ 和 $D-1$，得到题设修正。若 $\alpha+\beta=1$，则 $\rho(x)=1/2+\delta(x-1/2)$，
+$$
+ \int_0^1\rho(x)(1-\rho(x))\,dx
+ =\frac14-\delta^2\int_0^1(x-1/2)^2\,dx
+ =\frac14-\frac{\delta^2}{12}.
+$$
+再减去 (26.5) 的 $\delta^2/12$，极限为 $1/4-\delta^2/6$。同端点 $\delta=0$ 时回到密度一半的独立 Bernoulli 值 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** $-u''=\sin(\pi x)$ 的零 Dirichlet 解为 $u=\pi^{-2}\sin(\pi x)$，故核配对是 $\pi^{-2}\int_0^1\sin^2(\pi x)\,dx=1/(2\pi^2)$。在 (26.6) 中它要乘以 $-\delta^2$，并加上 $\int_0^1 f(x)^2\rho(x)(1-\rho(x))\,dx$，这两项之和才是极限方差。计算只使用二阶矩和 Green 方程，不需要也没有证明分布极限为高斯。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 设 $d_*=(\beta-\alpha)/R$。上一章的恒流给 $\bar m_i=\alpha+d_*r_i$。向左的内部一步使平均减少 $d_*$，而从 $i=1$ 走向虚拟左槽时，变化虽是 $\alpha-\bar m_1=-d_*/a$，乘速率 $a$ 后仍是 $-d_*$；右端相应为 $b(\beta-\bar m_n)=d_*$。于是非相邻时，平均乘积在带权两坐标算子下仍调和；相邻时仅有向外两步，平均乘积的带权差为 $-d_*\bar m_{i+1}+d_*\bar m_i=-d_*^2$，协方差要补上 $d_*^2$。
+
+检验候选 $C_{ij}=-A r_i s_j$。内部重用线性；左虚拟取 $r_0=0$，有 $a(r_1-r_0)=1$，右虚拟取 $s_D=0$，有 $b(s_n-s_D)=1$，恰好保持每个外侧带权一步的差。相邻格点处两项向外的差合计 $A(s_{i+1}+r_i)=A(R-1)$。因此 $A=d_*^2/(R-1)$，而 $n\ge2$ 与 $a,b>0$ 保证 $R-1>0$。允许步的权重都为正，沿降低 $i$ 的路径通到边界，齐次最大值原理与定理 26.1 一样，保证唯一。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1　解。** 第一步的功是 $E_1(x_0)-E_0(x_0)$，热是 $E_1(x_1)-E_1(x_0)$；第二步的功是 $E_2(x_1)-E_1(x_1)$，热是 $E_2(x_2)-E_2(x_1)$。加和消去中间项，得 $E_2(x_2)-E_0(x_0)$。反向先在 $E_2$ 下由 $x_2$ 转 $x_1$，再在 $x_1$ 把 $E_2$ 换成 $E_1$；然后在 $E_1$ 下走回 $x_0$，在 $x_0$ 把 $E_1$ 换成 $E_0$。两个反向换参都在与正向相同的状态处进行，故各自做功反号，$W_{\rm R}=-W$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2　解。** 令 $v=e^{-\beta\Delta}$。正向在 $W=0,\Delta$ 上分别概率 $1/2,1/2$；反向在 $W_{\rm R}=0,-\Delta$ 上分别为 $1/(1+v),v/(1+v)$。正向指数平均为 $(1+v)/2=Z_1/Z_0$，反向指数平均为 $2/(1+v)=Z_0/Z_1$。两项概率比分别为 $(1+v)/2$ 和 $(1+v)/(2v)$，正是 $e^{-\beta\Delta F}$ 与 $e^{\beta(\Delta-\Delta F)}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3　解。** 第一次能量不变，故无功；第一核使 $x_1=0$ 恒成立，所以第二次改能级也不改变当前能量。于是 $W=0$，指数平均为一。但 $Z_0=2$、$Z_2=1+1/2=3/2$，比值为 $3/4$。第一次乘指数后仍为 $\pi_1=(1/2,1/2)$，但 $\pi_1K_1=(1,0)\ne\pi_1$；正是这一步无法用平稳性消去。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4　解。** 保持 $\pi_j$ 不变意味着 $\sum_y\pi_j(y)K_j(y,x)=\pi_j(x)$，因此 $K_j^*(x,y)=\pi_j(y)K_j(y,x)/\pi_j(x)$ 非负且每行和为一。对非零的正向转移，
+$$
+ K_j^*(x_j,x_{j-1})
+   =\frac{\pi_j(x_{j-1})}{\pi_j(x_j)}K_j(x_{j-1},x_j),
+$$
+正向核除以正确的反向核，便仍是 $\pi_j(x_j)/\pi_j(x_{j-1})$。$K_j^*=K_j$ 当且仅当逐边有详细平衡，所以只有这时可直接用相同的矩阵作为反向核。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5　解。** 由严格凸的 $w\mapsto e^{-\beta w}$，Jensen 不等式取等号当且仅当 $W$ 几乎处处是常数。若常数为 $c$，(27.1) 给 $e^{-\beta c}=e^{-\beta\Delta F}$，故 $c=\Delta F$。反之立即有等号。在详细平衡时，(27.2) 给 $W-\Delta F=0$ 恰对应路径概率比为一；支持已经相同，故等价于 $P_{\rm F}=P_{\rm R}^\dagger$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1　解。** (27.2) 即 $\log(P/Q)=\beta(W-\Delta F)$。对 $P$ 求期望得到 $D_{\rm KL}(P\Vert Q)=\beta(\mathbb E_{\rm F}W-\Delta F)$。对负对数在 $Q$ 下求期望，则为 $-\beta(\mathbb E_Q W-\Delta F)$。这里 $W$ 是对齐在正向路径坐标上定义的功，反读时 $W=-W_{\rm R}$；故 $D_{\rm KL}(Q\Vert P)=\beta(\mathbb E_{\rm R}W_{\rm R}+\Delta F)$。两式中的自由能差符号分别对应正、反向协议。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2　解。** 有 $e^{-a}=1/3$，于是 (28.2) 的单状态归一二阶矩等于 $5/4$。$24$ 个状态相乘后，一条轨迹的相对方差为 $(5/4)^{24}-1$。由 (28.1)，相对均方根不超过 $0.10$ 等价于
+$$
+ n\ge100\big[(5/4)^{24}-1\big].
+$$
+所以最小整数是 $\lceil100[(5/4)^{24}-1]\rceil=21076$。这个数针对独立正向样本的均方根，不是一次抽样误差的确定上界。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3　解。** $\widehat R_n$ 正且无偏，严格凸性给
+$$
+ \mathbb E[-\beta^{-1}\log\widehat R_n]
+    \ge -\beta^{-1}\log\mathbb E\widehat R_n
+    =-\beta^{-1}\log R=\Delta F .
+$$
+等号要求 $\widehat R_n$ 几乎处处常数。在有限状态和独立同分布抽样下，$\operatorname{Var}\widehat R_n=\operatorname{Var}(e^{-\beta W})/n$，所以这与单轨迹权重恒定等价；再由指数平均等式，常值对应 $W=\Delta F$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4　解。** 写 $v=e^{-u}>0$，则 $g''(u)=v/(1+v)^2\le1/4$，因为 $(1+v)^2-4v=(1-v)^2\ge0$。二阶差分等于
+$$
+ \int_0^\delta[g'(s+\delta+h)-g'(s+h)]\,dh
+ =\int_0^\delta\int_0^\delta g''(s+h+k)\,dk\,dh
+ \le \delta^2/4.
+$$
+合并全部相互独立的状态与段，对数归一二阶矩至多 $Nm\delta^2/4=Na^2/(4m)$。因此任取 $m\ge\max(1,\lceil Na^2/4\rceil)$ 都足以保证单路径相对方差不超过 $e-1$；这是上界推得的充分条件，不一定是最小所需段数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5　解。** 每段核为单位阵，所以整条路径的状态恒等于初态 $x_0$。所有做功项变成 $E_j(x_0)-E_{j-1}(x_0)$，望远镜相加就是 $E_m(x_0)-E_0(x_0)$，与一次突变相同。单位阵仍保持每个 $\pi_j$，因此指数平均等式依然成立；命题 28.2 另外假定每段独立重抽，这里没有满足，不能套用其方差上界。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 令 $Q=A\Sigma-D$。已知 Lyapunov 等式给 $Q^{\mathsf T}=\Sigma A^{\mathsf T}-D=-Q$，所以 $A=(D+Q)\Sigma^{-1}$。用 $\nabla\pi=-\pi\Sigma^{-1}x$，得到 $j=-Q\Sigma^{-1}x\,\pi$。对 $j$ 求散度时，得到 $-\pi\operatorname{tr}(Q\Sigma^{-1})$ 与 $\pi(Q\Sigma^{-1}x)^{\mathsf T}\Sigma^{-1}x$ 两项；前者由对称与反对称矩阵的迹配对为零，后者由反对称二次型为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 正放有 $X_h=F_hX_0+\xi$，其中 $\xi$ 与 $X_0$ 独立。于是 $\operatorname{Cov}(X_0,X_h)=\Sigma F_h^{\mathsf T}$，而 $X_h$ 的协方差为 $\Sigma$。联合高斯回归给 $F_h^*=\Sigma F_h^{\mathsf T}\Sigma^{-1}$。故 $A^*=\Sigma A^{\mathsf T}\Sigma^{-1}$，它与 $A^{\mathsf T}$ 相似；转置不改特征多项式，所以 $A^*$ 与 $A$ 有相同的谱。它们相同的谱不等于同一个路径分布。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 由两协方差的共同首项可知 $C_h-C_h^*=O(h^2)$，而 $(C_h^*)^{-1/2}$ 的算子范数是 $O(h^{-1/2})$。因此白化后的矩阵 $M=I+(C_h^*)^{-1/2}(C_h-C_h^*)(C_h^*)^{-1/2}$ 与恒等相差 $O(h)$。它是对称正定，可对本征值 $\lambda$ 应用 $\lambda-1-\log\lambda=(\lambda-1)^2/2+O(|\lambda-1|^3)$。对固定维数下的全部本征值求和后，协方差项就是 $O(h^2)$，除以 $h$ 的极限为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 两核有相同协方差 $(1-e^{-2d_0h})I$，均值差是 $-2e^{-d_0h}\sin(qh)Jx$。因 $|Jx|=|x|$、$\mathbb E|X_0|^2=2$，均值 KL 的期望为 $4e^{-2d_0h}\sin^2(qh)/(1-e^{-2d_0h})$。它为零恰在 $h=m\pi/|q|$，$m$ 为正整数。小 $h$ 时 $\sin^2(qh)\sim q^2h^2$、$1-e^{-2d_0h}\sim 2d_0h$，故散度除时间趋于 $2q^2/d_0$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 右乘 $\Sigma^{-1}$ 给
+$$
+ A=\begin{pmatrix}1/2&-q\\q/4&3\end{pmatrix},\qquad
+ j/\pi=(q x_2,-q x_1/4)^{\mathsf T}.
+$$
+与法向 $(x_1/4,x_2)$ 的点积为零。$Q^{\mathsf T}D^{-1}Q=q^2\operatorname{diag}(1/3,1/2)$，故再与 $\Sigma^{-1}$ 相乘取迹为 $(1/12+1/2)q^2=7q^2/12$。逆向运动时 $q$ 改符号，但熵产生率保持相同。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 给定 $X_0=x$ 的条件均值为 $e^{-At}x$，故稳态二点相关为 $\ell^{\mathsf T}e^{-At}\mathbb E[X_0X_0^{\mathsf T}]\ell=\ell^{\mathsf T}e^{-At}\Sigma\ell$。在时间平方区域上，相隔 $t\in[0,T]$ 的配对长度为 $T-t$，由于标量相关偶对称需乘二，从而得到 (30.1)。指数衰减可作支配，积分极限为 $2\ell^{\mathsf T}A^{-1}\Sigma\ell$，其中 $\int_0^\infty e^{-At}dt=A^{-1}$ 由直接积分 $(e^{-At})'=-Ae^{-At}$ 得到。最后 $A^{-1}=\Sigma(D+Q)^{-1}$，便是 (30.2)。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 此时 $S=Q$，$-S^2=\operatorname{diag}(q^2,q^2,0)$。用 (30.3) 得
+$$
+ \sigma_Q^2((1,2,3)^{\mathsf T})=2\left(\frac5{1+q^2}+9\right).
+$$
+只读第三坐标时 $\ell=(0,0,1)^{\mathsf T}$，方差恒为 $2$。第一种读数的极限为 $18$，因为其第三分量的系数为 $3$，贡献是 $3^2$ 乘只读第三坐标时的系数。旋转无法改动自己的轴向零空间。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 漂移本征值为 $2\pm\sqrt{1-q^2}$。最慢指数在 $|q|=1$ 第一次达到最大值 $2$。取 $\ell=(1,0)$，方差系数为 $6/(3+q^2)=3/2$，而 $q=0$ 时为 $2$。于是这一旋转强度的时间平均方差系数降低了四分之一，还没有减到一半。超过这个 $|q|$ 后仍可降低平均方差，但最慢本征指数已经不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 方差比与方向无关，为 $d_1d_2/(d_1d_2+q^2)$，要小于或等于 $1/2$，当且仅当 $q^2\ge d_1d_2$。熵产生随着 $q^2$ 增加，因此最小熵产生率恰为
+$$
+ d_1d_2(1/d_1+1/d_2)=d_1+d_2 ,
+$$
+由 $|q|=\sqrt{d_1d_2}$ 取得。这里基线的熵产生率为零，所以所需增加量等于这个值。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 对 $D=\delta I$，$X_t\mid X_0=x$ 的均值为 $e^{-\delta t}e^{-Qt}x$，协方差为 $(1-e^{-2\delta t})I$。均值平方的模不受 $e^{-Qt}$ 影响，所以
+$$
+ \mathbb E[|X_t|^2-d\mid X_0=x]=e^{-2\delta t}(|x|^2-d).
+$$
+与 $f(X_0)$ 相乘取期望，得到 $2d\,e^{-2\delta t}$。当 $\delta=1$ 时是章内公式；一般情况下，积分给渐近方差系数 $2\int_0^\infty2d\,e^{-2\delta t}dt=2d/\delta$，仍不依赖 $Q$。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 记 $P=C^{-1}$，则 $AC=T\mathsf I+Q$、$A^\top=P(T\mathsf I-Q)$，所以
+$$
+ ACA^\top-TA=-(T\mathsf I+Q)PQ=-TPQ-QPQ.
+$$
+由 $P^\top=P,Q^\top=-Q$ 得 $\operatorname{tr}(PQ)=-\operatorname{tr}(QP)=-\operatorname{tr}(PQ)$，故第一项的迹为零。第二项等于 $QPQ^\top$，取迹就是所求。$(PQ)_{ii}=\sum_jP_{ij}Q_{ji}$ 本身一般不为零，只有不同 $i$ 的贡献合起来相消。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** $R_v=-i\omega/(a-i\omega)=(\omega^2-ia\omega)/(a^2+\omega^2)$，而 $S_v=2T\omega^2/(a^2+\omega^2)$。它正好等于 $2T\Re R_v$，故 $\Delta_1$ 为零，且 $C=T/a$ 使 $J_1=a^2(T/a)-Ta=0$。单独积分 $S_v$ 等于积分一个在无穷远趋近 $2T$ 的正函数，必发散；温度仍可由平衡方差 $T/a$ 或谱的高频极限估计，但速度谱的积分不代表有限的点态速度方差或耗散功率。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** 设斜对称单位生成元为 $L$，则 $A+A^\top=2a\mathsf I$。所以 $C=(T/a)\mathsf I$ 解 Lyapunov 方程，且由稳定性解唯一。$AA^\top=(a^2+b^2)\mathsf I$，代入 (31.3) 给
+$$
+ J_1=J_2=(T/a)(a^2+b^2)-Ta=Tb^2/a,\qquad
+ J/T=2b^2/a .
+$$
+无论 $b$ 如何，平稳方差和温度都相同；$b$ 从零变为非零才产生可见的热率和熵产。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 对 $|\omega|$ 大于任一固定的 $\|A\|$，展开发现 $G=i\mathsf I/\omega+O(\omega^{-2})$，于是 $AGG^\dagger A^\top=O(\omega^{-2})$。$iA/\omega$ 的对角元纯虚，$\Re(AG)_{ii}$ 同样是 $O(\omega^{-2})$。两段遗漏尾部的绝对积分至多为常数乘 $2\int_B^\infty\omega^{-2}d\omega=2/B$。它只给出误差大小，不给出误差符号：如果有负尾部，那么截断甚至可以从上方趋近全值。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** 对足够光滑且有紧支撑的 $h$，端点求导给 $h(t)$，核的导数给 $-\int_{-\infty}^t Ae^{-A(t-s)}h(s)\,ds$。因此速度响应核为
+$$
+ \delta_0(t)\mathsf I-\mathbf 1_{t>0}Ae^{-At},
+$$
+其 Fourier 变换为 (31.4)，第一项就是常数 $\mathsf I$。若漏掉该项，错读的响应当 $|\omega|\to\infty$ 趋向零，而速度谱的对角趋向 $2T$，因此错读后的差额仍有常数底，不可积。它不能与真实热率相等。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** $A$ 正规，复域下可幺正对角化，因而 (32.2) 第一项为零。本征值为 $a\pm ib$，用 (32.3) 得
+$$
+ \Delta_{\rm tot}(\omega)
+ =\frac{8T\omega^2b^2}{[a^2+(\omega-b)^2][a^2+(\omega+b)^2]} .
+$$
+若 $b\ne0$ 且 $\omega\ne0$，分子严格为正。两个模虽不经上三角项耦合，成对频移仍让同一频率的两种读数有净差额。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** 当 $a\ne c$，
+$$
+ \frac{\omega^2}{(a^2+\omega^2)(c^2+\omega^2)}
+ =\frac{1}{c^2-a^2}
+    \left(\frac{c^2}{c^2+\omega^2}-\frac{a^2}{a^2+\omega^2}\right).
+$$
+利用 $\int_{\mathbb R}(\omega^2+s^2)^{-1}d\omega/(2\pi)=1/(2s)$ 得积分 $1/[2(a+c)]$。取 $c\to a$，在 $a/2\le c\le 2a$ 的小邻域上，被积函数可统一由 $\omega^2/[(a^2+\omega^2)(a^2/4+\omega^2)]$ 支配，故等重时积分为 $1/(4a)$。乘上 $2Tb^2$ 得 $J=Tb^2/(a+c)$。本征多项式 $(z-a)(z-c)$ 只读对角元，但是矩阵传递函数还读到非对角元，额外的平方项正来自这里。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 将 $Q$ 和 $C^{-1}$ 代进 $-(\mathsf I+Q)C^{-1}Q$，得对角 $(-1/8,3/8)$。频域式 (31.7) 则给
+$$
+ \lim_{|\omega|\to\infty}\omega^2\Delta_1(\omega)
+  =2\bigl[(AA^\top)_{11}-(A^2)_{11}\bigr]
+  =2\bigl[(49/16+1/4)-(49/16+3/4)\bigr]=-1 .
+$$
+所以任意充分大的 $|\omega|$ 下都严格为负。相反，迹仍为正，因为 $A_{12}\ne A_{21}$，符合定理 32.1 的判据。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 按 $G=i\omega^{-1}(\mathsf I+iA/\omega)^{-1}$ 展开，
+$G=i\mathsf I/\omega+A/\omega^2-iA^2/\omega^3+O(\omega^{-4})$。式 (31.7) 的实对角差首项给
+$$
+ \Delta_{\rm tot}=\frac{2T}{\omega^2}\operatorname{tr}(AA^\top-A^2)+O(\omega^{-4}).
+$$
+这些实对角项是 $1/\omega$ 的实解析偶函数（实 $A$ 使 $G(-\omega)=\overline{G(\omega)}$），故没有奇次项。再展开 Frobenius 范数：
+$\|A-A^\top\|_F^2=2\operatorname{tr}(AA^\top)-2\operatorname{tr}(A^2)$。偶谱两端各积分一次，给 $T\|A-A^\top\|_F^2/(\pi B)+O(B^{-3})$，而由逐频非负性，$J(B)$ 随 $B$ 单调不减。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 取固定 $\alpha>0$，隐藏块用 $\alpha\mathsf I+b\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，并以独立的二维 Brown 噪声、同一温度 $T$ 驱动。完整漂移阵为该块与标量 $a$ 的直和，实部均为正。第一坐标对初始稳态、噪声路径和自身外力均由独立标量方程决定，完全不读 $b$。由题 31.3，隐藏块耗散为 $2Tb^2/\alpha$，而第一坐标耗散为零。给定所需总热率 $j\ge0$，取 $b=\sqrt{\alpha j/(2T)}$，所以连同零值在内，每个非负值都可以实现。
+
+</div>
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** 行生成元为 $\begin{pmatrix}-3&2&1\\1&-4&3\\4&2&-6\end{pmatrix}$，求行列式得 $D_0(s)=s^3+13s^2+42s$。$U=24,W=2$，故 $J=22/42=11/21$，$V=[26-26(11/21)^2]/42=4160/9261$。独立解 $\pi Q_0=0,\ \sum_i\pi_i=1$ 得 $\pi=(3/7,1/3,5/21)$。第一条边的净流为 $2(3/7)-1(1/3)=11/21$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** 各行和都为 $u(e^{\theta/N}-1)+w(e^{-\theta/N}-1)$，故 $\mathbf1$ 是严格正的右本征向量，这个值就是 $\mu(\theta)$。求导得 $J=(u-w)/N,\ V=(u+w)/N^2$，且 $V/|J|=(u+w)/(N|u-w|)=\coth(|\mathcal A|/(2N))/N$。原尺度的跳步为 $\pm1$，换成绕圈计数每步除 $N$；均值随尺度一次、方差随尺度二次，所以并非都除以 $N$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** 记截口倾斜矩阵为 $Q_\theta^{\mathrm{cut}}$。设对角矩阵 $G_{ii}=e^{\theta i/N}$，则 $G^{-1}Q_\theta^{\mathrm{cut}}G$ 的非截口顺、逆因子为 $e^{\pm\theta/N}$。在 $N-1\to0$ 截口，多出来的 $e^\theta$ 乘 $e^{-\theta(N-1)/N}$ 仍为 $e^{\theta/N}$；反向同理。对角项不变，所以恰为 (33.1)，谱一致。轨道上这是把计数加上首尾状态差除 $N$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** 详细平衡意味着 $\pi_{i+1}/\pi_i=u_i/w_{i+1}$，沿整圈连乘必有 $U=W$。反过来从 $\pi_0$ 的任意正值按该递推定义，乘积等于一保证最后一步回到同一值，归一化即可。例 $u=(2,3,4)$、$w=(1,4,6)$ 给两乘积都是 $24$，不变分布为 $(4,2,1)/7$。正、逆的平均绕行抵消却不等于每条轨道都没有位移；代入 (33.3)，$V=48/D_0'(0)>0$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 新无倾斜矩阵是 $cQ_0$，故新多项式为 $c^N D_0(s/c)$；新 $U,W$ 各乘 $c^N$，亲和 $\mathcal A$ 不变。$D_0'(0)$ 乘 $c^{N-1}$，$D_0''(0)$ 乘 $c^{N-2}$，所以两式 (33.3) 分别给新 $J=cJ$、新 $V=cV$，非零流的归一化噪声 $V/|J|$ 不变。平衡时比值仍未定义。时间重标下，新过程在时刻 $t$ 的分布就是旧过程在 $ct$ 的分布，故单位时间的漂移和方差也都乘 $c$。
+
+</div>
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1　解。** $D_0(s)=s^3+13s^2+42s$ 且 $U=24,W=2$，所以 $\widehat F(s)=26/(s^3+13s^2+42s+26)$，$p_+=12/13$。$m=42/26=21/13$，$s_\tau^2=(21/13)^2-26/26=272/169$。又 $\delta=11/13$，代入 (34.3) 得 $V=[(1-121/169)+(121/169)(272/441)]/(21/13)=4160/9261$；这和特征值的二次导数给的结果相同。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2　解。** $\tau$ 为三个独立指数等待之和，均值 $m=2a+b$，方差 $2a^2+b^2$。单向情况下 $V/J=(2a^2+b^2)/(2a+b)^2$。以三分之一作基准并通分得 $V/J=1/3+2(a-b)^2/(3m^2)$，故均匀等待 $a=b$ 时最小；若 $b$ 明显长于 $a$，把两快步当成更多独立时间分段也压不掉慢步对总波动的主导。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3　解。** 内点有 $(s+2k)g(x)=k[g(x-1)+g(x+1)]$。$s>0$ 时令 $\gamma=\operatorname{arcosh}(1+s/(2k))$，由两端条件或对称性得 $g(x)=\cosh(\gamma x)/\cosh(\gamma N)$。唯一性也可由最大值原理得到：边界为零的齐次差在正内最大点不满足 $s>0$ 的方程。故 $g(0)=1/\cosh(\gamma N)$；$s=0$ 用连续性为一。$\gamma^2=s/k+O(s^2)$，故 $g(0)=1-N^2s/(2k)+O(s^2)$，取负导数得到所求均值。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4　解。** 右先到概率 $p(x)$ 满足离散调和式 $2p(x)=p(x-1)+p(x+1)$，边界 $p(-N)=0,p(N)=1$，故 $p(1)=(N+1)/(2N)$。从 $1$ 到 $N$ 至少 $N-1$ 步，而到 $-N$ 至少 $N+1$ 步。总跳数由速率 $2k$ 的 Poisson 时钟产生。恰走最短的全顺路径在时间 $t$ 内给右向概率首项 $(kt)^{N-1}/(N-1)!$，超过最少步的其他贡献为 $O(t^N)$。左向概率至多 $O(t^{N+1})$。即使分别除以固定非零的方向概率，两条件时间分布在零附近的阶也不同，故不独立。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5　解。** 对每个 $s>0$ 和 (34.2) 的两根，停止时的指数因子变成 $z_\pm^{m_0}$ 或 $z_\pm^{-m_0}$。两本征向量值仍在同一个起点相位。与 (34.1) 相同的二元线性方程给 $F_+^{(m_0)}(s)=1/(z_+^{m_0}+z_-^{m_0})$，$F_-^{(m_0)}(s)=(z_+z_-)^{m_0}/(z_+^{m_0}+z_-^{m_0})$；两者比例等于 $(U/W)^{m_0}$，与 $s$ 无关。取 $s\downarrow0$ 给方向赔率，除以方向概率再用变换唯一性即得独立。若两端用不同圈数，线性方程中不再是同一正变量与它的倒数；解的比例一般含两根的和或差随 $s$ 的变化，不能消成固定乘积的幂。
+
+</div>

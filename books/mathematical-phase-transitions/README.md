@@ -32,6 +32,18 @@
 23. [Potts 共存的有限样本权重：各个极小点并非等概率](23_potts_coexistence_laplace_weights_and_gaussian_fluctuations.md)
 24. [一维 Potts 环的转移矩阵与精确的颜色对比关联](24_potts_ring_transfer_matrix_and_exact_contrast_correlations.md)
 25. [多色闭环的变色边与稀少事件的倾斜 Poisson 极限](25_potts_ring_domain_wall_counts_and_tilted_poisson_limit.md)
+26. [低温大环里，整个多色图样怎样趋向一条随机桥](26_potts_ring_continuum_color_bridge.md)
+27. [一圈里每种颜色占多少，不只看它出现过几次](27_potts_bridge_occupation_spacing_mixtures.md)
+
+28. [临界磁化的宽度变大以后，要等多久才看得见它移动](28_critical_curie_weiss_heat_bath_and_quartic_diffusion.md)
+29. [四次分布只是单张照片，时间平均的误差还要看什么](29_quartic_diffusion_stationary_correlation_and_poisson_variance.md)
+30. [二维的角度起伏只有对数大，为什么相关却按幂次掉下去](30_planar_spin_wave_log_correlations_and_dimension.md)
+31. [两个相反的涡旋黏在一起，为什么拉开它们只花对数能量](31_vortex_degree_pair_energy_and_kosterlitz_thouless_balance.md)
+
+32. [涡旋解离附近，为什么相关长度不是温差的倒数](32_kt_vortex_flow_separatrix_and_essential_scale.md)
+33. [分界线变弯后，临界长度仍呈指数发散吗](33_kt_nonlinear_flow_and_critical_log_corrections.md)
+34. [两相中间有薄过渡层，为什么能量最后只数界面的个数](34_one_dimensional_phase_field_gamma_limit_and_interface_count.md)
+35. [同一个双井能量，为什么守恒相场和非守恒相场长出不同图样](35_allen_cahn_cahn_hilliard_linearization_and_kink_spectral_gap.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +54,13 @@
 前两种模型分别给出一维近邻相互作用的解析极限与全连接相互作用的正温相变；第三章把后一模型细化到二次项消失后的临界涨落。第四章用对偶轮廓证明二维近邻模型的低温相共存；第五章用单点热浴耦合证明高温唯一性与空间相关衰减。第六、七章从随机簇看相关和有限平面对偶；第八、九章从复外场中的配分多项式看零点、实外场解析性与热力学极限。
 
 第十章用转移矩阵给出一维环的关联与零场响应；第十一章以偶条件畴壁分布推导低温有限尺寸标度。
+
+第二十四、二十五章计算一维 Potts 环的精确关联与稀少变色；第二十六章给出整条宏观颜色桥及多点读数；第二十七章借助跳时的间距，求二色及部分多色情形的颜色占据混合分布。
+
+第二十八章从自旋热浴跳率推出 Curie–Weiss 临界扩散的空间和时间尺度；第二十九章从可逆稳态 Poisson 方程求相关时间积分及时间平均方差。
+
+第三十章从格点 Fourier 逆矩阵得到二维高斯自旋波的精确对数系数；第三十一章比较孤立涡旋和中性涡旋对的圆核能量，区分稀疏配对机制与真实相变定理。
+
+第三十二章在稀涡旋 KT 有效流中证明临界分界和指数式出口长度；第三十三章保留刚度因子，核对瓶颈首项及给定斜率控制时的临界对数修正。
+
+第三十四章证明一维双井相场的 Gamma 界面能及质量约束的最小跳点数；第三十五章比较 Allen–Cahn 与 Cahn–Hilliard 的线性谱并求单壁平移核及谱隙。

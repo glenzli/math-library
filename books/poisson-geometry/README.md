@@ -54,6 +54,8 @@
 
 42. [线性流拖出的辛叶为何有时不能组成 Hausdorff 空间](42_semidirect_linear_poisson_orbits_and_leaf_spaces.md)
 43. [同一线性 Poisson 张量的多项式与光滑 Casimir 可以相差多远](43_linear_flow_casimir_polynomial_and_smooth_invariants.md)
+44. [三维 Jacobi、Frobenius 与共同体积判据](44_three_dimensional_jacobi_frobenius_and_invariant_densities.md)
+45. [双守恒量的 Poisson 铅笔与重参数化](45_two_invariant_poisson_pencils_and_time_reparametrization.md)
 
 [习题解答](SOLUTIONS.md)
 

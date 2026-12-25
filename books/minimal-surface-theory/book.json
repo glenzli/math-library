@@ -249,6 +249,16 @@
       "title": "第四十七章　在平坦复环面上绕一圈，为什么特殊 Lagrange 图只允许仿射截面"
     },
     {
+      "id": "quantitative-volume-gap-for-near-affine-torus-graphs",
+      "file": "48_quantitative_volume_gap_for_near_affine_torus_graphs.md",
+      "title": "第四十八章　面积只多了一点，能证明环面截面也只弯了一点吗"
+    },
+    {
+      "id": "lagrangian-phase-piola-identity-and-area-dissipation",
+      "file": "49_lagrangian_phase_piola_identity_and_area_dissipation.md",
+      "title": "第四十九章　为什么沿相位修正环面的 Lagrange 图会降低面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

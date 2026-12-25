@@ -64,6 +64,15 @@
 47. [矩阵只沿相似轨道运动时，怎样设计一步更新使整个谱精确不变](47_matrix_lax_isospectral_midpoint_and_cayley_similarity.md)
 48. [等谱中点步何时还是 Poisson 映射，怎样从一对共轭矩阵变量严格推导](48_trace_poisson_reduction_and_coadjoint_leaf_symplecticity.md)
 
+49. [构形空间本身是 Lie 群时，怎样用离散作用量约化出余伴随步](49_lie_group_discrete_variational_legendre_and_coadjoint_update.md)
+50. [一个正交群上的离散 Lagrange 函数，为什么能以谱参数同时守住两个二次量](50_so3_trace_discrete_lagrangian_spectral_parameter_energy.md)
+
+51. [若 Hamilton 方程还在空间方向传播，怎样把辛守恒变成每个网格方盒上的通量等式](51_multisymplectic_pde_box_scheme_local_conservation.md)
+52. [周期标量波动方程的多辛盒式如何变成一个守能中点步，它的相位误差有多大](52_periodic_scalar_wave_box_dispersion_and_midpoint_energy.md)
+
+53. [当一条轨线同时位于几张守恒曲面上，怎样造出一步严格留在共同水平集的更新](53_multiple_invariant_discrete_gradient_tangent_projection.md)
+54. [走完一步再投影为什么可能破坏反步，怎样把约束修正分到两个端点](54_symmetric_invariant_projection_and_reversibility_counterexample.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -95,3 +104,9 @@
 第四十五章推导指数右平凡化微分及逆交换子级数，建立非自治非线性 Lie 群四阶 RKMK 与一次截断反例；第四十六章推导 Cayley 逆微分的精确三因子式，证明四阶有理图积分及常旋转相位误差首项。
 
 第四十七、四十八章在纯抽象矩阵空间建立Lax等谱中点、Cayley精确相似与二阶/反步；再用Q转置乘P的正则Poisson约化证明迹Lie–Poisson保持及相似叶辛性，并给出了非谱Hamilton能量不保的代数反例。
+
+第四十九、五十章由群增量端点变分推出离散 Legendre 与余伴随更新、辛性及负 Lie–Poisson 约化；再由正交群迹函数的谱参数因子交换证明特殊二次 Hamilton 量精确守恒，同时检验局部正则性、对称二阶及相位差。
+
+第五十一、五十二章由离散乘积规则证明多辛方盒的局部二形式通量守恒、周期全局守恒与偶网格退化；再在抽象奇节点周期标量波动模型中建立有理反对称空间导数，精确消元到守能中点步，并区分相位准确、约束一致与连续初值演进。
+
+第五十三、五十四章以共同离散梯度核投影构造正则多不变量精确保留的对称二阶步，并推广正定加权；再通过双端点同乘子修正证明保阶与反步，构造单端投影即便基础步对称也有五次往返缺损的三次守恒反例。

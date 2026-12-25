@@ -244,6 +244,66 @@
       "title": "第四十六章　一组几何点为何不能只数一次覆盖球，用每个尺度的增量怎样控制高斯宽度"
     },
     {
+      "id": "gaussian-semigroup-entropy-and-herbst-concentration",
+      "file": "47_gaussian_semigroup_entropy_and_herbst_concentration.md",
+      "title": "第四十七章　一组高斯读数经过非线性计算，为什么还可能很稳定"
+    },
+    {
+      "id": "gaussian-width-fluctuations-and-spectral-norm",
+      "file": "48_gaussian_width_fluctuations_and_spectral_norm.md",
+      "title": "第四十八章　方向越多，最大高斯读数的波动也一定越大吗"
+    },
+    {
+      "id": "circle-geometric-graph-gaps-and-exact-connectivity",
+      "file": "49_circle_geometric_graph_gaps_and_exact_connectivity.md",
+      "title": "第四十九章　圆周上断了一处，为什么图还可能是连通的"
+    },
+    {
+      "id": "circle-interval-connectivity-poisson-window",
+      "file": "50_circle_interval_connectivity_poisson_window.md",
+      "title": "第五十章　同样是长空档门槛，圆周和区间的连通概率差多少"
+    },
+    {
+      "id": "renyi-parking-expectation-and-coverage-constant",
+      "file": "51_renyi_parking_expectation_and_coverage_constant.md",
+      "title": "第五十一章　乱停的小车塞满一条长街，平均还会空出多少"
+    },
+    {
+      "id": "lattice-dimer-parking-empty-intervals",
+      "file": "52_lattice_dimer_parking_empty_intervals.md",
+      "title": "第五十二章　换成格点停车，连续的空隙递推变成了什么"
+    },
+    {
+      "id": "uniform-pareto-maxima-and-two-dimensional-records",
+      "file": "53_uniform_pareto_maxima_and_two_dimensional_records.md",
+      "title": "第五十三章　多个指标都想更大，随机样本里有多少点无法被全面超越"
+    },
+    {
+      "id": "pareto-uncovered-volume-and-deletion-variance",
+      "file": "54_pareto_uncovered_volume_and_deletion_variance.md",
+      "title": "第五十四章　前沿覆盖了多少空间，怎样量化尚未覆盖的体积"
+    },
+    {
+      "id": "planar-random-walk-hulls-and-spitzer-widom-perimeter",
+      "file": "55_planar_random_walk_hulls_and_spitzer_widom_perimeter.md",
+      "title": "第五十五章　走过的路围成多长的边界：随机游走凸包的周长"
+    },
+    {
+      "id": "brownian-path-and-bridge-convex-hull-area",
+      "file": "56_brownian_path_and_bridge_convex_hull_area.md",
+      "title": "第五十六章　布朗路径与布朗桥围起的区域有多大"
+    },
+    {
+      "id": "random-inscribed-polygons-and-cubic-spacing-deficits",
+      "file": "57_random_inscribed_polygons_and_cubic_spacing_deficits.md",
+      "title": "第五十七章　圆周上随机取点，内接多边形的周长和面积还有多少误差"
+    },
+    {
+      "id": "inscribed-polygon-fifth-spacing-and-two-scale-fluctuations",
+      "file": "58_inscribed_polygon_fifth_spacing_and_two_scale_fluctuations.md",
+      "title": "第五十八章　同时测量圆的周长和面积，怎样分离被掩盖的第二个误差尺度"
+    },
+    {
       "id": "solutions",
       "title": "习题解答",
       "file": "SOLUTIONS.md"

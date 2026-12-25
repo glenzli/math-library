@@ -36,6 +36,8 @@
 
 27. [不只分解低频：小波包的正交树与多种可选基](27_haar_wavelet_packets_and_orthogonal_basis_trees.md)
 28. [在小波包树上寻找最佳基：可加成本与严格预算](28_best_basis_dynamic_programming_and_leaf_budgets.md)
+29. [同一段数据平移一格，去噪结果为什么不该变样](29_cycle_spinning_and_shift_equivariant_denoising.md)
+30. [冗余小波先阈值再合成，为什么未必解了分析范数优化](30_parseval_shrinkage_and_analysis_proximal_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -56,3 +58,5 @@
 第二十七章从有限 Haar 正交拆分构造包树、完整剪枝基、Walsh 末层及全词典冗余。
 
 第二十八章以可加成本动态规划证明最佳小波包基、叶预算精确求解、罚参数局限和保留系数预算联合优化。
+
+第二十九章将循环相位平均写成等变的 Parseval 收缩；第三十章比较冗余框架逐项阈值和分析范数近端，并给出可直接核对的证书。

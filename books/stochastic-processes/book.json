@@ -194,6 +194,66 @@
       "title": "第三十六章　环流的强弱、方向频率与混合速度的区别"
     },
     {
+      "id": "strong-stationary-times-and-filling-rule",
+      "file": "37_strong_stationary_times_and_filling_rule.md",
+      "title": "第三十七章　怎样选择一个真正忘掉起点的停止时刻"
+    },
+    {
+      "id": "birth-death-duality-and-absorption-spectrum",
+      "file": "38_birth_death_duality_and_absorption_spectrum.md",
+      "title": "第三十八章　一维近邻链的分离怎样化成吸收时间"
+    },
+    {
+      "id": "reversible-markov-entropy-dissipation-and-refresh-products",
+      "file": "39_reversible_markov_entropy_dissipation_and_refresh_products.md",
+      "title": "第三十九章　马尔可夫链走向平稳时，概率密度的熵怎样一点点消失"
+    },
+    {
+      "id": "log-sobolev-hypercontractivity-and-two-point-constant",
+      "file": "40_log_sobolev_hypercontractivity_and_two_point_constant.md",
+      "title": "第四十章　为什么时间过去之后，可以用更高阶的范数检查同一个函数"
+    },
+    {
+      "id": "brownian-time-reversal-heat-kernel-and-score",
+      "file": "41_brownian_time_reversal_heat_kernel_and_score.md",
+      "title": "第四十一章　把布朗加噪过程倒过来看，漂移从哪里冒出来"
+    },
+    {
+      "id": "exact-reverse-steps-gaussian-and-atomic-endpoints",
+      "file": "42_exact_reverse_steps_gaussian_and_atomic_endpoints.md",
+      "title": "第四十二章　反向漂移知道了，有限步转移还少了什么"
+    },
+    {
+      "id": "stationary-path-entropy-production-and-reversal",
+      "file": "43_stationary_path_entropy_production_and_reversal.md",
+      "title": "第四十三章　把平稳跳转记录倒着放，正放究竟比倒放更可能多少"
+    },
+    {
+      "id": "entropy-tilted-generators-and-ring-current-rates",
+      "file": "44_entropy_tilted_generators_and_ring_current_rates.md",
+      "title": "第四十四章　环流的正反两种大波动，可以怎样用一个矩阵一起算"
+    },
+    {
+      "id": "linear-stochastic-approximation-gain-phase-transition",
+      "file": "45_linear_stochastic_approximation_gain_phase_transition.md",
+      "title": "第四十五章　每次只听一条带噪估计，为什么步长过小反而会变慢"
+    },
+    {
+      "id": "polyak-ruppert-averaging-and-effective-covariance",
+      "file": "46_polyak_ruppert_averaging_and_effective_covariance.md",
+      "title": "第四十六章　把迭代轨迹平均，为什么不必把最后一步调到最优"
+    },
+    {
+      "id": "filter-forgetting-in-hilbert-metric",
+      "file": "47_filter_forgetting_in_hilbert_metric.md",
+      "title": "第四十七章　滤波器多久能忘掉初始猜测"
+    },
+    {
+      "id": "smoothing-and-filter-perturbation",
+      "file": "48_smoothing_and_filter_perturbation.md",
+      "title": "第四十八章　离读数窗口的边界越远，判断有多稳"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

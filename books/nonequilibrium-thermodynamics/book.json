@@ -124,6 +124,66 @@
       "title": "第二十二章　平衡分布本身在移动时，系统与它的距离如何控制"
     },
     {
+      "id": "adiabatic-markov-tracking-and-thermodynamic-metric",
+      "file": "23_adiabatic_markov_tracking_and_thermodynamic_metric.md",
+      "title": "第二十三章　缓慢移动平衡，滞后的第一项怎样求"
+    },
+    {
+      "id": "periodic-markov-currents-and-no-pumping",
+      "file": "24_periodic_markov_currents_and_no_pumping.md",
+      "title": "第二十四章　每一刻都满足详细平衡，过完整周期却能出现净流"
+    },
+    {
+      "id": "open-exclusion-density-current-and-entropy-production",
+      "file": "25_open_exclusion_density_current_and_entropy_production.md",
+      "title": "第二十五章　边界不断补入和取走粒子，为什么密度剖面仍是一条直线"
+    },
+    {
+      "id": "open-exclusion-long-range-covariance-and-green-kernel",
+      "file": "26_open_exclusion_long_range_covariance_and_green_kernel.md",
+      "title": "第二十六章　两点相距很远，为什么稳态仍不等于局部独立"
+    },
+    {
+      "id": "driven-finite-gibbs-protocols-jarzynski-and-crooks",
+      "file": "27_driven_finite_gibbs_protocols_jarzynski_and_crooks.md",
+      "title": "第二十七章　过程可以离平衡很远，为什么指数平均仍能读出自由能差"
+    },
+    {
+      "id": "exponential-work-estimator-path-overlap-and-quench-variance",
+      "file": "28_exponential_work_estimator_path_overlap_and_quench_variance.md",
+      "title": "第二十八章　指数平均明明精确，为什么做了很多次实验还是可能估不准"
+    },
+    {
+      "id": "ou-stationary-circulation-and-entropy",
+      "file": "29_ornstein_uhlenbeck_stationarity_circulation_and_entropy.md",
+      "title": "第二十九章　分布看起来一动不动，怎样从轨迹发现里面还有环流"
+    },
+    {
+      "id": "nonreversible-gaussian-time-average-variance",
+      "file": "30_nonreversible_gaussian_temporal_averages_and_variance_tradeoff.md",
+      "title": "第三十章　让轨迹旋转起来，为什么平均值可能比等它静下来更准"
+    },
+    {
+      "id": "ou-fluctuation-response-heat-spectrum",
+      "file": "31_ou_fluctuation_response_violation_and_heat_spectrum.md",
+      "title": "第三十一章　同一团高斯分布，为什么测量涨落和轻推一下能看出它在发热"
+    },
+    {
+      "id": "ou-spectral-trace-positivity",
+      "file": "32_ou_spectral_trace_positivity_and_partial_observations.md",
+      "title": "第三十二章　总耗散在每个频率都不为负，为什么单独一条读数反而会给负值"
+    },
+    {
+      "id": "periodic-jump-cycle-characteristic-polynomial-and-cumulants",
+      "file": "33_periodic_jump_cycle_characteristic_polynomial_and_cumulants.md",
+      "title": "第三十三章　一个周期的两种绕法，为什么只改动倾斜特征式的常数项"
+    },
+    {
+      "id": "completed-winding-first-passage-time-and-direction-independence",
+      "file": "34_completed_winding_first_passage_time_and_direction_independence.md",
+      "title": "第三十四章　先顺走一圈还是先逆走一圈，为什么不决定花多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

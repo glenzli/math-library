@@ -139,6 +139,16 @@
       "title": "第二十五章　有限鞅输运：凸序怎样变成保持条件均值的耦合"
     },
     {
+      "id": "finite-schrodinger-bridge-entropy-chain-rule",
+      "file": "26_finite_schrodinger_bridge_entropy_chain_rule.md",
+      "title": "第二十六章　只给开始和结束的分布，怎样最少改动一整条随机演化"
+    },
+    {
+      "id": "bridge-forward-backward-messages-and-markov-dynamics",
+      "file": "27_bridge_forward_backward_messages_and_markov_dynamics.md",
+      "title": "第二十七章　端点只乘两份权重，中间每一步怎样重新分配概率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

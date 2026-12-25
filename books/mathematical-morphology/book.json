@@ -169,6 +169,36 @@
       "title": "第三十一章　Gaussian 阈值步与面积校正"
     },
     {
+      "id": "heat-threshold-discrete-energy-and-volume-constraint",
+      "file": "32_heat_threshold_discrete_energy_and_volume_constraint.md",
+      "title": "第三十二章　每次热阈值之后，哪个能量真的变小了"
+    },
+    {
+      "id": "multiphase-threshold-tensions-and-euclidean-embedding",
+      "file": "33_multiphase_threshold_tensions_and_euclidean_embedding.md",
+      "title": "第三十三章　三种以上标签的热阈值，何时也有能量下降"
+    },
+    {
+      "id": "anisotropic-gaussian-threshold-and-conditional-covariance",
+      "file": "34_anisotropic_gaussian_threshold_and_conditional_covariance.md",
+      "title": "第三十四章　把圆形模糊核拉成椭圆，边界会按什么曲率移动"
+    },
+    {
+      "id": "gaussian-mixtures-surface-tension-mobility-and-volume",
+      "file": "35_gaussian_mixtures_surface_tension_mobility_and_volume.md",
+      "title": "第三十五章　同样宽的模糊，为什么能有不同的表面能和移动速度"
+    },
+    {
+      "id": "convex-support-erosion-and-rolling-radius-threshold",
+      "file": "36_convex_support_erosion_and_rolling_radius_threshold.md",
+      "title": "第三十六章　一只多大的圆盘才能滚过整个凸物体的边界"
+    },
+    {
+      "id": "convex-polygon-inner-offsets-and-opening-area-law",
+      "file": "37_convex_polygon_inner_offsets_and_opening_area_law.md",
+      "title": "第三十七章　凸多边形的角被圆盘磨掉以后，究竟会损失多少面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

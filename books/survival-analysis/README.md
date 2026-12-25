@@ -43,6 +43,18 @@
 34. [分组 Weibull 似然的形状剖面与有限最大值](34_grouped_weibull_shape_profile_and_existence.md)
 35. [指数随机删失的竞争时钟与精确推断](35_exponential_random_censoring_and_exact_competing_clock.md)
 36. [指数等待的定时删失与定数删失](36_exponential_type_one_and_type_two_censoring.md)
+37. [有限随访下长期不失效比例的识别区间](37_cure_fraction_and_finite_followup_identification.md)
+38. [晚期尾约束、指数末段与三点推断](38_tail_restriction_and_exponential_cure_identification.md)
+39. [第三十九章　把后来才发生的维护贴到起点，故障风险会怎样算错](39_predictable_exposure_and_immortal_time_bias.md)
+40. [第四十章　给定机器已经运行到检修日，怎样比较两种检修方案](40_landmark_survival_standardization_and_later_censoring.md)
+41. [第四十一章　单件寿命看不出的共同脆弱性，为什么两件一起看就有了线索](41_shared_gamma_frailty_survival_copula.md)
+42. [第四十二章　共同脆弱性能从寿命排序估出多少，删失又会改变什么](42_frailty_kendall_ordering_and_censoring_weights.md)
+43. [第四十三章　只看到第一个故障，另一个故障时间还能知道多少](43_competing_failure_latent_marginal_sharp_bounds.md)
+44. [第四十四章　竞争故障总能写成独立时钟，但这不证明独立](44_independent_competing_clock_representations_and_net_risk.md)
+45. [检查只在几个固定日期：单调约束何时改变高斯极限](45_current_status_fixed_grid_and_gaussian_order_projection.md)
+46. [检查日期连续变化：为什么误差只有立方根速度](46_current_status_continuous_inspections_and_cube_root_limit.md)
+47. [第四十七章　只知道一些试验什么时候停了，还能比较失效速度吗](47_gehan_rank_loss_for_censored_aft.md)
+48. [第四十八章　几万次成对比较，为什么仍只有几百份独立信息](48_gehan_u_statistic_expansion_and_sandwich_inference.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -77,3 +89,15 @@
 第三十三、三十四章从寿命时间变换推导分位数与风险关系，刻画连续尺度的 AFT/比例风险共同 Weibull 模型，并建立独立右删失似然；对分组共同形状 Weibull 模型消去尺度，证明形状剖面严格凹性、有限最大值存在判据及 Schur 补曲率。
 
 第三十五章对独立竞争指数时钟证明类型与观察时点精确独立、Gamma和Binomial联合规律、无偏速率方差协方差及信息枢轴。第三十六章区分定时及定数删失的同形似然与不同暴露分布，建立第二型精确枢轴、第一型截断指数条件律和渐近尺度。
+
+第三十七章区分有限随访内的生存函数、长期不失效比例与窗口外分位数，并给出精确识别界。第三十八章通过晚期有限失效比例约束收紧该界，推导指数末段的三点可行性、识别与慢衰减下的方差放大。
+
+第三十九章用完全无维护效应的反例计算不死时间偏差，推导用事件前可预测状态的风险集和得分。第四十章将检修日后的预测与因果标准化分开，列出可辨认条件与后续删失权重。
+
+第四十一章从 Gamma 共享脆弱性构造联合生存 copula，区分边际与成对识别；第四十二章用指数排序得到 Kendall 相关，并处理完整观测概率及固定随访的截断目标。
+
+第四十三章用潜在时钟的顺序约束给出竞争故障的边际与截至时间锐界。第四十四章从原因别风险率构造唯一的独立表示，展示相同观察律下的依赖机制，并区分净风险、实际发生与干预解释。
+
+第四十五章将固定检查网格的现状估计化成真平台内的带权高斯投影，区分严格上升和真实并列。第四十六章用累计曲线切换、局部化与布朗缩放，证明连续检查时的 Chernoff 立方根极限。
+
+第四十七章构造右删失加速失效时间的 Gehan 凸损失，以成对交换证明真值秩得分无偏。第四十八章由密度跨界计算总体曲率、按试件分解 U 统计得分，并证明局部夹心极限与差分估计。

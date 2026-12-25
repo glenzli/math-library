@@ -1699,3 +1699,98 @@ $$
 因此固定的差分平方权重在这个固定物理频率上随网格细化逐渐失去平滑作用，而正确的 $h^{-4}$ 缩放保留了非平凡的半幅响应。
 
 </div>
+
+## 第三十二章
+
+[回到本章习题](32_periodic_pspline_uniform_continuum_limit.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+常数据只含零频，$a_p(0)=1$ 且零频差分为零，所以所有样条系数都是这个常数；基函数的单位分解再给 $s_h=f$。余弦只在 $\pm k$ 处各有系数 $1/2$，两个连续增益相同，因此极限为 $\cos(2\pi kx/L)/(1+\rho|2\pi k/L|^{2q})$，由定理 32.1 保证是整圈一致的。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+一次样条在整数处只有 $B_1(1)=1$，所以 $\psi_{h,k}(ih)=e^{i\omega_k(i-1)h}$。相对于 $e^{i\omega_k ih}$ 的差模是 $2|\sin(\omega_k h/2)|\sim|\omega_k|h$。但这只是单位系数波的重建偏移，实际拟合系数还乘了带相位的 $\overline{a_1}$；其相位在节点上与上述偏移正好相消。因此不能从基波这一项独立读出拟合的首阶误差。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+将误差数据单独送入同一个线性平滑算子。零频系数误差至多 $\varepsilon$；其他频率的绝对系数误差由 (32.5) 至多为 $\varepsilon L^2/(16\rho k^2)$。重建基波的最大模量不超过一，于是总曲线误差不超过
+$$
+ \varepsilon\left(1+\frac{L^2}{8\rho}\sum_{k\ge1}k^{-2}\right)
+ \le\varepsilon\left(1+\frac{L^2}{4\rho}\right).
+$$
+该界不随网格点数增长。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+取 $f(x)=0$、$g(x)=\mathbf1_{\mathbb Q}(x/L)$，后二者都是周期为 $L$ 的函数，其差只在可数的点上非零，因此在 $L^2$ 中相同。但每个均匀采样位置 $x=jL/M$ 都有 $x/L\in\mathbb Q$，所以 $f$ 的样本恒零、$g$ 的样本恒一。用常数据结论，两套拟合在每个网格上分别是零函数、一函数，它们的极限当然也不同。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+在 $k$ 频率，对复数 $z$ 配方可写
+$$
+ |z-\widehat f_k|^2+\rho|\omega_k|^{2q}|z|^2
+     =\text{该项最小值}+(1+\rho|\omega_k|^{2q})|z-\widehat s_{\rho,k}|^2 .
+$$
+取 $z=\widehat v_k$，对全频率求和并乘 $L$，由两次 Parseval 等式得到所求。差值为零强迫 $v=s_\rho$（作为 $H^q$ 元素），若目标值离最优至多 $\epsilon$，则 $L^2$ 误差至多 $\sqrt\epsilon$，$q$ 阶导数误差至多 $\sqrt{\epsilon/\rho}$。
+
+</div>
+
+## 第三十三章
+
+[回到本章习题](33_periodic_pspline_trace_scaling_and_resolved_bandwidth.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+零频贡献一。其余每项至多 $[1+\rho(4|k|/L)^2]^{-1}\le L^2/(16\rho k^2)$。两侧加和得到
+$$
+ 1\le D_h(\rho)\le1+\frac{L^2}{8\rho}\sum_{k\ge1}k^{-2}
+                   \le1+\frac{L^2}{4\rho}.
+$$
+因此 $D_h(\rho)/M\to0$。这并不是说每个固定低频的增益也趋零；是网格空间变大而总谱权仍有统一上界。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$b_h=\sqrt h$，所以 $b_h\to0$ 且 $h/b_h=\sqrt h\to0$。用 (33.2) 与 $\int_\mathbb R(1+u^2)^{-1}\,du=\pi$ 得 $\sqrt h\,D_h(h)\to L/2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+此时 $\tau_0=1$，一次样条的配点符号的模是一。代入 $t=\tan(\theta/2)$，则 $\sin^2(\theta/2)=t^2/(1+t^2)$、$d\theta=2\,dt/(1+t^2)$，所以
+$$
+ \frac1{2\pi}\int_{-\pi}^\pi\frac{d\theta}{1+4\sin^2(\theta/2)}
+   =\frac1\pi\int_{\mathbb R}\frac{dt}{1+5t^2}
+   =\frac1{\sqrt5}.
+$$
+由于 $h/b_h=1$，不能把这个比例用连续的小相位近似来算。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$b_h=h^{\gamma/(2q)}$。若 $\gamma<2q$，有 $h/b_h\to0$，所以 $D_h(h^\gamma)\sim C_{q,L}h^{-\gamma/(2q)}$，其中 $C_{q,L}=(L/(2\pi))\int_\mathbb R(1+|u|^{2q})^{-1}\,du$。除以 $M=L/h$ 后趋零。$\gamma=2q$ 时 $\tau_0=1$，符合 (33.3) 而非 (33.2)；平均迹是 (33.3) 的正积分，严格小于一。正性来自零附近的一段，严格小于一来自任意远离零的区间上的正受罚项。因此此时总迹与 $M$ 同阶。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+记节点平滑矩阵为 $S$、噪声为 $\epsilon$。$\mathbb E[\epsilon\epsilon^{\mathsf T}]=\sigma^2I$，故
+$$
+     \mathbb E\|S\epsilon\|_2^2
+        =\sigma^2\operatorname{tr}(S^{\mathsf T}S)
+        =\sigma^2\sum_{k\in I_M}g_{\rho_h h^{-2q}}(\omega_kh)^2 .
+$$
+在 (33.2) 的论证中用增益平方替代增益，紧频段内仍一致收敛，尾部可用同一个上界，因为 $0\le g^2\le g\le1$。因此 $\sum g^2/\sum g$ 的极限为 $\int_\mathbb R(1+u^2)^{-2}\,du/\int_\mathbb R(1+u^2)^{-1}\,du$。分子令 $u=\tan t$ 化为 $(-\pi/2,\pi/2)$ 上 $\cos^2 t$ 的积分，得 $\pi/2$；分母为 $\pi$，比值为 $1/2$。
+
+</div>

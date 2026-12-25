@@ -27,6 +27,23 @@
 19. [涡团的质心为什么比最外层粒子更像点涡](19_vortex_centroid_quadrupoles_and_second_order_accuracy.md)
 20. [线性 Couette 的无黏阻尼与 Orr 瞬态](20_linear_couette_inviscid_damping_and_orr_mixing.md)
 21. [Couette 增强耗散与精确半群](21_couette_enhanced_dissipation_and_exact_semigroup.md)
+22. [不断推一个有剪切的流，稳态响应能有多大](22_couette_resolvent_and_sharp_forced_response.md)
+23. [剪切会反向时，搅动过的时间还算不算](23_time_dependent_shear_variance_and_uniform_dissipation.md)
+
+24. [一般平行剪切会不会放大一条波，曲率和速度范围能排除什么](24_rayleigh_shear_instability_and_howard_semicircle.md)
+25. [剪切层两侧各有一道涡量变化，为什么只有一段波数能长大](25_piecewise_linear_mixing_layer_edge_modes_and_exact_cutoff.md)
+26. [管道里各层流速不同，为什么一团染料后来仍能用扩散来描述](26_taylor_aris_dispersion_covariance_and_channel_cell_problem.md)
+27. [刚入水时染料团越拉越长，过久了为何收敛到扩散尺度](27_reflecting_channel_martingale_clt_and_early_time_shear_spread.md)
+28. [波峰本来更快，为什么有一类浅水波可以不变形](28_shallow_water_kdv_balance_and_exact_solitary_pulses.md)
+29. [给孤立波加一个小扰动，为什么只要找得到它的新位置](29_kdv_solitary_wave_constrained_energy_and_orbital_stability.md)
+30. [快的孤立波追上慢波，两列波还能按原样分开吗](30_kdv_hirota_two_soliton_collision_and_phase_shifts.md)
+31. [两支波重叠时，还能从谱上把它们分开吗](31_kdv_lax_spectrum_and_darboux_reflectionless_wells.md)
+32. [第三十二章　一条从负值过渡到正值的波，怎样变成一座孤立峰](32_miura_transform_signs_and_kink_to_soliton.md)
+33. [第三十三章　周期势反求 Miura 变量，为什么一般有两种答案](33_periodic_miura_inverse_via_positive_floquet_solutions.md)
+34. [第三十四章　水面一圈圈地变形，为什么谱带的边界还在原处](34_periodic_kdv_floquet_monodromy_and_isospectral_flow.md)
+35. [第三十五章　为什么这一条周期浅水波只打开一个有限谱隙](35_cnoidal_kdv_lame_one_gap_and_commuting_operator.md)
+36. [三点涡的三角形怎样变形，哪些量能只用边长表示](36_three_point_vortices_side_length_reduction_and_integrals.md)
+37. [三角形保持形状却在有限时刻缩成一点，守恒量为什么不禁止它](37_three_vortex_selfsimilar_collapse_and_logarithmic_rotation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +60,19 @@
 第十八章在分离假设下估计涡团的同步点涡逼近；第十九章量出质心的二阶误差和形状对平均速度的四极修正。
 
 第二十章在线性 Couette 剪切中分清涡量搬运、速度两阶阻尼与瞬态放大；第二十一章沿频率特征计算精确黏性半群，得到增强耗散时标及受迫响应界。
+
+第二十二章用半群积分给出单模态逆算子，以频域伸缩证明受迫响应上下界相配；第二十三章用累计剪切的区间方差，分清周期反向、持续漂移和晚时刻启动下的耗散时标。
+
+第二十四章从 Rayleigh 方程证明曲率必要条件和 Howard 半圆；第二十五章以连续分段线性混合层求出精确增长波数带与两端渐近。
+
+第二十六章从速度协方差与截面方程求 Taylor–Aris 弥散；第二十七章用反射扩散的鞅校正证明长期过程极限，并量化短时与有限时方差。
+
+第二十八章由浅水简单波和线性自由面色散核对 KdV 的两个系数，精确求约化孤立波；第二十九章使用约束二次变分和两个守恒量证明轨道稳定性。
+
+第三十章用广田双线性配对构造双孤子，读出高速波前移、低速波后移的精确相移；第三十一章用 Lax 表述与两次 Darboux 分解，在重叠期间仍识别两个离散谱标签，并算出无反射的复透射振幅。
+
+第三十二章用 Miura 恒等式把扭结行波变成孤立波，并核对符号与背景；第三十三章用正周期基态和 Floquet 乘子解出平滑周期势的 Miura 逆像与平均约束。
+
+第三十四章用单周期矩阵的共轭演化证明光滑周期 KdV 保持全部谱带；第三十五章用对易算子和双周期点的局部展开精确求余弦椭圆行波的单隙谱。
+
+第三十六章回到纯平面点涡，证明三涡的平方边长与不变量约化；第三十七章算相似收缩的精确判据、尺度与对数转角。

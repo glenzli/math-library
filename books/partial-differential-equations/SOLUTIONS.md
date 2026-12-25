@@ -3190,3 +3190,91 @@ $$
 因此用抛物线上解得到的存在阈值确实只是保守充分界，而非真正的折叠阈值。
 
 </div>
+
+## 第六十章
+
+[回到本章习题](60_exponential_dirichlet_minimal_branch_and_stability.md#习题)
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**60.1** $-\Delta w=1$，最大值为 $R^2/(2d)$。只要 $\lambda e^{cR^2/(2d)}\le c$，$c w$ 就是上解。函数 $c\mapsto c e^{-cR^2/(2d)}$ 在 $c=2d/R^2$ 达到最大，值为 $2d/(eR^2)$。因此凡 $0<\lambda\le2d/(eR^2)$ 都保证存在；它是这个上解方法的充分界，不是所有球的精确极端值。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**60.2** 与第一本征函数配对给 $\lambda\int e^u\phi_1=\lambda_1 m$。$\phi_1\,dx$ 是概率测度，所以 Jensen 不等式给 $\int e^u\phi_1\ge e^m$。因此 $\lambda\le\lambda_1 m e^{-m}$，而 $m\ge0$ 上的最大值为 $1/e$，即所求上界。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**60.3** $u_0=0\le v$。若 $u_j\le v$，则 $-\Delta u_{j+1}=\lambda e^{u_j}\le\mu e^{v}=-\Delta v$ 且边界相同，故 $u_{j+1}\le v$。迭代的每一步都由零初值和参数 $\lambda$ 唯一指定，并没有用 $v$ 修改右端；$v$ 只保证有界收敛。同样的比较也使每一个 $\lambda$ 的经典解都盖住该迭代，因此其极限与选择哪个上解无关，且确为最小。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**60.4** 上一证明给
+$$
+ \eta_1(\lambda)\ge
+ (\mu-\lambda)\frac{\int_\Omega e^{u_\mu}\psi_\lambda}
+                   {\int_\Omega(u_\mu-u_\lambda)\psi_\lambda}>0.
+$$
+归一化 $\psi_\lambda$ 的方式不影响比值。公式需要两个参数差、两条解的夹逼和正本征函数的积分读数；它本身不是在全然不知道本征函数时可立即计算的数值界。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**60.5** 对 $r>0$ 取 $f_n(r)=\min(n,-\log r)$，在 $r=0$ 令 $f_n(0)=n$。它在原点附近恒为 $n$，所以每个 $f_n$ 都连续且在球面为零；从非负、随 $n$ 递增以及对 $r>0$ 最终取 $-\log r$ 都可直接看出。另一方面 $\|f_n\|_\infty=n$。这些函数并未被假定为指数方程的解；它们只说明从单调性本身不能自动得到统一的范数界。
+
+</div>
+
+## 第六十一章
+
+[回到本章习题](61_singular_exponential_solution_hardy_dimension_and_extremality.md#习题)
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**61.1** $u_s'=-2/r$、$u_s''=2/r^2$，所以 $\Delta u_s=u_s''+(d-1)u_s'/r=-2(d-2)/r^2$。在半径 $\varepsilon$ 的球面上，法向导数绝对值为 $2/\varepsilon$，表面积为 $\omega_{d-1}\varepsilon^{d-1}$，故总绝对通量为 $2\omega_{d-1}\varepsilon^{d-2}$。$d\ge3$ 时它趋零，所以对有界测试函数的内边界贡献也趋零；没有留下原点 Dirac 质量。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**61.2** $r\le1$ 给 $1+\varepsilon\ge r^2+\varepsilon$，因而 $w_\varepsilon\ge0$；而 $r^2(1+\varepsilon)\le r^2+\varepsilon$，故 $w_\varepsilon\le-\log r^2=u_s$。从 $w_\varepsilon'=-2r/(r^2+\varepsilon)$，计算
+$$
+ -\Delta w_\varepsilon=\frac{2[(d-2)r^2+d\varepsilon]}{(r^2+\varepsilon)^2}.
+$$
+除以 $e^{w_\varepsilon}$ 得正文的比值，至少为 $\lambda_s/(1+\varepsilon)$。任取 $0<\varepsilon<\lambda_s/\lambda-1$ 即可使该界大于正参数 $\lambda$。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**61.3** 在 $d=9$，$h^2=49/4$，$\lambda_s=14$，两者相差 $7/4$。取长度 $L=3$，则 $\pi^2/L^2<7/4$，所以半正弦测试给的比值 $49/4+\pi^2/9$ 小于 $14$。因其 $r^{-2}$ 加权范数严格正，线性化二次型为负。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**61.4** 径向积分给
+$$
+ \int|\nabla u_s|^2=4\omega_{d-1}\int_0^1 r^{d-3}\,dr
+                  =\frac{4\omega_{d-1}}{d-2}.
+$$
+而 $\int_0^1 r^{d-3}(-\log r)\,dr=(d-2)^{-2}$，所以 $\lambda_s\int e^{u_s}u_s=2(d-2)\cdot2\omega_{d-1}/(d-2)^2$，等于上式。两个积分都有限，奇异并不强制能量发散。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**61.5** 当 $d=10$，$h^2=\lambda_s=16$。取引理中的半正弦试验并拉长 $L$，则
+$$
+ \frac{\int|\nabla\phi|^2-\lambda_s\int r^{-2}\phi^2}{\int|\nabla\phi|^2}
+         =\frac{\pi^2/L^2}{16+\pi^2/L^2}\longrightarrow0 .
+$$
+所以没有正比例的统一余量，尽管原二次型非负。半正弦的径向测试属于 $H_0^1$；若要求光滑，可在所在闭环带内逼近，同样破坏任何指定的正比例界。
+
+</div>

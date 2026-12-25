@@ -129,6 +129,46 @@
       "title": "第二十三章　有限链为何能精确给出很多无限链的端点矩"
     },
     {
+      "id": "pinned-harmonic-chain-thermal-correlations",
+      "file": "24_pinned_harmonic_chain_thermal_correlations.md",
+      "title": "第二十四章　弹簧链在热平衡时，两个位置会一起摆动多远"
+    },
+    {
+      "id": "unpinned-chain-gradients-and-brownian-bridges",
+      "file": "25_unpinned_chain_gradients_and_brownian_bridges.md",
+      "title": "第二十五章　固定两头的无基座弹簧链，为什么会起伏成一条布朗桥"
+    },
+    {
+      "id": "boundary-langevin-chain-stationary-gaussian-heat-current",
+      "file": "26_boundary_langevin_chain_stationary_gaussian_heat_current.md",
+      "title": "第二十六章　只有两端接着热浴，为什么整条谐振链能形成稳态热流"
+    },
+    {
+      "id": "harmonic-heat-transmission-and-two-mass-bath-matching",
+      "file": "27_harmonic_heat_transmission_and_two_mass_bath_matching.md",
+      "title": "第二十七章　把热流分到各个频率上，为什么把链条夹得更紧不一定传热更多"
+    },
+    {
+      "id": "acoustic-low-frequency-lattice-correction",
+      "file": "28_acoustic_density_low_frequency_and_lattice_correction.md",
+      "title": "第二十八章　低频振动到底有多少，能不能看出晶格不是连续介质"
+    },
+    {
+      "id": "quantized-phonons-debye-pin-gap",
+      "file": "29_quantized_phonon_heat_capacity_debye_and_pin_gap.md",
+      "title": "第二十九章　同一块晶格的热容，为何有时按温度幂律消失，有时更快"
+    },
+    {
+      "id": "quantum-phonon-landauer-heat-and-conductance-quanta",
+      "file": "30_quantum_phonon_landauer_heat_and_conductance_quanta.md",
+      "title": "第三十章　弹道声子热导：慢声子为什么也能给出同一个量子"
+    },
+    {
+      "id": "mass-defect-pin-scattering-and-low-temperature-crossover",
+      "file": "31_mass_defect_pin_scattering_and_low_temperature_crossover.md",
+      "title": "第三十一章　改一颗质点的质量，和把它拴住，为什么是两种低温热导"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

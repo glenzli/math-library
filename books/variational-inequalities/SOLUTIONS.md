@@ -1159,3 +1159,89 @@ $$
 **25.5** 取 $\mu_\varepsilon=\delta_\varepsilon$ 与 $\mu_0=0$，两者总质量差为一。第25.5节已经证明区间上的曲线一致距离至多 $2\varepsilon L$，该量随 $\varepsilon\downarrow0$ 趋零。因此若所述函数存在，选 $\eta=2\varepsilon L$ 就会迫使 $1\le\omega(2\varepsilon L)$ 对所有正 $\varepsilon$ 成立，与右端趋零矛盾。故这类无条件统一逆稳定估计不存在。
 
 </div>
+
+## 第二十六章
+
+[回到本章习题](26_stop_threshold_lipschitz_and_transport_discretization.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 末段前有 $z_r\ge-r$、$z_s\ge-s$。加同一个增量 $\Delta u\ge2s$ 后，分别至少为 $-r+2s\ge r$ 和 $-s+2s=s$，所以两次截断都落在上端 $r,s$。结束时输出差为 $s-r$。此前无论多少次反转，只要最后这一段足够长，同样能达到最坏阈值差。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 每格长 $1/n$，把格中心取为局部零点，其搬运积分为 $\int_{-1/(2n)}^{1/(2n)}|x|\,dx=1/(4n^2)$，全域共 $1/(4n)$。其实任何配对中，对每一点搬到固定中心集的代价都至少是到最近中心的距离；本配对每点都搬到最近中心，故它也达到 $W_1$。于是任意输入下两输出的点态差至多 $1/(4n)$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 只有一种配对，把一单位质量从阈值一搬到阈值二，故 $W_1=1$。输入从零单调走到二，得到 stop 状态一和二，合成输出差的绝对值为一，达到同一界。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 若 $\mu$ 总质量较小，取 $\widetilde\mu=\mu+[\nu([0,R])-\mu([0,R])]\delta_0$。由于 $z_0(t)=0$，$Z_{\widetilde\mu}(t)=Z_\mu(t)$，另一方面两谱已等量，所以输出误差至多 $W_1(\widetilde\mu,\nu)$。若 $\nu$ 较小，就对它作同样补足。这个处理并不是说零阈值具有非零物理响应。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** $r=1/2$ 时单圈功为 $1(4-1)=3$；$r=1$ 时为 $2(4-2)=4$，差为一。两单位谱的 $W_1$ 为 $1/2$，所以上界 $2\Delta W_1=4$，确实覆盖实际差，但此例未达到等号。
+
+</div>
+
+## 第二十七章
+
+[回到本章习题](27_nested_reversals_and_exact_stop_spectrum_observability.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 第一步后为 $r$；反转 $-2b$ 后，在 $r\le b$ 时为 $-r$，在 $r\ge b$ 时为 $r-2b$。再加 $2a$ 并截断，得到
+$$
+ z_r=\begin{cases}
+ r,&0\le r\le a,\\
+ -r+2a,&a\le r\le b,\\
+ r-2b+2a,&b\le r\le R.
+ \end{cases}
+$$
+在两断点表达式彼此一致。最后一次只改了最左边的斜率，左右两边的平移量由连续性补齐。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 两份各半单位的质量都要搬到阈值二，每份移动一格，所以 $W_1=1$。取 $R=3$，输入先从零走到三，再反向走四格到负一。末态对 $r\le2$ 是 $-r$，对 $r\ge2$ 是 $r-4$。在三个原子阈值一、二、三上，末态分别为 $-1,-2,-1$。于是 $Z_\mu=(-1-1)/2=-1$、$Z_\nu=-2$，差为一。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 单调加载到 $s$ 时，差值为
+$$
+ \tfrac12[\min(s,1)+\min(s,3)]-\min(s,2)
+ =\begin{cases}
+ 0,&0\le s\le1,\\
+ (1-s)/2,&1\le s\le2,\\
+ (s-3)/2,&2\le s\le3,\\
+ 0,&s\ge3.
+ \end{cases}
+$$
+其最大绝对值只有 $1/2$，在 $s=2$ 取得，只有上一题一次反转读数的一半。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 初始行程的长度是 $R$，每个折点 $a_j\in(0,R)$ 随后给一次长度 $2a_j$ 的反转。因此总变差为 $R+2\sum_{j=1}^k a_j\le(2k+1)R$。输入的值域总留在 $[-R,R]$，这只限制单个端点离零多远，不限制在这段范围内往返的累计长度；后者可随折点数增长。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 格长为 $h=R/n$。在每格左端，构造折线和 $f_*$ 值相等；因两者各为 1-Lipschitz，格中任意点的差至多 $2h$。所以积分差绝对值至多 $(\mu([0,R])+\nu([0,R]))2h=4MR/n$。$f_*$ 的积分差正是 $W_1$，由同一误差界，实际末态输出差的绝对值与 $W_1$ 之间也最多差 $4MR/n$。每格最多两段，合起来最多 $2n$ 段，故引理所需反转次数最多 $2n-1$；合并相邻同斜率段还能减少。
+
+</div>

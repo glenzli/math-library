@@ -2227,3 +2227,103 @@ $$
 **解 47.5。** 任意 $c\in T^n_y$，截面 $x\mapsto Ax+c$ 的导数恒为 $A$，具有同样的相位和面积，并达到 (47.5) 的下界。若两个 $c$ 不同模整数格，则在 $x=0$ 处截面不同，所以参数族与 $T^n_y$ 一一对应，光滑参数关系通过评价 $x=0$ 读出，是 $n$ 维实环面族。式 (47.6) 只考虑周期势的梯度形变 $\nabla u$，任一周期梯度各分量平均值零，不包含非零常平移方向；常值势反而给零形变。故两种核来自不同的变动空间，没有矛盾。
 
 </div>
+
+## 第四十八章
+
+[回到本章习题](48_quantitative_volume_gap_for_near_affine_torus_graphs.md#习题)
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+$D^2u=-(2\pi)^2kk^{\mathsf T}u$，而 $L_Au=-(2\pi)^2(k^{\mathsf T}M_Ak)u$。因 $k\ne0$，整个环面上余弦平方的平均为 $1/2$，故
+$$
+ \|D^2u\|_2^2=(2\pi)^4|k|^4\epsilon^2/2,\qquad
+ \|L_Au\|_2^2=(2\pi)^4(k^{\mathsf T}M_Ak)^2\epsilon^2/2 .
+$$
+对非零幅值，范数比为 $k^{\mathsf T}M_Ak/|k|^2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$M_A=\operatorname{diag}(1,1/5)$，所以对应 $(1,0)$ 的范数比为一，对应 $(0,1)$ 的范数比为 $1/5$。同等的 Hessian 范数下，沿第二方向的相位线性变化只有第一方向的五分之一。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+用 $U^{-1}-V^{-1}=U^{-1}(V-U)V^{-1}$，其中 $U=I+H^2,V=I+A^2$。两个逆的算子范数都不超过一，故差逆的 Frobenius 范数至多 $\|H^2-A^2\|_{\rm F}$。写成 $H(H-A)+(H-A)A$，两项各用一个算子范数乘一个 Frobenius 范数即得所求。若直接写 $(H+A)(H-A)$，一般会额外生成不为零的交换子。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+因 $M_A$ 常系数且 $u$ 周期，$\int L_Au=0$。由 (48.2)，$|\int(\theta-\theta(A))|=|\int R_A|\le C_A\|D^2u\|_2^2$。另一方面，去均值是正交投影，$\|R_A-\int R_A\|_2\le\|R_A\|_2$。所以
+$$
+ \|\theta-\textstyle\int\theta\|_2
+    \ge\|L_Au\|_2-\|R_A-\textstyle\int R_A\|_2
+    \ge(m_A/2)\|D^2u\|_2 .
+$$
+用的是去均值后的整个相位，不必把真实均值假设成 $\theta(A)$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+由下界 $\|D^2u\|_2\le(\sqrt2\,\pi/m_A)\sqrt\varepsilon$。非零周期频率至少 $2\pi$，所以
+$$
+  \|u-\overline u\|_2\le(2\pi)^{-2}\frac{\sqrt2\,\pi}{m_A}\sqrt\varepsilon,
+  \qquad
+  \|\nabla u\|_2\le(2\pi)^{-1}\frac{\sqrt2\,\pi}{m_A}\sqrt\varepsilon .
+$$
+常数项既不影响梯度也不影响图和面积，所以面积不可能约束没有扣除平均值的势函数。
+
+</div>
+
+## 第四十九章
+
+[回到本章习题](49_lagrangian_phase_piola_identity_and_area_dissipation.md#习题)
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+一维时 $v(H)=\sqrt{1+H^2}$，$C=H/\sqrt{1+H^2}$，$K=1/\sqrt{1+H^2}$，$\theta=\arctan H$。于是
+$$
+            C'=\frac{H'}{(1+H^2)^{3/2}}
+                =K\theta' .
+$$
+将 $\int C\eta''$ 分部积分一次，正得到负号的 $\int -K\theta'\eta'$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+$\partial_tH=D^2(\theta-\int\theta)=D^2\theta$，再用 $D\theta(H)[B]=\operatorname{tr}(G^{-1}B)$，得 $\partial_t\theta=\operatorname{tr}(G^{-1}D^2\theta)$。在有限光滑时段与紧环面上，$H$ 有界，故 $G^{-1}$ 一致正定；抛物最大值原理给全局最高相位不增、最低相位不减。这个结论本身没有控制 Hessian 的每个分量。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+$E'(t)=-s(t)\int(\nabla\theta)^{\mathsf T}K\nabla\theta$。定理 49.2 证明中的空间估计不依赖 $s(t)$，所以 $E'(t)\le-\lambda s(t)E(t)$，从而
+$$
+     E(t)\le E(0)\exp\left(-\lambda\int_0^t s(r)\,dr\right).
+$$
+若某时段 $s$ 为零，式子只保证没有在该时段凭空产生耗散。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+相位线性化为 $\theta(A)+L_Au$。因为 $\int L_Au=0$，(49.4) 线性化为 $u_t=L_Au$。记 $\nu_k=(2\pi)^2k^{\mathsf T}M_Ak$，对 $k\ne0$ 得 $u(t)=\epsilon e^{-\nu_k t}\cos(2\pi k\cdot x)$。第47章的面积差二次项是 $\tfrac12v(A)\|L_Au\|_2^2$，在此模式上等于 $v(A)\nu_k^2\epsilon^2 e^{-2\nu_k t}/4$，衰减率是对应振幅的两倍。$k=0$ 只改势常数，面积差始终为零。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+$K=v(H)(I+H^2)^{-1}\succeq(1+B^2)^{-1}I$。积分 (49.5) 得
+$$
+ \int_0^T\int|\nabla\theta|^2\,dx\,dt
+      \le(1+B^2)(E(u(0))-E(u(T)))
+      \le(1+B^2)E(u(0)),
+$$
+末步使用第47章的全局非负性。它只给耗散的总预算；要得到这里的指数衰减，还需要把每一时刻的耗散从下方用一个正系数乘当时的面积差控制，这不是该积分不等式本身的内容。
+
+</div>

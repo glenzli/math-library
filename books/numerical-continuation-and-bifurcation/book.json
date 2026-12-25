@@ -129,6 +129,16 @@
       "title": "第二十三章　参数预测管如何验证跨越折点的整段解支"
     },
     {
+      "id": "quadratic-lyapunov-stability-with-jacobian-enclosures",
+      "file": "24_quadratic_lyapunov_stability_with_jacobian_enclosures.md",
+      "title": "第二十四章　平衡点已经验到了，怎样证明附近的扰动真的会退回去"
+    },
+    {
+      "id": "monodromy-residuals-and-discrete-lyapunov-certificates",
+      "file": "25_monodromy_residuals_and_discrete_lyapunov_certificates.md",
+      "title": "第二十五章　绕周期轨道一圈之后，如何用残差证明乘子在单位圆内"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

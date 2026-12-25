@@ -1525,3 +1525,326 @@ $$
 两个坐标独立并且各中心化因子的均值为零，所以全局平均与两个单坐标条件均值均为零。用（38.3）的总权重积分该函数时，所有项都因另一个坐标的平均为零而消失。因此加性估计的期望恒为零，而目标点值 $(1/4)(1/4)=1/16$。其偏差平方为 $(1/16)^2=1/256$，均方误差还要加上非负方差，故至少等于所述值，与样本量和带宽无关。
 
 </div>
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+两个条件均值为 $1/4$ 与 $11/4$，而两个条件方差均为 $(1/4)(3/4)=3/16$，故 $v=3/16$。边际上 $\mathbb E D=1/2$、$\operatorname{Var}(D)=1/4$，且 $\operatorname{Cov}(D,X)=\operatorname{Cov}(m(X),X)=1/8$。因此忽略背景的斜率是 $1+2(1/8)/(1/4)=2$；残差斜率由（39.2）等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+若 $D=X$，无论 $X$ 怎样分布，$D-\mathbb E[D\mid X]=0$，所以 $v=0$。将系数 $1$ 换成 $3$ 并取 $g_1(X)=g(X)-2X$，则 $3D+g_1(X)=D+g(X)$ 逐点成立。误差项无须变动，观测联合分布也不变，无法借它区分两种系数。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+真系数处的偏差是 $0-2(1/10)^2=-1/50$；分母为 $1/4+1/100=13/50$。均值得分关于 $\theta$ 的斜率为 $-13/50$，故其唯一根为 $2-(1/50)/(13/50)=25/13$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+代入 $b=\theta_0 a$，得到 $\mathbb E[ab]-\theta_0\mathbb E[a^2]=0$，而分母 $v+\mathbb E[a^2]>0$。所以均值得分唯一根仍为 $\theta_0$；两背景函数都可以不正确，但它们的错误恰好以这种关系对消。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$D$ 只能取 $0$ 或 $1$，故 $(D-1)D=0$ 逐点成立。$g^*=g$ 时，结构得分为 $(D-1)[(\theta_0-\theta)D+\varepsilon]=(D-1)\varepsilon$，其均值由条件误差均值为零而为零。乘积偏差公式只论断真系数处均值，并没有保证均值得分关于系数的斜率不为零，所以不矛盾。
+
+</div>
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+第一种的乘积是 $O_{\mathbb P}(n^{-0.53})$，$m$ 误差的平方是 $O_{\mathbb P}(n^{-0.60})$，两者都严格快于 $n^{-1/2}$；固定个折的最大值也满足相同阶，所以足以推出（40.2）。第二种乘积虽是 $O_{\mathbb P}(n^{-0.60})$，平方却只给出 $O_{\mathbb P}(n^{-0.40})$，因此给出的界不足以推出（40.2）。这并不排除某个实际预测器快于第二种给出的上界。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$m(X)=1/2$，所以 $V^2=1/4$ 逐点成立，$v=1/4$。全期望给 $\mathbb E[V^2\varepsilon^2]=4v=1$，故（40.3）的方差为 $1/(1/4)^2=16$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+给定训练数据，改变预测的点组成有限集合，连续分布赋给它零概率，故只在这些点修改不改变总体 $L^2$ 误差。对训练观测，这些改点恰好是全部背景；在这些点设预测为各自的 $D_i$，就得到零残差（连续律保证背景两两不同几乎必然）。验证折的每条背景独立于训练数据，给定训练后各自命中集合的概率为零；对有限多个验证观测作并集，仍是零。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+（40.5）给 $\widehat\sigma^2=1/(1/4)^2=16$；因此斜率标准误差为 $4/\sqrt{400}=0.2$。区间为 $1.5\pm1.96(0.2)$，即 $[1.108,1.892]$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+记乘过 $\sqrt n$ 的三折误差为 $R_1,R_2,R_3$，折比例为 $w_k=|I_k|/n$。因 $w_k\ge0$ 且总和为 $1$，加权和绝对值至多 $\max_k|R_k|$。对任意固定阈值 $t>0$，最大值超出 $t$ 的概率至多 $\sum_k\Pr(|R_k|>t)$，按题设趋零。没有一步要求各训练集独立。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+只有 $p_1=1,N_1=n$，因而风险等于 $\operatorname{Var}(f(X))+\operatorname{Var}(Y)/n$，没有空格项。增加样本让训练整体均值的方差消失；若不同位置的回归函数值不同，用单个常数作所有预测的近似误差仍在。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$N_j=0,1,2$ 的概率依次为 $1/4,1/2,1/4$。其倒数的非空平均为 $1/2+(1/4)/2=5/8$，乘 $p_j\sigma_j^2=1/2$ 得有样本贡献 $5/16$。空格贡献为 $p_j\mu_j^2 P(N_j=0)=(1/2)4(1/4)=1/2$。格内近似项为零，总贡献为 $13/16$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+当 $n\ge1$，在 $(0,1)$ 对 $p(1-p)^n$ 求导，得 $(1-p)^{n-1}[1-(n+1)p]$。于是唯一内部最大点为 $1/(n+1)$，最大值为 $\frac1{n+1}(\frac n{n+1})^n$，严格不超过 $1/(n+1)$。两个端点均为零，不能给更大值。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$2\beta+d=3$，所以各方向取 $k$ 约 $n^{1/3}$，总格数约 $n^{2/3}$。误差两项 $k^{-1}$ 和 $k^2/n$ 都是 $n^{-1/3}$ 阶。若换成 $k=\lfloor\sqrt n\rfloor$，近似项继续变小，但 $k^2/(n+1)$ 的上界项不趋零；仅凭该上界不能保证误差趋零。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+对任一固定测试点和两块训练资料，记误差为 $e_\ell=\widehat f_\ell(X)-f(X)$，则 $[(e_1+e_2)/2]^2\le(e_1^2+e_2^2)/2$。先对测试点、再对训练资料取期望即得。交换角色产生的两个预测可能共享大量训练信息，不一定独立；这里只用了平方损失的凸性。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+写 $Y-h=(Y-f)+(f-h)$，交叉项的期望是 $2\,\mathbb E[(f(X)-h(X))\mathbb E(Y-f(X)\mid X,\text{训练资料})\mid \text{训练资料}]=0$。结论使用新一对 $(X,Y)$ 与训练资料独立。故真实平方损失是共同的 $\mathbb E[(Y-f(X))^2]$ 加上候选的超额风险 $R$；比较两者时共同项消掉。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$\eta=1/2$ 时，除以左侧系数得到
+$R_{\widehat j}\le3\min_jR_j+(256/3)B^2t/N$。
+一般乘性系数为 $(1+\eta)/(1-\eta)$。令它等于 $1+\gamma$，解得 $\eta=\gamma/(2+\gamma)$，在 $\gamma>0$ 时确实落在 $(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$t=\log(2K/\delta)$ 仍为 $N^{1/3}$ 阶，所以（42.1）的附加项为 $O(N^{-2/3})$。若只用有界平方损失对每个候选套 Hoeffding 并取并集，上界通常给 $O(B^2\sqrt{t/N})=O(N^{-1/3})$ 的加性项。快界用到了损失差方差随真实风险缩小的信息。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+有真回归函数作为候选时，最小超额风险为零。除以 $1-\eta$ 就得 $R_{\widehat j}\le [2(8/\eta+16/3)/(1-\eta)]B^2t/N$。实际损失还含有随机观测噪声；例如唯一候选是零、$Y$ 公平取 $\pm1$、真实回归函数为零，验证损失最小值恰为一，超额风险却恰为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+把初始训练、第一批验证及其生成候选的过程全部视作扩大训练历史；条件于它，精修候选已固定且第二批样本仍独立同分布，能对每个候选的损失差使用均值和方差计算及 Bernstein，并在有限个之中同时控制。沿用第一批验证时，给定扩大历史已将这些观测固定，而且候选可记住它们；不能再把这些损失差视作固定函数作用在独立新读数上的样本。
+
+</div>
+
+
+## 第四十三章　Grenander 估计与合并斜率
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+凹包络在 $1/5$ 处的值为 $1/3$，之后至 $4/5$ 的斜率为 $10/9$。故 $\widehat F(3/5)=1/3+(3/5-1/5)(10/9)=7/9$。原经验分布在这一点为 $2/3=6/9$，被凹包络严格盖住，两者相差 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+宽度为 $3/10,1/10,1/2$，原斜率为 $10/9,10/3,2/3$。第一、二段应合并，质量 $2/3$ 除以宽度 $2/5$ 得 $5/3$。此后与第 3 段已按递减排序，所以最后前三段斜率是 $5/3,5/3,2/3$，并在 $9/10$ 后取零。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+位置 $1/5$ 的经验累计质量为 $2/3$，第二个位置再加 $1/3$。区间宽度分别是 $1/5$、$3/10$，所以初始斜率为 $10/3$ 和 $10/9$，已非增而不用合并。若两个重复值只计一个，就会把第一条斜率错当成质量 $1/2$ 除以宽度，而不是基于实际三条记录的似然。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+合并斜率 $\widehat v=10/9$，故 $1/(3\widehat v)=3/10$。第二段宽 $4/10$，给 $A_2=-1/10$；第三段宽 $2/10$，它的增量为 $1/10$，所以 $A_3=0$。分部求和左侧为 $-(1/10)v_2+(1/10)v_3=-(v_2-v_3)/10\le0$。在拟合块内 $v_2=v_3=\widehat v$，恰取等号。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+两个宽度为 $1/10,3/10$，各有质量 $1/2$，故水平依次为 $5,5/3$，随后取零。已是非增，不需合并。两个样本点给出的似然乘积是 $5\cdot 5/3=25/3$，而均匀密度给 $1\cdot1=1$。密度值大于 1 并不违法，约束在于对全区间积分为 1。
+
+</div>
+
+## 第四十四章　斜率置信区间与边界不一致
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+右经验差为 $1/10$，左经验差为 $1/5$，两端的误差预算为 $2\epsilon=1/25$。故下界是 $(1/10-1/25)/(1/5)=3/10$，上界是 $(1/5+1/25)/(1/5)=6/5$。区间为 $[3/10,6/5]$，不需要预先断定点估计在哪一侧。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+右侧是 $2\epsilon/h+Lh/2$，求导为零得 $h_*=2\sqrt{\epsilon/L}=\sqrt2/10$，界为 $2\sqrt{L\epsilon}=\sqrt2/5$。若到边界的可用距离小于 $h_*$，右侧在 $h<h_*$ 时随 $h$ 延长而减小，因此选最大的合法 $h$，再代回原式；不能仍报不受边界限制的最小值。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+每个 $x$ 可在两侧都选 $h=a$。均匀分布真割线均为 1，真实密度的 Lipschitz 常数为零。用（44.2）直接得误差至多 $2\epsilon/a$。这在 $\mathcal E_\epsilon$ 上对所有这样的 $x$ 同时成立。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$f(0+)=1$。若 $nX_{(1)}<1/2$，由（44.3）立刻有 $\widehat f(0+)>2$。而 $nX_{(1)}$ 的极限为速率 1 的指数变量，因此所求下极限至少是 $1-e^{-1/2}$。这个数字不是所求概率的精确极限，而是由一条首段割线得到的正下界。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$F_a(x)=(1-\delta)x+\delta\min(x/a,1)$，故与均匀分布的差是 $\delta[\min(x/a,1)-x]$，在 $[0,a]$ 增长、在 $[a,1]$ 下降，最大值为 $\delta(1-a)\le\delta$。但 $f_a(0+)=1-\delta+\delta/a$ 可令 $a$ 趋零而变得任意高。所以只指定一个正的 CDF 一致误差尺度，不能单靠密度递减限制端点高度。
+
+</div>
+
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+凸性要求 $\theta_2-\theta_1\le(\theta_3-\theta_2)/2$，即与 $v=(2,-3,1)$ 的内积非负。当前 $y^\mathsf{T}v=-6$，因此往法向移动到边界，得到 $y+(6/14)v=(6/7,5/7,3/7)$。两段斜率都是 $-1/7$，符合凸性。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+相邻斜率依次为 $-1,1,1,3$。所以 $b=-1$，由 $a+b=0$ 得 $a=1$。各个跳升量为 $c_2=2,c_3=0,c_4=2$，故只有 $t_2$ 与 $t_4$ 有实际折点。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$\sum_i(i-j)r_i=0$，因为两个仿射残差矩都为零。故右侧和转为 $\sum_{i<j}(j-i)r_i$，每个 $r_i$ 在前缀和 $\sum_{k<j}\sum_{i\le k}r_i$ 中出现 $j-i$ 次。例子的前缀先是 0、再为 $-1$，所以 $B_2=0$，$B_3=-1$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+任意 $\theta\in C_t$ 的正交分量分解为 $u+v$，其中 $u\in U$，而减去的 $u$ 是仿射向量，所以 $v=\theta-u$ 仍凸且与 $U$ 正交。反过来这两个分量的和也是凸的。目标平方距离分成两个正交空间上的损失，故 $U$ 上的最优分量是 $\Pi_Uy$，也就是线性回归；$U^\perp$ 上仍需投影到 $C_t\cap U^\perp$，且一般不为零。因此完整拟合能保留真实的弯曲部分。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+例如数据恰好沿一条直线取值，则拟合也是该直线，残差全部为零，于是每个 $B_j=0$ 而每个 $c_j=0$。方向导数为零时仍可因为平方损失的严格二阶增长而不宜加入折点；证书中的互补关系只有 $c_j>0$ 推出 $B_j=0$，逆命题不成立。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+包含关系使（46.1）的可用方向只增不减，故每个给定 $g$ 的投影长度如此，取平方期望得单调性。若两个锥分属正交坐标块，最小化全平方距离就是分别最小化两个块的平方距离，投影长度平方相加，故投影能量相加。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+$C_2=\mathbb R^2$，所以 $\delta(C_2)=2$。$C_3=\{x:x_1-2x_2+x_3\ge0\}$；两个切向标准高斯坐标完整保留，法向标准高斯坐标以其正部保留。其正部平方期望为 $1/2$，故 $\delta(C_3)=2+1/2=5/2$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+已知为直线时，只将噪声投影到二维仿射值子空间，所以平均平方风险为 $2\sigma^2/n$。不知道时凸拟合在同样的真值处，风险由（46.2）在常数倍意义上是 $\sigma^2\log(en)/n$。因此自适应付出了对数量级的额外代价，但仍接近只估两个参数的速度。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+逐段上界为 $(C\sigma^2/100)[\log(10e)+\log(20e)+\log(70e)]$。括号内是 $3+\log(14000)$。统一上界的对数和是 $3+3\log(100/3)$；前者较小，差额等于 $3\log(100/3)-\log(14000)>0$，也可由三长度的算术平均大于几何平均得到。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+令 $d=\widehat\theta-b$，则 $d$ 在以 $b$ 的分段为准的凸锥直积 $K$ 中。投影变分不等式给
+$\|d\|^2\le\langle \theta-b,d\rangle+\sigma\langle G,d\rangle$，故
+$\|\widehat\theta-b\|\le\|\theta-b\|+\sigma\|\Pi_KG\|$。
+由三角不等式，$\|\widehat\theta-\theta\|\le2\|\theta-b\|+\sigma\|\Pi_KG\|$。平方，用 $(x+y)^2\le2x^2+2y^2$，再按（46.3）的证明界住锥直积的能量，就得到所写不等式。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 四格的概率依次为 $0.4,0.2,0.1,0.3$。根系数为 $(0.4+0.2)-(0.1+0.3)=0.2$。左半与右半的系数分别为 $\sqrt2(0.4-0.2)=0.2\sqrt2$ 与 $\sqrt2(0.1-0.3)=-0.2\sqrt2$。更细的小波支撑落在密度常值的一格内，左右同宽同高，积分互相抵消。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** $P_3 f=f=1$，没有偏差；方差为 $(2^3-1)/100=0.07$。对均匀分布每个非常数系数真值为零，$\mathbb E\psi_{j,k}^2=1$，所以每项方差恰为 $1/100$；前面三层有 $1+2+4=7$ 项，得到同样结果。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** $2^{j/2}=2$、$p_L-p_R=0.02$，故系数期望为 $0.04$，方差为 $4(0.04-0.02^2)/200=0.000792$。给定总人数为五，左侧人数的均值为 $5\cdot0.03/0.04=3.75$。条件系数均值为 $(2/200)(2\cdot3.75-5)=0.025$；给定的局部人数小于其无条件期望八，故这里的条件均值与总体系数不同。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** 两个第 $1$ 层支撑不交，协方差为 $-\theta_{1,0}\theta_{1,1}/n=0.08/n$。根小波在左半区间内恒等于 $1$，故左侧系数与根系数的协方差为 $(1-\theta_{0,0})\theta_{1,0}/n=0.16\sqrt2/n$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 第一格概率为 $1/2$，其余三个四分之一格概率均为 $1/6$。根系数为 $(1/2+1/6)-(1/6+1/6)=1/3$，左半系数为 $\sqrt2(1/2-1/6)=\sqrt2/3$，右半系数为零。自第 $2$ 层起，密度在每个格内常值，故没有新的差；跳变位置恰在二进网格边界。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**解 48.1。** 两组的经验误差绝对值均为 $0.019<0.02$，所以都满足这个系数的好事件要求。阈值为 $0.04$。第一组保留，平方损失为 $0.019^2=0.000361$；第二组丢弃，损失为 $0.058^2=0.003364$。两组都满足 $9\min(\theta^2,\eta_j^2)=0.0036$ 的通用上界；第一组还有保留项专用的更紧界 $\eta_j^2=0.0004$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**解 48.2。** 第一项等于 $\sqrt{8M}\sqrt{\log n/n}$。第二项等于 $(16/3)2^{j/2}(\log n/n)$，而 $2^{j/2}\le\sqrt{n/\log n}$，于是它至多 $(16/3)\sqrt{\log n/n}$。相加给 $D_M$。若让最高层有 $n^2$ 量级的格子，细层单点的振幅可达 $n$ 量级，同一个第二项不再是 $\sqrt{\log n/n}$ 量级，同时置信事件也必须处理更多系数；不能把这里的小阈值普遍套用到更细层。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**解 48.3。** 在目标格左右，$\theta\psi_{j,0}$ 分别为 $1/2,-1/2$，格外为零。因此密度在 $[1/2,3/2]$，利用小波积分为零和正交性可知只有 $\theta$ 非零。到层 $j$ 时估计风险为 $\theta^2+(2^j-1)/n$；到层 $j+1$ 时没有偏差，风险为 $(2^{j+1}-1-\theta^2)/n$。阈值法若 $j<J$，在好事件上只有这一阈值项可能非零，故风险上界为 $9\min(\theta^2,\eta_j^2)$；其余真系数为零且经验误差小于阈值，不会被错误保留。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**解 48.4。** $s=1/2$ 时，取 $2^m$ 约为 $(n/\log n)^{1/2}$，风险为 $O((\log n/n)^{1/2})$。$s=1$ 时，取 $2^m$ 约为 $(n/\log n)^{1/3}$，风险为 $O((\log n/n)^{2/3})$。这两个 $m$ 是把同一个风险上界分解为粗层估计误差与细层偏差时选的证明参数；程序里仍只用 $J$ 和 $\eta_j(x)$，不输入 $s$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**解 48.5。** 投影把两值先减 $\lambda$ 再取正部，要求两格平均为一；取 $\lambda=1/2$ 正好得到 $0,2$。原来对均匀密度的平方误差为 $[(3/2)^2+(3/2)^2]/2=9/4$，投影后是 $[1^2+1^2]/2=1$。
+
+</div>

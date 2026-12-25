@@ -36,6 +36,8 @@
 28. [第二十八章　连续一与区间装填：时间表为什么不需要分数任务](28_consecutive_ones_and_weighted_interval_packing.md)
 29. [第二十九章　全对偶整数性：在最优面的紧约束中寻找整数证书](29_total_dual_integrality_and_face_hilbert_bases.md)
 30. [第三十章　多拟阵的盒约束：怎样把贪心解翻译成整数对偶](30_box_tdi_polymatroids_and_greedy_dual_lifting.md)
+31. [树度量的一阶运输与切口净流](31_tree_wasserstein_distance_and_edge_mass_balance.md)
+32. [树运输重心与中位数兼容性](32_tree_wasserstein_barycenters_and_median_compatibility.md)
 
 [习题解答](SOLUTIONS.md)
 

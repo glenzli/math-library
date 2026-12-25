@@ -1713,3 +1713,270 @@ $$
 $$
 
 </div>
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\alpha=2/4=1/2$，$v_2=\pi$，而 $\mathbb E\sqrt M=(0+2)/2=1$，故 $c=\pi$。尾强度为 $\pi y^{-1/2}$，最大贡献分布为 $\mathbb P(J\le y)=\exp(-\pi y^{-1/2})$。由 $\Gamma(1/2)=\sqrt\pi$，变换为 $\exp(-\pi^{3/2}\sqrt t)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+记 $C=c\Gamma(1-\alpha)$。独立和的变换是 $\exp(-C(a^\alpha+b^\alpha)t^\alpha)$，要与 $\exp(-Cq^\alpha t^\alpha)$ 相同，须 $q=(a^\alpha+b^\alpha)^{1/\alpha}$；由变换唯一性这也充分。指定值为 $(\sqrt2+\sqrt8)^2=18$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+超过 $u$ 的个数是均值 $m=cu^{-\alpha}$ 的泊松变量，故恰有两份的概率为 $e^{-m}m^2/2$。两侧区间的泊松限制相互独立；这也可先对 $[\varepsilon,u]$ 的有限贡献和使用独立性，再令 $\varepsilon\downarrow0$。因此没有大贡献并不改变小贡献和的期望，仍为 $\int_0^u c\alpha y^{-\alpha}dy=c\alpha u^{1-\alpha}/(1-\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+令 $e^{-c y^{-\alpha}}=1/2$，中位数为 $(\lambda v_d/\log 2)^{1/\alpha}$。若最近距离为 $R$，则 $J=R^{-\beta}$，且 $\{J\le y\}$ 等同于半径 $y^{-1/\beta}$ 的开球无点，所以概率为 $e^{-\lambda v_d y^{-d/\beta}}$；这给出同一个中位数。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+标记密度为 $q u^{-q-1}$（$u>1$），所以 $\mathbb EM^\alpha=q\int_1^\infty u^{\alpha-q-1}du$，仅在 $q>\alpha$ 时有限，此时等于 $q/(q-\alpha)$。定理 36.2 和 36.3 节的发散判别给充要条件 $q>\alpha$。因为 $\alpha<1$，可取 $\alpha<q\le1$，这时一阶矩仍发散但总和几乎必然有限。
+
+</div>
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+式（37.1）给 $\mathbb P(I>u)\sim2u^{-1/2}$。由于 $J>u$ 蕴含 $I>u$，所以 $\mathbb P(J\le u\mid I>u)=1-\mathbb P(J>u)/\mathbb P(I>u)$，由同一等价式趋零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$1$ 维单位球长度为 $2$，因此 $A_1=2(1+1/(2-1))=4$、$A_2=2(1+1/(4-1))=8/3$。则均值 $4\lambda/a$、方差 $8\lambda/(3a^3)$。若 $\lambda a\to\infty$，$\{I_{\lambda,a}-4\lambda/a\}/\sqrt{8\lambda/(3a^3)}$ 依分布趋标准正态。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+用（37.4）约掉相同的长度幂，标准差除以均值为 $\sqrt{A_2}/(A_1\sqrt{\lambda a^d})=\sqrt{A_2}/(A_1\sqrt h)$，所以随 $h\downarrow0$ 发散。分布收敛本身不推出一阶或二阶矩收敛；此处稳定极限本就无有限均值，故没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$h=n^{2-2\kappa}$。若 $\kappa<1$，它趋无穷，$A_1=2\pi,A_2=4\pi/3$，故从原读数中减去 $2\pi n^{2+2\kappa}$ 并除以 $\sqrt{4\pi/3}\,n^{1+3\kappa}$，得到标准正态极限。若 $\kappa=1$，$h=1$，读数除以 $n^4$ 后与 $I_{1,1}$ 同律（不是只在极限近似）。若 $\kappa>1$，$h\to0$，同样除以 $n^4$ 后趋未截平的单位强度和，其 Laplace 变换为 $\exp(-\pi^{3/2}\sqrt t)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+由于 $x\ge1$，$J>xu$ 自动保证 $I>u$，条件概率恰为 $(1-e^{-c(xu)^{-\alpha}})/\mathbb P(I>u)$。分子比 $c u^{-\alpha}$ 多一个因子 $x^{-\alpha}$，分母由（37.1）与 $c u^{-\alpha}$ 等价，所以极限是 $x^{-\alpha}$。不须使用（37.2）。
+
+</div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+当差为 2，几何级数公式的大小平方分子为 $\sin^2(\pi r\cdot2/N)=\sin^2\pi=0$，协方差为零。差为 1 时，分子为 1，分母为 $64\sin^2(\pi/8)$；留点协方差是 $-1/(64\sin^2(\pi/8))=-(2+\sqrt2)/32$。核是所选频率向量的内积，对某些距离各相位正好抵消；固定总数并不会让不同距离的协方差都相同。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+令 $p=r/N$。计数是两个指示之和，方差为 $2p(1-p)+2(-|K(0,1)|^2)$。跨边界公式中，对每个窗内点的总核平方和为 $p$，扣除本点平方 $p^2$ 和另一个窗内点的模平方 $|K(0,1)|^2$。两点相加，再次得到 $2p(1-p)-2|K(0,1)|^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+逐个代入 $\min(3,d,12-d)$，依次为 $1,2,3,3,3,1$。原窗口为 $\{0,1,2\}$，向前走 1 步或向后走 1 步，移动后各剩两个公共位置；向后走 1 步在模 12 的圆周上就是走 11 步。每个方向各有一个起点越出窗口。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+秩一时恰选一个点，而唯一的频率列在每处绝对值均为 $1/\sqrt N$，故该点在圆周上均匀。$M_B\sim\mathrm{Bernoulli}(\ell/N)$，方差为 $(\ell/N)(1-\ell/N)$，始终有界。对 $N\to\infty$，频率比例 $r/N=1/N$ 趋零，不满足命题用来统一控制余弦和的下界假设。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+写 $a_d=A_d-A_{d-1}$、$A_0=0$ 后移项，得 $\sum_{d=1}^\ell a_d/d=A_\ell/\ell+\sum_{d=1}^{\ell-1}A_d(1/d-1/(d+1))$。最后一和每个权重都非负，连同首项的权重相加为 $1/\ell+1-1/\ell=1$，故绝对值不超过 $M$。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+两个对角元为 $1/2$，非对角元相差一个复共轭，所以特征值为 $1/2\pm|K(0,1)|$。空窗概率是两个方向都不出现，等于 $(1/2-|K(0,1)|)(1/2+|K(0,1)|)$；两点都出现也给同一个乘积。由练习 38.1，二者均为 $1/4-(2+\sqrt2)/32=(6-\sqrt2)/32$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+取全窗口时谱有 $r$ 个 1 与 $N-r$ 个 0，生成函数为 $z^r$，所以总点数恒为 $r$。但单点留点概率为 $r/N\in(0,1)$；总数固定只要求多个指示一起守恒，不要求每一个恒定。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+记 $I_x$ 为留点指示。单点概率为 $p=r/N$；两个指定点共同留下的概率为 $r(r-1)/(N(N-1))$，因此协方差为 $-p(1-p)/(N-1)$。长度 $\ell$ 的计数方差等于 $\ell p(1-p)-\ell(\ell-1)p(1-p)/(N-1)=\ell p(1-p)(N-\ell)/(N-1)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$\ell\le N/4$ 对充分大的 $N$ 成立，频率比例也保持在固定的内区间。$\log\ell=(1/3)\log N+o(1)$，故方差为 $(3\pi^2)^{-1}\log N+O(1)$，可用的渐近标准差为 $\sqrt{\log N}/(\pi\sqrt 3)$。计数减去其精确均值 $(r/N)\ell$ 再除这个标准差，仍弱收敛到标准正态。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+两个方差各为 $\pi^{-2}\log\ell+O_\eta(1)$，协方差为 $-(2\pi^2)^{-1}\log\ell+O_\eta(1)$。差值方差是两者方差相加再减两倍协方差，故首项为 $(3/\pi^2)\log\ell$。把它们错误地当成独立时只剩 $(2/\pi^2)\log\ell$，于是低估差值波动；对和的误差方向则相反。
+
+</div>
+
+
+## 第四十章　按质量抽走一个伽马原子，剩下的会怎样
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$M(A),M(A^c)$ 独立，分别为形状 $1,3$、率一的伽马变量。因此 $G(A)=M(A)/(M(A)+M(A^c))\sim\operatorname{Beta}(1,3)$，并独立于 $T=M(A)+M(A^c)$。二阶矩是 $(1\cdot2)/(4\cdot5)=1/10$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+由 $W=1-V_1$ 的密度 $\theta w^{\theta-1}$ 可知，$-\log W$ 服从率 $\theta$ 的指数律。$-\log R_m$ 是 $m$ 个此类独立变量的和，服从形状 $m$、率 $\theta$ 的伽马律。又 $\mathbb E R_m=(\theta/(\theta+1))^m$，马尔可夫不等式给出 $\Pr(R_m>\varepsilon)\le \varepsilon^{-1}(\theta/(\theta+1))^m$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+记公分母 $D=(\theta+1)(\theta+2)$。三个同点为 $2/D$；任何指定的两标签成对、余一标签单独的分割概率为 $\theta/D$，共有三种，故恰两块为 $3\theta/D$；全为单标签块为 $\theta^2/D$。三者之和为 $(\theta^2+3\theta+2)/D=1$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+第一笔必新增一个点，第 $j+1$ 笔在已有 $j$ 个标签时新增的概率恒为 $\theta/(\theta+j)$。所以 $\mathbb E K_n=1+\sum_{j=1}^{n-1}\theta/(\theta+j)$。与调和级数比较，差项绝对可和，得 $\theta\log n+O(1)$。$\theta=2,n=3$ 时是 $1+2/3+1/2=13/6$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+把每个点大小乘 $\beta$，写 $z=\beta x$，则 $x^{-1}dx=z^{-1}dz$、$e^{-\beta x}=e^{-z}$。因此缩放后的图就是本章率一模型。每个质量比例及按比例选择的删除规则在共同比例缩放下不变；未缩放的总量为率一总量除以 $\beta$，即形状 $\theta$、率 $\beta$ 的伽马律。
+
+</div>
+
+## 第四十一章　稳定原子依次被抽走，为什么每次删除都改变参数
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+由伽马函数递推，
+$$
+\frac{c_\alpha m_{\vartheta+\alpha}}{m_\vartheta}
+=\frac{\alpha(1+\vartheta/\alpha)\Gamma(1+\vartheta)}
+ {\Gamma(1-\alpha)\Gamma(1+\vartheta+\alpha)}
+=\frac{\Gamma(1+\vartheta)}
+ {\Gamma(1-\alpha)\Gamma(\vartheta+\alpha)}.
+$$
+这恰是两个形状参数为 $1-\alpha$ 与 $\vartheta+\alpha$ 的 beta 密度常数，包含 $\vartheta=0$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+分割式给出一个三标签块的概率 $(1/2)(3/2)/(1\cdot2)=3/8$，指定的二加一分割概率 $(1/2)(1/2)/2=1/8$，共有三种，故恰两块为 $3/8$；全分开的概率为 $(1/2)\cdot1/2=1/4$。预测规则亦给全同概率 $(1/2)(3/4)=3/8$，全分开概率 $(1/2)(1/2)=1/4$，剩下 $3/8$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$\vartheta=0$ 时，给定 $n$ 个标签的分割，新增概率为 $\alpha K_n/n$。令 $u_n=\mathbb EK_n$，则 $u_1=1$、$u_{n+1}=(1+\alpha/n)u_n$。因此
+$$
+u_n=\prod_{j=1}^{n-1}(1+\alpha/j)
+=\frac{\Gamma(n+\alpha)}{\Gamma(1+\alpha)\Gamma(n)}.
+$$
+用 Stirling 公式得到 $u_n/n^\alpha\to1/\Gamma(1+\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+把基本强度 $\nu_\alpha$ 下的每个原子乘 $b^{1/\alpha}$，换元后的大小强度为 $b\nu_\alpha$。因此归一比例逐图不变，总量被乘同一个常数。倾斜的分子 $T^{-\vartheta}$ 与归一常数同时被乘 $b^{-\vartheta/\alpha}$，故重加权后的归一比例律也不变。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+稳定模型的两抽重合率为 $1-\alpha$，伽马模型为 $1/(1+\theta)$，故选 $\theta=\alpha/(1-\alpha)$。三抽都相同的概率，稳定模型为 $(1-\alpha)(2-\alpha)/2$，伽马模型为 $2/[(\theta+1)(\theta+2)]=2(1-\alpha)^2/(2-\alpha)$。相减得 $\alpha^2(1-\alpha)/[2(2-\alpha)]>0$；校准一个二阶事件并不保证更高阶事件也匹配。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 一维体积为长度 $V$，取 $2,6$，故 $m=4$、$\mathbb E V^2=20$。大球体积的无条件标记平均为 $\mathbb E[V\mathbf1\{R>2\}]=3$，所以 $p_\ell=1-e^{-3/2}$。大小两部分的二阶矩分别是 $18$ 与 $2$，代入第 42.3 节的上界为 $9+p_\ell^2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 已被小球覆盖又被大球覆盖的地方，若直接记为 $I_\ell$，会多计一。用独立性，$\mathbb E[D(0)D(h)]=\mathbb E[U_s(0)U_s(h)]\mathbb E[I_\ell(0)I_\ell(h)]$。后一个因子为 $C_\ell(h)+p_\ell^2$，再扣掉 $(\mathbb E U_s)^2 p_\ell^2$，剩下 $\mathbb E[U_s(0)U_s(h)]C_\ell(h)+p_\ell^2 \operatorname{Cov}(U_s(0),U_s(h))$。最后的协方差等于 $C_s(h)$，说明即使大粒子本身远距离不共享，也要留意小球遮去大球新增覆盖的情况。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 忽略固定归一常数，$\mathbb E V$ 的和式为 $\sum_{k\ge0}v_d\,2^{dk}2^{-3dk/2}$，是收敛几何级数。二阶体积矩的和为 $\sum_{k\ge0}v_d^2\,2^{2dk}2^{-3dk/2}$，各项反而增长，故发散。由第 42.2 节，覆盖比例仍均方趋于 $p$，而 $L^{d/2}(\widehat p_L-p)$ 的方差趋于无穷：一致性与常规方差尺度是两个问题。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 对任意固定 $S>0$，只取积分中 $\|h\|\le S$ 的部分。在 $L\ge 2S$ 时，所有坐标因子均至少为 $1/2$，故 $L^d\operatorname{Var}(\widehat p_L)\ge 2^{-d}\int_{\|h\|\le S}C(h)\,dh$。令固定的 $S$ 增大，右端可任意大，所以归一化方差发散。这只给二阶矩的一条信息；稀有的大误差可让二阶矩失去一致可积性，不能只据此判定其他尺度上的弱极限。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 设 $v_2=\mathbb E V^2$、$t_2=\mathbb E[V^2\mathbf1\{R>r_0\}]$。由 Cauchy–Schwarz，$(\mathbb E[V\mathbf1\{R>r_0\}])^2\le \Pr(R>r_0)t_2\le t_2$，故 $p_\ell^2\le\lambda^2 t_2$。于是中心化余项均方在平方根体积尺度上不超过 $\lambda t_2+\lambda^3v_2t_2$，对窗口大小一致趋零。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 平均长度 $m=2\alpha/(\alpha-1)=6$，故单点覆盖率为 $1-e^{-6\lambda}$。远距重叠常数为 $2^\alpha/(\alpha-1)=2^{5/2}$，协方差主项为 $k|h|^{-1/2}$，其中 $k=\lambda e^{-12\lambda}2^{5/2}$。单位区间的双重积分系数为 $2/[(1-1/2)(2-1/2)]=8/3$，所以 $\operatorname{Var}(\widehat p_L)\sim (8/3)kL^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** $m=4$，$c_{2,1}=4$，故远距系数 $k=4\lambda e^{-8\lambda}$。因 $s_0=2$，窗口方差主项是 $8\lambda e^{-8\lambda} L^{-1}\log L$。独立的单位长度估算只产生 $L^{-1}$；它漏掉了相隔不同数量级的区域仍可能由同一个长粒子覆盖而产生的对数累积。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $d=2,\alpha=3$ 时 $\beta=1<d$，方差是 $L^{-1}$ 的量级。$\alpha=4$ 到达 $\alpha=2d$，量级为 $L^{-2}\log L$。$\alpha=5$ 时二阶体积矩有限，方差为 $L^{-2}$ 的量级；只有这一种能直接使用定理 42.2，在 $L$ 倍覆盖比例的中心化误差下取得高斯极限。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 两者平均体积都为六，故单点覆盖率都是 $1-e^{-6\lambda}$。固定半径时相距超过六的两点覆盖独立，长期协方差可积，窗口方差随 $L^{-1}$ 下降。Pareto 模型则由练习 43.1 给 $L^{-1/2}$ 的下降速度，明显较慢。单点覆盖率只看平均体积与强度的乘积，不能区分两种模型。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 体积的平均乘上 $a^d$，强度除以 $a^d$，所以 $\lambda m$ 不变。缩放交集给 $q_{\mathrm{new}}(h)=a^d q(h/a)$，因此 $\lambda_{\mathrm{new}}q_{\mathrm{new}}(h)=\lambda q(h/a)$。把两式代回协方差公式，得到 $C_{\mathrm{new}}(h)=C(h/a)$。原先的幂律 $k\|h\|^{-\beta}$ 于是变为 $a^\beta k\|h\|^{-\beta}$，即远距离系数乘上 $a^\beta$。
+
+</div>

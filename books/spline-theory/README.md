@@ -39,6 +39,8 @@
 29. [薄板样条的平滑谱、仿射再现与留一误差](29_thin_plate_smoothing_affine_modes_and_leave_one_out.md)
 30. [均匀 B 样条导数与系数差分惩罚](30_cardinal_bspline_derivatives_and_coefficient_difference_penalties.md)
 31. [周期 P 样条的配点谱与惩罚尺度](31_periodic_pspline_collocation_symbols_and_penalty_scaling.md)
+32. [周期 P 样条的曲线一致极限](32_periodic_pspline_uniform_continuum_limit.md)
+33. [周期 P 样条的有效自由度与分辨尺度](33_periodic_pspline_trace_scaling_and_resolved_bandwidth.md)
 
 [习题解答](SOLUTIONS.md)
 

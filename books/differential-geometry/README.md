@@ -60,6 +60,15 @@
 46. [让热密度沿 Ricci 流反向演化，为什么曲率能量的变化只剩一个平方](46_perelman_f_first_variation_and_conjugate_heat.md)
 47. [引入剩余时间与归一化热密度，为什么收缩孤子成为新的熵等号](47_perelman_w_entropy_shrinker_equality_and_scaling.md)
 
+48. [加权面积的热算子为什么读出 Hessian 修正的 Ricci 曲率，怎样给出谱隙](48_weighted_bochner_curvature_dimension_and_lichnerowicz.md)
+49. [固定加权曲率下，热流为什么使 Fisher 信息衰减，并推出对数 Sobolev 不等式](49_weighted_heat_fisher_information_and_log_sobolev.md)
+
+50. [带权空间中的距离球为什么像另一个维数的模型增长](50_weighted_radial_riccati_laplacian_and_bishop_gromov.md)
+51. [有限有效维正曲率如何迫使空间闭合，又为何光滑权重无法达到虚拟维数的最大直径](51_weighted_index_form_finite_dimension_and_strict_myers.md)
+
+52. [有限有效维究竟多出来什么：把光滑权重理解为一个收缩或膨胀的纤维](52_weighted_geometry_integer_warped_realization_and_laplacian.md)
+53. [边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积](53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -98,3 +107,9 @@
 第四十四章从缩并Bianchi与Hessian散度推导梯度Ricci孤子的自相似流、标量加权方程和闭流形稳态/扩张刚性；第四十五章积分旋转稳态极点ODE，分类所述完备模型，核对雪茄的曲率、两种体积及完整自相似Ricci流。
 
 第四十六章推导加权曲率能量的完整第一变分，通过共轭热流与微分同胚得到非负平方及最低谱量单调性；第四十七章加入时间尺度及归一热密度，证明收缩孤子熵公式、尺度不变性、紧 Einstein 模型与固定尺度熵下确界的单调性。
+
+第四十八、四十九章从加权Bochner恒等式给出有限与无穷有效维曲率条件、谱隙和Poincaré界；再用固定度量加权热流的Fisher信息衰减推出对数Sobolev和超收缩，并核对Gaussian精确等号。
+
+第五十、五十一章以有限有效维加权 Riccati 比较得到距离 Laplace 与 Bishop–Gromov 相对体积、切割通量及小球归一化差别；再在积分指标型中配出权重平方，证明光滑正权有限维 Myers 严格直径、基本群有限性和无穷有效维反例。
+
+第五十二、五十三章以整数维翘曲纤维恢复有限维加权 Ricci、Laplace 与 Hessian，辨析垂直曲率条件；再用完整边界 Reilly 公式得到光滑权重严格 Dirichlet/Neumann 谱界及 Heintze–Karcher 体积比较。

@@ -1620,3 +1620,472 @@ $$
 若振幅非零，不等式严格。在稳态一周期的前后，截面速度场相同，能量恒等式的储能变化为零，剩余正好由黏性耗散取得；个别相位上的功率可以换号，不影响周期净功。
 
 </div>
+
+## 第三十四章
+
+[返回第三十四章习题](34_coupled_room_energy_exchange_and_two_decay_rates.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1 解。** 加权平均初始为 $e_0/2$，差初始为 $e_0$，所以由 (34.3)，
+$$
+ e_1(t)=\frac{e_0}{2}\left(e^{-at}+e^{-(a+2\kappa/V)t}\right),\qquad
+ e_2(t)=\frac{e_0}{2}\left(e^{-at}-e^{-(a+2\kappa/V)t}\right).
+$$
+从第二式得到 $\dot e_2(0)=\kappa e_0/V>0$（开口导通时），和交换式直接给出的初始斜率相同。相加后快项抵消，全体能量按 $e^{-at}$ 变化。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2 解。** 初始交换项为零，所以 $\dot e_1(0)=-a_1e_0$、$\dot e_2(0)=-a_2e_0$。差的初始斜率为 $(a_2-a_1)e_0>0$。在充分短的正时间内，第一室较高的密度会让能量净流向第二室，虽然最初一瞬并无通量。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3 解。** 总能量保持 $E_0$，密度差以正的交换率衰减至零。由这两条件唯一得
+$$
+ e_1(\infty)=e_2(\infty)=\frac{E_0}{V_1+V_2},
+ \qquad E_i(\infty)=\frac{V_i E_0}{V_1+V_2}.
+$$
+等密度下体积较大的房间得到较多总能量，平衡的不是两室的总量数值。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4 解。** 此时 $H=\begin{pmatrix}1&-1\\-1&3\end{pmatrix}$，故两个率为 $2-\sqrt2$、$2+\sqrt2$。因体积同为一，$z_i=e_i$。慢向量第一行满足 $e_1-e_2=(2-\sqrt2)e_1$，故 $e_2/e_1=\sqrt2-1$。损耗较大的第二室在长尾的密度较低；不能以相同密度计算这一有限开口的衰减率。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5 解。** 相加 (34.1) 得 $\dot E_1+\dot E_2=-a_1E_1-a_2E_2$，故瞬时对数下降率为
+$$
+         \frac{a_1E_1+a_2E_2}{E_1+E_2}.
+$$
+这里权是当时各室的能量，而不固定为体积。交换和相对损耗会改变两室能量比例，因此在一般初态下这个率不是常数。例如取 34.4 题的参数，初能量全在第一室时该率为零，到长时则趋于 $2-\sqrt2>0$。若初态已在同一个本征方向上，才会沿固定比例衰减。
+
+</div>
+
+## 第三十五章
+
+[返回第三十五章习题](35_room_network_slowest_decay_and_strong_mixing_limit.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1 解。** 无任何局部损耗时，只剩交换算子 $sB$，最低值为零，且连通性使零空间由常向量张成。其余模式指数消失，极限就是初态在体积内积下向常向量投影，等于每室共同的密度 $\sum_i V_i e_i(0)/V_*$。若图不连通，各分支没有跨组能量交换；其中一个无内耗分支的常向量即是全系统的零模，可在另一个分支有吸声时仍保有能量。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2 解。** 取 $i$ 使 $a_i$ 最小，试验向量只在其 $i$ 坐标为一。由 (35.1)，
+$$
+      \min_j a_j\le\lambda(s)\le a_i+\frac{s}{V_i}\sum_j\kappa_{ij}.
+$$
+右端趋于 $a_i$，所以弱交换极限确由最小局部损耗给出，不需假定这个损耗室唯一。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3 解。** $\bar a=a/2$，在零均值方向 $B_\perp$ 的本征值为 $2\kappa/V$。$g$ 的体积范数平方为 $a^2/4$（平均两室各自损耗到均值的平方差），故
+$$
+       \lambda(s)=\frac a2-\frac{a^2 V}{8s\kappa}+O(s^{-2}).
+$$
+从 (34.2) 令 $r=s\kappa/V$，精确慢根为 $(a+2r-\sqrt{a^2+4r^2})/2$。展开根号 $\sqrt{a^2+4r^2}=2r+a^2/(4r)+O(r^{-3})$，得到同一首项与第一次修正。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4 解。** $\bar a=a/3$、$\mathbf e=(1,1,1)^{\mathsf T}/\sqrt3$，若中心排第一，
+$$
+       g=\frac{a}{3\sqrt3}(2,-1,-1)^{\mathsf T}.
+$$
+直接乘星形图的 $B$，有 $Bg=3\kappa g$，且 $\|g\|_V^2=2a^2/9$。于是修正系数为 $2a^2/(27\kappa)$，即 $\lambda(s)=a/3-2a^2/(27s\kappa)+O(s^{-2})$。若 $a=0$，系数为零且整体无损耗。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5 解。** 在零均值子空间记 $C=sB_\perp+PDP-\lambda I$。因 $PDP$ 非负、$\lambda\le\bar a$，有 $C\ge(s\lambda_B-\bar a)I>0$。由两条投影方程精确消去 $w=-\alpha C^{-1}g$，得到 $\bar a-\lambda=\langle g,C^{-1}g\rangle_V$。该量非负，而 $C^{-1}$ 的范数不超过 $(s\lambda_B-\bar a)^{-1}$，给出上界。这是有限 $s$ 下的保证，不只是无穷强交换展开。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解。** 极坐标 $\Delta=\partial_r^2+r^{-1}\partial_r+r^{-2}\partial_\theta^2$。把 $u=f(r)e^{im\theta}$ 代入 $-\Delta u=k^2 u$，即得 $f''+r^{-1}f'+(k^2-m^2/r^2)f=0$。$Y_0(kr)$ 在零的主项是非零常数乘 $\log r$，径向平方范数的 $\int_0^\varepsilon r(\log r)^2\,dr$ 虽有限，导数平方项却有 $\int_0^\varepsilon r(r^{-1})^2\,dr=\infty$。有限能量条件排除了它，不能只检查函数本身是否平方可积。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解。** $k=0$ 时，$m=0$ 的候选是常数和 $\log r$，后者被中心条件排除。$m>0$ 的候选是 $r^m,r^{-m}$，只保留前者。非零常数满足 Neumann，也满足 $\beta=0$ 的 Robin，但不满足 Dirichlet 或 $\beta>0$。$m>0$ 时 $r^m$ 在墙面既不为零也不具零导数；Robin 边量为 $(m+\beta R)R^{m-1}>0$，故也不能取非零倍数。因此只有 $m=0$ 的刚性壁常数零模。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解。** 将方程写作 $(r f')'+(k^2r-m^2/r) f=0$。用 $g$ 乘该式，再减掉用 $f$ 乘的 $g$ 方程，积分得
+$$
+ (k^2-\ell^2)\int_0^R r f g\,dr=[r(fg'-f'g)]_0^R .
+$$
+原点的正则解按 $r^m$ 趋近，$m=0$ 时导数为 $O(r)$，所以原点项为零。在墙面，Robin 给 $g'=-\beta g$、$f'=-\beta f$；代入两项相消。Dirichlet 与 Neumann 也各使墙项消失。故 $k^2\ne\ell^2$ 时内积为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解。** 在 Dirichlet 根，$I_m=R^2 J_m'(z)^2/2$；在 Neumann 正根，
+$$
+ I_m=\frac{R^2}{2}(1-m^2/z^2)J_m(z)^2 .
+$$
+在有限 Robin 根，$J_m'=-h J_m/z$，故 $I_m=\frac{R^2}{2z^2}(z^2+h^2-m^2)J_m(z)^2$。根处 $J_m(z)\ne0$，否则导数也为零而 ODE 唯一性给零解。因范数严格正，立得 $z^2-m^2+h^2>0$。Neumann 取 $h=0$，所以其正根还有 $z>m$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解。** 在 Robin 根由 Bessel 方程
+$$
+ G_z=-\frac{z^2-m^2}{z}J_m+hJ_m'
+    =-\frac{z^2-m^2+h^2}{z}J_m,\qquad G_h=J_m .
+$$
+由前题非零性，$dz/dh=-G_h/G_z=z/(z^2-m^2+h^2)$。再用 $dh/d\beta=R,\ \lambda=z^2/R^2$，得到
+$$
+ \frac{d\lambda}{d\beta}=\frac{2z^2}{R(z^2-m^2+h^2)}
+     =\frac{R J_m(z)^2}{I_m(z)}>0 .
+$$
+这里隐式求导在固定角向 $m$ 的一个径向根上做；即使实角向有 $\cos(m\theta),\sin(m\theta)$ 的双重性，也不会在径向根方程里额外增加一个自由解。因而不需要全谱简单。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解。** $r_{\rm turn}=R m/z_m$；由 $z_m=m+\xi_m m^{1/3}$，
+$$
+ R-r_{\rm turn}=R\frac{\xi_m m^{-2/3}}{1+\xi_m m^{-2/3}}
+          \sim R\xi_*m^{-2/3}.
+$$
+$\xi_*>0$ 来自固定 $j$ 的 Neumann 下界。转向半径界定了角向项与径向振荡项的竞争，它给出的是尺度，不意味着场在转向半径内严格为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解。** Robin 式可写为 $z_mJ_m'(z_m)+h_mJ_m(z_m)=0$。取 $h_m=R\beta_m$ 后，第一个量级为 $m^{1/3}$，第二个为 $h_m m^{-1/3}$。固定 $\beta$ 时 $h_m/m^{2/3}\to0$，得 $\operatorname{Ai}'(-c_*\xi_*)=0$。若 $\beta_m=\lambda m^{2/3}/R$，两个量同阶，得 $\operatorname{Ai}'(-c_*\xi_*)=(\lambda/c_*)\operatorname{Ai}(-c_*\xi_*)$。若 $\beta_m/m^{2/3}\to\infty$，则 $h_m/m^{2/3}\to\infty$，先除以第二项的归一尺度，得 $\operatorname{Ai}(-c_*\xi_*)=0$。径向序号由 Neumann、Dirichlet 夹区固定。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解。** 令 $A=\operatorname{Ai}$，$A''(s)=s A(s)$。于是 $(sA^2-A'^2)'=A^2+2s A A'-2 A'A''=A^2$。在 $s\to+\infty$ 两项均趋零；从 $b$ 积到无穷得 $\int_b^\infty A^2=A'(b)^2-bA(b)^2$。再令 $s=c_*(t-\xi_*)$，则 $dt=ds/c_*$，(37.3) 的积分正好是这个值除以自身，等于一。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解。** 对固定 $L\ge0$，给定半径区间对应 $t\in[0,L]$，捕获比例为 $\int_0^L w_m(t)\,dt$。由 $L^1$ 收敛，其极限是 $\int_0^L w_*(t)\,dt$。由于 Airy 函数只在孤立点为零，这个累积值随 $L$ 严格增加，所以在中位数左侧严格小于 $1/2$、右侧严格大于 $1/2$。只要极限值与 $1/2$ 有正距离，有限 $m$ 充分大时便保持相应不等式。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解。** 例如 $w_m(t)=\tfrac12e^{-t}+\tfrac12\mathbf 1_{[m,m+1]}(t)$（$t\ge0$）。每个积分都是一，在任何固定紧区间最终只剩第一项，所以一致极限的积分却为 $1/2$。差额被移到越来越远的位置。定理 37.2 中不仅比较了紧集上的剖面，还用有限 $m$ 的精确范数及 Airy 积分恒等式验证 $w_*$ 的积分恰为一。因此选足够大的固定区间可抓住极限的几乎全部质量，有限 $m$ 的尾部就不能保留正的漏失量。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+平移速度 $V=(p,q)$ 给 $h=p\cos\theta+q\sin\theta$，其均值与第 $2m$ 次系数皆为零，因为 $m\ge1$。故两斜率为零；平移在任意阶都不改谱。若 $h=b$，圆盘半径为 $R+tb$，$\lambda(t)=z^2/(R+tb)^2$，得 $\lambda'(0)=-2\lambda b/R$。这就是 (38.5) 的标量矩阵情形。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+令 $A=\nabla u\cdot\nabla v-\lambda uv$。散度的第一项是 $(\operatorname{div}V)A+V\cdot\nabla A$。后两项的导数各有一个 Hessian 项：$-D^2u(V,\nabla v)$ 和 $-D^2v(V,\nabla u)$，与 $V\cdot\nabla A$ 中两个 Hessian 项相消。剩下的 $-\lambda V\cdot(u\nabla v+v\nabla u)$，与 $-(V\cdot\nabla u)\Delta v-(V\cdot\nabla v)\Delta u$ 相消。于是只余 $(\operatorname{div}V)A-\nabla u^\top(DV+DV^\top)\nabla v$。在定压壁上 $u=v=0$，$\nabla u=(\partial_\nu u)\nu$、$\nabla v=(\partial_\nu v)\nu$；通量三个梯度项的系数为 $1-1-1=-1$。积分只含 $V\cdot\nu=h$，故域内延拓和边界切向分量无关。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+正交性给 $\bar h=d,\ h_c=3d,\ h_s=-4d$，第九次不进入矩阵。故 $\rho=5d$，两斜率为 $(-2-5)\lambda d/R=-7\lambda d/R$ 和 $(-2+5)\lambda d/R=3\lambda d/R$。去掉第六次项后，两支同为 $-2\lambda d/R$；只剩共同的平均半径频移。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+写 $h_c+i h_s=\rho e^{i\varphi}$。$H$ 的 $+\rho$ 特征向量可取 $(\cos(\varphi/2),\sin(\varphi/2))^\top$，经 (38.5) 的负号变成较低的 $\lambda$ 斜率。振型的角因子为 $\cos(m\theta-\varphi/2)$。若把墙的变形转过 $\theta_0$，即把 $h(\theta)$ 换成 $h(\theta-\theta_0)$，则 $\varphi$ 增加 $2m\theta_0$，$\rho$ 不变，振型也随之转过 $\theta_0$；$\varphi$ 的 $2\pi$ 不定性只改变振型整体符号。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+该椭圆的极径为 $R[ \cos^2\theta/(1+t)^2+\sin^2\theta/(1-t)^2]^{-1/2}$，导数是 $R\cos2\theta$。因此连续追踪 $\cos\theta$、$\sin\theta$ 的两支在一阶分别为 $\lambda-\lambda t$、$\lambda+\lambda t$。按大小重新排序便成为 $\lambda_{\rm small}=\lambda-\lambda|t|+O(t^2)$、$\lambda_{\rm large}=\lambda+\lambda|t|+O(t^2)$；尖点是排序交换而非单支非光滑。正频率间隙为 $c_s\sqrt{\lambda}|t|+O(t^2)$。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+(38.4) 的最后两项分别乘 $\partial_\nu v$、$\partial_\nu u$，刚壁上都消失；第一项保留 $\nabla_\tau u\cdot\nabla_\tau v-\lambda uv$。再以 $V\cdot\nu=h$ 积分，即为 (39.1)。常数满足任意连通变域上的齐次 Neumann 条件且 $-\Delta 1=0$。在 (39.1) 中它的梯度与 $\lambda$ 也同时为零，因此不仅一阶为零，而且原问题的常数分支精确不变。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$u=C J_0(kr)$，角向积分为 $2\pi$，故 $C=(2\pi I_0)^{-1/2}$。在 Neumann 根 $z$ 上 $I_0=R^2 J_0(z)^2/2$，于是 $u^2$ 在墙上恒等于 $1/(\pi R^2)$，且 $\nabla_\tau u=0$。代 (39.1) 得 $-\lambda(\pi R^2)^{-1}\int_{\partial\Omega}h\,dS=-2\lambda\bar h/R$。均匀外移 $h=b$ 时这正等于 $z^2/(R+tb)^2$ 的一阶导数。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$\bar h=d,\ \rho=d$。由 (39.2)，$\mu_\pm=(\lambda d/R)[-2\pm(\lambda+\alpha)/(\lambda-\alpha)]$。正号一支为正等价于 $\lambda+\alpha>2(\lambda-\alpha)$，即 $\lambda<3\alpha$，而负号一支严格为负。定压壁在同形变下由 (38.5) 得 $-\lambda d/R$ 和 $-3\lambda d/R$（$\lambda$ 是其自己的原始本征值），两个都为负，这也符合 $h\ge0$ 与 (38.2)。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$\bar h=0$，$\int h^2d\theta=\pi d^2$，未修正的面积为 $\pi R^2+\pi d^2t^2/2$。乘到极径的比例因子是
+$$
+ (1+d^2t^2/(2R^2))^{-1/2}=1-d^2t^2/(4R^2)+O(t^4).
+$$
+一阶速度不变，而 $\rho=|d|$。较大与较小角频率之差为
+$$
+ \frac{c_s\sqrt{\lambda}|d|}{R}\frac{\lambda+\alpha}{\lambda-\alpha}|t|+O(t^2),
+$$
+用到了 $\lambda>0$ 时平方根的导数。改取 $h=d\sin((2m+1)\theta)$ 时均值和第 $2m$ 次系数皆为零，一阶频差为零；面积修正仍不影响这个事实。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+取 $u=CJ_m(kr)\sin(m\theta)$。$J_m(z)\ne0$（否则 $J_m$ 与导数同在 $z$ 为零，常微分方程的解唯一性矛盾），因此在 $\theta=0$，$u=0$ 而 $\partial_\tau u=CJ_m(z)m/R\ne0$。连续性给出一个小开弧，在其中 $|\nabla_\tau u|^2-\lambda u^2>0$。令 $h$ 为支撑在此弧内的非零非负光滑函数，则 (39.1) 的该对角二次型严格为正，最大斜率必正。迹为 $-4\lambda\bar h/R<0$，最小斜率必负。这里利用的是把位移集中在节点附近，而非给定的 $1+\cos2m\theta$ 形状，所以不须比较 $\lambda$ 与 $3\alpha$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+径向通解为 $f(r)=A J_m(zr/R)+B Y_m(zr/R)$。条件为
+$$
+ \begin{pmatrix}J_m(\epsilon z)&Y_m(\epsilon z)\\J_m(z)&Y_m(z)\end{pmatrix}
+                   \begin{pmatrix}A\\B\end{pmatrix}=0 .
+$$
+非零解要求行列式为零，乘 $-1$ 即为 (40.1)。无孔时原点属于声腔，$Y_0$ 的对数和 $Y_m$（$m\ge1$）的负幂在原点奇异，不是所需的正则径向模式。挖孔后原点不再是定义域的一部分，$r=\epsilon R$ 以外两支都正则，不应把其中一支先删掉。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+对 $m=1$ 得
+$$
+       \lambda_\epsilon-\lambda_0\sim
+                        \frac{j^2}{R^2J_1'(j)^2}\epsilon^2;
+$$
+对 $m=2$ 得
+$$
+       \lambda_\epsilon-\lambda_0\sim
+                        \frac{j^4}{8R^2J_2'(j)^2}\epsilon^4 .
+$$
+两式各用自己那支的 $j=j_{m,n}$。在 (40.5) 中，$Y_m(j)/J_m'(j)$ 由 Wronskian 为负、$d_m(\epsilon j)$ 在小孔时也为负，从而位移的领先项为正。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+设 $p(r)$ 为试函数的角向平均。由 Jensen 不等式，径向梯度能量至少为 $2\pi\int|p'(r)|^2r\,dr$，角向那项非负。又
+$$
+      1=\left|\int_{\epsilon R}^R p'(r)\,dr\right|^2
+       \le \left(\int_{\epsilon R}^R |p'|^2 r\,dr\right)
+                         \left(\int_{\epsilon R}^R\frac{dr}{r}\right).
+$$
+故总能量至少为 $2\pi/|\log\epsilon|$。只取径向函数 $p(r)=\log(R/r)/|\log\epsilon|$，积分取等，且没有角向能量，故为达到下界的试函数。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+对同一 $m,n$，轴对称首项将 $|\log\epsilon|$ 换成 $|\log(\epsilon^2)|=2|\log\epsilon|$，新旧位移比趋于 $1/2$。对 $m\ge1$，首项的比是 $\epsilon^{4m}/\epsilon^{2m}=\epsilon^{2m}$，实际比值与它同阶渐近。挖去面积比总是 $\epsilon^2$；轴对称模式的代价来自把一个非零中心值在小孔外拉到零，受容量控制，而不是单纯少掉一块面积。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+圆环的 $H_0^1$ 函数沿内孔作零延拓后仍在圆盘的 $H_0^1$，并保持平方积分和 Dirichlet 能量；由于孔同心，延拓也保持角向次数。圆环同次数的变分空间由此成为圆盘同次数空间的子空间，按 min–max 原理逐个本征值不可能降低。刚性壁不要求函数在内圈为零，零延拓一般产生跳跃而不在 $H^1$ 中，故不能把同一子空间论证搬过去。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+Bessel 方程给 $(sJ_m')'=(m^2/s-s)J_m$，$Y_m$ 同理。于是 $(U,U')$ 由 $(J_m,J_m')$ 左乘矩阵
+$$
+               \begin{pmatrix}-\eta&s\\m^2/s-s&-\eta\end{pmatrix}
+$$
+得到，$(V,V')$ 也是同一变换。行列式为 $\eta^2+s^2-m^2$，乘原 Wronskian 即得所求式。所以
+$$
+            d_{m,\eta}'(s)=-\frac{2(\eta^2+s^2-m^2)}
+                                     {\pi s\,V^2}.
+$$
+对 $m=0$，$s=\epsilon z$，分母中 $V$ 与 $1+\eta|\log\epsilon|$ 在 $z$ 的固定正邻域里成一致可比较的正量；乘 $ds/dz=\epsilon$ 抵消 $1/s$ 的小分母，因为 $z$ 有正下界。于是导数绝对值为
+$$
+ O\!\left(\frac{\eta^2+\epsilon^2}{(1+\eta|\log\epsilon|)^2}\right)
+                      =O(\epsilon^2+|\log\epsilon|^{-2}),
+$$
+常数不依赖非负 $\eta$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+对 $m=0$ 用 (41.5)，$\eta=0$ 时
+$\lambda_\epsilon-\lambda_0\sim j^2\epsilon^2/(R^2J_0'(j)^2)>0$，比声软的 $1/|\log\epsilon|$ 阶小。对 $m=1$ 用 (41.3)，因 $(\eta-m)/(\eta+m)=-1$，
+$\lambda_\epsilon-\lambda_0\sim -j^2\epsilon^2/(R^2J_1'(j)^2)<0$，与声软情况下同阶、领先幅度相同而符号相反。两式中的 $j$ 分别是对应阶数的 Bessel 零点。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+在 $m=1$ 时取 $\eta=1$，(41.2) 的比值精确化为 $J_2/Y_2$。所以
+$$
+               \lambda_\epsilon-\lambda_0\sim
+                             \frac{j^4}{8R^2J_1'(j)^2}\epsilon^4 .
+$$
+注意外壁的根仍是 $J_1$ 的零点，没有换成 $J_2$ 的零点。该正系数表明并非同频，只是比没有调节到 $\eta=1$ 的 $\epsilon^2$ 位移更小。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+若 $\eta=L/|\log\epsilon|$，分母趋于 $1+L$，而 $\epsilon^2$ 相对 $|\log\epsilon|^{-1}$ 可忽略。式 (41.5) 给
+$$
+       \lambda_\epsilon-\lambda_0\sim
+            \frac{2}{R^2J_0'(j)^2}\frac{L}{1+L}\frac1{|\log\epsilon|}.
+$$
+若 $\eta=C\epsilon^2$，分母趋一、分子同阶相加，得
+$$
+       \lambda_\epsilon-\lambda_0\sim
+           \frac{2(C+j^2/2)}{R^2J_0'(j)^2}\epsilon^2 .
+$$
+尽管两种参数都趋零，第一种已经能在积 $\eta|\log\epsilon|$ 上留下常量，第二种却要与刚性孔本来的面积阶行为一起比较。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+在固定圆环及固定角向子空间里，用外壁 Dirichlet、内壁自由迹的 $H^1$ 变分空间。形式分子为
+$$
+      \int_{\epsilon R<|x|<R}|\nabla u|^2dx+
+                     \frac{\eta}{\epsilon R}\int_{|x|=\epsilon R}|u|^2ds .
+$$
+它在每个试函数上随 $\eta$ 不减，分母 $\int |u|^2dx$ 和试验空间都不变。由 min–max 原理，每个按序本征值不下降。(41.3) 的负号是较小 $\eta$ 下的圆环特征值相对于**不挖孔**的圆盘的位移，不是说在同一圆环增大 $\eta$ 会使特征值下降。两个比较的参照不同。
+
+</div>
+
+## 第四十二章
+
+[返回第四十二章](42_passive_acoustic_modes_and_exceptional_point.md#习题)
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\Gamma=3,g=2$，所以 $D=\kappa^2-4$。$\kappa=1$ 时 $\lambda_\pm=\Omega-i(3\mp\sqrt3)$，实部相同、衰减率不同；$\kappa=3$ 时 $\lambda_\pm=\Omega\pm\sqrt5-3i$，衰减率相同、实部不同。$\kappa=2$ 时两频率合并到 $\Omega-3i$，而 $K\ne0,\ K^2=0$，只有一个本征方向，因此是例外点。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+例外点的 $Ke_1=(-ig,g)^\top$，由 (42.3)，
+$$
+ u=e^{-i(\Omega-i\Gamma)t}(1-gt,\,-igt)^\top,\qquad
+ \|u\|^2=e^{-2\Gamma t}\big[(1-gt)^2+g^2t^2\big].
+$$
+第一腔在 $t=1/g$ 振幅为零，第二腔此时不为零。第二腔从零开始有一下暂升，并不和 (42.4) 的总能量单调性矛盾；两腔之间有耦合输运，真正每时每刻耗散的是总和中由两损耗项扣掉的部分。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$\delta>0$ 时，$D\sim-2ig\delta$，实部为正的平方根为 $(1-i)\sqrt{g\delta}+o(\sqrt\delta)$。$\delta<0$ 时则 $D\sim2ig|\delta|$，同一约定给 $(1+i)\sqrt{g|\delta|}+o(\sqrt{|\delta|})$。两复频率之差取二倍平方根，所以模的首项都是 $2\sqrt{2g|\delta|}$，但虚部方向相反。说「同样分开很多」并不能判断两侧哪一支的损耗较快。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$D=r^2+2gr e^{-i\theta}$ 是中心在 $r^2$、半径为 $2gr$ 的圆，原点在内部而不在圆上。最近点在负实轴，最短距离 $2gr-r^2>0$，这保证途中没有重根。连续的辐角沿一圈减少 $2\pi$，平方根的连续辐角减少 $\pi$，故两个不同根被交换；根集在起终点相同，交换的是沿路径选定的标签。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由 $Mv=\lambda v$，$\langle v,Mv\rangle=\lambda\|v\|^2$。Hermite 部分为实，取虚部得
+$$
+ \operatorname{Im}\lambda
+ =-\frac{(\Gamma+g)|v_1|^2+(\Gamma-g)|v_2|^2}{|v_1|^2+|v_2|^2}.
+$$
+这是两个振幅损耗率的负号加权平均，所以落在所写区间。它只控制复频率落在哪里，不数重根处有几个线性无关的本征向量；标量重根与非零幂零部分造成的例外点都可满足同一个虚部约束。
+
+</div>
+
+## 第四十三章
+
+[返回第四十三章](43_exceptional_point_resolvent_and_real_frequency_response.md#习题)
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+在所设条件下 $K=g\begin{pmatrix}-i&1\\1&i\end{pmatrix}$，其零空间由 $(1,i)^\top$ 张成。选 $f=(1,i)^\top/\sqrt2$，便有 $Kf=0$。若 $w=f$，$w^*f=1$，所以 $H=1/z$，看见的是简单极点而非二重极点。若 $w\perp f$，则两个分子系数均为零，$H$ 恒零。两种读出都不改变 $M$ 自身有一个二阶 Jordan 块这件事。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+峰顶强度为 $\kappa^2/\Gamma^4$。半峰条件是 $[(\omega-\Omega)^2+\Gamma^2]^2=2\Gamma^4$，故两频率偏离中心 $\pm\Gamma\sqrt{\sqrt2-1}$，全宽为其两倍。冲激从 $0^-$ 穿到 $0^+$ 时积分微分方程，得到 $i[u(0^+)-u(0^-)]=e_1$，所以初值变成 $-i e_1$。EP 演化按 (42.3)，第二分量为
+$$
+ u_2(t)=(-i)(-i\kappa t)e^{-i\lambda_0t}
+             =-\kappa t e^{-i\Omega t-\Gamma t}.
+$$
+若直接把 $e_1$ 当作释放的初始振幅而不是外力冲激，第一因子 $-i$ 不出现；两种实验的强度形状一致但复相位不同。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+在 $\omega=\Omega$，
+$$
+ |H_{21}|^2=\frac{\kappa^2}{(\Gamma^2+\delta^2)^2+4g^2\delta^2}
+ =\frac{\kappa^2}{\Gamma^4}\left[
+     1-\left(\frac{2}{\Gamma^2}+\frac{4g^2}{\Gamma^4}\right)\delta^2
+        +O(\delta^4)\right].
+$$
+强度严格是偶函数，无法区分两符号。若测复幅度，$\delta=0$ 的基线是 $-\kappa/\Gamma^2$，而 (43.4) 的导数为 $-2ig\kappa/\Gamma^4$，所以虚部首先线性变化。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+将 $z=i\Gamma$ 代入 (43.4)，可得 $|\partial_\delta H_{21}|=2g\kappa/\Gamma^4$，故
+$$
+ \mathcal I(0)=\frac{8g^2\kappa^2}{\sigma^2\Gamma^8}
+             =\frac{8g^4}{\sigma^2\Gamma^8}\quad(\kappa=g).
+$$
+这是一组固定损耗、固定耦合和指定噪声下的有限值。若比较设备时同时缩小 $\Gamma,g,\kappa$，极点可以接近实轴，数值不同；但固定这些常数后，实频逆矩阵始终由 $\gamma_*$ 控制，$\delta\to0$ 不使偏导发散。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+令 $f(t)=te^{-\gamma_*t}$。$f'(t)=e^{-\gamma_*t}(1-\gamma_*t)$，故在 $\gamma_*>0$ 时唯一最大点为 $t=1/\gamma_*$，最大值 $1/(e\gamma_*)$。零最小损耗时 (43.6) 的右端只是 $t$，不能从这个估计推出统一时长上界；但某个具体系统的耦合、端口投影或实际衰减仍可能让导数有限，甚至恒为零。上界不再有用，不等于证明被估对象一定发散。
+
+</div>

@@ -45,6 +45,20 @@
 35. [配对差的符号秩检验利用了什么样的对称性](35_signed_rank_conditional_signs_and_walsh_averages.md)
 36. [等效检验的交并原则与置信区间](36_equivalence_intersection_union_and_confidence_intervals.md)
 37. [对称高斯等效检验的精确校准与最优功效](37_exact_symmetric_gaussian_equivalence_test.md)
+38. [第三十八章　这里只有一个异常坐标，为什么仍然很难找出是否有异常](38_one_sparse_gaussian_testing_and_mixture_risk.md)
+39. [第三十九章　去掉极罕见的大读数，才看得清检测的真正门槛](39_truncated_likelihood_and_sharp_sparse_detection.md)
+40. [想检验给定背景后的关联，为什么不能把一列直接打乱](40_exact_conditional_randomization_and_monte_carlo_ranks.md)
+41. [条件分布只有估计值，模拟次数再多能弥补吗](41_conditional_randomization_robustness_and_hellinger.md)
+42. [第四十二章　方向不值得押注时，怎样用对称性保住最坏功效](42_group_symmetrized_tests_and_two_sided_maximin.md)
+43. [第四十三章　只知高斯均值的长度，不知方向时怎样检验](43_radial_gaussian_maximin_tests_and_dense_detection_scale.md)
+44. [第四十四章　模型只用来拟合，标准误还能照模型算吗](44_misspecified_likelihood_targets_and_sandwich_covariance.md)
+45. [第四十五章　似然比还可以算，为什么原来的卡方临界值不能照抄](45_quasi_likelihood_ratio_weighted_chisquare_and_wald.md)
+46. [第四十六章　置信区间能不能看到实际波动小，就自动收窄](46_predictable_empirical_bernstein_processes.md)
+47. [第四十七章　何时看表由你，区间宽窄交给已经发生的波动](47_variance_clock_stitching_confidence_sequences.md)
+48. [把许多均值备择混在一起，得到一条可随时读取的区间](48_gaussian_mixture_boundaries_and_target_time_tuning.md)
+49. [不知道方差时，把观测向量的长度扔掉](49_unknown_variance_direction_martingale_and_confidence_sequence.md)
+50. [第五十章　多个相关的单侧限制，混合卡方的权重由什么决定](50_gaussian_cone_projections_and_chi_bar_square_weights.md)
+51. [第五十一章　把负特征值截掉以后，半正定检验的参考分布是什么](51_positive_semidefinite_gaussian_tests_and_two_by_two_exact_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -81,3 +95,17 @@
 第三十四章推导Mann–Whitney概率优势、并列秩和精确标签方差及一般分布两样本投影推断，区分同分布与弱比较原假设。第三十五章以条件公平符号证明符号秩精确检验、并列修正与条件CLT，利用Walsh平均刻画对称性和中位数假设的差异。
 
 第三十六章以交并检验证明等效 TOST 水平，给 Z/Student 区间、精确功效及有限样本保守性。第三十七章直接校准对称高斯容差边界，用折叠正态单调似然比证明符号不变 UMP 和对称替代对的最大最小功效。
+
+第三十八章用均匀混合与坐标对称性精确刻画单个异常高斯坐标的极小极大风险，比较最大值与平均。第三十九章用截尾似然给出真正的幅度门槛、常数宽度的风险过渡及未知符号的同样结论。
+
+第四十章用已知特征条件分布构造有限模拟的精确随机化秩；第四十一章以整列总变差和逐行 Hellinger 距离分开量化条件分布估计偏差与模拟误差。
+
+第四十二章证明有限群平均保全大小与最坏功效，给出正态双方向最大最坏功效检验。第四十三章用球面混合证明高斯径向检验对未知方向的最坏最优性，并推导高维密集备择的检测过渡尺度。
+
+第四十四章区分工作似然的总体目标与真实得分波动，推导三明治协方差；第四十五章对点原假设和仿射限制推导准似然比的加权卡方极限，并比较稳健 Wald 校准。
+
+第四十六章构造可预测残差控制的双侧经验 Bernstein 置信序列；第四十七章用几何残差时钟和分层错误预算构造随方差收缩、可在任意时刻读取的边界。
+
+第四十八章用固定正态混合给均值的时间一致置信序列，并解出预定时刻的最优精度参数。第四十九章在未知正态尺度下用方向似然比消去半径，得到显式 Student 化区间，并区分方向鞅与全数据随时覆盖。
+
+第五十章从高斯锥投影的面事件推导混合卡方，计算相关象限的精确权重。第五十一章改看二阶半正定锥，经特征值坐标求出四项混合，并区分矩阵秩与卡方自由度。

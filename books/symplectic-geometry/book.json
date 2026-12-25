@@ -229,6 +229,16 @@
       "title": "第四十三章　把焦点–焦点环带的两侧辛拼接后，绕奇异值为什么多出一条周期"
     },
     {
+      "id": "symplectic-polar-decomposition-and-paired-squeezes",
+      "file": "44_symplectic_polar_decomposition_and_paired_squeezes.md",
+      "title": "第四十四章　辛线性变换的伸长为什么总和一个倒数缩短成对"
+    },
+    {
+      "id": "compatible-complex-structures-and-symplectic-positive-interpolation",
+      "file": "45_compatible_complex_structures_and_symplectic_positive_interpolation.md",
+      "title": "第四十五章　同一个辛配对能配上许多正定尺子，怎样在两把尺子之间平滑过渡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

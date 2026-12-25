@@ -2350,3 +2350,97 @@ $$
 **39.5** 由于初始两个特征坐标的绝对值相等，固定移位后夹角正切就是滤波比的 $k$ 次幂。无移位时为 $4^{-k}$，要求 $4^k\ge10^5$。$4^8=65536$ 而 $4^9=262144$，故需要九步。移位 $0.9$ 时为 $31^{-k}$，要求 $31^k\ge10^5$。$31^3=29791$ 而 $31^4=923521$，故需要四步。这个比较在精确算术及题给初始坐标下成立，不能代替有限精度误差分析。
 
 </div>
+
+## 第四十章
+
+[回到本章习题](40_lanczos_gauss_radau_inverse_quadratic_bounds.md#习题)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1** $T_1=(2),\beta_1=1$，故 $d_a=1/2+1/(2-1/2)=7/6$，补末矩阵为
+$$
+ J_1^{(a)}=\begin{pmatrix}2&1\\1&7/6\end{pmatrix}.
+$$
+真正的 $A^{-1}$ 的首对角元为 $2/3$，而补末矩阵逆的首对角元为 $(7/6)/(2\cdot7/6-1)=7/8$。所以得到 $1/2\le2/3\le7/8$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2** $d_a=a+1/(2-a)$，在 $a\downarrow0$ 时趋于 $1/2$。二阶逆的首对角元为 $d_a/(2d_a-1)$。对每个正 $a$，分母严格正；但当 $a\downarrow0$ 时，它趋零而分子趋于 $1/2$，故上界发散。这表现的是读数包围需要信息充足的谱下限，而不是原逆矩阵随这个外部参数变坏。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3** 设 $e=A^{-1}b-x_k=A^{-1}r_k$。Galerkin 方程保证 $r_k$ 与包含 $x_k$ 的试验空间正交，故
+$$
+ b^\mathsf T e=(Ax_k+r_k)^\mathsf T A^{-1}r_k
+              =x_k^\mathsf T r_k+r_k^\mathsf T A^{-1}r_k
+              =r_k^\mathsf T A^{-1}r_k.
+$$
+再用 $A^{-1}\le a^{-1}I$ 即得上界。由于 $x_k=\|b\|V_kT_k^{-1}e_1$，这里的 $b^\mathsf T x_k$ 正好是 (40.3) 的左端。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4** 写 $A b=\lambda b$，则 $v_1=b/\|b\|$ 的第一次三项递推残差为零，$\beta_1=0$，在一阶终止。$A^{-1}b=\lambda^{-1}b$，真实读数为 $\|b\|^2/\lambda$，与 $T_1^{-1}$ 的读数相同。其它本征方向不在 $b$ 生成的可见子空间内。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5** $\tilde a>a$ 使 $T_k-\tilde a I<T_k-aI$，且两者仍正定，所以逆矩阵的次序相反。再加上外面的基准参数本身更大，得 $d_{\tilde a}>d_a$。前块 Schur 补 $T_k-\beta_k^2d_a^{-1}e_ke_k^\mathsf T$ 因而增大，故其逆的首对角读数不增；谱下界提高带来不更松的上界。
+
+</div>
+
+## 第四十一章
+
+[回到本章习题](41_monotone_stieltjes_matrix_function_quadratic_bounds.md#习题)
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 对 $t>0$ 取 $\sigma=t u^2$，有 $d\sigma=2t u\,du$、$\sigma^{-1/2}=t^{-1/2}/u$，故
+$$
+ \int_0^\infty\frac{\sigma^{-1/2}}{t+\sigma}\,d\sigma
+       =2 t^{-1/2}\int_0^\infty(1+u^2)^{-1}\,du
+       =\pi t^{-1/2}.
+$$
+将 $t$ 取为正数 $a$ 就验证了概述中的可积条件；也可分别用零点的 $\sigma^{-1/2}$ 与远端的 $\sigma^{-3/2}$ 界说明。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** 左端是 $1/\sqrt2$。$A$ 的特征值为一和三，$b=e_1$ 在其两个单位模态上的平方权重均为 $1/2$，故精确值 $(1+1/\sqrt3)/2$。$J_1^{(a)}$ 的特征值为 $1/2$ 与 $8/3$，首坐标的零阶矩为一、一阶矩为二，所以两权分别为 $4/13$ 与 $9/13$。右端为
+$$
+           \frac4{13}\sqrt2+\frac9{13}\sqrt{3/8},
+$$
+数值约 $0.859$，在精确值约 $0.789$ 之上。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** 在 Lanczos 递推中加入 $\sigma I$，$A v_j$ 增加 $\sigma v_j$，同时它的对角读数也增加 $\sigma$，所以相减后残差和下一条耦合不变。前块变成 $T_k+\sigma I$、谱下端点变成 $a+\sigma$。在补末公式中 $(T_k+\sigma I)-(a+\sigma)I=T_k-aI$，所以补末对角元也正好增加 $\sigma$，其余项不变。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 原来 $f(t)=t^{-1}$ 时的左端是下界、右端是上界。乘以负一后，正确关系变为
+$$
+ -\|b\|^2 e_1^\mathsf T(J_k^{(a)})^{-1}e_1
+ \le -b^\mathsf TA^{-1}b
+ \le -\|b\|^2 e_1^\mathsf TT_k^{-1}e_1 .
+$$
+负号把两个界的角色互换；不能把负权当成非负混合使用。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 正权和的区间宽度是 $0.012+2(0.002)=0.016$。若以中点报告读数，则绝对误差至多一半，即 $0.008$。继续一层时每个位移下界不减、上界不增，加正权后仍如此，所以区间不会放宽；若已精确终止，就不再需要更多步骤。
+
+</div>

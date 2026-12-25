@@ -30,6 +30,12 @@
 22. [后验方差本身怎样随观测强度下降](22_posterior_variance_derivative_and_information_concavity.md)
 23. [平方型散度收缩及最大相关谱表](23_chi_square_conditional_expectation_and_maximal_correlation.md)
 24. [二元相对熵精确收缩与串并观察](24_binary_kl_contraction_and_serial_parallel_observations.md)
+25. [解码的一边知道另一份记录，压缩能省到什么程度](25_lossless_compression_with_decoder_side_information.md)
+26. [两份记录各自编码，接收端怎样把它们一起解出来](26_distributed_lossless_source_coding_rate_region.md)
+27. [第二十七章　只有解码端知道另一份记录，有损压缩怎样省码率](27_lossy_source_coding_with_decoder_side_information.md)
+28. [第二十八章　高斯辅助记录只在解码端，为什么没有额外码率](28_gaussian_decoder_side_information_and_no_rate_loss.md)
+29. [第二十九章　发送端知道信道状态，什么时候要把整块状态提前看完](29_state_at_transmitter_causal_strategies_and_binning.md)
+30. [第三十章　发送端知道高斯偏置，为什么不必用功率先把它扣掉](30_gaussian_known_transmitter_offset_and_costa_capacity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -50,3 +56,9 @@
 第十九、二十章从有限高斯混合的热流严格推导 de Bruijn 恒等式及熵功率不等式；第二十一、二十二章在有限支撑标量输入模型中证明 I–MMSE 关系、条件方差平方导数、严格凹性与低噪声端点的熵积分公式。
 
 第二十三章将平方型散度收缩化为条件期望的最大非平凡奇异值，并用支持图及局部相对熵二阶判据解释其意义；第二十四章证明二元对称及擦除观测的精确全局相对熵收缩，区分串联与独立重复观察。
+
+第二十五章用条件自信息给仅解码端持有辅助记录时的有限记录误差上下界；第二十六章用三类候选碰撞推导有限相关信源分别压缩、联合还原的速率区域、可达边界及强逆。
+
+第二十七章把有限源的有损描述与解码端辅助记录结合，证明 Wyner–Ziv 公式并计算二元擦除例。第二十八章证明标量高斯均方损失无额外码率，并补上有限分割重生成保持马尔可夫关系的可达性论证。
+
+第二十九章区分因果状态的 Shannon 策略与整块状态的 Gel’fand–Pinsker 分箱，计算坏单元例。第三十章从高斯测试描述及功率校验证明发送端已知偏置的 Costa 容量。

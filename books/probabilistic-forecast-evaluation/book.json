@@ -199,6 +199,86 @@
       "title": "第三十七章　高斯有限集合的均值—协方差评分公平修正"
     },
     {
+      "id": "rosenblatt-joint-transforms-and-regime-calibration",
+      "file": "38_rosenblatt_joint_transforms_and_regime_calibration.md",
+      "title": "第三十八章　每个变量都单独校准了，联合预报仍可能错在哪里"
+    },
+    {
+      "id": "discrete-joint-pit-and-exact-grid-calibration",
+      "file": "39_discrete_joint_pit_and_exact_grid_calibration.md",
+      "title": "第三十九章　遇到离散读数，怎样检验联合校准而不把并列当成错误"
+    },
+    {
+      "id": "split-conformal-prediction-sets-and-randomized-ranks",
+      "file": "40_split_conformal_prediction_sets_and_randomized_ranks.md",
+      "title": "第四十章　不必完全知道预测分布，也能用留出分数做出有限样本预测集"
+    },
+    {
+      "id": "weighted-conformal-prediction-under-covariate-shift",
+      "file": "41_weighted_conformal_prediction_under_covariate_shift.md",
+      "title": "第四十一章　未来输入不再和校准输入一样，能否把排名重新加权"
+    },
+    {
+      "id": "full-conformal-equivariant-scores-and-exact-coverage",
+      "file": "42_full_conformal_equivariant_scores_and_exact_coverage.md",
+      "title": "第四十二章　不用留出校准集，怎样把候选答案和历史读数公平地比"
+    },
+    {
+      "id": "ridge-full-conformal-breakpoints-and-interval-geometry",
+      "file": "43_ridge_full_conformal_breakpoints_and_interval_geometry.md",
+      "title": "第四十三章　岭回归的全共形集合，何时能精确写成一个区间"
+    },
+    {
+      "id": "group-conditional-conformal-and-rare-strata",
+      "file": "44_group_conditional_conformal_and_rare_strata.md",
+      "title": "第四十四章　总体预测覆盖合格，能不能保证每一组也合格"
+    },
+    {
+      "id": "pointwise-conditional-coverage-local-coupling-limit",
+      "file": "45_pointwise_conditional_coverage_local_coupling_limit.md",
+      "title": "第四十五章　要求对每一个特征位置都覆盖，为何可能只剩下没有信息的答案"
+    },
+    {
+      "id": "jackknife-plus-pairwise-comparison-and-marginal-coverage",
+      "file": "46_jackknife_plus_pairwise_comparison_and_marginal_coverage.md",
+      "title": "第四十六章　每次留一个样本，为什么区间两端也要跟着换预测"
+    },
+    {
+      "id": "stable-jackknife-inflation-and-exchangeable-residuals",
+      "file": "47_stable_jackknife_inflation_and_exchangeable_residuals.md",
+      "title": "第四十七章　算法足够稳定时，可以为留一残差补上少算的一段"
+    },
+    {
+      "id": "adaptive-classification-sets-and-oracle-cardinality",
+      "file": "48_adaptive_classification_sets_and_oracle_cardinality.md",
+      "title": "第四十八章　分类不只给一个答案，怎样让候选数量随样本变化"
+    },
+    {
+      "id": "conformal-control-of-bounded-monotone-losses",
+      "file": "49_conformal_control_of_bounded_monotone_losses.md",
+      "title": "第四十九章　不只问是否漏掉，怎样校准一条有上界的平均损失"
+    },
+    {
+      "id": "conformalized-quantile-intervals-and-calibration-tolerance",
+      "file": "50_conformalized_quantile_intervals_and_calibration_tolerance.md",
+      "title": "第五十章　先学出两条条件分位线，再校准它们之间的区间"
+    },
+    {
+      "id": "local-coverage-limits-of-conformalized-quantile-intervals",
+      "file": "51_local_coverage_limits_of_conformalized_quantile_intervals.md",
+      "title": "第五十一章　分位线学得准时，共形区间在每个位置能准到什么程度"
+    },
+    {
+      "id": "transitive-rank-calibration-and-symmetry-defects",
+      "file": "52_transitive_rank_calibration_and_symmetry_defects.md",
+      "title": "第五十二章　共形秩不必要求完全可交换，究竟需要多少对称性"
+    },
+    {
+      "id": "mixing-time-series-conformal-calibration-and-gap-budget",
+      "file": "53_mixing_time_series_conformal_calibration_and_gap_budget.md",
+      "title": "第五十三章　时间序列不能直接交换，隔一段时间取样能找回多少覆盖保证"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

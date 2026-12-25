@@ -29,6 +29,8 @@
 21. [竞争振幅的全局吸引及对称分界线](21_competition_amplitude_global_convergence_and_separatrix.md)
 22. [后验收缩半径根证书](22_a_posteriori_contraction_radius_root_certificates.md)
 23. [参数预测管与折叠增广认证](23_parametric_predictor_tubes_and_validated_fold_charts.md)
+24. [平衡点已经验到了，怎样证明附近的扰动真的会退回去](24_quadratic_lyapunov_stability_with_jacobian_enclosures.md)
+25. [绕周期轨道一圈之后，如何用残差证明乘子在单位圆内](25_monodromy_residuals_and_discrete_lyapunov_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +45,5 @@
 第二十章从双反射三次振幅模型导出混合支、局部稳定性和平方根分支参数化；第二十一章证明正象限共存全局吸引及对称强竞争的精确分界。
 
 第二十二章建立后验收缩半径与根位置、导数逆的验证证书；第二十三章用统一参数管及增广折叠图验证整段解支，并区分重叠与同根证书。
+
+第二十四章以带 Jacobian 包围的二次型判断平衡点局部稳定；第二十五章用变分方程残差、离散 Lyapunov 余量和相位区分验证返回映射的乘子。

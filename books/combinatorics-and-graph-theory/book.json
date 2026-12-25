@@ -544,6 +544,766 @@
       "file": "104_zigzag_products_and_fixed_degree_expander_families.md"
     },
     {
+      "id": "weighted-cheeger-inequality-and-sweep-cuts",
+      "title": "第一百零五章　Cheeger 不等式：从加权图的第二特征向量读出一个割",
+      "file": "105_weighted_cheeger_inequality_and_sweep_cuts.md"
+    },
+    {
+      "id": "canonical-paths-and-spectral-gap-comparison",
+      "title": "第一百零六章　规范路径与谱隙比较：把远处两点的差分摊到边上",
+      "file": "106_canonical_paths_and_spectral_gap_comparison.md"
+    },
+    {
+      "id": "vertex-menger-and-disjoint-path-certificates",
+      "title": "第一百零七章　Menger 定理的点版本：多少条路能不共用中转点",
+      "file": "107_vertex_menger_and_disjoint_path_certificates.md"
+    },
+    {
+      "id": "tutte-perfect-matching-and-odd-components",
+      "title": "第一百零八章　Tutte 完美匹配定理：留下的奇分量，各自向外借一个点",
+      "file": "108_tutte_perfect_matching_and_odd_components.md"
+    },
+    {
+      "id": "tutte-berge-deficiency-and-factor-critical-graphs",
+      "title": "第一百零九章　Tutte–Berge 缺额公式：完美匹配失败后，究竟会漏掉谁的名额",
+      "file": "109_tutte_berge_deficiency_and_factor_critical_graphs.md"
+    },
+    {
+      "id": "gallai-edmonds-canonical-matching-decomposition",
+      "title": "第一百一十章　Gallai–Edmonds 分解：找出可能被最大匹配留下的顶点",
+      "file": "110_gallai_edmonds_canonical_matching_decomposition.md"
+    },
+    {
+      "id": "edge-cuts-submodularity-and-safe-contraction",
+      "title": "第一百一十一章　无向图的边割：两个最小割交叉时，可以修掉哪个角",
+      "file": "111_edge_cuts_submodularity_and_safe_contraction.md"
+    },
+    {
+      "id": "gomory-hu-cut-trees-and-pairwise-min-cuts",
+      "title": "第一百一十二章　Gomory–Hu 割树：用一棵树保存所有点对的最小割",
+      "file": "112_gomory_hu_cut_trees_and_pairwise_min_cuts.md"
+    },
+    {
+      "id": "color-refinement-and-tree-homomorphism-profiles",
+      "title": "第一百一十三章　颜色细化：逐轮看邻居，究竟等价于数哪些树",
+      "file": "113_color_refinement_and_tree_homomorphism_profiles.md"
+    },
+    {
+      "id": "equitable-partitions-and-fractional-graph-isomorphism",
+      "title": "第一百一十四章　分数同构：一个双随机矩阵怎样替代顶点置换",
+      "file": "114_equitable_partitions_and_fractional_graph_isomorphism.md"
+    },
+    {
+      "id": "equitable-graph-partitions-and-quotient-interlacing",
+      "title": "第一百一十五章　谱商与交错：把每一块缩成一点，何时保留真特征值",
+      "file": "115_equitable_graph_partitions_and_quotient_interlacing.md"
+    },
+    {
+      "id": "godsil-mckay-switching-and-cospectral-graphs",
+      "title": "第一百一十六章　Godsil–McKay 切换：换掉一批边，为什么全图邻接谱不变",
+      "file": "116_godsil_mckay_switching_and_cospectral_graphs.md"
+    },
+    {
+      "id": "gale-ryser-bipartite-degree-sequences",
+      "title": "第一百一十七章　Gale–Ryser 判据：什么样的两份度数可以拼成二部图",
+      "file": "117_gale_ryser_bipartite_degree_sequences.md"
+    },
+    {
+      "id": "binary-margin-switches-and-alternating-circuits",
+      "title": "第一百一十八章　固定行列和的切换：在可行矩阵之间只改一个方格",
+      "file": "118_binary_margin_switches_and_alternating_circuits.md"
+    },
+    {
+      "id": "havel-hakimi-and-graphical-degree-sequences",
+      "title": "第一百一十九章　Havel–Hakimi 减法：先满足最高度顶点，会不会把剩下的图堵死",
+      "file": "119_havel_hakimi_and_graphical_degree_sequences.md"
+    },
+    {
+      "id": "graph-realization-switches-and-canonical-havel-hakimi",
+      "title": "第一百二十章　度序列实现的切换空间：不同的图能否走到同一个标准构造",
+      "file": "120_graph_realization_switches_and_canonical_havel_hakimi.md"
+    },
+    {
+      "id": "prufer-codes-and-labeled-tree-degrees",
+      "title": "第一百二十一章　Prüfer 编码：一棵标号树怎样变成任意一个词",
+      "file": "121_prufer_codes_and_labeled_tree_degrees.md"
+    },
+    {
+      "id": "forest-extensions-and-weighted-cayley-counts",
+      "title": "第一百二十二章　固定森林的生成树数：把已经连好的块压成一点",
+      "file": "122_forest_extensions_and_weighted_cayley_counts.md"
+    },
+    {
+      "id": "directed-matrix-tree-theorem-and-rooted-arborescences",
+      "title": "第一百二十三章　有向矩阵树定理：行列式如何把绕圈的选择自动消掉",
+      "file": "123_directed_matrix_tree_theorem_and_rooted_arborescences.md"
+    },
+    {
+      "id": "markov-chain-tree-formula-and-rerooting",
+      "title": "第一百二十四章　Markov 链的树公式：把每一种入根方式加起来，为什么得到平稳流",
+      "file": "124_markov_chain_tree_formula_and_rerooting.md"
+    },
+    {
+      "id": "directed-euler-tours-and-best-theorem",
+      "title": "第一百二十五章　BEST 定理：最后一次从某点离开，留下了一棵树",
+      "file": "125_directed_euler_tours_and_best_theorem.md"
+    },
+    {
+      "id": "de-bruijn-cycles-and-overlap-graphs",
+      "title": "第一百二十六章　de Bruijn 循环词：每个长度固定的小词，刚好在圈上出现一次",
+      "file": "126_de_bruijn_cycles_and_overlap_graphs.md"
+    },
+    {
+      "id": "rook-polynomials-and-permutation-hit-counts",
+      "title": "第一百二十七章　车多项式：从少数相容的禁格，读出完整置换的命中次数",
+      "file": "127_rook_polynomials_and_permutation_hit_counts.md"
+    },
+    {
+      "id": "ferrers-rook-factorization-and-rook-equivalence",
+      "title": "第一百二十八章　Ferrers 棋盘的因子分解：给所有列加几行，车数就露出根",
+      "file": "128_ferrers_rook_factorization_and_rook_equivalence.md"
+    },
+    {
+      "id": "projective-plane-incidence-graphs-and-moore-bound",
+      "title": "第一百二十九章　没有四圈的规则二部图：恰好用最少顶点时为何是射影平面",
+      "file": "129_projective_plane_incidence_graphs_and_moore_bound.md"
+    },
+    {
+      "id": "finite-field-projective-planes-and-affine-completion",
+      "title": "第一百三十章　有限域上的射影平面：同方向的直线在哪里相交",
+      "file": "130_finite_field_projective_planes_and_affine_completion.md"
+    },
+    {
+      "id": "difference-sets-translation-designs-and-character-tests",
+      "title": "第一百三十一章　有限群的差集：为什么只需要检查一个区组",
+      "file": "131_difference_sets_translation_designs_and_character_tests.md"
+    },
+    {
+      "id": "paley-difference-sets-and-quadratic-character-sums",
+      "title": "第一百三十二章　Paley 差集：有限域里的平方点能把每个非零差排得一样密",
+      "file": "132_paley_difference_sets_and_quadratic_character_sums.md"
+    },
+    {
+      "id": "strongly-regular-graphs-and-spectral-feasibility",
+      "title": "第一百三十三章　强正则图：共同邻居的常数怎样限制一张图的存在",
+      "file": "133_strongly_regular_graphs_and_spectral_feasibility.md"
+    },
+    {
+      "id": "paley-graphs-and-self-complementarity",
+      "title": "第一百三十四章　Paley 图：同一张图，边与非边可以整齐地对换",
+      "file": "134_paley_graphs_and_self_complementarity.md"
+    },
+    {
+      "id": "shrikhande-graph-and-isoparametric-examples",
+      "title": "第一百三十五章　Shrikhande 图与车图：局部参数相同，却是两张不同的图",
+      "file": "135_shrikhande_graph_and_isoparametric_examples.md"
+    },
+    {
+      "id": "line-graphs-and-unsigned-incidence-spectra",
+      "title": "第一百三十六章　线图与无符号关联矩阵：把边当点以后为什么出现负二",
+      "file": "136_line_graphs_and_unsigned_incidence_spectra.md"
+    },
+    {
+      "id": "johnson-graphs-and-distance-layer-counts",
+      "title": "第一百三十七章　Johnson 图：一个集合每次只换一员，最短路和距离层有多大",
+      "file": "137_johnson_graphs_and_distance_layer_counts.md"
+    },
+    {
+      "id": "distance-regular-graphs-and-radial-spectra",
+      "title": "第一百三十八章　距离正则图：把大邻接矩阵压到一条距离轴上",
+      "file": "138_distance_regular_graphs_and_radial_spectra.md"
+    },
+    {
+      "id": "burnside-orbit-counting-and-necklaces",
+      "title": "第一百三十九章　Burnside 引理：旋转视作同一种时，为什么要数不动的排列",
+      "file": "139_burnside_orbit_counting_and_necklaces.md"
+    },
+    {
+      "id": "polya-cycle-index-and-weighted-coloring",
+      "title": "第一百四十章　Pólya 循环指标：不光数不同图案，还数每种颜色各用了多少",
+      "file": "140_polya_cycle_index_and_weighted_coloring.md"
+    },
+    {
+      "id": "exponential-generating-functions-and-labelled-sets",
+      "title": "第一百四十一章　指数生成函数：把标号分给部件，二项式系数去了哪里",
+      "file": "141_exponential_generating_functions_and_labelled_sets.md"
+    },
+    {
+      "id": "lagrange-inversion-and-rooted-tree-counts",
+      "title": "第一百四十二章　Lagrange 反演：一棵递归定义的树，为什么可以直接读出系数",
+      "file": "142_lagrange_inversion_and_rooted_tree_counts.md"
+    },
+    {
+      "id": "unlabelled-rooted-trees-and-euler-transform",
+      "title": "第一百四十三章　无标号有根树：孩子的形状可能完全相同，怎样避免重复计数",
+      "file": "143_unlabelled_rooted_trees_and_euler_transform.md"
+    },
+    {
+      "id": "tree-dissymmetry-and-unrooted-counts",
+      "title": "第一百四十四章　树的拆对称定理：丢掉根，为什么要再加回一项",
+      "file": "144_tree_dissymmetry_and_unrooted_counts.md"
+    },
+    {
+      "id": "poset-mobius-inversion-and-incidence-convolution",
+      "title": "第一百四十五章　偏序上的 Möbius 反演：怎样从所有下方的总数，取回这一格本身",
+      "file": "145_poset_mobius_inversion_and_incidence_convolution.md"
+    },
+    {
+      "id": "partition-lattice-and-stirling-inversion",
+      "title": "第一百四十六章　划分格与 Stirling 反演：把允许相等的标号函数还原成单射",
+      "file": "146_partition_lattice_and_stirling_inversion.md"
+    },
+    {
+      "id": "gaussian-binomials-and-subspace-mobius",
+      "title": "第一百四十七章　高斯二项式与子空间格：把「选出几个元素」改为「选出几维」",
+      "file": "147_gaussian_binomials_and_subspace_mobius.md"
+    },
+    {
+      "id": "grassmann-graphs-and-q-johnson-layers",
+      "title": "第一百四十八章　Grassmann 图：每次换掉一维，距离层为何多出一个线性映射",
+      "file": "148_grassmann_graphs_and_q_johnson_layers.md"
+    },
+    {
+      "id": "standard-young-tableaux-and-hook-lengths",
+      "title": "第一百四十九章　标准 Young 表：为什么逐格填数字的计数会等于钩长之积的倒数",
+      "file": "149_standard_young_tableaux_and_hook_lengths.md"
+    },
+    {
+      "id": "robinson-schensted-and-increasing-subsequences",
+      "title": "第一百五十章　Robinson–Schensted 对应：从排列插出两张表，第一行记住最长上升子序列",
+      "file": "150_robinson_schensted_and_increasing_subsequences.md"
+    },
+    {
+      "id": "nonintersecting-paths-lgv-determinants",
+      "title": "第一百五十一章　不相交路径行列式：不逐条检查交叉，怎样只数互不相碰的路线",
+      "file": "151_nonintersecting_paths_lgv_determinants.md"
+    },
+    {
+      "id": "semistandard-tableaux-schur-and-jacobi-trudi",
+      "title": "第一百五十二章　半标准表与 Schur 多项式：有重复数字时，严格的列怎样写成行列式",
+      "file": "152_semistandard_tableaux_schur_and_jacobi_trudi.md"
+    },
+    {
+      "id": "schur-bialternants-and-hook-content",
+      "title": "第一百五十三章　Schur 多项式的交替行列式：让字母逐个靠近一，读出钩含量公式",
+      "file": "153_schur_bialternants_and_hook_content.md"
+    },
+    {
+      "id": "schur-cauchy-identity-and-matrix-margins",
+      "title": "第一百五十四章　Schur 的 Cauchy 恒等式：两张同形状的表，怎样数出指定行列和的矩阵",
+      "file": "154_schur_cauchy_identity_and_matrix_margins.md"
+    },
+    {
+      "id": "pieri-rules-and-interlacing-strips",
+      "title": "第一百五十五章　Pieri 规则：给 Schur 多项式乘上一行或一列，为什么每种形状只出现一次",
+      "file": "155_pieri_rules_and_interlacing_strips.md"
+    },
+    {
+      "id": "kostka-numbers-dominance-and-schur-bases",
+      "title": "第一百五十六章　Kostka 数与优势序：怎么知道一份字母库存可以填出某种形状",
+      "file": "156_kostka_numbers_dominance_and_schur_bases.md"
+    },
+    {
+      "id": "eulerian-polynomials-and-descent-enumeration",
+      "title": "第一百五十七章　Eulerian 多项式：在排列里插入最大数，下降点会怎样变化",
+      "file": "157_eulerian_polynomials_and_descent_enumeration.md"
+    },
+    {
+      "id": "mahonian-statistics-and-insertion-codes",
+      "title": "第一百五十八章　逆序数与主指标：两个很不相同的统计，为什么有完全相同的分布",
+      "file": "158_mahonian_statistics_and_insertion_codes.md"
+    },
+    {
+      "id": "stack-sortable-permutations-and-narayana-counts",
+      "title": "第一百五十九章　单栈排序与 Narayana 数：三个元素怎样卡住整个排列",
+      "file": "159_stack_sortable_permutations_and_narayana_counts.md"
+    },
+    {
+      "id": "separable-permutations-and-schroeder-paths",
+      "title": "第一百六十章　可分离排列与 Schröder 路：什么时候能一层层拆成整块变大或整块变小",
+      "file": "160_separable_permutations_and_schroeder_paths.md"
+    },
+    {
+      "id": "dilworth-mirsky-and-poset-chain-covers",
+      "title": "第一百六十一章　Dilworth 与 Mirsky：最难放在一起的几个点，决定最少要分几条链",
+      "file": "161_dilworth_mirsky_and_poset_chain_covers.md"
+    },
+    {
+      "id": "erdos-szekeres-and-patience-sorting",
+      "title": "第一百六十二章　Erdős–Szekeres 与耐心排序：一串不同的数，怎样抄出最长上升子序列",
+      "file": "162_erdos_szekeres_and_patience_sorting.md"
+    },
+    {
+      "id": "birkhoff-von-neumann-and-assignment-polytope",
+      "title": "第一百六十三章　Birkhoff–von Neumann 分解：一张分数分配表能拆成多少张整表",
+      "file": "163_birkhoff_von_neumann_and_assignment_polytope.md"
+    },
+    {
+      "id": "weighted-assignment-and-hungarian-duality",
+      "title": "第一百六十四章　带权指派与匈牙利法：一组行价列价为什么能证明分配最优",
+      "file": "164_weighted_assignment_and_hungarian_duality.md"
+    },
+    {
+      "id": "max-flow-min-cut-and-shortest-augmentation",
+      "title": "第一百六十五章　最大流最小割：停住的时候，怎样知道不是自己送错了路",
+      "file": "165_max_flow_min_cut_and_shortest_augmentation.md"
+    },
+    {
+      "id": "minimum-cost-flows-and-residual-potentials",
+      "title": "第一百六十六章　最小费用流：不改变送达数量，怎样把代价继续降下去",
+      "file": "166_minimum_cost_flows_and_residual_potentials.md"
+    },
+    {
+      "id": "matroid-independence-rank-and-circuits",
+      "title": "第一百六十七章　拟阵：森林与线性无关，为什么使用同一套增广规则",
+      "file": "167_matroid_independence_rank_and_circuits.md"
+    },
+    {
+      "id": "matroid-greedy-and-weighted-basis-certificates",
+      "title": "第一百六十八章　拟阵贪心定理：逐个选最便宜的独立元素，何时不会后悔",
+      "file": "168_matroid_greedy_and_weighted_basis_certificates.md"
+    },
+    {
+      "id": "matroid-intersection-and-exchange-paths",
+      "title": "第一百六十九章　拟阵交：两套独立条件都不能破坏时，怎样找到一条增广路",
+      "file": "169_matroid_intersection_and_exchange_paths.md"
+    },
+    {
+      "id": "matroid-union-and-forest-arboricity",
+      "title": "第一百七十章　拟阵并与树荫度：一堆边能否分成若干森林，为什么只需检查密度",
+      "file": "170_matroid_union_and_forest_arboricity.md"
+    },
+    {
+      "id": "matroid-duality-deletion-and-contraction",
+      "title": "第一百七十一章　拟阵的对偶、删除与收缩：知道一组基，怎样描述它的补和局部",
+      "file": "171_matroid_duality_deletion_and_contraction.md"
+    },
+    {
+      "id": "matroid-tutte-and-characteristic-polynomials",
+      "title": "第一百七十二章　拟阵的 Tutte 多项式：删缩、对偶与特征多项式是同一份秩数据",
+      "file": "172_matroid_tutte_and_characteristic_polynomials.md"
+    },
+    {
+      "id": "uniform-shadows-and-colex-order",
+      "title": "第一百七十三章　集合族的下影与余字典序：把大集合的公共边界尽量叠在一起",
+      "file": "173_uniform_shadows_and_colex_order.md"
+    },
+    {
+      "id": "kruskal-katona-coordinate-compressions",
+      "title": "第一百七十四章　Kruskal–Katona 定理：逐个固定元素搬家，为什么最终没有更小的下影",
+      "file": "174_kruskal_katona_coordinate_compressions.md"
+    },
+    {
+      "id": "vc-dimension-and-sauer-shelah",
+      "title": "第一百七十五章　VC 维与 Sauer–Shelah 界：只看一小撮点，能看见多少种不同的范围",
+      "file": "175_vc_dimension_and_sauer_shelah.md"
+    },
+    {
+      "id": "epsilon-nets-and-double-sampling",
+      "title": "第一百七十六章　有限集合族的 ε 网：不必知道哪块区域会漏，先给遗漏找一份见证",
+      "file": "176_epsilon_nets_and_double_sampling.md"
+    },
+    {
+      "id": "vc-uniform-sampling-and-paired-signs",
+      "title": "第一百七十七章　VC 类的一致频率近似：把两份样本的误差变成一排独立正负号",
+      "file": "177_vc_uniform_sampling_and_paired_signs.md"
+    },
+    {
+      "id": "coloring-discrepancy-and-interval-quantiles",
+      "title": "第一百七十八章　着色差异与区间分位点：丢掉一半观测时，怎样让所有区间的比例仍准确",
+      "file": "178_coloring_discrepancy_and_interval_quantiles.md"
+    },
+    {
+      "id": "sparse-discrepancy-and-beck-fiala-rounding",
+      "title": "第一百七十九章　Beck–Fiala 差异界：每个元素只牵动少数范围，就先照顾仍有很多变量的范围",
+      "file": "179_sparse_discrepancy_and_beck_fiala_rounding.md"
+    },
+    {
+      "id": "design-incidence-matrices-and-discrepancy-lower-bounds",
+      "title": "第一百八十章　区组设计的差异下界：成对邻居均匀，为什么反而不可能每行都平衡",
+      "file": "180_design_incidence_matrices_and_discrepancy_lower_bounds.md"
+    },
+    {
+      "id": "plane-duality-cuts-cycles-and-complementary-trees",
+      "title": "第一百八十一章　平面对偶的割与圈：一组边把顶点隔开，在面与面之间却闭合成路",
+      "file": "181_plane_duality_cuts_cycles_and_complementary_trees.md"
+    },
+    {
+      "id": "planar-minimum-cuts-and-dual-shortest-paths",
+      "title": "第一百八十二章　平面最小割的对偶最短路：从需要切掉的边，找到绕开两端的最短边界",
+      "file": "182_planar_minimum_cuts_and_dual_shortest_paths.md"
+    },
+    {
+      "id": "weighted-planar-separators-via-dual-centroids",
+      "title": "第一百八十三章　平面图的带权分隔：用对偶树找一张面，只删通往它的三条树路",
+      "file": "183_weighted_planar_separators_via_dual_centroids.md"
+    },
+    {
+      "id": "planar-separator-layering-and-treewidth",
+      "title": "第一百八十四章　平面分层分隔定理：用两条薄层夹出一个不太深的中间带",
+      "file": "184_planar_separator_layering_and_treewidth.md"
+    },
+    {
+      "id": "nice-tree-decompositions-and-independent-set-dp",
+      "title": "第一百八十五章　树分解上的独立集：一块子图只需向下一块交代袋里选了谁",
+      "file": "185_nice_tree_decompositions_and_independent_set_dp.md"
+    },
+    {
+      "id": "connectivity-partition-dp-and-steiner-trees",
+      "title": "第一百八十六章　连接状态与 Steiner 树：袋里选了哪些点，还得知道它们彼此能否到达",
+      "file": "186_connectivity_partition_dp_and_steiner_trees.md"
+    },
+    {
+      "id": "partition-compatibility-and-binary-cut-matrices",
+      "title": "第一百八十七章　连通分区的二元割矩阵：不用保留所有分区，只要不丢掉以后能接上的最便宜方案",
+      "file": "187_partition_compatibility_and_binary_cut_matrices.md"
+    },
+    {
+      "id": "rank-based-representative-partition-dp",
+      "title": "第一百八十八章　基于秩的 Steiner 动态规划：剪掉当前差不多的方案，如何保证下一步仍正确",
+      "file": "188_rank_based_representative_partition_dp.md"
+    },
+    {
+      "id": "poset-dimension-critical-pairs-and-standard-examples",
+      "title": "第一百八十九章　偏序维数与关键点对：要排几张完整名单，才能找回原来不可比的关系",
+      "file": "189_poset_dimension_critical_pairs_and_standard_examples.md"
+    },
+    {
+      "id": "interval-orders-nested-downsets-and-scheduling",
+      "title": "第一百九十章　区间序的 2+2 判据：什么时候可以用时间区间表达一份任务偏序",
+      "file": "190_interval_orders_nested_downsets_and_scheduling.md"
+    },
+    {
+      "id": "finite-distributive-lattices-and-order-ideals",
+      "title": "第一百九十一章　有限分配格的 Birkhoff 表示：把抽象的并与交，换成确切的下闭集合",
+      "file": "191_finite_distributive_lattices_and_order_ideals.md"
+    },
+    {
+      "id": "order-chain-polytopes-and-transfer-maps",
+      "title": "第一百九十二章　Stanley 序多面体与链多面体：把递增高度换成每步增量，为什么保住整数点和体积",
+      "file": "192_order_chain_polytopes_and_transfer_maps.md"
+    },
+    {
+      "id": "lattice-polygons-pick-and-primitive-triangles",
+      "title": "第一百九十三章　格点多边形的 Pick 定理：每个最小格点三角形为什么恰占半格面积",
+      "file": "193_lattice_polygons_pick_and_primitive_triangles.md"
+    },
+    {
+      "id": "lattice-simplex-ehrhart-series-and-reciprocity",
+      "title": "第一百九十四章　格点单纯形的 Ehrhart 级数：把放大倍数添成一个坐标，所有格点只剩有限种余数",
+      "file": "194_lattice_simplex_ehrhart_series_and_reciprocity.md"
+    },
+    {
+      "id": "half-open-triangulations-and-ehrhart-reciprocity",
+      "title": "第一百九十五章　半开三角剖分与 Ehrhart 互反：怎样让公共边界恰好归给一块",
+      "file": "195_half_open_triangulations_and_ehrhart_reciprocity.md"
+    },
+    {
+      "id": "hypersimplices-lattice-counts-and-eulerian-volumes",
+      "title": "第一百九十六章　超单纯形的格点和体积：立方体切出的一层，为什么数出了有指定下降数的排列",
+      "file": "196_hypersimplices_lattice_counts_and_eulerian_volumes.md"
+    },
+    {
+      "id": "integer-decomposition-and-reeve-tetrahedra",
+      "title": "第一百九十七章　格点多面体的整数分解性：放大后的整点，能否拆成原大小的几份整数方案",
+      "file": "197_integer_decomposition_and_reeve_tetrahedra.md"
+    },
+    {
+      "id": "total-unimodularity-and-integral-flow-decompositions",
+      "title": "第一百九十八章　全幺模与整数流分层：总量平衡时，怎样保证每天也有一份整数流",
+      "file": "198_total_unimodularity_and_integral_flow_decompositions.md"
+    },
+    {
+      "id": "submodular-polymatroids-and-greedy-support",
+      "title": "第一百九十九章　次模多面体的贪心支持公式：在全部子集有上限时，为什么只需把一条前缀链塞满",
+      "file": "199_submodular_polymatroids_and_greedy_support.md"
+    },
+    {
+      "id": "matroid-base-polytopes-and-integer-minkowski-sums",
+      "title": "第二百章　拟阵基多面体与整数和分解：连续的容量相加，怎样落实成每一份整数方案",
+      "file": "200_matroid_base_polytopes_and_integer_minkowski_sums.md"
+    },
+    {
+      "id": "monotone-submodular-maximization-and-greedy-guarantees",
+      "title": "第二百零一章　单调次模最大化：每次选新增覆盖最大的项目，能保证离最优多近",
+      "file": "201_monotone_submodular_maximization_and_greedy_guarantees.md"
+    },
+    {
+      "id": "multilinear-extension-and-exchange-rounding",
+      "title": "第二百零二章　多线性扩张与交换舍入：先小步平均多个基，再把分数方案变回一组基",
+      "file": "202_multilinear_extension_and_exchange_rounding.md"
+    },
+    {
+      "id": "lovasz-extension-and-submodular-minimization",
+      "title": "第二百零三章　Lovász 扩张与次模最小化：把零一选择铺进立方体，为什么最优值仍可在阈值上读出",
+      "file": "203_lovasz_extension_and_submodular_minimization.md"
+    },
+    {
+      "id": "minimum-norm-bases-and-parametric-minimizers",
+      "title": "第二百零四章　最小范数基与参数极小集：一个向量的负坐标，怎样给出全部极小集的两端",
+      "file": "204_minimum_norm_bases_and_parametric_minimizers.md"
+    },
+    {
+      "id": "ramsey-difference-colorings-and-schur",
+      "title": "第二百零五章　Ramsey 差分染色与 Schur 定理：给长度染色，为什么总能找到同色的首尾相接",
+      "file": "205_ramsey_difference_colorings_and_schur.md"
+    },
+    {
+      "id": "hales-jewett-insensitivity-and-homothetic-patterns",
+      "title": "第二百零六章　Hales–Jewett 定理：让某对字母的差别消失，再找固定步长的单色图案",
+      "file": "206_hales_jewett_insensitivity_and_homothetic_patterns.md"
+    },
+    {
+      "id": "cap-sets-fourier-density-increment",
+      "title": "第二百零七章　三进向量空间的密度增量：一个大的傅里叶系数会把无三项进展集推到哪一层",
+      "file": "207_cap_sets_fourier_density_increment.md"
+    },
+    {
+      "id": "cap-sets-slice-rank-and-polynomial-bounds",
+      "title": "第二百零八章　cap 集的切片秩界：零和表在集合内部只剩对角线，低次数却限制它能有多大",
+      "file": "208_cap_sets_slice_rank_and_polynomial_bounds.md"
+    },
+    {
+      "id": "berge-cycles-and-hypergraph-incidence-girth",
+      "title": "第二百零九章　Berge 圈与超图关联围长：把一条大边拆成中转点，再数四层邻居",
+      "file": "209_berge_cycles_and_hypergraph_incidence_girth.md"
+    },
+    {
+      "id": "ruzsa-szemeredi-six-three-and-triangle-removal",
+      "title": "第二百一十章　Ruzsa–Szemerédi 的（6,3）定理：每条边都属于一个三角形，却不能有二次多条边",
+      "file": "210_ruzsa_szemeredi_six_three_and_triangle_removal.md"
+    },
+    {
+      "id": "behrend-spheres-and-carry-free-digits",
+      "title": "第二百一十一章　Behrend 球层与无进位数字：怎样在长整数区间里摆进许多没有三项进展的点",
+      "file": "211_behrend_spheres_and_carry_free_digits.md"
+    },
+    {
+      "id": "six-three-near-quadratic-and-induced-matchings",
+      "title": "第二百一十二章　近二次的（6,3）构造与诱导匹配：把三层超边压成两层，再用第三层标记匹配",
+      "file": "212_six_three_near_quadratic_and_induced_matchings.md"
+    },
+    {
+      "id": "steiner-triples-and-affine-resolutions",
+      "title": "第二百一十三章　Steiner 三元系与仿射平行类：把每一对点正好分给一个三角形",
+      "file": "213_steiner_triples_and_affine_resolutions.md"
+    },
+    {
+      "id": "bose-skolem-and-steiner-triple-system-existence",
+      "title": "第二百一十四章　Bose 与 Skolem 构造：三层表只漏对角配对，怎样把它们刚好补完",
+      "file": "214_bose_skolem_and_steiner_triple_system_existence.md"
+    },
+    {
+      "id": "latin-rectangles-hall-completion",
+      "title": "第二百一十五章　拉丁矩形的 Hall 补全：已填满几行时，下一行能不能挑出各不相同的符号",
+      "file": "215_latin_rectangles_hall_completion.md"
+    },
+    {
+      "id": "orthogonal-latin-squares-and-affine-planes",
+      "title": "第二百一十六章　正交拉丁方与仿射平面：多张方阵叠在一起，两个观察方向能不能找回同一个格子",
+      "file": "216_orthogonal_latin_squares_and_affine_planes.md"
+    },
+    {
+      "id": "graph-crossing-lemma-and-vertex-sampling",
+      "title": "第二百一十七章　图的交叉数引理：随机留下少量顶点，平面图的线性上界为何变成三次下界",
+      "file": "217_graph_crossing_lemma_and_vertex_sampling.md"
+    },
+    {
+      "id": "szemeredi-trotter-point-line-incidence-bounds",
+      "title": "第二百一十八章　Szemerédi–Trotter 点线关联：很多条线经过很多个点，为什么不是任意的二次增长",
+      "file": "218_szemeredi_trotter_point_line_incidence_bounds.md"
+    },
+    {
+      "id": "elekes-real-sum-product-via-incidence",
+      "title": "第二百一十九章　Elekes 的实数和积界：让加法与乘法共用一张点线关联图",
+      "file": "219_elekes_real_sum_product_via_incidence.md"
+    },
+    {
+      "id": "solymosi-sum-product-and-ordered-slopes",
+      "title": "第二百二十章　Solymosi 的和积能量证明：按斜率排队，相邻两束向量的和不相互挤占",
+      "file": "220_solymosi_sum_product_and_ordered_slopes.md"
+    },
+    {
+      "id": "random-graph-isolates-and-poisson-limit",
+      "title": "第二百二十一章　随机图的孤立点与 Poisson 极限：边概率在对数窗口里改变时，还会漏下多少个点",
+      "file": "221_random_graph_isolates_and_poisson_limit.md"
+    },
+    {
+      "id": "random-graph-connectivity-window",
+      "title": "第二百二十二章　随机图的连通临界窗：消除孤立点之后，为什么其余小分量也几乎不会存在",
+      "file": "222_random_graph_connectivity_window.md"
+    },
+    {
+      "id": "random-graph-subgraph-density-thresholds",
+      "title": "第二百二十三章　随机图的子图出现阈值：为什么要用最密部分决定一张固定图何时首先出现",
+      "file": "223_random_graph_subgraph_density_thresholds.md"
+    },
+    {
+      "id": "strictly-balanced-subgraphs-poisson-limit",
+      "title": "第二百二十四章　严格平衡图的 Poisson 极限：不同副本若搭在一起，为什么它们的出现会特别罕见",
+      "file": "224_strictly_balanced_subgraphs_poisson_limit.md"
+    },
+    {
+      "id": "random-graph-branching-exploration-and-extinction",
+      "title": "第二百二十五章　随机图的局部分枝探索：从一个顶点出发，什么时候还有无穷延续的可能",
+      "file": "225_random_graph_branching_exploration_and_extinction.md"
+    },
+    {
+      "id": "random-graph-giant-component-and-sprinkling",
+      "title": "第二百二十六章　随机图的巨型分量：有限探索的存活概率，怎样变成唯一大分量的顶点比例",
+      "file": "226_random_graph_giant_component_and_sprinkling.md"
+    },
+    {
+      "id": "graph-minors-branch-sets-and-treewidth",
+      "title": "第二百二十七章　图小子、分支集与树宽：把一整块连通区域缩成一点，什么性质只会减弱",
+      "file": "227_graph_minors_branch_sets_and_treewidth.md"
+    },
+    {
+      "id": "k4-minor-free-graphs-and-width-two",
+      "title": "第二百二十八章　排除 K4 小子恰好等价于树宽至多二：三点连通的核心怎样迫使四点团出现",
+      "file": "228_k4_minor_free_graphs_and_width_two.md"
+    },
+    {
+      "id": "higman-words-and-well-quasi-orders",
+      "title": "第二百二十九章　Higman 引理与良拟序：可以删字的有限词，为何无法排出一列永远彼此躲开的词",
+      "file": "229_higman_words_and_well_quasi_orders.md"
+    },
+    {
+      "id": "kruskal-rooted-tree-embedding",
+      "title": "第二百三十章　Kruskal 树嵌入定理：把子树当作字母，怎样排除无限的坏树序列",
+      "file": "230_kruskal_rooted_tree_embedding.md"
+    },
+    {
+      "id": "sprague-grundy-and-nim-sums",
+      "title": "第二百三十一章　Sprague–Grundy 定理：许多无偏小博弈相加，为什么只需按位异或",
+      "file": "231_sprague_grundy_and_nim_sums.md"
+    },
+    {
+      "id": "undirected-vertex-geography-and-matchings",
+      "title": "第二百三十二章　无向顶点旅行博弈与最大匹配：什么时候第一个点要沿着配对走",
+      "file": "232_undirected_vertex_geography_and_matchings.md"
+    },
+    {
+      "id": "subtraction-games-grundy-periodicity",
+      "title": "第二百三十三章　有限减法博弈的 Grundy 周期：棋子数可以无界，为什么状态表却足够有限",
+      "file": "233_subtraction_games_grundy_periodicity.md"
+    },
+    {
+      "id": "chomp-poset-games-and-strategy-stealing",
+      "title": "第二百三十四章　Chomp 偏序博弈的策略偷取：能证明先手一定有好走法，却未必找到它",
+      "file": "234_chomp_poset_games_and_strategy_stealing.md"
+    },
+    {
+      "id": "cycle-lemma-and-ballot-counting",
+      "title": "第二百三十五章　循环引理与选票计数：沿圆周选起点，恰有多少种走法始终在零之上",
+      "file": "235_cycle_lemma_and_ballot_counting.md"
+    },
+    {
+      "id": "lukasiewicz-words-and-plane-forest-enumeration",
+      "title": "第二百三十六章　Łukasiewicz 词与平面森林的度数计数：先开几个根的位置，再按节点的孩子数逐个填满",
+      "file": "236_lukasiewicz_words_and_plane_forest_enumeration.md"
+    },
+    {
+      "id": "integer-partitions-glaisher-and-durfee",
+      "title": "第二百三十七章　整数分拆、Glaisher 双射与 Durfee 方形：同一个和的不同写法，怎样变成一张格子图",
+      "file": "237_integer_partitions_glaisher_and_durfee.md"
+    },
+    {
+      "id": "euler-pentagonal-recurrence-and-franklin-involution",
+      "title": "第二百三十八章　Euler 五边形数定理与 Franklin 对合：大部分分拆两两抵消，只留下两种连续阶梯",
+      "file": "238_euler_pentagonal_recurrence_and_franklin_involution.md"
+    },
+    {
+      "id": "q-binomial-theorem-and-partition-rectangles",
+      "title": "第二百三十九章　q-二项式的矩形分拆解释：从有限子集保留位置权重，再过渡到无限乘积",
+      "file": "239_q_binomial_theorem_and_partition_rectangles.md"
+    },
+    {
+      "id": "jacobi-triple-product-and-durfee-rectangles",
+      "title": "第二百四十章　Jacobi 三重积与 Durfee 矩形：把两个互异编号选择的差固定下来，剩余自由度竟是一个分拆",
+      "file": "240_jacobi_triple_product_and_durfee_rectangles.md"
+    },
+    {
+      "id": "partition-growth-and-generating-function-bounds",
+      "title": "第二百四十一章　整数分拆的增长尺度：不数出每个分拆，也能夹住指数的平方根",
+      "file": "241_partition_growth_and_generating_function_bounds.md"
+    },
+    {
+      "id": "partition-logarithmic-asymptotics-and-geometric-measure",
+      "title": "第二百四十二章　分拆数的精确对数渐近：给每个部分大小独立投一次几何分布，再用集中性找回单个系数",
+      "file": "242_partition_logarithmic_asymptotics_and_geometric_measure.md"
+    },
+    {
+      "id": "numerical-semigroups-apery-sets-and-frobenius",
+      "title": "第二百四十三章　数值半群与 Apéry 集：为什么由几个固定正整数相加，终于可以得到每一个充分大的整数？",
+      "file": "243_numerical_semigroups_apery_sets_and_frobenius.md"
+    },
+    {
+      "id": "restricted-partitions-exact-quasipolynomials",
+      "title": "第二百四十四章　受限分拆与精确拟多项式：按有限剩余类拆开生成函数，直接看见每一类整数上的多项式",
+      "file": "244_restricted_partitions_exact_quasipolynomials.md"
+    },
+    {
+      "id": "boxed-plane-partitions-and-macmahon-product",
+      "title": "第二百四十五章　盒中平面分拆与 MacMahon 乘积：把一堆单位立方体变成一张矩形半标准表",
+      "file": "245_boxed_plane_partitions_and_macmahon_product.md"
+    },
+    {
+      "id": "plane-partition-limits-and-volume-moments",
+      "title": "第二百四十六章　平面分拆的无界乘积与体积矩：固定系数取盒子的极限，再用乘积读出均值方差",
+      "file": "246_plane_partition_limits_and_volume_moments.md"
+    },
+    {
+      "id": "planar-dimer-face-signs-and-determinants",
+      "title": "第二百四十七章　平面二分图的二聚体计数：怎样给边分配正负号，使行列式中的匹配不再互相抵消？",
+      "file": "247_planar_dimer_face_signs_and_determinants.md"
+    },
+    {
+      "id": "rectangular-domino-tilings-and-grid-spectra",
+      "title": "第二百四十八章　矩形多米诺铺法的谱乘积：把平面匹配行列式放回整张网格，二维计数就被一维正弦特征向量分开",
+      "file": "248_rectangular_domino_tilings_and_grid_spectra.md"
+    },
+    {
+      "id": "stable-marriage-deferred-acceptance-and-optimality",
+      "title": "第二百四十九章　稳定匹配与延迟接受算法：不仅要将两组人配对，还要没有一对愿意同时更改自己的搭档",
+      "file": "249_stable_marriage_deferred_acceptance_and_optimality.md"
+    },
+    {
+      "id": "stable-matching-lattice-and-alternating-cycles",
+      "title": "第二百五十章　稳定匹配的分配格：两种稳定配对逐人挑选更好的搭档，为什么竟然仍然是一种稳定配对？",
+      "file": "250_stable_matching_lattice_and_alternating_cycles.md"
+    },
+    {
+      "id": "incomplete-stable-matching-and-unmatched-invariance",
+      "title": "第二百五十一章　不完整偏好下的稳定匹配：为什么换一个稳定结果，仍然是同一批人没有搭档？",
+      "file": "251_incomplete_stable_matching_and_unmatched_invariance.md"
+    },
+    {
+      "id": "hospital-resident-matching-and-rural-hospitals",
+      "title": "第二百五十二章　多对一稳定分配与乡村医院定理：有容量的接收方为何仍有固定的录用人数？",
+      "file": "252_hospital_resident_matching_and_rural_hospitals.md"
+    },
+    {
+      "id": "hamming-association-scheme-and-krawtchouk-spectrum",
+      "title": "第二百五十三章　二元 Hamming 距离的联合谱：把所有固定距离邻接矩阵同时对角化",
+      "file": "253_hamming_association_scheme_and_krawtchouk_spectrum.md"
+    },
+    {
+      "id": "delsarte-distance-distributions-and-linear-programming-bounds",
+      "title": "第二百五十四章　Delsarte 距离分布与线性规划界：用二元字符的平方和，限制任意非线性编码的大小",
+      "file": "254_delsarte_distance_distributions_and_linear_programming_bounds.md"
+    },
+    {
+      "id": "binary-orthogonal-arrays-and-dual-distance",
+      "title": "第二百五十五章　二元正交阵列与对偶距离：怎样让任意几列的组合都恰好均匀出现？",
+      "file": "255_binary_orthogonal_arrays_and_dual_distance.md"
+    },
+    {
+      "id": "rao-bounds-simplex-arrays-and-hamming-perfect-codes",
+      "title": "第二百五十六章　Rao 维数界、单纯形正交阵列与 Hamming 完美码：有限行空间中的正交性如何限制设计规模？",
+      "file": "256_rao_bounds_simplex_arrays_and_hamming_perfect_codes.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

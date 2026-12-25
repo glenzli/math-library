@@ -32,6 +32,12 @@
 23. [两种对比都要准，怎样分给最吃亏的一个](23_minimax_multi_contrast_allocation_and_dual_weights.md)
 24. [加权 A 最优设计与逆信息矩阵的迹证书](24_weighted_a_optimality_and_trace_inverse_certificate.md)
 25. [E 最优设计的最小特征值、谱证书与二次回归](25_e_optimality_spectral_certificate_and_quadratic_design.md)
+26. [同一个单位做两次实验，怎样消掉共同的时段漂移](26_two_period_crossover_randomization_and_drift.md)
+27. [先做的处理留下痕迹时，怎样把残留与当期效应分开](27_crossover_carryover_and_four_history_identification.md)
+28. [每对只抽一次，怎样估配对试验的抽签方差](28_paired_design_variance_and_effect_heterogeneity.md)
+29. [借别的配对调整基线，为什么不偏却可能更吵](29_leave_pair_out_adjustment_and_covariance.md)
+30. [第三十章　区组装不下所有处理，怎样知道两个处理还能比较](30_incomplete_block_information_and_effective_resistance.md)
+31. [第三十一章　哪种不完全区组最公平：成对平衡与加一组时的取舍](31_balanced_incomplete_blocks_and_pair_update_optimality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -54,3 +60,9 @@
 第二十章用 Elfving 正负凸包证明单对比最优设计，纳入秩不足但对比仍可估与已知成本差异。第二十一章用切比雪夫交替证书给任意次数多项式的外推位置、最高次系数份额与实际整数配额损失。
 
 第二十四章从逆信息加权迹的严格凸性证明A最优点敏感性等价证书，并显式求二次回归的加权平方根份额。第二十五章由最小谱的凸对偶及分离定理证明E最优全域证书、二次回归唯一三点配置与参数尺度边界。
+
+第二十六章比较两时段交叉实验的独立抽签、平衡抽签与漂移方差；第二十七章用四种处理历史识别当期和残留效应，给出有限总体的精确对比方差。
+
+第二十八章精确分解配对方差估计中的对效应异质性，说明预先分组何时有益。第二十九章给出留对基线调整的有限样本无偏性和交叉协方差，并用两对的穷举区分调整改善与误差相关。
+
+第三十章将不完全区组的投影信息写成共现图及有效电阻；第三十一章从固定迹证明成对平衡的最优性，并比较单次增补时行列式与指定对比的收益。

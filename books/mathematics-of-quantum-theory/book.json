@@ -119,6 +119,76 @@
       "title": "第二十一章　若另一个量子系统保存了关联，测量不确定性还剩下多少"
     },
     {
+      "id": "partial-transpose-and-pure-state-negativity",
+      "file": "22_partial_transpose_and_pure_state_negativity.md",
+      "title": "第二十二章　只在一个因子上转置，能看出哪些纠缠"
+    },
+    {
+      "id": "bell-diagonal-separability-and-pauli-octahedron",
+      "file": "23_bell_diagonal_separability_and_pauli_octahedron.md",
+      "title": "第二十三章　三组配对相关值，怎样围出一只可分态的八面体"
+    },
+    {
+      "id": "chsh-local-bound-and-tsirelson-operator-square",
+      "file": "24_chsh_local_bound_and_tsirelson_operator_square.md",
+      "title": "第二十四章　四个相关值合起来，怎会越过经典的二却过不了两倍根号二"
+    },
+    {
+      "id": "two-qubit-chsh-correlation-singular-values-and-noise-threshold",
+      "file": "25_two_qubit_chsh_correlation_singular_values_and_noise_threshold.md",
+      "title": "第二十五章　拿到一个两比特态，哪四个测量方向最能拉开经典界"
+    },
+    {
+      "id": "quantum-noise-syndrome-and-exact-correction",
+      "file": "26_quantum_error_correction_knill_laflamme_and_syndromes.md",
+      "title": "第二十六章　量子态不能先读一遍再修，怎样只知道错在哪里"
+    },
+    {
+      "id": "known-erasure-and-quantum-singleton-bound",
+      "file": "27_known_erasure_reference_decoupling_and_quantum_singleton_bound.md",
+      "title": "第二十七章　一个部件整个丢了，剩下的部件还存着完整的量子态吗"
+    },
+    {
+      "id": "amplitude-damping-degradability",
+      "file": "28_qubit_amplitude_damping_and_degradability.md",
+      "title": "第二十八章　一个量子比特弛豫后，系统和环境究竟谁保留了更多信息"
+    },
+    {
+      "id": "coherent-information-amplitude-damping-capacity",
+      "file": "29_amplitude_damping_coherent_information_and_capacity_threshold.md",
+      "title": "第二十九章　为什么衰减刚过一半，重复很多次也无法传送任意量子态"
+    },
+    {
+      "id": "discrete-state-chain-resolvent-and-bound-threshold",
+      "file": "30_discrete_state_chain_resolvent_and_bound_threshold.md",
+      "title": "第三十章　离散能级连上长链之后，为什么有时仍然留得住一点激发"
+    },
+    {
+      "id": "unitary-survival-band-edge-and-threshold-decay",
+      "file": "31_unitary_survival_band_edge_and_threshold_decay.md",
+      "title": "第三十一章　刚开始不按指数下降，很久之后为什么仍然不按指数下降"
+    },
+    {
+      "id": "one-dimensional-dirac-mass-wall-chiral-zero-mode-and-index",
+      "file": "32_one_dimensional_dirac_mass_wall_chiral_zero_mode_and_index.md",
+      "title": "第三十二章　一维 Dirac 界面为什么会留住一个零能态"
+    },
+    {
+      "id": "dirac-tanh-wall-partner-potentials-and-bound-spectrum",
+      "file": "33_dirac_tanh_wall_partner_potentials_and_bound_spectrum.md",
+      "title": "第三十三章　质量墙变宽时，零模之外还会出现多少对束缚态"
+    },
+    {
+      "id": "harmonic-oscillator-hermite-basis-and-self-adjoint-spectrum",
+      "file": "34_harmonic_oscillator_hermite_basis_and_self_adjoint_spectrum.md",
+      "title": "第三十四章　一维量子谐振子为什么有一列完整的离散能级"
+    },
+    {
+      "id": "coherent-gaussian-states-and-covariance-rotation",
+      "file": "35_coherent_gaussian_states_and_covariance_rotation.md",
+      "title": "第三十五章　量子振子的波包可以转一圈回来，为什么宽度不总是圆形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

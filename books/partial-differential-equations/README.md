@@ -73,6 +73,8 @@
 
 58. [上下解怎样围出半线性椭圆方程的极小解](58_semilinear_subsupersolutions_and_monotone_iteration.md)
 59. [一维 Bratu 方程的精确折叠与线性化符号](59_bratu_exact_fold_and_principal_linearization.md)
+60. [同一个参数有多个正解时，最小解支为何首先能验证稳定](60_exponential_dirichlet_minimal_branch_and_stability.md)
+61. [单位球里的极限解为什么能在一点发散](61_singular_exponential_solution_hardy_dimension_and_extremality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -135,3 +137,5 @@
 第五十七章严格计算热流熵与 Fisher 耗散，导出熵功率凹性、等号高斯及初始方差控制。
 
 第五十八章以弱比较和移位保序证明标量半线性椭圆上下解的极端强收敛；第五十九章求一维 Bratu 方程全部解、精确折叠及线性化主特征值的换号。
+
+第六十章验证指数 Dirichlet 最小支的严格谱稳定和有界端点；第六十一章用 Hardy 临界与有序比较，证明高维单位球中该支可以趋于一个明确的奇异解。

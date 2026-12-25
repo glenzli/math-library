@@ -29,6 +29,10 @@
 21. [彩色伪影来自哪里：频带重叠与噪声可以分开算](21_bayer_color_aliasing_noise_and_residual_diagnostics.md)
 22. [像素重叠积分、守恒重采样与复合损失](22_pixel_overlap_conservative_remapping_and_composition_loss.md)
 23. [像素内部的分片线性重建与精确再积分](23_piecewise_linear_pixel_reconstruction_and_exact_remapping.md)
+24. [旋转照片时，斜着切过的像素怎样守住通量](24_polygon_overlap_moments_and_conservative_affine_pixels.md)
+25. [分几次推同样远，为什么图像反而更糊](25_fractional_pixel_translation_and_accumulated_blur.md)
+26. [第二十六章　两个亮点挤成一团，光里还留着多少间距的信息](26_gaussian_two_point_sources_and_spatial_mode_information.md)
+27. [第二十七章　模态中心偏了一点，系统会不会把偏心误以为两个光点](27_mode_misalignment_crossover_and_two_reference_identifiability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +47,7 @@
 第十八章把直边扩展的导数接到方向传递函数，区分光学和像素积分；第十九章说明斜边子像素采样、差分频率修正、混叠与差分噪声。
 
 第二十章用周期滤阵的调制分离强度与色差；第二十一章逐项核对超带宽细纹被误认作颜色的过程，并比较同量副本的噪声。
+
+第二十四章通过多边形面积和一阶矩做二维守恒重采样；第二十五章将反复亚像素平移和一次平移的额外模糊分开。
+
+第二十六章推导高斯双点源直接成像与空间模态计数的 Fisher 信息差异；第二十七章对比单基准的精确歧义、双基准辨识和小偏移下的条件／联合信息。

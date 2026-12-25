@@ -31,6 +31,10 @@
 21. [随机簇的生成树极限与有效电阻](21_random_cluster_spanning_tree_limit_and_effective_resistance.md)
 22. [随机簇怎样退化为无根森林：双参数的不同尺度](22_random_cluster_scaling_and_unrooted_spanning_forests.md)
 23. [每片树指定一个根以后，Laplacian 行列式还能数什么](23_rooted_forest_determinant_and_joint_inclusion_law.md)
+24. [临界树走到第几层，以及一条关键边值多少概率](24_critical_tree_height_and_pivotal_response.md)
+25. [重抽极少的边，临界树的那条长路还在吗](25_critical_tree_noise_overlap_and_refresh_scale.md)
+26. [第二十六章　三角形可以换成一颗星吗：先对齐三个边界点的连通律](26_bond_star_triangle_partition_law_and_monotone_coupling.md)
+27. [第二十七章　边并不独立时，换一块图还要保留连通分量权重](27_random_cluster_star_triangle_boundary_weights_and_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +53,7 @@
 第十四章证明递增事件的 BK 不交见证界，拆分关键边并用有限盒判据证明临界易感性发散及逆线性下界；第十五章由无根三度树图控制簇体积的所有矩，并导出亚临界体积指数尾。
 
 第二十章按开闭边分组建立随机簇删除收缩及 Tutte 配分坐标；第二十一章用双参数最低幂选择生成树，从加权矩阵树公式得到有效电阻边际及两边非正协方差。
+
+第二十四章由独立分支和关键边公式给临界树的高度衰减常数与参数导数极限；第二十五章建立两次重抽观测的精确联合递推，分出 $n$ 乘重抽比例很小与很大的两个极端。
+
+第二十六章匹配三端点的星—三角 Bernoulli 划分并构造近似耦合；第二十七章保留内部组件的随机簇权重，证明一般参数下的局部等价与误差界。

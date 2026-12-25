@@ -139,6 +139,46 @@
       "title": "第二十五章　平衡构象时间平均的长窗大偏差"
     },
     {
+      "id": "hookean-empirical-covariance-matrix-large-deviations",
+      "file": "26_hookean_empirical_covariance_matrix_large_deviations.md",
+      "title": "第二十六章　整张构象张量偏离平衡，怎样计算概率代价"
+    },
+    {
+      "id": "hookean-driven-ou-and-boundary-marginals",
+      "file": "27_hookean_driven_ou_and_boundary_marginals.md",
+      "title": "第二十七章　被倾斜挑中的构象路径，窗内与窗端为什么不同"
+    },
+    {
+      "id": "maxwell-wave-energy-cone-and-diffusive-scaling",
+      "file": "28_maxwell_wave_energy_cone_and_diffusive_scaling.md",
+      "title": "第二十八章　Maxwell 材料既能传波也能像扩散，区别到底在哪个尺度"
+    },
+    {
+      "id": "standard-linear-solid-low-high-frequency-wave-modes",
+      "file": "29_standard_linear_solid_low_high_frequency_wave_modes.md",
+      "title": "第二十九章　同一块黏弹材料里，为什么慢波和快波看见不同的弹簧"
+    },
+    {
+      "id": "positive-relaxation-spectrum-and-wavefront-speed",
+      "file": "30_positive_relaxation_spectrum_and_wavefront_speed.md",
+      "title": "第三十章　一个材料有无数个松弛时钟，最快的信号由谁决定"
+    },
+    {
+      "id": "square-root-wave-number-and-smooth-front",
+      "file": "31_square_root_wave_number_and_smooth_front.md",
+      "title": "第三十一章　信号已经到了，为什么曲线还能平滑得像什么都没发生"
+    },
+    {
+      "id": "fractional-creep-pulses-and-moment-cancellation",
+      "file": "32_fractional_creep_pulses_and_moment_cancellation.md",
+      "title": "第三十二章　卸掉所有外力之后，分数阶材料为什么还能慢慢恢复"
+    },
+    {
+      "id": "positive-retardation-spectra-recovery-and-work",
+      "file": "33_positive_retardation_spectra_recovery_and_work.md",
+      "title": "第三十三章　恢复很慢和永久拉长，到底是不是一回事"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

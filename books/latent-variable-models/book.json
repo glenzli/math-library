@@ -149,6 +149,16 @@
       "title": "第二十七章　两次试验的二项混合似然与单原子边界"
     },
     {
+      "id": "one-factor-covariance-tetrads-and-identification",
+      "file": "28_one_factor_covariance_tetrads_and_identification.md",
+      "title": "第二十八章　几个读数一起起伏，何时能认出同一个潜在因子"
+    },
+    {
+      "id": "disjoint-blocks-factor-covariance-and-stability",
+      "file": "29_disjoint_blocks_factor_covariance_and_stability.md",
+      "title": "第二十九章　多个潜在因子时，怎样靠不重叠的通道找回共享方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

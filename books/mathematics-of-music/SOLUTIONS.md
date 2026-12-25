@@ -1360,3 +1360,75 @@ $$
 于是后两类与第一类的协方差之和等于第一类方差的负值，但并未分别断言每一项协方差均非正。
 
 </div>
+
+## 第三十一章
+
+[回到本章习题](31_pitch_class_triple_correlations_and_bispectrum.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+先把 $C_f$ 做二维 Fourier 变换，得到 $B_f$。已知 $f$ 非负且不全零，$F(0)=B_f(0,0)^{1/3}$ 是唯一的正立方根。对每个 $k$ 都有 $B_f(k,0)=F(0)|F(k)|^2$，除以这个正数就得到所需的模平方（再做一维逆变换便给两点自相关）。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+两集合中，从 $x$ 到 $x+1$ 都只有起点 $x=0$ 符合。$A$ 包含所需的第三点 $0+6=6$，$B$ 则不含 $6$。所以 $C_A(1,6)=1$、$C_B(1,6)=0$。这里不是比较无向六格音程出现几次，而是要求它与一格音程具有同一起点。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$A$ 中 $(0,1,3)$ 正好给一项，没有其他起点，故 $C_A(1,3)=1$。$-A=\{0,9,11\}$；$x\to x+1$ 的唯一起点是 $11$，但 $11+3=2\bmod12$ 不在集合中，因此 $C_{-A}(1,3)=0$。移调保留两个有向偏移，反行却同时翻转这两个偏移，没有保证这两类操作保持同一组有向三点统计。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+补集函数 $g=1-f$ 的零频为 $m-F(0)=m/2=F(0)$；在非零频 $G(k)=-F(k)$。所以模平方相同，由第九章两点统计的 Fourier 公式可知自相关相同。在双谱的 $(1,1)$，三个频率 $1,1,2$ 都非零（因为 $m\ge4$），所以
+$$
+             B_g(1,1)=-F(1)^2\,\overline{F(2)}=-B_f(1,1).
+$$
+题设保证这不是零，故对应的三点表不同。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+把余弦写为两个复指数，得 $F_\theta(0)=m$，$F_\theta(1)=(m\lambda/2)e^{i\theta}$、$F_\theta(-1)=(m\lambda/2)e^{-i\theta}$，其他频点为零。支持中能进入非零双谱的三频组，只有三个零或 $0,1,-1$ 的排列，故相位抵消，双谱和三点统计都与 $\theta$ 无关。整格移调只会令 $F_\theta(1)$ 乘一个 $m$ 次单位根；$e^{i\pi/m}$ 的 $m$ 次方是 $-1$，不可能由这样的移调得到。
+
+</div>
+
+## 第三十二章
+
+[回到本章习题](32_pitch_class_bispectral_phase_error_and_cycle_closure.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+两套递推都从 $1$ 开始，每往前一步，使用 $\zeta z$ 的输出额外乘一个 $\zeta$，因此第 $k$ 项额外乘 $\zeta^k$。第 $m$ 项为 $z^m\overline{\prod_k b_k}=1$，另一套多乘 $\zeta^m=1$ 仍为 $1$。因 $\zeta=\omega^{-h}$ 对某个整数格 $h$，第 $k$ 项所多的因子对应整格移调。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$\overline\delta=d$ 且前 $k$ 项误差之和是 $kd$，故 $E_k=0$ 对每一格都成立。选闭合根时，初始乘子多了 $e^{id}$，在每次递推中正好抵消切片共轭项多出来的 $e^{-id}$。若不考虑这个闭合重校准，逐步相加就会错误地得到和步数成比例的界。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+整圈误差之和为零，故 $\overline\delta=0$。前三项和为 $-3\delta$，所以 $E_3=3\delta$；全圈相消给 $E_6=0$。在 $k=3$，上界是 $2\cdot3\cdot3\,\delta/6=3\delta$，恰好达到，且按题设没有超过主值角区间。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+十二格上 $2k(12-k)/12\le6$，所以 (32.5) 每项至多 $1/20+4\cdot6/100=29/100$，其平均也至多 $29/100<1/2$。按阈值 $1/2$ 逐格取整可得到某一个准确的移调代表。这个结论没有挑选指定的绝对音级原点。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+取 $B=\rho$、$\widetilde B=-\rho$，其中 $\rho>0$ 可任意小。复数绝对差 $2\rho$ 趋零，但归一化后是 $1$ 和 $-1$，弦长 $2$，夹角为 $\pi$。若 $|B|\ge\mu$、$|\widetilde B-B|\le\varepsilon<\mu/2$，则观测不为零；按 (32.4)，弦长至多 $2\varepsilon/\mu$，用 $|\theta|\le(\pi/2)|e^{i\theta}-1|$，角误差至多 $\pi\varepsilon/\mu<\pi/2$。
+
+</div>

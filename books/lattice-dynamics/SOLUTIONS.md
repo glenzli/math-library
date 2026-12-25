@@ -1218,3 +1218,350 @@ $$
 而 $L_i$ 为非零实多项式，上一章证明的矩内积正定性使该积分严格正。因此所有权重 $w_i>0$，没有额外的正权假设也能推出。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_pinned_harmonic_chain_thermal_correlations.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$\Delta=\sqrt5$，$r=(3-\sqrt5)/2$。所以 $C(0)=1/\sqrt5$，$C(1)=(3-\sqrt5)/(2\sqrt5)$，相邻位移差方差为 $2[C(0)-C(1)]=1-1/\sqrt5$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+从 (24.3) 减去 $(\tau/\Delta)r^j$ 得
+$$
+  \frac{\tau}{\Delta}\frac{r^{N-j}+r^{N+j}}{1-r^N}.
+$$
+它为正。$0\le j\le M$ 时，两项都至多 $r^{N-M}$，所以统一上界为 $2\tau r^{N-M}/(\Delta(1-r^N))$。固定 $M$ 和模型参数时这按 $N$ 指数衰减。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+常向量满足 $K_N\mathbf1=\nu\mathbf1$，所以平均位移的方差为 $\tau\mathbf1^{\mathsf T}K_N^{-1}\mathbf1/N^2=\tau/(N\nu)$。另一方面，
+$$
+  \sum_{j\in\mathbb Z}C(j)
+   =\frac{\tau}{\Delta}\frac{1+r}{1-r}
+   =\frac{\tau r}{\kappa(1-r)^2}
+   =\frac{\tau}{\nu},
+$$
+其中最后一步是 $\nu=\kappa(r+r^{-1}-2)$。无限链的协方差总和等于有限环的平均位移方差乘 $N$；也可从 (24.3) 的周期求和直接看出这个关系。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$\theta=-\log r=2\operatorname{arsinh}\sqrt{\nu/(4\kappa)}\sim\sqrt{\nu/\kappa}$，所以 $r^m=e^{-m\theta}\to e^{-b}$。同时 $2\sqrt{\kappa\nu}/\Delta=2\sqrt{\kappa/(\nu+4\kappa)}\to1$。将两式代入 (24.4) 的第一式得到极限 $1-e^{-b}$。固定 $m$ 的线性方差不能直接用于这段与相关长度同阶的距离。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+平移不变性给 $\operatorname{Cov}(g_0,g_m)=2C(m)-C(m-1)-C(m+1)$，其中 $C$ 为偶函数。$m=0$ 时就是单键方差 $\tau(2r/(1+r))/\kappa\to\tau/\kappa$。$m\ge1$ 时，
+$$
+  2C(m)-C(m-1)-C(m+1)
+   =-\frac{\tau}{\Delta}r^{m-1}(1-r)^2
+   =-\frac{\tau}{\kappa}\frac{r^m(1-r)}{1+r}\longrightarrow0 .
+$$
+因此任意固定有限组梯度的高斯协方差趋于 $(\tau/\kappa)I$，即局部伸长有有限涨落，且极限是独立的；发散的是未去掉共同平移的位移。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_unpinned_chain_gradients_and_brownian_bridges.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+式 (25.1) 给 $\operatorname{Cov}(q_1,q_3)=\alpha(1-3/4)=\alpha/4$，$\operatorname{Var}(q_2)=\alpha(2-4/4)=\alpha$。两点相差两格，故差的方差为 $\alpha(2-2^2/4)=\alpha$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+各对 $i\in I,j\in J$ 都是不同键，每对协方差为 $-\alpha/N$，所以合计 $-\alpha uv/N$。负相关来自所有键合起来总伸长为零，并不是沿链从一组传到另一组的额外相互作用，故只依赖组大小。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$q_1,\ldots,q_N$ 与 $g_1,\ldots,g_N$ 由三角线性双射联系，不再有总和限制。Gibbs 密度在 $g$ 中是独立的 $N(0,\alpha)$ 乘积；部分和的协方差为 $\alpha\min(k,\ell)$。除以 $\alpha N$ 后得到标准布朗运动的格点协方差，故可同一条布朗运动进行格点耦合，连续性给出一致逼近。极限是标准布朗运动，而非布朗桥。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+写 $q_k=k a_N/N+\widetilde q_k$，其中 $\widetilde q_0=\widetilde q_N=0$。能量二次式的交叉项是 $2(a_N/N)(\widetilde q_N-\widetilde q_0)=0$，常数项不影响归一化。所以均值为 $k a_N/N$，协方差仍为 (25.1)。归一化后，线性均值部分一致趋于 $at$，余下部分依分布趋于 $B^0(t)$；极限是 $B^0(t)+at$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+周期条件仍给 $\sum_i g_i=0$。对任何这样的 $g$，取部分和 $s_0=0,s_k=\sum_{i=1}^k g_i$，再令 $q_k=s_k-\overline s$，其中 $\overline s=N^{-1}\sum_{i=0}^{N-1}s_i$，是唯一的零平均位移代表。两超平面之间的线性双射具有常数体积因子，所以 $g$ 仍服从命题 25.1 的投影高斯。归一化后的 $s$ 的插值可取为布朗桥的插值；由于 $s_N=s_0$，网格平均恰是该插值在 $[0,1]$ 上的积分（逐段积分取两端平均）。插值几乎处处一致收敛，积分也收敛。因此零平均周期插值的极限是
+$$
+        B^0(t)-\int_0^1 B^0(x)\,dx.
+$$
+它的左右端值相同，但这个共同端值通常并非零。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 若 $\lambda=i\omega$、$\omega\ne0$，指数模能量不变，因此耗散式要求 $p^*\Gamma p=0$，特别是 $p_1=0$。由 $p=i\omega q$ 得 $q_1=0$。动量方程第一行给 $(Kq)_1=0$，即 $-\kappa_1q_2=0$；再用第二行和之后各行，推出所有位移和动量为零，与非零本征模矛盾。若所有固定势刚度取零，常向量 $q=(1,\dots,1)$ 满足 $Kq=0$，与 $p=0$ 一起就是平移零模。命题中排除 $\lambda=0$ 的 $K$ 正定一步此时不能用。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 记 $C_T=T\operatorname{diag}(K^{-1},I)$。逐块算得
+$$
+ A C_T=T\begin{pmatrix}0&I\\-I&-\Gamma\end{pmatrix},\qquad
+ C_T A^\top=T\begin{pmatrix}0&-I\\I&-\Gamma\end{pmatrix}.
+$$
+所以和仅余右下块 $-2T\Gamma$。必须加上噪声方差率的右下块 $2T\Gamma$ 才能使协方差导数为零。等价地，对 $\tfrac12p^2$ 的 Itô 二次变差贡献是方差率的一半，正好补偿温度 $T$ 时的平均摩擦功率。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 令 $d_j=q_{j+1}-q_j$。弹簧对左、右点做功分别为 $\kappa_j d_j p_j$ 与 $-\kappa_j d_j p_{j+1}$。每点还分到弹簧势能的一半，时间导数均为 $\tfrac12\kappa_j d_j(p_{j+1}-p_j)$。合并后左点的贡献是 $+\tfrac12\kappa_j d_j(p_j+p_{j+1})=-j_j$，右点是它的反号 $+j_j$。弹簧只把能量从一个局部账本移到另一个，双方的总和为零。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 两维浴温矩阵满足 $T_{\min}I\preceq D_T\preceq T_{\max}I$。乘上 $W,W^\top$ 后仍保留半正定顺序，故夹住整个噪声协方差率 $Q$；再做 $e^{As}(\cdot)e^{A^\top s}$ 合同与积分，得到
+$$
+ T_{\min}\operatorname{diag}(K^{-1},I)\preceq C
+ \preceq T_{\max}\operatorname{diag}(K^{-1},I).
+$$
+将不等式在动量第 $j$ 个基向量上求二次型，就得到 $\mathbb E p_j^2$ 的两端界。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 对 $E=\tfrac12 p^\top p+\tfrac12 q^\top Kq$，保守力的两项 $p^\top(-Kq)$ 与 $q^\top Kp$ 完全抵消。剩下
+$$
+ \begin{aligned}
+ dE={}&[\gamma_L(T_L-p_1^2)+\gamma_R(T_R-p_n^2)]\,dt\\
+   &+\sqrt{2\gamma_L T_L}\,p_1\,dB_L
+     +\sqrt{2\gamma_R T_R}\,p_n\,dB_R .
+ \end{aligned}
+$$
+稳态下左端平均能量导数为零，随机积分平均值为零，所以左右平均注入率之和为零。左端若向系统净注入 $J$，右端就净抽取同样的 $J$。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 定义 $I_L=\tfrac2\pi\int_0^\infty\omega^2\gamma_L|G_{11}|^2d\omega$、$I_R=\tfrac2\pi\int_0^\infty\omega^2\gamma_R|G_{1n}|^2d\omega$。独立噪声对动量方差的贡献先相加，故 $\mathbb E p_1^2=T_L I_L+T_R I_R$。等温一时得到 $I_L+I_R=1$；代入热浴净注入的计算，
+$$
+ J=\gamma_L[T_L-(T_L I_L+T_R I_R)]
+   =\gamma_L(T_L-T_R) I_R .
+$$
+这里是浴的补偿功率与实际方差相减才出现温差，而不是将两路随机响应直接相减。展开 $I_R$ 的前因子即得 (27.1)。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 写 $G^{-1}=M+i\omega\Gamma$、$(G^*)^{-1}=M-i\omega\Gamma$，其中 $M=K-\omega^2I$ 对称实。逆矩阵差为
+$$
+ G-G^*=G[(G^*)^{-1}-G^{-1}]G^*=-2i\omega G\Gamma G^* .
+$$
+左右乘 $W^\top,W$，并用 $\Gamma=WW^\top$，得 $H-H^*=-2i\omega HH^*$。展开 $S S^*=(I-2i\omega H)(I+2i\omega H^*)$ 后，线性差项和二次项相消，得单位矩阵。$S_{12}=-2i\omega\sqrt{\gamma_L\gamma_R}\,G_{1n}$，取其平方模就给 $\mathcal T$；幺正矩阵的每一行有单位平方范数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 利用实正交变换，两个噪声增量是
+$$
+ dZ_\pm=\sqrt{\gamma T_L}\,dB_L\ \pm\sqrt{\gamma T_R}\,dB_R .
+$$
+两个自变差率均为 $\gamma(T_L+T_R)=2\gamma\bar T$，交叉变差率为 $\gamma(T_L-T_R)=\gamma\Delta$。摩擦同为 $\gamma$，而每个模态的边际都只受到自变差率为 $2\gamma\bar T$ 的噪声。这正是温度 $\bar T$ 的单模热浴，代入单模平衡或直接求二阶矩，都得 $\mathbb E p_\pm^2=\bar T$。但当 $\Delta\ne0$，两模态不因边际相同而独立。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 当 $\gamma$ 很小，分母的主项是 $2\kappa^2$，故 $J\sim\gamma\Delta/2$；当 $\gamma$ 很大，分母主项为 $2a\gamma^2$，故 $J\sim \kappa^2\Delta/(2a\gamma)$（温差非零）。由 $\kappa^2+a\gamma^2\ge2\kappa\gamma\sqrt a$，
+$$
+ |J|\le\frac{\kappa|\Delta|}{4\sqrt a}.
+$$
+当且仅当 $a\gamma^2=\kappa^2$ 时满足算术几何平均等号；取 $\gamma>0$ 恰为 $\kappa/\sqrt a$。如果 $\Delta=0$，所有 $\gamma$ 都给零热流，不能宣称唯一最佳。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** $G_{1n}$ 等于 $G^{-1}$ 的第 $n,1$ 余子式除以行列式。删去第 $n$ 行、第 $1$ 列之后，剩下行 $1,\ldots,n-1$、列 $2,\ldots,n$；三对角性使它成为下三角矩阵，其对角为 $-\kappa_1,\ldots,-\kappa_{n-1}$。因此余子式是 $(-1)^{n+1}(-1)^{n-1}\prod_j\kappa_j=\prod_j\kappa_j$。每根弹簧均有 $\kappa_j>0$，实频率上的原矩阵也可逆，故 $G_{1n}\ne0$。正频率处 $\omega^2$ 与两浴摩擦系数都正，传输量严格为正。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1　解。** $2c|\sin(\theta/2)|\le\Omega$ 等价于 $|\theta|\le2\arcsin(\Omega/(2c))$，故
+$$
+ F_0(\Omega)=\frac2\pi\arcsin\frac{\Omega}{2c},\qquad
+ g_0(\Omega)=\frac1{\pi c}\left(1-\frac{\Omega^2}{4c^2}\right)^{-1/2}
+ =\frac1{\pi c}\left(1+\frac{\Omega^2}{8c^2}+O(\Omega^4)\right).
+$$
+它与一般公式中 $v_1=2$、$A_1=1/(\pi c)$ 和 $\sum_jc_j^{-2}/(8d)=1/(8c^2)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2　解。** 代入 $v_2=\pi$、$c_\Pi=c^2$、$\sum_jc_j^{-2}=2/c^2$ 得
+$$
+ F_0(\Omega)=\frac{\Omega^2}{4\pi c^2}
+       \left(1+\frac{\Omega^2}{16c^2}+O(\Omega^4)\right),\qquad
+ g_0(\Omega)=\frac{\Omega}{2\pi c^2}
+       \left(1+\frac{\Omega^2}{8c^2}+O(\Omega^4)\right).
+$$
+二维时首项是累积量的 $\Omega^2$，下一项是 $\Omega^4$，求导时系数分别乘二与四，因此下一项相对首项的权重变成两倍。等价地，球面和球体上坐标平方的平均不同。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3　解。** 两组都有 $c_\Pi=c^2$，故 $g_0$ 的领先系数相同。第一组 $\sum c_j^{-2}=2/c^2$，第二组则是 $1/(4c^2)+4/c^2=17/(4c^2)$，代 $B_2=\sum c_j^{-2}/16$ 得修正之比为 $17/8$。这里比较的是这模型保留的下一阶，并未完全辨识任意方向依赖的色散曲面。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4　解。** 用 $\sqrt{(\Delta+E)^2-\Delta^2}\sim\sqrt{2\Delta E}$，先得 $g_\Delta\sim A_d\Delta(2\Delta E)^{(d-2)/2}$。各维展开为
+$$
+ \begin{array}{c|c}
+ d & g_\Delta(\Delta+E)\text{ 的主项}\\ \hline
+ 1 & \sqrt{\Delta/2}\,E^{-1/2}/(\pi c_1)\\
+ 2 & \Delta/(2\pi c_1c_2)\\
+ 3 & \Delta\sqrt{2\Delta}\,E^{1/2}/(2\pi^2 c_\Pi)
+ \end{array}
+$$
+故分别发散、趋向有限正数、趋零。三者的累计体积仍都从带底连续上升。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5　解。** 单轴最低正的 $|\sin(\theta_j/2)|$ 为 $\sin(\pi/N)$，在相位 $\theta_j=\pm2\pi/N$ 取到。整格的平方频率是非负各轴贡献之和，因此最小正值只在一个最软轴上激发该相位、其他各轴都为零时取得。若有 $m$ 个轴满足 $c_j=\min_i c_i$，则最低正频率为 $2(\min_i c_i)\sin(\pi/N)$，重数为 $2m$（$N\ge3$ 保证两符号不同）。它随 $N$ 放大趋零；无限体积则有从任意小正频率起的连续累积量 $F_0(\Omega)\sim (A_d/d)\Omega^d$。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1　解。** $A_1=1/(\pi c)$、$B_1=1/(8c^2)$，配上 $\Gamma(3)=2$、$\Gamma(5)=24$，可把 (29.3) 改写为
+$$
+ \frac{C_0(T)}{k_B}=\frac{\pi}{3c}\,b^{-1}
+        +\frac{\pi^3}{30c^3}\,b^{-3}+O(b^{-5}).
+$$
+若直接用温度，$b^{-1}=k_B T/\hbar$，所以是线性项与三次修正。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2　解。** 单标量支有 $A_3=1/(2\pi^2c^3)$，$\Gamma(5)\zeta(4)=4\pi^4/15$，故主项是
+$$
+ \frac{2\pi^2}{15c^3}\,b^{-3}.
+$$
+三条完全相同的独立支给三倍，即 $2\pi^2b^{-3}/(5c^3)$。真实晶体的纵、横偏振来自弹性张量的不同本征值，可能有不同方向依赖的速度；独立分支相加不等同于假设它们同速。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3　解。** $d=2$ 时 $(2\pi\Delta)^{d/2}=2\pi\Delta$，所以
+$$
+ \frac{C_\Delta(T)}{k_B}
+ \sim \frac{\Delta^3}{2\pi c_1c_2}\,b\, e^{-b\Delta}.
+$$
+取负对数除以 $b$ 后，常系数贡献为 $O(b^{-1})$，而幂次贡献为 $O((\log b)/b)$，两者都消失，极限为 $\Delta$。不需要事先知道弹簧速度值才能从这个理想极限读出能隙（但这些速度影响有限温度下的前因子和误差）。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4　解。** 固定 $T>0$ 先令 $N\to\infty$ 时，按 (29.2) 对非零格点作 Riemann 和，少一个零频模的权重趋零。再令 $T\downarrow0$，比值趋于 $A_d\Gamma(d+2)\zeta(d+1)>0$。反之固定 $N$ 先降温，正频率都有固定下界 $2\min_jc_j\sin(\pi/N)>0$，所以每个模式的热核指数小，除以 $b^{-d}$ 后仍趋零。之后令 $N\to\infty$，结果仍为零。原因是最低正频率并不随 $N$ 一致远离零。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5　解。** 先将 Brillouin 盒上的积分换成 (28.3) 的 $p$ 坐标。在固定小球 $|p|<\delta$ 内改用 $y=bp$，使 $b\omega_{\nu/b}=\sqrt{\nu^2+|y|^2}$，并得到 $dp=b^{-d}dy$。除了 $c_\Pi^{-1}$ 外的 Jacobian 因子趋一，且在小球内一致有界。由于 $h$ 在零处连续，在无穷处有指数衰减，$h(\sqrt{\nu^2+|y|^2})$ 可由固定可积函数支配；于是可在扩张的小球上用支配收敛。余下区域的频率仍至少为 $\delta$，贡献乘 $b^d$ 后趋零。式中 $\nu=0$ 用球坐标化为 $A_d\int_0^\infty r^{d-1}h(r)dr$，正是 (29.3) 的首项常数；固定正的 $\Delta$ 则对应尺度 $b\Delta\to\infty$，并非这里的固定有限 $\nu$，故要用 (29.4) 而不是 Debye 幂律。
+
+</div>
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1　解。** 对 $0<\omega<a k_*^s$，$k=(\omega/a)^{1/s}$，每单位长度的右行态密度为 $g_+(\omega)=(2\pi s)^{-1}a^{-1/s}\omega^{1/s-1}$。而群速度 $v_g=as k^{s-1}=s a^{1/s}\omega^{1-1/s}$，所以 $v_g g_+=1/(2\pi)$。$s>1$ 时分开看的密度在零处发散、速度在那里为零，但它们的乘积从正频内趋于上述常数。孤立零点没有额外传播方向或独立能流；频率积分可先离开零做，再取下限趋零，其中 $\hbar\omega n_B$ 有界。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2　解。** 单库的正向贡献为 $(k_B^2 T^2/(2\pi\hbar))\int_0^\infty x/(e^x-1)\,dx$。用正级数求积分 $\sum_{j\ge1}j^{-2}=\pi^2/6$。因此 $J=\pi k_B^2(T_{\rm L}^2-T_{\rm R}^2)/(12\hbar)$。对称温差下两平方之差正好是 $2T\Delta T$，所以 $\kappa=\pi k_B^2 T/(6\hbar)=\kappa_Q$，且这里的有限温差关系在对称参数化下也是精确线性的。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3　解。** 缺额为 $(3/\pi^2)\int_b^\infty W(x)dx\ge0$。在 $x\ge b$ 上 $W(x)=x^2 e^{-x}[1+O(e^{-x})]$，且 $\int_b^\infty x^2e^{-x}dx=e^{-b}(b^2+2b+2)$。误差由 $\int_b^\infty x^2e^{-2x}dx=O(e^{-2b}(b^2+1))$ 控制。因此 $1-\kappa/\kappa_Q=(3/\pi^2)e^{-b}(b^2+2b+2)+O(e^{-2b}(b^2+1))$。此误差不同于透射自身在低频有二次曲率的情况，后者要另算幂律。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4　解。** 记 $b=\Omega/\omega_T$，把 $W(x)$ 写成 $\sum_{j\ge1}jx^2e^{-jx}$ 后在 $[b,\infty)$ 逐项积分，得 $\sum_{j\ge1}e^{-jb}(b^2+2b/j+2/j^2)$。当 $b\to\infty$，$j=1$ 的项给 $(b^2+2b+2)e^{-b}$，余项为 $O((b^2+1)e^{-2b})$。乘回 $k_B\omega_T/(2\pi)$，首项为 $k_B\Omega^2\omega_T^{-1} e^{-\Omega/\omega_T}/(2\pi)$，符合 $A=1$、$r=0$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5　解。** 总热导与单通道量子之比趋于 $2$，但首支只有趋一，可能在低频就损失 $a\sqrt{\omega}$，从而有比 $\omega_T$ 更大的修正，也可能损失 $a\omega$ 并额外改变系数。一个充分条件是 $\mathcal T_1(\omega)=1+o(\omega)$。此时首支的一阶系数为零，第三支因正频起点贡献被指数尾控制。第二支系数为 $-(3b/\pi^2)\Gamma(4)\zeta(3)=-18b\zeta(3)/\pi^2$，三支求和得 $2-18b\zeta(3)\omega_T/\pi^2+o(\omega_T)$。例子中可在远处截断或截到 $[0,1]$，对低频结论无影响。
+
+</div>
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 把左入射解的 $n$ 改成 $-n$，局部质量和弹簧配置不变，故右入射的透射振幅仍是 $t_{\rm tr}$，反射仍是 $r$。按「出左、出右」写矩阵，输入顺序为「从左、从右」，得到 $\begin{pmatrix}r&t_{\rm tr}\\ t_{\rm tr}&r\end{pmatrix}$。对角范数 $|r|^2+|t_{\rm tr}|^2=1$，而 $r\bar t_{\rm tr}=iBD/(B^2+D^2)$ 是纯虚，所以非对角内积 $r\bar t_{\rm tr}+t_{\rm tr}\bar r=0$。两列正交且单位长，矩阵酉。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 开带内 $B>0$，$\mathcal T=1$ 当且仅当 $D=0$。$K_0>0$ 时这要求 $M>m$ 且 $0<K_0/(M-m)<\omega_D^2$，频率 $\omega=\sqrt{K_0/(M-m)}$。若取等号 $K_0=(M-m)\omega_D^2$，带内 $D=-(M-m)\omega_D^2(1-u^2)$。此时 $D^2/B^2$ 是常数乘 $(1-u^2)/u^2$，从下方趋零，故 $\mathcal T\to1$。带端通量基数为零，不能把开带公式写成在那个频率直接有一个单位传输模式。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** 将 (31.2) 的第一式展开后，四阶项是 $\Delta^2(\Delta^2-1)u^4$，误差 $O(u^6)$。由 (30.4)，归一化热核的四阶矩为 $(3/\pi^2)\Gamma(7)\zeta(6)=16\pi^4/7$；因此在原有二阶修正之后加 $\frac{16\pi^4}{7}\Delta^2(\Delta^2-1)(\omega_T/\omega_D)^4+O(\omega_T^6)$。正质量条件排除 $\Delta=-1$。零系数只在 $M/m=1$ 或 $2$；后者仍有二阶损失，且并非全通。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 对固定 $x>0$，缺额透射因子为 $\eta^2/(x^2+\eta^2)=\eta^2/x^2+O(\eta^4/x^4)$。若直接积分首项，$W(x)/x^2$ 在零附近不可积，说明固定 $x$ 的展开不足以支配积分。在 $0\le x\le\eta$ 上该因子至少 $1/2$，对足够小的 $\eta$ 又有 $W(x)\ge1/2$，所以这段贡献至少为 $(3/(4\pi^2))\eta$。真正的整体系数要把 $x/\eta$ 固定再积分，所得为 $3/(2\pi)$，见 (31.5)。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** $p>1$ 时 $\eta_T=K_0(T)/(2\sqrt{Km}\omega_T)\to0$，定理 31.3 给 $1$；$p=1$ 给 $F(c/(2\sqrt{Km}))\in(0,1)$。若 $0<p<1$，则 $\eta_T\to\infty$。对每个固定 $x>0$，此时 $D/K_0(T)\to-1$、$B/(2\sqrt{Km}\omega_T)\to x$，故 $\eta_T^2\mathcal T(\omega_T x)\to x^2$。若 $M=m$，全带有 $\eta_T^2\mathcal T\le x^2$。若 $M\ne m$，在 $x\le [K_0(T)/(2|M-m|)]^{1/2}/\omega_T$ 内 $|D|\ge K_0(T)/2$，故 $\eta_T^2\mathcal T\le4x^2$；超过该界只用 $\eta_T^2\mathcal T\le\eta_T^2$，但界点按 $\omega_T^{p/2-1}$ 趋无穷，热核指数尾将其乘任何固定的温度负幂都压到零。于是 $\eta_T^2\kappa/\kappa_Q\to 4\pi^2/5$，亦即 $\kappa/\kappa_Q\sim (16\pi^2Km/(5c^2))\omega_T^{2-2p}$。恢复 $\kappa_Q\propto T$ 后，实际热导的温度幂为 $3-2p$。
+
+</div>

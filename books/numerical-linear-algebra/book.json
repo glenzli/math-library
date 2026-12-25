@@ -209,6 +209,16 @@
       "title": "第三十九章　移位的多项式滤波和对称三对角矩阵的精确分离"
     },
     {
+      "id": "lanczos-gauss-radau-inverse-quadratic-bounds",
+      "file": "40_lanczos_gauss_radau_inverse_quadratic_bounds.md",
+      "title": "第四十章　没有解完整的线性系统，怎样把逆矩阵读数夹住"
+    },
+    {
+      "id": "monotone-stieltjes-matrix-function-quadratic-bounds",
+      "file": "41_monotone_stieltjes_matrix_function_quadratic_bounds.md",
+      "title": "第四十一章　同一次 Lanczos 循环，怎样同时给一族矩阵函数读数上下界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

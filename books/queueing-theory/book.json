@@ -269,6 +269,84 @@
       "title": "第五十一章　M/G/1 队长的复合几何表示与重交通极限"
     },
     {
+      "id": "srpt-pathwise-completion-and-flow-time",
+      "file": "52_srpt_pathwise_completion_and_flow_time.md",
+      "title": "第五十二章　已知每份工时，为什么总是先做剩得最少的任务"
+    },
+    {
+      "id": "mg1-srpt-threshold-workload-and-conditional-response",
+      "file": "53_mg1_srpt_threshold_workload_and_conditional_response.md",
+      "title": "第五十三章　同一条队里，短任务要等多少剩余工时"
+    },
+    {
+      "id": "static-poisson-routing-and-optimal-capacity-slack",
+      "file": "54_static_poisson_routing_and_optimal_capacity_slack.md",
+      "title": "第五十四章　不能看队长时，异速服务器的任务该怎么分"
+    },
+    {
+      "id": "pooled-queues-pathwise-domination-and-waiting-tails",
+      "file": "55_pooled_queues_pathwise_domination_and_waiting_tails.md",
+      "title": "第五十五章　相同的服务器放进一个队里，为什么等待会变短"
+    },
+    {
+      "id": "slotted-bulk-service-stationary-boundary-pgf",
+      "file": "56_slotted_bulk_service_stationary_boundary_pgf.md",
+      "title": "第五十六章　每个时隙一起处理一批任务，空出来的名额要怎么算"
+    },
+    {
+      "id": "slotted-bulk-service-adjustment-root-and-exact-tail",
+      "file": "57_slotted_bulk_service_adjustment_root_and_exact_tail.md",
+      "title": "第五十七章　偶尔积出一条很长的队，尾部由哪一个根决定"
+    },
+    {
+      "id": "mm1-busy-period-catalan-paths-and-bessel-tail",
+      "file": "58_mm1_busy_period_catalan_paths_and_bessel_tail.md",
+      "title": "第五十八章　忙期何时才结束：从首达路径算到精确尾部"
+    },
+    {
+      "id": "length-biased-busy-period-and-heavy-traffic-duration-scale",
+      "file": "59_length_biased_busy_period_and_heavy_traffic_duration_scale.md",
+      "title": "第五十九章　随机挑一个繁忙时刻，看到的忙期为什么长得多"
+    },
+    {
+      "id": "two-queue-polling-gated-and-exhaustive-offspring",
+      "file": "60_two_queue_polling_gated_and_exhaustive_offspring.md",
+      "title": "第六十章　同一位服务员轮流看两队，关门服务和清空服务差在哪里"
+    },
+    {
+      "id": "polling-stationary-cycle-and-immigration-product",
+      "file": "61_polling_stationary_cycle_and_immigration_product.md",
+      "title": "第六十一章　轮询队列的稳态如何由过去各轮的移入拼成"
+    },
+    {
+      "id": "slotted-bernoulli-queue-and-discrete-burke",
+      "file": "62_slotted_bernoulli_queue_and_discrete_burke.md"
+    },
+    {
+      "id": "slotted-tandem-product-form-and-reversed-route",
+      "file": "63_slotted_tandem_product_form_and_reversed_route.md"
+    },
+    {
+      "id": "infinite-server-busy-period-renewal-transform",
+      "file": "64_infinite_server_busy_period_renewal_transform.md",
+      "title": "第六十四章　无限服务台也有忙期：从空系统的概率反求忙期分布"
+    },
+    {
+      "id": "infinite-server-busy-residual-geometric-sum-and-service-tail",
+      "file": "65_infinite_server_busy_residual_geometric_sum_and_service_tail.md",
+      "title": "第六十五章　在繁忙时刻望向未来：剩余忙期的几何和与长尾"
+    },
+    {
+      "id": "gim1-geometric-arrival-root-and-calendar-law",
+      "file": "66_gim1_geometric_arrival_root_and_calendar_law.md",
+      "title": "第六十六章　不是泊松到达，为什么到达前的队长仍有几何分布"
+    },
+    {
+      "id": "gim1-arrival-variability-and-heavy-traffic-roots",
+      "file": "67_gim1_arrival_variability_and_heavy_traffic_roots.md",
+      "title": "第六十七章　平均到达速度不变，间隔波动能让拥堵增长多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

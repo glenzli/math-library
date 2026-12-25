@@ -1340,3 +1340,422 @@ $$
 中心化独立波动具有可求和方差，而确定差值为 $O(j^{-2})$。若把所有未中心化随机平方项与所有对数方差项分别相加，确定正级数 $\sum_j\log(1+1/j)$ 已发散；随机非负级数 $\sum_j Z_{2j-1}^2/(j+1)$ 也几乎必然发散，因为它与发散调和级数 $\sum_j1/(j+1)$ 的差正是已收敛的中心化级数。因此必须按本章的方式作中心化配对。
 
 </div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+一维下 $B=\sigma\tau$、$T=\tau/\sigma$，故
+$W_2^2=(m-n)^2+\sigma^2+\tau^2-2\sigma\tau=(m-n)^2+(\sigma-\tau)^2$。取同一个 $Z\sim N(0,1)$，令 $X=m+\sigma Z,Y=n+\tau Z$，或写成 $Y=n+(\tau/\sigma)(X-m)$，便达到这个值。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+公共坐标上分别按标准差比例缩放，故 $T=\operatorname{diag}(3,1/2)$。最小平方成本是 $(1-3)^2+(2-1)^2=5$。也可算 $C^{1/2}DC^{1/2}=\operatorname{diag}(9,4)$，故 $\operatorname{tr}B=3+2$，代入（27.4）同样得 $5+10-2(5)=5$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$C^{1/2}DC^{1/2}=\begin{pmatrix}2&2\\2&8\end{pmatrix}$，迹为 10、行列式为 12；若其特征值为 $\lambda_1,\lambda_2$，则 $\sqrt{\lambda_1}+\sqrt{\lambda_2}=\sqrt{10+2\sqrt{12}}$。所以平方成本为 $9-2\sqrt{10+4\sqrt3}$。直接共用 $Z$ 的映射是 $D^{1/2}C^{-1/2}$；因 $D^{1/2}$ 的两个非对角元同为 $(\sqrt3-1)/2\ne0$，乘 $\operatorname{diag}(1,1/2)$ 后两非对角元不等。这不可能等于最优的对称 $T$，故共用 $Z$ 的这一配对不是最优。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+取实函数 $g(x)=\min(1,||x|-1|)$，它是 1-Lipschitz。对两点律，$g$ 恒为零；对标准正态，$g>0$ 几乎必然，故其均值严格正。任何配对都满足 $\mathbb E g(Y)\le\mathbb E|Y-X|\le(\mathbb E|Y-X|^2)^{1/2}$，所以最小平方成本也严格正。相同方差只使协方差下界等于零，并不保证一般边缘可由恒等映射相互搬到。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$C^{1/2}DC^{1/2}=bC^2$，其正定平方根是 $\sqrt b\,C$，所以 $T=\sqrt b\,I$。以 $Y=n+\sqrt b(X-m)$ 配对，得 $\mathbb E\|X-Y\|^2=\|m-n\|^2+(\sqrt b-1)^2\operatorname{tr}C$。在（27.4）中 $\operatorname{tr}D=b\operatorname{tr}C$、$\operatorname{tr}B=\sqrt b\,\operatorname{tr}C$，得到完全相同的数。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+由（28.1），$W_2^2=\sum_{j\ge1}(2^{-j}-3^{-j})^2$。三项都是等比级数，分别为 $\sum4^{-j}=1/3$、$\sum9^{-j}=1/8$ 及 $2\sum6^{-j}=2/5$，故所得为 $1/3+1/8-2/5=7/120$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+令 $X=m+\sum_j\sqrt{c_j}Z_je_j$、$Y=n+2\sum_j\sqrt{c_j}Z_je_j$，共用独立的标准正态 $Z_j$。两端均值、协方差正确，平方差期望为 $\|m-n\|^2+\sum_jc_j$，因为中心随机差的均值零、二阶矩是这份迹。各坐标都使 Cauchy–Schwarz 的协方差上界取等，故配对最优。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+函数 $x^{-2}$ 递减，故
+$$
+ \int_{N+1}^\infty x^{-2}\,dx\le\sum_{j>N}j^{-2}
+ \le\int_N^\infty x^{-2}\,dx
+$$
+对 $N\ge1$ 成立，即平方距离在 $1/(N+1)$ 与 $1/N$ 之间。每个有限 $N$ 下原律的第 $N+1$ 坐标都有正方差，而截断律该坐标恒为零，故所有有限 $N$ 下都奇异。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+记 $R_N(x)=N^{-1}\sum_{j=1}^N\langle x,e_j\rangle^2/c_j$，则
+$$
+ A=\bigcap_{r\ge1}\ \bigcup_{N_0\ge1}\ \bigcap_{N\ge N_0}
+       \{x:|R_N(x)-1|<1/r\}.
+$$
+各有限坐标和连续，故此集合可测。原律按强大数律令 $R_N\to1$，尺度 $b$ 律则令 $R_N\to b$；只要 $b\ne1$，同一事件就分别有概率 1 与 0。事件的定义本身无须提前知道 $b$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+任一配对给 $|\mathbb E f(X)-\mathbb E f(Y)|\le L\,\mathbb E\|X-Y\|\le L(\mathbb E\|X-Y\|^2)^{1/2}$。对所有配对取下确界即可；有限二阶矩保证 $f$ 可积。若取 28.3 节的有界可测函数 $f=1_A$，原律和每个 $b\ne1$ 的期望相差 1，但当 $b\to1$ 时 $W_2$ 趋零。因此即便把有界函数统一限制为 $|f|\le1$，也没有依赖于这个上界的固定常数可以替代 Lipschitz 常数。
+
+</div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\sum_j1/j^2$ 有限，所以前者由 Doob 尾控制得到 $\ell^2$ 值连续过程。$\sum_j1/j$ 发散，尽管坐标方差逐个趋零，固定正时刻的平方和仍几乎必然发散。趋零只控制坐标单项，不控制所有方向的能量总和。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+由独立性，方差为 $t\sum_{j\ge1} j^{-2}=t\pi^2/6$。删去的部分是独立于前 $N$ 项的尾和，它的方差为 $t\sum_{j>N}j^{-2}\le t/N$。这里 $f$ 的平方可和系数使一个给定方向的读数合法，并没有构造出一个 $\ell^2$ 状态。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+展开两个内积，异坐标因独立和中心性没有交叉项。同一个坐标的双时协方差为 $\lambda_j\min(s,t)$，求和得到 $\min(s,t)\langle Qf,g\rangle$。原 Hilbert 内积正交不保证 $Q$ 加权后仍正交；例如 $Qe_1=e_1,Qe_2=2e_2$，$f=e_1+e_2,g=e_1-e_2$ 正交，却有 $\langle Qf,g\rangle=-1$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+独立性给 $\mathbb E e^{-\sum_{j=1}^N\beta_j(t)^2}=(1+2t)^{-N/2}$。当 $t>0$，该值趋于零。由有界收敛，若无限平方和为有限数，负指数严格为正；期望为零只允许平方和无穷几乎必然。这与每个 $\ell^2$ 向量有有限平方范数矛盾。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+对部分尾和使用 Doob 最大不等式，上界为 $4T\sum_{j>N}2^{-j}=4T\,2^{-N}$。在 $L^2(C([0,T];H))$ 中让部分和的上端趋于无穷，上界保留，所以也是整个尾过程一致范数平方的期望上界。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+一维的 $\lambda_j=\pi^2j^2$。平稳方差逐项求和得到 $\mathbb E\|X\|_{L^2}^2=\sum_j(2\pi^2j^2)^{-1}=(2\pi^2)^{-1}(\pi^2/6)=1/12$。正因为这列方差可和，在这里才有平方可积空间中的平稳律。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$d=2$ 需要 $s>0$；$d=3$ 需要 $s>1/2$。在两种等号情况下，第 $m$ 层的总方差都与 $m^{-1}$ 同阶，调和和式发散。由于各模态独立高斯，这也排除了在门槛空间中用另一个随机向量实现同一坐标律的可能。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$s+1-d/2=1/4$，所以 $0<1/8<1/4$，条件满足。Kolmogorov 的时间指数需 $m\eta>1$，即 $m>8$，最小整数是 9；对应使用第 18 阶的高斯范数矩。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+利用 $X_k(t+h)=e^{-\lambda_k h}X_k(t)+$ 独立新增噪声，零初值下协方差为 $e^{-\lambda_k h}(1-e^{-2\lambda_k t})/(2\lambda_k)$。平稳时 $\operatorname{Var}(X_k(t))=1/(2\lambda_k)$，协方差改成 $e^{-\lambda_k h}/(2\lambda_k)$，只取决于时间差。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+令 $\xi_k$ 独立标准正态，取时间 $t$ 的坐标为 $\sqrt{1-e^{-2\lambda_k t}}\xi_k/\sqrt{2\lambda_k}$，平稳坐标为 $\xi_k/\sqrt{2\lambda_k}$。这是两个固定时刻分布的一种耦合。由 $1-\sqrt{1-a}\le a$ 对 $0\le a\le1$ 成立，平方平均差不超过
+$e^{-4\lambda_{\min}t}\sum_k(1+\lambda_k)^{-s}/(2\lambda_k)$，该和在门槛上方有限。这份耦合用同一组静态标准正态构造两个边际，并不主张随 $t$ 变化时的联合协方差也与同一条布朗热卷积相等。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$1+\sum_{j=0}^{m-1}2^j=2^m$，与这些区间指示函数的数目相同。所有 Haar 项都在该阶梯空间，且正交非零，所以正好构成基。若 $s,t$ 是网格点，则 $1_{[0,s]},1_{[0,t]}$（忽略端点）属于空间，于有限基上应用 Parseval 即得 $\operatorname{Cov}(B_m(s),B_m(t))=\min(s,t)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+记中点为 $r$，标准系数为
+$$
+ Z=\frac{2B(r)-B(a)-B(b)}{\sqrt{b-a}}.
+$$
+其分子是前、后半段两个独立等方差高斯增量之差。两增量之和给端点差，与该差协方差为零，故独立。区间外的观测可由区间前的路径、区间后的增量及端点差生成；前、后增量集合和区间里面的增量独立，差系数又与端点差独立，所以同时与这些外部观测独立。由连续性可把有限多个外部点的结论扩展到整个外部路径。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+第 0 层帐篷在 $1/4,3/4$ 都是 $1/4$，第 1 层两点分别为各自帐篷的峰值 $1/(2\sqrt2)$。所以
+$$
+ B(1/4)=\tfrac14 Z_{-1}+\tfrac14 Z_{0,0}+\tfrac1{2\sqrt2} Z_{1,0},\qquad
+ B(3/4)=\tfrac34 Z_{-1}+\tfrac14 Z_{0,0}+\tfrac1{2\sqrt2} Z_{1,1}.
+$$
+共享的只有前两项，协方差是 $3/16+1/16=1/4$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+取 $u=\sqrt{2\log(2N/\alpha)}$，由 $P(\max|Z|>u)\le2N e^{-u^2/2}$ 即可。振幅上界为 $2^{-j/2-1}\sqrt{2\log(2^{j+1}/\alpha)}$。单个中点修正的标准差只是 $2^{-j/2-1}$；同时约束的阈值额外含 $\sqrt{\log N}$ 的量级。这里只证明了一个足够阈值，不是精确分位数。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$\operatorname{Cov}(\beta(t),B(1))=t-t=0$，由联合高斯知路径与端点独立；有限维独立可延伸至连续路径。展开两乘积得 $\operatorname{Cov}(\beta(s),\beta(t))=\min(s,t)-st$。在（31.2）中所有帐篷在 $1$ 处为零，故 $B(1)=Z_{-1}$，删掉直线项正好得到 $\beta$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+一段未缩放残差等于 $\sqrt h$ 倍标准桥，给定网格值不改变它的律。正侧超过 $\varepsilon>0$ 的概率是 $e^{-2\varepsilon^2/h}$。两段桥条件独立，故两段都不过阈值的概率是 $(1-e^{-2\varepsilon^2/h_1})(1-e^{-2\varepsilon^2/h_2})$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+若两点在同一段 $[a,a+h]$，把 $u=(s-a)/h,v=(t-a)/h$ 代入桥的协方差，未缩放结果为 $h(u-uv)=(s-a)(a+h-t)/h$。若属于不同段，由独立性得零；若恰为网格点，残差确定为零，亦相容。中点 $u=v=1/2$，方差为 $h/4$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+由最长一段的正侧超过即是风险事件的一部分，下界为 $\exp(-2\varepsilon^2/h_*)$。对各段取并集，上界是 $\min\{1,\sum_i2\exp(-2\varepsilon^2/h_i)\}$，也可粗略写成 $\min\{1,2n\exp(-2\varepsilon^2/h_*)\}$。平均步长恒为 $1/n$，不防止某一大段长度仍接近一；此时最长段的正侧风险可保持为常数量级。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+标准 Gumbel 的 $1-\alpha$ 分位数为 $z_\alpha=-\log[-\log(1-\alpha)]$，代回给 $u_n=\sqrt{(\log(2n)+z_\alpha)/(2n)}$（充分大的 $n$）。有限样本用 $P(E_n>u)\le2n e^{-2nu^2}$，因此 $\sqrt{\log(2n/\alpha)/(2n)}$ 具有至少 $1-\alpha$ 的覆盖率；这条上界可能偏保守，但不依赖渐近近似。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+由间隙桥独立及中点方差，$Q_n$ 分布等于 $\max_{i\le n}|Z_i|/(2\sqrt n)$，其中 $Z_i$ 独立标准正态。高于 $(1+\delta)\log n/(2n)$ 的平方阈值，概率不超过 $2n^{-\delta}$。低于平方阈值 $(1-\delta)\log n/(2n)$ 要求所有 $|Z_i|$ 不超过 $x=\sqrt{2(1-\delta)\log n}$。在区间 $[x,x+1/x]$ 上积分正态密度，最小密度乘长度至少 $c x^{-1}e^{-x^2/2}$，其中 $x\ge1$ 可固定 $c>0$。因此低阈值概率至多 $\exp[-c'n^\delta/\sqrt{\log n}]$，趋于零；再让 $\delta$ 任意小即得结论。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$p=q=2$ 的三个系数为 $1,4,2$，在同一单位坐标缩并后有 $H_2^2=H_4+4H_2+2$。也可代入 $H_2(x)=x^2-1,\ H_4(x)=x^4-6x^2+3$，右侧恰为 $x^4-2x^2+1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+单个 $G^2-1$ 的方差为 2，第四矩为 $105-4\cdot15+6\cdot3-4+1=60$，所以第四累积量为 $60-3\cdot2^2=48$。独立性使方差和第四累积量可加，得 $V=2\sum_j\lambda_j^2$、$EF^4-3V^2=48\sum_j\lambda_j^4$。相应 $f=\sum_j\lambda_j e_j\otimes e_j$ 有 $f\otimes_1f=\sum_j\lambda_j^2 e_j\otimes e_j$，已经对称；在（33.2）中两个系数是 16 和 32，相加得到 48。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+三个非零阶项和常数项给 $H_3^2=H_6+9H_4+18H_2+6$。平方取期望为 $6!+81\cdot4!+324\cdot2!+36=3348$。因为方差为 $3!=6$，第四矩差是 $3240$。在（33.2）里各缩并范数都为 1，第一行给 $36(9+9)=648$，第二行给 $81\cdot4!+324\cdot2!=2592$，恰合 $3240$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+设缩并坐标为 $j$，自由指标分别为 $a,b$。一个输出系数写为 $\sum_j f_{a,j}g_{b,j}$，其平方不超过 $(\sum_j f_{a,j}^2)(\sum_j g_{b,j}^2)$。对 $a,b$ 求和即得所述范数界。对称化是若干坐标等距变换的平均，取范数后用三角不等式，不会增加范数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$\|f_m\|^2=1/2$，故由等距关系 $E I_2(f_m)^2=1$。缩并后 $f_m\otimes_1f_m=(2m)^{-1}\sum_i e_i\otimes e_i$，平方范数为 $1/(4m)$，已经对称。由（33.2）或第 2 题得第四矩为 $3+12/m$，趋于 3。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+梯度恒为 $u$，所以 $\Gamma=\|u\|^2=1$，Stein 误差直接为零，不需随样本量取任何极限。$W(u)$ 本身就是由等距高斯线性映射给出的标准正态；四阶差与梯度的方差都为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+当 $q=2$ 时，$F^2$ 只可能有 0、2、4 阶，$\Gamma-1=\tfrac12 J_2(F^2)$；故 $\kappa=3\cdot\tfrac12\|J_2(F^2)\|_2^2$，而其方差是 $\tfrac14\|J_2(F^2)\|_2^2$，两者之比为 $1/6$。独立平方和例子中 $\Gamma=m^{-1}\sum G_i^2$ 的方差为 $2/m$，正等于 $(12/m)/6$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+先将 $F$ 除以 $\sqrt V$，应用（34.2），上界变为
+$2\sqrt{\frac{q-1}{3q}(EF^4-3V^2)/V^2}$。
+同乘正数是实轴上的 Borel 双射，原空间的每个测试集与缩放后的测试集一一对应，故概率差上确界不变。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由第 33 章有 $EF_m^4-3=48\sum_j\lambda_{mj}^4$。此和至少为 $\max_j|\lambda_{mj}|^4$，至多为 $(\max_j|\lambda_{mj}|^2)\sum_j\lambda_{mj}^2=\max_j|\lambda_{mj}|^2/2$。所以它趋零恰等价于最大系数趋零；由定阶四阶矩定理得到结论。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+不同 Hermite 阶正交，故 $\operatorname{Var}(U_a)=1$。在 $a=0$ 时第四矩为 3，导数是 $-4E[G^3H_3(G)]=-4(15-3\cdot3)=-24$；归一化因子对该导数无一阶影响。故小的正 $a$ 让第四矩低于 3。另一方面当 $a\to\infty$ 时第四矩趋于 $EH_3(G)^4/36>3$，由连续性存在题述正根。对于任何 $a>0$，$U_a$ 是有非零三次项的高斯多项式，在一侧尾部三次项压过高斯密度的二次指数，故其正参数矩母函数发散，而正态的矩母函数处处有限。这说明不能把定理扩成任意混合阶的多项式。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$W_1$ 是两个独立边权之和，均值为一。$\mathbb EA^2=e^{\gamma^2}/4$，故方差 $2(e^{\gamma^2}/4-1/4)=(e^{\gamma^2}-1)/2$。$\gamma=0$ 时各边恒为 $1/2$、每柱质量为其长度，逐层及极限的推前测度都为均匀 Lebesgue 概率。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+以二为底的指数为 $(p-1)(-1+3p/4)$，故 $b(5/4)=2^{-1/64}$、$b(2)=2^{1/2}$。前一个严格小于一，使该阶增量范数能求和并保住均值；第二个超过一，不能用这一层质量平方的收缩系数获得同一个结论。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+以二为底的指数 $(p-1)(-1+3p/2)$ 在 $p=3/4$ 时等于 $-1/32$。对 $0<p<1$，和的 $p$ 次幂不超过各项的 $p$ 次幂之和，取期望得 $\mathbb E W_n^{3/4}\le2^{-n/32}$。$W_n$ 几乎必然收敛，而 Fatou 给其极限三分之四阶矩为零，所以极限为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+柱质量是 $M_uW^{(u)}$，两部分独立，其均值是 $(1/2)^n\cdot1=2^{-n}$。固定路径的柱逐层降到单点，极限单点质量不超过每一级的柱质量，故其期望不超过所有 $2^{-n}$，只能为零。一个二进端点在路径空间最多有两条表示，所以推前后也无质量。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+路径上的第一条边有 $N(\gamma,1)$ 律，所求概率为 $\Phi(\gamma)$；旁边一条在给定路径后仍是标准正态，概率 $1/2$，其中 $\Phi$ 是标准正态分布函数。忘掉路径等于将「左边偏移」与「右边偏移」的两种联合律等权混合，不是把两个独立的、同样偏移的正态并排放置。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+局部维数为 $1-(\tfrac12\log2)/(2\log2)=3/4$。$a=2^{-1/2}$，故 $2^s a<1$ 要求 $s<1/2$，临界时平均能量已无穷。二阶矩是 $1/[2(1-2^{-1/2})]=1/(2-\sqrt2)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+每个 $k$ 的概率是把 $(1-a)m_2^\star a^k$ 除以总质量 $m_2^\star$，即 $(1-a)a^k$，共前缀长度均值为 $a/(1-a)$。这个联合概率先用 $W^2$ 对环境加权，之后才在同一环境按 $\mu/W$ 独立抽两个点；原环境律不带前一个加权因子。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+上尾为 $\mathbb E[W\mathbf1_{\{W>e^{0.2n}\}}]$，至多 $e^{-0.05n}\mathbb EW^{5/4}$；下尾至多 $e^{-0.2n}\mathbb E[\mathbf1_{\{W<e^{-0.2n}\}}]\le e^{-0.2n}$。两列均可求和，不用沿路径各层的子极限相互独立。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+按质量联合律中 $x$ 的位置边际均匀，薄带概率至多 $2^{m_n+1-n}\le2n^{-C}$。所以可用 $C>1$；此时 $m_n/n\to1$，同样可把球的维数夹到柱的维数。$C=1$ 时这条求和估计不够，不能由它判定无限次是否命中。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+独立公平路径所经过的边仍是独立标准正态，所以前缀对数乘积每层均值为 $-\log2-\gamma^2/2$，强大数律给同一极限。按质量取样时每项正态平均移到 $\gamma$，极限成 $-\log2+\gamma^2/2$。前缀乘积不是柱的极限质量，后者还乘上一个随层变化的子极限；原联合律下若要推到极限测度，要单独控制那个因子。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\mathbb E X=\sum_{j\ge1}2^{-j}=1$；独立正态平方的方差为二，故 $\operatorname{Var}(X)=2\sum_{j\ge1}4^{-j}=2/3$。逐项求导 $\psi'(t)=\sum_j 2^{-j}/(1+2t2^{-j})$ 由支配收敛在 $t\downarrow0$ 时趋于一。命题37.1给 $t^2v_t\le t\mu_t$，除以 $t^2$ 即得不等式。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$b=2,c=1$，有 $A=\pi/\sqrt2$、$D=(A/2)^2=\pi^2/8$。乘四相当于把高斯向量放大两倍，故 $\mathbb P(\|2G\|\le\varepsilon)=\mathbb P(\|G\|\le\varepsilon/2)$，其负对数首项是 $4D\varepsilon^{-2}=\pi^2/(2\varepsilon^2)$。直接换成 $c=4$ 后 $A$ 乘二、$D$ 乘四，恰与缩放一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+此时 $A=\pi(2c)^{1/4}/[2\sin(\pi/4)]$，$D=3(A/4)^{4/3}$。所求为 $-\log\mathbb P(\|G\|\le\varepsilon)\sim D\varepsilon^{-2/3}$，等价地 $-\log\mathbb P(X\le x)\sim D x^{-1/3}$。二者由 $x=\varepsilon^2$ 联系。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+设只在有限集合 $J_0$ 中用 $\lambda'_j>0$ 替换原 $\lambda_j>0$，则
+$$
+\widetilde\psi(t)-\psi(t)
+=\tfrac12\sum_{j\in J_0}\log\frac{1+2t\lambda'_j}{1+2t\lambda_j}
+\longrightarrow \tfrac12\sum_{j\in J_0}\log(\lambda'_j/\lambda_j).
+$$
+这里 $\widetilde\psi$ 表示新谱的 Laplace 指数。这个差为 $O(1)$，故不改变发散到无穷的幂律 Laplace 指数的首项。小球概率本身之比的极限还涉及更精细的反向推断，不能只把对数首项代入指数而得到。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+$v_t/\mu_t^2\le1/(t\mu_t)$，而 $t\mu_t\sim A\alpha t^\alpha$，故界为 $O(t^{-\alpha})$。若 $\mu_t$ 与 $x$ 同阶且 $t\to\infty$，则 $t^{\alpha-1}\asymp x$，所以 $t\asymp x^{-1/(1-\alpha)}$，相对方差为 $O(x^{\alpha/(1-\alpha)})=O(x^{1/(b-1)})$。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$r=1$、$b=-\log a>0$，定理给负对数首项 $[\log(1/\varepsilon)]^2/(-\log a)$。当 $a=e^{-2}$ 时，$C=1/(4b)=1/8$；故 $-\log\mathbb P(X\le x)\sim\tfrac18[\log(1/x)]^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$-\log\lambda_j\sim3j^2$， $r=2,b=3$，故 $C=1/(3\sqrt3)$、$\gamma=3/2$。于是 $\psi(t)\sim(\log t)^{3/2}/(3\sqrt3)$，小球负对数首项是 $[2\log(1/\varepsilon)]^{3/2}/(3\sqrt3)$。系数四只在 $-\log\lambda_j$ 中贡献一个有界偏移，不改变与 $3j^2$ 的等价关系，不能影响此级首项。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+$\log t=s+k\log s\sim s$，故引理给 $\psi(t)\sim Cs^\gamma$。又
+$$
+\mu_t/x=O((\log t)^{1/r}/s^k)=O(s^{1/r-k})\to0.
+$$
+因此 $\mathbb P_t(X\le x)\to1$，恢复原律时同样有 $\mathbb P(X\le x)\ge e^{-\psi(t)}\mathbb P_t(X\le x)$，给出负对数在 $s^\gamma$ 尺度的上界 $C$。另一方向仍取 $t=1/x$。无需把 $k$ 固定在定理中的具体值。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+$d=2$，协方差特征值为一、四，故 $\prod_j\sqrt{\lambda_j}=2$，而 $\Gamma(2)=1$。命题38.3给 $\mathbb P(\|G\|\le\varepsilon)\sim\varepsilon^2/4$；取负对数再除以 $\log(1/\varepsilon)$ 便得到极限二。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+任选整数 $d>k$。无穷级数的小球包含于前 $d$ 项的同半径小球事件，故其概率至多为 $O(\varepsilon^d)=o(\varepsilon^k)$，其中隐含常数可依赖于所取的 $d$ 和特征值。这并不与 $\mathbb E\|G-G_d\|^2=\sum_{j>d}\lambda_j\to0$ 冲突，后者是在 $d\to\infty$ 时控制平均平方误差，前者是在固定 $d$（任选充分大）下令 $\varepsilon\downarrow0$；无法无条件交换这两个极限。
+
+</div>

@@ -2255,3 +2255,411 @@ $$
 累积计数均为二，依（38.3），两个候选都落在 $[X_{(2)},X_{(3)})$ 内，且严格满足 $\theta_1<\theta_2$。连续样本几乎必然使该间隔有正长度，所以存在满足秩反演条件的候选。可是两分位点之间没有观察（第二格为空），要求分配的质量 $\pi_2=p_2-p_1$ 仍严格正，因而经验权重约束不可行、$\ell_n=+\infty$，任何有限经验似然阈值都无法接受它。
 
 </div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+不能。例设 $S\sim{\rm Bernoulli}(\theta)$，$\theta\in(0,1)$。若函数在所有参数下均值为零，则 $g(0)(1-\theta)+g(1)\theta$ 的常数项和一次项都必须为零，故此 $S$ 完备。但 $S-1/2$ 只在 $\theta_0=1/2$ 时均值为零，并不恒为零。Basu 证明对同一个条件概率函数使用了所有参数下都等于同一个边缘概率的事实。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$S=(X,U)$ 就是全部原始观测，给定 $S$ 后原观测条件律是相应点质量，故充分。$A=U$ 的公平币律不随参数变，故辅助。$U-1/2$ 在各参数下均值都为零却并不恒零，所以 $S$ 不完备。又事件 $A=1$ 同时可以由 $S$ 读出；若二者独立，该事件须与自身独立，得到 $1/2=(1/2)^2$ 的矛盾。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$\operatorname{Cov}(\bar X,X_i)=\sigma^2/n=\operatorname{Var}(\bar X)$，故差的协方差为零。二者是联合高斯，这也能直接推出独立。若 $\sigma^2$ 也未知，单个残差的方差为 $\sigma^2(1-1/n)$，在 $n\ge2$ 时随 $\sigma^2$ 变；未归一化的残差向量不再对整个参数族辅助。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+由 Gamma 密度相除，
+$$
+ 0=\mathbb E_\lambda g(S)=\lambda^n\mathbb E_1[g(S)e^{-(\lambda-1)S}].
+$$
+令 $t=1-\lambda$，得到 $g(s)P_1(S\in ds)$ 的变换在 $t<1$ 消失，且在零附近有绝对指数矩。变换唯一性迫使该符号测度为零，故 $g(S)=0$ 几乎必然；各速率的密度在正半轴都正，所以零集可转移到所有参数。这是均值恒零函数的唯一性，即完备性。充分性则由原始联合密度对参数只通过 $S$ 出现得到，不是同一断言。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+由定理，$A$ 与 $S$ 独立；但 $A$ 是 $S$ 的函数，所以任意事件 $\{A\le r\}$ 与自身独立，其概率 $p$ 只能取 0 或 1。令 $r$ 走过有理数，分布函数单调、在两端趋向 0 和 1，且右连续，因此只在某个确定点从 0 跳到 1。$A$ 具有辅助性，各参数下分布相同，故这个确定点也不随参数变化。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+在 $1/2\le m\le1$，两份不可能同时严格超过 $m$，所以（40.3）简化为 $1-2(1-m)=2m-1$。小于 $1/2$ 时分布函数为零，大于 1 时为一，即 $M\sim{\rm Uniform}(1/2,1)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+由（40.2），$\mathbb EU_1=1/3$，$\mathbb EU_1^2=2/12=1/6$，$\mathbb E(U_1U_2)=1/12$，协方差 $1/12-1/9=-1/36$。均匀是指在三份总和为一的单纯形上均匀，它们不能各自自由取值；一份偏大时剩余总量就少了，负协方差已说明不独立。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+单个坐标超过 $1/2$ 的概率是 $(1-1/2)^2=1/4$；有两个或更多坐标同时严格超过不可能，所以 $\mathbb P(M\le1/2)=1-3/4=1/4$。而 $H_3=1+1/2+1/3=11/6$，故 $\mathbb E M=11/18$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+超过 $0.6=3/5$ 的事件两两不交，尾概率为 $5(2/5)^4=16/125$。比例 $U$ 与 $S$ 独立，给定总寿命也保持原来的比例律；且这个律完全不涉及 $\lambda$，因此总寿命的波动不会改变此检查的 $0.05$ 空模型阈值。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+$\mathbb E X_{(n)}=\mathbb E(SM)=(\mathbb E S)(\mathbb E M)=(n/\lambda)(H_n/n)=H_n/\lambda$。$n/\lambda$ 是把所有读数相加的平均，最大值只取一份；当 $n\ge2$ 时 $H_n<n$，两者确实不同。
+
+</div>
+
+
+## 第四十一章　测量误差与斜率衰减
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+可靠性比例为 $3/(3+1)=3/4$，故总体读数斜率为 $2(3/4)=3/2$。如果仍以同一有误差的 $W$ 为输入做最佳线性预测，应保留 $3/2$；改回 2 则是在使用真实输入的响应斜率，却没有真的观测到真实输入。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+校准输入为 $4+(1/2)(6-4)=5$，故条件均值为 $1+2\cdot5=11$。若把探头读数直接当成真实输入，得到 $1+2\cdot6=13$，按模型会对这一较高读数预测过头。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+在 $t=3/4$ 时，$(\beta,s_U^2,\operatorname{Var}\varepsilon)=(4/3,5/4,2/3)$；在 $t=3/2$ 时是 $(2/3,1/2,4/3)$。两者均有 $t+s_U^2=2$、$\beta t=1$、$\beta^2t+\operatorname{Var}\varepsilon=2$。因此观测协方差相同，真实斜率却相差一倍。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+条件均值为 $\alpha+3W$，斜率是 3。残差为 $3U+\varepsilon$，因两误差独立，条件方差为 $3^2\cdot2+1=19$。这项误差扩大的是围绕设定值回归线的散布，不是平坦化回归线。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+分别得 $6/(5-2)=2$ 与 $6/(5-5/2)=12/5$。令假定方差为 $u$，导数是 $6/(5-u)^2$，在 $u=2$ 时为 $2/3$。当 $u$ 从下方越来越接近 5，分母趋零而导数按分母平方的倒数放大，同样的方差校准误差会导致更大的斜率变化。
+
+</div>
+
+## 第四十二章　重复测量与交叉协方差比
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\operatorname{Cov}(W_j,Y)=\beta t=8$。单读数的分母为 $t+u_j$，故斜率极限分别是 $8/5$、$8/9$，噪声较大的第二次受到更强衰减。重复量测用共同变异 $\operatorname{Cov}(W_1,W_2)=4$ 作分母，斜率为 $8/4=2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+用 $W_2$ 作工具时，极限方差是 $(2+3)(1+2^2\cdot1)/2^2=25/4$。用 $W_1$ 作工具时，值为 $(2+1)(1+2^2\cdot3)/2^2=39/4$。因此本例把较准的 $W_1$ 留作解释列、一阶方差较小；不能仅比较工具自身的噪声大小。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+分子为 $\beta t=3$，分母为 $t+s_B^2=2$，比值趋于 $3/2$，而非 3。增加样本会使交叉矩估计更接近这些总体值，不会改变总体分母里混入共享漂移这一问题。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$\operatorname{Cov}(W_2,Y)=\beta t$ 不变，但 $\operatorname{Cov}(W_1,W_2)=t+\gamma$，所以需用
+$$
+ \beta=\operatorname{Cov}(W_2,Y)/[\operatorname{Cov}(W_1,W_2)-\gamma].
+$$
+给任一读数加固定偏置不改变协方差，故这一居中公式不变。若偏置在样本之间是随机变动的，则不能用这条常数平移理由把它忽略。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+极限方差为 $(t+u_2)(e+\beta^2u_1)/t^2$，当 $t\downarrow0$ 时前导量为 $u_2(e+\beta^2u_1)/t^2$，发散。固定 $t>0$ 的一阶展开是逐个模型成立的，不说明它对趋零的 $t$ 一致；当分母和其抽样误差处于同一尺度，不能继续把它视为远离零的常数，须另行分析比值。
+
+</div>
+
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+单类为空的概率 $p=(2/3)^2=4/9$，两指定类别同时为空的概率 $q=(1/3)^2=1/9$。故协方差 $q-p^2=9/81-16/81=-7/81$。空类均值是 $3p=4/3$，方差为 $3(4/9)(5/9)+6(-7/81)=60/81-42/81=2/9$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+成功时四次各抽不同，故概率为 $4!/4^4=3/32$。容斥改写成共同分母 $4^4$，分子为 $4^4-4\cdot3^4+6\cdot2^4-4\cdot1^4+0^4=24$，两种算法一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+$n/m\to\log4$，所以 $\mathbb EV_n/m=(1-1/m)^n\to1/4$。由 $\operatorname{Var}(V_n/m)\le1/m$，Chebyshev 不等式给所问概率至多 $\min(1,100/m)$；对任一固定正误差，类似上界趋零。因此随机比例依概率趋于同一常数。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+计数在随机化后相互独立，空类概率为 $e^{-t/m}=1/2$，故 $V_L\sim\mathrm{Bin}(m,1/2)$，均值 $m/2$，方差 $m/4$。在给定 $L=n$ 后总计数重新固定，各空类指示一般有负协方差，因此要改用命题 43.1 的固定样本量公式，不能保留 $m/4$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+固定两次时，第一类一直缺席的概率为 $(9/10)^2$，第二类一直缺席的概率为 $(1/10)^2$，相加得 $41/50$。Poisson 随机批量的平均虽然同样是 2，却有随机次数；两个类别的计数相互独立，均值分别为 $1/5,9/5$。故完全覆盖概率为 $(1-e^{-1/5})(1-e^{-9/5})$。抽样数固定时，两个类别的计数之和严格等于 2，不具备这个独立性。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+三段成功概率依次为 $1,2/3,1/3$。均值是 $1+3/2+3=11/2$，方差是 $0+(1/3)/(2/3)^2+(2/3)/(1/3)^2=0+3/4+6=27/4$。第一条抽样必然产生第一类，因此它的等待固定为一次，方差为零。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+极限 $\mathrm{Pois}(e^{-x})$ 中恰有一个的概率为 $e^{-x}\exp(-e^{-x})$。在 $x=0$ 时参数为 1，至多一个的概率为 $e^{-1}+e^{-1}=2/e$。第一问用 $k=1$ 与 $k=0$ 的两个分布函数值作差，第二问直接用 $k=1$ 的分布函数值。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+足够大 $m$ 时，两个均值与 $n_m$ 的距离均不小于 $\varepsilon m/2$；Poisson 方差为 $m\log m+(x\pm\varepsilon)m=O(m\log m)$。所以两项之和为 $O((\log m)/(\varepsilon^2 m))$。固定 $\varepsilon$ 时，偏移量与标准差的比的量级为 $\varepsilon \sqrt{m/\log m}\to\infty$，因此越界夹逼误差趋零。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$H_m=\log m+O(1)$，故 $\mathbb E T_m/(m\log m)\to1$。方差至多 $m^2\sum_{j\ge1}j^{-2}=O(m^2)$；除以 $(m\log m)^2$ 后为 $O((\log m)^{-2})$。Chebyshev 不等式给出随机比值与其均值之差依概率趋零。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+完全覆盖要求这一类也出现，所以覆盖概率最多为 $1-(99/100)^n$。为了可能达到 $0.95$，必须满足 $(99/100)^n\le0.05$，即 $n\ge\lceil\log(0.05)/\log(0.99)\rceil=299$。这是必要条件，因为其他类别也可能同时没有覆盖；该下界本身没有给完全覆盖的充分概率。
+
+</div>
+
+
+## 第四十五章　单次偏差的概率很小，为什么还可能反复发生
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+并集界给 $\Pr(\bigcup_{n\ge k}A_n)\le\sum_{n\ge k}n^{-2}\le\int_{k-1}^\infty t^{-2}dt=1/(k-1)$。令 $k\to\infty$，得到 $\Pr(A_\infty)=0$，不需要独立性。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+相邻事件共用 $X_{n+1}$，其交概率是三个成功概率相乘；两个边缘概率相乘还会多一个小于一的因子 $\Pr(X_{n+1}=1)$，故不独立。但偶数起点 $A_{2j}$ 用的是互不重叠的两比特组，相互独立，且边缘概率为 $1/\sqrt{2j(2j+1)}$，其和发散。对这条子序列用第二引理，便知原列发生无穷多次的概率为一。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+交概率为 $1/\max(i,j)$。最大下标等于 $k$ 的有序对有 $2k-1$ 个，故 $\mathbb EV_n^2=\sum_{k=1}^n(2k-1)/k=2n-H_n$，其中 $H_n=\sum_{k\le n}1/k$。分子 $H_n^2$ 远小于 $n$，所得下界为零；实际只有 $U=0$ 有可能出现无穷多次，这是概率零事件，故下界在此恰合真实值。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+分母至多 $S_n+K(S_n^2-\sum_i\Pr(A_i)^2)\le S_n+K S_n^2$，所以二阶界至少趋于 $1/K$。取所有 $A_i$ 都是同一个概率恰为 $1/K$ 的事件，则任意两者交概率为 $1/K=K(1/K)^2$，边缘概率和发散，且 $A_\infty$ 正是这个事件，界取等。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+同组三个事件各有概率 $1/2$，任意一对的交概率为 $1/4$；跨组事件因组独立而独立。可是同组第一、第二个事件都发生时，两比特都为一，第三件不可能发生，三重交概率为零而非 $1/8$，否定相互独立性。两两独立给方差至多 $n/2$，期望为 $n/2$，故二阶判据使无穷多次发生的概率为一。
+
+</div>
+
+## 第四十六章　平均值怎样沿每一条路径稳定：强大数律只需一阶矩
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$E_k=\{|S_1|<x,\ldots,|S_{k-1}|<x,\ |S_k|\ge x\}$，互不相交且只依赖 $U_1,\ldots,U_k$。所以
+$\mathbb E[S_k(S_N-S_k)\mathbf1_{E_k}]=\mathbb E[S_k\mathbf1_{E_k}\mathbb E(S_N-S_k\mid U_1,\ldots,U_k)]=0$。
+展开 $S_N^2$ 时，后续平方非负、$S_k^2$ 在该事件上至少 $x^2$，便得 $\mathbb E S_N^2\mathbf1_{E_k}\ge x^2\Pr(E_k)$，加总即是所需界。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+均值为 $\int_0^\infty\Pr(X>x)dx=1+\int_1^\infty x^{-\alpha}dx=\alpha/(\alpha-1)$。二阶矩积分尾部含 $2\int_1^\infty x^{1-\alpha}dx$，在 $\alpha<2$ 时发散。虽然不能套以有限方差为前提的逐步二阶矩论证，仍可用本章可积 iid 强大数律，平均几乎处处收敛到上述均值。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+对每个正整数 $M$，$n^{-1}\sum_{j\le n}(X_j\wedge M)\to\mathbb E(X_1\wedge M)$ 几乎处处。取所有整数 $M$ 的满测事件交，得到在同一条典型路径上，原平均的下极限至少等于每个 $\mathbb E(X_1\wedge M)$。后者随 $M$ 递增到无穷，故原平均趋向正无穷。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+令 $m=\max(1,\lceil r\rceil)$，则 $\sum_{n\ge m}n^{-2}\le 1/m^2+\int_m^\infty t^{-2}dt\le2/m$。若 $r>0$，$m\ge r$，相乘得 $2r^2/m\le2r$，$r=0$ 亦成立。取 $r=|X_1|$ 后期望只需 $\mathbb E|X_1|$ 有限，不用 $\mathbb EX_1^2<\infty$。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+写 $s_n=\sum_{j\le n}z_j/a_j\to s$。分部求和得到
+$$
+\frac1{a_n}\sum_{j\le n}z_j
+=s_n-\frac1{a_n}\sum_{j<n}(a_{j+1}-a_j)s_j .
+$$
+非负权重的总和除以 $a_n$ 是 $(a_n-a_1)/a_n\to1$。对于任意固定前缀，其权重除以 $a_n$ 趋零；对其后的尾部，用 $s_j$ 与 $s$ 之差任意小来控制加权误差。因此右侧第二项趋向 $s$，相减得零。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+$\log\log t_k=\log(k\log q)=\log k+\log\log q$，适用于充分大 $k$。正态尾的主指数代入后形如 $-c\log\log t_k$，于是成为 $(k\log q)^{-c}$ 的幂。这个级数在 $c>1$ 时可加，在 $c<1$ 时即使再除以 $\sqrt{\log k}$ 也发散。重对数正好把时间尺度换成了块数的临界幂。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+上界要求 $q<(5/4)^2=25/16$，可取 $q=3/2$。下界的增量指数必须 $ (7/8)^2/(1-1/q)<1$，并要求 $2q^{-1/2}<1/8$。例如 $q=400$ 同时满足，因为 $2/\sqrt{400}=1/10<1/8$，分母 $399/400$ 也大于 $49/64$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$c>1$ 时，$|B_t|/b(t)$ 的上极限为一，故几乎必然最终不再超过 $c$。$0<c<1$ 时，由上极限为一，正侧有无限大的时刻超过 $c$；用下极限还可说负侧也如此。$c=1$ 正在极限本身，不可仅由上极限的数值判断等阈或严格越过是否无限常发生。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+单位区间内从 $B_n$ 起算的增量是标准布朗运动的同律样本。反射与并集界给最大绝对偏差超过 $\sqrt{6\log n}$ 的概率不超过 $4e^{-3\log n}=4n^{-3}$，可加，故最终不超过；除以 $b(t)$ 得零极限。若把阈值取为固定有限常数，每个单位区段的越界概率是同一个正数，并且这些增量路径相互独立。第二 Borel–Cantelli 说明固定常数会被无限多区段超过，并不能替代所给的最终上界。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+$Y_t/b(t)=a [B_{ct}/b(ct)] [b(ct)/b(t)]$，后一个比例趋于 $\sqrt c$，因为 $\log\log(ct)/\log\log t\to1$。$a<0$ 时两个极限方向对调，所以总是上极限 $|a|\sqrt c$、下极限 $-|a|\sqrt c$。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+$\psi(\lambda)=\log\cosh\lambda=\lambda^2/2+O(\lambda^4)$，方差是一。若取 $\lambda=x/m$，则对 $x=o(m)$，指数是
+$-x^2/m+m[x^2/(2m^2)+O(x^4/m^4)]=-x^2/(2m)+O(x^4/m^3)$；
+余项与主项之比趋零。这里得到的是最大和的上界，不是任一天尾概率都用其反向近似。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+改权后 $ES_m$ 成为 $m\psi'(\lambda_m)=x_m+C\sqrt m$，方差为 $m\psi''(\lambda_m)$，与 $m$ 同阶。区间 $[x_m,x_m+2C\sqrt m]$ 给中心左右各 $C\sqrt m$ 的余地，Chebyshev 的失败上界约 $\sigma^2/C^2$，可用固定 $C$ 压到 $1/2$。由于 $x_m/\sqrt m\to\infty$，偏移远小于偏差阈值，$\lambda_m\sqrt m=o(x_m^2/m)$，故换回原分布时同阶主指数不变。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+$n_{k-1}/n_k\to1/q$，因为向下取整的误差各自有界；所以 $m_k/n_k\to1-1/q$。用 $x_k=(1-\delta/2)\sigma\sqrt{2n_k\log\log n_k}$ 代入 $x_k^2/(2m_k\sigma^2)$，给 $(1-\delta/2)^2/(1-1/q)$ 倍的 $\log\log n_k$。真实块比完整前缀短，所以正态型尾变小；若错用 $n_k$ 就会误以为任何 $q>1$ 都自动让概率和发散，而实际上需要块占比足够大。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+对 $0<c<1$，样本均值几乎必然无限次超过上边界，也无限次低于下边界。对 $c>1$，几乎必然存在依赖整条路径的随机 $N$，此后一直在界内。没有描述随机 $N$ 的尾分布，不能由这个最终结论控制从任意确定 $n_0$ 开始的同时覆盖概率。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+将 $s_n^2$ 写成 $n^{-1}\sum_i(Y_i-\mu)^2-(\overline Y_n-\mu)^2$。由强大数律，两项分别趋于 $\sigma^2,0$，故 $s_n\to\sigma>0$ 几乎必然。于是 $s_n$ 最终正；在此前零值的有限步随意定义归一化不影响极限。把原归一化再乘 $\sigma/s_n\to1$，而原序列最终有界且上下极限为 $\pm1$，故结果保留。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+指定次序 $101$ 的概率为 $(2)_2(3)_1/(5)_3=6/60=1/10$。共有 $\binom32=3$ 个这样的颜色次序，故前三项有两个一的概率为 $3/10$。有放回时指定次序概率为 $(2/5)^2(3/5)=12/125$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+全异概率为 $(10)_4/10^4=5040/10000=0.504$，界为 $0.496$。事件「四次中有同色」在不放回律下为零，有放回均匀律下为 $0.496$，直接见证总变差至少为此数，耦合给反向界。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+两项全一概率为零，故任一延拓的总成功数至多一。单项成功率 $a_1=(2/3)/2=1/3$，所以 $N/3$ 是总成功数的均值且不能超过一，推出 $N\le3$。长度三中放恰好一个一，位置均匀，其前两项恰有一个一的概率为 $2/3$，故达到三。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+同色 $(a,a)$ 不放回概率为 $p_a(M_a-1)/(N-1)$，有放回为 $p_a^2$，后者多 $p_a(1-p_a)/(N-1)$；$p_a=0$ 时两者都是零。异色 $(a,b)$ 不放回概率为 $p_a M_b/(N-1)=p_a p_b N/(N-1)$，不小于有放回。总质量之差为零，故总变差就是同色一组的正差之和 $(1-\sum_a p_a^2)/(N-1)$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+不放回概率为 $(10)_3/(20)_3=2/19$，有放回为 $1/8$，差为 $3/152$。碰撞上界为 $1-(20)_3/20^3=29/200=0.145$，粗的两两上界为 $3/20$，两者都大于这一个事件的差值。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+两块为 $\left(\begin{smallmatrix}1&a_1\\ a_1&a_2\end{smallmatrix}\right)$ 和 $(a_1-a_2)$，合并为 $a_1^2\le a_2\le a_1$（它也蕴含 $0\le a_1\le1$）。若两者都正，给点 $a_2/a_1\in(0,1]$ 的质量 $a_1^2/a_2\le1$，其余质量放在零。直接求一、二阶矩分别得 $a_1,a_2$。边界 $a_1=0$ 强制全质量在零。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+该多项式在区间上非负，但 $L(t(t-1/2)^2)=a_3-a_2+a_1/4=0-1/6+1/12=-1/12$。用概率测度积分不可能得负数，因此没有混合测度，也没有无限延拓。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+均匀分布的一、二阶矩为 $1/2,1/3$。另取等权两点 $1/2-1/(2\sqrt3)$、$1/2+1/(2\sqrt3)$。均值为 $1/2$，方差为 $1/12$，故二阶矩也是 $1/3$。两测度不同，但在长度二的前缀上经过相同矩给相同排列概率。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+第一块等于列向量 $(1,1/2,1/4)^\top$ 的外积。第二块的元素 $a_{i+j+1}-a_{i+j+2}=(1/4)2^{-(i+j)}$，也是 $(1,1/2)^\top$ 的外积乘 $1/4$。都半正定。任何匹配测度的方差是 $a_2-a_1^2=0$，故只能集中在其均值 $1/2$；这里有限矩就已迫使点质量。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+由下降阶乘式，$a_1=1/2,a_2=1/3,a_3=1/4,a_4=1/4$。前三个矩正是均匀分布的前三阶矩，所以三项前缀可无限延拓。对四项，第二块为
+$$
+\begin{pmatrix}1/6&1/12\\1/12&0\end{pmatrix},
+$$
+其行列式 $-1/144<0$。因此四项前缀是否可延拓，不能只由它的较短前缀是否可延拓决定。
+
+</div>

@@ -68,6 +68,12 @@
 49. [椭球与双圆盘之间的凸力矩区域，怎样统一成凸格路径的长度最小化](49_convex_toric_ech_lattice_paths_and_corner_removal.md)
 50. [高阶 ECH 容量为什么恢复面积，而最优格路径本身又会逼近力矩区域的形状](50_convex_toric_mixed_area_capacity_bounds_and_shape_limits.md)
 
+51. [几只互不相交的辛球怎样分配 ECH 序号，什么时候体积障碍已足够](51_disjoint_ball_ech_capacity_triangular_allocation_and_packing.md)
+52. [球面积参数不等时，容量首项怎样恢复总体积，次项又为何取决于整数共振](52_weighted_ball_union_capacity_lattice_asymptotics.md)
+
+53. [一条 Legendrian 纽结怎样变成四维 Stein 二手柄，为什么接触负一手术要减在接触标架上](53_legendrian_minus_one_surgery_stein_handles_and_linking_matrix.md)
+54. [相同的光滑手术框架为什么仍能得到不同的接触平面场，旋转数又怎样进入四维 Chern 数](54_stein_rotation_chern_class_d3_and_lens_spin_c_structures.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -105,3 +111,7 @@
 第四十七、四十八章以Hutchings双圆盘ECH公式为明确输入，求矩形乘积约束有限优化、正方容量闭式及球嵌入尖锐尺度；使用无理旋转统一有限网和有理预算同余格，分别严格计算次领先极限及振荡幅度。
 
 第四十九章以 Hutchings 原论文 Proposition 5.6 为明确输入，将凸 toric 容量化为支撑长度混合面积、逐格点削角及任意格点预算，从中恢复椭球与双圆盘公式；第五十章合并混合面积刚性、Pick 边界预算与内部格点近似，严格给出一般凸 toric 域有界容量误差和最优格多边形 Hausdorff 形状极限。
+
+第五十一、五十二章采用ECH不交并公式，三角数平衡精确求等球容量并验证平方数装填临界；再以Euclidean球内半整数格、余量可行性及无理/Bézout修正得到一般球并体积首项和共度次项振荡。
+
+第五十三、五十四章由接触与Seifert标架区分手术系数，引入Stein附着定理并推导交矩阵、边界余核；再明确引用旋转数Chern与d3定理，计算稳定化零结透镜边界的p−1个旋转值及固定标记Spin^c区别。

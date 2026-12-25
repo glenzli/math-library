@@ -1667,3 +1667,735 @@ $$
 它等于 $v(1,3)^\top(1,3)$，秩一。事实上每个有限时间的两个中心化时间平均也严格满足第二个为第一个的三倍，两者没有独立的涨落方向。
 
 </div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+原能量是 $(a+b)^2/\Delta$，分成两半后是 $2(a^2+b^2)/\Delta$。相减得到 $(a-b)^2/\Delta$，只有在两半增量相等，即在两半的平均斜率相同时不增加。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+每格增量为 $c\Delta_n$，所以 $E_n=c^2\sum_i\Delta_n=c^2T$，而 $S_n=c\sum_i(X_{t_i}-X_{t_{i-1}})=cX_T$。所有网格上的密度都已经等于 $e^{cX_T-c^2T/2}$，也就是整条路径密度。在第十一章的指数鞅中取倾斜系数为 $c$，原坐标在新律下增加正漂移 $ct$，符号一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+第一格趋势增量为 $2^{-n\alpha}$，贡献为 $2^{n(1-2\alpha)}$。当 $\alpha=1/2$ 时这一格贡献为 1，但 $f'(t)=\tfrac12t^{-1/2}$ 的平方积分发散，故定理 34.1 的总能量无界。也可直接验算：第 $i$ 格的能量为 $(\sqrt i-\sqrt{i-1})^2=1/(\sqrt i+\sqrt{i-1})^2\ge1/(4i)$，加到 $2^n$ 产生发散的调和和。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+导数是 $c1_{\{t>T/2\}}$，能量为 $c^2T/2$，随机积分为 $c(X_T-X_{T/2})$。所以密度为 $\exp\{c(X_T-X_{T/2})-c^2T/4\}$，只使用最后半段的总增量。前半段两种律相同；最后半段的中间形状在给定总增量后无需再调整权重。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$\mathbb P$ 下标准化为 $S_n/\sqrt{E_n}\sim N(0,1)$，错误概率 $\Pr(N(0,1)>\sqrt{E_n}/2)=\Phi(-\sqrt{E_n}/2)$。$\mathbb Q_f$ 下先减去均值 $E_n$，得到相同的左尾概率。若 $E_n\to\infty$，两种错误概率都趋零，但趋零不是说对一条固定路径只错有限多次。证明用能量至少为 $k^2$ 的确定子列，使误差界可求和，再用 Borel–Cantelli 得到几乎必然的路径事件。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+旧密度为 $p_{1/2}(x)$，乘 $p_{1/2}(-x)/p_1(0)$ 后为 $\sqrt{2/\pi}\exp(-2x^2)$，即均值零、方差 $1/4$ 的正态密度。方差比未条件化时的 $1/2$ 小。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+均值是 $(t/T)y=t$，所以两个均值分别为 $1/2$、$3/2$。协方差为 $\min(s,t)-st/T=1/2-(1/2)(3/2)/2=1/8$。指定终点改变的是原布朗读数间的共同随机波动，不只改变均值。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+置 $u=T-t$。由 $\log h=-\tfrac12\log(2\pi u)-(y-x)^2/(2u)$ 得
+$$
+ \frac{\partial_t h}{h}=\frac1{2u}-\frac{(y-x)^2}{2u^2},
+ \qquad
+ \frac{\partial_x^2h}{h}=\frac{(y-x)^2}{u^2}-\frac1u .
+$$
+两项按反向热方程相消。空间对数导数为 $(y-x)/u$，故 $dZ_t$ 中 $dW_t$ 的系数是 $Z_t(y-W_t)/(T-t)$。当前位置在终点左边时它为正，与桥漂移向右一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+若一致可积，则沿任意 $t_k\uparrow T$，几乎必然趋零会连同一致可积推出 $L^1$ 趋零，于是期望趋零，与恒为一矛盾。等价只对每个 $t<T$ 的前缀分别成立，不能自动传到增加至终点的事件族；整条路径能判断的事件 $\{X_T=y\}$ 在桥律下必真、在原布朗律下概率零。事实上它也可由前缀逼近，正因为密度没有可用的 $L^1$ 极限，不能把前缀结论直接交换到这个极限事件上。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+两种过程均值都是 $(t/T)y$，但确定平移保留方差 $t$；桥的方差是 $t(1-t/T)$，在 $T$ 变为零。线性趋势的斜率 $y/T$ 平方可积，由定理 34.1，确定平移在全时域有严格正的密度。桥对原律则在全时域奇异，只有不含终点的各段前缀可用（35.2）赋权。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+常漂移的导数为零，且 $X_t^x=x+b_0t+\sigma B_t$。式（36.1）给
+$$
+ \partial_x P_t f(x)=\frac1{\sigma t}\mathbb E[B_t1_{\{B_t>-(x+b_0t)/\sigma\}}]
+ =\frac1{\sigma\sqrt t}\varphi\!\left(\frac{x+b_0t}{\sigma\sqrt t}\right),
+$$
+其中 $\varphi$ 是标准正态密度；后一等号积分用 $\int_z^\infty u\varphi(u)\,du=\varphi(z)$ 及偶对称。直接对 $\Phi((x+b_0t)/(\sigma\sqrt t))$ 求导也得到相同答案。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+用 $\widetilde X_s=X_s^x+\epsilon\gamma_s v$，得到
+$u_s^\epsilon=\sigma^{-1}[b(X_s^x)-b(\widetilde X_s)+\epsilon\gamma_s'v]$。
+由于 $\gamma$ 和 $\gamma'$ 有界，换测度条件仍满足。$-u_s^\epsilon/\epsilon$ 收敛到 $\sigma^{-1}[\gamma_s Db(X_s^x)v-\gamma_s'v]$，故一阶权重是以此为被积函数的 Itô 积分。取 $\gamma_s=1-s/t$ 便回到（36.1）。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+边界条件给 $\int_0^t\gamma_s'ds=-1$，Cauchy–Schwarz 给 $1\le t\int_0^t|\gamma_s'|^2ds$。等号恰在 $\gamma'$ 几乎处处恒为 $-1/t$ 时成立，此时 $\gamma_s=1-s/t$。常漂移时没有 $Db$ 项，权重方差为 $\|\sigma^{-1}v\|^2\int_0^t|\gamma_s'|^2ds$，所以这条直线实现最小方差（$v=0$ 时各种权重均为零）。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+随机积分权重的期望为零，所以减任一确定常数不会改变（36.1）。取 $a=P_t f(x)$，用 Cauchy–Schwarz 及原证明的随机积分均方界，得到
+$|\partial_v P_t f(x)|\le\sqrt{\operatorname{Var}(f(X_t^x))}\|\sigma^{-1}\|\|v\|(t^{-1/2}+L\sqrt{t/3})$。
+权重与 $f(X_t^x)$ 不必相互独立。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+令 $g(s)=P_t f(x+s(y-x))$，$0\le s\le1$。定理给它在这一方向可微，而导数绝对值至多 $\|f\|_\infty\|\sigma^{-1}\|\|y-x\|(t^{-1/2}+L\sqrt{t/3})$。一元均值定理给 $|g(1)-g(0)|$ 的同一上界，得到全空间 Lipschitz 常数去掉 $\|y-x\|$ 的因子。不要求 $f$ 连续，因为一开始微分的是概率权重。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$Q_t=\sigma^2\int_0^t e^{-2\lambda(t-s)}ds=\sigma^2(1-e^{-2\lambda t})/(2\lambda)$，单位初始方向的终点移位为 $e^{-\lambda t}$。由（37.3），最小平方能量是
+$2\lambda e^{-2\lambda t}/[\sigma^2(1-e^{-2\lambda t})]$，在 $t\downarrow0$ 时渐近于 $1/(\sigma^2t)$，因此导数最大值的尺度为 $t^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+终点均值的位移为 $w=(a+tb,b)^{\mathsf T}$。代入例 37.2 的矩阵逆，得到
+$$
+ w^{\mathsf T}Q_t^{-1}w
+ =\frac{12(a+tb)^2}{t^3}-\frac{12(a+tb)b}{t^2}
+       +\frac{4b^2}{t}
+ =\frac{12a^2}{t^3}+\frac{12ab}{t^2}+\frac{4b^2}{t}.
+$$
+不能把位置与速度的两个单独能量直接相加；传播后的两个终点方向在 $Q_t^{-1}$ 标定下不正交。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+末端核为 $(t-s,1)^{\mathsf T}$，且 $Q_t^{-1}(1,0)^{\mathsf T}=(12/t^3,-6/t^2)^{\mathsf T}$。所以 $u_*(s)=6/t^2-12s/t^3$。速度位移为 $\int_0^t u_*(s)\,ds=6/t-6/t=0$；位置位移为
+$\int_0^t(t-s)u_*(s)\,ds=(6/t^2)(t^2/2)-(12/t^3)(t^3/6)=1$。前半段的正推力累积了位置变化，后半段负推力撤回了速度偏差。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+终点随机差只有 $(0,B_t)$，故 $Q_t=\operatorname{diag}(0,t)$，值域是速度轴。取 $f(x,v)=1_{\{x>0\}}$，因为 $X_t=x$ 恒成立，$P_t f(x,v)=1_{\{x>0\}}$ 仍在 $x=0$ 跳跃。布朗噪声没有借由漂移传入位置。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+固定基点均值 $\mu=e^{At}x$，取 $f(z)=\operatorname{sgn}[w^{\mathsf T}Q_t^{-1}(z-\mu)]$。式（37.2）中的乘积于是变成 $|w^{\mathsf T}Q_t^{-1}G_t|$。括号中为中心高斯，方差 $w^{\mathsf T}Q_t^{-1}w$，故绝对值期望为 $\sqrt{2/\pi}\sqrt{w^{\mathsf T}Q_t^{-1}w}$。使 $\mu$ 跟着初值改动会改变被测试的函数；那计算的是一族不同函数沿不同概率律变化，而不是 $P_t$ 对固定 $f$ 的初值偏导。
+
+</div>
+
+
+## 第三十八章　布朗桥的反射与越界概率
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+两端到上界的距离都是 1，且 $\sigma^2h=1$，故条件概率为 $e^{-2}$。只看这两个读数不会看到任何一个达到 1，按网格判为未越界；这漏掉了中间上穿后又回零的路径。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+式（38.1）的指数为 $-2\cdot1\cdot(1/2)/2=-1/2$，所以概率 $e^{-1/2}$。若仍条件于相同端点，加常漂移不会改变概率：它影响终点出现的概率，但在给定终点后已被同段的线性插值扣除。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+将过程取相反数，碰下界 $a$ 变成碰上界 $-a$。交换后两端到上界的距离分别是 $x-a,y-a$，故概率为 $\exp[-2(x-a)(y-a)/(\sigma^2h)]$。用的是标准布朗运动的符号对称，或给定两端时桥残差的符号对称。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+要求 $\exp[-2d_1d_2/(\sigma^2h)]\le1/20$，取对数后得到
+$$
+ h\le\frac{2d_1d_2}{\sigma^2\log20}.
+$$
+如果端点未固定，则 $d_1,d_2$ 本身随机，也可能有端点已越界。此式只是在给定这一对在界内端点时的约束，不是对它们所有可能值的无条件界。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+此时 $y-x=0$、$y+x-2a=L$。除以自由密度 $p_h(0)$，得
+$$
+ \sum_{k\in\mathbb Z}\left[
+ e^{-(2kL)^2/(2\sigma^2h)}
+ -e^{-((2k+1)L)^2/(2\sigma^2h)}
+ \right].
+$$
+每个高斯项的归一化常数都相消。这是留在区间的条件概率；越两面中任一面的概率应当用 1 减去它。
+
+</div>
+
+## 第三十九章　有限网格桥修正与条件模拟
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+每段长 $1/2$，两端离上界都是 $1/2$，故两个 $q_i$ 同为 $\exp[-2(1/2)^2/(1/2)]=e^{-1}$。给定读数后桥段独立，整体越界概率是 $1-(1-e^{-1})^2=2e^{-1}-e^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+该中间点与相邻两段的读数都属于条件资料。其一侧的区间已有在界外的端点，至少这一段的 $q_i=1$，所以“不越界概率”的乘积为零。只给定起终点时没有这个信息，中间点仍随机，并未确定一定越界。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+令整体真实越界概率为 $p$。带额外抽签的输出是独立伯努利变量，平均值的方差是 $p(1-p)/n$；平均 $Q_i$ 的方差是 $\operatorname{Var}(Q)/n$。两者差为 $\mathbb E[Q(1-Q)]/n$，当且仅当网格下存在正概率的真正不确定情形 $0<Q<1$ 时严格大于零。两者的均值都是 $p$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+第三段首次越界须前两段都没越界，条件概率为 $(9/10)(2/3)(1/2)=3/10$。整段从未越界再乘第三段也不越界的概率；本题第三段越界与否同为 $1/2$，结果也是 $3/10$。两个事件不同，只是数值碰巧相同。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+中点为 $B_{1/2}-(1/2)B_1$，中心为零，方差为 $1/2-(1/2)^2=1/4$，故服从 $N(0,1/4)$。加入中点后，（39.1）给条件于这个更细网格的越界概率；再用全期望对中点积分，就恢复只给定端点时的越界概率。按（38.1）它是 $e^{-2}$，与计算时有无先引入中点无关。
+
+</div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+精确一步为 $x+bh+\sigma(W_h-W_0)$，布朗增量服从 $\sqrt h G$，所以两种一步分布相同。在常系数下 $L=b\partial_x+(\sigma^2/2)\partial_x^2$，可直接相乘得到 $L^2f=b^2 f''+b\sigma^2 f'''+(\sigma^4/4)f^{(4)}$，恰为 $2\mathcal Af$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+在 0 处 $b(0)=0$，只剩 $\mathcal Af(0)=f^{(4)}(0)/8=1/8$。又 $Lf(x)=-\sin^2 x-\cos x/2$，故 $(Lf)''(0)=-2+1/2=-3/2$；从而 $L^2f(0)=(Lf)''(0)/2=-3/4$，$\tfrac12L^2f(0)=-3/8$。局部差是 $(1/8+3/8)h^2+O(h^3)=h^2/2+O(h^3)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+两项为 $(Q_h-P_h)P_h+Q_h(Q_h-P_h)$，展开得 $Q_hP_h-P_h^2+Q_h^2-Q_hP_h=Q_h^2-P_h^2$。中间项以相同顺序出现并抵消，不需要交换。每一步的算子差都作用于不同的函数和状态分布；即使算子碰巧交换，也一般要保留转移因子，不能把第一步差直接乘以 $n$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+不能直接套用：函数 $f(x)=\mathbf1\{x>a\}$ 不连续，Euler 一步的六阶导数余项无从使用，精确步的 $L^3f$ 也没有这里假设的有界导数意义。若要控制这种尾概率，可另加平滑性与反集中条件，或用平滑上下包络分析；本章的命题本身不保证同样的一阶。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+四次展开后偶数个 $G$ 的项才保留；$\mathbb E G^2=1,\mathbb E G^4=3$，所以四阶矩为 $b^4h^4+6b^2\sigma^2h^3+3\sigma^4h^2$。若含一个或三个 $G$，会产生半整数次幂，但这些项的期望都是零。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+连续平稳方差 $v=4/(2\cdot2)=1$。显式递推系数 $1-\alpha h=1/2$，平稳方差 $v_h=v/(1-\alpha h/2)=4/3$。若 $h=1$，递推系数为 $-1$，位于稳定边界，噪声方差逐步累加，没有平稳分布。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+方差是非负项的部分和 $\sigma^2h\sum_{\ell=0}^{j-1}a^{2\ell}$。当 $|a|<1$ 时，部分和单调趋于 $\sigma^2h/(1-a^2)=v_h$；在 $a=0$ 时第一步即达到极限，未必严格单调。对固定的正步长，$v_h>v$，所以把步数增加并不能消除这份离散偏差。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+梯形格式的系数为 $(1-3/2)/(1+3/2)=-1/5$，而精确采样为 $e^{-3}>0$。两者平稳时都是 $\mathcal N(0,v)$，所以只比较单点直方图会看不出这种相邻相关的符号差异。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+对充分小的 $h$，有 $j\log(1-\alpha h)=-\alpha T-\alpha^2Th/2+O(h^2)$，故 $a^j=e^{-\alpha T}(1-\alpha^2Th/2+O(h^2))$。将其乘相同初始均值，再减 $e^{-\alpha T}$ 乘该均值，差为 $O(h)$。若初始均值为零，两边均值始终为零，实际差精确是零。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+置 $x_h=\alpha h/2$。共同分母 $(1-x_h/2)(1-x_h)$ 下，$2/(1-x_h/2)-1/(1-x_h)-1$ 的分子为
+$2(1-x_h)-(1-x_h/2)-(1-x_h/2)(1-x_h)=-x_h^2/2$。
+故 $2v_{h/2}-v_h-v=-v x_h^2/[2(1-x_h/2)(1-x_h)]$。首项为 $-v\alpha^2 h^2/8$，在稳定的正步长区间内严格偏低。
+
+</div>
+
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+(42.2) 给变换坐标的误差上界 $e^{L_gT}\epsilon$，再用 $\Phi$ 的 Lipschitz 常数 $C$ 得原坐标上界 $Ce^{L_gT}\epsilon$。若 $b=0$，$g=0$，变换坐标就是原驱动加同一个初值，故指数因子可换成 1。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+扩散项为 $(2+\sin X_t)dW_t$，Itô 漂移为 $(2+\sin X_t)\cos X_t/2$，在 0 等于 1。普通方程的漂移是 Stratonovich 记法下的漂移；换成 Itô 表达式时，二次变差给了额外项。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$W_t\sim N(0,t)$，$\mathbb E e^{W_t}=e^{t/2}$，两者的期望分别为 $x_0e^{t/2}$、$x_0$。第二个是零漂移的 Itô 解；$t>0,x_0>0$ 时两期望不同。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+每段长 $h_i$，独立高斯增量的平方方差是 $2h_i^2$，总方差为 $2\sum_i h_i^2\le2T|\pi|$；总均值为 $\sum_i h_i=T$，所以平方和均方收敛到 $T$。有限和的精确差是平方和的一半，故极限为 $T/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+普通链式意义的 Stratonovich 写法是 $df(X)=f'(X)b(X)\,dt+f'(X)\sigma(X)\circ dW$。Itô 写法的同一漂移须加 $[f'(X)\sigma(X),W]_t$ 的半个密度，即 $\tfrac12(f''(X)\sigma(X)+f'(X)\sigma'(X))\sigma(X)$。直接用 (42.3) 的 Itô 公式也给相同结果。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+两条水平边的 $dy=0$；右边向上贡献 $(a+u)v$，左边向下贡献 $-av$，故总和为 $uv$。先竖后横会反过来沿同一矩形，故积分变成 $-uv$。平移 $(a,b)$ 不影响这两种带符号的答案。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+每段两个分量独立零均值，增量积的均值为零、平方期望为两个长度方差的乘积 $h_i^2$。不同段独立，交叉项期望为零，故末端方差为 $\sum_i h_i^2$。某个过程可能中途偏离很大最后又回去，仅控末端不能直接控制最大偏离；利用部分和是鞅，Doob 均方最大不等式给网格最大平方期望至多末端方差的四倍。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+每圈边长 $\sqrt{T/n}$，周长 $4\sqrt{T/n}$；总周长 $4\sqrt{nT}$ 发散，但每圈的最大位移仍趋零。每圈面积为 $T/n$，总面积增量为 $T$。所以一致路径误差、总变差和积分面积各有自己的尺度。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+$V_1V_2f=f_{xy}+f_z+xf_{xz}$，而 $V_2V_1f=f_{yx}+xf_{zx}$；二阶偏导可交换，差为 $f_z$。所有圈反向会使 $\alpha(t_{i+1}-t_i)$ 逐段换成相反数，故漂移修正从 $\alpha t$ 变成 $-\alpha t$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+写 $\Delta W_i^1=A_i,\Delta V_i=B_i$，两个独立 $N(0,h_i)$ 增量使交叉积为 $\rho A_i^2+\sqrt{1-\rho^2}A_iB_i$。均值 $\rho h_i$，中心化后方差为 $2\rho^2h_i^2+(1-\rho^2)h_i^2=(1+\rho^2)h_i^2$，两个中心项的交叉期望为零。网格中心部分和是鞅，其最大值依概率趋零；故式 (43.1) 第二项趋于 $\rho t/2$，第一项仍趋于 Itô 积分。直线极限为 $\int_0^t W^1_s\,dW^2_s+\rho t/2$。小圈贡献的 $\alpha t$ 不变，新极限再加 $\alpha t$。
+
+</div>
+
+
+## 第四十四章　看着一段没碰零的布朗路径，前后两个零点在哪里
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+按定义换序（非负被积函数），
+$$
+\int_0^\infty e^{-s g}U(dg)
+=\int_0^\infty \mathbb E e^{-s T_\ell}\,d\ell
+=\int_0^\infty e^{-\ell\sqrt{2s}}\,d\ell
+=\frac1{\sqrt{2s}}.
+$$
+而 $\int_0^\infty e^{-sg}(2\pi g)^{-1/2}dg=1/\sqrt{2s}$，由伽马积分 $\Gamma(1/2)=\sqrt\pi$。二者相符。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$\operatorname{Beta}(1/2,1/2)$ 的均值为 $1/2$、方差为 $1/8$（也可代 $x=\sin^2 u$ 积分），故 $\mathbb E G_t=t/2$、$\operatorname{Var}(G_t)=t^2/8$。$\Pr(G_t\le t/4)=(2/\pi)\arcsin(1/2)=1/3$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+固定 $d>t$，对 $g\in(0,t)$ 积分，令 $w=\sqrt{g/(d-g)}$，则 $g^{-1/2}(d-g)^{-3/2}dg=2\,dw/d$，故
+$$
+p_{D_t}(d)=\frac{\sqrt{t}}{\pi d\sqrt{d-t}},\quad d>t.
+$$
+以 $x=t/d$ 换元得到 $1/[\pi\sqrt{x(1-x)}]$，$0<x<1$。所以 $t/D_t$ 与 $G_t/t$ 同为弧正弦分布，但彼此并不独立。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$D_t>t+h$ 等价于 $t/D_t<t/(t+h)$，故概率为 $(2/\pi)\arcsin\sqrt{t/(t+h)}$。当 $h$ 大时为 $2\sqrt t/(\pi\sqrt h)$ 的首项，积分于 $h$ 发散，因此 $\mathbb E(D_t-t)=\infty$；这也与对每个年龄固定的余量尾律相符。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+给定 $G_t=g$、$a=t-g$，比例 $V=a/(a+R)$。对 $0<v<1$，事件 $V\le v$ 等价于 $R\ge a(1/v-1)$，条件概率为 $\sqrt v$。这是 $\operatorname{Beta}(1/2,1)$，均值 $1/3$，而且条件分布不含 $g$，所以 $V$ 与 $G_t$ 独立。原来的时间余量 $R$ 并没有因此与 $G_t$ 独立。
+
+</div>
+
+## 第四十五章　只知道最后零点，与知道前后零点，看到的高度不同
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+Rayleigh 标准高度的平方是均值二的指数变量，所以 $\mathbb E[B_t^2\mid G_t=g]=2(t-g)$。而 $\mathbb EG_t=t/2$，平均得 $2(t-t/2)=t$，与标准布朗运动的二阶矩一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+取反整条布朗轨迹不改律，保留全部零点及高度绝对值，却把符号反转。对 $(G_t,D_t,|B_t|)$ 的任何可测事件 $A$，与正号、负号相交的概率相同；因为 $B_t=0$ 概率为零，两者都等于 $\Pr(A)/2$，故独立且两号各半。单有总体均值零只提供一个平均约束，并没有比较每个此类事件内部的两种符号权重。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+该高度平方是三个独立、方差 $v=(t-g)(d-t)/(d-g)$ 的中心高斯平方之和，故条件期望为 $3v$。若 $t$ 取游程中点，则 $v=(d-g)/4$，所求为 $3(d-g)/4$。这是由密度取出的条件版本，不是对概率为零的精确端点事件直接取比值。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+令 $a=t-g$。相乘后对 $x>0$ 积分，
+$$
+p_{R\mid g}(r)
+=\frac1{a\sqrt{2\pi}\,r^{3/2}}\int_0^\infty
+x^2 e^{-x^2(1/a+1/r)/2}\,dx
+=\frac{\sqrt a}{2(a+r)^{3/2}}.
+$$
+最后用 $\int_0^\infty x^2 e^{-x^2/(2v)}\,dx=\sqrt{\pi/2}\,v^{3/2}$。从 $r$ 积到无穷给 $\sqrt{a/(a+r)}$，与按游程跳长得到的结果相同。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+给定两个确定零端点、没有吸收约束的桥在中间为 $\mathcal N(0,v)$，故绝对值二阶矩为 $v$。若已知是同一段游程，两端之外的内部不能再有零点，条件绝对值才有 Maxwell 型密度，二阶矩 $3v$。任意内部时刻 $v>0$，两个矩不同，已足以排除把两种条件律混用。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+正半轴的密度为 $2p\varphi_t(y)$，所以正号概率为 $p$，而 $EX_t=(p-q)E|W_t|=(2p-1)\sqrt{2t/\pi}$。$p=1/2$ 给对称普通布朗分布，零均值；$p=1$ 全为正（正时刻零概率处除外），均值是反射过程的半正态均值。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+在 $x>0,y<0$ 时，尚未到零不可能到达终点，这一侧密度为 $2q\varphi_t(x+|y|)$。积分得 $2q[1-\Phi(x/\sqrt t)]$。普通反射原理给时间 $t$ 内碰零概率 $2[1-\Phi(x/\sqrt t)]$；若碰过零，给包含终点的新游程赋负号的条件概率为 $q$，两者相乘即上述结果。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+（46.2）的一阶根号项系数为 $p a_+-q a_-$，若非零，除以 $t$ 后发散；若为零，局部本来线性，两侧二阶导数均零，故商趋零。$f(x)=x$ 附近的斜率都是一，只在 $p=q=1/2$ 时配平。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+共享同一个反射路径，每段游程用同一个均匀数 $U$，在 $U\le p_i$ 的模型给正号，否则给负号。阈值有序，因而两条路径在每段都按所述顺序排列；零点和初始不碰零段也一致。无符号路径的体积与时间全被保留，所以各自的游程区间长度律没有任何变化。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+令 $w(x)$ 为给定测度的分段密度。两点同侧时，核由 $y-x$ 的偶函数及 $|x|+|y|$ 的项构成，交换对称，$w$ 也同值。若 $x>0>y$，两个方向的核分别为 $2q\varphi_t(x+|y|)$ 和 $2p\varphi_t(x+|y|)$；乘起点的权重后均为 $2pq\varphi_t(x+|y|)$。故 $w(x)k_t(x,y)=w(y)k_t(y,x)$，积分且用核总质量一得测度不变。但该测度在实轴上质量无穷，不能据此归一化得到平稳概率分布。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+此时 $c_+=c_-=\lambda+s$，式（47.2）分子的因子为 $(\lambda+s)^{-1/2}$，分母为 $(\lambda+s)^{1/2}$，结果 $\lambda/(\lambda+s)$。指数时钟的拉普拉斯变换也是此值，因为指数中的占用量正好 $sT$。两侧加同样的罚率看不见 $p$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+（47.4）左边为 $1-sER+s^2 ER^2+O(s^3)$。右边分子为 $1-ps/2+3ps^2/8+O(s^3)$、分母为 $1+ps/2-ps^2/8+O(s^3)$，相除得 $1-ps+(p+p^2)s^2/2+O(s^3)$，故方差 $pq/2$。另外每个正时刻在正侧概率为 $p$，把指示量积分后再取均值得 $E A_t^+=pt$，也可独立求均值。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$P(H\le h)=2\arctan(h)/\pi$，其唯一中位数是一。$R=p^2/(p^2+q^2 H^2)$ 是 $H$ 的单调递减函数，故中位数为 $p^2/(p^2+q^2)$。在 $p=3/4$ 时，该值是 $9/10$，均值为 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+给所有游程改号，把 $p$ 改成 $q$，固定时长正侧比例也变为旧负侧比例 $1-R$。公式中 $f_q(r)=f_p(1-r)$，验证了同一变换。$p=0$ 时只取负侧，$R=0$；$p=1$ 时只取正侧，$R=1$，都是退化分布。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+由密度，$r\downarrow0$ 时 $f_p(r)\sim(q/(\pi p))r^{-1/2}$，$r\uparrow1$ 时 $f_p(r)\sim(p/(\pi q))(1-r)^{-1/2}$。积分给
+$$
+ P(R\le\epsilon)\sim\frac{2q}{\pi p}\sqrt\epsilon,\qquad
+ P(R\ge1-\epsilon)\sim\frac{2p}{\pi q}\sqrt\epsilon.
+$$
+正侧近乎全占与负侧近乎全占的概率之比趋于 $(p/q)^2$。两边都有平方根尾，偏斜改变的是常数及其比例，而非尾指数。
+
+</div>
+
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+对 $x>0$，
+$E_{\mathbb Q_x}[1/R_T]=\int_0^\infty y^{-1}q_T(x,y)\,dy=x^{-1}\int_0^\infty p_T^+(x,y)\,dy=S_T(x)/x$。
+其极限为 $\sqrt{2/(\pi T)}$。直接在 $q_T(0,y)$ 上积掉一个 $y$ 也得到这个值，乘 $\sqrt{\pi T/2}$ 正好为 1。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+令 $t=T$，把 $S_0(y)=1$ 代入，入口密度成为 $y e^{-y^2/(2T)}/T$。因此 $P(M_T<a)=1-e^{-a^2/(2T)}$；等价地 $M_T^2/(2T)$ 是均值为一的指数变量，所以 $E M_T^2=2T$。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+事件“路径的零时刻值为零”在 $\mathcal M_T$ 下概率 1，在任一正初值条件律下为 0，故 $\sup_A|P(A)-Q(A)|=1$。弱收敛只要求有界连续路径函数的期望收敛，这个事件的指示函数不连续；固定正时刻是连续的坐标映射，其边缘弱收敛完全相容。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+$\bigl(T^{-1/2}R_{Ts}\bigr)$ 在 $\mathbb Q_0$ 下是单位时间尺度的同一个三维 Bessel。权重 $\sqrt{\pi T/2}/R_T$ 在新尺度上写成 $\sqrt{\pi/2}/(R_T/\sqrt T)$，恰等于单位长度的 Imhof 权重。因此缩放后得到 $\mathcal M_1$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+记 $\phi$ 为标准正态密度、$v=T-s$。漂移为
+$2\phi(x/\sqrt v)/[\sqrt v\{2\Phi(x/\sqrt v)-1\}]$。
+当 $v\to\infty$、$x$ 固定，分子与分母中的正态函数可在零点展开，漂移趋于 $1/x$。这是三维 Bessel 的漂移，符合第 29 章的长期存活条件极限；只要要求还活很久，中间高度便继续被加权。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+每个高斯桥坐标的方差为 $s(1-s/T)$，只有第一个坐标的均值是 $(s/T)y$。所以条件均值为
+$3s(1-s/T)+(s/T)^2y^2$。用 $E Y^2=2T$ 平均，得 $3s(1-s/T)+2s^2/T=3s-s^2/T$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+两点的共同协方差矩阵为 $(T/9)\begin{pmatrix}2&1\\1&2\end{pmatrix}$，因为对角线 $s(1-s/T)$ 为 $2T/9$，且 $T/3-(T/3)(2T/3)/T=T/9$。对第一个坐标加均值 $(y/3,2y/3)$，另两个坐标均值为零，三组独立地抽取；各时刻把三分量取欧氏范数即可。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+抽截断的 Rayleigh 变量 $Y$，即按 $Y\le\epsilon$ 条件取样，再用一个独立的三维桥做（49.1）。同一个桥的范数给正游程；两条路径的一致差至多 $Y\le\epsilon$。该端点事件本身的概率为 $1-e^{-\epsilon^2/(2T)}$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+给定 $M_T=Y$，$M_T^2=Y^2$ 是常数，故条件协方差确为零。但无条件协方差还含 $E[M_s^2\mid Y]$ 与 $Y^2$ 的协方差，它等于 $(s/T)^2\operatorname{Var}(Y^2)=(s/T)^2(2T)^2=4s^2$。遗漏的是共同随机端点导致的相关性。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+固定 $s>0$ 时，轴向确定距离 $(s/T)y$ 趋于无穷，范数相对此距离的一阶波动是轴上的桥坐标，故极限为 $N(0,s(1-s/T))$。在全区间上该确定距离在 $s=0$ 恒为零，不能以同一个正下界展开。证明分别在离开零点的紧时间段展开、在靠近零点的一段用桥路径的连续性控制，才能得到一致路径极限。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+$dA=(XdY-YdX)/2$，故 $d[X,A]=-Y\,ds/2$、$d[Y,A]=X\,ds/2$，因 $d[X,Y]=0$。平方得到 $d[A]=(X^2+Y^2)\,ds/4$。两个交叉导数项 $\partial_{xa}$ 与 $\partial_{ya}$ 在提出 $e^{i\lambda a}$ 后给 $-i\lambda y\partial_x/2+i\lambda x\partial_y/2$，即旋转项。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+两个交叉积分的协变差为零，由等距
+$$
+\mathbb E A_t^2=\tfrac14\int_0^t (s+s)\,ds=t^2/4.
+$$
+均值为零。特征函数展开为 $1-\lambda^2t^2/8+O(\lambda^4)$，负的二阶导数也是 $t^2/4$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+布朗缩放令 $A_t$ 同分布于 $tA_1$。两个坐标都乘 $\sigma$ 时，位置和增量各乘一次，故面积同分布于 $\sigma^2t A_1$。特征函数为 $1/\cosh(\lambda\sigma^2t/2)$。端点是一个坐标值，尺度为 $\sigma\sqrt t$，不含两次乘积。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+反射保留 $|B_t|$、保持布朗运动的律，却将 $A_t$ 变为 $-A_t$，故变换等于其复共轭。积分终点密度相当于令径向参数 $a=0$，得总质量 $1/\cosh(kt)$；也可直接对方差为 $\tanh(kt)/k$ 的高斯密度积分。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+分母为 $1+at+k^2(t^2/2+at^3/6)+O(k^4)$，其中 $k^2=\lambda^2/4$。倒数后取负的二阶导数，得到
+$$
+\mathbb E[A_t^2e^{-a|B_t|^2/2}]
+=\frac{t^2/4+at^3/12}{(1+at)^2}.
+$$
+交换微分和期望可用平方可积性，因为径向权重不超过一。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$|z|^2=5$，给终点的方差为 $(4+10)/12=7/6$；终点零时是 $4/12=1/3$；无条件时是 $4/4=1$。这些差别不能用面积条件均值不同来解释，三个均值都是零。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+要使均方根不超过 $0.1$，均方上界须不超过 $0.01$。当 $|z|=2$，要求 $m\ge 5/(0.02\pi^2)$，最小整数为 $26$。$z=0$ 时改为 $m\ge1/(0.02\pi^2)$，最小整数为 $6$。这是用积分上界选出的最小整数，不一定是精确尾和条件下的最小整数。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+$G\mapsto-G$ 保持桥律和面积 $A_t^0$，但将附加线性量翻号，故乘积期望为零。每个坐标的时间积分方差为
+$$
+\int_0^t\int_0^t(\min(u,v)-uv/t)\,du\,dv=t^3/3-t^3/4=t^3/12.
+$$
+两坐标独立，权重为 $z_2/t,-z_1/t$，故线性量方差为 $t|z|^2/12$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+$|B_t|^2/t$ 为 $\chi_2^2$，所以指数项对终点平均为 $1/[1+(b\coth b-1)]=1/(b\coth b)$。再乘 $b/\sinh b$ 得 $1/\cosh b$；$b=0$ 时由连续性得一。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+逐段将位置写为 $B_{t_j}$ 加从零开始的相对路径，常量项的面积贡献为 $B_{t_j}\wedge\Delta B_j/2$，另有该段相对面积。给定网格，各段剩余是独立的布朗桥（各段增量原本独立，段内桥与该段末增量独立）。每段相对面积的条件均值为零，故条件均值只剩网格多边形式。每段相对面积的条件方差为 $(h_j^2+h_j|\Delta B_j|^2)/12$，独立相加即得全程条件方差。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**解 52.1。** 由 $A_{T_t}=t$ 得 $t-T_t=\theta L_{T_t}^0(B)$，而钟的变量替换把右项认作 $\int_0^t\mathbf1\{X_v=0\}\,dv$。正测度的点集并不必然含区间。若 $X$ 在一段开时间内始终为零，严格递增且连续的 $T$ 会把它映成原时间中的开区间，布朗路径不能在整个区间恒为零。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**解 52.2。** 右出口概率分别为 $1/2$ 与 $3/4$。平均时间从 $x=0$ 出发为 $4+(1/2)\cdot2=5$；从 $x=1$ 出发为 $4-1+(1/2)\cdot(2-1)=7/2$。出口概率没有受时钟加时影响，平均出界时间却包含正的局部时项。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**解 52.3。** 零点两侧斜率分别为 $f'(0+)=-b,f'(0-)=b$，故 $Gf(0)=-b/\theta$。零点之外二阶导数为 $b^2e^{-b|x|}$，故 $Gf(x)=b^2e^{-b|x|}/2$。局部鞅公式允许这些有界分段项及斜率跳跃；但两侧的生成元极限为正的 $b^2/2$，不等于负的零点值，因此不满足用于连续生成元值的接口条件。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**解 52.4。** 离开零点时 $f''=2$；零点的斜率差为 $2\theta$，除以 $2\theta$ 同样为一。若 $\tau$ 是有界区间的首次退出时间，则
+$$
+X_{t\wedge\tau}^2+\theta|X_{t\wedge\tau}|-x^2-\theta|x|-(t\wedge\tau)
+$$
+是鞅。局部鞅在这里可以取期望，因为停止在有界区间后随机积分系数有界，而 $t$ 有限。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**解 52.5。** 用停止的布朗鞅有 $2p-(1-p)=0$，故右出口概率 $p=1/3$。原钟的平均出口时间等于 $\mathbb E B_\rho^2=(1/3)4+(2/3)1=2$；由 Tanaka，$\mathbb E L_\rho^0(B)=\mathbb E|B_\rho|=(1/3)2+(2/3)1=4/3$。因此新钟上的平均时间为 $2+4\theta/3$。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**解 53.1。** $\kappa=\sqrt{2\lambda}=2$。指数时刻值为 $\lambda\theta e^{-\kappa|x|}/(\kappa+\theta\lambda)=e^{-2|x|}/2$，所以从零出发为 $1/2$，而从一出发为 $e^{-2}/2$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**解 53.2。** 对 Lebesgue 部分，第一项积分为 $2/\kappa^2=1/\lambda$，第二项扣去 $(2/\kappa^2)[\theta\lambda/(\kappa+\theta\lambda)]e^{-\kappa|x|}=\theta e^{-\kappa|x|}/(\kappa+\theta\lambda)$。原子贡献恰是这里扣掉的数，所以总积分为 $1/\lambda$；若忽略原子，缺失的正是零点的折扣占用。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**解 53.3。** 记 $g=R_\lambda^{\,B}f$。由正的布朗 resolvent 核和 $f$ 非负且不恒零，有 $g(0)>0$。由于 $f(0)=0$，第 53.2 节的修正为 $-\theta\lambda g(0)e^{-\kappa|x|}/(\kappa+\theta\lambda)$，对任何有限 $x$ 都严格为负。即便从远处出发，也仍有在折扣时间尺度内到达零点的正机会，所以只在零点加时会影响随后的得分。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**解 53.4。** 由 $\operatorname{erfc}(z)=1-2z/\sqrt\pi+O(z^3)$，有 $1-p_0(t)\sim(2b/\sqrt\pi)\sqrt t$。在定理的积分表示中令 $s=y/\sqrt t$，得
+$$
+\sqrt t\,p_0(t)=\frac2{\sqrt\pi}\int_0^\infty e^{-y^2/t-2b y}\,dy
+\longrightarrow\frac1{b\sqrt\pi}.
+$$
+支配函数可取 $e^{-2by}$，代入 $b=\sqrt2/\theta$ 即 $p_0(t)\sim\theta/\sqrt{2\pi t}$。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**解 53.5。** 分两侧积分分部，$-\frac12\int_{\mathbb R\setminus\{0\}}g f''$ 等于 $\frac12\int f'g'+\frac12 g(0)(f'(0+)-f'(0-))$。而零点原子给 $-\theta g(0)Gf(0)=-\frac12g(0)(f'(0+)-f'(0-))$，恰抵消该边界项。剩下的二次型没有对零点另计导数，且对换 $f,g$ 不变。
+
+</div>

@@ -179,6 +179,16 @@
       "title": "第三十三章　把外梯度的欧氏距离换成 Bregman 距离，间隙预算还能保留下来吗"
     },
     {
+      "id": "randomized-block-averaged-operators-and-weighted-fejer",
+      "file": "34_randomized_block_averaged_operators_and_weighted_fejer.md",
+      "title": "第三十四章　每次只更新一个随机块，为什么还能收敛到同一个固定点集合"
+    },
+    {
+      "id": "random-block-error-bounds-and-sampling-rate-balance",
+      "file": "35_random_block_error_bounds_and_sampling_rate_balance.md",
+      "title": "第三十五章　随机分块每一步省了工作，怎样选概率才不让某一块拖慢"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

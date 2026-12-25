@@ -160,6 +160,48 @@
 136. [第一百三十六章 Darbo 非紧性收缩、凝聚映射及不动点存在性](136_darbo_condensing_fixed_point.md)
 137. [第一百三十七章 Hilbert 非扩张映射、不动点存在与隐式锚定强收敛](137_hilbert_nonexpansive_demiclosed_browder.md)
 138. [第一百三十八章 Krasnoselskii–Mann 平均迭代的弱收敛与 Halpern 的强锚定](138_mann_halpern_convergence_residual.md)
+139. [第一百三十九章 极大单调关系、Minty 满射定理与坚定非扩张预解](139_maximal_monotone_minty_resolvents.md)
+140. [第一百四十章 Yosida 正则化与近端点算法的强弱收敛](140_yosida_approximation_proximal_point_convergence.md)
+141. [第一百四十一章 凸次微分的极大单调性、Moreau 包络与 Fenchel 对偶近端](141_convex_subdifferential_moreau_envelope_duality.md)
+142. [第一百四十二章 Lipschitz 单调扰动、极大单调和与前向–后向迭代](142_monotone_lipschitz_sum_forward_backward.md)
+143. [第一百四十三章 极大单调关系的 Douglas–Rachford 分裂与影子解收敛](143_monotone_douglas_rachford_shadow_weak_strong_convergence.md)
+144. [第一百四十四章 有限个单调关系之和的积空间并行预解与对角分裂](144_product_space_parallel_resolvent_diagonal_splitting.md)
+145. [第一百四十五章 极大单调关系的强预解收敛与图逼近](145_maximal_monotone_strong_resolvent_graph_convergence.md)
+146. [第一百四十六章 凸函数的 Mosco 收敛与归一化 Moreau 预解等价](146_mosco_convex_convergence_normalized_moreau_resolvents.md)
+147. [第一百四十七章 极大单调关系的 Yosida 流与非线性收缩半群](147_maximal_monotone_yosida_contraction_semigroup.md)
+148. [第一百四十八章 隐式 Euler 指数公式、非线性半群稳定性与能量耗散](148_implicit_euler_nonlinear_semigroup_resolvent_stability.md)
+149. [第一百四十九章 凸次微分链式法则与梯度流能量等式](149_convex_subgradient_chain_rule_energy_equality.md)
+150. [第一百五十章 凸次微分流的即时正则化与能量收敛率](150_convex_subgradient_flow_regularization_rates.md)
+151. [第一百五十一章 极大单调演化的非自治外力与 L¹ 稳定性](151_maximal_monotone_non_autonomous_forcing_stability.md)
+152. [第一百五十二章 Lipschitz 扰动的非线性半群与冻结漂移逼近](152_maximal_monotone_lipschitz_perturbation_frozen_drift.md)
+153. [第一百五十三章 极大单调扰动流的隐显预解时间离散](153_implicit_explicit_monotone_evolution_time_discretization.md)
+154. [第一百五十四章 拟单调关系的全隐式预解与非线性指数公式](154_quasi_monotone_implicit_resolvent_exponential_formula.md)
+155. [第一百五十五章 Moreau 扫掠过程、移动凸集与追赶投影](155_moreau_sweeping_moving_convex_sets_catching_up.md)
+156. [第一百五十六章 带外力的扫掠过程、移动集合稳定性与显式追赶离散](156_perturbed_sweeping_stability_projection_discretization.md)
+157. [第一百五十七章 扫掠过程的变差时钟、速率无关性与投影跳跃](157_sweeping_variation_reparametrization_projection_jumps.md)
+158. [第一百五十八章 一维 Play–Stop 迟滞算子的序保持、连续扩展与耗散](158_scalar_play_stop_hysteresis_order_energy_dissipation.md)
+159. [第一百五十九章 标量 Play 的阈值复合、阈值稳定与回返点记忆](159_scalar_play_composition_threshold_return_point_memory.md)
+160. [第一百六十章 多阈值 Prandtl–Ishlinskii Stop 叠加、耗散与加载曲线识别](160_prandtl_ishlinskii_stop_superposition_energy_identification.md)
+161. [第一百六十一章 有限 Prandtl–Ishlinskii Play 叠加的显式逆算子](161_prandtl_ishlinskii_finite_play_inverse_positive_slopes.md)
+162. [第一百六十二章 连续阈值 Prandtl–Ishlinskii 逆算子与 Stieltjes 测度](162_prandtl_ishlinskii_measure_play_inverse_stieltjes.md)
+163. [第一百六十三章 向量 Play–Stop 算子的凸屈服集、储能与稳定性](163_vector_play_stop_convex_yield_energy_stability.md)
+164. [第一百六十四章 向量球形 Play 的直线加载解析解与阈值相加的失败](164_vector_ball_play_straight_loading_threshold_failure.md)
+165. [第一百六十五章 球形向量 Play–Stop 的圆周加载、稳定旋转响应与循环耗散](165_vector_ball_play_circular_loading_exact_periodic.md)
+166. [第一百六十六章 一般周期输入下球形 Play 的弹性交集、塑性唯一性与逐圈吸引](166_vector_ball_play_periodic_attraction_elastic_intersection.md)
+167. [第一百六十七章 一般凸屈服集的周期 Play：等距刚性、逐圈收敛与剩余记忆](167_convex_play_periodic_paracontraction_memory.md)
+168. [第一百六十八章 严格与一致凸屈服集：周期塑性吸引的几何速度](168_uniformly_convex_play_quantitative_cycle_attraction.md)
+169. [第一百六十九章 周期追赶投影的旁收缩、周期记忆与一致凸离散速度](169_periodic_catching_up_projection_paracontraction.md)
+170. [第一百七十章 周期扫掠的离散化极限：网格一致吸引、长期误差与离散输入功](170_periodic_sweeping_discretization_uniform_attraction_work.md)
+171. [第一百七十一章 幂型一致凸扫掠的网格长期误差与非线性收缩](171_periodic_sweeping_power_uniform_error.md)
+172. [第一百七十二章 周期 Play 的输入扰动、长期轨道稳定性与循环功](172_periodic_play_input_perturbation_work_stability.md)
+173. [第一百七十三章 极大单调算子的锚定 Tikhonov 预解路径与最小距离选择](173_maximal_monotone_tikhonov_resolvent_selection.md)
+174. [第一百七十四章 锚定近端迭代的 Tikhonov 移动目标跟踪](174_anchored_proximal_tikhonov_tracking.md)
+175. [第一百七十五章 锚定 Tikhonov 前向后向分裂的移动零点选择](175_anchored_tikhonov_forward_backward_splitting.md)
+176. [第一百七十六章 一般单调 Lipschitz 和算子的锚定前向后向前向跟踪](176_tikhonov_forward_backward_forward_monotone_tracking.md)
+177. [第一百七十七章 锚定前向反射后向分裂的历史能量与固定正则收缩](177_tikhonov_forward_reflected_backward_history_energy.md)
+178. [第一百七十八章 反射前向后向法的动态 Tikhonov 选择与历史残差证书](178_tikhonov_reflected_backward_dynamic_history_tracking.md)
+179. [第一百七十九章 惯性近端点迭代的历史能量与旋转稳定性边界](179_inertial_proximal_point_history_energy_rotation_boundary.md)
+180. [第一百八十章 动态锚定惯性近端迭代的强选择与不精确图证书](180_dynamic_anchored_inertial_proximal_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -292,3 +334,45 @@
 第一百三十五章构造 Hausdorff/Kuratowski 非紧性指标、闭凸包稳定性及 Hilbert 值域本质范数；第一百三十六章建立 Darbo 与严格凝聚映射的不动点定理。
 
 第一百三十七章建立 Hilbert 非扩张映射的半闭原则、存在与隐式投影强收敛；第一百三十八章推导 Mann 残差弱收敛及 Halpern 锚定强收敛。
+
+第一百三十九章以单点非扩张延拓证明 Minty 满射与坚定预解；第一百四十章建立 Yosida 最小范数极限、近端点算法的弱收敛与强单调几何率。
+
+第一百四十一章证明凸次微分极大单调与 Moreau 包络、对偶近端；第一百四十二章建立 Lipschitz 单调和及前向–后向迭代弱收敛。
+
+第一百四十三章建立 Douglas–Rachford 极大单调分裂的 Fejér 残差、积图弱闭性与强单调影子收敛；第一百四十四章建立有限和包含的加权对角并行预解及关系值证书。
+
+第一百四十五章建立极大单调强预解与图恢复等价、弱图配对判据及零点稳定性；第一百四十六章建立 Mosco 收敛与归一化 Moreau 包络/预解的双向等价。
+
+第一百四十七章建立极大单调 Yosida 流、统一速度与非线性收缩半群；第一百四十八章建立隐式 Euler 指数公式、强预解流稳定性与凸能量耗散。
+
+第一百四十九章证明凸次微分链式法则、逐时刻能量识别和精确耗散及外力等式；第一百五十章建立定义域闭包初值的即时强正则化、能量与速度界及强凸指数率。
+
+第一百五十一章建立极大单调非自治外力阶梯极限、L¹ 稳定与图初值强解；第一百五十二章建立 Lipschitz 扰动固定点半群及冻结漂移时间离散的一阶误差。
+
+第一百五十三章建立极大单调扰动隐显预解、图初值半阶误差和闭包初值指数公式；第一百五十四章建立拟单调位移极大性、全隐式预解极限及内部求解误差预算。
+
+第一百五十五章建立 Moreau 移动凸集扫掠追赶投影与强一致极限；第一百五十六章建立受力扫掠不动点、移动集合稳定性及显式追赶误差。
+
+第一百五十七章建立扫掠的可积速度变差时钟、速率无关及投影跳跃；第一百五十八章建立标量 Play–Stop 迟滞、序保持与能量耗散。
+
+第一百五十九章建立标量 Play 阈值复合、稳定性与回返点记忆；第一百六十章建立 Prandtl–Ishlinskii Stop 正权叠加、能量耗散及阈值识别。
+
+第一百六十一章建立正累计斜率有限 Play 叠加的阈值变换、全路径显式双向逆；第一百六十二章推广到正测度阈值分布、Stieltjes 逆测度和统一离散误差。
+
+第一百六十三章建立凸屈服集向量 Play–Stop 储能耗散、稳定性及BV延拓；第一百六十四章建立球形直线加载精确轨道及零初始记忆阈值相加失败反例。
+
+第一百六十五章建立球形 Play 圆周加载精确周期响应、全初值吸引及循环耗散；第一百六十六章建立一般周期输入弹性交集、塑性唯一全局逐圈吸引、几何速度下界及弹性极限。
+
+第一百六十七章建立一般凸集周期 Play 的等距刚性、旁收缩、全部周期偏移及逐圈收敛；第一百六十八章由严格与幂型一致凸性建立塑性唯一性、输入几何长度及定量指数或代数吸引速度。
+
+第一百六十九章建立周期追赶投影的旁收缩、完整离散偏移及统一凸收敛速度；第一百七十章建立周期点网格收敛、二次内缩下长期一致误差与离散输入功及塑性耗散极限。
+
+第一百七十一章建立幂型一致凸扫掠全初值非线性收缩、长期网格误差及耗散速率；第一百七十二章建立周期输入一致与速度差稳定性、几何间隙及周期功连续性。
+
+第一百七十三章建立极大单调锚定 Tikhonov 预解静态选择、相对参数变动及局部误差界速率；第一百七十四章建立锚定近端迭代的跟踪、残差证书、日程及定量强收敛。
+
+第一百七十五章建立锚定 Tikhonov 前向后向分裂、实际图残差及移动目标收缩；第一百七十六章建立一般单调 Lipschitz 前向后向前向校正、双项距离下降和正则选择。
+
+第一百七十七章建立锚定反射前向后向分裂的历史能量、固定正则收缩及未正则弱收敛；第一百七十八章建立历史误差连续性、不精确动态 Tikhonov 强选择和图残差证书。
+
+第一百七十九章建立惯性近端历史能量、强弱收敛与旋转稳定性边界；第一百八十章建立动态锚定惯性近端的强选择、不精确图证书及跟踪速率。

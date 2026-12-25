@@ -1897,3 +1897,76 @@ $$
 **解 43.5。** 多项式环为 $\mathbb R[xy]$，两点的 $xy$ 都等于一。正象限上定义 $F(x,y)=\varphi(xy)$，其他区域为零，其中 $\varphi$ 是支撑于 $(1/2,3/2)$ 内且 $\varphi(1)=1$ 的光滑截断函数；于是 $F$ 在两点分别取一和零，光滑性与不变性同 (43.6)。对正 $x$ 轴、负 $y$ 轴，从 $(0,1,-1/n)$ 取 $s=-\log n$ 到 $(0,1/n,-1)$，两点同叶且分别收敛到两条目标叶。任何连续 Casimir 在序列两端点相等，极限也必须相等。这一限制甚至在只定义于正则区时成立。
 
 </div>
+
+## 第四十四章
+
+[回到本章习题](44_three_dimensional_jacobi_frobenius_and_invariant_densities.md#习题)
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$\nabla\times B=(0,0,1)$，所以 $B\cdot\nabla\times B=1$。按定理 44.1 的坐标计算，Jacobiator 等于它的负数 $-1$，与第1章直接用三个坐标括号计算一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$B=\nabla(x_3^2/2)$，旋度为零，因此 Jacobi 成立且 $\rho=1$ 满足 (44.2)。在 $x_3\ne0$ 处，切平面是水平平面，正则叶为 $x_3=c\ne0$ 的整张平面；在 $x_3=0$ 上 $B=0$，每一点各自是零维叶。这个例子里虽有零秩面，却没有共同体积的障碍。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$\rho\alpha=\rho e^{x_1}\,dx_3$。闭性要求 $\partial_1(\rho e^{x_1})=\partial_2(\rho e^{x_1})=0$，所以全部答案是 $\rho=e^{-x_1}a(x_3)$，其中 $a$ 为光滑正函数。因 $B$ 与 $\nabla x_3$ 平行，$x_3$ 是非恒定 Casimir。它也直接给出水平叶的标签。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+在第一种环面上，$\cos(2\pi(x_1+2x_2))$ 是光滑周期函数，梯度与 $(1,2,0)$ 平行，故为 Casimir。第二种候选实线性坐标 $x_1+\sqrt2 x_2$ 不能作为周期实函数下降到环面。更一般地，若有周期 Casimir，则 $B\times\nabla C=0$ 导出 $(B\times k)\widehat C(k)=0$；没有非零整数频率平行于 $(1,\sqrt2,0)$，所以只剩零频，所有周期 Casimir 都是常数。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$\nabla\times B=(0,-2x_1,0)$，与 $B$ 正交，所以 Jacobi 成立；它在 $x_1=0$ 处为零，而均匀体积的模向量正由这个旋度给出。若存在正的 $\rho$，则闭性要求 $\partial_1(\rho x_1^2)=\partial_2(\rho x_1^2)=0$。对任意固定 $x_3$，此乘积必须在整个 $x_1,x_2$ 横截面上为常数，且由 $x_1=0$ 处的值可知常数为零。到 $x_1\ne0$ 就与 $\rho>0$ 矛盾。
+
+</div>
+
+## 第四十五章
+
+[回到本章习题](45_two_invariant_poisson_pencils_and_time_reparametrization.md#习题)
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+此处 $V=e_3$，相容性正好是 $\partial_3\tau=0$。$e^{x_1}+e^{x_2}$ 满足，$e^{x_3}$ 不满足。后一种的和向量为 $B=(1,e^{x_3},0)$，旋度为 $(-e^{x_3},0,0)$，点积 $-e^{x_3}\ne0$，直接说明混合括号不满足 Jacobi。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+新场是 $(1+|M|^2)(M\times\nabla H)$，依旧与 $\nabla C,\nabla H$ 正交，故守恒量不变。共同保的正密度可取 $(1+|M|^2)^{-1}$，相对于角动量空间的 Lebesgue 体积。在半径 $r$ 的球面上因子恒为 $1+r^2$，故新周期为旧周期的 $1/(1+r^2)$ 倍。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$V_1=M_2(M_3/I_3)-M_3(M_2/I_2)=M_2M_3(I_3^{-1}-I_2^{-1})$。在 $B_1=\nabla H$ 时，$X_C^{(B_1)}=\nabla H\times\nabla C=-V$，而 $X_{-C}^{(B_1)}=V$。所以不补负号，会把同一条轨道的方向反过来。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+$V=(x_2,-x_1,0)$，在单位圆上速度模为一，$\lambda=2+\cos\theta$，故 $T_\lambda=\int_0^{2\pi}(2+\cos\theta)^{-1}\,d\theta$。在 $\theta=\pi$ 处分两段取 $t=\tan(\theta/2)$，两段合起来得到
+$$
+                     \int_{\mathbb R}\frac{2\,dt}{3+t^2}
+                            =\frac{2\pi}{\sqrt3}.
+$$
+同样的一段弧长，所需时间随 $1/\lambda$ 增加。用 $\lambda$ 的均值二去除原周期会给 $\pi$，不是正确结果。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+令 $g=\rho\lambda$。用 (44.2) 的旋度条件，$\nabla\times(g\nabla C)=\nabla g\times\nabla C=0$，并且 $\nabla g\times\nabla H=0$。由于 $\nabla C$ 与 $\nabla H$ 处处线性独立，只有 $\nabla g=0$ 能同时满足两式。在连通开集内 $g$ 是正的常数，得所求；反过来任意正的常数给出梯度形式，确实共同不变。
+
+</div>

@@ -554,6 +554,216 @@
       "title": "第一百零八章 加权反射扩散的紧预解算子、谱半群与弱解唯一性"
     },
     {
+      "id": "reflecting-bakry-emery-fisher-log-sobolev",
+      "file": "109_reflecting_bakry_emery_fisher_log_sobolev.md",
+      "title": "第一百零九章 加权反射扩散的 Fisher 曲率恒等式与对数 Sobolev 界"
+    },
+    {
+      "id": "curvature-hypercontractivity-herbst-concentration",
+      "file": "110_curvature_hypercontractivity_herbst_concentration.md",
+      "title": "第一百一十章 曲率对数 Sobolev 界的超收缩与 Herbst 集中"
+    },
+    {
+      "id": "log-sobolev-bounded-perturbation-tensorization",
+      "file": "111_log_sobolev_bounded_perturbation_tensorization.md",
+      "title": "第一百一十一章 对数 Sobolev 不等式的有界扰动稳定性与乘积张量化"
+    },
+    {
+      "id": "hopf-lax-log-sobolev-transport-entropy",
+      "file": "112_hopf_lax_log_sobolev_transport_entropy.md",
+      "title": "第一百一十二章 Hopf–Lax 半群、对数 Sobolev 与运输熵不等式"
+    },
+    {
+      "id": "transport-entropy-duality-t1-t2-tensorization",
+      "file": "113_transport_entropy_duality_t1_t2_tensorization.md",
+      "title": "第一百一十三章 运输熵不等式的等价对偶与平方成本张量化"
+    },
+    {
+      "id": "dimension-free-gaussian-concentration-transport-equivalence",
+      "file": "114_dimension_free_gaussian_concentration_transport_equivalence.md",
+      "title": "第一百一十四章 维数无关的高斯集合集中与平方运输熵等价"
+    },
+    {
+      "id": "transport-entropy-linearization-poincare-tensorization",
+      "file": "115_transport_entropy_linearization_poincare_tensorization.md",
+      "title": "第一百一十五章 平方运输熵的线性化、Poincaré 不等式与张量化"
+    },
+    {
+      "id": "poincare-exponential-and-two-level-concentration",
+      "file": "116_poincare_exponential_and_two_level_concentration.md",
+      "title": "第一百一十六章 Poincaré 谱隙的指数集中与乘积两级尾界"
+    },
+    {
+      "id": "one-dimensional-weighted-hardy-poincare-muckenhoupt",
+      "file": "117_one_dimensional_weighted_hardy_poincare_muckenhoupt.md",
+      "title": "第一百一十七章 一维加权 Hardy 不等式与 Poincaré 的 Muckenhoupt 判据"
+    },
+    {
+      "id": "log-concave-hazard-cheeger-poincare-tail-examples",
+      "file": "118_log_concave_hazard_cheeger_poincare_tail_examples.md",
+      "title": "第一百一十八章 对数凹概率的风险率、Cheeger 常数与典型尾部的谱隙"
+    },
+    {
+      "id": "weighted-log-sobolev-hardy-tail-criterion",
+      "file": "119_weighted_log_sobolev_hardy_tail_criterion.md",
+      "title": "第一百一十九章 一维加权对数 Sobolev 不等式的尾部 Hardy 判据"
+    },
+    {
+      "id": "weighted-log-sobolev-stretched-exponential-threshold",
+      "file": "120_weighted_log_sobolev_stretched_exponential_threshold.md",
+      "title": "第一百二十章 拉伸指数密度的加权对数 Sobolev 阈值与尾部集中"
+    },
+    {
+      "id": "weak-poincare-truncated-hardy-heavy-tail",
+      "file": "121_weak_poincare_truncated_hardy_heavy_tail.md",
+      "title": "第一百二十一章 弱 Poincaré 不等式与分位截断 Hardy 判据"
+    },
+    {
+      "id": "weak-poincare-semigroup-variance-decay-sharpness",
+      "file": "122_weak_poincare_semigroup_variance_decay_sharpness.md",
+      "title": "第一百二十二章 弱谱隙的方差衰减及重尾扩散的锐时间尺度"
+    },
+    {
+      "id": "super-poincare-nash-ultracontractivity",
+      "file": "123_super_poincare_nash_ultracontractivity.md",
+      "title": "第一百二十三章 超 Poincaré 不等式、Nash 准则与热半群的超收缩性"
+    },
+    {
+      "id": "entropy-super-poincare-gaussian-non-ultracontractivity",
+      "file": "124_entropy_super_poincare_gaussian_non_ultracontractivity.md",
+      "title": "第一百二十四章 熵控制的指数型超 Poincaré 与 Gaussian 半群的反例"
+    },
+    {
+      "id": "super-poincare-inverse-integral-ultracontractive-rates",
+      "file": "125_super_poincare_inverse_integral_ultracontractive_rates.md",
+      "title": "第一百二十五章 超 Poincaré 准则的反函数积分与次指数热平滑"
+    },
+    {
+      "id": "ultracontractive-heat-trace-spectrum-gaussian-hermite",
+      "file": "126_ultracontractive_heat_trace_spectrum_gaussian_hermite.md",
+      "title": "第一百二十六章 超收缩的热迹界与离散谱：Gaussian Hermite 反例"
+    },
+    {
+      "id": "spectral-profile-faber-krahn-super-poincare-truncation",
+      "file": "127_spectral_profile_faber_krahn_super_poincare_truncation.md",
+      "title": "第一百二十七章 小集合的 Faber–Krahn 谱轮廓、截断与超 Poincaré 判据"
+    },
+    {
+      "id": "infinite-bernoulli-noise-super-poincare-noncompact-spectrum",
+      "file": "128_infinite_bernoulli_noise_super_poincare_noncompact_spectrum.md",
+      "title": "第一百二十八章 无限 Bernoulli 噪声、超 Poincaré 与非紧预解谱"
+    },
+    {
+      "id": "weighted-bernoulli-noise-compactness-heat-product",
+      "file": "129_weighted_bernoulli_noise_compactness_heat_product.md",
+      "title": "第一百二十九章 加权 Bernoulli 噪声的紧预解、热迹与精确乘积准则"
+    },
+    {
+      "id": "weighted-bernoulli-spectral-count-exponential-tilt",
+      "file": "130_weighted_bernoulli_spectral_count_exponential_tilt.md",
+      "title": "第一百三十章 幂速率 Bernoulli 噪声的热迹渐近与谱计数"
+    },
+    {
+      "id": "weighted-bernoulli-tilt-cumulants-central-limit",
+      "file": "131_weighted_bernoulli_tilt_cumulants_central_limit.md",
+      "title": "第一百三十一章 幂速率 Bernoulli 能量的倾斜波动、中心极限定理与大偏差"
+    },
+    {
+      "id": "distinct-partitions-spectral-local-limit-prefactor",
+      "file": "132_distinct_partitions_spectral_local_limit_prefactor.md",
+      "title": "第一百三十二章 不同部件整数分拆的局部极限定理与谱重数前因子"
+    },
+    {
+      "id": "distinct-partitions-joint-energy-count-clt",
+      "file": "133_distinct_partitions_joint_energy_count_clt.md",
+      "title": "第一百三十三章 不同部件分拆的部件数与能量联合中心极限"
+    },
+    {
+      "id": "distinct-partitions-joint-local-limit-conditional-count",
+      "file": "134_distinct_partitions_joint_local_limit_conditional_count.md",
+      "title": "第一百三十四章 分拆的二维一致局部极限与固定能量部件数分布"
+    },
+    {
+      "id": "distinct-partitions-two-parameter-tilt-uniform-local-limit",
+      "file": "135_distinct_partitions_two_parameter_tilt_uniform_local_limit.md",
+      "title": "第一百三十五章 不同部件分拆的双参数倾斜与一致二维局部极限"
+    },
+    {
+      "id": "distinct-partitions-interior-count-saddle-prefactor",
+      "file": "136_distinct_partitions_interior_count_saddle_prefactor.md",
+      "title": "第一百三十六章 固定部件数的不同整数分拆：内部鞍点前因子与大偏差率"
+    },
+    {
+      "id": "distinct-partitions-extreme-tail-conditioning",
+      "file": "137_distinct_partitions_extreme_tail_conditioning.md",
+      "title": "第一百三十七章 不同部件分拆的极端尾部：固定能量与固定部件数条件下的概率解耦"
+    },
+    {
+      "id": "distinct-partitions-poisson-extreme-order-statistics",
+      "file": "138_distinct_partitions_poisson_extreme_order_statistics.md",
+      "title": "第一百三十八章 不同部件分拆的极值点过程、次大部件与间距分布"
+    },
+    {
+      "id": "distinct-partitions-conditional-linear-statistics-clt",
+      "file": "139_distinct_partitions_conditional_linear_statistics_clt.md",
+      "title": "第一百三十九章 不同部件分拆的条件线性统计中心极限：投影掉能量与部件数方向"
+    },
+    {
+      "id": "distinct-partitions-limit-shape-height-covariance",
+      "file": "140_distinct_partitions_limit_shape_height_covariance.md",
+      "title": "第一百四十章 不同部件分拆的极限形状与高度协方差核"
+    },
+    {
+      "id": "distinct-partitions-height-process-tightness",
+      "file": "141_distinct_partitions_height_process_tightness.md",
+      "title": "第一百四十一章 不同部件分拆高度波动的条件块控制与路径紧性"
+    },
+    {
+      "id": "distinct-partitions-projected-gaussian-height-limit",
+      "file": "142_distinct_partitions_projected_gaussian_height_limit.md",
+      "title": "第一百四十二章 固定大小及部件数分拆的 Gaussian 高度桥与面积约束"
+    },
+    {
+      "id": "distinct-partitions-joint-bulk-extreme-asymptotic-independence",
+      "file": "143_distinct_partitions_joint_bulk_extreme_asymptotic_independence.md",
+      "title": "第一百四十三章 不同部件分拆的 Gaussian 主体与 Poisson 极值的渐近独立"
+    },
+    {
+      "id": "distinct-partitions-extreme-uniform-tails-moments",
+      "file": "144_distinct_partitions_extreme_uniform_tails_moments.md",
+      "title": "第一百四十四章 不同部件分拆极值的统一尾界、矩收敛及主体协方差"
+    },
+    {
+      "id": "distinct-partitions-sparse-observation-ensemble-equivalence",
+      "file": "145_distinct_partitions_sparse_observation_ensemble_equivalence.md",
+      "title": "第一百四十五章 不同部件分拆的稀疏观测系综等价与局部格点统计"
+    },
+    {
+      "id": "distinct-partitions-macroscopic-block-gaussian-density",
+      "file": "146_distinct_partitions_macroscopic_block_gaussian_density.md",
+      "title": "第一百四十六章 不同部件分拆主体块的 Gaussian 密度校正与系综差异"
+    },
+    {
+      "id": "distinct-partition-block-entropy-renyi-equivalence",
+      "file": "147_distinct_partition_block_entropy_renyi_equivalence.md",
+      "title": "第一百四十七章 不同部件分拆主体块的相对熵、Rényi 散度与逆向奇异性"
+    },
+    {
+      "id": "distinct-partition-conditioned-mutual-information",
+      "file": "148_distinct_partition_conditioned_mutual_information.md",
+      "title": "第一百四十八章 不同部件分拆精确约束产生的块互信息与全局信息代价"
+    },
+    {
+      "id": "convex-f-divergence-singular-perspective-partition-processing",
+      "file": "149_convex_f_divergence_singular_perspective_partition_processing.md",
+      "title": "第一百四十九章 凸函数散度的奇异部分、有限分割与数据处理不等式"
+    },
+    {
+      "id": "data-processing-equality-statistical-recovery-kl-deficit",
+      "file": "150_data_processing_equality_statistical_recovery_kl_deficit.md",
+      "title": "第一百五十章 数据处理等号的统计充分性与相对熵定量恢复"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

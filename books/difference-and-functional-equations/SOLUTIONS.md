@@ -1500,3 +1500,99 @@ $$
 而 $G'(0)=\lim_{x\to0}G(x)/x=1/2$，这也等于 $\lambda^{1/2}$，和乘法坐标下的半步意义一致。
 
 </div>
+
+## 第二十八章
+
+[回到本章习题](28_harmonic_step_recurrences_and_power_law_forcing.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$P_n=\prod_{j=0}^{n-1}(j+1)/(j+2)=1/(n+1)$，所以 $x_n=x_0/(n+1)$。此处 $(n+b)^aP_n=(n+2)/(n+1)\to1$，故 $C=1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$P_{j+1}=1/(j+2)$，所以计权外力为 $u_j/P_{j+1}=1/(j+2)$。记 $H_n=\sum_{j=1}^n1/j$，则
+$$
+                    x_n=\frac{H_{n+1}-1}{n+1}.
+$$
+因为 $H_{n+1}/\log n\to1$，所求极限为一。对数是从被放大的外力和进入的，齐次乘积本身没有对数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+用 $r=2,\beta=3,a=2$，有 $1<r<a+1=3$。由第一种情形，$(n+3)x_n\to\beta/(a+1-r)=3$。更改初值只改变 $O(n^{-2})$ 的齐次项，乘 $n+3$ 后会消失。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+计权外力是
+$$
+     \frac{u_j}{P_{j+1}}=\frac{1}{(j+1)(j+2)}
+                  =\frac1{j+1}-\frac1{j+2}.
+$$
+它的全和为一，所以应取 $x_0=-1$。此时 (28.2) 括号为 $-1+[1-1/(n+1)]=-1/(n+1)$，再乘 $P_n$ 得 $x_n=-1/(n+1)^2$。其它初始值都在这个解上另加非零的 $(x_0+1)/(n+1)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+$(n+1)x_n=\sum_{j=0}^{n-1}(-1)^j/(j+2)$ 是交错级数的部分和，故收敛；用 $\int_0^1 x/(1+x)\,dx$ 可核对其极限为 $1-\log2$。练习 28.2 的外力每步同号，形成不收敛的调和和；本题只有同阶的绝对值，外力没有一个恒定非零的带符号临界主系数，因此定理并不预测对数项。
+
+</div>
+
+## 第二十九章
+
+[回到本章习题](29_jordan_blocks_and_logarithms_in_harmonic_step_recurrences.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$P_n=1/(n+1)$，$L_n=H_n$，$N(x_0,y_0)^{\mathsf T}=(y_0,0)^{\mathsf T}$，所以
+$$
+        z_n=\frac1{n+1}\binom{x_0-H_n y_0}{y_0}.
+$$
+$y_0=0$ 的方向属于 $\ker N$，无对数；$y_0\ne0$ 时第一分量的首项为 $-y_0(\log n)/n$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+在 $N^3=0$ 的情况下，
+$$
+ \exp(-H_nN-H_n^{(2)}N^2/2)
+    = I-H_nN+\tfrac12\big(H_n^2-H_n^{(2)}\big)N^2.
+$$
+作用到 $e_3$，再乘 $P_n$，得
+$$
+ z_n=\frac1{n+1}\left[e_3-H_ne_2+
+                 \tfrac12(H_n^2-H_n^{(2)})e_1\right].
+$$
+由于 $H_n^{(2)}$ 有有限极限，第一分量的主项是 $(\log n)^2/(2n)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+写 $\beta=\kappa C_c y_0$，则耦合外力为 $\beta(n+b)^{-(c+1)}+o((n+b)^{-(c+1)})$。若 $c<a$，定理 28.2 给 $(n+b)^c x_n\to\beta/(a-c)$；若 $c=a$，给 $(n+b)^a x_n/\log(n+b)\to\beta$。两个主系数都不为零。改变 $x_0$ 只加 $O((n+b)^{-a})$，因此两种情况下都无法消掉主项。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+把 (29.2) 写成 $P_n\exp(-L_nN)T_n$。$T_n$ 一致有界，$P_n\le K_0(n+b)^{-a}$；剩余指数是次数至多 $d-1$ 的 $L_n$ 多项式，且 $|L_n|\le K_1(1+|\log(n+b)|)$。合并常数得到所求。若 $N\ne0$，选 $z_0$ 使 $Nz_0\ne0$，则 (29.3) 的 $r\ge1$ 且极限非零，统一的 $n^{-a}$ 界不可能成立；但 $(1+\log n)^{d-1}=O(n^\epsilon)$ 对任意 $\epsilon>0$ 成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+代入 $x_n=w_n+\chi y_n$ 后得到
+$$
+  w_{n+1}=\left(1-\frac{a}{n+b}\right)w_n
+          +\frac{\kappa+\chi(c-a)}{n+b}y_n.
+$$
+若 $a\ne c$，取 $\chi=\kappa/(a-c)$ 可把耦合项完全去掉。若 $a=c$ 且 $\kappa\ne0$，括号恒为 $\kappa$ 而与 $\chi$ 无关；这与定理 29.1 中同一幂律方向不可用这种固定换基解开的现象一致。
+
+</div>

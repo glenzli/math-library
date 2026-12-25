@@ -29,6 +29,12 @@
 21. [无限直线排斥净流与四分之一次涨落](21_infinite_line_exclusion_current_and_quarter_power_fluctuations.md)
 22. [完全图排斥 Johnson 谱](22_complete_graph_exclusion_johnson_spectrum.md)
 23. [完全图排斥热核与混合窗口](23_complete_graph_exclusion_heat_kernel_and_mixing_window.md)
+24. [带重置复制模型的平稳律、耦合与双祖先相遇](24_noisy_voter_stationarity_and_killed_coalescence.md)
+25. [完全图重置复制模型的 Beta–二项平衡及比例极限](25_complete_graph_noisy_voter_beta_binomial_limits.md)
+26. [第二十六章　从时空箭头到接触过程的自对偶](26_contact_process_graphical_paths_and_self_duality.md)
+27. [第二十七章　无限图上，有限起点存活与全亮极限为什么等价](27_contact_process_infinite_graph_survival_and_upper_equilibrium.md)
+28. [第二十八章　复制规则没有变，为什么格点维数改变结局](28_lattice_voter_clustering_and_invariant_coexistence.md)
+29. [第二十九章　平面终会局部同色，为什么等到最后尤其慢](29_voter_pair_disagreement_potential_kernel_and_log_clock.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -45,3 +51,9 @@
 第二十章由交换标签证明有限图平衡跨割净流的精确方差；第二十一章证明无限直线净流方差等于单标签游走平均绝对位移，推出标准差四分之一次尺度。
 
 第二十二章以子集升降算子精确分解完全图排斥链的 Johnson 谱及重数；第二十三章由热核谱迹和重叠数涨落证明正密度的对数总变差混合窗口。
+
+第二十四章将重置变成逆向祖先的终止标记，得到耦合遗忘、两点相遇折扣和有限图的重置极限。第二十五章从完全图出生死亡流量推出 Beta–二项平衡、不同重置尺度的比例极限与额外高斯波动。
+
+第二十六章用时空箭头构造接触过程、证明命中自对偶并给出有限图全灭界。第二十七章用有序路径计数构造无限图过程，得到小参数全灭界与上平稳律的存活表征。
+
+第二十八章用格点差游走的返回积分区分低维局部聚团和高维平稳共存；第二十九章用势核和单调反推证明一维、二维异色消失的精确首项。

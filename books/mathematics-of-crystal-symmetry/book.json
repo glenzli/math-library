@@ -139,6 +139,16 @@
       "title": "第二十五章　同样的格点密度，谁装球更满、谁离格点更近"
     },
     {
+      "id": "quadratic-polar-tensors-and-tetrahedral-selection",
+      "file": "26_quadratic_polar_tensors_and_tetrahedral_selection.md",
+      "title": "第二十六章　晶体没有反演中心，为什么仍可能没有二次极性响应"
+    },
+    {
+      "id": "axial-point-groups-and-quadratic-angular-harmonics",
+      "file": "27_axial_point_groups_and_quadratic_angular_harmonics.md",
+      "title": "第二十七章　转一圈外场，三重旋转怎样留下六瓣图"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

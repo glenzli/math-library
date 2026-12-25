@@ -41,6 +41,14 @@
 32. [凸函数的跨越余量与离散 Tanaka 局部时](32_discrete_tanaka_convex_remainders_and_local_time.md)
 33. [信息扩大下的鞅与可预测补偿](33_filtration_enlargement_and_predictable_compensator.md)
 34. [条件随机游走桥的漂移与鞅](34_conditioned_random_walk_bridge_martingales.md)
+35. [第三十五章　现在结束就有收益，等下一条信息又值多少](35_snell_envelope_and_finite_optimal_stopping.md)
+36. [第三十六章　给事后最优减去一条鞅，怎样得到可核验的停止上界](36_optimal_stopping_martingale_dual_certificates.md)
+37. [第三十七章　只知道有限的可交换性，能近似成独立抽样吗](37_finite_exchangeability_urns_and_population_coupling.md)
+38. [第三十八章　只看少数颜色，为什么同一张签反复抽到没有那么重要](38_finite_exchangeability_entropy_and_alphabet_bound.md)
+39. [第三十九章　抽到红球更容易添红球，红球比例一定会失控吗](39_balanced_two_colour_urn_and_product_martingale.md)
+40. [第四十章　比例都趋向同一个数，为什么波动会有三个尺度](40_urn_fluctuation_transition_and_martingale_clt.md)
+41. [第四十一章　看过数据再挑方法，也能在任意时刻检查误差吗](41_time_uniform_entropy_change_of_measure.md)
+42. [第四十二章　二元风险只看成功次数，怎样少付一点序贯代价](42_beta_mixture_and_uniform_binary_risk_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -71,3 +79,11 @@
 第三十一、三十二章从首次越界事件积分与终点熵推导归一化 Doob 端点最大不等式，构造闭鞅可积终点而最大值不可积反例；建立离散正部 Tanaka 跨越余量、可预测补偿与空间积分平方变差，以及整数最近邻随机游走局部时。
 
 第三十三章建立有限过滤浸入的等价条件、初始扩大可预测补偿、增量能量及条件概率密度漂移。第三十四章以无放回端点桥证明精确漂移、归一化偏移鞅、协方差闭式与中前段最大偏移界。
+
+第三十五章构造最小超鞅 Snell 包络，证明最早接触停止取得条件最优。第三十六章把包络写成鞅与可预测下降，给逐路径精确的鞅对偶、可行规则上下界和二阶误差控制。
+
+第三十七章从有限可交换配额得到无放回鞅与身份耦合；第三十八章用条件相对熵和有限总体方差推导依赖字母表大小的近似界。
+
+第三十九章归一化二色固定增量罐的反馈并证明比例强律；第四十章从可预测平方权重得到次临界、临界和保留随机记忆三种比例尺度。
+
+第四十一章把指数加权换测度与混合超鞅相接，允许停时和权重同时由数据选。第四十二章证明二元似然的 Beta 混合代价，推导可同时用于规则集合与任意时刻的风险区间反演。

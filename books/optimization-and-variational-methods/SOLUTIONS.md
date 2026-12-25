@@ -1772,3 +1772,76 @@ $$
 定理还给 $\|x_N-x_\infty\|\le9/20$。两者使用同一上界，但余下总步长可能大于直线距离，所以不能仅从距离界反向推出相同的总步长界。
 
 </div>
+
+## 第二十九章
+
+[回到本章习题](29_polyhedral_hoffman_error_bounds_from_active_cones.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 单个坐标投影到非正半轴是 $\min(x_i,0)$，所以投影差为 $([x_1]_+,[x_2]_+)$。$A=I$，任一独立行子集的最小奇异值都为一，故 $H(A)=1$。由坐标投影公式，距离正等于违反量范数。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 两行的 Gram 矩阵为 $\begin{pmatrix}1&1\\1&2\end{pmatrix}$，最小本征值为 $(3-\sqrt5)/2$。它给比单行的 $1$ 或 $1/\sqrt2$ 都大的倒奇异值，故 $H(A)=(1+\sqrt5)/2$。将 $(1,2)$ 投影到半空间 $x_1+x_2\le0$ 得 $(-1/2,1/2)$，它还满足 $x_1\le0$，所以也就是投影到交集的点。实际距离为 $3/\sqrt2$，而违反量为 $(1,3)$，定理给 $(1+\sqrt5)\sqrt{10}/2$，是一个偏大的统一界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 三行全相同，任何独立子族只能含一行。其法向单位长度使 $H(A)=1$。若 $r=(a^\mathsf T x-b)_+$，违反量是 $(r,r,r)$、范数 $\sqrt3\,r$，而半空间距离为 $r$。重复行不改变可行集，定理仍对，只是使用该残差表示时上界可能放松。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 令 $s=Ex-f$，$v=E^\mathsf T(EE^\mathsf T)^{-1}s$。$E(x-v)=f$，又 $v$ 在 $E$ 行空间中，正交于所有平行于可行仿射集的方向 $\ker E$，故 $x-v$ 恰是投影。$\|v\|\le\|s\|/\sigma_{\min}(E)$ 可由奇异值分解得到；取 $s$ 为最小奇异值对应的左奇异向量便取等。$E$ 满行秩保证这种残差可由某个 $x$ 实现，故常数最优。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 若原行法向非零，正部残差乘 $c$，而右端不影响常数，行最小奇异值从 $\|a\|$ 变为 $c\|a\|$，所以 $H$ 除以 $c$。两者乘积与原来相同，这也符合正缩放不改半空间。若原行全零且可行，两种表示的违反量都为零，距离也始终为零。
+
+</div>
+
+## 第三十章
+
+[回到本章习题](30_exact_penalties_and_quadratic_growth_in_polyhedral_least_squares.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 当 $x\le0$，罚目标为 $-x$，仅在零取最小零。$x>0$ 时为 $(\gamma-1)x$。所以 $\gamma<1$ 时向正方向无界下降；$\gamma=1$ 时整个 $[0,\infty)$ 都是最优点，出现不可行的最优点；$\gamma>1$ 时仅零保持最优。这个例子中 $L=H=1$，临界等号确实不够。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 对 $x>0$，目标为 $\gamma x^2-x$，导数零点 $x=1/(2\gamma)$ 是严格极小点，目标在那里为 $-1/(4\gamma)<0$。对 $x\le0$，目标 $-x$ 至少为零，故这是全局唯一极小。它距离可行集 $1/(2\gamma)>0$，只有罚强度趋无穷时才回到边界。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 最优集合为 $\{(y,x_2):x_2\ge0\}$。对可行点 $(x_1,x_2)$，投影就是 $(y,x_2)$，所以距离 $|x_1-y|$，平方目标差位于 (30.2) 的等号。增广矩阵的独立行组都是单个单位方向，或两个相互正交单位方向，故可取 $\mathcal H=1$，沿最优集合的 $x_2$ 方向仍完全没有曲率。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 有 $B=1,y=-a$，可行读数为非负实数，故 $z_*=0$，最优集合只含零，最优值为 $a^2/2$。对 $x\ge0$，
+$$
+ F(x)-F_*=\tfrac12x^2+a x\ge\tfrac12 x^2
+                 =\tfrac12\operatorname{dist}(x,\{0\})^2 .
+$$
+交叉项 $a x$ 是 $(z_*-y)(x-z_*)$，除 $x=0$ 外严格为正；这是因为目标读数在可行区外，最近点条件只给该项非负而不必为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 近端目标为 $u_1^2/2+[(u_1-x_1)^2+(u_2-x_2)^2]/(2\tau)$，最优得 $u_1=x_1/(1+\tau)$、$u_2=x_2$。解集为第一坐标为零的直线，因此真实距离因子为 $(1+\tau)^{-1}$。式 (30.3) 使用 $m=1$ 时保证的因子为 $(1+\tau)^{-1/2}$，这一例的精确收缩更快，两者都小于一。
+
+</div>

@@ -1339,3 +1339,370 @@ $$
 令 $\alpha=\delta$，$W=2$，则 $B_\alpha=\delta/2+2\delta+2\delta=(9/2)\delta$。定理中的残差组合项为 $(2\delta+2\delta W)/\sigma_S=6\delta$；支撑外组合项为 $(1+\kappa/\sigma_S) B_\alpha/(1-\gamma)=2(9\delta/2)/(1/2)=18\delta$。所以普通误差至多 $24\delta$。若要求误差严格小于 $1/10$，充分条件是 $\delta<1/240$（并且 $\delta>0$）；这样任一真解非零坐标的绝对变化小于其绝对值，故不能改变符号。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_one_dimensional_tv_denoising_and_prefix_certificates.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 若 $0\le\lambda<(y_2-y_1)/2$，取 $u=(y_1+\lambda,y_2-\lambda)$。其唯一内部前缀残差为 $\lambda$，总残差为零，对应正跳变。若 $\lambda\ge(y_2-y_1)/2$，取两点都等于 $(y_1+y_2)/2$，前缀残差为 $(y_2-y_1)/2$，仍在约束内且不用匹配非零跳变的符号。故阈值为 $(y_2-y_1)/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 均值为 $3/2$，常数候选的三个内部前缀残差依次为 $-3/2,0,3/2$，故阈值为 $3/2$。证书允许等号：贴壁不强制出现跳变，只是若发生跳变就必须贴对一侧。$\lambda=3/2$ 时常数候选已经满足全部最优条件。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** $m=2,l=3$，故阈值为 $(2\cdot3/5)\cdot6=36/5$。在 $\lambda=2$ 时，
+$$
+ u=(1,1,16/3,16/3,16/3).
+$$
+总和为 $2+16=18$，等于原数据总和。前缀残差由零升到第二点的二，又按每点 $2/3$ 下降到零，且唯一正跳变在峰值前缀处。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 若 $0\le\lambda<A/3$，取 $u=(\lambda,A-2\lambda,\lambda)$。其中间值比两端高，两个前缀依次为 $\lambda,-\lambda$，恰对应正、负跳变，总残差为零。若 $\lambda\ge A/3$，常数 $u_i=A/3$ 的前缀为 $A/3,-A/3$，均在管内，所以它是唯一解。两表达式在阈值处连续接合。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 由 $u_i-y_i=z_i-z_{i-1}$，对内部点使用两个绝对值界 $|z_i|,|z_{i-1}|\le\lambda$，得至多 $2\lambda$。端点有一侧前缀为零，故至多 $\lambda$。上一题在 $0<\lambda<A/3$ 时有 $u_2-y_2=-2\lambda$，给出内点等号。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_taut_string_geometry_and_tv_comparison_principle.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 逐个使用严格内点的导数条件，得到 $u_k=u_{k+1}$ 对 $r\le k\le s$ 成立。故从第 $r-1$ 个点到第 $s+1$ 个点的 $s-r+2$ 个相邻小段斜率相同，每段斜率为 $(U_{s+1}-U_{r-1})/(s-r+2)$，所以这些点共线。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 将 $y$ 看成 $(0,3,0)$ 加一，原题的去噪解为 $(3/2,3,3/2)$。所以 $U=(0,3/2,9/2,6)$，而 $Y=(0,1,5,6)$。在第一个内部点，$U_1=Y_1+1/2$，斜率从 $3/2$ 升为三；在第二个内部点，$U_2=Y_2-1/2$，斜率从三降为 $3/2$，与证书的方向相符。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** $e^x$ 光滑严格凸，所以定理 25.1 使最优折线不变。也可直接算：第一个内部顶点的偏导 $e^{3/2}-e^3<0$，它在上壁，唯一可行单点方向朝下；第二个偏导 $e^3-e^{3/2}>0$，它在下壁，只能朝上。任一可行位移的总代价一阶变化都非负，凸性再保证整体最优。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 设 $m=\min_i y_i$、$M=\max_i y_i$。常数序列去噪后仍保持常数，比较原理将解夹在 $m\mathbf 1$ 与 $M\mathbf 1$ 之间。对标定误差，(25.4) 给每个输出坐标改变量至多 $\delta$。当所有输入坐标统一增加 $\delta$，平移恒等式说明每个输出也精确增加 $\delta$，这个界可达到。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** $\lambda=0$ 时输出是 $(1,4,1)$；$\lambda=1/2$ 时输出是 $(3/2,3,3/2)$，两端上升，中间下降。其实任何两个罚强度的解都与原数据有相同总和。如果它们不相同，就不能处处沿同一个方向变化，因为那样总和会严格变化。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 给定 $h\in\ker A$，有 $Bh=0$、$\langle g,h\rangle=\langle y,Ah\rangle=0$。对 $j\ge1$，$\langle B^jg,h\rangle=\langle g,B^j h\rangle=0$，因为 $B$ 对称。所以 $\mathcal K_m\subset(\ker A)^\perp$。对搜索空间任意非零向量 $v$，$Av\ne0$，故残差平方的二次项 $\|Av\|^2$ 正定。有限维下它严格凸且强制性，给唯一极小点。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 一阶条件取 $q=1$：
+$$
+ 0=\int (1-\alpha t)t\,d\mu_y,\qquad
+ \alpha=\frac{\int t\,d\mu_y}{\int t^2\,d\mu_y}.
+$$
+根 $\theta=\alpha^{-1}=\int t^2d\mu_y/\int td\mu_y$，是以 $t\,d\mu_y$ 为权的正谱平均，落在最小与最大谱点之间；当有至少两个谱点且权重都正，严格位于二者之内。单谱点的情况根就等于该谱点，一步结束。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 第二步取 $p_2(t)=(1-t/t_1)(1-t/t_2)$，在两个谱点均为零，故最优。第一步只有一个根 $\theta\in(t_1,t_2)$，因 $p_1(t)=1-t/\theta$，恰有 $p_1(t_1)>0$、$p_1(t_2)<0$。在两个本征方向的输入同号时，相乘后第一项维持符号，第二项反号；总残差范数虽然最小，各谱坐标不必同号或同步下降。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** $A^\top(y+d_0)=A^\top y$，所以整个搜索空间不变。对任意候选 $x$，$Ax$ 在 $\operatorname{Ran}A$ 内，故增加 $d_0$ 只改变残差的不可拟合项，从 $y_0$ 变为 $y_0+d_0$；正谱部分完全相同。两个目标函数在搜索空间上只差常数 $\|y_0+d_0\|^2-\|y_0\|^2$，所以每一步的唯一极小解相同。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 记正谱点为 $t_1,t_2$。矩阵多项式在同一本征值的整个本征空间只乘一个系数，$\|E_{t_j}y\|^2$ 是该空间内数据的总平方权重。取 $p_2(t)=(1-t/t_1)(1-t/t_2)$ 已同时消掉这两个本征空间中的全部数据，与它们的维数无关。残差只剩不在量程内的部分，不能再减小。因为两个谱点上都有数据，一次多项式无法同时令两处为零，所以在非退化情况下恰是两步。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 若 $p_2(t)=(1-t/\theta_1)(1-t/\theta_2)$，则 $1-p_2(t)=t(\theta_1^{-1}+\theta_2^{-1})-t^2/(\theta_1\theta_2)$，所以 $q_1(0)=\theta_1^{-1}+\theta_2^{-1}$。一根趋零而另一根固定时，这个数无界，且 (27.2) 控制的谱区间也随最小根缩小。于是不能只看“迭代步数为二”就断言弱方向仍有统一保护。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 用 $T_1(x)=x$，候选是 $p(t)=1-2t/(a+b)$；在两端的值分别为 $\pm(b-a)/(a+b)$，故区间上的最大绝对值就是 $(b-a)/(a+b)$。CGLS 则按当前数据权重最小化平方残差，其单根是 $\int t^2d\mu_y/\int td\mu_y$。只有这个根恰为区间中点等情形时，实际 $p_1$ 才与候选相同。用候选证明的是对最小残差的上界，不是等价算法。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 第一步预测值 $Ax_1=(\alpha,\alpha\eta^2\delta)$。以分母 $D=1+\eta^4\delta^2$ 写残差的两项为
+$$
+ -\frac{\eta^2\delta^2(1-\eta^2)}{D},
+ \qquad \frac{\delta(1-\eta^2)}{D}.
+$$
+平方和即 $\delta^2(1-\eta^2)^2/D$。所给数值下，从零步的残差 $\sqrt{1+\delta^2}>1$ 出发；一步残差约 $0.0198$，低于 $\tau\delta=0.04$，所以在一步停止。若硬做第二步，重建的弱方向成为 $\delta/\eta=0.2$，第一方向恰好为一，真解误差等于 $0.2$，虽残差为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 单坐标数据 $e_1,e_2$ 各只含一个正谱点，第一步已经精确拟合，解分别为 $(1,0)$ 和 $(0,1/\eta)$。数据 $e_1+e_2$ 则给
+$$
+ x_1=(\alpha,\alpha\eta),\qquad
+ \alpha=\frac{1+\eta^2}{1+\eta^4}>1 .
+$$
+它的第一个坐标已不是两个单独输出之和的一，因此不可加。数据相位方向不变而幅度乘非零实常数时，谱权重同乘该常数的平方，迭代可以齐次，但齐次并不足以给线性。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** $A x^\dagger$ 在量程内，因此 $y_0$ 就是 $e$ 到 $\ker A^\top$ 的正交投影。投影不增加范数，故 $\|y_0\|\le\delta$。有限维精确算术中，至多在所有可见正谱点的个数那么多步后，残差就是 $y_0$（没有可见正谱点时在零步已是它）。对 $\tau\ge1$，此时停止不等式必成立，故存在第一步合格的最小编号。若 $\tau<1$，例如 $A=\operatorname{diag}(1,0)$、$x^\dagger=(1,0)$、$e=(0,\delta)$，不可见的残差范数始终为 $\delta$，即使正谱部分拟合完也不能达到 $\tau\delta$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1　解。** 取 $u_0^{(n)}=\varphi_n$。则 $\|u_0^{(n)}\|_2=1$，而 $\|A_Tu_0^{(n)}\|_2=e^{-Tn^2}\to0$。因为 $A_T$ 的每个系数乘子都正且不为零，零终温的唯一原像是零，但趋于零的这列终温的原像不趋于零，所以逆算子在其值域上也不连续。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2　解。** 若 $h=c\varphi_n$，初温预算给 $|c|\le R n^{-s}$，数据限制给 $|c|\le\delta e^{Tn^2}$。最大可取幅度为二者的最小值。选择达到该幅度的 $h$，对 $h,-h$ 分别用 $-A_T h,+A_T h$ 作噪声，均得到零数据。因此最坏误差至少为 $\min(Rn^{-s},\delta e^{Tn^2})$；任意取 $n$ 都成立，所以也可对 $n$ 取上确界。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3　解。** 取 $u_0=R(N+1)^{-s}\varphi_{N+1}$ 用满初温预算，取 $\eta=\delta\varphi_N$ 用满噪声预算。截断完全漏掉初温的唯一模态，却把噪声模态恢复成 $\delta e^{TN^2}\varphi_N$。两个误差在不同正交模态上，故平方误差恰为 $\delta^2e^{2TN^2}+R^2/(N+1)^{2s}$。可见 (28.3) 对这个固定截断规则是最坏误差的精确表达式。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4　解。** 数据噪声预算取 $\delta_n$ 时，$L=Tn^2$，朴素截断恰取 $N=n$。选择真初温零和噪声 $\eta=\delta_n\varphi_n$，截断输出是 $e^{Tn^2}\delta_n\varphi_n=R\varphi_n$，误差为 $R$。所以不能把“噪声刚能盖住的频率”直接当成可稳定反演的最后一项；要让该项的反演放大乘噪声预算仍趋零，譬如使用 $L-\alpha\log L$ 距离。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5　解。** 由于 $TN^2\le\gamma L$，(28.3) 第一项不超过 $R^2e^{-2(1-\gamma)L}$，比 $R^2(T/L)^s$ 小一个趋零的因子。$N+1\sim\sqrt{\gamma L/T}$，所以第二项除以 $R^2(T/L)^s$ 趋于 $\gamma^{-s}$。按 28.3 这就是固定规则的精确最坏平方误差，开平方后得到所给常数。最后由 (28.2)，所有规则的最坏误差都至少是 $R(T/L)^{s/2}(1+o(1))$。对任意 $p>0$，这个尺度与 $\delta^p=R^p e^{-pL}$ 之比趋无穷，故不存在统一的普通幂律上界。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1　解。** 对同一数据相容的两份初温 $u_1,u_2$，设 $h=u_1-u_2$。则 $\|h\|_2\le 2R$，并且 $A_T h$ 等于两个噪声的差，范数至多 $\delta_1+\delta_2$。由 (29.1)，
+$$
+ \|A_\tau h\|_2\le(2R)^{1-\theta}(\delta_1+\delta_2)^\theta .
+$$
+若 $\delta_1=\delta_2=\delta$，右边为 $2R^{1-\theta}\delta^\theta$。这是两个候选的直径上界，不是必须把单份恢复误差也乘二。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2　解。** 两份初温取 $\pm R\varphi_n$，各自用噪声 $\mp R e^{-Tn^2}\varphi_n$ 抵消，正好满足给定预算并产生零数据。两份目标温度为 $\pm R e^{-\tau n^2}\varphi_n$，三角不等式迫使任何同一估计至少对一个有误差 $R e^{-\tau n^2}=R^{1-\theta}\delta^\theta$。沿 $n\to\infty$，若尝试 $\delta^p$、$p>\theta$，此下界与其比值为 $R^{1-\theta}\delta^{\theta-p}\to\infty$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3　解。** 写 $A=a_n,B=a_{n+1}$，则
+$$
+ \nu=\frac{A^\theta-B^\theta}{A-B}>0,\qquad
+ \mu=\frac{A B^\theta-B A^\theta}{A-B}>0.
+$$
+第二个分子为 $AB[B^{\theta-1}-A^{\theta-1}]$，严格为正。函数 $x^\theta$ 的导数递减，区间右边的割线斜率不超过区间内的 $\nu$，因此向右延伸的直线在函数上方；左边的割线斜率不小于 $\nu$，从 $B$ 向左延伸直线也在函数上方。两节点之间没有其他采样点，所以所有节点都被控制。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4　解。** 记 $q=q_n$。由 $\omega a_n+(1-\omega)a_{n+1}=\sqrt{a_na_{n+1}}$ 得
+$\omega=(\sqrt q-q)/(1-q)=\sqrt q/(1+\sqrt q)$。于是
+$$
+ \frac{L(x_*)}{x_*^\theta}
+     = \frac{q^{(1-\theta)/2}+q^{\theta/2}}{1+\sqrt q}.
+$$
+两个指数都严格正，故 $q\to0$ 时该比值趋零。误差本身与包络的比值还要对它开平方，也仍趋零。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5　解。** 由于 $A_\tau$ 在第一模态的乘子最大，零估计的最坏误差是 $\sup_{\|u_0\|_2\le R}\|A_\tau u_0\|_2=R e^{-\tau}$。另一方面，$\pm R\varphi_1$ 的终温范数均为 $R e^{-T}\le\delta$，可以用相反噪声送到同一个零数据。其目标间距为 $2R e^{-\tau}$，故任何算法至少有一个误差不小于 $R e^{-\tau}$，所给零估计正好达到下界。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+取 $L=R^2$，在变换坐标内 $F(v)=L-(L-v)=v$。故
+$$
+ g(x)=\int_0^x \frac v{\sqrt{x-v}}\,dv
+ =x^{3/2}B(2,1/2)=\frac43 x^{3/2},
+$$
+即 $p(s)=\frac43(R^2-s^2)^{3/2}$。再做一次 Abel 积分：
+$$
+ \mathcal Ag(x)=\frac43 x^2 B(5/2,1/2)=\frac{\pi}{2}x^2.
+$$
+因为 $B(5/2,1/2)=3\pi/8$。按照 (30.5)，导数除以 $\pi$ 恰为 $F(x)=x$，将 $x$ 换回 $R^2-r^2$ 即得到原密度。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+由 $v=xt$ 换元，
+$$
+ \mathcal A(v^\gamma)(x)=x^{\gamma+1/2}B(\gamma+1,1/2)
+ =\frac{\sqrt\pi  \Gamma(\gamma+1)}{\Gamma(\gamma+3/2)}
+ x^{\gamma+1/2}.
+$$
+再做一次 Abel 积分得到乘积
+$$
+ B(\gamma+1,1/2) B(\gamma+3/2,1/2)x^{\gamma+1}
+ =\frac{\pi}{\gamma+1}x^{\gamma+1}.
+$$
+它等于 $\pi\int_0^x v^\gamma dv$，核对了复合公式。有限区间上 $F\in L^1$ 恰为 $\gamma>-1$，在此范围内 $F$ 有界当且仅当 $\gamma\ge0$。当 $-1<\gamma<0$ 时仍然允许函数在零端发散，只要按题目要求以可积和几乎处处意义处理。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+由 $|\mathcal AF(x)|\le\|F\|_\infty\int_0^x (x-v)^{-1/2}dv=2\|F\|_\infty\sqrt x$，且 (30.6) 给出全区间半阶 Hölder 连续性，故 $\mathcal AF$ 在零端的连续值为零。若 $g(x)=a+b\sqrt x$，则
+$$
+ \mathcal Ag(x)=2a\sqrt x+\frac{\pi b}{2}x,\qquad
+ F(x)=\frac{a}{\pi\sqrt x}+\frac b2.
+$$
+这个 $F$ 平方根奇性在有限区间仍属于 $L^1$，直接代回 (30.2) 或用推论 30.3 知它唯一。因 $a\ne0$，$F$ 在零端不有界，故没有同样的 $L^\infty$ 反演。这个结果与数据 $g$ 的延拓值 $g(0)=a\ne0$ 矛盾于有界密度的必要条件一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+对 $\rho(r)=r^2$，
+$$
+ \int_0^R|\rho(r)|^2r\,dr=\int_0^R r^5\,dr=R^6/6.
+$$
+变换后 $F(v)=R^2-v$，所以
+$$
+ \|F\|_{L^2(0,R^2)}^2=\int_0^{R^2}(R^2-v)^2\,dv=R^6/3,
+$$
+恰好是上述加权积分的两倍。由变量替换 $dv=-2r\,dr$ 可知这一关系不是普通 $dr$ 范数的关系。未加权的径向平方积分在本例为 $R^5/5$，不但数值不同，也具有不同的长度量纲；对于接近中心的奇异函数，是否带权甚至可能改变可积性。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+因 $|\cos(nx)|\le1$，每个 $F_n$ 都满足 $1-\eta\le F_n\le1+\eta$，且 $F_0=1$，所以统一严格正且一致有界。利用 Abel 算子的线性及定理 30.4，
+$$
+ \|\mathcal AF_n-\mathcal AF_0\|_\infty
+ =\eta\|\mathcal A\cos(n\cdot)\|_\infty\le5\eta/\sqrt n\to0.
+$$
+另一方面 $\|F_n-F_0\|_\infty=\eta$，因为余弦在零点附近可以任意接近 $1$。因此数据越来越接近，但真实密度保持固定距离，两组候选密度又都非负。非负性是一种先验约束，却未禁止高频振荡，故不能单独保证对均匀数据误差的稳定反演。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+公共区间核差非正，绝对质量为
+$$
+ \int_0^x[(x-v)^{-1/2}-(x+h-v)^{-1/2}]dv
+ =2\sqrt x-2\sqrt{x+h}+2\sqrt h.
+$$
+新增区间质量是 $2\sqrt h$，合计
+$$
+ L(x,h)=2\sqrt x-2\sqrt{x+h}+4\sqrt h.
+$$
+在 $x=0$ 得 $L(0,h)/\sqrt h=2$。令 $z=x/h$，则 $L(x,h)/\sqrt h=2\sqrt z-2\sqrt{z+1}+4$，当 $z\to\infty$ 时因 $\sqrt{z+1}-\sqrt z=1/(\sqrt{z+1}+\sqrt z)\to0$，比值趋于 $4$。所以对全区间统一估计时核差的质量不超过 $4\sqrt h$，而不能不加条件统一使用零端的较小常数 $2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+若 $\alpha=1$（Lipschitz），取 $h_\delta=(\delta/M)^{2/3}$，上界为
+$$
+ \left(\frac12+\frac4\pi\right)M^{1/3}\delta^{2/3},
+$$
+下界为 $2^{-4/3}M^{1/3}\delta^{2/3}$。若 $\alpha=1/2$，则取 $h_\delta=\delta/M$，上界为
+$$
+ \left(\frac23+\frac4\pi\right)M^{1/2}\delta^{1/2},
+$$
+下界为 $2^{-5/4}M^{1/2}\delta^{1/2}$。这里均要求所选尺度及下界构造尺度分别不超过正文的区间限制。固定 $M$，当 $\delta\to0$ 时指数 $2/3$ 的误差比指数 $1/2$ 更快下降，说明更强的局部光滑性先验确实提高了统一恢复精度的数量级。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+无噪时向前差分为 $\frac1h\int_x^{x+h}(a+bv)\,dv=a+bx+bh/2$，偏差 $bh/2$；向后差分为 $a+bx-bh/2$，偏差相反。若 $x-h\ge0$、$x+h\le L$，中心差分
+$$
+ F_{\mathrm c}^\delta(x)=
+ \frac{\mathcal Ag^\delta(x+h)-\mathcal Ag^\delta(x-h)}{2\pi h}
+$$
+在无噪时给对称窗口 $[x-h,x+h]$ 的平均，所以线性函数恰好恢复到 $a+bx$。两个噪声积分端点相距 $2h$，用定理 31.1 的核质量估计得到噪声绝对值不超过 $4\delta/(\pi\sqrt{2h})$。因此对于恰好线性的先验，中心差分可以去掉这一阶偏差；对一般仅 Hölder 的函数，不能从这一特例推断偏差也精确为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$F_0=0$ 显然非负且 Hölder 半范数为零。对 $F_1=M(h-|x-x_0|)_+^\alpha$，内部的正部函数是 $1$-Lipschitz，非负幂函数满足 $|a^\alpha-b^\alpha|\le|a-b|^\alpha$（例如由 $(a+b)^\alpha\le a^\alpha+b^\alpha$），故
+$$
+ |F_1(x)-F_1(y)|\le M|x-y|^\alpha .
+$$
+它也非负，且在峰点等于 $Mh^\alpha$、在距峰点 $h$ 处等于零，所以 Hölder 半范数事实上恰为 $M$。若另要求 $F\ge c>0$，将二者改为 $F_0+c$ 和 $F_1+c$。加常数不改变 Hölder 半范数，二者都满足新下界。因 $\mathcal A$ 线性，两份数据同时加上 $2c\sqrt x$，数据差与函数差都保持原值；仍取共同中点数据就能使用定理 31.3 的完全相同论证，得到同一个误差下界。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+在 $x=0$，选择向前差分，
+$$
+ F_h^\delta(0)=\frac{\mathcal Ag^\delta(h)-\mathcal Ag^\delta(0)}{\pi h}
+             =\frac{\mathcal Ag^\delta(h)}{\pi h}.
+$$
+它给出外缘密度近似，对噪声的核质量仅 $2\sqrt h$，故噪声放大界为 $2\delta/(\pi\sqrt h)$。在 $x=L$，选择向后差分
+$$
+ F_h^\delta(L)=\frac{\mathcal Ag^\delta(L)-\mathcal Ag^\delta(L-h)}{\pi h}.
+$$
+用练习 31.1 的公式，噪声核质量为 $2\sqrt{L-h}-2\sqrt L+4\sqrt h$，至多 $4\sqrt h$，故噪声项仍不超过 $4\delta/(\pi\sqrt h)$。两个无噪估计分别是 $F$ 在 $[0,h]$ 与 $[L-h,L]$ 上的平均，偏差均不超过 $M h^\alpha/(\alpha+1)$。所有积分只依赖于 $[0,L]$ 内的数据；通过选择单侧差分避免了任何区间外的外推。
+
+</div>

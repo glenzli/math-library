@@ -29,6 +29,8 @@
 20. [盒里有根以后，怎样确定没有第二根](20_symmetric_jacobian_bounds_and_unique_root_residuals.md)
 21. [不只验一个根：怎样把整个参数区间围进一根管](21_verified_parameter_tubes_and_tangent_predictors.md)
 22. [两根验证管怎么接成一支解，折点该换哪一个参数](22_gluing_certified_branches_and_bordered_folds.md)
+23. [Gauss 与 Simpson 的四阶有符号求积证书](23_signed_gauss_simpson_quadrature_certificates.md)
+24. [可积端点奇性的换元与尾部证书](24_integrable_endpoint_singularities_and_validated_quadrature.md)
 
 [习题解答](SOLUTIONS.md)
 

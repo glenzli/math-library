@@ -30,6 +30,17 @@
 22. [形状球上的三处通道，在同一个势值一起打通](22_shape_potential_sublevel_topology_and_euler_necks.md)
 23. [在固定角动量下，哪些大小和形状还能同时出现](23_nonzero_momentum_amended_potential_and_hill_regions.md)
 24. [没有总角动量，三角形也能在一次形变循环后转过角度](24_mechanical_connection_and_reconstructed_shape_phase.md)
+25. [天体只经过近点一次时，怎样给开放轨道配上时钟](25_parabolic_and_hyperbolic_kepler_time.md)
+26. [椭圆变成双曲线的门槛上，经过同一方向的时间是否突变](26_near_parabolic_time_of_flight_uniform_anomaly_expansion.md)
+
+27. [若每个圆轨道旁边的轨道都闭合，中心力还能怎样变](27_bertrand_closed_orbits_and_near_circle_power_law.md)
+28. [近圆频率是有理数还不够，哪两种中心力能挡住振幅修正](28_bertrand_nonlinear_apsidal_period_and_two_closed_forces.md)
+29. [外侧天体像一个缓慢作用的圆环，为什么能把内侧椭圆拉长](29_hierarchical_three_body_double_average_and_quadrupole.md)
+30. [倾斜到什么程度，近圆小行星的轨道才会被拉成细椭圆](30_lidov_kozai_critical_inclination_and_eccentricity_envelope.md)
+31. [相对论近心进动与 Lidov–Kozai 失稳抑制](31_relativistic_precession_and_lidov_kozai_suppression.md)
+32. [非圆中心与四极相岛的临界尺度](32_relativistic_kozai_centers_and_critical_scaling.md)
+33. [第三十三章　不是点质量的引力场，为何也能保留开普勒的径向周期律](33_isochrone_potential_exact_radial_action_and_period.md)
+34. [第三十四章　径向时钟一样，为什么轨道却不一定回到原点](34_isochrone_anomaly_apsidal_advances_and_frequency_twist.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +53,13 @@
 第五章把平面圆形限制性三体写到旋转系，第六章区分五个平衡点的线性稳定性。第七、八章回到中心势，用径向作用量读出周期与转角，再比较可解的摄动和一般中心势的近圆极限。第九章由偏心率向量确定近心方向、速度矢端圆和瞬时扰动；第十章通过 Levi–Civita 变换建立 Kepler 轨道在径向碰撞时的正则化与物理时间边界。
 
 第十五章证明中心构型的定惯量变分条件与三体非共线分类；第十六章把同形运动化为 Kepler 轨道并算出径向碰撞的幂次。
+
+第二十五章给开放的抛物、双曲轨道配上近点时钟；第二十六章用同一半角坐标比较抛物门槛两侧的用时和角度。
+
+第二十七章从闭合所需的有理角周期推出幂律力；第二十八章给出首个非线性角周期修正，证明稳定吸引类的 Bertrand 判别并核对两种例外的精确轨道。
+
+第二十九章由内外两圈平均求自然天体的四极摄动，再用空间 Delaunay 一形式区分角动量大小和法向分量；第三十章用偏心量正则坐标求 Lidov–Kozai 临界倾角、分界偏心率与非圆中心。
+
+第三十一章在自然三重体系的四极平均中加入弱场近心进动，求圆失稳阈值和最大偏心率；第三十二章推出非圆中心、小摆动及相岛收拢的临界尺度。
+
+第三十三章精确求 Hénon 等时势的径向作用量、平滑质量剖面和能量周期律；第三十四章求近点推进、轨道闭合与频率图的可逆性。

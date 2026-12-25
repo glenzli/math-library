@@ -1055,3 +1055,92 @@ $$
 $r_0\ge1$，所以 $\eta_\Pi/r_0\le0.02$，由体积夹逼得离散体积除以真实体积的比例在 $[0.98^3,1.02^3]=[0.941192,1.061208]$ 内。这是相对体积保证，不需要知道真实体积精确值，只需知道有效内球半径的下界与中心化支撑误差的上界。真实体积为正也由内球半径为正得到。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_metamer_fibre_diameter_and_row_distance.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 约束给 $h=(s,-s)$、$|s|\le1$，目标差为 $(1-k)s$，最大值 $|1-k|$。取 $(1,0)$ 和 $(0,1)$，旧值都为一，按 $k$ 的大小确定先后次序便达到这个差。若 $k=1$，目标正等于旧读数，不存在同一旧读数下的目标差。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** 为固定总量下使新读数最大，按系数 $4,2,1$ 的次序把各波段填到一。若前面一项尚未满、后面还有正量，把一点量移到前面会增加新读数；这证明该排法最优。最小值按反序填。于是
+$$
+ d(z)=
+ \begin{cases}
+ 3z,&0\le z\le1,\\
+ 3,&1\le z\le2,\\
+ 3(3-z),&2\le z\le3.
+ \end{cases}
+$$
+中段两条极值曲线的边际系数均为二，所以宽度不变；最后一段也可把谱取补数 $1-r$ 化回第一段。所有 $z\in[1,2]$ 都达到最大差，包括但不限于中心 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 因 $S$ 可逆，$SAh=0$ 当且仅当 $Ah=0$，所以 (24.1) 最大化的集合不变。对 (24.2)，$(SA)^{\mathsf T}v=A^{\mathsf T}S^{\mathsf T}v$；当 $v$ 遍历时 $S^{\mathsf T}v$ 也遍历，故同一个旧行空间被搜索。结论只比较无噪声等值关系；噪声范数若不随坐标一并变换，不会有同样的无损判定。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** 由 $Ah=0$，$u^{\mathsf T}h=\ell^{\mathsf T}h=D$，而 $\|u\|_1=D$。故 $\sum_i(|u_i|-u_i h_i)=0$。每项都非负，所以 $u_i\ne0$ 时必有 $u_i h_i=|u_i|$，即 $h_i=\operatorname{sgn}(u_i)$。若 $u_i=0$，那一项对任何 $h_i$ 都相等，只有别的约束才可能限制它。正文的三波段例中 $u_2=0$ 且达到最大值的 $h_2=0$，不需要饱和。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 旧核由 $(-1,-1,-1,1)$ 张成；单位盒限制倍数绝对值不超过一，目标在该向量上取 $-2$，故 $D=2$。也可选 $v=(1,1,1)^{\mathsf T}$，得到权重残差 $(0,0,0,-2)^{\mathsf T}$，证明距离至多二。中心旧读数为 $(1,1,1)$，目标为二，所以对应仿射估计为 $\widehat q(z)=z_1+z_2+z_3-1$。它与真值的差是 $2r_4-1\in[-1,1]$，恰达到最坏误差一。旧读数为 $(1,1,1)$ 的两份谱 $(1,1,1,0)$、$(0,0,0,1)$ 说明这个误差界不能再缩。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_bounded_noise_minimax_colour_readout.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 由 $|h_1|\le\min(1,2\eta)$，且令其他分量为零即可取到上端，$D_\eta=\min(1,2\eta)$。所以 $\mathcal R(\eta)=\min(1/2,\eta)$。当 $\eta<1/2$，取 $v=e_1$ 即估计 $z_1$；当 $\eta>1/2$，取 $v=0$ 即一直估计 $1/2$。门槛处两规则的保证相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 需尽量增大 $h_2$。由 $-1\le h_1$ 和 $h_1+2h_2\le2\eta$，有 $h_2\le1/2+\eta$，同时 $h_2\le1$。取 $h_1=-1$、$h_2=\min(1,1/2+\eta)$ 即合法，因此
+$$
+ \mathcal R(\eta)=\min(1/2,1/4+\eta/2).
+$$
+当 $\eta\le1/2$，在 (25.3) 选 $v=1/2$，权重残差为 $(-1/2,0)$，目标值正是 $1/4+\eta/2$。当 $\eta\ge1/2$，选 $v=0$ 使目标值为 $1/2$；等号处两个值都达到。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 放大 $\eta$ 只扩大 (25.2) 的可行集，故 $\mathcal R$ 单调不减。把零噪声时的最优 $v_0$ 代入 (25.3)，得到
+$$
+ 0\le\mathcal R(\eta)-\mathcal R(0)\le\eta\|v_0\|_2 .
+$$
+因至少一个有限的 $v_0$ 由定理 24.2 保证，右侧随 $\eta\downarrow0$ 趋零。这个论证不需要选随 $\eta$ 变化的最优系数或假设它们收敛。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** $Ah=0$，所以 (25.2) 唯一的限制是盒，给 $D_\eta=\sum_i|\ell_i|$。取 $h_i=\operatorname{sgn}(\ell_i)$（遇零可取零）和 $r_\pm=r_*\pm h/2$；两份谱都可用零误差给旧记录零，但新读数差恰是 $\|\ell\|_1$。任何估计至少一端偏差不小于 $\|\ell\|_1/2$；一直取 $\ell^{\mathsf T}r_*$ 可保证不超过该值。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 同一旧记录的相容差由三角不等式满足 $\|Ah\|_\infty\le2\eta$；用 $\mp Ah/2$ 构造成同一记录的反向证明也保持成立。$\eta>0$ 时改用乘积范数 $\max(\|x\|_\infty,\|y\|_\infty)$，延拓泛函的范数改为 $\|u\|_1+\|w\|_1$，取 $v=w/(2\eta)$ 后得到新公式
+$$
+    \min_v\left(\tfrac12\|\ell-A^{\mathsf T}v\|_1+\eta\|v\|_1\right).
+$$
+用 $|v^{\mathsf T}\varepsilon|\le\eta\|v\|_1$ 得同样的仿射上界；延拓给确切达到值。$\eta=0$ 时不依赖选用哪种误差范数，回到定理 24.2。
+
+</div>

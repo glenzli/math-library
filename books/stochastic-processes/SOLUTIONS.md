@@ -1902,3 +1902,421 @@ $f$ 是 $j=n/2$ 模式，$\omega=\pi$，$s=2c,a=0$，平方范数一。方差为
 按（36.2），方差表达式为 $2[1+2/(1+4\alpha^2)+3/(1+9\alpha^2)]$。$\alpha=0$ 时是十二；$\alpha=1$ 时为 $2(1+2/5+3/10)=17/5$；$\alpha=2$ 时为 $2(1+2/17+3/37)=1508/629$（约 $2.40$）。最后一个是抽象算子表达式的数值；若相应生成元有负非对角跳转率，则不是合法 Markov 链，不能把它报告成实际链的长期方差。公式的代数定义域与合法链的统计意义必须区分。
 
 </div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+三个概率比分别为 $7/6,1,1/2$，所以最大可拆质量 $s=1/2$，分离为 $1/2$。从原分布减掉 $s\pi$ 得未归一向量 $(1/3,1/6,0)$，再除以 $1-s$ 得 $(2/3,1/3,0)$。概率逐项之差为 $(1/12,0,-1/12)$，全变差是绝对差之和的一半，即 $1/12$。分离对第三个状态的相对缺口敏感，即使它本来只占总质量的六分之一。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+每步独立以概率 $r$ 刷新，刷新时另抽一个独立样本 $\pi$。第一次刷新 $T$ 只由这些开关决定，而 $X_T$ 由当步抽样决定，故（37.1）成立。在 $t$ 步内没有刷新时仍在 $x$；有刷新时末次刷新位置的样本服从 $\pi$。因此 $\mu_t=(1-r)^t\delta_x+[1-(1-r)^t]\pi$。任意 $y\ne x$ 的概率比达最小，分离为 $(1-r)^t=\mathbb P(T>t)$，所以最短尾。总变差为 $(1-r)^t\|\delta_x-\pi\|_{\rm TV}=(1-r)^t(1-\pi(x))$；两距离之比恒为 $1-\pi(x)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+平稳分布是 $(2/3,1/3)$，$\lambda=1/4$。第 1 步到达 1 后必停；若仍为 0，以 $b/(1-a)=(1/2)/(3/4)=2/3$ 的概率停。第 1 步总停概率为 $(1/4)+(3/4)(2/3)=3/4$，与分离尾 $1/4$ 一致。第 2 步的停止质量为 $(1/4)(3/4)$，其中 $2/3$ 位于状态 0，故联合概率是 $1/8$。几何尾之和为 $1/(1-\lambda)=4/3$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+对任意 $t\ge k$，事件 $\{T+k=t\}$ 就是 $\{T=t-k\}$。该事件下当时的样本已按 $\pi$ 分布，再走 $k$ 步的条件状态律为 $\pi P^k=\pi$。所以联合质量是 $\mathbb P(T+k=t)\pi(y)$；$t<k$ 时联合质量为零。$T+k$ 仍是停止时间，也几乎处处有限，返回的是 $X_{T+k}$ 而非一个事后挑选的状态。尾的差为 $\mathbb P(t-k<T\le t)$；此项为正便严格增大。例如取具有正停时概率的最小整数 $t$，此差一定为正。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+从确定点出发，任一步仍是另一确定点，至少一个状态概率为零，分离恒为 1。命题 37.2 要求任意强平稳时间的尾恒不小于 1，这与几乎处处有限矛盾。从 $\pi$ 出发则每步仍为 $\pi$，分离恒为 0，$T=0$ 已经强平稳。问题以给定起始律为准；同一条链虽然有正平稳分布，却不必从每种起点收敛到它。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+递推权为 $(1,1/2,1/2)$，所以 $\pi=(1/2,1/4,1/4)$，$H_0=1/2,H_1=3/4,H_2=1$。第 0 行的上行概率是 $(3/4)/(1/2)\cdot(1/2)=3/4$。第 1 行的下行、留位、上行分别是 $1/6,1/2,1/3$。因此
+$$
+ P^*=\begin{pmatrix}1/4&3/4&0\\ 1/6&1/2&1/3\\0&0&1\end{pmatrix}.
+$$
+左侧 $(\Lambda P)(0,0)=P(0,0)=3/4$。右侧的第 0 行是 $\Lambda(0,\cdot)$ 与 $\Lambda(1,\cdot)$ 的混合，在 0 处为 $(1/4)\cdot1+(3/4)\cdot[(1/2)/(3/4)]=3/4$，一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+最早要两步才可吸收；恰两步须走 $0\to1\to2$，其对偶概率 $(1/2)(3/8)=3/16$。原链两步到 2 只能走同一路线，概率 $(1/4)^2=1/16$。由 2 是最小比状态，且 $\pi_2=1/3$，分离为 $1-(1/16)/(1/3)=13/16$，恰等于未吸收的尾。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+原链平稳律为 $(5/7,2/7)$。于是上行对偶概率为 $1/(5/7)\cdot(1/2)=7/10$，第 0 行为 $(3/10,7/10)$，第 1 行为 $(0,1)$。吸收时间是成功率 $7/10$ 的几何随机量，均值为 $10/7$。原链行和均为 1，迹为 $(4/5)+(1/2)=13/10$，非平稳特征值为 $3/10$。式（38.7）给 $(7/10)z/[1-(3/10)z]$，等于该几何分布的生成函数。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+每个相邻边界都有 $p_i+q_{i+1}=1$，条件成立。平稳律均匀，第 0 行必上行，第 1 行以 $1/4$ 下返、$3/4$ 上行吸收，故 $A=\left(\begin{smallmatrix}0&1\\1/4&0\end{smallmatrix}\right)$，特征值为 $1/2,-1/2$。生成函数为
+$$
+ \frac{(3/4)z^2}{1-z^2/4}
+ =\sum_{k\ge1}\frac34\left(\frac14\right)^{k-1}z^{2k}.
+$$
+每从 0 到 1 再决策一次正好花两步，以 $3/4$ 吸收，否则返回 0。故在奇数步的质量为零，偶数步质量恰是展开式；负谱因子本身不是分布，但与正谱因子相乘后得到了此偶数步分布。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+单个几何等待 $G$ 的生成函数是 $g(z)=(1-\lambda)z/(1-\lambda z)$。在 $z=1$ 有 $\mathbb E G=g'(1)=1/(1-\lambda)$，$\mathbb E[G(G-1)]=g''(1)=2\lambda/(1-\lambda)^2$；将两式合并得 $\operatorname{Var}(G)=\lambda/(1-\lambda)^2$，当 $\lambda=0$ 时也给确定一步的零方差。独立等待的方差可相加，故 $\operatorname{Var}(\tau)=\sum_{j=1}^m\lambda_j/(1-\lambda_j)^2$。代本例 $\{1/4,3/4\}$，得 $4/9+12=112/9$。
+
+</div>
+
+
+## 第三十九章　有限链的熵耗散与张量化
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+零均值二值方向的生成元特征值为 $-2\lambda$，故 $f_t=(1+h_t,1-h_t)$，其中 $h_t=he^{-2\lambda t}$。熵对 $h_t$ 的导数为 $\tfrac12\log[(1+h_t)/(1-h_t)]$，乘上 $h_t'=-2\lambda h_t$ 得时间导数 $-\lambda h_t\log[(1+h_t)/(1-h_t)]$。按（39.1）相应的能量系数是 $\lambda/2$ 乘 $2h_t$ 与这个对数差，恰为导数的负值。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+逐点 $f\log f\le f(f-1)$，而 $\pi(f)=1$，所以 $\pi[f(f-1)]=\pi(f^2)-1=\pi[(f-1)^2]$。这个关系只比较当下的两个量，不把它们的导数变成相同；熵导数用 $\mathcal E(f,\log f)$，平方误差导数用 $2\mathcal E(f,f)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$\pi(gh)=1$，且 $gh\log(gh)=h g\log g+g h\log h$。独立性让两项期望等于各自的边际熵，所以总熵相加。固定 $y$ 时，第一坐标的条件熵是 $h(y)\operatorname{Ent}_{\pi_x}(g)$，因为熵对非负的常数倍是一次齐次；其平均为第一边际熵，另一项相同。因此（39.6）在这样的密度上取等。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+均匀点初态的熵为 $\log(4^d)=d\log4$。乘积刷新给 $\rho\ge\alpha$ 的可用界，因此总变差至多 $\sqrt{d\log4/2}\,e^{-\alpha t/2}$。令这个上界不超过 $\epsilon$，得充分时间 $t\ge\max\{0,\alpha^{-1}\log[d\log4/(2\epsilon^2)]\}$。这是通过熵得到的保证，不声称是精确的混合时间。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+由 $\pi(g)=0$，泰勒展开给 $\operatorname{Ent}_\pi(f)=\varepsilon^2\pi(g^2)/2+O(\varepsilon^3)$；在 $\mathcal E(f,\log f)$ 中，边差第一项为 $\varepsilon$ 乘以 $g$ 的边差，第二项也同样至一阶，故为 $\varepsilon^2\mathcal E(g,g)+O(\varepsilon^3)$。除以 $\varepsilon^2$ 再趋零得 $\rho\,\pi(g^2)\le2\mathcal E(g,g)$。对所有允许的 $g$ 取比值的下确界，即得两倍谱隙上界。
+
+</div>
+
+## 第四十章　平方熵不等式与超收缩
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+此时 $q(t)=1+e^t$，要 $q(t)\ge4$，按该曲线需 $t\ge\log3$。对于平稳概率测度，四阶范数不超过任何更高的 $q(t)$ 阶范数，所以在所有后续时刻也由（40.2）给 $\|P_tf\|_{4,\pi}\le\|f\|_{2,\pi}$。这里的最短是指该曲线给的保证。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+在 $q=4$ 时，右减左为
+$$
+ (b-a)^2\left[\tfrac43(a^2+ab+b^2)-(a+b)^2\right]=(b-a)^4/3.
+$$
+故非负，且恰在 $a=b$ 时为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+零均值函数在二值刷新下满足 $P_t h=e^{-\alpha t}h$。对固定阶数 $r>1$，由于线性项的期望为零，有
+$$
+  \log\|1+\varepsilon h\|_{r,\pi}
+     =\frac{r-1}{2}\varepsilon^2\pi(h^2)+O(\varepsilon^3).
+$$
+左边的半群范数展开只须把 $\varepsilon$ 换成 $\varepsilon e^{-\alpha t}$、$r$ 换成 $q$。比二次项，得 $(q-1)e^{-2\alpha t}\le p-1$。所以两点常数所给的曲线在这些扰动上已经达到极限，不能统一提速。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+若 $b\ge a$，则 $4(\sqrt b-\sqrt a)^2=(\int_a^b s^{-1/2}\,ds)^2\le(b-a)\int_a^b s^{-1}\,ds=(b-a)(\log b-\log a)$。交换端点亦成立。其能量比较给 $\rho=2/C=2\alpha$ 可用。二值刷新在零均值方向的谱隙为 $\alpha$，练习 39.5 表明 $\rho\le2\alpha$，故不能统一提高。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由平稳起步和条件期望，联合概率是 $\pi(1_A P_t1_B)$。Hölder 取指数 $4/3$ 与 $4$，再用超收缩，
+$$
+ \pi(1_A P_t1_B)\le\|1_A\|_{4/3,\pi}\|P_t1_B\|_{4,\pi}
+ \le\pi(A)^{3/4}\|1_B\|_{2,\pi}
+ =\pi(A)^{3/4}\pi(B)^{1/2}.
+$$
+上界对任意事件成立，不需要假设这两个时刻已经独立。
+
+</div>
+
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$b_t(x)=-x/(v_0+t)$，$\nabla^2\log p_t(x)=-I_d/(v_0+t)$。故较早位置的条件均值为 $(1-h/(v_0+t))x$，条件协方差为 $(h-h^2/(v_0+t))I_d$。这个例子本身联合高斯，所以这两个矩还确定了完整的一步条件分布。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+协方差非负给 $hI+h^2\nabla^2\log p_t(x)\succeq0$，故对每个 $0<h<t$ 都有 $\nabla^2\log p_t(x)\succeq-I/h$。令 $h\uparrow t$ 得所要求的界。推导只对 $t-h>0$ 的密度使用卷积求导，所以 $\mu_0$ 不必自身有密度。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+中间状态记为 $y$，最终较早状态为 $z$。相乘得
+$p_{t-h}(y)\varphi_h(x-y)/p_t(x)$ 乘以
+$p_{t-h-k}(z)\varphi_k(y-z)/p_{t-h}(y)$。
+$p_{t-h}(y)$ 抵消后，对 $y$ 积分只剩高斯卷积 $\varphi_{h+k}(x-z)$；因此结果为 $p_{t-h-k}(z)\varphi_{h+k}(x-z)/p_t(x)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+精确步中分子的变化到一阶是 $h[\Delta(fp_t)-f\Delta p_t]/2$。第二项来自以较早的边际 $p_{t-h}=p_t-(h/2)\Delta p_t+o(h)$ 为输入，它恰好抵消了产品展开中的 $f\Delta p_t$，因此除以 $p_t$ 剩下 $\Delta f/2+(\nabla\log p_t)\cdot\nabla f$。若忘记边际随时变化，就会错误地多出一个零阶项。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+记 $b=(\log p_t)'(x)$、$c=(\log p_t)''(x)$。条件平方均值等于方差加均值平方，即 $h+h^2c+(x+hb)^2$。减去 $x^2$ 除 $h$，再令 $h\downarrow0$，得 $1+2xb$。它与生成元形式作用于平方所得的表达一致，但这里不借助紧支撑函数的鞅命题。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$v_0+t=4$，较早时刻的无条件方差是 3。精确条件均值 $(1-1/4)x=3x/4$，方差 $1(1-1/4)=3/4$。Euler 也给均值 $3x/4$，却加入方差为 1 的噪声，所以多报 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+在 $x=0$ 时，两个初值符号等权、条件均值为零。真方差为 $h(1-h/t)+(ha/t)^2$。它与 Euler 方差 $h$ 之差是 $h^2(a^2-t)/t^2$，因此当且仅当 $a^2>t$ 时，真方差比 $h$ 大。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+在共同耦合中 $X_t=X_0+W_t$，布朗连续性给 $X_t\to X_0$ 几乎必然，所以边际弱收敛。对每个正 $t$，密度 $p_t$ 给 $\{-a,a\}$ 的质量为零，而初始律给 1，因此总变差为 1。弱收敛只测试有界连续函数，不要求这类离散支持集合的概率收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+精确反向转移的串接给定同一个较晚状态，从而输出 $X_0\mid X_T=x$。其正符号后验概率为 $\frac{\exp(2ax/T)}{1+\exp(2ax/T)}$，当 $x>0$ 时严格大于 $1/2$。只有分别按原来 $p_T$ 去平均这些后验，才恢复等权初始律。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+真分布为 $\tfrac12\mathcal N(-1,1/2)+\tfrac12\mathcal N(1,1/2)$：每个符号的桥均值为 $\pm1$，桥方差 $1/2$，且零读数下符号权重相等。Euler 在零处漂移为零，得到 $\mathcal N(0,1)$。譬如真分布的二阶矩为 $1/2+1=3/2$，Euler 的二阶矩是 1，所以它们不等。
+
+</div>
+
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+各状态概率为 $1/3$。每对相邻状态的顺逆流分别是 1 和 $1/3$，贡献 $(2/3)\log3$，三对加为 $2\log3$。整环的总顺、逆跳率分别是 3、1，每跳对应 $+\log3,-\log3$，按实际总跳率加权也得到 $2\log3$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+平稳方程 $\pi_0\cdot2=\pi_1\cdot5$ 给 $\pi=(5/7,2/7)$。只看跳率的项为 $\log(2/5)$，初末贡献 $\log(5/2)$，相加为零。它就是一条详细平衡链，不能仅据单向原始跳率较小来判断倒放。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+从某个给定状态出发、在 $[0,T]$ 恰好顺时针跳一次且无其他跳转的事件，正放概率为 $(1/3)Te^{-T}>0$。其反序记录要求一次逆时针跳转，而这个率为零。所以正放律对倒放律不绝对连续，相对熵为 $+\infty$，有限对数密度的公式不能使用。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+详细平衡时每条边 $A_{ij}=0$，故 $\Sigma_T=0$、所问概率为 0。一般取 $B=[s,\infty)$ 得 $P_T(\Sigma_T\le-s)=\mathbb E[e^{-\Sigma_T}\mathbf1_{\{\Sigma_T\ge s\}}]\le e^{-s}P_T(\Sigma_T\ge s)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+设 $R=dP_T/dP_T^\leftarrow$，观测映射为 $Y=(X_0,X_T)$。由测试函数积分，$Y$ 的正放、倒放密度比是 $R_Y=\mathbb E_{P_T^\leftarrow}(R\mid Y)$。由 $x\log x$ 凸，$\mathbb E_{P_T^\leftarrow}[R_Y\log R_Y]\le\mathbb E_{P_T^\leftarrow}[R\log R]$，恰为两个相对熵的比较。丢掉中间信息不能凭空增加两律的可区分程度。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$K_0=Q$ 是正向生成元，$K_1=\Pi^{-1}Q^{\mathsf T}\Pi$ 是平稳反向生成元。两者均由 $\mathbf1$ 给特征值 0，最大实部也是 0，故 $\psi(0)=\psi(1)=0$。一般 $\lambda$ 时，部分跳率被指数乘子改变，但对角仍为原退出率，因而不是一般的概率生成元。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$a=\log4$，故 $\psi(1/2)=4(1/2-1)+1(2-1)=-1$。Poisson 计数模型的指数矩正好为 $e^{T\psi(1/2)}=e^{-T}$，不是只有渐近等价；在 $\Sigma_T\le0$ 的事件上 $e^{-\Sigma_T/2}\ge1$，得到相应上界。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$j=p-q$ 时，根号为 $p+q$，对数内比值为 1，所以 $I(p-q)=0$。$j=0$ 时只留下 $p+q-2\sqrt{pq}=(\sqrt p-\sqrt q)^2$。通常的电流是 $p-q$，因为方向计数除以 $T$ 依概率趋于各自的速率。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+写 $r_j=(j+\sqrt{j^2+4pq})/(2p)$，则 $r_jr_{-j}=q/p$。$I(j)$ 和 $I(-j)$ 的常数项与根号项相消，余下 $j\log r_j+j\log r_{-j}=j\log(q/p)$。当 $p=q$，代价函数关于 0 对称。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+主特征值简单，因而在零点附近可以微分地选取主右向量（例如归一化 $\pi r_\lambda=1$）。在零点求导并左乘 $\pi$，利用 $\pi Q=0$、$\pi\mathbf1=1$ 与 $\psi(0)=0$，得到 $\psi'(0)=\pi K'_0\mathbf1$。非对角导数 $-q_{ij}A_{ij}$、对角导数为零，故结果是 $-\sum_{(i,j):q_{ij}>0}\pi_iq_{ij}A_{ij}$，即上一章产生率的负数。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+有 $e_n=(1-1/n)e_{n-1}-\xi_n/(\lambda n)$，乘 $n$ 后得到 $ne_n=(n-1)e_{n-1}-\xi_n/\lambda$。对 $n$ 望远镜求和，第一步的初值系数为零，得到所求。独立噪声的平均方差为 $\tau^2/(\lambda^2 n)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+三种 $b$ 分别为 $2,1/2,1/4$。第一种乘 $\sqrt n$ 后趋 $N(0,1/3)$；第二种乘 $\sqrt{n/\log n}$ 后趋 $N(0,1/16)$。第三种乘 $n^{1/4}$ 后趋向 $C_{1/4}(e_{n_0}-(1/8)\sum_{j>n_0}\xi_j/(jR_j))$，收敛几乎必然且于 $L^2$，并不必为正态。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+由（45.1），$\operatorname{Var}(\sqrt n\,e_n)=nR_n^2 a^2\tau^2\sum_{j\le n}(jR_j)^{-2}\sim a^2\tau^2\log n$。仅方差发散本身不排除紧性，但定理给 $\sqrt{n/\log n}\,e_n$ 趋非退化正态。对固定 $K$，事件 $|\sqrt n\,e_n|\le K$ 等于该归一化值落在长度 $2K/\sqrt{\log n}$ 的区间；用任意固定小区间压住它并让区间缩小，概率趋零，所以不紧。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+噪声中心化，故（45.1）取期望是 $R_ne_{n_0}$。乘 $\sqrt n$ 得渐近主项 $C_b e_{n_0}n^{1/2-b}$。$b>1/2$ 时趋零；$b=1/2$ 时趋 $C_b e_{n_0}$；$b<1/2$ 且初值误差非零时，按其符号发散（若初值误差为零则恒为零）。临界的正确尺度还要除以 $\sqrt{\log n}$，它把此确定项继续压到零。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+方差递推 $v_n=(1-g\lambda)^2v_{n-1}+g^2\tau^2$，由于 $|1-g\lambda|<1$ 得极限 $g^2\tau^2/[1-(1-g\lambda)^2]=g\tau^2/[\lambda(2-g\lambda)]$。固定正步长每次都注入同一尺度的噪声，故平稳散布非零；倒数步长注入的噪声越来越小，误差的方差也会趋零。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+将第一和按 $e_0,\ldots,e_{n-1}$ 重新编号，第二和按 $e_1,\ldots,e_n$ 编号，逐项相减后首末只各出现一次，中间系数为 $w_{j+1}-w_j$。每一步原漂移等于 $-\gamma_j H e_{j-1}$，故乘 $\gamma_j^{-1}$ 消去变化的步长，漂移之和变成 $-H\sum e_{j-1}$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+$H^{-1}=\operatorname{diag}(1/2,1/3)$，两边乘后得到
+$\begin{pmatrix}1&1/6\\1/6&1\end{pmatrix}$。
+坐标噪声相关性在逆斜率变换后并未消失；只算对角会错过联合极限的非零交叉项。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+最大绝对系数至多 $(\sum_{j\le n-1}1/j)/(\lambda\sqrt n)=O(\log n/\sqrt n)\to0$。例 46.3 计算的平方系数和趋 $2/\lambda^2$；独立噪声有有限二阶矩，因此 Lindeberg 条件成立，极限为 $N(0,2\tau^2/\lambda^2)$。初值 $e_0/n$ 归一化后可忽略。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+归一化后的边界项为 $O(n^{(\alpha-1)/2})$，所以 $\alpha=0.6$ 时是 $O(n^{-0.2})$，$\alpha=0.9$ 时是 $O(n^{-0.05})$。这是渐近上界，不是有限样本的实际偏差或方差排序；未给出的常数、初值及噪声大小都可以改变有限样本比较。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+最后一步在 $a\lambda>1/2$ 时的方差是 $a^2\tau^2/(2a\lambda-1)$；平均的标量极限方差为 $\tau^2/\lambda^2$。两者之差为
+$\frac{\tau^2}{\lambda^2}\frac{(a\lambda-1)^2}{2a\lambda-1}\ge0$，
+等号要求 $a=1/\lambda$。平均结论在本章慢于倒数衰减的线性模型下对任何 $a>0$ 成立；它并未让倒数步长的最后一步自动脱离调参。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 两行对角元为 $17/20$，非对角元为 $3/20$。最大全交叉比为 $(17/3)^2$，故 $\Delta=2\log(17/3)$、$c=7/10$。第一次状态的坐标除以第二个状态的坐标是赔率；乘似然之后，该赔率添上乘数 $1/100$，即对数赔率减去 $\log100$。两个分布都减去同一个量，对数赔率差的绝对值不变，正是两状态射影距离不变。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** 上界为 $(3-1)/(3+1)=1/2$。在权重为 $1,9$ 的两点分别分配概率 $3/4,1/4$，使 $\bar r=3$。加权归一后成为 $(1/4,3/4)$；两点的绝对差之和为 $1$，故恰好取到 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** 共同支撑上的比值为 $3,1/3$，距离为 $\log9$；全变差等于 $1/2$，恰为 $\tanh(\log9/4)$。乘以 $g$ 并归一后两分布都在第一点取一；第三点原来就是零，虽有正似然也不会恢复质量。两个距离都变成零。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** 取恒等转移和非零的共同状态似然，两种点质量先验在每步之后仍是原来的点质量，全变差一直为一。取两行为 $(1/2,1/2),(0,1)$ 的转移矩阵，仍用无信息读数。任一先验的第一坐标一步减半，第二坐标由归一补足；在两先验之间，第一坐标差的绝对值正是全变差，经过 $t$ 步成了初始差的 $2^{-t}$ 倍。因此这个带零转移的例子仍能忘却初值，且不能从它推出任意读数下都收缩的结论。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 线性上界为 $\log9/(4\cdot 2^{t-1})$。在 $t=6$ 为约 $0.01717$，小于 $0.02$；在 $t=5$ 为约 $0.03433$，不能给同样的保证。上界随 $t$ 单调下降，故按这个线性界，第六步是最早保证时刻。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**解 48.1。** 对数似然比绝对值至多 $2(1-2^{-T})\log9$；指数化，下界是 $81^{-(1-2^{-T})}$，上界是 $81^{1-2^{-T}}$。对任意 $T$ 可以统一用 $1/81$ 与 $81$ 作为上下界。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**解 48.2。** 两个指数都是 $2$，故射影界为 $2(3/5)^2\log16=(18/25)\log16$，全变差不超过 $\tanh((9/50)\log16)$。延长窗口后两个指数都加三，新的射影界乘以 $(3/5)^3=27/125$。全变差的双曲正切界不必按同一个比例缩放。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**解 48.3。** $d_0=0$，每步局部项至多 $2(0.005+0.01)=0.03$。几何和给 $d_t\le 0.03/(1-0.8)=0.15$；全变差由 $d_t/4$ 控制，因此任一事件的概率差至多 $0.0375$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**解 48.4。** 从两个当前状态出发生成下一读数的似然分别为 $0.8\cdot0.1+0.2\cdot0.9=0.26$ 与 $0.3\cdot0.1+0.7\cdot0.9=0.66$。与当前滤波逐坐标相乘，得到未归一化质量 $(0.156,0.264)$；两者之和 $0.42$ 是预测似然。归一得到 $(13/35,22/35)$。也可以先预测下一状态分布 $(0.6,0.4)$（这一例恰巧未变），再对观测似然取均值，得到同一个 $0.42$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**解 48.5。** 每一步观测只给预测分布的所有坐标乘同一个数，归一后就消失了。因此两滤波都是同一个马尔可夫预测。给定任何隐路径，记录的条件概率按独立观测相乘，分别为 $(1/3)^T$ 与 $(1/2)^T$；它们不依赖路径，求和后也是边际概率。第二模型相对第一模型的似然比为 $(3/2)^T$，随 $T$ 无界。
+
+</div>

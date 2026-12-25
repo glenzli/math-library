@@ -29,6 +29,8 @@
 20. [把水位放在格心，把流量放在格面：小波的离散能量](20_staggered_wet_linearization_and_discrete_wave_energy.md)
 21. [非负 Cartesian 扩散模板与张量方向锥](21_positive_cartesian_diffusion_stencils_and_tensor_cones.md)
 22. [有理方向宽模板与单调一致扩散](22_rational_direction_wide_stencils_and_consistent_diffusion.md)
+23. [扩散方向处处不同，怎样让两格共享同一股通量](23_variable_tensor_positive_midpoint_fluxes.md)
+24. [隐式扩散不会过冲，为什么仍可能有永远不衰减的模式](24_implicit_variable_diffusion_comparison_and_parity_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +49,5 @@
 第十九章用水静力重构把底坡压力与守恒通量配平；第二十章把全湿小波交错排列，核对空间与时间上的离散能量。
 
 第二十一章给出常系数扩散的非负九点方向锥与保守能量；第二十二章证明任意二维正定张量的非负有理方向表示，并建立周期网格有限时间收敛界。
+
+第二十三章为变系数张量构造共同的非负方向清单和共享中点通量；第二十四章验证隐式比较、误差和偶奇子网的独立影响。

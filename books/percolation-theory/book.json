@@ -129,6 +129,26 @@
       "title": "第二十三章　每片树指定一个根以后，Laplacian 行列式还能数什么"
     },
     {
+      "id": "critical-tree-height-and-pivotal-response",
+      "file": "24_critical_tree_height_and_pivotal_response.md",
+      "title": "第二十四章　临界树走到第几层，以及一条关键边值多少概率"
+    },
+    {
+      "id": "critical-tree-noise-overlap-and-refresh-scale",
+      "file": "25_critical_tree_noise_overlap_and_refresh_scale.md",
+      "title": "第二十五章　重抽极少的边，临界树的那条长路还在吗"
+    },
+    {
+      "id": "bond-star-triangle-partition-law-and-monotone-coupling",
+      "file": "26_bond_star_triangle_partition_law_and_monotone_coupling.md",
+      "title": "第二十六章　三角形可以换成一颗星吗：先对齐三个边界点的连通律"
+    },
+    {
+      "id": "random-cluster-star-triangle-boundary-weights-and-stability",
+      "file": "27_random_cluster_star_triangle_boundary_weights_and_stability.md",
+      "title": "第二十七章　边并不独立时，换一块图还要保留连通分量权重"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

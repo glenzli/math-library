@@ -1252,3 +1252,815 @@ $$
 **解。** 按 (26.4)，在每个 $u>0$ 有 $d_\mu(u)\to2e^{-2u}$。因为 $b>c$，式 (26.3) 中 $e^{-c\mu u}-e^{-b\mu u}$ 为非负且不超过 $e^{-c\mu u}$。充分大的 $\mu$ 满足 $\mu c\ge1/2$、$\mu bc/(b-c)$ 有界，故有可积控制 $d_\mu(u)\le C e^{-u}$。对差值用支配收敛得 $L^1$ 极限。另一方面，直接换元给 $\int_0^\infty d_\mu(u)\,du=2\mu I_1=\mu/p^2=1-p^{-3}<1$，少掉的一份正是水平黏性耗散，而不是归一化错误。
 
 </div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_rossby_packet_energy_centroid_and_group_speed_range.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1 解。** 群速度为 $(k^2-1)/(k^2+1)^2$，所以三个值依次为 $-1,0,3/25$。在 $k=1,2$ 的相速分别是 $-1/2,-1/5$。$k=1$ 的包络群速为零，仍有西行载波；$k=2$ 则群速向东而相速向西。$k=0$ 时频率为零，不能按一个非零波峰给它定义相速，但群速仍由频率导数给出。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2 解。** 通分得到
+$$
+ v(k)-v_-=\frac{\beta k^2(k^2+3b^2)}{b^2(k^2+b^2)^2}.
+$$
+除去 $k^2$ 后的函数连续且处处严格正（包括 $k=0$ 的延拓），在任意给定紧区间上有正下界。故差值至少为该下界乘 $k^2$，这是低波数处二重驻相的定量来源。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3 解。** 将正权 $(k^2+b^2)|A|^2$ 除以其积分，得到概率权。对其平均的 $v$，与 $v(k_0)$ 的差不超过 $\sup_{|k-k_0|\le\eta}|v(k)-v(k_0)|$，由连续性趋零。整体振幅在归一化时完全相消；只需要每个初谱不为零，以便分母正。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4 解。** 谱支撑不重叠使 $|A|^2=|A_1|^2+|A_2|^2$ 几乎处处。设能量为 $E_1,E_2>0$、各速度为 $c_1,c_2$，分子和分母分别相加，故速度为 $(E_1c_1+E_2c_2)/(E_1+E_2)$。代入给 $(1\cdot(-2)+3\cdot1)/4=1/4>0$，总体能量中心向东。不必知道两束的初相位来作这一速度的分账。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5 解。** 代入 Fourier 指数时，$Q_t+UQ_x$ 的因子是 $-i(\omega-Uk)$。因此新频率为 $Uk+\omega(k)$，对 $k$ 求导使每个群速加 $U$；按 (27.4) 同样使质心速度加 $U$。对 $k\ne0$，相速也加 $U$，所以两者差不变。这也等价于令原波形 $p(x,t)$ 的横坐标变为 $x-Ut$。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章习题](28_rossby_wavefront_airy_scaling_and_spectral_nodes.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1 解。** 用 $(1+k^2/b^2)^{-1}=1-k^2/b^2+O(k^4)$，得到
+$$
+ -\frac{\beta k}{k^2+b^2}=-\frac{\beta k}{b^2}+\frac{\beta k^3}{b^4}+O(k^5).
+$$
+当 $z=\Lambda t^{1/3}k$ 时，相位的三次项变为 $-(\beta/b^4)\,z^3/\Lambda^3$。取 $\Lambda=(3\beta/b^4)^{1/3}$，该项恰为 $-z^3/3$。正号的标准 Airy 三次项由 $z$ 取反得到，线性自变量也随之取反。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2 解。** 在 $|z|\le R$ 上，$t^{1/3}A(z/(\Lambda t^{1/3}))\to A'(0)z/\Lambda$，而相位仍趋原三次相位。尾部如定理 28.1 分部积分；内边界的 $A(k_R)$ 多一个 $O(k_R)$，故界为 $C/(t k_R)$。落在 $A'$ 的积分原本也是这个界；落在相位导数的倒数上时，振幅的额外因子 $O(|k|)$ 使积分变为 $\int_{k_R}^\infty O(1/(t k^2))dk$，同样给 $C/(t k_R)$。所以乘 $t^{2/3}$ 后尾部至多 $C/R$，可以先令时间大、再令 $R$ 大。
+
+令 $w=s/\Lambda$，三次振荡积分随 $w$ 的导数为乘 $iz$ 的积分；这个导数积分的尾部界也是 $O(1/R)$，在有界 $w$ 上一致，可以先在有限区间求导后取极限。既然不带 $z$ 的积分为 $2\pi\operatorname{Ai}(-w)$，带 $z$ 的积分即 $2\pi i\operatorname{Ai}'(-w)$。综上
+$$
+  t^{2/3}p(v_-t+s t^{1/3},t)
+       \longrightarrow
+       \frac{i\sqrt{2\pi}}{\Lambda^2} A'(0)\operatorname{Ai}'(-s/\Lambda).
+$$
+若 $A'(0)=0$，这一项还会消失；本计算只负责当前阶。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3 解。** 在射线 $x=ct$ 上，将相位写成 $t(kc-\omega(k))$。其括号内的导数是 $c-v(k)\le c-v_-<0$，在谱支撑上绝对值有正下界。每次分部积分把一个 $(it)^{-1}$ 提出，把一个关于 $k$ 的导数落到前一次的光滑紧支振幅除以 $c-v(k)$ 上。重复 $N$ 次给 $O_N(t^{-N})$，没有外边界项。快速小量不等于严格为零，原初谱紧支也没有说初态在空间中紧支。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4 解。** 新频率多出 $Uk$，因此群速最小值变成 $U+v_-$，三次系数 $\gamma$ 不动，$\Lambda$ 不动。新窗口是 $x=(U+v_-)t+s t^{1/3}$，在其中除去同样的平移量后得到原来的 Airy 极限。若 $U+v_->0$，整张速度范围可能已被背景推向东，代数最小值仍由同一个波数给出。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5 解。** 固定 $s$ 时，位置差 $s t^{1/3}$ 变成 $s(8t)^{1/3}=2s t^{1/3}$；若 $s=0$ 则两次差都为零，窗宽的尺度仍扩大一倍。Airy 自变量不变，振幅的领先比例是 $(8t)^{-1/3}/t^{-1/3}=1/2$。主项不为零的条件让这个比例也描述实际振幅的极限比。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1　解。** 通解为 $C\cosh(k(z+H))+D\sinh(k(z+H))$。底板条件 $F'(-H)=kD=0$ 留下双曲余弦；运动条件给 $Ck\sinh(kH)=-i\omega A$。因而
+$$
+ F(z)=\frac{-i\omega A}{k\sinh(kH)}\cosh(k(z+H)),\qquad
+ F'(z)=-i\omega A\,\frac{\sinh(k(z+H))}{\sinh(kH)} .
+$$
+后一式在 $z=-H$ 处为零、在 $z=0$ 处为 $-i\omega A$。非零的 $D_0e^{kz}$ 在有限底板上有导数 $kD_0e^{-kH}\ne0$，破坏不可穿透条件；它可以用于底退至负无穷的模型。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2　解。** 动能的表面边界项为 $\rho\phi_t(0)\phi_z(0)=(-\rho g\eta+\sigma\eta_{xx})\eta_t$。其中重力项被 $\partial_t(\rho g\eta^2/2)$ 消掉；余下的项与表面张力储能的导数相加为
+$$
+ \sigma\eta_{xx}\eta_t+\sigma\eta_x\eta_{xt}
+   =\sigma\partial_x(\eta_x\eta_t).
+$$
+移入向右通量，得到 $\mathcal J_{\rm surf}=-\sigma\eta_x\eta_t$。单色波满足 $\eta_t=-(\omega/k)\eta_x$，故
+$\bar{\mathcal J}_{\rm surf}=\sigma(\omega/k)\,\overline{\eta_x^2}=\sigma k\omega |A|^2/2>0$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3　解。** $\frac d{dz}(\overline F F')=|F'|^2+k^2|F|^2$，并且 $F'(-H)=0$。代入 $F'(0)=-i\omega A$ 和 $F(0)=-i\omega A/[k\tanh(kH)]$，动能积分为 $\omega^2|A|^2/[k\tanh(kH)]$。计入平方的周期平均以及 $\rho/2$，得到
+$$
+ \bar{\mathcal K}=\frac{\rho\omega^2|A|^2}{4k\tanh(kH)}
+   =\frac{\rho g|A|^2}{4}+\frac{\sigma k^2|A|^2}{4}.
+$$
+右侧第一项才是平均重力势能，第二项是不能省掉的平均毛细势能。对于 $k>0$ 和 $\sigma>0$，只统计第一项会严格少算。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4　解。** 将 (29.4) 除以 $\omega/k$，得
+$$
+ \frac{c_g}{c_p}=\frac12+\frac{\tau k^2}{g+\tau k^2}
+                         +\frac{kH}{\sinh(2kH)} .
+$$
+最后一项在 $kH\to\infty$ 时趋于零，所以深水的表达式为 $1/2+\tau k^2/(g+\tau k^2)$，其中至少一个恢复力系数为正。纯重力 $\tau=0$ 得 $1/2$，纯毛细 $g=0$ 得 $3/2$。如果两个系数都为正，这个深水表达式本身还会随波数变化；不能把深水和纯毛细混成同一个条件。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5　解。** 直接对 $\omega(k)=k c_p(k)$ 求导，得 $c_g-c_p=k c_p'(k)$。若 $c_p(k_1)=c_p(k_2)$，则
+$c_g(k_2)-c_g(k_1)=k_2 c_p'(k_2)-k_1 c_p'(k_1)$，而相等的函数值并不保证这两个加权导数相等。实际的例子见下一章：在 $0<B<1/3$ 的曲线上，可取极小点两侧的同一相速，两处导数异号，故较小波数处群速低于这个共同相速，较大波数处群速高于它。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1　解。** 取对数并利用 $\operatorname{sech}^2 q/\tanh q=2/\sinh(2q)$，得到
+$$
+ q\frac{f_B'}{f_B}=\frac{2Bq^2}{1+Bq^2}+\frac{2q}{\sinh(2q)}-1 .
+$$
+令 $S=\sinh(2q)$。乘以正量 $S(1+Bq^2)$ 后，右边化为 $Bq^2(S+2q)-(S-2q)$。所以阈值为 $B_*=(S-2q)/(q^2(S+2q))$，小于、等于、大于阈值时原导数分别为负、零、正。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2　解。** 用 $\tanh q/q=1-q^2/3+2q^4/15+O(q^6)$，可得
+$$
+ f_B(q)=1+(B-\tfrac13)q^2+(\tfrac{2}{15}-\tfrac{B}{3})q^4+O(q^6).
+$$
+在 $B=1/3$ 时 $f_B=1+q^4/45+O(q^6)$，故开平方得到 $c_p/\sqrt{gH}=1+q^4/90+O(q^6)$。相速度离开长波极限的首个变化是正四次项，而非通常的二次项。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3　解。** 由正系数知 $D(x)>0$。在 $x>0$ 先写
+$$
+ D(x)^2(A/D)'(x)=\sum_{i,j\ge0}(i-j)a_i b_j x^{i+j-1}.
+$$
+略去 $i=j$ 的零项，并合并 $(i,j)$ 与 $(j,i)$，这在双和绝对收敛时合法。对每个 $i>j$，合并系数 $(i-j)(a_i b_j-a_j b_i)<0$，因为 $a_i/b_i<a_j/b_j$。因此商的导数严格为负。此处 $a_0=8/6$、$b_0=4$，首比为 $1/3$；$a_1=32/120$、$b_1=8/6$，次比为 $1/5$。若漏掉分母额外的 $2q$，首比就会被算错。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4　解。** 令 $\delta=1/3-B>0$。$B_*$ 严格下降且在零端趋向 $1/3$，所以 $\delta\to0$ 时相应 $q_*\to0$，并满足 $\delta=(2/45)q_*^2(1+O(q_*^2))$。取正平方根得 $q_*\sim\sqrt{45\delta/2}$。另一端 $B\downarrow0$ 迫使 $q_*\to\infty$，此时 $Bq_*^2=(\sinh(2q_*)-2q_*)/(\sinh(2q_*)+2q_*)\to1$，故 $q_*\sim B^{-1/2}$。还原量纲，$k_*=q_*/H\sim1/(H\sqrt B)=\sqrt{g/\tau}$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5　解。** $f_B$ 在 $q_*$ 左边严格下降、右边严格上升。$q\le q_*/2$ 时 $f_B(2q)-f_B(q)<0$；$q\ge q_*$ 时差为正。在 $(q_*/2,q_*)$ 内，第一项严格增加、第二项严格减少，所以差连续且严格增加，并在两端异号，恰有一个零点。该条件等价于 $\omega(2k)-2\omega(k)=0$，只排除了线性频率失配。要判断二次谐波能否增长，还需给出非线性耦合项，检查其是否产生有效驱动，不能从匹配条件单独得出结论。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 内部式代入模态给
+$$
+ ik(U-c)\left[-k^2\phi+\frac{f_0^2}{N^2}\phi''\right]=0 .
+$$
+$k>0$，且若 $c$ 非实则 $U-c$ 不可能为零；在这一步才能不考虑实临界层，得 $\phi''=(kN/f_0)^2\phi$。边界式给 $ik[(U(\pm H)-c)\phi'(\pm H)-\Lambda\phi(\pm H)]=0$。消去 $ik$ 只需 $k>0$，不需要 $c$ 非实。真正被置零的是内部扰动位涡，边界导数乘 $f_0$ 所代表的边界浮力并未被置零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 记 $s=\sinh\chi,\ d=\cosh\chi$，顶边的条件为
+$[(1-C)\chi s-d]A+[(1-C)\chi d-s]B=0$；底边的条件为
+$[(1+C)\chi s-d]A+[-(1+C)\chi d+s]B=0$。两式相加除以二得到 $(\chi s-d)A-C\chi d B=0$；顶减底再除以二得到 $-C\chi s A+(\chi d-s)B=0$。底边 $U$ 和 $\sinh$ 同时换号，都要保留才会得到这个矩阵。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** $\chi\tanh\chi$ 在正半轴上的导数 $\tanh\chi+\chi\operatorname{sech}^2\chi>0$，且在零、无穷两端分别趋于零和无穷，因此只一次等于一。整深度 $2H$ 下的无量纲临界波数是 $k_c(2H)N/f_0=2\chi_c$。量纲波数 $k_c=\chi_c f_0/(NH)$，对应波长 $\lambda_c=2\pi NH/(\chi_c f_0)$。这里波长小于 $\lambda_c$ 的波不指数增长，正好在 $\lambda_c$ 处是截断。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** $\coth(2\chi)=1+O(e^{-4\chi})$，所以 $C^2=(1-1/\chi)^2+O(e^{-4\chi}/\chi)$。对大的 $\chi$，$1-1/\chi$ 正且远离零，取两个平方根得到所求。上边界半空间给 $c_+=U_0-\Lambda/\alpha=U_0(1-1/\chi)$；下边界半空间给 $c_-=-U_0+\Lambda/\alpha=-U_0(1-1/\chi)$。它们恰是两支的首项。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** $\Delta_h$ 的模态值为 $-(k^2+\ell^2)$，因此 $\alpha=(N/f_0)\sqrt{k^2+\ell^2}$。两个界面项都来自 $\partial_x$，仍有同一个 $ik$ 可约掉，所以速度的色散式仍用同一个 $\chi=\alpha H$。若 $\kappa=\sqrt{k^2+\ell^2}$ 固定，$\operatorname{Im}c$ 不因方向改变；时间增长率是 $k\operatorname{Im}c$，在失稳区随 $k/\kappa$ 增大而增大，并在 $\ell=0$ 时最大。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** 导数条件给
+$$
+ A=\frac{p_+-p_-}{2\alpha\sinh\chi},\qquad
+ B=\frac{p_++p_-}{2\alpha\cosh\chi}.
+$$
+在顶边，$\psi(H)=\frac1{2\alpha}[\coth\chi(p_+-p_-)+\tanh\chi(p_++p_-)]$；底边仅将第二项减去。利用
+$\coth\chi+\tanh\chi=2\coth(2\chi)$ 与 $\coth\chi-\tanh\chi=2\operatorname{csch}(2\chi)$，得到 (32.1)。所以底边中 $p_+$ 的系数是 $+\operatorname{csch}(2\chi)/\alpha$。这个正号与顶边中 $p_-$ 的负号配对。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** 在给定的展开取 $u=2\chi$，减去 $\chi^2+1$ 后得到
+$G(\chi)=\chi^2/3-16\chi^4/45+O(\chi^6)$。所以
+$$
+ \lim_{k\downarrow0}\frac{\sigma(k)}{k}
+ =\lim_{k\downarrow0}\operatorname{Im}c(k)=\frac{\Lambda H}{\sqrt3},
+ \qquad
+ \lim_{k\downarrow0}\sigma(k)=0.
+$$
+相速度虚部有非零长波极限，不意味着时间增长率也有同样极限。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** 令 $x=t^2$，分子、分母都先除 $t^3$，得 $A(x)=\sum_j a_j x^j$、$B(x)=\sum_j b_jx^j$，其中 $a_j=2^{2j+3}/(2j+3)!$、$b_j=2^{2j+2}/(2j+2)!$。商的导数乘 $B(x)^2$ 后，是
+$$
+ \sum_{i,j\ge0}(i-j)a_i b_j x^{i+j-1}
+ =\sum_{i>j}(i-j)(a_i b_j-a_j b_i)x^{i+j-1}.
+$$
+跳过 $i=j$ 的零项。对 $i>j$，$a_i/b_i<a_j/b_j$，且 $b_i,b_j>0$，故右边每项严格负。幂级数及导数在紧区间内绝对收敛，所以配对合法。$J$ 严格递减，只一次等于 $1/2$，故 $G'(\chi)$ 也只在一处为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** 写矩阵为 $\mathsf A=\begin{pmatrix}d&b\\-b&-d\end{pmatrix}$，$b=\operatorname{csch}(2\chi_c)/\chi_c>0$，且 $d^2=b^2$。所以
+$$
+ p(t)=\begin{pmatrix}1\\0\end{pmatrix}
+       -ikU_0t\begin{pmatrix}d\\-b\end{pmatrix}
+$$
+确有非零线性项。另一方面 $\mathsf A(b,-d)^{\mathsf T}=0$，直接从核方向出发则保持不变。存在这种线性增长并不等同于有正实部的时间特征值。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 最优波数 $k_m=\chi_m f_0/(NH)\simeq1.606\times10^{-6}\,\mathrm{m}^{-1}$，波长 $2\pi/k_m\simeq3.91\times10^6\,\mathrm m$（约 $3910\,\mathrm{km}$）。最大增长率 $\sigma_m\simeq0.30982 f_0\Lambda/N=3.10\times10^{-6}\,\mathrm{s}^{-1}$，倒数约 $3.23\times10^5\,\mathrm s$，即约 $3.74$ 天。$H$ 是半深度，等价用整层厚度时需把峰值无量纲波数也乘二。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$q$ 是压强，单位 $\mathrm{N\,m^{-2}}$；$w$ 用 $\mathrm m$，因而 $K$ 需为 $\mathrm{N\,m^{-3}}$。$w^{(4)}$ 的单位为 $\mathrm{m^{-3}}$，所以 $D$ 用 $\mathrm{N\,m}$，与 $EH^3$ 一致。故 $\ell=(D/K)^{1/4}$ 是长度。因为全线上的 Dirac 测度密度 $\delta_0$ 量纲为 $\mathrm{m^{-1}}$，$P$ 是沿载荷线单位长度承受的力，单位 $\mathrm{N\,m^{-1}}$；若均匀载荷只沿长度 $L$ 的线段分布，总力才是 $PL$。本章的柱面弯曲假设把沿线方向积分除以了长度。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由 $D/\ell^4=K$，两波数的响应分母分别为 $2K$、$17K$，所以低波数与高波数的位移振幅之比为 $17/2$。弯曲项在两分量分别承担载荷振幅的 $K/(2K)=1/2$、$16K/(17K)=16/17$，其余为浮力承担。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+记 $[f]=f(0+)-f(0-)$，并假定两侧的所需单侧迹存在。逐次分布求导，四阶导数的集中项为
+$$
+ [G''']\delta_0+[G'']\delta_0'+[G']\delta_0''+[G]\delta_0'''.
+$$
+$KG$ 不产生这些集中项，故匹配单位 $\delta_0$ 要求前三个函数迹 $G,G',G''$ 连续，且 $D[G''']=1$。取全线积分，四阶导数的总贡献为零（可以用趋向常数 $1$ 的光滑截断，并用 $G$ 的指数衰减），因而 $K\int G=1$。这限制的是带符号面积：中心正面积可以超过两侧负面积之和，所以不意味着 $G$ 点点非负。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$a x_0=3\pi/4$，因此 $\ell=4x_0/(3\pi\sqrt2)$，从而
+$$
+ D=K\left(\frac{2\sqrt2\,x_0}{3\pi}\right)^4 .
+$$
+固定 $K$，微分给 $dD/D=4\,dx_0/x_0$，因此小的相对距离误差在一阶放大为四倍。若 $K$ 也有误差，其一阶相对变化应另加到右侧。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+令 $M_i=Q_i/W_i$，模型要求 $M_i=D k_i^4+K$。两式相减后，
+$$
+ D=\frac{M_2-M_1}{k_2^4-k_1^4},\qquad K=M_1-Dk_1^4 .
+$$
+数据若给出非正的 $D$ 或 $K$，就不符合本章的正刚度模型。单一波数只确定 $D k_1^4+K$ 的组合；即使要求两参数为正，仍有整段可能的参数对。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$V=(W+Bz)e^{kz}$，$U=iV'/k$，$p=2\eta B e^{kz}$。因此
+$$
+ \sigma_{xz}(0)=\eta(U'(0)+ikV(0))=2i\eta(B+kW),
+ \qquad \sigma_{zz}(0)=2\eta k W.
+$$
+无切向应力给 $B=-kW$。若无滑动且板无水平运动，$U(0)=i(B+kW)/k=0$，也给相同的 $B$。给定墙上的非零水平速度 $U_0$ 时则为 $B=-kW-ikU_0$。切向牵引会变，但法向应力对 $B$ 无依赖。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+写 $A=Dk^4+K$、$r=A/(2\eta|k|)$。在加载段，以零初值解一阶常系数方程，$\widehat w(t)=Q(1-e^{-rt})/A$。卸载时位移连续，之后
+$$
+ \widehat w(t)=\frac{Q}{A}(1-e^{-rt_1})e^{-r(t-t_1)}\qquad(t\ge t_1).
+$$
+$Q/A$ 只是持续加载的稳态；当 $r t_1$ 不是很大，因子 $1-e^{-rt_1}$ 明显小于一，卸载后从较小的初值回弹。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+对一个复幅度 $W=\widehat w(k,t)$，定义 $E_k=(Dk^4+K)|W|^2/2$。分别令 $Dk^4+K=A$、$2\eta|k|=B$。由 $B\dot W+AW=Q$ 乘 $\overline{\dot W}$ 取实部得
+$$
+ \frac{dE_k}{dt}=\operatorname{Re}(Q\overline{\dot W})-B|\dot W|^2 .
+$$
+右端第一项是向下的载荷对向下速度做功，第二项由流体牵引担任阻力而总是耗散。自由回弹时失去的能量恰是这一耗散。若合回到实空间，则对全 Fourier 轴积分并乘逆 Fourier 的系数 $1/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由 (34.2)，$\Lambda_*=2\pi(3D/K)^{1/4}$，$\tau_*=(3\eta/(2K))(K/(3D))^{1/4}$。固定 $K,\eta$ 时依次为 $D^{1/4},D^{-1/4}$ 倍的幂律；固定 $D,\eta$ 则依次为 $K^{-1/4},K^{-3/4}$。加大波长会减小波数；在足够小波数下 $\tau(k)\sim 2\eta k/K$，反而随波长加大而减小。在这里板的重力恢复系数未变小，而半空间的法向阻尼系数正在变小。恰为匀速整面移动的零波数不属于衰减的 Stokes 模态。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+设 $a=r''(k_*)>0$、$r_*=r(k_*)$。两个极小点附近的 $|\widehat w_0(k)|^2$ 分别以 $|\widehat w_0'(\pm k_*)|^2(k\mp k_*)^2$ 为领先项。换元 $y=\sqrt{t}(k\mp k_*)$ 后这个平方多出 $t^{-1}$，而 $\int_{\mathbb R}y^2 e^{-a y^2}\,dy=\sqrt\pi/(2a^{3/2})$。因此
+$$
+ \|w(t)\|_2^2\sim
+ \frac{e^{-2r_*t}}{2\pi}
+ \frac{\sqrt{\pi}}{2(a t)^{3/2}}
+       \big(|\widehat w_0'(k_*)|^2+|\widehat w_0'(-k_*)|^2\big).
+$$
+消失的是原本 $t^{-1/2}$ 项的两个点值系数，不是极小衰减率。局部 Taylor 余项可用 $\widehat w_0$ 的一阶上界和 $r-r_*$ 的正二次下界控制，外部仍指数次要。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$x=\sin\varphi$ 给 $dx=\cos\varphi\,d\varphi$、$\partial_\varphi=\cos\varphi\,\partial_x$。所以
+$$
+    (\cos\varphi)^{-1}\partial_\varphi
+                     (\cos\varphi\,\partial_\varphi T)
+                  =\partial_x[(1-x^2)T_x].
+$$
+按球面平均的权重 $dx/2$ 积分，结果是两端 $(1-x^2)T_x$ 跳跃量的一半。无通量条件使这两端都为零，证明改变纬向输运不等于改变球面总热量。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+均值为 $(12-3)/2=9/2$。$P_2$ 的未归一系数为 $12(-1/2)/(2+6/4)=-12/7$。因为 $P_2(0)-P_2(1)=-3/2$，赤道减极地的温差为 $18/7$。上调 $D$ 会改变这个温差，却不会改变 $9/2$ 的均值。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+均值为零排除 $\ell=0$，最慢剩下 $\ell=1$，衰减率是 $(B+2D)/C$。若差为偶函数，又排除所有奇数 $\ell$，最慢的是 $\ell=2$，速率 $(B+6D)/C$。分别让初始差为 $P_1$ 或 $P_2$，它们只沿自己的模式衰减，恰得到各自的指数率，故对对应整个输入类无法统一取更快指数。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+设 $b_\ell=B+D\ell(\ell+1)>0$，用复记号求 $C\dot T_\ell+b_\ell T_\ell=Ue^{i\omega t}$ 的特解，得 $Ue^{i\omega t}/(b_\ell+iC\omega)$。取实部后振幅为 $U/\sqrt{b_\ell^2+(C\omega)^2}$，温度相对于输入的相位滞后是 $\arctan(C\omega/b_\ell)$。初值造成的附加项会指数衰减。$\ell=0$ 有 $b_0=B$，因此 $D$ 对均值模式的周期振幅和相位均无影响。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+从 (35.3) 对所有 $\ell>N$ 求模平方和，
+$$
+      \sum_{\ell>N}\frac{|F_\ell|^2}{[B+D\ell(\ell+1)]^2}
+        \le \frac{\sum_{\ell>N}|F_\ell|^2}{[B+D(N+1)(N+2)]^2}.
+$$
+取平方根即得 (35.4)。在 $D>0$ 时，若非零尾部仅有 $\ell=N+1$ 一个模式，求和的不等式处处取等。$\ell\le N$ 的 $F_\ell$ 可以任意，因为两边都只比较高阶尾部。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+积分 $\tfrac12(3x^2-1)$ 得
+$$
+               I(\eta)=(1+\sigma/2)\eta-\tfrac{\sigma}{2}\eta^3 .
+$$
+$I(0)=0,I(1)=1$，且 $I'=S\ge1-\sigma>0$。全冰均温是 $(Qa_c-A)/B$，无冰均温是 $(Qa_w-A)/B$，无冰比全冰高 $Q\Delta a/B$。由式 (36.2) 看不到 $D$，因为均值热交换只重排原来的热量。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$a_*=3/5$、$\Delta a=2/5$，$S(x)=5/4-3x^2/4$。代入 $K$ 得
+$$
+                 K(\eta)=0.95+0.25\eta-0.45\eta^2-0.05\eta^3.
+$$
+$K(0)=0.95,\ K(0.1)=0.97045,\ K(0.5)=0.95625$。故所述两个开区间各有一根；$K''<0$，整条曲线至多与该水平线相交两次。两根间曲线在水平线上方，第一根处斜率为正，第二根处斜率为负。由线性化，第一根不稳定、第二根局部渐近稳定。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+稳定的是 $\eta_+$。在极大值右边，$|K'(\eta_+)|\sim |K''(\eta_*)|(\eta_+-\eta_*)$，因为 $K'(\eta_*)=0$ 且二阶导不为零。恢复率的绝对值为 $\gamma Q|K'(\eta_+)|/(B+D)$。将 (36.5) 代入并取倒数，线性恢复时间为
+$$
+      t_{\rm rec}\sim
+      \frac{B+D}{\gamma\sqrt{2Q_*K_*|K''(\eta_*)|}}\,(Q-Q_*)^{-1/2}.
+$$
+它指足够小扰动的线性化衰减时间，并非断言任意远的初值都以这一时标回到平衡。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+在规定的钳位模型中，$QK(0)-\Theta<0$ 使右方附近的冰线向零走，在零处被钳住，从而全冰状态局部吸引。严格不等式的边界是 $Q_{\rm ice}=\Theta/K(0)$；因 $K_* > K(0)>0$，有 $Q_{\rm ice}>Q_*=\Theta/K_*$。故在 $Q_*$ 上方的一段区间，新的稳定内点已出现，但从全冰状态或其足够近的初值出发仍可留在全冰。等号处在本章假设下 $K'(0)>0$，所以稍离开零就会向正方向走；不能再称零对邻域初值有吸引力。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+对常数，两种输运都是零。$P_2$ 的半球均值为零，故均值交换给 $-D P_2$；球面扩散给 $-6D_{\rm diff}P_2$，取 $D=6D_{\rm diff}$ 后两者一致。$P_4$ 的半球均值也为零，交换仍只给 $-6D_{\rm diff}P_4$，而扩散按 $4\cdot5$ 给 $-20D_{\rm diff}P_4$。阶跃反照率会引入超出前两个模式的纬向成分，不应因为前两个模式恰相同，就把两种完整模型的冰线温度视为同一个函数。
+
+</div>
+
+## 第三十七章
+
+[返回第三十七章](37_equatorial_beta_plane_hermite_modes_and_rossby_cubic.md#习题)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\partial_{t_{\rm ph}}=T_{\rm e}^{-1}\partial_t$、$\partial_{x_{\rm ph}}=L_{\rm e}^{-1}\partial_x$，$g\eta=c\phi$。动量式乘 $T_{\rm e}$ 后，偏转项乘 $\beta L_{\rm e}T_{\rm e}=1$，压力梯度乘 $cT_{\rm e}/L_{\rm e}=1$。质量式乘 $gT_{\rm e}/c$ 后，散度系数为 $gH T_{\rm e}/(cL_{\rm e})=1$。若 $H$ 放大到 $16H$，$c$ 放大为四倍，$L_{\rm e}=\sqrt{c/\beta}$ 放大为两倍，而 $T_{\rm e}=1/\sqrt{\beta c}$ 变为一半。同一个无量纲纬向模态的物理宽度随 $L_{\rm e}$ 变化。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+由 $-i\omega U+ik\Phi=yV$ 和 $ikU-i\omega\Phi=-V'$，解得 $U=i(\omega yV-kV')/D$、$\Phi=i(kyV-\omega V')/D$，$D=\omega^2-k^2$。在 $yU+\Phi'=i\omega V$ 里，$\Phi'$ 的 $(yV)'=V+yV'$ 给出 $kV$；其余 $kyV'$ 恰与 $yU$ 的交叉项消去。于是
+$$
+ \omega(y^2V-V'')+kV=\omega D V,
+$$
+除以 $\omega$ 后系数为 $D-k/\omega$。当 $\omega=-k$，求 $U,\Phi$ 的矩阵行列式已为零，不能因为最后写出的标量式表面仍有意义，就用它判断原三行方程。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+用 $h_0'=-y h_0$，$\tfrac{1}{\sqrt2}A^*h_0=\sqrt2y h_0=h_1$。再用 $A^*h_1=2h_2$，得到 $h_2=(2y^2-1)h_0/\sqrt2$。$V=h_1$ 是奇函数，而 $yV,V'$ 都是偶函数，从 (37.2) 可知 $U,\Phi$ 均为偶函数。因此赤道上南北速度振幅 $V(0)=0$，不能由对称性说东西流速 $U(0)$ 也为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$n=1$ 时 $F=\omega^3-(k^2+3)\omega-k$。$k=0$ 的根是 $0,\pm\sqrt3$，且每个根处 $F_k=-1$、$F_\omega=3\omega^2-3$。所以三个斜率为 $-1/3,1/6,1/6$，读出
+$$
+ \omega_{\rm R}=-k/3+O(k^3),\qquad
+ \omega_\pm=\pm\sqrt3+k/6+O(k^2).
+$$
+两支惯性重力波在沿赤道波数很小时仍有有限非零频率；只有中央 Rossby 支的频率随波数本身趋零。这里是对色散支取极限，并不先把 $k=0,\omega=0$ 代进消元式。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+令 $N=2n+1$。隐式求导给
+$$
+ \omega_{\rm R}'=\frac{2k\omega_{\rm R}+1}{3\omega_{\rm R}^2-k^2-N}.
+$$
+中央根是简单根，分母为三次式对 $\omega$ 的导数，在三根由小到大排列的中央处严格负。分子为零时 $\omega_{\rm R}=-1/(2k)$；代回三次式得
+$$
+ k^4-Nk^2+\tfrac14=0,\quad
+ k^2=\frac{N\pm\sqrt{N^2-1}}2.
+$$
+必须再检查 $-k<\omega_{\rm R}<0$，在候选上等价于 $k^2>1/2$，只剩加号。对较小的 $k$，$\omega_{\rm R}\sim-k/N$，分子趋于 $1$，群速为负；对很大的 $k$，$\omega_{\rm R}\sim-1/k$，分子趋于 $-1$，群速为正。因为唯一可行的零点已经找到，中间不会再次反号。
+
+</div>
+
+## 第三十八章
+
+[返回第三十八章](38_equatorial_kelvin_yanai_and_exceptional_dispersion.md#习题)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+令 $V=0$ 后，第一条动量和质量式给 $\omega U=k\Phi$、$\omega\Phi=kU$。若 $k\ne0$，非零模必须有 $\omega^2=k^2$。当 $\omega=k$，$U=\Phi$，南北方程给 $\Phi'+y\Phi=0$，所以 $\Phi$ 正比于 $e^{-y^2/2}$ 并可积。当 $\omega=-k$，$U=-\Phi$，南北方程变为 $\Phi'-y\Phi=0$，形状 $e^{+y^2/2}$ 不在 $L^2$。由此 Kelvin 模的方向只能向东。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$n=1$ 时 $\sqrt{n+1}=\sqrt2,\sqrt n=1$，三维矩阵的特征多项式是
+$$
+  (\omega-k)\big[\omega(\omega+k)-1\big]-2(\omega+k)
+  =\omega^3-(k^2+3)\omega-k .
+$$
+$n=0$ 时不存在 $Q=q h_{-1}$；若形式上把它保留，就会给本不存在的自由度一个频率 $-k$。合法二维多项式 $\omega^2-k\omega-1$ 在 $\omega=-k$ 处等于 $2k^2-1$，故仅 $k=\pm1/\sqrt2$ 时该值恰落在一条合法支上。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+由 $\omega(\omega-k)=1$，原方程有 $U=\Phi=i\omega\,y h_0$。当 $k=1/\sqrt2,\omega=-1/\sqrt2$，两者都为 $-i y h_0/\sqrt2$，无奇异。用 $h_0'=-y h_0$，
+$$
+ yU+\Phi'=-\frac{i}{\sqrt2}(y^2h_0+(1-y^2)h_0)
+         =-\frac{i}{\sqrt2}h_0=i\omega V ,
+$$
+正是第二条 Fourier 动量式。在这里 $\omega-k=-\sqrt2$ 本来也不为零；问题只在把虚假的额外根当成新模式。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+二维块只有 $P,W$ 两个分量，$p=\omega w$，故 (38.5) 给速度 $\omega^2/(1+\omega^2)$。直接求导得
+$$
+ \omega'=\frac{\omega}{2\omega-k}
+        =\frac{\omega^2}{1+\omega^2},
+$$
+后一式用 $k=\omega-1/\omega$。$k>0$ 时负根有 $\omega/k<0$，但是群速严格正，能量向东。又 $\omega_-=-1/k+O(k^{-3})$，故群速为 $k^{-2}+O(k^{-4})$；两个方向可以相反，且不需要有摩擦或背景流。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+在 $k=0$ 的三维块可取
+$$
+ (p,q,w)=(\sqrt n,-\sqrt{n+1},0).
+$$
+第三行的两项正好抵消，前两行为零，故这是零模。$V=-iW=0$，但 $U=(P+Q)/\sqrt2$ 与 $\Phi=(P-Q)/\sqrt2$ 有非零的纬向结构。对于 $k\ne0$，三维块的特征多项式在 $\omega=0$ 时值为 $-k$，二维块在此值为 $-1$，Kelvin 频率为 $k$；没有任一块允许零根。Hermite 完备性于是排除其他平方可积零模。曾经除以 $\omega$ 的式子在零频根本不等价于原系统，无法独自证明这点。
+
+</div>
+
+## 第三十九章
+
+[返回第三十九章](39_shallow_water_polarization_and_berry_curvature.md#习题)
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+零频的前两行给 $ifV=-k_x\Phi$ 和 $-ifU=-k_y\Phi$，故
+$$
+ U=-\frac{i k_y}{f}\Phi,\qquad V=\frac{i k_x}{f}\Phi .
+$$
+于是 $ik_xU+ik_yV=0$，第三行也成立。令 $\Phi=if$，振幅为 $(k_y,-k_x,if)^T$，恰是 $S^*\boldsymbol d$；除以 $|\boldsymbol d|$ 就是 $S^*n$。若 $\Phi=0$ 则前两行迫使 $U=V=0$，所以非零解恰为这一条线。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$\omega=|f|$ 时 $\Phi=0$ 且 $V=-i\,\operatorname{sgn}f$。取 $e^{-i|f|t}$ 的实场约定，得到
+$$
+ u(t)=\cos(|f|t),\qquad v(t)=-\operatorname{sgn}(f)\sin(|f|t).
+$$
+$t=0$ 两者都向东，$\dot v(0)=-f$。在东西向右、南北向上的平面，$f>0$ 的初始转动向南，是顺时针；$f<0$ 的转动向北，是逆时针。两者频率都等于 $|f|$，所以必须比较速度分量间的相位才分得出。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+球坐标标架在圈上给 $\oint\mathcal A_m=2\pi m\cos\theta_0$。球冠曲率积分为
+$$
+ -2\pi m\int_0^{\theta_0}\sin\theta\,d\theta
+ =2\pi m(\cos\theta_0-1).
+$$
+两者相差 $2\pi m$。球坐标标架没有覆盖球冠的北极，不能直接用它对整块球冠套 Stokes。将单位态乘 $e^{i m\varphi}$，联络改为 $m(\cos\theta-1)d\varphi$，在北极可延伸；用这一标架的圈积分就等于球冠积分。作为模 $2\pi$ 的闭路相位，两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+极坐标径向积分给
+$$
+ \mathscr C_m(R)=m\int_0^R fr(r^2+f^2)^{-3/2}\,dr
+ =m\operatorname{sgn}f-\frac{m f}{\sqrt{R^2+f^2}}.
+$$
+令它等于 $m\operatorname{sgn}f/2$，得到 $\sqrt{R^2+f^2}=2|f|$，所以 $R=\sqrt3\,|f|$。$f$ 换号使曲率到处换号，带标号 $m$ 与半数半径不变。这不是波数中位数的统计假设，只是径向曲率积分的半值。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+在 $(R,0)$ 射线上 $n\to(0,-1,0)$，而在 $(0,R)$ 上 $n\to(1,0,0)$。因此 $(P_0)_{11}$ 的极限分别是 $0,1$，$(P_m)_{11}$ 的极限分别是 $1/2,0$。这排除三个波带各自在裸平面无穷远的单点延伸，与哪种相位选取无关。
+
+另取参数向量 $p=(k_x,k_y,f)$，令 $p$ 在半径 $\ell>0$ 的外定向球面上。矩阵 $L$ 满足 $\boldsymbol d=Lp$、$L^TL=I$ 和 $\det L=-1$。若 $\omega_{S^2}$ 是单位球面积形式，方向映射 $p\mapsto Lp/\ell$ 将其拉回为 $-\ell^{-2}$ 倍的外定向参数球面积形式。由 (39.6)，$\int\mathcal F_m=(-m)(-\ell^{-2})4\pi\ell^2=4\pi m$，归一化为 $2m$。面积的 $\ell^2$ 与拉回的 $\ell^{-2}$ 抵消；这里不需要加任何无穷远补点。
+
+</div>
+
+## 第四十章
+
+[返回第四十章](40_odd_viscosity_compactification_and_wave_chern_numbers.md#习题)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+乘三式以 $u,v,\phi$ 后相加，常系数 Coriolis 两项抵消。压力项和质量项合起来给 $-\nabla\cdot(\phi(u,v))$，新项给 $\nu(u\Delta v-v\Delta u)=\nu\nabla\cdot(u\nabla v-v\nabla u)$，因为两组一阶导数的内积也抵消。因此
+$$
+ \partial_t\frac{u^2+v^2+\phi^2}{2}
+ +\nabla\cdot\left(\phi(u,v)-\nu(u\nabla v-v\nabla u)\right)=0.
+$$
+整平面衰减条件保证无穷远的总边界通量趋零；周期盒子的对应面通量成对抵消。在两种情况下积分能量都守恒，局部通量则可以被新项改变。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+按 $(+,+),(+,-),(-,+),(-,-)$ 排列，(40.4) 给
+$$
+ (-2,0,2),\qquad (0,0,0),\qquad (0,0,0),\qquad (2,0,-2).
+$$
+若 $\nu<0$ 固定，$f$ 从负变正时，第一个与第三个分量分别从 $2,-2$ 变为 $0,0$。过渡点 $f=0,\boldsymbol k=0$ 有三重交点；任何 $r>0$ 的频率绝对值至少为 $r$，所以不会在别处闭合。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+令 $x=r^2$，频率平方是凸函数 $\nu^2x^2+(1-2f\nu)x+f^2$。若 $2f\nu\le1$，在 $x\ge0$ 的最小值为 $f^2$，故间隙为 $|f|$。若 $2f\nu>1$，极小点和间隙为
+$$
+ r_\ast^2=\frac{2f\nu-1}{2\nu^2},\qquad
+ \sqrt{f^2-\frac{(2f\nu-1)^2}{4\nu^2}}
+ =\frac{\sqrt{4f\nu-1}}{2|\nu|}.
+$$
+这时 $f,\nu$ 同号，但 $r_\ast^2=f/\nu-1/(2\nu^2)$ 严格小于 $b(r)=0$ 处的 $f/\nu$。在极小点上 $b(r_\ast)=1/(2\nu)$，并没有换号。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+在 $R=\sqrt{f/\nu}$ 处，$b(R)=0$，所以 $\mathscr C_{+1}(R)=1$，与 $\nu$ 大小无关。取 $R=\rho/\nu$ 时，
+$$
+ \mathscr C_{+1}(\rho/\nu)
+ =1-\frac{f\nu-\rho^2}{\sqrt{\rho^2+(f\nu-\rho^2)^2}}
+ \longrightarrow 1+\frac{\rho}{\sqrt{1+\rho^2}}.
+$$
+相对于裸模型的全平面通量 $1$，正奇黏性增加 $1$。在第二种缩放中，等式 $\rho/\sqrt{1+\rho^2}=1/2$ 的唯一正解是 $\rho=1/\sqrt3$。因此达到差额一半的半径按 $\nu^{-1}$ 长大，而不是换号圆的 $\nu^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+在 $r>0$ 处频率平方至少为 $r^2$，在 $r=0$ 处是 $f^2>0$，故任何 $\tau$ 不会使有限波数闭隙。除以 $r^2$ 后，(40.2) 的第三个未归一化分量变成
+$$
+ \nu-f|\boldsymbol K|^2-\tau g\frac{|\boldsymbol K|^2}{1+|\boldsymbol K|^2},
+$$
+前两个仍是 $(K_y,-K_x)$。它在 $\boldsymbol K=0$ 取值 $\nu\neq0$，归一化后光滑。曲率 (40.6) 的全平面积分是两个端点的 $\cos\theta$ 之差乘 $m$，端点仍分别是 $-\operatorname{sgn} f$ 和 $\operatorname{sgn}\nu$，所以不依赖 $\tau$。若改让 $\nu$ 穿过零，有限波数的避免相交仍成立，但在 $\nu=0$ 时 $b_\tau(r)$ 有界，$n$ 在大波数沿不同方向趋于不同的赤道点。紧化球面上的连续变形在这一步失效，Chern 数可以因而改变。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+在 $x\neq0$ 处，$K_D''=K_D/L_D^2$。因为 $K_D$ 连续，分布一阶导数就是分段的一阶导数；它由 $1/(2L_D^2)$ 跳到 $-1/(2L_D^2)$，所以二阶导数额外含有 $-L_D^{-2}\delta_0$。乘以 $-L_D^2$ 后便有 $(1-L_D^2\partial_x^2)K_D=\delta_0$。另一方面
+$$
+ \widehat K_D(k)=\frac1{L_D}\int_0^\infty e^{-x/L_D}\cos(kx)\,dx
+ =\operatorname{Re}\frac{1}{1+ikL_D}=\frac1{1+L_D^2k^2}.
+$$
+它非零，故能唯一反演平方可积的方程右端。直接积分 $\int K_D=1$，而 $K_D\ge0$，所以非负可积初值经卷积仍非负，且由 Tonelli 定理高度积分保持不变。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+写 $L=L_D$。当 $x\ge0$ 时，将卷积积分按 $y\in(-\infty,0),(0,x),(x,\infty)$ 分段，三项分别是 $(A/4)e^{-x/L}$、$(Ax/(2L))e^{-x/L}$ 和 $(A/4)e^{-x/L}$。利用偶性得到
+$$
+ \eta_{\mathrm b}(x)=\frac A2\left(1+\frac{|x|}{L}\right)e^{-|x|/L}.
+$$
+原高度的平方积分是 $A^2L$。平衡能量按 (41.4) 的分子为
+$$
+ \int h\eta_{\mathrm b}=A^2\int_0^\infty(1+x/L)e^{-2x/L}\,dx
+ =A^2( L/2+L/4).
+$$
+因此 $R[h]=3/4$，而 $\eta_{\mathrm b}(0)/h(0)=1/2$。一个是能量积分比，一个是中心的点态高度比，两者并不相等。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+由 (41.5)，中心比为 $1-e^{-a/(2L_D)}$。两段平台外的总平衡高度积分是
+$$
+ 2A\sinh(a/(2L_D))\int_{a/2}^\infty e^{-x/L_D}\,dx
+ =AL_D(1-e^{-a/L_D}).
+$$
+当 $a=L_D$ 时，中心比约为 $0.39347$，能量比为 $e^{-1}\approx0.36788$。平衡高度的积分仍是 $Aa$，在这个特殊平台例子中，外部积分除以 $Aa$ 恰为 $1-R(a)$，因为 $h$ 在平台内是常数，(41.4) 的分子只积分其内部高度。这种等式不表示波能量就是平台外的平衡高度积分；两个量的量纲就不相同，也不适用于任意初始形状。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+两平台平方积分都为 $A^2a$，它们的支撑至多交于一个端点，所以 $\|h_1\pm h_2\|_2^2=2A^2a$。记 $L=L_D$，用 $y\ge x$ 计算交叉积分：
+$$
+ \begin{aligned}
+ I_{12}&=\langle h_1,K_D*h_2\rangle\\
+ &=\frac{A^2}{2L}\left(\int_0^a e^{x/L}\,dx\right)
+ \left(\int_{a+D}^{2a+D}e^{-y/L}\,dy\right)\\
+ &=\frac{A^2L}{2}e^{-D/L}(1-e^{-a/L})^2.
+ \end{aligned}
+$$
+核对称使另一个交叉项相同，故
+$$
+ R[h_1\pm h_2]=R(a)\pm\frac{L}{2a}e^{-D/L}(1-e^{-a/L})^2 .
+$$
+两者之差是 $L e^{-D/L}(1-e^{-a/L})^2/a$，严格正且随 $D$ 指数减小。相隔很远时两者都趋于同一单平台份额，说明平衡投影的交叉影响被指数核抑制；全空间的线性叠加本身并没有失效。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+位涡是 $v_0'-f\eta_0/H$，故选 $\eta_0=Hw'/f$ 即得零位涡。平衡部分中的高度必须满足 $(1-L_D^2\partial_x^2)\eta_{\mathrm b}=0$。Fourier 乘子处处为正，有限能量下仅有零解，平衡速度也是零。全部能量因此位于波部分，且初始能量严格正（因为 $w\neq0$）。
+
+紧支撑的非零光滑 $w$ 不可能导数恒为零，故同一个 $\eta_0$ 也是非零平方可积函数。将初始速度改为零以后，初始位涡变为 $-f\eta_0/H$，平衡高度是 $K_D*\eta_0$，由 (41.4) 知它持有严格正但小于总能量的份额。这显示单独知道高度形状不足以判定是否有平衡残余。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+令 $Q=-M^2/\omega^2$ 与 $S=-iM/\omega$。给定等式推出 $Q^*=Q,S^*=S$、$M^4=-\omega^2M^2$，所以 $Q^2=Q,S^2=Q,QS=SQ=S$。于是
+$$
+ P_0=I-Q,\qquad P_+=(Q+S)/2,\qquad P_-=(Q-S)/2.
+$$
+由这些关系，三者各自平方等于自身，每对不同者乘积为零，且自伴并相加为 $I$。$MP_0=0$；又 $MQ=M$、$MS=i\omega Q$ 和 $M=i\omega S$，故 $MP_\pm=\pm i\omega P_\pm$。在 $k=0$，$M^2$ 为对角矩阵 $\operatorname{diag}(-f^2,-f^2,0)$，故 $P_0=\operatorname{diag}(0,0,1)$。均匀高度是平衡，两分量均匀速度构成惯性振荡。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+每一支波可以写成引理 42.1 的积分或其负相位版本。对每个分量，$s=\sqrt{f^2+c^2r^2}-f$ 的支撑远离 $0$，故 $B(s,x)$ 在 $s=0$ 的全部导数为零，也在充分大的 $s$ 处恒零。反复 $N$ 次分部积分得到
+$$
+ \left|\int_0^\infty e^{\pm its}B(s,x)\,ds\right|
+ \le t^{-N}\int_0^\infty|\partial_s^N B(s,x)|\,ds .
+$$
+该积分在 $|x|\le R$ 一致有界，因为 $r$ 的变化范围是有限且远离原点的。故瞬时波在固定区域内满足任意要求的逆幂时间衰减；但 Fourier 中乘上的相位模长仍为 $1$，且正负投影正交，Plancherel 给全空间波能量恒定。局部常数又依赖 $R$，所以不能把局部估计直接对整个平面积分。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+径向实值 $h$ 的一次矩为零，二次矩阵是 $(m_2/2)I$。从 Fourier 变换在 $k=0$ 的 Taylor 展开，使用零积分和径向偶性得
+$$
+ \widehat h(r\theta)=-\frac{m_2}4r^2+O(r^4).
+$$
+在 $x=0$，角平均不含额外相位。由于 $r^2=(2fs+s^2)/c^2$、$f+s-f^2/(f+s)=2s+O(s^2)$，
+$$
+ B_a(s,0)=-\frac{f m_2}{2\pi c^4}s^2+O(s^3).
+$$
+因此 $B_a(0,0)=B_a'(0,0)=0$，$B_a''(0,0)=-fm_2/(\pi c^4)$。连续四次分部积分，利用紧支撑与光滑性，得
+$$
+ \eta_{\mathrm w}(0,t)=\operatorname{Re}\left[e^{ift}
+       \left(-\frac{B_a''(0,0)}{(it)^3}+O(t^{-4})\right)\right]
+ =-\frac{f m_2}{\pi c^4t^3}\sin(ft)+O(t^{-4}).
+$$
+若 $m_2$ 也为零，所示首项系数消失，结论依然成立，只是实际衰减可能更快。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+定理 42.2 给 $\int_{|x|\le R}|W_{\mathrm w}(t)|^2\to0$，同时全空间积分恒为 $\|W_{\mathrm w}(0)\|_2^2$。将区域分解成球内与球外即可得到所求极限。对于光滑紧支撑 Fourier 初值，定理证明中还有固定位置的点态衰减，这与球外能量不矛盾，因为整个平面无限大，点态极限不能直接与全空间积分交换。
+
+一般平方可积解不一定有定义良好的逐点值，故这里真正普遍成立的是局部积分结论。定理的量词是先固定 $R$ 再令 $t\to\infty$，并未给随 $R$ 改变的一致估计；对于随时间扩大的球，还必须知道波的空间传播尺度。因此不能直接换成任意的 $R(t)\to\infty$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+逐波数积分 (42.3)，静止项未改变，两个非零投影分别乘以
+$$
+ \frac{e^{\pm i\omega T}-1}{\pm i\omega T}.
+$$
+模长由积分平均不超过 $1$，由分子绝对值不超过 $2$ 又知不超过 $2/(\omega T)\le2/(fT)$。两投影正交，平方后积分即得 (42.9)。
+
+周期平面取 $\eta_0=0,\ U_0=(U,0)$，$U\ne0$，空间均匀。解为 $\eta=0$，$u(t)=U\cos(ft),\ v(t)=-U\sin(ft)$。若基本周期域面积为 $A_{\mathrm{dom}}$，则瞬时能量空间范数为 $\sqrt{H A_{\mathrm{dom}}}|U|$，永远不变。平均速度为
+$$
+ \bar u_T=\frac{U\sin(fT)}{fT},\qquad
+ \bar v_T=-\frac{U(1-\cos(fT))}{fT}.
+$$
+其能量空间范数为 $\sqrt{HA_{\mathrm{dom}}}|U|\,2|\sin(fT/2)|/(fT)$。对 $T>0$，它恰在 $T=2\pi n/f$、$n=1,2,\ldots$ 时为零。这时瞬时范数仍完全非零。
+
+</div>

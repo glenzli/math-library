@@ -1002,3 +1002,67 @@ $$
 **解 22.5。** 定理 22.2 证明 $R(d_*)<0$，即 $\theta\mu+\rho K-(\theta+\rho)d_*<0$。移项得所求下界。若 $K<\mu$，加权平均严格大于 $K$，是更强的下界；若 $K\ge\mu$，它至多等于 $K$，并不改进。严格上界来自 $d_*-K=1/q_\rho(d_*)$ 且 $q_\rho$ 严格增加，所以 $d_*<K+1/q_\rho(K)$。两侧都是由同一模型的参数或积分决定的量，可以给正的门槛差作区间求根。
 
 </div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+若 $a>c$，接受第一次到达；有到达才拿到 $a$，故 $v(t)=e^{-\lambda t}c+(1-e^{-\lambda t})a=a-(a-c)e^{-\lambda t}$。有限时间下门槛小于 $a$。若 $a<c$，所有候选都不比后备分数好，故恒取 $v(t)=c$；若相等，接受或等到截止给同一个分数。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+代入 $\lambda=2$ 得 $v(t)=1-1/(1+t)$。总时长一，故开始门槛为 $v(1)=1/2$；还剩半单位时间时为 $v(1/2)=1/3$。较小的门槛出现在实际时钟较晚而不是较早的位置。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$v'=\lambda(1-v)^2/2$，故 $(1-v(t))^{-1}=(1-c)^{-1}+\lambda t/2$，即 $v(t)=1-[(1-c)^{-1}+\lambda t/2]^{-1}$。当 $c=1$ 时，后备已经达到上端点，值恒为一，可直接由 $v'\equiv0$ 核对。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+令 $w(t)=v_1(\lambda t)$，则 $w(0)=c$ 且链式法则给 $w'(t)=\lambda\mathbb E[(X-w(t))_+]$。这和 $v_\lambda$ 满足同一个唯一解的初值问题，所以两者相同。也可以将所有候选时刻从强度一的时钟缩短为原来的 $1/\lambda$，成绩和先后顺序都不变。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+有第一次到达就取 $\max\{X,c\}$，没有到达就取 $c$，所以值为 $c+(1-e^{-\lambda t})\mathbb E(X-c)_+$，在零点导数为 $\lambda\mathbb E(X-c)_+$。它和（23.2）在 $v(0)=c$ 处的导数一致。只用过有界分数、首次到达概率与正部期望，因此不要求分数有密度。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$z'=-\lambda z^3/3$，$z(0)=1$，故 $(z^{-2})'=2\lambda/3$，得到 $z(t)=(1+2\lambda t/3)^{-1/2} \sim \sqrt{3/2}\,(\lambda t)^{-1/2}$。事后缺口首项是 $\Gamma(3/2)(\lambda t)^{-1/2}=(\sqrt\pi/2)(\lambda t)^{-1/2}$。两者首项之比为 $\sqrt{6/\pi}$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+事后缺口为 $\int_0^{1-c}e^{-\lambda ty}\,dy=(1-e^{-\lambda t(1-c)})/(\lambda t)$，在 $t=0$ 用连续极限 $1-c$。在线缺口为 $[(1-c)^{-1}+\lambda t/2]^{-1}$。在零点附近两者皆为 $(1-c)-\lambda t(1-c)^2/2+O(t^2)$；长时间下首项分别为 $1/(\lambda t)$ 和 $2/(\lambda t)$。后备分数固定在上端点以下，改变初期缺口但不改变这两个长时间首项。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+最高项的到达数是参数 $\lambda qt$ 的 Poisson 变量。若至少有一次这样的到达，在线规则在第一次得 $R$，事后最高项也为 $R$；若没有，两者都是零。两个缺口都等于 $R e^{-\lambda qt}$。最高项可一眼认出且不会被任何未来项打败，所以不必借助事后信息。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+两式（24.4）都含因子 $a^{-1/\alpha}$，所以把 $a$ 加倍会把两个常数同时乘 $2^{-1/\alpha}$，首项之比不变。该比是 $((\alpha+1)/\alpha)^{1/\alpha}/\Gamma(1+1/\alpha)$，不依赖到达强度或尾前因子。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+对每一份完整观测轨迹，在线规则拿到的要么是一个候选分数、要么是后备分数，故不超过 $M_t$。取期望，得 $R-\mathbb EM_t\le R-v(t)$。乘以 $(\lambda a t)^{1/\alpha}$ 后取极限，用（24.4）得到所需 Gamma 不等式。任意 $\alpha>0$ 都有满足假设的实例：若 $U$ 在 $[0,1]$ 均匀，取 $X=1-U^{1/\alpha}$、$R=1,c=0$，则 $\bar F(1-y)=y^\alpha$。
+
+</div>

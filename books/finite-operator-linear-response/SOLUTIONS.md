@@ -1153,3 +1153,90 @@ $$
 **解。** 两态差的特征值为 $\pm1/2$，所以 $D=1/2$。根保真度 $f=1/\sqrt2$。代入得 $1-f^2-D^2=1-1/2-1/4=1/4$，与第三式给的 $\tfrac14(1-0)^2$ 一致。两 Bloch 向量长度为零与一，故右界等号条件不满足，事实上 $D=1/2<1/\sqrt2$。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_sld_channel_information_loss_and_equality.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 由 SLD 方程，$L=a\sigma_x+b(\sigma_z-rI)/(1-r^2)$。去相干后 $\rho$ 不变而切向量只剩 $b\sigma_z/2$，故 $B=b(\sigma_z-rI)/(1-r^2)$，且 $A=B$、$D=0$。第一笔损失为 $\operatorname{Tr}[\rho(a\sigma_x)^2]=a^2$，只在 $a=0$ 时无损。平行分量给出的信息 $b^2/(1-r^2)$ 不受影响。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 乘积态的切向量是 $\dot\alpha\otimes\beta+\alpha\otimes\dot\beta$，逐项代入 SLD 方程给 $L=L_\alpha\otimes I+I\otimes L_\beta$。输出为 $\alpha,\dot\alpha$，故其 SLD 的折回为 $L_\alpha\otimes I$，且保留平方。于是剩下的损失为
+$$
+ \operatorname{Tr}[(\alpha\otimes\beta)(I\otimes L_\beta)^2]
+ =\operatorname{Tr}(\beta L_\beta^2).
+$$
+乘积迹因子 $\operatorname{Tr}\alpha=1$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 输入 $L=\sigma_x$。输出 $\sigma=(I+\gamma\sigma_z)/2$、$Y=\sqrt{1-\gamma}\,\sigma_x/2$，所以 $B=\sqrt{1-\gamma}\,\sigma_x$。由两个 Kraus 矩阵相乘，$\Phi^*(\sigma_x)=\sqrt{1-\gamma}\,\sigma_x$，故 $A=(1-\gamma)\sigma_x$。保单位元给 $\Phi^*(B^2)=(1-\gamma)I$，而 $A^2=(1-\gamma)^2 I$。因此两笔损失依次为 $\gamma^2$、$\gamma(1-\gamma)$，总计 $\gamma$；输入和输出信息分别确为一与 $1-\gamma$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 写三处信息为 $I_0,I_1,I_2$。总损失 $I_0-I_2=(I_0-I_1)+(I_1-I_2)$；由 (24.2)，括号中的两项各自非负，不能在求和时相互抵消。总损失为零恰好等价于每一步都无损，也等价于在每一步用各自的 SLD 和等距扩张满足定理的等号条件。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 在零点，$\dot\alpha_0=a\sigma_z/2$ 而 $\dot\beta_0=0$，故丢去第二因子损失零，保留的信息为 $a^2>0$。然而 $\alpha_0=\alpha_\pi=I/2$，$\beta_0=I/2$ 而 $\beta_\pi=(I+2b\sigma_z)/2$，两个输入不同却给同一输出。因此没有一个固定恢复规则能在整族的所有参数处还原输入；基点的无损没有包含这个全局性质。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_flagged_state_mixtures_and_sld_variance_loss.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 每支的两个概率为 $(1\pm\theta)/2,(1\mp\theta)/2$，导数依次为 $\pm 1/2,\mp1/2$。信息都是
+$$
+ \frac14\left(\frac{2}{1+\theta}+\frac{2}{1-\theta}\right)
+ =\frac1{1-\theta^2}.
+$$
+混合态恒定，故 $L=0$。固定权重又使 $M_\pm=L_\pm$，代入 (25.2) 得两份信息的平均，仍为 $1/(1-\theta^2)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 在零点，$p_\pm=1/2$ 且 $\dot p_\pm=\pm1$，内部 SLD 为零，故标签信息是四。混合态为 $(I+2a\theta\sigma_z)/2$，在零点 SLD 为 $2a\sigma_z$，信息是 $4a^2$。因此损失为 $4(1-a^2)>0$；这也可由两支的 $M_\pm=\pm2I$ 直接代入 (25.2) 核对。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 每支都由 $\alpha_\theta$ 的 SLD 给 $L_j=L_\alpha\otimes I$；具体 $\beta_j$ 不影响这个表达式，因为 $\dot\rho_j=\dot\alpha\otimes\beta_j$。混合后为 $\alpha_\theta\otimes\sum_j p_j\beta_j$，第二因子仍不随参数变化，且 SLD 仍是 $L_\alpha\otimes I$。因此每一个 $M_j-L$ 都为零。这里并不要求各 $\beta_j$ 同时对角化。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 设 $w_{ij}=p_j q_{i|j}$、$u_i=\sum_jw_{ij}$，均为正。对定角基，$M_{j,ii}=\dot w_{ij}/w_{ij}$。无标签分数为
+$$
+ \frac{\dot u_i}{u_i}
+ =\sum_j \frac{w_{ij}}{u_i}\frac{\dot w_{ij}}{w_{ij}}.
+$$
+这是条件在 $i$ 上的平均，$w_{ij}/u_i$ 正是给定 $i$ 的标签分布。无损要求在每个固定 $i$ 上，所有正概率标签 $j$ 给出同一个联合分数；换言之，联合分数已经只依赖留下来的读数 $i$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 令 $q_b=\sum_{j\in G_b}p_j$、$\bar\rho_b=q_b^{-1}\sum_{j\in G_b}p_j\rho_j$，新标签态为 $\bigoplus_b q_b\bar\rho_b$。若 $\bar L_b$ 是 $\bar\rho_b,\dot{\bar\rho}_b$ 的 SLD，新 SLD 的第 $b$ 块是 $\bar M_b=\bar L_b+(\dot q_b/q_b)I$。对每个旧标签 $j$ 取一个 Kraus 矩阵 $|b(j)\rangle\langle j|\otimes I$，它把组内块求和，折回新 SLD 时把对应组的 $\bar M_b$ 复制到每个旧块。其平方也按同样规则折回，故 (24.2) 的第二项为零，总损失为
+$$
+ \sum_b\sum_{j\in G_b}p_j\operatorname{Tr}\big[\rho_j(M_j-\bar M_b)^2\big].
+$$
+无损当且仅当每组内 $M_j$ 都等于 $\bar M_b$。若每组内 $M_j$ 本就一致，把组的切向量也相加即可检查这共同值满足组的 SLD 方程，因此也是充分条件。
+
+</div>

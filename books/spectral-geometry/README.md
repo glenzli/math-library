@@ -67,6 +67,15 @@
 49. [环面不再要求振型绕一圈后相位原样返回，谱行列式会变成怎样的乘积](49_twisted_two_torus_determinant_and_quasiperiodic_product.md)
 50. [近乎平凡的绕行相位为什么只多出一个小本征值，矩形环面又在哪里让行列式最大](50_flat_holonomy_determinant_limit_and_rectangular_maximum.md)
 
+51. [把热核的 Euclidean 高斯形状搬到流形上，哪一个短时系数首先读出标量曲率](51_local_heat_parametrix_transport_and_scalar_curvature.md)
+52. [平直环面上放入一个势函数，热迹怎样认出它的均值、方差和梯度能量](52_flat_schrodinger_heat_coefficients_and_constant_potential_rigidity.md)
+
+53. [三维双曲空间的热核为什么恰是 Euclidean 高斯函数乘两个曲率因子](53_hyperbolic_three_space_radial_heat_kernel.md)
+54. [紧双曲三维流形的热迹怎样在高斯尾项中记录闭测地线的长度](54_compact_hyperbolic_three_orbital_heat_trace_and_lengths.md)
+
+55. [闭测地线的长度乘积怎样把三维双曲热迹变为预解算子迹](55_hyperbolic_length_euler_product_and_resolvent_trace.md)
+56. [为什么移位 Laplace 行列式等于体积因子乘以闭测地线乘积](56_hyperbolic_shifted_zeta_determinant_and_zero_mode_limit.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -94,3 +103,9 @@
 第四十七章分离双格坐标并用 Poisson 与 Gamma 积分严格求二维环面行列式的 eta 乘积；第四十八章用短基模区域、指数级数显式横向单调和竖向凹性、六角固定点证明单位面积行列式唯一最大。
 
 第四十九章在平移的双格谱上使用 Hurwitz ζ 特殊值与 Poisson 和推导平坦相位行列式的指数乘积，处理整数频带及趋零小谱；第五十章从任意维热迹证明相对行列式公式、平凡相位的去模连续极限和矩形格全半周相位的唯一最大性。
+
+第五十一、五十二章由测地极坐标Gaussian核建立输运递推、截断Duhamel一致余项及标量曲率系数；再计算平直环面势项至三阶的局部系数、积分热迹与常势等谱刚性。
+
+第五十三、五十四章用径向 Laplace 共轭精确导出双曲三维保守热核并证明质量与唯一性；再由紧双曲商轨道和、轴向中央化子及柱坐标积分取得精确几何热迹，证明最短闭测地线与加权长度信息的逐项恢复。
+
+第五十五、五十六章从双曲定向原始闭测地类和扭转双几何级数构造绝对收敛长乘积，推导预解差迹及 Gaussian 变换；再用热迹 Mellin 表达精确计算移位 zeta 行列式和简单零模的端点极限。

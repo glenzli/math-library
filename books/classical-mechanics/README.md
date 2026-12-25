@@ -35,6 +35,14 @@
 26. [绕着球摆的上平衡走一圈，作用量基底为什么变了](26_spherical_pendulum_pole_winding_and_monodromy.md)
 27. [靠近球摆直立点，慢了多少又多转了多少](27_spherical_pendulum_focus_period_and_uniform_winding.md)
 28. [把慢周期和转角合成一个带对数分支的作用量](28_spherical_pendulum_logarithmic_action_and_branches.md)
+29. [傅科摆的摆线在转，完全静止释放时真是一条线吗](29_linear_foucault_pendulum_and_rotating_ellipse.md)
+30. [两个方向的回复力不完全一样，摆面还会匀速转吗](30_foucault_anisotropic_frequency_splitting_and_polarization.md)
+31. [双井振子走一趟分界轨道，驱动力最多能补回多少阻尼损失](31_duffing_homoclinic_loop_and_melnikov_work_integral.md)
+32. [分界环被扰动后，怎样知道稳定与非稳定曲线真的交叉](32_periodic_duffing_transverse_homoclinics_and_local_horseshoe.md)
+33. [卡皮查摆：把快速度吸进动量，才知道倒立为何能稳](33_kapitza_pendulum_exact_momentum_and_averaged_potential.md)
+34. [倒摆的线性阈值：平均刚好抵消时，实际仍有弱不稳定](34_kapitza_floquet_threshold_and_mathieu_edge_correction.md)
+35. [第三十五章　仅凭每种振幅的振动周期，能不能把一个势阱还原出来](35_abel_period_inversion_and_isochronous_shear.md)
+36. [第三十六章　小振幅振子的频率怎样从势能的高阶项里冒出来](36_nonlinear_frequency_shift_and_action_coefficients.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +57,11 @@
 第十七章用刻度二次型构造变频振子的精确不变量；第十八章把刻度缺陷转化为长时间绝热作用量的可算误差。
 
 第二十三章用旋转坐标分解倒置平面振子的正负能量模；第二十四章通过特征根与能量耗散比较，刻画不同方向阻尼诱导的线性失稳。
+
+第二十九章分清傅科摆的进动与静止释放产生的小椭圆；第三十章保留两个主轴的恢复差，求精确裂分与极化转变。
+
+第三十一章计算 Duffing 双井振子的同宿环与一阶做功，第三十二章用截面分裂证明简单零点给横截同宿，并区分局部马蹄与全局吸引。
+
+第三十三章改用准确正则动量证明卡皮查摆的有限时间平均；第三十四章以 Floquet 迹和 Mathieu 周期谱边算倒立线性阈值的首个修正。
+
+第三十五章从一维周期积分的 Abel 反演恢复势阱宽度，构造非对称全局等时剪切；第三十六章从逆坐标奇偶性计算非线性首阶频移、精确等时的判据与作用量中的非线性修正。

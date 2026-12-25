@@ -29,6 +29,8 @@
 21. [凸情景训练并非没有保证：哪些少数情景足以重放解](21_helly_scenario_compression_and_distribution_free_bounds.md)
 22. [一维 Wasserstein 共同分位数耦合](22_one_dimensional_wasserstein_monotone_quantile_couplings.md)
 23. [谱型读数及上尾平均的精确运输界](23_wasserstein_spectral_functionals_and_tail_mean_exact_bounds.md)
+24. [有限经验分布一阶运输的期望对偶](24_empirical_wasserstein_one_expectation_duality.md)
+25. [闭事件概率的距离背包与开集边界](25_closed_event_probabilities_and_transport_knapsack.md)
 
 [习题解答](SOLUTIONS.md)
 

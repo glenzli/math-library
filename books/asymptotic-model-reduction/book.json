@@ -129,6 +129,26 @@
       "title": "第二十三章　慢变谐振子的作用量与长时间相位近似"
     },
     {
+      "id": "nonlinear-action-period-and-parameter-derivatives",
+      "file": "24_nonlinear_action_period_and_parameter_derivatives.md",
+      "title": "第二十四章　非线性振子的作用量，怎样同时读出周期和参数响应"
+    },
+    {
+      "id": "adiabatic-invariance-in-slowly-varying-single-wells",
+      "file": "25_adiabatic_invariance_in_slowly_varying_single_wells.md",
+      "title": "第二十五章　把非线性势阱慢慢改形，什么量能在许多个周期内保持"
+    },
+    {
+      "id": "two-level-avoided-crossing-and-weber-scattering",
+      "file": "26_two_level_avoided_crossing_and_weber_scattering.md",
+      "title": "第二十六章　扫过一个窄能隙，原来的两态振幅会留下多少"
+    },
+    {
+      "id": "coherent-double-pass-phase-and-finite-window-bounds",
+      "file": "27_coherent_double_pass_phase_and_finite_window_bounds.md",
+      "title": "第二十七章　扫过能隙再扫回来，为什么两个概率不能直接相乘"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

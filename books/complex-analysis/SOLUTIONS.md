@@ -7789,3 +7789,2634 @@ $$
 $R(w)=(w-1)^2/(w+1)^2$ 的次数二。它在 $1$ 有二重零点，在 $-1$ 有二重极点，因此两个分歧点的重数均二，目标 $0,\infty$；总分歧 $2d-2=2$ 已用尽，故没有其它分歧点。$R(0)=1,R(\infty)=1$，并且两个源点在该纤维都简单（例如 $R(w)=1-4w/(w+1)^2$，在 $w=0$ 或倒数坐标零处与一的差皆一阶）。因此目标一的两个原像恰为两个遗漏源点。由上一题，$R(e^z)$ 的普通亏值只有 $\delta(1)=2/2=1$ 为正；截断亏值对 $b=1$ 为一，对 $b=0,\infty$ 各 $(2-1)/2=1/2$，其余为零。总截断亏值二，与预算吻合。
 
 </div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+设 $f_n\to f$ 局部一致球面收敛。每点 $z_0$ 的极限值 $f(z_0)$ 有一球面坐标图；由 $f$ 连续，在足够小闭盘内极限像位于该图紧子集，充分大指标的 $f_n$ 像也位于此图内。用相同坐标表示为全纯函数 $F_n,F$，则紧图子集上坐标连续且一致连续，故普通复值意义下一致收敛。由 Cauchy 公式，$F$ 全纯且 $F_n'\to F'$ 在稍小盘上一致。因此球面全纯性保留。若全局极限非恒 $\infty$，连通性及局部坐标的恒等定理保证其极点孤立。
+
+球面导数为 $|F_n'|$ 乘以球面线元在这个局部坐标中的连续密度，该密度在图的紧子集上一致连续。导数和密度两因子均在稍小盘一致收敛，因此球面导数也一致收敛。任取紧集用有限个小圆盘覆盖即可。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+若族正规而有紧集 $K$ 上球面导数无统一界，可取 $f_n,z_n\in K$ 使 $f_n^\#(z_n)\to\infty$。正规性给局部一致球面收敛子列，由第1题导数在 $K$ 一致收敛，故有界，矛盾。
+
+反之若导数在每个紧集上一致有界，则任何紧集 $K$ 外可取仍在定义域内的紧邻域 $K'$. 当 $z,w\in K$ 足够接近，连接线段在 $K'$ 中，故
+$$
+d_{\mathrm{sph}}(f(z),f(w))\le\sup_{K',f\in\mathcal F}f^\#\,|z-w|.
+$$
+由此族在 $K$ 上等度连续；球面紧致保证逐点相对紧致。Arzelà–Ascoli 给一致收敛子列，对紧集穷竭作对角提取得局部一致极限。第1题保证为全纯球面映射，故族正规。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+若在 $z_0$ 不正规，对任意够小的 $r_n\downarrow0$，内盘 $r_n/2$ 的导数上界不能有限，否则 Marty 判据给该邻域正规。因此可选 $w_n,f_n$ 使 $|w_n-z_0|<r_n/2$、$r_nf_n^\#(w_n)>2n$。闭盘上函数 $(r_n-|z-z_0|)f_n^\#(z)$ 连续，边界零，在 $w_n$ 处大于 $n$，故最大点 $z_n$ 位于内部。置 $d_n=r_n-|z_n-z_0|$、$M_n=d_nf_n^\#(z_n)>n$、$\rho_n=d_n/M_n=1/f_n^\#(z_n)$。于是 $z_n\to z_0,\rho_n\to0$。
+
+当 $|\zeta|<M_n$，有 $|z_n+\rho_n\zeta-z_0|\le|z_n-z_0|+\rho_n|\zeta|<r_n$，所以缩放 $g_n(\zeta)=f_n(z_n+\rho_n\zeta)$ 有定义。加权极大性与链式法则给
+$$
+g_n^\#(\zeta)=\rho_nf_n^\#(z_n+\rho_n\zeta)\le
+\frac{\rho_nM_n}{r_n-|z_n+\rho_n\zeta-z_0|}
+\le (1-|\zeta|/M_n)^{-1}.
+$$
+而 $g_n^\#(0)=1$ 恰成立。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+固定整数 $R>0$，当 $M_n>2(R+1)$ 时，$g_n$ 在半径 $R+1$ 圆盘有定义，该盘内球面导数有统一界二。Marty 给在半径 $R$ 闭盘上的一致收敛子列；对整数 $R$ 逐步取子列再对角抽取，得到整个复平面上的局部一致球面极限 $g$。由第1题导数局部一致收敛，$g^\#(0)=1$ 且对固定 $\zeta$ 由 $(1-|\zeta|/M_n)^{-1}\to1$ 得 $g^\#(\zeta)\le1$，故 $g$ 非恒定。
+
+反之，若 $z_n\to z_0,\rho_n\to0^+$ 的缩放族局部一致球面趋向非恒定极限，而原族在 $z_0$ 正规，则从 $f_n$ 取在 $z_0$ 邻域局部一致收敛的子列，极限为连续球面映射 $f$。在紧 $\zeta$ 集上，$z_n+\rho_n\zeta\to z_0$ 一致，故子列缩放趋向常值 $f(z_0)$，与原非恒定极限矛盾。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+$f_n^\#(z)=2n^2|z|/(1+n^4|z|^4)$，在原点恒零。令 $a=3^{-1/4}$，则函数 $t\mapsto 2t/(1+t^4)$ 在 $t=a$ 达全局最大值（导数为 $2(1-3t^4)/(1+t^4)^2$），故在 $z_n=a/n$ 处 $f_n^\#(z_n)=2na/(1+a^4)\to\infty$，Marty 判据排除原点附近的正规性。取
+$$
+c=(1+a^4)/(2a),\qquad \rho_n=c/n,\qquad
+g_n(\zeta)=(a+c\zeta)^2.
+$$
+所得统一极限是 $g(\zeta)=(a+c\zeta)^2$；其球面导数为 $2c|a+c\zeta|/(1+|a+c\zeta|^4)$，由最大值定义处处不超过 $2ca/(1+a^4)=1$，并在缩放原点 $\zeta=0$ 取得一。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+若 $g^\#\le M$，则归一化面积 $A_g(r)\le M^2\pi r^2/\pi=M^2r^2$。积分得
+$$
+T_A(r,g)\le M^2\int_0^r t\,dt=M^2r^2/2.
+$$
+与 Nevanlinna 特征相差有界量，故 $T(r,g)=O(r^2+1)$，阶至多二。若 $g$ 超越，第133章给 $T(r,g)/\log r\to\infty$，所以 $O(\log r)/T(r,g)\to0$。有理函数的特征为对数级，这一步不成立，须改用其精确次数和分歧公式。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+若非恒定极限 $f$ 取得 $a$ 于 $z_0$，取小闭盘令该点为其中唯一原像，并取球面局部坐标，使盘内的像位于紧坐标图子集。充分大指标的像及变化目标 $a_n$ 也在此图内。记普通复坐标表示为 $F_n,F,b_n,b$，则 $F_n-b_n$ 一致趋向 $F-b$，后者在边界无零。Rouché 定理使大指标下的零点总重数等于 $F-b$ 的零阶 $e\ge1$。若 $m<\infty$，每个零点至少 $m$ 重，故 $e\ge m$；若 $m=\infty$，每个 $F_n-b_n$ 无零，这与 $e\ge1$ 矛盾，所以极限遗漏该值。坐标取倒数亦可处理球面无穷远值。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+逐个原像计数，若每个重数至少 $m_j$，截断计数至多原计数的 $1/m_j$，故由第一基本定理
+$$
+\overline N(r,a_j;g)\le N(r,a_j;g)/m_j\le(T(r,g)+O(1))/m_j .
+$$
+遗漏时取 $1/m_j=0$，对应截断计数为零。若给定 $q$ 个目标含 $\infty$，第135章第二基本定理直接给 $(q-2)T\le\sum_j\overline N_j+O(\log r)$；若不含 $\infty$，对 $q$ 个有限值应用同章公式得到 $(q-1)T\le\sum_j\overline N_j+\overline N(r,g)+O(\log r)$，利用 $\overline N(r,g)\le T$ 即得相同不等式。合并并除以 $T$；有限阶超越情形下 $O(\log r)/T\to0$，所以 $q-2\le\sum_j1/m_j$，即 $S\le2$。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+非常值有理映射次数 $d$，每个目标的球面原像总重数 $d$，分歧总和 $2d-2$。若 $g(\infty)$ 不在目标组内，所有目标的原像均有限；每个目标原像数 $\le d/m_j$。故目标原像的分歧总贡献 $\ge dS$，从而 $S\le2-2/d<2$。若该情形有遗漏目标，则其所有球面原像均在有限处，直接矛盾，也可视为预算不可能实现。
+
+若 $g(\infty)=a_\ell$，记源点无穷远的局部次数 $e\ge1$，该目标有限原像总重数为 $d-e$，故有限原像分歧至少 $(d-e)(1-1/m_\ell)$。加上无穷远分歧 $e-1$ 及其他目标贡献，
+$$
+2d-2\ge dS-e(1-1/m_\ell)+e-1=dS+e/m_\ell-1 .
+$$
+因 $e/m_\ell\ge0$，得到 $S\le2-1/d<2$。当 $m_\ell=\infty$，所有有限原像被遗漏，重数预算强迫 $e=d$，同一式子仍适用。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+若在某点非正规，Zalcman 给仿射缩放极限 $g$ 非恒定且 $g^\#\le1$。对选中序列的有限个目标，紧球面保证经再抽取有共同极限 $a_j$；一致分离性保证互异。仿射缩放不改变原像局部次数，第2题使极限继承全部重数限制。若 $g$ 超越，第一题说明有限阶，第3题得 $S\le2$；若 $g$ 有理，第4题得 $S<2$。均与 $S>2$ 矛盾，所以族必正规。
+
+当 $S=2$ 时，非退化 Weierstrass $\wp$ 的三个半周期值和 $\infty$ 共有四个不同分歧值，其每个原像二重。因此 $f_n(z)=\wp(nz)$ 具有固定目标组，重数限制 $m_j=2$，$S=4/2=2$。选择 $\wp^\#(w)>0$ 的点（非恒定保证存在），则 $f_n^\#(w/n)=n\wp^\#(w)\to\infty$；点趋零，由 Marty 判据族在零附近不正规。这证明严格阈值不能一般放宽。
+
+</div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+设该统一界不存在，选 $f_n$、$|z_n|\le r$ 使 $|f_n(z_n)|\to\infty$，且每个 $|f_n(0)|\le A$。由漏掉三个球面值的正规性，抽取局部一致球面收敛子列，极限 $g$ 亚纯或恒 $\infty$。因原点值有界，不可能恒 $\infty$。若 $g$ 在某点有极点，选小闭盘使 $g$ 的像远离零且 $1/g$ 在盘内有一个孤立零点；各 $1/f_n$ 全纯无零，普通局部一致趋于 $1/g$，由 Hurwitz 不可能出现这样的孤立零点。因此极限实际全纯有限。在闭 $r$-盘上有限极限有界，球面一致收敛遂为普通一致收敛，$f_n$ 的模有统一上界，与原选取矛盾。故存在 $M(A,r)$。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+单位盘单连通且 $f$ 不取零，故 $f'/f$ 有全纯原函数，与原点选定的对数相加可得 $g$ 使 $e^g=f$。定义 $F_n=e^{g/n}$，其 $n$ 次幂为 $f$，从不取零或一。选 $n=\max(1,\lceil\log^+|f(0)|\rceil)$，则 $|F_n(0)|\le e$ 且 $n\le1+\log^+|f(0)|$。由第1题
+$$
+\sup_{|z|\le r}|F_n(z)|\le M(e,r).
+$$
+故 $\log^+|f(z)|=n\log^+|F_n(z)|\le(1+\log^+|f(0)|)\log M(e,r)$，得到所求正对数界。因 $1/f$ 也是全纯且遗漏零、一，对它应用同一估计得到 $(-\log|f(z)|)_+\le C_r(1+(-\log|f(0)|)_+)$；取这与正对数的较大值即得 $|\log|f(z)||\le C_r(1+|\log|f(0)||)$。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+选 $n=\max(1,\lceil|\log|f(0)||\rceil)$，根函数 $F_n$ 满足 $e^{-1}\le|F_n(0)|\le e$，由第1题知半单位盘上的模至多 $M(e,1/2)$。Cauchy 给 $|F_n'(0)|\le2M(e,1/2)$。从 $f=F_n^n$ 得
+$$
+|f'(0)|=n|f(0)|\,|F_n'(0)/F_n(0)|
+\le2eM(e,1/2)|f(0)|(1+|\log|f(0)||).
+$$
+对 $1-f$ 也给同一常数，取两界最小。任取 $z$，以 $\psi_z(w)=(z+w)/(1+\overline zw)$ 复合，$f\circ\psi_z$ 同样遗漏零、一，且 $(f\circ\psi_z)'(0)=(1-|z|^2)f'(z)$，所以在原点所得双界推广到所有盘内点。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+令 $g(w)=(f(Rw)-a_0)/(a_1-a_0)$，它在单位盘全纯且遗漏零、一，初值 $g(0)=(a-a_0)/(a_1-a_0)=\alpha$、导数 $g'(0)=Rb/(a_1-a_0)$。由第3题原点估计，
+$$
+R\le\frac{C|a_1-a_0|}{|b|}
+\min\{|\alpha|(1+|\log|\alpha||),|1-\alpha|(1+|\log|1-\alpha||)\}.
+$$
+也可直接把 $C|a_1-a_0||\alpha|$ 和对应第二项化成 $C|a-a_0|$ 与 $C|a_1-a|$。只要 $b\ne0$ 且 $a$ 不等于两遗漏值，右侧有限，故不能在更大的圆盘上同时保持两遗漏值。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+给定一个遗漏点 $a_0$、初值 $a\ne a_0$、导数 $b\ne0$，整函数
+$$
+f(z)=a_0+(a-a_0)e^{bz/(a-a_0)}
+$$
+满足 $f(0)=a,f'(0)=b$，且全平面不取 $a_0$，所以不存在单个遗漏值下同样的有限半径上限。
+
+若整函数同时漏去两个相异值，对输出归一为漏零、一，并在任一 $z_0$ 考察 $w\mapsto f(z_0+Rw)$。第3题在原点给 $R|f'(z_0)|\le C|f(z_0)|(1+|\log|f(z_0)||)$，右端不依赖 $R$，令 $R\to\infty$ 得 $f'(z_0)=0$。$z_0$ 任意，故 $f$ 常值。此论证通过统一漏值族根归一化导数界重新获得小 Picard 结论。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+设全平面非常值亚纯 $G$ 满足固定目标组重数限制且 $S>2$，选 $w$ 使 $G^\#(w)>0$。考虑 $G_n(z)=G(nz)$，每个自变量映射仿射双全纯，故原像重数限制不变，第141章保证族正规。但 $G_n^\#(w/n)=nG^\#(w)\to\infty$ 且 $w/n\to0$，Marty 判据给不正规，矛盾。若非常值 $g$ 定义于 $\mathbb C^\times$，令 $G(w)=g(e^w)$。因指数局部双全纯且满射至穿孔平面，$G$ 在整个复平面非常值且继承相同目标限制，与上述结论矛盾。因此穿孔平面上的这类函数也只能常值。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+任意 $r_n\downarrow0$，$f(r_n\zeta)$ 最终在每个固定环带上有定义且保持重数约束。由第141章在逐个相对紧环带上抽取再对角，得到 $\mathbb C^\times$ 上局部一致球面极限 $g$；若非常值，Rouché 重数保留证明给相同限制，第1题排除。所以存在常量极限子列。若 $\omega(r)\not\to0$，取 $r_n$ 使 $\omega(r_n)\ge\epsilon>0$。上述子列在单位圆上一致趋常量，其像直径趋零，矛盾。
+
+若 $|z|f^\#(z)$ 不趋零，存在 $z_n\to0$ 使该量下界 $\epsilon>0$，置 $r_n=|z_n|$，则缩放函数 $f_n$ 在 $\zeta=z_n/r_n$ 的球面导数为 $r_n f^\#(z_n)\ge\epsilon$。抽取常量极限子列后，由第140章球面导数局部一致收敛，在整个单位圆应趋零，矛盾。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+取 $r_0$ 使所有 $r\le r_0$ 的球面圆周振荡 $\le1/16$。施保持球面线元的 Möbius 旋转 $M$ 将 $f(r_0)$ 送到零，令 $h=M\circ f$。由从零的球面距离为 $\arctan|w|$，外圆 $|h|\le\tan(1/16)<1/8$。
+
+若向内某圆有 $|h|\ge1/2$，在外圆与该圆形成的闭环上，连续函数 $\arctan|h|$ 的圆周最大值连续，取最大半径 $r_1$ 使该最大值为 $\arctan(1/2)$。则 $r_1\le|z|\le r_0$ 上 $|h|\le1/2$，无极点，故全纯。该闭环内圆平均 $c=(2\pi i)^{-1}\int_{|z|=r}h(z)\,dz/z$ 保持常数，由外圆知 $|c|<1/8$。内圆任意两像值模不超过 $1/2$，于是
+$$
+|h(z)-h(w)|\le(5/4)\chi(h(z),h(w))
+\le(5/4)(1/16)=5/64 .
+$$
+平均于 $w$ 得 $|h(z)-c|\le5/64$，所以 $|h(z)|<13/64<1/2$，与阈值相矛盾。故整个内穿孔盘无极点且有界，$h$ 可去延拓，逆旋转给 $f$ 亚纯延拓。这里不能任取两个圆就积分，因为中间可能有极点；先在未达阈值的环带保证无极点，才合法使用圆平均守恒。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+若穿孔盘亚纯函数有互异固定目标及 $S>2$ 的重数限制，第2题推出所有小圆球面振荡趋零，第3题给原点亚纯延拓。其逆否命题即本性亚纯奇点处任何固定局部重数组合均须 $S\le2$。若在某穿孔邻域内三个不同球面值各只有有限个原像，缩小内盘避开三组有限点即可完全遗漏三值；相应 $m_j=\infty$，预算 $S=3>2$，矛盾。对本性奇点，因此至多两个值不是每个穿孔邻域都有无穷多原像。同样，两个遗漏值再加第三个全部原像至少二重的值给 $S=1+1+1/2=5/2$，故也不可能在本性奇点的穿孔邻域同时成立。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+$f(z)=e^{1/z}$ 从不取零，且在穿孔盘处处有限，故漏掉零与无穷，预算二。Laurent 展开 $\sum_{n\ge0}z^{-n}/n!$ 含无限多个非零负幂，故零点是本性奇点。对 $f(z)=\wp(1/z)$，$\wp$ 的三个有限半周期值与无穷远四个分歧值各原像二重；$1/z$ 在穿孔盘处处局部双全纯，保留重数，故预算 $4(1-1/2)=2$。取不同非零格点 $\lambda_n$ 趋无穷，$z_n=1/\lambda_n\to0$ 是极点；若固定 $a\notin\Lambda$，$z_n'=1/(a+\lambda_n)\to0$ 且函数值恒为有限 $\wp(a)$。原点既不能全纯可去（极点累积）也不能为极点（有限值序列），所以不可亚纯延拓。两个例子分别说明漏值和有限分歧重数导致的预算等号均不能阻止本性奇点。
+
+</div>
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+齐次形式 $F=Y^dP(X/Y),G=Y^dQ(X/Y)$ 互素：如果一个齐次公因子在 $Y=1$ 后不为常数，就违反 $P,Q$ 在 $K[w]$ 上的互素性；如果去齐次后为非零常数，该齐次形式只是某次 $Y$ 的常数倍，但 $F,G$ 不同时被 $Y$ 整除，因为其至少一个有 $X^d$ 项。$\dim_K\mathcal H_j=j+1$，故 Sylvester 线性映射 $(U,V)\mapsto UF+VG$ 的两边维数同为 $2d$。若像为零，则由互素性 $G\mid U$，而 $\deg U=d-1<d$，所以 $U=0$ 进而 $V=0$，映射是同构。设其矩阵 $M$ 的行列式 $\mathcal R\ne0$。用 $\operatorname{adj}M$ 作用于 $X^{2d-1}$、$Y^{2d-1}$ 的系数向量，得到相应系数对 $(U_1,V_1),(U_2,V_2)$，因 $M\operatorname{adj}M=\mathcal RI$，有
+$$
+U_1F+V_1G=\mathcal RX^{2d-1},\quad
+U_2F+V_2G=\mathcal RY^{2d-1}.
+$$
+各形式的齐次次数都是 $d-1$，其系数为原系数线性条目的 $(2d-1)$ 阶余子式，所以是原系数的次数至多 $2d-1$ 多项式；行列式则为次数至多 $2d$。这一构造无结式分母，故局部系数极阶可由原系数极阶乘固定次数控制。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+在普通基点，$W=\max(1,|f|)$、$M_c=\max(1,|c_1|,\ldots,|c_M|)$。由于每个 $P(f),Q(f)$ 至多 $d+1$ 项，绝对值 $\le(d+1)M_cW^d$。用上题的两恒等式代 $X=f,Y=1$，每个 $U_i,V_i$ 的绝对值 $\le C_d M_c^{2d-1}W^{d-1}$，选择 $X$ 或 $Y$ 中绝对值等于 $W$ 的恒等式，得
+$$
+|\mathcal R|W^{2d-1}\le C_d M_c^{2d-1}W^{d-1}\max(|P(f)|,|Q(f)|).
+$$
+两界取对数得到
+$$
+-(2d-1)\log M_c-\log^+|1/\mathcal R|-O(1)
+\le\log\max(|P(f)|,|Q(f)|)-d\log W\le\log M_c+\log(d+1).
+$$
+由于 $\log M_c\le\sum_\ell\log^+|c_\ell|$，取圆周均值给误差上界 $C_d\sum_\ell m(r,c_\ell)+m(r,1/\mathcal R)+O(1)$。结式是原系数多项式，其特征由第132章加法乘法及倒数估计控制，因此均值误差为 $O(\sum_\ell T(r,c_\ell)+1)$。圆周上的奇点仅有限个，非零亚纯函数在其局部 Laurent 首项为 $c(z-\zeta)^k$，对数奇性由常数加 $|k|\,|\log|\theta-\theta_0||$ 控制而可积。即使 $P(f)\equiv0$，最大值由非零的 $Q(f)$ 提供，仍有相同结论。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+设 $\ell_\zeta=\min(\operatorname{ord}_\zeta P(f),\operatorname{ord}_\zeta Q(f))$。$h$ 的极阶为 $\operatorname{ord}_\zeta Q(f)-\ell_\zeta$，故 $N(r,h)=\mathfrak N_r(\operatorname{ord}Q(f)-\ell)$。圆周上 $\log^+|h|=\log\max(|P(f)|,|Q(f)|)-\log|Q(f)|$，Jensen 公式给 $\langle\log|Q(f)|\rangle_r=\log|q_0|+\mathfrak N_r(\operatorname{ord}Q(f))$，二者抵消得到
+$$
+T(r,h)=\langle\log\max(|P(f)|,|Q(f)|)\rangle_r-\log|q_0|-\mathfrak N_r(\ell).
+$$
+局部令 $t=z-\zeta$、$m_\zeta=\min(0,\operatorname{ord}_\zeta f)$，置 $(X,Y)=(t^{-m_\zeta}f,t^{-m_\zeta})$，两者全纯且至少一项非零。设 $L_\zeta=\ell_\zeta-dm_\zeta$，齐次性给这是 $\min(\operatorname{ord}F(X,Y),\operatorname{ord}G(X,Y))$。原系数极阶最大值 $b_\zeta$ 保证 $L_\zeta\ge-b_\zeta$。伴随形式系数由次数界知极阶最多 $(2d-1)b_\zeta$，用非零坐标对应的 Bézout 恒等式，左侧赋值 $\operatorname{ord}_\zeta\mathcal R$，右侧至少 $L_\zeta-(2d-1)b_\zeta$，所以
+$$
+-b_\zeta\le L_\zeta\le\operatorname{ord}_\zeta\mathcal R+(2d-1)b_\zeta .
+$$
+由此 $|L_\zeta|\le|\operatorname{ord}_\zeta\mathcal R|+2d b_\zeta$。由于 $r\ge1$ 的所有权重非负，其绝对加权和至多 $N(r,\mathcal R)+N(r,1/\mathcal R)+2d\sum_\ell N(r,c_\ell)$，由特征加乘除界为 $O(H_c(r)+1)$。特别 $L$ 的非零点只能在结式零极点或原系数极点上，故计数合法。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+由题2圆周项为 $dm(r,f)+O(H_c(r)+1)$。由题3 $\mathfrak N_r(\ell)=d\mathfrak N_r(m)+O(H_c(r)+1)$，其中 $\mathfrak N_r(m)=-N(r,f)$。将这两式代入特征账本，常数 $\log|q_0|$ 吸收进 $O(1)$，即
+$$
+T(r,P(f)/Q(f))=d(m(r,f)+N(r,f))+O(H_c(r)+1)=dT(r,f)+O(H_c(r)+1).
+$$
+若 $P(f)\equiv0,Q(f)\not\equiv0$，则 $h\equiv0$，$\ell=\operatorname{ord}Q(f)$、圆周项为 $\langle\log|Q(f)|\rangle_r$，故同一账本由 Jensen 精确给零；不需除以恒零函数。系数域互素性不可省去：取 $P(w)=w(w+1),Q(w)=w+1$，若误用形式次数二，会预测 $T(r,f)=2T(r,f)+O(1)$，而实际比值 $f$，对 $f=e^z$ 显然不成立。应先在系数域约分成 $w,1$ 再用次数一的公式。结式在未约分情况下也恒为零，不能提供下界。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+对任一非零基点有理系数 $c_\ell(z)$，第132章有 $T(r,c_\ell)=\deg(c_\ell)\log r+O(1)$（常数函数只是 $O(1)$），有限和 $H_c(r)=O(\log r)$。于是前题给
+$$
+T(r,P(f)/Q(f))=dT(r,f)+O(\log r).
+$$
+若存在非零 $P\in\mathbb C(z)[w]$ 使 $P(f)=0$，若 $\deg_wP=0$ 则其非零基点系数不可能恒零；故 $d=\deg_wP\ge1$。令 $Q=1$，自然互素，且 $P(f)/Q=0$ 的特征为零，得 $0=dT(r,f)+O(\log r)$。因 $T(r,f)\ge0$，推出 $T(r,f)=O(\log r)$，第133章有理性判据遂说明 $f$ 必为有理函数，与超越性矛盾。这个结论并不要求 $f$ 有限阶。
+
+</div>
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+在 $f$ 的极点 $\zeta$，若首项 $a(z-\zeta)^{-m}$，则 $f'$ 首项 $-ma(z-\zeta)^{-m-1}$，极阶增加一；在其余点全纯性保持。故 $N(r,f')=N(r,f)+\overline N(r,f)$。有限阶对数导数引理给 $m(r,f'/f)=O(\log r)$，而 $f'=f(f'/f)$，由乘积邻近界得到 $m(r,f')\le m(r,f)+O(\log r)$。相加即
+$$
+T(r,f')\le T(r,f)+\overline N(r,f)+O(\log r).
+$$
+若 $f'=P(z,f)/Q(z,f)$ 且 $d=\max(\deg_wP,\deg_wQ)\ge1$，第144章有理系数版本给 $T(r,f')=dT(r,f)+O(\log r)$，所以 $(d-1)T(r,f)\le\overline N(r,f)+O(\log r)\le T(r,f)+O(\log r)$。若 $d\ge3$，则 $T(r,f)=O(\log r)$，由第133章判据 $f$ 有理。若 $f$ 整函数，则 $\overline N=0$，$d\ge2$ 已导致同样矛盾。若 $d=0$，右边仅为基点有理函数，$f'$ 有理。因亚纯导数在每个有限极点的留数为零，其有理部分分式没有简单极点项，逐项积分为有理函数，加上多项式积分可构造有理原函数，与 $f$ 相差常数。故次数零也不可能产生超越解。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+$d=2$ 时前题给 $T(r,f)-\overline N(r,f)=O(\log r)$，左边为 $m(r,f)+N(r,f)-\overline N(r,f)$，两项非负。若只有有限个极点，则 $\overline N=O(\log r)$，故 $T=O(\log r)$ 与超越性矛盾。若存在无穷多个多重极点，任取 $M$ 个（可避免原点），每个对 $N-\overline N$ 的贡献至少为 $\log(r/|\zeta_j|)$，因此
+$$
+\liminf_{r\to\infty}\frac{N(r,f)-\overline N(r,f)}{\log r}\ge M.
+$$
+$M$ 任意大，与 $O(\log r)$ 矛盾，所以多重极点仅有限个。取一个极点 $\zeta$，避开全部基点系数极点与 $P,Q$ 首项系数零点；因这些例外有限且极点无限，必可取到。设极阶 $m\ge1$、$p=\deg_wP,q=\deg_wQ$，则 $P(z,f)$、$Q(z,f)$ 的极阶分别为 $mp,mq$（次数零时为零），由 $f'$ 与比值极阶相等得 $m+1=m(p-q)$。所以 $p-q$ 是严格大于一且至多二的整数，只有 $p-q=2,m=1$。因 $d=2$，必须 $p=2,q=0$，排除了含 $w$ 的分母。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+当 $d=q=1$，基点有理系数长除把右端写成 $a(z)+b(z)/(f-c(z))$，$b\ne0$ 由互素性保证。若 $f$ 在避开系数极点及首项零点的普通点有阶 $m$ 的极点，则方程极阶要求 $m+1=m(p-q)$，可是 $p\le1,q=1$，不可能，故 $f$ 极点有限。$g=f-c$ 也仅有限极点；在避开这些极点、$a,b,c$ 极点及 $b$ 零点的其余点，$g$ 零点会导致方程右端出现极点而左端全纯，故 $g$ 零点也有限。又 $T(r,g)\le T(r,f)+T(r,c)+O(1)$，所以 $g$ 有限阶。
+
+对数导数 $h=g'/g$ 只有有限简单极点，因为在 $g=t^\ell v$ 的局部表达中 $h=\ell/t+v'/v$。其计数为 $O(\log r)$，邻近项由有限阶对数导数引理也为 $O(\log r)$，故 $T(r,h)=O(\log r)$，推得 $h$ 基点有理。代入 $f'=g'+c'=hg+c'=a+b/g$ 得 $hg^2+(c'-a)g-b=0$。非零常数项 $-b$ 保证系数多项式不恒零。如果其余系数全零，方程直接矛盾；否则第144章表明亚纯 $g$ 满足非零基点有理系数多项式方程便必有理。于是 $f=g+c$ 有理，矛盾。故次数一允许的只有对 $w$ 的一次多项式，这与次数二结论合并即 Riccati 必要分类。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+在 $a_2$ 全纯非零、$f$ 全纯的单连通小域内，取 $y=\exp(-\int a_2f)$，则 $f=-y'/(a_2y)$。微分得
+$$
+f'=-\frac{y''}{a_2y}+\frac1{a_2}\left(\frac{y'}y\right)^2+\frac{a_2'}{a_2^2}\frac{y'}y .
+$$
+Riccati 右端为 $(y'/y)^2/a_2-(a_1/a_2)y'/y+a_0$。相消平方项再乘 $a_2y$，整理为 $y''-(a_1+a_2'/a_2)y'+a_2a_0y=0$。反向若 $y$ 解此线性方程且不恒零，在 $y\ne0$ 处将上述等式反推即知 $-y'/(a_2y)$ 满足 Riccati 方程。在普通系数点，若 $y(\zeta)=y'(\zeta)=0$，线性方程初值唯一性迫使 $y\equiv0$，故非零解的零点简单。若 $y=t v$、$v(\zeta)\ne0$，则 $y'/y=1/t+v'/v$，$1/a_2$ 在 $\zeta$ 正常非零，因此 $f$ 在该点简单极点，留数为 $-1/a_2(\zeta)$。这是普通点的局部结论；系数奇点需要额外分析。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+$\tan z=-i(e^{2iz}-1)/(e^{2iz}+1)$ 是指数的固定 Möbius 变换，因此第132、138章给 $T(r,\tan z)=2r/\pi+O(1)$，属有限阶超越亚纯函数。微分恒等式 $(\tan z)'=1+\tan^2z$ 展示次数二 Riccati 方程；$e^z$ 无极点、$T(r,e^z)=r/\pi$ 且 $(e^z)'=e^z$，故展示次数一的整函数分支。对 $f'=(f^2+1)/(f-2)$，分子分母在 $\mathbb C(z)[w]$ 中互素（分母根二使分子为五），总次数二。题2证明次数二的有限阶超越亚纯解必须对应 $p=2,q=0$，这里 $p=2,q=1$，不可能。等价地，若存在此解，必有普通极点阶 $m$，方程两侧极阶分别为 $m+1$ 和 $m(2-1)=m$，直接矛盾。结论只排除了所述有限阶超越亚纯解，并不宣称无任何局部解或已处理所有无穷阶情形。
+
+</div>
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+第145章对有限阶非恒定亚纯 $f$ 给 $T(r,f')\le T(r,f)+\overline N(r,f)+O(\log r)\le2T(r,f)+O(\log r)$，所以 $f'$ 仍有限阶。超越 $f$ 的任何固定阶导数都不可能恒定，否则从局部积分得到多项式再用亚纯恒等原理全平面一致，矛盾。归纳可得每个 $f^{(j)}$ 均非恒定有限阶。由第134章，
+$$
+m(r,f^{(j+1)}/f^{(j)})=O_j(\log r).
+$$
+而有限个因子乘积 $\prod_{j=0}^{k-1} f^{(j+1)}/f^{(j)}$ 在亚纯意义恰相消为 $f^{(k)}/f$。利用 $m(r,uv)\le m(r,u)+m(r,v)$，即 $m(r,f^{(k)}/f)\le\sum_{j=0}^{k-1}m(r,f^{(j+1)}/f^{(j)})=O_k(\log r)$。每个一阶引理对于有限阶是在所有充分大半径上统一成立，所以有限个合并后的界亦统一；这里 $k$ 固定，不要求常数随 $k$ 一致。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+对 $M_\alpha[f]=\prod_{j=0}^k(f^{(j)})^{\alpha_j}$，记 $d_\alpha=\sum_j\alpha_j,\ell_\alpha=\sum_j j\alpha_j$。有分解
+$$
+M_\alpha[f]=f^{d_\alpha}\prod_{j\ge1}(f^{(j)}/f)^{\alpha_j}.
+$$
+故邻近函数 $m(r,c_\alpha M_\alpha)\le d_\alpha m(r,f)+m(r,c_\alpha)+O(\log r)$。对有限和用 $\log^+|\sum_\alpha w_\alpha|\le\log(\#\text{项})+\sum_\alpha\log^+|w_\alpha|$ 会重复计算多个 $d_\alpha$；这里改用共同因子：逐点在任意非奇点，
+$$
+|P[f]|\le \max(1,|f|)^{d(P)}\sum_\alpha |c_\alpha|\prod_{j\ge1}|f^{(j)}/f|^{\alpha_j}.
+$$
+再估计剩余和的对数正部并用题1，得到 $m(r,P[f])\le d(P)m(r,f)+\sum_\alpha m(r,c_\alpha)+O(\log r)$。
+
+若 $f$ 在点 $\zeta$ 有极阶 $m\ge1$，$f^{(j)}$ 极阶 $m+j$，单项式极阶 $d_\alpha m+\ell_\alpha$。乘系数后的极阶最多再加该系数极阶；整体和的极阶不超过各项最大值，因此局部由 $d(P)m+\ell(P)+\sum_\alpha \operatorname{poleord}_\zeta c_\alpha$ 控制。若 $f$ 在此全纯，则每个导数全纯，极点仅来自系数，局部界无需前两项。将这些局部数按 $N$ 的权进行加总，得 $N(r,P[f])\le d(P)N(r,f)+\ell(P)\overline N(r,f)+\sum_\alpha N(r,c_\alpha)$。次数控制极阶中 $m$ 的系数，导数权重控制每个极点增出的阶数，两者不同。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+设 $f^nP[f]=Q[f]$ 且 $d(Q)\le n$。圆周上非奇点划成 $D_0:|f|\le1$ 与 $D_1:|f|>1$。在 $D_0$，因 $d_\alpha\ge0$，原表达式中每个 $P$ 项满足
+$$
+|c_\alpha M_\alpha[f]|\le |c_\alpha|\prod_{j\ge1}|f^{(j)}/f|^{\alpha_j}.
+$$
+在 $D_1$ 改用 $P[f]=Q[f]/f^n$，各 $Q$ 项的因子 $|f|^{d_\beta-n}\le1$，所以也被相应系数和高阶对数导数之积控制。对有限和取对数正部，以系数和对数导数的对数正部之和控制。每部分积分可扩大到整圆周（右侧非负），由题1，
+$$
+m(r,P[f])\le\sum_{\alpha}m(r,c_\alpha)+\sum_\beta m(r,b_\beta)+O(\log r).
+$$
+若系数有理，则所有系数邻近项均 $O(\log r)$，故 $m(r,P[f])=O(\log r)$。这不意味着其极点计数很小。如果 $f$ 只有有限多个极点，其导数也只在这些点有极点，结合有理系数的有限极点知 $P[f]$ 仅有限极点且各阶有限，故 $N(r,P[f])=O(\log r)$。此时才有 $T(r,P[f])=O(\log r)$，由第133章有理性判据得 $P[f]$ 有理。若 $P[f]\equiv0$，有理性及邻近结论直接成立。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+若 $n=1$，右端次数至多零就是基点有理函数，直接使 $f$ 有理。若 $n\ge2$，假设 $f^n=Q[f]$、$d(Q)\le n-1$，写成 $f^{n-1}P[f]=Q[f]$，其中 $P[f]=f$。应用题3的 Clunie 型估计（指数取 $n-1$），得 $m(r,f)=O(\log r)$。有限极点假设给 $N(r,f)=O(\log r)$，所以 $T(r,f)=O(\log r)$。第133章判据说明 $f$ 为有理函数，与超越性矛盾。整函数无极点，当然满足仅有限极点的假设，故同样被排除。若存在无穷多个极点，不能直接从 $m(r,f)=O(\log r)$ 推出有理性；这一点在下一题中反而用于证明解必有无穷极点。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+设 $f^{(k)}+f^n=a(z)$，$n\ge2,k\ge1,a$ 有理，并假设有限阶超越亚纯解存在。因 $f^n=a-f^{(k)}$ 的右端微分次数至多一，不超过 $n-1$，题4说明 $f$ 的极点不能有限。故存在避开 $a$ 有限极点的 $f$ 极点。若其极阶 $m\ge1$，则 $f^{(k)}$ 极阶为 $m+k$（首系数为 $(-1)^k m(m+1)\cdots(m+k-1)$ 乘原首系数，非零），$f^n$ 极阶为 $mn$。二者的最高阶若不同，无法相消，右端全纯便矛盾。故 $m+k=mn$，即 $m=k/(n-1)$ 必为正整数，所以 $n-1\mid k$。对 $n=3,k=1$ 整除不成立，无有限阶全平面超越亚纯解。取 $f=-6\wp$，由 $\wp''=6\wp^2-g_2/2$ 得 $f''+f^2=-36\wp^2+3g_2+36\wp^2=3g_2$，此为 $n=2,k=2$ 的方程，有实际椭圆函数解；其普通极点二阶，正好 $m=k/(n-1)=2$。非退化椭圆函数有限阶且有无穷极点，故必要条件实际允许这种情形。
+
+</div>
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+若 $f$ 极点无限，对任意整数 $M$ 固定至少 $M$ 个计数极点（若重数计入同样可以），在大 $r$ 时各贡献 $\log r-\log|\zeta|$（原点项为其重数乘 $\log r$），故 $\liminf T(r,f)/\log r\ge\liminf N(r,f)/\log r\ge M$。$M$ 任意，结论成立。
+
+若极点有限，取非零多项式 $p$ 消掉全部极点，使 $g=pf$ 为超越整函数。由于 $T(r,g)\le T(r,f)+O(\log r)$，只需证明 $T(r,g)/\log r\to\infty$。整函数的 $\log^+|g|$ 次调和，Poisson 上界在 $|z|=r/2$ 给 $\log^+|g(z)|\le3m(r,g)=3T(r,g)$，由核最大值 $(r+|z|)/(r-|z|)=3$。记 $g=\sum a_n z^n$，若 $a_n\ne0$，Cauchy 估计得 $M_g(r/2)\ge|a_n|(r/2)^n$，所以 $3T(r,g)\ge n\log(r/2)+\log|a_n|$。超越性意味着存在任意高的非零系数，故除以 $\log r$ 取下极限至少为 $n/3$ 且 $n$ 任意大。用乘法增长界回推 $f$ 即得结论。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+记 $g=f-a$，则每个导数 $f^{(j)}=a^{(j)}+g^{(j)}$。在微分多项式变量中逐项用二项式展开，选择每个因子的 $a^{(j)}$ 部分所得零阶总项恰为 $P(z,a,a',\ldots)=P[a]$；其余每项至少有一个 $g^{(j)}$ 因子，因此方程变为
+$$
+0=P[a]+\sum_{d_\alpha\ge1}b_\alpha(z)\prod_{j=0}^k(g^{(j)})^{\alpha_j}.
+$$
+系数 $b_\alpha$ 由原有理系数、整数二项系数和 $a^{(j)}$ 的有限和积构成，全为基点有理函数。$g$ 是超越亚纯函数而非恒零，且假设 $P[a]\not\equiv0$，可在亚纯意义除以 $gP[a]$。将每项分解为 $g^{d_\alpha}\prod_{j\ge1}(g^{(j)}/g)^{\alpha_j}$，得到
+$$
+1/g=-\sum_{d_\alpha\ge1}(b_\alpha/P[a])g^{d_\alpha-1}\prod_{j\ge1}(g^{(j)}/g)^{\alpha_j}.
+$$
+$P[a]$ 也由有理系数函数代入有理导数所得，故比值系数仍为有理。若非常数项全为零，等式会直接变为 $P[a]=0$，与假设矛盾，所以不可能需要处理这样的恒等式。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+由第132章算术界，$g=f-a$ 仍有限阶、超越。$m(r,1/g)$ 只在 $|g|\le1$ 的圆周部分有贡献；在这里题2的每项包含的幂 $g^{d_\alpha-1}$ 模至多一，因为 $d_\alpha\ge1$。因此对数正部可由固定常数、所有系数 $b_\alpha/P[a]$ 与对应对数导数 $g^{(j)}/g$ 的对数正部之和控制。扩大非负积分到整圆周，系数均有理，其邻近项 $O(\log r)$；第146章对有限阶超越 $g$ 给高阶对数导数邻近 $O(\log r)$，故
+$$
+m(r,1/g)=O(\log r).
+$$
+再由加法特征界双向使用，$T(r,g)=T(r,f)+O(\log r)$，倒数界给 $T(r,1/g)=T(r,f)+O(\log r)$。减去 $m(r,1/g)$ 得 $N(r,1/(f-a))=T(r,f)+O(\log r)$。题1表明主特征远大于 $\log r$，所以比值趋一，$\delta(a;f)=0$；若零点有限，则计数仅 $O(\log r)$，与主阶矛盾，故此类目标实际被取无穷次（按点计数的零点重数有限）。若 $P[a]\equiv0$，展开无非零常数项，题2除以 $P[a]$ 的步骤不合法，因而此估计无法用来断言该目标也无亏值。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+设 $a$ 为非恒定有理函数。若在无穷远有极阶 $m\ge1$，写 $a(z)=cz^m+\cdots,c\ne0$，则 $a'$ 的首项次数 $m-1$，$1+a^2$ 的首项次数 $2m$，不可能相等。若无穷远为普通有限值，$a(z)\to b$、$a'\to0$，故 $b^2+1=0$，$b=\pm i$。因非恒定，$a=b+cz^{-m}+O(z^{-m-1})$，其中 $m\ge1,c\ne0$。则 $a'=-mc z^{-m-1}+O(z^{-m-2})$；$1+a^2=2bc z^{-m}+O(z^{-m-1})$，$b\ne0$，仍然首项次序不符。故有理解只能为 $a\equiv\pm i$，这两个确实满足方程。
+
+$\tan z$ 为指数的固定 Möbius 复合，有限阶且满足 $f'=1+f^2$。题3对任意有理移动目标 $a$ 除 $\pm i$ 外都适用，故 $N(r,1/(\tan z-a))=T(r,\tan z)+O(\log r)$，亏值零。由 $\tan z=-i(e^{2iz}-1)/(e^{2iz}+1)$，若有限值等于 $i$，交叉相乘给 $e^{2iz}=0$，不可能；若等于 $-i$，则会给 $-1=1$。所以 $\pm i$ 全部省略，固定目标亏值均一。其他任何有理目标不是方程解，故都不可能有正亏值。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+$f=e^z/(1+e^z)$，微分得 $f'=e^z/(1+e^z)^2=f(1-f)$，由 Möbius 复合增长定律知有限阶。$f=0$ 要求 $e^z=0$，$f=1$ 要求 $e^z=1+e^z$，皆不可能；分母为零时是极点而非有限值。对有理目标 $a$，若要成为方程解则满足 $a'=a-a^2$。若在无穷远有极阶 $m\ge1$，导数次数 $m-1$ 与右端主项 $-a^2$ 的次数 $2m$ 冲突。若无穷远为有限值 $b$，需 $b-b^2=0$，即 $b=0$ 或 $1$；非恒定则 $a=b+cz^{-m}+\cdots,c\ne0,m\ge1$。此时右端首项为 $(1-2b)c z^{-m}$，系数非零；左端首项为 $-mc z^{-m-1}$，仍冲突。故有理解仅常数 $0,1$，题3使所有其他有理目标的亏值为零并具有计数主阶。一般引理只在 $P[a]\ne0$ 时提供零亏值；若 $a$ 是解，仅表示引理无法给界，不能反推正亏值。例如 $\sin z$ 满足 $f''+f=0$，常值 $a=0$ 是该方程的一解，但 $\sin z$ 有无穷零点 $k\pi$。第132章计数及 $T(r,\sin z)\sim2r/\pi$（可由指数表达与有理复合定律得到：$\sin z=(e^{iz}-e^{-iz})/(2i)$ 是 $e^{iz}$ 的二次有理复合），使 $N(r,1/\sin z)\sim2r/\pi$，故零目标亏值仍为零。这给必要条件不充分的明确反例。
+
+</div>
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+令 $q=|c|$。球面导数的平移变换给
+$$
+A_{f_c}(t)=\frac1\pi\int_{|w-c|<t}(f^\#(w))^2 dA(w)
+\le A_f(t+q).
+$$
+选 $t_0>0$ 使 $q/t_0\le\eta$，则对 $r>t_0$，
+$$
+T_A(r,f_c)\le T_A(t_0,f_c)+\int_{t_0+q}^{r+q} A_f(s)\frac{ds}{s-q}
+\le T_A(t_0,f_c)+(1+\eta)T_A(r+q,f).
+$$
+最后一步因为 $s/(s-q)\le1+\eta$ 于该区间，面积非负。第133章 $T_A(r,f)=T(r,f)+O(1)$ 适用于任意亚纯函数，亦适用于其平移。因此 $T(r,f_c)\le(1+\eta)T(r+q,f)+O_{f,c,\eta}(1)$。以 $f_c$ 为函数再平移 $-c$，得到 $T(r,f)\le(1+\eta)T(r+q,f_c)+O(1)$。常数和固定半径平移在计算 $\limsup\log^+T/\log r$ 时没有影响：两式分别给两个阶数的不等式，故阶数相同。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+三角不等式给 $|z+c-a|/|z-a|\le1+q/|z-a|$，也给倒数 $\le1+q/|z+c-a|$。故绝对对数差至多这两个正对数之和。对 $0<\alpha<1$，不等式 $\log(1+t)\le C_\alpha t^\alpha$ 成立，因为 $t\in[0,1]$ 可用 $\log(1+t)\le t$，$t\ge1$ 可用 $\log(1+t)\le\log2+\log t\le\log 2+(t^\alpha-1)/\alpha$。所以
+$$
+|\log|z+c-a|-\log|z-a||\le C_\alpha q^\alpha(|z-a|^{-\alpha}+|z-(a-c)|^{-\alpha}).
+$$
+第134章的统一圆周分数矩界对任意复数中心成立，两项各平均至多 $C_\alpha' r^{-\alpha}$，得到结论。其中奇点位于圆周也只有有限个不可取点，可剔除零测集；其余区域由该可积幂函数主控，绝对平均仍有限。关键在 $\alpha<1$，若直接使用一阶倒距离，圆周上的奇点可使积分发散。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+取 $r>2q+2$，选择 $R\in(2r,3r)$ 使圆周不经过零极点，沿 $|z|=r$ 和 $z+c$ 应用第134章 Poisson–Jensen。边界核的复导数为 $2Re^{i\varphi}/(Re^{i\varphi}-z)^2$，在线段 $[z,z+c]$ 上模不超过 $2R/(R-r-q)^2\le C/r$，故边界积分差绝对值至多
+$$
+\frac{Cq}{r}\big(m(R,f)+m(R,1/f)\big)\le\frac{C'q}{r}(T(4r,f)+1).
+$$
+这里用第一基本定理和第133章特征与单调面积特征之差有界。每个 Blaschke 项，差中 $\log R$ 抵消，$\log|z-a|$ 的差由第二题控制圆平均 $O((q/r)^\alpha)$；$\log|R^2-\bar az|$ 的解析对数导数模在线段上受 $|a|/(R^2-|a|(r+q))\le1/(R-r-q)$ 控制，故绝对差为 $O(q/r)$。盘内每个非零零极点 $|a|<R<3r$ 在半径 $4r$ 的相应积分计数中贡献至少 $\log(4/3)$ 乘重数，原点的重数乘 $\log(4r)$ 也满足同一下界。两个计数总和由第一基本定理受 $C(T(4r,f)+1)$ 控制。圆平均所有项之后，$\log^+|f(z+c)/f(z)|$ 至多绝对对数差，因此
+$$
+m(r,f(z+c)/f(z))\le C_{f,c,\alpha}(T(4r,f)+1)(r^{-\alpha}+r^{-1}),
+$$
+将 $r^{-1}$ 吸收入 $r^{-\alpha}$ 即得。实线段穿过普通零极点不影响对 $\log|z-a|$ 的端点差估计，而对边界核及反射项线段确实处于解析安全域内。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+有限阶 $\rho$ 表明对任意 $\epsilon>0$ 足够大的 $r$ 有 $T(4r,f)+1=O(r^{\rho+\epsilon/2})$。选择 $0<\alpha<1$ 且 $1-\alpha<\epsilon/2$，上一题便给 $m(r,f_c/f)=O(r^{\rho+\epsilon/2-\alpha})=O(r^{\rho-1+\epsilon})$。若 $\rho<1$，选 $0<\epsilon<1-\rho$，幂指数为负，故邻近函数趋零。每个充分大的最终半径 $r$ 均可独自选取中间半径 $R\in(2r,3r)$，离散的零极点只排除可数个 $R$，且边界核、反射项、计数的上界统一于所有这些 $R$，所以无需为最终半径设置例外集。即使最终圆周 $|z|=r$ 含零极点，第二题也保证涉及的对数差可积。若增长不规则，不能仅凭阶数上界将式子除以真实 $T(r,f)$ 后对所有 $r$ 声称趋零。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+$n\ge2$ 时 $(z+c)^n-z^n=nc z^{n-1}+\sum_{k=0}^{n-2}\binom nk c^{n-k}z^k$。在 $|z|=r$ 上，余下部分一致为 $O(r^{n-2})$。用 $|\max(u,0)-\max(v,0)|\le|u-v|$，
+$$
+m(r,f_c/f)=nc r^{n-1}\frac1{2\pi}\int_0^{2\pi}(\cos((n-1)\theta))_+d\theta+O(r^{n-2})
+=\frac{nc}{\pi}r^{n-1}+O(r^{n-2}).
+$$
+最后积分是 $1/\pi$，因为整数非零频率在圆周上完整周期重复，单周期余弦正部积分为二。$f=e^{z^n}$ 全纯无极点，$T(r,f)=r^n\int(\cos(n\theta))_+d\theta/(2\pi)=r^n/\pi$，故阶 $\rho=n$。所以固定正平移的邻近函数一般不能保证比 $r^{\rho-1}$ 更小的阶。若 $n=1$，商 $e^c$ 为常数，$m=c$，也恰为 $r^0$ 的非衰减例子；换成纯虚平移则邻近函数可以为零。
+
+</div>
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+第144章给 $T(r,R(z,f(z)))=dT(r,f)+O(\log r)$。因此由方程及上一章平移特征比较，对于任意 $\eta>0$，
+$$
+dT(r,f)\le(1+\eta)T(r+|c|,f)+O(\log r).
+$$
+若 $d\ge2$，选 $\eta$ 使 $d/(1+\eta)>1$，再选 $1<\kappa<d/(1+\eta)$。超越性给 $T(r,f)/\log r\to\infty$，故对充分大 $r$，$dT(r,f)-O(\log r)\ge(1+\eta)\kappa T(r,f)$，于是 $T(r+|c|,f)\ge\kappa T(r,f)$。选 $r_0$ 大且 $T(r_0,f)>0$，逐次应用得到 $T(r_0+k|c|,f)\ge\kappa^k T(r_0,f)$。因 $|c|>0$，半径线性增长而特征至少指数增长，违反有限阶的多项式上界。故 $d\le1$。若 $d=0$，$R(z,f(z))$ 与 $f$ 无关且为有理函数，平移回来 $f(z)=R(z-c)$ 也有理，排除超越解；因此必要条件为 $d=1$。这个论证不证明任意次数一方程都存在有限阶超越解。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+写 $R_j=f(z+c_j)/f(z)$，各个 $m(r,R_j)=O(r^{\rho-1+\varepsilon})$。若总次数为 $d_P$，
+$$
+|P(z,f)|\le \max(1,|f(z)|)^{d_P}
+\sum_\gamma |a_\gamma(z)|\prod_j |R_j(z)|^{\gamma_j}.
+$$
+作用 $\log^+$，第一因子贡献 $d_Pm(r,f)$，剩余有限和可由项数对数、各有理系数的正对数及移位商次数乘正对数的和支配；积分得 $O(S_\varepsilon)$。由恒等式 $f^nP=Q$，在 $|f|\le1$ 的圆周部分直接估计 $P=\sum_\gamma a_\gamma f^{|\gamma|}\prod R_j^{\gamma_j}$，显式 $f$ 幂全部模至多一；在 $|f|>1$ 部分，用 $P=\sum_\gamma b_\gamma f^{|\gamma|-n}\prod R_j^{\gamma_j}$，$d_Q\le n$ 保证显式幂仍模至多一。因此两部分的 $\log^+|P|$ 积分都受有限有理系数及移位商的正对数平均控制，合计 $m(r,P)=O(S_\varepsilon)$。所用分式在排除孤立奇点的圆周外合法，圆周上的有限个奇点是零测集，对积分不产生额外项。这里并未对 $P,Q$ 的完整特征作同样结论，极点计数另需控制。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+若 $n=1$，$d_Q<1$ 时 $Q$ 仅是有理函数，直接排除超越 $f$。若 $n\ge2$，将方程写为 $f^{n-1}P=Q$，$P=f$，因 $d_Q\le n-1$，第二题 Clunie 估计给 $m(r,f)=O(r^{\rho-1+\varepsilon}+\log r)$。若 $f$ 只有限极点，则 $N(r,f)=O(\log r)$，从而 $T(r,f)=O(S_\varepsilon(r))$。对 $\rho>0$，选 $0<\varepsilon<\min\{1/4,\rho/2\}$。阶定义保证有 $r_k\to\infty$ 使 $T(r_k,f)\ge r_k^{\rho-\varepsilon}$。在这列半径上，
+$$
+\frac{S_\varepsilon(r_k)}{T(r_k,f)}
+\le r_k^{-1+2\varepsilon}+\frac{\log r_k}{r_k^{\rho-\varepsilon}}\to0,
+$$
+与 $T(r_k,f)=O(S_\varepsilon(r_k))$ 矛盾。若 $\rho=0$，取 $\varepsilon<1$，上界为 $O(\log r)$ 与超越函数 $T/\log r\to\infty$ 矛盾。因此只可能有无穷极点的超越有限阶解。此外不能通过本证明断言极点重数满足某个类似微分方程的同点阶数关系，因为平移会改变极点出现的位置。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+令 $g=f-a$，由特征的加法界及 $a$ 有理，双向 $T(r,g)=T(r,f)+O(\log r)$，故 $g$ 超越且阶数同为 $\rho$。在所有平移项中用 $f(z+c_j)=a(z+c_j)+g(z+c_j)$，按多项式逐项二项式展开，常项正为 $P(z,a)$，其余为 $\sum_{|\beta|\ge1}b_\beta(z)\prod_j g(z+c_j)^{\beta_j}$，系数仍有理。若 $P(z,a)\not\equiv0$，由方程，在 $0<|g|\le1$ 部分，
+$$
+1/g=-\sum_{|\beta|\ge1}\frac{b_\beta}{P(z,a)}
+g^{|\beta|-1}\prod_j(g(z+c_j)/g(z))^{\beta_j}.
+$$
+幂模不超过一，有理系数与移位商的正对数积分合计为 $O(S_\varepsilon(r))$；在 $|g|>1$ 处，$1/g$ 的正对数是零。因此 $m(r,1/g)=O(S_\varepsilon)$。第一基本定理给 $N(r,1/g)=T(r,f)+O(\log r)-m(r,1/g)$。若阶为零，误差对所有大半径都是 $O(\log r)=o(T)$；若阶正，采用第三题的增长子序列，误差比仍趋零。在该子序列计数比趋一，而因 $m\ge0$ 和特征比较，全部半径的计数比上极限至多一。故 $\limsup N(r,1/g)/T(r,f)=1$，即 $\delta(a,f)=0$。证明只依赖亏值的上极限定义，未错误地将增长子序列的相对误差推广到全半径。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+$f=e^z$ 在 $c>0$ 处满足 $f(z+c)-e^c f(z)=0$。目标 $a$ 满足同一方程当且仅当 $a(z+c)=e^c a(z)$。若有理 $a\not\equiv0$，在无穷远以 $A z^m$ 为首项，故 $a(z+c)/a(z)\to1$，与 $e^c>1$ 矛盾。因此只有零有理目标满足该方程，所有非零有理移动目标由第四题得到零亏值；零被 $f$ 完全遗漏，$N(r,1/f)=0$，故亏值一。对于 $f=\sin z$，它满足周期方程 $f(z+2\pi)-f(z)=0$，且目标零也满足。该函数零点为 $\pi k$ 且均简单，计数 $n(t,1/f)=2t/\pi+O(1)$，积分得到 $N(r,1/f)=2r/\pi+O(\log r)$（原点零点项为 $\log r$，包含在误差内）。又 $\sin z=R(e^{iz})$，$R(w)=(w^2-1)/(2iw)$ 次数二，第138章得 $T(r,\sin z)=2T(r,e^{iz})+O(1)=2r/\pi+O(1)$，故 $\delta(0,\sin)=0$。这明确显示同一方程的有理解只是正亏值成为可能的必要条件，不是正亏值的充分条件。
+
+</div>
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+函数 $h(\zeta)=g(\zeta)e^{-2\pi i n\zeta}$ 整且周期 $1$。对顶点为 $iy_1,1+iy_1,1+iy_2,iy_2$ 的矩形应用 Cauchy 积分定理。两条竖边积分因整数周期相同、方向相反而抵消；其余两条边积分分别为上述水平积分在 $y_1,y_2$ 的差。差为零，故积分与高度无关。$n$ 必须为整数以保证乘积周期；这一点是竖边抵消的基础。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+令 $\zeta=z/(2i)$、$g(\zeta)=f(2i\zeta)$。在基本带 $0\le\operatorname{Re}\zeta\le1$ 内有 $|g(\zeta)|\le C'(1+|\operatorname{Im}\zeta|)^3e^{8|\operatorname{Im}\zeta|}$。于是允许整数频率满足 $|n|\le8/(2\pi)<2$，只能是 $-1,0,1$。所以
+
+$$
+f(z)=a_{-1}e^{-\pi z}+a_0+a_1e^{\pi z}.
+$$
+
+例如 $f(z)=e^{\pi z}$，确有周期 $2i$，且 $|f(z)|\le e^{\pi |z|}\le e^{4|z|}$。该例实现最高允许的正频率。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+上半平面有界意味着 $A_+=0$；下半平面增长给 $A_-=5\pi$。由系数公式，允许频率为 $0\le n\le 5/2$，故仅 $n=0,1,2$。所以存在复数 $a_0,a_1,a_2$，使
+
+$$
+g(\zeta)=a_0+a_1e^{2\pi i\zeta}+a_2e^{4\pi i\zeta}.
+$$
+
+反向对于任意这样的系数，上半平面的指数项模均不超过 $1$，下半平面至多 $e^{4\pi y}$，故满足原假设。若 $a_2=0$ 则次数进一步降低。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+对 $y\ge0$，每项模至多 $e^{-2|n|^3}\exp(-2|n|^3+2\pi|n|y)$。函数 $-2t^3+2\pi ty$ 在 $t\ge0$ 的最大值由导数 $-6t^2+2\pi y=0$ 求得，最优 $t=\sqrt{\pi y/3}$（$y=0$ 时也是端点）。代回得到 $4(\pi y/3)^{3/2}$。因此
+
+$$
+M_{\pm y}\le\left(\sum_{n\in\mathbb Z}e^{-2|n|^3}\right)\exp(4(\pi/3)^{3/2}y^{3/2}).
+$$
+
+前面的和有限，故所求增长上界成立，指数常数可取 $4(\pi/3)^{3/2}$。正规收敛也从这个逐项上界得到。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+对每个 $p>1$，有 $e^n\ge b_p n^p$ 对所有 $n\ge1$ 成立，其中 $b_p=\inf_{n\ge1}e^n/n^p>0$（比值趋无穷，有限首项为正）。故正文反向命题说明级数正规收敛且增长阶至多 $p/(p-1)$。令 $p\to\infty$ 得阶不超过 $1$。另一方面，在 $\zeta=-iy$ 上所有项非负，任给 $m\ge1$，
+
+$$
+g(-iy)\ge e^{-e^m+2\pi my},\qquad
+\liminf_{y\to\infty}\frac{\log g(-iy)}y\ge2\pi m.
+$$
+
+取 $m=1$ 得阶至少为 $1$；因 $m$ 任意，虚轴方向的对数增长与 $y$ 的比趋无穷，所以不是有限指数型。所有正系数均非零，也确为无限频谱。
+
+</div>
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+以 $c=\pi$、$E(z)=e^{2iz}$ 有 $\cot z=R(E(z))$，其中 $R(w)=i(w+1)/(w-1)$，是一次 Möbius 变换。因此 $T(r,\cot z)=2r/\pi+O(1)$。两个端点值是 $R(0)=-i$、$R(\infty)=i$，各自重数为 $1$，所以这两个值均被遗漏，普通亏值和截断亏值皆为 $1$。其余每个目标恰有一个穿孔平面中的单重原像，故两种亏值均为零。特别是极点对应 $w=1$，有正常的一整条周期轨道，而非无穷目标被遗漏。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+因 $T(r,f)=o(r)$，当然满足线性增长上界。分类定理给出 $f(z)=R(e^{2\pi i z/c})$，其中 $R$ 非恒定、次数 $d\ge1$，且
+
+$$
+\lim_{r\to\infty}T(r,f)/r=2d/|c|\ge2/|c|>0.
+$$
+
+这与 $o(r)$ 矛盾。假设中的非恒定性不可忽略，常数函数具有有界特征，且可以具有任意非零周期。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+$R$ 次数为 $2$，$R(0)=0$，$R(\infty)=1$。在零点 $R(w)=w^2+O(w^4)$，在无穷点 $1-R(w)=1/(w^2+1)$ 的倒数坐标展开为二阶，所以端点局部重数均为 $2$。故 $0,1$ 都被 $R(e^z)$ 完全遗漏，两种亏值皆为 $1$。任何有限 $a\ne0,1$ 的原像满足 $(1-a)w^2=a$，得到两个不同的非零有限根，均为单重；无穷目标原像为 $\pm i$，也都是简单极点。所有其他目标的两种亏值都为零。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+由分类定理 $T(r,f)=2dr+O(1)$，比较给定上界得 $2d\le7$，所以整数 $d\le3$。取
+
+$$
+f(z)=\frac1{(e^{2\pi iz}-1)(e^{2\pi iz}-2)(e^{2\pi iz}-3)}.
+$$
+
+其指数变量中的有理函数次数为 $3$（分子常数与分母互素），故 $T(r,f)=6r+O(1)$。三个极点轨道分别是
+
+$$
+z=k+\frac{\log j}{2\pi i},\qquad k\in\mathbb Z,\quad j=1,2,3,
+$$
+
+所有极点为简单极点，且三个轨道的虚部不同、互不相交。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+设 $a=R(0)$、$b=R(\infty)$，$a\ne b$。取 Möbius 变换 $L$ 满足 $L(a)=0$、$L(b)=\infty$。令 $S=L\circ R$。由于指数映射满射到穿孔平面，遗漏条件意味着 $S$ 在 $\mathbb C^\times$ 没有零点也没有极点，而 $S(0)=0$、$S(\infty)=\infty$。有理函数的所有零点均位于 $0$，所有极点均位于 $\infty$；若总次数为 $d$，则零点和极点各有重数 $d$。由多项式因子分解，$S(w)=Cw^d$，其中 $C\ne0$。于是 $R(w)=L^{-1}(Cw^d)=M(w^d)$，$M$ 为 Möbius 变换。反向，$w^d$ 在穿孔平面只取非零有限值，$M$ 单射于球面，故 $M(w^d)$ 在穿孔平面恰遗漏 $M(0),M(\infty)$。经指数映射复合仍恰遗漏这两个不同值。
+
+</div>
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+取 $c=2\pi i$、$\mu=2$，选择 $L_\mu=\log2$，则 $a=\log2/(2\pi i)$、$b=1$。全部线性特征亚纯解为
+
+$$
+f(z)=e^{(\log2)z/(2\pi i)}R(e^z),
+$$
+
+其中 $R$ 为非零有理函数；允许零解时也取 $R=0$。因为 $e^{z+2\pi i}=e^z$，直接核对乘子为 $2$。整函数要求 $R$ 在穿孔平面无极点，恰为 Laurent 多项式，所以整解为有限指数和 $\sum_n A_n e^{((\log2)/(2\pi i)+n)z}$。选择别的对数分支只给整数频率重编号。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+三个指数分别为 $a=1,2,0$。当 $\cos\theta\ge0$，最大增长率为 $2\cos\theta$；当 $\cos\theta<0$，常数项的增长率 $0$ 最大。因此
+
+$$
+\lim_{r\to\infty}\frac{T(r,f)}r
+=\frac1{2\pi}\int_{\cos\theta\ge0}2\cos\theta\,d\theta
+=\frac2\pi.
+$$
+
+在切换角度 $\theta=\pm\pi/2$，不同指数可能相消，但这些有限角不影响积分极限，正文使用的统一对数正部上界保障支配收敛。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+令 $Q=Az^3+Bz^2+Cz$，则
+
+$$
+Q(z+1)-Q(z)=3Az^2+(3A+2B)z+(A+B+C).
+$$
+
+匹配 $z^2$ 得 $A=1/3,B=-1/2,C=1/6$。所以可取 $Q(z)=z(z-1)(2z-1)/6$，其他多项式特解与之相差常数。任一亚纯解与此特解相减为 $1$ 周期；在线性特征条件下前章分类给
+
+$$
+f(z)=\frac{z(z-1)(2z-1)}6+R(e^{2\pi iz}),
+$$
+
+其中 $R$ 为任意有理函数，包括零函数。若进一步要求整，则 $R$ 为 Laurent 多项式。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+若 $Q$ 是非零多项式，设次数 $m$、首项系数 $A\ne0$。$Q(z+c)-\mu Q(z)$ 在 $\mu\ne1$ 时仍有首项 $(1-\mu)Az^m\ne0$，所以不可能恒零。若 $\mu=1$ 且 $m\ge1$，其最高项为 $m c A z^{m-1}\ne0$，仍不可能恒零；唯有 $m=0$ 的常数使差消失。零多项式两种情形均是解。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+$o(r)$ 当然蕴涵 $O(r)$，故由整 Floquet 分类写成有限个不同指数的和。非恒定意味着其中至少一个非零系数对应非零指数 $a_j$。在一段非空角区间上 $\operatorname{Re}(a_j e^{i\theta})>0$，于是增长指示函数 $H$ 在该区间为正。正文的首项积分给 $\lim T(r,f)/r>0$，与 $o(r)$ 矛盾。因此只能是常函数。若非零常函数 $f=C$，等式 $C=\mu C$ 强制 $\mu=1$；反过来 $\mu=1$ 的任意常函数均满足零阶增长条件。
+
+</div>
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+取平移的基本平行四边形 $Q$，其边上不经过零极点。由 $f(z+\omega_j)=\mu_jf(z)$ 求导并相除，得 $f'(z+\omega_j)/f(z+\omega_j)=f'(z)/f(z)$，所以对数导数严格周期。在边界上，两对相反边可分别由相应周期平移配对，积分方向相反，故
+
+$$
+\int_{\partial Q}\frac{f'(z)}{f(z)}\,dz=0.
+$$
+
+辩值原理说明该积分除 $2\pi i$ 等于 $Q$ 内计重零点数减计重极点数，所以二者相等。更换基本域代表仅平移相应零极点类，不改变重数总和。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+两乘子均单位模，若有非零整解则由整解分类它为 $C e^{az}$，并要求 $\operatorname{Re}a=\operatorname{Re}(ia)=0$，故 $a=0$。但 $e^a=1\ne-1$，矛盾。求除子条件时取 $L_1=i\pi,L_2=0$，则
+
+$$
+\frac{\omega_1L_2-\omega_2L_1}{2\pi i}
+=\frac{0-i(i\pi)}{2\pi i}
+=-\frac i2 .
+$$
+
+所以零点和减极点和必须属于 $-i/2+\mathbb Z+i\mathbb Z$，也可写成 $i/2+\Lambda$。这不是零格类，以一个极点和一个零点相差 $i/2$ 即可构造对应的亚纯解，但不可能无除子实现。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+当 $\mu_1=\mu_2=1$ 可取 $L_1=L_2=0$，重构的必要充分条件恰为 $S\equiv0\pmod{\Lambda}$。若此条件成立，选整数 $k_1,k_2$ 使 $-S=k_1\omega_2-k_2\omega_1$，再取 $a=(2\pi i k_1+\eta_1 S)/\omega_1$。由 Legendre 关系可同时满足 $a\omega_j-\eta_jS=2\pi i k_j$，于是
+
+$$
+f(z)=e^{az}\prod_\ell\frac{\sigma(z-a_\ell)}{\sigma(z-b_\ell)}
+$$
+
+两倍周期乘子均为一、除子如给定。若改变零极点代表，每项只增减格元素，$S$ 的模格类不变；相应调整整数 $k_j$ 即仍可解。新旧重构拥有相同格除子及乘子，由重构唯一性只差非零常数。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+当 $r$ 充分大且 $||p|-r|<r_0$，有 $|p|\ge r/2$。设 $\vartheta$ 为相差最小的角度（绝对值不超过 $\pi$），由余弦恒等式与 $\sin(|\vartheta|/2)\ge |\vartheta|/\pi$，有
+
+$$
+|re^{i\theta}-p|\ge\frac{\sqrt2}{\pi}r|\vartheta|.
+$$
+
+取 $A=\pi r_0/\sqrt2$，则对数正部积分不超过 $2\int_0^{A/r}\log(A/(r\vartheta))\,d\vartheta$，对大半径 $A/r<\pi$。换元 $\vartheta=(A/r)s$，得到
+
+$$
+\frac{2A}{r}\int_0^1-\log s\,ds=\frac{2A}r .
+$$
+
+这个积分在 $s=0$ 处有可积对数奇点，因此即使 $|p|=r$、圆周实际经过极点，仍是有限的同一上界；不必删去这种半径。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+格胞面积 $A_\Lambda=\operatorname{Im}(\overline1\,i)=1$，极点总阶 $D_f=3$，故
+
+$$
+T(r,f)=\frac{3\pi}{2}r^2+O(r+\log r).
+$$
+
+这表明增长阶为二。若没有极点，度数平衡说明也无零点，整解分类得到 $f=C e^{az}$。其特征 $T(r,f)=|a|r/\pi+O(1)$（$a=0$ 为有界特征），最高可能增长阶是一，并且实际能否达到阶一取决于两乘子是否存在共同的非零指数 $a$。所以有无格极点导致线性与二次特征的不同。
+
+</div>
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+两种平移次序分别给
+
+$$
+\begin{aligned}
+f(z+1+\tau)&=\mu_2 e^{-\pi im\tau-2\pi im(z+1)}\mu_1 f(z),\\
+f(z+\tau+1)&=\mu_1\mu_2 e^{-\pi im\tau-2\pi imz}f(z).
+\end{aligned}
+$$
+
+取一个不为零的函数值，消去非零乘子，得到 $e^{-2\pi im}=1$。若 $m=u+iv$，取绝对值有 $e^{2\pi v}=1$，故 $v=0$；再比较辐角得 $u\in\mathbb Z$。整数性时两个平移代数相容，但负整数阶是否有整函数仍须用零点计数判定。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+取 $a=0$、$\kappa=1$，代入 $m=2$ 得
+
+$$
+f_0(z)=\sum_{k\in\mathbb Z}e^{2\pi i\tau k^2}e^{4\pi ikz},\qquad
+f_1(z)=\sum_{k\in\mathbb Z}e^{\pi i\tau(2k^2+2k)}e^{2\pi i(1+2k)z}.
+$$
+
+紧集上各项有 $C e^{-2\pi(\operatorname{Im}\tau)k^2+C'|k|}$ 的共同型上界，所以两级数正规收敛。频率分别为 $2k$ 和 $1+2k$；若 $\alpha f_0+\beta f_1=0$，提取频率零得到 $\alpha=0$，提取频率一得到 $\beta=0$。其系数均满足 $c_{j+2}=e^{2\pi i\tau(1+j)}c_j$，故两个基都满足二阶准周期；维数定理说明它们张成整个二阶空间。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+逆递推为 $c_{q-m}=\kappa e^{-\pi i\tau(2q-m)}c_q$。首次取 $q=r$，得到 $c_{r-m}=\kappa e^{\pi i\tau(m-2r)}c_r$，正是闭式在 $k=-1$ 的代入。若闭式在 $k=-n$ 成立，其中 $n\ge0$，将 $q=r-mn$ 代入逆递推，指数增加 $m(2n+1)-2r$，于是
+
+$$
+c_{r-m(n+1)}=c_r\kappa^{n+1}e^{\pi i\tau(m(n+1)^2-2r(n+1))}.
+$$
+
+归纳证明全部负下标；正下标用向前递推。因此闭式对所有整数 $k$ 成立。在紧集上，$\kappa^{-k}$ 的绝对值至多 $e^{|\log|\kappa||\,|k|}$，其他线性指数亦至多增加 $C|k|$，而二次项绝对值为 $e^{-\pi m(\operatorname{Im}\tau)k^2}$。正阶 $m$ 时 Gaussian 衰减支配所有线性增长，结论不依赖 $\kappa$ 是否为单位模。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+对非零 $f$ 取 $\ell=f'/f$。求导可得 $\ell(z+1)=\ell(z)$、$\ell(z+\tau)=\ell(z)-2\pi im$。选择边界无零点的基本平行四边形，因 $\operatorname{Im}\tau>0$，按照 $z_*\to z_*+1\to z_*+1+\tau\to z_*+\tau\to z_*$ 的顺序即为逆时针方向。右边积分经平移 $-1$ 变为 $\int_{z_*}^{z_*+\tau}\ell(z)\,dz$，抵消左边负向积分。上下两边的合计为
+
+$$
+\int_{z_*}^{z_*+1}\ell(z)\,dz-\int_{z_*}^{z_*+1}\ell(z+\tau)\,dz=2\pi im.
+$$
+
+辩值原理给内部计重零点数为边界积分除 $2\pi i$，因为 $f$ 无极点，所以计重零点数正是 $m$。格平移不改变零点阶，因而任意不经过零点的基本域具有相同计数。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+在 $z_0=(1+\tau)/2$，级数的第 $k$ 项化为 $(-1)^k e^{\pi i\tau k(k+1)}$，第 $-k-1$ 项为 $(-1)^{-k-1}e^{\pi i\tau k(k+1)}=-(-1)^k e^{\pi i\tau k(k+1)}$。两两抵消；因绝对收敛，重排合法，故 $\theta(z_0)=0$。其频率零系数为一，函数非恒零，且由准周期关系处处是标准一阶空间的函数。选择以 $z_0$ 为内点且边界无零点的基本域，上一题计数为一。因此已知零点重数只能为一；若另有不同模格的零，则同一基本域内至少出现两次计重零点，矛盾。全部零点即为 $z_0+\Lambda$。
+
+</div>
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+每个因子 $\theta(z-a_j+z_0)$ 平移一保持不变。平移 $\tau$ 时，其额外因子为
+
+$$
+e^{-\pi i\tau-2\pi i(z-a_j+z_0)}
+=e^{2\pi i(a_j-z_0)}e^{-\pi i\tau-2\pi iz}.
+$$
+
+乘遍 $m$ 个因子得到 $e^{2\pi iS}e^{-\pi im\tau-2\pi imz}$，其中 $S=\sum_j(a_j-z_0)$。若某点重复，相应因子也重复，公式仍成立，且零点阶按重复次数累计。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+标准三阶空间的除子平衡条件为 $a+b+c\equiv3z_0\pmod\Lambda$，故
+
+$$
+c\equiv3z_0-a-b\equiv z_0-a-b\pmod\Lambda,
+$$
+
+最后一步使用 $2z_0=1+\tau\in\Lambda$。这不仅必要，而且充分：按此格类选择代表 $c$ 后，除子重构定理给出一个非零函数，其完整零点列表包含所需三项。若 $a$ 为指定二重零点，代入 $b=a$ 得 $c\equiv z_0-2a$；若它也与 $a$ 模格相同，则重构函数在 $a$ 有三重而非仅二重零点。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+令节点为 $a,b$，评价映射 $\mathcal E(f)=(f(a),f'(a),f(b))$，重数分别为 $2,1$，总数 $r=3<4=m$。取
+
+$$
+Q_3(z)=\theta(z-a+z_0)^2\theta(z-b+z_0),\qquad S_3=2a+b-3z_0.
+$$
+
+核中的函数恰被 $Q_3$ 整除，商为 $\mathcal V_1(\mu_1,\mu_2 e^{-2\pi iS_3})$ 的函数；反向乘回 $Q_3$ 也确实同时消去三项 jet。该商空间维数为一，原空间维数为四，故评价秩为三，等于目标空间维数。因此对任意三个复数都有至少一个插值解 $f_*$，且全体解为 $f_*+\ker\mathcal E$，维数恰剩一。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+平衡成立时，取完整简单零点列表为 $a_1,\ldots,a_m$ 的非零 $F_0$，其导数 $F_0'(a_j)$ 不为零。对任意同空间 $f$，$f/F_0$ 的两个准周期因子相消，故它是椭圆函数。局部 Taylor 展开给 $F_0(z)=F_0'(a_j)(z-a_j)+O((z-a_j)^2)$、$f(z)=f(a_j)+O(z-a_j)$，于是每处留数为 $f(a_j)/F_0'(a_j)$。以无边界极点的基本域积分时，由双周期性对边两两相消，留数定理给
+
+$$
+\sum_j\frac{f(a_j)}{F_0'(a_j)}=0.
+$$
+
+这是非平凡的线性条件，故其解空间在 $\mathbb C^m$ 中维数为 $m-1$。另一方面评价核恰由 $F_0$ 张成，秩为 $m-1$。像包含于该超平面且与之同维，必相等。所以条件也是充分条件，全部插值解相差 $cF_0$。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+标准二阶空间的临界条件是两个零点之和属于 $\Lambda$。对 $0,\tau/2$，二者模格不同，且 $\tau/2\notin\Lambda$：若 $\tau/2=n+k\tau$，取虚部得 $k=1/2$，不是整数。因此核维数零，评价映射为二维复线性同构，任意二值都唯一可插值。对 $a,-a$ 模格互异时，两点和为零，恰为平衡。核维数一、评价秩一，任意两值并不一定相容；相容当且仅当 $v_1/F_0'(a)+v_2/F_0'(-a)=0$，并且一旦相容便有一维解族。
+
+若要求在一个代表 $a$ 处同时指定函数值和一阶导数，应当按一个节点、重数二处理，而不是把同一个函数值重复计作两个独立条件。此时零点除子平衡条件为 $2a-2z_0\in\Lambda$，等价于 $2a\in\Lambda$。若成立则 jet 映射秩一，存在一条线性相容条件；对相容数据解族一维。若不成立则秩二，任意这两个 jet 值唯一决定函数。特别是原来 $a,-a$ 模格相同的情况自动满足 $2a\in\Lambda$，所以替换为重数二的合流条件后仍处于平衡情形。
+
+</div>
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+每个基函数满足 $f_j(z+1)=\mu_1f_j(z)$ 及 $f_j(z+\tau)=\mu_2e^{-\pi im\tau-2\pi imz}f_j(z)$。两个平移中所有坐标都乘相同非零因子，射影坐标不变，继而任意格平移也不变。对 $m\ge2$，在任意 $a$ 处指定一个函数值的评价映射，次数 $r=1<m$，第155章证明其秩一且满射。特别有 $F\in\mathcal V_m$ 满足 $F(a)=1$，若所有基函数在 $a$ 消失，其任何线性组合也消失，矛盾。因此无公共零点，可以在每个点附近选择一个非零基函数作分母得到全纯比值，射影映射在全环面全纯定义。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+若 $m\ge3$，两点 $a,b$ 模格不同，总 jet 数二小于 $m$，评价映射 $(F(a),F(b))$ 满秩二。于是存在函数取值 $0,1$。如果 $\Phi_m(a)=\Phi_m(b)$，两个非零评价坐标向量比例相同，则任意线性组合在 $a$ 为零必在 $b$ 为零，矛盾，故映射单射。对同一点 $a$，jet 评价 $(F(a),F'(a))$ 也满秩二，可选择 $h_0,h_1$ 使其 jet 分别为 $(1,0),(0,1)$。局部射影图中 $h_1/h_0$ 在 $a$ 导数为一，因而微分非零。复环面紧、射影空间 Hausdorff，连续单射到其像必为同胚（闭集的紧像为闭）。非零微分给局部全纯逆坐标，且拓扑同胚保证该局部像不被其他远处片段混入。因此为全纯嵌入。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+二阶空间维数二，在固定 $a$ 的一点评价秩一，所以其核由非零函数 $F_a$ 张成。按第155章除子平衡，$F_a$ 的两个零点（计重）必满足和为 $S_2=2z_0+(L_2-\tau L_1)/(2\pi i)$ 模格，故另一零点为 $S_2-a$。目标 $\mathbb P^1$ 上指定点 $\Phi_2(a)$ 的一维线性方程 $c_0w_0+c_1w_1=0$ 拉回的函数 $c_0f_0+c_1f_1$ 恰属于该一维核，于是其零点恰为这一纤维。故纤维为 $a,S_2-a$，若重合则计重二。若射影映射恒定，某非零线性形式在其全部像恒零，便给基函数全局线性关系，矛盾。因此全纯非恒定，紧像闭且开，覆盖连通的 Riemann 球。每个目标纤维都由一个非零二阶函数的全部零点得到，总重数必为二，由此证明双覆盖结构。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+令 $s_2$ 为 $S_2$ 的代表，$2a-s_2$ 必是格矢 $p+q\tau$，$p,q\in\mathbb Z$。故全部格类可表示为 $a=(s_2+j+k\tau)/2$，$j,k\in\{0,1\}$。若两代表模格相同，则 $(j-j')/2, (k-k')/2$ 都是整数（因 $1,\tau$ 实线性独立），故差均零，恰四点。对任意 $a$，取在 $a$ 非零的 $G$，并令 $F_a$ 为消失核的非零元素；$F_a/G$ 是目标局部坐标的拉回，在 $a$ 的零阶等于 $F_a$ 的零阶。若 $a\ne S_2-a$ 模格，$F_a$ 有两个互异零点，各简单，映射未分歧；若固定点，余下零点与已知点重合，$F_a$ 有二重零，故局部次数恰二，即简单分歧。若两个不同固定点的像相同，纤维同时在两个点各计重二，总重数至少四，违背上一题。故四个分歧值彼此不同。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+任意射影超平面由 $c_0w_0+\cdots+c_{m-1}w_{m-1}=0$ 定义，系数不全为零。其拉回是 $F=\sum_j c_j f_j$ 的零点；基函数独立，所以 $F$ 非恒零，并由第154章每格胞计重零点数为 $m$。在每个原像附近取一个不消失的基坐标 $G$，则超平面方程的局部拉回为 $F/G$，而分母不消失，消失阶正等于 $F$ 的零点阶。故交点重数总和为 $m$。若两不同点都具有二阶接触（各消失阶至少二），已经占用至少四的总重数，所以需要 $m\ge4$，三阶不可能。这是必要条件；给定特定两点的接触条件是否可实现还需 jet 插值的秩条件。
+
+</div>
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+令 $s_3$ 是 $S_3$ 的任意复代表。条件 $3a-S_3=0$ 模格等价于 $3a-s_3=p+q\tau$ 对某整数 $p,q$，模格取代表后给
+
+$$
+a=\frac{s_3+j+k\tau}{3}\pmod\Lambda,\qquad j,k\in\{0,1,2\}.
+$$
+
+若两解代表模格相同，由 $1,\tau$ 实线性独立，$(j-j')/3,(k-k')/3$ 都是整数，但各整数差绝对值至多二，故只能相等。由整数取模三也知没有遗漏，恰九个解。对任意该 $a$，给定除子 $(a,a,a)$ 恰满足零点和条件 $3a=S_3$，第155章的除子平衡充要性给出非零 $F_0\in\mathcal V_3$，唯一到常数倍，其每格胞全部三个零点重数均集中在 $a$。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+$\wp(z-a)$、$\wp'(z-a)$ 分别在 $a+\Lambda$ 有二阶和三阶极点，无其他格类的极点。$F_0$ 在这些点有三重零，故 $Z=F_0,X=F_0\wp,Y=F_0\wp'$ 均整；$\wp,\wp'$ 严格双周期，故它们仍有 $F_0$ 的准周期乘子。若线性组合恒零，除以 $F_0$ 后比较 $\wp',\wp,1$ 在 $a$ 的三个不同最高极点阶，逐级推出系数为零。空间维数三，所以构成基。由 $\wp'^2=4\wp^3-g_2\wp-g_3$，乘以 $F_0^3$ 得
+
+$$
+Y^2Z=4X^3-g_2XZ^2-g_3Z^3,
+$$
+
+在非零 $F_0$ 处直接成立，且整函数恒等式延续至零点。在 $w=z-a$ 接近零时 $F_0=cw^3+O(w^4)$、$\wp=w^{-2}+O(w^2)$、$\wp'=-2w^{-3}+O(w)$，故 $Z\to0,X\to0,Y\to-2c\ne0$，坐标为 $[0:1:0]$。将 $Z=0$ 代入三次方程也必有 $X=0$，故确为唯一无穷远点。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+$\wp$ 为偶椭圆函数，$\wp'$ 为奇椭圆函数。在三个模格非零半周期 $\omega$ 处 $\omega\equiv-\omega$，故 $\wp'(\omega)=\wp'(-\omega)=-\wp'(\omega)$，其值为零。导数 $\wp'$ 的唯一极点格类为零、极点阶三，通过基本域边界的对数导数积分相消知零极点总重数相等。因此这三个零点全为简单零，且无其他零。由微分方程，$e_\omega=\wp(\omega)$ 是三次多项式 $P(x)$ 的根。若两个半周期对应同一值 $e$，$\wp-e$ 在二者都至少二重零，总重数至少四；其唯一极点却只有二阶，矛盾。因此三值互异，$P$ 无重根。仿射方程 $y^2-P(x)=0$ 的梯度为 $(-P'(x),2y)$，若两项零且位于曲线上，则 $y=0,P(x)=P'(x)=0$，与无重根矛盾。无穷远点 $[0:1:0]$ 处齐次多项式 $Y^2Z-4X^3+g_2XZ^2+g_3Z^3$ 的 $Z$ 偏导为一，故非奇异。全曲线平滑得证。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+非恒定椭圆函数 $\wp:E\to\mathbb P^1$ 是全纯映射，在极点附近用倒数为目标坐标，因此像开；由 $E$ 紧、$\mathbb P^1$ Hausdorff，像闭，故由连通性满射。取任意仿射点 $(x_*,y_*)$ 满足 $y_*^2=P(x_*)$，可找 $w\not\equiv0$ 使 $\wp(w)=x_*$。微分方程保证 $\wp'(w)^2=y_*^2$，所以 $\wp'(w)$ 等于 $y_*$ 或 $-y_*$；如果不是所需符号，取 $-w$，因 $\wp$ 偶、$\wp'$ 奇，第一坐标不变，第二坐标翻转。$y_*=0$ 时无符号问题。故 $z=a+w$ 在三阶嵌入中的仿射值正是所给点。无穷远点由 $z=a$ 覆盖。第156章已证明嵌入单射且浸入，所以这一满射识别了复环面与该光滑三次曲线。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+射影直线 $\ell_X X+\ell_Y Y+\ell_Z Z=0$ 拉回非零三阶 theta 函数，因基独立性它不可能恒零。零点重数就是局部直线函数的消失阶（除以某个局部非零射影坐标不改变阶数），所以三个计重交点 $z_1,z_2,z_3$ 满足
+
+$$
+z_1+z_2+z_3=S_3=3a\pmod\Lambda.
+$$
+
+设 $w_i=z_i-a$，得到 $w_1+w_2+w_3=0$ 模格。反向，若三个计重点满足此条件，第155章除子平衡定理给出实现这些零点的非零三阶函数，唯一到倍数；把它在 $(X,Y,Z)$ 基下展开，即给一条直线，且没有额外交点因为零点总重数为三。两个不同点的连线第三交点因此满足 $w_3=-(w_1+w_2)$；$\wp$ 的偶奇性使纵坐标翻转对应取负元，所以翻转第三点得到和。若两个点重合，改取该光滑点的切线，其局部消失阶至少二，再由同一关系得到第三点 $-2w_1$，翻转便得到倍点。竖直线 $X-xZ=0$ 包含无穷远点（原点）及仿射点 $(x,y),(x,-y)$；当 $y=0$ 后两交点重合并计重二，所以纵坐标翻转始终对应逆元，包括二阶挠点自身为逆元的情况。
+
+</div>
+
+
+## 第一百五十八章
+
+[返回本章](158_elliptic_pole_filtration_section_ring_normal_generation.md)
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+令 $f$ 为只有一个可能一阶极点的椭圆函数，选避开极点的基本格胞，里面恰含该点的一个代表。$f(z)dz$ 在两组对边的积分分别因方向相反和周期性相消，所以
+
+$$
+0=\frac1{2\pi i}\int_{\partial\Pi}f(z)dz=\operatorname{Res}_a f.
+$$
+
+如果是实际一阶极点，Laurent 展开 $f=c_{-1}(z-a)^{-1}+O(1)$ 中 $c_{-1}\ne0$，与上式矛盾。因此该点可去；此时整个环面上全纯，紧性与最大模原理给常数。没有任何极点时同理，故 $\mathcal L(0)=\mathcal L(a)=\mathbb C$，两者均为一维。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+在 $a$ 处 $x=(z-a)^{-2}+O((z-a)^2)$、$y=-2(z-a)^{-3}+O(z-a)$。于是 $x^j$ 的极点阶为 $2j$、首项系数一，$x^j y$ 的极点阶为 $2j+3$、首项系数 $-2$。两类奇偶互异，每个允许的阶 $2,\ldots,n$ 只出现一次。若某线性组合为零，比较其中最大极点阶的非零系数，因没有第二个同阶元素可相消而得矛盾；去掉所有非常数后常数系数也必须零，故独立。
+
+若 $f$ 实际极点阶为 $d\ge2$，取上述阶为 $d$ 的基元素 $b_d$，用 $f$ 的 Laurent 首项系数除以 $b_d$ 的首项系数得到 $c$，从 $f$ 中减去 $cb_d$ 使极点阶下降。有限次后剩余阶至多一，第1题说明余项为常数，这给出张成性。
+
+$n=7$ 时按阶数顺序列出
+
+$$
+1,\ x,\ y,\ x^2,\ xy,\ x^3,\ x^2y
+$$
+
+其阶数分别为 $0,2,3,4,5,6,7$，因此七维。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+令 $\mathcal A=\bigcup_{n\ge0}\mathcal L(na)$，因任意两元素的极点只在 $a$ 且阶数在乘法下至多相加，$\mathcal A$ 是环。代入 $x,y$ 给从二元多项式环到 $\mathcal A$ 的同态。上一题的张成性表明每个元素都可写为 $A(x)+yB(x)$，所以同态满射；Weierstrass 微分方程表明 $p=y^2-4x^3+g_2x+g_3$ 被映到零。
+
+将任意多项式 $F$ 视为以 $y$ 为变量、$\mathbb C[x]$ 为系数的多项式。因为 $p$ 关于 $y$ 首一，可用长除法唯一写成 $F=pG+A(x)+yB(x)$。若 $F$ 代入椭圆函数后恒零，则余式代入也为零。各 $x^j$ 与 $x^jy$ 极点阶不同，比较最大阶再递推得到 $A=B=0$。于是核恰为主理想 $(p)$。同态基本定理给所述同构，并说明标准余式是唯一的。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+用选定 $F_0$ 识别一次与 $k$ 次 theta 空间为 $F_0\mathcal L(ma)$、$F_0^k\mathcal L(kma)$，其乘法除去共同因子 $F_0^{k+1}$ 后正是椭圆函数相乘。目标空间允许极点阶 $(k+1)m$。阶 $0$ 与 $2,\ldots,km$ 可以用 $1\cdot1$、$1\cdot b_d$ 获得。若 $km<d\le(k+1)m$，则 $d\ge4$。对整数 $p,q$ 取
+
+$$
+p=\max(2,d-km),\qquad q=d-p.
+$$
+
+有 $p\le m$（因为 $m\ge3$ 且 $d\le(k+1)m$）、$q\le km$；若 $p=2$，则 $q=d-2\ge2$，若 $p>2$，则 $q=km\ge3$。所以 $b_p b_q$ 是所需乘积且阶 $d$。所选乘积按极点阶互异，独立数恰为 $(k+1)m$，等于目标维数，故满射。
+
+令命题 $P(k)$ 为 $\mathcal L(kma)t^k$ 是一次分量中 $k$ 个元素乘积的线性张成。$P(1)$ 显然；若 $P(k)$ 成立，上述满射把每个 $k+1$ 次元素展开为一次元素乘 $k$ 次元素的有限和，再应用归纳假设，得到 $P(k+1)$。因此所有正次数由一次分量生成，零次由单位元生成。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+$m=1$ 时 $\mathcal L(a)=\mathbb C$，乘两次仍只为常数，但 $\mathcal L(2a)$ 有非常数 $x$，故失败。$m=2$ 时一次空间由 $1,x$ 张成，两次乘积由 $1,x,x^2$ 张成，极点阶分别 $0,2,4$；目标 $\mathcal L(4a)$ 的第四个基元素 $y$ 有三阶极点，与前三者独立。因此二次乘法不能满射。
+
+$m=3$ 时一次基为 $1,x,y$，六个可选二次乘积为
+
+$$
+1\cdot1,\quad1\cdot x,\quad1\cdot y,\quad x\cdot x,\quad x\cdot y,\quad y\cdot y.
+$$
+
+它们的极点阶依次为 $0,2,3,4,5,6$，其中最后一个 $y^2$ 首项系数为四，确有六阶极点，虽可用 Weierstrass 方程表示为 $x$ 的三次多项式。它们独立且目标六维，所以张成。
+
+</div>
+
+## 第一百五十九章
+
+[返回本章](159_degree_four_elliptic_curve_two_quadrics.md)
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+$F_0$ 恰有四重零，$x,y,x^2$ 的极点阶分别是二、三、四，故 $F_0$、$F_0x$、$F_0y$、$F_0x^2$ 全部整。由于 $x,y$ 严格双周期，乘上它们不改变 $F_0$ 的准周期乘子。四函数除以 $F_0$ 后极点阶分别 $0,2,3,4$，按阶独立；空间维数为四，因此它们构成一组基。
+
+写 $F_0=cw^4+O(w^5)$，代入 $x=w^{-2}+O(w^2)$、$y=-2w^{-3}+O(w)$，得到
+
+$$
+(Z,X,Y,W)=(cw^4+O(w^5),cw^2+O(w^3),-2cw+O(w^2),c+O(w)).
+$$
+
+$c\ne0$，故极限 $[0:0:0:1]$。当 $Z\ne0$ 时有 $X=Zx,Y=Zy,W=Zx^2$，于是 $X^2=ZW$ 且
+
+$$
+Y^2=Z^2(4x^3-g_2x-g_3)=4XW-g_2XZ-g_3Z^2.
+$$
+
+两式为整函数恒等式，由连续性也在 $a$ 处成立，因而得到所需二次方程。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+在 $Z=1$ 图上，第一方程 $X^2-W=0$ 决定 $W=X^2$；第二方程化为 $Y^2=P(X)$，$P=4X^3-g_2X-g_3$。由第157章的满射论证，每个有限 $(X,Y)$ 都是某个环面点的 $(\wp,\wp')$，故共同零点来自嵌入。若 $Z=0$，两个式子依次迫使 $X=0,Y=0$，故射影点只能是 $[0:0:0:1]$，已由 $a$ 覆盖。
+
+仿射图上第一方程对 $W$ 的偏导为 $-1$，可消元。将 $W=X^2$ 代入的第二方程梯度为 $(-P'(X),2Y)$；若为零，结合第二方程将给 $P'(X)=P(X)=0$，但三次多项式无重根。因此消元后一个方程的微分不为零，原两个微分在三维坐标空间中独立。
+
+无穷远点取 $W=1$，第一方程 $X^2-Z=0$ 对 $Z$ 的偏导为 $-1$。消元后 $Y^2-4X+g_2X^3+g_3X^4=0$ 在原点对 $X$ 的偏导为 $-4$。同理原两个微分秩二。由隐函数定理，共同零点处处是一维复子流形。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+令 $I=(Q_1,Q_2)$。将每个含 $Y^j,j\ge2$ 的单项式拆出 $Y^2$，以 $4XW-g_2XZ-g_3Z^2$ 替换，$Y$ 次数下降二并不引入新 $Y$。有限次后各项 $Y$ 次数至多一。随后把各项的 $X^2$ 替换为 $ZW$，$X$ 次数下降二，且不增加 $Y$ 次数。每次替换与原式之差属于 $I$，并保持次数。故 $k$ 次齐次多项式模 $I$ 是
+
+$$
+Z^{k-\epsilon-\eta-j}X^\epsilon Y^\eta W^j
+$$
+
+的线性组合，其中 $\epsilon,\eta=0,1$ 且 $0\le j\le k-\epsilon-\eta$。
+
+代入 theta 坐标并除以 $F_0^k$ 后，规范单项式成为 $x^{\epsilon+2j}y^\eta$，阶为 $2\epsilon+3\eta+4j$。四种 $(\epsilon,\eta)$ 模四分别为 $0,2,3,1$，同组不同 $j$ 相差四，所以不存在两个允许单项式极点阶相同。含常数的像也独立。若原齐次多项式沿曲线为零，其模 $I$ 化简的像同样恒零，独立性说明余式系数全零，即原多项式在 $I$ 中。反之 $I$ 内的齐次式在曲线上消失，因为两生成元都消失。这证明核恰为 $I$ 且规范单项式表示唯一。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+次数 $k=0$ 仅常数有一个基元素。$k\ge1$ 时，按 $(\epsilon,\eta)$ 为 $(0,0),(1,0),(0,1),(1,1)$ 四种，允许的 $j$ 数分别为 $k+1,k,k,k-1$。故 $H(k)=4k$。利用形式幂级数 $\sum_{k\ge1}kq^k=q/(1-q)^2$ 得
+
+$$
+\sum_{k\ge0}H(k)q^k=1+\frac{4q}{(1-q)^2}
+=\frac{(1+q)^2}{(1-q)^2}
+=\frac{(1-q^2)^2}{(1-q)^4}.
+$$
+
+$k=2$ 时按极点阶排序的一组规范单项式为
+
+$$
+Z^2,\ ZX,\ ZY,\ ZW,\ XY,\ XW,\ YW,\ W^2.
+$$
+
+其阶分别为 $0,2,3,4,5,6,7,8$。例如 $XY/F_0^2=xy$ 为五阶极点，$W^2/F_0^2=x^4$ 为八阶。被消去的 $X^2,Y^2$ 均由上述两个独立二次关系表示。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+若超平面方程为 $\ell_Z Z+\ell_X X+\ell_Y Y+\ell_W W=0$，且系数不全为零，由基独立性，其拉回的四阶 theta 函数不恒为零。第154章给计重零点正好四个，而第155章给零点之和为 $S_4=4a$ 模格。嵌入性保证这些消失阶正是超平面限制在曲线局部参数上的消失阶，即交重数。
+
+反之给定计重四点满足和为 $4a$，第155章除子重构给非零截面恰在它们消失，且这样的截面只有一个标量倍数自由。用四个基函数展开它即得到对应唯一超平面。这个论证允许有重复点，重复次数即相应接触重数。
+
+特别 $Z=0$ 拉回 $F_0$，而在 $a$ 处可用非零坐标 $W$ 作为射影分母。第1题展开给 $Z/W=w^4(1+O(w))$，其消失阶为四。故该超平面在唯一无穷远点的交重数正好四，没有其他交点。
+
+</div>
+
+
+## 第一百六十章
+
+[返回本章](160_complex_torus_holomorphic_maps_isogenies_cm.md)
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+令 $F=f\circ\pi$，它局部可写成 $F(z)=[\widetilde F(z)]_{\Lambda'}$，其中 $\widetilde F$ 为全纯复值函数。局部提升在连通重叠上的差取离散的格值又连续，故为常数。因此所有局部导数拼为整个复平面的全纯函数 $h$。因为 $F(z+\lambda)=F(z)$，比较相应局部提升可知 $h(z+\lambda)=h(z)$ 对每个 $\lambda\in\Lambda$。双周期使 $h$ 在基本格胞上的上界也是全平面上界；Liouville 定理给 $h=c$。
+
+取复代表 $d$ 使 $[d]_{\Lambda'}=F(0)$。映射 $F(z)-[cz+d]_{\Lambda'}$ 的局部提升导数为零，因此在连通复平面上常值；在零处值零，故恒为零。于是 $f([z]_\Lambda)=[cz+d]_{\Lambda'}$。若 $z$ 换成 $z+\lambda$，必须保持格类不变，这等价 $c\lambda\in\Lambda'$ 对所有 $\lambda\in\Lambda$，即 $c\Lambda\subset\Lambda'$。反之此包含使公式与代表选择无关，因此确实定义全纯映射。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+对非恒定映射，$c\ne0$。在商的局部坐标中导数等于 $c$，因此每处局部双全纯、没有分歧。给目标任意代表 $w$，取 $z=(w-d)/c$，便得原像，所以满射。去掉平移得保原点同态 $\varphi_c$。其核元素满足 $cz\in\Lambda'$，乘 $c$ 是从 $c^{-1}\Lambda'/\Lambda$ 到 $\Lambda'/c\Lambda$ 的群同构。
+
+以整数矩阵 $M$ 的列记录源格基乘 $c$ 后在目标格基的坐标，满秩保证 $M$ 非奇异。子格指数为 $|\det M|$（例如由子格基本胞包含的目标格基本胞数与平行四边形面积比得到）。因为复乘法在实平面上缩放面积 $|c|^2$，所以
+
+$$
+|\ker\varphi_c|=|\det M|
+=\frac{|c|^2\,\operatorname{area}(\mathbb C/\Lambda)}
+{\operatorname{area}(\mathbb C/\Lambda')}.
+$$
+
+每个非空纤维是核的一个陪集，且每点局部重数一，故此数为映射次数。平移为双全纯同构，原带平移映射具有相同次数。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+对于整数 $m>0$，源目标格相同且 $m\Lambda\subset\Lambda$，第2题给次数 $m^2$。若 $\Lambda=\mathbb Z\omega_1+\mathbb Z\omega_2$，$[z]$ 属于核等价于 $mz=r\omega_1+s\omega_2$，所以所有核由 $[(r\omega_1+s\omega_2)/m]$ 表示。两个整数对给同一格类当且仅当两分量模 $m$ 相同。故 $E[m]\cong(\mathbb Z/m\mathbb Z)^2$，有恰 $m^2$ 个点。
+
+对目标 $[w]$，已知一个原像 $[w/m]$，其他原像与它的差属于核，故纤维为 $[w/m]+E[m]$。$m<0$ 时乘负号只是双全纯反射，次数同为 $m^2$；$m=0$ 为常映射。组合 $[m]\circ[n]=[mn]$，非零时次数 $(mn)^2=m^2n^2$，与两阶段纤维计数相乘一致。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+对 $m\ne0$，$x(mz)$ 和 $y(mz)$ 关于 $\Lambda$ 双周期。第59章函数域定理将 $x(mz)$ 表示为 $x,y$ 的有理式。利用 $y^2=P(x)=4x^3-g_2x-g_3$，先把每个多项式化为 $A(x)+yB(x)$，再把分母乘以它的奇偶反射 $C(x)-yD(x)$，得到分母仅含 $x$ 的有理式（非零分母的奇偶反射仍作为函数非零）。故整个式可写为 $A_1(x)+yB_1(x)$，其中 $A_1,B_1$ 有理。$x(mz)$ 关于 $z$ 偶，把 $z$ 换成 $-z$ 并相减给 $2yB_1(x)=0$，所以 $B_1$ 恒零（$x$ 非恒定、$y$ 不恒零），得 $x(mz)=R_m(x(z))$。
+
+左端每个 $m$ 挠点有二阶极点，共 $m^2$ 个，极点总阶 $2m^2$。而复合 $R_m\circ x$ 次数为 $2\deg R_m$，因此 $\deg R_m=m^2$。微分原恒等式得 $m y(mz)=R_m'(x(z))y(z)$，即所需式。
+
+第59章加法公式以两个参数趋同，分式 $\frac{y(z)-y(w)}{x(z)-x(w)}$ 在普通点限为 $y'/x'=\wp''/\wp'$。对 $y^2=P(x)$ 微分（先避开 $y=0$），得 $\wp''=P'(x)/2=6x^2-g_2/2$，随后延拓。故
+
+$$
+\wp(2z)=-2x+\tfrac14(\wp''/\wp')^2
+=-2x+\frac{(6x^2-g_2/2)^2}{4P(x)}.
+$$
+
+作为亚纯式成立，且次数四与 $m=2$ 的一般公式吻合。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+设 $\Lambda=\mathbb Z+\tau\mathbb Z$。若 $c\Lambda\subset\Lambda$，则 $c=a+b\tau$、$c\tau=e+f\tau$ 具有整数 $a,b,e,f$。相消得
+
+$$
+b\tau^2+(a-f)\tau-e=0.
+$$
+
+若 $b=0$，因为 $\tau$ 非实，必有 $a=f,e=0$，故 $c=a$ 是整数。若 $c$ 不是整数，则 $b\ne0$，$\tau$ 满足非零整系数二次方程，且非实排除一次有理方程，故为虚二次数。反之若 $A\tau^2+B\tau+C=0$、整数 $A\ne0$，取 $c=A\tau$，则 $c\cdot1=A\tau\in\Lambda$、$c\tau=-C-B\tau\in\Lambda$，所以它是非整数自同源。
+
+方格 $\tau=i$ 时每个 $c=a+bi$ 都使 $ci=-b+ai$ 入格，因此整个自同源环为 $\mathbb Z[i]$，非零元素的次数由面积比等于 $|c|^2=a^2+b^2$。六角格 $\tau=e^{2\pi i/3}$ 时 $\tau^2=-1-\tau$，故 $c\tau=-b+(a-b)\tau$，所有 $c=a+b\tau$ 都合格，环为 $\mathbb Z[\tau]$，次数为 $a^2+ab(\tau+\overline\tau)+b^2=a^2-ab+b^2$。两者皆不包括常映射零作为正次数同源。
+
+</div>
+
+## 第一百六十一章
+
+[返回本章](161_sigma_division_functions_torsion_recurrence.md)
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+准周期式 $\sigma(z+\omega)=-e^{\eta(z+\omega/2)}\sigma(z)$ 逐次迭代，$k>0$ 时指数和为 $\eta\sum_{j=0}^{k-1}(z+(j+1/2)\omega)=\eta(kz+k^2\omega/2)$，负号为 $(-1)^k$。由同一公式反向求解可推广到负 $k$。在 $\Psi_n$ 中将 $z$ 平移 $\omega$，分子用 $n$ 次位移公式，指数 $\eta(n^2z+n^2\omega/2)$；分母用一次位移再取 $n^2$ 次幂，指数相同。符号比 $(-1)^{n-n^2}=1$，所以 $\Psi_n$ 对两个格基元均周期。
+
+分子在 $nz\in\Lambda$ 时有简单零点，分母在 $z\in\Lambda$ 时零阶为 $n^2$。故非零 $n$ 挠点是简单零点，原点模格是阶 $n^2-1$ 的唯一极点（$n\ge2$）；由 $\sigma(z)=z+O(z^3)$ 可得首项 $n z^{1-n^2}$。挠点群共 $n^2$ 点，去掉零点后恰 $n^2-1$ 个零，与极点总阶一致。$\sigma$ 奇性给 $\Psi_n(-z)=(-1)^{1-n^2}\Psi_n(z)$，从而奇 $n$ 对应偶函数，偶 $n$ 对应奇函数。$n=1$ 时函数恒一，无零极点。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+第158章对仅允许在零处有极点的函数给多项式基 $1,x^j,x^j y$。由于前两类均偶、末类奇，$\Psi_n$ 为偶时只能由 $x$ 多项式 $A_n$ 组成，为奇时只能由 $y$ 乘多项式 $B_n$ 组成。对奇数 $n\ge3$，极点阶 $n^2-1$，每个 $x$ 次数贡献阶二，最高项只可能来自次数 $(n^2-1)/2$；$x\sim z^{-2}$，故首项系数为 $n$。偶数 $n\ge2$ 时极点阶来自一个 $y$ 的三阶和若干个 $x$ 的二阶，次数为 $(n^2-4)/2$，而 $y\sim-2z^{-3}$，故系数为 $-n/2$。
+
+若 $n$ 奇数，非零 $n$ 挠点不能为非零二挠点（同时 $2z=nz=0$ 则因 $\gcd(2,n)=1$ 得 $z=0$），故全部可配成互异对 $z,-z$。$\wp(z)=\wp(-z)$，该映射次数二，且在非半周期处导数非零，所以每对给一个不同简单 $x$ 根，数量 $(n^2-1)/2$。若 $n$ 偶数，三个非零二挠点都在零集合中，恰为 $y$ 的三个简单零点；对 $\Psi_n/y$ 它们均可去且非零（两个简单零的比值有非零极限）。其余 $n^2-4$ 个非零挠点配对，给 $(n^2-4)/2$ 个不同简单 $B_n$ 根。与前面的次数完全一致。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+取固定 $v$ 为普通点，考虑
+
+$$
+R(u)=-\sigma(u+v)\sigma(u-v)/(\sigma(u)^2\sigma(v)^2).
+$$
+
+在 $u$ 平移一个基周期时，分子两个负号相消，指数和为 $\eta(2u+\omega)$，分母 $\sigma(u)^2$ 亦获得相同乘子，因此 $R$ 椭圆。由于 $\sigma$ 奇，
+
+$$
+\sigma(-u+v)\sigma(-u-v)=\sigma(u-v)\sigma(u+v)
+$$
+
+而分母平方为偶，故 $R$ 为偶函数。除原点模格外无极点；在原点，$\sigma(u+v)\sigma(u-v)\to-\sigma(v)^2$，$\sigma(u)\sim u$，故二阶主部首项为 $u^{-2}$。由偶性无一阶项，和 $\wp(u)-\wp(v)$ 的全部主部相同。差成为双周期整函数，即常数；在 $u=v$ 分母非零而分子含 $\sigma(0)$，两侧均零，故常数零。由普通参数的解析延拓，恒等式也适用于半周期等合法特殊位置，且按亚纯意义理解。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+第3题取 $u=nz,v=z$，定义给 $\sigma((n+1)z)=\Psi_{n+1}(z)\sigma(z)^{(n+1)^2}$，其余项同样。因为 $(n+1)^2+(n-1)^2-2n^2-2=0$，额外的 $\sigma(z)$ 因子全消，得
+
+$$
+\wp(nz)=x-\frac{\Psi_{n+1}\Psi_{n-1}}{\Psi_n^2}.
+$$
+
+在所有非零 $n$ 挠点，$\Psi_n$ 简单零，而相邻 $\Psi_{n\pm1}$ 不为零（否则相减得该点为零格类），故右式准确给二阶极点，不被抵消。
+
+当 $n=2$，$\Psi_2=-y$（第2题首项和次数）、$\Psi_1=1$，代入坐标公式得 $\Psi_3=(x-\wp(2z))y^2$。用上一章的倍点公式，
+
+$$
+\begin{aligned}
+\Psi_3
+&=3x y^2-(6x^2-g_2/2)^2/4\\
+&=12x^4-3g_2x^2-3g_3x-
+\left(9x^4-\tfrac32g_2x^2+g_2^2/16\right)\\
+&=3x^4-\tfrac32g_2x^2-3g_3x-g_2^2/16 .
+\end{aligned}
+$$
+
+这是恰四次、首系数三的多项式，符合第2题给出的次数与首项，且零集对应八个非零三挠点的四对相反点。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+在第3题取 $u=mz,v=nz$，由平方幂恒等式得到
+
+$$
+\wp(mz)-\wp(nz)=-\Psi_{m+n}\Psi_{m-n}/(\Psi_m^2\Psi_n^2).
+$$
+
+另一方面用第4题两次乘法式相减，右侧也可写
+$-\Psi_{m+1}\Psi_{m-1}/\Psi_m^2+\Psi_{n+1}\Psi_{n-1}/\Psi_n^2$。清除分母得
+
+$$
+\Psi_{m+n}\Psi_{m-n}
+=\Psi_{m+1}\Psi_{m-1}\Psi_n^2-\Psi_{n+1}\Psi_{n-1}\Psi_m^2.
+$$
+
+取 $m=k+1,n=k$，因 $\Psi_1=1$ 得 $\Psi_{2k+1}=\Psi_{k+2}\Psi_k^3-\Psi_{k-1}\Psi_{k+1}^3$；取 $m=k+1,n=k-1$ 得 $\Psi_{2k}\Psi_2=\Psi_{k+2}\Psi_k\Psi_{k-1}^2-\Psi_k\Psi_{k-2}\Psi_{k+1}^2$。所有系数及符号均来自相同 sigma 规范。
+
+对乘积下标，直接代入
+
+$$
+\Psi_m(nz)\Psi_n(z)^{m^2}
+=\frac{\sigma(mnz)}{\sigma(nz)^{m^2}}
+\frac{\sigma(nz)^{m^2}}{\sigma(z)^{m^2n^2}}
+=\Psi_{mn}(z).
+$$
+
+故 $\Psi_4=\Psi_2(2z)\Psi_2(z)^4=-\wp'(2z)y^4=-y^5 R_2'(x)/2$。这里 $R_2$ 已知，能在代数函数域中直接求导及化简。$\Psi_4$ 已知后，从下标五开始，每个奇数用 $k\ge2$ 的奇递推（所用最大下标 $k+2<2k+1$），每个偶数 $\ge6$ 用 $k\ge3$ 的偶递推（$k+2<2k$），除以不恒零的 $\Psi_2$ 得函数域表达。按下标归纳就能从种子 $\Psi_0,\ldots,\Psi_4$ 求得所有 $\Psi_n$。分母有零不影响函数域等式及其亚纯延拓。
+
+</div>
+
+
+## 第一百六十二章
+
+[返回本章](162_elliptic_quotient_lattice_velu_invariant_sums.md)
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+$\Lambda_K=\{z:[z]_\Lambda\in K\}$ 是群同态 $\mathbb C\to E$ 下子群 $K$ 的原像，所以是加法子群，且含 $\Lambda$。每个 $K$ 元素的原像为一条 $\Lambda$ 陪集；因 $K$ 有限，任意紧集只与有限个 $\Lambda_K$ 点相交，因此 $\Lambda_K$ 离散。它含原格的两独立向量，故是满秩格。映射 $\Lambda_K\to K$ 满射且核为 $\Lambda$，于是 $\Lambda_K/\Lambda\cong K$，指数为 $N=|K|$。
+
+自然同源 $\varphi([z]_\Lambda)=[z]_{\Lambda_K}$ 在线性提升上为恒等，定义良好且无分歧、满射。其核为 $\Lambda_K/\Lambda$，所以每条纤维具有 $N$ 个点，度数为 $N$。若 $\psi:E\to E'$ 保原点且在 $K$ 上为零，由复环面映射分类，存在复数 $c$ 使 $\psi([z])=[cz]_{\Lambda'}$。对于任意 $\lambda_K\in\Lambda_K$，因其类属于 $K$，有 $c\lambda_K\in\Lambda'$。于是 $\bar\psi([z]_{\Lambda_K})=[cz]_{\Lambda'}$ 定义良好，显然 $\bar\psi\circ\varphi=\psi$。如果另一同态有这一因子分解，则它们在 $\varphi$ 的每个像点相等；由满射性，二者相同。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+设
+
+$$
+W(z)=\sum_{h\in K}x(z+h)-\sum_{h\ne0}x(h).
+$$
+
+这里 $x=\wp_\Lambda$，每个 $h$ 是其类的任意代表。替换代表时都会增减 $\Lambda$ 向量，所以函数值不变。对 $\lambda_K\in\Lambda_K$，将 $z$ 平移 $\lambda_K$ 后，第一组和中的陪集全体被重排，故 $W$ 是 $\Lambda_K$ 周期函数。每个 $z_0\in\Lambda_K$ 恰对应一个 $h$ 使 $z_0+h\in\Lambda$，故 $W$ 在那里至多且恰有二阶极点，主部为 $(z-z_0)^{-2}$；其他平移项全纯。没有其他极点。
+
+$\wp_{\Lambda_K}$ 具有完全相同的极点主部，故差为双周期整函数，因有界而常值。注意
+
+$$
+W(z)=x(z)+\sum_{h\ne0}(x(z+h)-x(h))=z^{-2}+O(z),
+$$
+
+因此零处 Laurent 常数项为零，和 $\wp_{\Lambda_K}$ 的常数项一致；差常数必须为零。由此得 $\wp_{\Lambda_K}(z)=W(z)$。若不减去 $\sum_{h\ne0}x(h)$，常数项一般就不为零，得到的是商格的 $\wp$ 加常数而非 $\wp$ 本身。有限和可逐项微分，得到
+
+$$
+\wp'_{\Lambda_K}(z)=\sum_{h\in K}y(z+h).
+$$
+
+全部等式在极点处均按亚纯意义理解。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+令 $x=z^{-2}+c_2z^2+c_4z^4+\cdots$，由 Weierstrass 函数的偶性和规范化没有常数及奇次项。则
+
+$$
+(x')^2=4z^{-6}-8c_2z^{-2}-16c_4+O(z^2),
+$$
+
+而
+
+$$
+4x^3-g_2x-g_3=4z^{-6}+(12c_2-g_2)z^{-2}
++12c_4-g_3+O(z^2).
+$$
+
+比较得 $20c_2=g_2,28c_4=g_3$。商格有同样规范，把求和式每个非零核点项在 $z=0$ Taylor 展开，其二次、四次系数分别为 $x''(h)/2$ 与 $x^{(4)}(h)/24$。于是
+
+$$
+G_2=g_2+10\sum_{h\ne0}x''(h),\qquad
+G_3=g_3+\frac76\sum_{h\ne0}x^{(4)}(h).
+$$
+
+由 $y=x'$、$y^2=4x^3-g_2x-g_3$，在 $y\ne0$ 处微分约去 $y$ 给 $x''=6x^2-g_2/2$，再用亚纯恒等式传到其余点。接着 $x'''=12xx'=12xy$，进一步
+
+$$
+x^{(4)}=12(y^2+x x'')
+=12(10x^3-\tfrac32 g_2x-g_3)
+=120x^3-18g_2x-12g_3.
+$$
+
+代入前面两个和，得到
+
+$$
+G_2=g_2+\sum_{h\ne0}(60x(h)^2-5g_2),\qquad
+G_3=g_3+\sum_{h\ne0}(140x(h)^3-21g_2x(h)-14g_3).
+$$
+
+源和目标均用 $y=\wp'$ 的三次方程规范，故无需额外缩放。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+第2题给 $X=\wp_{\Lambda_K}$ 由平移函数有限和组成，且在源格下周期、关于 $z$ 偶。椭圆函数域为 $\mathbb C(x,y)$、$y^2=4x^3-g_2x-g_3$，任意元素将分母有理化后写成 $A(x)+yB(x)$。因为 $x$ 偶、$y$ 奇，比较 $z$ 与 $-z$ 得偶函数的 $B=0$，所以存在有理函数 $R$ 满足 $X=R(x)$。若需要实际求系数，可用每个平移项的加法公式再配对核点 $h,-h$。
+
+对恒等式关于 $z$ 微分，得 $Y=R'(x)y$。利用目标微分方程 $Y^2=4X^3-G_2X-G_3$，代入即
+
+$$
+R'(x)^2(4x^3-g_2x-g_3)=4R(x)^3-G_2R(x)-G_3.
+$$
+
+因为 $x:E\to\mathbb P^1$ 满射，原亚纯等式导致球面有理恒等式。最后 $X=\wp_{\Lambda_K}\circ\varphi$ 作为从 $E$ 到球面的复合次数为 $2N$；同一函数为 $R\circ x$，其次数为 $2\deg R$。因两式相同，$\deg R=N$。这里比较的是约分后的有理映射真实度数，包含无穷远的局部重数。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+二阶核的非零点为 $h=-h$ 模格，故 $y(h)=0$。记 $e=x(h)$，$D=3e^2-g_2/4$。三次多项式根 $e$ 简单，故其导数 $12e^2-g_2=4D$ 非零。由加法公式，
+
+$$
+R(x)=x+x(z+h)-e=-2e+\frac{4x^3-g_2x-g_3}{4(x-e)^2}.
+$$
+
+利用 $4e^3-g_2e-g_3=0$，分子分解为 $4(x-e)[x^2+ex+e^2-g_2/4]$，所以 $R=x+D/(x-e)$，导数 $R'=1-D/(x-e)^2$。第3题求和只有一个非零点，故 $G_2=60e^2-4g_2,G_3=140e^3-21g_2e-13g_3=88e^3-8g_2e$。
+
+令 $t=x-e$，则原方程为 $y^2=4t(t^2+3et+D)$，令 $u=R-e=t+D/t$，目标三次右侧变成 $4u^3+12eu^2-16Du-48eD$。除以 4 后展开为
+
+$$
+t^3+3et^2-Dt-6eD-D^2/t+3eD^2/t^2+D^3/t^3 .
+$$
+
+而 $Y^2/4=t(t^2+3et+D)(1-D/t^2)^2$ 展开为完全相同的式子。这直接核对了有理映射确实满足目标方程。
+
+方格取 $h=(1+i)/2$；其类乘 $i$ 后为自身，因为 $ih-h=-1$。又格乘 $i$ 为自身且 $\wp(iz)=i^{-2}\wp(z)=-\wp(z)$，故 $e=-e=0$。六次格点和在乘 $i$ 变号得 $g_3=0$。目标 $(1+i)\Lambda/2$ 含 $\Lambda,h$ 且面积为原格一半，正是扩张格。缩放公式 $g_2(\ell\Lambda)=\ell^{-4}g_2(\Lambda)$ 给 $G_2=-4g_2$，$G_3$ 仍为零，与直接二阶商公式一致。
+
+</div>
+
+## 第一百六十三章
+
+[返回本章](163_dual_isogeny_lattes_branch_periodic_points.md)
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+设 $\varphi_c([z]_\Lambda)=[cz]_{\Lambda'}$，$N=[\Lambda':c\Lambda]$。商群阶为 $N$，故对每个 $\lambda'\in\Lambda'$，$N\lambda'$ 属于 $c\Lambda$。于是 $(N/c)\Lambda'\subset\Lambda$，定义 $\widehat\varphi_c([w]_{\Lambda'})=[(N/c)w]_\Lambda$。它是同源，且提升的复合顺序分别为 $(N/c)c=N$ 和 $c(N/c)=N$，故
+
+$$
+\widehat\varphi_c\varphi_c=[N]_E,\qquad
+\varphi_c\widehat\varphi_c=[N]_{E'}.
+$$
+
+若另一保原点映射具有第一式，因 $\varphi_c$ 满射，必是同一映射。复合次数相乘，且 $[N]$ 次数 $N^2$，故 $\deg\widehat\varphi_c=N$。
+
+若 $v\in E[N]$，则 $\widehat\varphi_c(\varphi_c(v))=[N]v=0$。反过来对 $w\in\ker\widehat\varphi_c$，取满射原像 $v$，则 $[N]v=\widehat\varphi_c(w)=0$。所以 $\ker\widehat\varphi_c$ 是 $E[N]$ 在 $\varphi_c$ 下的像。限制映射的核为 $\ker\varphi_c$，因为其阶为 $N$ 故全在 $E[N]$ 中。由群同构定理
+
+$$
+\ker\widehat\varphi_c\cong E[N]/\ker\varphi_c.
+$$
+
+右侧阶为 $N^2/N=N$，与度数一致。$N=1$ 时两复合均为恒等，所以对偶为原同源的逆。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+对 $c\Lambda\subset\Lambda$，$\wp(cz)$ 关于 $z$ 双周期且偶，由函数域偶部结论存在有理函数 $R_c$ 满足 $R_c\pi=\pi\varphi_c$，其中 $\pi(z)=\wp_\Lambda(z)$ 是度数二的双覆盖。比较次数，$2\deg R_c=2\deg\varphi_c=2N$，得 $\deg R_c=N$。归纳复合，
+
+$$
+R_c^{\circ k}\pi=\pi\varphi_{c^k}=R_{c^k}\pi,
+$$
+
+而 $\pi$ 满射，故 $R_c^{\circ k}=R_{c^k}$，次数 $N^k$。同样对两个非零自同源乘子 $c,d$，$R_cR_d\pi=\pi\varphi_{cd}$，故有相应复合规律。
+
+对任一点 $z$，全纯映射的复合局部度数相乘，因为局部非零首项分别为 $u^m,v^n$ 的倍数时，复合首项次数为 $mn$。同源局部度数为一，因此半共轭恒等式给
+
+$$
+e_{R_c}(\pi z)e_\pi(z)=e_\pi(cz).
+$$
+
+其中 $e_\pi(z)=2$ 当且仅当 $z\in E[2]$，其余为一。若 $z\in E[2]$，必有 $cz\in E[2]$（因为 $2cz=c(2z)=0$），所以此处两侧都含二的因子，不会造成 $R_c$ 的临界点。这说明球面分歧需同时检查覆盖的源和目标局部度数。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+由第2题局部度数比值，只可能在 $z\notin E[2]$ 而 $cz\in E[2]$ 时出现 $e_{R_c}(\pi z)=2$，其他情况局部度数为一。因 $\varphi_c$ 是度数 $N$ 的无分歧覆盖，四个二挠点各有 $N$ 个原像，所以 $\varphi_c^{-1}(E[2])$ 中有 $4N$ 个不同点。四个二挠点自身都在其中，且要全部排除，留下 $4N-4$ 个点。这些点组成取负不变的集合，且均不固定于取负；每两个正负点的 $\pi$ 像相同，不同符号轨道有不同的像。因此临界点总数为 $(4N-4)/2=2N-2$，均有局部度数二，分歧贡献各为一。
+
+每个临界点的像是 $\pi(cz)$，其中 $cz\in E[2]$，故临界值全在 $\mathcal B=\pi(E[2])$。又 $R_c(\pi(E[2]))=\pi(c E[2])\subset\pi(E[2])$，所以所有临界点的正次迭代（从第一次迭代开始）都在这四点中。这证明后临界集有限，但不必每四点都能从实际临界点达到。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+$R_c^{\circ k}(\pi z)=\pi z$ 等价于 $c^kz=z$ 或 $c^kz=-z$，因为 $\pi$ 的纤维就是正负轨道。设 $A_+=\ker(c^k-1)$、$A_-=\ker(c^k+1)$，在环面上理解核，$c^k\pm1\ne0$ 因 $|c|>1$，故各核大小为 $|c^k\mp1|^2$。交集 $I$ 恰是 $z\in E[2]$ 且 $c^kz=z$，因为两式相减给 $2z=0$。并集在取负下的固定点也恰为 $I$。于是球面轨道数为
+
+$$
+\frac{|A_+\cup A_-|+|I|}{2}
+=\frac{|c^k-1|^2+|c^k+1|^2}{2}=|c|^{2k}+1=N^k+1.
+$$
+
+它计的是所有最小周期整除 $k$ 的点。若 $p_d$ 计最小周期 $d$，则 $N^k+1=\sum_{d\mid k}p_d$，利用 $\sum_{e\mid m}\mu(e)=1$ 当 $m=1$、否则为零，交换有限和即得 $p_k=\sum_{d\mid k}\mu(k/d)(N^d+1)$。
+
+对 $z\notin E[2]$ 的固定点，使用局部未分歧的 $\wp$ 坐标求导，得到乘子 $c^k\wp'(c^kz)/\wp'(z)=\pm c^k$，其模大于一。若 $z\in E[2]$，则 $c^kz=z$ 模格；在球面合适局部坐标中，用环面变量 $u$ 展开，$\pi(z+u)$ 的首个变化项为 $Au^2$，而 $\pi(c^kz+c^ku)$ 的首项为 $Ac^{2k}u^2$，所以乘子为 $c^{2k}$，仍排斥。这同时说明固定点的乘子都不为一。
+
+最后 $(c^k-1)^{-1}\Lambda$ 的基本胞直径等于原格胞直径除以 $|c^k-1|$，随 $k$ 增大趋零。对任意平面代表，选此格中的一个近邻格点，距离至多其格胞直径，得到一列趋近原代表的 $(c^k-1)$ 挠点。它们在球面像均为某次迭代的固定点；连续满射 $\pi$ 将逼近传给任一球面点，故周期点稠密。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+设 $\mathcal A$ 为格基本胞面积，$\lambda_E=dA/\mathcal A$。$\varphi_c$ 是无分歧度数 $N=|c|^2$ 的覆盖，在覆盖的每张局部逆支上变量换元给面积因子 $1/N$。令目标上的可积函数为 $f$，用有限个局部覆盖开集分割目标积分（可取可测不重叠分割），源的原像每片共有 $N$ 张逆支，贡献相加恰为 $N(1/N)$ 倍目标面积，所以 $\int_E f\circ\varphi_c\,d\lambda_E=\int_E f\,d\lambda_E$。对 $\mu=\pi_*\lambda_E$，有
+
+$$
+\int_{\mathbb P^1}F\circ R_c\,d\mu
+=\int_E F\circ\pi\circ\varphi_c\,d\lambda_E
+=\int_E F\circ\pi\,d\lambda_E=\int F\,d\mu.
+$$
+
+在仿射球面坐标 $x$ 处避开分歧值，$\pi$ 有两张局部反函数，面积 Jacobian 各为 $|\wp'(z)|^{-2}$。两张逆支是 $z,-z$，因 $\wp'$ 奇绝对值相同。而由三次微分方程 $|\wp'(z)|^2=|4x^3-g_2x-g_3|$，故
+
+$$
+d\mu(x)=\frac{2}{\mathcal A|4x^3-g_2x-g_3|}\,dA_{\mathbb C}(x).
+$$
+
+非奇异三次意味着每个根 $e$ 均简单，分母绝对值与 $|x-e|$ 在根附近同阶。因此密度乘极坐标面积 $r\,dr\,d\theta$ 后有有限局部积分。大 $|x|$ 时密度为 $O(|x|^{-3})$，外部面积积分由 $\int_R^\infty r^{-2}dr$ 控制。分歧值（包括无穷远）的 $\pi$ 原像有限，故无原子。归一化面积的推前是概率，证明该密度积分恰为一，并提供来源明确的不变概率测度。
+
+</div>
+
+
+## 第一百六十四章
+
+[返回本章](164_lattes_preimage_periodic_equidistribution_lattice.md)
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+令 $\mathcal P$ 为包含零的半开 $\Lambda$ 基本格胞。对非零乘子 $a$、$a\Lambda\subset\Lambda$，$a^{-1}\Lambda$ 包含 $\Lambda$ 且指数 $N_a=|a|^2$。其格胞为 $a^{-1}\mathcal P$、面积 $\mathcal A/N_a$、直径 $D/|a|$。平面上所有该胞按 $a^{-1}\Lambda$ 平移形成铺盖，任两胞内部不相交。模 $\Lambda$ 后，属于同一陪集的格胞相互识别，故取每个核类 $h\in a^{-1}\Lambda/\Lambda$ 一份 $h+a^{-1}\mathcal P$，其内点在 $E$ 上形成分割（边界可忽略，因为面积为零）。加入共同平移 $z_0$ 后分割仍成立。
+
+每胞规范化面积为 $1/N_a$。其任意点 $z$ 与相应网点 $z_0+h$ 的商距离不超过 $D/|a|$（采用同一平面提升即可）。所以
+
+$$
+\left|\int_{\text{胞}} f(z)d\lambda_E(z)-\frac{f(z_0+h)}{N_a}\right|
+\le\frac1{N_a}\omega_f(D/|a|).
+$$
+
+对 $N_a$ 个胞求和得
+
+$$
+\left|\frac1{N_a}\sum_h f(z_0+h)-\int f\,d\lambda_E\right|
+\le\omega_f(D/|a|).
+$$
+
+该上界与平移 $z_0$ 无关。若 $f$ 的 Lipschitz 常数为 $L_f$，则 $\omega_f(\delta)\le L_f\delta$，误差至多 $L_fD/|a|$。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+取 $\pi z=y$。若 $z\notin E[2]$，球面点 $y$ 的两个不同环面提升是 $z$、$-z$。对任一 $R^{\circ k}(x)=y$，选 $w$ 使 $\pi w=x$，由半共轭 $\pi(c^kw)=y$，故 $c^kw=z$ 或 $-z$。$w$ 不能是二挠点，因二挠点的同源像仍是二挠点。于是 $\{w,-w\}$ 中恰一个满足 $c^kw=z$；而局部度数比 $e_{R^{\circ k}}(x)=e_\pi(c^kw)/e_\pi(w)=1$。所以每个球面逆像右端恰数一次。
+
+若 $z\in E[2]$，则 $z=-z$ 模格，目标点仅有一个提升。每个球面逆像的所有 $\pi$ 提升均满足 $c^kw=z$。若 $w\notin E[2]$，一对 $w,-w$ 均在右端出现，且局部度数比为 $2/1=2$；若 $w\in E[2]$，只出现一次，局部度数比 $2/2=1$。因此不仅普通逆像，分歧逆像也按正确的局部重数计算。综上，
+
+$$
+\sum_{R^{\circ k}(x)=y}e_{R^{\circ k}}(x)f(x)
+=\sum_{c^kw=z}f(\pi w).
+$$
+
+右端有 $N^k$ 项（同源无分歧），故除以 $N^k$ 给规范化计重逆像测度的表示。若替换目标提升为 $-z$，通过 $w\mapsto-w$ 双射对应所有同源原像，因 $\pi$ 偶性每项值不变，说明右端确独立于提升。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+由半共轭及 $\pi$ 的正负轨道纤维，$R^{\circ k}(\pi z)=\pi z$ 当且仅当 $z$ 属于 $A_+=\ker(c^k-1)$ 或 $A_-=\ker(c^k+1)$。两集合的交集为 $I=\{z\in E[2]:c^kz=z\}$。此外取负作用的固定点在并集中恰为 $I$：若 $z=-z$，两条件相同，故属于一个即同时属于另一个；反过来同时属于两集合必有 $2z=0$。
+
+设 $\tilde f=f\circ\pi$，它关于取负为偶。在并集内非固定的符号轨道 $\{z,-z\}$ 恰位于一个核集合内，因偶性两项值相同；若轨道仅一个点 $z\in I$，它同时在两个核集合中出现，仍有两份相同值。因此在两个核上分别求和再除以二，恰好每个球面固定点贡献一次，即
+
+$$
+\sum_{R^{\circ k}(x)=x}f(x)=
+\tfrac12\left(\sum_{z\in A_+}\tilde f(z)+\sum_{z\in A_-}\tilde f(z)\right).
+$$
+
+取 $f=1$，由两核大小 $|c^k-1|^2,|c^k+1|^2$，得到固定点不同点数 $(|c^k-1|^2+|c^k+1|^2)/2=N^k+1$，与上一章相符。一般测试函数的平均则是两个核格网平均的凸组合，权分别为两核大小占其总和的比例。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+第2题说明对任意目标 $y$、任意选定的 $\pi$ 提升 $z$，计重逆像平均等于 $\tilde f=f\circ\pi$ 在 $\varphi_{c^k}^{-1}(z)$ 上的平均。此逆像集合为一个原像 $z_0$ 加核 $K_{c^k}$；第1题对乘子 $c^k$ 给
+
+$$
+\left|\int f\,d\mu_{k,y}-\int f\,d\mu\right|\le\omega_{\tilde f}(D/|c|^k).
+$$
+
+界独立于 $y$，故一致趋于零。周期点方面，由第3题得到两核网格平均的凸组合，分别应用第1题，其误差至多两者最大，即 $\omega_{\tilde f}(D/(|c|^k-1))$，因为 $|c^k\pm1|\ge |c|^k-1$。两种情形若 $f$ 球面 Lipschitz，$\pi$ 为紧光滑映射、球面度量下微分范数一致有界，故 $\tilde f$ 的 Lipschitz 常数至多 $C_\pi\operatorname{Lip}(f)$，给出相应显式速率。
+
+若一个固定点的最小周期不是 $k$，必为 $k$ 的真因子并至多 $k/2$。所以非原始周期点数至多 $\sum_{j=1}^{\lfloor k/2\rfloor}(N^j+1)=O(N^{k/2})$，而全部固定点数为 $N^k+1$。令 $\delta_k$ 是补集比例，则 $\delta_k=O(N^{-k/2})$，故原始周期点集最终非空。不全为原始周期时等权总测度分解为 $\nu_k=(1-\delta_k)\nu_k^{\rm prim}+\delta_k\nu_k^{\rm lower}$，于是
+
+$$
+\left|\int f\,d\nu_k^{\rm prim}-\int f\,d\nu_k\right|\le 2\|f\|_\infty\delta_k.
+$$
+
+若补集为空，差为零。合并原网格误差及此项，证明原始周期测度趋同一个极限，附加误差 $O(\|f\|_\infty N^{-k/2})$。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+正方格 $\Lambda=\mathbb Z+i\mathbb Z$ 的基本格胞闭包直径可取 $D=\sqrt2$，乘子 $c=1+i$ 保持格包含且 $|c|=\sqrt2$，所以 $N=2$，$R$ 的次数二，第 $k$ 次迭代次数 $2^k$。第4题给逆像统一网格误差 $\omega_{\tilde f}(\sqrt2\,2^{-k/2})$，周期固定点误差至多 $\omega_{\tilde f}(\sqrt2/(2^{k/2}-1))$；对 Lipschitz 测试 $f$，二者均为 $O(2^{-k/2})$，且逆像估计与目标点无关。不同固定点数为 $2^k+1$，去掉低周期点的比例为 $O(2^{-k/2})$，故原始周期的 Lipschitz 测试也有相同的误差数量级。
+
+测度 $\mu=\pi_*\lambda_E$，其中 $\lambda_E$ 是归一面积。任意非空球面开集 $U$ 的原像 $\pi^{-1}(U)$ 非空（因 $\pi$ 满射）且开（因 $\pi$ 连续），环面上非空开集包含一个局部二维开球，有正欧氏面积。因此 $\mu(U)>0$，即全支撑。对于任意单点 $x$，$\pi^{-1}(x)$ 至多含两个点，均为环面零面积，所以 $\mu(\{x\})=0$，即无原子。在这个例子中等分布的极限并非有限周期轨道的原子概率，而是这种全支撑的连续面积推前。
+
+</div>
+
+## 第一百六十五章
+
+[返回本章](165_lattes_transfer_mixing_balanced_measure.md)
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+环面同源 $\varphi_c$ 是 $N$ 张无分歧覆盖，所以每个足够小目标邻域上有 $N$ 个连续（全纯）逆支，$\mathcal L_E f$ 在局部是 $N$ 个连续函数的平均，因而连续。它保持常数一、保持非负性且 $\|\mathcal L_E f\|_\infty\le\|f\|_\infty$。上一章已逐类检查普通目标和分歧目标的原像计数，得
+
+$$
+(\mathcal L f)(\pi z)=\frac1N\sum_{c w=z}f(\pi w)
+=\mathcal L_E(f\circ\pi)(z).
+$$
+
+右侧连续并关于 $z$ 取负为偶，因为 $cw=z$ 的原像集取负就对应于 $-z$，且 $f\circ\pi$ 偶。由于 $\pi$ 将紧环面按正负轨道取商得到 Hausdorff 球面，连续偶函数可唯一下降为连续球面函数，故 $\mathcal L f$ 即使在分歧目标处仍连续。归一计重和的总权重为一，给球面算子的正性、常数保持及统一范数收缩。
+
+对 $k$ 次迭代，环面每个 $c^kw=z$ 的原像确定唯一路径，因此 $\mathcal L_E^k f(z)=N^{-k}\sum_{c^kw=z}f(w)$。重复提升关系，或按球面局部度数复合乘法计算，得到 $\mathcal L^k f(y)=N^{-k}\sum_{R^{\circ k}(x)=y}e_{R^{\circ k}}(x)f(x)$。可见规范化转移迭代是高阶计重逆像的平均，不是仅对不同逆像无权求和。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+目标环面的任意小覆盖邻域有 $N$ 个局部逆支，对每个逆支面积 Jacobian 为 $1/N$，因为原同源的实二维面积因子为 $|c|^2=N$。取目标空间的有限可测分割，每个块落于一个覆盖邻域；在该块的每张原像片换元，再求和，
+
+$$
+\int_E f(w)g(\varphi_c w)\,d\lambda_E(w)
+=\int_E g(z)\frac1N\sum_{cw=z}f(w)\,d\lambda_E(z).
+$$
+
+右端为 $\int_E(\mathcal L_E f)g$。取 $g=1$ 得反向平均保持积分，取 $f=1$ 得正向同源保持积分。对球面的两个测试 $f,g$，应用于它们与 $\pi$ 的复合，利用半共轭及 $\mu=\pi_*\lambda_E$，得到
+
+$$
+\int f(x)g(Rx)\,d\mu(x)
+=\int(\mathcal L f)(y)g(y)\,d\mu(y).
+$$
+
+于是 $\int\mathcal L f\,d\mu=\int f\,d\mu$，且 $\int g\circ R\,d\mu=\int g\,d\mu$。又逆像计重平均的权重非负且和为一，Jensen 给 $|\mathcal L f|^2\le \mathcal L(|f|^2)$，所以积分后 $\|\mathcal L f\|_2^2\le\|f\|_2^2$。由连续函数在 $L^2(\mu)$ 中稠密，$\mathcal L$ 延拓为收缩算子；$U g=g\circ R$ 由不变性是等距算子。对于 Hilbert 内积，将双线性关系中 $g$ 换为 $\bar g$，得到 $\langle f,Ug\rangle=\langle\mathcal L f,g\rangle$，再由两算子有界与稠密性传递到所有 $L^2$，故 $\mathcal L=U^*$。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+对 $\xi\in\Lambda^*$，有 $\chi_\xi(w)=e^{2\pi i\operatorname{Re}(\bar\xi w)}$。因此
+
+$$
+\chi_\xi(cz)=e^{2\pi i\operatorname{Re}(\bar\xi c z)}
+=e^{2\pi i\operatorname{Re}(\overline{\bar c\xi}z)}
+=\chi_{\bar c\xi}(z).
+$$
+
+因 $c\Lambda\subset\Lambda$，$\bar c\xi$ 确属于对偶格。对转移平均，取 $w_0$ 满足 $cw_0=z$，所有原像为 $w_0+h$、$h\in K_c=c^{-1}\Lambda/\Lambda$，故
+
+$$
+\mathcal L_E\chi_\xi(z)=\chi_\xi(w_0)\frac1N\sum_{h\in K_c}\chi_\xi(h).
+$$
+
+如果字符在核上非平凡，存在 $h_0$ 使 $\chi_\xi(h_0)\ne1$，通过加 $h_0$ 重排和得到原和等于 $\chi_\xi(h_0)$ 乘原和，故和为零。平凡情况等价于 $\operatorname{Re}(\bar\xi c^{-1}\lambda)\in\mathbb Z$ 对所有 $\lambda\in\Lambda$ 成立，即 $\xi/\bar c\in\Lambda^*$。此时归一核和为一，且 $\chi_\xi(w_0)=\chi_{\xi/\bar c}(cw_0)=\chi_{\xi/\bar c}(z)$。故
+
+$$
+\mathcal L_E\chi_\xi=\chi_{\xi/\bar c}\quad(\xi\in\bar c\Lambda^*),\qquad
+\mathcal L_E\chi_\xi=0\quad(\xi\notin\bar c\Lambda^*).
+$$
+
+对固定非零 $\xi$，$|\xi/\bar c^{\,k}|=|\xi|/|c|^k$ 趋零。对偶格离散，故最终该向量比任何非零对偶格向量短，不能再属于对偶格；因此在某个有限步骤模式已被消去。零频字符恒为一，保持不变。有限三角多项式中的非零项只有有限个，取其中最大的消去步数，反向迭代以后仅剩零频，即原多项式均值。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+由第2题对偶关系迭代，
+
+$$
+\int f(x)g(R^{\circ k}x)d\mu-\int f\,d\mu\int g\,d\mu
+=\int(\mathcal L^k f-\int f\,d\mu)g\,d\mu.
+$$
+
+对连续 $f$，第164章给 $\|\mathcal L^k f-\int f\,d\mu\|_\infty\le\omega_{f\circ\pi}(D/|c|^k)$，故相关绝对值不超过 $\|g\|_{L^1(\mu)}\,\omega_{f\circ\pi}(D/|c|^k)$。若 $f$ 球面 Lipschitz，$\tilde f=f\circ\pi$ 的 Lipschitz 常数至多 $C_\pi\operatorname{Lip}(f)$，所以衰减率为 $C_\pi D\operatorname{Lip}(f)\|g\|_1|c|^{-k}$。这在固定连续 $f$ 时可推广到 $L^1$ 的 $g$，由密度及 $R$ 的测度不变性控制误差即可。
+
+对 $L^2$ 的两个测试，用连续函数分别近似，Cauchy–Schwarz 及 Koopman 等距确保相关差的近似误差对 $k$ 一致可控，同时均值也按 $L^2$ 收敛，故让近似误差趋零便得任意 $L^2$ 测试的混合性。若集合 $A$ 模零地在 $R^{-1}$ 下不变，则 $1_A\circ R^k=1_A$ 在 $L^2$ 成立，由混合取 $f=g=1_A$ 得 $\mu(A)=\mu(A)^2$，故遍历。
+
+然而对任一非零均值零 $g\in L^2$，可取 $f_k=g\circ R^{\circ k}$。它仍均值零且 $\|f_k\|_2=\|g\|_2$。直接逆像平均给 $\mathcal L^k f_k=g$（在连续测试中显然，随后由密度推广）。所以均值零子空间的算子范数至少一；由收缩性也不超过一，恰等于一。固定函数的混合与衰减和整体空间的统一指数衰减不同。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+平衡定义是 $\int\mathcal L f\,d\nu=\int f\,d\nu$ 对每个连续函数成立。第2题证明 $\mu$ 平衡。若 $\nu$ 也平衡，对 $\mathcal L^{k-1}f$ 等逐次应用条件，得 $\int f\,d\nu=\int\mathcal L^k f\,d\nu$。由第1题和第164章的逆像估计，$\mathcal L^k f$ 在整个球面上一致趋于 $\int f\,d\mu$，因此右侧积分趋于 $\int f\,d\mu$。所以 $\int f\,d\nu=\int f\,d\mu$ 对所有连续测试成立，紧空间概率测度的唯一确定性给 $\nu=\mu$。
+
+若一概率平衡，利用 $\mathcal L(f\circ R)(y)=N^{-1}\sum_{R(x)=y}e_R(x)f(y)=f(y)$，由平衡性得
+
+$$
+\int f\circ R\,d\nu=\int\mathcal L(f\circ R)\,d\nu=\int f\,d\nu,
+$$
+
+因此正向不变。反向失败：无平移 Lattès 映射 $R(\infty)=\infty$，所以 $\delta_\infty$ 显然正向不变。由第163章 $\infty=\pi(0)$ 为二挠点的像，$R$ 在其处局部度数为一。因为 $N>1$，至少有另一个逆像，且逆像集有限。选择连续 $f$ 使 $f(\infty)=1$，在所有其他 $\infty$ 逆像取零，则 $(\mathcal L f)(\infty)=1/N$。然而 $\int f\,d\delta_\infty=1$，不满足平衡性。因此正向不变概率并非唯一，真正唯一的是带标准计重逆像平均的平衡概率。
+
+</div>
+
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+平坦环面距离取格移位差的最小长度；存在最小值，由格点在有界集合中有限。取负是等距变换，所以把两个提升中的任意一个换成负代表，会将公式中的两个候选距离交换或保持，商距离不变。非负性、对称性显然，距离零意味着某个候选环面距离为零，即两点相差符号，在球面代表同一点。对于球面三点，先固定第一点的提升，再给第二点选符号使第一对环面距离等于商距离；随后给第三点选符号使与已选第二点的环面距离等于相应商距离。由环面三角不等式，
+
+$$
+d_Q(x,z)\le d_E(\widetilde x,\widetilde z)
+\le d_E(\widetilde x,\widetilde y)+d_E(\widetilde y,\widetilde z)
+=d_Q(x,y)+d_Q(y,z).
+$$
+
+环面到商度量空间的映射是连续满射且源紧、目标度量 Hausdorff，故为拓扑商映射。通常球面的 $\wp$ 连续映射在符号轨道上恒定，因而诱导从商度量空间到通常球面的连续双射；其源紧、目标 Hausdorff，故逆亦连续，两个拓扑相同。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+若 $z_0\in E[2]$，局部坐标 $z=z_0+\zeta$ 的取负等价于 $\zeta\mapsto-\zeta$（因 $2z_0$ 在格内）。取半径足够小的局部圆盘，使对于其中任意 $\zeta,\eta$，两种提升差均短于格注入半径。则
+
+$$
+d_Q(\pi(z_0+\zeta),\pi(z_0+\eta))
+=\min\{|\zeta-\eta|,|\zeta+\eta|\}.
+$$
+
+径向距离不变，而角度模 $\pi$ 识别，故为锥角 $\pi$ 的平坦商。四个二挠点对应三个半周期值和无穷远。普通非分歧局部商不发生符号切换，此处 $\pi$ 局部全纯可逆，普通球面距离与商距离双 Lipschitz。分歧点的局部球面坐标可写成 $h(\zeta^2)$，其中 $h$ 全纯且 $h'(0)\ne0$。缩小区域，局部解析逆给 $|\zeta^2-\eta^2|\le C d_{\rm sph}$，又
+
+$$
+|\zeta^2-\eta^2|=|\zeta-\eta||\zeta+\eta|\ge d_Q^2 .
+$$
+
+故 $d_Q\le C'\sqrt{d_{\rm sph}}$。有限邻域覆盖加紧性给共同近点阈值及统一局部常数，较远点由有限商直径控制，故全局成立。另一方向，$\pi$ 在整个紧环面的球面微分有界，将最短平坦线段映射可得 $d_{\rm sph}\le C d_E$；选实现商距离的符号代表即得 $d_{\rm sph}\le C d_Q$。取 $\eta=0$、$\zeta\to0$ 时 $d_Q=|\zeta|$ 而球面距离与 $|\zeta|^2$ 同阶，任何高于 $1/2$ 的上界指数都会失败。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+在正则有限坐标设 $w=\wp(z)$、$P(w)=4(w-e_1)(w-e_2)(w-e_3)$。由 $\wp'(z)^2=P(w)$ 且局部商度量是平坦提升距离，长度元为
+
+$$
+ds_Q=|dz|=\frac{|dw|}{\sqrt{|P(w)|}}.
+$$
+
+对正则源像点，微分 $\wp(cz)=R_c(\wp(z))$ 得 $c\wp'(cz)=R_c'(w)\wp'(z)$，取模平方得到
+$|R_c'(w)|^2|P(w)|=|c|^2|P(R_c(w))|$。所以输出局部长度元等于输入长度元乘 $|c|$，也可直接由乘法在平面把线段长度乘 $|c|$ 得出。对任意球面两点，选择实现商距离的复平面提升差 $\zeta-\eta$（允许换符号及调整格代表），则其两乘法像有候选提升差 $c(\zeta-\eta)$。由于 $c\Lambda\subset\Lambda$，这些提升确实对应正确的像，而商距离只会取更短长度，故 $d_Q(R_c(x),R_c(y))\le |c|d_Q(x,y)$。相反的全局正距离下界不成立，因为两个不同原像可以被映为同一点。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+在不含分歧值的有限小坐标区域，各点恰有两个原像，二者的 $\wp'$ 值互为相反数，平方模都等于 $|P(w)|$。环面归一面积为 Euclidean 面积除 $A_\Lambda$，每张局部逆支换元给平面密度 $1/(A_\Lambda|P(w)|)$。两者求和得 $d\mu/dA=2/(A_\Lambda|P(w)|)$。分歧点的原像有限，归一面积为零，无原子。普通球面面积 $dA_{\rm sph}=4dA/(1+|w|^2)^2$，故
+
+$$
+\frac{d\mu}{dA_{\rm sph}}=\frac{(1+|w|^2)^2}{2A_\Lambda|P(w)|}.
+$$
+
+有限分歧值 $e_i$ 是简单根，密度与 $|w-e_i|^{-1}$ 同阶；无穷远则由 $P(w)\sim4w^3$ 得密度与 $|w|$ 同阶，也即倒数坐标的逆一次奇性。其他紧正则区域平滑有界。球面局部面积与通常二维面积可比，因此 $p$ 次幂在四点附近积分等价于 $\int_0^\delta r^{1-p}dr$，恰在 $p<2$ 时有限；$p=\infty$ 也不成立。最后用第3题
+$|R_c'|^2|P(w)|=N|P(R_c(w))|$ 得
+
+$$
+\frac{(d\mu/dA)(R_c(w))|R_c'(w)|^2}{(d\mu/dA)(w)}
+=\frac{|R_c'(w)|^2|P(w)|}{|P(R_c(w))|}=N
+$$
+
+在非分歧有限区域成立。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+若 $x=\pi(z)$，按 $d_Q$ 定义，$\pi^{-1}(B_Q(x,r))=B_E(z,r)\cup B_E(-z,r)$。格最短非零向量长度为 $\ell_\Lambda$，当 $0<r<\ell_\Lambda/2$ 时，任一平面半径 $r$ 球在环面上不发生自重叠（任意两点差长度小于 $\ell_\Lambda$），故环面球面积恰为 $\pi r^2$。两球并集面积至少等于一个球、至多二者之和。除以 $A_\Lambda$ 即
+
+$$
+\pi r^2/A_\Lambda\le\mu(B_Q(x,r))
+\le2\pi r^2/A_\Lambda .
+$$
+
+若 $z=-z$，两个球完全相同，取下系数；若两提升不同，取 $r<d_E(z,-z)/2$ 使其不交，则取上系数。在普通球面度量下，对正则点局部两个度量双 Lipschitz，体积仍与半径平方同阶；对分歧点，球面半径约为提升半径平方，故同一测度的普通球面小球质量与其球面半径一次方同阶。也可从第4题的密度 $\asymp r^{-1}$ 和二维面积元 $r\,dr$ 独立得出这一结论。
+
+</div>
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+按商距离定义选适当符号代表、再调格提升，使两目标 $x=\pi([\zeta]),y=\pi([\eta])$ 满足 $|\zeta-\eta|=d_Q(x,y)$。取 $\Lambda/c^k\Lambda$ 的同一组格代表 $\lambda$。对应两环面纤维可写成 $[(\zeta+\lambda)/c^k]$ 和 $[(\eta+\lambda)/c^k]$，其经 $\pi$ 推前等权分布正是计重逆像核（第164–165章提升关系）。每个索引配对差在复平面为 $(\zeta-\eta)/c^k$，商距离只会更小。因此以 $N^{-k}$ 给每对赋权，是有正确边缘的概率耦合，所有配对距离均不超过 $|c|^{-k}d_Q(x,y)$。故
+
+$$
+\int d_Q(z,w)^p d\gamma_{k,x,y}(z,w)\le |c|^{-kp}d_Q(x,y)^p .
+$$
+
+以此作为 Wasserstein 最优成本的上界即 $W_p(P_x^k,P_y^k)\le |c|^{-k}d_Q(x,y)$。重合的逆像对应多个等权索引，累加质量正是局部度数所需重数，没有遗漏分歧值。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+若初始两个概率有限支撑，取任意耦合 $\gamma$，它是一列非负点对权重。对每个被赋权的点对 $(x,y)$，用第1题逆像耦合代替此点对质量，按权重求和。所得测度边缘为 $(P^*)^k\nu,(P^*)^k\widetilde\nu$，成本至多 $\rho^{kp}\int d_Q^p d\gamma$，其中 $\rho=1/|c|$。
+
+一般初始耦合 $\gamma$ 在紧空间 $X^2$，取 Borel 量化映射 $q_m$ 到有限 $1/m$-网，点误差至多 $1/m$。量化耦合 $\gamma_m=(q_m,q_m)_*\gamma$ 的成本趋于 $\gamma$ 的成本，因为 $d_Q^p$ 在紧空间一致连续；两个边缘也弱趋于原边缘。对 $\gamma_m$ 应用有限混合耦合，得到输出耦合 $\gamma'_m$。第165章 Feller 性使其两个边缘弱趋于原概率的 $k$ 次逆像推前。由紧度量空间上概率的弱紧性，取其进一步弱极限，极限边缘就是所需边缘，成本因连续有界而收敛。因此目标耦合的最优成本仍至多 $\rho^{kp}\int d_Q^p d\gamma$。对原任意耦合取下确界再取 $p$ 次方根，得
+
+$$
+W_p((P^*)^k\nu,(P^*)^k\widetilde\nu)\le\rho^kW_p(\nu,\widetilde\nu).
+$$
+
+取 $\widetilde\nu=\mu$，它由第165章平衡且 $W_p(\nu,\mu)\le D_Q$（任一耦合距离至多直径），得到收敛界 $D_Q\rho^k$。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+设 $f$ 在商距离下的 Lipschitz 常数为 $L_f$，以第1题点逆像耦合积分，得
+$|P^k f(x)-P^k f(y)|\le L_f\rho^k d_Q(x,y)$，即 $\operatorname{Lip}(P^k f)\le \rho^k L_f$。对另一变量 $y$ 按 $\mu$ 积分，平衡性蕴含 $\int P^k f\,d\mu=\mu(f)$，因此
+
+$$
+|P^k f(x)-\mu(f)|\le L_f D_Q\rho^k .
+$$
+
+对逆向 Markov 路径的任意初始分布 $\nu_1$，第 $j$ 个边缘的期望为 $\int P^{j-1}f\,d\nu_1$，故
+
+$$
+|\mathbb E S_m-m\mu(f)|
+\le D_Q L_f\sum_{j=1}^m\rho^{j-1}\le\frac{D_Q L_f}{1-\rho}.
+$$
+
+若初始即 $\mu$，各边缘均为 $\mu$，所以均值精确等于 $m\mu(f)$。普通球面 Lipschitz 函数也符合假设，因为第166章 $d_{\rm sph}\le C d_Q$。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+取 $\mathcal F_j=\sigma(Y_1,\ldots,Y_j)$、$\mathcal F_0$ 平凡，$M_j=\mathbb E(S_m\mid\mathcal F_j)$。用 Markov 性，$M_j=\sum_{i<j}f(Y_i)+G_j(Y_j)$，其中 $G_j=\sum_{\ell=0}^{m-j}P^\ell f$。由第3题，$\operatorname{Lip}(G_j)\le L_f\sum_{\ell=0}^\infty\rho^\ell=L_f/(1-\rho)$，故值域宽度至多 $b=D_Q L_f/(1-\rho)$。第一个鞅增量为 $G_1(Y_1)-\mathbb E G_1(Y_1)$，以后为 $G_j(Y_j)-P G_j(Y_{j-1})$，在相应过去条件下都均值零、值域区间宽度至多 $b$。
+
+对任意这样的条件变量 $Z$，在条件分布中求 $h(s)=\log\mathbb E(e^{sZ}\mid\mathcal F)$。其二阶导数等于指数倾斜条件分布的方差；因其支持仍在同一长度 $b$ 区间，方差至多 $b^2/4$，由以区间中点为中心的平方偏差界可见。$h(0)=h'(0)=0$，二次积分给 $h(s)\le s^2 b^2/8$（任意实 $s$）。按条件期望塔式性质逐项累加增量指数矩，
+
+$$
+\mathbb E e^{s(S_m-\mathbb E S_m)}\le e^{ms^2 b^2/8}.
+$$
+
+取 $s=4t/(mb^2)$ 于上尾 Markov 界得到 $e^{-2t^2/(mb^2)}$，再对负变量重复得到下尾，二者相加即两侧概率至多 $2e^{-2t^2/(mb^2)}$。若 $L_f=0$，变量确定，无需指数公式。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+令逆路径从 $\mu$ 开始，由平衡概率对核不变知每个边缘均为 $\mu$。每次转移的支持恰是前一点的真实原像（带计重权），故对所有 $j<m$，$R_c(Y_{j+1})=Y_j$ 几乎必然。这些有限多等式可同时取在概率一事件上，因而
+
+$$
+(Y_m,Y_{m-1},\ldots,Y_1)
+=(Y_m,R_c(Y_m),\ldots,R_c^{m-1}(Y_m))
+$$
+
+几乎必然，其中 $Y_m\sim\mu$，于是正向轨道的随机初点分布正好等于逆路径的反序。求和不依赖时序，均值也精确为 $m\mu(f)$。第4题取 $t=m\varepsilon$，
+
+$$
+\mu\left\{\left|\frac1m\sum_{j=0}^{m-1}f(R_c^j(z))-\mu(f)\right|\ge\varepsilon\right\}
+\le 2e^{-2m\varepsilon^2/b^2}.
+$$
+
+该概率对随机初点 $\mu$ 计算。若换成其他不变概率，逆像核平衡性可能失效，比如无穷远固定点的 Dirac 概率；选择一个在该点的值不同于 $\mu$ 平均的 Lipschitz 函数，则从该点恒定轨道的平均不必趋于 $\mu(f)$。这明确排除对任意初点或任意不变概率的误用。
+
+</div>
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+第167章得 $\|P^kf\|_\infty\le D_Q L\rho^k$ 及 $\operatorname{Lip}(P^kf)\le L\rho^k$，且 $0<\rho<1$。几何级数使 $h=\sum_{k=1}^\infty P^kf$ 一致绝对收敛，$\|h\|_\infty\le D_QL\rho/(1-\rho)$，Lipschitz 常数不超过 $L\rho/(1-\rho)$。因 $P$ 是概率平均，在一致范数下连续，故 $Ph=\sum_{k=2}^\infty P^kf=h-Pf$。利用 $PU=I$，对 $m=f+h-Uh$ 有 $Pm=Pf+Ph-h=0$。把定义改写为 $f=m+Uh-h$ 并沿 $j=0,\ldots,n-1$ 求和得
+
+$$
+S_nf=\sum_{j=0}^{n-1}U^jm+U^nh-h.
+$$
+
+后项一致范数至多 $2\|h\|_\infty$，独立于 $n$，并且 $m$ Lipschitz，因为 $T$ 是 Lipschitz 而 $f,h$ 亦如此。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+对任意有界指标测试 $\psi$，对偶和不变性给
+
+$$
+\int U^jg\,U^{j+1}\psi\,d\mu
+=\int g\,U\psi\,d\mu
+=\int Pg\,\psi\,d\mu
+=\int U^{j+1}Pg\,U^{j+1}\psi\,d\mu.
+$$
+
+而 $U^{j+1}Pg$ 可测于 $\mathcal G_{j+1}$。指标的原像恰生成该 σ-代数，所以 $\mathbb E(U^jg\mid\mathcal G_{j+1})=U^{j+1}Pg$。当 $g=m$ 时 $Pm=0$。若 $i<j$，$U^jm$ 可测于 $\mathcal G_j\subset\mathcal G_{i+1}$，故乘积积分为零。各平方积分均为 $\int m^2=\sigma^2$。于是 $\|\sum_{j<n}U^jm\|_2^2=n\sigma^2$。解答1的余项在 $L^2$ 中也不超过 $2\|h\|_\infty$，由两向三角不等式得 $|\|S_nf\|_2/\sqrt n-\sigma|\le2\|h\|_\infty/\sqrt n$。因 $S_nf$ 均值为零，得到渐近方差非负且等于 $\int m^2$。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+令 $\gamma_k=\int f\,U^kf$。对偶给 $|\gamma_k|=|\int P^kf\, f|\le D_QL\rho^k\|f\|_1$ 对 $k\ge1$ 成立，因此 $\sum|\gamma_k|$ 与 $\sum k|\gamma_k|$ 均有限。平方展开时不同时间的乘积积分等于其时间差的 $\gamma$，重数为 $n-k$，故
+
+$$
+\int(S_nf)^2\,d\mu=n\gamma_0+2\sum_{1\le k<n}(n-k)\gamma_k .
+$$
+
+除以 $n$ 并用绝对可和性取极限得到 $\sigma^2=\gamma_0+2\sum_{k\ge1}\gamma_k$。从精确有限式减去 $n\sigma^2$，
+
+$$
+\int(S_nf)^2-n\sigma^2=-2\sum_{k<n,\ k\ge1} k\gamma_k-2n\sum_{k\ge n}\gamma_k .
+$$
+
+尾部 $n\le k$，所以绝对值不超过 $2\sum_{k\ge1}k|\gamma_k|$，与 $n$ 无关。非负性来自解答2，不是要求所有相关均非负。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+取 $\mathcal F_{n,j}=\mathcal G_{n-j}$、$X_{n,j}=U^{n-j}m/\sqrt n$。过滤随 $j$ 递增；由解答2，$\mathbb E[X_{n,j}\mid\mathcal F_{n,j-1}]=0$，并且对平方应用同一关系，
+
+$$
+v_{n,j}=n^{-1}U^{n-j+1}P(m^2),\qquad
+V_n=n^{-1}\sum_{k=1}^n U^kP(m^2).
+$$
+
+令 $a=P(m^2)-\sigma^2$，则 $\int a=0$，其 Lipschitz 常数有限。由解答3形式的平方展开和 $a$ 的指数相关衰减（利用 $U$ 保持 $L^2$ 范数消去整体移位），
+
+$$
+\|V_n-\sigma^2\|_2^2
+\le n^{-1}(\|a\|_2^2+2\sum_{k\ge1}|\int a U^ka|)
+\le \frac{\|a\|_2^2+2D_Q\operatorname{Lip}(a)\|a\|_1\rho/(1-\rho)}{n}.
+$$
+
+所以均方趋零。各 $v_{n,j}\le\|m\|_\infty^2/n$，故 $V_n$ 还具有一致确定上界。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+固定 $\theta$，记 $K=\|m\|_\infty$。Taylor 余项及条件零均值给
+
+$$
+\mathbb E(e^{i\theta X_{n,j}}\mid\mathcal F_{n,j-1})
+=1-\theta^2v_{n,j}/2+R_{n,j},\quad
+|R_{n,j}|\le|\theta|^3K^3/(6n^{3/2}).
+$$
+
+置 $Z_j=\exp(i\theta\sum_{i\le j}X_{n,i}+\theta^2\sum_{i\le j}v_{n,i}/2)$，$Z_0=1$。因为 $v_{n,j}$ 可预测且不超过 $K^2/n$，乘以其补偿因子 $e^{\theta^2v_{n,j}/2}$ 后，常数及一次项变为 $1$，二次残差为 $O(n^{-2})$，而原余项仍 $O(n^{-3/2})$。故 $\mathbb E(Z_j\mid\mathcal F_{n,j-1})=Z_{j-1}(1+\varepsilon_{n,j})$，$|\varepsilon_{n,j}|\le C n^{-3/2}$。又 $|Z_j|\le e^{\theta^2 K^2/2}$，取期望逐项求和得 $|\mathbb E Z_n-1|\le C e^{\theta^2 K^2/2}n^{-1/2}\to0$。由解答4，$V_n$ 有界且依概率趋于 $\sigma^2$，所以 $e^{-\theta^2V_n/2}\to e^{-\theta^2\sigma^2/2}$ 在 $L^1$ 中成立。因此
+
+$$
+\mathbb E\exp(i\theta\sum_jX_{n,j})
+=\mathbb E(Z_ne^{-\theta^2 V_n/2})
+\to e^{-\theta^2\sigma^2/2}.
+$$
+
+原 $S_nf/\sqrt n$ 与该行和差的绝对值至多 $2\|h\|_\infty/\sqrt n$，特征函数差则至多再乘 $|\theta|$，也趋零。由 Lévy 连续性定理，即得到 $\mathcal N(0,\sigma^2)$ 弱极限，零方差时解释为点质量。
+
+</div>
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+上章给 $\sigma^2=\int m^2d\mu$，其中 $m=f+h-Uh$ 连续。若方差为零而某点 $|m|>0$，连续性使其在一个非空开集一致离开零；满支撑使该开集有正测度，矛盾。所以 $m\equiv0$ 点态成立，得到 $f=Uh-h$，且 $h$ Lipschitz 有界。反过来若 $f=Ug-g$ 几乎处处，$g$ 有界，则不变性使每个移位后的等式几乎处处成立，对有限个移位求和得到 $S_nf=U^ng-g$，从而 $\int(S_nf)^2/n\le4\|g\|_\infty^2/n\to0$，即 $\sigma^2=0$。点态余边界沿任意周期轨道求和均为零。若只知道几乎处处等式，不能直接在所有周期点代入；本题由连续 $m$ 给出的点态版本解决该问题。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+$A\Lambda\subset\Lambda$ 意味 $B\Gamma\subset\Gamma$（对偶配对 $\langle B\xi,\lambda\rangle=\langle\xi,A\lambda\rangle$ 为整数）。从任意非零 $\eta\in\Gamma$ 开始，只要 $\eta\in B\Gamma$ 就唯一除以 $B$。每次范数缩小 $1/|c|$，而 $\Gamma$ 中非零向量范数存在正下界，故有限次后必到 $\xi\notin B\Gamma$，指数及原始频率唯一。由逆像字符平均有 $\widehat{P^kf}(\xi)=\widehat f(B^k\xi)$；这项绝对值不超过 $\|P^kf\|_\infty\le D_QL\rho^k$，所以链内级数绝对可和。又 $Uh$ 在原始频率无系数，故 $\widehat m(\xi)=\sum_{k\ge0}\widehat f(B^k\xi)$；而对任意 $\eta\in\Gamma$，$\widehat m(B\eta)=\widehat{Pm}(\eta)=0$。于是所有非零系数只可能在原始频率上。以 Haar 测度使用 Parseval 并用 $\pi$ 推前关系，
+
+$$
+\sigma^2=\int m^2d\mu=\sum_{\xi\in\Gamma}|\widehat m(\xi)|^2
+=\sum_{\xi\notin B\Gamma}|\sum_{k\ge0}\widehat f(B^k\xi)|^2.
+$$
+
+其中 $m$ 为实函数。外层非负和有限，因为等于平方可积范数；无须交换两个无穷求和。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+取原始非零 $\xi$，$b\ge2$，$\widetilde f(z)=\sum_{j=0}^J a_j\cos(2\pi\langle b^j\xi,z\rangle)$。各余弦频率互异且不相反，所以 Haar 下正交，每个平方积分 $1/2$，单次方差为 $\frac12\sum_{j=0}^J a_j^2$。两条符号相反的原始频率链上系数均为 $a_j/2$，因此 $\sigma^2=(\sum_{j=0}^J a_j)^2/2$。若系数和为零，令 $c_j=-\sum_{i=0}^j a_i$ 对 $0\le j<J$，$g=\sum_{j=0}^{J-1}c_j\cos(2\pi\langle b^j\xi,z\rangle)$。代入 $Ug-g$，首系数 $-c_0=a_0$，中间 $c_{j-1}-c_j=a_j$，末端 $c_{J-1}=a_J$，故恰等于原观测（若 $J=0$，零和意味着 $f=0$，取 $g=0$）。另选原始 $\zeta\ne\pm\xi$，加入 $\sum_{\ell=0}^{J'} b_\ell\cos(2\pi\langle b^\ell\zeta,z\rangle)$，四条原始频率链互不相交，故总渐近方差为 $\frac12[(\sum_j a_j)^2+(\sum_\ell b_\ell)^2]$。这说明跨越不同频率链没有上述扩大或抵消交叉项。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+给 $x=[\zeta]$，取使 $\delta=A^n\zeta-\zeta-\lambda$ 最短的格点 $\lambda$，存在性来自格离散。记 $\epsilon=\|\delta\|$。因为 $\|(A^n-I)v\|\ge(|c|^n-1)\|v\|$，故逆存在且范数不超过 $(|c|^n-1)^{-1}$。令 $\zeta_p=\zeta-(A^n-I)^{-1}\delta$，得到 $(A^n-I)\zeta_p=\lambda$，所以 $A^np=p$ 对 $p=[\zeta_p]$ 成立。再有
+
+$$
+d_E(A^jx,A^jp)\le\|A^j(\zeta-\zeta_p)\|
+\le\epsilon |c|^j/(|c|^n-1)
+\le\epsilon \rho^{n-j}/(1-\rho).
+$$
+
+用周期点和式为零，并由 $F$ 的 Lipschitz 性，
+$|\sum_{j<n}F(A^jx)|\le L_E\epsilon\sum_{j<n}\rho^{n-j}/(1-\rho)\le L_E\epsilon\rho/(1-\rho)^2$。常数与 $n$ 无关，且近返回距离正是 $\epsilon$。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+任意非空环面开集包含一个小圆盘的投影。$A$ 的相似扩张使其在足够多次迭代后半径超过格覆盖半径，投影覆盖整环面。故对每个可数基非空开集 $O_j$，$\bigcup_{n\ge0}A^{-n}O_j$ 开且稠密。由 Baire 定理取 $x_0$ 位于这些集合的交，正向轨道进入每个基开集，因此稠密并且没有重复点（重复即最终有限周期）。令 $x_k=A^kx_0$，$g(x_k)=\sum_{i<k}F(x_i)$。若 $m>k$，对 $x_k$ 与 $m-k$ 段使用解答4，
+
+$$
+|g(x_m)-g(x_k)|
+\le L_E\rho(1-\rho)^{-2}d_E(x_m,x_k).
+$$
+
+从而 $g$ 在稠密集上 Lipschitz，任一收敛到环面点的轨道点序列给 Cauchy 的函数值，且交叉比较知极限独立于序列，得到唯一 Lipschitz 延拓。由 $g(x_{k+1})-g(x_k)=F(x_k)$ 及连续性在所有点成立。球面观测 $f$ 的提升 $F=f\circ\pi$ 为偶函数且 $T\circ\pi=\pi\circ A$；球面周期和条件蕴含环面周期和条件。构造的 $g$ 取偶化 $g_e(z)=(g(z)+g(-z))/2$ 后仍满足 $F=g_e\circ A-g_e$。偶性使它下降为 $g_Q$，对两个商点取符号代表以达到最小环面距离可验证商 Lipschitz 性。因此 $f=g_Q\circ T-g_Q$，由解答1方差为零。结合其反向和解答2即给出全部四项等价性。
+
+</div>
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+设 $\Pi g=\mu(g)1$。由 $P1=1$ 及 $\mu P=\mu$，$\Pi^2=\Pi$、$\Pi P=P\Pi=\Pi$。令 $P_0=P-\Pi$，则 $P_0\Pi=\Pi P_0=0$，$P_0^k=P^k-\Pi$ 对 $k\ge1$。第167章耦合给
+
+$$
+\|P_0^kg\|_\infty\le D_Q\operatorname{Lip}(g)\rho^k,\qquad
+\operatorname{Lip}(P_0^kg)\le\operatorname{Lip}(g)\rho^k.
+$$
+
+故 $\|P_0^k\|\le (D_Q+1)\rho^k$ 于 $\mathcal B$。当 $|\zeta|>\rho$，级数 $\sum_{k\ge0}\zeta^{-k-1}P_0^k$ 在算子范数绝对收敛，乘 $\zeta-P_0$ 给 $I$，故是预解。由于常函数子空间与均值零子空间直和、两者均不变，$P$ 在前者上为恒等，在后者上为 $P_0$，从而
+
+$$
+(\zeta-P)^{-1}=(\zeta-1)^{-1}\Pi+
+(\zeta-P_0)^{-1}(I-\Pi),\quad |\zeta|>\rho,\ \zeta\ne1.
+$$
+
+这证明 $1$ 孤立、其余谱在闭 $\rho$ 圆盘内；对围住 $1$ 的小圆周积分，第一项积分给 $\Pi$，第二项解析积分为零，故相应投影秩一。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+$\|uv\|_{\mathcal B}\le\|u\|_{\mathcal B}\|v\|_{\mathcal B}$ 由乘积 Lipschitz 估计及一致范数估计得到，所以指数幂级数在算子乘子范数上整解析；与有界 $P$ 复合知 $P_z$ 整解析。选 $\rho<r<1$、$0<\epsilon<1-r$，原预解在两圆周和其外部有界闭补集上统一有界。对足够大 $|\zeta|$ 用算子范数界的 Neumann 级数，得到小扰动下同样的无谱保证。对剩余紧区域，$\|P_z-P\|\to0$，所以
+
+$$
+\zeta-P_z=[I-(P_z-P)(\zeta-P)^{-1}](\zeta-P)
+$$
+
+的括号项可由统一 Neumann 级数求逆。因此谱仍处于分离的两个盘内，圆周预解关于 $z$ 解析且一致有界。Riesz 投影 $\Pi_z=(2\pi i)^{-1}\int_{|\zeta-1|=\epsilon}(\zeta-P_z)^{-1}d\zeta$ 因此解析并趋 $\Pi$。当 $\|\Pi_z-\Pi\|<1$，任意 $v\in\operatorname{Ran}\Pi_z$ 若 $\Pi v=0$ 则 $\|v\|=\|(\Pi_z-\Pi)v\|<\|v\|$ 除非零；反向交换两投影亦成立，所以两像同维且秩一。取 $h_z=\Pi_z1/\mu(\Pi_z1)$，分母在零处为一，定义 $\lambda(z)=\mu(P_z h_z)$ 即解析本征值支。缩小邻域使 $|\lambda(z)|\ge r_1>r$。由 Riesz 投影和有界算子 Cauchy 函数演算，
+
+$$
+P_z^N-\lambda(z)^N\Pi_z
+=\frac1{2\pi i}\int_{|\zeta|=r}\zeta^N(\zeta-P_z)^{-1}d\zeta ,
+$$
+
+而圆周预解一致有界，故余项范数至多常数乘 $r^N$。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+由于每个逆像 $y$ 满足 $T(y)=x$，$P(g\,Uh)(x)=(Pg)(x)h(x)$；反复应用给 $P^N(g\,U^Nh)=(P^Ng)h$。设 $P_z^Ng=P^N(e^{zS_Nf}g)$，则
+
+$$
+P_z^{N+1}g=P(e^{zf}P^N(e^{zS_N f}g))
+=P^{N+1}(e^{zU^N f}e^{zS_N f}g)
+=P^{N+1}(e^{zS_{N+1} f}g).
+$$
+
+从 $N=1$ 归纳成立。取 $g=1$、用平衡概率不变性给 $\mu(P_z^N1)=\mu(e^{zS_N f})=M_N(z)$。解答2给 $M_N=\lambda^N A+O(r^N)$，其中 $A(z)=\mu(\Pi_z1)$、$A(0)=1$ 解析。缩小圆盘使 $|A|\ge1/2$、$|\lambda|\ge r_1>r$ 并都有规范化解析对数，故
+
+$$
+\log M_N(z)=N\log\lambda(z)+\log A(z)+O((r/r_1)^N)
+$$
+
+对充分大 $N$ 在小闭圆盘一致成立，误差为解析函数（由最后因子的近一对数）。在略小圆盘，用 Cauchy 导数不等式，任意固定阶误差导数至多 $j!$ 乘原上界除两圆盘间距的 $j$ 次方，仍为同一指数阶。由于零点处所有规范化对数为零，实小参数时这就是普通实指数矩的对数。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+有限轨道指数矩的一阶对数导数在零处为均值 $\mu(S_N f)=N\mu(f)=0$，二阶为 $\operatorname{Var}(S_N f)$。对解答3的展开在零点求导并除以 $N$，由第168章 $\operatorname{Var}(S_N f)/N\to\sigma^2$，得到 $\Lambda'(0)=0$、$\Lambda''(0)=\sigma^2$。于是 $\Lambda(z)=\sigma^2z^2/2+O(|z|^3)$。若 $\sigma^2>0$，解析性使 $\Lambda''$ 在小实区间保持正值，故局部严格凸。若 $\sigma^2=0$，第169章给有界点态余边界 $f=g\circ T-g$，所以 $S_N f=g\circ T^N-g$ 绝对值不超过 $2\|g\|_\infty$。对任意小实 $t$，$|\log M_N(t)|\le2|t|\|g\|_\infty$，除以 $N$ 趋零，故 $\Lambda(t)=0$；解析函数唯一性使 $\Lambda$ 在小复邻域恒零。所以这是真正的累积量退化而非仅二次项消失。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+定义 $d\mu_{N,t}=e^{tS_N f}d\mu/M_N(t)$，因为 $S_N f$ 有界，求导合法而
+
+$$
+(\log M_N)'(t)=\frac{\mu(S_Nf e^{tS_N f})}{M_N(t)}=\mathbb E_{N,t}S_N f,
+$$
+
+二阶导数为 $\mathbb E_{N,t}(S_N f)^2-(\mathbb E_{N,t}S_N f)^2$。由解答3的解析导数估计，在任一固定较小实参数区间，均值等于 $N\Lambda'(t)+B'(t)+O(\vartheta^N)$、方差等于 $N\Lambda''(t)+B''(t)+O(\vartheta^N)$。其中参数区间紧，解析函数的导数有界。所以
+$\mathbb E_{N,t}[(S_N f/N-\Lambda'(t))^2]$ 等于方差除以 $N^2$ 加偏差平方，前者 $O(1/N)$、后者 $O(1/N^2)$。这给小参数统一均方集中，但该倾斜概率随 $N$ 改变，不一定是正向动力不变概率。
+
+</div>
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+令 $v_N=a_N^2$、$Y_N=S_N/(\sqrt N a_N)$、$t_N=\theta a_N/\sqrt N$。对固定 $\theta$ 有 $t_N\to0$，所以
+
+$$
+v_N^{-1}\log \mathbb E e^{v_N\theta Y_N}
+=a_N^{-2}[N\Lambda(t_N)+B(t_N)+O(\vartheta^N)].
+$$
+
+代入 $\Lambda(t_N)=\sigma^2t_N^2/2+O(|t_N|^3)$，二次项为 $\sigma^2\theta^2/2$，三次误差绝对值不超过常数乘 $a_N/\sqrt N$，而 $B(t_N)$ 有界，除以 $a_N^2$ 趋零。故得到所述极限。对 $\sigma^2>0$，函数 $\theta x-\sigma^2\theta^2/2$ 的唯一最大点为 $\theta=x/\sigma^2$，代入得到 $I_{\rm mod}(x)=x^2/(2\sigma^2)$。任意固定 $\theta$ 对应真实参数 $t_N\to0$，所以不需知道全实轴的指数矩生成率。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+若 $|Y_N-x|\le\epsilon$，则 $e^{v_N\theta Y_N}\ge e^{v_N(\theta x-|\theta|\epsilon)}$。Markov 加解答1给
+
+$$
+\limsup_N v_N^{-1}\log\mathbb P(|Y_N-x|\le\epsilon)
+\le-\theta x+|\theta|\epsilon+\sigma^2\theta^2/2.
+$$
+
+取 $\theta=x/\sigma^2$，上界为 $-I_{\rm mod}(x)+|x|\epsilon/\sigma^2$。紧集 $K$ 上每点选半径 $\epsilon_x$ 令第二项不超过预订 $\delta>0$，开邻域存在有限子覆盖。概率由这些闭邻域概率之和上界；有限个归一化对数的最大值控制其和，因 $\log m/v_N\to0$。由每个中心都属于 $K$，得到 $-\inf_K I_{\rm mod}+\delta$，令 $\delta\to0$。又 $\theta=1,-1$ 分别给两尾 $\limsup_N v_N^{-1}\log\mathbb P(|Y_N|>R)\le-R+\sigma^2/2$。对闭集 $F$，截断为紧集 $F\cap[-R,R]$ 与尾部，得到上界至多 $\max\{-\inf_F I_{\rm mod},-R+\sigma^2/2\}$，让 $R\to\infty$ 即得闭集上界；空集概率零单独处理。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+给 $x$，设 $\theta=x/\sigma^2$, $t_N=\theta a_N/\sqrt N$，采用 $d\mu_{N,t_N}=e^{t_NS_N}d\mu/M_N(t_N)$。上一章的参数一致导数估计给
+
+$$
+\mathbb E_{N,t_N}Y_N
+=\frac{N\Lambda'(t_N)+O(1)}{\sqrt N a_N}
+=\sigma^2\theta+O(a_N/\sqrt N)+o(1)\to x,
+$$
+
+以及 $\operatorname{Var}_{N,t_N}Y_N=[N\Lambda''(t_N)+O(1)]/(Na_N^2)=O(a_N^{-2})\to0$。故任意固定 $\epsilon>0$ 的事件 $A_\epsilon=\{|Y_N-x|<\epsilon\}$ 在倾斜测度下概率趋一。恢复原概率给
+
+$$
+\mathbb P(A_\epsilon)=M_N(t_N)
+\mathbb E_{N,t_N}[1_{A_\epsilon}e^{-v_N\theta Y_N}]
+\ge M_N(t_N)e^{-v_N(\theta x+|\theta|\epsilon)}
+\mu_{N,t_N}(A_\epsilon).
+$$
+
+于是归一化对数下极限 $\ge-I_{\rm mod}(x)-|\theta|\epsilon$。若 $G$ 开且 $x\in G$，取足够小 $\epsilon$ 使 $A_\epsilon$ 包含于 $\{Y_N\in G\}$；令 $\epsilon\downarrow0$，再遍历 $x\in G$ 得下界 $-\inf_G I_{\rm mod}$。若 $\sigma^2=0$，第169章给 $S_N=g\circ T^N-g$ 一致有界，所以 $Y_N$ 一致趋零。速率 $I(0)=0$、$I(x)=+\infty$ 对 $x\ne0$：闭集不含零时概率最终为零、含零时对数上界至多零；开集含零时概率最终为一、不含零时所要求下界为 $-\infty$。故退化情形也得相应原理。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+当 $\sigma^2>0$，$\Lambda''(0)>0$，取小区间使 $\Lambda''>0$。于是 $\Lambda'$ 严格递增，实解析逆函数 $t(x)$ 在其开像 $J$ 中定义。由 $x=\Lambda'(t(x))$，对 $I_{\rm loc}(x)=t(x)x-\Lambda(t(x))$ 求导给 $I_{\rm loc}'(x)=t(x)$，再求导得 $I_{\rm loc}''(x)=1/\Lambda''(t(x))>0$。在零点 $t(0)=0$、$I_{\rm loc}(0)=I_{\rm loc}'(0)=0$、$I_{\rm loc}''(0)=1/\sigma^2$，由解析 Taylor 展开得到二次首项。对 $A_N=S_N/N$，用 $t=t(x)$ 作 Markov 得
+
+$$
+\limsup_N N^{-1}\log\mathbb P(|A_N-x|\le\epsilon)
+\le\Lambda(t)-tx+|t|\epsilon=-I_{\rm loc}(x)+|t|\epsilon.
+$$
+
+用同一 $t$ 的倾斜分布，上一章均值方差估计使 $A_N\to x$ 于均方，故事件 $|A_N-x|<\epsilon$ 的倾斜概率趋一；恢复原概率如解答3（速度改为 $N$）得到下界 $-I_{\rm loc}(x)-|t|\epsilon$。因开邻域包含于对应闭邻域，两者的对数上下极限由这些界夹逼，令 $\epsilon\downarrow0$ 即精确局部率。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+若 $x>0$ 属于 $J$，则 $t(x)>0$（因 $\Lambda'$ 严格递增且 $\Lambda'(0)=0$），对 $A_N\ge x$ 用该倾斜参数的 Markov 估计得到归一化对数上极限 $\le\Lambda(t(x))-t(x)x=-I_{\rm loc}(x)$。取任意 $x'>x$ 仍在 $J$，足够小 $\epsilon>0$ 使 $|A_N-x'|<\epsilon$ 包含于 $A_N\ge x$。由解答4下界，原事件的归一化对数下极限 $\ge-I_{\rm loc}(x')-|t(x')|\epsilon$。先令 $\epsilon\downarrow0$ 再令 $x'\downarrow x$，解析速率连续性给 $-I_{\rm loc}(x)$。若 $x<0$ 属于 $J$，则 $t(x)<0$，对 $A_N\le x$ 仍有 $e^{Nt(x)A_N}\ge e^{Nt(x)x}$，上界相同；下界改取 $x'<x$ 并令它从下趋于 $x$。所以两侧均得到精确单侧对数极限。当前解析主谱支和导数估计只在小参数区间验证，$\Lambda'$ 只覆盖其像 $J$。对 $J$ 外偏差需要更大参数或不同方法的控制，不能仅凭局部凸性和局部逆函数推断全范围大偏差原理。
+
+</div>
+
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+$\mathcal C_K$ 由非负、线性积分等式及一族线性不等式构成，故闭凸且含1。对 $h$ 的点对不等式分别积分另一个变量，得 $e^{-KD_Q}\le h(x)\le e^{KD_Q}$；又 $|h(x)-h(y)|\le e^{KD_Q}(e^{Kd_Q(x,y)}-1)\le Ke^{2KD_Q}d_Q(x,y)$。所以它一致有界且等度连续，Arzelà–Ascoli 加闭性给紧性。按配对逆像，任意点对下 $\mathcal L_t h$ 的比值不超过 $e^{(|t|L_f+K)\rho d_Q(x,y)}=e^{K d_Q(x,y)}$。归一化除以正数 $\mu(\mathcal L_t h)$ 保持这一比值和正性，并将积分调为1；分母至少 $e^{-|t|\|f\|_\infty-KD_Q}$，故归一化在此集合上连续。由 Schauder 不动点定理给 $h_t$，令 $\lambda_t=\mu(\mathcal L_t h_t)>0$，即所需本征式。对数比值不等式直接给 $\operatorname{Lip}(\log h_t)\le K$。若 $K=0$，紧集合只含1，结论也成立。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+对配对 $x_i,y_i$，由 $\log w_i(x)=tf(x_i)+\log h_t(x_i)-\log h_t(x)-\log(m\lambda_t)$，对数差模至多 $(|t|L_f+K)\rho d_Q(x,y)+K d_Q(x,y)=2K d_Q(x,y)$。这样公共索引质量 $\sum_i\min(w_i(x),w_i(y))\ge e^{-2Kd_Q(x,y)}$，将公共质量耦合到同索引，剩余质量归一化乘积补齐（总剩余相等）；若无剩余则全部配对。全匹配前 $j$ 步时，当前距离不超过 $\rho^j d$。有限树中递归条件概率得到
+
+$$
+\mathbb P(A_n)\ge\prod_{j=0}^{n-1}e^{-2K\rho^j d}\ge e^{-2Kd/(1-\rho)}=e^{-Bd}.
+$$
+
+于是失败概率 $\le1-e^{-Bd}\le Bd$，且由于 $d\le D_Q$，成功概率至少 $a_0=e^{-BD_Q}$，失败概率也至多 $1-a_0$。该构造仅对固定初始点对、有限逆像树使用配对，不需要全局逆支参数化。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+对成功匹配路径，末端函数差模 $\le\rho^n d\,\operatorname{Lip}g$；失败时至多 $\operatorname{osc}g$。取期望，用解答2的两种失败界分别得到 $\operatorname{Lip}(M_t^ng)\le\rho^n\operatorname{Lip}g+B\operatorname{osc}g$ 与 $\operatorname{osc}(M_t^ng)\le D_Q\rho^n\operatorname{Lip}g+(1-a_0)\operatorname{osc}g$，复值函数也由模的三角不等式成立。设 $J=\operatorname{osc}+\tau\operatorname{Lip}$，选 $\tau>0$ 使 $\tau B\le a_0/2$，以及 $n_0$ 使 $\rho^{n_0}(D_Q+\tau)\le(1-a_0/2)\tau$。相加得到 $J(M_t^{n_0}g)\le(1-a_0/2)J(g)$。块迭代 $q$ 次并控制余数 $r<n_0$（两原不等式给统一有限常数），得 $J(M_t^ng)\le C\kappa^nJ(g)$，其中可取 $\kappa=(1-a_0/2)^{1/n_0}$ 且将余数影响纳入常数。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+任取初始概率 $\nu_0$，构造 $N^{-1}\sum_{j<N}(M_t^*)^j\nu_0$。紧空间上概率弱相对紧，任一极限对连续 $g$ 满足不变性，因为与 $M_t^*$ 作用后的差在测试 $g$ 上只有首尾两项除以 $N$，趋0，而 $M_tg$ 连续。若两个不变概率存在，对任意 Lipschitz $g$ 其积分差等于对 $M_t^ng$ 的积分差，模不超过振幅，解答3使之趋0，故相等。Lipschitz 函数一致稠密于连续函数：实连续函数可用 $\inf_y[g(y)+L d_Q(x,y)]$ 的 $L$-Lipschitz 近似，利用一致连续性令 $L\to\infty$ 验证一致收敛；复函数分别处理实虚部。于是概率唯一。
+
+若开集 $O$ 非空，取非负 Lipschitz $g$ 支撑其中且在非空子球上正。第164章的均匀逆像格网等分布保证充分高阶时任意目标的逆像必经过该正值区，所有转移权重又严格正，所以 $M_t^ng>0$ 处处成立；连续且紧故最小值正。由不变性 $\nu_t(g)=\nu_t(M_t^ng)>0$，故每个非空开集概率正。最后逆像关系给 $M_t(g\circ T)=g$，积分并用不变性得 $\nu_t(g\circ T)=\nu_t(g)$，证明正向不变性。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+令 $\Pi^M g=\nu_t(g)1$，则 $M_t\Pi^M=\Pi^MM_t=\Pi^M$。由不变性，
+
+$$
+\|M_t^ng-\nu_t(g)\|_\infty\le\operatorname{osc}(M_t^ng).
+$$
+
+Lipschitz 半范数不受减常数影响，解答3遂给 $\|M_t^n-\Pi^M\|_{\mathcal B\to\mathcal B}\le C\kappa^n$。在均值为零的闭不变子空间内，对 $|\zeta|>\kappa$ 的预解由 $\sum_{n\ge0}\zeta^{-n-1}M_t^n$ 在该子空间范数上绝对收敛获得；常数空间唯一谱值为1，故它是孤立简单谱值、投影 $\Pi^M$。乘法 $H_t:g\mapsto h_tg$ 在 $\mathcal B$ 上有界可逆，因为 $h_t$ 正且 Lipschitz、有正下界。由 $\mathcal L_t=\lambda_t H_tM_tH_t^{-1}$，主谱值 $\lambda_t$、其余谱模 $\le\kappa\lambda_t$、主投影 $H_t\Pi^M H_t^{-1}$ 恰为 $g\mapsto h_t\nu_t(g/h_t)$，剩余幂的算子范数至多 $\|H_t\|\|H_t^{-1}\|C(\lambda_t\kappa)^n$。
+
+</div>
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+对任意实 $t$，上一章给 $\lambda_t^{-N}\mathcal L_t^N\to\Pi_t$ 在 Lipschitz 算子范数下几何收敛，$\mu(\Pi_t1)=\nu_t(1/h_t)>0$，故 $N^{-1}\log\mu(\mathcal L_t^N1)\to\log\lambda_t$。固定 $t_0$，因为 $z\mapsto\mathcal L_z$ 整解析且在 $t_0$ 主谱点简单孤立，可照第170章用预解的 Neumann 摄动、两个分离圆周的 Riesz 投影构造解析主值和投影。连续本征向量从正 $h_{t_0}$ 出发在实参数小邻域仍为正；将它除以对应归一化 Markov 核正本征函数，最大最小值比较强制两个正本征值相同，因而各实邻域的对数谱分支拼接为 $\Lambda(t)$。局部谱分解给 $Z_N(z)=\lambda(z)^N[A(z)+O(\vartheta^N)]$、$A(t_0)=\mu(\Pi_{t_0}1)>0$，缩小邻域后取对数得到 $N\log\lambda(z)+\log A(z)+O(\vartheta^N)$；在更小邻域由 Cauchy 估计控制导数。原有限轨道倾斜的均值和方差分别是 $\log Z_N(t)$ 的一、二阶导数，故为 $N\Lambda'(t)+O(1)$、$N\Lambda''(t)+O(1)$。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+由 $M_tg=(\lambda_t h_t)^{-1}\mathcal L_t(h_tg)$，
+
+$$
+M_{t,s}g=M_t(e^{sf}g)=(\lambda_t h_t)^{-1}\mathcal L_{t+s}(h_tg).
+$$
+
+逆像乘积恒等式 $M_t(g\,U v)=(M_tg)v$ 给迭代 $M_{t,s}^Ng=M_t^N(e^{sS_N f}g)$。用 $\nu_t M_t=\nu_t$ 积分，得到平稳指数矩 $\nu_t(e^{sS_N f})=\nu_t(M_{t,s}^N1)$。谱相似变换使主值在 $s$ 小时为 $\lambda(t+s)/\lambda_t$；在0处主投影保持1，故积分前系数为1，局部解析谱分解给
+
+$$
+\log\nu_t(e^{sS_N f})=N[\Lambda(t+s)-\Lambda(t)]+O(1),
+$$
+
+且余项一、二阶导数有界。由于 $\nu_t$ 正向 $T$ 不变，$\nu_t(S_N f)=N\nu_t(f)$，一阶导数除以 $N$ 取极限得到 $\nu_t(f)=\Lambda'(t)$；二阶导数是 $\operatorname{Var}_{\nu_t}(S_N f)$，同样除以 $N$ 后趋 $\Lambda''(t)$。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+$f_t=f-\nu_t(f)$ 为中心化。$M_t$ 的 Lipschitz 谱隙给 $G_t=\sum_{j\ge1}M_t^j f_t$ 绝对收敛。设 $d=f_t+G_t-G_t\circ T$，由 $M_t G_t=G_t-M_tf_t$ 及 $M_t(G_t\circ T)=G_t$，有 $M_td=0$；因此 $\nu_t(d)=0$。不同时间的积利用转移和不变性，$i<j$ 时 $\nu_t[(d\circ T^i)(d\circ T^j)]=\nu_t[(M_t^{j-i}d)d]=0$。故 $\|S_N d\|_{L^2(\nu_t)}^2=N\nu_t(d^2)$。又 $S_N f_t=S_N d-G_t+G_t\circ T^N$，首尾项和的 $L^2$ 范数有界，所以除以 $N$ 的平方范数差由 Cauchy–Schwarz 趋0，得到 $\Lambda''(t)=\nu_t(d^2)$。
+
+如果为0，则 $d=0$ 在 $\nu_t$ 几乎处处。$d$ 连续且 $\nu_t$ 完整支持，若某点非零则有非空开邻域上 $|d|$ 有正下界，该邻域测度正，矛盾，因此点态等于0。于是 $f-\nu_t(f)=G_t\circ T-G_t$，在 $\mu$ 下用中心化及不变性得 $\nu_t(f)=0$，原 $f$ 为 Lipschitz 余边界。反之有界余边界使全部 $S_N f$ 统一有界，压力对每个实参数为0。如果去掉完整支持，只能从方差为0知道在 $\nu_t$ 的支持上满足余边界，不足以直接在另外的 $\mu$ 下使用同一关系。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+候选 $I$ 是连续仿射函数的上确界，因此凸、下半连续且由参数0给非负。设 $F=\|f\|_\infty$，则 $Z_N(t)\le e^{N|t|F}$，所以 $|x|>F$ 时 $I(x)=+\infty$，且下水平集紧。对闭集 $H$，只需覆盖紧集 $H_0=H\cap[-F,F]$，空集概率为0。取任意有限 $M<\inf_{H_0}I$，每点 $x$ 可选有限实参数 $t_x$ 满足 $t_x x-\Lambda(t_x)>M$；再选半径 $\epsilon>0$ 使减去 $|t_x|\epsilon$ 后仍大于 $M$。若 $A_N$ 落该邻域，$t_x A_N\ge t_x x-|t_x|\epsilon$，由指数 Markov 上界 $Z_N(t_x)e^{-N(t_x x-|t_x|\epsilon)}$。其速度 $N$ 的归一化对数上界小于 $-M$。有限子覆盖与概率并集界推出 $\limsup N^{-1}\log\mathbb P(A_N\in H_0)\le-M$。若下确界有限，取 $M$ 趋近；若为无穷则取 $M\to+\infty$。在支撑外 $I=+\infty$，所以所得不等式正是全部 $H$ 所需闭集上界。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+非退化情形中 $\Lambda'$ 由严格曲率严格递增，且 $\Lambda'(0)=0$、$\Lambda'$ 有界，故有限端点 $\alpha<0<\omega$。任意内部 $x$ 有唯一 $t$ 满足 $\Lambda'(t)=x$，凸性给 $I(x)=tx-\Lambda(t)$。由解答1，有限轨道倾斜下 $\mathbb E A_N\to x$、$\operatorname{Var}(A_N)=O(1/N)\to0$，故 $|A_N-x|<\epsilon$ 的倾斜概率趋1。恢复原概率得下界 $Z_N(t)e^{-N(tx+|t|\epsilon)}$ 乘上述倾斜概率；于是速度归一化的下极限 $\ge-I(x)-|t|\epsilon$，对任何含 $x$ 的开集，让 $\epsilon\downarrow0$ 得下界 $-I(x)$。
+
+由于 $t^{-1}\Lambda(t)$ 是 $\Lambda'$ 在从0到 $t$ 之间的平均，其在正负无穷分别趋 $\omega,\alpha$，所以区间之外 $I=+\infty$。如果端点 $I(\alpha)$ 有限，取内部点 $x_0$，$x_\epsilon=(1-\epsilon)\alpha+\epsilon x_0$，凸性给 $\limsup I(x_\epsilon)\le I(\alpha)$，下半连续性给 $\liminf I(x_\epsilon)\ge I(\alpha)$，右端点同理。故任何开集的有限速率点可由内部点直接取得或在该开集内逼近速率；内部点下界就足以给 $-\inf_G I$。若开集中没有有限速率点，目标下界 $-\infty$ 自动成立。余边界情形中 $S_N f$ 一致有界，$A_N$ 几乎处处甚至一致趋0；$\Lambda\equiv0$ 的 Legendre 速率只在0取0、其余为无穷，对含0的开集概率最终1，对不含0的闭集概率最终0，其他开闭情况的相应界显然，故同样有大偏差原理。
+
+</div>
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+归纳用 $M_t(g\cdot(v\circ T))=(M_tg)v$ 得 $V_u^ng=M_t^n(e^{iuS_nf}g)$。所以 $\|V_u^n g\|_\infty\le\|g\|_\infty$。对两起点距离 $d$，第172章耦合全成功事件满足失败概率 $\le Bd$，成功时各逆向第 $j$ 点距离 $\le\rho^j d$。因此成功时两个 $S_nf$ 的差模 $\le L_f\rho d/(1-\rho)$，终点函数差模 $\le\rho^n d\operatorname{Lip}g$。用 $|e^{iu a}-e^{iu b}|\le |u||a-b|$ 分离相位和函数差，失败时粗界为 $2\|g\|_\infty$。取耦合期望再除以 $d$ 得
+
+$$
+\operatorname{Lip}(V_u^ng)\le\rho^n\operatorname{Lip}g+
+(2B+|u|L_f\rho/(1-\rho))\|g\|_\infty.
+$$
+
+联合一致范数估计，得所有幂在 $\mathcal B$ 上的算子范数有同一有限上界，遂由谱半径公式 $r(V_u)=\lim_n\|V_u^n\|_{\mathcal B}^{1/n}\le1$。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+若 $r(V_u)=1$，谱非空紧，取模为1的谱点 $\zeta$。$\zeta_j=(1+j^{-1})\zeta$ 在谱外；若其预解范数小于 $|\zeta_j-\zeta|^{-1}$，Neumann 级数给 $\zeta I-V_u$ 可逆，矛盾。所以预解范数至少为 $j$。选单位向量使预解像范数至少为预解范数的一半，再归一化得到 $\|g_j\|_{\mathcal B}=1$、$\|(V_u-\zeta I)g_j\|_{\mathcal B}\to0$。固定 $n$ 时因子分解给 $\|V_u^n g_j-\zeta^ng_j\|_{\mathcal B}\to0$。由 Arzelà–Ascoli 抽一致收敛子列，极限 $g$ 仍 Lipschitz。若 $g=0$，取固定 $n$ 使 $\rho^n<1/2$，由上一解的估计知
+
+$$
+(1-\rho^n)\operatorname{Lip}g_j\le C_u\|g_j\|_\infty+o(1)\to0,
+$$
+
+使 $\|g_j\|_{\mathcal B}\to0$，矛盾。最后一致范数下 $V_u$ 有界，由近似本征式取极限得到非零 $g$ 满足 $V_ug=\zeta g$。这里确实得到 Lipschitz 本征向量且本征值在单位圆，而无需额外假定整个算子紧性。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+令 $M=\|g\|_\infty>0$，取最大点 $x$。本征式和正权概率平均给
+
+$$
+M=|\zeta g(x)|\le\sum_{Ty=x} w(y|x)|g(y)|\le M.
+$$
+
+和按计重逆像理解，每一权项正，故每个逆像都有 $|g(y)|=M$；递归到所有高阶逆像，借其稠密性及连续性得到 $|g|\equiv M$。再令 $\gamma=g/M$，则单位圆值 $e^{iuf(y)}\gamma(y)$ 的正权平均等于单位圆值 $\zeta\gamma(x)$。若有任何项不同，投影到平均方向实部严格小于1，从而平均模不可能为1。因此每个逆像项都等于平均，正是 $e^{iu f(y)}\gamma(y)=\zeta\gamma(Ty)$。逆向将该式在 $Ty=x$ 的所有项加权求和，则 $V_u\gamma(x)=\zeta\gamma(x)$，由解答1谱半径即1。没有必要要求 $\gamma$ 先具有实连续对数。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+对 $T^n p=p$ 的周期点，沿轨道连乘 $e^{iuf(T^j p)}\gamma(T^jp)=\zeta\gamma(T^{j+1}p)$，单位模非零因子相消，得 $e^{iuS_nf(p)}=\zeta^n$。设 $d_j=S_nf(p_j)-S_nf(p_0)\ne0$，$j=1,2$，则 $ud_j=2\pi k_j$。若 $u\ne0$，两整数 $k_1,k_2$ 均非零，故 $d_1/d_2=k_1/k_2\in\mathbb Q$。若实际比值无理，则矛盾，结合解答2–3排除全部非零频率的单位圆谱。构造例子：倍乘环面周期点数随返回时刻无界，商后仍有无界多个周期点，从而有三个互异有限周期轨道 $O_j$。取足够小的统一半径 $a>0$ 使它们的 $a$-邻域两两不交。用 $\phi_j(y)=\max(0,1-\operatorname{dist}(y,O_j)/a)$，令 $f_0=\phi_1+\sqrt2\phi_2$，则三条轨道上的观测值为 $0,1,\sqrt2$。若 $n$ 为三个周期的公倍数，两个差值是 $n,n\sqrt2$，比值无理。减去 $\mu(f_0)$ 后仍有同一差值，得中心化观测。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+在紧频率集 $K_0$ 上每点谱半径小于1，故对各点 $u_i$ 可找到正整数 $n_i$，使 $\|V_{u_i}^{n_i}\|<1/2$。乘法映射在 Lipschitz Banach 代数中连续，指数函数幂级数在有界参数上一致收敛于该范数，因此 $u\mapsto V_u$ 算子范数连续。相应邻域的同一 $n_i$ 阶幂满足 $\|V_u^{n_i}\|\le1/2$。紧性给有限子覆盖，设最长块 $m_0=\max n_i$。对于任意 $u\in K_0$ 选覆盖它的邻域，写 $n=qn_i+r$，$0\le r<n_i$。余数幂一致有界于 $C_0$（由解答1，且 $u$ 有界），所以
+
+$$
+\|V_u^n\|\le C_0 2^{-q}\le 2C_0 (2^{-1/m_0})^n.
+$$
+
+这里用 $q\ge n/m_0-1$，无需各邻域具有同一原始块长。紧集统一结论不涉及无界频率。
+
+</div>
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+若 $\Lambda''(t)=0$，第173章的全实零方差判据给 $f=G\circ T-G$，$G$ 实 Lipschitz，于是任意非零 $u$ 的 $\gamma=e^{iuG}$ 满足上一章乘法余边界，矛盾。倾斜定义直接给
+
+$$
+\chi_n(u)=e^{-iunm}Z_n(t+iu)/Z_n(t).
+$$
+
+由局部谱分离，$Z_n(t+iu)=e^{n\Lambda(t+iu)}C(t+iu)+O(r^n)$，$r<e^{\Lambda(t)}$；$C(t)=C_t>0$。复 Taylor 展开给指数差 $-\sigma^2u^2/2+O(|u|^3)$ 的实部至多 $-c u^2$（充分小频率）。除以分母的主阶并控制其相对几何误差，得 $|\chi_n(u)|\le C(e^{-cnu^2}+\theta^n)$。在 $u=v/\sqrt n$ 时系数趋1，指数趋 $-\sigma^2 v^2/2$，得到逐点高斯极限。远离零的有界闭频带内，上章统一幂衰减适用于 $V_u$；用 $Z_n(t+iu)=\lambda_t^n\mu(h_t V_u^n(1/h_t))$ 与 $Z_n(t)\sim C_t\lambda_t^n$，得 $|\chi_n(u)|\le C_M\theta_M^n$，常数与带内频率无关。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+傅里叶反演并取期望得到 $\sqrt n(2\pi)^{-1}\int_{-M}^{M}\widehat\phi(u)e^{-iub}\chi_n(u)\,du$。对 $\eta\le |u|\le M$，其模由 $\sqrt n C_M\theta_M^n\|\widehat\phi\|_1/(2\pi)\to0$ 控制。近零部分取 $v=u\sqrt n$，解答1的几何误差项积分至多 $C\sqrt n\,\theta^n\|\widehat\phi\|_\infty$，而主项由可积的 $C\|\widehat\phi\|_\infty e^{-cv^2}$ 控制且逐点趋 $\widehat\phi(0)e^{-\sigma^2v^2/2}$。支配收敛给该主项（域外补零）的 $L^1(dv)$ 收敛。乘上 $e^{-ivb/\sqrt n}$ 不改变 $L^1$ 误差范数，这就是平移一致性的来源。用高斯变换公式
+
+$$
+\frac1{2\pi}\int e^{-ivb/\sqrt n}e^{-\sigma^2v^2/2}\,dv=g_\sigma(b/\sqrt n)
+$$
+
+及 $\widehat\phi(0)=\int\phi$，即证明所述一致局部极限。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+$\phi_0=(\sin y/y)^2$ 有紧支撑三角形傅里叶变换：以所用约定，$1_{[-1,1]}$ 的逆变换为 $\sin y/(\pi y)$，取其平方即两个区间指标卷积乘相应常数。因此 $\widehat\phi_0(u)=\frac{\pi}{2}(2-|u|)_+$，$\int\phi_0=\pi$。$\phi_0$ 在 $[-1,1]$ 上有严格正下界，应用解答2于平移 $b+1/2$，便有 $\sup_b\sqrt n\,\mu_{n,t}(Y_n\in[b,b+1])\le C$（有限小样本扩大 $C$）。令 $K_R=R\phi_0(R\cdot)/\pi$，$\phi_R=K_R*\phi$，则它可用解答2且 $\int\phi_R=\int\phi$。由连续紧支撑 $\phi$ 的一致连续性和核的质量集中，$\phi_R\to\phi$ 一致。若支撑于 $[-L,L]$，则 $|y|>L+1$ 时 $|\phi_R(y)|\le\|\phi\|_1/[\pi R(|y|-L)^2]$。于是有限近区间的上确界误差趋0，远区间的误差上确界和由 $O(1/R)$ 控制，故
+
+$$
+\sum_{j\in\mathbb Z}\sup_{[j,j+1]}|\phi_R-\phi|\to0.
+$$
+
+单位区间质量界给 $\sqrt n\,\mathbb E_{n,t}|\phi_R(Y_n-b)-\phi(Y_n-b)|$ 不超过 $C$ 乘这个和，对 $b,n$ 一致。先固定 $R$ 取 $n\to\infty$，再取 $R\to\infty$，得到紧支撑连续测试的局部极限。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+对于区间 $[0,\ell]$，下方用在端点为零、在内部除两段短斜坡外为1的非负连续函数；上方用覆盖全闭区间为1并在两端外接短斜坡的连续函数。它们也夹住两端任意开放或闭合版本，且可使积分分别处于 $[\ell-\delta,\ell]$ 与 $[\ell,\ell+\delta]$。应用解答3结论，于任意 $b$ 的上下估计与目标 $\ell g_\sigma(b/\sqrt n)$ 的差不超过 $\delta\|g_\sigma\|_\infty+o(1)$，其中 $o(1)$ 对 $b$ 一致。令 $\delta\to0$ 得统一区间极限。对于任何固定 $\ell>0$，单点概率由所在闭区间概率控制，于是
+
+$$
+\limsup_n\sqrt n\sup_b\mu_{n,t}(Y_n=b)\le
+\ell\|g_\sigma\|_\infty.
+$$
+
+令 $\ell\downarrow0$，即最大原子质量为 $o(n^{-1/2})$。无需假设单次观测连续分布或已有密度。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+取 $0<x<\omega$ 及 $\Lambda'(t)=x$，则 $t>0$，$I(x)=tx-\Lambda(t)$。原概率倾斜恒等式为 $Z_n(t)e^{-tnx}\mathbb E_{n,t}[e^{-tY_n}1_{Y_n\ge0}]$。对任意固定 $R>0$，有限分割 $[0,R)$ 并以上下阶梯函数夹住 $e^{-ty}$。每个固定半开区间的 $\sqrt n$ 倍概率趋宽度乘 $g_\sigma(0)$；再缩小分割宽度，两个 Riemann 和趋于同一积分，故截断期望乘 $\sqrt n$ 趋 $g_\sigma(0)\int_0^R e^{-ty}\,dy$。尾部切成 $[R+j,R+j+1)$，由解答3单位区间界，归一化尾期望 $\le C e^{-tR}/(1-e^{-t})$。让 $R\to\infty$ 得完整归一化期望极限 $g_\sigma(0)/t$。结合 $Z_n(t)\sim C_t e^{n\Lambda(t)}$ 得
+
+$$
+\mu(S_nf/n\ge x)\sim \frac{C_t}{t\sqrt{2\pi n\Lambda''(t)}}e^{-nI(x)}.
+$$
+
+对 $x<0$ 在内部斜率区间，令观测变为 $-f$，其压力为 $\Lambda(-s)$，倾斜参数 $s=-t>0$、投影系数仍为 $C_t$，方差为 $\Lambda''(t)$，速率于 $-x$ 等于原 $I(x)$。所以左尾公式的分母为 $|t|$。解答4排除原子在归一化极限中的贡献，从而更换严格和非严格不等号不改变前因子。公式只用于固定非零内斜率和非格点观测，不能从这一计算直接推断端点或格点修正。
+
+</div>
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+复 Lipschitz 空间以一致范数加 Lipschitz 半范数作范数，乘法满足连续双线性估计 $\|gh\|_{\mathcal B}\le\|g\|_{\mathcal B}\|h\|_{\mathcal B}$。故 $e^{z^Tf}$ 幂级数在每个紧复参数域中绝对一致收敛于该代数范数，得到多变量整解析映射。$P$ 有界，乘法作用也连续，故 $\mathcal L_z=P(e^{z^Tf}\cdot)$ 多变量解析。由转移恒等式 $P(g(v\circ T))=(Pg)v$，归纳 $\mathcal L_z^Ng=P^N(e^{z^TS_Nf}g)$，对 $\mu$ 积分且取 $g=1$ 得指数矩式。对实 $t$，$t^Tf$ 是实 Lipschitz 势，第172章关于任意实权重的正函数锥论证直接适用于它（也可固定标量参数1并令观测为 $t^Tf$）。由此每个实向量参数都有正本征函数、简单正主谱值和归一化核的严格谱隙。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+固定 $t_0$，在围绕 $\lambda_{t_0}$ 及余谱分离的紧圆上利用算子值 Neumann 级数，得到局部解析谱投影及主本征值。秩1在小扰动下保持，正实参数处主值与正权重矩阵的唯一正主值相符。余谱幂统一指数界及 $C(z)=\mu(\Pi_z1)$ 在实点非零给
+
+$$
+\log Z_N(z)=N\log\lambda(z)+\log C(z)+O(\theta^N)
+$$
+
+在较小多圆盘成立。逐坐标 Cauchy 估计允许对误差作固定阶混合偏导。于是有限倾斜概率下，一阶偏导数为 $\mathbb E_{N,t}(S_N f)_i$，二阶为 $\operatorname{Cov}_{N,t}((S_N f)_i,(S_N f)_j)$，得到 $N\nabla\Lambda(t)+O(1)$、$N H_t+O(1)$。对 $\nu_t$，由相似变换 $M_t(e^{w^Tf}\cdot)=\lambda_t^{-1}h_t^{-1}\mathcal L_{t+w}h_t$，结合转移乘积恒等式及 $\nu_t M_t=\nu_t$，得 $\log\nu_t(e^{w^T S_Nf})=N[\Lambda(t+w)-\Lambda(t)]+O(1)$，其中一阶和二阶余导数有界。平稳性给 $\nu_t(S_N f)=N\nu_t(f)$，取导数知 $\nabla\Lambda(t)=\nu_t(f)$，$N^{-1}\operatorname{Cov}_{\nu_t}(S_Nf)\to H_t$。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+设 $m_t=\nu_t(f)$，$f_t=f-m_t$。谱隙在去常数 Lipschitz 空间上给 $G_t=\sum_{j\ge1}M_t^jf_t$ 绝对收敛。因此 $M_tG_t=G_t-M_tf_t$。又 $M_t(G_t\circ T)=G_t$，所以 $d_t=f_t+G_t-G_t\circ T$ 满足 $M_td_t=0$。对 $i<j$、分量 $r,s$，用平稳性与乘积恒等式，
+
+$$
+\nu_t[(d_{t,r}\circ T^i)(d_{t,s}\circ T^j)]
+=\nu_t[d_{t,r}(d_{t,s}\circ T^{j-i})]
+=\nu_t[(M_t^{j-i} d_{t,r})d_{t,s}]=0 .
+$$
+
+反序矩阵由转置也为零。同一时间为 Gram 矩阵 $\nu_t(d_t d_t^T)$，故 $S_N d_t$ 的协方差恰为 $N\nu_t(d_t d_t^T)$。又 $S_N f_t=S_N d_t-G_t+G_t\circ T^N$，余边界差统一有界。交叉项按 Cauchy–Schwarz 至多 $O(\sqrt N)$，差本身方差 $O(1)$；除以 $N$ 后趋0。应用解答2，即 $H_t=\nu_t(d_t d_t^T)$。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+若 $u\in\ker H_t$，由解答3 $0=u^TH_tu=\nu_t((u^Td_t)^2)$。完整支持与实连续性给 $u^Td_t\equiv0$。于是 $u^Tf-u^Tm_t=(u^TG_t)\circ T-u^TG_t$；对原 $\mu$ 积分，因逐坐标中心化和 $T_*\mu=\mu$，得 $u^Tm_t=0$。这正表明 $u^Tf$ 属于实 Lipschitz 余边界。反过来若 $u^Tf=g\circ T-g$，其轨道和在所有初点模一致有界，所以在任意 $\nu_t$ 下方差除以 $N$ 趋0。解答2得 $u^TH_tu=0$；由 Hessian 半正定知 $u\in\ker H_t$。故 Hessian 的核与固定余边界子空间 $\mathcal N$ 完全相同。对 $u\in\mathcal N$，$|u^TS_N f|\le2\|g\|_\infty$，因此 $Z_N(t+u)/Z_N(t)$ 在两个不依赖 $N$ 的严格正常数间。取 $N^{-1}\log$ 极限，得 $\Lambda(t+u)=\Lambda(t)$。所以限制到 $\mathcal N^\perp$ 上时，仅保留真正正定的 Hessian。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+对于固定 $u$，有限轨道倾斜的中心尺度特征函数等于
+
+$$
+\exp(-i\sqrt N\,u^Tm_t)\frac{Z_N(t+iu/\sqrt N)}{Z_N(t)}.
+$$
+
+由解答2的谱分解，其对数为 $N[\Lambda(t+iu/\sqrt N)-\Lambda(t)-iu^Tm_t/\sqrt N]$ 加前系数差及指数小余项。前系数差趋0，多变量解析 Taylor 展开给指数趋 $-u^TH_tu/2$。故特征函数趋中心 Gaussian 的特征函数；半正定矩阵允许退化，Lévy 定理仍适用。对 $\nu_t$ 由解答2的归一化谱公式同理。令 $\{n_j\}$ 为 $\mathcal N$ 的有限正交归一基，每个 $n_j^Tf=g_j\circ T-g_j$，于是 $|n_j^TS_Nf|\le2\|g_j\|_\infty$ 对所有 $N$、初点一致。压力沿 $\mathcal N$ 恒定给 $n_j^Tm_t=0$，所以退化投影的中心尺度范数 $O(N^{-1/2})$ 逐路径趋0。真正具有正方差各方向的空间恰为 $\mathcal N^\perp$，且与倾斜参数无关。
+
+</div>
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+Legendre 变换 $I(x)=\sup_t(\langle t,x\rangle-\Lambda(t))$ 为连续仿射函数的上确界，故凸、下半连续。取 $t=0$ 且 $\Lambda(0)=0$ 得 $I\ge0$；由凸性及 $\nabla\Lambda(0)=0$ 知 $\Lambda(t)\ge0$，故 $I(0)=0$。由 $\|A_N\|\le F$，指数矩 $Z_N(t)\le e^{N F\|t\|}$，所以 $\Lambda(t)\le F\|t\|$。若 $\|x\|>F$，取 $t=r x/\|x\|$、$r\to\infty$，则 $\langle t,x\rangle-\Lambda(t)\ge r(\|x\|-F)\to\infty$，故球外速率无穷。有限下水平集因下半连续而闭，包含在紧球中，故紧。有效定义域是所有有限下水平集的并，虽凸却不必闭；接下来的证明只需内部及有限速率边界的逼近，而无须定义域本身闭合。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+若 $x=\nabla\Lambda(t)$，由凸性切线下界，对任意 $v$ 有 $\langle v,x\rangle-\Lambda(v)\le\langle t,x\rangle-\Lambda(t)$，故 $I(x)$ 有限且在 $t$ 处取得上确界。Hessian 严格正定，由逆函数定理梯度在 $t$ 附近的像含 $x$ 的开邻域，所以 $x$ 在定义域内部。反过来取内部点 $x$，选 $\delta>0$ 使 $v_{j,\pm}=x\pm\delta e_j$ 全部属于定义域，令 $M=\max I(v_{j,\pm})$。定义式给 $\Lambda(t)-\langle t,x\rangle\ge\max_{j,\pm}[\langle t,\pm\delta e_j\rangle-I(v_{j,\pm})]\ge\delta\|t\|/\sqrt d-M$。故该函数强制且连续，有极小点；严格正定 Hessian 给唯一性，一阶条件 $\nabla\Lambda(t)=x$。由逆函数定理，内部对应的 $t(x)$ 光滑，且 $I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。微分时与 $dt$ 有关项由 $\nabla\Lambda(t(x))=x$ 恰抵消，所以 $\nabla I(x)=t(x)$，再微分恒等式 $\nabla\Lambda(t(x))=x$ 得 $\nabla^2 I(x)=H_{t(x)}^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+闭集 $H$ 与支撑球交得紧集 $H_0$；若为空原概率为0。取任意有限 $M_0<\inf_{x\in H_0}I(x)$，对每个 $x\in H_0$ 选有限 $t_x$ 使 $\langle t_x,x\rangle-\Lambda(t_x)>M_0$。选小 $\epsilon_x$ 保持
+
+$$
+\langle t_x,x\rangle-\|t_x\|\epsilon_x-\Lambda(t_x)>M_0.
+$$
+
+由 Markov，在球中 $\langle t_x,A_N\rangle\ge\langle t_x,x\rangle-\|t_x\|\epsilon_x$，因此概率 $\le Z_N(t_x)e^{-N(\langle t_x,x\rangle-\|t_x\|\epsilon_x)}$，其归一化对数上界严格小于 $-M_0$。紧性选有限个球覆盖，联合概率至多各球之和，有限项数的对数除以 $N$ 趋零，于是闭集上界 $\le-M_0$。令 $M_0$ 向有限下确界趋近，或在下确界无穷时让 $M_0$ 任意增大；因为球外速率无穷，结果即 $-\inf_H I$。此步骤确实允许每个局部球使用不同倾斜方向。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+对于内部点 $x$，解答2给有限参数 $t$ 使 $\nabla\Lambda(t)=x$，且 $I(x)=\langle t,x\rangle-\Lambda(t)$。第176章的倾斜矩公式说明 $\mathbb E_{N,t}\|A_N-x\|^2\to0$，所以任意固定小球倾斜概率趋1。原概率反倾斜为
+
+$$
+Z_N(t)\mathbb E_{N,t}\big[e^{-N\langle t,A_N\rangle}1_{\|A_N-x\|<\epsilon}\big]
+\ge Z_N(t)e^{-N(\langle t,x\rangle+\|t\|\epsilon)}
+\mu_{N,t}(\|A_N-x\|<\epsilon).
+$$
+
+取对数除 $N$ 的下极限，再缩小球，得任一含 $x$ 开集的下界至少 $-I(x)$。若 $x$ 为有限速率边界点，取任意固定内部点 $x_0$ 并令 $x_\delta=(1-\delta)x+\delta x_0$。因为内部有一个小球，且定义域凸，$(1-\delta)x+\delta B(x_0,r)$ 是包含于定义域的开球，故 $x_\delta$ 在内部。凸性给 $I(x_\delta)\le(1-\delta)I(x)+\delta I(x_0)$，下半连续性给反向下极限，故 $I(x_\delta)\to I(x)$。对于含 $x$ 的开集，$x_\delta$ 最终仍在其中，内部下界趋于 $-I(x)$。任意开集若速率下确界有限，可选取处于定义域的点逼近它，得到所求下界；若下确界无穷则平凡成立。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+令 $\mathcal V=\mathcal N^\perp$。若 $x$ 有非零退化投影，沿该投影方向增大参数，因压力保持不变，原 Legendre 变换为无穷；若 $x\in\mathcal V$，原上确界恰为限制参数的上确界 $I_{\mathcal V}(x)$。投影平均 $B_N$ 与 $A_N$ 距离 $\le C/N$，因为有限退化基的轨道和各自有界。对闭 $H$，任意 $\epsilon>0$ 时充分大的 $N$ 有事件包含 $\{A_N\in H\}\subset\{\operatorname{dist}(B_N,H)\le\epsilon\}$；投影空间再交紧支撑球应用闭上界。让 $\epsilon\downarrow0$，紧集递减，由速率下半连续性，其速率下确界趋于交集的下确界：若不然，沿递减集取有界且偏小速率的子列，再抽紧聚点即矛盾。结果为 $-\inf_{H}I_{\rm full}$。对开集 $G$，任取 $x\in G\cap\mathcal V$ 且速率有限，选球 $B(x,\epsilon)\subset G$。充分晚事件 $\{B_N\in B(x,\epsilon/2)\}$ 包含于 $\{A_N\in G\}$，故投影开下界至少 $-I_{\mathcal V}(x)$；取下确界即可。若该交集中不存在有限速率点，下界平凡。若 $\mathcal V=\{0\}$，原平均一致趋0，速率在0为0其余为无穷，闭集不含0最终概率0，开集含0最终概率1，剩余情形均自动满足正确不等式。
+
+</div>
+
+## 第一百七十八章
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+紧空间上的所有概率弱紧，$T$ 连续使不变性 $\nu(g\circ T)=\nu(g)$ 对每个连续 $g$ 在弱极限下保持，故不变概率是闭子集而紧。它非空（含 $\mu$）且凸，映射 $\nu\mapsto\nu(f)$ 连续仿射，所以 $\mathcal R_f$ 紧凸非空。由轨道和分割，$M_{n+m}(t)\le M_n(t)+M_m(t)$，且 $|M_n(t)|$ 至多常数乘 $n$。固定 $k$，写 $n=qk+r$，$0\le r<k$，得 $M_n\le q M_k+M_r$（约定 $M_0=0$），故 $\limsup M_n/n\le M_k/k$；取所有 $k$ 下确界，结合显然的下极限界，证明次可加极限存在等于下确界。任意不变概率有 $\nu(t\cdot f)=\nu(t\cdot S_n f)/n\le M_n/n$，故 $\beta(t)\le\lim M_n/n$。取最大点 $x_n$ 的经验概率，弱极限存在，且对每个连续 $g$，经验概率的 $\nu_n(g\circ T-g)=[g(T^nx_n)-g(x_n)]/n\to0$，所以极限不变。其 $t\cdot f$ 积分为 $\lim M_n/n$，即不超过 $\beta(t)$，于是等号成立。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+对两目标 $x,y$ 选复平面代表 $\zeta,\eta$，使 $|\zeta-\eta|=d_Q(x,y)$。用同一格商代表 $\lambda$ 配对计重的 $n$ 级逆像 $u,v$，沿 $j$ 步正向后的复平面差长为 $|c|^{j-n}|\zeta-\eta|$，取商距离只会减小，故 $d_Q(T^ju,T^jv)\le\rho^{n-j}D_Q$。Lipschitz 观测求和得 $\|S_nf(u)-S_nf(v)\|\le L_f D_Q\sum_{\ell=1}^n\rho^\ell\le C_0$，$C_0=L_f D_Q\rho/(1-\rho)$。将终点为 $T^n u_*$ 的最大轨道起点 $u_*$ 与任意终点的逆像配对，可找到至少一个计重索引的指数贡献不小于 $e^{M_n(t)-C_0\|t\|}$。每索引权重 $D^{-n}$，其余贡献非负；反向所有指数贡献至多 $e^{M_n(t)}$，故
+$D^{-n}e^{M_n(t)-C_0\|t\|}\le\mathcal L_t^n1(y)\le e^{M_n(t)}$。积分 $\mu$ 即给 $Z_n(t)$ 的同样界。对数除 $n$ 并用解答1的支撑函数极限及压力极限，得 $\beta(t)-\log D\le\Lambda(t)\le\beta(t)$。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+若 $a\in\mathcal R_f$，对任意 $t$ 有 $\langle t,a\rangle\le\beta(t)$，而解答2给 $\Lambda(t)\ge\beta(t)-\log D$，故所有 $\langle t,a\rangle-\Lambda(t)\le\log D$，取上确界即 $I(a)\le\log D$；取 $t=0$ 得 $I(a)\ge0$。若 $a\notin\mathcal R_f$，设 $p$ 是最近点，令 $t=a-p$。闭凸集投影性质给 $\langle t,b-p\rangle\le0$ 对 $b\in\mathcal R_f$，且 $p$ 本身在其中，故 $\beta(t)=\langle t,p\rangle$，差 $\langle t,a\rangle-\beta(t)=\|a-p\|^2>0$。取 $qt$（$q>0$），利用 $\beta(qt)=q\beta(t)$ 及压力上界，得到速率下界 $q\|a-p\|^2\to+\infty$。所以定义域恰为旋转集、闭紧且全域有限。有退化方向 $v\in\mathcal N$ 时，第176章给 $v\cdot f$ 是连续余边界，任意不变概率积分为0，所以旋转集均与 $v$ 正交，落在 $\mathcal V=\mathcal N^\perp$。第177章有效空间内梯度像为有限域内部（此处为旋转集的相对内部），维数为0时旋转集仅有0，且 $I(0)=0$。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+对任给 $x=\pi[\zeta]$，取格点 $\lambda$ 距 $(c^n-1)\zeta$ 至多 $r_\Lambda$，置 $\zeta'=\lambda/(c^n-1)$、$p=\pi[\zeta']$。于是 $[c^n\zeta']=[\zeta']$，即 $T^np=p$。代表差为
+
+$$
+|\zeta-\zeta'|\le\frac{r_\Lambda}{|c^n-1|}
+\le\frac{r_\Lambda\rho^n}{1-\rho}.
+$$
+
+第 $j$ 步正向距离至多 $|c|^j$ 乘该初始代表差，故至多 $r_\Lambda\rho^{n-j}/(1-\rho)$，取商最短距离只会减小它。求观测和差，得到
+$\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f r_\Lambda\rho/(1-\rho)^2=C_1$。除以 $n$ 即 $C_1/n$ 闭合误差。因周期经验概率不变，$A_n(p)\in\mathcal R_f$，所以有限轨道平均到旋转集的距离亦不超过该界。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+令 $K_n=\operatorname{conv}\mathcal R_n^{\rm per}$，因各周期概率均不变，$K_n\subset\mathcal R_f$。任取 $\nu\in\mathcal M_T$、$a=\nu(f)$，有 $a=\nu(A_n)$。对任意单位向量 $t$，$\langle t,a\rangle\le\max_x\langle t,A_n(x)\rangle\le\max_{b\in K_n}\langle t,b\rangle+C_1/n$，最后使用解答4。若 $a$ 与 $K_n$ 距离为 $d>0$，令 $p=P_{K_n}a,t=(a-p)/d$，则 $t\cdot a-\max_{b\in K_n}t\cdot b=d$，故 $d\le C_1/n$。包含关系给另一方向距离为零，所以 Hausdorff 界成立。要证明实际周期旋转向量稠密，任取 $a\in\mathcal R_f$ 和 $\delta>0$，解答3得 $I(a)<\infty$，第177章开集下界说明球 $B(a,\delta/2)$ 的轨道平均事件概率归一化对数下极限有限，故充分大 $n$ 下事件非空，取 $x_n$ 在事件中。应用解答4得周期点 $p_n$，其旋转向量距 $a$ 至多 $\delta/2+C_1/n<\delta$。这样对任意固定 $\delta$ 均可在充分大每个 $n$ 实现逼近。这个定性逼近用到大偏差事件，未给其非空所需长度关于 $\delta$ 的精确界；$C_1/n$ 则是闭合及凸包逼近率，不能直接当作不取凸包的逼近率。
+
+</div>
+
+## 第一百七十九章
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+由于 $c\Lambda\subset\Lambda$，有 $(c^n\mp1)\Lambda\subset\Lambda$，且非零。两格网分别为 $(c^n\mp1)^{-1}\Lambda/\Lambda$，指数即面积比 $|c^n\mp1|^2$。将半开基本平行四边形 $Q_\Lambda$ 乘 $(c^n\mp1)^{-1}$，得到细格基本区域；对其格商代表作平移，在环面上划分全部区域（重合仅可能在零测边界），每区归一面积为 $1/|G_n^\pm|$。从区域的格网代表 $g$ 到区域内任一点 $z$ 的提升偏移不超过 $R_\Lambda/|c^n\mp1|\le R_\Lambda\rho^n/(1-\rho)$。沿正向 $j$ 步商距不超过该值乘 $|c|^j$，故和观测差至多 $C_2=L_f R_\Lambda\rho/(1-\rho)^2$。于是区域上指数权重介于 $e^{-C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 与 $e^{C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 之间。对等权区域积分求和，利用 $\mu$ 是环面归一面积推前，给 $e^{-C_2\|t\|}W_n^\pm(t)\le Z_n(t)\le e^{C_2\|t\|}W_n^\pm(t)$。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+符号商识别 $[\zeta]$ 与 $[-\zeta]$，故 $T^n\pi[\zeta]=\pi[\zeta]$ 恰当 $[c^n\zeta]=\pm[\zeta]$，即 $\zeta$ 落在两套格网之一。每个球面点的环面纤维至多2个点，每个环面点在两套列表中至多各出现一次，所以球面点的重复次数 $m_p$ 在1到4之间。设每点正权重 $w_p=e^{\langle t,S_n f(p)\rangle}$。总归一重复和为 $\widetilde W_n=(\sum_p m_p w_p)/(\sum_p m_p)$，不同点和为 $W_n=(\sum_p w_p)/|F_n|$。因此二者比在 $[1/4,4]$。解答1的乘法界对两格网归一和的加权平均 $\widetilde W_n$ 仍成立，故 $|\log W_n-\log Z_n|\le C_2\|t\|+\log4$。固定 $t$ 除以 $n$ 取极限得 $\Lambda(t)$。未归一指数和为 $|F_n|W_n$；因合计格网数 $2(D^n+1)$ 与 $|F_n|$ 相差至多因子4，得 $\lim n^{-1}\log |F_n|=\log D$，所以未归一压力为 $\Lambda(t)+\log D$。这里计的是满足 $T^np=p$ 的不同点，并未删去短周期点。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+由 $I(a)=\sup_v(v\cdot a-\Lambda(v))$ 得所有 $u\cdot a-I(a)\le\Lambda(u)$。反取 $a=\nabla\Lambda(u)$，压力凸性给 $\Lambda(v)\ge\Lambda(u)+a\cdot(v-u)$，故速率恰为 $u\cdot a-\Lambda(u)$，而且有限，所以该斜率属于旋转集。由此 $\Lambda(u)=\max_{a\in\mathcal R_f}(u\cdot a-I(a))$。设 $G(q)=q\beta(t)-\Lambda(qt)$，代入得到 $G(q)=\min_{a\in\mathcal R_f}[I(a)+q(\beta(t)-t\cdot a)]$。暴露面 $\mathcal F_t$ 紧非空、$I$ 下半连续且全域有限，故最小值 $\iota_t$ 存在。取面上最小点得到 $0\le G(q)\le\iota_t$，所有被取最小的仿射函数斜率非负，所以 $G$ 非减、凹、有极限。其极小点可取 $a_q=\nabla\Lambda(qt)$，因 $I(a_q)\ge0$ 得 $0\le\beta(t)-t\cdot a_q\le\iota_t/q$（$q>0$），故任意聚点 $a_\infty$ 在面上。下半连续性给沿聚点子列 $\lim G(q)\ge\liminf I(a_q)\ge I(a_\infty)\ge\iota_t$，故全路径极限恰 $\iota_t$。即 $\Lambda(qt)=q\beta(t)-\iota_t+o(1)$。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+解析压力给 $G'(q)=\beta(t)-\langle t,a_q\rangle$；后者非负，因为 $a_q$ 属旋转集。由解答3的凹性，导数非增。因此 $0\le(q/2)G'(q)\le G(q)-G(q/2)\to0$，即所求更快方向缺陷。由 $a_q$ 的切线等号，$I(a_q)=q\langle t,a_q\rangle-\Lambda(qt)=G(q)-q G'(q)\to\iota_t$。任一聚点在暴露面内，且下半连续性给 $I(a_\infty)\le\iota_t$，由面上最小值定义反向亦成立。若面上取得 $\iota_t$ 的点唯一，由紧性及全部聚点相同知全族 $a_q$ 收敛该点；暴露面为单点时自然满足。若最小点不唯一，此证明不决定是否仍有唯一极限，也不证明所有最小点都作为聚点出现。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+第176章给归一化加权转移的平稳概率 $\nu_{qt}$ 为 $T$-不变，且 $\nu_{qt}(f)=a_q$。由紧概率空间的弱紧性，任意 $q_\ell\to\infty$ 有子列弱极限 $\nu_\infty$。因 $T$ 连续，对连续 $g$ 可传递等式 $\nu_{qt}(g\circ T)=\nu_{qt}(g)$，所以极限不变。$f$ 连续又使子列的旋转向量趋 $\nu_\infty(f)$，由解答4任一该聚点在 $\mathcal F_t$ 且取最小速率，故 $\langle t,\nu_\infty(f)\rangle=\beta(t)$、$I(\nu_\infty(f))=\iota_t$。若使方向平均达到 $\beta(t)$ 的不变概率唯一，全部弱聚点等于它，于是全族弱收敛。旋转向量的唯一性仅意味着这些概率对有限个观测分量积分相同，不代表对所有连续函数的积分相同。例如 $f\equiv0$ 时所有概率的旋转向量都为0，而映射的固定点概率与原平衡概率可以不同。故斜率唯一不足以推出概率唯一。
+
+</div>
+
+
+## 第一百八十章
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+从 $\operatorname{Lip}(\log h_t)\le K_t=L_f\rho\|t\|/(1-\rho)$ 得任意两点函数值比在 $[e^{-K_tD_Q},e^{K_tD_Q}]$ 内。固定 $x$ 对第二点按 $\mu$ 积分，利用 $\mu(h_t)=1$，即得 $e^{-K_tD_Q}\le h_t(x)\le e^{K_tD_Q}$。归一化恒等式 $\mathcal L_t=\lambda_t h_t M_t h_t^{-1}$ 给 $\mathcal L_t^n1=\lambda_t^n h_t M_t^n(1/h_t)$。由于 $M_t$ 保持常数及正性，$M_t^n(1/h_t)$ 也在相同上下界内。再乘 $h_t$ 并积分：
+
+$$
+e^{-K_tD_Q}\lambda_t^n\le Z_n(t)\le e^{K_tD_Q}\lambda_t^n .
+$$
+
+取对数得到 $|\log Z_n(t)-n\Lambda(t)|\le C_0\|t\|$，$C_0=D_QL_f\rho/(1-\rho)$。第179章的格网和不同周期点比较为 $|\log W_n(t)-\log Z_n(t)|\le C_2\|t\|+\log4$，三角不等式给周期矩误差 $|\log W_n(t)-n\Lambda(t)|\le(C_0+C_2)\|t\|+\log4$。两界均适于每个 $n,t$，所以对任意 $\|t_n\|=o(n)$，除 $n$ 后误差趋0，不需关于 $t_n$ 的统一谱间隙。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+在原环面均匀取 $u$，独立取符号 $\pm$，概率为相应格网点数占两个格网点数总和的比例。等面积基本区域给出格网点 $g^\pm(u)$，其条件分布准确均匀于对应格网。第179章轨道和振荡估计给 $\|A_n(\pi u)-A_n(\pi g^\pm(u))\|\le C_2/n$。第二个球面点的概率 $\widetilde\eta_n$ 按格网索引计重；不同点 $p$ 的出现次数 $r_p$ 在1至4间，因为符号商纤维至多2且有两套格网。故 $\widetilde\eta_n(\{p\})/\eta_n(\{p\})=r_p/(\sum r_p/|F_n|)\in[1/4,4]$。
+
+若第二点轨道平均在闭集 $F$，第一点平均必在 $F^{C_2/n}$，故 $\eta_n(A_n\in F)\le4\widetilde\eta_n(A_n\in F)\le4\mu(A_n\in F^{C_2/n})$。若第一点在 $G_{-C_2/n}$，第二点平均必仍在开 $G$，故 $\eta_n(A_n\in G)\ge\frac14\widetilde\eta_n(A_n\in G)\ge\frac14\mu(A_n\in G_{-C_2/n})$。这样比较了事件概率，而不必将示性函数近似成 Lipschitz 函数。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+任取固定 $\delta>0$，足够大 $n$ 有 $C_2/n<\delta$，从上一题闭集比较及原测度大偏差得
+
+$$
+\limsup_n n^{-1}\log\eta_n(A_n\in F)\le-\inf_{F^\delta} I .
+$$
+
+随 $\delta\downarrow0$，右式的下确界非减且不超过 $\inf_F I$。如果非减极限严格小于后者，则可取 $\delta_j\downarrow0$ 以及 $a_j\in F^{\delta_j}$，$I(a_j)$ 有统一有限上界且其上极限小于 $\inf_F I$；良好速率的紧水平集给聚点 $a\in F$（$F$ 闭），由下半连续性 $I(a)\le\liminf I(a_j)<\inf_F I$，矛盾。若 $\inf_F I=+\infty$ 而左极限有限，完全相同的紧性论证也矛盾。因此下确界收敛，上界成立。
+
+对开 $G$ 和任意 $a\in G$，取 $r>0$ 使 $B(a,r)\subset G$，当 $C_2/n<r/2$，$B(a,r/2)\subset G_{-C_2/n}$。用原测度开集下界及上一题，
+
+$$
+\liminf_n n^{-1}\log\eta_n(A_n\in G)
+\ge-\inf_{B(a,r/2)}I\ge-I(a).
+$$
+
+在 $a\in G$ 上取上确界，得 $-\inf_G I$，若其中无有限速率点则下界平凡。速率函数仍是原良好速率，因此得完整大偏差原理。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+设 $\varphi(a)=t^Ta$，所有轨道平均落在固定紧球 $K$。对任意闭集 $F$，在 $K$ 上以有限个长度 $\epsilon$ 的闭区间 $[v_j,v_j+\epsilon]$ 覆盖 $\varphi$ 值域。令 $F_j=F\cap K\cap\{\varphi\in[v_j,v_j+\epsilon]\}$，则各为闭集。未归一加权事件至多为 $\sum_j e^{n(v_j+\epsilon)}\eta_n(A_n\in F_j)$。有限和上指数取最大，利用上一题可得上指数不超过
+
+$$
+\max_j(v_j+\epsilon-\inf_{F_j}I)\le\sup_{a\in F}(\varphi(a)-I(a))+\epsilon.
+$$
+
+令 $\epsilon\downarrow0$。对开 $G$，取任意 $a\in G$、有限 $I(a)$，找含 $a$ 的小开集 $V\subset G$ 使 $\varphi\ge\varphi(a)-\epsilon$。未归一加权事件至少为 $e^{n(\varphi(a)-\epsilon)}\eta_n(A_n\in V)$，下指数至少为 $\varphi(a)-\epsilon-\inf_VI\ge\varphi(a)-\epsilon-I(a)$，再让 $\epsilon$ 趋零并优化 $a$。由 $n^{-1}\log W_n(t)\to\Lambda(t)$，归一化后速率为 $I_t(a)=I(a)-t^Ta+\Lambda(t)$；其有限水平集在紧 $\mathcal R_f$ 上闭，故仍良好。凸共轭定义给非负性，$I_t(a)=0$ 当且仅当 $\Lambda(u)\ge\Lambda(t)+a^T(u-t)$ 对所有 $u$，即 $a\in\partial\Lambda(t)$。全实解析性给 $\partial\Lambda(t)=\{\nabla\Lambda(t)\}$，所以零点唯一。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+$N_n(E)=|F_n|\eta_n(A_n\in E)$，而 $|F_n|=D^n+1$ 故 $n^{-1}\log|F_n|\to\log D$。直接将第三题上下界分别加上 $\log D$，得到所需开闭集点数指数界。对准确最小周期点，$N_n^{\mathrm{ex}}(E)\le N_n(E)$，所以闭集上界保持。若 $a_0=\inf_G I<\frac12\log D$，取 $\epsilon>0$ 使 $\log D-a_0-\epsilon>\frac12\log D$。原开集下界给足够大 $n$ 时 $N_n(G)\ge\exp(n(\log D-a_0-\epsilon))$。任何最小周期真整除 $n$ 的点属于某个 $F_d$，其中 $d\le n/2$；这样的因子不超过 $n$ 个，故要扣除的点数至多 $n(D^{n/2}+1)$，其与上述下界之比趋零。由此
+
+$$
+N_n^{\mathrm{ex}}(G)\ge e^{n(\log D-a_0-\epsilon)}(1-o(1)).
+$$
+
+取对数下极限并令 $\epsilon\downarrow0$，得准确周期的开集下界。每条准确周期轨道包含恰 $n$ 个点，所有点的 $A_n$ 相同，故轨道计数是准确点数除以 $n$，指数不变。如果 $a_0\ge\frac12\log D$，粗略扣除可能大于已证明的总点数下界，不能由这一论证得出同样结论。
+
+</div>
+
+## 第一百八十一章
+
+<div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
+
+从上章全参数界，对两种基准概率定义 $L_n(u)=n^{-1}\log\zeta_n(e^{nu^TA_n})$，有 $|L_n(u)-\Lambda(u)|\le(C\|u\|+\log4)/n$。设 $G(q)=q\beta-\Lambda(qt)$，$G_n(q)=q\beta-L_n(qt)$，那么
+
+$$
+|G_n(q_n)-G(q_n)|\le(Cq_n\|t\|+\log4)/n=o(1).
+$$
+
+第179章给 $G(q_n)\to\iota$ 因 $q_n\to\infty$。于是 $G_n(q_n)\to\iota$，即 $L_n(q_nt)=q_n\beta-\iota+o(1)$。同样 $q_n/2\to\infty$ 且 $(q_n/2)/n\to0$，也有 $G_n(q_n/2)\to\iota$。条件 $q_n/n\to0$ 保障有限长度误差为 $o(1)$；若参数按 $n$ 量级增长，现有估计只给常数级误差，不能凭它得到同一精确常数项。这里不是将两个固定参数的极限形式上交换。
+
+</div>
+
+<div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
+
+对有界观测指数矩微分，得 $\nabla L_n(q_nt)=\mathbb E_{n,q_nt}A_n=m_n$；故 $G_n'(q_n)=\beta-t^Tm_n$。$L_n$ 由对数矩凸性为凸，所以 $G_n$ 凹。用凹函数割线在右端的导数不大于割线斜率，
+
+$$
+\frac{q_n}{2}(\beta-t^Tm_n)\le G_n(q_n)-G_n(q_n/2)\to0 .
+$$
+
+周期情形 $A_n(p)$ 恰为 $p$ 对应不变周期经验概率的平均，因此其方向分量至多 $\beta$，方向缺陷非负。对于原测度，由格网耦合可为几乎处处的点配一个周期点，使平均距离至多 $C_2/n$，因此 $t^TA_n\le\beta+C_2\|t\|/n$。这给在任意倾斜下仍有 $\beta-t^Tm_n\ge-C_2\|t\|/n$；乘以 $q_n$ 后下界趋0。合上界即所求。非周期轨道的有限时间经验概率并非严格不变，故不能直接要求其平均落在旋转向量集内，原有限轨道方向缺陷的下界才会出现负误差。
+
+</div>
+
+<div data-mb-solution="ch181-ex03-answer" data-mb-for="ch181-ex03">
+
+固定 $Q$，令 $\varphi(a)=-Q\delta(a)$。所有 $A_n$ 在紧球 $K$ 中，$\varphi$ 连续有界；用有限长度 $\epsilon$ 的闭区间 $[v_j,v_j+\epsilon]$ 覆盖其值域。对每片 $F_j=F\cap K\cap\{\varphi\in[v_j,v_j+\epsilon]\}$，指数权上界为 $e^{n(v_j+\epsilon)}$，由基准概率闭集上界，未归一加权事件上指数至多 $\max_j(v_j+\epsilon-\inf_{F_j}I)\le -\inf_F(I+Q\delta)+\epsilon$，让 $\epsilon\downarrow0$ 即得。
+
+再令 $J(Q)=\inf_F(I+Q\delta)$。有限域为紧旋转集，且其上 $\delta\ge0$，所以 $J(Q)$ 非减。若 $F\cap\mathcal F_t$ 非空，$J(Q)\le\inf_{F\cap\mathcal F_t}I$。若 $Q_j\to\infty$ 时 $J(Q_j)$ 保持有限，取 $a_j\in F\cap\mathcal R_f$ 使 $I(a_j)+Q_j\delta(a_j)\le J(Q_j)+1/j$。利用 $I\ge0$ 得 $\delta(a_j)\to0$，紧性抽取 $a_j\to a\in F\cap\mathcal F_t$，且下半连续性给
+
+$$
+\liminf_j J(Q_j)\ge \liminf_j I(a_j)\ge I(a)\ge\inf_{F\cap\mathcal F_t}I.
+$$
+
+若面交集为空，则有限极限不可能（否则得到上述聚点），所以极限为 $+\infty$。若交集非空，速率在旋转集有限，结合下界、上界得到精确极限。这也涵盖 $F\cap\mathcal R_f$ 为空时每个下确界都为 $+\infty$。
+
+</div>
+
+<div data-mb-solution="ch181-ex04-answer" data-mb-for="ch181-ex04">
+
+将概率写成
+
+$$
+\zeta_{n,q_nt}(A_n\in F)
+=\frac{\zeta_n({\bf1}_{A_n\in F}e^{-nq_n\delta(A_n)})}
+{\zeta_n(e^{-nq_n\delta(A_n)})}.
+$$
+
+分母对数除以 $n$ 为 $-G_n(q_n)\to-\iota$。固定 $Q$，晚时 $q_n\ge Q$，且在两种基准概率下 $\delta(A_n)\ge-\kappa/n$，$\kappa=C_2\|t\|$（周期可以取0）。于是指数因子比较 $e^{-nq_n\delta(A_n)}\le e^{\kappa(q_n-Q)}e^{-nQ\delta(A_n)}$。因 $q_n/n\to0$，该因子在速度 $n$ 下无贡献，加上上一题固定权闭集上界得
+
+$$
+\limsup_n n^{-1}\log\zeta_{n,q_nt}(A_n\in F)\le\iota-J(Q).
+$$
+
+让 $Q\to\infty$ 用第三题结论，得到 $\iota-\inf_{F\cap\mathcal F_t}I$。令 $F=\{a:\operatorname{dist}(a,\mathcal M_t)\ge\epsilon\}$，这是与最小速率集不交的闭集。如果面上的交集非空，紧性和下半连续性使最小值存在且严格大于 $\iota$（否则极小点在 $\mathcal M_t$ 中）；若为空，右侧为负无穷。故任意 $\epsilon>0$ 都有严格负的上指数，意味着存在 $c_\epsilon>0$ 使足够大 $n$ 时偏离事件概率至多 $e^{-c_\epsilon n}$。这里没有给一般开集的下界。
+
+</div>
+
+<div data-mb-solution="ch181-ex05-answer" data-mb-for="ch181-ex05">
+
+最优集合 $\mathcal M_t$ 非空紧凸，因为是凸下半连续 $I$ 在紧凸暴露面 $\mathcal F_t$ 上的极小点集。距离函数是凸的：若 $u,v$ 最近点分别为 $p_u,p_v$，则 $(1-s)p_u+sp_v\in\mathcal M_t$，故 $\operatorname{dist}((1-s)u+sv,\mathcal M_t)\le(1-s)\operatorname{dist}(u,\mathcal M_t)+s\operatorname{dist}(v,\mathcal M_t)$。Jensen 不等式给 $\operatorname{dist}(m_n,\mathcal M_t)\le\mathbb E_{n,q_nt}\operatorname{dist}(A_n,\mathcal M_t)$。设 $M=\sup\|f\|$，该距离至多 $2M$；将期望分为距离不超过 $\epsilon$ 及超过 $\epsilon$ 事件，得到上界 $\epsilon+2M\zeta_{n,q_nt}(\operatorname{dist}(A_n,\mathcal M_t)>\epsilon)$。上一题使第二项趋0，令 $\epsilon\downarrow0$ 即得距离趋零。
+
+轨道经验概率的积分差 $\ell_n(g\circ T)-\ell_n(g)=(g(T^nx)-g(x))/n$，取平均得 $\overline\nu_n$ 的不变性误差至多 $2\|g\|_\infty/n$。任意弱聚点 $\overline\nu$ 对连续 $g$ 取极限（$g\circ T$ 仍连续），即 $T_*\overline\nu=\overline\nu$。又 $\overline\nu_n(f)=m_n$；因 $f$ 连续且 $\mathcal M_t$ 闭、均值到此集合距离趋零，$\overline\nu(f)\in\mathcal M_t$。若方向平均最大化的不变概率唯一，则所有弱聚点必为它；紧概率空间中的聚点唯一性推出整族弱收敛。若仅 $\mathcal M_t$ 为单点，确能确定极限旋转向量，却不必唯一确定产生该向量的概率。
+
+</div>

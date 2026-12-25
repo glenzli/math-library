@@ -25,6 +25,18 @@
 17. [持续参考信号与输出调节方程](17_output_regulator_equations_and_persistent_reference_modes.md)
 18. [积分跟踪的零频秩与鲁棒平衡](18_integral_tracking_zero_frequency_and_robust_equilibria.md)
 
+[第十九章　正弦温度设定与共振内模](19_sinusoidal_temperature_reference_and_resonant_internal_model.md)
+
+[第二十章　多频温度设定与内模维数](20_finitely_many_input_frequencies_and_internal_model_dimension.md)
+
+[第二十一章　温度读数最终升高，为什么中途可能非往下走一趟不可](21_positive_real_zero_step_undershoot_and_settling_bound.md)
+
+[第二十二章　若能提前看到目标，正实零点能用多长的预见换回跟踪](22_bounded_stable_inversion_preview_and_tracking_error.md)
+
+[第二十三章　一个频段的扰动压下去，另一个频段要不要付代价](23_bode_sensitivity_integral_and_high_frequency_balance.md)
+
+[第二十四章　为什么右半平面的零点不让放大随便挪到高频](24_poisson_sensitivity_weight_and_nonminimum_phase_tradeoff.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -32,3 +44,7 @@
 与线性代数、动力系统、微分方程和优化变分中的对应定理交叉阅读。
 
 第三章将有限步的状态递推延伸到连续时间的矩阵指数与 Gram 矩阵，第四章证明 Lyapunov 方程判据。第五章从有限期二次代价配方得到时变反馈，第六章通过单调有界的 Riccati 极限构造固定的最优反馈。第七、八章把输出估计接回反馈：构造可检测观测器，证明分离原理并量化误差暂态。后续可讨论受限输入和噪声下的估计。
+
+第二十一章用正实零点的指数加权面积约束证明阶跃必有反向段，并估计稳定时间；第二十二章求有界逆、有限预见的最坏输入误差及准确输出误差。
+
+第二十三章从有理根因子的对数面积推导 Bode 灵敏度积分及高频改正；第二十四章用半平面 Poisson 权重把正实环路零点翻译成指定频带的必要峰值下界。

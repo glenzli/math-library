@@ -204,6 +204,56 @@
       "title": "第三十八章　倾向权重的校准与平衡误差证书"
     },
     {
+      "id": "two-period-difference-in-differences-and-parallel-trends",
+      "file": "39_two_period_difference_in_differences_and_parallel_trends.md",
+      "title": "第三十九章　两组原先就不同，怎样用变化量比较一次措施"
+    },
+    {
+      "id": "staggered-difference-in-differences-and-negative-weights",
+      "file": "40_staggered_difference_in_differences_and_negative_weights.md",
+      "title": "第四十章　不同组在不同日期上线，为什么同一个回归系数可能反号"
+    },
+    {
+      "id": "synthetic-control-factor-alignment-and-extrapolation",
+      "file": "41_synthetic_control_factor_alignment_and_extrapolation.md",
+      "title": "第四十一章　历史走势拟合得再好，什么时候能可信地借来未来对照"
+    },
+    {
+      "id": "synthetic-control-placebos-and-random-assignment-inference",
+      "file": "42_synthetic_control_placebos_and_random_assignment_inference.md",
+      "title": "第四十二章　轮流假装每个单位受处理，什么条件下才是精确检验"
+    },
+    {
+      "id": "anderson-rubin-exact-tests-and-inversion",
+      "file": "43_anderson_rubin_exact_tests_and_inversion.md",
+      "title": "第四十三章　工具只轻轻推了一下，能不能不做除法就检验效应"
+    },
+    {
+      "id": "weak-instrument-ratios-and-unbounded-confidence",
+      "file": "44_weak_instrument_ratios_and_unbounded_confidence.md",
+      "title": "第四十四章　弱工具为什么会给出柯西尾，又为什么区间会无界"
+    },
+    {
+      "id": "incremental-propensity-interventions-and-support-limits",
+      "file": "45_incremental_propensity_interventions_and_support_limits.md",
+      "title": "第四十五章　不把所有人强行放进同一组，怎样估计改变分配倾向的效果"
+    },
+    {
+      "id": "incremental-policy-influence-function-and-cross-fitting",
+      "file": "46_incremental_policy_influence_function_and_cross_fitting.md",
+      "title": "第四十六章　干预规则来自现有数据，影响函数为什么要多算一项"
+    },
+    {
+      "id": "proxy-target-identification-without-full-rank",
+      "file": "47_proxy_target_identification_without_full_rank.md",
+      "title": "第四十七章　不必唯一重建隐状态，也可能唯一确定想要的平均值"
+    },
+    {
+      "id": "weak-proxy-singular-directions-and-target-regularization",
+      "file": "48_weak_proxy_singular_directions_and_target_regularization.md",
+      "title": "第四十八章　弱代理不必处处求逆，关键是平均值用到了哪些方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

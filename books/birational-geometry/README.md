@@ -66,6 +66,15 @@
 48. [椭圆曲线的三次式在一个参数值重根，为什么整张曲面解开后会出现一圈有理曲线](48_semistable_weierstrass_models_and_nodal_fiber_resolution.md)
 49. [十二份判别式消失预算怎样同时限制椭圆曲面的典范类、拓扑数和截面群秩](49_elliptic_surface_canonical_bundle_and_semistable_rank_bound.md)
 
+50. [半稳定椭圆曲面的 j 映射，为什么也能数出最少需要多少个奇异底点](50_semistable_j_map_ramification_and_belyi_equality.md)
+51. [给 Hesse 椭圆铅笔做一次二次底变换，怎样得到六个奇异纤维的 K3 曲面](51_semistable_base_change_hesse_k3_torsion_and_discriminant.md)
+
+52. [在光滑曲面上，截面数的二次增长为什么只由 Zariski 正部的自交决定](52_nef_surface_volume_and_zariski_positive_part.md)
+53. [一条除子已有正体积，为什么它的所有倍数仍可能带着固定曲线](53_cubic_blowup_nef_big_nonsemiample_section_ring.md)
+
+54. [为什么 nef big 除子的有限生成性能够排除所有基点](54_nef_big_finite_generation_and_semiample_contraction.md)
+55. [同一个十二点爆破交数矩阵，为什么挠线丛决定能否收缩那条椭圆曲线](55_torsion_cubic_blowup_semiample_elliptic_contraction.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -105,3 +114,9 @@
 第四十六、四十七章允许九点铅笔爆破出现可约纤维，以带权交数平方和证明 Shioda–Tate 整数正合列，再由正交投影及链逆矩阵推导高度修正；Hesse 铅笔的四个三角纤维给出精确的九条挠截面。
 
 第四十八章以线丛粘合 Weierstrass 方程，从判别式消失阶及保底坐标的结点变换导出 A 型解消与完整 I_n 纤维循环；第四十九章追踪留数典范标架、相对对偶及 Euler 数，证明射影直线底的 Hodge 数、典范维数和半稳定 Shioda–Tate 秩上界。
+
+第五十、五十一章由归一化j映射的Riemann–Hurwitz分支预算得到半稳定纤维数下界及Belyi取等条件；再通过Hesse铅笔二次底变换构造六纤维K3，由分量同态和截面高度排除新增挠点并算NS判别式。
+
+第五十二、五十三章借助曲面 Riemann–Roch、消失与取整分解建立一般有效除子体积等于 nef 正部平方；再在三次曲线上十二点爆破构造 nef big 非半丰除子，通过限制非挠线丛和 Kodaira 消失求固定阶恰一，并证明截面环非有限生成。
+
+第五十四、五十五章用截面环 Veronese 生成、基理想消解及 nef 体积/Hodge 指标证明有限生成等价半丰；再以十二点爆破的挠性限制、两次 Kodaira 长正合序列及 ample 子系构造收缩，判定同一数值下的周期固定阶及椭圆例外奇异点。

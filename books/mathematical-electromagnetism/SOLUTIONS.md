@@ -1062,3 +1062,606 @@ $$
 第一步用了径向测度 $2\pi r\,dr$，正好约去 (21.2) 的 $2\pi$。对均匀面电荷，片内没有切向势梯度，所以不激发 $\chi_s$ 对应的极化；两个平板到接地的电容仍按并联相加。
 
 </div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_grounded_conducting_sphere_kelvin_image_and_force.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 球面上两个平方分别为 $R^2+b^2-2Rb\cos\theta$ 和 $R^2+a^2-2Ra\cos\theta$。代入 $b=R^2/a$，第一个常数项是 $(R/a)^2(R^2+a^2)$，角度项为 $(R/a)^2(-2Ra\cos\theta)$，故给 (22.1)。两个系数都相同，而不只在 $\theta=0$ 时凑出同一个距离。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 用 $u=\cos\theta$、$dA=2\pi R^2\sin\theta\,d\theta$ 作轴对称积分，所需积分为
+$$
+ \int_{-1}^1(a^2+R^2-2aRu)^{-3/2}\,du
+   =\frac1{aR}\left[\frac1{a-R}-\frac1{a+R}\right]
+   =\frac{2}{a(a^2-R^2)} .
+$$
+乘 (22.3) 的常系数和 $2\pi R^2$ 后，得到 $-QR/a$，和等价球内像源的净电量一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** $a^2-R^2=d(2R+d)$，故
+$$
+     F_z=-\frac{KQ^2R(R+d)}{d^2(2R+d)^2}
+            \sim-\frac{KQ^2}{4d^2}.
+$$
+接地平面的像为 $-Q$，距离 $2d$，直接计算力的朝向平面分量也是 $-KQ^2/(4d^2)$。领先关系不是说有限间隙时球面模型与平面模型精确等同。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** $(a^2-R^2)^{-1}$ 的导数为 $-2a(a^2-R^2)^{-2}$，所以由 (22.5) 得 $-U'=-KQ^2Ra/(a^2-R^2)^2$。若误用 $Q\phi_{\rm im}$，能量整体大一倍，求出的力也会大一倍。像场仍可直接用来算局部力；半因子来自充电时感应场随源一起增长。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 取 $D=\sqrt{a^2+R^2-2aR\cos\theta}$。由球面距离比，错误的和是
+$$
+                   \phi(R,\theta)=\frac{KQ}{D}(1-a/R).
+$$
+因 $a>R$，在非零 $Q$ 下它不是零；且 $D$ 随角度变化，即使换成常势而非零势的边界也不相容。必须同时调整像的位置和强度。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_neutral_conducting_sphere_charge_constraint_and_dipole_tail.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 中心项为 $KQ_0/|x|$，在球面上恒为 $KQ_0/R=KQ/a$，对应新增总电量 $Q_0=QR/a$，正好抵消原接地值 $Q'=-QR/a$。非零 $Q$ 下，若强令表面仍为零，外域 Dirichlet 唯一性会给回接地解，那份净电量便不是零，故二约束不可同时满足。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 令 $D(\theta)=\sqrt{a^2+R^2-2aR\cos\theta}$，相加两处表面密度得
+$$
+     \sigma=\frac{Q}{4\pi R}
+                 \left[\frac1a-\frac{a^2-R^2}{D(\theta)^3}\right].
+$$
+所以零点满足 $D(\theta)^3=a(a^2-R^2)$。$D$ 在 $0<\theta<\pi$ 严格增加，且 $(a-R)^3<a(a^2-R^2)<(a+R)^3$，故恰有一个角度解。这条纬线之前密度为负，之后为正。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 非零 $Q$ 时，由 (23.1) 与 (22.4)，令 $x=R^2/a^2$，
+$$
+ \frac{F_{\rm neutral}}{F_{\rm grounded}}
+              =1-(1-x)^2=2x-x^2.
+$$
+故远处领先比为 $2R^2/a^2$，趋零；当 $a\downarrow R$，$x$ 趋一，力比趋一。两种条件下始终同为吸引，但差异主要体现在远场。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** $Q'+Q_0=0$。球心项位置为零，对偶极矩无贡献，另一项给 $Q'b\,\mathbf e_z=-Q R^3/a^2\,\mathbf e_z$。外点电荷在球心的电场是 $-KQ/a^2\,\mathbf e_z$，与它同向，比例为 $R^3/K=4\pi\varepsilon R^3$。这是关于给定 $a$ 的值，而非一根与外点源位置无关的固定偶极。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 在中性解上加 $KS/|x|$，等价于在球心再放像强度 $S$；通量给额外净电量 $S$，球面常势整体增加 $KS/R$。外点源位置的新增电场为 $KS/a^2\,\mathbf e_z$，所以力差为 $KQS/a^2\,\mathbf e_z$。其方向取决于 $Q,S$ 的符号，不改原有的中性感应力项。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 令 $X=x-O,P=p-O$，则 $|X|=a,|P|=d$。展开两边得
+$$
+ \left|X-\frac{a^2}{d^2}P\right|^2
+ =a^2-\frac{2a^2}{d^2}X\cdot P+\frac{a^4}{d^2}
+ =\frac{a^2}{d^2}|X-P|^2.
+$$
+两边取正平方根。球面上像的势是 $K q'(d/a)/|X-P|$，与原势 $Kq/|X-P|$ 相消，恰需 $q'=-aq/d$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 由 $w_0=c$，
+$$
+ w_1=c-\frac{a^2}{2c},\qquad q_1=-\frac a{2c}q_0=-\xi q_0.
+$$
+下一次反射的分母为 $c+w_1=2c-a^2/(2c)=2c(1-\xi^2)$，所以 $q_2=-(a/(c+w_1))q_1=\xi^2q_0/(1-\xi^2)$。第一像给出互电容的第一项，第二像给出自电容的首个非零修正。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 由
+$$
+ \frac{\sinh t}{\sinh((n+1)t)}=
+ r^n\frac{1-r^2}{1-r^{2n+2}}\le r^n
+$$
+得 $K|q_n|\le |V|a r^n$。对任何外域点，$|x-z_ne_z|\ge a(1-r)$。所以电势绝对尾和不超过
+$$
+ \frac{|V|}{1-r}\sum_{n=N+1}^\infty r^n
+ = \frac{|V|r^{N+1}}{(1-r)^2}.
+$$
+这个界对固定正间隙统一适用，却会随 $t\downarrow0$ 退化；不能用同一个固定截断控制接触极限。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 左球的约束是 $Q_L=C_{\rm o}V+C_{\rm d}V_L=0$，所以 $V_L=-C_{\rm o}V/C_{\rm d}$。据右球电量式，
+$$
+ \frac{Q_R}{V}=C_{\rm d}-\frac{C_{\rm o}^2}{C_{\rm d}}=\frac{C_+C_-}{C_{\rm d}}.
+$$
+这里把 $Q_R/V$ 理解成线性系数，$V=0$ 时实际电量也是零。由于 $C_+,C_->0$ 且 $C_{\rm d}>0,C_{\rm o}<0$，该系数为正且严格小于 $C_{\rm d}$。中性左球仍有感应极化；它没有从地线获得净电量，并不是左球没有作用。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 同势 $(V,V)$ 每球电量为 $C_+V$，合计 $2C_+V$；差势 $(V,-V)$ 的两球电量为 $\pm C_-V$，合计零；左球接地 $(V,0)$ 的两球电量为 $C_{\rm d}V,C_{\rm o}V$，合计 $(C_{\rm d}+C_{\rm o})V=C_+V$。远离时 $C_{\rm d}\to C_0,C_{\rm o}\to0$，所以同势实验两球各取 $C_0V$，总量除以 $V$ 得 $2C_0$；差势实验只取一侧的量 $C_0V$，而测量电压差是 $2V$，所以得 $C_0/2$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $g/a=2(\cosh t-1)=t^2(1+O(t^2))$，取对数有 $\log(a/g)=2\log(1/t)+O(t^2)$。若用半间隙 $b=g/2$，则 $\log(a/g)=\log(a/b)-\log2$，相应
+$$
+ C_{\rm diff}=\pi\epsilon a\log(a/b)
+     +2\pi\epsilon a\bigl(\gamma+\tfrac12\log 2\bigr)+o(\epsilon a).
+$$
+同一个发散首项的系数不变，变的是与间隙定义配套的常数项。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** $(u\coth u)'=(\sinh u\cosh u-u)/\sinh^2u>0$，因为分子从零起，导数为 $2\sinh^2u>0$。于是 $m\coth(mt)>\coth t$，而 $\log[\sinh t/\sinh(mt)]$ 的导数正是 $\coth t-m\coth(mt)<0$。因此 $C_-/C_0$ 的第 1 项恒等于一，余下正项逐项随 $t$ 减小而增大，任两个不同的正 $t$ 可用第 2 项给出严格不等式。每个有限正间隙上 $C_->C_0$，远离时极限为 $C_0$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 新函数为 $h_b(x)=1/\sinh x-\mathbf 1_{(0,b]}(x)/x$。积分为
+$$
+ \int_0^\infty h_b(x)\,dx
+ =\lim_{\eta\downarrow0}\left[-\log\tanh(\eta/2)-\log b+\log\eta\right]
+ =\log(2/b).
+$$
+本来分出的调和和也变为 $H_{\lfloor b/t\rfloor}=\log(1/t)+\log b+\gamma+o(1)$。加起来 $\log b$ 恰好抵消，净常数仍为 $\gamma+\log2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 由差势实验定义，$U=V_R-V_L=Q/C_{\rm diff}$、$E=Q^2/(2C_{\rm diff})$。若固定 $Q\ne0$ 且 $g\downarrow0$，
+$$
+ U\sim\frac{Q}{\pi\epsilon a\log(a/g)},\qquad
+ E\sim\frac{Q^2}{2\pi\epsilon a\log(a/g)}.
+$$
+两者趋零。$Q=0$ 时两球的电量都为零，由电容矩阵正定且外部无源，电势与场能恒为零；此时写比值意义的渐近等价没有必要。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 电势向量是 $V_{\rm av}(1,1)+V_{\rm h}(1,-1)$。两向量正交，平方长度均为二，且是电容矩阵的本征向量。因此
+$$
+ E=\tfrac12(V_RQ_R+V_LQ_L)=C_+V_{\rm av}^2+C_-V_{\rm h}^2 .
+$$
+只有 $V_{\rm h}\ne0$ 才对数发散；由 (25.2) 有 $C_-=2C_{\rm diff}$，对数项为 $2\pi\epsilon a V_{\rm h}^2\log(a/g)$，与共同偏置 $V_{\rm av}$ 无关。若 $V_{\rm h}=0$，场能趋于 $C_0\log2\,V_{\rm av}^2$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1　解。** 从过去静置，$t<0$ 时 $P=0$。对 $t\ge0$ 解一阶方程得 $P(t)=\epsilon_0\Delta\chi E_0(1-e^{-t/\tau})$，在开阶跃处连续。时域卷积也只积分 $0\le s\le t$，核为 $(\Delta\chi/\tau)e^{-s/\tau}$，所以给同一个响应。直接计算其频率积分
+$$
+ \int_0^\infty \frac{\Delta\chi}{\tau}e^{-s/\tau}e^{izs}ds
+ =\frac{\Delta\chi}{1-iz\tau}.
+$$
+上半平面满足积分衰减要求，实频率也由同一积分给出。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2　解。** 设 $x=\omega\tau>0$，虚部为 $\Delta\chi x/(1+x^2)$，其对 $x$ 导数是 $\Delta\chi(1-x^2)/(1+x^2)^2$，所以唯一最大点在 $x=1$。但 $\omega\operatorname{Im}\chi_{\rm D}=(\Delta\chi/\tau)x^2/(1+x^2)$，对正 $x$ 严格递增，并趋于 $\Delta\chi/\tau$，没有有限频率的最大点。均方电场振幅固定时，平均吸收功率随的是后一条曲线。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3　解。** 解 $\omega_0^2-z^2-i\gamma z=0$ 得
+$$
+ z_\pm=-i\gamma/2\pm\sqrt{\omega_0^2-\gamma^2/4}.
+$$
+欠阻尼时平方根为实数，两个虚部等于 $-\gamma/2$；临界时两个根合并到 $-i\gamma/2$；过阻尼时平方根可写成 $i\sqrt{\gamma^2/4-\omega_0^2}$，其正虚部大小仍严格小于 $\gamma/2$，所以两个极点都没有进入实轴或上半平面。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4　解。** 从 $t_0$ 开始静置，则 $P(t_0)=\dot P(t_0)=0$。对有限 $t\ge t_0$，
+$$
+ \int_{t_0}^t E(s)\dot P(s)\,ds
+ =\frac{\dot P(t)^2+\omega_0^2P(t)^2}{2\epsilon_0 f}
+  +\frac{\gamma}{\epsilon_0 f}\int_{t_0}^t\dot P(s)^2\,ds .
+$$
+右边两项均非负：第一项是暂存而可能返回的能量，第二项不可逆耗散。在周期稳态，$P,\dot P$ 下一周期回到同值，所以这一整周期的储能净差为零，电场净做功等于周期内耗散。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5　解。** 所用 Fourier 约定下 $\widehat{\dot P}=-i\omega\epsilon_0\chi(\omega)\widehat E$。由 Parseval 恒等式取实部可得
+$$
+ \int_{\mathbb R} E(t)\dot P(t)\,dt
+  =\frac{\epsilon_0}{2\pi}\int_{\mathbb R}
+     \omega\,\operatorname{Im}\chi(\omega)|\widehat E(\omega)|^2d\omega .
+$$
+即时项 $\chi_\infty$ 是实数，因此在此积分中无贡献；时域中它给 $\epsilon_0\chi_\infty\int E\dot E\,dt=0$，因为紧支撑电场在两端均为零。正负频率的做功权重为偶函数，与正频的平均功率符号一致。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1　解。** 沿实轴从左到右，凹口从 $z=\omega-\epsilon$ 绕到 $z=\omega+\epsilon$，所以 $\phi$ 从 $\pi$ 降至零。因 $dz/(z-\omega)=i\,d\phi$，小弧积分趋于 $iH(\omega)\int_\pi^0d\phi=-i\pi H(\omega)$。零闭合积分于是给 $\operatorname{PV}\int H(\xi)/(\xi-\omega)d\xi=i\pi H(\omega)$；比较实部得 $\operatorname{Im}H(\omega)=-\pi^{-1}\operatorname{PV}\int\operatorname{Re}H(\xi)/(\xi-\omega)d\xi$，负号由此固定。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2　解。** Debye 通道给
+$$
+ \int_0^\infty\operatorname{Im}\chi(\nu)\frac{d\nu}{\nu}
+ =\Delta\chi\int_0^\infty\frac{\tau\,d\nu}{1+\nu^2\tau^2}
+ =\frac{\pi}{2}\Delta\chi .
+$$
+但是 $\nu\operatorname{Im}\chi(\nu)=(\Delta\chi/\tau)(\nu^2\tau^2/(1+\nu^2\tau^2))$ 在无穷远趋于 $\Delta\chi/\tau>0$，故第一频率矩发散。静态面积有限和第一频率矩有限是两个条件。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3　解。** 静态差为 $f_1/\omega_1^2+f_2/\omega_2^2$，高频二阶系数为 $S=f_1+f_2$。所以 (27.3) 的面积为 $\tfrac{\pi}{2}(f_1/\omega_1^2+f_2/\omega_2^2)$，(27.4) 的面积为 $\tfrac{\pi}{2}(f_1+f_2)$。把任一正阻尼加倍不会改这两个量；它一般会改吸收谱的峰值、峰宽和逐频率的损耗，不能把面积恒定误解为整个谱不变。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4　解。** $\varphi$ 的支撑远离零，因此 $\nu\mapsto\varphi(\nu)/\nu$ 是正半轴上有界连续的测试函数。用命题 27.3 得
+$$
+ \int_0^\infty\varphi(\nu)\operatorname{Im}\chi_{\rm L}(\nu)d\nu
+  =\frac{\pi f}{2}\int_0^\infty\frac{\varphi(\nu)}{\nu}\,d\mu_\gamma
+  \ \longrightarrow\ \frac{\pi f}{2\omega_0}\varphi(\omega_0).
+$$
+(27.3) 对每个 $\gamma>0$ 都给同一非零面积 $\pi f/(2\omega_0^2)$，虽然几乎所有固定频率的损耗虚部趋零。峰宽缩小、峰高上升，逐点收敛没有一条适合全区间积分的统一控制，不能把零逐点极限直接代进积分。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5　解。** 静态积分仍为 $\frac{\pi}{2}(\Delta\chi+f/\omega_0^2)$，要减去实瞬时项 $\chi_\infty$ 后再读静态差。Lorentz 的第一频率矩为 $\pi f/2$，但 Debye 的正量 $\nu\operatorname{Im}\chi_{\rm D}(\nu)$ 趋于 $\Delta\chi/\tau>0$，使总第一频率矩发散。高频端正是 Debye 的 $O(1/z)$ 项不能纳入 (27.4) 的 $O(1/z^2)$ 情形；两个通道的损耗为非负，不会彼此抵消。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 令 $p=|k|$。横向角度积分给 $d^2k/(2\pi)^2=p\,dp/(2\pi)$，乘零点能的公共系数 $\hbar c/2$ 得 $\hbar c/(4\pi)$。换 $t=\sqrt{p^2+q^2}$ 时，$p\,dp=t\,dt$，另一个 $t$ 是零点能里的频率因子。故剩 $I_\epsilon(q)=\int_q^\infty t^2 e^{-\epsilon t}dt$；零横向波数仍有法向波数 $q$，所以下限不是零。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 一串间隔为 $d$ 的正波数改作连续参考时，每单位波数有 $1/d$ 个模式。交换两个非负积分得到
+$$
+ \frac1d\int_0^\infty dq\int_q^\infty t^2e^{-\epsilon t}\,dt
+           =\frac1d\int_0^\infty t^3e^{-\epsilon t}dt
+           =\frac6{d\epsilon^4}.
+$$
+乘上 $\hbar c/(4\pi)$ 即 (28.2)。若固定 $\epsilon$ 且深度加倍，$d$ 减半，体积参考的能量每面积加倍。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 用几何和后微分的函数是
+$$
+ \frac1{\epsilon(e^{\epsilon d}-1)}
+  =\frac1{d\epsilon^2}-\frac1{2\epsilon}
+      +\frac d{12}-\frac{d^3\epsilon^2}{720}+O(\epsilon^4 d^5).
+$$
+微分两次给 $6/(d\epsilon^4)-1/\epsilon^3-d^3/360+O(\epsilon^2d^5)$；其中 $d/12$ 对 $\epsilon$ 恒定，没有留下贡献。$-\tfrac1{2\epsilon}$ 给独立于 $a$ 的端点发散，$-d^3\epsilon^2/720$ 给有限的 $-d^3/360$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 设 $C=\pi^2\hbar c/1440$，则 $\mathcal E=-Ca^{-3}$，所以压力 $-\mathcal E'(a)=-3Ca^{-4}$，方向使板距减小。板距加倍使能量绝对值变为 $1/8$、压力绝对值变为 $1/16$。若将能量直接除以板距，会漏掉导数给的因子三。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 有限能量之和为 $-C[a^{-3}+(L-a)^{-3}]$，故沿 $a$ 增大的净力压为
+$$
+                 -3C a^{-4}+3C(L-a)^{-4}.
+$$
+当 $a<L/2$ 时，前一项的绝对值较大，故净力为负，吸向较近的墙。体积项在固定截断下与 $a+(L-a)=L$ 成正比，不因内板移动改变；表面项同样不依赖 $a$，故都不进净力。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 在 $z\ne z'$ 取两边的衰减解 $G=C e^{-\kappa|z-z'|}$。跨点积分 $(-\partial_z^2+\kappa^2)G=\delta_{z'}$，得导数差 $-1$；它又等于 $-2\kappa C$，故 $C=1/(2\kappa)$。联合密度在零处为 $(2\pi)^{-1}(\det\Sigma)^{-1/2}$，两个边缘密度乘积为 $(2\pi)^{-1}(\Sigma_{11}\Sigma_{22})^{-1/2}$。相除等于 $(1-r^2)^{-1/2}$，其中 $r=e^{-a\kappa}$。当板距无穷时相关系数趋零，约束渐独立，权重比趋一。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** $\xi_0=0$，但 $\kappa=|k|$ 仍随横向波数变化。角度积分给
+$$
+ \frac T{4\pi}\int_0^\infty k\log(1-e^{-2ak})\,dk
+    =-\frac{T}{4\pi}\sum_{m\ge1}\frac1m\frac1{(2am)^2}
+    =-\frac{T\zeta(3)}{16\pi a^2}.
+$$
+横向二维积分中的 $k\,dk$ 将零点的对数奇性变成可积量，也提供决定面积归一和板距平方的尺度。只取 $k=0$ 恰丢掉了所有这一频率上的横向传播模式。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 低温时 $T\sum_n$ 变为 $\int_{\mathbb R}d\xi/(2\pi)$，计数多一个连续方向。球坐标给 $\mathcal F_{\rm int}(a,0)=(4\pi^2)^{-1}\int_0^\infty\kappa^2\log(1-e^{-2a\kappa})d\kappa$。展开对数并用 $\int_0^\infty\kappa^2e^{-2am\kappa}d\kappa=2/(2am)^3$，得
+$$
+ -\frac1{4\pi^2}\sum_{m\ge1}\frac{2}{m(2am)^3}
+    =-\frac{\zeta(4)}{16\pi^2 a^3}
+    =-\frac{\pi^2}{1440a^3}.
+$$
+负号来自 $\log(1-e^{-2a\kappa})<0$；第三次倒数来自三维径向测度。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 压力公式的 $n=0$ 项是
+$$
+ -\frac{T}{2\pi}\int_0^\infty\frac{k^2\,dk}{e^{2ak}-1}
+    =-\frac{T}{2\pi}\sum_{m\ge1}\frac{2}{(2am)^3}
+    =-\frac{T\zeta(3)}{8\pi a^3}.
+$$
+固定 $T$ 对 $-T\zeta(3)/(16\pi a^2)$ 取负导数正好给同一个值。全压力还包含非零频率，但其高温贡献受指数因子压低。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 分部积分给 $\int_s^\infty\kappa e^{-2a\kappa}d\kappa=e^{-2as}(s/(2a)+1/(4a^2))$。对 $n\ge1$，$s=2\pi nT$，所以指数为 $e^{-4\pi a nT}$，是板间单程距离乘二的指数。负 $n$ 有同样项。记 $r=e^{-4\pi aT}$，两类系数分别求和为 $\sum_{n\ge1}r^n=r/(1-r)$ 和 $\sum_{n\ge1}nr^n=r/(1-r)^2$。$aT$ 大时都带 $O(r)$，余项首个指数为 $e^{-4\pi aT}$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$\nabla\times\mathbf H=(-H',0,i\beta H)=-i\omega\epsilon_0\epsilon\,\mathbf E$ 给 $E_x=H'/(i\omega\epsilon_0\epsilon)$ 与 $E_z=-\beta H/(\omega\epsilon_0\epsilon)$。再将它们代入 $\nabla\times\mathbf E=(0,E_x'-i\beta E_z,0)=i\omega\mu_0\mathbf H$，得 $H''=(\beta^2-\epsilon\omega^2/c^2)H$。切向 $E_x$ 连续要求 $H'/\epsilon$ 连续，而法向 $D_z=-\beta H/\omega$ 连续恰由切向 $H_y$ 的连续性满足；并不要求法向 $E_z$ 自身相等。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+若 $\epsilon_m=-\epsilon_d$，平方后的关系为 $(m-d)\beta^2=k_0^2dm$，左边为零、右边严格正，故没有有限实波数解。若 $-\epsilon_d<\epsilon_m<0$，则 $0<m<d$，同一关系要求 $\beta^2<0$，不能作为实平行传播波数。若 $\epsilon_m>0$，则未平方的 (30.2) 两项均正，已不可能为零。排除最后一类并不需要先去验平方根。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+由 (30.3)，$\kappa_d^2=\beta^2-d k_0^2=k_0^2d^2/(m-d)$。在低频端 $m-d\sim\omega_p^2/\omega^2$，所以
+$$
+        \kappa_d\sim \frac{d\,\omega^2}{c\omega_p}.
+$$
+穿透长度 $1/\kappa_d$ 按 $\omega^{-2}$ 发散，而沿面的波长 $2\pi/\beta\sim 2\pi c/(\sqrt d\,\omega)$ 只按 $\omega^{-1}$ 发散。低频较贴近光线并不表示仍有强力的法向束缚，相反尾巴相对沿面波长越来越长。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+$m=8,d=2$，故 $\beta^2/k_0^2=16/6=8/3$。这样 $\kappa_d/k_0=\sqrt{2/3}$、$\kappa_m/k_0=\sqrt{32/3}=4\sqrt{2/3}$，正好有 $\kappa_m/\kappa_d=m/d=4$。金属与介质的功率积分绝对比是 $d^2/m^2=1/16$。符号相反，净功率为介质侧正向功率的 $15/16$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+上侧介质的可传播平面波满足 $(\beta_{\rm inc})^2+k_z^2=d k_0^2$，其中法向波数 $k_z$ 为实。因此 $|\beta_{\rm inc}|\le\sqrt d\,k_0$；即使取掠入射 $k_z=0$，也只到该界。表面模则要求 $|\beta|>\sqrt d\,k_0$。平直且沿面均匀的界面保持切向波数标签，故这种入射无法直接满足束缚表面模的切向匹配。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+对 $\Phi$ 的偶态，膜内 $\Phi'(a)/\Phi(a)=\beta\tanh(\beta a)$；膜外则是 $-\beta$。令电势与 $\epsilon\Phi'$ 连续，得到 $\epsilon_m\tanh(\beta a)=-d$，即 $\epsilon_m=-d\coth(\beta a)$。膜内若取奇态，导数比换成 $\beta\coth(\beta a)$，同样得 $\epsilon_m=-d\tanh(\beta a)$。$E_z=-\Phi'$ 的奇偶与 $\Phi$ 相反，且膜内 $E_z=-\beta H/(\omega\epsilon_0\epsilon_m)$ 的系数与 $z$ 无关，所以 $H$ 和 $E_z$ 同奇偶。于是电势偶对应磁场奇，电势奇对应磁场偶。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$e^{2\beta a}=3$，所以 $\tanh(\beta a)=1/2,\coth(\beta a)=2$。由 (31.3)，
+$$
+         \omega_{\Phi\,\mathrm{even}}/\omega_p=1/\sqrt3,\qquad
+         \omega_{\Phi\,\mathrm{odd}}/\omega_p=\sqrt{2/3}.
+$$
+磁场偶态是电势奇态，故在这个例子中为较高频的 $\sqrt{2/3}$ 一支。若只写「对称态」而不说哪个分量对称，容易把这两个频率对调。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+用 $\tanh(\beta a)=(1-q)/(1+q)=1-2q+O(q^2)$、$\coth(\beta a)=1+2q+O(q^2)$。置 $A=\epsilon_\infty+d$，对分母作负二分之一幂展开得到
+$$
+ \omega_{\Phi\,\mathrm{even}}=\omega_{\rm sp}\bigl(1-(d/A)q+O(q^2)\bigr),
+ \qquad
+ \omega_{\Phi\,\mathrm{odd}}=\omega_{\rm sp}\bigl(1+(d/A)q+O(q^2)\bigr).
+$$
+两条根从相反方向逼近同一单界面频率；相减后首项为 $2\omega_{\rm sp}(d/A)q$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+用磁场奇偶命名的差为
+$$
+ \omega_{H\,\mathrm{even}}-\omega_{H\,\mathrm{odd}}
+       \sim \frac{4Q_0}{F_0'(\omega_0)}e^{-2\kappa_m(\omega_0)a},
+$$
+系数为正。以 $a+\Delta a$ 时的分裂除以 $a$ 时的分裂，极限为 $e^{-2\kappa_m(\omega_0)\Delta a}$。因为是在金属膜内跨过额外的厚度 $2\Delta a$，严格 TM 方程给的是 $\kappa_m(\omega_0)$，不是外侧 $\kappa_d$，也不是静电近似时才可用的 $\beta$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$\coth(\beta a)\sim1/(\beta a)$、$\tanh(\beta a)\sim\beta a$，所以
+$$
+  \omega_{\Phi\,\mathrm{even}}\sim \omega_p\sqrt{\beta a/d},\qquad
+  \omega_{\Phi\,\mathrm{odd}}=\frac{\omega_p}{\sqrt{\epsilon_\infty}}
+     \left(1-\frac{d}{2\epsilon_\infty}\beta a+O((\beta a)^2)\right).
+$$
+固定 $a>0$ 而令 $\beta\downarrow0$，对较低的偶电势支，$\sqrt d\,\omega/c$ 已按 $\sqrt{\beta}$ 变小，比 $\beta$ 变小得慢；相除得到 $\beta/(\sqrt d\,\omega/c)\to0$。严格双侧衰减却要求 $\beta>\sqrt d\,\omega/c$，故静电近似已不能在这个极限同时保持外侧场衰减。较高支趋向固定正频率，更不能在固定 $a$ 的这个小 $\beta$ 极限满足该条件。
+
+</div>
+
+## 第三十二章
+
+[返回第三十二章](32_three_medium_lifshitz_pressure_and_dielectric_ordering.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+令界面两侧的导数权重为 $w_3,w_j$。连续条件给
+$$
+ w_3\kappa_3(1-r)=w_j\kappa_j(1+r),
+ \qquad
+ r=\frac{w_3\kappa_3-w_j\kappa_j}{w_3\kappa_3+w_j\kappa_j}.
+$$
+TE 时 $w_j=w_3=1$，$e_j>e_3$ 和 $\xi_n>0$ 迫使 $\kappa_j>\kappa_3$，故 $r<0$。TM 时 $w_i=1/e_i$，分子同号于 $e_j\kappa_3-e_3\kappa_j$。把两个正数平方再比较，差为 $(e_j-e_3)[(e_j+e_3)k^2+e_je_3\xi_n^2]>0$，故 TM 反射为正。两偏振变号方向不同，不表示它们的往返贡献彼此抵消。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+两侧相对于中间介质的介电差是 $-1,+2$，所以在该非零频率下，TE 与 TM 的往返乘积都为负，(32.4) 两项皆为正压力。静态 TE 消失，而 TM 的界面系数分别是 $-1/5$ 和 $1/4$，往返乘积 $q_0=-1/20$。零频压力为 $-T\operatorname{Li}_3(-1/20)/(8\pi d^3)$，因 $\operatorname{Li}_3(-1/20)<0$，这仍是排斥项。若只是一个频率上的排序，不能推断其他频率的符号。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$e_3(0)$ 有限时，零频下 $\kappa_3=k$；只有 TM 系数可非零。半权重项为
+$$
+ \mathcal F_0=\frac{T}{4\pi}\int_0^\infty
+                      k\log(1-q_0e^{-2kd})\,dk.
+$$
+展开对数、用 $\int_0^\infty k e^{-2mkd}dk=1/(4m^2d^2)$，得到 $\mathcal F_0=-T\operatorname{Li}_3(q_0)/(16\pi d^2)$。对 $d$ 取负导数给 (32.5)。零热频率只关乎时间 Fourier 标签，并没有把两维板内波数固定成零；漏掉 $k\,dk$ 会改变幂次和系数。若把半权重误记为一，整个零频结果都恰多一倍。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$e_1=e_2$ 给 $q_p=(r^p_{31})^2\ge0$，所以没有排斥；只要有一个参与频率上介质 $1$ 与介质 $3$ 的常数不等，至少 TM 有正往返系数，因而压力严格为负。若反而 $e_1=e_3$，左界面完全匹配，两个 $r_{31}$ 都为零，故整个相互作用项恒零，不论右界面如何。此零属于扣除两界面各自项和体积项后剩下的压力，不表示介质里不存在热背景压力。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+对 $n\ge1,\ \kappa_3 d\ge nL$，且 $|q|\le1$，所以
+$$
+ \left|\frac{q e^{-2\kappa_3 d}}{1-q e^{-2\kappa_3 d}}\right|
+     \le (1-e^{-2})^{-1}e^{-2\kappa_3 d}.
+$$
+令 $k\,dk=\kappa_3\,d\kappa_3$，并将下限放宽至 $nL/d$，于是每项绝对值至多为常数乘
+$$
+ T\int_{nL/d}^\infty\kappa^2e^{-2d\kappa}\,d\kappa
+ =\frac{T}{d^3} e^{-2nL}
+       \left(\frac{(nL)^2}2+\frac{nL}2+\frac14\right).
+$$
+几何级数及其二阶矩给 $O(Td^{-3}(1+L^2)e^{-2L})$。若 $\operatorname{Li}_3(q_0)\ne0$，它乘 $Td^{-3}$ 的静态主项最终超过这一尾项；若 $q_0=0$，静态项确实为零，尾项只有大小上界而没有符号，须另看非零频率的排序。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章](33_thermal_zero_mode_drude_plasma_and_penetration_limits.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$\xi^2\varepsilon_{\mathrm D}=\xi^2+\omega_p^2\xi/(\xi+\gamma)$。先取 $\xi\downarrow0$ 且 $\gamma>0$，再取 $\gamma\downarrow0$，结果为零；先取 $\gamma\downarrow0$ 且 $\xi>0$，再取 $\xi\downarrow0$，结果为 $\omega_p^2$。真空的 $\kappa$ 均趋于 $k>0$，金属的 $\kappa$ 分别趋向 $k$ 和 $\sqrt{k^2+\omega_p^2}$，因此 TE 分别为零和 (33.2) 的非零值。对 TM，将 (32.2) 的分子分母除以 $e_j\kappa_3$，$\kappa_j/(e_j\kappa_3)\to0$（两种模型里金属的介电常数趋于无穷，$\kappa_j$ 却有限），故两者均趋于 $1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+令 $x=2kd$，则
+$$
+ -\frac{T}{2\pi}\int_0^\infty\frac{k^2\,dk}{e^{2kd}-1}
+ =-\frac{T}{16\pi d^3}\sum_{m\ge1}\int_0^\infty x^2e^{-mx}\,dx
+ =-\frac{T\zeta(3)}{8\pi d^3}.
+$$
+$L\gg1$ 使非零热频率有指数小尾部，而 $\alpha\gg1$ 使等离子体模型额外的 TE 零频项与这份 TM 相等到领先阶，Drude 没有此 TE 项。所以在两个条件下领先比为二。只知 $L\gg1$ 时，非零频率确实很小，但无法由此控制等离子体模型的 TE 零频大小；还要检查穿透深度 $1/\omega_p$ 相对于板距小不小。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+被积函数在 $\alpha\ge0$ 被 $\alpha=0$ 的函数压住，而后者近零像 $s/4$、远端是 $O(s^{-2})$，故可以在积分内取极限。令 $s=\sinh u$，使用 $\sinh^2u\cosh u=(\cosh3u-\cosh u)/4$，并展开 $1/(e^{4u}-1)=\sum_{m\ge1}e^{-4mu}$。逐项积用 $\int_0^\infty e^{-4mu}\cosh(bu)\,du=\tfrac12[(4m-b)^{-1}+(4m+b)^{-1}]$，前面的 $1/4$ 留下整体 $1/8$。两望远镜和分别是
+$$
+ \sum_{m\ge1}\left[\frac1{4m-3}-\frac1{4m+1}\right]=1,\qquad
+ \sum_{m\ge1}\left[\frac1{4m+3}-\frac1{4m-1}\right]=-\frac13 .
+$$
+因此极限积分为 $(1-1/3)/8=1/12$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+对所有 $n\ge1$，令 $s_n=2\pi nT$。因 $\kappa\ge s_n$、$|q|\le1$，分式的绝对值受 $e^{-2d\kappa}/(1-e^{-2ds_1})$ 控制。径向积分用 $k\,dk=\kappa\,d\kappa$，给与 $\gamma$ 无关且对 $n$ 可求和的
+$$
+ \frac{CT}{1-e^{-2ds_1}}\,
+ e^{-2ds_n}\left(\frac{s_n^2}{2d}+\frac{s_n}{2d^2}+\frac1{4d^3}\right).
+$$
+在固定 $T,d>0$，允许对各 $n\ge1$ 的极限求和；零频 TM 不变，唯有零频 TE 在正阻尼下始终为零。故少的是等离子体型的负压力 $P^{\mathrm{TE}}_{0,\mathrm P}$，结果 $P_{\mathrm D}$ 的极限比 $P_{\mathrm P}$ 大（吸引较弱）。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+以 $x=2kd$，压力是 $-T/(16\pi d^3)$ 乘
+$$
+ I(\alpha)=\int_0^\infty x^2 h(x+s_\alpha)\,dx,\qquad
+ s_\alpha=4\operatorname{arsinh}(x/(2\alpha)).
+$$
+固定 $x>0$，$\alpha s_\alpha\to2x$，故 $\alpha[h(x+s_\alpha)-h(x)]\to2x h'(x)$。又 $0\le s_\alpha\le 2x/\alpha$，而 $|h'|$ 沿正轴递减，由中值定理得绝对值不超过 $2x|h'(x)|$。乘 $x^2$ 后，这在零端像 $O(x)$、高端指数衰减，故可支配。于是
+$$
+ \alpha(I(\alpha)-I(\infty))\to2\int_0^\infty x^3h'(x)\,dx
+      =-6\int_0^\infty x^2 h(x)\,dx=-6I(\infty),
+ \qquad I(\infty)=2\zeta(3).
+$$
+分部积分的边界项因近零 $x^3h(x)=O(x^2)$、无穷端指数衰减而为零。把理想压力中的 $d$ 换成 $d+2/\omega_p=d(1+2/\alpha)$，其幂律校正正好为 $(1+2/\alpha)^{-3}=1-6/\alpha+O(\alpha^{-2})$；这里只证明了首阶一致，而非在任意板距下完全等价。
+
+</div>

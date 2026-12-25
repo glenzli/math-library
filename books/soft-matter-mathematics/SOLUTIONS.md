@@ -1416,3 +1416,92 @@ $$
 模小于一，保持衰减。显式 Euler 对负实指数的绝对稳定性要求 $|1+h\lambda|\le1$，即 $0\le h\le2/|lambda|$；本题步长 $1/4>2/12=1/6$，超过线性稳定区间。凸分裂没有这一符号失稳，但其大步长实际衰减率仍不必等于连续方程的精确速率。
 
 </div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_single_mode_phase_field_equilibria_and_critical_decay.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1 解。** $\delta=-3/4$，故 $a_*^2=-4\delta/3=1$，取正幅度为一。能量值 $-\delta^2/6=-3/32$。初值 $a_0=1/3$ 在这一平衡以下；由 (26.3) 的因子 $\delta+(3/4)a_0^2<0$，幅度先变大。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2 解。** 记 $X=(A,B)$，方程形如 $\dot X=c(t)X$，其中 $c(t)=-\kappa(\delta+3|X|^2/4)$。非零初值在有限时间不遇零，由 $\dot{|X|}=c(t)|X|$ 可得 $(X/|X|)'=0$。因此波峰位置保持初始相位。若将坐标原点平移，初始向量绕原点旋转、相位随之变，但同一幅度方程不变。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3 解。** 将 $y(0)=a_0^2$ 代入 (26.5)，到半幅需要 $y(t)/y(0)=1/4$。故 $1+\tfrac32\kappa a_0^2 t=4$，第一次到达的时刻为 $t=2/(\kappa a_0^2)$。若初始幅度已经减成 $a_0/2$，从该值再减半需要原等待时间的四倍；临界衰减不具有固定的半衰期。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4 解。** $z=1/y$ 满足 $z'=2\kappa\delta z+3\kappa/2$，定点 $z_*=-3/(4\delta)=1/y_*$。因此
+$$
+       y(t)=\frac{1}{z_*+(y(0)^{-1}-z_*)e^{2\kappa\delta t}} .
+$$
+若 $y(0)>y_*$，则 $1/y(0)<z_*$，分母单调从下方增到 $z_*$，所以 $y$ 从上方下降至 $y_*$。若初值为零，则不作倒数而直接得到恒零解。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5 解。** 梯度项不生成新模；$u^3-u$ 中唯一含第二余弦的项来自 $3m a^2\cos^2\theta$，其系数为 $3ma^2/2$。所以化学势的第二系数为 $3ma^2/(2\varepsilon)$；乘 $-M(2k)^2$ 得第二幅度的初始导数。当 $m\ne0$ 且 $a\ne0$，即使第二幅度暂为零也会产生。若 $m=0$，这一项没有，但不能用它排除三倍频，因为 $\cos^3\theta$ 还有 $\cos3\theta/4$。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_second_harmonic_relaxation_and_quartic_bifurcation.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1 解。** $\langle \cos2\theta\rangle=0$、$\langle\cos^22\theta\rangle=1/2$、$\langle\cos^32\theta\rangle=0$。将 $\cos^2\theta=(1+\cos2\theta)/2$ 代入，两所求值都是 $1/4$。第一个乘三次展开的 $3ma^2b$，成为 $3ma^2b/4$；第二个乘四次展开中除以四后的 $6a^2b^2/4$，成为 $3a^2b^2/8$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2 解。** $m=1/3$ 时 $q_0=2/3$，临界 $d_2=2$。故 $b=-a^2/4+O(a^4)$，并且
+$$
+ C_4(q_0)=3/32-1/(16\cdot2)=1/16.
+$$
+从 $a^2=-d_1/(8C_4(q_0))+O(d_1^2)$ 得 $a^2=-2d_1+O(d_1^2)$，在 $d_1<0$ 一侧。这是一个小振幅局部极小（略去平移）。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3 解。** 此时 $q_0=1/4$，$d_2=3/4$，临界 $C_4=3/32-9/(16\cdot4\cdot(3/4))=-3/32$。所以 $a^2=(4/3)d_1+O(d_1^2)$，在 $d_1>0$ 一侧。因两模的二次项 $d_1,d_2$ 都为正，均匀态是严格局部极小。非零小分支在第一幅度方向的约化曲率却为负，并结合第二模的正曲率成为鞍点。出现第二个驻点并不等于均匀态已失去线性稳定性。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4 解。** 当 $m=0$，(27.2) 因式为
+$$
+             b\,[d_2/2+3b^2/8+3a^2/4]=0 .
+$$
+括号严格正，因此 $b=0$ 精确成立。$c$ 也由同样的正因子为零。若保留三倍频，则 $a^3\cos^3\theta$ 含 $a^3\cos3\theta/4$，一般会驱动该模。第二模的消失来自偶次混合项缺失，不能禁止另一个允许的奇数谐波。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5 解。** $q_0=2/5$、$d_2=6/5$，记 $b_2=-3m/(2d_2)=-5m/4$。完成平方得
+$$
+      d_2b^2/4+3ma^2b/4
+      =\frac{d_2}{4}(b-b_2a^2)^2-\frac{9m^2}{16d_2}a^4.
+$$
+平方项因 $b-b_2a^2=O(a^4)$ 而是 $O(a^8)$；$b^4$ 也从八次开始。四次项与 $3a^4/32$ 恰消，剩余六次项来自 $3a^2b^2/8$，系数为
+$$
+             \frac38b_2^2=\frac38\frac{25}{16}\frac15=\frac{15}{128}>0 .
+$$
+这是两模能量中在临界处的系数，不能未经计算就充当包含更多模态时的六次系数。
+
+</div>

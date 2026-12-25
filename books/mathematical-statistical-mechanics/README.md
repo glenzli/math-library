@@ -37,6 +37,17 @@
 29. [扣掉各自的磁化后，什么连接还算两点传递的扰动](29_ghost_disconnection_current_covariances_and_susceptibility.md)
 30. [不必是一条链，为什么铁磁 Ising 的零点仍在圆上](30_lee_yang_circle_theorem_by_disk_contractions.md)
 31. [零点都在圆上，实外场的压力就一定光滑吗](31_zero_measures_and_field_analyticity.md)
+32. [靠近零外场的零点，怎样累积成自发磁化](32_lee_yang_angular_mass_and_spontaneous_magnetization.md)
+33. [磁化在零场消失，为什么斜率仍可能算错](33_zero_field_susceptibility_and_uniform_integrability.md)
+34. [方格粘成环面后，为什么有的闭环不是小方格的边界](34_torus_ising_winding_sectors_and_twisted_wall_expansions.md)
+35. [环面上的高温对偶，要把四种边界条件一起换过去](35_torus_kramers_wannier_four_sector_duality_and_pressure.md)
+
+36. [四个行进方向，怎样给出方格 Ising 的精确压强](36_square_ising_kac_ward_symbol_and_exact_pressure.md)
+37. [内能连续，比热为什么还能对数发散](37_ising_critical_heat_capacity_and_logarithmic_amplitude.md)
+38. [Ising 对角 Toeplitz 相关与自发磁化](38_ising_diagonal_toeplitz_and_spontaneous_magnetization.md)
+39. [临界 Ising 相关的 Cauchy 乘积与幂律](39_ising_critical_diagonal_cauchy_product_and_exponent.md)
+40. [正则树上的硬核格气：边界影响为什么有精确阈值](40_hard_core_tree_messages_and_exact_uniqueness_threshold.md)
+41. [临界边界影响只按平方根变弱，单条路径的相关却仍是指数小](41_hard_core_tree_critical_boundary_decay_and_staggered_order.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +70,13 @@
 第二十八章以辅助自旋把非负场嵌入零场模型，并用鬼点簇表示磁化；第二十九章用双流的断开事件表达截断关联和磁化率。
 
 第三十章用开圆盘非零性和副本收缩证明有限铁磁图的 Lee–Yang 圆定理；第三十一章用归一化零点测度推导磁化率、非零场解析性和零场统一缺口判据。
+
+第三十二章用角距离的累积质量推出磁化的幂律与压力尖点；第三十三章以逆平方矩刻画零场斜率，并给出一个星形铁磁簇使有限体积磁化率偏离极限曲线的例子。
+
+第三十四章把环面 Ising 偶图分成四种绕行奇偶，并识别扭曲边界的域壁扇区；第三十五章给出有限尺寸四扇区对偶和每格压强误差界。
+
+第三十六章由四方向 Kac–Ward 矩阵计算方格 Ising 压强与临界常数；第三十七章用小波数积分求横穿临界曲线时的对数比热与精确系数，并比较切向路径。
+
+第三十八章由有序侧的 Toeplitz 对角相关和强 Szegő 极限求出正相磁化；第三十九章直接计算临界 Cauchy 行列式，从相邻格距的相关比推出四分之一次幂。
+
+第四十章由腔消息和严格长度收缩求硬核格气 Gibbs 唯一性阈值；第四十一章算临界边界衰减、超临界根密度开口及路径相关。

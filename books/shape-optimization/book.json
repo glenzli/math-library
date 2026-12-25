@@ -259,6 +259,26 @@
       "title": "第四十九章　让梯度能量的指数从一走向无穷，扭转泛函怎样连接 Cheeger 常数与离边界的距离"
     },
     {
+      "id": "planar-convex-cheeger-inner-parallel-rounding",
+      "file": "50_planar_convex_cheeger_inner_parallel_rounding.md",
+      "title": "第五十章　平面凸域的 Cheeger 集为什么由内平行体加圆角得到"
+    },
+    {
+      "id": "rectangle-tangential-polygon-cheeger-exact-shape-comparisons",
+      "file": "51_rectangle_tangential_polygon_cheeger_exact_shape_comparisons.md",
+      "title": "第五十一章　矩形和外切多边形的 Cheeger 常数怎样精确计算，又为何不是整块区域的周长面积比"
+    },
+    {
+      "id": "logconcave-weighted-neumann-interval-schrodinger-gap",
+      "file": "52_logconcave_weighted_neumann_interval_schrodinger_gap.md",
+      "title": "第五十二章　截面大小不一样的一维区间，为什么仍有只依赖长度的 Neumann 谱隙下界"
+    },
+    {
+      "id": "convex-neumann-diameter-localization-and-thin-box-sharpness",
+      "file": "53_convex_neumann_diameter_localization_and_thin_box_sharpness.md",
+      "title": "第五十三章　凸域的首个非零 Neumann 特征值为何有直径下界，什么形状会逼近最坏情形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

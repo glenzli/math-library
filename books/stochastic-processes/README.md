@@ -45,6 +45,18 @@
 34. [没有记录中间跳转，怎样估计停留时间和跳转率](34_bridge_occupation_jump_counts_and_transition_scores.md)
 35. [非可逆连续时间链的时间平均方差与对称化](35_nonreversible_chain_additive_variance_symmetrization.md)
 36. [环流的强弱、方向频率与混合速度的区别](36_circulation_strength_and_cycle_variance_modes.md)
+37. [怎样选择一个真正忘掉起点的停止时刻](37_strong_stationary_times_and_filling_rule.md)
+38. [一维近邻链的分离怎样化成吸收时间](38_birth_death_duality_and_absorption_spectrum.md)
+39. [第三十九章　马尔可夫链走向平稳时，概率密度的熵怎样一点点消失](39_reversible_markov_entropy_dissipation_and_refresh_products.md)
+40. [第四十章　为什么时间过去之后，可以用更高阶的范数检查同一个函数](40_log_sobolev_hypercontractivity_and_two_point_constant.md)
+41. [第四十一章　把布朗加噪过程倒过来看，漂移从哪里冒出来](41_brownian_time_reversal_heat_kernel_and_score.md)
+42. [第四十二章　反向漂移知道了，有限步转移还少了什么](42_exact_reverse_steps_gaussian_and_atomic_endpoints.md)
+43. [第四十三章　把平稳跳转记录倒着放，正放究竟比倒放更可能多少](43_stationary_path_entropy_production_and_reversal.md)
+44. [第四十四章　环流的正反两种大波动，可以怎样用一个矩阵一起算](44_entropy_tilted_generators_and_ring_current_rates.md)
+45. [第四十五章　每次只听一条带噪估计，为什么步长过小反而会变慢](45_linear_stochastic_approximation_gain_phase_transition.md)
+46. [第四十六章　把迭代轨迹平均，为什么不必把最后一步调到最优](46_polyak_ruppert_averaging_and_effective_covariance.md)
+47. [第四十七章　滤波器多久能忘掉初始猜测](47_filter_forgetting_in_hilbert_metric.md)
+48. [第四十八章　离读数窗口的边界越远，判断有多稳](48_smoothing_and_filter_perturbation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -75,3 +87,15 @@
 第三十三、三十四章对有限连续时间链建立给定端点的时变桥、严格条件统一时钟及尾截断界；由桥占用和实际跳转积分得到转移矩阵方向导数，并推导间隔状态观测的EM生成元更新和观察似然单调性。
 
 第三十五章由对称能量与逆生成元证明非可逆有限链的长期加法方差公式、保持对称化下的减方差与严格等号条件及变分式。第三十六章在合法反对称扰动族证明强度单调公式，以环形链Fourier模式核对精确方差、低频缩放及平方混合率不变。
+
+第三十七章证明分离是任意强平稳时间的尾下界，并从逐步平稳质量配比构造逐时达到该界的停止规则。第三十八章构造有限有序出生死亡链的截断平稳链接和吸收对偶，从原链的特征值求吸收时间生成函数，区分非负谱的独立等待分解与含负谱情形。
+
+第三十九章把有限可逆链的相对熵衰减写成边耗散，并用熵张量化处理独立刷新。第四十章证明平方熵不等式与超收缩曲线的等价，算出均匀二值刷新及其乘积的精确常数。
+
+第四十一章从热卷积推导布朗时间倒放的条件核、得分漂移和鞅生成元；第四十二章计算高斯及两原子先验的有限反向步，区分端点条件恢复、弱收敛和总变差。
+
+第四十三章从平稳跳转路径密度证明熵产生的有限时段反演恒等式；第四十四章构造倾斜生成元并在均匀环上算出正反电流的大偏差代价。
+
+第四十五章解线性随机逼近的倒数步长递推，区分高增益、对数临界和早期记忆。第四十六章用 Abel 求和给轨迹平均的噪声表示和多元有效协方差，并验证倒数边界的例外。
+
+第四十七章从有界加权证明正转移的射影收缩、最初一步的直径界与逐路径的滤波忘却。第四十八章将收缩用于双侧窗口平滑、几何加权的模型误差以及固定模型两先验的累积似然比较。

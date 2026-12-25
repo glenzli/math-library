@@ -29,6 +29,8 @@
 21. [Kraus 映射下根保真度与 Bures 距离单调性](21_kraus_maps_and_root_fidelity_monotonicity.md)
 22. [把根保真度写成正矩阵变分式：最优对齐的上下界证书](22_root_fidelity_positive_matrix_variation_and_joint_concavity.md)
 23. [迹距离与根保真度的两条锐界：测量读数和二阶矩阵等号](23_trace_distance_fidelity_inequalities_and_qubit_equalities.md)
+24. [对一个状态做粗粒化，局部信息究竟丢在哪里](24_sld_channel_information_loss_and_equality.md)
+25. [混合结果看起来一样，制备标签里可能还藏着多少信息](25_flagged_state_mixtures_and_sld_variance_loss.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +43,5 @@
 第十六章给出多参数 SLD 信息的矩阵上界、共同取等条件及局部协方差；第十七章完全刻画满秩单量子位的局部测量信息区域。
 
 第二十章在最优幅度球面上构造任意有限维的恒速角测地线并区分弦长与路径长度；第二十一章由矩形幅度重叠界证明 Kraus 映射的根保真度单调性及可恢复的等号条件。
+
+第二十四章把粗粒化的 SLD 局部信息损失拆成两项并给取等判据；第二十五章分开计算制备比例、各分支和忘掉标签后保留下来的信息。

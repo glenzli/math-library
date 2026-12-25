@@ -704,6 +704,216 @@
       "title": "第一百三十八章 Krasnoselskii–Mann 平均迭代的弱收敛与 Halpern 的强锚定"
     },
     {
+      "id": "maximal-monotone-minty-resolvents",
+      "file": "139_maximal_monotone_minty_resolvents.md",
+      "title": "第一百三十九章 极大单调关系、Minty 满射定理与坚定非扩张预解"
+    },
+    {
+      "id": "yosida-approximation-proximal-point-convergence",
+      "file": "140_yosida_approximation_proximal_point_convergence.md",
+      "title": "第一百四十章 Yosida 正则化与近端点算法的强弱收敛"
+    },
+    {
+      "id": "convex-subdifferential-moreau-envelope-duality",
+      "file": "141_convex_subdifferential_moreau_envelope_duality.md",
+      "title": "第一百四十一章 凸次微分的极大单调性、Moreau 包络与 Fenchel 对偶近端"
+    },
+    {
+      "id": "monotone-lipschitz-sum-forward-backward",
+      "file": "142_monotone_lipschitz_sum_forward_backward.md",
+      "title": "第一百四十二章 Lipschitz 单调扰动、极大单调和与前向–后向迭代"
+    },
+    {
+      "id": "monotone-douglas-rachford-shadow-weak-strong-convergence",
+      "file": "143_monotone_douglas_rachford_shadow_weak_strong_convergence.md",
+      "title": "第一百四十三章 极大单调关系的 Douglas–Rachford 分裂与影子解收敛"
+    },
+    {
+      "id": "product-space-parallel-resolvent-diagonal-splitting",
+      "file": "144_product_space_parallel_resolvent_diagonal_splitting.md",
+      "title": "第一百四十四章 有限个单调关系之和的积空间并行预解与对角分裂"
+    },
+    {
+      "id": "maximal-monotone-strong-resolvent-graph-convergence",
+      "file": "145_maximal_monotone_strong_resolvent_graph_convergence.md",
+      "title": "第一百四十五章 极大单调关系的强预解收敛与图逼近"
+    },
+    {
+      "id": "mosco-convex-convergence-normalized-moreau-resolvents",
+      "file": "146_mosco_convex_convergence_normalized_moreau_resolvents.md",
+      "title": "第一百四十六章 凸函数的 Mosco 收敛与归一化 Moreau 预解等价"
+    },
+    {
+      "id": "maximal-monotone-yosida-contraction-semigroup",
+      "file": "147_maximal_monotone_yosida_contraction_semigroup.md",
+      "title": "第一百四十七章 极大单调关系的 Yosida 流与非线性收缩半群"
+    },
+    {
+      "id": "implicit-euler-nonlinear-semigroup-resolvent-stability",
+      "file": "148_implicit_euler_nonlinear_semigroup_resolvent_stability.md",
+      "title": "第一百四十八章 隐式 Euler 指数公式、非线性半群稳定性与能量耗散"
+    },
+    {
+      "id": "convex-subgradient-chain-rule-energy-equality",
+      "file": "149_convex_subgradient_chain_rule_energy_equality.md",
+      "title": "第一百四十九章 凸次微分链式法则与梯度流能量等式"
+    },
+    {
+      "id": "convex-subgradient-flow-regularization-rates",
+      "file": "150_convex_subgradient_flow_regularization_rates.md",
+      "title": "第一百五十章 凸次微分流的即时正则化与能量收敛率"
+    },
+    {
+      "id": "maximal-monotone-non-autonomous-forcing-stability",
+      "file": "151_maximal_monotone_non_autonomous_forcing_stability.md",
+      "title": "第一百五十一章 极大单调演化的非自治外力与 L¹ 稳定性"
+    },
+    {
+      "id": "maximal-monotone-lipschitz-perturbation-frozen-drift",
+      "file": "152_maximal_monotone_lipschitz_perturbation_frozen_drift.md",
+      "title": "第一百五十二章 Lipschitz 扰动的非线性半群与冻结漂移逼近"
+    },
+    {
+      "id": "implicit-explicit-monotone-evolution-time-discretization",
+      "file": "153_implicit_explicit_monotone_evolution_time_discretization.md",
+      "title": "第一百五十三章 极大单调扰动流的隐显预解时间离散"
+    },
+    {
+      "id": "quasi-monotone-implicit-resolvent-exponential-formula",
+      "file": "154_quasi_monotone_implicit_resolvent_exponential_formula.md",
+      "title": "第一百五十四章 拟单调关系的全隐式预解与非线性指数公式"
+    },
+    {
+      "id": "moreau-sweeping-moving-convex-sets-catching-up",
+      "file": "155_moreau_sweeping_moving_convex_sets_catching_up.md",
+      "title": "第一百五十五章 Moreau 扫掠过程、移动凸集与追赶投影"
+    },
+    {
+      "id": "perturbed-sweeping-stability-projection-discretization",
+      "file": "156_perturbed_sweeping_stability_projection_discretization.md",
+      "title": "第一百五十六章 带外力的扫掠过程、移动集合稳定性与显式追赶离散"
+    },
+    {
+      "id": "sweeping-variation-reparametrization-projection-jumps",
+      "file": "157_sweeping_variation_reparametrization_projection_jumps.md",
+      "title": "第一百五十七章 扫掠过程的变差时钟、速率无关性与投影跳跃"
+    },
+    {
+      "id": "scalar-play-stop-hysteresis-order-energy-dissipation",
+      "file": "158_scalar_play_stop_hysteresis_order_energy_dissipation.md",
+      "title": "第一百五十八章 一维 Play–Stop 迟滞算子的序保持、连续扩展与耗散"
+    },
+    {
+      "id": "scalar-play-composition-threshold-return-point-memory",
+      "file": "159_scalar_play_composition_threshold_return_point_memory.md",
+      "title": "第一百五十九章 标量 Play 的阈值复合、阈值稳定与回返点记忆"
+    },
+    {
+      "id": "prandtl-ishlinskii-stop-superposition-energy-identification",
+      "file": "160_prandtl_ishlinskii_stop_superposition_energy_identification.md",
+      "title": "第一百六十章 多阈值 Prandtl–Ishlinskii Stop 叠加、耗散与加载曲线识别"
+    },
+    {
+      "id": "prandtl-ishlinskii-finite-play-inverse-positive-slopes",
+      "file": "161_prandtl_ishlinskii_finite_play_inverse_positive_slopes.md",
+      "title": "第一百六十一章 有限 Prandtl–Ishlinskii Play 叠加的显式逆算子"
+    },
+    {
+      "id": "prandtl-ishlinskii-measure-play-inverse-stieltjes",
+      "file": "162_prandtl_ishlinskii_measure_play_inverse_stieltjes.md",
+      "title": "第一百六十二章 连续阈值 Prandtl–Ishlinskii 逆算子与 Stieltjes 测度"
+    },
+    {
+      "id": "vector-play-stop-convex-yield-energy-stability",
+      "file": "163_vector_play_stop_convex_yield_energy_stability.md",
+      "title": "第一百六十三章 向量 Play–Stop 算子的凸屈服集、储能与稳定性"
+    },
+    {
+      "id": "vector-ball-play-straight-loading-threshold-failure",
+      "file": "164_vector_ball_play_straight_loading_threshold_failure.md",
+      "title": "第一百六十四章 向量球形 Play 的直线加载解析解与阈值相加的失败"
+    },
+    {
+      "id": "vector-ball-play-circular-loading-exact-periodic",
+      "file": "165_vector_ball_play_circular_loading_exact_periodic.md",
+      "title": "第一百六十五章 球形向量 Play–Stop 的圆周加载、稳定旋转响应与循环耗散"
+    },
+    {
+      "id": "vector-ball-play-periodic-attraction-elastic-intersection",
+      "file": "166_vector_ball_play_periodic_attraction_elastic_intersection.md",
+      "title": "第一百六十六章 一般周期输入下球形 Play 的弹性交集、塑性唯一性与逐圈吸引"
+    },
+    {
+      "id": "convex-play-periodic-paracontraction-memory",
+      "file": "167_convex_play_periodic_paracontraction_memory.md",
+      "title": "第一百六十七章 一般凸屈服集的周期 Play：等距刚性、逐圈收敛与剩余记忆"
+    },
+    {
+      "id": "uniformly-convex-play-quantitative-cycle-attraction",
+      "file": "168_uniformly_convex_play_quantitative_cycle_attraction.md",
+      "title": "第一百六十八章 严格与一致凸屈服集：周期塑性吸引的几何速度"
+    },
+    {
+      "id": "periodic-catching-up-projection-paracontraction",
+      "file": "169_periodic_catching_up_projection_paracontraction.md",
+      "title": "第一百六十九章 周期追赶投影的旁收缩、周期记忆与一致凸离散速度"
+    },
+    {
+      "id": "periodic-sweeping-discretization-uniform-attraction-work",
+      "file": "170_periodic_sweeping_discretization_uniform_attraction_work.md",
+      "title": "第一百七十章 周期扫掠的离散化极限：网格一致吸引、长期误差与离散输入功"
+    },
+    {
+      "id": "periodic-sweeping-power-uniform-error",
+      "file": "171_periodic_sweeping_power_uniform_error.md",
+      "title": "第一百七十一章 幂型一致凸扫掠的网格长期误差与非线性收缩"
+    },
+    {
+      "id": "periodic-play-input-perturbation-work-stability",
+      "file": "172_periodic_play_input_perturbation_work_stability.md",
+      "title": "第一百七十二章 周期 Play 的输入扰动、长期轨道稳定性与循环功"
+    },
+    {
+      "id": "maximal-monotone-tikhonov-resolvent-selection",
+      "file": "173_maximal_monotone_tikhonov_resolvent_selection.md",
+      "title": "第一百七十三章 极大单调算子的锚定 Tikhonov 预解路径与最小距离选择"
+    },
+    {
+      "id": "anchored-proximal-tikhonov-tracking",
+      "file": "174_anchored_proximal_tikhonov_tracking.md",
+      "title": "第一百七十四章 锚定近端迭代的 Tikhonov 移动目标跟踪"
+    },
+    {
+      "id": "anchored-tikhonov-forward-backward-splitting",
+      "file": "175_anchored_tikhonov_forward_backward_splitting.md",
+      "title": "第一百七十五章 锚定 Tikhonov 前向后向分裂的移动零点选择"
+    },
+    {
+      "id": "tikhonov-forward-backward-forward-monotone-tracking",
+      "file": "176_tikhonov_forward_backward_forward_monotone_tracking.md",
+      "title": "第一百七十六章 一般单调 Lipschitz 和算子的锚定前向后向前向跟踪"
+    },
+    {
+      "id": "tikhonov-forward-reflected-backward-history-energy",
+      "file": "177_tikhonov_forward_reflected_backward_history_energy.md",
+      "title": "第一百七十七章 锚定前向反射后向分裂的历史能量与固定正则收缩"
+    },
+    {
+      "id": "tikhonov-reflected-backward-dynamic-history-tracking",
+      "file": "178_tikhonov_reflected_backward_dynamic_history_tracking.md",
+      "title": "第一百七十八章 反射前向后向法的动态 Tikhonov 选择与历史残差证书"
+    },
+    {
+      "id": "inertial-proximal-point-history-energy-rotation-boundary",
+      "file": "179_inertial_proximal_point_history_energy_rotation_boundary.md",
+      "title": "第一百七十九章 惯性近端点迭代的历史能量与旋转稳定性边界"
+    },
+    {
+      "id": "dynamic-anchored-inertial-proximal-selection",
+      "file": "180_dynamic_anchored_inertial_proximal_selection.md",
+      "title": "第一百八十章 动态锚定惯性近端迭代的强选择与不精确图证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -43,6 +43,20 @@
 34. [平方和的极限什么时候不再是高斯](34_gaussian_square_sums_and_quadratic_limit.md)
 35. [均值在哪一天变了：从累积和读出一座随机桥](35_single_mean_change_cusum_and_bridge_scaling.md)
 36. [不止一个变点时，哪些分段历史可以提前丢掉](36_multiple_mean_changes_and_exact_pruned_segmentation.md)
+37. [在线变点的递推证据、误报时间与检测延迟](37_online_change_likelihood_and_alarm_times.md)
+38. [几何变点先验与最优后验告警阈值](38_bayesian_change_posterior_and_stopping_threshold.md)
+39. [读数的平方会自己抬高以后的波动，怎样判断这个循环能不能稳定](39_volatility_recurrence_stationarity_and_moment_thresholds.md)
+40. [原读数彼此不相关，为什么平方却能告诉我们接下来还会很抖](40_volatility_squares_arma_and_clustering_covariances.md)
+41. [第四十一章　跨季节总有高低，究竟是在重复还是在漂移](41_seasonal_unit_roots_and_exact_forecast_covariance.md)
+42. [第四十二章　年度平均没有趋势，什么时候季节内部还在漂移](42_real_fourier_seasonal_modes_and_hidden_trends.md)
+43. [第四十三章　读数间隔不一样，怎样用同一条连续时间模型预测](43_irregular_ou_transitions_and_gaussian_interpolation.md)
+44. [第四十四章　同一小时测得再密，为什么仍难估回复速度](44_ou_fixed_horizon_variation_and_drift_information.md)
+45. [第四十五章　给一段有限时间序列挑窗：多少个窗能把能量留在同一频带](45_time_band_concentration_and_discrete_slepian_tapers.md)
+46. [第四十六章　多条窗平均以后，漏进来的频率和随机误差各剩多少](46_multitaper_spectral_bias_and_exact_gaussian_variance.md)
+47. [第四十七章　把多个滞后的自相关一起看，为什么会得到卡方检验](47_white_noise_autocorrelation_and_portmanteau_statistics.md)
+48. [第四十八章　拟合了一阶自回归，残差检验为何不总只少一个自由度](48_fitted_ar1_residual_autocorrelation_and_weighted_chisquare.md)
+49. [把一段时间序列接成环，频域似然究竟改了什么](49_whittle_circulant_likelihood_and_boundary_corrections.md)
+50. [只近似边界，为什么仍能估对谱参数](50_whittle_consistency_and_gaussian_spectral_information.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -77,3 +91,17 @@
 第三十三章用 Hermite 秩从同一条高斯记录推出非线性读数的三种方差尺度，区分微弱线性项和真正的秩变换。第三十四章对平方和以协方差谱证明短记忆与临界的高斯极限，并以 Hilbert–Schmidt 核给出长记忆下方差可算、第三矩为正的非高斯极限。
 
 第三十五章用高斯中心累积和与随机桥校准单变点扫描；第三十六章建立多变点惩罚分段和保最优的剪枝，并处理最短段长限制。
+
+第三十七章把候选切点的在线似然聚合为累积和与似然和，证明平均误报时间及固定窗的有限界，并求两档模型的精确误报时间。第三十八章将几何变点先验化为后验递推，用价值函数凹性和停止论证得到无限期最优阈值及其显式区间。
+
+第三十九章分清波动反馈的路径平稳性与方差、四阶矩门槛；第四十章从平方创新的正交性推得精确 ARMA 二阶结构，说明零原值自相关为何仍会伴随波动聚集。
+
+第四十一章区分固定季节均值和保留冲击的季节单位根，给出长短期精确预测协方差及过度差分反例；第四十二章用实 Fourier 对比分离年度平均和季节漂移方向。
+
+第四十三章推导不规则时刻的连续时间高斯转移、桥补点和条件似然。第四十四章量化固定窗口里扩散强度可通过高频增量一致估计，而漂移速度的相对熵有有限极限。
+
+第四十五章用带限二次型和迹过渡界说明离散 Slepian 窗如何选择；第四十六章用谱窗和正态四阶矩区分多窗泄漏、色噪声相关与实序列的非共轭项。
+
+第四十七章证明独立白噪声固定滞后联合卡方极限和已知零均值高斯的有限二阶修正，并给依赖反例。第四十八章计算拟合 AR(1) 后的残差投影协方差，区分完整自由度扣除与加权卡方极限。
+
+第四十九章从循环高斯模型导出 Whittle 目标，用核范数及 AR(1) 精确公式量化边界误差。第五十章在短记忆高斯模型中证明谱参数的一致性与渐近正态，指明频域信息、得分中心化和不规则参数的区别。

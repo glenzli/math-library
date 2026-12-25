@@ -1309,3 +1309,213 @@ $$
 且系数为一。若所有输入都产生同一个输出分布 $R$，则任意 $P,Q$ 的输出都为 $R$，所以 $D(QW\|PW)=D(R\|R)=0$，收缩系数为零。两者都满足 $D(QW\|PW)\le D(Q\|P)$，但前者对全部可区分输入保持差异，后者完全擦掉差异。普通数据处理只提供共同的上界一，不能区分这两种极端。
 
 </div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+编码器永远发送同一个标签；接收端忽略标签，输出 $\phi(Y)$。若 $X=\phi(Y)$ 几乎必然，这个方案零错误。一般该固定规则的平均错误就是 $P(X\ne\phi(Y))$；来自何种事件本身不改变计算。若只知道事件 $E$ 外必然正确，在 $E$ 中可能也正确，则只能说误差至多 $P(E)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+条件于任意 $Y^n=y^n$，每一条 $X^n$ 的条件概率仍是 $d^{-n}$。解码器最多正确对应 $M$ 条记录，所以正确率至多 $\min\{1,M/d^n\}$。给 $\min(M,d^n)$ 条记录分配各不相同的标签，其他记录随便赋一个标签，解码时只还原这些选定记录即可达到上界。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+翻转时条件概率为 $r$，故以概率 $r$ 得到 $-\log_2 r$；不翻转则以概率 $1-r$ 得到 $-\log_2(1-r)$。二点变量方差为两概率相乘乘以值差的平方，得到 $r(1-r)[\log_2((1-r)/r)]^2$。两条件概率恰同为 $1/2$ 时方差为零，并非任何相关源都零方差。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+若 $Y$ 中两个元素的标签不同，接收端收到标签就能区分两者；相同时，至多正确恢复其中一个，故条件正确率至多 $1/2$。把三个元素分到两个标签，至少一对同标签，这是鸽巢原理。于是总体至多 $(1+1+1/2)/3=5/6$。取两个元素标签一、另一个元素标签二，使正好一对冲突；无冲突时读出唯一元素，冲突时固定选其一，达到上界。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+置 $\gamma=n\delta$。高于门槛时 $(\log_2 M-\gamma)/n\ge H(X\mid Y)+\delta$，因此（25.1）第一个尾概率不超过 $\sigma^2/(n\delta^2)$。低于门槛时 $(\log_2 M+\gamma)/n\le H(X\mid Y)-\delta$，故（25.2）第一项也满足同一 Chebyshev 界。两个不等式的余项都是 $2^{-n\delta}$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+独立性给 $H(X\mid Y)=H(X),\,H(Y\mid X)=H(Y),\,H(X,Y)=H(X)+H(Y)$。两条个别速率界加起来就是总速率界；因此区域只需 $R_X\ge H(X)$、$R_Y\ge H(Y)$。两端使用各自普通的无损信源编码就已足够，不必联合筛选候选。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$Y$ 已知时 $G,B$ 已知，剩余的 $A$ 与其独立，故 $H(X\mid Y)=a$；同理 $H(Y\mid X)=b$。联合记录等价于 $(G,A,B)$，联合熵为 $g+a+b$。区域为 $R_X\ge a,\,R_Y\ge b,\,R_X+R_Y\ge g+a+b$；最小总速率线段端点是 $(g+a,b),(a,g+b)$。例如第一端衡量分别编码 $(G,A)$ 和 $B$：共享的 $G$ 从第一端发送一次，接收端就能组成两个源。第二个端点交换分工即可。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+写 $h=h_2(1/4)<1$，则最小对称速率为 $(1+h)/2$，它大于 $h$。两端各发 $h+\eta$ 时，总和是 $2h+2\eta$。这严格小于 $1+h$ 当且仅当 $0\le\eta<(1-h)/2$；等号放在区域边界，不能用强逆界把它归为必败。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+用 $M_X\ge2^{0.55n}$、$M_Y\ge2^{0.80n}$，只改第一份时的指数余量为 $0.55-0.4-0.05=0.10$，只改第二份为 $0.80-0.5-0.05=0.25$，两份都改为 $0.55+0.80-1.2-0.05=0.10$。三项和至多 $2\cdot2^{-0.10n}+2^{-0.25n}$。这不是整个误差率的界，还需加上真实对不满足候选条件的概率。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+取相互独立的公平二元源，$H(X\mid Y)=H(Y\mid X)=1$，联合熵为二。把速率分成 $(0,2)$，满足总和与第二份自己的下界，但第一份只有一个标签。就算完整知道 $Y^n$，第一份仍在 $2^n$ 条记录中均匀；任何试猜的正确率为 $2^{-n}$，整体成功率不会更高。第二份多出来的标签无从传递未观察到的 $X^n$。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+常数 $U$ 和每个 $y$ 各自最优的重建直接达到题设值。反向用定理中的有限支持缩减与紧性：零速率的任何可达点都对应某个 $I(X;U\mid Y)=0$ 的模型。此时给定 $Y=y$ 后 $X,U$ 条件独立；依 $U$ 随机改变重建，只是把不同重建在同一条件分布下的损失取平均，不能低于其中最小者。对 $y$ 平均即得下界，不需要逐块标签始终只有一个。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+零失真使 $X=\psi(U,Y)$ 几乎必然成立，故 $H(X\mid U,Y)=0$，一切可行模型的条件互信息都是 $H(X\mid Y)$。取 $U=X$ 即可行。若整块错误概率趋零，则平均每符号误差也趋零，因为每符号相对错误数不超过整块错误指示。反向不成立，例如总在第一个公平二元坐标猜零、其他位置全正确，平均错误为 $1/(2n)$ 而整块错误为 $1/2$。第 25 章另外构造了达到同一速率且整块错误趋零的编码。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+选中的一半位置可用第 25 章的编码，以每选中位 $H(X\mid Y)=e$ 比特无损恢复，渐近总速率 $e/2$。另一半只有擦除才猜错，每位置出错概率 $e/2$，因此整个源平均失真为 $e/4$。最优有损速率 $e[1-h_2(1/4)]$。二元熵严格凹，$h_2(1/4)>\tfrac12[h_2(0)+h_2(1/2)]=1/2$，所以只记录一半的方案严格更费码率。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+设 $s=p+q-2pq$，则 $Y,U$ 之间的异或差是独立于 $Y$ 的参数 $s$ 位，故 $H(U\mid Y)=h_2(s)$。又 $H(U\mid X,Y)=h_2(q)$，速率为 $h_2(s)-h_2(q)$。当 $Y=U$，两个似然因子都不小于反向的因子，可以选这个一致值；当 $Y$ 与 $U$ 冲突，似然比较是 $(1-p)q$ 与 $p(1-q)$，前者较大当且仅当 $p\le q$。因此总可选择较可靠的那条记录，包括平局，最小损失为 $\min(p,q)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+给定源、码书内容（但不含箱号），$T$ 已固定。若 $l\ne T$，两个独立均匀箱号相同的条件概率为 $1/B$；令 $E_l$ 为第 $l$ 条描述通过典型性检验，则 $P(E_l,l\ne T,\text{同箱})=B^{-1}P(E_l,l\ne T)\le B^{-1}P(E_l)$。只有在最后这个无条件概率中才应用 $Y^n$ 与码书第 $l$ 项独立的积律。事件 $l\ne T$ 由 $X^n$ 及包括第 $l$ 项在内的码书决定，而 $X^n$ 与 $Y^n$ 相关，所以在此事件上重条件化并不保留独立性。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+若独立且原方差 $\sigma_X^2>0$，辅助记录不降低方差，$v=\sigma_X^2$，正失真时是 $\max\{0,\tfrac12\log_2(\sigma_X^2/D)\}$。若 $X$ 几乎必然由 $Y$ 决定，条件分布对每个有效的 $Y$ 退化为点质量，不具备具有正方差的高斯密度；直接按该函数重建，零损失也只需零速率。若源为常数也属后一情形。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+误差为 $(1-a)Z-aQ$，其均值为零、独立分量交叉项为零，故失真 $(1-a)^2v+a^2q$。配方得
+$$
+ E(X-\widehat X)^2=\frac{vq}{v+q}+(v+q)\left(a-\frac v{v+q}\right)^2.
+$$
+因此即使同一辅助描述，重建权重错也会增加精度成本。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+回归系数 $9/(9+3)=3/4$，剩余方差 $v=9-9^2/12=9/4$。两个目标都落在正速率区，速率增量为 $\tfrac12\log_2(1/(1/2))=1/2$ 比特。代入 $q=vD/(v-D)$，两个测试噪声方差为 $9/5$ 与 $9/14$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+给 $X$ 后 $C,Y$ 都确定，两者按条件分布独立。给定任一 $A$ 时，两种奇偶性各占一半，因此 $P(C=1,Y=1\mid A)=1/2$，而两个边缘的乘积为 $1/4$。重生成后，给定每个 $A$，$\widetilde C$ 是独立的新公平位，原 $Y$ 也是条件公平位；$(\widetilde C,Y)$ 的四种组合各占 $1/4$。这是不同的联合分布；原模型要在编码分割细化并捕捉奇偶性之后才能复现。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+写两分量实际误差为 $d_1,d_2$。初始条件联合熵是两个分量各自的和；给标签后，联合条件熵不超过分量条件熵之和，而第 $i$ 个分量既受平方误差比较所限，也不能因条件化标签而超过原有的 $h(X_i^n\mid Y^n)$。两条取小，于是码率至少
+$$
+ \frac12\log_2\frac{v_1}{\min(d_1,v_1)}
+ +\frac12\log_2\frac{v_2}{\min(d_2,v_2)}.
+$$
+分别编码并合并两个标签可达到这个表达式对应的分配。令 $0<d_i\le v_i$ 且 $d_1+d_2=D$，即最大化乘积 $d_1d_2$；等分可行时最优，否则让较小方差的分量用尽上限，再将剩余给另一分量。$D=1$ 时分配 $(1/2,1/2)$，速率 $\tfrac12\log_2 16=2$；$D=5/2$ 时分配 $(1,3/2)$，速率 $\tfrac12\log_2(8/3)$。误差允许更大也无须超过各自的零速率方差。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+消息与状态独立，给状态后的 Fano 界只需上界 $I(J;Y^n\mid S^n)$。第一项 $H(Y^n\mid S^n)$ 不超过 $\sum_i H(Y_i\mid S_i)$，而给定完整消息与状态后，确定编码向量已知，信道条件无记忆，故第二项是 $\sum_i H(Y_i\mid X_i,S_i)$。相减并按 $S_i$ 的值展开，得 $\sum_i\sum_sP_S(s)I(X_i;Y_i\mid S_i=s)$。逐状态独立做最大化，再除以 $n$ 给所求上界。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+设目标码符号为 $A$，观测本位状态后令 $X=A\oplus S$，于是 $Y=A\oplus N$。用普通二元对称信道即可做到容量 $1-h_2(\theta)$。即使让双方事先都知道状态，给定状态后输入输出仅改变一个确定的异或偏置，仍等价于容量相同的二元对称信道；上一题的上界遂精确。这证明非因果也不能超过。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+因果容量 $1-h_2(1/4)$，约 $0.189$ 比特；非因果容量 $1/2$ 比特。非因果规则要在自己的消息箱里找出一条描述，与整个坏单元位置和固定值逐位匹配。只知道比例不决定哪些位置必须匹配什么，故不能凭比例执行这个选择规则。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+展开 $L_i$ 的 $Y_i$ 项得
+$L_i=I(S_{i+1:n};Y^{i-1}\mid J)+I(S_{i+1:n};Y_i\mid J,Y^{i-1})$。
+而 $L_{i-1}=I(S_{i:n};Y^{i-1}\mid J)$，可分成第一项加
+$I(S_i;Y^{i-1}\mid J,S_{i+1:n})$。相减再对 $i$ 求和，$L_n=L_0=0$，故所需两和相等。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+给 $U=u$ 后，对每个 $s$ 取 $A(s)$ 的边缘恰为 $P_{X\mid U=u,S=s}$，整张表条件独立于真实 $S$。因此在实际 $S=s$ 上查表，$A(S)$ 有原输入条件律；再通过同一信道给同一 $(S,U,X,Y)$ 边缘。目标用 $(U,A)$ 后增量是 $I(A;Y\mid U)-I(A;S\mid U)=I(A;Y\mid U)\ge0$，同时把输入变成辅助变量与状态的确定函数。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+展开得
+$$
+ \operatorname{Var}(U\mid Y)
+ =\frac{P_0(Q+N)-2\alpha P_0Q+\alpha^2Q(P_0+N)}{P_0+Q+N}.
+$$
+二阶项系数正，顶点在 $\alpha=P_0/(P_0+N)$，代回得 $P_0N/(P_0+N)$。条件于 $S$ 的方差恒为 $P_0$，所以信息率 $\frac12\log_2[P_0/\operatorname{Var}(U\mid Y)]$ 恰在这个最小点最大。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+独立中心变量使 $E X^2=\operatorname{Var}(V)+Q$。若 $P\ge Q$，可为 $V$ 最多留 $P-Q$ 功率，接收 $Y=V+Z$，容量为 $\frac12\log_2[1+(P-Q)/N]$；若 $P<Q$，这种全量抵消本身违反功率约束。还有其他可能的因果映射，不必逐点精确抵消，所以这只是一个可选规则的表现，不是因果模型的普遍上界。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$\alpha=3/4$，$\operatorname{Var}(U\mid S)=3$、$\operatorname{Var}(U\mid Y)=3/4$。信息率为 $\frac12\log_2 4=1$ 比特。若功率约束恰是三，证明选略低于三的测试功率留出经验功率波动和匹配容差；令它向三收敛后得到容量，不能把一次随机码字的功率等同于其期望。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+内积平均条件均值零，条件方差
+$n^{-2}\sum_i(s_i)^2 P_0=P_0\|s^n\|^2/n^2$，按假设为 $O(1/n)$。另外 $n^{-1}\|X^n\|^2\to P_0$ 于概率。展开 $\|u^n\|^2/n=\alpha^2\|s^n\|^2/n+2\alpha\langle s^n,X^n\rangle/n+\|X^n\|^2/n$，以及 $\langle s^n,u^n\rangle/n=\alpha\|s^n\|^2/n+\langle s^n,X^n\rangle/n$，当状态功率接近 $Q$ 时便得到所需二次矩集中。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+信息密度的指数等于 $p_{U\mid Y}^n(u\mid y)/p_U^n(u)$。以 $p_U^n$ 积分给 $\int p_{U\mid Y}^n(u\mid y)\,du=1$。因此阈值 $nT$ 的误通过概率至多 $2^{-nT}$；并集界对所有错箱给 $(M-1)L\,2^{-nT}$。这个界对每个给定的 $y^n$ 都成立，平均掉真实输出时不需要假定其遵循测试边缘；只需单独确保错箱词条没有参与生成该输出。
+
+</div>

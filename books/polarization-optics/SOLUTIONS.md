@@ -1134,3 +1134,94 @@ $$
 它们映射到单位圆上都得到 $\tfrac12\delta_1+\tfrac12\delta_{-1}$，所以所有整数阶相位矩共同满足 $c_{2j}=1,c_{2j+1}=0$。频率谱本身却不同。若预先约束频率位于半开区间 $[0,\pi)$，则相位映射在这一区间内一一对应，此时 $1$ 的唯一原像为零，$-1$ 的唯一原像为 $\pi/2$，只能恢复 $\mu_A$。
 
 </div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_positive_phase_moments_minimum_polynomial_and_zero_geometry.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** $q$ 是正幂 $z,\dots,z^N$ 的线性组合，所以 $\int\bar q p\,d\nu=0$。展开平方，
+$$
+ \int|p+q|^2d\nu=\int|p|^2d\nu+\int|q|^2d\nu .
+$$
+若 $q\ne0$，按严格正定性最后一项严格正；若 $q=0$，两边相等。这不用先求导，直接看出了最小者及其唯一性。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 正交方程 $c_{-1}+a_1=0$ 给 $a_1=i/2$。因此
+$$
+    p(z)=1+(i/2)z,\qquad P(z)=z-i/2,\qquad \delta_1=3/4 .
+$$
+$p$ 的根为 $2i$，$P$ 的根为 $i/2$；互为共轭倒数，并分别严格在单位圆外、内。这也核对了系数需要取共轭而不只是倒序。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 此时 $T_N=I$，固定 $a_0=1$ 后其余系数取零最省平方范数。所以 $p=1$、$\delta_N=1$，$P=z^N$。$P$ 的所有根皆为零，来自规定的反转次数比 $p$ 的实际次数高，并不对应 $p$ 的有限零点。只对非零根才使用共轭倒数关系。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 单位圆上 $P=z^N\bar p$，所以
+$$
+  \int \bar z^j P(z)d\nu(z)
+     =\int z^{N-j}\overline{p(z)}\,d\nu(z)
+     =\overline{\int \bar z^{N-j}p(z)d\nu(z)} .
+$$
+当 $j<N$，$N-j$ 恰为 $1,\ldots,N$ 之一，故右端为零。$j=N$ 的值为 $\delta_N$，不是这组低次正交的一部分。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 对 $0<r<1$，$p=1-rz$ 的根为 $1/r$，$P=z-r$ 的根为 $r$，两者都趋一；$\delta_1=1-r^2$ 趋零。到 $r=1$ 时最小平方为零，矩阵失去严格正定，且圆上恰有根。相容分布由一阶矩模等于一而集中在 $z=1$；不能继续把它视为普通的处处正连续谱。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_phase_moment_log_spectrum_extension_and_recurrence.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 一阶时 $\bar a_1=-c_1$，递推 $c_j=c_1c_{j-1}$（$j>1$），从 $c_0=1$ 得 $c_j=c_1^j$。但第二十一章的一阶、二阶相容圆盘表明，当 $|c_1|<1$，还有半径 $1-|c_1|^2>0$ 的圆盘允许各个其他 $c_2$。选择 $c_2=c_1^2$ 是本章连续谱准则的结果，不是旧读数已经给出它。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** 将 $c_1=0,c_2=r$ 代入线性方程，得 $a_1=0,a_2=-r,\delta_2=1-r^2$，故 $p=1-rz^2$。式 (24.3) 给 $c_j=r c_{j-2}$，从 $c_0=1,c_1=0,c_2=r$ 归纳，全部奇数阶为零，$c_{2k}=r^k$。这与密度以 $\pi$ 为角周期吻合。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 记 $a_*=\min_{|z|=1}|p(z)|^2>0$。奇异部分至少消耗 $a_*s$ 的 $\int|p|^2$ 预算，所以 $\int f/f_*\,dm\le1-a_*s/\delta_N$。由 Jensen，原谱相对最优谱的平均对数损失至少为
+$$
+       -\log(1-a_*s/\delta_N)\ge a_*s/\delta_N.
+$$
+若括号为零，绝对连续密度几乎处处为零，其平均对数是负无穷，损失读作正无穷。这一界只用于仍满足原矩的混合测度。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** $N=1,c_1=i/2$ 给 $\delta_1=1-|i/2|^2=3/4$，故最优平均对数为 $\log(3/4)<0$。均匀密度恒为一，其平均对数为零，但它的一阶矩为零，不满足指定的 $i/2$。不能用一个不相容谱的更大数值否定在可行集合中的极大性。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 两谱都相容，故 $\int |p|^2 f\,dm=\delta_N=\int |p|^2 f_*\,dm$。由于 $|p|^2 f_*=\delta_N$，代入后消掉常数得 $\varepsilon\int h\,dm=0$。对有界 $h$ 取足够小的 $\varepsilon$，展开 $\log(1+\varepsilon h)=\varepsilon h-\varepsilon^2 h^2/2+O(|\varepsilon|^3|h|^3)$。积分后一次项为零，故平均对数变化为
+$$
+     -\frac{\varepsilon^2}2\int h^2\,dm
+          +O\!\left(|\varepsilon|^3\int |h|^3\,dm\right).
+$$
+它从二阶开始下降，除非扰动几乎处处为零。
+
+</div>

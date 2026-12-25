@@ -30,6 +30,18 @@
 21. [把周期通量转九十度，非线性胞问题还能互相核对吗](21_planar_nonlinear_flux_duality_and_conjugation.md)
 22. [快时间周期热扩散与 Fourier 时钟](22_fast_time_periodic_heat_and_fourier_clock.md)
 23. [非交换耗散矩阵的时间平均与顺序效应](23_noncommuting_dissipative_matrix_averaging_and_order.md)
+24. [把一个快周期压成单个生成元，顺序信息放在哪里](24_dissipative_period_log_commutator_and_symmetry.md)
+25. [完整周期之间的小运动，也要还原到慢方程里](25_periodic_micromotion_and_uniform_long_time_correction.md)
+
+26. [一层材料变得几乎没有厚度，为什么温度仍能在这里跳一下](26_thin_thermal_contact_resistance_and_variational_interface.md)
+27. [薄层的热容量没有消失时，界面还会记住多少温度历史](27_thin_thermal_layer_with_capacity_and_dynamic_admittance.md)
+
+28. [稳态热阻完全相同，长波衰减为什么还能区分不同层序](28_resistance_coordinate_and_bloch_quartic_correction.md)
+29. [两层材料的周期谱能直接算出来，为什么不能把四阶截断原样当成热方程](29_two_layer_bloch_trace_and_stable_long_wave_proxy.md)
+30. [临界对比下的软相位与硬层惯性](30_critical_contrast_transfer_and_retained_soft_phase.md)
+31. [临界对比谱带与点质量弦极限](31_critical_contrast_spectral_bands_and_point_mass_limit.md)
+32. [导热材料没有共同周期，为什么调和平均仍然对](32_quasiperiodic_conduction_resistance_and_torus_averaging.md)
+33. [有界正确子能给一阶误差，极慢的拍频却能拖过每一个幂](33_small_divisors_bounded_correctors_and_slow_conduction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -44,3 +56,13 @@
 第十六章用极化场和梯度投影求两相导热迹的上下界；第十七章逐球匹配温度与通量，构造取到两个界的周期材料。
 
 第二十二章用共同 Fourier 模态证明快时间周期热扩散的算术平均并分析高频初层；第二十三章证明非交换耗散矩阵的定量平均与单周期顺序差。
+
+第二十四章用周期对数识别交换子、起点相位和时间镜像；第二十五章分离公共核与衰减方向，用周期因子还原任意时刻的二阶传播。
+
+第二十六章消去缩薄热层并证明其三种热阻界面极限；第二十七章保留总热容量，利用双通道导纳辨别稳态热阻、动态存热和层内模态。
+
+第二十八章在阻力坐标中推导一维最低 Bloch 带的负四阶修正；第二十九章用双层传递矩阵核对系数，并构造只匹配长波且不破坏高频耗散的代理。
+
+第三十章用传递矩阵求临界对比下残留的软层相位与硬层惯性；第三十一章给出点质量弦的全部极限谱带及其高序号宽度。
+
+第三十二章以一维通量守恒证明准周期热阻的均匀平均及梯度缺陷；第三十三章给有界正确子速率、小除数慢收敛例和相位平均导热偏差。

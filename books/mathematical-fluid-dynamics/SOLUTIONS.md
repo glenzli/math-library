@@ -1228,3 +1228,750 @@ $$
 和定理 21.1 同样最小化，得到范数 $\exp[-\nu(t+\alpha^2t^3/12)]$。当 $\alpha=0$，固定衰减时标为 $\nu^{-1}$。若 $\alpha$ 固定非零并令 $\nu$ 趋零，则三次项先起主导作用，时标为 $(\nu\alpha^2)^{-1/3}$（常数 $12$ 只改变具体目标的倍数）。若 $\alpha$ 也随 $\nu$ 变化，不能把固定非零的渐近结论无条件照搬，要重新比较指数中的两项。
 
 </div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_couette_resolvent_and_sharp_forced_response.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 固定 $\lambda_0$，对 $e^{-(\lambda-\lambda_0)t}$ 作幂级数展开。在 $|\lambda-\lambda_0|\le R$ 上，各项的算子范数之和由
+$$
+        e^{(R-\operatorname{Re}\lambda_0)t-\nu k^2(t+t^3/12)}
+$$
+控制，该函数可积。按范数交换求和和积分后，得到以 $\lambda_0$ 为中心、在每个有限圆盘内收敛的算子值幂级数。一次项给
+$$
+         R'_k(\lambda_0)=-\int_0^\infty t e^{-\lambda_0t}S_k(t)\,dt .
+$$
+因 $\lambda_0$ 任意，得到整函数；这里的可微是在算子范数意义下，不只是对每个固定外力的点态可微。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 取外力为 $e^{i\beta t}M_\beta f_0$。由 (22.2)，$R_k(i\beta)M_\beta f_0=M_\beta R_k(0)f_0=M_\beta u_0$。两边范数保持，是因为 $M_\beta$ 为酉算子。对固定 $f_0$ 则应当先代入 $M_\beta^{-1}f_0$，不能漏掉这一步。事实上若 $\beta\ne0$ 且 $R_k(i\beta)f_0=R_k(0)f_0=w$，把两条逆方程相减得 $i\beta w=0$，所以只有 $f_0=0$ 才可能相等。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 由半群积分扔掉三次项，得 $\|R_k(i\beta)\|\le1/(\nu k^2)$. 取正文中的固定归一化 $\phi$，下界为 $1/[\mu(C_\phi+a)]$。乘 $\nu k^2=\mu a$ 后，下界变为 $a/(C_\phi+a)\to1$，上界为一。所有不等式都经 (22.2) 与 $\beta$ 无关，所以也允许 $\beta$ 随 $a$ 改变。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 把 (21.2) 中的输出纵向频率写成 $\xi$ 变量。在缩放时间 $\tau=\mu t$ 中，频移为 $\xi\mapsto\xi+\tau$，吸收指数为 $-a\tau-\int_0^\tau(\xi+r)^2\,dr$。因此 $B_a^{-1}=\int_0^\infty e^{-a\tau}\mathcal S(\tau)\,d\tau$。配方给 $\|\mathcal S(\tau)\|=\exp(-\tau^3/12)$；差的范数至多
+$$
+        \int_0^\infty (1-e^{-a\tau})e^{-\tau^3/12}\,d\tau
+        \le a\int_0^\infty \tau e^{-\tau^3/12}\,d\tau .
+$$
+后一积分有限。取一个在 $(-1,1)$ 内严格为正、在其余各点非负的紧支光滑 $f$。对 $\xi\in(-1,0)$，存在一整段正时间使 $\xi+\tau\in(-1,1)$，该段的 $\mathcal S(\tau)f(\xi)$ 严格为正，所以极限算子非零。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 设 $u=R_k(i\beta)f$；特解为 $e^{i\beta t}u$，其初值是 $u$。从零初值出发的受迫解
+$$
+                       \omega(t)=e^{i\beta t}u-S_k(t)u
+$$
+恰好用齐次项抵消了这个初值。由 (21.4) 的精确范数，差的范数至多 $e^{-\nu k^2(t+t^3/12)}\|u\|_2$。这也可从 Duhamel 中换元，注意 $\int_t^\infty e^{-i\beta r}S_k(r)f\,dr=e^{-i\beta t}S_k(t)u$。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_time_dependent_shear_variance_and_uniform_dissipation.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 此时 $B(r)=br$、$\overline B_{s,s+T}=b(s+T/2)$，所以
+$V_{s,s+T}=b^2\int_{-T/2}^{T/2}u^2\,du=b^2T^3/12$。给定非零 $k$，最弱耗散频带中心为 $\zeta=k(\overline B_{s,s+T}-B(s))=kbT/2$；全均值零范数为 $e^{-\nu(T+b^2T^3/12)}$。当 $b=0$ 时中心是零，范数是 $e^{-\nu T}$，只有最小非零横向波数的热耗散。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** $B(r)=\sin r$，积分为 $\cos s-\cos(s+T)$，而平方的积分应从 $\sin^2r=(1-\cos(2r))/2$ 求出。由 $V=\int B^2-(\int B)^2/T$ 得
+$$
+ V_{s,s+T}=\frac T2-\frac{\sin(2s+2T)-\sin(2s)}4
+                  -\frac{[\cos s-\cos(s+T)]^2}{T}.
+$$
+若 $T=2\pi m$，两个校正项均为零。末端无净频移，此时加进耗散指数的 $V$ 仍为 $T/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 对任意 $r,q$，积分剪切率给 $b_0|r-q|\le|B(r)-B(q)|\le b_1|r-q|$。代入 (23.3)；以从大变量一侧积分的方式算得
+$$
+       \frac1{2T}\int_s^{s+T}\int_s^{s+T}(r-q)^2\,dq\,dr
+          =\frac1T\int_0^T\frac{u^3}{3}\,du=\frac{T^3}{12}.
+$$
+故两个界均成立。取 $T=\tau\nu^{-1/3}$，归一化指数的三次部分介于 $b_0^2\tau^3/12$ 与 $b_1^2\tau^3/12$，热项 $\nu T$ 趋零，并且界独立于起点。因此达到固定比例的衰减所需时间一致为 $\nu^{-1/3}$ 量级。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $B(r)=br$ 于 $0\le r\le T$，$B(r)=b(2T-r)$ 于 $T< r\le2T$。两个半区间的均值都为 $bT/2$，方差积分各为 $b^2T^3/12$。用 (23.4) 或直接相加得 $V_{0,2T}=b^2T^3/6$，最弱耗散的频带中心为 $\zeta=kbT/2$。虽然 $B(2T)-B(0)=0$，频率路径在中间仍来回经过长为 $|kb|T$ 的区间，所以只要 $b\ne0$，范数就比 $e^{-2\nu T}$ 小。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 从零数据的解为 $\int_0^t S(t,s)f(s)\,ds$，可先用时间分段连续的 $L^2$ 外力推导，再以局部可积的强可测外力作范数积分。用 (23.2) 和给定区间一致界，范数至多
+$$
+    F\int_0^t e^{-\nu c(t-s)^p}\,ds
+       \le F(\nu c)^{-1/p}\int_0^\infty e^{-v^p}\,dv .
+$$
+最后积分定义 $C_p$，换元 $r=v^p$ 也可写成 $\Gamma(1/p)/p$，其中 $\Gamma(s)=\int_0^\infty e^{-r}r^{s-1}\,dr$。若估计只对 $s=0$ 成立，就不能逐项应用到较晚注入的外力，这也是区间一致性不可省略之处。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 背景涡量 $-U'$ 的纵向梯度是 $-U''$，乘扰动的纵向速度 $-\partial_x\psi$，给 $+U''\partial_x\psi$。所以 $(\partial_t+U\partial_x)(-\Delta\psi)+U''\partial_x\psi=0$。代入正波数模态，有 $-\Delta\psi=-(\phi''-k^2\phi)e^{ik(x-ct)}$；消去共同的 $ik e^{ik(x-ct)}$ 后重新整理得 (24.1)。壁面法向分量为 $-ik\phi e^{ik(x-ct)}$。$k>0$ 时令它为零等价于 $\phi=0$；$k=0$ 时该分量恒为零，壁面不可穿透本身不限制这个模态的流函数边值。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** $U''=6\eta y$ 在通道内取正、负两种值，所以通过 Rayleigh 的符号必要条件。但 $U(0)=0$，取 $U_*=0$ 后
+$$
+ (U-U_*)U''=6\eta y^2(1+\eta y^2)\ge0
+$$
+在全通道成立，与 Fjørtoft 条件要求的某处严格为负相矛盾。因此没有所定义的增长模态；不是仅看到拐点就报告失稳。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** $\widetilde U-(c+V_0)=U-c$，且 $\widetilde U''=U''$，故整个微分方程及边界条件不变。两端速度极值各加 $V_0$，半圆圆心的实坐标加 $V_0$，半径不变；$c_r$ 同样加 $V_0$。因 $V_0$ 实，虚部和增长率 $k c_i$ 都不变。这是把所有剖面速度一起平移，不是改变速度差或剪切率。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 取期望，
+$$
+ \mathbb E[(U-m)(M-U)]
+  =(M-\bar U)(\bar U-m)-\operatorname{Var}U .
+$$
+左端非负，只有当乘积几乎处处为零时取等号。如果 $m<M$，这要求 $U$ 的分布集中于两端值（可以只集中一个，也可以是两点混合）；若 $m=M$，方差当然为零。在本章模态由 $w$ 归一化的分布下，非恒定连续剖面经过中间值的一段开区间，且 $w$ 在那里严格为正，因此乘积的期望严格为正。半圆弧界不会在该类光滑增长模态中取到。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 对给定的范围 $[-2,4]$，$c_r=3$ 给 $c_i^2\le(4-3)(3+2)=5$，即上界 $\sqrt5$。若不指定实部，只用半圆最高点，则上界是 $(4-(-2))/2=3$。任何可能的增长模态都要遵守这些界，但坐标落在界内不保证有非零 $\phi$ 满足 (24.1)，所以不能用来判定存在。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $g=e^{-k|y-y_0|}$ 的一阶导数在 $y_0$ 左为 $k$、右为 $-k$，故
+$$
+ g''-k^2g=-2k\delta_{y_0}.
+$$
+选择 $A_\pm=-[\phi']_{\pm1}/(2k)$（分别对应各自界面），相减就抹去两个跳跃，且差仍连续，因而是全轴上的齐次解 $C_1e^{ky}+C_2e^{-ky}$。右侧衰减迫使 $C_1=0$，左侧衰减迫使 $C_2=0$。这给出唯一表示，没把其他独立的全轴解漏掉。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** $k=1/2$ 时 $D=0,p=e^{-1}$。上半平面根满足 $2kc=ip$，因 $2k=1$ 得 $c=i e^{-1}$，$\sigma=(1/2)e^{-1}$。矩阵第一行 $ip A_- -p A_+=0$，所以 $A_+=i A_-$，两个尾系数模相同，不过相差四分之一周期。它们不是相同相位的两份拷贝。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 写 $\widetilde y=y/a$、$k=a\kappa$、$\widetilde c=(c-U_0)/V$。在物理 Rayleigh 方程里，每个二阶导数带 $a^{-2}$，速度差和速度二阶导数都含 $V$；约去公共因子 $V/a^2$ 后得到原模型及无量纲波数 $k$。所以 $\kappa_* =k_*/a$，物理时间增长率
+$$
+ \kappa\,\operatorname{Im}c
+   =\kappa V\,\operatorname{Im}\widetilde c
+   =\frac Va\,\sigma(a\kappa).
+$$
+$U_0$ 只平移实相速度，对增长率无影响。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 近零处 $Q(k)=e^{-4k}-(2k-1)^2=4k^2+O(k^3)$，故 $\sigma(k)/k\to1$。在截止处 $Q(k_*)=0$，且
+$$
+ Q'(k_*)=-4[e^{-4k_*}+2k_*-1],
+$$
+因此 $Q(k)/(k_*-k)\to4[e^{-4k_*}+2k_*-1]$，所求第二个极限是 $\sqrt{e^{-4k_*}+2k_*-1}$。两个极限的平方根都是 (25.2) 的正实根，是从 $0<k<k_*$ 定义的；越过截止，行列式不再给上半平面相速度，不能把虚数结果报告成实增长率。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 逐片求导得 $(U-c)^2F'=(U-c)\phi'-U'\phi$。它的跳跃为 $(U(y_0)-c)[\phi']_{y_0}-[U']_{y_0}\phi(y_0)=0$；再用 $F$ 连续，分片积分的界面边界项相消。也可从 $\operatorname{Im}c=\sqrt{Q(k)}/(2k)$ 直接复核：
+$$
+ e^{-4k}<1-4k+8k^2=(2k-1)^2+4k^2\qquad(k>0),
+$$
+因为 $e^{-x}$ 在零处二阶 Taylor 展开的三阶 Lagrange 余项为负。故 $0<Q(k)<4k^2$，虚部严格小于一，与速度区间的半圆相符。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1　解。** $U\equiv U_0$ 时 $\bar U=U_0$、$f=0$，所以 $C=0$ 且截面问题的唯一零均值解为 $\chi=0$。式 (26.4) 给 $D_{\rm eff}=D_\parallel$。又 (26.1) 直接化为 $X_t=U_0t+\sqrt{2D_\parallel}\,W_t$，因此对所有时刻方差即为 $2D_\parallel t$，不必等到长时。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2　解。** $\bar U=U_0$、$f(y)=\gamma y$，积分 $-D_\perp\chi''=\gamma y$ 并给两端零导数，得
+$$
+ \chi'(y)=\frac{\gamma}{2D_\perp}(a^2-y^2).
+$$
+从而 $D_\perp\langle(\chi')^2\rangle=\gamma^2 a^4(1-2/3+1/5)/(4D_\perp)=2\gamma^2 a^4/(15D_\perp)$。增量只含 $\gamma^2$，所以反转剪切方向不改变弥散系数。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3　解。** 两个 $e_n$ 都零均值且在均匀测度下平方平均为一，因此 $\langle f^2\rangle=A^2$ 一样。其相关函数分别是 $A^2e^{-D_\perp\lambda_1 t}$ 与 $A^2e^{-9D_\perp\lambda_1 t}$，故增强分别为 $A^2/(D_\perp\lambda_1)$ 与 $A^2/(9D_\perp\lambda_1)$。第三个模态的混合时间只有第一个的 $1/9$，同样大小的初始速度方差保留得更短。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4　解。** 由给出的 $\chi'$，有
+$$
+ D_\perp\langle(\chi')^2\rangle
+ =\frac{U_m^2 a^2}{9D_\perp}\left(\frac13-\frac25+\frac17\right)
+ =\frac{8U_m^2 a^2}{945D_\perp}.
+$$
+又 $U_m=(3/2)\bar U$、$a=(2a)/2$，将中心速度和半宽换成平均速度和全宽，得到 $\bar U^2(2a)^2/(210D_\perp)$。若两方向分子扩散都等于 $D$，总系数仍应在这个增量上加纵向的 $D$，不是只保留由剪切产生的一项。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5　解。** 因 $\lambda_n\ge\lambda_1>0$ 且 $f_n^2\ge0$，
+$$
+ D_{\rm eff}-D_\parallel
+ =\frac1{D_\perp}\sum_{n\ge1}\frac{f_n^2}{\lambda_n}
+ \le\frac1{D_\perp\lambda_1}\sum_{n\ge1}f_n^2
+ =\frac{\langle f^2\rangle}{D_\perp\lambda_1}.
+$$
+区间的非零谱严格递增；非零 $f$ 要达等号，必须所有 $n>1$ 的系数为零。因此 $f$ 恰为第一余弦模态的某个非零实倍数。$f=0$ 时也平凡地取等号。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1　解。** 当 $\eta>0$，
+$$
+ \int_0^t(t-s)e^{-\eta s}ds
+  =\frac{t}{\eta}-\frac{1-e^{-\eta t}}{\eta^2}.
+$$
+例如先对 $t$ 求导，右边与左边导数同为 $(1-e^{-\eta t})/\eta$，且零点值一致。代入各余弦项后，所有线性项加上直接分子扩散正好是 $2D_{\rm eff}t$，余下即 (27.4) 的负项。每个 $1-e^{-\eta_n t}$ 在 $[0,1]$ 内，且 $\eta_n\ge\eta_1$，故
+$0\le2D_{\rm eff}t-\operatorname{Var}X_t\le2\sum f_n^2/\eta_1^2=2\langle f^2\rangle/\eta_1^2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2　解。** 由上一章 $\chi'=\gamma(a^2-y^2)/(2D_\perp)$。零均值的原函数为
+$$
+ \chi(y)=\frac{\gamma}{2D_\perp}\big(a^2y-y^3/3\big),
+$$
+因为它是奇函数。导数在区间内有固定符号（或恒零），所以 $\|\chi\|_\infty=|\gamma|a^3/(3D_\perp)$，端点差的绝对值始终不超过 $2|\gamma|a^3/(3D_\perp)$。这项用 $\sqrt t$ 归一时随时间消失。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3　解。** 对任意固定 $D_\perp>0$，剪切贡献由 (27.4) 只线性增长，先除以 $t^2$ 再让 $t\to\infty$ 得零；继续让 $D_\perp\downarrow0$ 仍为零。反过来，固定 $t>0$，由 $\sum f_n^2<\infty$ 及 (26.3) 的支配收敛，$C(s)\to\langle f^2\rangle$，并可在 (26.2) 的积分内取极限。剪切贡献于是趋向 $2\langle f^2\rangle\int_0^t(t-s)ds=\langle f^2\rangle t^2$。先除以 $t^2$ 后再让 $t\to\infty$，极限仍为 $\langle f^2\rangle>0$，两次序不同。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4　解。** 令 $x=\eta_n t$，由 (27.4) 剪切贡献恰等于
+$$
+ \frac{2A^2}{\eta_n^2}(x-1+e^{-x}).
+$$
+当 $x\ll1$，括号为 $x^2/2+O(x^3)$，主项为 $A^2t^2$。当 $x\gg1$，括号为 $x-1+O(e^{-x})$，主项为 $2A^2 t/\eta_n$，还有固定负偏移 $-2A^2/\eta_n^2$。过渡由横向混合时间 $1/\eta_n$ 控制。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5　解。** 两个鞅项的期望为零，因为积分被积函数有界，故 (27.1) 给
+$\mathbb E X_t-\bar U t=\mathbb E\chi(Y_0)-\mathbb E\chi(Y_t)$。绝对值至多为 $2\|\chi\|_\infty$。这个有界偏移除以 $t$ 会趋零，所以长期速度仍为 $\bar U$；但非均匀投放下，两条 $\chi$ 的期望在有限时间一般不相等，实际有限时间均值不必恰好为 $\bar U t$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 写 $s_h=\sqrt{gh}$，由质量方程得 $(\partial_t+u\partial_x)s_h=-s_hu_x/2$，动量方程给 $(\partial_t+u\partial_x)u=-2s_h(s_h)_x$。用二式加减得 $(\partial_t+(u\pm s_h)\partial_x)(u\pm2s_h)=0$。令 $u-2s_h=-2c_0$，右行速度就是 $3s_h-2c_0$；在 $h=h_0+\eta$ 处展开给 $c_0+3c_0\eta/(2h_0)+O(\eta^2)$。若只展开 $s_h$，一阶系数为 $c_0/(2h_0)$，缺少由背景流速 $u=2(s_h-c_0)$ 带来的另两份。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** $\beta/(c_0h_0^2)=(1-3B)/6$，三个值依次为 $1/6,\ 1/12,\ -1/12$。在前两种情形，局域行波要求 $s>0$，且振幅 $3s/\alpha>0$，是比 $c_0$ 快的隆起；第三种要求 $s<0$，为比 $c_0$ 慢的凹陷。这里速度比较特指相对于水渠的同一个长波速度参考。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 令 $x=kh_0$。在 $B=1/3$ 时，
+$$
+ (\omega/(c_0k))^2=(1+x^2/3)\frac{\tanh x}{x}
+  =1+(2/15-1/9)x^4+O(x^6)=1+x^4/45+O(x^6).
+$$
+开平方有 $\omega/(c_0k)=1+x^4/90+O(x^6)$，第一修正为 $\omega$ 中的 $+c_0h_0^4k^5/90$。式 (28.3) 的线性项只有一阶和三阶空间导数，不能生成这个五次波数项；其三阶系数此时确为零。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 非零衰减剖面必须在有限位置取 $|Q|$ 的正最大值，那里 $Q'\!=0$。由一阶积分得 $Q=3s/\alpha$，若 $s=0$ 与最大值非零矛盾。若 $s/\beta<0$，非零剖面在有限处不能穿过 $Q=0$（否则也有 $Q'=0$，唯一性推出恒零）。因此远端小而非零的 $Q$ 必须满足 $(Q'/Q)^2=s/\beta-(\alpha/(3\beta))Q$，右端在远端趋于负数，矛盾。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 给定的参数产生 $Q(\xi)=\frac12\operatorname{sech}^2(\xi/4)$。取半高需 $\cosh(|\xi|/4)=\sqrt2$，所以全宽为 $8\operatorname{arcosh}(\sqrt2)$。若 $s=1$，中心振幅为 $1$，是原来的两倍，新的全宽为 $4\sqrt2\operatorname{arcosh}(\sqrt2)$，即原来的 $1/\sqrt2$。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 用 $y=\sqrt c\,x/2$，
+$$
+ M(Q_c)=\tfrac12\frac{c^2}4\frac{2}{\sqrt c}
+                  \int_{\mathbb R}\operatorname{sech}^4 y\,dy
+             =c^{3/2}/3.
+$$
+驻值条件里的导数是对剖面的变分导数。将它与 $\partial_c Q_c$ 配对，得到标量关系 $\frac d{dc}E(Q_c)=-c\,\frac d{dc}M(Q_c)=-c^{3/2}/2$。当 $c\downarrow0$，$Q_c\to0$ 于 $H^1$，所以 $E(Q_c)\to0$；积分给 $E(Q_c)=-c^{5/2}/5$。速度不同的波是不同的解，守恒只说沿每条解 $E$ 不随演化时间变化。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 设 $e(y)=\operatorname{sech}^3 y$，由 $e'=-3e\tanh y$ 得 $e''=9e-12e\operatorname{sech}^2 y$，故 $[-\partial_y^2+4-12\operatorname{sech}^2 y]e=-5e$。乘回 $c/4$，本征值为 $-5c/4$。$e(y)$ 处处正、没有节点；$Q_c'$ 恰经过一个零点，对应 Sturm 排序的第二个特征值 $0$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 按负本征向量和正谱子空间分解，$B_c(v,w)=-\ell a d+B_c(v_+,w_+)$。为零时，平方并在正谱形式内用 Cauchy–Schwarz：
+$$
+ (\ell a d)^2\le B_c(v_+,v_+)B_c(w_+,w_+).
+$$
+除以 $\ell a^2>0$ 即得 $\ell d^2\le r B_c(v_+,v_+)$。普通内积条件 $\langle v,w\rangle=0$ 对应的是 $ad+\langle v_+,w_+\rangle=0$，并不等于带谱权重的式子。几何上的约束来自 $\langle v,Q_c\rangle=0$，$Q_c=L_cw$，所以正确的相消恰是在二阶变分形式中发生。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 展开质量等式得 $\langle Q_c,v\rangle=-\|v\|_2^2/2$，故
+$$
+ \tilde v=v+\frac{\|v\|_2^2}{2\|Q_c\|_2^2}Q_c .
+$$
+二者相差的 $H^1$ 范数为 $O(\|v\|_{H^1}^2)$；由于 $\langle Q_c,Q_c'\rangle=0$，投影也保留对平移模的正交。二次型差是 $B_c(v+\tilde v,v-\tilde v)$，由其在 $H^1$ 上的有界性估为 $O(\|v\|_{H^1}^3)$。故投影只在三阶余量中改变能量，不能破坏领先的二阶下界。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 匹配条件为 $c_*^{3/2}/3=c^{3/2}/3+\delta$，所以
+$$
+ c_*=(c^{3/2}+3\delta)^{2/3}
+     =c+\frac{2\delta}{\sqrt c}+O(\delta^2).
+$$
+整体平移保持平方积分不变，给 $\delta=0$，故 $c_*=c$ 严格成立。平移改变的是位置，不是用质量确定的速度参数。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+用 $\tau=e^h$，$\tau_x/\tau=h_x$，$\tau_{xx}/\tau=h_{xx}+h_x^2$，$\tau_{xxx}/\tau=h_{xxx}+3h_xh_{xx}+h_x^3$，以及
+$$
+ \tau_{xxxx}/\tau=h_{xxxx}+4h_xh_{xxx}+3h_{xx}^2
+                       +6h_x^2h_{xx}+h_x^4 .
+$$
+代入 (30.1)：$h_xh_{xxx}$ 的系数是 $4-4=0$，$h_x^2h_{xx}$ 的系数是 $6-12+6=0$，$h_x^4$ 的系数是 $1-4+3=0$，而 $h_{xx}^2$ 的系数为 $3+3=6$。又 $\partial_x(6h_{xx}^2)=12h_{xx}h_{xxx}$，乘二后等于 $6uu_x$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+各指数项与常数项的配对各自满足色散式；剩下的有序配对 $(\theta_1,\theta_2)$ 及反向，所以双线性左侧等于
+$$
+             -6 k_1k_2(k_1-k_2)^2 e^{\theta_1+\theta_2},
+$$
+处处严格为负。将它除以 $2\tau^2$ 得 $h_{xt}+h_{xxxx}+6h_{xx}^2$；对固定 $t$，该值在 $x\to-\infty$ 时趋零，且在有限 $x$ 处为负，故不是 $x$ 的常数。其 $x$ 导数便不可能恒为零；这由原方程的残差等于其 $2\partial_x$ 直接排除了 KdV 解。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+速度分别为 $16,4$，振幅分别为 $8,2$。$\gamma=(2/6)^2=1/9$，故快波前移 $(\log9)/4$，慢波后移 $(\log9)/2$。后一支波的位移绝对值是前者的两倍，虽然它的振幅更小。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+固定 $(x,t)$ 时，$\gamma\to0$；在紧的时空区域，包含 $\gamma$ 的项及任意固定阶导数也一致趋零。因此
+$$
+ \tau \longrightarrow 1+(e^{-k\xi_1}+e^{-k\xi_2})e^{k(x-k^2t)}
+                      =1+e^{k(x-k^2t-\xi_{\rm eff})},
+ \qquad
+ \xi_{\rm eff}=-k^{-1}\log(e^{-k\xi_1}+e^{-k\xi_2}) .
+$$
+对数的分母始终至少为一，故 $u$ 一致趋向中心为 $k^2t+\xi_{\rm eff}$ 的单波。两组位移先令 $|t|\to\infty$、给定不同速度才定义；当速度差趋零时，分开两支波所需的时间不能按原来的有界范围统一控制。自然不能把这两种极限交换。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+速度 $k^2$ 的波积分为 $(k^2/2)(2/k)\int_{\mathbb R}\operatorname{sech}^2 z\,dz=2k$。因此 $2k_1\Delta_1+2k_2\Delta_2=0$，虽然两处位移各自不为零。另一方面，KdV 可写 $u_t=-\partial_x(3u^2+u_{xx})$；在能微分积分且边界项消失的衰减条件下，
+$$
+      \frac{d}{dt}\int_{\mathbb R}xu\,dx
+                      =\int_{\mathbb R}(3u^2+u_{xx})\,dx
+                      =3\int_{\mathbb R}u^2\,dx .
+$$
+这个一阶矩一般不是守恒量；上面的相移抵消说的是两支渐近轨迹截距的加权改变量。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+非零的几项对易子为
+$$
+\begin{aligned}
+ [-4D^3,-u]&=12u_xD^2+12u_{xx}D+4u_{xxx},\\
+ [-6uD,-D^2]&=-12u_xD^2-6u_{xx}D,\\
+ [-3u_x,-D^2]&=-6u_{xx}D-3u_{xxx},\\
+ [-6uD,-u]&=6uu_x .
+\end{aligned}
+$$
+其余为常系数项之间或乘法项之间的对易子，各为零。二阶与一阶系数分别合成 $12-12=0$ 和 $12-6-6=0$；零阶合成 $u_{xxx}+6uu_x$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$\psi(x)=\sqrt{\kappa/2}\,\operatorname{sech}(\kappa(x-a))$。因为 $\int\operatorname{sech}^2(\kappa(x-a))\,dx=2/\kappa$（积分跨整条实线），故其平方积分为一。$A^*\psi=0$，由 $AA^*=\widetilde L+\kappa^2$ 得 $\widetilde L\psi=-\kappa^2\psi$。若另有负本征值 $\lambda\ne-\kappa^2$，则 $A^*\psi_\lambda$ 非零，并且是自由算子在 $\lambda$ 的平方可积态；但自由算子 $\int |v_x|^2\,dx$ 的二次型非负，矛盾。同能量的其他解也不能给出另一个独立束缚态，因为 $\ker A^*$ 只由 $1/f$ 生成。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+把 $A=D-\kappa\tanh(\kappa(x-a))$ 作用于 $e^{ikx}$，所求解是
+$$
+             e^{ikx}\,\frac{ik-\kappa\tanh(\kappa(x-a))}{ik+\kappa}.
+$$
+向左端 $\tanh\to-1$，前向分量系数为一，后向分量为零；向右端 $\tanh\to1$，系数为 $(ik-\kappa)/(ik+\kappa)$。从 $k\to\infty$ 连续取趋零的相位，正实 $k$ 上它为 $2\arctan(\kappa/k)=2\kappa/k+O(k^{-3})$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$g/\cosh\alpha=a-b\tanh\alpha\tanh\beta\ge a-b>0$，所以无零点；在两端 $\tanh\alpha\tanh\beta\to1$，$g$ 像 $(a-b)\cosh\alpha$ 指数增长。积 $f_bg$ 里 $e^{\alpha+\beta}$ 和 $e^{\alpha-\beta}$ 的系数分别是 $(a-b)/4$ 和 $(a+b)/4$。提出 $(a-b)e^{-\alpha-\beta}/4$ 后，单指数项均乘 $r^{-1}$。把 $2\alpha-\log r$ 写成 $2a(x-4a^2t-\xi_1)$，给出 $\xi_1=z_a+(\log r)/(2a)$；同理 $\xi_2=z_b+(\log r)/(2b)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+辅助算子是 $-D^2-2\kappa^2\operatorname{sech}^2(\kappa x)$，唯一负本征值 $-\kappa^2$。行波能量 Hessian 则为
+$$
+        L_c=-D^2+4\kappa^2-12\kappa^2\operatorname{sech}^2(\kappa x).
+$$
+令 $w=\operatorname{sech}^3(\kappa x)$；$w'/w=-3\kappa\tanh(\kappa x)$，故 $w''/w=9\kappa^2-12\kappa^2\operatorname{sech}^2(\kappa x)$，直接得 $L_cw=-5\kappa^2 w$。$w>0$，由一维节点定理是最低态；第二十九章证明 Hessian 仅有一道负方向。这里两种不同的负特征值不矛盾：前者是辅助散射势的运动标签，后者来自围绕行波对能量求二阶变分。
+
+</div>
+
+## 第三十二章
+
+[返回第三十二章](32_miura_transform_signs_and_kink_to_soliton.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+两式之和是 $2q^2$，求导得 $4q q_x$；两式之差是 $2q_x$，因此 $(V_++V_-)_x=2q(V_+-V_-)$. 在差不为零的区间，$q=(V_++V_-)_x/[2(V_+-V_-)]$。当差为零，分子也为零，这条商式不提供 $q$。例如两份势都等于常数 $c>0$ 时，$q=\sqrt c$ 或 $q=-\sqrt c$，两者的导数都为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+取反 $q$ 交换 $V_+$ 与 $V_-$，所以此时 $L_+$ 承载原来的势阱和零模。令 $\zeta=x+2\kappa^2t-x_0$，则
+$$
+ f(x)=\sqrt{\kappa/2}\,\operatorname{sech}(\kappa\zeta).
+$$
+用 $\int_{\mathbb R}\operatorname{sech}^2(\kappa\zeta)\,dx=2/\kappa$ 即知范数为一。原方程里的因子零能级在消掉常背景 $\kappa^2$ 后降至 $-\kappa^2$，坐标平移不会改变能级。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+周期情形积分直接给 $-cL=\int_0^L q^2\,dx+q(L)-q(0)=\int_0^L q^2\,dx\ge0$，矛盾。实线上若存在全局光滑的 $q$，(32.3) 使 $-\partial_x^2-c$ 在紧支撑试验函数上的二次型非负。任取非零 $\chi\in C_c^\infty(\mathbb R)$，令 $f_R(x)=\chi(x/R)$，则
+$$
+ \int_{\mathbb R} (|f_R'|^2-c|f_R|^2)\,dx
+ =R^{-1}\|\chi'\|_2^2-cR\|\chi\|_2^2<0
+$$
+在足够大的 $R$ 成立。故不存在所要求的全局光滑逆；这并不否定局部初值存在。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$\mathcal K(V)=0$ 蕴含 $V_t=(3V^2-V_{xx})_x$，故 $\int V$ 不变。又
+$$
+ \frac{d}{dt}\int V^2
+ =12\int V^2 V_x-2\int V V_{xxx}=0;
+$$
+前一项是全导数，后一项积分分部后为 $\int V_x V_{xx}$ 的倍数，同样是全导数。用 $V_\pm$，周期积分使 $\int q_x=0$、$\int q^2 q_x=0$。于是这两条守恒量变成 $\int q^2$ 和 $\int(q_x^2+q^4)$。推导不要求两份 Miura 像是同一份势。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+令 $R(x,t)=\mathcal M(q)(x,t)$。由 (32.2)，$R_x+2qR=0$，所以
+$$
+ R(x,t)=R(0,t)\exp\!\left(-2\int_0^x q(y,t)\,dy\right).
+$$
+若该时刻的平均 $m(t)=L^{-1}\int_0^L q$ 不为零，一周乘子 $e^{-2Lm(t)}$ 不等于 $1$，周期的 $R$ 只能为零。又 $\int_0^L R=Lm'(t)$，因为 $-6q^2q_x+q_{xxx}$ 是空间全导数。于是所有时刻都有 $m m'=0$：平均非零时 $R=0$，平均为零时该乘积自动为零。因此 $m^2$ 在连通时间区间上恒定，连同 $m$ 的连续性推出 $m$ 也恒定。平均恒为零的情形中，$\int_0^L R=0$，而 $R$ 等于一个严格正函数乘 $R(0,t)$，只有系数为零才能使积分为零。故此时也有 $\mathcal M(q)=0$。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章](33_periodic_miura_inverse_via_positive_floquet_solutions.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+取
+$$
+ q_0=\phi'/\phi=-a k\sin(kx),\qquad
+ V=E_*+\phi''/\phi
+   =E_*-a k^2\cos(kx)+a^2 k^2\sin^2(kx).
+$$
+它保证 $H\phi=E_*\phi$；且 $H-E_*=(\partial_x+q_0)(-\partial_x+q_0)$ 非负，所以其能量没有低于 $E_*$ 的本征值，故确实是基态。在等号处，任何周期 Miura 逆都必须让 $-\phi'+q\phi=0$，因此 $q=q_0$。如果 $a=0$，这也回到常势阈值的零解。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$c=V_*-\lambda>0$，$w''=cw$，第二变量 $z=w'$。记 $\eta=\sqrt c$，则
+$$
+ T_c=\begin{pmatrix}
+ \cosh(\eta L)& \sinh(\eta L)/\eta\\
+ \eta\sinh(\eta L)&\cosh(\eta L)
+ \end{pmatrix}.
+$$
+本征值 $e^{\pm\eta L}$ 对应 $w=e^{\pm\eta x}$。它们严格为正，所以对数导数恰为两个常数 $\pm\eta$，同平均公式 $\pm L^{-1}\log\rho_+$ 一致。该矩阵在 $c\to0$ 时趋于 $\begin{pmatrix}1&L\\0&1\end{pmatrix}$，不可把两个不同本征向量延续成两条独立的阈值逆像。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$T_c$ 的右上元严格正，第一分量为零的非零向量不可能是本征向量。将首分量选正后，按定理证明，$w(0)$、$w(L)=\rho_-w(0)$ 都正，而 $(pw')'=cpw$ 不允许中间有两个零点，故 $w>0$。此时 $z'=cpw>0$，且 $z(L)=\rho_-z(0)$，所以 $(\rho_--1)z(0)>0$，即 $z(0)<0$。因 $z(L)=\rho_-z(0)<0$ 且 $z$ 递增，整周期都有 $z<0$，从而 $w'=z/p<0$。移过任意整数个周期，$w,z$ 只是乘同一个正因子 $\rho_-^j$，此结论延伸到全线。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+当 $c=0$ 时，$T_0=\begin{pmatrix}1&I_-\\0&1\end{pmatrix}$。当 $m$ 很小，(33.5) 给 $c=O(m^2)$，故 $T_c=T_0+O(m^2)$。用 $\rho=e^{mL}$ 与 $w(0)=1$，本征向量第一行给
+$$
+ z(0)=\frac{e^{mL}-(T_c)_{11}}{(T_c)_{12}}
+     =\frac{m L}{I_-}+O(m^2).
+$$
+初值接近 $(1,0)$，由积分方程在 $[0,L]$ 上一致有 $w=1+O(m)$、$z=z(0)+O(c)$。对 $\psi=\phi_0 w$ 取对数导数，得 $q-q_0=z/(pw)=m L/(I_-p)+O(m^2)$。首项平均的积分是 $m I_-/I_-=m$，与定理吻合。由于首项权重与 $p$ 成反比，差别在基态幅度小的局部更明显。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+左式取等要求 $\delta=q-q_0$ 为常数乘 $p^{-1}$，且 $m\ne0$ 使这个常数非零。这时 $(p\delta)'=0$，Riccati 差式变成 $\delta^2=c$；$p>0$ 且 $p\delta$ 是非零常数，只能有 $p$ 常数，进一步 $\phi_0$ 常数、$V=E_0$。
+
+右式取等要求 $f$ 是最低本征态，故 $f$ 与 $\phi_0$ 成正比。将它送回 $-f''-2mf'+Vf=E_0 f$，用基态方程相减，得 $2m f'=0$；因此同样是常数基态、常势。反过来在常势上 $I_+I_-=L^2$，且由习题 33.2 的常势解有 $c=m^2$，两边均取等。
+
+</div>
+
+## 第三十四章
+
+[返回第三十四章](34_periodic_kdv_floquet_monodromy_and_isospectral_flow.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+记 $a=V-E,\ b=2V+4E,\ c=ba-V_{xx}$。直接相乘得
+$$
+ [X,B]=
+ \begin{pmatrix}c-ba&2V_x\\-2aV_x&ab-c\end{pmatrix}
+ =\begin{pmatrix}-V_{xx}&2V_x\\-2(V-E)V_x&V_{xx}\end{pmatrix}.
+$$
+在 $-B_x$ 中，对角两项和右上项恰好抵消上述位置的系数。剩下左下项 $V_t-c_x-2(V-E)V_x$。因 $c_x=(4V+2E)V_x-V_{xxx}$，其中的 $E$ 项与后项抵消，得到 $V_t-6VV_x+V_{xxx}$。所以零曲率条件恰等价于第 34.1 节的演化方程。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+解 $T_t=B(0,t,E)T$，初始取 $I$。由 $\operatorname{tr}B=0$ 和行列式微分，$\det T$ 恒为一。从 (34.7) 直接微分 $T^{-1}MT$，导数为零。故每个时刻 $M-I$ 都与初始 $M-I$ 相似，乘子 $1$ 的本征空间维数保持为一。严格周期振幅的初始数据须在这个核里，所以仍只有一条振幅线。初始若 $M=I$，则共轭后仍为 $I$，任意初始数据都会给严格周期振幅，维数是二。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+Cayley–Hamilton 关系为 $M^2-2\Delta M+I=0$，取半迹得 $\Delta_{2\ell}=2\Delta^2-1$。对实 $\Delta$，$|2\Delta^2-1|\le1$ 当且仅当 $|\Delta|\le1$，整线谱不变。若 $\Delta=0$，$M^2=-I$；每个初始数据走两圈都会换号。这是双倍周期下标记为反周期的双解点，不是在原来允许的能量区间里凭空出现的新谱隙。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$X$ 此时是常矩阵，$M=e^{\ell X}$，而 $X^2=(V_*-E)I$。逐项求指数的半迹得
+$$
+ \Delta(E)=
+ \begin{cases}
+ \cos(\ell\sqrt{E-V_*}),&E>V_*,\\
+ 1,&E=V_*,\\
+ \cosh(\ell\sqrt{V_*-E}),&E<V_*.
+ \end{cases}
+$$
+故谱为 $[V_*,\infty)$。在 $E<V_*$ 时，两条严格正解可取 $e^{\pm x\sqrt{V_*-E}}$，乘子是 $e^{\pm \ell\sqrt{V_*-E}}$；它们的对数导数正是第 33 章的两个常数逆像。指数衰减只能选一个方向，这两条都不是整线的有界 Bloch 振幅。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+从 $a$ 送到 $a+\ell$ 的矩阵是 $F(a+\ell)F(a)^{-1}=F(a)M F(a)^{-1}$。对新势 $V(x+a)$，归一化基解是 $\widetilde F(x)=F(x+a)F(a)^{-1}$，因此它的传递矩阵正是上式，共轭关系保留乘子。若 $M v=\rho v$，平移后的本征向量可取 $F(a)v$，通常并不等于 $v$。因此乘子相同只说经过一圈的缩放相同，不说在给定的坐标原点有同样的振幅与导数。
+
+</div>
+
+## 第三十五章
+
+[返回第三十五章](35_cnoidal_kdv_lame_one_gap_and_commuting_operator.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$V_m'=4m\,s c d$，平方后用 $s^2=V_m/(2m),\ c^2=1-s^2,\ d^2=1-ms^2$，得 $\tfrac12(V_m')^2=V_m(2m-V_m)(2-V_m)$。微分并在非转向点约去 $V_m'$，得第二式；其余点由连续性成立。再微分得 $V_m'''=[6V_m-4(1+m)]V_m'$，故 $v=4(1+m)$。物理水面 $u=-V_m$ 在 $x=0$ 的波峰随 $x+vt=0$ 移动，即 $x=-vt$ 模 $\ell$，向负方向平移。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+依次微分 $s'=cd,\ c'=-sd,\ d'=-msc$，并消去 $c^2=1-s^2,\ d^2=1-ms^2$，得
+$$
+ s''=-(1+m)s+2ms^3,\qquad
+ c''=(2ms^2-1)c,\qquad
+ d''=(2ms^2-m)d .
+$$
+代入 $-\partial_x^2+2ms^2$ 恰得 $1+m,1,m$ 三个本征值。平移 $\ell=2K$ 相当于 $\phi$ 增加 $\pi$。$s,c$ 因此换号，$d$ 保号；对应恒等式对任意 $x$ 成立，微分后导数也满足同一符号关系。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+此时 $v=6,\ V_m''(0)=2$，所以
+$$
+ N(0,E)=\begin{pmatrix}0&4E-6\\-E(4E-6)-2&0\end{pmatrix},\qquad
+ \det N=16(E-\tfrac12)(E-1)(E-\tfrac32).
+$$
+四个能量的行列式依次是 $-12,3/4,-3/4,12$。迹为零，行列式负时特征值为一正一负的实数，行列式正时为共轭纯虚数。在 $E=0$ 能量低于第一带；在 $3/4$ 位于下带内部；在 $5/4$ 位于唯一的有限隙；在 $2$ 位于上带。负行列式对应的能量确实不在谱内，还使用了引理 35.1 排除 $M=\pm I$，不能只用本表省略这一步。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+设 $\kappa=n\pi/\ell$。基本解是 $y_1=\cos(\kappa x)$ 和 $y_2=\sin(\kappa x)/\kappa$，从它们与导数在 $\ell$ 的值读出 $M=(-1)^n I$。交叉积积分为零，故 $G=\operatorname{diag}(\ell/2,\ell/(2\kappa^2))$、$\det G=\ell^2/(4\kappa^2)$。直接对 $\cos(\ell\sqrt{E_n+\delta})$ 展开，以 $\ell\sqrt{E_n+\delta}=n\pi+\ell\delta/(2\kappa)+O(\delta^2)$ 得
+$$
+ \Delta(E_n+\delta)=(-1)^n\left[1-\frac{\ell^2}{8\kappa^2}\delta^2+O(\delta^3)\right],
+$$
+与引理一致。对 $E=0$，基本解为 $1,x$，一周期矩阵 $\begin{pmatrix}1&\ell\\0&1\end{pmatrix}$ 不等于 $I$，只有常数解周期；判别式的开头是 $1-\ell^2 E/2+O(E^2)$，谱只在一边。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+令 $\widetilde u(x,t)=u(x-6\beta t,t)+\beta$。$\widetilde u_t=u_t-6\beta u_x$，而 $6\widetilde u\widetilde u_x=6uu_x+6\beta u_x$，相加恰好抵消新增项，三阶导也只挪动自变量。取 $\beta=2m$ 后，
+$$
+ \widetilde u(x,t)=2m\,\operatorname{cn}^2\big(x-4(2m-1)t\,|\,m\big).
+$$
+这既平移原势，又给辅助势 $\widetilde V=-\widetilde u$ 加常数 $-2m$。平移不改谱；加常数将三条边各减 $2m$，故新带边是 $-m,1-2m,1-m$。带间距离不因选择零刻度而变。
+
+</div>
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1　解。** 平移后总环量 $G$ 不变，$P'=P+Ga$，而 $M'=M+2a\cdot P+G|a|^2$。故 $GM'-|P'|^2=GM+2Ga\cdot P+G^2|a|^2-|P|^2-2Ga\cdot P-G^2|a|^2=GM-|P|^2$。若 $G=0$，$S=-|P|^2$，即使各位置平移也不变。这时不能再用 $P/G$ 当作中心。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2　解。** $b_1=5,b_2=1,b_3=4,A=1$。由 (36.1) 得 $\dot b_1=3/(2\pi)$、$\dot b_2=1/(5\pi)$、$\dot b_3=8/(5\pi)$。此时 $S=-2b_1-b_2+2b_3$，所以 $\pi\dot S=-3-1/5+16/5=0$。能量导数去掉公共因子 $-1/(4\pi)$ 后是 $-2\dot b_1/5-\dot b_2+2\dot b_3/4=(-3/5-1/5+4/5)/\pi=0$，与守恒一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3　解。** 三条边均为一，$G=1+1-2=0$，且 $P=(0,0)+(1,0)-2(1/2,\sqrt3/2)=(0,-\sqrt3)$。由命题 36.3，三个点速度相同，均为 $-JP/(2\pi)=(-\sqrt3/(2\pi),0)$。这是刚性平移，边长不变；因为权重之和为零，定义中心所需的分母 $G$ 为零，并不存在该形式的环量加权中心。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4　解。** 全部 $\Gamma_i=1$ 时，$S=b_1+b_2+b_3=S_0$，且 $-4\pi H=\log(b_1b_2b_3)$，故乘积 $C>0$ 也常定。给定 $b_1$ 后，$b_2,b_3$ 是 $t^2-(S_0-b_1)t+C/b_1=0$ 的两根
+$[S_0-b_1\pm\sqrt{(S_0-b_1)^2-4C/b_1}]/2$；所以 $(b_2-b_3)^2=(S_0-b_1)^2-4C/b_1$。这只确定两根的无序集合。若要得到 $\dot b_1$ 等速度，还要选择哪一根是 $b_2$、哪一根是 $b_3$，并保留 (36.1) 的有向面积符号；它们改变速度方向而不改变两个不变量。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5　解。** 例如 $b_1\downarrow0$、$b_2,b_3\to b>0$。式 (36.3) 中 $\Gamma_2\Gamma_3\ne0$，故第一对数项绝对值趋于无穷；另两个对数项却各趋有限值，不可能让给定有限 $H$ 保持不变。换其余指标也一样。这并没有排除三条边同时缩短的情况：此时三项都可能发散，若环量系数混合正负，就可能抵消；下一章的判据正是为一类可核查的这种运动准备的。上述论证也未处理第三个点同时逃向无穷远。
+
+</div>
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1　解。** 初始 $b=(1,3,2)$、$A_0=\sqrt2/2$。由 (36.1) 得 $\dot b_1=(\sqrt2/\pi)(1/3-1/2)=-\sqrt2/(6\pi)$；$\dot b_2=(\sqrt2/\pi)(1/2-1)=-\sqrt2/(2\pi)$；$\dot b_3=-(\sqrt2/(2\pi))(1-1/3)=-\sqrt2/(3\pi)$。所以 $\dot b_1/1=\dot b_2/3=\dot b_3/2=\kappa=-\sqrt2/(6\pi)$。因两代数条件满足，比例一直线性，令 $1+\kappa t_c=0$ 得 $t_c=3\sqrt2\pi$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2　解。** 镜像保留每条初始平方边长，$\mathcal V,S_0,\beta$ 也不变；但 $A_0$ 变成 $-\sqrt2/2$，所以新的比例是 $\widetilde s(t)=1+\sqrt2 t/(6\pi)$，新的有向面积 $\widetilde A(t)=-(\sqrt2/2)\widetilde s(t)$。未来边长越来越大，不再有未来收缩终点；向过去到 $t=-3\sqrt2\pi$ 时比例才消失。镜像之后若不同时翻转环量，运动不是同向的镜像复制，恰体现原方程含平面定向。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3　解。** 初始边 $d=(\sqrt2,0)$ 与速度差 $\dot d=(-1/(6\pi),5\sqrt2/(12\pi))$。横向分量给 $\omega_0=(Jd)\cdot\dot d/|d|^2=5/(12\pi)$，平行分量给 $\kappa/2$。于是 $\omega(t)=5/[12\pi s(t)]$、$\theta(t)=-5\log s(t)/(2\sqrt2)$。当 $s=1/2$ 时，$\theta=5\log2/(2\sqrt2)$。在 $s\downarrow0$ 时，$\omega$ 和 $\theta$ 都趋无穷，但前者按倒数，后者仅按对数发散。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4　解。** $S_0=-(u+v)/2+c_3=0$，所以 $c_3=(u+v)/2$。代入面积公式得 $16A_0^2=(-u^2+14uv-v^2)/4$。正边长组成非共线三角形当且仅当这一量严格为正（等价于严格三角不等式），除以 $v^2$ 得 $(u/v)^2-14(u/v)+1<0$，即 $7-4\sqrt3<u/v<7+4\sqrt3$。当 $u=v$，第三条边也等于它们，此为等边相对平衡；区间内其余比值都满足非等边相似运动判据，未来缩放方向由面积方向与 (37.3) 一并决定。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5　解。** 由 $s=|\kappa|(t_c-t)$，$z_i-Z=\sqrt s R_\theta w_i$，故其大小精确为 $\sqrt{|\kappa|(t_c-t)}|w_i|$。又 $\dot z_i=s^{-1/2} R_\theta[(\kappa/2)w_i+\omega_0Jw_i]$，若 $w_i\ne0$，括号的范数为 $\sqrt{\kappa^2/4+\omega_0^2}|w_i|>0$，所以速度按 $(t_c-t)^{-1/2}$ 增长。至少一个 $w_i\ne0$，因为初始三点互异，故至少一个这样的速度增长必然出现。到 $s=0$ 时原点涡方程的间距分母为零，局部存在唯一性定理的光滑定义域已失效，不能由此前相似律取得碰撞后的轨道定义。
+
+</div>

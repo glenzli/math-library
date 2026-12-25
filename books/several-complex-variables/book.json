@@ -149,6 +149,476 @@
       "title": "第二十七章　过渡函数不能直接取对数，怎样拼出全纯的非零截面"
     },
     {
+      "id": "noetherian-rings-of-holomorphic-germs",
+      "file": "28_noetherian_rings_of_holomorphic_germs.md",
+      "title": "第二十八章　无穷多个局部方程何时只需有限个"
+    },
+    {
+      "id": "finite-hypersurface-projections-and-discriminants",
+      "file": "29_finite_hypersurface_projections_and_discriminants.md",
+      "title": "第二十九章　把首一方程投到底域，哪些点上分不清各层"
+    },
+    {
+      "id": "convergent-puiseux-parametrization",
+      "file": "30_convergent_puiseux_parametrization.md",
+      "title": "第三十章　让底变量多绕几圈，得到收敛的局部参数"
+    },
+    {
+      "id": "binomial-curves-normalization-and-conductor",
+      "file": "31_binomial_curves_normalization_and_conductor.md",
+      "title": "第三十一章　尖点的光滑参数为何不等于尖点上的全纯函数"
+    },
+    {
+      "id": "unique-factorization-of-holomorphic-germs",
+      "file": "32_unique_factorization_of_holomorphic_germs.md",
+      "title": "第三十二章　一个全纯芽能否拆成唯一一组因子"
+    },
+    {
+      "id": "meromorphic-germs-and-local-divisors",
+      "file": "33_meromorphic_germs_and_local_divisors.md",
+      "title": "第三十三章　按不可约方程记录零、极点和消失阶"
+    },
+    {
+      "id": "bounded-extension-across-analytic-sets",
+      "file": "34_bounded_extension_across_analytic_sets.md",
+      "title": "第三十四章　删去解析集后，有界的全纯函数还能补回来吗"
+    },
+    {
+      "id": "hartogs-extension-without-common-factors",
+      "file": "35_hartogs_extension_without_common_factors.md",
+      "title": "第三十五章　当被删去的方程没有公共因子"
+    },
+    {
+      "id": "cauchy-margins-of-holomorphic-hulls",
+      "file": "36_cauchy_margins_of_holomorphic_hulls.md",
+      "title": "第三十六章　全纯凸包能带走多少 Cauchy 余量"
+    },
+    {
+      "id": "cartan-thullen-and-generic-nonextension",
+      "file": "37_cartan_thullen_and_generic_nonextension.md",
+      "title": "第三十七章　从全纯凸性找出一个不能越过边界的函数"
+    },
+    {
+      "id": "continuity-principle-for-analytic-discs",
+      "file": "38_continuity_principle_for_analytic_discs.md",
+      "title": "第三十八章　把圆盘不断移动，什么时候盘心不会逃出去"
+    },
+    {
+      "id": "oka-distance-lemma-and-psh-exhaustions",
+      "file": "39_oka_distance_lemma_and_psh_exhaustions.md",
+      "title": "第三十九章　离边界的距离，为什么要先取负对数"
+    },
+    {
+      "id": "regularized-maximum-and-smooth-exhaustions",
+      "file": "40_regularized_maximum_and_smooth_exhaustions.md",
+      "title": "第四十章　怎样把拟凸穷竭抹平，而不丢掉已经修好的里面"
+    },
+    {
+      "id": "levi-boundary-tests-and-strict-psh-collars",
+      "file": "41_levi_boundary_tests_and_strict_psh_collars.md",
+      "title": "第四十一章　边界向复方向弯错了，圆盘就会碰出去"
+    },
+    {
+      "id": "weighted-dbar-identity-with-boundary",
+      "file": "42_weighted_dbar_identity_with_boundary.md",
+      "title": "第四十二章　有了边界，平方估计还剩下哪一项"
+    },
+    {
+      "id": "localized-dbar-and-the-levi-problem",
+      "file": "43_localized_dbar_and_the_levi_problem.md",
+      "title": "第四十三章　把局部指定的值变成全域的全纯函数"
+    },
+    {
+      "id": "oka-weil-approximation-by-weighted-dbar",
+      "file": "44_oka_weil_approximation_by_weighted_dbar.md",
+      "title": "第四十四章　只在紧集附近有定义，怎样用全域函数逼近"
+    },
+    {
+      "id": "runge-pairs-and-holomorphic-hulls",
+      "file": "45_runge_pairs_and_holomorphic_hulls.md",
+      "title": "第四十五章　从一个域逼近到另一个域，凸包不能越过去"
+    },
+    {
+      "id": "global-additive-cousin-on-pseudoconvex-domains",
+      "file": "46_global_additive_cousin_on_pseudoconvex_domains.md",
+      "title": "第四十六章　局部函数算出来了，怎样统一它们的差值"
+    },
+    {
+      "id": "holomorphic-line-bundles-and-topological-obstructions",
+      "file": "47_holomorphic_line_bundles_and_topological_obstructions.md",
+      "title": "第四十七章　能解加法方程，为什么还会有非平凡的线丛"
+    },
+    {
+      "id": "higher-dolbeault-solvability-and-regularities",
+      "file": "48_higher_dolbeault_solvability_and_regularities.md",
+      "title": "第四十八章　高一次的形式也能解，解的光滑性从哪里来"
+    },
+    {
+      "id": "holomorphic-de-rham-on-pseudoconvex-domains",
+      "file": "49_holomorphic_de_rham_on_pseudoconvex_domains.md",
+      "title": "第四十九章　为什么有的域可以只用全纯形式计算 de Rham 类"
+    },
+    {
+      "id": "projective-space-and-homogeneous-line-bundles",
+      "file": "50_projective_space_and_homogeneous_line_bundles.md",
+      "title": "第五十章　射影点没有固定长度，齐次式怎样定义一个截面"
+    },
+    {
+      "id": "canonical-bundle-and-fubini-study-form",
+      "file": "51_canonical_bundle_and_fubini_study_form.md",
+      "title": "第五十一章　射影空间的典范丛与 Fubini–Study 形式"
+    },
+    {
+      "id": "smooth-projective-hypersurfaces-and-adjunction",
+      "file": "52_smooth_projective_hypersurfaces_and_adjunction.md",
+      "title": "第五十二章　光滑射影超曲面的法丛与伴随公式"
+    },
+    {
+      "id": "poincare-residue-and-plane-curves",
+      "file": "53_poincare_residue_and_plane_curves.md",
+      "title": "第五十三章　Poincaré 留数与平面射影曲线上的微分"
+    },
+    {
+      "id": "laurent-cochains-on-projective-charts",
+      "file": "54_laurent_cochains_on_projective_charts.md",
+      "title": "第五十四章　射影标准图上的齐次 Laurent 展开"
+    },
+    {
+      "id": "cech-cohomology-of-projective-line-bundles",
+      "file": "55_cech_cohomology_of_projective_line_bundles.md",
+      "title": "第五十五章　按负指数计算射影线丛的 Čech 上同调"
+    },
+    {
+      "id": "holomorphic-extension-and-projective-restriction",
+      "file": "56_holomorphic_extension_and_projective_restriction.md",
+      "title": "第五十六章　从光滑超曲面延拓全纯函数与射影截面"
+    },
+    {
+      "id": "degree-and-canonical-forms-of-plane-curves",
+      "file": "57_degree_and_canonical_forms_of_plane_curves.md",
+      "title": "第五十七章　平面射影曲线：微分的个数与零点的总数"
+    },
+    {
+      "id": "cech-dolbeault-comparison-on-projective-space",
+      "file": "58_cech_dolbeault_comparison_on_projective_space.md",
+      "title": "第五十八章　Čech 的图间差与 Dolbeault 的微分是同一个障碍吗"
+    },
+    {
+      "id": "cech-restriction-sequence-for-projective-hypersurfaces",
+      "file": "59_cech_restriction_sequence_for_projective_hypersurfaces.md",
+      "title": "第五十九章　限制到射影超曲面以后，高阶的拼接还剩什么"
+    },
+    {
+      "id": "projective-euler-sequence-and-vector-fields",
+      "file": "60_projective_euler_sequence_and_vector_fields.md",
+      "title": "第六十章　射影空间的 Euler 正合列与全局向量场"
+    },
+    {
+      "id": "chern-connections-and-projective-first-curvature",
+      "file": "61_chern_connections_and_projective_first_curvature.md",
+      "title": "第六十一章　Hermitian 丛的 Chern 联络与射影切丛曲率"
+    },
+    {
+      "id": "chern-weil-forms-and-transgression",
+      "file": "62_chern_weil_forms_and_transgression.md",
+      "title": "第六十二章　Chern–Weil 形式：为什么高阶曲率能留下度量无关的类"
+    },
+    {
+      "id": "hypersurface-chern-numbers-and-poincare-lelong",
+      "file": "63_hypersurface_chern_numbers_and_poincare_lelong.md",
+      "title": "第六十三章　从一个横向零点算到射影超曲面的陈数"
+    },
+    {
+      "id": "kahler-potentials-and-normal-coordinates",
+      "file": "64_kahler_potentials_and_normal_coordinates.md",
+      "title": "第六十四章　Kähler 势与全纯正规坐标"
+    },
+    {
+      "id": "kahler-identities-and-laplacians",
+      "file": "65_kahler_identities_and_laplacians.md",
+      "title": "第六十五章　Kähler 恒等式：同一个 Laplace 算子如何分成复类型"
+    },
+    {
+      "id": "hodge-decomposition-and-harmonic-representatives",
+      "file": "66_hodge_decomposition_and_harmonic_representatives.md",
+      "title": "第六十六章　紧致 Kähler 流形上的调和代表与 Hodge 分解"
+    },
+    {
+      "id": "primitive-forms-and-hard-lefschetz",
+      "file": "67_primitive_forms_and_hard_lefschetz.md",
+      "title": "第六十七章　原始形式的有限链与 Hard Lefschetz"
+    },
+    {
+      "id": "ddc-lemma-and-global-kahler-potentials",
+      "file": "68_ddc_lemma_and_global_kahler_potentials.md",
+      "title": "第六十八章　ddᶜ 引理：什么时候局部的势能拼成全局势"
+    },
+    {
+      "id": "formality-of-compact-kahler-manifolds",
+      "file": "69_formality_of_compact_kahler_manifolds.md",
+      "title": "第六十九章　形式性：不需要让调和代表直接相乘"
+    },
+    {
+      "id": "blowing-up-a-smooth-point",
+      "file": "70_blowing_up_a_smooth_point.md",
+      "title": "第七十章　怎样把复流形的一个点换成它的方向"
+    },
+    {
+      "id": "strict-transforms-and-canonical-discrepancy",
+      "file": "71_strict_transforms_and_canonical_discrepancy.md",
+      "title": "第七十一章　爆破后的体积形式、重数和严格变换"
+    },
+    {
+      "id": "kahler-metrics-on-point-blowups",
+      "file": "72_kahler_metrics_on_point_blowups.md",
+      "title": "第七十二章　点爆破后，Kähler 度量怎样补足例外方向"
+    },
+    {
+      "id": "exceptional-intersections-and-blowup-volumes",
+      "file": "73_exceptional_intersections_and_blowup_volumes.md",
+      "title": "第七十三章　例外除子的自交、典范数和爆破体积"
+    },
+    {
+      "id": "de-rham-cohomology-ring-of-a-point-blowup",
+      "file": "74_de_rham_cohomology_ring_of_a_point_blowup.md",
+      "title": "第七十四章　点爆破究竟给 de Rham 环增加了哪些类"
+    },
+    {
+      "id": "hodge-numbers-and-canonical-sections-under-blowup",
+      "file": "75_hodge_numbers_and_canonical_sections_under_blowup.md",
+      "title": "第七十五章　爆破增加哪些 Hodge 数，又保留哪些全纯形式"
+    },
+    {
+      "id": "caratheodory-and-kobayashi-distances",
+      "file": "76_caratheodory_and_kobayashi_distances.md",
+      "title": "第七十六章　用全纯映射定义距离：圆盘内外的两种视角"
+    },
+    {
+      "id": "intrinsic-metrics-on-ball-and-polydisc",
+      "file": "77_intrinsic_metrics_on_ball_and_polydisc.md",
+      "title": "第七十七章　单位球和多圆盘的内蕴距离与无穷小范数"
+    },
+    {
+      "id": "tautness-and-hyperconvex-domains",
+      "file": "78_tautness_and_hyperconvex_domains.md",
+      "title": "第七十八章　张紧性：解析圆盘的极限会不会漏出一个点"
+    },
+    {
+      "id": "extremal-discs-and-intrinsic-metric-topology",
+      "file": "79_extremal_discs_and_intrinsic_metric_topology.md",
+      "title": "第七十九章　极值圆盘的存在与内蕴度量拓扑"
+    },
+    {
+      "id": "kobayashi-completeness-and-punctured-balls",
+      "file": "80_kobayashi_completeness_and_punctured_balls.md",
+      "title": "第八十章　完备性：普通边界与被删去的点所需的代价"
+    },
+    {
+      "id": "anisotropic-boundary-bounds-from-tangent-balls",
+      "file": "81_anisotropic_boundary_bounds_from_tangent_balls.md",
+      "title": "第八十一章　边界附近的各向异性：切球给出两个尺度"
+    },
+    {
+      "id": "pluricomplex-green-function-and-intrinsic-bounds",
+      "file": "82_pluricomplex_green_function_and_intrinsic_bounds.md",
+      "title": "第八十二章　多复 Green 函数：以对数奇点比较解析圆盘"
+    },
+    {
+      "id": "green-envelopes-and-hyperconvex-boundary-values",
+      "file": "83_green_envelopes_and_hyperconvex_boundary_values.md",
+      "title": "第八十三章　Green 包络的正则化与超凸边界值"
+    },
+    {
+      "id": "smooth-complex-monge-ampere-and-comparison",
+      "file": "84_smooth_complex_monge_ampere_and_comparison.md",
+      "title": "第八十四章　光滑复 Monge–Ampère 算子与比较原理"
+    },
+    {
+      "id": "radial-monge-ampere-and-dirac-mass",
+      "file": "85_radial_monge_ampere_and_dirac_mass.md",
+      "title": "第八十五章　径向 Monge–Ampère：对数极点怎样聚集单位质量"
+    },
+    {
+      "id": "local-mixed-monge-ampere-mass-estimates",
+      "file": "86_local_mixed_monge_ampere_mass_estimates.md",
+      "title": "第八十六章　混合 Monge–Ampère 的局部质量估计"
+    },
+    {
+      "id": "continuous-psh-monge-ampere-by-uniform-approximation",
+      "file": "87_continuous_psh_monge_ampere_by_uniform_approximation.md",
+      "title": "第八十七章　连续多重次调和势的 Monge–Ampère 测度"
+    },
+    {
+      "id": "continuous-comparison-and-maximality",
+      "file": "88_continuous_comparison_and_maximality.md",
+      "title": "第八十八章　连续势的比较原理与最大多重次调和函数"
+    },
+    {
+      "id": "relative-monge-ampere-capacity-of-balls",
+      "file": "89_relative_monge_ampere_capacity_of_balls.md",
+      "title": "第八十九章　相对 Monge–Ampère 容量与同心球公式"
+    },
+    {
+      "id": "bergman-derivative-extremals-and-completeness",
+      "file": "90_bergman_derivative_extremals_and_completeness.md",
+      "title": "第九十章　Bergman 导数极值与有界凸域的完备性"
+    },
+    {
+      "id": "curvature-of-bergman-metrics",
+      "file": "91_curvature_of_bergman_metrics.md",
+      "title": "第九十一章　Bergman 度量的曲率：球与多圆盘的对照"
+    },
+    {
+      "id": "bergman-projective-embedding-and-diastasis",
+      "file": "92_bergman_projective_embedding_and_diastasis.md",
+      "title": "第九十二章　Bergman 射影嵌入与两点核不变量"
+    },
+    {
+      "id": "berezin-transform-and-boundary-concentration",
+      "file": "93_berezin_transform_and_boundary_concentration.md",
+      "title": "第九十三章　Berezin 变换与归一化核的边界集中"
+    },
+    {
+      "id": "monomial-singularities-and-integrability-thresholds",
+      "file": "94_monomial_singularities_and_integrability_thresholds.md",
+      "title": "第九十四章　单项式解析奇点的可积性临界值"
+    },
+    {
+      "id": "monomial-multiplier-ideals-and-newton-polyhedra",
+      "file": "95_monomial_multiplier_ideals_and_newton_polyhedra.md",
+      "title": "第九十五章　单项式乘子理想与 Newton 多面体"
+    },
+    {
+      "id": "integrability-under-normal-crossing-modifications",
+      "file": "96_integrability_under_normal_crossing_modifications.md",
+      "title": "第九十六章　正规交叉化后的可积性：方程重数与 Jacobian"
+    },
+    {
+      "id": "cusp-resolution-and-singular-exponents",
+      "file": "97_cusp_resolution_and_singular_exponents.md",
+      "title": "第九十七章　尖点的逐次爆破与奇异指数"
+    },
+    {
+      "id": "positive-currents-and-logarithmic-trace-mass",
+      "file": "98_positive_currents_and_logarithmic_trace_mass.md",
+      "title": "第九十八章　正流与对数奇点的迹质量"
+    },
+    {
+      "id": "poincare-lelong-via-explicit-modifications",
+      "file": "99_poincare_lelong_via_explicit_modifications.md",
+      "title": "第九十九章　借助显式修改证明奇异除子的 Poincaré–Lelong 公式"
+    },
+    {
+      "id": "lelong-numbers-and-radial-mass-monotonicity",
+      "file": "100_lelong_numbers_and_radial_mass_monotonicity.md",
+      "title": "第一百章　Lelong 数：归一化质量的单调性"
+    },
+    {
+      "id": "lelong-jensen-spherical-means-and-analytic-order",
+      "file": "101_lelong_jensen_spherical_means_and_analytic_order.md",
+      "title": "第一百零一章　Lelong 数与球面均值的对数增长"
+    },
+    {
+      "id": "lelong-upper-semicontinuity-and-weak-limits",
+      "file": "102_lelong_upper_semicontinuity_and_weak_limits.md",
+      "title": "第一百零二章　弱极限下 Lelong 数的上半连续性"
+    },
+    {
+      "id": "radial-suprema-and-lelong-comparison",
+      "file": "103_radial_suprema_and_lelong_comparison.md",
+      "title": "第一百零三章　球面最大值的对数斜率与奇性比较"
+    },
+    {
+      "id": "compact-kahler-monge-ampere-and-calabi-uniqueness",
+      "file": "104_compact_kahler_monge_ampere_and_calabi_uniqueness.md",
+      "title": "第一百零四章　紧 Kähler 流形上的 Monge–Ampère 方程与唯一性"
+    },
+    {
+      "id": "aubin-mabuchi-energy-and-variational-equation",
+      "file": "105_aubin_mabuchi_energy_and_variational_equation.md",
+      "title": "第一百零五章　Aubin–Mabuchi 能量与 Monge–Ampère 的变分结构"
+    },
+    {
+      "id": "kahler-potential-geodesics-and-homogeneous-monge-ampere",
+      "file": "106_kahler_potential_geodesics_and_homogeneous_monge_ampere.md",
+      "title": "第一百零六章　Kähler 势的测地线与齐次复 Monge–Ampère 方程"
+    },
+    {
+      "id": "mabuchi-k-energy-and-constant-scalar-curvature",
+      "file": "107_mabuchi_k_energy_and_constant_scalar_curvature.md",
+      "title": "第一百零七章　Mabuchi K-能量与常标量曲率方程"
+    },
+    {
+      "id": "kahler-scalar-curvature-linearization",
+      "file": "108_kahler_scalar_curvature_linearization.md",
+      "title": "第一百零八章　Kähler 标量曲率的线性化与椭圆性"
+    },
+    {
+      "id": "kahler-ricci-flow-potential-and-comparison",
+      "file": "109_kahler_ricci_flow_potential_and_comparison.md",
+      "title": "第一百零九章　Kähler–Ricci 流的势方程和比较原理"
+    },
+    {
+      "id": "toric-kahler-potentials-and-moment-coordinates",
+      "file": "110_toric_kahler_potentials_and_moment_coordinates.md",
+      "title": "第一百一十章　环面对称 Kähler 势与矩坐标"
+    },
+    {
+      "id": "legendre-geodesics-and-projective-examples",
+      "file": "111_legendre_geodesics_and_projective_examples.md",
+      "title": "第一百一十一章　Legendre 变换如何线性化环面对称测地线"
+    },
+    {
+      "id": "abreu-scalar-curvature-formula-in-moment-coordinates",
+      "file": "112_abreu_scalar_curvature_formula_in_moment_coordinates.md",
+      "title": "第一百一十二章　矩坐标中的 Abreu 标量曲率公式"
+    },
+    {
+      "id": "toric-projective-line-boundary-and-constant-curvature",
+      "file": "113_toric_projective_line_boundary_and_constant_curvature.md",
+      "title": "第一百一十三章　射影直线的矩边界条件与常标量曲率"
+    },
+    {
+      "id": "hopf-manifolds-and-non-kahler-geometry",
+      "file": "114_hopf_manifolds_and_non_kahler_geometry.md",
+      "title": "第一百一十四章　Hopf 流形：紧复流形不必是 Kähler 流形"
+    },
+    {
+      "id": "balanced-gauduchon-and-conformal-hermitian-geometry",
+      "file": "115_balanced_gauduchon_and_conformal_hermitian_geometry.md",
+      "title": "第一百一十五章　平衡、Gauduchon 与共形 Hermitian 几何"
+    },
+    {
+      "id": "bott-chern-aeppli-and-ddbar-obstructions",
+      "file": "116_bott_chern_aeppli_and_ddbar_obstructions.md",
+      "title": "第一百一十六章　Bott–Chern、Aeppli 上同调与 ddᶜ 障碍"
+    },
+    {
+      "id": "hopf-holomorphic-line-bundles-and-gauduchon-degree",
+      "file": "117_hopf_holomorphic_line_bundles_and_gauduchon_degree.md",
+      "title": "第一百一十七章　Hopf 流形的全纯线丛与 Gauduchon 度数"
+    },
+    {
+      "id": "twisted-kahler-identities-and-kodaira-vanishing",
+      "file": "118_twisted_kahler_identities_and_kodaira_vanishing.md",
+      "title": "第一百一十八章　带线丛的 Kähler 恒等式与 Kodaira 消失"
+    },
+    {
+      "id": "dolbeault-serre-duality-and-negative-bundles",
+      "file": "119_dolbeault_serre_duality_and_negative_bundles.md",
+      "title": "第一百一十九章　Dolbeault–Serre 对偶与负线丛的消失"
+    },
+    {
+      "id": "nakano-positivity-and-vector-bundle-vanishing",
+      "file": "120_nakano_positivity_and_vector_bundle_vanishing.md",
+      "title": "第一百二十章　Nakano 正性与向量丛的消失定理"
+    },
+    {
+      "id": "griffiths-positivity-and-demailly-skoda-twist",
+      "file": "121_griffiths_positivity_and_demailly_skoda_twist.md",
+      "title": "第一百二十一章　Griffiths 正性与行列式扭转"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

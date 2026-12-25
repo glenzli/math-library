@@ -1605,3 +1605,92 @@ $$
 因此虽然 $G_0(0)$ 有限，函数在零质量处却没有有限的右导数。这和三维原点热核的时间尾 $t^{-3/2}$ 有直接联系：占据积分可积，但乘以时间 $t$ 后不再可积。
 
 </div>
+
+## 第二十九章
+
+[回到本章习题](29_single_site_heat_sink_and_survival_resolvent.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 从 (29.2) 得
+$$
+ \mu\widehat S_x=1-\frac{qG_\mu(x)}{1+qG_\mu(0)}
+              =1-qG_\mu(x)+O(q^2).
+$$
+固定 $\mu>0$ 时 Green 值有限，且 $G_\mu(x)>0$，因为游走从任意格点有正概率到达原点。因此右导数为 $-G_\mu(x)$，吸收一打开就降低这一频率的保留量。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 在原点，自由变换的方程 $(\mu-L)G_\mu=\delta_0$ 给
+$$
+ 1=(\mu+2d\kappa)G_\mu(0)
+             -\kappa\sum_{|e|=1}G_\mu(e)
+   =\mu G_\mu(0)+2d\kappa D_\mu(e).
+$$
+第二式使用坐标置换与反射对称性。由式 (28.5)，无论维数如何都有 $\mu G_\mu(0)\to0$，故极限为 $D(e)=1/(2d\kappa)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 零点之外，自由变换满足 $(2\kappa+\mu)G_\mu(n)=\kappa[G_\mu(n+1)+G_\mu(n-1)]$。特征方程两根互为倒数，题给 $r$ 是唯一的 $(0,1)$ 内根；另一根产生增长项，而 $G_\mu(n)\le1/\mu$，故不能出现。偶性并匹配在零点的值给 $G_\mu(x)=r^{|x|}G_\mu(0)$。由精确根知 $1-r\sim\sqrt{\mu/\kappa}$，且 $G_\mu(0)\sim1/(2\sqrt{\kappa\mu})$。若固定 $|x|\ge1$，$1-r^{|x|}\sim |x|(1-r)$；因此 $D(x)=|x|/(2\kappa)$，在 $x=0$ 时也成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 在 $x=0$，$D(0)=0$，由 (29.4) 得 $S_0(\infty)=1/(1+qg)$。它在 $q>0$ 上严格递减，$q\downarrow0$ 时趋一，$q\to\infty$ 时趋零。每个有限的正 $q$ 都还留有正比例；“起点在热汇处”不意味着初始瞬间吸收一切。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 到达原点以前，路径的原点占据时间为零。若 $T_0<\infty$，强 Markov 性使从 $T_0$ 之后的加权占据积分在条件期望中等于 $e^{-\mu T_0}$ 乘从原点开始的一份 Green 读数。取期望得 $G_\mu(x)=\mathbb E_x[e^{-\mu T_0};T_0<\infty]G_\mu(0)$。把先到达才吸收的尾积分写成 $\mu^{-1}(1-\mathbb E_x[e^{-\mu T_0};T_0<\infty])$，得到 $D_\mu(x)/(\mu G_\mu(0))$，恰是 (29.2) 的 $q\to\infty$ 极限。
+
+</div>
+
+## 第三十章
+
+[回到本章习题](30_recurrent_heat_sink_tauberian_survival_asymptotics.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 系数是 $(2\sqrt2/\sqrt\pi)(1/4+|x|/4)$。代入 $x=0$ 得 $\sqrt2/(2\sqrt\pi)$；代入 $x=3$ 得 $2\sqrt2/\sqrt\pi$。相同吸收强度下，远起点的长尾常数较大。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 二维近邻的 Green 差为 $D(e)=1/(4\kappa)$。式 (30.3) 使 (30.2) 中去掉 $q^{-1}$，故所求极限为 $4\pi\kappa D(e)=\pi$。速率的改变只影响同一主项的对数时间尺度，不改这个乘在 $(\log t)^{-1}$ 前的数。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 在两种维数，(30.2) 都给 $S_x(t)\to0$，故吸收时间 $\tau$ 的无穷事件概率为零。然而由 Tonelli，$\mathbb E\tau=\int_0^\infty S_x(t)\,dt$。一维尾与正常数乘 $t^{-1/2}$ 等价，二维尾与正常数乘 $1/\log t$ 等价。这两函数的远端积分都发散；例如后者充分远时至少为 $1/t$。因此均值为无穷。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 原点与近邻的 $D$ 分别为 $0$ 和 $1/(4\kappa)$，相同的对数因子在比值中消掉，极限为 $1+q/(4\kappa)$。有限时间并不要求比值相同；例如 $t=0$ 时两者都为一，故比值一，严格小于该极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 由 (29.3) 相减，
+$$
+ 0\le D(x)-D_\mu(x)=\frac{\mu}{(2\pi)^3}
+   \int\frac{1-\cos(x\cdot\theta)}{\lambda(\theta)[\mu+\lambda(\theta)]}\,d\theta .
+$$
+商 $(1-\cos(x\cdot\theta))/\lambda(\theta)$ 有界，而 $\int1/[\mu+\lambda(\theta)]$ 在三维统一有界，由此得所需 $O(\mu)$。令 $a=q^{-1}+D(x)$、$b=q^{-1}+G_0(0)$、$c=2\sqrt\pi(4\pi\kappa)^{-3/2}$。式 (28.6) 给分母 $b-c\sqrt\mu+o(\sqrt\mu)$，分子是 $a+O(\mu)$。从 (29.2) 减去 $S_x(\infty)=a/b$ 后，得到
+$$
+ \mu\int_0^\infty e^{-\mu t}[S_x(t)-S_x(\infty)]\,dt
+       \sim (ac/b^2)\sqrt\mu .
+$$
+余量非负且非增，所以取 $\rho=1/2,L=1$ 用引理 30.1，主项系数为 $ac/(b^2\sqrt\pi)$，代入即得题式。
+
+</div>

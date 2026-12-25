@@ -37,6 +37,16 @@
 28. [平方间距、Greenwood 统计量与局部密度差异](28_greenwood_statistic_and_local_density_alternatives.md)
 29. [把两个经验分布比较成函数均值，核距离究竟能识别什么](29_kernel_mean_discrepancy_and_gaussian_fourier_identification.md)
 30. [核均值二次统计量什么时候退化，怎样用交换配对来检验](30_paired_kernel_mean_u_statistic_and_sign_randomization.md)
+31. [符号随机化的条件极限、局部功效与有限模拟秩](31_sign_randomization_local_power_and_monte_carlo_ranks.md)
+32. [按协方差白化后的精确符号检验](32_sign_invariant_covariance_whitening_and_exact_tests.md)
+33. [第三十三章　在圆周上比较均匀性，选哪个零点不该影响检验](33_kuiper_circular_arc_discrepancy_and_bridge_limit.md)
+34. [第三十四章　布朗桥的极差分布，为什么可以从热核的迹得到](34_brownian_bridge_range_law_via_heat_trace.md)
+35. [第三十五章　两条经验分布曲线相差多少：把平方距离交给秩路径](35_two_sample_cvm_rank_paths_and_exact_ties.md)
+36. [第三十六章　当两组分布只差一点点，平方秩距离看到的是哪一段偏离](36_two_sample_cvm_bridge_modes_and_local_alternatives.md)
+37. [第三十七章　把经验分布随样本到来的过程一起观察](37_sequential_empirical_distribution_hilbert_limit.md)
+38. [第三十八章　扫描分布何时变化，而不只扫描均值变了多少](38_distribution_change_scan_and_permutation_calibration.md)
+39. [第三十九章　单点影响消失后，配对统计落到哪一种极限](39_degenerate_u_statistics_hilbert_schmidt_spectrum.md)
+40. [第四十章　重抽样本怎样保住退化，而不产生假的一阶波动](40_degenerate_u_wild_bootstrap_and_resampling_failure.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -67,3 +77,13 @@
 第二十七章从概率变换、排序密度推出单纯形间距及指数比例表示，计算合并间距、最大空档的精确阈值和极值极限。第二十八章计算 Greenwood 平方间距的有限样本矩与一般幂的中央极限，再以分位导数和指数加权 Riemann 和证明固定非均匀密度下的极限。
 
 第二十九章从Hilbert特征均值推导最大均值差与核平方距离，高斯Fourier特征的分布识别及经验均方误差。第三十章研究配对差向量的无偏二次U统计量、退化/非退化及局部替代极限、精确符号随机化与固定替代一致性。
+
+第三十一章区分观测方向的高斯偏移与符号翻转后的条件中心，推导局部功效及有限模拟秩的精确水平。第三十二章用符号不变协方差同时估计权重和做检验，证明白化与正则二次极限，并展示冻结符号依赖方向为何会错报。
+
+第三十三章用圆弧差异给出旋转不变的 Kuiper 经验统计量，证明其极限是布朗桥极差；第三十四章把截断极差写成 Dirichlet 热迹，求出小极差分布、大极差尾和均值。
+
+第三十五章用合并标签秩的动态路径为双样本平方分布距离作精确置换校准；第三十六章求其平方桥和局部漂移极限，并按正弦模态解释信号。
+
+第三十七章在平方可积空间中建立序贯经验过程与双桥的路径极限，给出统一模态截断界。第三十八章比较扫描切分的零标尺和阶跃漂移，并证明全程置换的有限样本水平与固定阶跃一致性。
+
+第三十九章用 Hilbert–Schmidt 展开识别完全退化二阶 U 统计的非正态极限，区分 U 与 V 的对角信息。第四十章用正负一反例证明原始重抽的平移不可修复，并证一般退化核的高斯双乘子近似。

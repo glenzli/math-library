@@ -534,6 +534,216 @@
       "title": "第一百零四章 有限记忆 BFGS 的统一谱界及 Wolfe 全局收敛"
     },
     {
+      "id": "trust-region-quadratic-hard-case-cauchy-dogleg",
+      "file": "105_trust_region_quadratic_hard_case_cauchy_dogleg.md",
+      "title": "第一百零五章 信赖域二次子问题、困难情形与 Cauchy、Dogleg 步"
+    },
+    {
+      "id": "trust-region-ratio-global-stationarity",
+      "file": "106_trust_region_ratio_global_stationarity.md",
+      "title": "第一百零六章 信赖域验收比、半径更新与全序列一阶收敛"
+    },
+    {
+      "id": "cubic-regularization-global-subproblem-hard-case",
+      "file": "107_cubic_regularization_global_subproblem_hard_case.md",
+      "title": "第一百零七章 三次正则化二次模型的全局解与负曲率下降"
+    },
+    {
+      "id": "adaptive-cubic-second-order-complexity",
+      "file": "108_adaptive_cubic_second_order_complexity.md",
+      "title": "第一百零八章 自适应三次正则化的一阶及二阶驻点复杂度"
+    },
+    {
+      "id": "derivative-free-positive-spanning-poll-complexity",
+      "file": "109_derivative_free_positive_spanning_poll_complexity.md",
+      "title": "第一百零九章 正生成方向轮询的无导数下降与评价复杂度"
+    },
+    {
+      "id": "noisy-direct-search-precision-budget-stationarity-floor",
+      "file": "110_noisy_direct_search_precision_budget_stationarity_floor.md",
+      "title": "第一百一十章 有界噪声下的方向轮询、精度预算与驻点分辨率"
+    },
+    {
+      "id": "derivative-free-simplex-gradient-geometry-noise",
+      "file": "111_derivative_free_simplex_gradient_geometry_noise.md",
+      "title": "第一百一十一章 无导数单纯形插值梯度的几何条件与噪声证书"
+    },
+    {
+      "id": "certified-simplex-gradient-criticality-complexity",
+      "file": "112_certified_simplex_gradient_criticality_complexity.md",
+      "title": "第一百一十二章 认证插值梯度下降、临界性半径与评价复杂度"
+    },
+    {
+      "id": "derivative-free-symmetric-hessian-gradient-noise-certificates",
+      "file": "113_derivative_free_symmetric_hessian_gradient_noise_certificates.md",
+      "title": "第一百一十三章 无导数对称差分的梯度、Hessian 与噪声证书"
+    },
+    {
+      "id": "derivative-free-cubic-regularization-second-order-complexity",
+      "file": "114_derivative_free_cubic_regularization_second_order_complexity.md",
+      "title": "第一百一十四章 无导数三次正则化的二阶容差与评价复杂度"
+    },
+    {
+      "id": "zeroth-order-spherical-gradient-smoothing-noise",
+      "file": "115_zeroth_order_spherical_gradient_smoothing_noise.md",
+      "title": "第一百一十五章 球面随机方向梯度、球体平滑与噪声界"
+    },
+    {
+      "id": "orthogonal-zeroth-order-gradient-nonconvex-complexity",
+      "file": "116_orthogonal_zeroth_order_gradient_nonconvex_complexity.md",
+      "title": "第一百一十六章 正交随机双点梯度与非凸驻点复杂度"
+    },
+    {
+      "id": "zeroth-order-convex-projected-expected-complexity",
+      "file": "117_zeroth_order_convex_projected_expected_complexity.md",
+      "title": "第一百一十七章 投影正交无导数梯度的凸优化复杂度"
+    },
+    {
+      "id": "zeroth-order-strongly-convex-noise-floor-restarts",
+      "file": "118_zeroth_order_strongly_convex_noise_floor_restarts.md",
+      "title": "第一百一十八章 强凸正交无导数梯度的线性率、噪声底与分阶段精度"
+    },
+    {
+      "id": "frank-wolfe-projection-free-gap-complexity",
+      "file": "119_frank_wolfe_projection_free_gap_complexity.md",
+      "title": "第一百一十九章 Frank–Wolfe 无投影凸优化、对偶间隙与稀疏迭代"
+    },
+    {
+      "id": "simplex-away-step-frank-wolfe-linear-rate",
+      "file": "120_simplex_away_step_frank_wolfe_linear_rate.md",
+      "title": "第一百二十章 单纯形远离步 Frank–Wolfe 的线性收敛"
+    },
+    {
+      "id": "bregman-mirror-descent-entropy-relative-smoothness",
+      "file": "121_bregman_mirror_descent_entropy_relative_smoothness.md",
+      "title": "第一百二十一章 Bregman 镜像下降、熵乘法权重与相对光滑性"
+    },
+    {
+      "id": "mirror-prox-monotone-vi-entropy-matrix-games",
+      "file": "122_mirror_prox_monotone_vi_entropy_matrix_games.md",
+      "title": "第一百二十二章 非欧氏 Mirror–Prox 的单调变分不等式与熵博弈算法"
+    },
+    {
+      "id": "accelerated-randomized-coordinate-descent-linear-coupling",
+      "file": "123_accelerated_randomized_coordinate_descent_linear_coupling.md",
+      "title": "第一百二十三章 随机坐标下降的加速线性耦合与根 Lipschitz 采样"
+    },
+    {
+      "id": "parallel-coordinate-eso-acceleration-sparse-rows",
+      "file": "124_parallel_coordinate_eso_acceleration_sparse_rows.md",
+      "title": "第一百二十四章 并行随机坐标的 ESO 上界、稀疏行结构与加速"
+    },
+    {
+      "id": "randomized-composite-block-proximal-coordinate-descent",
+      "file": "125_randomized_composite_block_proximal_coordinate_descent.md",
+      "title": "第一百二十五章 复合凸优化的随机块近端坐标下降"
+    },
+    {
+      "id": "randomized-block-averaged-fixed-point-fejer-convergence",
+      "file": "126_randomized_block_averaged_fixed_point_fejer_convergence.md",
+      "title": "第一百二十六章 随机块平均算子迭代、加权 Fejér 不等式与末次收敛"
+    },
+    {
+      "id": "asynchronous-random-block-fixed-point-history-lyapunov",
+      "file": "127_asynchronous_random_block_fixed_point_history_lyapunov.md",
+      "title": "第一百二十七章 有界延迟的异步随机块不动点迭代与历史势函数"
+    },
+    {
+      "id": "asynchronous-block-error-bound-linear-convergence",
+      "file": "128_asynchronous_block_error_bound_linear_convergence.md",
+      "title": "第一百二十八章 异步随机块迭代的误差界、线性收敛与末次迭代"
+    },
+    {
+      "id": "anderson-acceleration-gmres-stagnation-equivalence",
+      "file": "129_anderson_acceleration_gmres_stagnation_equivalence.md",
+      "title": "第一百二十九章 Anderson 加速的线性固定点形式、GMRES 等价与停滞"
+    },
+    {
+      "id": "safeguarded-anderson-nonlinear-residual-model",
+      "file": "130_safeguarded_anderson_nonlinear_residual_model.md",
+      "title": "第一百三十章 非线性 Anderson 加速的残差模型、正则化与可靠验收"
+    },
+    {
+      "id": "broyden-least-change-local-superlinear",
+      "file": "131_broyden_least_change_local_superlinear.md",
+      "title": "第一百三十一章 Broyden 最小改变量割线更新与局部超线性收敛"
+    },
+    {
+      "id": "inexact-broyden-secant-error-forcing",
+      "file": "132_inexact_broyden_secant_error_forcing.md",
+      "title": "第一百三十二章 不精确 Broyden：平方可和割线误差、强迫参数与求值精度"
+    },
+    {
+      "id": "gauss-newton-residual-curvature-local-rates",
+      "file": "133_gauss_newton_residual_curvature_local_rates.md",
+      "title": "第一百三十三章 Gauss–Newton：非线性最小二乘中的残差曲率与局部速度"
+    },
+    {
+      "id": "levenberg-marquardt-regularization-global-descent",
+      "file": "134_levenberg_marquardt_regularization_global_descent.md",
+      "title": "第一百三十四章 Levenberg–Marquardt：秩亏时仍可解的阻尼与下降证书"
+    },
+    {
+      "id": "nonlinear-conjugate-gradient-fletcher-reeves-wolfe",
+      "file": "135_nonlinear_conjugate_gradient_fletcher_reeves_wolfe.md",
+      "title": "第一百三十五章 非线性共轭梯度：Fletcher–Reeves 递推、精确二次终止与强 Wolfe 保证"
+    },
+    {
+      "id": "nonlinear-conjugate-gradient-hager-zhang-safeguards",
+      "file": "136_nonlinear_conjugate_gradient_hager_zhang_safeguards.md",
+      "title": "第一百三十六章 Hager–Zhang 共轭梯度系数、方向保护与整序列一阶收敛"
+    },
+    {
+      "id": "nonmonotone-armijo-window-gradient-convergence",
+      "file": "137_nonmonotone_armijo_window_gradient_convergence.md",
+      "title": "第一百三十七章 有限记忆非单调 Armijo 搜索的全梯度收敛"
+    },
+    {
+      "id": "spectral-bb-averaged-nonmonotone-linesearch",
+      "file": "138_spectral_bb_averaged_nonmonotone_linesearch.md",
+      "title": "第一百三十八章 谱梯度试探步与平均参考非单调搜索"
+    },
+    {
+      "id": "spectral-projected-gradient-nonmonotone-stationarity",
+      "file": "139_spectral_projected_gradient_nonmonotone_stationarity.md",
+      "title": "第一百三十九章 带非单调参考的谱投影梯度与可行驻点证书"
+    },
+    {
+      "id": "nonmonotone-projected-gradient-convex-rates",
+      "file": "140_nonmonotone_projected_gradient_convex_rates.md",
+      "title": "第一百四十章 非单调谱投影梯度的凸目标次线性率与强凸线性率"
+    },
+    {
+      "id": "projected-gradient-quadratic-growth-error-bounds",
+      "file": "141_projected_gradient_quadratic_growth_error_bounds.md",
+      "title": "第一百四十一章 凸约束问题二次增长、投影误差界与非单调线性率"
+    },
+    {
+      "id": "spectral-projected-activity-and-reduced-newton",
+      "file": "142_spectral_projected_activity_and_reduced_newton.md",
+      "title": "第一百四十二章 非单调谱投影的活动面识别、分数步反例与局部约化 Newton"
+    },
+    {
+      "id": "box-projection-semismooth-newton-degenerate-activity",
+      "file": "143_box_projection_semismooth_newton_degenerate_activity.md",
+      "title": "第一百四十三章 箱约束投影残差的半光滑 Newton 法与退化活动坐标"
+    },
+    {
+      "id": "globalized-semismooth-newton-residual-safeguard",
+      "file": "144_globalized_semismooth_newton_residual_safeguard.md",
+      "title": "第一百四十四章 半光滑 Newton 的全局残差保护、不精确步与后验终止"
+    },
+    {
+      "id": "polyhedral-projection-piecewise-affine-semismooth-newton",
+      "file": "145_polyhedral_projection_piecewise_affine_semismooth_newton.md",
+      "title": "第一百四十五章 多面体投影的分片仿射结构与半光滑 Newton 法"
+    },
+    {
+      "id": "polyhedral-critical-cone-directional-sensitivity",
+      "file": "146_polyhedral_critical_cone_directional_sensitivity.md",
+      "title": "第一百四十六章 多面体临界锥投影与约束极小点的方向灵敏度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

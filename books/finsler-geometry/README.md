@@ -63,6 +63,15 @@
 48. [把非对称范数的正反方向取平均，余切球的体积增幅为什么有一个锐维数界](48_difference_body_rogers_shephard_and_arithmetic_symmetrization.md)
 49. [直接把切球变成中央对称体，为什么和正反长度取平均给出相反的体积效应](49_tangent_ball_symmetrization_dual_volume_and_distance_comparison.md)
 
+50. [同一只 Funk 正向球，为什么两种体积的增长率可以完全不同](50_funk_forward_balls_bh_volume_and_ellipsoid_ht_growth.md)
+51. [单纯形上 Funk 球的体积怎样变成对数盒子，Hilbert 范数的极体又怎样被精确计数](51_simplex_funk_ht_asymptotics_and_hilbert_root_polytope_volume.md)
+
+52. [在一只不圆的范数球上，为什么 Laplace 方程通常变成非线性方程](52_minkowski_dual_energy_p_laplacian_and_comparison.md)
+53. [用范数球代替圆球后，为什么环域上的 p 调和函数仍然能一维精确求出](53_wulff_annulus_radial_p_harmonic_capacity.md)
+
+54. [在 Minkowski 空间中，为什么按自己的范数球向外加厚可以得到高维尖锐等周不等式](54_wulff_minkowski_perimeter_and_higher_dimensional_isoperimetry.md)
+55. [把函数的超水平集换成 Wulff 球，怎样由各向异性等周不等式精确恢复 Sobolev 常数](55_wulff_rearrangement_and_sharp_anisotropic_sobolev.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -98,3 +107,9 @@
 第四十六章用形状加平移支撑扰动证明一般凸体 John 双接触分解、唯一性及维数包含，正单纯形达到锐界；第四十七章计算单纯形 Minkowski 不对称度，并以连续余切 John 中心规范比较 Finsler 范数、距离及体积密度。
 
 第四十八、四十九章从凸体交叠积分推导Rogers–Shephard差体界及单纯形锐性，比较余切算术对称与切球Minkowski对称的HT/BH、可逆性系数、距离；Randers偏移椭球和圆周例子区分等号及距离平均。
+
+第五十、五十一章求一般凸域Funk正向球的精确BH体积与椭球HT指数增长，比较单纯形对数坐标的HT多项式首项，并用符号象限积单纯形求Hilbert极体与两种精确球体积。
+
+第五十二、五十三章由余切范数的严格凸变分能量建立自然弱 p-Laplace 方程、Dirichlet 唯一与比较原理，刻画二次齐次算子的线性条件；再用 Euler 齐次和对偶支撑求 Wulff 径向散度、环容量与无穷外半径极限、BH/HT 差异及点通量分布。
+
+第五十四、五十五章以 Minkowski 加厚的有符号距离一阶变分和 Brunn–Minkowski 推出高维尖锐 Wulff 等周界，再通过水平集余面积、等分布重排及径向 Beta 积分恢复尖锐各向异性 Sobolev 常数。

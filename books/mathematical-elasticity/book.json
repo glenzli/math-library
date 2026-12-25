@@ -149,6 +149,76 @@
       "title": "第二十七章　面外剪切只剩一个标量，但环壳并不会抹去所有角向模式"
     },
     {
+      "id": "rayleigh-surface-wave-secular-equation-and-unique-speed",
+      "file": "28_rayleigh_surface_wave_secular_equation_and_unique_speed.md",
+      "title": "第二十八章　自由表面不受牵引，为什么还能留住一束弹性波"
+    },
+    {
+      "id": "rayleigh-wave-polarization-and-depth-reversal",
+      "file": "29_rayleigh_wave_polarization_and_depth_reversal.md",
+      "title": "第二十九章　表面波下方某个深度，质点椭圆为什么会换转向"
+    },
+    {
+      "id": "thermoelastic-isothermal-adiabatic-stiffness-and-reciprocity",
+      "file": "30_thermoelastic_isothermal_adiabatic_stiffness_and_reciprocity.md",
+      "title": "第三十章　同一根杆，为什么等温拉伸与绝热拉伸的刚度不同"
+    },
+    {
+      "id": "thermoelastic-diffusive-modulus-and-acoustic-modes",
+      "file": "31_thermoelastic_diffusive_modulus_and_acoustic_modes.md",
+      "title": "第三十一章　热扩散赶得上振动时，刚度怎样过渡，为什么会损失机械能"
+    },
+    {
+      "id": "kirchhoff-love-plate-energy-and-natural-boundaries",
+      "file": "32_kirchhoff_love_plate_energy_and_natural_boundaries.md",
+      "title": "第三十二章　薄板不只是把许多梁并排摆放，边缘也会传递扭曲"
+    },
+    {
+      "id": "simply-supported-rectangle-sine-green-function-and-point-load",
+      "file": "33_simply_supported_rectangle_sine_green_function_and_point_load.md",
+      "title": "第三十三章　给简支矩形板一个点载荷，为什么挠度有限而曲率无界"
+    },
+    {
+      "id": "christoffel-group-and-energy-velocity",
+      "file": "34_christoffel_modes_group_velocity_and_energy_flux.md",
+      "title": "第三十四章　晶体里的波前朝这里走，能量却可以流去别处"
+    },
+    {
+      "id": "cubic-crystal-acoustic-axes",
+      "file": "35_cubic_crystal_acoustic_axes_and_conical_splitting.md",
+      "title": "第三十五章　立方晶体里的两条剪切波，在哪些方向会走出同一个相速"
+    },
+    {
+      "id": "kirchhoff-love-flexural-dispersion-and-energy-flux",
+      "file": "36_kirchhoff_love_flexural_dispersion_and_energy_flux.md",
+      "title": "第三十六章　薄板的弯曲波，为什么短波可以追上长波"
+    },
+    {
+      "id": "mindlin-plate-two-branches-and-finite-propagation",
+      "file": "37_mindlin_plate_two_branches_and_finite_propagation.md",
+      "title": "第三十七章　让截面可以转动，薄板为什么多出一个振动分支"
+    },
+    {
+      "id": "free-plate-edge-wave-and-poisson-loss-of-localization",
+      "file": "38_free_plate_edge_wave_and_poisson_loss_of_localization.md",
+      "title": "第三十八章　没有加装导轨，薄板的自由边为什么也能导波"
+    },
+    {
+      "id": "plate-strip-even-odd-edge-splitting-and-beam-limit",
+      "file": "39_plate_strip_even_odd_edge_splitting_and_beam_limit.md",
+      "title": "第三十九章　两条自由边彼此听得到时，弯曲波怎样分岔"
+    },
+    {
+      "id": "lamb-waves-traction-determinants-and-thickness-cutoffs",
+      "file": "40_lamb_waves_traction_determinants_and_thickness_cutoffs.md",
+      "title": "第四十章　上下都没有载荷，一块有厚度的板能让哪些波通过"
+    },
+    {
+      "id": "lamb-long-wave-extensional-and-flexural-corrections",
+      "file": "41_lamb_long_wave_extensional_and_flexural_corrections.md",
+      "title": "第四十一章　薄板为什么一支近似直线，另一支却近似抛物线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

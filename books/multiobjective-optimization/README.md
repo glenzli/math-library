@@ -29,6 +29,8 @@
 21. [贴住的面松开时：用临界锥给出一侧导数](21_critical_cone_directional_pareto_sensitivity.md)
 22. [加权 Nash 谈判与比例公平](22_weighted_nash_bargaining_and_proportional_fairness.md)
 23. [幂公平及最大最小极限界](23_power_fairness_and_max_min_limit_bounds.md)
+24. [字典序最大最小的逐层瓶颈冻结](24_lexicographic_max_min_and_universal_bottlenecks.md)
+25. [多面体上幂效用的分层极限](25_polyhedral_power_fairness_convergence_to_leximin.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -1180,3 +1180,203 @@ $$
 常数重建给 $7/3=28/12$，误差 $9/12$；线性平均取中点 $5/4$，值 $5/2-2/3=11/6=22/12$，误差 $3/12$，在这次比较中有所改善。整体误差界取 $H=1,L=3,A=6,B=2$，故 $\int_0^3|q-f|\le(6+12)\cdot1=18$。这是全局保守上界，而不是该具体误差的精确值。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_polygon_overlap_moments_and_conservative_affine_pixels.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 四个 $D_i$ 依次为 $0,2,2,0$，故面积为二。只有中间两条边贡献一阶矩，它们的端点向量和分别为 $(4,1)$、$(2,2)$；乘各自的二再除六，得到 $m=(2,1)$，所以中心为 $(1,1/2)$。反转顺序交换每条边两个端点，端点和不变而叉积反号，两个有符号总量都反号；真实面积和真实一阶矩须统一改回。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** 三条边分别给 $D_i=-2,5,-1$，有符号和为二，面积为一。向量和按 (24.2) 为
+$$
+ \frac{-2(4,2)+5(4,3)-(2,3)}{6}=(5/3,4/3).
+$$
+因面积为一，这就是中心。原点在三角形外时，从原点扫过某条边对应的有向面积可以为负；散度公式要求整体按方向相加，逐项取绝对值会把正确的抵消变成重复计入。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 用公共边 $x_1=1$ 将菱形切成两个等面积三角形，每个面积 $1/4$，中心分别为 $(5/6,1/2)$、$(7/6,1/2)$。常数重建平均是 $(2+4)/2=3$。两只旧像素的中心分别为 $(1/2,1/2)$、$(3/2,1/2)$，所以在两个三角中心的亮度分别为 $2+1/3$、$4+1/3$。仿射积分的目标平均是二者的平均 $10/3$。纵向偏移都为零，不是因为纵向斜率为零，而是这次切片的中心高度没有改变。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** 原斜率到四角的最大抬高与最大降低均为 $(2+1)/2=1.5$。允许向上、向下都偏离 $0.3$，故 $\theta=0.3/1.5=1/5$，最终斜率为 $(1/5,1/5)$。中心化线性项在矩形上的积分仍为零，不管乘什么系数；因此面积二乘平均 $0.4$，整只像素的通量仍为 $0.8$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 令 $q$ 在各旧像素上等于其 $q_i$，于是 $\sum_j|J_j|v_j=\int_U q(x)\,dx$。整图旧通量是 $\int_\Omega q$，两者相差 $\int_{\Omega\setminus U}q$。只在 $U$ 上做再积分没有凭空丢掉 $U$ 内的通量；去掉 $\Omega\setminus U$ 是另一个操作。如果被裁区域通量未知，不能据输出和证明全图守恒，即使碰巧通量为零也不是一般保证。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_fractional_pixel_translation_and_accumulated_blur.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 三次半格的核在偏移 $0,1,2,3$ 上依次为 $(1,3,3,1)/8$，均值 $3/2$、方差 $3/4$。一次总移动 $3/2$ 格的核只在 $1,2$ 两处取 $1/2$，均值同为 $3/2$，方差 $1/4$。两者的位置一样，但前三次各自混合累积的方差更大。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 对偏移 $J$，输出为
+$$
+ \mathbb E[(j+J)^2]=(j+\mathbb E J)^2+\operatorname{Var}J.
+$$
+所以两核若有同一均值，前一项相消，结果之差只是各自方差之差，与 $j$ 无关。用这排不受求和限制的测试序列，可以精确看见“相同总位置但不同平均宽度”的效果。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 负偏移相当于偏移 $-1$ 的概率为 $\theta$、偏移零的概率为 $1-\theta$。与正偏移相叠，得到偏移 $-1,0,1$ 的权重
+$$
+   \theta(1-\theta),\quad (1-\theta)^2+\theta^2,\quad\theta(1-\theta).
+$$
+均值为零，中心方差为 $2\theta(1-\theta)h^2$。在 $\xi=\pi$，两个偏移一格的项各给因子 $-1$，故振幅乘子为 $(1-2\theta)^2$。一般不是一；$\theta=1/2$ 时条纹被完全消掉，逆移再也带不回来。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 两方向各自叠四次，均值为 $(2h,h)$。横向方差 $4(1/2)(1/2)h^2=h^2$，纵向为 $4(1/4)(3/4)h^2=3h^2/4$。由于每步核是两个方向的权重乘积，轴偏移独立，非对角协方差为零。一步移动 $(2h,h)$ 是整格置换，中心协方差为零矩阵。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 分两步时，偏移核在 $0,1,2$ 的权重为 $1/3,1/2,1/6$，平均 $5/6$。按独立和的方差，结果为 $(1/3)(2/3)+(1/2)(1/2)=17/36$，单位 $h^2$。一步走完只在 $0,1$，权重为 $1/6,5/6$，得到 $5/36$，比两步少 $1/3$。每步以先前混合结果为输入，因此各路径的权重要相乘再按总偏移合并；直接相加不会得到正规化的正确合成核。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_gaussian_two_point_sources_and_spatial_mode_information.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+两个密度与 $g_\sigma(y)$ 的比分别为 $e^{-d^2/(8\sigma^2)}e^{yd/(2\sigma^2)}$ 和 $e^{-d^2/(8\sigma^2)}e^{-yd/(2\sigma^2)}$。等权平均得到双曲余弦，对 $d$ 为偶函数。若 $v=d^2>0$，有 $\partial_v\log p=(2d)^{-1}\partial_d\log p$，故
+$$
+ \mathcal I_v=\frac{\mathcal I_{\rm dir}(d)}{4d^2}
+       \longrightarrow \frac1{32\sigma^4}.
+$$
+两种参数在零点处不是具有非零导数的正则换元，因此一个信息有正极限、另一个趋零并不矛盾。在正参数范围内它们仍由链式法则严格相连。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+取 $z=y/(\sqrt2\sigma),t=s/(2\sqrt2\sigma)$。生成式的前三项是 $1+2zt+(4z^2-2)t^2/2$。换成归一基后，振幅系数分别为
+$$
+ e^{-s^2/(8\sigma^2)}
+       \left(1,\ \frac{s}{2\sigma},\
+                \frac{(s/(2\sigma))^2}{\sqrt2}\right).
+$$
+令 $\lambda=s^2/(4\sigma^2)$，平方给 $e^{-\lambda}(1,\lambda,\lambda^2/2)$。$s$ 取反会改奇数模态振幅的符号、保留偶数模态；单独记录各正交模态的概率只看平方模，不能读取这个符号。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+用两类 Fisher 公式相除，
+$$
+ \frac{\mathcal I_{\rm bin}}{\mathcal I_{\rm mode}}
+      =\frac{\lambda}{e^\lambda-1}
+      =1-\frac{\lambda}{2}+O(\lambda^2).
+$$
+双源时漏判就是 $N$ 次独立试验都给 $J=0$，概率为 $e^{-N\lambda}$。它等于 $e^{-1}$ 当且仅当 $N\lambda=1$，即 $d=4\sigma/\sqrt N$。在理想单源、中点已知且背景为零的假设里，这条规则不会报出非零模态；引入背景后不再如此。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+由 $Y=Z\pm d/2$，$\mathbb EY^2=\sigma^2+d^2/4$，故 $\widehat{d^2}=4(\overline{Y^2}-\sigma^2)$ 无偏。四阶矩为 $3\sigma^4+(3/2)\sigma^2d^2+d^4/16$，所以
+$$
+ \operatorname{Var}(\widehat{d^2})
+    =\frac{16}{N}(2\sigma^4+\sigma^2 d^2).
+$$
+小间距时，平方间距的标准差是 $O(\sigma^2/\sqrt N)$；令真实 $d^2$ 与这项同一量级，相应 $d$ 的量级为 $\sigma N^{-1/4}$。估计值可能小于零，直接开平方会引入额外边界处理；此处只比较无偏平方量的波动，没有证明所有直接成像估计器都达不到某个下界。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+对任一输出，记两条件概率为 $p_+,p_-$。加权 Cauchy–Schwarz 给
+$$
+ \frac{[\theta p_+'+(1-\theta)p_-']^2}{\theta p_++(1-\theta)p_-}
+ \le \theta\frac{(p_+')^2}{p_+}
+      +(1-\theta)\frac{(p_-')^2}{p_-}.
+$$
+零概率按各自支持上的信息处理，或先对非零项应用不等式再取极限。对输出求和即得标签遗忘不增信息。每个条件的光学上界仍为 $1/(4\sigma^2)$，因为两源位移对 $d$ 的导数大小仍是 $1/2$。Hermite–Gaussian 测量在 $s=\pm d/2$ 的模态概率恰相同，所以不管固定混合权是哪一个，这个输出仍是均值 $d^2/(16\sigma^2)$ 的 Poisson 分布，达到同一上界。这里固定的是两源几何中点，并不是未知的不等亮度光学质心。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章](27_mode_misalignment_crossover_and_two_reference_identifiability.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+第一组两位移是 $3,1$，均值 $\{9/4,1/4\}$；第二组两位移是 $3,-1$，Poisson 均值仍为 $\{9/4,1/4\}$。标签等权，完整分布确实一致。反射给例如 $(c,d)=(-2,2)$，两位移变为 $-1,-3$，计数也相同。三组参数的光学振幅不必相同，无法分辨特指当前的单基准模态编号测量。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+两参考给 $4\sigma^2\mu_1=(c+h)^2+d^2/4$、$4\sigma^2\mu_2=(c-h)^2+d^2/4$，故
+$$
+ c=\frac{\sigma^2}{h}(\mu_1-\mu_2),\qquad
+ d^2=8\sigma^2(\mu_1+\mu_2)-4(c^2+h^2).
+$$
+每批若有 $N$ 个独立光子，且两批相互独立，$\widehat c=(\sigma^2/h)(\bar J_1-\bar J_2)$ 的方差是
+$$
+ \operatorname{Var}(\widehat c)=
+  \frac{\sigma^4}{Nh^2}\big[\operatorname{Var}J_1+\operatorname{Var}J_2\big],
+ \qquad
+ \operatorname{Var}J_j=\mu_j+\frac{(c-b_j)^2d^2}{16\sigma^4}.
+$$
+两组模态计数本身的方差随 $h$ 变化，尤其在理想全模态模型中大 $h$ 时方差和为 $O(h^2)$，不能只看式外的 $h^{-2}$ 就说精度无限提高。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+写 $T=J-\lambda$，则 $C_1=T,\ C_2=T^2-T-\lambda$。从 Poisson 的中心矩母函数 $\mathbb E e^{zT}=\exp[\lambda(e^z-1-z)]$ 求得 $\mathbb ET=0$、$\mathbb ET^2=\mathbb ET^3=\lambda$、$\mathbb ET^4=3\lambda^2+\lambda$。于是
+$$
+ \mathbb EC_1^2=\lambda,\quad
+ \mathbb EC_1C_2=\lambda-\lambda=0,\quad
+ \mathbb EC_2^2=2\lambda^2 .
+$$
+两正交项的平方加权分别给 $(\lambda'')^2/\lambda$、$2(\lambda')^4/\lambda^2$。将 $\lambda'=\Delta/(2\sigma^2),\lambda''=1/(2\sigma^2)$ 代入，并乘 $d^2/16$，得到 (27.3) 所列系数。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+三个相对比例 $1/(1+4\gamma^2)$ 分别是 $1,1/2,1/5$。在 $\gamma=1/2$ 时，一源的位移恰为零，另一源的位移为 $d$，所以非零模态的领先概率为 $d^2/(8\sigma^2)$。但在对 $d$ 求偏导时偏移 $\Delta$ 固定，两源位置分别以 $\pm1/2$ 变化，而不是一源永远停在参考点。非零概率的领先偏导仍为 $d/(8\sigma^2)$，与精确对准相同；概率变为原来的两倍，Fisher 商 $(p')^2/p$ 就减半。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$p_1=\mu+O(d^4)$，$\nabla_{\Delta,d}p_1=\nabla\mu+O(d^3)$，其中 $\nabla\mu=(\Delta/(2\sigma^2),d/(8\sigma^2))^T$。$n=0$ 的信息项为 $O(d^2)$；对 $n\ge2$，对任一坐标方向用 (27.4) 证明中的带标签尾界，对 $\Delta$ 时只把 $\lambda'^2=\lambda/(4\sigma^2)$ 换为 $\lambda/\sigma^2$，所以每个对角项仍是 $O(d^2)$，非对角项由 Cauchy–Schwarz 也受同阶控制。只有 $n=1$ 的矩阵 $\nabla\mu\nabla\mu^T/\mu$ 留下主项：
+$$
+ \lim\mathcal I_{\Delta,d}
+ =\frac{1}{\sigma^2(\gamma^2+1/4)}
+    \begin{pmatrix}\gamma^2&\gamma/4\\ \gamma/4&1/16\end{pmatrix}.
+$$
+其秩为一。当 $\gamma\ne0$，偏移方向的领先信息为正，但它和间距方向的领先得分共线；Schur 补 $I_{dd}-I_{d\Delta}^2/I_{\Delta\Delta}$ 的极限为零。此结论并不否定有限非零间距下更高阶数据可能携带额外信息，也不适用于不加条件地把 $\gamma=0$ 的零偏移导数当成可消去的正当干扰参数。
+
+</div>

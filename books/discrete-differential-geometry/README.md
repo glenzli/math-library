@@ -64,6 +64,15 @@
 48. [多面体的棱和顶点曲率怎样变成局部测度，为什么凸逼近时它们会收敛](48_local_steiner_curvature_measures_and_hausdorff_continuity.md)
 49. [为了保留曲率方向，怎样把最近点和外法向一起记录并证明各向异性积分收敛](49_position_normal_support_measures_and_anisotropic_curvature.md)
 
+50. [给定每个点应该分到的面积，怎样求出幂图的权重](50_prescribed_mass_power_diagrams_and_concave_dual.md)
+51. [每个单元的点向质心移动，为什么能量下降，一维时又能多快收敛](51_centroidal_voronoi_energy_descent_and_interval_lloyd.md)
+
+52. [把三角形摊开时，为什么 Dirichlet 能量减掉有向面积就是共形误差](52_triangle_conformal_distortion_and_signed_area.md)
+53. [只钉住一条边的两个端点，怎样把曲面尽可能共形地铺开，又为何不能保证不重叠](53_anchored_least_squares_conformal_flattening_and_holonomy.md)
+
+54. [一个三角形被拉成椭圆后，为什么 Beltrami 系数能同时记住长短轴比和主方向](54_discrete_beltrami_coefficients_and_anisotropic_tensor.md)
+55. [给每个三角形指定各向异性后，怎样求出最接近的整体参数图，又为何局部要求未必能够拼接](55_weighted_beltrami_least_squares_anchors_and_length_holonomy.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -103,3 +112,9 @@
 第四十六章以删点角不增和高度极值唯一性证明非退化 Fenchel 等号、凸顶点及边界顺序；第四十七章由反演星共球传播及离散高度 Euler 指标，证明一般位置零圆角 Willmore 能量的全局凸内接刚性。
 
 第四十八、四十九章以最近点外管推前和三个厚度逆插值建立局部Steiner曲率测度、凸体Hausdorff弱连续；保留位置–法向联合支持测度、核对光滑主曲率和各向异性收敛，再由偏移边界散度推出三项Minkowski恒等式。
+
+第五十、五十一章用凹对偶和共享边的图 Laplace 雅可比研究指定质量幂图的存在唯一性；再由质心恒等式证明两种 Lloyd 交替优化的能量下降，并在一维均匀模型精确计算迭代谱及全局最优能量。
+
+第五十二、五十三章从逐面 Dirichlet 能量与有向面积之差导出精确 Cauchy–Riemann 残差、轴比公式和边界消去；再建立边锚定最小二乘共形映射正定性、角缺失障碍，并计算等边三角形帽解和零误差双重覆盖反例。
+
+第五十四、五十五章由仿射复导数推导 Beltrami 轴比及主向、行列式一正定张量；再证明各向异性共形残差与加权刚度、锚边最小二乘正定性及长度比闭路相容条件，构造三面扇的显式不可积反例。

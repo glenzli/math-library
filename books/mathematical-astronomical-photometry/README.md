@@ -31,6 +31,16 @@
 23. [微移解得开，为什么噪声还可能把它冲掉](23_dither_variance_optimal_phases_and_calibration.md)
 24. [未分辨随机星源的点扩散图像与亮度协方差](24_unresolved_marked_poisson_star_field_and_psf_covariance.md)
 25. [光子阶乘累积量与表面亮度涨落的尺度](25_photon_factorial_cumulants_and_surface_brightness_fluctuations.md)
+26. [两份曝光的交叉协方差，怎样无偏地估出星野涨落](26_split_exposure_covariance_estimator_and_finite_sample_variance.md)
+27. [知道总光子数后，分曝光标签还提供信息吗](27_pooled_photon_factorials_and_variance_reduction.md)
+28. [天文观测不是整点打卡时，如何给一段周期信号公平打分](28_weighted_floating_mean_periodogram_and_fixed_frequency_null.md)
+29. [周期图上两个峰几乎一样时，是真有两个周期还是采样造成的](29_periodogram_spectral_window_aliases_and_scan_significance.md)
+30. [两次观测隔了很久，中间到底漏掉多少圈](30_transit_ephemerides_epoch_aliases_and_gap_cost.md)
+31. [一条很慢的凌星计时波，有多少会被直线吃掉](31_detrended_transit_timing_and_long_period_sensitivity.md)
+32. [圆轨道接触几何与恒星密度反演](32_circular_transit_contact_geometry_and_stellar_density.md)
+33. [短时长光度偏心效应与密度偏差](33_photoeccentric_density_shift_and_short_transit_error.md)
+34. [第三十四章　只比较两种颜色，为什么就能得到一个黑体温度](34_blackbody_color_temperature_and_ordered_bandpasses.md)
+35. [第三十五章　星光既可能因为温度较低而偏红，也可能沿途被削弱，能不能区分](35_three_band_planck_curvature_and_reddening_identifiability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -45,3 +55,13 @@
 第十八章由有限星面平均求点透镜的偏心缩放与亮度矩；第十九章用局部折叠模型求第一接触指数，并由 Abel 积分恢复条带。
 
 第二十章从点透镜双像求未分辨光心并区分混光基线；第二十一章推导天体测量椭圆，用自行剖面识别爱因斯坦角。
+
+第二十二、二十三章区分微移采样的频谱辨识与估计方差；第二十四至二十七章由随机星源的点扩散图像走到光子涨落、交叉曝光协方差与合并计数的精确误差。
+
+第二十八章从加权最小二乘推导浮动均值周期图和固定频率零分布；第二十九章区分谱窗、错时后的精确混叠和频率扫描误报。
+
+第三十章从单条带权凌星历表走到跨观测空档的未知圈数，定量区分编号混叠和给定编号的外推误差；第三十一章剔除直线历表再做周期检测，求长周期在两个相位上不同的弱化幂次。
+
+第三十二章从圆轨道的两对接触时长反演尺度与密度；第三十三章用椭圆轨道的局部展开说明速度造成的密度偏差、接触偏移及偏心率下界。
+
+第三十四章证明理想黑体两色温度对逆温度的单调性，推广至分离的宽带积分并给出灵敏度；第三十五章在仿射消光的三频模型中用 Planck 曲率证明三参数识别，区分冷热端退化、噪声与额外频带检验。

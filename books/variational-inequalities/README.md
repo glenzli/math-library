@@ -32,6 +32,8 @@
 23. [圆形输入让球面 stop 持续转动：周期相位与耗散的锐阈值](23_ball_stop_circular_periodic_response_and_contraction.md)
 24. [标量 play 的嵌套回返记忆、擦除与初值遗忘](24_scalar_play_nested_reversal_wiping_and_return_point_memory.md)
 25. [正 stop 谱叠加：凹加载曲线与闭回线耗散谱](25_positive_stop_superposition_loading_curves_and_work_spectra.md)
+26. [把连续的迟滞阈值换成有限档，为什么误差不必随转折次数涨](26_stop_threshold_lipschitz_and_transport_discretization.md)
+27. [只看一次加载不够，有限次嵌套反转能把阈值谱看清多少](27_nested_reversals_and_exact_stop_spectrum_observability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +48,5 @@
 第十八章从固定球上的形变导出 Weiss 单调公式，证明放大极限二次齐次；第十九章分类平面轮廓，以 Monneau 距离固定奇异轮廓的矩阵，并得到接触集密度结论。
 
 第二十章比较两套追赶投影网格，证明移动凸约束下的扫掠过程及一致误差界；第二十一章计算标量 play、stop 的剪裁、储能和稳定回线功。
+
+第二十六章以阈值的统一 Lipschitz 界控制 stop 谱离散化；第二十七章用有限嵌套反转构造阈值试验，从而辨认全历史输出距离。

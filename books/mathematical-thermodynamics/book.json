@@ -134,6 +134,76 @@
       "title": "第二十四章　接触线也要付费时，小液滴还能不能贴住墙"
     },
     {
+      "id": "gravity-meniscus-and-young-contact-height",
+      "file": "25_gravity_meniscus_and_young_contact_height.md",
+      "title": "第二十五章　液面贴上竖直的墙，能升到多高"
+    },
+    {
+      "id": "parallel-plate-meniscus-area-and-width-asymptotics",
+      "file": "26_parallel_plate_meniscus_area_and_width_asymptotics.md",
+      "title": "第二十六章　两面墙之间，平均上升多少不必先算出液面"
+    },
+    {
+      "id": "one-phase-stefan-melting-and-latent-heat-balance",
+      "file": "27_one_phase_stefan_melting_and_latent_heat_balance.md",
+      "title": "第二十七章　一整块冰从一端加热，为什么融化厚度按时间的平方根增长"
+    },
+    {
+      "id": "two-phase-stefan-similarity-and-cold-side-heat",
+      "file": "28_two_phase_stefan_similarity_and_cold_side_heat.md",
+      "title": "第二十八章　固体本来比熔点冷，还要分走多少界面热流"
+    },
+    {
+      "id": "planar-freezing-front-stability",
+      "file": "29_directional_freezing_morphological_stability_and_capillary_cutoff.md",
+      "title": "第二十九章　凝固前沿上的凸起，为什么有些会长大而有些会磨平"
+    },
+    {
+      "id": "spherical-freezing-front-mode-stability",
+      "file": "30_spherical_freezing_shape_modes_and_radius_instability.md",
+      "title": "第三十章　球形晶粒可以保持圆，却留不住原来的大小"
+    },
+    {
+      "id": "onsager-thermoelectric-power-efficiency-and-tight-coupling",
+      "file": "31_onsager_thermoelectric_power_efficiency_and_tight_coupling.md",
+      "title": "第三十一章　同一个热电发电器，最大功率和最高效率为什么不在同一个负载"
+    },
+    {
+      "id": "thermoelectric-network-schur-reduction-and-coupling-bound",
+      "file": "32_thermoelectric_network_schur_reduction_and_coupling_bound.md",
+      "title": "第三十二章　把许多热电元件接起来，耦合能超过其中最强的吗"
+    },
+    {
+      "id": "endoreversible-power-and-carnot-limit",
+      "file": "33_endoreversible_heat_engine_power_and_carnot_limit.md",
+      "title": "第三十三章　热机内部没有熵产，为什么最高功率仍达不到 Carnot 效率"
+    },
+    {
+      "id": "heat-leak-efficiency-power",
+      "file": "34_heat_leak_maximum_efficiency_and_power_tradeoff.md",
+      "title": "第三十四章　有一条不做功的热路时，为什么慢到极限反而最浪费"
+    },
+    {
+      "id": "brownian-harmonic-protocols-and-gaussian-dissipation",
+      "file": "35_brownian_harmonic_protocols_and_gaussian_dissipation.md",
+      "title": "第三十五章　移动或放松一个热陷阱，怎样在规定时间里少做无用功"
+    },
+    {
+      "id": "nonnegative-stiffness-fastest-expansion-and-clipped-optimum",
+      "file": "36_nonnegative_stiffness_fastest_expansion_and_clipped_optimum.md",
+      "title": "第三十六章　陷阱不许反转时，怎样尽快放宽一团热涨落"
+    },
+    {
+      "id": "schottky-peaks-degeneracy-and-separated-thermal-scales",
+      "file": "37_schottky_peaks_degeneracy_and_separated_thermal_scales.md",
+      "title": "第三十七章　为什么一次升温过程中可能遇到好几个热容峰"
+    },
+    {
+      "id": "heat-capacity-inverse-finite-spectra-and-temperature-window",
+      "file": "38_heat_capacity_inverse_finite_spectra_and_temperature_window.md",
+      "title": "第三十八章　只测量热容，能够恢复一个系统的能级吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

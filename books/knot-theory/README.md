@@ -66,6 +66,15 @@
 49. [一棵准树怎样变成另一棵准树，为什么总能先成对切换两条边](49_ribbon_quasi_tree_delta_matroids_and_principal_pivots.md)
 50. [给准树随机加权，为什么亏格分布竟然等价于若干独立的硬币](50_weighted_quasi_tree_determinantal_inclusion_and_size_laws.md)
 
+51. [只把一部分边变为对偶边，闭曲面的亏格怎样从两个状态的边界读出](51_partial_dual_permutations_and_genus_rank.md)
+52. [平面图的部分对偶为什么只读出图的连通秩，Theta 图又怎样否定实根猜想](52_planar_partial_dual_matroid_connectivity_and_theta_polynomials.md)
+
+53. [四个端点的有理缠结为什么能用一条整数斜率表示，二层分支覆盖又怎样拼成透镜空间](53_rational_tangle_pillowcase_slopes_and_lens_double_covers.md)
+54. [都是五阶一阶同调的二层分支覆盖，为什么分式链接数还能分辨两个纽结](54_lens_space_torsion_linking_form_and_two_bridge_distinction.md)
+
+55. [挠链接型为什么一定非退化，又怎样由一个四维整数交数矩阵的逆读出](55_bockstein_linking_pairing_and_intersection_matrix.md)
+56. [如果纽结能在四维球中张成圆盘，为什么它的二层覆盖必须有一个自正交的挠子群](56_slice_double_cover_rational_ball_linking_metabolizer.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -107,3 +116,9 @@
 第四十七、四十八章由定向花束的整数交叉同调格证明弦交错秩、边界零度及零一主子式；再用普通生成树的半边边界置换重标号，逐项证明一般定向带状图的多变量准树行列式及亏格、括号特殊值。
 
 第四十九章以主元输入输出交换证明全部主子式及零度的对称差公式，推出准树偶 delta 拟阵交换、任意准树重标号；第五十章建立加权切换包含核和正负相关反例，再用树边零块证明真正亏格多项式负实根分解及独立 Bernoulli 亏格分布。
+
+第五十一、五十二章建立部分对偶的半边置换、对称差作用及互补主矩阵亏格公式，证明无内部缺项；平面情形化为图matroid连通函数，刻画零亏格块和Theta精确多项式，并与准树实根性区分。
+
+第五十三、五十四章用平凡二弧缠结的实心环面覆盖、pillowcase 整数斜率及端点配对构造有理链环的透镜二层覆盖；再由实际子午圆盘与二链计算挠链接型、模平方必要条件和同行列式而不同纽结的实例。
+
+第五十五、五十六章用 Bockstein 与 Poincaré 对偶证明三维挠链接型完美性，推导四维边界负逆交数矩阵；再从切片圆盘双覆盖模二链传递、相对长正合列与上同调自然性推出有理同调球边界代谢子群及平方行列式之外的障碍。

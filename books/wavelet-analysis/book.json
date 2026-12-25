@@ -154,6 +154,16 @@
       "title": "第二十八章　在小波包树上寻找最佳基：可加成本与严格预算"
     },
     {
+      "id": "cycle-spinning-and-shift-equivariant-denoising",
+      "file": "29_cycle_spinning_and_shift_equivariant_denoising.md",
+      "title": "第二十九章　同一段数据平移一格，去噪结果为什么不该变样"
+    },
+    {
+      "id": "parseval-shrinkage-and-analysis-proximal-certificates",
+      "file": "30_parseval_shrinkage_and_analysis_proximal_certificates.md",
+      "title": "第三十章　冗余小波先阈值再合成，为什么未必解了分析范数优化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

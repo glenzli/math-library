@@ -134,6 +134,86 @@
       "title": "第二十四章　光瞳相位差方差与小像差时的传递函数"
     },
     {
+      "id": "circular-pupil-defocus-and-cutoff-scaling",
+      "file": "25_circular_pupil_defocus_and_cutoff_scaling.md",
+      "title": "第二十五章　圆孔离焦时，接近截止的条纹为何又接近理想反差比例"
+    },
+    {
+      "id": "weighted-contrast-focus-and-aberration-projection",
+      "file": "26_weighted_contrast_focus_and_aberration_projection.md",
+      "title": "第二十六章　按哪一段条纹对焦，决定应补多少二次相位"
+    },
+    {
+      "id": "circular-pupil-encircled-energy-and-long-tails",
+      "file": "27_circular_pupil_encircled_energy_and_long_tails.md",
+      "title": "第二十七章　圆孔点像有清楚的第一暗环，为什么平均半径却可能是无限的"
+    },
+    {
+      "id": "apodized-pupil-rms-width-and-dirichlet-ground-state",
+      "file": "28_apodized_pupil_rms_width_and_dirichlet_ground_state.md",
+      "title": "第二十八章　让瞳孔边缘渐暗，哪一种幅度能让均方光斑最窄"
+    },
+    {
+      "id": "zernike-disk-orthogonality-and-aberration-projection",
+      "file": "29_zernike_disk_orthogonality_and_aberration_projection.md",
+      "title": "第二十九章　在圆光瞳上，怎样把倾斜、离焦和高阶像差真正分开"
+    },
+    {
+      "id": "zernike-fourier-bessel-transform-and-focus-diversity",
+      "file": "30_zernike_fourier_bessel_transform_and_focus_diversity.md",
+      "title": "第三十章　为什么一张对焦照片看不出某些像差的一阶符号"
+    },
+    {
+      "id": "gaussian-speckle-and-detector-averaging",
+      "file": "31_gaussian_speckle_siegert_relation_and_detector_averaging.md",
+      "title": "第三十一章　粗糙面上的亮暗颗粒，为什么多看几个像素也未必能平均掉"
+    },
+    {
+      "id": "speckle-exposure-and-shot-noise",
+      "file": "32_speckle_exposure_kernel_shot_noise_and_correlation_recovery.md",
+      "title": "第三十二章　把曝光时间拉长，怎样从斑点变淡读出场的涨落"
+    },
+    {
+      "id": "transport-of-intensity-phase-inversion",
+      "file": "33_transport_of_intensity_and_weighted_phase_inversion.md",
+      "title": "第三十三章　只看到明暗时，怎样从焦点前后的变化恢复光的相位"
+    },
+    {
+      "id": "symmetric-defocus-blind-frequencies",
+      "file": "34_symmetric_defocus_contrast_transfer_and_blind_frequencies.md",
+      "title": "第三十四章　两张离焦照片能放大相位，却也可能刚好漏掉一圈细节"
+    },
+    {
+      "id": "paraxial-wigner-marginals-and-exact-quadratic-transport",
+      "file": "35_paraxial_wigner_marginals_and_exact_quadratic_transport.md",
+      "title": "第三十五章　光束的一条边向哪走，能不能用同一张图看到位置和方向"
+    },
+    {
+      "id": "beam-second-moments-emittance-and-finite-focus",
+      "file": "36_beam_second_moments_emittance_and_finite_focus.md",
+      "title": "第三十六章　光束越收越窄时，最小的束腰为什么不一定在焦距处"
+    },
+    {
+      "id": "paraxial-lens-transform-hermite-gaussian-modes-and-gouy-phase",
+      "file": "37_paraxial_lens_transform_hermite_gaussian_modes_and_gouy_phase.md",
+      "title": "第三十七章　把发散的光束缩回同一尺度，Gouy 相位就变成振子谱"
+    },
+    {
+      "id": "laguerre-gaussian-vortex-basis-and-interference-rotation",
+      "file": "38_laguerre_gaussian_vortex_basis_and_interference_rotation.md",
+      "title": "第三十八章　涡旋模的圆环不会转，两种角向模的干涉条纹却会"
+    },
+    {
+      "id": "fresnel-halfplane-edge-and-oscillatory-tail",
+      "file": "39_fresnel_halfplane_edge_and_oscillatory_tail.md",
+      "title": "第三十九章　笔直的遮光边缘，为什么不能给出一条笔直的明暗分界"
+    },
+    {
+      "id": "fresnel-disk-aperture-babinet-and-poisson-spot",
+      "file": "40_fresnel_disk_aperture_babinet_and_poisson_spot.md",
+      "title": "第四十章　为什么一块圆形不透明遮挡的影子正中间会有亮点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

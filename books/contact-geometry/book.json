@@ -264,6 +264,26 @@
       "title": "第五十章　高阶 ECH 容量为什么恢复面积，而最优格路径本身又会逼近力矩区域的形状"
     },
     {
+      "id": "disjoint-ball-ech-capacity-triangular-allocation-and-packing",
+      "file": "51_disjoint_ball_ech_capacity_triangular_allocation_and_packing.md",
+      "title": "第五十一章　几只互不相交的辛球怎样分配 ECH 序号，什么时候体积障碍已足够"
+    },
+    {
+      "id": "weighted-ball-union-capacity-lattice-asymptotics",
+      "file": "52_weighted_ball_union_capacity_lattice_asymptotics.md",
+      "title": "第五十二章　球面积参数不等时，容量首项怎样恢复总体积，次项又为何取决于整数共振"
+    },
+    {
+      "id": "legendrian-minus-one-surgery-stein-handles-and-linking-matrix",
+      "file": "53_legendrian_minus_one_surgery_stein_handles_and_linking_matrix.md",
+      "title": "第五十三章　一条 Legendrian 纽结怎样变成四维 Stein 二手柄，为什么接触负一手术要减在接触标架上"
+    },
+    {
+      "id": "stein-rotation-chern-class-d3-and-lens-spin-c-structures",
+      "file": "54_stein_rotation_chern_class_d3_and_lens_spin_c_structures.md",
+      "title": "第五十四章　相同的光滑手术框架为什么仍能得到不同的接触平面场，旋转数又怎样进入四维 Chern 数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

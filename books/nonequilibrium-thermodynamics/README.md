@@ -28,6 +28,19 @@
 20. [熵耗散路径比较的局限及平方根能量替代](20_path_comparison_limits_and_square_root_entropy_bounds.md)
 21. [时变可逆生成元及共平衡熵收缩](21_time_dependent_reversible_generators_and_entropy_contraction.md)
 22. [移动平衡的熵跟踪与滞后界](22_moving_equilibrium_entropy_tracking_and_lag_bounds.md)
+23. [缓慢移动平衡，滞后的第一项怎样求](23_adiabatic_markov_tracking_and_thermodynamic_metric.md)
+24. [每一刻都满足详细平衡，过完整周期却能出现净流](24_periodic_markov_currents_and_no_pumping.md)
+
+25. [边界不断补入和取走粒子，为什么密度剖面仍是一条直线](25_open_exclusion_density_current_and_entropy_production.md)
+26. [两点相距很远，为什么稳态仍不等于局部独立](26_open_exclusion_long_range_covariance_and_green_kernel.md)
+27. [过程可以离平衡很远，为什么指数平均仍能读出自由能差](27_driven_finite_gibbs_protocols_jarzynski_and_crooks.md)
+28. [指数平均明明精确，为什么做了很多次实验还是可能估不准](28_exponential_work_estimator_path_overlap_and_quench_variance.md)
+29. [分布看起来一动不动，怎样从轨迹发现里面还有环流](29_ornstein_uhlenbeck_stationarity_circulation_and_entropy.md)
+30. [让轨迹旋转起来，为什么平均值可能比等它静下来更准](30_nonreversible_gaussian_temporal_averages_and_variance_tradeoff.md)
+31. [从涨落和响应的频域差额测热率](31_ou_fluctuation_response_violation_and_heat_spectrum.md)
+32. [逐频总耗散的符号与单坐标观测的盲区](32_ou_spectral_trace_positivity_and_partial_observations.md)
+33. [一个周期的两种绕法，为什么只改动倾斜特征式的常数项](33_periodic_jump_cycle_characteristic_polynomial_and_cumulants.md)
+34. [先顺走一圈还是先逆走一圈，为什么不决定花多久](34_completed_winding_first_passage_time_and_direction_independence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +53,15 @@
 第十九章以齐次熵的参照值变分式比较不同平衡测度及电导下的修正常数；第二十章证明逐边对数耗散路径比较的局限，并通过平方根能量及 Gross 型常数获得全正密度的熵衰减界。
 
 第二十一章比较时变可逆链的累积耗散界与跨时间窗收缩；第二十二章推导移动平衡的平方根熵跟踪及二态周期滞后。
+
+第二十三章解零总质量的生成元方程，给出缓慢驱动的滞后及周期熵产首项；第二十四章由累计流的无散条件推出无泵浦判据，并构造一个详细平衡的三角形协议产生周期环流。
+
+第二十五章由边上的正反速率差推出开边界排斥链的精确平均扩散、恒流与储槽熵产；第二十六章用相邻占据的递推求长程协方差，辨认涨落里的 Dirichlet Green 核。
+
+第二十七章用有限驱动路径区分功和热、证明非平衡做功等式；第二十八章核对指数平均的相对方差及分段充分平衡的代价。
+
+第二十九章由高斯 OU 的正向和倒放核得到稳态环流与熵产生率；第三十章精确比较不可逆环流下线性时间平均的误差、均值松弛和熵代价，并给出不改善的径向读数。
+
+第三十一章通过稳态涨落谱和线性响应之差读出逐坐标热率；第三十二章证明总偏离的逐频非负性，并给出单通道无法判断总耗散的反例。
+
+第三十三章以整圈置换求周期跳链净绕圈的特征式、均流与涨落；第三十四章用两支停止鞅求完整绕行的时间与方向分布，并拆分方向噪声和时钟噪声。

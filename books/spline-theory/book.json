@@ -169,6 +169,16 @@
       "title": "第三十一章　周期 P 样条的平滑增益，不仅取决于差分，还取决于如何采样"
     },
     {
+      "id": "periodic-pspline-uniform-continuum-limit",
+      "file": "32_periodic_pspline_uniform_continuum_limit.md",
+      "title": "第三十二章　固定频率的增益趋稳，能推出整条周期样条也趋稳吗"
+    },
+    {
+      "id": "periodic-pspline-trace-scaling-and-resolved-bandwidth",
+      "file": "33_periodic_pspline_trace_scaling_and_resolved_bandwidth.md",
+      "title": "第三十三章　网格不断变密，平滑后还剩多少有效自由度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

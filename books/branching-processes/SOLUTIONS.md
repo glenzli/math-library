@@ -1576,3 +1576,204 @@ $$
 固定 $t>0$ 时由（38.6）有每个家系存活概率 $q_{n,j}=O(1/n)$。并集上界给至少一个存活的概率至多 $k_nq_{n,j}=O(k_n/n)\to0$。在其补事件上总规模恒为零，所以 $P(S^{(n)}_j/n>\epsilon)\le P(S^{(n)}_j>0)\to0$ 对任意 $\epsilon>0$ 成立，即总规模除以 $n$ 依概率趋零，因而分布极限也为零点质量。
 
 </div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$\mathbb E e^{-(\log4)L}=(1/2)(1/2)+(1/2)(1/4)=3/8$，乘 $m=2$ 得 $3/4$。在 $t=2$，前面的因子 $e^{ut}$ 为 $16$，故 $\mathbb EB_j(2)\le16(3/4)^j$。从 $j=0$ 求和得总期望至多 $16/(1-3/4)=64$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+固定点方程是 $q=1/4+(3/4)q^2$，两根为 $1/3$ 和 $1$，故最终变空概率为最小根 $1/3$。定时时长与连续指数时长都正且有限，并满足命题 40.1。它们只为代际树添日期，不改变某份对象是否有后代，所以有限树事件及其概率完全相同。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+对每个固定 $j$，$S_{j+1}$ 几乎必然有限，故 $\mathbb P(S_j\le t<S_{j+1})\le\mathbb P(S_{j+1}>t)\to0$。式（40.3）中每一项至多 $m^j$，而 $\sum_j m^j<\infty$，故可将极限交换到无穷求和内部，得到 $M(t)\to0$。正是交换极限这一步需要可和的控制。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$M(2.3)=3^{\lfloor2.3\rfloor}=9$，$M(3)=3^3=27$；按出生、离开发生时的定义，时刻 3 已经计入新一代。在 $k\le t<k+1$，$3^{-t}M(t)=3^{k-t}$，从 1 下降并趋近 $1/3$；到下一个整数再跳回 1。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+代入 $\overline G(t)=e^{-rt}$、$G(ds)=re^{-rs}ds$，并乘 $e^{rt}$，得到 $H(t)=1+mr\int_0^tH(u)\,du$，其中 $H(t)=e^{rt}M(t)$。这个恒等式与局部有界性先给 $H$ 连续，再给 $H'(t)=mrH(t),H(0)=1$。故 $H(t)=e^{mrt}$，还原为 $M(t)=e^{r(m-1)t}$。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$L>0$ 使 $u\mapsto e^{-uL}$ 对每份时长严格下降；用有界收敛可知其期望连续且从 1 降到 0。因 $m>1$，与 $1/m$ 相交恰一次，且交点在正数处。倾斜均值 $b_\alpha=m\mathbb E[L e^{-\alpha L}]$，被 $m/(e\alpha)$ 控制，因为 $s e^{-\alpha s}$ 的最大值为 $1/(e\alpha)$；不要求原始时长均值有限。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$3\mathbb Ee^{-\alpha L}=6/(2+\alpha)=1$，故 $\alpha=4$。倾斜密度为 $3e^{-4s}2e^{-2s}=6e^{-6s}$，所以 $b_\alpha=1/6$。式（41.3）的常数是 $(1-1/3)/(4/6)=1$；年龄的极限分布函数为 $1-e^{-6a}$（$a\ge0$）。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+方程为 $e^{-\alpha}+e^{-\sqrt2\alpha}=1$。若两时长都为同一步长 $d>0$ 的整数倍，它们的比值必有理，但 $\sqrt2$ 无理。所以是否有密度不是关键；两份正概率时长没有公共格距，倾斜后仍然如此，因此可用非格点极限。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$\alpha=\log2$。在 $t=k$，归一化均值为 1，刚更替，尚存对象年龄都为 0；在 $t=k+1/2$，归一化均值为 $2^{-1/2}$，仍是同一代，年龄都为 $1/2$。相位造成的差别对任意 $k$ 都保留，故全时间轴上不能得同一个极限。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+年龄的极限有密度正比于 $e^{-\alpha s}\overline G(s)$，所以均值为
+$$
+ \frac{\int_0^\infty s e^{-\alpha s}\overline G(s)\,ds}
+      {\int_0^\infty e^{-\alpha s}\overline G(s)\,ds}.
+$$
+分子至多 $\int_0^\infty s e^{-\alpha s}ds=1/\alpha^2$，分母正且有限，故比值有限。若原时长指数速率 $r$，极限年龄是指数速率 $\alpha+r=mr$，均值 $1/(mr)$。
+
+</div>
+
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+一代后 $B$ 型生存当且仅当产生两个同型子代，故 $q_1=1/2$。$A$ 型无子代需同时同型计数为零且没有产生 $B$，故 $p_1=1-1/4=3/4$。递推给 $q_2=1/2-(1/2)^2/2=3/8$。$f(1-p_1)=17/32$、$1-\beta q_1=3/4$，故 $p_2=1-51/128=77/128>3/8$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$0<q_n\le1$，所以倒数增量 $1/[2(1-q_n/2)]$ 在 $[1/2,1]$，且 $q_0^{-1}=1$。累加得 $1+n/2\le1/q_n\le1+n$，取倒数即为所求。界只把 $nq_n$ 的下、上极限夹在 1 与 2 之间；还要用 $q_n\to0$ 推出倒数增量收敛到 $1/2$，再对增量取平均，才得极限 2。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$p_n\sim2\sqrt{1/4}n^{-1/2}=n^{-1/2}$，而 $q_n\sim2/n$，所以 $p_n/q_n\sim\sqrt n/2$。比率虽发散，分子本身仍趋零，因非空事件递减，从 $A$ 起步的永存概率仍为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+指数是 $s/2=3/4$，可选 $\gamma=7/8$，于是倒数下界的累加量是 $n^{7/8}$ 量级，严格超过目标倒数的 $n^{3/4}$ 量级。常数长度只带来有界的倒数增量，不能从 $p_n\le1/(\kappa L)$ 推出与 $n^{-3/4}$ 相冲突的小阶。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+灭绝事件上两个计数都为零，因此条件 $A$ 计数均值为 $1/p_n\sim\sqrt n/(2\sqrt\beta)$，总均值为 $(1+\beta n)/p_n\sim(\sqrt\beta/2)n^{3/2}$。这只是均值的计算，稀少而很大的家系也参与其中；不能把条件均值当成某次家系的实际人数，也不能用两个均值之比代替条件类型比例的分布。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+从类型 2 能走到 2、3、4 三型；常数从末端按 $\sqrt{2C}$ 一路仍为 2，指数为 $2^{-2}=1/4$，故非空概率渐近 $2n^{-1/4}$。类型 4 跨两条等于 1 的边，(43.3) 给期望 $\binom n2$，不是 $n^2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+类型 2 的期望为 $n/4$，类型 3 为 $\binom n2/16\sim n^2/32$。除以 $p_{1,n}^{(3)}\sim n^{-1/4}/\sqrt{2}$，末型条件均值渐近 $(\sqrt{2}/32)n^{9/4}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+截到 3 型的指数为 $1/4$，全链的指数为 $1/16$，差为 $3/16$。常数比中头两条边的贡献消去，余下 $(1/2)^{-(1/8+1/16)}=2^{3/16}$，故所求概率渐近 $2^{3/16}n^{-3/16}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+从类型 1 只能到达 1、2；第 2 条边断开，无论第 3 条边怎样，不能进入高两型。由两型结果，生存概率渐近 $2\sqrt{1/2}\,n^{-1/2}=\sqrt2\,n^{-1/2}$。条件于存活也不可能有类型 4，概率恒为零。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+只保留类型 $i$ 的同型支系，仍是原始的临界二叉家系。因此条件出现概率是 $q_n/p_{i,n}^{(d)}\sim(2/C_i^{(d)})n^{-(1-\alpha_i^{(d)})}$。而类型 $i$ 无条件计数均值为 1，故条件均值是 $1/p_{i,n}^{(d)}\sim n^{\alpha_i^{(d)}}/C_i^{(d)}$。两者的比值（均值除以出现概率）正是 $1/q_n\sim n/2$，即少数真的留下起始型的家系里，该型的条件规模足够大，掩盖多数家系该型缺席的情况。
+
+</div>
+
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$\rho=\sqrt2$，$v=(1,\sqrt2)^\mathsf{T}$，归一化左向量为 $(1/2,1/(2\sqrt2))$。加权鞅恒为 $W^{[A]}=1$，另一类无祖先，故两个相位的向量分别为 $(1,0)$ 和 $(0,1/\sqrt2)$。直接数数，第 $2q$ 代有 $2^q$ 个 $A$，第 $2q+1$ 代有 $2^q$ 个 $B$；分别除对应的 $\rho$ 幂得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+完整转一轮的繁殖倍数为 $24$，所以 $h=3$、$\rho=24^{1/3}$。由 $2v_B=\rho v_A$、$3v_C=\rho v_B$ 给 $v_B=\rho/2$、$v_C=\rho^2/6$，且 $4v_A=\rho v_C$。从单个 $A$ 出发，三期归一化分别为 $(1,0,0)$、$(0,2/\rho,0)$、$(0,0,6/\rho^2)$；它们各与本期 $v$ 的内积为 1。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+两步骨架为单型 Galton–Watson，单祖先的两代子代数以概率 $1/4$ 为 0、以概率 $3/4$ 为 4。均值 3、方差 3，故 $\rho=\sqrt3$。骨架归一化极限 $W$ 的均值 1、方差为 $3/[3(3-1)]=1/2$：这是将每一步的无条件鞅增量方差按几何级数加起来所得。两期极限为 $(W,0)$ 和 $(0,W/\sqrt3)$，因为每代 $A$ 都恒生一个 $B$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+直接平均各代比例：偶期是 1、奇期是 0，故平均为 $1/2$。归一化计数的平均是 $(1/2,1/(2\sqrt2))$，其中 $A$ 的比例为 $\sqrt2/(1+\sqrt2)$，不等于 $1/2$。先求比例把两期当成等量，先求计数平均则保留了每期归一化总量的差别。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+偶期减去奇期为
+$2(W^{[0]}-W^{[1]})(w_{C_0}^\mathsf{T}-w_{C_1}^\mathsf{T})$。
+由于两个向量分别在不相交的非空类上有正坐标，该向量为零只在两个 $W$ 相等时。一个相位族灭绝使其 $W$ 为零，另一族存活使后者为正，不会满足相等。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+生成元为 $\begin{pmatrix}-1&1\\4&-2\end{pmatrix}$。特征根满足 $(\lambda+1)(\lambda+2)-4=0$，主根是 $(-3+\sqrt{17})/2>0$。由左向量的第一坐标方程 $-w_A+4w_B=\lambda w_A$，长期数量比为 $w_B/w_A=(1+\lambda)/4$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$M$ 与 $I$ 可交换，$e^{\beta t(M-I)}=e^{-\beta t}e^{\beta tM}$，展开最后一项就是给 $M^k$ 配 Poisson$(\beta t)$ 权重。不可约性仅需每对类型存在一个正的路径长度 $k$，不要求所有 $k$ 都可达；每个有限 $k$ 的 Poisson 权重严格为正，因此各位置的求和都是正数。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+令 $\lambda=\beta(m-1)>0$。加权鞅在时刻 $s$ 的跳幅为 $e^{-\lambda s}(K-1)$，预测平方变化的速率是 $e^{-2\lambda s}\beta Z(s)E(K-1)^2$。由 $EZ(s)=ze^{\lambda s}$，取期望并从 0 积分到无穷，得极限方差 $z\beta E(K-1)^2/\lambda$。若 $K=2$，结果为 $z$，不为零：即使子代数确定，哪时分枝仍是随机的。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+共享钟的每次跳转都把当时全部的同类型个体换成另一类型，故沿样本路径，比例在 $(1,0)$ 与 $(0,1)$ 间无限切换，不能趋到正的混合比例。对于共同速率为 $\beta$ 的独立钟模型和频率为 $\beta$ 的共享钟模型，第 45.3 节只证明了相同的期望计数矩阵，两个路径分布仍不同。练习 45.1 的异速率模型并不使用那个共同速率均值等式。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+令 $w^\mathsf{T}$ 为 $A$ 的正左向量。由 $\lambda w^\mathsf{T}u=w^\mathsf{T}Au=(\rho(M)-1)w^\mathsf{T}D_\beta u$，可见 $\lambda/(\rho(M)-1)$ 是各 $\beta_i$ 的加权平均，权重与 $w_i u_i>0$ 成正比。因此介于两极值之间；因为 $\rho(M)>1$，乘回 $\rho(M)-1$ 不会翻转不等号。
+
+</div>

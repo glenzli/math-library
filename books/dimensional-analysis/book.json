@@ -129,6 +129,16 @@
       "title": "第二十三章　两个渐近响应的卷积与 Laplace 变换常数"
     },
     {
+      "id": "positive-measure-laplace-tauberian-and-scaled-mass",
+      "file": "24_positive_measure_laplace_tauberian_and_scaled_mass.md",
+      "title": "第二十四章　只看低频变换，什么时候能反推出累计的量"
+    },
+    {
+      "id": "monotone-density-recovery-and-oscillation-obstruction",
+      "file": "25_monotone_density_recovery_and_oscillation_obstruction.md",
+      "title": "第二十五章　累计量的尺度已知道，什么时候才能读出当下速率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

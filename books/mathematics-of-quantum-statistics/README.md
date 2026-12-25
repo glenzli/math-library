@@ -29,6 +29,15 @@
 21. [加权正则玻色积态混合与粒子约化](21_weighted_canonical_bose_product_mixtures_and_reductions.md)
 22. [正则费米初等对称函数与负协方差](22_canonical_fermi_elementary_symmetric_negative_covariance.md)
 23. [正则费米嵌套耦合与负关联](23_canonical_fermi_nested_coupling_and_negative_association.md)
+24. [整块能级的计数，可不可以用几个有效硬币代替](24_fermi_block_count_real_roots_and_bernoulli_representation.md)
+25. [块计数的少见结果，怎样从另一组权下看清楚](25_fermi_block_tilting_and_binomial_concentration.md)
+
+26. [费米粒子总数完全固定，为什么一个小块仍有纠缠熵](26_slater_subsystem_spectrum_and_entropy_variance.md)
+27. [计数特征函数怎样读出一维费米海的纠缠熵](27_fermi_sea_renyi_entropy_and_fisher_hartwig.md)
+28. [第二十八章　两份费米热态的占据谱相同，为什么仍能把它们区分开](28_fermion_quasifree_relative_entropy_with_noncommuting_symbols.md)
+29. [第二十九章　两个区域只连了一点，互信息为什么从二次项开始](29_fermion_symbol_hessian_and_mutual_information_bounds.md)
+30. [第三十章　二维玻色气体为什么要填到面积乘对数才接近饱和](30_two_dimensional_bose_box_logarithmic_capacity.md)
+31. [第三十一章　二维没有固定密度的凝聚，为什么有限盒仍有一扇涨落窗口](31_two_dimensional_bose_mesoscopic_condensate_window.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -45,3 +54,11 @@
 第二十章证明等能固定数玻色态的球面纯积混合及占据涨落；第二十一章推导有限温加权正则态积混合、粒子约化和模式分块计数。
 
 第二十二章用初等对称系数严格对数凹性推导正则费米占据的有限负协方差；第二十三章从嵌套耦合和分块条件化证明不相交块的负关联。
+
+第二十四章用生成多项式的负实根给出费米块计数的有效独立表示；第二十五章比较重新加权后的精确计数和有效范围下的二项尾界。
+
+第二十六章将纯 Slater 态的区域约化谱拆成独立占据，并区分纠缠熵和数方差；第二十七章用精确计数因式分解与 Toeplitz 跳点渐近求整数阶 Rényi 对数律。
+
+第二十八章从有限 Fock 空间证明准自由态的相对熵公式，区分占据谱、轨道方向与边界支撑；第二十九章算出单粒子熵势的矩阵 Hessian，给出跨区相关与互信息的可比界。
+
+第三十章由二维热和求有限盒的对数容量和常数项，直接证明固定面密度下正则无宏观基态占据；第三十一章求容量附近的非高斯极限及其正则截断。

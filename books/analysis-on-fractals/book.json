@@ -259,6 +259,26 @@
       "title": "第四十九章　把所有差向量只记长度，为什么球面平均 Fourier 强度能够证明距离集有正长度"
     },
     {
+      "id": "exceptional-projection-directions-via-fourier-localization",
+      "file": "50_exceptional_projection_directions_via_fourier_localization.md",
+      "title": "第五十章　坏投影不仅角平均很少，它们还能有多大的 Hausdorff 维数"
+    },
+    {
+      "id": "pinned-distance-l2-frostman-trace-and-dyadic-spheres",
+      "file": "51_pinned_distance_l2_frostman_trace_and_dyadic_spheres.md",
+      "title": "第五十一章　固定一个中心只量别人到它的距离，什么时候仍得到平方可积的距离密度"
+    },
+    {
+      "id": "cantor-oscillation-frequency-hausdorff-entropy-minimum",
+      "file": "52_cantor_oscillation_frequency_hausdorff_entropy_minimum.md",
+      "title": "第五十二章　Cantor 集的数字频率若永不收敛，为什么 Hausdorff 维数取决于振荡中最小的熵"
+    },
+    {
+      "id": "cantor-oscillation-packing-entropy-maximum-and-residuality",
+      "file": "53_cantor_oscillation_packing_entropy_maximum_and_residuality.md",
+      "title": "第五十三章　频率振荡的 packing 维数为什么读出最大的熵，而 Baire 典型与概率典型为何完全不同"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

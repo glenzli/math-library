@@ -28,6 +28,8 @@
 20. [查看也会带来线索：相关盒子与次数约束](20_dependent_search_and_inspection_budgets.md)
 21. [有漂移又要折扣，换一个坐标仍能用弦找停止边界](21_diffusion_harmonic_coordinates_and_concave_majorants.md)
 22. [读数越高越容易回落，值得等到哪一条线](22_ou_stopping_threshold_and_discount_comparison.md)
+23. [候选项随机到来时，接受门槛怎样随剩余时间变化](23_poisson_arrival_reservation_value_equation.md)
+24. [等待很久以后，离最高分还会差多少](24_poisson_selection_upper_endpoint_gap_asymptotics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +48,5 @@
 第十九章用超额抵销证明独立盒子的保留值规则与截顶最大值公式。第二十章用有限隐状态写出相关搜索的后验递推及信息价值，并用同边际反例、单次检查反例分清独立性和无限制检查机会的作用。
 
 第二十一章用两条有界折扣调和鞅构造变换弦与全体停时上界，证明正则有界扩散的贴合条件。第二十二章从均值回归模型的积分求首达折扣，验算全局阈值、严格折扣比较和小折扣极限。
+
+第二十三章从标记 Poisson 候选推导有限截止的剩余时间价值和接受门槛；第二十四章用上端点尾比较在线选择与事后最大值的长时缺口、常数和原子情形。

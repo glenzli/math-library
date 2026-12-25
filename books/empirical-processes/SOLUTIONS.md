@@ -1220,3 +1220,345 @@ $$
 若观察统计量超过 $1/2$，上尾比例不超过条件概率 $\mathbb P_s(|U_n(s)|\ge1/2\mid(W_i))$。Markov 不等式给上界 $\min(1,128/[n(n-1)])$。
 
 </div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+独立符号给条件特征函数 $\cos(u/\sqrt3)^2\cos(2u/\sqrt3)$，负的第三个样本不改变余弦。条件均值零，条件方差为 $(1^2+2^2+(-1)^2)/3=2$，即 $C_3$。这里不减原标签下的样本均值平方：随机符号均值已是零，而且翻转以后，原标签的样本均值不是需要从条件和中扣掉的量。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+标准差 $\sigma=2$，标准化局部偏移 $h/\sigma=1$。令 $z=\Phi^{-1}(0.975)$，则（31.5）的功效为 $1-\Phi(z-1)+\Phi(-z-1)$。对固定 $z>0$，$\mathbb P(|Z+c|>z)$ 关于 $c>0$ 的导数为 $\phi(z-c)-\phi(z+c)>0$，因 $|z-c|<z+c$。所以代入 $c=1$ 大于 $c=0$ 的 $0.05$，无须用数值表来判断严格性。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+两个极限可分别写成 $T_0=Z^2-1$、$T_h=Z^2-1+c^2$。若 $q$ 是 $\chi_1^2$ 的 $1-\alpha$ 分位数，拒绝概率极限是 $\mathbb P(Z^2>q-c^2)$。当 $c^2\ge q$ 时该概率为 1，包括 $c^2=q$，因为正态在零点无原子；若 $c^2<q$，在 $Z^2\le q-c^2$ 上的概率为正，故不等于 1。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+此时 $\widehat p_B=(1+M)/20$，其中 $M$ 是 19 次模拟中至少和观察值一样大的次数。拒绝等价于 $(1+M)/20\le1/20$，也就是 $M=0$。条件于样本，$M\sim\operatorname{Binomial}(19,p_{\rm sign})$，所以拒绝概率等于 $(1-p_{\rm sign})^{19}$。相同的统计值被计入 $M$，不能当作观察项更极端。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+观测的每个不等编号乘积恒为 $1/n^2$，所以 $T_n(\mathbf1)=n U_n=1/n$。翻符号后只有当所有符号相同时，$\left|\sum_i s_i\right|$ 取最大值 $n$，故 $p_{\rm sign}=2/2^n\to0$。 $\Sigma=0$ 且 $\sqrt n\,\Delta_n=1/\sqrt n\to0$，两类统计量都趋于零，极限分布在阈值有原子，不满足定理的条件。秩仍能区分所有符号同向与其余样本；把小量全部压成同一个极限值会丢掉这个比较。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$A_\rho=\operatorname{diag}(1/2,1/5)$，故 $V=4/2+1/5=11/5$。迹项 $1/2+4/5=13/10$，括号为 $11/5-13/10=9/10$。迹项独立于符号，改变比较值的零点而不改变秩。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+两个标准化偏移为 $2/\sqrt1=2$、$3/\sqrt9=1$，故 $V_h$ 同分布于 $(Z_1+2)^2+(Z_2+1)^2$，为自由度二、非中心参数 $5$ 的非中心卡方。坐标乘二使协方差乘四、偏移乘二，比例仍是 $2,1$；非中心参数不变。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+代入（32.3）得到 $V_0\stackrel{\mathcal D}=Z_2^2/2+100Z_3^2/101$，而 $V_h\stackrel{\mathcal D}=4+Z_2^2/2+100Z_3^2/101$。零噪声只说尺度极限的高斯变量在第一坐标恒为零，不排除局部偏移 $h$ 有该坐标的成分；有正则时分母由 $\rho=1$ 提供，所以其平方移位是常数 4。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+冻结方向只让全正和全负两种符号达到观察值，$p=2/2^8=1/128$。重新选方向后每个变换的统计量等于 1，$p=1$。正确办法计算的是单一函数 $f(w)=\|Z_n(\mathbf1)\|^4$ 在每个输入 $sw$ 上的值；再翻任意固定符号，只会重排全部这些值。群秩论证要求比较时执行同一函数，而非要求函数内部选中的方向本身保持不变。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+变换后 $C_n'=BC_n B^\top$、$Z_n'=BZ_n$。无正则时 $(C_n')^{-1}=B^{-\top}C_n^{-1}B^{-1}$，代入二次式所有 $B$ 抵消。正交时 $BC_nB^\top+\rho I=B(C_n+\rho I)B^\top$，仍可同样抵消。非正交反例：标量 $n=2,\ w_1=\sqrt2,w_2=0$，任一符号给 $C_n=1,Z_n^2=1$。若 $\rho=1$，比较值是 $1/2$；取 $B=2$ 后，$C_n'=4,(Z_n')^2=4$，比较值改为 $4/5$。这说明固定欧氏正则项未按一般线性变换同步缩放，不表示这个一维例中的比较秩也必改变。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+原样本的三项 $i/3-u_{(i)}$ 是 $7/30,4/15,1/5$，所以 $D^+=4/15,D^-=1/3-1/5=2/15$，$V_n=2/5$。加 $0.2$ 并取模后，排序为 $(0,0.3,0.6)$，对应三项 $1/3,11/30,2/5$，故 $D^+=2/5,D^-=0$，和仍为 $2/5$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由 $V_n=1/n+\max a_i-\min a_i$，下界立即成立。等号要求 $a_i$ 恒定，即 $u_{(i+1)}-u_{(i)}=1/n$。从最后一点绕到第一点的距离 $1+u_{(1)}-u_{(n)}$ 也因前 $n-1$ 个间距之和为 $(n-1)/n$ 而等于 $1/n$。反之，等间距点的 $a_i$ 均相同。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$s>t$ 时弧为 $[s,1)\cup[0,t)$，所以 $\Delta$ 为 $G_n(1)-G_n(s)+G_n(t)-G_n(0)=G_n(t)-G_n(s)$。补弧由 $t$ 走回 $s$（用同样的半开约定），它与原弧合为全圆；因总偏差为零，两者偏差恰好互为相反数。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+练习 33.1 就给出一例：普通统计量由 $4/15$ 变为 $2/5$，而 Kuiper 统计量仍为 $2/5$。事后按任意规则选择剪口不会改变 Kuiper 的统计量；若同样改变普通统计量，不能再把它当成在一个事先固定的零点下算出的数来用原来临界值。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+有 $\sup g_1\le\sup g_2+\epsilon$ 和 $\inf g_1\ge\inf g_2-\epsilon$，故 $\operatorname{osc}(g_1)\le\operatorname{osc}(g_2)+2\epsilon$。互换角色给相反不等式。取 $g_2=0$，让 $g_1$ 在两个位置分别达到 $\epsilon$ 和 $-\epsilon$（例如 $g_1(t)=\epsilon\sin(2\pi t)$），则范数距离为 $\epsilon$ 而极差差为 $2\epsilon$，达到等号。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+必须有 $a>\ell$ 且 $a<r-u$。当 $r>\ell+u$ 时，这是长度 $r-\ell-u$ 的区间，否则无可行长度。令 $\ell=L,u=U$ 后取期望，并由 Tonelli 交换指示函数积分与期望，得 $\int_0^r\mathbb P(L<a,U<r-a)\,da=\mathbb E(r-R)_+$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+逐项求导得光滑函数 $\sqrt{2\pi}\pi^2r^{-3}\sum_{k\ge1}k^2e^{-\pi^2k^2/(2r^2)}$。而对正部函数，点在 $R=r$ 时右导数是 1、左导数是 0；由有界收敛，$G'_+(r)-G'_-(r)=\mathbb P(R=r)$。光滑级数的两导数一致，所以差为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+首项为 $2(4r^2-1)e^{-2r^2}$。当 $r\ge1$，其余项绝对和可由常数乘 $r^2e^{-8r^2}\sum_{m=2}^\infty m^2e^{-2(m^2-4)}$ 上界，故除以首项后趋零。首项又与 $8r^2e^{-2r^2}$ 等价。只保留 $e^{-2r^2}$ 给对数尺度，却遗漏了发散的乘子 $8r^2$，比例不趋一。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$r-G(r)=\sqrt{\pi/2}-2r\sum_{m\ge1}e^{-2m^2r^2}$，级数项随 $r\to\infty$ 整体趋零（例如 $r\ge1$ 时提取 $re^{-2r^2}$，其余有统一可和上界）。因为 $r-G(r)=\mathbb E\min(R,r)$，被积变量递增到 $R$，单调收敛直接给 $\mathbb ER=\sqrt{\pi/2}$，不先假设均值有限。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+用小 $r$ 的热迹导数式，其 $k=1$ 项为 $\sqrt{2\pi}\pi^2r^{-3} e^{-\pi^2/(2r^2)}$。其余项相对首项有额外因子 $e^{-\pi^2(k^2-1)/(2r^2)}$，其和趋零，因此首项给渐近等价式。应优先用热迹导数式，小 $r$ 时只需很少正项；在大 $r$ 尾式中反算很小的分布函数则会出现接近 1 的量相减。
+
+</div>
+
+
+## 第三十五章　两条经验分布曲线相差多少：把平方距离交给秩路径
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+组标签路径有六条。前两个秩来自同一组的两条路径，其 $D_k$ 可取 $(2,4,2,0)$ 或反号，平方和 $24$，得到 $T=3/8$。其余四条在第二秩时平衡，第一、第三秩的差绝对值均为二，平方和 $8$，得到 $T=1/8$。概率分别为 $1/3,2/3$，均值 $5/24=(N+1)/(6N)$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+每个位置标签指标的均值为 $p=n/N$、方差为 $p(1-p)$；两个位置同时为第一组的概率是 $n(n-1)/[N(N-1)]$，所以其协方差是 $-p(1-p)/(N-1)$。求前 $k$ 项和的方差得 $kp(1-p)(N-k)/(N-1)$。因此 $\mathbb E\sum_k D_k^2=nm\sum_k k(N-k)/(N-1)=nm N(N+1)/6$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+第一并列组中第一组标签数 $b=0,1,2$ 的概率为 $1/6,4/6,1/6$。组末 $D_2=4b-4$，第二组末 $D_4=0$，故整数代价为 $2(4b-4)^2$。统计量以概率 $1/3$ 取 $1/2$、概率 $2/3$ 取零。无并列时还包括前两个单项秩各自的贡献，而这里整个相同值组只用同一个跳后差。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$k<r$ 时 $D_k=-k$，$k\ge r$ 时 $D_k=N-k$，所以
+$$
+T(r)=\frac{\sum_{k<r}k^2+\sum_{k\ge r}(N-k)^2}{(N-1)N^2}.
+$$
+将 $r$ 改成 $r+1$，分子变化为 $r^2-(N-r)^2=N(2r-N)$，先负、再正，两端由反序对称取得同一最大值。中点附近为最小；若 $N$ 偶数，中间相邻两秩并列最小。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+无并列时，跳前代价为 $\sum_k D_{k-1}^2$，跳后代价为 $\sum_k D_k^2$，因 $D_0=D_N=0$ 两者相等。若 $n=m=2$，最小值只出现在第一组一个样本中，其余三个合并值都相同，那么第一个组后 $D_1=2$、最后 $D_4=0$。跳后代价为 $1\cdot2^2=4$，跳前则把 $2^2$ 放在大小三的后一组、代价为 $12$，两者不同。
+
+</div>
+
+## 第三十六章　当两组分布只差一点点，平方秩距离看到的是哪一段偏离
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+均值为 $\int_0^1 u(1-u)du=1/6$。由高斯四阶矩，$\operatorname{Cov}(B(u)^2,B(v)^2)=2K(u,v)^2$，故方差为
+$$
+2\int_0^1\int_0^1 K(u,v)^2\,du\,dv
+=4\int_0^1\int_0^v u^2(1-v)^2\,du\,dv
+=\frac{4}{3}\int_0^1 v^3(1-v)^2\,dv=\frac1{45}.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\delta=e_2/\sqrt2$，因此只有 $d_2=\sqrt{\lambda(1-\lambda)/2}$ 非零。第二项从 $\lambda_2Z_2^2$ 变为 $(\sqrt{\lambda_2}Z_2-\sqrt{\lambda(1-\lambda)/2})^2$；其他项分布不变。均值在 $1/6$ 上增加 $\int d^2=\lambda(1-\lambda)/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+展开 $\int(B-d)^2=\int B^2-2\int d B+\int d^2$。后项是常数；中心高斯三阶矩为零，故前两随机项不相关。线性项的方差为 $4\int_0^1\int_0^1 d(u)K(u,v)d(v)\,du\,dv$，加上无漂移方差即可。遗漏 $-2\int dB$ 会误以为只平移均值，不改方差。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+漂移系数 $\sqrt{nm}/N=\sqrt{(n/N)(m/N)}$ 趋零。只要两个样本各自仍趋无穷，经验过程近似适用，而随机部分第一组的权重 $\sqrt{m/N}\to1$、第二组的权重 $\sqrt{n/N}\to0$，因此该局部模型的极限又是平方桥。若小样本量不趋无穷，其剩下来的经验过程并不会趋于布朗桥，这时不能重复这一结论。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+两组经验分布一致趋于各自的 $U(u)=u$ 与 $G(u)$，因此
+$$
+T_{n,m}/N\xrightarrow{\mathrm P}\lambda(1-\lambda)\int_0^1(u-G(u))^2\,dH(u),
+\qquad H(u)=\lambda u+(1-\lambda)G(u).
+$$
+这里第二组仍取支撑在 $[0,1]$ 上的连续分布。若 $G$ 与 $U$ 不同，连续性使平方差在某个正长度区间严格正；$H$ 在那里至少有均匀部分 $\lambda$ 给的正质量，故极限大于零。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+指示项给 $\sqrt2(\cos(j\pi U_i)-\cos(j\pi))/(j\pi)$，而 $\sqrt2\int_0^1u\sin(j\pi u)\,du=-\sqrt2\cos(j\pi)/(j\pi)$。相减得 $\sqrt2\cos(j\pi U_i)/(j\pi)$；每个余弦积分为零。积化和差给 $\int_0^1\cos(j\pi u)\cos(\ell\pi u)du$ 在 $j\ne\ell$ 时为零、在 $j=\ell$ 时为 $1/2$，故协方差为 $\lambda_j\mathbf1_{\{j=\ell\}}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+协方差是 $1/4-3/16=1/16$，两个方差均为 $3/16$，故相关为 $1/3$。分别除以正的时间标准差本来就是由协方差得到相关系数的步骤；这样能统一单个时刻的边缘变异，不能使跨时间相关消失。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由 $C_n(t)=Z_n(t)-tZ_n(1)$，尾部的时间最大范数至多是 $Z_n$ 尾部最大范数的两倍。结合（37.2）和 Markov 不等式得到
+$$
+ P(\sup_t\|(I-P_m)C_n(t)\|_H>\epsilon)
+ \le\frac{16}{\pi^2 m\epsilon^2}.
+$$
+所给阈值需要 $m\ge 8000/\pi^2$，例如 $m=811$ 即足够。这只是用最大不等式作的保守截断界。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+对各坐标 $B_j(t)=W_j(t)-tW_j(1)$，与各 $W_\ell(1)$ 的协方差为零：当 $j=\ell$ 时相减得到 $t-t=0$，否则两个布朗运动独立。任意有限个时间与坐标的联合向量是高斯的，因此这些有限向量彼此独立。路径连续、$H$ 可分，稠密的有理时刻与可数基坐标生成相应的 Borel 信息；由有限组的独立推广到两个完整对象即得。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对 $u\le v$，$K(u,v)=u(1-v)$，故 $\iint K^2=(2/3)\int_0^1v^3(1-v)^2\,dv=1/90$。它等于 Hilbert–Schmidt 范数平方 $\sum_j\lambda_j^2$。标准正态平方的方差为 2；（37.3）的各项独立且平方系数可求和，得到方差 $2(\sum_j\lambda_j^2)^2=1/4050$。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+有 $\sum_{i\le k}Y_i=k\widehat F_{1:k}$、$\sum_{i\le n}Y_i=k\widehat F_{1:k}+(n-k)\widehat F_{k+1:n}$。代入即得 $\sqrt n\,t(1-t)(\widehat F_{1:k}-\widehat F_{k+1:n})$。固定一个 $u$，共同分布下未加权差的方差为 $F(u)(1-F(u))(1/k+1/(n-k))$；靠近两端时较小的那组样本会放大方差。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+对 $0\le u<1$，三个指标值恰是 $1,1,0$ 的一个排列。观测顺序 $001$、$100$ 都使未归一化的最大绝对偏差为 $2/3$，而 $010$ 为 $1/3$。每种顺序等概率，故 $T_3^\pi=4/27$ 的概率为 $2/3$，$T_3^\pi=1/27$ 的概率为 $1/3$。对应上尾包含等号的 $p$ 值分别为 $2/3$、$1$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+最大点的信号损失不超过 $2(0.01)=0.02$。左侧斜率为 $0.3(2/3)=0.2$，所以若估计偏左，距离至多 0.1；右侧斜率的绝对值为 $0.3(1/3)=0.1$，若偏右则至多 0.2。无方向时可给出 0.2。两个阈值不同正是候选切分两侧的样本份额不同所致。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+桥中心化，故展开平方后交叉项的期望为零。$\int_0^1(u-u^2)^2\,du=1/30$；由 $\kappa_\rho(t)$ 在左右分别为 $t(1-\rho)$ 和 $\rho(1-t)$，积分得 $\int_0^1\kappa_\rho(t)^2\,dt=\rho^2(1-\rho)^2/3$。所以均值增加 $d^2\rho^2(1-\rho)^2/90$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+两条实测序列都在第 4 项使未归一化偏差达绝对值 2，因而 $T_8=1/2$。在任意排列中，第 $k$ 项的绝对偏差最多为 $\min(k,8-k)/2$；因此只有第 4 项可能达到 2，且必须前四项全同。只有所给的两条顺序达到该最大值，故 $p=2/\binom84=1/35$，会在 $0.05$ 水平上必然拒绝。这些数据的共同边缘掩盖了整个顺序并不具有交换性的事实。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 因 $\sum_iX_i^2=n$，完整平方删去对角后给 $nU_n=\frac n{n-1}[(n^{-1/2}\sum_i X_i)^2-1]$。极限为 $Z^2-1$，且核的平方范数为一，故精确方差是 $2n/(n-1)$。保留对角时 $nV_n=(n^{-1/2}\sum_iX_i)^2$，极限变成 $Z^2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 极限为 $2(Z_1^2-1)-(Z_2^2-1)$，两个标准正态独立。方差为 $2(2^2+1)=10$，四阶累积量为 $48(2^4+1)=816$。普通正态的四阶累积量为零，所以即使选相同的均值和方差也不能精确替代。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 余核的平方范数为 $\sum_{k>K}1/k^2\le1/K$，而 $2n/(n-1)\le4$，故 $nU_n$ 余项均方不超过 $4/K$。控制二阶误差用的是平方和；极限随机级数的各项独立且中心化，方差可加，因而不需要 $\sum_k|\lambda_k|$ 收敛。此例的绝对和确实发散。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** $P$ 无原子，$i\ne j$ 时 $X_i=X_j$ 的概率为零，故 $U$ 只看见秩一核 $g\otimes g$，极限是 $Z^2-1$。对角期望为 $\mathbb E[g(X)^2+3]=4$，所以 $nV_n$ 的极限是 $Z^2+3$。积分算子看不到在 $P\otimes P$ 下为零的 $3\mathbf1\{x=y\}$ 部分。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 对核 $g(x)+g(y)$，有序配对平均正是 $2n^{-1}\sum_i g(X_i)$。乘上 $n$ 和系数 $an^{-1/2}$，得到 $2a n^{-1/2}\sum_i g(X_i)$。秩一部分还用同一个中心极限定理中的和来平方，另减由大数律趋于一的平方项，因此联合极限给 $Z^2-1+2aZ$。当 $a\ne0$，第一项是第二项的非恒定可测函数，故不能独立；虽如此，两项协方差为零，因为标准正态的奇数阶矩为零。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** $n=2$ 时 $nU_n^\star=2c\xi_1\xi_2$，条件均值为零、方差为 $4c^2$。零对角矩阵 $H$ 的特征值为 $c,-c$。分母 $n-1=1$，故条件律也可写为 $c(Z_1^2-Z_2^2)$，方差为 $c^2(2+2)=4c^2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 原矩阵 $xx^{\mathsf T}$ 的对角都是一，删去对角后即 $H=xx^{\mathsf T}-I$。因 $\|x\|^2=n$，$H$ 在 $x$ 方向的特征值为 $n-1$，在其正交补上为 $-1$。故条件律为 $Z_1^2-(n-1)^{-1}\sum_{j=2}^n Z_j^2$，方差为 $2+2/(n-1)$。第二项的大数律极限为一，故整式趋于 $Z_1^2-1$；这里条件律甚至不依赖具体观测到的符号序列。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 代入 $t=1/2$，$z=0$ 时模为 $2^{-1/4}$，$z=1$ 时则为 $2^{-1/4}e^{-1/4}$。只减一个给定数据时的期望，对应特征函数乘一个单位复数因子，不改变模，所以仍无法把后一种波动调成前一种。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 给定样本，$X_i^\#-\bar X_n$ 条件均值为零，方差是 $1-\bar X_n^2\to1$，且有界。于是这些中心读数的 $n^{-1/2}$ 倍和有条件标准正态极限，其平方值的样本均值有条件概率极限一（条件方差以 $1/n$ 控制）。按删去对角的平方展开，$nU$ 条件趋于 $Z^2-1$，不出现 $2Z_nW_n^\#$ 项。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 由二阶矩公式，余项的无条件二阶矩为 $\frac{2n}{n-1}\cdot0.01\le0.04$。若检验函数为 $1$-Lipschitz，条件期望差的绝对值至多余项的条件绝对均值。再对样本取期望，用 Cauchy–Schwarz，得到平均绝对值不超过 $\sqrt{0.04}=0.2$。
+
+</div>

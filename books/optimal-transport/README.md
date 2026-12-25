@@ -31,6 +31,8 @@
 23. [正则输运的 HWI、对数 Sobolev 与输运熵不等式](23_smooth_hwi_transport_entropy_and_log_sobolev.md)
 24. [实线上的凸序：从折线测试到积分分位数](24_convex_order_hinge_tests_and_integrated_quantiles.md)
 25. [有限鞅输运：凸序怎样变成保持条件均值的耦合](25_finite_martingale_transport_and_convex_envelope_separation.md)
+26. [只给开始和结束的分布，怎样最少改动一整条随机演化](26_finite_schrodinger_bridge_entropy_chain_rule.md)
+27. [端点只乘两份权重，中间每一步怎样重新分配概率](27_bridge_forward_backward_messages_and_markov_dynamics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -54,3 +56,5 @@
 第二十章将图上的距离运输化为边通量并用切边求树上精确距离；第二十一章以有限环的加权中位数推到连续圆周，构造同值的 Lipschitz 势。
 
 第二十二章沿正则位移测地线用行列式计算熵的曲率，并推出自由能的强凸性；第二十三章从相对熵的切向下界统一导出正则类的 HWI、对数 Sobolev 与输运熵界。
+
+第二十六章将有限 Schrödinger 桥精确降为端点相对熵耦合；第二十七章用前后向消息恢复中间分布、Markov 转移与动态熵账。

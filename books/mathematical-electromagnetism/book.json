@@ -119,6 +119,66 @@
       "title": "第二十一章　两侧都接地，为什么低谱缺口把远处变成指数尾"
     },
     {
+      "id": "grounded-conducting-sphere-kelvin-image-and-force",
+      "file": "22_grounded_conducting_sphere_kelvin_image_and_force.md",
+      "title": "第二十二章　球面不是镜子，为什么一个球内像电荷就够了"
+    },
+    {
+      "id": "neutral-conducting-sphere-charge-constraint-and-dipole-tail",
+      "file": "23_neutral_conducting_sphere_charge_constraint_and_dipole_tail.md",
+      "title": "第二十三章　把地线拔掉，中性球为什么还吸引外面的电荷"
+    },
+    {
+      "id": "two-conducting-spheres-alternating-images-and-capacitance",
+      "file": "24_two_conducting_spheres_alternating_images_and_capacitance.md",
+      "title": "第二十四章　一个像电荷只能照顾一个球面，两个导体球的电容怎样求"
+    },
+    {
+      "id": "near-touching-sphere-capacitance-common-and-difference-modes",
+      "file": "25_near_touching_sphere_capacitance_common_and_difference_modes.md",
+      "title": "第二十五章　两球快接触时，为什么等势电容有限而差势电容发散"
+    },
+    {
+      "id": "causal-dielectric-polarization-debye-lorentz-and-passivity",
+      "file": "26_causal_dielectric_polarization_debye_lorentz_and_passivity.md",
+      "title": "第二十六章　极化跟不上电场时，迟到的那部分怎样在每个周期耗能"
+    },
+    {
+      "id": "kramers-kronig-contour-dielectric-sum-rules-and-lossless-limit",
+      "file": "27_kramers_kronig_contour_dielectric_sum_rules_and_lossless_limit.md",
+      "title": "第二十七章　如果知道各频率吸收了多少，还能反推出怎样的色散"
+    },
+    {
+      "id": "dirichlet-plate-casimir-zero-point-subtraction",
+      "file": "28_dirichlet_plate_casimir_zero_point_energy_and_bulk_subtraction.md",
+      "title": "第二十八章　两块平行板之间的零点能发散，为什么板间吸引力仍能算出来"
+    },
+    {
+      "id": "thermal-casimir-boundary-covariance",
+      "file": "29_finite_temperature_casimir_and_boundary_covariance.md",
+      "title": "第二十九章　温度升高之后，为什么零频模式主导平板之间的力"
+    },
+    {
+      "id": "planar-tm-surface-plasmon-and-power-flux",
+      "file": "30_planar_tm_surface_plasmons_and_power_flux.md",
+      "title": "第三十章　没有高折射率波导，金属和介质的接缝为什么也能留住光"
+    },
+    {
+      "id": "metal-film-plasmon-parity-and-splitting",
+      "file": "31_metal_film_plasmon_parity_and_splitting.md",
+      "title": "第三十一章　同一片金属膜的两个表面，怎样把一支光分成两支模"
+    },
+    {
+      "id": "three-medium-lifshitz-pressure-and-dielectric-ordering",
+      "file": "32_three_medium_lifshitz_pressure_and_dielectric_ordering.md",
+      "title": "第三十二章　两块平板之间夹进第三种介质，为什么能把吸引变成排斥"
+    },
+    {
+      "id": "thermal-zero-mode-drude-plasma-and-penetration-limits",
+      "file": "33_thermal_zero_mode_drude_plasma_and_penetration_limits.md",
+      "title": "第三十三章　只差一点点电阻，为什么热零频项会差一个偏振"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

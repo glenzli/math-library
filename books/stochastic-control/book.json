@@ -154,6 +154,56 @@
       "title": "第二十八章　每一步都重新看尾部，会得到什么策略"
     },
     {
+      "id": "policy-cost-difference-and-discounted-state-visits",
+      "file": "29_policy_cost_difference_and_discounted_state_visits.md",
+      "title": "第二十九章　换一套维护规则，为什么要在新规则走到的地方算账"
+    },
+    {
+      "id": "discounted-visitation-shift-and-certified-policy-steps",
+      "file": "30_discounted_visitation_shift_and_certified_policy_steps.md",
+      "title": "第三十章　不用先跑完新规则，怎样证明小步修改确实降成本"
+    },
+    {
+      "id": "rectangular-robust-bellman-and-transition-uncertainty",
+      "file": "31_rectangular_robust_bellman_and_transition_uncertainty.md",
+      "title": "第三十一章　转移概率只知道一个范围，怎样倒推最坏情况下的控制"
+    },
+    {
+      "id": "coupled-transition-regimes-and-rectangularity-gap",
+      "file": "32_coupled_transition_regimes_and_rectangularity_gap.md",
+      "title": "第三十二章　同一个未知参数控制好几步，不能把每一步都单独挑最坏"
+    },
+    {
+      "id": "beta-bernoulli-exploration-and-two-step-value",
+      "file": "33_beta_bernoulli_exploration_and_two_step_value.md",
+      "title": "第三十三章　收益眼下略低，先试一次有没有价值"
+    },
+    {
+      "id": "discounted-single-arm-retirement-and-index-bounds",
+      "file": "34_discounted_single_arm_retirement_and_index_bounds.md",
+      "title": "第三十四章　有了不变的替代收益，折扣试验何时该停"
+    },
+    {
+      "id": "path-relative-entropy-control-and-terminal-doob-transform",
+      "file": "35_path_relative_entropy_control_and_terminal_doob_transform.md",
+      "title": "第三十五章　只在终点计价，整条马尔可夫路径怎样改变"
+    },
+    {
+      "id": "two-marginal-entropy-bridge-and-alternating-scaling",
+      "file": "36_two_marginal_entropy_bridge_and_alternating_scaling.md",
+      "title": "第三十六章　保持两端的分布：熵桥为什么只需缩放一张端点表"
+    },
+    {
+      "id": "gaussian-endpoint-entropy-bridge-and-cross-covariance",
+      "file": "37_gaussian_endpoint_entropy_bridge_and_cross_covariance.md",
+      "title": "第三十七章　两个高斯端点之间，哪种配对偏离参考过程最少"
+    },
+    {
+      "id": "gaussian-bridge-path-drift-and-zero-noise-limit",
+      "file": "38_gaussian_bridge_path_drift_and_zero_noise_limit.md",
+      "title": "第三十八章　两端都对了，中途还剩多少噪声"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

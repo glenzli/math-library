@@ -2138,3 +2138,131 @@ $$
 **50.5 解。** 三角形面积 $\mathcal A=2\cdot8/2=8$，故最终缩放为 $1/\sqrt8$ 倍的原三角形，轴截距为 $2/\sqrt8=1/\sqrt2$、$8/\sqrt8=2\sqrt2$，面积恰一。有限 $k$ 的格点预算要求恰有 $k+1$ 点，甚至可能需要在某个斜率的整线上删掉部分共线格点。格点凸包的上边界于是可由多条边组成，或较小序号只退化为一条轴线段。这与宏观极限中的单条斜边并不矛盾。
 
 </div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** $k=0$ 仅零高度，容量零；$k=1$ 相当于只取一个高度一，最大三；$k=2$ 可取 $(1,1)$，得五；$k=3$ 可取 $(0,2)$，得六，优于 $(1,1)$ 及 $(2,0)$；$k=4$ 可取 $(1,2)$，得八，优于 $(2,1)$ 的七。所有更高的候选成本超过各自预算。故序列 $0,3,5,6,8$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** $S=8=3\cdot2+2$，分配为 $(2,3,3)$ 的任意重排最便宜，成本 $3+6+6=15$。再增一高度需 $3T_3=18$，故 $k=15$ 时最大总高度八，容量八，与 (51.5) 的 $q=2,s=2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** $T_3+T_2=6+3=9=T_D+D$，故可行。目标值 $2\cdot3+5\cdot2=16$，(51.6) 给 $C\ge16/3$。但两个球真正的装填参数下确界由 51.3 节为 $a_1+a_2=7$，这组数值条件不是最紧的那组；$D=1,j_1=j_2=1$ 给较强条件。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** $r=9=3^2,a=2$，定理 51.2 给临界参数 $C=3a=6$。源总体积九乘单球体积 $a^2/2=2$，等于十八；目标体积 $6^2/2=18$。容量全表比较已在此值满足，使用所述装填输入可进入任意稍大的球，但这里不要求临界闭边界实际可嵌。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** $S=9=4\cdot2+1$，最便宜是 $(3,2,2,2)$，成本 $4T_2+3=15$。目标 $D=4$ 的末序号为 $T_4+4=14$，故超出预算一。任意更不平衡的高度分配成本只会更大。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** $A=\sqrt{1+4+4}=3,S=5,\delta=1$，参数整数最大公因数一。故 $c_k=3\sqrt{2k}+O(1)$，而 $c_k-3\sqrt{2k}$ 的下、上极限分别为 $-5/2-1=-7/2$ 与 $-5/2$，由 (52.7) 不能得到唯一的次项常数。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 比值 $2/\sqrt3$ 无理，$A=\sqrt7,S=2+\sqrt3$。故 $c_k=\sqrt{14k}-(2+\sqrt3)/2+o(1)$。源辛体积为 $4/2+3/2=7/2$，容量平方除以序号趋十四，恰为四倍源体积。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** $k=2T_q=q(q+1)$，两球最佳分配 $(q,q)$，所以容量 $2q$。有 $2q-2\sqrt{q(q+1)}=-2q/(q+\sqrt{q(q+1)})\to-1$。参数组 $A=\sqrt2,S=2,\delta=1$，这是公式 (52.7) 的上极限。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 由 (52.4) 只需 $2(R_k/A)\varepsilon\ge100$，即 $R_k\ge50A/\varepsilon$。还必须检验修正点在格 $(\mathbb Z_{\ge0}+1/2)^r$，除整数修正保持半整数外，需所有坐标至少 $1/2$。因为 $x_{k,i}=R_ka_i/A$，若每个偏差坐标绝对值至多十，则 $x_{k,i}\ge10+1/2$ 也是保证坐标条件的充分界。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** $\delta=2$，原始整数参数 $(3,5,7)$ 公因数一。$A=\sqrt{36+100+196}=\sqrt{332}=2\sqrt{83}$，$S=30$。若 $\omega_k\to1$，则最终 $\omega_k\ge1/2$，定理 52.2 证明中的 Bézout 修正可使目标恰为 $U_k-\omega_k$ 且偏差长度一致有界。由于这一余量固定为正，(52.4) 左端因 $R_k$ 增大而压过有界的偏差平方，所以最终可行。于是 $D_k=\omega_k\to1$，是 $[0,2]$ 内的一种中间余量。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** 由接触框架 $\lambda_c=\lambda_S+tb\,\mu=\lambda_S-4\mu$，接触 $(-1)$ 手术再减一条子午线，得到普通整数框架 $b=-5$，新填入实心环面的子午线为 $\lambda_S-5\mu$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 三次稳定化使 $tb=-1-3=-4$，故框架为 $-5$，交形式 $Q=(-5)$。一零手柄一二手柄给 $\chi=2$，唯一交数负给 $\sigma=-1$，边界一阶同调为 $\mathbb Z/5$。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 由 (53.4)，$Q=\begin{pmatrix}-3&2\\2&-2\end{pmatrix}$，行列式 $6-4=2>0$、迹 $-5<0$，故负定且签名 $-2$。条目最大公因子一，Smith 正规形为 $\operatorname{diag}(1,2)$，故 $H_1(Y)=\mathbb Z/2$。两个二手柄使 $\chi=1+2=3$。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 矩阵的所有条目最大公因子二，秩为一，因此 Smith 形式为 $\operatorname{diag}(2,0)$（非零因子取正）。由余核得 $H_1(Y)=\mathbb Z/2\oplus\mathbb Z$。存在自由一阶同调，故有理一阶 Betti 数为一，不能称为有理同调三球。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 长正合列片段 $H_2(X)\to H_2(X,Y)\to H_1(Y)\to H_1(X)$ 中，最后项因仅有零手柄与二手柄而为零。Poincaré–Lefschetz 对偶将中间相对群 $H_2(X,Y)$ 识别为 $H^2(X)$，在绝对二群基及其对偶基中，第一个箭头按定义为交矩阵 $Q$，故 $H_1(Y)$ 是它的余核。$H_1(X)=0$ 仍成立，但并未要求 $Q$ 是幺模矩阵，边界余核通常非零。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** $p=6$ 给 $k=4$，旋转值 $-4,-2,0,2,4$。$c_1$ 模六分别为 $2,4,0,2,4$。对应 $d_3=-(1+r^2/6)/4$，故 $r=\pm4$ 为 $-11/12$，$r=\pm2$ 为 $-5/12$，$r=0$ 为 $-1/4$。每对互为相反的非零旋转值具有相同的 $d_3$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** $Q=(-2)$，$\chi=2,\sigma=-1$，旋转为零所以 $c_1^2=0$。由 (54.4)，$d_3=(0+3-4)/4=-1/4$。标准三球面由标准四球填充，Euler 特征一、签名和 Chern 平方零，因此 $d_3=-1/2$，二者不同；其底层三维流形本来也不同。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** $Q^{-1}=\frac15\begin{pmatrix}-3&-1\\-1&-2\end{pmatrix}$，$r=(0,-1)^T$ 给平方 $-2/5$。$\chi=3,\sigma=-2$，故 $d_3=(-2/5+6-6)/4=-1/10$。将 $r$ 同时取负不改变二次型的值，因而与 $r=(0,1)^T$ 有相同的 $d_3$；但这并不自动证明边界 Spin^c 类相同。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** $-2$ 与 $2$ 在 $\mathbb Z/4$ 中相等；平方比均为 $r^2/p=1$，所以两 $d_3$ 均为 $-(1+1)/4=-1/2$。然而它们的 Spin^c 仿射差 $(r'-r)/2=(2+2)/2=2\not\equiv0\pmod4$，故在固定标记下仍是不同类。这正是行列式 Chern 类无法完全看见二阶挠结构的例子。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 写 $r=-(p-2)+2j$，其中 $j=0,\ldots,p-2$。相对于 $r_0$ 的仿射差 $(r-r_0)/2=j$，模 $p$ 恰依次得到 $0,1,\ldots,p-2$，显然各不相同。欠缺的剩余类是 $p-1\equiv-1\pmod p$。这描述该稳定化手术族在固定边界标记下的像，并不单凭此结果排除其它接触结构实现剩余的 Spin^c 类。
+
+</div>

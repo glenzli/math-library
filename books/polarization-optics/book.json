@@ -124,6 +124,16 @@
       "title": "第二十二章　Toeplitz 矩阵何时能唯一反演出有限相位点"
     },
     {
+      "id": "positive-phase-moments-minimum-polynomial-and-zero-geometry",
+      "file": "23_positive_phase_moments_minimum_polynomial_and_zero_geometry.md",
+      "title": "第二十三章　相位矩没有退化时，怎样找一个不会在圆上消失的多项式"
+    },
+    {
+      "id": "phase-moment-log-spectrum-extension-and-recurrence",
+      "file": "24_phase_moment_log_spectrum_extension_and_recurrence.md",
+      "title": "第二十四章　同一组相位矩能配许多谱，怎样选出平均对数最大的一份"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

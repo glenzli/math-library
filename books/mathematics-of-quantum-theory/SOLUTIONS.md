@@ -1307,3 +1307,594 @@ $$
 再乘 $p_b$ 求和，用概率和为一得到 $H(X|B)+H(Z|B)\ge S(A|B)-\log c$。此直接平均法依赖 B 的标记正交且整个联合态块对角，不能替代任意量子关联情形的算子证明。
 
 </div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_partial_transpose_and_pure_state_negativity.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 部分转置给 $\alpha\otimes\beta^{\mathsf T}$，而 $\beta^{\mathsf T}$ 的本征值仍是 $b_j$。在两个局部本征基的乘积基中，本征值是 $a_i b_j$，全部非负，且 $\sum_{i,j}a_i b_j=(\sum_i a_i)(\sum_j b_j)=1$，因此仍为密度矩阵。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 四个本征值为 $p,1-p,\pm\sqrt{p(1-p)}$；在端点零可以重复。故 $\mathcal N=\sqrt{p(1-p)}$。因为 $p(1-p)=1/4-(p-1/2)^2$，恰在 $p=1/2$ 到最大值 $1/2$。两个端点给乘积态，读数为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** Cauchy–Schwarz 给 $(\sum_{i=1}^r s_i)^2\le r\sum_i s_i^2=r$，故最大是 $(r-1)/2$。等号要求所有非零 $s_i$ 相等，归一化使每个为 $1/\sqrt r$。它只需要两边都有至少 $r$ 维，不要求两 Hilbert 空间维数恰好相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 设 $q=\sqrt{p(1-p)}$。在 $(|01\rangle,|10\rangle)$ 上，部分转置块变为
+$$
+         \begin{pmatrix}0&q e^{-i\theta}\\q e^{i\theta}&0\end{pmatrix}.
+$$
+其平方为 $q^2I$ 且迹为零，所以特征值仍是 $\pm q$；两条对角直线的本征值未变。也可把 $e^{i\theta}$ 看成第二因子上对 $|1\rangle$ 施加的酉相位，(22.2) 给两转置矩阵酉相似。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 平均后两个交叉项符号相反而抵消，得到
+$$
+      \tfrac12|00\rangle\langle00|+\tfrac12|11\rangle\langle11|.
+$$
+这是两个乘积投影的混合，部分转置保持原样，故 $\mathcal N=0$。两个纯态各自的 $\mathcal N$ 都为 $1/2$；对混合前读数作平均并不能得到混合态的读数。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_bell_diagonal_separability_and_pauli_octahedron.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** $X\otimes X$ 将 $|01\rangle$ 与 $|10\rangle$ 互换，和不变。$Y\otimes Y$ 的两个单因子相位 $i,-i$ 相乘为一，也互换而保留和。$Z\otimes Z$ 对两个分量都乘负号。因此这一行是 $(+,+,-)$，乘积为负，和符号表一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** $\Psi^-$ 的概率为 $a+(1-a)/4=(1+3a)/4$，其余均为 $(1-a)/4$。所以 $\mathcal N=\max(0,(3a-1)/4)$。在 $a=1/3$，相关向量是 $(-1/3,-1/3,-1/3)$，由三个负轴顶点各取三分之一便得到原态；每个负轴顶点都由该轴两种反向本征态的乘积各半混合，如 (23.3) 的 $\varepsilon=-1$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 给 $X$ 正顶点权 $1/5$、$Y$ 负顶点权 $3/10$、$Z$ 正顶点权 $2/5$。它们和为 $9/10$，剩余 $1/10$ 给 $I/4$。四种都是可分态，各权非负且相加为一，向量相关恰等于题设。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 各本征值是 $1/2-p_s$，依给定概率顺序列出为
+$$
+      -1/10,\quad 3/10,\quad 2/5,\quad 2/5.
+$$
+它们的和是一；唯一负值的绝对值为 $1/10$，即 $\mathcal N$。概率的标签决定哪个 Bell 方向在转置后对应负值，不改变这组本征值。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 若 $|t_x|+|t_z|>1$，加任何 $|t_y|$ 也不会满足 (23.2)，所以没有可分补全。反之若 $|t_x|+|t_z|\le1$，取 $t_y=0$ 即是合法可分补全。存在补全不代表真实态采用它：例如都取 $t_x=t_z=1/2$，$t_y=0$ 时可分；$t_y=-1/2$ 时 Bell 概率为 $5/8,1/8,1/8,1/8$，合法但不再可分。这两份态对所测两轴给相同读数。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1　解。** 若 $B_0=B_1$，点值为 $2A_0B_0$；若 $B_0=-B_1$，点值为 $2A_1B_0$。两种都只取 $-2$ 或 $2$。对共用变量进行混合就是对这些点值做概率加权，仍落在 $[-2,2]$。若允许局部随机性，也可以用正文的条件均值和因式分解直接得到同样界。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2　解。** 记 $B_+=B_0+B_1,B_-=B_0-B_1$。平方的对角项是 $I\otimes(B_+^2+B_-^2)=4I$。由于
+$B_+B_-=B_1B_0-B_0B_1=-[B_0,B_1]$，且 $B_-B_+=[B_0,B_1]$，交叉和正是 $-(A_0A_1-A_1A_0)\otimes[B_0,B_1]$。若 $A_0=A_1$，原式立即变为 $2A_0\otimes B_0$，其范数为二。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3　解。** 在 $\Phi^+$ 上有 $\langle Z\otimes Z\rangle=\langle X\otimes X\rangle=1$。$Z\otimes X$ 或 $X\otimes Z$ 将偶校验的两个计算基向量送到与 $\Phi^+$ 正交的奇校验空间，所以混合项期望为零。于是
+$$
+ (E_{00},E_{01},E_{10},E_{11})
+  =\frac1{\sqrt2}(1,1,1,-1),
+$$
+并得到 $S=4/\sqrt2=2\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4　解。** 对 $\Phi^+$ 做任一方的偏迹得到 $I/2$。文末四个二值 Pauli 观测量的 $+1$ 投影都秩一，因此两边在各自两个方向上，$+1$ 概率均为 $\operatorname{tr}((I/2)P_+)=1/2$。这只约束每边结果的单独分布；两边频率的联合配对仍依设置而改，故四项关联能违反经典不等式。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5　解。** 固定 $x,y$ 后，每个可能的 $a$ 各只对应一个 $b$，在两对结果中各出现一次；$b$ 同理，两边边际都均匀，与远端设置无关。联合相关值为 $(1,1,1,-1)$，所以 $S=4$。这严格大于二以及 $2\sqrt2$，既不符合定理 24.1 的局部因式分解界，也不符合二值投影量子模型。故单看边际不变不足以推出任一模型。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1　解。** 按第二十三章的 Bell 对角符号表，按 $\Phi^+,\Phi^-,\Psi^+,\Psi^-$ 排列的概率为 $3/4,1/20,3/20,1/20$，均非负。$T^{\mathsf T}T$ 的特征值为 $16/25,9/25,9/25$，故方向最大值为二。用 $\boldsymbol c=e_x,\boldsymbol d=e_z$，两条 $\boldsymbol a$ 分别取 $e_x,e_z$；第二方取
+$$
+ \boldsymbol b_0=(4e_x+3e_z)/5,\qquad
+ \boldsymbol b_1=(4e_x-3e_z)/5 .
+$$
+这时 $S=2[(4/5)^2+(3/5)^2]=2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2　解。** 实无迹自伴矩阵空间的内积可取 $\tfrac12\operatorname{tr}(UV)$，Pauli 矩阵是它的一组正交标准基。酉共轭保持无迹、自伴，并由迹的循环性保持这个内积，所以其坐标矩阵 $O$ 正交。若两侧对应 $O_A,O_B$，则对变换后的状态，相关矩阵为 $O_A T O_B^{\mathsf T}$；它的 Gram 矩阵是 $O_B(T^{\mathsf T}T)O_B^{\mathsf T}$，与原 Gram 矩阵正交相似，故特征值、最优值都不变。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3　解。** $\sin2\alpha=1/2$，两条主轴可取 $\boldsymbol c=e_z$ 与 $\boldsymbol d=e_x$，分别给 $\|T\boldsymbol c\|=1,\|T\boldsymbol d\|=1/2$。最优值是 $2\sqrt{1+1/4}=\sqrt5$。第一方取 $\boldsymbol a_0=e_z,\boldsymbol a_1=e_x$；第二方取 $\boldsymbol b_0=(2e_z+e_x)/\sqrt5$ 和 $\boldsymbol b_1=(2e_z-e_x)/\sqrt5$。两方向的和、差分别沿 $e_z$、$e_x$，且其长度按 $1:1/2$ 分配，故达到 $\sqrt5$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4　解。** 最大 Bell 概率为 $p+(1-p)/4=5/8$。由第二十三章的部分转置谱，最小值是 $1/2-5/8=-1/8$，因此已有纠缠。方向测量最优值 $2\sqrt2 p=\sqrt2$；若允许恒定输出，合并两类后的最优值为 $\max(2,\sqrt2)=2$，所以仍不违反。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5　解。** 在 $K$ 的正交本征基 $|i\rangle$ 中，
+$\operatorname{tr}(AK)=\sum_i\kappa_i\langle i|A|i\rangle\le\sum_i|\kappa_i|$，因为每个对角元都在 $[-1,1]$。令 $A$ 在该基底对角，并令相应对角元取 $\operatorname{sign}(\kappa_i)$；若 $\kappa_i=0$，任取 $+1$ 或 $-1$。于是每个非零项对上界作足贡献，零项仍为零，同时所有对角元平方都为一，故有 $A^2=I$ 的最优解。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 固定任一单位逻辑向量 $x$，则 $c_{ab}=\langle E_aVx,E_bVx\rangle$，所以 $C$ 是 Gram 矩阵。其迹是 $\sum_a\|E_aVx\|^2=\|Vx\|^2=1$。酉对角化后，$\operatorname{rank}C$ 个非零谱值分别给出 $d$ 维正交像空间，故 $d\,\operatorname{rank}C\le\dim\mathcal H_B$。把一个向量重复两次并除以 $\sqrt2$ 并不改变全体向量张成的空间，Gram 矩阵的大小变大而秩不变；对应通道也不变。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 取 $\mathcal D(A)=|0\rangle\langle0|A|0\rangle\langle0|+|1\rangle\langle1|A|1\rangle\langle1|$。两基态不变，但 $|+\rangle\langle+|$ 变成 $I/2$。对另一问题，若恒等通道具有 Kraus 算子 $F_i$，把它作用在 $|x\rangle\langle x|$ 上，对任意 $y\perp x$ 取二次型得到 $\sum_i|\langle y,F_i x\rangle|^2=0$，所以每个 $F_i x$ 平行于 $x$。由此每个 $F_i$ 对基向量各为标量乘法；把两个基向量之和代入可知各标量相同，故 $F_i$ 本身是标量乘恒等。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 四对基向量依次为 $(000,111)$、$(100,011)$、$(010,101)$、$(001,110)$。若错在第 $j$ 位，$\alpha|000\rangle+\beta|111\rangle$ 被整个等距送到同一征状空间中的 $\alpha X_j|000\rangle+\beta X_j|111\rangle$。读取的是这个空间的投影标签，对两项的叠加不作区分；投影在实际落入的空间中为恒等。再施加同一个 $X_j$，便将振幅与相对相位都送回码空间。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 重量为二的三个错误组合与重量为三的一个错误组合产生逻辑翻转，其余完全恢复。因此 $p_L=3p^2(1-p)+p^3$。两率之差可因式分解为 $p_L-p=p(1-p)(2p-1)$，在 $0<p<1/2$ 时才严格改善；$p=0,1/2,1$ 时相等。$p=1/10$ 时 $p_L=0.028$，即 $2.8\%$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 设施加 $Z_1$ 的概率为 $p\in(0,1)$，取 Kraus 算子 $\sqrt{1-p}\,I$ 与 $\sqrt p\,Z_1$。其交叉项压缩后为
+$$
+ \sqrt{p(1-p)}\,V^\dagger Z_1V
+    =\sqrt{p(1-p)}\operatorname{diag}(1,-1).
+$$
+这不是标量乘恒等，所以 Knill–Laflamme 条件失败。不论恢复器如何构造都不能精确恢复全逻辑空间；这不是当前征状选择造成的失败。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 展开 $\frac12(|00\rangle\pm|11\rangle)(\langle00|\pm\langle11|)$，对第二位取迹，异号交叉基向量的迹为零，两份对角边缘均为 $I/2$。展开 $|\Phi_+\rangle\langle\Phi_-|$ 时 $00$ 的对角项为正、$11$ 的对角项为负，故交叉边缘为 $\frac12\operatorname{diag}(1,-1)$。它不为零，违反了定理 27.1，因此不能精确校正这个二维空间的单比特擦除。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 用逻辑基把任意逻辑与参考系统 $D$ 的联合态写为 $\sum_{ij}T_{ij}\otimes |i\rangle\langle j|$，其中 $T_{ij}$ 是 $D$ 上的矩阵块。编码后，块 $T_{ij}$ 配上 $|i_L\rangle\langle j_L|$。压缩标量条件蕴含 $\operatorname{tr}_B|i_L\rangle\langle j_L|=\delta_{ij}\tau_A$，所以 $DA$ 的态为
+$$
+    \sum_{ij}T_{ij}\otimes\delta_{ij}\tau_A
+       =\left(\sum_i T_{ii}\right)\otimes\tau_A
+       =\rho_D\otimes\tau_A.
+$$
+这比只检验某个逻辑基中的基态边缘相同更强，涵盖了全部逻辑相干项。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 可校正至多两个位置时，取两个不交的两元块，剩一个三维物理位置为 $C$，所以定理 27.2 给 $K\le3$。若任意三个位置都可擦除，则取三元块与其两元补集，二者各自可擦除，公共剩余块 $C$ 为空，故 $K\le1$。都是上界，不由此推出非平凡码的存在。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** $S_X,S_Z,S_XS_Z$ 都包含某个无迹单比特因子，故各自迹为零，从而 $\operatorname{tr}P=16/4=4$。单位置 $Y$ 与 $X,Z$ 都反对易，故与两个全局约束都反对易；压缩得到 $PYP=-PYP=0$。因此知道哪一位被擦除时，只需比较那个位置上的算子，所有位置都可分别满足判据。若错误位置未知，跨位置交叉乘积也必须压缩成标量。例如 $X_1X_2$ 将编码态 $|0000\rangle+|1111\rangle$ 送到另一条逻辑方向 $|1100\rangle+|0011\rangle$，因此该码不能精确校正位置未知的任意一次比特翻转。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 跟踪第一位部分迹，在交叉项 $|000\rangle\langle111|$ 和它的伴随中出现 $\langle1|0\rangle=0$。余态为 $|\alpha|^2 |00\rangle\langle00|+|\beta|^2 |11\rangle\langle11|$。因此 $(|0_L\rangle+|1_L\rangle)/\sqrt2$ 和 $(|0_L\rangle-|1_L\rangle)/\sqrt2$ 变成同一混态；没有任何确定通道可将它恢复成这两种输入分别对应的两个逻辑态。知道擦除位置也不能找回已经丢失的相位。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1　解。** 将等距嵌入分别投影到环境 $|0_E\rangle$、$|1_E\rangle$，得到
+$$
+ K_0=|0\rangle\langle0|+\sqrt{1-\gamma}|1\rangle\langle1|,
+ \qquad K_1=\sqrt\gamma\,|0\rangle\langle1|.
+$$
+$K_0^\dagger K_0=\operatorname{diag}(1,1-\gamma)$、$K_1^\dagger K_1=\operatorname{diag}(0,\gamma)$，两者相加为单位算子。$K_0\rho K_0^\dagger$ 缩放第二行、第二列对应的相干及激发占据，而 $K_1\rho K_1^\dagger$ 只将 $\gamma d$ 加到基态占据。两项相加即为 (28.2)。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2　解。** 由于 $[1-\gamma(t)][1-\gamma(s)]=e^{-\kappa(t+s)}$，(28.4) 给 $\mathcal A_{\gamma(t)}\mathcal A_{\gamma(s)}=\mathcal A_{\gamma(t+s)}$；在 $t=0$ 为单位通道。激发占据 $d(t)=e^{-\kappa t}d(0)$，相干项 $b(t)=e^{-\kappa t/2}b(0)$。当 $\kappa>0$，若一个状态不随时间变，必须有 $d=b=c=0$，态的迹为一又给 $a=1$。因此唯一静态为 $|0\rangle\langle0|$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3　解。** 给输出元素 $a',b',c',d'$，可由 (28.2) 依次解 $d=d'/(1-\gamma)$、$b=b'/\sqrt{1-\gamma}$、$c=c'/\sqrt{1-\gamma}$、$a=a'-\gamma d$，所以逆作为线性映射存在。取作为逆映射输入的状态 $|1\rangle\langle1|$，会得到对角元 $-\gamma/(1-\gamma)$ 和 $1/(1-\gamma)$。第一个为负，故逆连正性都没有，不能当作物理恢复通道。它可以在原通道的像集上定义数学逆，但不能对所有可能的物理态使用。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4　解。** 两个输入态之差是 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，经过系统通道后，该差乘上 $\sqrt{1-\gamma}$，本征值为 $\pm\sqrt{1-\gamma}$，故迹距离为 $\sqrt{1-\gamma}$。互补通道同理给 $\sqrt\gamma$。当 $\gamma=1/5$，模拟环境的后处理参数由 $(1-2\gamma)/(1-\gamma)$ 给 $3/4$；系统原来的生存率 $4/5$ 乘后处理生存率 $1/4$，正好成为环境的生存率 $1/5$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5　解。** 联合态为 $(|1_B0_E\rangle+|0_B1_E\rangle)/\sqrt2$，为纯态，联合 von Neumann 熵为零。各自的边缘均为 $\mathsf I/2$，熵为一个比特。测量两边激发，$\Pr(1,0)=\Pr(0,1)=1/2$，$\Pr(0,0)=\Pr(1,1)=0$。独立抽两个均匀比特时四种组合都会有概率 $1/4$；这里是完全负相关，不能把两边当作独立的两份输入。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1　解。** 对纯 $RBE$，$S(RB)=S(E)$、$S(RE)=S(B)$，互信息之差因此等于
+$$
+ [S(R)+S(B)-S(E)]-[S(R)+S(E)-S(B)]=2I_c.
+$$
+若有局部模拟 $\mathcal D':E\to B$，对任意块长使用张量幂 $(\mathcal D')^{\otimes n}$，仍能把输入纯化的 $RE^n$ 边缘变成 $RB^n$ 边缘。数据处理给 $I(R;B^n)\le I(R;E^n)$，所以连任意纠缠的块长输入都没有正相干信息。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2　解。** 设各自降级映射为 $\mathcal D_i$；乘积通道可用 $\mathcal D_1\otimes\mathcal D_2$ 降级。对任意输入 $\rho_{A_1A_2}$，总相关量就是 $I(B_1;B_2)$ 或 $I(E_1;E_2)$。正是在这里对两个输出分别使用 $\mathcal D_1$、$\mathcal D_2$，才有
+$$
+ I(B_1;B_2)\ge I(E_1;E_2),\qquad
+ I_c(\rho_{A_1A_2},\mathcal N_1\otimes\mathcal N_2)
+ \le I_c(\rho_{A_1},\mathcal N_1)+I_c(\rho_{A_2},\mathcal N_2).
+$$
+取两个各自达到最大值的输入之积，互信息差为零，故可取等。三条通道（两个因子和乘积）都适用 (29.3)，所以得到量子容量相加。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3　解。** $\gamma=1/4$ 时 $I_c=h_2(3/8)-h_2(1/8)>0$，因为 $h_2$ 在 $(0,1/2)$ 上严格增加。换成 $\gamma=3/4$，系统和环境互换，熵差成为它的负值。一个输入的负值不约束所有其他输入，更不能直接排除块长纠缠输入的收益。真正推出零容量的是这时反可降级，相关数据处理可用于所有块长。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4　解。** 若 $0<\gamma<1/2$，结合 $h_2''(y)=-1/[\ln(2)y(1-y)]$ 得
+$$
+ f_\gamma''(x)
+  =\frac{2\gamma-1}
+   {\ln(2)\,x[1-(1-\gamma)x](1-\gamma x)}<0 .
+$$
+对 $\gamma=0$，直接用 $f_0=h_2$ 也得同一个分式。$f_\gamma$ 在 $[0,1]$ 连续，两端为零（在一处用 $h_2(\gamma)=h_2(1-\gamma)$），而足够小的正 $x$ 上函数为正。故最大点必在内部，严格凹性使其唯一。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5　解。** 换成 $v=(2-x)/x\ge1$ 后，目标为 $2\ln v/(v+1)$，端点 $v=1$ 与 $v\to\infty$ 的值均为零；导数为零要求 $\ln v=1+1/v$。左侧严格增加、右侧严格下降，唯一解对应全局最大。写 $u=1/v$，则 $u e^u=e^{-1}$，最大值为 $2(1+u)/(1/u+1)=2u=2W(e^{-1})$。将自然对数换成以二为底并乘 (29.5) 的 $2\delta$，得到 (29.6)。如果余项一致有界，实际目标的最大值和首项的最大值相差至多这个余项界；仅逐点成立的展开无法直接控制随 $\delta$ 移动的最佳 $x$。
+
+</div>
+
+## 第三十章
+
+[返回第三十章](30_discrete_state_chain_resolvent_and_bound_threshold.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+写 $w=w_1 e_1+w_{\mathrm t}$，其中 $w_{\mathrm t}$ 在后续的半链上。方程为 $z w_1-J w_2=1$，以及 $(z-H_{\mathrm t})w_{\mathrm t}=Jw_1 e_2$。由于尾部的 $H_{\mathrm t}$ 与原半链平移等价，$w_2=Jw_1\langle e_2,(z-H_{\mathrm t})^{-1}e_2\rangle=Jw_1q(z)$。所以 $(z-J^2q)w_1=1$；$w_1=q(z)$，即得自洽式。若浴只剩一格，其算子为零，$q(z)$ 就是 $1/z$，没有带的割线。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+正弦积分表象中，$e_1$ 的模平方是 $(2/\pi)\sin^2 k$，能量为 $E=2J\cos k$，在 $0<k<\pi$ 可一一换元。因 $|dE/dk|=2J\sin k$，
+$$
+ d\mu_{e_1}(E)=\frac{\sqrt{4J^2-E^2}}{2\pi J^2}\,dE
+                 \quad (|E|<2J).
+$$
+积分可换回 $(2/\pi)\int_0^\pi\sin^2k\,dk=1$。这是端点向量 $e_1$ 的谱权重，多出的 $\sin^2 k$ 来自该向量在正弦表象的振幅；若只按均匀 $dk/\pi$ 数模态，换元会给 $1/[\pi\sqrt{4J^2-E^2}]$，不是这里的半圆密度。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$\Omega>\Omega_c$，故有唯一上根 $E_b>2J$。令酉变换 $Ud=d,\ Ue_n=(-1)^n e_n$，它将每个相邻格点的耦合变号，却不改额外格点的对角元。于是 $H(-\Omega)=-U H(\Omega)U^*$。若 $\psi$ 是旧算子的归一化 $E_b$ 本征态，则 $U\psi$ 是新算子的 $-E_b$ 本征态；因 $Ud=d$，$\big|\langle d,U\psi\rangle\big|^2=\big|\langle d,\psi\rangle\big|^2$，原子的权重不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+在尾部 $w_{n+1}-(E/J)w_n+w_{n-1}=0$。$E=2J$ 时重根为 $+1$，解为 $A+Bn$；$E=-2J$ 时重根为 $-1$，解为 $(-1)^n(A+Bn)$。任何非零这样的尾部都是非平方可积的。若尾部为零，递推把零传回链首，再由 $g>0$ 强迫额外格点为零。因而带边分母趋零最多表示预解式较尖、或对应非归一化的阈值解，并不能产生谱原子。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+令 $E_b=2J+\kappa$。在上边界，
+$$
+ q(2J+\kappa)
+ =\frac1J-\frac{\sqrt\kappa}{J^{3/2}}
+   +\frac{\kappa}{2J^2}+O(\kappa^{3/2}).
+$$
+若 $\Omega=\Omega_c+\delta$，方程 $F(E_b)=0$ 就给
+$\delta=(g^2/J^{3/2})\sqrt\kappa+O(\kappa)$。以 $\sqrt\kappa$ 作局部变量反解，可得
+$$
+ \kappa=\frac{J^3}{g^4}\delta^2+O(\delta^3),\qquad
+ q'(2J+\kappa)=-\frac{1}{2J^{3/2}\sqrt\kappa}+O(1).
+$$
+所以 (30.4) 给
+$w_b=\frac{2J^{3/2}}{g^2}\sqrt\kappa+O(\kappa)
+     =\frac{2J^3}{g^4}\delta+O(\delta^2)$。
+能量离边缘的距离在二次阶，额外格点的谱权重在一次阶。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章](31_unitary_survival_band_edge_and_threshold_decay.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$H d=\Omega d+g e_1$，故 $\langle d,Hd\rangle=\Omega$，$\langle d,H^2d\rangle=\|Hd\|^2=\Omega^2+g^2$。Taylor 展开得
+$a(t)=1-i\Omega t-(\Omega^2+g^2)t^2/2+O(t^3)$，相乘时 $(-i\Omega t)(i\Omega t)$ 给 $+\Omega^2t^2$，与两个二次项的 $-\Omega^2t^2$ 抵消。因此 $P(t)=1-g^2t^2+O(t^4)$（奇次项由 $P(-t)=P(t)$ 消失）。当 $\Omega\ne0$，$a(t)$ 的辐角在原点的一阶导数为 $-\Omega$，但 $P'(0)=0$；这是相位变化，不是线性漏出。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+写 $s=2J-E$。当 $\Omega=\Omega_c$，$((1-\eta)E-\Omega)^2=(1-\eta)^2s^2$，第二项 $\eta^2(4J^2-E^2)=\eta^2(4Js-s^2)$。分母首项是 $4\pi\eta^2 Js$，分子首项是 $2\eta\sqrt J\,s^{1/2}$，故密度主项为 $d_* s^{-1/2}$，$d_*=1/(2\pi\eta\sqrt J)$。宽 $\delta$ 的最后能量区间权重为 $2d_*\sqrt\delta+O(\delta^{3/2})$，趋零，没有原子。普通带边由 (31.3) 给 $\frac23\kappa_+\delta^{3/2}+O(\delta^{5/2})$，比阈值衰减多一幂。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+上端 $E=2J-s$，时间因子 $e^{-itE}=e^{-2iJt}e^{its}$；下端 $E=-2J+s$，因子为 $e^{2iJt}e^{-its}$。用 $c e^{-s}$ 提取端值时，两种积分成为
+$$
+ \int_0^\infty e^{\pm its}e^{-s}s^\alpha\,ds
+ =\Gamma(\alpha+1)(1\mp it)^{-(\alpha+1)}
+ \sim \Gamma(\alpha+1)e^{\pm i\pi(\alpha+1)/2}t^{-(\alpha+1)} .
+$$
+剩余项由引理 31.1 控制。若 $\kappa_+=\kappa_-=\kappa$，两个指数互为共轭，主项为 $2\kappa\Gamma(3/2)t^{-3/2}\cos(2Jt-3\pi/4)$，不能用常数振幅代替这一摆动。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+记 $\langle\psi_b,d\rangle=\alpha$。在束缚态上的初始投影是 $\alpha\psi_b$，其总概率是 $|\alpha|^2=w_b$。演化后这部分变成 $e^{-itE_b}\alpha\psi_b$，重测 $d$ 时还须再投影一次，振幅为 $e^{-itE_b}\alpha\langle d,\psi_b\rangle=e^{-itE_b}|\alpha|^2=e^{-itE_b}w_b$。连续谱的 $d$ 投影趋零，所以长时间概率为 $w_b^2$。总束缚概率包括了束缚态在链上各格的尾部，而重测只问最初格点。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+在比特基 $|0\rangle,|1\rangle$ 中，对环境取偏迹，真空部分和链中有一激发的部分交叉积消失。并且 $\|\psi_{\mathrm b}\|^2=1-|a|^2$，故
+$$
+ \rho'=\begin{pmatrix}
+ \rho_{00}+(1-|a|^2)\rho_{11}&\overline a\,\rho_{01}\\
+ a\,\rho_{10}&|a|^2\rho_{11}
+ \end{pmatrix}.
+$$
+Kraus 算子可取 $\operatorname{diag}(1,a)$ 和 $\sqrt{1-|a|^2}\,|0\rangle\langle1|$，平方和（先取共轭转置再乘自身）为单位算子。若同一族总能按时间相加组合，激发存活概率就必须满足 $P(t+s)=P(t)P(s)$。又 $P(0)=1$，且 (31.2) 给 $P'(0^+)=0$，这样的半群律将推出每个时刻的右导数为零并使 $P$ 恒为一，与 $g>0$ 的非零二次项矛盾。环境在相邻两段之间没有被重置为真空，不能据初始真空条件把精确演化当成恒速半群。
+
+</div>
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** 对 $m=M\operatorname{sgn}x$，$I(x)=M|x|$。零能上分量为 $Ce^{-M|x|}$，下分量的非零解 $e^{M|x|}$ 不可积。因 $\int_\mathbb R e^{-2M|x|}dx=1/M$，归一化态为 $(\sqrt M e^{-M|x|},0)^T$。上分量在 $x=0$ 连续且各侧导数不同，但弱导数有界并在 $L^2$ 内，因此属于 $H^1$ 域；一阶方程中没有产生跳跃所致的 Dirac delta。这一步没要求阶梯质量在零处可微。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** $\Gamma^2=I$ 且 $D\Gamma+\Gamma D=0$，故 $D_\mu^2=D^2+\mu^2 I$。若旧零模具有 $\Gamma$ 本征值 $\chi=\pm1$，则 $D_\mu\psi=\mu\chi\psi$。同时对域中任意 $\psi$，$\|D_\mu\psi\|^2=\|D\psi\|^2+\mu^2\|\psi\|^2\ge\mu^2\|\psi\|^2$；由自伴性，谱避开 $(-|\mu|,|\mu|)$，所以不再有零能量。局域态没有消失，却不再固定在零点。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** $I(x)=(M/a)\log\cosh(ax)$，故上分量为 $C\operatorname{sech}^{M/a}(ax)$。若 $M=a$，平方积分为 $2/a$，取 $C=\sqrt{a/2}$。若 $M=2a$，令 $y=\tanh(ax)$，有 $\int\operatorname{sech}^4(ax)dx=a^{-1}\int_{-1}^1(1-y^2)dy=4/(3a)$，取 $C=\sqrt{3a/4}$。两者下分量均为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** $m(x)=0$ 等价于 $\cosh^2 x=2$，有两个对称解，内部质量为负，外部质量为正。但两无穷远都是 $M>0$。于是 $e^{-I}$ 在左端增长而在右端衰减，$e^I$ 的情形相反，任何非零零能解都不能在两端同时平方可积。零核为空是所求；它不排除 $E\ne0$ 的局域态，若有这些态，手征对称将它们成对排列。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** $\log u(x)=\log C-I(x)$。所以在右端除以 $x$ 得极限 $-m_+$，左端除以 $|x|$ 得极限 $m_-$，二者都负。然而 $I(x)-m_\pm x$ 不一定趋于有限常数。比如在远右侧取 $m(x)=M-(1+x)^{-1}$ 并在有限区间光滑接到负的左极限，则 $I(x)=Mx-\log(1+x)+C'$ 在右侧，尾为常数乘 $(1+x)e^{-Mx}$，并不是常数乘纯指数。对数衰减率和精确前因子是不同信息。
+
+</div>
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** $\nu=1/2$ 或 $1$ 都没有正整数小于 $\nu$，故开隙列表仅 $0$。$\nu=3/2$ 时为 $0,\pm\sqrt2$；$\nu=2$ 时为 $0,\pm\sqrt3$；$\nu=5/2$ 时为 $0,\pm2,\pm\sqrt6$（均用 $E/a$）。若令 $n=\nu$，公式会得到 $\sqrt{e_n}=\nu$，已碰到连续谱下界的绝对能量；对应的最后一层 $\operatorname{sech}^{0}t$ 也不是平方可积零态，所以不得算成开隙束缚态。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** $B_2^\ast=-\partial_t+2\tanh t$，作用 $\operatorname{sech}t$ 得 $3\operatorname{sech}t\tanh t$。由于令 $y=\tanh t$ 后 $\int\operatorname{sech}^2t\tanh^2t\,dt=\int_{-1}^1y^2dy=2/3$，归一化上分量为 $\phi=\sqrt{3/2}\operatorname{sech}t\tanh t$，能量平方 $e_1=3$。直接算 $B_2\phi=\sqrt{3/2}\operatorname{sech}t$，故归一化伙伴为 $\chi=\operatorname{sech}t/\sqrt2$，其范数平方确为一。正 Dirac 能量态为 $(\phi,\chi)^T/\sqrt2$，能量 $a\sqrt3$。两个分量各有范数平方 $1/2$，合起来一。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** $B_1^\ast1=\tanh t$。写 $h_1^-=-\partial_t^2+1-2\operatorname{sech}^2 t$，利用 $(\tanh t)'=\operatorname{sech}^2t$ 及 $(\tanh t)''=-2\operatorname{sech}^2t\tanh t$，可核对 $h_1^-(\tanh t)=\tanh t$。但 $\tanh t$ 在两端趋于 $\pm1$，平方积分发散，因此不是阈值处的 $L^2$ 本征态。这与开隙中仅有零态完全相容。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** $e_n=\nu^2-\eta^2$，所以 $M-E_n^+=a(\nu-\sqrt{\nu^2-\eta^2})=a\eta^2/(\nu+\sqrt{\nu^2-\eta^2})\sim a\eta^2/(2n)$。再写 $y=\tanh t$，把 (33.5) 的逐层形状写作 $\operatorname{sech}^{\eta}t\,P(y)$。作用 $B_\alpha^\ast$ 后多项式变成 $(\alpha+\eta)yP(y)-(1-y^2)P'(y)$；故其在 $y=\pm1$ 的值是旧端点值乘 $\pm(\alpha+\eta)$，从常数多项式起不为零。最后的尾形主项仍是非零常数乘 $\exp(-\eta |t|)$。物理 $t=ax$ 给指数长度 $1/(a\eta)$，发散是一阶倒数，能量接近带边是二次幂，这是两种不同的尺度。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 正能量中的序号为整数 $1\le n<M/a$，故正负能量对数为 $\lceil M/a\rceil-1$，等于零当且仅当 $a\ge M$。减小 $a$ 经过 $M/n$（$n=1,2,\ldots$）时，新的序号 $n$ 从带边进入开隙；恰在 $a=M/n$ 尚不能数入，因为条件严格。这只改过渡空间宽度，远处质量绝对值仍是 $M$，零态则一直存在。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+从 $\phi_0'=-q\phi_0$，有 $\phi_1=a^\dagger\phi_0=\sqrt2 q\phi_0$。再求 $a^\dagger\phi_1/\sqrt2$，得到
+$$
+ \phi_2(q)=\frac{2q^2-1}{\sqrt2}\phi_0(q).
+$$
+由于 $|\phi_0|^2=\pi^{-1/2}e^{-q^2}$ 是方差 $1/2$ 的中心高斯密度，$\langle\phi_0,\phi_1\rangle=\sqrt2\int q|\phi_0|^2=0$、$\langle\phi_0,\phi_2\rangle=(2\int q^2|\phi_0|^2-1)/\sqrt2=0$；$\phi_1$ 与 $\phi_2$ 则由奇偶性正交。再由高斯的四阶矩 $3/4$ 核对 $\|\phi_2\|=1$，$\|\phi_1\|=1$。对应能量为 $\hbar\omega/2,3\hbar\omega/2,5\hbar\omega/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 $Q=(a+a^\dagger)/\sqrt2$ 和 $P=(a-a^\dagger)/(i\sqrt2)$，
+$$
+ Q\phi_n=\frac{\sqrt n\,\phi_{n-1}+\sqrt{n+1}\,\phi_{n+1}}{\sqrt2},
+ \qquad
+ P\phi_n=\frac{\sqrt n\,\phi_{n-1}-\sqrt{n+1}\,\phi_{n+1}}{i\sqrt2}.
+$$
+二者与 $\phi_n$ 正交，故两个均值为零；两项相互正交，故两个范数平方都为 $(n+n+1)/2=n+1/2$。物理位置为 $x=\sqrt{\hbar/(m\omega)}\,Q$，物理动量为 $p_x=\sqrt{m\hbar\omega}\,P$，所以对应二次矩分别是 $\hbar(n+1/2)/(m\omega)$ 与 $m\hbar\omega(n+1/2)$，具有位置平方和动量平方的物理量纲。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+定理 34.2 知逆算子在 Hermite 基上是乘子 $(E_n-\lambda)^{-1}$。用前 $N+1$ 个基向量的正交投影 $\Pi_N$，截断算子 $\Pi_N(H-\lambda I)^{-1}$ 有有限秩，而二者之差的对角乘子在 $n\le N$ 为零、其余不变。所以
+$$
+ \|(H-\lambda I)^{-1}-\Pi_N(H-\lambda I)^{-1}\|
+ =\sup_{n>N}|E_n-\lambda|^{-1}.
+$$
+上界从平方求和即得；对单个 $\phi_n$ 测试则可任意逼近上确界，故是等式。由于 $E_n\to+\infty$，此范数趋于零。紧算子在算子范数下闭合，而且有限秩算子紧，故逆算子紧。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由于 $2p>1$，幂级数 $\sum_{n\ge0}(n+1)^{-2p}$ 收敛，取其倒数平方根为 $C$ 即归一化。因为 $E_n$ 与 $n+1$ 仅相差有界正比例，平均能量有限当且仅当 $\sum(n+1)^{1-2p}$ 收敛，即 $1-2p<-1$，所以需要 $p>1$。另一方面定义域条件是 $\sum E_n^2|c_n|^2<\infty$，等价于 $\sum(n+1)^{2-2p}<\infty$，恰当 $p>3/2$ 时成立。取 $p=5/4$ 就是平均能量有限而不属于 $D(H)$ 的例子；其幺正演化仍然存在，但在 $t=0$ 不具有 $L^2$ 强时间导数，否则系数求导会要求 $\sum E_n^2|c_n|^2<\infty$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+记 $d=\hbar\omega$、$r=e^{-\beta d}\in(0,1)$，由几何级数
+$$
+ Z(\beta)=\sum_{n\ge0}e^{-\beta d(n+1/2)}
+ =\frac{e^{-\beta d/2}}{1-e^{-\beta d}}.
+$$
+能量概率为 $(1-r)r^n$，求和或对 $\log Z$ 求导得
+$$
+ U=d\left(\frac12+\frac r{1-r}\right),\qquad
+ \operatorname{Var}(E)=d^2\frac r{(1-r)^2}.
+$$
+当 $\beta d\to\infty$，平均能量 $U=d/2+O(de^{-\beta d})$，趋于零点能。相反当 $\beta d\downarrow0$，由 $U=d/2+d/(e^{\beta d}-1)$ 展开得 $U=1/\beta+O(\beta d^2)$；给定 $d$ 时高温主项是 $1/\beta=k_{\mathrm B}T$。此时方差主项为 $1/\beta^2$。这是从无限离散量子能级得到的两个温度尺度极限。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+Poisson 变量 $N$ 的均值与方差都为 $|z|^2$（可对其生成函数 $\exp(|z|^2(t-1))$ 求导验证）。因为能量为 $d(N+1/2)$、$d=\hbar\omega$，故平均能量与方差为
+$$
+ \langle H\rangle=d(|z|^2+1/2),\qquad
+ \operatorname{Var}(H)=d^2|z|^2.
+$$
+位置与动量均值为 $\sqrt2\operatorname{Re}z,\sqrt2\operatorname{Im}z$。若 $z=i$，初始均值为 $(0,\sqrt2)$。当 $\omega t=\pi/2$，由 (35.2) 新相干参数为 $i e^{-i\pi/2}=1$，故均值变为 $(\sqrt2,0)$。这与经典的无量纲谐振子相空间旋转相同；能量概率并未改变。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+由 (35.6)，$V_Q=1/2$、$C=1$、$V_P=1/(4(1/2))+4(1/2)=5/2$，因此
+$$
+ \Gamma=\begin{pmatrix}1/2&1\\1&5/2\end{pmatrix},\quad
+ \det\Gamma=5/4-1=1/4,\qquad V_Q V_P=5/4.
+$$
+所以包含交叉协方差的 Schrödinger 不确定性式 (35.4) 恰取等，但较粗的 Heisenberg 乘积界 $V_QV_P\ge1/4$ 没有取等。初始位置概率密度仍与 $v_0=1/2,\kappa=0$ 的高斯完全相同；动量作用却感知到了二次相位的导数。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+利用 (35.8)，当 $\theta=\pi/4$ 时
+$$
+ \Gamma(t)=
+ \begin{pmatrix}
+ (1/4+1)/2 & (1-1/4)/2\\
+ (1-1/4)/2 & (1/4+1)/2
+ \end{pmatrix}
+ =
+ \begin{pmatrix}5/8&3/8\\3/8&5/8\end{pmatrix}.
+$$
+当 $\theta=\pi/2$ 时两个坐标互换（其中一个换符号），故 $\Gamma(t)=\operatorname{diag}(1,1/4)$。前者行列式 $25/64-9/64=1/4$，后者也为 $1/4$。中间时刻虽然两个坐标各自的方差变得一样，却还有非零交叉项，本征值一直是 $1/4$、$1$，不能据其对角项相同就把波包误判为未压缩的相干态。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+在 $\mathcal D$ 中，平均能量由谱定义为 $\sum_nE_n|c_n|^2$，不要求强算子 $H$ 的定义域。用有限 Hermite 组合的二次型恒等式及范数收敛得到
+$$
+ \langle H\rangle=\frac{\hbar\omega}{2}(\|Q\psi\|^2+\|P\psi\|^2)
+ =\frac{\hbar\omega}{2}(q_0^2+p_0^2+V_Q+V_P).
+$$
+由不确定性式 $V_QV_P\ge C^2+1/4$，且 $V_Q+V_P\ge2\sqrt{V_QV_P}\ge1$。给定下界严格等价于 $C=0,V_Q=V_P=1/2$ 且行列式取等。由定理 35.2，这要求归一化高斯具有 $v_0=1/2,\kappa=0$；等号条件还给 $a\psi=(q_0+ip_0)\psi/\sqrt2$，故由 (35.2) 的唯一性恰为 $\psi_z$，$z=(q_0+ip_0)/\sqrt2$，除整体相位之外唯一。该相干态确能达到下界。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+$\omega(\pi/\omega)=\pi$，旋转矩阵 $R_\pi=-I_2$。均值向量会乘 $-1$，协方差变换为 $(-I_2)\Gamma(-I_2)^{\mathsf T}=\Gamma$。对相干态，初始协方差为 $I_2/2$，任意正交旋转都保持它，所以任意时刻协方差不变。相干态向量本身仍由 (35.2) 的整体相位与参数旋转决定。在 $t=2\pi/\omega$ 时，参数已复原但整体相位为 $-1$；在 $t=4\pi/\omega$ 时整体相位也恢复。更一般地，若要求所有状态向量同时严格复原，基态的相位 $e^{-i\omega t/2}$ 必须为 $1$，即 $t$ 为 $4\pi/\omega$ 的整数倍，这同时使所有能级相位为 $1$。所以共同的最小正严格复原周期为 $4\pi/\omega$，而二次矩的复原可以更早。
+
+</div>

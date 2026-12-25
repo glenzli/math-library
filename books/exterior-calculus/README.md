@@ -42,6 +42,8 @@
 33. [同为平坦联络，三维的 Chern–Simons 积分为什么能差一个整数](33_chern_simons_gauge_change_and_su2_degree.md)
 34. [两张互不相碰的子流形，怎样用方向图的度数读出链接](34_angular_linking_degrees_and_transverse_fillings.md)
 35. [沿一张子流形做纤维积分，怎样得到其补空间里的链接形式](35_linking_forms_by_fiber_integration_and_meridians.md)
+36. [恰当涡量二形式的螺旋度与边界势差](36_exact_vorticity_forms_helicity_and_boundary_gauges.md)
+37. [Euler 涡量输运、环流和螺旋度平衡](37_euler_vorticity_transport_kelvin_and_helicity_balance.md)
 
 [习题解答](SOLUTIONS.md)
 

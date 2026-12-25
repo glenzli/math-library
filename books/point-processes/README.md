@@ -42,6 +42,14 @@
 33. [许多独立扩散粒子怎样保持泊松平衡并忘掉局部波动](33_stationary_poisson_diffusion_and_fourier_correlations.md)
 34. [Poisson–Voronoi 典型胞的体积矩](34_poisson_voronoi_palm_cell_volume_moments.md)
 35. [Poisson–Voronoi 零胞与体积偏倚](35_poisson_voronoi_zero_cell_and_length_bias.md)
+36. [第三十六章　距离越近影响越大，泊松场的总影响会不会发散](36_singular_poisson_potentials_and_stable_laws.md)
+37. [第三十七章　总读数偶尔特别大，是一个点造成的还是许多点一起造成的](37_poisson_potential_one_big_jump_and_cutoff_limits.md)
+38. [第三十八章　总点数相同，为什么这一排点在长窗口里更均匀](38_cyclic_fourier_projection_and_log_window_variance.md)
+39. [第三十九章　一个窗口接近正态，两个相邻窗口可不可以分开看](39_determinantal_window_gaussian_fluctuations_and_adjacent_counts.md)
+40. [第四十章　按质量抽走一个伽马原子，剩下的会怎样](40_gamma_poisson_atoms_and_size_biased_deletion.md)
+41. [第四十一章　稳定原子依次被抽走，为什么每次删除都改变参数](41_stable_poisson_atoms_tilted_deletion_and_partition_growth.md)
+42. [第四十二章　极大的粒子偶尔出现，还能按体积开平方吗](42_unbounded_boolean_grains_second_moment_and_clt.md)
+43. [第四十三章　大粒子很少，为什么却支配覆盖率的方差](43_pareto_boolean_long_range_covariance_and_window_variance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -72,3 +80,11 @@
 第三十二章从配对标记泊松测度推导随机位移的边缘强度、跨图协方差和共享计数条件分布。第三十三章在保守独立扩散的泊松平衡下建立半群两时协方差、Fourier 模衰减和时间平均方差，区分随机总粒子数与局部空间波动。
 
 第三十四章由 Palm 加点及空球并集精确积分典型 Voronoi 胞体积矩、强度缩放与无维数依赖指数尾。第三十五章以 Mecke 公式建立零胞体积偏倚、胞内位置联合分布和一维 Gamma 长度及独立均匀相位。
+
+第三十六章把幂核贡献映到大小轴，证明几乎必然有限、平均发散及精确正稳定律。第三十七章证明极端大读数由一份贡献主导，并以截平区泊松点数划分稳定、正截平与高密度正态极限。
+
+第三十八章以有限 Fourier 投影构造圆周点过程，把计数方差变成穿越窗口边界的核能量并证明对数首项；第三十九章用窗口谱得到单窗正态波动，再计算两个相邻窗口的主要负相关。
+
+第四十章以 Mecke 公式推导归一化伽马点图的质量偏置删点、独立断棒与标签分割；第四十一章用总量负幂倾斜建立稳定原子的删点闭合，并得到不同的块增长规律。
+
+第四十二章识别无界布尔球的二阶体积矩阈值，以独立标记截断证明覆盖的中心极限定理。第四十三章精算 Pareto 长程重叠，并区分非可积、临界对数及通常体积方差的三种尺度。

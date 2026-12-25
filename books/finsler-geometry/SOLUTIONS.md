@@ -2254,3 +2254,195 @@ $(2/3)d_F(x,y)\le d_{F_{\rm m}}(x,y)\le(4/3)d_F(x,y)$，以及
 $(3/4)d_F(x,y)\le d_{F_{\rm a}}(x,y)\le(3/2)d_F(x,y)$。此外两可逆距离满足 $d_{F_{\rm m}}\le d_{F_{\rm a}}$。这些比较对任意有序端点均成立，尽管原 $d_F$ 一般不对称。
 
 </div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** $1-e^{-R}=1/2$，所以由 (50.3) 欧氏面积缩小为原来的 $1/4$，即 $10/4=5/2$。BH 密度为 $\pi/10$，乘以上述面积得 $\pi/4$，正与 (50.4) 相符，且均与内点选择无关。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** $r^2=1/4$，中心 $x/(1-r^2)=(2/3,0)$，平行 $x$ 半轴为 $4/3$，垂直半轴为 $2/\sqrt3$。极体面积为 $\pi(4/3)(2/\sqrt3)=8\pi/(3\sqrt3)$，HT 密度为 $8/(3\sqrt3)$。也可核对 (50.7) 为 $(3/4)^{-3/2}$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** 二维积分为 $2\pi\int_0^{1-e^{-R}}t(1-t^2)^{-3/2}dt=2\pi((2e^{-R}-e^{-2R})^{-1/2}-1)$。故当 $R\to\infty$，首项 $\sqrt2\pi e^{R/2}$，指数 $1/2$，与一般式 (50.8) 的 $d=2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 切球 $(-x,1-x)$ 的极区间为 $[-1/x,1/(1-x)]$，长度 $1/(x(1-x))$，除以 $\kappa_1=2$ 得密度 $1/(2x(1-x))$。令 $\varepsilon=e^{-R}$，正向球为 $(\varepsilon/2,1-\varepsilon/2)$。用原函数 $\tfrac12\log(x/(1-x))$，两端相减得 $\log((2-\varepsilon)/\varepsilon)=R+\log(2-e^{-R})$，核对 (50.9)。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 若 $d_F(0,z)<R-d_F(o,0)$，由 $d_F(o,z)\le d_F(o,0)+d_F(0,z)$ 得第一包含。若 $d_F(o,z)<R$，由 $d_F(0,z)\le d_F(0,o)+d_F(o,z)$ 得第二包含。对体积取对数再除以 $R$，半径偏移是常数，与 $R$ 的比值趋零，因此已知中心指数极限时两侧均趋同一指数。若原体积含首项 $Ce^{aR}$，常数半径偏移可能将 $C$ 乘以固定因子 $e^{a\,\text{偏移}}$，所以该夹逼不一定确定新系数。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** $d=1$，$\kappa_1=2$，领先系数 $(d+1)/(d!\kappa_d)=2/2=1$，故 $V_{\rm HT,F}(R)=R+O(1)$。上一章在中心处算得 $R+\log(2-e^{-R})$，恰为 $R+\log2+o(1)$。二者线性首项一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** $\alpha_j=1/3$，在最大坐标区域 $\lambda_i\ge1/3$，当 $R>0$ 时其自身下界 $e^{-R}/3$ 自动满足。其它两个 $t_j$ 上限为 $R+\log3+\log\lambda_i$，在 $R$ 与 $R+\log3$ 之间。因此区域包含 $[0,R)^2$，包含于 $[0,R+\log3]^2$；各区域的领先体积为 $R^2/(2\pi)$，共三个，故领先系数 $3/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 按边界次序，$K^\circ$ 的六顶点可取 $(1/2,0),(0,1/2),(-1/2,1/2),(-1/2,0),(0,-1/2),(1/2,-1/2)$。相邻顶点的二维行列式皆为 $1/4$，面积为 $\tfrac12(6/4)=3/4$。式 (51.10) 给 $\binom42/(2^2\cdot2!)=6/8=3/4$，吻合。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** $|K|=4\cdot8=32$，$|K^\circ|=\binom63/(8\cdot6)=5/12$。$\kappa_3=4\pi/3$，故两球体积之比 BH/HT 为 $\kappa_3^2/(|K||K^\circ|)=(16\pi^2/9)/(40/3)=2\pi^2/15$。Hilbert HT 体积领先系数与 Funk HT 正向球之比为 $\binom63=20$，来自 (51.11) 与 (51.5)。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 当 $i=0$，$t_j=-u_j$；当 $i>0$，$t_0=u_i,t_j=u_i-u_j$（$j\ne0,i$），逆变换为 $u_i=t_0,u_j=t_0-t_j$。矩阵与其逆均有整数条目，所以行列式是可逆整数单位，即 $\pm1$。因此 $u$ 中 Funk HT 密度为 $1/(2\pi)$，Hilbert HT 密度为 $(3/4)/\pi=3/(4\pi)$，比值 $3/2=\binom42/2^2$。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** $G^{-1}=\operatorname{diag}(1/4,1)$，所以 $H(\xi)=\sqrt{\xi_1^2/4+\xi_2^2}$，$A_2(\xi)=(\xi_1/4,\xi_2)$。因此 $\Delta_{F,2}u=u_{x_1x_1}/4+u_{x_2x_2}$。给定二次函数的二阶偏导为 $2,6$，算子值为 $1/2+6=13/2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 欧氏 $H(\xi)=|\xi|=\sqrt5$，$A_4(\xi)=|\xi|^2\xi=5(1,2)=(5,10)$。配对 $\xi(A_4(\xi))=5+20=25=H(\xi)^4$，切向范数 $F(A_4(\xi))=\sqrt{25+100}=5\sqrt5=H(\xi)^3$，两个公式均成立。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** 若 $u,v$ 同为极小点且同迹，$(u+v)/2$ 亦同迹。严格凸性给 $\Phi_p((du+dv)/2)\le(\Phi_p(du)+\Phi_p(dv))/2$，且在 $du\ne dv$ 处严格。如果该集合正测度，积分严格降低，矛盾。故 $d(u-v)=0$ 几乎处处，且 $u-v\in W_0^{1,p}$，由 Poincaré 得 $u=v$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 此处 $A_4(du)=|du|^2du$。由于 $du=(x_1,0)$，$\Delta_{F,4}u=\partial_{x_1}(x_1^3)=3x_1^2$；$v$ 的微分为常量，算子值零。然而 $d(u+v)=(x_1+1,0)$，所以 $\Delta_{F,4}(u+v)=3(x_1+1)^2$，通常与 $3x_1^2$ 不同，如原点处分别为三和零。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** 仿射函数的微分恒为 $\xi$，故通量 $A_p(\xi)$ 为固定向量。对光滑紧支撑测试 $\eta$，$\int d\eta(A_p(\xi))dx=0$（每个偏导的积分为零），由密度与 Hölder 可延伸至所有 $W_0^{1,p}$ 测试，所以仿射函数是给定迹的弱 $p$-调和函数；定理 52.1 的唯一性推出其是唯一延拓。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** 半径积分 $I(1,2)=\int_1^2r^{-2}dr=1/2$。故 $g_{1,2}(r)=2(1-1/r)$，$u(x)=2(1-F(x)^{-1})$，容量 $3\omega_F(1/2)^{-1}=6\omega_F$。边界半径一和二上的值分别为零和一。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 临界指数 $p=n=2$ 时 $I(1,e^2)=\log(e^2)=2$，所以 Lebesgue 容量为 $2\omega_F/2=\omega_F$。BH 测度乘 $\pi/\omega_F$，BH 容量恰为 $\pi$，不依赖椭球的轴长比，事实上对所有满足假设的范数球形状均成立。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 指数 $(n-1)/(p-1)=3/2$，故 $I(1,4)=2(1-1/2)=1$，容量为 $4\omega_F I^{-2}=4\omega_F$。新积分 $I(3,12)=2(1/\sqrt3-1/\sqrt{12})=1/\sqrt3$，新容量 $4\omega_F(\sqrt3)^2=12\omega_F$，正好是原来的 $3^{4-3}=3$ 倍。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** $g'(r)=1/r^2>0$，当 $p=2$ 时 $b(r)=g'(r)$，故 $c=r^{n-1}b(r)=1$。通量向量为 $X=x/F(x)^3$，由 (53.15) 得 $\operatorname{div}X=3\omega_F\delta_0$，是正号；$g(r)$ 本身为负不表示其径向导数为负。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** $\alpha<0$，故 $b^\alpha\to0$，(53.7) 给 $\lim g_{a,b}(r)=(r^\alpha-a^\alpha)/(-a^\alpha)=1-(r/a)^\alpha$。极限导数 $-\alpha a^{-\alpha}r^{\alpha-1}$，其中 $\alpha-1=-(n-1)/(p-1)$，于是常通量 $c=(-\alpha)^{p-1}a^{-\alpha(p-1)}=(-\alpha)^{p-1}a^{n-p}$。乘 $n\omega_F$ 正是 (53.13) 的容量极限。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** 凸球满足 $2W+tW=(2+t)W$，所以体积为 $\omega_F(2+t)^3=\omega_F(8+12t+6t^2+t^3)$。取右导数得 $P_H(E)=12\omega_F$。而 $3\omega_F^{1/3}|2W|^{2/3}=3\omega_F^{1/3}(8\omega_F)^{2/3}=12\omega_F$，恰好取等。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 变换 $C=\operatorname{diag}(2,3)$ 将椭圆单位球送到 Euclidean 单位圆，面积变换因子为 $6$。故 $\omega_F=\pi/6$，尖锐常数为 $2\sqrt{\pi/6}$。由椭圆球本身取等可知不能再提高此常数。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 映射 $x\mapsto ax$ 的切向面积变换为 $a^{n-1}$，且外单位法向不变，因此 $P_H(aE)=a^{n-1}P_H(E)$。另一方面 $|aE|=a^n|E|$，故右侧体积的 $(n-1)/n$ 次幂也乘 $a^{n-1}$，说明该不等式在尺度变换下保持不变。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 沿外单位法向离边界距离 $s$ 的点 $x=y+s\nu_E(y)$，属于加厚域意味着可取 $w\in W$ 使 $\delta(x-tw)\le0$。在 $s=O(t)$ 的管状邻域内 Taylor 展开得 $\delta(x-tw)=s-t\nu_E(y)\cdot w+O(t^2)$，一致余项来自距离函数的有界二阶导数与球的有界性。寻找最远可达 $s$ 就要最大化内积 $\nu_E(y)\cdot w$，其最大值是支撑函数 $H(\nu_E(y))$。第一阶外加厚高度由对偶范数决定，而不是对法向向量直接取原范数。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 凹性给 $g(t)\le g(0)+g'(0+)t$。题设等号结合体积导数给 $g'(0+)=\omega_F^{1/n}$，而 Brunn–Minkowski 给相反方向的 $g(t)\ge g(0)+\omega_F^{1/n}t$。二者相同，故 $g(t)$ 必为仿射函数。任取正 $t$，凸体 $E,tW$ 在 Brunn–Minkowski 中取等；因两者都有正体积，其等号条件给出同位似形状，即 $E$ 为 $W$ 经正比例缩放与平移所得。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 写 $\mu_t=dS/|\nabla u|$，则 $\mu_t(\{u=t\})=-m'(t)>0$。Hölder 给 $\int H(du)d\mu_t\le(\int H(du)^pd\mu_t)^{1/p}(-m')^{1-1/p}$。左侧即 $P_H(E_t)$，取 $p$ 次幂后移项，得到 $\int H(du)^pd\mu_t\ge P_H(E_t)^p/(-m')^{p-1}$；再用 Wulff 等周下界即可。分母来自对常数函数一取共轭指数范数的因子。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** $p=1$ 时 $q=3/2$，一次不等式常数为 $1/(3\cdot2^{1/3})$。$p=2$ 时 $p^*=6$，普通三维单位球体积为 $4\pi/3$，所以相对于 Euclidean 最佳常数的乘数是 $(\omega_3/\omega_F)^{1/3}=(2\pi/3)^{1/3}$。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** 径向剖面在宽度为 $\epsilon$ 的外壳中的导数为 $-1/\epsilon$，可逆范数的径向微分恒等式给梯度对偶范数恰为 $1/\epsilon$。故总能量为 $\omega_F((1+\epsilon)^n-1)/\epsilon\to n\omega_F$。函数几乎处处趋于 $1_W$，且一致有界、支撑统一有界，因而 $L^{n/(n-1)}$ 范数趋于 $\omega_F^{(n-1)/n}$。二者之比趋向 $1/(n\omega_F^{1/n})$，与上界相同。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** $p'=2$，由 Gamma 函数半整数值，$B(3/2,3/2)=\pi/8$、$B(5/2,1/2)=3\pi/8$。代入得 $U=3\pi\omega_F/16$，$V=9\pi\omega_F/16=3U$。故尖锐常数 $U^{1/6}/V^{1/2}=U^{-1/3}/\sqrt{3}=(3\pi\omega_F/16)^{-1/3}/\sqrt{3}$。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 定义 $u(x)=v(G^{1/2}x)$，置 $z=G^{1/2}x$，则 $dx=(\det G)^{-1/2}dz$ 与 $du=G^{1/2}dv$，因此 $H(du)=|\nabla v|$。两范数分别为 $(\det G)^{-1/(2p^*)}\|v\|_{p^*}$、$(\det G)^{-1/(2p)}\|\nabla v\|_p$。取比得到因子 $(\det G)^{(1/p-1/p^*)/2}=(\det G)^{1/(2n)}=(\omega_n/\omega_F)^{1/n}$。变换可逆，最佳常数也精确按该比例变换。
+
+</div>

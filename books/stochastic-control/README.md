@@ -35,6 +35,16 @@
 26. [有了固定开单费，为什么一条线变成两条](26_fixed_setup_inventory_and_k_convexity.md)
 27. [只控制总成本的上尾，为什么要记住过去的账](27_static_expected_shortfall_and_precommitment.md)
 28. [每一步都重新看尾部，会得到什么策略](28_nested_expected_shortfall_and_rectangular_risk.md)
+29. [第二十九章　换一套维护规则，为什么要在新规则走到的地方算账](29_policy_cost_difference_and_discounted_state_visits.md)
+30. [第三十章　不用先跑完新规则，怎样证明小步修改确实降成本](30_discounted_visitation_shift_and_certified_policy_steps.md)
+31. [第三十一章　转移概率只知道一个范围，怎样倒推最坏情况下的控制](31_rectangular_robust_bellman_and_transition_uncertainty.md)
+32. [第三十二章　同一个未知参数控制好几步，不能把每一步都单独挑最坏](32_coupled_transition_regimes_and_rectangularity_gap.md)
+33. [第三十三章　收益眼下略低，先试一次有没有价值](33_beta_bernoulli_exploration_and_two_step_value.md)
+34. [第三十四章　有了不变的替代收益，折扣试验何时该停](34_discounted_single_arm_retirement_and_index_bounds.md)
+35. [第三十五章　只在终点计价，整条马尔可夫路径怎样改变](35_path_relative_entropy_control_and_terminal_doob_transform.md)
+36. [第三十六章　保持两端的分布：熵桥为什么只需缩放一张端点表](36_two_marginal_entropy_bridge_and_alternating_scaling.md)
+37. [第三十七章　两个高斯端点之间，哪种配对偏离参考过程最少](37_gaussian_endpoint_entropy_bridge_and_cross_covariance.md)
+38. [第三十八章　两端都对了，中途还剩多少噪声](38_gaussian_bridge_path_drift_and_zero_noise_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -57,3 +67,13 @@
 第二十五章从有限期库存 Bellman 方程推出凸价值、容量内的补货线与末期分位准则，区分短视和跨期策略。第二十六章证明固定开单费下有向 $K$-凸性闭合与 $(s,S)$ 阈值最优，并给出容量约束的反例。
 
 第二十七章在有限控制树中证明含原子的上尾均值、阈值预承诺与累计成本状态，并构造事后改选反例。第二十八章推导嵌套上尾均值的时间一致倒推与逐阶段矩形概率歧义，给出它和静态尾风险不能普遍排序的实例。
+
+第二十九章沿新规则的访问量分解实际折扣成本，用两状态例指出旧访问平均可反号。第三十章证明状态访问的总变差界、策略替代误差的二次界和保守的小步改进准则。
+
+第三十一章对转移行不确定性建立矩形稳健倒推，计算区间与总变差行的最坏期望并证明折扣收缩。第三十二章用同一未知场景耦合多个转移行，区分外包与真实决策，给出基于可行整表的误差证书。
+
+第三十三章从 Beta–Bernoulli 后验状态算出两期探索阈值和贪心失效；第三十四章将已知替代收益下的折扣试验化为停止问题，计算退场指标与截断误差证书。
+
+第三十五章以路径相对熵的精确差值构造固定起点分布的 Doob 变换；第三十六章建立双边际熵桥、端点表缩放及全正条件下的收敛证明。
+
+第三十七章通过同矩高斯替换和协方差的严格凸优化，求 Brownian 参考的最优高斯端点配对。第三十八章恢复整条高斯熵桥、最优仿射漂移和与高斯二次输运一致的零噪路径极限。

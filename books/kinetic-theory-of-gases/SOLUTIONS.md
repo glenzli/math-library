@@ -1193,3 +1193,458 @@ $$
 第一项依概率有界，第二项趋于正无穷，所以其和依概率趋于正无穷。具体地，对任意固定 $M$，事件该和不超过 $M$ 会要求第一项小于一个趋于负无穷的阈值，概率由紧性趋零。由此可知仅有比例收敛不能无条件替换涨落中心。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_sphere_block_energy_large_deviations.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 由 (24.4)，$I_{1/2}(w)=\frac14\log[1/(4w(1-w))]$，所以 $I_{1/2}(1/4)=I_{1/2}(3/4)=\frac14\log(4/3)$。右尾用 (24.6)，左尾对补组 $1-W_N$ 应用同式；两边的 $N^{-1}\log$ 极限都等于 $-\tfrac14\log(4/3)$。有限 $N$ 两个尾概率只有在两个组的维数恰好相等时才必由对称性相等。按 (24.7) 的二次式计算，偏差向量是 $(1/4,-1/4)$ 或其负，代价为 $1/16$，小于精确的 $\frac14\log(4/3)$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 记 $G_\delta$ 为以 $x$ 为中心的相对开球，$F_\delta$ 为相应闭球。若 $\delta$ 足够小，$F_\delta\subset\Delta^\circ$，$I_\beta$ 在其上连续。每个 $F_\delta$ 中的点可沿与 $x$ 的连线用 $G_\delta$ 中的点逼近，因而 $\inf_{F_\delta} I_\beta=\inf_{G_\delta} I_\beta$。以闭球控制开球概率的上界，再用开球自身的下界，可见内层极限存在，值为 $-\inf_{G_\delta}I_\beta$。由 $I_\beta$ 在 $x$ 的连续性，令 $\delta\downarrow0$ 后该值趋于 $-I_\beta(x)$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 由 $\min w_j<s<\max w_j$，可以先放一点严格正质量到每个坐标上，再把剩余质量在一个最小权与一个最大权坐标间分配，以取得读数 $s$。取最初的每坐标正质量充分小，两个端点间的剩余可调区间仍包含 $s$；故约束内有内点。可行集紧，且代价在边界发散；有限值的次水平集紧，最小值在内部取到。Hessian 在正正交象限中为 $\operatorname{diag}(\beta_j/(2x_j^2))$，处处正定，故约束的凸集合上严格凸，最优唯一。约束梯度是独立的 $\mathbf 1$ 与 $(w_j)_j$，所以驻点满足 $\beta_j/x_j=\lambda+\mu w_j$（吸收常数二到乘子）。乘上 $x_j$ 后求和得 $1=\lambda+\mu s$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 组总基准比例为 $b=1/2$，组内基准比例为 $(1/3,2/3)$。唯一最优分配为 $(w/3,2w/3)$。强制平分时，补组只有一个分量，不增代价；由 (24.5)，多出来的是
+$$
+        \frac14\left[\frac13\log\frac23+\frac23\log\frac43\right]>0.
+$$
+严格正性来自两个组内分布不同；该额外代价与 $w\in(0,1)$ 无关。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 写 $D=\operatorname{diag}(\beta_1,\ldots,\beta_{p-1})$，$a=(\beta_1,\ldots,\beta_{p-1})^\mathsf T$，$\mathbf 1$ 为同维全一向量。由 $z_p=-\mathbf 1^\mathsf T z$，Hessian 为
+$$
+             H=\tfrac12(D^{-1}+\beta_p^{-1}\mathbf 1\mathbf 1^\mathsf T).
+$$
+令 $C=2(D-aa^\mathsf T)$。用 $D^{-1}a=\mathbf 1$、$\mathbf 1^\mathsf T D=a^\mathsf T$、$\mathbf 1^\mathsf T a=1-\beta_p$，直接相乘：
+$$
+     HC=I-\mathbf 1 a^\mathsf T+
+                \beta_p^{-1}\mathbf 1[a^\mathsf T-(1-\beta_p)a^\mathsf T]=I.
+$$
+所以 $C=H^{-1}$；它恰为中心极限协方差去掉最后一行和一列后的矩阵。不能在全 $p$ 维空间里对退化协方差直接取逆。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_rare_block_energy_conditioning_and_endpoint_fluctuations.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 现在 $\psi_N'(c)\to (b-c)/(2c(1-c))=:\kappa_{\rm L}>0$。改用密度比 $R_N(u)=f_N(c-u/N)/f_N(c)$，在 $0\le u<Nc$ 内由凹性有 $R_N(u)\le e^{-(\kappa_{\rm L}/2)u}$，其余补零；每个固定 $u$ 的极限是 $e^{-\kappa_{\rm L}u}$。所以归一化后趋于 $\operatorname{Exp}(\kappa_{\rm L})$，且 $\Pr(W_N\le c)=f_N(c)/(N\kappa_{\rm L})(1+o(1))$。也可直接对 $1-W_N$ 用定理 25.1，此时基准比例与阈值均取补数。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 在定理 25.1 的证明中以 $c_N$ 代 $c$。所有 $c_N$ 最终在 $(b,1)$ 内的某个紧小区间上，且 $\psi_N'(c_N)\to-\kappa$。对 $u$ 固定，中值点 $c_N+\xi u/N$ 仍趋于 $c$，凹性给同一个指数主导。故在 $W_N\ge c_N$ 条件下，$N(W_N-c_N)$ 收敛到原速率 $\kappa$ 的指数分布；边界密度必须用 $f_N(c_N)$，即 $\Pr(W_N\ge c_N)=f_N(c_N)/(N\kappa)(1+o(1))$。只知 $c_N-c\to0$ 时，不能擅自把两个密度值换成相对等价。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** $W_N=P_1$；让 $Z_j=P_j/(1-P_1)$（$j>1$），用 $v_{j,N}=\beta_{j,N}/(1-b_N)$ 作中心。由精确分级独立性，给定 $P_1\ge c$ 后，条件向量
+$$
+           \big(N(P_1-c),\sqrt N(Z-v_N)\big)
+$$
+趋于相互独立的 $\operatorname{Exp}(\kappa)$ 和均值为零、协方差
+$\frac{2}{1-b}(\operatorname{diag}(v)-vv^\mathsf T)$ 的正态向量。第一个分量的紧性给 $\sqrt N(P_1-c)\to0$ 依概率；没有单独的组内方向能为第一块贡献中心极限波动。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 第一个比值就是 $\Pr(N(W_N-c)\ge v\mid W_N\ge c)$，由定理 25.1 趋于 $e^{-\kappa v}$。当余量为固定的 $\delta>0$ 时，分别对 $c+\delta$ 和 $c$ 使用 (24.6)，相减得所求极限 $I_b(c)-I_b(c+\delta)<0$。因此固定余量的事件相对概率指数小，而在 $1/N$ 尺度才保留非平凡的比例。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** $W_N$ 的 Beta 参数为 $(1,q_N)$，$q_N=(N-2)/2>0$；密度为 $q_N(1-w)^{q_N-1}$，积分得 $\Pr(W_N\ge c)=(1-c)^{q_N}$。对固定的 $u\ge0$，条件生存函数是
+$$
+    \left(1-\frac{u}{N(1-c)}\right)^{q_N}
+                  \longrightarrow e^{-u/[2(1-c)]},
+$$
+当 $c+u/N>1$ 时分子概率为零。故极限为速率 $1/[2(1-c)]$ 的指数分布。本例前组维数不增长，可利用恰好为一的形状参数直接计算；正文那些组内中心极限及边界代价结论要求宏观维数比例为正，不能由此一例替所有退化比例情形放宽假设。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1　解。** 此时 $\mathcal L_0=-\mathsf I+P$，在常数速度子空间为零、在速度均值为零的子空间为负单位算子。因此
+$$
+  g(t)=Pg_0+e^{-t}(\mathsf I-P)g_0,\qquad
+  \operatorname{spec}(\mathcal L_0)=\{0,-1\}.
+$$
+碰撞保留原有密度；剩下的速度形状按 $e^{-t}$ 退去。$-1$ 虽有无限重数，但没有整条竖线，后者来自非零波数的连续速度相位。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2　解。** 直接算得
+$$
+ \Re F_{\rm res}(a+ib,q)=\int\frac{a}{a^2+(b+qw)^2}\,d\gamma(w)<0,
+$$
+故这半平面的速度本征方程不可能成立。在 $q>0$ 时，$e^{|a|t}$ 的增长被 $e^{-q^2t^2/2}$ 压住，时间积分仍有限；可是逐速度将 $(s+iqw)^{-1}$ 改写为 $\int_0^\infty e^{-(s+iqw)t}dt$ 这一步已经失效，因为后者不是收敛的积分。在实 $a<0$ 时，时间被积项还为正，直接显示两个值不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3　解。** 矩阵为
+$$
+ \begin{pmatrix}-1/2-iq&1/2\\1/2&-1/2+iq\end{pmatrix},
+ \qquad
+ \lambda_\pm=-1/2\pm\sqrt{1/4-q^2}.
+$$
+慢支 $\lambda_+=-q^2-q^4+O(q^6)$，无量纲二阶扩散系数与高斯相同，四阶符号相反。$q=1/2$ 时两根合起来，$q>1/2$ 时成为共轭复数；它们仍是有限维矩阵的本征值，与高斯模型中离散模退出连续谱的机制不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4　解。** 写 $u=q^2$，时间积分的有限阶展开是
+$$
+ F(s,q)=s^{-1}-u s^{-3}+3u^2s^{-5}-15u^3s^{-7}+O(u^4).
+$$
+代 $s=1-u+u^2+c u^3+O(u^4)$：四项的 $u^3$ 系数依次为 $-1-c,-3,15,-15$，合为 $-4-c$，所以 $c=-4$。这个计算只在实 $q$ 上用 Taylor 余项（对实 $u\ge0$ 有有限阶余项界）和光滑隐函数定理。若允许复 $q$ 有负的 $\Re(q^2)$，尾部的 Gaussian 阻尼可能变成增长，不能把同一支配论证原样搬过去。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5　解。** 写 $J_\epsilon=(w_0-\epsilon,w_0+\epsilon)$。常数速度分量的范数是 $\sqrt{\gamma(J_\epsilon)}$；乘子 $(1+iqw_0)-(1+iqw)$ 的作用范数不超过 $q\epsilon$，故误差为 $O(\sqrt\epsilon)$。事实上两项分别为实、纯虚，平方范数恰相加，所以高斯密度在 $w_0$ 处为正时，首项是 $\sqrt{2\gamma'(w_0)\epsilon}$，其中 $\gamma'(w_0)$ 表示相对于 Lebesgue 测度的密度。每个 $\epsilon$ 的投影项非零，而且若真有该线上本征向量，非零平均会迫使速度形状出现不可平方积分的一阶极点。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1　解。** 此时 $F(0,q_*)=1$、$S=0$，$\Lambda=-1$。均值为
+$$
+ m_{q_*}=\int_0^\infty t e^{-q_*^2t^2/2}\,dt
+        =1/q_*^2=2/\pi .
+$$
+由定理 27.1，$\rho(t)\sim(\pi/2)e^{-t}$。上一章已经验证位于直线 $\operatorname{Re}\lambda=-1$ 的点没有 $L^2(\gamma)$ 本征向量，而不是说没有任何具体输出能显示同样的衰减率。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2　解。** 在 $q=q_*$，由 $F(0,q)=q_*/q$ 得 $F_q=-1/q_*$；另一偏导 $F_s=-\int_0^\infty t e^{-q_*^2t^2/2}dt=-1/q_*^2$。于是 $S'=-F_q/F_s=-q_*$。从下方趋近，$S(q)\sim q_*(q_*-q)$ 且 $m_q\to1/q_*^2$，故 $1/(S m_q)\sim q_*/(q_*-q)$。相反，常数速度初值的密度投影 $\langle1,\Pi_q1\rangle=1/m_q$ 趋于 $q_*^2$，保持有限。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3　解。** 写 $s=a+ib$，三角不等式给 $|\int e^{-at-q^2t^2/2}e^{-ibt}dt|\le\int e^{-at-q^2t^2/2}dt$。若等号成立，单位模相位必须在核的支撑上几乎处处相同；该核在正半轴严格为正且 $e^{-ibt}$ 连续，所以只有 $b=0$ 能满足。实函数 $F(a,q)$ 严格递减，故 $a>S(q)$ 时已有 $F(a,q)<1$；$a=S(q)$ 时只有 $b=0$ 才可能达到一。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4　解。** 微分特征函数 $\int e^{-iaw}d\gamma(w)=e^{-a^2/2}$ 给 $\int w e^{-iaw}d\gamma=-ia e^{-a^2/2}$。故 $b_{g_0}(t)=-i q t K_q(t)$，倾斜后的源是 $h(t)=-i q t k_q(t)$。解为 $h*U_q$，对虚部用关键更新定理（其绝对值快速衰减、直接 Riemann 可积），得极限 $\int h/m_q=-iq$。这里研究的是一个复空间 Fourier 模；物理实场中反号波数的系数还会给出复共轭，不违反密度是实数的要求。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5　解。** 特征函数二次微分给 $\int w^2e^{-iaw}d\gamma=(1-a^2)e^{-a^2/2}$，故倾斜源 $h(t)=(1-q^2t^2)k_q(t)$。因
+$$
+ (t k_q(t))'=(1-S(q)t-q^2t^2)k_q(t)
+$$
+两端的 $t k_q(t)$ 都为零，故 $\int_0^\infty h=S(q)m_q$。有符号的 $h$ 可拆成两个直接 Riemann 可积的非负函数，分别对 $h*U_q$ 应用关键更新定理，得倾斜密度极限 $S(q)$。在临界点 $S(q)=0$，这只说明 $\rho(t)=o(e^{\Lambda(q)t})$，不能定出下一项衰减率或渐近振幅。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章](28_free_transport_phase_mixing_and_reversible_rephasing.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+两个平移叠加为 $x-tv-sv=x-(t+s)v$，所以 $S(t)S(s)=S(t+s)$。对每个 $v$ 用周期位置积分换变量，可知 $S(t)$ 保持 $L^2$ 内积，且 $S(-t)$ 是逆，故为酉算子。若在 $T$ 反号，反号算子 $Rf(x,v)=f(x,-v)$ 满足 $RS(T)=S(-T)R$。整个过程是 $S(T)RS(T)f_{\mathrm{in}}=Rf_{\mathrm{in}}$：空间位置与初态对应，速度是初始速度的相反数。若再反一次速度，才在全相空间精确回到初态。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$f_k(t,v)=e^{-iktv}M_\sigma$，故 $\partial_v f_k=e^{-iktv}(M_\sigma'-iktM_\sigma)$。实部和虚部正交给
+$$
+ \|\partial_v f_k(t)\|_2^2
+ =\|M_\sigma'\|_2^2+k^2t^2\|M_\sigma\|_2^2
+ =\frac{1/(2\sigma^2)+k^2t^2}{2\sqrt\pi\,\sigma}.
+$$
+最后用 $M_\sigma'=-vM_\sigma/\sigma^2$，$M_\sigma^2/\|M_\sigma\|_2^2$ 的方差为 $\sigma^2/2$。另一方面速度积分给 $\rho_k(t)=e^{-\sigma^2 k^2t^2/2}$。导数看到的是速度相位越来越陡，而积分将不同相位相消；未碰撞振幅的模在各速度上始终不变。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$g_a$ 等于两个独立的 $[-a/2,a/2]$ 上的均匀密度的卷积，两区间相交的长度是 $(a-|v|)_+$，正好给 $a^{-1}(1-|v|/a)_+$。其 Fourier 变换是两个相同因素的乘积，于是
+$$
+ \rho_k(t)/\rho_k(0)=\left(\frac{\sin(akt/2)}{akt/2}\right)^2
+$$
+（在非零的初始模系数乘 $g_a$ 的情形，零参数处按连续延拓取 $1$）。卷积在速度端点上使密度从跳变改为连续，因而频谱多一个衰减因子，包络成为 $O((|k|t)^{-2})$。系数中的尖点只限制了进一步的光滑性，不妨碍这次多衰减一阶。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+由 Cauchy–Schwarz，$1_{[-R,R]}f_{\mathrm{in},k}\in L^1$ 且范数不超过 $\sqrt{2R}\,\|f_{\mathrm{in},k}\|_2$。窗口观察是该函数的 Fourier 变换在 $\eta=kt$ 的值，故由 Riemann–Lebesgue 引理趋于零。这个估计随 $R$ 增大给不了统一的可积性。例如 $(1+|v|)^{-3/4}$ 在 $L^2$ 却不在 $L^1$，乘上模为一的相位也不改变其绝对值。全速度积分若以 Lebesgue 意义读取，并不能对这类初态直接定义；不能擅自用一个振荡广义积分替代实际的粒子数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+两种初态的空间密度都为 $1+\delta e^{-\sigma^2 k^2T^2/2}\cos(kx)$。有 $+vT$ 的一种在 $t=T$ 给 $1+\delta\cos(kx)$；有 $-vT$ 的一种由 (28.1) 变成相位 $k(x-2vT)$，所以给 $1+\delta e^{-2\sigma^2 k^2T^2}\cos(kx)$。对 $k\neq0,\ \delta\neq0,\ \sigma>0,\ T>0$，两者不同。自由输运演化需要知道初态速度和位置的关联，只有初始空间边缘不够。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章](29_kinetic_velocity_diffusion_sharp_enhanced_decay.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+链式法则给 $\partial_t g=(\partial_tf+v\partial_x f)(t,x+tv,v)$，且
+$(\partial_v-t\partial_x)g=(\partial_v f)(t,x+tv,v)$。故
+$$
+ \partial_t g=\nu(\partial_v-t\partial_x)^2 g,\qquad
+ \partial_t\widehat g_k(t,\xi)=-\nu(\xi-kt)^2\widehat g_k(t,\xi).
+$$
+固定 $\xi$ 的时间积分给初值 $\widehat{f_{\mathrm{in},k}}(\xi)$ 乘上
+$\exp[-\nu(t\xi^2-kt^2\xi+k^2t^3/3)]$。而 $\widehat f_k(t,\eta)=\widehat g_k(t,\eta+kt)$，代回 $\xi=\eta+kt$ 后正好得到 (29.4)，而不是 $\widehat{f_{\mathrm{in},k}}(\eta-kt)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+在该支撑上 $\eta=\eta_{\mathrm{in}}-kt$，所以 $|\eta+kt/2|\le a$。按 (29.4) 的配平方形式，乘数至少为 $e^{-\nu k^2t^3/12-\nu t a^2}$。在 $L^2$ 中取范数，输入平移是等距，因而得到该下界。若 $t>0,\nu>0$，最大值只在单点 $\eta=-kt/2$ 取得；非零 $L^2$ 函数的支撑不可能缩到零测集。因此最坏范数虽可被极窄的频带逼近，却不能由某个普通非零 $L^2$ 数据恰好取等。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+初始 Fourier 变换是 $\exp[-\sigma^2(\eta-kT)^2/2]$。代入速度积分式 (29.6)，
+$$
+ \rho_k(t)=\exp[-\nu k^2t^3/3-\sigma^2 k^2(t-T)^2/2],
+ \qquad
+ \rho_k(T)=\exp[-\nu k^2T^3/3].
+$$
+最大值应最小化指数的正量。其导数在 $t\ge0$ 是 $k^2[\nu t^2+\sigma^2(t-T)]$，严格递增，由负变正，唯一零点为
+$$
+ t_{\mathrm{peak}}=\frac{2T}{1+\sqrt{1+4\nu T/\sigma^2}}.
+$$
+对于 $\nu>0$ 它严格小于 $T$：扩散损失累积，使得较早一点、还没有完全对齐的观测反而更强。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+由 (29.7)，联立正态的回归系数为 $\nu t^2/(2\nu t)=t/2$，故
+$$
+ \mathbb E(X_t\mid V_t)=x_0+v_0t+\frac t2(V_t-v_0),\qquad
+ \operatorname{Var}(X_t\mid V_t)=\frac{2\nu t^3}{3}-\frac{(\nu t^2)^2}{2\nu t}
+ =\frac{\nu t^3}{6} .
+$$
+独立验证可把位置噪声减去 $t/2$ 倍速度噪声；余项与速度噪声协方差为零，联立正态下即独立。只给初始点、不知末态速度时，位置方差是 $2\nu t^3/3$，为条件方差的四倍。取模之后的位置不再直接服从实线正态，但各整数 Fourier 特征值保持相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+令初态不依赖于 $x$，在速度 Fourier 域选归一化的窄带函数，支撑在 $|\eta|\le a$。由 (29.4) 的 $k=0$ 情形，时刻 $T$ 的范数至少为 $e^{-\nu T a^2}$，取 $a$ 任意小时可接近 $1$。但是对一份固定的 $L^2$ 初态，乘子 $e^{-\nu t\eta^2}$ 对几乎处处 $\eta$ 趋零，且其模不超过一；支配收敛给全范数趋零。前者可随 $T$ 换一份更窄的初态，后者不能换，故没有矛盾。
+
+</div>
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1　解。** 两个确定性随机积分核为 $\sqrt{2\gamma}e^{-\gamma s}$ 和 $\sqrt{2\gamma}(1-e^{-\gamma s})/\gamma$（把积分时间反向后同样给协方差）。各自平方与乘积积分得 $C_{vv}=1-r^2$、$C_{xv}=2[(1-r)/\gamma-(1-r^2)/(2\gamma)]=(1-r)^2/\gamma$ 及 $C_{xx}=2[t-2(1-r)/\gamma+(1-r^2)/(2\gamma)]/\gamma$。在 $\gamma t\to0$，由积分中 $1-e^{-\gamma s}=\gamma s+O(\gamma^2s^2)$ 得 $C_{vv}=2\gamma t+O(\gamma^2t^2)$，$C_{xv}=\gamma t^2+O(\gamma^2t^3)$，$C_{xx}=2\gamma t^3/3+O(\gamma^2t^4)$。位移是速度的时间积分，速度噪声需要积累后才影响位移，故三次方而非一次方。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2　解。** $C_{xv}/C_{vv}=(1-r)/[\gamma(1+r)]$，与 $B-rC_{xv}/C_{vv}$ 相等，记为 $d_t$，条件均值便为 $d_t(v+w)$。条件方差乘 $\gamma^2$ 后是 $2\gamma t-3+4r-r^2-(1-r)^3/(1+r)=2\gamma t-4(1-r)/(1+r)$。利用 $(1-r)/(1+r)=\tanh(\gamma t/2)$ 得 $D_t$。短时 $d_t=t/2+O(\gamma^2t^3)$，$D_t=\gamma t^3/6+O(\gamma^3t^5)$；给定末速度使剩余位移方差的首项小于无该条件时的 $2\gamma t^3/3$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3　解。** 取 $g(v)=e^{-ikd_t v}$，则 $M_{kd_t}g=1$、$Q_t1=1$，输出 $e^{-k^2D_t/2}e^{ikd_t v}$ 的范数恰为标量。反向若归一化 $g$ 达到上界，置 $h=M_{kd_t}g$，必须有 $\|Q_t h\|_2=\|h\|_2$。在 Jensen 估计中，此为积分条件方差 $ \mathbb E_v|h(V_t)|^2-|\mathbb E_v h(V_t)|^2$ 等于零，故它对 $\mu$ 几乎每个 $v$ 为零。也就是在某个具有处处正密度的条件 Gaussian 核下，$h$ 几乎处处为同一常数；于是 $h$ 在整个实线几乎处处常值。归一化给该常数模为一，回到 $g$ 就是所求等号分类。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4　解。** 固定 $k\ne0$、固定 $s\ge0$。当 $\gamma\downarrow0$ 取 $t=s(\gamma k^2)^{-1/3}$，则 $z=\gamma t=s\gamma^{2/3}|k|^{-2/3}\to0$；指数中的 $k^2(z-2\tanh(z/2))/\gamma^2=k^2[z^3/12+O(z^5)]/\gamma^2\to s^3/12$。当 $\gamma\to\infty$ 取 $t=\gamma s/k^2$，若 $s>0$ 则 $z=\gamma^2s/k^2\to\infty$，该指数为 $s-2k^2\tanh(z/2)/\gamma^2\to s$。故范数极限分别为 $e^{-s^3/12}$、$e^{-s}$，$s=0$ 时直接为一。两个极限不属于同一个快变量区间。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5　解。** 平衡 $V_0$ 的方差为一，且与未来随机积分独立，所以位移方差是 $C_{xx}+B^2=2[t/\gamma-(1-r)/\gamma^2]$。中心高斯的特征函数立即给 (30.5)。在固定 $t,k$ 且 $\gamma\downarrow0$ 时，该方差趋 $t^2$，故密度相关趋 $e^{-k^2t^2/2}$；算子范数的指数则为 $k^2\gamma t^3/12+o(\gamma)$，范数趋一。前者只测常数速度剖面的特定矩阵元，包含速度分布引起的可逆相位错开；后者对所有初态取最坏上界，可以选择适当初始速度相位，故二者不冲突。
+
+</div>
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 速度生成式的条件期望把 $z$ 换成 $rz$，故每个归一化 $\mathrm{He}_n/\sqrt{n!}$ 的 $Q_t$ 本征值是 $r^n$。完整空间上常数模 $n=0$ 给范数一；零平均空间排除该模，最大剩余本征值为 $r=e^{-\gamma t}$，由 $\mathrm{He}_1(v)=v$ 达到。对 $P_t^k$，左右相位乘法是不同于速度耗散的酉因子，它们虽保持奇异值，却不一定由同一个酉变换共轭中间算子，因此不能据此读出 $P_t^k$ 的本征值。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 置 $g=e^{i\alpha v}(v-2i\alpha)$。求导可将 $L_kg$ 化为 $e^{i\alpha v}[\gamma(0-(v-2i\alpha))-(k^2/\gamma)(v-2i\alpha)]$，即 $(-\gamma-k^2/\gamma)g$。令 $G_t=e^{ik(X_t-X_0)}g(V_t)$，因位移过程为有限变差，Itô 漂移恰为 $e^{ik(X_t-X_0)}L_kg(V_t)dt=\lambda_1G_tdt$，随机项有有限时间平方可积性。取期望得 $d\mathbb E G_t/dt=\lambda_1 \mathbb E G_t$，初值为 $g(v)$，故 $P_t^kg=e^{t\lambda_1}g$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** $|\psi_0|=1$，所以 $\|\psi_0\|^2=1$；$|\psi_1(v)|^2=v^2+4\alpha^2$，高斯速度方差一给 $\|\psi_1\|^2=1+4\alpha^2$。内积 $\langle\psi_0,\psi_1\rangle=\int(v-2i\alpha)d\mu=-2i\alpha$，通常非零。由于平移的 Hermite 仍是逐阶首项系数一的多项式，所有有限线性组合乘同一酉相位确实稠密；但是等距的 Parseval 公式需要正交归一基，这组向量缺少该条件，不能不加权直接套用。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 由 $Q_t=Q_t^\ast$ 及 $M_c^\ast=M_{-c}$，(30.3) 两边取伴随得 $(P_t^k)^\ast=P_t^{-k}$。故右首本征向量为 $g_R=e^{i\alpha v}$，左首本征向量可取 $g_L=e^{-i\alpha v}$，两者范数均为一，内积 $\langle g_L,g_R\rangle=\int e^{2i\alpha v}d\mu=e^{-2\alpha^2}$。秩一谱投影因此为 $g_R\langle g_L,g\rangle/e^{-2\alpha^2}$，范数为 $e^{2\alpha^2}$，核对 (31.4)。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** 周期位置取归一化 Haar 测度，空间 Fourier 各块在 $L^2$ 中互相正交。整个平均为零的限制只会在 $k=0$ 块排除速度常数，其范数为 $e^{-\gamma t}$；其他各块由 (30.3) 给范数，$t>0$ 时条件方差为正，所以非零 $k$ 的最大值取在 $|k|=1$。整体范数就是
+$\max(e^{-\gamma t},\exp[-(\gamma t-2\tanh(\gamma t/2))/\gamma^2])$。长时间负对数除以 $t$ 的极限为 $\min(\gamma,1/\gamma)$。弱摩擦时，非零空间波数可经相位混合很快衰减，但空间均匀而速度不平衡的模需等 $1/\gamma$ 的速度松弛；两种现象不能互相代替。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+此时输出速度是 $v(\cos\Theta+\sin\Theta)=\sqrt2v\cos(\Theta-\pi/4)$。因平移角度不改变均匀分布，在 $-\sqrt2v<y<\sqrt2v$ 上，其密度为
+$$
+ f(y)=\frac{1}{\pi\sqrt{2v^2-y^2}},
+$$
+区间外为零。它来自均匀角通过余弦映射的两个反像：各反像的 Jacobian 绝对值均为 $1/\sqrt{2v^2-y^2}$。对称性给均值零，第二矩由 $2v^2\mathbb E\cos^2\Theta=v^2$ 得到。两个原速度之和为 $2v$，但 Kac 旋转只守恒两个速度的平方和，取一个新坐标后的原点均值可以改变。该变换与一维同质量真实粒子弹性碰撞不同，所以不应强行要求速度和守恒。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+从 (32.4) 及对称性依次得
+$$
+ \begin{aligned}
+ \mu^{(2)}&=\mathcal Q(\mu_0,\mu_0),\\
+ \mu^{(3)}&=\mathcal Q(\mu_0,\mu^{(2)}),\\
+ \mu^{(4)}&=\frac{2\mathcal Q(\mu_0,\mu^{(3)})
+                      +\mathcal Q(\mu^{(2)},\mu^{(2)})}{3}.
+ \end{aligned}
+$$
+用 $e^{-t}=1-t+O(t^2)$、$1-e^{-t}=t+O(t^2)$ 展开 (32.5)。从 $n\ge3$ 的所有项的总质量为 $(1-e^{-t})^2=O(t^2)$，所以余项在总变差范数也为 $O(t^2)$。由前两项得到
+$$
+ \mu_t=\mu_0+t[\mu^{(2)}-\mu_0]+O_{\mathrm{TV}}(t^2).
+$$
+因此初始导数为 $\mathcal Q(\mu_0,\mu_0)-\mu_0$，与 (32.3) 一致。这里并未把不同碰撞树的拓扑强行合并成某一个确定序列，第四项已经包含不同的拆分方式。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+初始分布的所有正偶数阶矩均为 $1$，所以 $e=1,d_4=-2,d_6=-14$。由 (32.6) 得
+$$
+ m_2(t)=1,\quad m_4(t)=3-2e^{-t/4},\quad
+ m_6(t)=15-30e^{-t/4}+16e^{-3t/8}.
+$$
+在 $t=0$ 三式都为 $1$，趋无穷时分别趋于 $1,3,15$。初始导数分别为 $0,1/2,3/2$，与 $m_4'=-(m_4-3)/4$ 及 $m_6'=-(3/8)m_6+(15/8)m_4$ 代入初值一致。由于初值对称而且方程保持对称，均值也恒为零；所求这几个偶数阶矩的极限与单位方差中心高斯相同。仅凭这几个矩相等不能证明整个分布已等于高斯。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+增益分布关于零对称，一阶增益矩为零，所以 $m_1'=-m_1$，得 $\mathbb E_{\mu_t}X=be^{-t}$。二阶原点矩守恒，故
+$$
+ \operatorname{Var}_{\mu_t}(X)=e-b^2e^{-2t}.
+$$
+当 $b\neq0$ 时，其导数 $2b^2e^{-2t}>0$，严格随时间增长并趋于 $e$。初始方差非负保证 $e\ge b^2$；增长是因为平方均值逐渐减小而总的二阶原点矩保持，二者并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+令 $r=e^{-t}$、$q=1-r$，(32.5) 的混合权重为 $\Pr(N=n)=r q^{n-1}$（$n=1,2,\ldots$）。当 $t=0$ 时 $N=1$ 恒定；其余为几何分布。由几何级数或生成函数 $rz/(1-qz)$ 得
+$$
+ \mathbb E N=\frac1r=e^t,\qquad
+ \operatorname{Var}(N)=\frac q{r^2}=e^{2t}-e^t.
+$$
+因此 $\mathbb E N^2=2e^{2t}-e^t$。用树表示中的 $\sum b_j^2=1$ 和 Cauchy–Schwarz 估计给 $\mathbb E|\sum_j b_jX_j|^4\le N^2M_4$，所以 $\int x^4\,\mu_t(dx)\le(2e^{2t}-e^t)M_4$。该粗界只证明任意有限时刻的矩有限，随时间却迅速增大。上一章证明四阶矩的计算只需要四阶初始矩有限，而无需六阶矩，精确解为 $3e^2+[m_4(0)-3e^2]e^{-t/4}$，从而实际上始终不超过 $\max(m_4(0),3e^2)$。粗的树权重估计没有用到平均碰撞角导致的高阶矩相互抵消，所以远不如精确矩方程。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+对于 $s_2>s_1>0$，在 $|\cos\theta|,|\sin\theta|$ 都位于 $(0,1)$ 的角集合上，两个因子各自随 $s$ 严格变小；例外只有零测度的有限角集合。因此对角度平均得到严格递减性。用 $\cos^2\theta+\sin^2\theta=1$ 知 $\lambda_2=1$；由 $\mathbb E\cos^4\Theta=\mathbb E\sin^4\Theta=3/8$ 知 $\lambda_4=3/4$。$\lambda_2=1$ 表示二阶距离估计没有严格收缩系数；这与模型守恒二阶原点矩一致，而非所有初始能量各异的分布都趋向同一个高斯。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+在 $\xi=0$ 展开，
+$$
+ \cos\xi=1-\xi^2/2+\xi^4/24+O(\xi^6),\qquad
+ e^{-\xi^2/2}=1-\xi^2/2+\xi^4/8+O(\xi^6),
+$$
+故目标极限为 $|1/24-1/8|=1/12$。该初值四阶矩为 $1$，平衡高斯四阶矩为 $3$，由 (33.6)
+$$
+ d_4(\mu_t,\nu)\ge\frac1{12}e^{-t/4}.
+$$
+又由 (33.5) 有 $d_4(\mu_t,\nu)\le d_4(\mu,\nu)e^{-t/4}$，两个正常数乘同一个指数，体现这一距离中收敛指数的严格尖锐性。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+分别对两个独立同分布的中心高斯速度作角线性组合，条件于角度，新速度仍为中心高斯，方差为各自的 $e_i(\cos^2\Theta+\sin^2\Theta)=e_i$，所以两个不同方差的高斯都是各自的平衡解。两特征函数差在零附近为 $-(e_1-e_2)\xi^2/2+o(\xi^2)$，故除以 $|\xi|^s$ 后的绝对值在 $s>2$ 时趋于无穷。定理 33.2 针对的是具有共同二阶矩的两个概率测度，这个例子不满足其有限距离和初始假设，所以不构成矛盾。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+对 $2<s\le3$，有 $|e^{iy}-1-iy+y^2/2|\le C_s|y|^s$：在 $|y|\le1$ 时用三次 Taylor 余项，其他地方用 $2+|y|+y^2/2$ 支配。故对于具有共同均值零与共同二阶矩的概率测度，展开特征函数并相减时，常数、一阶及二阶全部消去；剩余差至多为 $C_s|\xi|^s$ 乘两者 $s$ 阶绝对矩之和，所以距离有限。不对称测度的二阶 Taylor 展开仍由相同的支配收敛得到；若二阶矩不同且均值仍相同，距离必发散。
+
+由上一章碰撞方程，一阶矩满足 $m_1'=-m_1$，所以初始均值为零就保持为零，而二阶原点矩守恒。任意有限时间窗中的 $s$ 阶矩界由 Wild 级数保证，不依赖对称性。因此 (33.1) 的乘积差估计、Duhamel 公式及 Grönwall 的证明都可原样使用，仍得 $d_s(\mu_t,\nu_t)\le e^{-(1-\lambda_s)t}d_s(\mu_0,\nu_0)$。条件 $s\le3$ 是为了只使用到二阶的一般复指数 Taylor 展开；对称性额外消去了三次项，才使正文可以取到 $s=4$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+由距离 (33.2) 的定义及 (33.5)，
+$$
+ \sup_{|\xi|\le K}|\phi_{\mu_t}(\xi)-e^{-e\xi^2/2}|
+ \le K^s e^{-(1-\lambda_s)t}d_s(\mu_0,\gamma_e).
+$$
+在零点差恒为零，故无须排除该点。每个固定有限波数范围上均有指数的一致收敛，这足以直接用特征函数连续性定理证弱收敛。然而它的常数依赖 $K^s$，不能直接取 $K\to\infty$ 得到特征函数差在全实轴的可积上界，更不能据此交换全实轴逆 Fourier 积分的极限。此外模型容许离散初值，并不先保证每一时刻都有普通的 Lebesgue 密度。要证明密度逐点或一致收敛，需要额外的正则性或高波数衰减等假设。
+
+</div>

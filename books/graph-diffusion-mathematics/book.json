@@ -154,6 +154,16 @@
       "title": "第二十八章　游走回来无穷多次还是最终离开，由哪一段热核决定"
     },
     {
+      "id": "single-site-heat-sink-and-survival-resolvent",
+      "file": "29_single_site_heat_sink_and_survival_resolvent.md",
+      "title": "第二十九章　只在原点放一个热汇，怎样求整个格上的剩余质量"
+    },
+    {
+      "id": "recurrent-heat-sink-tauberian-survival-asymptotics",
+      "file": "30_recurrent_heat_sink_tauberian_survival_asymptotics.md",
+      "title": "第三十章　同样会被完全吸收，为什么一维和二维要等不同长的时间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -134,6 +134,56 @@
       "title": "第二十四章　没有总角动量，三角形也能在一次形变循环后转过角度"
     },
     {
+      "id": "parabolic-and-hyperbolic-kepler-time",
+      "file": "25_parabolic_and_hyperbolic_kepler_time.md",
+      "title": "第二十五章　天体只经过近点一次时，怎样给开放轨道配上时钟"
+    },
+    {
+      "id": "near-parabolic-time-of-flight-uniform-anomaly-expansion",
+      "file": "26_near_parabolic_time_of_flight_uniform_anomaly_expansion.md",
+      "title": "第二十六章　椭圆变成双曲线的门槛上，经过同一方向的时间是否突变"
+    },
+    {
+      "id": "bertrand-closed-orbits-and-near-circle-power-law",
+      "file": "27_bertrand_closed_orbits_and_near_circle_power_law.md",
+      "title": "第二十七章　若每个圆轨道旁边的轨道都闭合，中心力还能怎样变"
+    },
+    {
+      "id": "bertrand-nonlinear-apsidal-period-and-two-closed-forces",
+      "file": "28_bertrand_nonlinear_apsidal_period_and_two_closed_forces.md",
+      "title": "第二十八章　近圆频率是有理数还不够，哪两种中心力能挡住振幅修正"
+    },
+    {
+      "id": "outer-circular-ring-double-averaged-quadrupole",
+      "file": "29_hierarchical_three_body_double_average_and_quadrupole.md",
+      "title": "第二十九章　外侧天体像一个缓慢作用的圆环，为什么能把内侧椭圆拉长"
+    },
+    {
+      "id": "lidov-kozai-inclination-and-eccentricity-boundary",
+      "file": "30_lidov_kozai_critical_inclination_and_eccentricity_envelope.md",
+      "title": "第三十章　倾斜到什么程度，近圆小行星的轨道才会被拉成细椭圆"
+    },
+    {
+      "id": "relativistic-precession-kozai-suppression",
+      "file": "31_relativistic_precession_and_lidov_kozai_suppression.md",
+      "title": "第三十一章　近心点转得太快，远处伴星为什么拉不动圆轨道了"
+    },
+    {
+      "id": "relativistic-kozai-centers-critical-scaling",
+      "file": "32_relativistic_kozai_centers_and_critical_scaling.md",
+      "title": "第三十二章　进动快到临界前，两座偏心率小岛如何一起消失"
+    },
+    {
+      "id": "isochrone-potential-exact-radial-action-and-period",
+      "file": "33_isochrone_potential_exact_radial_action_and_period.md",
+      "title": "第三十三章　不是点质量的引力场，为何也能保留开普勒的径向周期律"
+    },
+    {
+      "id": "isochrone-anomaly-apsidal-advances-and-frequency-twist",
+      "file": "34_isochrone_anomaly_apsidal_advances_and_frequency_twist.md",
+      "title": "第三十四章　径向时钟一样，为什么轨道却不一定回到原点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

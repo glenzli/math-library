@@ -129,6 +129,46 @@
       "title": "第二十三章　增加一个固定粒子时能否只增不减，块占据为何也具有负关联"
     },
     {
+      "id": "fermi-block-count-real-roots-and-bernoulli-representation",
+      "file": "24_fermi_block_count_real_roots_and_bernoulli_representation.md",
+      "title": "第二十四章　整块能级的计数，可不可以用几个有效硬币代替"
+    },
+    {
+      "id": "fermi-block-tilting-and-binomial-concentration",
+      "file": "25_fermi_block_tilting_and_binomial_concentration.md",
+      "title": "第二十五章　块计数的少见结果，怎样从另一组权下看清楚"
+    },
+    {
+      "id": "slater-subsystem-spectrum-and-entropy-variance",
+      "file": "26_slater_subsystem_spectrum_and_entropy_variance.md",
+      "title": "第二十六章　费米粒子总数完全固定，为什么一个小块仍有纠缠熵"
+    },
+    {
+      "id": "fermi-sea-renyi-entropy-and-fisher-hartwig",
+      "file": "27_fermi_sea_renyi_entropy_and_fisher_hartwig.md",
+      "title": "第二十七章　计数特征函数怎样读出一维费米海的纠缠熵"
+    },
+    {
+      "id": "fermion-quasifree-relative-entropy-with-noncommuting-symbols",
+      "file": "28_fermion_quasifree_relative_entropy_with_noncommuting_symbols.md",
+      "title": "第二十八章　两份费米热态的占据谱相同，为什么仍能把它们区分开"
+    },
+    {
+      "id": "fermion-symbol-hessian-and-mutual-information-bounds",
+      "file": "29_fermion_symbol_hessian_and_mutual_information_bounds.md",
+      "title": "第二十九章　两个区域只连了一点，互信息为什么从二次项开始"
+    },
+    {
+      "id": "two-dimensional-bose-box-logarithmic-capacity",
+      "file": "30_two_dimensional_bose_box_logarithmic_capacity.md",
+      "title": "第三十章　二维玻色气体为什么要填到面积乘对数才接近饱和"
+    },
+    {
+      "id": "two-dimensional-bose-mesoscopic-condensate-window",
+      "file": "31_two_dimensional_bose_mesoscopic_condensate_window.md",
+      "title": "第三十一章　二维没有固定密度的凝聚，为什么有限盒仍有一扇涨落窗口"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

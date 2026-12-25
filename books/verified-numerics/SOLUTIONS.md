@@ -1115,3 +1115,99 @@ $$
 满足严格余量，所以 $A$ 根在该参数上落进 $B$ 的唯一性盒，接续可以成立。若直接把 $e_A$ 与中心差相加为 $1/2$，这个比较会白白失去严格余量，因为忽略了两套尺度之间的转换。
 
 </div>
+
+## 第二十三章
+
+[回到本章习题](23_signed_gauss_simpson_quadrature_certificates.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+Simpson 值为 $(0+4/16+1)/6=5/24$。以 $u=x-1/2$ 为坐标，Gauss 读出的 $u^2,u^4$ 是 $1/12,1/144$，奇次项相消。因此 $G_I=1/16+(3/2)(1/12)+1/144=7/36$。四阶导数恒为 $24$，所以两条证书都只有一个点：$7/36+24/4320=5/24-24/2880=1/5$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+每段左端用 $G_i$，右端用 $S_i$，宽度
+$$
+ S_i-G_i=(S_i-Q_i)+(Q_i-G_i)
+      \le 12h_i^5(1/2880+1/4320)=h_i^5/144 .
+$$
+等分 $n$ 段则总宽度至多 $1/(144n^4)$。由于 $144\cdot9^4=944784<10^6$，而 $144\cdot10^4=1440000\ge10^6$，该宽度上界保证精度所需的最小整数是 $10$。只用给定的导数约束时，常四阶导数等于 $12$ 的多项式也能达到此宽度。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+这里 $h=1$ 且 $\mu_-=-3,\mu_+=-1$，所以
+$$
+ Q_I\in[G_I-3/4320,\ G_I-1/4320],
+ \qquad
+ Q_I\in[S_I+1/2880,\ S_I+3/2880].
+$$
+Gauss 本身偏大，Simpson 本身偏小；两条更细的包围可以取交。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+对任一规则，非负节点权重之和是 $h$，所以节点包围的宽度贡献至多 $h\delta$。余项区间取 $[-M,M]$ 并乘相应因子。单段 Gauss 宽度至多 $h\delta+2Mh^5/4320$，Simpson 宽度至多 $h\delta+2Mh^5/2880$。细分只保证 $\sum_i h_i^5$ 变小；若节点区间宽度一直等于 $\delta$，其贡献之和仍是总区间长度乘 $\delta$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+四次以下多项式的四阶导数为常数，因此应令
+$$
+     -\frac{\gamma}{4320}+\frac{1-\gamma}{2880}=0 .
+$$
+得 $\gamma=3/5$，另一个权为 $2/5$。以区间中点为原点时，五次项是奇函数，积分和两条规则的值都为零；任意五次式因此可分为已经精确的至多四次式和一个奇次首项。代数消去直接给出的只是多项式精确度；任意 $C^4$ 函数的四阶导数不一定恒定，不能把两条余项当成同一个数直接抵消。不过如果已经验证了 (23.1) 的两份证书，可以计算
+$$
+     Q_I-R\in \frac{h^5}{7200}[\mu_--\mu_+,\ \mu_+-\mu_-].
+$$
+这里 $h^5/7200$ 同时是 $(3/5)h^5/4320$ 和 $(2/5)h^5/2880$，所以证书宽度取决于四阶导数的振幅范围，而不是只取它的最大绝对值。
+
+</div>
+
+## 第二十四章
+
+[回到本章习题](24_integrable_endpoint_singularities_and_validated_quadrature.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+取 $x=t^2$ 得 $g(t)=2(1+t^2)$。其四阶导数恒为零，故 Simpson 给出准确值 $(2+4(5/2)+4)/6=8/3$。零端的 $2$ 是换元后的函数值，不是给原本发散的函数硬填一个值。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+换成 $g(t)=3(1+t^6)$，$g^{(4)}(t)=1080t^2\in[0,1080]$。Simpson 值为 $(3+4(195/64)+6)/6=113/32$，故
+$$
+     Q\in[113/32-1080/2880,\ 113/32]=[101/32,113/32].
+$$
+直接积分得 $Q=3+3/7=24/7$，可用交叉相乘验证它在包围中；计算这个精确值并不是得到证书的前提。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+尾部半宽上界是 $5\delta^{1/2}/(1/2)=10\sqrt\delta$。只要 $0<\delta\le10^{-8}$ 就不会超过 $10^{-3}$。加上非负信息后，尾部落在 $[0,10\sqrt\delta]$；取 $\delta=10^{-8}$ 就是 $[0,10^{-3}]$，宽度减半。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+取 $x=t^3$ 得 $3t(1+t^{3/2})=3t+3t^{5/2}$，后项四阶导数含 $t^{-3/2}$，在端点无全段有限界。取 $x=t^6$ 后，变为多项式 $6t^3(1+t^3)$，四阶证书可以直接用。精确积分为 $6/4+6/7=33/14$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+令 $\eta=1-\alpha>0$。因 $0<x\le\delta<1$，有 $|\log x|=-\log x$。分部积分并用 $\lim_{x\downarrow0}x^\eta\log x=0$，得到
+$$
+ \int_0^\delta x^{-\alpha}|\log x|\,dx
+      =\delta^\eta\left(\frac{|\log\delta|}{\eta}+\frac1{\eta^2}\right).
+$$
+乘以已证实的 $\phi$ 的上下界即可包围有符号尾部。$\alpha=1/2$ 且 $x=t^2$ 时，$x^{-1/2}|\log x|\,dx=4|\log t|\,dt$，虽然仍可积，但零处还发散。
+
+</div>

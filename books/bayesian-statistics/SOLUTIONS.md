@@ -1942,3 +1942,462 @@ $$
 固定等权混合给成功率 $(1/4+3/4)/2=1/2$，即真实概率，所以 KL 为零。根据推论 46.6，随机后验预测的 KL 距离趋向两最优候选的共同值 $\frac12\log(4/3)>0$。极限预测成功概率等概率取 $1/4,3/4$，其均值 $1/2$，方差为 $(1/4)^2=1/16$。这正是固定混合与随机模型选择在风险上的区别。
 
 </div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+在第一候选顶点，$q_w=q_1$，所以 $g_1=1$。对第二候选，成功点的比为 4，失败点的比为 $1/4$，故 $g_2=(1/20)4+(19/20)(1/4)=7/16<1$。两个方向条件都成立，第一候选已最优；真实成功率低于凸包能达到的最小成功率，向第二候选移入正权只会增加风险。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+对每个真实支撑点，凸性给 $-\log(wq_1(x)+(1-w)q_2(x))\le-w\log q_1(x)-(1-w)\log q_2(x)$。二候选在至少一个正真实质量点不同，在那里严格取小。按 $p(x)$ 加总，混合风险小于两个相同风险的加权平均，也就是严格小于最佳单候选风险。证明只用凸性和两边风险相同，没有使用真分布恰在二者之间。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+混合的成功率为 $(1/4)(w_1+w_2)+(3/4)w_3$。最小风险要求成功率恰为 $1/2$，所以 $w_3=1/2$、$w_1+w_2=1/2$；前两者可作任意非负分配。它们的预测完全相同，因此风险不能判断其中一个权重应比另一个大。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+$L=\log10$，验证风险扰动项上界 $D_n/a=0.01$，基础经验风险误差不超过 $0.02\log10$。因此两次换算的总上界是 $0.04\log10+0.02$，约为 $0.1121$，按每条观测的自然对数损失计。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+所有混合在第一个状态的预测质量都等于 $1/2$，而该状态是唯一真实支撑，所以风险恒为 $\log2$。其他两状态的预测质量随权重变化，但都以零真实质量进入经验极限风险。最优性只确定真实支撑上的预测；不应宣称在整个空间上有唯一最优预测。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+均匀权重使成功率 $Q$ 在 $[1/4,3/4]$ 上均匀，其均值为 $1/2$、方差为 $(1/2)^2/12=1/48$。故 $m_2=\mathbb E[Q(1-Q)]=1/4-1/48=11/48$。最佳固定混合取 $Q=1/2$，似然为 $1/4$，累计差为 $\log[(1/4)/(11/48)]=\log(12/11)$。各半一次选定标签，则两候选对 $\{1,0\}$ 的似然都等于 $3/16$，边际似然也是 $3/16$，与先混合后积分不同。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+权重单纯形维数为 $d=4-1=3$。对任意可测集，先验质量都至少是均匀质量的 $1/2$，可取 $c_0=1/2$。代入上界得 $3\log100+1+\log 2$，无需对另一半先验的分布再作假设。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+最优 $\theta_*=1/2$，两点上 $u(x)$ 分别为 $\pm3/5$、$q_{\theta_*}(x)=1/2$。故 $H_*=(3/5)^2/(1/2)^2=36/25$。均匀坐标密度 $g(\theta_*)=1$，式（48.4）中的常数为 $\tfrac12\log(36/25)-\tfrac12\log(2\pi)=\log(6/5)-\tfrac12\log(2\pi)$，对数首项为 $\tfrac12\log n$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+此处 $(b-a)/b=2/3$、$a/b=1/3$。直接代入得到 $\log(n+1)+\log(2/3)-\log(1-3^{-(n+1)})$。第一项减 $\log n$ 趋零，最后一项也趋零，故差的极限为 $\log(2/3)$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+从真实坏权重转为经验风险，最多损失 $0.02$ 的间隔；用真实最优点界定经验最优值，至多再损失 $0.02$。故集合内的经验风险与经验最小值至少差 $0.10-0.02-0.02=0.06$，似然最多为最大值乘 $e^{-0.06n}$。由（48.2）均匀先验下分母至少为最大似然乘 $e^{-1}(n+1)^{-d}$，后验质量上界为 $\min(1,e(n+1)^d e^{-0.06n})$，指数优于只保留一半真实间隔得到的 $0.05n$。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+若 $0\le\epsilon<1$，只有模拟成功才接收，给定 $\theta$ 的接受概率为 $\theta$，总接受概率为 $\int_0^1\theta\,d\theta=1/2$。后验密度为 $2\theta$，均值为 $\int_0^12\theta^2\,d\theta=2/3$。若 $\epsilon\ge1$，模拟成功和失败都接收，概率为一，后验仍是均匀先验，均值 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+新接收区间是 $[11/20,19/20]$，恰好包含在 $[0,1]$ 内且与 $[1,2]$ 不相交。参数零的接受概率为 $2/5$，参数一为零。先验各半，故总接受概率为 $1/5$，参数一的 ABC 后验概率仍为零。缩小容忍度在这个例子里消掉了错误支持，但接受率也降低了。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+有序的某一条记录似然为 $\theta^k(1-\theta)^{n-k}$；共有 $\binom nk$ 条具有相同成功次数的记录，所以计数的似然为 $\binom nk\theta^k(1-\theta)^{n-k}$。二者只相差一个不依赖 $\theta$ 的因子，乘相同先验并归一化就得到同一后验（以观测的先验预测可能发生为前提）。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+因为 $|S'-s'_0|=10|S-s_0|$，容忍度也改为 $10\epsilon$ 才会留下完全同一批模拟。若仍用数值 $\epsilon$，则与旧单位用 $\epsilon/10$ 等价。单位不会改变信号本身，却会在容忍度未同期缩放时改变加噪观测模型。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+每次接收指标是参数 $A_\epsilon$ 的 Bernoulli 变量且相互独立，故 $M\sim{\rm Bin}(N,A_\epsilon)$。给定整列接收指标，所有被接收位置的参数独立，条件分布各为（49.1）；未接收位置不影响这个联合分布。只给定总数 $m$ 时，要对长度为 $N$ 的所有可能指标列再平均；但留下来的参数按次序总是同一个 $m$ 重乘积分布，所以平均后不变。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+单位球内半径不超过 $t$ 的比例为 $t^d$，所以半径的密度在 $0<t<1$ 为 $d t^{d-1}$。故 $\mathbb E\|U\|^k=d\int_0^1 t^{k+d-1}\,dt=d/(d+k)$；$k=1,2$ 分别给 $d/(d+1),d/(d+2)$。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+零点两密度为 $1/2$、$3/8$，所以第二参数的精确后验概率为 $3/7$。球内两平均密度分别为 $1/2$、$(3+\epsilon^2)/8$，于是 ABC 后验是 $(3+\epsilon^2)/(7+\epsilon^2)$。总接受率为 $2\epsilon$ 乘两平均密度的先验均值，即 $\epsilon(7+\epsilon^2)/8$。后验差为 $4\epsilon^2/[7(7+\epsilon^2)]\sim4\epsilon^2/49$，因此二阶项确实留下。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+取 $r=2$，于是 $2r+d=10$。$\epsilon_N$ 取 $N^{-1/10}$ 阶，均方误差上界是 $O(N^{-4/10})$。平均接收次数为 $N A_{\epsilon_N}$，由于 $A_{\epsilon_N}$ 是 $\epsilon_N^6$ 阶，平均接收数为 $N^{1-6/10}=N^{2/5}$ 阶。高维时模拟预算增长得快，但有效样本只以更小的幂次增长。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+在该范围内 $u_\epsilon(\theta)=u_0(\theta)$ 对先验几乎处处成立，所以 $\Pi_\epsilon=\Pi_0$，接受率为 $v_d m_0\epsilon^d$。若保持在平坦范围内，缩小球不会降低任何摘要后验偏差，反而会降低接受率；在这个目的下不值得缩小。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+零点密度值依次为 $1/2,1/4$，第二参数精确后验为 $1/3$。因 $|s|$ 在 $[-\epsilon,\epsilon]$ 上的平均是 $\epsilon/2$，第二平均密度为 $(1+\epsilon)/4$，第一平均密度仍为 $1/2$。所以 ABC 后验是 $(1+\epsilon)/(3+\epsilon)$，减去精确后验后为 $2\epsilon/[3(3+\epsilon)]\sim2\epsilon/9$。两密度局部 Lipschitz，但后验偏差确为一次阶。
+
+</div>
+
+
+## 第五十一章　平方均值的后验与证据
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+以 $\eta=\theta^2\ge0$ 作优化变量，最大似然均值是 $\max(\overline X_n,0)$。当 $\overline X_n>0$，于是参数集合是 $\{-\sqrt{\overline X_n},+\sqrt{\overline X_n}\}$；当 $\overline X_n\le0$ 时集合为 $\{0\}$。真均值为零时 $\overline X_n$ 是中心正态，等于零的概率为零，故后一个事件的概率恰为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+似然为偶函数，乘上偶对称的先验密度后，后验密度也为偶函数，且零点没有概率原子，所以两侧各一半。连续的幅度可以收缩到任意小邻域，即使这些邻域的左、右两半始终给同样多的质量；符号没有被识别与幅度变小并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+由奇偶性将积分写为两倍的正半轴积分。取 $t=u^4/2$，则 $du=(2^{1/4}/4)t^{-3/4}dt$，所以 $A(0)=2^{-3/4}\int_0^\infty e^{-t}t^{-3/4}dt=2^{-3/4}\Gamma(1/4)$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+用 $u=n^{1/4}\theta$，则 $d\theta=n^{-1/4}du$，先验中的 $\theta^2=n^{-1/2}u^2$。所以
+$$
+ B_n(z)=\tfrac32 n^{-3/4}\int_{|u|\le n^{1/4}}u^2e^{zu^2-u^4/2}\,du .
+$$
+有界 $z$ 上，多项式因子仍被四次指数尾部控制，积分一致趋于全实线上的有限正积分。主导幂次为 $n^{-3/4}$，不是先验在零点正时的 $n^{-1/4}$。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+令 $t=V^2/2$，则 $v=\sqrt{2t}$、$dv=(2t)^{-1/2}dt$。$v^{-1/2}$ 与雅可比相乘得 $(2t)^{-3/4}$，所以新密度正比于 $t^{1/4-1}e^{-t}$，是形状 $1/4$、速率 1 的伽马分布。$V$ 密度本身除指数项外还有 $v^{-1/2}$，并没有通常半正态的形状。
+
+</div>
+
+## 第五十二章　乘积均值、对数证据与因子尺度
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+先验概率为 $\int_0^{1/2}(-\log s)\,ds=(1+\log2)/2$，大于 $1/2$。若 $\eta$ 在 $[-1,1]$ 均匀，$|\eta|$ 在 $[0,1]$ 均匀，该概率恰为 $1/2$。这反映了乘积先验把更多质量放在接近零的区域。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+对固定的 $s$，$|A|\le\sqrt s$ 等价于 $-\log|A|/(-\log s)\ge1/2$，概率为 $1/2$。另一条件 $|B|\le\sqrt s$ 恰等价于同一比例不超过 $1/2$，两者同时要求比例恰等于 $1/2$，其连续均匀条件分布不给该单点质量，故联合概率为 0。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+$|A|\le n^{-1/4}$ 对应 $-\log|A|/\log n\ge1/4$，极限中就是 $R/2\ge1/4$，概率为 $1/2$。两因子都不超过门槛要求 $R/2\ge1/4$ 且 $(1-R)/2\ge1/4$，极限事件只有 $R=1/2$，概率为零。两条阈值边界对连续的 $R$ 都没有质量，因此这些概率可以由弱收敛得到。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+平方模型在零点密度正的先验下，证据为 $n^{-1/4}[\pi(0)A(0)+o(1)]$；乘积模型的证据为 $(\log n)/(4\sqrt n)[\sqrt{2\pi}+o(1)]$。两者之比是某个正有限常数乘 $\log n/n^{1/4}$ 再乘趋于一的因子，所以趋于零。多一个对数项不必压过另一个模型不同的主导幂次。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+给定 $A=a$ 时，$\eta$ 在 $[-a,a]$ 上均匀，密度 $1/(2a)$；$A$ 的边际密度是 2。故当 $|\eta|<1/2$ 时诱导密度为 $\int_{1/2}^1 da/a=\log 2$，在零附近有限且为常数。作同样的 $v=\sqrt n\,\eta$ 换元，主项为 $n^{-1/2}(\log2)\sqrt{2\pi}e^{z^2/2}$，没有 $\log n$。强制一个因子远离零，除去了两因子同时为小量的尺度分摊。
+
+</div>
+
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+预测混合的二阶矩是 $(1/2)1+(1/2)1=1$，重心 $\delta_0$ 的二阶矩为零。对每个 $0<u<1$，条件分位数以相同概率为 $-1,1$，因此后验方差恒为 1，积分恰好给差值 1。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+预测混合的 $\bar F(1-\bar F)$ 在 $(-1,1)$ 上为 $1/4$，其它位置为零（端点不影响积分），故正确报告的期望得分为 $1/2$。报告 $\delta_0$ 时，在 $(-1,0)$ 上分布函数为 0，在 $(0,1)$ 上为 1，与 $\bar F$ 相差 $\pm1/2$；平方差积分为 $1/2$，故总得分为 1。不同的损失以不同对象作比较，最小化条件分布间的平方传输不能代替对下一次观测的评分最优。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+两张分位数分别为 $u$ 和 $1+2u$，所以重心分位数为 $(1/4)u+(3/4)(1+2u)=3/4+(7/4)u$，对应 $U[3/4,5/2]$。重心在 $[0,1/2]$ 上无质量，预测混合却保留第一种机制四分之一的权重，故在该区间有 $(1/4)(1/2)=1/8$ 的质量。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+对点质量 $\delta_a$，没有可选择的额外耦合；$W_2^2(\delta_a,F_\theta)=\int(a-y)^2\,dF_\theta(y)$。目标取后验平均后就是 $\mathbb E(a-Y)^2$，唯一最优点是预测均值 $\mathbb E Y$。两种报告的均值一致，但扩大动作空间到任意分布后，未来预测的适当评分与对条件分布的平方传输不再是同一损失。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+若两种报告相同，二阶矩差为零，所以非负的逐分位数后验方差几乎处处为零。三种权重都严格正，方差为零意味着三张分位数值一致。对几乎处处的分位水平这样的相等已经决定了概率律，故三张条件分布相同。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+重心的标准差为 $(1+3)/2=2$，方差为 4；预测混合的方差是 $(1^2+3^2)/2=5$。方差是否接近不能判定混合是不是高斯；本例预测混合的四阶矩为 $(3\cdot1^4+3\cdot3^4)/2=123$，而方差为 5 的中心高斯四阶矩为 $3\cdot5^2=75$，两者不同。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+此时预测标准差为 $\sqrt2\,\sigma$，重心区间的半宽为 $1.96\sigma$，覆盖为 $2\Phi(1.96/\sqrt2)-1$，约 $83.4\%$，低于名义 $95\%$。缺少的不是对批次内噪声的估计，而是后验位置仍在变化带来的额外预测不确定性。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+重心为 $\mathcal N(0,\sigma^2)$，预测混合均值为零、方差为 $\sigma^2+a^2$。混合的特征函数是 $e^{-\sigma^2t^2/2}\cos(at)$，在 $t=\pi/(2a)$ 处为零；任一非退化高斯的特征函数始终非零，所以不能把该预测混合换成单个同均值同方差的高斯。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+$\sqrt{s_F^2+s_G^2}\ge(s_F+s_G)/\sqrt2$，因为两边平方之差是 $(s_F-s_G)^2/2$。两边非负，故等号恰在 $s_F=s_G$。乘上正的常数 $\sqrt{2/\pi}$ 就得到额外损失的符号和唯一零点。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+若要概括一张在平方传输距离下典型的条件分布，可以报告逐分位数平均的重心，并注明其概括目标。若要对下一条观测给出后验概率与区间，用后验预测混合及其分位数。重心在有参数不确定性时没有包括未来选择哪张条件分布所产生的混合差异，称呼的变更不能改变实际覆盖概率。
+
+</div>
+
+
+## 第五十五章　无限高斯序列先验：后验为何缩成一团
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+此时 $p=2$，$w_1=4/5,\ w_2=1/2$，故后验均值为 $(4/5,-1)$，条件方差为 $1/5,1/8$。在真实固定信号下，观测噪声方差为 $1/4$，所以中心的抽样方差是 $w_1^2/4=4/25$、$w_2^2/4=1/16$；两组方差不同。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+令 $U_m=\sum_{j\le m}\theta_j^2$。期望是调和级数的部分和，方差是 $2\sum_{j\le m}j^{-2}$，一致有界。因此对任一有限 $K$，切比雪夫不等式给出 $\Pr(U_m\le K)\to0$。$U_m$ 单调，故 $\Pr(\sup_m U_m\le K)=0$，再对正整数 $K$ 取可数并，得 $\sum_j\theta_j^2=\infty$ 几乎处处。后验逐坐标方差 $1/(n+j)$ 之和也发散；事实上对给定观测中心，中心化后的后验噪声仍可由同一论证判定几乎处处不在 $\ell^2$。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+需最大化 $R^2 j^2/(n+j^2)^2$。利用 $(n+j^2)^2\ge4nj^2$，等号恰在 $j=m$，所以最大偏差平方为 $R^2/(4n)$。令 $\theta_{0m}=R/m$、其余坐标零，椭球约束与偏差界同时取等。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+两式都是 $J^{-1}\sum_{j\ge1}f(j/J)$，其中 $f(x)=(1+x^2)^{-r}$，$r=1,2$。$f$ 非负单调且可积，左右矩形和把积分夹在相差 $f(0)/J$ 的两数间，故极限为积分。$r=1$ 时积分为 $\pi/2$；$r=2$ 作 $x=\tan u$，得 $\int_0^{\pi/2}\cos^2u\,du=\pi/4$。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+在真值零下，可写后验抽样为独立坐标的 $\theta_j=w_j\varepsilon_j/\sqrt n+\sqrt{w_j/n}\,\xi_j$，其中新标准正态 $\xi_j$ 独立于数据。边缘方差 $v_j=(w_j^2+w_j)/n$，所以 $\mathbb EQ=S=\sum_jv_j\asymp J/n$，且 $\operatorname{Var}Q=2\sum_jv_j^2\le4S/n$。这给出 $\operatorname{Var}(Q/S)=O(J^{-1})$。对任何确定的 $r_n=o(\sqrt{J/n})$，有 $\Pr(Q\le r_n^2)\to0$，即后验对这个零真值小球所给概率的真实抽样期望趋零，再用马尔可夫不等式即得该后验概率本身依概率趋零。
+
+</div>
+
+## 第五十六章　报告一个线性读数：可信区间为什么也会漏掉真值
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+此时 $B_n=\theta_{01}/(n+1)$，$t_n=\sqrt n/(n+1)$，$s_n=1/\sqrt{n+1}$。令 $d=\theta_{01}/\sqrt n$、$v=z\sqrt{1+1/n}$，覆盖为 $\Phi(d+v)-\Phi(d-v)$。若 $\theta_{01}=0$，该式为 $2\Phi(v)-1>1-\alpha$。固定非零 $\theta_{01}$ 时，$d\to0,\ v\to z$，也有覆盖趋于 $1-\alpha$，但有限样本不必偏保守。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+临界时 $J^{k}=\sqrt n$，且积分是 $\int_0^\infty x^{p/2-1}/(1+x^p)\,dx$。以 $u=x^{p/2}$ 换元得到 $(2/p)\int_0^\infty (1+u^2)^{-1}du=\pi/p$。标准化偏差极限为 $\pi/(p\|\ell\|_2)>0$，故极限覆盖严格小于 $1-\alpha$，尽管两种方差的比值趋一。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+最坏偏差平方除以 $R^2$ 为 $\sum_j j^{-1-2h}[j^p/(n+j^p)]^2$。$j\le J$ 时是 $n^{-2}\sum_{j\le J} j^{2p-1-2h}$ 的数量级，高频尾部是 $J^{-2h}$ 阶（分母中 $j^p$ 占主导）。低频幂和在 $h<p,h=p,h>p$ 时依次为 $J^{2p-2h}$、$\log J$、常数阶。因此最坏偏差为 $R n^{-h/p}$、$R n^{-1}\sqrt{\log n}$、$R n^{-1}$ 三种数量级。用第 56.4 节的判据，一致名义覆盖恰在 $h>p/2$ 时出现，等号时标准化最坏偏差仍有正下界。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+数据的标准化噪声为标准正态，中心的标准化偏移 $B_n/t_n$ 是 $n^{1/2-k/p}$ 阶，标准化半宽为 $q_n s_n/t_n$，与 $q_n$ 同阶。若半宽相对于偏移趋零，覆盖事件对应的标准正态区间整体移向正无穷，概率趋零。若半宽相对于偏移趋于无穷，则正态区间的左右端点分别趋向负、正无穷，概率趋一。后者只是这个固定真值的宽区间结论，不说明存在未知真值通用的最优扩宽。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+由 $1-w_j\le j^p/n$ 及柯西－施瓦茨不等式，$\sup_{\|\theta_0\|_2\le R}|B_n|\le (R/n)(\sum_j j^{2p}l_j^2)^{1/2}$。乘 $\sqrt n$ 后趋零，代入第 56.4 节同一覆盖判据即可（其偏差界在 $\beta=0$ 仍有效）。是读数在高频上的衰减压掉了偏差，而所考虑的真值只需总能量有界。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+合并两条记录的权重后得到形状二的 Gamma，与点零的形状一 Gamma 归一化。点一的权重服从 $\operatorname{Beta}(2,1)$，均值 $2/3$、方差 $2/(3^2\cdot4)=1/18$。因为零点权重乘以零，均值统计量本身就是点一的权重。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+$\bar z=7/3$，$s_n^2=(1+4+16)/3-(7/3)^2=14/9$。普通自助条件方差为 $s_n^2/3=14/27$，贝叶斯自助为 $s_n^2/4=7/18$。两者条件均值都等于 $7/3$，差在如何给已观察的记录重新分配权重。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+按“观测有限集合、其补集”作两格分割，浓度分别为 $n,\alpha$，所以补集质量服从 $\operatorname{Beta}(\alpha,n)$，均值 $\alpha/(n+\alpha)$。观测部分重新归一化给贝叶斯自助测度；两个测度之差等于补集质量乘“补集归一化测度减观测归一化测度”。这两个归一化测度支撑不交，所以总变差恰为补集质量。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+普通自助从两个值各以一半概率独立抽两次，均值取 $x_1,(x_1+x_2)/2,x_2$，概率 $1/4,1/2,1/4$。贝叶斯自助给第一个位置均匀权重，故均值在 $[x_1,x_2]$ 均匀，其 $90\%$ 等尾区间是 $[x_1+0.05(x_2-x_1),x_1+0.95(x_2-x_1)]$。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+按 $A,A^c$ 投影后，后验参数为 $\alpha H(A)$ 与 $n+\alpha[1-H(A)]$，故 $P_\alpha(A)$ 服从相应 Beta，均值 $\alpha H(A)/(\alpha+n)>0$。贝叶斯自助的质量为零，这是先固定数据、再让 $\alpha$ 趋零所造成的退化，不代表固定正浓度的后验已经认为这个集合空无一物。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+$\bar z_n=0$，$s_n^2=1$，最大中心化值一除以 $\sqrt n$ 趋零，所以定理给标准正态极限。所有正值位置的总权重 $W_+$ 服从 $\operatorname{Beta}(n/2,n/2)$，且 $T_n=W_+-(1-W_+)=2W_+-1$。两者分别是极限和精确有限条件律。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+令 $Z=|f(X)|^2/\epsilon^2$，则 $\sum_{i=1}^\infty1_{\{Z>i\}}\le Z$，对 $Z$ 取期望并交换非负和就得概率和上界。Borel–Cantelli 对每个有理 $\epsilon>0$ 给最终 $|f(X_i)|/\sqrt i\le\epsilon$，故该比趋零。对给定 $\epsilon$，选一条路径上的有限阈值 $i_0$，则 $i>i_0$ 且 $i\le n$ 的值除以 $\sqrt n$ 也至多 $\epsilon$，有限前缀除以 $\sqrt n$ 趋零，结论成立。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+给 $\delta>0$ 小于 $(b-a)/2$，在两个阈值各自与极限之差不超过 $\delta$ 时，有
+$\{a+\delta\le T_n\le b-\delta\}\subseteq\{A_n\le T_n\le B_n\}\subseteq\{a-\delta\le T_n\le b+\delta\}$。
+把不良阈值事件的概率加减到外界，趋零。可选两端皆为极限连续点的 $\delta\downarrow0$，用弱收敛后再缩小 $\delta$ 得结论，不需要 $T_n$ 与阈值独立。推论中 $T_n$ 是标准化的真均值减样本均值，阈值则是随样本变化的两个标准化后验分位。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+给 $K_n=2$，以独立 Gamma 表示，$nP_{\mathrm{BB}}(A)=G/[(G+H_n)/n]$，$G\sim\Gamma(2,1)$、$H_n\sim\Gamma(n-2,1)$，分母依概率趋一，故极限为 $\Gamma(2,1)$、均值二。有限 $n$ 的条件均值本身也恰为 $n(2/n)=2$。给定 $K_n=0$，质量为零的后验是百分之百退化；无条件出现这种退化的概率为 $(1-\lambda/n)^n\to e^{-\lambda}$。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+固定浓度时 $P_\alpha(A)\mid K_n=k\sim\operatorname{Beta}(a+k,n-k+\alpha-a)$。将两个独立 Gamma 归一化，大形状的总量除以 $n$ 趋一，所以 $nP_\alpha(A)$ 的极限是 $\Gamma(a+k,1)$。与贝叶斯自助相比，先验贡献 $a$ 不会在这个局部尺度消失；即使没有观察到事件，该后验也有正值。但如何选择 $a$、以及区间在真局部频率下是否校准，并未由“消除了零点质量”证明。
+
+</div>
+
+
+## 第五十九章
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+路径上的各方向比例独立，且左右都有相同二阶矩 $E W^2=(a_\ell+1)/[2(2a_\ell+1)]$。因此箱质量的二阶矩为这些数在 $\ell=1,\ldots,m$ 上的乘积。在两层参数都为 1 时，方差为 $(1/3)^2-(1/4)^2=7/144$。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+根看到左 2、右 1，故为 $\operatorname{Beta}(4,3)$；左父节点为 $\operatorname{Beta}(2,2)$，右父节点为 $\operatorname{Beta}(1,2)$。预测走到右半区的概率是根的右侧均值 $3/7$；分开算两叶是 $(3/7)(1/3)=1/7$ 和 $(3/7)(2/3)=2/7$，加起来相同。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+对 $(00,11)$，根要向左右各一次，积分为 $E W(1-W)=1/6$；两个不同子节点各用一次方向，贡献 $(1/2)^2$，得 $1/24$。对 $(00,01)$，根都向左，贡献 $E W^2=1/3$；左父节点向两侧各一次，贡献 $1/6$，得 $1/18$。把两个观测顺序调换不会改变任一节点的计数，也就不改变联合概率。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+在 $P_0$ 下没有观测落入 $I_{01}$，所以以 $01$ 为父节点的内部比例一直保持先验，以下的每个节点也如此。可是 $I_0$ 的观察数按 $n$ 的正比例长大；对从 $0$ 走到 $01$ 的方向，后验均值趋于零，后验方差也趋于零。任意后代的总箱质量不超过这一方向的比例，因此也在后验中集中到零。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+每叶放独立 $\operatorname{Gamma}(c2^{-m},1)$ 变量，记其子树和为 $H_v$。深度为 $\ell$ 的子树中包含 $2^{m-\ell}$ 个叶，因此 $H_v$ 的形状参数为 $c2^{-\ell}$。对一对兄弟，左和占总和的比例服从 $\operatorname{Beta}(c2^{-\ell},c2^{-\ell})$ 且独立于二者总和。自底向上应用 Beta–Gamma 分解：较深节点的比例不依赖各自总和，较浅节点只用这些总和；不相交子树的原始 Gamma 变量独立，所以全部比例独立。将叶变量除以总和后，恰由这套比例递推，同时按独立 Gamma 归一化性质是所求 Dirichlet 向量。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+每个比例在 $[0,1]$ 上均匀，故 $4EW^2=4/3$，而 $E\sqrt{2W}=2\sqrt2/3<1$。自根逐层相乘得到 $E\|f_m\|_2^2=(4/3)^m$ 与 $EA_m=(2\sqrt2/3)^m$。均方大小增长，但与均匀密度的平方根亲和度减小。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+对固定 $q$ 有 $a_\ell\to\infty$，故 $r_\ell$ 与 $1/[\ell(\log\ell)^q]$ 渐近成比例。用 $y=\log x$ 的积分判别，该和在且仅在 $q>1$ 时收敛；所以 $q>1$ 给平方可积密度，$q\le1$ 给奇异分布。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+取 $m_k$ 使 $A_{m_k}\le2^{-k}$、$E_k=\{f_{m_k}>1\}$。在 $E_k$ 上有 $\sqrt{f_{m_k}}>1$；在互补集有 $f_{m_k}\le\sqrt{f_{m_k}}$。又因为 $E_k^c$ 是该层箱的并，$P(E_k^c)=\int_{E_k^c}f_{m_k}d\lambda$，两项所需上界各为 $2^{-k}$。集合 $\liminf_k E_k$ 在 $P$ 下有质量 1，在 $\lambda$ 下包含于质量零的 $\limsup_k E_k$，故 $\lambda$ 质量零。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+承担质量的 Lebesgue 零测集可以随树而变；平均各随机测度和从中取一个测度是不同操作。若后验只支持奇异 $P$，每个这类 $P$ 与 $\lambda$ 的总变差距离 $\sup_A|P(A)-\lambda(A)|$ 都恰为 1，不会有总变差一致。但固定层箱质量仍可通过第 59 章的更新学到，因此弱一致仍成立。在这里，推论 60.2 已对任意有限数据验证了自然更新仍只支持奇异分布，而第 59 章的弱一致性也允许外部数据服从均匀分布；两种结论并行不悖。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+令 $D_\infty=\prod_{\ell\ge1}[1+(2\ell^2+1)^{-1}]<\infty$。由界 $\sum_{\ell>m}1/(2\ell^2)\le1/(2m)$ 得
+$\log(D_\infty/D_m)\le1/(2m)$。再用 $1-e^{-v}\le v$，得到 $D_\infty-D_m\le D_\infty/(2m)$，可取 $C=D_\infty/2$。若要一个不含乘积的常数，利用 $\log D_\infty\le\pi^2/12$ 即可取 $C=\tfrac12e^{\pi^2/12}$。
+
+</div>

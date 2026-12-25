@@ -1341,3 +1341,80 @@ $$
 **28.5** 完整包树可选将高频孩子再分解的剪枝，此时存在一个系数二，其平方为全部能量四。保留它即可无误差重建，故最佳平方误差为零。普通 Haar 剪枝中两个非零高频系数均为 $\sqrt2$，平方为二；只保留任一项，剩余另一项的平方能量二就成为重建误差。由正交性，不能借改变保留系数的值来进一步降低被舍弃方向的误差。因此普通剪枝的最小平方误差为二。
 
 </div>
+
+## 第二十九章
+
+[回到本章习题](29_cycle_spinning_and_shift_equivariant_denoising.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** $D_0$ 保留第零坐标，$D_1$ 先把第三坐标移到零，再把提取的值移回第三坐标，故平均为 $\tfrac12(y_0,0,0,y_3)$。作用在 $e_0$ 时先平均后右移给 $e_1/2$；先右移成 $e_1$ 再平均则给零。两个操作不交换，因为仅取的两个相位在再加一格时不会遍历原集合。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 两类相位各重复两次，故输出为
+$$
+ \left(\frac54-\frac1{2\sqrt2},\frac54-\frac1{2\sqrt2},
+              -\frac14+\frac1{2\sqrt2},-\frac14+\frac1{2\sqrt2}\right).
+$$
+第零相位把后两个坐标完全置零；平均后后两项为小的正值，前两项都比一稍小。两对各自仍相同，因为两种回到原坐标后的输出都具有这一性质。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 两相位分别给 $(1,0)$、$(0,1)$，相对 $x$ 的平方误差各为一；平均为 $(1/2,1/2)$，相对 $x$ 的平方误差是 $1/2$。每个相位偏离平均的差也是两个绝对值均为 $1/2$ 的分量，故两份平方偏差的平均为 $1/2$。两笔相加精确恢复原相位平均的平方误差一。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 每个 $WT_g$ 本身保持范数，所以分析后平方范数是 $|G|^{-1}\sum_{g\in G}\|WT_g y\|^2=\|y\|^2$，并不要求 $G$ 恰是完整的循环群。阈值取 $\tau/\sqrt{|G|}$，由软阈值的等比例关系，每个分块相当于在未归一的相位系数上使用 $\tau$。但这只保证代数范数关系，并不保证相位集在再平移下不变。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 循环平移正交，两次平移不改范数，故 $\|D_g(y)-D_g(z)\|\le\|y-z\|$。对平均用三角不等式，就有 $\|\bar D(y)-\bar D(z)\|\le N^{-1}\sum_g\|D_g(y)-D_g(z)\|\le\|y-z\|$。这不是单靠平均和等变性就能推导出的假设；例如 $D(y)=2y$ 本来已经等变，各相位仍都是它，平均后也有 Lipschitz 常数二。
+
+</div>
+
+## 第三十章
+
+[回到本章习题](30_parseval_shrinkage_and_analysis_proximal_certificates.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 方阵正交 $A$ 的像是整个系数空间，所以 (30.2) 没有额外限制。各项可分开做标量最小化，得到 $z_i=\operatorname{soft}_\lambda((Ay)_i)$。再用 $x=A^\mathsf Tz$，正好得到先阈值再合成的表达式。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** $Ay=(3\sqrt3/4,3/4)^\mathsf T$，单位阈值后为 $(3\sqrt3/4-1,0)^\mathsf T$。第一项非零而第二项为零，它不可能与两个分量都非零的 $A$ 成比例，所以不在 $R$。合成为 $(\sqrt3/2)(3\sqrt3/4-1)=9/8-\sqrt3/2$。分析惩罚等于 $(\sqrt3+1)|x|/2$，标量近端给 $1-\sqrt3/2$；两结果精确相差 $1/8$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 此时 $R$ 就是两个坐标相等的直线，而对相等的坐标使用相同阈值仍相等。因此软阈值始终把 $Ay$ 留在 $R$ 中，足以得到一致。也可直接得到两种输出均为 $\operatorname{soft}_{\sqrt2\lambda}(y)$，这是因为 $\|Ax\|_1=\sqrt2|x|$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** $b_0=(1,3/4)^\mathsf T$，故 (30.4) 第一项为零。$x_{\rm shr}>0$，从而 $(Ax_{\rm shr})_1,(Ax_{\rm shr})_2$ 都正。第一系数的支撑读数已等于一，但第二系数的 $b_{0,2}=3/4$ 小于一，所以有严格缺口
+$$
+   (1-3/4)(Ax_{\rm shr})_2=\tfrac18 x_{\rm shr}>0.
+$$
+同时 $x_{\rm shr}=y-A^\mathsf Tb_0$，故按正文投影判据，这个符号不匹配确实说明该重建不是分析近端。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 取定理中的最优证书 $b_*$，使 $d(b_*)=F(x_*)$、$x_*=y-A^\mathsf T b_*$。用 (30.4)，$F(x)-F(x_*)\ge \tfrac12\|x-x_*\|^2$。对任意可行 $b$，$d(b)\le F(x_*)$，所以将减去的数从 $F(x_*)$ 换成 $d(b)$ 只会扩大差，得到所求界。
+
+</div>

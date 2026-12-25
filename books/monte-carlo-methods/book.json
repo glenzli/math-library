@@ -184,6 +184,74 @@
       "title": "第三十四章　交叉拟合控制变量的无偏性与风险"
     },
     {
+      "id": "multiple-importance-balance-and-fixed-mixture",
+      "file": "35_multiple_importance_balance_and_fixed_mixture.md",
+      "title": "第三十五章　几种提议各抽一些时，为什么要除以总混合密度"
+    },
+    {
+      "id": "convex-random-mixture-design-and-defensive-weights",
+      "file": "36_convex_random_mixture_design_and_defensive_weights.md",
+      "title": "第三十六章　怎样选混合比例，以及什么时候不该把两种方差混为一谈"
+    },
+    {
+      "id": "particle-resampling-conditional-variance-and-strata",
+      "file": "37_particle_resampling_conditional_variance_and_strata.md",
+      "title": "第三十七章　重抽一批粒子，怎样少加一点额外的噪声"
+    },
+    {
+      "id": "systematic-particle-resampling-order-and-variation",
+      "file": "38_systematic_particle_resampling_order_and_variation.md",
+      "title": "第三十八章　每层共用一个随机位置，为什么粒子的次序会左右方差"
+    },
+    {
+      "id": "peskun-order-and-reversible-acceptance",
+      "file": "39_peskun_order_and_reversible_acceptance.md",
+      "title": "第三十九章　同样的候选，少拒绝一些是否真的会算得更准"
+    },
+    {
+      "id": "delayed-acceptance-and-wall-time-variance",
+      "file": "40_delayed_acceptance_and_wall_time_variance.md",
+      "title": "第四十章　先做便宜的筛选，每步差一点反而可能更省时间吗"
+    },
+    {
+      "id": "logconcave-adaptive-rejection-tangent-envelopes",
+      "file": "41_logconcave_adaptive_rejection_tangent_envelopes.md",
+      "title": "第四十一章　对数凹密度的切线，怎样变成会自己变紧的提议"
+    },
+    {
+      "id": "exact-gaussian-tail-sampling-and-optimal-exponential-envelope",
+      "file": "42_exact_gaussian_tail_sampling_and_optimal_exponential_envelope.md",
+      "title": "第四十二章　只想抽高斯尾部，沿着阈值右侧走多远才好"
+    },
+    {
+      "id": "coupling-from-the-past-and-exact-stationary-sampling",
+      "file": "43_coupling_from_the_past_and_exact_stationary_sampling.md",
+      "title": "第四十三章　不等烧入：从过去耦合怎样给出精确的平稳样本"
+    },
+    {
+      "id": "monotone-ising-perfect-sampling-and-dobrushin-cost",
+      "file": "44_monotone_ising_perfect_sampling_and_dobrushin_cost.md",
+      "title": "第四十四章　只跟踪全正和全负，自旋系统怎样产生精确样本"
+    },
+    {
+      "id": "gaussian-elliptical-slices-and-exact-angle-updates",
+      "file": "45_gaussian_elliptical_slices_and_exact_angle_updates.md"
+    },
+    {
+      "id": "elliptical-angle-shrinkage-and-pathwise-reversibility",
+      "file": "46_elliptical_angle_shrinkage_and_pathwise_reversibility.md"
+    },
+    {
+      "id": "pseudo-marginal-extended-targets-and-refresh-bias",
+      "file": "47_pseudo_marginal_extended_targets_and_refresh_bias.md",
+      "title": "第四十七章　只能无偏估计密度时，为什么拒绝后必须保留旧估计"
+    },
+    {
+      "id": "pseudo-marginal-noise-acceptance-and-spectral-gaps",
+      "file": "48_pseudo_marginal_noise_acceptance_and_spectral_gaps.md",
+      "title": "第四十八章　目标分布仍然准确，权重噪声却会让链停住多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

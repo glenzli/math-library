@@ -159,6 +159,96 @@
       "title": "第二十九章　有限源怎样磨平环纹，质量片怎样改写频率"
     },
     {
+      "id": "schwarzschild-fall-from-rest-and-proper-time",
+      "file": "30_schwarzschild_fall_from_rest_and_proper_time.md",
+      "title": "第三十章　在有限半径松手，随落体走的钟究竟跑多久"
+    },
+    {
+      "id": "radial-light-frequency-for-falling-observers",
+      "file": "31_radial_light_frequency_for_falling_observers.md",
+      "title": "第三十一章　落体和远处的钟之间，入射光与出射光为何不对称"
+    },
+    {
+      "id": "radial-fall-parallel-frame-and-tidal-jacobi-equations",
+      "file": "32_radial_fall_parallel_frame_and_tidal_jacobi_equations.md",
+      "title": "第三十二章　随落体一起走，邻近两条轨道为什么径向拉长、横向挤近"
+    },
+    {
+      "id": "radial-jacobi-modes-and-singularity-volume-scaling",
+      "file": "33_radial_jacobi_modes_and_singularity_volume_scaling.md",
+      "title": "第三十三章　一条边被无界拉长，三把邻近短尺围成的体积为何仍会缩小"
+    },
+    {
+      "id": "schwarzschild-de-sitter-horizon-roots-and-relative-surface-gravity",
+      "file": "34_schwarzschild_de_sitter_horizon_roots_and_relative_surface_gravity.md",
+      "title": "第三十四章　黑洞之外还有一条视界时，静止钟还能放在哪里"
+    },
+    {
+      "id": "nariai-rescaled-limit-and-finite-horizon-distance",
+      "file": "35_nariai_rescaled_limit_and_finite_horizon_distance.md",
+      "title": "第三十五章　两条视界的半径并到一起，中间为什么仍有一段有限距离"
+    },
+    {
+      "id": "kerr-equatorial-circles-and-photon-boundary",
+      "file": "36_kerr_equatorial_circular_geodesics_and_photon_boundary.md",
+      "title": "第三十六章　黑洞转起来以后，同一半径的两种圆轨道还对称吗"
+    },
+    {
+      "id": "kerr-radial-epicycles-and-isco",
+      "file": "37_kerr_radial_epicycles_and_isco_spin_asymptotics.md",
+      "title": "第三十七章　把一条 Kerr 圆轨道稍微推开，哪里从振荡变成逃离"
+    },
+    {
+      "id": "kerr-null-separation-and-unstable-spherical-orbits",
+      "file": "38_kerr_null_separation_and_unstable_spherical_orbits.md",
+      "title": "第三十八章　离开赤道后，光线为什么仍能贴着同一个半径转"
+    },
+    {
+      "id": "kerr-shadow-screen-and-small-spin-displacement",
+      "file": "39_kerr_shadow_screen_and_small_spin_displacement.md",
+      "title": "第三十九章　远处看见的 Kerr 阴影，小自旋先把它移开还是先把它压扁"
+    },
+    {
+      "id": "near-extremal-kerr-equatorial-shadow-and-vertical-segment",
+      "file": "40_near_extremal_kerr_equatorial_shadow_and_vertical_segment.md",
+      "title": "第四十章　Kerr 黑洞接近极端自旋时，影缘为什么会长出一条直边"
+    },
+    {
+      "id": "kerr-shadow-inclination-threshold-and-critical-layer",
+      "file": "41_kerr_shadow_inclination_threshold_and_critical_layer.md",
+      "title": "第四十一章　从赤道转向极轴，Kerr 影缘的直边在哪个角度消失"
+    },
+    {
+      "id": "schwarzschild-scalar-wave-photon-sphere",
+      "file": "42_schwarzschild_scalar_wave_photon_sphere_and_flux.md",
+      "title": "第四十二章　光子球既是一条不稳的轨道，为什么又是波的势垒顶"
+    },
+    {
+      "id": "eikonal-ringdown-poschl-teller",
+      "file": "43_eikonal_ringdown_and_exact_poschl_teller_barrier.md",
+      "title": "第四十三章　光绕黑洞一圈的速度，怎样写进准正常振荡的复频率"
+    },
+    {
+      "id": "plane-wave-brinkmann-rosen-and-vacuum-focusing",
+      "file": "44_plane_wave_brinkmann_rosen_and_vacuum_focusing.md",
+      "title": "第四十四章　一束平行落体为何会在光滑的真空中相遇"
+    },
+    {
+      "id": "sandwich-gravitational-wave-symplectic-velocity-memory",
+      "file": "45_sandwich_gravitational_wave_symplectic_velocity_memory.md",
+      "title": "第四十五章　引力波过去以后，落体为什么还在继续靠近"
+    },
+    {
+      "id": "de-sitter-global-embedding-flat-patch-and-geodesic-completeness",
+      "file": "46_de_sitter_global_embedding_flat_patch_and_geodesic_completeness.md",
+      "title": "第四十六章　无限久之前就开始膨胀的坐标，为什么仍可能漏掉半个时空"
+    },
+    {
+      "id": "de-sitter-conformal-horizons-and-static-observer-diamond",
+      "file": "47_de_sitter_conformal_horizons_and_static_observer_diamond.md",
+      "title": "第四十七章　一个永远存在的观测者，为什么看不见整颗空间三球"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

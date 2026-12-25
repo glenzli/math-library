@@ -30,6 +30,10 @@
 22. [树状相干的最大行列式补全与稀疏逆矩阵](22_tree_coherence_completion_and_sparse_inverse.md)
 23. [相交相干团块的拼接、行列式和逆矩阵](23_clique_separator_coherence_completion_and_sparse_precision.md)
 24. [四点闭环的相干圆盘交集与闭合相位](24_four_cycle_coherence_disk_intersection_and_closure_phase.md)
+25. [如果把全部亮度分布都测下来，还会忘掉什么](25_joint_gaussian_intensity_laplace_and_principal_minors.md)
+26. [两条闭环可以各自反向，亮度分布还是一模一样吗](26_cactus_coherence_intensity_and_independent_cycle_reversals.md)
+27. [两个频率各自都能过镜头，为什么却不一定能合成条纹](27_partial_coherence_transmission_cross_coefficients.md)
+28. [把照明方向反过来，怎样从亮度中分出物体的相位](28_weak_object_transfer_and_opposite_illumination_phase.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -44,3 +48,7 @@
 第十九章用基线协方差核对闭合相位与消去台站误差的加权拟合；第二十章用无符号关联矩阵刻画闭合振幅、二分分量和奇环组合。
 
 第二十一章推导第三条相干边的精确可行圆盘与闭合相位锐界；第二十二章证明树状边资料的唯一最大行列式补全及其局部逆矩阵。
+
+第二十五章证明联合亮度分布等价于全部有标签主子式；第二十六章区分可独立反向的闭环和共享边后相互约束的闭环。
+
+第二十七章从非相干叠加的倾斜照明推导部分相干传递交叉系数，区分各级透过与共同成纹；第二十八章借零级与弱侧带的配对，证明相反照明的和差分离并解出半孔径相衬传递频带。

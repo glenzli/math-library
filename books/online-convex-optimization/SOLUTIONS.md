@@ -1293,3 +1293,71 @@ $$
 最大延迟为三，轮询所需线程数四，得到 $RG\sqrt{4\cdot20}=4RG\sqrt5$，与上述界相同。上一章块构造的期望下界为 $RG\sqrt{JT}/(2\sqrt3)=2RG\sqrt{5/3}$。可见该批量延迟情形下两种上界都与最坏情形下界相差仅一个固定常数倍。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_fixed_share_switching_experts_and_path_prior.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+有两次保留原专家和一次切换到指定的不同专家，故先验为 $(1/3)(3/4)^2(1/8)=3/128$。由 (24.3)，和这条路径相比额外的累计对数损失至多 $\log(128/3)$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+真实结果的混合概率为 $(1/3)(7/10)+(2/3)(1/5)=11/30$，更新权重为 $h=(7/11,4/11)$。因两人时切换只会到另一人，下一轮权重第一项是 $(4/5)(7/11)+(1/5)(4/11)=32/55$，第二项为 $23/55$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+令 $m=T-1$，与 $\alpha$ 有关的项为 $-(m-s)\log(1-\alpha)-s\log\alpha$。一阶导数为 $(m-s)/(1-\alpha)-s/\alpha$，在 $s/m$ 为零，二阶导数严格正，所以 $0<s<m$ 时它是唯一最小点。$s=0$ 时目标随 $\alpha$ 递增，下确界在 $\alpha\downarrow0$ 时逼近；$s=m$ 时目标递减，下确界在 $\alpha\uparrow1$ 时逼近。两端情形在题设开区间里都不取到。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+令 $-C/\eta^2+T/8=0$ 得 $\eta=\sqrt{8C/T}$。两项在该点等大，最小上界为 $\sqrt{CT/2}$。如果比较路径事先不知，$C$ 会随其切换次数变化，这只是针对已知 $C$ 的调参公式，并不自动给出同时适应所有未知路径的学习率选择。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+初始先验为 $1/2$，每个从当前专家出发的两条转移（留或换）也都是 $1/2$，所以任一长度 $T$ 的路径概率为 $2^{-T}$。观察后的权重随结果变化，但不管当前是哪个专家，下一轮都均匀选两人，故 $q_{t+1}=(1/2,1/2)$ 总是成立。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_unknown_switch_counts_beta_mixture_and_log_loss_lower_bounds.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+对于 $s=0,\ldots,T-1$，首位有 $N$ 种选法、切换位置有 $\binom{T-1}{s}$ 种选法、每次换人有 $N-1$ 种选法。乘上每条路径在 (25.1) 中的权重，得到 $\Pr(S=s)=1/T$。专家数改变同一切换次数下的路径个数与每条路径的质量，但两个因子正好抵消。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+在 $t=5,s=1$ 时，(25.3) 给切换总概率 $(1+1)/(5+1)=1/3$，保留概率 $2/3$。条件于切换，在其余三人中均匀选，所以转到任何一个指定的其他专家的概率为 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+长度三时，$s=0$ 或 $2$ 的指定路径概率都是 $1/[2\cdot3\cdot1]=1/6$，$s=1$ 的指定路径概率是 $1/[2\cdot3\cdot2]=1/12$。所以题中三条路径依次为 $1/6,1/6,1/12$。看递推，第一步选定专家权重 $1/2$，随后第一条边留或换的概率也都是 $1/2$。若刚留过一次，下一步继续保留的概率 $2/3$；若刚换过一次，下一步继续换的概率 $2/3$、保留概率 $1/3$。两人时换到另一人无需再分流，因此乘积与公式一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$K=3\binom42\,2^2=72$。对任一预测器，至少有一串给出 $\log72$ 的下界；所写混合先验对该切换数的逐路径额外损失上界为 $\log72+\log5=\log360$。差是额外的切换次数描述项，而不是每次切换都再付一个 $\log5$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+令 $s=0$，得到 $\log N+\log T$。如果事先只允许固定专家，均匀先验的路径权重就是 $1/N$，唯一余量为 $\log N$。混合先验把总质量平均放到 $T$ 个切换次数上，无切换这一整类只获 $1/T$，所以多出 $\log T$。
+
+</div>

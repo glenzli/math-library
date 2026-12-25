@@ -1721,3 +1721,471 @@ $$
 当 $d\to\infty$，此式趋向 $\Phi(-z+\epsilon)>\Phi(-z)=\alpha$。所以充分大 $d$ 时，严格单调性给 $c_*<c_T+\epsilon$。于是 $0<c_*-c_T<\epsilon$ 最终成立，由任意性得所需极限。
 
 </div>
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+令 $\phi^{\rm sym}(x)$ 为 $\phi(\pi x)$ 对所有置换 $\pi$ 的平均。零假设对置换不变，故 $\mathbb E_0\phi^{\rm sym}=\mathbb E_0\phi$。对每个备择，置换把异常坐标均匀送到各位置，故新的漏报对所有方向相同，等于原漏报的平均，不超过原最坏漏报。于是平均备择的最优对称检验也最小化最坏漏报下的风险；定理所用 $L>1$ 的规则正是这样的对称检验。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$\mathbb E_0L_j^2=e^{-\mu^2}\mathbb E e^{2\mu X_j}=e^{-\mu^2+2\mu^2}=e^{\mu^2}$。在指定幅度，$e^{\mu^2}=d^{3/5}$，所以总变差上界为 $\tfrac12\sqrt{(d^{3/5}-1)/d}\le\tfrac12d^{-1/5}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+取 $b=\Phi^{-1}(0.95^{1/25})$，于是 $P_0(M>b)=1-\Phi(b)^{25}=0.05$。每个备择的漏报都相同，由（38.3）等于 $\Phi(b-3)\Phi(b)^{24}=0.95^{24/25}\Phi(b-3)$，即所问最坏漏报率。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+只看 $S$ 时，备择与零假设的一维似然比随 $S$ 严格增大，故水平为 $\alpha$ 的最有力规则是在 $S>\Phi^{-1}(1-\alpha)$ 时拒绝。功效是 $1-\Phi(\Phi^{-1}(1-\alpha)-\mu/\sqrt d)$。当 $\mu=c\sqrt{\log d}$ 时，位移趋零，功效趋 $\alpha$；单凭平均几乎不能找出这类稀疏偏移。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+两个符号的指数平均是 $\cosh(\mu X_j)$，故混合似然比是 $d^{-1}\sum_j e^{-\mu^2/2}\cosh(\mu X_j)$，各项均值一。平方均值为 $e^{-\mu^2}(1+e^{2\mu^2})/2=\cosh(\mu^2)$。独立平均的方差即 $\{\cosh(\mu^2)-1\}/d$。这里的平方扩张处理的是同一坐标两符号的混合，而不是再造两颗独立读数。
+
+</div>
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+一次方时，标准正态密度乘 $e^{\mu x-\mu^2/2}$ 变成 $\phi_0(x-\mu)$，积分到 $T$ 得 $\Phi(T-\mu)$。二次方时，$e^{2\mu x-\mu^2}\phi_0(x)=e^{\mu^2}\phi_0(x-2\mu)$，所得积分为 $e^{\mu^2}\Phi(T-2\mu)$。坐标独立保证不同截尾项的协方差为零，故平均方差是单项方差除以 $d$；再丢掉减去的一阶矩平方得到（39.1）。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$\mu^2=(16/25)T^2=(32/25)\log d$，未截尾的方差为 $(d^{32/25}-1)/d\sim d^{7/25}$，趋无穷。截尾方差按（39.2）至多 $e^{-T^2/25}=d^{-2/25}$，趋零。两者是不同随机变量；被剪掉的罕见大项二阶贡献可以很大，而其一阶质量仍趋零，所以不矛盾。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+定理 39.2 取 $a=0$，最优误差和趋 $\Phi(0)=1/2$。最大值检验的误报趋零、漏报趋 $1/2$，故功效趋 $1/2$。若其他检验的误报也趋零，则其最坏漏报至少是最优误差和减去本身的误报，故漏报下极限不小于 $1/2$，最坏功效的上极限至多 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+在独立坐标下，漏报概率为
+$$
+ [2\Phi(T)-1]^{d-1}\{\Phi(T-\mu)-\Phi(-T-\mu)\}.
+$$
+其中最后一个括号对正负偏移相同；前因子趋 1，末因子趋 $\Phi(-a)$。对任一检验，增加负偏移备择不会降低最坏漏报，而原正偏移子问题已有同一风险下界，故不必重做两符号混合。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+若 $T-\mu\to+\infty$，截尾的均值趋 1；其方差在 $2\mu\le T$ 时仍由 $d^{-1/2}$ 控制，在 $2\mu>T$ 时由 $e^{-(T-\mu)^2}$ 控制，均趋零。于是同样有 $\mathbb E_0|L-1|\to0$，最优误差和趋 1。若 $\mu-T\to+\infty$，最大值检验在零假设下的误报界没有改变，而漏报至多 $\Phi(T-\mu)\to0$，故最优误差和趋零。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+没有更大或并列对照时，保守值为 $1/(19+1)=0.05$；不是零。一般最小值为 $1/(B+1)$，要求它至多 $0.01$ 就要 $B+1\ge100$，故至少模拟九十九次。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+所有 $B$ 项全都不小于也等于原分数，故保守式为 $(1+B)/(B+1)=1$。随机式没有严格更大项，整个并列块含 $B+1$ 个位置，所以 $p_{\rm r}=U$。如果它碰巧很小，来源完全是事先允许的随机决策，不是这些相同分数提供了区别原列与对照列的任何证据。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+给定 $Z$，$X,Y$ 的随机部分分别是两个独立噪声，故条件协方差为零。无条件时共有 $Z$，协方差为 $\operatorname{Var}(Z)=1$；两边方差各为 $1+1=2$，相关系数为 $1/2$。按背景生成 $X$ 应使用均值 $Z$、方差一的条件律；只指定这两阶矩通常仍不足以决定整个对照分布，还要用正确的噪声律。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+没有严格超过三的模拟，两项与三并列。所以保守值为 $(1+2)/5=3/5$，随机化为 $3U/5$。这里的三次并列是两条模拟列和观察列自身。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+对于第 $b$ 列，分别算 $T_1^{(b)},\ldots,T_5^{(b)}$，再用 $M_b=\max_{\ell=1,\ldots,5}T_\ell^{(b)}$ 作统一分数。因为每列均用同样的最大值规则，条件可交换性保留，可以按（40.1）或（40.2）比较。反之，只在原列上挑最有利的 $\ell$，对其他列不再取最大，会让原列享受观察后选择、其他列却没有同样机会；这不是对称规则。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+将对照的抽样和平局随机性条件于原列 $x$ 平均，所得拒绝概率 $r(x)$ 介于零和一。两种联合实验的拒绝率分别是 $\int r\,dP_0$ 与 $\int r\,d\widehat P$，差的大小直接受总变差控制。如果反而改掉全部对照列，给定原列后的拒绝概率函数也会变；比较将涉及 $B$ 重乘积分布的差，不能再用这一次原列替换的界。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+每行 $H_i^2\le(0.01)^2/[2(1/4)]=0.0002$，二十行相加不超过 $0.004$，所以整列的总变差至多 $\sqrt{0.004}\approx0.06325$。因此实际误拒率至多 $0.05+\sqrt{0.004}\approx0.11325$。这是允许最坏检验统计量时的上界，不是所有核小误差下都必然达到这样的误拒率。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$\alpha=0.05\le q$ 时，极限为 $0.1(0.05/0.2)=0.025$；$\alpha=0.5>q$ 时，为 $0.1+0.9(0.5-0.2)/(1-0.2)=0.4375$。两者都小于名义水平。在这一例中对照把高分预测得过于常见，检验比正确校准保守。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由（41.2），总变差至多 $\sqrt n\,\varepsilon_n$。充分条件为 $\varepsilon_n=o(n^{-1/2})$。若只有 $\varepsilon_n=C/\sqrt n$ 的上界，所得整体误差上界只是常数 $C$（当然还可与一取小），不保证随 $n$ 消失；这也不表示某个具体统计量一定有常量误差。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+当 $\alpha\le q$，极限误差为 $(p-q)\alpha/q$；当 $\alpha>q$，化简为 $(p-q)(1-\alpha)/(1-q)$。两个乘数都在零和一之间，在 $\alpha=q$ 正好等于一，因此最大的绝对差为 $|p-q|$，也正是两种 Bernoulli 律的总变差。这是极限例的锐性，不需要假定每个有限 $B$ 都达到它。
+
+</div>
+
+
+## 第四十二章　群平均与双侧最坏功效
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\bar\phi(x)=\tfrac12[1_{\{x>c\}}+1_{\{x<-c\}}]=\tfrac12 1_{\{|x|>c\}}$。在对称零假设下，左右尾概率相等，所以 $\mathbb E_0\bar\phi=\tfrac12[\mathbb P_0(X>c)+\mathbb P_0(X<-c)]=\mathbb E_0\phi$。两规则的拒绝形状不同，大小却一样。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+轨道 $\{\pm2\}$、$\{\pm1\}$ 的零概率各为 $1/2$；备择概率依次为 $3/4,1/4$，似然比分别为 $3/2$、$1/2$。水平 $1/4$ 时在 $\{\pm2\}$ 上以概率 $1/2$ 拒绝，其余从不拒绝，功效 $3/8$。水平 $3/4$ 时在 $\{\pm2\}$ 确定拒绝，在 $\{\pm1\}$ 以概率 $1/2$ 拒绝，功效 $3/4+1/8=7/8$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+原检验大小为 $1/10$，交换后在 0 上拒绝，所以变换版本的大小为 $9/10$，平均规则在两点均以概率 $1/2$ 拒绝。平均规则大小是 $1/2$，反而增大了。交换把零分布中的概率 $1/10$ 与 $9/10$ 颠倒，使它不再属于这个单一零假设族，命题的封闭条件不成立。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+设 $c_\alpha=\Phi^{-1}(1-\alpha/2)$。在 $\mu=\delta$，上下侧拒绝概率合计为 $1-\Phi(c_\alpha-\delta)+\Phi(-c_\alpha-\delta)$。将 $X$ 换成 $-X$ 把 $\mu=-\delta$ 的分布改为 $\mu=\delta$，但不改 $|X|>c_\alpha$ 事件，故两侧功效相等。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+数据算术平均是 $(X+(-X))/2=0$，无论在哪个模型都一样，基于它的检验只有不依数据变化的拒绝概率，不能在维持同一大小时提高任一方向功效。规则平均则是对 $\phi(X)$、$\phi(-X)$ 的数值平均，消掉了方向差却不抹去原数据的离零远近，因而仍可随 $|X|$ 变化。
+
+</div>
+
+## 第四十三章　径向高斯检验与未知方向检测
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+一维球面只有 $\Theta=\pm1$，故（43.1）为 $e^{-r^2/2}(e^{rx}+e^{-rx})/2=e^{-r^2/2}\cosh(rx)$。零点下 $\chi_1^2$ 等分布于 $Z^2$（$Z$ 标准正态），故其上 $\alpha$ 阈值为 $[\Phi^{-1}(1-\alpha/2)]^2$，开平方即双侧截点。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$\chi_2^2$ 的上尾为 $e^{-c/2}$，故 $c=2\log20$。旋转令偏移为 $(r,0)$，给定第二坐标标准正态值 $z$。若 $|z|\ge\sqrt c$，几乎处处拒绝；否则令 $u(z)=\sqrt{c-z^2}$，其条件功效是 $1-\Phi(u(z)-r)+\Phi(-u(z)-r)$。所以总功效为
+$$
+ 2[1-\Phi(\sqrt c)]
+ +\int_{-\sqrt c}^{\sqrt c}
+     [1-\Phi(u(z)-r)+\Phi(-u(z)-r)]\varphi(z)\,dz .
+$$
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+若 $\mu\perp u$，则投影 $u^\top X\sim N(0,1)$ 与零假设下分布相同，所以按上侧 $\alpha$ 截点的功效就是 $\alpha$。若真实方向已知并取 $u$ 为该方向，则投影均值是 $r$，上侧检验便有额外功效。差别在于事前是否把正确方向交给检验，而非投影本身失效。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+第一种 $r_d^2/\sqrt{2d}\to0$，故功效趋于 $\alpha$。第二种 $r_d^2/\sqrt{2d}=4/\sqrt2=2\sqrt2$，功效趋于 $1-\Phi(\Phi^{-1}(1-\alpha)-2\sqrt2)$。第三种 $r_d^2/\sqrt d=d^{1/6}\to\infty$，故功效趋于 1。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+已知 $\mu=r$ 时似然比 $e^{rx-r^2/2}$ 随 $x$ 严增，最强规则是 $X>\Phi^{-1}(1-\alpha)$；已知 $\mu=-r$ 时似然比严格递减，最强规则是 $X<\Phi^{-1}(\alpha)$。对单个已知备择求最优时，只需要该侧功效，而不是两侧中的较小者。径向规则用两侧配额使两个功效持平并保住较低者，不等于在任一已知方向上的一侧最强规则。
+
+</div>
+
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$A=1/4$，$B=9/16$。三明治量 $A^{-1}BA^{-1}=4(9/16)4=9$；只用曲率则取 $A^{-1}=4$。对均值估计的两个标准误分别为 $3/\sqrt n$ 与 $2/\sqrt n$，正确的大样本标准误是曲率法的 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+平方型工作对数密度的期望仍可对任意这两个点上的离散 $P$ 计算。最大点是 $\theta^\star=\mathbb E_P X=1$；估计量 $\overline X$ 的方差精确为 $4/n$，因为两个中心化观测取值为 $\pm2$。真实密度并不是定义 $L$ 的必要条件，只在把这个最大化改写为一般密度间的前向相对熵时需要相应的绝对连续性与积分条件。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+一次微分给 $0=\int f_\theta g_\theta$。二次微分给 $0=\int f_\theta(H_\theta+g_\theta g_\theta^\top)$。在正确参数处按同一个模型密度积分，因此 $-\mathbb E H_\theta=\mathbb E g_\theta g_\theta^\top=\operatorname{Var}(g_\theta)$。若真实分布不是这个密度，归一化条件约束的是 $f_\theta$，不把积分换成任意 $dP$，所以不能推出第二个等式中的抵消。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+线性变换把极限协方差变成 $u^\top V u$，故以 $u^\top\widehat V u$ 插入，标准误估计为 $\sqrt{u^\top\widehat V u/n}$。若 $u^\top V u=0$，平方根尺度的极限退化，分母可能趋零；不能只拿一个趋零的方差估计做通常的正态学生化，需要另找非退化尺度或重新定义所检验的量。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+链式法则给得分 $C^\top g_\theta$、Hessian $C^\top H_\theta C$，因而 $A_\beta=C^\top AC$、$B_\beta=C^\top BC$。用 $(C^\top AC)^{-1}=C^{-1}A^{-1}C^{-\top}$，三明治化简成 $C^{-1}(A^{-1}BA^{-1})C^{-\top}$，恰为 $\widehat\beta=C^{-1}\widehat\theta$ 的极限协方差。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+工作似然比是 $n(\overline X-\mu_0)^2$。在原假设与该真实正态分布下，$\sqrt n(\overline X-\mu_0)/2$ 已经精确服从标准正态，所以统计量精确为 $4\chi_1^2$。若标准临界值为 $a=\chi_{1,0.95}^2>0$，拒绝概率是 $\mathbb P(\chi_1^2>a/4)>\mathbb P(\chi_1^2>a)=0.05$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+标准卡方的均值为 $d$、方差为 $2d$。比较独立加权平方和，可得 $c\sum_j\lambda_j=d$、$c^2\sum_j\lambda_j^2=d$，因此 $(\sum_j\lambda_j)^2=d\sum_j\lambda_j^2$。这是 Cauchy–Schwarz 的等号情形，要求权重向量平行于全一向量，即所有 $\lambda_j$ 相同。反过来同权时乘其倒数即可。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$A^{-1}=\mathrm{diag}(1/2,1)$，所以 $L=1/2+1=3/2$。$A^{-1}BA^{-1}=\mathrm{diag}(1,4)$，故 $\Omega=1+4=5$。只有一个限制，准则差的极限权重是 $\Omega/L=10/3$，对应 $(10/3)\chi_1^2$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+用 $\widehat\tau^2=n^{-1}\sum_i(X_i-\overline X)^2$，Wald 统计量是 $n(\overline X-\mu_0)^2/\widehat\tau^2$。大数律给 $\widehat\tau^2\to_P\tau^2>0$，中心极限定理给 $\sqrt n(\overline X-\mu_0)/\tau\Longrightarrow \mathcal N(0,1)$，于是平方后收敛至 $\chi_1^2$，不需要正态工作分布恰好真实。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+若 $B=A$，则 $\Omega=RA^{-1}AA^{-1}R^\top=RA^{-1}R^\top=L$。因 $R$ 满行秩，白化向量 $L^{-1/2}RA^{-1}Z$ 在 $q$ 维上具有单位协方差；它的欧氏平方范数服从 $\chi_q^2$。允许的 $d-q$ 个切向方向在受限与不受限拟合之间不贡献 $A$-平方投影差，因此不是自由度。
+
+</div>
+
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$\psi(1/2)=\log2-1/2$。在 $x=-1$，左边为 $1/2$，右边也是 $1/2$；在 $x=0$，两边都是 1。在 $x=1$，左边为 $e/2<3/2$，故不等式严格。等号发生在前两处。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+三次残差为 $1/2,-1/2,1/2$，平方和为 $3/4$，加权中心偏差为 $(1/2)(1/2)=1/4$。所以第三步的上侧值为 $\exp\{1/4-(3/4)(\log2-1/2)\}$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+这样每轮 $(X_t-m_t)^2$ 被消成零，但 $X_t-\mu_t$ 仍以各半概率取 $\pm1/2$。指数因子的条件均值为 $(e^{\lambda/2}+e^{-\lambda/2})/2>1$。$m_t$ 在读数后才知道，不能从给定过去的期望里提出，破坏了指数过程的超鞅性。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+区间覆盖指定的加权值 $[(1/4)(1/5)+(1/2)(4/5)]/(3/4)=3/5$。未加权均值是 $1/2$；不同权重改变了目标，不只是改了估计的精度。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+将 $X_i,m_i$ 共同仿射映到 $[0,1]$，则左边偏差除以 $b-a$，平方误差除以 $(b-a)^2$。两边乘回 $b-a$，得到原单位下右端 $(b-a)\log(2/\delta)+(b-a)^{-1}\sum_i\psi(\lambda_i)(X_i-m_i)^2$，左端是原单位的 $\left|\sum_i\lambda_i(X_i-\mu_i)\right|$。反演成平均区间时还要除以权重总和。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+第 $k$ 项为 $\delta[(k+1)^{-1}-(k+2)^{-1}]$，累加到 $K$ 得 $\delta(1-1/(K+2))$。全和为 $\delta$，只使用前 $K+1$ 层时保留了 $\delta/(K+2)$。无穷多个同一正概率上界之和发散，不能得到所需的联合保证；除非另行证明结构性控制，不能照用并合界。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+$2^4=16<20\le2^5=32$，故 $k=5,v_k=32$，$c_k=\log[2\cdot6\cdot7/(1/10)]=\log840$。半宽是 $(\log840+8\sqrt{\log840})/t$，最后可以和 $[0,1]$ 取交。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+此时 $V_t=0$、$\bar X_t=0$，取层 0、$v_0=1$；$c_0=\log(4/\delta)=\log80$。区间为 $[0,\min\{1,(\log80+\sqrt{2\log80})/t\}]$。有限串零仍与一批正均值模型相容，覆盖区间不是对未来单个样本取值作保证。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+若 $\sigma^2>0$，在 $V_t/t\to\sigma^2$ 的路径上，$v_{k(V_t)}$ 介于 $V_t$ 和 $2V_t$，所以根号项除以 $t$ 的量级是 $\sqrt{\sigma^2[\log(2/\delta)+\log\log t]/t}$，还要加 $c_{k(V_t)}/t$。若读数恒定，从第二次开始预测就正确，第一项残差平方不超过 1，故 $V_t\le1$ 且一直用同一常数 $b$，半宽为 $O(1/t)$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+在所有区间都包含真 $\mu$ 的事件上，任何下端都不超过 $\mu\le m_0$，所以不会拒绝。错误拒绝必落在至少一次漏盖的事件里，其概率由定理 47.1 控制在 $\delta$。该论证不限事前确定的最后观测时刻。
+
+</div>
+
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+标准化的第 $i$ 个观测，备择相对零假设的密度比为
+$\exp[-(Z_i-\delta)^2/2+Z_i^2/2]=\exp(\delta Z_i-\delta^2/2)$；
+相乘即得。若 $S_n=0$，混合证据为 $\sqrt{\rho/(\rho+n)}<1$（$n>0$）。此时对每个 $\delta\ne0$ 积累到的都是 $\exp(-n\delta^2/2)<1$；混合权重对 $\delta=0$ 没有原子。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+半宽为 $0.02\sqrt{125(2\log20+\log5)}\approx0.61647$，区间约为 $(0.7835,2.0165)$。这里使用的是同一条按所有时刻校准的区间，不是仅在 $n=100$ 校准的正态区间。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+右端为 $2\log10\approx4.60517$。在 $x=6.63$ 时 $x-\log(1+x)$ 小于该值，在 $x=6.645$ 时大于该值。单调性给 $6.63<x_*<6.645$，故 $\rho=200/x_*\approx30.1$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+写 $A_n=\sum_i(X_i-m)$。因 $v_i$ 可预见，$\exp(\delta A_n-\delta^2 V_n/2)$ 的下一因子在给定过去时的期望不超过 1。对固定正态混合继续配方，得
+$$
+ \sqrt{\frac{\rho}{\rho+V_n}}\exp\left(\frac{A_n^2}{2(\rho+V_n)}\right).
+$$
+所以半宽为 $n^{-1}\sqrt{(\rho+V_n)[2\log(1/\alpha)+\log(1+V_n/\rho)]}$。随机 $V_n$ 没有作为一个固定样本方差直接代入边界；每一步的增量提前可测，从而能先证明超鞅再应用越界控制。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+强大数定律给 $S_n/n\to\delta_0$。对（48.1）取对数除以 $n$，前置因子只带来 $O(\log n/n)$ 项，指数项趋 $\delta_0^2/2$，严格为正。故 $M_n(m)$ 几乎必然最终越过固定阈值 $1/\alpha$，并且从某一步起一直大于它。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+分式的分子和分母都乘同一个尺度的平方，故证据不变。原始方向可在正尺度变换下完全去除未知的标准差，且保留了偏移朝向的信息；对固定正偏移与固定负偏移，方向分布不同。当前采用的备择关于偏移的正负对称，所以最后的证据对 $D_n$ 与 $-D_n$ 恰好相同；额外合并会约束可用的备择，但不损及本章这一对称统计量。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+当 $q_n<1$ 且 $s_n>0$，将（49.2）两侧同乘 $\sqrt n/s_n$，得到临界值 $\sqrt{(n-1)q_n/(1-q_n)}$。在 $q_n\ge1$ 时用全实线，等同于不限制 Student 化统计量的绝对值。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+Cauchy–Schwarz 给平方和分式至多 $n/(\rho+n)$，所以 $B_n(m)\le(1+n/\rho)^{(n-1)/2}$。$\rho=2,n=2$ 时上界为 $\sqrt2$，低于阈值 20，不能拒绝任何候选。若分母因零残差向量消失，本章也直接把退化输入留在置信集合中。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+$n=1$ 时分式为 $1/(1+\rho)$，两个因子正好抵消。给定 $X_1=x$，$X_2$ 仍为标准正态；当 $|x|\to\infty$，$(x+X_2)^2/(x^2+X_2^2)\to1$ 几乎处处。$B_2$ 有不依赖数据的有限上界（上一题），可用支配收敛，所得条件期望极限为
+$$
+ \sqrt{\rho/(\rho+2)}\,(1-1/(\rho+2))^{-1}
+   =\sqrt{\rho(\rho+2)}/(\rho+1)<1.
+$$
+另一方面，$E B_2=1$ 来自方向鞅。所以全数据下部分条件值严格小于 1 的同时，另有正概率的一部分大于 1；否则总期望会小于 1。这否定了全数据滤过中的超鞅条件。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+令 $d_0=\mu-m$。由强大数定律，$\sum_i(X_i-m)/n\to d_0$，$\sum_i(X_i-m)^2/n\to\sigma^2+d_0^2$。故括号内的分式趋于 $d_0^2/(\sigma^2+d_0^2)$；前置因子的对数除以 $n$ 趋零。极限是 $\tfrac12\log(1+d_0^2/\sigma^2)$，严格小于已知方差时的 $\tfrac12d_0^2/\sigma^2$。两个极限都正，但长度提供的信息被消去以后，错误候选证据的增长率降低。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+$v_2=(\pi/3)/(2\pi)=1/6$，$v_0=(2\pi/3)/(2\pi)=1/3$，$v_1=1/2$。零点不贡献阈值一的上尾；$\chi_1^2$ 在一之上的概率为 $2(1-\Phi(1))$，$\chi_2^2$ 在一之上的概率为 $e^{-1/2}$，故所求 $1-\Phi(1)+e^{-1/2}/6$。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+假设第一坐标贴零，优化第二坐标时，残差 $(-1,1-\widehat u_2)$ 应与竖轴在 $\Sigma^{-1}$ 内积下正交，给 $\widehat u_2=3/2$。此时 $\Sigma^{-1}((-1,1)^\top-(0,3/2)^\top)=(-1,0)^\top$，对第一坐标只能向右移动的限制满足最优性，所以确是受限投影。$T=\widehat u^\top\Sigma^{-1}\widehat u=3$，参考权重为 $(1/6,1/2,1/3)$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+投影是正交分解，两分量分别落在 $k$ 与 $d-k$ 维子空间，且是独立标准高斯分量，故平方范数各自为对应卡方。在线性子空间视为锥时，唯一非空面是它自身，故 $v_k=1$，定理也给同一结果。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+投影是 $(G_1,(G_2)_+,0)$，能量 $G_1^2+(G_2)_+^2$。按 $G_2$ 的符号，分布是 $\tfrac12\chi_1^2+\tfrac12\chi_2^2$。第一坐标是自由线性方向，$G_1^2=0$ 的概率为零，所以没有零点质量。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+乘积空间的平方距离分两项，故投影分别进行，正投影能量相加。高斯输入两块独立，选出的两个混合指标也独立；给定指标 $i,j$，两独立卡方之和是 $\chi_{i+j}^2$，所以权重为 $\sum_{i+j=k}v^{(1)}_iv^{(2)}_j$。半轴的权重各为 $(1/2,1/2)$，自卷积给 $(1/4,1/2,1/4)$。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+第一矩阵的投影为 $\operatorname{diag}(2,0)$，故 $T=4$。第二矩阵在两条对角线方向上特征值为 $3,-1$；投影为 $(3/2)\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$，故 $T=9$。所有条目正并不蕴含所有二次型非负，向量 $(1,-1)$ 已给负特征方向。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+若原条目是 $D_1,D_2,E$，则 $t=(D_1+D_2)/\sqrt2$、$x=(D_1-D_2)/\sqrt2$、$y=\sqrt2 E$。方差分别为 $1,1,2$，不是各向同性空间高斯，故不能用该权重。只需把独立非对角条目 $E$ 的方差改为 $1/2$，即可使三个正交标准坐标方差同为一。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+$\mathbb P(T>0)=1-c=(1+1/\sqrt2)/2$。均值为 $(1+2)/(2\sqrt2)+3c=3/2$，也等于三维标准高斯总平方能量的半数。由 $\mathbb E[(\chi_k^2)^2]=k^2+2k$，二阶矩为 $(3+8)/(2\sqrt2)+15c=15/2-\sqrt2$，减均值平方给 $\operatorname{Var}T=21/4-\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+在中间区域，两能量分别为 $a^2,b^2$，两者相等只可能 $t=0$，概率零。变换 $t\mapsto-t$ 保持中间区域和其概率不变，并交换 $a,b$。故两种严格顺序等概率，各为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+空间维数为 $6$，平均正能量为 $3$。额外扣除阈值后，$(\lambda_i-\epsilon)_+^2\le(\lambda_i)_+^2$；只要有正特征值，至少一项严格减少，而该事件有正概率（例如矩阵落在单位阵附近）。故新均值严格小于 $3$，不用知道整个谱的联合分布。
+
+</div>

@@ -129,6 +129,56 @@
       "title": "第二十三章　分段线性障碍的核乘积与光滑边界的可计算夹界"
     },
     {
+      "id": "square-root-barriers-and-logarithmic-ou-time",
+      "file": "24_square_root_barriers_and_logarithmic_ou_time.md",
+      "title": "第二十四章　障碍随方差的平方根增长，换一只钟就能把它固定"
+    },
+    {
+      "id": "killed-ou-ground-state-and-persistence-exponents",
+      "file": "25_killed_ou_ground_state_and_persistence_exponents.md",
+      "title": "第二十五章　越障前还剩多少轨道，由哪一个本征值决定"
+    },
+    {
+      "id": "de-sitter-scalar-modes-and-frozen-spectrum",
+      "file": "26_de_sitter_scalar_modes_and_frozen_power_spectrum.md",
+      "title": "第二十六章　指数膨胀会拉长波长，为什么无质量场的长波不再衰减"
+    },
+    {
+      "id": "hankel-index-and-power-law-inflation",
+      "file": "27_hankel_mode_index_mass_and_power_law_inflation.md",
+      "title": "第二十七章　同一条模式方程，为什么质量让谱偏蓝而幂律膨胀让谱偏红"
+    },
+    {
+      "id": "primordial-scalar-tensor-and-exact-power-law-ratio",
+      "file": "28_primordial_scalar_tensor_modes_and_exact_power_law_ratio.md",
+      "title": "第二十八章　标量和引力波的模式方程相同，功率为何还差一个比例"
+    },
+    {
+      "id": "superhorizon-nonattractor-curvature-transfer",
+      "file": "29_superhorizon_curvature_transfer_and_nonattractor_growth.md",
+      "title": "第二十九章　跨出哈勃尺度后，曲率在哪种背景下还会长大"
+    },
+    {
+      "id": "sachs-wolfe-thin-shell-and-scale-invariant-plateau",
+      "file": "30_sachs_wolfe_thin_shell_and_scale_invariant_plateau.md",
+      "title": "第三十章　空间里的尺度不变谱，为什么会在天球上画出一段平台"
+    },
+    {
+      "id": "scale-invariant-two-shell-cross-spectrum-and-radial-window",
+      "file": "31_scale_invariant_two_shell_cross_spectrum_and_radial_window.md",
+      "title": "第三十一章　两张天球图只错开一点，能在多细的角尺度上相互认出"
+    },
+    {
+      "id": "full-sky-cosmic-variance-and-joint-angular-spectra",
+      "file": "32_full_sky_cosmic_variance_and_joint_angular_spectra.md",
+      "title": "第三十二章　只有一片天空，角功率谱能够测得多精确"
+    },
+    {
+      "id": "weighted-sky-pseudo-spectra-and-exact-mode-coupling",
+      "file": "33_weighted_sky_pseudo_spectra_and_exact_mode_coupling.md",
+      "title": "第三十三章　天空的一些区域看不清，角功率之间为何会串到一起"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

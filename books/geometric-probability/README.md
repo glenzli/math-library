@@ -58,6 +58,18 @@
 
 45. [比较一组相关高斯读数时，为什么只看两两增量的方差就能限制最大值](45_gaussian_softmax_comparison_and_sudakov_width.md)
 46. [一组几何点为何不能只数一次覆盖球，用每个尺度的增量怎样控制高斯宽度](46_gaussian_width_chaining_and_dudley_entropy_integral.md)
+47. [第四十七章　一组高斯读数经过非线性计算，为什么还可能很稳定](47_gaussian_semigroup_entropy_and_herbst_concentration.md)
+48. [第四十八章　方向越多，最大高斯读数的波动也一定越大吗](48_gaussian_width_fluctuations_and_spectral_norm.md)
+49. [第四十九章　圆周上断了一处，为什么图还可能是连通的](49_circle_geometric_graph_gaps_and_exact_connectivity.md)
+50. [第五十章　同样是长空档门槛，圆周和区间的连通概率差多少](50_circle_interval_connectivity_poisson_window.md)
+51. [第五十一章　乱停的小车塞满一条长街，平均还会空出多少](51_renyi_parking_expectation_and_coverage_constant.md)
+52. [第五十二章　换成格点停车，连续的空隙递推变成了什么](52_lattice_dimer_parking_empty_intervals.md)
+53. [第五十三章　多个指标都想更大，随机样本里有多少点无法被全面超越](53_uniform_pareto_maxima_and_two_dimensional_records.md)
+54. [第五十四章　前沿覆盖了多少空间，怎样量化尚未覆盖的体积](54_pareto_uncovered_volume_and_deletion_variance.md)
+55. [第五十五章　走过的路围成多长的边界：随机游走凸包的周长](55_planar_random_walk_hulls_and_spitzer_widom_perimeter.md)
+56. [第五十六章　布朗路径与布朗桥围起的区域有多大](56_brownian_path_and_bridge_convex_hull_area.md)
+57. [第五十七章　圆周上随机取点，内接多边形的周长和面积还有多少误差](57_random_inscribed_polygons_and_cubic_spacing_deficits.md)
+58. [第五十八章　同时测量圆的周长和面积，怎样分离被掩盖的第二个误差尺度](58_inscribed_polygon_fifth_spacing_and_two_scale_fluctuations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -86,3 +98,15 @@
 第四十三、四十四章从旋转不变高斯子空间计算投影 Beta 律、共享方向协方差及矩阵元二阶矩；再用卡方指数集中与固定点对并合界证明 Gaussian/随机正交投影的 Johnson–Lindenstrauss 充分维数及其限制。
 
 第四十五章用软最大值、高斯分部积分和增量协方差比较建立Sudakov–Fernique与独立极差下界，得到宽度分离下界；第四十六章通过二进覆盖链和有限高斯指数矩得Dudley熵积分及球、立方体和交叉多面体宽度。
+
+第四十七章用高斯半群的熵耗散和 Herbst 积分建立 Lipschitz 函数集中；第四十八章比较宽度与跨度的波动，给高斯模拟误差和矩阵算子范数尾界。
+
+第四十九章把圆周图分量化成超长间距计数，求固定样本的精确生成函数；第五十章用归一化指数间距证明 Poisson 临界窗口，并比较圆周与区间的连通极限。
+
+第五十一章分割连续停车长度、解出 Rényi 常数并证明长街期望极限；第五十二章由格点空段方程和时钟的局部影响证明终局占用率及空间大数律。
+
+第五十三章从上角盒和指数间隔计算随机 Pareto 前沿大小，并用独立纪录精确刻画二维。第五十四章用留出点识别未覆盖体积的均值，再由删一和对数坐标核给出相对集中。
+
+第五十五章从方向宽度与循环纪录推出平面随机游走凸包的平均周长。第五十六章用支撑导数定位横向坐标，给出运动和桥的凸包平均面积与周长的精确区别。
+
+第五十七章把随机圆周内接多边形的周长、面积化为有向间距和，计算三阶亏损常数及共同高斯涨落。第五十八章利用五次间距残差消除共同首项，推导有限样本联合矩和双尺度非退化高斯极限。

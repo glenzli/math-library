@@ -199,6 +199,74 @@
       "title": "第三十七章　对称高斯等效检验的精确校准与最优功效"
     },
     {
+      "id": "one-sparse-gaussian-testing-and-mixture-risk",
+      "file": "38_one_sparse_gaussian_testing_and_mixture_risk.md",
+      "title": "第三十八章　这里只有一个异常坐标，为什么仍然很难找出是否有异常"
+    },
+    {
+      "id": "truncated-likelihood-and-sharp-sparse-detection",
+      "file": "39_truncated_likelihood_and_sharp_sparse_detection.md",
+      "title": "第三十九章　去掉极罕见的大读数，才看得清检测的真正门槛"
+    },
+    {
+      "id": "exact-conditional-randomization-and-monte-carlo-ranks",
+      "file": "40_exact_conditional_randomization_and_monte_carlo_ranks.md",
+      "title": "第四十章　想检验给定背景后的关联，为什么不能把一列直接打乱"
+    },
+    {
+      "id": "conditional-randomization-robustness-and-hellinger",
+      "file": "41_conditional_randomization_robustness_and_hellinger.md",
+      "title": "第四十一章　条件分布只有估计值，模拟次数再多能弥补吗"
+    },
+    {
+      "id": "group-symmetrized-tests-and-two-sided-maximin",
+      "file": "42_group_symmetrized_tests_and_two_sided_maximin.md",
+      "title": "第四十二章　方向不值得押注时，怎样用对称性保住最坏功效"
+    },
+    {
+      "id": "radial-gaussian-maximin-tests-and-dense-detection-scale",
+      "file": "43_radial_gaussian_maximin_tests_and_dense_detection_scale.md",
+      "title": "第四十三章　只知高斯均值的长度，不知方向时怎样检验"
+    },
+    {
+      "id": "misspecified-likelihood-targets-and-sandwich-covariance",
+      "file": "44_misspecified_likelihood_targets_and_sandwich_covariance.md",
+      "title": "第四十四章　模型只用来拟合，标准误还能照模型算吗"
+    },
+    {
+      "id": "quasi-likelihood-ratio-weighted-chisquare-and-wald",
+      "file": "45_quasi_likelihood_ratio_weighted_chisquare_and_wald.md",
+      "title": "第四十五章　似然比还可以算，为什么原来的卡方临界值不能照抄"
+    },
+    {
+      "id": "predictable-empirical-bernstein-processes",
+      "file": "46_predictable_empirical_bernstein_processes.md",
+      "title": "第四十六章　置信区间能不能看到实际波动小，就自动收窄"
+    },
+    {
+      "id": "variance-clock-stitching-confidence-sequences",
+      "file": "47_variance_clock_stitching_confidence_sequences.md",
+      "title": "第四十七章　何时看表由你，区间宽窄交给已经发生的波动"
+    },
+    {
+      "id": "gaussian-mixture-boundaries-and-target-time-tuning",
+      "file": "48_gaussian_mixture_boundaries_and_target_time_tuning.md"
+    },
+    {
+      "id": "unknown-variance-direction-martingale-and-confidence-sequence",
+      "file": "49_unknown_variance_direction_martingale_and_confidence_sequence.md"
+    },
+    {
+      "id": "gaussian-cone-projections-and-chi-bar-square-weights",
+      "file": "50_gaussian_cone_projections_and_chi_bar_square_weights.md",
+      "title": "第五十章　多个相关的单侧限制，混合卡方的权重由什么决定"
+    },
+    {
+      "id": "positive-semidefinite-gaussian-tests-and-two-by-two-exact-law",
+      "file": "51_positive_semidefinite_gaussian_tests_and_two_by_two_exact_law.md",
+      "title": "第五十一章　把负特征值截掉以后，半正定检验的参考分布是什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

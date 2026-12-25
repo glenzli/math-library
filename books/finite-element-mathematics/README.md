@@ -46,6 +46,8 @@
 
 33. [积分 Legendre 投影怎样同时保留两个端点](33_integrated_legendre_projection_and_endpoint_preservation.md)
 34. [加权 Legendre 尾项界与一维 hp Ritz 逼近](34_weighted_legendre_tail_and_hp_ritz_approximation.md)
+35. [求积点就是插值点时，集中质量究竟改了哪个模态](35_gauss_lobatto_quadrature_and_top_legendre_mode.md)
+36. [不组装完整矩阵，怎样补回高阶单元丢掉的质量](36_rank_one_exact_mass_and_tensor_product_spectrum.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -80,3 +82,5 @@
 第三十二章从矩形法向张量积迹推导高阶SIPDG无量纲充分罚参数，并用一维单边模型验证次数/长度尺度不可降低。
 
 第三十三章以导数Legendre投影和反导数公式保留两个端点、获得尖锐阶数收益；第三十四章证明加权高阶正交与阶乘比hp误差，并将一维拼接投影认作常系数Poisson Ritz解。
+
+第三十五章推导 Lobatto 正求积权和唯一被改动的 Legendre 模态；第三十六章给一维精确质量的秩一修正，以及张量积单元的精确相对谱。

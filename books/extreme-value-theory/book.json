@@ -189,6 +189,66 @@
       "title": "第三十五章　从最极端的排序间距开始，何时停止仍能保证覆盖"
     },
     {
+      "id": "hidden-regular-variation-and-shared-shocks",
+      "file": "36_hidden_regular_variation_and_shared_shocks.md",
+      "title": "第三十六章　单点极端看似独立，两个点同时越界还有第二个尺度"
+    },
+    {
+      "id": "joint-tail-ratio-and-threshold-inference",
+      "file": "37_joint_tail_ratio_and_threshold_inference.md",
+      "title": "第三十七章　已经一起越界以后，怎样辨认它们来自同一次冲击"
+    },
+    {
+      "id": "full-size-bootstrap-failure-at-finite-endpoints",
+      "file": "38_full_size_bootstrap_failure_at_finite_endpoints.md",
+      "title": "第三十八章　对最大值照常重抽，为什么会反复得到同一个边界"
+    },
+    {
+      "id": "small-bootstrap-and-subsample-endpoint-limit",
+      "file": "39_small_bootstrap_and_subsample_endpoint_limit.md",
+      "title": "第三十九章　把重抽规模降一阶，怎样恢复端点缺口的分布"
+    },
+    {
+      "id": "iid-record-indicators-and-sequential-ranks",
+      "file": "40_iid_record_indicators_and_sequential_ranks.md",
+      "title": "第四十章　不断刷新最高纪录，次数真的和读数分布无关吗"
+    },
+    {
+      "id": "exponential-record-values-and-waiting-mixtures",
+      "file": "41_exponential_record_values_and_waiting_mixtures.md",
+      "title": "第四十一章　纪录的高度一步步升高，下一条又要等多久"
+    },
+    {
+      "id": "common-heavy-scale-and-student-tail-dependence",
+      "file": "42_common_heavy_scale_and_student_tail_dependence.md",
+      "title": "第四十二章　同一个重尾尺度，能把本来不相关的高斯波动一起推大"
+    },
+    {
+      "id": "extremal-t-spectral-exponent-and-near-unit-transition",
+      "file": "43_extremal_t_spectral_exponent_and_near_unit_transition.md",
+      "title": "第四十三章　共同尺度的最大值极限：从极值 t 到近完全相关"
+    },
+    {
+      "id": "pickands-tail-index-and-location-invariant-spacings",
+      "file": "44_pickands_tail_index_and_location_invariant_spacings.md",
+      "title": "第四十四章　只比较三个高分位的间距，能否分清重尾、指数尾与有限端点"
+    },
+    {
+      "id": "pickands-joint-tail-order-limits-and-second-order-bias",
+      "file": "45_pickands_joint_tail_order_limits_and_second_order_bias.md",
+      "title": "第四十五章　相邻尾部间距共享一个点，方差怎样算才不会扣错"
+    },
+    {
+      "id": "geometric-maxima-lattice-phase-and-law-of-types",
+      "file": "46_geometric_maxima_lattice_phase_and_law_of_types.md",
+      "title": "第四十六章　整数刻度会把一个极值极限拆成一族"
+    },
+    {
+      "id": "bernoulli-longest-runs-and-poisson-cluster-starts",
+      "file": "47_bernoulli_longest_runs_and_poisson_cluster_starts.md",
+      "title": "第四十七章　相邻窗口都越界时，最长游程该数几次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

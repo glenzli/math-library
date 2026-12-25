@@ -139,6 +139,16 @@
       "title": "第二十五章　两台机器的最优划分，怎样既算出答案又控制计算量"
     },
     {
+      "id": "random-precedence-projects-and-expected-critical-paths",
+      "file": "26_random_precedence_projects_and_expected_critical_paths.md",
+      "title": "第二十六章　工期会波动时，平均关键路径还会低估什么"
+    },
+    {
+      "id": "exponential-job-networks-and-completion-state-recursion",
+      "file": "27_exponential_job_networks_and_completion_state_recursion.md",
+      "title": "第二十七章　指数工期的依赖项目，能否只用已完成任务来算剩余时间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

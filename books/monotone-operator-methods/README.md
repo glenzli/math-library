@@ -43,6 +43,8 @@
 31. [镜像下降、相对光滑性与 Bregman 收敛率](31_mirror_descent_and_relative_smoothness.md)
 32. [投影外梯度、Fejér 下降与 Minty 间隙](32_projected_extragradient_fejer_and_minty_gap.md)
 33. [Bregman 镜像外梯度、相对 Lipschitz 与鞍间隙](33_bregman_mirror_prox_relative_lipschitz_and_saddle_gap.md)
+34. [每次只更新一个随机块，为什么还能收敛到同一个固定点集合](34_randomized_block_averaged_operators_and_weighted_fejer.md)
+35. [随机分块每一步省了工作，怎样选概率才不让某一块拖慢](35_random_block_error_bounds_and_sampling_rate_balance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -77,3 +79,5 @@
 第三十章用 Bregman 三点恒等式与单调性控制广义预解及有限维近端收敛；第三十一章证明镜像下降的有界次梯度平均率、相对光滑最后点率和相对强凸几何收缩，并给出单纯形熵的显式更新。
 
 第三十二章证明两次投影外梯度的Fejér下降、最后点收敛和平均Minty间隙；第三十三章用三点Bregman预算及相对Lipschitz条件得到镜像外梯度的平均间隙与凸凹鞍点函数差的速率。
+
+第三十四章说明随机分块更新在概率加权度量中的条件下降与几乎处处收敛；第三十五章用残差误差界给出均方速率，并精确比较独立线性块的配额。

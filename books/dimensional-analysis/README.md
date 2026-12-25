@@ -30,6 +30,8 @@
 21. [正则变动及积分尺度的临界指数](21_regular_variation_and_integral_scaling_thresholds.md)
 22. [由目标响应反求尺度：正则变动的反函数与复合律](22_regular_variation_inverse_scales_and_composition.md)
 23. [两个渐近响应的卷积与 Laplace 变换常数](23_regular_variation_convolution_beta_and_laplace_abelian.md)
+24. [只看低频变换，什么时候能反推出累计的量](24_positive_measure_laplace_tauberian_and_scaled_mass.md)
+25. [累计量的尺度已知道，什么时候才能读出当下速率](25_monotone_density_recovery_and_oscillation_obstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -44,3 +46,5 @@
 第十六章平均出二比一内部共振的慢方程；第十七章用两条守恒量解释模态交换的转向、双根耗时和失谐上限。
 
 第二十章辨别连续尺度协变、离散尺度及对数周期修正；第二十一章以正则变动统一渐近响应与积分尺度的临界指数。
+
+第二十四章由正测度的低频 Laplace 读数反推累计质量，第二十五章再用单调密度条件把累计量的尺度转成点态速率。

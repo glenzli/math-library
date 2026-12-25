@@ -164,6 +164,16 @@
       "title": "第二十八章　迭代每步都下降，怎样证明所有步长之和有限"
     },
     {
+      "id": "polyhedral-hoffman-error-bounds-from-active-cones",
+      "file": "29_polyhedral_hoffman_error_bounds_from_active_cones.md",
+      "title": "第二十九章　线性约束只差一点时，离可行集合真的只有一点吗"
+    },
+    {
+      "id": "exact-penalties-and-quadratic-growth-in-polyhedral-least-squares",
+      "file": "30_exact_penalties_and_quadratic_growth_in_polyhedral_least_squares.md",
+      "title": "第三十章　可行性残差能罚到完全可行，平坦的最优解集也能线性收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

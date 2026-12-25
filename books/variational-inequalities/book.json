@@ -139,6 +139,16 @@
       "title": "第二十五章　正 stop 谱叠加：凹加载曲线与闭回线耗散谱"
     },
     {
+      "id": "stop-threshold-lipschitz-and-transport-discretization",
+      "file": "26_stop_threshold_lipschitz_and_transport_discretization.md",
+      "title": "第二十六章　把连续的迟滞阈值换成有限档，为什么误差不必随转折次数涨"
+    },
+    {
+      "id": "nested-reversals-and-exact-stop-spectrum-observability",
+      "file": "27_nested_reversals_and_exact_stop_spectrum_observability.md",
+      "title": "第二十七章　只看一次加载不够，有限次嵌套反转能把阈值谱看清多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -129,6 +129,16 @@
       "title": "第二十三章　迹距离与根保真度的两条锐界：测量读数和二阶矩阵等号"
     },
     {
+      "id": "sld-channel-information-loss-and-equality",
+      "file": "24_sld_channel_information_loss_and_equality.md",
+      "title": "第二十四章　对一个状态做粗粒化，局部信息究竟丢在哪里"
+    },
+    {
+      "id": "flagged-state-mixtures-and-sld-variance-loss",
+      "file": "25_flagged_state_mixtures_and_sld_variance_loss.md",
+      "title": "第二十五章　混合结果看起来一样，制备标签里可能还藏着多少信息"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

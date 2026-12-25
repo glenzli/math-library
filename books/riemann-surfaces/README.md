@@ -68,6 +68,15 @@
 50. [三点的指数差之和恰好为一，为什么超几何解能直接画出欧氏三角形](50_euclidean_schwarz_christoffel_triangles_and_beta_lengths.md)
 51. [三角形三个角之和低于一，超几何解比为什么会在双曲圆盘里展开](51_hyperbolic_schwarz_triangles_reflection_monodromy_and_area.md)
 
+52. [两条亚纯函数若没有共同的覆盖来源，为什么它们的次数能限制曲面亏格](52_two_meromorphic_pencils_bidegree_genus_and_gonality.md)
+53. [互素次幂曲线在无穷远只留一个点，为什么所有极点阶都能由两个整数生成](53_superelliptic_unique_infinity_semigroup_and_prime_gonality.md)
+
+54. [周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛](54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md)
+55. [把 Theta 线丛取 k 次幂后，为什么恰有 k 的亏格次方个全纯截面](55_higher_level_theta_basis_finite_heisenberg_and_gaussian_norms.md)
+
+56. [两个 Theta 函数相乘后为何只需要二层截面，以及它怎样把相反点映到同一处](56_theta_addition_formula_and_kummer_map.md)
+57. [Theta 零除子若不可约，三层截面为什么已经足以把环面嵌进射影空间](57_theta_divisor_stabilizer_kummer_fibers_and_three_theta_embedding.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -115,3 +124,9 @@
 第四十八、四十九章从三点Schwarzian归约至超几何方程，推导Euler积分、Gauss连接及Wronskian行列式；以连接零项证明非共振不可约判据，再构造实参数下唯一不变Hermitian型并给四正弦符号判别。
 
 第五十章构造欧氏 Schwarz–Christoffel 三角形 Beta 积分并用边界绕数证明单叶，计算长度正弦定理、超几何约化与仿射绕行；第五十一章以双曲三角形的反射、角点局部幂和三点 Schwarzian 唯一性识别几何解比，再由整数分角反射定理、面积和 Hurwitz 分歧数计算覆盖亏格。
+
+第五十二、五十三章由双笔束共同覆盖、双次数算术亏格及正规化差额推出素数笔束的唯一性和最小映射次数判据；再完全计算互素超椭圆型曲线的分歧、唯一无穷远半群、典范微分基和素数次映射。
+
+第五十四、五十五章由Theta高斯级数正常收敛与因子结合律建立主极化线丛，精确计算曲率、格辛型、一维零点；再由Fourier剩余类递推建立高层Theta基、有限Heisenberg对易与投影、Gaussian正交范数和不可约性。
+
+第五十六、五十七章从同奇偶格分拆推出二层 Theta 加法、无基点 Kummer 映射及一维分歧、乘积反例；再由零除子平移稳定子平凡，在不可约约化假设下精确识别反演纤维，并用三重平移乘积分离点和切向量建立射影嵌入。

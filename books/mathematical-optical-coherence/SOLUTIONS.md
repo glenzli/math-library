@@ -1261,3 +1261,183 @@ $$
 最优值约为 $0.348076$，路径乘积补全约为 $0.316406$，严格较小。这也由唯一最大性及 $1/4\ne(\sqrt3-1)/2$ 直接保证，无需依赖小数比较。
 
 </div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_joint_gaussian_intensity_laplace_and_principal_minors.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 若 $K$ 对角，对 $d_j=K_{jj}$ 有 $L_K(t)=\prod_j(1+t_jd_j)^{-1}$。当 $d_j>0$ 时该因子是均值 $d_j$ 的指数分布的变换；$d_j=0$ 对应恒零。乘积的唯一性给独立性。反过来，独立性要求每对 $i,j$ 的倒变换等于 $(1+t_i d_i)(1+t_j d_j)$。其 $t_i t_j$ 系数必须是 $d_i d_j$，可是实际公式给 $d_i d_j-|K_{ij}|^2$，只好有 $K_{ij}=0$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 二阶主子式为 $1\cdot4-|2e^{i\phi}|^2=0$。所以
+$$
+ L_K(t_1,t_2)=\frac{1}{1+t_1+4t_2}.
+$$
+从复场看，方差 $\mathbb E|E_2-2e^{i\phi}E_1|^2=0$，所以几乎必然 $E_2=2e^{i\phi}E_1$、$I_2=4I_1$。加权亮度只有 $(t_1+4t_2)I_1$ 这一份指数噪声；丢失混合系数与两路强度服从一条直线相符。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 两个线性系数是 $3-1=2$ 和 $4-1=3$，即 $d_1=2,d_2=3$。混合系数为 $9-3-4+1=3$，这是二阶主子式。于是 $|K_{12}|^2=2\cdot3-3=3$，相干模长为 $\sqrt3$；如果报归一化模 $|K_{12}|/\sqrt{d_1d_2}$，则为 $1/\sqrt2$。四个数不决定复相位。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 两矩阵本征值均为 $3,1$，所以 $t_1=t_2=t$ 时都给 $(1+3t)^{-1}(1+t)^{-1}$，总亮度同分布。若只记录第一路，$K_1$ 给均值三、$K_2$ 给均值二。故从总强度有可能辨认模态能量谱，却不能恢复在探测器坐标下的强度联合分布。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 两条非对角边的模在每一行之和为 $1/2<1$；由 $2|z_i||z_j|\le |z_i|^2+|z_j|^2$，二次型至少为 $\|z\|^2/2$，故正定。两矩阵有相同的主子式（或者逐次把振幅换成共轭，强度原样保留），所以强度同分布。但原矩阵的三环乘积是 $(1/4)^3e^{i\pi/3}$，共轭后为其非同一的共轭。任一对角酉变换的三个边相位因子相消，不能改变这个乘积。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_cactus_coherence_intensity_and_independent_cycle_reversals.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1 解。** 一阶主子式读出对角，二阶主子式读出每条边的模并且固定非边。选一个根，从根沿树边逐节点确定相位，使每条非零边都成为正实数。由于每个新节点只沿唯一父边接入，不会产生相位冲突。故代表矩阵就是原有对角、正的边模和原有零边；同分布者总可化到同一代表。树中没有需要另外确定方向的闭环。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2 解。** 恒等项是一；六条边各给 $-\rho^2$。取两个互不相交的换位，它们必须分别在两只三角形中。共有 $3\cdot3-2\cdot2=5$ 对，因为只有两条都接中点时才冲突，故贡献 $5\rho^4$。单个长环是一个三环，两个方向给 $2\rho^3\cos\alpha$ 或 $2\rho^3\cos\beta$。每个三环还可以与另一边的非中心边换位组合，贡献同项乘 $-\rho^2$。两个三环共用顶点，不能同时出现在一个排列中；也没有更长简单环。合计
+$$
+ \det K=1-6\rho^2+5\rho^4
+              +2\rho^3(1-\rho^2)(\cos\alpha+\cos\beta).
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3 解。** 第一环为正实数，反向不变；第二环是非实数，有原值、共轭两个选择。所以恰有两个类。整体共轭保持第一环并反转第二环，在两个类之间交换。在这组数据里没有额外超越全局共轭的独立方向歧义；正文两个环都非实时才有四个类。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4 解。** 对角、边模、两组三环实部都不变；唯一会变的是四环，符号为 $(-1)^3=-1$。因此变化量为
+$$
+ -2\rho^4[\cos(\beta+\alpha)-\cos(\beta-\alpha)]
+  =4\rho^4\sin\alpha\sin\beta
+  =\frac{\sqrt6}{625}>0.
+$$
+两矩阵在给定边模下都严格对角占优，故是合法正定相干矩阵。既然四阶主子式的一个系数不同，推论25.2 给出联合强度分布不同。这并不要求三角形的各组边缘强度分布不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5 解。** 展开平方：
+$$
+   \mathbb E|E_i+iE_j|^2
+  =d_i+d_j+iK_{ij}-i\overline{K_{ij}}
+  =d_i+d_j-2\operatorname{Im}K_{ij}.
+$$
+在正文树边已调为正实的规范里，选择 $i=2,j=3$，第一环反向使 $\operatorname{Im}K_{23}$ 换号而不为零，因此该读数能区分二者。相对相位必须通过额外光路校准；原来五路只有 $|E_j|^2$，在求模平方前没有让两束光的复振幅重叠，不能从这些数据构造该新观测。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+令 $p_f=P(f+\sigma_0)$，则 $T=p_0 p p^*$。若 $p_0>0$ 且 $p\ne0$，唯一非零特征值为 $p_0\sum_f|p_f|^2$，特征向量可取 $p/\|p\|_2$；否则全矩阵为零。若两级都有非零输出，可见度是
+$$
+    \frac{2 |t_f p_f|\,|t_g p_g|}
+                   {|t_f p_f|^2+|t_g p_g|^2}.
+$$
+这等于一当且仅当两级的输出振幅大小相等。它们的相对相位改变明条纹的位置，不改变这个条件。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+在 $[-1/2,1/2]$ 中，零级在所有方向通过；$+1$ 级只在左半通过；$-1$ 级只在右半通过。端点零测度，所以 $T(0,0)=1,\ T(1,1)=T(-1,-1)=1/2,\ T(0,1)=1/2,\ T(-1,1)=0$。对 $1+e^{2\pi ix}$，均值是 $3/2$、余弦振幅为 $1$，故像是 $3/2+\cos(2\pi ix)$，可见度 $2/3$。另一物体只含 $\pm1$ 两级，输出为均匀强度 $1$，可见度零。它的两个级都没有被完全挡住。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+两份相位因子的乘积与 $\sigma$ 无关，恰为 $e^{-2\pi i x_0\cdot(f-g)}$。于是 $T_1(f,g)=e^{-2\pi i x_0\cdot(f-g)}T(f,g)$，在 (27.3) 中等价于把 $x$ 换成 $x-x_0$，所以 $I_1(x)=I(x-x_0)$。对角值与交叉值的模都不变，任意两级的可见度也不变。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+令 $A=|t_f|\sqrt{T(f,f)}$、$B'=|t_g|\sqrt{T(g,g)}$。可见度写成
+$$
+    \frac{|T(f,g)|}{\sqrt{T(f,f)T(g,g)}}\,
+             \frac{2AB'}{A^2+(B')^2}.
+$$
+第二个因子由 $(A-B')^2\ge0$ 至多为一；取 $A=B'>0$ 即达最大值。此时最大值是第一个因子，未必等于一；它等于一还需 (27.4) 的等号条件。换句话说，调平亮度能去掉振幅失衡，却不能补回缺少的共同照明。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+可取 $[-(B+F),B+F]$，因为每个移位支撑 $[-B-g,B-g]$ 都包含在内。总量为一的均匀源密度是 $1/(2(B+F))$。对频差 $\nu=f-g$，重叠长度 $(2B-|\nu|)_+$，故未归一的传递是 $(2B-|\nu|)_+/(2(B+F))$；除以零频值 $B/(B+F)$ 得 $(1-|\nu|/(2B))_+$。扩大源而保持总量不变会降低零频透过强度，却没有改变这个已经覆盖指定频带时的归一化比值。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+去掉公共倾斜相位后，零级出射振幅为 $P(\sigma)$，扰动振幅为
+$$
+ \delta E_\sigma(x)=\sum_f P(f+\sigma)(\widehat a(f)+i\widehat\phi(f))e^{2\pi i f\cdot x}.
+$$
+强度对 $\epsilon$ 的一阶项为 $2\operatorname{Re}[\overline{P(\sigma)}\,\delta E_\sigma(x)]$。加权积分给 $W(f)$ 乘原扰动系数，其共轭和给 $\overline{W(-f)}$ 乘负频系数的共轭。$a,\phi$ 为实，后一个系数为 $\widehat a(f)-i\widehat\phi(f)$，加起来就是 (28.1)。若相位常数为 $\phi_0$，扰动为 $i\phi_0P(\sigma)$，与背景的乘积纯虚，取实部为零；这是包含在 $H_\phi(0)=0$ 里的结论。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+用单位强度的中心点源，$W(f)=P(f)\overline{P(0)}=e^{i\beta f^2}\mathbf1_{[-B,B]}(f)$，它是偶函数，却未必为实。因此
+$$
+  H_a(f)=2\cos(\beta f^2)\mathbf1_{[-B,B]}(f),\qquad
+  H_\phi(f)=-2\sin(\beta f^2)\mathbf1_{[-B,B]}(f).
+$$
+只要孔径内某个频率的这个相位正弦非零，弱相位就能转换为强度。偶对称只使两个方向的 $W$ 相等；式 (28.1) 中被比较的却是 $W(f)$ 和 $\overline{W(-f)}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+对 $f=B/2$，有 $H_\phi^+(f)=-i/2$，而负频系数是共轭 $i/2$。相位余弦的正负频振幅各是 $1/2$，所以 $I_1^+(x)=\tfrac12\sin(2\pi fx)$，反照明图的一阶项恰反号。从而原强度的差为 $\epsilon\sin(2\pi fx)+O(\epsilon^2)$。若频率改为 $2B$，式 (28.4) 此处传递为零，两次照明都不能用一阶差分见到这一项。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+常量背景残留 $(1-g)I_0$；在频率 $f$，一阶系数变成
+$$
+              \epsilon\bigl[(1-g)H_a^+(f)\widehat a(f)
+                           +(1+g)H_\phi^+(f)\widehat\phi(f)\bigr].
+$$
+所以不校正增益时，振幅确会漏进差分图。若读数的比例 $g$ 已知，先把第二幅除以 $g$ 再与第一幅相减，才恢复同一增益下的 (28.3)。若还有独立加性偏置，还需要分开校正；乘法校正不负责扣掉加性偏置。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+若 $H_\phi^+(f)\ne0$，用观测差除以 $2\epsilon H_\phi^+(f)$。由于两份误差独立且零均值，差的模平方期望是 $2\sigma^2$，所以相位估计误差模平方期望为
+$$
+             \frac{\sigma^2}{2\epsilon^2 |H_\phi^+(f)|^2}.
+$$
+低频 $|H_\phi^+|=|f|/B$，因而按 $|f|^{-2}$ 发散；从带内接近上截止时 $|H_\phi^+|=(2B-|f|)/B$，按 $(2B-|f|)^{-2}$ 发散。在传递为零的频点，不能用这个估计量；想让逆问题稳定，需要额外角度、先验约束或放弃这些不可辨频率。
+
+</div>

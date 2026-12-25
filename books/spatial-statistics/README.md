@@ -40,6 +40,14 @@
 32. [有重复空间场时，怎样估计方向矩阵并作模型检验](32_replicated_gaussian_variograms_and_anisotropy_inference.md)
 33. [有序高斯条件投影与稀疏近似](33_ordered_gaussian_conditional_projection_and_kl.md)
 34. [稀疏高斯预测与邻域选择的边际收益](34_sparse_gaussian_prediction_and_neighbor_selection.md)
+35. [高斯诱导点的低秩协方差与剩余不确定性](35_gaussian_inducing_points_and_residual_uncertainty.md)
+36. [诱导点变分似然与剩余迹界](36_gaussian_inducing_variational_bound_and_trace_gap.md)
+37. [地图的高低差可以有分布，为什么整张地图还不能直接归一化](37_intrinsic_graph_gaussians_gauges_and_contrasts.md)
+38. [带噪读数能否固定基准，要看它观察到了哪些方向](38_intrinsic_spatial_posteriors_and_data_anchoring.md)
+39. [第三十九章　可以多测几个位置时，总信息为什么有边际递减](39_gaussian_observation_information_and_greedy_sensor_design.md)
+40. [第四十章　只想知道一个量时，按当前最大收益选点可能会失灵](40_target_variance_design_suppressor_effects_and_greedy_limits.md)
+41. [第四十一章　用 FFT 抽高斯空间场，怎样保证原来的协方差没变](41_exact_gaussian_grid_sampling_by_circulant_embedding.md)
+42. [第四十二章　圆环里出了负频率，裁成零是不是就没事了](42_circulant_embedding_negative_modes_and_spectral_clipping.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -68,3 +76,11 @@
 第三十一、三十二章刻画几何各向异性的二次型形状可辨识、短滞后方向尺度及噪声限制；由独立重复高斯场的增量平方协方差推导方向距离加权估计和额外方向的卡方拟合检验。
 
 第三十三章证明有序稀疏高斯条件因子的正定联合构造、前向 KL 投影与方差比误差；第三十四章精确分离观测和目标 KL，计算邻域预测均方与条件相关收益，并给信息互补反例及多目标联合校准。
+
+第三十五章证明诱导点剩余分解、后验协方差的序与增点秩一公式，厘清低秩模型何时低估不确定性。第三十六章推导高斯诱导点的最佳变分似然与平均迹界，说明选点目标与单次读数的似然质量并不等同。
+
+第三十七章用图 Laplacian 的零空间分离空间基准与对比方差；第三十八章给带噪读数锚定内禀场的精确判据，并区分改写观测与改变坐标。
+
+第三十九章将独立噪声下的高斯观测总信息写成对数行列式，证明次模增量与等预算贪心界。第四十章比较指定目标的方差下降，给出互补观测时贪心比例趋零的反例，以及独立坐标恢复边际递减的条件。
+
+第四十一章证明循环嵌入与 FFT 平方根抽样准确保留目标网格协方差，并计算指数核正谱；第四十二章用平方指数短嵌入反例区分核正定和镜像正定，给出延长判据与裁谱的方差误差。

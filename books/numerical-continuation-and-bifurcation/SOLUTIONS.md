@@ -1257,3 +1257,84 @@ $$
 其 Euclid 范数准确为 $(s-s_0)^2$，故 (23.9) 在 $K=2$ 时等号成立：残差的零阶与一阶项被真实中心及切向量消去。用例中的 $B$ 时 $\|B\|=1$，在 $|s-s_0|\le\Delta s$ 上可取 $\eta=\Delta s^2$。若 $|s|\le S$，还可由 (23.8) 取 $\rho=2S,L=2$。只有找到正半径 $r$ 使 $2S+2r<1$、$\Delta s^2+2Sr+r^2<r$，并确保相应整个闭管处于方程的可微区域内，才可用定理23.1 认证整段；单凭二阶残差小仍不足以声称认证完成。
 
 </div>
+
+## 第二十四章
+
+[回到本章习题](24_quadratic_lyapunov_stability_with_jacobian_enclosures.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $p_-=p_+=1$，$\widehat A^\mathsf TP+P\widehat A=-4$，所以取 $q=4$。式 (24.2) 给 $q_*=4-2(1)(1/4)=7/2$，故 $|x(t)|\le e^{-7t/4}|x(0)|$。该最坏指数可由 $A=-7/4$ 实现。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 写成 $A=-I+N$，其中 $N_{12}=4$ 且 $N^2=0$，则 $e^{At}=e^{-t}(I+tN)$。故 $x(t)=e^{-t}(1+4t,1)^\mathsf T$，平方范数的初始导数为 $-2\cdot2+8=4>0$。而取 $P=\operatorname{diag}(1,9)$ 的 (24.3) 给 $\|x(t)\|\le3 e^{-t/18}\|x(0)\|$，其初始系数三给短时间欧氏增长留有空隙，不与衰减证书矛盾。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** $e^{A^\mathsf T t}e^{At}=\operatorname{diag}(e^{-2at},e^{-2bt})$，故 $P=\operatorname{diag}(1/(2a),1/(2b))$。左右乘法给 $A^\mathsf TP+P A=\operatorname{diag}(-1,-1)$，亦可逐坐标核对度量中的衰减。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 可用 $q_*=2,p_-=p_+=1,L=1$。在 $r=1/2$，导数衰减余量为 $2-2(1)(1)(1/2)=1>0$。给出的不变区域是欧氏闭球 $\|x\|\le1/2$；在其中 $d\|x\|^2/dt\le-\|x\|^2$，所以 $\|x(t)\|\le e^{-t/2}\|x(0)\|$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 两者的零点都严格是零，任何指定的以零为中心的区间都可同样包围它。前一向量场的 Jacobian 为 $+1$，非零扰动 $x(t)=e^t x(0)$ 远离零；后一向量场的 Jacobian 为 $-1$，$x(t)=e^{-t}x(0)$ 衰减。根是否存在与这两条轨道的时间行为是两个不同事实。
+
+</div>
+
+## 第二十五章
+
+[回到本章习题](25_monodromy_residuals_and_discrete_lyapunov_certificates.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** $q=1-0.49=0.51$，交叉项界为 $2(0.7)(0.05)=0.07$，二次项界为 $0.05^2=0.0025$，故 $q_*=0.4375=7/16$。$p_+=1$，得到 $\rho(M)\le\sqrt{1-7/16}=3/4$，也等于该标量区间上的最大可能模。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 直接相乘得
+$$
+ P-\widehat M^\mathsf TP\widehat M=
+ \begin{pmatrix}3/4&-1/2\\-1/2&2\end{pmatrix}.
+$$
+减去 $I/2$ 后，首主子式为 $1/4$，行列式为 $(1/4)(3/2)-(1/2)^2=1/8$，故可取 $q=1/2$。由 $\|\widehat M\|_F=\sqrt{3/2}$、$p_+=4$，误差两项总和至多 $\sqrt{3/2}/5+1/400<1/4$，于是 $q_*>1/4$、$\rho(M)<\sqrt{15/16}<1$。但 $\widehat M(0,1)^\mathsf T=(1,1/2)^\mathsf T$ 的欧氏范数为 $\sqrt5/2>1$，正是普通范数下的放大。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 向量 $(1,0)^\mathsf T$ 的一步后值还是它自己，所以在任何正定度量下都不会严格缩短，全空间证书不存在。限制在第二坐标后，取标量 $P=1$、$\delta=0$，则 $q=1-e^{-4T}>0$，一步的严格收缩因子正是 $e^{-2T}$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 近似残差 $R(t)=-1+(1-t)=-t$，初值无误差，因此误差界为
+$$
+ \int_0^T e^{-(T-s)}s\,ds=T-1+e^{-T}.
+$$
+代 $T=1/2$ 得 $e^{-1/2}-1/2$。此例因误差积分里的贡献同号，界恰等于真实误差 $|e^{-1/2}-(1-1/2)|$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 从 $F(0)=0$ 出发，在零点至 $x$ 的线段上积分导数，
+$$
+  \|F(x)\|_P\le\int_0^1\|DF(tx)x\|_P\,dt\le c\|x\|_P .
+$$
+球性保证线段留在定义域。若球半径为 $r$，则像在半径 $cr$ 的同心球中，不会离开原球。逐次迭代得 $\|F^m(x)\|_P\le c^m\|x\|_P$。
+
+</div>

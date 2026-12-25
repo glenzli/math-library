@@ -209,6 +209,34 @@
       "title": "第三十九章　近临界存活规模与多祖先复合 Poisson 极限"
     },
     {
+      "id": "age-dependent-branching-and-mean-renewal",
+      "file": "40_age_dependent_branching_and_mean_renewal.md",
+      "title": "第四十章　每一份对象在不同时刻分裂，怎样从代数转到日历时间"
+    },
+    {
+      "id": "malthusian-tilt-and-mean-age-distribution",
+      "file": "41_malthusian_tilt_and_mean_age_distribution.md",
+      "title": "第四十一章　出生时间不整齐时，增长率和典型年龄怎样从更新方程里读出"
+    },
+    {
+      "id": "decomposable-critical-two-type-survival",
+      "file": "42_decomposable_critical_two_type_survival.md",
+      "title": "第四十二章　两型都临界，只许单向转型，存活率为何变慢"
+    },
+    {
+      "id": "one-way-critical-type-cascades-and-terminal-types",
+      "file": "43_one_way_critical_type_cascades_and_terminal_types.md",
+      "title": "第四十三章　临界类型再接上几层，最后是谁活到了今天"
+    },
+    {
+      "id": "periodic-multitype-perron-limits-and-phase-masses",
+      "file": "44_periodic_multitype_perron_limits_and_phase_masses.md"
+    },
+    {
+      "id": "continuous-time-multitype-clock-and-primitive-skeleton",
+      "file": "45_continuous_time_multitype_clock_and_primitive_skeleton.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -129,6 +129,26 @@
       "title": "第二十三章　像素内部的分片线性重建与精确再积分"
     },
     {
+      "id": "polygon-overlap-moments-and-conservative-affine-pixels",
+      "file": "24_polygon_overlap_moments_and_conservative_affine_pixels.md",
+      "title": "第二十四章　旋转照片时，斜着切过的像素怎样守住通量"
+    },
+    {
+      "id": "fractional-pixel-translation-and-accumulated-blur",
+      "file": "25_fractional_pixel_translation_and_accumulated_blur.md",
+      "title": "第二十五章　分几次推同样远，为什么图像反而更糊"
+    },
+    {
+      "id": "gaussian-two-point-sources-and-spatial-mode-information",
+      "file": "26_gaussian_two_point_sources_and_spatial_mode_information.md",
+      "title": "第二十六章　两个亮点挤成一团，光里还留着多少间距的信息"
+    },
+    {
+      "id": "mode-misalignment-crossover-and-two-reference-identifiability",
+      "file": "27_mode_misalignment_crossover_and_two_reference_identifiability.md",
+      "title": "第二十七章　模态中心偏了一点，系统会不会把偏心误以为两个光点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -269,6 +269,36 @@
       "title": "第五十一章　三角形三个角之和低于一，超几何解比为什么会在双曲圆盘里展开"
     },
     {
+      "id": "two-meromorphic-pencils-bidegree-genus-and-gonality",
+      "file": "52_two_meromorphic_pencils_bidegree_genus_and_gonality.md",
+      "title": "第五十二章　两条亚纯函数若没有共同的覆盖来源，为什么它们的次数能限制曲面亏格"
+    },
+    {
+      "id": "superelliptic-unique-infinity-semigroup-and-prime-gonality",
+      "file": "53_superelliptic_unique_infinity_semigroup_and_prime_gonality.md",
+      "title": "第五十三章　互素次幂曲线在无穷远只留一个点，为什么所有极点阶都能由两个整数生成"
+    },
+    {
+      "id": "riemann-theta-automorphy-principal-polarization-and-elliptic-zero",
+      "file": "54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md",
+      "title": "第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛"
+    },
+    {
+      "id": "higher-level-theta-basis-finite-heisenberg-and-gaussian-norms",
+      "file": "55_higher_level_theta_basis_finite_heisenberg_and_gaussian_norms.md",
+      "title": "第五十五章　把 Theta 线丛取 k 次幂后，为什么恰有 k 的亏格次方个全纯截面"
+    },
+    {
+      "id": "theta-addition-formula-and-kummer-map",
+      "file": "56_theta_addition_formula_and_kummer_map.md",
+      "title": "第五十六章　两个 Theta 函数相乘后为何只需要二层截面，以及它怎样把相反点映到同一处"
+    },
+    {
+      "id": "theta-divisor-stabilizer-kummer-fibers-and-three-theta-embedding",
+      "file": "57_theta_divisor_stabilizer_kummer_fibers_and_three_theta_embedding.md",
+      "title": "第五十七章　Theta 零除子若不可约，三层截面为什么已经足以把环面嵌进射影空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

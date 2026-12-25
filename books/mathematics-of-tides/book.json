@@ -119,6 +119,26 @@
       "title": "第二十一章　地球旋转与线性阻尼为何使正反向潮流分量响应不同"
     },
     {
+      "id": "rayleigh-damped-poincare-geostrophic-and-long-wave-roots",
+      "file": "22_rayleigh_damped_poincare_geostrophic_and_long_wave_roots.md",
+      "title": "第二十二章　有摩擦的旋转浅水里，原来静止的地转模态怎样消失"
+    },
+    {
+      "id": "rotating-tidal-potential-susceptibility-and-low-frequency-crossover",
+      "file": "23_rotating_tidal_potential_susceptibility_and_low_frequency_crossover.md",
+      "title": "第二十三章　潮势变得很慢，水位是否一定回到平衡潮形"
+    },
+    {
+      "id": "shallow-water-jump-and-energy-entropy-loss",
+      "file": "24_shallow_water_bore_jump_entropy_and_energy_loss.md",
+      "title": "第二十四章　潮波的前沿陡到成了间断，哪一笔账仍要算平"
+    },
+    {
+      "id": "riemann-wave-curves-and-dry-gap-threshold",
+      "file": "25_riemann_wave_curves_and_dry_gap_threshold.md",
+      "title": "第二十五章　两段浅水流突然接起来，中间的水深怎样决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

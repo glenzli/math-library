@@ -189,6 +189,46 @@
       "title": "第三十五章　Poisson–Voronoi 零胞与体积偏倚"
     },
     {
+      "id": "singular-poisson-potentials-and-stable-laws",
+      "file": "36_singular_poisson_potentials_and_stable_laws.md",
+      "title": "第三十六章　距离越近影响越大，泊松场的总影响会不会发散"
+    },
+    {
+      "id": "poisson-potential-one-big-jump-and-cutoff-limits",
+      "file": "37_poisson_potential_one_big_jump_and_cutoff_limits.md",
+      "title": "第三十七章　总读数偶尔特别大，是一个点造成的还是许多点一起造成的"
+    },
+    {
+      "id": "cyclic-fourier-projection-and-log-window-variance",
+      "file": "38_cyclic_fourier_projection_and_log_window_variance.md",
+      "title": "第三十八章　总点数相同，为什么这一排点在长窗口里更均匀"
+    },
+    {
+      "id": "determinantal-window-gaussian-fluctuations-and-adjacent-counts",
+      "file": "39_determinantal_window_gaussian_fluctuations_and_adjacent_counts.md",
+      "title": "第三十九章　一个窗口接近正态，两个相邻窗口可不可以分开看"
+    },
+    {
+      "id": "gamma-poisson-atoms-and-size-biased-deletion",
+      "file": "40_gamma_poisson_atoms_and_size_biased_deletion.md",
+      "title": "第四十章　按质量抽走一个伽马原子，剩下的会怎样"
+    },
+    {
+      "id": "stable-poisson-atoms-tilted-deletion-and-partition-growth",
+      "file": "41_stable_poisson_atoms_tilted_deletion_and_partition_growth.md",
+      "title": "第四十一章　稳定原子依次被抽走，为什么每次删除都改变参数"
+    },
+    {
+      "id": "unbounded-boolean-grains-second-moment-and-clt",
+      "file": "42_unbounded_boolean_grains_second_moment_and_clt.md",
+      "title": "第四十二章　极大的粒子偶尔出现，还能按体积开平方吗"
+    },
+    {
+      "id": "pareto-boolean-long-range-covariance-and-window-variance",
+      "file": "43_pareto_boolean_long_range_covariance_and_window_variance.md",
+      "title": "第四十三章　大粒子很少，为什么却支配覆盖率的方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

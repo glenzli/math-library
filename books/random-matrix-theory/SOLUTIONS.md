@@ -1138,3 +1138,498 @@ $$
 (25.9) 在 $z=0$ 给 $(-1)^n\mathbb E\det W=P_n^{(\alpha)}(0)$。在 Rodrigues 公式 (25.2) 的 Leibniz 展开中，要求最终乘 $x^{-\alpha}$ 后为常数，必须把全部 $n$ 次导数落在 $x^{n+\alpha}$，所得为 $\frac{(n+\alpha)!}{\alpha!}$。因此 $P_n^{(\alpha)}(0)=(-1)^n\Gamma(n+\alpha+1)/\Gamma(\alpha+1)$，行列式均值为 $\Gamma(m+1)/\Gamma(m-n+1)$。上一章式 (24.4) 取 $s=1$，得到 $\prod_{j=1}^n \Gamma(\nu_j+1)/\Gamma(\nu_j)=\prod_{j=1}^n(m-j+1)=m!/(m-n)!$，两条路线完全一致。
 
 </div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+复情形 $\kappa=1$，两形状为 2、1。Gamma 递推对数求导得 $\psi(2)=\psi(1)+1$，再求导得 $\psi_1(2)=\psi_1(1)-1$。故均值为 $1-2\gamma-2\log2$，方差为 $2\psi_1(1)-1=\pi^2/3-1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$1-c=1/4$，所以方差极限为 $\kappa^{-1}\log4$。实情形为 $2\log4$，复情形为 $\log4$。复高斯的单个平方长度对应的 Gamma 形状加倍，按（26.5）其对数方差首项减半；若使用同一个尺度，其中一个标准化后方差就不会是一。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+若将给出的对数矩母函数记为 $K(t)$，则四阶以内 $e^{K(t)}=1+K(t)+K(t)^2/2+o(t^4)$。$t^4$ 项系数是 $\kappa_4/24+\kappa_2^2/8$；乘 $4!$ 即 $\kappa_4+3\kappa_2^2$。对中心化 $\log G_j$，由对数 Gamma 比值的导数知 $\kappa_2=\psi_1(a_j),\kappa_4=\psi_3(a_j)$，代入即得。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+实方阵的形状从 $1/2$ 到 $m/2$，由（26.5）可得 $0\le v_{m,m}-2\sum_{r=1}^m r^{-1}\le4\sum_{r=1}^m r^{-2}$，后者有界，而调和数除以 $\log m$ 趋一。四阶中心矩总和是 $O(\sum r^{-2})=O(1)$，分母 $v_{m,m}^2$ 却按 $\log^2m$ 增长，所以比值趋零。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+此时 $m-j+1=m+O(1)$ 对有限个 $j$ 一致，$\psi_1(a_j)=1/(\kappa m)+O(m^{-2})$。故 $v_{m,n}=n/(\kappa m)+O(m^{-2})$。中心误差的平方期望正是这方差，趋零，所以未标准化的中心误差在均方意义下消失。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+当 $n=1$，实情形的 $\mu_{m,1}=\psi(m/2)-\log(m/2)$，故 $\widehat\theta=\log\widehat\Sigma-\psi(m/2)+\log(m/2)$。样本平方和除以总体方差服从 $\chi_m^2=2\operatorname{Gamma}(m/2,1)$，再除 $m$，对数偏差恰为 $\mathbb E\log G-\log(m/2)$，与式子一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$a_0=(20-10+1)/2=11/2$，$x=\log(2/0.05)=\log40$。区间左端从 $\widehat\theta$ 往左移动 $\sqrt{2v\log40}$，右端向右移动 $\sqrt{2v\log40}+(2/11)\log40$。较长的是区间右端，因为很负的误差意味着真实量在估计值右侧。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+负阶矩的积分在零附近与 $\int_0^1 z^{a-t-1}dz$ 同阶；若 $t\ge a$，指数不大于 $-1$，积分发散。$-D$ 的矩母函数是各中心化 $-\log G_j$ 的乘积；至少一项的形状是 $a_0$，故 $t\ge a_0$ 时整个期望发散，不可能由对所有正 $t$ 都有限的二次指数控制。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+中心化行自由度为 $m'=9$，因此先以 $m'=9,n=4$ 算（26.2）的 $\mu_{9,4}$。若仍按 10 除，协方差相对按 9 除多一个因子 $9/10$，对数行列式多一项 $4\log(9/10)$，所以要扣掉的总偏差是 $\mu_{9,4}+4\log(9/10)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+将读数矩阵 $X$ 乘 $\sqrt b$，样本、总体协方差都乘 $b$，各自对数行列式都增加 $n\log b$。精确偏差 $\mu_{m,n}$ 不变，故 $\widehat\theta$、$\theta$ 同时平移这一量，枢轴 $D$ 不变。精确分位数及保守误差界仍用原本的参数，区间只作平移，宽度不改。
+
+</div>
+
+
+## 第二十八章　Haar 基对角元的精确二阶矩
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+均值为 4，中心化特征值为 $-3,0,3$，故 $s^2=18$。复情形 $\alpha=1,n=3$，方差为 $18/[3(3+1)]=3/2$，而不同列协方差为 $-(3/2)/(3-1)=-3/4$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+平均特征值为 $1/2$，四个中心化特征值的平方和为 1。实情形给 $V=1/[4(4/2+1)]=1/12$，不同列协方差为 $-1/36$。若误用复方向，得到 $1/[4(4+1)]=1/20$，会把实方向的读数变异低估。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+方差比为（28.4）的额外因子 $(n-k)/(n-1)=(5-2)/(5-1)=3/4$。若 $k=5$，取整个正交基，读数之和准确等于迹，方差比为零。独立的五方向不满足这个恒等式，仍有正方差。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+（28.3）表明 $V=0$ 等价于所有特征值均等于 $\bar\lambda$，而实对称或 Hermitian 矩阵可正交或酉对角化，故等价于 $A=\bar\lambda I$。任一单位方向上 $q^*Aq=\bar\lambda$，乘以 $n$ 就精确得到迹，不需要再用多个读数消除误差。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+前 $r$ 项特征值为 1，其余为 0。于是 $D_i$ 是两组独立 Gamma 总和中第一组占全部的比例，两组形状为 $r\alpha$ 和 $(n-r)\alpha$，速率相同。按比例与总和变元，得到 $\operatorname{Beta}(r\alpha,(n-r)\alpha)$。均值为 $r/n$，方差为 $r(n-r)/[n^2(n\alpha+1)]$。因为 $s^2=r-r^2/n$，这和（28.3）相同。
+
+</div>
+
+## 第二十九章　单列高斯极限与尖峰
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+均值是零，中心化特征值仍为 $\pm2$，故 $s_n=2\sqrt n$，而最大差之比为 $1/\sqrt n\to0$。因此 $(\sqrt{n\alpha}/2)D_n\Rightarrow N(0,1)$，实或复的区别保留在尺度中的 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+复权重中 $\alpha=1$，且 $D_n=G_1/\sum_jG_j$，所以 $nD_n\Rightarrow G_1$，其中 $G_1$ 为速率 1 的指数变量。中心化极限 $G_1-1$ 只支持在 $[-1,\infty)$，不像正态在整个实线上都有正密度。等维数增长并没有冲淡单个坐标。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+令 $p_n=r_n/n$。中心化特征值是 $1-p_n$ 与 $-p_n$，故最大绝对值至多 1，且 $s_n^2=r_n(n-r_n)/n\ge\frac12\min(r_n,n-r_n)\to\infty$，满足（29.2）。若秩固定，$D_n$ 是前 $r$ 个 Gamma 变量之和除以总和，而总和除以 $n$ 趋于 $\alpha$。故 $nD_n\Rightarrow G/\alpha$，其中 $G\sim\operatorname{Gamma}(r\alpha,1)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+这里 $\alpha=1,\vartheta=1-(1/2)^2=3/4$。极限为 $(E-1)/2+(\sqrt3/2)Z$，其中 $E$ 为单位指数变量、$Z$ 为标准正态，二者独立。两项均值都为零，方差分别为 $1/4,3/4$，和为 1。虽然二阶量与标准正态相同，第一部分仍保留了非正态成分。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+$\bar\lambda_n=0,s_n=\sqrt2$，所以标准化读数 $nD_n/\sqrt2$ 的极限是 $(E_1-E_2)/\sqrt2$，其中 $E_1,E_2$ 独立单位指数。用 $\mathbb EE^k=k!$，有
+$$
+ \mathbb E(E_1-E_2)^4
+ =24+24-4\cdot6-4\cdot6+6\cdot2\cdot2=24.
+$$
+除以 $(\sqrt2)^4=4$ 后得 6，而单位正态第四矩为 3。符号相反的尖峰使极限对称，却没有把它变成正态。
+
+</div>
+
+
+## 第三十章　删去一个随机方向，特征值怎样落进原来的间隙
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$\mu$ 在 $(\lambda_1,\lambda_2)$ 均匀，故均值 $(\lambda_1+\lambda_2)/2$，方差 $(\lambda_2-\lambda_1)^2/12$。从迹看，$\mu=\lambda_1+\lambda_2-W_1\lambda_1-(1-W_1)\lambda_2=\lambda_1+W_1(\lambda_2-\lambda_1)$，也给出一样的两阶矩，因为 $W_1$ 均匀于 $(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+固定旧谱后，$W_1=(2+\mu_1)(2+\mu_2)/10$，$W_2=-\mu_1\mu_2/6$。在 $(-1,1)$ 处，导数阵第一行为 $(3/10,1/10)$、第二行为 $(-1/6,1/6)$，行列式为 $1/15$。单纯形坐标密度为 $2!$，压缩谱密度为 $2/15$，也等于 $2!\cdot2/30$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+密度为 $v-u$，其中 $-1<u<0<v<1$。所以 $\mathbb E v=\int_0^1 v(v+1/2)\,dv=7/12$，由反号对称 $\mathbb E u=-7/12$。另一方面 $\mathbb EW_i=1/3$，故 $\mathbb E q(z)=p'(z)/3=z^2-1/3$，根为 $\pm1/\sqrt3$。它们不是 $\pm7/12$，取根与取平均不交换。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+依然可用余子式公式，但把重谱子空间的权重先合并。设 $W$ 为 $a$ 的二维特征空间中方向的平方投影长度，则 $q/p=W/(z-a)+(1-W)/(z-b)$。相乘得 $q(z)=(z-a)(z-b)[z-(Wb+(1-W)a)]$，所以固定留下 $a,b$。$W$ 是两组独立形状二、同尺度伽马变量中第一组所占的比例，密度 $6w(1-w)$（可用和及比例换元）。第三点在 $(a,b)$ 的密度为 $6(x-a)(b-x)/(b-a)^3$。原严格交错密度中的分母在重谱处为零，不可直接代入。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+用特征基转到 $v=(\cos T,\sin T)$，$T$ 均匀于 $[0,2\pi)$。$W_1=\cos^2T$ 在 $(0,1)$ 的密度为 $1/(\pi\sqrt{w(1-w)})$：每个 $w$ 有四个原像，导数绝对值皆为 $2\sqrt{w(1-w)}$。剩下的特征值 $\mu=\lambda_1+W_1(\lambda_2-\lambda_1)$，密度为 $1/[\pi\sqrt{(x-\lambda_1)(\lambda_2-x)}]$。它靠近端点时增长，而复球面给均匀密度。
+
+</div>
+
+## 第三十一章　一层层删去方向：交错谱三角形何时均匀
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+同时对每个自由坐标作 $x\mapsto b+cx$，严格交错关系完全保留。自由坐标共有 $d(d-1)/2$ 个，体积乘 $c^{d(d-1)/2}$。体积公式中只有 $\Delta$ 变，每个顶谱间距乘 $c$，共 $d(d-1)/2$ 个间距，所以同样得到该比值。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$x$ 的边缘密度为 $(1-|x|)\mathbf1\{|x|<1\}$，均值零，方差 $2\int_0^1 x^2(1-x)\,dx=1/6$。条件于 $u<0<v$ 时 $x$ 在 $(u,v)$ 均匀，故正号概率为 $v/(v-u)$。乘以 $(u,v)$ 的边缘密度 $v-u$ 后积分得 $\int_{-1}^0\int_0^1 v\,dv\,du=1/2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+给定当前升序谱 $\nu_1,\ldots,\nu_k$，$S_{k-1}=S_k-\sum_iW_i\nu_i$，其中 $W$ 均匀于维数 $k-1$ 的单纯形。其均值为 $1/k$，故 $\mathbb E[S_{k-1}/(k-1)\mid\text{已见各层}]=S_k/k$。用单纯形积分 $\mathbb EW_i^2=2/[k(k+1)]$、$\mathbb EW_iW_j=1/[k(k+1)]$（$i\ne j$；也可由指数变量换元和其前两矩求得），删去方向二次型的方差为 $[k\sum_i\nu_i^2-(\sum_i\nu_i)^2]/[k^2(k+1)]$。除以 $(k-1)^2$ 即为下一层标准化迹的条件方差。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+给定顶谱的子行密度归一，顺序交换积分得 $Z_d=(d-1)!\int\Delta(\mu) I(\mu)\,d\mu=(d-1)!\sqrt{2\pi}\,Z_{d-1}$，从 $Z_1=\sqrt{2\pi}$ 递推为 $(2\pi)^{d/2}\prod_{j=1}^{d-1}j!$。对称被积函数把同一质量分到 $d!$ 个有序区域，碰撞边界为零测，故全空间积分乘 $d!$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+令 $\lambda_i=\sigma t_i,\ \mu_i=\sigma y_i$。左侧积分的 Vandermonde 和 $d$ 个微分给出 $\sigma^{d(d-1)/2+d}I(y)$。右侧 $I(y)$ 中的 $\Delta(y)$ 换成 $\sigma^{-(d-1)(d-2)/2}\Delta(\mu)$，因此 $I_\sigma(\mu)=\sqrt{2\pi}\,\sigma^{2d-1}\Delta(\mu)\prod_i w_\sigma(\mu_i)$。再乘压缩公式剩下的 $\Delta(\mu)$，归一后仍得到相同尺度 $\sigma$ 的 $d-1$ 维高斯有序谱律。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+积分为
+$$
+ \frac{e^{a_2(b_1+b_2)}}{b_2-b_1}\,
+ \frac{e^{(a_1-a_2)b_2}-e^{(a_1-a_2)b_1}}{a_1-a_2}
+ =
+ \frac{e^{a_1 b_1+a_2 b_2}-e^{a_1 b_2+a_2 b_1}}{(a_2-a_1)(b_2-b_1)}.
+$$
+给对称谱，分子为 $e^{2\alpha\beta}-e^{-2\alpha\beta}$、分母为 $4\alpha\beta$，即所求。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+把 $A$ 换成 $A+cI$ 会给迹增加 $c\operatorname{Tr} B$，即确定平移。迹循环给 $\operatorname{Tr}(AUBU^*)=\operatorname{Tr}(BU^*AU)$，而 $U^*$ 也是 Haar，于是可对换。行列式中平移等于把第 $j$ 列乘 $e^{c b_j}$，分母差值不变；对换是矩阵转置并交换两个 Vandermonde，商不变。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+两条谱的 Vandermonde 都是二，常数 $1!2!=2$。矩阵为
+$$
+ \begin{pmatrix}e&1&e^{-1}\\1&1&1\\e^{-1}&1&e\end{pmatrix},
+$$
+所以积分是 $\frac12(e-e^{-1})(e+e^{-1}-2)$。迹的平均值是零，因为每条谱的迹都为零且平均共轭矩阵为标量矩阵。迹在恒等旋转与交换第一、第三轴时分别取到不同的值，连续性及 Haar 测度对非空开集给正质量推出它不是常数；指数严格凸，因此平均指数严格大于一。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+对固定 $V$，用 $\operatorname{diag}(V,1)$ 共轭整体矩阵仍符合原律，$C_0$ 变为 $VC_0V^*$，$\mu$ 不变。故每个 $V$ 的相关期望和原本相等，再对 Haar $V$ 积分得等式。给定 $C_0=Q\operatorname{diag}(\mu)Q^*$ 时，把 $VQ$ 当作积分变量，Haar 右不变性消掉固定的 $Q$，于是内层只依赖 $\mu$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$E[UBU^*]$ 与所有固定酉矩阵交换。先取对角相位表明期望矩阵对角，再取置换表明其对角元相同，最后由迹给它等于 $(\sum b_j/n)I$。因此 $EZ=(\sum a_i)(\sum b_j)/n$，又 $Z$ 有界，故
+$$
+ \mathcal I_n(ta,b)=1+t\,\frac{(\sum a_i)(\sum b_j)}{n}+O(t^2).
+$$
+分母在 $t=0$ 含重根零因子，但积分的左式连续，行列式商的连续值必须为一。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+令 $s_1=\sum b_j,s_2=\sum b_j^2$。$h_1=s_1$、$2h_2=s_1^2+s_2$，所以 $EY=s_1/n$，$EY^2=(s_1^2+s_2)/[n(n+1)]$。相减得
+$$
+ \operatorname{Var}(Y)=
+ \frac{s_2/n-(s_1/n)^2}{n+1}.
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+三个分母为 $2,-1,2$，于是 $Ee^{tY}=2(\cosh t-1)/t^2$，在零点取一。密度对称，其矩母函数为 $2\int_0^1(1-y)\cosh(ty)\,dy$，一次分部积分即得同样的值。两个随机量都局限在 $[-1,1]$，矩母函数相同意味着所有矩相同；多项式在紧区间稠密，从而分布相同。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+第 $j$ 列按序为 $(e^{cb_j},b_j e^{cb_j},e^{db_j},b_j e^{db_j})^\top$；交簇因子 $(d-c)^{2\cdot2}$。如果两簇合成同一个 $c$，所有四个对角元一样，积分是 $e^{c\sum b_j}$。原商此时分子和交簇因子都消失，必须重新作四重根合流或由积分定义取连续极限。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+Beta$(r,n-r)$ 的均值为 $r/n$，方差 $r(n-r)/[n^2(n+1)]$。写 $Y=(E_1+\cdots+E_r)/(E_1+\cdots+E_n)$，分母除以 $n$ 由大数律趋于一，固定长度的分子是形状 $r$、速率一的 Gamma。Slutsky 给 $nY$ 收敛到这个 Gamma 律；无需假设分子和未归一化的总和独立。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+所有 $b$ 互异时，最大指数 $e^{t b_n}$ 正系数 $1/\prod_{k<n}(b_n-b_k)$ 唯一，其他项除以它指数趋零。因此
+$$
+ Ee^{tY}\sim
+ \frac{(n-1)!e^{t b_n}}{t^{n-1}\prod_{k<n}(b_n-b_k)}.
+$$
+两层谱中最大值重数 $r$ 时，主指数仍是 $e^{t b_+}$，但幂从 $t^{-(n-1)}$ 改为 $t^{-(n-r)}$；落在顶端附近只需把权重从 $n-r$ 个低谱方向移走。这不能通过把重复值塞进互异谱的各个分式来计算。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+令 $B=AM$，在复平面上对 $M$ 的 Jacobian 为 $|A|^2$。积去 $A$ 得 $\pi^{-2}\int_{\mathbb C}|a|^2e^{-(1+|z|^2)|a|^2}d^2a=\pi^{-1}(1+|z|^2)^{-2}$。因此平方模的密度是 $(1+u)^{-2}$、$u>0$，上尾为 $1/(1+u)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+写 $T=\begin{pmatrix}z_1&v\\0&z_2\end{pmatrix}$。$I+TT^*$ 的行列式为
+$(1+|z_1|^2)(1+|z_2|^2)+|v|^2$。
+对 $v\in\mathbb C$ 积分其 $-4$ 次方。令 $c=(1+|z_1|^2)(1+|z_2|^2)$，得到 $\pi\int_0^\infty(c+s)^{-4}ds=\pi c^{-3}/3$。两个权重都为各自的 $(1+|z_i|^2)^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由 $u=v/(1-v)$、$du=(1-v)^{-2}dv$，被积函数化为 $v^j(1-v)^{n-1-j}$，故 $h_j=\pi B(j+1,n-j)=\pi j!(n-1-j)!/n!$。当 $j=n$，指数 $n-1-j=-1$，在 $v=1$ 附近积分发散。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+极坐标代入 $u=|z|^2$ 后，有 $\int K_n(z,z)d^2z=n\int_0^\infty(1+u)^{-2}\,du=n$。一个均匀标签的平方模具有密度 $(1+u)^{-2}$；其均值积分 $\int_0^\infty u(1+u)^{-2}\,du$ 对数发散。这与球面一点密度均匀不矛盾：到投影极点的任意小邻域在平面都可对应很大的 $|z|$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+面积坐标按 $1/n$ 缩放，所以新核须乘 $1/n$。定点 $u,v$ 下，分子的 $(1+u\bar v/n)^{n-1}$ 趋 $e^{u\bar v}$，分母两项趋于 $e^{|u|^2/2}$ 与 $e^{|v|^2/2}$，余下系数为 $1/\pi$；三项组合即所求。这个局部结论并未把整个平面上的宏观权重替换成 Ginibre 高斯权重。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+代入 $p(z)$ 得
+$p(z)\cdot p(w)=[4\Re(z\bar w)+(|z|^2-1)(|w|^2-1)]/[(1+|z|^2)(1+|w|^2)]$。将其用于 $\|p-q\|^2=2-2p\cdot q$，即可化为 $4|z-w|^2/[(1+|z|^2)(1+|w|^2)]$。面积替换为每个点补回权重 $(1+|z|^2)^2$，剩余分母次数 $n-1$；每点参与正好 $n-1$ 对弦长，故全部抵消。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+两个成功率为 $1-(1-b)^2=3/4$ 和 $b^2=1/4$。因此 $P(N_b=0)=3/16$、$P(N_b=1)=10/16$、$P(N_b=2)=3/16$。均值为 1，方差为 $3/8$；独立均匀点的概率为 $(1/4,1/2,1/4)$，方差为 $1/2$，排斥使计数更集中。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$p\cdot q=\cos\theta$，故 $(1+p\cdot q)/2=1-\theta^2/4+O(\theta^4)$。固定 $n$ 展开 $(n-1)$ 次幂，得 $\rho_2(p,q)=\frac{n^2(n-1)}4\,\theta^2+O_n(\theta^4)$，是小夹角的二次排斥。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由（35.2）把中心化计数视为独立的 $I_j-EI_j$ 的和，每项绝对值不超过 1。总方差由（35.3）发散，因此除以其平方根后，最大绝对值趋零，Lindeberg 条件对每个固定阈值最终给零贡献。再用独立三角数组的中心极限定理，得到标准正态极限。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+由二项 Poisson 极限，$(U_n,V_n)$ 联合趋于两个独立 $\operatorname{Pois}(a)$。$\sup_n E|U_n-V_n|^2=\sup_n2nb_n(1-b_n)\le2a$，所以绝对值一致可积，期望趋于相应 Poisson 差的绝对矩。方差因此趋于有限常数，此时 $nb_n$ 不再趋于无穷，不能沿用（35.3）由二项差正态化得来的固定面积近似。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$A,B$ 分别是 $\operatorname{Gamma}(r,1)$ 与 $\operatorname{Gamma}(s,1)$。令 $A=tc,B=t(1-c)$，标量 Jacobian 为 $t$，联合密度正比于 $t^{r+s-1}e^{-t}c^{r-1}(1-c)^{s-1}$，所以 $T$ 为 $\operatorname{Gamma}(r+s,1)$，$C$ 为 $\operatorname{Beta}(r,s)$，二者独立。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+平均行列式是两个 Beta 均值的积 $(2/5)(1/4)=1/10$，平均迹是 $2(2/5)=4/5$。其一半再平方为 $4/25$，不是 $1/10$。平均的谱值平方，不能代替两个相关广义根乘积的平均。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+实对角因子依次是 $2,3,5$；复非对角每一对的二维实 Jacobian 为 $2\cdot3=6$、$2\cdot5=10$、$3\cdot5=15$。总积 $(2\cdot3\cdot5)\cdot6\cdot10\cdot15=30^3=27000$，正是 $(\det T)^p$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+交换分子角色，$\det(I-C)$ 分布为 $\operatorname{Beta}(3,4)$ 与 $\operatorname{Beta}(2,4)$ 两独立变量之积。平均为 $(3/7)(2/6)=1/7$。交换 $G,H$ 实际使比例变为 $T^{-1/2}BT^{-1/2}=I-C$，总散布未变，新比例正取这一行列式。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+堆叠矩阵有七个独立复高斯行、五列，几乎必然满列秩，故 $T>0$。$C$ 与 $A$ 秩相同，为三，给两个零根；$I-C$ 与 $B$ 同秩为四，给一个一根；余下两个严格介于零一之间，因为 $0\preceq C\preceq I$，并已数清全部端点重数。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$M=\left(\begin{smallmatrix}1&1/2\\1/2&1/3\end{smallmatrix}\right)$，$M^{-1}=\left(\begin{smallmatrix}4&-6\\-6&12\end{smallmatrix}\right)$，故 $K(x,y)=4-6(x+y)+12xy$。对 $[0,1/2]$，矩阵为 $\left(\begin{smallmatrix}1/2&1/8\\1/8&1/24\end{smallmatrix}\right)$，行列式 $1/192$，全区间为 $1/12$。比值 $1/16=(1/2)^4$，与缩放式相同。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$M=\int_0^1 x^2 dx=1/3$，$M_D=\int_0^{1/2}x^2 dx=1/24$，所以母函数为 $1+(z-1)/8$。只有一根，计数只看它是否落在 $[0,1/2]$，成功概率 $1/8$ 就是该根的分布函数在 $1/2$ 的值。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+最大根的分布函数为 $v^{3(3+1)}=v^{12}$，故期望 $\int_0^1(1-v^{12})\,dv=12/13$。均匀端权时用 $v^9$，均值 $9/10$；加入对靠近零的谱点不利的 $x$ 权后，最大根确更靠近一。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+联合事件的概率为 $(3/4-1/4)^4=1/16$。两事件各有概率 $(3/4)^4$，积是 $(3/4)^8$，与 $1/16$ 不同。双端点在某种放大后有独立极限，并不要求在每个有限 $p$ 下已独立。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+记 $q=p^2$。边距各自期望 $1/(q+1)$。联合尾为 $(1-u-v)^q$ 当 $u,v\ge0,u+v\le1$，否则为零，故
+$$
+\mathbb E[UV]=\int_0^1\int_0^{1-u}(1-u-v)^q\,dv\,du
+             =\frac1{(q+1)(q+2)} .
+$$
+减去两边际均值乘积，得协方差 $-1/[(q+1)^2(q+2)]$。乘 $q^2$ 后趋零，符号在所有有限 $p$ 下仍为负。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$c_3=\Gamma(3/2)/[\sqrt\pi\Gamma(1)]=1/2$，幂指数为零，所以 $R_{ij}$ 在 $[-1,1]$ 上均匀，$q_3(u)=1-u$。$N_p=210$，有 $210(1-u)=1$ 当且仅当 $u=209/210$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$N_p q=1/2$，定理38.2给 $\mathbb P(W_p=0)\to e^{-1/2}$。该极限并不是对每个 $p$ 的精确概率估计；任意有限 $p$ 可直接用 $\mathbb P(W_p>0)\le N_pq=1/2$，不需要用渐近分布代替严格上界。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+图有五个使用顶点、两个分量。取三角形中的两条边及另一分量的一条边，生成森林有三条边，成功概率 $q^3$。指定该类四条边的标号与顺序总数为 $O(p^5)$（顺序只有常数种），所以所有这类图的贡献不超过 $O(p^5 q^3)=O(p^{-1})$，趋于零。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+不相交的两条边分别由独立向量决定；相交的两条边形成有叶顶点的森林，也具有独立指标。于是所有两项协方差都为零，$\operatorname{Var}(W_p)=N_pq(1-q)$；对有序不同边求和给 $\mathbb E[(W_p)_2]=N_p(N_p-1)q^2$。这些只是前两阶的信息。比如取 $m=2,p=3,u>1/2$ 充分接近一，给定第一方向，在模 $\pi$ 的方向圆上第二、第三方向须同时落在第一方向附近半宽 $\delta=\arccos u$ 的弧内，概率 $q^2$；条件下两方向之差绝对值小于 $\delta$ 的概率为 $3/4$（在边长 $2\delta$ 的方形中去掉两个三角）。当 $\delta<\pi/3$ 且足够小不发生另一端的周期重叠时，三条边共同成功概率为 $3q^2/4$，不是 $q^3$。所以连 $\mathbb P(W_p=3)$ 都可能不同于二项律。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+固定维数的公式取 $(m-1)/2=1$ 和 $c_3/(m-1)=1/4$，所得生存函数是 $\exp(-t/4)$，即速率 $1/4$ 的指数分布。该极限分布的均值为 $\int_0^\infty e^{-t/4}dt=4$，并未声称原序列的均值也趋于此值。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+引理给 $1\le A_m/I_m\le1+(1-u^2)/[(m-1)u^2]$，代入得到上界增量 $(24/25)/(400/25)=24/400=0.06$。精确 $q_m=2c_m I_m$，用 $2c_m A_m$ 近似的相对误差恰为 $A_m/I_m-1$，故至多百分之六。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$\log p=m^{1/3}+o(1)$，同时是 $o(m)$ 和 $o(\sqrt m)$，所以直接由定理39.2的加强情形得到指定的分布收敛。它还给 $mM_p^2/(4\log p)\to1$（依概率），故 $m^{2/3}M_p^2\to4$，取非负平方根得 $m^{1/3}M_p\to2$（依概率）。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+代入 $a=1/4$ 有 $u_a=\sqrt{1-e^{-1}}$。最大相关依概率趋于该常数，而 $Y_p-4\log p+\log m$ 的极限分布函数为
+$$
+x\longmapsto \exp\left[-\frac{e^{-x/2}}{\sqrt{2\pi(1-e^{-1})}}\right].
+$$
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$y/(m-1)\to\infty$，所以 $u(y)\to1$，$\sqrt m\,u(y)\to\infty$。又 $p^2 e^{-y/2}=\sqrt m\, e^{-x/2}$，尾估计给 $N_p q_m(u(y))\to e^{-x/2}/\sqrt{2\pi}$。因此利用最大值与零计数的关系和第38章定理，所求概率趋于 $\exp[-e^{-x/2}/\sqrt{2\pi}]$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+令极限分布函数在 $x_\alpha$ 处为 $1-\alpha$ 并取对数，得
+$$
+x_\alpha=-2\log[\sqrt{8\pi}(-\log(1-\alpha))].
+$$
+取 $y=4\log p-\log\log p+x_\alpha$（最终为正），候选阈值为 $\sqrt{1-e^{-y/(m-1)}}$。由分布连续性越阈概率趋于 $\alpha$。若要在相同涨落尺度改用 $mM_p^2$，需额外控制对数展开余项；例如 $\log p=o(\sqrt m)$ 才由本章给出的估计保证余项趋零。仅一阶等价不能确保固定概率分位点的误差可忽略。
+
+</div>

@@ -41,6 +41,12 @@
 33. [有界再生周期报酬的指数时钟与联合倾斜](33_bounded_cycle_rewards_and_exponential_clock_tilts.md)
 34. [相关周期报酬的折现矩与长期方差](34_dependent_cycle_discounted_reward_moments.md)
 35. [平稳观察的折现报酬与长度偏倚](35_stationary_discounted_reward_and_length_bias.md)
+36. [独立更新交集、共同格距及同步再生](36_independent_renewal_intersections_and_common_periods.md)
+37. [重尾更新交会的临界门槛与等待尾](37_fractional_renewal_intersection_and_critical_tails.md)
+38. [更新之间有关联时，怎样精确算折现报酬的矩](38_markov_renewal_discounted_reward_resolvent.md)
+39. [把折现率降到零，留下的是每单位时间怎样的波动](39_markov_renewal_small_discount_and_long_run_variance.md)
+40. [第四十章　独立尝试做不完就重来，什么时候反而更快](40_fixed_deadline_restart_and_mean_residual_time.md)
+41. [第四十一章　截止时间可以抽签或看过去，再重来会更快吗](41_random_and_adaptive_restart_deadlines_and_small_rate_effects.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +71,9 @@
 第三十二章以有界等待的指数倾斜证明内部单侧 Cramér 指数，反演真实时间计数的速率函数、曲率及端点格点限制。第三十三章构造有界相关周期报酬的联合指数时钟，用有界越界停时证明长期对数矩母函数与倾斜局部概率指数，并核对计数特例。
 
 第三十四章以首段拆分和中心化创新计算相关周期报酬的折现矩、跨折现率协方差及小折现率波动系数。第三十五章通过平稳首段长度偏倚和余寿联合规律，证明折现均值的精确消偏、首段方差分解与同一长时波动系数。
+
+第三十六章证明独立更新交集的再生性及总占用质量判据，求有限均值情况下共同间隔与延迟格相容。第三十七章用分数次更新的精确系数、Beta 积分与单调反演，区分缺陷再相遇、幂尾和临界对数尾。
+
+第三十八章用入口状态矩阵保留半马尔可夫报酬、持续时间和下一状态的联合关系；第三十九章用入口校正鞅差将低折现方差与固定时长累计波动对齐。
+
+第四十章从一次独立尝试的更新式推导固定截止的总耗时及剩余寿命判据。第四十一章比较随机与历史自适应截止，证明在新试次与历史独立时固定截止的均值下确界已足够，并推导指数重开小速率的条件。

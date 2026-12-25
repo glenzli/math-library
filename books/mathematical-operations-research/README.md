@@ -31,6 +31,8 @@
 23. [三机流水、对角化条件与最优间隙证书](23_three_machine_flow_shop_diagonal_reduction_and_gap.md)
 24. [相同并行机的列表贪心与 LPT 近似界](24_identical_parallel_machine_list_scheduling_and_sharp_bound.md)
 25. [双机划分的精确子集和递推与舍入近似](25_two_machine_partition_dynamic_programming_and_rounding.md)
+26. [工期会波动时，平均关键路径还会低估什么](26_random_precedence_projects_and_expected_critical_paths.md)
+27. [指数工期的依赖项目，能否只用已完成任务来算剩余时间](27_exponential_job_networks_and_completion_state_recursion.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -51,3 +53,5 @@
 第二十二章用关键前缀和相邻交换证明两道工序的 Johnson 排序；第二十三章用两处分界写出三道工序的最长链，给出可退化为两机排序的条件与间隙证书。
 
 第二十四章从最后完工工作和大小件交换证明相同并行机列表贪心锐界及 LPT 近似界；第二十五章用子集和可达表给双机最优证书，缩放舍入后得到有相对误差保证的完全多项式近似。
+
+第二十六章从依赖图的实际最长路径区分平均工期与平均关键路径，并核对共享任务的截止风险；第二十七章用指数剩余时间将任意依赖图化为已完成集合上的精确递推。

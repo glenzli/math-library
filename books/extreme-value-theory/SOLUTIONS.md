@@ -1426,3 +1426,415 @@ $$
 可积鞅的固定线性组合仍为鞅，平均后非负且初值一。因此由定理 35.3，对它仍有全路径越界概率不超过 $\alpha$。若使用最大值，则其全路径越界事件是两个单独越界事件的并。由并集上界，其概率最多为 $\min(1,2\alpha)$，不能从两条单独上界直接得到 $\alpha$。若使用更严格阈值 $2/\alpha$，分别应用单个鞅的界后可以重新获得总错误概率不超过 $\alpha$。
 
 </div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+独立性给 $(2t)^{-2}(3t)^{-2}=t^{-4}/36$。乘 $t^2$ 后趋零，说明在单点的尾尺度看不到此共同越界；乘 $t^4$ 后等于 $1/36$，保留了内部尺度的联合质量。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\beta=3/2<2\alpha=2$，共同冲击支配联合尾。内部指数 $\gamma=3/2$，而较高阈值为 $3t$，故联合概率渐近于 $(3t)^{-3/2}=3^{-3/2}t^{-3/2}$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+前一情形的联合尾为 $t^{-\beta}$ 的首阶、边缘为 $t^{-\alpha}$，故条件概率渐近于 $t^{-(\beta-\alpha)}$；后一情形联合尾主阶为 $t^{-2\alpha}$，故条件概率渐近于 $t^{-\alpha}$。两个指数都正，所以两边的尾条件概率都趋零。仅判断零尾相关，无法区分它们的衰减速度。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+在临界线，两项相加。对角项为 $\max(1,2)^{-2}=1/4$，乘积项为 $1^{-1}2^{-1}=1/2$，所以所求极限是 $3/4$。中间项的指数 $\alpha+\beta=3$，乘 $t^2$ 后消失。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+边缘概率等于 $1-(1-t^{-\alpha})^2=2t^{-\alpha}-t^{-2\alpha}$。共同越界可由 $Z>t$ 直接引起，否则必须 $A,B>t$ 同时成立，所以联合尾为 $t^{-\alpha}+(1-t^{-\alpha})t^{-2\alpha}\sim t^{-\alpha}$。相除趋 $1/2$。这次公共项已经进入主尺度，因此不能套用定理 36.2 的轴上主极限。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+在此来源下 $R$ 分布函数为 $r^\alpha$。取 $\alpha=2$ 得 $\mathbb P(R\le1/2)=(1/2)^2=1/4$。密度为 $2r$，故 $\mathbb ER=\int_0^1 2r^2\,dr=2/3$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+临界线的两种来源极限各占一半。第一种比值趋于 1，不能进入 $R\le3/4$；第二种给 $(3/4)^\alpha$。因此条件概率极限为 $\tfrac12(3/4)^\alpha$，极限分布在 1 有 $1/2$ 的原子。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+代入（37.3）得 $t^{-2}-(4/3)t^{-3}+(1/2)t^{-4}$。由（37.2），共同越界质量为 $2t^{-2}-t^{-4}$。两者之比趋 $1/2$，所以虽然条件样本中总有不等读数，严格相等的公共冲击在临界线仍占极限的一半。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$\gamma=\min(1.7,2)=1.7$，$\delta=2-1.7=0.3$。代 $t_n=n^{1/2}$，$nq(t_n)\sim n^{1-1.7/2}=n^{0.15}\to\infty$，且 $nt_n^{-\gamma-2\delta}=n^{1-(1.7+0.6)/2}=n^{-0.15}\to0$，所以两条要求都满足。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+$\widehat p=40/100=0.4$，故估计 $\widehat\gamma=-\log(0.4)/\log2\approx1.322$。由条件二项方差 $\widehat p(1-\widehat p)/100$ 和对数导数 $-1/(\widehat p\log2)$，标准误差约为 $\sqrt{(1-0.4)/(100\cdot0.4)}/\log2\approx0.177$。它只衡量抽样波动，两个阈值之间的尾部形状若仍离纯幂很远，不能由此误差条吸收近似偏差。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+用尾积分，$\mathbb E D_n=\int_0^n(1-x/n)^n\,dx=n/(n+1)$，趋于一，与速率一的指数极限均值一致。这是直接计算所得，不是单靠依分布收敛就推出的期望收敛。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+原最大项唯一时，每抽一次没命中它的概率 $2/3$，三次都不命中为 $(2/3)^3$，故零处质量为 $19/27$。若有两项并列最高，每次没命中最高分的概率为 $1/3$，故零处质量为 $1-(1/3)^3=26/27$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+阈值 $M_n-x/n=0.9-1/4=0.65$，在它及以上的是 $0.7,0.9$，所以 $K_n(x)=2$。四次都避开这两项的条件概率是 $(1-2/4)^4=1/16$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+令 $p=x/(nt)$；给定最大项及其下标，其余 $n-1$ 项中落在 $[t-x/n,t]$ 的个数为二项变量。加上最大项本身，条件均值为 $1+(n-1)p$，条件方差为 $(n-1)p(1-p)$。典型最大项 $t$ 趋于一时，均值趋 $1+x$，方差趋 $x$；相应二项极限是加一的 Poisson($x$)，确实不集中成一个整数。样本增加和末段变窄在这里正好互相抵消。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+重抽命中原最大项的概率为 $1-(1-1/n)^{m_n}$，由于 $m_n/n\to1/2$，其极限是 $1-e^{-1/2}>0$。无论把缺口乘上怎样的严格正尺度，这一部分仍停在零，所以把原样本量减半仍无法修复连续极限。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$a=1,\alpha=2$，目标是 $\sqrt n(1-M_n)$，极限在 $x\ge0$ 的生存函数为 $e^{-x^2}$。其 $1-\delta$ 分位点解 $e^{-x^2}=\delta$，为 $\sqrt{-\log\delta}$。重抽应用 $\sqrt m(M_n-M_m^*)$，当 $m=\lfloor\sqrt n\rfloor$ 时其缩放是 $n^{1/4}$ 量级，不是 $\sqrt n$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+充分大的 $m$ 使 $x/m<1$，此时 $K\sim{\rm Bin}(n,x/m)$。它的均值、方差依次是 $nx/m$ 和 $(nx/m)(1-x/m)$。对 $mK/n$ 二者为 $x$ 和 $x(m/n)(1-x/m)$。若 $m/n\to0$，后一个方差趋零，直接给依概率收敛到 $x$。若 $m/n\to\lambda>0$，二项均值趋 $x/\lambda$，二项极限是 Poisson($x/\lambda$)，故 $mK/n$ 趋向 $\lambda Z$ 的非退化分布，不能用集中到 $x$ 的论证。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$M_1^*$ 条件于原样本只是在所有原始读数上等概率抽一项。经验分布依概率收敛到 $[0,1]$ 均匀律，而 $M_n\to1$，所以 $M_n-M_1^*$ 的条件分布也趋于 $[0,1]$ 上的均匀律。也可对固定 $x$ 用经验分布函数在 $M_n-x$ 处比较，并用均匀分布函数连续来处理中心移动。零处原子确实只有 $1/n$，但 $m=1$ 没有变大，自然不会产生最大值的指数极限。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+有放回概率为 $1-(1-1/n)^m$；不放回子集对每个下标有同样的进入概率，所有进入指标的和恒为 $m$，故命中原最大项的概率是 $m/n$。若比例趋于 $1/3$，两个极限分别为 $1-e^{-1/3}$ 与 $1/3$，都非零；若比例趋零才都消掉这个原子。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+两个尺度之比是 $\exp[(1/\widehat\alpha-1/\alpha)\log m]$。指数等于 $-(\widehat\alpha-\alpha)\log m/(\widehat\alpha\alpha)$，分子依概率趋零而分母依概率趋到 $\alpha^2>0$，所以比值趋一。如果还把该指数用于实际 $n$ 项端点上界，需要同样控制 $n^{1/\widehat\alpha}/n^{1/\alpha}$；相应的充分条件改为 $(\widehat\alpha-\alpha)\log n\to0$ 依概率。这也会控制重抽的尺度，因为充分大的 $n$ 有 $m\le n$。
+
+</div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$6$ 初始的秩为 1；$3$ 在两数里最小，秩为 1；$8$ 在三数里最大，秩为 3；$4$ 在四数里为第二小，秩为 2。秩序列为 $(1,1,3,2)$。逐次插入编号给出 $[1]\to[2,1]\to[2,1,3]\to[2,4,1,3]$。只有第一与第三步的秩等于当时的样本数，故它们是纪录。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+用独立纪录指示，需要在第 2、3、4 步恰有一个成功；由 $G_4(z)=z(z+1)(z+2)(z+3)/24$ 可求。后三个因子的一次项系数为 $1\cdot2+1\cdot3+2\cdot3=11$，所以 $z^2$ 的系数、即所求概率为 $11/24$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+无新纪录的概率按插入秩是 $\prod_{t=2}^n(1-1/t)=1/n$；等价事件是全段最大值出现在第一位，其位置均匀。条条都是纪录的概率为 $\prod_{t=1}^n1/t=1/n!$；等价事件是每一条都严格大于前一条，即 $n!$ 种严格次序里唯一的正好递增次序。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+已知旧相对顺序等同于知道旧插入秩，并不改变后续独立秩。无纪录的条件概率为 $\prod_{t=n+1}^{n+m}(1-1/t)=n/(n+m)$；取补得 $m/(n+m)$。换成已知所有旧数值时，条件概率一般不同。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+$T_2>n$ 等价于 $N_n=1$，由最大值位置或 $G_n$ 的 $z$ 系数得 $1/n$。$T_3>3$ 等价于 $N_3\le2$，所以概率为 $1-1/3!=5/6$。生成函数的各次幂分别对应纪录数的概率，因此第一问读一项，第二问把 $z$ 和 $z^2$ 的系数相加。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+给定分位 $3/4$，每一步成功概率为 $1/4$。首次成功恰在第四步，要求先有三次失败，故概率为 $(3/4)^3(1/4)=27/256$。取值从 1 开始的几何等待的均值为 $1/(1/4)=4$，也可对条件尾 $(3/4)^m$ 从 $m=0$ 起求和。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+命题 41.1 的联合概率除以 $W_T=3$ 的条件概率，给出 $e^{-\log2}=1/2$，只要这个条件事件有正概率（这里阈值几乎必然严格正）。指数尺度的超额律不随阈值变，这是指数分布无记忆性的体现；原单位下的高度差通常没有这个性质。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$R_2$ 的密度为 $u e^{-u}$，故由分部积分得 $\mathbb P(R_2>r)=\int_r^\infty u e^{-u}\,du=(1+r)e^{-r}$。期望 $\mathbb E e^{R_2/2}=\int_0^\infty u e^{-u/2}\,du=4$。指数增大到 $1$ 时，被积函数不再有衰减，变成 $u$，所以对应期望发散；两个结果没有冲突。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$\mathbb P(W_n=m)=n/(n+m-1)-n/(n+m)=n/((n+m-1)(n+m))$。用 $\mathbb P(W_n\ge m)=n/(n+m-1)$ 作分母，得到危险率 $1/(n+m)$。这是把原来的最高读数积分掉，再按已经等到第 $m$ 步重新筛选后的概率；一旦知道旧读数，危险率始终是 $1-F(M_n)$，并不随已等待的步数下降。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+未知读数的基准尾是 $5/(5+m)$，解 $5/(5+m)\le1/4$ 得最小 $m=15$。若分位已知为 $0.95$，尾改成 $0.95^m$，所以最小整数为 $\lceil\log(1/4)/\log(0.95)\rceil=28$（除以负对数时不等号翻转）。因为已知的最高读数偏高，条件预测比粗略的条数基准需要更久才到同一概率水平。
+
+</div>
+
+
+## 第四十二章　同一个重尾尺度，能把本来不相关的高斯波动一起推大
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+将标准正态正半轴积分用 $u=z^2/2$ 换元，得
+$$
+m_\alpha=\frac{2^{\alpha/2-1}}{\sqrt\pi}\Gamma((\alpha+1)/2).
+$$
+形状 $\gamma/2$、尺度二的卡方密度在零点的主项为 $w^{\gamma/2-1}/[2^{\gamma/2}\Gamma(\gamma/2)]$，积分得累计概率 $\sim w^{\gamma/2}/[2^{\gamma/2}\Gamma(1+\gamma/2)]$。代 $w=\gamma/t^2$，极限为 $(\gamma/2)^{\gamma/2}/\Gamma(1+\gamma/2)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+此时阈值是 $\sqrt2$、自由度为二。其密度容易积分为 $F_2(x)=\frac12+x/(2\sqrt{x^2+2})$，故 $\chi=2(1-F_2(\sqrt2))=1-1/\sqrt2$。若每路是真正独立的 Cauchy，则 $\Pr(X_2>t\mid X_1>t)=\Pr(X_2>t)\to0$。边缘同为 Cauchy 不说明它们共享同一个尺度。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$(1-\rho)/(1+\rho)$ 对 $\rho\in(-1,1)$ 严格递减，自变量正且开根保持单调。$F_{\alpha+1}$ 严格递增，所以其上尾大小随 $\rho$ 严格增加。$\rho\downarrow-1$ 时自变量趋无穷，$\chi\to0$；$\rho\uparrow1$ 时趋零，由对称性 $F_{\alpha+1}(0)=1/2$，故 $\chi\to1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+在 $X_1>ut$ 条件事件中，$X_2/X_1=Z_2/Z_1$。用第 42.2 节的越界比例与倾斜方向分解，极限是
+$$
+u^{-\alpha}\left[1-F_{\alpha+1}\!\left(
+(b-\rho)\sqrt{(\alpha+1)/(1-\rho^2)}\right)\right].
+$$
+要求 $X_2>ut$ 时，等价的比例门槛为 $ut/X_1$，依赖随机的越界幅度，并非固定 $b$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+换成向量 $(X_1,-X_2)$ 后，公共尺度不变，标准高斯方向相关变成 $-\rho$。所以所求是 $\chi(-\rho)=2[1-F_{\alpha+1}(\sqrt{(\alpha+1)(1+\rho)/(1-\rho)})]$。当 $\rho=0$ 时与上尾—上尾系数相同；这是方向对第二坐标反射对称的结果。
+
+</div>
+
+## 第四十三章　共同尺度的最大值极限：从极值 t 到近完全相关
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$\mathbb E\max(W_1/(sy_1),W_2/(sy_2))=s^{-1}\mathbb E\max(W_1/y_1,W_2/y_2)$。若 $y_2\to\infty$，最大值点态趋于 $W_1/y_1$，并被两个可积项之和支配（取 $y_2$ 大于固定正数）。期望趋于 $1/y_1$，代入指数得到边缘 $\exp(-1/y_1)$；反过来亦同。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+若 $\rho=1$，有 $Z_2=Z_1$，谱权重相同，指数为 $\max(1/y_1,1/y_2)$。若 $\rho=-1$，有 $Z_2=-Z_1$，两个正部不会同时非零，点态最大值等于两项之和，指数为 $1/y_1+1/y_2$。按指数取负再指数化正好分解成边缘乘积：单次测量里的两路不会同时向上取极端，分别由不同观测产生的独立上极值在极限中得以保留。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+令 $A=(Z_1^+/x_1)^\alpha,\ B=(Z_2^+/x_2)^\alpha$。点态 $\max(A,B)\ge A,B$，且 $\max(A,B)\le A+B$，取期望再除以 $m_\alpha$ 即得。非退化高斯在两个交叉象限都给正概率，所以 $\mathbb E\max(A,B)$ 分别严格大于 $\mathbb EA,\mathbb EB$。第一象限上两项皆正，给 $\mathbb E\min(A,B)>0$，因此上界也严格。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+$C_n$ 为二项分布，试验次数 $n$，成功概率 $p_n$ 是单次至少一边越界。由 $np_n\to V_\alpha(x_1,x_2)$ 可用二项概率生成函数 $(1-p_n+p_n z)^n$ 得泊松极限。两路最大值同时在各自阈值以内等于 $C_n=0$，其极限就是泊松的零计数概率 $e^{-V_\alpha(x_1,x_2)}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+$\theta$ 的 Student 自变量平方为 $(\alpha+1)(1-\rho_\alpha)/(1+\rho_\alpha)$。第一种情形必须有 $\rho_\alpha\to1$，平方趋零，故 $\theta\to1$；第二种平方趋 $\tau/2$，故 $\theta\to2\Phi(\sqrt{\tau/2})$。第三种情形由 $1+\rho_\alpha\le2$ 得平方趋无穷，Student 族紧，$F_{\alpha+1}$ 的对应值趋一，故 $\theta\to2$。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+精确模型中总比值为 $2^\gamma$，故三个案例分别为 $\sqrt2,1,1/2$。前两者的 $U(t)$ 随 $t$ 增大无界，第三个趋向 $b-c/(-1)=b+c$，端点有限。因此“哪一段更长”读到的是尾指数而非分位的原始水平。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$E[(n/k)V_{(rk)}]=nr/(n+1)\to r$，方差
+$$
+ \frac{n^2}{k^2}\frac{rk(n+1-rk)}{(n+1)^2(n+2)}
+ \sim \frac r k.
+$$
+因为 $k\to\infty$，Chebyshev 紧跟均值收敛即得依概率极限。取 $r=1,2,4$ 同时控制只需对有限个失败事件取并集，并不需要这三个变量独立。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+指数型里原值比趋一，两间距都等于 $c\log2$，所以比也等于一。有限端点模型 $U(t)=L-c/t$ 中原值比仍趋一，但两间距分别为 $c/t$ 和 $2c/t$，比恰等于 $1/2$。原值比无法区分这两种尾形，间距比则不同。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$c>0$ 保持秩，两个间距都乘 $c$ 且平移 $b$ 相消，因此比不变。取负会反转秩，原样本的低分位变成新样本高分位；新估计反映原分布的左尾，不再是原右尾指数的不变变换。原左右尾不必具有同一形状。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$U(t)=L-c/t$、$U(t/2)=L-2c/t$，故 $L=2U(t)-U(t/2)$。相应估计为 $2X_{(n-k+1)}-X_{(n-2k+1)}$。两个尾分位各自趋于 $L$，可由尾秩比的一致性加 $U(t)\to L$ 得到；线性组合也趋于 $L$。系数二消除的是这个精确模型里 $t^{-1}$ 的偏差项；若指数是别的负数，比例不再是两倍。一致性本身也不表明这个外推一定改善一般模型下的速度或偏差。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+令总和 $T=\sum E_i$ 和比例 $P_i=E_i/T$，取前 $n$ 个比例作自由变量、末个为一减其和。Jacobian 为 $T^n$，联合密度为 $e^{-T}T^n$ 乘单纯形指示，因此积分掉总和得到单纯形上的常密度。均匀顺序统计量在 $0<v_1<\cdots<v_n<1$ 上的密度是常数 $n!$，相邻差加首尾间隔的线性换元行列式一，也给同一组常密度比例。将间距逐项累加便有 $\Gamma_j/\Gamma_{n+1}$ 表示。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$U(t)=1-1/t$，所以 $\gamma=-1,A_\gamma=1$，方差 $(2+2^2)/(4(\log2)^2)=3/[2(\log2)^2]$。这时 $\theta=2$，三个独立增量系数为 $0,1,-1/2$；对应方差和为 $0+1+2(1/4)=3/2$，再除以 $(\log2)^2$ 正好一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+令 $\theta=2^{-\gamma}$，则间距波动分别是 $-W(1)+(\theta/2)W(2)$ 和 $-(\theta/2)W(2)+(\theta^2/4)W(4)$。由 $\operatorname{Cov}(W(r),W(s))=\min(r,s)$ 展开得
+$$
+ \frac{\theta}{2}-\frac{\theta^2}{4}
+ -\frac{\theta^2}{2}+\frac{\theta^3}{4}
+ =\frac{\theta(\theta-1)(\theta-2)}4 .
+$$
+因此一般非零，不能省略；$\gamma=0$ 时 $\theta=1$，此例巧合地为零，但不能从“相邻间距”本身推出零协方差。在这个高斯极限中的特殊零协方差也不自动给有限样本独立。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+两段的二阶偏移差是 $-1/10$ 与 $-3/10$，$A_\gamma=B_\gamma=\log2$，代入得中心 $\ell/[5(\log2)^2]$。$\ell=0$ 时这一阶偏差消失，极限恢复零中心；这不等于任意 $k$ 下的有限样本估计无偏。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+把 $A_\gamma$ 换成 $A_{\widehat\gamma_{\mathrm P}}$（零点按连续值计算），标准误为
+$$
+ \widehat{\mathrm{se}}
+ =\frac{\sqrt{2+2^{-2\widehat\gamma_{\mathrm P}}}}
+ {2\sqrt{k}\,A_{\widehat\gamma_{\mathrm P}}\log2}.
+$$
+一致性和连续性支持精确模型下的代入。若只有一阶尾条件，尾分位逼近速度可能慢于 $k^{-1/2}$；即使标准误的随机量级合理，你仍不能保证中心是原参数。需要能控制偏差的条件，或者另做偏差校正与门槛敏感性分析。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**解 46.1。** $a_n=10,\lambda_n=1$。严格阈值十给 $u=1$，故近似为 $e^{-1}$，绝对误差至多 $e^{-1}/2046$（约 $0.000180$）。事件 $\{M_n\le10\}$ 的严格阈值是十一，$u=1/2$，应近似为 $e^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**解 46.2。** 两个序列均有 $a_n=m$；前者相位为 $2$，后者为 $1$。取严格阈值一的概率减去阈值零的概率，得到第一种相位下零点质量收敛到 $e^{-2/3}-e^{-2}$（约 $0.3781$），第二种为 $e^{-1/3}-e^{-1}$（约 $0.3487$）。因此即使中心相同，该点的极限质量也不同。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**解 46.3。** 由两个相邻严格阈值相减，$\Pr(Z_\lambda=j)=e^{-\lambda q^{j+1}}-e^{-\lambda q^j}$。固定 $j$，$\lambda$ 越大则 $\Pr(Z_\lambda<j)$ 越小，故分布在通常随机序下增大。取 $\lambda=1/q$ 时，严格阈值 $j$ 的概率为 $e^{-q^{j-1}}$，等于 $Z_1<j-1$ 的概率。因此 $Z_{1/q}$ 与 $Z_1+1$ 同分布。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**解 46.4。** $k=8$ 时，用并合界有 $1-(1-2^{-8})^8\le 8\cdot2^{-8}=1/32<0.05$。$k=7$ 时，精确概率 $1-(1-2^{-7})^8$ 可用容斥前两项从下方估计，至少为 $8/128-\binom{8}{2}/128^2>0.05$。阈值再降低只会增加越界概率，故最小值是八。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**解 46.5。** 正尾和为 $\sum_{\ell\ge1}\Pr(Z_n\ge J+\ell)\le\sum_{\ell\ge1}q^{J+\ell-1}=q^J/(1-q)$。负尾和为 $\sum_{\ell\ge1}\Pr(Z_n<-(J+\ell-1))\le\sum_{\ell\ge1}e^{-q^{-J}q^{-(\ell-1)}}$；用 $q^{-(\ell-1)}\ge 1+(\ell-1)(q^{-1}-1)$ 后，它不超过题给的几何和。把 $Z_n$ 截到区间 $[-J,J]$，均值变化绝对值不超过这两项之和，而两项都随 $J$ 增大一致趋于零。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 安全状态只剩尾长零或一。从 $(1,0)$ 开始，四步状态概率依次为 $(1/2,1/2)$、$(1/2,1/4)$、$(3/8,1/4)$、$(5/16,3/16)$。终点概率和为 $1/2$。首个候选起点的概率为 $1/4$，后两个候选起点各为 $1/8$，总和为 $1/2$。三个普通窗口各以 $1/4$ 的概率全为正面，期望为 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** 合法的无序下标对必须至少相隔三：$(1,4),(1,5),(1,6),(2,5),(2,6),(3,6)$。前三组的联合概率为 $(1/4)(1/8)=1/32$，后三组为 $(1/8)^2=1/64$。有序对每组计两次，故 $\mathbb E[N(N-1)]=2(3/32+3/64)=9/32$。均值为 $1/4+5/8=7/8$，所以均值平方为 $49/64$，远高于真实阶乘矩。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** $n_m(1-p)=(3/2)2^m$，因此 $a_{n_m}=m$ 且 $\lambda_{n_m}=3/2$。阈值 $m+1$ 对应 $j=1$，给出 $e^{-3/4}$。若错误地用普通窗口总数当作 Poisson 起点数，则其均值 $(n_m-m)2^{-(m+1)}$ 趋于 $3/2$，零概率会被估成 $e^{-3/2}$。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** 把分母乘回去并比较 $z^n$ 系数，得 $U_0=\cdots=U_{k-1}=1$，$U_k=1-p^k$，并对 $n\ge k+1$ 有 $U_n=U_{n-1}-(1-p)p^k U_{n-k-1}$。$k=3,p=1/2$ 时，$U_3=7/8$，$U_4=7/8-1/16=13/16$，$U_5=13/16-1/16=3/4$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 对上尾取阈值 $k=a_n+J+1$。有起点才会越界，故并合界给 $\Pr(R_n-a_n>J)\le\mu_n=\lambda_n p^{J+1}+o(1)\le p^J+o(1)$。对下尾取严格阈值 $a_n-J$，用定理 47.2 得 $\Pr(R_n-a_n<-J)=e^{-\lambda_n p^{-J}}+o(1)\le e^{-p^{-J}}+o(1)$。先选固定 $J$ 使这两个主界之和小于 $\delta/2$，再令 $n$ 充分大控制两个误差即可。
+
+</div>

@@ -1450,3 +1450,261 @@ $$
 当 $z=N$，合法序列唯有全部正号，故 $S_t=t$，每步漂移 $d_t=(N-t)/(N-t)=1$。补偿 $A_t=t$，补偿后鞅恒零；$a=z/N=1$，故归一化偏移 $M_t=(t-t)/(N-t)=0$ 对 $t<N$ 也恒定。每个创新条件平方均值 $1-d_t^2=0$，可预测平方变差为零，两鞅的实际二次变差也为零。这是无路径随机性的极端终点，自然发生退化。
 
 </div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+继续价值是 $\mathbb EY_1=(2/3)0+(1/3)6=2$，和立即收益打平，故 $V_0=2$。分别选择确定地在 0 停或在 1 停，都能达到 2。最早接触规则选择前者。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+后续收益全部不变，仍有 $V_1(H)=4,V_1(L)=1$，等一期的价值是 $5/2$。现在 $Y_0=3>5/2$，故 $V_0=3$，应立刻停止，而不是等到知道自己处于 $H$ 还是 $L$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$Y$ 自己就是支配自己的超鞅，由命题 35.1 最小性有 $V_t\le Y_t$；反向不等式来自包络定义，所以相等。若 $Y$ 更是一个鞅，则任意有界停止时刻的条件期望都等于当前值，立即停止绝非唯一。更一般地，只要在等待期间没有损失条件均值、最后按最优规则终止，就可能存在并列的选择。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$V_\tau-Y_\tau$ 可积、非负、且在正概率事件上严格正，故期望严格大于零。由超鞅有界停止 $\mathbb EV_\tau\le\mathbb EV_0$，从而 $\mathbb EY_\tau<\mathbb EV_0$。但相等只是排除最后一刻的损失，之前的等待已可能有损。例如 35.3 节若总等到 2，终端必然满足 $V_2=Y_2$，但实际期望为 $(3+1)/2=2<5/2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+从末期往前，确定的 $V_{t+1}$ 的条件期望还是它自身。故递推只是 $V_t=\max(y_t,V_{t+1})$，等于从 $t$ 起确定收益的最大值。事先就知道一个取得最大值的日期，使用确定停止时刻即可达到它；事后上界与可行价值相同。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+按 $H$ 后为 2、$H$ 后为 4、$L$ 后为 0、$L$ 后为 2 的顺序，$M_2^*$ 分别为 $3/2+(2-3)=1/2$、$3/2+(4-3)=5/2$、$-3/2+(0-1)=-5/2$、$-3/2+(2-1)=-1/2$。$A_1=0$，第二次下降在 $H$ 是 $4-3=1$，在 $L$ 是 $1-1=0$，故 $A_2$ 依次为 $1,1,0,0$。逐项相减，$Y_2-M_2^*$ 为 $3/2,3/2,5/2,5/2$，与 $V_0-A_2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+所算值为 $\max(0,1-2)=0$，但等到时刻 1 可得到 1，故不是上界。缺少鞅条件：$\mathbb E[M_1\mid\mathcal F_0]=2\ne M_0$，这使扣除量在一个合法停止时刻的均值不是零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+在（36.1）取 $t=\tau$ 后求期望，因 $\mathbb E M_\tau^*=0$，有 $\mathbb E V_\tau=v-\mathbb EA_\tau$。再加减 $\mathbb E V_\tau$，得到所求等式。两项都是非负随机变量的期望，故风险差为零当且仅当 $A_\tau=0$ 且 $V_\tau=Y_\tau$ 都几乎必然成立。后一个只要求停止时接触，前一个还要求此前没有积累包络下降。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+用（36.3）得 $0\le U(M)-v\le2\sqrt{0.01}=0.2$。若 $M$ 不是已证的真鞅，差过程不能套用鞅的最大不等式，也没有理由保证 $U(M)\ge v$；只比较终值的平方误差不够。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$U(0)=\mathbb E\max_tY_t=23/8$，真值为 $5/2=20/8$，因此差 $3/8$。零过程是真鞅，从（36.2）保证这个上界有效；浪费来自它没有对事后预知作任何扣除。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+无放回按顺序的概率为 $(3/6)(3/5)(2/4)=3/20$，有放回为 $(1/2)^3=1/8$。颜色顺序已经指定，不能再乘上排列数。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+记第 $t$ 步后的剩余红签数为 $A_t$，其比例为 $q_t=A_t/(N-t)$。给定历史，下一步翻出红色的概率正好为 $q_t$。于是当 $t\le N-2$，$\mathbb E[A_{t+1}\mid\mathcal F_t]=A_t-q_t=(N-t-1)q_t$，除以 $N-t-1$ 即得 $\mathbb E[q_{t+1}\mid\mathcal F_t]=q_t$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+颜色唯一时，颜色序列与身份序列一一对应。无放回律是有放回律给定没有重复的条件律；在有放回总律中，此条件事件的概率为 $(N)_m/N^m$，其补事件与无放回支撑不交。故总变差恰好是补事件的概率，并没有因忽略身份而降低。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+固定配额时，$\mathbb E I_1=\mathbb E I_2=p_1$，且 $\mathbb E I_1I_2=(c_1/N)((c_1-1)/(N-1))$。减去 $p_1^2$ 得 $-p_1(1-p_1)/(N-1)$。若给定随机成功率 $P$ 后两指示独立，则 $\mathbb E I_1I_2=\mathbb E P^2$，两个边际均值为 $\mathbb EP$；协方差为 $\operatorname{Var}(P)\ge0$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对任一事件 $A$，两种概率的差是 $\mathbb E_C[P_{C,m}(A)-Q_{C,m}(A)]$。绝对值不超过平均条件距离，而命题的上界对所有配额相同，直接得到 $1-(N)_m/N^m$。这一推导要求替代方案沿用原来的配额分布。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+无放回概率按（红红、红蓝、蓝红、蓝蓝）依次为 $(1/5,3/10,3/10,1/5)$；有放回概率都是 $1/4$。总变差为四项绝对差之和的一半，即 $1/10$。身份并合界为 $1/6$；固定字母表的界为 $\sqrt{2/(4\cdot5\cdot5)}=\sqrt2/10$。两界都合法，且本例后者更紧。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$D(P\|Q)$ 的定义是用第一种分布 $P$ 对对数密度比平均，所以链式展开当然沿 $P$ 的历史积分。若改用有放回历史，某颜色甚至可能在一个前缀里已经出现多于配额的次数，这种历史在无放回模型下概率为零；其后 $q_t$ 并没有由无放回条件律指定，不能原样代入。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+两种前缀都必然是同一个颜色的重复，因此总变差为零。此时 $k_+-1=0$，熵界也正好给零。按身份耦合只看身份是否重抽，对于 $m>1$ 可给非零上界，无法识别颜色完全相同后看不出重复的事实。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+$m/N$ 量级为 $N^{-1/3}$，且 $N-m+1\sim N$；固定字母表的界因而是 $O(N^{-1/3})$。身份并合的数量界 $m(m-1)/(2N)$ 为 $O(N^{1/3})$，最终只能截成 1。它只表明这份证明不能在该尺度给趋零的界，并不表明真实总变差大；较细的信息粒度的另一估计已证明真实误差趋零。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+一种颜色时条件距离为零；四种颜色时至多为 $\min(1,\sqrt{3m(m-1)/(4(N-1)(N-m+1))})$。按两类等概率平均，整体上界是这个数的一半。同时对所有配额都用四种颜色的界，会为本应零误差的一半状态支付同样的上界，因而可能多估一倍。
+
+</div>
+
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$r=3/5$，$u=(1/5)/(2/5)=1/2$，$Y_0=3-4/2=1$。新球为红色的概率 $1/5+(3/5)(3/4)=13/20$，所以 $\mathbb E P_1=(3+13/20)/5=73/100$。乘积 $A_1=1+(3/5)/4=23/20$，由均值式 $\mathbb E P_1=u+A_1Y_0/5=73/100$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+此时 $r=0$，每个新球为红色的条件概率恒为 $\eta$，条件于过去不改变其二点分布。按条件概率链式分解，所有添加指示独立同分布。$R_n=R_0+\operatorname{Bin}(n,\eta)$，因此 $\mathbb E P_n=(R_0+n\eta)/(T_0+n)$，$\operatorname{Var}(P_n)=n\eta(1-\eta)/(T_0+n)^2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$L_{n+1}/L_n=(T_n+1)/[T_n(1+r/T_n)]=(T_n+1)/(T_n+r)$。分母正且比子小，因 $r<1$，给严格递增。用 $A_n\sim C_r n^r$、$T_n\sim n$ 又得 $L_n\sim n^{1-r}/C_r$，指数正才能保证发散。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+端点处 $h_n=P_n$，故 $\mathbb E(P_{n+1}-P_n\mid\mathcal F_n)=0$，有界鞅收敛且为 $L^2$ 收敛。初始两色都在使 $0<P_0<1$，一步的方差是 $P_0(1-P_0)/(T_0+1)^2>0$。鞅差正交使之后的方差不减，极限方差也至少这个值，所以不是确定常数。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$r=-3/5$，$u=(4/5)/(8/5)=1/2$；初始 $P_0=3/4$ 时，$h_0=4/5-9/20=7/20$。红球偏多反而降低添红的概率。式 (39.1) 此时偏移量为负，是反向调整而非正强化。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+三种 $u$ 均为 $1/2$，$v=1/4$。第一种 $r=1/5$，用 $\sqrt n$，方差 $(1/4)/(3/5)=5/12$。第二种 $r=1/2$，用 $\sqrt{n/\log n}$，方差 $1/4$。第三种 $r=4/5$，用 $n^{1/5}$，极限为 $C_rM_\infty$；此结论不指定其为正态。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+偏差 $\mathbb E(P_n-u)$ 是 $A_nY_0/T_n\sim C_rY_0 n^{r-1}$。临界时乘 $\sqrt{n/\log n}$ 后只剩 $C_rY_0/\sqrt{\log n}$，趋零。超临界时应乘 $n^{1-r}$，这会保留 $C_rY_0$，而且还保留零均值但非退化的鞅差累积部分。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+正交性给 $\operatorname{Var}(P_n)=(A_n/T_n)^2\sum_{j\le n}A_j^{-2}\mathbb E[h_{j-1}(1-h_{j-1})]$。条件方差在 $[0,1/4]$ 内且趋于 $v$，所以支配收敛给其均值也趋于 $v$。当 $r<1/2$，加权和渐近 $v C_r^{-2}n^{1-2r}/(1-2r)$，乘 $(A_n/T_n)^2\sim C_r^2n^{2r-2}$，再乘 $n$ 即得所求。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$P_0=u$ 给 $Y_0=0$、$\mathbb E M_\infty=0$。第一项鞅差的方差是 $u(1-u)/A_1^2>0$，后续项与它正交，极限方差至少为该值。期望上的平衡只消掉初始化偏差，并不能把第一颗随机添加的新球的效应消去。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+两者的固定点都为 $1/2$、$v=1/4$。反向调整时 $r=-3/5$，所以极限方差为 $(1/4)/(11/5)=5/44$；独立添加时 $r=0$，极限方差 $1/4$。前一方差是后一的 $5/11$，固定点相同不意味着波动大小相同。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 集中于第二条的代价为 $\log3$。前两条各分一半时，第一项是零，第二项是 $(1/2)\log((1/2)/(1/3))=(1/2)\log(3/2)$。代价较小的是前两条平均的界；第一条与第二条的偏差可以互相抵消，不能把该界当成第二条的单独保证。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 未归一权重为 $(2,1/2)$，归一得到 $(4/5,1/5)$。此时目标是 $(4/5)\log4-[(4/5)\log(8/5)+(1/5)\log(2/5)]=\log(5/2)$，与指数平均的对数一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 用两种符号并记 $G=\sum_h\rho_h S_t(h)$，得 $\pm G-64/8\le0.2+\log(1/(0.05/2))$。因此 $|G|\le8.2+\log40$。两种符号和所有时刻同时在同一高概率事件内，故选时刻不改变式子。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 对每个固定 $h$，$\mathbb E M_1(h)=m(1/m)=1=M_0$，是非负鞅；均匀固定的混合始终等于一。若观察 $J$ 后才把全部「事前」权重放在 $h=J$ 上，则每次混合值都恰为 $m$。只要 $m\ge1/\alpha$，每次都达到阈值，而不是以概率至多 $\alpha$ 达到。原先每条鞅的成立没有问题，坏掉的是观察后才选的初始混合。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 记 $G=\sum_h\rho_h S_t(h)$。以正 $\lambda$ 除过界，得到 $G\le32\lambda+[K+\log(1/w_\lambda)]/\lambda$。两种上界依次为 $16+2(K+2\log2)$ 与 $8+4(K+3\log2)$。后者更小当且仅当 $K<4-4\log2$；等于时两者相同。调小 $\lambda$ 虽减少区间预算项，却放大相对熵、置信水平和参数选择的代价。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 计数 $s=1,r=3,t=4$。均匀分子为 $1/[5\binom41]=1/20$。Jeffreys 分子为 $\binom21\binom63/[4^4\binom41]=5/128$。这条路径在 $p_h=1/2$ 下的概率为 $1/16$，故两似然比分别为 $4/5$、$5/8$。这里计算的是一条固定路径的分子，不把二项式的 $\binom41$ 额外乘进来。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 令 $s=0$；以 $2^{-t}$ 除过分子 $\binom{2t}{t}/4^t$，得到 $M_t=\binom{2t}{t}/2^t$。第五轮是 $252/32=63/8<10$，第六轮是 $924/64=231/16>10$。这条全失败路径的相邻轮比值是 $(2t+1)/(t+1)$（从 $t$ 到 $t+1$），在 $t>0$ 时超过一，所以第一次达到阈值是第六轮。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** $\mathrm{kl}(0\Vert1/4)=\log(4/3)$，$\mathrm{kl}(1\Vert3/4)=\log(4/3)$，所以平均仍为 $\log(4/3)$。两个聚合成功率都是 $1/2$，故聚合 KL 为零。若两条规则的偏差互相抵消，聚合后不再能看到各规则的偏差，故联合凸性可以很不紧。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 选中单条规则的代价为 $\log8$，置信代价为 $\log20$，时间代价为 $\log(3\sqrt{100})=\log30$。故 $B_{100}=\log4800$。因经验成功率为零，区间上端由 $-\log(1-u)=B_{100}/100$ 得 $u=1-4800^{-1/100}$，约为 $0.0813$。它不是针对某条事前固定规则偷换成事后规则的单条区间。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 下一次成功的 Beta 混合预测为 $(2+1/2)/(5+1)=5/12$，失败为 $7/12$，故乘数为 $5/6,7/6$，按真实 $1/2,1/2$ 加权平均为一。用已经看过的样本只为**下一步**预测，经验成功率是 $2/5$，乘数为 $4/5,6/5$，条件均值也为一，因为预测权重在新读数到来前已经确定。若每一步用整段样本重新拟合所有旧数据，一个样本时最佳分子已经总为一，比真实路径概率 $1/2$ 大一倍，鞅性质在第一步就不成立。
+
+</div>

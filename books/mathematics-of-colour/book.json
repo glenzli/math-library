@@ -129,6 +129,16 @@
       "title": "第二十三章　物体色立体的体积与最优反射带的条件"
     },
     {
+      "id": "metamer-fibre-diameter-and-row-distance",
+      "file": "24_metamer_fibre_diameter_and_row_distance.md",
+      "title": "第二十四章　旧照明下完全一样，换灯以后最多能差多少"
+    },
+    {
+      "id": "bounded-noise-minimax-colour-readout",
+      "file": "25_bounded_noise_minimax_colour_readout.md",
+      "title": "第二十五章　旧照明还有测量误差，在哪些颜色上怎么猜都不可能更准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

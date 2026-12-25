@@ -1307,3 +1307,436 @@ $$
 证明没有交换任何因子；即使一个周期内存在非交换差，固定有限时间的累计误差仍被快周期尺度控制。
 
 </div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_dissipative_period_log_commutator_and_symmetry.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $H_2H_1-H_1H_2=\tfrac12\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，所以 $K=\tfrac1{16}\begin{pmatrix}0&-1\\1&0\end{pmatrix}$。由 (24.2)，$M_\varepsilon=e^{-\varepsilon\bar H+\varepsilon^2K+O(\varepsilon^3)}$；前两阶展开除 $\varepsilon^2K$ 外都对称，因此反对称读数 $U_{12}-U_{21}$ 的首项是 $-\varepsilon^2/8$。用例23.4 的确切式 $-(1-e^{-\varepsilon/2})^2/2$ 展开，也得到该首项。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** $A_{1/2}=H_1/2$，$\bar H=(H_1+H_2)/2$，故 $[A_{1/2},\bar H]=[H_1,H_2]/4$。加上原来的 $[H_2,H_1]/8$，得到 $K_{1/2}=[H_1,H_2]/8$。相位从半周期开始后，先作用 $H_2$，再作用下一周期前半段的 $H_1$；所以该结果与直接用交换次序后的 (24.3) 相同。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 同段贡献为零，任取第 $i$ 段作为早段、第 $j>i$ 段作为晚段，矩形区域面积为 $a_i a_j$，积分项为 $[H_j,H_i]$。所以
+$$
+   K=\tfrac12\left(a_1a_2[H_2,H_1]+a_1a_3[H_3,H_1]+a_2a_3[H_3,H_2]\right).
+$$
+三个配对在反转后仍有同样的面积，只是每对早晚交换，所以 $K$ 变成 $-K$，而 $\bar H=\sum_i a_iH_i$ 不变。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 写 $h=\varepsilon/2$。镜像乘积的迹由循环移动两个 $e^{-hH_1/2}$ 中的一个而等于 $\operatorname{tr}(e^{-hH_2}e^{-hH_1})$。由例23.4 的矩阵式，它等于 $(1+e^{-h})^2/2=e^{-h}(1+\cosh h)$。另一方面，$H_1+H_2$ 的两特征值是 $1\pm 1/\sqrt2$，故平均传播的迹是 $2e^{-h}\cosh(h/\sqrt2)$。两迹的差为
+$$
+       e^{-h}\bigl[1+\cosh h-2\cosh(h/\sqrt2)\bigr]
+                      =e^{-h}[h^4/48+O(h^6)] .
+$$
+所以足够小的正 $h$ 下，两个矩阵已经因为迹不同而不相等；消去二阶交换子与整段恰为平均是两回事。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 快时间传播 $V$ 满足 $V'=-\varepsilon H V$、$V(0)=I$，且绝对连续、逐点可逆。Jacobi 公式给
+$(\det V)'=(\det V)\operatorname{tr}(V^{-1}V')=-\varepsilon(\operatorname{tr}H)\det V$ 几乎处处，所以 $\det M_\varepsilon=\exp(-\varepsilon\operatorname{tr}\bar H)$。由 $\det(e^X)=e^{\operatorname{tr}X}$，$\operatorname{tr}\log M_\varepsilon$ 与 $-\varepsilon\operatorname{tr}\bar H$ 的差在 $2\pi i\mathbb Z$ 中。两边在 $\varepsilon\to0$ 时都趋零，故充分小的周期下差恰为零。$\operatorname{tr}[H(t),H(s)]=0$ 也与首个修正不改变迹相符。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_periodic_micromotion_and_uniform_long_time_correction.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $H_1+H_2$ 的迹为二、行列式为 $1/2$，故其特征值为 $1\pm1/\sqrt2$。取一半得到 $\bar H$ 的最小特征值 $\gamma=(1-1/\sqrt2)/2>0$，公共核为零。两个瞬时投影各有零特征值，所以对所有时刻共同的正下界 $\mu$ 不存在；第二十三章只能直接用有限时段的 (23.3)，而不能用要求 $\mu>0$ 的 (23.4)。定理25.2 使用平均的谱隙，仍给全时间校正估计。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 公共核是最后一坐标轴，真实传播在那里为恒等，其他方向由两个二维投影切换，传播为压缩。因此全空间算子范数恰为一，而不是小于一的严格收缩。在正交补二维空间上，平均仍有题25.1 的正谱隙，(25.3) 给所有 $t\ge s\ge0$ 的二阶误差。补上的第三维在精确与近似矩阵中都完全一样，所以全空间上二阶误差结论也保留，尽管不再有全空间的范数衰减。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 各坐标演化是标量指数，故完整周期 $M_\varepsilon=e^{-\varepsilon\bar H}$，所取的近单位阵对数给 $B_\varepsilon=-\bar H$。对 $0\le r\le1$，$V_\varepsilon(r)=e^{-\varepsilon\int_0^r H(v)\,dv}$，再乘 $e^{\varepsilon r\bar H}$ 可直接合并指数，得到 $P_\varepsilon(r)=e^{-\varepsilon Q(r)}$，并按周期延拓。于是 (25.2) 的 $I-\varepsilon Q(r)$ 只是在小周期下展开这个精确的相位因子，而不是新的常量衰减率。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 在两个整数相位，$Q(t/\varepsilon)=Q(s/\varepsilon)=0$，近似只剩 $e^{(t-s)G_\varepsilon}$。在共同非整数相位 $r$，精确因子为
+$$
+                         P_\varepsilon(r)e^{(t-s)B_\varepsilon}
+                                      P_\varepsilon(r)^{-1}.
+$$
+相同相位给的是相似变换，不是自动消去；除非 $P_\varepsilon(r)$ 与中间传播可交换（或相位因子恰为恒等），不能跨越指数约去。对于小 $\varepsilon$，这一相似变换的第一阶影响就是 $Q(r)$ 与中间传播的交换差。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 此时 $\ker\bar H$ 是全空间。引理25.1 证明 $H(r)=0$ 几乎处处，故原始方程在积分意义下 $x$ 恒定，$U_\varepsilon(t,s)=I$。$K$ 的每个被积交换子几乎处处为零，$Q(r)$ 也恒为零。非负性阻止不同快相位用正负耗散相消，因此不能把此结论推广到有正有负的平均零矩阵场。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 均匀薄层的热阻 $R_\delta=\delta/(K\delta^p)=\delta^{1-p}/K$。若 $p<1$，热阻趋零，温度连续且热流连续；若 $p=1$，$R_\delta=1/K$，迹差等于 $q/K$，两侧仍有相同热流；若 $p>1$，热阻趋无穷，两侧热流为零，各自绝热。这三种情形的厚度都趋零，区别就在于逆导热率是否足以抵消厚度的下降。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 左半层的热阻为 $(\delta/2)/(a\delta)=1/(2a)$，右半层为 $\delta/(2b)$。因此
+$$
+ R_\delta=\frac1{2a}+\frac{\delta}{2b},\qquad
+ q_\delta\longrightarrow q_*=\frac{T_--T_+}{R_-+1/(2a)+R_+}.
+$$
+左半层的温降趋于 $q_* /(2a)$，右半层的温降趋于零。缩薄掉的两段具有相同几何厚度，但全部界面温差可以只留在其中的一半。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** (26.3) 的等号要求 $a_\delta^{1/2}v'$ 是 $a_\delta^{-1/2}$ 的常数倍；端值差定出这个倍数。故
+$$
+ v(x)=A+\frac{B-A}{R_\delta}\int_0^x a_\delta(s)^{-1}\,ds .
+$$
+若 $A=B$，它恒定，不受材料变化影响。若两端不同，剖面仿射等价于 $v'$ 几乎处处为常数，也就等价于 $a_\delta$ 几乎处处为常数。一般均匀的是热流而非温度斜率。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 记迹为 $A,B$。在外块内部对能量变分得 $k_\pm u_\pm''=0$。在左块右端 $0$ 的外块边界项为 $k_-u_-'(0)\,\Delta A$，迹差项再给 $(A-B)\Delta A/R$；二者和为零。右块左端 $0$ 的外块边界项为 $-k_+u_+'(0)\,\Delta B$，迹差项给 $-(A-B)\Delta B/R$。独立取 $\Delta A,\Delta B$，可知
+$$
+ -k_-u_-'(0)=-k_+u_+'(0)=\frac{A-B}{R}.
+$$
+两侧都把沿同一个从左到右的坐标方向定为正，故这里的两个热流相等而非互为相反数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 写 $\Delta=T_--T_+\ne0$，
+$$
+ q_\delta=\frac{\Delta}{R_-+R_\delta+R_+}\longrightarrow0,\qquad
+ R_\delta q_\delta\longrightarrow\Delta .
+$$
+薄层的最小二次导热能为 $\tfrac12 R_\delta q_\delta^2=\Delta^2 R_\delta/[2(R_-+R_\delta+R_+)^2]$，趋零。故热流与该二次能都趋零，温降却仍为非零常数。这恰是两块热隔离后各自保留外端温度的情形。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 用 $\sinh(z(1-y))$ 和 $\sinh(zy)$ 的线性组合分别满足左、右边值，除以 $\sinh z$ 归一。对其求导，
+$$
+ \widehat u'(y)=\frac{z}{\sinh z}
+    \bigl[-\cosh(z(1-y))\widehat v_L+\cosh(zy)\widehat v_R\bigr].
+$$
+左侧向内热流为 $-\widehat u'(0)/R$，右侧为 $+\widehat u'(1)/R$；因此对角元素为 $z\coth z/R$，交叉元素均为 $-z/(R\sinh z)$。例如正实 $s$ 下，只升高右侧温度而保持左侧为零，就会让左侧的向内流变负，即热从层流向冷的左边界，符合该交叉符号。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 两端输入向量是 $(V/s)(1,1)$，故
+$$
+ \widehat q_L=\widehat q_R=\frac{V}{s}Y_+(s),\qquad
+ \mathcal L\!\left[\int_0^t(q_L+q_R)\,du\right]
+      =\frac{2V}{s^2}Y_+(s).
+$$
+稳态时两端同温、温度在层内成为常数，因而热流为零；但阶跃刚发生后，必须把层内温度从零加到 $V$。减去新稳态 $V$ 后，剩余场按零边值热方程衰减，最终层内总热量增量为 $CV$。总注入为此值，而不是零。若 $V<0$，同一计算表示净抽热。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** $\tanh(z/2)=z/2+O(z^3)$，所以 $Y_+=z^2/(2R)+O(z^4)=Cs/2+O(s^2)$。另一方面 $\coth(z/2)=2/z+z/6+O(z^3)$，故 $Y_-=2/R+Cs/6+O(s^2)$。反向通道的静态温差是输入振幅的两倍，因此其零频导纳对应热阻 $R$。同向通道的两端流相加，低频为 $Cs$ 乘共同温度，这测得层内总热容量 $C$。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 对固定体积热容量 $c_\delta$ 与导热率 $a_\delta$，原单位面积热阻、热容量为 $\delta/a_\delta,\ c_\delta\delta$。厚度乘四，二者都乘四，所以 $RC$ 增至十六倍；这和扩散时间等于厚度平方除以扩散率相符。若改厚度的同时令新导热率等于新厚度除以原 $R$、新体积热容量等于原 $C$ 除以新厚度，则 $R,C,RC$ 都不变，归一坐标中的方程也不变。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** $\tanh(z/2)$ 的第一个极点对为 $z=\pm i\pi$，从 $z^2=sRC$ 得 $Y_+$ 的第一个非零极点 $s=-\pi^2/(RC)$；它对应 $\sin(\pi y)$，在 $y\mapsto1-y$ 下对称。$\coth(z/2)$ 的第一个非零极点对为 $z=\pm2i\pi$，对应 $s=-4\pi^2/(RC)$ 与反对称的 $\sin(2\pi y)$。$z=0$ 虽是 $\coth(z/2)$ 的极点，前面的因子 $z/R$ 恰好消掉它，极限为 $2/R$，所以 $s=0$ 的反向导纳不是极点。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+对任意整数 $n$，周期因子 $v(y)=e^{2\pi i n y}$ 对应总波数 $k+2\pi n$，故谱为 $\{a_0(k+2\pi n)^2:n\in\mathbb Z\}$。最低值为 $a_0\operatorname{dist}(k,2\pi\mathbb Z)^2$。在 $[-\pi,\pi]$ 中最近的格点可取零，端点有两个等距格点；超出区间后 $n=0$ 的那支不再总为最低。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+由 $dy/dx=a_*/a$，$u_x=w_y a_*/a$，$dx=(a/a_*)dy$，故
+$$
+ \int_0^1 a u_x\,\overline{\psi_x}\,dx
+     =a_*\int_0^1 w_y\,\overline{\Psi_y}\,dy,\qquad
+ \int_0^1 u\bar\psi\,dx=\int_0^1\rho w\bar\Psi\,dy .
+$$
+这里 $\Psi$ 是 $\psi$ 经同一坐标变换所得。因 $y(0)=0,y(1)=1$，准周期条件对温度原样保留；通量 $a u_x=a_* w_y$ 也保留同相位（弱本征方程给连续的通量迹）。再由 $\rho=dx/dy$ 积分得到均值 $1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+周期零均值解为 $\eta(y)=\varepsilon\cos(2\pi y)/(4\pi^2)$，导数为 $-\varepsilon\sin(2\pi y)/(2\pi)$，所以 $C=\varepsilon^2/(8\pi^2)$。构造严格递增的 $x(y)=y+(\varepsilon/(2\pi))\sin(2\pi y)$，令 $a(x(y))=a_*\rho(y)$。它是所需的正周期系数，且 $\int_0^1 a(x)^{-1}dx=a_*^{-1}\int_0^1\rho(y)^{-1}\rho(y)\,dy=a_*^{-1}$，所以指定的稳态系数没有改变。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+移动起点不改变调和平均；在阻力坐标里是将 $\rho$ 循环平移，并相同地平移 $\eta$，故 $C$ 不变。Bloch 准周期空间也由平移等距对应，整个谱不变。若全体导热率同乘常数 $\alpha>0$，$a_*$ 同乘 $\alpha$，$a_*/a$ 及 $\rho=a/a_*$ 不变，故 $C$ 不变；导热算子整体同乘 $\alpha$，$\lambda_1(k)$ 也同乘 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+阻力坐标不变，但质量变为 $m(y)=\rho(y)c(x(y))$；它的均值 $\bar c=\int_0^1 c(x)\,dx$。定义 $\widetilde\rho=m/\bar c$，则
+$$
+ -(\partial_y+ik)^2v=\frac{\bar c\,\lambda}{a_*}\,\widetilde\rho\,v .
+$$
+按 (28.3) 的论证得到二阶系数 $a_*/\bar c$，而四阶项为零当且仅当 $\widetilde\rho=1$，即 $a(x)c(x)$ 几乎处处为同一常数。材料导热率非均匀可以被合适的正容量恰好补偿。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+每层写 $u(s)=u(0)\cos(r_i s)+j(0)\sin(r_i s)/(a_i r_i)$，再乘 $a_i$ 求导，得到正文中的 $M_i$。它的行列式是 $\cos^2\theta_i+\sin^2\theta_i=1$，故总矩阵特征方程为 $z^2-\operatorname{tr}(M_2M_1)z+1=0$。把 $z=e^{ik}$ 代入并除以 $e^{ik}$，即得 $\operatorname{tr}(M_2M_1)=2\cos k$；矩阵相乘给 (29.1)。若 $a_1=a_2=a$，两正弦乘积前的系数是 $1$，右侧为 $\cos(\theta_1+\theta_2)=\cos\sqrt{\lambda/a}$，与均匀小胞相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+此时 $\theta_1^2=\lambda/8,\ \theta_2^2=3\lambda/8$，两正弦乘积的系数为 $2/\sqrt3$。余弦乘积在 $\lambda^2$ 项的系数为 $5/768+3/256$；负正弦项在 $\lambda$ 级为 $-\lambda/4$，在 $\lambda^2$ 级为 $+\lambda^2/48$。合起来 (29.1) 的右侧是
+$$
+ 1-\frac{\lambda}{2}+\frac{5\lambda^2}{128}+O(\lambda^3).
+$$
+比较左边 $1-k^2/2+k^4/24+O(k^6)$，先有 $\lambda=k^2+O(k^4)$。再代 $\lambda=k^2-Ck^4+O(k^6)$，得 $C/2+5/128=1/24$，即 $C=1/192$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+新系数为 $a_n(x)=a(nx)$，周期总热阻不变。新坐标 $y_n(x)=(1/n)y(nx)$，将原 $y$ 按 $y(x+1)=y(x)+1$ 延拓即可。故 $\rho_n(y)=\rho(ny)$，对应零均值解为 $\eta_n(y)=\eta(ny)/n^2$。对一个单位小胞积分，
+$$
+ C_n=\int_0^1|\eta_n'(y)|^2\,dy
+    =\frac1{n^2}\int_0^1|\eta'(ny)|^2\,dy
+    =\frac{C}{n^2}.
+$$
+这里固定单位长的物理波数定义；若只把旧材料的小胞换个名字，并未改变实际介质，则不能作同样推断。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+用 $u$ 乘 $(1-C\epsilon^2\partial_x^2)u_t=a_*u_{xx}$ 并分部积分，得
+$$
+ \frac{d}{dt}\frac12\int\big(u^2+C\epsilon^2|u_x|^2\big)dx
+             =-a_*\int |u_x|^2dx\le0 .
+$$
+左边是正能量的导数，而且在 $C=0$ 时退化成热方程的平方范数能量。四阶多项式模型则在 $|\xi|>1/(\epsilon\sqrt C)$ 时给负衰减率（当 $C>0$），一个周期高频模态便会指数增长，所以不存在对全部这样的模态仍强制耗散的正能量。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+令 $k=\epsilon\xi$。在给定时间，真实的衰减指数为
+$$
+ t\epsilon^{-2}\lambda_1(k)
+   =\frac{\lambda_1(k)}{a_*k^2}=1-Ck^2+O(k^4),
+$$
+而均匀热方程的指数恰为 $1$。故两乘子之差是 $e^{-1}C k^2+O(k^4)$，领先系数在 $C>0$ 时严格为正。由于这个时间也在「所有时间」的比较范围内，均匀二阶模型的 $O(k^2)$ 最坏乘子误差不能一致改成 $o(k^2)$。若 $C=0$，本章的常系数情形则不会产生这项障碍。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1　解。** $u_x=\varepsilon^{-1}v_y$，所以物理通量为 $\varepsilon^{-1}a_\varepsilon v_y=\varepsilon F$。若在状态中用物理通量而不是 $F$，矩阵需以 $\operatorname{diag}(1,\varepsilon)$ 作坐标共轭。软段的右上元变为 $\sin\alpha/(\varepsilon\sqrt{a_s\lambda})$，左下元变为 $-\varepsilon\sqrt{a_s\lambda}\sin\alpha$，一般分别为 $\varepsilon^{-1}$ 和 $\varepsilon$ 阶；若恰 $\sin\alpha=0$，两项都为零。除以周期的通量标度把两个元素都保留在有限量级。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2　解。** 软、硬段阻抗系数分别记 $Z_s=\sqrt{a_s\lambda}$、$Z_h=\sqrt{a_h\lambda}/\varepsilon$，直接乘两矩阵取半迹得
+$$
+ D_\varepsilon=\cos\alpha\cos\beta_\varepsilon-
+ \frac12\left(\frac{\sqrt{a_h/a_s}}{\varepsilon}
+                 +\varepsilon\sqrt{a_s/a_h}\right)
+       \sin\alpha\sin\beta_\varepsilon .
+$$
+$\lambda=0$ 时以连续极限取一。若调换起始层，乘积从 $M_h M_s$ 变成 $M_s M_h$，迹的循环性使半迹不变。这不代表两个传递矩阵本身可交换。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3　解。** 用 $\beta_\varepsilon=\varepsilon\ell_h\sqrt{\lambda/a_h}$ 的 Taylor 展开：
+$$
+ \begin{aligned}
+ M_{11}=M_{22}&=1-\frac{\varepsilon^2\lambda\ell_h^2}{2a_h}
+                       +O(\varepsilon^4),\\
+ M_{12}&=\frac{\varepsilon^2\ell_h}{a_h}+O(\varepsilon^4),\\
+ M_{21}&=-\lambda\ell_h+\frac{\varepsilon^2\lambda^2\ell_h^3}{6a_h}
+                              +O(\varepsilon^4).
+ \end{aligned}
+$$
+固定有界的 $\lambda$ 区间时误差可一致估计。在 $\lambda=0$，矩阵精确为 $\begin{pmatrix}1&\varepsilon^2\ell_h/a_h\\0&1\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4　解。** 设 $b_h=a_h/\varepsilon^2$。从两层精确半迹的二阶相位展开，
+$$
+ D_\varepsilon'(0)=-\tfrac12\left[\ell_s^2/a_s+\ell_h^2/b_h+
+                  \ell_s\ell_h(1/a_s+1/b_h)\right]
+            =-\tfrac12\left[\ell_s/a_s+\varepsilon^2\ell_h/a_h\right].
+$$
+用 $\cos q=1-q^2/2+O(q^4)$，解出 $\lambda=q^2/(\ell_s/a_s+\varepsilon^2\ell_h/a_h)+O(q^4)$（固定 $\varepsilon$）。代 $q=\varepsilon k$，$k^2$ 的系数为 $\varepsilon^2/(\ell_s/a_s+\varepsilon^2\ell_h/a_h)$，正好是两物理层系数的一维调和平均。高对比谱带说的是没有进一步限制在这条最低频支的邻域内。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5　解。** 固定 $\alpha=\pi/2$ 时，极限 $D=-(\ell_h/(2\ell_s))\pi/2$。两种比例分别给 $-\pi/4$ 与 $-\pi/2$；前者绝对值严格小于一，在带内，后者严格大于一，在隙内。对每一种比例，测试的 $\lambda=a_s(\pi/(2\ell_s))^2$ 是固定有限值。半迹误差为 $O(\varepsilon^2)$，小于到阈值 $|D|=1$ 的正距离时，判别结果保持不变。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1　解。** 第一通带的末点 $t_0$ 满足 $\cot(t_0/2)=\eta t_0$；左边从无穷严格降到零，右边从零严格增加，故 $t_0\in(0,\pi)$。在此点 $D=-1$，$q=\pi\bmod 2\pi$。下一条通带从 $\alpha=\pi$ 起，$\lambda=a_s\pi^2/\ell_s^2$，且 $D=\cos\pi=-1$，同样是反周期相位 $q=\pi\bmod 2\pi$。相位相同不表示两端点频率相同，之前恰隔着一个隙。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2　解。** 减小 $\eta$ 会降低 (31.2) 的右端，故交点向右移；它的极限必须满足 $\cot(t/2)=0$，即 $\pi$。令 $\delta=\pi-t_n$，(31.2) 变为
+$$
+ \tan(\delta/2)=\eta[(n+1)\pi-\delta].
+$$
+固定 $n$ 时，$\delta\sim 2\eta(n+1)\pi$。若 $n$ 也增长，$\eta(n+1)$ 可能不小，$\tan$ 的小量展开就失去控制，不能将固定序号的结论解读为所有隙一律等比例收窄。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3　解。** 写 $Z_s=a_s\alpha/\ell_s=\sqrt{a_s\lambda}$。当前段左端、前一段右端的通量分别是
+$$
+ F_+=Z_s\frac{u_{n+1}-u_n\cos\alpha}{\sin\alpha},
+ \qquad
+ F_-=Z_s\frac{u_n\cos\alpha-u_{n-1}}{\sin\alpha}.
+$$
+两者相减等于 $-\lambda\ell_h u_n$。再乘 $\sin\alpha/Z_s$ 后整理，得 $u_{n+1}+u_{n-1}=[2\cos\alpha-(\lambda\ell_h/Z_s)\sin\alpha]u_n=2D(\alpha)u_n$。若 $\sin\alpha=0$，给定两段节点位移不再能唯一反解内部振动，所用的除法无效；保留通量作为独立状态的传递矩阵没有这个奇性。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4　解。** 频隙宽度为
+$$
+ \frac{a_s}{\ell_s^2}\left[((n+1)\pi)^2-(n\pi+t_n)^2\right]
+ =\frac{a_s}{\ell_s^2}\bigl[(2n+1)\pi^2-2n\pi t_n-t_n^2\bigr]
+ \sim \frac{2a_s\pi^2}{\ell_s^2} n .
+$$
+其中 $n\pi t_n\to 2/\eta$。同一条带的宽度则趋于 $4a_s/(\eta\ell_s^2)$，即隙宽随序号线性增大、带宽保持有限，此比较特指 $\lambda$ 横轴。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5　解。** 由 (31.1) 得 $D_\alpha'(n\pi)=-\eta n\pi(-1)^n$，且 $\alpha_\lambda=\ell_s^2/(2a_s\alpha)$，故左端对 $\lambda$ 的斜率是 $-\eta\ell_s^2(-1)^n/(2a_s)\ne0$。对固定 $n$，由 $D_\varepsilon-D=O(\varepsilon^2)$ 和驻点附近斜率非零（解析式还保证导数局部收敛），同一个 $D_\varepsilon=(-1)^n$ 的过线点唯一贴着该端点，距离至多 $O(\varepsilon^2)$。这一步用的是有界 $\lambda$ 区间上的层矩阵近似；当 $n$ 随 $\varepsilon^{-1}$ 增长，硬层相位可能不再小，端点斜率本身不能补救矩阵近似失效。
+
+</div>
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1　解。** $\int_0^1\cos(2\pi x/\varepsilon)\,dx=0$ 因为 $1/\varepsilon=n$ 整数；第二项的积分为 $\varepsilon[1-\cos(2\pi\sqrt2/\varepsilon)]/(8\pi\sqrt2)$。总热阻即 $2+\varepsilon[1-\cos(2\pi\sqrt2/\varepsilon)]/(8\pi\sqrt2)$，$q_\varepsilon$ 是其倒数。$n\sqrt2$ 永远不是整数，第二种纹没有走过恰整数个周期，但这并不妨碍它的积分偏差趋零。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2　解。** $F(x)=x$，由 (32.2)，唯一零点为 $x_\varepsilon=\int_0^1xb_\varepsilon(x)dx/\int_0^1b_\varepsilon(x)dx$，这是热阻加权的质心，落在 $(0,1)$。从中减 $1/2$，分子可因常数项积分为零改写为 $\int_0^1(x-1/2)P'(x)\,dx=P(1)/2-\int_0^1P(x)dx$。分母至少 $b_-$，所以 $|x_\varepsilon-1/2|\le3\mathcal D_\varepsilon/(2b_-)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3　解。** $nx+\vartheta_1$ 沿棒覆盖整数个周期，故 $\int_0^1 b_\varepsilon=\beta$，且 $q_\varepsilon=D/\beta=q_*$。均匀梯度 $u_*'=D$，实际梯度与之相差 $(D\eta/\beta)\cos(2\pi(nx+\vartheta_1))$。余弦平方在任意起始相位的整数周期棒上恰积成 $1/2$，所以差的 $L^2$ 范数平方为 $D^2\eta^2/(2\beta^2)$。能量 $\int_0^1 b_\varepsilon q_\varepsilon^2=D^2/\beta$，也恰好不变。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4　解。** $\theta_1-\theta_2$ 在线上固定为 $\vartheta_1-\vartheta_2$，其余余弦项的积分至多 $|\sigma|\varepsilon/\pi$，趋零。因此 $q_\varepsilon\to[2+\eta\cos(2\pi(\vartheta_1-\vartheta_2))]^{-1}$。只要 $\eta\cos(2\pi(\vartheta_1-\vartheta_2))\ne0$ 就不等于 $1/2$；不是导热模型失效，而是不能拿偏离轨道的相位来平均。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5　解。** 用 $D=\int_0^1 v'$ 和 Cauchy–Schwarz，得 $D^2\le(\int_0^1 a_\varepsilon|v'|^2)(\int_0^1 b_\varepsilon)$。当且仅当 $\sqrt{a_\varepsilon}v'$ 与 $\sqrt{b_\varepsilon}$ 成常数比时等号成立；对应 $v'=Db_\varepsilon/\int_0^1 b_\varepsilon$，可积分得到满足两端的函数。于是最小能量如题。在单位长度上有效系数是能量除 $D^2$（若 $D=0$ 用任意非零试验温差测它），是平均 $b=1/a$ 的倒数，而非平均 $a$。
+
+</div>
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1　解。** $\chi(\theta)=-a\cos(2\pi\theta_1)/(2\pi\omega_1)$。取 $\varepsilon_j=\omega_1/(j+1/2)$，使终点第一坐标的相位从 $0$ 换到半个周期，正确子差为 $a/(\pi\omega_1)$，故 $P_{\varepsilon_j,0}(1)=a\varepsilon_j/(\pi\omega_1)$。使用倒数差的精确公式，
+$|A_{\varepsilon_j}(0)-1/\beta|/\varepsilon_j\to a/(\pi\omega_1\beta^2)>0$。这里一阶误差不是因为用了过粗的通用估计，确有尺度达到。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2　解。** $p^2-2q^2$ 为非零整数，因而 $|p+q\sqrt2|=|p^2-2q^2|/|p-q\sqrt2|\ge1/(|p|+\sqrt2|q|)$。再用 $|p|+\sqrt2|q|\le(1+\sqrt2)\max(|p|,|q|)$ 即可。环面维数 $m=2$，这个估计给 $\nu=1,\gamma=(1+\sqrt2)^{-1}$；$r>3$ 足够，所以 $C^4$ 已保证一阶率。这并非断言少于四阶一定不够。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3　解。** 两坐标的快相位相减恰为 $\vartheta_1-\vartheta_2-\rho x$，因此整棒的热阻剖面精确等于 $\beta+a\cos(2\pi(\vartheta_1-\vartheta_2-\rho x))$，完全不含 $\varepsilon$。以 $\rho\ne0$ 为例，总热阻为 $\beta+a[\sin(2\pi(\vartheta_1-\vartheta_2))-\sin(2\pi(\vartheta_1-\vartheta_2-\rho))]/(2\pi\rho)$，一般不是 $\beta$。例如固定小正 $\rho<1/4$、相位差零且 $a\ne0$，即使让每个 $\rho\varepsilon$ 都无理，从而每个 $\omega_\varepsilon$ 都非共振，棒上仍保留这个宏观剖面。非共振平均定理固定 $\omega$ 才取 $\varepsilon\downarrow0$，不能交换这两个过程。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4　解。** $\widehat b_k=\widehat b_{-k}=a/2$，仅这两项贡献，方差等于 $a^2\varepsilon^2\sin^2(\pi\delta/\varepsilon)/(2\pi^2\delta^2)$。同时对每个相位 $|P|\le |a|\varepsilon/(\pi|\delta|)$。由 (33.4)，把分母中的 $\beta+P$ 换成 $\beta$，得到领先项 $a^2\varepsilon^2\sin^2(\pi\delta/\varepsilon)/(2\pi^2\beta^3\delta^2)$，误差绝对值至多 $\mathbb E|P|^3/[\beta^3(\beta-|a|)]=O(\varepsilon^3)$。若恰遇正弦因子零，实际 $P$ 全零，领先项为零不表示每个尺度都有同样正的偏差。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5　解。** 十进制非最终周期，故 $\alpha_*$ 仍无理，且 $0<\alpha_*<1$。在复环面的条带 $|\Im\theta_i|\le1/(8\pi)$ 上，$(-p_j,q_j)$ 的绝对分量和至多 $2q_j$，余弦模至多 $e^{q_j/2}$。乘 $e^{-q_j}$ 后正常收敛，故实轴上的和有解析延拓；实轴余弦级数的绝对振幅和远小于 $1/2$，所以严格正。$\delta_j=q_j\alpha_*-p_j\le 2q_j10^{-q_j^2}$，因第一遗漏位在 $\ell_{j+1}=q_j^2$。取 $\varepsilon_j=2\delta_j$，则 (33.3) 里 $k_j$ 项至少 $e^{-2q_j}/\pi^2$；(33.4) 因分母有界而给同量级的偏差下界。对任意 $p>0$，比值 $e^{-2q_j}/\varepsilon_j^p$ 的对数至少 $-2q_j+p q_j^2\log 10-p\log(4q_j)\to\infty$。所以解析正则本身不能给任何正幂率。
+
+</div>

@@ -117,6 +117,48 @@
 102. [第一百零二章 BFGS 的 Wolfe 条件、迹行列式势函数与全局线性率](102_bfgs_wolfe_trace_determinant_global_rate.md)
 103. [第一百零三章 L-BFGS 的有限曲率记忆、双循环递推与隐式矩阵](103_lbfgs_two_loop_finite_memory.md)
 104. [第一百零四章 有限记忆 BFGS 的统一谱界及 Wolfe 全局收敛](104_lbfgs_spectral_bounds_wolfe_convergence.md)
+105. [第一百零五章 信赖域二次子问题、困难情形与 Cauchy、Dogleg 步](105_trust_region_quadratic_hard_case_cauchy_dogleg.md)
+106. [第一百零六章 信赖域验收比、半径更新与全序列一阶收敛](106_trust_region_ratio_global_stationarity.md)
+107. [第一百零七章 三次正则化二次模型的全局解与负曲率下降](107_cubic_regularization_global_subproblem_hard_case.md)
+108. [第一百零八章 自适应三次正则化的一阶及二阶驻点复杂度](108_adaptive_cubic_second_order_complexity.md)
+109. [第一百零九章 正生成方向轮询的无导数下降与评价复杂度](109_derivative_free_positive_spanning_poll_complexity.md)
+110. [第一百一十章 有界噪声下的方向轮询、精度预算与驻点分辨率](110_noisy_direct_search_precision_budget_stationarity_floor.md)
+111. [第一百一十一章 无导数单纯形插值梯度的几何条件与噪声证书](111_derivative_free_simplex_gradient_geometry_noise.md)
+112. [第一百一十二章 认证插值梯度下降、临界性半径与评价复杂度](112_certified_simplex_gradient_criticality_complexity.md)
+113. [第一百一十三章 无导数对称差分的梯度、Hessian 与噪声证书](113_derivative_free_symmetric_hessian_gradient_noise_certificates.md)
+114. [第一百一十四章 无导数三次正则化的二阶容差与评价复杂度](114_derivative_free_cubic_regularization_second_order_complexity.md)
+115. [第一百一十五章 球面随机方向梯度、球体平滑与噪声界](115_zeroth_order_spherical_gradient_smoothing_noise.md)
+116. [第一百一十六章 正交随机双点梯度与非凸驻点复杂度](116_orthogonal_zeroth_order_gradient_nonconvex_complexity.md)
+117. [第一百一十七章 投影正交无导数梯度的凸优化复杂度](117_zeroth_order_convex_projected_expected_complexity.md)
+118. [第一百一十八章 强凸正交无导数梯度的线性率、噪声底与分阶段精度](118_zeroth_order_strongly_convex_noise_floor_restarts.md)
+119. [第一百一十九章 Frank–Wolfe 无投影凸优化、对偶间隙与稀疏迭代](119_frank_wolfe_projection_free_gap_complexity.md)
+120. [第一百二十章 单纯形远离步 Frank–Wolfe 的线性收敛](120_simplex_away_step_frank_wolfe_linear_rate.md)
+121. [第一百二十一章 Bregman 镜像下降、熵乘法权重与相对光滑性](121_bregman_mirror_descent_entropy_relative_smoothness.md)
+122. [第一百二十二章 非欧氏 Mirror–Prox 的单调变分不等式与熵博弈算法](122_mirror_prox_monotone_vi_entropy_matrix_games.md)
+123. [第一百二十三章 随机坐标下降的加速线性耦合与根 Lipschitz 采样](123_accelerated_randomized_coordinate_descent_linear_coupling.md)
+124. [第一百二十四章 并行随机坐标的 ESO 上界、稀疏行结构与加速](124_parallel_coordinate_eso_acceleration_sparse_rows.md)
+125. [第一百二十五章 复合凸优化的随机块近端坐标下降](125_randomized_composite_block_proximal_coordinate_descent.md)
+126. [第一百二十六章 随机块平均算子迭代、加权 Fejér 不等式与末次收敛](126_randomized_block_averaged_fixed_point_fejer_convergence.md)
+127. [第一百二十七章 有界延迟的异步随机块不动点迭代与历史势函数](127_asynchronous_random_block_fixed_point_history_lyapunov.md)
+128. [第一百二十八章 异步随机块迭代的误差界、线性收敛与末次迭代](128_asynchronous_block_error_bound_linear_convergence.md)
+129. [第一百二十九章 Anderson 加速的线性固定点形式、GMRES 等价与停滞](129_anderson_acceleration_gmres_stagnation_equivalence.md)
+130. [第一百三十章 非线性 Anderson 加速的残差模型、正则化与可靠验收](130_safeguarded_anderson_nonlinear_residual_model.md)
+131. [第一百三十一章 Broyden 最小改变量割线更新与局部超线性收敛](131_broyden_least_change_local_superlinear.md)
+132. [第一百三十二章 不精确 Broyden：平方可和割线误差、强迫参数与求值精度](132_inexact_broyden_secant_error_forcing.md)
+133. [第一百三十三章 Gauss–Newton：非线性最小二乘中的残差曲率与局部速度](133_gauss_newton_residual_curvature_local_rates.md)
+134. [第一百三十四章 Levenberg–Marquardt：秩亏时仍可解的阻尼与下降证书](134_levenberg_marquardt_regularization_global_descent.md)
+135. [第一百三十五章 非线性共轭梯度：Fletcher–Reeves 递推、精确二次终止与强 Wolfe 保证](135_nonlinear_conjugate_gradient_fletcher_reeves_wolfe.md)
+136. [第一百三十六章 Hager–Zhang 共轭梯度系数、方向保护与整序列一阶收敛](136_nonlinear_conjugate_gradient_hager_zhang_safeguards.md)
+137. [第一百三十七章 有限记忆非单调 Armijo 搜索的全梯度收敛](137_nonmonotone_armijo_window_gradient_convergence.md)
+138. [第一百三十八章 谱梯度试探步与平均参考非单调搜索](138_spectral_bb_averaged_nonmonotone_linesearch.md)
+139. [第一百三十九章 带非单调参考的谱投影梯度与可行驻点证书](139_spectral_projected_gradient_nonmonotone_stationarity.md)
+140. [第一百四十章 非单调谱投影梯度的凸目标次线性率与强凸线性率](140_nonmonotone_projected_gradient_convex_rates.md)
+141. [第一百四十一章 凸约束问题二次增长、投影误差界与非单调线性率](141_projected_gradient_quadratic_growth_error_bounds.md)
+142. [第一百四十二章 非单调谱投影的活动面识别、分数步反例与局部约化 Newton](142_spectral_projected_activity_and_reduced_newton.md)
+143. [第一百四十三章 箱约束投影残差的半光滑 Newton 法与退化活动坐标](143_box_projection_semismooth_newton_degenerate_activity.md)
+144. [第一百四十四章 半光滑 Newton 的全局残差保护、不精确步与后验终止](144_globalized_semismooth_newton_residual_safeguard.md)
+145. [第一百四十五章 多面体投影的分片仿射结构与半光滑 Newton 法](145_polyhedral_projection_piecewise_affine_semismooth_newton.md)
+146. [第一百四十六章 多面体临界锥投影与约束极小点的方向灵敏度](146_polyhedral_critical_cone_directional_sensitivity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -221,3 +263,45 @@
 第一百零一章建立 BFGS 正定割线、逆公式及二次有限终止；第一百零二章由 Wolfe 下降和矩阵迹行列式势函数证明全局线性率。
 
 第一百零三章证明 L-BFGS 双循环的隐式矩阵和复杂度；第一百零四章由统一谱界建立 Wolfe 及 Armijo 全局线性率。
+
+第一百零五章建立信赖域二次全局判据、困难情形、Cauchy 与 Dogleg 步；第一百零六章证明验收半径更新的容差复杂度及全序列一阶收敛。
+
+第一百零七章建立三次正则化全局最优证书、困难情形和负曲率下降；第一百零八章证明自适应验收的一、二阶驻点复杂度。
+
+第一百零九章建立正生成方向覆盖、完整轮询失败证书、无导数评价复杂度及全序列梯度收敛；第一百一十章建立有界噪声认证、固定精度尺度与自适应精度预算及平方根信息下界。
+
+第一百一十一章建立无导数单纯形插值梯度的几何稳定性、正单纯形框架与噪声误差界；第一百一十二章建立临界性半径、自适应精度和共享半径认证梯度下降复杂度。
+
+第一百一十三章建立无导数对称梯度与 Hessian 的认证误差和噪声幂次下界；第一百一十四章建立无导数三次正则化的真实下降、二阶停止证书与评价复杂度。
+
+第一百一十五章建立球面随机双点梯度、平滑偏差、理想协方差与有界噪声；第一百一十六章证明随机正交批次方差、相关噪声非凸下降及评价复杂度。
+
+第一百一十七章建立投影正交无导数凸优化期望函数误差、评价预算与边界约束区别；第一百一十八章建立强凸几何率、分阶段精度及固定噪声不可辨识下界。
+
+第一百一十九章建立 Frank–Wolfe 无投影、对偶间隙和不精确线性子问题复杂度；第一百二十章建立单纯形远离步的强凸平方根间隙、好步与删除步计数及线性率。
+
+第一百二十一章建立 Bregman 镜像下降、熵乘法权重与相对光滑率；第一百二十二章建立非欧氏 Mirror–Prox 单调 VI 平均间隙和熵矩阵博弈证书。
+
+第一百二十三章建立加速随机坐标线性耦合、平方根采样与强凸重启；第一百二十四章建立并行坐标 ESO、稀疏行常数及匹配度量加速。
+
+第一百二十五章建立复合随机块近端坐标的期望收敛及残差验收；第一百二十六章建立随机平均算子块迭代加权 Fejér 与几乎处处收敛和误差界线性速度。
+
+第一百二十七章建立有界延迟异步随机块不动点历史势及几乎处处收敛；第一百二十八章由全局误差界证明集合距离和实际随机极限的末次线性率。
+
+第一百二十九章建立线性 Anderson 加速与 GMRES 的条件等价、多割线及停滞反例；第一百三十章建立非线性模型二阶误差、正则化和实际残差可靠验收。
+
+第一百三十一章建立 Broyden 最小改变量、平方账本及局部 Dennis–Moré 方向超线性；第一百三十二章建立不精确线性求解、平方可和相对割线误差的稳健局部条件与求值精度证书。
+
+第一百三十三章建立 Gauss–Newton 的残差曲率分解、零残差二阶速度与非零残差局部判据；第一百三十四章建立 LM 阻尼谱滤波、实际下降验收、一阶复杂度和局部退阻尼二阶速度。
+
+第一百三十五章建立非线性共轭梯度 FR 正定二次有限终止、强 Wolfe 充分下降及梯度下极限；第一百三十六章建立 HZ 代数下降、PRP+ 反例、长度重启保护及整序列复杂度。
+
+第一百三十七章建立有限窗口非单调 Armijo 回溯、全梯度收敛及分块线性率；第一百三十八章建立 BB 谱试探、平均参考累计下降及梯度支配下线性收敛。
+
+第一百三十九章建立谱投影梯度非单调搜索、固定尺度驻点量与法锥证书；第一百四十章建立凸及强凸目标的参考滞后控制、次线性及线性率。
+
+第一百四十一章建立凸约束二次增长、投影误差界及非单调迭代有限长度线性率；第一百四十二章建立可变投影端点识别、分数步反例及约化 Newton 二次率。
+
+第一百四十三章建立箱投影残差的半光滑 Newton、退化折点的统一逆界与局部快速率；第一百四十四章建立全局残差保护、后备收缩及不精确内层精度和停机证书。
+
+第一百四十五章建立多面体投影有限闭仿射片区、半光滑 Newton 矩阵与全局残差保护；第一百四十六章建立临界锥投影 Hadamard 方向导数、线性目标扰动的临界锥正定二次规划灵敏度。

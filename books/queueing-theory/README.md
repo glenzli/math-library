@@ -58,6 +58,22 @@
 49. [共享到达的许多支路，最大工作量到底按什么尺度增长](49_quenched_workload_tail_and_many_parallel_queues.md)
 50. [先来先服务队列的分布 Little 恒等式](50_fcfs_distributional_little_and_departure_counts.md)
 51. [M/G/1 队长的复合几何表示与重交通极限](51_mg1_compound_geometric_occupancy_and_heavy_traffic.md)
+52. [第五十二章　已知每份工时，为什么总是先做剩得最少的任务](52_srpt_pathwise_completion_and_flow_time.md)
+53. [第五十三章　同一条队里，短任务要等多少剩余工时](53_mg1_srpt_threshold_workload_and_conditional_response.md)
+54. [第五十四章　不能看队长时，异速服务器的任务该怎么分](54_static_poisson_routing_and_optimal_capacity_slack.md)
+55. [第五十五章　相同的服务器放进一个队里，为什么等待会变短](55_pooled_queues_pathwise_domination_and_waiting_tails.md)
+56. [第五十六章　每个时隙一起处理一批任务，空出来的名额要怎么算](56_slotted_bulk_service_stationary_boundary_pgf.md)
+57. [第五十七章　偶尔积出一条很长的队，尾部由哪一个根决定](57_slotted_bulk_service_adjustment_root_and_exact_tail.md)
+58. [第五十八章　忙期何时才结束：从首达路径算到精确尾部](58_mm1_busy_period_catalan_paths_and_bessel_tail.md)
+59. [第五十九章　随机挑一个繁忙时刻，看到的忙期为什么长得多](59_length_biased_busy_period_and_heavy_traffic_duration_scale.md)
+60. [第六十章　同一位服务员轮流看两队，关门服务和清空服务差在哪里](60_two_queue_polling_gated_and_exhaustive_offspring.md)
+61. [第六十一章　轮询队列的稳态如何由过去各轮的移入拼成](61_polling_stationary_cycle_and_immigration_product.md)
+62. [时隙里的服务先做、到达后记，何时输出仍是独立的](62_slotted_bernoulli_queue_and_discrete_burke.md)
+63. [把时隙队列接成串，为什么各站在同一时刻仍可独立](63_slotted_tandem_product_form_and_reversed_route.md)
+64. [第六十四章　无限服务台也有忙期：从空系统的概率反求忙期分布](64_infinite_server_busy_period_renewal_transform.md)
+65. [第六十五章　在繁忙时刻望向未来：剩余忙期的几何和与长尾](65_infinite_server_busy_residual_geometric_sum_and_service_tail.md)
+66. [第六十六章　不是泊松到达，为什么到达前的队长仍有几何分布](66_gim1_geometric_arrival_root_and_calendar_law.md)
+67. [第六十七章　平均到达速度不变，间隔波动能让拥堵增长多少](67_gim1_arrival_variability_and_heavy_traffic_roots.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -102,3 +118,19 @@
 第四十八章建立共享到达、独立服务的并行队列平稳工作量与条件依赖，给出完成时间最大值尾界。第四十九章证明固定间隔的指数服务调整指数及条件尾指数，以此求大量共享到达支路的最大工作量对数尺度，比较独立到达系统。
 
 第五十章以FCFS未来独立、平稳层穿越及到达离开标记换位证明分布Little混合Poisson人数恒等式。第五十一章由等待变换及平衡剩余服务构造M/G/1复合几何计数、队长矩与服务矩充要关系及固定服务律重交通人数指数极限。
+
+第五十二章用已释放任务的最小剩余工时部分和证明最短剩余工时优先逐时刻完成数占优，并使总逗留最短。第五十三章在稳定 M/G/1 中区分门槛工作量的两类跳跃，求给定工时的首服务等待与平均逗留。
+
+第五十四章在固定随机分流约束下求异速服务器的最优派发，给出启用门槛和高负荷余量。第五十五章用共用时钟耦合证明同速服务器共享排队的占用优势，再从精确等待尾部量化改善。
+
+第五十六章区分成批服务前后队长，用生成函数消根恢复边界概率；第五十七章从外部实根与单极点读出平稳深尾的几何首项和临界衰减率。
+
+第五十八章由 Catalan 首达路径推导 M/M/1 忙期的 Bessel 密度与临界尾；第五十九章区分普通忙期与平稳时钟取样的长度偏置忙期，求重交通尺度和余量极限。
+
+第六十章把门控与穷尽轮询访问写成客户替代和切换移入，区分整轮生成函数的顺序。第六十一章用总工作量收缩构造开门稳态及其均值，并从工作守恒推出平均轮长。
+
+第六十二章用先服务后到达的带标记链证明离散 Burke 独立输出，核对槽初槽末边界。第六十三章将一步独立性逐站传递，得到时隙串联的乘积形、逆向路由和平均逗留时间。
+
+第六十四章用空系统概率的更新式反求无限服务台忙期的变换和均值。第六十五章把平稳忙时的剩余长度写成几何随机和，证明二阶矩与幂律服务尾部如何传到忙期。
+
+第六十六章推导 GI/M/1 的内根、到达几何队长和日历时点的奖励分布。第六十七章比较到达间隔的 Laplace 排序，证明有限二阶矩与 Pareto 间隔的两个重流量尺度。

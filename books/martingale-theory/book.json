@@ -184,6 +184,46 @@
       "title": "第三十四章　条件随机游走桥的漂移与鞅"
     },
     {
+      "id": "snell-envelope-and-finite-optimal-stopping",
+      "file": "35_snell_envelope_and_finite_optimal_stopping.md",
+      "title": "第三十五章　现在结束就有收益，等下一条信息又值多少"
+    },
+    {
+      "id": "optimal-stopping-martingale-dual-certificates",
+      "file": "36_optimal_stopping_martingale_dual_certificates.md",
+      "title": "第三十六章　给事后最优减去一条鞅，怎样得到可核验的停止上界"
+    },
+    {
+      "id": "finite-exchangeability-urns-and-population-coupling",
+      "file": "37_finite_exchangeability_urns_and_population_coupling.md",
+      "title": "第三十七章　只知道有限的可交换性，能近似成独立抽样吗"
+    },
+    {
+      "id": "finite-exchangeability-entropy-and-alphabet-bound",
+      "file": "38_finite_exchangeability_entropy_and_alphabet_bound.md",
+      "title": "第三十八章　只看少数颜色，为什么同一张签反复抽到没有那么重要"
+    },
+    {
+      "id": "balanced-two-colour-urn-and-product-martingale",
+      "file": "39_balanced_two_colour_urn_and_product_martingale.md",
+      "title": "第三十九章　抽到红球更容易添红球，红球比例一定会失控吗"
+    },
+    {
+      "id": "urn-fluctuation-transition-and-martingale-clt",
+      "file": "40_urn_fluctuation_transition_and_martingale_clt.md",
+      "title": "第四十章　比例都趋向同一个数，为什么波动会有三个尺度"
+    },
+    {
+      "id": "time-uniform-entropy-change-of-measure",
+      "file": "41_time_uniform_entropy_change_of_measure.md",
+      "title": "第四十一章　看过数据再挑方法，也能在任意时刻检查误差吗"
+    },
+    {
+      "id": "beta-mixture-and-uniform-binary-risk-bounds",
+      "file": "42_beta_mixture_and_uniform_binary_risk_bounds.md",
+      "title": "第四十二章　二元风险只看成功次数，怎样少付一点序贯代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -129,6 +129,36 @@
       "title": "第二十三章　谱隙虽然恒为一，完全图排斥链为何仍需对数时间混合"
     },
     {
+      "id": "noisy-voter-stationarity-and-killed-coalescence",
+      "file": "24_noisy_voter_stationarity_and_killed_coalescence.md",
+      "title": "第二十四章　偶尔重置的复制模型如何忘掉祖先"
+    },
+    {
+      "id": "complete-graph-noisy-voter-beta-binomial-limits",
+      "file": "25_complete_graph_noisy_voter_beta_binomial_limits.md",
+      "title": "第二十五章　完全图的复制与重置竞争时，颜色比例怎样分布"
+    },
+    {
+      "id": "contact-process-graphical-paths-and-self-duality",
+      "file": "26_contact_process_graphical_paths_and_self_duality.md",
+      "title": "第二十六章　从时空箭头到接触过程的自对偶"
+    },
+    {
+      "id": "contact-process-infinite-graph-survival-and-upper-equilibrium",
+      "file": "27_contact_process_infinite_graph_survival_and_upper_equilibrium.md",
+      "title": "第二十七章　无限图上，有限起点存活与全亮极限为什么等价"
+    },
+    {
+      "id": "lattice-voter-clustering-and-invariant-coexistence",
+      "file": "28_lattice_voter_clustering_and_invariant_coexistence.md",
+      "title": "第二十八章　复制规则没有变，为什么格点维数改变结局"
+    },
+    {
+      "id": "voter-pair-disagreement-potential-kernel-and-log-clock",
+      "file": "29_voter_pair_disagreement_potential_kernel_and_log_clock.md",
+      "title": "第二十九章　平面终会局部同色，为什么等到最后尤其慢"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

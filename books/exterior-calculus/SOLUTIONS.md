@@ -1764,3 +1764,86 @@ $$
 **解 35.5。** $B$ 紧时，在远处 $|x-b|\ge|x|/2$。由 (34.1) 的行列式界，$n-1$ 个单位向量上的核值至多为 $|x-b|^{1-n}/|S^{n-1}|$（拉回的切向向量来自 $x$ 与 $-b$，长度不变）。沿 $B$ 积分后得到 $C_B|x|^{1-n}$ 的范数界。但小经球上的积分仍为 $(-1)^q\ne0$，所以衰减与补空间上的非恰当性完全可以同时成立。
 
 </div>
+
+## 第三十六章
+
+[回到本章习题](36_exact_vorticity_forms_helicity_and_boundary_gauges.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$d\alpha=-2\pi\sin(2\pi z)\,dz\wedge dx+2\pi\cos(2\pi z)\,dz\wedge dy$。交叉的两项在标准定向下分别给 $-2\pi\cos^2(2\pi z)$ 和 $-2\pi\sin^2(2\pi z)$，所以 $\alpha\wedge d\alpha=-2\pi\,dx\wedge dy\wedge dz$，在单位三环面上积分为 $-2\pi$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\eta=c\,dx+d\phi$ 是闭一形式，故 $d\alpha'=d\alpha$。由 (36.2)，螺旋度之差为 $-\int_{\partial T^3}\iota^*(\eta\wedge\alpha)=0$。证明只用到 $\eta$ 闭和空间无边界，不要求其沿基本圈的周期为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+常系数形式 $dx\wedge dy$ 闭。若它等于全局 $d\alpha$，则在任意闭定向二维面上由 Stokes 应积分为零。但在 $z=z_0$ 的二维环面、取 $dx\wedge dy$ 定向时，积分恰为一，矛盾。以 $\Omega=dx\wedge dy\wedge dz$ 计，$\iota_{\partial_z}\Omega=dx\wedge dy$，故其向量场就是常值 $\partial_z$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$\eta\wedge\alpha=dy\wedge(z\,dx)=-z\,dx\wedge dy$。$z=1$ 处由外法向 $+\partial_z$ 得定向 $dx\wedge dy$，积分为 $-1$；$z=0$ 处拉回直接为零，故带公式的负号得到 $+1$。对于 $\eta=d\phi$，改用 (36.3)，而 $\beta=dz\wedge dx$ 在两片边界的拉回都为零，所以差为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$(F^*\alpha)\wedge d(F^*\alpha)=F^*(\alpha\wedge d\alpha)$。因此对保持定向的 $F$，流形上的换元公式给相同的三维积分；若 $F$ 反转定向，则积分乘 $-1$，螺旋度变号。这里积分的是三形式，不能把定向符号误换成绝对 Jacobian。
+
+</div>
+
+## 第三十七章
+
+[回到本章习题](37_euler_vorticity_transport_kelvin_and_helicity_balance.md#习题)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+一形式的 Lie 导数是 $(\mathcal L_u\alpha)_i=u^j\partial_j u_i+u_j\partial_i u^j$。Euler 方程让前一项与时间导数合成 $-\partial_i p$，后一项是 $\partial_i(|u|^2/2)$。因此合并为 $-d(p-|u|^2/2)$。再取外导数并用交换关系 $d\mathcal L_u=\mathcal L_ud$ 和 $d^2=0$，得到涡量的齐次输运。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+随流曲线的积分等于 $\int_{\Gamma_0}\Phi_t^*\alpha(t)$，导数是 $-\int_{\Gamma_0}d(\Phi_t^*B)=0$，因为 $\Gamma_0$ 闭。若 $\partial\Sigma_t=\Phi_t(\Gamma_0)$ 且定向相容，Stokes 又给 $\int_{\Phi_t(\Gamma_0)}\alpha(t)=\int_{\Sigma_t}d\alpha(t)=\int_{\Sigma_t}\beta(t)$，即随流曲面的涡量通量。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+对任一边界分量 $S$，$\iota_S^*\beta=d(\iota_S^*\alpha)$，由于 $S$ 自身没有边界，积分为零。$B$ 在 $S$ 上的常数因子可提出，故即使各 $S$ 的常数不同，每一项仍为零。若只知 $\beta$ 闭，$\int_{\partial M}\iota^*\beta=\int_M d\beta=0$ 只保证全边界的和为零；没保证各连通分量的积分分别为零，乘以不同系数以后未必再相消。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+它只依赖 $z$，而第三速度分量为零，故散度和 $u\cdot\nabla u$ 都为零。又 $\Delta u_0=-(2\pi)^2u_0$，正好给所写的热衰减因子。记 $\sigma=\nu(2\pi)^2$，由 $\nabla\times u_0=-2\pi u_0$ 和 $\|u_0\|_2^2=1$，
+$$
+     \mathcal H(t)=-2\pi e^{-2\sigma t},\qquad
+            \mathcal H'(t)=4\pi\sigma e^{-2\sigma t}.
+$$
+$\nu>0$ 时导数为正，数值从负侧趋零；绝对值则下降。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+两项仍只依赖 $z$ 且速度第三分量都为零，所以非线性对流对它们的和也为零。它们的频率分别为 $2\pi,4\pi$，精确解是
+$$
+ u(t)=e^{-\nu(2\pi)^2t}u_+
+           +\tfrac1{\sqrt2}e^{-\nu(4\pi)^2t}u_- .
+$$
+旋度本征值分别为 $2\pi,-4\pi$，两模在单位环面上正交且各有平方范数一。因此
+$$
+           \mathcal H(t)=2\pi\big(e^{-2\nu(2\pi)^2t}
+                                       -e^{-2\nu(4\pi)^2t}\big).
+$$
+在零时恰好相消，但正时间高频负项衰减得更快，因此 $\mathcal H(t)>0$，绝对值确实从零增加；这不是从负到零造成的表面上升。
+
+</div>

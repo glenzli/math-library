@@ -1817,3 +1817,86 @@ $$
 除以 $\gamma N$ 就得到 $G_{\mathrm M}(\bar y_N)\le\Omega_h/(\gamma N)$。左侧累加的是各试探点相对测试点的位移，而非正式更新点 $x_N$ 的位移，无法仅凭恒等式替换成最后点的间隙。若需要最后点的同样速率，必须另行建立如直接残差控制、强单调收缩或其它最后点估计，不能从这个平均间隙证书直接宣称。
 
 </div>
+
+## 第三十四章
+
+[回到本章习题](34_randomized_block_averaged_operators_and_weighted_fejer.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 第二块抽到时点不变，第一块首次抽到时把 $x_1$ 改成零，且以后始终为零。若 $N$ 为第一次成功的步数（从一步算起），固定条件概率使 $\mathbb P(N>k)=(1-p)^k$。因此 $\mathbb E N=\sum_{k\ge0}\mathbb P(N>k)=1/p$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 投影为 $(3/2,3/2)$。更新第一块得 $(3/2,2)$，平方距离为 $25/4$；更新第二块得 $(1,3/2)$，平方距离为 $13/4$。原距离平方为五，故第一种更新反而变远，而等概率下的新距离平方均值为 $19/4<5$。这与加权条件下降一致，因为两概率相同时 $\|\cdot\|_p^2$ 只是普通平方范数的统一倍数二。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** $T=(I+U)/2$ 取 $U=-I$ 即为零映射。$\lambda=2$ 时 $x^{k+1}=x^k+2(0-x^k)=-x^k$。从非零点出发，在两个相反点间来回振荡，残差不趋零。此时 $\lambda=1/\alpha$，而 (34.3) 的 $\gamma$ 为零，正好失去严格耗散。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 条件在当前点，普通平方范数的条件期望改变量为
+$$
+ \sum_i p_i\left[2\lambda\langle x_i-z_i,r_i(x)\rangle+
+                            \lambda^2\|r_i(x)\|^2\right].
+$$
+而 (34.1) 比较的是不带 $p_i$ 的总交叉项与不加权残差范数，不控制任意重新给块配权之后的交叉项。加权度量正是为了逐项约去这些概率，不是在声称任一个具体块更新都下降。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 前 $K$ 项的期望和不超过 $\|x^0-z\|_p^2/\gamma$，故 $\min_{0\le k<K}\mathbb E\|r(x^k)\|^2$ 至多为 $\|x^0-z\|_p^2/(\gamma K)$；若先在轨道内取最小值再求期望，因最小值不大于平均，也有同一上界。独立均匀选出的指标对各期望正好做算术平均，因此也满足该界。
+
+</div>
+
+## 第三十五章
+
+[回到本章习题](35_random_block_error_bounds_and_sampling_rate_balance.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 完全配方得 $\gamma=1/(4\alpha^2)-(\lambda-1/(2\alpha))^2$。所以最大值为 $1/(4\alpha^2)$，由区间内部的 $\lambda=1/(2\alpha)$ 取得。这个最优只针对公式中的通用下降常数。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** $\chi_1=1$、$\chi_2=3/4$，取概率与 $1,4/3$ 成正比，得 $(3/7,4/7)$。此时两乘积 $p_i\chi_i$ 都是 $3/7$，故均方因子为 $4/7$。等概率时分别为 $1-1/2=1/2$ 与 $1-3/8=5/8$，较慢的因子 $5/8$ 大于 $4/7$，说明增加第二块的抽样比例有利。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** 记 $d_0=d_p(x^0,S)$、$q=1-\theta$。Markov 不等式给
+$$
+ \mathbb P(d_p(x^k,S)\ge\varepsilon)\le q^k d_0^2/\varepsilon^2.
+$$
+若 $0<q<1$ 且 $d_0>0$，使该界至多 $\zeta$ 的一个选择是
+$$
+ k\ge \max\left\{0,\left\lceil
+       \frac{\log[d_0^2/(\zeta\varepsilon^2)]}{-\log q}
+       \right\rceil\right\}.
+$$
+若 $d_0=0$，起点固定，所有步都无误差；若 $q=0$，一步后距离平方期望即为零，此后距离几乎处处为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** $T=(I+U)/2$，其中 $U=\operatorname{diag}(1/2,0)$ 是非扩张。$S=\{0\}$，残差各坐标为 $-x_1/4,-x_2/2$，故 $\|r(x)\|\ge\|x\|/4$，且沿第一坐标取等，最小 $\kappa=4$。取 $\lambda=1$ 给 $\gamma=1$，$p_{\min}=1/2$，所以 $\theta=1/32$、均方因子至多 $31/32$。实际独立块可由 (35.3) 算出更强速度；这里核对的是通用误差界。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 若第一块概率为 $p$，固定点集为 $\{(0,x_2):x_2\in\mathbb R\}$，加权距离平方为 $x_1^2/p$。第一块一旦被抽到，该距离变零；否则仍保持原值，故其期望是 $(1-p)^k(x_1^0)^2/p$。第二坐标的残差总为零，始终保持初始值；这与收敛到固定点集完全相符。
+
+</div>

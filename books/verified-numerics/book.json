@@ -124,6 +124,16 @@
       "title": "第二十二章　两根验证管怎么接成一支解，折点该换哪一个参数"
     },
     {
+      "id": "signed-gauss-simpson-quadrature-certificates",
+      "file": "23_signed_gauss_simpson_quadrature_certificates.md",
+      "title": "第二十三章　两点 Gauss 和 Simpson 都能精确积三次式，谁在真值的哪一边"
+    },
+    {
+      "id": "integrable-endpoint-singularities-and-validated-quadrature",
+      "file": "24_integrable_endpoint_singularities_and_validated_quadrature.md",
+      "title": "第二十四章　端点的函数值发散了，怎样仍然把积分围住"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

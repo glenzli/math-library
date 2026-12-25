@@ -1650,3 +1650,86 @@ $$
 **解。** 从 $\phi_0$ 出发，$\phi(t)=\phi_0+\epsilon[ct+b(1-\cos t)]$。所以返回映射为 $P_\epsilon(\phi_0)=\phi_0+2\pi\epsilon c$，摆动项完全消失。若 $c\ne0$，它在实数提升上没有固定点，所以按本章的一对一锁定定义不锁定；即使选参数使圆上看起来走完整数圈才回同一点，提升的非零位移也仍表示额外绕圈。一个周期内摆动的大小没有改变这个判断。
 
 </div>
+
+## 第三十三章
+
+[回到本章习题](33_neutral_fixed_point_escape_and_intermittency_tails.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 反幂坐标在起点为二十、阈值为八，每步减二，所以需要 $(20-8)/2=6$ 步。第六步恰满足 $x=\varepsilon$；定义用的是 $\ge\varepsilon$，此步计为逃逸，不需要再迭代一次。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** $\beta=1/2,c=1$，故 $a_n\sim[(1/2)n]^{-2}=4n^{-2}$。密度在原点连续且取二，意味着小区间质量 $\sim2a_n$，所以尾概率 $\sim8n^{-2}$。均值的尾和收敛，但二阶矩需要积分一个与 $t\cdot t^{-2}=t^{-1}$ 同阶的尾，故发散。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 尾指数为 $\theta/\beta=3/2$。对 $q>0$，远端矩积分与 $\int^\infty t^{q-1-3/2}\,dt$ 同敛散，所以恰当 $q<3/2$ 时有限。因此一阶矩有限，$3/2$ 阶临界对数发散，二阶也发散。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 在 $X=0$ 时 $\tau=\infty$ 永不离开。条件在 $X>0$ 时仍使用 (33.5)，于是
+$$
+  \mathbb P(\tau>n)-p
+       \sim (1-p)C(\beta c)^{-\theta/\beta}n^{-\theta/\beta}.
+$$
+原子贡献是常量 $p$，不能误放进趋于零的连续幂尾中。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 写 $a=a_{n+1}$，$s=c a^\beta+O(a^{\beta+\eta})$，则
+$$
+ a_{n+1}^{-\beta}-a_n^{-\beta}=a^{-\beta}[1-(1+s)^{-\beta}]
+      =\beta c+O(a^\eta)+O(a^\beta).
+$$
+二次余项 $s^2$ 除以 $a^\beta$ 后为 $O(a^\beta)$。两误差合在一起是 $O(a^{\min(\eta,\beta)})$，其值趋零，所以反幂差分的 Cesàro 平均仍趋 $\beta c$，逃逸的主常数不变。
+
+</div>
+
+## 第三十四章
+
+[回到本章习题](34_induced_towers_and_stationary_forward_return_tails.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** $m=2$，每层的未归一质量均为一，所以基底质量 $1/2$。基底上的 $R=2$、上一层的 $R=1$，在稳态中各以 $1/2$ 概率出现。若从基底开始，平均必为二；若从稳态观察，平均为 $(1+2)/2=3/2$，本例并没有长短不一的柱子，故不存在长度偏置造成的放大。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** $p=2$、$C=1$，故
+$$
+ m=1+\sum_{n\ge1}n^{-2}=1+\pi^2/6,\qquad
+ \pi(R>n)\sim\frac1{(1+\pi^2/6)n}.
+$$
+归一稳态确实存在，但稳态等待尾的和按调和级数发散，因此均值无穷。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** $m=\sum_{n\ge0}r^n=(1-r)^{-1}$。由 (34.2) 有 $\pi(R>n)=m^{-1}r^n/(1-r)=r^n$，和基底出发的回返尾完全一致。长度偏置与观察时刻已经走过一段的影响，在几何尾中恰好抵消。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 尾和比较给 $m=\infty$。若基底质量为任意 $c>0$ 且条件分布为 $\nu$，不变性迫使每层质量为 $c\,\nu(\tau>\ell)$，于是总质量为 $c m=\infty$，不能是概率。把每层乘不同常数通常破坏相邻层的守恒：只要某个上一层上的集合仍会进入下一层，这次移动是一一对应的，不变性要求两份质量相等，故两层的比例常数也相等。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 由 (33.5)，基底回返尾指数为 $p=\theta/\beta$。归一不变概率需要尾和有限，即 $p>1$，所以 $\theta>\beta$。在已可归一的前提下，稳态前向尾指数为 $p-1$，其均值有限要求 $p-1>1$，也就是 $\theta>2\beta$。两道门槛的等号处分别出现对应尾和的调和发散。
+
+</div>

@@ -1528,3 +1528,425 @@ $$
 因而等量的负偏差在这里指数上更罕见。只保留 $\xi^2/4$ 时，$\xi=-1/2$ 与 $\xi=1/2$ 给相同数值，无法表现精确率函数分母 $y$ 带来的不对称。
 
 </div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_hookean_empirical_covariance_matrix_large_deviations.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 不论 $U$ 为何，迹及逆矩阵的迹都等于 $5/2$，所以 $I(M)=1/4$。由 $M^{-2}=U\operatorname{diag}(1/4,4)U^\mathsf T$ 得
+$$
+      Q_M=U\operatorname{diag}(3/16,-3/4)U^\mathsf T .
+$$
+因此偏向拉长的方向获得正倾斜，收短的方向获得负倾斜。若特征轴不与读数坐标轴对齐，$Q_M$ 对应的二次型一般含交叉项；仅保留对角参数通常无法达到目标。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 由于 $\|E\|_{\rm op}\le\|E\|_{\mathrm F}<1/2$，Neumann 级数给
+$(I_d+E)^{-1}=I_d-E+E^2+O(\|E\|_{\mathrm F}^3)$，这里 $d$ 固定。在线性项相消后，(26.3) 的领先式为
+$$
+       \frac14\operatorname{tr}(E^2)
+             =\frac14\sum_iE_{ii}^2+\frac12\sum_{i<j}E_{ij}^2 .
+$$
+后一个系数是因为对称矩阵的每个非对角自由元在平方迹内出现两次；此式是率函数的局部展开，本身不等同于对这些自由元的中心极限定理。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 若代价有限则 $M\succ0$。各 $\lambda+\lambda^{-1}-2$ 非负，所以每个特征值 $\lambda$ 都满足 $\lambda+\lambda^{-1}-2\le4L$，等价于 $\lambda^2-(2+4L)\lambda+1\le0$。两根为
+$$
+                    1+2L\ \pm\ 2\sqrt{L(L+1)} .
+$$
+下根严格正，因两根乘积为一（$L=0$ 时同为一）。因而谱保持在一个固定紧区间；相应矩阵集有界，且每个极限仍正定，$I$ 在其上连续。故该次水平集闭且有界，在有限维空间中紧。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 特征值为 $1\pm r$，故有限率要求 $|r|<1$。此时 $\operatorname{tr}M=2$、$\operatorname{tr}(M^{-1})=2/(1-r^2)$，因此
+$$
+                    I(M)=\frac{r^2}{2(1-r^2)}.
+$$
+当 $r\to0$，首项是 $r^2/2$；当 $|r|\uparrow1$，它按 $1/[4(1-|r|)]$ 发散，即使两个对角元始终为一也无法避免。超过 $|r|=1$ 的读数矩阵不是正半定，当然不可能由二阶矩得到。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 取 $\delta$ 充分小，使以 $M$ 为中心的闭球全在正定锥里。$I$ 在这个闭球上连续，而开球稠密于闭球，所以两球内的 $I$ 下确界相同。用 (26.4) 的开集下界与闭集上界拓住开球概率，得到相同的指数，即该下确界的负值。让 $\delta\downarrow0$ 后，由 $I$ 在 $M$ 的连续性，极限为 $-I(M)$。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_hookean_driven_ou_and_boundary_marginals.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** $B=\sqrt{1-4q}=2$，故 $K=-1/2$、$\lambda=-1/2$、$h(x)=\exp(-x^2/4)$。窗内平稳方差为 $1/B=1/2$，端点为 $2/(1+B)=2/3$。以 $M=1/2$ 代入 (26.3) 得 $(1/2+2-2)/4=1/8$，与标量长窗率一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** (27.4) 的总质量必须为一，所以
+$$
+     Z_T(q)e^{-\lambda T}=b^{-1/2}
+                       \mathbb E^B_{\mathrm{stat}}[h(X_0)^{-1}h(X_T)^{-1}].
+$$
+端点相关趋零，定理证明中的一致可积性使右边趋于
+$b^{-1/2}(\mathbb E_{\gamma_B}h^{-1})^2$。对方差 $1/b$ 的高斯，积分 $h^{-1}(x)=e^{(b-1)x^2/4}$ 得 $\sqrt{2b/(1+b)}$，从而极限为 $2\sqrt b/(1+b)$。第二十五章第 25.1 节中的 $c_+$ 等于 $(1+b)^2/(4b)$，其负二分之一次方等于同一个前因子。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 从 (27.3) 反解，原纯倾斜概率相对于同初值的 $B$–OU 的密度正比于
+$e^{\lambda T}h(x)/h(X_T)$。$e^{\lambda T}h(x)$ 是确定的，可在归一化时约去，故密度恰为 $h(X_T)^{-1}/\mathbb E^B_x[h(X_T)^{-1}]$。它没有第二个随机端点因子，因为 $X_0=x$ 从未随机抽样，也没有两份平稳初态分布的密度比需要补偿。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 原过程平稳中心高斯，任意两时刻交叉协方差是 $I_de^{-|s-t|}$，在 $s\mapsto T-s$ 下不变。所以有限维分布不变，连续路径律也不变。纯指数权重只含整个区间的时间积分，反演变量代换保持其值，故加权后的律仍不变。也可用 (27.4)：平稳 $B$–OU 因 $B$ 对称，其交叉协方差 $B^{-1}e^{-B|s-t|}$ 同样反演不变，并且端点乘积权重交换两端后不变。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 中心联合高斯的四阶分解给 $\operatorname{Cov}(X_s^2,X_t^2)=2b^{-2}e^{-2b|s-t|}$。将二重积分按时间差化成一维：
+$$
+ \operatorname{Var}\left(T^{-1}\int_0^T X_t^2\,dt\right)
+     =\frac{4}{b^2T^2}\int_0^T (T-u)e^{-2bu}\,du
+     =\frac{2}{b^3T}-\frac{1-e^{-2bT}}{b^4T^2}.
+$$
+长窗首项为 $2/(b^3T)$。瞬时平方方差的放缩给 $b^{-2}$，其余 $b^{-1}$ 来自相关时间也改变了；只调整瞬时方差不会得到这个平均误差。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 对 $\rho v_t=\sigma_x$ 作时间微分，再代入 $\sigma_t=E v_x-a\sigma$，得 $\rho v_{tt}=E v_{xx}-a\sigma_x=E v_{xx}-a\rho v_t$。初始速度导数为 $\sigma_0'/\rho$，故空间恒定的应力即使非零也不给速度初始导数；其后它仍有单独的 Maxwell 松弛。反过来，给 $v_t(0)$ 只能确定应力对空间的导数，不能确定积分常数。若另外要求整条实轴上的应力平方可积，跨越全轴的非零常应力便不属于这个能量类。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 通量界使用 $2|AB|\le A^2+B^2$，其中 $A=\sqrt\rho\,v$、$B=\sigma/\sqrt E$。非零等号要求 $|A|=|B|$，也就是 $\sigma=\pm\rho c v$。不计低阶松弛项时，向右行的形状 $v(x-ct)$ 满足 $\sigma=-\rho c v$（对于无常数背景的一支波），其 $j=-v\sigma$ 为正；向左行形状对应正应力比例与负通量。两支首部特征波都恰在这个能量速度界上。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 此时特征方程有重根 $-a/2$，通解是 $(A+Bt)e^{-at/2}$。初值给 $A=1$，初始导数 $B-aA/2=0$，因此
+$$
+ y(t)=(1+at/2)e^{-at/2}.
+$$
+两个不同根的公式分母含根差，在重根上是零，不能直接代入。这里的 $t e^{-at/2}$ 是第二个独立解，而不是另一指数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 慢根首项为 $-(c^2/a)k^2$。将 $c^2=E/\rho$、$a=E/\eta$ 代入，扩散系数为 $\eta/\rho$，瞬时模量抵消了。但原传播锥速度 $c=\sqrt{E/\rho}$ 仍依赖瞬时模量，所以不能拿扩散系数替代传播速度。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 单波数满足 $\varepsilon^2 y''+a y'+c^2K^2 y=0$。乘 $\overline{y'}$ 并取实部，得到
+$$
+ \frac d{d\tau}(\varepsilon^2|y'|^2/2+c^2K^2|y|^2/2)=-a|y'|^2 .
+$$
+若 $K\ne0,y'(0)=0$，初能量仅是 $c^2K^2|\widehat f(K)|^2/2$，因而任意时刻 $|y|\le|\widehat f(K)|$。$K=0$ 时上述能量不控制 $y$ 本身，但其方程是 $\varepsilon^2 y''+a y'=0$，同样零初始导数给 $y'\equiv0$，故结论仍成立。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 将三个模态方程排成矩阵，对第一行展开，得
+$$
+ s[s(s+a)+k^2E_1/\rho]+k^2(E_0/\rho)(s+a)=0.
+$$
+合并即得 $s^3+a s^2+c_\infty^2k^2 s+a c_0^2k^2=0$。若 $E_0=0$，式子含因子 $s$；直接从系统看，$v=z=0$ 而应变可以保留为任意静止幅值。这一额外零根不改变速度和应力所遵守的二阶 Maxwell 方程。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 实部为零时，能量恒等式 $2\operatorname{Re}s\,e=-a|z|^2/E_1$ 迫使 $z=0$。有 $k\ne0$，第三式 $s z=ik E_1 v-a z$ 于是迫使 $v=0$；第二式 $s\rho v=ik(E_0\epsilon+z)$ 再迫使 $\epsilon=0$，这没有给出任何非零本征向量，所以严格排除虚轴根。当 $k=0$，第一步仍可令 $z=0$，但第三、二式不再能推出另外两项为零。事实上匀速与均匀应变可保持，另有 $z$ 按 $e^{-at}$ 衰减。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 写 $P(s,u)=s^3+a s^2+c_\infty^2 u s+a c_0^2u$。在 $(-a,0)$，
+$$
+ P_s=3a^2-2a^2=a^2,\qquad P_u=-a(c_\infty^2-c_0^2)=-a\Delta_c .
+$$
+故 $s_r'(0)=-P_u/P_s=\Delta_c/a>0$。由于这一支在 $u=0$ 从严格负值 $-a$ 出发，小正 $u$ 的正修正只让它更接近零，不会立即越过零；对任意非零波数的严格不增长又已由能量证明。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 令 $\xi=k^{-2}$，方程可写成
+$$
+ \xi(s^3+a s^2)+c_\infty^2s+a c_0^2=0 .
+$$
+在 $\xi=0$ 有唯一简单根 $s_*=-a c_0^2/c_\infty^2\ne0$，由隐函数定理得到一根趋于它。若高波数还有另一根沿某序列有界，三根之和为 $-a$ 会使第三根也沿同序列有界；但三根的积为 $-a c_0^2 k^2$，模长趋于无穷，矛盾。因此只有这一支保持有界，另两支进入快速振荡尺度。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** $c_0=1,\ c_\infty=\sqrt2,\ \Delta_c=1$。低波数声学根是 $\pm i k-k^2/4+O(k^3)$，所以相速度的模趋于 $1$，衰减率以 $k^2/4$ 领先；高波数根是 $\pm i\sqrt2\,k-1/2+O(k^{-1})$，相速度的模趋于 $\sqrt2$，时间衰减率趋于 $1/2$。高频首部的相速度与能量传播界一致，不过单个 Fourier 分量并没有有限空间支撑，只有整个局部能量的不等式才能直接证明任意紧支撑初值的传播锥。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+第一个界是用权测度 $G_\infty$ 加上 $\mu$，将应变列 $(\varepsilon,b_r)$ 同常数列 $1$ 作 Cauchy–Schwarz。因 $G_\infty>0$，非平凡等号需要 $b_r=\varepsilon$ 对 $\mu$ 几乎处处成立。第二个界要求 $\sqrt\rho\,|v|=(G_\infty\varepsilon^2+\int b_r^2d\mu)^{1/2}$；在第一条等号条件下，就是 $|v|=c_\infty|\varepsilon|$。速度与应变的两种相对正负号对应相反的通量方向。若其中一边全零而另一边非零，通量界不取等。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+由基本积分得
+$$
+ M(s)=G_\infty+\frac{G_1s}{r_2-r_1}\log\frac{s+r_2}{s+r_1},
+ \qquad c_\infty=\sqrt{(G_\infty+G_1)/\rho}.
+$$
+$m_1=G_1(r_1+r_2)/2$，故 $A(s)\to G_1(r_1+r_2)/(4G_0c_\infty)$，其中 $G_0=G_\infty+G_1$。给单位阶跃，且满足前沿右极限存在等条件时，跳幅为 $\exp[-xG_1(r_1+r_2)/(4G_0c_\infty)]$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$M(s)=G_1s/(s+r_0)$，$c_\infty=\sqrt{G_1/\rho}$，因此 $B(s)=\sqrt{s(s+r_0)}/c_\infty$。小 $s$ 时 $B(s)\sim\sqrt{r_0s}/c_\infty$，对应长时低频的扩散型空间因子。大 $s$ 时
+$$
+                 B(s)=\frac{s}{c_\infty}+\frac{r_0}{2c_\infty}+O(s^{-1}).
+$$
+这给有限的最早时延和一个有限的跳幅衰减系数，两者不由小 $s$ 扩散型极限决定。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+直接积分给 $\int d\mu=G_1$，但 $\int r\,d\mu=G_1\beta r_0^\beta\int_{r_0}^\infty r^{-\beta}dr=\infty$。令 $G_0=G_\infty+G_1$。从 $G_0-M(s)=\int r/(s+r)d\mu$，取 $y=r/s$ 得
+$$
+ G_0-M(s)=G_1\beta r_0^\beta s^{-\beta}
+                  \int_{r_0/s}^\infty\frac{y^{-\beta}}{1+y}\,dy
+       \sim \frac{\pi G_1\beta r_0^\beta}{\sin(\pi\beta)}s^{-\beta}.
+$$
+积分趋于 $\mathrm B(1-\beta,\beta)=\pi/\sin(\pi\beta)$。在 (30.4) 的证明中分母趋于 $2G_0c_\infty$，所以 $A(s)\sim \pi G_1\beta r_0^\beta s^{1-\beta}/(2G_0c_\infty\sin(\pi\beta))$，它增长但仍是 $o(s)$。因此传播速度界仍有限；在前沿有右极限的条件下，阶跃跳幅为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+$\widetilde f(s)=k!/s^{k+1}$，所以
+$$
+ -s^{-1}\log|\widetilde v(x,s)|=
+                 \frac{x B(s)}s+\frac{(k+1)\log s-\log(k!)}s
+        \longrightarrow \frac{x}{c_\infty}.
+$$
+若已知响应不早于这个时刻，且又到更晚的 $\tau_1>x/c_\infty$ 前都为零，则局部有界及指数阶会给 $|\widetilde v|\le C e^{-s\tau_1}/(s-\omega_0)$ 对足够大的 $s$ 成立，这里的 $\omega_0$ 是某个增长率上界。负对数除 $s$ 的下极限至少为 $\tau_1$，矛盾。该证明只排除一整段额外的零响应，不断言开始时存在跳跃或能超过某个仪器阈值。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+令 $r=b^2 y^2$，则
+$$
+   \int_0^\infty\mu(dr)=\frac{4G_0}{\pi}\int_0^\infty
+                           \frac{y^2}{(1+y^2)^2}dy=G_0 ,
+$$
+后一个积分可用 $y=\tan\theta$ 化为 $\int_0^{\pi/2}\sin^2\theta\,d\theta$。$r\,d\mu/dr$ 在大 $r$ 处与 $2G_0 b\,r^{-1/2}/\pi$ 等价，所以一阶矩无穷。对 $G(t)$ 作 $y=rt$，则
+$$
+ t^{3/2}G(t)=\int_0^\infty e^{-y}\,
+                    \frac{2G_0b\sqrt y}{\pi(b^2+y/t)^2}\,dy
+           \longrightarrow \frac{2G_0}{\pi b^3}\Gamma(3/2)
+                =\frac{G_0}{b^3\sqrt\pi}.
+$$
+此时分母可由 $b^4$ 下界来做支配收敛，故推出正的 $t^{-3/2}$ 首项。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+时间导数为零（$t\le\tau_x$），在 $T=t-\tau_x>0$ 时为
+$$
+                 \frac{a_x}{2\sqrt{\pi}\,T^{3/2}}\,
+                             e^{-a_x^2/(4T)} .
+$$
+由于原函数在 $\tau_x$ 没有跳跃，不产生 Dirac 质量。时间积分等于阶跃响应的最终值减初值，正好为一。拉普拉斯变换是给 (31.3) 乘 $s$，即 $e^{-\tau_xs-a_x\sqrt s}$，也可直接用定理证明中的换元核对。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$\operatorname{erfc}$ 在非负轴严格递减，从一降到零；因此 $z_q=\operatorname{erfc}^{-1}(q)>0$。由 (31.4)，第一次达到比例 $q$ 的时刻为
+$$
+                     t_q(x)=\frac{x}{c_\infty}
+                              +\frac{b^2x^2}{4c_\infty^2z_q^2}.
+$$
+第二项是阈值过晚报告的延迟，随距离平方增长；最早出现非零信号的支撑边界却仍只随距离线性变化。把 $t_q$ 当作真正的波前会改变所测的表观速度。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+从同一半线解的传播因子 $e^{-xB(i\omega)}$ 取实部，稳态速度为
+$$
+ e^{-x b\sqrt{\omega/2}/c_\infty}
+ \cos\!\left(\omega t-\frac{x}{c_\infty}[\omega+b\sqrt{\omega/2}]\right).
+$$
+距离 $x$ 时，振幅平方相对入射为 $\exp[-2xb\sqrt{\omega/2}/c_\infty]$；改为 $2x$ 后，这个比值变成原来的平方，而未取模 $2\pi$ 的相位滞后翻倍。频率固定的相位斜率和最早波前的传播速度不是同一个量。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+长度 $x$ 的冲激响应为因果且可积，变换是 $e^{-x(s+b\sqrt s)/c_\infty}$。两段卷积的变换相乘，指数中的 $x_1,x_2$ 直接相加，得到长度 $x_1+x_2$ 的变换；由唯一性得所述卷积等式。支撑的延迟 $\tau_x$ 也相加；但按同一比例 $q$ 定义的附加阈值延迟正比于 $x^2$，$(x_1+x_2)^2>x_1^2+x_2^2$，所以不能把两段各自达到该阈值的时间简单相加。卷积对整条曲线作用，不对它穿越某一水平的时刻作用。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+对 $0\le t\le T$，由 (32.2) 与换元 $s=tv$，
+$$
+ \varepsilon(t)=\frac{S}{BT\Gamma(\alpha)}
+ \int_0^t(t-s)^{\alpha-1}s\,ds
+ =\frac{S t^{\alpha+1}}{BT\Gamma(\alpha+2)}.
+$$
+故 $\varepsilon(T)=S T^\alpha/(B\Gamma(\alpha+2))$。若从零时刻开始就施加常应力 $S$，则在 $T$ 的应变是 $ST^\alpha/(B\Gamma(\alpha+1))$。两者之比为 $1/(1+\alpha)$，严格小于 $1$。相同的终止应力不代表相同的应变，因为前面的加载历史不同。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$R_\alpha(z)$ 在 $[0,\infty)$ 上连续，$R_\alpha(0)=1$，对 $z>0$ 严格递减，且由 (32.6) 趋于 $0$。所以任意 $p\in(0,1)$ 由介值定理及严格单调性对应唯一的 $z_p>0$。若 $\alpha=1/2$，等式 $\sqrt{1+z}=p+\sqrt z$ 给出 $1=p^2+2p\sqrt z$，故 $z=(1-p^2)^2/(4p^2)$。这里取平方根时右端 $1-p^2>0$，没有增添额外解。代入 $p=1/2$ 得 $z=9/16$，代入 $p=1/10$ 得 $z=9801/400=24.5025$。实际恢复时间须再乘加载时长 $T$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+由 (32.4)，
+$$
+ \begin{aligned}
+ \varepsilon(T+u)
+ &=\frac{S[(u+T)^\alpha-u^\alpha]}{B\Gamma(1+\alpha)}\\
+ &=\frac{ST}{B\Gamma(\alpha)}u^{\alpha-1}
+ +\frac{S(\alpha-1)T^2}{2B\Gamma(\alpha)}u^{\alpha-2}
+ +O(u^{\alpha-3}).
+ \end{aligned}
+$$
+第二行是固定 $T$ 时在 $T/u=0$ 的 Taylor 展开，使用 $\Gamma(1+\alpha)=\alpha\Gamma(\alpha)$。首项系数严格正。若存在 $C,\lambda>0$ 的指数上界，则乘 $u^{1-\alpha}$ 后右端趋零，但左端趋于 $ST/(B\Gamma(\alpha))>0$，矛盾。因此不存在任何固定正常衰减率的全晚期指数上界。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+直接计算
+$$
+ M_0=ST-ST=0,\qquad
+ M_1=S T^2/2-S[(2T)^2-T^2]/2=-ST^2.
+$$
+故定理 32.4 给出 $\varepsilon(t)\sim-S(1-\alpha)T^2 t^{\alpha-2}/(B\Gamma(\alpha))$，尾部为负，而且比正单脉冲快一阶衰减。另由 (32.2) 对两段矩形分别积分，可得在 $t\ge2T$ 时
+$$
+ \varepsilon(t)=\frac S{B\Gamma(1+\alpha)}
+ [t^\alpha-2(t-T)^\alpha+(t-2T)^\alpha].
+$$
+由 $v^\alpha$ 在正半轴严格凹，括号内的二阶差分严格负（在 $t=2T$ 也由严格凹性成立）。直接展开到第二阶，括号首项为 $\alpha(\alpha-1)T^2t^{\alpha-2}$，与矩展开一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+由 (32.4) 积分得
+$$
+ \int_0^A\varepsilon(T+u)\,du
+ =\frac{S}{B\Gamma(1+\alpha)(1+\alpha)}
+ [(A+T)^{1+\alpha}-A^{1+\alpha}-T^{1+\alpha}].
+$$
+当 $A\to\infty$，括号前两项之差为 $(1+\alpha)TA^\alpha+O(A^{\alpha-1})$，减去常数 $T^{1+\alpha}$ 不会改变主项。因此积分渐近于 $STA^\alpha/[B\Gamma(1+\alpha)]$，趋于正无穷。应变自身虽然趋零，但按一个指数介于 $-1$ 与 $0$ 的时间幂下降，因而其长时间面积不有限。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+卸载前应变为 $SJ(T)$，卸载后的右极限为 $S[J(T)-J(0)]$，故卸载时应变的跳量（右减左）是 $-SJ_0$。由 (33.2)，恢复曲线为
+$$
+ \varepsilon(T+u)=SbT+SD(1-e^{-aT})e^{-au}.
+$$
+永久应变为 $SbT$，超过永久应变的剩余量为 $K_T(u)=SD(1-e^{-aT})e^{-au}$。将它与 $K_T(0)$ 相比，剩余比例是 $e^{-au}$，半恢复时间为 $\log 2/a$，与加载时长无关。这里的半恢复指超过永久应变的部分，若 $b>0$，总应变未必能降到初始卸载剩余应变的一半。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+令 $w_i=D_i(1-e^{-a_iT})>0$，则 $K_T(u)=S(w_1e^{-a_1u}+w_2e^{-a_2u})$，所以
+$$
+ \lambda_T(u)=
+ \frac{a_1w_1+a_2w_2e^{-(a_2-a_1)u}}{w_1+w_2e^{-(a_2-a_1)u}}
+ =a_1+\frac{(a_2-a_1)w_2e^{-(a_2-a_1)u}}{w_1+w_2e^{-(a_2-a_1)u}}.
+$$
+因此 $\lambda_T(u)>a_1$ 且趋于 $a_1$，并有
+$$
+ \lambda_T(u)-a_1\sim (a_2-a_1)(w_2/w_1)e^{-(a_2-a_1)u}.
+$$
+晚期速率由较慢支路决定，而到达这条晚期近似的速度还与两支路速率之差、权重之比有关，并不只是慢支路的速率。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+在固定 $u>0$，$(1-e^{-aT})/T\to a$ 当 $T\downarrow0$，且不超过 $a$。$\int a e^{-au}\mu(da)<\infty$，故支配收敛给
+$$
+ \lim_{T\downarrow0}\frac{K_T(u)}T
+ =S\int a e^{-au}\mu(da)=S[J'(u)-b].
+$$
+这也给 $K_T(u)\to0$。另一方面，$1-e^{-aT}\uparrow1$，故由单调收敛
+$$
+ \lim_{T\to\infty}K_T(u)=S\int e^{-au}\mu(da)
+$$
+允许右端为正无穷。$\mu$ 在 $[1,\infty)$ 的质量有限，而在 $(0,1)$ 上 $e^{-au}\ge e^{-u}>0$，所以这个极限有限当且仅当 $\mu((0,1))<\infty$。短加载时权重近似 $aT$，长加载时对每个固定正速率的权重趋于 $1$，而很接近零的谱质量可能累计为无限。固定有限 $T$ 的恢复结论不受此影响。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+记 $q=1/a_c$。由 (33.2) 与 Gamma 积分，
+$$
+ K_T(u)=S D\Gamma(\gamma)[(u+q)^{-\gamma}-(u+q+T)^{-\gamma}].
+$$
+在 $u\to\infty$ 展开括号，首项为 $\gamma T u^{-\gamma-1}$，故 $K_T(u)\sim SDT\Gamma(\gamma+1)u^{-\gamma-1}$，因为密度在 $a\downarrow0$ 时等价于 $D a^{\gamma-1}$，这正是 (33.5)。卸载开始的剩余量是 $K_T(0)=SD\Gamma(\gamma)[q^{-\gamma}-(q+T)^{-\gamma}]$；随 $T\to\infty$ 增加到 $SD\Gamma(\gamma)q^{-\gamma}$，这就是 $S$ 乘谱的总质量。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+纯幂律材料 $J_0=b=0$、$J(T)=T^\alpha/[B\Gamma(1+\alpha)]$，故 (33.7) 给
+$$
+ W=\frac{S^2 T^\alpha}{B\Gamma(1+\alpha)}>0.
+$$
+由 (33.2) 其永久应变为零。纯瞬时弹簧 $J(t)=J_0>0$，有 $W=0$ 且永久应变为零；储存的功在撤去载荷的斜坡上完全退给外界。纯黏壶 $J(t)=bt$、$b>0$，有 $W=S^2bT>0$、永久应变 $SbT>0$。故纯弹簧与幂律材料都最终恢复，但只有前者在这一脉冲中不消耗净功；纯黏壶消耗正功并且留下永久应变。完全恢复本身不能说明做功是否为零。
+
+</div>

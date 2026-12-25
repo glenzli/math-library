@@ -2210,3 +2210,551 @@ $$
 极限为均值一的指数分布的 Laplace 变换，于零点连续且值为一。这与指数服务满足 $b_2/(2b_1^2)=1$ 的定理 51.5 完全一致。
 
 </div>
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+旧的部分和是 $S_0=0,S_1=0,S_2=1,S_3=5$，延拓 $S_4=+\infty$。逐个取（52.3）的两项较小者：$S'_1=\min(0,2)=0$，$S'_2=\min(1,2)=1$，$S'_3=\min(5,3)=3$，$S'_4=\min(+\infty,7)=7$。这与重新排序得到 $0,1,2,4$ 相符。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+SRPT 先完成剩余 1 的任务，再把最长一份缩到 3，剩余量是 $0,0,3$，部分和为 $0,0,3$。另一计划剩余量是 $0,1,2$，部分和为 $0,1,3$；逐项比较，前者不大于后者。机器用时相等，所以最大指标 $k=3$ 的总剩量相同。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+SRPT 此时按初始工时从小到大整份处理，没有后续任务打断。第 $j$ 个完成时刻是 $\sum_{\ell=1}^j p_{(\ell)}$，所有进入时刻为零，故总逗留为 $\sum_{\ell=1}^n(n-\ell+1)p_{(\ell)}$。第 $\ell$ 份的服务段会延长自己的完成时刻，也延长后续 $n-\ell$ 份的完成时刻，合计 $n-\ell+1$ 次。定理 52.1 给出这个值为最小。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+$A$ 在 SRPT 下到 $7.5$ 才完成，而先来先服务下在 $5$ 完成。在 $t=4$，SRPT 已完成 $B,C$ 两份，剩余量 $0,0,3.5$，$S_2=0$。先来先服务还没完成任何一份，三个剩余量经过排序为 $1/2,1,2$，$S_2=3/2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+截到 $[0,H]$ 积分，每个指标 $1_{\{a_i\le t<C_i\}}$ 的积分是 $(\min(C_i,H)-a_i)_+$。定理 52.1 的逐时刻不等式对这个共同窗口仍成立，直接积分即可。这里最小化的是所有未完成任务占用的总时长，并不区分任务身份；若一份长任务有特别早的截止，SRPT 可能让它超时，而相应优先处理安排可让它及时完成。
+
+</div>
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+$x\ge b$ 时每份剩余工时都不超过 $x$，故 $V_x=V$、$B\wedge x=B$、$\rho_x=\rho$；命题给 $\mathbb EV=\lambda\mathbb E B^2/[2(1-\rho)]$。第一次服务后门槛是标记任务逐渐减小的剩余量 $r$，而非固定初始量 $b$；只要某个范围的 $r$ 满足 $\mathbb P(B>r)>0$，就在该范围有 $\rho_r<\rho$，实际积分严格小于 $b/(1-\rho)$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+$\rho_{1/2}=1/8$，截顶二阶矩为 $1/4-1/12=1/6$。初次服务前等待是 $(1/6)/[2(7/8)^2]=16/147$。第一次服务之后的均值是 $\sqrt2\,\operatorname{atanh}(1/(2\sqrt2))$，故完整逗留均值为两项之和。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+当 $x\downarrow0$，$\rho_x\le\lambda x\to0$；而 $0\le(B\wedge x)^2/x^2\le1$，对几乎每份正工时最终等于 1，由有界收敛得到 $\mathbb E[(B\wedge x)^2]/x^2\to1$。所以初次服务前的均值除以 $x^2$ 收敛到 $\lambda/2$。剩余积分在 $x$ 和 $x/(1-\rho_x)$ 之间，除以 $x$ 后趋 1；等待相对 $x$ 则趋零。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+两种写法的分母相同；少掉的跳跃项是 $\lambda x^2\mathbb P(B>x)$。除以 $2(1-\rho_x)$，均匀需求下差额为 $\lambda x^2(1-x)/[2(1-\lambda x^2/2)]$（$0<x<1$）。取指定值是 $(1/8)/(7/4)=1/14$。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+$\rho_r=0$ 对 $0<r\le x<1$ 都成立，但每份任务在完工前都会先降到剩余 $x$。测试任务到达时可能撞上这样的正在处理的任务。由（53.1）得到 $\mathbb E V_x=\lambda x^2/2>0$，无短新输入，故初次等待均值即此值；开始后不会被原分布的新任务打断，用时正好 $x$。这里需要沿用 $\rho<1$ 的稳态条件。
+
+</div>
+
+
+## 第五十四章　固定分流与容量余量
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+两台门槛为 $4-\sqrt{4\cdot1}=2$。在 $\lambda=1$，全部流量去快队，平均停留为 $1/(4-1)=1/3$。在 $\lambda=5/2$，两台都用，$b=(5-5/2)/(2+1)=5/6$，流量为 $(7/3,1/6)$。按（54.1），最优平均是 $[(7/3)/(5/3)+(1/6)/(5/6)]/(5/2)=16/25$；等利用率时是 $2/(5-5/2)=4/5$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+当 $\lambda=8$ 时，取 $b=1$ 给 $r=(6,2,0)$，恰满足总和；底部队的初始边际成本为 1，与活跃队边际相同，因此它在刚要进入的门槛上，但最优流量仍为零。当 $\lambda=9$ 时，$b=(14-9)/(3+2+1)=5/6$，故 $r=(13/2,7/3,1/6)$。此时最慢队的初始边际低于其他队不让它分担时的边际，所以必须启用。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+同一严格凸的 $f(r)=r/(\mu-r)$ 在给定平均 $\lambda/m$ 时，$\sum_i f(r_i)\ge m f(\lambda/m)$，且仅在各 $r_i$ 相等时取等。因此每台以概率 $1/m$ 分配，平均停留为 $1/(\mu-\lambda/m)$。这仍只是在固定独立分派模型中的最优。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+全部派给原机时，其边际成本为 $4/(4-3/2)^2=16/25$。新增速率 1 的机器的初始边际为 1，较高，故最优仍把全部任务给原机，保持原停留 $2/5$。若新增速率 2，其初始边际为 $1/2<16/25$；将很小流量转过去会严格降总目标，因而最优平均停留更低。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+记 $C_E=\sum_{i\in E}\mu_i$、$S_E=\sum_{i\in E}\sqrt{\mu_i}$。活跃集固定时 $b=(C_E-\lambda)/S_E$，而 $F(\lambda)=S_E/b-|E|=S_E^2/(C_E-\lambda)-|E|$。求导得 $F'(\lambda)=S_E^2/(C_E-\lambda)^2=1/b^2=\nu$。因此共同边际成本也就是多加入一小单位到达率时最优总占用的边际增加。
+
+</div>
+
+## 第五十五章　公共队的耦合与等待尾部
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+这里 $\rho=1/2$、$\lambda/\mu=3/2$。$N=0,1,2$ 的相对权重为 $1,3/2,9/8$，$N\ge3$ 的总相对权重是 $(3/2)^3/[3!(1-1/2)]=9/8$。归一化分母为 $19/4$，故 $C_3=9/38$、共享平均等待为 $(9/38)/(6-3)=3/38$。拆分平均等待为 $(1/2)/(2-1)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+$C_2=1/3,\rho=1/2$，两边非零等待的指数率分别为 1 和 $1/2$。尾概率比为 $(2/3)e^{-t/2}$。取 $t=0$ 得 $2/3$，指共享的“需要等待”概率是拆分的三分之二，不是每个任务的等待时长都缩成了同一比例。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+拆分系统只有一个非空服务器，所以秩 2 对应空服务器，人数仍为 2。共享系统两台都忙，秩 2 仍让一个任务离开，人数降为 1。如果之前 $N_{\rm sep}=N_{\rm pool}+1$ 且仅拆分的任务离开一次，则两边人数恰好相等，仍未颠倒顺序。这与“相等时拆分离开必伴共享离开”合起来，阻止任一事件越过大小关系。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+稳态中两系统的到达、完成速率均为 $\lambda$，平均停留是平均等待加 $1/\mu$。由 Little 公式，
+$$
+ \mathbb E N_{\rm sep}-\mathbb E N_{\rm pool}
+     =\lambda(\mathbb E W_{\rm sep}-\mathbb E W_{\rm pool}).
+$$
+由（55.1）知 $C_m<\rho$，且共享非零等待的指数率为拆分的 $m$ 倍，（55.2）便给对所有 $t\ge0$ 的严格尾部差。乘 $\lambda>0$ 的尾积分差也严格为正。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+令 $a=m\rho$。$C_m$ 是尾权重 $A=a^m/[m!(1-\rho)]$ 占总权重 $\sum_{j=0}^{m-1}a^j/j!+A$ 的比例。$\rho\uparrow1$ 时前面的有限和收敛到一个有限值，而 $A\to\infty$，故 $C_m\to1$。两平均等待之比为 $m\rho/C_m\to m$。$m=1$ 时一台机器不涉及拆分，两条等待式相同，比例恒为 1，正是同一极限。
+
+</div>
+
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+时隙 $t$ 服务前有 5 件，处理 3 件，故 $W_t=2$。其后 2 件到达，因此 $Q_{t+1}=4$；下一轮再处理 3 件，剩 $W_{t+1}=1$。两次服务之间的到达不会追溯成第一次服务的对象。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+取 $c=1$，边界条件给 $\pi_0=1-\lambda$，且 $B(z)=\pi_0(z-1)$，所以 $\Pi(z)=(1-\lambda)A(z)(z-1)/(z-A(z))$。令 $h=z-1$，$A(z)=1+\lambda h+\lambda^2 h^2/2+O(h^3)$。分母为 $(1-\lambda)h-\lambda^2h^2/2+O(h^3)$，分子为 $(1-\lambda)h(1+\lambda h+O(h^2))$。约掉 $h$ 并取一次项得 $\Pi'(1)=\lambda+\lambda^2/[2(1-\lambda)]$。对实 $z\uparrow1$，导函数的非负级数单调趋于均值，所以该导数即 $\mathbb E Q$。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+$r=-1/2$ 满足 $r^2=1/4$，而 $A(r)=\exp(-(3/2)(4\log(2)/3))=1/4$；它位于单位圆内，且是唯一内根。代入 $u=1/2$，两项均为 $(2-\lambda)/3$。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+下一次服务前为零，当且仅当上次服务后剩余为零且新到达为零；两个事件独立，故 $\pi_0=\mathbb P(Q\le c)e^{-\lambda}$。$Q=c$ 时，服务后确实空了，但恰好用完全部 $c$ 个名额；彼时无剩余队长，不等于有闲置容量。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+可以断定不相容：报告的平均未用容量为 $2\pi_0+\pi_1=0.5$，但平稳流量平衡要求它等于 $2-1.4=0.6$。这一矛盾不能靠调整更大队长处的概率修复，因为当 $Q\ge2$ 时没有未用名额。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+$A(2)=e^{\log2}=2$，于是 $r_\star=2$。有 $B(2)=1-\lambda$，$D'(2)=1-2\lambda$，故 $C=(1-\lambda)/(2\lambda-1)$；分母为正，因为 $\log2=\int_1^2x^{-1}dx>1/2$。尾系数为 $C/(1-1/2)=2C$，所以 $\mathbb P(Q\ge n)=2C\,2^{-n}+O(R^{-n})$。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+在两个首项中，常数都严格正；把余项除以首项后趋于零，因为 $r_\star/R<1$。相邻两项相除都得到极限 $1/r_\star$。这只给大队长处的局部比例；有限 $n$ 的比例仍可不同。比如 $c=1,\lambda=\log2$ 时，若全程是比例 $1/2$ 的几何律，空队概率应为 $1/2$，可真实 $\pi_0=1-\log2$，两者不等。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+由 $c\log(1+u)=(c-\delta)u$，先证明 $u=r_\star-1\to0$（任一固定正 $u$ 的左减右在 $\delta=0$ 时严格负）。再除以正的 $u$ 取得 $\delta=(c/2)u+O(u^2)$，故 $u\sim2\delta/c$。所问是 $1-1/(1+u)=u/(1+u)\sim2\delta/c$。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+首项为正且余项更快衰减，故存在 $n_0$，对 $n\ge n_0$ 有 $(C/2)r_\star^{-n}\le\pi_n\le(3C/2)r_\star^{-n}$。乘上 $e^{sn}$ 后比较几何级数，得到当且仅当 $e^s<r_\star$，即 $s<\log r_\star$ 时有限。等号时通项从某项起至少为 $C/2$，故发散。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+记 $\lambda_1$ 的非平凡正实根为 $r_1>1$，则 $c\log r_1-\lambda_2(r_1-1)=-(\lambda_2-\lambda_1)(r_1-1)<0$。而对 $\lambda_2$，该函数在 1 右侧先严格正，越过唯一非平凡根以后才负，所以其根位于 $(1,r_1)$。这里完全只用了分母的方程；边界概率会改变首项系数，不参与这一速率比较。
+
+</div>
+
+
+## 第五十八章　忙期何时才结束：从首达路径算到精确尾部
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+前三个 Catalan 数为 $1,1,2$，故概率依次是 $q,\ pq^2,\ 2p^2q^3$。临界 $p=q=1/2$，对应 $1/2,1/8,1/16$。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+级数的常项为一、没有一次项，故 $f_B(0+)=\mu$，$f'_B(0+)=-\mu(\lambda+\mu)$。如果是指数分布，初始密度值就等于其率，率必为 $\mu$，导数必为 $-\mu^2$。只要 $\lambda>0$，两条导数不一致，故排除指数分布。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+从二先到一，再从一到零。忙时的转移速率不随正的队长变，故第一段相当于整体将队长减去一的首次到零过程；第二段由强马尔可夫性质独立同分布。变换为 $\phi(s)^2$。二次方程在 $s=0$ 求导给 $-\phi'(0)=1/(\mu-\lambda)$，两段期望相加得 $2/(\mu-\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+一条有限首达路径有 $k$ 次上跳和 $k+1$ 次下跳，原概率比交换后的概率多出一个固定倍率 $q/p=\mu/\lambda$。两模型等待时钟率同为 $\lambda+\mu$，交换后的模型一定到零。对所有首达路径相加，原过程到零概率为 $\mu/\lambda$；再除以该概率，条件忙期正是交换速率后的次临界忙期律。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+首跳消耗一次，若向上再需两段独立的到下一级过程，故 $\varphi(z)=z[q+p\varphi(z)^2]$。对 $z<1$ 求导，单调令 $z\uparrow1$，由 $\varphi(1)=1$ 得 $\mathbb E J=1/(1-2p)=1/(q-p)=(\lambda+\mu)/(\mu-\lambda)$。给定步数，期望等待总时间为 $J/(\lambda+\mu)$，故 $\mathbb E B=1/(\mu-\lambda)$。
+
+</div>
+
+## 第五十九章　随机挑一个繁忙时刻，看到的忙期为什么长得多
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+$\gamma=(1-0.9)^2=0.01$，繁忙比例为 $0.81$，$\mathbb EB=1/0.19=100/19$。令 $H(s)=\sqrt{(\lambda+\mu+s)^2-4\lambda\mu}$，由 $-\phi'=\phi/H$ 得 $\phi''(0)=1/\varepsilon^2+(\lambda+\mu)/\varepsilon^3=2\mu/\varepsilon^3$。所以 $\mathbb E\widetilde B=\mathbb E B^2/\mathbb EB=2\mu/\varepsilon^2=20000/361$，约 $55.4$，明显大于普通的约 $5.26$。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+$\mathbb EG=1/2,\ \mathbb E G^2=3/4$；$\mathbb E U=\mathbb E(1-U)=1/2$，两边缘均值都是 $1/4$。乘积均值 $\mathbb E[U(1-U)]\mathbb EG^2=(1/6)(3/4)=1/8$，故协方差为 $1/8-1/16=1/16$。此处计算的是极限律，若要把这个协方差作缩放前矩的极限，还需额外的矩收敛证据。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+给定均匀比例，Gamma 变换给边缘 Laplace 变换 $\int_0^1(1+su)^{-1/2}du=2/(\sqrt{1+s}+1)$。在 $(x,y)=(UG,(1-U)G)$ 下，$G=x+y$、$U=x/(x+y)$，逆变换雅可比绝对值 $1/(x+y)$，所以联合密度为 $e^{-(x+y)}/[\sqrt\pi(x+y)^{3/2}]$，$x,y>0$。同分布来自均匀切分的对称，联合并不分解为乘积，例如上一题已得到正协方差。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+因为 $\sqrt\gamma/\varepsilon\to1/(2\sqrt\mu)$，
+$$
+\frac{\Pr(\gamma B>a)}{\varepsilon}\longrightarrow
+\frac{1}{4\sqrt\pi\,\mu}\int_a^\infty z^{-3/2}e^{-z}\,dz.
+$$
+普通忙期的门槛概率本身趋零。时间抽样的门槛概率却趋于 $\Pr(G>a)>0$，因为 Gamma 分布在 $a>0$ 连续且上侧有正质量。两种抽样用同一个门槛，得到的概率量级也不同。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+临界忙期尾为 $t^{-1/2}$ 阶，因此 $\mathbb EB$ 无穷大，长度加权测度没有有限的归一因子。不能用临界的忙期直接构造同一种平稳时钟抽样条件律。普通忙期仍然几乎必然结束，因为对称嵌入游走从一最终命中零，只是极端等待令均值发散。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+条件于 $B_i$ 时协方差零、均值分别为 $\lambda_1B_i,\lambda_2B_i$。全协方差公式给两计数协方差为 $\lambda_1\lambda_2\operatorname{Var}(B_i)$。若服务时长确定，则这对计数独立；若某个到达率为零，也一方恒定从而独立。反之若两率正且时长方差正，协方差正，不能独立。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+首个服务的同站直接后代均数为 $\lambda_i b_i=\rho_i$；一般分枝第 $k$ 代期望人数为 $\rho_i^k$，每人平均服务长度为 $b_i$（是否属于该代先于该人服务时长决定）。求和得 $EL_i=b_i/(1-\rho_i)$。另一站的外部 Poisson 流在这个独立忙期中期望 $\lambda_j b_i/(1-\rho_i)$ 人。只用 $b_i$ 会遗漏穷尽规则继续服务同站到达所消耗的附加时间。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+指数变换 $\beta_i(u)=\mu/(\mu+u)$ 使 $\pi$ 满足
+$\lambda_i\pi^2-(\mu+\lambda_i+u)\pi+\mu=0$。
+在 $u=0$ 时正确根必须为一，而另一根是 $\mu/\lambda_i>1$，因此对 $u\ge0$ 取小根
+$$
+ \pi_i(u)=\frac{\mu+\lambda_i+u-\sqrt{(\mu+\lambda_i+u)^2-4\lambda_i\mu}}{2\lambda_i}.
+$$
+将 $u$ 换成 $\lambda_j(1-z_j)$ 即得所求；同站成分为零，所以没有 $z_i$。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+客户在首段切换后已到达站二，开门时计入站二，随即触发一段忙期。站二清空后它不再算第二区待服务者，却可能通过这段忙期为第一队产生新到达。$g_1(\mathcal V_2(z))$ 正是让切换时产生的两类移入参与站二替换。若只用 $g_1(z)$，就把该客户直接带到下轮观察时点，而没有服务及停止前的替代。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+按题设行列顺序，
+$$
+ M_1^{\mathrm g}=\begin{pmatrix}\rho_1&\lambda_2 b_1\\0&1\end{pmatrix},\qquad
+ M_1^{\mathrm e}=\begin{pmatrix}0&\lambda_2 b_1/(1-\rho_1)\\0&1\end{pmatrix}.
+$$
+门控时每位客户只服务一次，同站和外站的新到达都继承到访问末尾；穷尽时本站留下零，外站到达按整个忙期平均计。第二行表示原来就在站二的人，此段没轮到他们，每个原样保留为一名站二客户。
+
+</div>
+
+## 第六十一章
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+$M_1$ 的第一行为 $(\lambda_1 b_1,\lambda_2 b_1)$、第二行为 $(0,1)$。$M_2$ 的第一行为 $(1,0)$、第二行为 $(\lambda_1 b_2,\lambda_2 b_2)$。故 $M_2b=(b_1,\rho b_2)^\top$，再乘 $M_1$ 后第二项保持为 $\rho b_2<b_2$，第一项至多 $(M_1b)_1=\rho b_1<b_1$。在题设数值中，
+$$
+ M_1M_2=\begin{pmatrix}5/16&1/16\\1/4&1/4\end{pmatrix},
+ \qquad c=\max\{6/16,1/2\}=1/2.
+$$
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+每个开门客户在另一站的平均后代是 $(1/4)/(3/4)=1/3$，本队后代零。因此
+$$
+ M_1M_2=\begin{pmatrix}1/9&0\\1/3&0\end{pmatrix},\qquad
+ d=(1/4,1/4)M_2+(1/4,1/4)=(7/12,1/4).
+$$
+令 $m_*=(x,y)$，由 $m_*=m_*M+d$ 得 $y=1/4$，$x=x/9+1/12+7/12$，所以 $x=3/4$。切换均值和为二，总负荷 $1/2$，故平均轮长为四。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+第二站无外部到达，且穷尽访问后没有任何留存，于平稳截面第二队恒为空。从站一清空到下一次到站一，只有两段切换，无第二站服务；这段时间独立于随后的第一站 Poisson 增量，给定时长后计数为参数 $\lambda_1(S_1+S_2)$ 的 Poisson。本轮站一访问时的同站到达都在当轮被穷尽服务，不会留到清空之后。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+$\rho=1$ 时，门控的访问行有总工作量 $b_i$，穷尽的访问行因 $\rho-\rho_i=1-\rho_i$ 也给 $b_i$；另一行原样保持。因此 $M_1b=M_2b=b$，有 $Mb=b$。若平稳均值有限，$m_*=m_*M+d$，右乘 $b$ 得 $m_*b=m_*b+db$，与 $db>0$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+在平稳的无限移入构造上与只留下年龄 $0,\ldots,K-1$ 批次的输出耦合。两状态不同的必要条件是至少有一个年龄不小于 $K$ 的客户后代仍存，故用最小正工作量与 Markov 界得概率至多
+$\sum_{k\ge K} dM^k b/\min_i b_i\le (db)c^K/[(1-c)\min_i b_i]$。
+这是总变差上界，不需要观察或实际生成被忽略的批次；利用其平均后代衰减即可确定截断误差。
+
+</div>
+
+
+## 第六十二章
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+代入（62.1）对应的参数可得 $\pi_0=1/2,\ \pi_1=1/3,\ r=1/3$。几何尾给 $P(Q\ge3)=\tfrac12(\tfrac13)^2=1/18$；均值为 $(1/4)(3/4)/(1/2-1/4)=3/4$。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+第一种正向槽的平稳概率为 $\pi_0\lambda$，反向从 1 出发，有服务、无到达，概率为 $\pi_1\mu(1-\lambda)$，二者相等。第二种为在非空状态下一来一去，正反的概率都为 $\pi_3\lambda\mu$，队长始终为 3。若只记录队长不变，它又可能表示既没服务也没到达，这两个标记对后续网络输出不等价。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+空队不能服务，故 $P(D_0=1)=0$，此后 $Q_1=A_0$。第二槽有离开要求 $A_0=1$ 且 $S_1=1$，概率为 $\lambda\mu$。这里起点不是 $\pi$，缺少输出定理建立独立性所用的平稳初值条件。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+$D_t=1$ 意味 $Q_t>0$；服务机会独立，故此时 $Q_t$ 服从截断到正整数的几何队长律，均值 $1/(1-r)$。而 $Q_{t+1}$ 与 $D_t$ 独立，均值仍为 $E_\pi Q=(\lambda/\mu)/(1-r)$。两者之差为 $(1-\lambda/\mu)/(1-r)=1-\lambda$，也可由本槽净减少 $1-A_t$ 直接核对。离开事件在前一读数中保证非空，在后一读数中却与队长独立。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+递推变为 $Q_{t+1}=(Q_t+A_t-S_t)^+$。非空时的上下概率不变；但从零点跳到 1 需要有到达且没有服务机会，概率为 $\lambda(1-\mu)$。因此从零起的相邻概率比也为 $r$，整个分布是 $\pi_k=(1-r)r^k$，空队概率为 $1-r$，不再是 $1-\lambda/\mu$。改变的是刚到顾客能不能占用当槽服务。
+
+</div>
+
+## 第六十三章
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+乘积律给两个单站的空概率为 $1/2$、$2/3$，故同时空的概率是 $1/3$。两个队长的均值分别为 $3/4$、$3/8$，总均值 $9/8$。除以吞吐率 $1/4$，按 Little 恒等式得到平均逗留长度 $9/2$ 槽。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+$A_{i+1,t}=D_{i,t}$，且 $E[Q_{i,t}D_{i,t}]=\mu_i E Q_{i,t}$，因为 $Q$ 为零时乘积本就为零。离开均值为 $\lambda$，故协方差是 $(\mu_i-\lambda)E Q_{i,t}=\lambda(1-\lambda)$。换成 $Q_{i,t+1}$ 后，定理 62.2 已给与本次离开标记独立，协方差为零。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+有 $a_1=0,d_1=1,a_2=1,d_2=0$，新状态 $(0,1)$。倒放从 $(0,1)$ 开始，站 2 的反向外部到达为 $d_2=0$，反向离开为 $a_2=1$；进入站 1 的反向到达为 $d_1=1$，反向离开为 $a_1=0$，于是回到 $(1,0)$。正向站 2 服务时其槽初为零，这次从站 1 过来的人只在槽末登记。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+第一次在槽末送一人到站 1，下一槽只让站 1 服务，下一槽只让站 2 服务，便在线末让一人到站 3。保持站 3 不服务，重复这三个时隙把第二人也送到站 3。最后单独安排一槽外部到达且全站不服务，即为 $(1,0,2)$。未指定的外部到达全部取零；每个指定标记在假设下都具有正概率。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+连续 $k$ 次成功由末站独立输出给 $\lambda^k$；最后一槽结束的队长向量独立于这段输出历史，同时其边缘为空的概率为 $\prod_{i=1}^m(1-\lambda/\mu_i)$。所求是
+$\lambda^k\prod_{i=1}^m(1-\lambda/\mu_i)$。这里的独立是结尾状态与历史的独立，不是所有中途状态都与输出无关。
+
+</div>
+
+## 第六十四章
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+$\rho=1$，平均空闲 $1/\lambda=2$，平均忙期 $2(e-1)$，周期 $2e$，平稳空闲比例 $e^{-1}$。忙的概率是 $1-e^{-1}$，而 $\rho$ 是平稳在服的平均任务数，可超过一；这里恰等于一也不表示没有空闲。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+从启动忙期的任务算起，要求前 $k+1$ 个连续到达的服务长都至少 $b$，且它们之间的 $k$ 个到达间隔各在 $[b/4,b/2]$。这些条件都有正概率，因标记和间隔独立，交事件也有正概率。所有这批服务相互接上，最后一个任务的到达已离首个至少 $kb/4$，它还要服务至少 $b$；取足够大的 $k$ 可超过任意给定长度。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+遇到首个超过 $a$ 的间隔就结束，一个忙期的服务件数为「这个大间隔」在序列中的位置，故在 $1,2,\ldots$ 上是参数 $e^{-\lambda a}$ 的几何分布。$B=a$ 等价于没有小间隔，概率也为 $e^{-\lambda a}$。变换式代入 $\lambda=a=s=1$，给 $\widehat B(1)=2/(e^2+1)$。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+$\bar G(t)=e^{-\mu t}$，积分为 $(1-e^{-\mu t})/\mu$。于是 $p_0(t)=e^{-\rho}\exp(\rho e^{-\mu t})$，$\rho=\lambda/\mu$。把指数展开成非负级数即可逐项积分：
+$$
+P(s)=e^{-\rho}\sum_{k=0}^\infty\frac{\rho^k}{k!(s+k\mu)}.
+$$
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+$\int_0^t\bar G(v)dv=\mathbb E\min(S,t)$。因为 $s\mapsto\min(s,t)$ 凹，混合服务的积分不超过固定服务，且在 $t\in(1/2,3/2)$ 严格较小。故混合的 $p_0(t)$ 到处不小，且在该开区间严格更大。混合的 $P(s)$ 对所有 $s>0$ 严格更大，代入变换式得其 $\widehat B(s)$ 也严格更大，因此分布不同。但两者都 $\mathbb ES=1$，故平均忙期同为 $(e^\lambda-1)/\lambda$。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+$\rho=1$，所以 $p_0(t)=e^{-1}\exp(e^{-t})$ 和 $c=e^{-1}$。因此 $\mathbb P(Z_i>t)=(\exp(e^{-t})-1)/(e-1)$。$N$ 的均值为 $1/c=e$。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+只有 $0<t<1$ 的部分对积分有贡献，$\int_0^1(e^{-t}-e^{-1})dt=1-2/e$。故 $\mathbb E B^2=2e^2-4e$，减 $(e-1)^2$ 得方差 $e^2-2e-1$。剩余均值为 $(e^2-2e)/(e-1)$。最后一项的分母是平均忙期 $e-1$；观察已经给定系统忙，无需纳入空闲的时间。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+$\mathbb ES=\int_0^1 1\,dt+\int_1^\infty t^{-3/2}dt=3$，故 $\rho=1,c=e^{-1}$，平均忙期 $\beta_B=3(e-1)$。尾部为 $\mathbb P(B>t)\sim e\,t^{-3/2}$，以及 $\mathbb P(R>t)\sim 2e/[3(e-1)]\,t^{-1/2}$。服务和忙期均值有限，剩余忙期均值发散。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+在长度为 $b$ 的忙期内，年龄大于 $x$ 且余长大于 $y$ 的时刻长度为 $(b-x-y)_+$，周期时间加权给公式。记共同边缘尾为 $F(t)=\mathbb E(B-t)_+/\beta_B$；独立当且仅当 $F(x+y)=F(x)F(y)$。$F$ 连续，$F(0)=1$，且该等式下不可能在某有限正点取零（不断对半会与零处连续性矛盾）。因此 $F(t)=e^{-at}$，$a>0$，由对数加性和连续性知。再用右导数 $F'(t+)=-\mathbb P(B>t)/\beta_B$ 和 $F'(0+)=-1/\beta_B$，得到 $a=1/\beta_B$ 且 $B$ 本身为指数分布；反过来指数 $B$ 直接满足这个乘积式。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+若长服务概率为 $p$，解 $1/2+p(2L-1/2)=1$ 得 $p=1/(4L-1)$，确在 $(0,1)$。二阶矩至少为 $4L^2/(4L-1)\ge L$。所有系统 $\rho=1$，故 $\beta_B=e-1$ 相同；但 $\mathbb E B^2\ge e\,\mathbb ES^2\ge eL$，于是 $\mathbb ER\ge eL/[2(e-1)]$ 随 $L$ 无界。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**解 66.1。** $\rho=2/3$，指数到达的变换为 $2/(2+s)$。方程 $\sigma=2/[2+3(1-\sigma)]$ 的内部根为 $2/3$（另一根为一）。$r=3(1-2/3)=1$，日历空闲概率 $1-\rho=1/3$，平均逗留时间 $1/r=1$。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**解 66.2。** $\rho=1/2$，$\sigma=e^{-2(1-\sigma)}$。在 $0.20$ 处，$e^{-1.6}-0.20>0$；在 $0.21$ 处，$e^{-1.58}-0.21<0$，故 $0.20<\sigma<0.21$。到达时空闲概率介于 $0.79$ 与 $0.80$，而日历空闲概率为 $0.5$。到达安排有规律，不能用日历空闲概率代替到达者的观察。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**解 66.3。** $r=2(1-0.7)=0.6$。几何分布的平均到达前人数为 $0.7/0.3=7/3$，平均等待时间为 $0.7/0.6=7/6$，平均逗留时间为 $1/0.6=5/3$。日历平均队长为 $0.6/0.3=2$，且 $2=\rho\mu\cdot(5/3)$，满足 Little 恒等式。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**解 66.4。** 尾概率相减给 $\Pr(Q=0)=1-\rho$、$\Pr(Q=k)=\rho(1-\sigma)\sigma^{k-1}$ 对 $k\ge1$。到达人数的零点质量是 $1-\sigma$，正整数质量是 $(1-\sigma)\sigma^k$；只要 $\rho=\sigma$ 全部相等。若整个分布相等，其零点质量必须相等，也推出 $\rho=\sigma$。这只是分布相等的条件，不能仅凭这个等式认定到达间隔为指数分布。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**解 66.5。** 由严格凸性，$F(z)>F(1)+F'(1-)(z-1)$ 对 $z<1$ 成立。这里 $F(1)=0$、$F'(1-)=\mu m-1\le0$，且 $z-1<0$，所以右端非负，$F(z)>0$。在 $z=0$ 也直接有 $\varphi(\mu)>0$。若把 $\sigma=1$ 代入概率质量 $(1-\sigma)\sigma^k$，每个有限整数的质量都为零，全体整数质量和也为零，不能成为概率。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**解 67.1。** 对指数间隔的随机变量，严格 Jensen 给 $\mathbb E e^{-sA}>e^{-sm}$ 对 $s>0$ 成立；后者正是确定间隔的 Laplace 变换。命题 67.1 的根比较因此为严格不等式，确定间隔的 $\sigma$ 更小。平均到达前人数是 $\sigma/(1-\sigma)$，随 $\sigma$ 严格增大，故确定到达间隔的平均队长更短。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**解 67.2。** 两者都有 $m=2,\mu_c=1/2$。确定间隔的 $m_2=4$，故比率 $\delta/\eta$ 趋于 $2m^2/m_2=2$，$\eta T$ 的极限速率为 $\mu_c\cdot2=1$。指数间隔的二阶矩为 $8$，比率趋于一，$\eta T$ 的极限速率为 $1/2$。同平均间隔下，间隔波动增大使临界附近等待也增大。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**解 67.3。** $m=(1+3)/2=2$，$m_2=(1+9)/2=5$，方差为一，故 $c_a^2=1/4$。根的比率趋于 $2/(1+1/4)=8/5$，临界服务速率 $1/2$ 乘这一比率后得到逗留时间极限速率 $4/5$。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**解 67.4。** $\alpha=3/2$ 时 $m=3,\mu_c=1/3,C_\alpha=\Gamma(1/2)/(1/2)=2\sqrt\pi$。例 67.3 的式子成为 $\delta\sim(\eta/(2\sqrt\pi(1/3)^{3/2}))^2=27\eta^2/(4\pi)$。此处 $\mu\delta/\eta\to0$，故 $\eta T$ 的指数速率趋于零，在任何有限范围内的概率都趋于零。要有普通非退化极限，可以用 $\delta T$ 或相应的常数倍 $\eta^2 T$。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**解 67.5。** 对 $x\ge0$，$\Pr(\eta Q>x)=\Pr(Q\ge \lfloor x/\eta\rfloor+1)=\rho\sigma^{\lfloor x/\eta\rfloor}$。当 $\eta\to0$，$\rho\to1$，$\log\sigma=\log(1-\delta)\sim-\delta$，且 $\delta/\eta\to2m^2/m_2$。于是尾概率趋于 $\exp(-2m^2x/m_2)$，即 $\eta Q$ 的极限为速率 $2m^2/m_2$ 的指数分布。
+
+</div>

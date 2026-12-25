@@ -25,6 +25,12 @@
 17. [周期点晶格的 Bloch 波、带边与带隙](17_periodic_point_comb_and_bloch_band_edges.md)
 18. [周期点作用的自伴算子、Bloch 截断与谱隙 Green 核](18_periodic_point_operator_selfadjoint_spectrum_and_green_gaps.md)
 19. [周期点晶格的单调谱带与积分态密度](19_periodic_point_bands_monotone_dispersion_and_integrated_density.md)
+20. [周期链只改一个点，为什么会多出一个局域振型](20_lattice_green_function_and_single_defect_bound_state.md)
+21. [两个缺陷靠得太近时，为什么可能只剩一个束缚态](21_two_lattice_defects_parity_threshold_and_splitting.md)
+22. [主链没有断，为什么接上一个旁支就能让透射归零](22_side_coupled_impurity_and_fano_transmission_zero.md)
+23. [两个旁支之间为什么反而能全通过，暗态又藏在哪里](23_multi_mode_side_graph_dark_states_and_perfect_transmission.md)
+24. [每个格点只散射一点，为什么一条随机链会几乎不透射](24_random_lattice_transfer_growth_and_exponential_transmission.md)
+25. [只把无序格点两两绑在一起，为什么会出现一个全透射的能量](25_random_dimer_resonance_and_exact_finite_transparency.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +43,9 @@
 第十四章从探头时间质心提取反射相位导数；第十五章以波数 Wronskian 区分停留量、自由参照与端点干涉。
 
 第十六章用同一胞元的转移矩阵幂区分有限周期段的共振、指数衰减和带边行为；第十七章求排斥点晶格的允许带、带隙及它们与有限透射的关系。
+
+第二十章改用离散链，先从自由 Green 核求单缺陷束缚态；第二十一章把两个缺陷分解为同相和反相通道，求反相门槛和远距离的能量分裂。
+
+第二十二章算出离散主链在旁支共振处的全反射和弱耦合凹口尺度；第二十三章用投影谱分解刻画完全透明点与带内暗态，并区分合并极点的透射极限。
+
+第二十四章把有限格点链的透射与转移矩阵范数相联，并用独立二值无序核对正 Lyapunov 指数；第二十五章用完整二聚单元的精确共振区分全透射、有界、幂次衰减和指数衰减。

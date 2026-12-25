@@ -1515,3 +1515,459 @@ $$
 最优残差恒零给 $\sigma_*^2=0$。交叉拟合本身无偏，由（34.5），其平方风险不超过 $(1/n)\sum_{j=1}^J r_j$。$J$ 固定且每个 $r_j\to0$，故有限和也趋零。因此平方风险确为 $o(1/n)$，相应归一化误差 $\sqrt n(\widehat\mu_J-\mu)$ 在 $L^2$ 中趋于零。
 
 </div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+两种提议的均匀混合为 $(1/2,1/2)$，所以 $h=(2,2)$。每组均值均为二，组内和组间方差皆为零。固定标签数与随机选标签在这里都从每一次抽样精确得到 $I=2$；「固定比随机方差小」可以取等号。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+此时 $h=(2,-2)$，两组均值是 $-1,1$，二阶矩都是四，所以组内方差都是三。真实积分为零，随机混合的单预算方差是四，固定混合是三。若只除各自密度，组内均值都为零，二阶矩各是 $1/(1/4)+1/(3/4)=16/3$，故单预算方差为 $16/3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+仍有 $h=(2,0)$，$m_1=3/2,m_2=1/2$，全部等权的期望为 $(2m_1+m_2)/3=7/6$，故偏差为 $1/6$。两组方差都是 $4(3/4)(1/4)=3/4$。分别求各组均值，再给各组 $1/2$ 权重的方差为 $(1/4)(3/4)(1/2+1)=9/32$，此时恰好无偏。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+写 $\sum_j\alpha_j\sigma_j=\sum_j(\alpha_j\sigma_j/\sqrt{n_j})\sqrt{n_j}$，用 Cauchy–Schwarz，得方差至少 $(\sum_j\alpha_j\sigma_j)^2/n$。等号要求 $n_j$ 与 $\alpha_j\sigma_j$ 成比例，故 $n_j=n\alpha_j\sigma_j/\sum_i\alpha_i\sigma_i$。如果实际比例还定义分母，那么 $h$ 随 $n_j$ 变化，$\sigma_j$ 就不是固定常数，不能直接应用这次优化。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+第 $j$ 组总是给出常值 $c_j/\alpha_j$，因为在该支撑 $q_\alpha=\alpha_jq_j$。固定设计方差为零；随机设计的单预算方差为 $\sum_j c_j^2/\alpha_j-(\sum_j c_j)^2$。它是标签下常值组均值的方差，恰在所有 $c_j/\alpha_j$ 一样时为零。只除各自密度时每组权重变成 $c_j$，平均的期望是 $\sum_j\alpha_jc_j$；它恰在 $\sum_j(1-\alpha_j)c_j=0$ 时碰巧等于真值。在 $g$ 非负且至少两个权重均为正时，这个等式要求所有 $c_j=0$；有符号时也可能因抵消而成立。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$B$ 的无约束理想分布在第一点赋概率 $2/3$，不可行；$B(p)=4/p+1/(1-p)$ 在 $[4/5,9/10]$ 单调增加，最小权重为 $(1,0)$。在这个点 $B=4/(4/5)+1/(1/5)=10$，且 $d_1=B$。另有 $d_2=4(9/10)/(4/5)^2+(1/10)/(1/5)^2=65/8\le10$，满足最优证书。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+在 $S$ 上，前两个提议对 $q_\alpha$ 的总贡献是 $(\alpha_1+\alpha_2)q_1|_S$。这个总权重不变就不改变 $B$，而 $I$ 与权重无关，故风险也不变。如果某个最优解在这两者上合计有正权重，则可以在两者间连续搬移，给出多个不同最优权重。若其合计权重为零，就不能从相同这一事实直接推出最优解不唯一。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$q_\epsilon=(1-\epsilon/2,\epsilon/2)$，所以 $B(q_\epsilon)=1/(1-\epsilon/2)+2/\epsilon$。$q_0$ 不覆盖第二点，其二阶矩作无穷；$B(q_D)=4$。因为 $1-\epsilon/2\ge\epsilon/2$，总二阶矩至多 $4/\epsilon$，与（36.4）一致。$\epsilon\downarrow0$ 时第一项有界，主阶为 $2/\epsilon$，来自原提议漏掉的点。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+若第二种提议得到 $k$ 个名额，第一点的概率为 $p=1/10+(8/10)(k/8)$；九种可能值为 $1/10,2/10,\ldots,9/10$。随机二阶矩严格凸，连续极小点为 $3/4$，只需比较 $p=7/10,8/10$，得到 $340/21<65/4$，故取 $p=7/10$，即 $\alpha_2=3/4$。固定设计只需比较夹住 $\sqrt3/(1+\sqrt3)$ 的 $p=6/10,7/10$；（36.5）中的正括号依次为 $15/2<160/21$，故取 $p=6/10$，即 $\alpha_2=5/8$。两种设计在同一整数网格上的最优权重也确实不同。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+给定先导数据，随后抽样是固定参数 $\widehat\alpha$ 下的随机混合，条件均值一律为 $I$，条件方差为 $(B(\widehat\alpha)-I^2)/n$。全期望给无偏性；全方差给 $\operatorname{Var}(\widehat I)=(\mathbb E B(\widehat\alpha)-I^2)/n$。由于条件均值恒定，没有另外的组间均值方差。仍要控制 $\mathbb E B$，以免少数先导结果给出非常不稳的提议。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$Nw=(2,1,1)$ 全部是整数，故 $a=(2,1,1)$、$R=0$。复制数确定地为 $(2,1,1)$，对每个 $f$ 都有 $\widehat\mu=(2f_1+f_2+f_3)/4=\mu$，所以条件方差为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+按原本权重取一次的均值是 $5/2$，二阶矩为 $(1/2)4+(3/10)25=19/2$，多项重抽平均的方差为 $[(19/2)-(25/4)]/4=13/16$。残差重抽的平均值取 $9/4,14/4$，概率为 $4/5,1/5$，所以均值为 $5/2$、方差为 $(4/5)(1/5)(5/4)^2=1/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+第一层 $[0,1/2)$ 内的取值为等概率的 0 与 1，方差 $1/4$；第二层一直为 1，方差为零。因此分层平均值的条件方差为 $(1/4)/2^2=1/16$。多项重抽每次取 1 的概率为 $3/4$，平均方差是 $(3/4)(1/4)/2=3/32$。噪声只来自第一层跨过阶梯的位置。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+写 $C_i=a_i+\sum_{\ell=1}^R\mathbf1\{I_\ell=i\}$。同一次抽签中，两个不同类别指示不能同时为一，协方差为 $-\rho_i\rho_j$；不同次独立，协方差加起来为 $-R\rho_i\rho_j$。确定值 $a_i$ 在条件分布下不波动，既不产生方差，也不和随机抽签产生协方差。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+条件均值是 $\mu$，因此重抽后偏差依然为 $\mathbb E\widehat\mu-\nu=b$。对目标 $\nu$ 的均方误差为 $b^2+\operatorname{Var}(\mu)+\mathbb E[\operatorname{Var}(\widehat\mu\mid x,w)]$。其中最后一项才是这轮重抽能影响的量。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$V=1/4$ 时所有取样点在各层的前四分之一处，两个跨段的后一层都在零值的半层里，故四个值是 $(0,0,0,0)$。$V=3/4$ 时两个后一层都落在值 1 的半层，取 $(0,1,0,1)$，两个积分分别为 $0$、$1/2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+每一对的理想复制数为 $(3/2,1/2)$，确定分配是 $(1,0)$，留下 $m=N/2$ 个名额。所有残余权重为半个名额，所以值 0 与值 1 在残余抽签中各占一半。方差为 $R(1/4)/N^2=1/(8N)$，恰与本例独立分层的方差相同；这不是二者总相同的断言。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+排序后 $g$ 在 $[0,3/4)$ 为零、在 $[3/4,1)$ 为一。若 $N$ 是 4 的倍数，跳点就在两层之间，取一的次数恒为 $N/4$。若 $N=4k+2$，值 1 的区间含 $k$ 个完整分层与额外半层；因此次数为 $k$ 或 $k+1$，各以概率 $1/2$ 出现，平均值方差是 $1/(4N^2)$。两个尺度的差别只来自改变了排列。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+前三层一定命中，第四层的前 $0.02$ 长度属于该区间，是层长 $0.1$ 的五分之一。故次数为 $3$（概率 $4/5$）或 $4$（概率 $1/5$），比例的方差为 $(4/5)(1/5)/10^2=1/625$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+按序有 $\sum_{i=1}^{p-1}|f(x_{i+1})-f(x_i)|\le L\sum_{i=1}^{p-1}(x_{i+1}-x_i)=L(x_p-x_1)\le L(b-a)$。带入系统重抽的确定界即得结论。排序是同时置换 $(x_i,w_i)$，而 $\sum_i w_i f(x_i)$ 与各项的记账次序无关，只是累计区间的排列被改变了。
+
+</div>
+
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+边的提议流 $F=(2/3)(1/4)=1/6$，$G=(1/3)(3/4)=1/4$，真比率 $G/F=3/2$。MH 两方向接受率为 $1,2/3$，实际来回流均为 $1/6$。Barker 两方向为 $3/5,2/5$，实际来回均为 $1/10$。两者都平衡，但通行量不同。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+两者平稳单步方差皆为 $(1/5)(4/5)=4/25$。MH 的长期放大因子 $(1-1/4)/(1+1/4)=3/5$，故长期方差 $12/125$。Barker 的放大因子为 1，仍是 $4/25$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$I-P_\eta=\eta(I-P)$，所以 $\sigma_{P_\eta,f}^2=(\sigma_{P,f}^2+\langle g,g\rangle_\pi)/\eta-\langle g,g\rangle_\pi=\sigma_{P,f}^2/\eta+(1/\eta-1)\operatorname{Var}_\pi f$。当 $f$ 非常值且 $\eta<1$ 时严格增大，等于每单位迭代少执行了能够跳转的一部分步骤。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+令 $\Phi_P(h)=2\langle g,h\rangle_\pi-\langle h,(I-P)h\rangle_\pi$，$h_P$ 为它的唯一极大点。两方差相等时，$\Phi_P(h_P)\le\Phi_Q(h_P)\le\Phi_Q(h_Q)$ 的两端相等，故 $h_P=h_Q$，且 $(I-P)$ 与 $(I-Q)$ 在此向量上的能量差为零。该差是非负系数乘边上平方差的和，凡 $P(x,y)>Q(x,y)$ 的边，平方差必须为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+平均离开概率的差是 $\sum_x\pi(x)\sum_{y\ne x}[P(x,y)-Q(x,y)]$，逐项非负且 $\pi(x)>0$。若总和为零，所有非对角项相同，由行归一化，对角也相同。缺少逐边序时，平均值相同仍可能是部分边增、其他边减；不同读数对这些边敏感的程度不同，无法从平均值直接给 Peskun 序。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+正向第一关必过、第二关以 $1/8$ 的概率通过，故正向总概率 $1/8$。反向第一关为 $1/2$、第二关必过，故反向为 $1/2$。二者之比 $(1/8)/(1/2)=1/4$。原 MH 正向为 $1/4$、反向为 1，两方向逐边都比延迟接受大。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+比较 $4b/5$ 与 $(13/5)(1+3b/20)$，后者较小恰当 $(41/100)b>13/5$，即 $b>260/41$。$b=4$ 时原法系数 $16/5=3.2$、延迟法 $104/25=4.16$，原法较省。$b=20$ 时原法 16、延迟法 $52/5=10.4$，延迟法较省。两者都还须乘同一个 $\operatorname{Var}_\pi f$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+按实际平稳起步频率加权，通过率为 $(3/4)(1/5)+(1/4)(9/10)=3/8$，所以平均每步成本 $1+8(3/8)=4$。简单平均两个状态的通过率会把它们各当成出现一半，与给定的平稳概率不符。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+状态 1 在长期步数中占 $1/2$，每次发起步占用 3 时间单位；状态 0 在步数中也占 $1/2$，每次只花 1 单位。按持续时间加权的状态 1 比例是 $(3/2)/(1/2+3/2)=3/4$，不是 $\pi(1)=1/2$。按完成步数等权才给后一目标。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+代理常数和对称提议给 $\widetilde r=1$，第一关从不拒绝。第二关是 $\min(1,r)$，故所得核正是原 MH，长期方差一样；每步都支付真实评价，新增代理成本只会提高平均步成本。在这些前提下，两层没有节省。
+
+</div>
+
+
+## 第四十一章　对数凹密度的切线，怎样变成会自己变紧的提议
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$H(x)=1/2-|x|$，故 $M=2e^{1/2}$，目标积分 $Z=\sqrt{2\pi}$，总接受概率为 $\sqrt{\pi/(2e)}$。下弦在 $[-1,1]$ 上为 $-1/2$，其余为 $-\infty$，所以通过下包络直接接受的概率为 $\int e^L/M=2e^{-1/2}/(2e^{1/2})=e^{-1}$。尚未通过下包络的候选，还可能通过真正目标所给的接受门槛。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+当 $s\ne0$ 时，分布函数是 $(e^{s x}-e^{s a})/(e^{s b}-e^{s a})$。若 $U$ 均匀于 $(0,1)$，反解得 $X=s^{-1}\log[(1-U)e^{s a}+Ue^{s b}]$，$s$ 为负也成立。$s=0$ 时密度为常数，直接取 $X=a+U(b-a)$；这也是上述式子的零斜率极限。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$h'(x)=(\kappa-1)/x-c$。当 $\kappa>1$ 时，$h$ 凹，在大于 $(\kappa-1)/c$ 处选一个切点即可给出负的右尾斜率；左端为有限的零，不需正斜率。$\kappa=1$ 时目标本身就是指数核，任一切线等于目标。$0<\kappa<1$ 时 $h''(x)=-(\kappa-1)/x^2>0$，切线在目标下方，不再是合法上包络，需要别的提议。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+各轮条件失败概率至多 $1/2$，所以前五轮全失败的概率至多 $2^{-5}$。若 $J$ 是尝试数，$\Pr(J>k)\le2^{-k}$，故 $\mathbb E J=\sum_{k\ge0}\Pr(J>k)\le2$。包络自适应会让成功率改变，尝试数不一定真是参数 $1/2$ 的几何分布；只需尾界即可。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+新切线在候选 $X$ 处精确接触目标，其他切线又不低于目标，所以新的 $H(X)=h(X)$，每次按新包络判断都会无条件接受。第一条输出因此来自最初的 $e^{1/2-|x|}/(2e^{1/2})=\frac12 e^{-|x|}$（双指数分布），而非标准正态。正确时接受概率必须使用生成该候选的旧包络。
+
+</div>
+
+## 第四十二章　只想抽高斯尾部，沿着阈值右侧走多远才好
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\eta_*=1$，$M=e^{1/2}$，而 $Z_0=\sqrt{\pi/2}$，故接受率为 $\sqrt{\pi/(2e)}$，约 $0.760$。若直接从标准正态抽，事件 $X\ge0$ 由对称性概率为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+当 $\eta\ge a$，$\log[f_a/(M_\eta q_\eta)]=-x^2/2+\eta x-\eta^2/2=-(x-\eta)^2/2$，所以可在 $\log U\le -(x-\eta)^2/2$ 时接受。最优条件是 $\eta_*-a=1/\eta_*$；提议 $x=a+E/\eta_*$ 的偏移为 $(E-1)/\eta_*$，绝对值如题。中心在相切点，不在阈值 $a$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+取 $X=(Y-\mu)/\sigma$ 与 $a=(b-\mu)/\sigma$。若 $a\ge0$，按本章算法抽截断标准正态，再变回 $\mu+\sigma X$。若 $b\le\mu$，则直接正态抽样的接受概率至少 $1/2$，期望不超过两次尝试，通常已足够方便。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+对固定的一种提议，失败次数均值为 $(1-p)/p$，而两种 $p$ 都趋一。故切线法的期望拒绝次数 $\sim a^{-2}$，最佳指数法 $\sim(2a^2)^{-1}$。期望总尝试次数是再加一，二者都趋一；减半的是拒绝次数的首项，而非总尝试次数。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+令 $C\sim\operatorname{Bin}(N,p)$ 为接受次数，则 $\widehat Z=M C/N$ 的期望为 $Mp=Z_a$，方差为 $M^2p(1-p)/N$，除以 $Z_a^2$ 得相对方差 $(1-p)/(Np)$。标准正态目标密度还有因子 $1/\sqrt{2\pi}$，所以右尾概率的无偏估计是 $\widehat Z/\sqrt{2\pi}$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+若 $\Phi_m$ 常值为 $y$，对 $s>m$ 有 $\Phi_s=\Phi_m\circ(F_{-m-1}\circ\cdots\circ F_{-s})$，右边括号仍把 $\Omega$ 映入 $\Omega$，所以 $\Phi_s$ 也常值为 $y$。从 $m$ 加到 $2m$ 只新抽时刻 $-2m$ 到 $-m-1$ 的更新；最近 $m$ 步的全部映射是原后缀，应完全保留。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+以各半概率取恒等或翻转，则对单一点更新后的边缘是均匀分布，但所有映射都是置换，合成永不为常数。以各半概率取恒零或恒一，仍给同一转移矩阵，却一步就合并。这个核的两行相同，边缘一步已经平稳；不同输入间怎样共享转移随机性并不能从这一事实推断出来。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+仅当所有映射翻转时失败，概率 $4^{-m}$。以独立平稳起步，末值无条件为一的概率是 $2/5$。设 $b_m$ 为全翻转时的概率，偶数 $m$ 时 $b_m=2/5$，奇数时 $b_m=3/5$。所以成功条件下是
+$$
+ \frac{2/5-4^{-m}b_m}{1-4^{-m}},
+$$
+偶数恰为 $2/5$，$m=1$ 时为 $1/3$。刷新的加倍规则有 $3/4$ 概率一步成功，剩余 $1/4$ 的路径在独立偶数窗口成功；最后概率 $(3/4)(1/3)+(1/4)(2/5)=7/20$，比 $2/5$ 少 $1/20$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+两处和分别为 $2/5+1/2=9/10$ 与 $3/10+1/5=1/2$，都不超过一。邻边详细平衡给比值 $\pi_1/\pi_0=p_0/q_1=4/5$ 与 $\pi_2/\pi_1=p_1/q_2=3/2$，所以 $\pi=(1/3,4/15,2/5)$。两个均匀数都超过 $7/10$ 时必全到顶点，概率 $9/100$。用（43.1）得 $ET\le 2/(9/100)=200/9$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+在同一组更新上与确定时刻 $-m$ 独立抽取的平稳起点一起运行，两输出只有在 $T>m$ 才可能不等。耦合界即给总变差控制。“只保留成功”则是在对更新随机量构成的事件作条件化，不是前者的无条件推前分布。例 43.2 的一步窗口一旦条件于成功，输出一的概率就是 $1/3$，并不等于平稳的 $2/5$。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$\tanh x-\tanh y=\sinh(x-y)/(\cosh x\cosh y)$，并且 $2\cosh(a+J)\cosh(a-J)=\cosh(2a)+\cosh(2J)$，给所需恒等式。分母在 $a=0$ 最小，值为 $1+\cosh(2J)$，上界是 $\tanh J$ 并在那里达到。多个邻居依任意顺序改动；每步的背景场可能不同，但同一个最大影响界对所有背景场成立，故可用三角不等式相加。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+两个相同状态各有权重 $e^J$，两个不同状态各有权重 $e^{-J}$，相同总概率是 $e^J/(e^J+e^{-J})=(1+\tanh J)/2$。每点只有一个邻居，所以 $\rho=\tanh J$，$a=(1-\tanh J)/2$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+充分条件 $d\tanh J<1$ 等价于 $J<\operatorname{arctanh}(1/d)$。在题设数值中 $a\ge0.006$，令 $100 e^{-0.006m}\le0.01$，取 $m=\lceil(\log10000)/0.006\rceil=1536$ 即可。它是一个保证值，不是平均实际合并时刻。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+取下输入第二点为负，上输入为正。更新第一点的阈值分别为 $p_-=(1+\tanh(-J))/2$ 与 $p_+=(1+\tanh J)/2$，此时 $p_->p_+$。当 $p_+<U\le p_-$ 时下输入的新第一点为正、上输入为负，违反逐点顺序。若原图二分且所有边权为负，将一个部上的每个自旋乘 $-1$，每条边的自旋乘积正好变号，边权都改为非负；相应部的外场也变号。可在新变量中精确抽样，再把同一部翻回。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+令 $M$ 为不小于 $T$ 的最小二的幂，所以 $T\le M<2T$。所有尝试长度之和 $1+2+\cdots+M=2M-1<2M$，两条轨道合计少于 $4M<8T$ 步。每个时刻随机选中的点和用来比较热浴阈值的均匀数都要复用，不能只复用选点，却重抽那个决定自旋的均匀数。
+
+</div>
+
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+两次展开中，$2\sin\theta\cos\theta\,x^\mathsf{T}\Sigma^{-1}\nu$ 的符号相反；两个平方项各乘 $(\cos^2\theta+\sin^2\theta)=1$，所以总和不变。若两个逆协方差不同，则交叉项用的是不同的二次型，通常不再抵消，旋转也会改变主平方项权重，不保留原来的高斯密度乘积。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+由于 $u<L(x)\le1$，$a>0$。椭圆坐标能写成 $R\cos(\theta-\phi)$，通过门槛等价于 $|R\cos(\theta-\phi)|<a$。若 $R\le a$，除至多有限个等号角外整圆都接受，概率为 1。若 $R>a$，允许的总角长度为 $4\arcsin(a/R)$，故成功概率为 $2\arcsin(a/R)/\pi$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+按第 45.3 节的条件期望递推，$E[H(X_j)\mid X_0]=2^{-j}H(X_0)$。平稳时 $E H=0$ 且方差有限并为正，故 $\operatorname{Cov}(H(X_0),H(X_j))=2^{-j}\operatorname{Var}(H(X_0))$，相关即 $2^{-j}$。所问的积分自相关时间是 $1+2\sum_{j\ge1}2^{-j}=3$，尽管线性坐标在每个正滞后都不相关。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+抽 $U\sim\operatorname{Unif}(0,1)$，设 $\log u=\ell(x)+\log U$。这就是先抽 $u=L(x)U$ 再取对数，同样的切片不等式可写成 $\ell(x_\theta)>\log u$；若提议点 $L=0$，将其 $\ell$ 记为 $-\infty$，自然拒绝。正当的初始点满足 $\ell(x)>-\infty$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+成对的旋转满足 $R_{-\theta}(x_\theta,\nu_\theta)=(x,\nu)$，特别是 $x=x_\theta\cos\theta-\nu_\theta\sin\theta$。若把后一项中的 $\nu_\theta$ 换为旧的 $\nu$，一般得不到原点，甚至定义的反向轨道也不再是同一椭圆。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+第一次用整圆；拒绝 5 后为 $[5-2\pi,5]$。拒绝 $-0.6$ 后变为 $[-0.6,5]$，再拒绝 2.9 后为 $[-0.6,2.9]$，最后在这里接受 1.1。反向角依次为 $3.9,-1.7,1.8,-1.1$：第一次仍用整圆，随后依次用 $[3.9-2\pi,3.9]$、$[-1.7,3.9]$、$[-1.7,1.8]$，恰等于原三个括号各减 1.1。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+断点被拒，故不在含零好弧内部，把圆在此处展开时该弧不会被切开。任一后续拒绝点也不在这条连续好弧内，保留零点的那侧就保留整条弧。因区间总长至多 $2\pi$，每一步成功概率至少 $a/(2\pi)$（第一次整圆试角也如此），条件期望次数至多 $2\pi/a$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+首提议只要被拒，其断点就不在任一好弧内部，两段会各自完整地展开为一个区间。后续切点都在好弧之外，所以远段要么完整留着，要么已经全被切掉；近段一直保留。远段还在时，向两段中的任一段成功的条件概率相同，因为长度相等。可是以正概率会在成功前切掉远段：例如第一断点落在 $(\pi+\varepsilon,2\pi-\varepsilon)$，第二角落在 $(\varepsilon,\pi-\varepsilon)$，两次都失败且第二步移除整个右边的远段。这些轨迹之后一定落到近段。因此最终远段概率严格小于一半。精确整片均匀时两段等长，概率正好一半。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+只用长度 $K\le K_0$ 的成功轨迹时，反向轨迹和正向有相同的 $K$，仍在允许范围内且密度配对。所有没有成功的情况都给 $P(x,\{x\})$ 加质量，写成 $\pi(dx)r(x)\delta_x(dx')$；它支撑在 $x=x'$ 的对角线上，交换两个变量不会改变该测度，故详细平衡仍成立。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+角度矩阵为 $\begin{pmatrix}I_{K-1}&-\mathbf1\\0&-1\end{pmatrix}$，行列式为 $-1$。若固定第一断点，正向初始 $\theta_1$ 只在一个值有质量，反向应生成 $\theta_1-\theta_K$；后者一般并非这个固定值，因而正反第一步的提议法则不再由同一个均匀密度相配，后续等长括号也不能弥补这个缺口。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+参数边际是 $2/3,1/3$；状态 $0$ 两权重的大小加权条件概率分别为 $1/8,7/8$。所以三个扩展概率是 $1/12,7/12,1/3$。从 $(0,1/4)$ 提议唯一的 $(1,1)$，比是 $1/(2\cdot1/4)=2$，流量为 $1/12$。反向有 $1/2$ 概率提出权重 $1/4$，接受率为 $1/2$，流量 $(1/3)(1/2)(1/2)=1/12$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+刷新时正向为 $(1/5+1)/2=3/5$，反向为 $(1+5/9)/2=7/9$，平稳时参数一的概率为 $(3/5)/(3/5+7/9)=27/62$。正确伪边际在参数一的平稳旧估计质量是 $1/10$ 与 $9/10$，所以反向平均接受为 $1/10+(9/10)(5/9)=3/5$，与正向相同；两边际各为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+大小加权把零权重从平稳旧状态中排除，所以旧权重几乎必然为四。新权重是零就拒绝，为四则目标比一、必接受；接受率为 $1/4$。不能用新提议中有大量零推断旧分母也常为零。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+种子转移是对称的两状态矩阵，故对均匀 $m$ 可逆。接受比是 $f(y)q(y,x)(1+a(y)v)/[f(x)q(x,y)(1+a(x)u)]$；种子不必重新从独立均匀分布抽。平稳时 $\mathbb P(U=1\mid X=x)=(1+a(x))/2$，除非 $a(x)=0$，否则与原模拟规律不同。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+平稳旧分布为 $wQ(dw)$，其期望 $\int w\cdot wQ(dw)=\mathbb E_Q W^2=1+\sigma_W^2$。新权重的期望才是一。仅比较两份原模拟分布，在均值上忽略了保存旧权重的大小加权；这不是说每一个旧权重都大于每一个新权重。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+用引理，四个等概率组合的最小权重中，三项是 $1/2$，一项是 $3/2$，所以接受率 $3/4$。若直接从原规律抽旧权重再平均 $1\wedge(v/w)$，四个值为 $1,1,1/3,1$，均值 $5/6$，高估了平稳下会接受的一步。正确旧权重在大值处的概率为 $3/4$，不是 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+精确核的特征值为 $1,1/2$，所以右谱隙 $\gamma=1/2$。所有精确提议都接受，$a_*=1$，定理给 $\min(1/2,1)/3=1/6$。这是扩展链的比较下界，不必正好取到。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+精确比恒一，旧权重的大小加权分布在每个有限阈值之上都有正质量，候选权重均值一。因此当 $W>L$ 时越出高权重集合的概率至多 $1/L$，命题 48.3 给零右谱隙。参数没有不确定性，其边际正确不对权重方向施加混合约束。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+独立时 $t=2$，接受率 $2\Phi(-1)\approx0.3173$；相关时 $t=1/2$，接受率 $2\Phi(-1/2)\approx0.6171$。对一般 $r$，将式中的 $\ell$ 换为 $-\ell$ 且将第二项系数换为 $1/r$，再乘 $r$，恰好把两项顺序互换，所以关系成立。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+两个参数的估计比 $w(u)/w(u)=1$，参数提议全部接受。但任意有正方差的种子函数在每步恒定，能量为零，因此扩展右谱隙也为零。定理 48.2 要求独立地向候选种子规律提议，比较测度中两份权重的条件方差才会被控制；恒等种子核不符合这个假设。
+
+</div>

@@ -2215,3 +2215,195 @@ $W_1=Q_1^T P_1=P_+P_-^{-1}W_0P_+^{-1}P_-$。两个因子 $P_+,P_-$ 交换，右�
 **48.5 解。** 由两端矩阵直接展开，对角和均为 $1-h^2/2$，行列式均为 $-(1-h^2/2)^2$（也可由 $\det Z=-1$ 与两因子行列式各为 $1-h^2/2$ 得到）。非对角条目代入 $H=w_{12}^2w_{21}$，相减得 $2h^3-3h^5/8$，所以三次首项非零。迹及行列式是共轭不变量，Cayley 相似迫使它们精确保守；Hamilton 函数不是此例的相似类不变量，Poisson 性本身也不要求离散步精确保该 Hamilton 值，故互不矛盾。
 
 </div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** $\mu(F)(\xi)=\operatorname{tr}(C\xi F)=\operatorname{tr}(FC\xi)$；$\nu(F)(\xi)=\operatorname{tr}(CF\xi)$。故迹梯度表示分别为 $FC,CF$。用 $\mu(F)(F\xi F^{-1})=\operatorname{tr}(FCF\xi F^{-1})=\operatorname{tr}(CF\xi)$ 核对 (49.3)。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 在叉乘识别下 $\operatorname{Ad}_{F_k}$ 为正交变换 $F_k$，对偶用点积转为 $m_{k+1}=F_k^Tm_k$。空间动量 $m_k\circ\operatorname{Ad}_{g_k^{-1}}$ 对应 $g_km_k$，所以 $g_{k+1}m_{k+1}=g_kF_kF_k^Tm_k=g_km_k$，归纳即任意步数均保持 $g_0m_0$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 加法群中 $\mu=\nu=F/h+\gamma$，所以 $m'=m,F=h(m-\gamma),g'=g+h(m-\gamma)$。负步平移反号、动量不变，故严格对称；亦可直接检查 $\ell_{-h}(-F)=-F^2/(2h)-\gamma F=-\ell_h(F)$。新增项 $\gamma(g'-g)$ 沿序列求和只产生端点差，对固定端点驻值方程没有影响，但 Legendre 动量增加常数 $\gamma$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** $\nabla m_1=e_1,\nabla m_2=e_2$，故 $\{m_1,m_2\}_-=-m\cdot(e_1\times e_2)=-m_3$。若 $C(m)=\|m\|^2$，则 $\nabla C=2m$，任何 $K$ 都满足 $\{C,K\}_-=-2m\cdot(m\times\nabla K)=0$，故 $C$ 是 Casimir。其非零正水平集为球面，体现出括号整体退化却在相应二维叶上非退化。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 逆边的左平移 $\exp(t\xi)F^{-1}$ 的逆为 $F\exp(-t\xi)$，所以 $\ell_{-h}(\exp(t\xi)F^{-1})=-\ell_h(F\exp(-t\xi))$，于零点微分得逆边初动量为 $\nu_h(F)$。同理 $F^{-1}\exp(t\xi)$ 的逆为 $\exp(-t\xi)F$，故逆边末动量为 $\mu_h(F)$，且 $g'F^{-1}=g$。这些等式给出反向隐式方程的一个解；需在对应局部正则分支选择该解才能确保单值步互逆，不能选择任意另一大步隐式根。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** $\widehat\omega_{23}=-\omega_1,\widehat\omega_{31}=-\omega_2,\widehat\omega_{12}=-\omega_3$。左右乘对角 $J$ 再相加，各条目变成原值乘对应两特征值之和，故依次为 $-6\omega_1,-5\omega_2,-3\omega_3$，即 $\mathcal I=\operatorname{diag}(6,5,3)$，其它条目由反对称性确定，验证 (50.3)。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** 记 $t=\sin\vartheta$。$FJ-JF^T$ 的左上二维块为 $\begin{pmatrix}0&-(j_1+j_2)t\\(j_1+j_2)t&0\end{pmatrix}$，其余为零。故 $m=(0,0,(j_1+j_2)\sin\vartheta/h)$，且 $m'=F^Tm=m$。近零根 $\vartheta=\arcsin(hm_3/(j_1+j_2))$，在自变量绝对值严格小于一且靠近零时局部唯一，但不能由此断言全群上没有其它根。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** $AB$ 的零次、一次、二次分别为 $FF^T=I,JF^T-FJ=-W,-J^2$；$BA$ 则为 $F^TF=I,F^TJ-JF=-W',-J^2$。平方迹为 $\operatorname{tr}(W^2)+2\lambda\operatorname{tr}(WJ^2)+\lambda^2\operatorname{tr}(J^4)$。由于 $W$ 反对称而 $J^2$ 对称，$\operatorname{tr}(WJ^2)=0$，所以平方迹仅给已有的长度守恒和固定参数项，须到三次迹才出现 $W^2J^2$。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** $q=2+4+8=14,D=6\cdot5\cdot3=90$。式 (50.9) 的对角为 $(15,18,30)/90=(1/6,1/5,1/3)$，所以 $H(m)=m_1^2/12+m_2^2/10+m_3^2/6$。用给定不变量得 $2DH=21+14\cdot3=63$，所以 $H=63/180=7/20$。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** $\mathcal I=(3j-j)I=2jI$，故 $H=\|m\|^2/(4j)$。当 $m\ne0$，取绕单位轴 $m/\|m\|$ 的旋转 $F$，有 $F-F^T=2\sin\vartheta\,\widehat m/\|m\|$；选 $\vartheta=\arcsin(h\|m\|/(2j))$ 的近零根即满足 (50.2)。小步局部唯一性保证这就是选定分支，且 $F^Tm=m$；$m=0$ 时取近零解 $I$，同样保持。准确的连续构形增量则是角 $h\|m\|/(2j)$ 的右乘旋转，离散角为该量的反正弦，差的三次首项为 $(h\|m\|/(2j))^3/6$。故即使精确保动量与能量，一般也不精确表示时间流。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** Hessian 记 $B=S''(z)=B^T$。由两式，$u^T(Kv_t+Lv_x)=u^TBv$，$v^T(Ku_t+Lu_x)=v^TBu$。相减右端为零，且 $-v^TKu_t=u_t^TKv,\ -v^TLu_x=u_x^TLv$。把这些项合并为两个乘积导数，即 $\partial_t(u^TKv)+\partial_x(u^TLv)=0$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** 左端 $(15-2)/(1/2)=26$。右端 $\delta_t a=4,\ \mu_t b=7/2,\ \mu_t a=2,\ \delta_t b=6$，故 $(\delta_t a)(\mu_t b)+(\mu_t a)(\delta_t b)=14+12=26$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 四节点取 $(a_0,a_1,a_2,a_3)=(w,-w,w,-w)$，$w$ 为任意非零实向量，则四个平均全为零。三节点时由平均为零得 $a_{j+1}=-a_j$，周期性给 $a_0=a_3=-a_0$，故 $a_0=0$，继而三个节点全为零。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 非周期网格取节点 $0,\ldots,J$，方盒 $j=0,\ldots,J-1$。令 $\Omega_j^n=(\mu_xu_j^n)^TK(\mu_xv_j^n)$，$F_j^n=(\mu_tu_j^n)^TL(\mu_tv_j^n)$。式 (51.6) 为 $\delta_t\Omega_j^n+(F_{j+1}^n-F_j^n)/h=0$。乘 $h$ 对方盒求和即 $\delta_t(h\sum_j\Omega_j^n)=-(F_J^n-F_0^n)$。所以全行二形式每一步的改变量是 $-\tau(F_J^n-F_0^n)$；端点通量相等时改变量才为零。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** 四个角的坐标为 $(T\pm\tau/2,X\pm h/2)$，所有混合偏移或单独的一次偏移在平均后消失，平方偏移分别为 $\tau^2/4,h^2/4$，故 $\mu_t\mu_x z=TX+X^2+T^2+(\tau^2+h^2)/4$。时间差分先对 $t^2$ 项给 $2T$，对 $tx$ 项给 $x$，对 $x^2$ 项给零；再取空间平均得到 $\delta_t\mu_xz=2T+X=z_t(T,X)$。第二项误差恰为零，第一项误差确为二阶。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1 解。** 对周期求和重新编号得 $\langle Ea,b\rangle_h=\langle a,E^{-1}b\rangle_h$，故 $E^*=E^{-1}$。由于 $E^{-1}-I=-E^{-1}(E-I)$ 且 $I+E^{-1}=E^{-1}(I+E)$，利用平移多项式和逆的可交换性，可得 $D_h^*=(2/h)(E^{-1}-I)(I+E^{-1})^{-1}=-(2/h)(E-I)(I+E)^{-1}=-D_h$。于是 $\langle a,-D_h^2a\rangle_h=\langle D_ha,D_ha\rangle_h\ge0$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2 解。** 最后一个盒式方程给 $\mu_t(q+c^2D_hu)=0$，即 $r^{n+1}=-r^n$。归纳得 $r^n=(-1)^nr^0$。另一方面第二式只依赖 $\mu_t q=-c^2D_h\mu_tu$，所以总是给出 (52.8)。残差不影响 $u,p$，但会导致辅助变量 $q$ 出现每步符号翻转的额外分量。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3 解。** 此处 $\theta=2\pi/5$，故 $\Omega=2\arctan(\tfrac12\tan(\pi/5))$，放大因子 $e^{i\Omega}$ 的模长恰为一。精确相位为 $\lambda\theta=\pi/5$。由于 $\tan(s)$ 在 $(0,\pi/2)$ 严格凸且 $\tan(0)=0$，$\tan(\pi/10)<\tfrac12\tan(\pi/5)$，取反正切后倍乘二得到 $\Omega>\pi/5$；正相位相对于精确值超前。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4 解。** 若 $\lambda=1$ 且 $-\pi<\theta<\pi$，则 $\arctan(\tan(\theta/2))=\theta/2$，正负相位都为 $\pm\theta$，零频亦有零相位。但连续非零解析模式的正频率特征向量在 $(u,p)$ 中可取 $(1,ic\theta/h)$，离散对应向量则为 $(1,ic\kappa_h)$。非零 $\theta$ 时 $\tan(\theta/2)\ne\theta/2$，所以两向量不同。初始连续正频率向量在离散系统中一般同时激发两个离散方向，即使两个特征相位各自都正确，也不保证该连续初值的逐步精确演进。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5 解。** $D_h$ 消去常量，故 $p_j^n=3,\ u_j^n=2+3n\tau$。初始辅助约束残差为零，故 $q_j^n=-c^2D_hu_j^n=0$。能量只剩常量速度项，$\mathcal E^n=9Jh/2$，所有 $n$ 相同；位移平均值增长不构成能量增长。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1 解。** $A=GG^T$ 对称正定，故 $G^TA^{-1}G$ 对称，$P$ 对称。$GP=G-AA^{-1}G=0$；若 $Gv=0$ 则 $Pv=v$。因此对任意 $v$，$Pv\in\ker G$ 且 $P(Pv)=Pv$，即幂等。其像恰为 $\ker G$，维数 $d-r$，故投影秩为 $d-r$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2 解。** 新守恒矩阵为 $G'=AG$，常向量 $c$ 求导为零。因为 $A$ 可逆，$G'G'^T=A(GG^T)A^T$，其逆为 $(A^T)^{-1}(GG^T)^{-1}A^{-1}$。代入 (53.5) 后 $G'^T(G'G'^T)^{-1}G'=G^T(GG^T)^{-1}G$，故 $P'=P$；也可直接看到核空间不变，欧氏正交投影唯一。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3 解。** 离散梯度对中点向量场正交，退化为普通中点。$h\omega/2=1/2$，Cayley 旋转的余弦为 $(1-(1/2)^2)/(1+(1/2)^2)=3/5$，正弦为 $2(1/2)/(1+(1/2)^2)=4/5$。于是新点 $(3/5,4/5,3)$。第一守恒量为 $(9/25+16/25+9)/2=5$ 与初始相同，第二守恒量仍为三。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4 解。** 式 (53.8) 在旧点第一坐标零时变为 $G=\begin{pmatrix}-t^2&1&0\\0&0&1\end{pmatrix}$。位移第一坐标为 $t$，故核关系要求位移第二坐标为 $t^3$、第三为零；这保证新点 $(t,t^3,1)$ 同时保留两量。普通中点取第一坐标增量 $h$、第二为 $3h(h/2)^2=3h^3/4$，因此第一守恒量新值 $-h^3/4$，旧值零，变化量 $-h^3/4$。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5 解。** 设 $A=GM^{-1}G^T$，它正定。则 $GP_M=0$，且 $P_M$ 在 $\ker G$ 上为恒等，故幂等。同时 $MP_M=M-G^TA^{-1}G$ 对称，意味着它在 $M$ 内积下自伴随，正是该内积下的正交投影。例中 $M^{-1}G^T=(1,1/4)^T$，$A=5/4$，所以 $P_M(1,0)^T=(1,0)^T-\frac45(1,1/4)^T=(1/5,-1/5)^T$；普通投影为 $(1/2,-1/2)^T$。两者都落于同一核，但投影方向不同。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1 解。** 块方程 $u-2Nv=a,\ Ju=b$（$J=J_I$、$N=J^T$）给 $u=a+2Nv$。代入第二式得 $2JJ^T v=b-Ja$。因 $J$ 行满秩，求得 $v=\frac12(JJ^T)^{-1}(b-Ja)$，再由 $u=a+J^T(JJ^T)^{-1}(b-Ja)$。任意右端均有唯一解，矩阵可逆。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2 解。** 正向 $y=\Phi_h(x+N(x)\lambda)+N(y)\lambda$，故 $y-N(y)\lambda=\Phi_h(x+N(x)\lambda)$。用 $\Phi_{-h}=\Phi_h^{-1}$ 得 $\Phi_{-h}(y-N(y)\lambda)=x+N(x)\lambda$，即 $x=\Phi_{-h}(y+N(y)(-\lambda))+N(x)(-\lambda)$；并且 $I(x)=I(y)$。这恰以 $y$ 为旧点、$x$ 为新点、步长 $-h$、乘子 $-\lambda$ 满足原联立形式。由小分支唯一性，实际反步就是这组解。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3 解。** 一步为 $(X,Y)=(x+h,y+3h(x+h/2)^2)$，再用 $-h$ 时中点第一坐标 $X-h/2=x+h/2$，故第二坐标恰减回原增量，第一亦返回 $x$，即自伴随。守恒差为 $3h(x+h/2)^2-[(x+h)^3-x^3]=3hx^2+3h^2x+3h^3/4-(3hx^2+3h^2x+h^3)=-h^3/4$。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4 解。** 代入 $Y=X^3$ 给 $-h^3/4+\lambda+9h^4\lambda-27h^5\lambda^2+27h^6\lambda^3=0$。小分支先有 $\lambda=O(h^3)$，故除前两项之外的误差为 $O(h^7)$，得到 $\lambda=h^3/4+O(h^7)$。反向未修正第一坐标 $\widetilde X=-3h^2\lambda=O(h^5)$，反向守恒误差为 $h^3/4$，正常小投影给 $\widetilde\lambda=O(h^3)$，所以法向的第一分量造成 $-3\widetilde X^2\widetilde\lambda=O(h^{13})$，无法抵消既有的 $-\frac34h^5$ 首项。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5 解。** 若 $J_I$ 的两行独立，(54.4) 的乘子 Schur 矩阵 $2J_IJ_I^T$ 可逆。基础步守恒缺损 $O(h^5)$，由残差与局部逆的估计得乘子 $\lambda=O(h^5)$、末端与基础步的差 $y-\Phi_h(x)=O(h^5)$，因此局部误差仍为 $O(h^5)$，即四阶。联立第二式直接保证两量都保持；自伴随基础步正向与反向的联立方程只需交换端点并令 $h,\lambda$ 同时变号即可相互转换，局部唯一性给出对称性。
+
+</div>

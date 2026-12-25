@@ -194,6 +194,74 @@
       "title": "第三十六章　不止一个变点时，哪些分段历史可以提前丢掉"
     },
     {
+      "id": "online-change-likelihood-and-alarm-times",
+      "file": "37_online_change_likelihood_and_alarm_times.md",
+      "title": "第三十七章　在线发现变点时，误报要用什么时间尺度算"
+    },
+    {
+      "id": "bayesian-change-posterior-and-stopping-threshold",
+      "file": "38_bayesian_change_posterior_and_stopping_threshold.md",
+      "title": "第三十八章　变化可能在任何一天发生，后验多高就该告警"
+    },
+    {
+      "id": "volatility-recurrence-stationarity-and-moment-thresholds",
+      "file": "39_volatility_recurrence_stationarity_and_moment_thresholds.md",
+      "title": "第三十九章　读数的平方会自己抬高以后的波动，怎样判断这个循环能不能稳定"
+    },
+    {
+      "id": "volatility-squares-arma-and-clustering-covariances",
+      "file": "40_volatility_squares_arma_and_clustering_covariances.md",
+      "title": "第四十章　原读数彼此不相关，为什么平方却能告诉我们接下来还会很抖"
+    },
+    {
+      "id": "seasonal-unit-roots-and-exact-forecast-covariance",
+      "file": "41_seasonal_unit_roots_and_exact_forecast_covariance.md",
+      "title": "第四十一章　跨季节总有高低，究竟是在重复还是在漂移"
+    },
+    {
+      "id": "real-fourier-seasonal-modes-and-hidden-trends",
+      "file": "42_real_fourier_seasonal_modes_and_hidden_trends.md",
+      "title": "第四十二章　年度平均没有趋势，什么时候季节内部还在漂移"
+    },
+    {
+      "id": "irregular-ou-transitions-and-gaussian-interpolation",
+      "file": "43_irregular_ou_transitions_and_gaussian_interpolation.md",
+      "title": "第四十三章　读数间隔不一样，怎样用同一条连续时间模型预测"
+    },
+    {
+      "id": "ou-fixed-horizon-variation-and-drift-information",
+      "file": "44_ou_fixed_horizon_variation_and_drift_information.md",
+      "title": "第四十四章　同一小时测得再密，为什么仍难估回复速度"
+    },
+    {
+      "id": "time-band-concentration-and-discrete-slepian-tapers",
+      "file": "45_time_band_concentration_and_discrete_slepian_tapers.md",
+      "title": "第四十五章　给一段有限时间序列挑窗：多少个窗能把能量留在同一频带"
+    },
+    {
+      "id": "multitaper-spectral-bias-and-exact-gaussian-variance",
+      "file": "46_multitaper_spectral_bias_and_exact_gaussian_variance.md",
+      "title": "第四十六章　多条窗平均以后，漏进来的频率和随机误差各剩多少"
+    },
+    {
+      "id": "white-noise-autocorrelation-and-portmanteau-statistics",
+      "file": "47_white_noise_autocorrelation_and_portmanteau_statistics.md",
+      "title": "第四十七章　把多个滞后的自相关一起看，为什么会得到卡方检验"
+    },
+    {
+      "id": "fitted-ar1-residual-autocorrelation-and-weighted-chisquare",
+      "file": "48_fitted_ar1_residual_autocorrelation_and_weighted_chisquare.md",
+      "title": "第四十八章　拟合了一阶自回归，残差检验为何不总只少一个自由度"
+    },
+    {
+      "id": "whittle-circulant-likelihood-and-boundary-corrections",
+      "file": "49_whittle_circulant_likelihood_and_boundary_corrections.md"
+    },
+    {
+      "id": "whittle-consistency-and-gaussian-spectral-information",
+      "file": "50_whittle_consistency_and_gaussian_spectral_information.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

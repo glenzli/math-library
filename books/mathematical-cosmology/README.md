@@ -29,6 +29,16 @@
 21. [仿射移动障碍及缺损首次时间律](21_affine_moving_barriers_and_defective_first_passage.md)
 22. [条件于轨道端点后，布朗桥会不会碰到线性障碍](22_brownian_bridge_linear_barrier_conditioned_survival.md)
 23. [分段线性障碍的核乘积与光滑边界的可计算夹界](23_piecewise_affine_barrier_kernel_and_smooth_boundary_brackets.md)
+24. [障碍随方差的平方根增长，换一只钟就能把它固定](24_square_root_barriers_and_logarithmic_ou_time.md)
+25. [越障前还剩多少轨道，由哪一个本征值决定](25_killed_ou_ground_state_and_persistence_exponents.md)
+26. [指数膨胀会拉长波长，为什么无质量场的长波不再衰减](26_de_sitter_scalar_modes_and_frozen_power_spectrum.md)
+27. [同一条模式方程，为什么质量让谱偏蓝而幂律膨胀让谱偏红](27_hankel_mode_index_mass_and_power_law_inflation.md)
+28. [标量和引力波的模式方程相同，功率为何还差一个比例](28_primordial_scalar_tensor_modes_and_exact_power_law_ratio.md)
+29. [跨出哈勃尺度后，曲率在哪种背景下还会长大](29_superhorizon_curvature_transfer_and_nonattractor_growth.md)
+30. [第三十章　空间里的尺度不变谱，为什么会在天球上画出一段平台](30_sachs_wolfe_thin_shell_and_scale_invariant_plateau.md)
+31. [第三十一章　两张天球图只错开一点，能在多细的角尺度上相互认出](31_scale_invariant_two_shell_cross_spectrum_and_radial_window.md)
+32. [第三十二章　只有一片天空，角功率谱能够测得多精确](32_full_sky_cosmic_variance_and_joint_angular_spectra.md)
+33. [第三十三章　天空的一些区域看不清，角功率之间为何会串到一起](33_weighted_sky_pseudo_spectra_and_exact_mode_coupling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +57,13 @@
 第十八章用纯尘埃球的参数轨道推导线性塌缩阈值；第十九章将高斯锐波数窗化成布朗首次越障，并区分质量函数的推导和其模型假设。
 
 第二十章以锐窗布朗模型求吸收剩余密度、条件延拓及双障碍时差；第二十一章用路径漂移权重推导仿射移动障碍的首次分布、缺损概率与条件越障时间。
+
+第二十二、二十三章用布朗桥、分段仿射传播和夹界处理曲线障碍；第二十四、二十五章用对数时间和吸收扩散的最低谱求平方根障碍的长时幂律。
+
+第二十六章精确求 de Sitter 无质量测试场的归一模式、冻结功率和红外差分；第二十七章用 Hankel 阶数分开质量与幂律膨胀的谱倾斜，并说明测试场与曲率变量的归一化有何不同。
+
+第二十八章从两个独立张量偏振的作用量归一化导出恒定膨胀参数下的精确张标比，并把冻结振幅写成穿越时刻的背景量；第二十九章计算超尺度曲率的两支模式、非吸引子阶段的转移，以及有限波数使用零波数解的充分误差条件。
+
+第三十章从普通 Sachs–Wolfe 大尺度近似推导薄壳的尺度不变角谱和球 Bessel 平台；第三十一章把两个半径的互谱化成正角核，区分固定壳距与角阶附近的联合尺度。
+
+第三十二章从实球谐高斯系数严格求全空角谱宇宙方差与互谱协方差，并说明相关场斜率的条件方差；第三十三章建立加权天空的伪角谱耦合矩阵，给出余弦权重的精确均值及相邻角阶相关。

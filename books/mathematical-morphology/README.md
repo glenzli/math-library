@@ -37,6 +37,13 @@
 29. [短时间的热流失如何分清圆角与尖角](29_gaussian_heat_loss_and_corner_corrections.md)
 30. [圆盘中值与规则轮廓的曲率位移](30_disk_median_and_local_curvature_displacement.md)
 31. [Gaussian 阈值步与面积校正](31_gaussian_threshold_curvature_and_area_correction.md)
+32. [每次热阈值之后，哪个能量真的变小了](32_heat_threshold_discrete_energy_and_volume_constraint.md)
+33. [三种以上标签的热阈值，何时也有能量下降](33_multiphase_threshold_tensions_and_euclidean_embedding.md)
+
+34. [把圆形模糊核拉成椭圆，边界会按什么曲率移动](34_anisotropic_gaussian_threshold_and_conditional_covariance.md)
+35. [同样宽的模糊，为什么能有不同的表面能和移动速度](35_gaussian_mixtures_surface_tension_mobility_and_volume.md)
+36. [第三十六章　一只多大的圆盘才能滚过整个凸物体的边界](36_convex_support_erosion_and_rolling_radius_threshold.md)
+37. [第三十七章　凸多边形的角被圆盘磨掉以后，究竟会损失多少面积](37_convex_polygon_inner_offsets_and_opening_area_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -51,3 +58,9 @@
 第八章用带权路径构造合并层次，第九章区分标记分水岭中的无歧义区、并列区和最小根森林补全。后续可沿格值形态学及保拓扑细化继续。
 
 第十章以灰度最大树表示超水平连通分量，并证明一般的连通属性开；第十一章用更高祖先读出峰的动态高度，精确判定减高重建中的平台与扰动门槛。第十二、十三章转到凸模板的粒度族及灰度尺寸谱，说明尺度吸收和统一灰度扰动下的稳定性。
+
+第三十、三十一章从局部曲率推导单步中值与热阈值位移；第三十二章证明无需平滑边界的能量下降及精确面积约束；第三十三章把多标签权重的能量条件写成欧氏平方距离判据。
+
+第三十四章把各向异性 Gaussian 的单步阈值速度写成切向条件协方差；第三十五章区分混合核的表面张力和迁移率，并用带权阈值精确校正体积。
+
+第三十六章从凸支撑函数的二阶条件证明圆盘开运算无损尺度恰为最小曲率半径；第三十七章推出凸多边形边长、内偏移和圆盘开运算的角损失系数，并区分临界尺度跳跃与外切多边形的全范围公式。

@@ -1437,3 +1437,277 @@ $$
 将局部图展开为 $h(\xi)=-\kappa\xi^2/2+c_3\xi^3+O(\xi^4)$。$\xi=\sqrt{2t}\,Z$ 时，三次项的期望为零，因为标准正态关于零对称且 $\mathbb E Z^3=0$。若只在固定小区间用展开，区间外的 Gaussian 矩尾误差是指数小，仍有 $\mathbb E h(\sqrt{2t}\,Z)=-\kappa t+O(t^2)$。除以 $\sqrt{2t}$ 后误差为 $O(t^{3/2})$。$\Phi$ 展开的三次余项的期望本来也被 $O(t^{3/2})$ 控制，因此（31.3）整体达到这一精度。令它等于阈值后再乘 $2\sqrt{\pi t}$，位移误差相应为 $O(t^2)$。
 
 </div>
+
+## 第三十二章
+
+[返回第三十二章习题](32_heat_threshold_discrete_energy_and_volume_constraint.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 对指示函数，$|u(x)-u(y)|^2=u(x)(1-u(y))+(1-u(x))u(y)$。代入后，第一项的二重积分是 $E_t(u)$。交换 $x,y$ 并用 $G_t(x-y)=G_t(y-x)$，第二项也是 $E_t(u)$。因子 $1/2$ 只是在两个有向计数里约掉重复；不属于集合的两个点与同在集合中的两个点都不贡献。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** 若半阈结果面积偏小，就必须把阈值降到 $1/2$ 以下；若面积偏大，则升到 $1/2$ 以上。定理 32.2 的证明给出了在 $(0,\sup f)$ 上严格减小的面积函数。如果 $1/2\ge\sup f$，半阈面积为零，非空目标的校正阈值仍严格小于 $1/2$。由正面积假设，无需在阈值平台上随机选点。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** $v=0$ 时 $f=0$，所以无约束阈值步为空。在 (32.4)，目标恰为 $\int u$。若规定 $\int u=m>0$，就变成常数 $m$，每个同面积形状都是极小点，当然不唯一。此时任意正水平阈值都给空集，不能由调节一个正阈值选回目标面积，这解释了非零假设。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** $Kv=(7/15,4/15,4/15)$，三点都未超过 $1/2$，所以无约束结果 $u_+=(0,0,0)$。若要求一个像素，应选平滑值最大的第一格，即仍是 $v$。无约束结果的能量 $E(u_+)=0$，惩罚 $\mathcal D(u_+,v)=v^\mathsf TKv=7/15$；原来的能量 $E(v)=8/15$，确实严格下降。这个有限矩阵具有质量保持、对称性和正特征值，故与连续证明所用的代数性相容。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** $0\le u\le1$ 且 $L^1$ 使 $u\in L^2$，(32.4) 仍成立。在哪个点让系数 $1-2f$ 乘 $u$ 最小，只取决于系数的符号：正则选零，负则选一，零则任取。故有一个指示函数极小点。若半阈平坦区面积为零，任一不同于该指示函数的掩膜在正面积上做了严格较差的逐点选择，故总积分更大，极小点唯一（按几乎处处等同）。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章习题](33_multiphase_threshold_tensions_and_euclidean_embedding.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解。** 令 $w_{\boldsymbol u}(x)=\sum_i p_i u_i(x)$，同样定义 $w_{\boldsymbol v}$。利用热核的半群律、令 $z_i=K_{t/2}*(u_i-v_i)$，由 $\sum z_i=0$ 得
+$$
+   \mathcal D_t=-\tfrac12\int z^\mathsf T\Sigma z
+      =\int\left|\sum_i z_ip_i\right|^2
+      =\|K_{t/2}*(w_{\boldsymbol u}-w_{\boldsymbol v})\|_2^2 .
+$$
+若若干点的仿射关系非平凡，$z\ne0$ 时中间和也可能为零；所以平方表示证明非负，却不是严格负条件的充分验证。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解。** $\Psi_1=\sigma(1-K_t*v_1)$、$\Psi_2=\sigma K_t*v_1$，故在 $K_t*v_1>1/2$ 的位置选一，否则可选二，等号作约定。能量是 $\sigma/2$ 乘两项 $\int u_1(K_t*u_2)$、$\int u_2(K_t*u_1)$ 之和；热核对称使两项相等，且 $u_2=1-u_1$，因此恰为 $\sigma E_t(u_1)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解。** 对角都是一，非对角元为 $(2-\sigma_{12})/2$。$\sigma_{12}=3$ 时为 $-1/2$，特征值 $1/2,3/2$，$G$ 正定，所以条件负性在非零零总和向量上严格。$\sigma_{12}=4$ 时为 $-1$，特征值 $0,2$，满足非严格条件，对应退化三角形。$\sigma_{12}=5$ 时为 $-3/2$，特征值 $-1/2,5/2$，不再半正定，条件负性失败。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解。** 第一组权重给 $\bar p=-0.1+0.6=0.5$，它到 $p_2=0$ 与 $p_3=1$ 同距，最小标签有二、三两种。第二组给 $\bar p=-0.15+0.60=0.45$，离零最近，应选标签二。取 $z=(1,-2,1)$，总和零且 $\sum_i z_ip_i=0$，由命题 33.2 的展开有 $z^\mathsf T\Sigma z=0$，所以严格负性不成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解。** 当 $t\to\infty$，周期热核卷积在 $L^2$ 中趋于各分量的平均值，因 Fourier 的非零频率乘子都趋零、并由统一上界一控制。于是 $z_i=K_{t/2}*(u_i-v_i)$ 趋于常向量 $(-1,1/2,1/2)$。用单位面积，
+$$
+  \lim_{t\to\infty}\mathcal D_t
+       =-\tfrac12\,2[-1/2-1/2+5/4]=-1/4<0 .
+$$
+该构造表明去掉 (33.2) 后，变化惩罚可以真的为负；它不是说这两个分割一定前后相邻地出现在那个阈值迭代中。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+以向外的法向距离 $s$ 定位点，卷积值等于法向正态位移小于 $-s$ 的概率，因此 $u_t(s)=\Phi(-s/(\sqrt{2t}\,\gamma(n)))$，其中 $\Phi$ 是标准正态分布函数。解得
+$$
+ s=-\sqrt{2t}\,\gamma(n)\,\Phi^{-1}(1/2+\ell\sqrt t)
+   =-2\sqrt\pi\,\ell\,\gamma(n)t+O(t^2).
+$$
+最后用 $\Phi^{-1}$ 在 $1/2$ 附近的奇对称和一阶导数 $\sqrt{2\pi}$。半壁无曲率，$\ell=0$ 时边界正好不动。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$\det\Sigma=4$，而 $n^\top\Sigma n$ 依次为 $4,1,5/2$。故三个 $C_n$ 为 $1,4,8/5$，半阈值有符号外向速度依次为 $-\kappa,-4\kappa,-8\kappa/5$。曲率给符号和大小的一部分，扩散椭圆与法向的夹角决定另一部分。特别是在斜方向若误取 $A=5/2$，会高估收缩速度的绝对值。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$\operatorname{Cov}(Z_T,Z_n)=2b$，$\operatorname{Var}(Z_n)=2a$，于是 $\operatorname{Cov}(Z_T-b Z_n/a,Z_n)=2b-2b=0$。它们联合正态，故独立，且前一项的协方差是 $2(A-bb^\top/a)$。条件 $Z_n=0$ 时 $Z_T$ 的分布等于该独立余项的分布。对任意切向 $v\ne0$，取全向量 $(v,-b^\top v/a)$ 代入 $\Sigma$ 的正定二次型，恰得 $v^\top C_n v>0$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+写 $p=RLy$、$|y|=1$。水平集 $|L^{-1}p|=R$ 的单位外法向为 $n=L^{-\top}y/|L^{-\top}y|$，于是 $L^\top n=y/|L^{-\top}y|$，$\gamma(n)=|L^\top n|=1/|L^{-\top}y|$。因此 $\partial_R p\cdot n=Ly\cdot n=\gamma(n)$。球坐标中半径变化率为 $-(d-1)/R$，搬回法向是 $-(d-1)\gamma(n)/R$；除各向同性的情形，通常随 $n$ 变动。也可由 $\nabla\gamma(n)=L L^\top n/\gamma(n)=Ly=p/R$，故 $H_\gamma=(d-1)/R$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+Schur 补为
+$$
+ C_n=\begin{pmatrix}24/5&3/5\\3/5&11/5\end{pmatrix}.
+$$
+对称矩阵相乘后取迹，得 $\operatorname{tr}(C_n B)=2(24/5)+2(3/5)+11/5=13$，所以向外速度为 $-13$。若只取切向无条件分块 $A$，迹为 $10+2+3=15$，得到 $-15$，高估向内速度 $2$。差恰为 $(b^\top B b)/a=10/5$。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+写 $f(d)=1/\sqrt d$，$d_{\rm eff}=\sum_i a_i d_i f(d_i)/\sum_i a_i f(d_i)$。两平均的分子差与加权协方差成正比，而
+$$
+ \sum_i a_i d_i f(d_i)-\left(\sum_i a_i d_i\right)\left(\sum_i a_i f(d_i)\right)
+    =\tfrac12\sum_{i,j}a_i a_j(d_i-d_j)(f(d_i)-f(d_j))\le0 .
+$$
+$f$ 严格递减，故正权的尺度不全相同时严格。题中有效尺度是 $(3/4+3/4)/(3/4+1/12)=9/5$，由协方差匹配得到的单核尺度是 $3/4+9/4=3$，比值为 $3/5$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+以 $s$ 为法向有符号距离，$u_t(s)=\sum_i a_i\Phi(-s/(\sqrt{2t}\,\gamma_i(n)))$。此函数在 $s=0$ 等于一半，导数为 $-(2\sqrt{\pi t})^{-1}\sum_i a_i/\gamma_i(n)=-(2\sqrt{\pi t}\,\mu(n))^{-1}$。要令温度增加 $\ell\sqrt t$，一阶根需位移 $s=-2\sqrt\pi\,\ell\,\mu(n)t$；将正态分布函数展开可见未写出的误差为 $O(t^2)$。这就是 $B=0$ 的 (35.2)。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+普通平均为 $(1+4)/2=5/2$，按迁移率加权则为 $(1+2\cdot4)/(1+2)=3$。若将速度错误取为 $-\mu(H_\gamma-5/2)$，两块的首项速度分别为 $3/2$ 和 $-3$，合计体积变化为 $-\frac32 A t$。用 $3$ 时两速度为 $2,-2$，首项正负抵消。这是局部首项的算术对照，并非要求一块真实的闭合曲面恰只有两种法向和曲率。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+令 $x=\Sigma_0^{1/2}y$，则每个成分在 $y$ 坐标下是协方差 $2td_i I$ 的 Gaussian。初始集合成了半径 $R$ 的球，卷积场旋转对称。在足够小且邻近半阈值的一步，边界是原球的一张法向图；由于旋转对称，其半径必为一个常数，新的集合仍为球。变换的体积倍数是同一个 $\sqrt{\det\Sigma_0}$，精确保持体积因此强制新球半径恰为 $R$。搬回 $x$ 坐标即为原椭球；这不是仅消去 $O(t)$ 位移，而是整个该步不改变集合。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+体积一阶变分是 $\int V\,dS$，对于该 $V$ 由 $\bar H_\mu$ 的定义等于零。若 $\mathcal A_\gamma=\int\gamma(n)\,dS$，外向法向演化下有 $\dot n=-\nabla_{\partial E}V$、面积因子一阶导数为 $H V$。沿闭合边界分部积分，把切向的 $-\nabla\gamma(n)\cdot\nabla_{\partial E}V$ 与 $\gamma(n)HV$ 加起来，得 $\dot{\mathcal A}_\gamma=\int H_\gamma V\,dS$。代入并用加权均值消去交叉项，
+$$
+ \dot{\mathcal A}_\gamma(0)
+ =-\int_{\partial E}\mu(n)(H_\gamma-\bar H_\mu)^2\,dS\le0.
+$$
+这里评估的是给定初始速度的光滑运动。单步阈值的法向位移只做了一阶一致展开，不能单凭它把这个等式当成有限步的能量恒等式。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+由 $h'= -je\sin(j\theta)$、$h''=-j^2e\cos(j\theta)$，
+$$
+ \rho=h+h''=R+(1-j^2)e\cos(j\theta)\ge R-(j^2-1)|e|>0.
+$$
+所以引理 36.2 给出光滑正曲率半径的凸边界。定理 36.3 说明无损开运算阈值为 $r_{\max}=R-(j^2-1)|e|$。用支撑参数公式，
+$$
+ P=\int_0^{2\pi}h\,d\theta=2\pi R,\qquad
+ A=\frac12\int_0^{2\pi}h\rho\,d\theta
+   =\pi R^2+\frac{\pi}{2}(1-j^2)e^2 .
+$$
+位置尺度函数的振幅虽然在周长积分中抵消，却会令面积和无损开运算阈值下降。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+新支撑函数为 $h_{\mathrm{new}}(\theta)=h(\theta)+x_0\cdot n(\theta)$，而 $n''(\theta)=-n(\theta)$，所以 $h_{\mathrm{new}}+h_{\mathrm{new}}''=h+h''$。曲率半径及最小值均不变。由腐蚀中心的定义，
+$$
+ (K+x_0)\ominus B_r=(K\ominus B_r)+x_0
+$$
+（空集合时也成立）；再作 Minkowski 和 $B_r$ 得 $\gamma_r(K+x_0)=\gamma_r(K)+x_0$。因此是否无损完全不受原点的位置影响。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$h_K=h_P+R$，因为圆盘的支撑函数恒为其半径。对 $0\le r\le R$，$h_K-r=h_P+R-r$ 恰是非空紧凸集 $P+B_{R-r}$ 的支撑函数。由 (36.2) 和凸集支撑半平面表达式，腐蚀中心集就是 $P+B_{R-r}$。故
+$$
+ \gamma_r(K)=(P+B_{R-r})+B_r=P+B_R=K,
+$$
+其中利用两个同心圆盘 Minkowski 和的半径相加。若 $P$ 是一个单点，$K$ 为半径 $R$ 的闭圆盘，而任何半径 $r>R$ 的圆盘的直径都超过 $K$ 的直径，所以完全放不进去，中心集和开运算皆为空。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+对参数 $p(t)=(a\cos t,b\sin t)$，
+$$
+ p'=(-a\sin t,b\cos t),\qquad
+ p''=(-a\cos t,-b\sin t).
+$$
+二维有向叉积 $\det(p',p'')=ab>0$，故正曲率为 $ab/(a^2\sin^2t+b^2\cos^2t)^{3/2}$；曲率半径为其倒数。因 $a>b$，最小半径 $b^3/(ab)=b^2/a$ 在 $t=0,\pi$（长轴端）取得。取 $a=4,b=2$，阈值为 $1$，最大可摆放半径为 $2$。半径 $1.5$ 的圆盘还可以放入，例如中心位置合法，但大于无损阈值，因此开运算得到严格子集，面积严格减少。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+中心在原点且支撑函数恒等于 $R$ 的圆盘，由 (36.2) 的半平面交得
+$$
+ K\ominus B_r=
+ \begin{cases}
+ B_{R-r},&0\le r\le R,\\
+ \varnothing,&r>R .
+ \end{cases}
+$$
+第二种情况因为 $h-r<0$，任取一对相反的单位方向都要求其投影不超过同一个负数，矛盾。公式 (36.5) 的面积表达式为 $\pi(R-r)^2$，只在 $r\le R$ 成立；若 $r>R$，它的代数值仍正但中心集已是空，实际面积为零。取 $r=R$ 时中心为单点，加回 $B_R$ 恢复原圆盘，开运算面积仍为 $\pi R^2$。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+三内角均 $\pi/3$，故 $C_P=3\cot(\pi/6)=3\sqrt3$。内切半径为 $R=a\sqrt3/6$，面积 $A_0=\sqrt3 a^2/4$。等边三角形三边都切同一内切圆，满足定理 37.4，所以
+$$
+ |\gamma_r(P)|=\frac{\sqrt3}{4}a^2-(3\sqrt3-\pi)r^2
+ \qquad (0\le r\le a\sqrt3/6).
+$$
+最后半径 $r=R$ 的中心集是内心单点，开运算为内切圆，面积 $\pi a^2/12$；再增加半径即为空集。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$r=1/2$ 时中心矩形边长为 $5-1=4,2-1=1$，故腐蚀面积是 $4$，开运算面积为
+$$
+ 10-(4-\pi)/4=9+\pi/4.
+$$
+$r=1$ 时中心集为长度 $3$ 的线段，腐蚀面积是零；开运算为宽 $2$、直段长 $3$、两端为半圆的胶囊形，面积 $6+\pi$。$r=1.01>1$ 时一个圆盘都放不下，腐蚀面积和开运算面积均为零。半径恰好等于短边的一半时，尽管中心面积已经为零，一条连续的中心线段仍合法，其所有圆盘具有正面积的并集。稍超出临界尺度，全部合法摆放同时消失，故开运算面积出现跳跃。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+公式 (37.2) 给 $\ell_i(r)=\ell_i(1-r/s_i)$。只要原有全部边仍存在且长度严格正，就必须对每个 $i$ 有 $r<s_i$，故 $r<\min_i s_i$。这只是从原边长条件得到的限制，不意味着越过该尺度后仍可用这些边长公式。对外切多边形，由定理 37.4，在 $r<R$ 的每条边长度恰为 $\ell_i(1-r/R)$；与原式比较线性系数，得 $s_i=R$ 对每条边成立。其全部边确实同时缩小到零，而在 $r=R$ 时中心集为内切圆中心的单点。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+正多边形具有内切圆，每个外角均为 $2\pi/N$，所以 $C_P=N\tan(\pi/N)$，且由 (37.6) 在 $0<r\le R$ 时，损失为
+$$
+ |P|-|\gamma_r(P)|=[N\tan(\pi/N)-\pi]r^2 .
+$$
+由 $\tan x=x+x^3/3+O(x^5)$，
+$$
+ N\tan(\pi/N)-\pi=\frac{\pi^3}{3N^2}+O(N^{-4}).
+$$
+因此对固定的 $r$ 主项为 $\pi^3r^2/(3N^2)$。当 $r$ 也随 $N$ 变化但仍位于 $(0,R]$ 时，误差为 $O(r^2/N^4)$，同样给出相对于主项的 $O(N^{-2})$ 误差。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对最小曲率半径为正的光滑凸体，足够小半径的开运算完全无损，面积函数在该区间恒定，所以在 $r=0$ 的右一阶和右二阶导数都为零。对于有限边凸多边形，足够小的正半径保持原有边邻接，(37.3) 给面积函数 $A_0-(C_P-\pi)r^2$，故右一阶导数为零，右二阶导数为 $-2(C_P-\pi)<0$。二者的一阶导数同为零，但多边形的二阶导数已经记录了尖角的面积损失，而光滑正曲率半径的情形仍完全没有损失。
+
+</div>

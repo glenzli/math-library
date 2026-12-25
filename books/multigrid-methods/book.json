@@ -119,6 +119,16 @@
       "title": "第二十一章　哪几个块内方向必须升到粗空间，可以让局部特征值自己决定吗"
     },
     {
+      "id": "smoothed-aggregation-locality-and-approximation",
+      "file": "22_smoothed_aggregation_locality_and_approximation.md",
+      "title": "第二十二章　把聚合的阶梯基函数磨平，还能接住原来的低能量误差吗"
+    },
+    {
+      "id": "signed-galerkin-coarse-edges-and-preconditioning",
+      "file": "23_signed_galerkin_coarse_edges_and_preconditioning.md",
+      "title": "第二十三章　粗矩阵有正的非对角项，为什么仍可能是正确的粗能量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

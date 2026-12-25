@@ -129,6 +129,56 @@
       "title": "第二十三章　时间切换的算子不交换，平均方程还能可靠描述慢演化吗"
     },
     {
+      "id": "dissipative-period-log-commutator-and-symmetry",
+      "file": "24_dissipative_period_log_commutator_and_symmetry.md",
+      "title": "第二十四章　把一个快周期压成单个生成元，顺序信息放在哪里"
+    },
+    {
+      "id": "periodic-micromotion-and-uniform-long-time-correction",
+      "file": "25_periodic_micromotion_and_uniform_long_time_correction.md",
+      "title": "第二十五章　完整周期之间的小运动，也要还原到慢方程里"
+    },
+    {
+      "id": "thin-thermal-contact-resistance-and-variational-interface",
+      "file": "26_thin_thermal_contact_resistance_and_variational_interface.md",
+      "title": "第二十六章　一层材料变得几乎没有厚度，为什么温度仍能在这里跳一下"
+    },
+    {
+      "id": "thin-thermal-layer-with-capacity-and-dynamic-admittance",
+      "file": "27_thin_thermal_layer_with_capacity_and_dynamic_admittance.md",
+      "title": "第二十七章　薄层的热容量没有消失时，界面还会记住多少温度历史"
+    },
+    {
+      "id": "resistance-coordinate-and-bloch-quartic-correction",
+      "file": "28_resistance_coordinate_and_bloch_quartic_correction.md",
+      "title": "第二十八章　稳态热阻完全相同，长波衰减为什么还能区分不同层序"
+    },
+    {
+      "id": "two-layer-bloch-trace-and-stable-long-wave-proxy",
+      "file": "29_two_layer_bloch_trace_and_stable_long_wave_proxy.md",
+      "title": "第二十九章　两层材料的周期谱能直接算出来，为什么不能把四阶截断原样当成热方程"
+    },
+    {
+      "id": "critical-contrast-retained-soft-phase",
+      "file": "30_critical_contrast_transfer_and_retained_soft_phase.md",
+      "title": "第三十章　周期已经缩到零，为什么软层里仍能留下一整段振动"
+    },
+    {
+      "id": "critical-contrast-bands-point-mass",
+      "file": "31_critical_contrast_spectral_bands_and_point_mass_limit.md",
+      "title": "第三十一章　软层每多振半圈，为什么就多出一段谱隙"
+    },
+    {
+      "id": "quasiperiodic-conduction-resistance-and-torus-averaging",
+      "file": "32_quasiperiodic_conduction_resistance_and_torus_averaging.md",
+      "title": "第三十二章　导热材料没有共同周期，为什么调和平均仍然对"
+    },
+    {
+      "id": "small-divisors-bounded-correctors-and-slow-conduction",
+      "file": "33_small_divisors_bounded_correctors_and_slow_conduction.md",
+      "title": "第三十三章　有界正确子能给一阶误差，极慢的拍频却能拖过每一个幂"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

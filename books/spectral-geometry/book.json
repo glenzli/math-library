@@ -264,6 +264,36 @@
       "title": "第五十章　近乎平凡的绕行相位为什么只多出一个小本征值，矩形环面又在哪里让行列式最大"
     },
     {
+      "id": "local-heat-parametrix-transport-and-scalar-curvature",
+      "file": "51_local_heat_parametrix_transport_and_scalar_curvature.md",
+      "title": "第五十一章　把热核的 Euclidean 高斯形状搬到流形上，哪一个短时系数首先读出标量曲率"
+    },
+    {
+      "id": "flat-schrodinger-heat-coefficients-and-constant-potential-rigidity",
+      "file": "52_flat_schrodinger_heat_coefficients_and_constant_potential_rigidity.md",
+      "title": "第五十二章　平直环面上放入一个势函数，热迹怎样认出它的均值、方差和梯度能量"
+    },
+    {
+      "id": "hyperbolic-three-space-radial-heat-kernel",
+      "file": "53_hyperbolic_three_space_radial_heat_kernel.md",
+      "title": "第五十三章　三维双曲空间的热核为什么恰是 Euclidean 高斯函数乘两个曲率因子"
+    },
+    {
+      "id": "compact-hyperbolic-three-orbital-heat-trace-and-lengths",
+      "file": "54_compact_hyperbolic_three_orbital_heat_trace_and_lengths.md",
+      "title": "第五十四章　紧双曲三维流形的热迹怎样在高斯尾项中记录闭测地线的长度"
+    },
+    {
+      "id": "hyperbolic-length-euler-product-and-resolvent-trace",
+      "file": "55_hyperbolic_length_euler_product_and_resolvent_trace.md",
+      "title": "第五十五章　闭测地线的长度乘积怎样把三维双曲热迹变为预解算子迹"
+    },
+    {
+      "id": "hyperbolic-shifted-zeta-determinant-and-zero-mode-limit",
+      "file": "56_hyperbolic_shifted_zeta_determinant_and_zero_mode_limit.md",
+      "title": "第五十六章　为什么移位 Laplace 行列式等于体积因子乘以闭测地线乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

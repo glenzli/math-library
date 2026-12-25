@@ -164,6 +164,16 @@
       "title": "第三十章　加权三和弦图的生成树多项式与边型出现概率"
     },
     {
+      "id": "pitch-class-triple-correlations-and-bispectrum",
+      "file": "31_pitch_class_triple_correlations_and_bispectrum.md",
+      "title": "第三十一章　除了两两音程，再数三个音级，能找回和弦的形状吗"
+    },
+    {
+      "id": "pitch-class-bispectral-phase-error-and-cycle-closure",
+      "file": "32_pitch_class_bispectral_phase_error_and_cycle_closure.md",
+      "title": "第三十二章　把一圈相位接起来，少量三点统计误差会怎样积累"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
