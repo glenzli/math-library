@@ -55,6 +55,9 @@
 46. [第四十六章　固定边界的高斯自由场，为什么能够把区域内部的涨落和外部条件分开](46_dirichlet_gaussian_free_field_domain_markov_and_monotonicity.md)
 47. [第四十七章　随机游走的访问次数为什么就是 Green 核，消去隐藏顶点又怎样改变边界场](47_killed_walk_green_function_and_gaussian_boundary_schur_reduction.md)
 
+48. [第四十八章　为什么计数生成树的配分函数正好控制图上高斯场的归一化常数](48_weighted_spanning_tree_partition_and_gaussian_free_energy.md)
+49. [第四十九章　一棵随机生成树的不同边为何互相排斥，整个边集的边数又遵循怎样的分布](49_transfer_current_projection_and_tree_edge_count.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -92,3 +95,5 @@
 第四十四章从高维球面投影密度证明平均场球面模型的压力与磁化选择；第四十五章分析高温正态波动、临界四次窗口、低温条件峰和易感量三种有限尺寸标度。
 
 第四十六章对固定边界离散 Gaussian 自由场证明调和分解、域 Markov 性质和协方差矩阵单调；第四十七章给吸收随机游走的 Green 占用表示、边界命中调和函数及 Schur 约化的有效二次能量。
+
+第四十八章从关联矩阵树子式证明加权矩阵树公式，将锚定高斯配分函数、有效电阻及单边改权与随机生成树联系起来；第四十九章用梯度协方差投影推导多边包含的行列式关系、两边协方差、边集计数的独立 Bernoulli 谱表示与准确支持。

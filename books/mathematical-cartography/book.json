@@ -179,6 +179,16 @@
       "title": "第三十三章　两个球面凸多边形随机转动后相交的概率，如何由面积和周长决定"
     },
     {
+      "id": "spherical-polyconvex-euler-valuation-and-kinematic-formula",
+      "file": "34_spherical_polyconvex_euler_valuation_and_kinematic_formula.md",
+      "title": "第三十四章　当球面地图的区域不再凸时，随机相交公式为什么需要 Euler 特征"
+    },
+    {
+      "id": "independent-spherical-rotation-multiple-intersection-and-coverage",
+      "file": "35_independent_spherical_rotation_multiple_intersection_and_coverage.md",
+      "title": "第三十五章　多个球面区域分别随机旋转，重叠概率和覆盖区域的平均拓扑怎样递推"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

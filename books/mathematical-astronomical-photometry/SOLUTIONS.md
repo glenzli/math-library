@@ -1838,3 +1838,115 @@ $$
 每个候选均有总光度 $L$、二阶矩 $(2/5)\mu=4/25$，因 $\epsilon<x$，盘外比例为 $p_\epsilon(1/2)^{3/2}$，趋 $\mu(1/2)^{3/2}=\sqrt2/10$。然而 $1-p_\epsilon\to3/5>0$，从而小球内发光率以 $\epsilon^{-3/2}$ 量级发散；若所有候选被要求服从同一个峰高上限，这一极限构造无法继续，必须另求约束类中的界。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+对 $0\le b\le t$，积分 (42.1) 得
+$$
+ \Pr(B\le b\mid T=t)
+ =\frac3{t^3}\int_0^b v\sqrt{t^2-v^2}dv
+ =1-(1-b^2/t^2)^{3/2}.
+$$
+令 $u=b^2/t^2$，则 $\Pr(U\le u)=1-(1-u)^{3/2}$，在 $0<u<1$ 求导得 $(3/2)(1-u)^{1/2}$，与 (42.2) 一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+由 $a_2=8/35$ 与递推，$a_3=(3/(2+5/2))a_2=16/105$，$a_4=(4/(3+5/2))a_3=128/1155$。当 $T=1/2$，(42.5) 给
+$$
+ \mathbb EB^6=a_3 T^6=(16/105)(1/64)=1/420 .
+$$
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+在指定区间，$u^j\ge(j/(j+1))^j=(1+1/j)^{-j}\ge e^{-1}$，因为 $\log(1+1/j)\le1/j$。所以
+$$
+ a_j\ge \tfrac32 e^{-1}\int_{1-1/(j+1)}^1(1-u)^{1/2}du
+       =e^{-1}(j+1)^{-3/2}.
+$$
+这就是一个显式常数为 $e^{-1}$ 的正下界，不需要 Gamma 函数渐近。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$D=m_2-m_1^2=1/4-1/4=0$，非负随机变量 $(S-m_1)^2$ 期望为零，所以 $S=m_1=1/2$ 几乎必然，唯一半径为 $T=1/\sqrt2$（这甚至不需要至多两个半径的先验）。投影四阶矩为
+$\mathbb EB^4=a_2m_2=(8/35)(1/4)=2/35$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+$$
+ m_1=\tfrac23\cdot\tfrac14+\tfrac13=\tfrac12,\quad
+ m_2=\tfrac23\cdot\tfrac1{16}+\tfrac13=\tfrac38,\quad
+ m_3=\tfrac23\cdot\tfrac1{64}+\tfrac13=\tfrac{11}{32}.
+$$
+$D=3/8-1/4=1/8$，所以
+$\sigma=(11/32-(1/2)(3/8))/(1/8)=5/4$，
+$\pi=(5/4)(1/2)-3/8=1/4$。二次方程的根为 $1/4,1$，在较大点的权重为 $(1/2-1/4)/(1-1/4)=1/3$。因此得到原混合。投影二阶矩 $a_1m_1=(2/5)(1/2)=1/5$。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+单点耦合下距离恒为 $b-a$，故 $W_1(\delta_a,\delta_b)=b-a$。对应投影法分别是 $aU,bU$。取相同的 $U$ 给运输成本 $(b-a)\mathbb E U=(2/5)(b-a)$；另一方面用测试函数 $f(x)=x$，投影两法均值恰相差 $(2/5)(b-a)$，由 (43.2) 这是距离下界。所以上下界相等，(43.3) 的 $2/5$ 常数在此达到。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+几何和公式给 $\left|\sin(mt/2)/\sin(t/2)\right|=\left|\sum_{j=0}^{m-1}e^{ijt}\right|\le m$；而 $|t|\le\pi$ 时 $|\sin(t/2)|\ge |t|/\pi$、分子至多一，得另一界 $\pi/|t|$，分别四次方即得所述上界。利用偶性，
+$$
+ \int_{-\pi}^\pi |t|J_m(t)dt
+ \le2 m^4\int_0^{1/m} tdt+2\pi^4\int_{1/m}^\pi t^{-3}dt
+ \le m^2+\pi^4m^2.
+$$
+另一方面由小区间的下界 $J_m\ge(2m/\pi)^4$，$A_m$ 至少是常数乘 $m^3$，故归一化核的一阶距离矩为 $O(m^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+令 $d=(b-a)/3$。由二项系数 $1,3,3,1$，
+$$
+ \mu=\tfrac14\delta_a+\tfrac34\delta_{a+2d},\qquad
+ \nu=\tfrac34\delta_{a+d}+\tfrac14\delta_{a+3d}.
+$$
+总质量均一，一阶矩都是 $a+3d/2$；二阶矩展开后两边均为 $a^2+3ad+3d^2$（$\mu$ 的最后一项为 $(3/4)4d^2$，$\nu$ 为 $(3/4)d^2+(1/4)9d^2$）。在三个相邻节点区间的分布函数差依次为 $1/4,-1/2,1/4$，所以
+$$
+ W_1=d(1/4+1/2+1/4)=d=(b-a)/3.
+$$
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+对任一 $1$-Lipschitz $f$ 减去其零点值并取引理43.2 的多项式，
+$$
+ \left|\int f\,d(\mu-\nu)\right|
+ \le2C_1/n+\sum_{j=1}^n|c_j|
+                       \left|\int x^j d(\mu-\nu)\right|
+ \le2C_1/n+C_2 7^n\epsilon .
+$$
+对 $f$ 取上确界给 $W_1\le2C_1/n+C_2 7^n\epsilon$。少掉的 $(n+1)^{3/2}$ 因子来自不需要将投影矩误差再除以 Beta 系数 $a_j$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+取 (43.7) 的两份概率法 $\mu,\nu$，它们可分别由真实非增发光率实现，且由 (42.5) 前 $n$ 个投影偶数矩相同。任何只依赖对应数据的估计器在二者上的输出必相同，记为 $\widehat\mu$，由三角不等式
+$$
+ W_1(\mu,\nu)\le W_1(\mu,\widehat\mu)+W_1(\widehat\mu,\nu),
+$$
+至少一个误差不小于 $(b-a)/(2(n+1))$。这里 $W_1$ 衡量混合概率质量沿平方半径轴的运输；体发光率还通过带 $T^{-3}$ 的球混合核恢复，点值更受半径位置、跳变以及小半径强度影响。没有另外建立距离间的定量比较，不能把同一个数值下界当成逐点发光率误差。
+
+</div>

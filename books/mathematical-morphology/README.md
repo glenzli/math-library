@@ -49,6 +49,9 @@
 40. [第四十章　等周亏损小，凸体离一个圆到底能够有多近](40_isoperimetric_deficit_fourier_and_sharp_support_distance.md)
 41. [第四十一章　等宽凸体为什么有同样周长，中心对称化又为何总能增加面积](41_constant_width_odd_harmonics_and_minkowski_symmetrization.md)
 
+42. [第四十二章　直径固定的平面凸体能装进多小的圆，等宽体的内切圆和外接圆为何同心](42_planar_jung_radius_constant_width_concentric_annulus.md)
+43. [第四十三章　等宽体两对相反方向的曲率怎样互补，尖角形状又如何由光滑凸体逼近](43_constant_width_curvature_density_reuleaux_smooth_approximation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -72,3 +75,5 @@
 第三十八章以混合面积的 Fourier 二次型证明异向 Steiner 公式、Wulff 等周不等式及等号；第三十九章求异向开运算的曲率比阈值，并建立光滑保面积异向曲率运动的周长耗散。
 
 第四十章建立支撑函数等周亏损的锐 Hausdorff 稳定界与高频反例；第四十一章研究等宽体的奇谐波、Barbier 周长和 Minkowski 中心对称化精确面积收益。
+
+第四十二章用接触点凸包平衡证明平面 Jung 半径锐界、等宽体同心最优内外圆及最佳同宽圆盘近似；第四十三章用曲率半径互补与 Fourier 范数给面积下界，直接证明 Reuleaux 三角形等宽、精确面积与半径，并构造保持宽度的光滑严格凸近似。

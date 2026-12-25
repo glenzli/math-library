@@ -45,6 +45,9 @@
 36. [第三十六章　正松弛谱的 Stieltjes 变换，为什么 Gauss 下界也等价于一个最佳多项式问题](36_stieltjes_gauss_exact_error_and_chebyshev_ritz_bound.md)
 37. [第三十七章　正交多项式的三项递推，如何将正松弛谱写成三对角矩阵和连分式](37_relaxation_measure_jacobi_matrix_and_stieltjes_continued_fractions.md)
 
+38. [第三十八章　只知道有限个正松弛谱矩时，能否求出所有相容谱中的真正最大与最小响应](38_gauss_lobatto_radau_sharp_truncated_moment_bounds.md)
+39. [第三十九章　有限矩决定的 Stieltjes 响应区间有多宽，任何估计器最坏会错多少](39_stieltjes_exact_moment_bracket_width_and_minimax.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -70,3 +73,5 @@
 第三十四章构造紧支撑正松弛谱的 Gauss 正权支路，并证明 Hermite 余项和松弛核、Stieltjes 变换下界；第三十五章以左端 Radau 正权上界给出逐阶单调夹逼和可计算的核/应力误差界。
 
 第三十六章对正松弛谱 Stieltjes 变换证明 Ritz 最佳逼近、精确 Gauss 误差及 Chebyshev 几何界；第三十七章用 Jacobi 三对角矩阵恢复 Gauss 节点正权、有限连分式和严格逐阶增量。
+
+第三十八章构造两端 Gauss–Lobatto 正权求积，并将奇偶阶截断矩的 Gauss/Lobatto 与双 Radau 夹逼证明为可达且唯一的响应极值；第三十九章求 Stieltjes 夹逼的精确分式宽度与未知下一阶矩的范围，导出截断矩信息的绝对及单点相对 minimax 估计。

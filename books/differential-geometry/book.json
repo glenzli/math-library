@@ -349,6 +349,126 @@
       "title": "第六十七章　球内的临界悬链面，怎样让三个坐标都同为首个模式"
     },
     {
+      "id": "free-boundary-second-variation-and-equatorial-disk-index",
+      "file": "68_free_boundary_second_variation_and_equatorial_disk_index.md",
+      "title": "第六十八章　已经垂直碰到球壁，为什么曲面仍可能不稳定"
+    },
+    {
+      "id": "critical-catenoid-morse-index-and-rotation-fields",
+      "file": "69_critical_catenoid_morse_index_and_rotation_fields.md",
+      "title": "第六十九章　临界悬链面究竟有几个降低面积的方向"
+    },
+    {
+      "id": "simons-identity-for-minimal-hypersurfaces",
+      "file": "70_simons_identity_for_minimal_hypersurfaces.md",
+      "title": "第七十章　平均曲率为零时，第二基本形式还能怎样变化"
+    },
+    {
+      "id": "minimal-spherical-hypersurface-curvature-gap-and-coverings",
+      "file": "71_minimal_spherical_hypersurface_curvature_gap_and_coverings.md",
+      "title": "第七十一章　曲率平方没有跨过一条界，整个曲面为什么只剩两种模型"
+    },
+    {
+      "id": "refined-kato-inequality-and-minimal-surface-ricci-metric",
+      "file": "72_refined_kato_inequality_and_minimal_surface_ricci_metric.md",
+      "title": "第七十二章　第二基本形式的长度为何比它自身变化得更慢"
+    },
+    {
+      "id": "stable-minimal-hypersurface-curvature-integrals-and-flatness",
+      "file": "73_stable_minimal_hypersurface_curvature_integrals_and_flatness.md",
+      "title": "第七十三章　稳定性和体积增长合在一起，什么时候能逼出一张平面"
+    },
+    {
+      "id": "euclidean-minimal-volume-monotonicity-and-density-rigidity",
+      "file": "74_euclidean_minimal_volume_monotonicity_and_density_rigidity.md",
+      "title": "第七十四章　以空间一点为中心量面积，为什么极小曲面的密度不会随半径下降"
+    },
+    {
+      "id": "hyperbolic-minimal-volume-and-bounded-mean-curvature-comparison",
+      "file": "75_hyperbolic_minimal_volume_and_bounded_mean_curvature_comparison.md",
+      "title": "第七十五章　把比较球换成双曲球，体积单调性还能精确保持吗"
+    },
+    {
+      "id": "weierstrass-null-differentials-and-periods",
+      "file": "76_weierstrass_null_differentials_and_periods.md",
+      "title": "第七十六章　怎样用两份复分析数据构造一张极小曲面"
+    },
+    {
+      "id": "enneper-catenoid-helicoid-and-associate-family",
+      "file": "77_enneper_catenoid_helicoid_and_associate_family.md",
+      "title": "第七十七章　悬链面和螺旋面为什么有相同的局部尺子，却不是同一张曲面"
+    },
+    {
+      "id": "meromorphic-minimal-ends-completeness-and-total-curvature",
+      "file": "78_meromorphic_minimal_ends_completeness_and_total_curvature.md",
+      "title": "第七十八章　把无限远压成几个点，极小曲面的端部怎样被极点控制"
+    },
+    {
+      "id": "end-order-formula-and-total-curvature-four-pi-classification",
+      "file": "79_end_order_formula_and_total_curvature_four_pi_classification.md",
+      "title": "第七十九章　总曲率为 −4π 时，为什么只剩悬链面或 Enneper 曲面"
+    },
+    {
+      "id": "mean-curvature-flow-metric-evolution-and-shrinking-models",
+      "file": "80_mean_curvature_flow_metric_evolution_and_shrinking_models.md",
+      "title": "第八十章　不再要求曲面驻定，而让它沿平均曲率不断缩小"
+    },
+    {
+      "id": "curve-shortening-curvature-evolution-and-area-deficit",
+      "file": "81_curve_shortening_curvature_evolution_and_area_deficit.md",
+      "title": "第八十一章　一根闭合曲线越缩越短时，为什么所围面积反而匀速减少"
+    },
+    {
+      "id": "hypersurface-mean-curvature-flow-and-curvature-pinching",
+      "file": "82_hypersurface_mean_curvature_flow_and_curvature_pinching.md",
+      "title": "第八十二章　运动中的第二基本形式怎样满足热方程"
+    },
+    {
+      "id": "backward-heat-kernel-monotonicity-and-gaussian-density",
+      "file": "83_backward_heat_kernel_monotonicity_and_gaussian_density.md",
+      "title": "第八十三章　在正在收缩的空间放置一个反向热核"
+    },
+    {
+      "id": "graphical-mean-curvature-flow-gradient-and-comparison",
+      "file": "84_graphical_mean_curvature_flow_gradient_and_comparison.md",
+      "title": "第八十四章　图像平均曲率流的倾角是否会继续变陡"
+    },
+    {
+      "id": "hypersurface-avoidance-and-higher-codimension-counterexample",
+      "file": "85_hypersurface_avoidance_and_higher_codimension_counterexample.md",
+      "title": "第八十五章　两张互不接触的曲面为何不能碰到一起"
+    },
+    {
+      "id": "ricci-flow-scalar-curvature-volume-and-normalization",
+      "file": "86_ricci_flow_scalar_curvature_volume_and_normalization.md",
+      "title": "第八十六章　让度量从内在曲率出发演化，体积与标量曲率怎样改变"
+    },
+    {
+      "id": "surface-ricci-flow-conformal-energy-and-negative-curvature",
+      "file": "87_surface_ricci_flow_conformal_energy_and_negative_curvature.md",
+      "title": "第八十七章　二维度量只改变比例时，为什么曲率会朝同一个负常数靠近"
+    },
+    {
+      "id": "ricci-flow-principal-symbol-and-deturck-gauge",
+      "file": "88_ricci_flow_principal_symbol_and_deturck_gauge.md",
+      "title": "第八十八章　为什么 Ricci 流看起来像热方程，却必须先处理坐标自由度"
+    },
+    {
+      "id": "ricci-tensor-evolution-and-three-dimensional-null-eigenvalue",
+      "file": "89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md",
+      "title": "第八十九章　不仅要知道曲率的和，还要知道每个方向怎样演化"
+    },
+    {
+      "id": "three-dimensional-ricci-tensor-maximum-principle-and-pinching",
+      "file": "90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md",
+      "title": "第九十章　一个曲率张量第一次失去非负性时，可以选择哪个方向来比较"
+    },
+    {
+      "id": "three-dimensional-sectional-curvature-operator-and-preservation",
+      "file": "91_three_dimensional_sectional_curvature_operator_and_preservation.md",
+      "title": "第九十一章　三维截面曲率的三个主分量能否一起保持非负"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

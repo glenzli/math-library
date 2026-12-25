@@ -50,6 +50,9 @@
 38. [第三十八章　极厚尾的随机热阻不再有有限均值时，等效导热率怎样失去通常的均匀化极限](38_pareto_layer_resistance_stable_limit_and_critical_logarithm.md)
 39. [第三十九章　厚尾热阻集中在少数层时，归一化温度曲线的随机涨落究竟有多大](39_normalized_stable_layer_increments_temperature_covariance.md)
 
+40. [第四十章　厚尾热阻的归一化温度除了均值与方差，还能写出完整的单点分布吗](40_positive_stable_ratio_density_and_temperature_quantiles.md)
+41. [第四十一章　当热阻不再均匀分散时，连续温度曲线的极限为什么是一张随机原子测度](41_stable_atomic_resistance_measure_and_power_sums.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -79,3 +82,5 @@
 第三十六章用二元随机层的精确组合计数求表观导热率大偏差、有限层数 Jensen 偏差及率函数的典型二次项；第三十七章固定总组成，求条件温度桥协方差、超几何点率及多块代价。
 
 第三十八章由 Pareto 热阻的 Laplace 小参数展开得逆稳定表观系数和临界对数尺度；第三十九章计算固定空间块的归一稳定比例均值与桥形协方差、热阻平方集中量及临界温度一致概率极限。
+
+第四十章由 Stieltjes 变换求正稳定随机变量之比的密度、分布函数及温度精确分位数；第四十一章构造 Poisson 稳定原子测度，证明有限层热阻的弱测度分布极限、连续剖面一致拓扑不紧性及原子幂和公式。

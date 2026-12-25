@@ -1726,3 +1726,119 @@ $$
 在 (33.3) 代入归一化量 $A=A_R/R^2,B=B_R/R^2,L=L_R/R,M=M_R/R$，即得 (33.4)。保持两个形状的角坐标不变而将球半径加倍，两个实际面积变四倍、实际周长变两倍，所以相交概率不变，平均重叠面积四倍，平均重叠周长两倍。
 
 </div>
+
+
+## 第三十四章习题解答
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+交集为一条短弧，面积为零、延伸周长 $2\ell$、Euler 特征一。两个二维凸片各具有 Euler 特征一。因此容斥给
+$$
+ A(K\cup H)=A+B,\qquad
+ \mathcal L(K\cup H)=L+M-2\ell,\qquad
+ \chi(K\cup H)=1+1-1=1 .
+$$
+公共边在普通二维并集中被两侧填满，故扣掉两次边长也符合几何图像。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+八个卦限的三角剖分有六个顶点（坐标轴正负方向）、十二条边及八个面，所以 $\chi=6-12+8=2$；每三角形面积 $\pi/2$，总面积 $4\pi$。每个大圆截面是整圆，其 Euler 特征零，因此 $\mathcal L(S^2)=0$。代入 (34.7)，面积平均为 $A(H)$、延伸周长平均为 $\mathcal L(H)$，Euler 特征平均为
+$$
+ \frac{2\pi[2A(H)+4\pi\chi(H)]-4\pi A(H)}{8\pi^2}=\chi(H).
+$$
+这与 $S^2\cap gH=gH$ 及旋转不变性一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由弧和二维片的公式
+$$
+ \Pr(K\cap gH\ne\varnothing)=\frac{B}{4\pi}
+        +\frac{\ell M}{4\pi^2}
+   =\frac18+\frac{(\pi/3)(3\pi/2)}{4\pi^2}=\frac14.
+$$
+期望相交弧长为固定弧长乘随机区域覆盖一个固定点的概率，即 $\ell B/(4\pi)=(\pi/3)(1/8)=\pi/24$。延伸周长期望是它的两倍 $\pi/12$，与 (34.5) 一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$K$ 的面积为 $\pi$、延伸周长为 $3\pi$、Euler 特征为二；$H$ 相应为 $\pi/2,3\pi/2,1$。故平均面积为 $\pi(\pi/2)/(4\pi)=\pi/8$，Euler 特征期望为
+$$
+ \frac{2\pi[2(\pi/2)+\pi]-(\pi)(\pi/2)+(3\pi)(3\pi/2)}
+           {8\pi^2}=1 .
+$$
+它还等于两个凸三角形各自与 $gH$ 相交概率 $1/2$ 的和。若两片可被同一旋转三角形同时截中，交集可能有两个分离凸分量，Euler 特征为二，不是非空指示；所以一般不能从该均值为一就判定相交事件几乎必然，须额外研究两个命中事件的重叠。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+三个弧不相交，所以延伸周长按容斥直接相加，得到 $\mathcal L(K)=2\sum_i\ell_i$，面积为零。与 $gH$ 的交集几乎必然是若干彼此不同的点，因此点数等于 Euler 特征。由 (34.7)，
+$$
+ \mathbb E\#(K\cap gH)
+ =\frac{(2\sum_i\ell_i)(2m)}{8\pi^2}
+ =\frac{m(\ell_1+\ell_2+\ell_3)}{2\pi^2}.
+$$
+也可将引理33.2 对三条弧各自使用，再直接对点数期望相加。
+
+</div>
+
+## 第三十五章习题解答
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+代 $A=4\pi a_K,B=4\pi a_H,L=2\pi\ell_K,M=2\pi\ell_H$ 于 (34.7)，得到
+$$
+ \mathbb E\chi(J)=\chi_Ka_H+a_K\chi_H-2a_Ka_H+\ell_K\ell_H/2.
+$$
+由 $\mathbb Ea(J)=a_Ka_H$，减去两倍并整理：
+$$
+ \mathbb Ec(J)=(\chi_K-2a_K)a_H+a_K(\chi_H-2a_H)+\ell_K\ell_H/2.
+$$
+这即 (35.2)。系数 $1/2$ 源于周长各除以 $2\pi$、而原 Euler 公式分母为 $8\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+每个卦限有 $a=1/8,\ell=3/4,c=3/4$。由 (35.4)，
+$$
+ \mathbb Ea(I_3)=a^3=1/512,\quad
+ \mathbb E\ell(I_3)=3\ell a^2=9/256,\quad
+ \Pr(I_3\ne\varnothing)=37/256.
+$$
+所以平均面积为 $4\pi/512=\pi/128$，平均延伸周长为 $2\pi(9/256)=9\pi/128$。空交集的面积为零，故非空条件下平均面积为 $(\pi/128)/(37/256)=2\pi/37$。同理条件下平均延伸周长为 $18\pi/37$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+两弧的面积比例为零、延伸周长归一化量分别为 $\ell/\pi,m/\pi$，第三片面积比例为 $a$。在 (35.5) 中只有取两弧的双边界乘积并乘第三片面积的项非零，得到
+$$
+ \Pr(I_3\ne\varnothing)=\frac{\ell m\,a}{2\pi^2}.
+$$
+也可直接解释：两弧几乎必然不相交或交恰一个点，它们相交概率为 $\ell m/(2\pi^2)$；条件于该点，第三片独立均匀旋转覆盖它的概率即 $a$，不涉及第三片的周长。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+每个区域 $a=1/8,b=7/8,\ell=3/4,c=3/4$，故
+$$
+ \mathbb E a(U_2)=1-(7/8)^2=15/64,\qquad
+ \mathbb E\ell(U_2)=2(3/4)(7/8)=21/16 .
+$$
+实际面积平均为 $15\pi/16$，延伸周长平均为 $21\pi/8$。Euler 特征由
+$\mathbb Ec=2(3/4)(7/8)-(3/4)^2/2=33/32$，加 $2\mathbb Ea=15/32$，得 $3/2$。直接容斥为 $\chi(K)+\chi(H)-\mathbb E\chi(K\cap gH)=2-1/2=3/2$，相符。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+全球 $a=1,b=0,\ell=0,c=0$。式 (35.7) 的面积项立即给一；周长单指标和的每项要么从全球自身取 $\ell=0$，要么包含全球的补面积 $b=0$，故为零。$c$ 的单指标与双指标和也同样至少有一个因子全球的 $b,\ell,c$ 取零，所以 $c$ 期望为零，Euler 特征期望 $c+2a=2$。实际并集恒为球面，结果正确。含除以面积或补面积的简写在全球 $b=0$ 时没有定义，而乘积形式直接给出正确结果。
+
+</div>

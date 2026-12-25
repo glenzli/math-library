@@ -5257,3 +5257,1312 @@ $$
 素数二处，分子为 $1/2$，分母 $1-2^{-3}=7/8$，比值为 $4/7$，七因而来自模二下允许七种总公约数不被二整除的余数元组。其余因子之比均不超过一，而且素数三处严格小于一（只让两个坐标余零时已造成差别）。故总积严格小于 $4/7$，并由两种密度均正而严格大于零。
 
 </div>
+
+## 第一百零三章
+
+<div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
+
+**练习 103.1 解。** $72=2^3 3^2$，将二的三个指数分到三个位置有 $\binom52=10$ 种，将三的两个指数分到三个位置有 $\binom42=6$ 种，故 $d_3(72)=60$。由 (103.1)，$d_k(p)=\binom{k}{k-1}=k$，因为只有一个位置获得素因子；$d_k(p^2)=\binom{k+1}{k-1}=k(k+1)/2$，可为同一位置获得两个或两个位置各获得一个。整数一的全部素数指数都是零，只能对应全一元组，故 $d_k(1)=1$。这使允许坐标为一的乘积分解成立，也使 (103.2) 的末端项正确。
+
+</div>
+
+<div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
+
+**练习 103.2 解。** 对 $a=1,\ldots,6$，第二、三坐标乘积上界取整数部分后依次是 $6,3,2,1,1,1$。相应 $D_2$ 为 $14,5,3,1,1,1$，相加得 $25$。直接利用 (103.1)，前六个 $d_3(n)$ 是 $1,3,3,6,3,9$，相加仍为二十五。
+
+</div>
+
+<div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
+
+**练习 103.3 解。** 对任意有序的 $r+s$ 元乘积分解，取前 $r$ 个坐标的乘积为 $a$，后 $s$ 个坐标的乘积为 $n/a$。对固定的 $a\mid n$，两组分解可独立选取，有 $d_r(a)d_s(n/a)$ 种；不同 $a$ 的元组不重。反过来连接两组分解就得到唯一原元组，故等式成立。对 $n=12$，因子 $1,2,3,4,6,12$ 的 $d_2$ 依次为 $1,2,2,3,4,6$，所以卷积为 $6+8+6+6+8+6=40$。而 $12=2^2 3$ 给 $d_4(12)=\binom53\binom43=40$。
+
+</div>
+
+<div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
+
+**练习 103.4 解。** 对任意 $n\le x$，$1/n=1/x+\int_n^x t^{-2}\,\mathrm dt$。代入并交换有限和与积分，得到
+$$
+ \sum_{n\le x}\frac{d_k(n)}n
+ =\frac{D_k(x)}x+\int_1^x\frac{D_k(t)}{t^2}\,\mathrm dt.
+$$
+用 (103.4)，第一项为 $O_k((\log(2x))^{k-1})$。第二项的主项是 $(k-1)!^{-1}\int_1^x(\log t)^{k-1}\,\mathrm dt/t=(\log x)^k/k!$；误差的绝对值至多常数乘 $\int_1^x(\log(2t))^{k-2}\,\mathrm dt/t=O_k((\log(2x))^{k-1})$，合并即得。
+
+</div>
+
+<div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
+
+**练习 103.5 解。** 写 $L=\log x,c=\log2,A=3\gamma-1$。由 (103.5) 分别取两个上限，
+$$
+ \frac{D_3(2x)-D_3(x)}x
+ =(L+c)^2-\tfrac12L^2+2A(L+c)-AL+O(1)
+ =\tfrac12L^2+(2c+A)L+O(1).
+$$
+因此一次对数系数为 $2\log2+3\gamma-1$。若只把区间长度乘二又保留旧对数，将漏掉由新平方项交叉项产生的 $2\log2$。
+
+</div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+**练习 104.1 解。** $72=2^3 3^2$，所以 $\tau(72)=(3+1)(2+1)=12$，平方为 $144$。可能的 $u$ 是 $1,2,3,6$，符号依次为 $+,-,-,+$。由素数幂公式，$d_4(72)=20\cdot10=200$，$d_4(18)=4\cdot10=40$，$d_4(8)=20$，$d_4(2)=4$。代入得 $200-40-20+4=144$。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+**练习 104.2 解。** 每个平方自由因子由 $n$ 的不同素因子的一个子集唯一决定，所以共有 $2^{\omega(n)}$ 个；$\mu(d)^2$ 恰是平方自由指示，因而所给恒等式成立。对 $n\le x$ 求和得到第二个式子。令 $B(t)=\sum_{d\le t}\mu(d)^2$，第六章证明 $B(t)=t/\zeta(2)+O(\sqrt t)$。把上界取整换成实值时的误差绝对值不超过 $\sum_{d\le x}\mu(d)^2\le x$，故
+$$
+ A(x)=x\sum_{d\le x}\frac{\mu(d)^2}{d}+O(x).
+$$
+由第 103.4 题同样的有限积分恒等式，右侧的内和为 $B(x)/x+\int_1^x B(t)t^{-2}\,\mathrm dt$。代入 $B(t)$，得到 $\log x/\zeta(2)+O(1)$，因为余项积分受 $\int_1^\infty t^{-3/2}\,\mathrm dt$ 控制。故 $A(x)=x\log x/\zeta(2)+O(x)$。这条证明不保留线性项的精确系数，亦不声称得到 (104.3) 的更小误差。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+**练习 104.3 解。** 由 (104.2)，分子是 $(\log N)^3/(6\zeta(2))+O((\log(2N))^2)$。第五章表明平方之前的平均为 $\log N+(2\gamma-1)+O(N^{-1/2})$，故平方与 $(\log N)^2$ 的比趋于一。分子、分母均除去各自的主项，所得比的修正趋于一，故原比渐近于 $\log N/(6\zeta(2))$。这是在不断扩大样本范围时两种平均量的比较，不控制特定 $n$ 的 $\tau(n)$；例如任意素数处 $\tau(p)=2$，与二阶矩的增长并无矛盾。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+**练习 104.4 解。** 在每个素数幂上，$\sum_{u^2\mid n}\mu(u)$ 的局部值为一（指数零或一）或 $1-1=0$（指数至少二），故 $\mu^2=\eta*1$。将其作两次卷积并用 $1*1=d_2$，得到 $w=d_2*\eta*\eta$，其中卷积的结合律来自按 $n$ 的三重有序因子分组。故
+$$
+ \sum_{n\le x}w(n)=
+ \sum_{ab\le\sqrt x}\mu(a)\mu(b)D_2(x/(ab)^2).
+$$
+除以 $x\log x$（$x\ge2$），每个固定 $a,b$ 的项趋于 $\mu(a)\mu(b)/(a^2b^2)$。由 $D_2(y)=O(y\log(2y))$，归一化的项绝对值统一不超过常数乘 $1/(a^2b^2)$（对 $ab>\sqrt x$ 取零）。这一双重级数绝对收敛，故可先取有限截断再去掉截断。极限为 $(\sum_a\mu(a)/a^2)^2=1/\zeta(2)^2$。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+**练习 104.5 解。** $Q_k=\eta*d_k$ 为乘法函数。在 $p^0,p^1$ 处取值分别为一与 $k$；在 $p^j$（$j\ge2$）处为 $\binom{j+k-1}{k-1}-\binom{j+k-3}{k-1}$，因二项式系数固定下标时随上标非减，故非负。由每个正整数的素因子分解得到全体非负。
+
+对 $n\le x$ 求和，再除以 $x(\log x)^{k-1}$，所得项为 $\mu(u)D_k(x/u^2)/(x(\log x)^{k-1})$（$u>\sqrt x$ 取零）。每个固定 $u$ 的极限由 (103.4) 给出 $\mu(u)/(u^2(k-1)!)$。当 $x\ge2$，同一公式还给 $D_k(y)=O_k(y(\log(2y))^{k-1})$（$y\ge1$），故归一化项绝对值不超过常数乘 $u^{-2}$。取有限截断与统一尾项的极限，得到 $1/((k-1)!\zeta(2))$；当 $k=2$ 正好是 (104.3) 的对数主系数。
+
+</div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+**练习 105.1 解。** 交错数列的部分和在整数端点只能取零或一，故命题 105.1 可用 $\alpha=0$，得到所需收敛及全纯性。对 $\operatorname{Re}s>1$，原级数绝对收敛，可从 $\zeta(s)$ 中减去两倍的偶数项：
+$$
+ \eta(s)=\zeta(s)-2\sum_{n\ge1}(2n)^{-s}
+ =(1-2^{1-s})\zeta(s).
+$$
+在 $s=1$ 的邻域，$1-2^{1-s}=(s-1)\log2+O((s-1)^2)$；又由 (105.4)，$\zeta(s)=1/(s-1)+O(1)$。从实轴右侧令 $s\downarrow1$，等式右端趋于 $\log2$；左端由已经证明的全纯性连续趋于 $\eta(1)$，故 $\eta(1)=\log2$。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+**练习 105.2 解。** 对 $n\ge1$，$n\le x<n+1$ 时 $\{x\}=x-n$，从而
+$$
+ \int_n^{n+1}\frac{x-n}{x^2}\,\mathrm dx
+ =\log((n+1)/n)-\frac1{n+1}.
+$$
+对 $n=1$ 至 $m$ 求和得到 $\log(m+1)-H_{m+1}+1$，趋于 $1-\gamma$。原积分也由 $0\le\{x\}\le1$ 和 $x^{-2}$ 的可积性保证收敛，所以确为该值。由 (105.4)，$\zeta(s)-1/(s-1)=1-s\int_1^\infty\{x\}x^{-s-1}\,\mathrm dx$；积分在 $\operatorname{Re}s>0$ 全纯，代入一得到 $1-(1-\gamma)=\gamma$。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+**练习 105.3 解。** 第六章的计数给 $A(x)=x/\zeta(2)+O(\sqrt x)$，所以定理 105.2 适用于 $\theta=1/2,c=1/\zeta(2)$。级数延拓至 $\operatorname{Re}s>1/2$，其在一处是一阶极点，留数为 $1/\zeta(2)$。另一方面，$\mu(n)^2=\sum_{u^2\mid n}\mu(u)$，在 $\operatorname{Re}s>1$ 内将绝对收敛双重级数重排，
+$$
+ \sum_{n\ge1}\frac{\mu(n)^2}{n^s}
+ =\zeta(s)\sum_{u\ge1}\frac{\mu(u)}{u^{2s}}
+ =\frac{\zeta(s)}{\zeta(2s)} .
+$$
+最后等式由将 $\zeta(2s)$ 与倒数 Möbius 级数相乘再按指标分组得到一，在这里两级数均绝对收敛，故可相除。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+**练习 105.4 解。** 从 (105.2) 减去 (105.1)，精确差为
+$$
+ -A(X)X^{-s}+s\int_X^\infty A(x)x^{-s-1}\,\mathrm dx.
+$$
+由 $|A(x)|\le Cx^\alpha$，其绝对值至多
+$$
+ C X^{\alpha-\sigma}\left(1+\frac{|s|}{\sigma-\alpha}\right).
+$$
+在任何紧子集上可取统一的 $\varepsilon>0$ 使 $\sigma-\alpha\ge\varepsilon$，同时 $|s|$ 有有限上界。因此该式由常数乘 $X^{-\varepsilon}$ 控制，一致趋于零。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+**练习 105.5 解。** 由 $A(x)=cx^\beta+R(x)$、$R=O(x^\theta)$ 可先在 $\operatorname{Re}s>\beta$ 用 (105.2)。主项积分为 $cs\int_1^\infty x^{\beta-s-1}\,\mathrm dx=cs/(s-\beta)$，所以延拓至 $\operatorname{Re}s>\theta$ 时可能有极点 $s=\beta$，其留数为 $c\beta$（$c=0$ 时极点消失）。对完全平方数的指示，$A(x)=\lfloor\sqrt x\rfloor=x^{1/2}+O(1)$，故 $c=1,\beta=1/2,\theta=0$，留数 $1/2$。原级数在右侧等于 $\sum_{m\ge1}m^{-2s}=\zeta(2s)$；利用 (105.4) 在一处的留数，$\zeta(2s)$ 在 $s=1/2$ 的留数也为 $1/2$，与主项剥离公式完全相符。
+
+</div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+**练习 106.1 解。** 对实数 $\sigma$，原级数为 $\sum_{m\ge1}m^{-2\sigma}$，根据正项幂倒数级数的积分比较，在 $2\sigma>1$ 时收敛，在 $2\sigma\le1$ 时发散。因此横坐标为 $1/2$。第 105.5 题给出的延拓在该点有非零留数 $1/2$，因而不是全纯点；这也与定理 106.1 对非负系数的结论一致。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+**练习 106.2 解。** 对正实数 $s$ 用 (106.1)，导数为
+$$
+ -\log2\sum_{j\ge0}\frac{j}{(j+1)^2}2^{-js}.
+$$
+这些非负项在 $s\downarrow0$ 时逐项增加到 $j/(j+1)^2$。对 $j\ge1$，$j/(j+1)^2\ge1/(4j)$，故极限项的级数发散。给定任意大界，先取有限个极限项使其和超过该界，再取足够小的正 $s$，使同一有限段也超过该界。因此负导数趋于负无穷。然而若函数在零处有全纯延拓，延拓导数在零附近连续且有限，并与正实轴上原函数的导数一致，矛盾。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+**练习 106.3 解。** 对实数 $s>0$，等比公比 $-2^{-s}$ 的绝对值小于一，级数收敛；对 $s\le0$，在 $n=2^j$ 处的项绝对值 $2^{-js}\ge1$，故项不趋零，不可能普通收敛。因此横坐标为零。在右半平面内其和是 $1/(1+2^{-s})$，这个函数在零处分母为二，因此存在一个以零为心的非零半径圆盘，分母不为零、函数全纯。定理 106.1 假定所有系数非负，而这里 $a_{2^j}$ 交错变号，向左展开的两重级数不能用非负项的重排论证，故没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+**练习 106.4 解。** 由于 $A(x)\to\infty$，充分大时 $\log A(x)\ge0$，故 $\beta\ge0$。对任何 $\sigma>\beta$，取 $\alpha$ 严格在两者之间。上极限的定义给充分大时 $\log A(x)/\log x\le\alpha$，亦即 $A(x)\le x^\alpha$；增加常数后该界在 $x\ge1$ 上统一成立。由命题 105.1，原级数在这样的实数 $\sigma$ 收敛，所以横坐标不大于 $\beta$。
+
+若 $\beta>0$，取 $0\le\sigma<\beta$ 并选择 $0<\varepsilon<\beta-\sigma$。存在趋于无穷的实数列 $X_j$ 使 $A(X_j)\ge X_j^{\sigma+\varepsilon}$。因为系数非负，
+$$
+ \sum_{n\le X_j}a_n n^{-\sigma}\ge X_j^{-\sigma}A(X_j)
+ \ge X_j^\varepsilon\longrightarrow\infty.
+$$
+若 $\sigma<0$，则 $n^{-\sigma}\ge1$，部分和不小于 $A(x)$，仍发散。这条负指数论证也适用于 $\beta=0$，所以此时任何 $\sigma<\beta$ 都发散。于是横坐标不小于 $\beta$，两向合并得到等式。边界 $\sigma=\beta$ 本身是否收敛未由该判据决定。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+**练习 106.5 解。** 在任意复平面的紧子集上取 $M\ge0$ 使 $\operatorname{Re}s\ge-M$，则 $|n^{-s}/n!|\le n^M/n!$。后一级数收敛，因为相邻项之比为 $(1+1/n)^M/(n+1)\to0$。因此原级数在任意紧集绝对一致收敛，由全纯函数级数的局部一致收敛定理，其和为整函数。对任意实数指数都是收敛的，所以 $\sigma_c=-\infty$，定理 106.1 的有限横坐标假设不成立。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+**练习 107.1 解。** 此时 $-1>1-3=-2$，故 (107.3) 的积分表示可用。前两项是 $1/(-1-1)+1/2=0$。二阶项为 $B_2\cdot(-1)/2!=-1/12$；三阶项有 $B_3=0$，并且 $(-1)_2=(-1)\cdot0=0$，故为零。余项因子 $(-1)_3=0$，而 $I_3(-1)$ 绝对收敛，故余项严格为零。最终 $\zeta(-1)=-1/12$。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+**练习 107.2 解。** $B_4=-1/30,B_5=0,B_6=1/42$，代入 (107.4) 分别给 $\zeta(-3)=1/120$、$\zeta(-4)=0$、$\zeta(-5)=-1/252$。这些代入均在相应阶延拓中进行；原 Dirichlet 级数在这些点都不收敛。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+**练习 107.3 解。** 在每个区间 $(j,j+1)$ 上，$\widetilde B_2'=2\widetilde B_1$。取从一到整数 $K$ 的有限积分，分部积分给
+$$
+ \int_1^K\widetilde B_1(x)x^{-s-1}\,\mathrm dx
+ =\frac{B_2K^{-s-1}-B_2}{2}
+ +\frac{s+1}2\int_1^K\widetilde B_2(x)x^{-s-2}\,\mathrm dx.
+$$
+内部各区间的边界贡献只取决于被微分的原函数 $\widetilde B_2$，而 $B_2(1)=B_2(0)$，所以相消；$\widetilde B_1$ 自己的跳跃不产生附加项。当 $\operatorname{Re}s>0$ 时两个积分都绝对收敛，且上端边界趋零，由此得到所给恒等式。单独的 $I_2$ 还可在 $\operatorname{Re}s>-1$ 定义，但这并不自动增加原 $I_1$ 积分的绝对收敛范围。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+**练习 107.4 解。** 在 $[0,1]$，$B_2(x)=(x-1/2)^2-1/12$，最小值 $-1/12$，最大值 $1/6$，故绝对值不超过 $1/6$。若 $\sigma=\operatorname{Re}s>-1$，
+$$
+ |I_2(s)|\le\tfrac16\int_1^\infty x^{-\sigma-2}\,\mathrm dx=\frac1{6(\sigma+1)} .
+$$
+乘上余项因子 $|s(s+1)|/2$ 即得上界。对 $s=2$，(107.3) 的显式部分为 $1+1/2+2/12=5/3$，余项绝对值不超过 $6/(12\cdot3)=1/6$。所以 $\zeta(2)\in[3/2,11/6]$。这里只追求有限阶积分的严格区间，不需先知道 $\zeta(2)=\pi^2/6$。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+**练习 107.5 解。** 对 $j\ge1$，$\zeta(-2j)=-B_{2j+1}/(2j+1)=0$，因为所有大于一的奇阶 Bernoulli 数都消失。对负奇整数 $-(2j-1)$，延拓值是 $-B_{2j}/(2j)$。由 (94.3)，偶数阶 Bernoulli 数的最简分母含素数二（三同样出现），因为 $2-1\mid 2j$；故其分母大于一，不可能等于零（零的最简分母为一）。因而负奇整数处的 zeta 值非零。这里既未推出负偶点的零重数，也未判断其他位置的零点。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+**练习 108.1 解。** 对 $r=3$，(108.3) 给 $\zeta(6)=(2\pi)^6/(2\cdot6!\cdot42)=\pi^6/945$。对 $r=4$，符号 $(-1)^5=-1$ 抵消 $B_8=-1/30$ 的负号，得 $\zeta(8)=(2\pi)^8/(2\cdot8!\cdot30)=\pi^8/9450$。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+**练习 108.2 解。** 对任何 $r\ge1$，$\cos(2\pi k\cdot\tfrac12)=(-1)^k$。偶数项的倒数和为 $2^{-2r}\zeta(2r)$，奇数项的倒数和为 $(1-2^{-2r})\zeta(2r)$，带入符号得
+$$
+ \sum_{k\ge1}\frac{(-1)^k}{k^{2r}}=(2^{1-2r}-1)\zeta(2r).
+$$
+偶阶 Fourier 展开在 $x=0$、$1/2$ 的前因子相同，代入两式得 $B_{2r}(1/2)=(2^{1-2r}-1)B_{2r}$。重组合法，因为绝对和被 $\sum_k k^{-2r}<\infty$ 控制。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+**练习 108.3 解。** 对奇数 $k$，$\cos(\pi k/2)=0$；对 $k=2j$，余弦为 $(-1)^j$。所以所求和是
+$$
+ 2^{-2r}\sum_{j\ge1}\frac{(-1)^j}{j^{2r}}
+ =2^{-2r}(2^{1-2r}-1)\zeta(2r).
+$$
+当 $r=1$，它等于 $-\zeta(2)/8=-\pi^2/48$。另一方面 $B_2(1/4)=1/16-1/4+1/6=-1/48$，而二阶 Fourier 公式前因子为 $1/\pi^2$，故原和也等于 $\pi^2 B_2(1/4)=-\pi^2/48$，与按奇偶分组一致。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+**练习 108.4 解。** 在 $m=2r+1$ 时，负频率分母比正频率多一个负号，所以成对指数之差为 $2i\sin(2\pi kx)$。由于 $i^{2r+1}=(-1)^r i$，(108.2) 给
+$$
+ \widetilde B_{2r+1}(x)
+ =\frac{(-1)^{r+1}2(2r+1)!}{(2\pi)^{2r+1}}
+   \sum_{k\ge1}\frac{\sin(2\pi kx)}{k^{2r+1}}.
+$$
+令 $r=1,x=1/4$，偶数频率正弦全零，奇数频率 $k=2j+1$ 的正弦为 $(-1)^j$。由 (93.3)，$B_3(x)=x^3-3x^2/2+x/2$，所以 $B_3(1/4)=3/64$。正弦级数前因子此时为 $3/(2\pi^3)$，故所求和等于 $(2\pi^3/3)(3/64)=\pi^3/32$。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+**练习 108.5 解。** 因 $B_m$ 在 $[0,1]$ 为实值，平方积分也是绝对值平方的积分。由 (108.2) 的一致收敛，有限部分和的绝对值平方也一致收敛；对每个有限部分和，以指数的积分正交展开，得到积分等于各频率系数的绝对值平方之和。令截断趋于无穷，得
+$$
+ \int_0^1 B_m(x)^2\,\mathrm dx
+ =\frac{2(m!)^2}{(2\pi)^{2m}}\zeta(2m)
+ =(-1)^{m+1}\frac{(m!)^2}{(2m)!}B_{2m},
+$$
+其中最后一步用 (108.3)。对 $m=2$，右边为 $-(4/24)(-1/30)=1/180$。直接展开有
+$$
+ (x^2-x+1/6)^2=x^4-2x^3+\tfrac43x^2-\tfrac13x+\tfrac1{36},
+$$
+积分为 $1/5-1/2+4/9-1/6+1/36=1/180$，核对无误。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+**练习 109.1 解。** 由 (109.3) 与 $B_1(a)=a-1/2$、$B_2(a)=a^2-a+1/6$，
+$$
+ \zeta(0,a)=1/2-a,\qquad
+ \zeta(-1,a)=-\tfrac12(a^2-a+1/6).
+$$
+取 $a=1/2$，分别得到零和 $1/24$。另一方面 (109.5) 给 $\zeta(s,1/2)=(2^s-1)\zeta(s)$，所以在零处得到 $(1-1)\zeta(0)=0$，在负一处得到 $(-1/2)\zeta(-1)=1/24$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+**练习 109.2 解。** 由 (109.4)，所求差是 $-(1/2)^2=-1/4$。直接用 $B_3(x)=x^3-3x^2/2+x/2$，计算 $B_3(1/2)=0$、$B_3(3/2)=3/4$，因此由 (109.3) 的差恰为 $-(3/4-0)/3=-1/4$。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+**练习 109.3 解。** 在 (109.5) 取 $s=-1,h=3$，并将每个特殊值换为 $-B_2/2$，得
+$$
+ B_2(a/3)+B_2((a+1)/3)+B_2((a+2)/3)=\tfrac13 B_2(a).
+$$
+当 $a=1$ 时，左侧三个值分别为 $-1/18,-1/18,1/6$，因此和为 $1/18$；右边为 $\tfrac13\cdot1/6=1/18$，核对成立。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+**练习 109.4 解。** 两个 Hurwitz zeta 只有同一个可能极点 $s=1$，且均为一阶留数一，因此相减可除去该极点，得到整函数。对直接差值级数，设 $A=\min(a,b)>0$、$B=\max(a,b)$。由沿实参数求导，
+$$
+ |(n+a)^{-s}-(n+b)^{-s}|
+ \le |s|\int_A^B(n+t)^{-\operatorname{Re}s-1}\,\mathrm dt .
+$$
+在任一 $\operatorname{Re}s>0$ 的紧子集，取统一的 $\varepsilon>0$ 使实部大于等于 $\varepsilon$，同时 $|s|$ 有统一界。对 $n\ge1$，右边被常数乘 $n^{-1-\varepsilon}$ 控制；$n=0$ 的单个项已定义良好。故直接差值级数绝对且局部一致收敛为全纯函数。它在 $\operatorname{Re}s>1$ 与原差一致，由连通半平面内的恒等定理，在 $\operatorname{Re}s>0$ 也与该整函数的限制相符。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+**练习 109.5 解。** 有
+$$
+ |I_m(s,a)|\le M_m\int_0^\infty(x+a)^{-\sigma-m}\,\mathrm dx
+ =\frac{M_m a^{1-\sigma-m}}{\sigma+m-1},
+$$
+此处 $\sigma+m>1$ 保证积分在无穷远收敛，$a>0$ 保证下端没有奇性。因此 (109.2) 最后余项绝对值不超过 $|(s)_m|M_m a^{1-\sigma-m}/[m!(\sigma+m-1)]$。当 $a=1$ 时，底数的幂次因子化为一，而剩余各因子与第 107 章完全一致；例如 $m=2,M_2=1/6$ 时给 $|s(s+1)|/[12(\sigma+1)]$。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+**练习 110.1 解。** $-1\equiv2\pmod3$，故 $\chi(-1)=-1$，$n=2$ 偶数与之不匹配，得到 $L(-1,\chi)=0$。对 $n=1$，$B_1(1/3)=-1/6,B_1(2/3)=1/6$，所以 $B_{1,\chi}=-1/3$，$L(0,\chi)=1/3$。对 $n=3$，$B_3(1/3)=1/27,B_3(2/3)=-1/27$，故 $B_{3,\chi}=9(2/27)=2/3$，$L(-2,\chi)=-2/9$。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+**练习 110.2 解。** 对模 $p$ 的主特征，原级数在右侧绝对收敛，删除 $p$ 的倍数恰为 $\zeta(s)-p^{-s}\zeta(s)$，得到 $(1-p^{-s})\zeta(s)$。两边通过延拓一致。因 $1-p^{-1}>0$ 而 $\zeta(s)$ 在一的留数为一，所以留数为 $1-p^{-1}$。在零处 $1-p^0=0$ 且 zeta 无极点，故 $L(0,\chi_0)=0$。在负一处，
+$$
+ L(-1,\chi_0)=(1-p)(-1/12)=(p-1)/12.
+$$
+当 $p=2$，依次为留数 $1/2$、$L(0)=0$、$L(-1)=1/12$。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+**练习 110.3 解。** $-1\equiv4\pmod5$，故其为偶特征，$n=1$ 与奇偶不合，$L(0,\chi)=0$。用 $B_2(x)=x^2-x+1/6$，在 $a=1,2,3,4$ 处的 $B_2(a/5)$ 依次为 $1/150,-11/150,-11/150,1/150$。依特征值加权，和为 $24/150=4/25$，再乘五得 $B_{2,\chi}=4/5$。由 (110.4) 得 $L(-1,\chi)=-2/5$。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+**练习 110.4 解。** 形式级数 $t/(e^{qt}-1)$ 的常数项是 $1/q$，所以 $B_{0,\chi}=q^{-1}\sum_{a=1}^q\chi(a)$，对非主特征为零，对主特征为 $\varphi(q)/q$。将 $t$ 换成 $-t$，单项
+$$
+ \frac{-t e^{-at}}{e^{-qt}-1}
+ =\frac{t e^{(q-a)t}}{e^{qt}-1}.
+$$
+当 $q>1$ 时 $a=q$ 项的权重为零，在剩下的 $1\le a\le q-1$ 令 $b=q-a$，则 $\chi(a)=\chi(-1)\chi(b)$，所以 $G_\chi(-t)=\chi(-1)G_\chi(t)$。比较 $t^n/n!$ 的系数，有 $(-1)^n B_{n,\chi}=\chi(-1)B_{n,\chi}$，故奇偶不匹配时该系数为零；对 $n\ge1$ 结合 (110.4) 得同一特殊值判据。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+**练习 110.5 解。** $\psi$ 在模六的非单位余数上为零，在单位余数上为模三特征的限制，故是所述模六特征。对 $\operatorname{Re}s>1$，它的级数从 $\chi$ 的级数中删去偶数项：
+$$
+ \sum_{m\ge1}\chi(2m)(2m)^{-s}=\chi(2)2^{-s}L(s,\chi)=-2^{-s}L(s,\chi).
+$$
+故 $L(s,\psi)=(1+2^{-s})L(s,\chi)$，并由延拓在其他点相同。第 110.1 题给 $L(0,\chi)=1/3,L(-2,\chi)=-2/9$，因而 $L(0,\psi)=2/3$、$L(-2,\psi)=-10/9$。删去的偶数项在原级数中有特征符号负一，这就是因子为加号的原因。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+**练习 111.1 解。** 取 $t=1/9$ 代入 (111.3)，参数 $1/t=9$，前因子 $t^{-1/2}=3$，故 $\Theta(1/9)=3\Theta(9)$。由本章的大参数几何级数界，
+$$
+ 0\le\Theta(1/9)-3\le\frac{6e^{-9\pi}}{1-e^{-9\pi}}.
+$$
+参数九来自变换的倒数，而三来自平方根前因子，两者是不同的部分。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+**练习 111.2 解。** 在 $x=1/2$ 有 $e^{2\pi ikx}=(-1)^k$，故右侧中 $k=0,\pm1$ 的三项为 $t^{-1/2}(1-2e^{-\pi/t})$。对整数 $k\ge2$，因 $k^2\ge4+(k-2)$，其余项去掉符号后的和不超过
+$$
+ 2\sum_{k\ge2}e^{-\pi k^2/t}
+ \le\frac{2e^{-4\pi/t}}{1-e^{-\pi/t}}.
+$$
+当 $0<t\le1$ 时分母至少 $1-e^{-\pi}>0$，所以括号中的误差为 $O(e^{-4\pi/t})$，得到所求。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+**练习 111.3 解。** 由 (111.2) 将正负频率配对，得
+$$
+ G_t(x)=t^{-1/2}\left(1+2\sum_{k\ge1}e^{-\pi k^2/t}\cos(2\pi kx)\right).
+$$
+每个权重为正，余弦至多为一，所以 $G_t(x)\le G_t(0)=\Theta(t)$。整数点每项余弦都为一，确实取到等号；若 $x$ 非整数，$k=1$ 的余弦严格小于一，其余项皆不超过一，因此总和严格较小。级数绝对收敛使上述逐项比较合法。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+**练习 111.4 解。** 每个多维项恰为各坐标高斯项的乘积且非负。对有限坐标立方盒先分离求和，令盒边长趋于无穷，非负项单调求和得到 $\Theta_d(t)=\Theta(t)^d<\infty$。因此 (111.3) 对每个坐标取一次，得 $\Theta_d(t)=t^{-d/2}\Theta(1/t)^d=t^{-d/2}\Theta_d(1/t)$。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+**练习 111.5 解。** 在任意闭区间 $[a,b]\subset(0,\infty)$，各项导数的绝对值不超过 $\pi n^2e^{-\pi a n^2}$，该序列可求和，故导数级数一致收敛。原级数同样一致收敛，逐项求导得到 $\Theta'(t)=-\pi\sum_n n^2 e^{-\pi t n^2}$。对 (111.3) 求导，
+$$
+ \Theta'(t)=-\tfrac12t^{-3/2}\Theta(1/t)
+            -t^{-5/2}\Theta'(1/t).
+$$
+取 $t=1$，得 $2\Theta'(1)=-\Theta(1)/2$，即 $\Theta'(1)=-\Theta(1)/4$。代回导数级数恰得所求。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+**练习 112.1 解。** 由定义 $\Gamma(1)=\int_0^\infty e^{-u}\,\mathrm du=1$。对 $z=1/2$，令 $u=\pi v^2$，其中 $v>0$；于是
+$$
+ \Gamma(1/2)=2\sqrt\pi\int_0^\infty e^{-\pi v^2}\,\mathrm dv=\sqrt\pi,
+$$
+最后由高斯积分为一及其偶性。乘子 $\pi^{-s/2}\Gamma(s/2)$ 在一处全纯，且取值 $\pi^{-1/2}\sqrt\pi=1$。因此它乘 zeta 后保留了 zeta 在一的留数，仍为一。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+**练习 112.2 解。** 递推式给 $\Gamma(s/2)=\Gamma(1+s/2)/(s/2)$。分子的全纯值在 $s=0$ 为 $\Gamma(1)=1$，故 $\Gamma(s/2)=2/s+O(1)$。由第 107 章，$\zeta(s)$ 在零处全纯且值为 $-1/2$，乘子 $\pi^{-s/2}$ 亦全纯且值为一。所以 $\Lambda(s)=-1/s+O(1)$，留数恰 $-1$，与 (112.2) 相符。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+**练习 112.3 解。** $\Gamma(2)=\Gamma(1)=1$，$\zeta(4)=\pi^4/90$，故 $\Lambda(4)=\pi^{-2}\cdot1\cdot\pi^4/90=\pi^2/90$。递推两次，
+$$
+ \Gamma(-3/2)=\frac{\Gamma(1/2)}{(-1/2)(-3/2)}=\frac{4\sqrt\pi}{3}.
+$$
+再用 $\zeta(-3)=1/120$，得 $\Lambda(-3)=\pi^{3/2}\cdot(4\sqrt\pi/3)\cdot(1/120)=\pi^2/90$。两个参数正好是 $s=4$ 与 $1-s=-3$，数值核对一致。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+**练习 112.4 解。** 式 (112.2) 的积分部分是整函数，记为 $J(s)$。直接相乘，
+$$
+ \xi(s)=\tfrac12s(s-1)\left(\frac1{s-1}-\frac1s\right)
+         +\tfrac12s(s-1)J(s)
+        =\tfrac12+\tfrac12s(s-1)J(s).
+$$
+所以零、一处的值都为 $1/2$。因为 $\xi$ 全纯，函数等式 $\xi(s)=\xi(1-s)$ 可求导，链式法则给 $\xi'(s)=-\xi'(1-s)$；取 $s=0$，得 $\xi'(0)=-\xi'(1)$。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+**练习 112.5 解。** $\Lambda$ 的极点只有零与一，所以在 $s=1/2$ 的一个邻域内全纯。令 $g(z)=\Lambda(1/2+z)$，由 (112.3) 得 $g(z)=g(-z)$。比较两边在零处的 Taylor 系数，奇数次项满足 $c_j=-c_j$，必为零。因此每个奇数阶导数为零。但零次系数在该关系下满足 $c_0=c_0$，没有额外约束；例如恒等于一的全纯函数也具有同样中心对称性，却不在中心为零。故只凭这条对称方程不能断定中心处是否为零。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+**练习 113.1 解。** 模三的唯一真因子为一；若下降到模一，则单位余数上的值都为一，与 $\chi(2)=-1$ 矛盾，故原始。由于 $-1\equiv2\pmod3$，其 $\epsilon=1$。Gauss 和为 $e(1/3)-e(2/3)=2i\sin(2\pi/3)=i\sqrt3$，所以 $W_\chi=i\sqrt3/(i\sqrt3)=1$。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+**练习 113.2 解。** 模八的单位群由 $-1,5$ 生成且二者各自二阶；所述赋值 $\chi(-1)=1,\chi(5)=-1$ 确给出群特征。它不是模四单位群特征的提升，因为五约化成模四的一，而特征值为负一。模二与模一的下降都将通过模四，故也不可能下降，原始成立。$\chi(-1)=1$ 给 $\epsilon=0$。Gauss 和为
+$$
+ e(1/8)+e(7/8)-e(3/8)-e(5/8)
+ =2\cos(\pi/4)-2\cos(3\pi/4)=\sqrt8.
+$$
+所以 $W_\chi=\sqrt8/\sqrt8=1$。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+**练习 113.3 解。** 模四主特征在余数一及三上取一，故 $T_\chi(1)=e(1/4)+e(3/4)=i-i=0$，而 $T_\chi(2)=e(2/4)+e(6/4)=-2$，不为零。频率二不是单位，因而 $\bar\chi(2)=0$；若误用 (113.1)，会得到错误的零值。该特征从模一提升而来，原始性不成立，恰缺少证明非单位频率消失所需的非平凡核特征。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+**练习 113.4 解。** 写 $\alpha=1/2+\epsilon$，由于 $\bar\chi=\chi$、$W_\chi=1$，交换式为 $\Theta_\chi(t)=t^{-\alpha}\Theta_\chi(1/t)$。导数级数在任何紧区间 $0<a\le t\le b$ 被常数乘 $|n|^{\epsilon+2}e^{-\pi a n^2/q}$ 绝对一致控制，故可逐项求导。在 $t=1$ 对交换式求导得
+$$
+ 2\Theta_\chi'(1)=-\alpha\Theta_\chi(1).
+$$
+而 $\Theta_\chi'(1)=-(\pi/q)\sum_{n\in\mathbb Z}n^{\epsilon+2}\chi(n)e^{-\pi n^2/q}$，整理即
+$$
+ \sum_{n\in\mathbb Z}n^{\epsilon+2}\chi(n)e^{-\pi n^2/q}
+ =\frac{q}{2\pi}(\tfrac12+\epsilon)\Theta_\chi(1).
+$$
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+**练习 113.5 解。** 模五的单位群由二生成，依次是 $1,2,4,3$，其特征值依次为 $1,i,-1,-i$。该特征非平凡，模五唯一真因子为一，故原始。由于 $\chi(4)=-1$，为奇特征。把相反余数配对，
+$$
+ \tau_\chi=e(1/5)-e(4/5)+i[e(2/5)-e(3/5)]
+ =2i\sin(2\pi/5)-2\sin(4\pi/5).
+$$
+于是
+$$
+ W_\chi=\frac{2\sin(2\pi/5)+2i\sin(4\pi/5)}{\sqrt5}.
+$$
+其虚部严格为正，所以不为实数；模长一已由 (113.1) 保证。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+**练习 114.1 解。** 由第 113.1 题，$\epsilon=1$、$W_\chi=1$、$\bar\chi=\chi$。第 110.1 题给 $L(0,\chi)=1/3$。所以 $\Lambda(0,\chi)=\sqrt{3/\pi}\Gamma(1/2)/3=1/\sqrt3$，而 $\Lambda(1,\chi)=(3/\pi)L(1,\chi)$。两者相等推出 $L(1,\chi)=\pi/(3\sqrt3)$。直接从有限几何和，
+$$
+ \frac1{1+x+x^2}
+ =\sum_{j=0}^{M-1}(x^{3j}-x^{3j+1})+
+ \frac{x^{3M}}{1+x+x^2}.
+$$
+在 $[0,1]$ 上最后一项的积分绝对值不超过 $1/(3M+1)$。令 $M\to\infty$，积分即为 $L(1,\chi)$。将分母配方为 $(x+1/2)^2+3/4$，直接求积分得
+$$
+ \frac2{\sqrt3}\bigl[\arctan((2x+1)/\sqrt3)\bigr]_0^1
+ =\frac2{\sqrt3}(\pi/3-\pi/6)=\frac{\pi}{3\sqrt3}.
+$$
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+**练习 114.2 解。** 模五偶实非主特征原始，因模五为素数。其 Gauss 和成对相加为 $2(\cos(2\pi/5)-\cos(4\pi/5))$，严格为正实数；由 (113.1) 的模长公式必等于 $\sqrt5$。故 $\epsilon=0$ 与 $W_\chi=1$。第 110.3 题给 $L(0,\chi)=0$，且 $L$ 是整函数，因此 $L(s,\chi)=sL'(0,\chi)+O(s^2)$。而 $\Gamma(s/2)=2/s+O(1)$，所以完成函数在零处为 $2L'(0,\chi)$。在一处完成函数值是 $(5/\pi)^{1/2}\Gamma(1/2)L(1,\chi)=\sqrt5 L(1,\chi)$。由 (114.2) 相等，推出 $L'(0,\chi)=\sqrt5 L(1,\chi)/2$。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+**练习 114.3 解。** 对任意整数 $j\ge0$，Gamma 递推给
+$$
+ \Gamma(z)=\frac{\Gamma(z+j+1)}{z(z+1)\cdots(z+j)}.
+$$
+当 $z=-j$ 时，分子趋于 $\Gamma(1)=1$；分母仅一个因子消失，其他因子的积为 $(-1)^j j!$。所以 $\Gamma(z)$ 在 $-j$ 有一阶极点。令 $z=(s+\epsilon)/2$，在 $s=-\epsilon-2j$ 便有一阶极点。完成函数其余的指数乘子 $(q/\pi)^{(s+\epsilon)/2}$ 在此处全纯且不为零，$L(s,\chi)$ 则全纯；由定理 114.1，三者乘积全纯，所以 $L$ 必在该点具有至少一阶零点以消除极点。这只说明存在零点，不判断精确重数。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+**练习 114.4 解。** 对实 $t>0$，各高斯因子与 $n^\epsilon$ 都为实数，故 $\Theta_{\bar\chi}(t)=\overline{\Theta_\chi(t)}$。在 (114.1) 的绝对收敛全平面积分中取共轭，又有 $\overline{t^{(\bar s+\epsilon)/2-1}}=t^{(s+\epsilon)/2-1}$，得到所述关系。令 $Z=\Lambda(1/2,\chi)$，由 (114.2) 得 $Z=e^{i\theta}\overline Z$。故 $e^{-i\theta/2}Z=e^{i\theta/2}\overline Z$，与其自身共轭相等，所以为实数。取 $\theta$ 的另一个代表只会使该实数整体变号。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+**练习 114.5 解。** 对实特征有 $\bar\chi=\chi$。令 $G(z)=\Lambda(1/2+z,\chi)$，它为整函数，满足 $G(z)=W_\chi G(-z)$。若 $W_\chi=1$，Taylor 展开的奇数阶系数只能为零。若 $W_\chi=-1$，则偶数阶系数为零，包括常数项，于是 $\Lambda(1/2,\chi)=0$。所以负号不仅约束奇偶导数，还条件性地迫使中心函数值消失；单知常数模长一并不能由这一证明推出中心零值。此处仅讨论给定符号时的推论，并未声称出现负号的实原始特征一定存在。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+**练习 115.1 解。** 模五单位群的阶为四；一的阶为一，四的平方为一而四自身不为一，故阶为二。二的平方为四、四次方为一，所以阶为四；三也因平方为四而阶为四。将 $h=4$ 及对应阶代入 (115.2)：
+$$
+\begin{array}{c|c|ccc}
+ p\bmod5&f_p&b_5(p)&b_5(p^2)&b_5(p^4)\\\hline
+ 1&1&4&10&35\\
+ 2,3&4&0&0&1\\
+ 4&2&0&2&3
+\end{array}
+$$
+例如余数四的局部因子为 $(1-X^2)^{-2}$，其 $X^{2k}$ 系数是 $k+1$，而所有奇数次幂的系数为零。
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+**练习 115.2 解。** 任一奇数写成 $2j+1$，平方为 $1+4j(j+1)$，而相邻整数的乘积为偶数，所以平方模八等于一。单位群阶为四，余数一自身阶为一，其他三个单位的阶均为二。素数三、七对应的局部因子为 $(1-X^2)^{-2}$，故 $b_8(3^2)=2$、$b_8(7^4)=3$，相乘得六。十七的余数为一，对应因子为 $(1-X)^{-4}$，所以 $b_8(17^3)=\binom{6}{3}=20$。二整除模数，Euler 乘积没有该局部素因子；故 $b_8(2^r)=0$ 对所有 $r\ge1$ 成立，由乘性知含二的任何正整数系数为零。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+**练习 115.3 解。** Lagrange 群论定理表明每个元素的阶整除 $h$，故有限多个这样的因子的最小公倍数 $e$ 仍整除 $h$。对于任意与 $q$ 互素的正整数 $m$，每个素数 $p\mid m$ 均满足 $f_p\mid e$，于是在 $m^e$ 中的素因子指数 $ev_p(m)$ 是 $f_p$ 的倍数，(115.2) 给 $b_q(m^e)\ge1$。由与 (115.3) 相同的互素调和子列下界，在 $s=1/e$ 处级数发散，所以 $\sigma_c\ge1/e\ge1/h$。模八时非恒等单位的阶都为二，故 $e=2,h=4$，下界由 $1/4$ 改善为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+**练习 115.4 解。** 在 $s=1$，唯一的主因子是一阶极点，其余因子均全纯且非零，由 (115.4) 不可能消掉极点，故
+$$
+ \operatorname*{Res}_{s=1} Z_q(s)=
+ \frac{h}{q}\prod_{\chi\ne\chi_0}L(1,\chi).
+$$
+在原绝对收敛半平面有 $L(\bar s,\bar\chi)=\overline{L(s,\chi)}$，由亚纯恒等定理延伸，因此在实点一（非主因子全纯）有 $L(1,\bar\chi)=\overline{L(1,\chi)}$。设 $\mathcal R$ 为实非主特征集合，$\mathcal C$ 为非实特征中每一共轭对任选其一的集合。乘积可写成
+$$
+ \frac{h}{q}\prod_{\chi\in\mathcal R}L(1,\chi)
+                  \prod_{\chi\in\mathcal C}|L(1,\chi)|^2.
+$$
+每个实因子严格正，由定理 115.2；各复模长平方也严格正，$h/q>0$，所以整个留数严格正。空乘积依通常约定等于一。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+**练习 115.5 解。** 在 $\operatorname{Re}s>1$，两种模数的特征在 $p\nmid q$ 处相等；$p\mid d$ 处二者均为零；只有 $p\mid q$ 且 $p\nmid d$ 时模 $q$ 特征值为零，而原始特征值非零。从原始 Euler 乘积中删去最后一类局部逆因子，得到
+$$
+ L(s,\chi)=L(s,\chi^\ast)
+             \prod_{p\mid q,\ p\nmid d}(1-\chi^\ast(p)p^{-s}).
+$$
+由于 $\chi^\ast$ 非主，提升后也非主（约化满射），两个 L 函数都整，右侧其余因子也整。由恒等定理，此等式在 $s=1$ 成立。且 $|\chi^\ast(p)/p|=1/p<1$，有限因子均不为零。对模十二提升模四的奇特征，仅删去素数三；其模四值为负一，故 $L(1,\chi)=(1+1/3)\pi/4=\pi/3$。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+**练习 116.1 解。** 对实 $s>1$，模四非主实特征使 $\ell_\chi(s)$ 为实，且 $e^{\ell_\chi(s)}=L(s,\chi)>0$，所以它是实对数。由第 114.3 节的 $L(1,\chi)=\pi/4$，其极限为 $\log(\pi/4)$。另一方面，(116.2) 中的首项正是题设两条素数和的差，余项在 $s\downarrow1$ 由
+$$
+ \sum_{p\ne2}\sum_{k\ge2}\left|\frac{\chi(p)^k}{kp^{ks}}\right|
+ \le\sum_{n\ge2}\frac1{n(n-1)}=1
+$$
+所控制，故可逐项取极限，得到有限的双和。将该余项移至等式右侧就是所求公式。这里证明的是带权和在实指数趋于一时的极限，不自动给出按素数大小逐个截断的未加权指数一的和的极限。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+**练习 116.2 解。** 模三非主实特征 $\chi(1)=1,\chi(2)=-1$ 在实 $s>1$ 有实 Euler 对数，故
+$$
+ \lim_{s\downarrow1}\ell_\chi(s)=\log\bigl(\pi/(3\sqrt3)\bigr)
+$$
+由第 114.1 题的确切值推出。按 (116.2)，$D(s)=P_{3,1}(s)-P_{3,2}(s)$ 有有限极限，因而有界。另一方面 $T(s)=P_{3,1}(s)+P_{3,2}(s)=\sum_{p\ne3}p^{-s}$ 由主特征对数展开渐近于 $\log(1/(s-1))$，趋于无穷。解得 $P_{3,1}/T=(1+D/T)/2\to1/2$，$P_{3,2}/T=(1-D/T)/2\to1/2$。若分母加入有限项 $3^{-s}$，比例极限仍相同。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+**练习 116.3 解。** 与十二互素的标准余数是 $1,5,7,11$，由定理 116.1 各含无穷多个素数。其余八类的每个整数分别具有素因子二或三，但如果它本身是素数，则只能是二或三。因此余数二的类恰含素数二，余数三的类恰含素数三；余数 $0,4,6,8,9,10$ 的类不含任何素数（因为二与三均不在这些类中）。这同时处理了模数本身的素因子，不能直接对非单位类运用特征正交式 (116.4)。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+**练习 116.4 解。** 若 $x^2\equiv1\pmod{16}$，则 $x$ 必为奇数，且 $16\mid(x-1)(x+1)$。连续两个偶数中恰有一个能被四整除（另一因子二的指数恰为一），所以这整除等价于 $8\mid x-1$ 或 $8\mid x+1$。因此模十六的标准余数恰为 $1,7,9,15$，它们都满足平方同余且互不相同。模十六的单位群阶为八；依 (116.5) 每类的 Dirichlet 密度为 $1/8$，有限并的不相交性使四类密度相加为 $1/2$。任一类的素数倒数和已经发散，故此集合的倒数和也发散。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+**练习 116.5 解。** 对 $p\nmid q$，$p^k$ 仍为单位，按 (116.4)，筛选 $p^k\equiv a$ 的指示恰为 $h^{-1}\sum_\chi\overline{\chi(a)}\chi(p^k)$，而 $\chi(p^k)=\chi(p)^k$。乘以 $1/(kp^{ks})$ 再对素数与正整数 $k$ 求和，绝对收敛已在第 116.1 节给出，故交换有限特征和，可得题述恒等式。左侧 $k=1$ 项是 $P_{q,a}(s)$，其余项都是非负实数，和被 $\sum_{n\ge2}1/[n(n-1)]=1$ 控制。同一界对双重级数的逐项绝对主控成立（先由对应的 $p,k$ 绝对可求和级数，再据此用一作总上界），因此余项在 $s\downarrow1$ 有有限极限。它只可能修改有界常数部分，不能改变对数发散项的系数。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+**练习 117.1 解。** 在 $\alpha=\pi$ 处，$\cos\alpha=-1$、$\cos(2\alpha)=1$，所以 $A-B+C=0$，即 $A=B-C$。令 $x=\cos\alpha$（其取值覆盖 $[-1,1]$），三角多项式变为
+$$
+ A+Bx+C(2x^2-1)=(x+1)(2Cx+B-2C).
+$$
+在 $-1<x\le1$ 时第一因子正，故第二因子非负。令 $x\downarrow-1$，得 $B-4C\ge0$。反之若此不等式成立，由 $C>0$ 第二因子在整个区间上非负，与第一因子一起给出原非负性。取 $A=3,C=1$，从 $A=B-C$ 得 $B=4$，于是整个式子为 $2(x+1)^2$。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+**练习 117.2 解。** 模四非主实特征在两个单位类上分别取一和负一，平方后均取一，且原非单位类仍取零，所以 $\chi^2=\chi_0$。当 $t=0$，(117.3) 合并成 $L(\sigma,\chi_0)^4|L(\sigma,\chi)|^4\ge1$。若假设一处 $L(s,\chi)$ 有一阶零点，则 $|L(\sigma,\chi)|=O(\sigma-1)$，而主因子是 $O((\sigma-1)^{-1})$，故左侧仅得到 $O((\sigma-1)^{-4}(\sigma-1)^4)=O(1)$。这个上界没有保证趋于零，和至少为一相容，不能由此否定零点假设。第 115 章通过非负 Dirichlet 乘积和收敛横坐标处理这个问题，不依赖该三角不等式给出矛盾。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+**练习 117.3 解。** 若是 $m$ 阶零点，局部可写 $L(s)=(s-s_0)^m u(s)$，其中 $u$ 全纯且 $u(s_0)\ne0$；若是 $m$ 阶极点则写成相同形式但幂次为 $-m$。对整数幂指数 $r$（零点时 $r=m$，极点时 $r=-m$），在去心邻域求导得
+$$
+ -L'(s)/L(s)=-r/(s-s_0)-u'(s)/u(s).
+$$
+末项在该点全纯，所以留数恰为 $-m$（零点）或 $m$（极点）。式 (117.4) 的普通绝对收敛级数只在 $\operatorname{Re}s>1$ 表示对数导数。它在开半平面内全纯且没有这些奇点；对边界及左侧的奇点，必须先识别解析延拓以及相应 L 函数的零点或极点阶数，不能仅凭将原级数形式代入任意 $s_0$ 获得留数。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+**练习 117.4 解。** 模四单位群阶为二，$\chi_0(1)=\chi_0(3)=1$，$\chi(1)=1,\chi(3)=-1$，所以 (117.5) 给
+$$
+ \begin{aligned}
+ D_{4,1}&=-\tfrac12 L'(s,\chi_0)/L(s,\chi_0)
+           -\tfrac12 L'(s,\chi)/L(s,\chi),\\
+ D_{4,3}&=-\tfrac12 L'(s,\chi_0)/L(s,\chi_0)
+           +\tfrac12 L'(s,\chi)/L(s,\chi).
+ \end{aligned}
+$$
+两式主因子的对数导数均贡献 $1/[2(s-1)]$，故留数都是 $1/2$。差为 $-L'(s,\chi)/L(s,\chi)$，$L(s,\chi)$ 是整函数，并由定理 117.1 在整个边界线上取非零值，故每个边界点附近存在全纯的差函数延拓，包括在一处。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+**练习 117.5 解。** 全部单位类的不交并恰筛选 $\gcd(n,q)=1$ 的整数。在 $\operatorname{Re}s>1$，将普通素数幂对数导数展开（由普通 zeta 的 Euler 乘积逐项求导，与 (117.4) 相同）得到
+$$
+ \begin{aligned}
+ \sum_{a\in U(q)} D_{q,a}(s)
+ &=-\frac{\zeta'(s)}{\zeta(s)}
+          -\sum_{p\mid q}\sum_{k\ge1}\frac{\log p}{p^{ks}}\\
+ &=-\frac{\zeta'(s)}{\zeta(s)}
+          -\sum_{p\mid q}\frac{\log p}{p^s-1}.
+ \end{aligned}
+$$
+被删去的项中 $n$ 必为素数幂 $p^k$，与 $q$ 非互素正好等价于 $p\mid q$；其他整数的 Mangoldt 权为零。有限局部函数在 $\operatorname{Re}s>0$ 内全纯，因为 $|p^s|>1$ 不会使分母消失。因此删除它们并不改变普通对数导数在一处的留数，亦与所有 $h$ 个剩余类的留数 $1/h$ 相加等于一吻合。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+**练习 118.1 解。** $|\sin t|\le1$ 且函数连续。在 $\operatorname{Re}z>0$，用 $\sin t=(e^{it}-e^{-it})/(2i)$ 分两项积分，绝对收敛并给出
+$$
+ F(z)=\frac1{2i}\left(\frac1{z-i}-\frac1{z+i}\right)=\frac1{z^2+1}.
+$$
+延拓表达在虚轴的 $z=i$ 和 $z=-i$ 均出现一阶极点，所以不存在包含整个闭右半平面的全纯延拓开集。原积分为 $\int_0^T\sin t\,\mathrm dt=1-\cos T$，在 $T=2k\pi$ 处取零，在 $T=(2k+1)\pi$ 处取二，故没有极限。只在原点的一个小邻域能延拓，并不足以保证定理的结论。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+**练习 118.2 解。** 移除该因子后，$|e^{Tz}/z|=e^{Tx}/R$（$x=\operatorname{Re}z>0$），而 $|F_T-F|\le Me^{-Tx}/x$，相乘只得 $M/(Rx)$。令 $z=Re^{i\alpha}$、$-\pi/2<\alpha<\pi/2$，则 $x=R\cos\alpha$、弧长微元为 $R\,\mathrm d\alpha$；当 $M>0$ 时该界的弧长积分包含
+$$
+ \frac M R\int_{-\pi/2}^{\pi/2}\frac{\mathrm d\alpha}{\cos\alpha}.
+$$
+在上端点令 $v=\pi/2-\alpha$，$\cos\alpha=\sin v\le v$，故由 $\int_0^\eta\mathrm dv/v$ 发散知此界不可积。原证明保留 $|1+z^2/R^2|=2|x|/R$，刚好取消 $1/|x|$，使被积函数模长有统一界 $2M/R^2$。该结论只是说明去掉因子后原估计不够，并非声称实际积分必发散。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+**练习 118.3 解。** 设 $g(t)=e^{-t}A(e^t)\ge0$。若 $g(t)$ 不趋于零，则有 $\epsilon>0$ 与 $T_j\to\infty$ 使 $g(T_j)\ge\epsilon$。固定 $\eta>0$ 使 $e^{-\eta}>1/2$，利用 $A$ 单调，对于 $0\le u\le\eta$，
+$$
+ g(T_j+u)\ge e^{-u}g(T_j)\ge e^{-\eta}\epsilon>\epsilon/2.
+$$
+于是每段 $\int_{T_j}^{T_j+\eta}g(t)\,\mathrm dt\ge\eta\epsilon/2$，与反常积分收敛的 Cauchy 条件矛盾。所以 $g(t)\to0$，令 $t=\log x$ 得 $A(x)/x\to0$。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+**练习 118.4 解。** 对固定正整数 $j$，$A(n)-A(n-1)$ 等于 $j\mid n$ 的指示，故 $D(s)=j^{-s}\zeta(s)$（$\operatorname{Re}s>1$）。由第 107 章的 zeta 延拓及一处留数一，$H(z)=D(z+1)-1/(jz)$ 具有整函数延拓；因为 $j^{-s}$ 为整函数、$\zeta(s)$ 唯一极点在一处且乘积留数为 $1/j$。在右半平面逐项积分（绝对收敛）得到
+$$
+ \int_0^\infty(e^{-t}A(e^t)-1/j)e^{-zt}\,\mathrm dt
+ =\frac{D(z+1)}{z+1}-\frac1{jz}=\frac{H(z)-1/j}{z+1}.
+$$
+此式在 $\mathbb C\setminus\{-1\}$ 全纯，已是所需的延拓开集。另一方面用分数部分 $\{y\}=y-\lfloor y\rfloor$，被取 Laplace 变换的原函数就是 $-e^{-t}\{e^t/j\}$，模长不超过 $e^{-t}$。因 $\int_0^\infty e^{-t}\,\mathrm dt=1$，其原反常积分甚至绝对收敛且绝对值不超过一。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+**练习 118.5 解。** 对每个固定单位类，(118.5) 等价于 $\pi_{q,a}(x)=x/[\varphi(q)\log x]+o(x/\log x)$。两式相减时主项完全消掉，而两个 $o(x/\log x)$ 之差仍是同阶小量，故差为题述量级。在不相交的 $r$ 个类中，计数可直接相加，有限个小量相加仍是 $o(x/\log x)$，得到合计 $rx/[\varphi(q)\log x]+o(x/\log x)$。除以普通素数计数 $\pi(x)\sim x/\log x$（模二结论补回二），极限正是 $r/\varphi(q)$。关于差的符号，$o(x/\log x)$ 只约束相对大小，既允许正数也允许负数或零，并不提供恒定的符号信息。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+**练习 119.1 解。** 此时 $h=\varphi(2)=1$，$D_{2,1}=-L'/L$ 对主特征而言。用给定的 zeta Laurent 展开写为 $\zeta(s)=(s-1)^{-1}[1+\gamma(s-1)+O((s-1)^2)]$，括号内在一处全纯且取值一。因此
+$$
+ -\zeta'(s)/\zeta(s)=\frac1{s-1}-\gamma+O(s-1).
+$$
+另一方面 $L(s,\chi_0)=(1-2^{-s})\zeta(s)$，故
+$$
+ -L'(s,\chi_0)/L(s,\chi_0)
+ =-\zeta'(s)/\zeta(s)-\frac{(\log2)2^{-s}}{1-2^{-s}}.
+$$
+末项在 $s=1$ 为 $-\log2$，所以去掉主部 $1/(s-1)$ 后的常数项为 $d_{2,1}=-\gamma-\log2$。
+
+</div>
+
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+**练习 119.2 解。** 当 $p\equiv1\pmod3$ 时，所有正整数次幂均在余数一；当 $p\equiv2\pmod3$ 时，偶次幂在余数一，奇次幂在余数二。只取 $k\ge2$ 的几何级数，$\sum_{k\ge2}p^{-k}=1/[p(p-1)]$，$\sum_{j\ge1}p^{-2j}=1/(p^2-1)$，$\sum_{j\ge1}p^{-(2j+1)}=1/[p(p^2-1)]$。从而
+$$
+ \begin{aligned}
+ J_{3,1}
+ &=\sum_{p\equiv1\ (3)}\frac{\log p}{p(p-1)}
+    +\sum_{p\equiv2\ (3)}\frac{\log p}{p^2-1},\\
+ J_{3,2}&=\sum_{p\equiv2\ (3)}\frac{\log p}{p(p^2-1)}.
+ \end{aligned}
+$$
+所有和绝对收敛已由第 119.2 节给出，因此按素数分类并将每项的几何级数求和合法。素数三的任何幂都不是单位余数，不参与任一表达式。
+
+</div>
+
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+**练习 119.3 解。** 区间内的加权和是 $B_{q,a}(\lambda x)-B_{q,a}(x)$。由 (119.3)，两次计算的常数项相消，并有 $\log(\lambda x)-\log x=\log\lambda$，余下的小量差仍趋于零，所以极限为 $c\log\lambda$。记此区间的对数权和为 $U(x)$，倒数和为 $V(x)$。因为 $\log x<\log p\le\log x+\log\lambda$ 且每项非负，
+$$
+ \frac{\log x}{\log x+\log\lambda}U(x)
+ \le(\log x)V(x)\le U(x).
+$$
+左边的比率趋于一，故由夹逼得到 $(\log x)V(x)\to c\log\lambda$。
+
+</div>
+
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+**练习 119.4 解。** 取 $P_{q,a}^{\le}(x^r)-P_{q,a}^{\le}(x)$，由 (119.4)，两项的常数抵消，而 $\log\log(x^r)-\log\log x=\log r$。因 $r>1$ 固定，第一项的误差为 $o(1/\log(x^r))=o(1/\log x)$，第二项同阶，故其差仍为 $o(1/\log x)$。相比之下，题 119.3 的区间是 $[x,\lambda x]$，固定的倍数只给倒数和 $\asymp1/\log x$ 的尺度；本题的上端为 $x^r$，是以对数为变量时的固定倍数，倒数和因此具有严格正的常数极限 $c\log r$。
+
+</div>
+
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+**练习 119.5 解。** 取 $c>0$，在 $x\ge e$ 定义 $A(x)=x(c+1/\log x)$，而在 $1\le x<e$ 定义 $A(x)=e(c+1)$。该函数非负且在 $e$ 处连续。对 $x>e$，
+$$
+ A'(x)=c+\frac{\log x-1}{(\log x)^2}\ge c>0,
+$$
+所以全区间单调不减。又 $A(x)/x=c+1/\log x\to c$。然而在 $x\ge e$ 时，
+$$
+ \int_1^x\frac{A(u)-cu}{u^2}\,\mathrm du
+ =\int_1^e\frac{A(u)-cu}{u^2}\,\mathrm du
+   +\int_e^x\frac{\mathrm du}{u\log u}
+ =\text{常数}+\log\log x,
+$$
+趋于正无穷。故点态比率趋于 $c$ 即使配合单调性，也不能保证该反常积分存在有限极限。
+
+</div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+**练习 120.1 解。** 利用 $\log(v/b)=\log v-\log b$（均为正实变量的实对数），且 $\int_0^\infty e^{-v}\,\mathrm dv=1$，由 (120.3) 立即得到
+$$
+ \int_0^\infty e^{-v}\log(v/b)\,\mathrm dv=-\gamma-\log b .
+$$
+两个被积函数的绝对积分都有限，故上述分拆合法。再在 $\int_0^\infty e^{-bu}\log u\,\mathrm du$ 中置 $v=bu$，即得 $(-\gamma-\log b)/b$。这里 $b>0$ 保证换元把整个正半轴映为正半轴且指数衰减。
+
+</div>
+
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+**练习 120.2 解。** 由 (120.4)，$M_{4,1}-M_{4,3}=C_{4,1}-C_{4,3}$，因为同一模数的 $\gamma/\varphi(4)$ 完全相等。两个 Abel 素数和主项也完全相同，故其常数差是 $s\downarrow1$ 时 $\sum_{p\ne2}\chi(p)p^{-s}$ 的极限，其中 $\chi$ 是模四非主实特征。由题 116.1 及 $L(1,\chi)=\pi/4$，
+$$
+ M_{4,1}-M_{4,3}
+ =\log(\pi/4)-\sum_{p\ne2}\sum_{k\ge2}\frac{\chi(p)^k}{kp^k}.
+$$
+该双和的绝对值之和至多为 $\sum_{n\ge2}1/[n(n-1)]=1$，因此此式的右端只需一个确定的初等对数与绝对收敛的高次项，不再需要比较两个发散的普通素数倒数级数。
+
+</div>
+
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+**练习 120.3 解。** 对任意固定 $\lambda>0$，当 $x\to\infty$ 时 $x^\lambda\to\infty$，所以 (120.5) 可同时用于 $x^\lambda$ 与 $x$。两个乘积的正主项常数 $G_{q,a}$ 相消，而 $\log(x^\lambda)=\lambda\log x$，于是比值趋于 $\lambda^{-c}$。若 $\lambda>1$，原比值恰为
+$$
+ \prod_{\substack{x<p\le x^\lambda\\p\equiv a\ (q)}}(1-1/p).
+$$
+每个因子介于零与一；其极限 $\lambda^{-c}$ 因 $c=1/\varphi(q)>0$ 而严格小于一。这不仅给了乘积的上界，也计算了一个与区间宽度（对数尺度）相关的确切极限。
+
+</div>
+
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+**练习 120.4 解。** $\varphi(6)=2$，单位类为一与五。由 (120.6)，$G_{6,1}G_{6,5}=3e^{-\gamma}$。它们的指数 $-1/2$ 相加为 $-1$，所以两个类的乘积相乘后主项为 $3e^{-\gamma}/\log x$。对 $x\ge3$ 补回两个不在单位类的素数二、三，其因子之积 $(1-1/2)(1-1/3)=1/3$，于是普通素数乘积主项为 $e^{-\gamma}/\log x$。模数删除的有限素数因子只改变前置常数，不改变对数幂次。
+
+</div>
+
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+**练习 120.5 解。** 左侧差恰为 $p>x$、$p\equiv a\pmod q$、$k\ge2$ 的非负双和。去掉同余限制并以 $1/k\le1$ 放大每项，得
+$$
+ 0\le\text{差}\le\sum_{p>x}\frac1{p(p-1)}
+ \le\sum_{n=\lfloor x\rfloor+1}^\infty
+          \left(\frac1{n-1}-\frac1n\right)=\frac1{\lfloor x\rfloor}.
+$$
+由 (119.4)，若 Euler 对数中仅留下素数一次项，则对数主项仍为 $c\log\log x$，负指数化后得到正确的 $(\log x)^{-c}$ 量级。然而删掉的高次项其实趋于 $T_{q,a}>0$（该类存在素数，且每个素数的二次项正），故前置常数由正确的 $e^{-M_{q,a}-T_{q,a}}$ 误变为 $e^{-M_{q,a}}$，二者有固定的不等于一的比例 $e^{T_{q,a}}$，并非趋于一的相对误差。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+**练习 121.1 解。** 奇直角边已经是 $45$，偶直角边为 $28$，斜边为 $53$。半和 $(53+45)/2=49=7^2$，半差 $(53-45)/2=4=2^2$，故 $m=7,n=2$，二者互素且奇偶相反；核对 $2mn=28$。第二组为第一组三边的三倍，第一组本原，因为 $\gcd(45,28)=1$，故第二组公因子恰为三。将其三边除以三后，仍得到参数 $(7,2)$。
+
+</div>
+
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+**练习 121.2 解。** $25=5^2$ 只有一个不同的一模四素因子，故本原组个数为一。$45=3^2\cdot5$ 含有三模四素因子，故为零。$85=5\cdot17$ 有两个不同的一模四素因子，故为二；$125=5^3$ 仍只有一个，故为一。对 $85$，两个参数 $(9,2)$ 与 $(7,6)$ 都满足 $m^2+n^2=85$，互素而奇偶相反，给出
+$$
+ (a,b,c)=(77,36,85),\qquad(13,84,85).
+$$
+由 (121.3) 已知恰有两组，且这两个参数不同、所得三元组不同，所以列举完整。
+
+</div>
+
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+**练习 121.3 解。** 由 $b=2mn$ 且 $m,n$ 奇偶相反，知 $4\mid b$，所以面积 $ab/2$ 被二整除。又若两个直角边都不被三整除，则 $a^2\equiv b^2\equiv1\pmod3$，因而 $c^2\equiv2\pmod3$，而平方模三只能为零或一，矛盾。因此三整除 $a$ 或 $b$。面积的因子二可约去但不影响三整除性，所以面积也被三整除，与前面的二整除性相合即有六整除面积。$3,4,5$ 是本原勾股组，其面积恰为 $3\cdot4/2=6$，不被十二整除。
+
+</div>
+
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+**练习 121.4 解。** 由 (121.1)，周长 $a+b+c=2m^2+2mn=2m(m+n)$，所以 $m\mid P/2$。由于 $0<n<m$，有 $m^2<m(m+n)<2m^2$，即 $P/4<m^2<P/2$，得到题述严格不等式。对 $P=84$，$21<m^2<42$，可能的整数为五或六；五不整除 $P/2=42$，而六整除，给 $m+n=42/6=7$，故 $n=1$。该参数互素且奇偶相反，给三边 $(35,12,37)$，其周长为八十四。所有可能的 $m$ 都已筛过，故只有这一组。
+
+</div>
+
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+**练习 121.5 解。** 先用第 121.3 节逆参数公式 $t=Y/(1+X)$，得到
+$$
+ t=\frac{21/29}{1+20/29}=\frac{21}{49}=\frac37.
+$$
+既约正分数给 $m=7,n=3$，但两者均为奇数，不满足 (121.1) 的本原条件。未经约化的公式给 $(40,42,58)$，三边公因子为二，故约化后是 $(20,21,29)$。在标准顺序中奇直角边须在前，交换得 $(21,20,29)$；其半和 $(29+21)/2=25=5^2$，半差 $(29-21)/2=4=2^2$，故标准本原参数为 $(5,2)$。
+
+</div>
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+**练习 122.1 解。** 无奇偶限制时，给定整数第一坐标 $m$，允许的第二坐标数为 $\ell(m)+O(1)$（相邻整数间隔一），而引理中已证明长度和与面积相差 $O(R)$。所以全部格点数 $N_R^{\mathrm{all}}=R^2(\beta-\alpha)/2+O(R+1)$。再要求互素，对全部公共因子使用第 122.2 节的 Möbius 反演，这次因子 $d$ 可以为偶数，故
+$$
+ M_R^{\mathrm{all}}=\sum_{d\le R}\mu(d)N_{R/d}^{\mathrm{all}}
+ =\frac{R^2(\beta-\alpha)}2\sum_{d\ge1}\frac{\mu(d)}{d^2}
+    +O(R\log(2R)).
+$$
+乘性与绝对收敛给 $\sum_d\mu(d)/d^2=1/\zeta(2)=6/\pi^2$，因此本原格点密度为 $6/\pi^2$。第 (122.2) 式所计格点的密度为 $4/\pi^2$，而本题扇形角宽固定正值，所以两种计数的主项相除得 $2/3$，即本原格点中奇偶相反的比例趋于三分之二。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+**练习 122.2 解。** 因 $m>n\ge1$、$m^2+1\le50$，只需检查 $2\le m\le7$。在每个 $m$ 下，检查四项条件：$1\le n<m$、$(m,n)$ 互素、奇偶相反、平方和不超过五十，得
+$$
+\begin{array}{c|c|c}
+(m,n)&c=m^2+n^2&\lfloor50/c\rfloor\\\hline
+(2,1)&5&10\\
+(3,2)&13&3\\
+(4,1)&17&2\\
+(4,3)&25&2\\
+(5,2)&29&1\\
+(5,4)&41&1\\
+(6,1)&37&1
+\end{array}
+$$
+例如 $m=7$ 时 $n$ 只可能为一，却与七同奇；$m=6$ 时 $n=1,2,3$ 都满足平方上界，但后两者不互素。其他参数也按相同筛法逐一得到，故共七组，即 $P(50)=7$。按唯一的本原化表示，每组所有不超过斜边上界的整数倍，个数为表最后一列。相加得 $T(50)=10+3+2+2+1+1+1=20$。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+**练习 122.3 解。** 若 $0\le u<v\le\pi/4$，条件 $u<\vartheta\le v$ 等价于 $\theta$ 落入 $u<\theta\le v$ 或 $\pi/2-v\le\theta<\pi/2-u$ 的两个区间；如果 $v=\pi/4$ 两区间在一个端点相接，最多重复一个角值。定理 122.1 后的证明给出任意固定区间的均匀比例；开闭端点差不影响极限，因为可用含该端点的任意小正长度区间的极限比例控制单点比例，并令长度趋零。两区间长度和为 $2(v-u)$，故比例趋于 $4(v-u)/\pi$，即较小锐角在 $(0,\pi/4)$ 内均匀分布。$\vartheta>\pi/6$ 对应 $\theta$ 在 $(\pi/6,\pi/3)$，长度 $\pi/6$，比例极限是 $(2/\pi)(\pi/6)=1/3$。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+**练习 122.4 解。** 设 $P_{(u,v]}(y)$ 为本原组对应的角限制计数，则第 122.3 节已证明
+$$
+ P_{(u,v]}(y)=\frac{v-u}{\pi^2}y+O(\sqrt y\log(2y)).
+$$
+将任意已约化组乘公共正整数并不改变角度，所以全部组的计数恰为 $\sum_{d\le x}P_{(u,v]}(x/d)$。把渐近式代入，主项成为 $(v-u)x\log x/\pi^2+O(x)$，误差和由第 122.4 节的积分比较也为 $O(x)$，所以题述主项成立。一般组乘的公共因子可能为偶数，这时两直角边同时成为偶数，无法只凭奇偶辨认原偶直角边；先约化为本原组才总是唯一选定对应的角。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+**练习 122.5 解。** 由 (122.3)，固定 $\lambda>1$ 时，
+$$
+ P(\lambda x)-P(x)=\frac{(\lambda-1)x}{2\pi}
+           +O(\sqrt x\log(2x)).
+$$
+余项为 $o(x)$，系数 $(\lambda-1)/(2\pi)$ 严格为正，故渐近等价成立。由 (122.4) 和 (122.3)，$T(x)\sim x\log x/(2\pi)$、$P(x)\sim x/(2\pi)$，所以
+$$
+ \frac{P(x)}{T(x)}\sim\frac1{\log x}.
+$$
+因此比例本身趋零，而乘上 $\log x$ 后趋一。
+
+</div>
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+**练习 123.1 解。** 若非零整数 $A,B$ 满足 $A^2=B^4$，则两边正平方根相等，得到 $|A|=B^2=|B|^2$。进一步若正整数 $N=(p/q)^2$，其中 $p,q$ 是互素正整数，则 $Nq^2=p^2$。若 $q>1$，取 $q$ 的任一素因子，它必整除 $p^2$，因而整除 $p$，与互素性矛盾。所以 $q=1$，即 $N=p^2$。这个证明也解释了将三边整数化（或本原化）时有理平方与整数平方的区别为何可处理。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+**练习 123.2 解。** 已有 $r^2=m+n$、$s^2=m-n$，两整数 $m+n,m-n$ 互素，故 $r,s$ 互素。现在 $w+z=r,w-z=s$，若 $w,z$ 有共同素因子，则它整除 $r,s$，矛盾，所以 $\gcd(w,z)=1$。又 $w+z=r$ 为奇数，故二者奇偶相反。最小斜边的矛盾并不需要直接证明新三角形本原：原反例是在所有具有整数三边及平方面积的三角形中取最小斜边，而构造已经保证 $(w,z,u)$ 是同种三角形、面积仍是正整数平方、新斜边更小。这些条件本身便足以构成矛盾。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+**练习 123.3 解。** 若非零有理数 $x,y,z$ 满足 $x^4+y^4=z^2$，将其取绝对值仍满足等式。令 $D$ 为三者最简分母的正公倍数，则 $X=D|x|,Y=D|y|,Z=D^2|z|$ 都是正整数（$D^2$ 仍被 $z$ 的分母整除）。由于两边乘以 $D^4$，
+$$
+ X^4+Y^4=D^4(x^4+y^4)=D^4z^2=Z^2,
+$$
+违背定理 123.3。关键在于平方变量需乘 $D^2$ 而不是 $D$，因为原方程按 $x,y$ 的尺度为四次齐次，直接给三个变量乘同一数不保持它。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+**练习 123.4 解。** 取平方根非负：$0\le r<s<t$。若共同差为 $d^2>0$，有 $s^2-r^2=t^2-s^2=d^2$，所以 $r^2+t^2=2s^2$、$t^2-r^2=2d^2$。令正整数边 $a=t+r$、$b=t-r$、$c=2s$，则
+$$
+ a^2+b^2=2(t^2+r^2)=4s^2=c^2,\qquad
+ ab/2=(t^2-r^2)/2=d^2.
+$$
+从而得到整数三边、正整数平方面积的直角三角形，与定理 123.1 矛盾。即便 $r=0$，上述三边仍为正，所以不需要额外排除零作为第一个平方。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+**练习 123.5 解。** 由 $m$ 奇、$n$ 偶且 $\gcd(m,n)=1$，得到 $\gcd(m,2n)=1$。如果 $m(2n)=y^2$，每个素数指数只来自互素的两个因子之一，故两个因子都为平方，即 $m=r^2,2n=w^2$。因 $w^2$ 偶，$w$ 偶，可设 $w=2s$，得到 $n=2s^2$。若去掉互素性，取 $m=27,n=6$（仍然 $m>n>0$、一奇一偶），则 $2mn=324=18^2$，但 $m=27$ 不是平方，$n/2=3$ 也不是平方，说明公因子妨碍分别检查每个因子的素数指数。
+
+</div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+**练习 124.1 解。** $18=3^2\cdot2$，其无平方因子代表为二；仅用本题列出的面积六为同余数与一不是同余数等结论，尚不能判定二，故在这些信息下对十八不下判断。$24=2^2\cdot6$，所以它为同余数，对应于将 $(3,4,5)$ 乘二，得面积二十四的三边 $(6,8,10)$。$25=5^2$，不是同余数。$54=3^2\cdot6$，为同余数，可将上述原三边乘三，得到 $(9,12,15)$，其面积五十四。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+**练习 124.2 解。** 由定理 124.2，$r=|3/2-20/3|/2=31/12$、$s=41/12$、$t=(3/2+20/3)/2=49/12$。三个平方为 $961/144,1681/144,2401/144$，其相邻平方差均为 $720/144=5$。反变换给 $a=t+r=80/12=20/3$、$b=t-r=18/12=3/2$、$c=2s=41/6$，正与原三边一致，只有直角边顺序交换。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+**练习 124.3 解。** 给出的三边均为正有理数，并且
+$$
+ \left(\frac{35}{12}\right)^2+
+ \left(\frac{24}{5}\right)^2
+ =\frac{30625+82944}{3600}
+ =\frac{113569}{3600}=\left(\frac{337}{60}\right)^2.
+$$
+面积 $((35/12)(24/5))/2=7$，故为所求。由 (124.2) 得
+$$
+ X=7\frac{337/60+35/12}{24/5}=\frac{112}9,\qquad
+ Y=\frac{35}{12}X=\frac{980}{27}.
+$$
+代入 $E_7$，有
+$$
+ X^3-49X=\frac{112^3-49\cdot112\cdot81}{729}
+        =\frac{960400}{729}=\left(\frac{980}{27}\right)^2 .
+$$
+得到 $Y\ne0$ 的有理点。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+**练习 124.4 解。** $Y\ne0$ 使 $X\ne0$，且 $N>0$，所以变换良好、$Y'\ne0$。利用原方程，
+$$
+ (X')^3-N^2X'=-\frac{N^6}{X^3}+\frac{N^4}X
+       =\frac{N^4}{X^4}X(X^2-N^2)
+       =\frac{N^4Y^2}{X^4}=(Y')^2.
+$$
+将新点代入 (124.3)，第一个取绝对值前的表达式为 $(N^2-X^2)/Y$，与原第一表达式只差符号；第二表达式为 $-2NX/Y$，也只差符号；第三表达式为 $(N^2+X^2)/Y$，保持不变。因此取绝对值后得到完全相同的三边。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+**练习 124.5 解。** 对 $M=d^2N$，把 $Y^2=X^3-N^2 X$ 乘 $d^6$ 即得 $(d^3Y)^2=(d^2X)^3-M^2(d^2X)$，所以正变换 $(X,Y)\mapsto(d^2X,d^3Y)$ 把 $E_N$ 的有理点变成 $E_M$ 的有理点。因为有理数 $d$ 非零，用 $(d^{-2}X',d^{-3}Y')$ 即逆变换，而且非零 $Y$ 的条件保持。代入三边公式，$X'^2-M^2=d^4(X^2-N^2)$、$2MX'=d^4(2NX)$、$X'^2+M^2=d^4(X^2+N^2)$，分母为 $d^3Y$，三个比值取绝对值均乘以 $|d|$。若 $E_9$ 存在 $Y\ne0$ 的有理点，令 $N=1,d=3$ 并逆变换将得到 $E_1$ 的非零 $Y$ 有理点；按定理 124.3 将使一成为同余数，违背命题 124.1。因此 $E_9$ 不存在满足 $Y\ne0$ 的有理点。这不排除 $E_9$ 的三个 $Y=0$ 点，它们与条件无关。
+
+</div>
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+**练习 125.1 解。** 模六余数依次为 $0,1,2,3,4,5$，对应最小代表
+$$
+ (w_0,w_1,w_2,w_3,w_4,w_5)=(0,13,8,9,4,17).
+$$
+这些数分别可写为零、$9+4$、$4+4$、九、四、$9+4+4$。要验证最小性，只需逐类检查更小的候选：余数一是一、七；余数二是二；余数三是三；余数四已经取得最小的非负整数四；余数五是五、十一。这些未表示候选除十一之外均为小于四的正偶数或小于九的正奇数，十一若使用九则还差二，不使用九则无法为奇数。故所得 Apéry 代表确实最小。用 (125.2)，$F=17-6=11$，$\sum_r w_r=51$，$\sum_r w_r^2=619$，所以
+$$
+ g=51/6-5/2=6,\qquad
+ J=619/12-51/2+35/12=29.
+$$
+(125.2) 的三个式子计算的都是同一个半群的实际缺口属性，而非模数相关的新定义；因此允许用不同的 $m\in S$ 分列，结果必须一致。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+**练习 125.2 解。** 可表示的余数代表依次为 $(0,16,7,18,9)$，其中 $16=7+9,18=9+9$。检查更小的候选：余数一为 $1,6,11$；余数二为二；余数三为 $3,8,13$；余数四为四。小于五的候选均不可能，六、八既不是任何生成元也小于最小两生成元和十；十一、十三小于三个生成元的和十五，若可表示只可能是两个生成元的和，但 $5+5,5+7,5+9,7+7,7+9,9+9$ 均为偶数。因此这些候选都不是 $S$ 的元素，代表确最小。按余数逐列得到全部缺口
+$$
+ 1,2,3,4,6,8,11,13.
+$$
+它们的最大值为十三，总数为八，总和为四十八；也可由 $\max w_r=18$、$\sum w_r=50$、$\sum w_r^2=710$ 代入 (125.2) 核对 $F=13,g=8,J=710/10-50/2+24/12=48$。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+**练习 125.3 解。** 连续 $m$ 个整数恰覆盖模 $m$ 的所有剩余类。对任意整数 $n\ge B$，用 Euclid 除法写 $n-B=jm+r$（$j\ge0,0\le r<m$），即 $n=(B+r)+jm$。按假设 $B+r\in S$，又 $m\in S$，由加法封闭性得到 $n\in S$。所以不存在不小于 $B$ 的缺口，最大缺口至多 $B-1$，若没有缺口则按规定 $F=-1$ 仍满足。这个论证解释了逐个测试可表示性时遇到一段连续 $m$ 个可表示数即可停止的条件。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+**练习 125.4 解。** 由加法封闭，$w_r+w_s\in S$，并且它模 $m$ 的余数是 $t$。因为 $w_t$ 是该类内的最小非负元素，所以 $w_t\le w_r+w_s$。令 $\kappa=\lfloor(r+s)/m\rfloor\in\{0,1\}$，则 $r+s=t+m\kappa$。将 $w_t=t+mh_t,w_r=r+mh_r,w_s=s+mh_s$ 代入并消去余数 $t$，得到
+$$
+ h_t\le h_r+h_s+\kappa=h_r+h_s+\lfloor(r+s)/m\rfloor.
+$$
+进位项正是从两个标准余数的和中减去的一个（或零个）模数，因此不能随意去掉。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+**练习 125.5 解。** 若最小生成元 $m=1$，任何非负整数都可由一累加得到，故没有缺口，$F=-1$。上界 $(m-1)A-m=0\cdot A-1=-1$，恰相等。对 $6,9,20$，最大公因子为一，所以数值半群条件成立；取 $m=6,A=20$， (125.3) 给 $F\le5\cdot20-6=94$。这来自对最小代表中所用生成元数目的统一估计，每个代表的实际组合可以使用更少的生成元或更小的生成元。因此上界不能自动成为精确的最大缺口；需要真正求各个 $w_r$ 或作其他精确分析。
+
+</div>
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+**练习 126.1 解。** 模四中 $b=7\equiv3$，所以对每个 $n$，在 $0\le y_0<4$ 中求 $3y_0\equiv n\pmod4$。对十七有 $y_0=3$，$x_0=(17-21)/4=-1$，故其标准式为 $4(-1)+7\cdot3$，不在 $S$。对十八，$y_0=2$、$x_0=(18-14)/4=1$，标准式 $4+14$ 本身是非负表达式。对四十三，$y_0=1$、$x_0=(43-7)/4=9$，标准式 $36+7$ 亦为非负表达式。这样可直接按标准式第一系数符号判定，而无需逐个尝试所有系数组合。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+**练习 126.2 解。** (126.2) 给 $F=40-5-8=27$，$g=4\cdot7/2=14$，$J=4\cdot7(80-5-8-1)/12=154$。Apéry 集合相对模五的代表依次为 $(0,16,32,8,24)$，因为 $8\equiv3\pmod5$，其倍数 $0,8,16,24,32$ 恰覆盖各类，并由引理 126.1 在各类最小。逐类列出低于相应代表的非负整数，再按大小排序，得到
+$$
+ 1,2,3,4,6,7,9,11,12,14,17,19,22,27 .
+$$
+最大值二十七、个数十四、总和一百五十四，与公式吻合。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+**练习 126.3 解。** $S=\langle3,4,5\rangle$ 含连续三个整数三、四、五且三为生成元，由题 125.3 知所有 $n\ge3$ 都在 $S$，一、二显然不能表示。因此缺口为 $1,2$，$F=2$。在 $n=1$ 时，$F-n=1$ 同样不属于 $S$，互补对称性要求恰一个属于 $S$，这里却均不属于。另一个具有不同互补数的例子是 $\langle5,6,7\rangle$：五、六、七可表示，八、九不能表示，十至十四连续可表示（分别为 $5+5,5+6,5+7,6+7,7+7$），其后均可表示。所以 $F=9$，且 $n=1,F-n=8$ 是两个互异缺口，同样违背互补对称性。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+**练习 126.4 解。** 当 $a=2,b$ 为奇正整数时，$1-z^{2b}=(1-z^b)(1+z^b)$，且 $1-z^2=(1-z)(1+z)$，所以 (126.3) 化为
+$$
+ G_S(z)=\frac{1+z}{1-z^2}-\frac{1+z^b}{1-z^2}
+       =\frac{z-z^b}{1-z^2}
+       =z+z^3+\cdots+z^{b-2}.
+$$
+全部缺口恰为低于 $b$ 的正奇数，最大值 $b-2$、个数 $(b-1)/2$。前 $k=(b-1)/2$ 个正奇数的和 $\sum_{j=1}^k(2j-1)=k^2=(b-1)^2/4$。代入 (126.2) 的 $a=2$，依次得到 $2b-2-b=b-2$、$(b-1)/2$、$(b-1)(3b-3)/12=(b-1)^2/4$，三式完全相同。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+**练习 126.5 解。** 任一整数解由标准式写为 $(x,y)=(x_0-kb,y_0+ka)$，$k\in\mathbb Z$。由 $0\le y_0<a$，非负的 $y$ 等价于 $k\ge0$；非负的 $x$ 等价于 $k\le\lfloor x_0/b\rfloor$，于是当 $x_0\ge0$ 时解数为 $1+\lfloor x_0/b\rfloor$。若 $x_0<0$ 且 $n\ge0$，由 $ax_0=n-by_0\ge-b(a-1)>-ab$，有 $-b<x_0<0$，故 $\lfloor x_0/b\rfloor=-1$，公式恰为零。在 $n$ 增加 $ab$ 后，标准式的 $y_0$ 不变而 $x_0$ 增加 $b$，整部加一，所以 $R(n+ab)=R(n)+1$。当 $a=3,b=5$，$7=3(-1)+5\cdot2$，解数零；$22=7+15,37=22+15$，因此两个解数依次为一和二（分别可检查 $22=3\cdot4+5\cdot2$，$37=3\cdot9+5\cdot2=3\cdot4+5\cdot5$）。
+
+</div>
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+**练习 127.1 解。** 通过筛选意味着不被二、三整除，所以模六恰为余数一或五。完整容斥的主项比例为 $(1-1/2)(1-1/3)=1/3$（两类占六类中的两类）。当整数范围为一至二十五时，共有十二个二的倍数、八个三的倍数、四个六的倍数，因此精确计数为 $25-12-8+4=9$。直接列出的通过数为 $1,5,7,11,13,17,19,23,25$，恰九个。主项 $25/3$ 不一定为整数，有限容斥式中的取整误差补足了这个区别。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+**练习 127.2 解。** 此时 $g(2)=1/2,g(3)=1/3$，故 $h(2)=1,h(3)=2$。下闭集合 $\mathcal D=\{1,2,3\}$，所以 $G=1+1+1/2=5/2$。由 (127.5)，
+$$
+ \lambda_2=\frac{-1}{Gg(2)h(2)}=-4/5,\qquad
+ \lambda_3=\frac{-1}{Gg(3)h(3)}=-3/5.
+$$
+注意 $g([2,3])=g(6)=1/6$，即便六不是支持内的权索引，它仍可能出现在二次型中。将 $\lambda_1=1$ 和两个权代入，
+$$
+ Q=1+\tfrac12(4/5)^2+\tfrac13(3/5)^2
+        -2\cdot\tfrac12\cdot\tfrac45
+        -2\cdot\tfrac13\cdot\tfrac35
+        +\tfrac{2}{6}\cdot\tfrac45\cdot\tfrac35
+ =\frac25=1/G.
+$$
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+**练习 127.3 解。** $P$ 无平方因子，且支持包含全部因子，故
+$$
+ G=\sum_{r\mid P}\frac1{h(r)}
+  =\prod_{p\mid P}(1+1/h(p))
+  =\prod_{p\mid P}\frac1{1-g(p)} .
+$$
+另一方面 (127.5) 中的和可按 $r=dk$ 分解为 $h(d)^{-1}\prod_{p\mid P,\ p\nmid d}(1+1/h(p))$。除以 $G$ 后有
+$$
+ \lambda_d g(d)
+ =\mu(d)\prod_{p\mid d}\frac1{1+h(p)}
+ =\mu(d)g(d).
+$$
+因每个 $g(d)>0$，权恰为 $\mu(d)$。对每个整数，平方内的和就是有限容斥乘积 $\prod_{p\mid P}(1-I_p(n))$。它值域为 $\{0,1\}$，平方与自身相同，故不等式 (127.2) 之前的点态上界在此情形实际上是精确指示。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+**练习 127.4 解。** 对任意实向量 $\lambda$（此题不附加 $\lambda_1=1$），(127.3) 给 $Q=\sum_r h(r)y_r^2\ge0$，因为每个 $h(r)>0$。若 $Q=0$，则每个 $y_r=0$；由 (127.4) 得 $\lambda_dg(d)=0$ 对所有 $d\in\mathcal D$ 成立。因所有 $g(d)>0$，只可能 $\lambda_d=0$ 对所有 $d$ 成立。因此任何非零实向量的二次型严格正，而矩阵本身由 $[d,e]=[e,d]$ 对称，故为正定矩阵。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+**练习 127.5 解。** 若 $D_1\le D_2$，则第一组支持包含于第二组；$G$ 的每个求和项 $\mu(r)^2/h(r)>0$，故 $G(D_1)\le G(D_2)$，当 $X\ge0$ 时 $X/G(D_2)\le X/G(D_1)$。然而 (127.2) 的误差界是关于支持及权的双和，扩大支持后多出更多项，也改变所有旧权（由 (127.5) 可见）；由于绝对值及不同的权组，没有从主项单调不增推出整个误差界单调不增的逻辑。因此选 $D$ 必须兼顾主项和余项，而不能只为使 $G$ 最大而盲目扩大支持。
+
+</div>
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+**练习 128.1 解。** 此时 $g(2)=1/2,g(3)=2/3$，所以 $h(2)=1$、$h(3)=1/2$。支持仍是 $1,2,3$，故 $G=1+1+2=4$。式 (127.5) 给 $\lambda_2=-1/(Gg(2)h(2))=-1/2$、$\lambda_3=-1/(Gg(3)h(3))=-3/4$。二者的最小公倍数六有 $g(6)=g(2)g(3)=1/3$，直接核对
+$$
+ Q=1+\tfrac12(1/2)^2+\tfrac23(3/4)^2
+   -2\cdot\tfrac12\cdot\tfrac12-2\cdot\tfrac23\cdot\tfrac34
+   +\tfrac23\cdot\tfrac12\cdot\tfrac34
+ =1/4=1/G.
+$$
+这里即使二、三两素数的权为负，整个平方权仍是非负的。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+**练习 128.2 解。** 模 $p$ 排除余数零与负 $k$；两者相同恰在 $p\mid k$ 时成立。所以对 $p\mid k$ 有 $\rho(p)=1$，否则 $\rho(p)=2$。由于 $k$ 为偶数，素数二属于第一类，故所有筛素数满足 $g(p)<1$ 且 $g(p)\le2/3$。对 $D=x^{1/4}$，(128.2) 的误差估计因此完全相同。限制 $G$ 中的项到与 $k$ 互素的无平方因子整数，可得
+$$
+ G\ge\sum_{n\le D}\frac{\mu(n)^2 2^{\omega(n)}\mathbf 1_{(n,k)=1}}n.
+$$
+由于二整除 $k$，所剩整数自动为奇数。令 $a_k(n)$ 为上式分子，构造乘性函数 $f_k$：对 $p\mid k$ 局部生成式取 $(1-u)^2$，对 $p\nmid k$ 取 $(1+2u)(1-u)^2$，则比较素数幂得 $a_k=f_k*\tau_2$。只有有限多个 $p\mid k$ 的因子不同于引理 128.1 中的奇素数局部生成式，因此 $\sum_n|f_k(n)|/n<\infty$。按引理中的同一卷积和控制收敛步骤，右边下界渐近于
+$$
+ C_k\log^2D,\qquad C_k=\tfrac12\prod_{p\mid k}(1-1/p)^2
+                  \prod_{p\nmid k}(1+2/p)(1-1/p)^2>0.
+$$
+前一乘积有限且正，后一乘积由局部因子为 $1+O(p^{-2})$ 且严格正而收敛到正数。对于 $n>D$ 的素数对 $n,n+k$，两项均大于筛素数，必通过筛选；较小的 $n$ 至多贡献 $D$。于是 $\pi_k(x)\le D+x/G+O(D^2(1+\log D)^{10})=O_k(x/\log^2 x)$。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+**练习 128.3 解。** 因 $k$ 为奇数，$n,n+k$ 必奇偶相反，若二者都为素数，其中偶数必须等于二。又 $n\ge2,k>0$，有 $n+k>2$，所以只能 $n=2$，另一项为 $2+k$。它若为素数则恰一组，否则无组。模二排除余数零与 $-k\equiv1$ 时，全部剩余类都被排除，故通过筛选的集合为空（若加入素数二）。这正是第 127.1 节预先单独处理 $\rho(p)=p$ 的情形。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+**练习 128.4 解。** 先对 $y>x$ 的有限区间应用部分求和式：
+$$
+ \sum_{\substack{x<p\le y\\p,p+2\text{ 素数}}}\frac1p
+ =\frac{\pi_2(y)}y-\frac{\pi_2(x)}x
+       +\int_x^y\frac{\pi_2(t)}{t^2}\,\mathrm dt.
+$$
+由定理 128.2，$\pi_2(y)/y\to0$，积分的绝对值至多为非负函数 $C/[t(\log t)^2]$ 从 $x$ 到 $y$ 的积分。令 $y\to\infty$，由非负项及可积主控，得到有限的无穷尾和
+$$
+ 0\le\sum_{\substack{p>x\\p,p+2\text{ 素数}}}\frac1p
+ \le\int_x^\infty\frac{C}{t(\log t)^2}\,\mathrm dt=\frac C{\log x}
+$$
+（这里忽略非正项 $-\pi_2(x)/x$ 只会放大上界）。这就是所求尾部估计。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+**练习 128.5 解。** 对每个 $p\in\mathcal P$，排除的类数小于 $p$，可任选一个余数 $a_p$ 不在 $\{0,-2\}\pmod p$ 中。由于素数无限（第一章），可选两个不同的素数 $r,s$ 均不在有限集合中。给出同余条件
+$$
+ n\equiv a_p\pmod p\ (p\in\mathcal P),\qquad
+ n\equiv0\pmod r,\qquad n\equiv-2\pmod s.
+$$
+所有模数都是不同素数，两两互素，中国剩余定理给出唯一的合成模数 $rs\prod_{p\in\mathcal P}p$ 下的余数类。该类中有无限多个正整数，并可选任意大的 $n>\max(r,s)$。它们通过全部原筛选，但 $r\mid n$、$s\mid(n+2)$，且两项都严格大于对应的素因子，所以都是合数。这一构造表明固定有限筛选不等价于素性，不能从筛选条件本身得到孪生素数无限性。
+
+</div>

@@ -2002,3 +2002,112 @@ $$
 令 $m=\lfloor n/3\rfloor$，则由 (38.8)，$S_m/(m\log m)\to1$ 依概率，且 $m/n\to1/3,\log m/\log n\to1$，故 $S_m/(n\log n)\to1/3$。与 $S_n/(n\log n)\to1$ 相除得到网格归一温度极限，再用插值误差趋零依概率给 $U_n(1/3)\to1/3$。由 (39.8) 也可直接推出这一点。所有归一温度在 $[0,1]$，故有界随机变量依概率收敛到常数时，其一阶、二阶矩也收敛（对偏差先按是否超过小阈值分割期望），方差趋零。有限 $n$ 时 $E W_{i,n}=1/n$，所以在网格处 $E U_n(m/n)=m/n$，线性插值的期望仍为 $x$；因此 $E U_n(1/3)=1/3$ 对每个 $n$ 都精确成立。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+由 $Y/(Y+zX)=\int_0^\infty Y e^{-t(Y+zX)}dt$，非负性与独立性给
+$$
+ \mathbb E(1+zR)^{-1}=\int_0^\infty c_2\alpha t^{\alpha-1}
+                       e^{-(c_1 z^\alpha+c_2)t^\alpha}dt
+ =\frac{c_2}{c_1z^\alpha+c_2}.
+$$
+当 $z=1$，左侧为 $\mathbb E(1-P)$，故 $\mathbb EP=1-c_2/(c_1+c_2)=c_1/(c_1+c_2)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+在零端分母趋于 $c_1^2$，在无穷端分母与 $c_2^2r^{2\alpha}$ 等价，所以
+$$
+ f_R(r)\sim\frac{c_2\sin(\pi\alpha)}{\pi c_1}r^{\alpha-1}
+ \quad(r\downarrow0),\qquad
+ f_R(r)\sim\frac{c_1\sin(\pi\alpha)}{\pi c_2}r^{-1-\alpha}
+ \quad(r\uparrow\infty).
+$$
+对 $b\ge0$，左端 $r^b f_R$ 总可积，右端当且仅当 $b-1-\alpha<-1$ 即 $b<\alpha$ 可积；在 $b=\alpha$ 时发生对数发散。故恰为 $0\le b<\alpha$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$\alpha=1/2$ 时 $\sin\theta=1,\cos\theta=0$，得到
+$$
+ f_P(p)=\frac{c_1c_2}{\pi\sqrt{p(1-p)}[c_1^2(1-p)+c_2^2p]},\qquad
+ \operatorname{med}(P)=\frac{c_1^2}{c_1^2+c_2^2}.
+$$
+若 $c_1=c_2$，作 $p=\sin^2t$，$0<t<\pi/2$，测度变为 $(2/\pi)dt$。由 $\int_0^{\pi/2}\sin^2t\,dt=\pi/4$、$\int_0^{\pi/2}\sin^4t\,dt=3\pi/16$，得到 $\mathbb EP=1/2,\mathbb EP^2=3/8$，方差 $1/8$ 与 (39.4) 的 $(1-1/2)(1/2)(1/2)$ 相同。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+此时 $c_1/c_2=x/(1-x)=1/3$。由 (40.8)，中位数为 $(1/3)^2/[1+(1/3)^2]=1/10$，小于几何位置 $x=1/4$。$P\le1/2$ 等价于 $R\le1$，由 (40.5) 得
+$$
+ \Pr(P\le1/2)=\frac2\pi\arg(c_1+ic_2)=\frac2\pi\arctan 3.
+$$
+这个概率大于 $1/2$，与中位数低于 $1/2$ 相符。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+若 $\mathbb E e^{-tS}=e^{-t^\alpha}$，则 $c^{1/\alpha}S$ 的 Laplace 变换为 $e^{-ct^\alpha}$。由 Laplace 变换唯一性及独立性，可取独立同法的 $S_1,S_2$ 表示 $R\overset d=(c_1/c_2)^{1/\alpha}S_1/S_2$，故共同尺度影响消失。也可由 (40.1) 或 (40.3) 直接看出这一点。式 (40.7) 中对固定 $q\in(0,1)$，两个正弦因子皆严格正，$h(q)$ 随尺度比严格递增，且 $h\mapsto h/(1+h)$ 也严格递增，故所有内部概率分位数严格增加。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+大于 $\varepsilon$ 的点区域强度为 $\int_\varepsilon^\infty\alpha r^{-1-\alpha}dr=\varepsilon^{-\alpha}$，故数目为该均值的 Poisson 变量。对 $r>0$，
+$$
+ \Pr(J_{\max}\le r)=\Pr(\text{没有大于 }r\text{ 的点})
+                  =e^{-r^{-\alpha}}.
+$$
+最大原始质量几乎必然正且有限，并达到其最大值（超过任意固定正阈值点数有限，且至少有一个正点）。对应最大归一化权重为 $p_{\max}=J_{\max}/Z$，它至多一，且分母与分子依赖，不能把同一原始分布函数直接用于 $p_{\max}$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+代 $f=t_1\mathbf1_{I_1}+t_2\mathbf1_{I_2}$ 于 (41.3) 得
+$$
+ \mathbb E e^{-t_1\mathcal R(I_1)-t_2\mathcal R(I_2)}
+   =e^{-c_\alpha l_1 t_1^\alpha}e^{-c_\alpha l_2 t_2^\alpha}.
+$$
+所以未归一化质量独立（它们自身没有有限均值，不能机械地称其协方差为零）。加入补集质量（若其长度非零）并除以总质量后，定理39.2 给
+$\operatorname{Cov}(\mathcal P(I_1),\mathcal P(I_2))=-(1-\alpha)l_1l_2<0$，不再独立。若补集长度为零，则直接用两块公式，结果相同。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+用层均匀分配后的概率测度记为 $\widetilde{\mathcal P}_n$。记有限层权重 $W_i=B_i/S_n$。在第 $i$ 层内，$|f(x)-f(i/n)|\le\omega_f(1/n)$，故
+$$
+ \left|\int f\,d\widetilde{\mathcal P}_n-\int f\,d\mathcal P_n\right|
+ =\left|\sum_i W_i\left[n\int_{(i-1)/n}^{i/n} f(x)dx-f(i/n)\right]\right|
+ \le\omega_f(1/n)\sum_iW_i=\omega_f(1/n).
+$$
+若 $f$ 的 Lipschitz 常数为 $C$，该误差至多 $C/n$；直接按层积分距离更可给 $C/(2n)$。这一比较与热阻大小或是否存在有限均值无关。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由 $\Gamma(z+1)=z\Gamma(z)$，
+$$
+ \mathbb E\sum_jp_j^3=\frac{(2-\alpha)(1-\alpha)}2,\qquad
+ \mathbb E\sum_jp_j^4=\frac{(3-\alpha)(2-\alpha)(1-\alpha)}6.
+$$
+当 $\alpha=1/2$，依次为 $3/8,5/16$。随幂次从二增到三、四，幂和弱减，因为所有 $p_j\in(0,1]$；本结果满足该必要关系。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+对第 $k$ 个大小带，$N_k$ 的均值为 $(2^\alpha-1)2^{k\alpha}$。由定理41.4 证明中的可求和偏差界，几乎必然充分大的 $k$ 满足 $N_k\ge\mu_k/2$，所以有无限多原始正点。位置互异且 $0<Z<\infty$，归一化后仍有无限多正原子。若有 $N$ 个原子各至少为 $h$，总和至少 $Nh$，而总和为一，故 $N\le\lfloor1/h\rfloor$。无限多个正原子可以逐渐变得任意小，有限个阈值以上原子与无限总点数完全相容。
+
+</div>

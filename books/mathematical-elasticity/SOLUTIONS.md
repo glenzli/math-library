@@ -2197,3 +2197,114 @@ $$
 两半区间 $w=1/2,1/6$，故 $\overline q_w=(1/2-1/6)/(1/2+1/6)=1/2$。两个区间的 $Sq$ 值分别是 $(1/2)(1-1/2)=1/4$ 与 $(1/6)(-1-1/2)=-1/4$，即 $Sq=q/4$。对纯梯度力，精确约束解 $u_\infty=0,p_\infty=q$。由 $p_\lambda=(S+\lambda^{-1}I)^{-1}Sp_\infty$，在该方向 $p_\lambda=(\lambda/(\lambda+4))q$，故 $\operatorname{div}u_\lambda=-p_\lambda/\lambda=-q/(\lambda+4)$。其压力乘子与散度满足 (45.8) 的一般一阶界。
 
 </div>
+
+
+## 第四十六章习题解答
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+由定义仅有 $\partial_{11}E_{22}=-\cos x_1$，故 $\operatorname{inc}E=-\cos x_1\ne0$，不相容。该场均值零，只含 $k=\pm(1,0)$ 两个频率，且每个 $|k|=1$，所以
+$$
+ \|\operatorname{inc}E\|_{\dot H^{-2}}^2
+ =\|\cos x_1\|_2^2=\frac12 .
+$$
+由 (46.12)，到兼容空间的距离平方为 $1/2$、距离为 $1/\sqrt2$。其非零波数分量完全在 $tt$（横向-横向）方向，因而最优拟合位移是零。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+该场均值零，$\partial_{22}E_{11}=0$，$\partial_{12}E_{12}=0$，$\partial_{11}E_{22}=0$，故相容。取
+$$
+ u(x)=(\sin x_1,-2\cos x_1).
+$$
+则 $\partial_1 u_1=\cos x_1,\partial_2u_2=0$、$\frac12(\partial_1u_2+\partial_2u_1)=\sin x_1$，恰为给定应变，且均值零。由定理46.1，这个均值零的周期位移唯一。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+由非零频率的符号 $(\mathcal A\Phi)_k=-|k|^2\Phi_k\,t\otimes t$，且 $|t\otimes t|_{\rm F}^2=1$，得
+$\|\mathcal A\Phi\|_2^2=\sum_{k\ne0}|k|^4|\Phi_k|^2=\|\Phi\|_{\dot H^2}^2$。将该符号代入 (46.2)，有 $(\operatorname{inc}\mathcal A\Phi)_k=|k|^4\Phi_k=(\Delta^2\Phi)_k$。对称梯度系数只有 $nn,nt$ 分量，和 $tt$ 分量的 $\mathcal A\Phi$ 逐频率 Frobenius 正交；用 Parseval 得全局正交。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+常矩阵所有空间偏导为零，故 $\operatorname{inc}E_0=0$。但周期位移的对称梯度均值恒为零，常矩阵场 $E_0$ 的均值是它本身且非零，所以没有这种周期位移。在覆盖空间 $\mathbb R^2$ 可取 $u(x)=E_0 x$，因为 $E_0$ 对称，$\varepsilon(u)=E_0$。只要 $E_0\ne0$，至少一个沿周期轴的增量 $2\pi E_0e_i$ 不为零，故不能下降为环面上的周期位移。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+零模为 $E_0=\operatorname{diag}(1,2)$。非零兼容分量与第46.2题相同，取 $u=(\sin x_1,-2\cos x_1)$；剩余为 $\cos x_1\,e_2\otimes e_2$，可取 $\Phi=-\cos x_1$，因 $\partial_{11}\Phi=\cos x_1$、其他二阶偏导为零。于是
+$$
+ E=\begin{pmatrix}1&0\\0&2\end{pmatrix}
+   +\varepsilon(\sin x_1,-2\cos x_1)
+   +\mathcal A(-\cos x_1).
+$$
+距离平方由 (46.12) 为 $1^2+2^2+\|\cos x_1\|_2^2=11/2$。
+
+</div>
+
+## 第四十七章习题解答
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+写 $E=E_{\rm dev}+\frac12(\operatorname{tr}E)I_2$，两项正交，$|E|^2=|E_{\rm dev}|^2+(\operatorname{tr}E)^2/2$。于是
+$$
+ E:CE=2\mu|E|^2+\lambda(\operatorname{tr}E)^2
+      =2\mu|E_{\rm dev}|^2+(\mu+\lambda)(\operatorname{tr}E)^2,
+$$
+严格正定当 $\mu>0,\mu+\lambda>0$。由 $\Sigma=2\mu E+\lambda\operatorname{tr}E I_2$ 取迹得 $\operatorname{tr}E=\operatorname{tr}\Sigma/[2(\mu+\lambda)]$，代回 $E=(\Sigma-\lambda\operatorname{tr}E I_2)/(2\mu)$ 即得 (47.5)。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+正文给 $\Sigma=-\alpha^{-1}\cos x_1\, e_2\otimes e_2$。由逆本构，取 $\Sigma_{11}=0,\Sigma_{22}=-\alpha^{-1}\cos x_1$，得到
+$$
+ \begin{split}
+ (C^{-1}\Sigma)_{11}
+   &=\frac{\lambda}{4\mu(\lambda+\mu)\alpha}\cos x_1
+     =\frac{\lambda}{\lambda+2\mu}\cos x_1,\\
+ (C^{-1}\Sigma)_{22}
+   &=-\alpha^{-1}\frac{\lambda+2\mu}{4\mu(\lambda+\mu)}
+                    \cos x_1=-\cos x_1 .
+ \end{split}
+$$
+故 $\varepsilon(u)=E^*+C^{-1}\Sigma$ 仅 $11$ 分量为
+$\frac{\lambda}{\lambda+2\mu}\cos x_1$，$22$ 与剪切分量为零。取 $u(x)=(\frac{\lambda}{\lambda+2\mu}\sin x_1,0)$ 即为所求唯一均值零周期位移。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+材料常系数，且 $\int\varepsilon(u)=0$，所以交叉项 $\int\varepsilon(u):CE^*$ 为零。展开能量得
+$$
+ \mathcal E(u)=\tfrac12E^*:CE^*+\tfrac12\int\varepsilon(u):C\varepsilon(u).
+$$
+第二项非负，只在零均值位移 $u=0$ 时为零（正定性及 Korn 恒等式），故结论成立。变系数时 $C(x)E^*$ 一般不再是常张量，因此交叉项不一定为零；即使 $E^*$ 是常矩阵，也可能通过周期位移改变其材料加权误差。这时须解变分方程 (47.4)。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+记最大点为 $\Sigma$，对任意 $\Xi\in\mathcal S$ 作变化 $\Sigma+t\Xi$，一阶导数为零给
+$$
+ \int \Xi:(E^*+C^{-1}\Sigma)\,dx_\mu=0\qquad(\Xi\in\mathcal S).
+$$
+由第46章的正交分解，$\mathcal S^\perp$ 恰为周期对称梯度闭子空间，所以该条件意味着存在唯一零平均周期位移 $u$ 使 $\varepsilon(u)=E^*+C^{-1}\Sigma$，等价于 (47.3)。又 $\Sigma\in\mathcal S$，平衡条件成立，故 $u$ 满足最小能量方程。反方向也由同一正交性立即验证。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+当 $C=cI$，能量即 $(c/2)\|\varepsilon(u)-E^*\|_2^2$，所以最优位移是第46章 (46.10) 中把兼容部分写为 $\varepsilon(u)$ 的唯一零均值位移。最小值由 (46.12) 得
+$$
+ \frac c2\left(|E_0^*|^2+
+      \|\operatorname{inc}E^*\|_{\dot H^{-2}}^2\right).
+$$
+可取 (47.2) 的 $c_-=c_+=c$，于是 (47.10) 的两个界相同，恰为该最小值。
+
+</div>

@@ -47,6 +47,9 @@
 37. [第三十七章　周期扩散的有效方差之外，整条长时间轨迹是否也趋于 Brownian 运动](37_periodic_diffusion_poisson_equation_functional_clt.md)
 38. [第三十八章　处于平衡的周期扩散，其有限观测时间的位移方差为什么逐渐降低](38_reversible_periodic_diffusion_finite_time_variance_green_kubo.md)
 
+39. [第三十九章　一维连续周期扩散沿正向或反向完成一圈时，所需的随机时间是否同分布](39_periodic_diffusion_exit_laplace_monodromy_and_direction_independence.md)
+40. [第四十章　把连续周期扩散切成独立完成绕行的片段，平均流、扩散方差和方向对称性怎样统一](40_periodic_diffusion_completed_winding_renewal_clt_and_fluctuation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -74,3 +77,5 @@
 第三十五章求连续一维周期扩散的正定常密度、净概率流与熵产生精确式；第三十六章构造周期修正子，从长时间鞅方差求有效扩散、平衡周期势公式和 Einstein 线性响应关系。
 
 第三十七章以周期 Poisson 方程控制时间平均与随机鞅时钟，证明任意初始相位函数中心极限；第三十八章在平衡假设下用半群自相关与噪声交叉项导出精确有限时 Green–Kubo 方差、单调极限与正确子方差的 1/t 修正。
+
+第三十九章以一维周期扩散的二阶传递矩阵证明正反完成绕行的 Laplace 对称、时间方向独立及平均完成时间；第四十章构造独立更新奖励片段，重新求平均速度、有效扩散与有限时间完成整数绕行的精确方向对称式。

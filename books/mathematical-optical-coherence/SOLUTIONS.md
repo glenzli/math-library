@@ -1679,3 +1679,112 @@ $$
 这是对数概率的领先阶；将对数中 $o(D_c^{1/2})$ 的误差指数化，可能产生不趋于一的乘法因子，故这里未得到原概率的相对误差趋零。
 
 </div>
+
+
+## 第三十五章习题解答
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$X-\lambda$ 以概率 $\lambda$ 取 $1-\lambda$，以概率 $1-\lambda$ 取 $-\lambda$，故
+$$
+ \mathbb E(X-\lambda)^3
+ =\lambda(1-\lambda)^3-(1-\lambda)\lambda^3
+ =\lambda(1-\lambda)(1-2\lambda).
+$$
+对有限个独立中心变量求三次期望，任何交叉项中至少有一个一次中心因子，期望为零，所以三次中心矩相加。无限族中也可由累积母函数绝对一致收敛及导数得到同一式。由于 $|1-2\lambda|\le1$，每项三阶累积量的模至多其方差，故 $|\kappa_3|\le D$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+记 $q=q_\lambda(z)$。由 $f'=q-\lambda$，有 $f''=q(1-q)$，再求导 $f'''=q(1-q)(1-2q)$。第四阶为
+$$
+ f^{(4)}
+ =q(1-q)(1-2q)^2-2q^2(1-q)^2
+ =q(1-q)(1-6q+6q^2).
+$$
+小复圆盘上分母 $1-\lambda+\lambda e^z$ 的模至少 $1/2$，而 $q$ 的模一致有界，并且 $q(1-q)=\lambda(1-\lambda)e^z/(1-\lambda+\lambda e^z)^2$ 带有方差因子。因此四阶导数及余项界不会在 $\lambda$ 接近端点时失控，反而随方差趋零。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$S=n/4$、$D=3n/16$、$\kappa_3=D(1-2p)=3n/32$。所以 $a=\kappa_3/(6D^{3/2})=1/(12\sqrt D)=1/(3\sqrt{3n})$。若某个整数的标准化位置恰为 $x_m=1$，$H_3(1)=1-3=-2$，括号是 $1-2/(3\sqrt{3n})$。若没有恰好对应的整数，也可在最邻近整数处按该整数的实际 $x_m$ 代入公式，不能把两位置完全视为相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+令 $n=2l$，中心概率为 $2^{-2l}(2l)!/(l!)^2$。使用对数 Stirling 展开
+$\log k!=(k+1/2)\log k-k+(1/2)\log(2\pi)+1/(12k)+O(k^{-3})$，
+求差得到
+$$
+ \log \Pr(N=l)
+ =-\tfrac12\log(\pi l)-\frac1{8l}+O(l^{-3}).
+$$
+取指数后，
+$$
+ \Pr(N=n/2)=\sqrt{\frac2{\pi n}}\left[1-\frac1{4n}+O(n^{-2})\right].
+$$
+此处 $D=n/4$、$\kappa_3=0$，所以 (35.8) 给缩放概率 $1/\sqrt{2\pi}+O(D^{-1})$；上面的精确展开验证误差确有 $n^{-1}$ 量级，而不是零。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+$\phi'=-x\phi$、$\phi''=(x^2-1)\phi$、$\phi'''=(3x-x^3)\phi$，故 $-\phi'''=(x^3-3x)\phi$。反演采用 $e^{-itx}$，对 $x$ 求三次导数会乘 $(-it)^3=-(it)^3$；所以 $(it)^3 e^{-t^2/2}$ 的反演恰为 $-\phi'''$。这说明偏斜项符号来自反演约定，不能只由多项式阶数猜测。
+
+</div>
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+倾斜后仍为同参数 $q=pe^s/(1-p+pe^s)$ 的二项分布。匹配 $nq=m$，令 $r=m/n\in(0,1)$，解得
+$$
+ e^s=\frac{r(1-p)}{p(1-r)},\quad
+ s=\log\frac{r(1-p)}{p(1-r)},\qquad D_s=nr(1-r).
+$$
+若 $r=p$，则 $s=0$；若 $r>p$，倾斜参数为正。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+此处 $G(s)=n[\log(1-p+pe^s)-sp]$、$z=n(r-p)$。所以
+$I=sz-G(s)=n[rs-\log(1-p+pe^s)]$。由上一题 $1-p+pe^s=(1-p)/(1-r)$，代入整理得
+$$
+ I=n\left[r\log\frac rp+(1-r)\log\frac{1-r}{1-p}\right].
+$$
+若 $nr,n(1-r)\to\infty$，对二项概率 $\binom nm p^m(1-p)^{n-m}$ 使用 Stirling 首项，得到 $e^{-I}/\sqrt{2\pi nr(1-r)}$ 的相对等价式，与 (36.5) 的领先项一致。在该定理的有界倾斜与 $D\to\infty$ 条件下，$D_s=nr(1-r)\to\infty$，所以这里所需的两个整数也都趋无穷。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+比值为 $e^s/(1-\lambda+\lambda e^s)^2$。若 $s\ge0$，分母内的凸组合在 $[1,e^s]$，故比值在 $[e^{-s},e^s]$；若 $s\le0$，凸组合在 $[e^s,1]$，故比值在 $[e^{s},e^{-s}]$。合并得到所述界，对全部非确定项乘原方差再求和，确定项贡献两侧均为零，得
+$$
+ e^{-|s|}D\le D_s\le e^{|s|}D.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+当 $z$ 与 $D^{3/5}$ 同阶，$z/\sqrt D$ 与 $D^{1/10}$ 同阶趋无穷，$z/D$ 与 $D^{-2/5}$ 同阶趋零；且 $z/D^{2/3}$ 与 $D^{-1/15}$ 同阶趋零，故满足 (36.11)。若 $z/D^{2/3}\to b>0$、$\kappa_3/D\to\gamma$，则在概率指数 $-I(z)$ 中三阶修正为
+$$
+ \frac{\kappa_3 z^3}{6D^3}\longrightarrow \frac{\gamma b^3}6,
+$$
+四阶余项 $O(z^4/D^3)=O(D^{-1/3})$ 趋零。因此相比仅使用 Gaussian 指数的乘法近似，额外因子趋于 $\exp(\gamma b^3/6)$，一般不是一。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$p=1/2$ 使每项 $\lambda(1-\lambda)(1-2\lambda)$ 为零，故 $\kappa_3=0$。由条件 $|z|\ll D^{3/4}$，四阶余项 $z^4/D^3=o(1)$，所以 $I(z)=z^2/(2D)+o(1)$。而 $|z|\gg\sqrt D$、$|z|\ll D$ 保证适用 (36.9) 对应下侧公式，得到
+$$
+ \Pr(N\le m)\sim\frac{\sqrt D}{|z|\sqrt{2\pi}}e^{-z^2/(2D)}.
+$$
+因为 $3/4>2/3$，偏度消失使得可控的充分尺度更宽。此证明没有进一步求出非零四阶项是否在临界 $D^{3/4}$ 尺度上一定产生修正。
+
+</div>

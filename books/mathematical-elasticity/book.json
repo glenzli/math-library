@@ -239,6 +239,16 @@
       "title": "第四十五章　剪切模量随位置变化后，不可压缩弹性的压力误差仍能控制到一阶"
     },
     {
+      "id": "periodic-symmetric-tensor-compatibility-airy-orthogonal-decomposition",
+      "file": "46_periodic_symmetric_tensor_compatibility_airy_orthogonal_decomposition.md",
+      "title": "第四十六章　给定一张周期对称应变场，怎样精确判断它是不是某个周期位移的对称梯度"
+    },
+    {
+      "id": "periodic-strain-quadratic-projection-and-stress-duality",
+      "file": "47_periodic_strain_quadratic_projection_and_stress_duality.md",
+      "title": "第四十七章　给定一个不能由周期位移完全实现的应变场，最小二次能量和对应平衡张量可以怎么算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

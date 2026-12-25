@@ -184,6 +184,16 @@
       "title": "第三十四章　整数谱计数不仅有中心极限，单个整数的概率和较远尾部也能被定量"
     },
     {
+      "id": "bernoulli-spectral-count-local-edgeworth-expansion",
+      "file": "35_bernoulli_spectral_count_local_edgeworth_expansion.md",
+      "title": "第三十五章　谱计数的 Gaussian 局部近似怎样加入第一个偏斜修正"
+    },
+    {
+      "id": "tilted-lattice-saddlepoint-and-precise-tail-asymptotics",
+      "file": "36_tilted_lattice_saddlepoint_and_precise_tail_asymptotics.md",
+      "title": "第三十六章　不只得到中偏差的指数率，还能求出谱计数远尾概率前面的乘法因子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

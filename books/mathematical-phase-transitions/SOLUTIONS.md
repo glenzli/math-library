@@ -1743,3 +1743,117 @@ $$
 当 $L=2\pi$、$u=0$，Hessian 为 $-\partial_x^2-1$。完整周期 Fourier 模态 $k\in\mathbb Z$ 的本征值为 $k^2-1$，负值仅 $k=0$（常数模态）一个，零值 $k=\pm1$ 为两个实模态。反周期只允许奇数 $k$，排除了常数方向，故负值零个、零值仍两个。这里 $u'=0$，相位平移不能产生非零核向量，零核是均匀态跨越临界长度时的两条振幅方向；在 $L>2\pi$ 的非零单周期反周期最小点，由定理38.2 唯一零核是非零的平移导数，维数一。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+由 $F_m'(\theta)=(1-m\sin^2\theta)^{-1/2}$，反函数导数为 $d$，故 $s'=cd$。平方并用 $c^2=1-s^2,d^2=1-ms^2$ 即得所需式。置 $u=as$、$z=kx$，
+$$
+ (u')^2=k^2(a^2-u^2)(1-mu^2/a^2)
+       =\tfrac12(a^2-u^2)(2-a^2-u^2)
+       =2(W(u)-W(a)).
+$$
+第二个等号用了 $k^2=1-a^2/2,mk^2=a^2/2$，末式直接展开 $W$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+用 $s'=cd,d'=-msc$，得到 $(sd)'=c(d^2-ms^2)=c(1-2ms^2)$。继而
+$$
+ (sd)''=-sd(1-2ms^2)-4ms c^2 d
+       =-(1+4m)sd+6ms^3 d.
+$$
+所以 $\mathcal A_m(sd)=(1+4m)sd$。因 $s(0)=0,c(K)=0$，其值在 $0$ 为零、导数在 $K$ 为零。内部 $s,d>0$，于是它是 DN 基态。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+DD 形式域包含于 ND 形式域，所以 $E_{\mathrm{DD},0}\ge E_0$。若相等，则 DD 极小向量也是 ND 极小向量，必为 $cd$ 的非零倍数。但 $(cd)(0)=1$，不满足 DD 条件；因此严格大于。利用余维一，ND 和 DN 的第二本征值都不小于 $E_{\mathrm{DD},0}$，却没有纯粹凭这两个下界得到它们之间的大小顺序。两个问题的形式域彼此并无包含关系，本章的谱隙结论也不需要该比较。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$m=(1/2)/(3/2)=1/3$，$k^2=3/4$。两 Lamé 本征值为 $4/3,7/3$，乘以 $k^2$ 再减去一，分别得到 $0,3/4$。零值对应 $cd=s'$，从 (40.3) 知 $u_a'=ak cd$，故它是平移模。$sd$ 为与之正交的最小正模态。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+写 $\lambda_*=3a^2/2$。由 (40.6) 得 $\|v\|_2^2\le Q(v)/\lambda_*$，由势的下界得 $\|v'\|_2^2\le Q(v)+\|v\|_2^2$，相加即
+$$
+ Q_{u_a}(v)\ge (1+2/\lambda_*)^{-1}\|v\|_{H^1}^2
+ =\frac{3a^2}{3a^2+4}\|v\|_{H^1}^2.
+$$
+这个具体常数不宣称为最优 $H^1$ 常数，但对每个非零振幅均严格正。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+由于 $(s^2)''=2-4(1+m)s^2+6ms^4$，展开
+$$
+ \mathcal A_m(1-As^2)
+ =A(2-4(1+m)s^2+6ms^4)+6ms^2(1-As^2)
+ =2A+(6m-4(1+m)A)s^2 .
+$$
+令它等于 $E(1-As^2)$，常数项给 $E=2A$，二次项给 $A^2-2(1+m)A+3m=0$。根为 $1+m\pm\sqrt{1-m+m^2}$。记 $r=\sqrt{1-m+m^2}$；$(1+m)^2-r^2=3m>0$ 给 $r<1+m$，$r^2-m^2=1-m>0$ 给 $r>m$，因此 $0<1+m-r<1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$E_+-E_{\mathrm D}=2r-(2-m)$，两被比较量均正，平方差为 $4(1-m+m^2)-(2-m)^2=3m^2>0$，故严格正。当 $m=1/2$ 时 $r=\sqrt3/2,k^2=2/3$，所以
+$$
+ \lambda_-=1-\frac{2\sqrt3}{3},\qquad
+ \lambda_{\mathrm D}=2,\qquad \lambda_*=3mk^2=1.
+$$
+可核对 $\lambda_-<0<1<2$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+令 $t=1/(\sqrt\delta\,w)$，则 $|dt|=dw/(\sqrt\delta\,w^2)$。分母为
+$$
+ \sqrt{(1+t^2)(1+\delta t^2)}
+ =\frac{\sqrt{(1+\delta w^2)(1+w^2)}}{\sqrt\delta\,w^2}.
+$$
+两因子相消得到与原积分完全相同的正测度。倒数映射的唯一正不动点解 $t=1/(\sqrt\delta\,t)$，即 $T=\delta^{-1/4}$，两半积分相等。这是加倍积分的原因，不是忽略无穷区间尾项。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+利用 $m=a^2/(2-a^2)$，
+$$
+ \frac{1-m}{1+m}=1-a^2,\qquad \frac{2r}{1+m}=\sqrt{1+3(1-a^2)^2}.
+$$
+故
+$$
+ \lambda_-=1-\sqrt{1+3(1-a^2)^2}
+ =-\frac{3(1-a^2)^2}{1+\sqrt{1+3(1-a^2)^2}}.
+$$
+除以 $W(a)=(1-a^2)^2/4$ 并令 $a\uparrow1$，得比值趋于 $-12/2=-6$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+由定理41.4 证明中的 $\delta\sim16 e^{-L/(2\sqrt2)}$ 和 $1-a^2=\delta/(2-\delta)$，知
+$$
+ M'(L)=W(a(L))\sim16 e^{-L/\sqrt2}.
+$$
+由 (37.7)，$2\sigma-M(L)=\int_L^\infty M'(s)ds$。对任给 $\varepsilon>0$，取 $L$ 足够大使所有 $s\ge L$ 上 $M'(s)$ 介于 $(16-\varepsilon)e^{-s/\sqrt2}$ 和 $(16+\varepsilon)e^{-s/\sqrt2}$ 之间，积分并令 $\varepsilon\downarrow0$，得到
+$$
+ 2\sigma-M(L)\sim16\sqrt2\,e^{-L/\sqrt2}.
+$$
+这里需要的不只是 (37.8) 中的对数尺度，而是有乘法常数的导数等价。
+
+</div>

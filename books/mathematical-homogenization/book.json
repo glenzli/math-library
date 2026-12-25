@@ -209,6 +209,16 @@
       "title": "第三十九章　厚尾热阻集中在少数层时，归一化温度曲线的随机涨落究竟有多大"
     },
     {
+      "id": "positive-stable-ratio-density-and-temperature-quantiles",
+      "file": "40_positive_stable_ratio_density_and_temperature_quantiles.md",
+      "title": "第四十章　厚尾热阻的归一化温度除了均值与方差，还能写出完整的单点分布吗"
+    },
+    {
+      "id": "stable-atomic-resistance-measure-and-power-sums",
+      "file": "41_stable_atomic_resistance_measure_and_power_sums.md",
+      "title": "第四十一章　当热阻不再均匀分散时，连续温度曲线的极限为什么是一张随机原子测度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

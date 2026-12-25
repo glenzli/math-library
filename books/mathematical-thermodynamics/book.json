@@ -234,6 +234,16 @@
       "title": "第四十四章　两个 Gibbs 平衡态之间的长度，在所有概率分布中是否已经最短"
     },
     {
+      "id": "gibbs-fisher-geodesic-curvature-and-local-length-excess",
+      "file": "45_gibbs_fisher_geodesic_curvature_and_local_length_excess.md",
+      "title": "第四十五章　三个以上能级使热力学路径偏离最短路径，偏离量由哪些能量矩决定"
+    },
+    {
+      "id": "probability-geodesic-entropy-partitions-and-cubic-asymmetry",
+      "file": "46_probability_geodesic_entropy_partitions_and_cubic_asymmetry.md",
+      "title": "第四十六章　如果允许所有严格正概率态作为中间态，有限步相对熵的最优领先项是什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

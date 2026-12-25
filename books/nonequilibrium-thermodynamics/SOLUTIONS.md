@@ -2034,3 +2034,136 @@ $$
 若 $b=0$，周期 $\mathcal L\widetilde\chi=0$ 的解为常数，故方差为零，与自由扩散没有 $1/t$ 修正一致。
 
 </div>
+
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+由 (39.2)，对 $kh\le t<(k+1)h$ 有 $\mathbb P(\tau>t)\le(1-\varepsilon_h)^k$。对 $\theta>0$，非负积分交换给
+$$
+ \mathbb Ee^{\theta\tau}
+ =1+\theta\int_0^\infty e^{\theta t}\mathbb P(\tau>t)dt
+ \le1+\sum_{k\ge0}(1-\varepsilon_h)^k
+                       (e^{\theta(k+1)h}-e^{\theta kh}).
+$$
+右侧为公比 $(1-\varepsilon_h)e^{\theta h}$ 的几何级数加一，所以当 $0<\theta<-\log(1-\varepsilon_h)/h$ 时有限。若固定步长退出概率恰为一则尾部直接截断，无需该限制；通常这里 $0<\varepsilon_h<1$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+常系数矩阵 $B_s$ 的特征方程为 $r^2+(B_0/D)r-s/D=0$，根
+$$
+ r_\pm=\frac{-B_0\pm\sqrt{B_0^2+4Ds}}{2D}.
+$$
+传递矩阵为 $M_s=e^{LB_s}$，其迹为 $e^{Lr_+}+e^{Lr_-}$（重复根时亦成立），即
+$$
+ 2e^{-\mathcal A/2}\cosh\!\left(\frac L{2D}\sqrt{B_0^2+4Ds}\right),
+ \qquad \mathcal A=B_0L/D .
+$$
+因此 (39.6) 给
+$$
+ \mathbb Ee^{-s\tau}
+ =\frac{\cosh(\mathcal A/2)}
+        {\cosh(L\sqrt{B_0^2+4Ds}/(2D))}.
+$$
+在 $s=0$ 时分子分母相等，核对完毕。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+常漂移为零时，由第39.2题得 $\mathbb Ee^{-s\tau}=1/\cosh(L\sqrt{s/D})$。用 $\cosh x=1+x^2/2+x^4/24+O(x^6)$ 展开倒数，
+$$
+ \mathbb Ee^{-s\tau}=1-\frac{L^2}{2D}s+
+                    \frac{5L^4}{24D^2}s^2+O(s^3).
+$$
+有有限正指数矩保证可逐阶识别矩，故 $\mathbb E\tau=L^2/(2D)$、$\mathbb E\tau^2=5L^4/(12D^2)$，方差为 $5L^4/(12D^2)-L^4/(4D^2)=L^4/(6D^2)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+由于 $J$ 为 $\pm1$，由 (39.7)
+$$
+ \mathbb EJ=p_+-p_-=\frac{1-e^{-\mathcal A}}{1+e^{-\mathcal A}}
+                  =\tanh(\mathcal A/2),\qquad
+ \operatorname{Var}J=1-(\mathbb EJ)^2
+                  =\frac{4e^{-\mathcal A}}{(1+e^{-\mathcal A})^2}.
+$$
+(39.8) 给两方向下 $\tau$ 的条件法完全相同且等于无条件法；由所有矩有限可得相同的条件均值与方差，这不只是首个矩相同的结论。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+记 $I=I(x),I_L=I(L)$，由
+$$
+ F_0(x)^{-1}=\begin{pmatrix}1&-I e^\Phi\\0&e^\Phi\end{pmatrix}
+$$
+得
+$$
+ F_0(x)^{-1}\begin{pmatrix}0&0\\1/D&0\end{pmatrix}F_0(x)
+ =\frac{e^\Phi}D\begin{pmatrix}-I&-I^2\\1&I\end{pmatrix}.
+$$
+左乘 $M_0=\begin{pmatrix}1&I_L\\0&e^{-\mathcal A}\end{pmatrix}$ 后的迹为
+$e^\Phi[I_L-I+e^{-\mathcal A}I]/D$。分割周期积分即 $e^\Phi\int_x^{x+L}e^{-\Phi(y)}dy/D$，所以迹微分为 $Z/D$。当 $\mathcal A=0$，$\operatorname{tr}M_0=2$，直接对 $\mathbb Ee^{-s\tau}=2/\operatorname{tr}M_s$ 求右导数得到 $\mathbb E\tau=Z/(2D)$，没有使用除以 $1-e^{-\mathcal A}$ 的步骤。
+
+</div>
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+在每个有限停时 $T_n$ 后，强 Markov 性使未来过程的条件法只依赖当前状态。完成定义保证 $X_{T_n}=x_0+L\sum_{i\le n}J_i$，而漂移是 $L$ 周期，所以平移至当前起点后，方程及下一完成区间与初次完全相同。故下一对 $(\tau_{n+1},J_{n+1})$ 的条件联合概率法与历史无关且等于初次概率法，归纳得独立同分布。如果完成距离不是周期整数倍，完成后一般移动到不同的圆周相位，漂移的平移不再与原漂移一致，下一段条件分布可能依赖以往完成方向，故不能直接得到同分布。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$b=0$ 时 $\mathcal A=0$，所以 $j=0$、$s_J^2=1$。第39.3题得到 $\mathfrak m=L^2/(2D)$、$s_\tau^2=L^4/(6D^2)$。故
+$$
+ v=Lj/\mathfrak m=0,\qquad
+ D_{\rm eff}=\frac{L^2}{2\mathfrak m}
+          \left[1+0\cdot s_\tau^2/\mathfrak m^2\right]=D .
+$$
+原模型本就是扩散系数 $D$ 的 Brownian 运动，这核对了更新公式。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$j=2p_+-1=1/2$，$s_J^2=1-j^2=3/4$。由 (40.4) 和 (40.7) 的代数表达，
+$$
+ v=\frac{1/2}{3}=\frac16,\qquad
+ D_{\rm eff}=\frac1{6}\left(\frac34+
+                         \frac{(1/4)\cdot2}{9}\right)
+           =\frac{29}{216}.
+$$
+这里的计算只是假定独立更新的时间和方向具有题给矩；是否真能由某个周期漂移同时实现这些矩，需要另外验证，不由该代数自动推出。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$N_t=4$ 时 $W_t=2$ 表示三正一负，概率 $4p_+^3p_-$；$W_t=-2$ 表示一正三负，概率 $4p_+p_-^3$。比值是 $(p_+/p_-)^2=e^{2\mathcal A}$，与 (40.8) 一致。$N_t=3$ 时三个 $\pm1$ 的和为奇数，可能的值仅 $-3,-1,1,3$，所以两个事件均不可能；应以乘法等式 $0=e^{2\mathcal A}\cdot0$ 理解对称式而不是做零除法。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+$n\ge1$ 时，
+$$
+ \mathbb P(N_t\ge n)=\mathbb P(T_n\le t)
+ =\mathbb P(e^{-sT_n}\ge e^{-st})\le e^{st}(\mathbb Ee^{-s\tau})^n .
+$$
+因为 $\tau>0$ 几乎必然，Laplace 变换随 $s\to\infty$ 趋零。选 $s$ 使 $e^\theta \mathbb Ee^{-s\tau}<1$，将尾界代入 $e^{\theta N}$ 的尾和展开（或直接对 $\mathbb P(N_t=n)$ 用上界）即可得指数矩有限。因为 $|W_t|\le N_t$，任意实指数也有限。于是 (40.8) 乘 $e^{kLm}$ 并对整数求和合法：
+$$
+ \mathbb E e^{kL W_t}
+ =\sum_m e^{(kL+\mathcal A)m}\Pr(W_t=-m)
+ =\mathbb E e^{(-kL-\mathcal A)W_t}.
+$$
+此即 (40.9)。
+
+</div>

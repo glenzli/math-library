@@ -209,6 +209,16 @@
       "title": "第三十九章　同一条双壁构型，在允许一般周期扰动时为什么仍可能是鞍点"
     },
     {
+      "id": "jacobi-elliptic-profile-and-exact-antiperiodic-gap",
+      "file": "40_jacobi_elliptic_profile_and_exact_antiperiodic_gap.md",
+      "title": "第四十章　把双井周期相壁写成椭圆函数，反周期 Hessian 的最小正本征值可以精确求出"
+    },
+    {
+      "id": "half-period-lame-modes-and-interface-eigenvalue-scaling",
+      "file": "41_half_period_lame_modes_and_interface_eigenvalue_scaling.md",
+      "title": "第四十一章　解除半周变号约束后，双壁构型的负本征值怎样指数趋近于零"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

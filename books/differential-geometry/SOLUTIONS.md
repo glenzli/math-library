@@ -3318,3 +3318,1259 @@ $$
 **练习 67.5 解。** 由 (67.4) 和 $|\partial M|=4\pi p$，谱乘积为 $4\pi\min\{1/T,\tanh T\}$。若 $T<T_*$，$T\tanh T<1$，故取严格递增的 $\tanh T$；若 $T>T_*$，恰取严格递减的 $1/T$。在相遇点的左导数为 $4\pi\operatorname{sech}^2T_*>0$，右导数为 $-4\pi/T_*^2<0$。这使用的是 (67.1) 给出的特定一参数度量与其完全可分的谱；别的变形可能改变角方向和两端的质量分配，不必遵循这两支函数，所以计算只证明了族内极大。
 
 </div>
+
+## 第六十八章
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**练习 68.1 解。** 若 $|x|=R$，则 $|F_t(x)|^2=(1-t^2a^2/R^2)R^2+t^2a^2=R^2$。对足够小 $t$，诱导度量是原 Euclidean 度量乘 $1-t^2a^2/R^2$。故面积为 $\operatorname{Vol}_g(M)(1-t^2a^2/R^2)^{m/2}$，二阶导数为 $-ma^2\operatorname{Vol}_g(M)/R^2$。初始速度 $V$ 是常数 $a$ 乘平面单位法向，$|A|=0$，所以 (68.2) 给 $Q(a,a)=-a^2\operatorname{Area}_g(\Sigma)/R$；用球体的边界面积关系 (66.4)，恰得同一结果。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**练习 68.2 解。** 取 $i$ 轴与最后一条法向坐标轴组成的旋转平面，可令原坐标 $(x_i,0)$ 变为 $(x_i\cos t,x_i\sin t)$，其他坐标不变。初始法向速度为 $u=x_i$，旋转保持面积及外球壁，故面积二阶导数是零。另一方面，$\Delta x_i=0$ 且 $\partial_\nu x_i=x_i/R$，由 Green 公式，
+$$
+ Q(x_i,x_i)=\int_M|\nabla x_i|^2\,dV_g-R^{-1}\int_\Sigma x_i^2\,dS_g=0.
+$$
+同一计算对配对的第二个变量取任意光滑函数都为零，故它实际上属于双线性核，而非仅仅自己配自己取零。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**练习 68.3 解。** 新诱导度量为 $s^2g$，因而梯度平方及主曲率平方都乘 $s^{-2}$（新形算子的主曲率为原来的 $1/s$）。体积乘 $s^m$、边界面积乘 $s^{m-1}$，半径倒数乘 $s^{-1}$。故对不变的标量函数 $u$，
+$$
+ Q_{\mathrm{new}}(u,u)=s^{m-2}Q(u,u).
+$$
+倍数为正，指标与零度均保持。若速度随长度改为 $su$，二次型再乘 $s^2$，总因子变为 $s^m$；这也与实际面积沿缩放变分乘 $s^m$ 一致。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**练习 68.4 解。** 由 (68.3) 的变分刻画，最低值 $\mu_1\le Q(1,1)/\|1\|_2^2$。代入 (68.2) 得
+$$
+ \mu_1\le-\frac{\int_M |A|^2\,dV_g}{\operatorname{Vol}_g(M)}
+          -\frac{\operatorname{Area}_g(\Sigma)}{R\operatorname{Vol}_g(M)}.
+$$
+自由边界极小浸入满足 $R\operatorname{Area}_g(\Sigma)=m\operatorname{Vol}_g(M)$，故第二项为 $-m/R^2$。这给出了严格负的显式上界；不需要断言常数是实际最低特征函数。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**练习 68.5 解。** 取所有 $\sigma_j<1/R$ 的边界谱函数的调和延拓张成空间，维数等于这些编号个数，因为迹在这个空间上是单射。对任意非零组合 $U_z$，其中 $z=\sum_j c_j z_j$，边界谱基正交规范使
+$$
+ \int_M|\nabla U_z|^2\,dV_g-R^{-1}\int_\Sigma z^2\,dS_g
+                 =\sum_j(\sigma_j-1/R)c_j^2<0 .
+$$
+再扣去非负项 $\int_M |A|^2 U_z^2\,dV_g$ 只会让 $Q(U_z,U_z)$ 更小。因此这整个空间是 $Q$ 的负定子空间，得所需下界。这是利用 Steklov 试探空间估计 Jacobi 变分形式，并不是把这些函数误当成同时满足 (68.3) 的本征函数。
+
+</div>
+
+## 第六十九章
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**练习 69.1 解。** 由 Euclidean 环境的 Gauss 方程，曲面的内在 Gauss 曲率为两主曲率之积，即 $K=-1/(c^2\cosh^4s)$。面积元为 $c^2\cosh^2s\,ds\,d\theta$，于是
+$$
+ \int_M K\,dA_g=-2\pi\int_{-T}^T\operatorname{sech}^2s\,ds
+              =-4\pi\tanh T=-4\pi/T .
+$$
+特别地，虽然面积本身依赖 $c$，这条总内在曲率计算的尺度因子完全抵消。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**练习 69.2 解。** $v=\cosh s$ 的边界系数分别为 $v'(0)/v(0)=0$、$v'(T)/v(T)=p$，故 (69.3) 的边界贡献恰由 (69.2) 的 Robin 项抵消。中间项的系数为 $j^2-1-2\operatorname{sech}^2s=(j^2-3)+2\tanh^2s$。因此
+$$
+ b_j(y)=\int_0^T\cosh^2s\,[(y/\cosh s)']^2\,ds
+       +(j^2-3)\int_0^T y^2\,ds
+       +2\int_0^T\tanh^2s\,y^2\,ds .
+$$
+最后一项对非零 $H^1$ 函数严格为正，因为 $\tanh^2s$ 只在单点 $0$ 为零。所以所求界为严格不等式（对任意非零函数）。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**练习 69.3 解。** 绕 $e_1$ 的速度为 $(0,-cs,c\cosh s\sin\theta)$，与 $n$ 的内积为 $-c(s\operatorname{sech}s+\sinh s)\sin\theta=-c w(s)\sin\theta$。绕 $e_2$ 的速度为 $(cs,0,-c\cosh s\cos\theta)$，投影为 $c w(s)\cos\theta$。绕 $e_3$ 的速度为 $c(-\cosh s\sin\theta,\cosh s\cos\theta,0)$，内积恒零，因为它就在参数 $\theta$ 的方向上。前两个投影独立，并且第 69.3 节已经证明整个双线性核恰由这两个角模式构成，所以没有其他零方向被旋转计算遗漏。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**练习 69.4 解。** 对 $u_0$，奇区间计算给 $b_0(\tanh s)=(1/T)(1-2/T^2)$。折回原区间乘 $2$，并且常数角函数的平方积分为 $2\pi$，所以
+$$
+ Q(u_0,u_0)=\frac{4\pi}{T}\left(1-\frac{2}{T^2}\right).
+$$
+对 $u_1$，偶区间计算给 $b_1(\operatorname{sech}s)=-2p\operatorname{sech}^2T$。折回乘 $2$，而角函数 $\cos\theta$ 的平方积分为 $\pi$（它的导数平方积分也为 $\pi$），故
+$$
+ Q(u_1,u_1)=-4\pi p\,\operatorname{sech}^2T
+           =-\frac{4\pi}{T}(1-T^{-2}).
+$$
+两值严格为负；第一值用 $T<\sqrt2$，第二值用 $T>1$。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**练习 69.5 解。** 两个端面固定，所有角系数半区间上都有 $y(T)=0$，因此 $b_0$ 的偶、奇块均由 (69.3) 非负。又因 $b_j(y)=b_0(y)+j^2\int_0^T y^2\,ds$，当 $j\ge1$ 时这个受限形式在非零函数上严格为正。故整个固定边界形式非负。
+
+在 $j=0$ 偶块中，零能解 $1-s\tanh s$ 满足端点为零，且 (69.3) 第一项恰为零；所有取零的函数都必须是它的倍数。奇块同样使用 $v=\tanh s$，若取零则 $y$ 为 $v$ 的倍数，又因 $y(T)=0$ 且 $v(T)>0$，只能为零。受限形式非负时，$Q(u,u)=0$ 等价于 $u$ 属于双线性核：对任一 $v$ 将 $Q(u+tv,u+tv)\ge0$ 在正负小 $t$ 展开，可见交叉项必须消失。因此固定边界的指标为零、零度为一，核由 $1-s\tanh s$ 张成。它与自由边界指标四、零度二并不矛盾，因为两个变分空间及其边界条件不同。
+
+</div>
+
+## 第七十章
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**练习 70.1 解。** Codazzi 使 $(\nabla A)(X,Y,Z)$ 关于三项对称，在一点的正交规范标架中便有 $\sum_i\nabla_i A_{ij}=\sum_i\nabla_j A_{ii}$，右侧正是 $\operatorname{tr}_g A$ 的导数。对 $B$，构造向量场 $Z=\sum_i\langle\nabla_{e_i}B,B\rangle e_i$（表达不依赖标架）。用度量相容性求散度，
+$$
+ \operatorname{div}Z=\langle\Delta B,B\rangle+|\nabla B|^2.
+$$
+闭流形上积分散度为零，即得分部积分式。取 $B=A$，再代入 $\Delta A=(m\kappa-S)A$，得到 $-\int|\nabla A|^2=\int(m\kappa-S)S$，与 (70.4) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**练习 70.2 解。** 长度乘 $s$ 后，诱导度量乘 $s^2$，球面曲率 $\kappa$ 乘 $s^{-2}$。标量第二基本形式作为二阶协变张量乘 $s$（法向仍为原单位向量），形算子则乘 $s^{-1}$；故 $S$ 乘 $s^{-2}$。常数度量缩放不改变 Levi-Civita 联络，所以 $\nabla A$ 的协变三阶分量也乘 $s$，用三个逆度量取范数平方得到倍率 $s^2s^{-6}=s^{-4}$。对普通函数，Laplace 乘 $s^{-2}$，新的 $S$ 又乘 $s^{-2}$，故 $\Delta S$ 乘 $s^{-4}$。最后 $\kappa S,S^2$ 均乘 $s^{-4}$，正好匹配恒等式中的其他项。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**练习 70.3 解。** 写环境位置为 $(x,y)$，其中 $|x|=r,|y|=s$。可取单位法向
+$$
+ n=\left(\frac{s}{rR}x,-\frac{r}{sR}y\right).
+$$
+它的范数为一、与位置及切空间正交。沿第一因子求导，$-D n$ 的系数为 $-s/(rR)$，沿第二因子为 $r/(sR)$。极小条件为 $-ps/r+qr/s=0$，即 $ps^2=qr^2$。结合 $r^2+s^2=R^2$ 得 $r^2=pR^2/m,s^2=qR^2/m$。此时两主曲率平方分别为 $q/(pR^2)$ 和 $p/(qR^2)$，故 $S=p\,q/(pR^2)+q\,p/(qR^2)=m/R^2=m\kappa$。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**练习 70.4 解。** 因 $S$ 非负且不恒零，$\int S>0$。写 $S_{\max}=\max_M S$，(70.4) 给
+$$
+ 0\le\int|\nabla A|^2=\int S(S-m\kappa)
+              \le (S_{\max}-m\kappa)\int S .
+$$
+两边除以 $\int S>0$ 得 $S_{\max}\ge m\kappa$，中间保留的不等式就是所需梯度估计。若 $S$ 恒为 $s_0>0$，(70.3) 左边为零，故逐点 $|\nabla A|^2=s_0(s_0-m\kappa)$；可见若此常值小于阈值就会与非负性矛盾。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**练习 70.5 解。** 逐方向求 $S$ 的导数，$\partial_i S=2\langle\nabla_i A,A\rangle$，由 Cauchy–Schwarz 后求和得 $|\nabla S|^2\le4S|\nabla A|^2$。链式法则给
+$$
+ \begin{aligned}
+ \Delta f_\epsilon
+ &=\frac{\tfrac12\Delta S}{f_\epsilon}-\frac{|\nabla S|^2}{4f_\epsilon^3}\\
+ &\ge\frac{(m\kappa-S)S}{f_\epsilon}
+       +\frac{|\nabla A|^2}{f_\epsilon}
+           \left(1-\frac{S}{S+\epsilon^2}\right)
+ \ge\frac{(m\kappa-S)S}{f_\epsilon}.
+ \end{aligned}
+$$
+在 $S>0$ 的开集上，$\sqrt S$ 光滑，直接链式法则或取 $\epsilon\downarrow0$（在每个远离零集的小邻域上有二阶光滑收敛）得到 $\Delta\sqrt S\ge(m\kappa-S)\sqrt S$。使用 $f_\epsilon$ 可避免在零点对未必光滑的张量范数求二阶导数，也避免了分母为零。
+
+</div>
+
+## 第七十一章
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+**练习 71.1 解。** 沿单位主向量 $e_i$，Gauss 方程给 Ricci 值
+$$
+ \sum_{j\ne i}(\kappa+\lambda_i\lambda_j)
+       =(m-1)\kappa-\lambda_i^2
+$$
+（用极小条件 $\sum_j\lambda_j=0$）。主方向标架中的非对角 Ricci 成分为零，取迹得标量曲率 $m(m-1)\kappa-S$。在乘积模型中，$\lambda$ 分布的 Ricci 值是 $[(m-1)-q/p]\kappa=[m(p-1)/p]\kappa$，另一个分布则为 $[m(q-1)/q]\kappa$。所以 Ricci 正定恰在 $p,q\ge2$，而任一混合平面截面曲率 $\kappa+\lambda\mu=0$，总没有处处严格正截面曲率。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+**练习 71.2 解。** 若夹逼定理进入非零平行分支，在每一点都有两个正维主分布，取两个分布各一个单位向量便构造出混合截面，其截面曲率为零。这和某一点所有截面严格为正已经矛盾。因此只能进入 $S=0$ 的大球分支；其他点不需要另加严格正条件。反过来，大球的截面曲率恰为常数 $\kappa>0$。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+**练习 71.3 解。** 由 (70.4)，积分假设恰使 $\int_M|\nabla A|^2\le0$，故 $\nabla A=0$ 处处成立。于是 $S$ 为常数 $s_0\ge0$；再代 (70.3) 左边为零，得 $s_0(m\kappa-s_0)=0$，故 $s_0=0$ 或 $m\kappa$。夹逼定理后半段的分类只要求这种平行性及两种常数值，所以可以得到完全相同的两种像与覆盖结论。积分假设没有预设任何逐点上界；逐点分类是由方程迫出的。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+**练习 71.4 解。** 定理给到标准乘积的有限局部等距覆盖；设层数为 $d$。在每个被均匀覆盖的小坐标邻域上有 $d$ 份等距逆像，用单位分解求和给总体积为 $d$ 倍标准乘积体积。若 $p=q=1$，两个半径均为 $R/\sqrt2$。将第一个圆周坐标 $u$ 改为 $ku$（整数 $k\ge1$），保持两个坐标各有周期 $2\pi$，则新的诱导度量为 $(R^2/2)(k^2du^2+dv^2)$，是到原环面的 $k$ 层等距覆盖，体积是原来的 $k$ 倍。但局部度量及形算子由覆盖拉回，因而 $S=2/R^2$ 不变。$k>1$ 时这个浸入不是单射。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+**练习 71.5 解。** 构造 $\widetilde M$ 为在 $M$ 每点选择沿浸入的球面内单位法向的空间，局部由两份法向选择组成，过渡为恒等或交换，故是光滑二重覆盖。拉回度量并复合原浸入得到双侧浸入，紧性保持；任取一个连通分支，它仍覆盖整个 $M$（像开闭），满足相同的极小性与 $S$ 夹逼。应用定理，像必为某个大球或某个 Clifford 球面乘积。
+
+大球在环境球面中的法向可由其恒定的 Euclidean 单位法向给出；乘积也有全局定义的单位法向，例如练习 70.3 中的 $(s x/(rR),-r y/(sR))$。因为原浸入和二重覆盖后的浸入具有完全相同的像，且原浸入的微分维数等于这个光滑子流形的维数，原浸入各点的球面内法线正是该像的法线。把上述全局单位法向沿原浸入回拉，便得到原超曲面的全局单位法向，它实际上是双侧的。
+
+</div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**练习 72.1 解。** 取 $T_{111}=m-1$，取 $T_{ii1}=T_{i1i}=T_{1ii}=-1$（$2\le i\le m$），其余全零。它显然全对称；当 $k=1$，$\sum_i T_{ii1}=m-1-(m-1)=0$，当 $k\ne1$，各 $T_{iik}$ 为零，所以各次迹都为零。又 $|A|^2=(m-1)^2+(m-1)=m(m-1)$；按范数导数的代数表达式，只有 $k=1$ 的分量非零，平方为 $|A|^2$。而
+$$
+ |T|^2=(m-1)^2+3(m-1)=(m-1)(m+2).
+$$
+两者之比为 $(m+2)/m=1+2/m$，故这组代数数据在 (72.1) 的系数上取等。这个构造只断言在所用代数条件下系数锐，并不需要声称任意这样的点态数据都在某个指定超曲面上实现。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**练习 72.2 解。** $0\le a_\epsilon-a\le\epsilon$，故在相对紧域上一致收敛，也强 $L^2$ 收敛。在 $a>0$ 处，$\nabla a_\epsilon=(a/a_\epsilon)\nabla a$ 收敛到 $\nabla a$；在 $a=0$ 处，$\nabla S=0$，故对每个 $\epsilon$ 都有 $\nabla a_\epsilon=0$。又由普通 Cauchy–Schwarz，$|\nabla a_\epsilon|=|\langle\nabla A,A\rangle|/a_\epsilon\le|\nabla A|$。后者在紧集上有界且平方可积，所以支配收敛给梯度强 $L^2$ 收敛到上述逐点极限。弱导数定义在 $L^2$ 极限下封闭（对光滑紧支撑测试函数分部积分并取极限），所以该极限正是 $a$ 的弱梯度。这给 $H^1$ 收敛，且说明零集上的这一弱梯度代表为零。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**练习 72.3 解。** 对 $g=c^2\cosh^2s\,(ds^2+d\theta^2)$，曲率范数为 $a=\sqrt2/(c\cosh^2s)$，所以 $\log a=\log(\sqrt2/c)-2\log\cosh s$。其平圆筒 Laplace 是 $-2\operatorname{sech}^2s$，而保角度量里的 Laplace 再除以 $c^2\cosh^2s$，得到
+$$
+ \Delta_g\log a=-2/(c^2\cosh^4s)=2K .
+$$
+最后一等式也可由主曲率之积直接得到。乘积 $\widehat g=a g=\sqrt2 c\,(ds^2+d\theta^2)$ 具有常系数，在其圆筒坐标中显然局部平坦。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**练习 72.4 解。** 当 $a>0$ 处处成立时，$\log a$ 在整张闭曲面上光滑，所以积分 (72.4) 并分部积分得 $2\int_M K\,dA_g=0$。Gauss–Bonnet 给 $\int_M K\,dA_g=2\pi\chi(M)$，故 $\chi(M)=0$。对闭连通定向曲面，$\chi=2-2\gamma$，故亏格 $\gamma=1$。若 $a$ 有零点，$\log a$ 不能作为全局光滑测试函数，删掉小邻域后积分散度会留下新的边界项；因此不能使用这条闭曲面上的直接零积分论证。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**练习 72.5 解。** 取一点联络系数为零的正交规范标架。Weingarten 公式给 $D_{e_i}n=-\sum_j A_{ij}dF(e_j)$；再求导取迹。切向项是 $-\sum_j(\sum_i\nabla_i A_{ij})dF(e_j)$，由极小 Codazzi 散度为零；法向项由 Gauss 公式为 $-(\sum_{ij}A_{ij}^2)n=-|A|^2 n$，故 $\Delta_g n=-|A|^2n$。点乘常向量 $b$ 得 $\Delta_g w=-|A|^2w$。
+
+对 $\zeta=\phi/w$，有 $\phi=w\zeta$，且因 $w>0$ 光滑，$\zeta$ 也紧支撑光滑。展开 $|\nabla(w\zeta)|^2$ 得
+$$
+ \int|\nabla\phi|^2=\int w^2|\nabla\zeta|^2+
+       \int\langle\nabla w,\nabla(w\zeta^2)\rangle.
+$$
+最后一项分部积分后为 $-\int w\zeta^2\Delta w=\int|A|^2\phi^2$，故得所求恒等式与非负性。它给出了一个直接的稳定性证书。
+
+</div>
+
+## 第七十三章
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+**练习 73.1 解。** 若 $q=0$，(73.2) 为 $I\le B+2D+E$ 和 $I\ge(1+\alpha)B+2D$。比较即得 $\alpha B\le E$（交叉项恰消失）。再用 $|D|\le\sqrt{BE}$，
+$$
+ I\le(\sqrt B+\sqrt E)^2
+        \le(1+\alpha^{-1/2})^2 E .
+$$
+这里 $\alpha=2/m$，所以常数可取 $(1+\sqrt{m/2})^2$，比正文通用于非零 $q$ 的 Young 估计简洁。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+**练习 73.2 解。** 用正文距离截断 $\eta_L$（在 $B_L$ 为一，支撑于闭 $B_{2L}$、梯度几乎处处不超过 $1/L$）。闭包紧保证它是紧支撑 Lipschitz 函数，不需要调用全局完备性。因此由 (73.3)，
+$$
+ \int_{B_L(x_0)} |A|^p\,dV_g
+ \le C(m,q)L^{-p}\operatorname{Vol}(B_{2L}(x_0)).
+$$
+左边只估计内球的曲率积分，而右端使用允许截断过渡的**两倍半径**区域的体积；若没有这个区域的控制，就不能进一步把右端换为半径的幂。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+**练习 73.3 解。** 要求 $m<4+2\sqrt{2/m}$ 且 $p\ge4$。当 $m\le3$ 直接取 $p=4$，$m=4$ 可取 $q=1/4$ 即 $p=9/2>4$；当 $m=5$ 可取 $q=3/5$，因 $q^2=9/25<2/5$，得到 $p=26/5>5$。若 $m\ge6$，上端 $4+2\sqrt{2/m}\le4+2/\sqrt3<6\le m$，不可能选到 $p>m$。因此这些整数维数恰为 $2,3,4,5$。这只判定这组吸收常数和截断估计可处理的范围，不是更高维稳定性分类。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+**练习 73.4 解。** 将上一题的截断估计取 $L=L_j$，右边沿这个序列趋零。对任一固定 $r$，当 $j$ 充分大有 $B_r(x_0)\subset B_{L_j}(x_0)$，故 $\int_{B_r}|A|^p=0$。由连通性、连续性与非负性，可知 $A=0$，再用完备及测地线的论证得到整个仿射平面。
+
+若外部 Euclidean 球内体积按参数域计数，即 $\operatorname{Vol}_g(F^{-1}(B_L^{\mathbb R^{m+1}}(F(x_0))))$，则内在距离不小于两像的 Euclidean 距离（任一域内路径的长度与其像长度相等）。因此内在球包含于这个原像里，原像体积的上界自动也是内在球体积的上界。若浸入有重覆，必须按原像计入，不能不加检查地用不带重数的像的面积。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+**练习 73.5 解。** 在整张图像上，向上的单位法向为 $n=(-Dh,1)/\sqrt{1+|Dh|^2}$。其最后一个分量严格为正，练习 72.5 的证书即给出 (73.1)。此外图像诱导的距离不小于底空间 Euclidean 距离，故图像上的 Cauchy 列投影到底空间有极限 $x$；在包含 $x$ 的小闭球里 $Dh$ 有界，所以把底空间直线提升到图像，长度至多是 Euclidean 长度的一个固定倍数。这使原 Cauchy 列收敛到 $(x,h(x))$，从而图像完备。
+
+将 $n$ 沿竖直方向延拓成环境中的单位向量场 $N(x,z)=(-Dh(x),1)/\sqrt{1+|Dh(x)|^2}$。极小图像的垂直紧支撑变分使面积泛函 $\int\sqrt{1+|Dh|^2}$ 驻定，求导并分部积分得 $\operatorname{div}_x(Dh/\sqrt{1+|Dh|^2})=0$，故 $\operatorname{div}_{\mathbb R^{m+1}}N=0$。固定中心在图像上的点 $z_0$。对与图像横截的球面 $\partial B_L(z_0)$，考虑下图区 $z<h(x)$ 与球的交。它的边界由图像部分和球面部分组成，分界处为低一维的光滑交线。图像部分的外法向恰为 $N$，所以散度定理给
+$$
+ \operatorname{Area}_g(F^{-1}(B_L(z_0)))
+ =-\int_{\partial B_L(z_0)\cap\{z<h(x)\}}\langle N,\nu_{\rm sphere}\rangle\,dS
+ \le \operatorname{Area}(\partial B_L(z_0))
+ =(m+1)\omega_{m+1}L^m .
+$$
+这里 $\omega_{m+1}$ 为单位 $(m+1)$ 维球体积。可先选正则半径：图像上的平方距离函数光滑，Sard 定理保证其正的正则值稠密；任意其他半径由稍大的正则半径取极限上界。图像是整函数的图像，落在闭球内的部分紧，分片光滑区域上的散度公式合法。图像没有覆盖重数，由上一题，外部面积上界给内在体积增长。若 $2\le m\le5$，正文定理即说明它的像为仿射平面。该平面是整张图像所以不能垂直，必为某个仿射函数的图像，即 $h$ 为仿射函数。这里没有断言 $m=5$ 是结论的最高成立维数。
+
+</div>
+
+## 第七十四章
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+**练习 74.1 解。** 若 $r\le d$，平面球部分为空（临界相切点无体积）；若 $r>d$，平面内的半径为 $\sqrt{r^2-d^2}$。故
+$$
+ V(r)=\omega_m(r^2-d^2)^{m/2},\qquad
+ \Theta(r)=(1-d^2/r^2)^{m/2}.
+$$
+后式直接求导得 $\Theta'(r)=md^2r^{-3}(1-d^2/r^2)^{m/2-1}>0$。另一方面，平面上 $|(F-p)^\perp|^2=d^2$ 恒定；在距离层上 $|\nabla\rho|=\sqrt{r^2-d^2}/r$，层面积为 $m\omega_m(r^2-d^2)^{(m-1)/2}$。代 (74.4) 的导数形式并除以 $\omega_m$，所得恰为上面的 $\Theta'(r)$。因中心不在像内，$r<d$ 时密度比为零，而大半径下它趋于一。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+**练习 74.2 解。** 当 $r<c$ 时，悬链面未进入球内。对 $r>c$，记 $T>0$ 满足 $r^2=c^2(\cosh^2T+T^2)$；它唯一，因为括号在 $T>0$ 严格增到无穷。球内部分恰为 $-T<s<T$，由 (67.2) 积分，
+$$
+ V(r)=2\pi c^2\int_{-T}^T\cosh^2s\,ds
+      =2\pi c^2(T+\sinh T\cosh T).
+$$
+单位二维球体积为 $\pi$，所以 $\Theta(r)=2(T+\sinh T\cosh T)/(\cosh^2T+T^2)$。当 $r\to\infty$，$T\to\infty$，分子分母同除以 $\cosh^2T$，得到极限 $2$。适当性也成立：环境位置的长度界住 $|s|$，圆周方向本就紧。这是密度从零增加并趋于二的极小浸入例子。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+**练习 74.3 解。** 由自由边界 $dF(\nu)=F/R$，边界上 $|\nabla\rho|=1$，且 $(F-p)^\perp=0$（此处取 $p$ 为球心）。原流形紧且内部 $\rho<R$，所以对充分接近 $R$ 的正则半径，所有层面都落在边界的光滑法向邻域，$|\nabla\rho|$ 在其中有正下界。由隐函数定理，层面积密度在边界附近光滑趋于边界面积密度。代入导数公式，
+$$
+ \Theta'(r)=\omega_m^{-1}r^{-m}
+       \int_{\{\rho=r\}}\frac{1-|\nabla\rho|^2}{|\nabla\rho|}\,dS_g
+          \longrightarrow0.
+$$
+只在外端点导数趋于零不等于所有更小半径的导数都为零，更不等于某个半径密度为一。例如临界悬链面具有上述自由边界，但非平面。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+**练习 74.4 解。** 定义域取两个 Euclidean $m$ 维平面的不交并，分别按所给的两个过 $p$ 的平面作等距嵌入，得到适当极小浸入。两张平面在任意球内分别有面积 $\omega_m r^m$，所以按定义域计数的 $V(r)=2\omega_m r^m$、$\Theta(r)=2$，中心的原像数也为二。每张平面内径向位置向量都切于自身，因此 (74.4) 的右侧恒为零。这两张平面仍然不同；余量为零只确定径向切性，并不会替代密度一及原像唯一性的条件。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+**练习 74.5 解。** 由 (74.5)，中心小球密度趋于某个正整数 $d\ge1$。单调性给 $1\le d\le\Theta(r)\le\lim_{b\to\infty}\Theta(b)=1$，所以任意半径 $\Theta(r)=1$。应用第 74.3 节，对每个任意大的半径，球内是一张通过中心的单层平面球；这些平面都由中心唯一原像的切平面确定，因而完全相同。取所有半径的并即得整个像为单层平面且浸入为全局等距。
+
+</div>
+
+## 第七十五章
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+**练习 75.1 解。** 取球面上 $p$ 为北极，极角记为 $\theta$，则环境弦长的平方是 $2R^2(1-\cos\theta)$。条件弦长小于 $r$ 对应一个球冠，其高度 $R(1-\cos\theta)$ 的上端值为 $r^2/(2R)$。球冠面积由积分 $2\pi R^2\int_0^{\theta_{\max}}\sin\theta\,d\theta$ 得 $2\pi R\cdot r^2/(2R)=\pi r^2$。所以归一面积比为一，竟对全部 $0<r<2R$ 恒定。但球面的平均曲率大小为 $1/R$ 而非零，不满足 (74.4) 的极小性前提。第 75.1 节的指数校正不等式不能升级为极小浸入的精确余量恒等式。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+**练习 75.2 解。** $s_\beta(r)=r+\beta^2r^3/6+O(r^5)$，故
+$$
+ s_\beta(r)^{m-1}=r^{m-1}\left[1+\frac{m-1}{6}\beta^2r^2+O(r^4)\right].
+$$
+逐项积分得到 $I(r)=\frac{r^m}{m}[1+\frac{m(m-1)}{6(m+2)}\beta^2r^2+O(r^4)]$。两者相除，
+$$
+ \xi(r)=\frac{r}{m}\left[1-\frac{m-1}{3(m+2)}\beta^2r^2+O(r^4)\right].
+$$
+前导项为 $r/m$，三次修正为负；在零曲率模型中 $s(r)=r$、$I(r)=r^m/m$，所以 $\xi(r)=r/m$ 恰好成立。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+**练习 75.3 解。** 全测地子空间以经过 $p$ 的径向测地线为自身的径向测地线，故在其中 $\rho$ 就是内在距离、$|\nabla_g\rho|=1$（中心除外）。极坐标面积元给
+$$
+ V(r)=m\omega_m\int_0^r s_\beta(t)^{m-1}\,dt=m\omega_m I(r),
+ \qquad \int_{\{\rho=r\}}|\nabla\rho|\,dS_g=m\omega_m s_\beta(r)^{m-1}.
+$$
+因此 (75.2) 的额外项含因子 $1-|\nabla_g\rho|^2=0$，散度恰为一；乘层积分以 $\xi=I/s_\beta^{m-1}$ 后正好给 $V(r)$。归一比恒为一，故 (75.3) 确实取等。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+**练习 75.4 解。** 当 $t\to\infty$，$s_\beta(t)\sim e^{\beta t}/(2\beta)$。因为 $m\ge2$，其 $(m-1)$ 次幂有正指数增长；积分后（例如对积分与 $e^{(m-1)\beta r}$ 作 l'Hôpital 比较）得
+$$
+ I(r)\sim \frac{e^{(m-1)\beta r}}{(m-1)\beta(2\beta)^{m-1}} .
+$$
+因此 $V(r)\ge d\,m\omega_m I(r)$ 给一个正的指数主阶下界。对于任意固定实指数 $k$，$e^{(m-1)\beta r}/r^k\to\infty$，故不可能有 $V(r)\le C r^k$ 对全部充分大 $r$ 成立。这说明环境的负曲率改变了外部球内的必要体积增长率。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+**练习 75.5 解。** 在双曲空间固定任意中心 $p$，函数 $f(x)=\cosh(\beta d_X(p,x))$ 全局光滑：在中心可用法坐标中的偶幂级数，在其余点由无割点的距离函数。其 Hessian 等于 $\beta^2 f g_X$，故沿任一极小等距浸入，$\Delta_g(f\circ F)=m\beta^2(f\circ F)$（取切空间迹且平均曲率项为零）。若定义域闭且正维，左侧积分为零，而右侧积分严格为正，因为 $f\ge1,\beta>0$。矛盾。这个论证仅把环境中的一个光滑函数拉回，不要求在可能自交的超曲面上存在全局距离坐标。
+
+</div>
+
+## 第七十六章
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+**练习 76.1 解。** 在 $\mathbb C$ 中，$g=z^k$ 全纯无极点，$\eta=2\,dz$ 无零点，所以 (76.4) 给出全纯而处处非零的空向量一形式。其三个系数均为多项式，有全纯原函数，故满足所有实部周期条件。由 (76.5) 及 $g'=kz^{k-1}$，
+$$
+ ds^2=(1+|z|^{2k})^2|dz|^2,\qquad
+ K=-\frac{4k^2|z|^{2k-2}}{(1+|z|^{2k})^4}.
+$$
+当 $k=1$，分子中的 $|z|^0$ 恒为一（包括原点）；若 $k>1$ 则原点曲率为零，但度量仍严格正，绝不是浸入分歧点。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+**练习 76.2 解。** 在去掉原点的盘上，代 (76.4) 并约去极点得
+$$
+ \boldsymbol\phi=
+ \left(\tfrac12(z^{2k}-1),\tfrac i2(z^{2k}+1),z^k\right)dz .
+$$
+这份形式在原点的系数为 $(-1/2,i/2,0)$，非零。诱导度量由 (76.5) 化为 $\frac14(1+|z|^{2k})^2|dz|^2$，所以在原点也为正。法向由 $g$ 的极点趋到 $(0,0,1)$；也可由所算的原点系数直接取两切向量的外积得同一符号。若 $\eta$ 的零阶小于 $2k$，$g^2\eta$ 留有极点，至少 $\phi_1,\phi_2$ 不再全纯；若零阶大于 $2k$，三个系数在原点皆零，失去浸入性。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+**练习 76.3 解。** 若 $\eta=dz/z$，(76.4) 的三个系数为
+$$
+ \tfrac12(z^{-1}-z),\qquad \tfrac i2(z^{-1}+z),\qquad 1 .
+$$
+留数向量为 $(1/2,i/2,0)$，正绕原点一圈的周期为 $(\pi i,-\pi,0)$，实部非零。虽在局部得到极小浸入，却无法定义在整个穿孔平面上。若 $\eta=dz/z^2$，三个留数分别为 $0,0,1$，周期为 $(0,0,2\pi i)$，实部为零。穿孔平面上任意闭路对这个唯一奇点的周期，是上述基本周期的整数倍（留数公式），所以满足全局周期条件。两种数据在定义域内均无零点问题；区别恰在周期。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+**练习 76.4 解。** $(e^{i\alpha}\boldsymbol\phi)\cdot(e^{i\alpha}\boldsymbol\phi)=e^{2i\alpha}(\boldsymbol\phi\cdot\boldsymbol\phi)=0$，且 Hermitian 平方范数不变；所以局部诱导度量不变，也没有产生分歧。初始满足 (76.2)，故每条闭路周期为 $i v$，其中 $v$ 是实向量。乘以 $e^{i\alpha}$ 的实部成为 $-\sin\alpha\,v$。若至少一条闭路的 $v\ne0$，所有实部仍为零恰在 $\sin\alpha=0$ 即 $\alpha\in\pi\mathbb Z$。若本来所有周期都为零，则任意相位都可整体使用。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+**练习 76.5 解。** 由 (76.7)，$K\,dA=-4k^2 |z|^{2k-2}(1+|z|^{2k})^{-2}\,dx\,dy$。极坐标积分并令 $s=r^{2k}$，
+$$
+ \int_{\mathbb C}K\,dA
+  =-8\pi k^2\int_0^\infty\frac{r^{2k-1}\,dr}{(1+r^{2k})^2}
+  =-4\pi k\int_0^\infty(1+s)^{-2}\,ds=-4\pi k .
+$$
+由练习 76.1 的度量 $ (1+|z|^{2k})^2|dz|^2\ge |dz|^2$，诱导距离的 Cauchy 列在 Euclidean 意义下也 Cauchy，收敛于某点 $z_0$；在 $z_0$ 附近的小闭盘中度量同 Euclidean 度量具有统一的比较上下界，所以也在诱导距离下收敛。故完备；这一论证不使用环境映射的单射性。
+
+</div>
+
+## 第七十七章
+
+<div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
+
+**练习 77.1 解。** 令 $x=0$，有 $F(0,y)=(0,-y+y^3/3,-y^2)$。在 $y=\pm\sqrt3$ 都得到 $(0,0,-3)$。由 $g=z=i y$ 与 (76.6)，两单位法向为
+$$
+ (0,\sqrt3/2,1/2),\qquad (0,-\sqrt3/2,1/2).
+$$
+它们既不相等也不互为负向，故各自的垂直二维切平面不同。这两个正则局部图像在同一个点相交，不能并作一张局部单层嵌入图。
+
+</div>
+
+<div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
+
+**练习 77.2 解。** 改用 $r=\sinh s$，螺旋面成为 $(r\sin\theta,-r\cos\theta,-\theta)$。固定 $r$、角度增加 $2\pi$，水平位置复原，竖直下降 $2\pi$，是有向螺距。对 $r,\theta$ 求导，两条切向量正交，长度平方分别为 $1$ 与 $1+r^2$，故度量为 $dr^2+(1+r^2)d\theta^2$。由 $dr=\cosh s\,ds$，该式退回 (77.4)。
+
+</div>
+
+<div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
+
+**练习 77.3 解。** 角度增加 $2k\pi$ 的原函数周期是 $(0,0,2k\pi i)$，新位置差因而为 $(0,0,-2k\pi\sin\alpha)$。因为 $k>0$，它消失仍等价于 $\sin\alpha=0$，没有额外允许的相位。
+
+在覆盖平面上，若原来的切向量为 $C_s,C_\theta$，则 $\boldsymbol\phi_\alpha$ 的复系数是 $e^{i\alpha}(C_s-i C_\theta)$。分别取实部与负虚部得到
+$$
+ (F_\alpha)_s=\cos\alpha\,C_s+\sin\alpha\,C_\theta,\qquad
+ (F_\alpha)_\theta=-\sin\alpha\,C_s+\cos\alpha\,C_\theta .
+$$
+故初始切向量发生正交混合，保持两者的长度和内积。改变的是位置积分和整体闭合，而非局部第一基本形式。
+
+</div>
+
+<div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
+
+**练习 77.4 解。** 由 (77.4)，$K\,dA=-\operatorname{sech}^2s\,ds\,d\theta$。在指定参数带上，
+$$
+ \int_{-L}^{L}\int_{\mathbb R}K\,dA
+      =-2L\int_{\mathbb R}\operatorname{sech}^2s\,ds=-4L .
+$$
+取 $L=\pi$，得到与一圈悬链面相同的 $-4\pi$；但螺旋面该带两个侧端在空间中没有重合。继续扩展角参数则积分按 $L$ 线性发散，而悬链面的定义域角参数本来只计一圈。
+
+</div>
+
+<div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
+
+**练习 77.5 解。** 对 (77.3) 直接求导，
+$$
+ H_s-iH_\theta
+ =(\cosh s\sin\theta-i\sinh s\cos\theta,\
+       -\cosh s\cos\theta-i\sinh s\sin\theta,\ i)
+ =(-i\sinh z,-\cosh z,i).
+$$
+故 $\boldsymbol\phi_H=(-i\sinh z,-\cosh z,i)\,dz$，其第一分量减 $i$ 倍第二分量为 $\eta_H=i(\cosh z-\sinh z)\,dz=i e^{-z}dz$。第三分量除以这份一形式给 $g_H=e^z$。相较于悬链面数据，亚纯函数相同而 $\eta$ 恰乘了 $i$，所以全体形式为 $i\boldsymbol\phi_C$；这正是共轭相位。重新推导没有预设这种表示，只从参数的实导数中恢复数据。
+
+</div>
+
+## 第七十八章
+
+<div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
+
+**练习 78.1 解。** 极点阶为 $k=2$，因此长度指数 $b=l-4$，仅就原点的长度计算，完备恰在 $l\le3$。展开三个微分系数：
+$$
+ \boldsymbol\phi
+  =\left(\tfrac12(z^l-z^{l-4}),
+           \tfrac i2(z^l+z^{l-4}),z^{l-2}\right)dz .
+$$
+若 $l=2$，三个分量均无 $z^{-1}$ 项，留数皆零，周期合法；此时 $b=-2$，原点完备。若 $l=3$，前两分量的留数为 $-1/2,i/2$，第三个为零；第二个留数非实，故周期不合法。虽 $b=-1$ 给出的局部长度积分发散，却不能成为整个穿孔盘上的单值极小浸入。若 $l=4$，三个分量在原点全纯无留数，周期合法；但 $b=0$，原点距离有限，所以作为删除原点的曲面在该端不完备。
+
+</div>
+
+<div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
+
+**练习 78.2 解。** 设三分量的留数构成向量 $v$。小环的周期为 $2\pi i v$，当 $v$ 实时当然是纯虚向量。反过来，若所有分量至多有单极点，局部展开为 $\boldsymbol\phi=(v/z+\boldsymbol h(z))dz$，其中 $\boldsymbol h$ 全纯。空向量关系的 $z^{-2}$ 项是 $v\cdot v=0$。实部周期必须消失又要求 $v$ 为实向量；但实向量内积 $v\cdot v=0$ 迫使 $v=0$，矛盾。因此在满足实部周期的情形，不可能有非零向量留数且三个微分全都至多单极点。
+
+</div>
+
+<div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
+
+**练习 78.3 解。** 若球面有缺点，可把其中一点移到无穷远，于是其余缺点为有限多个平面点。在穿孔平面上，任一闭曲线的每个复一形式积分，都由留数公式等于 $2\pi i$ 乘以有限各极点留数按绕数的整数线性组合。因为形式在其他处全纯，且绕数是整数，若各留数为实数（逐分量），这些积分就是纯虚数，实部为零。无穷远的留数则由紧球面上的总留数为零确定。这给全部周期条件，而无需额外的亏格闭路；若换成正亏格紧化，就不能再用这一平面留数论证代替那些闭路。
+
+</div>
+
+<div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
+
+**练习 78.4 解。** $g$ 在 $z=\pm i$ 有单极点，$\eta$ 在这两个点恰有二阶零，其他有限点非零，所以非退化条件成立。代 (76.4) 后，$g^2\eta=(z^2-1)^2dz$、$g\eta=(z^2-1)(z^2+1)dz$，故各分量均有多项式系数，拥有全平面原函数，实部周期合法。
+
+在 $w=1/z$ 的无穷远坐标中，$g=(1-w^2)/(1+w^2)$ 有有限值，$\eta=-(1+w^2)^2w^{-6}dw$，所以 $l=-6,k=0,b=-6$，这个唯一缺点是完备端。映射 $g$ 有两个单极点，故次数为二，(78.4) 给总曲率 $-8\pi$。
+
+</div>
+
+<div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
+
+**练习 78.5 解。** 若 $g$ 恒定，则 (76.6) 给恒定单位法向 $n$；所有 $dF(X)$ 都与该向量正交，故 $\langle F,n\rangle$ 是常数，像在一个仿射平面内。作为到该平面的等距浸入，它是局部等距微分同胚。由完备性，从固定点以任意映到指定直线速度的初始切向量出发，定义域测地线可走任意长时间，且其环境像是该速度的直线，故覆盖整个平面。若不同定义域点有同一像，Hopf–Rinow 给二者之间的非零速最短测地线；其像为非零速直线，两端不可能同一点，矛盾。于是是全局等距微分同胚。过程中只用完备性及局部等距，不需要先假设适当性。
+
+</div>
+
+## 第七十九章
+
+<div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
+
+**练习 79.1 解。** 平面数据在无穷远用 $w=1/z$，得 $g$ 恒零、$\eta=-w^{-2}dw$，故 $b_\infty=-2$、端部阶数为二。$\gamma=0,d=0,n=1$，满足 $2d=-2+2=0$。Enneper 数据中 $g=1/w$、$\eta=-2w^{-2}dw$，故 $b_\infty=-2-2=-4$、端部阶为四，$\gamma=0,d=1$，满足 $2d=-2+4=2$。悬链面在 $0$ 处 $g$ 有限、$\eta$ 阶为 $-2$，故 $b_0=-2$；在无穷远，$g$ 有单极点、$\eta=-dw$ 阶为零，所以 $b_\infty=0-2=-2$。$\gamma=0,d=1$，两端阶数的和为四，仍满足 (79.1)。
+
+</div>
+
+<div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
+
+**练习 79.2 解。** 总曲率 $-8\pi$ 意味着 $d=2$，因此 $n\le d-\gamma+1=3-\gamma$。若 $\gamma=0$，至多三个端；$\gamma=1$，至多两个端；$\gamma=2$，至多一个端（这里假定非空端集）。这些是由正整数阶数总和得出的必要约束。它们没有构造给定次数的亚纯函数，也没有解决一形式的零点条件和全部闭路的实部周期；所列组合是否存在，还必须检查这些独立的全局条件。
+
+</div>
+
+<div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
+
+**练习 79.3 解。** 由 (79.1)，$\sum_j m_j=2d-2\gamma+2$ 为偶数。若 $d=\gamma+n-1$，则该和恰为 $2n$，又每项 $m_j\ge2$，故全体项都为二。若一个端部为三，它贡献奇数；其余端部阶数的和必须同为奇数，因而其他端部中奇数阶的数量为奇数，至少还要有一个奇数阶端部。仅有一个奇数阶端部的列表不可能满足 (79.1)。
+
+</div>
+
+<div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
+
+**练习 79.4 解。** 环境旋转在前两坐标作用为
+$$
+ \phi_1'=\cos\theta\,\phi_1-\sin\theta\,\phi_2,\qquad
+ \phi_2'=\sin\theta\,\phi_1+\cos\theta\,\phi_2
+$$
+且 $\phi_3'=\phi_3$。故 $\phi_1'-i\phi_2'=e^{-i\theta}(\phi_1-i\phi_2)$，即 $\eta'=e^{-i\theta}\eta$；从 $g'=\phi_3'/\eta'$ 得 $g'=e^{i\theta}g$。若原数据 $g=z,\eta=Cdz$，先换参数为 $\zeta=e^{i\theta}z$，此时 $g=e^{-i\theta}\zeta,\eta=Ce^{-i\theta}d\zeta$；再作该环境旋转，$g$ 回到 $\zeta$，$\eta$ 成为 $Ce^{-2i\theta}d\zeta$。取 $\theta=\arg(C)/2$ 后系数正实，配合正尺度伸缩即回到标准 Enneper 的系数 $2$。
+
+</div>
+
+<div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
+
+**练习 79.5 解。** 在等温坐标中，$J\partial_x=\partial_y$、$J\partial_y=-\partial_x$；对任一切向量 $V$，由 $\boldsymbol\phi=(F_x-iF_y)(dx+i\,dy)$ 得
+$$
+ \operatorname{Im}\boldsymbol\phi(V)=F_x\,dy(V)-F_y\,dx(V)
+                                  =dF(-JV).
+$$
+因此沿正向环积分得到所定义的通量 $\operatorname{Im}\int_\gamma\boldsymbol\phi=2\pi\operatorname{Res}\boldsymbol\phi$，最后一等式用了留数实性。紧化曲面上的每个亚纯一形式的留数总和为零，且它们在 $M$ 内全纯，所以所有端部通量向量之和为零。标准悬链面 $g=z,\eta=dz/z^2$ 的三个微分在 $0$ 的留数为 $(0,0,1)$，因此通量为 $(0,0,2\pi)$；无穷远端的留数是其相反向量，通量为 $(0,0,-2\pi)$。若改用每个环的另一侧余法向，所有通量共同反号，但平衡式不变。
+
+</div>
+
+## 第八十章
+
+<div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
+
+**练习 80.1 解。** 球面内的极小性与球面径向第二基本形式由 (64.2) 给出 $\boldsymbol{\mathcal H}_0=-mF_0/R^2$，纯为径向法向。令 $s(t)=\sqrt{1-2mt/R^2}$，$F_t=s(t)F_0$。由度量的缩放，$\boldsymbol{\mathcal H}_t=s^{-1}\boldsymbol{\mathcal H}_0=-mF_0/(sR^2)$；而 $\partial_t F_t=s'F_0=-mF_0/(sR^2)$，二者相等。记初始体积为 $V_0$，则
+$$
+ V_t=s^mV_0,\qquad
+ V'_t=-\frac{m^2}{s^2R^2}V_t .
+$$
+又 $|\boldsymbol{\mathcal H}_t|^2=m^2/(s^2R^2)$ 为空间常数，故后式正好是 (80.2) 的积分，且 $s>0$ 时仍是浸入。
+
+</div>
+
+<div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
+
+**练习 80.2 解。** 因 $b$ 为不随空间及时间变化的环境向量，线性取内积与时间和空间 Laplace 都交换，$\partial_t\langle b,F_t\rangle=\langle b,\Delta_{g_t}F_t\rangle=\Delta_{g_t}\langle b,F_t\rangle$。由最大值原理，
+$$
+ \langle b,F_t(x)\rangle\le\max_{y\in M}\langle b,F_0(y)\rangle
+$$
+对所有 $b$ 同时成立。令 $K$ 为初始像闭凸包；若有 $z=F_t(x)\notin K$，取 $K$ 中离 $z$ 最近的点 $y$，令 $b=z-y$。沿 $K$ 中任一点 $q$ 与 $y$ 的线段的距离平方对起点求导，得 $\langle b,q-y\rangle\le0$，但 $\langle b,z-y\rangle=|b|^2>0$。这与前面的最大值界冲突。因而每个 $F_t(x)$ 都在 $K$ 中。
+
+</div>
+
+<div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
+
+**练习 80.3 解。** 写 $F_t(\omega,x)=(r(t)\omega,x)$，$\omega\in S^p(1)$、$x\in\mathbb R^{m-p}$。球面方向的第二基本形式在单位向量上为 $-n/r$，其中 $n=(\omega,0)$；平直方向为零。因此 $\boldsymbol{\mathcal H}=-pn/r$，$\partial_tF=r'n$，由 $r'=-p/r$ 得 $r^2=R^2-2pt$。诱导体积元在固定参数下为 $r^p d\omega\,dx$，导数是 $-p^2/r^2$ 倍，等于 $-|\boldsymbol{\mathcal H}|^2$ 倍。尽管局部密度公式成立，但任意 $r>0$ 时全柱的体积和曲率平方积分均为无穷，不能把两个无穷量写成总体积的有限导数。
+
+</div>
+
+<div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
+
+**练习 80.4 解。** 若 $f(x,t)=a\cdot x+c$，Hessian 为零，故方程右端为零，且时间导数也为零。若 $f(x,t)=u(x_1,t)$，其余二阶偏导数为零，只余
+$$
+ u_t=\frac{u_{x_1x_1}}{1+u_{x_1}^2}.
+$$
+主部的最小特征值为 $1/(1+|Df|^2)$。例如一列初始图像 $u_j(x_1)=\sin(jx_1)$ 的函数值统一有界于一，而 $|u_j'(0)|=j$，使初始系数在零点处为 $1/(1+j^2)$。因此单纯给出函数值的统一界并不保证主部的统一椭圆性；这个例子是对函数值约束的反例，不是声称这些时间不变的正弦函数满足流方程。
+
+</div>
+
+<div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
+
+**练习 80.5 解。** 写 $\tau=t/s^2$；$G_t=sF_\tau$ 的诱导度量 $\tilde g_t=s^2g_\tau$，空间 Laplace 按 $s^{-2}$ 缩放，于是
+$$
+ \boldsymbol{\mathcal H}_{G_t}
+   =\Delta_{\tilde g_t}G_t=s^{-1}\Delta_{g_\tau}F_\tau
+   =s^{-1}\boldsymbol{\mathcal H}_{F_\tau}
+   =\partial_tG_t .
+$$
+时间区间变为 $[0,s^2 T)$，固定参数上的长度乘 $s$，度量乘 $s^2$，平均曲率迹向量乘 $s^{-1}$，体积元乘 $s^m$。这组倍率彼此一致：密度时间导数的倍率为 $s^{m-2}$，曲率平方乘体积元也为 $s^{m-2}$。
+
+</div>
+
+## 第八十一章
+
+<div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
+
+**练习 81.1 解。** 逆时针圆的 $n$ 指向圆心，$k=1/r$，故 $r'=-1/r$ 并且
+$$
+ r(t)=\sqrt{R^2-2t},\qquad k(t)=\frac1{\sqrt{R^2-2t}}.
+$$
+在 $0\le t<R^2/2$ 上空间曲率恒定，$k_{ss}=0$，时间导数 $k_t=-r'/r^2=k^3$ 正好满足 (81.3)。长度 $L=2\pi r$ 给 $L'=-2\pi/r=-k^2L$；面积 $A=\pi r^2$ 给 $A'=-2\pi$。因此三个演化式在这个精确模型上同时成立。
+
+</div>
+
+<div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
+
+**练习 81.2 解。** 由 $v_t=\langle T,\partial_u(kn+bT)\rangle$ 得 $v_t/v=b_s-k^2$，故 $[\partial_t,\partial_s]=(k^2-b_s)\partial_s$。进一步
+$$
+ T_t=\partial_s(kn+bT)+(k^2-b_s)T=(k_s+bk)n .
+$$
+所以 $n_t=-(k_s+bk)T$，从 $k=\langle\partial_sT,n\rangle$ 求时间导数，得到
+$$
+ k_t=\partial_s(k_s+bk)+(k^2-b_s)k
+    =k_{ss}+k^3+b k_s .
+$$
+而 $\partial_t(ds)=(b_s-k^2)ds$，沿完整周期 $\int b_s\,ds=0$，故 $L'=-\int k^2ds$ 如旧。附加的曲率输运项只是重参数化的影响。
+
+</div>
+
+<div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
+
+**练习 81.3 解。** 对 $x$ 求导得到
+$$
+ w_t=\partial_x\left(\frac{w_x}{1+w^2}\right)
+     =\frac{w_{xx}}{1+w^2}-\frac{2w w_x^2}{(1+w^2)^2}.
+$$
+在已有光滑解的紧时间段内系数 $1/(1+w^2)>0$。若 $w-\epsilon(t-t_0)$ 在初时 $t_0$ 之后取得超初始最大值的全局最大值，则 $w_x=0$、$w_{xx}\le0$，而且 $w_t\ge\epsilon$；方程右端非正，矛盾。令 $\epsilon\downarrow0$ 得到从任意 $t_0$ 开始最大斜率不增。对 $w+\epsilon(t-t_0)$ 的最小值同理，最小斜率不减。
+
+</div>
+
+<div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
+
+**练习 81.4 解。** 在固定周期参数 $u$ 上求导，再改写为弧长积分：
+$$
+ \frac d{dt}\int k\,ds
+  =\int(k_t-k^3)\,ds=\int k_{ss}\,ds=0.
+$$
+最后一步因为 $k_s$ 沿周期闭合，端值相消。这只需要曲线是光滑正则的周期浸入并严格满足法向流方程，不要求它嵌入、凸、或曲率在某处非负。因此总有向曲率的守恒强于只针对简单正向曲线的匀速面积公式。
+
+</div>
+
+<div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
+
+**练习 81.5 解。** 直接沿时间积分得到
+$$
+ D(0)-D(t)=2\int_0^t L(\tau)
+   \left[\int\left(k-\frac{2\pi}{L(\tau)}\right)^2ds\right]\,d\tau.
+$$
+若 $t>0$ 且二者相等，右边连续非负被积函数须恒为零，且 $L(\tau)>0$。故每个时刻 $k=2\pi/L(\tau)>0$ 处处为常数。固定该时刻，以弧长 $s$ 为坐标，则切向角为 $\theta(s)=\theta(0)+ks$。积分 $\gamma_s=(\cos\theta,\sin\theta)$ 得
+$$
+ \gamma(s)=c+\frac1k(\sin\theta(s),-\cos\theta(s)),
+$$
+其中 $c$ 为常向量；沿一周 $ks$ 总变化 $2\pi$，所以曲线恰是一个圆。若 $t=0$，积分等号没有限制；结论应针对正长时间区间。
+
+</div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+**练习 82.1 解。** 写单位球的度量 $\sigma_{ij}$，向内法向为 $n=-\omega$。因为 $F=r\omega$，且单位球的径向第二基本形式沿向外法向为 $-\sigma_{ij}$，这里有
+$$
+ g_{ij}=r^2\sigma_{ij},\quad h_{ij}=r\sigma_{ij},\quad
+ A^i{}_j=\frac1r\delta^i_j,\quad H=\frac mr .
+$$
+由于 $r'=-m/r$，
+$$
+ \partial_t g_{ij}=-2m\sigma_{ij},\quad
+ \partial_t h_{ij}=-\frac mr\sigma_{ij},\quad
+ \partial_t A^i{}_j=\frac m{r^3}\delta^i_j .
+$$
+空间中 $H$ 是常数，$(h^2)_{ij}=\sigma_{ij}$，故 (82.1) 的右端为 $-(m/r)\sigma_{ij}$，(82.2) 的右端为 $(m/r^3)\delta^i_j$。这也说明即使在最简单的球面上，协变第二基本形式在固定坐标中的分量缩小，同时形算子特征值却增大。
+
+</div>
+
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+**练习 82.2 解。** 由乘积公式，$(\partial_t-\Delta)H^2=2H(\partial_t-\Delta)H-2|\nabla H|^2=2SH^2-2|\nabla H|^2$。定义 $\mathring A=A-(H/m)I$、$U=|\mathring h|^2=\operatorname{tr}(\mathring A^2)=S-H^2/m$。将 (82.6) 减去上式的 $1/m$ 倍：
+$$
+ (\partial_t-\Delta)U
+   =2SU-2\left(|\nabla A|^2-\frac{|\nabla H|^2}{m}\right)
+   =2SU-2|\nabla\mathring A|^2 .
+$$
+最后一步因为 $\mathring A$ 无迹，且 $\nabla I=0$，每个导数的无迹部分与恒等变换正交。因此 $U_t-\Delta U\le2SU$。在任意紧时间段取 $C>2\max S$，令 $w=e^{-Ct}U$，得到 $w_t-\Delta w\le(2S-C)w$。若初始处处为零而后续某处 $w>0$，则时空正最大值在正时间取得，左端非负而右端严格负，矛盾。结合 $U\ge0$，可知 $U=0$ 一直保持。
+
+</div>
+
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+**练习 82.3 解。** 写 $b=2\nabla H/H$，则 $(\partial_t-\Delta-b\cdot\nabla)Q\le0$，且 $H>0$ 使各系数在紧光滑时间段上光滑。固定任意 $t_0$ 及后续时刻 $t_1$，令 $w=Q-\epsilon(t-t_0)$。若在 $[t_0,t_1]\times M$ 上有 $w>\max_M Q(t_0)$，则在某正时间的全局最大点有 $\nabla w=0,\ \Delta w\le0,\ \partial_t w\ge0$（末时可取左导数）。此处漂移项 $b\cdot\nabla w$ 恰为零，与漂移场的方向无关；而方程给左端不超过 $-\epsilon$，矛盾。令 $\epsilon\downarrow0$，得到 $\max_M Q(t_1)\le\max_M Q(t_0)$，从而尤其不超过初始最大值。
+
+</div>
+
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+**练习 82.4 解。** 若有 $\lambda_1<0$，则 $H-\lambda_1>H$，所以
+$$
+ S\ge\lambda_1^2+\frac{(H-\lambda_1)^2}{m-1}>
+                                      \frac{H^2}{m-1},
+$$
+违反条件。若 $\lambda_1=0$，Cauchy–Schwarz 给 $S\ge H^2/(m-1)$，与假设合起来必须取等；其余所有主曲率因此同为 $H/(m-1)>0$，不能再有第二个零值。取向内法向的 $S^{m-1}(r)\times\mathbb R$ 有 $m-1$ 个 $1/r$ 与一个零，$H=(m-1)/r$，正好实现该列表。这表明点态非严格的比值条件不能仅靠代数推出严格正曲率。
+
+</div>
+
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+**练习 82.5 解。** Cauchy–Schwarz 的等号条件要求所有主曲率相等，因此 $A=\lambda I$，$\lambda=H/m$。度量相容性下 Codazzi 变为 $(X\lambda)g(Y,Z)=(Y\lambda)g(X,Z)$。对任意单位 $X$，取单位 $Y\perp X$ 并令 $Z=Y$，得到 $X\lambda=0$。连通性给 $\lambda$ 恒定。若 $H>0$，$\lambda>0$，Weingarten 公式 $D_Xn=-\lambda dF(X)$ 推出
+$$
+ D_X(F+\lambda^{-1}n)=0 .
+$$
+所以 $F+\lambda^{-1}n=c$ 为固定中心，像落在半径 $\lambda^{-1}=m/H$ 的圆球上。因 $F$ 的微分满秩而参数域与球面的维数相等，逆函数定理给出它作为球面映射局部为微分同胚，像开；紧性给像闭；圆球连通且像非空，故像为完整圆球。不需要预先假定浸入没有重数。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+**练习 83.1 解。** 半径 $r(t)=\sqrt{2m\tau}$，以 $\sigma_m$ 记单位 $m$ 维圆球面面积。由于整个球面到 $p$ 的距离恒为 $r$，
+$$
+ G_{p,T}(t)=(4\pi\tau)^{-m/2}e^{-m/2}\sigma_m(2m\tau)^{m/2}
+           =\sigma_m\left(\frac{m}{2\pi e}\right)^{m/2}.
+$$
+迹向量为 $\boldsymbol{\mathcal H}=-mX/r^2=-X/(2\tau)$ 且 $X=X^\perp$，平方项为零。尽管极限加权面积是有限常数，球面却在 $t=T$ 坍缩到点，诱导度量完全退化，不满足 (83.6) 所要求的终时光滑浸入。
+
+</div>
+
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+**练习 83.2 解。** 取 $p$ 在平面 $P$ 上的正交投影为坐标原点。若 $y\in\mathbb R^m$ 为正交坐标，则 $|F(y)-p|^2=|y|^2+d^2$，Gaussian 积分给
+$$
+ \int_P\rho_{p,T}\,dV
+   =e^{-d^2/(4\tau)}(4\pi\tau)^{-m/2}
+               \int_{\mathbb R^m}e^{-|y|^2/(4\tau)}dy
+   =e^{-d^2/(4\tau)} .
+$$
+其时间导数为 $-d^2/(4\tau^2)$ 倍该值。现在 $\boldsymbol{\mathcal H}=0$，$|X^\perp|=d$ 是常数，所以 (83.3) 的右端表达式在这个具体模型上有意义且与直接导数相等。计算依靠 Gaussian 的可积性，并未将紧性偷换成任意非紧流的无边缘条件。
+
+</div>
+
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+**练习 83.3 解。** 记新时刻为 $t'=s^2t$，目标 $p'=sp,\ T'=s^2T$，新位置 $F'=sF$，故 $X'=sX,\ \tau'=s^2\tau$。核 $\rho'=(4\pi s^2\tau)^{-m/2}\exp(-s^2|X|^2/(4s^2\tau))=s^{-m}\rho$，而 $dV'=s^m dV$，所以 $\int \rho' dV'=\int\rho dV$。法空间不变，新曲率迹向量 $\boldsymbol{\mathcal H}'=s^{-1}\boldsymbol{\mathcal H}$，归一化径向分量也满足 $(X')^\perp/(2\tau')=s^{-1}X^\perp/(2\tau)$。于是平方项的倍率为 $s^{-2}$，$dt'=s^2dt$；其加权的时空积分在对应时间区间上完全不变。
+
+</div>
+
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+**练习 83.4 解。** 由 (80.3)，$(\partial_t-\Delta)u=0$，且对 $t\ge0$ 有 $u\ge0$，所以 (83.5) 给出 $\frac d{dt}\int u\rho\,dV\le0$。若终时仍是光滑浸入，在每个 $F_T^{-1}(p)$ 的原像点附近按照 (83.6) 换元，$u(\sqrt{\tau}z,T-\tau)\to|p-q|^2+2mT$，不依赖原像的选择。由于 $u$ 在紧参数域和闭时间段有有限上界，同一 Gaussian 支配估计及图外距离估计仍适用。因此
+$$
+ \lim_{t\uparrow T}\int_M u\rho\,dV=k(|p-q|^2+2mT).
+$$
+再由单调不增，每个早期时刻比这个极限大或相等。
+
+</div>
+
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+**练习 83.5 解。** (83.3) 与 (83.6) 给 $G_{p,T}(t)\ge k$。若某 $t_0<T$ 取等，则由单调性及终时极限，$G_{p,T}$ 在 $[t_0,T)$ 上恒定。由 (83.4)，归一化像 $(F_t(M)-p)/\sqrt{T-t}$ 在每个紧子区间上经重参数化保持不变，因而对任何 $t\in[t_0,T)$ 的最大环境半径都相同，等于
+$$
+ C=\max_{x\in M}\frac{|F_{t_0}(x)-p|}{\sqrt{T-t_0}}<\infty.
+$$
+故 $\sup_{x\in M}|F_t(x)-p|\le C\sqrt{T-t}\to0$。终时连续性给 $F_T(x)=p$ 对所有 $x$ 成立，这不可能是正维浸入。因此严格不等式成立。非紧平面在第 83.2 题中可取等，正体现这一证明依赖紧参数域。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+**练习 84.1 解。** 用 $L=\partial_t-\Delta$，平方链式法则给 $L(v^2)=2vLv-2|\nabla v|^2$。由 (84.2) 得
+$$
+ L(v^2)=-2Sv^2-6|\nabla v|^2.
+$$
+所以梯度平方前的系数为六，而不是简单乘二所得的四；另两个单位正来自空间 Laplace 的平方乘积规则。取静态仿射平面，并选 $e$ 与其单位法向的内积为正，则 $S=0$，$v$ 为正常数，时间和空间导数均为零，等式两端同为零。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+**练习 84.2 解。** 写 $p=Df$，直接对系数求导得
+$$
+ \partial_{p_\ell}a^{ij}
+   =-\frac{\delta_{i\ell}p_j+p_i\delta_{j\ell}}{1+|p|^2}
+       +\frac{2p_ip_jp_\ell}{(1+|p|^2)^2}.
+$$
+与 $f_{ij}$ 缩并可得
+$$
+ B^\ell=-\frac{2(D^2f\,p)_\ell}{1+|p|^2}
+        +\frac{2p_\ell(p^\top D^2f\,p)}{(1+|p|^2)^2}.
+$$
+在 $p=0$ 的点，$B=0,\ a=I$，而 (84.7) 右端为 $-2\sum_{i,k}(\partial_i w_k)^2=-2|D^2 f|^2$。即使这里所有一阶偏导都为零，斜率平方的演化仍能认识二阶导数。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+**练习 84.3 解。** 由 (84.8) 的最小值界，$f(x,t)-\tilde f(x,t)\ge\min(f_0-\tilde f_0)\ge c$。任意常数 $C$ 本身作为函数都是静止解；取初始最大和最小高度为两个常数，比较给最大高度不增及最小高度不减。从任一共同光滑时刻重新开始同样成立，因此振幅不增加。两个图像在同一水平坐标的竖直分离并非所有参数点之间的 Euclidean 距离。例如在水平直线上两条平行斜线 $f(x)=Mx+c,\ \tilde f(x)=Mx$ 的竖直间隔为 $c$，最短环境距离却为 $c/\sqrt{1+M^2}$；尽管这是非周期的局部几何示例，已显示不能把竖直差直接当成环境距离。
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+**练习 84.4 解。** 一维方程为 $f_t=w_x/(1+w^2)=\partial_x(\arctan w)$，故周期积分为零，平均高度守恒。对 $x$ 求导，$w_t=\partial_x(w_x/(1+w^2))$，于是
+$$
+ \frac d{dt}\int_0^\ell w^2dx
+    =2\int_0^\ell w\,\partial_x\left(\frac{w_x}{1+w^2}\right)dx
+    =-2\int_0^\ell \frac{w_x^2}{1+w^2}dx.
+$$
+$w=f_x$ 的全周期平均为零；若它不恒零，则连续性保有一个零点 $x_0$。沿长度不超过 $\ell$ 的周期弧从 $x_0$ 积分，Cauchy–Schwarz 给 $|w(x)|^2\le\ell\int_0^\ell w_x^2dx$，再积分得 $\int w^2\le\ell^2\int w_x^2$。若 $w=0$ 恒成立，该界也成立。由 (84.5)，所有光滑时刻 $|w|\le M_0$。令 $E=\int w^2$，从前式得 $E'\le-2E/((1+M_0^2)\ell^2)$，乘以相应正指数因子后其导数非正，即得要求的指数上界。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+**练习 84.5 解。** 方程 (84.3) 在水平平移下不变，故 $f_h(x,t)=f(x+h,t)$ 与 $f(x,t)$ 同是周期光滑解。由 (84.8) 得
+$$
+ \sup_x|f_h(x,t)-f(x,t)|\le\sup_x|f_0(x+h)-f_0(x)|.
+$$
+取 $h=\epsilon\xi$，$|\xi|=1$。初值沿水平直线弧积分给右边至多 $\epsilon M_0$，于是对每个 $x$ 除以 $\epsilon>0$ 并令 $\epsilon\downarrow0$，得到 $|\xi\cdot Df(x,t)|\le M_0$。对所有单位 $\xi$ 取上确界得 $|Df(x,t)|\le M_0$。此证明只用平移不变性和两解比较。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+**练习 85.1 解。** 半径为 $R_t=\sqrt{R^2-2mt}$、$r_t=\sqrt{r^2-2mt}$。任意球面点的距离由反三角不等式至少为 $R_t-r_t$，同一径向方向的点对取等。因此 $d(t)=R_t-r_t$，从而
+$$
+ d'= -\frac m{R_t}+\frac m{r_t}
+      =\frac{m(R_t-r_t)}{R_t r_t}>0
+$$
+在 $0\le t<r^2/(2m)$ 上成立。我们比较的是两个球面而不是球体；若把二者视为闭球体，则小球体始终包含于大球体，集合距离本来就是零。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+**练习 85.2 解。** 若初始 $L>R+r$，两半径减少使 $L>R_t+r_t$ 保持，故沿中心连线取相对的最近点得 $d=L-R_t-r_t$；任意点对的距离也由三角不等式不小于它。导数 $d'=m/R_t+m/r_t>0$。若初始 $R>L+r$，则 $R>r$ 且 $R_t>r_t$，差值 $R_t-r_t$ 的导数为 $m/r_t-m/R_t>0$，所以 $R_t>L+r_t$ 一直成立。任意小球面点到大球面中心距离至多 $L+r_t$；沿从大球中心到小球中心并继续向外的射线，两球面间距最小为 $d=R_t-L-r_t$，故同样严格增大。这里都只在两个半径保持正的共同时间内计算。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+**练习 85.3 解。** 固定 $e$，函数 $u=\langle e,F_t\rangle-c$ 满足 $(\partial_t-\Delta_{g_t})u=0$（练习 80.2）。若初始全部 $u>0$，则任一时刻最小值不下降且仍正，便等于当前曲面像到该平面的距离；若初始全部 $u<0$，则考虑 $-u$ 得同样结论。对任意开始时刻重复最小值原理即得距离随时间不减。这一论证只对紧的参数域求极值，不需要将非紧平面放进积参数域。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+**练习 85.4 解。** 写 $r(t)=\sqrt{R^2-2t}$，两平面的交线仍为 $x$ 轴。两圆在这条线上分别给出集合 $\{-r(t),r(t)\}$ 与 $\{a-r(t),a+r(t)\}$。由于 $a>0$，唯一可能相等的组合是 $r(t)=a-r(t)$（其余相等分别要求 $a=0$ 或 $a=-2r(t)$）。初始 $a<2R$，故并不相交。首次相交当且仅当 $r(t)=a/2$，所以
+$$
+ t_c=\frac{R^2-a^2/4}{2}.
+$$
+由 $0<a<2R$，严格有 $0<t_c<R^2/2$，两半径都等于 $a/2>0$，故首个接触并非由某一圆自身退化导致。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+**练习 85.5 解。** 写 $Z=F_t(x)-G_t(y)$。在积度量的空间 Laplace 下，
+$$
+ \Delta_{M\times N}\phi
+    =2(m+n)+2\langle Z,\boldsymbol{\mathcal H}^F-
+                                        \boldsymbol{\mathcal H}^G\rangle,
+ \qquad
+ \partial_t\phi=2\langle Z,\boldsymbol{\mathcal H}^F-
+                                        \boldsymbol{\mathcal H}^G\rangle .
+$$
+因此 $(\partial_t-\Delta_{M\times N})(\phi+2(m+n)t)=0$。积域紧闭，最小值原理给
+$$
+ d(t)^2\ge d(0)^2-2(m+n)t .
+$$
+加上距离平方非负可把右端换成其与零的最大值。该下界只排除太短时间内的接触；第 85.5 节反例中 $m=n=1$，初始可取 $F_0$ 的点 $(2,0,0)$ 和 $G_0$ 的点 $(0,0,0)$，故 $d(0)^2\le4$，在 $t=3/2$ 时右端至多 $4-6<0$，不产生任何矛盾。相比之下，同维超曲面同步切向变化能够消去相对速度贡献，真正阻止分离缩小。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+**练习 86.1 解。** 对 $R_0=-A<0$，由 (86.6)、(86.7) 得
+$$
+ R(x,t)\ge-\frac{A}{1+2At/n},\qquad
+ V(t)\le V(0)(1+2At/n)^{n/2}.
+$$
+若解能长期存在，标量曲率的这个下界以 $-n/(2t)$ 的主阶趋向零，因此 $\liminf_{t\to\infty}\min_M R(t)\ge0$，同时 $V(t)=O(t^{n/2})$。但下界并不是绝对值界，不能排除标量曲率上方的很大正值。在维数大于二时，标量曲率本身又只是截面曲率的迹，不足以恢复各截面。即使在二维，这个负下界仍不能控制正曲率的大小，故不能推出全部截面曲率趋零。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+**练习 86.2 解。** 两因子倍率分别为 $1-2t$ 和 $1+2t$，在 $0\le t<1/2$ 上均正。由积公式，
+$$
+ R(t)=\frac2{1-2t}-\frac2{1+2t}=\frac{8t}{1-4t^2},
+ \qquad R(0)=0,\quad R'(0)=8.
+$$
+两因子体积各乘自己的倍率（因为各维数为二），故 $V(t)/V(0)=(1-2t)(1+2t)=1-4t^2$。又初始 Ricci 算子的特征值为两个 $1$ 与两个 $-1$，所以 $|\operatorname{Ric}|^2=4$ 而迹为零。初始曲率演化的反应项 $2|\operatorname{Ric}|^2=8$ 正好吻合上述导数。这个例子可取单位圆球与常曲率 $-1$ 的闭双曲曲面，两个因子的 Ricci 仍各自非零。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+**练习 86.3 解。** 对 Einstein 度量 $\operatorname{Ric}_{g_0}=\lambda g_0$，有 $R=r=n\lambda$。在 (86.8) 中右端为 $-2\lambda g_0+2\lambda g_0=0$，故静止的 $g_0$ 本身是归一化解。原始缩放解的体积为 $(1-2\lambda t)^{n/2}V(0)$，因此归一化因子 $c(t)=(1-2\lambda t)^{-1}$，乘原始度量回到 $g_0$。新时间为
+$$
+ s(t)=
+ \begin{cases}
+  -\dfrac1{2\lambda}\log(1-2\lambda t),& \lambda\ne0,\\
+  t,&\lambda=0 .
+ \end{cases}
+$$
+它在所有原始倍率为正的区间严格增加。对正 $\lambda$，有限的缩放消失时间在归一化坐标中对应 $s\to+\infty$。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+**练习 86.4 解。** 若当前标量曲率为常数，就有 $\widehat R=\widehat r$，(86.10) 的方差项为零，从而 $\widehat r'=2\langle|\operatorname{Ric}^\circ|^2\rangle\ge0$。等号当且仅当 $\operatorname{Ric}^\circ=0$ 处处成立（被积函数连续非负且体积测度为正），也即当前度量满足 $\operatorname{Ric}=(\widehat r/n)\widehat g$。但是下一时刻标量曲率是否仍空间常值，不能从此计算保证；例如 (86.9) 中 $|\operatorname{Ric}|^2$ 未必空间常值。维数大于二时，(86.10) 的方差项系数为负，因此一般估计包含彼此竞争的两项。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+**练习 86.5 解。** 记 $y(t)=R_0/(1-2R_0t/n)$。取等时因 $V'/V=-r$，比较式的证明给
+$$
+ 0=\log\frac{V(0)(1-2R_0t_1/n)^{n/2}}{V(t_1)}
+           =\int_0^{t_1}(r-y)\,dt .
+$$
+$R\ge y$ 保证 $r-y\ge0$。由连续性，$r=y$ 在整个时间段成立。于是对每个固定时刻，非负连续函数 $R-y$ 的积分为零，故 $R=y$ 处处成立。现在 $\Delta R=0$，用 (86.2) 和 $y'=2y^2/n$ 得 $|\operatorname{Ric}|^2=R^2/n$。这是 Ricci 算子的特征值 Cauchy–Schwarz 等号，故 $\operatorname{Ric}=(R/n)g$。因此 $g_t=-(2/n)y(t)g$，以 $g(0)=g_0$ 积分便得 $g(t)=(1-2R_0t/n)g_0$。体积精确取等迫使整个已有时间段走 Einstein 缩放模型。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+**练习 87.1 解。** (87.1) 积分给 $A(t)=A_0-4\pi\chi t$。若 $\chi>0$，在紧闭曲面的光滑正定度量上面积必须正，所以不能光滑延伸至 $A_0/(4\pi\chi)$ 或更晚。半径 $r$ 的圆球初始面积 $4\pi r^2$、Euler 示性数 $2$，故时间上界为 $r^2/2$。它的 Ricci 张量为 $g_0/r^2$，第八十六章 Einstein 模型给 $g(t)=(1-2t/r^2)g_0$，恰在 $r^2/2$ 退化。这里计算的是内在度量 Ricci 流，不是直接调用嵌入球面的平均曲率流。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+**练习 87.2 解。** 令 $g=e^{2u}g_0$。在变分 $u+\epsilon v$ 下，
+$$
+ \delta E=2\int_M(-\Delta_0u+K_0)v\,dA_0=2\int_M Kv\,dA_g,\qquad
+ \delta A=2\int_M v\,dA_g.
+$$
+面积约束的切方向为 $\int v\,dA_g=0$。这些方向确实均可由严格保持面积的变分实现：把 $u+\epsilon v$ 加上空间常数
+$$
+ c(\epsilon)=\frac12\log\frac{A}{\int_M e^{2(u+\epsilon v)}dA_0}.
+$$
+则 $c(0)=0$ 且 $c'(0)=-A^{-1}\int v\,dA_g=0$。若 $K$ 空间常值，显然能量对所有约束方向导数为零；反之取 $v=K-\bar K$，有 $\delta A=0$，且 $\delta E=2\int(K-\bar K)^2dA_g$，故驻点意味着此积分为零，曲率处处为常数 $\bar K$。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+**练习 87.3 解。** 写 $d=a/b-1$、$y=a/(1+de^{-2at})$，分母不小于 $\min(1,a/b)>0$。初值 $y(0)=a/(1+d)=b$，且
+$$
+ y'=\frac{2a^2de^{-2at}}{(1+de^{-2at})^2}=2y(a-y).
+$$
+若 $b<a$，$d>0$，故 $y$ 递增且不超过 $a$；若 $b>a$，$d<0$，故 $y$ 递减且不低于 $a$。若 $b=a$，恒为 $a$。由 (87.9)，
+$$
+ 0<\min(k_-,a)\le -K(x,t)\le\max(k_+,a)<\infty .
+$$
+在本章条件下 $a$ 是初始 $-K_0$ 的面积平均值，所以 $k_-\le a\le k_+$，这个界又可化为 $k_-\le-K\le k_+$。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+**练习 87.4 解。** 若 $\bar K=-a<0$ 且 $K_0=\bar K$，则 $k_-=k_+=a$，而 (87.8) 给 $y_a=a$ 恒成立。由 (87.9)，$K=\bar K$ 始终，于是由 (87.2) $g_t=0$。若 $\bar K=0$ 且 $K_0=0$，由 (87.6) 有 $(\partial_t-\Delta_g)K=2K^2=(2K)K$。在任意紧光滑时间段取 $C>\sup(2K)$，对 $e^{-Ct}K$ 同时使用正最大值和负最小值反证：零初值得到该函数既不正也不负。故 $K=0$，归一化方程仍给 $g_t=0$。两个论证都没有调用归一化流的存在唯一性定理。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+**练习 87.5 解。** 由 (87.10) 记固定的常数为 $C$，面积固定为 $A$，则对任意 $T\ge0$，
+$$
+ \int_T^\infty\int_M(K-\bar K)^2dA_{g(t)}\,dt
+ \le AC^2\int_T^\infty e^{-4at}dt
+ =\frac{AC^2}{4a}e^{-4aT}.
+$$
+取 $T=0$ 即所求整体方差积分界。将 (87.5) 在任意有限时间段积分，得到 $E(u(0))-E(u(t))=2\int_0^t\int(K-\bar K)^2$。因此能量沿该给定长期光滑流具有有限极限 $E_\infty$，有 $0\le E(u(T))-E_\infty\le AC^2 e^{-4aT}/(2a)$。这一结论不需要证明 $u(t)$ 在梯度范数中收敛，也没有擅自把 $E_\infty$ 与连续极限函数的经典能量值等同。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+**练习 88.1 解。** 写 $c=|\xi|^2>0$。在 $\xi=|\xi|e^1$ 的标架里，$\sigma_\xi h_{ab}=-c h_{ab}$（$a,b>1$），而 $\sigma_\xi h_{1a}=0$ 和 $\sigma_\xi h_{11}=-c\sum_{a>1}h_{aa}$。所以核由任意 $h_{11},h_{1a}$ 组成，维数 $n$。像中任意张量 $k$ 必满足 $k_{1a}=0$、$k_{11}=\sum_{a>1}k_{aa}$，且它的横向对称块 $k_{ab}$ 可以任意选取（对应 $h_{ab}=-k_{ab}/c$）。故像维数 $n(n-1)/2$，与核的公共部分只有零；维数和为所有对称张量空间的维数 $n(n+1)/2$，所以二者直和为全空间。将主符号再作用于这样的 $k$，各分量恰成 $-c k_{ij}$。因此特征值为 $0$（重数 $n$）和 $-c$（重数 $n(n-1)/2$）；这里的直和不意味着该主符号一定在任意选择的张量内积下都是自伴的。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+**练习 88.2 解。** 对 $h=fg$，因 $\nabla g=0$，$\Delta h=(\Delta f)g$，$\operatorname{tr}h=n f$，$\nabla^k h_{kj}=\nabla_j f$。代入得到
+$$
+ D\mathscr P_g(fg)\equiv(\Delta f)g+(n-2)\nabla^2 f.
+$$
+在 $n=2$，最后项消失，纯共形方向确实有标量 Laplace 的主部；这与二维 Ricci 曲率本来就是 $K g$ 以及第八十七章的方程一致。高维中 Hessian 项一般不是度量的倍数，故共形方向未必在整个方程下保持。此外，即便二维的共形方向可以单独处理，(88.3) 仍展示了全体对称张量空间的坐标退化方向。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+**练习 88.3 解。** 拉回导数公式给
+$$
+ \partial_t(\phi_t^*g_t)=\phi_t^*(\partial_tg_t+\mathcal L_{Y_t}g_t)
+                       =-2\operatorname{Ric}_{\phi_t^*g_t}
+                                    +\phi_t^*(\mathcal L_{Y_t}g_t).
+$$
+因 $\phi_t$ 是微分同胚，$\phi_t^*$ 对张量的作用可逆，所以拉回族仍满足纯 Ricci 流当且仅当 $\mathcal L_{Y_t}g_t=0$ 在每个时刻成立，即生成向量场是该时刻度量的 Killing 向量场。时间不变的 $\phi$ 对应 $Y=0$，当然满足此条件；任意时间依赖坐标则未必。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+**练习 88.4 解。** 记原 Ricci 右端主符号为 $P_\xi$，正 Lie 项主符号为 $L_\xi$，由 (88.6) 有 $P_\xi+L_\xi=-|\xi|^2 I$。在纯坐标方向 $h$ 上，(88.3) 给 $P_\xi h=0$，所以 $L_\xi h=-|\xi|^2h$。若把修正项改为负号，主符号在该方向上变为 $(P_\xi-L_\xi)h=+|\xi|^2h$。这个符号是反扩散方向而不是普通热方程的负符号，因此不能说两种号约定随意替换仍给相同严格抛物系统；若另选反号的向量场定义，需要同时配套改变 Lie 项及拉回流方向。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+**练习 88.5 解。** $\varphi'=1+\epsilon\cos x_1>0$，且 $\varphi(x_1+2\pi)=\varphi(x_1)+2\pi$，因此它诱导圆周上保持方向的光滑微分同胚。给环面的第一坐标应用该映射，所得 $g$ 是 $\bar g$ 的拉回，故为平坦度量，$\operatorname{Ric}=0$。静止族 $g_t=g$ 满足原 Ricci 流。标准周期坐标中 $\bar\Gamma=0$，而 $g$ 的唯一可能非零 Christoffel 系数为 $\Gamma(g)^1_{11}=\varphi''/\varphi'$，所以
+$$
+ W^1=g^{11}\Gamma^1_{11}=\frac{\varphi''}{(\varphi')^3},
+ \qquad W^j=0\ (j>1).
+$$
+Lie 导数的 $11$ 分量为 $W^1\partial_1 g_{11}+2g_{11}\partial_1W^1$，即
+$$
+ (\mathcal L_Wg)_{11}
+      =\frac{2\varphi'''}{\varphi'}
+                 -\frac{4(\varphi'')^2}{(\varphi')^2}.
+$$
+在 $x_1=0$，$\varphi''=0,\ \varphi'''=-\epsilon,\ \varphi'=1+\epsilon$，因此该分量为 $-2\epsilon/(1+\epsilon)\ne0$。修正方程右端在这一点非零，这体现了修正流可以沿非静止坐标变化，而数学上的平直几何并不因它发生内在曲率变化。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+**练习 89.1 解。** 在正交标架中 $g_{k\ell}=\delta_{k\ell}$，故
+$$
+ \mathcal C_g(g)(X,Y)=\sum_k\langle R^M(X,e_k)e_k,Y\rangle
+                    =\operatorname{Ric}(X,Y).
+$$
+由前两输入与最后两输出的反对称性，$\sum_i\langle R^M(e_i,e_k)e_\ell,e_i\rangle=\operatorname{Ric}(e_k,e_\ell)$，故 $\operatorname{tr}_g\mathcal C_g(T)=\sum_{k,\ell}T_{k\ell}\operatorname{Ric}_{k\ell}=\langle T,\operatorname{Ric}\rangle$。若环境常曲率 $\kappa$，则
+$$
+ R^M(X,e_k)e_\ell
+  =\kappa(g(e_k,e_\ell)X-g(X,e_\ell)e_k).
+$$
+与 $T_{k\ell}$ 缩并立即得 $\mathcal C_g(T)=\kappa((\operatorname{tr}_gT)g-T)$，当 $T=g$ 时成为 $(n-1)\kappa g$。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+**练习 89.2 解。** 二维 $P=Kg$，在固定时刻联络度量相容，$\Delta P=(\Delta K)g$，并有 $P^2=K^2g$ 及 $\mathcal C_g(P)=K\operatorname{Ric}=K^2g$，两反应项在 (89.3) 相消。另一方面 $\partial_tP=K_t g+K\partial_tg=(K_t-2K^2)g$，故 $K_t=\Delta K+2K^2$。再取 $S=2K^2$，$\langle P,\mathcal C_g(P)\rangle=2K^3$，而 $\nabla P=dK\otimes g$，范数平方为 $2|\nabla K|^2$。于是 (89.5) 给
+$$
+ (\partial_t-\Delta)S=8K^3-4|\nabla K|^2.
+$$
+若直接用 $S=2K^2$ 及 $K$ 的标量方程，乘积公式给 $4K(2K^2)-4|\nabla K|^2$，与上式一致。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+**练习 89.3 解。** 在每一点的正交标架中，把 $\mathcal C_g(P)_{ij}$ 写成完整曲率分量与 $P_{k\ell}$ 的缩并，对 $k,\ell$ 作 Cauchy–Schwarz 再对 $i,j$ 求和，给 $|\mathcal C_g(P)|\le|\operatorname{Rm}|\,|P|$。于是 (89.5) 推出
+$$
+ (\partial_t-\Delta)S\le4|\operatorname{Rm}|S.
+$$
+任意紧时间段上的完整曲率都有有限上界 $C$，令 $U=e^{-(4C+1)t}S$，则 $U\ge0$ 且 $(\partial_t-\Delta)U\le-U$。初值 $U=0$，若后来有正值，就在紧时空域的正时间取得正最大值，左端非负而右端为负，矛盾。因此 $S=0$ 保持，亦即 $\operatorname{Ric}=0$ 始终。事实上这使 $g_t=0$，在已有时间区间内度量为静止。这个证明没有假定 Ricci 平坦等价于 Riemann 曲率平坦。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+**练习 89.4 解。** 使用 (89.7)，
+$$
+ K_{12}=-\tfrac12,\qquad K_{13}=\tfrac32,\qquad K_{23}=\tfrac52.
+$$
+故
+$$
+ \begin{aligned}
+ 2\mathcal C_g(P)_{11}&=2(-2/2+3\cdot4/2)=10,\\
+ 2\mathcal C_g(P)_{22}&=2(-1/2+5\cdot4/2)=19,\\
+ 2\mathcal C_g(P)_{33}&=2(3/2+5\cdot2/2)=13 .
+ \end{aligned}
+$$
+三项之和 $42$ 恰为 $2(1^2+2^2+4^2)$，核对了标量反应的缩并。尽管 Ricci 的三个特征值全正，(89.7) 的 $K_{12}$ 仍为负，故从 Ricci 的点态代数不等式本身不能推出所有截面曲率为正。这里列出的是自洽的点态曲率数据，并非在此题另行构造具有这些全局恒定特征值的度量。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+**练习 89.5 解。** 零方向与其余两个方向的截面曲率为 $K_{12}=(b-c)/2$、$K_{13}=(c-b)/2$，故零方向的反应 $2\mathcal C_g(P)_{11}=(b-c)b+(c-b)c=(b-c)^2$，当且仅当 $b=c$ 取等。取积度量 $S^2(r)\times\mathbb R$，以直线切向为第一个方向，积联络让混合截面曲率为零，球面截面曲率为 $1/r^2$，所以 Ricci 特征值为 $(0,1/r^2,1/r^2)$；零方向反应为零，但 Ricci 张量另外两个特征值严格正。故零方向反应取等不等于全张量平坦。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+**练习 90.1 解。** 在固定时刻的法正交标架下，记 $\nabla_i=\nabla_{e_i}$，对标量 $u=U(V,V)$ 求二阶导数并缩并，因 $U$ 对称有
+$$
+ \Delta u=(\Delta U)(V,V)
+        +4\sum_i(\nabla_i U)(\nabla_i V,V)
+        +2U(\Delta V,V)+2\sum_i U(\nabla_i V,\nabla_i V).
+$$
+而 $\partial_tu=(\partial_t U)(V,V)+2U(\partial_tV,V)$。首次零方向处 $\nabla V=0$，且 $U(v,\cdot)=0$，所以所有含 $\nabla_i V$、$\Delta V$ 及 $\partial_tV$ 的项均消失，恰得 (90.1)。因此不需要额外为局部延拓控制二阶导数；半正定张量的零方向消掉了相应项。
+
+</div>
+
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+**练习 90.2 解。** 取 (90.2) 的迹，$R\ge3p_0/(1-2p_0t)$。由 (86.2) 和体积积分，$V'/V=-r\le-3p_0/(1-2p_0t)$，因此在已有光滑且分母为正的时间段，
+$$
+ \log(V(t)/V(0))\le\tfrac32\log(1-2p_0t).
+$$
+指数化得到所求。初始 $R_0=3p_0$ 时恰与 (86.7) 所给的体积上界一致。但 (90.2) 的原始结论更强，要求每个 Ricci 特征值均有下界，而 (86.6) 仅控制特征值之和。
+
+</div>
+
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+**练习 90.3 解。** 二维球面的初始度量是 Einstein，Ricci 常数为 $1/r_0^2$，故按第八十六章的缩放式，$r(t)^2=r_0^2-2t$。一维圆周的内在曲率恒为零，Ricci 流保持其尺度 $L$。积联络使全度量的 Ricci 算子特征值为两个 $1/r(t)^2$ 与一个 $0$，所以 $P\ge0$ 一直成立，但是圆周方向始终没有严格正 Ricci 曲率，因而不存在任意 $p_0>0$ 的全局严格下界。这个非全平坦的紧闭积模型说明严格正的初值假设不能由半正定自动替代。
+
+</div>
+
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+**练习 90.4 解。** 若 $\lambda_1=\alpha R$、$\lambda_2=b,\lambda_3=c$，则 $2\mathcal C_g(P)_{11}=\alpha R(b+c)+(b-c)^2$。减去 $2\alpha S=2\alpha(\alpha^2R^2+b^2+c^2)$，利用 $b+c=(1-\alpha)R$，
+$$
+ \begin{aligned}
+ 2\mathcal C_g(P)_{11}-2\alpha S
+  &=\big[\alpha(1-\alpha)-2\alpha^3-\alpha(1-\alpha)^2\big]R^2
+                         +(1-\alpha)(b-c)^2\\
+  &=\alpha^2(1-3\alpha)R^2+(1-\alpha)(b-c)^2.
+ \end{aligned}
+$$
+在 $0<\alpha<1/3,\ R>0$ 时第一项严格正。可是初始夹逼允许某点恰有 $\lambda_1/R=\alpha$；任何固定的更大比例 $\alpha'>\alpha$ 在该初值都失败，并且对该点从右连续的演化，在充分早的时间仍有 $\lambda_1/R<\alpha'$。要推出随时间改善的定量比例，需在偏微分平方项与正性尺度之间再作估计，不能只引用固定边界上的符号。
+
+</div>
+
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+**练习 90.5 解。** 初始紧闭且 $R>0$，故 (86.6) 保证在所有已有光滑时刻 $R>0$，可以除以它。由 (90.3) 对每个 $i$ 有 $\lambda_i\ge\alpha R$；又从 $\sum_i\lambda_i=R$ 得 $\lambda_i\le(1-2\alpha)R$，所以
+$$
+ \alpha R\le\lambda_i\le(1-2\alpha)R,\qquad
+ \frac{\lambda_{\max}}{\lambda_{\min}}\le\frac{1-2\alpha}{\alpha}.
+$$
+这确实是与时间无关的比值上界，但因 $\alpha<1/3$ 右端严格大于一。例如列表 $(\alpha R,\alpha R,(1-2\alpha)R)$ 对任何 $R>0$ 都符合该点态夹逼且比值恰为上界。它只是说明代数条件允许各向异性的度量数据，并不声称存在永远取这个列表的 Ricci 流；比值趋一需要额外的演化改进信息。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+**练习 91.1 解。** Ricci 特征值为 $b+c,a+c,a+b$，所以
+$$
+ R=2(a+b+c),\qquad
+ |P|^2=(b+c)^2+(a+c)^2+(a+b)^2
+      =2(a^2+b^2+c^2+ab+bc+ca).
+$$
+由 $\operatorname{tr}E=R/2$，取 (91.2) 的迹，得到
+$$
+ (\partial_t-\Delta)R
+  =4\big[\operatorname{tr}(E^2)+\operatorname{tr}(\operatorname{adj}E)\big]
+  =4(a^2+b^2+c^2+ab+bc+ca)=2|P|^2.
+$$
+恰与 (86.2) 的标量反应系数一致；这个缩并使用混合算子的直接迹，因此不会再误计一次逆度量时间导数。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+**练习 91.2 解。** 若最大 Ricci 特征值为 $\lambda_3$ 且 $\lambda_3>\lambda_1+\lambda_2$，由 (89.7)，$K_{12}=(\lambda_1+\lambda_2-\lambda_3)/2<0$，尽管三特征值均正。以 $a,b,c$ 为三个主截面曲率，全截面非负当且仅当 $a\ge0,b\ge0,c\ge0$；Ricci 非负当且仅当 $b+c\ge0,a+c\ge0,a+b\ge0$。前者推出后者，反方向不成立，例如 $(a,b,c)=(-1,2,2)$ 的 Ricci 特征值为 $(4,1,1)$ 全正，而第一个主截面为负。这里是曲率算子空间里的两个线性不等式锥的代数比较，不要求构造这些点态值在全流形上恒定的模型。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+**练习 91.3 解。** 初始圆球半径 $r_0=1/\sqrt{\kappa_0}$，度量为 $g_0=r_0^2g_{\mathrm{unit}}$，Ricci 张量为 $2g_{\mathrm{unit}}$。令 $g(t)=r(t)^2g_{\mathrm{unit}}$，Ricci 流要求 $(r^2)'g_{\mathrm{unit}}=-4g_{\mathrm{unit}}$，故 $r^2=r_0^2-4t$。当 $r^2>0$，所有截面曲率等于
+$$
+ K(t)=\frac1{r_0^2-4t}=\frac{\kappa_0}{1-4\kappa_0t}.
+$$
+它处处实现 (91.4) 的等号。至 $t=r_0^2/4=1/(4\kappa_0)$，度量退化且曲率发散，因此此模型严格实现光滑时间上界；在单位三球上时间为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+**练习 91.4 解。** 从 $a,b\ge c>0$，(91.5) 给 $c'=2(c^2+ab)\ge4c^2$，故 $(1/c)'=-c'/c^2\le-4$。积分后，在 $t<1/(4c_0)$ 的存在区间，
+$$
+ \frac1{c(t)}\le\frac1{c_0}-4t,\qquad
+ c(t)\ge\frac{c_0}{1-4c_0t}.
+$$
+若在该上界时仍为有限光滑正数，将与前式矛盾。由 (91.6)，$a(t)/c(t)\le a_0/c_0$，如果 $a>c$ 则其即时导数严格负。这是纯反应系统的估计，不能仅因 (91.2) 含同样的反应项，就把这个比值比较原样移用于带张量扩散的任意空间变化曲率场。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+**练习 91.5 解。** $D=0$ 处处给 $E=0$，由第 91.1 节三维曲率算子全部特征值为零；由于该算子自伴且在主标架下对角，其全部矩阵分量为零，等价于 Riemann 曲率张量为零。亦可由 (91.1) 得 $P=(R/2)g$，取迹得 $R=3R/2$，故 $R=P=0$。从这一时刻开始，已有光滑时间内练习 89.3 给 $P=0$ 始终，因而 $g_t=-2P=0$，仍是原时刻的平坦度量。若只是某点有一个零截面，曲率算子可有另两个非零特征值；例如圆柱积模型的主截面列表 $(\kappa,0,0)$，并不能由零截面推出全点乃至全局平坦。
+
+</div>

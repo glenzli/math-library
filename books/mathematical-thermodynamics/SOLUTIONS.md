@@ -2163,3 +2163,113 @@ $$
 令总高能态概率为 $z$，四微观态概率为 $((1-z)/2,(1-z)/2,z/2,z/2)$。根向量恰写成 $\sqrt{1-z}\,u_0+\sqrt z\,u_1$，其中 $u_0=(1,1,0,0)/\sqrt2,u_1=(0,0,1,1)/\sqrt2$ 正交归一。故两端内积与二维分组向量 $(\sqrt{1-z},\sqrt z)$ 的内积相同；路径导数在这组正交基中的欧氏长度也相同，由 (44.2) Fisher 长度保持。等号判据数的是不同能值，即有效根坐标空间中指数函数的不同指数数目，而不是概率向量的总坐标数。
 
 </div>
+
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+对 $M_j=\sum_i p_i X_i^j$ 求导，由 $p_i'=-X_ip_i$、$X_i'=V$ 得
+$$
+ M_j'=-\sum_i p_i X_i^{j+1}+jV\sum_i p_iX_i^{j-1}
+      =-M_{j+1}+jVM_{j-1}.
+$$
+其中 $M_0=1$、$M_1=0$。取 $j=1$ 给 $M_1'=-V+V=0$，取 $j=2$ 得 $V'=-M_3$，取 $j=3$ 得 $M_3'=-M_4+3V^2$。又 $U'=\sum_i E_i p_i'=-\mathbb E(E X)=-V$，所以 $X_i'=-U'=V$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+在 $L^2$ 内积下 $1,Y$ 是一组正交归一的向量；$Y^2$ 的系数分别是 $\langle Y^2,1\rangle=1$ 与 $\langle Y^2,Y\rangle=\mathbb EY^3$。投影的平方范数为 $1+(\mathbb EY^3)^2$，不超过 $\|Y^2\|_2^2=\mathbb EY^4$。等号当且仅当 $Y^2=1+(\mathbb EY^3)Y$ 几乎必然，因此 $Y$ 的概率法集中在该非零二次多项式的至多两个实根上。方差一进一步排除单个点，于是恰两点。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+均匀态对称，故 $U=M_3=0$。平方的平均为 $(4+1+1+4)/4=5/2$，四次幂平均为 $(16+1+1+16)/4=17/2$，所以
+$$
+ \kappa_g^2=\frac{17/2}{(5/2)^2}-1=\frac9{25}.
+$$
+若 $E$ 改为 $aE+b$（$a\ne0$），均匀态仍均匀、中心变量变为 $aX$，$V$ 乘 $a^2$、$M_3$ 乘 $a^3$、$M_4$ 乘 $a^4$。式 (45.4) 中每个比率均不变。因此对应均匀态的测地曲率不变。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+直接求导 $u_s=(-\sin(s/r),\cos(s/r),0)$，长度一；$u_{ss}=(-\cos(s/r)/r,-\sin(s/r)/r,0)$，故 $|u_{ss}|^2=1/r^2$。又 $u\cdot u_{ss}=-1$，所以 $\kappa_g^2=1/r^2-1=c^2/r^2$。对小正 $t$，欧氏弦长为 $2r\sin(t/(2r))=t-t^3/(24r^2)+O(t^5)$。球面距离由 $2\arcsin(\text{弦长}/2)$ 给出，故
+$$
+ d_{\mathbb S}=t-\frac{(1/r^2-1)t^3}{24}+O(t^5),
+$$
+恰与 (45.5) 的三次项一致。该例可不在正象限；引理45.3 本来适用于一般单位球面小弧。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+单位球面的弧长记为 $t$，端点夹角为 $d_{\mathbb S}$。Fisher 路径长度是 $\mathcal L=2t$，端点距离 $d_F=2d_{\mathbb S}$，故
+$$
+ \mathcal L-d_F=2(t-d_{\mathbb S})
+ =2(\kappa_g^2t^3/24+O(t^4))
+ =\kappa_g^2\mathcal L^3/96+O(\mathcal L^4).
+$$
+曲率仍按单位球面定义，长度乘二后，一个三次项的系数要乘 $2/2^3=1/4$；因此不能保留 $1/24$。
+
+</div>
+
+## 第四十六章习题解答
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+记端点根坐标第 $i$ 个分量的最小值为 $m_i=\min(\sqrt{p_i},\sqrt{q_i})$。对 $0<t<1$，两个插值系数都是正的，且其和
+$$
+ \frac{\sin((1-t)\theta)+\sin(t\theta)}{\sin\theta}\ge1
+$$
+来自正弦在 $[0,\theta]$ 上的凹性。因此 $u_i(t)\ge m_i$，平方给 $p_i(t)\ge\min(p_i,q_i)$。端点显然满足，且 $p=q$ 时用常值路径即可。于是端点属于 $\mathcal P_\varepsilon$ 已保证短弧全部属于它。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+令 $\Delta_i=hp_i'+h^2p_i''/2+O(h^3)$。相对熵的对数展开中线性项为零，二次项给 $h^2\sum p_i'^2/(2p_i)=h^2/2$，三次项给
+$$
+ \frac12\sum_i\frac{p_i'p_i''}{p_i}
+     -\frac13\sum_i\frac{p_i'^3}{p_i^2}.
+$$
+由单位速度约束求导得 $\sum p_i'p_i''/p_i=(1/2)\sum p_i'^3/p_i^2$，故三次系数为 $-\sum_i p_i'^3/(12p_i^2)$。交换端点是把同一路径弧长方向取反，起点移到 $s+h$，导数变号，三次系数成为 $-k(s+h)=-k(s)+O(h)$；乘 $h^3$ 后仍只有四阶差别。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+两个根向量为 $(\sqrt3/2,1/2)$ 与 $(1/\sqrt2,1/\sqrt2)$，其角度分别为 $\pi/6,\pi/4$，所以球面夹角 $\theta=\pi/12$、$d_F=\pi/6$。两根向量张成 $\mathbb R^2$，正交投影的两个对角元均为一。由 (46.7)，$N^{-2}$ 项系数为
+$$
+ -\frac{(\pi/6)^2}{12}
+ \left[\log\frac{1/2}{3/4}+\log\frac{1/2}{1/4}\right]
+ =-\frac{\pi^2}{432}\log(4/3).
+$$
+该负号只修正领先的正成本，并不表示总相对熵为负。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+每步 $h=d/N$。由命题46.3，两方向的局部系数分别为 $k(s)$ 和 $-k(s)$，取平均后为 $h^2/2+O(h^4)$，三次项完全抵消。求和得
+$$
+ \sum_j \tfrac12\big[D(p_{j-1}\mid p_j)+D(p_j\mid p_{j-1})\big]
+ =\frac{d^2}{2N}+O(N^{-3}),
+$$
+所以没有 $N^{-2}$ 项。若端点相同，常值方案的对称代价恒零。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+在两能级系统，将每个简并组汇总，端点组概率分别写成 $(1-z_A,z_A)$、$(1-z_B,z_B)$，$z_\beta$ 是高能组概率。第四十四章证明组内相对分布始终均匀，且两能级 Gibbs 根曲线沿短大圆弧而不折返，因此 $d=L$，等 Fisher 长度和等热力学长度的分区完全相同。相对熵也因组内条件分布相同而等于组概率的相对熵。对两个分组，投影对角元均为一，所以 (46.7) 中对数和为
+$$
+ \log\frac{1-z_B}{1-z_A}+\log\frac{z_B}{z_A}
+ =\log\frac{z_B(1-z_B)}{z_A(1-z_A)}
+ =\log\frac{V(B)}{V(A)},
+$$
+末式利用 $V(\beta)=\Delta^2 z_\beta(1-z_\beta)$。故二阶系数恰与 (43.7) 的等长度可行方案相同。
+
+</div>

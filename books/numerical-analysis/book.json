@@ -814,6 +814,116 @@
       "title": "第一百六十章 短步续算中，线性系统只需解到哪一位"
     },
     {
+      "id": "lorentz-cone-projection-generalized-slopes",
+      "file": "161_lorentz_cone_projection_generalized_slopes.md",
+      "title": "第一百六十一章 二阶锥的投影与三种曲率方向"
+    },
+    {
+      "id": "lorentz-cone-normal-map-semismooth-newton",
+      "file": "162_lorentz_cone_normal_map_semismooth_newton.md",
+      "title": "第一百六十二章 二阶锥法映射的半光滑 Newton 法"
+    },
+    {
+      "id": "psd-projection-square-root-frechet-derivative",
+      "file": "163_psd_projection_square_root_frechet_derivative.md",
+      "title": "第一百六十三章 半正定锥的投影与矩阵正部的导数"
+    },
+    {
+      "id": "psd-projection-zero-eigenspace-directional-derivative",
+      "file": "164_psd_projection_zero_eigenspace_directional_derivative.md",
+      "title": "第一百六十四章 零特征值上的矩阵方向导数"
+    },
+    {
+      "id": "projection-directional-model-general-vi-sensitivity",
+      "file": "165_projection_directional_model_general_vi_sensitivity.md",
+      "title": "第一百六十五章 用投影的方向模型计算非多面体平衡响应"
+    },
+    {
+      "id": "psd-spectral-smoothing-central-path-bias",
+      "file": "166_psd_spectral_smoothing_central_path_bias.md",
+      "title": "第一百六十六章 半正定投影的谱平滑与正定中央路径"
+    },
+    {
+      "id": "matrix-smoothing-curvature-newton-continuation",
+      "file": "167_matrix_smoothing_curvature_newton_continuation.md",
+      "title": "第一百六十七章 矩阵谱平滑中的曲率和续算步幅"
+    },
+    {
+      "id": "psd-barrier-direction-balanced-operator",
+      "file": "168_psd_barrier_direction_balanced_operator.md",
+      "title": "第一百六十八章 矩阵障碍方程的双侧缩放与正定步长"
+    },
+    {
+      "id": "psd-primal-dual-congruence-scaling",
+      "file": "169_psd_primal_dual_congruence_scaling.md",
+      "title": "第一百六十九章 给两个非交换正定变量选出共同尺度"
+    },
+    {
+      "id": "psd-short-step-symmetrized-residual-neighborhood",
+      "file": "170_psd_short_step_symmetrized_residual_neighborhood.md",
+      "title": "第一百七十章 非交换矩阵的短步：用对称残差控制中央邻域"
+    },
+    {
+      "id": "affine-constrained-psd-barrier-existence",
+      "file": "171_affine_constrained_psd_barrier_existence.md",
+      "title": "第一百七十一章 有线性等式的半正定中央路径是否存在"
+    },
+    {
+      "id": "psd-affine-feasible-short-step-saddle-system",
+      "file": "172_psd_affine_feasible_short_step_saddle_system.md",
+      "title": "第一百七十二章 等式约束下的鞍点校正与保可行短步"
+    },
+    {
+      "id": "psd-affine-vi-limit-multipliers-and-bounds",
+      "file": "173_psd_affine_vi_limit_multipliers_and_bounds.md",
+      "title": "第一百七十三章 从中央路径恢复原问题的乘子"
+    },
+    {
+      "id": "psd-affine-feasibility-repair-certificates",
+      "file": "174_psd_affine_feasibility_repair_certificates.md",
+      "title": "第一百七十四章 等式略有误差的半正定点怎样修复和认证"
+    },
+    {
+      "id": "psd-vi-exposed-face-compression",
+      "file": "175_psd_vi_exposed_face_compression.md",
+      "title": "第一百七十五章 已知暴露面时如何缩减半正定问题"
+    },
+    {
+      "id": "psd-finite-facial-reduction-certificate",
+      "file": "176_psd_finite_facial_reduction_certificate.md",
+      "title": "第一百七十六章 严格可行性失效时的有限面约化证书"
+    },
+    {
+      "id": "psd-facial-reduction-holder-error-bounds",
+      "file": "177_psd_facial_reduction_holder_error_bounds.md",
+      "title": "第一百七十七章 面约化次数怎样影响可行误差界"
+    },
+    {
+      "id": "psd-reduced-vi-residual-transfer-certificate",
+      "file": "178_psd_reduced_vi_residual_transfer_certificate.md",
+      "title": "第一百七十八章 没有全尺寸严格可行点时怎样认证原解"
+    },
+    {
+      "id": "symmetric-ritz-residual-spectral-certificates",
+      "file": "179_symmetric_ritz_residual_spectral_certificates.md",
+      "title": "第一百七十九章 Rayleigh–Ritz 残差到底能认证哪个特征值"
+    },
+    {
+      "id": "certified-symmetric-inertia-bisection",
+      "file": "180_certified_symmetric_inertia_bisection.md",
+      "title": "第一百八十章 用合同分解惯性计数认证特征值序号"
+    },
+    {
+      "id": "lanczos-krylov-ritz-residuals",
+      "file": "181_lanczos_krylov_ritz_residuals.md",
+      "title": "第一百八十一章 三项 Lanczos 递推与小矩阵 Ritz 残差"
+    },
+    {
+      "id": "lanczos-chebyshev-extreme-eigen-convergence",
+      "file": "182_lanczos_chebyshev_extreme_eigen_convergence.md",
+      "title": "第一百八十二章 Chebyshev 多项式为何加速 Lanczos 极值收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -44,6 +44,32 @@
 
 - Ailana Fraser、Richard Schoen，*Sharp eigenvalue bounds and minimal surfaces in the ball*，Inventiones Mathematicae 203 (2016), 823–890，作为自由边界与临界悬链面谱几何的原始研究来源。本书只使用正文中独立推出的面积第一变分、坐标边界条件和悬链面显式谱；不调用任意圆环度量上的全局最优性或其分类定理。
 
+## 第六十八与六十九章
+
+- 第六十八章 (68.3) 的正则性延用第 54–56 章的 Lions–Magenes 卷 I 第二章光滑椭圆边值理论；在这里使用有右端项的弱 Neumann 版本：若解属于 $H^{j+1}(M)$、内部右端属于 $H^j(M)$，普通法向导数数据属于 $H^{j+1/2}(\Sigma)$，则解属于 $H^{j+2}(M)$（整数 $j\ge0$）。系数与边界均光滑，此处右端为光滑势乘未知量，边界数据为未知量迹的常数倍，故从 $H^1$ 可依次提升到所有阶。第二变分、指标、悬链面各角频模式及核的计算均不调用外部几何分类定理。
+
+## 第七十与七十一章
+
+- James Simons，*Minimal varieties in Riemannian manifolds*，Annals of Mathematics 88 (1968), 62–105；S. S. Chern、M. do Carmo、S. Kobayashi，*Minimal submanifolds of a sphere with second fundamental form of constant length*，载 *Functional Analysis and Related Fields*，Springer，1970, 59–75。作为 Simons 恒等式及球面夹逼刚性的历史定位。正文只处理余维一的极小浸入，自行计算张量恒等式，再接第三十八章的环境分布方法；不调用高余维夹逼或一般等参超曲面分类。
+
+## 第七十二与七十三章
+
+- R. Schoen、L. Simon、S.-T. Yau，*Curvature estimates for minimal hypersurfaces*，Acta Mathematica 134 (1975), 275–288，作为稳定极小超曲面曲率积分估计的历史定位。本书在第七十三章自行推导带内在体积增长假设的低维平坦性，不使用更强的稳定性和 Bernstein 分类定理。
+- 第 73.5 题采用 Sard 定理的实值光滑函数版本：光滑有限维流形上的临界值集合在实数中测度为零，因而正则半径可取稠密。见 John M. Lee，*Introduction to Smooth Manifolds*（第 2 版，Springer，2013），第 6 章（Sard 定理）。散度计算只在横截的球面上进行，再以包含关系推广到其他半径。
+
+## 第七十四与七十五章
+
+- L. C. Evans、R. F. Gariepy，*Measure Theory and Fine Properties of Functions*，修订版，CRC Press，2015，第三章（Area and Coarea Formula，余面积公式）。此处只调用光滑流形上的实值局部 Lipschitz 余面积版本：对可积非负函数 $v$，$\int_M v|\nabla\rho|\,dV_g=\int_{\mathbb R}\int_{\rho^{-1}(r)}v\,dS_g\,dr$（正则层使用诱导面积，其他层按 Hausdorff 测度）。适用在局部坐标并用单位分解拼接；在梯度非零的集合取 $v=|\nabla\rho|^{-1}$ 并乘示性函数，可得到分层体积。临界集的零体积、绝对连续性及全部比较推导在正文验证。Sard 定理的版本见第 73.5 题的来源说明。
+
+## 第七十六与七十七章
+
+- Robert Osserman，*A Survey of Minimal Surfaces*，第 2 版，Dover，1986（经典极小曲面的全纯表示、Gauss 映射与总曲率讨论）。两章的空向量一形式、零极点条件、诱导度量、周期、各显式参数及总曲率均从正文及练习的计算得到；文献用于继续阅读；正文不调用外部分类定理。
+
+## 第七十八与七十九章
+
+- 继续参见 Osserman，*A Survey of Minimal Surfaces*，第 2 版，Dover，1986（有限总曲率、紧化与经典低度数例子）。本书在这两章中**预先假设**复结构已有紧曲面去有限点的表示、Weierstrass 数据已亚纯延拓；并未调用完备有限总曲率的一般亚纯紧化定理。
+- 紧曲面 Riemann–Roch、典范除子次数及全纯映射次数的输入已在第六十三章来源中记录；紧曲面的留数定理可参照同一来源的 Forster *Lectures on Riemann Surfaces* 及书库《黎曼曲面》的主部与留数章节。这里的端部阶数、完备性判据、周期约束及低次数分类均直接推导。
+
 ## 近年研究导读所据资料
 
 **Otis Chodosh, Chao Li, Paul Minter, Douglas Stryker, Stable minimal hypersurfaces in R^5**

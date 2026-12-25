@@ -2097,3 +2097,128 @@ $A_2=\begin{pmatrix}s+a_0&b_1\\b_1&s+a_1\end{pmatrix}$，正定故 $\Delta=(s+a_
 谱界给 $s+a\le\lambda_i(A_n)\le s+b$，逆的谱界在 $(s+b)^{-1}$ 到 $(s+a)^{-1}$ 之间。单位向量 $e_0$ 的逆矩阵二次型也被这两数夹住，乘 $M$ 得 $H_n$ 的界。直接在积分 $H(s)$ 上使用 $(s+b)^{-1}\le(s+r)^{-1}\le(s+a)^{-1}$ 且总质量 $M$，恰给同一夹界，但不包含更细的 Gauss 误差方向。
 
 </div>
+
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+令 $c=m_1/M$，无限支持假设给 $a<c<b$。一节点 Gauss 测度为 $M\delta_c$。Lobatto 测度为
+$$
+ M\frac{b-c}{b-a}\delta_a+
+ M\frac{c-a}{b-a}\delta_b.
+$$
+两权正，求和为 $M$，加权平均为 $c$，所以匹配已知矩。由定理38.2，
+$$
+ \frac M{s+c}\le H_\nu(s)\le
+ M\left[\frac{b-c}{(b-a)(s+a)}+\frac{c-a}{(b-a)(s+b)}\right].
+$$
+两端分别由上述节点测度达到。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+原均匀测度关于 $r=2$ 对称，加权密度 $(r-1)(3-r)$ 也关于 $2$ 对称，故首一一次正交多项式 $p_1^{ab}(r)=r-2$。节点是 $1,2,3$，由原谱的对称性及 Lagrange 基权重，两个端点权重相等，设为 $x$、中点权重 $1-2x$。匹配二阶矩 $m_2=13/3$ 给
+$x(1^2+3^2)+(1-2x)2^2=4+2x=13/3$，故 $x=1/6$、中点权重 $2/3$。直接核对
+$$
+ m_0=1,\quad m_1=2,\quad m_2=13/3,\quad
+ Q_2^{ab}(r^3)=\tfrac16(1+27)+\tfrac23\cdot8=10=m_3.
+$$
+因此至三阶精确，与定理一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+取 $P_a(r)=(b-r)(p_{n-1}^{ab}(r))^2$，在区间上非负，次数 $1+2(n-1)=2n-1$；在所有内节点与右端点 $b$ 为零，而 $P_a(a)>0$。原谱无限支持使其正积分严格大于零。由求积精确性，$g_a=\int P_a d\mu/P_a(a)>0$。Lagrange 多项式的次数一般为 $n$，其平方通常达 $2n$，超过 Lobatto 求积至 $2n-1$ 的精确度，因此不能直接用平方积分公式来证明该权重正。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+左端加权测度 $(r-1)d\mu$ 的总质量为 $m_1-m_0=1$，第一矩为 $m_2-m_1=7/3$，所以左 Radau 内节点 $7/3$；匹配质量与均值得左端权重 $1/4$、内点权重 $3/4$。右端由对称性得内节点 $5/3$ 和权重 $3/4$、端点 $3$ 权重 $1/4$。两者的二阶矩皆为 $13/3$。定理38.3 给
+$$
+ \frac{3/4}{s+5/3}+\frac{1/4}{s+3}
+ \le H_\nu(s)\le
+ \frac{1/4}{s+1}+\frac{3/4}{s+7/3}.
+$$
+两端均由相应两支路测度达到。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+对任何 $t>0$，函数 $e^{-rt}$ 的偶数阶导数严格正，因此定理38.2 的极值唯一性适用。取到下界的谱必恰为 Gauss 节点测度；该测度是所有参数的共同下界极值谱，所以在其他正参数仍取得下界。若仅在 $t=0$ 取到下界，则所有谱都因总质量相同而取得下界，不能借此确定是 Gauss 测度，也不能推出它在其他正参数仍取下界。
+
+</div>
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+由第38.1题，下端 $L=1/(s+c)$、上端
+$$
+ U=\frac{(b-c)(s+b)+(c-a)(s+a)}
+         {(b-a)(s+a)(s+b)}=\frac{s+a+b-c}{(s+a)(s+b)}.
+$$
+于是
+$$
+ U-L=\frac{(s+a+b-c)(s+c)-(s+a)(s+b)}
+          {(s+a)(s+b)(s+c)}
+     =\frac{(c-a)(b-c)}{(s+a)(s+b)(s+c)}.
+$$
+由 (39.3) 的分子也可直接算
+$\int(r-c)^2d\mu+\int(r-a)(b-r)d\mu
+=m_2-c^2-m_2+(a+b)c-ab=(c-a)(b-c)$，未知二阶矩完全相消。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+第38.4题给左、右 Radau。计算两者三阶矩差，得
+$$
+ C_{\rm even}
+ =\left[\tfrac34(5/3)^3+\tfrac14\cdot3^3\right]
+ -\left[\tfrac14\cdot1^3+\tfrac34(7/3)^3\right]
+ =\frac49 .
+$$
+从 (39.5) 得
+$$
+ \Delta_2(s)=\frac{4/9}{(s+1)(s+7/3)(s+5/3)(s+3)} .
+$$
+$s=1$ 时分母为 $2\cdot(10/3)\cdot(8/3)\cdot4=640/9$，宽度为 $1/160$，故最优最坏绝对误差为 $1/320$。中点估计由左右 Radau 测度的等权平均实现。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+对正分式取对数，
+$$
+ (\log\Delta_k)'=-\sum_{i=1}^{k+2}\frac1{s+\rho_i}<0,\quad
+ (\log\Delta_k)''=\sum_{i=1}^{k+2}\frac1{(s+\rho_i)^2}>0 .
+$$
+所以 $\Delta_k'=-\Delta_k\sum_i1/(s+\rho_i)<0$，严格递减，且其对数严格凸。所有分母在 $s>0$ 均严格正，不存在该区间的极点。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+记 $0<L<U$。若 $E<L$，增至 $L$ 可使所有相对误差不增加；若 $E>U$，降至 $U$ 同理，所以只需 $E\in[L,U]$。在 $H\in[L,E]$，损失为 $E/H-1$，随 $H$ 减小而增，在 $L$ 达到最大；在 $H\in[E,U]$，损失为 $1-E/H$，随 $H$ 增而增，在 $U$ 达到最大。两个端点实际可达，所以最坏误差为
+$$
+ \max\{E/L-1,\ 1-E/U\}.
+$$
+令一增一减的两项相等，得 $E=2LU/(L+U)$，最坏误差为 $(U-L)/(U+L)$。它是单点相对损失下的最优值，不能由此宣称所有 $s$ 同时所得调和中点函数仍为某个可行正谱的 Stieltjes 变换。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+取 $f(r)=r^{2n+1}$，其 $(2n+1)$ 阶导数为正的常数。左 Radau 的插值差为 $(r-a)(p_n^a)^2\ge0$，右 Radau 的插值差为 $(r-b)(p_n^b)^2\le0$。对相同矩测度积分，插值多项式积分由已知矩固定，故
+$$
+ Q_n^a(r^{2n+1})\le\int r^{2n+1}d\nu
+                                      \le Q_n^b(r^{2n+1}).
+$$
+两端求积同在相容集合，因此界准确。对于 $f(r)=1/(s+r)$，同一阶导数为负，插值误差的符号全部反转，所以右 Radau 给响应下界、左 Radau 给上界。
+
+</div>

@@ -9833,3 +9833,1291 @@ $$
 **解答。** 此时 $p^Tq=u^T(Au+r_d+f)\ge-\|r_d+f\|^2/(4m)$；由所给范数和的界，它至少为 $-t/256$。第二块仍有 $p_i+q_i=(c'_i+e_i)/d_i$，故正文的 $\|p\|^2+\|q\|^2\le101t/384$、相对步幅 $\le\sqrt{101/288}$ 仍成立，保持正性。新乘积误差仍是 $e+p\circ q$，范数至多 $149t/768\le t'/4$。平衡块用仿射性直接计算，$r_d^+=r_d+Au-v=-f$，因此范数至多 $\sqrt{mt'}/8$，可按同一个近似预算进入下一尺度。但若 $f\ne0$，就不是精确平衡，不能将近似保持误写成正文定理的精确保持。
 
 </div>
+
+## 第一百六十一章
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+**解答。** $t=0,\|u\|=5$，属于中间区域，所以 $p=(5/2,3/2,2)^T$、$q=p-z=(5/2,-3/2,-2)^T$。后二者的空间部分范数均为 $5/2$，故都在锥面上，而且
+
+$$
+p^Tq=25/4-9/4-4=0.
+$$
+
+它们满足 $z=p-q$，由锥的自对偶性得 $\langle z-p,w-p\rangle=-q^Tw\le0$ 对所有 $w$ 在锥中成立，因此 $p$ 确为投影。距离是 $\|q\|=\sqrt{25/2}=5/\sqrt2$。只改第一坐标得到 $(5,3,4)^T$，虽然也可行，但与输入点 $z$ 的距离为5，严格大于最近距离。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+**解答。** 此时 $r=2,e=(1,0)^T,\lambda=3/4$，代入导数式，
+
+$$
+D=\begin{pmatrix}
+1/2&1/2&0\\
+1/2&1/2&0\\
+0&0&3/4
+\end{pmatrix}.
+$$
+
+两个单位方向 $(1,1,0)^T/\sqrt2$、$(1,-1,0)^T/\sqrt2$ 分别对应特征值1和0；第三个坐标轴对应 $3/4$。对 $h=(1,-1,2)^T$，矩阵乘积为 $(0,0,3/2)^T$。$h$ 的前两个分量恰在核方向上，被投影完全消去；第三分量是改变空间方向的旋转量，被部分缩放而非全部冻结。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+**解答。** 令 $Q=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$，则 $Q^TQ=I$。条件 $t\ge|u|$ 等价于 $t+u\ge0,t-u\ge0$，故经 $Q$ 后正是第一象限。因为正交变换保持距离，投影可写为
+
+$$
+P_{\mathcal L_1}(z)=Q^T
+\begin{pmatrix}\max((Qz)_1,0)\\\max((Qz)_2,0)\end{pmatrix}.
+$$
+
+每种两坐标正负组合上，正部函数都是一个固定对角矩阵作用，所以这是经正交变换后的四个闭仿射片区。第161.4节的反例需要第二个空间坐标来旋转 $u$，在 $n=1$ 时没有这样的独立维数。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+**解答。** 上边界的单位方向 $e=(1,0)^T$，所以 $\eta=h_t-h_{u_1}$。对 $h_1$，$\eta=-1$，导数为 $h_1+(1,-1,0)^T/2=(1/2,1/2,0)^T$。对 $h_2$，$\eta=1$，导数为 $h_2=(0,-1,0)^T$。对 $h_3$，$\eta=0$，导数为 $h_3=(0,0,1)^T$；虽然切向步的二阶项可能离开锥面，两侧表达的导数之差恰为 $\eta(1,-e)/2=0$，故方向极限明确。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+**解答。** 原点处左边总是0，等于 $P(0)$。锥的严格内部、负锥的严格内部分别用 $D=I,0$，显然有 $Dz=P(z)$。中间区域令 $u=re$，则
+
+$$
+Dz=\tfrac12(1,e)(t+e^Tu)+\lambda(0,(I-ee^T)u)
+=\tfrac12(t+r)(1,e)=P(z).
+$$
+
+在非零边界，这个中间式在 $\lambda=0$ 或1 仍给 $P(z)$，相邻的恒等或零分支也给同一值，因此它们的任意凸组合同样成立。但矩阵 $D$ 是随 $z$ 改变的，例如 $P((1,0)^T)=(1,0)^T$ 而 $P((-1,0)^T)=0$，所以不满足负缩放的线性要求。
+
+</div>
+
+## 第一百六十二章
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+**解答。** 此处是上边界、$e=(1,0)^T$。中间分支的极限为 $\begin{pmatrix}1/2&1/2&0\\1/2&1/2&0\\0&0&1\end{pmatrix}$；另一个分支为 $I$。平均得到
+
+$$
+D=\begin{pmatrix}3/4&1/4&0\\1/4&3/4&0\\0&0&1\end{pmatrix}.
+$$
+
+在 $(1,1,0)^T,(1,-1,0)^T,(0,0,1)^T$ 三个相互正交的方向上，特征值分别为1、$1/2$、1。若 $a=1/2,A=2I$，则 $aA=I$，于是 $G=I+(aA-I)D=I$。此时整个 $\Psi(z)=z+a(b-\beta)$ 都是仿射的，投影曲率的系数恰为零。不能从这个特殊情况推断其它尺度下一步都能到根。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+**解答。** $F(0)-\beta=0$，所以原变分不等式在 $x_*=0$ 成立；强单调性给唯一性。由法映射等价关系，对应根 $z_*=x_*-a(F(x_*)-\beta)=0$。任意 $z$ 的允许斜率满足 $Dz=P(z)$，故
+
+$$
+Gz=z+(aA-I)Dz=z+(aA-I)P(z)=\Psi(z).
+$$
+
+因为第148章逆界对任意正 $a$ 有效，精确步解 $Gp=-\Psi(z)$ 必为 $p=-z$，候选就是根。不要求后备迭代的收缩条件；后者只是在一般有非零根的情形用于全局保护。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+**解答。** $z=(0,2,3/2)^T$ 给 $r=5/2,e=(4/5,3/5)^T,\lambda=1/2$，所以
+
+$$
+D=\begin{pmatrix}
+1/2&2/5&3/10\\2/5&1/2&0\\3/10&0&1/2
+\end{pmatrix},\qquad
+G=I-D/2=\begin{pmatrix}
+3/4&-1/5&-3/20\\-1/5&3/4&0\\-3/20&0&3/4
+\end{pmatrix}.
+$$
+
+投影是 $(5/4,1,3/4)^T$，代入法映射即 $\Psi(z)=(-1/8,0,9/8)^T$。而 $z-z_*=(0,0,3/2)^T$，所以 $G(z-z_*)=(-9/40,0,9/8)^T$，两者之差为 $(1/10,0,0)^T$。若 Newton 步是 $-(z-z_*)$，该差必须为零；既然不是，精确候选不等于根。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+**解答。** 记 $d=\|z-z_*\|$，假定仍在局部球内且当前不是根。令 $z_N=z+p$，用不精确 Newton 的误差公式和法映射的上界，可得
+
+$$
+\frac{\|\Psi(z_N)\|}{\|\Psi(z)\|}
+\le\frac{L_\Psi K_a M_0 d^2}{\|\Psi(z)\|}+L_\Psi K_a\eta_k
+\le L_\Psi K_a^2 M_0 d+L_\Psi K_a\eta_k .
+$$
+
+因 $\|\Psi(z)\|\ge d/K_a$，第二个不等号成立。若 $M_0>0$，取 $d\le\vartheta/(2L_\Psi K_a^2M_0)$ 并 $\eta_k\le\vartheta/(2L_\Psi K_a)$，同时确保 $d$ 在局部球内，则右侧至多 $\vartheta$，候选被接受。若 $M_0=0$，第一项恒为零，只需 $\eta_k\le\vartheta/(L_\Psi K_a)$ 并保留局部误差公式适用的范围即可。在锥顶根处该公式实际上全空间适用。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+**解答。** 设 $C=C_1\times\cdots\times C_s$，各 $C_j$ 是 Lorentz 锥。欧氏平方距离分解成 $\sum_j\|z_j-w_j\|^2$，独立约束 $w_j\in C_j$ 使每项可分别取唯一最小点，因此 $P_C(z)=(P_{C_j}(z_j))_j$。对每个参考块 $z_{0j}$，第162.2节给局部半径 $\rho_j>0$ 和常数 $C_j'$；若参考块为零，可取 $C_j'=0$。取共同 $\rho=\min_j\rho_j>0$、$C'=\max_j C_j'$。令 $D$ 逐块选允许斜率作为对角块，则
+
+$$
+\|P_C(z)-P_C(z_0)-D(z-z_0)\|^2
+\le (C')^2\sum_j\|z_j-z_{0j}\|^4
+\le (C')^2\|z-z_0\|^4
+$$
+
+对 $\|z-z_0\|<\rho$ 成立。因每块实对称且谱在 $[0,1]$，整个分块对角矩阵也满足 $0\preceq D\preceq I$（将二次型按块相加验证）。第148章逆界不要求 $A$ 也分块，即使 $A$ 跨锥块耦合，仍可用同一个矩阵逆估计，前述 Newton 结论延伸到该直积约束。
+
+</div>
+
+## 第一百六十三章
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+**解答。** 原矩阵的两个单位特征向量是 $(1,1)^T/\sqrt2,(1,-1)^T/\sqrt2$，对应特征值3、$-1$，所以
+
+$$
+A_+=\tfrac32\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad
+A_-=\tfrac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+
+两个秩一正交投影所在方向正交，故乘积 $A_+A_-=0$。投影距离 $\|A-A_+\|_F=\|A_-\|_F=1$。原矩阵元素均为正，逐元素取正部不改变它，但沿 $(1,-1)^T$ 的二次型严格负，仍不属于半正定锥。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+**解答。** 当 $C=\operatorname{diag}(1,3)$，方程分别将 $Z_{11},Z_{12},Z_{21},Z_{22}$ 乘以2、4、4、6。因此给定右端的解是 $\begin{pmatrix}2&2\\2&2\end{pmatrix}$。一般右端的元素都被除以至少2的因子，所以 $\|Z\|_F\le\|CZ+ZC\|_F/2$。取右端只在第一对角元非零，即恰达到这个比率，故 $1/2$ 是最佳常数；此例也在对称矩阵空间内达到。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+**解答。** 对 $H=\begin{pmatrix}a&b\\b&c\end{pmatrix}$，同正系数为1、同负为0、异号为 $2/(2-(-1))=2/3$，所以
+
+$$
+\mathcal D_A(H)=\begin{pmatrix}a&2b/3\\2b/3&0\end{pmatrix}.
+$$
+
+特别对题设的纯非对角方向，导数等于 $2H/3$：它不被完全消去，也不全保留。只有两个子空间之间的耦合系数改变，与正、负对角分量的处理不同。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+**解答。** 用正文的精确余项并有理化，
+
+$$
+\frac{\sqrt2}{2}(\sqrt{\epsilon^2+s^2}-\epsilon)
+=\frac{\sqrt2}{2}\frac{s^2}{\sqrt{\epsilon^2+s^2}+\epsilon}
+\le\frac{\sqrt2}{4\epsilon}s^2 .
+$$
+
+固定 $\epsilon>0$ 后令非零 $s\to0$，前面精确值除以 $s^2$ 趋于 $\sqrt2/(4\epsilon)$，所以在任何含足够小非零 $s$ 的邻域上，二阶常数都不能小于这个极限。令 $\epsilon\downarrow0$，该下界无界；因而即使允许随 $\epsilon$ 改变邻域半径，仍不存在统一二阶常数。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+**解答。** 写 $H=\begin{pmatrix}U&w\\w^T&h\end{pmatrix}$，其中 $U\in\mathbb S^2,w\in\mathbb R^2,h\in\mathbb R$。前两个特征值均为1，正块系数都是1，负的最后一块系数为0，跨块系数 $1/(1-(-2))=1/3$，所以
+
+$$
+\mathcal D_A(H)=\begin{pmatrix}U&w/3\\w^T/3&0\end{pmatrix}.
+$$
+
+设在正空间中用另一个正交基 $R$，对应换基使 $U\mapsto R^TUR,w\mapsto R^Tw$，而导数的正块保留、跨块乘 $1/3$ 的规则恰与这些线性变换交换。再变回旧基得到相同的导数，故重复正特征值不引入基依赖。
+
+</div>
+
+## 第一百六十四章
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+**解答。** 三个特征值不同，按公式
+
+$$
+K=\begin{pmatrix}0&-3/2&-1\\3/2&0&-2\\1&2&0\end{pmatrix}.
+$$
+
+交换子 $AK-KA$ 的非对角元为 $(\lambda_i-\lambda_j)K_{ij}$，即分别等于 $-3,-3,-2$（下三角相同），对角元为零。所以相加得 $\operatorname{diag}(1,-2,4)=H_{\mathrm{blk}}$。正对角块保留1、零块取 $\max(-2,0)=0$、负块取0；不同谱的系数分别为 $1,2/3,0$，因此
+
+$$
+T_A(H)=\begin{pmatrix}1&3&2\\3&0&0\\2&0&0\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+**解答。** 跨正特征值1与零块的系数均为1。零特征子空间的方向块是 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，其特征值1、$-1$，正部为 $\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}$；负方向块的正部为 $\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$。故
+
+$$
+T_A(H)=\begin{pmatrix}2&1&3\\1&1/2&1/2\\3&1/2&1/2\end{pmatrix},\qquad
+T_A(-H)=\begin{pmatrix}-2&-1&-3\\-1&1/2&-1/2\\-3&-1/2&1/2\end{pmatrix}.
+$$
+
+两个导数相加恰好得到 $\operatorname{diag}(0,1,1)$，非零部分只发生在零特征子空间的块内。其它块仍是线性的。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+**解答。** 对固定方向 $H,H'$ 与 $s>0$，由投影非扩张性，
+
+$$
+\left\|\frac{P(A+sH)-P(A)}{s}-\frac{P(A+sH')-P(A)}{s}\right\|_F
+\le\|H-H'\|_F .
+$$
+
+取 $s\downarrow0$ 得全局 $1$-Lipschitz 界。对于 $\alpha>0$，在 $\alpha H$ 的差商中令 $t=s\alpha$，可得到 $T_A(\alpha H)=\alpha T_A(H)$；$\alpha=0$ 时差商恒为0。若 $v$ 是零特征空间的单位向量，取 $H=vv^T$，由块公式 $T_A(H)=H$、$T_A(-H)=0$，故二者之和为 $H\ne0=T_A(0)$。这说明正齐次与非扩张并不推出线性或加性。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+**解答。** $P(A)=\operatorname{diag}(a,0)$、$W=\operatorname{diag}(0,-b)$。切锥仍为第二对角元非负的矩阵：第二对角元为正的方向在足够短的正步上保持正定，因为行列式的一阶项为 $aH_{22}t>0$；零第二对角元由闭包得到。与 $W$ 正交等价于 $H_{22}=0$（因为 $b>0$），所以纯非对角方向 $H$ 已在临界锥中，向它投影的结果是 $H$ 本身。
+
+但块公式给 $T_A(H)=\frac{a}{a+b}H$。只要 $b>0$，这个系数严格小于1，因此对于非零 $H$ 两结果不同；当 $b\downarrow0$ 时系数趋于1，在指定方向上差异趋于零。这个极限比较不意味着对所有方向的临界锥投影都可以直接替换方向导数，也不意味着临界锥本身在 $b=0$ 保持原来的形状。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+**解答。** 当 $\lambda>0$，若 $H=0$ 等式恒真；否则取 $s\|H\|_2<\lambda$ 即保证 $\lambda I+sH$ 正定，正部为它本身，所以 $T_A(H)=H$ 且没有余项。当 $\lambda<0$，取 $s\|H\|_2<-\lambda$，矩阵负定，正部恒为0，此时 $T_A(H)=0$。若 $\lambda=0$，非负齐次性直接给 $P(sH)=sP(H)$，对所有 $s\ge0$ 成立。三者均只有一个等特征值块，不存在需要消去的跨块非对角量，故 $K=0$，无需讨论非零特征值差的下界。
+
+</div>
+
+## 第一百六十五章
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+**解答。** 记 $u=h-k,p=T(h)-T(k),n=u-p$。由方向内积估计 $\langle p,n\rangle\ge0$，所以 $\|u\|^2=\|p\|^2+\|n\|^2+2\langle p,n\rangle\ge\|p\|^2+\|n\|^2$，分别给 $\|p\|,\|n\|\le\|u\|$。这就是 $T$ 和 $I-T$ 的非扩张性。又 $\Gamma(h)-\Gamma(k)=n+aAp$，故
+
+$$
+\|\Gamma(h)-\Gamma(k)\|\le\|n\|+aL\|p\|\le(1+aL)\|h-k\|.
+$$
+
+全程只用了差分结构而未把 $T$ 当成线性算子。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+**解答。** 原点处 $T(h)=\max(h,0)$，$A=m$，所以当 $h\le0$，$\Gamma(h)=h$；当 $h\ge0$，$\Gamma(h)=am h$。对于 $d\le0$ 得唯一解 $h(d)=ad$；对于 $d\ge0$ 得 $h(d)=d/m$，零位置两式一致。因此 $T(h(d))=\max(d/m,0)$。原 VI 右端为 $\beta_0+sd$ 时，原解直接为 $\max(sd/m,0)=s\max(d/m,0)$ 对 $s\ge0$，方向预测准确。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+**解答。** 在 $Z_0=\operatorname{diag}(2,-1)$，对角方向的正块保留、负块消去，所以对 $h=\operatorname{diag}(u,v)$ 有 $T(h)=\operatorname{diag}(u,0)$。$\Gamma(h)=h+T(h)=\operatorname{diag}(2u,v)$。取 $d=\operatorname{diag}(1,-2)$，解得 $h(d)=\operatorname{diag}(1/2,-2)$，可行方向为 $\operatorname{diag}(1/2,0)$。用原变量投影公式，扰动 $sd$ 后输入是 $\operatorname{diag}(2+s/2,-1/2-s)$，当 $s\ge0$ 充分小时，硬投影恰为 $\operatorname{diag}(2+s/2,0)$，其差商一致。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+**解答。** $F(0)-\beta_0=0$，故 VI 的参考解为0，方程参考点也是0。对闭凸锥，投影满足 $P(sh)=sP(h)$ 对 $s\ge0$：当 $s>0$，最近距离最小化可将可行候选按 $s$ 同时缩放；零尺度直接成立。因此 $T(h)=P(h)$。当参数变成 $\beta_0+d$，法映射根方程是
+
+$$
+z-P(z)+aA P(z)=ad,
+$$
+
+正是方向方程 $\Gamma(h)=ad$。其唯一解就是 $z=h(d)$，而实际可行解为 $P(z)=T(h(d))$；参考解本身为零，所以这些预测与真实解差相同，不依赖参数大小或锥是否多面体。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+**解答。** 记 $h(d)$ 为方向方程的精确解。第165.2节的原变量差分内积估计给
+
+$$
+\|T(\widetilde h)-T(h(d))\|
+\le\|\Gamma(\widetilde h)-\Gamma(h(d))\|/(am)\le E/(am).
+$$
+
+将这个式子与第165.3节已经证明的二阶预测误差作三角不等式，就得到题设上界。要让总误差保持 $O(\|d\|^2)$，一个充分的内层条件是 $E\le c\|d\|^2$（$c$ 固定非负）。$T$ 不是线性也不影响这个证书；可行解预测的误差与原方向方程残差之间有直接内积控制。
+
+</div>
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+**解答。** 对 $Z$ 作正交谱分解，$X$ 在同一基的特征值是 $p_\mu(\lambda_i)$，$X-Z$ 的特征值是 $p_\mu(\lambda_i)-\lambda_i$。两者均严格正，逐个相乘都等于 $\mu^2$，所以矩阵乘积是 $\mu^2I$。在给定数据中，$p_2(0)=2,p_2(-3)=(-3+\sqrt{25})/2=1$，故 $X=\operatorname{diag}(2,1)$、$X-Z=\operatorname{diag}(2,4)$，确有乘积 $4I$。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+**解答。** 当 $Z=0$，所有 $\lambda_i=0,r_i=2\mu$，导数系数均为 $1/2$，所以 $DP_\mu(0)[H]=H/2$。对于 $Z=\operatorname{diag}(2,-1),\mu=1/2$，$r_1=\sqrt5,r_2=\sqrt2$，故非对角的系数为
+
+$$
+\tfrac12\left(1+\frac1{\sqrt5+\sqrt2}\right).
+$$
+
+在一般 $\mu>0$ 时相应分母为 $\sqrt{4+4\mu^2}+\sqrt{1+4\mu^2}$，令 $\mu\downarrow0$ 该系数趋于 $\tfrac12(1+1/3)=2/3$，等于硬投影在这个非零谱点上的导数系数。不能把这种导数收敛扩张到锥顶的普通导数，因为后者本身不存在。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+**解答。** 中央方程为 $X_\tau=Y_\tau\succ0$、$X_\tau^2=\tau^2 I$。唯一正定平方根给 $X_\tau=Y_\tau=\tau I$。原问题 $X_*=Y_*=0$，故 Frobenius 误差 $\|X_\tau-X_*\|_F=\sqrt n\,\tau$。此例的强单调常数 $m=1$，所以第166.4节的一阶界正好达到。原解的两因子都为零，$X_*+Y_*=0$ 不正定，严格互补条件不成立，也确实不能给 $O(\tau^2)$ 的误差。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+**解答。** $Y=\operatorname{diag}(1/2,1)$，取题给的 $F$ 可直接验证中央等式和 $XY=I$。当 $a=1$，$\mu=1,Z=\operatorname{diag}(3/2,0)$，标量 $p_1(3/2)=(3/2+5/2)/2=2$、$p_1(0)=1$，恢复原 $X$。当 $a=4$，$\mu=2,Z=\operatorname{diag}(0,-3)$，由上一题的计算 $P_2(Z)=\operatorname{diag}(2,1)=X$。计算尺度改变不同方程变量，但乘积目标保持为 $\tau^2 I=I$，所以两次给同一中央解。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+**解答。** 原 VI 等价于将 $\operatorname{diag}(2,-1)$ 欧氏投影到半正定锥，所以 $X_*=\operatorname{diag}(2,0)$、$Y_*=\operatorname{diag}(0,1)$，其和 $\operatorname{diag}(2,1)$ 正定。中央解若取对角矩阵，逐坐标要求 $x_1(x_1-2)=\tau^2$、$x_2(x_2+1)=\tau^2$，正根都使 $Y_\tau$ 正定；由全局唯一性可知这就是解：
+
+$$
+X_\tau=\operatorname{diag}\left(1+\sqrt{1+\tau^2},\,\tfrac12(\sqrt{1+4\tau^2}-1)\right).
+$$
+
+第一坐标的偏差为 $\tau^2/(\sqrt{1+\tau^2}+1)$，第二坐标为 $2\tau^2/(\sqrt{1+4\tau^2}+1)$。分别除以 $\tau^2$ 趋于 $1/2$ 与1，所以矩阵的 Frobenius 偏差与 $\tau^2$ 之比趋于 $\sqrt{1/4+1}=\sqrt5/2$，二阶阶数真实发生。
+
+</div>
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+**解答。** $Z=0$ 时 $R=2\mu I$、$Y_H=Y_K=0$，所以 $4\mu W=HK+KH$，而 $D^2P_\mu=W/2$，即 $(HK+KH)/(8\mu)$。对给出的两矩阵，$HK=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$、$KH=-HK$，混合项为零。若 $H=K$ 为秩一正交投影，$H^2=H$ 且 $\|H\|_F=1$，二阶导数等于 $H/(4\mu)$、范数为 $1/(4\mu)$。即使某些不交换方向相互抵消，统一曲率界仍必须容许这个增长阶。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+**解答。** 此处 $m=L=2,a=1$，故 $q_a=1,K=3/2,\kappa=1$。$n=4$ 给 $M=3,c=3/8,\eta=1/3$。比例条件
+
+$$
+1-\sigma\le \frac{1/3}{3+2/3}=\frac1{11}
+$$
+
+即 $\sigma\ge10/11$。另一方面，中央条件 $Y=2X,XY=\mu^2I$ 给 $X=\mu I/\sqrt2$，根 $Z_\mu=X-Y=-\mu I/\sqrt2$。因此实际漂移范数 $\|Z_\mu-Z_\nu\|_F=\sqrt2|\mu-\nu|$，而通用理论系数为3，比较保守。这里的核对并未改变可对一般仿射场采用的保证。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+**解答。** 在任一固定 $Z$ 的谱基中，每一特征值的平滑量关于参数是 $1$-Lipschitz，故所有 $n$ 项平方求和并开根号得到 $\sqrt n|\mu-\nu|$。取 $Z=0$ 即有 $P_\mu(0)=\mu I$、$P_\nu(0)=\nu I$，两者距离正好 $\sqrt n|\mu-\nu|$，因此不能改小常数。误差矩阵在同一谱基下只有 $n$ 个可能非零的特征值差，即使一般对称矩阵空间维数为 $n(n+1)/2$，这里也不需要按那个维数累计误差。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+**解答。** 令 $\nu=\mu_{k+1}$，预报误差界给 $\|W^k-Z_\nu\|_F\le2\eta\nu$。第166章内积估计同时给 $P_\nu,I-P_\nu$ 非扩张，因此 $g_\nu$ 的 Lipschitz 常数至多 $1+aL$（将法映射拆成 $aF(P_\nu)+(I-P_\nu)$ 即得）。故
+
+$$
+\|g_\nu(W^k)\|_F\le2(1+aL)\eta\nu .
+$$
+
+只要实际线性系统残差范数不超过 $\theta\|g_\nu(W^k)\|_F$，其中 $0\le\theta\le1/[4K(1+aL)]$，便至多 $\eta\nu/(2K)$，满足下一阶段的不变量。虽然绝对阈值必须随 $\nu$ 缩小，当前方程残差也受同样的相对误差控制，所以该相对系数可固定。在实际预报点恰为根时，直接返回零步即可。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+**解答。** 这里 $aA-I=0$，所以所有 $g_\mu(Z)=Z+B-\beta$ 的根都是 $Z_\mu=\beta-B$。真正平滑可行值为 $P_\mu(\beta-B)$、硬投影可行值为 $P_0(\beta-B)$，后者由原法映射的唯一性就是原 VI 的精确解。若目标是原解，只需解一次仿射方程并存储其根，直接返回硬投影，无需降低很多平滑参数。平滑可行值随 $\mu$ 改变不意味着线性方程的根也在移动。
+
+</div>
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+**解答。** 当 $\|X^{-1}U\|_2<1/2$，矩阵 $I+X^{-1}U$ 由幂级数有逆，且其逆范数不超过2。于是 $(X+U)^{-1}$ 范数有界，逆差恒等式给
+
+$$
+(X+U)^{-1}-X^{-1}+X^{-1}UX^{-1}
+=X^{-1}UX^{-1}U(X+U)^{-1}.
+$$
+
+乘积范数至多关于固定 $X$ 的常数乘 $\|U\|_F^2$，得到所求展开。$\mathcal T$ 自伴，因为 $\langle V,\mathcal T(U)\rangle=\tau^2\operatorname{tr}(VX^{-1}UX^{-1})=\tau^2\operatorname{tr}(X^{-1}VX^{-1}U)=\langle\mathcal T(V),U\rangle$；并且 $\langle U,\mathcal T(U)\rangle=\tau^2\|X^{-1/2}UX^{-1/2}\|_F^2>0$ 对非零 $U$ 成立。最后的严格性来自 $X^{-1/2}$ 可逆与 $\tau>0$。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+**解答。** 代入 $x_1=1,x_2=2,a=\tau=1$，得 $d_{11}=1/2,d_{22}=4/5,d_{12}=d_{21}=2/3$。假设存在所说的正定 $S$，用 $U=e_i e_i^T$ 得 $(Se_i)(Se_i)^T=d_{ii}e_i e_i^T$，因此 $Se_i$ 与 $e_i$ 共线，且正定性使系数为正，即 $S=\operatorname{diag}(\sqrt{1/2},\sqrt{4/5})$。这个 $S$ 作用在纯非对角对称矩阵上时的系数是 $\sqrt{(1/2)(4/5)}=\sqrt{2/5}$，不等于 $2/3$（平方后 $2/5\ne4/9$），矛盾。于是 $D$ 的权重必须按矩阵空间上的 $(i,j)$ 对理解，而不能用这种普通矩阵合同变换取代。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+**解答。** $H_\tau(X)=2X-X^{-1}=\operatorname{diag}(1,7/2)$。原变量导数在第一对角方向的系数是 $2+1=3$，第二对角方向是 $2+1/4=9/4$，故 $U=\operatorname{diag}(-1/3,-14/9)$；非对角右端为0且相应系数 $2+1/2>0$，所以该方向为零。变换给 $Z=X-X^{-1}=\operatorname{diag}(0,3/2)$。因为 $D$ 的对角系数是 $1/2,4/5$，$B=A-I=I$ 而 $G=I+D$，故解 $Gp=-H_\tau(X)$ 得
+
+$$
+p=\operatorname{diag}(-2/3,-35/18).
+$$
+
+乘 $D$ 逐项得到 $\operatorname{diag}(-1/3,-14/9)$，确为原变量方向。两个方程的线性方向一致，不意味着在新 $Z$ 处作非线性逆变换会恰等于 $X+U$。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+**解答。** 令 $Y=\tau^2X^{-1}\succ0$、$Y_*=F(X_*)-\beta\succeq0$，则 $F(X)-\beta=Y+H_\tau(X)$。原解互补给 $\operatorname{tr}(X_*Y_*)=0$，同时 $\operatorname{tr}(XY)=n\tau^2$。记 $\Delta=X-X_*$，则
+
+$$
+m\|\Delta\|_F^2\le\langle \Delta,F(X)-F(X_*)\rangle
+=\langle\Delta,Y-Y_*\rangle+\langle\Delta,H_\tau(X)\rangle
+\le n\tau^2+R\|\Delta\|_F .
+$$
+
+最后一步展开第一项后丢掉两个非负交叉迹，并对第二项用 Cauchy–Schwarz。解关于非负数 $\|\Delta\|_F$ 的二次不等式即得指定的合并上界，未引入中央解与试点的中间距离。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+**解答。** $X^{-1/2}UX^{-1/2}=\begin{pmatrix}0&\sqrt2\\\sqrt2&0\end{pmatrix}$，特征值 $\pm\sqrt2$，所以非负步长须满足 $\alpha<1/\sqrt2$ 才保持正定。完整步的矩阵 $\begin{pmatrix}2&2\\2&1\end{pmatrix}$ 对角元仍为2和1，但行列式 $2-4=-2<0$，两个特征值异号，不能接受。只监控对角元会漏掉这一非对角耦合导致的正定性破坏。
+
+</div>
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+**解答。** 在共同特征基中，$W$ 的特征值为 $\sqrt{x_i/y_i}$，可由 $WYW=X$ 逐对角元求出并借唯一性确认。$R=W^{1/2}$ 的特征值为 $(x_i/y_i)^{1/4}$，所以 $D=R^{-1}XR^{-1}$ 的特征值为 $\sqrt{x_i y_i}$。对角方向的缩放分量为 $\widehat u_i=\sqrt{y_i/x_i}\,u_i$、$\widehat v_i=\sqrt{x_i/y_i}\,v_i$，正是向量正乘积短步所用的标度。矩阵尺度的定义包含原有向量情形，而没有要求一般方向或一般变量都能同时对角化。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+**解答。** 给定 $W=\begin{pmatrix}5&4\\4&5\end{pmatrix}$、$Y=\frac19\begin{pmatrix}6&-6\\-6&9\end{pmatrix}$，先算 $WY=\frac19\begin{pmatrix}6&6\\-6&21\end{pmatrix}$，再乘右边的 $W$ 得 $\begin{pmatrix}6&6\\6&9\end{pmatrix}=X$。直接乘 $XY$ 得 $\begin{pmatrix}0&2\\-2&5\end{pmatrix}$，特征多项式 $\lambda^2-5\lambda+4$，根为1、4。因 $X^{1/2}YX^{1/2}$ 与它同谱且对称，在 $t=2$ 时谱残差范数是 $\sqrt{(1-2)^2+(4-2)^2}=\sqrt5$。这里只借助谱，不需要构造未知特征向量。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+**解答。** 若 $\widehat U=R^{-1}U R^{-1}$、$\widehat V=R V R$，则 $\operatorname{tr}(\widehat U\widehat V)=\operatorname{tr}(R^{-1}UVR)=\operatorname{tr}(UV)$，使用迹的循环性质。两缩放方向都对称，所以迹就是 Frobenius 内积。平衡残差为零时 $V=\mathcal A U$，内积至少 $m\|U\|_F^2\ge0$。展开 $\|\widehat U+\widehat V\|_F^2$ 后得到两个平方范数之和加上两倍这个非负内积，故 $\|\widehat U\|_F^2+\|\widehat V\|_F^2$ 不大于该和方向的平方范数。没有要求 $\widehat U,\widehat V$ 或 $U,V$ 互相交换。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+**解答。** 对 $X$ 的对角基，$\mathcal L_X$ 将第 $(i,j)$ 元素乘 $(x_i+x_j)/2$，所以在题设正交基中它表示为 $\operatorname{diag}(1,2,3/2)$。将 $\mathcal L_Y$ 分别作用到三个基矩阵并读取 Frobenius 系数，得
+
+$$
+[\mathcal L_Y]=
+\begin{pmatrix}
+2&0&1/\sqrt2\\0&2&1/\sqrt2\\1/\sqrt2&1/\sqrt2&2
+\end{pmatrix}.
+$$
+
+于是 $[\mathcal L_X^{-1}\mathcal L_Y]_{13}=1/\sqrt2$，而 $[\mathcal L_X^{-1}\mathcal L_Y]_{31}=2/(3\sqrt2)$，二者不同，故不自伴。未平衡的 $\mathcal L_X^{-1}\mathcal L_Y$ 即使由两个自伴正定算子构造，也不能据此声称自己是自伴正定算子；若要在其上使用强单调逆界，还必须另证其对称部分的下界。冻结共同尺度后的 $U\mapsto W^{-1}UW^{-1}$ 则直接具有对称正定二次型。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+**解答。** 由 $XY=tI$ 得 $Y=tX^{-1}$，把 $W=X/\sqrt t$ 代入 $WYW=X$ 即验证，且由唯一性确定所求缩放。共同尺度 $D=W^{-1/2}XW^{-1/2}=\sqrt t I$。因 $W^{-1}=\sqrt t X^{-1}$，所以 $\mathcal T_W(U)=tX^{-1}UX^{-1}$，在 $t=\tau^2$ 时恰是第168章的障碍导数增项。若 $t'=t$、$r_d=0$，消元右端 $tX^{-1}-Y$ 为零，且系统可逆，故 $U=V=0$。
+
+</div>
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+**解答。** $PQ=\begin{pmatrix}2&2\\1&2\end{pmatrix}$，故 $R_0=PQ-2I=\begin{pmatrix}0&2\\1&0\end{pmatrix}$。对称部是 $\begin{pmatrix}0&3/2\\3/2&0\end{pmatrix}$、反对称部为 $\begin{pmatrix}0&1/2\\-1/2&0\end{pmatrix}$，平方范数分别为 $9/2,1/2$，差为4。另一方面 $PQ$ 的特征值为 $2\pm\sqrt2$，所以对称正定代表的谱残差平方范数为 $2+2=4$。它的范数是2，而对称部范数是 $3/\sqrt2>2$，故正文估计在本例是严格的。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+**解答。** 当前 $W=I,D=\sqrt t\, I$，$\mathcal A=I$ 使 $V=U$，所以公共方向满足 $p=q$、$2p=t'D^{-1}-D=-\delta\sqrt t\,I$。完整步后 $X^+=Y^+=(1-\delta/2)\sqrt t I$，乘积为 $(1-\delta/2)^2 t\,I$，偏离 $t'I=(1-\delta)t I$ 为 $\delta^2 t I/4$。其 Frobenius 范数为 $\sqrt n\,\delta^2 t/4$。当固定 $\delta>0,\theta<1$ 而维数增长，条件 $\sqrt n\,\delta^2/4\le\theta(1-\delta)$ 最终失效，即使完整步仍然严格正定也会离开邻域。这只是一个关于该模型的必要关系，并不证明一般问题的最优降幅就是正文给的量。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+**解答。** 对任意对称 $H$，额外线性项与 $H$ 的内积为 $-2H_{11}H_{12}+2H_{12}H_{11}=0$，故 $\langle H,\mathcal A(H)\rangle=\|H\|_F^2$。当前 $X=Y=D$，按定义 $W=I$ 且平衡成立。$\|D^2-I\|_F=33/256<1/4$，所以在初始邻域内。
+
+写 $p=\begin{pmatrix}u_1&u_3\\u_3&u_2\end{pmatrix}$，由 $p+q=w,q=\mathcal A p$ 得
+
+$$
+2u_1-2u_3=w_1,\qquad 2u_2=w_2,\qquad 2u_3+u_1=0.
+$$
+
+所以 $p_{11}=w_1/3,p_{22}=w_2/2,p_{12}=-w_1/6$，$q_{11}=2w_1/3,q_{22}=w_2/2,q_{12}=w_1/6$。设 $P=D+p,Q=D+q$，$P+Q=2D+w$ 对角。交换子 $PQ-QP=P(P+Q)-(P+Q)P$ 的 $(1,2)$ 元是 $p_{12}((2D+w)_{22}-(2D+w)_{11})$。这里 $w_1=-\delta$ 且对角差为 $1/272+\delta/17>0$，故两矩阵确实不交换。正文定理利用的是对称乘积余量和迹内积，而非交换性，所以仍然保证正定及新邻域。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+**解答。** $n+\sqrt n/4=9+3/4=39/4$，目标值平方为 $1/25$，所以正文的比值为 $975/4$，$8\sqrt n=24$。因此充分外层步数是 $\lceil24\log(975/4)\rceil=132$。这个数字只根据相对中央邻域的上界计算；一旦能直接认证原解误差（例如用实际正定双变量的互补迹得到更小的上界）已经满足目标，就不需要再把保守次数走满。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+**解答。** 记 $e=p+q-(t'D^{-1}-D)$，则 $\|p+q\|_F\le(1/2+1/32)\sqrt t=17\sqrt t/32$，其中对精确右端使用正文的较松上界。因平衡线性方程保持，$\langle p,q\rangle=\langle U,V\rangle\ge0$，故 $\|p\|_F^2+\|q\|_F^2\le289t/1024$。单个方向范数至多 $17\sqrt t/32<\sqrt{3t/4}\le\lambda_{\min}(D)$，所以 $D+p,D+q$ 均正定。
+
+新乘积的对称残差为 $D\circ e+\operatorname{sym}(pq)$。第一项范数至多 $\|D\|_2\|e\|_F\le5t/128$，第二项至多 $289t/2048$。借助迹平方估计，新谱残差范数至多
+
+$$
+5t/128+289t/2048=369t/2048<7t/32\le t'/4 .
+$$
+
+因此即使这样的缩放线性系统没有精确求解，也仍然进入新邻域。此处误差约束针对的是公共尺度中的实际线性残差，而非任意未经换算的求解器残差。
+
+</div>
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+**解答。** 对 $u\in E$，$\langle u,\mathcal B\mathcal B^*u\rangle=\|\mathcal B^*u\|_F^2$。满射性使 $\mathcal B^*u=0$ 时对每个 $\mathcal B X\in E$ 都有 $\langle u,\mathcal B X\rangle=0$，即 $u=0$。因此这个自伴算子正定且可逆。已知 $Y-F(X)+\beta$ 在 $\operatorname{ran}\mathcal B^*$ 中，所求 $\mathcal B^*\lambda=Y-F(X)+\beta$；两边作用 $\mathcal B$ 得
+
+$$
+\lambda=(\mathcal B\mathcal B^*)^{-1}\mathcal B(Y-F(X)+\beta).
+$$
+
+此处乘子唯一而非任意代表。若 $E=\{0\}$，唯一乘子就是零，公式可以看成零维线性系统，也可以直接不写。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+**解答。** 取严格可行参考点 $X_*=(3/2)I$。对任何迹为3的半正定 $Z$，$\langle 2X_*,Z-X_*\rangle=3(\operatorname{tr}Z-3)=0$，由强单调性 $X_*$ 是唯一原 VI 解。满射 $\mathcal B$ 的伴随为 $\mathcal B^*\lambda=\lambda I$。令
+
+$$
+X_\tau=\tfrac32 I,\quad Y_\tau=\tfrac23\tau^2 I,\quad
+\lambda_\tau=\tfrac23\tau^2-3.
+$$
+
+三者分别满足正定仿射可行、乘积 $X_\tau Y_\tau=\tau^2 I$、平衡 $2X_\tau+\lambda_\tau I=Y_\tau$。由中央解存在唯一性，它们就是所求。该例中改变正乘积目标只改变后两个数据，原变量偏差始终为零。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+**解答。** $X=0$ 属于此切片，所以非空。对任何正定 $X$，用单位向量 $e_1$ 测试二次型必有 $X_{11}>0$，与给定等式冲突。因此严格正定域为空，中央方程不可能有满足这些约束的 $X$。但原可行集仍是非空闭凸集，例如取 $F(X)=X,\beta=0$，$X_*=0$ 显然满足 VI，且强单调性给唯一性。可解的原问题并不保证采用严格正定障碍的中央路径存在。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+**解答。** 此时正文定义 $M=0$，区域 VI 解的第一条估计变为 $m\|X-\overline X\|_F^2\le0$，所以 $X=\overline X$。此点正定，其平衡残差 $H_\tau(\overline X)=0$，取 $Y=\tau^2\overline X^{-1}$ 后中央平衡式化为 $\mathcal B^*\lambda=0$，故由单射性 $\lambda=0$。这只使用强单调 VI 和已知方程残差为零，不需要 $F$ 是某势函数的梯度，也不需先构造这样的函数。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+**解答。** 令 $\Delta=X-X_*$。原 VI 的测试、强单调性给 $m\|\Delta\|_F^2\le\langle F(X)-\beta,\Delta\rangle$。由于 $\mathcal B\Delta=0$，再代入试点的残差方程得
+
+$$
+m\|\Delta\|_F^2\le\langle Y+r_d-\mathcal B^*\lambda,\Delta\rangle
+\le\operatorname{tr}(XY)+\|r_d\|_F\|\Delta\|_F
+\le B_1+\|r_d\|_F\|\Delta\|_F .
+$$
+
+去掉的是非负的 $\operatorname{tr}(YX_*)$ 和因等式可行性为零的乘子项。因此求解关于 $\|\Delta\|_F\ge0$ 的二次不等式，得到所给误差界。因为 $X,Y$ 半正定，$\operatorname{tr}(XY)\ge0$，可用的 $B_1$ 必非负，根号有意义。此证书只需要迹上界而非每个方向的乘积等式。
+
+</div>
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+**解答。** $\mathcal B^*l=lI$，$H^{-1}$ 为乘 $1/h$ 的算子。所以 Schur 补 $Sl=\mathcal B(h^{-1}lI)=2l/h$，乘子方程给 $l=\operatorname{tr}(r)/2$。再代回原方程，
+
+$$
+U=\frac1h\left(r-\frac{\operatorname{tr}(r)}2 I\right).
+$$
+
+右端迹为零，而从任意矩阵减去其平均迹乘 $I$，正是投影到迹零子空间的公式：被减项在该子空间的正交补。故这是零空间校正 $U=P_Kr/h$，两种消元一致。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+**解答。** 当前 $W=t^{-1/2}I$，因为 $W(tI)W=I$；所以 $\mathcal T_W$ 是乘 $t$ 的算子、$H=(1+t)I$（算子恒等）。右端 $r=t'X^{-1}-Y=(t'-t)I$。它在迹零空间上的投影为0，故 $U=0,l=t'-t$。补变量方向为 $V_d=U+lI=(t'-t)I$。完整更新给 $X^+=I,Y^+=t'I,\lambda^+=t'-1$，所以确实精确进入新中央点，乘积等式与迹和仿射平衡全部成立。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+**解答。** 中央点满足 $XY=I$，故 $W=X$、$\mathcal T_W(U)=X^{-1}UX^{-1}$。因 $X^{-1}=\operatorname{diag}(4/5,4/3)$，原等式给 $u$ 与 $l$ 的方程
+
+$$
+\frac{41}{25}u+l=-\frac45\delta,\qquad
+-\frac{25}{9}u+l=-\frac43\delta .
+$$
+
+相减得 $(994/225)u=(8/15)\delta$，所以 $u=60\delta/497,l=-496\delta/497$。非对角方向的右端为0且算子系数严格正，确无非对角分量。$V_d=U+lI=\operatorname{diag}(-436\delta/497,-556\delta/497)$。于是 $Y+V_d=(X+U)+b+(\lambda+l)I$，因为旧点已有 $Y=X+b$。同时 $U$ 的两个对角元互为相反数，故原变量的迹仍为2。这里只验证了校正方程及相应仿射关系，是否完整步可接受还需中央邻域保护；在题给 $X,Y$ 的精确中央起点且用规定短步降幅时正文定理保证之。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+**解答。** 冻结缩放保存内积，故 $\langle p_0,q_0\rangle=\langle U,V_d\rangle=\langle U,\mathcal A U\rangle+\langle\mathcal B U,l\rangle$。额外项在 $U$ 不严格满足零空间条件时，没有固定符号。给定例中 $V_d=I-2I=-I$，故内积是 $-\operatorname{tr}(I)=-2$。也可分开算两项：$\langle U,\mathcal A U\rangle=2$，$\langle\mathcal B U,l\rangle=2(-2)=-4$。这说明若把仿射可行性也放到不精确内层，必须进一步约束乘子耦合误差，不能照搬依赖该内积非负的短步证明。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+**解答。** 因 $H=\mathcal A+\mathcal T_W$，有 $e=V_d+W^{-1} U W^{-1}-(t'X^{-1}-Y)$。两边左右乘 $R=W^{1/2}$，并用 $D=R^{-1}XR^{-1}=RYR$ 得
+
+$$
+R e R=q_0+p_0-(t'D^{-1}-D).
+$$
+
+所以公共尺度误差 $\|R e R\|_F\le\|R\|_2^2\|e\|_F=\|W\|_2\|e\|_F$。第170章第五题要求该范数至多 $\sqrt t/32$，故可取原鞍点线性残差阈值 $\|e\|_F\le\sqrt t/(32\|W\|_2)$。$\mathcal B U=0$ 与 $V_d=\mathcal A U+\mathcal B^*l$ 仍需严格保证，正是它们维持缩放内积非负。若直接算出 $\|R e R\|_F$ 已通过阈值，就无需进一步强制保守的原范数代理阈值。
+
+</div>
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+**解答。** 半正定平方根和迹的循环性给出
+
+$$
+\operatorname{tr}(XY)
+=\operatorname{tr}(Y^{1/2}XY^{1/2})
+=\|X^{1/2}Y^{1/2}\|_F^2.
+$$
+
+当该迹为0时，$X^{1/2}Y^{1/2}=0$，左右分别乘 $X^{1/2},Y^{1/2}$ 得 $XY=0$；反向蕴含直接取迹即可。给定 $X\in C$、$Y\succeq0$、$Y=F(X)-\beta+\mathcal B^*\lambda$ 与 $XY=0$，对任意 $Z\in C$ 有
+
+$$
+\langle F(X)-\beta,Z-X\rangle
+=\langle Y,Z\rangle-\langle Y,X\rangle
+-\langle\lambda,\mathcal B(Z-X)\rangle
+=\operatorname{tr}(YZ)\ge0.
+$$
+
+这里最后的不等式同样来自半正定平方根的 Frobenius 平方和。故 $X$ 通过 VI 测试；强单调性保证它就是唯一的原解。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+**解答。** $\overline X=I/3$ 的所有特征值均为 $1/3$，迹为1且两个指定对角元相等，故严格可行。对任意 $(a,b)\in\mathbb R^2$，矩阵 $\operatorname{diag}(a,b/2,-b/2)$ 被 $\mathcal B$ 映到 $(a,b)^T$，故满射。已知原解 $X_*=\operatorname{diag}(1,0,0)$ 后，所有原补矩阵必须写成
+
+$$
+Y_*=\operatorname{diag}(\lambda_1,1+\lambda_1+\lambda_2,1+\lambda_1-\lambda_2).
+$$
+
+由 $X_*Y_*=0$ 得 $\lambda_1=0$；剩余两个对角元非负恰好等价于 $-1\le\lambda_2\le1$。反之这组参数均保证补证书合法。因此没有其它乘子，且两个端点的补矩阵秩低于开区间内的补矩阵秩，但对应同一个原解。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+**解答。** 若 $X_*\succ0$，它可逆，互补乘积 $X_*Y_*=0$ 迫使 $Y_*=0$。任意两组原证书的平衡式相减便得 $\mathcal B^*(\lambda_1-\lambda_2)=0$；满射性的对偶单射性给 $\lambda_1=\lambda_2$。更一般地，分别写两组证书为 $(Y_1,\lambda_1)$ 与 $(Y_2,\lambda_2)$。因为 $X_*Y_i=0$，对称性也给 $Y_iX_*=0$。将平衡差右乘 $X_*$，
+
+$$
+\bigl(\mathcal B^*(\lambda_1-\lambda_2)\bigr)X_*
+=(Y_1-Y_2)X_*=0 .
+$$
+
+题设条件推出 $\lambda_1=\lambda_2$，进而 $Y_1=Y_2$。这只是一条充分条件，并未把乘子唯一性等同于一个关于线性乘积映射的满秩条件。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+**解答。** 此处 $m=L=1$、$\|F(\overline X)\|_F=\sqrt2$、$\gamma=1$，所以 $R_0=\sqrt2$、$B_*=2\sqrt2$。伴随 $\mathcal B^*l=lI$ 满足 $\|\mathcal B^*l\|_F=\sqrt2|l|$，故最佳 $\sigma=\sqrt2$。定理给 $\|Y_*\|_F\le 4$ 与
+
+$$
+|\lambda_*|\le\frac{4+2\sqrt2}{\sqrt2}=2+2\sqrt2.
+$$
+
+实际 $I$ 是 VI 解，因为对任意迹为2的 $Z\succeq0$ 有 $\langle I,Z-I\rangle=\operatorname{tr}Z-2=0$。正定原解强制 $Y_*=0$，平衡式得到 $\lambda_*=-1$，也正是第171章中央乘子 $\lambda_\tau=\tau^2-1$ 的极限。可证上界远大于实际范数1，但不需要先解出原乘子。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+**解答。** 若 $F(\overline X)=\beta$，对任意 $Z\in C$ 的 VI 内积均为0，故参考点本身是唯一的原解。实际上此时 $R_0=B_*=0$，定理给 $Y_*=0$ 与 $\lambda_*=0$（无等式时乘子天然为零）。若记一般的 $a=\|F(\overline X)-\beta\|_F$，则 $R_0=a/m$、$B_*=a(1+L/m)$，所以
+
+$$
+\begin{aligned}
+\|X_*-\overline X\|_F&\le a/m,\\
+\|Y_*\|_F&\le a^2(1+L/m)/(m\gamma),\\
+\|\lambda_*\|&\le\bigl[a^2(1+L/m)/(m\gamma)+a(1+L/m)\bigr]/\sigma .
+\end{aligned}
+$$
+
+最后一式用于 $p\ge1$。当 $m,L,\gamma,\sigma$ 固定时，这三条分别给出一阶、二阶与一阶的上界；若这些常数随问题一同改变，则不能由 $a$ 小单独推出统一的小误差量级。
+
+</div>
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+**解答。** 满射使 $\mathcal B\mathcal B^*$ 正定可逆，因此 $U=-\mathcal B^*(\mathcal B\mathcal B^*)^{-1}r_p$ 满足 $\mathcal BU=-r_p$。其它任意候选差 $K$ 属于 $\ker\mathcal B$，与 $U\in\operatorname{ran}\mathcal B^*$ 正交，所以修正的范数平方变成 $\|U+K\|_F^2=\|U\|_F^2+\|K\|_F^2$，只在 $K=0$ 时达到最小。对于迹约束，$\mathcal B^*l=lI$ 且 $\mathcal B\mathcal B^*l=nl$，故
+
+$$
+U=-\frac{\operatorname{tr}X-c}{n}I,\qquad
+\|U\|_F=\frac{|\operatorname{tr}X-c|}{\sqrt n}.
+$$
+
+因为 $\|lI\|_F=\sqrt n|l|$，最佳正下界是 $\sigma=\sqrt n$，此时残差范数所给 Frobenius 修正界达到等号。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+**解答。** 修正后 $Z=\operatorname{diag}(-1/2,3/2)$，向 $I/2$ 混合得到
+
+$$
+X^\sharp=\operatorname{diag}(-1/2+\alpha,3/2-\alpha).
+$$
+
+在 $\alpha\in[0,1]$ 中，第二项始终为正，第一项非负恰好要求 $\alpha\ge1/2$，故允许区间为 $[1/2,1]$。在 $\alpha=1/2$ 时，$X^\sharp=\operatorname{diag}(0,1)$，与 $X=\operatorname{diag}(0,2)$ 的实际距离为1。正文界使用 $\|U\|_F=1/\sqrt2$ 与 $\|\overline X-X\|_F=\sqrt{5/2}$，给出
+
+$$
+\|X^\sharp-X\|_F\le\frac{1+\sqrt5}{2\sqrt2}\approx1.144 .
+$$
+
+它确实不小于1，差异来自使用了向量三角不等式而非精确求和。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+**解答。** 迹残差是 $1/4$，故 $U=-I/8$，$Z=\operatorname{diag}(5/8,3/8)$。最小特征值 $3/8>0$，因此不需要向参考点移动，选择 $\delta=0,\alpha=0$ 就得到严格可行点。若仅凭原候选半正定且 $\|U\|_2=1/8$，本章保守的负谱下界会取 $\delta=1/8$，产生 $\alpha=(1/8)/(1/2+1/8)=1/5$。它也是合法的，却引入不必要的位移。以 $Z$ 的实际已认证谱下界替换残差上界，可以省去这额外的保守修复。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+**解答。** 对任何迹为1的 $Z\succeq0$，有 $\langle I/2,Z-I/2\rangle=(\operatorname{tr}Z-1)/2=0$，故 $X_*=I/2$ 是唯一 VI 解。取 $\lambda_*=-1/2$ 后 $F(X_*)+\lambda_* I=0=Y_*$，满足平衡和互补。因此可用 $M_*=1/2$。候选 $X=I,Y=0,\lambda=-1$ 对应 $r_p=1$、$r_d=I-I=0$、$\operatorname{tr}(XY)=0$。代入 $m=1$ 得 $R=0$ 与 $B_g=3/2$，误差证书为
+
+$$
+\|X-X_*\|_F\le\sqrt{3/2}.
+$$
+
+而真实距离 $\|I/2\|_F=1/\sqrt2$。尤其 $r_d=0$ 和互补迹为0并不能认证原候选就是解；等式残差不可省略。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+**解答。** 先做最小范数等式修正，其谱范数至多 $\rho/\sigma$。因此 $Z\succeq-(\epsilon+\rho/\sigma)I$，取 $\delta=\epsilon+\rho/\sigma$，并以 $\alpha_0=\delta/(\gamma+\delta)$ 混合，得到等式可行且半正定的矩阵。若要严格正定，具体地可取
+
+$$
+\alpha'=\frac{1+\alpha_0}{2},
+$$
+
+它在 $\alpha_0$ 与1之间。函数 $f(\alpha)=-(1-\alpha)\delta+\alpha\gamma$ 是仿射函数，且 $f(\alpha_0)=0,f(1)=\gamma$，故 $f(\alpha')=\gamma/2$，证明 $X^\sharp\succeq(\gamma/2)I$。所有混合点都保持已经修复的等式。若无等式，则 $U=0,\delta=\epsilon$ 即可，不需要 $\sigma$ 或残差常数。
+
+</div>
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+**解答。** 选择 $y=(1,0)^T$，则 $W=\mathcal B^*y=E_{11}\succeq0$、$\langle y,c\rangle=0$。其核是 $\operatorname{span}(e_2,e_3)$，可取 $Q=[e_2,e_3]$。写 $X=QZQ^T$、$Z\succeq0$，得到
+
+$$
+\mathcal B_Q Z=(0,\operatorname{tr}Z)^T=(0,2)^T .
+$$
+
+第一条等式在压缩空间自动成立，删去后只保留 $\operatorname{tr}Z=2$；该算子满射到 $\mathbb R$，例如取 $Z=(t/2)I_2$ 可得到任意迹 $t$。严格可行参考点是 $\overline Z=I_2$，恢复成原尺寸虽奇异，但压缩空间内已经严格正定。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+**解答。** $F_Q(Z)=Q^T(QZQ^T)Q=Z$、$\beta_Q=0$。对任意可行 $T\succeq0,\operatorname{tr}T=2$ 有
+
+$$
+\langle I_2,T-I_2\rangle=\operatorname{tr}T-2=0,
+$$
+
+故 $Z_*=I_2$ 满足压缩 VI 且由强单调性唯一。恢复 $X_*=\operatorname{diag}(0,1,1)$，对任意原可行 $X$，有 $X_{11}=0,\operatorname{tr}X=2$，因此
+
+$$
+\langle X_*,X-X_*\rangle=X_{22}+X_{33}-2=0.
+$$
+
+这也直接验证原 VI（不借助等价性定理），原解同样唯一。两种变量的 Frobenius 距离尺度一致。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+**解答。** 对任意对称 $Z$ 及 $y\in E$，
+
+$$
+\langle\mathcal B_QZ,y\rangle
+=\langle QZQ^T,\mathcal B^*y\rangle
+=\langle Z,Q^T\mathcal B^*yQ\rangle,
+$$
+
+由伴随的唯一性得到 $\mathcal B_Q^*y=Q^T\mathcal B^*yQ$。若 $\widetilde{\mathcal B}=T_E^T\mathcal B_Q$，则 $\widetilde{\mathcal B}^*l=\mathcal B_Q^*(T_E l)=Q^T\mathcal B^*(T_E l)Q$。在第175.2节二阶例子，压缩 $Q=e_2$ 后仅有 $z=1$，场 $F_Q(z)=z$，可取压缩乘子 $-1$ 和补变量0。但满尺寸平衡的非对角元仍被固定成1，即使乘子列空间中加入原冗余约束对应的任意乘子，伴随项也只能修正对角元。因此任何原补变量都不能和 $X_*=\operatorname{diag}(0,1)$ 互补。压缩只保持沿可行支撑方向的 VI 测试，不负责补回被删去的非对角分量的乘子证书。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+**解答。** $P=\operatorname{diag}(0,1)$，$\eta=\operatorname{tr}(WX)=a$，$\mu=1,T=1,d=a$，且
+
+$$
+X-PXP=\begin{pmatrix}a&\sqrt{a(1-a)}\\\sqrt{a(1-a)}&0\end{pmatrix}.
+$$
+
+其范数平方是 $a^2+2a(1-a)=2a-a^2$，恰好达到正文第一个界 $2Td-d^2$，而第二个界是 $2a$。当 $a\downarrow0$，$\|X-PXP\|_F/\sqrt\eta=\sqrt{2-a}\to\sqrt2$；如果普遍有 $O(\eta)$ 界，则 $\|X-PXP\|_F/\eta$ 应保持有界，与该比值实际趋于无穷矛盾。阻碍来自被删除的非对角块而非仅仅非负对角元。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+**解答。** 由 $QZQ^T=PXP$，
+
+$$
+\mathcal B_Q Z-c=(\mathcal BX-c)+\mathcal B(PXP-X).
+$$
+
+应用算子范数界和第175.3节的距离估计，得到题给上界。若做了 $T_E$ 的等式坐标删减，乘 $T_E^T$ 不增加残差 Euclidean 范数。在 $r>0$ 的情形，有严格可行压缩参考点 $\overline Z$ 时，采用第174章的最小范数修正 $U=-\widetilde{\mathcal B}^*(\widetilde{\mathcal B}\widetilde{\mathcal B}^*)^{-1}(\widetilde{\mathcal B}Z-\widetilde c)$；因为 $Z$ 原本半正定，可用修正的谱范数给负谱下界，再与 $\overline Z\succeq\gamma I$ 混合。最终压缩候选可行，经 $Q$ 恢复成原精确可行矩阵；总移动量可用本节面距离与第174章压缩修复距离之和上界。如果没有等式则跳过等式修正；若 $r=0$ 且原切片非空，恢复矩阵0本身已可行。
+
+</div>
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+**解答。** 由于 $W$ 非零半正定，$s=\operatorname{tr}W>0$，故 $\widehat y=y/s$、$\widehat W=W/s$ 仍满足伴随、半正定与零值等式，且 $\operatorname{tr}\widehat W=1$。若 $v\in\ker\mathcal B^*$ 非零，对于任一可行点 $X$ 有 $\langle v,c\rangle=\langle\mathcal B^*v,X\rangle=0$。于是 $\widehat y+tv$（任意 $t\in\mathbb R$）给同一归一化矩阵和同一零值证书；乘子集合沿非零方向无界。因此对暴露矩阵的规范化不等于对所有乘子坐标的规范化。在非空情形可以选择将乘子限制在 $\operatorname{ran}\mathcal B$ 内，使伴随在该空间单射。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+**解答。** 第一次取 $W_0=E_{11}$，$Q_1=[e_2,e_3]$；由 $X=Q_1ZQ_1^T$ 得
+
+$$
+A_1 Z=(0,Z_{11},\operatorname{tr}Z)^T,\qquad
+A_1^*y=y_2\operatorname{diag}(1,0)+y_3I_2.
+$$
+
+选第二个暴露乘子 $y^{(1)}=(0,1,0)^T$，便有 $W_1=\operatorname{diag}(1,0)\succeq0$、$\langle y^{(1)},c\rangle=0$，其核只保留原第3坐标。最终等式就是 $z=1$（另有两个恒真的零等式），故严格可行。相应未经压缩的原伴随矩阵是 $E_{22}+E_{13}+E_{31}$，在向量 $e_1-e_3$ 上的二次型为 $-2<0$，并非半正定；它只能在已被限制的像空间内作为合法的半正定暴露证书。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+**解答。** 每次精确暴露都保留所有原可行点。若某可行矩阵 $X$ 秩为 $r$，在任意当前支撑空间 $\operatorname{ran}Q$ 都有 $\operatorname{ran}X\subset\operatorname{ran}Q$，于是 $\dim\operatorname{ran}Q\ge r$。从原空间开始，若 $W\succeq0$ 是秩为 $n-r$ 的合法暴露证书，则其核维数为 $r$。当 $0<r<n$，一步压缩后 $Z=Q^TXQ$ 半正定且秩为 $r$（原 $X$ 由等距嵌入完整恢复），因而是 $r$ 阶正定矩阵。这恰好提供严格可行参考点，不需更多暴露。若 $r=0$，则 $W\succ0$，一次压缩即得零维空间和唯一候选0；非空性保证它可行。若 $r=n$，原可行矩阵已经正定，根本不需要非零暴露证书。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+**解答。** 对 $t>0$，$X_t$ 的行列式 $t/t-1=0$、迹 $t+t^{-1}>0$，故特征值为0和 $t+t^{-1}$；它半正定且 Frobenius 范数为 $t+t^{-1}$，随 $t\downarrow0$ 发散。等式残差为 $(t,0)^T$，范数恰为 $t$。若原问题有可行点，零值证书 $y=(1,0)^T,W=E_{11}$ 强迫它支撑在 $e_2$ 上。压缩 $A_1z=(0,0)^T$ 要求等于 $c=(0,1)^T$，显然矛盾。可取压缩不可行乘子 $y'=(0,-1)^T$，其 $A_1^*y'=0\succeq0$ 且 $\langle y',c\rangle=-1$。但原伴随 $\mathcal B^*y'=-(E_{12}+E_{21})/2$ 不半正定。此负证书只在压缩后的空间成立，未声称它是原空间的严格负证书，故没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+**解答。** 任一原可行矩阵的前八个对角元为0，由半正定性，这些坐标的行列全为0，迹约束使唯一可行矩阵为 $e_9e_9^T$。可以先用第一条等式的伴随 $E_{11}$，在次空间再用第二条原等式的对应压缩秩一矩阵，依次处理前八条，每步均只删除一个当前坐标，八步后只剩第9坐标且 $z=1$。另一方面，选原乘子前八个坐标全为1、最后一个坐标为0，其伴随为 $W=\sum_{i=1}^8E_{ii}\succeq0$，且与右端内积为0。它的核直接是 $\operatorname{span}(e_9)$，只需一步就得到相同的一阶正定终点。故任何精确程序最终的全体可行矩阵支撑空间是唯一的，但步数与选取证书的秩和方向有关。
+
+</div>
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+**解答。** 若取 $a>0$，则 $\widehat W_k=aW_k=\mathcal B_k^*(ay_k)$、$\langle ay_k,c\rangle=0$，其核不变，最小正特征值从 $\mu_k$ 变成 $a\mu_k$。因而
+
+$$
+\frac{\|ay_k\|}{a\mu_k}=\frac{\|y_k\|}{\mu_k}.
+$$
+
+用最佳正特征值下界时，递推式中的这个比率保持不变，后续常数也不受此次统一缩放影响。如果仅改变乘子范数或者等式坐标，伴随及残差的度量可能同时变化；不能由某个范数下的乘子较小便直接断言比例变小。正齐次性与相同内积下的伴随关系是这些计算有效的条件。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+**解答。** $s=1$、$K=0,D_0=0$ 时，正文取 $D_1=\sqrt{2T\|y_0\|/\mu_0}$，故 $\operatorname{dist}(X,C)\le\sqrt{2T\|y_0\|\delta/\mu_0}$。本题 $\mathcal BX=X_{11}$，右端为0，取 $y_0=1,W_0=E_{11}$，因此 $\mu_0=1$、$\delta=X_{11}\ge0$。最终空间保留第2坐标且没有独立等式，得
+
+$$
+\operatorname{dist}(X,C)\le\sqrt{2T\delta}.
+$$
+
+对 $T>0$，取 $X=Tvv^T$、$v=(\sqrt a,\sqrt{1-a})^T$、$0<a<1$，迹恰好为 $T$。最近的可行矩阵为 $\operatorname{diag}(0,T(1-a))$，因为其它可行矩阵只能改变第二对角元，它在范数平方中只能引入额外平方项。真实距离为 $T\sqrt{2a-a^2}$，而残差为 $Ta$，当 $a\downarrow0$ 时距离除以 $\sqrt\delta$ 趋于 $\sqrt{2T}>0$。故不能一般改成指数大于 $1/2$ 的统一误差界。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+**解答。** 取 $v=(t^2,t,1)^T$，$N=1+t^2+t^4$，矩阵为
+
+$$
+X(t)=\frac{1}{N}\begin{pmatrix}
+t^4&t^3&t^2\\ t^3&t^2&t\\ t^2&t&1
+\end{pmatrix}.
+$$
+
+$X_{22}=X_{13}$、迹为1，所以等式残差仅第一项 $t^4/N$ 非零，$\delta(t)=t^4/N$。因为 $X(t)$ 和 $X_*=e_3e_3^T$ 都是秩一正交投影，Frobenius 范数平方各为1、相互内积 $1/N$，故
+
+$$
+\|X(t)-X_*\|_F=\sqrt{2(1-1/N)}=t\sqrt{2(1+t^2)/N}.
+$$
+
+除以 $\delta(t)^{1/4}=t/N^{1/4}$，得 $\sqrt{2(1+t^2)}/N^{1/4}\to\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+**解答。** 记前 $s$ 条等式系数的乘子依次为 $a_1,\ldots,a_s$，迹乘子为 $b$。原伴随矩阵为
+
+$$
+W=a_1 E_{11}+\sum_{i=2}^s a_i\bigl[E_{ii}-(E_{i-1,n}+E_{n,i-1})/2\bigr]+bI .
+$$
+
+零值条件要求 $b=0$，于是 $W_{nn}=0$。由于半正定，最后一行/列的所有元素必须为0；在原尺寸它们依次是 $-a_i/2$（$2\le i\le s$），故全部 $a_i=0$，非零合法证书只能是 $a_1E_{11}$（$a_1>0$）。若已删去第1至第 $j-1$ 坐标，则前 $j-1$ 条等式在当前空间全变成零等式，第 $j$ 条只剩 $Z_{11}=0$（当 $j=1$ 就是原第一条）。保持第 $j+1$ 至 $s$ 条原等式的同形结构；零值仍强迫 $b=0$，最后一行列非对角元仍强迫 $a_{j+1},\ldots,a_s=0$。所以非零证书只能删去当前第一个坐标，直到 $j=s$。这证明按伴随零值证书作此类面约化确需 $s$ 次，冗余零等式只增加无效的乘子坐标，不会提供新的暴露方向。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+**解答。** 正谱截断 $P_+(G)$ 删除负谱部分，故 $\|G-X\|_F\le\epsilon$。由线性算子范数，
+
+$$
+\|\mathcal BX-c\|
+\le\|\mathcal BG-c\|+\|\mathcal B\|\,\|G-X\|_F
+\le\delta'.
+$$
+
+在题设 $0\le\delta'\le1$ 与 $\operatorname{tr}X\le T$ 的条件下，正文对 $X$ 的修复误差界最多是 $[D_s+K(1+B_0D_s)](\delta')^{2^{-s}}$（零维终点取 $K=0$）。因此
+
+$$
+\operatorname{dist}(G,C)\le
+\epsilon+[D_s+K(1+B_0D_s)](\delta')^{2^{-s}} .
+$$
+
+第一项是正谱截断自身的代价；截断并不一定减少等式残差，后者必须通过第二项中的新残差上界来控制。
+
+</div>
+
+## 第一百七十八章
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+**解答。** $H-X_*=Q(Z-Z_*)Q^T$，而 $Q^T(X-H)Q=Q^TXQ-Z=0$。所以
+
+$$
+\langle X-H,H-X_*\rangle
+=\langle Q^T(X-H)Q,Z-Z_*\rangle=0.
+$$
+
+由勾股恒等式与等距性，$\|X-X_*\|_F^2=\|X-H\|_F^2+\|Z-Z_*\|_F^2$。若两项距离分别不超过3与4，平方和界得到5，而三角不等式得到7。这一正交分解仅使用 $X_*$ 的已证支撑空间与 $H$ 的正交矩阵压缩，对一般数值候选 $X$ 不要求任何等式成立。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+**解答。** $w_0=(I-T_ET_E^T)\lambda$ 垂直于 $\operatorname{ran}A$，故任意 $Z'$ 均有 $\langle A^*w_0,Z'\rangle=\langle w_0,AZ'\rangle=0$，所以 $A^*w_0=0$。因此 $\widetilde A^*l=A^*T_ET_E^T\lambda=A^*\lambda=Q^T\mathcal B^*\lambda Q$。若原平衡残差为 $r=F(X)-\beta+\mathcal B^*\lambda-Y$，则
+
+$$
+r_Q=Q^T[r+F(H)-F(X)]Q.
+$$
+
+正交压缩不增加 Frobenius 范数，Lipschitz 假设给 $\|r_Q\|_F\le R+Ld$。换成 $\lambda+w$ 后，如果 $w\perp\operatorname{ran}A$，则 $T_E^Tw=0,A^*w=0$；所以 $Z,V,l$ 及实际压缩平衡残差都保持不变，实际压缩等式残差和互补迹也不变。原平衡范数 $R$ 却可能变大，因而直接重算压缩量可比使用原代理常数更紧。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+**解答。** 记 $N=1+t^2$，
+
+$$
+X(t)=\frac{1}{N}\begin{pmatrix}t^2&t\\t&1\end{pmatrix},
+\qquad Z=1/N.
+$$
+
+原等式残差为 $(t^2/N,0)^T$，其范数是 $t^2/N$；压缩等式的残差为 $Z-1=-t^2/N$，范数也相同。取 $V=0,l=-Z$ 时压缩平衡残差 $Z+l-V=0$，互补迹为0。实际原距离因为两个矩阵都是秩一正交投影，等于
+
+$$
+\sqrt{2(1-1/N)}=\sqrt2\,t/\sqrt N .
+$$
+
+正文对压缩解给 $h^2=(1+1/N)t^2/N$，而支撑外实际距离平方 $d_{\rm act}^2=(t^4+2t^2)/N^2$；平方和证书的平方为 $d_{\rm act}^2+h^2=2t^2(t^2+2)/N^2$。实际距离平方 $2t^2/N$ 不超过它，且两者之比（证书平方除实际平方）为 $(t^2+2)/N\ge1$。若直接用等式给压缩距离 $t^2/N$，勾股恒等式恰好恢复精确原距离。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+**解答。** $\mathcal B^*\lambda=7E_{11}-I=\operatorname{diag}(6,-1)$，故原平衡残差为
+
+$$
+F(X)+\mathcal B^*\lambda-Y=
+\begin{pmatrix}6&1\\1&0\end{pmatrix}.
+$$
+
+其 Frobenius 范数是 $\sqrt{38}$，而取 $Q=e_2$ 时压缩残差恰为0。坐标删减取 $T_E=e_2$（在等式值空间），则 $l=-1$、$V=0$、$Z=1$，压缩等式残差与互补迹均为0。原候选本身在最终支撑空间，故 $d=0$。直接使用压缩残差的第174章证书给压缩距离0，恢复得到原距离0。若只用原范数代理 $R+Ld=\sqrt{38}$，就会得到不必要的巨大上界，尽管原候选恰好是解。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+**解答。** 对固定问题，$m,L,\|\mathcal B\|,M$ 都是固定常数，所以 $R_Q=R+Ld\to0$。若 $\|Y\|_F$ 与 $\|l\|$ 一致有界，则 $d\|Y\|_F\to0$、$(\|l\|+M)(\rho+\|\mathcal B\|d)\to0$，加上 $g\to0$ 得 $G_Q\to0$。定理右边于是趋0，原候选收敛。无有界性信息时，趋零量乘发散量未必趋0，且原残差全趋零也确实可能无法认证收敛。例如取二阶问题 $F(X)=X$、$\beta=0$、$\mathcal BX=(X_{11},X_{12})^T=0$，原可行矩阵是 $\operatorname{diag}(0,z)$、$z\ge0$，唯一 VI 解是0。对 $t>0$，令
+
+$$
+X=\begin{pmatrix}t&\sqrt t\\\sqrt t&1\end{pmatrix},\qquad
+Y=\begin{pmatrix}t^{-1}&-t^{-1/2}\\-t^{-1/2}&1\end{pmatrix}.
+$$
+
+两者分别是 $(\sqrt t,1)^T$ 与 $(t^{-1/2},-1)^T$ 的秩一外积，对应向量正交，故都半正定且 $XY=0$。伴随 $\mathcal B^*\lambda=\begin{pmatrix}\lambda_1&\lambda_2/2\\\lambda_2/2&0\end{pmatrix}$，取 $\lambda_1=t^{-1}-t,\lambda_2=-2(t^{-1/2}+\sqrt t)$，便得到 $X+\mathcal B^*\lambda=Y$，所以 $R=g=0$。原等式残差 $\rho=\sqrt{t^2+t}\to0$，最终 $Q=e_2$，$d=\sqrt{t^2+2t}\to0$，压缩等式无独立约束。但是 $X$ 趋于 $\operatorname{diag}(0,1)$ 而非原解0，且 $\|Y\|_F=t^{-1}+1$ 发散，$d\|Y\|_F$ 不趋0。实际压缩互补迹 $\operatorname{tr}(ZV)=1$，恰好揭示原互补证书失效。这个例子没有主张有界性是每种问题中的必要条件，却说明不能一般地删除乘积误差项。
+
+</div>
+
+## 第一百七十九章
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+**解答。** $\rho=(3/4)0+(1/4)4=1$。残差为
+
+$$
+r=(-\sqrt3/2,3/2)^T,\qquad
+\|r\|_2^2=3/4+9/4=3 .
+$$
+
+一般残差包含区间为 $[1-\sqrt3,1+\sqrt3]$，其中确有最小特征值0；但单凭区间无法识别其序号。已知 $\rho=1<b=4=\lambda_2$，所以 Temple 型下界为 $1-3/(4-1)=0$，最小特征值被夹在 $[0,1]$，其真实值是下界0。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+**解答。** $\rho=1$ 与 $r=0$。如果错误取 $b=100$，则在形式上得到 $1-0/(100-1)=1$ 作为最小特征值下界，再加上 Rayleigh 商上界1，就错误断言 $\lambda_1=1$。实际 $\lambda_1=0$、$\lambda_2=1$，不存在满足 $1<b\le1$ 的数值，本题精确地违反 $\rho<b\le\lambda_2$。残差为0只表示 $u$ 是某个精确特征向量，而非最小特征值对应的特征向量。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+**解答。** $B=\operatorname{diag}(2,4)$，$E$ 只有最后一行为 $(1,2)$，所以
+
+$$
+A-EQ^T-QE^T=\operatorname{diag}(2,4,9)=A_0 .
+$$
+
+Ritz 值是2和4，$\|E\|_2=\sqrt{1+4}=\sqrt5$。而 $A-A_0$ 为
+
+$$
+\begin{pmatrix}0&0&1\\0&0&2\\1&2&0\end{pmatrix},
+$$
+
+其平方为由 $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ 和标量5组成的块对角矩阵，最大特征值5，因此 $\|A-A_0\|_2=\sqrt5$，与块残差范数完全相等。同序比较使 $A$ 的第1、第2特征值分别落在 $2\pm\sqrt5$、$4\pm\sqrt5$ 内；这里我们额外知道 $A_0$ 的完整有序谱，故比单纯存在下标的结论更强。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+**解答。** 压缩矩阵是对角的，Ritz 值为 $1$、$1+5\sin^2\phi$。第一列残差为0，第二列残差为
+
+$$
+-5\sin^2\phi\cos\phi\,e_2
++5\cos^2\phi\sin\phi\,e_3.
+$$
+
+由正弦、余弦平方和为1，得 $\|E\|_F=5\sin\phi\cos\phi$。目标投影是 $P=\operatorname{diag}(1,1,0)$，簇外特征值为6，它与两个 Ritz 值的距离分别为5和 $5\cos^2\phi$，故可取 $d=5\cos^2\phi>0$。实际正交补 Frobenius 范数为 $\sin\phi$，证书给
+
+$$
+\|(I-P)Q\|_F\le\frac{5\sin\phi\cos\phi}{5\cos^2\phi}=\tan\phi .
+$$
+
+这一上界确实不小于 $\sin\phi$。当 $\phi\downarrow0$，两者的比趋于1。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+**解答。** 第179.3节存在严格递增的两个下标 $j_1<j_2$，使对应有序特征值分别属于两个 Ritz 包含区间。因为两个包含区间均严格在窗口内部，所以这两个按重数不同下标都在窗口里。窗口已证恰有两个按重数计的特征值，故配对耗尽了窗内全部下标。区间相交不妨碍多重集配对，因为它来自对辅助对称矩阵的有序扰动估计，而不是两个独立的单向量存在性结论。如果原矩阵在该窗内恰有一个二重特征值，则两个特征值的下标不同但数值相同；因此不能从这些含重数的配对证书推出数值根彼此不同。
+
+</div>
+
+## 第一百八十章
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+**解答。** $A-I=\operatorname{diag}(-3,-1,2)$，故 $N(1)=2$。取 $L=P=I$ 时 $K=1$；实际残差是 $E=\operatorname{diag}(0.1,-0.1,-0.05)$，谱范数0.1（取题给十进制数为精确实数）。各块特征值绝对值分别是3.1、0.9、2.05，故取 $\gamma=0.9$。有
+
+$$
+K^2\epsilon=0.1<0.9=\gamma,
+$$
+
+所以惯性证书通过，$D$ 有两个负元并无零元；不仅得到 $N(1)=2$，也认证1并非谱点。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+**解答。** 任取 $0<\eta<1$，令
+
+$$
+L=\operatorname{diag}(\eta,1),\quad D=I_2,\quad
+A=\operatorname{diag}(-\eta^2,1),\quad t=0,\quad P=I .
+$$
+
+于是 $LDL^T=\operatorname{diag}(\eta^2,1)$ 正定，$D$ 的负惯性为0，但 $A$ 有一个负特征值。残差 $E=A-LDL^T=\operatorname{diag}(-2\eta^2,0)$ 的谱范数是 $2\eta^2\to0$，而 $\gamma=1$。逆因子范数 $\|L^{-1}\|_2=\eta^{-1}$，变换后的残差谱范数为2，恰能令对应正特征值翻符号；稳定条件 $K^2\epsilon<\gamma$ 并不成立。这表明仅有原分解残差小和 $D$ 自身的谱隙下界，不能保证原矩阵的惯性。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+**解答。** $RL=\begin{pmatrix}1&0\\0.1&1\end{pmatrix}$，所以 $I-RL$ 只有 $(2,1)$ 元为 $-0.1$，谱范数恰为 $\theta=0.1$。又 $\|R\|_F^2=1+1+1.9^2=5.61$，取
+
+$$
+K=\frac{\sqrt{5.61}}{0.9}
+$$
+
+为明示上界。于是 $K^2\epsilon=5.61/(81)\approx0.06926<1/2$，严格满足稳定条件。这里即使使用较保守的 Frobenius 范数上界，也足以认证惯性，不必额外计算 $L^{-1}$ 的精确谱范数。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+**解答。** 起始夹逼为 $(-1,9)$。第3特征值的下标为3，$N(4)=2<3$，所以更新下界，得到 $(4,9)$。再因 $N(6.5)=3\ge3$，更新上界，区间为 $(4,6.5)$，宽度2.5。若每个后续保护步只保证新区间宽度不大于原来的 $3/4$，则只需找最小整数 $m$ 使 $2.5(3/4)^m\le0.1$，即
+
+$$
+m\ge\frac{\log(0.1/2.5)}{\log(3/4)} .
+$$
+
+因为右边约为11.19，向上取整为12。直接核对 $2.5(3/4)^{11}\approx0.1056>0.1$、$2.5(3/4)^{12}\approx0.0792<0.1$。这是成功步数的充分预算，不是失败的分解尝试次数的上界。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+**解答。** $N(0)=1,N(5)=3$ 且两端均非谱点，故恰有 $3-1=2$ 个特征值（按重数）在 $(0,5)$ 内，下标分别为2和3。第179章有重数配对定理给严格递增下标 $j_1<j_2$，其特征值分别落在 $[2-0.4,2+0.4]=[1.6,2.4]$ 和 $[4-0.4,4+0.4]=[3.6,4.4]$。这些区间均处于 $(0,5)$，而其中的全部下标仅有2和3，所以 $j_1=2,j_2=3$。两个区间还互不相交，因而可以确认这两特征值彼此不同。其它特征向量没有参与运算：惯性提供完整窗口计数，Ritz 残差提供按重数配对与每个区间。
+
+</div>
+
+## 第一百八十一章
+
+<div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
+
+**解答。** $\alpha_1=q_1^TAq_1=2$，$g_1=Aq_1-2q_1=(-1,1)^T/\sqrt2$，范数 $\beta_1=1$，所以 $q_2=(-1,1)^T/\sqrt2$。第二步 $w_2=Aq_2-q_1=(-2,2)^T/\sqrt2=2q_2$，故 $\alpha_2=2,g_2=0,\beta_2=0$。于是过程精确停止在两步，且
+
+$$
+T_2=\begin{pmatrix}2&1\\1&2\end{pmatrix}
+$$
+
+的特征值为 $2-1=1,2+1=3$。此时 $Q_2$ 是二阶正交方阵，$A=Q_2T_2Q_2^T$，故谱完全相同。
+
+</div>
+
+<div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
+
+**解答。** 起始向量投向 $-5$ 的分量为0，投向1的非零分量为 $(0,1,1,0)^T/\sqrt3$，投向4的非零分量为 $(0,0,0,1)^T/\sqrt3$。所以具有非零投影的不同特征值只有1与4两个，即 $s=2$，由正文 Vandermonde 维数论证，精确停止步数为2。终点子空间有这两个正交投影方向，限制算子的特征值多重集就是 $\{1,4\}$。它完全不包含 $-5$ 的特征方向；对二重根1的两个独立特征向量也只生成了非零投影所决定的那一条直线，因此只产生一个等于1的 Ritz 值。
+
+</div>
+
+<div data-mb-solution="ch181-ex03-answer" data-mb-for="ch181-ex03">
+
+**解答。** 末项分量残差公式给 $\beta_m|y_m|=0.3\times0.02=0.006$。因此至少存在一个真实特征值位于 $[4.994,5.006]$。若簇外全部谱距中心5至少0.5，则第179章方向误差界可用 $d=0.5$，得到
+
+$$
+\|(I-P)u\|_2\le 0.006/0.5=0.012 .
+$$
+
+这条界是到目标谱簇的正交补范数；若目标簇有重根，它不会未经认证地选择某一特定的特征向量。
+
+</div>
+
+<div data-mb-solution="ch181-ex04-answer" data-mb-for="ch181-ex04">
+
+**解答。** $\mathcal K_m\subset\mathcal K_{m+1}$。最小 Ritz 值等于限制在 $\mathcal K_m$ 非零向量上的最小 Rayleigh 商，扩大可选集合只能使最小值不升；同理最大 Rayleigh 商不降。全空间最小 Rayleigh 商 $\lambda_1$ 与最大 Rayleigh 商 $\lambda_n$ 总是对应两端的界。如果过程因 $\beta_m=0$ 停止，则后续 Krylov 空间相同，限制谱保持不变。初始向量可能与全矩阵极值特征空间正交，例如 $A=\operatorname{diag}(0,2,5),q_1=e_2$ 时，Krylov 空间始终只有 $e_2$，最小和最大 Ritz 值都为2，既不等于全谱最小值0，也不等于全谱最大值5。
+
+</div>
+
+<div data-mb-solution="ch181-ex05-answer" data-mb-for="ch181-ex05">
+
+**解答。** 单位向量 $y$ 满足
+
+$$
+\|Q_my\|_2^2=y^TQ_m^TQ_my\ge1-\delta>0 .
+$$
+
+因此令 $u=Q_my/\|Q_my\|_2$，将第181.4节的未归一残差界除以上述范数下界，得
+
+$$
+\|Au-\widehat\theta u\|_2
+\le\frac{\|Ty-\widehat\theta y\|_2+\|f\|_2|y_m|+\eta}
+{\sqrt{1-\delta}}.
+$$
+
+按题给数据为 $(0.00001+0.002+0.001)/\sqrt{0.99}\approx0.0030252$，量级为 $3.0\times10^{-3}$。这个认证大于小矩阵残差 $10^{-5}$ 两个数量级，体现必须考虑末项、递推缺陷与归一条件。而 $\widehat\theta$ 未必恰为真实 Rayleigh 商，但单向量残差的谱包含区间仍有保证。
+
+</div>
+
+## 第一百八十二章
+
+<div data-mb-solution="ch182-ex01-answer" data-mb-for="ch182-ex01">
+
+**解答。** $\lambda_1=1,\lambda_2=4,\lambda_n=7$，故 $a=1+2(4-1)/(7-4)=3$，坐标 $x(\lambda)=(2\lambda-11)/3$。在 $m=2$ 时 $T_1(x)=x$，正规化 $p_2(\lambda)=x(\lambda)/(-3)=(11-2\lambda)/9$，于三个谱点的值分别为 $1,1/3,-1/3$。过滤向量为 $(1,1/3,-1/3)^T/\sqrt3$，Rayleigh 商为
+
+$$
+\frac{1+4/9+7/9}{1+2/9}=\frac{20}{11}.
+$$
+
+该向量的误差为 $9/11\approx0.8182$，而 $\tan^2\varphi=(1-1/3)/(1/3)=2$，定理第一层误差上界 $(7-1)\cdot2/3^2=4/3$。最小 Ritz 值不会高于此过滤向量的 Rayleigh 商，因此这个具体试验向量已经能给出比通用上界更小的误差。原因之一是定理用 $c_1^2$ 下界替代了真实分母。
+
+</div>
+
+<div data-mb-solution="ch182-ex02-answer" data-mb-for="ch182-ex02">
+
+**解答。** $a=1+2/4=3/2$，所以 $\zeta=3/2+\sqrt{5}/2=(3+\sqrt5)/2$。用非目标谱过滤的几何上界，
+
+$$
+\theta_1^{(m)}-\lambda_1\le20\zeta^{-2(m-1)}.
+$$
+
+使该右边不超过 $10^{-4}$ 的充分条件为
+
+$$
+m\ge1+\frac{\log(2\times10^5)}{2\log((3+\sqrt5)/2)}
+\approx7.34.
+$$
+
+向上取整得到 $m=8$，即最多使用次数7的多项式空间足以达到这条先验保证。若精确 Lanczos 更早停止且起始分量非零，则最小 Ritz 值已经精确，不能把8当成每个问题的必要步数。
+
+</div>
+
+<div data-mb-solution="ch182-ex03-answer" data-mb-for="ch182-ex03">
+
+**解答。** $\lambda_2=\cdots=\lambda_n>\lambda_1$ 时，一次多项式 $p(\lambda)=(\lambda_2-\lambda)/(\lambda_2-\lambda_1)$ 在 $\lambda_1$ 处为1，在其余特征值处为0。因而 $p(A)q_1=c_1v_1$ 属于 $\mathcal K_2$ 且 $c_1\ne0$，故可归一成 $v_1$ 或 $-v_1$。反例可取 $A=\operatorname{diag}(0,2,3)$，$q_1=(0,1,1)^T/\sqrt2$。它只在2和3两个谱点有非零初始投影，两步精确停止后 Ritz 值是2与3，残差均为0，但最低特征值0没有出现。故极小值收敛保证的非零初始目标分量条件有实际作用。
+
+</div>
+
+<div data-mb-solution="ch182-ex04-answer" data-mb-for="ch182-ex04">
+
+**解答。** 记最小特征空间正交投影为 $P_1$，将起始向量分解为 $q_1=P_1q_1+\sum_{i>r} c_iv_i$，其中 $\|P_1q_1\|_2^2=s$，其余投影范数平方和是 $1-s$。选 $p(\lambda_1)=1$ 后，
+
+$$
+\frac{(p(A)q_1)^TAp(A)q_1}{\|p(A)q_1\|_2^2}-\lambda_1
+=\frac{\sum_{i>r}(\lambda_i-\lambda_1)c_i^2p(\lambda_i)^2}
+{s+\sum_{i>r}c_i^2p(\lambda_i)^2}.
+$$
+
+而 $s>0$，所以分母不小于 $s$。在 $[\lambda_{r+1},\lambda_n]$ 上构造和正文相同的 Chebyshev 多项式，令 $a=1+2(\lambda_{r+1}-\lambda_1)/(\lambda_n-\lambda_{r+1})$；此处明确假定分母正。即得
+
+$$
+0\le\theta_1^{(m)}-\lambda_1
+\le\frac{(\lambda_n-\lambda_1)(1-s)}{sT_{m-1}(a)^2}.
+$$
+
+若剩余谱宽为0，用一次多项式处理即可。最小特征空间中，过滤后的分量总是原来的固定 $P_1q_1$，因此这个误差界认证的是极小值，并未生成重根空间的完整正交基。
+
+</div>
+
+<div data-mb-solution="ch182-ex05-answer" data-mb-for="ch182-ex05">
+
+**解答。** 最小 Ritz 值 $\theta$ 是归一向量的 Rayleigh 商且 $\theta=0.01<0.5\le\lambda_2$。第179章的 Temple 型后验界可取 $b=0.5$，得
+
+$$
+\lambda_1\in[0.01-0.02^2/(0.5-0.01),0.01]
+=[0.01-0.0004/0.49,0.01].
+$$
+
+下端约为0.00918367。使用余量时可按正确的舍入方向向下截取下端，保证区间不被缩小。这个区间针对已经计算出的某个归一 Ritz 向量，只需已证残差与第二根的下界，不依赖起始分量。Chebyshev 界则是先验保证，解释谱隙、起始方向与 Krylov 次数怎样影响最小 Ritz 值的误差；它不能代替对当前浮点结果的后验验证。
+
+</div>

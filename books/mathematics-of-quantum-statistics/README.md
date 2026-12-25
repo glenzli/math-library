@@ -44,6 +44,9 @@
 34. [第三十四章　等能模式的数量也随粒子数增长时，一个模式还能占据宏观数目的粒子吗](34_growing_degenerate_bose_modes_geometric_marginals_and_empirical_law.md)
 35. [第三十五章　从数量越来越多的等能模式中寻找占据最多的那个，它到底会有多大](35_growing_degenerate_bose_maximum_and_poisson_exceedances.md)
 
+36. [第三十六章　模式能量不再完全相同时，固定总粒子数的 Bose 占据何时仍近似独立几何律](36_nonuniform_bose_conditional_geometric_local_equivalence.md)
+37. [第三十七章　固定总粒子数的约束在中心极限尺度上 扣去多少占据涨落](37_canonical_bose_empirical_conditional_gaussian_fluctuations.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -71,3 +74,5 @@
 第三十二章研究固定有限模式的正则 Bose 系综，证明简并基态随机比例与独立几何激发的联合极限和配分修正；第三十三章处理反粒子数能隙的单纯形 Gibbs 倾斜、响应协方差及两低能级尺度。
 
 第三十四章转向与粒子数同阶增长的等能模式，求几何边际、有限矩和经验律；第三十五章用均匀分割的联合尾和阶乘矩得到最大占据对数尺度、Poisson超限及细尺度格点效应。
+
+第三十六章在非临界非等能 Bose 模式中用配平几何总和统一局部极限证明有限模式的条件全变差等价及混合几何经验律；第三十七章通过联合格点特征函数尾界与精确条件反演证明有界加性统计的条件 Gaussian 极限和总粒子数造成的协方差投影修正。

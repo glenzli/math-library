@@ -56,6 +56,9 @@
 44. [第四十四章　从体积惩罚走向精确约束时，怎样在一般 Hilbert 空间内理解压力与能量误差](44_hilbert_quadratic_constraint_penalty_and_pressure_schur.md)
 45. [第四十五章　剪切模量随位置变化后，不可压缩弹性的压力误差仍能控制到一阶](45_variable_shear_periodic_incompressible_elasticity_schur_bounds.md)
 
+46. [第四十六章　给定一张周期对称应变场，怎样精确判断它是不是某个周期位移的对称梯度](46_periodic_symmetric_tensor_compatibility_airy_orthogonal_decomposition.md)
+47. [第四十七章　给定一个不能由周期位移完全实现的应变场，最小二次能量和对应平衡张量可以怎么算](47_periodic_strain_quadratic_projection_and_stress_duality.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -89,3 +92,5 @@
 第四十二章在周期均值零空间证明 Korn 恒等式、Lamé 横纵投影逆及精确极小能量；第四十三章构造周期不可压缩约束解与压力，给出体积惩罚的尖锐误差及能量差。
 
 第四十四章建立 Hilbert 二次能量的抽象约束惩罚 Schur 补、精确乘子和能量差；第四十五章用周期 Korn 与等距散度右逆推得变剪切系数不可压缩极限及压力谱界和单坐标加权响应。
+
+第四十六章用二维周期 Fourier 对称矩阵分解证明全局相容判据、周期 Airy 势及精确不可相容距离；第四十七章将普通正交投影推广到材料二次能量，求常系数各向同性的双调和势与准确最小值，建立变系数平衡张量对偶及统一比较界。

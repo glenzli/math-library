@@ -199,6 +199,16 @@
       "title": "第三十七章　正交多项式的三项递推，如何将正松弛谱写成三对角矩阵和连分式"
     },
     {
+      "id": "gauss-lobatto-radau-sharp-truncated-moment-bounds",
+      "file": "38_gauss_lobatto_radau_sharp_truncated_moment_bounds.md",
+      "title": "第三十八章　只知道有限个正松弛谱矩时，能否求出所有相容谱中的真正最大与最小响应"
+    },
+    {
+      "id": "stieltjes-exact-moment-bracket-width-and-minimax",
+      "file": "39_stieltjes_exact_moment_bracket_width_and_minimax.md",
+      "title": "第三十九章　有限矩决定的 Stieltjes 响应区间有多宽，任何估计器最坏会错多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

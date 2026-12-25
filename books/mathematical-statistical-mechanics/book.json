@@ -249,6 +249,16 @@
       "title": "第四十七章　随机游走的访问次数为什么就是 Green 核，消去隐藏顶点又怎样改变边界场"
     },
     {
+      "id": "weighted-spanning-tree-partition-and-gaussian-free-energy",
+      "file": "48_weighted_spanning_tree_partition_and_gaussian_free_energy.md",
+      "title": "第四十八章　为什么计数生成树的配分函数正好控制图上高斯场的归一化常数"
+    },
+    {
+      "id": "transfer-current-projection-and-tree-edge-count",
+      "file": "49_transfer_current_projection_and_tree_edge_count.md",
+      "title": "第四十九章　一棵随机生成树的不同边为何互相排斥，整个边集的边数又遵循怎样的分布"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

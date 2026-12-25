@@ -219,6 +219,16 @@
       "title": "第四十一章　只知道投影亮度的二阶矩，累计光度还能被限制得多紧"
     },
     {
+      "id": "monotone-ball-mixture-beta-product-and-moment-identification",
+      "file": "42_monotone_ball_mixture_beta_product_and_moment_identification.md",
+      "title": "第四十二章　投影光度的所有高阶径向矩怎样对应非增球状发光率的混合半径"
+    },
+    {
+      "id": "photometric-moment-transport-resolution-and-noise-bounds",
+      "file": "43_photometric_moment_transport_resolution_and_noise_bounds.md",
+      "title": "第四十三章　有限精度的投影矩可以把混合半径分布恢复到怎样的空间分辨率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

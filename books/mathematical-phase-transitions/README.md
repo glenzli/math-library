@@ -50,6 +50,9 @@
 38. [第三十八章　反周期相场的最小构型如何变形，只有整体平移可以不付二阶能量代价](38_antiperiodic_phase_field_hessian_translation_kernel_and_gap.md)
 39. [第三十九章　同一条双壁构型，在允许一般周期扰动时为什么仍可能是鞍点](39_periodic_phase_field_morse_index_and_orbital_coercivity.md)
 
+40. [第四十章　把双井周期相壁写成椭圆函数，反周期 Hessian 的最小正本征值可以精确求出](40_jacobi_elliptic_profile_and_exact_antiperiodic_gap.md)
+41. [第四十一章　解除半周变号约束后，双壁构型的负本征值怎样指数趋近于零](41_half_period_lame_modes_and_interface_eigenvalue_scaling.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十六章在反周期双井相场类证明精确临界长度和周期—振幅一一对应，刻画非零最小点；第三十七章求该有限长度能量分支的精确导数、临界能量差、对数周期与双界面成本极限。
 
 第三十八章由周期导数刻画反周期单周期最小点的平移零核与固定长度谱隙；第三十九章用峰谷区间基态变换给完整周期 Hessian 一维负方向，并证明反周期平移轨道附近能量的二次强制性。
+
+第四十章由 Jacobi 椭圆剖面、混合边界基态与余维一比较求出精确反周期谱隙；第四十一章求半周期 Lamé 低谱，利用椭圆积分的倒数换元计算完整周期负本征值与长圆周界面能差的精确指数首项。

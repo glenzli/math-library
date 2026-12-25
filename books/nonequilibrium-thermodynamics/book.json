@@ -204,6 +204,16 @@
       "title": "第三十八章　处于平衡的周期扩散，其有限观测时间的位移方差为什么逐渐降低"
     },
     {
+      "id": "periodic-diffusion-exit-laplace-monodromy-and-direction-independence",
+      "file": "39_periodic_diffusion_exit_laplace_monodromy_and_direction_independence.md",
+      "title": "第三十九章　一维连续周期扩散沿正向或反向完成一圈时，所需的随机时间是否同分布"
+    },
+    {
+      "id": "periodic-diffusion-completed-winding-renewal-clt-and-fluctuation",
+      "file": "40_periodic_diffusion_completed_winding_renewal_clt_and_fluctuation.md",
+      "title": "第四十章　把连续周期扩散切成独立完成绕行的片段，平均流、扩散方差和方向对称性怎样统一"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

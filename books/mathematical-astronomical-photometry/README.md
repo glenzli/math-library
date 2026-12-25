@@ -49,6 +49,9 @@
 40. [第四十章　越向中心越亮的球对称发光体，为什么可以看成许多个均匀发光球](40_monotone_emissivity_uniform_ball_mixture_and_half_light.md)
 41. [第四十一章　只知道投影亮度的二阶矩，累计光度还能被限制得多紧](41_monotone_emissivity_moment_bounds_convex_envelopes.md)
 
+42. [第四十二章　投影光度的所有高阶径向矩怎样对应非增球状发光率的混合半径](42_monotone_ball_mixture_beta_product_and_moment_identification.md)
+43. [第四十三章　有限精度的投影矩可以把混合半径分布恢复到怎样的空间分辨率](43_photometric_moment_transport_resolution_and_noise_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -78,3 +81,5 @@
 第三十八章对光学薄球对称发光体推导 Abel 投影、唯一反演、边缘幂律及三维光度矩；第三十九章利用差分核绝对积分，求累积与局部反演的确定性噪声界，并证明 Hölder 类上的尖锐恢复误差阶。
 
 第四十章用均匀球混合刻画非增球对称发光率，推出中心亮度、全光度集中及半光度半径界；第四十一章利用凸下包络和凹上包络精确求固定二阶矩下的累计光度范围。
+
+第四十二章从均匀球的 Beta 投影乘积求全阶矩变换及完整矩唯一性，给两半径模型显式恢复；第四十三章证明精确有限矩的混合半径概率运输距离锐阶，构造正的有限差分匹配谱，并用正三角核逼近给逐矩噪声下的确定性运输上界。

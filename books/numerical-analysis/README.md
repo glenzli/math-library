@@ -181,6 +181,34 @@
 159. [第一百五十九章 每降一次乘积目标，只做一个短步校正](159_primal_dual_short_step_central_neighborhood.md)
 160. [第一百六十章 短步续算中，线性系统只需解到哪一位](160_inexact_short_step_scaled_forcing.md)
 
+161. [第一百六十一章 二阶锥的投影与三种曲率方向](161_lorentz_cone_projection_generalized_slopes.md)
+162. [第一百六十二章 二阶锥法映射的半光滑 Newton 法](162_lorentz_cone_normal_map_semismooth_newton.md)
+
+163. [第一百六十三章 半正定锥的投影与矩阵正部的导数](163_psd_projection_square_root_frechet_derivative.md)
+164. [第一百六十四章 零特征值上的矩阵方向导数](164_psd_projection_zero_eigenspace_directional_derivative.md)
+
+165. [第一百六十五章 用投影的方向模型计算非多面体平衡响应](165_projection_directional_model_general_vi_sensitivity.md)
+166. [第一百六十六章 半正定投影的谱平滑与正定中央路径](166_psd_spectral_smoothing_central_path_bias.md)
+
+167. [第一百六十七章 矩阵谱平滑中的曲率和续算步幅](167_matrix_smoothing_curvature_newton_continuation.md)
+168. [第一百六十八章 矩阵障碍方程的双侧缩放与正定步长](168_psd_barrier_direction_balanced_operator.md)
+
+169. [第一百六十九章 给两个非交换正定变量选出共同尺度](169_psd_primal_dual_congruence_scaling.md)
+170. [第一百七十章 非交换矩阵的短步：用对称残差控制中央邻域](170_psd_short_step_symmetrized_residual_neighborhood.md)
+
+171. [第一百七十一章 有线性等式的半正定中央路径是否存在](171_affine_constrained_psd_barrier_existence.md)
+172. [第一百七十二章 等式约束下的鞍点校正与保可行短步](172_psd_affine_feasible_short_step_saddle_system.md)
+173. [第一百七十三章 从中央路径恢复原问题的乘子](173_psd_affine_vi_limit_multipliers_and_bounds.md)
+174. [第一百七十四章 等式略有误差的半正定点怎样修复和认证](174_psd_affine_feasibility_repair_certificates.md)
+175. [第一百七十五章 已知暴露面时如何缩减半正定问题](175_psd_vi_exposed_face_compression.md)
+176. [第一百七十六章 严格可行性失效时的有限面约化证书](176_psd_finite_facial_reduction_certificate.md)
+177. [第一百七十七章 面约化次数怎样影响可行误差界](177_psd_facial_reduction_holder_error_bounds.md)
+178. [第一百七十八章 没有全尺寸严格可行点时怎样认证原解](178_psd_reduced_vi_residual_transfer_certificate.md)
+179. [第一百七十九章 Rayleigh–Ritz 残差到底能认证哪个特征值](179_symmetric_ritz_residual_spectral_certificates.md)
+180. [第一百八十章 用合同分解惯性计数认证特征值序号](180_certified_symmetric_inertia_bisection.md)
+181. [第一百八十一章 三项 Lanczos 递推与小矩阵 Ritz 残差](181_lanczos_krylov_ritz_residuals.md)
+182. [第一百八十二章 Chebyshev 多项式为何加速 Lanczos 极值收敛](182_lanczos_chebyshev_extreme_eigen_convergence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -340,3 +368,25 @@
 第一百五十七章建立障碍方程与法映射的线性方向等价及无逆平方根的原残差验收；第一百五十八章建立固定正障碍尺度的保正原始–对偶 Newton、紧的乘积邻域及最终完整步。
 
 第一百五十九章建立相对中央邻域内的一步短步续算与外层复杂度；第一百六十章建立允许小平衡和线性残差的短步不变量及内层停机证书。
+
+第一百六十一章建立二阶锥的投影、旋转方向斜率与边界方向导数；第一百六十二章建立曲线活动面的半光滑法映射 Newton、一致余量及锥顶精确性。
+
+第一百六十三章建立半正定投影、Sylvester 导数及曲率常数的谱隙依赖；第一百六十四章以无穷小正交变换建立零特征子空间方向导数、统一一阶预报余项，并给出临界锥投影反例。
+
+第一百六十五章建立非多面体平衡的投影方向响应方程及二阶预测认证；第一百六十六章建立非势半正定问题的谱平滑、正定中央路径及严格互补二阶偏差。
+
+第一百六十七章建立非交换矩阵谱平滑的统一二阶曲率及单步续算尺度；第一百六十八章建立矩阵障碍逆导数、逐谱对缩放与原线性残差无除法恢复及正定步长。
+
+第一百六十九章建立半正定原始–对偶的唯一正定合同缩放及冻结尺度校正；第一百七十章用非交换乘积的迹平方关系建立相对中央邻域的一步短步及外层复杂度。
+
+第一百七十一章建立严格可行仿射切片下非势半正定中央路径的存在唯一性与距离认证；第一百七十二章建立等式保可行鞍点校正、Schur 补强单调以及短步乘子消去。
+
+第一百七十三章利用严格可行参考点建立原半正定 VI 的乘子存在与全体原乘子的定量界，并区分原解唯一与乘子唯一；第一百七十四章建立最小范数等式误差校正、严格可行参考点修复与直接不可行残差认证。
+
+第一百七十五章建立半正定暴露面压缩、VI等距等价与近面距离认证，区分压缩与原问题的乘子；第一百七十六章证明非空切片的严格可行二择一及有限面约化，并给出多级暴露与弱不可行反例。
+
+第一百七十七章建立有限暴露链的可行误差Hölder指数、显式修复和任意链长的锐性反例；第一百七十八章建立压缩VI残差与乘子证书到原维数的传递、正交距离锐化，解释原残差小仍可能无法认证解的原因。
+
+第一百七十九章建立对称Rayleigh–Ritz残差、已认证谱隙的极值二阶界、多重集配对与子空间方向界；第一百八十章建立近似合同分解的稳定惯性计数、逆因子残差证书和有保护的谱序号二分。
+
+第一百八十一章建立对称Lanczos三项递推、精确Krylov不变子空间与单分量Ritz残差、浮点递推的保护性认证；第一百八十二章建立Chebyshev过滤、依赖谱隙和起始分量的极值收敛率，处理重根、提前停止与后验认证。

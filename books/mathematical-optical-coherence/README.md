@@ -42,6 +42,9 @@
 33. [第三十三章　sinc 积分算子的一串非整数谱权重，怎样组成一个整数计数的概率分布](33_sinc_fredholm_spectral_count_bernoulli_and_clt.md)
 34. [第三十四章　整数谱计数不仅有中心极限，单个整数的概率和较远尾部也能被定量](34_sinc_spectral_count_local_clt_and_moderate_deviation.md)
 
+35. [第三十五章　谱计数的 Gaussian 局部近似怎样加入第一个偏斜修正](35_bernoulli_spectral_count_local_edgeworth_expansion.md)
+36. [第三十六章　不只得到中偏差的指数率，还能求出谱计数远尾概率前面的乘法因子](36_tilted_lattice_saddlepoint_and_precise_tail_asymptotics.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -65,3 +68,5 @@
 第三十一章建立有限 Fourier 与 sinc、Legendre 扰动的共同模态，给出小参数谱首项；第三十二章证明共同谱分支的端点导数公式与严格递增性，核对小带宽对数导数和迹。
 
 第三十三章引入由 sinc 谱构造的独立 Bernoulli 整数计数与 Fredholm 行列式，证明对数涨落尺度中心极限；第三十四章用全频率特征函数界和指数倾斜证明统一局部中心极限与精确中偏差率。
+
+第三十五章利用 Bernoulli 因子的统一累积量四阶余项推导首个局部 Edgeworth 偏度修正与统一误差界；第三十六章以匹配整数均值的指数倾斜求局部鞍点和精确格点尾概率，区分中偏差指数率及乘法近似有效尺度。

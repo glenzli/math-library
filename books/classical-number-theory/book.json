@@ -524,6 +524,136 @@
       "file": "102_coprimality_graphs_and_prime_density_products.md"
     },
     {
+      "id": "higher-divisor-functions-and-logarithmic-averages",
+      "title": "第一百零三章　一个整数写成更多因子的乘积：每增加一维就多一重对数",
+      "file": "103_higher_divisor_functions_and_logarithmic_averages.md"
+    },
+    {
+      "id": "divisor-second-moment-and-square-supported-inversion",
+      "title": "第一百零四章　数约数的平方：为什么不是四重约数函数本身",
+      "file": "104_divisor_second_moment_and_square_supported_inversion.md"
+    },
+    {
+      "id": "dirichlet-series-partial-sums-and-poles",
+      "title": "第一百零五章　从部分和到极点：算术平均怎样决定 Dirichlet 级数的延拓",
+      "file": "105_dirichlet_series_partial_sums_and_poles.md"
+    },
+    {
+      "id": "nonnegative-dirichlet-series-and-landau-boundary",
+      "title": "第一百零六章　非负系数的 Dirichlet 级数：实轴收敛边界为什么一定是奇点",
+      "file": "106_nonnegative_dirichlet_series_and_landau_boundary.md"
+    },
+    {
+      "id": "periodic-bernoulli-remainders-and-zeta-negative-values",
+      "title": "第一百零七章　周期 Bernoulli 余项：把 zeta 函数延拓到左半平面",
+      "file": "107_periodic_bernoulli_remainders_and_zeta_negative_values.md"
+    },
+    {
+      "id": "periodic-bernoulli-fourier-and-zeta-even-values",
+      "title": "第一百零八章　Bernoulli 多项式的周期频谱：偶数阶 zeta 值怎样化成圆周率",
+      "file": "108_periodic_bernoulli_fourier_and_zeta_even_values.md"
+    },
+    {
+      "id": "hurwitz-zeta-shift-and-distribution",
+      "title": "第一百零九章　Hurwitz zeta：把倒数和的起点从一挪到任意正数",
+      "file": "109_hurwitz_zeta_shift_and_distribution.md"
+    },
+    {
+      "id": "character-l-values-via-generalized-bernoulli-numbers",
+      "title": "第一百一十章　Dirichlet L 函数的有限特殊值：把各条等差数列重新加权",
+      "file": "110_character_l_values_via_generalized_bernoulli_numbers.md"
+    },
+    {
+      "id": "gaussian-periodization-and-theta-transformation",
+      "title": "第一百一十一章　高斯函数的周期化：theta 求和怎样交换大小尺度",
+      "file": "111_gaussian_periodization_and_theta_transformation.md"
+    },
+    {
+      "id": "theta-mellin-and-completed-zeta-symmetry",
+      "title": "第一百一十二章　把 theta 的换尺度放进积分：完成 zeta 函数的对称方程",
+      "file": "112_theta_mellin_and_completed_zeta_symmetry.md"
+    },
+    {
+      "id": "primitive-character-gauss-transform-and-twisted-theta",
+      "title": "第一百一十三章　在高斯周期和上加特征权重：原始性如何排除多余频率",
+      "file": "113_primitive_character_gauss_transform_and_twisted_theta.md"
+    },
+    {
+      "id": "primitive-dirichlet-l-completed-functional-equations",
+      "title": "第一百一十四章　完成 Dirichlet L 函数：从带权 theta 交换得到函数方程",
+      "file": "114_primitive_dirichlet_l_completed_functional_equations.md"
+    },
+    {
+      "id": "all-character-products-and-landau-nonvanishing",
+      "title": "第一百一十五章　把所有特征的 L 函数乘在一起：非负系数怎样排除在一处的零点",
+      "file": "115_all_character_products_and_landau_nonvanishing.md"
+    },
+    {
+      "id": "prime-progressions-and-dirichlet-density",
+      "title": "第一百一十六章　素数在互素剩余类中的分布：Euler 对数怎样读取一条等差数列",
+      "file": "116_prime_progressions_and_dirichlet_density.md"
+    },
+    {
+      "id": "nonvanishing-on-one-line-and-mangoldt-series",
+      "title": "第一百一十七章　一条竖线上的非消失：怎样把素数问题化为对数导数的解析性",
+      "file": "117_nonvanishing_on_one_line_and_mangoldt_series.md"
+    },
+    {
+      "id": "newman-tauberian-and-prime-number-progressions",
+      "title": "第一百一十八章　从开邻域的解析性回到素数计数：Newman 的 Tauberian 引理",
+      "file": "118_newman_tauberian_and_prime_number_progressions.md"
+    },
+    {
+      "id": "progression-mertens-weighted-and-reciprocal-sums",
+      "title": "第一百一十九章　等差数列中的加权调和和：怎样保留线性主项以外的常数",
+      "file": "119_progression_mertens_weighted_and_reciprocal_sums.md"
+    },
+    {
+      "id": "mertens-abelian-constants-and-euler-products",
+      "title": "第一百二十章　素数和的两种截断方式：Mertens 常数、Abel 常数与局部 Euler 乘积",
+      "file": "120_mertens_abelian_constants_and_euler_products.md"
+    },
+    {
+      "id": "pythagorean-triples-and-rational-circle-points",
+      "title": "第一百二十一章　为什么所有勾股三元组都来自两个整数：平方分解与圆的有理参数",
+      "file": "121_pythagorean_triples_and_rational_circle_points.md"
+    },
+    {
+      "id": "pythagorean-triple-counting-and-angles",
+      "title": "第一百二十二章　斜边变大时勾股三元组怎样分布：带奇偶限制的本原格点",
+      "file": "122_pythagorean_triple_counting_and_angles.md"
+    },
+    {
+      "id": "fermat-infinite-descent-and-square-areas",
+      "title": "第一百二十三章　无穷递降：为什么整数直角三角形的面积不能是一个平方",
+      "file": "123_fermat_infinite_descent_and_square_areas.md"
+    },
+    {
+      "id": "congruent-numbers-and-rational-elliptic-models",
+      "title": "第一百二十四章　同余数问题：有理直角三角形、平方等差数列与椭圆曲线",
+      "file": "124_congruent_numbers_and_rational_elliptic_models.md"
+    },
+    {
+      "id": "numerical-semigroups-and-apery-residue-minima",
+      "title": "第一百二十五章　哪些数能用非负整数系数凑出来：数值半群的最小剩余代表",
+      "file": "125_numerical_semigroups_and_apery_residue_minima.md"
+    },
+    {
+      "id": "two-generator-frobenius-and-sylvester-sums",
+      "title": "第一百二十六章　只给两个互素的生成元：Frobenius 最大缺口与 Sylvester 对称性",
+      "file": "126_two_generator_frobenius_and_sylvester_sums.md"
+    },
+    {
+      "id": "finite-residue-sieves-and-selberg-square-weights",
+      "title": "第一百二十七章　避开指定素数的剩余类：Selberg 筛的平方权究竟怎样选",
+      "file": "127_finite_residue_sieves_and_selberg_square_weights.md"
+    },
+    {
+      "id": "selberg-sieve-twin-prime-upper-bound",
+      "title": "第一百二十八章　孪生素数为什么至多有平方对数的密度：Selberg 筛上界的一次完整应用",
+      "file": "128_selberg_sieve_twin_prime_upper_bound.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

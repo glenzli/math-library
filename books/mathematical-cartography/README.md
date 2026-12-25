@@ -43,6 +43,9 @@
 32. [第三十二章　随机大圆穿过球面图形的次数，为什么能给出边界长度](32_spherical_crofton_arc_crossing_and_convex_perimeter.md)
 33. [第三十三章　两个球面凸多边形随机转动后相交的概率，如何由面积和周长决定](33_spherical_convex_polygon_random_rotation_kinematic_formula.md)
 
+34. [第三十四章　当球面地图的区域不再凸时，随机相交公式为什么需要 Euler 特征](34_spherical_polyconvex_euler_valuation_and_kinematic_formula.md)
+35. [第三十五章　多个球面区域分别随机旋转，重叠概率和覆盖区域的平均拓扑怎样递推](35_independent_spherical_rotation_multiple_intersection_and_coverage.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -62,3 +65,5 @@
 第三十章研究开半球内球面凸多边形的极对偶与面积–周长交换；第三十一章证明光滑严格凸球面区域的唯一外法向管坐标、Steiner 外偏移面积及光滑极形公式。
 
 第三十二章由随机大圆的短弧相交概率证明 Crofton 长度与凸形对偶公式；第三十三章用均匀旋转的边对外角期望与 Gauss–Bonnet 求凸多边形相交的概率。
+
+第三十四章将球面凸多边形运动公式推广到有限凸片并集，借大圆截面定义延伸周长并用 Euler 特征容斥处理低维片；第三十五章用三量归一化的截断多项式乘法计算多个独立旋转的共同交、凸片共同相交概率及覆盖并集平均几何与拓扑量。

@@ -90,6 +90,42 @@
 66. [极小曲面碰到球壁时，坐标为什么变成通量模式](66_free_boundary_minimal_immersions_and_steklov_coordinates.md)
 67. [球内的临界悬链面，怎样让三个坐标都同为首个模式](67_critical_catenoid_and_explicit_steklov_spectrum.md)
 
+68. [已经垂直碰到球壁，为什么曲面仍可能不稳定](68_free_boundary_second_variation_and_equatorial_disk_index.md)
+69. [临界悬链面究竟有几个降低面积的方向](69_critical_catenoid_morse_index_and_rotation_fields.md)
+
+70. [平均曲率为零时，第二基本形式还能怎样变化](70_simons_identity_for_minimal_hypersurfaces.md)
+71. [曲率平方没有跨过一条界，整个曲面为什么只剩两种模型](71_minimal_spherical_hypersurface_curvature_gap_and_coverings.md)
+
+72. [第二基本形式的长度为何比它自身变化得更慢](72_refined_kato_inequality_and_minimal_surface_ricci_metric.md)
+73. [稳定性和体积增长合在一起，什么时候能逼出一张平面](73_stable_minimal_hypersurface_curvature_integrals_and_flatness.md)
+
+74. [以空间一点为中心量面积，为什么极小曲面的密度不会随半径下降](74_euclidean_minimal_volume_monotonicity_and_density_rigidity.md)
+75. [把比较球换成双曲球，体积单调性还能精确保持吗](75_hyperbolic_minimal_volume_and_bounded_mean_curvature_comparison.md)
+
+76. [怎样用两份复分析数据构造一张极小曲面](76_weierstrass_null_differentials_and_periods.md)
+77. [悬链面和螺旋面为什么有相同的局部尺子，却不是同一张曲面](77_enneper_catenoid_helicoid_and_associate_family.md)
+
+78. [把无限远压成几个点，极小曲面的端部怎样被极点控制](78_meromorphic_minimal_ends_completeness_and_total_curvature.md)
+79. [总曲率为 −4π 时，为什么只剩悬链面或 Enneper 曲面](79_end_order_formula_and_total_curvature_four_pi_classification.md)
+
+80. [不再要求曲面驻定，而让它沿平均曲率不断缩小](80_mean_curvature_flow_metric_evolution_and_shrinking_models.md)
+81. [一根闭合曲线越缩越短时，为什么所围面积反而匀速减少](81_curve_shortening_curvature_evolution_and_area_deficit.md)
+
+82. [运动中的第二基本形式怎样满足热方程](82_hypersurface_mean_curvature_flow_and_curvature_pinching.md)
+83. [在正在收缩的空间放置一个反向热核](83_backward_heat_kernel_monotonicity_and_gaussian_density.md)
+
+84. [图像平均曲率流的倾角是否会继续变陡](84_graphical_mean_curvature_flow_gradient_and_comparison.md)
+85. [两张互不接触的曲面为何不能碰到一起](85_hypersurface_avoidance_and_higher_codimension_counterexample.md)
+
+86. [让度量从内在曲率出发演化，体积与标量曲率怎样改变](86_ricci_flow_scalar_curvature_volume_and_normalization.md)
+87. [二维度量只改变比例时，为什么曲率会朝同一个负常数靠近](87_surface_ricci_flow_conformal_energy_and_negative_curvature.md)
+
+88. [为什么 Ricci 流看起来像热方程，却必须先处理坐标自由度](88_ricci_flow_principal_symbol_and_deturck_gauge.md)
+89. [不仅要知道曲率的和，还要知道每个方向怎样演化](89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md)
+
+90. [一个曲率张量第一次失去非负性时，可以选择哪个方向来比较](90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md)
+91. [三维截面曲率的三个主分量能否一起保持非负](91_three_dimensional_sectional_curvature_operator_and_preservation.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -148,3 +184,27 @@
 第六十四、六十五章以向量 Laplace 算子建立 Takahashi 极小浸入判据并区分一般调和映射；再用多重特征值分裂和平方凸包证明首个谱乘积的保角一阶极大条件，辨析调和性与浸入性。
 
 第六十六、六十七章由面积第一变分得到自由边界条件，将极小浸入坐标接入 Steklov 问题；再直接计算临界悬链面的首谱、三重性、尺度关系和多重覆盖反例。
+
+第六十八、六十九章导出球内双侧自由边界极小超曲面的二阶面积型与 Robin 谱，用调和分解数出赤道圆盘的指标和零度，再用区间正解分解精确计算临界悬链面的指标四、零度二及固定边缘的区别。
+
+第七十、七十一章从 Codazzi、Gauss 和张量导数交换直接推导极小超曲面的 Simons 恒等式，以闭合球面中的曲率夹逼推出平行形算子、赤道与球面乘积的全局像及有限覆盖，区分局部刚性与嵌入性。
+
+第七十二、七十三章从 Codazzi 的全对称与迹零结构证明精细 Kato 锐系数及二维 Ricci 局部平坦化，随后以稳定性、正则化和截断给出高次曲率积分界，证明内在 Euclidean 体积增长下维数不超过五的平坦性，并应用于整张极小图像。
+
+第七十四、七十五章从余面积与径向散度证明 Euclidean 极小浸入的体积分数精确单调式、重数密度及密度一刚性，继而推导有界平均曲率的局部指数校正与双曲模型体积比较，区分多项式和指数增长。
+
+第七十六、七十七章由保角调和条件推导 Weierstrass 空向量形式、极点阶数与实部周期、Gauss 法向和总曲率计算，再以 Enneper 自交与悬链面—螺旋面共轭族说明局部等距和全局闭合的区别。
+
+第七十八、第七十九章在明确的亚纯紧化模型内给出端阶数完备判据、实周期排除单极点、总曲率次数和典范除子约束，完整推出总曲率 −4π 时的 Enneper 与悬链面两种数据以及端部通量平衡。
+
+第八十、第八十一章从平均曲率迹向量导出运动度量、体积耗散、包围球及图像方程，再从弧长算子的交换子建立平面曲线的曲率演化、长度与面积变化、等周亏量的耗散和等号刚性，明确演化恒等式与全局存在定理的边界。
+
+第八十二、第八十三章由运动度量和非极小 Simons 公式推出形算子热演化、迹与平方及相对曲率夹逼，继而从反向热核导出 Huisken 加权面积平方耗散、精确自收缩等号、加权观测量与光滑终点重数极限。
+
+第八十四、第八十五章由法向热演化和固定图像坐标的漂移抵消建立周期图像梯度、比较及一维耗散估计；再从最近点对同步切变分证明紧闭同维超曲面的距离不减，展示收缩球屏障及两个正交平面圆的高余维精确反例。
+
+第八十六、第八十七章回接 Ricci 孤子与 Perelman 能量章节，以标量曲率最大原理及体积比较奠定内在度量的演化基础，构造 Einstein 积模型和固定体积换时归一化；进而在闭曲面共形类内证明能量方差耗散、负曲率双 ODE 比较及长期光滑条件下的定量收敛与弱极限。
+
+第八十八、第八十九章从联络变分读出 Ricci 流主符号、纯坐标退化核、DeTurck 正 Lie 修正及单向拉回；再计算完整 Ricci 张量及自伴算子演化和平方范数，核对维数二、Einstein 模型及三维零特征值的纯代数锥边界反应。
+
+第九十、第九十一章证明协变张量首次零方向的局部试验原理，进而保持三维非负 Ricci 和相对标量夹逼及严格正下界；用曲率算子多项式反应证明非负截面保持、圆球锐下界，辨析纯反应 ODE 夹逼与真实张量扩散问题。

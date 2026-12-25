@@ -189,6 +189,16 @@
       "title": "第三十五章　从数量越来越多的等能模式中寻找占据最多的那个，它到底会有多大"
     },
     {
+      "id": "nonuniform-bose-conditional-geometric-local-equivalence",
+      "file": "36_nonuniform_bose_conditional_geometric_local_equivalence.md",
+      "title": "第三十六章　模式能量不再完全相同时，固定总粒子数的 Bose 占据何时仍近似独立几何律"
+    },
+    {
+      "id": "canonical-bose-empirical-conditional-gaussian-fluctuations",
+      "file": "37_canonical_bose_empirical_conditional_gaussian_fluctuations.md",
+      "title": "第三十七章　固定总粒子数的约束在中心极限尺度上 扣去多少占据涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2251,3 +2251,85 @@ $D=\{1,2\}$，每点度为二，所以 $P_D=\begin{pmatrix}0&1/2\\1/2&0\end{pmat
 块矩阵 $L_{DD}=\begin{pmatrix}L_{UU}&L_{UR}\\L_{RU}&L_{RR}\end{pmatrix}$ 左乘 $\begin{pmatrix}I&0\\-L_{RU}L_{UU}^{-1}&I\end{pmatrix}$，后者行列式为一，得到块上三角矩阵，对角块为 $L_{UU}$、$L_{RR}-L_{RU}L_{UU}^{-1}L_{UR}=S_{RR}$。乘积行列式即所求。原零边界归一化常数 $(2\pi/\beta)^{|D|/2}(\det L_{DD})^{-1/2}$，由 (47.6) 边际中消去内部的因子 $(2\pi/\beta)^{|U|/2}(\det L_{UU})^{-1/2}$；剩余归一化常数之商为 $(2\pi/\beta)^{|R|/2}(\det S_{RR})^{-1/2}$，正是保留 Gaussian 的积分常数。
 
 </div>
+
+
+## 第四十八章习题解答
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+每棵生成树正好删掉一条边，权重分别为 $ab,ac,bc$，故 $\tau=ab+ac+bc$。设边 $a$ 连接顶点 $1,2$，边 $b$ 连接 $2,3$，边 $c$ 连接 $1,3$，锚定顶点 $3$。则
+$$
+ \widehat L=\begin{pmatrix}a+c&-a\\-a&a+b\end{pmatrix},\qquad
+ \det\widehat L=(a+c)(a+b)-a^2=ab+ac+bc.
+$$
+与组合计数一致。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+生成树必须恰取一条边，故 $\tau=\sum_iw_i$、$p_i=w_i/\sum_jw_j$。锚定一个顶点后仅剩一个高度变量，$\widehat L=[\sum_iw_i]$，Gaussian 方差为 $1/(\beta\sum_i w_i)$，边差平方期望也为此值。乘 $\beta w_i$ 就得到所求 $p_i$。有效电阻是 $1/\sum_iw_i$，因为平行边构成的约化二次型具有这一系数的倒数。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+约化矩阵为 $nI_{n-1}-\mathbf1_{n-1}\mathbf1_{n-1}^{\mathsf T}$。在常数向量上本征值是 $n-(n-1)=1$，在正交空间中本征值为 $n$、重数 $n-2$。因此 $\tau(K_n)=n^{n-2}$（$n=2$ 时也成立）。完全图的所有边对称，而任一树有 $n-1$ 条边，共 $n(n-1)/2$ 个等概率边，故 $p_e=(n-1)/(n(n-1)/2)=2/n$。这也由 (48.6) 得出。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+四边形的四棵树各删去一条边，等概率，因此指定边以概率 $p_e=3/4$ 被包含。改权 $\rho=3$ 后，由 (48.8) 得
+$$
+ p_e(3)=\frac{9/4}{1+2(3/4)}=\frac9{10},
+ \qquad
+ \frac{Z_{\rm G}(\beta,w_3)}{Z_{\rm G}(\beta,w)}
+ =\big(1+2(3/4)\big)^{-1/2}=\sqrt{2/5}.
+$$
+也可直接检查改权后四树的权重变成三棵权重三和一棵权重一，总和十。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+每棵树恰有 $n-1$ 条边，所以新权重乘积全都同时乘 $\rho^{n-1}$，从而 $\tau_\rho/\tau=\rho^{n-1}$，归一化概率法完全不变。Gaussian 积分中 $\widehat L$ 变为 $\rho\widehat L$，作 $h'=\sqrt\rho\,h$，Jacobian 为 $\rho^{-(n-1)/2}$，所以 $Z_{{\rm G},\rho}/Z_{\rm G}=\rho^{-(n-1)/2}$，与 (48.3) 中行列式的比例一致。
+
+</div>
+
+## 第四十九章习题解答
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+设对角矩阵 $D$ 在反转边对应位置取 $-1$，其余取 $+1$。则 $A'=DA$，有 $(A')^{\mathsf T}A'=A^{\mathsf T}A$，所以 $K'=DKD$。于是 $K'_{SS}=D_S K_{SS} D_S$，行列式乘以 $(\det D_S)^2=1$；单边对角元保持不变，非对角元只乘以两个符号。故其平方不变，(49.4) 也与取向无关。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+三角形三棵树等概率，各包含两条边，故每条边概率 $2/3$；两指定边共同出现只可能恰为这两边的树，概率 $1/3$。协方差为 $1/3-4/9=-1/9$，所以 $K_{ef}^2=1/9$。压缩矩阵的两个对角元均为 $2/3$，非对角元绝对值 $1/3$，特征值即 $1,1/3$。因此 $N_S$ 与 $1+\operatorname{Bernoulli}(1/3)$ 同分布，$\Pr(N_S=1)=2/3,\Pr(N_S=2)=1/3$，与直接组合枚举一致。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+同时增加全部对数边权同一个量 $t$，所有树乘同一个因子 $e^{t(n-1)}$，所以其概率法及 $p_e$ 均不变。沿该方向求导给 $\sum_f\partial p_e/\partial\log w_f=0$。另一方面用 (49.6)，
+$$
+ \sum_f\frac{\partial p_e}{\partial\log w_f}
+ =\operatorname{Cov}(I_e,\sum_f I_f)=\operatorname{Cov}(I_e,n-1)=0.
+$$
+两者是尺度对称性与固定配置基数的不同表述。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+四条边中随机均匀删去一条。删去指定的两条中的一条时 $N_S=1$，概率 $1/2$；删去另两条中的一条时 $N_S=2$，概率 $1/2$。故均值 $3/2$、方差 $1/4$。删去 $S$ 后剩余两条相邻边，组成一个三顶点分量和一个孤立点，所以 $c(E\setminus S)=2$，谱中参数一的重数为一。$S$ 本身同样构成三顶点分量和孤立点，$n-c(S)=2$，故两个参数均正、无零。由迹等于均值 $3/2$，余下参数为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+每条桥属于每棵树，因此 $N_S=|S|$ 恒定、方差零。压缩 $K_{SS}$ 半正定且不超过 $I$，迹已经等于 $|S|$，所以其所有特征值都为一，即 $K_{SS}=I$。若 $S$ 是一棵树而原图还有另一条边 $f\notin S$，将 $f$ 加入树会形成一个圈（平行边也可以形成长度二圈）。移除圈中一条原树边即可得到不同生成树，其在 $S$ 中的边数小于 $|S|$，且该树概率严格正。若压缩谱所有参数等于一则 $N_S=|S|$ 恒等，矛盾，所以必有参数严格小于一。
+
+</div>

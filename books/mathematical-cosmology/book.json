@@ -209,6 +209,16 @@
       "title": "第三十九章　单一球谐角阶的幅度波动与超阈面积，怎样从同一个随机能量中分离"
     },
     {
+      "id": "spherical-level-length-conditioned-radial-energy-and-variance",
+      "file": "40_spherical_level_length_conditioned_radial_energy_and_variance.md",
+      "title": "第四十章　给定一张单角阶随机天空图的总能量后，等值线的平均长度还怎样变化"
+    },
+    {
+      "id": "spherical-level-length-second-order-spectral-energy-projection",
+      "file": "41_spherical_level_length_second_order_spectral_energy_projection.md",
+      "title": "第四十一章　改变不同角谱块的能量会怎样改变长短，等值线长度的二次 Gaussian 投影能否精确求出"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

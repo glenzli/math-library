@@ -2100,3 +2100,114 @@ $$
 归一后一阶场为 $\widetilde Z(n)=\sqrt3\,U\cdot n$（可作确定旋转坐标变换）。对任意 $U$，$U\cdot n$ 在均匀球面点上都均匀分布于 $[-1,1]$，故 $\widetilde A_a$ 恒为 $Q_3(a/\sqrt3)$，在 $a=1$ 时为 $(1-1/\sqrt3)/2$。单点分布不再是标准正态，而是 $[-\sqrt3,\sqrt3]$ 上均匀。从尾部可见差别：$a\ge\sqrt3$ 时它恒为零，可是有限 $a$ 的标准正态尾概率 $Q(a)>0$。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+对于 $S^{d-2}$ 上均匀向量，第一坐标密度是 $\Gamma((d-1)/2)[\sqrt\pi\,\Gamma((d-2)/2)]^{-1}(1-v^2)^{(d-4)/2}$。求绝对值均值时，
+$$
+ 2\int_0^1 v(1-v^2)^{(d-4)/2}dv=\frac2{d-2}.
+$$
+使用 $\Gamma(d/2)=((d-2)/2)\Gamma((d-2)/2)$，得到 (40.3)。条件于 $U_1=v$，第二坐标是 $\sqrt{1-v^2}$ 乘该坐标，故
+$$
+ f_d(v)\mathbb E(|U_2|\mid U_1=v)
+ =\frac{\Gamma(d/2)}{\sqrt\pi\,\Gamma((d-1)/2)}
+   (1-v^2)^{(d-3)/2}\sqrt{1-v^2}
+   \frac{\Gamma((d-1)/2)}{\sqrt\pi\,\Gamma(d/2)}
+ =\frac{(1-v^2)^{(d-2)/2}}\pi .
+$$
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+给定 $R=r$，一阶场沿系数方向的物理球面坐标为 $u/r$。若 $u=r/2$，纬圈的欧氏半径 $\sqrt{1-1/4}=\sqrt3/2$，长度 $\pi\sqrt3$；若 $u=0$，为大圆长度 $2\pi$。$\ell=1$ 给 $w=1,d=3$，(40.6) 的函数值正是这两个数。这里按给定半径计算指定阈值的函数值，并不是在随机 $R$ 上用固定阈值的正则性定理处理任意随机阈值。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$\ell=2$ 时 $d=5,w=3$。按实际能量归一化的均值由 (40.7) 为
+$$
+ \mathbb E\widehat\Lambda_1
+ =2\pi\sqrt3(1-1/5)^{3/2}=2\pi\sqrt3(4/5)^{3/2}.
+$$
+原标准 Gaussian 场的均值为 $2\pi\sqrt3 e^{-1/2}$。由于 $(4/5)^{3/2}\approx0.716>e^{-1/2}\approx0.607$，在此有限角阶和阈值上归一化后平均长度更大。该比较不宣称对任意阈值都同方向。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+使用 $\mathbb ES=d,\ \mathbb ES^2=d(d+2),\ \mathbb ES^3=d(d+2)(d+4),\ \mathbb ES^4=d(d+2)(d+4)(d+6)$，有
+$$
+ \mathbb E(S-d)^4
+ =\mathbb ES^4-4d\mathbb ES^3+6d^2\mathbb ES^2-4d^3\mathbb ES+d^4
+ =12d^2+48d.
+$$
+由 Markov 不等式，
+$$
+ \Pr(|S-d|>d/2)\le 16(12d^2+48d)/d^4
+                     =192/d^2+768/d^3.
+$$
+对于很小的 $d$ 可再与一取最小；大 $d$ 时为 $O(d^{-2})$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+零阈值等值集为 $\{n:RU\cdot e(n)=0\}$。几乎必然 $R>0$，所以它与 $\{n:U\cdot e(n)=0\}$ 完全相同，长度是 $U$ 的函数。因为 $U$ 与 $R$ 独立，零线长度与 $R$ 也独立，因而条件均值为常数是真。反之只有条件均值为常数一般不足以推出独立，因为不同条件分布可以具有相同均值和不同方差。在非零阈值下等值集条件为 $U\cdot e(n)=u/R$，同时依赖方向与半径；(40.6) 给的是条件均值，除特别情况外不能替代完整条件分布。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+原密度为 $(2\pi)^{-d_j/2}e^{-|g|^2/2}$，尺度改为 $e^t$ 后的密度为
+$(2\pi)^{-d_j/2}e^{-d_jt}e^{-e^{-2t}|g|^2/2}$。相除得到正文的 $\rho_t=e^{-d_jt}\exp[(1-e^{-2t})|g|^2/2]$。求对数导数为 $-d_j+e^{-2t}|g|^2$，且 $\rho_0=1$，故 $\rho'_0=|g|^2-d_j$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+共同放缩时 $v(t)=e^{2t}v$、$w(t)=e^{2t}w$，因此 $w(t)/v(t)$ 不变，平均长度为
+$L(t)=2\pi\sqrt{w/v}\exp[-e^{-2t}u^2/(2v)]$。对 $t=0$ 求导得 $L'(0)=L_u u^2/v$。另一方面这等于各个块方差尺度导数之和 $L_u\sum_j B_j(u)$，核对 (41.5)。若 $u=0$，均值不变；甚至样本零等值集也不变，故共同方向取消不只是一阶近似。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$\ell=2$ 给 $d_2=5$、$w/v=3$，且 $v=1,u=1$。所以 $L_1=2\pi\sqrt3 e^{-1/2}$、$B_2(1)=1$。完整二次投影是 $L_1 W_2/(2d_2)=\pi\sqrt3 e^{-1/2} W_2/5$，方差下界为
+$$
+ \operatorname{Var}(\Lambda_1)\ge L_1^2/(2d_2)
+    = \frac{6\pi^2}{5e}.
+$$
+这里 $W_2$ 表示角阶二的中心能量，而非第四阶能量多项式。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$d_1=3,d_2=5$，故 $v_1/v=3/8,v_2/v=5/8$。$w_1/v_1=1,w_2/v_2=3$，所以 $w/v=(3+15)/8=9/4$，并且 $w_1/w=1/6,w_2/w=5/6$。因此
+$$
+ B_1(0)=1/6-3/8=-5/24,\qquad B_2(0)=5/6-5/8=5/24.
+$$
+$L_0=3\pi$，代 (41.4) 得方差下界
+$$
+ (3\pi)^2(25/576)(1/6+1/10)=5\pi^2/48.
+$$
+两个响应系数恰互相抵消，但各自平方为正。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+取标准实一阶球谐基的一次坐标形式，场可写为 $X(n)=A+B\cdot n$，其中 $A$ 是中心正态随机常数，$B$ 是独立的非退化三维各向同性 Gaussian 向量（在 $C_0=C_1=C$ 的归一化中，$A=\sqrt{C/(4\pi)}G_0$，$B=\sqrt{3C/(4\pi)}(G_1,G_2,G_3)$）。若 $|A|<|B|$，零等值线为纬圈，其半径是 $\sqrt{1-A^2/|B|^2}$，长度
+$$
+ \Lambda_0=2\pi\sqrt{1-A^2/|B|^2}.
+$$
+若 $|A|>|B|$ 没有零线，长度为零；等号的情况概率为零。独立非退化系数使 $|A|<|B|$ 与 $|A|>|B|$ 都有正概率，因此长度并非几乎必然的同一常数，与例题41.5的严格正方差下界一致。
+
+</div>

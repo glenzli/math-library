@@ -47,6 +47,9 @@
 38. [第三十八章　同一张球面随机图在不同阈值上的面积变化，哪些部分是共同的](38_spherical_excursion_area_cross_threshold_covariance_and_parity.md)
 39. [第三十九章　单一球谐角阶的幅度波动与超阈面积，怎样从同一个随机能量中分离](39_single_degree_spherical_area_energy_conditioning.md)
 
+40. [第四十章　给定一张单角阶随机天空图的总能量后，等值线的平均长度还怎样变化](40_spherical_level_length_conditioned_radial_energy_and_variance.md)
+41. [第四十一章　改变不同角谱块的能量会怎样改变长短，等值线长度的二次 Gaussian 投影能否精确求出](41_spherical_level_length_second_order_spectral_energy_projection.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +83,5 @@
 第三十六章对有限球谐 Gaussian 随机场证明正则等值集、大圆穿越与 Crofton 期望长度；第三十七章求超阈面积的 Hermite 方差级数、低阶角谱项、零阈反正弦公式与纯奇角阶半面积约束。
 
 第三十八章计算球面随机面积的跨阈值协方差、按奇偶 Hermite 阶分解并恢复积分矩；第三十九章固定单角阶能量求超阈面积条件均值、径向正交投影和固定能量归一化。
+
+第四十章由单角阶系数球面条件坐标及 Crofton 计算给定总能量的等值线平均长度及径向方差首项；第四十一章用各有效角谱块 Gaussian 密度尺度导数求长度与能量的协方差，证明完整二次投影并给出零阈值取消判据。

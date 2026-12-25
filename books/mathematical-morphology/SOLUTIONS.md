@@ -1887,3 +1887,91 @@ $T_N=\frac14\sum_{m=1}^N1/[m(m+1)]=\frac14\sum_{m=1}^N(1/m-1/(m+1))=\frac14(1-1/
 中心在原点时 $-K=K$，故 $K^\#=K$，面积收益零。若与同周长圆盘距离为零，两个紧凸集相同，与非圆矛盾。例如 $h=r+a\cos2\theta$，$0<|a|<r/3$，其曲率半径 $r-3a\cos2\theta>0$，为严格凸支撑函数；支撑函数具有 $\pi$ 周期中心对称，中心对称化不变，但同周长圆盘的支撑函数为常数 $r$，到它距离 $|a|>0$。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+若两个不同中心 $c_1,c_2$ 均以最小半径 $R$ 包围所有点，则对任一 $x$ 有
+$$
+ |x-(c_1+c_2)/2|^2
+ =\tfrac12(|x-c_1|^2+|x-c_2|^2)-|c_1-c_2|^2/4
+ \le R^2-|c_1-c_2|^2/4 .
+$$
+因两中心不同，右侧严格小于 $R^2$，中点产生更小包围半径，矛盾。若集合退化为单点 $x$，最小半径为零，只能以该点本身为中心，仍唯一。上述不等式若假设两个不同的零半径中心，会给非负平方量的负上界，也立即矛盾。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+正三角形高为 $\sqrt3 d/2$，其重心即外心，外接半径为高的 $2/3$，即 $d/\sqrt3$。三个顶点都在该圆上，而且以各 $1/3$ 权重的凸组合为外心，满足第42.1节的接触平衡充分条件；故这个圆是最小包围圆。与 (42.3) 上界相等。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+由紧性有两点 $x,y$ 达到直径 $d$。设最小外接中心为 $c$，则 $d=|x-y|\le|x-c|+|y-c|\le 2R=d$。各不等式都取等号，因此 $|x-c|=|y-c|=R$ 且 $c$ 位于线段 $xy$ 上，即两点对径接触。反向若一包围圆有对径接触点，直径不小于其两倍半径，也不大于它，故已经取得下界。任何含有这对点且包含于该圆的紧凸集均可有此性质，例如由对径两点和另外一个非共线内部点构成的三角形，显然不必是圆盘。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+由 (42.6)，
+$$
+ 1\le R\le 2/\sqrt3,\qquad 2-2/\sqrt3\le r_{\rm in}\le1.
+$$
+最优同宽圆盘半径为一，最小最大支撑偏差等于 $R-1$，最多 $2/\sqrt3-1$（约 $0.1547$）。共同内外圆中心来自等宽互补关系。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+在最小外接中心处，所有支撑值满足 $w-R\le h_{K-c_*}(n)\le R$；由定理42.3 极小支撑值就是内切半径 $r_{\rm in}=w-R$。故内外同心圆的径向间隔为 $R-r_{\rm in}=2R-w$。若厚度为零，则所有支撑值恒为 $R=w/2$，由支撑函数唯一决定凸体，$K$ 恰为以 $c_*$ 为中心、半径 $w/2$ 的圆盘。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+置 $F(\theta)=h(\theta)+h(\theta+\pi)-w$，由 $\varrho=h+h''$ 和曲率半径互补条件得 $F+F''=0$。其周期解为 $A\cos\theta+B\sin\theta$，但定义直接给 $F(\theta+\pi)=F(\theta)$，而一次谐波在加 $\pi$ 后变号，故 $F=-F$，只能恒零。所以 $h(\theta)+h(\theta+\pi)=w$，凸体等宽。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+因正偶阶系数为零且剩余有效阶 $j\ge3$ 均为奇数，
+$$
+ \begin{split}
+ D&=\frac\pi2\sum (j^2-1)(a_j^2+b_j^2)\\
+   &\le\frac\pi{16}\sum (j^2-1)^2(a_j^2+b_j^2)
+       \le \pi r_0^2/8.
+ \end{split}
+$$
+故 $A=\pi r_0^2-D\ge7\pi r_0^2/8=7\pi w^2/32$。第一步取等需非零高次系数仅出现于 $j=3$，第二步需要 $|\varrho-r_0|$ 几乎处处等于 $r_0$。正曲率半径光滑类中第二条件不成立；即使考虑极限逼近，还需要证明这些要求能共同逼近，不能从各自的代数估计自动推出下界最优。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+面积是 $(\pi-\sqrt3)/2$，外半径 $1/\sqrt3$、内半径 $1-1/\sqrt3$。最佳同宽圆盘为以外接中心为圆心、半径 $1/2$ 的圆盘，Hausdorff 距离 $1/\sqrt3-1/2$。这恰达到定理42.3 的外半径上界、内半径下界以及 (42.7) 的 Hausdorff 上界。其面积约为 $0.7048$，而本章面积下界为 $7\pi/32$，两者不同；不能拿该普遍下界当成这一面积的精确值。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+卷积支撑 $\widetilde h_\epsilon$ 本身属于凸体，且光滑使 $\widetilde h_\epsilon+\widetilde h_\epsilon''\ge0$，宽度为 $w$。同宽圆盘支撑为 $r_0=w/2$，所以加权后的曲率半径为
+$(1-\epsilon)(\widetilde h_\epsilon+\widetilde h_\epsilon'')+\epsilon r_0>0$，而宽度为 $(1-\epsilon)w+\epsilon(2r_0)=w$。若加入的圆盘半径是 $w$ 而非 $w/2$，则宽度成为 $(1-\epsilon)w+2\epsilon w=(1+\epsilon)w$，不再严格保持原宽度。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+若 $d_H(K,H)\le\delta$，则 $K\subset H+\delta B_1$、$H\subset K+\delta B_1$。由两者周长均为 $\pi w$（Barbier 公式），Steiner 公式给
+$$
+ |A(K)-A(H)|\le\pi w\delta+\pi\delta^2.
+$$
+若以 $H$ 的最小包围圆为中心扩大 $\delta$，即可包住 $K$，所以 $R(K)\le R(H)+\delta$；交换两者得到 $|R(K)-R(H)|\le\delta$。等宽体内外半径和均为 $w$，故 $|r_{\rm in}(K)-r_{\rm in}(H)|=|R(K)-R(H)|\le\delta$。
+
+</div>
