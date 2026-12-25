@@ -51,6 +51,7 @@
 39. [怎样让体积与极体积相乘以后，不再偏爱任何坐标轴](39_affine_volume_products_of_simplices_and_parallelotopes.md)
 40. [扩展 Catalan 排列与圆间隙计数](40_extended_catalan_arrangements_and_circular_gaps.md)
 41. [扩展 Shi 排列与循环下降](41_extended_shi_arrangements_and_cyclic_descents.md)
+42. [分别伸缩几个凸体，体积怎样形成一个多项式](42_minkowski_volume_polynomial_and_mixed_volumes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -58,7 +59,7 @@
 
 与优化卷的凸函数、组合图论及数学分析中的紧性相互补充。
 
-第八、九章从支撑不等式建立极体、对偶面格和顶点图形。第十、十一章研究 Minkowski 和下的体积与平行外层；第十二、十三章导出平面混合面积、法向测度与各向异性等周不等式的等号判定；往更高维可接着研究一般混合体积，组合方向亦可从中心点走向弱 ε 网和分数 Helly 定理。
+第八、九章从支撑不等式建立极体、对偶面格和顶点图形。第十、十一章研究 Minkowski 和下的体积与平行外层。第十二、十三章导出平面混合面积、法向测度与各向异性等周不等式的等号判定。[第四十二章](42_minkowski_volume_polynomial_and_mixed_volumes.md)从多面体共同支撑面的降维计算建立一般维数的混合体积，并把平行外层的系数与混合面积接到同一个公式。在组合方向，可从中心点继续读分数 Helly 定理和弱 $\varepsilon$ 网。
 
 第十四章识别三维二阶外层系数的棱角、曲率与平均宽度表达；第十五章证明内在体积的估值及环境嵌入不变性，并给出平均宽度固定时的体积上界。
 

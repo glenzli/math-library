@@ -229,6 +229,11 @@
       "file": "41_extended_shi_arrangements_and_cyclic_descents.md"
     },
     {
+      "id": "minkowski-volume-polynomial-and-mixed-volumes",
+      "title": "第四十二章　分别伸缩几个凸体，体积怎样形成一个多项式",
+      "file": "42_minkowski_volume_polynomial_and_mixed_volumes.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1945,3 +1945,59 @@ $q[\binom{N+2}3+4\binom{N+1}3+\binom N3]$。括号是 Worpitzky 求和，也能�
 若从 $2$ 顺时针到 $3$ 的短弧长二，则 $x_2-x_3=-2$（模足够大的 $q$），不在禁止区间 $\{-1,0,1,2\}$。若从 $3$ 到 $2$ 的短弧长二，则同一对标签的差 $x_2-x_3=2$，已被禁止。Catalan 两方向都禁长二，统一要求至少三步；在 Shi 里对上升的标签套用该阈值会无端漏算合格占位。
 
 </div>
+
+## 第四十二章
+
+[返回第四十二章](42_minkowski_volume_polynomial_and_mixed_volumes.md)
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 和集是盒子 $\prod_{j=1}^d[0,t_j]$ 在线性映射 $(s_1,\ldots,s_d)\mapsto\sum_j s_jv_j$ 下的像。若 $v_j$ 线性无关，体积按雅可比的绝对值缩放，得到 $|\det(v_1,\ldots,v_d)|\,t_1\cdots t_d$。若它们线性相关，和集落在真线性子空间内，体积与行列式都是零。即使某个 $t_j=0$，公式也给出零体积。除以 $d!$ 可得 $V(K_1,\ldots,K_d)=|\det(v_1,\ldots,v_d)|/d!$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 体积为 $(s+at)(s+bt)(s+ct)$。其中 $s^2t$ 系数是 $a+b+c$，$st^2$ 系数是 $ab+bc+ca$。于是 $V(C,C,R)=(a+b+c)/3$，$V(C,R,R)=(ab+bc+ca)/3$。选 $a=2,b=1,c=1/2$，则 $abc=1$，因此两盒体积相同，而 $V(C,C,R)=7/6$，大于 $V(C,C,C)=1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 对固定的 $y=(x_2,\ldots,x_d)$，切片非空当且仅当 $y_i\ge0$ 且 $\sum_i y_i\le s$。原切片的纵向长度为 $s-\sum_i y_i$。加上 $tI$ 后，投影区域不变，每条非空切片增加长度 $t$。这片 $(d-1)$ 维单纯形的体积为 $s^{d-1}/(d-1)!$，而原单纯形体积为 $s^d/d!$。积分给出
+
+$$
+\operatorname{vol}_d(s\Delta+tI)=\frac{s^d}{d!}+\frac{ts^{d-1}}{(d-1)!}.
+$$
+
+由 (42.4)，$ts^{d-1}$ 的系数等于 $d\,V(\Delta[d-1],I)$，所以所求混合体积为 $1/d!$。当 $s=0$，和集只是一条线段，在 $d\ge2$ 时体积为零，公式也给零。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 到立方体的最近点逐坐标由截到 $[0,1]$ 得到。最近点落在某个面的内部时，外层沿法向是一段长 $t$ 的直柱，所以六面共贡献 $6t$。落在棱的内部时，横截面是半径 $t$ 的四分之一圆盘，一根棱长为一，十二根贡献 $12\pi t^2/4=3\pi t^2$。落在顶点时，各点的外层是球的八分之一，八个顶点贡献完整球体积 $4\pi t^3/3$。合上原立方体的体积一，得
+
+$$
+\operatorname{vol}_3(C+tB_3)=1+6t+3\pi t^2+\frac{4\pi}{3}t^3.
+$$
+
+一次、二次系数分别为 $3V(C,C,B_3)$ 与 $3V(C,B_3,B_3)$，所以这两个混合体积依次为 $2,\pi$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 将体积三元多项式记作 $p(s,t,u)$。把三个变量分别取 $0$ 或 $1$，以三次有限差分取值。任何缺一个变量的单项会因该变量为 $0,1$ 的两份贡献相消。齐次三次项中唯一同时含三个变量的是 $stu$，于是
+
+$$
+\begin{aligned}
+6V(K,L,M)={}&\operatorname{vol}_3(K+L+M)
+-\operatorname{vol}_3(K+L)-\operatorname{vol}_3(K+M)-\operatorname{vol}_3(L+M)\\
+&+\operatorname{vol}_3(K)+\operatorname{vol}_3(L)+\operatorname{vol}_3(M).
+\end{aligned}
+$$
+
+$p(0,0,0)$ 为零。若 $M=\{m\}$，在和中加入它只作平移，含 $M$ 和去掉 $M$ 的对应体积相等，它自己的三维体积为零。所有项抵消，所以混合体积为零。
+
+</div>
