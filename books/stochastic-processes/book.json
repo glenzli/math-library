@@ -254,6 +254,21 @@
       "title": "第四十八章　离读数窗口的边界越远，判断有多稳"
     },
     {
+      "id": "countable-chain-recurrence-and-invariant-probability",
+      "file": "49_countable_chain_recurrence_and_invariant_probability.md",
+      "title": "第四十九章　走得回来，多久才回来"
+    },
+    {
+      "id": "regenerative-ergodicity-and-periodicity",
+      "file": "50_regenerative_ergodicity_and_periodicity.md",
+      "title": "第五十章　长时间平均和很晚时刻的分布"
+    },
+    {
+      "id": "countable-jump-chains-and-nonexplosion",
+      "file": "51_countable_jump_chains_and_nonexplosion.md",
+      "title": "第五十一章　每一跳都要等，为什么还能在有限时间内跳完无穷次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
