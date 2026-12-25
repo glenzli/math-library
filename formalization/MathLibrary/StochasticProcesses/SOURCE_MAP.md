@@ -6,8 +6,8 @@
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 有限马尔可夫链与转移算子 | 1 | 18 | 0 | 0 | 5 / 0 / 0 |
 | 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
-| 3 分布为何忘掉了马尔可夫链的起点 | 0 | 14 | 0 | 6 | 2 / 0 / 3 |
-| 合计 | 2 | 45 | 0 | 6 | 12 / 0 / 3 |
+| 3 分布为何忘掉了马尔可夫链的起点 | 0 | 20 | 0 | 0 | 5 / 0 / 0 |
+| 合计 | 2 | 51 | 0 | 0 | 15 / 0 / 0 |
 
 ## 过程语义
 
@@ -39,10 +39,14 @@
 
 `TwoStateMixingExamples.lean` 将两状态链的变差距离化为单坐标差。状态一的概率差每步乘 $1-a-b$，所以实际边缘的距离精确乘 $|1-a-b|^n$。所有初始分布收敛到同一个分布恰在 $0<a+b<2$ 时成立，两个合法端点上的不同点初始始终相距一。记录灯的两步边缘分别为 $5/16$ 与 $3/8$，不同初始行每步精确收缩到原距离的四分之一。翻转链的每个幂的系数为一，从状态零出发的误差始终为二分之一。
 
-第一、二章的 33 个源条目和 10 对习题题解均已匹配。第三章已核对总变差、一步和分块收缩、共同交集、两状态算例与练习 3.1、3.3。余项为四状态记录链、共同列反例、反推块收缩及相应题解。各项的声明、依赖和剩余边界见逐对象索引。
+`RecordingChainExamples.lean` 从原链的正概率历史证明，相邻两次读数组成的实际过程是指定核的齐次马尔可夫链。按 $00,01,10,11$ 核对四状态例的一步和两步矩阵。正整数 $n$ 的转移元素为 $Q^{n-1}(j,u)Q(u,v)$，故系数精确等于 $(1/4)^{n-1}$。四态唯一的平稳行向量是 $(1/2,1/6,1/6,1/6)$，实际边缘以每两步一块的界收敛。
+
+`FiniteMixingCriteria.lean` 将各列最小值求和，得到系数的共同列上界。练习 3.2 的矩阵每列有零，因而其全体共同质量为零，任意两条不同行的共同质量为 $2/3$，系数是 $1/3$。练习 3.5 从逐行总变差收敛推出逐坐标收敛和各自行极限的平稳性，唯一平稳律让这些极限相同。有限个行误差的最大值控制系数并趋零。翻转核和单位核分别验证单独保留平稳唯一或逐行有极限不足以给出严格块。
+
+前三章的 53 个源条目和 15 对习题题解均已匹配。各项的声明和依赖见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean` 与 `TwoStateMixingExamples.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean`、`TwoStateMixingExamples.lean`、`RecordingChainExamples.lean` 与 `FiniteMixingCriteria.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 53 个原文条目和 15 份题解的原字节校验。声明审计对索引中全部 276 个公开声明执行 `#check` 和 `#print axioms`，包括 262 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 53 个原文条目和 15 份题解的原字节校验。声明审计对索引中全部 315 个公开声明执行 `#check` 和 `#print axioms`，包括 301 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
