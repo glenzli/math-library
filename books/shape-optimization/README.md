@@ -1,8 +1,14 @@
 # 形状优化
 
-先处理一个可完全计算的例子，再建立形状优化的定义、直观和核心工具。
+本书从等周问题的显式例子开始，继而用弱方程、变分与谱比较研究受面积约束的形状，以及边界变化与挖孔对响应的影响。
 
-当前版本为扩写中的阶段稿。
+## 先修与阅读路线
+
+前五章用到多元微积分和凸集。阅读第六至九章的 Dirichlet 问题前，可先读[《偏微分方程》的弱导数与 Sobolev 空间](https://github.com/glenzli/math-library/blob/main/books/partial-differential-equations/08_weak_derivatives_and_sobolev_spaces.md)、[迹与紧嵌入](https://github.com/glenzli/math-library/blob/main/books/partial-differential-equations/10_traces_and_compactness_on_the_cube.md)和[弱椭圆方程](https://github.com/glenzli/math-library/blob/main/books/partial-differential-equations/11_lax_milgram_and_weak_elliptic_problems.md)，并参照[《泛函分析》的对偶空间](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/03_linear_functionals_and_dual_spaces.md)。
+
+- 要比较完整形状，可先读第五、六、八章。第五章的凸体紧性和第八章的能量法合起来给出固定容器内任意对偶荷载的最优形状存在性。
+- 要计算光滑边界的局部变化，可先读第二、三、七、九章，再读第十六、十八、三十八章的谱簇与其他边界条件。
+- 要研究挖孔，第二十二、二十三章先算容量与刚度亏量，并用零面积裂缝检验 Dirichlet 条件。第二十六、二十七章把这套方法用于首特征值和相邻小孔。
 
 ## 正文
 

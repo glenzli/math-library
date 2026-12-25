@@ -595,6 +595,27 @@ $$
 
 </div>
 
+<div data-mb-solution="ch08-ex06-answer" data-mb-for="ch08-ex06">
+
+**练习 8.6 题解。** 对固定的 $K$，两条弱方程相减，取 $w=u_{F,K}-u_{G,K}$ 为测试函数。由对偶范数定义，
+$$
+\|\nabla w\|_2^2=(F-G)(w)\le\|F-G\|_{H^{-1}(D)}\|\nabla w\|_2 .
+$$
+若 $\|\nabla w\|_2=0$，所求界直接成立；其余情形约去它即可。在各自的方程中以解为测试函数，还得到 $\|\nabla u_{F,K}\|_2\le\|F\|_{H^{-1}(D)}$，$G$ 同理。用（8.7）把顺应性写成能量，并对两个能量之差使用 Cauchy–Schwarz，
+$$
+|C_F(K)-C_G(K)|
+\le \bigl(\|F\|_{H^{-1}(D)}+\|G\|_{H^{-1}(D)}\bigr)\|F-G\|_{H^{-1}(D)} .
+$$
+最后，用 $u_{F,K_j}$ 作中间项，有
+$$
+\|\nabla(u_{F_j,K_j}-u_{F,K})\|_2
+\le\|F_j-F\|_{H^{-1}(D)}
++\|\nabla(u_{F,K_j}-u_{F,K})\|_2.
+$$
+第一项由载荷收敛趋零，第二项由定理 8.3 对固定 $F$ 的结论趋零。
+
+</div>
+
 ## 第九章
 
 <div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
@@ -1332,6 +1353,26 @@ $$
 $$
 
 最后一项为 $O(a^2)$，因为包含单调性给 $\mathcal T(\Omega_a)\le\mathcal T(\Omega)$。定理23.3 的首项为正的常数乘 $1/\log(R_-/a)$，且 $a^2\log(R_-/a)\to0$。故面积缩放修正不改变对数首项，等面积刚度亏量也等价于 $2\pi u(x_0)^2/\log(R_-/a)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex06-answer" data-mb-for="ch23-ex06">
+
+**练习 23.6 题解。** 取 $0<a<1/4$，令径向函数 $h_a$ 在半径 $a$ 内为一、在半径一以外为零，中间取 $\log(1/r)/\log(1/a)$。它的梯度在中间环带上模长为 $1/(r\log(1/a))$，故
+$$
+\int |\nabla h_a|^2
+=\frac{2\pi}{\log(1/a)} .
+$$
+用半径小于 $a/2$ 的非负单位积分平滑核卷积，得到 $\eta_a\in C_c^\infty(D)$，仍在原点邻域等于一。卷积由 Jensen 不等式控制梯度能量不增，所以（23.1）的容量为零。
+
+对任意 $\varphi\in C_c^\infty(D)$，令 $\varphi_a=(1-\eta_a)\varphi$，它属于 $C_c^\infty(D\setminus\{0\})$。由乘积法则，
+$$
+\|\nabla(\varphi-\varphi_a)\|_2
+\le\|\varphi\|_\infty\|\nabla\eta_a\|_2
++\|\nabla\varphi\|_\infty\|\eta_a\|_2
+\longrightarrow0 .
+$$
+第二项用 Poincaré 不等式估计。梯度范数在 $H_0^1(D)$ 上等价于通常范数，故由密度得 $H_0^1(D)$ 的所有元素都在去点空间的零延拓像中；反向包含由零延拓直接得到。点附近的截断可以用趋零能量完成，而线段上的迹估计（23.2）给出至少为 $2$ 的容量下界，并排除了在缝上有非零迹的函数。
 
 </div>
 
