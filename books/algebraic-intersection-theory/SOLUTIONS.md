@@ -582,6 +582,18 @@ $$
 
 </div>
 
+<div data-mb-solution="ch10-ex06-answer" data-mb-for="ch10-ex06">
+
+**解 10.6。** 令 $Y=D\cup L$。维数二的边界循环只有 $[D]$，因为 $L$ 的维数是一，且 $Y$ 上没有三维闭整子概形产生二维关系，故 $\mathrm{CH}_2(Y)=\mathbb Z[D]$。在 $\mathrm{CH}_2(\mathbb P^3_{\mathbb Q})\cong\mathbb Z$ 下，$[D]$ 的像是三倍超平面类。由 (10.6)，$\mathrm{CH}_2(U)\cong\mathbb Z/3\mathbb Z$。取任一非零线性式 $\ell$，函数 $F/\ell^3$ 的主除子为 $[D]-3[V(\ell)]$，在 $U$ 上限制为 $-3[V(\ell)\cap U]$，给出零关系。移除 $L$ 不改变这次局部化的像，因为它没有二维分量。至于次数三，$U$ 是非空整三维开集，故它有唯一一个三维整分量，也没有四维闭整子概形提供关系。因此 $\mathrm{CH}_3(U)=\mathbb Z[U]$。
+
+</div>
+
+<div data-mb-solution="ch10-ex07-answer" data-mb-for="ch10-ex07">
+
+**解 10.7。** 写 $g(x)=(x-a)/(x-b)^2$。在 $\mathbb A^1_{k(x)}$ 中，$t-g(x)$ 只有一个一次因子，故图闭包 $T$ 是唯一支配 $\mathbb P^1_x$ 的除子分量，在它的泛点阶为一。在 $x=b$ 的纤维的泛点，将函数写成 $\bigl((x-b)^2t-(x-a)\bigr)/(x-b)^2$。分子的剩余值为 $a-b\ne0$，分母的阶为二，所以该纤维的系数为 $-2$。在其余有限纤维上 $g$ 正则，$t-g$ 在该纤维的函数域中为非零，因而无系数。无穷远处取 $u=1/x$，则 $g=u(1-au)/(1-bu)^2$ 在 $u=0$ 正则且取零值，故 $t-g$ 在该纤维的泛点为单位。于是主除子是 $[T]-2[\{b\}\times\mathbb A^1_t]$，在 Chow 群中给出 $[T]=2[\{b\}\times\mathbb A^1_t]$。
+
+</div>
+
 ## 第十一章
 
 <div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">

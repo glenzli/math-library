@@ -4,7 +4,9 @@
 
 ## 17.1　一张丛管包含，另一张管被包含
 
-本章取代数闭域 $k$，$V=k^4$，$X=\mathrm{Gr}_k(2,V)$。记 $\operatorname{CH}^i(X)=\operatorname{CH}_{4-i}(X)$ 为模有理等价的整数循环群；$X$ 光滑射影，所以这些群有交叉乘法，成分次环。本章所用的一般理论限于以下标准事实：闭集与开补的 Chow 局部化正合，仿射空间的群由向量丛同伦不变性算出；适当交叉可在局部计算，零循环有次数映射；向量丛的总 Chern 类沿短正合列相乘，正则截面的零概形给最高 Chern 类。可分别查 Stacks Project 的[局部化](https://stacks.math.columbia.edu/tag/02RV)、[向量丛同伦不变性](https://stacks.math.columbia.edu/tag/02TY)、[Chow 环](https://stacks.math.columbia.edu/tag/0B0G)、[Chern 类的短正合列公式](https://stacks.math.columbia.edu/tag/02UF)与[正则截面公式](https://stacks.math.columbia.edu/tag/0FA8)。下面不用一般 Schubert 乘法公式。
+本章取代数闭域 $k$，$V=k^4$，$X=\mathrm{Gr}_k(2,V)$。沿用[第 10.4 节](10_zero_cycle_localization_and_closed_point_degrees.md#104-循环如何记下正维分量)的维数记法，并设 $\mathrm{CH}^i(X)=\mathrm{CH}_{4-i}(X)$。后面用[定理 10.6](10_zero_cycle_localization_and_closed_point_degrees.md#105-开集上的循环与关系怎样延到整体)把仿射胞腔的类延为闭包；[命题 10.8](10_zero_cycle_localization_and_closed_point_degrees.md#107-仿射直线如何拉回循环)给出仿射空间上只有顶维循环群。零循环的次数由第 10.1 节给出。
+
+**外部输入（Chow 交叉乘法及 Chern 类）。** 光滑射影概形上的 Chow 群按余维分次，有交叉乘法。这里在几组光滑子概形的横交处使用概形交，每个横交分量的系数为一。对向量丛的短正合列 $0\to E'\to E\to E''\to0$，有 $c(E)=c(E')c(E'')$。若秩 $r$ 丛 $E$ 的截面由局部正则序列切出余维 $r$ 的零概形 $Z$，则 $c_r(E)\cap[X]$ 等于 $Z$ 的基本循环推入 $X$ 的类。前一事实用来读取两平面的乘积，后两项用于重言丛和商丛。 [Chow 环](https://stacks.math.columbia.edu/tag/0B0G) · [Chern 类的短正合列公式](https://stacks.math.columbia.edu/tag/02UI) · [正则截面公式](https://stacks.math.columbia.edu/tag/0FA9)
 
 令 $S$ 是纤维为当前二维子空间 $P$ 的重言子丛，$Q$ 是纤维为 $V/P$ 的商丛。令
 $$
@@ -52,13 +54,20 @@ $$
 $$
 加法上，余维从零到四的秩依次是 $1,1,2,1,1$，没有挠元。
 
-**证明。** 先证生成。[第十五章](15_schubert_cells_and_an_intersection_cycle.md) 的六个胞腔按闭包所给偏序排列成闭滤过，每次添一个仿射空间。对每一步，用 Chow 局部化
+**证明。** 先证生成。由[第十五章](15_schubert_cells_and_an_intersection_cycle.md)的式 (15.1)，可取闭滤过
+
+$$
+\varnothing\subset\Sigma_{1,2}\subset\Sigma_{1,3}\subset\Sigma_{2,3}
+\subset\Sigma_{2,3}\cup\Sigma_{1,4}\subset\Sigma_{2,4}\subset X.
+$$
+
+每一步开补恰是一个仿射胞腔。对每一步，用定理 10.6 的 Chow 局部化
 $$
 \operatorname{CH}_i(\text{旧闭集})\longrightarrow
 \operatorname{CH}_i(\text{新闭集})\longrightarrow
 \operatorname{CH}_i(\text{新胞腔})\longrightarrow0.
 $$
-因为 $\operatorname{CH}_i(\mathbf A^r_k)$ 在 $i=r$ 时由整个胞腔的类生成，其他次数为零，所以每步至多要添其闭包的类。六个闭包从四维到零维，依次是 $X$、Schubert 超平面、两种平面、Schubert 线和一点。由 (17.1)–(17.3)，可以用 $1,h,\eta,\theta,h\eta,\eta^2$ 表示这些类：Schubert 线是 $A_{F_3}$ 中还包含 $F_1$ 的平面所成的一条线，最低胞腔的点可用该线上的一个超平面截面选出。于是 $h,\eta$ 生成。
+由命题 10.8，$\mathrm{CH}_i(\mathbf A^r_k)$ 在 $i=r$ 时由整个胞腔的类生成，其他次数为零。若 $i=r$，用新胞腔在新闭集中的闭包提升这个生成元。任一新闭集上的类减去适当倍数的提升后落入限制的核，按 (10.6) 由旧闭集推入。若 $i\ne r$，所有类已由旧闭集推入。六个闭包从四维到零维，依次是 $X$、Schubert 超平面、两种平面、Schubert 线和一点。由 (17.1)–(17.3)，可以用 $1,h,\eta,\theta,h\eta,\eta^2$ 表示这些类。Schubert 线是 $A_{F_3}$ 中还包含 $F_1$ 的平面所成的一条线，最低胞腔的点可用该线上的一个超平面截面选出。于是 $h,\eta$ 生成。
 
 在式 (17.4) 的候选商环中省略形式下标来算。用第四次关系减去第一条关系乘 $h$，得 $\eta^2=h^2\eta$；再乘 $h$ 并与 $h^3\eta=2h\eta^2$ 比较，得 $h\eta^2=0$。所以 $\eta^3=h^2\eta^2=0$。用 $h^3=2h\eta$ 降低 $h$ 的次数，再用以上关系，说明候选环由 $1,h,h^2,\eta,h\eta,\eta^2$ 作为整数模张成。最后，在 Chow 环中余维二的 $\eta,\theta$ 独立：一个整数线性组合若为零，分别乘 $\eta,\theta$ 再取次数，就由 (17.3) 读回两个系数。每个只需一个生成元的次数也没有非零整数关系，因为 $\eta^2$ 本身有次数一，$h\eta$ 可乘 $h$、$h$ 可乘 $h\eta$、$1$ 可乘 $\eta^2$，均给有次数一的类。故候选环所列六个生成元的像也独立，(17.4) 不再有别的关系。
 
