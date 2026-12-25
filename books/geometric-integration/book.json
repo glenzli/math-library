@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "geometric-integration",
   "title": "几何数值积分",
-  "description": "从可完整核对的例子进入几何数值积分，逐步建立基本定理和研究所需语言。",
+  "description": "从线性振子进入辛分裂、离散变分与长时间误差，再处理完整约束、Lie 群、Poisson 系统与多辛差分。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -282,6 +282,11 @@
       "id": "symmetric-invariant-projection-and-reversibility-counterexample",
       "file": "54_symmetric_invariant_projection_and_reversibility_counterexample.md",
       "title": "第五十四章　走完一步再投影为什么可能破坏反步，怎样把约束修正分到两个端点"
+    },
+    {
+      "id": "impulse-method-and-numerical-resonances",
+      "file": "55_impulse_method_and_numerical_resonances.md",
+      "title": "第五十五章　快振子每一段都走得精确，为什么合起来仍会共振"
     },
     {
       "id": "solutions",

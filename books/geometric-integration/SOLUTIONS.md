@@ -2407,3 +2407,39 @@ $W_1=Q_1^T P_1=P_+P_-^{-1}W_0P_+^{-1}P_-$。两个因子 $P_+,P_-$ 交换，右�
 **54.5 解。** 若 $J_I$ 的两行独立，(54.4) 的乘子 Schur 矩阵 $2J_IJ_I^T$ 可逆。基础步守恒缺损 $O(h^5)$，由残差与局部逆的估计得乘子 $\lambda=O(h^5)$、末端与基础步的差 $y-\Phi_h(x)=O(h^5)$，因此局部误差仍为 $O(h^5)$，即四阶。联立第二式直接保证两量都保持；自伴随基础步正向与反向的联立方程只需交换端点并令 $h,\lambda$ 同时变号即可相互转换，局部唯一性给出对称性。
 
 </div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1 解。** 由于 $R_{\alpha}R_\beta=R_{\alpha+\beta}$，在大步的两个 $K_\delta$ 之间换成 $R_{\theta/m}^m$ 仍得到 $K_\delta R_\theta K_\delta$，失稳条件完全相同。完整脉冲子步则是 $S_{h/m}=K_{\delta/m}R_{\theta/m}K_{\delta/m}$，复合结果为 $(S_{h/m})^m$。子步首次达到正半周期时 $\theta/m=\pi$，故大步的相位为 $\theta=m\pi$。此时（55.4）的非零剪切量被重复 $m$ 次，仍有线性增长。由定理 55.2，首次开失稳带是 $m(\pi-\eta_1)<\theta<m\pi$。若子步幂有界，取其每第 $m$ 个幂亦有界；若子步有模长大于一的特征值，取第 $m$ 次幂只会把该模长提高到 $m$ 次方。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2 解。** Cayley–Hamilton 恒等式是 $S_h^2-2aS_h+I=0$，作用在 $z_n$ 上再取第一分量，便得到所需的递推。若 $s=\sin\theta\ne0$，则第一行 $x_{n+1}=ax_n+s y_n$ 给出 $y_n=(x_{n+1}-a x_n)/s$。在 $\theta=\pi$ 时第一行变为 $x_{n+1}=-x_n$，所以每个 $y_0$ 对应同一条位置序列 $x_n=(-1)^n x_0$。第二行仍依（55.4）给出 $(-1)^ny_n=y_0-2n\delta x_0$。因此位置序列的有界性既没有恢复动量，也没有排除其增长。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3 解。** 对 $\eta_k\in(0,\pi)$，$\tan(\eta_k/2)\ge\eta_k/2$，故（55.3）先给出 $0<\eta_k\le k\pi\varepsilon/(1+\varepsilon)$。对固定 $k$，可在零点展开 $2\tan(\eta_k/2)=\eta_k+O(\eta_k^3)$。代回得 $(1+\varepsilon)\eta_k=k\pi\varepsilon+O(\varepsilon^3)$，从而 $\eta_k=k\pi\varepsilon-k\pi\varepsilon^2+O(\varepsilon^3)$。实际步长区间为 $\bigl((k\pi-\eta_k)/\omega,k\pi/\omega\bigr)$，宽度 $\eta_k/\omega$；相位展开余项的常数允许依赖固定的 $k$，转换为时间后再乘 $1/\omega$。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4 解。** 滤波器在 $\theta=\pi$ 处为零，步矩阵是 $-I$，所以 $(-1)^n x_n=1$。精确振荡频率为 $\omega\sqrt{1+\varepsilon}$，且初速为零，故
+$$
+(-1)^n x(nh)=\cos\bigl(n\pi(\sqrt{1+\varepsilon}-1)\bigr).
+$$
+因为 $\sqrt{1+\varepsilon}-1=\varepsilon/(\sqrt{1+\varepsilon}+1)$ 且 $n_\varepsilon\varepsilon\to1$，该余弦的自变量趋于 $\pi/2$，数值和连续的两极限分别为 $1$ 和 $0$。相应时间随 $1/\varepsilon$ 增长，故这个差异不与固定时间二阶精度相矛盾。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5 解。** 将 $\cos(\omega t)$ 在该对称窗上积分再除以窗长 $|h|$，得到 $\widetilde\psi(\theta)=\operatorname{sinc}(\theta/2)$，在 $h=0$ 取 $1$。两个慢半步依然是 $V(\widetilde\psi(\theta)q)$ 的 Hamilton 流。$\widetilde\psi$ 为偶函数，把 $h$ 变号得到逆剪切，中间的 $R_\theta$ 同时取逆。因此组合保辛、可反步。二次模型的剪切系数为 $\widetilde\delta=\varepsilon\theta\widetilde\psi(\theta)^2/2$。若 $k$ 是正偶数则 $\widetilde\psi(k\pi)=0$，矩阵为 $I$。若 $k$ 是正奇数，则 $\widetilde\psi(k\pi)^2=4/(k\pi)^2$，$\widetilde\delta>0$，式（55.4）给出所有 $x_0\ne0$ 的动量线性增长。当 $\theta=\pi$，去掉交替符号后每步的有符号增量为 $-4\varepsilon x_0/\pi$，每单位物理时间的增量为 $-4\varepsilon\omega x_0/\pi^2$。
+
+</div>

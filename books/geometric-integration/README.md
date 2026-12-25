@@ -1,8 +1,17 @@
 # 几何数值积分
 
-先处理一个可完全计算的例子，再建立几何数值积分的定义、直观和核心工具。
+从线性振子的相位、振幅和面积三个读数入手，研究怎样让离散时间步保留微分方程的几何结构。全书从正则 Hamilton 方程出发，进到约束、Lie 群、Poisson 叶和波动方程；精度、稳定性与守恒量都有各自的判据。
 
-当前版本为扩写中的阶段稿。
+## 先修与阅读路线
+
+入门需要矩阵乘法、行列式、二阶 Taylor 展开和常微分方程的初值问题。可先复习《线性代数》的[行列式与取向](https://github.com/glenzli/math-library/blob/main/books/linear-algebra/04_determinants_and_orientation.md)、《数学分析》的 [Taylor 公式](https://github.com/glenzli/math-library/blob/main/books/mathematical-analysis/07_taylor_formula_and_remainders.md)，以及《微分方程与科学计算》的[显式中点误差](https://github.com/glenzli/math-library/blob/main/books/differential-equations-and-computation/07_midpoint_time_stepping_and_error.md)和[线性振子](https://github.com/glenzli/math-library/blob/main/books/differential-equations-and-computation/08_linear_oscillators_and_energy.md)。
+
+- **固定步长与长时间。** 第 1–5 章依次建立辛 Euler、Verlet、分裂和修正 Hamilton 量。由第 4 章的解析截断进入长时间能量估计时会用到[全纯函数的 Cauchy 系数估计](https://github.com/glenzli/math-library/blob/main/books/complex-analysis/04_holomorphic_power_series_and_liouville.md)。读完第 18 章的精确快振荡子步，可接第 55 章看快慢分裂的步长共振。
+- **辛形式、离散变分与约束。** 从[正则 Hamilton 方程](https://github.com/glenzli/math-library/blob/main/books/classical-mechanics/04_hamiltonian_form_and_energy.md)与[余切标准一形式](https://github.com/glenzli/math-library/blob/main/books/symplectic-geometry/05_cotangent_lifts_canonical_form.md)进入第 7–8 章，可跟到离散 Noether 动量、约束反力和 RATTLE 的误差估计。第 11–12 章把步长视作状态函数或引入独立物理钟，第 25–26 章则处理隐式方程仅近似求解的情形。
+- **Runge–Kutta 与能量。** 第 9–10 章引入辛配点法，第 37–40 章扩展到分区、离散伴随和任意阶段 Gauss 法。第 6 章的离散梯度可接第 41–42 章的多项式投影和第 53–54 章的共同守恒量及对称投影。
+- **Lie 群、Poisson 与空间网格。** 第 43–50 章用到[矩阵 Lie 群及切空间](https://github.com/glenzli/math-library/blob/main/books/lie-groups-and-algebras/02_matrix_lie_groups_and_tangent.md)与[伴随作用](https://github.com/glenzli/math-library/blob/main/books/lie-groups-and-algebras/04_adjoint_action_and_matrix_commutators.md)，可从无穷小运动跟到群内更新、矩阵谱与余伴随叶。第 51–52 章从空间与时间两个方向的差分出发，计算盒内的二形式通量和周期波动方程的相位。
+
+按 [MSC2020](https://msc2020.org/) 的学科索引，全书围绕 65P10 的 Hamilton 系统数值方法展开。配点、稳定性和误差的内容与 65L06、65L20 相接，第 8 章是完整约束在 65L80 的一个入口，第 51–52 章是 65M06 的结构保持差分例子。
 
 ## 正文
 
@@ -72,14 +81,13 @@
 
 53. [当一条轨线同时位于几张守恒曲面上，怎样造出一步严格留在共同水平集的更新](53_multiple_invariant_discrete_gradient_tangent_projection.md)
 54. [走完一步再投影为什么可能破坏反步，怎样把约束修正分到两个端点](54_symmetric_invariant_projection_and_reversibility_counterexample.md)
+55. [快振子每一段都走得精确，为什么合起来仍会共振](55_impulse_method_and_numerical_resonances.md)
 
-[习题解答](SOLUTIONS.md)
+[全书习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
-
-第 3 章由子流拼接推导一阶、二阶及辛性；第 4 章通过有限阶修正量给出速度 Verlet 的条件性长时能量估计，并区分能量与相位误差。第 5 章给出二阶对称步的四阶三段组合，第 6 章用离散梯度得到另一种精确保能量而通常不辛的方法。第 7 章由离散作用量推出辛形式与动量守恒，第 8 章把它用到正则完整约束及 RATTLE。第 9 章从二次守恒量得到辛 Runge–Kutta 条件，第 10 章用两阶段 Gauss 配点把全向量场的四阶精度、振子相位和线性稳定性分开检验。
+第 3 章由子流拼接推导一阶、二阶及辛性。第 4 章通过有限阶修正量给出速度 Verlet 的条件性长时能量估计，并用解析截断将其延长至指数时间尺度。第 5 章给出二阶对称步的四阶三段组合，第 6 章用离散梯度得到另一种精确保能量而通常不辛的方法。第 7 章由离散作用量推出辛形式与动量守恒，第 8 章把它用到正则完整约束及 RATTLE，证明其近端分支的反步与全局二阶误差。第 9 章从二次守恒量得到辛 Runge–Kutta 条件，第 10 章用两阶段 Gauss 配点把全向量场的四阶精度、振子相位和线性稳定性分开检验。
 
 第十一章计算状态变步对原辛形式的偏差，第十二章用附加的物理钟与共轭动量实现重参数化，并区分原空间和扩展空间的几何结论。
 
@@ -110,3 +118,5 @@
 第五十一、五十二章由离散乘积规则证明多辛方盒的局部二形式通量守恒、周期全局守恒与偶网格退化；再在抽象奇节点周期标量波动模型中建立有理反对称空间导数，精确消元到守能中点步，并区分相位准确、约束一致与连续初值演进。
 
 第五十三、五十四章以共同离散梯度核投影构造正则多不变量精确保留的对称二阶步，并推广正定加权；再通过双端点同乘子修正证明保阶与反步，构造单端投影即便基础步对称也有五次往返缺损的三次守恒反例。
+
+第五十五章由精确快流与慢势脉冲的乘积定位所有步长失稳带及端点，证明平滑脉冲的正定二次不变量，并用半周期算例比较有界振幅和相位误差。
