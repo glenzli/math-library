@@ -21,9 +21,14 @@ import MathLibrary.Analysis.TaylorCubic
 import MathLibrary.Analysis.UniformConvergenceExamples
 import MathLibrary.Geometry.ConicNucleus
 import MathLibrary.Geometry.DicksonPlane
+import MathLibrary.HomologicalAlgebra.FlatModules
+import MathLibrary.HomologicalAlgebra.IntegerResolutions
 import MathLibrary.InformationTheory.FiniteEntropy
 import MathLibrary.InformationTheory.FiniteExamples
 import MathLibrary.InformationTheory.FiniteMutualInformation
+import MathLibrary.InformationTheory.MaximumEntropy
+import MathLibrary.InformationTheory.MaximumEntropyExamples
+import MathLibrary.LinearAlgebra.CyclicCompanion
 import MathLibrary.LinearAlgebra.DeterminantExamples
 import MathLibrary.LinearAlgebra.Eigenvalues
 import MathLibrary.LinearAlgebra.JordanEigenvalueExamples
@@ -34,6 +39,7 @@ import MathLibrary.LinearAlgebra.LinearSystems
 import MathLibrary.LinearAlgebra.NilpotentJordanChains
 import MathLibrary.LinearAlgebra.Orthogonality
 import MathLibrary.LinearAlgebra.QuadraticForms
+import MathLibrary.LinearAlgebra.SchurExamples
 import MathLibrary.LinearAlgebra.SingularValueExamples
 import MathLibrary.LinearAlgebra.SingularValueTruncationExamples
 import MathLibrary.LinearAlgebra.SingularValues
@@ -42,6 +48,10 @@ import MathLibrary.LinearAlgebra.SpectralTheorem
 import MathLibrary.LinearAlgebra.VectorSpaces
 import MathLibrary.Probability.ConditionalExpectation.Risk
 import MathLibrary.Probability.ConditionalExpectation.SquareObservation
+import MathLibrary.Probability.FiniteConditioning
+import MathLibrary.Probability.FiniteMoments
+import MathLibrary.StochasticProcesses.Absorption
+import MathLibrary.StochasticProcesses.FiniteChains
 
 /-! # Math Library
 
