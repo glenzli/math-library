@@ -156,9 +156,21 @@ $$
 
 Lebesgue 积分不因改动零测集上的值而改变，所以平方积分长度和 Fourier 系数都不依赖代表元。反过来，若 $\|f-g\|_2=0$，则对每个正整数 $k$，集合 $A_k=\{x\in I:|f(x)-g(x)|\ge 1/k\}$ 必为零测集：若它有正测度，平方积分至少会收到该集合上 $1/k^2$ 的贡献。$\{f\ne g\}$ 是这些集合的可数并，仍是零测集。因此零距离恰好对应同一个等价类。
 
-**推广所需的外部输入。** 连续 $2\pi$ 周期函数在 $L^2(I)$ 中稠密：对每个 Lebesgue 平方可积的 $f$ 和每个 $\varepsilon>0$，存在 $g\in C_{\mathrm{per}}$ 使 $\|f-g\|_2<\varepsilon$。这是本章不证明的密度定理，不是引理 3.6 的结论；引理 3.6 的被逼近函数已经是连续的。
+**命题 3.11（圆周上的连续与三角多项式逼近）。** 设 $\mathbb T=\mathbb R/(2\pi\mathbb Z)$，归一化长度测度为 $dm=dx/(2\pi)$。对任意 $1\le p<\infty$，连续周期函数在 $L^p(\mathbb T)$ 中稠密，三角多项式也在其中稠密。
 
-有了这条密度结论，给定 $f$ 和 $\varepsilon>0$，先取连续周期函数 $g$，使 $\|f-g\|_2<\varepsilon/2$，再由引理 3.6 取 $Q\in\mathcal T_M$，使 $\|g-Q\|_\infty<\varepsilon/2$。三角不等式给出 $\|f-Q\|_2<\varepsilon$。此后对每个 $N\ge M$，命题 3.3 给出 $\|f-S_N f\|_2<\varepsilon$，再由命题 3.4 得到 Parseval 恒等式。这说明了推广所需的一步：并非要求一般的 $f$ 可以被一致逼近，而是先用连续周期函数把它的均方误差降下来。
+**证明。** 给定可测集 $E\subset\mathbb T$ 与 $\delta>0$，可取开集 $O$ 和闭集 $F$，使 $F\subset E\subset O$ 且 $m(O\setminus F)<\delta$。事实上，按长度外测度的开区间覆盖，在基本区间内可取总长度小于 $2\pi(m(E)+\delta/2)$ 的可数开区间覆盖 $E$ 的代表。将这些区间投到圆周，它们的开并为 $O$，测度至多为各区间归一化长度之和，所以 $m(O\setminus E)<\delta/2$。对 $\mathbb T\setminus E$ 作同样的外逼近，再取开并的补集为 $F$，得到 $m(E\setminus F)<\delta/2$。
+
+当 $F$ 与 $O^c$ 都非空时，取以圆周距离定义的连续函数
+$$
+g(x)=\frac{d(x,O^c)}{d(x,F)+d(x,O^c)} .
+$$
+两闭集不交，分母处处为正。函数 $g$ 介于零和一之间，在 $F$ 上为一，在 $O^c$ 上为零。若 $F=\varnothing$，可取 $g=0$，若 $O^c=\varnothing$，也可取 $g=1$。这些选择均给出 $\|g-\mathbf1_E\|_p^p\le m(O\setminus F)<\delta$。
+
+每个 $L^p$ 函数可以先截去模过大的部分，再将实部和虚部的有界值域各分成短区间，得到在 $L^p$ 中逼近它的简单函数。对简单函数的各项使用上述连续逼近，便得连续函数稠密。引理 3.6 再把任一连续函数一致逼近，而 $m(\mathbb T)=1$ 使一致误差也控制 $L^p$ 误差，故三角多项式稠密。
+
+**推论 3.12（一般平方可积函数的 Parseval 恒等式）。** 对任意 $f\in L^2(\mathbb T)$，$S_Nf\to f$ 在 $L^2$ 中成立，且 $\|f\|_2^2=\sum_{n\in\mathbb Z}|\widehat f(n)|^2$。
+
+**证明。** 给定 $\varepsilon>0$，由命题 3.11 取三角多项式 $Q\in\mathcal T_M$ 使 $\|f-Q\|_2<\varepsilon$。对每个 $N\ge M$，命题 3.3 的最佳逼近性质给出 $\|f-S_Nf\|_2\le\|f-Q\|_2<\varepsilon$，再在命题 3.4 的残差等式中取极限，即得 Parseval 恒等式。
 
 ## 习题
 

@@ -1,6 +1,6 @@
 # 第四十章　普通 Fourier 部分和何时收敛：局部化、Dini 与 Jordan
 
-Fejér 平均的核为正，容易看出它如何从附近读取函数；普通 Fourier 部分和却使用会正负振荡的 Dirichlet 核。远处的取值会不会破坏近处的收敛？在跳点处，应该读左边、右边，还是两者的平均？本章先把远处的贡献化成普通的振荡积分，再分别用对称差的可积性与局部有界变差处理剩下的近处部分。
+Fejér 平均的核为正，容易看出它如何从附近读取函数；普通 Fourier 部分和却使用会正负振荡的 Dirichlet 核。远处的取值会不会破坏近处的收敛？在跳点处，应该读左边、右边，还是两者的平均？本章先把远处的贡献化成普通的振荡积分，再分别用对称差的可积性与局部有界变差处理剩下的近处部分。最后把实线半轴投影转到圆周，衡量整个周期上的积分误差。
 
 ## 40.1 离开求值点，振荡会消掉贡献
 
@@ -65,6 +65,52 @@ $$
 
 这里 Dini 与 Jordan 采用不同的近点条件。Dini 量的是偏差除以距离的积分，Jordan 量的是沿函数曲线累积的振幅变化；慢慢趋向极限的单调函数可能满足后者而不满足前者。
 
+## 40.4 从实线半轴投影到圆周的积分收敛
+
+前面各节固定了一个求值点。圆周上仍取归一化长度测度 $dm=dx/(2\pi)$。若要控制整段周期上的 $L^p$ 误差，可以把普通部分和看成两个频率半轴投影之差。在实线上已有这样的半轴投影界，只需让它读出圆周上的整数频率。
+
+**引理 40.4（圆周的 Riesz 投影）。** 对 $1<p<\infty$，把三角多项式 $P(x)=\sum_n c_ne^{inx}$ 送到 $R_+P(x)=\sum_{n\ge0}c_ne^{inx}$ 的算子满足
+$$
+\|R_+P\|_{L^p(\mathbb T)}\le C_p\|P\|_{L^p(\mathbb T)} .
+$$
+因此它唯一延拓为 $L^p(\mathbb T)$ 上的有界投影。
+
+**证明。** 实线上用[第三十章](30_mikhlin_multipliers_and_annular_kernel_bounds.md)的角频率约定 $\widehat g(\xi)=\int_{\mathbb R}g(x)e^{-ix\xi}\,dx$。取非零 Schwartz 函数 $h$，使 $\widehat h$ 光滑且紧支撑在 $(-1/4,1/4)$ 内。对 $0<\varepsilon\le1$ 考察 $h(\varepsilon x)P(x)$。其中第 $n$ 个模对应的实线频谱是
+$$
+c_n\varepsilon^{-1}\widehat h((\xi-n)/\varepsilon),
+$$
+支撑在 $(n-\varepsilon/4,n+\varepsilon/4)$。若 $n\ge0$，整个频带都在 $-1/2$ 的右边。若 $n\le-1$，整个频带都在左边。令 $Q$ 为实线上符号 $\mathbf1_{(-1/2,\infty)}$ 的乘子。由[第三十一章第 31.2 节](31_marcinkiewicz_multipliers_and_interval_projections.md)的调制公式，$Q=M_{-1/2}P_+M_{1/2}$，所以 $Q$ 在 $L^p(\mathbb R)$ 上有界。逐项检查有限频谱得到
+$$
+Q\big(h(\varepsilon\,\cdot)P\big)(x)=h(\varepsilon x)R_+P(x).
+\tag{40.6}
+$$
+
+为传递范数，对任意连续的 $2\pi$ 周期函数 $w$，有
+$$
+\lim_{\varepsilon\downarrow0}\varepsilon\int_{\mathbb R}|h(\varepsilon x)|^p w(x)\,dx
+=\|h\|_{L^p(\mathbb R)}^p\int_{\mathbb T}w\,dm .
+\tag{40.7}
+$$
+换元 $u=\varepsilon x$ 后，对 $w=e^{ikx}$，左边在 $k=0$ 时等于 $\|h\|_{L^p(\mathbb R)}^p$。在 $k\ne0$ 时，它是可积函数 $|h|^p$ 在角频率 $-k/\varepsilon$ 处的 Fourier 值，由[第六章定理 6.4](06_real_line_fourier_transform_and_convolution.md)趋于零。于是 (40.7) 对三角多项式成立。用[第五章定理 5.5](05_fejer_sums_and_uniform_convergence.md)一致逼近 $w$，两边的逼近误差均由 $\|h\|_{L^p(\mathbb R)}^p$ 乘以一致误差控制，故 (40.7) 对一般 $w$ 成立。
+
+对 (40.6) 取实线 $L^p$ 估计，再将两边取 $p$ 次幂并乘以 $\varepsilon$。分别令 $w=|R_+P|^p$ 和 $w=|P|^p$，由 (40.7) 取极限，消去正因子 $\|h\|_{L^p(\mathbb R)}^p$ 即得所需界。由[第三章命题 3.11](03_l2_parseval_and_projections.md)的稠密性，$R_+$ 唯一有界延拓。在三角多项式上 $R_+^2=R_+$，连续延拓保留这一等式。
+
+**定理 40.5（普通部分和的 $L^p$ 收敛）。** 对每个 $1<p<\infty$，有 $\sup_{N\ge0}\|S_N\|_{L^p\to L^p}<\infty$，且对每个 $f\in L^p(\mathbb T)$ 有 $\|S_Nf-f\|_p\to0$。
+
+**证明。** 在圆周上，对 $k\in\mathbb Z$ 记 $M_kf(x)=e^{ikx}f(x)$，它是 $L^p$ 等距算子。由逐项比较 Fourier 模，$R_{\ge k}=M_kR_+M_{-k}$ 保留 $n\ge k$ 的频率，且
+$$
+S_N=R_{\ge -N}-R_{\ge N+1}.
+$$
+该等式先对三角多项式成立。对每个固定 $N$，由有限 Fourier 系数公式及 $|\widehat f(n)|\le\|f\|_1\le\|f\|_p$，$S_N$ 在 $L^p$ 上有界，故等式由稠密性推广。引理 40.4 因而给出 $\|S_N\|_{L^p\to L^p}\le2C_p$，与 $N$ 无关。
+
+给定 $f\in L^p$，取三角多项式 $P$ 使 $\|f-P\|_p$ 任意小。对所有充分大的 $N$ 有 $S_NP=P$，因此 $\|S_Nf-f\|_p\le(2C_p+1)\|f-P\|_p$。这给出全周期范数收敛。第40.1至40.3节处理的是在各自的局部条件下可逐点确定的极限。
+
+**命题 40.6（端点部分和的范数）。** 对 $p=1,\infty$，有 $\|S_N\|_{L^p\to L^p}=\|D_N\|_{L^1(\mathbb T)}$，且该范数随 $N$ 无界。
+
+**证明。** 在 (40.1) 对核取绝对值，由平移不变性得到两个端点的上界。令 $f(t)=\operatorname{sgn}D_N(t)$，则 $\|f\|_\infty\le1$ 且 $(S_N f)(0)=\|D_N\|_1$。$S_N f$ 是连续三角多项式，故它的本质上确界也至少为该值。核 $D_N$ 为实偶函数，对 $u\in L^1$、$v\in L^\infty$ 用 Fubini 得 $\langle S_N u,v\rangle=\langle u,S_N v\rangle$，于是 $L^1$ 和 $L^\infty$ 上的算子范数相同。[第五章反例 5.6](05_fejer_sums_and_uniform_convergence.md) 中的测试 $g_N$ 满足 $\|g_N\|_\infty\le1$，给出 $S_Ng_N(0)\ge\pi^{-1}\sum_{r=1}^N r^{-1}$，故端点范数无界。
+
+由[《泛函分析》定理 7.5](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/07_baire_category_and_uniform_boundedness.md) 的一致有界原理，存在 $f\in L^1(\mathbb T)$ 使 $\sup_N\|S_N f\|_1=\infty$。在 $L^\infty$ 端点，第五章反例 5.6 直接给出连续函数 $f$，使 $S_Nf(0)$ 无界。各部分和连续，其本质上确界等于上确界，因而 $\sup_N\|S_Nf\|_\infty=\infty$。
+
 ## 习题
 
 <div data-mb-exercise="ch40-ex01">
@@ -94,6 +140,18 @@ $$
 <div data-mb-exercise="ch40-ex05">
 
 **40.5** 设 $f=2$ 在 $x$ 左边一小段成立，而 $f=-1$ 在右边一小段成立。求 $S_N f(x)$ 的极限。若将 $f(x)$ 单独改成 $99$，或重写小段之外的可积数据，答案有没有变化？有限的部分和对这两种修改都会不变吗？
+
+</div>
+
+<div data-mb-exercise="ch40-ex06">
+
+**40.6　区间内再按整数余类筛选。** 固定整数 $a\le b$、$q\ge1$ 和 $c$。考虑只保留 $a\le k\le b$ 且 $k\equiv c\pmod q$ 的 Fourier 投影。用第40.4节的半轴投影和 $q$ 次圆周平移的加权平均，证明对每个 $1<p<\infty$，其 $L^p$ 范数有只依赖于 $p$ 的上界。求它的 $L^2$ 算子范数。
+
+</div>
+
+<div data-mb-exercise="ch40-ex07">
+
+**40.7　圆周 Hilbert 变换的平方。** 令 $P_0f=\int_{\mathbb T}f\,dm$ 为取常数项的算子，定义 $H_{\mathbb T}=-i(2R_+-I-P_0)$。求它在 $\cos(nx)$ 和 $\sin(nx)$（$n\ge1$）上的值，并证明对 $1<p<\infty$，$H_{\mathbb T}^2f=-(f-P_0f)$ 在 $L^p$ 中成立。
 
 </div>
 

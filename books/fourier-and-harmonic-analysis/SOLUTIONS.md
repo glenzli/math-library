@@ -2291,6 +2291,22 @@ $$
 
 </div>
 
+<div data-mb-solution="ch40-ex06-answer" data-mb-for="ch40-ex06">
+
+**40.6 题解。** 定义
+$$
+E_c f(x)=\frac1q\sum_{r=0}^{q-1}e^{-2\pi i c r/q}f(x+2\pi r/q).
+$$
+各次平移等距，系数模为一，故 $\|E_c f\|_p\le\|f\|_p$。在模式 $e^{ikx}$ 上，它乘以 $q^{-1}\sum_{r=0}^{q-1}e^{2\pi i(k-c)r/q}$。由几何级数，这个因子在 $k\equiv c\pmod q$ 时为一，在其余频率上为零。于是所求投影在三角多项式上等于 $E_c(R_{\ge a}-R_{\ge b+1})$，由稠密性在 $L^p$ 上仍成立。第40.4节给出其范数至多 $2C_p$。若没有频率同时满足两个条件，该投影为零。若至少有一个，由 Parseval 它在 $L^2$ 上是范数不超过一的正交投影，在任一保留模式上取等，所以范数为一。
+
+</div>
+
+<div data-mb-solution="ch40-ex07-answer" data-mb-for="ch40-ex07">
+
+**40.7 题解。** 对模式 $e^{ikx}$，$R_+$ 在 $k\ge0$ 时系数为一，在 $k<0$ 时为零，而 $P_0$ 只保留 $k=0$。因此 $H_{\mathbb T}$ 的系数在 $k>0$ 时为 $-i$，在 $k<0$ 时为 $i$，在 $k=0$ 时为零。将正、负模式按余弦与正弦各自的系数组合，得到 $H_{\mathbb T}\cos(nx)=\sin(nx)$、$H_{\mathbb T}\sin(nx)=-\cos(nx)$。两个非零频率系数的平方均为 $-1$，所以对三角多项式有 $H_{\mathbb T}^2 f=-(f-P_0f)$。由引理 40.4 和 $\|P_0f\|_p\le\|f\|_p$，两侧在 $L^p$ 上都是有界算子，命题 3.11 的稠密性遂将等式推广到整个 $L^p$。
+
+</div>
+
 ## 第四十一章
 
 <div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
