@@ -17,7 +17,7 @@
 
 ## 尚待对应的原文断言
 
-定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接号与整数余类坐标、练习 6.4 的 $\mathbb Q/\mathbb Z$ 内射分解尚待形式化。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
+定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接号与整数余类坐标、练习 6.4 的 $\mathbb Q/\mathbb Z$ 内射分解见末节。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
 
 ## 来源身份与验证
 
@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -61,4 +61,12 @@ done
 
 [CyclicTotalComplex.lean](CyclicTotalComplex.lean) 对两项整数分解的具体总复形给出有符号的微分和实际循环商。以 $u,v$ 为一次基，设 $g=\gcd(m,n)$。一次循环由 $c=-(m/g)u+(n/g)v$ 生成，二次微分把标准生成元送到 $gc$，所以循环商为 $\mathbb Z/g$。到第二变量分解的增广保留 $v$ 的系数，得到 $[n/g]_n$。到第一变量分解的增广保留 $u$ 的系数，得到 $[-m/g]_m$。将这两个坐标与第二批各自的乘法核同构复合，可读回两端的实际 Tor 对象。
 
-本段计入第 7.4 节第二段，固定源只取第 79 行。一般平衡同构及采用任意平坦分解的比较仍待对应。本册累计 19 个来源对象，其中 3 个完整复用 Mathlib，7 个包含新增证明并完整匹配，8 个部分匹配，1 个待实现。七份登记题解中，四份结论已匹配，三份部分匹配。
+本段计入第 7.4 节第二段，固定源只取第 79 行。一般平衡同构及采用任意平坦分解的比较仍待对应。第四批验收时共登记 19 个来源对象，其中 3 个完整复用 Mathlib，7 个包含新增证明并完整匹配，8 个部分匹配，1 个待实现。七份登记题解中，四份结论已匹配，三份部分匹配。
+
+## 练习 6.4 的有理数模整数内射分解
+
+[CyclicInjectiveResolution.lean](CyclicInjectiveResolution.lean) 用 Mathlib 的单位周期 AddCircle 表示 $D=\mathbb Q/\mathbb Z$，沿用可除群的内射性。模 $m$ 的类 $[a]_m$ 映到 $[a/m]$，乘 $m$ 在 $D$ 上满射，核由阶为 $m$ 的 $[1/m]$ 生成。这条短正合列给出次数二及以上为零的内射分解。
+
+与第一批的投射分解合用，取自系数 $\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/m,\mathbb Z/m)$ 中对应 $[1]_m$ 的非零元素。假设投射维数或内射维数为零，都会迫使这同一个元素为零，所以 $m\ge2$ 时两种维数均为一。
+
+练习 6.4 和配对题解保留原定位与双 SHA，结论已匹配。本册累计 19 个来源对象，其中 3 个完整复用 Mathlib，8 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。七份登记题解中，五份结论已匹配，两份部分匹配。
