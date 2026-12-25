@@ -509,6 +509,22 @@ $$
 
 </div>
 
+<div data-mb-solution="ch10-ex06-answer" data-mb-for="ch10-ex06">
+
+**解 10.6。** 给第 $j$ 张球面依次切开并封口，记第 $j$ 次操作后的闭流形为 $M_j$，其中 $M_0=M$。可选两两不交的领圈。第 $j$ 次切开后、还未封口的空间，可以从连通块 $P$ 得到。对先前已经处理的球面，接回两个封口球；对尚未处理的球面，接回原来的球面柱体；第 $j$ 张球面则保留两张边界。因此这份空间保持连通，第 $j$ 张球面在 $M_{j-1}$ 中不分离。命题 10.5 给 $M_{j-1}\cong M_j\#(S^2\times S^1)$。最后 $M_k=\widehat P$，于是得到所求迭代连通和。定理 10.1 进一步给 $b_1(M)=b_1(\widehat P)+k$。故 $k\le b_1(M)$，而等号恰当 $\widehat P$ 的第一 Betti 数为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex07-answer" data-mb-for="ch10-ex07">
+
+**解 10.7。** 由定理 10.1，
+$$
+H_1(N)\cong \mathbb Z/2\oplus\mathbb Z/3\cong\mathbb Z/6 .
+$$
+两份透镜空间由不可约的 $S^3$ 覆盖，故不可约而且是非平凡的素因子。定理 10.7 给出它们的唯一性。由定向 Poincaré 对偶和整数系数的一阶通用系数公式，有 $H_2(N)\cong H^1(N)\cong\operatorname{Hom}(H_1(N),\mathbb Z)=0$，所以命题 10.4 排除不分离球面。连通和自身的接缝是分离球面。它的两侧分别有非平凡基本群 $\mathbb Z/2$、$\mathbb Z/3$，所以都不是三球。而 $L(6,1)$ 一样有 $H_1\cong\mathbb Z/6$，也由 $S^3$ 覆盖，故不可约。
+
+</div>
+
 ## 第十一章
 
 <div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
@@ -545,6 +561,21 @@ $$
 
 </div>
 
+<div data-mb-solution="ch11-ex06-answer" data-mb-for="ch11-ex06">
+
+**解 11.6。** 两个行列式分别为 $-1$ 和 $7-8=-1$。下左项都是 $c=4$，由练习 11.5 的计算，两份流形都有 $H_1\cong\mathbb Z^4\oplus\mathbb Z/4$。接缝可以用右边界基 $(s_+,f_+)$ 表示，$[s_+]=0$，而 $[f_+]$ 生成四阶直和项，所以两种情况下接缝同调的像均为 $\mathbb Z/4$。第一份矩阵的上右项 $b=0$，能拼合整份 Seifert 纤维化，JSJ 环面族为空。第二份有 $b=2$，按例题 11.5，只有切开接缝才把它分成两份 Seifert 块，故 JSJ 环面族由接缝组成。一阶同调相同，所以仅靠该不变量无法区分它们。由第三十二章，第一份基本群有正规无限循环纤维子群，第二份没有，因而两空间不可能同胚。
+
+</div>
+
+<div data-mb-solution="ch11-ex07-answer" data-mb-for="ch11-ex07">
+
+**解 11.7。** 用 $x,y$ 作为 $\mathbb R/\mathbb Z$ 坐标。顶部 $(x,y,1)$ 与底部 $(x+ky,y,0)$ 相粘，所以
+$$
+[(x,y,t)]\longmapsto (y,t\bmod 1)
+$$
+定义了到 $T^2$ 的投影。固定右边两个坐标后，剩下的是 $x$ 的圆。沿底圆的普通短弧可用原乘积坐标给出局部平凡化，跨接缝时，纤维坐标的过渡是随 $y$ 变化的平移 $x\mapsto x+ky$，所以该投影确是圆丛。它给出全空间的 Seifert 结构。环面丛的万有覆盖仍是 $\mathbb R^3$，故全空间不可约，可以由定理 11.4 判定空 JSJ 环面族。若改看原来的投影到 $t\bmod1$，环面纤维在 $T^2\times\mathbb R$ 中是一份积纤维，包含诱导 $\pi_1$ 同构，再由覆盖投影在 $\pi_1$ 上单射，所以这张环面基本群不可压缩。
+
+</div>
 
 ## 第十二章
 
