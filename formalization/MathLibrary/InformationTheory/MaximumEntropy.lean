@@ -13,7 +13,8 @@ noncomputable section
 
 variable {α : Type*}
 
-private theorem uniform_divergence_gap [Fintype α] (p : PMF α) (s : Finset α) (hs : s.Nonempty)
+/-- The KL divergence to the uniform law on a finite cover is the maximum-entropy gap in bits. -/
+theorem uniform_divergence_gap [Fintype α] (p : PMF α) (s : Finset α) (hs : s.Nonempty)
     (h : p.support ⊆ (s : Set α)) :
     (klDivergence p (PMF.uniformOfFinset s hs)).toReal = Real.logb 2 s.card - entropy p := by
   classical
