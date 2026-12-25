@@ -7,8 +7,8 @@
 | 1 有限马尔可夫链与转移算子 | 1 | 18 | 0 | 0 | 5 / 0 / 0 |
 | 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
 | 3 分布为何忘掉了马尔可夫链的起点 | 0 | 20 | 0 | 0 | 5 / 0 / 0 |
-| 4 把马尔可夫链倒着播，什么时候看不出区别 | 0 | 8 | 1 | 8 | 2 / 1 / 2 |
-| 合计 | 2 | 59 | 1 | 8 | 17 / 1 / 2 |
+| 4 把马尔可夫链倒着播，什么时候看不出区别 | 0 | 9 | 0 | 8 | 3 / 0 / 2 |
+| 合计 | 2 | 60 | 0 | 8 | 18 / 0 / 2 |
 
 ## 过程语义
 
@@ -48,10 +48,12 @@
 
 `ReversalExercises.lean` 对练习 4.1 验证原联合流、平稳行及三个实际记录概率。正序中的指定记录概率为 $1/90$，倒放中的同一记录概率为 $2/45$，后者恰是正放中反向记录的概率。练习 4.2 证明对称核关于均匀行可逆。实际初始行为 $(3/4,1/4)$，其后两帧的边缘分别为 $(5/8,3/8)$ 与 $(9/16,7/16)$。倒放的两个合法核对当前状态零给出不同的下一帧概率 $1/6$ 与 $1/10$。第二个条件概率由原过程完整三帧路径与两帧历史的概率相除，共同转移因子在正历史上可消去，所以两步分别具有马尔可夫条件。
 
-前三章的 53 个源条目和 15 对习题题解均已匹配。第四章已经核对平稳反转核心、时变反向条件及练习 4.1–4.2。练习 4.3 已证反向核和取幂交换，四环的实际采样及可逆对比待完成。混合定义、正幂判据与其余算例和题解的状态见逐对象索引。
+`SampleReversal.lean` 从原过程的实际路径定义等距抽帧。过去的抽帧记录由当时的原过程历史决定，跨越 $m$ 步使用矩阵幂 $P^m$，初始分布仍是原过程的初始分布。平稳时，任意间隔的反向两端条件概率为反向核的同次幂。当原窗口长度为抽帧间隔的整倍数时，抽帧与倒放交换。四环例中一步两向概率分别为 $5/8$ 与 $1/8$。原核的平方分解为确定性对踵交换和均匀核的加权和。由一步流量不对称及两步流量对称，真实每步记录不可逆，真实每两步记录可逆。
+
+前三章的 53 个源条目和 15 对习题题解均已匹配。第四章已经核对平稳反转核心、时变反向条件及练习 4.1–4.3。混合定义、正幂判据、三环和三站算例，以及练习 4.4–4.5 的状态见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean`、`TwoStateMixingExamples.lean`、`RecordingChainExamples.lean`、`FiniteMixingCriteria.lean`、`StationaryReversal.lean` 与 `ReversalExercises.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean`、`TwoStateMixingExamples.lean`、`RecordingChainExamples.lean`、`FiniteMixingCriteria.lean`、`StationaryReversal.lean`、`ReversalExercises.lean` 与 `SampleReversal.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 70 个原文条目和 20 份题解的原字节校验。声明审计对索引中全部 375 个公开声明执行 `#check` 和 `#print axioms`，包括 361 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 70 个原文条目和 20 份题解的原字节校验。声明审计对索引中全部 397 个公开声明执行 `#check` 和 `#print axioms`，包括 383 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
