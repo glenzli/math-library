@@ -182,6 +182,29 @@ $$
 
 对同一复形改取 $N=\mathbb Z/m$ 的张量，微分成为零，$H_1(C\otimes N)=Ne\oplus Nf$。通往 Tor 的映射取 $e$ 的坐标，映到 $1$ 的任一类形如 $e+bf$，也被该自同构改动。这给出同调一侧同样的自然性障碍。
 
+## 7.8 何时可以把分解截在平坦模上
+
+第 7.3 节用一次 Tor 检验平坦性。若一次 Tor 已经非零，还可以问第几步的关系模开始平坦。沿用右模 $M$、左模 $N$ 的约定，定义 $\operatorname{fd}_R N$ 为使 $N$ 存在长度至多 $d$ 的平坦分解的最小整数 $d\ge0$。在这条正合增广列中，$d$ 以上的平坦项都为零。若没有有限分解，记为 $\infty$。零模取长度 $0$。对右模定义 $\operatorname{fd}_{R^{\mathrm{op}}}M$。
+
+**命题 7.5（平坦分解的长度判据）。** 对整数 $d\ge0$ 和左模 $N$，$\operatorname{fd}_R N\le d$ 当且仅当对每个右模 $M$ 都有 $\operatorname{Tor}^R_{d+1}(M,N)=0$。
+
+**证明。** 如果有长度至多 $d$ 的平坦分解，定理 7.3 允许在该分解上计算 Tor，故高于 $d$ 的各次 Tor 都消失。
+
+反之，选任意投射分解，将它写成短正合列 $0\to K_{i+1}\to P_i\to K_i\to0$，其中 $K_0=N$。因 $P_i$ 平坦，推论 7.4 给出 $\operatorname{Tor}^R_{j+1}(M,K_i)\cong\operatorname{Tor}^R_j(M,K_{i+1})$，其中 $j\ge1$。连用 $d$ 次（$d=0$ 时取恒等）后，假设化为 $\operatorname{Tor}^R_1(M,K_d)=0$ 对任意右模 $M$ 成立。第 7.3 节的一次 Tor 判据表明 $K_d$ 平坦。于是保留 $P_0,\ldots,P_{d-1}$ 并以 $K_d$ 作最后一项，就给出长度至多 $d$ 的平坦分解。若 $d=0$，直接用平坦模 $K_0=N$ 作零次分解。证毕。
+
+对右模用同一命题时，依据 $M\otimes_R N\cong N\otimes_{R^{\mathrm{op}}}M$ 翻转两个因子。翻转在用左 $R^{\mathrm{op}}$-模分解时逐项成立，再由定理 7.3 的平衡性得到 $\operatorname{Tor}^R_j(M,N)\cong\operatorname{Tor}^{R^{\mathrm{op}}}_j(N,M)$。因此左模与右模的平坦维数上确界相等。两者的 $\le d$ 判据都是 $\operatorname{Tor}_{d+1}^R(M,N)=0$ 对全部右模 $M$ 与左模 $N$ 成立。这个共同上确界称为 $R$ 的**弱全局维数**。投射模平坦，故它至多等于左全局维数，也至多等于右全局维数。
+
+**例 7.2（有理数模的两种分解长度）。** $\mathbb Q$ 是平坦 $\mathbb Z$-模。对任意阿贝尔群 $A$，$\mathbb Q\otimes_{\mathbb Z} A$ 可写成分式群 $S^{-1}A$，其中 $S=\mathbb Z\setminus\{0\}$。将 $(a/b)\otimes x$ 送到 $ax/b$，逆向将 $x/b$ 送到 $(1/b)\otimes x$。若两份分式因 $u(b'x-bx')=0$（$u\in S$）相等，则它们的逆像可写成共同的第一因子 $1/(ubb')$ 分别张量 $ub'x$ 和 $ubx'$，所以相等。两个构造在分式和纯张量生成元上互逆。若 $A\hookrightarrow B$ 是单射，分式 $x/b$ 在 $S^{-1}B$ 中为零，意味着某个 $u\in S$ 杀掉 $x$ 的像，由单射性可知 $ux=0$ 已在 $A$ 成立。张量保持单射，结合右正合性得到 $\operatorname{fd}_{\mathbb Z}\mathbb Q=0$。
+
+任意同态 $f:\mathbb Q\to\mathbb Z$ 都为零，因为每个 $f(q)$ 被每个正整数 $n$ 整除，商可取为 $f(q/n)$。因此 $\mathbb Q$ 无法嵌入自由阿贝尔群，后者的各坐标投影会把任何这样的嵌入变成零。投射模是自由模的直和项，所以 $\mathbb Q$ 的投射维数至少为 $1$。为求上界，令 $F=\bigoplus_{n\ge0}\mathbb Z e_n$，考虑
+
+$$
+0\longrightarrow F\xrightarrow{D}F\xrightarrow{\epsilon}\mathbb Q\longrightarrow0,
+\qquad D(e_n)=e_n-(n+1)e_{n+1},\quad \epsilon(e_n)=\frac1{n!}.
+$$
+
+$D$ 对非零有限和保留其最小非零指标处的系数，故为单射。$\epsilon D=0$，且每个分母可整除某个阶乘，所以 $\epsilon$ 满射。模去 $\operatorname{im}D$，任一有限和可以沿关系 $e_n=(n+1)e_{n+1}$ 集中为 $a e_N$。若原和在 $\ker\epsilon$ 中，则 $a/N!=0$，故 $a=0$。这给出一阶自由分解，于是 $\operatorname{pd}_{\mathbb Z}\mathbb Q=1$。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第七章)
@@ -207,5 +230,17 @@ $$
 <div data-mb-exercise="ha-universal-coefficients-two-relations">
 
 **练习 7.4**　取 $C_2=\mathbb Z c$、$C_1=\mathbb Z a\oplus\mathbb Z b$、$C_0=\mathbb Z g$，其余项为零。微分为 $d(c)=2b$、$d(a)=6g$、$d(b)=0$。令 $N=\mathbb Z/4$。计算 $H_*(C\otimes N)$ 与 $H^*(\operatorname{Hom}(C,N))$，并分别指出次数一中哪部分来自 Tor 或 Ext。
+
+</div>
+
+<div data-mb-exercise="ha-tor-dimension-divisible-torsion">
+
+**练习 7.5**　用 $0\to\mathbb Z\to\mathbb Q\to\mathbb Q/\mathbb Z\to0$ 和例 7.2 求 $\mathbb Q/\mathbb Z$ 的平坦维数。对 $m\ge2$，逐次算出 $\operatorname{Tor}^{\mathbb Z}_j(\mathbb Z/m,\mathbb Q/\mathbb Z)$，包括 $j=0$。
+
+</div>
+
+<div data-mb-exercise="ha-tor-dimension-dual-numbers">
+
+**练习 7.6**　设 $k$ 为域，$R=k[\epsilon]/(\epsilon^2)$。取 $R/(\epsilon)$ 为两个张量因子，求所有次数的 Tor，并判定该商模的平坦维数。
 
 </div>

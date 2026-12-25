@@ -166,6 +166,28 @@ $$
 
 </div>
 
+<div data-mb-solution="ha-ext-dimension-integers-solution" data-mb-for="ha-ext-dimension-integers">
+
+**解答 6.4**　记 $A=\mathbb Z/m$。乘 $m$ 的映射 $\mathbb Z\to\mathbb Z$ 单射且余核为 $A$，给出一阶自由分解。令 $D=\mathbb Q/\mathbb Z$。$D$ 可除，因而由命题 4.2 的证明可知它是内射阿贝尔群。乘 $m$ 的映射 $D\to D$ 满射，核由 $[1/m]$ 生成且阶为 $m$，故 $0\to A\xrightarrow{[1]_m\mapsto[1/m]}D\xrightarrow{\times m}D\to0$ 是一阶内射分解。
+
+对第一条分解取 $\operatorname{Hom}_{\mathbb Z}(-,A)$，上链微分为乘 $m$，即零，于是 $\operatorname{Ext}^1_{\mathbb Z}(A,A)\cong A\ne0$。在命题 6.4 中以 $d=0$ 分别检验两个变量，否定长度为零的投射与内射分解。因此 $\operatorname{pd}_{\mathbb Z} A=\operatorname{id}_{\mathbb Z} A=1$。
+
+</div>
+
+<div data-mb-solution="ha-ext-dimension-short-exact-solution" data-mb-for="ha-ext-dimension-short-exact">
+
+**解答 6.5**　对任意左模 $B$，第一变量的长正合列在次数 $d+1$ 给出
+
+$$
+\operatorname{Ext}^{d+1}_R(N,B)\longrightarrow
+\operatorname{Ext}^{d+1}_R(M,B)\longrightarrow
+\operatorname{Ext}^{d+1}_R(L,B).
+$$
+
+由命题 6.4，首尾两群都为零，故中间群为零。对所有 $B$ 都如此，再用该命题得到 $\operatorname{pd}_R M\le d$。取 $R=\mathbb Z$，在 $0\to\mathbb Z\xrightarrow{\times2}\mathbb Z\to\mathbb Z/2\to0$ 中，前两模是自由的，末模由上一题有投射维数 $1$。
+
+</div>
+
 ## 第七章
 
 <div data-mb-solution="ha-tor-1-solution" data-mb-for="ha-tor-1">
@@ -189,6 +211,18 @@ $$
 <div data-mb-solution="ha-universal-coefficients-two-relations-answer" data-mb-for="ha-universal-coefficients-two-relations">
 
 **解答 7.4**　整数同调为 $H_0(C)=\mathbb Z/6$、$H_1(C)=\mathbb Z/2$、$H_2(C)=0$。模 $4$ 后两个非零整数系数都成为乘 $2$，所以张量同调从零次起分别是 $N/2N$、$N[2]a\oplus (N/2N)b$、$N[2]c$。其中一次的 $a$ 分量记录乘 $6$ 后新出现的核，对应 $\operatorname{Tor}_1^{\mathbb Z}(H_0(C),N)$。Hom 的零次微分将 $u$ 送到 $(2u,0)$，一次将 $(v,w)$ 送到 $2w$。故上同调从零次起分别是 $N[2]$、$(N/2N)\oplus N[2]$、$N/2N$，一次的第一个分量对应 $\operatorname{Ext}^1_{\mathbb Z}(H_0(C),N)$。这里 $N[2]$ 与 $N/2N$ 都同构于 $\mathbb Z/2$。
+
+</div>
+
+<div data-mb-solution="ha-tor-dimension-divisible-torsion-solution" data-mb-for="ha-tor-dimension-divisible-torsion">
+
+**解答 7.5**　令 $D=\mathbb Q/\mathbb Z$。正合增广列 $\mathbb Z\to\mathbb Q\to D$ 中，$\mathbb Z$ 自由、$\mathbb Q$ 平坦，所以 $\operatorname{fd}_{\mathbb Z}D\le1$。用 $\mathbb Z/m$ 的乘 $m$ 自由分解计算 Tor，张量后在次数 $1,0$ 得到 $D\xrightarrow{\times m}D$。乘 $m$ 满射，因为可以把任意有理数代表除以 $m$。一次同调是核，由 $[1/m]$ 生成且阶为 $m$。零次为余核，等于零；次数 $j\ge2$ 时链群为零。一次 Tor 非零，由命题 7.5 判定 $\operatorname{fd}_{\mathbb Z}D=1$。
+
+</div>
+
+<div data-mb-solution="ha-tor-dimension-dual-numbers-solution" data-mb-for="ha-tor-dimension-dual-numbers">
+
+**解答 7.6**　将 $k$ 认作 $R/(\epsilon)$。由 $\ker(\times\epsilon)=\epsilon R=\operatorname{im}(\times\epsilon)$，以各非负次的一个 $R$、各正次微分乘 $\epsilon$ 及零次商映射给出 $k$ 的自由分解。张量另一个 $k$ 后，每次得到 $k$，每条微分为零。因此 $\operatorname{Tor}^R_j(k,k)\cong k$ 对所有 $j\ge0$ 成立。对任何有限 $d$，命题 7.5 所需的 $\operatorname{Tor}^R_{d+1}(-,k)$ 全消失条件都被右模 $k$ 违反，故 $\operatorname{fd}_R k=\infty$。
 
 </div>
 
@@ -412,6 +446,30 @@ $$
 **解答 15.5**　设 $f:M\to N$ 满且 $n\in N^G$，任选 $m$ 使 $f(m)=n$。令 $m'=|G|^{-1}\sum_{g\in G}gm$。群作用将和中的项重排，所以 $m'$ 固定。由等变性，$f(m')=|G|^{-1}\sum_{g\in G}gn=n$，故固定子模上的箭头满。
 
 再取 $k=\mathbb F_p$、$G=C_p$。增广将每个群元素送到 $1$，是满且等变，右端 $k$ 取平凡作用。左正则作用下的固定元系数必须全相同，因为左乘群元素传递地置换全部基。因此左端固定子模由 $\sum_{g\in G}g$ 张成，这个生成元非零，但在增广下映为 $p=0$。右端固定子模仍是整个 $k$。故固定子模上的箭头是从一维到一维的零映射，不满；缺少 $1/p$ 时，平均不能把一个原像修正成固定原像。
+
+</div>
+
+<div data-mb-solution="ha-bar-normalized-sign-solution" data-mb-for="ha-bar-normalized-sign">
+
+**解答 15.6**　每次的正规化上链群为 $\mathbb Z$，正次通过在 $(t,\ldots,t)$ 取值获得这个坐标。由于 $t^2=1$，余边界公式的中间项都为零。首项乘 $-1$，尾项乘 $(-1)^{n+1}$，故 $n$ 次余边界在 $n$ 为偶数时乘 $-2$，在 $n$ 为奇数时为零。零次公式 $m\mapsto tm-m=-2m$ 也给同样结果。
+
+零次和正偶次的微分都是单射，故同调为零。正奇次的微分为零，前一项的像为 $2\mathbb Z$，故各正奇次同调为 $\mathbb Z/2$。
+
+</div>
+
+<div data-mb-solution="ha-bar-normalized-carry-solution" data-mb-for="ha-bar-normalized-carry">
+
+**解答 15.7**　由平凡作用，$\delta f(g,h)=f(h)-f(gh)+f(g)$，且 $f(1)=0$。四个坐标依次为 $(2a-b,a+b,a+b,2b-a)$。
+
+令 $i\oplus j$ 是 $i+j$ 模三在 $\{0,1,2\}$ 内的代表。先合并 $i,j$ 再加 $\ell$，两次进位之和为
+$$
+\left\lfloor\frac{i+j}{3}\right\rfloor+
+\left\lfloor\frac{(i\oplus j)+\ell}{3}\right\rfloor
+=\left\lfloor\frac{i+j+\ell}{3}\right\rfloor.
+$$
+先合并 $j,\ell$ 得到相同的总进位，所以 $\delta c(t^i,t^j,t^\ell)=0$。当任一参数为 $1$ 时进位为零，故 $c$ 是正规化闭上链。
+
+$c$ 的四个坐标为 $(0,1,1,1)$。若它是 $\delta f$，前两个坐标给出 $2a=b$ 和 $a+b=1$，推出 $3a=1$，在整数中无解。取 $a=1,b=2$，余边界的四个坐标为 $(0,3,3,3)$，即 $3c$。故 $[c]$ 恰有阶三。
 
 </div>
 

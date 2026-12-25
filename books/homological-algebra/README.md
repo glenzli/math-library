@@ -4,7 +4,7 @@
 
 ## 阅读入口
 
-读者需熟悉模、子模、商模和交换图。第一章先用模解释核、余核与正合性，再建立一般阿贝尔范畴中的证明。书中的 $R$ 是含幺环，除 Tor 中明确标明的右模外，$R$-模指单位元作用为恒等的左模。前半部用下标记录降次数的复形，第九章起用上指标记录升次数的复形。
+读者需熟悉模、子模、商模和交换图。模的定义与呈示、Hom 和张量积可分别参照《抽象代数》第九、十一章；函子与自然变换可参照《范畴论》第一章。第一章先用模解释核、余核与正合性，再建立一般阿贝尔范畴中的证明。书中的 $R$ 是含幺环，除明确标明的右模外，$R$-模指单位元作用为恒等的左模。链复形用下标记录降次数的微分，上链复形用上指标记录升次数的微分。[模与呈示](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/abstract-algebra/09_modules_and_presentations.md) · [Hom 与张量积](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/abstract-algebra/11_hom_and_tensor_products.md) · [范畴、函子与自然变换](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/category-theory/01_categories_functors_natural_transformations.md)
 
 - [第一章　阿贝尔范畴与正合列](01_abelian_categories_and_exact_sequences.md)
 - [第二章　链复形与链同伦](02_chain_complexes_and_chain_homotopy.md)
@@ -51,7 +51,7 @@
 - [第四十三章　一次类的平方留下了方程中哪些二次型](43_yoneda_squares_and_intrinsic_quadratic_pencils.md)
 - [习题解答](SOLUTIONS.md)
 
-前七章从正合列写到 Ext 与 Tor 的两变量计算。第 8–11 章用滤过和导出范畴组织这些构造，第 12–13 章用周期分解、Koszul 复形和逆系统检验算法。第 14–15 章再讨论同伦直极限、紧性与一般群的上同调。第 16–17 章具体计算二阶群扩张、有限指数转移和双陪集公式。局部化、三角结构与无界替代所用的外部输入可在对应章节查到精确版本。
+前七章从正合列写到 Ext 与 Tor 的两变量计算，再用高次消失判定投射、内射与平坦分解的长度。第 8–11 章用滤过和导出范畴组织这些构造，第 12–13 章用周期分解、Koszul 复形和逆系统检验算法。第 14–15 章讨论同伦直极限、紧性与一般群的上同调。第十五章把 bar 分解换成正规化模型，给第十六章的二阶群扩张准备因子集的坐标；第十七章具体计算有限指数转移和双陪集公式。局部化、三角结构与无界替代所用的外部输入可在对应章节查到精确版本。
 
 第十八、十九章回到超曲面模：由矩阵分解给出周期自由分解，再用二周期同伦解释稳定映射。
 

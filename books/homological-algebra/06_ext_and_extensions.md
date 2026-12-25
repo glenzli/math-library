@@ -129,6 +129,39 @@ $$
 
 更高次数可以在 $R=k[\epsilon]/(\epsilon^2)$ 上出现。$k=R/(\epsilon)$ 有由乘 $\epsilon$ 构成的周期自由分解，正合性来自 $\ker(\times\epsilon)=\epsilon R=\operatorname{im}(\times\epsilon)$。对它取 $\operatorname{Hom}_R(-,k)$ 后，微分为零。短正合列 $0\to k\to R\to k\to0$ 中左箭头送 $1$ 到 $\epsilon$，其拼接 $n$ 次所得扩张正是周期分解的截断，其中最高关系模 $\epsilon R$ 到 $k$ 的映射送 $\epsilon$ 到 $1$。故这个一次类的每个正次幂均非零。
 
+## 6.5 哪一次 Ext 能判定分解已经够长
+
+两项自由分解算出了 $\mathbb Z/m$ 的全部 Ext。反过来，即使手头只有一条还在继续的分解，有时也能用 Ext 判定第几次关系模已经投射，因而可以在那里结束。
+
+对左 $R$-模 $M$，定义投射维数 $\operatorname{pd}_R M$ 为使 $M$ 存在长度至多 $d$ 的投射分解的最小整数 $d\ge0$。这里长度至多 $d$ 指各 $P_j$ 在 $j>d$ 时为零。内射维数 $\operatorname{id}_R M$ 用同样的长度约定取内射分解中的最小 $d$。若相应的有限分解不存在，维数记为 $\infty$。零模可用只含零模的分解，两个维数都取 $0$。
+
+**命题 6.4（用一个正次数检验分解长度）。** 对任意左 $R$-模 $M$ 和整数 $d\ge0$，
+
+$$
+\begin{aligned}
+\operatorname{pd}_R M\le d
+&\iff \operatorname{Ext}^{d+1}_R(M,B)=0\quad\text{对每个左模 }B,\\
+\operatorname{id}_R M\le d
+&\iff \operatorname{Ext}^{d+1}_R(A,M)=0\quad\text{对每个左模 }A.
+\end{aligned}
+$$
+
+**证明。** 长度至多 $d$ 的相应分解取 Hom 后在高于 $d$ 的次数为零，所以给出两个正向推论。
+
+对于第一条的逆向，固定任意投射分解，沿它写出 $K_0=M$ 和短正合列 $0\to K_{i+1}\to P_i\to K_i\to0$。由第 6.1 节的长正合列，逐次得到
+
+$$
+\operatorname{Ext}^{d+1}_R(M,B)\cong\operatorname{Ext}^1_R(K_d,B).
+$$
+
+当 $d=0$ 时这就是恒等。取 $B=K_{d+1}$，原分解中的扩张 $0\to K_{d+1}\to P_d\to K_d\to0$ 所在的 Ext 群为零。由定理 6.2，这个扩张分裂，故 $K_d$ 是投射模 $P_d$ 的直和项，因而投射。将分解截为 $0\to K_d\to P_{d-1}\to\cdots\to P_0\to M\to0$ 即可。若 $d=0$，直接以 $K_0=M$ 作零次分解。
+
+对于第二条的逆向，固定任意内射分解，写 $C_0=M$ 和 $0\to C_i\to I^i\to C_{i+1}\to0$。第二变量的长正合列给出 $\operatorname{Ext}^{j+1}_R(A,C_i)\cong\operatorname{Ext}^{j}_R(A,C_{i+1})$，其中 $j\ge1$，因为两侧相邻的正次 $\operatorname{Ext}_R(A,I^i)$ 项为零。重复后得到 $\operatorname{Ext}^{d+1}_R(A,M)\cong\operatorname{Ext}^1_R(A,C_d)$，在 $d=0$ 时仍是恒等。取 $A=C_{d+1}$，则 $0\to C_d\to I^d\to C_{d+1}\to0$ 分裂，故 $C_d$ 内射。用它作为最后一个内射项得到长度至多 $d$ 的分解，$d=0$ 时由 $C_0=M$ 内射直接得到。证毕。
+
+例如 $R=k[\epsilon]/(\epsilon^2)$、$k=R/(\epsilon)$ 的前述计算给出 $\operatorname{Ext}^n_R(k,k)\cong k$ 对每个 $n\ge0$ 成立，故 $k$ 的投射维数与内射维数均为 $\infty$。练习 6.3 中 $\operatorname{Ext}^{>0}_R(k,R)$ 却全为零。同一个源换不同的系数就有这两种结果，因此判定分解长度时要检验所有系数。
+
+把左模的投射维数取上确界，得到环的**左全局维数** $\operatorname{l.gl.dim}R$。由命题 6.4，投射维数的上确界与内射维数的上确界均以满足下述条件的最小 $d\ge0$ 为值：对所有左模 $A,B$ 有 $\operatorname{Ext}^{d+1}_R(A,B)=0$。若没有这样的有限 $d$，两个上确界都为 $\infty$。右全局维数用右模定义，判据应用于 $R^{\mathrm{op}}$。后文用[局部环的最小自由分解](40_local_minimal_free_resolutions_and_betti_numbers.md)把有限生成模的长度变为剩余域上的可算数据。可对读 [Weibel, An Introduction to Homological Algebra, §4.1, Theorem 4.1.2](https://math.mit.edu/~hrm/palestine/weibel/04-homological_dimension.pdf#page=1)。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第六章)
@@ -148,5 +181,17 @@ $$
 <div data-mb-exercise="ha-ext-3">
 
 **练习 6.3**　在 $R=k[\epsilon]/(\epsilon^2)$ 上证明 $\operatorname{Ext}^n_R(k,R)=0$ 对 $n>0$ 成立，并求 $\operatorname{Hom}_R(k,R)$。
+
+</div>
+
+<div data-mb-exercise="ha-ext-dimension-integers">
+
+**练习 6.4**　设 $m\ge2$。分别给出 $\mathbb Z/m$ 的一阶投射分解与一阶内射分解，再用同一个 Ext 群证明二者的长度最小。
+
+</div>
+
+<div data-mb-exercise="ha-ext-dimension-short-exact">
+
+**练习 6.5**　设 $0\to L\to M\to N\to0$ 为左 $R$-模的短正合列，$d\ge0$。证明当 $\operatorname{pd}_R L,\operatorname{pd}_R N\le d$ 时，$\operatorname{pd}_R M\le d$。构造一个 $L,M$ 都投射而 $N$ 的投射维数为 $1$ 的例子。
 
 </div>

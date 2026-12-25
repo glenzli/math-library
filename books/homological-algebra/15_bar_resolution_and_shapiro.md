@@ -115,6 +115,26 @@ $$
 
 对照资料：[Romyar Sharifi：Group cohomology](https://math.ucla.edu/~sharifi/notes/groupcoh-ch01.html)，[Kenneth S. Brown：Cohomology of Groups](https://link.springer.com/book/10.1007/978-1-4684-9327-6)。
 
+## 15.5 为什么可以省去含单位元的参数
+
+用 Bar 上链求一个二阶类时，遇到 $f(1,g)$、$f(g,1)$ 的取值。下一章从保持单位元的截面构造因子集，这两种取值都为零。能否只用这一类上链，连高次数也一起计算？
+
+令 $R=\mathbb Z[G]$，沿用左 $R$-模 $P_n=\mathbb Z[G^{n+1}]$。除了删去一个坐标的面映射，还可用重复第 $i$ 个坐标的映射 $P_n\to P_{n+1}$ 作为退化。更一般地，记 $\Delta$ 为有限非空有序集 $[n]=\{0,\ldots,n\}$ 及保序映射组成的范畴。对 $\alpha:[m]\to[n]$，令 $P(\alpha):P_n\to P_m$ 抽取序列 $(g_{\alpha(0)},\ldots,g_{\alpha(m)})$，并线性延拓。抽取与左平移交换，所以得到 $R$-线性映射。抽取保持恒等并反转复合，故这定义了单纯 $R$-模 $P:\Delta^{\mathrm{op}}\to R\text{-}\mathrm{Mod}$。它的交错面链复形就是已经构造的 $P_\bullet$。
+
+设 $D_n\subset P_n$ 由含相邻相等坐标的元组生成。这些元组正好由退化得到，且 $D_0=0$。若某元组满足 $g_i=g_{i+1}$，删去这两项中的任一项得到同一个结果，符号相反；其余删除项仍含相邻重复。因此 $d_n(D_n)\subset D_{n-1}$。令 $\overline P_n=P_n/D_n$，取诱导的链微分及原来的零次增广。这是单纯 $R$-模的正规化链复形的商模型。
+
+**命题 15.8（正规化 Bar 分解）。** 对任意群 $G$，$\overline P_\bullet\to\mathbb Z$ 仍是平凡左 $R$-模的自由分解，且商映射 $P_\bullet\to\overline P_\bullet$ 是 $R$-线性的链同伦等价。
+
+**证明。** 作为阿贝尔群，商由相邻坐标各异的元组自由生成。这些元组仍按 $G$ 的左对角作用分轨道，每条轨道恰有一个以 $1$ 开头的代表，且稳定子平凡。因此以这些代表为基得到自由 $R$-模，零次也包括代表 $(1)$。
+
+第 15.1 节在首位插入 $1$ 的收缩把已有相邻重复的元组仍送到含相邻重复的元组。所以它给商的增广复形一个阿贝尔群上的收缩，原来的 $ds+sd=1$ 和 $\epsilon s_{-1}=1$ 均在商中成立。由此得到正合性。商映射是两条自由分解之间提升 $\mathbb Z$ 上恒等的链映射。由[比较定理 4.4](04_projective_and_injective_resolutions.md)，可在反方向取 $R$-线性提升，两个复合分别链同伦于相应的恒等。这证明链同伦等价。证毕。
+
+沿商映射预复合，将 $\operatorname{Hom}_R(\overline P_\bullet,M)$ 嵌入 $C^\bullet(G,M)$。它的像在齐次坐标下是消去所有相邻重复元组的上链，换到命题 15.2 的非齐次坐标，就是只要任一参数为 $1$ 便取零的函数。在零次没有参数，仍取整个 $M$。这些函数在原余边界下构成子复形，且包含诱导同调同构，因为对链同伦等价取 Hom 仍得上链同伦等价。这给出了下一章中规范化因子集在整个群上同调复形中的位置。
+
+**例 15.9（二阶群的正规化上链）。** 设 $G=C_2=\{1,t\}$，$A$ 是带平凡作用的阿贝尔群。每个正次的正规化函数只在全为 $t$ 的参数上允许非零，因此每次上链群都可写成 $A$。在全为 $t$ 的参数上计算命题 15.2 的公式，中间项因 $t^2=1$ 而消失，只留下首尾两项。在次数 $n$，微分是乘 $1+(-1)^{n+1}$，$n=0$ 也成立，因为平凡作用使零次微分为零。所以 $H^0(C_2,A)=A$，正奇次同调为 $A[2]=\{a:2a=0\}$，正偶次同调为 $A/2A$。例如 $A=\mathbb Z/2$ 时各次均为 $\mathbb Z/2$；第 15.4 节群阶在系数上可逆的假设在这里失效。
+
+上面用显式收缩完成了 bar 分解的比较。一般的 Dold–Kan 定理将正规化组织为一个范畴等价，源为任意阿贝尔范畴 $\mathcal A$ 的单纯对象范畴，目标为 $\mathcal A$ 中的非负链复形范畴。一般结论的陈述及证明见 [Stacks Project, Theorem 14.24.3](https://stacks.math.columbia.edu/tag/019G)。阿贝尔群情形可以从退化分解读到按满射重建单纯对象的公式。[退化分解](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/category-theory/57_normalized_simplicial_chains_and_degeneracies.md) · [按满射重建单纯对象](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/category-theory/58_dold_kan_by_surjection_summands.md)
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第十五章)
@@ -146,5 +166,17 @@ $$
 <div data-mb-exercise="ha-averaging-failure">
 
 **练习 15.5**　设 $G$ 有限，且底环 $k$ 中群阶可逆。用平均说明任一满的 $k[G]$-模同态 $M\to N$ 在固定子模上仍满。再令 $k=\mathbb F_p$、$G=C_p$，对增广 $k[G]\to k$ 说明结论为什么失败，并写出其固定子模上的映射。
+
+</div>
+
+<div data-mb-exercise="ha-bar-normalized-sign">
+
+**练习 15.6**　设 $C_2=\{1,t\}$，$t$ 在 $A=\mathbb Z$ 上作用为取负。用正规化上链写出每条余边界，并计算所有 $H^n(C_2,A)$，包括 $n=0$。
+
+</div>
+
+<div data-mb-exercise="ha-bar-normalized-carry">
+
+**练习 15.7**　设 $G=C_3=\langle t\rangle$，系数取平凡模 $\mathbb Z$。正规化一次上链由 $f(t)=a,f(t^2)=b$ 决定。按 $(t,t),(t,t^2),(t^2,t),(t^2,t^2)$ 的次序求 $\delta f$ 的坐标。再证明进位函数 $c(t^i,t^j)=\lfloor(i+j)/3\rfloor$（$0\le i,j<3$）为二阶闭上链，并由这些坐标判定它的上同调类的阶。
 
 </div>
