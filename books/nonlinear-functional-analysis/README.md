@@ -47,11 +47,11 @@
 
 第八章证明第一章所用 Brouwer 定理并把 Schauder 推广到 Banach 空间的闭凸集；第九章把先验有界性转成 Schaefer 存在结论，用于非线性积分方程和连续向量场的初值问题。
 
-第十章给出 Banach 局部逆的目标半径、导数与残量界；第十一章比较统一收缩与强单调下的全局逆、以及只有局部逆的反例。
+[第十章](10_quantitative_banach_local_inverse.md)给出 Banach 局部逆的目标半径、导数与残量界，再用增广映射得到随参数变化的光滑解图。[第二十二章](22_simple_kernel_reduction_and_local_bifurcation.md)用这个解图作单核分岔约化。第十一章比较统一收缩与强单调下的全局逆并给出局部逆无法整体延拓的反例。
 
 第十四章估计实 Lp 的一致凸性模和两类最优幂；第十五章用中点亏量证明距离投影、近似误差与弱强收敛，并给出非 Hilbert 投影不扩张失效的例子。
 
-第十八章用有限维 Galerkin 方程、强制界与 Minty 比较证明单值 Browder–Minty 定理；第十九章逐项核对 p-Laplace 假设并由通量幂次下界得到稳定性及离散强收敛。
+[第十八章](18_browder_minty_and_monotone_galerkin.md)用有限维 Galerkin 方程、强制界与 Minty 比较证明单值 Browder–Minty 定理，并用弱紧球上的有限交性质覆盖一般反身空间。第十九章逐项核对 p-Laplace 假设，并由通量幂次下界得到稳定性及离散强收敛。
 
 第二十章用正则零点的行列式符号构造 Brouwer 度；第二十一章通过紧像的有限维逼近构造 Leray–Schauder 度，并用一族移动投影说明为何同伦需要联合紧性。
 

@@ -52,6 +52,25 @@ $$
 
 有限维的防逃界、抽取弱极限、用固定比较点代替浮动非线性项是三件事。特别是 $u_n$ 弱趋于 $u$ 不给 $Au_n$ 的弱星极限必是 $Au$；式 (18.3) 正是避免这一无根据替换的步骤。下一章将用一个真实的梯度能量检查这些假设，也说明何时还能把弱极限升级为强极限。
 
+## 18.3 在一般反身空间中同时满足所有检验
+
+在可分空间里，可以用一个递增的试验空间序列逼近任意测试向量。一般反身空间里的每组有限测试也能用同一个先验界控制，于是可以把问题改写成弱紧球内的一族闭条件。
+
+**定理 18.3（一般反身空间上的单调满射）。** 在定理 18.2 中只要求 $X$ 反身，其余算子假设保持。则对任何 $f\in X^*$ 仍有 $Au=f$ 的解，严格单调时解唯一。
+
+**证明。** 固定 $f$。证明定理 18.2 时，每个有限维子空间 $V$ 上的方程 (18.2) 都有解 $u_V$。由 (18.1) 可以选同一个 $R>0$，使所有这些解都满足 $\|u_V\|\le R$。反身性给出闭球 $B_R$ 的弱紧性，见[《泛函分析》推论 23.3](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/23_banach_alaoglu_goldstine_and_reflexivity.md)。
+
+对每个 $v\in X$，定义
+$$
+C_v=\{u\in B_R:\langle f-Av,u-v\rangle\ge0\}.
+$$
+因 $f-Av\in X^*$，$C_v$ 是弱闭的。对任意有限个 $v_1,\ldots,v_m$，令 $V$ 为它们的线性张成。相应 $u_V$ 属于 $B_R$，且 $u_V-v_i\in V$。用 (18.2) 和单调性得到
+$$
+\langle f-Av_i,u_V-v_i\rangle
+=\langle Au_V-Av_i,u_V-v_i\rangle\ge0 .
+$$
+故每有限个 $C_v$ 都有公共点。由 $B_R$ 的弱紧性，全部 $C_v$ 的交非空。取其中一点 $u$，对 $v=u-th$ 的条件除以 $t>0$，再令 $t\downarrow0$，半连续性给 $\langle f-Au,h\rangle\ge0$。以 $-h$ 再用一次便取等，所以 $Au=f$。若有两个不同解，其单调配对等于零，因而严格单调时只能有一个解。
+
 ## 习题
 
 <div data-mb-exercise="ch18-ex01">
@@ -81,6 +100,12 @@ $$
 <div data-mb-exercise="ch18-ex05">
 
 **习题 18.5。** 已知 $Au_*=f$ 且 $\langle Au-Av,u-v\rangle\ge m\|u-v\|^2$ 对所有 $u,v$ 成立，其中 $m>0$。若 $z$ 满足 $\langle f-Av,z-v\rangle\ge-\epsilon$ 对所有 $v$ 成立，证明 $\|z-u_*\|\le 2\sqrt{\epsilon/m}$。
+
+</div>
+
+<div data-mb-exercise="ch18-ex06">
+
+**习题 18.6。** 设 $X$ 为任意实反身 Banach 空间，$A:X\to X^*$ 半连续于直线且在有界集上有界。若对某个 $m>0$ 及所有 $u,v$ 有 $\langle Au-Av,u-v\rangle\ge m\|u-v\|^2$，证明 $A$ 双射并给逆映射一个全局 Lipschitz 常数。证明强制性时允许 $A(0)\ne0$。
 
 </div>
 
