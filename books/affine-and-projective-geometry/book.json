@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "affine-and-projective-geometry",
   "title": "仿射与射影几何",
-  "description": "从平行与重心坐标进入射影平面、交比、对偶与圆锥曲线。",
+  "description": "从仿射坐标进入射影变换、二次曲线和空间关联，再研究不同底域的共线变换与有限平面。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -227,6 +227,21 @@
       "id": "hilbert-simplex-variation-norm-and-geodesics",
       "file": "43_hilbert_simplex_variation_norm_and_geodesics.md",
       "title": "第四十三章　为什么一块开单形的射影交比距离会变成对数坐标中的范数"
+    },
+    {
+      "id": "semilinear-collineations-and-affine-completion",
+      "file": "44_semilinear_collineations_and_affine_completion.md",
+      "title": "第四十四章　换了底域，共线变换还由矩阵决定吗"
+    },
+    {
+      "id": "parallel-classes-and-a-non-desarguesian-plane",
+      "file": "45_parallel_classes_and_a_non_desarguesian_plane.md",
+      "title": "第四十五章　九阶平面里，透视三角形为何失去透视轴"
+    },
+    {
+      "id": "tangent-lemma-and-finite-ovals",
+      "file": "46_tangent_lemma_and_finite_ovals.md",
+      "title": "第四十六章　奇阶平面里的卵形怎样从切线长成圆锥曲线"
     },
     {
       "id": "solutions",
