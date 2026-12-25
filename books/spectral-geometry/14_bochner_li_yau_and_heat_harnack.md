@@ -97,6 +97,61 @@ $$
 
 式 (14.6) 的前因子使用全局体积，不声称是短时间的精确点态渐近。局部体积、距离和曲率可以给更精细的高斯型界。原始梯度估计和 Harnack 论证见 [Li 与 Yau，*On the parabolic kernel of the Schrödinger operator*](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6384-11511_2006_Article_BF02399203.pdf) §1–2；本章只证明固定度量、闭流形、非负 Ricci 的基本情形。
 
+## 14.4 最低振动频率何时迫使流形是圆球
+
+在圆球上沿一根固定的轴读高度，经过最高点的一条大圆读到的是余弦。这个函数在极点附近向各个方向弯曲得一样，Hessian 只有迹的部分。对一般流形，把本征函数的 Hessian 分成迹和无迹两部分，就能估计最低频率。若估计达到等号，所有方向的二阶导数再次由同一个函数值决定。沿从最高点出发的测地线积分这个条件，就能重建每一层等高面的度量。
+
+**定理 14.6（Lichnerowicz–Obata）。** 设 $(M,g)$ 为 $d\ge2$ 维闭连通黎曼流形，且 $\operatorname{Ric}\ge(d-1)\kappa g$，其中 $\kappa>0$。则 $-\Delta$ 的第一正特征值满足 $\lambda_1\ge d\kappa$。等号成立当且仅当 $(M,g)$ 等距于半径 $1/\sqrt\kappa$ 的圆球面。
+
+**证明。** 第十一章给出离散谱，结合第十三章可将每个 $L^2$ 本征函数用 $f=e^{t\lambda}H_tf$ 写成光滑函数。对实本征函数 $f$、$-\Delta f=\lambda f$ 且 $\lambda>0$，在闭流形上积分 (14.1) 并分部积分，得到
+
+$$
+\begin{aligned}
+\lambda\int_M |\nabla f|^2\,\mathrm dV_g
+&=\int_M \bigl(|\nabla^2 f|^2+\operatorname{Ric}(\nabla f,\nabla f)\bigr)\,\mathrm dV_g\\
+&\ge\frac1d\int_M(\Delta f)^2\,\mathrm dV_g+(d-1)\kappa\int_M|\nabla f|^2\,\mathrm dV_g.
+\end{aligned}
+\tag{14.7}
+$$
+
+右侧第一项来自 $|\nabla^2 f|^2=|\nabla^2 f-(\Delta f/d)g|^2+(\Delta f)^2/d$。由 $\int|\nabla f|^2=\lambda\int f^2$，(14.7) 给 $(1-1/d)\lambda\ge(d-1)\kappa$。若 $\lambda=d\kappa$，两个连续的非负误差项的积分都为零，特别有
+
+$$
+\nabla^2 f=-\kappa f\,g .
+\tag{14.8}
+$$
+
+**等号情形。** 由于 $\lambda>0$，积分本征方程得 $\int_M f\,\mathrm dV_g=0$。因此可取最大点 $p$，使 $A=f(p)>0$、$\nabla f(p)=0$。沿任一从 $p$ 出发的单位速测地线 $\gamma$，式 (14.8) 给 $(f\circ\gamma)''=-\kappa(f\circ\gamma)$，所以
+
+$$
+f(\gamma(r))=A\cos(\sqrt\kappa\,r).
+\tag{14.9}
+$$
+
+记 $R=\pi/\sqrt\kappa$，$r(x)=d_g(p,x)$。由 Bonnet–Myers 界 $r(x)\le R$（《微分流形与黎曼几何》第十七章）。对到 $x$ 的最短段使用 (14.9)，得 $f(x)=A\cos(\sqrt\kappa\,r(x))$。反过来，对任一起始方向，将 (14.9) 与终点距离的这个公式比较。余弦在 $[0,\pi]$ 上单调，故从 $p$ 出发的每一条单位速测地线在参数 $0\le r\le R$ 时都达到对应距离。
+
+当 $0<r(x)<R$，由 $r(x)=\kappa^{-1/2}\arccos(f(x)/A)$ 可知距离光滑。它是 $1$-Lipschitz，且沿任一到 $x$ 的最短段，终点处沿速度的导数为 $1$，故 $\nabla r$ 就是该终端单位速度。任意两条这样的段在终点具有相同位置和速度，因而重合。于是用 $r$ 和初始单位方向 $\theta\in S(T_pM)$ 可以参数化 $0<r<R$ 的区域。参数化的逆也光滑。沿 $-\nabla r$ 流回一个足够小的正半径，在正常坐标中即可读出初始方向，且该流随初值和时间光滑变化。
+
+由 (14.8) 和 $f=A\cos(\sqrt\kappa\,r)$ 的链式法则，在这个区域有
+
+$$
+\nabla^2 r=\sqrt\kappa\cot(\sqrt\kappa\,r)(g-\mathrm dr\otimes\mathrm dr).
+\tag{14.10}
+$$
+
+极坐标下径向量为 $\nabla r$，故 $g=\mathrm dr^2+h_r$，其中 $h_r$ 是初始方向球上的一族度量。对切向量求导，$\partial_r h_r=2\nabla^2 r|_{\mathrm{tan}}$，因为 $\mathcal L_{\nabla r}g=2\nabla^2 r$。解 (14.10) 给出的标量方程，得到 $h_r/\sin^2(\sqrt\kappa\,r)$ 与 $r$ 无关。在 $r\downarrow0$ 的正常坐标下，$r^{-2}h_r$ 趋于由 $g_p$ 诱导的单位方向球度量，所以
+
+$$
+g=\mathrm dr^2+\frac{\sin^2(\sqrt\kappa\,r)}{\kappa}\,g_{S(T_pM)}.
+\tag{14.11}
+$$
+
+当 $r\uparrow R$，切向球的直径由 (14.11) 趋于零。单位方向球连通，因而任意两条从 $p$ 出发的单位速测地线在 $R$ 时到达同一点 $q$。每个距离为 $R$ 的点可由一条最短段到达，所以它就是 $q$。式 (14.11) 给出圆球去掉两极以后到 $M\setminus\{p,q\}$ 的光滑等距。在维数至少二，删去有限个点不改变剩余点之间的距离。若最短测地线经过被删点，可在任意小坐标球中用绕开该点且长为 $O(\epsilon)$ 的弧替代半径 $\epsilon$ 内的一小段。该等距因而延拓到两个完备空间的距离等距。
+
+为检查延拓在极点处的光滑性，先在目标极点附近选一组基准点，使到它们的平方距离函数组成局部坐标。具体地，从目标极点沿一组正交单位向量各走距离 $\epsilon$，平方距离函数在极点的梯度就是相应的单位向量乘 $-2\epsilon$。基准点在等距下有距源极点同样近的原像。取 $\epsilon$ 足够小，保证源端对应的平方距离函数也在凸正常邻域内光滑，则目标坐标的拉回正是这些光滑函数。交换源与目标可证逆也光滑。连续性再将度量等式延到两极。
+
+反过来，半径 $1/\sqrt\kappa$ 的圆球的任一非零线性坐标限制满足 (14.8)，取迹给特征值 $d\kappa$。谱估计说明这是第一正特征值。等号刚性的原始论证见 [Obata，*Certain conditions for a Riemannian manifold to be isometric with a sphere*](https://doi.org/10.2969/jmsj/01430333)。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十四章)
@@ -128,5 +183,29 @@ $$
 <div data-mb-exercise="ch14-ex05">
 
 **练习 14.5。** 在闭连通非负 Ricci 流形上，设 $f\ge0$ 连续且不恒为零。求证 $H_tf$ 对每个 $t>0$ 处处严格为正；说明若去掉连通性，哪一条结论失败，以及能保留怎样的分支版本。
+
+</div>
+
+<div data-mb-exercise="ch14-ex06">
+
+**练习 14.6。** 在半径 $r_0$ 的圆球 $S^d_{r_0}\subset\mathbb R^{d+1}$ 上，设 $d\ge2$。计算 $f_b(x)=\langle b,x\rangle$ 的 Hessian，证明第一正本征空间恰由这些函数组成。证明维数上界时，可考虑 (14.8) 如何沿测地线确定函数。
+
+</div>
+
+<div data-mb-exercise="ch14-ex07">
+
+**练习 14.7。** 将半径 $r_0$ 的圆球按对跖映射作商，得到 $\mathbb{RP}^d$ 的度量，其中 $d\ge2$。用第十章的球谐分解计算商的第一正特征值，并与定理 14.6 的 Ricci 下界比较。
+
+</div>
+
+<div data-mb-exercise="ch14-ex08">
+
+**练习 14.8。** 在定理 14.6 的假设下，取光滑函数 $f$，令 $\bar f=\operatorname{vol}(M)^{-1}\int_M f\,\mathrm dV_g$。用 $f-\bar f$ 的谱展开给出 Poincaré 不等式常数 $1/(d\kappa)$ 和 $\|H_tf-\bar f\|_2$ 在 $t>0$ 的指数衰减率。判定非恒定 $f$ 何时能在这两个估计中取等。
+
+</div>
+
+<div data-mb-exercise="ch14-ex09">
+
+**练习 14.9。** 给乘积 $S^a_{r_1}\times S^b_{r_2}$ 取乘积度量，其中 $a,b\ge2$。计算定理 14.6 可用的最大 $\kappa$ 和第一正特征值，不用等号刚性直接证明这个谱估计严格。
 
 </div>

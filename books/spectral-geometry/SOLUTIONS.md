@@ -950,6 +950,44 @@ $$
 
 </div>
 
+<div data-mb-solution="ch14-ex06-answer" data-mb-for="ch14-ex06">
+
+**解 14.6。** 在 $x$ 处将常向量 $b$ 投影到切空间，得 $\nabla f_b=b-r_0^{-2}f_b(x)x$。沿任一切向量 $X$ 进行环境求导，得到 $-r_0^{-2}\bigl(X(f_b)x+f_b X\bigr)$。第一项沿法线，投影到切空间后只保留 $-r_0^{-2}f_b X$，所以 $\nabla^2 f_b=-r_0^{-2}f_b g$，取迹即 $-\Delta f_b=d r_0^{-2}f_b$。球面 Ricci 曲率为 $(d-1)r_0^{-2}g$，由定理 14.6 得第一正特征值就是 $d r_0^{-2}$。在这一特征值处，每个本征函数都满足 (14.8)。在固定点 $p$ 的值和梯度决定它在所有从 $p$ 出发的测地线上的值，因为沿线满足同一个二阶常微分方程。由最短段存在，这些值确定全函数，所以该本征空间维数至多 $d+1$。$b\mapsto f_b$ 线性单射，给出全部 $d+1$ 个独立方向。
+
+</div>
+
+<div data-mb-solution="ch14-ex07-answer" data-mb-for="ch14-ex07">
+
+**解 14.7。** 商映射局部等距，商函数拉回恰是球面上在 $x\mapsto-x$ 下不变的函数，且拉回与 Laplace 交换。球谐分解中，次数 $\ell$ 对应特征值 $\ell(\ell+d-1)/r_0^2$，特征函数来自齐次调和多项式，故其对跖奇偶性为 $(-1)^\ell$。去掉常数后，第一个允许的次数是 $2$。例如 $x_1^2-x_2^2$ 是二次调和多项式，确给商上的非零本征函数。故 $\lambda_1(\mathbb{RP}^d)=2(d+1)/r_0^2$。商的 Ricci 与圆球同为 $(d-1)r_0^{-2}g$，定理只要求下界 $d/r_0^2$，这里严格超过这一值。
+
+</div>
+
+<div data-mb-solution="ch14-ex08-answer" data-mb-for="ch14-ex08">
+
+**解 14.8。** 写 $u=f-\bar f=\sum_{j\ge1}c_j e_j$，正交本征基中各 $\lambda_j\ge d\kappa$。分部积分和 Parseval 恒等式给
+
+$$
+\|u\|_2^2=\sum_{j\ge1}|c_j|^2\le\frac1{d\kappa}\sum_{j\ge1}\lambda_j|c_j|^2
+=\frac1{d\kappa}\int_M|\nabla f|^2\,\mathrm dV_g.
+$$
+
+热半群给出 $\|H_tf-\bar f\|_2^2=\sum_j e^{-2t\lambda_j}|c_j|^2\le e^{-2td\kappa}\|u\|_2^2$，取平方根得到所求的衰减率。对 $u\ne0$ 且 $t>0$，两个估计各自取等都要求所有非零系数只出现在 $\lambda_j=d\kappa$ 处。由定理 14.6 与练习 14.6，这恰在 $M$ 是指定半径的圆球、且 $u$ 是非零线性坐标限制时发生。
+
+</div>
+
+<div data-mb-solution="ch14-ex09-answer" data-mb-for="ch14-ex09">
+
+**解 14.9。** 乘积 Ricci 在两个切向直和分量上分别是 $A=(a-1)/r_1^2$ 和 $B=(b-1)/r_2^2$ 倍的度量，故 $d=a+b$ 时最大的 $\kappa$ 为 $\min(A,B)/(d-1)$。两球各取一套完整正交本征基，其基函数乘积由 Fubini 给出乘积的完整正交基，Laplace 对它作用时本征值相加。两组谱都有零常数项，故第一正值是
+
+$$
+\lambda_1=\min\!\left\{\frac{a}{r_1^2},\frac{b}{r_2^2}\right\}
+=\min\!\left\{\frac{a}{a-1}A,\frac{b}{b-1}B\right\}.
+$$
+
+因 $2\le a,b<d$，两个系数 $a/(a-1)$ 和 $b/(b-1)$ 都严格大于 $d/(d-1)$，而 $A,B>0$。所以两项都严格超过 $d\min(A,B)/(d-1)=d\kappa$，其最小值也严格超过。
+
+</div>
+
 ## 第十五章
 
 <div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">

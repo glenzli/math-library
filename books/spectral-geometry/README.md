@@ -22,7 +22,7 @@
 12. [闭流形的谱计数粗界与平方可积热核](12_counting_bounds_and_hilbert_schmidt_heat_kernels.md)
 
 13. [正时间的光滑热核：为什么能逐点看温度](13_smooth_heat_kernel_and_markov_semigroup.md)
-14. [Bochner 与 Li–Yau：沿时空路径比较温度](14_bochner_li_yau_and_heat_harnack.md)
+14. [Bochner 公式、热核比较与圆球的谱隙刚性](14_bochner_li_yau_and_heat_harnack.md)
 15. [只有短时热迹，怎样找回高频计数](15_heat_trace_and_tauberian_weyl_law.md)
 16. [给谱计数做一次平均，能保留多少信息](16_spectral_riesz_means_and_second_terms.md)
 17. [一条细腰怎样限制最低振动频率](17_cheeger_constant_and_coarea_bound.md)
