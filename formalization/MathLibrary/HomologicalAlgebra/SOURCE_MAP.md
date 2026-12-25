@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt IntegerSmithPushout; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -133,4 +133,12 @@ done
 
 通过呈示的余核泛性质，核中的新坐标与实际 $\operatorname{Hom}(M,N)$ 相互对应。对实际 $\operatorname{Ext}^1(M,N)$，分解上的每个关系泛函给出一个类，零类恰来自生成元上的泛函。于是 Ext 对应两个分量余核。给旧关系行 $(1,0)$ 乘 $V$ 得到 $(1,-2)$，模六系数下对应 $([1]_{N/2N},[-2]_{N/6N})$。第一分量非零；加入旧坐标的余边界后整个 Ext 类保持不变。
 
-固定范围为第 117–124 行。第 126 行的推出扩张与后续凝聚转接仍待对应。累计 25 个来源对象，其中 3 个完整复用 Mathlib，16 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+固定范围为第 117–124 行。第 126 行的推出扩张见下节。第十三批验收时共登记 25 个来源对象，其中 3 个完整复用 Mathlib，16 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 7.5 节的推出扩张及符号
+
+[IntegerSmithPushout.lean](IntegerSmithPushout.lean) 把推出实现为 $(N\oplus Q_0)/\operatorname{im}(-\lambda,A)$，验证泛性质以及到实际呈示余核 $M$ 的短正合列。沿 $U^{-1}$ 选生成元的提升。在旧关系上用 $V$ 取值，得到 $2f_1=\bar1$ 与 $6f_2=\overline{-2}$。第一生成元的任意提升都有二倍 $\bar1+2b$，在模六中非零。因此该扩张不分裂。
+
+固定 Mathlib 版本的定锥三角用负投影作第三箭头。两项分解到定锥的提升保留正的关系分量。比较局部化后的两条屋顶，原呈示短正合列的 $\operatorname{extClass}$ 等于 $-\operatorname{extMk}(\mathrm{id}_{Q_1})$。沿 $\lambda$ 推出后，实际 $\operatorname{extClass}$ 等于 $-\operatorname{oldFunctionalClass}$。取负回到教材的行代表，沿原来的 $V$ 换基得到 $([1]_{N/2N},[-2]_{N/6N})$。实际类非零，模六第二分量区分这两个带符号的类。
+
+固定范围为第 126 行。后续凝聚转接仍待对应。累计 26 个来源对象，其中 3 个完整复用 Mathlib，17 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
