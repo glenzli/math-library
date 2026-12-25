@@ -1216,7 +1216,7 @@ $v=1/6$、$\kappa=2/3-1/3=1/3$。$x_A=(0,2,1)$ 均值一，样本方差一；$y_
 
 </div>
 
-## 第二十八章
+## 第二十九章
 
 <div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
 
