@@ -535,6 +535,26 @@ $$
 
 </div>
 
+<div data-mb-solution="ch10-ex06-answer" data-mb-for="ch10-ex06">
+
+**解 10.6。** 用一元符号串简写项，例如 $fgh$ 表示 $f(g(h(x)))$。三条输入等式先定向为 $fg\to g$、$gh\to k$、$kl\to m$。第一处分叉从 $fgh$ 开始，一边是 $gh\to k$，另一边是 $fk$，因此补 $fk\to k$。这条规则又在 $fkl$ 上与 $kl\to m$ 重叠，一边是 $kl\to m$，另一边是 $fm$，于是补 $fm\to m$。
+
+用 $\leftrightarrow_E$ 表示由输入等式及上下文实例产生的单步正向或反向替换。两条补写规则各有原等式链
+$$
+fk\leftrightarrow_E fgh\leftrightarrow_E gh\leftrightarrow_E k,\qquad
+fm\leftrightarrow_E fkl\leftrightarrow_E fghl
+  \leftrightarrow_E ghl\leftrightarrow_E kl\leftrightarrow_E m.
+$$
+第二条链的 $fkl\leftrightarrow_E fghl$ 使用 $gh=k$，在其中以 $l(x)$ 代入 $x$。
+
+五条左端为 $fg,gh,kl,fk,fm$，彼此不同；在根上只有同一规则的平凡重叠。比较第二字母与第一字母，真非变量重叠恰为 $fgh$ 和 $fkl$。前一个分叉在 $k$ 接合，后一个分叉在 $m$ 接合。每次改写都删去一个一元节点，故终止。原来三条等式的两端由对应的定向规则接合，因而定理 10.5 的条件全部成立。计算
+$$
+fghl\longrightarrow ghl\longrightarrow kl\longrightarrow m.
+$$
+$m$ 对应的树 $m(x)$ 正规，两项的正规形相同，所以它们在输入等式下等价。
+
+</div>
+
 ## 第十一章
 
 <div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
