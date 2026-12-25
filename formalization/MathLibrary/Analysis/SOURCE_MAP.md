@@ -17,20 +17,20 @@
 | 11 隐函数与正则等值集 | 1 | 10 | 0 | 0 |
 | 12 逆函数定理 | 1 | 11 | 0 | 0 |
 | 13 单积分换元 | 0 | 15 | 0 | 0 |
-| 14 多重积分与 Jordan 区域 | 0 | 0 | 2 | 0 |
-| 16 平面 Jordan 区域的换元 | 0 | 2 | 3 | 4 |
-| 17 反常积分与一致参数极限 | 0 | 8 | 0 | 1 |
-| 18 实幂级数与内点微积分 | 4 | 0 | 0 | 6 |
+| 14 多重积分与 Jordan 区域 | 0 | 2 | 0 | 0 |
+| 16 平面 Jordan 区域的换元 | 0 | 7 | 0 | 2 |
+| 17 反常积分与一致参数极限 | 0 | 10 | 0 | 0 |
+| 18 实幂级数与内点微积分 | 7 | 3 | 0 | 0 |
 | 19 部分求和与 Abel 端点 | 2 | 10 | 0 | 0 |
-| 合计 | 66 | 155 | 5 | 11 |
+| 合计 | 69 | 167 | 0 | 2 |
 
-前 12 章已有索引中的 180 项全部匹配，第 13 章的 15 个编号对象与习题及第 19 章的 12 个索引对象也全部匹配。累计 237 项中有 221 项完整匹配。85 份配对题解中有 76 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
+前 12 章已有索引中的 180 项、第 13 章的 15 个编号对象与习题，以及第 17、18、19 章各自的 10、10、12 个索引对象均完整匹配。累计 238 项中有 236 项完整匹配。85 份配对题解中有 83 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
 
 ## 后续章节的核验范围
 
-- 第 14 章已核验紧 Jordan 区域的示性函数在任意外包矩形上的 Riemann 积分等于其 Lebesgue 体积。连续权函数及边界取值的完整结论待完成。第 16 章已核验引理 16.1 的紧集 Jordan 零面积对应与像边界恒等式，以及习题 16.3 的有限矩形覆盖。引理 16.2 的两个面积界已落实为 Jordan 面积，从紧邻域上的连续微分统一构造误差仍待核验。定理 16.3 和例 16.4 的连续被积函数仍需相应的 Riemann 积分等值定理。
-- 第 17 章已核验 Darboux 尾段 Cauchy 判据、条件收敛反例、一致参数尾界和振荡尾界。定理 17.4 的导数公式由一个收敛锚点和导数的一致尾界推出。习题 17.1 核验了对数权正弦积分的条件收敛及精确尾界，习题 17.4 核验了指数 Frullani 积分的两端收敛、参数求导与对数值。习题 17.5 及正文的阻尼正弦积分例子仍待核验。
-- 第 18 章核验了四项已有 Mathlib 声明的精确对应。第 19 章核验了含端点的一致 Abel 定理、一致 Dirichlet 判据、部分和变换、三角级数的局部一致收敛、余弦级数的对数边界值及本章习题。
+- 第 14 章已核验定义 14.2 和命题 14.3，包括连续权函数零延拓的矩形 Riemann 可积性、外包矩形独立性与有界边界改值。第 16 章已核验小方格误差模量的统一构造、Jordan 面积双侧界和连续权函数的 Riemann 换元。非线性网格例及习题 16.1–16.3 已逐题核验，习题 16.4、16.5 待完成。
+- 第 17 章已核验实际 Darboux 尾段 Cauchy 判据、一致参数极限和反常积分号下求导。习题 17.1 的条件收敛、习题 17.4 的指数 Frullani 积分、习题 17.5 的阻尼余弦积分及正文阻尼正弦积分都逐一核验了所需端点与尾界。
+- 第 18 章核验了三个同半径级数的逐端点行为、任意阶导数级数在内闭区间的一致收敛、Darboux 逐项积分和系数公式，另有七项完整复用 Mathlib。第 19 章核验了含端点的一致 Abel 定理、一致 Dirichlet 判据、部分和变换、三角级数的局部一致收敛、余弦级数的对数边界值及本章习题。
 
 ## 来源身份
 
@@ -45,11 +45,11 @@ Math Workspace `prepare`、`lean verify` 与 `lean coverage` 在固定来源的�
 
 ## 复验
 
-此前验收的 34 个分析模块和本轮新增的 7 个分析模块均通过 Lake 构建。本轮 31 个公开声明和 43 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 237 条源记录与 720 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
+累计 49 个分析模块通过 Lake 构建，本轮新增的 41 个公开声明和 66 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 238 条源记录与 810 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
 
 在 `formalization` 内可运行模块目标和对应索引验证。
 
 ```sh
-lake build MathLibrary.Analysis.FrullaniIntegral MathLibrary.Analysis.DirichletLogIntegral MathLibrary.Analysis.TrigonometricAbelBoundary MathLibrary.Analysis.JordanAreaBridge
+lake build MathLibrary.Analysis.PowerSeriesInteriorCalculus MathLibrary.Analysis.DampedSincIntegral MathLibrary.Analysis.JordanSquareLinearization MathLibrary.Analysis.JordanRiemannSubstitution
 python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
 ```
