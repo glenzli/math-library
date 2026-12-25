@@ -83,6 +83,41 @@ $$
 
 域是最简单的局部环例子，故 $K_1(k)=k^\times$。在 $\mathbb Z/9\mathbb Z$ 上，首项为 $3$ 未必能当主元，因为 $3$ 不可逆；但一列全被 $3$ 整除就不能属于可逆矩阵。正是这一点让消元还能进行下一步。
 
+## 10.4 分式换基离开整模时留下什么
+
+设 $R$ 为离散赋值环，分式域为 $F$，均匀化元为 $\pi$，剩余域为 $k=R/(\pi)$。$\pi$ 作为一阶矩阵在 $F$ 上可逆，乘 $\pi$ 作为 $R$-模映射却留下余核 $k$。局部化正合列把前一个可逆类和后一个模的类联到一起。在较高次数，同一条正合列还经过 $K_2(F)$ 和 $K_1(k)$。
+
+**定义 10.4（Quillen 的代数 $K$ 群）。** 对含幺环 $R$，记 $\mathcal P(R)$ 为有限生成投射左 $R$-模范畴，正合列取模范畴中的短正合列。这些列都分裂，因为其商项投射。$Q\mathcal P(R)$ 的对象仍是这些模。从 $P$ 到 $Q$ 的态射由图
+$$
+P\xleftarrow{p}U\xrightarrow{j}Q
+$$
+表示，其中 $p$ 是分裂满射，$j$ 是分裂单射，改变中间模的同构给出同一态射。复合时，对相邻的单射和满射取拉回。在选定满射的分裂下，从这个拉回到单射源的投影是以原满射的核为补项的分裂满射。对单射再选分裂，则向满射源的投影是以原单射的余核为补项的分裂单射，故拉回仍为有限投射模。恒等由恒等图给出，结合性由重复拉回的泛性质给出。
+
+记 $BQ\mathcal P(R)$ 为这个范畴的神经的几何实现，取零模作基点；可在小骨架上构造同伦型。定义 $K_n(R)=\pi_{n+1}(BQ\mathcal P(R),0)$，$n\ge0$。在阿贝尔范畴中，$Q$ 构造使用其中所有短正合列的满射和单射；对 Noether 环 $R$ 的有限生成模范畴 $\mathcal M(R)$，相应同伦群写为 $G_n(R)$。
+
+**外部输入（低次比较）。** 对任意含幺环，以上 $K_0$ 自然同构于有限投射模的 Grothendieck 群，$K_1$ 自然同构于本章的 $GL(R)/E(R)$，同构将可逆矩阵的自同构类送到相应的矩阵商类。零次的比较见 [Weibel, The K-book, IV, Lemma 6.2](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.IV.pdf#page=54)。一次比较用 Quillen 的比较定理和加构造对基本群的计算，见 [同书 IV, §1、Corollary 7.2、Exercise 7.9](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.IV.pdf#page=62)。下文用这两个同构在矩阵与同伦群的记号之间切换。
+
+**外部输入（离散赋值环的局部化）。** 对离散赋值环 $R$、分式域 $F$ 和剩余域 $k$，Quillen 的分解、dévissage 与局部化定理给出正合列
+$$
+\cdots\longrightarrow K_n(k)\xrightarrow{i_*}K_n(R)
+\longrightarrow K_n(F)\xrightarrow{\partial_n}K_{n-1}(k)
+\longrightarrow\cdots\longrightarrow K_0(F)\longrightarrow0 .
+\tag{10.3}
+$$
+这里 $K_n(R)\to K_n(F)$ 来自扩张标量，$i_*$ 由把 $k$-模视为 $R$-模得到。后一个函子先进入 $\mathcal M(R)$，再通过 $G_n(R)\cong K_n(R)$ 转回投射模。具体版本见 [Weibel, The K-book, V, §§3–5 及式 (6.6)](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.V.pdf#page=41)。
+
+这条列的每个范畴在此处都有具体模型。有限生成的 $R$-模有长度至多一的自由分解，因为 $R$ 为主理想整环，有限生成自由模的子模仍自由，所以可应用分解定理。有限生成挠模由某个 $\pi^N$ 消去，幂次过滤的商被 $\pi$ 消去，都是有限维 $k$-向量空间。它们满足 dévissage 的过滤条件，故挠模范畴的 $K$ 群由 $k$-向量空间计算。反转 $\pi$ 杀掉挠模，所得商范畴等价于有限维 $F$-向量空间范畴，这是局部化定理使用的商。以上比较指定了 (10.3) 的输入与箭头。
+
+**命题 10.5（一次边界是赋值）。** 通过定理 10.3 的行列式同构和 $K_0(k)$ 的基 $[k]$，将 $\partial_1$ 的号差选作 $\partial_1([\pi])=[k]$。对任意 $g\in GL_n(F)$（$n\ge1$），有
+$$
+\partial_1([g])=v_R(\det g)\,[k],
+\qquad v_R(\pi)=1.
+$$
+
+**证明。** 因 $0\to R\xrightarrow{\times\pi}R\to k\to0$ 正合，$i_*[k]=[R]-[R]=0$。所以 (10.3) 的 $\partial_1$ 满射，核是 $K_1(R)$ 在 $K_1(F)$ 中的像。在行列式同构下，这个像正是 $R^\times\subset F^\times$。每个非零分式有唯一的写法 $u\pi^j$，其中 $u\in R^\times$、$j\in\mathbb Z$，故 $\partial_1$ 诱导的同构 $F^\times/R^\times\to K_0(k)$ 将 $\pi$ 的类送到一个生成元。选定上述符号后，$u\pi^j$ 送到 $j[k]$，从而得到矩阵上的公式。证毕。
+
+例如在 $R=\mathbb Z_{(p)}$ 上，把两个分式主元 $p^2/(p+1)$、$(p-1)/p$ 放进同一对角矩阵。它们赋值分别为 $2,-1$，总和为 $1$。该矩阵类的边界为 $[k]$，因此它的任何代表都无法给出一个来自 $GL(R)$ 的稳定类。第十一章将沿幂零商 $R\to R/I$ 研究可逆矩阵的提升。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十章)
@@ -114,5 +149,17 @@ $$
 <div data-mb-exercise="ch10-ex05">
 
 **练习 10.5。** 虽然 $\mathbb Z$ 不是局部环，仍可使用有符号交换和带余除法消掉可逆整数矩阵的一列。利用首列的最大公因数和整数余数严格下降，证明 $\det:K_1(\mathbb Z)\to\{1,-1\}$ 是同构。注意默认不允许用非单位作为主元来做分式消元。
+
+</div>
+
+<div data-mb-exercise="kt-dvr-valuation-matrix">
+
+**练习 10.6。** 设 $k$ 为域，$R=k[t]_{(t)}$，$F=k(t)$。对 $g=\begin{pmatrix}t^{-1}&0\\1&t^2(1+t)\end{pmatrix}$ 计算 $\partial_1([g])$。将 $[g]$ 乘以 $[t^{-1}]$ 后，求一个可以从 $GL(R)$ 映入的矩阵代表。
+
+</div>
+
+<div data-mb-exercise="kt-dvr-second-boundary">
+
+**练习 10.7。** 对定义离散赋值环局部化列时的 $R,F,k$，用 $K_1(R)\to K_1(F)$ 的单射性证明 $i_*:K_1(k)\to K_1(R)$ 为零。由此判定 $\partial_2:K_2(F)\to K_1(k)$ 的像和核。
 
 </div>

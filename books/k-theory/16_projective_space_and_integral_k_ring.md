@@ -4,15 +4,70 @@
 
 ## 16.1　输入的 Bott 形式与球面归一
 
-本章使用复拓扑 K 理论。对有限 CW 对 $(X,A)$，记 $K^i(X,A)=\widetilde K^i(X/A)$；例如 $K^0(X)$ 沿用向量丛的 Grothendieck 环。记 $X_+$ 为加一个不相交的基点，$K^1(X)$ 可用 $\widetilde K^0(S^1\wedge X_+)$ 表示（用二周期性识别次数 $-1$ 与 $1$）。外积在约化群上取值于压积空间的约化群；越过子空间的限制由对的长正合列控制。
+### 锥的哪个部分给出连接箭头
 
-本章外引两件事。第一，复 K 理论对 CW 对有长正合列，且与二维球面 Bott 类 $\beta$ 的外积给出二重悬挂同构。取 $\beta=1-[\gamma_1]$，其中 $\gamma_1$ 是 $\mathbf{CP}^1\simeq S^2$ 上的重言线丛；[第十三章](13_complex_sphere_clutching_and_k_ring.md)的绕数计算已给出这是约化群生成元。于是
+沿用[第五章](05_split_reduced_k_functoriality.md)的 $X/A=X_+/A_+$。以下 $(X,A)$ 是有限 CW 对，即 $A$ 是 $X$ 的子复形。对带基点的有限 CW 复形 $Z$，记 $\Sigma Z=S^1\wedge Z$ 为约化悬挂，约定 $\Sigma^0 Z=Z$。用非负整数 $r$ 定义
+$$
+\widetilde K^{-r}(Z)=\widetilde K^0(\Sigma^r Z),\qquad
+K^{-r}(X,A)=\widetilde K^{-r}(X/A),\qquad
+K^{-r}(X)=\widetilde K^{-r}(X_+).
+$$
+在 $r=0$ 时，这和第五章的绝对群、相对群一致。
+
+对带基点的空间 $V$，记 $CV$ 为约化锥，即在 $V\times[0,1]$ 中将 $V\times\{1\}$ 和基点线一起缩成一点。锥的底为 $V\times\{0\}$。沿包含 $i_+:A_+\to X_+$ 把 $CA_+$ 的底粘在 $X_+$，得 $C=X_+\cup_{i_+}CA_+$。分别将 $CA_+$ 或 $X_+$ 压成一点，得到
+$$
+C\xrightarrow{r}C/CA_+=X/A,\qquad
+C\xrightarrow{p}C/X_+=\Sigma A_+ .
+$$
+第一种是带基点同伦等价。所用的一般事实是，塌缩可在自身内保基点收缩的子复形给出同伦等价。由 CW 对的同伦延拓性质，将该子复形的收缩延成全空间上从恒等出发的同伦。末端经过商，给出一个从商返回全空间的映射。原同伦与商映射复合后沿商下降，就分别验证两种复合都同伦于恒等。CW 对的同伦延拓性质可见[《代数拓扑与同伦论》命题 4.3](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/algebraic-topology/04_cw_complexes_and_cofibrations.md#42-圆盘上的同伦延拓)。于是连接由带基点同伦类 $c=p\circ r^{-1}:X/A\to\Sigma A_+$ 给出。这里 $r^{-1}$ 指同伦逆；$c$ 在带基点同伦范畴中自然，因为 $r,p$ 都是自然商映射。
+
+第五章命题 5.9 分别用于 $(X_+,A_+)$、$(C,X_+)$。第一对给出在 $\widetilde K^0(X_+)$ 处的正合。第二对给出在 $\widetilde K^0(C)$ 处的正合，经 $r^*$ 识别就是在 $\widetilde K^0(X/A)$ 处的正合，且进入该项的箭头为 $c^*$。这里使用[第十二章](12_bundle_homotopy_and_circle_clutching.md)的同伦不变性。
+
+还要检查 $\widetilde K^0(\Sigma A_+)$ 处。对包含 $X_+\subset C$ 再做一次锥，得 $J=C\cup_{X_+}CX_+$。塌缩 $CX_+$ 得同伦等价 $r':J\to\Sigma A_+$，塌缩 $C$ 得商映射 $b:J\to\Sigma X_+$。把 $\Sigma A_+$ 的参数区间分为两半。第一半沿 $i_+$ 从 $CX_+$ 的锥尖走到底，第二半从 $CA_+$ 的底走到锥尖，两半在公共底上相接，给出映射 $s:\Sigma A_+\to J$。经过 $r'$ 后，第一半被压成基点、第二半照原方向走完悬挂。重新调节参数可见 $r's$ 同伦于恒等，所以 $s$ 为同伦逆。经过 $b$ 后，第二半被压成基点，第一半沿 $i_+$ 逆走悬挂，故 $bs$ 同伦于 $\Sigma i_+$ 后接悬挂参数反射。反射是同胚，所诱导同态为自同构，故这两个悬挂映射诱导的拉回有相同的像。将命题 5.9 用于 $(J,C)$，并用 $r'|_C=p$，就得到 $c^*$ 的核等于 $(\Sigma i_+)^*$ 的像。
+
+将这三个空间对同时悬挂任意次，包含仍是子复形包含，商与悬挂交换。逐次应用相对零次的正合，便得到由
+$$
+A_+\xrightarrow{i_+}X_+\xrightarrow{q}X/A\xrightarrow{c}
+\Sigma A_+\xrightarrow{\Sigma i_+}\Sigma X_+\longrightarrow\cdots
+$$
+反向拉回形成的负次数正合列。若空间对已经带基点且 $A$ 含基点，在以上构造中以 $A,X$ 代替 $A_+,X_+$，就得到绝对项也约化的版本。
+
+### Bott 乘积把负次数接成一圈
+
+取 $\beta=1-[\gamma_1]$，其中 $\gamma_1$ 是 $\mathbf{CP}^1\simeq S^2$ 上的重言线丛。[第十三章](13_complex_sphere_clutching_and_k_ring.md)的绕数计算说明 $\beta$ 是约化球面群的一个生成元。**外部输入（复 Bott 周期性）。** 对带基点的有限 CW 复形 $Z$，与 $\beta$ 作约化外积给出自然同构 $\widetilde K^0(Z)\to\widetilde K^0(S^2\wedge Z)$。这里取的是 Hatcher 中生成元的相反号，仍为同构。见 [Hatcher, Vector Bundles and K-Theory, v2.2, Theorem 2.11](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf#page=58)。
+
+在负次数向左延伸的列中，用这份同构将相差两次的群识别，记 $K^1=K^{-1}$。从 $K^{-1}(A)$ 到 $K^0(X,A)$ 的 $\delta^1$ 就是 $c^*$。从 $K^0(A)$ 到 $K^1(X,A)$ 的 $\delta^0$ 先与 $\beta$ 作外积进入 $K^{-2}(A)$，再由 $\Sigma c$ 拉回。二重悬挂给每条空间箭头左侧增加同一个因子 $S^2$，外积的自然性使这些识别和所有箭头交换。因而以下六个箭头循环正合。
+$$
+\begin{aligned}
+K^0(X,A)&\xrightarrow{q^*}K^0(X)\xrightarrow{i^*}K^0(A)
+ \xrightarrow{\delta^0}K^1(X,A)\\
+&\xrightarrow{q^*}K^1(X)\xrightarrow{i^*}K^1(A)
+ \xrightarrow{\delta^1}K^0(X,A).
+\end{aligned}
+$$
+当 $A=\varnothing$ 时，$A_+$ 是一点，$K^0(A)=K^1(A)=0$，$q^*$ 是相对群到绝对群的同构。若 $A=X$，相对群为零，两条 $i^*$ 为恒等。
+
+### 次数附着怎样留下整数挠元
+
+对保基点的胞腔映射 $f:V\to W$，先用约化映射柱把它写成子复形包含后接同伦等价。正合列于是适用于 $V\to W\to C_f$，其中 $C_f=W\cup_f CV$ 是约化映射锥。$W$ 到 $C_f$ 的包含诱导限制，塌缩 $W$ 的映射 $C_f\to\Sigma V$ 诱导连接。以 $f_m:S^1\to S^1$、$f_m(z)=z^m$ 为例，取 $m\ge2$。它的映射锥与 $M_m=S^1\cup_{f_m}D^2$ 带基点同伦等价，因为从后者缩去从基点到圆盘中心的一段锥线，就得到约化映射锥。$m=2$ 时，这是 $\mathbb{RP}^2$ 的圆盘附着模型，边界的对径识别给出二重覆盖。
+
+由第十二章的圆周计算，$\widetilde K^0(S^1)=0$，而 $\widetilde K^1(S^1)=\widetilde K^0(S^2)=\mathbb Z\beta$。在后一个群上，$f_m^*$ 由悬挂 $\Sigma f_m$ 拉回。若线丛在二球面的拼接函数为 $g(z)$，沿 $\Sigma f_m$ 回拉后拼接函数为 $g(z^m)$，行列式的绕数乘 $m$。所以相关正合片段是
+$$
+0\longrightarrow\widetilde K^1(M_m)\longrightarrow
+\mathbb Z\xrightarrow{\ \times m\ }\mathbb Z
+\xrightarrow{\ c^*\ }\widetilde K^0(M_m)\longrightarrow0,
+$$
+其中 $c:M_m\to S^2$ 塌缩一骨架。故 $\widetilde K^1(M_m)=0$，$\widetilde K^0(M_m)=\mathbb Z/m$，生成元为 $c^*\beta$。由第十三章 $\beta^2=0$，拉回后的平方也为零。添回基点秩便得 $K^0(M_m)=\mathbb Z[u]/(mu,u^2)$，其中 $u=c^*\beta$。将附着映射的源、靶换成二球面后，此挠类出现在另一奇偶次，可在[练习 19.5](19_rational_chern_character_and_adams_eigenspaces.md#mb-exercise-ch19-ex05)对照。
+
+### 球面生成元的单位归一
+
+由 Bott 周期性与第十三章的三球面计算，
 $$
 \widetilde K^0(S^{2r})=\mathbb Z\beta^{\boxtimes r},\qquad
 \widetilde K^1(S^{2r})=0\quad(r\ge1).
 \tag{16.1}
 $$
-第二，使用自然的 Chern 特征标 $\operatorname{ch}:K^0(X)\to H^{\mathrm{even}}(X;\mathbb Q)$，它对直和可加、对张量积及外积相乘，并满足 $\operatorname{ch}([L])=\exp(c_1(L))$。这些性质也可从分裂原理看出：在复旗标丛上按线丛商计算 $\sum_i \exp(c_1(L_i))$，因为这是根的对称式，且普通上同调拉回单射，可以唯一读回原空间。Bott 周期性、K 长正合列和特征标的背景见 [Allen Hatcher，Vector Bundles and K-Theory，第 2、4 章](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf)。下面不把射影空间 K 环当作外引命题。
+**外部输入（Chern 特征标）。** 使用自然的 $\operatorname{ch}:K^0(X)\to H^{\mathrm{even}}(X;\mathbb Q)$。它对直和可加，对张量积及外积相乘，并满足 $\operatorname{ch}([L])=\exp(c_1(L))$。这些性质可在复旗标丛上按线丛商计算，再由分裂原理读回原空间。它们用于下文校准球面生成元的整数倍。见 [Hatcher, Vector Bundles and K-Theory, v2.2, §4.1「The Chern Character」](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf#page=113)。
 
 令 $h=c_1(\gamma_1^\vee)$，是定向的二次生成元，则 $\operatorname{ch}(\beta)=1-\exp(-h)=h$。在 $(S^2)^r$ 上，乘积类的特征标就是各因子所拉回的二次生成元的乘积；它正是压积球面 $S^{2r}$ 的顶次生成元的拉回。压积商在顶次上同调中给同构（只塌缩真因子含基点的胞腔），故 $\operatorname{ch}(\beta^{\boxtimes r})$ 是球面顶次的**单位**生成元，按这个积定向取正。
 
@@ -78,5 +133,17 @@ $$
 <div data-mb-exercise="ch16-ex05">
 
 **练习 16.5。** 若 $0\le m<n$，计算 $K^0(\mathbf{CP}^n,\mathbf{CP}^m)$、$K^1(\mathbf{CP}^n,\mathbf{CP}^m)$，并把相对零次群标成绝对 K 环中的一个理想。用已知基证明限制满射。
+
+</div>
+
+<div data-mb-exercise="kt-disk-pair-connecting-map">
+
+**练习 16.6。** 取 $(X,A)=(D^2,S^1)$，以边界上的一点为基点。求两个相对群，判断相对零次到绝对零次的箭头，并说明 $K^1(S^1)\to K^0(D^2,S^1)$ 是什么类型的同态。指出哪一种空间压缩给出这个连接。
+
+</div>
+
+<div data-mb-exercise="kt-degree-zero-cofiber">
+
+**练习 16.7。** 沿常值于基点的 $f_0:S^1\to S^1$ 附着二胞腔。写出所得空间，并用余纤维正合列计算其两种约化 K 群，指出一骨架包含与塌缩一骨架在相关次数上的作用。
 
 </div>

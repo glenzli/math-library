@@ -319,6 +319,17 @@ $$
 
 </div>
 
+<div data-mb-solution="kt-relative-discrete-pair-answer" data-mb-for="kt-relative-discrete-pair">
+
+**练习 5.6 解答。** $X/A$ 有基点 $[A]$ 和另一个点 $c$，故相对群是 $\mathbb Z$，坐标为 $c$ 处的约化秩。按 $a,b,c$ 的次序写绝对群坐标，得到
+$$
+\mathbb Z\xrightarrow{\ n\mapsto(0,0,n)\ }\mathbb Z^3
+\xrightarrow{\ (x,y,z)\mapsto(x,y)\ }\mathbb Z^2 .
+$$
+第一个箭头的像等于第二个箭头的核。若 $A=\varnothing$，商为 $X_+$，新添的孤立点是基点，相对群为 $\mathbb Z^3$。若 $A=X$，整个空间缩成基点，约化群为零。
+
+</div>
+
 ## 第六章
 
 <div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
@@ -609,6 +620,18 @@ $$
 
 </div>
 
+<div data-mb-solution="kt-dvr-valuation-matrix-answer" data-mb-for="kt-dvr-valuation-matrix">
+
+**练习 10.6 解答。** 因 $1+t$ 在 $R$ 中为单位，$\det g=t(1+t)$ 的 $t$ 进赋值为 $1$。所以 $\partial_1([g])=[k]$。一阶类 $[t^{-1}]$ 的边界为 $-[k]$，乘积的行列式为 $1+t$。矩阵 $\operatorname{diag}(1+t,1)$ 可逆于 $R$。它扩张到 $F$ 后有同一行列式，定理 10.3 在域 $F$ 上说明两个类相同。
+
+</div>
+
+<div data-mb-solution="kt-dvr-second-boundary-answer" data-mb-for="kt-dvr-second-boundary">
+
+**练习 10.7 解答。** 行列式将 $K_1(R)\to K_1(F)$ 识别成 $R^\times\hookrightarrow F^\times$。由 (10.3) 在 $K_1(R)$ 处的正合性，$i_*$ 的像等于该单射的核，即零。再用同一列在 $K_1(k)$ 处的正合性得 $\operatorname{im}\partial_2=\ker i_*=K_1(k)=k^\times$。在 $K_2(F)$ 处正合给出 $\ker\partial_2=\operatorname{im}(K_2(R)\to K_2(F))$。
+
+</div>
+
 ## 第十一章
 
 <div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
@@ -866,6 +889,26 @@ $$
 <div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
 
 **练习 16.5 解答。** 限制把 $x$ 送到同名的类，故 $1,x,\ldots,x^m$ 已经提升目标的整个整数基，限制满射。核由 $x^{m+1},\ldots,x^n$ 自由张成，正是理想 $(x^{m+1})$。由长正合列，前一项 $K^1(\mathbf{CP}^m)=0$，故相对零次映入绝对零次并同构到该核，描述了一个秩为 $n-m$ 的整数自由群。限制满射且 $K^1(\mathbf{CP}^n)=0$，所以相对一次也是零。
+
+</div>
+
+<div data-mb-solution="kt-disk-pair-connecting-map-answer" data-mb-for="kt-disk-pair-connecting-map">
+
+**练习 16.6 解答。** 商 $D^2/S^1$ 是 $S^2$，所以 $K^0(D^2,S^1)=\mathbb Z\beta$，$K^1(D^2,S^1)=0$。绝对零次 $K^0(D^2)=\mathbb Z$ 由秩给出，限制到 $S^1$ 上的 $K^0(S^1)=\mathbb Z$ 是恒等，于是 $q^*:K^0(D^2,S^1)\to K^0(D^2)$ 为零。
+
+圆盘可缩，所以 $K^1(D^2)=K^1(\mathrm{pt})=0$，而 $K^1(S^1)\cong\widetilde K^0(S^2)\cong\mathbb Z$。连接的核是 $K^1(D^2)$ 的像，故为零。连接的像是相对零次到绝对零次箭头的核，故是整个相对零次群。因此连接是同构。用带基点的锥模型 $D^2\cup_{S^1} CS^1$ 时，先经塌缩 $CS^1$ 的等价识别该空间与 $D^2/S^1$，再塌缩圆盘本身得 $\Sigma S^1$，此复合的拉回给出连接。绝对 $K^1(S^1)$ 与其约化群一致，所以这一带基点计算适用于上式。
+
+</div>
+
+<div data-mb-solution="kt-degree-zero-cofiber-answer" data-mb-for="kt-degree-zero-cofiber">
+
+**练习 16.7 解答。** 将二圆盘的整个边界粘到圆周的一个点，就得到 $S^1\vee S^2$。设 $i$ 是一骨架的包含，$c$ 塌缩一骨架。常值映射 $f_0$ 在约化群上诱导零同态，且 $\widetilde K^0(S^1)=0$。正合列的片段因此为
+$$
+0\longrightarrow\widetilde K^1(S^1\vee S^2)
+\xrightarrow{i^*}\mathbb Z\xrightarrow{0}\mathbb Z
+\xrightarrow{c^*}\widetilde K^0(S^1\vee S^2)\longrightarrow0 .
+$$
+两种约化群均为 $\mathbb Z$，奇次由 $i^*$ 识别为圆周的奇次群，偶次由 $c^*$ 从二球面的生成元送入。
 
 </div>
 
