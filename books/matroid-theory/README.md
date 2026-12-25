@@ -81,6 +81,7 @@
 71. [第七十一章　增益收缩与相对有界区域的 beta 数：一般位置增益怎样将计数变成森林计数](71_gain_contraction_bounded_beta_and_generic_forest_counts.md)
 72. [第七十二章　图形 Shi 与 Ish 排列：为什么不同的增益方程有相同的特征多项式](72_graphical_shi_ish_path_partition_characteristic_equality.md)
 73. [第七十三章　嵌套 Ish 禁值集合与棋车因式：为什么一次选择可以拆成线性因子](73_nested_ish_forbidden_sets_rook_factorizations.md)
+74. [第七十四章　从抽象协向量恢复拟阵与顶区图](74_abstract_oriented_matroid_covectors_and_tope_graphs.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -93,3 +94,5 @@
 第十四章用最短交换路径增广共同独立集，并从不可达顶点得到极小极大证书。第十五章将彩色副本的交转成拟阵并，进而给出森林分配与边不交生成树的判据。
 
 第二十八、二十九章从点线关联完全算出简单秩三拟阵的 Chow 环、度数配对与原始子空间符号，再直接识别约化特征多项式的混合度数和对数凹差。
+
+第三十二、三十三章用实向量建立带符号回路、协向量和带状多面体。第七十四章从协向量公理恢复底层拟阵及删收，并证明简单有向拟阵的顶区距离公式。

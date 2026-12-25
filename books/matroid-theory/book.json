@@ -379,6 +379,11 @@
       "file": "73_nested_ish_forbidden_sets_rook_factorizations.md"
     },
     {
+      "id": "abstract-oriented-matroid-covectors-and-tope-graphs",
+      "title": "第七十四章　从抽象协向量恢复拟阵与顶区图",
+      "file": "74_abstract_oriented_matroid_covectors_and_tope_graphs.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
