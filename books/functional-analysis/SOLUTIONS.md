@@ -570,6 +570,32 @@ $$
 
 </div>
 
+<div data-mb-solution="ch06-ex06-answer" data-mb-for="ch06-ex06">
+
+**练习 6.6　解答。** 对每个 $u\in\mathbb C^2$，有
+$$
+\operatorname{Re}a(u,u)=2\|u\|^2+\operatorname{Re}((1+i)u_2\overline{u_1})
+\ge 2\|u\|^2-\sqrt2\,|u_1||u_2|
+\ge \left(2-\frac{1}{\sqrt2}\right)\|u\|^2.
+$$
+取 $u_1=1$、$u_2=-(1-i)/\sqrt2$，则两坐标模相同且交叉项是负实数 $-\sqrt2$，两条估计同时取等。因此最佳常数为 $\alpha=2-1/\sqrt2$。
+
+右端的表示向量是 $f=(3+i,2)$，所以 $Au=f$ 给 $2u_2=2$ 和 $2u_1+(1+i)u_2=3+i$，解为 $(1,1)$。其范数为 $\sqrt2$，满足 $\sqrt2\le\sqrt{14}/(2-1/\sqrt2)$，右边正是定理给出的 $\|f\|/\alpha$。
+
+</div>
+
+<div data-mb-solution="ch06-ex07-answer" data-mb-for="ch06-ex07">
+
+**练习 6.7　解答。** 若 $a_0$ 的有界常数为 $M$，则 $a=a_0+c$ 的有界常数可取 $M+\delta$，且
+$$
+\operatorname{Re}a(v,v)\ge\alpha\|v\|^2-|c(v,v)|\ge(\alpha-\delta)\|v\|^2.
+$$
+由定理 6.7，$a_0$ 与 $a$ 都给出唯一解。减去两个等式，可得 $a(u-u_0,v)=-c(u_0,v)$。右端是范数至多 $\delta\|u_0\|$ 的有界共轭线性泛函，所以对 $a$ 的稳定估计给出 $\|u-u_0\|\le\delta\|u_0\|/(\alpha-\delta)$。
+
+在 $H=\mathbb C$ 上取 $a_0(u,v)=\alpha u\overline v$、$c=-a_0$、$\ell(v)=\overline v$。这时 $\delta=\alpha$，新方程左侧恒为零，而取 $v=1$ 时右端为一，故无解。
+
+</div>
+
 ## 第七章
 
 <div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
@@ -4411,7 +4437,7 @@ $B^*=B$，各个对角元非零故无核；但 $\|B^*e_n\|=1/n\to0$，没有 $\b
 
 <div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
 
-全空间强制性同时给 $A$ 与 $A^*$ 的下界，故 $A$ 可逆。将 $x=A^{-1}(f-B^*\lambda)$ 代入约束，得到
+由[第六章定理 6.7](06_riesz_representation_for_hilbert_spaces.md)应用于型 $\langle Au,v\rangle$，全空间强制性给出有界的 $A^{-1}$。因 $X\ne\{0\}$ 且 $\alpha>0$，有 $\|A\|>0$。将 $x=A^{-1}(f-B^*\lambda)$ 代入约束，得到
 
 $$
 BA^{-1}B^*\lambda=BA^{-1}f-g .

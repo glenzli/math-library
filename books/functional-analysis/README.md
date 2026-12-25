@@ -277,7 +277,7 @@
 
 第七十九章用球面连续平均与残差递推构造连续右逆；第八十章以核可补检验线性分裂，并给出 ℓ¹ 到 ℓ² 的不能线性分裂的满射。
 
-第八十一章比较 Hilbert 闭值域、伴随下界和 Moore–Penrose 最小范数逆；第八十二章用两个 inf–sup 条件分离未知、测试和约束的不稳定性。
+变分方程可从[第六章的 Riesz 表示与 Lax–Milgram 定理](06_riesz_representation_for_hilbert_spaces.md)读起。接着读[第八十一章的闭值域与伴随下界](81_hilbert_closed_range_and_moore_penrose_inverse.md)，再到[第八十二章的 inf–sup 条件与混合约束](82_hilbert_infsup_and_mixed_constraint_systems.md)，就能把约束的提举、核上的强制性估计和乘子的恢复分别处理。
 
 第八十三章用 Ekeland 变分原理和 Hahn–Banach 延拓构造邻近支撑泛函；第八十四章定量控制范数取等对的改动，并以方形单位球给出平方根最坏界。
 

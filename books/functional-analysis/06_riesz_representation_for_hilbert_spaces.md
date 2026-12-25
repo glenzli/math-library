@@ -136,6 +136,44 @@ $$
 
 若能用一个诱导原范数的内积把这个 $g$ 表示成与某个向量作内积，定理 6.2 中的单位向量检验就会使它取到范数，与反例矛盾。第四章的实 Hahn–Banach 定理保证的是另一件事：实赋范空间的线性子空间上的有界线性泛函，可以等范地延拓到整个空间。延拓回答的是怎样扩大定义域；Riesz 表示回答的是在给定的 Hilbert 空间中，哪一个向量产生这个泛函。一般 Banach 空间的对偶仍由有界线性泛函组成，却不能仅凭完备性就把它认作原空间中的表示向量。
 
+## 6.5　强制性怎样保证变分方程可解
+
+有时未知量 $u$ 由一批测试读数决定。对每个测试向量 $v$，要求一个表达式 $a(u,v)$ 等于指定的读数 $\ell(v)$。Riesz 表示能把这批读数合成一个右端向量。接下来要看的是，把 $u$ 送到其读数向量的算子能否覆盖整个空间。只沿 $v=u$ 测试所得的下界，已经足以给出这个结论。
+
+**定理 6.7（Lax–Milgram）。** 设 $H$ 是 $\mathbb F$ 上的 Hilbert 空间，内积对第一变量线性。令 $a:H\times H\to\mathbb F$ 对第一变量线性、对第二变量共轭线性（在实情形为双线性）。设有有限常数 $M\ge0$、$\alpha>0$，使
+$$
+|a(u,v)|\le M\|u\|\|v\|\quad(u,v\in H),\qquad
+\operatorname{Re}a(v,v)\ge\alpha\|v\|^2\quad(v\in H).
+$$
+第二个条件称为强制性。对每个有界共轭线性泛函 $\ell:H\to\mathbb F$，存在唯一 $u\in H$，满足
+$$
+a(u,v)=\ell(v)\quad(v\in H),\qquad
+\|u\|\le \alpha^{-1}\|\ell\|,
+\quad \|\ell\|=\sup_{\|v\|\le1}|\ell(v)|.
+$$
+
+**证明。** $v\mapsto\overline{\ell(v)}$ 是有界线性泛函。对它用定理 6.2 再取共轭，得唯一 $f\in H$ 使 $\ell(v)=\langle f,v\rangle$，且 $\|f\|=\|\ell\|$。同样，对每个 $u$ 固定后表示 $a(u,\cdot)$，得到 $Au\in H$ 使 $a(u,v)=\langle Au,v\rangle$。表示向量的唯一性和 $a$ 的第一变量线性保证 $A:H\to H$ 线性。Riesz 的范数等式给 $\|Au\|\le M\|u\|$。变分方程于是等价于 $Au=f$。
+
+强制性和 Cauchy–Schwarz 不等式给出
+$$
+\alpha\|u\|^2\le\operatorname{Re}\langle Au,u\rangle\le\|Au\|\|u\|.
+$$
+对 $u\ne0$ 除以 $\|u\|$，得到 $\|Au\|\ge\alpha\|u\|$，而 $u=0$ 时该式也成立。这说明 $A$ 单射。若 $Au_n$ 在 $H$ 中收敛，对 $u_n-u_m$ 使用下界，知 $(u_n)$ 是 Cauchy 列，故收敛到某个 $u\in H$。由 $A$ 有界，$Au_n\to Au$，值域因此闭。
+
+若 $w$ 属于值域的正交补，则 $\langle Au,w\rangle=0$ 对每个 $u$ 成立。特别取 $u=w$，强制性给 $\alpha\|w\|^2\le0$，所以 $w=0$。闭值域的正交补只有零向量，由第五章的投影定理，值域就是 $H$。这就得到唯一的 $Au=f$，而前述下界给 $\|u\|\le\|f\|/\alpha$。这个证明也覆盖零空间，届时解和右端都为零。
+
+**例题 6.8（系数带虚部的变分方程）。** 在 $\ell^2(\mathbb C)$ 上取
+$$
+a(u,v)=\sum_{n\ge1}\left(1+\frac{i}{n}\right)u_n\overline{v_n},
+\qquad \ell(v)=\langle f,v\rangle,
+\quad f\in\ell^2(\mathbb C).
+$$
+求解并判断定理给出的稳定常数能否对所有 $f$ 统一改小。
+
+**解。** 系数的模不超过 $\sqrt2$，由 Cauchy–Schwarz 知级数绝对收敛且 $M=\sqrt2$ 可用。取 $v=u$，其实部是 $\|u\|^2$，故可取 $\alpha=1$。对第 $n$ 个单位坐标向量测试，得 $u_n=f_n/(1+i/n)$。因每个分母的模至少是一，$u$ 属于 $\ell^2$，代入公式可验证所有测试等式。取 $f=e_n$ 时，$\|u\|/\|f\|=1/\sqrt{1+1/n^2}$ 趋于一，所以稳定常数 $1$ 不能统一改小。
+
+逐点的正性比定理所用的强制性弱。把上例的系数改成 $4^{-n}$，对每个非零 $u$ 都有 $a(u,u)>0$，但在 $u=e_n$ 上没有统一的正下界。取 $f_n=2^{-n}$，右端仍由 $\ell^2$ 中的向量给出，每个坐标方程却强迫 $u_n=2^n$，所以无解。[第八十二章](82_hilbert_infsup_and_mixed_constraint_systems.md)将值域闭性和测试方向的条件分别写出，再把强制性用到约束空间。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第六章)
@@ -167,5 +205,17 @@ $$
 <div data-mb-exercise="ch06-ex05">
 
 **练习 6.5**　取反例 6.5 中的 $V$ 和 $h$，令 $M=\ker h$。证明 $M$ 是 $V$ 的闭真子空间，但在 $V$ 中取正交补时有 $M^\perp=\{0\}$。进一步证明：对每个 $x\in V\setminus M$，都不存在使 $\|x-m\|_2$ 最小的 $m\in M$。
+
+</div>
+
+<div data-mb-exercise="ch06-ex06">
+
+**练习 6.6**　在 $H=\mathbb C^2$ 上令 $A(u_1,u_2)=(2u_1+(1+i)u_2,\ 2u_2)$、$a(u,v)=\langle Au,v\rangle$，右端取 $\ell(v)=(3+i)\overline{v_1}+2\overline{v_2}$。求满足定理 6.7 的最佳强制性常数，解出 $u$，并核对定理给出的范数估计。
+
+</div>
+
+<div data-mb-exercise="ch06-ex07">
+
+**练习 6.7**　设 $a_0$ 如定理 6.7，强制性常数为 $\alpha>0$。同类型的型 $c$ 满足 $|c(u,v)|\le\delta\|u\|\|v\|$，其中 $0\le\delta<\alpha$。记 $u_0,u$ 分别为 $a_0$ 与 $a_0+c$ 在同一右端下的解。证明两解都存在，且 $\|u-u_0\|\le \delta\|u_0\|/(\alpha-\delta)$。若放宽到 $\delta=\alpha$，举出一个新方程无解的例子。
 
 </div>
