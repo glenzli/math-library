@@ -56,6 +56,7 @@
 48. [第四十八章　有限简单中项拟群的完整有限域表示](48_finite_simple_medial_quasigroups_field_classification.md)
 49. [第四十九章　有多少种有限简单中项拟群](49_counting_finite_simple_medial_quasigroups_mobius_and_frobenius.md)
 50. [第五十章　有限中项拟群的局部算子环与最小同余](50_finite_medial_quasigroup_local_operator_rings_and_monoliths.md)
+51. [给元素起名以后，怎样生成一条同余](51_polynomial_clones_and_generated_congruences.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -66,6 +67,8 @@
 第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。第九、十章处理多排序代数的自由构造与项单子。第十一、十二章用 Jónsson 项刻画同余分配，再用近一致项解释小投影何时能确定子积、并把局部项合成一个。
 
 第十三章从有限求值表建立运算侧的 Pol–Inv 刻画；第十四章把关系侧的共同不变量用合取和存在量词精确定义。
+
+读过第六、十三章后，可以在第五十一章比较无参数的项和固定元素后的多项式。该章以有限链计算生成同余，给第十六章的 Horn 饱和和第十九、二十三章的带参项条件提供运算基础。
 
 第十五章用有限正图和超积证明拟簇的表示定理；第十六章用相对同余描述 Horn 前提何时使商折叠，并构造拟簇中的自由与呈示代数。
 

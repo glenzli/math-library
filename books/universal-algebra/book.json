@@ -264,6 +264,11 @@
       "file": "50_finite_medial_quasigroup_local_operator_rings_and_monoliths.md"
     },
     {
+      "id": "polynomial-clones-and-generated-congruences",
+      "title": "第五十一章　给元素起名以后，怎样生成一条同余",
+      "file": "51_polynomial_clones_and_generated_congruences.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
