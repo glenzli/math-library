@@ -5,8 +5,8 @@
 | 章节 | 完整复用 Mathlib | 完整匹配且使用本地证明 | 部分匹配 | 待形式化 | 题解完整 / 部分 / 待形式化 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 有限马尔可夫链与转移算子 | 1 | 14 | 2 | 2 | 2 / 1 / 2 |
-| 2 吸收链与首次到达时间 | 1 | 10 | 0 | 3 | 2 / 0 / 3 |
-| 合计 | 2 | 24 | 2 | 5 | 4 / 1 / 5 |
+| 2 吸收链与首次到达时间 | 1 | 11 | 0 | 2 | 3 / 0 / 2 |
+| 合计 | 2 | 25 | 2 | 4 | 5 / 1 / 4 |
 
 ## 过程语义
 
@@ -20,10 +20,12 @@
 
 `SecondMoment.lean` 对真实等待时间平方的非负积分建立带权尾和，并用同一组几何块参数给出上界 $2M^2/\varepsilon^2$。移去尾和首项得到实际二阶矩的边界与首步式，方程的强制项使用已证的实际均值。实值解唯一。代入三格游走可得中点的二阶矩和方差闭式。
 
-余项包括周期的收敛推论、部分有限天气习题、由非吸收状态数给出的统一块长及其锋利性、改变目标转移行时的首次到达不变性和可数状态情形。各项的状态和依赖见逐对象索引。
+`PathLength.lean` 用截断与去循环证明最短正路径的末点前各状态不同，并由非吸收状态数 $N$ 控制长度。若 $\delta$ 为最小正转移概率，用块长 $N$ 和下界 $\delta^N$ 得到实际吸收概率、几何尾与均值估计。对任何正整数 $N$，倒数链都能从 $N$ 出发恰在第 $N$ 步命中零，较短时间的吸收概率为零。
+
+余项包括周期的收敛推论、部分有限天气习题、改变目标转移行时的首次到达不变性和可数状态情形。各项的状态和依赖见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean` 与 `SecondMoment.lean`。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean` 与 `PathLength.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 127 个公开声明执行 `#check` 和 `#print axioms`，包括 113 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 142 个公开声明执行 `#check` 和 `#print axioms`，包括 128 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。

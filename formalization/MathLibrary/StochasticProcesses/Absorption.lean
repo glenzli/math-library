@@ -170,6 +170,18 @@ private theorem survivalMass_block_succ (hP : P ∈ Matrix.rowStochastic ℝ S)
     rw [mul_assoc]
     exact mul_le_mul_of_nonneg_left (hcut j) (Matrix.nonneg_of_mem_rowStochastic (pow_mem hP n))
 
+/-- A common one-block survival bound iterates along multiples of that same block. -/
+theorem survivalMass_geometric_of_block (hP : P ∈ Matrix.rowStochastic ℝ S)
+    (hA : IsAbsorbingSet P A) {M : ℕ} {ρ : ℝ} (hρ : 0 ≤ ρ)
+    (hb : ∀ i, survivalMass P A M i ≤ ρ) (k : ℕ) (i : S) :
+    survivalMass P A (k * M) i ≤ ρ ^ k := by
+  induction k with
+  | zero => simpa using survivalMass_le_one (A := A) hP 0 i
+  | succ k ih =>
+    rw [Nat.succ_mul, pow_succ]
+    exact (survivalMass_block_succ hP hA hb (k * M) i).trans
+      (mul_le_mul_of_nonneg_right ih hρ)
+
 /-- Uniform geometric block estimate derived from the positive-path assumption. -/
 theorem survivalMass_geometric (hP : P ∈ Matrix.rowStochastic ℝ S) (hA : IsAbsorbingSet P A) :
     ∃ M > 0, ∃ ε : ℝ, 0 < ε ∧ ε ≤ 1 ∧
@@ -178,14 +190,7 @@ theorem survivalMass_geometric (hP : P ∈ Matrix.rowStochastic ℝ S) (hA : IsA
   obtain ⟨M, hM, ρ, hρ, hρ₁, hb⟩ := exists_survival_block hP hA
   refine ⟨M, hM, 1 - ρ, sub_pos.mpr hρ₁, by linarith, ?_, ?_⟩
   · simpa using hb
-  · intro k i
-    simp only [sub_sub_cancel]
-    induction k with
-    | zero => simpa using survivalMass_le_one (A := A) hP 0 i
-    | succ k ih =>
-      rw [Nat.succ_mul, pow_succ]
-      exact (survivalMass_block_succ hP hA hb (k * M) i).trans
-        (mul_le_mul_of_nonneg_right ih hρ)
+  · simpa using survivalMass_geometric_of_block hP hA hρ hb
 
 section Process
 
@@ -320,21 +325,20 @@ private theorem hitting_mean_le_of_block (h : IsFiniteHomogeneousMarkov μ X P)
         (summable_geometric_of_lt_one hnn hlt), tsum_geometric_of_lt_one hnn hlt, sub_sub_cancel,
         ← ENNReal.ofReal_natCast, ← ENNReal.ofReal_mul (Nat.cast_nonneg M), div_eq_mul_inv]
 
-/-- The same block and probability bound apply to every point start. Hitting is almost surely
-finite and the nonnegative expectation is at most the block length divided by the bound. -/
-theorem finite_absorption_geometric (hP : P ∈ Matrix.rowStochastic ℝ S) (hA : IsAbsorbingSet P A) :
-    ∃ M : ℕ, 0 < M ∧ ∃ ε : ℝ, 0 < ε ∧ ε ≤ 1 ∧
-      ∀ (i : S) (μ : Measure Ω) (X : ℕ → Ω → S), IsFiniteHomogeneousMarkov μ X P →
-        marginal μ X 0 = pointMass i →
-        ε ≤ μ.real {ω | hittingAfter X A 0 ω ≤ (M : WithTop ℕ)} ∧
-        (∀ k : ℕ, μ.real {ω | (↑(k * M) : WithTop ℕ) < hittingAfter X A 0 ω} ≤ (1 - ε) ^ k) ∧
-        (∀ᵐ ω ∂μ, hittingAfter X A 0 ω ≠ ⊤) ∧
-        (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) ≤ ENNReal.ofReal ((M : ℝ) / ε) := by
-  obtain ⟨M, hM, ε, hε, hε₁, hblock, htail⟩ := survivalMass_geometric hP hA
-  refine ⟨M, hM, ε, hε, hε₁, fun i μ X h hi => ?_⟩
+/-- A specified uniform block yields its own probability and mean bounds on each actual
+point-started chain. -/
+theorem finite_absorption_of_block (hP : P ∈ Matrix.rowStochastic ℝ S) (hA : IsAbsorbingSet P A)
+    {M : ℕ} (hM : 0 < M) {ε : ℝ} (hε : 0 < ε) (hε₁ : ε ≤ 1)
+    (hblock : ∀ i, survivalMass P A M i ≤ 1 - ε) (i : S) (h : IsFiniteHomogeneousMarkov μ X P)
+    (hi : marginal μ X 0 = pointMass i) :
+    ε ≤ μ.real {ω | hittingAfter X A 0 ω ≤ (M : WithTop ℕ)} ∧
+      (∀ k : ℕ, μ.real {ω | (↑(k * M) : WithTop ℕ) < hittingAfter X A 0 ω} ≤ (1 - ε) ^ k) ∧
+      (∀ᵐ ω ∂μ, hittingAfter X A 0 ω ≠ ⊤) ∧
+      (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) ≤ ENNReal.ofReal ((M : ℝ) / ε) := by
   letI := h.probability
   have hb (k : ℕ) : μ.real {ω | (↑(k * M) : WithTop ℕ) < hittingAfter X A 0 ω} ≤ (1 - ε) ^ k :=
-    (h.hitting_tail_eq_survivalMass hA i hi _).trans_le (htail k i)
+    (h.hitting_tail_eq_survivalMass hA i hi _).trans_le
+      (survivalMass_geometric_of_block hP hA (sub_nonneg.mpr hε₁) hblock k i)
   refine ⟨?_, hb, ?_, hitting_mean_le_of_block h hM hε hε₁ hb⟩
   · have hcompl : {ω | hittingAfter X A 0 ω ≤ (M : WithTop ℕ)} =
         {ω | (M : WithTop ℕ) < hittingAfter X A 0 ω}ᶜ := by ext; simp
@@ -354,6 +358,19 @@ theorem finite_absorption_geometric (hP : P ∈ Matrix.rowStochastic ℝ S) (hA 
     exact (measureReal_eq_zero_iff (measure_ne_top μ _)).mp (le_antisymm
       (ge_of_tendsto' hlimit fun k => (measureReal_mono (hsub k)).trans (hb k))
       measureReal_nonneg)
+
+/-- The same block and probability bound apply to every point start. Hitting is almost surely
+finite and the nonnegative expectation is at most the block length divided by the bound. -/
+theorem finite_absorption_geometric (hP : P ∈ Matrix.rowStochastic ℝ S) (hA : IsAbsorbingSet P A) :
+    ∃ M : ℕ, 0 < M ∧ ∃ ε : ℝ, 0 < ε ∧ ε ≤ 1 ∧
+      ∀ (i : S) (μ : Measure Ω) (X : ℕ → Ω → S), IsFiniteHomogeneousMarkov μ X P →
+        marginal μ X 0 = pointMass i →
+        ε ≤ μ.real {ω | hittingAfter X A 0 ω ≤ (M : WithTop ℕ)} ∧
+        (∀ k : ℕ, μ.real {ω | (↑(k * M) : WithTop ℕ) < hittingAfter X A 0 ω} ≤ (1 - ε) ^ k) ∧
+        (∀ᵐ ω ∂μ, hittingAfter X A 0 ω ≠ ⊤) ∧
+        (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) ≤ ENNReal.ofReal ((M : ℝ) / ε) := by
+  obtain ⟨M, hM, ε, hε, hε₁, hblock, _⟩ := survivalMass_geometric hP hA
+  exact ⟨M, hM, ε, hε, hε₁, fun i _ _ => finite_absorption_of_block hP hA hM hε hε₁ hblock i⟩
 
 end Process
 
