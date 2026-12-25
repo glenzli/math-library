@@ -88,6 +88,56 @@ $$
 $$
 对有限部分先用向量界，再由逐点 $\ell^2$ Cauchy–Schwarz 和命题 31.1 在 $p,p'$ 两侧分别求界，得到 $C_p(\|m\|_\infty+V)\|f\|_p\|g\|_{p'}$。有限部分沿全部频率带的极限给原来的 $L^2$ 配对，因为频率符号有界且分解在几乎处处收敛。于是 $T_m$ 在稠密测试函数上有 $L^p$ 延拓与同一估计。变差不用跨越整个频轴求和，它只在每段内部付一次代价，跨段的拼接由平方和估计处理。
 
+## 31.4 多维频带怎样重新合成一个函数
+
+在第31.1节，实线上的正、负半轴截片给出了分析端的平方函数。多维空间中可直接使用圆环截片。同一个平方估计还控制合成端，也就是把来自不同环带的一组函数加回去。合成时，每一项可以有自己的来源，只要它的频率留在指定环带内。
+
+在 $\mathbb R^d$ 上用[第三十章](30_mikhlin_multipliers_and_annular_kernel_bounds.md)的 Fourier 约定与环带函数 $\eta=\chi-\chi(2\,\cdot)$。令 $P_j$ 的符号为 $\eta(2^{-j}\xi)$，其中 $j\in\mathbb Z$。固定 $0<a\le1/2$ 和 $2\le b<\infty$，取实值光滑函数 $\theta$，在 $a\le|\xi|\le b$ 上等于 $1$，支撑在 $a/2\le|\xi|\le2b$。记 $\widetilde P_j$ 为符号 $\theta(2^{-j}\xi)$ 的算子。这样 $\widetilde P_jP_j=P_j$，而且任何支撑在 $a2^j\le|\xi|\le b2^j$ 的 $L^2$ 频谱都被 $\widetilde P_j$ 保持。两类算子都是与可积核卷积，因而也在 $L^p$ 上定义。
+
+**定理 31.4（多维光滑平方函数与环带合成）。** 设 $d\ge1$、$1<p<\infty$。对函数列 $v=(v_j)_{j\in\mathbb Z}$，写
+$$
+\|v\|_{L^p(\ell^2)}=\left\|\left(\sum_j |v_j|^2\right)^{1/2}\right\|_p .
+$$
+则分析算子 $A:L^p\to L^p(\ell^2)$、$Af=(P_jf)_j$ 有界。对 $\|v\|_{L^p(\ell^2)}<\infty$ 的函数列，合成算子
+$$
+Bv=\sum_j\widetilde P_j v_j
+$$
+在 $L^p$ 中收敛，沿任意穷尽 $\mathbb Z$ 的递增有限指标族所得极限相同，并有 $\|Bv\|_p\le C\|v\|_{L^p(\ell^2)}$。而且 $BAf=f$，故
+$$
+C^{-1}\|f\|_p\le \|(P_j f)_j\|_{L^p(\ell^2)}\le C\|f\|_p .
+\tag{31.4}
+$$
+若每项都满足 $\widetilde P_j v_j=v_j$，则 $Bv=\sum_j v_j$。特别地，对任意有限组满足 $v_j\in L^p\cap L^2$、$\widehat v_j$ 在 $a2^j\le|\xi|\le b2^j$ 外几乎处处为零的函数，
+$$
+\left\|\sum_j v_j\right\|_p
+\le C\left\|\left(\sum_j|v_j|^2\right)^{1/2}\right\|_p .
+\tag{31.5}
+$$
+常数只依赖于 $d,p$ 和固定切片。
+
+**证明。** 对有限指标集 $F$ 和任意符号 $\varepsilon_j=\pm1$，考虑符号和 $m_F(\xi)=\sum_{j\in F}\varepsilon_j\eta(2^{-j}\xi)$。每个 $\xi\ne0$ 只落在有界多个缩放环带中。由链式法则，在第 $j$ 项支撑上，
+$$
+|\xi|^{|\alpha|}\big|\partial^\alpha[\eta(2^{-j}\xi)]\big|
+=|2^{-j}\xi|^{|\alpha|}\big|(\partial^\alpha\eta)(2^{-j}\xi)\big|
+\le C_\alpha .
+$$
+因此 $m_F$ 的 Mikhlin 常数与 $F$、所选符号无关。由定理 30.1 先控制 $\|\sum_{j\in F}\varepsilon_j P_j f\|_p$，再取 $p$ 次幂、对独立符号平均。把第31.1节的 Khintchine 下界逐点用在 $P_j f(x)$ 上并积分，得到 $\|(P_j f)_{j\in F}\|_{L^p(\ell^2)}\le C\|f\|_p$。同一论证对 $\theta$ 成立，因为它的缩放支集也只有固定的有限重叠。对有限集递增取极限，由单调收敛得到全族的两个平方函数上界。
+
+写 $p'=p/(p-1)$。对 $h\in L^{p'}$，实值符号给出配对等式 $\langle \widetilde P_j v_j,h\rangle=\langle v_j,\widetilde P_j h\rangle$，其中 $\langle u,h\rangle=\int u\overline h$。可先在 Schwartz 函数上用 Plancherel 验证，再由卷积有界性和稠密性推广。逐点用 $\ell^2$ Cauchy–Schwarz，再用 Hölder 和上一步对 $\theta$ 的平方函数界，便得
+$$
+\begin{aligned}
+\left|\left\langle\sum_{j\in F}\widetilde P_jv_j,h\right\rangle\right|
+&\le \|(v_j)_{j\in F}\|_{L^p(\ell^2)}
+     \|(\widetilde P_jh)_{j\in F}\|_{L^{p'}(\ell^2)}\\
+&\le C\|(v_j)_{j\in F}\|_{L^p(\ell^2)}\|h\|_{p'} .
+\end{aligned}
+$$
+取对偶上确界就是有限合成界。如果 $v\in L^p(\ell^2)$，则 $\left(\sum_{|j|>M}|v_j|^2\right)^{1/2}$ 几乎处处趋零，并由完整平方函数支配。支配收敛给出其 $L^p$ 范数趋零。用有限合成界估计两组部分和的差，取差集上的系数 $+1$ 或 $-1$，即可知只要两组指标都包含 $[-M,M]\cap\mathbb Z$，差的范数就由该尾项控制。于是 $L^p$ 完备性给出 $Bv$ 及所述范数界。若各项保持恒等，便得到普通求和，频谱支撑条件保证了这种恒等，故 (31.5) 成立。
+
+最后对 $f\in L^p\cap L^2$，由 $\widetilde P_jP_j=P_j$ 与 $\sum_j\eta(2^{-j}\xi)=1$ 对 $\xi\ne0$ 成立，有限部分和 $\sum_{|j|\le M}\widetilde P_jP_jf$ 由 Plancherel 与支配收敛在 $L^2$ 中趋于 $f$。同一部分和在 $L^p$ 中趋于 $BAf$，两种范数收敛均蕴含依测度收敛，所以两个极限几乎处处相等。由 $L^p\cap L^2$ 在 $L^p$ 中稠密及 $A,B$ 有界，$BA$ 在整个 $L^p$ 上是恒等算子。定理的双向估计随之成立，且 $B$ 限制在 $A(L^p)$ 上是 $A$ 的有界逆。
+
+环带条件在 (31.5) 中起实质作用。若任意取 $M$ 份同一个非零函数 $v\in L^p$，普通和的范数为 $M\|v\|_p$，平方函数的范数仅为 $\sqrt M\|v\|_p$。对符合频谱条件的环带数据可以统一求和，这正是[第一百一十五章](115_fractional_dispersion_strichartz_derivative_loss.md)从环带色散界过渡到全频估计所用的步骤。
+
 ## 习题
 
 <div data-mb-exercise="ch31-ex01">
@@ -117,6 +167,12 @@ $$
 <div data-mb-exercise="ch31-ex05">
 
 **31.5　两道粗滤镜叠起来。** 若 $m,n$ 均满足定理条件，证明 $mn$ 也满足，并给出每个频率带上的变差界。说明从 $T_mT_n$ 出发所得的界与从新符号出发有什么区别。
+
+</div>
+
+<div data-mb-exercise="ch31-ex06">
+
+**31.6　给每个光滑频带独立调节增益。** 在第31.4节的设定中，令 $(a_j)_{j\in\mathbb Z}$ 为有界复数列。证明 $\sum_j a_jP_jf$ 对 $f\in L^p$、$1<p<\infty$ 在 $L^p$ 中收敛，算子范数至多为 $C\sup_j|a_j|$。在 $p=2$ 时，证明算子范数恰好等于 $\sup_j|a_j|$，并说明为什么只计算符号在半径 $2^j$ 的球面上的值仍需再用连续性。
 
 </div>
 

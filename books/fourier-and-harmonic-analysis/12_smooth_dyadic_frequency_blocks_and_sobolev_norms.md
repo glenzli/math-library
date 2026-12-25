@@ -49,6 +49,8 @@ $$
 
 这里是**同一条频带**的估计，不是声称任意函数求导后都留在同样大小的 $L^p$ 球里。把 (12.2) 和 (12.3) 合用，才能在对频带求和之前决定该预留多少平滑度。
 
+本章的二进平方和记录 $L^2$ 的 Sobolev 刻度。对 $1<p<\infty$ 的空间范数，分析各个环带和将环带重新合成的工具见[第三十一章定理 31.4](31_marcinkiewicz_multipliers_and_interval_projections.md)。它用[第三十章](30_mikhlin_multipliers_and_annular_kernel_bounds.md)的 Mikhlin 判据控制随机符号和，在所有整数尺度的齐次环带上给出 $L^p$ 平方估计。两章 Fourier 约定相差频率变量的固定缩放，使用时选定同一种频率刻度。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十二章)

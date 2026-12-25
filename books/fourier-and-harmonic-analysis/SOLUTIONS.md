@@ -1798,6 +1798,14 @@ $$
 
 </div>
 
+<div data-mb-solution="ch31-ex06-answer" data-mb-for="ch31-ex06">
+
+**31.6 题解。** 令 $v_j=a_jP_j f$。逐点有 $\left(\sum_j|v_j|^2\right)^{1/2}\le(\sup_j|a_j|)\left(\sum_j|P_j f|^2\right)^{1/2}$，故由定理 31.4，$v\in L^p(\ell^2)$，且范数被 $C(\sup_j|a_j|)\|f\|_p$ 控制。由于 $\widetilde P_jv_j=v_j$，同一定理的合成界给出 $\sum_j v_j$ 在 $L^p$ 中收敛及所求算子范数上界。
+
+当 $p=2$ 时，由 Plancherel 和支配收敛，这个和就是符号 $m(\xi)=\sum_j a_j\eta(2^{-j}\xi)$ 的 $L^2$ 乘子。对 $\xi\ne0$，非负权重 $\eta(2^{-j}\xi)$ 相加为 $1$，所以 $|m(\xi)|\le\sup_j|a_j|$。在 $|\xi|=2^j$ 时，第 $j$ 项的权重是 $\chi(1)-\chi(2)=1$（这里以半径记径向函数值），其余权重都是零，故 $m(\xi)=a_j$。球面为零测集，单凭这个值无法给本质上确界下界。由于和在远离原点处局部有限，$m$ 在每个这样的频点附近连续，因此对任意 $\delta>0$，有正测度的邻域上 $|m|\ge |a_j|-\delta$。在该邻域内取正有限测度的球 $E$，再由 Plancherel 取 $\widehat f=\mathbf1_E$，便有 $\|T_m f\|_2\ge (|a_j|-\delta)\|f\|_2$。令 $\delta\downarrow0$ 后再取 $j$ 的上确界，得到与上界相同的乘子范数。
+
+</div>
+
 ## 第三十二章
 
 [返回本章](32_besov_frequency_bands_and_first_difference_norms.md)

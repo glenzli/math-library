@@ -57,23 +57,15 @@ $$
 
 ## 115.2 频带求和与齐次 Sobolev 指数
 
-取 $\chi$ 为非负光滑二进单位分割，令 $N$ 遍历 $2^{\mathbb Z}$。我们说明需要的反向平方函数界：对于有限多个环带支撑的 $v_N$，
+沿用上一章的光滑环带记号。为分解全部非零频率，这里另取非负 $\chi\in C_c^\infty(\{1/2<|\xi|<2\})$，使 $\sum_{N\in2^{\mathbb Z}}\chi(\xi/N)=1$ 对每个 $\xi\ne0$ 成立。先取同一环带内的非负光滑截片 $\rho$，在 $3/4\le|\xi|\le3/2$ 上严格为正。对 $\xi\ne0$，令 $s(\xi)=\sum_{N\in2^{\mathbb Z}}\rho(\xi/N)$。每个非零频率都能缩放到这个正值环带内，因此 $s(\xi)>0$。这个和局部有限，且对 $N\in2^{\mathbb Z}$ 有 $s(\xi/N)=s(\xi)$，故取 $\chi=\rho/s$ 并在零处置零就得到所需分割。
 
+令 $P_N$ 为符号 $\chi(\xi/N)$ 的算子。选择固定光滑扩大环带 $\widetilde\chi$，在 $\chi$ 的支撑上等于 $1$，并仍紧支撑在 $1/2<|\xi|<2$ 内。它的缩放乘子记为 $\widetilde P_N$。有限个 $v_N\in L^2\cap L^r$ 的频谱若分别落在 $\chi(\xi/N)$ 的支撑内，则 $\widetilde P_Nv_N=v_N$。[第三十一章定理 31.4](31_marcinkiewicz_multipliers_and_interval_projections.md) 的环带合成界因此给出
 $$
 \left\|\sum_N v_N\right\|_{L^r}
 \le C_r\left\|\left(\sum_N|v_N|^2\right)^{1/2}\right\|_{L^r},\qquad 1<r<\infty .
 $$
 
-选择光滑扩大环带 $\widetilde\chi$，在原支撑上为 $1$，其缩放乘子记为 $\widetilde P_N$。对有限任意符号 $\epsilon_N=\pm1$，乘子 $\sum_N\epsilon_N\widetilde\chi(\xi/N)$ 具有统一的 Mikhlin 尺度导数界：在每个非零 $\xi$ 只有有界个相邻环带贡献，且 $|\xi|^k|\partial_\xi^k\widetilde\chi(\xi/N)|$ 对所需阶数有统一上界。因此第30章 Mikhlin 定理给出统一 $L^{r'}$ 乘子界。用第31章的随机符号 Khintchine 不等式（点态应用后积分），得到
-
-$$
-\left\|\left(\sum_N|\widetilde P_N^*h|^2\right)^{1/2}\right\|_{r'}
-\le C_{r'}\|h\|_{r'}.
-$$
-
-对 $\int\sum_N v_N\overline h=\int\sum_N v_N\overline{\widetilde P_N^*h}$ 使用点态 Cauchy–Schwarz 及 $L^r,L^{r'}$ Hölder，不等式即由对偶成立。
-
-现在先设 $\widehat f$ 光滑紧支撑且远离零，只有有限个 $P_N f$ 非零。因为频带不会随 $U(t)$ 改变，用扩大乘子保证 $\widetilde P_NP_N=P_N$，将第1节应用到 $U(t)\widetilde P_N(P_N f)$，得
+现在先设 $\widehat f$ 光滑紧支撑且远离零，只有有限个 $P_N f$ 非零。对每个固定 $t$，$U(t)P_N f$ 仍是 Schwartz 函数，频带不变，所以可以逐个时刻应用合成界。再用 $\widetilde P_NP_N=P_N$，将第1节的环带估计应用到 $U(t)\widetilde P_N(P_N f)$，得
 
 $$
 \begin{aligned}
