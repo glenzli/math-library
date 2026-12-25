@@ -2058,3 +2058,53 @@ $$
 **解 47.5。** 先取齐次元，因为余乘法保存总度数，不同齐次分量的本原条件互不干扰。偶数 $d$ 时，对 $k\ge2$，$\Delta(v^k)$ 中 $v\otimes v^{k-1}$ 的系数 $k$ 非零，故这些幂不是本原；$v$ 本原。奇数 $d$ 时，$v,v^2$ 本原；对 $v^{2k}$ 且 $k\ge2$，混合项 $v^2\otimes v^{2k-2}$ 系数 $k$ 非零；对 $v^{2k+1}$ 且 $k\ge1$，混合项 $v\otimes v^{2k}$ 系数一。故分别只有所述两个齐次本原方向，而任意本原元由这些方向线性组合。零度单位也非本原，因为 $\Delta(1)=1\otimes1$ 而本原条件右端为 $2(1\otimes1)$。
 
 </div>
+
+## 第四十八章
+
+[返回第四十八章](48_oriented_morse_boundary_and_cellular_comparison.md)
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**解 48.1。** 对流线 $p\to q$，反转源定向使比较基的符号改变，反转目标定向使法商的正基反向，也改变符号。两处同时改变则保持原符号。因此 $n'(p,q)=\eta_p\eta_q n(p,q)$。在新复形把标记 $p$ 的生成元写作 $p'$，令 $T(p)=\eta_p p'$。由 $\eta_p^2=1$，
+$$
+\partial' T(p)=\sum_q\eta_q n(p,q)q'=T(\partial p).
+$$
+$T$ 为每次链群的同构，故为链同构。两段符号乘积的变化因子为 $(\eta_p\eta_b)(\eta_b\eta_q)=\eta_p\eta_q$，因为中间点的定向在第一段作法商定向、在第二段作源定向，两次变化互相抵消。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**解 48.2。** 用从单位 $S^5$ 下降的球面商度量。反足映射来自 $\mathbb R^6$ 上行列式为正的 $-I$，保持球面定向。式 (48.3) 的下标范围换为 $0,\ldots,5$ 后仍是梯度方程的解，因此最大、最小非零下标分别给负、正时间极限，临界点 $p_j$ 的指标为 $j$。$W^u(p_j)$ 与 $W^s(p_i)$ 位于由下标 $\le j$ 与 $\ge i$ 的坐标轴张成的射影空间中，并分别在其中开。相交时 $i\le j$，两个坐标空间之和覆盖全部坐标，故横截。
+
+对 $p_j\to p_{j-1}$ 的两根轨道，流向为 $2r\partial_r$，法商基的提升为递增排列的 $r\partial_{a_i}$。与不稳定方向比较，仍是式 (48.4)。所以奇数 $j$ 的两符号相反，偶数 $j$ 的两符号都是负，得到 $\partial_2=\partial_4=-2$，其余边界为零。各次整数同调为
+$$
+H_0=H_5=\mathbb Z,\qquad H_1=H_3=\mathbb Z/2,\qquad H_2=H_4=0,
+$$
+在 $0,\ldots,5$ 之外为零。改用模二系数，边界全为零且每次各有一枚生成元，所以从零次到五次每次的同调维数都是一。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**解 48.3。** 在 $x_2=1$ 图中令 $a=x_0/x_2$、$b=x_1/x_2$，此处 $x_3=0$。有 $a\ne0$，且流令 $a,b$ 分别乘 $e^{4\tau}$、$e^{2\tau}$。每根轨道可唯一归一到 $a=\sigma\in\{\pm1\}$，于是 $\beta=b\in\mathbb R$ 给每个分支的坐标。$\beta$ 趋于正、负无穷时，断裂的第一段 $p_2\to p_1$ 由 $\operatorname{sgn}\beta$ 标记，第二段 $p_1\to p_0$ 由 $\sigma\operatorname{sgn}\beta$ 标记。这可从 $|b|=1$ 与 $|a/b|=1$ 的两张截面直接看出，在前一截面 $|a|=|\beta|^{-2}$，在后一截面 $|1/b|=|\beta|^{-2}$。
+
+由式 (48.4)，第一段的符号是 $-1$，第二段的符号是 $\sigma\operatorname{sgn}\beta$，所以断裂端点的边界符号是 $\sigma\operatorname{sgn}\beta$。另一方面 $W^u(p_2)$ 以 $(\partial_a,\partial_b)$ 定向，而 $W^s(p_0)$ 是开流形，法商维数为零。在 $a=\sigma$ 的截面，取流向 $X=4\sigma\partial_a+2b\partial_b$ 在前，则正向切向量是 $\sigma\partial_b$。因此 $\sigma=1$ 的分支以 $\beta$ 增大定向，$\sigma=-1$ 的分支以 $\beta$ 减小定向。这给出的两个外向端点符号与紧化公式相同。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**解 48.4。** 保留在 $b$ 处的断裂，得到一维边层局部 $\mathcal M(p,b)\times\overline{\mathcal M}(b,q)$，带整体负号，因为 $\lambda(p)-\lambda(b)=1$。对第二因子在 $c$ 处再取边界，由 $\lambda(b)-\lambda(c)=1$ 又带一个负号。第一因子维数为零，故外法向跨过第一因子没有附加符号。得到三段符号的乘积。
+
+保留在 $c$ 处的断裂，得到另一边层局部 $\overline{\mathcal M}(p,c)\times\mathcal M(c,q)$，它带正号，因为 $\lambda(p)-\lambda(c)=2$。对第一因子在 $b$ 处取边界时带负号，得到同一三段符号乘积的相反数。两条边层到达同一个角点，但两次诱导的符号相消。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**解 48.5。** 在盘的内部，若 $r=\sqrt{u^2+v^2}$，两份不稳定坐标为 $(u,v)/\sqrt{1-r^2}$。这是保持角坐标的径向映射，半径从 $r$ 增到 $r/\sqrt{1-r^2}$，径向导数恒正。原点处的导数为恒等，故它保持整个内部的定向。
+
+边界取逆时针方向，参数为 $(u,v)=(\cos\theta,\sin\theta)$，其像为 $[\cos\theta:\sin\theta]$。开胞腔 $W^u(p_1)$ 的定向坐标是 $x_0/x_1=\cot\theta$。盘边界正向扫过 $\theta=\pi/2$、$3\pi/2$ 时都穿过点 $p_1=[0:1]$，且 $\cot\theta$ 的导数在这两处都为负。这一点的两份局部度均为 $-1$，故次数为 $-2$，等于正文的 $n(p_2,p_1)$。
+
+</div>
