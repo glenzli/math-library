@@ -139,6 +139,11 @@
       "title": "第二十五章　正弦投影怎样精确数出紧辛群的迹波动"
     },
     {
+      "id": "integrating-lie-algebra-homomorphisms",
+      "file": "26_integrating_lie_algebra_homomorphisms.md",
+      "title": "第二十六章　李代数同态怎样积分为李群同态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

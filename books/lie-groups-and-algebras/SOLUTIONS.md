@@ -1488,3 +1488,47 @@ $$
 于是 $\operatorname{tr}C=1$，$\operatorname{tr}C^2=1/2+32/(9\pi^2)$，方差为 $1/2-32/(9\pi^2)$。
 
 </div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**练习 26.1 的解答。** 写 $\pi(x,y)=(e^{\mathrm i x},e^{\mathrm i y})$。覆盖李群是加法群 $\mathbb R^2$，核为 $2\pi\mathbb Z^2$。从 $\mathbb R^2$ 到环面的同态 $u\mapsto\pi(Au)$ 具有微分 $A$，故由定理 26.2 它是对应的唯一积分。它消去核，当且仅当 $A\mathbb Z^2\subseteq\mathbb Z^2$，也就是 $A$ 的每一列都为整数列。定理 26.5 给出所需的充要条件。
+
+对给定的矩阵，所得同态为 $(z,w)\mapsto (z^2w,zw^2)$。核元素满足 $z^2w=zw^2=1$，两式相除得 $z=w$，再得到 $z^3=1$；每个满足这两条件的点都在核中。因此核恰为 $\{(z,z):z^3=1\}$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**练习 26.2 的解答。** 因为源李代数是一维交换李代数，$u\mapsto uC$ 保持李括号。沿 $\pi(t)=e^{\mathrm i t}$ 取普遍覆盖后，由第三章命题 3.6 或定理 26.2，唯一的积分是 $t\mapsto e^{tC}$。覆盖核由 $2\pi$ 生成，故它能下降恰当 $e^{2\pi C}=I_2$。
+
+对第一个矩阵，有 $C^2=-4I_2$。分开矩阵指数的奇偶项得 $e^{tC}=\cos(2t)I_2+\tfrac12\sin(2t)C$。取 $t=2\pi$ 得 $I_2$，所以能下降。对第二个矩阵，有 $C^2=0$、$C\ne0$，从而 $e^{2\pi C}=I_2+2\pi C\ne I_2$，所以无法下降。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**练习 26.3 的解答。** 把 $\mathrm{GL}(\mathrm{Sym}^n\mathbb C^2)$ 看成实李群。给定李代数同态向普遍覆盖 $\mathrm{SU}(2)$ 提升后，其微分为 $D\rho_n\circ(D\rho)^{-1}\circ D\rho=D\rho_n$，故在覆盖上的积分就是 $\rho_n$。中央元 $-1$ 在 $\mathbb C^2$ 上作用为 $-I$，在 $n$ 重张量积上因每个因子各贡献一个负号而作用为 $(-1)^n I$，在对称幂上仍然如此。因此 $\rho_n$ 消去双覆盖核 $\{1,-1\}$ 当且仅当 $n$ 为偶数。用定理 26.5 即得结论。$n=0$ 给一维平凡表示而可下降，$n=1$ 给标准二维表示，$-1$ 的作用为 $-I$ 而无法下降。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**练习 26.4 的解答。** 由于 $\widetilde G$ 单连通，$f\circ\pi_G$ 有唯一的保单位元提升 $\tilde f$ 到 $\widetilde H$。在每点附近用 $\pi_H$ 的光滑局部逆表示该提升可知它光滑。映射 $(x,y)\mapsto\tilde f(xy)$ 和 $(x,y)\mapsto\tilde f(x)\tilde f(y)$ 都是 $(x,y)\mapsto f(\pi_G(x)\pi_G(y))$ 的提升，并在单位元对上相同。定义域连通，故二者相同，证明提升保持群乘法。对提升等式求导得
+$$
+D\tilde f=(D\pi_H)^{-1}\circ Df\circ D\pi_G.
+$$
+圆周例中，$e^{\mathrm i(mt)}=(e^{\mathrm i t})^m$，所以 $\tilde f(t)=mt$，它把 $2\pi k$ 送到 $2\pi mk$（$k\in\mathbb Z$）。公式也适用于 $m=0$ 和 $m<0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**练习 26.5 的解答。** 令 $\widetilde\ell=(D\pi_H)^{-1}\ell D\pi_G$。它和 $\widetilde\ell^{-1}$ 可分别积分为 $\widetilde F$ 和 $\widetilde E$。两方向的复合在各自的单位元处微分为恒等，由定理 26.2 的唯一性都为恒等映射。因此 $\widetilde F$ 是同构而 $\widetilde E=\widetilde F^{-1}$。
+
+记 $K_G=\ker\pi_G$、$K_H=\ker\pi_H$。若 $\widetilde F(K_G)=K_H$，则 $\pi_H\widetilde F$ 消去 $K_G$，而 $\pi_G\widetilde E$ 消去 $K_H$。定理 6.12 给出分别下降后的 $F:G\to H$ 和 $E:H\to G$，由覆盖投影满射可知 $FE$、$EF$ 都是相应的恒等映射。对 $F\pi_G=\pi_H\widetilde F$ 求导，得到 $DF=\ell$。
+
+反过来，若 $F:G\to H$ 是微分为 $\ell$ 的李群同构，按练习 26.4，它的提升的微分是 $\widetilde\ell$，故这个提升就是 $\widetilde F$。从 $\pi_H\widetilde F=F\pi_G$ 得 $\widetilde F(K_G)\subseteq K_H$。若 $y\in K_H$，取 $\widetilde F(x)=y$，则 $F(\pi_G(x))=\pi_H(y)=e_H$。由 $F$ 单射，$\pi_G(x)=e_G$，即 $x\in K_G$。所以两核确实按 $\widetilde F$ 对应。
+
+</div>

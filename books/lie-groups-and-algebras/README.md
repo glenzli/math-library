@@ -31,12 +31,15 @@
 23. [偶维没有固定轴，为何同一组特征值会有两种定向](23_even_special_orthogonal_weyl_orientation_and_pfaffian.md)
 24. [紧辛群的共轭配对与正弦行列式](24_compact_symplectic_spectral_coordinates_and_weyl_density.md)
 25. [正弦投影怎样精确数出紧辛群的迹波动](25_symplectic_sine_projection_and_exact_trace_covariances.md)
+26. [李代数同态怎样积分为李群同态](26_integrating_lie_algebra_homomorphisms.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-可先读第一至七章，建立矩阵李群、李代数和群同态的联系。核对一个矩阵子群是否有自然的流形结构时，可查阅[第三章的矩阵闭子群定理](03_exponential_and_one_parameter_groups.md#37-闭性怎样产生子群坐标)。从群作用找球面等齐性空间的坐标，或构造闭正规子群的商李群时，可查阅[第六章的陪集坐标和局部截面](06_lie_group_homomorphisms_and_kernels.md#65-用横切片给陪集作坐标)。基础的括号计算可与《微分几何》并读，半单李代数的根、权与模可接读《李代数表示论》。
+可先读第一至七章，建立矩阵李群、李代数和群同态的联系。沿这条基础路线继续，可读[第二十六章](26_integrating_lie_algebra_homomorphisms.md)，看李代数同态怎样积分到单连通群、又怎样沿覆盖下降，再回第八章学习紧群积分。
+
+核对一个矩阵子群是否有自然的流形结构时，可查阅[第三章的矩阵闭子群定理](03_exponential_and_one_parameter_groups.md#37-闭性怎样产生子群坐标)。从群作用找球面等齐性空间的坐标，或构造闭正规子群的商李群时，可查阅[第六章的陪集坐标和局部截面](06_lie_group_homomorphisms_and_kernels.md#65-用横切片给陪集作坐标)。基础的括号计算可与《微分几何》并读，半单李代数的根、权与模可接读《李代数表示论》。
 
 第八章从单位元的密度描述左、右 Haar 密度，给出伴随行列式的换元规则；第九章用紧群平均构造不变内积、Schur 正交与同型分量投影。第十章以紧卷积算子证明 Peter–Weyl 完备性，第十一章由三维球面的 Haar 权重算出 SU(2) 的全部不可约特征标与 经双覆盖下降到 SO(3) 的条件。
 
