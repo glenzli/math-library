@@ -27,7 +27,7 @@
 17. [如果水流只把整张地图等距搬动，怎样把最短路搬回来](17_killing_navigation_exact_reachability_and_cut_times.md)
 18. [沿同一条测地线，方向体积为何还会改变](18_distortion_s_curvature_and_volume_change.md)
 19. [测地路线都是直线，体积沿它走也一定不变吗](19_projective_s_curvature_funk_and_exact_randers.md)
-20. [正向 Hopf–Rinow 与全局最短测地线](20_forward_hopf_rinow_and_global_minimizers.md)
+20. [正向 Hopf–Rinow、全局最短段与 Bonnet–Myers](20_forward_hopf_rinow_and_global_minimizers.md)
 21. [有向距离的微分、eikonal 方程与最短方向](21_distance_differential_eikonal_and_minimizing_directions.md)
 22. [一条测地线能继续走，却在哪一步不再最短](22_cut_time_and_maxwell_points.md)
 23. [最短路在两份光滑时间表之间换班](23_finite_distance_branches_and_randers_cylinder.md)

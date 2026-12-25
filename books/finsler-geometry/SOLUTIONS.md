@@ -1192,6 +1192,53 @@ $$
 
 </div>
 
+<div data-mb-solution="ch20-ex06-answer" data-mb-for="ch20-ex06">
+
+取任一从 $p$ 到 $q$ 的分段光滑曲线 $c$。令 $a(t)=\langle p,c(t)\rangle/r^2$。由于 $\dot c(t)$ 垂直于 $c(t)$，$p$ 在该点切空间上的投影为 $p-a(t)c(t)$，其长度为 $r\sqrt{1-a(t)^2}$。因此
+
+$$
+|a'(t)|\le \frac{\sqrt{1-a(t)^2}}{r}|\dot c(t)|.
+$$
+
+在 $|a|<1$ 处，$\theta(t)=\arccos a(t)$ 满足 $|\theta'(t)|\le |\dot c(t)|/r$。要跨过 $a=\pm1$，先把 $a$ 截到 $[-1+\epsilon,1-\epsilon]$ 再取反余弦。截断角是绝对连续的，截平处导数为零，其余处满足同一上界。积分后令 $\epsilon\downarrow0$，便有 $\operatorname{Length}(c)\ge r\arccos(\langle p,q\rangle/r^2)$。连接两点的短大圆弧以这个角度扫过相同半径，达到下界。对跖点可用任一经过它们的半大圆，距离为 $\pi r=\pi/\sqrt\kappa$，其中 $\kappa=r^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch20-ex07-answer" data-mb-for="ch20-ex07">
+
+$H$ 是圆球面的开子流形，所以每面旗的曲率仍为 $r^{-2}$。从北极出发的子午线 $c(t)=r\cos(t/r)e_{n+1}+r\sin(t/r)e_1$ 是单位速大圆，直到 $t=\pi r/2$ 都可从内部趋近赤道，在该时刻的极限点不属于 $H$。所以这条曲线在 $H$ 中没有穿过该时刻的延长，且任取沿曲线趋向这个时刻的点列，都没有在 $H$ 中收敛的子列。于是 $H$ 不正向完备，也不紧。
+
+在一维，$v$ 张成全切空间，故 $R_vv=0$ 便给 $\operatorname{Ric}(v)=0$。欧氏实直线是测地完备的，对任何 $\kappa>0$ 都形式上满足 $0\ge (n-1)\kappa=0$，却有无限直径。此时没有法向量可用于试探，(20.2) 的两端都为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex08-answer" data-mb-for="ch20-ex08">
+
+置 $L=\pi/\sqrt\kappa$ 后，(20.2) 中的最后一项为零。把 $\sum_i I_\gamma(W_i,W_i)$ 用它前面的积分表达式代入，再消去常数下界的贡献，得到
+
+$$
+\int_0^L \bigl[\operatorname{Ric}(v(t))-(n-1)\kappa\bigr]\sin^2(\pi t/L)\,dt=0.
+$$
+
+方括号中的量连续且非负，正弦平方在内部为正，所以方括号在内部恒为零，也由连续性在端点为零。若每面旗曲率至少为 $\kappa$，则 $R_v|_{v^\perp}-\kappa I$ 关于 $g_v$ 自伴且半正定。其迹恰是上述方括号，所有非负特征值之和为零，故 $R_v|_{v^\perp}=\kappa I$。
+
+</div>
+
+<div data-mb-solution="ch20-ex09-answer" data-mb-for="ch20-ex09">
+
+任意非单位的 $m$ 次单位根乘法没有非零不动向量，故有限群的作用自由。它保 Hermitian 内积，从而保圆球面的黎曼度量。商 $M=S_r^3/C_m$ 是紧的连通黎曼流形且其度量局部与球面相同，故每面旗曲率是 $r^{-2}$，正向闭球都紧，由正向 Hopf–Rinow 得完备。$S^3$ 单连通，所以这是万有覆盖，$\pi_1(M)\cong C_m$。
+
+若 $p,q\in S^3_r$，从 $[p]$ 到 $[q]$ 的曲线在 $p$ 处提升后结束于某个 $\zeta q$，得到距离下界。把原球面从 $p$ 到每个 $\zeta q$ 的最短大圆弧投影到商空间，就得到相同的距离上界。于是
+
+$$
+d([p],[q])=\min_{\zeta^m=1}d_{S_r^3}(p,\zeta q)
+=r\arccos\!\left(\max_{\zeta^m=1}\frac{\operatorname{Re}\langle p,\zeta q\rangle_{\mathbb C^2}}{r^2}\right).
+$$
+
+单位根之和为零，所以这些实内积之和为零，最大的一个至少为零。这给出所有商距离的上界 $\pi r/2$。若取 $p=(r,0),\ q=(0,r)$，各实内积全为零，故距离达到该值。于是 $\operatorname{diam} M=\pi r/2$，而固定半径 $r$ 时基本群的阶 $m$ 可任意大。
+
+</div>
+
 ## 第二十一章
 
 <div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">

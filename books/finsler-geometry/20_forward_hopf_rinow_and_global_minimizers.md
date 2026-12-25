@@ -74,6 +74,55 @@ $\overline B^+(p,R)=\exp_p\{v:F_p(v)\le R\}$：每个切向量的径向长度不
 
 反向版本须在反度量 $F^{\rm rev}(v)=F(-v)$ 下读，不能用 1 直接宣布。完整的 Finsler 完备性理论可参看 [Bao、Chern 与 Shen 的 Gauss 引理与完备性一章](https://link.springer.com/chapter/10.1007/978-1-4612-1268-3_6)。
 
+## 20.5 正曲率怎样限制最短段的长度
+
+给定一条正向单位速最短段，试着把它的中部轻轻推向一侧，同时固定两个端点。推移在中部最大，到了端点须减到零，因此推得越急，能量代价越高。用沿线平行的单位法向量乘上正弦函数，便能把这项代价写成明确的积分；沿前进方向测得的曲率则给出反号的一项。最短段如果太长，其能量二阶变分就会变成负数。
+
+设 $n=\dim M\ge2$。对 $F(v)=1$ 的旗杆 $v\in T_xM$，定义这里使用的 Ricci 曲率为 $\operatorname{Ric}(v)=\operatorname{tr} R_v$，其中 $R_v$ 是第十章的喷流曲率算子。由 $R_vv=0$ 及 [第十一章的旗曲率公式](11_flag_curvature_and_projective_examples.md)，若 $e_2,\ldots,e_n$ 是 $v^{\perp_{g_v}}$ 的 $g_v$-标准正交基，则
+
+$$
+\operatorname{Ric}(v)=\sum_{i=2}^n g_v(R_ve_i,e_i)
+=\sum_{i=2}^n K(v,\operatorname{span}\{v,e_i\}).
+$$
+
+右边与法基的选择无关，因为它是一个迹。本节的下界只用单位旗杆，故无需先选定非单位旗杆上 Ricci 曲率的归一化。
+
+**定理 20.1（正向 Bonnet–Myers）。** 设 $(M,F)$ 满足本章的光滑强凸性和连通性，并且正向测地完备。若存在常数 $\kappa>0$，使每个单位旗杆都满足 $\operatorname{Ric}(v)\ge(n-1)\kappa$，则
+
+$$
+\sup_{p,q\in M}d(p,q)\le\frac{\pi}{\sqrt\kappa}.
+\tag{20.1}
+$$
+
+此外 $M$ 紧且 $\pi_1(M)$ 有限。若所有旗曲率都至少为 $\kappa$，则迹条件自动成立。
+
+**证明。** 取有序的不同两点 $p,q$。正向 Hopf–Rinow 给出从 $p$ 到 $q$ 的单位速最短段 $\gamma:[0,L]\to M$，其中 $L=d(p,q)>0$。对同区间上任一固定端点的竞争曲线 $c$，Cauchy–Schwarz 不等式给出
+
+$$
+\mathcal E(c)=\frac12\int_0^L F(\dot c)^2\,dt
+\ge\frac{\operatorname{Length}(c)^2}{2L}\ge\frac L2=\mathcal E(\gamma).
+$$
+
+因此对任一两端为零的光滑沿线向量场 $W$，[定理 10.2 的指标型](10_spray_jacobi_fields_and_index_form.md) 满足 $I_\gamma(W,W)\ge0$。这里可用任意辅助黎曼指数映射将 $W$ 实现为固定端点的变分。原曲线速度处处非零，故在紧参数区间上取足够小的变分，便可在去零截面内求能量二阶变分。
+
+记 $v=\dot\gamma$，以起点的正交法基为初值解 $\mathcal D_t e_i=0$。由 $\mathcal D_t v=0$ 及式 (10.5) 的度量相容性，$e_i(t)$ 沿途仍是关于 $g_v$ 的正交单位法基。令 $W_i(t)=\sin(\pi t/L)e_i(t)$，则
+
+$$
+\begin{aligned}
+0\le\sum_{i=2}^n I_\gamma(W_i,W_i)
+&=\int_0^L \left[(n-1)\frac{\pi^2}{L^2}\cos^2(\pi t/L)
+            -\operatorname{Ric}(v(t))\sin^2(\pi t/L)\right]dt\\
+&\le\frac{(n-1)L}{2}\left(\frac{\pi^2}{L^2}-\kappa\right).
+\end{aligned}
+\tag{20.2}
+$$
+
+两种平方函数的积分都是 $L/2$，而 $n-1>0$，故 $L\le\pi/\sqrt\kappa$。这对每对有序端点成立。固定 $p$，半径 $\pi/\sqrt\kappa$ 的正向闭球就是 $M$，故由正向 Hopf–Rinow 得紧性。
+
+设 $\pi:\widetilde M\to M$ 是连通的万有覆盖，并置 $\widetilde F(\widetilde v)=F(d\pi\,\widetilde v)$。覆盖上的度量局部由同一个坐标公式给出，故保有 Ricci 下界。覆盖上的正向测地线投影成底空间的正向测地线，后者可延到任意有限时间。用指定初始点提升每个延长段，由路径提升的唯一性得到彼此相容的延长。因此 $\widetilde M$ 也正向完备，可对它使用已经证明的直径上界和紧性。纤维 $\pi^{-1}(p)$ 是紧空间中的闭离散子集，因而有限。万有覆盖的纤维由以 $p$ 为基点的环路提升的终点标记，与 $\pi_1(M,p)$ 一一对应。证毕。
+
+作为计算上界的例子，半径 $r$ 的圆球面 $S_r^n$ 取诱导的黎曼度量，则每面旗曲率是 $r^{-2}$。定理给出 $\pi r$，相对的两个点由长为 $\pi r$ 的半大圆相连。练习 20.6 直接用角度验证半大圆确实最短。若要看 Ricci 条件的经典 Finsler 表述，可读 [Bao 与 Robles，§1.3](https://library.slmath.org/books/Book50/files/06BR.pdf)。
+
 ## 习题
 
 <div data-mb-exercise="ch20-ex01">
@@ -103,6 +152,30 @@ $\overline B^+(p,R)=\exp_p\{v:F_p(v)\le R\}$：每个切向量的径向长度不
 <div data-mb-exercise="ch20-ex05">
 
 证明要检查条件 2，只需验证某一个固定中心的所有正向闭球都紧。若只知道该中心一个小闭球紧，能推出测地完备吗？举例。
+
+</div>
+
+<div data-mb-exercise="ch20-ex06">
+
+在半径 $r$ 的圆球面 $S_r^n$ 上固定一点 $p$。用位置向量与 $p$ 的夹角来估计任意曲线的长度，由此计算到 $p$ 的距离。取一对对跖点检验定理 20.1 的常数。
+
+</div>
+
+<div data-mb-exercise="ch20-ex07">
+
+对开半球 $H=\{x\in S_r^n:x_{n+1}>0\}$，验证其旗曲率下界。给出一条在有限正时间离开流形的单位速测地线，并判断 $H$ 是否紧。若 $n=1$，再用一个正向完备例子说明维数条件在 (20.2) 中的作用。
+
+</div>
+
+<div data-mb-exercise="ch20-ex08">
+
+在定理 20.1 的条件下，若某正向最短段的长度正好是 $\pi/\sqrt\kappa$，证明沿该段的每个单位速度 $v$ 都有 $\operatorname{Ric}(v)=(n-1)\kappa$。若另外假设每面旗曲率都至少为 $\kappa$，求沿该段的 $R_v$ 在法空间上的限制。
+
+</div>
+
+<div data-mb-exercise="ch20-ex09">
+
+在 $S_r^3\subset\mathbb C^2$ 上，令 $C_m$ 以 $z\mapsto e^{2\pi i/m}z$ 生成作用，其中 $m\ge2$。验证商流形的完备性与曲率，计算其基本群和直径。可把两点间的商距离写成原球面上一点与另一点轨道的最小距离，并利用各 $m$ 次单位根之和。
 
 </div>
 
