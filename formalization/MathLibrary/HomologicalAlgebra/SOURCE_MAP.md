@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -69,4 +69,12 @@ done
 
 与第一批的投射分解合用，取自系数 $\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/m,\mathbb Z/m)$ 中对应 $[1]_m$ 的非零元素。假设投射维数或内射维数为零，都会迫使这同一个元素为零，所以 $m\ge2$ 时两种维数均为一。
 
-练习 6.4 和配对题解保留原定位与双 SHA，结论已匹配。本册累计 19 个来源对象，其中 3 个完整复用 Mathlib，8 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。七份登记题解中，五份结论已匹配，两份部分匹配。
+练习 6.4 和配对题解保留原定位与双 SHA，结论已匹配。第五批验收时共登记 19 个来源对象，其中 3 个完整复用 Mathlib，8 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。七份登记题解中，五份结论已匹配，两份部分匹配。
+
+## 练习 6.3 的对偶数 Ext 与 Hom
+
+[DualNumberExt.lean](DualNumberExt.lean) 以 Mathlib 的对偶数表示 $R=k[\epsilon]/(\epsilon^2)$，把 $k$ 视为通过常数项作用的余系数模。逐次乘 $\epsilon$ 的核与像都是 $\epsilon R$，配上零次的常数项增广给出真正的周期投射分解。
+
+应用 $\operatorname{Hom}_R(-,R)$ 时，在每项自由生成元 $1$ 上取值，把预合成微分化为乘 $\epsilon$。每个正次循环因而是余边界。零次的取值为 $\epsilon$ 的倍数，取其系数给出到 $k$ 的线性同构。复核覆盖题面与配对题解。正文中对偶数自扩张的一次类及其幂尚待对应。
+
+本册累计 20 个来源对象，其中 3 个完整复用 Mathlib，9 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。八份登记题解中，六份结论已匹配，两份部分匹配。
