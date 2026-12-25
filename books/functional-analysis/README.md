@@ -215,7 +215,7 @@
 
 第二十一章从自伴算子的有界频带分块建立 Stone 酉群对应；第二十二章用 Laplace 预解及 Yosida 逼近证明收缩版 Hille–Yosida，并验证隐式 Euler 极限。
 
-第二十三章用弱星紧性与有限读数说明对偶单位球和反身性；第二十四章证明紧凸极点生成，并把有限个连续读数变成精确正权求积。
+[第二十三章](23_banach_alaoglu_goldstine_and_reflexivity.md)对实、复 Banach 空间建立对偶球弱星紧性、双对偶中的有限读数逼近以及反身性的弱紧判据。这些结论接到[第二十九章的凸极小值](29_mazur_convexification_and_weak_lower_semicontinuity.md)、[第四十章的 Pietsch 支配](40_pietsch_domination_and_probability_factorization.md)和[第六十章的复字符空间](60_gelfand_characters_and_wiener_inverse_closedness.md)。第二十四章证明紧凸极点生成，并把有限个连续读数变成精确正权求积。
 
 第二十五章用有界谱演算从强预解推出一致时窗的热半群；第二十六章用极小能量证明递增闭形式及硬墙的投影极限。
 

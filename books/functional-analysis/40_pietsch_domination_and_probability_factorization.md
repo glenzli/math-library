@@ -4,7 +4,7 @@
 
 ## 40.1 目标是不随输入而变的概率分布
 
-设 $X,Y$ 是实或复 Banach 空间，$1\le p<\infty$。令 $K=B_{X^*}$ 带弱星拓扑。它由 Banach–Alaoglu 定理为紧 Hausdorff 空间；每个固定的 $x\in X$ 对应一个连续函数 $a\mapsto a(x)$。这样可以在探针集上取正则 Borel 概率测度。
+设 $X,Y$ 是同一标量域上的实或复 Banach 空间，$1\le p<\infty$。令 $K=B_{X^*}$ 带弱星拓扑。由[第二十三章定理 23.1](23_banach_alaoglu_goldstine_and_reflexivity.md)，它是紧 Hausdorff 空间。每个固定的 $x\in X$ 对应一个连续函数 $a\mapsto a(x)$。这样可以在探针集上取正则 Borel 概率测度。
 
 **定理 40.1（Pietsch 支配定理）。** 有界线性算子 $T:X\to Y$ 是绝对 $p$-求和的，当且仅当存在 $K$ 上的 Radon 概率测度 $\mu$ 和常数 $C<\infty$，使
 $$
@@ -25,7 +25,9 @@ $$
 
 ## 40.2 由有限列上的分离得到统一测度
 
-反过来，若 $T=0$，任取概率测度和 $C=0$ 即可。以下记 $C=\pi_p(T)>0$。$\mathcal P(K)$ 表示 $K$ 上的 Radon 概率测度集。借助 Riesz–Markov 表示，将它视作实 $C(K)^*$ 中的正泛函且要求 $\mu(1)=1$。这些条件弱星闭，并且正泛函的范数等于常值函数 $1$ 上的值，因此 $\mathcal P(K)$ 是弱星紧的。
+**外部输入（紧 Hausdorff 空间上的 Riesz–Markov 表示）。** 设 $K$ 为紧 Hausdorff 空间。$C(K;\mathbb R)$ 上的每个有界正线性泛函 $L$，均由唯一有限正则 Borel 测度 $\mu$ 表示，即 $L(f)=\int_K f\,\mathrm d\mu$ 对每个 $f\in C(K;\mathbb R)$ 成立。正性要求 $L(f)\ge0$ 对所有逐点非负的 $f$ 成立，表示测度的质量是 $\mu(K)=L(1)$。这里的正则性指每个 Borel 集的质量可从内用紧集、从外用开集逼近。本节使用 Feliks Przytycki 与 Mariusz Urbański 的 [*Conformal Fractals: Ergodic Theory Methods* 第三章](https://www.cambridge.org/core/books/abs/conformal-fractals/ergodic-theory-on-compact-metric-spaces/9248BBE77E14036C29496E133DD2016F)（Cambridge University Press，2010，定理 3.1.2，第 69 页）的正泛函情形。探针球的弱星拓扑可能不可度量，因此需要该定理的紧 Hausdorff 版本。
+
+反过来，若 $T=0$，取零泛函处的点质量和 $C=0$ 即可。以下记 $C=\pi_p(T)>0$。$\mathcal P(K)$ 表示 $K$ 上的 Radon 概率测度集。由上述外部输入，它对应于 $C(K;\mathbb R)^*$ 中满足 $L(1)=1$ 的正泛函。正性和单位值都是弱星闭条件。由 $-\|f\|_\infty1\le f\le\|f\|_\infty1$，正泛函满足 $|L(f)|\le\|f\|_\infty L(1)$，在 $f=1$ 时取等，故 $\|L\|=L(1)$。因此这些泛函构成实对偶单位球的弱星闭子集，由定理 23.1，$\mathcal P(K)$ 在连续函数读数给出的拓扑下紧。
 
 先固定有限个输入 $x_1,\dots,x_m$，令 $f_i(a)=|a(x_i)|^p$，$b_i=C^{-p}\|Tx_i\|^p$。所有可能的积分读数形成紧凸集
 $$

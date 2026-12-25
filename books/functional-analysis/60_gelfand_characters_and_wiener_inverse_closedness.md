@@ -64,7 +64,7 @@ $$
 
 **证明。** 字符值属于谱已由命题 60.2 证明。反向令 $\lambda\in\sigma_{\mathfrak A}(a)$。主理想 $(a-\lambda1)\mathfrak A$ 为真理想，否则其中有单位，从而 $a-\lambda1$ 可逆。包含该真理想的真理想族按包含关系排序，任意链的并仍为真理想（因为若并中有单位，某成员已含单位），所以 Zorn 引理保证存在包含它的极大真理想 $J$。定理 60.4 给 $\chi_J(a-\lambda1)=0$，即 $\chi_J(a)=\lambda$。完成等式；其余结论由谱定义直接得到。证毕。
 
-令字符集带逐点收敛拓扑。由命题 60.2 它位于对偶闭单位球内，条件 $\chi(1)=1$ 及 $\chi(ab)=\chi(a)\chi(b)$ 都在弱星拓扑下闭；由 Banach–Alaoglu 定理得紧性。Gelfand 变换是从 $\mathfrak A$ 到 $C(\mathcal M(\mathfrak A))$ 的保单位收缩代数同态。但并不一定单射或保范数。例如对偶数代数 $\{a+b\varepsilon:a,b\in\mathbb C,\varepsilon^2=0\}$，配范数 $|a|+|b|$，任何字符必使 $\chi(\varepsilon)^2=0$，故只读取常数项。非零元素 $\varepsilon$ 的 Gelfand 变换恒零。这里没有丢失谱信息，却丢失了幂零结构，这与上一章 Jordan 块需要函数导数的事实相呼应。
+令字符集带逐点收敛拓扑。由命题 60.2 它位于复对偶闭单位球内，条件 $\chi(1)=1$ 及 $\chi(ab)=\chi(a)\chi(b)$ 都在弱星拓扑下闭，故由[第二十三章定理 23.1](23_banach_alaoglu_goldstine_and_reflexivity.md)得紧性。Gelfand 变换是从 $\mathfrak A$ 到 $C(\mathcal M(\mathfrak A))$ 的保单位收缩代数同态。但并不一定单射或保范数。例如对偶数代数 $\{a+b\varepsilon:a,b\in\mathbb C,\varepsilon^2=0\}$，配范数 $|a|+|b|$，任何字符必使 $\chi(\varepsilon)^2=0$，故只读取常数项。非零元素 $\varepsilon$ 的 Gelfand 变换恒零。这里没有丢失谱信息，却丢失了幂零结构，这与上一章 Jordan 块需要函数导数的事实相呼应。
 
 ## 60.4 双边绝对和卷积与 Wiener 定理
 

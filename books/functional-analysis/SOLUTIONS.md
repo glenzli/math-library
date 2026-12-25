@@ -1667,7 +1667,7 @@ $$
 
 <div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
 
-**解。** 若 $\Lambda$ 弱星连续，在零附近存在由 $x_1,\ldots,x_m$ 与某 $\epsilon>0$ 指定的基本邻域，使其中 $|\Lambda(f)|<1$。令 $T(f)=(f(x_1),\ldots,f(x_m))$。当 $Tf=0$，任意实倍数 $tf$ 都在此邻域，故 $|\Lambda(tf)|=|t|\,|\Lambda(f)|<1$ 对所有 $t$ 成立，推出 $\Lambda(f)=0$。因此可在 $\operatorname{im}T$ 上良定义 $\lambda(Tf)=\Lambda(f)$。这是有限维线性泛函，延拓到 $\mathbb R^m$ 可写为 $\lambda(y)=\sum_i\alpha_i y_i$，于是 $\Lambda(f)=f(\sum_i\alpha_i x_i)$。反之，单个向量上的评估按弱星拓扑定义连续。
+**解。** 若 $\Lambda$ 弱星连续，在零附近存在由 $x_1,\ldots,x_m$ 与某 $\epsilon>0$ 指定的基本邻域，使其中 $|\Lambda(f)|<1$。令 $T(f)=(f(x_1),\ldots,f(x_m))\in\mathbb F^m$。当 $Tf=0$，任意实倍数 $tf$ 都在此邻域，故 $|\Lambda(tf)|=|t|\,|\Lambda(f)|<1$ 对所有实数 $t$ 成立，推出 $\Lambda(f)=0$。因此在 $\operatorname{im}T$ 上令 $\lambda(Tf)=\Lambda(f)$，所得泛函良定义并且对 $\mathbb F$ 线性。将 $\operatorname{im}T$ 的一组基补成 $\mathbb F^m$ 的基，在补出的基向量处取值零，即得延拓。这个延拓可以写成 $\lambda(y)=\sum_i\alpha_i y_i$，其中 $\alpha_i\in\mathbb F$。于是 $\Lambda(f)=f(\sum_i\alpha_i x_i)$。反之，单个向量上的评估按弱星拓扑定义连续。
 
 </div>
 
