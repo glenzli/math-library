@@ -1,13 +1,14 @@
-# 随机过程第一至三章 Lean 核对
+# 随机过程第一至四章 Lean 核对
 
-教材冻结修订为 `69d5a5392614d70295f467300a6e35ebf3988b15`，书册 Git 树为 `9f882eb57353dc604f3a9ef3d4fc01d86ba131e1`。源索引列出前三章的 31 个编号正文对象、7 个无编号论断和 15 对习题题解。每条索引记录给出原文标题、闭行区间、整文件与区间的 SHA-256。题解保留原有 `data-mb-for` 配对和实际用到的正文对象。[第一章](../../../books/stochastic-processes/01_stochastic_processes_foundations.md) [第二章](../../../books/stochastic-processes/02_absorption_and_hitting_times.md) [第三章](../../../books/stochastic-processes/03_finite_chain_uniform_contraction.md) [逐对象索引](SOURCE_INDEX.jsonl)
+教材冻结修订为 `69d5a5392614d70295f467300a6e35ebf3988b15`，书册 Git 树为 `9f882eb57353dc604f3a9ef3d4fc01d86ba131e1`。源索引列出前四章的 39 个编号正文对象、11 个无编号论断和 20 对习题题解。每条索引记录给出原文标题、闭行区间、整文件与区间的 SHA-256。题解保留原有 `data-mb-for` 配对和实际用到的正文对象。[第一章](../../../books/stochastic-processes/01_stochastic_processes_foundations.md) [第二章](../../../books/stochastic-processes/02_absorption_and_hitting_times.md) [第三章](../../../books/stochastic-processes/03_finite_chain_uniform_contraction.md) [第四章](../../../books/stochastic-processes/04_stationary_reversal_detailed_balance.md) [逐对象索引](SOURCE_INDEX.jsonl)
 
 | 章节 | 完整复用 Mathlib | 完整匹配且使用本地证明 | 部分匹配 | 待形式化 | 题解完整 / 部分 / 待形式化 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 有限马尔可夫链与转移算子 | 1 | 18 | 0 | 0 | 5 / 0 / 0 |
 | 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
 | 3 分布为何忘掉了马尔可夫链的起点 | 0 | 20 | 0 | 0 | 5 / 0 / 0 |
-| 合计 | 2 | 51 | 0 | 0 | 15 / 0 / 0 |
+| 4 把马尔可夫链倒着播，什么时候看不出区别 | 0 | 5 | 2 | 10 | 0 / 1 / 4 |
+| 合计 | 2 | 56 | 2 | 10 | 15 / 1 / 4 |
 
 ## 过程语义
 
@@ -43,10 +44,12 @@
 
 `FiniteMixingCriteria.lean` 将各列最小值求和，得到系数的共同列上界。练习 3.2 的矩阵每列有零，因而其全体共同质量为零，任意两条不同行的共同质量为 $2/3$，系数是 $1/3$。练习 3.5 从逐行总变差收敛推出逐坐标收敛和各自行极限的平稳性，唯一平稳律让这些极限相同。有限个行误差的最大值控制系数并趋零。翻转核和单位核分别验证单独保留平稳唯一或逐行有极限不足以给出严格块。
 
-前三章的 53 个源条目和 15 对习题题解均已匹配。各项的声明和依赖见逐对象索引。
+`StationaryReversal.lean` 按过去的有限历史及中间状态分拆实际概率事件，得到任意抽帧时距所需的矩阵幂。在平稳起步下，每个实际时刻都有平稳律。逐对交换流量给出反向核与其平稳律，再反射窗口内的时刻和抽帧索引，得到倒放路径的乘积公式。任意正概率前缀上的实际条件比由此确定，平稳起步下相邻两帧的实际联合概率对称等价于全部倒放记录同分布。零质量的两状态算例逐参数构造真实概率测度，各候选核的第二行可以不同，倒放记录的分布相同。
+
+前三章的 53 个源条目和 15 对习题题解均已匹配。第四章本批完成命题 4.1、定义 4.2、命题 4.3、均匀分布下的对称性和例 4.4。非平稳反向条件比已证通式，时变见证需练习 4.2。练习 4.3 已证反向核和取幂交换，四环的实际采样及可逆对比待完成。混合定义、正幂判据与其余算例和题解的状态见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean`、`TwoStateMixingExamples.lean`、`RecordingChainExamples.lean` 与 `FiniteMixingCriteria.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean`、`UniformMixing.lean`、`TwoStateMixingExamples.lean`、`RecordingChainExamples.lean`、`FiniteMixingCriteria.lean` 与 `StationaryReversal.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 53 个原文条目和 15 份题解的原字节校验。声明审计对索引中全部 315 个公开声明执行 `#check` 和 `#print axioms`，包括 301 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 70 个原文条目和 20 份题解的原字节校验。声明审计对索引中全部 348 个公开声明执行 `#check` 和 `#print axioms`，包括 334 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
