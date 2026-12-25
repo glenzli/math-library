@@ -803,6 +803,26 @@ $$
 
 </div>
 
+<div data-mb-solution="deformation-schlessinger-infinite-tangent-answer" data-mb-for="deformation-schlessinger-infinite-tangent">
+
+**练习 13.6 解答。** $x^2$ 是 $k[x,y]$ 中的非零因子。由定理 10.2，每个平坦形变可用一个提升方程呈示，而沿 Artin 满射再抬起该方程的所有系数即得平坦提升。由于 $\operatorname{char}k\ne2$，Jacobian 映射 $D^{\oplus2}\to D$ 为 $(u,v)\mapsto 2xu$，故其余核是 $D/(x)\cong k[y]$。在双数的纤维积上，两份方程可写成 $x^2+\varepsilon_1g+\varepsilon_2h$。将 $\varepsilon_i$ 都送到 $\varepsilon$ 后得到系数 $g+h$，缩放 $\varepsilon$ 则按同一标量缩放系数。这说明得到的是一阶切空间的向量结构。
+
+$k[y]$ 在 $k$ 上无限维，故 (H3) 失败。若 $T$ 完备 Noether 且剩余域为 $k$，则 $h_T(k[\varepsilon]/(\varepsilon^2))$ 是有限维空间 $\mathfrak m_T/\mathfrak m_T^2$ 的对偶，也就不可能给出 hull 所需的切空间双射。
+
+</div>
+
+<div data-mb-solution="deformation-schlessinger-matrix-rigidity-answer" data-mb-for="deformation-schlessinger-matrix-rigidity">
+
+**练习 13.7 解答。** 对矩阵单位 $a=E_{rs}$，两边张量和均为 $E_{r1}\otimes E_{1s}$，故题给恒等式对所有 $a$ 成立。另外 $\sum_i E_{i1}E_{1i}=1$。设 $g(a)=\sum_i E_{i1}f(E_{1i},a)$，有 $g(1)=0$。记通常的 Hochschild 微分为 $d$，则
+$$
+(dg)(a,b)=\sum_i E_{i1}\bigl(f(E_{1i}a,b)-f(E_{1i},ab)+f(E_{1i},a)b\bigr).
+$$
+因为 $(df)(E_{1i},a,b)=0$，括号等于 $E_{1i}f(a,b)$，故 $dg=f$。于是 $HH^2(D,D)=0$。
+
+由命题 13.4 与 Schlessinger 判据，$F$ 有 hull $h_T\to F$。切空间为零迫使 $\mathfrak m_T/\mathfrak m_T^2=0$，由 Noether 性和 Nakayama 引理得 $\mathfrak m_T=0$，即 $T=k$。对任意 $R\twoheadrightarrow k$，hull 的形式光滑性使单点 $h_k(R)$ 满射到 $F(R)$，故 $F$ 由 $k$ 形式代表。另一方面，在常值双数形变上用 $1+\varepsilon E_{12}$ 共轭，模 $\varepsilon$ 为恒等，却把 $E_{11}$ 送到 $E_{11}-\varepsilon E_{12}$。这是一个非恒等的带标记自同构。
+
+</div>
+
 ## 第十四章
 
 <div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
@@ -1163,6 +1183,28 @@ $$
 <div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
 
 **练习 21.5 解答。** 商掉两个绝对关系可识别 $B=k[u,v]$。相对 $A$ 的 Jacobian 是 $\operatorname{diag}(2u,2v)$，所以 $T^1(B/A;B)=B/(u)\oplus B/(v)$。对底坐标 $s,t$ 的导数则给负恒等矩阵；因此连接类为 $(-a\bmod u,-b\bmod v)$。消失恰当 $a\in uB$ 且 $b\in vB$，这时分别指定 $\delta(u)=a/(2u)$、$\delta(v)=b/(2v)$ 可杀掉两条方程。因 $u,v$ 在 $B$ 都不是零因子、$2$ 是单位，两组取值唯一。两个障碍不能以一个商代替：例如 $(a,b)=(u,1)$ 时第一分量已为零，第二分量仍阻止延伸。
+
+</div>
+
+<div data-mb-solution="deformation-cotangent-fixed-lift-answer" data-mb-for="deformation-cotangent-fixed-lift">
+
+**练习 21.6 解答。** 特殊纤维为 $A=k[x]/(x^2)$，$I=k t^2$，$M=A\otimes_k I$。完全交的余切复形是两项自由模 $[A\xrightarrow{2x}A]$，所以三个群依次为
+$$
+\operatorname{Ext}^0_A(L_{A/k},M)=(kx)\otimes_k I,\qquad
+\operatorname{Ext}^1_A(L_{A/k},M)=(A/(x))\otimes_k I,\qquad
+\operatorname{Ext}^2_A(L_{A/k},M)=0.
+$$
+设 $E_a=R'[X_a]/(X_a^2-t-a t^2)$。每个 $E_a$ 由首一二次方程呈示，故自由，且指定的还原同构将 $X_a$ 送到 $B$ 中的 $X$。任何保持还原的同构 $E_a\to E_b$ 必把 $X_a$ 送到 $X_b+t^2(c+d X_b)$，其中 $c,d\in k$。平方得到
+$$
+t+b t^2+2ct^2 X_b
+$$
+因为 $t^2 X_b^2=0$。由 $1,X_b$ 为自由基及 $2\ne0$，它等于 $t+a t^2$ 恰当 $b=a$ 且 $c=0$。此时每个 $d$ 都给出自同构，逆由 $-d$ 给出，复合对应系数相加。自同构群正是余切零次群在基 $x\otimes t^2$ 下的加法群。
+
+</div>
+
+<div data-mb-solution="deformation-cotangent-compatible-lift-answer" data-mb-for="deformation-cotangent-compatible-lift">
+
+**练习 21.7 解答。** 单位仍为 $1$。对全在 $V$ 中的三元输入，结合子的线性项因 $V^2=0$ 和 $f_0(V,V)\subseteq V$ 而为零。二次项中的两个内层 $f_0$ 只能取到 $y$ 的倍数，而 $f_0(y,-)=f_0(-,y)=0$，故二次项也为零。两次合成线性于 $t$ 的乘法最多给出二次项，所以在任意 $k[t]/(t^r)$ 上都结合。对称性给交换性，底模 $A\otimes_k k[t]/(t^r)$ 自由，故平坦。各阶乘法都由同一个公式还原，因而相容。在原例用于排除提升的三元组 $(x,x,z)$ 上，现在 $f_0(f_0(x,x),z)=f_0(y,z)=0$，所以原来不能由 $x,z$ 方向修补的 $y$ 项消失了。
 
 </div>
 

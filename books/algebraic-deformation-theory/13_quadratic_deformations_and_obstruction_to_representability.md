@@ -50,6 +50,39 @@ $$
 
 特别是 $c=0$ 和 $c=1$ 给出两个不同的 $R_\star$ 形变，左右同构类却完全相同；这违背了引理 13.2 的单射性，故没有环能形式代表 $\operatorname{Def}_A$。$n=2$ 时也可与[第七章](07_base_change_and_artin_fiber_product_gluing.md)的拼接计算对照：若记录左右形变**以及**它们在共同底上的同构，$c$ 来自无法被两侧提升的对齐差异；只记录左右的同构类会遗忘这项信息。这里的障碍因此不是不存在平坦提升，而是丢掉对齐后无法唯一拼接。
 
+## 13.4 哪些纤维积已足够检验形式代表性
+
+上面的反例用了同一条截断映射的两个副本。Schlessinger 判据表明，在已有 hull 的情形，用这样的纤维积就能检验全底环的参数唯一性。设 $F:\mathsf{Art}_k\to\mathbf{Set}$ 为协变函子且 $F(k)$ 为单点。对底环图 $R_1\to R_0\leftarrow R_2$ 记比较映射为
+$$
+\theta:F(R_1\times_{R_0}R_2)\longrightarrow
+F(R_1)\times_{F(R_0)}F(R_2).
+$$
+这里把核为一维 $k$-向量空间且被源环极大理想杀掉的满射称为**一维小扩张**，以对应 Schlessinger 原文的 small extension。本书其余章节的小扩张允许更高维的核。
+
+**外部输入（Schlessinger 判据）。** 在上述范畴与 $F(k)=\{*\}$ 的假设下，依第十二章的定义，$F$ 有完备 Noether 局部 $k$-代数给出的 hull，当且仅当满足下列前三条。它由这样的环形式代表，当且仅当四条都满足。
+
+1. (H1) 当 $R_2\to R_0$ 为一维小扩张时，$\theta$ 满射。
+2. (H2) 当 $R_0=k$ 且 $R_2=k[\varepsilon]/(\varepsilon^2)$ 时，$\theta$ 双射。
+3. (H3) 切空间 $t_F=F(k[\varepsilon]/(\varepsilon^2))$ 在 $k$ 上有限维。其向量空间结构由 (H2) 给出，加法用两个双数底在 $k$ 上的纤维积及 $\varepsilon_1,\varepsilon_2\mapsto\varepsilon$，标量作用用 $\varepsilon\mapsto a\varepsilon$。
+4. (H4) 对任一一维小扩张 $p:R'\twoheadrightarrow R$，取两条箭头同为 $p$ 时，$\theta$ 双射。
+
+这是 [Schlessinger, *Functors of Artin Rings*, 1968, Definition 1.2 and Theorem 2.11](https://math.uchicago.edu/~amathew/schlessingerdef.pdf#page=6) 在系数环为 $k$ 时的版本。一般存在性与形式代表性的充分性采用该定理。下面用实际拼接和一阶计算检验它的条件。
+
+**命题 13.4（结合形变的检验）。** 对任意非零有限维含幺结合 $k$-代数 $D$，取 $F=\operatorname{Def}^{\mathrm{ass}}_D$，即第七章的带标记结合形变同构类函子。则 (H1)–(H3) 成立。它形式可代表，当且仅当对每个一维小扩张 $R'\to R$ 和每份 $R'$ 上的带标记形变 $B'$，还原同态
+$$
+\operatorname{Aut}_{R',\mathrm{mark}}(B')\longrightarrow
+\operatorname{Aut}_{R,\mathrm{mark}}(B'\otimes_{R'} R)
+$$
+都满射。
+
+**证明。** 对相容的两边同构类，选代表及共同底上的一个带标记同构。当 $R_2\to R_0$ 满射时，第七章定理 7.2 给出拼接，证明 (H1)。若 $R_0=k$，特殊纤维上的带标记自同构只能是恒等，因而命题 7.3 中的共同自同构群为平凡群，每个拼接纤维恰含一个类。取第二底为双数即得 (H2)。
+
+第二章以规范化 Hochschild 上链识别 $t_F$ 与 $HH^2(D,D)$。在两个双数的纤维积上，任意成对的一阶乘法修正写成 $\varepsilon_1 f+\varepsilon_2 g$，这里 $\varepsilon_i\varepsilon_j=0$。将两个参数送到同一个 $\varepsilon$ 后，所得修正为 $\varepsilon(f+g)$，故这一识别保持加法。替换 $\varepsilon\mapsto a\varepsilon$ 给出标量乘法。因此 (H3) 由 $D$ 有限维及二阶上链空间有限维得到。
+
+最后取 (H4) 的同一小扩张的两个副本。对任何 $B'$，设 $G$ 是其还原的带标记自同构群，$H\subseteq G$ 为还原同态的像。在左右均取 $[B']$ 的纤维里，命题 7.3 给出双陪集 $H\backslash G/H$。它是单点当且仅当 $G=H$，因为单位元所在的双陪集就是 $H$。这证明 (H4) 蕴含所述满射。反之，若还原对每个 $B'$ 都满，即使左右两份提升不同，它们各自的还原像仍等于整个共同自同构群（选一个识别将两份还原视为同一个对象）。所以每个相容对的拼接纤维都是单点，得到 (H4)。再用 Schlessinger 判据即得结论。证毕。
+
+本章开头的秩二代数也可放在结合形变里检验，因为任一形变有基 $1,X$，这两个基元彼此交换，于是整个代数交换。故它对 (H1)–(H3) 的满足与定理 13.3 中 $R_{n+1}\to R_n$ 上的 (H4) 失败同时成立。第十二章和第十五章分别给出了可实际计算的 hull；条件 (H4) 检验的是还原后的对齐能否从上层实现。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十三章)
@@ -86,5 +119,17 @@ $$
  \longrightarrow \operatorname{Def}_A(R_1)\times\operatorname{Def}_A(R_2)
 $$
 反而是双射。指出本题与定理 13.3 的构造在单位配对上有什么不同。
+
+</div>
+
+<div data-mb-exercise="deformation-schlessinger-infinite-tangent">
+
+**练习 13.6。** 设 $\operatorname{char}k\ne2$，取交换代数 $D=k[x,y]/(x^2)$。用第十、十二章说明每个 Artin 底上的形变都能沿满射提升，但该形变函子没有完备 Noether 局部 $k$-代数给出的 hull。明确写出切空间，并说明它的向量运算为何与双数纤维积相容。
+
+</div>
+
+<div data-mb-exercise="deformation-schlessinger-matrix-rigidity">
+
+**练习 13.7。** 取 $D=M_2(k)$，用矩阵单位 $E_{ij}$ 证明任意规范化的 Hochschild 二上闭链 $f$ 都是余边界。可先核对 $a\sum_i E_{i1}\otimes E_{1i}=\sum_i E_{i1}\otimes E_{1i}a$，再用 $g(a)=\sum_i E_{i1}f(E_{1i},a)$。由此证明 $F=\operatorname{Def}^{\mathrm{ass}}_D$ 由 $k$ 形式代表，并找出其常值双数形变上的一个非恒等带标记自同构。
 
 </div>

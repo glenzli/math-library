@@ -1,6 +1,6 @@
 # 代数形变理论
 
-从双数乘法表出发，用 Hochschild 上链比较一次扰动与换坐标，再由四元结合子恒等式得到逐阶延伸的障碍与形式刚性。
+从双数的乘法表出发，用 Hochschild 上链比较一次扰动与换坐标，再沿 Artin 底的幂零层寻找逐阶延伸。将对象换成交换代数、概形和向量丛后，同样的问题分别由 Jacobian、余切复形与过渡函数回答。
 
 当前版本为扩写中的阶段稿。
 
@@ -52,7 +52,7 @@
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
+结合代数部分需要模与张量积，可用《同调代数》的 bar 分解回查 Hochschild 上链。转入仿射形变时会用到概形与闭子概形；读余切障碍前，可先熟悉上链复形的移位、导出 Hom 与 Ext。[模与呈示](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/abstract-algebra/09_modules_and_presentations.md) · [Hochschild 上同调](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/homological-algebra/22_hochschild_bar_resolution_and_yoneda_cup.md) · [仿射概形](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/commutative-algebra-and-algebraic-geometry/04_affine_schemes_and_local_functions.md) · [导出张量与导出 Hom](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/homological-algebra/11_derived_tensor_and_derived_hom.md)
 
 第四、五章将逐阶结合性改写为括号方程，并通过小扩张处理多参数延伸。第六章计算截断多项式代数的形变与坐标等价；第七章将相容的底变换拼回同一张表，区分拼接数据与忘掉对齐后的同构类。后续可研究形式底环和相容的逐阶形变族。
 
@@ -60,13 +60,13 @@
 
 第十章证明仿射完全交的任意方程提升平坦，并计算一阶 Jacobian 余核；第十一章沿 Artin 的幂零层归一出覆盖全部带标记形变的形式族。
 
-第十二章把覆盖加强为带指定旧参数的形式光滑性；第十三章用秩二形变的规范化与可直接计算的纤维积说明光滑参数底并不总能代表形变函子。
+第十二章把覆盖加强为带指定旧参数的形式光滑性。第十三章用 Schlessinger 判据把参数底的存在和自同构的还原联系起来，用秩二算例检验形式代表性。第十四、十五章把结合律写入切空间，再用 Bianchi 恒等式将障碍方程收缩到三阶上同调的代表空间。
 
 第十六章把光滑概形的一阶形变化为交集上的导子，算出射影直线与一条光滑双覆盖曲线的不同结果；第十七章计算小扩张下三重交集的误差，并区分存在障碍、提升的同构类和相对自同构。
 
 第十八、十九章固定底概形，只形变向量丛；先用带过渡运输的自同态层来分类，再在两条曲线的积上直接构造一个不能延伸的二阶矩阵障碍。
 
-第二十、二十一章通过两项余切复形分类任意带标记的仿射平方零扩张，再写出两层完全交之间的传递和导子延伸障碍。
+第二十、二十一章通过两项余切复形分类带标记的仿射平方零扩张，再写出两层完全交的传递。对给定的平坦形变，完整余切复形的传递三角分别给出存在障碍、相对提升类与相对自同构。一个有四个基元的交换代数可以在一阶直接写出乘法，却在二阶的三元结合式中留下非零障碍。
 
 第二十二章由结点完成环辨认平滑参数的两支切线张量，再把切层和算术亏格读回正规化；第二十三章在光滑交集上直接黏合结点曲线的形变，计算稳定曲线的总切维数和小扩张提升。
 

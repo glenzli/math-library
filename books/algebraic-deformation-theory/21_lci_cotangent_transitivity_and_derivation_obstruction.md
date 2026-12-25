@@ -57,6 +57,61 @@ $$
 
 (21.1)–(21.3) 是**在这里的两套正则序列呈示下**得到的。对一般代数，朴素余切复形只截取低阶信息，不能用它无条件拼出这个短正合列，也不能据这两项证明高阶形变无障碍。更广的余切传递与局部完全交模型见 [Stacks Project，局部完全交的余切复形](https://stacks.math.columbia.edu/tag/08SH)。
 
+## 21.4 给定的平坦代数能否抬过又一层
+
+上面抬升的是一条导子。现在固定一个局部 Artin 底 $R$ 上平坦且有限生成的交换代数 $B$，问它能否随 $R$ 一起抬升。设 $R'\twoheadrightarrow R$ 是本书意义下的小扩张，核为 $I$，即 $\mathfrak m_{R'}I=0$。记 $A=B\otimes_R k$，并令 $M=B\otimes_R I\cong A\otimes_k I$，其中 $B$ 通过 $A$ 作用在 $M$ 上。一次**相对提升**由平坦交换 $R'$-代数 $B'$ 及指定同构 $B'/IB'\cong B$ 组成，比较两个提升时也要保持这一同构。
+
+记 $L_{S/U}$ 为环同态 $U\to S$ 的导出余切复形。用上链次数，写 $\operatorname{Ext}^i_S(L,N)=\operatorname{Hom}_{D(S)}(L,N[i])$，其中 $N$ 集中在零次。
+
+**外部输入（完整余切复形）。** $L_{S/U}$ 的上同调集中在非正次数，$\tau_{\ge-1}L_{S/U}$ 由第二十章的朴素余切复形表示。对 $R'\to R\to B$，在 $D(B)$ 中有自然的传递三角
+$$
+Q=B\otimes_R^{\mathbf L}L_{R/R'}\longrightarrow
+L_{B/R'}\longrightarrow L_{B/R}\longrightarrow Q[1].
+\tag{21.5}
+$$
+取特殊纤维时，因为 $B$ 在 $R$ 上平坦，$L_{B/R}\otimes_B^{\mathbf L}A\simeq L_{A/k}$。这里用余切复形的低次比较、传递与 Tor 独立基变换，依次见 [Stacks Project, 92.11.3](https://stacks.math.columbia.edu/tag/08RB)、[92.7.4](https://stacks.math.columbia.edu/tag/08QX)、[92.6.2](https://stacks.math.columbia.edu/tag/08QQ)。下面从这些输入及第二十章的扩张分类推出平坦提升的判据。
+
+**命题 21.2（相对平坦提升的障碍）。** 在上述假设下，有障碍类
+$$
+o(B,R'/R)\in\operatorname{Ext}^2_A(L_{A/k},M),
+$$
+其消失等价于有相对平坦提升。若存在提升，$\operatorname{Ext}^1_A(L_{A/k},M)$ 在相对同构类集合上自由且传递地作用，任一提升的相对自同构群自然为 $\operatorname{Ext}^0_A(L_{A/k},M)$ 的加法群。
+
+**证明。** 先把第二十章的平方零扩张分类写成导出形式。取多项式呈示 $P\to B$ 于 $R'$ 上，核为 $J$，令 $N=J/J^2$、$D_P=\Omega_{P/R'}\otimes_P B$。由于 $L_{B/R'}$ 在 $-2$ 及以下的截断向 $M$ 和 $M[1]$ 的态射为零，投影到 $\tau_{\ge-1}$ 不改 $\operatorname{Ext}^1(-,M)$。对复形 $C=[N\to D_P]$ 使用三角 $D_P[0]\to C\to N[1]\to D_P[1]$。因 $D_P$ 自由，$\operatorname{Ext}^1_B(D_P,M)=0$，所以 $\operatorname{Ext}^1_B(C,M)$ 正是 $\operatorname{Hom}_B(D_P,M)\to\operatorname{Hom}_B(N,M)$ 的余核。按定理 20.1，它分类 $R'$-代数平方零扩张 $E\twoheadrightarrow B$，并带有核与 $M$ 的指定识别。
+
+对满射 $R'\to R$，用无需变量的多项式呈示 $R'\to R$，低次模型就是 $I[1]$。因 $B$ 平坦，(21.5) 中的 $Q$ 在零次上同调为零，且 $H^{-1}(Q)=B\otimes_R I=M$。因此 $\operatorname{Hom}_{D(B)}(Q,M)=0$，而 $\operatorname{Hom}_{D(B)}(Q,M[1])=\operatorname{Hom}_B(M,M)$。对三角取导出 Hom，得到正合片段
+$$
+\begin{aligned}
+0\longrightarrow\operatorname{Ext}^1_B(L_{B/R},M)
+&\longrightarrow\operatorname{Ext}^1_B(L_{B/R'},M)\\
+&\longrightarrow\operatorname{Hom}_B(M,M)
+\xrightarrow{\partial}\operatorname{Ext}^2_B(L_{B/R},M).
+\end{aligned}
+\tag{21.6}
+$$
+中间箭头在扩张上读出 $b\otimes i\mapsto b\cdot(i1_E)$。确实，在上述多项式呈示里，$i\in I$ 作为常数属于 $J$。将基环的呈示映入 $P$，次数 $-1$ 送 $i$ 到 $[i]\in J/J^2$；按第二十章的分类公式，该关系的残值就是 $i1_E$。
+
+一个平坦提升 $E=B'$ 给出 (21.6) 中恒等映射的原像。平坦性保持 $I\hookrightarrow R'$ 张量后的单射，故 $IE$ 由乘法识别为 $B\otimes_R I$。反过来，若平方零扩张对应的箭头是 $\operatorname{id}_M$，则 $IE=M$，且 $E$ 平坦。为见后一点，先提升 $A$ 的一组 $k$-基至 $B$。所得自由 $R$-模到 $B$ 的映射模 $\mathfrak m_R$ 是同构。其余核由极大理想幂零性为零，其核模 $\mathfrak m_R$ 也因 $B$ 平坦而为零，再用幂零性便得核为零。把这组基进一步提升至 $E$，得到自由 $R'$-模到 $E$ 的映射。它模 $I$ 是同构，故满射且核包含在自由模的 $I$ 倍中。这个 $I$ 倍已由基识别为 $I\otimes_R B$，其中每一项进入 $M$ 的映射恰为上述恒等，故核为零。这证明 $E$ 自由，从而给出所求平坦提升。
+
+于是障碍是 $\partial(\operatorname{id}_M)$。若该类为零，允许的扩张类就是 (21.6) 中恒等映射的原像。按正合性，$\operatorname{Ext}^1_B(L_{B/R},M)$ 通过加法在这个原像上自由且传递地作用。固定还原的 $R'$-代数自同构自动固定 $IE\cong I\otimes_R B$ 的标记，所以第二十章给出其群为 $\operatorname{Der}_{R'}(B,M)=\operatorname{Der}_R(B,M)$，后者由低次模型识别为 $\operatorname{Ext}^0_B(L_{B/R},M)$。最后，由导出张量与限制标量伴随及上面的基变换同构，对每个 $i\ge0$ 有
+$$
+\operatorname{Ext}^i_B(L_{B/R},M)\cong
+\operatorname{Ext}^i_A(L_{B/R}\otimes_B^{\mathbf L}A,M)
+\cong\operatorname{Ext}^i_A(L_{A/k},M).
+$$
+这些自然同构给出所述障碍群、作用在提升类上的群与相对自同构群。证毕。
+
+若 $A$ 是第十章由多项式环中的正则序列定义的仿射完全交，则 $L_{A/k}$ 由 $[-1,0]$ 中的两项自由模 $[I_A/I_A^2\to\Omega_{P_A/k}\otimes_{P_A}A]$ 表示，此处 $I_A$ 是该多项式呈示 $P_A\to A$ 的核。这个版本的完全交余切模型是 [Stacks Project, §92.14](https://stacks.math.columbia.edu/tag/08SH) 的结论。因两项自由，$\operatorname{Ext}^2_A(L_{A/k},M)=0$，零次与一次由 (20.2) 的核与余核给出。这样从余切复形同时读出第十章逐项抬方程得到的存在性，以及固定旧形变时两份提升与自同构的比较。
+
+**例 21.3（有平坦一阶族却过不了二阶）。** 取任意域 $k$，$A=k\oplus V$，其中 $V=kx\oplus ky\oplus kz$ 且 $V^2=0$。设 $R=k[t]/(t^2)$、$R'=k[t]/(t^3)$。在 $A\otimes_k R$ 上定义乘法 $m_0+t f$，$m_0$ 是 $A$ 的原乘法，$f$ 为规范化对称双线性映射。令 $f(x,x)=y$、$f(y,z)=f(z,y)=y$，其余基对取零。加入单位的三元结合式自动成立。三项都在 $V$ 时，结合子的线性项为零，因为 $V^2=0$ 且 $f$ 取值于 $V$，二次项为零则来自 $t^2=0$。所以它给出平坦交换 $R$-代数 $B$。
+
+假设存在相对平坦提升，选一组基提升 $1,x,y,z$ 并实现给定的还原同构。在该基下乘法必写作 $m_0+t f+t^2 g$。比较 $(x\cdot x)\cdot z$ 和 $x\cdot(x\cdot z)$ 的 $t^2$ 系数，其差是
+$$
+f(f(x,x),z)-f(x,f(x,z))+g(x,x)z-xg(x,z)
+=y+\lambda z-\mu x,
+$$
+其中 $\lambda,\mu$ 分别是 $g(x,x),g(x,z)$ 的常数项。$y$ 的系数恒为 $1$，故结合律无法成立。命题 21.2 于是给出一个非零余切 $\operatorname{Ext}^2$ 障碍。第二十章的普通两项 Hom 复形已经足以计算一次方向，却没有可容纳这个二次障碍的上链次数。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第二十一章)
@@ -88,5 +143,17 @@ $$
 <div data-mb-exercise="ch21-ex05">
 
 **练习 21.5。** 取 $\operatorname{char}k\ne2$，$A=k[s,t]$，$B=A[u,v]/(u^2-s,v^2-t)$，$M=B$。计算两个相对障碍分量；给定 $\delta(s)=a,\delta(t)=b$，写出导子能延伸的充要条件及延伸值。
+
+</div>
+
+<div data-mb-exercise="deformation-cotangent-fixed-lift">
+
+**练习 21.6。** 设 $\operatorname{char}k\ne2$，$R'=k[t]/(t^3)$，$R=k[t]/(t^2)$，$B=R[X]/(X^2-t)$。求命题 21.2 的三个余切 Ext 群。证明 $R'[X]/(X^2-t-a t^2)$ 对 $a\in k$ 给出两两不同的相对提升，并求每个这样的提升的相对自同构。
+
+</div>
+
+<div data-mb-exercise="deformation-cotangent-compatible-lift">
+
+**练习 21.7。** 沿用例 21.3 的 $A$，改取 $f_0(x,x)=y$，其余基对为零。证明同一乘法 $m_0+t f_0$ 在每个 $k[t]/(t^r)$（$r\ge2$）上都结合、交换且平坦，形成相容的提升族。具体指出原例的二次结合子哪一项现在消失。
 
 </div>
