@@ -17,7 +17,7 @@
 
 ## 尚待对应的原文断言
 
-定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接号与整数余类坐标、练习 6.4 的 $\mathbb Q/\mathbb Z$ 内射分解见末节。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
+定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接与练习 6.4 的内射分解见各自小节。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
 
 ## 来源身份与验证
 
@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -77,4 +77,10 @@ done
 
 应用 $\operatorname{Hom}_R(-,R)$ 时，在每项自由生成元 $1$ 上取值，把预合成微分化为乘 $\epsilon$。每个正次循环因而是余边界。零次的取值为 $\epsilon$ 的倍数，取其系数给出到 $k$ 的线性同构。复核覆盖题面与配对题解。正文中对偶数自扩张的一次类及其幂尚待对应。
 
-本册累计 20 个来源对象，其中 3 个完整复用 Mathlib，9 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。八份登记题解中，六份结论已匹配，两份部分匹配。
+第六批验收时共登记 20 个来源对象，其中 3 个完整复用 Mathlib，9 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。八份登记题解中，六份结论已匹配，两份部分匹配。
+
+## 练习 6.2 的上链连接
+
+[CyclicExtConnecting.lean](CyclicExtConnecting.lean) 以 $1$ 的取值为投射分解上 Hom 的坐标，得到乘 $m$ 的两项上链。系数短正合列逐次给出上链短正合列。表示恒等的零次循环是整数约化，提升取整数恒等。其微分为乘 $m$，沿首箭头的前像还是整数恒等。Mathlib 的上链连接公式把这个前像送到次数一的同调，在模 $m$ 约化坐标中是 $[1]_m$。结论使用第二批的投射分解 Ext 余核坐标。
+
+教材上链坐标与 Mathlib 映射锥扩张类之间的符号比较仍待核对。本册累计 20 个来源对象，其中 3 个完整复用 Mathlib，10 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
