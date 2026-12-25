@@ -1182,7 +1182,7 @@ private theorem UnitEquivalent.trans {n : ℕ} {P Q W : Matrix (Fin n) (Fin n) F
   obtain ⟨L', R', hL', hR', h'⟩ := h₂
   refine ⟨L' * L, R * R', .mul _ _ hL' hL, .mul _ _ hR hR', ?_⟩
   simp only [Units.val_mul, Matrix.mul_assoc] at h h' ⊢
-  rw [← h'] 
+  rw [← h']
   simp only [← h, Matrix.mul_assoc]
 
 private theorem UnitEquivalent.mul_left {n : ℕ} {P : Matrix (Fin n) (Fin n) F[X]}

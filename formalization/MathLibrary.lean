@@ -62,14 +62,17 @@ import MathLibrary.LinearAlgebra.CompanionMergingExample
 import MathLibrary.LinearAlgebra.CyclicCompanion
 import MathLibrary.LinearAlgebra.DeterminantExamples
 import MathLibrary.LinearAlgebra.Eigenvalues
+import MathLibrary.LinearAlgebra.ExteriorPowers
 import MathLibrary.LinearAlgebra.InvariantFactorExamples
 import MathLibrary.LinearAlgebra.JordanEigenvalueExamples
 import MathLibrary.LinearAlgebra.JordanEigenvalues
 import MathLibrary.LinearAlgebra.LeastSquares
 import MathLibrary.LinearAlgebra.LinearMaps
 import MathLibrary.LinearAlgebra.LinearSystems
+import MathLibrary.LinearAlgebra.LowRankApproximation
 import MathLibrary.LinearAlgebra.NilpotentJordanChains
 import MathLibrary.LinearAlgebra.Orthogonality
+import MathLibrary.LinearAlgebra.PolarDecomposition
 import MathLibrary.LinearAlgebra.QuadraticForms
 import MathLibrary.LinearAlgebra.RationalCanonicalForm
 import MathLibrary.LinearAlgebra.SchurExamples
@@ -79,6 +82,7 @@ import MathLibrary.LinearAlgebra.SingularValueTruncationExamples
 import MathLibrary.LinearAlgebra.SingularValues
 import MathLibrary.LinearAlgebra.SpectralExamples
 import MathLibrary.LinearAlgebra.SpectralTheorem
+import MathLibrary.LinearAlgebra.TensorProducts
 import MathLibrary.LinearAlgebra.VectorSpaces
 import MathLibrary.Probability.ConditionalExpectation.EqualMeans
 import MathLibrary.Probability.ConditionalExpectation.FiniteGroups
