@@ -44,6 +44,8 @@
 33. [分界线变弯后，临界长度仍呈指数发散吗](33_kt_nonlinear_flow_and_critical_log_corrections.md)
 34. [两相中间有薄过渡层，为什么能量最后只数界面的个数](34_one_dimensional_phase_field_gamma_limit_and_interface_count.md)
 35. [同一个双井能量，为什么守恒相场和非守恒相场长出不同图样](35_allen_cahn_cahn_hilliard_linearization_and_kink_spectral_gap.md)
+36. [第三十六章　圆周上必须交替出现两种相，从多长开始才真的分相](36_antiperiodic_phase_field_minimizer_and_period_amplitude.md)
+37. [第三十七章　两条反周期相壁之间拉开距离，最小能量为什么趋向两条独立界面的成本](37_periodic_phase_field_energy_derivative_and_interface_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -64,3 +66,5 @@
 第三十二章在稀涡旋 KT 有效流中证明临界分界和指数式出口长度；第三十三章保留刚度因子，核对瓶颈首项及给定斜率控制时的临界对数修正。
 
 第三十四章证明一维双井相场的 Gamma 界面能及质量约束的最小跳点数；第三十五章比较 Allen–Cahn 与 Cahn–Hilliard 的线性谱并求单壁平移核及谱隙。
+
+第三十六章在反周期双井相场类证明精确临界长度和周期—振幅一一对应，刻画非零最小点；第三十七章求该有限长度能量分支的精确导数、临界能量差、对数周期与双界面成本极限。

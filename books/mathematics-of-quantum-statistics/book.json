@@ -169,6 +169,16 @@
       "title": "第三十一章　二维没有固定密度的凝聚，为什么有限盒仍有一扇涨落窗口"
     },
     {
+      "id": "canonical-bose-degenerate-ground-and-excited-geometric-limits",
+      "file": "32_canonical_bose_degenerate_ground_and_excited_geometric_limits.md",
+      "title": "第三十二章　固定数目的玻色粒子处在几个简并基态时，大量粒子怎样分配"
+    },
+    {
+      "id": "near-degenerate-bose-ground-splitting-and-simplex-tilt",
+      "file": "33_near_degenerate_bose_ground_splitting_and_simplex_tilt.md",
+      "title": "第三十三章　基态之间若只差极微小的能量，大量玻色粒子会不会放大这个差别"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

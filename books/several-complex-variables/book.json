@@ -759,6 +759,146 @@
       "title": "第一百四十九章　Heisenberg CR 模型与 Fourier–Fock 约化"
     },
     {
+      "id": "tangential-dolbeault-and-kohn-laplacian",
+      "file": "150_tangential_dolbeault_and_kohn_laplacian.md",
+      "title": "第一百五十章　切向 Dolbeault 复形与 Kohn Laplace 算子"
+    },
+    {
+      "id": "heisenberg-model-subelliptic-half-derivative",
+      "file": "151_heisenberg_model_subelliptic_half_derivative.md",
+      "title": "第一百五十一章　Heisenberg 模型的半阶次椭圆估计"
+    },
+    {
+      "id": "siegel-hardy-boundary-and-holomorphic-extension",
+      "file": "152_siegel_hardy_boundary_and_holomorphic_extension.md",
+      "title": "第一百五十二章　Siegel 上半域的 Hardy 边界值与全纯延拓"
+    },
+    {
+      "id": "weighted-siegel-bergman-kernel-via-fock-transform",
+      "file": "153_weighted_siegel_bergman_kernel_via_fock_transform.md",
+      "title": "第一百五十三章　Siegel 上半域的加权 Bergman 核"
+    },
+    {
+      "id": "weighted-ball-bergman-and-automorphism-geometry",
+      "file": "154_weighted_ball_bergman_and_automorphism_geometry.md",
+      "title": "第一百五十四章　球的加权 Bergman 核与自同构小球几何"
+    },
+    {
+      "id": "bergman-carleson-measures-and-compact-embeddings",
+      "file": "155_bergman_carleson_measures_and_compact_embeddings.md",
+      "title": "第一百五十五章　Bergman–Carleson 测度与紧嵌入"
+    },
+    {
+      "id": "positive-bergman-toeplitz-and-trace-criteria",
+      "file": "156_positive_bergman_toeplitz_and_trace_criteria.md",
+      "title": "第一百五十六章　正 Bergman Toeplitz 算子与迹类判据"
+    },
+    {
+      "id": "radial-toeplitz-spectra-and-schatten-thresholds",
+      "file": "157_radial_toeplitz_spectra_and_schatten_thresholds.md",
+      "title": "第一百五十七章　径向 Toeplitz 谱与 Schatten 类临界指数"
+    },
+    {
+      "id": "bergman-coordinate-hankel-and-schatten-thresholds",
+      "file": "158_bergman_coordinate_hankel_and_schatten_thresholds.md",
+      "title": "第一百五十八章　坐标 Hankel 算子的谱与 Schatten 类"
+    },
+    {
+      "id": "continuous-toeplitz-symbols-and-essential-spectrum",
+      "file": "159_continuous_toeplitz_symbols_and_essential_spectrum.md",
+      "title": "第一百五十九章　连续 Toeplitz 符号、本质谱与边界"
+    },
+    {
+      "id": "bergman-weighted-composition-and-pullback-measures",
+      "file": "160_bergman_weighted_composition_and_pullback_measures.md",
+      "title": "第一百六十章　Bergman 加权复合算子与像测度"
+    },
+    {
+      "id": "composition-hilbert-schmidt-and-kernel-adjoints",
+      "file": "161_composition_hilbert_schmidt_and_kernel_adjoints.md",
+      "title": "第一百六十一章　复合算子、核伴随与 Hilbert–Schmidt 判据"
+    },
+    {
+      "id": "finite-branched-holomorphic-coverings-and-degree",
+      "file": "162_finite_branched_holomorphic_coverings_and_degree.md",
+      "title": "第一百六十二章　有限分支全纯覆盖与带次数的体积代换"
+    },
+    {
+      "id": "bergman-kernels-under-finite-proper-maps",
+      "file": "163_bergman_kernels_under_finite_proper_maps.md",
+      "title": "第一百六十三章　有限适当映射下的 Bergman 核变换"
+    },
+    {
+      "id": "holomorphic-koszul-complex-and-local-exactness",
+      "file": "164_holomorphic_koszul_complex_and_local_exactness.md",
+      "title": "第一百六十四章　全纯函数列的 Koszul 复形与局部正合"
+    },
+    {
+      "id": "global-holomorphic-bezout-via-dbar-descents",
+      "file": "165_global_holomorphic_bezout_via_dbar_descents.md",
+      "title": "第一百六十五章　无公共零点的全局全纯 Bezout 等式"
+    },
+    {
+      "id": "coherent-analytic-sheaves-and-local-presentations",
+      "file": "166_coherent_analytic_sheaves_and_local_presentations.md",
+      "title": "第一百六十六章　相干解析层与局部有限展示"
+    },
+    {
+      "id": "cartan-theorems-and-global-analytic-interpolation",
+      "file": "167_cartan_theorems_and_global_analytic_interpolation.md",
+      "title": "第一百六十七章　Cartan 定理与全局解析插值"
+    },
+    {
+      "id": "holomorphic-vector-bundle-extensions-and-stein-splitting",
+      "file": "168_holomorphic_vector_bundle_extensions_and_stein_splitting.md",
+      "title": "第一百六十八章　全纯向量丛扩张、分裂与 Stein 域"
+    },
+    {
+      "id": "dolbeault-extension-classes-and-projective-line-examples",
+      "file": "169_dolbeault_extension_classes_and_projective_line_examples.md",
+      "title": "第一百六十九章　Dolbeault 扩张类与射影直线的具体计算"
+    },
+    {
+      "id": "proper-disk-maps-and-blaschke-branching",
+      "file": "170_proper_disk_maps_and_blaschke_branching.md",
+      "title": "第一百七十章　圆盘适当全纯映射与有限 Blaschke 乘积"
+    },
+    {
+      "id": "proper-ball-maps-and-homogeneous-rank-rigidity",
+      "file": "171_proper_ball_maps_and_homogeneous_rank_rigidity.md",
+      "title": "第一百七十一章　球之间的适当映射与齐次秩刚性"
+    },
+    {
+      "id": "boundary-levi-pullback-and-cr-transversality",
+      "file": "172_boundary_levi_pullback_and_cr_transversality.md",
+      "title": "第一百七十二章　边界 Levi 形式的传递与复切横截性"
+    },
+    {
+      "id": "smooth-proper-ball-selfmap-rigidity-via-hartogs",
+      "file": "173_smooth_proper_ball_selfmap_rigidity_via_hartogs.md",
+      "title": "第一百七十三章　光滑适当球自映射的 Hartogs 刚性证明"
+    },
+    {
+      "id": "dangelo-type-and-polynomial-boundary-models",
+      "file": "174_dangelo_type_and_polynomial_boundary_models.md",
+      "title": "第一百七十四章　D’Angelo 有限型与多项式边界模型"
+    },
+    {
+      "id": "anisotropic-siegel-models-and-weighted-kernel-scaling",
+      "file": "175_anisotropic_siegel_models_and_weighted_kernel_scaling.md",
+      "title": "第一百七十五章　各向异性 Siegel 模型与加权 Bergman 核的精确幂律"
+    },
+    {
+      "id": "balanced-convex-domains-and-minkowski-intrinsic-metrics",
+      "file": "176_balanced_convex_domains_and_minkowski_intrinsic_metrics.md",
+      "title": "第一百七十六章　平衡凸域的 Minkowski 范数与各向异性内蕴度量"
+    },
+    {
+      "id": "weighted-bergman-metrics-on-anisotropic-models",
+      "file": "177_weighted_bergman_metrics_on_anisotropic_models.md",
+      "title": "第一百七十七章　各向异性模型的加权 Bergman 度量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

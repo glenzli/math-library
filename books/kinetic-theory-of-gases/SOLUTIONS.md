@@ -1648,3 +1648,67 @@ $$
 在零点差恒为零，故无须排除该点。每个固定有限波数范围上均有指数的一致收敛，这足以直接用特征函数连续性定理证弱收敛。然而它的常数依赖 $K^s$，不能直接取 $K\to\infty$ 得到特征函数差在全实轴的可积上界，更不能据此交换全实轴逆 Fourier 积分的极限。此外模型容许离散初值，并不先保证每一时刻都有普通的 Lebesgue 密度。要证明密度逐点或一致收敛，需要额外的正则性或高波数衰减等假设。
 
 </div>
+
+## 第34章　速度扩散回到 Maxwell 分布时，相对熵为什么也按指数衰减
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+令 $r=e^{-t}$。若独立的 $X,Z$ 均服从 $\gamma_d$，则 $Y=rX+\sqrt{1-r^2}Z$ 的均值零、协方差 $I_d$，故不变。联合向量 $(X,Y)$ 的协方差块为 $I_d,I_d$ 及交叉块 $rI_d$，交换后相同，联合 Gaussian 法相同；对有界 $g,h$，$\int gP_th\,d\gamma_d=\mathbb E[g(X)h(Y)]=\int hP_tg\,d\gamma_d$。先做时间 $t$ 再做 $s$，系数为 $e^{-(t+s)}$，独立累计噪声协方差为 $e^{-2s}(1-e^{-2t})I_d+(1-e^{-2s})I_d=(1-e^{-2(s+t)})I_d$，故半群成立。对相对密度 $f$，末态测试积分为 $\int fP_th\,d\gamma_d=\int hP_tf\,d\gamma_d$，由有界截断推广到可积密度，故末态密度是 $P_tf$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由于 $f_m\,d\gamma_d=N(m,I_d)$，有 $\mathcal H(f_m)=\mathbb E_{N(m,I_d)}[m\cdot V-|m|^2/2]=|m|^2/2$。又 $\nabla f_m=m f_m$，故 $\mathcal I(f_m)=\int |m|^2f_m\,d\gamma_d=|m|^2$，数值满足 (34.5) 等号（此无界密度并非定理 34.2 的有界初态类别，计算是直接完成的）。转移保持协方差而均值变成 $e^{-t}m$，所以熵为 $e^{-2t}|m|^2/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+相对于 $N(0,1)$，$N(0,r)$ 的密度比为 $r^{-1/2}\exp((1-1/r)v^2/2)$，故 $\partial_v\log f=(1-1/r)v$，相对 Fisher 信息为 $(1-1/r)^2r=(r-1)^2/r$。对 $\mathcal H_t=(r_t-1-\log r_t)/2$ 求导，用 $\dot r_t=-2(r_t-1)$，得到 $\dot{\mathcal H}_t=-(r_t-1)^2/r_t=-\mathcal I(f_t)$。设 $x=(r-1)e^{-2t}$，展开 $x-\log(1+x)=x^2/2+O(x^3)$，所以 $\mathcal H_t=(r-1)^2e^{-4t}/4+O(e^{-6t})$，若 $r=1$ 则恒零。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+充分小的 $|\varepsilon|$ 保证 $f=1+\varepsilon h$ 上下正有界且均值一。用 $(1+x)\log(1+x)=x+x^2/2+O(x^3)$，其余项由有界 $h$ 一致控制；一次项均值为零，所以 $\mathcal H(f)=\varepsilon^2\int h^2d\gamma_d/2+O(|\varepsilon|^3)$。另一方面 $\mathcal I(f)=\varepsilon^2\int|\nabla h|^2/(1+\varepsilon h)d\gamma_d=\varepsilon^2\int|\nabla h|^2d\gamma_d+O(|\varepsilon|^3)$。将两式代入 (34.5)，除以 $\varepsilon^2/2$ 再取极限，得到欲证不等式。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+以 $\gamma_{T,d}=N(0,TI_d)$ 为参考，相对密度 $f_t$ 的生成元为 $\lambda(T\Delta-v\cdot\nabla)$。对命题34.1同样的正光滑有界类别，Gaussian 分部积分给 $\frac d{dt}D(f_t\gamma_{T,d}\mid\gamma_{T,d})=-\lambda T\int|\nabla_v f_t|^2/f_t\,d\gamma_{T,d}$。用坐标 $v/\sqrt T$、时间 $\lambda t$ 应用 (34.7)，所有有限相对熵密度都以 $e^{-2\lambda t}$ 倍上界衰减。取初态 $N(m,TI_d)$，熵 $|m|^2/(2T)$，末态 $N(e^{-\lambda t}m,TI_d)$ 的熵是该值恰乘 $e^{-2\lambda t}$，故尖锐。
+
+</div>
+
+## 第35章　不同速度方向耦合之后，怎样找出最慢的熵收缩方向
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+若 $C$ 正交，则 $I_d-CC^{\mathsf T}=0$，输出 $Y=CX$ 是可逆确定映射，且 $C$ 保持 $\gamma_d$。若输入密度为 $f$，输出密度为 $f(C^{\mathsf T}y)$，故换元积分使熵完全相等。若 $C=0$，噪声协方差为 $I_d$，输出 $Y=Z$ 与输入无关且服从参考 Gaussian，因此熵为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$C^2=0$，所以两个本征值均为零；但 $C^{\mathsf T}C=\operatorname{diag}(0,r^2)$，故 $\|C\|_{\rm op}=r$。由定理35.1最小统一熵倍率是 $r^2$ 而非零。取输入 $N(me_2,I_2)$（$m\ne0$），输出 $N(rme_1,I_2)$，两熵分别为 $m^2/2$、$r^2m^2/2$，恰好达到倍率。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$C_t$ 对角元为 $e^{-tb_j}$，故 $\eta(t)=\max_j e^{-2tb_j}=e^{-2t\min_jb_j}$。所有正时间严格收缩当且仅当最小 $b_j>0$。若存在 $b_j=0$，该坐标没有漂移或噪声且与别的坐标不耦合，平移 Gaussian 沿此坐标给熵比一。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由平移 Gaussian 熵公式，方向 $e_1$ 的比为 $|C_te_1|^2=1-e_1^{\mathsf T}G_te_1=1-(G_t)_{11}$。例题计算给 $1-\frac23ba^2t^3+O(t^4)$。然而最大熵比允许均值方向随 $t$ 改变，等于 $1-\lambda_{\min}(G_t)$，此处 $\lambda_{\min}(G_t)=\frac16ba^2t^3+O(t^4)$。由于 $b>0,a\ne0$，固定方向的损失三阶系数是最坏损失系数四倍，故不能代替统一最坏比。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+矩阵指数半群及范数的次乘性给 $\eta(t+s)\le\eta(t)\eta(s)$，并且 $\eta(s)\le1$。写 $t=nt_0+s$，$n=\lfloor t/t_0\rfloor$、$0\le s<t_0$，则 $\eta(t)\le\rho^n\le\rho^{t/t_0-1}=\rho^{-1}e^{(\log\rho)t/t_0}$。$\rho>0$ 来自矩阵指数可逆；$\rho<1$ 来自严格收缩判据。所得指数界前置因子 $\rho^{-1}>1$，在 $t=0$ 附近并不要求真正的初始负斜率，因此与 (35.9) 的三阶最小损失相容。
+
+</div>

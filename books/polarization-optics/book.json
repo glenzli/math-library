@@ -134,6 +134,16 @@
       "title": "第二十四章　同一组相位矩能配许多谱，怎样选出平均对数最大的一份"
     },
     {
+      "id": "circular-moment-extension-disk-reflection-recursion",
+      "file": "25_circular_moment_extension_disk_and_reflection_recursion.md",
+      "title": "第二十五章　测得前几阶相位矩后，下一个复数读数能落在哪里"
+    },
+    {
+      "id": "toeplitz-determinant-product-phase-entropy-extensions",
+      "file": "26_toeplitz_determinant_product_and_phase_entropy_extensions.md",
+      "title": "第二十六章　正定圆周矩的多步延拓如何累积平均对数的损失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

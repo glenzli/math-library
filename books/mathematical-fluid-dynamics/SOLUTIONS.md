@@ -2065,3 +2065,67 @@ $\|\omega_1(t)-e^{-\nu\lambda_1t}\omega_\infty\|_2=O(e^{-2\nu\lambda_1t})$。
 因 $\lambda_1+\lambda_2>2\lambda_1$，(39.4) 更强；它利用了纯低壳非线性恰为零的结构。
 
 </div>
+
+## 第40章　将二维 Euler 方程只保留有限个 Fourier 模态，哪些守恒结构仍然完整
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$\psi_p=\omega_p/|p|^2$，$\mathbf u_p=i p^\perp\omega_p/|p|^2$；$\nabla\omega$ 在波数 $q$ 处的系数为 $iq\omega_q$。乘积得到 $(\mathbf u\cdot\nabla\omega)_k=-\sum_{p+q=k}(p^\perp\cdot q)\omega_p\omega_q/|p|^2$。方程再取负号并保留 $k\in\mathcal K$，即 (40.2)。当三个波数同时取负，实系数不变，$\omega_{-p}\omega_{-q}=\overline{\omega_p\omega_q}$，故右端的负频率也为正频率的共轭。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+同壳时 $-\Delta\omega=\Lambda\omega$，流函数 $\psi=\omega/\Lambda$，故 $\mathbf u\cdot\nabla\omega=\Lambda\mathbf u\cdot\nabla\psi=0$。于是 (40.1) 的右端为零，所有初态保持原值，不论初态是否仅含一个方向的模式。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+含 $\omega_k$ 的组合只能是 $(p,q)=(k,0)$ 或 $(0,k)$，因零波数不在集合而不存在。含 $\omega_{-k}$ 时只能为 $(-k,2k)$ 或 $(2k,-k)$；若有这两个波数，二者平行使 $p^\perp\cdot q=0$。两类全部消失。由于实值约束把 $\omega_{-k}$ 与 $\omega_k$ 共轭联系，若仅将复变量形式当作独立而检查 $\omega_k$ 的导数，可能漏掉涉及共轭的自身坐标项；本题直接排除两种项给实坐标上确切散度证明。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$Z=|z|^2$ 在 $2m$ 维半径 $R$ 球体上均匀，极坐标径向密度为 $2m r^{2m-1}/R^{2m}$（$0\le r\le R$）。故 $\mathbb EZ=(2m/R^{2m})\int_0^Rr^{2m+1}dr=\frac{m}{m+1}R^2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+不存在任意可行三元组 $p+q=k$ 时，(40.2) 的每个求和为空，所以 $\dot\omega_k=0$。例取 $\mathcal K=\{(1,0),(-1,0)\}$，两波数之和只可能为 $0,\pm(2,0)$，均不在集合。该流为恒等流，任何初态都保持在单点；例如相空间球体上的归一均匀测度含许多概率严格介于零与一的不变子集，所以并不遍历。这区分了不变性和遍历性。
+
+</div>
+
+## 第41章　有限 Euler 统计平衡为什么可以是 Gaussian，低谱壳何时吸收绝大部分能量
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$|k|^2=1$ 有 $(\pm1,0),(0,\pm1)$，半集合数 $m_1=2$；$|k|^2=2$ 有 $(\pm1,\pm1)$ 四个方向，半集合数 $m_2=2$。当 $\beta>0$，归一化条件 $\alpha>-\beta$。由 (41.5)，$\mathbb E E=2/(\alpha+\beta)+2/(\alpha+2\beta)$，$\mathbb E Z=2/(\alpha+\beta)+4/(\alpha+2\beta)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$\alpha=0$ 时 $a_k=\beta$ 对全部模式一致，所以 $S_k$ 都独立服从率 $\beta$ 的指数分布，均值 $1/\beta$。然而模态动能是 $S_k/\lambda_k$，故其均值为 $1/(\beta\lambda_k)$，随波数平方增大而减小。相同的涡量平方权重并不是动能均分。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$\delta E_1$ 恰为形状 $m_1$、率一 Gamma，其均值 $m_1$、方差 $m_1>0$，与 $\delta$ 无关。其法对所有 $\delta>0$ 已经完全相同且非退化，所以不可能依概率趋于某个确定常数；它的弱极限仍是同一 Gamma 分布。这说明能量占整个系统的比例趋一并不意味着低壳自身幅值按尺度后变为确定值。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由命题41.4，$P_1\sim U[0,1]$、$P_2=1-P_1$，故各自均值 $1/2$、方差 $1/12$，互相协方差 $\operatorname{Cov}(P_1,1-P_1)=-1/12$。这些与 $\delta$ 无关。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+记 $\delta=\alpha+\beta\lambda_1>0$，由 (41.5) $\mathbb EE=m_1/\delta+\sum_{\lambda_k>\lambda_1}1/[\beta(\lambda_k-\lambda_1)+\delta]$，第一项发散。高壳涡量平方能期望 $\mathbb E Z_h=\sum_{\lambda_k>\lambda_1}\lambda_k/[\beta(\lambda_k-\lambda_1)+\delta]$，固定有限集合使每项有有限极限且可求和，结果为 $\sum_{\lambda_k>\lambda_1}\lambda_k/[\beta(\lambda_k-\lambda_1)]$。随着集合增加，不同模式数及其期望总量可能发散；尤其高频中单模涡量平方期望接近 $1/\beta$，无统一可和值，因此固定集合的有限极限不能自动推广到无限截断。
+
+</div>

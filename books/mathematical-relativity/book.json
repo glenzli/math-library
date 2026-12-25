@@ -259,6 +259,16 @@
       "title": "第四十九章　宇宙的过去聚焦是否一定意味着时空曲率无穷大"
     },
     {
+      "id": "conformal-connection-null-geodesics-ricci-transform",
+      "file": "50_conformal_connection_null_geodesics_and_ricci_transform.md",
+      "title": "第五十章　共形缩放保持光锥，为什么却会改变仿射参数和曲率"
+    },
+    {
+      "id": "conformal-scalar-operator-covariance-flrw-rescaling",
+      "file": "51_conformal_scalar_operator_covariance_and_flrw_rescaling.md",
+      "title": "第五十一章　标量二阶算子在共形缩放下为何要连同曲率项一起改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1565,3 +1565,88 @@ $$
 **31.5　解。** $p>1$ 时 $\eta_T=K_0(T)/(2\sqrt{Km}\omega_T)\to0$，定理 31.3 给 $1$；$p=1$ 给 $F(c/(2\sqrt{Km}))\in(0,1)$。若 $0<p<1$，则 $\eta_T\to\infty$。对每个固定 $x>0$，此时 $D/K_0(T)\to-1$、$B/(2\sqrt{Km}\omega_T)\to x$，故 $\eta_T^2\mathcal T(\omega_T x)\to x^2$。若 $M=m$，全带有 $\eta_T^2\mathcal T\le x^2$。若 $M\ne m$，在 $x\le [K_0(T)/(2|M-m|)]^{1/2}/\omega_T$ 内 $|D|\ge K_0(T)/2$，故 $\eta_T^2\mathcal T\le4x^2$；超过该界只用 $\eta_T^2\mathcal T\le\eta_T^2$，但界点按 $\omega_T^{p/2-1}$ 趋无穷，热核指数尾将其乘任何固定的温度负幂都压到零。于是 $\eta_T^2\kappa/\kappa_Q\to 4\pi^2/5$，亦即 $\kappa/\kappa_Q\sim (16\pi^2Km/(5c^2))\omega_T^{2-2p}$。恢复 $\kappa_Q\propto T$ 后，实际热导的温度幂为 $3-2p$。
 
 </div>
+
+## 第32章　晶格的振动矩阵为何还会计数所有生成树
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+每棵树从三边中删去一条，总权重 $uv+uw+vw$。设 $u$ 连顶点 1、2，$v$ 连顶点 2、3，$w$ 连顶点 3、1；删去顶点 3 后的主子矩阵为
+$\left(\begin{smallmatrix}u+w&-u\\-u&u+v\end{smallmatrix}\right)$，
+其行列式为 $(u+w)(u+v)-u^2=uv+uw+vw$，相合。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+环中每棵树恰好删去一条边。故
+$$
+ \tau(G,w)=\sum_{j=1}^N\prod_{i\ne j}w_i
+           =\left(\prod_{i=1}^Nw_i\right)\sum_{j=1}^N w_j^{-1}.
+$$
+等权 $w_j=a$ 时为 $a^N\cdot N/a=Na^{N-1}$，与例题 32.2 相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$2(1-\cos(2\pi j/3))$ 的值是 $0,3,3$。二维谱里，恰一个指标非零的模态有四个，特征值 $3$；两个指标均非零的模态有四个，特征值 $6$。去掉唯一零模，由 (32.5)，$\tau_3=3^4 6^4/9=11664$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+每棵树有 $N^2-1$ 条边，因此所有边权乘 $\gamma$ 就使每棵树权重乘 $\gamma^{N^2-1}$，总和也如此。取对数除以 $N^2$，再由定理 32.3 取极限，得 $h(\gamma a,\gamma b)=\log\gamma+h(a,b)$。也可在积分中用 $p_{\gamma a,\gamma b}=\gamma p_{a,b}$ 核对。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+移位谱值全部正，角域被积函数 $\log(p(x,y)+\epsilon)$ 连续，故通常 Riemann 和给
+$$
+ \lim_{N\to\infty}N^{-2}\log\det(L+\epsilon I)
+ =\frac1{(2\pi)^2}\int\log(p+\epsilon)\,dx\,dy.
+$$
+当 $0<\epsilon\le1$ 时，在原点外有 $\log p\le\log(p+\epsilon)\le\log(p+1)$，下界绝对值可积由 (32.7) 的证明，上界有界。对几乎处处的逐点极限使用支配收敛，即趋于 $h(a,b)$。固定 $\epsilon$ 的保留零模因子贡献 $\log\epsilon/N^2$，在先取尺寸极限时消失。
+
+</div>
+
+## 第33章　二维晶格生成树的对数权重为什么出现 Catalan 常数
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+取 $a=b=\gamma>0$，$t=1$，(33.3) 给 $h(\gamma,\gamma)=\log\gamma+4\mathcal G/\pi$。而第32.4题的缩放关系给 $h(\gamma,\gamma)=\log\gamma+h(1,1)$，两者完全一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$j=0,k\ne0$ 有两个参数 $0$，$j\ne0,k=0$ 有两个参数 $1$，两者均非零时四个参数为 $1/2$。故
+$M_3\overset{d}=2+\mathrm{Bin}(4,1/2)$，$\mathbb P(M_3=2+q)=\binom4q/16$（$q=0,\ldots,4$）。均值 $2+4/2=4$，方差 $4/4=1$。这也满足每棵树总边数为 $8$ 及等权交换对称性。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$t=\sqrt3$，$\arctan\sqrt3=\pi/3$，故水平边比例极限是 $2/3$，归一化方差极限是 $\sqrt3/(4\pi)$。交换 $a,b$ 使 $t$ 变为 $1/t$，利用 $\arctan t+\arctan(1/t)=\pi/2$ 得水平比例改为 $1/3$（互补）；$t/(1+t^2)$ 在取倒数时不变，故归一化方差不变。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+令 $\theta=\log a$。有限树和式 $\tau_N=\sum_T e^{\theta M_N(T)}b^{N^2-1-M_N(T)}$ 的一阶导数加权因子为 $M_N$，二阶为 $M_N^2$，寄生在对数导数中的归一化项给 $-(\mathbb E M_N)^2$。故两阶对数导数依次为期望和方差。另一方面 (32.5) 的每一项 $\log(aA_j+bB_k)$ 依次对 $\theta$ 求导，得到 $aA_j/(aA_j+bB_k)$ 和 $aA_jbB_k/(aA_j+bB_k)^2$，恰为 (33.6) 的 $p_{jk}$ 与 $p_{jk}(1-p_{jk})$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+等权时期望精确为 $(N^2-1)/2$，而 (33.7) 给方差为 $O(N^2)$。由 Chebyshev 不等式，
+$\mathbb P(|M_N/(N^2-1)-1/2|>\varepsilon)\le\operatorname{Var}M_N/((N^2-1)^2\varepsilon^2)\to0$。
+进一步，
+$$
+ N\left(\frac{M_N}{N^2-1}-\frac12\right)
+ =\frac{N^2}{N^2-1}\frac{M_N-\mathbb EM_N}{N}
+ \Longrightarrow \mathcal N(0,1/(2\pi)),
+$$
+由 (33.8)（$t=1$）及 Slutsky 定理即得。
+
+</div>

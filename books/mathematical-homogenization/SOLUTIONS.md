@@ -1826,3 +1826,67 @@ $$
 因 $q^2\in C^1$，使用同一个 $G_n$ 的连续映射给第一项与温度、通量同时的高斯极限 $\sigma\int q^2dW$。又由 $b_n$ 弱星收敛，$\int b_nq\to\mu\int q=D$。由定理 35.1，$\sqrt n\Delta j_n$ 依分布收敛从而随机有界，$R_n(1)\le b_+$，故平方余项为 $(\sqrt n\Delta j_n)^2 R_n(1)/\sqrt n$，依概率趋零。第二项趋于 $2DV=-2D Z(1)/\mu$，同一随机输入给所求联合表达式。
 
 </div>
+
+## 第36章　随机层的等效导热率偏离平均值很多时，这样的样本有多罕见
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$d(0\mid p)=-\log(1-p)$，$d(1\mid p)=-\log p$。$A_n\ge1/b$ 只能在 $K_n=0$ 时发生，概率 $(1-p)^n$，指数为 $-d(0\mid p)$；$A_n\le1/(b+\Delta)$ 只能在 $K_n=n$ 时发生，概率 $p^n$，指数为 $-d(1\mid p)$。这与 (36.6)、(36.7) 在边缘的公式一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\mu=2+1/3=7/3$，所以 $a_*=3/7$。阈值 $4/9>3/7$，确实是偏高异常。由 (36.1)，$A_n\ge4/9$ 等价于 $T_n\le9/4-2=1/4$。率为 $d(1/4\mid1/3)=\frac14\log(3/4)+\frac34\log(9/8)>0$，由定理36.2，点概率的累积异常事件的对数除 $n$ 趋于其负数。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+率 $d(1/4\mid1/2)=\frac14\log(1/2)+\frac34\log(3/2)=\frac34\log3-\log2$。也可写成 $\log2-h(1/4)$，由 $h(1/4)>0$ 严格小于 $\log2$。反向事件只在两元计数全为一时发生，率恰 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$K_2=0,1,2$ 的概率分别 $1/4,1/2,1/4$；$A_2=1/(1+K_2)$，取值 $1,1/2,1/3$。期望为 $1/4+1/4+1/12=7/12>1/2=a_*$，确切核对有限样本 Jensen 偏差为正。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+令 $g(q)=(b+\Delta q)^{-1}$，$g'(p)=-\Delta/\mu^2$。$T_n-p=O_{\mathbb P}(n^{-1/2})$，在 $[0,1]$ 上二阶导数有界，故 $\sqrt n(g(T_n)-g(p))=g'(p)\sqrt n(T_n-p)+o_{\mathbb P}(1)$。中心极限定理与 Slutsky 给极限方差 $\Delta^2p(1-p)/\mu^4$；其倒数一半为 $\mu^4/(2\Delta^2p(1-p))$，与 (36.8) 一致。
+
+</div>
+
+## 第37章　固定整块材料的导热率之后，中间温度仍会怎样偏离直线
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+由 (37.2)，$J_2=0,1,2$ 的条件概率为 $1/6,4/6,1/6$。$(b+\Delta\theta_n)=2$，$U_2=(1/2+J_2/2)/2=1/4+J_2/4$，三个温度取值 $1/4,1/2,3/4$。均值 $1/2$，方差 $2\cdot(1/6)(1/4)^2=1/48$。由 (37.3)，$4(1/4)(1/4)/(4\cdot3)=1/48$，相符。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+在 $k=0$ 时全部 $X_i=0$，在 $k=n$ 时全部 $X_i=1$；每个条件下材料完全均匀，无体源的固定端温解恰是 $u_0+Dx$，所有位置方差均为零。式 (37.3) 的 $\theta_n(1-\theta_n)$ 在这两条件下恰为零，也给格点方差为零；格点间线性插值保持全区间零方差。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$z/x=0$、$(\theta-z)/(1-x)=1$，两块熵均零，而 $h(\theta)=\log2$，故率为 $\log2$。式 (37.2) 给点概率 $1/\binom n{n/2}$；由 (37.5)，$n^{-1}\log\binom n{n/2}\to h(1/2)=\log2$，于是指数极限确切为 $-\log2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+可行 $z$ 区间是 $[0,1/2]$，$v=(1/2+2z)/2$，故 $v\in[1/4,3/4]$。方差的 $n$ 倍极限为 $4\cdot(1/4)\cdot(1/4)/2^2=1/16$，其倒数一半为 $8$，而 (37.9) 的二次系数 $4/(2\cdot4\cdot(1/4)\cdot(1/4))=8$，符合。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+总比例 $\theta=0/4+1/4+(1/2)(1/2)=1/2$。三块率 $\log2-\frac14 h(0)-\frac14h(1)-\frac12h(1/2)=\frac12\log2$。合并前两块后，其长度 $1/2$、高阻计数比例 $z=1/4$，块内比例也是 $1/2$，与第三块一样，于是新率为零。原三块要求前两块分别纯低阻与纯高阻，属于罕见的细尺度分离；合并后的粗观测只要求两个半段的整体组成均为典型值，故不再具有正的指数代价。
+
+</div>

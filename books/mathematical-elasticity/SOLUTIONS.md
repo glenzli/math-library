@@ -2038,3 +2038,67 @@ $$
 这些可同时检验测量是否与材料范围 $0<\gamma<3/4$ 相容。若同时把 $\lambda,\mu,\rho$ 乘以同一个正常数，全部上述数值都不动，所以不能用这组运动数据把三个常数分别测出来；还要独立的密度或模量测量。
 
 </div>
+
+## 第42章　周期弹性位移的横向与纵向分量，为什么可以分别求逆
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+对 $u=(0,\sin x)$，唯一非零梯度元为 $\partial_xu_2=\cos x$，所以梯度平方范数积分 $1/2$。应变有两个相等非对角元 $\cos x/2$，故应变平方范数积分 $1/4$，散度零；(42.2) 的下端等号。对 $u=(\sin x,0)$，梯度唯一非零元 $\cos x$ 位于对角，应变与梯度相同，散度 $\cos x$，三个平方范数积分均为 $1/2$，(42.2) 上端等号。这里用了归一化周期积分 $\int\cos^2x=1/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$P_\parallel=kk^{\mathsf T}/|k|^2$ 对称，乘方因 $k^{\mathsf T}k=|k|^2$ 仍是自身，像为 $k$ 方向；$P_\perp=I-P_\parallel$ 亦对称幂等，像为其正交补，且二者乘积零。梯度力 $f_k=ik\phi_k$ 纯纵向，横向分量零，故 $u_k=ik\phi_k/[(\lambda+2\mu)|k|^2]$（$k\ne0$），零模由零均值条件为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+横向常数 $\mu=1$，纵向常数 $\lambda+2\mu=1$，皆正。对点态应变 $\varepsilon=I_3$，$|\varepsilon|^2=3,\operatorname{tr}\varepsilon=3$，故点态能量密度为 $3-9/2=-3/2<0$。但周期零平均位移的梯度必须满足积分 Korn 恒等式，且恒定纯体积应变不能由周期位移产生；周期二次总能由 (42.8) 计算仍正定。这说明在这一数学例中点态应变正定和周期上的整体强制性不同。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$f=(\cos x,\sin x)$ 与 $u=(\cos x/(\lambda+2\mu),\sin x/\mu)$，归一化积分给 $\langle f,u\rangle=1/[2(\lambda+2\mu)]+1/(2\mu)$，因此 $J_\lambda(u_*)=-1/[4(\lambda+2\mu)]-1/(4\mu)$。在 (42.9) 中纵横力各自的 $\dot H^{-1}$ 范数平方均为 $1/2$（只含 $|k|=1$ 的波数），代入完全相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+对方程 (42.3) 在周期域积分，所有导数项积分为零，所以必有 $f_0=0$（对分布用常测试函数同样）。若 $f_0=0$，本章解的每个非零 Fourier 模由 (42.5) 唯一，零模不进入方程；故全部解是唯一零平均解加上任意常向量，反之每个此形式都满足方程。
+
+</div>
+
+## 第43章　体积变形越来越昂贵，周期弹性极限中的压力从哪里出来
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$f_k=ik\phi_k$ 纯纵向，且 $f_0=0$。代 (43.2)，$(u_\infty)_k=0$，$(p_\infty)_k=-i\, k\cdot (ik\phi_k)/|k|^2=\phi_k$，零模也相等，故所求。又 $\|f\|_{\dot H^{-1}}^2=\sum_{k\ne0}|f_k|^2/|k|^2=\sum_{k\ne0}|\phi_k|^2=\|\phi\|_2^2$，零均值使最后等号成立。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$u_\infty=(0,\sin x/\mu)$，$u_\lambda=(\cos x/(\lambda+2\mu),\sin x/\mu)$。$f_L=(\cos x,0)=\nabla\sin x$，故 $p_\infty=\sin x$，$p_\lambda=\lambda\sin x/(\lambda+2\mu)$。位移差的梯度范数和有限位移散度范数皆为 $1/(\sqrt2(\lambda+2\mu))$，而 $\|f_L\|_{\dot H^{-1}}=1/\sqrt2$；压力差的范数为 $2\mu/(\sqrt2(\lambda+2\mu))$，与 (43.5) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+两解相减，$(\lambda+2\mu)(u_\lambda-u_\infty)_k=P_\parallel(k)f_k/|k|^2$（所有 $k\ne0$），零模又恒零，故整个场与 $\lambda$ 无关，属于 $\dot H^1_0$。其 $\dot H^1$ 范数是 $\|f_L\|_{\dot H^{-1}}>0$，所以有限惩罚误差恰等于这一正常数除以 $\lambda+2\mu$，一阶大小无法在相同范数下普遍改进为 $o(1/\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+纯梯度例题中 $\|f_L\|_{\dot H^{-1}}^2=\|\cos x\|_2^2=1/2$，且横向力零，$m_\infty=0$。由 (43.6) 得 $m_\infty-m_\lambda=1/[4(\lambda+2\mu)]$。求导得 $m_\lambda'=1/[4(\lambda+2\mu)^2]$。散度为 $-\cos x/(\lambda+2\mu)$，其平方范数的一半正是 $1/[4(\lambda+2\mu)^2]$，核对 (43.7)。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+由 (43.5)，$\|\operatorname{div}u_\lambda\|_2^2=\|f_L\|_{\dot H^{-1}}^2/(\lambda+2\mu)^2$。乘 $\lambda$ 后趋零；这相当于体积惩罚能量（差常因子 $1/2$）趋零。乘 $\lambda^2$ 后趋 $\|f_L\|_{\dot H^{-1}}^2=\|p_\infty\|_2^2$，这是惩罚压力的平方范数极限；当 $f_L\ne0$ 时，有限压力效应可保持非零，虽对应的惩罚能量趋零，两者量纲和定义不同。
+
+</div>

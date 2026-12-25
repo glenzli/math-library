@@ -209,6 +209,16 @@
       "title": "第三十九章　加入黏性后，最低谱壳为什么可能成为长时间流态的首项"
     },
     {
+      "id": "finite-euler-galerkin-conservation-and-liouville-measure",
+      "file": "40_finite_euler_galerkin_conservation_and_liouville_measure.md",
+      "title": "第四十章　将二维 Euler 方程只保留有限个 Fourier 模态，哪些守恒结构仍然完整"
+    },
+    {
+      "id": "euler-energy-enstrophy-gaussian-invariant-and-gravest-shell",
+      "file": "41_euler_energy_enstrophy_gaussian_invariant_and_gravest_shell.md",
+      "title": "第四十一章　有限 Euler 统计平衡为什么可以是 Gaussian，低谱壳何时吸收绝大部分能量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

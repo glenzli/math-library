@@ -39,6 +39,8 @@
 31. [本征值看似很快，为什么非正规速度模仍能慢慢衰减](31_kinetic_ou_hermite_spectrum_and_nonnormal_projections.md)
 32. [第三十二章　许多随机碰撞之后，如何把一个速度分布一步步构造出来](32_kac_collision_wild_series_and_exact_moment_relaxation.md)
 33. [第三十三章　完整速度分布如何趋向高斯，而不只是几个矩趋对](33_kac_fourier_metric_contractivity_and_gaussian_limit.md)
+34. [第三十四章　速度扩散回到 Maxwell 分布时，相对熵为什么也按指数衰减](34_gaussian_velocity_entropy_and_log_sobolev.md)
+35. [第三十五章　不同速度方向耦合之后，怎样找出最慢的熵收缩方向](35_gaussian_channel_entropy_contraction_and_nonnormal_ou.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +61,5 @@
 第三十章计算动理 OU 联合高斯核、精确模范数及相关信号；第三十一章给 Hermite 奇异值、复平移生成元谱和非正规首投影。
 
 第三十二章对空间均匀一维 Kac 概率碰撞方程构造 Wild 级数、随机树和四阶六阶精确矩演化；第三十三章在共同能量的概率测度上证明 Fourier 距离收缩、高斯平衡极限及四阶距离的尖锐指数。
+
+第三十四章从速度 OU 半群证明 Gaussian 对数 Sobolev 与尖锐相对熵衰减；第三十五章推广到保持 Gaussian 的线性随机通道，给出非对称漂移下最坏熵收缩的奇异值公式与退化耗散的短时三阶损失。

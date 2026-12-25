@@ -219,6 +219,16 @@
       "title": "第四十一章　薄板为什么一支近似直线，另一支却近似抛物线"
     },
     {
+      "id": "periodic-korn-and-lame-fourier-projections",
+      "file": "42_periodic_korn_and_lame_fourier_projections.md",
+      "title": "第四十二章　周期弹性位移的横向与纵向分量，为什么可以分别求逆"
+    },
+    {
+      "id": "periodic-incompressible-elastic-limit-and-pressure",
+      "file": "43_periodic_incompressible_elastic_limit_and_pressure.md",
+      "title": "第四十三章　体积变形越来越昂贵，周期弹性极限中的压力从哪里出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

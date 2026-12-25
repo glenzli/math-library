@@ -43,6 +43,8 @@
 34. [倒摆的线性阈值：平均刚好抵消时，实际仍有弱不稳定](34_kapitza_floquet_threshold_and_mathieu_edge_correction.md)
 35. [第三十五章　仅凭每种振幅的振动周期，能不能把一个势阱还原出来](35_abel_period_inversion_and_isochronous_shear.md)
 36. [第三十六章　小振幅振子的频率怎样从势能的高阶项里冒出来](36_nonlinear_frequency_shift_and_action_coefficients.md)
+37. [第三十七章　匀速角变量上求一个原函数，为什么有时会被小除数阻挡](37_torus_cohomological_equation_small_divisors.md)
+38. [第三十八章　Hamilton 扰动的一阶平均怎样在保持正则结构的条件下进行](38_hamiltonian_first_order_averaging_and_resonant_remainder.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +67,5 @@
 第三十三章改用准确正则动量证明卡皮查摆的有限时间平均；第三十四章以 Floquet 迹和 Mathieu 周期谱边算倒立线性阈值的首个修正。
 
 第三十五章从一维周期积分的 Abel 反演恢复势阱宽度，构造非对称全局等时剪切；第三十六章从逆坐标奇偶性计算非线性首阶频移、精确等时的判据与作用量中的非线性修正。
+
+第三十七章研究环面共轭方程、Diophantine小除数的正则性损失与Liouville反例；第三十八章用有限Fourier共轭方程构造Hamilton一阶正则平均、共振余项及动作量误差界。

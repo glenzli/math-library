@@ -39,6 +39,8 @@
 29. [量子声子热容、Debye 幂律和钉扎激活](29_quantized_phonon_heat_capacity_debye_and_pin_gap.md)
 30. [弹道声子热导：慢声子为什么也能给出同一个量子](30_quantum_phonon_landauer_heat_and_conductance_quanta.md)
 31. [改一颗质点的质量，和把它拴住，为什么是两种低温热导](31_mass_defect_pin_scattering_and_low_temperature_crossover.md)
+32. [第三十二章　晶格的振动矩阵为何还会计数所有生成树](32_periodic_lattice_laplacian_and_spanning_tree_entropy.md)
+33. [第三十三章　二维晶格生成树的对数权重为什么出现 Catalan 常数](33_anisotropic_tree_entropy_catalan_and_edge_count_fluctuations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +61,5 @@
 第二十八章用精确相位变换算低频态密度及首个离散修正；第二十九章把它转成量子声子的 Debye 热容及晶格修正，并比较固定间隙的激活和弱钉扎过渡。
 
 第三十章从方向计数推导弹道声子热导量子及带边激活；第三十一章精确解单点质量缺陷与钉扎，比较低温线性、立方和联合标度。
+
+第三十二章证明加权矩阵树公式、周期方格谱乘积与对数奇点可控的生成树熵极限；第三十三章显式计算异向权熵和 Catalan 常数，并由 Bernoulli 生成函数推导水平边数均值/方差及中心极限。

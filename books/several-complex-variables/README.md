@@ -157,6 +157,34 @@
 147. [整数 Hodge 类与 Noether–Lefschetz 跳跃](147_integral_hodge_classes_and_noether_lefschetz_loci.md)
 148. [CR 超曲面、Levi 形式与接触分布](148_cr_hypersurfaces_levi_and_contact_geometry.md)
 149. [Heisenberg CR 模型与 Fourier–Fock 约化](149_heisenberg_cr_model_and_fourier_fock_modes.md)
+150. [切向 Dolbeault 复形与 Kohn Laplace 算子](150_tangential_dolbeault_and_kohn_laplacian.md)
+151. [Heisenberg 模型的半阶次椭圆估计](151_heisenberg_model_subelliptic_half_derivative.md)
+152. [Siegel 上半域的 Hardy 边界值与全纯延拓](152_siegel_hardy_boundary_and_holomorphic_extension.md)
+153. [Siegel 上半域的加权 Bergman 核](153_weighted_siegel_bergman_kernel_via_fock_transform.md)
+154. [球的加权 Bergman 核与自同构小球几何](154_weighted_ball_bergman_and_automorphism_geometry.md)
+155. [Bergman–Carleson 测度与紧嵌入](155_bergman_carleson_measures_and_compact_embeddings.md)
+156. [正 Bergman Toeplitz 算子与迹类判据](156_positive_bergman_toeplitz_and_trace_criteria.md)
+157. [径向 Toeplitz 谱与 Schatten 类临界指数](157_radial_toeplitz_spectra_and_schatten_thresholds.md)
+158. [坐标 Hankel 算子的谱与 Schatten 类](158_bergman_coordinate_hankel_and_schatten_thresholds.md)
+159. [连续 Toeplitz 符号、本质谱与边界](159_continuous_toeplitz_symbols_and_essential_spectrum.md)
+160. [Bergman 加权复合算子与像测度](160_bergman_weighted_composition_and_pullback_measures.md)
+161. [复合算子、核伴随与 Hilbert–Schmidt 判据](161_composition_hilbert_schmidt_and_kernel_adjoints.md)
+162. [有限分支全纯覆盖与带次数的体积代换](162_finite_branched_holomorphic_coverings_and_degree.md)
+163. [有限适当映射下的 Bergman 核变换](163_bergman_kernels_under_finite_proper_maps.md)
+164. [全纯函数列的 Koszul 复形与局部正合](164_holomorphic_koszul_complex_and_local_exactness.md)
+165. [无公共零点的全局全纯 Bezout 等式](165_global_holomorphic_bezout_via_dbar_descents.md)
+166. [相干解析层与局部有限展示](166_coherent_analytic_sheaves_and_local_presentations.md)
+167. [Cartan 定理与全局解析插值](167_cartan_theorems_and_global_analytic_interpolation.md)
+168. [全纯向量丛扩张、分裂与 Stein 域](168_holomorphic_vector_bundle_extensions_and_stein_splitting.md)
+169. [Dolbeault 扩张类与射影直线的具体计算](169_dolbeault_extension_classes_and_projective_line_examples.md)
+170. [圆盘适当全纯映射与有限 Blaschke 乘积](170_proper_disk_maps_and_blaschke_branching.md)
+171. [球之间的适当映射与齐次秩刚性](171_proper_ball_maps_and_homogeneous_rank_rigidity.md)
+172. [边界 Levi 形式的传递与复切横截性](172_boundary_levi_pullback_and_cr_transversality.md)
+173. [光滑适当球自映射的 Hartogs 刚性证明](173_smooth_proper_ball_selfmap_rigidity_via_hartogs.md)
+174. [D’Angelo 有限型与多项式边界模型](174_dangelo_type_and_polynomial_boundary_models.md)
+175. [各向异性 Siegel 模型与加权 Bergman 核的精确幂律](175_anisotropic_siegel_models_and_weighted_kernel_scaling.md)
+176. [平衡凸域的 Minkowski 范数与各向异性内蕴度量](176_balanced_convex_domains_and_minkowski_intrinsic_metrics.md)
+177. [各向异性模型的加权 Bergman 度量](177_weighted_bergman_metrics_on_anisotropic_models.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -301,3 +329,31 @@
 第一百四十六章由 K3 交叉形式与局部 Torelli 构造二次周期域、极化局部坐标；第一百四十七章用指数正合列证明 Lefschetz (1,1) 定理、极化局部正性及一般 Picard 秩和 Noether–Lefschetz 超平面。
 
 第一百四十八章从内蕴复切括号建立 CR Levi 与接触分布、Reeb 场；第一百四十九章计算 Heisenberg 模型水平场、CR Fourier 正频 Fock 投影及带衰减边界核。
+
+第一百五十章构造切向 Dolbeault 复形、Kohn Laplace 及 Fourier 振子次数项；第一百五十一章从模型正负频率逐阶界证明中间次数半阶次椭圆估计，并以局部高频序列检验最优阶及端点失败。
+
+第一百五十二章证明 Siegel Hardy 与 L² CR 边界正频 Fock 的双向等距延拓；第一百五十三章用高度积分得到加权 Bergman 的完整频谱和闭式再生核及各向异性幂律。
+
+第一百五十四章计算球加权核与自同构小球体积及统一平均不等式；第一百五十五章由核极值和局部平均证明 Carleson 测度及消失测度的有界、紧嵌入充要判据。
+
+第一百五十六章由测度嵌入构造正 Toeplitz 算子、核迹与 Berezin 连续框架；第一百五十七章计算径向矩特征谱、幂权 Schatten 严格临界指数及迹闭式。
+
+第一百五十八章计算反全纯坐标 Hankel 精确平方谱与一元、多元 Schatten 临界；第一百五十九章从 Hankel 乘法分解、边界核浓缩推导连续 Toeplitz 符号的模紧乘法、本质范数与本质谱。
+
+第一百六十章由像测度刻画加权复合有界和紧性、构造球自同构酉权与高维无界例；第一百六十一章从核伴随及对角核积分得到本质范数下界、Hilbert–Schmidt 判据和内缩值域任意正指数 Schatten 性。
+
+第一百六十二章由适当性和显式分支超曲面条件建立有限层覆盖及带次数体积代换；第一百六十三章通过 L² 跨超曲面延拓、Jacobian 等距嵌入和逆分支求和推导 Bergman 核变换及像子空间核。
+
+第一百六十四章构造 Koszul 收缩、正则序列自由分解及非正则一阶同调；第一百六十五章用有限外次数上行和光滑 Dolbeault 下行证明拟凸域全纯 Bezout 及高次关系正合，说明增长与非拟凸反例。
+
+第一百六十六章以 Oka 相干性为明确外部输入证明有限展示与核像余核的相干性、比较厚化商；第一百六十七章以 Cartan A/B 为外部输入推导全局生成和正合、局部理想成员关系以及离散点列任意有限阶插值。
+
+第一百六十八章建立全纯丛局部分裂、Čech差及 Hom 正合列，用 Cartan B 给 Stein 全纯分裂及射影非分裂例；第一百六十九章按固定两端的等价关系构造 Dolbeault 扩张分类与射影直线 Laurent 类，显式计算 Euler 扩张。
+
+第一百七十章从适当性分类圆盘有限 Blaschke 乘积并求纤维重数和临界点总重数；第一百七十一章由球面平方范数和系数秩分类齐次适当球映射，构造 Veronese/Whitney 型映射并区分一般同维 Alexander 刚性定理。
+
+第一百七十二章推导边界定义函数比例、Levi 传递和球映射 Schwarz 横截下界；第一百七十三章用边界 Jacobian 非零、Hartogs 排除紧临界集及单连通覆盖证明有光滑闭域延拓的球自映射刚性。
+
+第一百七十四章由全纯曲线接触阶计算严格拟凸、各向异性多项式有限型及平坦无限型；第一百七十五章用广义 Cayley 映射、加权 Dirichlet 体积和膨胀求弱拟凸 Siegel 模型的精确核对角幂律。
+
+第一百七十六章以复 Hahn–Banach 和径向圆盘求平衡凸域中心内蕴距离及弱拟凸模型轴线切向尺度；第一百七十七章计算广义椭球单项式加权矩和 Bergman 度量二次型、传回各向异性模型并与 Minkowski 范数比较。

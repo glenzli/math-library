@@ -58,6 +58,8 @@
 47. [一个永远存在的观测者，为什么看不见整颗空间三球](47_de_sitter_conformal_horizons_and_static_observer_diamond.md)
 48. [第四十八章　一群自由下落的钟，什么时候会在有限固有时内聚在一起](48_timelike_jacobi_raychaudhuri_and_focusing_bound.md)
 49. [第四十九章　宇宙的过去聚焦是否一定意味着时空曲率无穷大](49_flrw_congruence_energy_condition_and_curvature_boundary.md)
+50. [第五十章　共形缩放保持光锥，为什么却会改变仿射参数和曲率](50_conformal_connection_null_geodesics_and_ricci_transform.md)
+51. [第五十一章　标量二阶算子在共形缩放下为何要连同曲率项一起改变](51_conformal_scalar_operator_covariance_and_flrw_rescaling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -92,3 +94,5 @@
 第四十六章由环境超曲面证明 de Sitter 全局测地完备并求平直片的过去仿射长度；第四十七章以共形时间识别观测者的两个宇宙学视界及其静态因果域。
 
 第四十八章由类时 Jacobi 矩阵推导 Raychaudhuri 膨胀、剪切与涡量，证明无转动束的有限固有时聚焦界；第四十九章把共动 FLRW 聚焦条件连接 Einstein 方程与曲率不变量，区别幂律曲率发散和 Milne 坐标退化。
+
+第五十章证明共形联络、零测地线仿射参数及Ricci标量曲率的变换；第五十一章推导共形权重及标量算子协变恒等式，并在平直空间切片FLRW数学模型中核对重标度。

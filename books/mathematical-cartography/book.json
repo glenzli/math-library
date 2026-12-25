@@ -159,6 +159,16 @@
       "title": "第二十九章　要求一个球面区域多分一点，代价和权重要改多少"
     },
     {
+      "id": "spherical-convex-polygon-polar-area-perimeter-duality",
+      "file": "30_spherical_convex_polygon_polar_area_perimeter_duality.md",
+      "title": "第三十章　把球面凸多边形的内向法向当作顶点，为什么面积会变成周长"
+    },
+    {
+      "id": "spherical-convex-parallel-area-smooth-polar-law",
+      "file": "31_spherical_convex_parallel_area_and_smooth_polar_law.md",
+      "title": "第三十一章　沿球面凸区域的外法向移动时，面积和周长如何一起改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -169,6 +169,16 @@
       "title": "第三十一章　改一颗质点的质量，和把它拴住，为什么是两种低温热导"
     },
     {
+      "id": "periodic-lattice-laplacian-spanning-tree-entropy",
+      "file": "32_periodic_lattice_laplacian_and_spanning_tree_entropy.md",
+      "title": "第三十二章　晶格的振动矩阵为何还会计数所有生成树"
+    },
+    {
+      "id": "anisotropic-tree-entropy-catalan-edge-count-fluctuations",
+      "file": "33_anisotropic_tree_entropy_catalan_and_edge_count_fluctuations.md",
+      "title": "第三十三章　二维晶格生成树的对数权重为什么出现 Catalan 常数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

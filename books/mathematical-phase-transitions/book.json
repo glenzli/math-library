@@ -189,6 +189,16 @@
       "title": "第三十五章　同一个双井能量，为什么守恒相场和非守恒相场长出不同图样"
     },
     {
+      "id": "antiperiodic-phase-field-minimizer-and-period-amplitude",
+      "file": "36_antiperiodic_phase_field_minimizer_and_period_amplitude.md",
+      "title": "第三十六章　圆周上必须交替出现两种相，从多长开始才真的分相"
+    },
+    {
+      "id": "periodic-phase-field-energy-derivative-and-interface-limit",
+      "file": "37_periodic_phase_field_energy_derivative_and_interface_limit.md",
+      "title": "第三十七章　两条反周期相壁之间拉开距离，最小能量为什么趋向两条独立界面的成本"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2116,3 +2116,74 @@ $$
 而零均值规范下的单点方差是 $(N^2-1)/(12\beta N)\sim N/(12\beta)$，线性发散。固定差值可消去两点共同的慢尺度变化，因此在这个模型里两点高度本身可能存在很大的不确定性，但相对高度只受两点间有限距离的控制。在 Fourier 表达式 (43.7) 中，同一个区别表现为因子 $1-\cos(2\pi k z/N)$ 抵消低波数奇性。
 
 </div>
+
+## 第44章　将离散自旋换成一个大球面，平均场相变还会存在吗
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+球面测度关于原点对称，故 $m$ 均值为零。它与单位球面的第一坐标同分布，单位球面所有 $N$ 个坐标平方的均值相等且和恒为一，因此每个均值为 $1/N$，即 $\mathbb E m^2=1/N$。用 (44.2) 作 Beta 积分的结果亦相同。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$K=2$ 时 $m_*=\sqrt{1-1/2}=1/\sqrt2$，两极大点 $\pm1/\sqrt2$。压力为 $(1-\log2)/2$。由零场等权混合极限及 $|m|^2\le1$，二阶矩趋于两个极大点平方的等权平均，即 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$K<1$ 时 $p'=p''=0$。$K>1$ 时 $p'=(1-1/K)/2$，$p''=1/(2K^2)$。在 $K\downarrow1$ 时右侧一阶导数趋零，和左侧相同；二阶右极限为 $1/2$、左极限为零。压力在临界点可微且一阶导数连续，却不二次可微。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$\Phi''=K-(1+m^2)/(1-m^2)^2$。当 $m=m_*=\sqrt{1-1/K}$ 时，代入 $1-m_*^2=1/K$ 得 $K-(2-1/K)K^2=-2K(K-1)$。$m=0$ 时则为 $K-1$。所以 $K=1$ 的极大点二阶导数为零，不能取一个严格负的二次项作为局部高斯指数；Taylor 首个非零偶次项是 $-m^4/4$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$K=1$ 时 (44.7) 化为 $h=m^3/(1-m^2)$。由推论 44.3，$m\to0$，故 $h/m^3\to1$，即 $m(1,h)\sim h^{1/3}$。若 $K<1$，则 $h=(1-K)m+O(m^3)$，所以 $m(K,h)\sim h/(1-K)$。临界点的响应不再具有有限的原点线性斜率。
+
+</div>
+
+## 第45章　平均场球面模型在临界点为何出现四次涨落而不是普通正态
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+由 (45.2)，$K=3/4$ 时 $\sqrt N m$ 方差极限为 $4$，零场易感量极限同为 $4$。若 $h_N=\eta/\sqrt N$，在证明 (45.2) 的变量 $y=\sqrt N m$ 下新增因子 $\exp(\eta y)$。归一化前密度逐点趋于 $\exp(-(1-K)y^2/2+\eta y)$，由原来的高斯支配乘 $\exp(|\eta||y|)$ 仍可积，因此同一支配收敛论证成立。完成平方给极限 $\mathcal N(\eta/(1-K),(1-K)^{-1})=\mathcal N(4\eta,4)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+对 $p\ge0$，正半轴 $\int_0^\infty y^p\exp(-y^4/4)dy=4^{(p+1)/4}\Gamma((p+1)/4)/4$，以 $p=0$ 的积分归一化（偶对称使两端的因子二抵消）。故
+$\mathbb E Y^2=2\Gamma(3/4)/\Gamma(1/4)$，
+$\mathbb E Y^4=4\Gamma(5/4)/\Gamma(1/4)=1$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$\eta=0$ 时 Gibbs 律对 $m$ 反射对称，故 $\chi_N=N\mathbb E m^2$。令 $Y_N=N^{1/4}m$，则 $N^{-1/2}\chi_N=\mathbb E Y_N^2$。由定理 45.2 的矩收敛，极限为
+$$
+ \frac{\int_\mathbb R y^2 \exp(\lambda y^2/2-y^4/4)dy}
+      {\int_\mathbb R \exp(\lambda y^2/2-y^4/4)dy}.
+$$
+两积分均有限且分母严格正。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+正分支中心为 $m_*=1/\sqrt2$，条件 $m>0$ 下的 $\sqrt N(m-m_*)$ 极限方差为 $1/(2\cdot2(2-1))=1/4$。零场无条件 $\mathbb E m=0$，且 $\mathbb E m^2\to m_*^2=1/2$，所以 $N^{-1}\chi_N\to1/2$。条件分支的方差描述以单个非零极大点为中心的局部波动；无条件两个分支之间的宏观差仍存在，所以整体方差不缩到同一个 $1/N$ 阶。这解释了两个结果的差异。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+在 $\eta$ 的任意固定有界邻域，四次负指数支配乘 $1,|y|,y^2$ 的指数函数，故可两次对 $\eta$ 作积分下求导。于是 $\partial_\eta A=\int y\exp(\cdots)dy$、$\partial_\eta^2 A=\int y^2\exp(\cdots)dy$。对数导数分别为 $\partial_\eta A/A=\mathbb E Y$ 和 $\partial_\eta^2 A/A-(\partial_\eta A/A)^2=\operatorname{Var}(Y)$。当 $\eta=0$，密度偶对称，均值零；该密度在整个实轴严格正，不集中在一点，方差严格正。
+
+</div>

@@ -6425,3 +6425,1368 @@ $$
 </div>
 
 [返回第一百四十九章习题](149_heisenberg_cr_model_and_fourier_fock_modes.md#习题)
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+**150.1** 设两个普通光滑扩张 $U,U'$ 在所有反全纯切场上评价相同，记 $W=U-U'$。对任意 $q+1$ 个反全纯切场，外微分交错公式中的求导项都是对沿 $M$ 恒为零的函数作切向微分，所以为零；括号项由反全纯切分布在括号下闭合，也都是对 $W$ 的零评价。因此 $dU$ 与 $dU'$ 的切向限制相同，$\bar\partial_b$ 良定义。对 $u$ 选择扩张 $U$，则 $\bar\partial_bu$ 的扩张可选 $dU$，再求一次限制即 $d^2U$ 的限制为零，得到 $\bar\partial_b^2=0$。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+**150.2** 由楔积顺序与 (150.2)，
+$$
+       \bar\partial_b u=(\bar L_1u_2-\bar L_2u_1)
+                                                 d\bar z_1\wedge d\bar z_2 .
+$$
+收缩给 $\iota_1(d\bar z_1\wedge d\bar z_2)=d\bar z_2$、$\iota_2(d\bar z_1\wedge d\bar z_2)=-d\bar z_1$。由 (150.4)，
+$$
+               \bar\partial_b^*(v\,d\bar z_1\wedge d\bar z_2)
+                                  =(L_2v)d\bar z_1-(L_1v)d\bar z_2.
+$$
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+**150.3** 横向系数为 $i(m-2q)\partial_t$。当 $m=3$，$q=0,1,2,3$ 时分别为 $3i\partial_t,\ i\partial_t,\ -i\partial_t,\ -3i\partial_t$。其正负改变反映次数效应；同一水平二阶项在所有这些次数相同。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+**150.4** $\partial_z$ 与 $\partial_{\bar z}$ 交换，乘 $z,\bar z$ 的算子也交换。只剩 $[\partial_{\bar z},\lambda\bar z]=\lambda I$、$[\lambda z,-\partial_z]=\lambda I$，故 $[A,A^*]=2\lambda I$。因此 $A^*A=AA^*-2\lambda I$，若 $\lambda<0$，对紧支撑光滑 $v$ 取内积得到
+$$
+                 \langle A^*Av,v\rangle=\|A^*v\|^2+2|\lambda|\|v\|^2
+                                      \ge2|\lambda|\|v\|^2 .
+$$
+这也表示相应非负闭二次型延拓的下界。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+**150.5** $m=4,q=2$ 时，正频率有下界 $2\lambda q=4\lambda$，负频率有下界 $2|\lambda|(m-q)=4|\lambda|$，故全部频率统一下界为 $4|\lambda|$。若 $q=0$，正频率的下界改为零，且 $g=e^{-\lambda|z|^2}$ 的确为非零零能量解；负频率下界仍为 $8|\lambda|$。所以端点次数不能获得跨两个半频轴的同一严格正下界。
+
+</div>
+
+[返回第一百五十章习题](150_tangential_dolbeault_and_kohn_laplacian.md#习题)
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+**151.1** 此时 $c=\min(1,5-1)=1$，所以 (151.2) 下界为 $2|\lambda|$，(151.3) 为 $2\||D_t|^{1/2}u\|^2\le Q_b(u)$。又 $|m-2q|=3$，代 (151.5) 得系数 $4+2\cdot3/1=10$，即 $\mathcal H(u)\le10Q_b(u)$。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+**151.2** 令 $a=L_ju,b=\bar L_ju$，则 $X_ju=a+b$、$Y_ju=i(a-b)$，故
+$$
+                      \|X_ju\|^2+\|Y_ju\|^2
+                          =\|a+b\|^2+\|a-b\|^2=2\|a\|^2+2\|b\|^2.
+$$
+当 $m=2q$，(150.6) 给 $\Box_{b,q}=-\tfrac14\sum_j(X_j^2+Y_j^2)$。这些实场关于选定 Lebesgue 体积的散度为零（$t$ 分量系数独立于 $t$），故分部积分得 $Q_b(u)=\tfrac14\mathcal H(u)$。这和 (151.4) 的横向项恰好为零一致。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+**151.3** 频率 $\lambda$ 上，实坐标梯度可以写成水平算子向量减乘法向量 $2i\lambda(y_1,\ldots,y_m,-x_1,\ldots,-x_m)v$。其第二项的 $L^2$ 范数为 $2|\lambda|\||z|v\|_z\le2|\lambda|R_0\|v\|_z$；第一项的向量范数即 $E_{\mathrm{hor}}(v)^{1/2}$。用三角不等式得到 (151.6)。若 $\widehat v(\xi)=\int e^{-i\xi\cdot z}v(z)\,dV(z)$（把 $z$ 视为实坐标），则
+$$
+ \int|\xi|\,|\widehat v|^2\frac{d\xi}{(2\pi)^{2m}}
+ \le \left(\int|\xi|^2|\widehat v|^2\frac{d\xi}{(2\pi)^{2m}}\right)^{1/2}
+      \left(\int|\widehat v|^2\frac{d\xi}{(2\pi)^{2m}}\right)^{1/2}
+ =\|\nabla_z v\|_z\|v\|_z .
+$$
+其中最后等号为 Plancherel，因而与所取变换规范一致。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+**151.4** 平方范数在 $z$ 积分为 $N^m\int|\chi(z)|^2e^{-2N|z|^2}dV(z)$；代 $v=\sqrt N z$，实维 $2m$ 使 Jacobian 为 $N^{-m}$，所以极限是 $\int_{\mathbb C^m}e^{-2|v|^2}dV(v)=(\pi/2)^m$。另乘 $t$ 因子的平方范数 $\|\psi\|^2$ 给所求极限。带 $z_j$ 的平方范数则额外出现 $|v_j|^2/N$，因此
+$$
+        \|z_j u_N\|^2= \frac{\|\psi\|^2}{N}
+                     \int |v_j|^2|\chi(v/\sqrt N)|^2e^{-2|v|^2}dV(v)
+                                      =O(N^{-1}).
+$$
+$L_j$ 的主项是 $-2N\bar z_j u_N$，其平方范数为 $4N^2\|z_j u_N\|^2=O(N)$，故能量阶数如所断言。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+**151.5** 对 Gaussian 因子 $\partial_{\bar z_j}e^{-N|z|^2}=-Nz_j e^{-N|z|^2}$，而 $-iz_j\partial_t e^{iNt}=Nz_j e^{iNt}$，主项相消。剩余 $\partial_{\bar z_j}\chi$ 项的平方积分为指数小量（其支撑与零点距正），另一个含 $z_j\psi'$ 的项由上一题变量代换给 $O(N^{-1})$。所以在 $q=0$，$Q_b(u_N)=\sum_j\|\bar L_j u_N\|^2=O(N^{-1})$，且 $\|u_N\|^2$ 有界。横向 Fourier 变换把 $\widehat\psi(\lambda)$ 平移到 $\widehat\psi(\lambda-N)$，在 $|\lambda-N|\le R$ 有固定正质量，$z$ 因子范数趋于正数；在此区间 $|\lambda|\ge N/2$ 对充分大 $N$ 成立，从而 $\|u_N\|_{H^\gamma}^2\ge c_\gamma N^{2\gamma}$。若 $\gamma>0$ 的能量估计成立，右端保持有界而左端趋于无穷，矛盾。
+
+</div>
+
+[返回第一百五十一章习题](151_heisenberg_model_subelliptic_half_derivative.md#习题)
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+**152.1** 写 $w=t+i(|z|^2+r)$，因为 $F$ 全纯，其反全纯环境变量导数均为零。链式法则得 $\partial_{\bar z_j}F_r=i z_j F_w$，$\partial_tF_r=F_w$、$\partial_rF_r=iF_w$。因此 $(\partial_{\bar z_j}-iz_j\partial_t)F_r=0$，且 $\partial_r F_r=i\partial_t F_r$。对 $t$ Fourier 后 $\partial_t$ 变成 $i\lambda$，所以第一式成为 $(\partial_{\bar z_j}+\lambda z_j)\widehat F_r=0$，第二式成为 $\partial_r\widehat F_r=-\lambda\widehat F_r$。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+**152.2** Fock 核满足评价公式 $h_\lambda(z)=\langle h_\lambda,K_\lambda(\cdot,z)\rangle$，范数恒等式 $\|K_\lambda(\cdot,z)\|^2=K_\lambda(z,z)$。由 Cauchy–Schwarz，
+$$
+              |h_\lambda(z)|\le\|g_\lambda\|_z\,
+                                (2\lambda/\pi)^{m/2}e^{\lambda|z|^2}.
+$$
+若紧集的最小正高度为 $r_0$，则 $|e^{i\lambda w}h_\lambda(z)|\le(2/\pi)^{m/2}\lambda^{m/2}e^{-\lambda r_0}\|g_\lambda\|_z$。在 $\lambda$ 上作 Cauchy–Schwarz，可积上界为常数乘 $(\int_0^\infty\lambda^m e^{-2\lambda r_0}d\lambda)^{1/2}(\int_0^\infty\|g_\lambda\|_z^2d\lambda)^{1/2}$，有限，支配函数与紧集内的点无关。因此积分一致绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+**152.3** 对 $\lambda\in[\lambda_0,\lambda_1]$、$r>0$，有 $e^{-2r\lambda_1}\le e^{-2r\lambda}\le e^{-2r\lambda_0}$。由 (152.8) 积分得 $e^{-2r\lambda_1}\|f\|^2\le\|F_r\|^2\le e^{-2r\lambda_0}\|f\|^2$，取平方根给 $e^{-r\lambda_1}\|f\|\le\|F_r\|\le e^{-r\lambda_0}\|f\|$。这反映支撑远离零频率的数据向内延拓时有统一指数衰减。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+**152.4** 反向描述 (152.9) 给存在正频数据 $g_\lambda$，各切片变换为 $e^{-r\lambda}g_\lambda$。由 Hardy 上界和单调收敛，$g$ 在 $\lambda,z$ 中平方可积，其逆 Fourier 变换为强 $L^2$ 边界值。若该值为零，Plancherel 迫使 $g=0$ 几乎处处，故每个 $F_r=0$ 于 $L^2$，又切片函数连续，于各切片处处为零。因此任一点的高度均为正，可知 $F\equiv0$。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+**152.5** 此处 $h_\lambda(z)=\boldsymbol1_{[1,2]}(\lambda)$，对 $\lambda\in[1,2]$，
+$$
+                        \|g_\lambda\|_z^2=\int_{\mathbb C}e^{-2\lambda|z|^2}\,dV
+                                                  =\frac{\pi}{2\lambda}.
+$$
+故边界平方范数为 $\frac1{2\pi}\int_1^2\frac{\pi}{2\lambda}d\lambda=(\log2)/4$。在 $z=0,w=ir$，延拓公式给 $F(0,ir)=\frac1{2\pi}\int_1^2 e^{-\lambda r}d\lambda=(e^{-r}-e^{-2r})/(2\pi r)$，其中 $r>0$。
+
+</div>
+
+[返回第一百五十二章习题](152_siegel_hardy_boundary_and_holomorphic_extension.md#习题)
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+**153.1** 对每个固定 $z$，$w=t+i(|z|^2+r)$，从 $(t,r)$ 到 $(\operatorname{Re}w,\operatorname{Im}w)$ 的 Jacobian 为 $1$；连同原 $z$ 坐标，整体变换矩阵是块三角、对角块均为恒等，所以总体 Jacobian 为 $1$。由此
+$\|F\|_\alpha^2=\int_0^\infty r^\alpha\int |F_r(z,t)|^2dV(z)\,dt\,dr$，
+即 (153.2)。在 $W_\alpha$ 中令 $v=2\lambda r$，得 $\Gamma(\alpha+1)/(2\lambda)^{\alpha+1}$。分别取 $\alpha=0,1,2$，$\Gamma(1)=1,\Gamma(2)=1,\Gamma(3)=2$，故 $W_0=1/(2\lambda),W_1=1/(4\lambda^2),W_2=1/(4\lambda^3)$。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+**153.2** 写 $w=t+i(|z|^2+r(P))$、$\eta=s+i(|\zeta|^2+r(Q))$。$-i(\eta-\bar w)$ 的实部是 $|\zeta|^2+|z|^2+r(P)+r(Q)$；减去 $2\operatorname{Re}(\zeta\cdot\bar z)$ 后得到 $|\zeta-z|^2+r(P)+r(Q)>0$。当 $Q=P$ 时，虚部也为零，直接代入得 $B(P,P)=2r(P)$。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+**153.3** 此时 $m+\alpha+2=5$，$\Gamma(5)=24,\Gamma(2)=1$，常数为 $2^{2+1}\cdot24/\pi^3=192/\pi^3$。所以核为 $K_1(Q,P)=\frac{192}{\pi^3}B(Q,P)^{-5}$；对角值 $\frac{192}{\pi^3}(2r(P))^{-5}=\frac6{\pi^3}r(P)^{-5}$。这也与 (153.8) 的 $\Gamma(5)/(4\pi^3\Gamma(2))=6/\pi^3$ 相符。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+**153.4** 令 $\delta_s(z,w)=(sz,s^2w)$，$s>0$。它是域的双全纯自同构，$r(\delta_sP)=s^2r(P)$，Euclidean 实 Jacobian 为 $s^{2m}s^4=s^{2m+4}$。故加权测度缩放为 $s^{2m+4+2\alpha}$；令 $p=m+2+\alpha$，则映射 $U_sF(P)=s^pF(\delta_sP)$ 是 $A^2_\alpha$ 的酉同构（直接换变量验证，逆为 $U_{1/s}$）。按点评价极值 $K_\alpha(P,P)=\sup_{\|G\|_\alpha=1}|G(P)|^2$，取 $G=U_sF$ 遍历单位球，得到 $K_\alpha(P,P)=s^{2p}K_\alpha(\delta_sP,\delta_sP)$，即 $K_\alpha(\delta_sP,\delta_sP)=s^{-2m-4-2\alpha}K_\alpha(P,P)$，与 (153.8) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+**153.5** 同上章数据，$\|g_\lambda\|_z^2=\pi/(2\lambda)$ 对 $1\le\lambda\le2$，其余为零。$\alpha=0$ 时由 (153.3) 得
+$$
+                       \|F\|_0^2=\frac1{2\pi}\int_1^2
+                                         \frac1{2\lambda}\frac{\pi}{2\lambda}
+                                                          \,d\lambda
+                                   =\frac18(1-\tfrac12)=\frac1{16}.
+$$
+前一章该函数的 Hardy 平方范数为 $(\log2)/4$，这两个范数不同，因为 Bergman 频率测度额外乘 $(2\lambda)^{-1}$。在这个数据支持区间该权重小于等于 $1/2$，故 Bergman 平方范数小于 Hardy 平方范数；不能据此推断所有 Hardy 函数的 Bergman 范数均较小，因为小正频率处该权重可以任意大。
+
+</div>
+
+[返回第一百五十三章习题](153_weighted_siegel_bergman_kernel_via_fock_transform.md#习题)
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+**154.1** 极坐标给 $\|z^k\|^2=2\pi\int_0^1r^{2k+1}(1-r^2)\,dr$，令 $t=r^2$ 得 $\pi\int_0^1t^k(1-t)\,dt=\pi((k+1)^{-1}-(k+2)^{-1})=\pi/((k+1)(k+2))$。所以 $K(z,w)=\pi^{-1}\sum_{k\ge0}(k+1)(k+2)(z\bar w)^k=2/(\pi(1-z\bar w)^3)$，与 $p=3,c_\alpha=\Gamma(3)/(\pi\Gamma(2))=2/\pi$ 一致。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+**154.2** $n=2,\alpha=2$ 给 $p=5$，总加权体积是常数函数 $1$ 的范数平方，(154.1) 在 $\nu=0$ 给 $\pi^2\Gamma(3)/\Gamma(5)=2\pi^2/24=\pi^2/12$。核常数 $c_\alpha=\Gamma(5)/(\pi^2\Gamma(3))=12/\pi^2$，与总体积互为倒数。对角核为 $(12/\pi^2)\delta(a)^{-5}$。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+**154.3** 在标准位置，第一分量 $v_1=(r_a-u_1)/(1-r_a u_1)$，求导得 $\partial v_1/\partial u_1=-(1-r_a^2)/(1-r_a u_1)^2$，其它变量的导数为零。其余分量 $v_j=-\sqrt{1-r_a^2}u_j/(1-r_a u_1)$，对相应 $u_j$ 的导数为 $-\sqrt{1-r_a^2}/(1-r_a u_1)$，对其它 $u_k$（$k\notin\{1,j\}$）为零。故微分为下三角，行列式模平方为 $(1-r_a^2)^{n+1}/|1-r_a u_1|^{2n+2}$。再乘 $\delta(v)^\alpha=(\delta(a)\delta(u)/|1-\langle u,a\rangle|^2)^\alpha$，并把 $\delta(u)^\alpha dV(u)$ 记为 $dV_\alpha(u)$，得到 (154.5)。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+**154.4** 写 $z=\Phi_a(u)$，$|u|<r$。由 $1-\langle\Phi_a(u),a\rangle=\delta(a)/(1-\langle u,a\rangle)$，且 $1-r\le|1-\langle u,a\rangle|\le1+r$，直接得到第一对不等式。由 (154.3)，
+$$
+                      |k_a(z)|^2=c_\alpha\frac{\delta(a)^p}
+                                                           {|1-\langle z,a\rangle|^{2p}} .
+$$
+代分母的上界 $\delta(a)/(1-r)$，因 $p>0$，得到 $|k_a(z)|^2\ge c_\alpha(1-r)^{2p}\delta(a)^{-p}$，即所求。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+**154.5** 由 (154.8) 的乘子模平方与 (154.5) 相同，
+$$
+                 \|U_af\|_\alpha^2
+                   =\int_{\mathbb B^n}|f(\Phi_a(u))|^2
+                           \frac{\delta(a)^p}{|1-\langle u,a\rangle|^{2p}}dV_\alpha(u)
+                   =\int_{\mathbb B^n}|f(z)|^2dV_\alpha(z).
+$$
+在 $|u|<r$ 上限制积分仍给相同变换，只是右侧集合变成 $D(a,r)$。中心球的普通均值不等式常数仅依赖 $n,r$，且 $\delta(u)^\alpha$ 在该球有依赖 $\alpha,r$ 的统一正下界。由 $U_af(0)=\delta(a)^{p/2}f(a)$，将均值不等式变换回去得到 (154.9)，常数只由中心球的固定数据决定，与 $a$ 无关。
+
+</div>
+
+[返回第一百五十四章习题](154_weighted_ball_bergman_and_automorphism_geometry.md#习题)
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+**155.1** 积分为 $c|f(z_0)|^2$，因此由再生核点评价极值，$\|J_\mu\|^2=cK_\alpha(z_0,z_0)=c c_\alpha\delta(z_0)^{-p}$，取平方根得范数。其值域 $L^2(\mu)$ 为一维，故有界有限秩算子紧。核测试量
+$$
+               B_\mu(a)=c|k_a(z_0)|^2=
+                        c c_\alpha\frac{\delta(a)^p}{|1-\langle z_0,a\rangle|^{2p}}.
+$$
+因 $|1-\langle z_0,a\rangle|\ge1-|z_0|>0$ 且 $p>0$，可见 $|a|\to1$ 时 $B_\mu(a)\to0$。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+**155.2** 判据中质量比例与 $\delta(a)^{\beta-\alpha}$ 可比。$\alpha=1,\beta=-1/2$ 时指数 $-3/2<0$，边界比例发散，嵌入不有界当然不紧。$\beta=1$ 时指数零，比例有界但不趋于零，所以嵌入有界而不紧。$\beta=3$ 时指数 $2>0$，比例有界并在边界趋零；嵌入有界且紧。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+**155.3** 对多项式 $P$，由再生性 $\langle P,k_a\rangle=P(a)/\sqrt{K_\alpha(a,a)}$，分子有界，分母 $=\sqrt{c_\alpha}\delta(a)^{-p/2}$ 在边界增长至无穷，故内积趋零。任给 $f$ 和 $\epsilon>0$，取多项式 $P$ 使 $\|f-P\|<\epsilon$；因为 $\|k_a\|=1$，有 $|\langle f,k_a\rangle-\langle P,k_a\rangle|\le\epsilon$，再令 $a$ 趋边界、$\epsilon\downarrow0$ 得弱收敛。归一化核的范数恒为 $1$，所以不可能范数收敛到零。紧算子必须将这种有界弱零序列映为范数零序列，而核在小球中保持足够质量；这同时提供定理 155.2 必要性的检测量。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+**155.4** 设 $z\in D(a,r)$，由 (154.6) 有 $\delta(z)\le C_r\delta(a)$。当 $|a|$ 充分接近 $1$，右侧小于 $1-R_0^2$，故 $|z|>R_0$，小球与测度支撑不交，从而质量为零，满足 (155.3)。独立地，若 $f_j$ 为有界弱零序列，则在闭球 $|z|\le R_0$ 上一致趋零，因此 $\int|f_j|^2d\mu\le\mu(\mathbb B^n)\sup_{|z|\le R_0}|f_j(z)|^2\to0$。嵌入有界由点评价紧集上一致估计得到；任意有界序列可取弱收敛子列，再对其差于弱极限使用上述性质，故像有范数收敛子列，嵌入紧。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+**155.5** 归一化核在 $D(a_j,r)$ 上满足 $|k_{a_j}|^2\ge c_r\delta(a_j)^{-p}$。故
+$$
+                         \|J_\mu k_{a_j}\|^2
+                             \ge c_r\delta(a_j)^{-p}\mu(D(a_j,r))
+                             \ge c_rc>0.
+$$
+另一方面 $k_{a_j}$ 弱趋零，且嵌入已知有界。若它紧，则像的范数必须趋零，与此严格正下界矛盾。所以该嵌入不紧；无须计算任何特定函数的测度积分。
+
+</div>
+
+[返回第一百五十五章习题](155_bergman_carleson_measures_and_compact_embeddings.md#习题)
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+**156.1** 因 $\mu$ 正，(156.2) 右端在交换 $f,g$ 后变为原式共轭，所以 $\langle T_\mu f,g\rangle=\overline{\langle T_\mu g,f\rangle}$，即有界自伴随；代 $g=f$ 得 $\langle T_\mu f,f\rangle=\int|f|^2d\mu\ge0$，为非负算子。若它有界，则 $\int|f|^2d\mu\le\|T_\mu\|\|f\|_\alpha^2$，得到 Carleson 条件。反之 Carleson 条件使 $J_\mu$ 有界，$T_\mu=J_\mu^*J_\mu$ 有界且给 (156.2)。正算子的范数等于单位向量二次型上确界，故 $\|T_\mu\|$ 精确等于最佳 Carleson 积分常数。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+**156.2** 若 $J_\mu f=0$，则 $T_\mu f=0$；反之若 $T_\mu f=0$，由 $\|J_\mu f\|^2=\langle T_\mu f,f\rangle=0$，也有 $J_\mu f=0$。若 $J_\mu$ 紧，则 $J_\mu^*$ 有界，与紧算子复合得 $T_\mu$ 紧。反向若 $T_\mu$ 紧，对任何有界弱零序列 $f_j$，有 $\|T_\mu f_j\|\to0$。关键估计为
+$$
+                     \|J_\mu f_j\|^2=\langle T_\mu f_j,f_j\rangle
+                                  \le\|T_\mu f_j\|\sup_j\|f_j\|\longrightarrow0 .
+$$
+对任意有界序列，先取弱收敛子列（Hilbert 空间单位球弱序列紧），再减其弱极限，得像序列有范数收敛子列。故 $J_\mu$ 紧。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+**156.3** 无权单位圆盘核 $K(a,b)=\pi^{-1}(1-a\bar b)^{-2}$。$T_\mu f=c f(b)K(\cdot,b)$，唯一非零特征值为 $cK(b,b)=c/(\pi(1-|b|^2)^2)$，迹等于该值。归一化核 $k_a(z)=\pi^{-1/2}(1-|a|^2)(1-z\bar a)^{-2}$，所以
+$$
+                       \widetilde T_\mu(a)=c|k_a(b)|^2
+                          =\frac{c}{\pi}\frac{(1-|a|^2)^2}{|1-b\bar a|^4}.
+$$
+当 $c=0$ 时算子为零，不存在非零特征值；题设的正点质量情形为 $c>0$。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+**156.4** 依核对角公式，迹类条件 (156.5) 为
+$\int_{\mathbb B^n}(1-|z|^2)^{\beta-p}dV(z)<\infty$，
+取 $t=|z|^2$ 后等价于 $\int_0^1t^{n-1}(1-t)^{\beta-p}dt<\infty$。在 $t=0$ 处指数 $n-1\ge0$，总可积；在 $t=1$ 处可积恰当且仅当 $\beta-p>-1$，即 $\beta-\alpha>n$。第 155.4 节给有界性 $\beta\ge\alpha$、紧性 $\beta>\alpha$；迹类要求严格更强，等号 $\beta-\alpha=n$ 时积分对数发散。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+**156.5** 恒等算子 $\widetilde I(a)=\|k_a\|^2=1$。而
+$$
+                         \int d\tau(a)
+                              =c_\alpha\int_{\mathbb B^n}
+                                         \delta(a)^{-p+\alpha}dV(a)
+                              =c_\alpha\int_{\mathbb B^n}
+                                             \delta(a)^{-n-1}dV(a)=\infty
+$$
+（靠近球面积分发散）。对于 $P_b$，其 Berezin 变换为 $\langle P_b k_a,k_a\rangle=|\langle k_a,k_b\rangle|^2$；由 (156.6) 用 $f=k_b$，积分等于 $\|k_b\|^2=1$。它与秩一正交投影的迹为 $1$ 一致。
+
+</div>
+
+[返回第一百五十六章习题](156_positive_bergman_toeplitz_and_trace_criteria.md#习题)
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+**157.1** 若 $\nu\ne\gamma$，取 $j$ 使 $\nu_j-\gamma_j\ne0$，旋转第 $j$ 个坐标 $z_j\mapsto e^{i\theta}z_j$。测度不变，积分 $I_{\nu,\gamma}=\int z^\nu\overline{z^\gamma}d\mu$ 等于 $e^{i(\nu_j-\gamma_j)\theta}I_{\nu,\gamma}$。取使相位不为 $1$ 的 $\theta$ 即迫使它为零。在各对角项，利用 $z=\sqrt t\,\xi$ 得 $\int |z^\nu|^2d\mu=b_\nu\int t^{|\nu|}d\rho(t)$。原加权测度同样分离为球面概率和径向密度 $\pi^n t^{n-1}(1-t)^\alpha/\Gamma(n)$，所以范数平方为 $b_\nu\pi^n B(|\nu|+n,\alpha+1)/\Gamma(n)$。相除即给 (157.2)，只依总次数。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+**157.2** (157.5) 给 $\lambda_k=\Gamma(3)\Gamma(k+3)/(\Gamma(1)\Gamma(k+5))=2/((k+3)(k+4))$，重数 $N_k=\binom{k+1}{1}=k+1$。该序列有界、趋零，故有界且紧。迹求和 $\sum_k(k+1)\lambda_k$ 与 $\sum_{k\ge1}1/k$ 可比，发散，故不是迹类；Hilbert–Schmidt 求和 $\sum_k(k+1)\lambda_k^2$ 与 $\sum_{k\ge1}1/k^3$ 可比，收敛，故属于 Hilbert–Schmidt 类。也与 $s(\beta-\alpha)>n$ 在 $s=1,2$ 两种值下分别失败、成立相符。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+**157.3** $\beta-\alpha=1$，维数 $n=3$，故条件为 $s>3$。当 $s=3$，$\lambda_k\asymp k^{-1}$ 且 $N_k=\binom{k+2}{2}\asymp k^2$，因此 $\sum N_k\lambda_k^3$ 与 $\sum 1/k$ 可比并发散，临界值不属于 $\mathcal S_3$。对任意 $0<s<3$ 也发散；对 $s>3$ 收敛。由于权重差为正，算子虽紧却不属于较小指数的 Schatten 类。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+**157.4** 由 (157.5)，$\lambda_k=\Gamma(4)\Gamma(k+3)/(\Gamma(2)\Gamma(k+5))=6/((k+3)(k+4))$，次数重数为一。迹为收敛级数
+$$
+                 \sum_{k=0}^\infty 6\left(\frac1{k+3}-\frac1{k+4}\right)
+                                       =6\cdot\frac13=2.
+$$
+公式 (157.8) 给 $\Gamma(1+1+1)\Gamma(3-1-1)/(\Gamma(1+1)\Gamma(3-1))=2\cdot1/(1\cdot1)=2$，一致。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+**157.5** 原点单位点质量满足 $\int t^0d\rho=1$，而对每个 $k>0$ 的矩为零。由 (157.2)，
+$$
+                     \lambda_0=\frac{\Gamma(n)}{\pi^n B(n,\alpha+1)}
+                           =\frac{\Gamma(n+\alpha+1)}{\pi^n\Gamma(\alpha+1)}
+                           =c_\alpha,\qquad\lambda_k=0\ (k>0).
+$$
+零次空间仅一维，非零谱只有 $c_\alpha$，所以秩一，迹为 $c_\alpha$。第 156 章迹公式独立给 $\int K(z,z)d\delta_0(z)=K(0,0)=c_\alpha$，一致。
+
+</div>
+
+[返回第一百五十七章习题](157_radial_toeplitz_spectra_and_schatten_thresholds.md#习题)
+
+## 第一百五十八章
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+**158.1** 对 $f\in\mathcal H$，$M_\phi f=PM_\phi f+(I-P)M_\phi f$ 两部分正交，所以
+$$
+                 \langle H_\phi^*H_\phi f,f\rangle
+                    =\|\phi f\|^2-\|T_\phi f\|^2
+                    =\langle (T_{|\phi|^2}-T_\phi^*T_\phi)f,f\rangle .
+$$
+两算子自伴随，由极化恒等式得 (158.3)。当 $\phi=z_j$ 全纯有界，$H_{z_j}=0$，故 $T_{|z_j|^2}=T_{z_j}^*T_{z_j}$。又 $T_{\bar z_j}=T_{z_j}^*$；对 $\phi=\bar z_j$ 应用同一公式，得 $H_{\bar z_j}^*H_{\bar z_j}=T_{z_j}^*T_{z_j}-T_{z_j}T_{z_j}^*$，即 (158.4)。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+**158.2** $p=2,\nu_1=k$，故由 (158.6)，$\ell_{k,1}=1/((k+1)(k+2))$。Hilbert–Schmidt 范数平方为奇异值平方之和，
+$$
+                        \|H_{\bar z}\|_{\mathcal S_2}^2
+                         =\sum_{k=0}^\infty\frac1{(k+1)(k+2)}
+                         =\sum_{k=0}^\infty\left(\frac1{k+1}-\frac1{k+2}\right)=1.
+$$
+但迹类需要奇异值本身可和，而 $\sqrt{\ell_{k,1}}\asymp(k+1)^{-1}$，其和发散。因此 $H_{\bar z}\in\mathcal S_2$ 但不属于 $\mathcal S_1$。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+**158.3** $p=3$。对 $\nu=(0,k)$，分子 $p+k-1-\nu_1=k+2$，所以 $\ell_{(0,k),1}=1/(k+3)\asymp k^{-1}$。对 $\nu=(k,0)$，分子为 $2$，所以 $\ell_{(k,0),1}=2/((k+3)(k+2))\asymp k^{-2}$。前者的第一坐标指数为零，两个乘法范数项之间缺少主要抵消；后者退化为所有次数在第一坐标上的一元型情形，抵消更强。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+**158.4** 复维 $n=3\ge2$，由 (158.8) 只有 $s>6$ 才属于 $\mathcal S_s$。故不属于 $\mathcal S_2$ 或 $\mathcal S_6$，但属于 $\mathcal S_7$。临界 $s=6$ 时，每个总次数层中至少有 $c k^{2}$ 个指标满足 $\ell_{\nu,j}\ge c'/k$，因而其奇异值六次幂之和至少为常数倍 $k^2 k^{-3}=k^{-1}$，由调和级数发散；严格大于 $6$ 才收敛。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+**158.5** 合并算子记为 $Hf=(H_{\bar z_1}f,\ldots,H_{\bar z_n}f)$，则 $H^*H=\sum_jH_{\bar z_j}^*H_{\bar z_j}$，各项在同一单项式基对角。对总次数 $k$，$\sum_j\nu_j=k$，故特征值和为
+$$
+                             \frac{k+n}{p+k}-\frac{k}{p+k-1}
+                                    =\frac{n}{p+k}-\frac{k}{(p+k)(p+k-1)}.
+$$
+这就是第 158.4 节公式。当 $n=2$，特征值为正且与 $k^{-1}$ 可比，总次数重数为 $k+1$，故奇异值的 $s$ 次幂求和等价于 $\sum_{k\ge1} k^{1-s/2}$，收敛当且仅当 $1-s/2<-1$，即 $s>4$。
+
+</div>
+
+[返回第一百五十八章习题](158_bergman_coordinate_hankel_and_schatten_thresholds.md#习题)
+
+## 第一百五十九章
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+**159.1** 对 $\mathcal H$ 中的向量 $u$，在两乘法算子间插入单位分解，得
+$$
+ (I-P)M_fM_gu=(I-P)M_fPM_gu+(I-P)M_f(I-P)M_gu
+             =H_fT_gu+(I-P)M_fH_gu .
+$$
+另有 $T_{fg}u=PM_fPM_gu+PM_f(I-P)M_gu=T_fT_gu+H_{\bar f}^*H_gu$，因为 $H_{\bar f}^*=PM_f|_{\mathcal H^\perp}$。移项得 $T_fT_g-T_{fg}=-H_{\bar f}^*H_g$。负号来自这里的移项，而不是 Hankel 定义中任意的符号选择。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+**159.2** 全纯坐标和常数的 Hankel 算子为零，反全纯坐标的 Hankel 算子由第 158 章为紧。若 $H_f,H_g$ 紧，由 (159.1) 第一式的两项均为有界算子与紧算子的复合，故 $H_{fg}$ 紧。再利用 $H$ 对符号的线性，有限坐标多项式的 Hankel 算子都紧。Stone–Weierstrass 定理给这些多项式在球面闭包的连续复值函数上关于一致范数稠密；因为 $\|H_f-H_g\|\le\|f-g\|_\infty$，一致逼近给算子范数极限，而紧算子的范数极限仍紧，完成推广。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+**159.3** $f$ 连续且在球面为零，故由 (159.4) $T_f$ 紧。它不是零算子，例如 $\langle T_f1,1\rangle=\int(1-|z|^2)dV_\alpha(z)>0$。作为正测度 Toeplitz，它对应 $\beta=\alpha+1$，由 (157.5) 得
+$$
+                         \lambda_k=\frac{\Gamma(\alpha+2)}{\Gamma(\alpha+1)}
+                                       \frac{\Gamma(k+n+\alpha+1)}
+                                            {\Gamma(k+n+\alpha+2)}
+                                  =\frac{\alpha+1}{k+n+\alpha+1}>0 .
+$$
+该序列趋零，提供紧性的独立谱证明。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+**159.4** 若 $n=1$，球面上 $|z_1|^2\equiv1$，故 (159.5) 和定理 159.1 给 $\|T_f\|_{\mathrm e}=1,\ \sigma_{\mathrm e}(T_f)=\{1\}$。若 $n\ge2$，对于任意 $s\in[0,1]$，可取 $z=(\sqrt{s},\sqrt{1-s},0,\ldots,0)$，它在球面上且 $|z_1|^2=s$，故边界像为 $[0,1]$，最大模仍是 $1$。因此 $\|T_f\|_{\mathrm e}=1,\ \sigma_{\mathrm e}(T_f)=[0,1]$。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+**159.5** 因 $fg-1$ 在球面上为零，(159.4) 给 $T_{fg}-I$ 紧；由 (159.1) 与连续符号 Hankel 紧性，$T_fT_g-T_{fg}$、$T_gT_f-T_{gf}$ 均紧，所以 $T_fT_g-I$、$T_gT_f-I$ 均紧，$T_g$ 是模紧算子的参数逆。这仅给 Atkinson 意义下 Fredholm 性，不强制核与余核都为零。例如一元圆盘上 $f=z,g=\bar z$，边界 $fg=1$；但 $T_z$ 是乘以 $z$，其像函数在原点均为零，所以常数 $1$ 不在像中，算子并非可逆。
+
+</div>
+
+[返回第一百五十九章习题](159_continuous_toeplitz_symbols_and_essential_spectrum.md#习题)
+
+## 第一百六十章
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+**160.1** 由 (160.2)，像测度是 $\|h\|_\beta^2\delta_a$，这里 $\delta_a$ 表示点 $a$ 的 Dirac 测度，因为 $a\in E$ 时整个球都在 $\varphi^{-1}(E)$ 中，否则逆像为空。$Wf=f(a)h$，当 $h\ne0$ 时像空间为一维的 $\mathbb C h$（常数测试表明像非零），故紧。由
+$$
+ |f(a)|\le \|f\|_\alpha\sqrt{K_\alpha(a,a)}
+$$
+且归一化核 $k_a^\alpha$ 达到等号，得到 $\|W\|=\|h\|_\beta\sqrt{K_\alpha(a,a)}$。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+**160.2** 有界或紧都要求常数 $1$ 的像 $h$ 属于目标空间 $A^2_\beta$。若该条件成立，则 (160.2) 是有限测度且集中在紧内部闭球 $|w|\le R$ 上，由定理 155.2 它是消失 Carleson 测度。定理 160.1 给 $W$ 紧，当然也有界。亦可用点评价估计得 $\|W\|\le\|h\|_\beta\sup_{|w|\le R}\sqrt{K_\alpha(w,w)}$，再用有界弱零序列在该球上的一致收敛证明紧性。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+**160.3** 像测度是 $dV_\beta$，而 (154.3 节) 小球体积与 $\delta(a)^{n+1+\beta}$ 可比。因此 (160.4) 中的比值与 $\delta(a)^{\beta-\alpha}$ 可比。当 $\beta=\alpha$，比值上下有正常数界，得到有界但不紧；$\beta>\alpha$ 时比值有界且趋零，得到紧；$\beta<\alpha$ 时比值在边界无界，否定有界性，故也不能是紧算子。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+**160.4** 因 $\phi_a$ 反身，由代换 $w=\phi_a(z)$，
+$$
+ \|C_{\phi_a}f\|_\alpha^2
+ =\int |f(w)|^2\frac{(1-|a|^2)^p}{|1-\langle w,a\rangle|^{2p}}\,dV_\alpha(w)
+ \le \left(\frac{1+|a|}{1-|a|}\right)^p\|f\|_\alpha^2.
+$$
+最后一步用了 $|1-\langle w,a\rangle|\ge1-|a|$ 及 $1-|a|^2=(1-|a|)(1+|a|)$。开平方得所求上界。$C_{\phi_a}$ 有有界逆自身，$U_a$ 有有界逆 $U_a^*$（定理 160.2），故两者都不紧，否则与逆复合会使无限维空间恒等算子紧。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+**160.5** 此时 $n=2,\ p=3$。因 $\Gamma(k+3)=(k+2)!$，(160.8) 变为
+$$
+ \frac{4^k k!(k+2)!}{(2k+2)!}
+ =\frac{4^k}{\binom{2k}{k}}\frac{(k+1)(k+2)}{(2k+1)(2k+2)}
+ \sim \frac{\sqrt{\pi k}}4 .
+$$
+有理因子极限 $1/4$，中央二项式渐近给剩下的平方根增长。它是范数**平方**比，实际范数比以 $k^{1/4}$ 的阶增长。这已经说明这些测试函数上没有统一有界常数。
+
+</div>
+
+[返回第一百六十章习题](160_bergman_weighted_composition_and_pullback_measures.md#习题)
+
+## 第一百六十一章
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+**161.1** 内积对第一变量线性，所以第二变量中的标量 $\overline{h(z)}$ 产生外面的 $h(z)$：
+$$
+ \langle f,W^*K_z^\beta\rangle_\alpha
+ =h(z)f(\varphi(z))
+ =\langle f,\overline{h(z)}K_{\varphi(z)}^\alpha\rangle_\alpha.
+$$
+由任意 $f$ 测试得到向量等式。再将左侧核向量归一化，利用 $\|K_w^\gamma\|^2=K_\gamma(w,w)$，即
+$$
+ \|W^*k_z^\beta\|_\alpha^2
+ =|h(z)|^2\frac{K_\alpha(\varphi(z),\varphi(z))}{K_\beta(z,z)}.
+$$
+第 154 章核对角公式将它变为 (161.2)。由于 $k_z^\beta$ 为单位向量，若 $W$ 有界，上式至多 $\|W^*\|^2=\|W\|^2$，因而统一有界。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+**161.2** 本例 $W$ 是恒等，标准单项式基每项的像范数平方均为 $1$，所以 Hilbert–Schmidt 级数发散。积分判据也同样给
+$$
+ \int_{\mathbb B^n}K_\alpha(z,z)\,dV_\alpha(z)
+ =c_\alpha\int_{\mathbb B^n}(1-|z|^2)^{-n-1}\,dV(z)=\infty,
+$$
+因为在靠近球面的区域径向积分具有 $\int^{1}(1-r^2)^{-n-1}dr$ 的发散性。由 (161.3) 核比恒为 $1$，故 $\|W\|_{\mathrm e}\ge1$；取零紧算子给上界 $\|W\|=1$，因此本质范数恰为 $1$。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+**161.3** (161.4) 核对角不依赖积分变量，得到
+$$
+ I=K_\alpha(a,a)\int|h(z)|^2dV_\beta(z)
+   =K_\alpha(a,a)\|h\|_\beta^2<\infty.
+$$
+故 Hilbert–Schmidt 范数为 $\sqrt{K_\alpha(a,a)}\|h\|_\beta$，与 (160.5) 的算子范数相同。这是一个秩至多一的算子，至多只有一个非零奇异值；即使 $h=0$ 两个范数也都为零。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+**161.4** 第 161.3 节给 $\|W\|=1$，因为所有特征值至多 $1$ 且常数特征值为 $1$。三个坐标的收缩率为 $1/2,1/3,0$，全都小于一，所以紧，并且
+$$
+ \|W\|_{\mathcal S_2}^2
+  =\frac{1}{(1-1/4)(1-1/9)(1-0)}=\frac32 .
+$$
+对任意 $s>0$，其奇异值的 $s$ 次方和为 $(1-2^{-s})^{-1}(1-3^{-s})^{-1}$，有限，故属于每个 $\mathcal S_s$。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+**161.5** 单项式对角展开给特征值 $2^{-(\nu_2+\cdots+\nu_n)}$（$n=1$ 时空和为零），均在 $[0,1]$，常数给范数 $1$。第一坐标的无限多个标准单项式均为不动向量，所以不紧。取 $z=t\mathbf e_1$、$t\uparrow1$，映射在这些点上为恒等；因同权重，(161.3) 的核比等于 $1$，得到本质范数至少为 $1$。它又不超过算子范数 $1$，故恰为 $1$。
+
+</div>
+
+[返回第一百六十一章习题](161_composition_hilbert_schmidt_and_kernel_adjoints.md#习题)
+
+## 第一百六十二章
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+**162.1** 对紧集 $K\subset\mathbb D$，存在 $R<1$ 使 $|y|\le R$ 于 $K$，所以 $F^{-1}(K)$ 为闭集且包含于 $|z|\le R^{1/m}<1$，从而紧，映射适当。$J_F(z)=mz^{m-1}$ 不恒零，唯一临界点为 $0$，其像即临界值集合 $B=\{0\}$，是由 $y=0$ 定义的真解析超曲面。每个非零圆盘内的 $y$ 有恰好 $m$ 个不同的 $m$ 次根，都在圆盘内，故次数 $d=m$；纤维 $F^{-1}(\{0\})$ 只有一个点。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+**162.2** 每一局部定义函数是非恒零全纯函数；若其零集含开集，恒等原理将使其恒为零，矛盾。所以 $B$ 无内部。在任意局部定义邻域内选凸球 $Q$，对于两点 $u,v\in Q\setminus B$，连接它们的复仿射直线上，定义函数不恒零（例如在 $u$ 非零），故零点离散。$Q$ 与该直线的交为凸圆盘；连接两点的内线段可绕开其上有限个零点，得到圆盘去零集内道路。由于连通欧氏开域本身道路连通，沿原来连接两端的道路取有限相交小凸球，每个相邻交集取一不在 $B$ 的点（交集开且 $B$ 无内部），逐段应用刚才的局部道路并拼接即得。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+**162.3** 局部双全纯保证每个纤维点为该纤维的孤立点；适当性保证纤维紧。若紧纤维有无限多个点，就可取不同点的序列并提取收敛子列，极限仍在纤维中，它便不是孤立点，矛盾。故纤维有限。对各纤维点选不相交反函数邻域，若任意缩小目标邻域仍有额外原像，则可取 $y_j\to y_0$、$F(x_j)=y_j$，而 $x_j$ 均不在已选邻域内。值序列及极限构成紧集，适当性给原像子列收敛到 $F^{-1}(y_0)$ 中一点；该点有一个已选开邻域，子列最终进入其中，矛盾。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+**162.4** 复导数矩阵为 $\operatorname{diag}(2z_1,3z_2^2)$，故 $J_F=6z_1z_2^2$。正常值两个坐标均非零时共有 $2\cdot3=6$ 个原像，次数为 $6$。由 Fubini 和圆盘极坐标积分，
+$$
+ \int_{\mathbb D^2}|J_F|^2dV
+  =36\left(\int_{\mathbb D}|z_1|^2dA_1\right)
+      \left(\int_{\mathbb D}|z_2|^4dA_2\right)
+  =36\frac{\pi}{2}\frac{\pi}{3}=6\pi^2 .
+$$
+这恰为覆盖次数乘目标体积。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+**162.5** 原域被积函数为 $m^2|z|^{2mk+2m-2}$，极坐标直接给
+$$
+ 2\pi m^2\int_0^1r^{2m(k+1)-1}dr=\frac{m\pi}{k+1}.
+$$
+而 (162.2) 给 $m\int_{\mathbb D}|y|^{2k}dA(y)=m\pi/(k+1)$，完全一致。乘上 $|J_F|^2$ 后，即使像点有 $m$ 个不同原像，体积公式也没有遗失任何一层。
+
+</div>
+
+[返回第一百六十二章习题](162_finite_branched_holomorphic_coverings_and_degree.md#习题)
+
+## 第一百六十三章
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+**163.1** 设圆盘中心 $0$，在 $0<|z|<R$ 上写 $f=\sum_{\ell\in\mathbb Z}a_\ell z^\ell$。在任意固定小半径 $r$ 上由 Laurent 展开的绝对一致收敛及角向 Parseval 等式，
+$$
+ \frac1{2\pi}\int_0^{2\pi}|f(re^{i\theta})|^2d\theta
+  =\sum_{\ell\in\mathbb Z}|a_\ell|^2r^{2\ell}.
+$$
+若 $a_{-m}\ne0$，$m\ge1$，则对 $0<r<\rho<R$ 作极坐标径向积分时下界至少为 $2\pi|a_{-m}|^2\int_0^\rho r^{1-2m}dr=\infty$。这与平方可积矛盾，特别 $m=1$ 时该积分是对数发散。所有负次项均消失，所得 Taylor 级数在整个圆盘解析，即为唯一延拓。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+**163.2** 对 $g\in A^2(\Omega')$，(162.2) 第二式给
+$$
+ \|Ug\|_\Omega^2=d^{-1}\int_\Omega|J_F|^2|g\circ F|^2dV
+ =\|g\|_{\Omega'}^2.
+$$
+因此 $U$ 为等距且范数为 $1$（原空间非零时；若原空间为零，范数为 $0$）。其像闭，因为像中的 Cauchy 序列对应原空间中的 Cauchy 序列，而原空间完备。对正常值 $y$，
+$$
+ VUg(y)=\frac1d\sum_j J_{G_j}(y)J_F(G_j(y))g(F(G_j(y)))=g(y)
+$$
+因各项链式法则乘积都为 $1$。延拓后的两函数全纯且在稠密开集一致，所以在全域相等。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+**163.3** $m=3$ 时，$Ue_k=e_{3k+2}$。由于正交基系数的内积关系，$U^*e_\ell=e_k$ 当 $\ell=3k+2$，否则 $U^*e_\ell=0$。依次为 $U^*e_0=0,\ U^*e_1=0,\ U^*e_2=e_0,\ U^*e_3=0,\ U^*e_4=0,\ U^*e_5=e_1$。非零情形恰是 $\ell\equiv2\pmod3$，相应的 $k=(\ell-2)/3$。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+**163.4** 多圆盘标准单项式为 $e_\nu(z)=\prod_j\sqrt{(\nu_j+1)/\pi}\,z_j^{\nu_j}$。由 (162.3)，$d=\prod_jm_j$，所以
+$$
+ Ue_\nu(z)=\prod_j\sqrt{\frac{m_j(\nu_j+1)}{\pi}}\,
+                           z_j^{m_j\nu_j+m_j-1}.
+$$
+这就是指标 $\ell_j=m_j\nu_j+m_j-1$ 的标准单项式。故像空间由所有逐坐标满足 $\ell_j\equiv m_j-1\pmod{m_j}$ 的标准单项式闭张成。逐坐标求和得到
+$$
+  K_{\operatorname{ran}U}(z,x)
+   =\prod_{j=1}^n \frac{m_j(z_j\bar x_j)^{m_j-1}}
+                       {\pi(1-(z_j\bar x_j)^{m_j})^2},
+$$
+也与 (163.6) 中的 Jacobian 乘积和次数归一一致。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+**163.5** 局部逆分支为 $G_1(y)=\xi$、$G_2(y)=-\xi$，导数分别为 $1/(2\xi)$ 和 $-1/(2\xi)$。因而
+$$
+ \begin{aligned}
+ \sum_j J_{G_j}(y)K_{\mathbb D}(G_j(y),x)
+ &=\frac1{2\pi\xi}
+     \left(\frac1{(1-\xi\bar x)^2}-\frac1{(1+\xi\bar x)^2}\right)\\
+ &=\frac{2\bar x}{\pi(1-y\bar x^2)^2}
+   =\overline{2x}\,K_{\mathbb D}(y,x^2).
+ \end{aligned}
+$$
+所得不依赖 $\xi$ 的选择，恰是 (163.5) 右侧；$y\to0$ 时趋于 $2\bar x/\pi$。两局部逆导数单独可能在 $\xi\to0$ 时发散，但其带核求和的奇异部分已经抵消。
+
+</div>
+
+[返回第一百六十三章习题](163_bergman_kernels_under_finite_proper_maps.md#习题)
+
+## 第一百六十四章
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+**164.1** 由 (164.1) 得
+$$
+ \delta(e_1\wedge e_2\wedge e_3)
+ =f_1e_2\wedge e_3-f_2e_1\wedge e_3+f_3e_1\wedge e_2.
+$$
+再作用一次，得到
+$$
+ f_1(f_2e_3-f_3e_2)-f_2(f_1e_3-f_3e_1)
+       +f_3(f_1e_2-f_2e_1)=0.
+$$
+各基向量的两个系数符号相反，而环交换，所以抵消。这个逐项计算展示了一般 $\delta^2=0$ 所依赖的交换性和外代数符号。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+**164.2** 取 $b=e_1+e_2$，则 $\delta b=z+(1-z)=1$，所以 $S\xi=(e_1+e_2)\wedge\xi$。由 (164.2)，$\delta S\xi=\xi-(e_1+e_2)\wedge\delta\xi$，即 $\delta S+S\delta=I$。对任意循环 $\xi$ 得 $\xi=\delta S\xi$，故所有同调消失（包括 $H_0$，因为 $1$ 在生成理想中）。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+**164.3** $H_0=R/(z,w)\cong\mathbb C$，因为任意芽减去常数项后属于 $(z,w)$。一阶循环 $ae_1+be_2$ 满足 $za+wb=0$；令 $w=0$，得 $a(z,0)=0$，故 $a=wh$，代回得 $b=-zh$（整环中约去 $w$）。于是循环 $h(we_1-ze_2)$ 均等于 $\delta(-h e_1\wedge e_2)$，故 $H_1=0$。最高次循环若为 $ce_1\wedge e_2$，需 $cz=cw=0$；因 $z\ne0$ 且环为整环，所以 $c=0$，$H_2=0$。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+**164.4** 令一阶向量为 $ae_1+be_2$，则循环条件 $z(a+b)=0$ 给 $b=-a$，故循环模为 $R(e_1-e_2)$；边界是 $\delta(ce_1\wedge e_2)=cz(e_2-e_1)$，故 $H_1\cong R/(z)$。最高次数 $\delta(ce_1\wedge e_2)=0$ 强制 $cz=0$，因而 $c=0$，$H_2=0$。若只用一个方程 $z$，则 $H_0=R/(z)$ 同样成立，但一阶同调为零（乘以非零元 $z$ 单射）。所以重复方程没有改变零集和零次商环，却改变了这一复形的正次数同调。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+**164.5** 由 $\delta(ae_1+be_2)=z(za+wb)=0$，在整环中约去 $z$，令 $w=0$ 得 $a(z,0)=0$，故 $a=wh$，再代入得 $b=-zh$。循环模为 $R(we_1-ze_2)$。由于 $\delta(e_1\wedge e_2)=z^2e_2-zwe_1=-z(we_1-ze_2)$，边界是其中系数属于 $(z)$ 的元素，所以 $H_1\cong R/(z)$。取具体循环 $we_1-ze_2$，若它为边界，就存在芽 $c$ 满足 $1=-zc$（通过比较系数并在整环内约去非零元），代入原点矛盾。因此它不是边界。
+
+</div>
+
+[返回第一百六十四章习题](164_holomorphic_koszul_complex_and_local_exactness.md#习题)
+
+## 第一百六十五章
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+**165.1** 先由 (165.1) 得 $f_1h_1+f_2h_2=1$，并对其取 $\bar\partial$ 得 $f_1\bar\partial h_1+f_2\bar\partial h_2=0$。设 $\eta=h_1\bar\partial h_2-h_2\bar\partial h_1$，由第一式和第二式计算
+$$
+ -f_2\eta=\bar\partial h_1,\qquad
+ f_1\eta=\bar\partial h_2.
+$$
+若 $\bar\partial v=\eta$，修正 $g_1=h_1+f_2v,\ g_2=h_2-f_1v$ 后，$f_1g_1+f_2g_2=f_1h_1+f_2h_2=1$，而 $\bar\partial g_1=\bar\partial h_1+f_2\eta=0$，$\bar\partial g_2=\bar\partial h_2-f_1\eta=0$。这验证在所给修正下两条性质确实同时成立。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+**165.2** 此时 $n=2,m=3,k=0,N=\min(2,3-0-1)=2$。由 (165.5)，$u_0\in C^{1,0},\ u_1\in C^{2,1},\ u_2\in C^{3,2}$，且 $\delta u_0=1,\ \delta u_1=\bar\partial u_0,\ \delta u_2=\bar\partial u_1$。最高形式次数给 $\bar\partial u_2=0$。第一次求解得到 $v_2\in C^{3,1}$ 满足 $\bar\partial v_2=u_2$，所以 $u'_1=u_1-\delta v_2$ 是 $\bar\partial$ 闭的，且 $\delta u'_1=\bar\partial u_0$。第二次求解得到 $v_1\in C^{2,0}$ 满足 $\bar\partial v_1=u'_1$。最后 $u'_0=u_0-\delta v_1$，有
+$$
+ \bar\partial u'_0=\bar\partial u_0-\delta u'_1=0,
+ \qquad \delta u'_0=\delta u_0=1.
+$$
+所以 $u'_0$ 的三个全纯系数给全纯 Bezout 解。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+**165.3** 令 $b=\sum_jg_je_j$、$\xi=\sum_ja_je_j$，则 $\delta b=1,\ \delta\xi=0$。所以 $\delta(b\wedge\xi)=\delta b\wedge\xi-b\wedge\delta\xi=\xi$。具体的二次截面为
+$$
+ b\wedge\xi=\sum_{i<j}(g_i a_j-g_j a_i)e_i\wedge e_j.
+$$
+其系数均全纯，故这确是由全纯系数组合 Koszul 基本关系得到的边界。事实上有了全纯 Bezout 向量以后，(164.5) 的收缩同伦就能统一处理所有正次数，不必针对每个循环重新求解 $\bar\partial$。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+**165.4** 取 $h_j=\bar z_j/\sum_i |z_i|^2$，在穿孔球上分母始终正，$h_j$ 光滑且 $\sum_j z_jh_j=1$。假若另有全域全纯 $g_j$ 解，则用 $n\ge2$ 的 Hartogs 延拓把每个 $g_j$ 延拓到球内；恒等式由连续性在原点也成立，可是左侧各项均为零而右侧为 $1$，矛盾。因此这里光滑的收缩同伦存在，却无法获得全域全纯收缩同伦。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+**165.5** 由于 $1-z\ne0$ 在圆盘内，$g_1=1/(1-z),g_2=0$ 给全纯解。若有解的两个系数皆有界，记共同上界为 $M$，取实数 $r\uparrow1$，从等式可得
+$$
+ 1=|(1-r)g_1(r)+(1-r)^2g_2(r)|
+ \le M((1-r)+(1-r)^2)\longrightarrow0,
+$$
+矛盾。所以全纯存在性与具有某种范数上界的全纯解存在性必须区分。
+
+</div>
+
+[返回第一百六十五章习题](165_global_holomorphic_bezout_via_dbar_descents.md#习题)
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+**166.1** 在原点，每个全纯芽模掉 $(z^3)$ 后只剩次数小于三的 Taylor 多项式，故基为 $1,\varepsilon,\varepsilon^2$（$\varepsilon$ 是 $z$ 的类），乘法为通常多项式乘法再把次数 $\ge3$ 的项删去。特别地 $\varepsilon^2\ne0,\ \varepsilon^3=0$。在任一 $a\ne0$ 的点处，$z$ 是芽环的单位，$z^3$ 也为单位，所以理想等于全芽环，商模为零。故该层支撑恰是原点。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+**166.2** 在原点，关系 $za+wb=0$ 给 $a(z,0)=0$，故 $a=wh$ 后由整环性得 $b=-zh$。在其他点，至少一个坐标不为零并在其邻域可逆，也能唯一写成同一形式：$w\ne0$ 时取 $h=a/w$，$z\ne0$ 时取 $h=-b/z$。因此核层由列 $(w,-z)^{\mathsf T}$ 生成，该列的乘法从 $\mathcal O$ 单射（在每个芽环中至少有一个坐标芽非零）。所以有层正合列
+$$
+ 0\longrightarrow\mathcal O\xrightarrow{(w,-z)^{\mathsf T}}
+    \mathcal O^2\xrightarrow{(z,w)}(z,w)\longrightarrow0.
+$$
+后一个箭头是生成理想层的满射。这给出了理想层的有限展示。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+**166.3** $\mathcal O_U^r\to\mathcal F|_U$ 在芽处满射，所以 $T(e_j)$ 在所指定点 $x$ 的芽均可提升为 $\mathcal O_{U,x}^r$ 元素。选这些芽的局部代表，有限多个邻域取交并根据芽相等再缩小，就可同时提升全部 $T(e_j)$；这些列组成矩阵 $L$。在每个此邻域的点处，$b\in\mathcal O^s$ 的芽属于 $\ker T$ 当且仅当 $L b$ 在 $\mathcal F$ 中的像为零，而由 (166.3) 的正合性，这等价于 $L b=A c$ 对某芽 $c$ 成立。故 $\ker T$ 恰是 $\ker(L,-A)$ 的第一坐标投影像层，这是 (166.4)。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+**166.4** 在原点，商箭头 $\mathbb C\{z\}/(z^3)\to\mathbb C\{z\}/(z^2)$ 把 $a+bz+cz^2$ 送至 $a+bz$，故核为 $(z^2)/(z^3)$，由 $z^2$ 的类生成，按乘法被 $z$ 消去，是同构于 $\mathbb C$ 的芽模。所有非原点处两个商芽均为零，所以核层支撑为原点。$Q_2,Q_3$ 都是主理想商的相干层，由定理 166.2 核层相干；也可由原点邻域上的展示 $\mathcal O\xrightarrow{z}\mathcal O\to(z^2)/(z^3)\to0$ 直接看出。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+**166.5** $\mathcal O_X$ 和 $\mathcal O(E)$ 都相干，故同态 $f\mapsto fs$ 的像层和余核层由定理 166.2 相干。若 $s(x)\ne0$ 对所有 $x$ 成立，在任一局部框架中，指定点附近至少有 $s$ 的一个分量处处不为零。以 $s$ 替换这一分量所对应的基向量，其余基保持，所得矩阵行列式（至多差一个符号）就是这个不为零的分量，故为局部全纯框架。像层在该框架只占第一个自由分量，余核同构于 $\mathcal O^{r-1}$（$r$ 为 $E$ 的秩），于是局部自由。
+
+</div>
+
+[返回第一百六十六章习题](166_coherent_analytic_sheaves_and_local_presentations.md#习题)
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+**167.1** 对任一点 $x\in K$，由相干性选出有限个芽生成元，每个由 Cartan A 可写为有限个全局截面芽的线性组合；取所有这些全局截面的有限并，使它们在 $x$ 生成。由第 166 章，其生成映射的余核相干；余核在 $x$ 的芽为零，并局部有限生成，所以指定点附近可令有限个余核生成截面同时为零，即余核在某邻域上为零。这说明所选全局截面在那里每个芽都生成。由紧性取有限个这样的邻域覆盖 $K$，将各邻域所选全局截面的列表取并，即得所求有限列表。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+**167.2** 由 (167.1)，$\Gamma(X,\mathcal E)\to\Gamma(X,\mathcal F)$ 的像等于连接映射 $\partial:\Gamma(X,\mathcal F)\to H^1(X,\mathcal K)$ 的核。若 $H^1(X,\mathcal K)=0$，则这个核是全部 $\Gamma(X,\mathcal F)$，故映射满射，所有全局 $\mathcal F$ 截面可提升。Cartan B 给该消失性的条件是 $X$ 为 Stein 流形且 $\mathcal K$ 为相干解析层；例如 $\mathcal E,\mathcal F$ 相干而 $\mathcal K$ 为所给映射的核时，由第 166 章的核相干性保证后一项条件。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+**167.3** 无公共零点意味着在每个点附近至少一个 $f_j$ 是全纯单位，故对应理想层是 $\mathcal O_D$。得到正合列
+$$
+ 0\longrightarrow\mathcal K\longrightarrow\mathcal O_D^m
+        \xrightarrow{(f_1,\ldots,f_m)}\mathcal O_D\longrightarrow0 .
+$$
+$\mathcal K$ 相干，由 $D$ 拟凸因而 Stein，Cartan B 和定理 167.1 使全局截面映射满射。提升截面 $1$ 就得到全纯系数 $g_j$ 使 $\sum f_jg_j=1$。若有公共零点 $x$，此等式在 $x$ 的值左侧必为零，右侧却是 $1$；此时理想层在该点的芽是真理想，不能将 $1$ 作为其全局截面提升。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+**167.4** 取 $\mathcal I=(\sin^2(\pi z))$ 和 $\mathcal Q=\mathcal O_{\mathbb C}/\mathcal I$。在整数 $j$ 附近的理想等于 $((z-j)^2)$；令局部商截面由 $(-1)^j+j^2(z-j)$ 代表。在每个整数的互不相交小圆盘上这样定义，非整数点处为零商截面；交集上商层为零，所以给出全局商截面。$\mathcal I$ 相干且 $\mathbb C$ 是 Stein，Cartan B 使 $\Gamma(\mathbb C,\mathcal O)\to\Gamma(\mathbb C,\mathcal Q)$ 满射，因此有整函数 $F$ 提升该截面，即 $F(j)=(-1)^j,\ F'(j)=j^2$。这里赋值只需在每个点的小邻域由一个多项式代表，无需多个远离点的系数具有统一大小界，Cartan B 也没有附加有界性假设。 在本题特定的数据下还可直接核对显式整函数 $F(z)=\cos(\pi z)+z^2\sin(2\pi z)/(2\pi)$ 满足两条插值条件：正弦项在整数处为零，而其导数在那里恰是 $j^2$。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+**167.5** 点列仅向边界点 $1$ 聚集，因而在圆盘内闭且离散。定义理想层 $\mathcal I$ 为局部在所有这些点取零的全纯函数：在远离点列的小邻域内，它为 $\mathcal O$；在只含 $a_j$ 的小邻域内，它由 $z-a_j$ 生成（由局部一元 Taylor 除法）。故它局部主生成，相干。$\mathcal Q=\mathcal O_{\mathbb D}/\mathcal I$ 在点列外为零，在 $a_j$ 处的芽由函数值确定。取两两不相交小圆盘，在各圆盘选常值 $j$ 表示其商截面，并在点列补集用零截面，交集兼容，得全局商截面。由定理 167.1，圆盘是 Stein，商截面可提升为某全纯函数 $F$，即 $F(a_j)=j$。若 $F$ 有界，则 $|F(a_j)|$ 对所有 $j$ 应有统一上界，与 $j\to\infty$ 矛盾。
+
+</div>
+
+[返回第一百六十七章习题](167_cartan_theorems_and_global_analytic_interpolation.md#习题)
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+**168.1** 选局部全纯框架，把 $p$ 写成 $b$ 行矩阵（$b$ 为目标秩）。在给定点由于满射，存在 $b$ 个列组成的方阵 $M$ 行列式非零；由连续性在小邻域内仍非零。对目标向量 $v$，令选定列的坐标是 $M^{-1}v$，其他坐标为零，就给出全纯右逆 $s$，因为 $p(s(v))=v$。任意 $e\in E$ 可以唯一分解为 $(e-s(p(e)))+s(p(e))$，第一项在核丛，且第二项处于右逆的像；若两个项的和为零，施加 $p$ 先得到第二项的参数为零，再得第一项为零。故相应局部直和映射全纯且逐点可逆，逆也全纯。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+**168.2** 因 $p(s_k-s_j)=0$，存在唯一的全纯 $c_{jk}$ 使 $i c_{jk}=s_k-s_j$，局部全纯性由子丛和像间的全纯同构保证。在三重交集上
+$$
+ i(c_{jk}+c_{k\ell}+c_{\ell j})=(s_k-s_j)+(s_\ell-s_k)+(s_j-s_\ell)=0.
+$$
+由 $i$ 单射得余循环条件。若存在全纯 $t_j$ 使 $c_{jk}=t_k-t_j$，将局部分裂修正为 $s'_j=s_j-i t_j$，有 $s'_k-s'_j=i(c_{jk}-t_k+t_j)=0$，所以它们可由层公理拼成全局全纯同态 $s'$，且每个 $p s'_j=I$，故 $p s'=I$。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+**168.3** 令 $A=\ker p$，因满射丛矩阵有局部右逆，核是全纯子丛。取全纯截面层短正合列
+$$
+ 0\to\mathcal O(\operatorname{Hom}(B,A))
+ \to\mathcal O(\operatorname{Hom}(B,E))
+ \to\mathcal O(\operatorname{End}B)\to0.
+$$
+它们局部自由而相干；右端在芽处满射由局部右逆保证，核由 $p$ 的核丛保证。Cartan B 在 Stein 上给第一项的 $H^1=0$，故由长正合列全局截面映射到 $\mathcal O(\operatorname{End}B)$ 的全局截面满射。所以恒等截面 $I_B$ 有全局提升 $s$，即 $ps=I_B$，所得 $s$ 为全纯右逆。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+**168.4** 若该列分裂，就有一个非零全纯丛同态 $s:\mathcal O(1)\to\mathcal O^{\oplus2}$ 作右逆。但此同态由两个 $\mathcal O(-1)$ 的全局全纯截面组成，而 $H^0(\mathbb P^1,\mathcal O(-1))=0$（第 55 章），所以 $s$ 必为零，这与 $ps=I$ 矛盾。因此不全纯分裂，尽管按第 168.1 节总有局部全纯分裂和全局光滑分裂。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+**168.5** 对任意分裂 $s$，差 $s-s_0$ 被 $p$ 消去，故有唯一的全纯 $t:B\to A$ 使 $s=s_0+i t$。反过来每个这样的 $t$ 都满足 $p(s_0+i t)=I$，所以全部分裂是由 $H^0(X,\operatorname{Hom}(B,A))$ 作平移的仿射空间。所给射影直线情形中 $\operatorname{Hom}(B,A)=\mathcal O(3-1)=\mathcal O(2)$，由全局截面维数公式为 $3$；因此这一仿射空间复维数为 $3$。
+
+</div>
+
+[返回第一百六十八章习题](168_holomorphic_vector_bundle_extensions_and_stein_splitting.md#习题)
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+**169.1** 对光滑标量函数 $f$，
+$$
+ \bar\partial_E(s(fb))-s(\bar\partial_B(fb))
+ =(\bar\partial f)s(b)+f\bar\partial_E s(b)
+    -(\bar\partial f)s(b)-f s(\bar\partial_B b)
+ =f i(\eta(b)).
+$$
+由 $i$ 单射，得 $\eta(fb)=f\eta(b)$，故为 Hom 值形式。若 $s'=s+it$，右侧变化为 $\bar\partial_E(it(b))-it(\bar\partial_B b)$。$i$ 全纯，故这是 $i(\bar\partial_A(t(b))-t(\bar\partial_B b))=i((\bar\partial_{\operatorname{Hom}}t)(b))$，于是 $\eta'=\eta+\bar\partial_{\operatorname{Hom}}t$。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+**169.2** 在两端全纯局部框架中，$D_\eta(a,b)=(\bar\partial a+\eta b,\bar\partial b)$。计算
+$$
+ D_{\eta'}(a-tb,b)
+ =(\bar\partial a-(\bar\partial t)b-t\bar\partial b+\eta'b,\bar\partial b)
+ =(\bar\partial a+\eta b-t\bar\partial b,\bar\partial b)
+ =\Phi D_\eta(a,b).
+$$
+所以在相应全纯框架中 $\Phi$ 的矩阵满足通常的全纯条件；它光滑可逆且逆同样交换算子，故是全纯同构。它将 $(a,0)$ 固定，第二分量仍为 $b$，所以和两端的嵌入、投影相容，保持固定端丛恒等。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+**169.3** $\operatorname{Hom}(B,A)=\mathcal O(-2-2)=\mathcal O(-4)$，因此扩张类空间同构于此丛的 $H^{0,1}$，由 (169.4) 维数为 $4-1=3$。取交集坐标 $z=Z_1/Z_0$，用 $U_0$ 的 $\mathcal O(-4)$ 框架表示，基为 $z^{-1},z^{-2},z^{-3}$ 的 Čech 类，因为非负项来自 $U_0$，指数 $\le-4$ 的项来自 $U_1$，正好不能产生中间三个负指数项。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+**169.4** 在两个图上 $\sigma_1=z^{-1}\sigma_0,\ \tau_1=z\tau_0$，所以 $\det(\sigma_1,v)\tau_1=\det(\sigma_0,v)\tau_0$，商映射一致。$\det((1,z),(0,1))=1$、$\det((w,1),(-1,0))=1$，故给定的两个提升确为右逆。因 $\tau_0=z^{-1}\tau_1$，
+$$
+ (s_1-s_0)(\tau_0)=(-z^{-1},0)-(0,1)
+ =(-z^{-1},-1)=-z^{-1}\sigma_0.
+$$
+所以差代表的系数为 $-z^{-1}$。Hom 丛是 $\mathcal O(-2)$，其余边界在 $U_0$ 框架下只能包含指数 $\ge0$ 或 $\le-2$ 的 Laurent 项，不可能有非零的 $z^{-1}$ 项；故代表非零，不是余边界。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+**169.5** 第一组的 Hom 丛为 $\mathcal O(2-3)=\mathcal O(-1)$，故由 (169.4) 扩张类空间维数为零，每个扩张分裂；并且 $H^0(\mathbb P^1,\mathcal O(-1))=0$，所以分裂唯一（仿射维数为零）。第二组的 Hom 丛为 $\mathcal O(-3)$，$H^1$ 维数为 $2$，故存在非分裂扩张，例如任一非零类均给出这样的扩张。若给定扩张已分裂，其全部分裂由 $H^0(\mathbb P^1,\mathcal O(-3))=0$ 平移，仍是唯一分裂（仿射维数为零）。因此扩张类空间的维数与分裂集合（如果非空）的维数是不同的概念。
+
+</div>
+
+[返回第一百六十九章习题](169_dolbeault_extension_classes_and_projective_line_examples.md#习题)
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+**170.1** 若适当，对每个 $0<R<1$ 目标闭圆盘 $\{|w|\le R\}$ 紧，其逆像在原域紧，因而包含在某个 $|z|\le r_R<1$（逆像空时可任选内部半径）。故 $|z|>r_R$ 时必有 $|F(z)|>R$，而 $|F(z)|<1$，于是 $|z|\to1$ 时模长趋于一。反过来，若该极限成立，对任意紧集 $K\subset\mathbb D$，取 $R<1$ 使 $K\subset\{|w|\le R\}$，则逆像包含在某个 $|z|\le r<1$ 中；它由于 $K$ 闭、$F$ 连续为圆盘内闭集，故在这个紧圆盘内闭，因而紧。于是适当。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+**170.2** 分子差可直接展开：
+$$
+ |1-\bar a z|^2-|z-a|^2
+   =1-|a|^2-|z|^2+|a|^2|z|^2=(1-|a|^2)(1-|z|^2).
+$$
+除以 $|1-\bar a z|^2$ 给 (170.3)，故 $b_a$ 把开圆盘映入开圆盘。由商法则
+$$
+ b_a'(z)=\frac{1-|a|^2}{(1-\bar a z)^2};
+$$
+从 $w=(z-a)/(1-\bar a z)$ 解得逆映射 $z=(w+a)/(1+\bar a w)=b_{-a}(w)$。同一恒等式也使此逆映射把圆盘映入圆盘，所以 $b_a$ 为全纯自同构。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+**170.3** 此乘积含一个因子 $b_0=z$ 及两个重复的 $b_a$，故覆盖次数 $d=3$，零点 $0$ 的消失阶为一、零点 $a$ 的消失阶为二（由于 $a\ne0$ 两点不同）。由定理 170.2，$F'$ 零点按重数计为 $d-1=2$。简单零点 $z=0$ 处 $F'(0)=b_a(0)^2=a^2\ne0$，不是临界点；二重零点 $a$ 处 $F'$ 消失阶恰为一，所以它是简单临界点。剩余一个临界点重数必在圆盘内，且不同于这两个点。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+**170.4** 由 (170.6)，圆周上 $F'(z)$ 是 $F(z)/z$ 乘严格正的实函数，故无临界点。正实因子的绕数为零，而 $F(z)$ 沿圆周的绕数由辩值原理为其零点重数之和 $d$；$z$ 的绕数为一。乘除相应闭曲线绕数相加减，故 $F'$ 的绕数为 $d-1$。$F'$ 在闭圆盘邻域全纯且圆周无零，因此辩值原理还给圆盘内零点总重数恰为 $d-1$。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+**170.5** 由于 $a$ 为实数，$F(z)=(z^2-az)/(1-az)$。求导得
+$$
+ F'(z)=\frac{(2z-a)(1-az)+a(z^2-az)}{(1-az)^2}
+ =\frac{-az^2+2z-a}{(1-az)^2}.
+$$
+分子零点是 $(1\pm\sqrt{1-a^2})/a$，相异且相乘等于一。小根为 $a/(1+\sqrt{1-a^2})\in(0,1)$，大根为小根倒数，严格大于一；二者均非分母的零点（例如代入 $z=1/a$ 到分子得 $(1-a^2)/a\ne0$）。故圆盘内恰有一个简单临界点，吻合 $d-1=1$。
+
+</div>
+
+[返回第一百七十章习题](170_proper_disk_maps_and_blaschke_branching.md#习题)
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+**171.1** 先用适当性功能：每个 $|w|\le R<1$ 的目标闭球紧，原像包含于某个 $|z|\le r_R<1$，所以 $|z|\to1$ 时 $|F(z)|\to1$。若 $F$ 连续延拓到闭球，对每个单位向量 $\zeta$ 沿 $z=r\zeta$ 取极限，就有 $|F(\zeta)|=1$。反过来，假设球面模恒为 $1$，若 (171.1) 失败，则有 $z_j$ 满足 $|z_j|\to1$ 而 $|F(z_j)|\le R<1$；取闭球收敛子列得到球面点 $\zeta$，由连续性 $|F(\zeta)|\le R$，矛盾。因此 (171.1) 成立，任意紧集的原像均被限制在紧内部球内且闭，故适当。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+**171.2** 三次多重指标为 $(3,0),(2,1),(1,2),(0,3)$，由 (171.7) 取
+$$
+ F(z_1,z_2)=(z_1^3,\sqrt3\,z_1^2z_2,\sqrt3\,z_1z_2^2,z_2^3).
+$$
+平方模长为 $|z_1|^6+3|z_1|^4|z_2|^2+3|z_1|^2|z_2|^4+|z_2|^6=(|z_1|^2+|z_2|^2)^3$。所以在球内 $|F|=|z|^3<1$，球面 $|F|=1$，由 (171.1) 适当。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+**171.3** 二次单项式共 $\binom{3+2-1}{2}=6$ 个，由 (171.6)，$N\ge6$。可取
+$$
+ V_2(z)=(z_1^2,z_2^2,z_3^2,\sqrt2\,z_1z_2,\sqrt2\,z_1z_3,\sqrt2\,z_2z_3),
+$$
+其平方模为 $(|z_1|^2+|z_2|^2+|z_3|^2)^2$，所以 $N=6$ 可达。若 $N=6$，则按 (171.5)，全部六个系数向量除以相应的标准单项式权重后为 $\mathbb C^6$ 的一组标准正交基，故任意这样的适当二次齐次映射均为 $V_2$ 复合某个目标酉线性变换。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+**171.4** 齐次适当性等价于
+$$
+ |a|^2|z_1|^4+|b|^2|z_1|^2|z_2|^2+|c|^2|z_2|^4
+   =|z_1|^4+2|z_1|^2|z_2|^2+|z_2|^4
+$$
+对所有 $z_1,z_2$ 成立。比较系数，即 $|a|=|c|=1,\ |b|=\sqrt2$，也是充分条件。没有进一步相位条件，因为三个系数向量沿不同的目标坐标轴，天然正交；每个分量乘任意模为一的相位不改变整个范数。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+**171.5** 用 $|z|^2=|z'|^2+|z_n|^2$，
+$$
+ |W|^2=|z'|^2+|z_n|^2|z'|^2+|z_n|^4
+       =|z'|^2+|z_n|^2|z|^2.
+$$
+减去一并整理得到 $1-|W|^2=(1-|z|^2)(1+|z_n|^2)$，所以适当。任取 $t\in\mathbb C$ 满足 $0<|t|<1$，两点 $(0,\ldots,0,t)$ 与 $(0,\ldots,0,-t)$ 不同，而 $W$ 的所有分量除末项外均为零，末项同为 $t^2$。故它不单射；此时目标维数 $2n-1$ 严格大于 $n$（$n\ge2$），不满足 Alexander 同维定理的假设，因此并不矛盾。
+
+</div>
+
+[返回第一百七十一章习题](171_proper_ball_maps_and_homogeneous_rank_rigidity.md#习题)
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+**172.1** 用微积分基本定理，
+$$
+ q(\xi,t)=q(\xi,0)+\int_0^t\partial_tq(\xi,u)\,du
+         =t\int_0^1\partial_tq(\xi,st)\,ds.
+$$
+定义 $h(\xi,t)$ 为最后的积分项。因为 $q$ 为 $C^3$，$\partial_tq$ 为 $C^2$，且积分参数在紧区间上，所以通过积分号求导可知 $h$ 为 $C^2$；代入 $t=0$ 得 $h(\xi,0)=\partial_tq(\xi,0)$。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+**172.2** 逐坐标乘积法则为
+$$
+ (h\rho)_{z_j\bar z_k}=h\rho_{z_j\bar z_k}
+   +\rho h_{z_j\bar z_k}+h_{z_j}\rho_{\bar z_k}
+   +\rho_{z_j}h_{\bar z_k}.
+$$
+乘 $v_j\bar v_k$ 并求和，前两项得 $h\mathcal L_\rho+\rho\mathcal L_h$，后两项得 $\partial h(v)\overline{\partial\rho(v)}+\partial\rho(v)\overline{\partial h(v)}$。边界上 $\rho=0$，复切向量满足 $\partial\rho(v)=0$，所以除第一项外均消失。因 $F$ 全纯，(172.4) 的复混合链式法则又把 $\mathcal L_{\rho'\circ F}(x;v)$ 写为 $\mathcal L_{\rho'}(F(x);F'(x)v)$，故得到 (172.5)。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+**172.3** 对任意单位向量 $\zeta\in\mathbb C^n$、$u\in\mathbb C^N$，标量函数 $\lambda\mapsto\langle F(\lambda\zeta),u\rangle$ 全纯且模小于一，在零点为零。由一元 Schwarz 引理其模至多 $|\lambda|$，取全部单位 $u$ 上确界得 $|F(\lambda\zeta)|\le|\lambda|$，即原结论。于是球内 $1-|F(z)|^2\ge1-|z|^2$，比例 $h=(1-|F(z)|^2)/(1-|z|^2)\ge1$；若边界比例连续存在，向边界取极限即得 $h\ge1$。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+**172.4** 球自同构满足
+$$
+ 1-|\Phi_a(z)|^2=\frac{(1-|a|^2)(1-|z|^2)}{|1-\langle z,a\rangle|^2}.
+$$
+所以边界上的比例为 $h(x)=(1-|a|^2)/|1-\langle x,a\rangle|^2$。因为 $|1-\langle x,a\rangle|\le1+|a|$，得 $h(x)\ge(1-|a|^2)/(1+|a|)^2=(1-|a|)/(1+|a|)$。本例 $F(0)=a$，这正是 (172.6) 的下界，当 $a\ne0$ 时取 $x=-a/|a|$ 达到等号（$a=0$ 时处处达到）。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+**172.5** 由 $|V_d(z)|^2=|z|^{2d}$，
+$$
+ \frac{1-|V_d(z)|^2}{1-|z|^2}
+ =\frac{1-(|z|^2)^d}{1-|z|^2}
+ =\sum_{k=0}^{d-1}|z|^{2k}.
+$$
+故向球面取极限得到 $h=d$。对 $|x|=1,\ \langle v,x\rangle=0$，(172.7) 给 $|V_d'(x)v|^2=d|v|^2$，即 $|V_d'(x)v|=\sqrt d\,|v|$。虽然映射本身为 $d$ 次齐次函数，但复切微分的放大因子是 $\sqrt d$，不是 $d$。
+
+</div>
+
+[返回第一百七十二章习题](172_boundary_levi_pullback_and_cr_transversality.md#习题)
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+**173.1** 在球壳 $r<|z|<1$ 上，$1/g$ 全纯。因 $n\ge2$，由 Hartogs 紧孔延拓定理（取单位球及其中紧闭球 $|z|\le r$，其补集连通），得到全球全纯函数 $G$，在球壳上等于 $1/g$。于是 $gG-1$ 全球全纯且在球壳为零，由恒等定理 $gG=1$ 在全球成立。若 $g$ 在某点为零便与等式矛盾，所以无零。一元反例取 $g(z)=z$，它在任意 $0<r<1$ 的圆环 $r<|z|<1$ 无零，但圆盘内有零点 $0$；其倒数不能在原点全纯延拓。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+**173.2** 由适当性及延拓连续性，$F$ 把球面送进球面。第 172.3 节的 (172.6) 给定义函数比例 $h(x)\ge(1-|F(0)|)/(1+|F(0)|)>0$。球边界严格拟凸，由定理 172.1 复微分 $F'(x)$ 单射；同维故行列式非零。若没有内部球壳上的无零性质，则可选 $z_j$ 使 $|z_j|\to1$ 且 $J_F(z_j)=0$。由闭球紧性有子列收敛至球面一点 $x$，$J_F$ 连续至球面所以 $J_F(x)=0$，与前面矛盾。因此存在 $r<1$ 使 $J_F$ 在 $r<|z|\le1$ 无零。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+**173.3** 取基点 $y_0\in Y$ 和原像点 $x_0$。每个 $y$ 由一条连接 $y_0,y$ 的道路到达，给道路从 $x_0$ 出发的唯一提升，其终点记为 $s(y)$。由单连通性，任意两条这样的道路相对端点同伦；覆盖的同伦提升保持初点，端点沿同伦落在同一离散纤维上且连续，故端点不变。所以 $s(y)$ 与所选道路无关。若任取 $x\in X$，以一条连接 $x_0,x$ 的原空间道路的像作为从 $y_0$ 到 $p(x)$ 的道路，由唯一提升知此道路的提升终点就是 $x$，即 $s(p(x))=x$。所以 $p$ 既满射又单射，覆盖次数只能为一。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+**173.4** 若目标紧集 $K$ 在圆环 $r^m<|w|<1$ 内，则存在 $r^m<R_1\le R_2<1$ 使 $K$ 包含于 $R_1\le |w|\le R_2$。其原像包含于 $R_1^{1/m}\le|z|\le R_2^{1/m}$，在这紧子圆环中为闭集合，故紧，映射适当。导数为 $m z^{m-1}$，在原圆环中无零；目标任意非零点有 $m$ 个互异的 $m$ 次根，都满足 $r<|z|<1$。当 $m\ge2$ 时不单射，当然非双全纯映射。目标圆环不单连通，故这里的多层无分支覆盖并不违反无分支覆盖到单连通域只能一次的结论。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+**173.5** 多项式映射定义于整个 $\mathbb C^n$，所以满足定理 173.1 所要求的闭球邻域 $C^3$ 延拓。假设其从球适当地映到同维球，且 $n\ge2$，定理直接给双全纯性。若再有 $F(0)=0$，第 18 章的固定原点球自同构分类给某酉线性变换 $U$ 使 $F(z)=Uz$；也可由对 $F$ 和 $F^{-1}$ 使用 Schwarz 引理得到 $|F(z)|=|z|$，再由等号情况推出酉线性。这一结论没有预先要求多项式齐次，是比第 171.3 节齐次情形更一般的证明。
+
+</div>
+
+[返回第一百七十三章习题](173_smooth_proper_ball_selfmap_rigidity_via_hartogs.md#习题)
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+**174.1** 若 $\gamma(t)-p=t^k v+O(t^{k+1})$、$v\ne0$，则 $\gamma(t^q)-p=t^{qk}v+O(t^{q(k+1)})$，故曲线消失阶乘 $q$。若 $\rho\circ\gamma$ 的首个非零齐次部分是 $\sum_{a+b=l}c_{ab}t^a\bar t^b$，替换 $t^q$ 后变为 $\sum_{a+b=l}c_{ab}t^{qa}\bar t^{qb}$，仍非零且总次数 $ql$，高次项的替换不会影响它。若原函数的 Taylor 阶无限，替换后依然平坦。故分子分母均乘 $q$，比例不变。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+**174.2** 若 $\partial\rho_p(v)\ne0$，一次 Taylor 项 $2\operatorname{Re}(t^k\partial\rho_p(v))$ 非零，总次数恰为 $k$，故比例为一。若 $v$ 非零复切，线性项为零，二阶 Taylor 中 $t^k\bar t^k$ 的系数为 $\mathcal L_\rho(p;v)>0$，纯二次项只含 $t^{2k}$ 或 $\bar t^{2k}$，它们作为实多项式的复单项式与混合项线性无关，不会抵消之。三阶及更高项总次数至少为 $3k$，故此时消失阶正好 $2k$，比例为二。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+**174.3** 此模型 $m_1=2,m_2=3$，由 (174.4) 得一型 $2\cdot3=6$。原点复切空间为 $w$ 分量为零的两维空间，而 (174.3) 的两个系数在原点均为零，故复切 Levi 秩为 $0$。给定曲线的消失阶为 $\min(2,3,7)=2$。复合得到
+$$
+ -\operatorname{Im}t^7+|t|^8+|t|^{18},
+$$
+其首个非零项为总次数 $7$ 的纯调和项，所以归一化比例为 $7/2$，小于模型最大值 $6$。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+**174.4** 两者的最大指数参数都是 $3$，所以其 D'Angelo 一型均为 $6$。第一模型的复切 Levi 形式在原点为 $|v_1|^2$，秩为一；第二模型的两项在原点均为零，秩为零。若存在把指定边界点对应的局部双全纯变换，它会在复切上诱导可逆线性变换，并由 (172.5) 将 Levi 形式乘非零实比例（局部定义函数的比例在边界非零）；因此 Levi 秩必须保持。这两者秩不同，故不能局部双全纯等价，尽管类型数相同。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+**174.5** 写 $u=|z|^2$，则 $\partial_z\psi(u)=\psi'(u)\bar z$，再对 $\bar z$ 求导得 $\psi'(u)+u\psi''(u)$。对 $u>0$，$\psi'(u)=e^{-1/u}u^{-2}$，$\psi''(u)=e^{-1/u}(u^{-4}-2u^{-3})$，故所求为 $e^{-1/u}(u^{-3}-u^{-2})$，在 $0<u\le1$ 非负，原点由平坦光滑性取零。曲线 $(t,0)$ 使 $\rho$ 复合为 $e^{-1/|t|^2}$，全部 Taylor 系数为零，分子无限阶，而曲线消失阶为一，所以 (174.1) 的上确界为 $+\infty$。
+
+</div>
+
+[返回第一百七十四章习题](174_dangelo_type_and_polynomial_boundary_models.md#习题)
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+**175.1** (175.3) 的复导数矩阵是对角阵，其行列式为 $s^{1+\sigma/2}$，故实 Jacobian 为 $s^{2+\sigma}$。同时 $R(D_s)=sR$，权重再贡献 $s^\alpha$，合并得到 $s^{2+\sigma+\alpha}=s^p$。据此 $U_sf=s^{p/2}f\circ D_s$ 满射等距（逆为 $U_{1/s}$），故
+$$
+ \begin{aligned}
+ K_\alpha^S(x,x)
+ &=\sup_{\|f\|\le1}|U_sf(x)|^2\\
+ &=s^p\sup_{\|f\|\le1}|f(D_sx)|^2
+ =s^pK_\alpha^S(D_sx,D_sx).
+ \end{aligned}
+$$
+取 $x=(0,i)$、$s=t>0$，得 (175.5)。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+**175.2** (175.6) 给 $1-|\eta|^2=(|w+i|^2-|w-i|^2)/|w+i|^2=4\operatorname{Im}w/|w+i|^2$，又 $|\zeta_j|^{2m_j}=4|z_j|^{2m_j}/|w+i|^2$。故两式相减即为 (175.7)。逆公式
+$$
+ w=i(1+\eta)/(1-\eta),\qquad z_j=2^{-1/m_j}(w+i)^{1/m_j}\zeta_j
+$$
+合法，因为 $|\eta|<1$ 使 $w$ 位于上半平面，且 (175.7) 的反向代数关系由 $\delta_E>0$ 保证 $R>0$。代入 $(z,w)=(0,i)$ 得 $\eta=\zeta=0$。在该处 $\partial\zeta_j/\partial z_j=2^{1/m_j}/(2i)^{1/m_j}$ 具有模一，$\partial_w\eta=2i/(2i)^2$ 具有模 $1/2$，导数行列式的其余非对角项不影响乘积，故 $|J_C(0,i)|^2=1/4$。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+**175.3** 固定 $|\zeta|=r<1$，$\eta$ 的允许圆盘半径为 $\sqrt{1-r^4}$，面积为 $\pi(1-r^4)$。故
+$$
+ \operatorname{Vol}(E)=2\pi^2\int_0^1 r(1-r^4)\,dr
+   =2\pi^2(1/2-1/6)=2\pi^2/3 .
+$$
+由 (175.10)、(175.11) 源域在 $(0,i)$ 处的核对角值为 $1/(4\operatorname{Vol}(E))=3/(8\pi^2)$。又 $\sigma=1/2,\ p=5/2$，所以 (175.5) 给
+$$
+ K_0^S((0,it),(0,it))=\frac3{8\pi^2}t^{-5/2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+**175.4** 此时 $d=2,\ \sigma=1/2+1/3=5/6,\ \alpha=1$，故 $p=2+1+5/6=23/6$。代入 (175.13) 得
+$$
+ K_1^S((0,it),(0,it))=
+ \frac{\Gamma(23/6)}
+       {4\pi^3\Gamma(2)\Gamma(3/2)\Gamma(4/3)}\,t^{-23/6}.
+$$
+其中 $\Gamma(2)=1$，其余 Gamma 参数来自两个切向尺度 $s^{1/4}$、$s^{1/6}$，没有把最退化的一个方向的指数复制到其他方向。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+**175.5** 对 $(1,3)$ 有 $\sigma=1+1/3=4/3$，无权 $p=2+4/3=10/3$；对 $(2,3)$ 有 $\sigma=1/2+1/3=5/6$，无权 $p=2+5/6=17/6$。两者的 D'Angelo 一型按 (174.4) 都为 $6$，但核增长 $t^{-10/3}$ 与 $t^{-17/6}$ 的指数不同。这说明一型数记录最高的曲线接触阶，而在此类模型中 Bergman 核的对角幂律同时计入每个切坐标的尺度，不由一个最大值决定。
+
+</div>
+
+[返回第一百七十五章习题](175_anisotropic_siegel_models_and_weighted_kernel_scaling.md#习题)
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+**176.1** 若 $a>\mu_D(v),b>\mu_D(w)$，由平衡性及定义可知 $v/a,w/b\in D$。凸性给
+$$
+ \frac{v+w}{a+b}=\frac a{a+b}\frac va+\frac b{a+b}\frac wb\in D,
+$$
+故 $\mu_D(v+w)\le a+b$，令 $a,b$ 从上方趋近其下确界即得三角不等式。对正实 $r$，由 (176.1) 直接换元知 $\mu_D(rv)=r\mu_D(v)$。对 $|\lambda|=1$，由于 $\lambda D=D$（正反两个模一乘法都保持域），故 $\mu_D(\lambda v)=\mu_D(v)$。将任意非零复标量分解为模与相位即可得 $\mu_D(\lambda v)=|\lambda|\mu_D(v)$；零标量情形亦显然。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+**176.2** 对非零 $v$，在其复线性张成空间上取 $L_0(\lambda v)=\lambda\mu_D(v)$，其相对范数 $\mu_D$ 的算子范数为一。复 Hahn–Banach 定理将其延拓为 $\mathbb C^n$ 上 $L$，满足 $|L(y)|\le\mu_D(y)$，故 $L$ 将 $D$ 送入圆盘且 $L(0)=0$。于是 $\gamma_D(0;v)\ge |L(v)|=\mu_D(v)$。另一方面 $h(\lambda)=\lambda v/\mu_D(v)$ 为圆盘到 $D$ 的全纯映射，在零点导数为 $v/\mu_D(v)$，由 Kobayashi–Royden 定义 $\kappa_D(0;v)\le\mu_D(v)$。综合 $\gamma_D\le\kappa_D$ 得二者相同；零向量时二者均零。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+**176.3** 非零向量的 Minkowski 范数 $M$ 是 $16/M^4+1/M^2=1$ 的唯一正根。令 $x=M^2>0$，方程为 $x^2-x-16=0$，唯一正解 $x=(1+\sqrt{65})/2$，故
+$$
+ \mu_E(2,1)=\sqrt{\frac{1+\sqrt{65}}2}.
+$$
+而欧氏范数为 $\sqrt5$，两者不同（因为 $(1+\sqrt{65})/2<5$）。即使两坐标方向上的轴单位长度分别是普通模长，组合向量的长度仍会因单位域的形状而改变。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+**176.4** 对第一坐标轴单位向量，(176.7) 将它变为目标第一个坐标轴上模 $t^{-1/4}$ 的向量，Minkowski 范数等于该模长；第二坐标轴同理得 $t^{-1/6}$；纯法向单位向量映为最后一个坐标模长 $1/(2t)$，即其范数。故三个所求值分别为 $t^{-1/4},t^{-1/6},1/(2t)$。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+**176.5** 在 $P_1$ 使用广义 Cayley 映射将它送至目标中心。$P_{e^4}$ 映到 $\zeta=0,\eta=(e^4-1)/(e^4+1)$，该向量的 Minkowski 范数就是 $\eta$ 的模。故由 (176.3) 及双全纯不变性，
+$$
+ k_S(P_1,P_{e^4})=\operatorname{arctanh}\frac{e^4-1}{e^4+1}
+ =\frac12\log\frac{1+\eta}{1-\eta}=\frac12\log(e^4)=2.
+$$
+由 (176.8) 也为 $|\log(e^4/1)|/2=2$，与各 $m_j$ 的取值无关。
+
+</div>
+
+[返回第一百七十六章习题](176_balanced_convex_domains_and_minkowski_intrinsic_metrics.md#习题)
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+**177.1** 完全 Reinhardt 域和各坐标径向权重使不同多重指标的角向积分正交；Taylor 级数结合角向 Parseval 和径向积分给单项式的完备性。故把这些单项式按其加权范数归一得到正交基，核对角为全部归一单项式平方模的和。次数零为 $\|1\|^{-2}$；总次数一的项只有 $\zeta_j$ 各自贡献 $|\zeta_j|^2/\|\zeta_j\|^2$，及 $\eta$ 贡献 $|\eta|^2/\|\eta\|^2$，余下均为总次数至少四的实单项式。于是得到 (177.2)，没有线性或混合二次项。取对数，常数项为 $\log\|1\|^{-2}$，二次项是原二次项除以 $\|1\|^{-2}$，故按 (177.1) 求混合导数得到 (177.3)。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+**177.2** 由 $u_j=|\zeta_j|^{2m_j},r=|\eta|^2$，常数范数积分的 Dirichlet 参数是 $(1/m_1,\dots,1/m_d,1,\alpha+1)$，总和 $p$。乘以 $|\zeta_j|^2=u_j^{1/m_j}$ 使该坐标参数从 $1/m_j$ 增到 $2/m_j$，总和从 $p$ 变成 $p+1/m_j$，其他乘积因子保持不变。因此 Gamma 比值给
+$$
+ \|\zeta_j\|^2/\|1\|^2
+  =\Gamma(2/m_j)\Gamma(p)/(\Gamma(1/m_j)\Gamma(p+1/m_j)).
+$$
+乘 $|\eta|^2=r$ 则将参数 $1$ 改为 $2$，总和改为 $p+1$，得到 $\|\eta\|^2/\|1\|^2=\Gamma(2)\Gamma(p)/(\Gamma(1)\Gamma(p+1))=1/p$。由 (177.3) 取倒数便得切向 $\lambda_j$ 和法向系数 $p$。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+**177.3** 记 $r=|\zeta|<1$，允许的 $\eta$ 圆盘半径为 $\sqrt{1-r^4}$。无权体积为
+$$
+ \|1\|^2=2\pi^2\int_0^1r(1-r^4)dr=2\pi^2/3.
+$$
+乘 $|\zeta|^2=r^2$ 给
+$$
+ \|\zeta\|^2=2\pi^2\int_0^1 r^3(1-r^4)dr=\pi^2/4 .
+$$
+对半径 $\sqrt{1-r^4}$ 内的 $\eta$ 圆盘，$\int |\eta|^2dA(\eta)=\pi(1-r^4)^2/2$，故
+$$
+ \|\eta\|^2=\pi^2\int_0^1 r(1-r^4)^2 dr
+           =\pi^2(1/2-1/3+1/10)=4\pi^2/15.
+$$
+两比值的倒数分别为 $\|1\|^2/\|\zeta\|^2=8/3$、$\|1\|^2/\|\eta\|^2=5/2$，吻合 $(177.6)$ 的 $\lambda_1=8/3$ 与 $p=5/2$。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+**177.4** 此时 $\sigma=d$，$p=2+\alpha+d$，且每个 $\lambda_j=p$。由 (177.10)，
+$$
+ g^S_{\alpha,P_t}(v,u)=p\sum_j |v_j|^2/t+p|u|^2/(4t^2).
+$$
+而 $E_{\mathbf m}$ 就是单位球，Minkowski 范数是欧氏范数，(176.7) 给 $\kappa_S(P_t;v,u)^2=\sum_j|v_j|^2/t+|u|^2/(4t^2)$。因此所有方向上加权 Bergman 长度 $\sqrt{g^S_{\alpha,P_t}}$ 为 Kobayashi–Royden 长度的 $\sqrt p$ 倍，平方尺度才相差 $p$ 倍；这包括法向与纯切向。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+**177.5** (177.7) 取对数，有
+$$
+ \log K^S_\alpha(x,x)=\log K^E_\alpha(C(x),C(x))+\log|\chi(x)|^2.
+$$
+因为全纯 $\chi$ 在每点附近非零，所以可取局部全纯对数 $L$，$\log|\chi|^2=L+\bar L$，其所有复混合二阶导数均零。这说明乘子项不贡献 Bergman Hermitian 形式，剩下对 $C$ 复合之项由全纯链式法则给 (177.8)。若乘子只光滑且非零，结论不必成立：例如 $\chi(z)=e^{|z|^2}$，$\log|\chi|^2=2|z|^2$ 的复混合导数为 $2$，不是零。因此带权度量的上述变换确实需要全纯无零乘子条件。
+
+</div>
+
+[返回第一百七十七章习题](177_weighted_bergman_metrics_on_anisotropic_models.md#习题)

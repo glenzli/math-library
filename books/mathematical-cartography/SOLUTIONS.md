@@ -1560,3 +1560,81 @@ $$
 所以沿 $\Delta w$ 走充分小的正比例必降低目标。完整一步可能越出局部近似有效区，不能仅按符号保证它的结果；若 $g=0$，已经满足目标，修正为零。每步均在 $V$ 内，公共规范不变。
 
 </div>
+
+## 第30章　把球面凸多边形的内向法向当作顶点，为什么面积会变成周长
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$u$ 确定的半球包含北极球冠恰当 $d(u,e_3)+\rho\le\pi/2$，故极球冠半径为 $\pi/2-\rho$。原面积 $A=2\pi(1-\cos\rho)$、周长 $L=2\pi\sin\rho$。极面积为 $2\pi(1-\cos(\pi/2-\rho))=2\pi(1-\sin\rho)=2\pi-L$，极周长为 $2\pi\sin(\pi/2-\rho)=2\pi\cos\rho=2\pi-A$。虽然球冠不是多边形，但其关系可由直接计算核对，下一章也将一般光滑凸形的此结论证明。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+极三角形的边长是 $\pi-\alpha_i$（对应原顶点），内角是 $\pi-\ell_i$（对应原边）。因此极形面积为 $\sum_i(\pi-\ell_i)-\pi=2\pi-\sum_i\ell_i$。因为极形具有非空内点，其面积严格正，所以 $\sum_i\ell_i<2\pi$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+包含关系反转为 $K^*\supset L^*$，故面积 $A(K^*)\ge A(L^*)$。由 (30.2)，$L(K)=2\pi-A(K^*)\le2\pi-A(L^*)=L(L)$。此处周长单调性转化为了两个区域的面积单调性，与各自边数或边的配对无关。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+不失一般性，闭半球 $K=\{x:x\cdot e_3\ge0\}$。其中包含整个赤道，正反两个赤道点都在 $K$，故任意 $u\in K^*$ 必须与整个赤道平面正交，即 $u=\pm e_3$。由北极也在 $K$，只能取 $u=e_3$。因此极形退化为一点，无球面内点。原闭半球不包含于任何开半球（包含对跖点），这正是命题 30.1 假设缺失的地方。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+点积 $v_1\cdot v_2=v_1\cdot v_3=\cos\rho$，故两相应边长都是 $\rho$；$v_2\cdot v_3=\cos^2\rho$，第三边长为 $\arccos(\cos^2\rho)$。两条等长边对应的极内角都为 $\pi-\rho$，第三极内角为 $\pi-\arccos(\cos^2\rho)$。由 (30.2)，极面积为
+$2\pi-2\rho-\arccos(\cos^2\rho)$。在允许的 $\rho$ 范围内它为正。
+
+</div>
+
+## 第31章　沿球面凸区域的外法向移动时，面积和周长如何一起改变
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+无损一般性以北极为中心，边界 $\gamma=(\sin\rho\cos\varphi,\sin\rho\sin\varphi,\cos\rho)$，$ds=\sin\rho\,d\varphi$。正向切向 $T=(-\sin\varphi,\cos\varphi,0)$，外向法向 $n=(\cos\rho\cos\varphi,\cos\rho\sin\varphi,-\sin\rho)$，故直接计算 $n'=(\cot\rho)T$。由 (31.1) 得 $\kappa=\cot\rho$。$A=2\pi(1-\cos\rho)$、$L=2\pi\sin\rho$，代入 (31.3) 并用三角加法公式，
+$$
+ A(K_t)=2\pi(1-\cos(\rho+t)),\qquad
+ L(\partial K_t)=2\pi\sin(\rho+t).
+$$
+这与角半径 $\rho+t<\pi$ 的球冠面积、长度一致（最大允许 $t$ 仍不足 $\pi/2$）。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+单位球的原面积 $A=A_R/R^2$，周长 $L=L_R/R$，角偏移 $t=\tau/R$。面积公式还原为
+$$
+ A_R(K_\tau)=A_R+R L_R\sin(\tau/R)
+          +(2\pi R^2-A_R)(1-\cos(\tau/R)).
+$$
+对 $\tau$ 求导得
+$L_R\cos(\tau/R)+(2\pi R^2-A_R)\sin(\tau/R)/R$，
+即有量纲的偏移边界长度。再求导在 $\tau=0$ 得 $2\pi-A_R/R^2$，是无量纲的面积二阶导数。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+对 (31.3) 的长度式求导即得所列式子。由于 $L>0$、$2\pi-A=\int\kappa ds>0$，在 $0\le t<\pi/2$ 的唯一零点为
+$t_*=\arctan((2\pi-A)/L)$，此前导数正、此后负。最大值由三角函数合成为 $\sqrt{L^2+(2\pi-A)^2}$。它表示外偏移边界长度的极大，而不是区域面积极大，因为长度一直为正、面积一直增加。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+由极对偶保持同类（命题 30.1），$K^*$ 有非空内点，故 $A(K^*)>0$，而由 (31.4) 得 $L(K)=2\pi-A(K^*)<2\pi$。命题 31.4 给 $2\pi-A(K)=L(K^*)>0$，因为极边界是非退化的闭正则曲线；因此 $A(K)<2\pi$。后一个面积上界也可由紧集含于某个开半球直接得到。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+全等意味着 $A(K)=A(K^*)$、$L(K)=L(K^*)$，故由任一公式 $A+L=2\pi$。球冠角半径 $\rho$ 的极球冠角半径 $\pi/2-\rho$，在 $(0,\pi/2)$ 区间上球冠面积关于半径严格递增，所以全等当且仅当 $\rho=\pi/2-\rho$，即 $\rho=\pi/4$。此时 $A=2\pi(1-1/\sqrt2)$、$L=2\pi/\sqrt2$，和为 $2\pi$。
+
+</div>

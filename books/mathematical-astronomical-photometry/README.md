@@ -43,6 +43,8 @@
 35. [第三十五章　星光既可能因为温度较低而偏红，也可能沿途被削弱，能不能区分](35_three_band_planck_curvature_and_reddening_identifiability.md)
 36. [第三十六章　圆对称恒星亮度的频率曲线为什么会记录不同的径向矩](36_radial_brightness_hankel_visibility_and_limb_profiles.md)
 37. [第三十七章　平方可见度的精确唯一性，为什么并不保证亮度反演稳定](37_radial_squared_visibility_analytic_uniqueness_and_moment_instability.md)
+38. [第三十八章　薄的球对称发光体，从一张亮度剖面能否恢复其径向发光率](38_spherical_emissivity_abel_projection_and_inversion.md)
+39. [第三十九章　亮度测量有一点误差时，能把局部发光率恢复到什么精度](39_abel_noisy_inversion_cumulative_and_sharp_holder_rate.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -69,3 +71,5 @@
 第三十四章证明理想黑体两色温度对逆温度的单调性，推广至分离的宽带积分并给出灵敏度；第三十五章在仿射消光的三频模型中用 Planck 曲率证明三参数识别，区分冷热端退化、噪声与额外频带检验。
 
 第三十六章由圆对称亮度的径向 Fourier–Bessel 可见度求精确矩展开、幂律临边与均匀盘尺度；第三十七章证明紧支撑平方数据连续区间的解析唯一性、有限数据非唯一性及总变差不稳定反例。
+
+第三十八章对光学薄球对称发光体推导 Abel 投影、唯一反演、边缘幂律及三维光度矩；第三十九章利用差分核绝对积分，求累积与局部反演的确定性噪声界，并证明 Hölder 类上的尖锐恢复误差阶。

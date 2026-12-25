@@ -50,6 +50,8 @@
 41. [临界边界影响只按平方根变弱，单条路径的相关却仍是指数小](41_hard_core_tree_critical_boundary_decay_and_staggered_order.md)
 42. [第四十二章　当邻点只为高低之差付出能量，整个随机表面怎样摆动](42_discrete_gaussian_free_field_graph_energy_and_resistance.md)
 43. [第四十三章　为什么二维高斯自由场的高度涨落只按对数增长](43_gaussian_free_field_torus_dimension_and_logarithmic_variance.md)
+44. [第四十四章　将离散自旋换成一个大球面，平均场相变还会存在吗](44_mean_field_spherical_spin_pressure_and_symmetry_breaking.md)
+45. [第四十五章　平均场球面模型在临界点为何出现四次涨落而不是普通正态](45_spherical_spin_critical_window_and_fluctuation_scales.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -84,3 +86,5 @@
 第四十章由腔消息和严格长度收缩求硬核格气 Gibbs 唯一性阈值；第四十一章算临界边界衰减、超临界根密度开口及路径相关。
 
 第四十二章建立有限图高斯自由场与图 Laplace 逆的协方差、单位流变分及有效电阻；第四十三章在周期格点求一维线性、二维对数与高维有限的涨落，并计算最近邻差值和质量截断。
+
+第四十四章从高维球面投影密度证明平均场球面模型的压力与磁化选择；第四十五章分析高温正态波动、临界四次窗口、低温条件峰和易感量三种有限尺寸标度。

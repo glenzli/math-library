@@ -46,6 +46,8 @@
 37. [三角形保持形状却在有限时刻缩成一点，守恒量为什么不禁止它](37_three_vortex_selfsimilar_collapse_and_logarithmic_rotation.md)
 38. [第三十八章　二维理想周期流的两个守恒量为何能锁住最低谱壳](38_periodic_euler_gravest_shell_energy_enstrophy_stability.md)
 39. [第三十九章　加入黏性后，最低谱壳为什么可能成为长时间流态的首项](39_periodic_viscous_flow_gravest_shell_asymptotic.md)
+40. [第四十章　将二维 Euler 方程只保留有限个 Fourier 模态，哪些守恒结构仍然完整](40_finite_euler_galerkin_conservation_and_liouville_measure.md)
+41. [第四十一章　有限 Euler 统计平衡为什么可以是 Gaussian，低谱壳何时吸收绝大部分能量](41_euler_energy_enstrophy_gaussian_invariant_and_gravest_shell.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -80,3 +82,5 @@
 第三十六章回到纯平面点涡，证明三涡的平方边长与不变量约化；第三十七章算相似收缩的精确判据、尺度与对数转角。
 
 第三十八章以二维 Euler 能量–涡量平方谱差证明最低谱壳稳态集合距离稳定性；第三十九章建立无体力周期黏性流的第二谱壳耗散界及缩放最低壳首项。
+
+第四十章证明有限 Fourier Galerkin Euler 的动能、涡量平方守恒和相空间 Liouville 体积保持；第四十一章构造二次不变量的 Gaussian 不变概率律，求模态矩和固定截断低壳主导极限。

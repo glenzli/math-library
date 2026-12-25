@@ -1674,3 +1674,67 @@ $|\int f\,d\mu_+^{(N)}-\int f\,d\mu_-^{(N)}|\le2\delta$。
 $\delta$ 任意，得测试函数积分差趋零。弱意义的差与总变差距离不同；这里每一个有限 $N$ 的可见度数据并非在整段开区间上严格相同，故也不违反定理 37.1 的精确唯一性。
 
 </div>
+
+## 第38章　薄的球对称发光体，从一张亮度剖面能否恢复其径向发光率
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+换元 $y=x+(1-x)v$，得到 $Af(x)=(1-x)^{n+1/2}\int_0^1 (1-v)^n v^{-1/2}dv=\mathrm B(1/2,n+1)(1-x)^{n+1/2}$。当 $n=0$，积分为 $2$；当 $n=1$，积分为 $2-2/3=4/3$。边缘指数恰为 $n+1/2$，与 (38.6) 对 $c=1,\alpha=n$ 的预测一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+若 $Af_1=Af_2$ 几乎处处，则再次施加 $A$ 时两积分相同（核单点的奇异性可按广义或 Lebesgue 积分处理，不改变零测集的贡献）。定理 38.1 给 $\int_x^1(f_1-f_2)dy=0$ 对所有 $x$，由绝对连续积分的几乎处处导数，得到 $f_1=f_2$ 几乎处处。若连续，则若有一点相差非零，附近区间也相差非零，与几乎处处相等矛盾，故包括两端在内逐点相等。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+写 $y=x+t$，$g(x)=2x\sqrt{1-x}+\frac23(1-x)^{3/2}$，也可化为 $2\sqrt{1-x}-\frac43(1-x)^{3/2}$。再用第38.1题同样的幂函数积分（指数分别 $1/2,3/2$），$\mathrm B(1/2,3/2)=\pi/2$、$\mathrm B(1/2,5/2)=3\pi/8$，故 $Ag(x)=\pi(1-x)-\frac\pi2(1-x)^2=\frac\pi2(1-x^2)$。乘 $-1/\pi$ 再求导得到 $x=f(x)$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+由 (38.7)，中心 $J(0)=2j_0(1-r_0)$，最大 $J(r_0)=2j_0\sqrt{1-r_0^2}$。比值为 $\sqrt{(1-r_0)/(1+r_0)}$，随 $r_0\uparrow1$ 趋零。这里保持 $j_0$ 不变，三维总光度为 $\frac{4\pi j_0}3(1-r_0^3)$，也同时趋零；比值极限不表示绝对亮环光度发散。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+(38.8) 在 $m=0$ 给 $\int bJ\,db=2\int r^2j\,dr$，在 $m=1$ 给 $\int b^3J\,db=\frac43\int r^4j\,dr$，因 $\mathrm B(2,1/2)=4/3$。归一化后的投影二阶矩为两者比值，即 $\frac23\int r^4j\,dr/\int r^2j\,dr=\frac23\mathbb E_{\rm vol}[r^2]$。分母由假设为正。
+
+</div>
+
+## 第39章　亮度测量有一点误差时，能把局部发光率恢复到什么精度
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+对 $e\equiv\delta$ 有 $\tilde F(x)-F(x)=2\delta\sqrt{1-x}/\pi$。右差分中的噪声为 $\frac{2\delta}{\pi h}(\sqrt{1-x}-\sqrt{1-x-h})$，在 $x=1-h$ 时精确为 $2\delta/(\pi\sqrt h)$。因此边缘这个常误差已表现半阶放大；对所有误差取得的最大值则由 (39.3) 给出。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+在 $[x,x+h)$ 令 $e=\delta$，在 $(x+h,1]$ 令 $e=-\delta$，其余任取零。差核在前段非负、在后段非正，故 $e$ 总与差核同号，差积分等于 $\delta$ 乘其绝对积分，恰为 (39.3) 的精确括号。两次 Abel 积分使用的是在重叠区间上同一个 $e(y)$，不能各自独立选符号来达到两个单独界的误差之和。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+无噪声右差分等于 $h^{-1}\int_x^{x+h}(u+vy)dy=u+vx+vh/2$，左差分为 $u+vx-vh/2$。因此两者误差的绝对值均恰为 $|v|h/2$，与 (39.5) 在 $\beta=1,M=|v|$ 时的偏差项一致；若 $v=0$，则偏差为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$\beta=1/2$ 时 (39.5) 为 $\frac23 M\sqrt h+\frac{4\delta}{\pi\sqrt h}$。取 $h=\delta/M$（充分小使 $h\le1/2$），两项均为常数乘 $\sqrt{M\delta}$。而 (39.7) 的两个指数都是 $1/2$，故在所有满足这一 Hölder 条件的非负发光率上，最坏恢复误差至少为某正数乘 $\sqrt{M\delta}$，上、下界阶相同。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+令 $f_0=0$、$f_1(y)=(1-|y-1/2|/h)_+$，它们连续、在 $[0,1]$ 内取值，且 $\|f_1-f_0\|_\infty=1$。同定理39.4，$\|Af_1-Af_0\|_\infty\le2\sqrt{2h}$。给定足够小的 $\delta>0$ 取 $h=\delta^2/2$，使投影差至多 $2\delta$，且 $h\le1/4$。两者投影的平均可同时作为符合误差界的共同数据。对任何估计，三角不等式给二者上的最大误差至少 $1/2$，独立于 $\delta$。因此只知道有界连续而无共同连续性模量，不足以保证局部发光率的一致恢复。
+
+</div>

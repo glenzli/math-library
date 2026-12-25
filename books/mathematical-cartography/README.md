@@ -37,6 +37,8 @@
 27. [给球面分区预定面积：加权最近胞的凸对偶](27_weighted_spherical_cells_and_prescribed_area_duality.md)
 28. [站点权重动一点，面积从哪一条边换过去](28_spherical_cell_boundary_derivatives_and_graph_laplacian.md)
 29. [要求一个球面区域多分一点，代价和权重要改多少](29_prescribed_spherical_area_sensitivity_and_transport_cost.md)
+30. [第三十章　把球面凸多边形的内向法向当作顶点，为什么面积会变成周长](30_spherical_convex_polygon_polar_area_perimeter_duality.md)
+31. [第三十一章　沿球面凸区域的外法向移动时，面积和周长如何一起改变](31_spherical_convex_parallel_area_and_smooth_polar_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -53,3 +55,5 @@
 第二十二章用凸投影将椭球法线高的逆换算化为单调方程；第二十三章区分站心天坐标与椭球高，并求出东西、南北方向的局部弓高。
 
 第二十八章把球面分区的面积导数写成活动分界组成的图 Laplace 矩阵；第二十九章求目标面积的权重灵敏度及最小分配误差的边际代价。
+
+第三十章研究开半球内球面凸多边形的极对偶与面积–周长交换；第三十一章证明光滑严格凸球面区域的唯一外法向管坐标、Steiner 外偏移面积及光滑极形公式。

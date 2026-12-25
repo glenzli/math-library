@@ -194,6 +194,16 @@
       "title": "第三十六章　小振幅振子的频率怎样从势能的高阶项里冒出来"
     },
     {
+      "id": "torus-cohomological-equation-small-divisors",
+      "file": "37_torus_cohomological_equation_small_divisors.md",
+      "title": "第三十七章　匀速角变量上求一个原函数，为什么有时会被小除数阻挡"
+    },
+    {
+      "id": "hamiltonian-first-order-averaging-resonant-remainder",
+      "file": "38_hamiltonian_first_order_averaging_and_resonant_remainder.md",
+      "title": "第三十八章　Hamilton 扰动的一阶平均怎样在保持正则结构的条件下进行"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

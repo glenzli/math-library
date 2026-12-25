@@ -41,6 +41,8 @@
 33. [第三十三章　天空的一些区域看不清，角功率之间为何会串到一起](33_weighted_sky_pseudo_spectra_and_exact_mode_coupling.md)
 34. [第三十四章　角谱的大角阶尾部，怎样决定天空随机场在小角度上的起伏](34_isotropic_gaussian_sphere_increment_power_laws.md)
 35. [第三十五章　天空图看起来平滑，是否意味着每次实现都具有同样阶数的导数](35_spherical_gaussian_sobolev_holder_and_directional_derivatives.md)
+36. [第三十六章　随机天空图上的等值线平均有多长，能否仅从角谱算出来](36_bandlimited_spherical_gaussian_level_length_rice_crofton.md)
+37. [第三十七章　超过一个温度阈值的球面面积，除了平均值还能求出哪些涨落](37_spherical_excursion_area_hermite_covariance_and_parity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -71,3 +73,5 @@
 第三十二章从实球谐高斯系数严格求全空角谱宇宙方差与互谱协方差，并说明相关场斜率的条件方差；第三十三章建立加权天空的伪角谱耦合矩阵，给出余弦权重的精确均值及相邻角阶相关。
 
 第三十四章由无限各向同性 Gaussian 球谐角谱构造有限方差场并求小角增量幂律与临界对数；第三十五章判别几乎必然 Sobolev 阈值、Hölder 连续修改和均方方向导数。
+
+第三十六章对有限球谐 Gaussian 随机场证明正则等值集、大圆穿越与 Crofton 期望长度；第三十七章求超阈面积的 Hermite 方差级数、低阶角谱项、零阈反正弦公式与纯奇角阶半面积约束。

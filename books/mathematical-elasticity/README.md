@@ -50,6 +50,8 @@
 - [第三十九章　两条自由边彼此听得到时，弯曲波怎样分岔](39_plate_strip_even_odd_edge_splitting_and_beam_limit.md)
 40. [第四十章　上下都没有载荷，一块有厚度的板能让哪些波通过](40_lamb_waves_traction_determinants_and_thickness_cutoffs.md)
 41. [第四十一章　薄板为什么一支近似直线，另一支却近似抛物线](41_lamb_long_wave_extensional_and_flexural_corrections.md)
+42. [第四十二章　周期弹性位移的横向与纵向分量，为什么可以分别求逆](42_periodic_korn_and_lame_fourier_projections.md)
+43. [第四十三章　体积变形越来越昂贵，周期弹性极限中的压力从哪里出来](43_periodic_incompressible_elastic_limit_and_pressure.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -80,3 +82,5 @@
 第三十八章从自由边缘的弯矩和有效剪力推导经典弯曲边缘波，说明泊松比趋零时的长尾；第三十九章比较宽条带上奇偶边缘波的指数分裂与窄条带的梁极限。
 
 第四十章从全厚度弹性与自由牵引导出两组无极点的 Lamb 行列式，识别厚度驻波截止；第四十一章去掉静态势的零因子，求伸缩、弯曲波的长波首项和首个修正。
+
+第四十二章在周期均值零空间证明 Korn 恒等式、Lamé 横纵投影逆及精确极小能量；第四十三章构造周期不可压缩约束解与压力，给出体积惩罚的尖锐误差及能量差。

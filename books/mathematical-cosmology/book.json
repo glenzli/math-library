@@ -189,6 +189,16 @@
       "title": "第三十五章　天空图看起来平滑，是否意味着每次实现都具有同样阶数的导数"
     },
     {
+      "id": "bandlimited-spherical-gaussian-level-length-rice-crofton",
+      "file": "36_bandlimited_spherical_gaussian_level_length_rice_crofton.md",
+      "title": "第三十六章　随机天空图上的等值线平均有多长，能否仅从角谱算出来"
+    },
+    {
+      "id": "spherical-excursion-area-hermite-covariance-and-parity",
+      "file": "37_spherical_excursion_area_hermite_covariance_and_parity.md",
+      "title": "第三十七章　超过一个温度阈值的球面面积，除了平均值还能求出哪些涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1225,3 +1225,73 @@ $$
 它从二阶开始下降，除非扰动几乎处处为零。
 
 </div>
+
+## 第25章　测得前几阶相位矩后，下一个复数读数能落在哪里
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$c_1=0$ 时 $p_1=1,P_1=z,\delta_1=1$，所以 $d_1=0$，$c_2$ 可行盘为 $|c_2|\le1$。严格可行时 $\rho_1=c_2$，故 $P_2=z^2-c_2$、$p_2=1-\bar c_2z^2$、$\delta_2=1-|c_2|^2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$p_1=1-\bar c z,P_1=z-c,\delta_1=1-|c|^2$。因为 $\langle1,zP_1\rangle=c_2-c^2$，故圆心为 $c^2$、半径 $1-|c|^2$、反射参数 $\rho_1=(c_2-c^2)/(1-|c|^2)$。递推给 $P_2=z^2-cz-\rho_1(1-\bar c z)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+中心 $c_1^2=1/4$，半径 $3/4$，输入 $-1/2$ 的差为 $-3/4$，故 $\rho_1=-1$。首一零范数多项式
+$P_2=z(z-1/2)+(1-z/2)=z^2-z+1$，根为 $e^{\pm i\pi/3}$。两节点关于实轴共轭，要求 $c_1=1/2$ 为实数，虚部方程使权重相等，故各为 $1/2$。再核对其二阶矩为 $\cos(2\pi/3)=-1/2$，满足新读数。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+由上述零矩，$p_n=1,P_n=z^n,\delta_n=1$，中心 $d_n=0$，可行盘 $|c_{n+1}|\le1$。边界 $\rho_n=e^{i\theta}$ 给 $P_{n+1}=z^{n+1}-e^{i\theta}$，各节点 $z_j=\exp(i(\theta+2\pi j)/(n+1))$，$0\le j\le n$。等权 $1/(n+1)$ 的前 $n$ 个非零阶矩由根单位和为零，$n+1$ 阶为 $e^{i\theta}$。边界实现唯一（定理25.2），因此这些权重就是唯一权重。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+$d_1=(i/2)^2=-1/4$，$\delta_1=1-1/4=3/4$，可行盘为 $|c_2+1/4|\le3/4$。若 $c_2=-1/4$，$\rho_1=0$，所以 $\delta_2=\delta_1=3/4$，且 $p_2=p_1$。新增可变系数对应的方向与旧极小多项式没有产生进一步投影分量，故极小值不降低。
+
+</div>
+
+## 第26章　正定圆周矩的多步延拓如何累积平均对数的损失
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$\delta_1=1-1/4=3/4$，$\delta_2=(3/4)(1-1/9)=2/3$，$D_2=\delta_0\delta_1\delta_2=1/2$。平均对数最优值 $S_2=\log(2/3)$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$\delta_N=\prod_{j=0}^{N-1}(1-(j+2)^{-2})=\prod_{k=2}^{N+1}((k-1)/k)((k+1)/k)$。两乘积各自望远镜化，得
+$$
+ \delta_N=\frac1{N+1}\frac{N+2}{2}=\frac{N+2}{2(N+1)} .
+$$
+所以极限 $1/2>0$，与反射参数模的平方和 $\sum_{k\ge2}k^{-2}$ 收敛相符。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$\delta_N=\prod_{k=2}^{N+1}(1-1/k)=1/(N+1)\to0$。每个因子均严格正，且每一个新反射参数模严格小于一，所以所有有限 Toeplitz 矩阵由定理26.2 保持正定。但是随着阶数趋于无穷，紧致有限阶段的平方范数极小值仍可趋零。这里 $\sum|\rho_j|^2=\sum_{k\ge2}1/k=\infty$，与 (26.3) 相合。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+由第二十四章一阶最大平均对数密度及定理26.4，补全密度为
+$f_1(z)=(1-|c|^2)/|1-\bar c z|^2$。由第24章递推，各正阶矩恰为 $c_k=c^k$（$k\ge1$）。也可由圆上两个几何级数展开再积分得到。对于所有 $n\ge1$，$\delta_n=\delta_1=1-|c|^2$，因为其余反射参数全为零。补全是均匀圆周测度恰当 $c=0$；否则第一阶矩本身非零，与均匀测度不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+令 $u=|\rho_n|^2\in[0,1)$。由 $-\log(1-u)=\int_0^u(1-v)^{-1}dv\ge u$；若 $u\le1/2$，积分被积函数至多二，因此下降量至多 $2u$。当 $|\rho_n|=1$，$T_{n+1}$ 半正定、$\delta_{n+1}=0$，唯一相容测度为有限原子，不存在正的连续密度的同类候选；把平均对数定义为绝对连续密度的对数积分，只能得到负无穷，因为其绝对连续部分为零。于是此时不可报告一个有限的最优 $S_{n+1}$，也不能套用分母在圆上无零点的正定情形公式。
+
+</div>

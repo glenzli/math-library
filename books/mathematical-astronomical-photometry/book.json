@@ -199,6 +199,16 @@
       "title": "第三十七章　平方可见度的精确唯一性，为什么并不保证亮度反演稳定"
     },
     {
+      "id": "spherical-emissivity-abel-projection-and-inversion",
+      "file": "38_spherical_emissivity_abel_projection_and_inversion.md",
+      "title": "第三十八章　薄的球对称发光体，从一张亮度剖面能否恢复其径向发光率"
+    },
+    {
+      "id": "abel-noisy-inversion-cumulative-and-sharp-holder-rate",
+      "file": "39_abel_noisy_inversion_cumulative_and_sharp_holder_rate.md",
+      "title": "第三十九章　亮度测量有一点误差时，能把局部发光率恢复到什么精度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

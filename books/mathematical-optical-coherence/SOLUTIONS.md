@@ -1522,3 +1522,67 @@ $$
 由第30.1题的最高项论证，任何非零多项式 $f$ 若次数为 $n$，则 $L_c f$ 次数为 $n+2$（$c>0$）。而 $\chi f$ 次数至多 $n$，不能相等。Legendre 多项式的有限线性组合可在图范数中逼近域内元素，并不意味着基向量自身已经对角化扰动后的 $L_c$；共同本征模态需要对新算子作谱分解。定理 30.4 证明共同基存在，但它的非零本征函数都不可能是多项式。
 
 </div>
+
+## 第31章　有限 Fourier 变换与共同微分模态，如何读出小带宽时的谱阶数
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由复 Hilbert 空间内积，伴随核为原核交换两个变量后取复共轭，即 $e^{-icxy}$。$F_c^*F_c$ 的核是 $\int_{-1}^1 e^{ict(y-x)}dt=2\sin(c(x-y))/(c(x-y))$；反向复共轭给 $F_c F_c^*$ 相同的实偶核，故正规。乘 $c/(2\pi)$ 就是 $k_c(x-y)=\sin(c(x-y))/[\pi(x-y)]$，得到 (31.2)。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+展开 $e^{icxy}=\cos(cxy)+i\sin(cxy)$。若 $f$ 实偶函数，乘正弦成为 $y$ 的奇函数、积分零，输出是实余弦积分；若 $f$ 实奇函数，余弦部分积分为零，输出是纯虚正弦积分。若 $F_cf=\zeta f$ 且非零实 $f$，第一种迫使 $\zeta$ 实，第二种迫使 $\zeta$ 纯虚。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$d_0=\frac12\int_{-1}^1x^2dx=1/3$；$d_1=\frac32\int_{-1}^1x^4dx=3/5$。又 $m_0=\sqrt2,m_1=\sqrt{2/3}$，所以由 (31.7)，$\lambda_0\sim (4/(2\pi))c=2c/\pi$，$\lambda_1\sim ((4/9)/(2\pi))c^3=2c^3/(9\pi)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$p_2=\sqrt{5/2}(3x^2-1)/2$，所以 $m_2=\tfrac12\sqrt{5/2}\,(3\cdot2/5-2/3)=\frac4{15}\sqrt{5/2}=\frac23\sqrt{2/5}$。于是 $m_2^4/(2\pi(2!)^2)=(64/2025)/(8\pi)=8/(2025\pi)$，故 $\lambda_2(c)\sim 8c^5/(2025\pi)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+对 $|x|,|y|\le1$，把 $e^{icxy}$ 展开至 $n-1$ 阶，余项统一为 $O(c^n)$（$n=0$ 时只需用核有界）。正交条件使各低次项的 $y$ 积分均为零。故 $|F_cf(x)|\le C_n c^n\|f\|_1\le\sqrt2 C_n c^n$，再求 $x$ 的 $L^2$ 范数得所求。这个估计识别了低次矩消失时有限 Fourier 输出的特定小参数高阶衰减，而不仅是对所有输入的统一有界性。
+
+</div>
+
+## 第32章　带限积分谱的增长率，为什么精确地由本征函数的端点值决定
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$K_c'$ 是两个秩一实正算子的和，系数 $1/\pi>0$，故正。对实 $f$，$\langle f,K_c'f\rangle=\pi^{-1}[(\int f\cos)^2+(\int f\sin)^2]=\pi^{-1}|\int e^{icy}f(y)dy|^2$，即所求。对一般复 $f$，两个实积分的复模平方之和仍非负。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+设 $\psi=a z^m+O(z^{m+1})$、$z=x-1,a\ne0$。$-(1-x^2)\psi''=(2z+z^2)\psi''$ 的 $z^{m-1}$ 项是 $2m(m-1)a$，$2x\psi'$ 的对应项是 $2ma$，而乘法项 $(c^2x^2-\chi_n)\psi$ 至少从 $z^m$ 起。故最低阶系数 $2m^2a$ 必须为零，矛盾。解析性排除了所有 Taylor 系数都消失但函数非零的情形，所以端点非零。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+由 (32.4)，对数比值为 $\int_{c_0}^{c_1}2|\psi_n(c;1)|^2dc/c$，至多 $2M\int_{c_0}^{c_1} dc/c=2M\log(c_1/c_0)$，故 $1<\lambda_n(c_1)/\lambda_n(c_0)\le(c_1/c_0)^{2M}$。严格大于一来自端点非零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+由正交基的 Parseval，$\sum_n |\int\psi_n\cos(cx)|^2+\sum_n |\int\psi_n\sin(cx)|^2=\int_{-1}^1(\cos^2(cx)+\sin^2(cx))dx=2$。另一方面每项两平方和为 $|(F_c\psi_n)(1)|^2=|\zeta_n|^2|\psi_n(1)|^2=(2\pi/c)\lambda_n(c)|\psi_n(1)|^2$。求和并乘 $c/(2\pi)$，得 $\sum_n\lambda_n|\psi_n(1)|^2=c/\pi$，完全没有交换迹和微分。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+记 $R(c)=\log[\lambda_n(c)/c^{2n+1}]$，由于 $\lambda_n(c)>0$ 可定义。由 (32.5)，$R'(c)=O(c)$ 在充分小的正 $c$ 上成立。因此 $\int_0^{c_0}|R'(c)|dc<\infty$，$R(c)=R(c_0)-\int_c^{c_0}R'(s)ds$ 在 $c\downarrow0$ 时趋于某个有限实值。指数化得比值趋有限严格正数；该常数的具体值需要如 (31.7) 的低次矩计算。
+
+</div>

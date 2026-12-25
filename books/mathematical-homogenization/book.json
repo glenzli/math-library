@@ -189,6 +189,16 @@
       "title": "第三十五章　有体源时，同一个随机热阻怎样同时改变温度与端点通量"
     },
     {
+      "id": "binary-random-layers-effective-conductivity-large-deviations",
+      "file": "36_binary_random_layers_effective_conductivity_large_deviations.md",
+      "title": "第三十六章　随机层的等效导热率偏离平均值很多时，这样的样本有多罕见"
+    },
+    {
+      "id": "conditioned-binary-layer-profile-and-hypergeometric-rate",
+      "file": "37_conditioned_binary_layer_profile_and_hypergeometric_rate.md",
+      "title": "第三十七章　固定整块材料的导热率之后，中间温度仍会怎样偏离直线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

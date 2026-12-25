@@ -2404,3 +2404,78 @@ $$
 最后用了 $k=0$。过去指向的共动束初始膨胀率虽变成 $-3H<0$，但沿其切向的 Ricci 二次型仍为 $-3H^2<0$，因此定理 48.4 的收敛条件不满足。定理 49.2 也要求过去区间中 $\ddot a\le0$，这里实际上 $\ddot a>0$。共动线的固有时为 $t$，可以在这个正尺度坐标片向过去趋于 $-\infty$，故不违背任何一条有条件的聚焦定理。至于该时空片的非共动测地线是否有有限过去长度，应单独分析，如第 46 章所做，不能从共动时间范围直接判定。
 
 </div>
+
+## 第50章　共形缩放保持光锥，为什么却会改变仿射参数和曲率
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+若 $u=u_0$ 常数，所有一阶、二阶导数为零，所以两 Levi–Civita 联络相同，Ricci 张量（两个协变指标）也相同。标量曲率 $\operatorname{Scal}_{\tilde g}=e^{-2u_0}\operatorname{Scal}_g$，因为缩并使用了逆度量。类时固有时间隔满足 $d\tilde\tau=e^{u_0}d\tau$，长度放大同一正比例因子。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+由 (50.3)，新仿射长度为
+$$
+ \int_1^L(1+\lambda)^{-2}d\lambda
+ =\frac12-\frac1{1+L}.
+$$
+当 $L\to\infty$ 时趋于有限值 $1/2$。这说明沿这一轨迹原仿射参数的无限长度可以在共形缩放后成为有限长度；是否还能在更大时空中继续延拓，要另行考察流形与度量的边界。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+$d=2$ 时
+$\widetilde{\operatorname{Ric}}_{ij}=\operatorname{Ric}_{ij}-g_{ij}\Box_g u$，
+$\operatorname{Scal}_{\tilde g}=e^{-2u}(\operatorname{Scal}_g-2\Box_g u)$。若 $g$ 平直且 $\Box_gu=0$，右侧为零。二维中 Riemann 曲率张量由标量曲率及度量的代数对称形式决定，故零标量曲率给 Riemann 张量也为零，从而新度量局部平直。该最后一步利用了二维特殊性，不能直接推广到高维。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+$\partial_\eta u=\kappa$，空间导数零，Hessian 全零，$\Box_{g_0}u=0$，$|du|_{g_0}^2=-\kappa^2$。由 (50.4) 第一式，
+$\widetilde{\operatorname{Ric}}_{00}=2\kappa^2-2\kappa^2=0$，
+$\widetilde{\operatorname{Ric}}_{ii}=2\kappa^2$（不求和），非对角为零。用 $\tilde g^{ii}=e^{-2u}g_0^{ii}$ 缩并得到标量曲率 $6\kappa^2e^{-2\kappa\eta}$，与第二式
+$e^{-2u}[0-0-6(-\kappa^2)]$ 相同。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+$a''=p(p-1)\eta^{p-2}$，例题 50.4 给 $\operatorname{Scal}_{\tilde g}=6p(p-1)\eta^{-2p-2}$。对平直度量零直线以 $\eta$ 为仿射参数，(50.3) 给新仿射长度 $\int_{\eta_0}^L a(\eta)^2 d\eta=\int_{\eta_0}^L \eta^{2p}d\eta$（$\eta_0>0$）。当 $2p\ge-1$ 时积分发散，包括等号的对数发散；当 $p<-1/2$ 时积分收敛。结论仅关于朝该参数端点的仿射长度。
+
+</div>
+
+## 第51章　标量二阶算子在共形缩放下为何要连同曲率项一起改变
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$d=2$ 时 $p=c_d=0$，所以 $L_g=\Box_g$，(51.1) 给 $\Box_{\tilde g}f=e^{-2u}\Box_g f$，恰为 (51.2) 右侧权重 $e^{-(0+2)u}$。上一章的二维曲率变换因曲率系数为零，在此不影响算子。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+当 $u=u_0$ 常数，$\Box_{\tilde g}=e^{-2u_0}\Box_g$、$\operatorname{Scal}_{\tilde g}=e^{-2u_0}\operatorname{Scal}_g$，所以普通 $f$ 满足 $L_{\tilde g}f=e^{-2u_0}L_g f$。若再乘常数权重 $e^{-pu_0}$，则线性性给两边共同因子 $e^{-(p+2)u_0}$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+$d=3$ 得 $p=1/2,c_d=1/8$，故 $2c_d(d-1)=1/2=p$，$c_d(d-1)(d-2)=1/4=p^2$。$d=6$ 得 $p=2,c_d=1/5$，故 $2c_d(d-1)=2=p$，$c_d(d-1)(d-2)=4=p^2$。在两个维数中，一阶项同样因 $2p=d-2$ 抵消，两个零阶缩放附加项的系数也与曲率项严格相抵。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+$a''/a=2/\eta^2$，故 $\xi=0$ 时零阶系数为 $-2/\eta^2$，$\xi=1/6$ 时为零。空间常量模式使 $\Delta_{\mathbf x}\chi=0$。最小耦合给 $\chi''-2\chi/\eta^2=0$，代入 $\eta^\alpha$ 得 $\alpha(\alpha-1)-2=0$，根 $2,-1$，故通解 $A\eta^2+B\eta^{-1}$。共形耦合给 $\chi''=0$，通解 $C+D\eta$（$\eta>0$）。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+定义 $\phi=\chi/a$，由 $d=4$ 的 (51.2)，
+$(\Box_{\tilde g}-\operatorname{Scal}_{\tilde g}/6)(\chi/a)=a^{-3}\Box_{g_0}\chi=0$，正是此时的 (51.4)。若 $\chi=1$，则 $\phi=a^{-1}$。在 (51.3) 中直接代入 $\phi'= -a'/a^2$、$\phi''=-a''/a^2+2(a')^2/a^3$，一阶耦合项抵消平方导数，得到 $\Box_{\tilde g}\phi=a''/a^4$；而 $\operatorname{Scal}_{\tilde g}\phi/6=(a''/a^3)/a=a''/a^4$，相减为零。
+
+</div>

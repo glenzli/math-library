@@ -179,6 +179,16 @@
       "title": "第三十三章　完整速度分布如何趋向高斯，而不只是几个矩趋对"
     },
     {
+      "id": "gaussian-velocity-entropy-and-log-sobolev",
+      "file": "34_gaussian_velocity_entropy_and_log_sobolev.md",
+      "title": "第三十四章　速度扩散回到 Maxwell 分布时，相对熵为什么也按指数衰减"
+    },
+    {
+      "id": "gaussian-channel-entropy-contraction-and-nonnormal-ou",
+      "file": "35_gaussian_channel_entropy_contraction_and_nonnormal_ou.md",
+      "title": "第三十五章　不同速度方向耦合之后，怎样找出最慢的熵收缩方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

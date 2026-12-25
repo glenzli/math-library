@@ -36,6 +36,8 @@
 28. [把照明方向反过来，怎样从亮度中分出物体的相位](28_weak_object_transfer_and_opposite_illumination_phase.md)
 29. [第二十九章　有限区间上的带限相干核，究竟拥有多少接近完整的模态](29_bandlimited_sinc_coherence_trace_and_spectral_transition.md)
 30. [第三十章　为什么一张带限积分核也能由微分方程的本征模态来描述](30_prolate_commuting_legendre_operator_and_common_modes.md)
+31. [第三十一章　有限 Fourier 变换与共同微分模态，如何读出小带宽时的谱阶数](31_finite_fourier_common_modes_and_small_bandwidth_asymptotics.md)
+32. [第三十二章　带限积分谱的增长率，为什么精确地由本征函数的端点值决定](32_sinc_eigenvalue_derivative_endpoint_and_monotonicity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -56,3 +58,5 @@
 第二十七章从非相干叠加的倾斜照明推导部分相干传递交叉系数，区分各级透过与共同成纹；第二十八章借零级与弱侧带的配对，证明相反照明的和差分离并解出半孔径相衬传递频带。
 
 第二十九章由带限积分算子的迹、平方迹控制有限区间相干模态计数和对数谱过渡；第三十章明确 Legendre 型自伴微分算子的定义域，证明与 sinc 核交换并得到共同本征基。
+
+第三十一章建立有限 Fourier 与 sinc、Legendre 扰动的共同模态，给出小参数谱首项；第三十二章证明共同谱分支的端点导数公式与严格递增性，核对小带宽对数导数和迹。

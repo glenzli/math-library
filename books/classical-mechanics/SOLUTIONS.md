@@ -1936,3 +1936,77 @@ $$
 另一方面练习 36.1 已得 $\Omega(E)=\omega[1+3\beta E/(4\kappa^2)+O(E^2)]$。代入 $E=\omega I+O(I^2)$、$\omega^2=\kappa/m$ 后，得到的 $I$ 一次系数同为 $3\beta/(4\kappa m)$。若是精确等时势，则 $T(E)=2\pi/\omega$ 在其能量范围内恒定，由 (36.5) 直接积分 $I=E/\omega$。反函数 $E(I)=\omega I$ 精确成立，所有更高阶作用量系数都为零（而非仅二次系数消失）。
 
 </div>
+
+## 第37章　匀速角变量上求一个原函数，为什么有时会被小除数阻挡
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\cos(2\theta_1-\theta_2)$ 对应 $k=(2,-1)$ 及其负号，$k\cdot\omega=2-2=0$，所以不相容。$\sin(\theta_1+\theta_2)$ 对应 $k=(1,1)$，$k\cdot\omega=3\ne0$；取 $u=-\cos(\theta_1+\theta_2)/3$，直接求 $D_\omega u=\sin(\theta_1+\theta_2)$ 且平均为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+若 $f$ 连续且 $\int_0^{2\pi}f=0$，取 $u(\theta)=\omega^{-1}\int_0^\theta f(t)dt$，该函数及导数周期，减去其平均可得唯一零平均解。非零整数 $k$ 有 $|k\omega|\ge|\omega|$，(37.3) 可取 $\tau=0,\gamma=|\omega|$。由 Fourier 系数公式，$\|u\|_{H^s}^2=\sum_{k\ne0}(1+k^2)^s|f_k|^2/(k^2\omega^2)\le|\omega|^{-2}\|f\|_{H^s}^2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由 $|u_k|\le\gamma^{-1}|k|^\tau|f_k|$，支撑内 $|k|\le K$ 给 $|u_k|\le \gamma^{-1}K^\tau|f_k|$，Parseval 求和得第一式。梯度的所有分量平方和给 $\sum |k|^2|u_k|^2$，同理至多 $\gamma^{-2}K^{2\tau+2}\|f\|_2^2$，开方得第二式。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+写 $k=(m,n)\ne(0,0)$。若 $n=0$，$|m|\ge1$，可直接取所需固定常数。若 $n\ne0$，$m^2-2n^2$ 是非零整数，所以
+$|m+\sqrt2 n||m-\sqrt2 n|\ge1$。
+由 $|m-\sqrt2n|\le\sqrt3\sqrt{m^2+n^2}=\sqrt3|k|$（Cauchy），得到 $|m+\sqrt2 n|\ge1/(\sqrt3|k|)$。因此 $\gamma=1/\sqrt3,\tau=1$ 在全部非零模式适用。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+取 $f(\theta)=\sum_j |k_j|^{-j/2}\cos(k_j\cdot\theta)$。任一固定阶 $s$ 的导数由 $\sum_j |k_j|^{s-j/2}$ 控制，因 $|k_j|\ge2^j$，充分大的 $j$ 使该和有限，故光滑实值且均值零。若序列中有一个真正共振模态，它的目标系数非零便已否定可解性。若序列所有模态非共振，由 Fourier 方程，
+$|u_{k_j}|\ge |k_j|^{j/2}/2$，其增长超过所有固定幂，而任何分布的 Fourier 系数只能以固定幂为上界。因此同样不存在分布解。
+
+</div>
+
+## 第38章　Hamilton 扰动的一阶平均怎样在保持正则结构的条件下进行
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$D_\omega=\omega\partial_\theta$，角平均 $F_0=0$，故 $S=(A/\omega)\sin\theta$。辅助 Hamilton 流给 $\dot\theta=0$、$\dot I=-(A/\omega)\cos\theta$，所以
+$\Phi_S^\varepsilon(\theta,I)=(\theta,I-\varepsilon (A/\omega)\cos\theta)$。
+代入原 $H_\varepsilon=\omega I+\varepsilon A\cos\theta$ 得 $\widehat H_\varepsilon=\omega I$，精确抵消，不存在更高阶余项。该特殊性依赖线性的 $H_0$ 与不含 $I$ 的 $S$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$\omega(I)=I$，角平均为零，取 $S=\sin\theta/I$，在所述区域光滑。Poisson 括号给
+$\{H_0,S\}=-I\partial_\theta S=-\cos\theta$，
+$\{F,S\}=(\partial_\theta F)(\partial_I S)=(-\sin\theta)(-\sin\theta/I^2)=\sin^2\theta/I^2$。
+在 $I=0$ 附近除数 $I$ 无统一正下界且所求 $S$ 本身奇异，所以该解不能直接用来生成跨过 $I=0$ 的光滑正则变换。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+新系统 $\dot I_1=\varepsilon B\sin(\theta_1-\theta_2)$、$\dot I_2=-\varepsilon B\sin(\theta_1-\theta_2)$。故 $\frac d{dt}(I_1+I_2)=0$ 恒成立，而 $\frac d{dt}(I_1-I_2)=2\varepsilon B\sin(\theta_1-\theta_2)$。因为角差恒定，第二量保持常值当且仅当 $\varepsilon B=0$ 或该角差的正弦为零。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+从 (38.5)，$|I(t)-I(0)|\le C\varepsilon^2|t|\le CT|\varepsilon|$。辅助流是短时间 $\varepsilon$ 的光滑 Hamilton 流，在经过的紧区域内 $\dot I=-\partial_\theta S$ 有界，所以原坐标动作量 $\mathcal I$ 与新坐标动作量 $I$ 逐点相差至多 $C_1|\varepsilon|$。因此
+$|\mathcal I(t)-\mathcal I(0)|\le|\mathcal I(t)-I(t)|+|I(t)-I(0)|+|I(0)-\mathcal I(0)|\le(2C_1+CT)|\varepsilon|$。该论证要求轨迹和短时间辅助流始终在已验证的区域，不是全时稳定性。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+用定理38.1 的积分展开，光滑性使二阶系数为
+$\{F,S\}+\frac12\{\{H_0,S\},S\}$。而 $\{H_0,S\}=F_0-F$，代入得 $\tfrac12\{F,S\}+\tfrac12\{F_0,S\}$，其余项为 $O(\varepsilon^3)$ 在紧集上（可再用一次积分 Taylor 公式）。第38.1题中 $F_0=0$，且 $F$ 与 $S$ 都不依赖 $I$，故 $\{F,S\}=0$，二阶项确实消失，与精确解相符。
+
+</div>

@@ -30,6 +30,8 @@
 22. [有限相位测度消去多项式及混叠](22_finite_phase_measure_annihilators_and_aliasing.md)
 23. [相位矩没有退化时，怎样找一个不会在圆上消失的多项式](23_positive_phase_moments_minimum_polynomial_and_zero_geometry.md)
 24. [同一组相位矩能配许多谱，怎样选出平均对数最大的一份](24_phase_moment_log_spectrum_extension_and_recurrence.md)
+25. [第二十五章　测得前几阶相位矩后，下一个复数读数能落在哪里](25_circular_moment_extension_disk_and_reflection_recursion.md)
+26. [第二十六章　正定圆周矩的多步延拓如何累积平均对数的损失](26_toeplitz_determinant_product_and_phase_entropy_extensions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +48,5 @@
 第二十一章由整数阶相位读数的 Toeplitz 正性判定共同相位谱的相容性；第二十二章以秩亏损和消去多项式恢复唯一有限相位分布，并区分近节点与整周频率混叠。
 
 第二十三章从严格正相位矩求极小多项式并定位零点；第二十四章构造相容的最大平均对数谱和高阶矩递推。
+
+第二十五章求圆周矩下一阶可行圆盘、反射递推与边界有限原子唯一性；第二十六章建立 Toeplitz 行列式和平方范数乘积、严格反射参数的无限相容性及最大平均对数圆心补全。

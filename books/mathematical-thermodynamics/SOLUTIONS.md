@@ -2021,3 +2021,67 @@ $4\sqrt{\sum_i n_i^2/\alpha_i^2}/\tau\ge4|n|/(\tau\max_i\alpha_i)$。
 $\sigma_1(2\pi)^{-2}\Gamma(4)\zeta(3)=3\zeta(3)/\pi$（$\sigma_1=2\pi$）。
 
 </div>
+
+## 第41章　把两个温度的平衡态放在一起，能否用熵给它们之间的差异定量
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+新配分函数 $\tilde Z=e^{-\beta c}Z$，分子分母同时乘 $e^{-\beta c}$，故概率不变。新平均能量 $\tilde U=U+c$，中心化能量 $\tilde E_i-\tilde U=E_i-U$，故方差不变。相对熵由概率确定不变，而长度由方差给出也不变。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+令新反温度 $s$，新概率 $\tilde p_s(i)=e^{-saE_i}/\sum e^{-saE_j}=p_{as}(i)$。对应方差 $\tilde V(s)=a^2 V(as)$，换元 $\beta=as$ 后 $\int_{\beta_0/a}^{\beta_1/a}\sqrt{\tilde V(s)}ds=\int_{\beta_0}^{\beta_1}\sqrt{V(\beta)}d\beta$。这是能量单位或整体能级缩放时相应改反温度后的不变性。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+所有权重正且能量不全相等，所以 $V>0$ 在整个有限区间成立；连续性与紧性给 $v_-=\min V>0$、$v_+=\max V<\infty$。用 (41.4) 在积分内以下、上界代替 $V$，并用 $\int_0^1(1-s)ds=1/2$，即得两界。两端点的前后顺序不影响此界，因为 (41.4) 已含步长平方。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$g_0=g_1=1$ 时 $\beta=0$ 有 $r=1/2$，$\beta\to+\infty$ 有 $r\to0$，由 (41.11) 长度为 $2\arcsin(1/\sqrt2)=\pi/2$。$\beta\to-\infty$ 时 $r\to1$，故从负端至正端的总长为 $2(\arcsin1-\arcsin0)=\pi$，是球面上四分之一大圆弧长的两倍。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+$p_0=(1/2,1/2)$，$p_\alpha=(3/4,1/4)$。故 $D(p_0\mid p_\alpha)=\frac12\log(2/3)+\frac12\log2=\frac12\log(4/3)$；$D(p_\alpha\mid p_0)=\frac34\log(3/2)+\frac14\log(1/2)=\frac34\log3-\log2$。两式之和为 $\frac14\log3$。右侧 $(\alpha-0)(U(0)-U(\alpha))=(\log3/\Delta)(\Delta/2-\Delta/4)=\frac14\log3$，相符。
+
+</div>
+
+## 第42章　把温度分成很多小步，每一步怎样安排才使总熵增加最少
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+能量不全相同给 $U'(\beta)=-V(\beta)<0$。$\alpha>\beta$ 时 $U(\alpha)<U(\beta)$，系统向较冷热库放出正热量 $U(\beta)-U(\alpha)$。由 (41.4)，$D(p_\beta\mid p_\alpha)=(\alpha-\beta)^2\int_0^1(1-s)V(\beta+s(\alpha-\beta))ds>0$，由 (42.2) 即总熵严格正。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+取 $\beta_A<t<\beta_B$。原熵 $D(p_{\beta_A}\mid p_{\beta_B})$，新熵是 $D(p_{\beta_A}\mid p_t)+D(p_t\mid p_{\beta_B})$。用 (41.3) 相减，$\psi$ 项全部相消，结果 $(\beta_B-t)(U(\beta_A)-U(t))>0$。因 $V>0$ 使 $U$ 严格递减，故拆分后严格降低总熵。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+若 $V\equiv v>0$，由 (41.4) 每步熵严格等于 $v h_j^2/2$。又 $h_j\ge0,\sum h_j=\beta_B-\beta_A$，Cauchy 给 $\sum h_j^2\ge(\beta_B-\beta_A)^2/N$，仅等间距达到。因此精确最小值为 $v(\beta_B-\beta_A)^2/(2N)=L^2/(2N)$。这里把 $V$ 当成恒定的数学度量即可，不需要强行用有限非平凡能级实现它。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+等简并两能级的 $r(\beta)=1/(1+e^{\beta\Delta})$，在 $\beta>0$ 时 $0<r<1/2$ 且 $r'=-\Delta r(1-r)<0$。$V'=\Delta^2(1-2r)r'<0$。由 (42.8)，最优分区下一步反温度间隔严格大于上一步，因为左积分严格大于 $V(t_j)(t_j-t_{j-1})$。等反温度分步的系数是 (42.9) 左侧；$V$ 严格递减非恒定，Cauchy 严格不等式使该系数大于等热力学长度分步的 $L^2/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+等长度分区每段 $d_j=L/N$，但 $d_j=\int_{t_{j-1}}^{t_j}\sqrt V\,ds\ge\sqrt{v_-}h_j$，故 $h_j\le L/(N\sqrt{v_-})$。由 (42.7)，单步误差至多 $C h_j d_j^2$，求和不超过 $C[L/(N\sqrt{v_-})]\cdot N(L/N)^2=C L^3/(\sqrt{v_-}N^2)$，即 $O(N^{-2})$。
+
+</div>

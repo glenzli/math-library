@@ -48,6 +48,8 @@
 38. [第三十八章　只测量热容，能够恢复一个系统的能级吗](38_heat_capacity_inverse_finite_spectra_and_temperature_window.md)
 39. [第三十九章　为什么谐振子各自难以被激发，一块低温晶体的热容却能呈现幂律](39_harmonic_oscillator_debye_dimension_and_heat_capacity.md)
 40. [第四十章　有限晶格在降温时先看见能隙，还是先看见 Debye 幂律](40_periodic_harmonic_lattice_finite_size_thermal_crossover.md)
+41. [第四十一章　把两个温度的平衡态放在一起，能否用熵给它们之间的差异定量](41_finite_gibbs_relative_entropy_fisher_and_thermodynamic_length.md)
+42. [第四十二章　把温度分成很多小步，每一步怎样安排才使总熵增加最少](42_discrete_thermalization_entropy_and_equal_length_partitions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -78,3 +80,5 @@
 第三十七章从简并比的热容峰精确关系，证明任意多个分离谱尺度可以分别形成热容极大点；第三十八章通过热容积分和有限指数和逐级识别能级，证明整谱唯一性与有限温度窗口的反演不稳定性。
 
 第三十九章从量子谐振子求 Debye 热容的维数律、Gamma–zeta 系数及高低温边界；第四十章以周期标量晶格精确谱区分有限尺寸能隙、热力学低温律及同时尺度的过渡函数。
+
+第四十一章求有限 Gibbs 族的相对熵、Fisher 信息和热力学长度，以及两能级的精确积分；第四十二章把逐级完全热化的熵代价化为相对熵，证明等热力学长度分区的渐近最优性与有限步驻点方程。

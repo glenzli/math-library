@@ -1934,3 +1934,67 @@ $$
 角阶内的和是 $\frac12\partial_{\boldsymbol e} \sum_mY_{\ell m}^2=0$，因为加法公式对角和为常数。由 (34.2)、(35.5) 和定理 35.4，两个变量族各自在概率空间的 $L^2$ 中收敛，Cauchy 不等式保证协方差随之收敛，故极限协方差仍零。两变量共同高斯，因为它们是高斯有限展开的 $L^2$ 极限；共同高斯且协方差为零，故独立（退化零方差也成立）。
 
 </div>
+
+## 第36章　随机天空图上的等值线平均有多长，能否仅从角谱算出来
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\ell=3$ 时 $w/v=\ell(\ell+1)/2=6$。由 (36.5)，单位标准化水平处平均长度为 $2\pi\sqrt6\,e^{-1/2}$，零水平为 $2\pi\sqrt6$，前者恰为后者的 $e^{-1/2}$ 倍。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+设 $C_0=C_1=c$。$v=(1+3)c/(4\pi)=c/\pi$，$w=3\cdot2c/(8\pi)=3c/(4\pi)$，所以 $w/v=3/4$，零水平期望长度 $2\pi\sqrt{3/4}=\sqrt3\pi$。随机常数增加点值方差却不增加方向导数方差，因此相对于梯度变化，阈值可能被平移得更难穿越，平均长度缩短；若没有随机常数，纯一阶场长度恒 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$Y'$ 密度 $(2\pi w)^{-1/2}e^{-x^2/(2w)}$，故 $\mathbb E|Y'|=2(2\pi w)^{-1/2}\int_0^\infty x e^{-x^2/(2w)}dx=2w/\sqrt{2\pi w}=\sqrt{2w/\pi}$。代入定理36.3 的穿越计算，期望为 $2\sqrt{w/v}e^{-u^2/(2v)}$。$w,v>0$，指数随非负变量 $|u|$ 严格递减，所以平均穿越次数严格减小。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+纬圈参数为 $(\sqrt{1-c^2}\cos s,\sqrt{1-c^2}\sin s,c)$，故长度 $2\pi\sqrt{1-c^2}$。大圆法向 $n=(n_1,n_2,n_3)$ 产生的交点方程为 $\sqrt{1-c^2}(n_1\cos s+n_2\sin s)=-cn_3$。有两个横截根当且仅当 $(1-c^2)(1-n_3^2)>c^2n_3^2$，即 $|n_3|<\sqrt{1-c^2}$；反向不等式时零根，等号是零面积例外。因球面上 $n_3$ 的归一化面积分布在 $[-1,1]$ 均匀，积分为 $4\pi\cdot2\sqrt{1-c^2}=8\pi\sqrt{1-c^2}$，乘 $1/4$ 即长度。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+只有 $C_0>0$ 时，每个样本在球面上是随机常数，$w=0$，梯度恒零，共同点值梯度的三维密度不存在；同样，大圆限制的导数方差零，非退化二维穿越证明无法直接应用。不过给定阈值 $u$ 固定，连续的非退化正态常数以概率零恰等于它，故几乎必然等值集为空，长度零。若偶然相等，等值集是整个球面，并非一维曲线。
+
+</div>
+
+## 第37章　超过一个温度阈值的球面面积，除了平均值还能求出哪些涨落
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$A_a-A_b=(4\pi)^{-1}\int{\bf1}_{a<Z(n)\le b}d\sigma(n)$。由 Fubini 及单点标准正态性，期望为 $Q(a)-Q(b)=\int_a^b\varphi(z)dz$，等于单个标准正态值落在 $(a,b]$ 的概率。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+由 (37.7)，$b_1=1/4$，$b_2=(1/4)^2+(3/4)^2/5=1/16+9/80=7/40$。在 $a=1$，(37.8) 给 $\operatorname{Var}(A_1)\ge\varphi(1)^2(1/4+7/80)=(27/80)e^{-1}/(2\pi)=27/(160\pi e)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+三阶球谐为奇函数，于是 $Z(-n)=-Z(n)$，概率一的样本零水平面积为零。故正、负区域由对径映射一一对应、面积相等，且总面积 $4\pi$，所以 $A_0=1/2$ 几乎必然。对 $a\ne0$，$p_3=1$、$p_0=0$，(37.8) 给 $\operatorname{Var}(A_a)\ge\varphi(a)^2a^2/14>0$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+由生成函数可得 $\mathrm H_j(-z)=(-1)^j\mathrm H_j(z)$，所以奇编号 $j$ 时 $\mathrm H_j(0)=0$。在 (37.6) 的系数 $\mathrm H_{k-1}(0)^2$，若 $k$ 偶，则 $k-1$ 奇，因此系数零。奇角阶模型的 $\rho$ 是奇函数，所以对所有保留的奇数 $k$，$\rho^k$ 仍奇，其积分 $b_k=0$。因而整个方差级数为零，与逐样本半面积一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+此时 $Z(n)=G$ 全球共享一个标准正态，故 $A_a={\bf1}_{G>a}$，Bernoulli 参数 $Q(a)$，其方差 $Q(a)(1-Q(a))$。在 (37.6) 中所有 $b_k=1$，由 (37.4) 的 Parseval 关系，级数恰为该方差；该推导允许这种退化相关情形。零阈值再用 (37.10)，积分为 $\int_{-1}^1\pi/2\,dt=\pi$，除以 $4\pi$ 为 $1/4$，也与 $Q(0)=1/2$ 一致。与上一章的等值曲线证明不同，本章面积方差的公式不需要梯度方差严格正。
+
+</div>

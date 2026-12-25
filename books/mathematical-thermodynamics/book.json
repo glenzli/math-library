@@ -214,6 +214,16 @@
       "title": "第四十章　有限晶格在降温时先看见能隙，还是先看见 Debye 幂律"
     },
     {
+      "id": "finite-gibbs-relative-entropy-fisher-and-thermodynamic-length",
+      "file": "41_finite_gibbs_relative_entropy_fisher_and_thermodynamic_length.md",
+      "title": "第四十一章　把两个温度的平衡态放在一起，能否用熵给它们之间的差异定量"
+    },
+    {
+      "id": "discrete-thermalization-entropy-and-equal-length-partitions",
+      "file": "42_discrete_thermalization_entropy_and_equal_length_partitions.md",
+      "title": "第四十二章　把温度分成很多小步，每一步怎样安排才使总熵增加最少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

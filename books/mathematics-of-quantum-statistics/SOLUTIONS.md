@@ -1612,3 +1612,67 @@ $$
 但此时面密度 $N_h/L^2$ 按 $\log L$ 增长，违反第 30 章「固定有限面密度」的前提。
 
 </div>
+
+## 第32章　固定数目的玻色粒子处在几个简并基态时，大量粒子怎样分配
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$g=1$ 时 $D_n=1$ 对 $n\ge0$，故 $Z_N=\sum_{m=0}^Nq^m=(1-q^{N+1})/(1-q)$。激发占据概率 $q^m/Z_N=(1-q)q^m/(1-q^{N+1})$（$0\le m\le N$），恰是几何变量在 $G\le N$ 条件下的法。对原几何质量，事件内的条件质量总共增加 $q^{N+1}$，事件外质量总共减少同样数，故全变差为 $q^{N+1}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$D_{N-m}=N-m+1$，所以 $Z_N=(N+1)\sum_{m=0}^Nq^m-\sum_{m=0}^N m q^m$。第一和为 $(1-q^{N+1})/(1-q)$，第二和为 $q$ 乘第一和的导数，代入化简得 $[(N+1)-(N+2)q+q^{N+2}]/(1-q)^2$。$N=0$ 时为 $(1-2q+q^2)/(1-q)^2=1$；$N=1$ 时 $2-3q+q^3=(1-q)^2(2+q)$，故为 $2+q$，对应两个零能选择与一个激发选择。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$C=(1-1/2)^{-2}=4$，$\mathbb E_QS=2$，$g=3$ 给 $g-1=2$、$g(g-1)/2=3$。由 (32.5)，$Z_N=2N^2[1+(3-4)/N+O(N^{-2})]=2N^2[1-1/N+O(N^{-2})]$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+比例向量在紧集上有界，所以弱收敛蕴含一、二阶矩收敛。均匀单纯形矩为 $\mathbb E P_i=1/g$、$\mathbb E P_i^2=2/[g(g+1)]$、$\mathbb E P_iP_j=1/[g(g+1)]$（$i\ne j$），故极限均值 $1/g$、方差 $(g-1)/[g^2(g+1)]$、不同模式协方差 $-1/[g^2(g+1)]$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$N-\sum K_i=|\boldsymbol M|$。定理32.1 给其一、二阶矩收敛到 $S=\sum G_j$ 的相应矩，尤其二阶矩一致有界。因此 $\mathbb E[(1-\sum K_i/N)^2]=\mathbb E|\boldsymbol M|^2/N^2\to0$。几何变量的均值 $q_j/(1-q_j)$、方差 $q_j/(1-q_j)^2$ 由几何级数求导得出；独立性使 $S$ 的两量分别为这些数之和，故依据矩收敛即得所求。
+
+</div>
+
+## 第33章　基态之间若只差极微小的能量，大量玻色粒子会不会放大这个差别
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+因 $\sum p_i=1$，$e^{-(\lambda+c\boldsymbol1)\cdot p}=e^{-c}e^{-\lambda\cdot p}$，故 $Z_{\lambda+c\boldsymbol1}=e^{-c}Z_\lambda$。归一化后的密度分子、分母同乘 $e^{-c}$，概率不变。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$\log Z_\lambda=\log(1-e^{-c})-\log c$，一次导数为 $1/(e^c-1)-1/c$。由 (33.5) 取负即 $\mathbb E p=1/c-1/(e^c-1)$。再求导得 $\partial_c^2\log Z_\lambda=1/c^2-e^c/(e^c-1)^2$，它就是 $\operatorname{Var}(p)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\lambda=0$ 时 $Z_\lambda=1,\nu_\lambda=\nu_g$，所有低模能量正好为零，故定理33.1 给定理32.4 的相同独立联合极限。由第20章的 Dirichlet 矩，$\operatorname{Var}P_i=(g-1)/[g^2(g+1)]$，不同坐标协方差 $-1/[g^2(g+1)]$，所以这些就是 Hessian 的对角、非对角元。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$t_N=N^{-2}$ 时 $Nt_N\to0$，第一种情形，$K/N$ 趋 $[0,1]$ 均匀；$t_N=2/N$ 时 $Nt_N=2$，仍第一种，$K/N$ 趋密度 $2e^{-2x}/(1-e^{-2})$ 的分布。$t_N=N^{-1/2}$ 属第二种，$t_NK=K/\sqrt N$ 趋标准指数法而比例趋零；$t_N=1$ 属第三种，原占据数 $K$ 本身趋参数 $1-e^{-1}$ 的几何法。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+先取未截断几何变量 $G$。若 $G\le N$，令 $K=G$；若 $G>N$，独立另抽一个条件于不超过 $N$ 的几何变量并赋给 $K$。在第一个事件内，$G$ 的条件法已经是所需截断法，两个分支都给该法，故 $K$ 的边际正确。两者不相等恰在 $G>N$，失败概率为 $e^{-(N+1)t_N}$。在第二种尺度该概率趋零，任何确定缩放后成功事件内两变量仍相等，故对有界测试函数的期望差至多其上界乘两倍失败概率而趋零，与未截断变量的弱极限相同。
+
+</div>

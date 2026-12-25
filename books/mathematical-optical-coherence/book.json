@@ -164,6 +164,16 @@
       "title": "第三十章　为什么一张带限积分核也能由微分方程的本征模态来描述"
     },
     {
+      "id": "finite-fourier-common-modes-and-small-bandwidth-asymptotics",
+      "file": "31_finite_fourier_common_modes_and_small_bandwidth_asymptotics.md",
+      "title": "第三十一章　有限 Fourier 变换与共同微分模态，如何读出小带宽时的谱阶数"
+    },
+    {
+      "id": "sinc-eigenvalue-derivative-endpoint-and-monotonicity",
+      "file": "32_sinc_eigenvalue_derivative_endpoint_and_monotonicity.md",
+      "title": "第三十二章　带限积分谱的增长率，为什么精确地由本征函数的端点值决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

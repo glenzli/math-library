@@ -229,6 +229,16 @@
       "title": "第四十三章　为什么二维高斯自由场的高度涨落只按对数增长"
     },
     {
+      "id": "mean-field-spherical-spin-pressure-symmetry-breaking",
+      "file": "44_mean_field_spherical_spin_pressure_and_symmetry_breaking.md",
+      "title": "第四十四章　将离散自旋换成一个大球面，平均场相变还会存在吗"
+    },
+    {
+      "id": "spherical-spin-critical-window-fluctuation-scales",
+      "file": "45_spherical_spin_critical_window_and_fluctuation_scales.md",
+      "title": "第四十五章　平均场球面模型在临界点为何出现四次涨落而不是普通正态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

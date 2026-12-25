@@ -38,6 +38,8 @@
 29. [第二十九章　两个区域只连了一点，互信息为什么从二次项开始](29_fermion_symbol_hessian_and_mutual_information_bounds.md)
 30. [第三十章　二维玻色气体为什么要填到面积乘对数才接近饱和](30_two_dimensional_bose_box_logarithmic_capacity.md)
 31. [第三十一章　二维没有固定密度的凝聚，为什么有限盒仍有一扇涨落窗口](31_two_dimensional_bose_mesoscopic_condensate_window.md)
+32. [第三十二章　固定数目的玻色粒子处在几个简并基态时，大量粒子怎样分配](32_canonical_bose_degenerate_ground_and_excited_geometric_limits.md)
+33. [第三十三章　基态之间若只差极微小的能量，大量玻色粒子会不会放大这个差别](33_near_degenerate_bose_ground_splitting_and_simplex_tilt.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -62,3 +64,5 @@
 第二十八章从有限 Fock 空间证明准自由态的相对熵公式，区分占据谱、轨道方向与边界支撑；第二十九章算出单粒子熵势的矩阵 Hessian，给出跨区相关与互信息的可比界。
 
 第三十章由二维热和求有限盒的对数容量和常数项，直接证明固定面密度下正则无宏观基态占据；第三十一章求容量附近的非高斯极限及其正则截断。
+
+第三十二章研究固定有限模式的正则 Bose 系综，证明简并基态随机比例与独立几何激发的联合极限和配分修正；第三十三章处理反粒子数能隙的单纯形 Gibbs 倾斜、响应协方差及两低能级尺度。

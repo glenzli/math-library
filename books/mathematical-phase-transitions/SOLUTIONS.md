@@ -1584,3 +1584,67 @@ $O(v)$ 即使趋零，也不一定可积，足以与主 $1/\ell$ 项一起修改
 **35.5　解。** 因 $\mathscr Lq'=0$ 且 $\mathscr L$ 自伴，线性解为 $v(t)=\alpha q'+e^{-t\mathscr L}h$，其中 $\|v(t)-\alpha q'\|_2\le e^{-3t/2}\|h\|_2$。同时 $q(x-d)-q(x)=-d q'(x)+O_{L^2}(d^2)$，余项可用 $\|q''\|_2 d^2/2$ 控制。于是 $\alpha q'$ 对应一阶的界面位移 $d=-\alpha$，并不是一个改变过渡层内部形状的增长模。这个识别只是一阶线性意义上的平移解释，不能据此确定任意大非线性扰动最终选择哪一条平移壁。
 
 </div>
+
+## 第36章　圆周上必须交替出现两种相，从多长开始才真的分相
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+把 $u=\sum_n c_ne^{2\pi inx/L}$ 代入 $u(x+L/2)=-u(x)$，半周移位使第 $n$ 项乘 $(-1)^n$，所以 $((-1)^n+1)c_n=0$，偶数系数全零。Parseval 给 $\int |u'|^2=L\sum_n (2\pi n/L)^2|c_n|^2\ge (2\pi/L)^2\int u^2$。取 $u=\sin(2\pi x/L)$ 达等号，故常数尖锐。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+记 $b=1-(2\pi/L)^2>0$，$z=c^2\ge0$，则能量差为 $-Lb z/4+3Lz^2/32$。这是严格凸二次式，导数 $-Lb/4+3Lz/16$ 为零于 $z=4b/3>0$，最优差为 $-Lb^2/6$。因此试探族相对均匀态的能量下降是 $Lb^2/6$；这仅是试探族结果，不宣称该正弦就是非线性最小点。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+由 $(u''-W'(u))u'=0$，知 $\frac12(u')^2-W(u)$ 为常数。在峰值 $u=a,u'=0$ 得该常数为 $-W(a)$。用双井势展开为 $(u')^2=\frac12[(1-u^2)^2-(1-a^2)^2]=\frac12(a^2-u^2)(2-a^2-u^2)$。过零且向上时 $u'>0$，故 $u'(0)=a\sqrt{1-a^2/2}$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+设基本周期为 $P$，$u=w$ 周期重复 $m$ 次；记 $U=\int_0^P W(w)dx$、$K=\int_0^P\frac12|w'|^2dx>0$，所以原势能、梯度能分别为 $mU,mK$。取 $v(x)=w(x/m)$，用 $s=x/m$ 换元，势能为 $mU$，导数 $v'=w'(s)/m$，梯度能为 $K/m$，即原来的 $1/m^2$ 倍。$v(x+L/2)=w(x/m+P/2)=-v(x)$，因此在相同可行类中下降，不能是最小点。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+在 (36.6) 用 $(1-z)^{-1/2}=1+z/2+3z^2/8+O(z^3)$，$z=a^2(1+\sin^2\phi)/2$。除以 $2\pi$ 后相当于在 $[0,\pi/2]$ 取归一化平均。$\langle\sin^2\phi\rangle=1/2$、$\langle\sin^4\phi\rangle=3/8$，故二阶系数 $\frac14(1+1/2)=3/8$；四阶系数 $\frac{3}{32}(1+2\cdot1/2+3/8)=57/256$。因为 $z=O(a^2)$ 一致成立，余项为 $O(a^6)$。
+
+</div>
+
+## 第37章　两条反周期相壁之间拉开距离，最小能量为什么趋向两条独立界面的成本
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+沿周期轨道首积分为 $\frac12(u')^2=W(u)-W(a)$，故 $\frac12(u')^2+W(u)=(u')^2+W(a)$。将常数项在长度 $L$ 上积分给 $LW(a)$；梯度平方项利用四个相等的四分之一周期，在上升四分之一内以 $u$ 换元，得到 $4\int_0^a\sqrt{2(W(u)-W(a))}du=H(a)$。因此在非零最小分支 $M(L)=H(a)+LW(a)$，均匀分支精确 $L/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+(37.3) 给 $M'=W(a)>0$（$0<a<1$），$M''=W'(a)/P'(a)<0$，因为 $W'(a)=a(a^2-1)$ 严格负而 $P'$ 正。由微积分基本定理，该差商是 $M'$ 在长度区间上的平均；严格单调递减的导数，其平均严格夹在两端的值之间，即所求不等式。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由第36.2题，节省量为 $Lb^2/6$，$b=1-(2\pi/L)^2$。令 $L=2\pi+\Delta$，则 $b=\Delta/\pi+O(\Delta^2)$，所以 $Lb^2/6=\Delta^2/(3\pi)+O(\Delta^3)$，与 (37.5) 的真实最小节省同领先阶。试探解近临界给对首项，但不保证大长度时形状或能量精确。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+设 $\delta=1-a^2$，由 (37.6) 有 $\log\delta/L\to-1/(2\sqrt2)$。而 $1-a=\delta/(1+a)$，后一因子趋 $1/2$，故 $\log(1-a)/L\to-1/(2\sqrt2)$。又 $W(a)=\delta^2/4$，所以 $\log W(a)/L\to-1/\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+任意 $0<\epsilon<\lambda$，充分大 $s$ 时 $e^{-(\lambda+\epsilon)s}\le G(s)\le e^{-(\lambda-\epsilon)s}$。于是尾积分夹在 $e^{-(\lambda+\epsilon)L}/(\lambda+\epsilon)$ 与 $e^{-(\lambda-\epsilon)L}/(\lambda-\epsilon)$ 之间。取对数除以 $L$ 再令 $\epsilon\downarrow0$ 即得结论。反例取 $G(s)=e^{-\lambda s}(2+\sin s)$，其中正的有界因子保证同样的对数极限，但尾积分为 $e^{-\lambda L}[2/\lambda+(\lambda\sin L+\cos L)/(\lambda^2+1)]$，它与 $G(L)/\lambda$ 的比随 $L$ 周期变化并不趋一，故仅有对数极限不能确定前因子。
+
+</div>
