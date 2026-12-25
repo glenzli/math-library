@@ -1375,7 +1375,7 @@ private theorem correlation_pair_posDef {r : ℝ} (hr : |r| < 1) : (correlation_
     by_cases h1 : x 1 = 0
     · have h0 : x 0 ≠ 0 := fun h => hx (by funext i; fin_cases i <;> assumption)
       simp [h1]
-      exact h0 
+      exact h0
     · nlinarith [sq_nonneg (x 0 + r * x 1), mul_pos hcoef (sq_pos_of_ne_zero h1)]
 
 private def triangle_matrix (r s z : ℝ) : Matrix (Fin 3) (Fin 3) ℝ := !![1, r, z; r, 1, s; z, s, 1]
