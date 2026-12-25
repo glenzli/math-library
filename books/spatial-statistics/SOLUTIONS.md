@@ -84,6 +84,28 @@ $$
 
 </div>
 
+<div data-mb-solution="ch01-ex06-answer" data-mb-for="ch01-ex06">
+
+**练习 1.6 解答。** 观测协方差为
+
+$$
+C=\begin{pmatrix}
+1&1&0\\
+1&1&0\\
+0&0&1
+\end{pmatrix},\qquad c=0,\quad v_*=1 .
+$$
+
+核空间由 $(1,-1,0)^{\mathsf T}$ 张成，与 $\mathbf1$ 正交。取 $q=(1/2,1/2,1)^{\mathsf T}$，则 $Cq=\mathbf1$、$\mathbf1^{\mathsf T}q=2$。式 (1.5) 给一个最优权重 $(1/4,1/4,1/2)^{\mathsf T}$。所有最优权重满足 $w_1+w_2=1/2$、$w_3=1/2$，它们给同一个预测 $(Z_1+Z_3)/2$。预测误差是 $(U+V)/2-W$，由独立性，其方差为 $1/4+1/4+1=3/2$。
+
+</div>
+
+<div data-mb-solution="ch01-ex07-answer" data-mb-for="ch01-ex07">
+
+**练习 1.7 解答。** $(Z_1+Z_2)/2=m$。此时观测协方差的核空间由 $(1,1,0)^{\mathsf T}$ 张成，$\mathbf1$ 在该空间的投影为 $k=(1,1,0)^{\mathsf T}$。有 $c=(1,-1,0)^{\mathsf T}$、$v_*=2$，取 $u=(1/2,-1/2,0)^{\mathsf T}$ 满足 $Cu=c$ 且垂直于核。由式 (1.4)，$w_0=(1,0,0)^{\mathsf T}$，最小误差方差是 $2-u^{\mathsf T}c=1$，直接预测 $Z_1$ 所余的误差为 $-W$。核空间中任何非零向量的权重和均非零，因此该最优权重唯一。
+
+</div>
+
 ## 第二章
 
 <div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
