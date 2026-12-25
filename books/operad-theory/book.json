@@ -139,6 +139,11 @@
       "title": "第二十五章　Hochschild 杯积的同伦交换与双数代数上同调环"
     },
     {
+      "id": "symmetric-quadratic-operads-and-koszul-duality",
+      "file": "26_symmetric_quadratic_operads_and_koszul_duality.md",
+      "title": "第二十六章　对称二次 Operad 的正交对偶与 Koszul 判据"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

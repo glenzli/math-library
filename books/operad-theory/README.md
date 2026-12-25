@@ -31,6 +31,7 @@
 23. [洗牌与积分中的左右乘法，怎样产生 pre-Lie 结构](23_half_shuffle_rota_baxter_and_induced_prelie.md)
 24. [插入改变元数：Hochschild 上链的有符号乘法与 Lie 括号](24_operadic_signed_insertions_and_hochschild_lie_bracket.md)
 25. [Hochschild 杯积的同伦交换与双数代数上同调环](25_hochschild_cup_homotopy_and_dual_number_ring.md)
+26. [对称二次 Operad 的正交对偶与 Koszul 判据](26_symmetric_quadratic_operads_and_koszul_duality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +48,5 @@
 第十六章逐元数构造上同调上的最小同伦代数；第十七章用三重 Massey 余类读出边界填充，并给出非形式外代数。
 
 第十八、十九章连接 Poisson 运算与结合代数的交换子过滤；第二十、二十一章构造根树的自由 pre-Lie 代数和 operad。第二十二、二十三章进一步分裂结合乘法，构造平面二叉树的自由 dendriform 代数、半洗牌与积分的 Rota–Baxter 实例，并证明其诱导的左 pre-Lie 恒等式。
+
+第二十六章沿用第四、五章的叶标签和第九章的内边方向，计算结合、交换与李 Operad 的三元正交关系，将对偶空间接到对称 bar 的顶循环与 cobar 最小模型。
