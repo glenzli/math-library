@@ -249,6 +249,11 @@
       "title": "第四十四章　把有理阈值从矩阵中减掉，就能核对它两侧有几个特征值"
     },
     {
+      "id": "natural-deduction-certificate-checker",
+      "file": "45_natural_deduction_certificate_checker.md",
+      "title": "第四十五章　怎样逐节点核对一份自然演绎证明"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

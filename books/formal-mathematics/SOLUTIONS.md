@@ -1972,3 +1972,61 @@ $$
 对任意实数 $t$，行列式严格为负，矩阵对称且两实特征值之积为负，所以其惯性恒为 $(1,1,0)$。原广义特征方程 $\det(A-\lambda B)=0$ 在复数域只给 $\lambda=\pm i$，没有实根可按大小排序。若错误运用定理 44.1，会在每个实阈值处声称有一个广义特征值比它小且一个比它大，而实际不存在实广义根。权矩阵 $B$ 有一负方向，无法产生证明中那种对称正定实平方根；正定性不是可以随意删去的条件。
 
 </div>
+
+## 第四十五章
+
+[返回第四十五章习题](45_natural_deduction_certificate_checker.md#习题)
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1** 从空语境进入两层 $\mathsf{lam}$，语境先成为 $[P]$，再成为 $[Q,P]$。最内层 $\mathsf{var}(1)$ 返回 $P$，内层 $\mathsf{lam}$ 返回 $Q\to P$，外层返回 $P\to(Q\to P)$，所以原树通过检查。若改为 $0$，引用返回 $Q$，整树返回 $P\to(Q\to Q)$。由于 $P,Q$ 两个原子不同，返回公式与外部目标的最后一项不同，检查不通过。若改为 $2$，只有两个元素的表中没有这项，子调用返回 $\mathsf{err}$，失败传到两层 $\mathsf{lam}$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2** 记 $H=P\land(P\to Q)$，取候选树
+
+$$
+\mathsf{lam}\bigl(H,\mathsf{inl}(R,\mathsf{app}(\mathsf{snd}(\mathsf{var}(0)),
+      \mathsf{fst}(\mathsf{var}(0))))\bigr).
+$$
+
+两处 $\mathsf{var}(0)$ 在语境 $[H]$ 中都取到 $H$。右投影 $\mathsf{snd}$ 返回 $P\to Q$，左投影 $\mathsf{fst}$ 返回 $P$。应用节点对齐前件，返回 $Q$。析取引入返回 $Q\lor R$，外层返回 $H\to(Q\lor R)$。若用 $\mathsf{inr}(R,\cdots)$，$R$ 成为析取左项，子树给出的 $Q$ 成为右项，整树返回 $H\to(R\lor Q)$。因 $Q\ne R$，与原目标的比较失败。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3** 可取
+
+$$
+\mathsf{case}\bigl(\mathsf{var}(0),
+ \mathsf{app}(\mathsf{var}(2),\mathsf{var}(0)),
+ \mathsf{app}(\mathsf{var}(3),\mathsf{var}(0))\bigr).
+$$
+
+根的第一棵子树在 $\Gamma$ 中返回 $P\lor Q$。左支语境 $[P,P\lor Q,P\to R,Q\to R]$ 中，位置 $2$ 取到 $P\to R$，位置 $0$ 取到 $P$，所以返回 $R$。右支语境 $[Q,P\lor Q,P\to R,Q\to R]$ 中，位置 $3$ 取到 $Q\to R$，位置 $0$ 取到 $Q$，也返回 $R$。若原样复制左支到右支，复制后的蕴含为 $P\to R$，实参来自右支位置 $0$，是 $Q$。应用节点比较前件 $P$ 和输入 $Q$ 时失败，根节点也失败。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4** 取 $\mathsf{case}(\mathsf{var}(0),\mathsf{var}(0),\mathsf{var}(0))$。根先在 $[P\lor Q]$ 取到析取，左支在 $[P,P\lor Q]$ 取到 $P$，右支在 $[Q,P\lor Q]$ 取到 $Q$。两支各自都能推断出公式，所以修改后的检查器返回 $P$，从而接受目标 $P$。取 $W=\{x\}$ 且 $V(P)=\varnothing,\ V(Q)=\{x\}$，其他原子可取空迫真集。在该模型中 $x\Vdash P\lor Q$ 且 $x\nVdash P$。故修改确实破坏了保真性。在 $x$ 处应用析取消去时只有右支可用，而右支返回的公式是 $Q$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5** 可取
+
+$$
+\mathsf{lam}\bigl(P\to\bot,\mathsf{lam}(P,\mathsf{abort}(Q,
+  \mathsf{app}(\mathsf{var}(1),\mathsf{var}(0))))\bigr).
+$$
+
+在语境 $[P,P\to\bot]$ 中，两次引用分别取 $P\to\bot$ 和 $P$，因此 $\mathsf{app}$ 返回 $\bot$。这正是 $\mathsf{abort}$ 所需的返回值。矛盾消去返回 $Q$，内、外两次蕴含引入依次返回 $P\to Q$ 和 $(P\to\bot)\to(P\to Q)$。
+
+改动外层注释后，引用发生在 $[P,P\to Q]$ 中，故应用节点返回原子 $Q$。$\mathsf{abort}$ 检查它是否为 $\bot$ 时失败。对任意 $y\ge x$，一旦 $y\Vdash P\to Q$，同一个迫真判断就满足外层蕴含的后件，所以修改后的目标仍在每个状态 $x$ 迫真。证书 $\mathsf{lam}(P\to Q,\mathsf{var}(0))$ 在单元素语境 $[P\to Q]$ 中引用假设，通过这一目标的检查。
+
+</div>

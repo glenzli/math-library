@@ -36,11 +36,6 @@
 28. [有限商代数坐标与乘法矩阵](28_finite_quotient_normal_forms_and_multiplication_matrices.md)
 29. [二分图匹配、覆盖与 Hall 缺额证书](29_bipartite_matching_and_vertex_cover_certificates.md)
 30. [最小费用指派、换位圈与价格证书](30_minimum_cost_assignment_and_potential_certificates.md)
-
-- [近年研究导读](FRONTIER.md)
-- [研究资料与来源](SOURCES.md)
-
-[形式化校核记录](LEAN_REVIEW.md)
 31. [证明一个矩阵多项式能消去容易，证明次数不能更低怎么办](31_krylov_and_minimal_polynomial_certificates.md)
 32. [不换基也能验证矩阵真的分成了几块](32_polynomial_projectors_and_crt_certificates.md)
 33. [While 语义与 Hoare 循环不变式](33_while_semantics_and_hoare_invariant_certificates.md)
@@ -55,14 +50,18 @@
 42. [模线性方程与精确解数](42_modular_linear_systems_and_solution_counts.md)
 43. [有理合同与惯性证书](43_rational_congruence_and_inertia_certificates.md)
 44. [移位惯性与广义特征值证书](44_shifted_inertia_and_generalized_eigenvalue_certificates.md)
+45. [怎样逐节点核对一份自然演绎证明](45_natural_deduction_certificate_checker.md)
 
-[习题解答](SOLUTIONS.md)
+- [习题解答](SOLUTIONS.md)
+- [形式化校核记录](LEAN_REVIEW.md)
+- [近年研究导读](FRONTIER.md)
+- [研究资料与来源](SOURCES.md)
 
 ## 继续阅读
 
-以《数学分析》《抽象代数》的已有定理为练习材料，随章节扩展到类型论与大型证明工程。
+先读第一至第十章，熟悉命题构造、结构归纳、证明项和临时假设。随后可读第四十五章，在纸上运行一个自然演绎检查器，并证明它为何能核对推导。第十一至第十四章把检查的思路用到递归、排序和搜索。学过《数学分析》或《抽象代数》的读者，也可以把本书的声明核对方法用到已有的定理中。
 
-第九、十章区分存在量词与见证数据，比较构造推理、有限 Kripke 模型和经典原理。第十一、十二章分别给出良基递归的纸笔证明与稳定归并排序的完整规格和验证。后续可继续研究数学库与证明重构，再进入大型形式化项目的可检查接口和语义审计。
+第九、十章区分存在量词与见证数据，比较构造推理、有限 Kripke 模型和经典原理。第十一、十二章分别给出良基递归的纸笔证明与稳定归并排序的完整规格和验证。读过基本方法后，可以结合近年研究导读中的实例，练习核对大型数学库中的声明、假设与证明依赖。
 
 第十三章验证离散边界搜索的可计算规格；第十四章用可靠求值区间和斜率条件证明实根搜索的证书。
 
