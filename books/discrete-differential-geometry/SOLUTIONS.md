@@ -1204,6 +1204,56 @@ $$
 
 </div>
 
+<div data-mb-solution="ch23-sol06" data-mb-for="ch23-ex06">
+
+**解。** 设 $n=|V|$。锥角满足 $a_i>0$ 及 $\sum_i a_i=2\pi(n-\chi(S))$，故目标空间在这些坐标中是一个开单纯形。$n\ge2$ 时每个 $a_i$ 严格小于总量，但让其它 $n-1$ 个锥角同步趋向零，就可让 $a_i$ 逼近总量。因此 $k_i=2\pi-a_i$ 的下确界是 $2\pi(1-n+\chi(S))$，不能取到。全零目标满足分量上界，其总和条件恰是 $\chi(S)=0$，此时由定理 23.5 可以实现。
+
+</div>
+
+<div data-mb-solution="ch23-sol07" data-mb-for="ch23-ex07">
+
+**解。** 记 $G(u)=\mathcal K(u)-k_*$，它由总和恒等式取值于 $H_0$。对 $E_*(u)=\int_0^1G(tu)\cdot u\,dt$ 求梯度，由 $DG=L$ 对称，被积梯度为 $G(tu)+tL(tu)u=\frac{d}{dt}(tG(tu))$。所以 $\nabla E_*(u)=G(u)$，Hessian 是限制到 $H_0$ 的 $L(u)$。它处处正定，因而势严格凸，唯一临界点 $u_*$ 是全局最小点。
+
+单位方向 $e\in H_0$ 上的 $E_*(u_*+e)-E_*(u_*)$ 恒正，由紧性有一个统一最小值 $\delta>0$。当 $r\ge1$ 时，把 $u_*+e$ 写成 $u_*$ 与 $u_*+re$ 的凸组合，得到
+$$
+E_*(u_*+re)-E_*(u_*)\ge r\bigl(E_*(u_*+e)-E_*(u_*)\bigr)\ge r\delta.
+$$
+于是每个次水平集都有界，由连续性又闭，在有限维平面内紧。当 $|V|=1$ 时，$H_0=\{0\}$，次水平集为空集或单点，也都紧。
+
+</div>
+
+<div data-mb-solution="ch23-sol08" data-mb-for="ch23-ex08">
+
+**解。** 当 $0<k\le\pi$，选 $s\le0$ 的分支，等腰三角形的对角必须为 $k/2$，所以 $s=\frac12\log(1-\cos(k/2))$。当 $\pi\le k<2\pi$，选 $s\ge0$ 的分支，(23.7) 要求 $\beta_+=\pi-k/2$，所以 $s=-\frac12\log(1+\cos(k/2))$。两式在 $k=\pi$ 同为零，在各自分支都唯一。总有 $\mathcal K_B=\mathcal K_D=2\pi-k$。$k\downarrow0$ 时 $s\to-\infty$ 且这两个角缺失趋于 $2\pi$。$k\uparrow2\pi$ 时 $s\to+\infty$，这两个角缺失趋于零，$A,C$ 的锥角趋于零。
+
+</div>
+
+<div data-mb-solution="ch23-sol09" data-mb-for="ch23-ex09">
+
+**解。** 左侧对 $2\arccos(1-e^{2s})$ 求导得 $4e^s/\sqrt{2-e^{2s}}$，右侧对 $2\pi-2\arccos(1-e^{-2s})$ 求导得 $4e^{-s}/\sqrt{2-e^{-2s}}$。两边的函数值趋于 $\pi$，导数趋于 $4$，所以墙处可微且一阶连续。再求导分别得
+$$
+\frac{8e^s}{(2-e^{2s})^{3/2}}\quad(s<0),\qquad
+-\frac{8e^{-s}}{(2-e^{-2s})^{3/2}}\quad(s>0).
+$$
+它们趋于 $8$、$-8$，故墙处的二阶导数不存在。
+
+</div>
+
+<div data-mb-solution="ch23-sol10" data-mb-for="ch23-ex10">
+
+**解。** 在墙上，每条拼接边的两侧对角都是 $\pi/4$，半余切和为 $1$。无论用 $AC$ 或 $BD$，每条对角线的两侧对角都是 $\pi/2$，权为零。按 $A,B,C,D$ 排序，$L(0)$ 是权一的四边形环路矩阵
+$$
+\begin{pmatrix}
+2&-1&0&-1\\
+-1&2&-1&0\\
+0&-1&2&-1\\
+-1&0&-1&2
+\end{pmatrix}.
+$$
+常数向量特征值为零，$(1,0,-1,0)$ 与 $(0,1,0,-1)$ 的特征值为 $2$，$(1,-1,1,-1)$ 的特征值为 $4$。这四根向量线性独立，列尽谱。沿本题的缩放方向，曲率一阶变化为 $4(1,-1,1,-1)$，因此 $\mathcal K_A'(0)=4$。
+
+</div>
+
 ## 第二十四章
 
 [返回第二十四章](24_flip_dirichlet_to_neumann_and_green_rank_one.md#习题)
