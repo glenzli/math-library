@@ -384,6 +384,11 @@
       "file": "74_iterated_laurent_milnor_ring_finite_field_and_real_examples.md"
     },
     {
+      "id": "gabriel-theorem-and-dynkin-quivers",
+      "title": "第七十五章　Gabriel 定理与 Dynkin 箭图",
+      "file": "75_gabriel_theorem_and_dynkin_quivers.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

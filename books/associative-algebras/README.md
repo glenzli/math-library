@@ -81,6 +81,7 @@
 72. [第七十二章　高阶 Bass–Tate 正合列与有限域的 Milnor K 群](72_higher_bass_tate_exact_sequence_and_finite_field_milnor_k.md)
 73. [第七十三章　Laurent 级数域的模整数 Milnor K 环：主单位为何消失](73_milnor_k_modulo_m_laurent_series_principal_units.md)
 74. [第七十四章　迭代 Laurent 域的 Milnor K 环：平方自由基与剩余坐标](74_iterated_laurent_milnor_ring_finite_field_and_real_examples.md)
+75. [第七十五章　Gabriel 定理与 Dynkin 箭图](75_gabriel_theorem_and_dynkin_quivers.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -88,7 +89,7 @@
 
 承接抽象代数已写环论和模群代数，深入结合代数的代数结构，与李代数和表示相接。
 
-第五、六章把根基商、不可分解直和与投射模的顶串起来，第七、八章用幂等元与投射覆盖建立满角的模范畴等价。第九、十章通过箭图给出道路代数、带关系表示和根基平方为零的最短投射分解。第十一、十二章证明源汇反射的等价，并以秩公式及反射分类所有方向的线形箭图表示。后续可比较不同底图的表示类型。
+第五、六章把根基商、不可分解直和与投射模的顶串起来，第七、八章用幂等元与投射覆盖建立满角的模范畴等价。第九、十章通过箭图给出道路代数、带关系表示和根基平方为零的最短投射分解。第十一、十二章证明源汇反射的等价，并以秩公式及反射分类所有方向的线形箭图表示。[第七十五章](75_gabriel_theorem_and_dynkin_quivers.md)接着用反射分类全部 Dynkin 箭图的不可分解表示，并证明无限域上的有限型判据。
 
 第十三章从双模劈裂刻画可分与几何半单，第十四章由可分元显式缩约 Hochschild 上链，并对照不可分扩张与双数。
 
