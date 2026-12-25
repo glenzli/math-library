@@ -289,6 +289,11 @@
       "title": "第五十五章　从归结反证抽取插值电路：证明中的每一步究竟贡献什么"
     },
     {
+      "id": "gentzen-cut-elimination-for-single-succedent-sequents",
+      "file": "56_gentzen_cut_elimination_for_single_succedent_sequents.md",
+      "title": "第五十六章　一阶单后件相继式怎样逐步消去切"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2257,3 +2257,47 @@ $$
 化简为 $p$；单调标注 $\bot\lor(p\land\top)$ 同样化简为 $p$。左式因 $y,\neg y$ 不可能同时真而蕴含 $p$，右式因 $z,\neg z$ 不可能同时真而蕴含 $\neg p$。故两种分离函数语义相同且正确，单调表达式还省去了输入否定与一个合取。
 
 </div>
+
+## 第五十六章
+
+[返回第五十六章习题](56_gentzen_cut_elimination_for_single_succedent_sequents.md#习题)
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1** 由 $\Gamma,p,r\Rightarrow p$ 作 $\land L$ 得 $\Gamma\Rightarrow p$。$\Gamma\Rightarrow q$ 是恒等初始式，合起来由 $\land R$ 得 $\Gamma\Rightarrow F$。第二棵树由 $\Gamma,F,p,q\Rightarrow q$ 和 $\Gamma,F,p,q\Rightarrow p$ 作 $\land R$，再以 $F$ 为主公式作 $\land L$，得到 $\Gamma,F\Rightarrow q\land p$。
+
+先把切移到第二棵树的 $\land L$ 上方，以扩大背景的第一棵树去掉前提中保留的 $F$。新结论为 $\Gamma,p,q\Rightarrow q\land p$，可以直接由各自的恒等初始式接 $\land R$。接下来以 $\Gamma,q\Rightarrow p$ 为第一前提，在 $p$ 上切，得到 $\Gamma,q\Rightarrow q\land p$。最后原本要用 $\Gamma\Rightarrow q$ 在 $q$ 上切，但是 $q\in\Gamma$，所以这一步的第二前提本来就是 $\Gamma\Rightarrow q\land p$。无切树可直接用 $\Gamma\Rightarrow q$ 的恒等式与 $\Gamma\Rightarrow p$ 的左合取树作一次 $\land R$。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2** 先由 $\land L$ 从 $p\land r$ 得 $\Gamma\Rightarrow p$，再由 $\lor R_1$ 得 $\Gamma\Rightarrow p\lor q$。右树第一支在背景 $\Gamma,F,p$ 中，$p$ 的恒等初始式与 $\Gamma,F,p,s\Rightarrow s$ 的恒等初始式，以 $p\to s$ 作 $\to L$ 得 $\Gamma,F,p\Rightarrow s$。第二支同样用 $q\to s$，从 $\Gamma,F,q\Rightarrow q$ 和 $\Gamma,F,q,s\Rightarrow s$ 得 $\Gamma,F,q\Rightarrow s$，两支用 $\lor L$ 合起。
+
+左树选择的是 $p$，故主切只需要第一支。清去其中的 $F$ 后，$\Gamma,p\Rightarrow s$ 仍用 $p\to s$ 和两条恒等初始式。再切入提供 $p$ 的树。所得无切树可以直接写成以 $p\to s$ 作末步 $\to L$，第一前提 $\Gamma\Rightarrow p$ 由 $\land L$ 取得，第二前提 $\Gamma,s\Rightarrow s$ 是恒等初始式。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3** 记 $J=p\to q$、$H=p\to J$，$\Gamma=\{p,H\}$。在集合演算中，由 $\Gamma,J\Rightarrow p$ 与 $\Gamma,J,q\Rightarrow q$ 的恒等式，以 $J$ 作 $\to L$ 得 $\Gamma,J\Rightarrow q$。再与恒等式 $\Gamma\Rightarrow p$ 一起，以 $H$ 作 $\to L$ 得 $\Gamma\Rightarrow q$。两次供应 $p$ 都可以查询同一份背景。
+
+在多重集演算中，先用 $p\Rightarrow p$ 和 $q\Rightarrow q$ 作 $\to L$，得到 $p,J\Rightarrow q$。以另一片 $p\Rightarrow p$ 为第一前提，以刚得的 $p,J\Rightarrow q$ 为第二前提，处理主公式 $H$。结论的前件为 $p,p,H$，两份 $p$ 分别来自两次前提供给。最后作一次收缩，得到 $p,H\Rightarrow q$。若采用前提列，可先用相邻交换把两份 $p$ 放在一起。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4** 第一棵树从恒等式 $\Gamma\Rightarrow P(a)$ 经 $\exists R$ 得到 $F$。第二棵树令 $C=\exists xQ(x)$。在 $\Gamma,F,P(b)$ 中，从全称假设取实例 $P(b)\to Q(b)$，以它作 $\to L$，由 $P(b)$ 和以 $Q(b)$ 为后件的恒等支得到 $Q(b)$，再用 $\exists R$ 得到 $C$。把实例规则和 $\exists L$ 接回，第二树的结论为 $\Gamma,F\Rightarrow C$。
+
+先把同级切推入第二树的 $\exists L$ 前提，得到 $\Gamma,P(b)\Rightarrow C$。由于 $b$ 是鲜参数，代换 $b\mapsto a$ 后得 $\Gamma,P(a)\Rightarrow C$。此时切公式降为原子 $P(a)$，其提供者是第一树的原始前提 $\Gamma\Rightarrow P(a)$。因为 $P(a)$ 已属于 $\Gamma$，右前提就是所求的 $\Gamma\Rightarrow C$。参数 $b$ 只是在读存在前提时引入的名字，代换步骤在后件 $C$ 没有需要修改的出现。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5** 第二棵树取不在 $\Gamma,F,C$ 中出现的参数 $c$，从恒等式 $\Gamma,F,P(c)\lor Q(c)\Rightarrow F$ 用 $\lor R_2$ 得到后件 $C$，再在 $F$ 上作 $\exists L$ 得 $\Gamma,F\Rightarrow C$。第一树末步的本征参数 $a$ 对 $\Gamma,F$ 是鲜的。若在该末步上方换入第二棵树，新的后件是 $C=P(a)\lor F$，其中出现 $a$，所以无法用同一参数重接 $\exists L$。先在第一树的前提改用一个还避开第二树的参数 $b$，得到 $\Gamma,P(b)\Rightarrow F$。把第二树的背景增为 $\Gamma,P(b),F$ 后在 $F$ 上切，因第一树换成了较矮的子树，可得无切前提 $\Gamma,P(b)\Rightarrow C$。此时 $b$ 不在 $\Gamma,C$ 中，接 $\exists L$ 合法，结论为 $\Gamma\Rightarrow C$。
+
+例如，取 $\Gamma'=\{\forall xP(x)\}$。$\Gamma',P(f(a))\Rightarrow\top$ 是右初始式，从它用 $\forall L$ 得 $\Gamma'\Rightarrow\top$。树中 $P(f(a))$ 在末相继式里没有字面出现，它是子公式 $P(x)$ 的代换实例。
+
+</div>
