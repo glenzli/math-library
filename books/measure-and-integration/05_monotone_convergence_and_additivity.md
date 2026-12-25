@@ -89,7 +89,7 @@ $$
 
 Riemann 积分也用台阶估计面积，不过它先在横轴上作有限分划。相邻的两个闭小区间共享一个端点，而它们给出的台阶高度未必相同。对 Lebesgue 积分，可以把这些分点单独赋值，因为有限个点不贡献面积。更要紧的是，在写下 Lebesgue 积分之前，还须证明被台阶夹住的函数确实可测。
 
-本节使用第二章由长度外测度和 Carathéodory 条件得到的 Lebesgue 测度 $\lambda$。区间可测，测度等于长度。因此单点可用任意短的区间覆盖，测度为零，有限点集也为零。另一个要用的性质是完备性：Lebesgue 零测集的任意子集仍有外测度零，因而由第二章的 Carathéodory 判据也是 Lebesgue 可测集。
+本节使用[第二章定理 2.12](02_outer_measure_and_measurable_sets.md)构造的实线 Lebesgue 测度 $\lambda$。区间测度等于长度，因此单点与有限点集都为零测集。还要用它的完备性，Lebesgue 零测集的任意子集仍是 Lebesgue 可测的零测集。
 
 **定理 5.6（与 Riemann 积分的一致性）。** 设实数 $a\le b$，$f:[a,b]\to[0,\infty)$ 有界且 Riemann 可积。则 $f$ 对 $[a,b]$ 上的 Lebesgue $\sigma$ 代数可测，并且
 $$

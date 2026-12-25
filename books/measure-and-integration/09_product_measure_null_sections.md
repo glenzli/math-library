@@ -24,7 +24,7 @@ $$
 
 ## 9.2 对角线和左边界
 
-记 $I=[0,1]$，$\mathcal L$ 为 $I$ 上的 Lebesgue $\sigma$ 代数，$\lambda$ 为长度测度。这里把通常的 Lebesgue 长度构造作为先修：实线上的外测度 $\lambda^*(A)$ 由覆盖 $A$ 的可数族开区间的总长度取下确界得到，其 Carathéodory 可测集包含 Borel 集，区间测度等于长度。在 $I$ 上取这一测度的限制，单点测度为零，由定理 2.9 知 $\lambda$ 完备。
+记 $I=[0,1]$，$\mathcal L$ 为[第二章定理 2.12](02_outer_measure_and_measurable_sets.md)的 Lebesgue $\sigma$ 代数在 $I$ 上的限制，$\lambda$ 为相应的长度测度。它完备，单点测度为零。这里用的是定义在 $\mathcal L\otimes\mathcal L$ 上的积测度。整体乘积的完备化在[第五十九章](59_measure_completion_and_products_of_complete_spaces.md)处理。
 
 **例题 9.4（对角线的零测性）。** 证明 $\Delta=\{(t,t):t\in I\}$ 属于 $\mathcal L\otimes\mathcal L$，并求 $(\lambda\otimes\lambda)(\Delta)$。
 
@@ -67,17 +67,15 @@ $$
 $$
 \bar\rho(A\times B)=\rho(A_-\times B_-)=\bar\mu(A)\bar\nu(B).
 $$
-完成后的因子仍由这些有限测度集穷尽。在每个 $X_n\times Y_n$ 上，$q$ 和 $\bar\rho|_{\mathcal Q}$ 的限制都是有限测度，并在生成矩形上相等。由定理 7.2 的有限情形，两者在每个这样的矩形上相等；由测度的从下连续性，它们在整个 $\mathcal Q$ 上相等。
+完成后的因子仍由这些有限测度集穷尽。在每个 $X_n\times Y_n$ 上，$q$ 和 $\bar\rho|_{\mathcal Q}$ 的限制都是有限测度，并在生成矩形上相等。由定理 7.2 的有限情形，两者在每个 $X_n\times Y_n$ 的迹 $\sigma$ 代数上相等。由测度的从下连续性，它们在整个 $\mathcal Q$ 上相等。
 
 最后，$\overline{\mathcal P}$ 中集合的原夹逼也是 $\mathcal Q$ 中的夹逼，且差仍为零测，故 $\overline{\mathcal P}\subseteq\overline{\mathcal Q}$。反过来，$\overline{\mathcal Q}$ 中集合的夹逼两端属于 $\overline{\mathcal P}$，差是 $\bar\rho$ 零集。被夹集合是下端与这个零集的某个子集之并，由 $\bar\rho$ 的完备性属于 $\overline{\mathcal P}$。两个完成测度都取夹逼下端的值，故相等。
 
 **例题 9.8（完备因子的积仍可能不完备）。** 在例题 9.4 的单位正方形上，找出属于 $\overline{\mathcal L\otimes\mathcal L}$、却不属于 $\mathcal L\otimes\mathcal L$ 的零集。这里的完成相对于 $\lambda\otimes\lambda$。
 
-**解。** 先取一个不属于 $\mathcal L$ 的集合 $V\subseteq I$。具体地，把差为有理数的两个点归入同一类，用选择公理从每类取一个代表，组成 $V$。当 $r$ 遍历 $\mathbb Q\cap[-1,1]$ 时，平移集 $V+r$ 两两不交：若 $v+r=w+s$，则 $v,w$ 属于同一类，只能有 $v=w$，继而 $r=s$。这些平移集的并覆盖 $I$，因为任一点与其代表的差都在 $\mathbb Q\cap[-1,1]$；这个并也包含在 $[-1,2]$ 内。
+**解。** 取[第二章反例 2.15](02_outer_measure_and_measurable_sets.md)的集合 $V\subseteq[0,1)$。若它在 $I$ 的迹 $\sigma$ 代数中可测，就可写成实线 Lebesgue 可测集与 $I$ 的交，和反例矛盾。
 
-若 $V\in\mathcal L$，它在实线上也 Lebesgue 可测，所有平移集都可测且有相同测度。这里的平移不变性来自本章采用的区间覆盖外测度：平移保持覆盖长度，把 Carathéodory 判据的测试集一同平移也不改变判据。若共同测度为零，并集不能覆盖 $I$；若共同测度为正，可数可加性使并集的测度无穷大，又与并集包含在 $[-1,2]$ 内矛盾。因此 $V\notin\mathcal L$。
-
-取 $E=\{0\}\times V$。它是例题 9.5 中零集 $L$ 的子集，故在完成的积空间中可测且零测。但 $E_0=V\notin\mathcal L$，由命题 9.2，$E\notin\mathcal L\otimes\mathcal L$。两个因子本来就完备，先完成因子并不能把这个集合纳入积 $\sigma$ 代数。
+取 $E=\{0\}\times V$。它是例题 9.5 中零集 $L$ 的子集，故在完成的积空间中可测且零测。逐条读截面，竖直方向上 $E_0=V$ 不可测，其余 $E_x$ 均为空。水平方向上，$E^y$ 在 $y\in V$ 时是零测单点 $\{0\}$，其余为空。若 $E$ 属于 $\mathcal L\otimes\mathcal L$，命题 9.2 会保证每一条截面可测，竖直的 $E_0$ 已排除这一可能。两个因子下的测度都已完备，整体积测度仍需完备化才能纳入 $E$。
 
 ## 9.4 完成以后，哪些截面仍可测
 

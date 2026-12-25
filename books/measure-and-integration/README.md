@@ -1,6 +1,6 @@
 # 测度与积分
 
-从集合的大小与可列运算开始。先读《数学分析》的实数完备性、数列极限和后续级数。
+从集合的大小与可列运算开始。先读《数学分析》的实数完备性、数列极限和非负级数。[第二章](02_outer_measure_and_measurable_sets.md)从开区间覆盖构造实线上的 Lebesgue 测度。接着用它读[第五章的 Riemann 积分比较](05_monotone_convergence_and_additivity.md)和[第九章的零测截面判据](09_product_measure_null_sections.md)，可以分别看到完备性和积可测性怎样影响积分。
 
 当前版本为扩写中的阶段稿。
 
@@ -172,7 +172,7 @@
 
 与概率论的测度化、泛函分析和 Fourier 分析并读。
 
-第十五、十六章从 Radon–Nikodym 导数构造实值正则条件分布，并用概率核处理黏合和观测变粗。接下来的主线包括实线上的 Lebesgue 测度构造与微分定理；Hausdorff 测度可与《几何测度论》并读。
+第十五、十六章从 Radon–Nikodym 导数构造实值正则条件分布，并用概率核处理黏合和观测变粗。若想看区间平均怎样恢复函数值，可从[第二章的长度构造](02_outer_measure_and_measurable_sets.md)接到[第五十五章的覆盖选择](55_vitali_interval_selection_and_fine_covering.md)和[第五十六章的微分定理](56_uncentered_interval_maximal_and_lebesgue_points.md)。Hausdorff 测度可与《几何测度论》并读。
 
 第十七章从右连续曲线构造 Stieltjes 测度，并以总变差记录正负增量；第十八章分离导数可读的密度与未被导数读出的奇异质量，给出绝对连续的重建判据。
 

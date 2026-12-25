@@ -157,6 +157,34 @@ $$
 
 </div>
 
+<div data-mb-solution="ch02-ex06-answer" data-mb-for="ch02-ex06">
+
+**练习 2.6 解。** 若 $r\ne0$，$T$ 把有界开区间送到有界开区间，长度乘 $|r|$，负的 $r$ 只会交换两端点。把 $A$ 的任一覆盖逐个取像，再对费用取下确界，得 $\lambda^*(T(A))\le |r|\lambda^*(A)$。对 $T(A)$ 用逆映射 $T^{-1}(y)=(y-h)/r$ 作相同估计，得 $\lambda^*(A)\le |r|^{-1}\lambda^*(T(A))$。两条不等式在无穷外测度时也成立，因为两个比例因子均为有限正数。
+
+若 $A$ 可测，对任意测试集 $S\subseteq\mathbb R$，把 $T^{-1}(S)$ 按 $A$ 切分。取像将两片送到 $S\cap T(A)$ 与 $S\setminus T(A)$，因为 $T$ 是双射。将原 Carathéodory 等式乘 $|r|$，用刚证的外测度等式即得 $T(A)$ 的可测性。反向对 $T^{-1}$ 重复此论证。当 $r=0$，像集为空集或单点 $\{h\}$，外测度均为零。
+
+</div>
+
+<div data-mb-solution="ch02-ex07-answer" data-mb-for="ch02-ex07">
+
+**练习 2.7 解。** 枚举 $[0,1]$ 内的有理数为 $q_j$，$j\ge1$。取以 $q_j$ 为中心且长度 $\varepsilon 2^{-j-1}$ 的开区间 $I_j$，令 $U=\bigcup_j I_j$、$K=[0,1]\setminus U$。$K$ 是闭区间的闭子集，故紧，且不含任何 $q_j$。任意正长度区间含有有理数，故 $K$ 不含这种区间。
+
+由次可加性，$\lambda([0,1]\cap U)\le\lambda(U)\le\sum_j \varepsilon 2^{-j-1}=\varepsilon/2$。$K$ 与 $[0,1]\cap U$ 不交且合起来是 $[0,1]$，所以 $\lambda(K)\ge1-\varepsilon/2>1-\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch02-ex08-answer" data-mb-for="ch02-ex08">
+
+**练习 2.8 解。** 设 $A$ 是 Borel 集。对任意用有界开区间 $I_j$ 覆盖 $A$ 的方案，有 $\nu(A)\le\sum_j\nu(I_j)=\sum_j\lambda(I_j)$。取下确界得 $\nu(A)\le\lambda^*(A)=\lambda(A)$。
+
+对有界 Borel 集 $A$，取一个有界开区间 $J\supseteq A$。因 $\nu(J)=\lambda(J)<\infty$，可以在 $J$ 内相减，得到
+$$
+\nu(A)=\nu(J)-\nu(J\setminus A)\ge\lambda(J)-\lambda(J\setminus A)=\lambda(A).
+$$
+故两种测度在有界 Borel 集上一致。一般的 Borel 集 $A$ 是 $A\cap(-m,m)$ 的递增并，两种测度都从下连续，故在 $A$ 上也一致。
+
+</div>
+
 ## 第三章
 
 <div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
