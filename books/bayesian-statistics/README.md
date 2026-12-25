@@ -68,6 +68,7 @@
 58. [第五十八章　贝叶斯自助什么时候能校准均值，什么时候会完全错过稀有事件](58_bayesian_bootstrap_mean_calibration_and_rare_events.md)
 59. [给一整条分布安排先验：每次二分只更新一个比例](59_dyadic_polya_tree_conjugacy_and_weak_consistency.md)
 60. [平均是均匀的，单次抽到的分布却可能没有密度](60_polya_tree_density_and_singularity_threshold.md)
+61. [把联合后验拆成乘积，近似会丢掉什么](61_finite_posterior_variational_mean_field.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -76,6 +77,8 @@
 各章从所需先修与可检验的例子出发。
 
 第五、六章从层级正态模型解释部分汇聚；第七、八章比较不同模型的预测证据，讲清边际似然、模型平均、正态点假设和先验尺度。第九、十章从连续层级的 Gibbs 更新走到积分消元、独立建议及条件平均，并区分目标不变性、收敛与抽样精度。第十三章证明 Bernoulli 内点的后验正态与覆盖极限；第十四章对照零边界的 Gamma 极限、稀有成功和点质量先验。联合未知组内、组间方差见第十五、十六章；复杂层级的混合诊断仍需进一步研究。
+
+想读用优化近似后验的路线，可由第七章的边际似然接到[第六十一章](61_finite_posterior_variational_mean_field.md)。该章从有限概率表推导证据下界、反向 KL 和平均场坐标更新，用两个耦合的二元状态核对近似边际、联合概率及预测。
 
 第十一章用凸序说明后验预测尾概率的校准，第十二章把它与留一预测区分，给出重算分数的调和恒等式、支持条件和方差边界。
 

@@ -312,6 +312,11 @@
       "file": "60_polya_tree_density_and_singularity_threshold.md"
     },
     {
+      "id": "finite-posterior-variational-mean-field",
+      "file": "61_finite_posterior_variational_mean_field.md",
+      "title": "第六十一章　把联合后验拆成乘积，近似会丢掉什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
