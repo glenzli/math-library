@@ -214,6 +214,16 @@
       "title": "第四十章　把连续周期扩散切成独立完成绕行的片段，平均流、扩散方差和方向对称性怎样统一"
     },
     {
+      "id": "periodic-diffusion-positive-floquet-cumulant-growth",
+      "file": "41_periodic_diffusion_positive_floquet_cumulant_growth.md",
+      "title": "第四十一章　周期扩散的指数位移为何总有一个正谱分支决定长时间增长"
+    },
+    {
+      "id": "periodic-diffusion-velocity-large-deviations-and-symmetry",
+      "file": "42_periodic_diffusion_velocity_large_deviations_and_symmetry.md",
+      "title": "第四十二章　净位移速度偏离长期均值时，概率的指数代价怎样由正周期谱读出"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

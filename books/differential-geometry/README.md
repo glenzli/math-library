@@ -126,6 +126,41 @@
 90. [一个曲率张量第一次失去非负性时，可以选择哪个方向来比较](90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md)
 91. [三维截面曲率的三个主分量能否一起保持非负](91_three_dimensional_sectional_curvature_operator_and_preservation.md)
 
+92. [当空间本身也在 Ricci 流下变化，热方程的梯度为何反而容易控制](92_coupled_heat_equation_bochner_cancellation_and_gradient_estimates.md)
+93. [一次热传播在每个目标点上混合了什么，能否精确估计混合程度](93_ricci_flow_heat_propagator_variance_and_entropy_inequalities.md)
+
+94. [标记一个未来时空点后，如何测量过去的几何距离](94_perelman_reduced_distance_regularized_action_and_first_variation.md)
+95. [约化距离何以提供一个反向共轭热核的比较对象](95_reduced_distance_second_variation_and_conjugate_heat_subsolution.md)
+
+96. [约化距离在割集不可微时，如何仍然得到整个流形上的单调量](96_reduced_volume_global_comparison_by_smooth_supports.md)
+97. [约化体积从一出发，比较的尺度与歧义又在哪里](97_reduced_volume_small_time_scaling_and_exact_models.md)
+
+98. [曲率没有超过某个尺度时，为什么体积不能偷偷消失](98_perelman_entropy_lower_bound_and_local_noncollapsing.md)
+99. [几何熵的下界如何约束一次热传播的放大能力](99_entropy_to_nash_and_snapshot_heat_operator_bounds.md)
+
+100. [球的体积既不能太小也不能太大，为什么就能用有限网格观察几何](100_noncollapsing_volume_packing_and_metric_precompactness.md)
+101. [高曲率点应该怎样放大，才能不把原来的几何问题弄丢](101_parabolic_curvature_blowup_selection_and_scaled_geometry.md)
+
+102. [完整曲率张量的演化中，哪部分真正是热方程的主部](102_riemann_curvature_tensor_evolution_and_norm_comparison.md)
+103. [曲率已有统一界时，空间导数为何也会在正时间受到控制](103_global_shi_first_second_curvature_derivative_estimates.md)
+
+104. [已有完整曲率界，是否可以控制任意阶空间导数](104_all_order_curvature_derivative_estimates_by_time_weights.md)
+105. [有限时间内曲率不爆破，为什么度量流可以继续下去](105_bounded_curvature_extension_and_smooth_metric_limit.md)
+
+106. [为什么很大的共轭半径仍然不能保证正常坐标足够大](106_conjugate_radius_injectivity_and_volume_scale.md)
+107. [从一组正规化曲率流中取出同一个光滑的过去世界](107_pointed_smooth_ricci_flow_compactness_and_ancient_limits.md)
+
+108. [怎样将任意 Ricci 流主动放进同一套严格抛物规范](108_harmonic_map_heat_gauge_and_inverse_deturck_construction.md)
+109. [从严格抛物方程的差能量回到原几何流的唯一性](109_ricci_deturck_energy_uniqueness_and_ricci_flow_uniqueness.md)
+
+110. [熵的下确界能否由一个真正的概率密度取得](110_perelman_mu_minimizer_direct_method_and_weak_equation.md)
+111. [对数非线性可以经过零点，熵的极小密度为什么仍必为正](111_perelman_minimizer_positivity_and_entropy_equality_soliton.md)
+
+112. [度量与复结构何时能够被同一套联络平行搬运](112_kahler_metrics_parallel_complex_structure_and_connections.md)
+113. [为什么 Kähler Ricci 曲率可以从一个行列式的二阶导数读出](113_kahler_curvature_ricci_form_and_fubini_study_model.md)
+114. [固定一种复结构与 Kähler 类后，Einstein 方程怎样变成标量方程](114_kahler_einstein_complex_monge_ampere_and_uniqueness.md)
+115. [Kähler–Ricci 流为何能用一个随时间变化的势函数描述](115_kahler_ricci_flow_scalar_potential_and_class_evolution.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -208,3 +243,27 @@
 第八十八、第八十九章从联络变分读出 Ricci 流主符号、纯坐标退化核、DeTurck 正 Lie 修正及单向拉回；再计算完整 Ricci 张量及自伴算子演化和平方范数，核对维数二、Einstein 模型及三维零特征值的纯代数锥边界反应。
 
 第九十、第九十一章证明协变张量首次零方向的局部试验原理，进而保持三维非负 Ricci 和相对标量夹逼及严格正下界；用曲率算子多项式反应证明非负截面保持、圆球锐下界，辨析纯反应 ODE 夹逼与真实张量扩散问题。
+
+第九十二、第九十三章在随 Ricci 流改变的度量中推导 Bochner 抵消、振幅和 Hamilton 正热解梯度界，再建立双时间传播的局部方差与熵差双边估计，得到传播概率上的 Poincaré、对数 Sobolev 不等式并与共轭测度配对复核。
+
+第九十四、第九十五章构造 Perelman 约化距离的正则化作用量、最小路径存在与一阶动态端点公式，继而从含时间联络项的二阶变分导出光滑域 Laplace 上界与反向共轭热次解，明确区分非光滑割集所需的全局弱论证。
+
+第九十六、第九十七章以任意最小路径的时空光滑竞争支撑处理割集，直接比较光滑共轭热解而证明紧闭反向 Ricci 流的全局约化体积单调性，并证明短时归一、抛物缩放和平坦环面及正 Einstein 缩放精确模型。
+
+第九十八、第九十九章回接 Perelman 熵，利用紧初始 Sobolev 界得到小尺度熵的一致下界，以选半径和局部截断证明有标量上界时的有限时间不塌缩；从熵界和 Jensen 反向导出支持局部的 Nash 不等式及固定度量切片的热传播范数界，明确辅助热时间与 Ricci 演化时间之别。
+
+第一百、第一百零一章从不塌缩量和 Ricci 比较预算推出分离点数量、嵌套多尺度网格与闭球度量预紧性，再构造有限时间曲率爆破的抛物选点缩放、统一过去曲率及体积尺度、网格与时变距离比较，明确尚欠的光滑极限估计。
+
+第一百零二、第一百零三章用联络变分与第二 Bianchi 恒等式核对完整曲率演化中最高阶项的抵消、曲率二次缩并与范数不等式，再由时空协变交换及时间加权最大值原理证明闭流的全局一二阶 Shi 型导数估计，应用于正规化过去时空段。
+
+第一百零四、第一百零五章把曲率协变交换及时间加权比较递归到全阶 Shi 型估计，借背景联络差控制固定度量全部空间导数，以严格抛物系统短时存在为明确外部输入完成紧闭有限时有界曲率延拓判据及必要爆破下增长率。
+
+第一百零六、第一百零七章分辨共轭半径与注入半径，以指标型独立证明上曲率约束的共轭半径，再以经典局部注入半径估计与静态尖点光滑紧性为两个明确输入，完成爆破正规化族到非平坦完备古老 Ricci 流的时空收敛及不塌缩传递。
+
+第一百零八、第一百零九章补齐普通 Ricci 流至同一 DeTurck 规范的反向构造，计算张力场并以调和映射热流取得短时微分同胚；继以严格抛物差能量及同一向量场常微分唯一性，证明紧闭光滑 Ricci 流与归一化流唯一性及初始等距对称保持。
+
+第一百一十、第一百一十一章补足 Perelman μ 极小函数直接法、熵连续性及弱Euler方程，借标准椭圆提升再独立构造对数非线性正性屏障得到正光滑极小者，最终严格证明紧闭流熵等号时的收缩孤子方程与自相似刚性。
+
+第一百一十二、第一百一十三章建立 Kähler 几何的 Hermitian 基本形式、闭合与平行复结构等价及复坐标连接，再推导曲率类型、Ricci 行列式公式及整体恰当差，构造射影空间 Fubini–Study 精确 Einstein 模型与尺度、符号约束。
+
+第一百一十四、第一百一十五章从固定势族的体积与 Ricci 行列式建立 Kähler–Einstein 复 Monge–Ampère 方程，证明给定密度及非正 Einstein 常数的唯一性并给正号反例；再由时间积分直接构造 Kähler–Ricci 流势方程及类的线性演化，用标量严格抛物短时存在与已证 Ricci 流唯一性保持 Kähler 结构，辨明必要时间界与全局延拓估计的区别。

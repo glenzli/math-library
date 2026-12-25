@@ -189,6 +189,16 @@
       "title": "第三十五章　周期格点的有根森林中，小质量参数使根越来越少，其速度为何依赖空间维数"
     },
     {
+      "id": "cycle-rooted-forest-partition-and-cyclic-spacings",
+      "file": "36_cycle_rooted_forest_partition_and_cyclic_spacings.md",
+      "title": "第三十六章　有限一维周期晶格的森林根数与根间距怎样同时计数"
+    },
+    {
+      "id": "cycle-forest-critical-mass-and-continuum-circle",
+      "file": "37_cycle_forest_critical_mass_and_continuum_circle.md",
+      "title": "第三十七章　质量按环长的平方倒数缩小，根的位置如何趋于连续圆周上的随机点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

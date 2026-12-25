@@ -2111,3 +2111,101 @@ $$
 对第 $k$ 个大小带，$N_k$ 的均值为 $(2^\alpha-1)2^{k\alpha}$。由定理41.4 证明中的可求和偏差界，几乎必然充分大的 $k$ 满足 $N_k\ge\mu_k/2$，所以有无限多原始正点。位置互异且 $0<Z<\infty$，归一化后仍有无限多正原子。若有 $N$ 个原子各至少为 $h$，总和至少 $Nh$，而总和为一，故 $N\le\lfloor1/h\rfloor$。无限多个正原子可以逐渐变得任意小，有限个阈值以上原子与无限总点数完全相容。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+全部同原子对应指定划分 $(3)$，由 (42.4) 概率为 $(1-\alpha)(2-\alpha)/2$。恰两个相同，指定哪两个标签同块有三种，任一具体划分 $(2,1)$ 概率为 $\alpha(1-\alpha)/2$，所以总概率 $3\alpha(1-\alpha)/2$。三个各异的划分 $(1,1,1)$ 概率为 $\alpha^2$。三者和为
+$$
+ \frac{(1-\alpha)(2-\alpha)+3\alpha(1-\alpha)}2+\alpha^2=1.
+$$
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+由 $n=5,k=2$ 的 (42.5)，进入第一块、第二块、新块分别为 $(3-\alpha)/5$、$(2-\alpha)/5$、$2\alpha/5$，三者非负且加和为一。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+指定的两个二元块划分概率为
+$$
+ p_\alpha(2,2)=\frac{\alpha}{6}(1-\alpha)^2.
+$$
+四个标签选两个给 $\binom42$、再除以二因为两个块次序不区分，得到三个划分。因此所求概率 $3p_\alpha(2,2)=\alpha(1-\alpha)^2/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$n$ 个标签全部单独成块，式 (42.4) 的 $\Gamma(k)/\Gamma(n)=1$（$k=n$），各 $\Gamma(1-\alpha)$ 正好与分母抵消，因此概率为 $\alpha^{n-1}$。也可逐次使用 (42.5)：若已有 $j$ 个样本皆不同块，新块概率为 $j\alpha/j=\alpha$，连乘 $n-1$ 次。概率随 $n\to\infty$ 趋零，并不表示随机测度仅有有限个原子；原子个数几乎必然无限，只是每次抽样可能重复命中原子。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由 (42.6) 得 $\mathbb E K_3=(1+\alpha)(2+\alpha)/2$，由 (42.7) 得 $\mathbb E[K_3(K_3+1)]=(1+2\alpha)(2+2\alpha)$，因此
+$$
+ \operatorname{Var}(K_3)=(1+2\alpha)(2+2\alpha)
+              -\frac{(1+\alpha)(2+\alpha)}2
+              -\frac{(1+\alpha)^2(2+\alpha)^2}{4}.
+$$
+用练习42.1 的概率 $P_1,P_2,P_3$，直接计算 $P_1+2P_2+3P_3=(1+\alpha)(2+\alpha)/2$，而 $2P_1+6P_2+12P_3=(1+2\alpha)(2+2\alpha)$，故两种计算一致。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$\alpha=1/2$ 给 $V_1\sim\operatorname{Beta}(1/2,1/2)$、$V_2\sim\operatorname{Beta}(1/2,1)$，两者独立。均值分别为 $1/2,1/3$。$P_1=V_1$，故 $\mathbb EP_1=1/2$；$P_2=(1-V_1)V_2$，由独立性均值为 $(1/2)(1/3)=1/6$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+条件于原始权重，首个按质量选中指标为 $j$ 的概率为 $p_j$，故
+$$
+ \mathbb E V_1^q=\mathbb E\sum_jp_j^{q+1}\qquad(q>0).
+$$
+Beta$(1-\alpha,\alpha)$ 的一阶矩是 $1-\alpha$，由 $q=1$ 得平方和期望。其二阶矩由 Beta 积分比得 $(1-\alpha)(2-\alpha)/(1\cdot2)$，故三次幂和期望是 $(1-\alpha)(2-\alpha)/2$，与 (41.6) 在 $q=3$ 的值相同。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+此时 $1/\alpha=2$，(43.6) 给 $\mathbb ET'_m=\Gamma(m+1)\Gamma(2)/\Gamma(m+2)=1/(m+1)$。要不超过 $0.01$，需 $m+1\ge100$，最小整数 $m=99$。这是平均余量而非每一随机样本都不超过该值。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+由于位置 $U_i$ 均匀且与质量独立，每项期望为 $x\mathbb EP_i$。求和得截断期望 $x(1-\mathbb ET'_m)$。完整质量和为一且可用单调收敛积分，完整累计期望为 $x$，所以遗漏期望为 $x\mathbb ET'_m$。显式代入 (43.6) 即得 $x\Gamma(m+1)\Gamma(1/\alpha)/\Gamma(m+1/\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+当剩余总量 $z$ 固定，
+$$
+ r_2=\frac{zv_2}{1-v_2},\qquad
+ r_1=\frac{zv_1}{(1-v_1)(1-v_2)}.
+$$
+Jacobian 三角，行列式为
+$$
+ \frac{z}{(1-v_1)^2(1-v_2)}\frac{z}{(1-v_2)^2}
+   =\frac{z^2}{(1-v_1)^2(1-v_2)^3}
+   =\frac{T_1T_2}{(1-v_1)(1-v_2)} .
+$$
+再乘 $r_1^{-\alpha}r_2^{-\alpha}/(T_1T_2)$，得到
+$$
+ z^{-2\alpha}v_1^{-\alpha}v_2^{-\alpha}
+ (1-v_1)^{\alpha-1}(1-v_2)^{2\alpha-1}.
+$$
+故两个指数分别为 $\alpha-1$ 与 $2\alpha-1$，与 (43.3) 的 Beta 参数一致。
+
+</div>

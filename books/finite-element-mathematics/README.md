@@ -49,6 +49,9 @@
 35. [求积点就是插值点时，集中质量究竟改了哪个模态](35_gauss_lobatto_quadrature_and_top_legendre_mode.md)
 36. [不组装完整矩阵，怎样补回高阶单元丢掉的质量](36_rank_one_exact_mass_and_tensor_product_spectrum.md)
 
+37. [第三十七章　节点质量虽不精确，为什么离散导数仍然能分部积分](37_lobatto_summation_by_parts_and_periodic_assembly.md)
+38. [第三十八章　乘积超过插值次数以后，怎样重新获得半离散能量恒等式](38_skew_split_forms_and_polynomial_aliasing.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -84,3 +87,5 @@
 第三十三章以导数Legendre投影和反导数公式保留两个端点、获得尖锐阶数收益；第三十四章证明加权高阶正交与阶乘比hp误差，并将一维拼接投影认作常系数Poisson Ritz解。
 
 第三十五章推导 Lobatto 正求积权和唯一被改动的 Legendre 模态；第三十六章给一维精确质量的秩一修正，以及张量积单元的精确相对谱。
+
+第三十七章从 Lobatto 乘积求积精确性建立分部求和、周期组装和离散线性输运不变量；第三十八章解释多项式混叠，并通过斜分裂证明变系数线性能量与标量平方通量的质量、能量恒等式。

@@ -1295,3 +1295,96 @@ $f_1(z)=(1-|c|^2)/|1-\bar c z|^2$。由第24章递推，各正阶矩恰为 $c_k=
 令 $u=|\rho_n|^2\in[0,1)$。由 $-\log(1-u)=\int_0^u(1-v)^{-1}dv\ge u$；若 $u\le1/2$，积分被积函数至多二，因此下降量至多 $2u$。当 $|\rho_n|=1$，$T_{n+1}$ 半正定、$\delta_{n+1}=0$，唯一相容测度为有限原子，不存在正的连续密度的同类候选；把平均对数定义为绝对连续密度的对数积分，只能得到负无穷，因为其绝对连续部分为零。于是此时不可报告一个有限的最优 $S_{n+1}$，也不能套用分母在圆上无零点的正定情形公式。
 
 </div>
+
+
+## 第二十七章习题解答
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+此时 $T_n=I$、$P_n=z^n,p_n=1,\delta_n=1$。单项式基正交归一，$U_\rho z^j=z^{j+1}$ 对 $0\le j<n$，而 $U_\rho z^n=\rho$，故其特征方程是 $z^{n+1}=\rho$。所有节点均在同一正多边形上。$K_n(\zeta,\zeta)=\sum_{j=0}^n|\zeta|^{2j}=n+1$，故每个权重为 $1/(n+1)$。$n=0$ 时唯一节点就是 $\rho$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$T_1=\begin{pmatrix}1&r\\r&1\end{pmatrix}$，$V(1)=(1,1)$，故 $\mathcal K_1(1)=2/(1+r)$，最大质量 $(1+r)/2$。$P_1=z-r,p_1=1-rz$，在 $\zeta=1$ 的参数为 $1$，于是 $Q_1=z(z-r)-(1-rz)=z^2-1$，节点为 $1,-1$。由权重和及第一矩，测度为 $(1+r)\delta_1/2+(1-r)\delta_{-1}/2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+若 $P_n=z^n+\sum_{j=0}^{n-1}b_{nj}z^j$，则
+$$
+ U_\rho^{n+1}1+\sum_{j=0}^{n-1}b_{nj}U_\rho^{j+1}1
+       =U_\rho P_n=\rho p_n.
+$$
+与 $1$ 取内积，并用 $\langle1,p_n\rangle=\delta_n$，得新矩
+$$
+ c_{n+1}'=-\sum_{j=0}^{n-1}b_{nj}c_{j+1}+\rho\delta_n
+           =d_n+\rho\delta_n .
+$$
+它恰位于中心 $d_n$、半径 $\delta_n$ 的圆盘边界，参数与 (25.1) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+不同节点对应酉算子的不同本征值，所以各自的核向量 $k_\zeta,k_\eta$ 正交。由再生性，$k_\zeta(\eta)=\langle k_\eta,k_\zeta\rangle=0$。因此 $\ell_\zeta=k_\zeta/\mathcal K_n(\zeta)$ 在节点 $\zeta$ 上等于一，在其余所有节点上为零。共有 $n+1$ 个，且其节点取值向量线性无关，故构成 $\mathcal H_n$ 的插值基。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+这里 $P_1=z-i/2$，$p_1=1+(i/2)z$，$\delta_1=3/4$。在 $z=i$，$B(i)=i(i/2)/(1/2)=-1$，故 $\rho=-1$，$Q_{-1}=z(z-i/2)+(1+(i/2)z)=z^2+1$。两个节点 $i,-i$ 的概率须满足 $w_i+w_{-i}=1$、$w_i-w_{-i}=1/2$，所以权重分别 $3/4,1/4$。直接核算 $T_1^{-1}=\frac43\begin{pmatrix}1&-i/2\\i/2&1\end{pmatrix}$，$V(i)=(1,i)$，给 $\mathcal K_1(i)=4/3$，最大原子正是 $3/4$。
+
+</div>
+
+## 第二十八章习题解答
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$P_n=z^n,p_n=1,\delta_n=1$，所以 $B(z)=z^{n+1}$、$\beta(\theta)=(n+1)\theta$。节点角 $\theta_j=(\phi+2\pi j)/(n+1)$ 相隔 $2\pi/(n+1)$，而核对角为 $n+1$，故权重统一 $1/(n+1)$。参数均匀扫过时每一节点覆盖一段长度 $2\pi/(n+1)$，用 (28.6) 得圆周均匀概率，因为 $f_*=1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+唯一的 $a_1=r$，于是
+$$
+ \beta'(0)=1+\frac{1-r^2}{(1-r)^2}=\frac2{1-r},\qquad
+ \beta'(\pi)=1+\frac{1-r^2}{(1+r)^2}=\frac2{1+r}.
+$$
+由 (28.3)，节点在 $0$ 的角速度为 $(1-r)/2$，在 $\pi$ 为 $(1+r)/2$。前者更小，尤其 $r\uparrow1$ 时前者趋零而后者趋一。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$\rho=1$ 的两个节点是 $1,-1$，$\delta_1=1-r^2$、$p_1=1-rz$。核对角由 (28.5) 给
+$$
+ \mathcal K_1(1)=\frac{(1-r)^2}{1-r^2}\frac2{1-r}
+                =\frac2{1+r},\qquad
+ \mathcal K_1(-1)=\frac{(1+r)^2}{1-r^2}\frac2{1+r}
+                =\frac2{1-r}.
+$$
+取倒数得权重 $(1+r)/2,(1-r)/2$，与练习27.2 相同；节点 $1$ 的权重确实达到指定相位最大上界。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+练习27.3 已证明每个补全的下一阶读数 $c_{n+1}'=d_n+e^{i\phi}\delta_n$。对 $\phi$ 均匀积分后，指数项积分为零，故平均为 $d_n$。由 (28.6)，这也正是连续谱 $f_*$ 的下一阶读数，说明它从可行圆盘中选出中心，与第二十六章的圆心延拓一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+任取两参数 $\rho,\rho'$，对应的概率求积对 $q$ 的积分相同。于是
+$$
+ |\mu_\rho(g)-\mu_{\rho'}(g)|
+ =|\mu_\rho(g-q)-\mu_{\rho'}(g-q)|
+ \le2\|g-q\|_\infty.
+$$
+对参数取上确界即得结论，且可对所有满足次数约束的 $q$ 取下确界。这个界只用共有的矩与概率归一性，完全不需要逐一匹配两个离散节点的位置；严格交错的不同节点也符合它。
+
+</div>

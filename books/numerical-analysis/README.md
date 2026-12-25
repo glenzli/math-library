@@ -208,6 +208,34 @@
 180. [第一百八十章 用合同分解惯性计数认证特征值序号](180_certified_symmetric_inertia_bisection.md)
 181. [第一百八十一章 三项 Lanczos 递推与小矩阵 Ritz 残差](181_lanczos_krylov_ritz_residuals.md)
 182. [第一百八十二章 Chebyshev 多项式为何加速 Lanczos 极值收敛](182_lanczos_chebyshev_extreme_eigen_convergence.md)
+183. [第一百八十三章 移位逆变换与原特征值的误差证书](183_shift_invert_eigen_residual_transfer.md)
+184. [第一百八十四章 Rayleigh 商迭代的局部三阶速度与奇异移位保护](184_rayleigh_quotient_iteration_inexact_cubic_rates.md)
+185. [第一百八十五章 圆周求积怎样变成可证误差的谱投影滤波](185_circular_spectral_projector_rational_filter.md)
+186. [第一百八十六章 不精确复移位求解怎样认证完整目标谱空间](186_inexact_contour_filter_subspace_certificates.md)
+187. [第一百八十七章 矩形奇异值问题的扩张对称残差证书](187_svd_augmented_symmetric_residual_certificates.md)
+188. [第一百八十八章 Golub–Kahan 双对角化与奇异值的末分量残差](188_golub_kahan_bidiagonal_ritz_residuals.md)
+189. [第一百八十九章 LSQR 的小最小二乘与原正规残差](189_lsqr_krylov_least_squares_residuals.md)
+190. [第一百九十章 Tikhonov 滤波与混合 Krylov 的正则化残差证书](190_tikhonov_hybrid_krylov_discrepancy_certificates.md)
+191. [第一百九十一章 截断 SVD 的源阶、噪声界与两点不可辨识性](191_truncated_svd_source_conditions_minimax_noise.md)
+192. [第一百九十二章 一般二次惩罚 Tikhonov 的共同核、稳定性与偏差](192_generalized_tikhonov_common_kernel_stability.md)
+193. [第一百九十三章 Landweber 迭代的谱滤波与早停正则化](193_landweber_spectral_filter_iterative_regularization.md)
+194. [第一百九十四章 Landweber 差异早停的自适应误差证书](194_landweber_discrepancy_adaptive_stopping_rates.md)
+195. [第一百九十五章 迭代 Tikhonov 怎样突破一次正则化的偏差阶](195_iterated_tikhonov_qualification_saturation.md)
+196. [第一百九十六章 统一的谱滤波条件与不假定源阶的正则化收敛](196_spectral_filter_qualification_regularization_convergence.md)
+197. [第一百九十七章 随机低秩范围采样的确定性误差结构](197_randomized_range_finder_deterministic_bounds.md)
+198. [第一百九十八章 随机低秩输出怎样获得独立的置信残差证书](198_gaussian_random_residual_certificates.md)
+199. [第一百九十九章 Gaussian 过采样的期望尾谱误差](199_gaussian_oversampling_expected_range_error.md)
+200. [第二百章 Gaussian 子空间嵌入与草图最小二乘的误差证书](200_gaussian_subspace_embedding_sketched_least_squares.md)
+201. [第二百零一章 草图 QR 右预条件：小分解怎样加速完整最小二乘](201_sketched_qr_right_preconditioning.md)
+202. [第二百零二章 杠杆分数抽行：保留少数关键数据行的概率界](202_leverage_score_row_sampling_embedding_moments.md)
+203. [第二百零三章 稀疏符号哈希草图的 Gram 二阶矩](203_sparse_countsketch_gram_moment_embeddings.md)
+204. [第二百零四章 低秩去噪的随机迹估计与矩阵向量积预算](204_low_rank_deflated_stochastic_trace_estimation.md)
+205. [第二百零五章 Lanczos 矩等价与谱测度的 Gauss 求积](205_lanczos_gauss_spectral_measure_moments.md)
+206. [第二百零六章 随机 Lanczos 求积的矩阵函数迹和对数行列式](206_stochastic_lanczos_quadrature_trace_logdet.md)
+207. [第二百零七章 矩阵指数的 Krylov 作用与演化缺陷证书](207_krylov_exponential_action_defect_certificates.md)
+208. [第二百零八章 常量源项的指数作用、Phi 函数与分段重启误差](208_affine_exponential_phi_restart_error_budget.md)
+209. [第二百零九章 矩阵指数的缩放平方与前向、后向误差界](209_matrix_exponential_scaling_squaring_backward_bounds.md)
+210. [第二百一十章 Padé 矩阵指数的线性求解证书与结构保持](210_pade_matrix_exponential_solve_and_structure.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -390,3 +418,31 @@
 第一百七十九章建立对称Rayleigh–Ritz残差、已认证谱隙的极值二阶界、多重集配对与子空间方向界；第一百八十章建立近似合同分解的稳定惯性计数、逆因子残差证书和有保护的谱序号二分。
 
 第一百八十一章建立对称Lanczos三项递推、精确Krylov不变子空间与单分量Ritz残差、浮点递推的保护性认证；第一百八十二章建立Chebyshev过滤、依赖谱隙和起始分量的极值收敛率，处理重根、提前停止与后验认证。
+
+第一百八十三章建立移位逆的倒数谱恢复、不精确线性求解的双残差证书和固定移位角度收敛；第一百八十四章建立Rayleigh商迭代的局部三阶性、内部根奇异移位反例及以原残差保护移位/线性精度的条件。
+
+第一百八十五章建立圆周谱投影与离散有理滤波闭式、指数误差和近投影/重数认证；第一百八十六章建立多右端复移位求解误差预算、后验秩及正交子空间误差认证、与Ritz谱覆盖的衔接。
+
+第一百八十七章建立矩形SVD的扩张对称谱结构、成对残差认证、正规谱平方尺度和数值秩惯性阈值；第一百八十八章建立Golub–Kahan双对角化、左右Krylov和单分量Ritz奇异残差及浮点缺陷认证。
+
+第一百八十九章建立数据左启动LSQR及CGLS子空间关系、小到大正规残差、两类终止与最小范数误差；第一百九十章建立Tikhonov源条件偏差/噪声滤波、混合Krylov梯度残差、差异原则的可达性与三项误差预算。
+
+第一百九十一章建立截断SVD的正交偏差噪声分解、源阶统一界、两点不可辨识性下界与对角Picard条件；第一百九十二章建立一般Tikhonov的共同核唯一性、分范数稳定证书、最小惩罚解选择与限制空间偏差二阶界。
+
+第一百九十三章建立Landweber谱滤波、方根噪声放大、源阶偏差与先验早停、半收敛反例；第一百九十四章建立差异原则的有限首次停止、谱幂插值与自适应同阶误差，并区分模型误差、数值认证和求解收敛。
+
+第一百九十五章建立迭代Tikhonov高次残余因子、源阶饱和、噪声与不精确线性求解预算；第一百九十六章统一谱滤波资格、无源强收敛与参数噪声条件，比较四类正则化的源阶和成本。
+
+第一百九十七章建立低秩随机范围采样的确定性谱/尾界、幂采样与指定秩截断；第一百九十八章建立独立高斯谱残差置信认证、条件概率与多轮预算、Frobenius能量估计。
+
+第一百九十九章建立Gaussian过采样的逆Gram二阶矩及期望尾谱/幂采样误差界；第二百章建立正态平方和浓缩、球面网络统一子空间嵌入、草图最小二乘的残差和预测误差、右端遗漏反例及近似求解证书。
+
+第二百零一章建立草图QR右预条件谱界、完整最小二乘收缩/求解预算及秩亏空间处理；第二百零二章建立杠杆分数加权抽行、Gram二阶矩、相干性及近似杠杆的认证，并区分列空间预条件与残差空间草图。
+
+第二百零三章建立稀疏CountSketch Gram无偏性、碰撞二阶矩与嵌入概率/固定向量方差；第二百零四章建立独立探测的低秩去噪迹估计、半正定尾谱与相对误差矩阵向量积预算。
+
+第二百零五章借助 Lanczos 矩匹配建立谱测度的正权 Gauss 型求积、精确阶次与单侧误差；第二百零六章把确定性求积误差和随机探测误差分开，给出逆迹和对数行列式的置信区间。
+
+第二百零七章建立非正规矩阵指数的 Krylov 演化缺陷、对数范数传播及高阶显式误差证书；第二百零八章建立奇异矩阵也适用的 Phi 源项响应、增广与分离 Krylov 两种构造、分段重启的局部至全局误差预算。
+
+第二百零九章建立矩阵指数 Taylor 缩放平方的前向与可交换后向误差、浮点平方缺陷传播；第二百一十章严格推导低阶 Padé 矩阵指数余项、反对称生成元的正交保持及线性求解原残差认证。

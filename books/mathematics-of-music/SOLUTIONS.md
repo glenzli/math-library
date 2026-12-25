@@ -1432,3 +1432,78 @@ $\overline\delta=d$ 且前 $k$ 项误差之和是 $kd$，故 $E_k=0$ 对每一�
 取 $B=\rho$、$\widetilde B=-\rho$，其中 $\rho>0$ 可任意小。复数绝对差 $2\rho$ 趋零，但归一化后是 $1$ 和 $-1$，弦长 $2$，夹角为 $\pi$。若 $|B|\ge\mu$、$|\widetilde B-B|\le\varepsilon<\mu/2$，则观测不为零；按 (32.4)，弦长至多 $2\varepsilon/\mu$，用 $|\theta|\le(\pi/2)|e^{i\theta}-1|$，角误差至多 $\pi\varepsilon/\mu<\pi/2$。
 
 </div>
+
+
+## 第三十三章习题解答
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$\gcd(7,3)=1$，故 $N(7,3)=\binom73/7=5$。奇数长度 $2m+1=7$ 给 $m=3$，固定每个反射的三元集合数为 $\binom31=3$，所以 $A=T/7=3$。由 (33.5)，$B=(5+3)/2=4$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+全部单点集合可通过一个平移互相转化，故 $N(n,1)=1$；任一点 $j$ 被反射标记 $s=2j$ 固定，所以该唯一循环类型反射自配对，$A(n,1)=1$，也只有一个二面体类，$B(n,1)=1$。对于 $n=1$，以标记群定义同样成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\gcd(8,4)=4$，所以
+$$
+ N=\frac18[\binom84+\binom42+2\binom21]=\frac{70+6+4}8=10.
+$$
+偶反射的固定数是 $[x^4](1+x)^2(1+x^2)^3=\binom32+\binom31=6$；奇反射为 $\binom42=6$。共有四个各类反射，因此 $T=48$、$A=6$，$B=(10+6)/2=8$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$n=2m$ 时奇反射无不动点，固定集合必须是两点交换对之并，基数只能偶数。令 $k=2j+1$ 为奇数。偶反射有两个独立不动点和 $m-1$ 个交换对，要得奇基数必须在两个不动点中恰选一个，再选 $j$ 对，故固定数为 $2\binom{m-1}{j}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$\gcd(6,3)=3$ 给 $N=(\binom63+2\binom21)/6=4$。$n=6=2m$、$m=3$ 时奇基数的反射固定数，偶型为 $2\binom21=4$，奇型为零。所以 $T=3\cdot4=12$，$A=T/6=2$。镜像不自配对的循环类有 $4-2=2$ 个，合为一个二面体类，故总二面体类数为三。
+
+</div>
+
+## 第三十四章习题解答
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$\mu_{\mathrm{ar}}(4)=0$，故 $P(8,4)=\binom84-\binom42=64$，满周期循环轨道数 $64/8=8$。最小周期四给 $P(4,2)/4=(6-2)/4=1$；最小周期二给 $P(2,1)/2=2/2=1$。相加 $N(8,4)=8+1+1=10$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+练习33.3 给 $T(8,4)=48$。对于 $(4,2)$，每个偶型反射固定 $[x^2](1+x)^2(1+x^2)=2$ 个、奇型固定 $\binom21=2$ 个，所以 $T(4,2)=8$。加权反演得 $T_0(8,4)=48-2\cdot8=32$。由上一题 $P(8,4)=64$，满周期二面体类数 $(64+32)/(2\cdot8)=6$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+若最大公因数一，则 (34.2)、(34.5) 的两组约数和均只有 $r=1$，所以各给 $P=\binom nk,T_0=T$。仍可能有反射自配对：例如 $k=1$ 的单点类虽然没有短周期（除恒等外任何平移均移动这个点），仍可被某个反射固定。满周期并不排除反射性质。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+最小周期二意味着重复三次，基本长度为二、基数一，$P(2,1)=2$。实际集合均匀抽样时概率为 $2/\binom63=1/10$。这两个实际集合形成一个大小为二的循环轨道，练习33.5 给共有四个循环轨道，因此循环轨道均匀抽样概率为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+空集被所有 $n$ 个反射标记固定，所以 $T(n,0)=n$。由 (34.5)，
+$$
+ T_0(n,0)=\sum_{r\mid n}\mu_{\mathrm{ar}}(r)r(n/r)
+         =n\sum_{r\mid n}\mu_{\mathrm{ar}}(r)
+         =\begin{cases}1,&n=1,\\0,&n>1.\end{cases}
+$$
+同理由 (34.2) 得 $P(n,0)=\sum_{r\mid n}\mu_{\mathrm{ar}}(r)$。代入 (34.6)，原始二面体类数在 $n=1$ 时为一个、其余为零。原因是空集的最小正周期总为一，只有总长一时才是满周期。
+
+</div>

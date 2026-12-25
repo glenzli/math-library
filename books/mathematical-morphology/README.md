@@ -52,6 +52,9 @@
 42. [第四十二章　直径固定的平面凸体能装进多小的圆，等宽体的内切圆和外接圆为何同心](42_planar_jung_radius_constant_width_concentric_annulus.md)
 43. [第四十三章　等宽体两对相反方向的曲率怎样互补，尖角形状又如何由光滑凸体逼近](43_constant_width_curvature_density_reuleaux_smooth_approximation.md)
 
+44. [第四十四章　凸体的差体为什么更大，固定直径时又为什么圆盘面积最大](44_difference_body_area_and_planar_isodiametric_inequality.md)
+45. [第四十五章　两张凸轮廓越推越远，整个重叠函数怎样限制差体的最大面积](45_covariogram_concavity_and_sharp_integral_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -77,3 +80,5 @@
 第四十章建立支撑函数等周亏损的锐 Hausdorff 稳定界与高频反例；第四十一章研究等宽体的奇谐波、Barbier 周长和 Minkowski 中心对称化精确面积收益。
 
 第四十二章用接触点凸包平衡证明平面 Jung 半径锐界、等宽体同心最优内外圆及最佳同宽圆盘近似；第四十三章用曲率半径互补与 Fourier 范数给面积下界，直接证明 Reuleaux 三角形等宽、精确面积与半径，并构造保持宽度的光滑严格凸近似。
+
+第四十四章将平面支撑函数混合面积推广到一般凸集，证明 Brunn–Minkowski、差体面积下界及等直径不等式；第四十五章以重叠函数根凹性、差体规范量和三角形精确公式证明 Rogers–Shephard 锐上界及各正幂重叠积分界。

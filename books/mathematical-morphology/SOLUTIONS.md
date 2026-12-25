@@ -1975,3 +1975,89 @@ $$
 若以 $H$ 的最小包围圆为中心扩大 $\delta$，即可包住 $K$，所以 $R(K)\le R(H)+\delta$；交换两者得到 $|R(K)-R(H)|\le\delta$。等宽体内外半径和均为 $w$，故 $|r_{\rm in}(K)-r_{\rm in}(H)|=|R(K)-R(H)|\le\delta$。
 
 </div>
+
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+平移后可取 $K=[0,a]\times[0,b]$，则 $D=[-a,a]\times[-b,b]$，面积 $4ab=4A(K)$。缩半差体为 $[-a/2,a/2]\times[-b/2,b/2]$，正是原矩形平移至中心为原点，故等号成立。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$h(\theta)+h(\theta+\pi)=2R$，故差体为半径 $2R$ 的圆盘。曲率半径 $h+h''=R-8\epsilon\cos3\theta>0$，原体确实严格凸。式 (44.2) 给 $A(K)=\pi R^2-4\pi\epsilon^2$；而缩半差体为半径 $R$ 圆盘，面积 $\pi R^2$。收益 $4\pi\epsilon^2$，恰与 (44.7) 的三阶项一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+所有方向宽度均为 $w$，故差体支撑函数恒为 $w$，即 $K-K=wB_1$。直径等于差体中最大向量长度，所以 $d=w$。由等直径不等式，$A(K)\le\pi w^2/4$，等号要求圆盘。也可借 (44.6) 与差体面积 $\pi w^2$ 直接得到同一个界。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$d^2=a^2+b^2$，矩形面积 $ab\le(a^2+b^2)/2=d^2/2$，等号在正方形 $a=b=d/\sqrt2$。因为 $1/2<\pi/4$，即便固定直径的最优矩形也严格小于圆盘的面积 $\pi d^2/4$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+不必是圆盘。取练习44.2 的支撑函数 $R+\epsilon\cos3\theta$，选 $R=w/2$、$0<|\epsilon|<R/8$。它严格凸且保留非零三阶模，故不是圆盘；差体支撑为 $2R=w$，确为半径 $w$ 的圆盘。但其原面积 $\pi R^2-4\pi\epsilon^2<\pi w^2/4$，未达到等直径不等式等号，因此无矛盾。
+
+</div>
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+设 $x=(u,v)$，直接算区间交长度得 $g(x)=(a-|u|)_+(b-|v|)_+$。$D=[-a,a]\times[-b,b]$，$p_D(x)=\max(|u|/a,|v|/b)$。对 $x\in D$，两个相对余量均不小于 $1-p_D(x)$，因此 $g(x)\ge ab(1-p_D(x))^2$，与 (45.3) 相符；例如两相对偏移相等时达到等号。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$p_D(1/4,-1/2)=1/4+0+1/4=1/2$，故 $g=\frac12(1-1/2)^2=1/8$。直接相交的话，需要 $u\ge1/4,v\ge0,u+v\le3/4$，平移后就是总和上限为 $1/2$ 的标准三角形，面积同为 $1/8$，核对点态等号。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+由 (45.5)，随机变量 $R=p_D(X)$ 有密度 $2r$ 于 $[0,1]$，故
+$$
+ \mathbb E R=\int_0^1 2r^2dr=2/3,\quad
+ \mathbb ER^2=\int_0^1 2r^3dr=1/2,\quad
+ \operatorname{Var}R=1/2-4/9=1/18.
+$$
+概率 $\Pr(R\le1/2)=(1/2)^2=1/4$，与差体具体形状无关。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+矩形的 $I_2$ 利用乘积分离：
+$$
+ \int_{-a}^a(a-|u|)^2du
+ \int_{-b}^b(b-|v|)^2dv
+ =\frac{2a^3}{3}\frac{2b^3}{3}=\frac49 A^3 .
+$$
+其差体面积 $4A$，(45.8) 下界为 $4A^3/15$，(45.9) 上界为 $A^3$，实际值位于两者之间。相同面积的三角形有 $|D|=6A$ 且 (45.8) 达到等号，因此 $I_2=6A^3/15=2A^3/5$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+差分布密度为 $g/A^2$，积分域 $\{p_D\le r\}$，由 (45.3) 及 (45.5) 给
+$$
+ \Pr(p_D(X-Y)\le r)\ge\frac{2|D|}{A}\int_0^r u(1-u)^2du .
+$$
+对三角形逐点等号且 $|D|=6A$，所以在 $r=1/2$ 时概率为
+$$
+ 12\left[\tfrac12u^2-\tfrac23u^3+\tfrac14u^4\right]_0^{1/2}
+ =12(1/8-1/12+1/64)=11/16 .
+$$
+这描述了差位移相对于整个差体范数的集中性，而非统一的欧氏距离概率。
+
+</div>

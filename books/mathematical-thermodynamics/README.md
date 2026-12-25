@@ -57,6 +57,9 @@
 45. [第四十五章　三个以上能级使热力学路径偏离最短路径，偏离量由哪些能量矩决定](45_gibbs_fisher_geodesic_curvature_and_local_length_excess.md)
 46. [第四十六章　如果允许所有严格正概率态作为中间态，有限步相对熵的最优领先项是什么](46_probability_geodesic_entropy_partitions_and_cubic_asymmetry.md)
 
+47. [第四十七章　把两份概率态混在一起，多出来的熵为何能定义一个真正的距离](47_jensen_shannon_hilbert_metric_and_sharp_hellinger_bounds.md)
+48. [第四十八章　混合许多有限概率态时，额外熵正好记录了多少来源标签的信息](48_weighted_mixing_entropy_labels_and_coarse_graining.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -92,3 +95,5 @@
 第四十三章从驻点条件证明最优网格的长度二阶一致性和总熵的端点对数修正；第四十四章以概率平方根的球面几何求 Fisher 最短距离，并证明 Gibbs 路径等号恰在不同能级数至多为二时成立。
 
 第四十五章通过能量中心矩计算 Gibbs 根曲线的球面测地曲率及局部长度超额；第四十六章在严格正内侧概率空间求自由中间态有限步相对熵的最优领先项，并计算等长测地线方案三次有向系数与二阶积分修正，区分可行方案精确展开与全路径最小值。
+
+第四十七章从有限态二元混合熵证明 Jensen–Shannon 平方差的 Hilbert 嵌入、度量及尖锐 Hellinger 常数；第四十八章将加权混合熵刻画为来源标签的信息，给出组内外分解、粗粒化的精确损失和等号以及两两几何方差的区别。

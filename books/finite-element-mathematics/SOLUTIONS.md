@@ -2119,3 +2119,103 @@ $$
 **36.5** 张量积分下，Legendre 多重指标基两两正交；节点求积也保持正交，因为在不同的某一维上，两个多项式次数相加至多 $2p-1$。某个固定指标的平方范数倍率是 $\prod_{j:\,k_j=p}(\gamma/b)$。空乘积为一，若有至少一个方向到 $p$，则倍率严格大于一。因此总平方范数差是若干非负项的和，仅当这些有较大倍率的指标系数全为零时取零。
 
 </div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+三节点为 $(-1,0,1)$，权为 $(1/3,4/3,1/3)$。相应基为 $\ell_0=(\xi^2-\xi)/2,\ell_1=1-\xi^2,\ell_2=(\xi^2+\xi)/2$，逐一求导得
+$$
+ D=\begin{pmatrix}-3/2&2&-1/2\\-1/2&0&1/2\\1/2&-2&3/2\end{pmatrix},
+ \quad W=\frac13\operatorname{diag}(1,4,1).
+$$
+因此 $WD=\begin{pmatrix}-1/2&2/3&-1/6\\-2/3&0&2/3\\1/6&-2/3&1/2\end{pmatrix}$，加上其转置就得到 $\operatorname{diag}(-1,0,1)$。再直接相乘，
+$$
+ D^\mathsf T WD=\frac16\begin{pmatrix}7&-8&1\\-8&16&-8\\1&-8&7\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+公式 (36.1) 给 $W-M=c(Wv)(Wv)^\mathsf T$，其中 $v_i=P_p(x_i)$。对任意 $z$，$Dz$ 是某个 $\mathbb P_{p-1}$ 多项式 $r$ 的节点值。因 $P_pr$ 次数至多 $2p-1$，$v^\mathsf T WDz=Q(P_pr)=\int P_pr=0$，最后由 Legendre 正交性。故 $(W-M)Dz=c(Wv)v^\mathsf T WDz=0$ 对所有 $z$ 成立。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+按周期节点 $(y_0,y_1,y_2)$ 排列，三个单元分别连接 $(0,1),(1,2),(2,0)$。线性参考单元 $W=I_2$，$WD=\tfrac12\begin{pmatrix}-1&1\\-1&1\end{pmatrix}$。物理质量为 $(h_j/2)I_2$，组装得到
+$$
+ H=\frac12\operatorname{diag}(h_1+h_3,h_1+h_2,h_2+h_3),
+ \quad Q=\frac12\begin{pmatrix}0&1&-1\\-1&0&1\\1&-1&0\end{pmatrix},
+ \quad G=H^{-1}Q .
+$$
+每一行与每一列的和都为零，并且 $Q^\mathsf T=-Q$，故 $G\mathbf1=0,\mathbf1^\mathsf THG=0,G^\mathsf TH=-HG$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+左单元斜率为 $(1-0)/1=1$，右单元斜率为 $(7-1)/3=2$。一次元两个物理端点的求积权均为单元长度的一半。因此公共端点的权平均为 $(\frac12\cdot1+\frac32\cdot2)/(\frac12+\frac32)=7/4$。它不是任一侧的导数；连续拼接并未要求导数连续。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+将 $u^+=u-a\tau Gu$ 的平方展开，
+$$
+ \mathcal E(u^+)-\mathcal E(u)
+ =-a\tau u^\mathsf THGu+\frac{a^2\tau^2}{2}(Gu)^\mathsf THGu
+ =\frac{a^2\tau^2}{2}\|Gu\|_H^2 .
+$$
+如 $a\ne0,\tau>0,Gu\ne0$，变化严格为正。斜对称空间离散控制连续时间的二次型；显式 Euler 新添了一个恒非负的二阶项。除退化情形外它不是能量保持的时间推进。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+次数条件保证 $\mathcal I_p(fg)=fg$；微分 $D$ 在节点上精确表示该插值多项式的导数，故得到真实乘积法则 $(fg)'=f'g+fg'$。对 $p=1$ 的端点 $-1,1$，$f=g=\xi$，乘积插值是常数 $1$，节点导数均为零。真实导数 $2\xi$ 的节点值则为 $(-2,2)$，因此离散乘积法则不成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+由习题37.3，$H=I_3,G=Q$。所以 $Ga=(-1/2,1,-1/2)^\mathsf T$。对 $\dot u=-L_a u$，式 (38.2) 后的质量配对公式给
+$$
+ \dot{\mathcal M}(0)=\frac12(Ga)^\mathsf THu(0)
+ =\frac12(1/4+1+1/4)=\frac34.
+$$
+能量导数却恒为零，由定理38.1，两个性质不是等价的。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+两组参数均满足 $2\alpha+\beta=1$。该初值的 $S=16/3$，故能量导数 $-(\alpha-\beta)S$ 分别为 $-8/3$ 与 $16/3$。二者以权重 $\theta,1-\theta$ 线性组合，系数为 $\alpha=\theta/2,\beta=1-\theta$。要求 $\alpha=\beta$ 即 $\theta=2/3$，得到两系数均为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+若 $u=c\mathbf1$，则 $Gu=0$ 且 $G(u\odot u)=c^2 G\mathbf1=0$。所以常向量给平衡解；多项式有限维方程的唯一性保证常值初值一直保持原值。任意初值则有
+$$
+ H_{ii}|u_i(t)|^2\le u(t)^\mathsf THu(t)=2\mathcal E(u(0)),
+ \qquad |u_i(t)|\le\sqrt{2\mathcal E(u(0))/H_{ii}} .
+$$
+分母为正，所得上界时间无关。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+令 $v=(u^{n+1}+u^n)/2$。将 (38.5) 左乘 $\mathbf1^\mathsf TH$，利用 $\mathbf1^\mathsf THF(v)=0$，即得质量差为零。将它左乘 $v^\mathsf TH$，对称性的平方差恒等式给
+$$
+ \mathcal E(u^{n+1})-\mathcal E(u^n)
+ =v^\mathsf TH(u^{n+1}-u^n)=-\tau v^\mathsf THF(v)=0 .
+$$
+显式 Euler 则为 $u^+=u^n-\tau F(u^n)$，直接展开平方且用 $u^\mathsf THF(u)=0$，得 $\mathcal E(u^+)-\mathcal E(u^n)=\tau^2 F(u^n)^\mathsf THF(u^n)/2$。除非当前右端为零（或步长为零），它严格增加能量。
+
+</div>

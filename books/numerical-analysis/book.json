@@ -924,6 +924,146 @@
       "title": "第一百八十二章 Chebyshev 多项式为何加速 Lanczos 极值收敛"
     },
     {
+      "id": "shift-invert-eigen-residual-transfer",
+      "file": "183_shift_invert_eigen_residual_transfer.md",
+      "title": "第一百八十三章 移位逆变换与原特征值的误差证书"
+    },
+    {
+      "id": "rayleigh-quotient-iteration-inexact-cubic-rates",
+      "file": "184_rayleigh_quotient_iteration_inexact_cubic_rates.md",
+      "title": "第一百八十四章 Rayleigh 商迭代的局部三阶速度与奇异移位保护"
+    },
+    {
+      "id": "circular-spectral-projector-rational-filter",
+      "file": "185_circular_spectral_projector_rational_filter.md",
+      "title": "第一百八十五章 圆周求积怎样变成可证误差的谱投影滤波"
+    },
+    {
+      "id": "inexact-contour-filter-subspace-certificates",
+      "file": "186_inexact_contour_filter_subspace_certificates.md",
+      "title": "第一百八十六章 不精确复移位求解怎样认证完整目标谱空间"
+    },
+    {
+      "id": "svd-augmented-symmetric-residual-certificates",
+      "file": "187_svd_augmented_symmetric_residual_certificates.md",
+      "title": "第一百八十七章 矩形奇异值问题的扩张对称残差证书"
+    },
+    {
+      "id": "golub-kahan-bidiagonal-ritz-residuals",
+      "file": "188_golub_kahan_bidiagonal_ritz_residuals.md",
+      "title": "第一百八十八章 Golub–Kahan 双对角化与奇异值的末分量残差"
+    },
+    {
+      "id": "lsqr-krylov-least-squares-residuals",
+      "file": "189_lsqr_krylov_least_squares_residuals.md",
+      "title": "第一百八十九章 LSQR 的小最小二乘与原正规残差"
+    },
+    {
+      "id": "tikhonov-hybrid-krylov-discrepancy-certificates",
+      "file": "190_tikhonov_hybrid_krylov_discrepancy_certificates.md",
+      "title": "第一百九十章 Tikhonov 滤波与混合 Krylov 的正则化残差证书"
+    },
+    {
+      "id": "truncated-svd-source-conditions-minimax-noise",
+      "file": "191_truncated_svd_source_conditions_minimax_noise.md",
+      "title": "第一百九十一章 截断 SVD 的源阶、噪声界与两点不可辨识性"
+    },
+    {
+      "id": "generalized-tikhonov-common-kernel-stability",
+      "file": "192_generalized_tikhonov_common_kernel_stability.md",
+      "title": "第一百九十二章 一般二次惩罚 Tikhonov 的共同核、稳定性与偏差"
+    },
+    {
+      "id": "landweber-spectral-filter-iterative-regularization",
+      "file": "193_landweber_spectral_filter_iterative_regularization.md",
+      "title": "第一百九十三章 Landweber 迭代的谱滤波与早停正则化"
+    },
+    {
+      "id": "landweber-discrepancy-adaptive-stopping-rates",
+      "file": "194_landweber_discrepancy_adaptive_stopping_rates.md",
+      "title": "第一百九十四章 Landweber 差异早停的自适应误差证书"
+    },
+    {
+      "id": "iterated-tikhonov-qualification-saturation",
+      "file": "195_iterated_tikhonov_qualification_saturation.md",
+      "title": "第一百九十五章 迭代 Tikhonov 怎样突破一次正则化的偏差阶"
+    },
+    {
+      "id": "spectral-filter-qualification-regularization-convergence",
+      "file": "196_spectral_filter_qualification_regularization_convergence.md",
+      "title": "第一百九十六章 统一的谱滤波条件与不假定源阶的正则化收敛"
+    },
+    {
+      "id": "randomized-range-finder-deterministic-bounds",
+      "file": "197_randomized_range_finder_deterministic_bounds.md",
+      "title": "第一百九十七章 随机低秩范围采样的确定性误差结构"
+    },
+    {
+      "id": "gaussian-random-residual-certificates",
+      "file": "198_gaussian_random_residual_certificates.md",
+      "title": "第一百九十八章 随机低秩输出怎样获得独立的置信残差证书"
+    },
+    {
+      "id": "gaussian-oversampling-expected-range-error",
+      "file": "199_gaussian_oversampling_expected_range_error.md",
+      "title": "第一百九十九章 Gaussian 过采样的期望尾谱误差"
+    },
+    {
+      "id": "gaussian-subspace-embedding-sketched-least-squares",
+      "file": "200_gaussian_subspace_embedding_sketched_least_squares.md",
+      "title": "第二百章 Gaussian 子空间嵌入与草图最小二乘的误差证书"
+    },
+    {
+      "id": "sketched-qr-right-preconditioning",
+      "file": "201_sketched_qr_right_preconditioning.md",
+      "title": "第二百零一章 草图 QR 右预条件：小分解怎样加速完整最小二乘"
+    },
+    {
+      "id": "leverage-score-row-sampling-embedding-moments",
+      "file": "202_leverage_score_row_sampling_embedding_moments.md",
+      "title": "第二百零二章 杠杆分数抽行：保留少数关键数据行的概率界"
+    },
+    {
+      "id": "sparse-countsketch-gram-moment-embeddings",
+      "file": "203_sparse_countsketch_gram_moment_embeddings.md",
+      "title": "第二百零三章 稀疏符号哈希草图的 Gram 二阶矩"
+    },
+    {
+      "id": "low-rank-deflated-stochastic-trace-estimation",
+      "file": "204_low_rank_deflated_stochastic_trace_estimation.md",
+      "title": "第二百零四章 低秩去噪的随机迹估计与矩阵向量积预算"
+    },
+    {
+      "id": "lanczos-gauss-spectral-measure-moments",
+      "file": "205_lanczos_gauss_spectral_measure_moments.md",
+      "title": "第二百零五章 Lanczos 矩等价与谱测度的 Gauss 求积"
+    },
+    {
+      "id": "stochastic-lanczos-quadrature-trace-logdet",
+      "file": "206_stochastic_lanczos_quadrature_trace_logdet.md",
+      "title": "第二百零六章 随机 Lanczos 求积的矩阵函数迹和对数行列式"
+    },
+    {
+      "id": "krylov-exponential-action-defect-certificates",
+      "file": "207_krylov_exponential_action_defect_certificates.md",
+      "title": "第二百零七章 矩阵指数的 Krylov 作用与演化缺陷证书"
+    },
+    {
+      "id": "affine-exponential-phi-restart-error-budget",
+      "file": "208_affine_exponential_phi_restart_error_budget.md",
+      "title": "第二百零八章 常量源项的指数作用、Phi 函数与分段重启误差"
+    },
+    {
+      "id": "matrix-exponential-scaling-squaring-backward-bounds",
+      "file": "209_matrix_exponential_scaling_squaring_backward_bounds.md",
+      "title": "第二百零九章 矩阵指数的缩放平方与前向、后向误差界"
+    },
+    {
+      "id": "pade-matrix-exponential-solve-and-structure",
+      "file": "210_pade_matrix_exponential_solve_and_structure.md",
+      "title": "第二百一十章 Padé 矩阵指数的线性求解证书与结构保持"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

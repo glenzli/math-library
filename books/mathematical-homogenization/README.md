@@ -53,6 +53,9 @@
 40. [第四十章　厚尾热阻的归一化温度除了均值与方差，还能写出完整的单点分布吗](40_positive_stable_ratio_density_and_temperature_quantiles.md)
 41. [第四十一章　当热阻不再均匀分散时，连续温度曲线的极限为什么是一张随机原子测度](41_stable_atomic_resistance_measure_and_power_sums.md)
 
+42. [第四十二章　厚尾热阻集中在随机原子上，按其质量抽取的位置会怎样聚成一组组](42_normalized_stable_resistance_sampling_partition_law.md)
+43. [第四十三章　先按热阻比例抽走一个原子，再抽走下一个，为什么剩余比例能写成独立 Beta 变量](43_stable_size_biased_beta_stick_breaking.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -84,3 +87,5 @@
 第三十八章由 Pareto 热阻的 Laplace 小参数展开得逆稳定表观系数和临界对数尺度；第三十九章计算固定空间块的归一稳定比例均值与桥形协方差、热阻平方集中量及临界温度一致概率极限。
 
 第四十章由 Stieltjes 变换求正稳定随机变量之比的密度、分布函数及温度精确分位数；第四十一章构造 Poisson 稳定原子测度，证明有限层热阻的弱测度分布极限、连续剖面一致拓扑不紧性及原子幂和公式。
+
+第四十二章以Poisson有序多点积分求归一稳定热阻原子的可交换分块概率、条件预测及发现数矩；第四十三章从多点删除和三角Jacobian证明按质量选出权重的独立Beta断棒表示、余量衰减和独立位置标记。

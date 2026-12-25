@@ -1804,6 +1804,116 @@
       "file": "356_graph_indegree_polytopes_and_orientation_classes.md"
     },
     {
+      "id": "chromatic-symmetric-functions-and-weighted-contraction",
+      "title": "第三百五十七章　着色对称函数、稳定集划分与带权缩并：怎样保留着色多项式丢掉的颜色类大小？",
+      "file": "357_chromatic_symmetric_functions_and_weighted_contraction.md"
+    },
+    {
+      "id": "chromatic-quasisymmetric-functions-and-interval-orders",
+      "title": "第三百五十八章　着色拟对称函数与自然区间图：给有序图的边添一个升降统计以后，什么条件仍保证对称？",
+      "file": "358_chromatic_quasisymmetric_functions_and_interval_orders.md"
+    },
+    {
+      "id": "smirnov-words-and-path-elementary-positivity",
+      "title": "第三百五十九章　Smirnov 字词、升序统计与路图的初等正性：怎样由相邻不同的字词得到一个全正系数级数？",
+      "file": "359_smirnov_words_and_path_elementary_positivity.md"
+    },
+    {
+      "id": "cyclic-word-transfer-matrices-and-cycle-positivity",
+      "title": "第三百六十章　循环字词的转移矩阵、迹与圈图的初等正性：怎样让生成函数的首尾闭合？",
+      "file": "360_cyclic_word_transfer_matrices_and_cycle_positivity.md"
+    },
+    {
+      "id": "fundamental-quasisymmetric-bases-and-p-partitions",
+      "title": "第三百六十一章　基本拟对称函数、带标号偏序划分与线性扩张：怎样通过下降位置组织所有保序映射？",
+      "file": "361_fundamental_quasisymmetric_bases_and_p_partitions.md"
+    },
+    {
+      "id": "tableau-and-chromatic-fundamental-expansions",
+      "title": "第三百六十二章　杨表、着色定向与基本函数的正性：为何不同的组合对象可以由同一个下降集合基底组织？",
+      "file": "362_tableau_and_chromatic_fundamental_expansions.md"
+    },
+    {
+      "id": "quasisymmetric-hopf-algebra-and-quasi-shuffle",
+      "title": "第三百六十三章　拟对称函数的 Hopf 代数与准交错积：怎样让合并字母和切开字母表成为相容的运算？",
+      "file": "363_quasisymmetric_hopf_algebra_and_quasi_shuffle.md"
+    },
+    {
+      "id": "noncommutative-symmetric-duality-and-ribbon-antipodes",
+      "title": "第三百六十四章　非交换对称函数、带状基与对极公式：怎样用分次对偶把合成数切分换成连接？",
+      "file": "364_noncommutative_symmetric_duality_and_ribbon_antipodes.md"
+    },
+    {
+      "id": "combinatorial-hopf-characters-and-quasisymmetric-universality",
+      "title": "第三百六十五章　组合 Hopf 代数、特征映射与 QSym 的泛性质：为什么许多不同的组合分类函数会自然落入拟对称函数空间？",
+      "file": "365_combinatorial_hopf_characters_and_quasisymmetric_universality.md"
+    },
+    {
+      "id": "graph-hopf-antipode-and-acyclic-orientation-flats",
+      "title": "第三百六十六章　图 Hopf 代数的着色映射与对极：为何带符号的顶点划分可以化成无圈定向的正计数？",
+      "file": "366_graph_hopf_antipode_and_acyclic_orientation_flats.md"
+    },
+    {
+      "id": "matroid-hopf-algebra-and-tutte-convolution",
+      "title": "第三百六十七章　拟阵 Hopf 代数、秩缺额特征与 Tutte 卷积：如何把删缩递推变成在所有子集上的乘积公式？",
+      "file": "367_matroid_hopf_algebra_and_tutte_convolution.md"
+    },
+    {
+      "id": "minimum-weight-matroid-bases-and-quasisymmetric-invariant",
+      "title": "第三百六十八章　最小权拟阵基与拟对称不变量：怎样把贪心算法的唯一性变成一个组合 Hopf 特征？",
+      "file": "368_minimum_weight_matroid_bases_and_quasisymmetric_invariant.md"
+    },
+    {
+      "id": "treedepth-elimination-forests-and-vertex-rankings",
+      "title": "第三百六十九章　树深度、消去森林与顶点排名：一个图需要多少层递归分割才能被完全消去？",
+      "file": "369_treedepth_elimination_forests_and_vertex_rankings.md"
+    },
+    {
+      "id": "weak-coloring-numbers-and-centered-colorings",
+      "title": "第三百七十章　弱着色数与中心着色：如何只在短路径上控制最早顶点，就获得低树深度的颜色分解？",
+      "file": "370_weak_coloring_numbers_and_centered_colorings.md"
+    },
+    {
+      "id": "strong-coloring-numbers-elimination-fill-and-treewidth",
+      "title": "第三百七十一章　强着色数、消去补边与树宽：为什么路径的中间顶点要晚于起点，而不只是晚于终点？",
+      "file": "371_strong_coloring_numbers_elimination_fill_and_treewidth.md"
+    },
+    {
+      "id": "shallow-minors-and-bounded-expansion-bounds",
+      "title": "第三百七十二章　浅小类、局部收缩密度与有界扩张：固定尺度的弱着色数能控制多少边？",
+      "file": "372_shallow_minors_and_bounded_expansion_bounds.md"
+    },
+    {
+      "id": "weak-reach-hubs-and-truncated-distance-labels",
+      "title": "第三百七十三章　弱可达中枢与截断距离标签：怎样不保存全部点对距离而回答局部最短路查询？",
+      "file": "373_weak_reach_hubs_and_truncated_distance_labels.md"
+    },
+    {
+      "id": "neighborhood-complexity-and-truncated-distance-profiles",
+      "title": "第三百七十四章　邻域复杂度与截断距离剖面：为什么稀疏图对固定点集只能形成线性多种局部距离模式？",
+      "file": "374_neighborhood_complexity_and_truncated_distance_profiles.md"
+    },
+    {
+      "id": "distance-domination-and-weak-reach-greedy-approximation",
+      "title": "第三百七十五章　距离支配、弱可达贪心与分数覆盖证书：怎样用小的路径可达集找到近似最小覆盖？",
+      "file": "375_distance_domination_and_weak_reach_greedy_approximation.md"
+    },
+    {
+      "id": "scattered-sets-and-distance-domination-packing-duality",
+      "title": "第三百七十六章　散布点集与距离支配的近似对偶：怎样同时构造小覆盖和互相分离的大点集？",
+      "file": "376_scattered_sets_and_distance_domination_packing_duality.md"
+    },
+    {
+      "id": "treedepth-homomorphism-counting-and-ancestor-states",
+      "title": "第三百七十七章　低树深度上的同态计数与祖先状态：怎样在高分支森林中避免枚举所有点像？",
+      "file": "377_treedepth_homomorphism_counting_and_ancestor_states.md"
+    },
+    {
+      "id": "centered-coloring-decomposition-and-color-support-inversion",
+      "title": "第三百七十八章　中心着色分解与颜色支撑反演：怎样把大图的模式计数拆成低树深度子问题？",
+      "file": "378_centered_coloring_decomposition_and_color_support_inversion.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

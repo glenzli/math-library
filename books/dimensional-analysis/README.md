@@ -33,6 +33,9 @@
 24. [只看低频变换，什么时候能反推出累计的量](24_positive_measure_laplace_tauberian_and_scaled_mass.md)
 25. [累计量的尺度已知道，什么时候才能读出当下速率](25_monotone_density_recovery_and_oscillation_obstruction.md)
 
+26. [第二十六章　已知响应的第二项渐近，为什么积分的第二项未必还是幂函数](26_two_term_power_integrals_and_boundary_corrections.md)
+27. [第二十七章　低频 Laplace 读数也有第二项，为何正性仍未保证累计量的第二项可逆](27_two_term_laplace_abelian_and_tauberian_obstruction.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -48,3 +51,5 @@
 第二十章辨别连续尺度协变、离散尺度及对数周期修正；第二十一章以正则变动统一渐近响应与积分尺度的临界指数。
 
 第二十四章由正测度的低频 Laplace 读数反推累计质量，第二十五章再用单调密度条件把累计量的尺度转成点态速率。
+
+第二十六章严格区分两项幂积分的非临界、对数与全局常数修正，并计算对数慢变化的相对次项；第二十七章证明低频Laplace两项展开及临界转换，以正测度振荡尾部反例说明二阶Tauberian障碍，并在余累计具额外单调性时恢复第二项。

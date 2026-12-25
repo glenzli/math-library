@@ -35,6 +35,9 @@
 26. [晶体没有反演中心，为什么仍可能没有二次极性响应](26_quadratic_polar_tensors_and_tetrahedral_selection.md)
 27. [转一圈外场，三重旋转怎样留下六瓣图](27_axial_point_groups_and_quadratic_angular_harmonics.md)
 
+28. [第二十八章　把晶格各层邻点按 Gaussian 权相加，为什么倒格能换过来计算](28_lattice_gaussian_theta_and_reciprocal_poisson_duality.md)
+29. [第二十九章　同一格点密度下，简单、体心与面心立方格的 Gaussian 和怎样比较](29_unit_density_cubic_theta_shells_and_duality_order.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第二十章从立方群与球面四阶矩得到均匀应变平均；第二十一章对柔度求旋转平均，并用两个能量比较夹住真实的周期单元响应。
 
 第二十四章用奇偶条件求体心和面心格的互为倒格关系与精确 Voronoi 胞；第二十五章用同一套胞几何计算填充、覆盖与最近格点误差的归一二阶矩。
+
+第二十八章证明周期 Gaussian 的晶格 Poisson 对偶、格点极值、平坦环面热迹及首层误差；第二十九章用单位密度简单、体心及面心立方格的 Jacobi Theta 级数和壳长比较，证明两端次序及自对偶尺度导数关系。

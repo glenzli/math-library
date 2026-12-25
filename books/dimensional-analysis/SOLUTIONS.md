@@ -1447,3 +1447,101 @@ $$
 取整误差除以 $n$ 趋零。先用固定 $\lambda$ 取得上下极限之界，再令 $\lambda\downarrow1$，两个界同趋于 $\rho>0$，故 $a_n\sim \rho U_n/n$。
 
 </div>
+
+
+## 第二十六章习题解答
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$\alpha=1/2,\gamma=-1/2$ 均大于 $-1$，取 $c=3,d=-2$，由 (26.3)
+$$
+ I(x)=2x^{3/2}-4x^{1/2}+o(x^{1/2}).
+$$
+固定下端只改变常数，不影响该发散次项。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+不能。取 $x_0=e$，$F(x)=x+2/x+1/(x\log x)$，最后一项是 $o(1/x)$，符合假设。但它的累计积分为 $\log\log x-\log\log e=\log\log x$，所以扣掉主幂与 $2\log x$ 后仍会发散（加固定常数）。定理26.2 仅保证余项 $o(\log x)$，没有承诺余项收敛。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+直接积分得
+$$
+ I(x)=2\log x+\frac32(1-x^{-2})
+     =2\log x+\frac32-\frac32x^{-2}.
+$$
+常数 $C=3/2$，衰减修正 $-3x^{-2}/2$，与临界情形 (26.6) 一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+两指数都小于 $-1$，用 (26.7) 得
+$$
+ \int_x^\infty F(y)dy=4x^{-1}+\frac53 x^{-3}+o(x^{-3})
+ =4x^{-1}[1+\tfrac5{12}x^{-2}+o(x^{-2})].
+$$
+相对次阶系数是 $5/12$，不同于原函数相对系数 $5/4$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+$\int_e^x y\log y\,dy=\frac12x^2\log x-\frac14x^2-[\frac12 e^2-\frac14 e^2]$，相对修正为 $-1/(2\log x)$，对应 $\kappa=2,p=1$。另一方面
+$$
+ \int_x^\infty y^{-2}\log y\,dy=\frac{\log x+1}{x}.
+$$
+相对修正为 $+1/\log x$，对应 $\kappa=-1,p=1$，与 (26.9) 的统一系数 $-p/\kappa$ 一致。
+
+</div>
+
+## 第二十七章习题解答
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\rho=3,q=1> -1$，所以由 (27.3)，主项系数 $2\Gamma(4)=12$，次项系数 $5\Gamma(2)=5$：
+$$
+ H(s)=12s^{-3}+5s^{-1}+o(s^{-1}).
+$$
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$\rho=2,q=-1,d=3$，处在临界情形，故
+$$
+ H(s)=2s^{-2}+3s\log(1/s)+o(s\log(1/s)).
+$$
+相对于主项，修正比值是 $(3/2)s^3\log(1/s)+o(s^3\log(1/s))$。不能令 Gamma 系数 $\Gamma(1+q)$ 在 $q=-1$ 直接取值。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+取充分大的 $X$ 使 $x^2+dx^{-2}$ 在 $x\ge X$ 为正且严格增，在 $[0,X]$ 以非减连续函数连接到该值，并令它在两个不同正点 $a<b<X$ 上分别有足够的正原子质量（可在较早段加上原子并相应调整连接的线性部分）。将其中质量 $m>0$ 从点 $b$ 移到点 $a$，总质量不变，仍为正测度，累计函数只在 $[a,b)$ 增加 $m$。因此远场幂系数完全不变，而 $\int(V_{\rm new}-V_{\rm old})dx=m(b-a)$，故 (27.5) 的 $s$ 系数恰增加 $m(b-a)$。也可直接由变换差 $m(e^{-sa}-e^{-sb})=m(b-a)s+O(s^2)$ 核对。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+求导有
+$$
+ U'=3x^2+d+\sin(\sqrt x)+\tfrac12\sqrt x\cos(\sqrt x),
+$$
+主项 $3x^2$ 压过所有修正，最终严格正。再求导得 $6x$ 加上 $O(1)$（其中第四项的导数含 $-\frac14\sin(\sqrt x)$ 及衰减余项），所以最终严格增。$\rho=3,q=1,\gamma=1/2$ 满足 $q+2\gamma=2<3$，故定理27.2 给 $H(s)=6s^{-3}+ds^{-1}+o(s^{-1})$。但 $(U-x^3)/x=d+\sin(\sqrt x)$ 不具有极限，无法将 $d$ 视为累计量真实的一阶修正系数。这与原密度的最终单调相容。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$\rho=3,c=1,q=1,D=-2$，有 $\Gamma(4)=6,\Gamma(2)=1$。$\tau=\operatorname{sgn}D=-1$，故要求 $\tau V=x^3-U(x)$ 单调不减，与题设相同。定理27.3 给
+$$
+ U(x)=x^3-2x+o(x).
+$$
+负的变换修正要求对余累计取反后作为正累计使用；若原余量 $U-x^3$ 单调不减，符号方向就不符合这一充分条件。
+
+</div>

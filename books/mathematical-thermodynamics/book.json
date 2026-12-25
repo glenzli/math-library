@@ -244,6 +244,16 @@
       "title": "第四十六章　如果允许所有严格正概率态作为中间态，有限步相对熵的最优领先项是什么"
     },
     {
+      "id": "jensen-shannon-hilbert-metric-and-sharp-hellinger-bounds",
+      "file": "47_jensen_shannon_hilbert_metric_and_sharp_hellinger_bounds.md",
+      "title": "第四十七章　把两份概率态混在一起，多出来的熵为何能定义一个真正的距离"
+    },
+    {
+      "id": "weighted-mixing-entropy-labels-and-coarse-graining",
+      "file": "48_weighted_mixing_entropy_labels_and_coarse_graining.md",
+      "title": "第四十八章　混合许多有限概率态时，额外熵正好记录了多少来源标签的信息"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

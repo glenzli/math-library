@@ -144,6 +144,16 @@
       "title": "第二十六章　正定圆周矩的多步延拓如何累积平均对数的损失"
     },
     {
+      "id": "phase-unitary-quadrature-and-christoffel-atom-bound",
+      "file": "27_phase_unitary_quadrature_and_christoffel_atom_bound.md",
+      "title": "第二十七章　同一批偏振相位矩可以用最少几个离散相位精确实现"
+    },
+    {
+      "id": "paraorthogonal-interlacing-and-continuous-spectrum-mixture",
+      "file": "28_paraorthogonal_interlacing_and_continuous_spectrum_mixture.md",
+      "title": "第二十八章　转动一个边界相位，离散谱的节点为何交错，又怎样平均回连续谱"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

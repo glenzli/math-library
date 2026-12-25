@@ -139,6 +139,16 @@
       "title": "第二十五章　旧照明还有测量误差，在哪些颜色上怎么猜都不可能更准"
     },
     {
+      "id": "vector-colour-minimax-chebyshev-radius-and-variance-duality",
+      "file": "26_vector_colour_minimax_chebyshev_radius_and_variance_duality.md",
+      "title": "第二十六章　换灯后的多通道颜色不能分别猜时，最小的误差球怎样确定"
+    },
+    {
+      "id": "sum-readout-cube-slices-and-vector-minimax",
+      "file": "27_sum_readout_cube_slices_and_vector_minimax.md",
+      "title": "第二十七章　只测反射率的总和时，为什么最难恢复的颜色未必在中间记录处"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

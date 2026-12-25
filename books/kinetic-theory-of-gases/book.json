@@ -199,6 +199,16 @@
       "title": "第三十七章　各向异性的 Gaussian 通道把函数送进多高阶的可积空间"
     },
     {
+      "id": "gaussian-wasserstein-covariance-and-displacement-geodesics",
+      "file": "38_gaussian_wasserstein_covariance_and_displacement_geodesics.md",
+      "title": "第三十八章　比较两个 Gaussian 速度分布，最少的平均平方位移怎样从协方差读出"
+    },
+    {
+      "id": "gaussian-ou-wasserstein-sharp-contraction-and-weighted-metrics",
+      "file": "39_gaussian_ou_wasserstein_sharp_contraction_and_weighted_metrics.md",
+      "title": "第三十九章　线性速度松弛在二阶运输距离下收缩多快，为什么换一种加权距离可能更合适"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

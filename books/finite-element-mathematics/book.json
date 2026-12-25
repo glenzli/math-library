@@ -194,6 +194,16 @@
       "title": "第三十六章　不组装完整矩阵，怎样补回高阶单元丢掉的质量"
     },
     {
+      "id": "lobatto-summation-by-parts-and-periodic-assembly",
+      "file": "37_lobatto_summation_by_parts_and_periodic_assembly.md",
+      "title": "第三十七章　节点质量虽不精确，为什么离散导数仍然能分部积分"
+    },
+    {
+      "id": "skew-split-forms-and-polynomial-aliasing",
+      "file": "38_skew_split_forms_and_polynomial_aliasing.md",
+      "title": "第三十八章　乘积超过插值次数以后，怎样重新获得半离散能量恒等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

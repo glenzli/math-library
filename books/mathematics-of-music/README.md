@@ -39,6 +39,9 @@
 31. [三点音级统计与移调唯一性](31_pitch_class_triple_correlations_and_bispectrum.md)
 32. [双谱切片的相位闭合与误差证书](32_pitch_class_bispectral_phase_error_and_cycle_closure.md)
 
+33. [第三十三章　把循环音级上的有限子集按平移与反射分类，到底有多少种](33_pitch_class_subset_orbits_necklace_bracelet_counts.md)
+34. [第三十四章　循环集合自己的周期能有多短，怎样把真正满周期的类型精确分离出来](34_primitive_cyclic_subsets_and_reflection_orbit_counts.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第二十三章区分等距拍格的倍速歧义、编号与容差，并给出可行拍距证书；第二十四章在局部拍距连续的约束下精确找候选路径，再独立核对小节起拍相位。
 
 第二十五章用窗口计数与前缀偏差分类圆周平衡节奏，并证明全部尺度的整数方差最优；第二十六章由相邻起音导出 Euclid 递推，以及离散频率和循环相关的精确公式。
+
+第三十三章通过Burnside引理精确计数固定基数循环集合的平移、二面体轨道及反射自配对类型；第三十四章以普通及重复因子加权的Möbius反演求最小周期和原始镜像分类，区分均匀实际集合与均匀等价类的抽样。

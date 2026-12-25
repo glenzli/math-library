@@ -34,6 +34,9 @@
 26. [均匀相失稳以后，只许一条波长会长到多大](26_single_mode_phase_field_equilibria_and_critical_decay.md)
 27. [给二倍频留一点位置，第一条波纹的分岔可能掉头](27_second_harmonic_relaxation_and_quartic_bifurcation.md)
 
+28. [第二十八章　理想的半柔性长链如何在弧长上逐渐忘掉初始方向](28_semiflexible_chain_spherical_tangent_and_second_moment.md)
+29. [第二十九章　方向并不独立，为什么半柔性链很长时仍成为 Brownian 随机曲线](29_semiflexible_chain_fourth_moment_and_brownian_limit.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -53,3 +56,5 @@
 第二十四章证明周期相场的有限 Fourier 梯度流全局存在、耗散和短盒收缩；第二十五章以凸分裂实现严格质量守恒与能量耗散，并核对线性失稳区间。
 
 第二十六章求单模饱和幅度和临界慢衰减；第二十七章保留并消去第二谐波，验证小振幅分岔的方向可被改变。
+
+第二十八章用球面切向扩散建立理想半柔性链的方向记忆、精确二阶位移和方向条件协方差；第二十九章推导四阶矩线性封闭、短链方差及四时刻积分核，以连续鞅分解证明长链的完整 Brownian 路径极限。

@@ -1794,3 +1794,73 @@ $$
 在 (33.2) 的论证中用增益平方替代增益，紧频段内仍一致收敛，尾部可用同一个上界，因为 $0\le g^2\le g\le1$。因此 $\sum g^2/\sum g$ 的极限为 $\int_\mathbb R(1+u^2)^{-2}\,du/\int_\mathbb R(1+u^2)^{-1}\,du$。分子令 $u=\tan t$ 化为 $(-\pi/2,\pi/2)$ 上 $\cos^2 t$ 的积分，得 $\pi/2$；分母为 $\pi$，比值为 $1/2$。
 
 </div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+由 (34.2)，常数增益一，频率 $2$ 的增益 $1/(1+(2/2)^4)=1/2$，频率 $4$ 的增益 $1/(1+(4/2)^4)=1/17$。因此 $u(x)=3+\cos(2x)+\sin(4x)/17$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+一阶核积分为 $2(2b)^{-1}\int_0^\infty e^{-x/b}dx=1$。二阶核以 $t=x/(\sqrt2 b)$ 代换并用偶性，其积分为 $\int_0^\infty e^{-t}(\cos t+\sin t)dt$。分别取 $\int_0^\infty e^{(-1+i)t}dt=(1-i)^{-1}=(1+i)/2$ 的实部与虚部，两个积分均为 $1/2$，其和为一。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+令 $t=x/(\sqrt2 b)$，由于指数因子、常数均正，符号由 $\cos t+\sin t=\sqrt2\cos(t-\pi/4)$ 决定。第一负区间为 $3\pi/4<t<7\pi/4$，换回 $x$ 得 $(3\pi\sqrt2 b/4,7\pi\sqrt2 b/4)$。在指定点 $t=\pi$ 处，相对原点的比值为 $-e^{-\pi}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+级数由递减函数的积分界至多为 $1+1/3=4/3$。当 $b\ge L/\pi$ 时，$L/(2\pi b)\le1/2$，故 (34.6) 左端至多 $2(1/2)^4(4/3)=1/6$。命题34.3的证明给 $K_{2,b,L}(x)\ge (1-1/6)/L=5/(6L)>0$。这是易用的充分条件，并不是精确的正性转换阈值。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+若 $K(x_0)<0$，连续性给一段开邻域 $U$，其中 $K$ 严格负。取一个支撑在足够小的原点邻域 $V$ 的非负光滑周期凸起函数 $f$，满足 $f\not\equiv0$ 且 $f\le1$，并保证 $x_0-V\subset U$。此时 $\int K(x_0-y)f(y)dy<0$。互补函数 $h=1-f$ 仍光滑且在 $[0,1]$ 范围内，然而 $(K*h)(x_0)=1-(K*f)(x_0)>1$，因 $K*1=1$。两个例子都不违背 $L^2$ 收缩。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+常数增益为一，第一频率增益为 $g_1(1)=1/2$。故偏差平方为 $(1-1/2)^2\cdot3^2=9/4$，常数无偏差。方差为 $\varepsilon^2(1+2\sum_{k=1}^\infty(1+k^2)^{-2})$，因此总风险为两者之和。虽然信号只有两个非零模态，噪声却作用在所有实基坐标上。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$C_{1,1}=\int_\mathbb R(1+u^2)^{-1}du=\pi$，由 (35.5)，$C_{1,2}=\pi/2$。由 (35.4)，积分方差 $\varepsilon^2\sum_k g_b(\omega_k)^2\sim\varepsilon^2 L/(4b)$；这个等价的比值只依赖 $b,L$，即使 $\varepsilon$ 同时改变仍然成立。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+导数为 $2sA b^{2s-1}-\varepsilon^2C/b^2$，乘以 $b^2$ 后其符号由严格递增的 $2sA b^{2s+1}-\varepsilon^2C$ 决定。故唯一极小点为 $b_*=(\varepsilon^2C/(2s A))^{1/(2s+1)}$。边界处目标均趋无穷，所得即全局最小。由驻点关系 $\varepsilon^2C/b_*=2s A b_*^{2s}$，最小值为
+$$
+ (1+2s)A\left(\frac{C}{2s A}\right)^{2s/(2s+1)}
+                        \varepsilon^{4s/(2s+1)} .
+$$
+与 (35.8) 幂次相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+平方偏差精确为 $\theta^2(b\nu)^4/(1+(b\nu)^2)^2$，其中 $\nu=2\pi/L>0$。除以 $b^{2s}$ 后，得到 $\theta^2\nu^4b^{4-2s}/(1+(b\nu)^2)^2$。当 $s>2$ 且 $b\downarrow0$，此表达式趋无穷。因此没有有限统一常数 $A$，这体现一阶导数惩罚乘子在偏差阶数上的饱和。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+两种观测密度对应均值 $\pm d$、同方差 $\varepsilon^2$。它们的似然比为 $\exp(2dy/\varepsilon^2)$，大于一恰在 $y>0$（$d>0$）。等先验下，逐点选择较大似然的符号，使误判概率最小；其值为在均值 $d$ 下出现 $Y<0$ 的概率与在均值 $-d$ 下出现 $Y>0$ 的概率之平均，即 $\Phi(-d/\varepsilon)$。任意实数估计的符号给出一个判别，符号错误时 $|\widetilde\theta-\theta|\ge d$，所以平均平方风险至少 $d^2\Phi(-d/\varepsilon)$。这只是用误判事件控制平方损失；正确符号也可能有不为零的误差，反之在错误符号时平方误差可能远大于 $d^2$。因此它不是最优平方风险的精确表达式。
+
+</div>

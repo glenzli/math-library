@@ -229,6 +229,16 @@
       "title": "第四十三章　等宽体两对相反方向的曲率怎样互补，尖角形状又如何由光滑凸体逼近"
     },
     {
+      "id": "difference-body-area-and-planar-isodiametric-inequality",
+      "file": "44_difference_body_area_and_planar_isodiametric_inequality.md",
+      "title": "第四十四章　凸体的差体为什么更大，固定直径时又为什么圆盘面积最大"
+    },
+    {
+      "id": "covariogram-concavity-and-sharp-integral-bounds",
+      "file": "45_covariogram_concavity_and_sharp_integral_bounds.md",
+      "title": "第四十五章　两张凸轮廓越推越远，整个重叠函数怎样限制差体的最大面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

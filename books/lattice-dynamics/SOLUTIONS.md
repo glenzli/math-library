@@ -1714,3 +1714,112 @@ $t/(t+\Lambda)>0$，除零点外又严格小于一，且积分用概率归一测
 固定有限周期格点的 Laplace 仅零波数本征值为零。由 (35.2)，该项恒为一，其他有限个正本征值的 $t/(t+\lambda_k)$ 均趋零。因此密度趋 $1/N^d$。若先让 $N\to\infty$，零本征值单点的归一贡献趋零，谱求和改为含任意靠近零的频率的积分；一维积分在小 $t$ 下为 $\sqrt t/2$。两个结果分别描述有限盒最低根对应的贡献与大盒连续低频结构，不能将固定 $N$ 的结果直接视为联合极限的统一公式。
 
 </div>
+
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+由 (36.4)，依次得
+$$
+ A_{5,1}=25,\quad A_{5,2}=50,\quad
+ A_{5,3}=35,\quad A_{5,4}=10,\quad A_{5,5}=1.
+$$
+故 $Z_5(t)=25t+50t^2+35t^3+10t^4+t^5$。根 $\{0,2\}$ 的两个方向间距为 $2,3$，可各选一条切断边，共 $2\cdot3=6$ 个森林，概率为 $6t^2/Z_5(t)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+两段间距为 $(d,6-d)$，$1\le d\le5$，权重为 $d(6-d)$，总和 $5+8+9+8+5=35$。故概率依次为 $(5,8,9,8,5)/35$，对称性给均值 $3$。方差是
+$$
+ \frac{5\cdot4+8\cdot1+9\cdot0+8\cdot1+5\cdot4}{35}
+ =\frac85.
+$$
+用 (36.6) 中 $M=4,k=2$ 亦得 $4\cdot1\cdot8/(4\cdot5)=8/5$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+给定根集合时，每个合法森林由各弧的一条切断边唯一确定，且其权重均为 $t^k$。因而每种切断位置数组的条件概率为 $1/\prod_j d_j$，即每段内逐边均匀，互相独立。切断总数是 $k$，在每段恰一条；根指标取值仅为 $0,1$，描述某顶点而非某边是否被选。即使 $k=1$ 且指定根为零，切断边仍在整个环的 $N$ 条边中均匀，不能与根位置等同。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$A_{N,1}=N^2$，$A_{N,2}=\frac N2\binom{N+1}{3}=N^2(N^2-1)/12$。于是
+$$
+ \mathbb P(K=2)=\frac{(N^2-1)t}{12}+O(t^2),
+$$
+而 $Z_N(t)=N^2 t[1+(N^2-1)t/12+O(t^2)]$，代入 $t(\log Z_N)'$ 得 $\mathbb E K=1+(N^2-1)t/12+O(t^2)$。固定 $N$ 的极限为 $(N^2-1)/12$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+利用 $t\,d/dt=\tanh(\theta/2)\,d/d\theta$，
+$$
+ \operatorname{Var}(K)=
+ \frac N2\tanh(\theta/2)\operatorname{sech}^2(\theta/2)
+                         \coth(N\theta/2)
+ -\frac{N^2}{2}\tanh^2(\theta/2)\operatorname{csch}^2(N\theta/2).
+$$
+当 $\theta\to\infty$ 时 $\tanh$ 和 $\coth$ 趋一，两个平方衰减因子均趋零，所以方差趋零。这也符合大质量下全体顶点皆为根的概率趋一。
+
+</div>
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\cosh\alpha-1=\alpha^2/2+O(\alpha^4)$，分子为 $\alpha^4/24$，故 $\mathbb P(K_\alpha=2)=\alpha^2/12+O(\alpha^4)$。固定 $N$ 时的首项为 $(N^2-1)t/12$；若在该系数中取 $t=\alpha^2/N^2$ 并令 $N\to\infty$，便趋于 $\alpha^2/12$。这一系数相接本身不保证有限 $N$ 展开中余项对 $N$ 一致，完整缩放极限仍应由本章的精确公式证明。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+Dirichlet$(2,2,2)$ 的任一边际为 Beta$(2,4)$：也可直接对 (37.4) 积分第二坐标 $p_2\in(0,1-p)$，得到 $120 p\int_0^{1-p}p_2(1-p-p_2)dp_2=20p(1-p)^3$。均值为 $2/6=1/3$，方差为 $2\cdot4/(6^2\cdot7)=2/63$。总和确定且交换对称，任意两个不同坐标的协方差是 $-(2/63)/2=-1/63$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+令 $A=\alpha/2$。由二阶行列式，
+$$
+ \rho_2(x,y)=
+ \frac{\alpha^2}{4\sinh^2 A}
+ [\cosh^2 A-\cosh^2(A-\alpha h)] .
+$$
+括号关于 $h$ 在零处为零，导数为 $2\alpha\cosh A\sinh A$，故 $\rho_2(x,y)=\frac{\alpha^3}2\coth A\,h+O(h^2)$。线性消失反映这里的 Green 核在对角线附近虽连续但一般不可微，不必是二次消失。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+用圆周对称性把积分变为 $2\int_0^{1/2}$，令 $v=\alpha(1/2-y)$，积分为
+$$
+ \int Q_\alpha(0,y)dy
+ =\frac1{\sinh A}\int_0^A\cosh v\,dv=1.
+$$
+平方积分则为
+$$
+ \int |Q_\alpha(0,y)|^2dy
+ =\frac{\alpha}{2\sinh^2 A}\int_0^A\cosh^2v\,dv
+ =\frac{\alpha}{2\sinh^2 A}\left(\frac A2+\frac{\sinh(2A)}4\right)
+ =\frac{\alpha^2}8\operatorname{csch}^2 A+\frac\alpha4\coth A.
+$$
+由一阶密度，$\mathbb E K_\alpha=\alpha\coth A/2$；二阶密度积分给 $\mathbb E[K_\alpha(K_\alpha-1)]=(\mathbb EK_\alpha)^2-\int |Q_\alpha(0,y)|^2dy$。故方差为均值减该平方积分，恰等于 (37.2)。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+此时 $\theta_N=2\operatorname{arsinh}(\sqrt{t_N}/2)\sim\sqrt{t_N}$，所以 $N\theta_N\to0$。利用 (36.8) 与单根系数，
+$$
+ \mathbb P(K_N=1)=\frac{N^2t_N}{2(\cosh(N\theta_N)-1)}
+ \longrightarrow1.
+$$
+给定只有一根，因循环平移不变性根在 $N$ 个顶点均匀，网格均匀测度弱收敛到圆周长度测度。对任意有界连续测度泛函，事件 $K_N\ne1$ 的贡献趋零，因此根过程收敛到一个均匀随机点。式 (37.1) 在 $\alpha=0$ 是 $0/0$，须取概率律的连续延拓即 $K=1$，而不是直接代入。
+
+</div>

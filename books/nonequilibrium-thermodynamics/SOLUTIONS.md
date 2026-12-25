@@ -2167,3 +2167,87 @@ $$
 此即 (40.9)。
 
 </div>
+
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+常漂移时 $r_k\equiv1$ 是正周期本征函数，因为 $\mathcal L_k1=Dk^2+B_0k$。由正分支唯一性，$\lambda(k)=Dk^2+B_0k$。$\mathcal A=B_0 L/D$，于是
+$$
+ \lambda(-B_0/D-k)
+ =D(-B_0/D-k)^2+B_0(-B_0/D-k)=Dk^2+B_0k.
+$$
+确实满足 (41.8)。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$\mathcal A=0$ 时 $p_+=p_-=1/2$、$q(k)=\cosh(kL)\ge1$，等号恰 $k=0$。根方程给 $\mathbb E e^{-\lambda(k)\tau}=1/q(k)\le1$。因 $\tau>0$ 几乎必然，该变换在零取一、对负参数（若有限）严格大于一，故 $\lambda(k)\ge0$。当 $k\ne0$ 时右端严格小于一，因此 $\lambda(k)>0$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+令 $z=e^{kL}>0$，$q(k)-1=p_+z+p_-/z-1$，乘 $z$ 得 $p_+z^2-z+p_-=p_+(z-1)(z-p_-/p_+)$。两个正根为 $z=1,e^{-\mathcal A}$，对应不同的实参数 $k=0,-\mathcal A/L$。两根之间二次式负，之外正。由 (41.7)，$q=1$ 时根为零；$q<1$ 时变换值大于一，必有 $\lambda<0$；$q>1$ 时变换值小于一，必有 $\lambda>0$。由于所有实参数的根存在且有限，不需要额外假设负参数 Laplace 变换必然存在。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+常漂移的迹公式为 $2e^{-\mathcal A/2}\cosh(L\sqrt{B_0^2+4Ds}/(2D))$。令 $s=Dk^2+B_0k$，根号成为 $|B_0+2Dk|$。由 $\cosh$ 偶性，迹为
+$$
+ 2e^{-\mathcal A/2}\cosh(kL+\mathcal A/2)
+       =e^{kL}+e^{-\mathcal A-kL},
+$$
+即 (41.9)。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+展开 $\mathcal L_k(r_ku)$。不含 $u'$ 或 $u''$ 的部分为 $(\mathcal L_k r_k)u=\lambda(k)r_ku$，恰被减去的项抵消。剩余两项除以 $r_k$ 后为
+$$
+ Du''+[b+2Dk+2D r_k'/r_k]u',
+$$
+正是新漂移 $b+2D(k+r_k'/r_k)$ 下的 Markov 生成元。
+
+</div>
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+由 (41.6)，
+$$
+ \sup_k[kv-Dk^2-B|k|]\le I(v)
+    \le\sup_k[kv-Dk^2+B|k|].
+$$
+对固定 $|k|$，选择 $k$ 与 $v$ 同号可使 $kv=|k||v|$。对 $u=|k|\ge0$，左侧最大化 $u(|v|-B)-Du^2$，最大值 $((|v|-B)_+)^2/(4D)$；右侧最大值 $(|v|+B)^2/(4D)$。故得到这两个界，均不依赖具体周期漂移形状。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$\mathcal A=0$ 时 (41.8) 给 $\lambda(k)=\lambda(-k)$，故 Legendre 变换 $I$ 偶（将上确界参数换符号）。又 $\lambda$ 可微且偶，得 $\lambda'(0)=0$；由引理42.1 及后面唯一零点论证，$I(v)=0$ 恰在 $v=0$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$I(v)=(v-2)^2/4$，故 $I(3)=1/4$、$I(-3)=25/4$，差 $-6$。常漂移亲和积分 $\mathcal A=2L$，于是 (42.10) 右端为 $-(2L/L)\cdot3=-6$，一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+取 $v=\lambda'(0)$、$k=0$，终端倾斜概率 $\mathbb P_t^0$ 就是原概率。引理42.2 对每个 $\delta>0$ 给 $\mathbb P(|V_t-v|\ge\delta)\le2e^{-c_\delta t}$（充分大 $t$）。于是该概率趋零，得到依概率收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+微分 $\lambda(k)=\lambda(-\mathcal A/L-k)$，用链式法则得 $\lambda'(k)=-\lambda'(-\mathcal A/L-k)$。取对称中心 $k_0=-\mathcal A/(2L)$，右边与左边互为相反数，故 $\lambda'(k_0)=0$。严格递增性保证这是唯一零点参数。由 (42.2)，$I(0)=0\cdot k_0-\lambda(k_0)=-\lambda(-\mathcal A/(2L))$。
+
+</div>

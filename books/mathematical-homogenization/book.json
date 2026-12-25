@@ -219,6 +219,16 @@
       "title": "第四十一章　当热阻不再均匀分散时，连续温度曲线的极限为什么是一张随机原子测度"
     },
     {
+      "id": "normalized-stable-resistance-sampling-partition-law",
+      "file": "42_normalized_stable_resistance_sampling_partition_law.md",
+      "title": "第四十二章　厚尾热阻集中在随机原子上，按其质量抽取的位置会怎样聚成一组组"
+    },
+    {
+      "id": "stable-size-biased-beta-stick-breaking",
+      "file": "43_stable_size_biased_beta_stick_breaking.md",
+      "title": "第四十三章　先按热阻比例抽走一个原子，再抽走下一个，为什么剩余比例能写成独立 Beta 变量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

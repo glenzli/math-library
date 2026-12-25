@@ -279,6 +279,16 @@
       "title": "第五十三章　把 Minkowski 时空的无穷远画到有限圆柱上，它的因果边界是什么"
     },
     {
+      "id": "flat-conformal-killing-classification-and-local-flows",
+      "file": "54_flat_conformal_killing_classification_and_local_flows.md",
+      "title": "第五十四章　保留光锥的无穷小对称，在平直时空中究竟有多少种"
+    },
+    {
+      "id": "null-geodesic-conformal-charges-and-traceless-currents",
+      "file": "55_null_geodesic_conformal_charges_and_traceless_currents.md",
+      "title": "第五十五章　共形对称没有保住所有长度，为什么仍能给光线严格的守恒量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2273,3 +2273,86 @@ $$
 末式利用 $V(\beta)=\Delta^2 z_\beta(1-z_\beta)$。故二阶系数恰与 (43.7) 的等长度可行方案相同。
 
 </div>
+
+
+## 第四十七章习题解答
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+用 $0\log0=0$ 代入 (47.4)，$j(x,0)=x\log2/2$（$x=0$ 时延拓为零）。若支持不交，逐分量一侧为零，所以 $J(p,q)=(\sum_i p_i+\sum_i q_i)\log2/2=\log2$；同时 $h^2=\sum_i(p_i+q_i)=2$。故 $J=(\log2)h^2/2$，达到下界。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+由 (47.5)，
+$$
+ \|\Psi(p)\|^2=\sum_i j(p_i,0)=\frac{\log2}{2}\sum_i p_i
+                                =\frac{\log2}{2}.
+$$
+所以展开平方距离 (47.7) 得 $J(p,q)=\log2-2\langle\Psi(p),\Psi(q)\rangle_{\mathcal H}$。嵌入像位于固定半径的 Hilbert 球面内，这并不表示像本身是整张球面。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$J(p,r)=\log2$。而 $p,q$ 的平均态为 $(3/4,1/4)$，熵 $\log4-(3/4)\log3$；于是 $J(p,q)=\frac32\log2-\frac34\log3=J(q,r)$。两差之和为 $3\log2-\frac32\log3<\log2$，因为 $4<3^{3/2}$（平方即 $16<27$）。所以 $J(p,r)>J(p,q)+J(q,r)$，只有平方根满足度量的三角不等式。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+$\delta=(\epsilon,-\epsilon)$，故 $J=\epsilon^2(1/u+1/(1-u))/8+O(\epsilon^3)=\epsilon^2/[8u(1-u)]+O(\epsilon^3)$。平方根的 Taylor 展开给
+$$
+ h^2=\frac{\epsilon^2}{4}\left(\frac1u+\frac1{1-u}\right)+O(\epsilon^3).
+$$
+因 $u\in(0,1)$，二次系数正，故 $J/h^2\to1/2$。因此任何更小的统一上界常数在两态充分接近时都会失败。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+代入 (47.8)，对角项皆零，得到
+$$
+ -4J(p_1,p_2)+2J(p_1,p_3)-4J(p_2,p_3)\le0,
+$$
+即 $J(p_1,p_3)\le2[J(p_1,p_2)+J(p_2,p_3)]$。等号恰当 $\Psi(p_1)-2\Psi(p_2)+\Psi(p_3)=0$，即 Hilbert 嵌入的第二态是另两态的精确中点。因三嵌入向量均处于同一半径球面上（练习47.2），中点保持同一半径只有两端向量相同时成立，进而三态全相同。否则为严格不等式。
+
+</div>
+
+## 第四十八章习题解答
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+支持不交，由 (48.3) 得 $\mathcal J_\pi=S(\pi)=-\theta\log\theta-(1-\theta)\log(1-\theta)$，其一阶导数为 $\log((1-\theta)/\theta)$，二阶导数为 $-1/\theta-1/(1-\theta)<0$。故唯一最大值在 $\theta=1/2$ 取 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+混合分布 $\bar p=(2/3,1/3)$，三个来源各自身熵为零，故整体混合熵为 $-\frac23\log(2/3)-\frac13\log(1/3)$。合并前两标签所得两个组权重为 $2/3,1/3$，组分布仍是两个互不重叠点质量，所以组间熵正是整体值。两组内各自所有来源分布均相同（第二组只有一个来源），组内混合熵都是零，与 (48.5) 相符。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+观察矩阵为 $\begin{pmatrix}1-\epsilon&\epsilon\\\epsilon&1-\epsilon\end{pmatrix}$，两个观察边际分别是两行，平均为 $(1/2,1/2)$。故观察后混合熵
+$$
+ \log2+\epsilon\log\epsilon+(1-\epsilon)\log(1-\epsilon)
+       =\log2-S((\epsilon,1-\epsilon)).
+$$
+原始混合熵为 $\log2$，损失是二元熵 $S((\epsilon,1-\epsilon))$。在 $\epsilon=0$ 时无损，在 $\epsilon=1/2$ 时观察与标签无关，混合熵降为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+混合概率为 $\bar p=(3/8,3/8,1/4)$。由 (48.2)，前两个状态各自的标签后验均为 $(2/3,1/3)$，第三态后验为 $(0,1)$（第一个来源不出现）。把前两种状态合并，观察后验仍为 $(2/3,1/3)$，且第三状态保留。按等号判据无损。若合并第二、第三状态，两个状态的后验不同且其原混合概率皆正，合并后验不可能同时等于二者，所以 (48.6) 严格正，确实损失来源信息。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+全部支持不交，$\mathcal J_\pi=S(\pi)=\log L$。不同来源两两的 $J$ 均为 $\log2$，相同来源为零；因此 $M_\pi=(1-1/L)\log2$。当 $L\ge2$，这个量最多小于 $\log2$，而 $\log L\ge\log2$，故 $M_\pi<\mathcal J_\pi$，说明平方根散度的两两几何平均并不能替代整体来源标签混合熵。
+
+</div>

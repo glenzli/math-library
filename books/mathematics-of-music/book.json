@@ -174,6 +174,16 @@
       "title": "第三十二章　把一圈相位接起来，少量三点统计误差会怎样积累"
     },
     {
+      "id": "pitch-class-subset-orbits-necklace-bracelet-counts",
+      "file": "33_pitch_class_subset_orbits_necklace_bracelet_counts.md",
+      "title": "第三十三章　把循环音级上的有限子集按平移与反射分类，到底有多少种"
+    },
+    {
+      "id": "primitive-cyclic-subsets-and-reflection-orbit-counts",
+      "file": "34_primitive_cyclic_subsets_and_reflection_orbit_counts.md",
+      "title": "第三十四章　循环集合自己的周期能有多短，怎样把真正满周期的类型精确分离出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

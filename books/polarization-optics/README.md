@@ -33,6 +33,9 @@
 25. [第二十五章　测得前几阶相位矩后，下一个复数读数能落在哪里](25_circular_moment_extension_disk_and_reflection_recursion.md)
 26. [第二十六章　正定圆周矩的多步延拓如何累积平均对数的损失](26_toeplitz_determinant_product_and_phase_entropy_extensions.md)
 
+27. [第二十七章　同一批偏振相位矩可以用最少几个离散相位精确实现](27_phase_unitary_quadrature_and_christoffel_atom_bound.md)
+28. [第二十八章　转动一个边界相位，离散谱的节点为何交错，又怎样平均回连续谱](28_paraorthogonal_interlacing_and_continuous_spectrum_mixture.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -50,3 +53,5 @@
 第二十三章从严格正相位矩求极小多项式并定位零点；第二十四章构造相容的最大平均对数谱和高阶矩递推。
 
 第二十五章求圆周矩下一阶可行圆盘、反射递推与边界有限原子唯一性；第二十六章建立 Toeplitz 行列式和平方范数乘积、严格反射参数的无限相容性及最大平均对数圆心补全。
+
+第二十七章从有限矩 Hilbert 空间的酉补全得到最少原子求积及指定原子的 Christoffel 尖锐质量；第二十八章证明节点严格交错、再生核对角恒等式以及参数均匀混合恰好恢复最大平均对数连续谱。

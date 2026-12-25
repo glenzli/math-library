@@ -149,6 +149,16 @@
       "title": "第二十七章　转一圈外场，三重旋转怎样留下六瓣图"
     },
     {
+      "id": "lattice-gaussian-theta-and-reciprocal-poisson-duality",
+      "file": "28_lattice_gaussian_theta_and_reciprocal_poisson_duality.md",
+      "title": "第二十八章　把晶格各层邻点按 Gaussian 权相加，为什么倒格能换过来计算"
+    },
+    {
+      "id": "unit-density-cubic-theta-shells-and-duality-order",
+      "file": "29_unit_density_cubic_theta_shells_and_duality_order.md",
+      "title": "第二十九章　同一格点密度下，简单、体心与面心立方格的 Gaussian 和怎样比较"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

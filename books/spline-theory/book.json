@@ -179,6 +179,16 @@
       "title": "第三十三章　网格不断变密，平滑后还剩多少有效自由度"
     },
     {
+      "id": "periodic-smoothing-equivalent-kernels-and-sign",
+      "file": "34_periodic_smoothing_equivalent_kernels_and_sign.md",
+      "title": "第三十四章　把平滑增益变成空间中的核，为什么四阶平滑反而可能产生负值"
+    },
+    {
+      "id": "periodic-smoothing-white-noise-risk-and-sobolev-rates",
+      "file": "35_periodic_smoothing_white_noise_risk_and_sobolev_rates.md",
+      "title": "第三十五章　降噪究竟该选多宽的平滑核，怎样由函数光滑性决定误差速度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

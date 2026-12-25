@@ -70,6 +70,45 @@
 - 继续参见 Osserman，*A Survey of Minimal Surfaces*，第 2 版，Dover，1986（有限总曲率、紧化与经典低度数例子）。本书在这两章中**预先假设**复结构已有紧曲面去有限点的表示、Weierstrass 数据已亚纯延拓；并未调用完备有限总曲率的一般亚纯紧化定理。
 - 紧曲面 Riemann–Roch、典范除子次数及全纯映射次数的输入已在第六十三章来源中记录；紧曲面的留数定理可参照同一来源的 Forster *Lectures on Riemann Surfaces* 及书库《黎曼曲面》的主部与留数章节。这里的端部阶数、完备性判据、周期约束及低次数分类均直接推导。
 
+## 第九十四与九十五章
+
+- Grigori Perelman，*The entropy formula for the Ricci flow and its geometric applications*，arXiv:math/0211159，2002（原始历史书目，约化距离和约化体积）。这两章自行推导重新参数化、最小路径基本存在、内部/端点及二阶变分的光滑域比较；不把原文的全局弱次解或约化体积单调性作为已证结论。
+
+## 第九十六与九十七章
+
+- 延续上一组的 Perelman 约化距离历史书目。全局紧闭情形不调用现成割集弱导数定理，而通过任意极小路径所给的局部光滑支撑与标准线性抛物方程比较，独立证明正时间积分单调；短时归一和模型极限均在本文推导。未扩大至非紧流或一般等号刚性。
+
+## 第九十八与九十九章
+
+- 《数学分析》第 107.3 节（多维 Sobolev 嵌入，取 $p=2<n$）；本文通过有限坐标单位分解给出闭流形上的版本。另使用坐标 Lipschitz 函数几乎处处可微及标准非负卷积近似，本文明确把截断测试的 $H^1$、一致及熵收敛与正化步骤写出。Perelman 熵传播按本书第四十七章已证单调性；后续不塌缩和 Nash 界在正文直接推导，不从外部引用完整非塌缩定理。
+
+## 第一百零二至第一百零五章
+
+- W.-X. Shi，*Deforming the metric on complete Riemannian manifolds*，Journal of Differential Geometry 30 (1989), 223–301（历史书目）。本文针对已有紧闭光滑流，从完整曲率演化及张量交换自行推导全阶全局导数估计，不调用非紧或有截断的局部 Shi 定理。
+- 第一百零五章唯一额外存在性输入为经典拟线性严格抛物系统的光滑短时初值理论（可参照 M. E. Taylor，*Partial Differential Equations III: Nonlinear Equations* 的非线性抛物方程部分，书目定位到主题）。使用范围限于紧无边界流形上正定初值、光滑系数、共享正定主部矩阵的系统；第八十八章已经推导 Ricci–DeTurck 的对应主符号。本文不重证一般抛物定理，不据此声称 Ricci 流的非紧唯一性，而自行证明固定流形上的有界曲率光滑极限、拉回与各阶端点拼接。
+
+## 第一百零六与第一百零七章
+
+- J. Cheeger、M. Gromov、M. Taylor，*Finite propagation speed, kernel estimates for functions of the Laplace operator, and the geometry of complete Riemannian manifolds*，J. Differential Geometry 17 (1982), 15–53（局部曲率和球体积下界的注入半径估计）。本文只使用半径一归一版本的正下界，独立证明共轭半径比较与尺度传递，不冒充证明整个注入半径定理。
+- 尖点 Cheeger–Gromov 静态光滑紧性标准定理；可对照 R. S. Hamilton，*A compactness property for solutions of the Ricci flow*，J. Differential Geometry 41 (1995), 545–572 中与紧性有关的几何输入。本文明确使用完整曲率全阶界及基点注入半径下界的静态完备尖点版本，随后自行证明固定比较映射的时空导数界与对角收敛、古老极限完备性及非塌缩传递，并不直接调用完整 Ricci 流紧性定理替代正文。
+
+## 第一百零八与第一百零九章
+
+- 继续使用第一百零五章明确的经典严格抛物系统短时初值定理，施用于身份映射附近以指数映射参数化的调和映射热流。张力场公式、短时微分同胚性、推送普通 Ricci 流的规范符号、修正系统差能量及普通/归一化流唯一性均在正文独立推出，不另引用完整 Ricci 流唯一性定理。
+
+## 第一百一十与第一百一十一章
+
+- 使用闭紧光滑度量的 Rellich 紧嵌入、标准 L^q 椭圆正则性及 W^{2,q} Sobolev、Hölder Schauder 提升（可对照 L. C. Evans，*Partial Differential Equations* 第 2 版中 Sobolev 空间与线性椭圆方程章节；闭流形版本通过有限局部坐标及光滑正定系数得到）。正文从极小列与明确对数增长独立取得弱方程及有限步正则性提升；对数非线性零点处不调用有界系数的强最大值原理，而自行构造环域正屏障。Perelman W 单调性沿用本书第47章证明，等号与规范缩放在正文推出。
+
+## 第一百一十二与第一百一十三章
+
+- A. Newlander、L. Nirenberg，*Complex analytic coordinates in almost complex manifolds*，Annals of Mathematics 65 (1957), 391–404（光滑几乎复结构的可积性定理）。本文只在从平行几乎复结构的 Nijenhuis 张量消失推出局部复坐标存在时使用该深输入；已给复坐标的闭基本形式—平行复结构等价、连接与曲率、Ricci 行列式以及 Fubini–Study 模型均直接计算。
+- D. Huybrechts，*Complex Geometry: An Introduction*，Springer，2005（Kähler 度量与曲率的阅读定位）。本文固定复双线性度量的 $h=g(\partial_i,\partial_{\bar j})$ 规范，标准 Euclidean 度量给 $h=I/2$，Fubini–Study 系数随该规范计算。
+
+## 第一百一十四与第一百一十五章
+
+- 第一百一十四章的势族构造、复 Monge–Ampère 等价及唯一性比较均由前两章和 Stokes 恒等式推导，不调用 Calabi 猜想的存在定理或全局势表示定理。第一百一十五章额外使用经典完全非线性标量严格抛物方程的光滑短时初值理论（参照 N. V. Krylov，*Nonlinear Elliptic and Parabolic Equations of the Second Order*，Reidel，1987，非线性抛物方程部分；也可通过线性抛物求解理论和局部反函数方法建立光滑短时解）。正文明确要求在初值二阶 jet 附近严格椭圆并保持容许分支，不从第105章拟线性输入直接推出一般完全非线性存在。Kähler 保持、势的时间积分及同调必要界自行证明；不声明任意移动 Kähler 类的反向全局延拓结论。
+
 ## 近年研究导读所据资料
 
 **Otis Chodosh, Chao Li, Paul Minter, Douglas Stryker, Stable minimal hypersurfaces in R^5**

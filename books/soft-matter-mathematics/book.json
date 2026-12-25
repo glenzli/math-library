@@ -149,6 +149,16 @@
       "title": "第二十七章　给二倍频留一点位置，第一条波纹的分岔可能掉头"
     },
     {
+      "id": "semiflexible-chain-spherical-tangent-and-second-moment",
+      "file": "28_semiflexible_chain_spherical_tangent_and_second_moment.md",
+      "title": "第二十八章　理想的半柔性长链如何在弧长上逐渐忘掉初始方向"
+    },
+    {
+      "id": "semiflexible-chain-fourth-moment-and-brownian-limit",
+      "file": "29_semiflexible_chain_fourth_moment_and_brownian_limit.md",
+      "title": "第二十九章　方向并不独立，为什么半柔性链很长时仍成为 Brownian 随机曲线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

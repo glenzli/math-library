@@ -44,6 +44,9 @@
 34. [第三十四章　格点 Laplace 的质量项怎样把生成树问题变成有根森林的统计](34_matrix_forest_determinant_and_root_indicator_statistics.md)
 35. [第三十五章　周期格点的有根森林中，小质量参数使根越来越少，其速度为何依赖空间维数](35_periodic_rooted_forest_density_and_small_mass_dimension.md)
 
+36. [第三十六章　有限一维周期晶格的森林根数与根间距怎样同时计数](36_cycle_rooted_forest_partition_and_cyclic_spacings.md)
+37. [第三十七章　质量按环长的平方倒数缩小，根的位置如何趋于连续圆周上的随机点](37_cycle_forest_critical_mass_and_continuum_circle.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -67,3 +70,5 @@
 第三十二章证明加权矩阵树公式、周期方格谱乘积与对数奇点可控的生成树熵极限；第三十三章显式计算异向权熵和 Catalan 常数，并由 Bernoulli 生成函数推导水平边数均值/方差及中心极限。
 
 第三十四章从 Cauchy–Binet 证明图 Laplace 有根森林行列式、根数 Bernoulli 谱及根指标行列式边际；第三十五章求周期格点根密度、方差密度小质量维数律和固定质量中心极限。
+
+第三十六章由有根森林相邻根弧的独立切边选择获得有限环精确计数、条件间距与谱行列式；第三十七章证明临界质量缩放下根数和圆周间距的联合极限，并从周期 Green 核取得连续行列式相关密度。

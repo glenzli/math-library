@@ -63,6 +63,9 @@
 52. [第五十二章　共形缩放改变了 Ricci 曲率，Riemann 曲率中的哪部分却能够保持](52_weyl_schouten_curvature_and_conformal_invariance.md)
 53. [第五十三章　把 Minkowski 时空的无穷远画到有限圆柱上，它的因果边界是什么](53_minkowski_conformal_cylinder_null_boundaries_and_radial_waves.md)
 
+54. [第五十四章　保留光锥的无穷小对称，在平直时空中究竟有多少种](54_flat_conformal_killing_classification_and_local_flows.md)
+55. [第五十五章　共形对称没有保住所有长度，为什么仍能给光线严格的守恒量](55_null_geodesic_conformal_charges_and_traceless_currents.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -100,3 +103,5 @@
 第五十章证明共形联络、零测地线仿射参数及Ricci标量曲率的变换；第五十一章推导共形权重及标量算子协变恒等式，并在平直空间切片FLRW数学模型中核对重标度。
 
 第五十二章建立曲率的 Schouten–Weyl 分解，证明完整曲率共形变换及 Weyl 不变性；第五十三章构造 Minkowski 共形圆柱、各类无穷远，并求紧支撑径向标量波的共形边界。
+
+第五十四章在平直非退化度量下完整分类维数至少三的共形 Killing 局部场，并推导二次类型的反演流；第五十五章证明零测地线的共形荷、圆柱时间对应的正守恒量及无迹张量流的共形权重和通量恒等式。

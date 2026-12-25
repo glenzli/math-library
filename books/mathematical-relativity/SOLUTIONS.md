@@ -2543,3 +2543,87 @@ $t=0$ 给 $u=-r,v=r$，所以 $U=-\arctan r,V=\arctan r$，得 $T=0,R=2\arctan r
 圆柱度量的径向体积元正比于 $\sin^2R\,dR$，故径向 Laplace 算子是 $\sin^{-2}R\,\partial_R(\sin^2R\,\partial_R)$，给 $\Box_{\widehat g}f=-f_{TT}+f_{RR}+2\cot R\,f_R$。令 $f=w/\sin R$，$\sin^2R\,f_R=\sin R\,w_R-\cos R\,w$，对 $R$ 再求导得 $\sin R\,w_{RR}+\sin R\,w$。加时间项 $-w_{TT}/\sin R$ 及减去 $f=w/\sin R$，两项 $w$ 抵消，得到所求。
 
 </div>
+
+
+## 第五十四章习题解答
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+普通斜对称矩阵 $\eta A$ 的六个独立分量中，三个为空间—空间指标对 $(1,2),(1,3),(2,3)$，给空间平面中的转动；三个为 $(0,j)$、$1\le j\le3$，给时间—空间变换。对所给 $X$，逆变坐标 $X^0=x^1,X^1=t$，下降后 $X_0=-x^1,X_1=t$，故 $\partial_tX_1+\partial_{x^1}X_0=1-1=0$；其余对称导数均零。于是 $\mathcal L_X\eta=0$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+对逆变坐标 $(K_b)^i=2(b\cdot x)x^i-x^2b^i$ 取散度，第一项给 $2(b\cdot x)+2d(b\cdot x)$，第二项给 $-2(b\cdot x)$，故总和为 $2d(b\cdot x)$。直接再微分协变分量可得
+$$
+ \partial_i\partial_j(K_b)_k=
+        2(\eta_{jk}b_i+\eta_{ik}b_j-\eta_{ij}b_k).
+$$
+对应因子 $\sigma=2b\cdot x$ 的梯度为 $2b_i$，故核对 (54.6)。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+原度量下伸缩的因子为一。由 (54.4)，新因子为 $1+x^i\partial_i u$。在 Euclid 去原点域取 $u=-\log|x|$，由 $x\cdot\nabla\log|x|=1$ 得 $1+x\cdot\nabla u=0$，故伸缩场在这一个新度量上确实是 Killing 场。实际也可由径向共同缩放在 $|x|^{-2}\eta$ 中的比例相消看到。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+$b^2=0$ 时，$N_s=1-2s(b\cdot x)$，流为 $(x-sx^2b)/(1-2s(b\cdot x))$。若初始 $x^2=0$，则
+$$
+ F_s(x)=\frac{x}{1-2s(b\cdot x)}.
+$$
+只在从 $s=0$ 延拓且分母不为零的区间取作该初值的流；若 $b\cdot x\ne0$，分母会在 $s=[2(b\cdot x)]^{-1}$ 处为零，原平直坐标表达不能穿越该点。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+写 $X=X^u(u,v)\partial_u+X^v(u,v)\partial_v$，双零度量 $g_{uv}=g_{vu}=-1/2$、$g_{uu}=g_{vv}=0$。共形 Killing 方程的 $uu$ 分量给 $-\partial_u X^v=0$，$vv$ 分量给 $-\partial_v X^u=0$。在开矩形内可分别沿固定 $v$ 或固定 $u$ 的线段积分，得 $X^u=f(u),X^v=h(v)$。混合分量给因子 $\sigma=(f'(u)+h'(v))/2$，不再约束两函数，因此这种形式也是充分的。
+
+</div>
+
+## 第五十五章习题解答
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+$k=(1,1,0,0)$，$x\cdot k=-\lambda+\lambda=0$，且 $x^2=-\lambda^2+\lambda^2+1=1$。$b=e_0$ 给 $b\cdot k=-1$。于是伸缩荷为零，二次荷为 $2(b\cdot x)\cdot0-x^2(b\cdot k)=1$，沿线均恒定。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+直接计算 $x(s)\cdot U=x_0\cdot U+sU^2=x_0\cdot U-s$，故导数为 $-1$。伸缩的因子为一，类时单位切向平方为 $-1$，正与 (55.1) 的右侧等于 $-1$ 相符。这不是零测地线的伸缩守恒情形。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+双零度量为 $-du\,dv+r^2d\Omega_2^2$，所以 $g_{uv}=-1/2$。沿 $u=u_0$ 有 $k=\partial_v$，由 (55.5)，$X^u=(1+u_0^2)/2$，故 $E=-g(X,k)=(1+u_0^2)/4$。另一方面 $dT/dv=(1+v^2)^{-1}$，第五十三章给
+$$
+ \frac{d\widehat\lambda}{dv}=\Omega^2=\frac4{(1+u_0^2)(1+v^2)}.
+$$
+链式求导给 $dT/d\widehat\lambda=(1+u_0^2)/4$，与荷完全一致。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+常数 $T^{ij}=c\eta^{ij}$ 确实对称且散度零，但其迹为 $cd\ne0$。对 $X=x$，$J^i=c\eta^{ij}x_j=cx^i$，故 $\partial_i J^i=cd$。伸缩因子一，(55.7) 右端正是 $cd$。源项不为零，故该例不是无迹情形的散度零流，不能认为其任意闭域总通量为零。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+下降两个指标要乘两份新度量，因此
+$$
+ \tilde T_{ij}=\tilde g_{ia}\tilde g_{jb}\tilde T^{ab}
+      =e^{4u}e^{-(d+2)u}g_{ia}g_{jb}T^{ab}
+      =e^{(2-d)u}T_{ij}.
+$$
+在 $d=4$ 时逆变权重是 $e^{-6u}$，协变权重为 $e^{-2u}$。不能把两者混用，因为每个下降指标自身带有 $e^{2u}$ 的缩放。
+
+</div>

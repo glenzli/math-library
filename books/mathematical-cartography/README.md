@@ -46,6 +46,9 @@
 34. [第三十四章　当球面地图的区域不再凸时，随机相交公式为什么需要 Euler 特征](34_spherical_polyconvex_euler_valuation_and_kinematic_formula.md)
 35. [第三十五章　多个球面区域分别随机旋转，重叠概率和覆盖区域的平均拓扑怎样递推](35_independent_spherical_rotation_multiple_intersection_and_coverage.md)
 
+36. [第三十六章　只给球面三角形的三个单位向量，怎样用一个行列式直接算出有向面积](36_spherical_triangle_solid_angle_determinant_formula.md)
+37. [第三十七章　空间线性变换再投回球面，如何准确知道每一片区域的面积变形](37_radial_spherical_projective_maps_and_area_jacobian.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -67,3 +70,5 @@
 第三十二章由随机大圆的短弧相交概率证明 Crofton 长度与凸形对偶公式；第三十三章用均匀旋转的边对外角期望与 Gauss–Bonnet 求凸多边形相交的概率。
 
 第三十四章将球面凸多边形运动公式推广到有限凸片并集，借大圆截面定义延伸周长并用 Euler 特征容斥处理低维片；第三十五章用三量归一化的截断多项式乘法计算多个独立旋转的共同交、凸片共同相交概率及覆盖并集平均几何与拓扑量。
+
+第三十六章从北极面积原函数推导球面三角有向面积的行列式 atan2 公式及大面积分支；第三十七章求径向线性球面映射的精确 Jacobian、等积判别和首阶变形，连接三角面积复算与均匀方向变换后的密度。

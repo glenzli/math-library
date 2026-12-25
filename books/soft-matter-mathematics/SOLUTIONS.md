@@ -1505,3 +1505,107 @@ $$
 这是两模能量中在临界处的系数，不能未经计算就充当包含更多模态时的六次系数。
 
 </div>
+
+
+## 第二十八章习题解答
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+二维的角增量方差为 $2D_r(s-r)$，故对整数 $n$，条件特征函数 $\mathbb E[e^{in(\Theta_s-\Theta_r)}\mid\mathcal F_r]=e^{-n^2D_r(s-r)}$。方向的两个坐标由 $n=1$ 的正弦余弦给出，衰减率 $D_r=a$。二阶无迹张量为
+$$
+ U_sU_s^{\mathsf T}-I/2=\tfrac12
+ \begin{pmatrix}\cos 2\Theta_s&\sin 2\Theta_s\\
+ \sin 2\Theta_s&-\cos 2\Theta_s\end{pmatrix},
+$$
+故其率为 $4D_r=b$。二者正是 (28.4)。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+此时 $a=1$，(28.7) 给 $4-2(1-e^{-2})=2+2e^{-2}$。固定初始方向时均值向量是 $(1-e^{-2})u_0$，长度 $1-e^{-2}$。均匀初值给各坐标零均值，方差 $(2+2e^{-2})/3$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+在二重积分中将两个弧长变量除以 $S$ 得
+$$
+ \frac{\mathbb E|R_S|^2}{S^2}
+ =\int_0^1\int_0^1 e^{-aS|v-r|}dr\,dv .
+$$
+对几乎所有 $(v,r)$ 都有 $|v-r|>0$，因 $a>0$，被积函数随 $S$ 严格减小，故积分严格减小。支配收敛给 $S\downarrow0$ 时积分趋于一，$S\to\infty$ 时除对角线零测集外被积函数趋零，积分趋零。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+记 $A=\mathbb E|R_S|^2$、$B=(1-e^{-aS})/a$。纵向 $u_0$ 的二阶未中心化矩为 $A/d+2J(1-1/d)/a$，减均值平方 $B^2$，得纵向方差 $A/d+2J(1-1/d)/a-B^2$。单位横向 $v\perp u_0$ 的均值为零，故其方差为 $A/d-2J/(ad)$。由于 $A/S\to2/a$ 且 $B,J$ 有界，两种方差除以 $S$ 都趋于 $2/(ad)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由 (28.5)，平均内积为
+$$
+ \int_0^S\int_S^T e^{-a(v-r)}\,dv\,dr
+ =\frac{(1-e^{-aS})(1-e^{-a(T-S)})}{a^2}>0\quad(S>0).
+$$
+在均匀初值下两个向量均值均为零，因此正的平均内积排除了独立性。对固定初值也可算各自均值：内积的均值乘积是 $e^{-aS}$ 乘同一正量，严格小于真实平均内积，因此亦不独立。
+
+</div>
+
+## 第二十九章习题解答
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$d=3,D_r=1/2$ 给 $a=1,b=3,2D_r=1$，故
+$$
+ B'=1-B,\quad A'=2B,\quad C'=2B+A-3C,\quad
+ F'=A+2C-F,\quad H'=4F.
+$$
+短链平方端距方差由 (29.5) 为 $2s^6/45+O(s^7)$。在该单位下由于 $a=1$，$s$ 的数值即持续长度单位的弧长。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+将 (29.8) 括号拆成常数 $1+2/d$ 与衰减的 $2(1-1/d)e^{-by}$。衰减部分绝对量由常数乘
+$$
+ s\int_0^\infty xe^{-ax}dx\int_0^\infty e^{-by}dy=O(s)
+$$
+上界。常数部分对 $y$ 积分为
+$$
+ 4(1+2/d)\int_0^s x(s-x)^2 e^{-ax}dx.
+$$
+除以 $s^2$ 后，由支配收敛积分趋于 $\int_0^\infty xe^{-ax}dx=a^{-2}$，故 $H/s^2\to4(1+2/d)/a^2$。再除以 $(A/s)^2\to4/a^2$，得到 (29.6)。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+由 (28.4) 及 (29.10)，
+$$
+ \mathbb E\langle M\rangle_s=
+ 2D_r(1-1/d)s I
+ -\frac{2D_r(1-e^{-bs})}{b}(u_0u_0^{\mathsf T}-I/d).
+$$
+第一项严格线性增长，第二项的矩阵范数始终不超过 $2D_r/b$ 乘固定的无迹张量范数，所以有界。仅有平均二次变差线性增长还不够用来直接证明鞅中心极限；本章通过二阶模的时间相关另外证明了依概率一致收敛。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+因 $\ell_p=1/a$，(29.9) 在 $t=1$ 时除以 $\sqrt{2/a}$ 即得 $N(0,I_3/3)$。所以平方长度依连续映射定理收敛于 $\chi_3^2/3$（三个独立标准正态平方和除以三），均值 $3/3=1$，方差 $6/9=2/3$。有限链归一化平方长度的均值、方差也分别趋此两数，由 $A/L$ 及 $H/L^2$ 的极限即可核对，不必只依分布收敛推矩收敛。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+记 $\sigma^2=2/(ad)$。路径的弱收敛给二时点连续评价的联合分布极限为中心 Gaussian，协方差块阵
+$$
+ \sigma^2\begin{pmatrix}t_1 I&t_1 I\\ t_1 I&t_2 I\end{pmatrix}.
+$$
+若也要求有限链的协方差矩阵收敛，可用第四矩界 $H(Lt)/L^2=O(1)$ 得各二阶乘积一致可积，再由联合分布收敛得出。由该块阵，极限中第一段位移 $Y_{t_1}$ 与第二段 $Y_{t_2}-Y_{t_1}$ 的交叉协方差为零，Gaussian 性使其独立。有限链的相邻段平均内积在练习28.5 中严格为正（至少在均匀初值下立即排除独立），除以 $L$ 后才趋零。
+
+</div>

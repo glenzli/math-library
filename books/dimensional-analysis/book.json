@@ -139,6 +139,16 @@
       "title": "第二十五章　累计量的尺度已知道，什么时候才能读出当下速率"
     },
     {
+      "id": "two-term-power-integrals-and-boundary-corrections",
+      "file": "26_two_term_power_integrals_and_boundary_corrections.md",
+      "title": "第二十六章　已知响应的第二项渐近，为什么积分的第二项未必还是幂函数"
+    },
+    {
+      "id": "two-term-laplace-abelian-and-tauberian-obstruction",
+      "file": "27_two_term_laplace_abelian_and_tauberian_obstruction.md",
+      "title": "第二十七章　低频 Laplace 读数也有第二项，为何正性仍未保证累计量的第二项可逆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

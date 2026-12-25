@@ -42,6 +42,9 @@
 32. [周期 P 样条的曲线一致极限](32_periodic_pspline_uniform_continuum_limit.md)
 33. [周期 P 样条的有效自由度与分辨尺度](33_periodic_pspline_trace_scaling_and_resolved_bandwidth.md)
 
+34. [第三十四章　把平滑增益变成空间中的核，为什么四阶平滑反而可能产生负值](34_periodic_smoothing_equivalent_kernels_and_sign.md)
+35. [第三十五章　降噪究竟该选多宽的平滑核，怎样由函数光滑性决定误差速度](35_periodic_smoothing_white_noise_risk_and_sobolev_rates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -67,3 +70,5 @@
 第二十九章通过能量正交恢复二维平滑样条的有限系统，分离仿射与非仿射谱，精确计算有效自由度、误差取舍及留一预测。
 
 第三十章由 Cardinal 卷积和差分恒等式区分系数平方惩罚、导数积分及边界；第三十一章用周期配点与差分的共同 Fourier 基求精确拟合增益、零模及固定空间频率的惩罚尺度。
+
+第三十四章由周期 Sobolev 平滑的 Fourier 乘子推导一阶与二阶惩罚的显式空间核、周期化及正负性；第三十五章在白噪声坐标模型中证明积分平方风险、带宽选择、偏差饱和与有限频率块的同阶估计下界。

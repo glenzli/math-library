@@ -1799,3 +1799,84 @@ $$
 两种最短时间不同，因为原初态指数和所求输出估计不同；前一项不依赖任何低阶消去。
 
 </div>
+
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+一维协方差为 $\sigma_i^2$，所以 $W_2^2=(m_0-m_1)^2+(\sigma_0-\sigma_1)^2$。最优映射为 $Y=m_1+(\sigma_1/\sigma_0)(X-m_0)$。路径标准差为 $(1-s)\sigma_0+s\sigma_1$，均值为 $(1-s)m_0+sm_1$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+两个矩阵对角、可交换，(38.4) 给 $W_2^2=(1-2)^2+(3-1)^2=5$。最优映射矩阵是 $\operatorname{diag}(2,1/3)$，它把每个坐标的标准差从 $1,3$ 分别换为 $2,1$，且由 (38.5) 直接得到。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+第二边际为点质量时 $Y=m$ 几乎必然，所以任何耦合均给相同代价
+$$
+ \mathbb E|X-m|^2=\operatorname{tr}\Sigma+|m|^2,
+$$
+使用 $\mathbb EX=0$。当定理38.1 的 $\Sigma_1=0$，矩阵平方根交叉项消失，公式恰一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+标准差从一线性变为三，故中点标准差为二、方差为四。直接线性平均协方差的中点方差是 $(1+9)/2=5$，与等速运输路径不同。由一维公式，两端距离为二，等速路径中点到两端的距离均为一；方差为五的中点标准差 $\sqrt5$，距两端分别为 $\sqrt5-1$、$3-\sqrt5$，并非等速中点。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+$A$ 对称正定、$A\Sigma_0A=\Sigma_1$，所以 $A^{-1}$ 对称正定且 $A^{-1}\Sigma_1A^{-1}=\Sigma_0$。运输代价对交换耦合的两端不变，(38.6) 的逆映射是反向问题的最优耦合。反向问题两协方差均正定，由唯一性，定理38.2 给的反向矩阵正是 $A^{-1}$。
+
+</div>
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+对角 $C$ 的最大奇异值为 $3/4$，故精确倍率为 $3/4$。例如取 $\mu=N(0,I_2)$、$\nu=N(e_2,I_2)$，输入互为平移 $e_2$、距离一。输出互为平移 $Ce_2=(3/4)e_2$，故输出距离 $3/4$。共同噪声可以是任意固定且有有限二阶矩的概率。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+线性转移给 $C_t=e^{-bt}$、$Q_t=1-e^{-2bt}$。所以 $m_t=e^{-bt}m$、$\sigma_t^2=e^{-2bt}\sigma^2+1-e^{-2bt}=1+e^{-2bt}(\sigma^2-1)$。一维运输公式给
+$$
+ W_2^2=e^{-2bt}m^2+
+ [\sqrt{1+e^{-2bt}(\sigma^2-1)}-1]^2 .
+$$
+当 $\sigma=1,m\ne0$ 时，距离倍率恰为 $e^{-bt}$，核对统一系数。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$e^{-sB}$ 对角，故 $P=\operatorname{diag}(1/(2b_1),1/(2b_2))$，$\lambda_{\max}(P)=1/(2\min b_i)$。指数系数 $1/(2\lambda_{\max}P)=\min b_i$，正是真正的慢方向衰减率。因为 $P$ 与 $C_t$ 交换，加权精确倍率仍是 $e^{-t\min b_i}$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$b=3$ 给 $P=\begin{pmatrix}1/2&-3/4\\-3/4&11/4\end{pmatrix}$。矩阵乘法得 $B^{\mathsf T}P+PB=I$，且行列式 $13/16>0$，所以是 Lyapunov 正解。对 $x=(1,-1)/\sqrt2$，
+$$
+ \left.\frac d{dt}|e^{-tB}x|^2\right|_{0}
+ =-x^{\mathsf T}(B+B^{\mathsf T})x=1,
+ \qquad
+ \left.\frac d{dt}|e^{-tB}x|_P^2\right|_0=-|x|^2=-1 .
+$$
+两个平方距离的初始变化方向正好相反，表明选度量的重要性。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$\lambda=4$ 时 $W_2^2=(2-1)^2=1$，$2D=4-1-\log4=3-2\log2$，两者差 $2-2\log2>0$。若 $\lambda\downarrow0$，$W_2^2=(\sqrt\lambda-1)^2\to1$，而 $2D=\lambda-1-\log\lambda\to\infty$。因此不存在对全部这类正定 Gaussian 的有限常数 $c$ 使 $D\le cW_2^2$。
+
+</div>

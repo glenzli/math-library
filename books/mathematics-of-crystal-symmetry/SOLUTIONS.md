@@ -1197,3 +1197,110 @@ $$
 **27.5** 六重旋转时，可选权重范围 $[-2,2]$ 内，与一同余的只有一；与零同余的只有零。这与四重旋转在这两个输出权重的筛选相同，故同为 $p=a wz$、$P_3=c|w|^2+d z^2$。加入指定镜面后 $a$ 必实，$c,d$ 已实，故都有三个实自由度。这个一致只针对这里的二次极向量响应，不意味着两个点群所有高次响应相同。
 
 </div>
+
+
+## 第二十八章习题解答
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$V=a,\Lambda^*=a^{-1}\mathbb Z$，故
+$$
+ \sum_{m\in\mathbb Z}e^{-\pi t a^2m^2}
+ =\frac{1}{a\sqrt t}\sum_{k\in\mathbb Z}e^{-\pi k^2/(a^2t)} .
+$$
+环面热迹由 (28.7) 给 $a/\sqrt{4\pi s}$ 乘 $\Theta_\Lambda(1/(4\pi s))$。原格首两层为 $\pm a,\pm2a$，故短时
+$$
+ \operatorname{tr}H_s=\frac a{\sqrt{4\pi s}}
+ [1+2e^{-a^2/(4s)}+O(e^{-4a^2/(4s)})].
+$$
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$\Theta_{r\Lambda}(t)=\Theta_\Lambda(r^2t)$，体积 $r^dV$，倒格 $r^{-1}\Lambda^*$。对缩放格写 (28.3) 右端为
+$$
+ \frac{t^{-d/2}}{r^dV}\Theta_{r^{-1}\Lambda^*}(1/t)
+ =\frac{(r^2t)^{-d/2}}{V}\Theta_{\Lambda^*}(1/(r^2t)),
+$$
+这恰为原格在 $r^2t$ 的对偶式，确认相容。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+平方长度为 $\sum_j a_j^2m_j^2$，故绝对收敛允许拆成
+$$
+ \Theta_\Lambda(t)=\prod_{j=1}^d
+           \left(\sum_{m\in\mathbb Z}e^{-\pi ta_j^2m^2}\right).
+$$
+最短非零平方长度 $\lambda_1=\min_j a_j^2$，若恰有 $k$ 个轴达到最小值，则第一层为这些轴上的 $\pm a_j e_j$，共有 $2k$ 个点。任何至少两非零坐标的平方长度不小于 $2\lambda_1>\lambda_1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+对任意正交对称 $O$，若 $O\Lambda=\Lambda$，则 $O\Lambda^*=\Lambda^*$（通过内积定义可直接验证）。于是 (28.4) 中对 $w_iw_j$ 的求和，在只反射一个坐标时变号，故 $i\ne j$ 的分量为零；坐标置换使所有对角分量相等。取迹，Hessian 为
+$$
+ -\frac{4\pi^2 t^{-d/2}}{dV}
+      \left(\sum_{w\in\Lambda^*}|w|^2e^{-\pi|w|^2/t}\right)I .
+$$
+存在非零倒格点，所以括号严格正。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+单位正方格基本胞体积一且 $\Lambda^*=\Lambda$，故 $\Theta(t)=t^{-d/2}\Theta(1/t)$。求导并令 $t=1$，
+$$
+ \Theta'(1)=-(d/2)\Theta(1)-\Theta'(1),
+$$
+移项得 $\Theta'(1)=-d\Theta(1)/4$。关键为单位体积下自对偶（更一般地倒格与原格正交全等也足够），否则导数关系会联系两个不同的 Theta 函数，而不是同一个函数两侧的导数。
+
+</div>
+
+## 第二十九章习题解答
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\Lambda_B^*=2^{-1/3}(2F)=2^{2/3}F=\Lambda_F$，反之 $\Lambda_F^*=2^{-2/3}(2B)=2^{1/3}B=\Lambda_B$。基胞体积 $V$ 的归一化格等于把单位体积格统一放大 $V^{1/3}$。例如 $(V^{1/3}\Lambda_B)^*=V^{-1/3}\Lambda_F=V^{-2/3}(V^{1/3}\Lambda_F)$；另一个方向同样相差 $V^{-2/3}$。这也给倒格体积 $1/V$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$\vartheta_3(q)=1+2q+O(q^4)$，故立方至指数一为 $1+6q$；$\vartheta_2(q)=2q^{1/4}+2q^{9/4}+\cdots$，立方首项为 $8q^{3/4}$，其后的指数至少 $11/4$。因此
+$$
+ \vartheta_3(q)^3+\vartheta_2(q)^3
+   =1+8q^{3/4}+6q+O(q^2).
+$$
+原点只有一处，八个半整数体对角点平方长度 $3/4$，六个整数轴向点平方长度一，是前两层。等密度体心格将这些平方长度再乘 $b^2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+整数平方长度一的向量只有一个奇坐标，奇偶筛选去掉；长度二的三个坐标中两项为 $\pm1$，有 $3\cdot4=12$ 个；长度三的三项皆 $\pm1$，也被去掉；长度四为一项 $\pm2$、其他为零，有六个。故所求级数前几项为 $1+12q^2+6q^4$（余项 $O(q^6)$，平方长度五由 $(\pm2,\pm1,0)$ 给奇数和，也被去掉）。实际等密度面心格平方长度是相应整数平方长度乘 $a^2/4$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+因为体心格第一层平方长度严格大于一，$\Theta_B(t)-1=o(e^{-\pi t})$，而简单格第一层有六点，故 $\Theta_S(t)-\Theta_B(t)\sim6e^{-\pi t}$。再由 (29.7)，
+$$
+ \Theta_S(t)-\Theta_F(t)=t^{-3/2}[\Theta_S(1/t)-\Theta_B(1/t)]
+ \sim6t^{-3/2}e^{-\pi/t}
+$$
+当 $t\downarrow0$。宽端比较的首项正确地来自倒格简单格与体心格的差。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+由 $\Theta_B(e^x)=e^{-3x/2}\Theta_F(e^{-x})$，
+$$
+ \Phi_B(x)=e^{-3x/4}\Theta_F(e^{-x})=\Phi_F(-x).
+$$
+Theta 在 $t>0$ 处任意阶可微，因此 $\Phi_B^{(k)}(0)=(-1)^k\Phi_F^{(k)}(0)$，正是各阶导数的奇偶关系。该关系只约束两个函数在自对偶尺度处的导数配对，并不单独断定它们差函数在整个实轴上的符号。
+
+</div>

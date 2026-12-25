@@ -1842,3 +1842,86 @@ $\mathbb Ec=2(3/4)(7/8)-(3/4)^2/2=33/32$，加 $2\mathbb Ea=15/32$，得 $3/2$�
 全球 $a=1,b=0,\ell=0,c=0$。式 (35.7) 的面积项立即给一；周长单指标和的每项要么从全球自身取 $\ell=0$，要么包含全球的补面积 $b=0$，故为零。$c$ 的单指标与双指标和也同样至少有一个因子全球的 $b,\ell,c$ 取零，所以 $c$ 期望为零，Euler 特征期望 $c+2a=2$。实际并集恒为球面，结果正确。含除以面积或补面积的简写在全球 $b=0$ 时没有定义，而乘积形式直接给出正确结果。
 
 </div>
+
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\Delta=\sin^2\theta$，内积为 $a\cdot b=a\cdot c=\cos\theta,b\cdot c=\cos^2\theta$，所以 $L=(1+\cos\theta)^2>0$。故
+$$
+ \Omega=2\arctan\left(\frac{\sin^2\theta}{(1+\cos\theta)^2}\right)
+       =2\arctan(\tan^2(\theta/2)).
+$$
+当 $\theta\downarrow0$，$\tan^2(\theta/2)\sim\theta^2/4$，故 $\Omega\sim\theta^2/2$，与局部平面直角三角形两直角边为 $\theta$ 的面积首项一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$z=1/3$ 时 $L=(9z^2-1)/2=0$，$\Delta=(3\sqrt3/2)\cdot(1/3)\cdot(8/9)=4\sqrt3/9>0$。故 $\operatorname{atan2}(\Delta,0)=\pi/2$，有向面积为 $\pi$，不需要将一个数除以零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$L$ 对任何顶点置换均不变；混合积在偶置换下不变，在奇置换下反号。对固定 $L$ 及非零 $\Delta$，复数 $L-i\Delta$ 是 $L+i\Delta$ 的共轭，其主辐角恰反号（它们不在负实轴上）。因此 (36.3) 循环置换不变、奇置换反号；即便 $L<0$，atan2 已保留正确象限，无需另加整圈。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+令 $u=a\cdot b,v=b\cdot c,w=c\cdot a$。Gram 矩阵的行列式等于 $\Delta^2=1+2uvw-u^2-v^2-w^2$。加上 $(1+u+v+w)^2$ 后得到
+$$
+ L^2+\Delta^2=2+2(u+v+w)+2(uv+vw+wu)+2uvw
+ =2(1+u)(1+v)(1+w).
+$$
+线性无关的单位向量两两不对径，所以三个因子严格正，证明右端正，两输入不可能同时为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+对 $(e_1,e_2,d)$，$\Delta=1/\sqrt2$、$L=1+1/\sqrt2$，故面积 $2\arctan(1/(\sqrt2+1))=\pi/4$（用 $\tan(\pi/8)=\sqrt2-1$）。另一三角形有相同的内积和行列式，面积也为 $\pi/4$，相加 $\pi/2$ 正是整个卦限面积。
+
+</div>
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\det M=2$、$|Me_1|=2,|Me_2|=|Me_3|=1$，所以 $J_M(e_1)=2/8=1/4$，$J_M(e_2)=J_M(e_3)=2$。矩阵最大、最小奇异值分别 $2,1$，由 (37.6) 全局最小、最大值为 $1/4,2$；面积畸变比为八。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+正对角矩阵与其逆都保持每个坐标的符号。因此非负三坐标构成的第一卦限球面三角形映到自身、总面积仍 $\pi/2$。这并不要求内部局部面积因子为一：例如在 $M=\operatorname{diag}(2,1,1)$ 时，练习37.1 已给不同方向的面积伸缩，整个卦限的积分相等只是一种整体抵消。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$\operatorname{tr}A=0$ 且 $x^{\mathsf T}Ax=x_1^2-x_2^2$，所以
+$$
+ J=1-3\epsilon(x_1^2-x_2^2)+O(\epsilon^2).
+$$
+在 $e_1$、$e_2$ 处分别为 $1-3\epsilon+O(\epsilon^2)$、$1+3\epsilon+O(\epsilon^2)$。对小正 $\epsilon$，沿第一方向附近面积收缩、沿第二方向附近面积扩张。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$|\det M|=c$、$|M^{-1}y|^2=y_1^2+y_2^2+y_3^2/c^2$，故
+$$
+ f_M(y)=\frac{1}{4\pi c\, [1+(c^{-2}-1)y_3^2]^{3/2}} .
+$$
+北极 $y_3=1$ 给 $c^2/(4\pi)$，赤道 $y_3=0$ 给 $1/(4\pi c)$，北极相对于赤道的比值为 $c^3$。若 $c>1$，随机方向更集中于两个极附近。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+北极保持不变，第二、第三点同样具有方位角差 $\pi/2$，新的极角 $\theta'$ 满足 $\tan\theta'=\tan\theta/c$、$0<\theta'<\pi/2$。由练习36.1，像面积为 $2\arctan(\tan^2(\theta'/2))$。若 $c>1$，则 $\theta'<\theta$，函数 $\theta\mapsto2\arctan(\tan^2(\theta/2))$ 在所述范围严格增，像面积严格减少。这也说明固定所有大圆的集合并不保证各三角面的面积保持。
+
+</div>
