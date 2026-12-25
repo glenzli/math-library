@@ -43,6 +43,7 @@
 - [第三十三章　两个局部极小值等高，为什么还要看第五个根](33_quintic_equal_critical_values_and_maxwell_surfaces.md)
 34. [椭圆脐点的退化参数，为什么围出一条三尖线](34_elliptic_umbilic_deltoid_and_regular_fibers.md)
 35. [双曲脐点的两段临界曲线，何时能让四个驻点同时存在](35_hyperbolic_umbilic_cusp_and_quartic_fibers.md)
+36. [从 Milnor 管到球面开书：局部纤维与消失球](36_milnor_tube_sphere_fibration_and_vanishing_spheres.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -72,3 +73,5 @@
 第三十章用带权极坐标分别测量负幂积分的径向和横向障碍；第三十一章排除单项式相消，从对数方向和 Newton 多面体的对角线读出确切收敛阈值。
 
 第三十二章在五次势族中参数化燕尾判别集，辨认三重根尖边与双支相交；第三十三章用等高临界点的双根分解写出局部 Maxwell 面并区分等值与退化。
+
+第三十六章从一般孤立全纯临界点的球面横截与水平提升构造 Milnor 管，再用保相位的流识别球面开页。复二次型给出切盘丛和消失球，结点圆环则展示固定边界的 Dehn 扭转。可在第二十一章之后读其前三节，再回到第二十二至二十九章的具体计算。

@@ -1688,3 +1688,41 @@ $$
 **解 35.5。** 代入得 $(b,c)=a^2(\xi^2+\eta,\eta^2+\xi)$，所以将外力同除以 $a^2$ 就得到 $a=1$ 的参数图。Hessian 在对应点等于 $a\begin{pmatrix}2\xi&1\\1&2\eta\end{pmatrix}$，只乘了一个正数，不改变正负特征值个数。因此原像计数与各点指标一起随缩放保持。
 
 </div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 在球面上 $dq_z(v)=2\sum z_jv_j$ 非零。由命题 36.1 的秩判据，$q|_{S_\epsilon}$ 在 $z$ 处临界等价于 $d\rho_z$ 消去 $\ker dq_z$。这个核是复向量空间，对 $v$ 和 $iv$ 同时使用 $d\rho_z(v)=2\operatorname{Re}\sum \overline{z_j}v_j$，可知复线性形式 $\sum\overline{z_j}v_j$ 也必须消去该核。因此 $\bar z$ 与 $z$ 成比例，等价于 $z=e^{i\alpha}x$，其中 $x$ 是实向量且 $\|x\|=\epsilon$。由此 $q(z)=e^{2i\alpha}\epsilon^2$。反过来，每个模长为 $\epsilon^2$ 的值都由这样的点取得。若 $|q(z)|=\epsilon^2$ 且 $z\in S_\epsilon$，三角不等式取等，所有非零 $z_j^2$ 具有同一相位，故对应整个球面截面上的点都属于上述临界集。在这些点 $\ker dq_z\subset T_z S_\epsilon$，所以纤维和球面相切。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 由 $\partial_xf=2x+y^2$ 得 $x=-y^2/2$，代入 $\partial_yf=2xy+3y^2$ 得 $y^2(3-y)$。因 $3-y$ 在原点是单位，Jacobian 商同构于 $\mathbb C\{y\}/(y^2)$，基为 $1,y$，故 $\mu=2$ 且临界点孤立。
+
+取 $X=x+y^2/2$ 与 $Y=y(1-y/4)^{1/3}$，立方根取原点值为一的全纯支。这是局部坐标，因为在原点的 Jacobian 是恒等阵，且 $f=X^2+Y^3$。零曲线可写为 $(X,Y)=(s^3,-s^2)$，在去掉原点处逆参数为 $s=-X/Y$。换回原坐标得 $y=-s^2+O(s^4)$、$x=s^3+O(s^4)$，因此原坐标的平方模长沿 $s=r e^{i\vartheta}$ 有径向导数 $4r^3+O(r^5)$，误差对 $\vartheta$ 一致。这是把收敛展开与其共轭相乘后逐项求导所得。对充分小的 $r>0$ 该导数严格为正。故原欧氏球面在每一条参数射线上恰取一点，参数各角度给出一个圈。由 $b=1$ 和 $2-2g_{\!F}-b=1-\mu$ 得 $g_{\!F}=1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 写 $z=x+iy$，$q=0$ 及 $\|z\|=\epsilon$ 等价于 $x\perp y$ 且 $\|x\|=\|y\|=\epsilon/\sqrt2$。设 $a=\sqrt2\,x/\epsilon$、$b=\sqrt2\,y/\epsilon$，则 $(a,b,a\times b)$ 是 $\mathrm{SO}(3)$ 的列标架。逆映射从任一矩阵取前两列并令 $z=(\epsilon/\sqrt2)(a+ib)$。两个公式均光滑。对 $t>0$，(36.7) 把紧纤维写成 $TS^2$ 的闭盘丛，缩到零截面后得 $H_2=\mathbb Z$。旋转 $z\mapsto e^{i\theta/2}z$ 在 $\theta=2\pi$ 时作用为 $z\mapsto-z$，零截面上的对径映射度数是 $(-1)^3=-1$，所以同调回归是乘 $-1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 迭代 $k$ 次后相位变化是 $2\pi k\beta(r)$，对负整数用逆映射得同一公式。从外端 $(r_+,0)$ 提升径向弧的像，内端为 $(r_-,2\pi k)$。任何固定边界的同痕都给弧的端点固定同伦，因而保持这个提升终点。不同的 $k$ 给不同的同痕类。
+
+若允许边界圈转动，对 $s\in[0,1]$ 取 $(r,\theta)\mapsto(r,\theta+2\pi k s\beta(r))$。每一时刻都有以反向角移给出的光滑逆，外边界固定，内边界按角度 $2\pi ks$ 转动，且起止映射为恒等和 $h^k$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 因唯一可能非零的偏导是 $mz_0^{m-1}$，临界集为超平面 $\{z_0=0\}$。若 $0<|t|^{1/m}<\epsilon$，$z_0$ 可以取 $m$ 个根，余下坐标各填满 $\mathbb C^n$ 中半径 $\sqrt{\epsilon^2-|t|^{2/m}}$ 的一个闭球。因此紧纤维有 $m$ 个可缩分支，$\widetilde H_0=\mathbb Z^{m-1}$。沿 $t e^{i\theta}$ 选 $z_0\mapsto e^{i\theta/m}z_0$，其余坐标固定，故正回归将 $H_0=\mathbb Z^m$ 的分支基循环平移一位。
+
+在法向小圈 $z_0=r e^{i\theta}$ 上，取其余坐标保持常量，且其长度为 $\sqrt{\epsilon^2-r^2}$，使圈落在球面。$f/|f|$ 读数为 $e^{im\theta}$，度数为 $m$。开书用的法向圆盘相位投影在法向小圈上度数为一。这里的 $m$ 重相位和非零的约化零次同调直接显示孤立临界点假设的作用。
+
+</div>
