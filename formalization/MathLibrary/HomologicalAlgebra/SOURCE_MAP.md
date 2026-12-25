@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -47,7 +47,7 @@ done
 
 第 6.4 节开头的三式在任意整数系数模上实现。零次的同态由生成元的像决定。一次以投射分解中次数一的映射在 1 的取值为坐标，Mathlib 的循环构造与零类判据给出余核 $B/mB$。高次由分解的长度界消失。练习 6.1 的两个阶三循环群已核对，其中同态由值取 $[3]_9$ 的映射生成。练习 6.1 的扩张与呈示见下节。
 
-第 7.4 节第一段的整数计算在 Mathlib 的导出张量对象中实现。设 $g=\gcd(m,n)$。次数一的乘法核由 $[n/g]_n$ 生成，次数零的余核由模 $g$ 约化给出，高次数借助同一分解的零项判定。两种一次 Tor 分别通过各自的分解计算。后续双复形的具体增广坐标见末节。第 7.5 节的矩阵、Smith 化简与连接映射仍待对应。
+第 7.4 节第一段的整数计算在 Mathlib 的导出张量对象中实现。设 $g=\gcd(m,n)$。次数一的乘法核由 $[n/g]_n$ 生成，次数零的余核由模 $g$ 约化给出，高次数借助同一分解的零项判定。两种一次 Tor 分别通过各自的分解计算。后续双复形的具体增广坐标见末节。第 7.5 节的矩阵、Smith 化简与 Tor 连接见末节。
 
 复核第二批时，从固定修订读取原文并检验双 SHA。把上面生成的临时输出目录置于 LEAN_PATH 首位，加载索引声明所在模块并逐条重放 #check 与 #print axioms。
 
@@ -117,4 +117,12 @@ done
 
 一次循环 $[1]_n$ 提升为中间的 $1$，微分是 $n$，沿左箭头的前像仍为 $1$。Mathlib 的链连接把该前像送入左端的零次同调。通过左分解比较读取实际一次 Tor，再用零次增广读取实际张量 $\mathbb Z\otimes_{\mathbb Z}\mathbb Z/n$。在两端的 $\mathbb Z/n$ 坐标中，连接是恒等。下一张量箭头为零，所以此处正合。改换分解方向的符号由第 7.4 节总复形的两个具体增广给出，两侧模数均为 $n$ 时分别得到 $[1]_n$ 和 $[-1]_n$。
 
-固定来源为第 89–96 行。累计 23 个来源对象，其中 3 个完整复用 Mathlib，14 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+固定来源为第 89–96 行。第十一批验收时共登记 23 个来源对象，其中 3 个完整复用 Mathlib，14 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 7.5 节的整数矩阵 Tor 与张量
+
+[IntegerSmithTor.lean](IntegerSmithTor.lean) 把 $M$ 取为矩阵 $A$ 的实际像商，验证 $A$ 单射及 $UAV=\operatorname{diag}(2,6)$，从而得到两项自由分解。取第一变量分解计算 Mathlib 的实际 Torʹ。张量与直积分配，把一次微分识别为系数模上的同一个矩阵。关系项从旧坐标到新坐标用 $V^{-1}$，生成元项用 $U$，所以一次核分成 $N[2]\oplus N[6]$，实际张量分成 $N/2N\oplus N/6N$。
+
+模六的两个旧关系循环是 $(3,0)$ 和 $(-2,1)$，分别有阶二与阶六并生成一次核。沿系数短正合列提升到整数对，$A$ 分别作用为 $6(1,2)$ 与 $6(0,-1)$。链连接把相应左端前像送入零次同调，再经分解增广和张量右单位得到呈示余核中的 $[(1,2)]$ 与 $[(0,-1)]$。施加 $U$ 后分别得到 $(1,0)$ 与 $(0,1)$。
+
+固定范围为第 100–115 行。此后的 Ext、推出扩张及凝聚转接仍待对应。累计 24 个来源对象，其中 3 个完整复用 Mathlib，15 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
