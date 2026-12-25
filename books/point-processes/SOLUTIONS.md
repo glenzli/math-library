@@ -817,6 +817,22 @@ $$
 
 </div>
 
+<div data-mb-solution="ch12-ex06-answer" data-mb-for="ch12-ex06">
+
+**练习 12.6 解答。** 令 $P_c(t)$ 计数截至 $t$ 的所有固定条带候选，故 $N(0,t]=\min\{P_c(t),2\}$。在第二次候选到达前及该次到达时，接受规则仍打开，所以 $\lambda_t=c\mathbf1_{\{t\le V_2\}}$。它是由候选历史决定的适应左连续过程，故可预测。引理 12.3 及命题 12.2 给出补偿鞅
+$$
+M_t=N(0,t]-c(t\wedge V_2).
+$$
+从实际计数的尾和求期望，只需计算至少一次和至少两次：
+$$
+\mathbb E N(0,t]
+=\mathbb P(P_c(t)\ge1)+\mathbb P(P_c(t)\ge2)
+=2-(2+ct)e^{-ct}.
+$$
+而 $V_2>u$ 恰是 $P_c(u)\le1$，概率为 $e^{-cu}(1+cu)$。故补偿的期望是 $\int_0^t c e^{-cu}(1+cu)\,du$，积分同样给出 $2-(2+ct)e^{-ct}$。第二次条带到达几乎必然有限，所以条件于 $V_2$ 后，全程总记录数恒为二。以 $cV_2$ 作均值的泊松分布仍有正概率取零，不能描述这个条件计数。
+
+</div>
+
 ## 第十三章
 
 <div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">

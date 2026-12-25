@@ -16,11 +16,11 @@ $$
 N_\lambda(dt)=\int_0^\infty\mathbf1\{z\le\lambda(t)\}\,\Pi(dt,dz).
 \tag{28.2}
 $$
-边界取不取等号无影响。若 $\mathbb E\int_I\lambda(t)dt<\infty$ 对有界窗成立，补偿公式说明保留计数局部有限，且强度为 $\lambda$。这不宣称给定整条随机强度曲线后，保留点就是独立泊松点：强度曲线自己包含被留下的历史。对可测核，历史积分可由因果简单核近似，或逐个计数点写成 $h(t-s)\mathbf1\{s<t\}$ 的可预测和（对停时 $s$，$(t-s)_+$ 连续适应，$\mathbf1\{s<t\}$ 左连续适应）；以下只在绝对积分有限的地方取这个和，零测时间可任意约定。
+由[第十二章](12_conditional_clock_and_time_rescaling.md)引理 12.3 对阈值下方的标记条带作补偿，边界上的候选期望为零。若 $\mathbb E\int_I\lambda(t)dt<\infty$ 对有界窗成立，保留计数局部有限，且条件强度为 $\lambda$。给定整条随机强度曲线可能会获知保留记录的某些值，正如例题 12.4 中的关机时刻。对可测核，历史积分可逐个计数点写成 $h(t-s)\mathbf1\{s<t\}$ 的可预测和（对停时 $s$，$(t-s)_+$ 连续适应，$\mathbf1\{s<t\}$ 左连续适应）。只在绝对积分有限的地方取这个和，在可预测的例外集上取零；下文构造证明例外集的时间与概率乘积测度为零。
 
 ## 28.2 同一个候选雨里，两份过程的差恰有一条窄带
 
-**引理 28.1（不一致点的强度）。** 让两条可预测强度 $\lambda,\tilde\lambda$ 使用同一个 $\Pi$。在任意时间集合 $I$ 上，不一致点数 $D(I)=|N_\lambda-N_{\tilde\lambda}|(I)$ 满足
+**引理 28.1（不一致点的强度）。** 让两条可预测强度 $\lambda,\tilde\lambda$ 使用同一个 $\Pi$。在任意 Borel 时间集合 $I$ 上，不一致点数 $D(I)=|N_\lambda-N_{\tilde\lambda}|(I)$ 满足
 $$
 \mathbb E D(I)=\int_I\mathbb E|\lambda(t)-\tilde\lambda(t)|\,dt .
 \tag{28.3}
