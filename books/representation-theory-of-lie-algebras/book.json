@@ -254,6 +254,11 @@
       "file": "48_semisimple_highest_weights_and_weyl_complete_reducibility.md"
     },
     {
+      "id": "weyl-character-weight-multiplicity-and-dimension",
+      "title": "第四十九章　从 Casimir 算出一般 Weyl 特征标",
+      "file": "49_weyl_character_weight_multiplicity_and_dimension.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

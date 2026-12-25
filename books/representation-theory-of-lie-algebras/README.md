@@ -54,6 +54,7 @@
 46. [第四十六章　整数外代数复形的能量收缩与挠素数界](46_integral_type_a_nilradical_energy_contraction_and_torsion_bounds.md)
 47. [第四十七章　四阶严格上三角复形的整数二挠与模二新类](47_strict_upper_triangular_rank_four_integral_torsion_and_mod_two.md)
 48. [复半单李代数的最高权分类与完全可约性](48_semisimple_highest_weights_and_weyl_complete_reducibility.md)
+49. [从 Casimir 算出一般 Weyl 特征标](49_weyl_character_weight_multiplicity_and_dimension.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -63,7 +64,7 @@
 
 第十二、十三章从 PBW 基与秩二奇异向量出发，逐箭头构造三阶迹零李代数的平凡模 BGG 消解。
 
-《李群与李代数》前几章可补充矩阵李群与伴随作用的背景。第四章建立迹零矩阵的对角根空间与 $A_{n-1}$ 根系；第五章用外幂张量及最高权模证明 $\mathfrak{sl}_n$ 的有限维不可约分类。读过第二、三章的秩一权链与第十二章的 PBW 基后，可接读[第四十八章](48_semisimple_highest_weights_and_weyl_complete_reducibility.md)，将最高权分类与完全可约性推广到任意复半单李代数。
+《李群与李代数》前几章可补充矩阵李群与伴随作用的背景。第四章建立迹零矩阵的对角根空间与 $A_{n-1}$ 根系。第五章用外幂张量及最高权模证明 $\mathfrak{sl}_n$ 的有限维不可约分类。读过第二、三章的秩一权链与第十二章的 PBW 基后，可接读[第四十八章](48_semisimple_highest_weights_and_weyl_complete_reducibility.md)，将最高权分类与完全可约性推广到任意复半单李代数。[第四十九章](49_weyl_character_weight_multiplicity_and_dimension.md)用相邻权空间的 Casimir 迹计算一般 Weyl 特征标、权重数和维数。
 
 第六章用迹配对定义 Casimir，并证明有限维表示可拆为不可约直和。第七章在三维自然模和对偶模的多项式中构造谐空间，计算秩二的不可约模维数与每个权的重数。
 

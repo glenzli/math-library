@@ -2380,3 +2380,59 @@ $$
 **练习 48.5 的解答。** $\Omega$ 中心，所以 $K=\ker\Omega^N$ 是子模。取 $K$ 的有限组成列。$\Omega^N$ 在各个简单商上为零，故这些商的 Casimir 标量均为零，命题 48.4 与 $L(0)\simeq\mathbb C$ 表明每个商都平凡。因为 $\mathfrak g$ 完满，引理 6.3 使整个 $K$ 上的作用为零，故 $K\subseteq M^{\mathfrak g}$。反过来，若 $v\in M^{\mathfrak g}$，每项 $b_a b^a v$ 都为零，因为 $b^a\in\mathfrak g$，故 $\Omega v=0$ 且 $v\in K$。因此对每个 $N\ge1$ 都有 $\ker\Omega^N=M^{\mathfrak g}$，整个证明只用了简单组成因子。
 
 </div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**练习 49.1 的解答。** 唯一正根是 $2\omega$，故 $\rho=\omega$，非平凡反射把 $\omega$ 变成 $-\omega$。由定理 49.3，
+$$
+\chi_{n\omega}=\frac{x^{n+1}-x^{-n-1}}{x-x^{-1}}
+             =\sum_{j=0}^n x^{n-2j}.
+$$
+末式乘 $x-x^{-1}$ 后中间项两两消去，所以给出权 $(n-2j)\omega$，$0\le j\le n$，每个一次，维数 $n+1$。
+
+若 $\mu=-(n+2)\omega$，则 $\mu+\rho=-(n+1)\omega$，与 $\lambda+\rho$ 等长，左边为零。右边的非零重数项恰来自 $1\le k\le n+1$，它们的权 $\mu+k(2\omega)$ 从 $-n\omega$ 依次走到 $n\omega$，重数均为一。内积系数之和是 $2\|\omega\|^2\sum_{k=1}^{n+1}(-n-2+2k)=0$，故右边也为零。这个等式在该权只给出 $0=0$，而显式特征标给 $m(\mu)=0$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**练习 49.2 的解答。** $\lambda+\rho=(a+b+2)\epsilon_1+(b+1)\epsilon_2$。依次对 $\epsilon_1-\epsilon_2,2\epsilon_2,\epsilon_1+\epsilon_2,2\epsilon_1$ 计算 $(\lambda+\rho,\alpha)/(\rho,\alpha)$，得到
+$$
+a+1,\qquad b+1,\qquad (a+2b+3)/3,\qquad (a+b+2)/2 .
+$$
+因此维数为 $(a+1)(b+1)(a+2b+3)(a+b+2)/6$。依次代入 $(a,b)=(1,0),(0,1),(2,0),(0,2)$，得到 $4,5,10,14$。自然模维数是 $4$。其二次外幂维数是 $6$，原始部分是到一维标量空间的满射缩并的核，故维数 $5$。伴随模由八个一维根空间与二维 Cartan 子代数组成，故维数 $10$。三者的最高权分别是 $\omega_1,\omega_2,2\omega_1$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**练习 49.3 的解答。** 取 $\mu=0$。按例题 48.6 的 Killing 对偶归一化，短根平方长为 $2/12=1/6$，长根为 $4/12=1/3$。取 $\lambda=2\epsilon_1$、$\rho=2\epsilon_1+\epsilon_2$，得 $c_\lambda=(\lambda,\lambda+2\rho)=12/12=1$。因此左边为 $m(0)$。对每个正根 $\alpha$，只有 $k=1$ 的 $m(k\alpha)$ 非零，因为根系约化且伴随模的非零权恰为根。它们的重数都是一，故右边为
+$$
+2\sum_{\alpha\in R^+}(\alpha,\alpha)=2(2/6+2/3)=2 .
+$$
+所得 $m(0)=2$，与二维 Cartan 子代数正是零权空间相符。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**练习 49.4 的解答。** $C_2$ 的 Weyl 群由独立翻转坐标与交换坐标生成，正好是八个有符号置换。取 $\eta=\omega_2+\rho=3\epsilon_1+2\epsilon_2$。权 $x\epsilon_1+y\epsilon_2$ 的简单根坐标是 $(x,(x+y)/2)$。若 $w\eta$ 的第一坐标为负，则 $w\eta-\rho$ 的第一简单根坐标为负。若第一坐标为正而第二坐标为负，则 $w\eta$ 为 $(3,-2)$ 或 $(2,-3)$，减去 $\rho$ 后第二简单根坐标分别为 $-1$、$-2$，故均无正根分拆。
+
+余下两个元素是恒等变换及交换 $s_1$。恒等变换给 $w\eta-\rho=\epsilon_1+\epsilon_2=\alpha_1+\alpha_2$，有一项取正根 $\epsilon_1+\epsilon_2$ 的分拆，以及一项各取 $\alpha_1,\alpha_2$ 的分拆。交换给 $w\eta-\rho=2\epsilon_2=\alpha_2$，只有单取 $\alpha_2$ 的一种分拆，且 $\varepsilon(s_1)=-1$。因此零权重数为 $2-1=1$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**练习 49.5 的解答。** 张量积的权为两边的权相加，所以其特征标为乘积。乘上 $D$，按定理 49.3 得 $A_{\lambda+\rho}\operatorname{ch}M$。对每个 $w$，用 $\operatorname{ch}M=\sum_\nu m_M(\nu)e^{w\nu}$，因为它在 $W$ 下不变。展开 $A_{\lambda+\rho}$ 并交换两个有限求和，得到右边所述的 $\sum_\nu m_M(\nu)A_{\lambda+\rho+\nu}$。
+
+当 $\lambda=\omega_2$，$\lambda+\rho$ 的坐标为 $(3,2)$。自然模的四个权是 $\epsilon_1,-\epsilon_1,\epsilon_2,-\epsilon_2$，各出现一次。相应平移后的权为 $(4,2),(2,2),(3,3),(3,1)$。中间两个由交换坐标的反射固定，所以其交错和为零。首尾两个是正则支配权，减去 $\rho=(2,1)$ 得到 $\omega_1+\omega_2,\omega_1$。因此约去非零的 $D$ 后，张量积的特征标恰为这两个简单模的特征标之和。简单特征标线性无关，因为在有限个不同最高权中取一个极大者，其首项系数不会被其他项抵消。用第四十八章的完全可约性，得到
+$$
+L(\omega_2)\otimes L(\omega_1)\simeq
+L(\omega_1+\omega_2)\oplus L(\omega_1).
+$$
+两因子的重数均为一，维数核对为 $5\cdot4=16+4$。
+
+</div>
