@@ -160,6 +160,82 @@ e^{A+B}
 $$
 由于 $K$ 的对角元都是零，$e^{A+B}$ 的两个对角元相等，而 $e^Ae^B$ 的两个对角元不等。这不影响命题 3.4：把 $A+B$ 当作一个固定矩阵，它的指数仍然满足时间的接续律。
 
+## 3.6 从趋近单位元的矩阵提取速度
+
+[第二章](02_matrix_lie_groups_and_tangent.md)为平面旋转群直接写出了圆坐标。如果只知道一个矩阵子群在可逆矩阵空间中闭，手上可能既没有定义它的方程，也没有坐标。能观察到的是一串趋近单位元的群元素：如果这些元素各走很短的一步，就可以把同一步走上许多次。矩阵指数的局部逆让我们能在取极限前量出每一步的速度。
+
+以下取 $\mathbb K=\mathbb R$ 或 $\mathbb C$，$n\ge 1$，矩阵空间 $E=M_n(\mathbb K)$ 一律看成实向量空间。记 $I=I_n$，用本章的级数定义 $\exp:E\to\mathrm{GL}_n(\mathbb K)$。前面的行和范数估计及指数的求导、加法公式在复矩阵上也成立：矩阵元素改用复数绝对值，时间 $t$ 仍取实数，证明逐项适用。特别地，$\exp X$ 的逆是 $\exp(-X)$。目标空间 $\mathrm{GL}_n(\mathbb K)$ 由连续行列式的非零条件给出，是 $E$ 的开集。
+
+**命题 3.11（单位元附近的矩阵对数）。** 在 $E$ 中存在 $0$ 的开邻域 $U$，使 $\exp|_U$ 是到 $I$ 的某个开邻域 $W\subseteq\mathrm{GL}_n(\mathbb K)$ 的微分同胚。其逆 $\log:W\to U$ 满足 $\log I=0$，且 $D\log_I=\operatorname{id}_E$。两个微分里的切空间都以环境坐标识别为 $E$。
+
+**证明。** 对 $\|X\|\le R$，$X^k/k!$ 的 $r$ 阶实导数是把 $r$ 个方向矩阵插入不同因子位置所得的和。方向矩阵范数至多为 $1$ 时，每项范数至多为 $R^{k-r}/k!$，而项数为 $k!/(k-r)!$。因此 $k\ge r$ 时，导数的算子范数由 $R^{k-r}/(k-r)!$ 控制，$k<r$ 时该导数为零。每阶导数级数在有界球上一致收敛。对各坐标方向上的线段使用微积分基本定理，逐阶得到和函数的相应导数，所以 $\exp$ 光滑。常数项为 $I$，一次项为 $X$，故 $D\exp_0=\operatorname{id}_E$。
+
+这里调用《数学分析》第十二章定理 12.2 的有限维逆函数定理。实欧氏开集间的 $C^1$ 映射在某点的微分可逆时，在该点附近有 $C^1$ 局部逆。逆的微分是在对应原像处对原微分取逆。若原映射光滑，矩阵求逆的光滑性与这个公式逐阶给出光滑的局部逆。此处输入和输出的维数都是 $\dim_{\mathbb R} E$，且在 $0$ 处的微分可逆，因此得到所述局部逆和它在 $I$ 处的微分。
+
+**引理 3.12（短步的整数幂极限）。** 设 $H\le\mathrm{GL}_n(\mathbb K)$ 在 $\mathrm{GL}_n(\mathbb K)$ 中相对闭。若 $Z_j\in E$ 满足 $\exp Z_j\in H$，且存在正实数 $\lambda_j\to+\infty$ 使 $\lambda_j Z_j\to X\in E$，则对每个 $t\in\mathbb R$ 有 $\exp(tX)\in H$。
+
+**证明。** 固定 $t$，令 $m_j=\lfloor t\lambda_j\rfloor\in\mathbb Z$。因为 $|m_j/\lambda_j-t|\le 1/\lambda_j$，所以
+$$
+m_j Z_j=\frac{m_j}{\lambda_j}\,(\lambda_j Z_j)\longrightarrow tX.
+$$
+对同一个矩阵使用命题 3.4 的加法公式，再使用逆元公式，得 $(\exp Z_j)^{m_j}=\exp(m_j Z_j)$，包括 $m_j$ 为负数或零的情形。每个整数幂都在 $H$ 中，而连续性给出极限 $\exp(tX)$。这个极限仍可逆，正是相对闭性可以使用的地方。
+
+## 3.7 闭性怎样产生子群坐标
+
+对相对闭子群 $H$，先从指数定义一个候选空间
+$$
+\mathfrak h=\{X\in E:\exp(tX)\in H\text{ 对所有 }t\in\mathbb R\}.
+$$
+如果 $\mathfrak h$ 是线性空间，就可以在环境矩阵空间选一个线性补空间，沿这两个方向分别取指数。引理 3.12 将用来排除补空间方向中任意接近单位元的子群元素。
+
+**定理 3.13（矩阵闭子群定理）。** 设 $\mathbb K=\mathbb R$ 或 $\mathbb C$，$n\ge1$，$H\le\mathrm{GL}_n(\mathbb K)$。则 $H$ 是取相对拓扑的实嵌入李子群，当且仅当 $H$ 在 $\mathrm{GL}_n(\mathbb K)$ 中闭。此时单位元切空间 $T_IH$ 在 $E$ 中恰为上式的 $\mathfrak h$，它在矩阵交换子 $[X,Y]=XY-YX$ 下闭合。
+
+**证明。** 先设 $H$ 相对闭。零矩阵属于 $\mathfrak h$。若 $X\in\mathfrak h$ 且 $c\in\mathbb R$，$\exp(t(cX))=\exp((tc)X)\in H$，故 $cX\in\mathfrak h$。要检验加法，取 $X,Y\in\mathfrak h$，对充分小的实 $s$ 定义
+$$
+Z(s)=\log\bigl(\exp(sX)\exp(sY)\bigr).
+$$
+乘积在 $s=0$ 处为 $I$，连续性保证它在足够短的区间内落在命题 3.11 的 $W$。按乘积法则和 $D\log_I=\operatorname{id}_E$，有 $Z(0)=0$、$Z'(0)=X+Y$。因此 $jZ(1/j)\to X+Y$，且对充分大的正整数 $j$，$\exp Z(1/j)$ 是 $H$ 中两个元素的乘积。以 $\lambda_j=j$ 用引理 3.12，得到 $X+Y\in\mathfrak h$。
+
+对 $g\in H$ 和 $Y\in\mathfrak h$，逐项共轭指数级数给出
+$$
+\exp(t\,gYg^{-1})=g\exp(tY)g^{-1}\in H.
+$$
+所以 $gYg^{-1}\in\mathfrak h$。给定 $X,Y\in\mathfrak h$，取 $g=\exp(sX)$。曲线 $s\mapsto\exp(sX)Y\exp(-sX)$ 留在 $\mathfrak h$ 中，在 $0$ 处的导数由乘积法则算得 $XY-YX$。差商属于 $\mathfrak h$，而有限维环境中的线性子空间闭，故 $[X,Y]\in\mathfrak h$。
+
+选实线性补空间 $V$ 使 $E=\mathfrak h\oplus V$。在 $V$ 中存在 $0$ 的开邻域 $B$，满足
+$$
+Y\in B,\quad\exp Y\in H \quad\Longrightarrow\quad Y=0.
+$$
+若不存在，便可选 $0\ne Y_j\in V$，使 $\|Y_j\|<1/j$ 且 $\exp Y_j\in H$。有限维空间 $V$ 的单位球面紧，故取子列后有 $Y_j/\|Y_j\|\to Y_\infty\in V$，其中 $\|Y_\infty\|=1$。以 $\lambda_j=1/\|Y_j\|$ 用引理 3.12，推出 $Y_\infty\in\mathfrak h$，与 $V\cap\mathfrak h=\{0\}$ 矛盾。若 $V=\{0\}$，取 $B=\{0\}$ 即可。
+
+现在考虑实光滑映射
+$$
+\Phi:\mathfrak h\times V\longrightarrow \mathrm{GL}_n(\mathbb K),
+\qquad (X,Y)\longmapsto\exp X\,\exp Y.
+$$
+它在 $(0,0)$ 处的微分是 $(A,C)\mapsto A+C$，因直和分解而可逆。再用有限维逆函数定理，取 $\mathfrak h$ 与 $V$ 中的开邻域 $U_{\mathfrak h}$ 和 $U_V$，使 $\Phi$ 把 $U_{\mathfrak h}\times U_V$ 微分同胚地送到 $I$ 的一个开邻域 $\Omega$。这里可取 $U_V\subseteq B$：在局部可逆的定义域内缩成开积集，其像仍开。由于 $\exp X\in H$，
+$$
+\Phi(X,Y)\in H
+\quad\Longleftrightarrow\quad \exp Y\in H
+\quad\Longleftrightarrow\quad Y=0
+\qquad(X\in U_{\mathfrak h},\ Y\in U_V).
+$$
+在环境坐标 $\Phi^{-1}$ 中，$H\cap\Omega$ 就是坐标切片 $U_{\mathfrak h}\times\{0\}$。对任意 $g\in H$，环境左平移把 $\Omega$ 光滑地送到 $g\Omega$，把 $H\cap\Omega$ 送到 $H\cap g\Omega$。这些切片坐标覆盖整个 $H$，给出相对拓扑下的嵌入子流形。过渡映射由光滑环境换图限制到切片，再投影到自由坐标，因而光滑。乘法与求逆的值仍在 $H$，在输出的切片坐标中取自由分量即可验证其光滑性。$\Phi$ 在 $(0,0)$ 处将切片的速度 $(A,0)$ 送到 $A$，故 $T_IH=\mathfrak h$。
+
+反过来，设 $H$ 是取相对拓扑的嵌入李子群。在单位元取一张环境坐标，把 $H\cap W_0$ 写成开坐标域中的切片，于是它在环境开邻域 $W_0$ 中闭。记 $\overline H$ 为 $H$ 在 $\mathrm{GL}_n(\mathbb K)$ 中的闭包。连续的乘法与求逆保证 $\overline H$ 仍是子群。因为 $W_0$ 开且 $H\cap W_0$ 在其中闭，有 $W_0\cap\overline H=W_0\cap H$。任取 $a\in\overline H$，开邻域 $aW_0^{-1}$ 与 $H$ 相交。若 $h$ 在交集中，则 $h^{-1}a\in W_0\cap\overline H\subseteq H$，故 $a\in H$。这就证明了相对闭性。
+
+**例题 3.14（行列式等于一的子群）。** 对 $n\ge1$，求实矩阵群 $\mathrm{SL}_n(\mathbb R)=\{A\in\mathrm{GL}_n(\mathbb R):\det A=1\}$ 的单位元切空间，并在单位元附近写出定理 3.13 的补空间坐标。
+
+**解。** 行列式的乘法性和连续性给出子群性质和相对闭性。给定 $X\in M_n(\mathbb R)$，令 $d(t)=\det(\exp(tX))$。由列的多重线性，$\det(I+tX)$ 的一次项是 $t\operatorname{tr}X$：依次将单位矩阵的一列换成 $X$ 的对应列，只留下该列的对角项。链式法则给出 $d'(0)=\operatorname{tr}X$。命题 3.4 给出 $d(t+s)=d(t)d(s)$，从而 $d'(t)=d(t)\operatorname{tr}X$、$d(0)=1$。对 $d(t)e^{-t\operatorname{tr}X}$ 求导可知它恒等于 $1$。于是
+$$
+T_I\mathrm{SL}_n(\mathbb R)
+=\{X\in M_n(\mathbb R):\operatorname{tr}X=0\},
+\qquad \dim_{\mathbb R}\mathrm{SL}_n(\mathbb R)=n^2-1.
+$$
+迹的核在这里是余维一，因为 $\operatorname{tr}I=n$。取补空间 $\mathbb RI$，则 $(X,sI)\mapsto e^Xe^{sI}=e^s e^X$。对足够接近 $I$ 的实可逆矩阵 $A$，由行列式得到 $s=\tfrac1n\log(\det A)$，这里 $\det A>0$，$\log$ 是实对数。第一坐标是命题 3.11 的矩阵对数 $X=\log(e^{-s}A)$。群内元素恰好取 $s=0$。当 $n=1$ 时，群为单点，第一坐标空间为 $\{0\}$。
+
+**反例 3.15（失去闭性的短步）。** 令 $R(\theta)$ 为例题 3.8 的旋转矩阵，考虑 $D=\{R(2\pi q):q\in\mathbb Q\}\le\mathrm{SO}(2)$。旋转角相加保证它是子群。有理数稠密使 $D$ 在 $\mathrm{SO}(2)$ 中稠密，它却不含角度为 $2\pi\sqrt{2}$ 的旋转。若 $\exp(tX)\in D$ 对所有实 $t$ 成立，则这条光滑曲线在 $0$ 处的速度属于 $T_I\mathrm{SO}(2)=\mathbb RJ$，其中 $J=R'(0)$。写 $X=bJ$。若 $b\ne0$，例题 3.8 表明曲线遍历整个 $\mathrm{SO}(2)$，因而只能有 $X=0$。但序列 $R(2\pi/j)$ 对 $j\ge2$ 是非单位的群元素，且趋于 $I$。按定理 3.13 的证明，闭子群若只有零指数方向，单位元在相对拓扑中就会孤立。这个序列给出了闭性在该步的作用。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第三章)
@@ -204,5 +280,23 @@ $$
 \lim_{k\to\infty}\alpha(t/k)^k=e^{tA},
 $$
 其中只取使 $t/k$ 落在曲线定义域内的正整数 $k$。推出 $t\mapsto e^{tA}$ 是 $G$ 中初速度为 $A$ 的唯一在 $0$ 处可微的单参数子群。提示：比较 $\alpha(t/k)$ 与 $e^{(t/k)A}$，在 $k$ 个因子的乘积中逐个替换。
+
+</div>
+
+<div data-mb-exercise="ch03-ex06">
+
+**练习 3.6（保持一个对称双线性型）。** 给定可逆实对称矩阵 $B\in M_n(\mathbb R)$，$n\ge1$。证明 $O(B)=\{A\in\mathrm{GL}_n(\mathbb R):A^{\mathsf T}BA=B\}$ 是相对闭子群，其单位元切空间由 $X^{\mathsf T}B+BX=0$ 刻画。求它的维数。允许 $B$ 对应不定的双线性型。
+
+</div>
+
+<div data-mb-exercise="ch03-ex07">
+
+**练习 3.7（两组约束的交）。** 若 $H_1,H_2$ 都是 $\mathrm{GL}_n(\mathbb R)$ 的相对闭子群，证明 $H_1\cap H_2$ 是嵌入李群且 $T_I(H_1\cap H_2)=T_IH_1\cap T_IH_2$。取 $n=3$、$H_1=O(I_3)$、$H_2=O(\operatorname{diag}(1,1,2))$，描述交群的全部矩阵，并求其切空间。
+
+</div>
+
+<div data-mb-exercise="ch03-ex08">
+
+**练习 3.8（复矩阵中的实方向）。** 对 $n\ge1$，记 $A^*=\overline A^{\mathsf T}$，令 $\mathrm U(n)=\{A\in\mathrm{GL}_n(\mathbb C):A^*A=I_n\}$。证明它是相对闭子群，单位元切空间为 $\{X:X^*+X=0\}$。求该空间的实维数，并判断当 $0\ne X\in T_I\mathrm U(n)$ 时 $\mathrm iX$ 是否仍在同一空间中。
 
 </div>

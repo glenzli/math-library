@@ -278,6 +278,43 @@ $$
 
 </div>
 
+<div data-mb-solution="ch03-ex06-answer" data-mb-for="ch03-ex06">
+
+**练习 3.6 题解。** 若 $A,C\in O(B)$，则 $(AC)^{\mathsf T}B(AC)=C^{\mathsf T}BC=B$。把 $A^{\mathsf T}BA=B$ 左、右乘 $(A^{-1})^{\mathsf T}$ 和 $A^{-1}$，得到 $(A^{-1})^{\mathsf T}BA^{-1}=B$，所以 $O(B)$ 是子群。映射 $A\mapsto A^{\mathsf T}BA$ 连续，相对闭性来自单点 $\{B\}$ 的闭性。
+
+由定理 3.13，$X$ 属于切空间当且仅当 $e^{tX^{\mathsf T}}Be^{tX}=B$ 对每个实 $t$ 成立。对这个等式在零处求导得到 $X^{\mathsf T}B+BX=0$。反过来，若该矩阵为零，则对任意 $t$ 有
+$$
+\frac{d}{dt}\bigl(e^{tX^{\mathsf T}}B e^{tX}\bigr)
+=e^{tX^{\mathsf T}}(X^{\mathsf T}B+BX)e^{tX}=0.
+$$
+取 $t=0$ 得到常值为 $B$，于是 $X$ 在切空间中。因 $B$ 对称且可逆，实线性映射 $X\mapsto BX$ 将该切空间同构到全体反对称实矩阵，中间的条件正是 $(BX)^{\mathsf T}+BX=0$。自由分量对应严格上三角的 $n(n-1)/2$ 个位置，这就是子群的实维数。
+
+</div>
+
+<div data-mb-solution="ch03-ex07-answer" data-mb-for="ch03-ex07">
+
+**练习 3.7 题解。** 两个相对闭子群的交仍是相对闭子群，故定理 3.13 给出它的嵌入结构。同一定理说明，$X$ 属于交群的切空间，当且仅当 $\exp(tX)$ 对所有实 $t$ 同时属于两个群。这恰是 $X$ 同时属于 $T_IH_1$ 与 $T_IH_2$ 的条件。
+
+令 $B=\operatorname{diag}(1,1,2)$。已知 $A^{\mathsf T} A=I_3$ 时，$A^{\mathsf T}BA=B$ 等价于 $BA=AB$。这样的 $A$ 保持 $B$ 的两个特征空间，即前两个坐标张成的平面与第三坐标轴。反过来，保持这两个空间的正交矩阵与 $B$ 交换，因为 $B$ 在每个空间上是标量。故交群为
+$$
+\{\operatorname{diag}(C,\epsilon): C\in O(I_2),\ \epsilon\in\{-1,1\}\}.
+$$
+由练习 3.6，切空间同时满足 $X^{\mathsf T}=-X$ 和 $X^{\mathsf T}B+BX=0$。代入第一式，第二式化为 $BX=XB$，所以 $X$ 按同样的特征空间分块。反对称性迫使最后一块为零，第一块是任意二阶反对称矩阵，故
+$$
+T_I(H_1\cap H_2)=
+\left\{\begin{pmatrix}0&-a&0\\ a&0&0\\0&0&0\end{pmatrix}:a\in\mathbb R\right\}.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex08-answer" data-mb-for="ch03-ex08">
+
+**练习 3.8 题解。** 对任意 $A,C\in\mathrm U(n)$，有 $(AC)^*AC=C^*A^*AC=I_n$，且 $A^{-1}=A^*$ 也属于 $\mathrm U(n)$。映射 $A\mapsto A^*A$ 连续，故 $\mathrm U(n)$ 相对闭。若 $X\in T_I\mathrm U(n)$，按定理 3.13，对所有实 $t$ 都有 $(e^{tX})^*e^{tX}=I_n$。在零处求导得到 $X^*+X=0$。反过来，这个条件给出 $(e^{tX})^*=e^{tX^*}=e^{-tX}$，由指数的逆元公式知 $(e^{tX})^*e^{tX}=I_n$，故 $X$ 属于切空间。
+
+这样的 $X$ 有 $n$ 个纯虚对角元，每个贡献一个实参数。严格上三角的每个元素可任取复数，对应的下三角元素是其共轭的相反数。实维数因此为 $n+2\cdot n(n-1)/2=n^2$。当 $X$ 满足 $X^*=-X$ 时，$(\mathrm iX)^*=-\mathrm iX^*=\mathrm iX$。若 $\mathrm iX$ 也满足反厄米条件，则 $2\mathrm iX=0$。所以对非零 $X$ 而言，乘以 $\mathrm i$ 会离开切空间。
+
+</div>
+
 ## 第四章
 
 <div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
