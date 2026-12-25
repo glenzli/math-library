@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -109,4 +109,12 @@ done
 
 对两个同增广的链映射，令 $u$ 为其差。$u_0$ 沿 $Q_1\to\ker(Q_0\to N)$ 提升。在正次数，递推等式使 $u_n-h_{n-1}d_n^P$ 落入 $\ker d_n^Q$，由此构造链同伦的下一分量。验证还取 $\mathbb{Z}/2$ 集中在次数零、增广为恒等的目标，检查次数零确实非投射且仍可应用比较提升。
 
-第十批完成原索引中的定理 4.4。固定范围为第 34–51 行。累计 22 个来源对象，其中 3 个完整复用 Mathlib，13 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+定理 4.4 的固定范围为第 34–51 行。第十批验收时共登记 22 个来源对象，其中 3 个完整复用 Mathlib，13 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 例 7.1 的循环 Tor 连接
+
+[CyclicTorConnecting.lean](CyclicTorConnecting.lean) 对 $n\ge1$ 固定左循环模 $\mathbb Z/n$ 的两项整数自由分解，并把它与右侧变量的短正合列逐次张量。在两个自由项中，右单位同构把各列识别为原短正合列；各更高项为零，所以得到实际复形的短正合列。
+
+一次循环 $[1]_n$ 提升为中间的 $1$，微分是 $n$，沿左箭头的前像仍为 $1$。Mathlib 的链连接把该前像送入左端的零次同调。通过左分解比较读取实际一次 Tor，再用零次增广读取实际张量 $\mathbb Z\otimes_{\mathbb Z}\mathbb Z/n$。在两端的 $\mathbb Z/n$ 坐标中，连接是恒等。下一张量箭头为零，所以此处正合。改换分解方向的符号由第 7.4 节总复形的两个具体增广给出，两侧模数均为 $n$ 时分别得到 $[1]_n$ 和 $[-1]_n$。
+
+固定来源为第 89–96 行。累计 23 个来源对象，其中 3 个完整复用 Mathlib，14 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
