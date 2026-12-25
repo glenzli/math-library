@@ -4,11 +4,11 @@
 
 | 章节 | 完整复用 Mathlib | 完整匹配且用到新证明 | 部分匹配 | 待匹配 |
 | --- | ---: | ---: | ---: | ---: |
-| 1 有限概率空间与条件概率 | 3 | 8 | 2 | 2 |
+| 1 有限概率空间与条件概率 | 3 | 12 | 0 | 0 |
 | 2 随机变量、期望与方差 | 7 | 3 | 3 | 5 |
-| 合计 | 10 | 11 | 5 | 7 |
+| 合计 | 10 | 15 | 3 | 5 |
 
-第一章五道题和第二章练习 2.3、2.5 的配对题解已完整匹配。第二章 2.1、2.2、2.4 的配对题解仍待形式化。正文的主命题与同一登记对象内的反例一起计入状态。命题 2.4、2.5 和 2.6 的主结论已对应，附带的反例或边界变体仍待核验。 [题解](../../../books/probability-and-statistics/SOLUTIONS.md)
+第一章 15 个登记对象及其五份配对题解已完整匹配。第二章练习 2.3、2.5 的配对题解也已完整匹配。第二章 2.1、2.2、2.4 的配对题解仍待形式化。正文的主命题与同一登记对象内的反例一起计入状态。命题 2.4、2.5 和 2.6 的主结论已对应，附带的反例或边界变体仍待核验。 [题解](../../../books/probability-and-statistics/SOLUTIONS.md)
 
 ## Lean 模块
 
@@ -17,12 +17,15 @@
 - 练习 1.1 构造按点号赋权的六点概率空间，并核对事件的交、并、补和等权计数给出的不同结果。练习 1.2 在一至六十的实际均匀样本上，逐点检查三事件的容斥系数，以同一组交集计数得到至少满足一项及恰满足一项的概率。练习 1.5 保留非空的零质量单点，区分互斥和独立以及两种条件概率的定义域，第 (3) 问复用已有补事件判据。 [FiniteEventExamples.lean](FiniteEventExamples.lean)
 - 练习 1.3 的样本是顺序选择剩余球的三个秩。五球中任意不同球的有序三元组恰有一个对应记录，每一步的秩在剩余范围内等概率。按剩余颜色数量计算转移概率，通过乘法公式与互斥顺序事件得到所需分数，给定恰有两红时第二次蓝的概率是 `1/3`。 [OrderedUrnDraws.lean](OrderedUrnDraws.lean)
 - 练习 1.4 以车间标签与缺陷标志构成六格分布，证明单格质量、产量边缘和条件缺陷率后，套用全概率与 Bayes 公式。缺陷总概率为 `1/25`，后验依次为 `1/4`、`1/3`、`5/12`。三率为零时，缺陷观测的严格正分母条件失败。 [WorkshopBayes.lean](WorkshopBayes.lean)
+- 定义 1.2 使用部分条件比值。正质量观测的比值与 Mathlib 条件测度及事件子空间的测度一致，子空间点权非负且总和为一。零质量观测的分子为零，部分比值无定义。例 1.3 末尾的一般性论断也已验证，包括正质量互斥事件不独立、零质量事件独立和分母严格正时的条件判据。 [EventConditioning.lean](EventConditioning.lean)
+- 例 1.1 将三个球的均匀排列投影到六个不同球的有序对。两种红球边缘均为 `2/3`，交概率为 `1/3`，并概率为一。例 1.3 的放回模型是两次球号均匀律的乘积，九对含对角线，交概率为 `4/9`。两种模型的边缘相同，给定第一球红后的第二球红概率分别为 `1/2` 和 `2/3`。 [UrnReplacement.lean](UrnReplacement.lean)
+- 例 1.2 从四十件编号零件均匀抽一件。甲盒三十件有三件划痕，乙盒十件有两件划痕。全概率与直接计数均给划痕概率 `1/8`，Bayes 与直接计数均给甲、乙后验 `3/5`、`2/5`。乙盒后验较其先验上升，甲盒仍更可能。 [ScratchBayes.lean](ScratchBayes.lean)
 
-第一章正文的例 1.1、1.2 和例 1.3 等仍按原索引证据等级记录。第二章练习 2.1、2.2 的有限算例已经复算，其具体 Lean 模型待证明。 [第 1 章](../../../books/probability-and-statistics/01_finite_probability_and_conditioning.md) · [第 2 章](../../../books/probability-and-statistics/02_random_variables_and_moments.md)
+第二章练习 2.1、2.2 的有限算例已经复算，其具体 Lean 模型待证明。 [第 1 章](../../../books/probability-and-statistics/01_finite_probability_and_conditioning.md) · [第 2 章](../../../books/probability-and-statistics/02_random_variables_and_moments.md)
 
 ## 验证
 
-工程使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。本批三个新模块用固定环境在临时目录编译，来源重放逐一核验本索引中 133 个不同声明的 `#check` 和 `#print axioms`。声明所用公理均在 `propext`、`Classical.choice` 和 `Quot.sound` 内。题解所处的 `SOLUTIONS.md` 自教材登记后有更新，来源与题解哈希据固定修订的实际字节和原有标识核验。
+工程使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。本批三个新模块用固定环境在临时目录编译，来源重放逐一核验本索引中 183 个不同声明的 `#check` 和 `#print axioms`。声明所用公理均在 `propext`、`Classical.choice` 和 `Quot.sound` 内。题解所处的 `SOLUTIONS.md` 自教材登记后有更新，来源与题解哈希据固定修订的实际字节和原有标识核验。
 
 在 `formalization` 目录运行以下目标可复核本批。 [工程验证说明](../../README.md)
 
@@ -32,6 +35,9 @@ lake build \
   MathLibrary.Probability.FiniteMoments \
   MathLibrary.Probability.FiniteEventExamples \
   MathLibrary.Probability.OrderedUrnDraws \
-  MathLibrary.Probability.WorkshopBayes
+  MathLibrary.Probability.WorkshopBayes \
+  MathLibrary.Probability.EventConditioning \
+  MathLibrary.Probability.UrnReplacement \
+  MathLibrary.Probability.ScratchBayes
 python3 verify_sources.py --index MathLibrary/Probability/SOURCE_INDEX.jsonl
 ```
