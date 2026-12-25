@@ -204,6 +204,11 @@
       "title": "第三十八章　两端都对了，中途还剩多少噪声"
     },
     {
+      "id": "finite-horizon-diffusion-control-and-hjb-verification",
+      "file": "39_finite_horizon_diffusion_control_and_hjb_verification.md",
+      "title": "第三十九章　环境持续波动时，怎样核验连续反馈最优"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
