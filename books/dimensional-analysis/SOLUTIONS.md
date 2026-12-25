@@ -1545,3 +1545,99 @@ $$
 负的变换修正要求对余累计取反后作为正累计使用；若原余量 $U-x^3$ 单调不减，符号方向就不符合这一充分条件。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$t=(y/5)^{1/3}$，$\alpha=3,\beta=1,a=6$。因此 $F^{-1}(y)=t[1-2/t+o(1/t)]=(y/5)^{1/3}-2+o(1)$。原尺度的绝对次项为常数 $-2$，相对次项为 $-2/t$；余项的绝对误差趋零，相对误差为 $o(t^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$F^{-1}(y)=\sqrt{y-4}$ 对 $y>4$。置 $t=\sqrt y$，二项式展开给
+$$
+ \sqrt{y-4}=t(1-4/t^2)^{1/2}=t-2/t+O(t^{-3}).
+$$
+原相对展开为 $F(x)=x^2(1+4x^{-2})$，即 $a=4,\beta=2,\alpha=2$。式 (28.2) 的绝对修正为 $-(4/2)t^{1-2}=-2/t$，与直接计算一致，且确实趋零。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+直接计算 $V^3=t^3-t+1/(3t)-1/(27t^3)$，再加 $V=t-1/(3t)$，得 $F(V)=V^3+V=t^3-1/(27t^3)$。除以 $y=t^3$，得到 $F(V)/y=1-1/(27t^6)$。由于 $\beta=2$，这比 $t^{-2}$ 小，(28.4) 保证 $V-G(y)=o(t^{-1})$，即候选有正确的逆尺度第二项。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+$\alpha=-1,\beta=1,\gamma=2,\delta=1,c=2,d=4,a=3,b=-2$。相对修正指数竞争为一和二，较小的是一，系数 $\alpha b=2$。复合为
+$$
+ F(H(x))=\frac12x^{-2}(1+2x^{-1}+o(x^{-1}))
+            =\frac12x^{-2}+x^{-3}+o(x^{-3}).
+$$
+外层修正相对阶为 $x^{-2}$，而来自内层的未知 $o(x^{-1})$ 可能大于它，如 $x^{-3/2}$。故不能唯一确定绝对 $x^{-4}$ 的系数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+新增项 $z^{-\eta}=o(1)$，所以 $F_\eta(z)=z^{1/2}(1-\tfrac12 z^{-1/2}+o(z^{-1/2}))$ 的原二项展开不变。复合精确为
+$$
+ F_\eta(x^2+x)=x-\frac1{8x}+O(x^{-2})+
+                       (x^2+x)^{-\eta}.
+$$
+最后项等价于 $x^{-2\eta}$。若 $0<\eta<1/2$，它比 $1/x$ 大，故复合为 $x+x^{-2\eta}+o(x^{-2\eta})$；若 $\eta>1/2$，则为 $x-1/(8x)+o(x^{-1})$。这两种不同次项都符合原来两项信息。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\alpha=2,\gamma=-1,b=0,K=1$，$A=\log(Y/2)$。由 (29.5)，
+$$
+ F^{-1}(y)=\sqrt y\sqrt{Y/2}
+     \left[1+\frac{\log(Y/2)}{2Y}+o(Y^{-1})\right].
+$$
+这里 $x^2/\log x$ 在充分大 $x$ 上严格递增，所用逆函数合法；负的对数幂仍产生正的 $\gamma^2$ 次项。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$\alpha=\gamma=1,b=2,K=1$，因此
+$$
+ u=Y-\log Y+\frac{\log Y-2}{Y}+o(Y^{-1}),\qquad
+ F^{-1}(y)=\frac yY
+       \left[1+\frac{\log Y-2}{Y}+o(Y^{-1})\right].
+$$
+其中 $-2/Y$ 是原函数常数二的相对修正带入反演后的贡献，而正的 $\log Y/Y$ 是重新计算对数因子的贡献。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+令 $u=\log x$、$t=\sqrt y/2$，方程为 $u^2+6u=t^2$，充分大正根为 $u=-3+\sqrt{9+t^2}=t-3+O(t^{-1})$。所以精确逆函数为 $\exp(-3+\sqrt{9+y/4})$，其与 $e^t$ 之比趋 $e^{-3}$。这正是 (29.7) 中 $p=2,\beta=1,a=6$ 给的临界常数 $e^{-a/p}=e^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+置 $v=\sqrt{\log x}$，有 $v^2+v=y$，正根为 $v=(\sqrt{1+4y}-1)/2$。于是
+$$
+ \log F^{-1}(y)=v^2
+ =y+\frac12-\sqrt{y+1/4}
+ =y-\sqrt y+\frac12+O(y^{-1/2}).
+$$
+因此比值等于 $\exp(-\sqrt y+1/2+O(y^{-1/2}))$，趋于零。这例中的原相对修正仅为 $(\log x)^{-1/2}$，但逆尺度的对数偏差发散为 $-\sqrt y$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+原式为 $F(x)=\log x[1+(\log x)^{-\eta}]$，因 $\eta>\beta$，有 $(\log x)^{-\eta}=o((\log x)^{-\beta})$，以题给 $\beta$ 表达确实是 $a=0$。但使用真正的 $\eta$ 作为指数并取 $p=1,a=1$，(29.7) 给 $\log G(y)=y-y^{1-\eta}+o(y^{1-\eta})$，故 $G(y)/e^y\to0$。只知道 $u-t=o(t^{1-\beta})$ 不能推出 $u-t\to0$，因此不能推出逆尺度的相对误差趋零。
+
+</div>

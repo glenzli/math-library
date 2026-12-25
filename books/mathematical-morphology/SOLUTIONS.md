@@ -2061,3 +2061,85 @@ $$
 这描述了差位移相对于整个差体范数的集中性，而非统一的欧氏距离概率。
 
 </div>
+
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+下端为零，上端为 $u(x)=2x$ 对 $0\le x\le1$、$2(2-x)$ 对 $1\le x\le2$，故截弦宽即此上端。居中后顶点为 $(0,0),(1,1),(2,0),(1,-1)$，是菱形。原三角面积为 $2$，新菱形两对角线长二，面积仍为 $2$。原周长为 $2+2\sqrt5$，新周长为 $4\sqrt2$，严格小于原周长（$2\sqrt2<1+\sqrt5$）。中点不为常数，符合严格等号判据。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+在横坐标 $|x|\le R$ 处，圆盘截弦为 $[-\sqrt{R^2-x^2},\sqrt{R^2-x^2}]$。因 $K\subset B_R$，原截弦长 $w(x)\le2\sqrt{R^2-x^2}$，故居中区间中每个 $y$ 满足 $|y|\le w(x)/2\le\sqrt{R^2-x^2}$，即 $x^2+y^2\le R^2$。因此像仍在圆盘中。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+每条竖截弦宽二、中点三，故新矩形为 $[-1,1]\times[-1,1]$。前后周长均为 $8$、直径均为 $2\sqrt2$，因二者仅相差整体垂向平移 $(0,-3)$。这表明周长等号只迫使截弦中点为常数，而不必等于零。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+精确差为 $2L(\sqrt{1+\eta^2}-1)$。当 $\eta\to0$，用 $\sqrt{1+\eta^2}=1+\eta^2/2+O(\eta^4)$，得到 $P(K)-P(S_nK)=L\eta^2+O(\eta^4)$。正的二阶系数反映小剪切对周长的领先影响，没有线性项。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+两个区间每个长一，总长度为二，居中成 $[-1,1]$。若误从最上端 $u=3$ 减最下端 $l=-3$ 得宽六，则会变成 $[-3,3]$，把原空缺也计成实体。凸体截面为一个区间，才保证端点差就是截面长度；不连通截面若要定义一般 Steiner 对称化，必须用该集合的实际线测度而非端点差，也不能直接使用本章的端点凸凹性质证明周长公式。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+$w=2r,m(x)=\eta x+m_0$，由 (47.1)
+$$
+ \mathcal D=2r\int_0^L(\eta x+m_0)^2dx
+ =2r\left(\frac{\eta^2L^3}{3}+\eta m_0L^2+m_0^2L\right).
+$$
+若 $\eta=0,m_0\ne0$，差为 $2rLm_0^2=|K|m_0^2>0$。原周长与居中后的相同，因为这里只发生整体平移，而惯量相对固定原点确实下降。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+圆盘沿垂直于轴的 $n$ 方向的所有非退化截弦中点坐标恒为 $c\cdot n$；对称化保留它在轴上的圆心分量，于是像圆心为 $c-(c\cdot n)n$，半径仍为 $r$。由 (47.1)，$\mathcal D=\pi r^2(c\cdot n)^2$。若 $c\ne0$，在 $n=\pm c/|c|$ 时最大，且一次就把圆盘移到原点；若 $c=0$，任何方向的下降都为零。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+取非正方形中心矩形 $[-2,2]\times[-1,1]$，其垂直截弦始终为 $[-1,1]$，所以垂向对称化不改变它。矩形并非关于所有经过原点的直线均对称；例如斜率一的轴反射会互换横纵尺寸，产生不同的矩形。因此在对应方向上 $\mathcal D>0$，于是 $d(K)>0$。始终使用已经对称的垂直方向使 $\mathcal D=0<d(K)/2$，违反适应选择条件。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+由 (47.4) 得
+$$
+ \sum_{j=0}^{N-1}d(K_j)
+ \le2\sum_{j=0}^{N-1}[I(K_j)-I(K_{j+1})]
+ =2[I(K_0)-I(K_N)]\le2I(K_0).
+$$
+非负部分和有界，令 $N\to\infty$ 得累计界。仅从非负序列累积可和不能推出它单调下降。前 $N$ 步的最小值至多为平均值，所以 $\min_{0\le j<N}d(K_j)\le2I(K_0)/N$。这不是每一步分别的同阶收敛率。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+当 $|K|=|B_r|$，有 $|K\setminus B_r|=|B_r\setminus K|$。加减相同面积乘 $r^2$，得到
+$$
+ I(K)-I(B_r)=
+ \int_{K\setminus B_r}(|p|^2-r^2)dp+
+ \int_{B_r\setminus K}(r^2-|p|^2)dp .
+$$
+两个被积函数均非负，且除零面积圆周外严格正。所以取等迫使两集合的对称差二维面积为零。对于有非空内部的紧凸体，集合是其内部的闭包（取任意内部点与边界点的凸组合逼近边界）；若两闭凸体有不同点，闭性与此性质保证一方在另一方外有一小块非空开集，导致正面积差，矛盾。因此等号严格强制 $K=B_r$。
+
+</div>

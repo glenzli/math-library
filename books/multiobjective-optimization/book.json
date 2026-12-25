@@ -139,6 +139,16 @@
       "title": "第二十五章　幂效用的权重越来越偏向小分量，会走到哪一个分层最优点"
     },
     {
+      "id": "majorization-lorenz-order-and-symmetric-concave-welfare",
+      "file": "26_majorization_lorenz_order_and_symmetric_concave_welfare.md",
+      "title": "第二十六章　分配总量相同时，怎样判断一种分配比另一种更均衡"
+    },
+    {
+      "id": "generalized-lorenz-efficiency-and-ordered-sum-linear-programs",
+      "file": "27_generalized_lorenz_efficiency_and_ordered_sum_linear_programs.md",
+      "title": "第二十七章　总量不固定时，怎样寻找 Lorenz 有效前沿并用线性规划计算它"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

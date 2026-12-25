@@ -32,6 +32,9 @@
 24. [对一个状态做粗粒化，局部信息究竟丢在哪里](24_sld_channel_information_loss_and_equality.md)
 25. [混合结果看起来一样，制备标签里可能还藏着多少信息](25_flagged_state_mixtures_and_sld_variance_loss.md)
 
+26. [第二十六章　密度矩阵已经有零特征值，还能否定义局部可测信息](26_rank_deficient_state_tangents_and_regular_sld_information.md)
+27. [第二十七章　状态只发生二阶秩变化，为什么 Bures 距离仍能在一阶长度尺度上读到它](27_bures_second_order_metric_and_rank_creation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -45,3 +48,5 @@
 第二十章在最优幅度球面上构造任意有限维的恒速角测地线并区分弦长与路径长度；第二十一章由矩形幅度重叠界证明 Kraus 映射的根保真度单调性及可恢复的等号条件。
 
 第二十四章把粗粒化的 SLD 局部信息损失拆成两项并给取等判据；第二十五章分开计算制备比例、各分支和忘掉标签后保留下来的信息。
+
+第二十六章刻画秩亏密度矩阵的双侧切向量及实现曲线，证明 SLD 解的核块自由和常规 Fisher 信息最优性；第二十七章对固定正定支撑块作二阶平方根展开，分离局部 Bures 距离的 SLD 度量与新增秩修正项。

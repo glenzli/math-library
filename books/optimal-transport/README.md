@@ -34,6 +34,9 @@
 26. [只给开始和结束的分布，怎样最少改动一整条随机演化](26_finite_schrodinger_bridge_entropy_chain_rule.md)
 27. [端点只乘两份权重，中间每一步怎样重新分配概率](27_bridge_forward_backward_messages_and_markov_dynamics.md)
 
+28. [第二十八章　不断交替归一两个边际，为什么在严格正的核上会有几何收敛速度](28_positive_kernel_projective_contraction_and_sinkhorn_rates.md)
+29. [第二十九章　不知道精确端点权时，怎样凭两轮迭代给出整个最优桥的误差证书](29_projective_residual_certificates_for_entropic_bridges.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第二十二章沿正则位移测地线用行列式计算熵的曲率，并推出自由能的强凸性；第二十三章从相对熵的切向下界统一导出正则类的 HWI、对数 Sobolev 与输运熵界。
 
 第二十六章将有限 Schrödinger 桥精确降为端点相对熵耦合；第二十七章用前后向消息恢复中间分布、Markov 转移与动态熵账。
+
+第二十八章由概率似然比和严格正核交叉比证明 Hilbert 射影收缩、Sinkhorn 唯一射影固定点及几何速度；第二十九章把相邻校准权的后验残差转成端点耦合、路径律、全部中间边际和条件转移的 TV 与相对熵误差证书。

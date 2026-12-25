@@ -149,6 +149,16 @@
       "title": "第二十七章　端点只乘两份权重，中间每一步怎样重新分配概率"
     },
     {
+      "id": "positive-kernel-projective-contraction-and-sinkhorn-rates",
+      "file": "28_positive_kernel_projective_contraction_and_sinkhorn_rates.md",
+      "title": "第二十八章　不断交替归一两个边际，为什么在严格正的核上会有几何收敛速度"
+    },
+    {
+      "id": "projective-residual-certificates-for-entropic-bridges",
+      "file": "29_projective_residual_certificates_for_entropic_bridges.md",
+      "title": "第二十九章　不知道精确端点权时，怎样凭两轮迭代给出整个最优桥的误差证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

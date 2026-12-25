@@ -159,6 +159,16 @@
       "title": "第二十九章　没有外力，为什么耦合模态也能产生对数"
     },
     {
+      "id": "harmonic-step-systems-weighted-product-stability",
+      "file": "30_harmonic_step_systems_weighted_product_stability.md",
+      "title": "第三十章　每一步的矩阵余项很小，为什么逐模态除去主幂次后仍可能变大"
+    },
+    {
+      "id": "summable-remainders-and-asymptotic-modal-bases",
+      "file": "31_summable_remainders_and_asymptotic_modal_bases.md",
+      "title": "第三十一章　逐坐标归一不能同时收敛时，怎样仍构造全部独立的幂律模态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

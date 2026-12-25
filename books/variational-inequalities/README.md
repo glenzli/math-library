@@ -35,6 +35,9 @@
 26. [把连续的迟滞阈值换成有限档，为什么误差不必随转折次数涨](26_stop_threshold_lipschitz_and_transport_discretization.md)
 27. [只看一次加载不够，有限次嵌套反转能把阈值谱看清多少](27_nested_reversals_and_exact_stop_spectrum_observability.md)
 
+28. [第二十八章　一次增量能量最小化为何等于在另一把尺上作凸投影](28_rate_independent_incremental_minimization_and_weighted_projection.md)
+29. [第二十九章　什么时候“始终稳定并且能量账守恒”就等价于局部迟滞演化](29_global_stability_energy_balance_and_rate_independence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -50,3 +53,5 @@
 第二十章比较两套追赶投影网格，证明移动凸约束下的扫掠过程及一致误差界；第二十一章计算标量 play、stop 的剪裁、储能和稳定回线功。
 
 第二十六章以阈值的统一 Lipschitz 界控制 stop 谱离散化；第二十七章用有限嵌套反转构造阈值试验，从而辨认全历史输出距离。
+
+第二十八章把各向异性二次储能和支撑函数耗散的增量最小化精确改写为对偶加权投影，并给出含附加二次项的离散功平衡；第二十九章证明凸储能绝对连续模型的全局稳定及耗散能量账与局部法向演化等价，并用度量变换和时间重参数建立速率无关性。

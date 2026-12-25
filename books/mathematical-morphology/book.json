@@ -239,6 +239,16 @@
       "title": "第四十五章　两张凸轮廓越推越远，整个重叠函数怎样限制差体的最大面积"
     },
     {
+      "id": "steiner-symmetrization-convex-slices-and-perimeter",
+      "file": "46_steiner_symmetrization_convex_slices_and_perimeter.md",
+      "title": "第四十六章　把平行截弦逐条居中，为什么面积不变而周长和直径都不会增加"
+    },
+    {
+      "id": "steiner-moment-descent-and-adaptive-disk-convergence",
+      "file": "47_steiner_moment_descent_and_adaptive_disk_convergence.md",
+      "title": "第四十七章　每次挑一个仍偏离对称的方向，为什么凸体最终能被压成圆盘"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

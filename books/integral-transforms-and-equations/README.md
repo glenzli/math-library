@@ -48,6 +48,9 @@
 34. [用一个走走停停的时钟，怎样解释分数阶衰减](34_inverse_stable_clock_and_laplace_mixture.md)
 35. [分数热核守恒，但为什么不能把两段时间各自扩散再相接](35_fractional_heat_kernel_mass_scaling_and_memory.md)
 
+36. [第三十六章　每一层都是平滑高斯，为什么分数热核的中心仍可能无穷大](36_inverse_clock_small_times_and_fractional_heat_singularities.md)
+37. [第三十七章　分数热算子究竟能把 Lp 函数提高到什么空间](37_fractional_heat_lp_smoothing_and_endpoint_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -81,3 +84,5 @@
 第三十二章由割线 Stieltjes 表示证明 Mittag–Leffler 正混合、完全单调及导数尾项；第三十三章推出正 Volterra 预解核、强迫响应、精确幅度界及有限输入偏离的长时间渐近。
 
 第三十四章构造逆稳定时钟并推导其概率变换；第三十五章用该时钟混合普通热核，核对分数扩散的守恒、尺度和非半群性。
+
+第三十六章从稳定正跳的小运行时间跨越概率求逆时钟的精确负矩和分数热核的维数相关中心奇性；第三十七章区分核可积性、亚临界 Young 估计、临界弱型与内部强型及不可逾越的强范数端点。

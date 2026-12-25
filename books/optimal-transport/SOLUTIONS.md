@@ -1483,3 +1483,76 @@ $$
 **27.5** 取 $g=1$ 时所有 $g_j=1$，所以 $P_j^*=P_j$。取 $f=\mu/r_0$ 则 $m_0=\mu$，末边际正是指定的前推分布。这个可行的端点缩放由 (26.3) 及其反向认证即为最优；也可直接按起点作熵链式分解，在保留参考条件未来时，其余熵为零。总代价为 $\mathrm{KL}(\mu\|r_0)$。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+逐项比为 $(2,3,1)$，因此距离 $\log3-\log1=\log3$。$y$ 乘十会使所有比值除十，最大最小对数同时减去 $\log10$，差不变。逐项除法 $r/x,r/y$ 的比值恰是 $y/x$，对数差向量变号而振幅不变，故等距。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+似然比为 $(3,1/3)$，最大与最小之比 $\Theta=9$。TV 为 $\tfrac12(|3/4-1/4|+|1/4-3/4|)=1/2$，而 (28.3) 右端为 $(3-1)/(3+1)=1/2$，确实取等号。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+该矩阵的最大交叉比是 $(4\cdot4)/(1\cdot1)=16$。故 $\tau(K)=(4-1)/(4+1)=3/5$，$q=9/25$。若乘正行权、列权，任意交叉比的分子分母含完全相同的行列因子，各自消去，故 $\Theta$ 及两个由它决定的常数均不变。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+设 $c=\sum_j s_jv_j^{(0)}>0$，则 $(Kv^{(0)})_i=r_ic$，$u_i=\mu_i/(r_ic)$。所以 $(K^\mathsf T u)_j=s_j\sum_i r_i u_i=s_j/c$，列更新 $v_j^{(1)}=c\nu_j/s_j$，与初始权无关（只留尺度 $c$）。再计算行更新时，$\sum_j s_jv_j^{(1)}=c$，故原 $u$ 已与此列权相配。耦合 $\pi_{ij}=u_ir_is_jv_j^{(1)}=\mu_i\nu_j$，是独立乘积表。所有初始向量经一次完整更新便达到唯一射影类。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由 (28.9)，充分要求 $(9/10)^n\le10^{-2}$。取对数（分母 $\log(9/10)<0$），得 $n\ge\log(10^{-2})/\log(9/10)$，右侧约 $43.71$，故取 $44$。这是由所给收缩界认证的充分次数，并不意味着每个具体矩阵都必须迭代这么多轮。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\Delta\le(3/100)/(1-1/4)=1/25=0.04$。由 (29.5) 和 $\tanh x\le x$，
+$$
+ \|\nu^v-\nu\|_1\le2\tanh(\Delta/2)\le\Delta\le1/25 .
+$$
+因此只用一轮射影残差即得列和误差的充分界。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+由 $\Delta\le2\varepsilon$，(29.3) 给 $\|\pi^v-\pi^*\|_{\rm TV}\le\tanh(\Delta/2)\le\varepsilon$。由 (29.4)，两方向相对熵的和至多 $2\Delta\tanh(\Delta/2)\le\Delta^2\le4\varepsilon^2$。这些都是归一化概率律的误差界，不意味着列边际已经精确满足。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+令两端均恒取零，中间状态为 $0$ 或 $1$。第一路径律集中在 $(0,0,0)$，第二路径律集中在 $(0,1,0)$。二者的端点律完全相同，TV 距离零，但整条路径 TV 距离为一。此处给定端点的中间条件律不同，因此端点差异不能控制路径差异。(29.6) 的关键正是两桥保留同一参考条件路径律；不能删除这一假设。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+三步收缩常数乘积至多 $(1/2)^3=1/8$；(29.8) 给完整更新收缩因子上界为 $1/64$。因此
+$$
+ \Delta\le\frac{1/100}{1-1/64}=\frac{64}{6300}=\frac{16}{1575}.
+$$
+这可以直接用于端点及整条路径的后验误差估计。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+所有时刻边际的 TV 误差由 (29.6)–(29.3) 至多为 $\tanh(\Delta/2)\le1/20$；所有条件一步转移的 TV 误差由 (29.7) 也至多 $1/20$。末端任何事件概率的绝对误差不超过同样的 TV 距离。路径律在给定端点时条件分布完全一样，端点比值只出现一次；取边际不会增加 TV。因此不需把每步条件转移误差简单相加，也不需额外乘路径长度。
+
+</div>

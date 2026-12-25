@@ -1609,3 +1609,102 @@ $$
 若也要求有限链的协方差矩阵收敛，可用第四矩界 $H(Lt)/L^2=O(1)$ 得各二阶乘积一致可积，再由联合分布收敛得出。由该块阵，极限中第一段位移 $Y_{t_1}$ 与第二段 $Y_{t_2}-Y_{t_1}$ 的交叉协方差为零，Gaussian 性使其独立。有限链的相邻段平均内积在练习28.5 中严格为正（至少在均匀初值下立即排除独立），除以 $L$ 后才趋零。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+质心为 $\bar r=vL/2$，故
+$$
+ R_g^2=\frac{|v|^2}{L}\int_0^L(s-L/2)^2ds
+       =|v|^2L^2/12.
+$$
+另一式给 $|v|^2/(2L^2)$ 乘 $\int_0^L\int_0^L(s-v')^2\,ds\,dv'=L^4/6$，结果相同（这里 $v'$ 是积分变量）。平方端距为 $|v|^2L^2$，故直线的比例为 $1/12$，不同于 Gaussian 开链的期望比 $1/6$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$\int_0^1\min(t,v)dv=t-t^2/2$，其对 $t$ 的积分为 $1/3$。将中心化项展开，得到
+$$
+ k_X(t,s)=\min(t,s)-t+t^2/2-s+s^2/2+1/3.
+$$
+对 $t$ 积分，第一项给 $s-s^2/2$，随后 $-t+t^2/2$ 积分为 $-1/3$，余项 $-s+s^2/2+1/3$，总和为零。这与每条中心化路径的均值恰为零一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+对角核 $k_X(t,t)=1/3-t+t^2$，积分为 $1/3-1/2+1/3=1/6$。乘坐标数 $d$ 及方差尺度 $qL$，得 $\mathbb E R_g^2=dqL/6$。在 $t=1/2$ 时核为 $1/3-1/2+1/4=1/12$，故一坐标的实际空间方差为 $qL/12$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+令 $T_N=R_g^2-R_{g,N}^2\ge0$。由独立性，$\mathbb E T_N=(dqL/\pi^2)\sum_{n>N}n^{-2}\le dqL/(\pi^2N)$；$\operatorname{Var}T_N=(2d(qL)^2/\pi^4)\sum_{n>N}n^{-4}\le2d(qL)^2/(3\pi^4N^3)$。两界都由下降正函数的积分比较得到。舍弃的是非负的平方项，所以逐样本误差非负，且方差和均值分别以不同阶趋零。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+$d=3$ 给均值 $qL/2$，方差 $(qL)^2/15$，相对标准差为 $(qL/\sqrt{15})/(qL/2)=2/\sqrt{15}$。更强的是 (30.5) 中给出的 $R_g^2/(qL)$ 的整个分布只依赖 $d$、不依赖 $L$，且其方差为正，因此单靠增长 $L$ 不会使归一化形状统计集中为常数。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由 $\operatorname{Var}(W(t)-W(s))=K_{\rm br}(t,t)+K_{\rm br}(s,s)-2K_{\rm br}(t,s)$，当 $t\ge s$ 时化为 $t-s-(t-s)^2$，对换 $s,t$ 亦然。因此所求总均方为 $dqL\,h(1-h)$、$h=|t-s|$。二次函数在 $h=1/2$ 时最大，值为 $dqL/4$；参数圆周上相隔半圈的两点具有最大的均方距离。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+由 Brownian 核积分减去 $tv$ 的积分，$\int_0^1 K_{\rm br}(t,v)dv=t(1-t)/2$，双积分为 $1/12$。所以
+$$
+ \begin{aligned}
+ k_{\rm br,0}(t,s)
+ &=\min(t,s)-ts-t(1-t)/2-s(1-s)/2+1/12\\
+ &=1/12-|t-s|/2+|t-s|^2/2.
+ \end{aligned}
+$$
+利用 $\min(t,s)=(t+s-|t-s|)/2$ 得后一式。令 $t=0$ 或 $1$，因 $h(1-h)$ 在 $h=s$、$h=1-s$ 的值相同，故两端核值相同。对角处 $h=0$，方差恒为 $1/12$（空间尺度下为 $qL/12$）。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+每个空间坐标有两个方差为 $(2\pi)^{-2}$ 的系数，而标准 Gaussian 平方均值为一。因此第一个频率对期望的贡献是 $2dqL/(4\pi^2)=dqL/(2\pi^2)$，除以总均值 $dqL/12$ 得 $6/\pi^2$。若只保留正弦或余弦一个相位，便会将这一对的期望减半；全部频率同样漏掉一个相位，则总期望也错误减半。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+中心化后 $r(Lt)-\bar r=(t-1/2)a+\sqrt{qL}\,X_{\rm br}(t)$。随机项中心，故平方展开中的交叉项期望为零；确定项积分为 $|a|^2\int_0^1(t-1/2)^2dt=|a|^2/12$，随机项贡献为 $dqL/12$。所以
+$$
+ \mathbb E R_g^2=(|a|^2+dqL)/12.
+$$
+平移不改变回转半径，但非零端点差造成的确定斜率不能由平移消掉。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+共同谱耦合中 $A-C=qL\sum_{i,k}(a_k-c_k)Z_{ik}^2$，均值由两个边缘均值相减为 $dqL/12$。方差为
+$$
+ 2d(qL)^2\sum_{n\ge1}
+ \left[\frac{1}{\pi^2(2n-1)^2}-\frac1{\pi^2(2n)^2}\right]^2.
+$$
+这个收敛正级数可进一步计算。记 $S=\sum_{n\ge1}[(2n-1)^{-2}-(2n)^{-2}]^2$。两个四次幂和相加为 $\pi^4/90$，交叉和使用恒等式
+$$
+ \frac1{(2n-1)^2(2n)^2}
+  =\frac1{(2n-1)^2}+\frac1{(2n)^2}
+   -2\left(\frac1{2n-1}-\frac1{2n}\right)
+$$
+逐项求和得 $\pi^2/6-2\log2$，所以
+$S=\pi^4/90-\pi^2/3+4\log2$。
+所求方差为 $2d(qL)^2 S/\pi^4$。它不是边缘方差之差，因为 $A,C$ 共用 Gaussian 平方，有 $\operatorname{Cov}(A,C)=2d(qL)^2\sum_k a_kc_k$；一般恒等式是 $\operatorname{Var}(A-C)=\operatorname{Var}A+\operatorname{Var}C-2\operatorname{Cov}(A,C)$。
+
+</div>

@@ -1250,3 +1250,75 @@ $-1+4\omega-15\omega^2/4=-(15/4)(\omega-2/5)(\omega-2/3)$。故在题设范围�
 在单位权三点路径上 $L_-f=f$；端点间减项给 $L_+f=2\beta f$。故 $x=f/(1-2\beta)$ 而 $y=f$，两者均为零均值且在各自方程中唯一。用 $L_-$ 近似逆作用以加速解原方程时，可以保留 $A_c$ 的残差并用 (23.3) 估计谱；若直接以 $y$ 为答案，便漏掉了 $(1-2\beta)^{-1}$ 的放大。
 
 </div>
+
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$I-K=\begin{pmatrix}1-a&-b\\-b&1-c\end{pmatrix}$，由二阶对称矩阵的 Sylvester 判据，正定等价于 $1-a>0$ 且 $(1-a)(1-c)-b^2>0$。两个单独的对角条件只说明每条边单独的正性，不能保证行列式正。比如 $a=c=4/5,b=2/5$，则 $K$ 的特征值为 $6/5,2/5$，故非负，但 $I-K$ 有一个负特征值。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+由定理24.1与 (24.5)，行列式比为 $(1-3\beta)(1-\beta)$。$H$ 维数三，$S$ 的谱为 $3\beta,\beta,0$（$\beta>0$）。当 $\beta=1/4$ 时三个 $1-\sigma$ 都正，故正、负、零惯性分别为 $(3,0,0)$；当 $\beta=1/3$ 时为 $(2,0,1)$；当 $\beta=2/5$ 时为 $(2,1,0)$。这些结论均只在 $H$ 上计数，不额外计算原图的常数核。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+$K=a\begin{pmatrix}1&1\\1&1\end{pmatrix}$，特征值为 $2a,0$。因此正定条件为 $2a<1$。重复列产生的零特征值在 $I-K$ 中是单位特征值，不能产生 $A$ 的新零模；只有当 $2a=1$ 时才新增一个临界零方向。列依赖只说明实际减项秩小于列数。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+对 $f=b$，正图逆能量为 $k$；小矩阵为一阶 $K=k$，且 $z=b^\mathsf TL_-^{-1}b=k$。由 (24.7)，真实逆能量等于 $k+k^2/(1-k)=k/(1-k)$。当 $k\to1^-$ 且 $k>0$ 时，真实值与正图值之比 $1/(1-k)$ 发散，说明虽然正图预条件保持正性，接近临界时仍可能明显低估逆能量。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+由 (24.8)，$\delta\le 2\cdot0.005/0.2=0.05$。故 $\lambda_{\max}(K)\le0.92+0.05=0.97<1$，足以证明正定。归一矩阵就是 $I-S$，而 $S$ 的最大特征值与 $K$ 相同，所以其最小特征值至少为 $1-0.97=0.03$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+由 (25.3)，$G_1=L_-^{-1}+L_-^{-1}BB^\mathsf TL_-^{-1}$。第二项半正定，所以 $G_0=L_-^{-1}\preceq G_1$；由定理25.1，$G_1\preceq A^{-1}$。也可在 $S$ 的特征基中验证 $1+\sigma\le1/(1-\sigma)$ 对 $0\le\sigma<1$ 成立。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+根据命题25.2，一次修正因子至多 $\theta^{k+1}\le(1/2)^{k+1}$。要求后者不超过 $1/16=(1/2)^4$，即 $k+1\ge4$，所以判据给最小 $k=3$。若实际 $\theta$ 比 $1/2$ 小，可能更短也足够，但这里只使用已认证上界。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$1-\theta^2\ge1-(3/4)^2=7/16$。故 (25.4) 给 $\|e\|_A^2\in[7,7/(7/16)]=[7,16]$，开平方得到 $\|e\|_A\in[\sqrt7,4]$。这是精确误差的区间包围，不只是某个归一残差的数值。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$S$ 全部特征值为 $24/25,8/25,0$。未补偿时 $1-\sigma^2$ 给三谱 $(49/625,561/625,1)$，条件数 $625/49$。补偿最大谱方向后该特征值改为一，得到 $(1,561/625,1)$，条件数 $625/561$。不能把原来的 $49/625$ 方向仍计作补偿后的最小特征值。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+全部正特征值方向均已选中，定理25.3的剩余最大谱值为零，(25.7) 两侧便完全相等，所以 $G_{k,\mathcal J}=A^{-1}$。$k=0$ 时 (25.8) 给
+$$
+ G_{0,\mathcal J}=L_-^{-1}
+       +L_-^{-1}B
+          \left(\sum_{\sigma_i>0}\frac{v_iv_i^\mathsf T}{1-\sigma_i}\right)
+                        B^\mathsf TL_-^{-1}.
+$$
+若 $\sigma_i=0$，则 $Bv_i=L_-^{1/2}Uv_i=0$，故可把零特征值方向的 $v_iv_i^\mathsf T$ 加进中间和而不改变整体。于是中间和成为 $(I-K)^{-1}$，正是 (24.6)。
+
+</div>

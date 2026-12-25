@@ -159,6 +159,16 @@
       "title": "第二十九章　方向并不独立，为什么半柔性链很长时仍成为 Brownian 随机曲线"
     },
     {
+      "id": "gaussian-open-chain-gyration-neumann-modes",
+      "file": "30_gaussian_open_chain_gyration_neumann_modes.md",
+      "title": "第三十章　端点相距不远，整条 Gaussian 开链的空间范围仍可以很大"
+    },
+    {
+      "id": "gaussian-ring-chain-bridge-periodic-modes",
+      "file": "31_gaussian_ring_chain_bridge_periodic_modes.md",
+      "title": "第三十一章　把理想 Gaussian 链闭合成环，回转半径的谱与涨落怎样改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

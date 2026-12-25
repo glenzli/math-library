@@ -139,6 +139,16 @@
       "title": "第二十五章　绕周期轨道一圈之后，如何用残差证明乘子在单位圆内"
     },
     {
+      "id": "contour-multiplier-counts-and-singular-value-certificates",
+      "file": "26_contour_multiplier_counts_and_singular_value_certificates.md",
+      "title": "第二十六章　知道返回矩阵算得多准，怎样认证落在单位圆内外的乘子个数"
+    },
+    {
+      "id": "riesz-projector-residual-and-invariant-subspace-bounds",
+      "file": "27_riesz_projector_residual_and_invariant_subspace_bounds.md",
+      "title": "第二十七章　已经核准谱簇的重数，怎样认证稳定与不稳定子空间的位置"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

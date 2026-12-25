@@ -1694,3 +1694,82 @@ $$
 余量非负且非增，所以取 $\rho=1/2,L=1$ 用引理 30.1，主项系数为 $ac/(b^2\sqrt\pi)$，代入即得题式。
 
 </div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$A_\mu=\begin{pmatrix}q^{-1}+g&h\\h&q^{-1}+g\end{pmatrix}$，故常向量是特征向量，特征值 $q^{-1}+g+h>0$。所以 $a_\mu=(1,1)^\mathsf T/(q^{-1}+g+h)$，由 (31.3)，
+$$
+ v_\mu(x)=1-\frac{G_\mu(x-z_1)+G_\mu(x-z_2)}{q^{-1}+g+h}.
+$$
+分母中的 $h$ 就是另一点造成的交叉 Green 配对，不能直接删除。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+单点 $z_1$ 的 $A_0$ 为标量 $q^{-1}+G_0(0)$，故 $a_0=C_K=(q^{-1}+G_0(0))^{-1}$。总和为一的测试权只有 $w=1$，所以 (31.7) 也得到同值。长期剩余由 (31.6) 为 $1-G_0(x-z_1)/(q^{-1}+G_0(0))$；将 $z_1=0$ 即恢复 (29.4)。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+沿用习题31.1 令 $\mu=0$，$a_0$ 每项为 $1/(q^{-1}+g+h)$，所以 $C_K=2/(q^{-1}+g+h)$。两个独立单点的容量和是 $2/(q^{-1}+g)$，联合容量不超过该值，因为 $h\ge0$。由命题31.3证明中的 Green 空间极限，点间距离趋无穷时 $h\to0$，故联合容量趋于两单点之和。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+对任意 $i$，取总和一的测试权 $w=e_i$，最小二次型不超过 $q_i^{-1}+G_0(0)$，取倒数得 $C_K\ge(q_i^{-1}+G_0(0))^{-1}$，再对 $i$ 取最大值。另一方面从各坐标方程
+$$
+ 1=(q_i^{-1}+G_0(0))(a_0)_i+\sum_{j\ne i}G_0(z_i-z_j)(a_0)_j
+ \ge (q_i^{-1}+G_0(0))(a_0)_i
+$$
+得到逐项上界，相加即容量上界。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+将所有 $q_i$ 乘 $c>1$，矩阵变成 $A(c)=c^{-1}Q^{-1}+\mathsf G_0\preceq A(1)$。由 (31.7) 最小能量不增，故容量不减。对 $c\downarrow0$，由矩阵恒等式 $A(c)^{-1}=c(Q^{-1}+c\mathsf G_0)^{-1}$，连续求逆给 $C_K(c)/c=\mathbf1^\mathsf T(Q^{-1}+c\mathsf G_0)^{-1}\mathbf1\to\mathbf1^\mathsf TQ\mathbf1=\sum_i q_i$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+若 $\mathbf1^\mathsf T w=0$，公共项 $g_\mu\mathbf1\mathbf1^\mathsf T$ 的二次型为零，故 $w^\mathsf T H_\mu w=w^\mathsf T(Q^{-1}+\mathsf G_\mu)w\ge w^\mathsf TQ^{-1}w$，其中由 (31.4) 知 $\mathsf G_\mu\succeq0$。令 $\mu\downarrow0$，左侧有限收敛到 $w^\mathsf THw$，右侧保持原值，得到所要求的界。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+目标为 $q_1^{-1}s^2+q_2^{-1}(1-s)^2-2d_Rs(1-s)$，其二阶导数为 $2(q_1^{-1}+q_2^{-1}+2d_R)>0$。一阶导数置零得
+$$
+ s=\frac{q_2^{-1}+d_R}{q_1^{-1}+q_2^{-1}+2d_R},\qquad
+ 1-s=\frac{q_1^{-1}+d_R}{q_1^{-1}+q_2^{-1}+2d_R}.
+$$
+两项均正。由定理32.2的点内关系，$b(0)=q_1^{-1}s$、$b(R)=q_2^{-1}(1-s)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$1$ 在 $[0,3]$ 内，故 $b(1)=1/(2q)=1/4$；$5$ 距区间二，由 (32.9)，$b(5)=1/4+2/2=5/4$。一维系数 $2\sqrt\kappa/\sqrt\pi=2/\sqrt\pi$，所以 $S_1(t)\sim t^{-1/2}/(2\sqrt\pi)$，$S_5(t)\sim 5t^{-1/2}/(2\sqrt\pi)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+由 $h=(q^{-1}-R/(2\kappa))/2$，负值条件为 $R>2\kappa/q$。$H$ 只要求在零和方向上正定，而最小化恰在总和一的仿射超平面上，目标可有负最小值。真正的 $A_\mu=g_\mu\mathbf1\mathbf1^\mathsf T+H_\mu$ 在全空间正定。长期主项系数也不是 $h$ 单独出现，而是 $b(x)=h+[D(x)+D(x-R)]/2$，由 (32.9) 在任何 $x$ 上至少为 $1/(2q)>0$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+单点时 $m=1$ 为总和一约束下唯一权向量，$H=q^{-1}$（因 $D(0)=0$），故 $h=q^{-1}$、$b(x)=q^{-1}+D(x-z_1)$。取 $z_1=0$，(32.8) 即一维 $2\sqrt\kappa(q^{-1}+D(x))t^{-1/2}/\sqrt\pi$ 与二维 $4\pi\kappa(q^{-1}+D(x))/\log t$，正是 (30.2)。
+
+</div>

@@ -159,6 +159,16 @@
       "title": "第二十九章　同一格点密度下，简单、体心与面心立方格的 Gaussian 和怎样比较"
     },
     {
+      "id": "theta-area-preserving-variations-and-shell-symmetry",
+      "file": "30_theta_area_preserving_variations_and_shell_symmetry.md",
+      "title": "第三十章　给晶格一个保面积形变，全部 Gaussian 壳层怎样共同产生变分"
+    },
+    {
+      "id": "square-saddle-and-triangular-local-theta-minimum",
+      "file": "31_square_saddle_and_triangular_local_theta_minimum.md",
+      "title": "第三十一章　任意 Gaussian 尺度下，方格为什么是鞍点而三角格是局部极小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

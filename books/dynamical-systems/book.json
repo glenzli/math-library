@@ -184,6 +184,16 @@
       "title": "第三十四章　从稳态随便挑一个时刻，为什么看到的等待会更长"
     },
     {
+      "id": "independent-renewal-towers-and-base-correlations",
+      "file": "35_independent_renewal_towers_and_base_correlations.md",
+      "title": "第三十五章　若每次回返都重新独立抽取等待长度，怎样计算两次站在基底的相关"
+    },
+    {
+      "id": "finite-roof-periodicity-and-renewal-count-variance",
+      "file": "36_finite_roof_periodicity_and_renewal_count_variance.md",
+      "title": "第三十六章　有限回返长度的周期障碍、指数混合与回返次数方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2333,3 +2333,94 @@ $$
 每条桥属于每棵树，因此 $N_S=|S|$ 恒定、方差零。压缩 $K_{SS}$ 半正定且不超过 $I$，迹已经等于 $|S|$，所以其所有特征值都为一，即 $K_{SS}=I$。若 $S$ 是一棵树而原图还有另一条边 $f\notin S$，将 $f$ 加入树会形成一个圈（平行边也可以形成长度二圈）。移除圈中一条原树边即可得到不同生成树，其在 $S$ 中的边数小于 $|S|$，且该树概率严格正。若压缩谱所有参数等于一则 $N_S=|S|$ 恒等，矛盾，所以必有参数严格小于一。
 
 </div>
+
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+有两个单点分量的构形权 $q_1q_2$；选择边且以一号为根的权 $wq_1$，以二号为根的权 $wq_2$。所以 $Z=q_1q_2+w(q_1+q_2)$。矩阵
+$$
+ L+Q=\begin{pmatrix}w+q_1&-w\\-w&w+q_2\end{pmatrix}
+$$
+的行列式正是此值。不存在选边后同时选两个根的合法构形，因为那样同一分量有两个根。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+一号为根的总权为 $q_1q_2+wq_1$，二号为根为 $q_1q_2+wq_2$，边存在的总权为 $w(q_1+q_2)$。除以 $Z$ 得概率分别为 $q_1(q_2+w)/Z,\ q_2(q_1+w)/Z,\ w(q_1+q_2)/Z$。分子相加为 $2[q_1q_2+w(q_1+q_2)]=2Z$，故三概率之和为二，与每个构形的根数加边数恒为二一致。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+唯一森林没有任何边，每个顶点单独成分量且必须为根，所以 $Z=\prod_iq_i=\det Q$。$G_Q=Q^{-1}$，每个根概率 $q_i/q_i=1$，边概率没有可用边。终止核 $G_QQ=I$，游走从哪里开始就在哪里终止，期望时间为 $1/q_i$。这些式子不要求连通性；连通性是在 (50.6) 的单零谱及后续小质量单根极限中使用。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+由逆矩阵公式，
+$$
+ G_Q=\frac1Z\begin{pmatrix}w+q_2&w\\w&w+q_1\end{pmatrix}.
+$$
+从一开始最终在二终止概率为 $q_2(G_Q)_{12}=q_2w/Z$。总生存时间为两处期望占用时间之和，即 $(2w+q_2)/Z$。也可由初始一号位置的第一事件速率 $w+q_1$ 和二号位置的第一事件速率 $w+q_2$ 写出两个线性等待方程，解相同。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+给定无根森林，边权固定，各根选择恰含相同的 $q^k$ 因子，所以所有合法根选择等概率。一共有 $\prod_\ell s_\ell$ 种，各分量独立且在自己的顶点内均匀选择。对无根森林求边缘时，这个计数因子乘入了 $q^k\prod_e w_e$，它依赖分量大小而不仅依赖 $k$。例如分量大小 $(1,3)$ 和 $(2,2)$ 都有两个分量而根选择数分别是三和四，故原模型一般不是所述无根权重。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$L+qI=\begin{pmatrix}q+w&-w\\-w&q+w\end{pmatrix}$，行列式 $q(q+2w)$，因此
+$$
+ K_{\mathcal R}=\frac1{q+2w}\begin{pmatrix}q+w&w\\w&q+w\end{pmatrix}.
+$$
+两点同时为根的概率是行列式 $q/(q+2w)$。直接枚举时总权 $q^2+2qw$，两根构形权 $q^2$，给相同比值。协方差是 $-w^2/(q+2w)^2$，从直接计算联合概率减去两个边缘 $(q+w)/(q+2w)$ 的乘积也得到相同值。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+完全图 $L=w(nI-\mathbf1\mathbf1^T)$，故常数向量特征值零，其正交补特征值 $nw$，重数 $n-1$。令 $\theta=q/(q+nw)$，得到
+$$
+ \mathbb E s^N=s(1-\theta+s\theta)^{n-1},
+ \qquad N\overset{\rm law}=1+\operatorname{Binomial}(n-1,\theta).
+$$
+均值为 $1+(n-1)\theta$，方差 $(n-1)\theta(1-\theta)$。公式亦覆盖 $n=1$ 时 $N=1$ 的退化情况。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+由练习51.1协方差严格为负（因为 $w>0$），所以根指示变量不独立。另一方面两顶点的 Laplace 特征值为 $0,2w$，故根数的概率生成函数为 $s(2w/(q+2w)+sq/(q+2w))$，也就是一个确定等于一的变量加上一个成功概率 $q/(q+2w)$ 的独立 Bernoulli 变量。这个分布表示不指定哪一个实际顶点是确定的根；两点各自仍有概率不成为根。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+路径 Laplace 矩阵为
+$$
+ L=\begin{pmatrix}1&-1&0\\-1&2&-1\\0&-1&1\end{pmatrix}.
+$$
+向量 $(1,1,1)$、$(1,0,-1)$、$(1,-2,1)$ 分别对应 $0,1,3$。所以 $\sum_{\nu\ge2}\lambda_\nu^{-1}=1+1/3=4/3$。从 (51.9)、(51.10)，得到单根概率 $1-\frac43q+O(q^2)$、根数均值 $1+\frac43q+O(q^2)$、根数方差 $\frac43q+O(q^2)$。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+第一条边可取 $b=(1,-1,0)^T$，$Lb=(2,-3,1)^T$，故 $b^TLb=5$；第二条边由反射对称得到同值。各边出现概率均为 $2/q-5/q^2+O(q^{-3})$，和为 $4/q-10/q^2+O(q^{-3})$。另一方面 $\lambda_2=1,\lambda_3=3$，谱给
+$$
+ \mathbb E M=\frac1{q+1}+\frac3{q+3}
+       =4/q-(1+9)/q^2+O(q^{-3}),
+$$
+两种计算一致。
+
+</div>

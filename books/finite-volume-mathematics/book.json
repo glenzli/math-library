@@ -134,6 +134,16 @@
       "title": "第二十四章　隐式扩散不会过冲，为什么仍可能有永远不衰减的模式"
     },
     {
+      "id": "nonlinear-diffusion-implicit-resolvent-and-comparison",
+      "file": "25_nonlinear_diffusion_implicit_resolvent_and_comparison.md",
+      "title": "第二十五章　当扩散通量不是未知量的线性函数时，隐式一步是否仍然保正且不放大误差"
+    },
+    {
+      "id": "porous-medium-discrete-chain-rule-and-variance-decay",
+      "file": "26_porous_medium_discrete_chain_rule_and_variance_decay.md",
+      "title": "第二十六章　扩散系数在零处退化，为什么有限连通网格上的偏差仍可指数下降"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

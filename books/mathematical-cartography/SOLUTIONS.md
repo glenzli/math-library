@@ -1925,3 +1925,95 @@ $$
 北极保持不变，第二、第三点同样具有方位角差 $\pi/2$，新的极角 $\theta'$ 满足 $\tan\theta'=\tan\theta/c$、$0<\theta'<\pi/2$。由练习36.1，像面积为 $2\arctan(\tan^2(\theta'/2))$。若 $c>1$，则 $\theta'<\theta$，函数 $\theta\mapsto2\arctan(\tan^2(\theta/2))$ 在所述范围严格增，像面积严格减少。这也说明固定所有大圆的集合并不保证各三角面的面积保持。
 
 </div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由 (38.3)，北极 $r=0$ 得 $\ell=3,J=9$；赤道 $r=1$ 得 $\ell=3\cdot2/10=3/5,J=9/25$；南极 $r\to\infty$ 得 $\ell=1/3,J=1/9$。尺度随 $r^2$ 严格减小，故全域长度最小 $1/3$、最大 $3$，面积最小 $1/9$、最大 $9$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+由 (38.7)，$k^2=(1/2)(4/5)/[(1/5)(1/2)]=4$，因此唯一正解为 $k=2$。对原北半球 $p=1/2$，(38.6) 给 $p'=4/5$；原南半球的像仅占全球 $1/5$。同一个放缩并不是给每块球冠乘同一个面积比例。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+代入并清分母得
+$$
+ f_a(f_b(h))=\frac{(1+ab)h+(a+b)}{1+ab+(a+b)h}=f_{(a+b)/(1+ab)}(h).
+$$
+由于 $|a|,|b|<1$，$1+ab>0$，并且 $(1+ab)^2-(a+b)^2=(1-a^2)(1-b^2)>0$，故新参数绝对值小于一。若 $a=(1-k^2)/(1+k^2),b=(1-l^2)/(1+l^2)$，代入化简，新参数为 $(1-k^2l^2)/(1+k^2l^2)$，正对应 $T_{kl}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+像点北半球要求 $h'\ge0$。原像满足 $h+1/2\ge0$（分母恒正），即 $h\in[-1/2,1]$，原高度均匀，概率为 $3/4$。另一方面，积分 (38.8) 为
+$$
+ \int_0^1\frac{3}{8(1-h'/2)^2}\,dh'
+ =\frac34\left[\frac1{1-h'/2}\right]_0^1=\frac34.
+$$
+两种方法一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+若处处等积，则北极的面积尺度 $k^2=1$，正数 $k$ 必为一；此时映射是恒等，充分性也成立。对任何 $k>0$，用高度变量及 (38.5)，
+$$
+ \int_{S_R^2}J_k dA
+ =2\pi R^2\int_{-1}^1 f_a'(h)dh
+ =2\pi R^2[f_a(1)-f_a(-1)]=4\pi R^2.
+$$
+全部面积之和相同仅给 Jacobian 的球面平均值为一，并不迫使每个点的值都等于一。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$f_M(z)=-1/z$（在扩充平面意义下），零和无穷互换，因此北极、南极互换。$M^*M=I$，奇异值均为一，(39.2) 给 $\ell\equiv1$；按推论39.4，这是一球面旋转。直接代入北图逆坐标，$-1/z=-\overline z/|z|^2$ 导致 $(X,Y,Z)\mapsto(-X,Y,-Z)$，即绕 $Y$ 轴旋转 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$M^*M=\begin{pmatrix}1&1\\1&2\end{pmatrix}$，特征多项式为 $\lambda^2-3\lambda+1$，根 $\lambda_\pm=(3\pm\sqrt5)/2$。因两根积一，$\kappa=\sqrt{\lambda_+/\lambda_-}=\lambda_+=(3+\sqrt5)/2$。故面积极值分别为
+$$
+ \kappa^{-2}=(7-3\sqrt5)/2,\qquad
+ \kappa^2=(7+3\sqrt5)/2.
+$$
+平面变换只是平移 $z\mapsto z+1$，但球面度量随坐标位置变化，球面上并非刚体旋转。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+原弦长由 (39.4) 为 $2R/\sqrt2=\sqrt2R$，像点为 $0,2$，弦长为 $4R/\sqrt5$。尺度 $\ell(0)=2,\ell(1)=4/5$，则 (39.5) 给 $\sqrt{8/5}\cdot\sqrt2R=4R/\sqrt5$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+由行列式乘法，
+$$
+ \ell_{MN}([v])=
+ \frac{|\det M\det N|\|v\|^2}{\|MNv\|^2}
+ =\frac{|\det M|\|Nv\|^2}{\|MNv\|^2}
+    \frac{|\det N|\|v\|^2}{\|Nv\|^2}.
+$$
+这恰是两个局部因子的乘积。因此全域最大至多为 $\kappa_M\kappa_N$；取等要求存在某点使 $N$ 在该点取最大且 $M$ 在其像点也取最大。若极值点不这样对齐，复合最大值可以严格较小，例如 $M=N^{-1}$ 时复合为恒等。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+令 $k(1+r^2)=1+k^2r^2$，因 $k\ne1$ 化为 $r^2=1/k$，即 $r=1/\sqrt k$。高度公式给 $h=(1-r^2)/(1+r^2)=(k-1)/(k+1)$。这条纬圈的局部长度和面积尺度确实为一，但北极尺度为 $k$、南极尺度为 $1/k$，故整球并不等积。真尺度圆只是局部无长度变形的点集。
+
+</div>

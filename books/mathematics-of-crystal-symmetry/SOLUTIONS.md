@@ -1304,3 +1304,98 @@ $$
 Theta 在 $t>0$ 处任意阶可微，因此 $\Phi_B^{(k)}(0)=(-1)^k\Phi_F^{(k)}(0)$，正是各阶导数的奇偶关系。该关系只约束两个函数在自对偶尺度处的导数配对，并不单独断定它们差函数在整个实轴上的符号。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$E^2=I$，矩阵指数的奇偶次幂分别求和，得到
+$$
+ e^{sE}=I\cosh s+E\sinh s=
+ \begin{pmatrix}\cosh s&\sinh s\\ \sinh s&\cosh s\end{pmatrix}.
+$$
+行列式为 $\cosh^2s-\sinh^2s=1$；向量 $(1,0)$ 变为 $(\cosh s,\sinh s)$，长度平方为 $\cosh^2s+\sinh^2s=\cosh 2s$，其一阶导数零，二阶导数在零点为四。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+方格第一壳为 $(\pm1,0),(0,\pm1)$。轴向 $E=\operatorname{diag}(1,-1)$ 对它们的 $(v^TEv)^2=1$，$v^TE^2v=1$，总贡献为 $16a(a-1)e^{-a}$。对角形变 $E=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ 对这四点 $v^TEv=0$，且 $v^TE^2v=1$，故贡献为 $-16ae^{-a}$。在 $a>1$ 时前者严格正、后者严格负；尚不能仅凭这两项判断全部壳的总和。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+形变后坐标为 $(re^s m,r^{-1}e^{-s}n)$，因此总和为 $Z(ar^2e^{2s})Z(ar^{-2}e^{-2s})$。对数导数在零点等于
+$$
+ -2ar^2M(ar^2)+2ar^{-2}M(ar^{-2}).
+$$
+这也由 (30.2) 中 $v^TEv=r^2m^2-r^{-2}n^2$ 及二维权的独立分解得到。当 $r=1$ 两项准确抵消，与方格的转动驻点判据一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+$\sum_{j=0}^5e^{4i(\theta_0+j\pi/3)}=e^{4i\theta_0}\sum_{j=0}^5(e^{4\pi i/3})^j=0$，所以 (30.4) 中的余弦、正弦项分别求和均消失，留下 $3\lambda^2(h^2+k^2)$。又 $\sum_j v_j^TE^2v_j=6\lambda(h^2+k^2)$，故 (30.2) 的六点贡献为
+$$
+ 12a\lambda(a\lambda-2)e^{-a\lambda}(h^2+k^2),
+$$
+与 (30.6) 取 $N_\lambda=6$ 一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+一阶为零由 (30.3) 推出。Hessian 正定是一个有限维连续二次型，故它在形状坐标的单位圆上取得严格正的最小值 $\gamma$。二阶 Taylor 公式给函数增量为 Hessian 二次型的一半加 $o(h^2+k^2)$，在充分小非零形变中至少为 $\gamma(h^2+k^2)/4>0$。极分解将邻近保面积线性形变分成旋转和这种对称部分，旋转不改变总和。若 Hessian 仅半正定，零曲率方向需要更高阶判断：例如 $f(h,k)=h^2-k^4$ 的原点 Hessian 非负，却不是局部极小。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+基矩阵为 $\operatorname{diag}(r,r^{-1})$，故倒格点是 $(r^{-1}m,rn)$。转动后的点为 $(-r^{-1}n,rm)$，由于整数对 $(-n,m)$ 遍历 $\mathbb Z^2$，两集合相同。Poisson 公式于是给
+$$
+ \Theta_{\Lambda_r}(t)=t^{-1}\Theta_{\Lambda_r}(1/t),
+$$
+这里格的长宽比任意，并非必须为方格。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+记 $L(b)=\log Z(b)$，则 $L'(b)=-M(b)$，$L''(b)=V(b)$，后一式由商法则展开概率二阶矩得出。应用链式法则，两项分别在 $s=0$ 产生 $4a^2V-4aM$，相加得到 $8a(aV-M)$。第一导数两项互为相反数而相消，因此对数二阶导数也等于原和的二阶导数除以原和 $Z(a)^2$，与 (31.4) 一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+由 (31.5)，$2aM(a)-1=-2\pi^2 M(\pi^2/a)/a$。所以所求归一化 Hessian 系数为
+$$
+ -16\pi^2 M(a)M(\pi^2/a).
+$$
+两个矩均严格正，故符号严格负。当 $a\downarrow0$，$M(a)<1/(2a)$；同时对 $b=\pi^2/a\ge1$，
+$M(b)\le2e^{-b}\sum_{m\ge1}m^2e^{-(m^2-1)}$（分母至少为一）。因此乘积的绝对值被 $Ca^{-1}e^{-\pi^2/a}$ 控制，趋于零。这也解释归一化宽 Gaussian 曲率数值上可能非常接近零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+最短层为 $\pm\ell(1,0)$、$\pm\ell(1/2,\sqrt3/2)$、$\pm\ell(-1/2,\sqrt3/2)$。令 $\lambda_1=\ell^2=2/\sqrt3$，其贡献恰为
+$$
+ 12a\lambda_1(a\lambda_1-2)e^{-a\lambda_1}(h^2+k^2).
+$$
+对非零 $E$，它在 $a>\sqrt3$ 时严格正。但 $a\le\sqrt3$ 时其它更长壳可能具有正贡献，而定理31.4已经用全尺度对偶证明整个 Hessian 在任意 $a>0$ 严格正。所以单壳门槛不能当作全部壳的符号门槛。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+求导得 $H'(t)=-t^{-2}H(1/t)-t^{-3}H'(1/t)$，故 $2H'(1)=-H(1)$。令 $G(x)=e^{x/2}H(e^x)$，则
+$$
+ G(x)=e^{-x/2}H(e^{-x})=G(-x).
+$$
+因此 $G$ 为偶函数，且 $G'(0)=0$ 等价于上述导数关系。所需可微性来自 Gaussian 级数在任意远离 $t=0$ 的紧区间上的逐项微分；额外的 $t$ 导数只引入多项式因子。
+
+</div>

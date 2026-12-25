@@ -32,6 +32,9 @@
 23. [扩散方向处处不同，怎样让两格共享同一股通量](23_variable_tensor_positive_midpoint_fluxes.md)
 24. [隐式扩散不会过冲，为什么仍可能有永远不衰减的模式](24_implicit_variable_diffusion_comparison_and_parity_modes.md)
 
+25. [第二十五章　当扩散通量不是未知量的线性函数时，隐式一步是否仍然保正且不放大误差](25_nonlinear_diffusion_implicit_resolvent_and_comparison.md)
+26. [第二十六章　扩散系数在零处退化，为什么有限连通网格上的偏差仍可指数下降](26_porous_medium_discrete_chain_rule_and_variance_decay.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -51,3 +54,5 @@
 第二十一章给出常系数扩散的非负九点方向锥与保守能量；第二十二章证明任意二维正定张量的非负有理方向表示，并建立周期网格有限时间收敛界。
 
 第二十三章为变系数张量构造共同的非负方向清单和共享中点通量；第二十四章验证隐式比较、误差和偶奇子网的独立影响。
+
+第二十五章对非线性扩散势构造逆变量的凸隐式解，证明单元加权比较、L1 收缩和一般凸熵不等式；第二十六章用锐离散链式差、正均值的协方差界与图谱隙证明退化幂通量的连续及隐式平方偏差指数收缩。

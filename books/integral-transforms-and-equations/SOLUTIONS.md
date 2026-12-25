@@ -1966,3 +1966,73 @@ $$
 **35.5** 普通周期热算子在该模态的乘子是 $e^{-s\eta}$，故混合后为 $\mathbb E e^{-\eta E_t}$。其 Laplace 变换由 (34.4) 给 $\mu^{\alpha-1}/(\mu^\alpha+\eta)$，也可认作 $E_\alpha(-\eta t^\alpha)$ 的变换。当 $\eta=0$，随机指数恒为一，因此周期常数模态保持不变，变换退化为 $1/\mu$。
 
 </div>
+
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+直接积分 $F_t(s)=\int_0^s e^{-v^2/(4t)}dv/\sqrt{\pi t}$，因为密度在零点连续，故平均 $F_t(s)/s\to1/\sqrt{\pi t}$。另一方面 $\alpha=1/2$ 时 $c_t=t^{-1/2}/\Gamma(1/2)=1/\sqrt{\pi t}$，恰相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+在一维 $q_t(0)=(4\pi)^{-1/2}\mathbb E E_t^{-1/2}$，命题36.2给 $\mathbb E E_t^{-1/2}=\Gamma(1/2)t^{-1/4}/\Gamma(3/4)$，所以 $q_t(0)=t^{-1/4}/(2\Gamma(3/4))$。时间幂次为 $-1/4$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+三维 $d/2-1=1/2$，所以 $q_t(r)\sim c_t/(4\pi r)$；四维 $d/2-1=1$，有 $q_t(r)\sim c_t/(4\pi^2 r^2)$。两系数分别是 $t^{-\alpha}/(4\pi\Gamma(1-\alpha))$ 与 $t^{-\alpha}/(4\pi^2\Gamma(1-\alpha))$，均按 $t^{-\alpha}$ 变化。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+在零附近 $F_t(s)\ge(c_t/2)s$，故 (36.2) 中 $\beta=1$ 时积分下界含 $(c_t/2)\int_0^\delta ds/s=\infty$。对 $\alpha=1/2,\beta=1/2$，负矩有限，(36.3) 给其值为 $\sqrt\pi t^{-1/4}/\Gamma(3/4)$。不同负阶绝不应混作同一个可积条件。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+三维由习题36.3知 $q_t(s)\sim c_t/(4\pi s)$。对任意充分小正半径 $s$，该渐近式给相对误差趋零的上下夹逼，故在球的极坐标积分中
+$$
+ \int_{|x|<r}q_t(x)dx =4\pi\int_0^r q_t(s)s^2ds
+            \sim c_t\int_0^r s\,ds = c_t r^2/2 .
+$$
+中心高度发散，却只在越来越小的体积中出现；球内总质量反而趋零。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+由 (37.1)，$1\le v<5/3$ 是全部可积范围，不包括端点。$p=2<5/2$，定理37.3要求 $1/r=1/2-2/5=1/10$，故 $r=10$。时间因子为 $t^{-\alpha}$，即 (37.3) 中 $-\alpha d(1/p-1/r)/2=-\alpha$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+三维 $q_t(r)\sim c_t/(4\pi r)$，故三次方在原点附近积分与 $\int_0^\delta r^{-1}dr$ 同敛散，发散。命题37.2取 $R_d=3$ 得 $\|Q_tf\|_{3,\infty}\le C A_1 t^{-\alpha}\|f\|_1$。弱范数只要求集合 $\{|u|>\lambda\}$ 的测度不超过相应的 $\lambda^{-3}$ 量级；它不要求 $\int |u|^3$ 有限。故与强核范数的发散不矛盾。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+关系 $1+0=1/2+1/v$ 给 $v=2$。二维核有全部有限 $L^v$ 范数，因而 $\|q_t\|_2=t^{-\alpha/2}\|q_1\|_2$。Young 不等式给 $\|Q_tf\|_\infty\le C t^{-\alpha/2}\|f\|_2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+取 $f_\delta=\delta^{-4}\mathbf1_{B_\delta}$，其 $L^1$ 范数为单位四维球的体积。由 (36.4)，近原点 $q_t(x)\ge c|x|^{-2}$，于是 $Q_tf_\delta(x)\ge c'\delta^{-2}$ 在 $B_\delta$ 成立。对其三次方在球内积分再取三次根，$\|Q_tf_\delta\|_3\ge c''\delta^{-2+4/3}=c''\delta^{-2/3}$，发散。正好 $1-1/3=2/3>2/4$，超过许可光滑增益。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+一维核径向非增，且在零点连续，由 (36.4)，其上确界为 $q_t(0)=t^{-\alpha/2}/(2\Gamma(1-\alpha/2))$。Young 不等式给相应算子范数上界。取 $f_\delta=(2\delta)^{-1}\mathbf1_{[-\delta,\delta]}$，其 $L^1$ 范数为一，$Q_tf_\delta(0)=(2\delta)^{-1}\int_{-\delta}^{\delta}q_t(y)dy\to q_t(0)$。卷积连续，故零点数值不超过本质上确界。由此得到匹配下界，算子范数就等于上述常数。
+
+</div>

@@ -1338,3 +1338,81 @@ $$
 球性保证线段留在定义域。若球半径为 $r$，则像在半径 $cr$ 的同心球中，不会离开原球。逐次迭代得 $\|F^m(x)\|_P\le c^m\|x\|_P$。
 
 </div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+对角矩阵的最小奇异值是各对角差模长的最小，且在 $|z|=1$ 时 $|z-\lambda|\ge|1-|\lambda||$。这里三个距离下界分别为 $2/3,1/4,1/4$，故 $\gamma\ge1/4>0.2$。定理26.1给真实矩阵恰两根在单位圆内、一根在外，没有根在单位圆上（按代数重数计）。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+充分条件 $1/3-\pi/J>1/6$，即 $J>6\pi$。因此 $J=19$ 足够（该整数是基于线性弧长上界 $\pi/J$ 的充分选择，并未声称一定是精确弦长判据的最优采样数）。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$d=1-a=0.1$，(26.6) 给充分半径 $\delta<0.01/10.1=1/1010$。显式越界条件 $\epsilon>d^2/K=0.01/10=0.001$。取 $\epsilon=0.002$，最大特征值 $0.9+\sqrt{0.02}>1$，故有不稳定乘子。它与近似特征值的标量距离原本为 $0.1$，远大于此次矩阵扰动范数，显示非正规问题不能用标量间隔直接认证。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+近似逆下界 $b_j\ge(1-1/10)/5=0.18$。整轮廓上 $\gamma\ge0.18-0.02=0.16$，大于 $\delta=0.12$，证书足够。真实矩阵在轮廓上的最小奇异值至少 $\gamma-\delta\ge0.04$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+取 $\widehat M=0$ 的二阶零矩阵以及半径 $1/10$、圆心零的圆。它有零特征值的代数重数二。扰动 $E=\operatorname{diag}(\epsilon,-\epsilon)$，$0<\epsilon<1/10$，得到两个不同特征值 $\pm\epsilon$，仍全部在圆内。对原矩阵在轮廓上 $\gamma=1/10$，扰动范数为 $\epsilon<\gamma$，定理26.1保证总计数二不变；它只计内部代数总重数，不要求单根位置或重数保持。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+矩阵有不同特征值 $1/2$ 与 $2$，只有第一个在圆内。投影可写为 $P=(M-2I)/(1/2-2)$（在两个本征空间分别取一和零），得
+$$
+ P=\begin{pmatrix}1&-2/3\\0&0\end{pmatrix}.
+$$
+直接乘得 $P^2=P$，但 $P^\mathsf T\ne P$（非零非对角项仅在左上三角），所以不是欧氏正交投影。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+单位圆弧长因子为一，故 (27.2) 给
+$$
+ \|P-\widehat P\|_2\le 0.01/[0.25(0.25-0.01)]=1/6 .
+$$
+由命题27.3，对应两像空间的对称间隙距离同样至多 $1/6$。这并不要求两个投影本身是正交投影。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+在 $J$ 上，逆为 $(z-1/2)^{-1}I_2+(z-1/2)^{-2}N$，其中 $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$。单位圆围住 $1/2$，积分除以 $2\pi i$ 后只留下单位阵（高阶极点的留数零）；在标量块 $2$ 上则积分为零。因此 $P=\operatorname{diag}(I_2,0)$。$J$ 的广义特征空间维数二（整个块），即使普通本征空间只有一维，其代数重数仍为二，Riesz 投影将整个块保留下来。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+圆周弧长因子等于半径一，故 Lipschitz 上界为 $B/\gamma_0^2\le2/(1/5)^2=50$。当参数距离不超过 $10^{-3}$，投影范数差至多 $0.05$。同样的系数给子空间间隙界。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+内部根 $a$ 的投影为
+$$
+ P=\frac{M-bI}{a-b}
+     =\begin{pmatrix}1&K/(a-b)\\0&0\end{pmatrix}.
+$$
+它只有一个非零行，范数为 $\sqrt{1+K^2/(a-b)^2}$，即该行的 Euclidean 长度（亦可由 $PP^\mathsf T$ 的唯一非零特征值得到）。当 $a,b$ 固定而 $|K|\to\infty$ 时，范数无界。谱间隔并没有控制非正规不变空间之间的夹角，这正是必须用轮廓逆或奇异值界而不能只看谱点距离的一个原因。
+
+</div>

@@ -1097,3 +1097,80 @@ Lipschitz 条件给 $f(y)-\lambda d(x_i,y)\le f(x_i)+(L-\lambda)d(x_i,y)$。若 
 从 $1/2$ 到左右两个端点的单位距离都是 $1/2$，而初始没有事件质量。因此任一个单事件的最坏概率都是 $(3/10)/(1/2)=3/5$。并集里每送入一单位质量仍需同样的 $1/2$，所以并集的最坏概率仍是 $3/5$。两个单事件的最优方案分别把全部预算用于各自端点；不能把两个不同方案的最大值当成同一个方案可以同时达到的两个分量。
 
 </div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+相对熵模型由 (26.2) 的恢复公式得 $\epsilon_{\rm sat}=\log(1/P_J)=\log4$；半平方散度给 $\epsilon_{\rm sat}=(1-P_J)/(2P_J)=(3/4)/(1/2)=3/2$。两个不同数值反映生成函数对同样概率变化的预算计量不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+归一条件为 $z_1+z_2=2$。令 $z_2=1+u$，则 $z_1=1-u$、$-1\le u\le1$。期望读数为 $1+u$，散度为 $(u^2+u^2)/4=u^2/2$。因此最优 $u^*=\min(\sqrt{2\epsilon},1)$，权为 $(1-u^*,1+u^*)$，最坏期望 $W=1+\min(\sqrt{2\epsilon},1)$，饱和从 $\epsilon=1/2$ 开始。达到饱和时最优权始终 $(0,2)$，本例最大读数集合只有一个情景。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+目标 $sz-(z-1)^2/2$ 是关于 $z$ 的严格凹二次函数，无约束最大点 $z=1+s$。若 $s\le-1$，限制 $z\ge0$ 后最大点为零，值 $-1/2$；若 $s>-1$，最大点为 $1+s>0$，代入得值 $s+s^2/2$。所以
+$$
+ \varphi^*(s)=\begin{cases}-1/2,&s\le-1,\\s+s^2/2,&s>-1.\end{cases}
+$$
+两公式在分界处吻合，最大化点恰为 $\psi(s)=(1+s)_+$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+先尝试无截断分支 $z_i=1+(l_i-\eta)/3$。归一给 $(p_1l_1+p_2l_2-\eta)/3=0$，所以 $\eta=2$，从而 $z=(1/3,4/3)$，两项均严格正。代回归一条件 $(1/3)(1/3)+(2/3)(4/3)=1$，验证解合法；由定理26.2，归一乘子唯一，因此无需另找截断分支。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+取 $s=\epsilon_{\rm sat}$ 代入 (26.6)，有 $l_{\max}-W(\epsilon)\le\lambda(\epsilon_{\rm sat}-\epsilon)$。左边和括号都严格正，所以 $\lambda>0$。对任意最优权 $z$，以其实际散度 $d(z)$ 为预算，有 $W(\epsilon)\le W(d(z))\le W(\epsilon)+\lambda(d(z)-\epsilon)$，故 $d(z)\ge\epsilon$。可行性又给反向不等式，因而必等于预算。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+均值一，中心读数为 $(-1,1)$，方差一，中心三阶矩零。两散度均有 $A=1$，所以各自 $W(\epsilon)=1+\sqrt{2\epsilon}+o(\epsilon)$，预算一阶项均为零。半平方散度在充分小预算下实际恰为 $1+\sqrt{2\epsilon}$，而相对熵此处仅从展开得出同样的二阶精度。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+均值 $\bar l=1$，中心读数为 $(-1,3)$。方差为 $(3/4)\cdot1+(1/4)\cdot9=3$，中心三阶矩为 $(3/4)(-1)+(1/4)27=6$。相对熵 $A=1,B=-1$，故
+$$
+ W_{\rm KL}(\epsilon)=1+\sqrt{6\epsilon}+\frac{2}{3}\epsilon+o(\epsilon).
+$$
+预算一阶系数为 $6/(3\cdot3)=2/3$，正偏斜给正修正。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$A=a,B=0$，主项为 $\bar l+\sigma\sqrt{2\epsilon/a}$。直接令 $z_i=1+\sqrt{2\epsilon/a}\,y_i/\sigma$，在充分小预算下各项非负。归一性由 $\sum p_i y_i=0$ 得到，散度为 $(a/2)(2\epsilon/a)\sum p_i y_i^2/\sigma^2=\epsilon$，期望等于所求值。反向对任意可行权，Cauchy 不等式给 $\sum p_i y_i(z_i-1)\le\sigma(\sum p_i(z_i-1)^2)^{1/2}\le\sigma\sqrt{2\epsilon/a}$。所以这一主项在小预算域内已是精确值。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+分子 $e^{t y_i}=1+t y_i+t^2y_i^2/2+o(t^2)$；分母因中心化为 $1+t^2\sigma^2/2+o(t^2)$。其倒数为 $1-t^2\sigma^2/2+o(t^2)$，相乘得
+$$
+ z_i(t)=1+t y_i+\frac{t^2}{2}(y_i^2-\sigma^2)+o(t^2).
+$$
+式 (27.4) 在 $A=1,B=-1$ 下恰是这一展开。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+归一条件下写 $z=(1-u,1+u)$，$|u|\le1$。散度为 $[( -u)^4+u^4]/2=u^4$，期望为 $1+u$。当 $0<\epsilon<1$，最大 $u=\epsilon^{1/4}$，故最坏期望精确为 $1+\epsilon^{1/4}$。这里生成函数严格凸，但一处的二阶曲率 $A=\varphi''(1)=0$，主预算是四阶项，因此平方根公式不适用。
+
+</div>

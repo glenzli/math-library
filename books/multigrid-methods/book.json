@@ -129,6 +129,16 @@
       "title": "第二十三章　粗矩阵有正的非对角项，为什么仍可能是正确的粗能量"
     },
     {
+      "id": "signed-coarse-low-rank-schur-and-inverse-corrections",
+      "file": "24_signed_coarse_low_rank_schur_and_inverse_corrections.md",
+      "title": "第二十四章　粗系统只含少量减能量边，能否用一个更小的矩阵核准全部稳定性"
+    },
+    {
+      "id": "signed-coarse-inverse-series-and-deflated-preconditioners",
+      "file": "25_signed_coarse_inverse_series_and_deflated_preconditioners.md",
+      "title": "第二十五章　粗系统的少数减项接近临界时，怎样避免每个方向都多花工作"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

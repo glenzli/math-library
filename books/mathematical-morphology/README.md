@@ -55,6 +55,9 @@
 44. [第四十四章　凸体的差体为什么更大，固定直径时又为什么圆盘面积最大](44_difference_body_area_and_planar_isodiametric_inequality.md)
 45. [第四十五章　两张凸轮廓越推越远，整个重叠函数怎样限制差体的最大面积](45_covariogram_concavity_and_sharp_integral_bounds.md)
 
+46. [第四十六章　把平行截弦逐条居中，为什么面积不变而周长和直径都不会增加](46_steiner_symmetrization_convex_slices_and_perimeter.md)
+47. [第四十七章　每次挑一个仍偏离对称的方向，为什么凸体最终能被压成圆盘](47_steiner_moment_descent_and_adaptive_disk_convergence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -82,3 +85,5 @@
 第四十二章用接触点凸包平衡证明平面 Jung 半径锐界、等宽体同心最优内外圆及最佳同宽圆盘近似；第四十三章用曲率半径互补与 Fourier 范数给面积下界，直接证明 Reuleaux 三角形等宽、精确面积与半径，并构造保持宽度的光滑严格凸近似。
 
 第四十四章将平面支撑函数混合面积推广到一般凸集，证明 Brunn–Minkowski、差体面积下界及等直径不等式；第四十五章以重叠函数根凹性、差体规范量和三角形精确公式证明 Rogers–Shephard 锐上界及各正幂重叠积分界。
+
+第四十六章从凸截弦居中构造 Steiner 对称化，证明面积保持、直径周长非增与周长等号结构；第四十七章用固定原点面积矩精确下降、Hausdorff 紧性及适应方向选择证明收敛到同面积圆盘，给出平面等周及等号的另一证明。

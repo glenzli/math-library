@@ -139,6 +139,16 @@
       "title": "第二十五章　要让更多样本落进一个区域，为什么应先移动离区域最近的质量"
     },
     {
+      "id": "finite-f-divergence-duality-and-saturation",
+      "file": "26_finite_f_divergence_duality_and_saturation.md",
+      "title": "第二十六章　改变概率的代价不必是相对熵或平方距离，怎样统一求最坏期望"
+    },
+    {
+      "id": "small-f-divergence-radius-variance-and-third-moment",
+      "file": "27_small_f_divergence_radius_variance_and_third_moment.md",
+      "title": "第二十七章　散度预算很小时，为什么先看见方差，下一阶才区分散度和偏斜"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

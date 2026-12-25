@@ -32,6 +32,9 @@
 24. [有限经验分布一阶运输的期望对偶](24_empirical_wasserstein_one_expectation_duality.md)
 25. [闭事件概率的距离背包与开集边界](25_closed_event_probabilities_and_transport_knapsack.md)
 
+26. [第二十六章　改变概率的代价不必是相对熵或平方距离，怎样统一求最坏期望](26_finite_f_divergence_duality_and_saturation.md)
+27. [第二十七章　散度预算很小时，为什么先看见方差，下一阶才区分散度和偏斜](27_small_f_divergence_radius_variance_and_third_moment.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -47,3 +50,5 @@
 第二十章用独立情景样本精确限制违反概率，并区别筛选与验收；第二十一章用 Helly 支撑子样本解释训练约束的统计保证及其边界。
 
 第二十二章证明一维一次及二次 Wasserstein 距离的共同分位数最优耦合；第二十三章求非负单调加权分位数读数在运输半径下的精确上界及可达条件。
+
+第二十六章将有限概率散度球的最坏期望统一为一般严格凸生成函数的饱和预算与标量双乘子、零概率截断；第二十七章从局部归一倾斜推导小预算的方差平方根项和由生成函数三阶导数及中心三阶矩决定的下一项，并区分退化曲率。

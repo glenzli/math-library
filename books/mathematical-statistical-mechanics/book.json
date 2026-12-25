@@ -259,6 +259,16 @@
       "title": "第四十九章　一棵随机生成树的不同边为何互相排斥，整个边集的边数又遵循怎样的分布"
     },
     {
+      "id": "rooted-forest-partition-and-killed-green-kernel",
+      "file": "50_rooted_forest_partition_and_killed_green_kernel.md",
+      "title": "第五十章　允许一张图分成若干有根树时，质量项为什么成为森林的根权重"
+    },
+    {
+      "id": "root-determinantal-process-and-component-count-limits",
+      "file": "51_root_determinantal_process_and_component_count_limits.md",
+      "title": "第五十一章　森林根的位置会互相排斥，根数却能用独立 Bernoulli 谱完整描述"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -199,6 +199,16 @@
       "title": "第三十七章　空间线性变换再投回球面，如何准确知道每一片区域的面积变形"
     },
     {
+      "id": "axial-stereographic-dilation-and-spherical-cap-area",
+      "file": "38_axial_stereographic_dilation_and_spherical_cap_area.md",
+      "title": "第三十八章　如果把立体投影的平面比例改一下再贴回球面，哪些地区会变大"
+    },
+    {
+      "id": "mobius-sphere-metric-chordal-and-global-scale",
+      "file": "39_mobius_sphere_metric_chordal_and_global_scale.md",
+      "title": "第三十九章　把球面坐标作复分式变换，怎样直接读出全域共形尺度与两点弦长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

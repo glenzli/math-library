@@ -1064,6 +1064,186 @@
       "title": "第二百一十章 Padé 矩阵指数的线性求解证书与结构保持"
     },
     {
+      "id": "matrix-exponential-frechet-derivative-block-formula",
+      "file": "211_matrix_exponential_frechet_derivative_block_formula.md",
+      "title": "第二百一十一章 矩阵指数的 Fréchet 导数、非交换扰动与增广块公式"
+    },
+    {
+      "id": "exponential-derivative-condition-finite-difference-certification",
+      "file": "212_exponential_derivative_condition_finite_difference_certification.md",
+      "title": "第二百一十二章 指数灵敏度的条件数、差分误差与同步平方"
+    },
+    {
+      "id": "spd-matrix-log-resolvent-derivative-logdet",
+      "file": "213_spd_matrix_log_resolvent_derivative_logdet.md",
+      "title": "第二百一十三章 正定矩阵对数的预解算子、导数与对数行列式灵敏度"
+    },
+    {
+      "id": "spd-log-inverse-scaling-squaring-error-budget",
+      "file": "214_spd_log_inverse_scaling_squaring_error_budget.md",
+      "title": "第二百一十四章 正定矩阵对数的逆缩放平方、反双曲正切级数与残差预算"
+    },
+    {
+      "id": "spd-square-root-newton-sylvester-residual",
+      "file": "215_spd_square_root_newton_sylvester_residual.md",
+      "title": "第二百一十五章 正定平方根的 Newton 迭代、交换条件与 Sylvester 残差证书"
+    },
+    {
+      "id": "full-rank-polar-factor-newton-residual",
+      "file": "216_full_rank_polar_factor_newton_residual.md",
+      "title": "第二百一十六章 满列秩矩阵的极分解、正交化 Newton 迭代与原残差认证"
+    },
+    {
+      "id": "symmetric-matrix-sign-newton-projector-certificates",
+      "file": "217_symmetric_matrix_sign_newton_projector_certificates.md",
+      "title": "第二百一十七章 对称矩阵符号函数的 Newton 迭代与正负谱投影"
+    },
+    {
+      "id": "sylvester-block-sign-solution-residual-certificates",
+      "file": "218_sylvester_block_sign_solution_residual_certificates.md",
+      "title": "第二百一十八章 块矩阵符号函数求解 Sylvester 方程与残差证书"
+    },
+    {
+      "id": "continuous-lyapunov-stability-residual-certificate",
+      "file": "219_continuous_lyapunov_stability_residual_certificate.md",
+      "title": "第二百一十九章 连续 Lyapunov 方程的稳定性证书与残差误差转换"
+    },
+    {
+      "id": "low-rank-adi-lyapunov-residual-factor",
+      "file": "220_low_rank_adi_lyapunov_residual_factor.md",
+      "title": "第二百二十章 低秩 ADI 的 Lyapunov 残差因子、误差与不精确移位求解"
+    },
+    {
+      "id": "discrete-stein-stability-residual-certificate",
+      "file": "221_discrete_stein_stability_residual_certificate.md",
+      "title": "第二百二十一章 离散 Stein 方程、稳定性反向认证与幂传播界"
+    },
+    {
+      "id": "discrete-stein-smith-doubling-low-rank-compression",
+      "file": "222_discrete_stein_smith_doubling_low_rank_compression.md",
+      "title": "第二百二十二章 离散 Stein 方程的 Smith 倍增、低秩因子与压缩误差"
+    },
+    {
+      "id": "continuous-riccati-stabilizing-branch-residual",
+      "file": "223_continuous_riccati_stabilizing_branch_residual.md",
+      "title": "第二百二十三章 连续代数 Riccati 方程的稳定根、Hamilton 块与残差"
+    },
+    {
+      "id": "riccati-newton-kleinman-monotone-certification",
+      "file": "224_riccati_newton_kleinman_monotone_certification.md",
+      "title": "第二百二十四章 Riccati 的 Newton–Kleinman 迭代、稳定单调轨道与有限残差"
+    },
+    {
+      "id": "polynomial-eigenvalue-companion-pencil-residual",
+      "file": "225_polynomial_eigenvalue_companion_pencil_residual.md",
+      "title": "第二百二十五章 矩阵多项式特征值的伴随线性化与原残差传递"
+    },
+    {
+      "id": "polynomial-eigenvalue-backward-error-condition",
+      "file": "226_polynomial_eigenvalue_backward_error_condition.md",
+      "title": "第二百二十六章 矩阵多项式特征对的系数后向误差和简单特征值条件数"
+    },
+    {
+      "id": "definite-generalized-eigen-metric-residual",
+      "file": "227_definite_generalized_eigen_metric_residual.md",
+      "title": "第二百二十七章 对称定广义特征值问题的度量残差、惯性计数与子空间认证"
+    },
+    {
+      "id": "definite-generalized-eigen-two-matrix-perturbation",
+      "file": "228_definite_generalized_eigen_two_matrix_perturbation.md",
+      "title": "第二百二十八章 对称定广义特征值的双系数扰动与结构化后向误差"
+    },
+    {
+      "id": "generalized-block-inverse-iteration-graph-bounds",
+      "file": "229_generalized_block_inverse_iteration_graph_bounds.md",
+      "title": "第二百二十九章 广义块反迭代的图空间收敛率与不精确移位求解"
+    },
+    {
+      "id": "block-ritz-local-preconditioned-trace-descent",
+      "file": "230_block_ritz_local_preconditioned_trace_descent.md",
+      "title": "第二百三十章 块 Ritz 局部优化、预条件下降与驻点局限"
+    },
+    {
+      "id": "nonnormal-pseudospectrum-resolvent-certificates",
+      "file": "231_nonnormal_pseudospectrum_resolvent_certificates.md",
+      "title": "第二百三十一章 非正规矩阵的伪谱、预解范数与奇异值认证"
+    },
+    {
+      "id": "resolvent-transient-growth-contour-bounds",
+      "file": "232_resolvent_transient_growth_contour_bounds.md",
+      "title": "第二百三十二章 预解算子的瞬态放大下界与矩阵指数轮廓上界"
+    },
+    {
+      "id": "schur-block-reordering-sylvester-separation",
+      "file": "233_schur_block_reordering_sylvester_separation.md",
+      "title": "第二百三十三章 复 Schur 块重排、Sylvester 分离量与非正规谱空间"
+    },
+    {
+      "id": "schur-oblique-spectral-projector-condition",
+      "file": "234_schur_oblique_spectral_projector_condition.md",
+      "title": "第二百三十四章 非正规矩阵的斜谱投影、范数与交换残差"
+    },
+    {
+      "id": "triangular-parlett-matrix-function-recurrence",
+      "file": "235_triangular_parlett_matrix_function_recurrence.md",
+      "title": "第二百三十五章 三角矩阵函数的 Parlett 递推与近重特征值"
+    },
+    {
+      "id": "block-parlett-sylvester-error-budget",
+      "file": "236_block_parlett_sylvester_error_budget.md",
+      "title": "第二百三十六章 分块 Parlett 的 Sylvester 递推与矩阵函数误差预算"
+    },
+    {
+      "id": "nonnormal-arnoldi-ritz-two-sided-certificates",
+      "file": "237_nonnormal_arnoldi_ritz_two_sided_certificates.md",
+      "title": "第二百三十七章 非正规 Arnoldi 特征值的 Ritz 残差与双侧信息"
+    },
+    {
+      "id": "harmonic-refined-ritz-interior-eigen-residual",
+      "file": "238_harmonic_refined_ritz_interior_eigen_residual.md",
+      "title": "第二百三十八章 内部特征值的调和 Ritz 提取与精化 Ritz 向量"
+    },
+    {
+      "id": "arnoldi-polynomial-restart-direction-certificates",
+      "file": "239_arnoldi_polynomial_restart_direction_certificates.md",
+      "title": "第二百三十九章 Arnoldi 的多项式重启、目标成分和有限精度证书"
+    },
+    {
+      "id": "implicit-shifted-qr-arnoldi-restart-relation",
+      "file": "240_implicit_shifted_qr_arnoldi_restart_relation.md",
+      "title": "第二百四十章 隐式 QR 重启的多项式方向与截断 Arnoldi 关系"
+    },
+    {
+      "id": "symmetric-indefinite-minres-polynomial-and-singular-residual",
+      "file": "241_symmetric_indefinite_minres_polynomial_and_singular_residual.md",
+      "title": "第二百四十一章 对称不定与奇异方程：MINRES 的多项式残量和最小二乘极限"
+    },
+    {
+      "id": "preconditioned-minres-metric-and-rank-deficient-selection",
+      "file": "242_preconditioned_minres_metric_and_rank_deficient_selection.md",
+      "title": "第二百四十二章 对称预条件 MINRES 的度量转换与秩亏选解"
+    },
+    {
+      "id": "fom-gmres-residual-relation-and-restart-obstructions",
+      "file": "243_fom_gmres_residual_relation_and_restart_obstructions.md",
+      "title": "第二百四十三章 FOM 与 GMRES 的残量关系、重启障碍及数值域收敛界"
+    },
+    {
+      "id": "flexible-gmres-variable-preconditioning-and-inexact-residual-gap",
+      "file": "244_flexible_gmres_variable_preconditioning_and_inexact_residual_gap.md",
+      "title": "第二百四十四章 灵活 GMRES：变预条件、搜索方向秩与不精确矩阵作用"
+    },
+    {
+      "id": "augmented-gmres-coarse-elimination-and-projected-invertibility",
+      "file": "245_augmented_gmres_coarse_elimination_and_projected_invertibility.md",
+      "title": "第二百四十五章 增广 GMRES 的粗空间消元与投影算子的可逆性"
+    },
+    {
+      "id": "recycled-krylov-matrix-change-and-coarse-image-update-certificates",
+      "file": "246_recycled_krylov_matrix_change_and_coarse_image_update_certificates.md",
+      "title": "第二百四十六章 Krylov 回收：矩阵变化后的粗空间重认证与投影更新"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

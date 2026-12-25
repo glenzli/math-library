@@ -139,6 +139,16 @@
       "title": "第二十五章　不知道会换几次专家，能否只多付一点描述代价"
     },
     {
+      "id": "switch-class-redundancy-and-exact-minimax-tradeoffs",
+      "file": "26_switch_class_redundancy_and_exact_minimax_tradeoffs.md",
+      "title": "第二十六章　对所有切换次数同时给保证，额外代价的最坏情况下界到底是多少"
+    },
+    {
+      "id": "dirichlet-markov-path-priors-and-transition-complexity",
+      "file": "27_dirichlet_markov_path_priors_and_transition_complexity.md",
+      "title": "第二十七章　切换专家时不只是次数重要，怎样让不同转移模式也自动获得相应的权重"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

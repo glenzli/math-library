@@ -1240,3 +1240,79 @@ $$
 无损当且仅当每组内 $M_j$ 都等于 $\bar M_b$。若每组内 $M_j$ 本就一致，把组的切向量也相加即可检查这共同值满足组的 SLD 方程，因此也是充分条件。
 
 </div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+由 (26.4)，$p_1=1,p_2=0$，$L_{11}=0$，$L_{12}=2c$、$L_{21}=2\bar c$，而 $L_{22}$ 可为任意实数 $a$。故所有解为 $\begin{pmatrix}0&2c\\2\bar c&a\end{pmatrix}$。计算 $\operatorname{Tr}\rho L^2=(L^2)_{11}=4|c|^2$，和自由参数 $a$ 无关。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$\rho(0)=\operatorname{diag}(1,0)$，右导数 $X=\operatorname{diag}(-1,1)$。核块为 $X_{22}=1$，违反 $QXQ=0$，所以有限矩阵 SLD 方程的第 $(2,2)$ 项会要求 $1=0$，无解。对 $0<t<1$ 的标准基概率 $(1-t,t)$，Fisher 信息为 $1/(1-t)+1/t=1/[t(1-t)]$，当 $t\downarrow0$ 发散。双侧状态曲线若在核方向有这样的一阶变化，负时间将违反非负性。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+取 $A=1,B=0,C=c$，(26.2) 给
+$$
+ \rho(t)=\frac1{1+t^2|c|^2}
+       \begin{pmatrix}1&tc\\t\bar c&t^2|c|^2\end{pmatrix}.
+$$
+分子为向量 $(1,t\bar c)^\mathsf T$ 的外积，所以半正定、秩一，迹归一为一。分母在零点为一且导数为零，分子导数恰为原 $X$，因此确为该切向量的双侧实现。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+唯一可能非零的确定项为 $L_{13}=L_{31}=2a/(1/3)=6a$，其余有正分母的项均零，核块取零即可。故取 $L=6a(e_1e_3^*+e_3e_1^*)$。信息值为 $(1/3)(6a)^2=12a^2$，与公式中两条支撑–核交叉项的和一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+标准基测量的概率为 $(1,0)$、两个概率导数均为零（$X$ 的对角项零），故常规信息为零。根据习题26.1，上界为 $4|c|^2$，只在 $c=0$ 时取等。若有非零支撑旋转，需要改用适当的 SLD 谱测量才能获得这部分一阶信息。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+基点秩一，任意充分小非零 $t$ 时两个对角值严格正，秩二。然而 $X=0$ 且 $Y=0$，所以 $\mathcal C=0$，SLD 信息也零。直接由 (27.2) 得 $d_B^2=2-2\sqrt{1-t^4}=t^4+O(t^8)$。这说明二阶系数为零不表示完整的固定秩性，只表示在二阶尺度上不可见新生秩。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+两对角值和一，在 $\gamma=0$ 时恒为原状态；若 $\gamma>0$，充分小的 $|t|$ 使 $0\le\gamma t^2<1$，两值均非负。$X=0$，所以 SLD 信息为零。$Y_{QQ}=2\gamma$，而耦合项为零，故 $\mathcal C=\gamma$，(27.7) 的值为 $\gamma$。于是同一基点、同一零切向量可对应不同的二阶 Bures 长度系数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+取标准基。$\rho_{22}(t)=(1-\gamma t^2)\sin^2t+\gamma t^2\cos^2t=(1+\gamma)t^2+O(t^4)$，而非对角项为 $(1-2\gamma t^2)\sin t\cos t=t+O(t^3)$。故 $X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，$Y_{QQ}=2(1+\gamma)$，SLD 信息为四。核块的耦合减项为一，所以 $\operatorname{Tr}\mathcal C=(1+\gamma)-1=\gamma$，Bures 系数 $1+\gamma$。另一方面基点纯态给 $F_{\rm root}=\sqrt{\rho_{11}(t)}=\sqrt{1-(1+\gamma)t^2+O(t^4)}$，于是 $d_B^2=(1+\gamma)t^2+O(t^4)$，一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+基点概率为 $(1,0)$，一阶概率导数都零，常规 Fisher 信息为零。当 $0<|t|<1/\sqrt\gamma$，概率导数分别为 $-2\gamma t,2\gamma t$，所以 Fisher 信息
+$$
+ \frac{4\gamma^2t^2}{1-\gamma t^2}+
+          \frac{4\gamma^2t^2}{\gamma t^2}
+     =\frac{4\gamma}{1-\gamma t^2}\ \longrightarrow4\gamma .
+$$
+此极限的四分之一等于习题27.2的局部 Bures 系数 $\gamma$。这条关系在本例直接成立，不意味着所有秩变化曲线的任意测量 Fisher 极限都等于四倍 Bures 系数。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+习题26.3的核对角块为 $t^2|c|^2/(1+t^2|c|^2)=t^2|c|^2+O(t^4)$，故 $Y_{QQ}/2=|c|^2$。同时 $A=1$、$X_{QP}=\bar c$、$X_{PQ}=c$，故耦合项也是 $|c|^2$。两者之差零。一般支撑维数时，由 (26.2) 构造的矩阵 Schur 补严格等于零；归一化乘共同正标量后仍为零。引理27.1将此恒等式的二阶项提取出来，即 $Y_{QQ}/2=X_{QP}A^{-1}X_{PQ}$。
+
+</div>

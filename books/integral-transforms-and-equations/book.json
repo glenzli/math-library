@@ -189,6 +189,16 @@
       "title": "第三十五章　分数热核守恒，但为什么不能把两段时间各自扩散再相接"
     },
     {
+      "id": "inverse-clock-small-times-and-fractional-heat-singularities",
+      "file": "36_inverse_clock_small_times_and_fractional_heat_singularities.md",
+      "title": "第三十六章　每一层都是平滑高斯，为什么分数热核的中心仍可能无穷大"
+    },
+    {
+      "id": "fractional-heat-lp-smoothing-and-endpoint-limits",
+      "file": "37_fractional_heat_lp_smoothing_and_endpoint_limits.md",
+      "title": "第三十七章　分数热算子究竟能把 Lp 函数提高到什么空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

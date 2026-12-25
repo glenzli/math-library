@@ -37,6 +37,9 @@
 28. [第二十八章　理想的半柔性长链如何在弧长上逐渐忘掉初始方向](28_semiflexible_chain_spherical_tangent_and_second_moment.md)
 29. [第二十九章　方向并不独立，为什么半柔性链很长时仍成为 Brownian 随机曲线](29_semiflexible_chain_fourth_moment_and_brownian_limit.md)
 
+30. [第三十章　端点相距不远，整条 Gaussian 开链的空间范围仍可以很大](30_gaussian_open_chain_gyration_neumann_modes.md)
+31. [第三十一章　把理想 Gaussian 链闭合成环，回转半径的谱与涨落怎样改变](31_gaussian_ring_chain_bridge_periodic_modes.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第二十六章求单模饱和幅度和临界慢衰减；第二十七章保留并消去第二谐波，验证小振幅分岔的方向可被改变。
 
 第二十八章用球面切向扩散建立理想半柔性链的方向记忆、精确二阶位移和方向条件协方差；第二十九章推导四阶矩线性封闭、短链方差及四时刻积分核，以连续鞅分解证明长链的完整 Brownian 路径极限。
+
+第三十章以中心化 Brownian 开链的 Neumann 协方差谱求平方回转半径的表示、矩和 Laplace 变换；第三十一章对 Gaussian 闭环的中心化 bridge 推出周期双重谱及完整分布，以严格谱耦合比较开链与环链，并区分路径条件化与普通弱收敛。

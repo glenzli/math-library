@@ -32,6 +32,9 @@
 24. [字典序最大最小的逐层瓶颈冻结](24_lexicographic_max_min_and_universal_bottlenecks.md)
 25. [多面体上幂效用的分层极限](25_polyhedral_power_fairness_convergence_to_leximin.md)
 
+26. [第二十六章　分配总量相同时，怎样判断一种分配比另一种更均衡](26_majorization_lorenz_order_and_symmetric_concave_welfare.md)
+27. [第二十七章　总量不固定时，怎样寻找 Lorenz 有效前沿并用线性规划计算它](27_generalized_lorenz_efficiency_and_ordered_sum_linear_programs.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -51,3 +54,5 @@
 第二十章把权重灵敏度计算限制到稳定活跃面的切空间，并重算值函数曲率；第二十一章用临界锥推导折点的单侧导数与二阶值展开。
 
 第二十二章证明加权 Nash 乘积与比例公平正权支撑，计算截顶资源分配；第二十三章推导幂效用与对数衔接、最大最小极限和有限参数误差界。
+
+第二十六章从升序前缀建立相等总量时的 majorization / Lorenz 次序、排列凸包及双随机矩阵等价，并刻画所有对称凹福利；第二十七章以不足量函数推广到一般总量，论证广义 Lorenz 有效支撑、有序加权与线性规划扩张，并区分字典序最大最小。

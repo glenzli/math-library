@@ -39,6 +39,9 @@
 29. [同一段数据平移一格，去噪结果为什么不该变样](29_cycle_spinning_and_shift_equivariant_denoising.md)
 30. [冗余小波先阈值再合成，为什么未必解了分析范数优化](30_parseval_shrinkage_and_analysis_proximal_certificates.md)
 
+31. [第三十一章　函数有无数个小起伏时，只凭总变差仍能保证多少项小波逼近](31_bounded_variation_haar_weak_sequence_and_sharp_rates.md)
+32. [第三十二章　不允许随意挑选系数，而要逐级切分网格时，BV 逼近还能保持最优速度吗](32_adaptive_dyadic_tree_approximation_of_bv_functions.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -60,3 +63,5 @@
 第二十八章以可加成本动态规划证明最佳小波包基、叶预算精确求解、罚参数局限和保留系数预算联合优化。
 
 第二十九章将循环相位平均写成等变的 Parseval 收缩；第三十章比较冗余框架逐项阈值和分析范数近端，并给出可直接核对的证书。
+
+第三十一章用一维 BV 的同层局部变差预算证明 Haar 系数的弱序列计数与最佳少项锐速度，覆盖无数个跳点；第三十二章以变差阈值构造有限二叉切分树，证明树约束下仍有同阶最优量级，并区分自由稀疏与完整祖先链的预算。

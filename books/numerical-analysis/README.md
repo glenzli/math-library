@@ -236,6 +236,42 @@
 208. [第二百零八章 常量源项的指数作用、Phi 函数与分段重启误差](208_affine_exponential_phi_restart_error_budget.md)
 209. [第二百零九章 矩阵指数的缩放平方与前向、后向误差界](209_matrix_exponential_scaling_squaring_backward_bounds.md)
 210. [第二百一十章 Padé 矩阵指数的线性求解证书与结构保持](210_pade_matrix_exponential_solve_and_structure.md)
+211. [第二百一十一章 矩阵指数的 Fréchet 导数、非交换扰动与增广块公式](211_matrix_exponential_frechet_derivative_block_formula.md)
+212. [第二百一十二章 指数灵敏度的条件数、差分误差与同步平方](212_exponential_derivative_condition_finite_difference_certification.md)
+213. [第二百一十三章 正定矩阵对数的预解算子、导数与对数行列式灵敏度](213_spd_matrix_log_resolvent_derivative_logdet.md)
+214. [第二百一十四章 正定矩阵对数的逆缩放平方、反双曲正切级数与残差预算](214_spd_log_inverse_scaling_squaring_error_budget.md)
+215. [第二百一十五章 正定平方根的 Newton 迭代、交换条件与 Sylvester 残差证书](215_spd_square_root_newton_sylvester_residual.md)
+216. [第二百一十六章 满列秩矩阵的极分解、正交化 Newton 迭代与原残差认证](216_full_rank_polar_factor_newton_residual.md)
+217. [第二百一十七章 对称矩阵符号函数的 Newton 迭代与正负谱投影](217_symmetric_matrix_sign_newton_projector_certificates.md)
+218. [第二百一十八章 块矩阵符号函数求解 Sylvester 方程与残差证书](218_sylvester_block_sign_solution_residual_certificates.md)
+219. [第二百一十九章 连续 Lyapunov 方程的稳定性证书与残差误差转换](219_continuous_lyapunov_stability_residual_certificate.md)
+220. [第二百二十章 低秩 ADI 的 Lyapunov 残差因子、误差与不精确移位求解](220_low_rank_adi_lyapunov_residual_factor.md)
+221. [第二百二十一章 离散 Stein 方程、稳定性反向认证与幂传播界](221_discrete_stein_stability_residual_certificate.md)
+222. [第二百二十二章 离散 Stein 方程的 Smith 倍增、低秩因子与压缩误差](222_discrete_stein_smith_doubling_low_rank_compression.md)
+223. [第二百二十三章 连续代数 Riccati 方程的稳定根、Hamilton 块与残差](223_continuous_riccati_stabilizing_branch_residual.md)
+224. [第二百二十四章 Riccati 的 Newton–Kleinman 迭代、稳定单调轨道与有限残差](224_riccati_newton_kleinman_monotone_certification.md)
+225. [第二百二十五章 矩阵多项式特征值的伴随线性化与原残差传递](225_polynomial_eigenvalue_companion_pencil_residual.md)
+226. [第二百二十六章 矩阵多项式特征对的系数后向误差和简单特征值条件数](226_polynomial_eigenvalue_backward_error_condition.md)
+227. [第二百二十七章 对称定广义特征值问题的度量残差、惯性计数与子空间认证](227_definite_generalized_eigen_metric_residual.md)
+228. [第二百二十八章 对称定广义特征值的双系数扰动与结构化后向误差](228_definite_generalized_eigen_two_matrix_perturbation.md)
+229. [第二百二十九章 广义块反迭代的图空间收敛率与不精确移位求解](229_generalized_block_inverse_iteration_graph_bounds.md)
+230. [第二百三十章 块 Ritz 局部优化、预条件下降与驻点局限](230_block_ritz_local_preconditioned_trace_descent.md)
+231. [第二百三十一章 非正规矩阵的伪谱、预解范数与奇异值认证](231_nonnormal_pseudospectrum_resolvent_certificates.md)
+232. [第二百三十二章 预解算子的瞬态放大下界与矩阵指数轮廓上界](232_resolvent_transient_growth_contour_bounds.md)
+233. [第二百三十三章 复 Schur 块重排、Sylvester 分离量与非正规谱空间](233_schur_block_reordering_sylvester_separation.md)
+234. [第二百三十四章 非正规矩阵的斜谱投影、范数与交换残差](234_schur_oblique_spectral_projector_condition.md)
+235. [第二百三十五章 三角矩阵函数的 Parlett 递推与近重特征值](235_triangular_parlett_matrix_function_recurrence.md)
+236. [第二百三十六章 分块 Parlett 的 Sylvester 递推与矩阵函数误差预算](236_block_parlett_sylvester_error_budget.md)
+237. [第二百三十七章 非正规 Arnoldi 特征值的 Ritz 残差与双侧信息](237_nonnormal_arnoldi_ritz_two_sided_certificates.md)
+238. [第二百三十八章 内部特征值的调和 Ritz 提取与精化 Ritz 向量](238_harmonic_refined_ritz_interior_eigen_residual.md)
+239. [第二百三十九章 Arnoldi 的多项式重启、目标成分和有限精度证书](239_arnoldi_polynomial_restart_direction_certificates.md)
+240. [第二百四十章 隐式 QR 重启的多项式方向与截断 Arnoldi 关系](240_implicit_shifted_qr_arnoldi_restart_relation.md)
+241. [第二百四十一章 对称不定与奇异方程：MINRES 的多项式残量和最小二乘极限](241_symmetric_indefinite_minres_polynomial_and_singular_residual.md)
+242. [第二百四十二章 对称预条件 MINRES 的度量转换与秩亏选解](242_preconditioned_minres_metric_and_rank_deficient_selection.md)
+243. [第二百四十三章 FOM 与 GMRES 的残量关系、重启障碍及数值域收敛界](243_fom_gmres_residual_relation_and_restart_obstructions.md)
+244. [第二百四十四章 灵活 GMRES：变预条件、搜索方向秩与不精确矩阵作用](244_flexible_gmres_variable_preconditioning_and_inexact_residual_gap.md)
+245. [第二百四十五章 增广 GMRES 的粗空间消元与投影算子的可逆性](245_augmented_gmres_coarse_elimination_and_projected_invertibility.md)
+246. [第二百四十六章 Krylov 回收：矩阵变化后的粗空间重认证与投影更新](246_recycled_krylov_matrix_change_and_coarse_image_update_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -446,3 +482,39 @@
 第二百零七章建立非正规矩阵指数的 Krylov 演化缺陷、对数范数传播及高阶显式误差证书；第二百零八章建立奇异矩阵也适用的 Phi 源项响应、增广与分离 Krylov 两种构造、分段重启的局部至全局误差预算。
 
 第二百零九章建立矩阵指数 Taylor 缩放平方的前向与可交换后向误差、浮点平方缺陷传播；第二百一十章严格推导低阶 Padé 矩阵指数余项、反对称生成元的正交保持及线性求解原残差认证。
+
+第二百一十一章推导非交换矩阵指数的 Fréchet 导数、二阶余项、对称谱差商及增广块计算；第二百一十二章建立绝对与相对条件数、中心差分的截断和噪声平衡、同步平方中函数及导数的耦合误差预算。
+
+第二百一十三章用正定矩阵预解算子积分建立对数的非交换有限扰动、严格导数及二阶余项、保序性和对数行列式凹性；第二百一十四章建立逆缩放平方反双曲正切级数及可直接利用不精确正定根原残差的全局预算。
+
+第二百一十五章建立正定平方根的变换量平方 Newton 收敛、非交换原残差与 Sylvester 校正保正证书；第二百一十六章建立满列秩极分解、最近列正交因子、矩形 Newton 迭代及原矩阵对齐误差认证。
+
+第二百一十七章建立对称矩阵符号函数的缩放 Newton、正负谱投影和原矩阵取向证书；第二百一十八章建立 Sylvester 方程的指数积分逆界、块符号提取、非正规尺度与原方程认证。
+
+第二百一十九章建立连续 Lyapunov 方程积分解、不可见方向判据及正定候选的带残差稳定性反向认证；第二百二十章建立低秩 ADI 的精确残差因子、移位收缩以及有限精度线性求解的残差漂移预算。
+
+第二百二十一章建立离散 Stein 级数解、矩阵幂及原残差界、正定候选稳定认证与有限时间尾部；第二百二十二章建立 Smith 精确倍增及低秩因子压缩误差传播和独立原残差认证。
+
+第二百二十三章证明连续代数 Riccati 的稳定根唯一和正性、Hamilton 图空间、原残差误差及稳定性证书；第二百二十四章建立 Newton–Kleinman 的稳定单调收敛、不精确更新与局部固定点存在误差认证。
+
+第二百二十五章给出矩阵多项式伴随铅笔的有限特征对、行列式及无穷零点、原残差传递；第二百二十六章建立原系数加权最小后向误差的达到构造、简单特征值条件数和变量尺度不变性。
+
+第二百二十七章建立对称定广义特征值的正定度量、对偶残差、原铅笔惯性及子空间泄漏认证；第二百二十八章建立双系数扰动排序界、半正定相对矩阵序、固定度量最小对称后向误差和简单根方向导数。
+
+第二百二十九章建立广义块反迭代的图空间收缩、谱泄漏与不精确移位覆盖保护；第二百三十章建立低端谱的预条件块迹下降、扩展 Ritz 单调优化及驻点和目标覆盖的区别。
+
+第二百三十一章建立非正规伪谱的最小奇异值、逆范数与秩一扰动等价、Jordan平方根尺度及区域认证；第二百三十二章建立拉普拉斯预解的瞬态放大下界、全谱复轮廓传播上界与有限网格认证。
+
+第二百三十三章建立复Schur块谱重排、Sylvester分离量及不变图空间原残差；第二百三十四章建立斜谱投影的图表示、范数和轮廓等价、目标结构下交换残差的前向证书。
+
+第二百三十五章建立三角矩阵解析函数的Parlett递推、重复谱差商和交换残差局限；第二百三十六章建立分块Sylvester函数递推误差及不精确Schur输入的轮廓误差认证。
+
+第二百三十七章建立非正规Arnoldi Ritz原后向残差、真实谱条件与双侧信息、浮点关系认证；第二百三十八章建立调和Ritz内谱逆变换解释、精化Ritz最小原残差和低维到原问题认证。
+
+第二百三十九章建立Arnoldi多项式重启的空间包含、谱坐标比例、目标消去风险和滤波归一化误差；第二百四十章建立隐式移位QR、多项式首列等价、截断Arnoldi关系和浮点验收。
+
+第二百四十一章从对称 Lanczos 三对角关系推导 MINRES 的多项式极小化、不定谱偶 Chebyshev 界与奇异残量极限；第二百四十二章阐明固定正定预条件的度量、奇异选解、截断伪逆与解集距离认证。
+
+第二百四十三章建立非对称 FOM 与 GMRES 精确残量比例、重启停滞反例及数值域收缩界；第二百四十四章推导灵活右预条件的搜索关系、秩亏终止反例、内外层误差分离与逐列真实残量预算。
+
+第二百四十五章推导增广GMRES粗空间精确消元、限制可逆条件及不变谱块剔除；第二百四十六章建立矩阵变化后的真实像空间重认证、QR缩放、正交投影差与粗恢复缺陷界。

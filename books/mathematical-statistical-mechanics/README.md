@@ -58,6 +58,9 @@
 48. [第四十八章　为什么计数生成树的配分函数正好控制图上高斯场的归一化常数](48_weighted_spanning_tree_partition_and_gaussian_free_energy.md)
 49. [第四十九章　一棵随机生成树的不同边为何互相排斥，整个边集的边数又遵循怎样的分布](49_transfer_current_projection_and_tree_edge_count.md)
 
+50. [第五十章　允许一张图分成若干有根树时，质量项为什么成为森林的根权重](50_rooted_forest_partition_and_killed_green_kernel.md)
+51. [第五十一章　森林根的位置会互相排斥，根数却能用独立 Bernoulli 谱完整描述](51_root_determinantal_process_and_component_count_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -97,3 +100,5 @@
 第四十六章对固定边界离散 Gaussian 自由场证明调和分解、域 Markov 性质和协方差矩阵单调；第四十七章给吸收随机游走的 Green 占用表示、边界命中调和函数及 Schur 约化的有效二次能量。
 
 第四十八章从关联矩阵树子式证明加权矩阵树公式，将锚定高斯配分函数、有效电阻及单边改权与随机生成树联系起来；第四十九章用梯度协方差投影推导多边包含的行列式关系、两边协方差、边集计数的独立 Bernoulli 谱表示与准确支持。
+
+第五十章由辅助顶点的生成树双射建立有根森林配分函数、根边边缘概率和终止随机游走 Green 核；第五十一章推导根集主子式概率、两点负相关与根数 Bernoulli 谱表示、涨落响应及固定图小质量生成树和大质量孤立根极限。

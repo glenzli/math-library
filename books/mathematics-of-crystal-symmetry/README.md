@@ -38,6 +38,9 @@
 28. [第二十八章　把晶格各层邻点按 Gaussian 权相加，为什么倒格能换过来计算](28_lattice_gaussian_theta_and_reciprocal_poisson_duality.md)
 29. [第二十九章　同一格点密度下，简单、体心与面心立方格的 Gaussian 和怎样比较](29_unit_density_cubic_theta_shells_and_duality_order.md)
 
+30. [第三十章　给晶格一个保面积形变，全部 Gaussian 壳层怎样共同产生变分](30_theta_area_preserving_variations_and_shell_symmetry.md)
+31. [第三十一章　任意 Gaussian 尺度下，方格为什么是鞍点而三角格是局部极小](31_square_saddle_and_triangular_local_theta_minimum.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第二十四章用奇偶条件求体心和面心格的互为倒格关系与精确 Voronoi 胞；第二十五章用同一套胞几何计算填充、覆盖与最近格点误差的归一二阶矩。
 
 第二十八章证明周期 Gaussian 的晶格 Poisson 对偶、格点极值、平坦环面热迹及首层误差；第二十九章用单位密度简单、体心及面心立方格的 Jacobi Theta 级数和壳长比较，证明两端次序及自对偶尺度导数关系。
+
+第三十章以无迹对称矩阵参数化平面晶格的等面积形变，推导 Gaussian 和的一、二阶变分及二阶、四阶壳矩对称条件；第三十一章运用平面单位面积倒格的旋转关系与整数 Gaussian 矩，严格证明全尺度方格鞍点及三角格非退化局部极小，并明确区分局部与全局比较。

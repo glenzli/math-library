@@ -149,6 +149,16 @@
       "title": "第二十七章　只看一次加载不够，有限次嵌套反转能把阈值谱看清多少"
     },
     {
+      "id": "rate-independent-incremental-minimization-and-weighted-projection",
+      "file": "28_rate_independent_incremental_minimization_and_weighted_projection.md",
+      "title": "第二十八章　一次增量能量最小化为何等于在另一把尺上作凸投影"
+    },
+    {
+      "id": "global-stability-energy-balance-and-rate-independence",
+      "file": "29_global_stability_energy_balance_and_rate_independence.md",
+      "title": "第二十九章　什么时候“始终稳定并且能量账守恒”就等价于局部迟滞演化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

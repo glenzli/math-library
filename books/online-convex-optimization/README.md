@@ -32,6 +32,9 @@
 24. [固定分享与专家切换路径的先验](24_fixed_share_switching_experts_and_path_prior.md)
 25. [未知切换数的均匀混合与计数下界](25_unknown_switch_counts_beta_mixture_and_log_loss_lower_bounds.md)
 
+26. [第二十六章　对所有切换次数同时给保证，额外代价的最坏情况下界到底是多少](26_switch_class_redundancy_and_exact_minimax_tradeoffs.md)
+27. [第二十七章　切换专家时不只是次数重要，怎样让不同转移模式也自动获得相应的权重](27_dirichlet_markov_path_priors_and_transition_complexity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -49,3 +52,5 @@
 第二十章证明标量正乘积混合势到任意时域及比较对象的后悔界；第二十一章保留实际反馈平方和，建立二阶分区指数势界及分坐标自适应凸后悔。
 
 第二十二章以轮询或自适应线程处理延迟全梯度，并给出匹配阶数的块下界；第二十三章按实际到达顺序处理梯度，用精确回合重叠数控制累积延迟后悔。
+
+第二十六章从完整类别串的概率质量推出按切换次数分类保证的精确可行域和最小最大额外余量下界；第二十七章按未知 Markov 转移行的 Dirichlet 先验推导路径混合、条件预测、经验转移熵与额外复杂度及隐状态递推。

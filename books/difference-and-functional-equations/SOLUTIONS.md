@@ -1596,3 +1596,102 @@ $$
 若 $a\ne c$，取 $\chi=\kappa/(a-c)$ 可把耦合项完全去掉。若 $a=c$ 且 $\kappa\ne0$，括号恒为 $\kappa$ 而与 $\chi$ 无关；这与定理 29.1 中同一幂律方向不可用这种固定换基解开的现象一致。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$p_1(n)=\prod_{k=3}^{n-1}(k+2)/k=n(n+1)/(3\cdot4)=n(n+1)/12$；$p_2(n)=\prod_{k=3}^{n-1}(k-1)/k=2/(n-1)$，两式在 $n=3$ 时均为一。因此 $p_1(n)/n^2\to1/12$，$p_2(n)/(n^{-1})\to2$，相应 $c_1=1/12,c_2=2$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$\Delta=3-(-2)=5$。余项 $O(n^{-7})$ 对应 $\eta=6>5$，所以从充分晚的起点出发，归一极限误差由 (30.7) 为 $O(n^{-1})\|x_N\|$。若仅为 $O(n^{-6})$，则 $\eta=5=\Delta$，整体估计只给 $\|B_n\|=O(n^{-1})$，不能推出绝对可和。可能有更细的项级结构使其可和，但需要另行证明。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+唯一余项 $(1,2)$ 的加权量为 $n^{\lambda_2-\lambda_1}n^{-2}=n^{-2}n^{-2}=n^{-4}$，可和；其他余项为零，故 (30.8) 成立。基准对角因子非零，原矩阵上三角且两个对角条目正，所有步可逆。定理30.2因此给出可逆的归一基本积极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+只有一项非零，所以 $\sum\|B_n\|=1<\infty$。但 $I+B_N=\operatorname{diag}(0,1)$，之后各步为单位阵。因此 $U_n=\operatorname{diag}(0,1)$ 对所有 $n>N$，极限存在但秩为一。初值的第一坐标在开始一步就丢失了，不能由极限恢复，失效的是可逆性和初值与极限一一对应的结论，而非矩阵积收敛本身。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+基准因子为 $p_1(n)=n/2,p_2(n)=1/(n-1)$，唯一归一扰动条目 $(B_n)_{21}=1/2$。由递推得到
+$$
+ z_n=(a,b+a(n-2)/2)^\mathsf T,\qquad
+ x_n=\left(an/2,\frac{b+a(n-2)/2}{n-1}\right)^\mathsf T.
+$$
+$a=0,b=1$ 给第一坐标零、第二坐标 $1/(n-1)$ 的快衰减解；$a=1,b=0$ 给以 $n/2$ 增长为主、第二坐标趋 $1/2$ 的解。二者在起点线性无关，因而是整个二维解空间的一组基。若 $a\ne0$，第二归一坐标线性发散。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+目标 $\lambda_2=0$，所以 $a_1(n)=1-2/n,\ a_2(n)=1,\ a_3(n)=1+3/n$，分别为稳定、中心、增长方向（起点取 $N\ge3$）。第一方向乘积
+$$
+ \prod_{k=m+1}^{n-1}\frac{k-2}{k}
+       =\frac{(m-1)m}{(n-2)(n-1)}
+$$
+对 $m\ge N$、$n\ge m+1$ 成立；固定 $m$ 时分母增长为 $n^2$，乘积趋零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+对应尾解为
+$$
+ y_n=\begin{cases}
+ -b/\prod_{k=n}^{m}a_k,& n\le m,\\
+ 0,& n>m.
+ \end{cases}
+$$
+若 $n<m$，乘以 $a_n$ 正好去掉分母的首项，得到下一时刻值；$n=m$ 时 $a_my_m+b=-b+b=0$；$n>m$ 时恒为零且无输入。因此它满足递推，并且因 $a_k>1$，整个解的绝对值至多 $|b|$。如果进一步假定这些正向乘积趋无穷，它也是唯一有界解；本题只要求核对由尾和定义给出的解。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$\tau_i\le1/4$，由 (31.4)，$\|y\|_\infty\le1/(1-1/4)=4/3$。又 $\mathcal G_i0$ 恰为常序列 $e_i$，故
+$$
+ \|y-e_i\|_\infty
+   =\|\mathcal G_i y-\mathcal G_i0\|_\infty
+   \le\tau_i\|y\|_\infty\le1/3.
+$$
+此界仅用尾部余项范数，不依赖谱间隙的大小。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+由 (31.6)，$n^{-2}x_n\to c_1e_1-3c_2e_2$。两常数均正（事实上 $\lambda_1=\lambda_2$ 且取相同起点使 $c_1=c_2$），坐标基向量线性无关，所以极限非零。若前两个系数均为零，则 $x_n=5\varphi^{(3)}_n$，实际领先指数为 $-1$，有 $n x_n\to5c_3e_3$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+原基本矩阵为
+$$
+ V_n=\begin{pmatrix}n/2&0\\(n-2)/(2(n-1))&1/(n-1)\end{pmatrix},
+ \qquad P_n=\operatorname{diag}(n/2,1/(n-1)).
+$$
+右乘和左乘逆因子分别为
+$$
+ V_nP_n^{-1}=
+ \begin{pmatrix}1&0\\(n-2)/(n(n-1))&1\end{pmatrix}\to I,\qquad
+ P_n^{-1}V_n=\begin{pmatrix}1&0\\(n-2)/2&1\end{pmatrix}.
+$$
+第二矩阵的左下角无界。这说明按每个基解的主因子整体归一，比按行坐标分别归一的要求弱，且可在后一种方法失败时仍成立。
+
+</div>

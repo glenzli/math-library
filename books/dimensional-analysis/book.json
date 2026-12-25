@@ -149,6 +149,16 @@
       "title": "第二十七章　低频 Laplace 读数也有第二项，为何正性仍未保证累计量的第二项可逆"
     },
     {
+      "id": "two-term-power-inverse-and-composition-cancellation",
+      "file": "28_two_term_power_inverse_and_composition_cancellation.md",
+      "title": "第二十八章　响应尺度的第二项怎样传入反函数，又怎样在串联变换中消失"
+    },
+    {
+      "id": "logarithmic-inverse-corrections-and-zero-index-instability",
+      "file": "29_logarithmic_inverse_corrections_and_zero_index_instability.md",
+      "title": "第二十九章　逆尺度带对数时，怎样求下一项；主指数为零又为何完全不同"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

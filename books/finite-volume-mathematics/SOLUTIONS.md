@@ -1207,3 +1207,99 @@ $$
 **24.5** 由 (24.2)，固定 $T$ 上误差至多为 $O(h^2+\tau)$。若 $\tau$ 与 $h$ 同阶，只能保证一阶；若 $\tau$ 与 $h^3$ 同阶，空间项给二阶。两种情况下比较原理都成立，误差项大小的不同并不是隐式格式突然不稳定。
 
 </div>
+
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+由定理25.2，$u_1,u_2\ge0$ 且 $u_1+u_2=2$。第一个方程为
+$$
+ u_1+\tau(u_1^2-u_2^2)=0.
+$$
+代入 $u_2=2-u_1$，$u_1^2-u_2^2=4u_1-4$，故
+$$
+ u_1=\frac{4\tau}{1+4\tau},\qquad
+ u_2=\frac{2+4\tau}{1+4\tau}.
+$$
+两项均严格正，和为二。第二个方程由第一个与质量约束自动满足，唯一性由定理25.1保证。$\tau\to0$ 时恢复原初值，$\tau\to\infty$ 时两坐标均趋一。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+总量为 $1\cdot4+3\cdot0=4$，总权为四，故同质量常向量是 $(1,1)^\mathsf T$。任何固定点 $u=S_\tau u$ 都满足 $L\Phi(u)=0$，左乘 $\Phi(u)^\mathsf T$ 后由 (25.1) 得 $c_{12}(\Phi(u_1)-\Phi(u_2))^2=0$。正边权与 $\Phi$ 的严格单调性给 $u_1=u_2$，再用总量限制得唯一常值一。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+逆函数为 $\beta(w)=\operatorname{sgn}(w)|w|^{1/3}$，其原函数从零起积为 $\frac34|w|^{4/3}$。所以
+$$
+ J(w)=\sum_i\mu_i\left(\tfrac34|w_i|^{4/3}-f_iw_i\right)
+            +\tfrac\tau2w^\mathsf TLw .
+$$
+第一项的正幂指数 $4/3>1$ 保证严格凸且超线性增长，减线性项不破坏强制性；二次边能量半正定。虽然在零点不能假设有光滑有界的二阶导数，$J$ 仍连续可微严格凸，并有唯一极小点。其一阶条件即 (25.3)，由逆映射得到唯一原变量解。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+设 $\mu_i=1$，只取 $c_{12}=c_{21}=1$，其它全部边权零，初值 $f=(1,0,0)^\mathsf T$。第三节点的方程独立为 $u_3=f_3=0$，所以每一步都保持零；连通分量 $\{1,2\}$ 都是正值（其总量正）。全图正总量并不意味着每个独立分量都有正总量；比较原理只保证非负，而严格正性结论需要正权图连通或者逐连通分量有正总量。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+由 $\mathbf1^\mathsf TL=0$，(25.2) 给 $\sum_i\mu_i u_i=\sum_i\mu_i f_i$，故加权均值保持。取凸函数 $\eta(s)=\frac12(s-\bar f)^2$，导数 $s-\bar f$ 单调；(25.7) 给相应平方熵不增，并且下降量至少为 $\tau\sum_{i<j}c_{ij}(u_i-u_j)(\Phi(u_i)-\Phi(u_j))$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$m=3$ 有 $\rho=2,\kappa_m=3/4$，不等式为 $(a-b)(a^3-b^3)\ge(3/4)(a^2-b^2)^2$。左减右为
+$$
+ (a-b)^2\left(a^2+ab+b^2-\tfrac34(a+b)^2\right)
+   =\tfrac14(a-b)^4\ge0.
+$$
+直接证得所需不等式，且对于 $a\to b>0$，其原来两侧的比值趋一，吻合锐常数结论。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+零均值条件为 $\mu_1z_1+\mu_2 z_2=0$。将 $z_2=-\mu_1z_1/\mu_2$ 代入 Rayleigh 商，得到
+$$
+ \frac{c(z_1-z_2)^2}{\mu_1 z_1^2+\mu_2 z_2^2}
+ =c\frac{(\mu_1+\mu_2)^2/\mu_2^2}{\mu_1(\mu_1+\mu_2)/\mu_2}
+ =c(1/\mu_1+1/\mu_2).
+$$
+零均值非零空间只有一维，因此上述商就是准确谱隙。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$\lambda_*=2$，$\bar f=1$，$\kappa_2=8/9$，所以 (26.8) 给 $\gamma=2(8/9)\cdot2=32/9$。直接把 $u=(1+h,1-h)$ 代入方程，有 $\dot h=-[(1+h)^2-(1-h)^2]=-4h$，故 $h(t)=h(0)e^{-4t}$。方差 $\mathcal V=h^2$，真实方差按 $e^{-8t}$ 下降。普适界 $32/9<8$ 不是这个简单图上的最佳指数；它在更一般的非线性和图结构下仍统一可用。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+由 (26.9)，只要 $\sum_j\log(1+\gamma\tau_j)=\infty$ 就能得到方差趋零。若无穷多 $\tau_j\ge1$，相应项至少 $\log(1+\gamma)>0$；否则余下步长均小于一，用凹性 $\log(1+\gamma s)\ge s\log(1+\gamma)$，由 $\sum_j\tau_j=\infty$ 得对数和发散。若取 $\tau_j=2^{-j-1}$，步长和有限且 $\sum_j\log(1+\gamma\tau_j)\le\gamma\sum_j\tau_j<\infty$，于是 (26.9) 右侧的乘积趋一个严格正的常数。此估计自身便不能推出当初始偏差非零时方差趋零。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+平方差恒等式给每个步长下
+$$
+ \mathcal V(u^{n+1})+\tfrac12\|u^{n+1}-u^n\|_M^2
+       +\tau_n (u^{n+1})^\mathsf TL((u^{n+1})^m)
+       =\mathcal V(u^n).
+$$
+最后的耗散项由 (26.4) 非负。在 $n=0,\ldots,K-1$ 上相加，方差望远镜相消，保留 $\frac12\sum_{n<K}\|u^{n+1}-u^n\|_M^2\le\mathcal V(u^0)$。令 $K\to\infty$ 得所述不等式。证明每步只要求 $\tau_n>0$，无固定步长要求。
+
+</div>

@@ -164,6 +164,16 @@
       "title": "第三十章　冗余小波先阈值再合成，为什么未必解了分析范数优化"
     },
     {
+      "id": "bounded-variation-haar-weak-sequence-and-sharp-rates",
+      "file": "31_bounded_variation_haar_weak_sequence_and_sharp_rates.md",
+      "title": "第三十一章　函数有无数个小起伏时，只凭总变差仍能保证多少项小波逼近"
+    },
+    {
+      "id": "adaptive-dyadic-tree-approximation-of-bv-functions",
+      "file": "32_adaptive_dyadic_tree_approximation_of_bv_functions.md",
+      "title": "第三十二章　不允许随意挑选系数，而要逐级切分网格时，BV 逼近还能保持最优速度吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

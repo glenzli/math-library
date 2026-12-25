@@ -32,6 +32,9 @@
 24. [平衡点已经验到了，怎样证明附近的扰动真的会退回去](24_quadratic_lyapunov_stability_with_jacobian_enclosures.md)
 25. [绕周期轨道一圈之后，如何用残差证明乘子在单位圆内](25_monodromy_residuals_and_discrete_lyapunov_certificates.md)
 
+26. [第二十六章　知道返回矩阵算得多准，怎样认证落在单位圆内外的乘子个数](26_contour_multiplier_counts_and_singular_value_certificates.md)
+27. [第二十七章　已经核准谱簇的重数，怎样认证稳定与不稳定子空间的位置](27_riesz_projector_residual_and_invariant_subspace_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -47,3 +50,5 @@
 第二十二章建立后验收缩半径与根位置、导数逆的验证证书；第二十三章用统一参数管及增广折叠图验证整段解支，并区分重叠与同根证书。
 
 第二十四章以带 Jacobian 包围的二次型判断平衡点局部稳定；第二十五章用变分方程残差、离散 Lyapunov 余量和相位区分验证返回映射的乘子。
+
+第二十六章利用连续轮廓最小奇异值、有限角度采样及矩阵同伦认证非正规返回矩阵的代数乘子计数；第二十七章构造 Riesz 投影，以残差和轮廓逆界控制整个广义谱簇的不变空间间隙与沿参数的投影变化。

@@ -134,6 +134,16 @@
       "title": "第二十四章　端点的函数值发散了，怎样仍然把积分围住"
     },
     {
+      "id": "periodic-analytic-trapezoidal-and-alias-certificates",
+      "file": "25_periodic_analytic_trapezoidal_and_alias_certificates.md",
+      "title": "第二十五章　周期函数的梯形求积为何可能有指数级精度，但仍需要解析性证书"
+    },
+    {
+      "id": "bernstein-ellipse-clenshaw-curtis-error-bounds",
+      "file": "26_bernstein_ellipse_clenshaw_curtis_error_bounds.md",
+      "title": "第二十六章　普通区间没有周期接缝，怎样仍然利用复解析性认证快速求积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

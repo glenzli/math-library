@@ -164,6 +164,16 @@
       "title": "第三十章　同样会被完全吸收，为什么一维和二维要等不同长的时间"
     },
     {
+      "id": "finite-set-occupation-resolvent-and-transient-capacity",
+      "file": "31_finite_set_occupation_resolvent_and_transient_capacity.md",
+      "title": "第三十一章　把单个占据时钟推广到有限点集，为什么仍只需求一个有限维线性系统"
+    },
+    {
+      "id": "recurrent-finite-set-potential-energy-and-survival-asymptotics",
+      "file": "32_recurrent_finite_set_potential_energy_and_survival_asymptotics.md",
+      "title": "第三十二章　复返维数里的 Green 值都发散，怎样从有限差中恢复一组点的精确长尾系数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

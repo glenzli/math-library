@@ -139,6 +139,16 @@
       "title": "第二十五章　混合结果看起来一样，制备标签里可能还藏着多少信息"
     },
     {
+      "id": "rank-deficient-state-tangents-and-regular-sld-information",
+      "file": "26_rank_deficient_state_tangents_and_regular_sld_information.md",
+      "title": "第二十六章　密度矩阵已经有零特征值，还能否定义局部可测信息"
+    },
+    {
+      "id": "bures-second-order-metric-and-rank-creation",
+      "file": "27_bures_second_order_metric_and_rank_creation.md",
+      "title": "第二十七章　状态只发生二阶秩变化，为什么 Bures 距离仍能在一阶长度尺度上读到它"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

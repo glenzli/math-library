@@ -30,6 +30,9 @@
 22. [平滑聚合基的局部性与逼近界](22_smoothed_aggregation_locality_and_approximation.md)
 23. [Galerkin 粗矩阵的符号及预条件](23_signed_galerkin_coarse_edges_and_preconditioning.md)
 
+24. [第二十四章　粗系统只含少量减能量边，能否用一个更小的矩阵核准全部稳定性](24_signed_coarse_low_rank_schur_and_inverse_corrections.md)
+25. [第二十五章　粗系统的少数减项接近临界时，怎样避免每个方向都多花工作](25_signed_coarse_inverse_series_and_deflated_preconditioners.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -47,3 +50,5 @@
 第十八章在累积阻力坐标上构造所有层的正交调和帽函数，得到精确能量截断误差；第十九章从层次基推出逆矩阵、行列式和格林核，再解释高斯二次型中的独立偏差与节点协方差。
 
 第二十章用块内加权路径常数证明粗空间逼近性和对称两网格收缩；第二十一章用局部广义特征方向建立不依赖权重对比度的收缩及预条件证书。
+
+第二十四章由减项边的低秩小 Schur 矩阵建立带符号粗能量的惯性、临界零空间和精确逆修正，附残差正定性证书；第二十五章引入截断逆、预条件谱和残差能量包围，并证明对少数近临界方向作低秩精确补偿即可按其余谱控制收缩。

@@ -36,6 +36,9 @@
 28. [缓慢收缩标量递推的幂律与临界外力](28_harmonic_step_recurrences_and_power_law_forcing.md)
 29. [幂零链的对数放大与两模态共振](29_jordan_blocks_and_logarithms_in_harmonic_step_recurrences.md)
 
+30. [第三十章　每一步的矩阵余项很小，为什么逐模态除去主幂次后仍可能变大](30_harmonic_step_systems_weighted_product_stability.md)
+31. [第三十一章　逐坐标归一不能同时收敛时，怎样仍构造全部独立的幂律模态](31_summable_remainders_and_asymptotic_modal_bases.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -55,3 +58,5 @@
 第二十四章证明有限维连续平移空间的自动光滑性及指数多项式分类；第二十五章分析等距采样的混叠，证明最小递推和 Hankel 精确秩并计算系数恢复。
 
 第二十六章以基本轨道区间拼接 Abel 坐标和实参数迭代，区分不同迭代根；第二十七章以归一化轨道及统一导数乘积证明吸引固定点的规范 Schröder 共轭。
+
+第三十章证明实对角主矩阵的加权可和余项乘积收敛与谱差阈值，给出普通可和却逐坐标归一发散的反例；第三十一章以相对指数的前向和、反向尾和及有界序列收缩构造所有渐近幂律基解，无需加权可和条件。
