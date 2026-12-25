@@ -663,6 +663,41 @@ $$
 
 </div>
 
+<div data-mb-solution="ch12-ex06-answer" data-mb-for="ch12-ex06">
+
+**解 12.6。** 在 $L$ 的坐标 $x$ 与平凡线的坐标 $y$ 上，$S(E)$ 是 $[0,1]\times S^1$ 按 $(1,x,y)\sim(0,-x,y)$ 粘接的空间，即圆周反射的映射环面，亦即 Klein 瓶。$\mathfrak o_E$ 与 $\mathfrak o_L$ 相同，因为直和增加的定向平凡线不改变回返符号。向量 $(0,1)$ 给处处非零截面，故 $e_{\mathfrak o}(E)=0$。在式 (12.8) 中取 $\mathcal L=\underline{\mathbb Z}$、$r=2$，得到短正合列
+$$
+0\to H^j(S^1;\mathbb Z)\xrightarrow{\ \pi^*\ }H^j(S(E);\mathbb Z)
+\xrightarrow{\ \pi_!\ }H^{j-1}(S^1;\mathfrak o_L)\to0.
+$$
+右侧只在 $j=2$ 时非零，为 $\mathbb Z/2$，左侧只在 $j=0,1$ 时非零，为 $\mathbb Z$。所以 $H^0,H^1$ 各为 $\mathbb Z$，$H^2=\mathbb Z/2$，更高次为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex07-answer" data-mb-for="ch12-ex07">
+
+**解 12.7。** $\gamma\oplus\gamma$ 的过渡矩阵将同一个非零标量重复两次，行列式是它的平方，始终为正。两因子的取向系统按式 (12.4) 自然相消。式 (12.7) 把所求杯方识别为这一有定向平面丛的整数欧拉类。记 $a=w_1(\gamma)$，它是 $\mathbb{RP}^2$ 的模二一次生成元，因为拉到 $\mathbb{RP}^1$ 给 Möbius 线丛。模二上同调环为 $\mathbb F_2[a]/(a^3)$，故由命题 12.6，杯方的模二约化为 $a^2\ne0$。另一方面，$\mathbb{RP}^2$ 标准胞腔的整数上链在一次到二次之间乘二，给 $H^2(\mathbb{RP}^2;\mathbb Z)=\mathbb Z/2$。所以这个杯方是唯一非零的整数类。
+
+</div>
+
+<div data-mb-solution="ch12-ex08-answer" data-mb-for="ch12-ex08">
+
+**解 12.8。** 底圆走一圈在 $f_m$ 下得到绕行 $m$ 次的闭路，因此拉回丛的回返符号为 $(-1)^m$。若 $m$ 偶数，取向系统平凡，拉回线丛可取全局单位截面，欧拉类为零。若 $m$ 奇数，则取向系统仍是变号系统，例题 12.8 的胞腔计算给扭曲整数一次群 $\mathbb Z/2$。其模二约化为 $w_1(f_m^*L)=f_m^*w_1(L)$，在底圆生成路上取值 $m\bmod2=1$。所以扭曲欧拉类为非零生成元。这个判据同时包括负绕行和常值映射。
+
+</div>
+
+<div data-mb-solution="ch12-ex09-answer" data-mb-for="ch12-ex09">
+
+**解 12.9。** $D(L)$ 回缩到底圆，$S(L)$ 也是一条圆。两者的零次普通整数群间的限制是同构。一次的限制，经圆盘丛回缩识别为二重覆盖 $S(L)\to S^1$ 对一次上同调的拉回，即乘二（生成元若独立取向则可能差一个负号）。对的长正合列于是给出
+$$
+0\longrightarrow H^1(D(L),S(L);\mathbb Z)
+\longrightarrow\mathbb Z\xrightarrow{\ 2\ }\mathbb Z
+\longrightarrow H^2(D(L),S(L);\mathbb Z)\longrightarrow0.
+$$
+所以相对一次群为零，二次群为 $\mathbb Z/2$。用 $p^*\mathfrak o_L$ 作系数时，定理 12.4 给出 $H^1(D(L),S(L);p^*\mathfrak o_L)\cong H^0(S^1;\mathbb Z)=\mathbb Z$，$1$ 对应 $U_L^{\mathrm{tw}}$。其纤维上的恒等映射模二后是唯一非零的纤维类，因此约化恰给模二 Thom 类。普通整数的相对一次群为零，无法给出这份模二类的普通整数提升。
+
+</div>
+
 ## 第十三章
 
 <div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">

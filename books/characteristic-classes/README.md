@@ -64,7 +64,7 @@
 - Raoul Bott、Loring W. Tu，[Characteristic Classes](https://link.springer.com/chapter/10.1007/978-1-4757-3951-0_5)，见 *Differential Forms in Algebraic Topology*（1982，第 266–305 页）。可对照复线丛的陈类与欧拉类的关系。
 - Danny Calegari，[Introduction to Differential Geometry，第 4 章](https://math.uchicago.edu/~dannyc/courses/riem_geo_2019/differential_geometry.pdf#page=31)（2022 年讲义，第 31–38 页）。可并读联络、曲率与陈形式的规范化；本书第六章用曲面上的 Stokes 公式和零点绕数证明积分公式。
 
-第十一章用实射影丛和模二 Thom 类构造高阶 Stiefel–Whitney 类；第十二章从球丛相对正合列读出 Euler 乘法与子流形自交。
+第十一章用实射影丛和模二 Thom 类构造高阶 Stiefel–Whitney 类。第十二章从球丛相对正合列读出 Euler 乘法与子流形自交，再用取向局部系统把第二章的 Möbius 回返符号连到整数扭曲 Thom 类、欧拉类及其模二约化。
 
 第十三、十四章用三重重叠的 Clifford 符号证明 Spin 提升障碍是第二 Stiefel–Whitney 类；再用相位平方根和整数 Bockstein 描述 Spin-c 存在性、行列式与扭转。
 
