@@ -1882,3 +1882,55 @@ $$
 所以 $B$ 在两像之和上是 $1-r^{-2}$ 乘单位，在其正交补上为零；此和的维数是 $2r$。由差算子自伴，其范数平方等于 $B$ 的范数，从而 $\|P_{12}-P_{23}\|=\sqrt{1-r^{-2}}$。
 
 </div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1 解。** 对角矩阵的谱是对角元组成的集合，因此 $\sigma(h)=\{-2,0,3\}$，$\|h\|=3$。$3I-h$ 的对角元为 $5,3,0$，范数为 $5>3$。对实变量分别代入 $t_+=\max(t,0)$、$t_-=\max(-t,0)$，得到 $h_+=\operatorname{diag}(0,0,3)$ 和 $h_-=\operatorname{diag}(2,0,0)$。它们的谱正平方根分别是 $\operatorname{diag}(0,0,\sqrt3)$ 和 $\operatorname{diag}(\sqrt2,0,0)$。正部与负部在不同对角坐标上非零，逐坐标相乘为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2 解。** 右移是等距算子，所以 $S^*S=I$，谱为 $\{1\}$。其像是由 $e_1,e_2,\ldots$ 张成的闭子空间，$P=SS^*$ 是到此像的正交投影。$Pe_0=0$、$Pe_1=e_1$，故 $0,1$ 都是特征值。若 $\lambda\ne0,1$，则
+$$
+(P-\lambda I)^{-1}=\frac{1}{1-\lambda}P-\frac1\lambda(I-P).
+$$
+用 $P^2=P$、$P(I-P)=0$ 乘回去便得到 $I$，故 $\sigma(P)=\{0,1\}$。式 (37.3) 比较 $1-xy$ 与 $1-yx$ 的可逆性，推广到 $\lambda I-xy$ 时须除以 $\lambda$。这个例子中 $SS^*$ 有非零核而 $S^*S$ 可逆，零点确实不能一起比较。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3 解。** $\lambda(I)=2-1=1$。因为 $|a_{jj}|=|\langle e_j,ae_j\rangle|\le\|a\|$，所以 $|\lambda(a)|\le3\|a\|$。取 $a=\operatorname{diag}(1,-1)$，范数为一而读数为三，故 $\|\lambda\|=3$。正投影 $\operatorname{diag}(0,1)$ 的读数是 $-1$。单位的读数虽为一，泛函范数也须为一才能通过命题 37.5 的检验。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4 解。** 若 $a-z1$ 在 $\mathcal A$ 中有逆 $b$，将左右两个逆等式施以 $T$，得到 $T(b)$ 是 $T(a)-z1$ 在 $\mathcal B$ 中的逆。因此 $\sigma_{\mathcal B}(T(a))\subseteq\sigma_{\mathcal A}(a)$。对自伴元 $a^*a$ 应用该包含，注意 $T(a^*a)=T(a)^*T(a)$，再用两边的范数恒等式与引理 37.2，得到
+$$
+\|T(a)\|^2=r_{\mathcal B}(T(a)^*T(a))\le r_{\mathcal A}(a^*a)=\|a\|^2 .
+$$
+证明只用 $T$ 保留代数运算与星运算，有界性由这个不等式得到。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5 解。** $c_0$ 在一致极限下封闭，也在乘以任意有界序列及取点态共轭后保持，故商的乘法和星运算良定义。商完备可由以下构造看出。对商中的 Cauchy 列选一个子列，使第 $j$ 个相邻差的商范数小于 $2^{-j}$，并为该差选范数小于 $2^{1-j}$ 的代表。从子列首项的一份代表起步，在 $\ell^\infty$ 中逐项加上这些差的代表。该级数收敛，且每个部分和的商类就是子列的相应项。因此级数和的商类是子列的极限，也是原 Cauchy 列的极限。
+
+对 $y\in c_0$，有 $\limsup|x_n-y_n|=\limsup|x_n|$，故商范数至少为该上极限。反过来，取 $y$ 为 $x$ 的前 $N$ 项截断，则 $\|x-y\|_\infty=\sup_{n>N}|x_n|$，令 $N$ 趋于无穷得反向不等式。上极限公式给次乘性，且 $\|[x]^*[x]\|=\limsup|x_n|^2=\|[x]\|^2$，所以 $\mathcal A$ 是含幺 $C^*$ 代数。
+
+$a=a^*$ 且 $a^2=1$。当 $\lambda\ne\pm1$ 时，$(a-\lambda1)^{-1}=(a+\lambda1)/(1-\lambda^2)$。而 $a-1$ 和 $a+1$ 都代表不趋于零的序列，且乘积为零，因此两者都不可逆，$\sigma_{\mathcal A}(a)=\{-1,1\}$。对 $C^*(1,a)$ 用 (37.2) 的函数表述，在两个谱点分别取值。依命题 37.5 证明中的等范延拓与单位上的范数检验，各自延拓为 $\mathcal A$ 的态，仍在 $a$ 上读出所选谱点。
+
+</div>
+
+<div data-mb-solution="ch37-ex06-answer" data-mb-for="ch37-ex06">
+
+**37.6 解。** 若 $c_0$ 中有乘法单位，对每个单位坐标序列 $e_n$ 相乘都应保持 $e_n$，故单位的每个坐标为一，而常数一序列不趋于零。对 $x\in c_0$，算子作用给 $(L_a+\lambda I_{\mathcal A})x=((a_n+\lambda)x_n)_n$，所以其范数至多为 $\sup_n|a_n+\lambda|$。每个 $e_n$ 都是范数为一的输入，在它上面输出的范数恰是 $|a_n+\lambda|$，故上界就是算子范数。
+
+将算子送到序列 $(a_n+\lambda)_n$，得到乘法、单位与共轭的逐点对应，并且刚才的范数等式保证等距。所得序列的极限就是 $\lambda$。反过来，收敛序列减去其极限便是一个趋零序列，所以每个收敛序列都由单位化中的唯一元素得到。
+
+</div>

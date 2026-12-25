@@ -42,14 +42,15 @@
 34. [图代数何时简单，怎样在正元下面找到真无限投影](34_finite_graph_cofinality_simplicity_and_properly_infinite_corners.md)
 35. [矩阵因子的 Jones 投影、基本构造与指数](35_matrix_factor_jones_projection_and_finite_index.md)
 36. [矩阵 Jones 塔与 Temperley–Lieb 关系](36_finite_matrix_jones_tower_and_temperley_lieb_relations.md)
+37. [只给代数运算和范数，怎样重新得到算子](37_abstract_cstar_positivity_and_gelfand_naimark.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
+第一至四章用矩阵、伴随和正交投影，可先读[《线性代数》](https://github.com/glenzli/math-library/blob/main/books/linear-algebra/README.md)及[《泛函分析》第五章](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/05_hilbert_space_and_orthogonal_projections.md)。进入具体表示前可核对[《泛函分析》第十五章](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/15_resolvent_and_spectral_radius.md)的复算子谱和谱半径公式。
 
-第五章把有限维计算推广到具体含幺 $C^*$ 代数，第六章用正泛函构造表示，并以交换子刻画纯态。第七章延拓态、恢复范数并拼成通用 GNS 表示；第八章比较强弱算子拓扑，用双交换子描述含幺星子代数的闭包。后续可读抽象 $C^*$ 代数的具体表示与有界强闭包。
+第五章把有限维计算推广到具体含幺 $C^*$ 代数，第六章用正泛函构造表示，并以交换子刻画纯态。第七章延拓态、恢复范数并拼成通用 GNS 表示。要从抽象公理出发，可在第七章后接读[第三十七章](37_abstract_cstar_positivity_and_gelfand_naimark.md)，先用谱证明平方为正，再构造分离所有元素的态及其直和表示，并给出无单位情形的单位化。第八章比较强弱算子拓扑，用双交换子描述含幺星子代数的闭包。
 
 第九章从块压缩推广到任意矩阵星子代数的保迹条件期望，并量化交替投影。第十章把完全正映射的两个 Schwarz 等号合为乘法域判据，再求保迹映射的固定代数。
 
