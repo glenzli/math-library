@@ -142,6 +142,32 @@ h(\sqrt{2})\cdot h(\sqrt{2})=\frac94.
 $$
 两边不同。这个双射还是保序的，却已不是带乘法的结构的同构。
 
+## 2.5 为指定参数补足量词见证
+
+上一节以有理数作候选论域，发现它没有留下实数结构中 $x\cdot x=2$ 的正根。若我们只要求小结构含有指定参数，可以从这些参数出发，遇到在大结构中成立的存在式就收进一个见证。新元素本身也会成为参数，所以要重复这个过程。
+
+**定理 2.8（向下 Löwenheim–Skolem 定理）。** 设 $L$ 为带等号的一阶语言，逻辑变量可数，每个非逻辑符号的元数有限。设 $\mathcal B$ 是论域为 $B\ne\varnothing$ 的 $L$-结构，$C\subseteq B$。在经典集合论中，有初等子结构 $\mathcal A\preccurlyeq\mathcal B$，其论域 $A$ 满足
+$$
+C\subseteq A,\qquad
+\lvert A\rvert\le\max\{\aleph_0,\lvert L\rvert,\lvert C\rvert\}.
+$$
+这里 $\lvert L\rvert$ 计非逻辑符号的个数。若 $\kappa$ 是无限基数且 $\lvert L\rvert\le\kappa\le\lvert B\rvert$、$\lvert C\rvert\le\kappa$，则 $A$ 可以取恰好大小 $\kappa$。
+
+**证明。** 写 $\mu=\max\{\aleph_0,\lvert L\rvert,\lvert C\rvert\}$。取 $b_0\in B$，令 $A_0=C\cup\{b_0\}$，用来处理 $C$ 为空的情形。在第 $n+1$ 步保留 $A_n$，并向其中加入两类元素。
+
+1. 对每个函数符号 $f$，加入一切 $f^{\mathcal B}(\bar a)$，其中 $\bar a$ 取自 $A_n$ 且长度恰是 $f$ 的元数。常元的值也加入，可把它看作零元函数的值。
+2. 对每个公式 $\psi(x,\bar u)$ 与参数元组 $\bar a\in A_n^{|\bar u|}$，若 $\mathcal B\models\exists x\,\psi(x,\bar a)$，加入一个在 $\mathcal B$ 中实际满足 $\psi(x,\bar a)$ 的元素。可预先良序化 $B$，每次取最靠前的见证。
+
+若 $|A_n|\le\mu$，有限元组的总数至多 $\mu$。一条公式虽可包含任意多的符号，但每条只用有限多个，故公式可以编码为至多 $\mu$ 个字母上的有限字，总数至多 $\mu$。两类请求各至多有 $\mu$ 个，每个只增加至多一个元素。由无限基数的有限幂及可数并计数，得到 $|A_{n+1}|\le\mu$，以及 $A=\bigcup_{n<\omega}A_n$ 也满足 $|A|\le\mu$。
+
+$A$ 非空。任一有限元组的坐标全都在某个共同的 $A_n$ 中，所以 $A$ 在每个函数下封闭，且包含全部常元。把函数与关系限制在 $A$ 上便有 $L$-子结构 $\mathcal A$。同理，任何在大结构中成立、参数来自 $A$ 的存在式，其所有参数都已在同一轮出现，下一轮就有一个见证进入 $A$。定理 2.4 因而给出 $\mathcal A\preccurlyeq\mathcal B$。
+
+若要取恰好大小 $\kappa$，先选 $D\subseteq B$，$|D|=\kappa$，对种子集 $C\cup D$ 应用刚证的上界。得到的 $A$ 含有 $D$，上界与下界都为 $\kappa$。
+
+**例题 2.9（从有理种子扩到可数初等子结构）。** 沿用例题 2.7 的实数结构 $(\mathbb R,<,\cdot)$，任给至多可数个需保留的实数构成的集合 $S$。能否保留 $S$ 与所有有理数，同时把论域缩为可数？
+
+**解。** 把 $\mathbb Q\cup S$ 作为种子交给定理 2.8，所得初等子结构至多可数。它包含无穷的 $\mathbb Q$，所以恰可数。在所有允许的见证选择下，$1,2$ 已进入种子，而上一节的公式 $\psi(x,1,2)$ 在实数中有唯一见证 $\sqrt2$，故这个点也必在所得子结构中。存在不意味着任选一个包含 $\mathbb Q\cup S$ 的可数子结构都可用，上一节已说明只取 $\mathbb Q$ 会漏掉什么。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第二章)
@@ -179,5 +205,11 @@ $$
 \{b\in B:\mathcal B\models\psi(b,\bar a)\}
 $$
 是有限集，那么它的每个元素都在 $A$ 中。反过来，若只知 $\mathcal A$ 是 $\mathcal B$ 的非空子结构，且对所有这样的公式与参数，凡在 $\mathcal B$ 中只有有限多个解，解就全在 $A$ 中，能否推出 $\mathcal A\preccurlyeq\mathcal B$？
+
+</div>
+
+<div data-mb-exercise="ch02-ex06">
+
+**练习 2.6（语言本身也占用基数）。** 设 $\kappa$ 是不可数基数，$L$ 只有等号和 $\kappa$ 个常元名。在论域大小严格超过 $\kappa$ 的结构 $\mathcal B$ 中，把不同常元解释为不同元素。求 $\mathcal B$ 的初等子结构可能达到的最小基数。说明即便种子为空，为什么一般也不能把定理 2.8 的上界改成 $\max\{\aleph_0,\lvert C\rvert\}$。
 
 </div>
