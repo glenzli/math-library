@@ -277,6 +277,11 @@
       "title": "第五十三章　把钟停在一个随机时刻，能否真的捉到零点"
     },
     {
+      "id": "continuous-local-martingale-bracket-and-ito-formula",
+      "file": "54_continuous_local_martingale_bracket_and_ito_formula.md",
+      "title": "第五十四章　一般连续鞅，怎样按二次变差积分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2399,3 +2399,53 @@ $$
 **解 53.5。** 分两侧积分分部，$-\frac12\int_{\mathbb R\setminus\{0\}}g f''$ 等于 $\frac12\int f'g'+\frac12 g(0)(f'(0+)-f'(0-))$。而零点原子给 $-\theta g(0)Gf(0)=-\frac12g(0)(f'(0+)-f'(0-))$，恰抵消该边界项。剩下的二次型没有对零点另计导数，且对换 $f,g$ 不变。
 
 </div>
+
+## 第五十四章
+
+[返回第五十四章习题](54_continuous_local_martingale_bracket_and_ito_formula.md#习题)
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**解 54.1。** 布朗运动的括号为 $[B]_t=t$，所以定理 54.1 的停止公式给出 $[M]_t=t\wedge\tau$。对 $f(x)=x^2$ 用定理 54.5，
+$$
+(M\cdot M)_t=\frac12\big(M_t^2-t\wedge\tau\big).
+$$
+因 $|M_s|\le1$，$\mathbb E\int_0^t M_s^2\,\mathrm d[M]_s\le t$，故这个积分是真鞅，其期望为零。于是 $\mathbb E M_t^2=\mathbb E(t\wedge\tau)$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**解 54.2。** 因 $M$ 的独立高斯增量均值为零、在 $[s,t]$ 上的方差为 $t^2-s^2$，$M^2-t^2$ 是鞅。故 $[M]_t=t^2$。括号等式给出
+$$
+[Y]_t=\int_0^t s^2\,\mathrm d(s^2)=\frac{t^4}{2}.
+$$
+对确定的阶梯权重，积分是独立正态增量的确定线性组合，均值为零，方差为相应的加权方差和。以阶梯逼近 $s$，在 $L^2$ 中取极限可得到特征函数的收敛，因此 $Y_t$ 服从 $N(0,t^4/2)$，$t=0$ 时是零点质量。对等距用极化，用常值一的积分表示 $M_t$，得到
+$$
+\operatorname{Cov}(Y_t,M_t)=\int_0^t s\,\mathrm d(s^2)=\frac{2t^3}{3}.
+$$
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**解 54.3。** $K$ 的 Lebesgue 测度为零，故按长度看 $H$ 几乎处处为 $7$。而 $[M]=C$，$C$ 对应的 Stieltjes 测度全部集中在 $K$ 上，故 $\mu_{[M]}$ 下 $H$ 几乎处处为 $3$。停止后应用积分等距知，$H-3$ 的积分二阶矩为零，再让停止界趋于无穷，得到 $H\cdot M=3M$。其括号为 $\int_0^t H_s^2\,\mathrm dC(s)=9C(t)$。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**解 54.4。** $H$ 可写成 $\mathbf1_{\{0<s\le\sigma\}}-\mathbf1_{\{0<s\le\tau\}}$，两项都左连续适应，因而可预测。两项分别用推论 54.3 的停止等式，得到 $H\cdot M=M^\sigma-M^\tau$。因 $H^2=H$，其括号为
+$$
+\int_0^t\mathbf1_{\{\tau<s\le\sigma\}}\,\mathrm d[M]_s
+=[M]_{t\wedge\sigma}-[M]_{t\wedge\tau}.
+$$
+若两个停止括号相同，则结果为零起点零括号的连续局部鞅，故 $M^\sigma=M^\tau$ 不可区分。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**解 54.5。** 令 $f(x,y)=e^{x-3y/2}$，题中过程 $Z_t=f(X_t,D_t)$。有 $f_x=f_{xx}=f$ 及 $f_y=-3f/2$。因为三份有限变差测度 $\mathrm dV,\mathrm dD,\mathrm d[M]$ 都是 $\mathrm dC$，式（54.3）的有限变差系数为 $1-3/2+1/2=0$，故 $Z_t=1+\int_0^t Z_s\,\mathrm dM_s$。要确认真鞅，用 $Z_t=e^{B_{C(t)}-C(t)/2}$。对 $s\le t$，$B_{C(t)}-B_{C(s)}$ 独立于 $\mathcal F^B_{C(s)}$，服从方差为 $C(t)-C(s)$ 的中心正态（方差为零时等于零）。其指数减半方差后的期望为一，所以 $\mathbb E[Z_t\mid\mathcal F^B_{C(s)}]=Z_s$，且 $\mathbb E Z_t=1$。
+
+</div>

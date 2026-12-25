@@ -4,6 +4,8 @@
 
 当前版本为扩写中的阶段稿。
 
+第一至八章从布朗增量构造 Itô 积分、连续版本和停止规则。要读任意连续局部鞅的时间变换，可在第八章后先接读[第五十四章](54_continuous_local_martingale_bracket_and_ito_formula.md)：它从平方增量构造括号，再证明一般的积分和 Itô 公式。随后[第二十二章](22_continuous_martingale_quadratic_variation_clock.md)才把括号当成新时钟。
+
 ## 正文
 
 1. [简单被积过程与 Itô 等距](01_introduction_to_stochastic_calculus.md)
@@ -59,6 +61,7 @@
 51. [第五十一章　只知道布朗路的终点，怎样补出它没有记录的面积](51_brownian_bridge_area_and_independent_series_simulation.md)
 52. [第五十二章　轨道不在零点等一整段，却能在那里花掉正时间](52_sticky_brownian_local_time_clock_and_interface.md)
 53. [第五十三章　把钟停在一个随机时刻，能否真的捉到零点](53_sticky_brownian_resolvent_and_zero_atom.md)
+54. [第五十四章　一般连续鞅，怎样按二次变差积分](54_continuous_local_martingale_bracket_and_ito_formula.md)
 
 [习题解答](SOLUTIONS.md)
 

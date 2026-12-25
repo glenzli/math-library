@@ -4,7 +4,7 @@
 
 ## 22.1　时钟的平段必须对应鞅路径的平段
 
-设 $M$ 是满足通常滤过条件的实值连续局部鞅，$M_0=0$。写 $A_t=\langle M\rangle_t$，它连续非减且 $A_0=0$，假定 $A_t\to\infty$ 几乎处处。令
+设 $M$ 是满足通常滤过条件的实值连续局部鞅，$M_0=0$。使用[第五十四章定理 54.1](54_continuous_local_martingale_bracket_and_ito_formula.md)构造 $A_t=[M]_t=\langle M\rangle_t$。它连续非减且 $A_0=0$，假定 $A_t\to\infty$ 几乎处处。令
 $$
 \tau_u=\inf\{t\ge0:A_t>u\},\qquad u\ge0 .
 \tag{22.1}
@@ -13,7 +13,12 @@ $$
 
 **引理 22.1（零二次变差区间）。** 在一个全概率事件上，$M$ 在每段 $A$ 保持常数的时间区间上也保持常数，包括区间端点。
 
-**证明。** 对每个非负有理数 $r$，令 $\sigma_r=\inf\{t\ge r:A_t>A_r\}$，这按相同的有理时间检验是停时。由连续性，从 $r$ 到 $\sigma_r$ 的 $A$ 保持常数。两个停住的局部鞅之差 $M_{t\wedge\sigma_r}-M_{t\wedge r}$ 的二次变差是 $A_{t\wedge\sigma_r}-A_{t\wedge r}$，恒为零；这可视为用指标 $\mathbf1_{\{r<t\le\sigma_r\}}$ 积分得到的停段增量。零二次变差的连续局部鞅以局部化和等距式可知恒为其初值，故这里恒为零。对所有有理 $r$ 取交：每个非退化的平段内部都有有理 $r$，这些结论配合连续性便给出整个平段及两端的常数值。
+**证明。** 对每个非负有理数 $r$，令 $\sigma_r=\inf\{t\ge r:A_t>A_r\}$。$A_r$ 在时刻 $r$ 已知，可用 $r$ 之后的有理时刻检验严格超过，再由右连续性得到停时性质。由连续性，从 $r$ 到 $\sigma_r$ 的 $A$ 保持常数。第五十四章推论 54.3 的停止等式给出
+$$
+M_{t\wedge\sigma_r}-M_{t\wedge r}
+=\int_0^t\mathbf1_{\{r<s\le\sigma_r\}}\,\mathrm dM_s,
+$$
+其括号为 $\int_0^t\mathbf1_{\{r<s\le\sigma_r\}}\,\mathrm dA_s=0$，所以它不可区分地等于零。对所有有理 $r$ 取交。若 $s<t$ 且 $A_s=A_t$，则对 $s<r<t$ 的每个有理 $r$ 都有 $t\le\sigma_r$，所以 $M_t=M_r$。令这些 $r$ 趋于 $s$，连续性给出 $M_t=M_s$。
 
 ## 22.2　指数鞅在新时钟上给出正态增量
 
@@ -24,18 +29,18 @@ M_t=\beta_{A_t}.
 $$
 此结果也称 Dambis–Dubins–Schwarz 时间变换。它允许 $A$ 有平段，只要求总二次变差最终不受有限值限制。
 
-**证明。** 先看路径：若 $u_j\to u$，那些 $\tau_{u_j}$ 在每条满足假设的路径上有界，任一聚点 $s$ 满足 $A_s=u$。这样的 $s$ 都落在同一个 $A$ 平段（或单点），由引理 22.1 处处具有同一 $M$ 值，故 $M_{\tau_{u_j}}\to M_{\tau_u}$；同理 $\beta_0=M_0=0$。固定 $U<\infty$ 和 $\lambda\in\mathbb R$。对实虚两部分应用[第七章](07_ito_formula_for_continuous_ito_processes.md)的 Itô 公式，
+**证明。** 先看路径。若 $u_j\to u$，则 $\tau_{u_j}$ 在每条满足假设的路径上有界，因为 $A$ 最终超出共同的时钟上界。任一聚点 $s$ 满足 $A_s=u$，这样的 $s$ 都落在同一个 $A$ 平段（或单点）上。由引理 22.1，这些时刻的 $M$ 值都相同，故 $M_{\tau_{u_j}}\to M_{\tau_u}$。同理 $\beta_0=M_0=0$。$M$ 连续适应，故 $M_{\tau_u}$ 对 $\mathcal F_{\tau_u}$ 可测。固定 $U<\infty$ 和 $\lambda\in\mathbb R$。对实部和虚部应用第五十四章定理 54.5，其中 $X=M^{\tau_U}$，有限变差变量 $D=A^{\tau_U}$，得到
 $$
 Z_t=\exp\!\left(i\lambda M_{t\wedge\tau_U}
 +\tfrac12\lambda^2 A_{t\wedge\tau_U}\right)
 $$
-是复值局部鞅：二阶项恰好抵消显示的二次变差增量。其模长至多 $e^{\lambda^2U/2}$，故是可对有限停时取样的一致可积鞅。对 $0\le u\le v\le U$ 分别停在 $\tau_u,\tau_v$，消去已知的起点指数后得到
+为复值局部鞅，因为 $\partial_y+\tfrac12\partial_{xx}$ 作用在 $e^{i\lambda x+\lambda^2 y/2}$ 上为零。其模长至多 $e^{\lambda^2U/2}$，故为有界鞅。对 $0\le u\le v\le U$ 使用 $\tau_u,\tau_v$ 采样。两者几乎必然有限，可先以 $\tau_u\wedge n,\tau_v\wedge n$ 采样。对任意 $E\in\mathcal F_{\tau_u}$ 以 $E\cap\{\tau_u\le n\}$ 检验等式，再由有界支配取极限。由 $A_{\tau_u}=u$、$A_{\tau_v}=v$，消去起点指数，得
 $$
 \mathbb E[e^{i\lambda(\beta_v-\beta_u)}\mid\mathcal G_u]
 =e^{-\lambda^2(v-u)/2}.
 \tag{22.3}
 $$
-右边是 $N(0,v-u)$ 的特征函数，不依赖过去；由特征函数的唯一性可知增量为该正态律并独立于 $\mathcal G_u$。这与已证连续性、适应性和起点一起给出标准布朗运动。最后 $A_t=A_{\tau_{A_t}}$，$t$ 在该值的水平区间内，故 $M_t=M_{\tau_{A_t}}$，即 (22.2)。
+对每个正概率事件 $E\in\mathcal G_u$，将式（22.3）乘 $\mathbf1_E$ 取期望并除以 $\mathbb P(E)$，得到在 $E$ 上的增量分布有 $N(0,v-u)$ 的特征函数。由[特征函数唯一性](https://sites.math.duke.edu/~rtd/PTE/PTE5_011119.pdf#page=136)（Durrett 第五版定理 3.3.11），这个分布相同于 $N(0,v-u)$，也就与 $E$ 的选择无关。故增量服从该正态律且独立于 $\mathcal G_u$。结合连续性、适应性与起点，即得布朗运动性质。最后 $A_t=A_{\tau_{A_t}}$，$t$ 在该值的水平区间内，故 $M_t=M_{\tau_{A_t}}$，即式（22.2）。
 
 ## 22.3　得到一个布朗运动，不代表时钟是外部给定的
 
