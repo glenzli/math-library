@@ -209,6 +209,8 @@
 
 与数学分析、测度积分、优化及凝聚数学分析专题并读。
 
+[第四章](04_hahn_banach_real_extension.md)从实延拓导出复等范延拓和对偶范数公式。这些结果在[第十章](10_weak_convergence_and_hilbert_subsequences.md)用于建立范数关于弱收敛的下半连续性，在[第十一章](11_bidual_spaces_and_reflexivity.md)用于分辨闭子空间，也给[第十四章](14_fredholm_alternative_and_compact_spectrum.md)的有限维核构造有界投影。
+
 第十七、十八章从定义域建立无界自伴性与 Cayley 变换，再用闭型和 Friedrichs 延拓构造具体微分算子。第十九、二十章回到有界自伴算子，由连续演算构造谱投影及 Borel 演算，进一步获得循环乘法模型与无界实乘子的定义域。一般正规算子的谱表示可另行展开。
 
 第二十一章从自伴算子的有界频带分块建立 Stone 酉群对应；第二十二章用 Laplace 预解及 Yosida 逼近证明收缩版 Hille–Yosida，并验证隐式 Euler 极限。
