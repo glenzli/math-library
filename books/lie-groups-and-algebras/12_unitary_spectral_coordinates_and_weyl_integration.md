@@ -4,7 +4,7 @@
 
 ## 12.1 特征基坐标
 
-设 $n$ 为正整数。令 $\mathbb T=\{z\in\mathbb C:|z|=1\}$，$T\subset\mathrm U(n)$ 是对角酉矩阵组成的群。用 $D(z)=\operatorname{diag}(z_1,\ldots,z_n)$，以 $\mathrm U(n)/T$ 中的右陪集 $[Q]$ 表示一组有序特征轴（每列向量的相位不再区分）。谱定理说明
+设 $n$ 为正整数。令 $\mathbb T=\{z\in\mathbb C:|z|=1\}$，$T\subset\mathrm U(n)$ 是对角酉矩阵组成的群。用 $D(z)=\operatorname{diag}(z_1,\ldots,z_n)$，以 $\mathrm U(n)/T$ 中的左陪集 $[Q]=QT$ 表示一组有序特征轴。这个陪集是 $Q$ 在 $T$ 的右乘作用下的轨道，因而各列向量的相位已被商去。谱定理说明
 $$
 \Psi([Q],z)=QD(z)Q^*
 $$

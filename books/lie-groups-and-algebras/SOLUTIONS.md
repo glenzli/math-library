@@ -1532,3 +1532,49 @@ $$
 反过来，若 $F:G\to H$ 是微分为 $\ell$ 的李群同构，按练习 26.4，它的提升的微分是 $\widetilde\ell$，故这个提升就是 $\widetilde F$。从 $\pi_H\widetilde F=F\pi_G$ 得 $\widetilde F(K_G)\subseteq K_H$。若 $y\in K_H$，取 $\widetilde F(x)=y$，则 $F(\pi_G(x))=\pi_H(y)=e_H$。由 $F$ 单射，$\pi_G(x)=e_G$，即 $x\in K_G$。所以两核确实按 $\widetilde F$ 对应。
 
 </div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**练习 27.1 的解答。** 取 $U=\{g\in O(2):\det g=-1\}$。行列式连续且在 $O(2)$ 上只取 $\pm1$，故 $U$ 非空且既开又闭。行列式在共轭下不变，而 $T$ 上行列式恒为 $1$，故 $U$ 不与 $T$ 中任何共轭类相交。任取一个反射矩阵，左平移把 $T$ 送到 $U$，两者等 Haar 测度且合起来是全群。所以 $1_U$ 是连续类函数，在全群的归一化积分为 $1/2$，在 $T$ 上却恒为零，任何仅以它在 $T$ 上的值为输入的环面积分都无法区分它与零函数。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**练习 27.2 的解答。** 选 $\theta\notin\pi\mathbb Z$，则 $t(\theta)$ 有两个不同特征值，故与它交换的酉矩阵必须分别保持两个坐标轴。在 $\mathrm{SU}(2)$ 中这样的矩阵恰为 $T$，所以 $T$ 是最大环面。任一正规化元素把两条坐标轴保持或交换。逐一保持的矩阵在 $T$ 内，交换两轴的可用 $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ 代表其陪集。因此 $W$ 有两个元素，非单位元把 $\theta$ 送到 $-\theta$。
+
+在商 $\mathfrak{su}(2)/\mathfrak t$ 中，可用形如 $\left(\begin{smallmatrix}0&u\\-\bar u&0\end{smallmatrix}\right)$ 的实二维方向作代表。它给出与不变内积下正交补相同的行列式，因为两种空间都与该商线性同构并与环面共轭相容。$\operatorname{Ad}_{t(\theta)^{-1}}$ 将 $u$ 乘上 $e^{-2\mathrm i\theta}$，故 $J(t(\theta))=|1-e^{-2\mathrm i\theta}|^2=4\sin^2\theta$。于是
+$$
+\int_{\mathrm{SU}(2)}|\operatorname{tr}g|^2\,d\mu_G(g)
+=\frac12\int_0^{2\pi} (4\cos^2\theta)(4\sin^2\theta)\,\frac{d\theta}{2\pi}
+=1 .
+$$
+最后一步用 $\cos^2\theta\sin^2\theta=\tfrac14\sin^2(2\theta)$，而一周期上的 $\sin^2$ 平均为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**练习 27.3 的解答。** $t$ 的三个特征值是单位圆上的三次单位根。任意两根的夹角的余弦都是 $-1/2$，故弦长的平方为 $2-2(-1/2)=3$。三对相乘得 $J(t)=27$。
+
+与 $s$ 交换的矩阵保持特征值 $1$ 的二维复平面与特征值 $z$ 的复直线，反过来保持这两个正交特征空间的酉矩阵都与 $s$ 交换。因此中心化子为 $U(2)\times U(1)$ 的分块副本，实维数是 $4+1=5$，大于对角环面的维数 $3$。所以 $s$ 奇异。取 $g_u=\operatorname{diag}(R(u),1)$，其中 $R(u)$ 是前两坐标上的实平面旋转，$0<u<\pi/4$。它与 $s$ 交换，故每个 $(g_uT,s)$ 都在 $\Psi^{-1}(s)$。若 $g_uT=g_vT$，则 $R(v-u)$ 是对角矩阵，这迫使 $v-u=0$，因为它的绝对值小于 $\pi/4$。于是这些原像彼此不同。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**练习 27.4 的解答。** $T_1\times T_2$ 是紧连通交换子群。若一个环面包含它，把该环面分别投影到 $G_i$，得到含 $T_i$ 的紧连通交换子群。投影像紧而闭，故是嵌入李子群；因 $T_i$ 极大，投影像只能是 $T_i$。这证明 $T_1\times T_2$ 已经极大。
+
+正规化直积环面等价于每个分量正规化相应环面，所以正规化子是 $N_{G_1}(T_1)\times N_{G_2}(T_2)$，得 Weyl 群 $W_1\times W_2$。用各因子不变内积的正交直和，环面李代数的正交补为 $\mathfrak m_1\oplus\mathfrak m_2$，且 $\operatorname{Ad}_{(t_1,t_2)^{-1}}$ 分别作用在两个分量。行列式按块相乘，得 $J(t_1,t_2)=J_1(t_1)J_2(t_2)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**练习 27.5 的解答。** 由第七章的四元数模型，$t(\theta)=\operatorname{diag}(e^{\mathrm i\theta},e^{-\mathrm i\theta})$ 的像是绕一根固定轴转过 $2\theta$ 的旋转，故 $T'$ 是该轴的旋转环面，也是最大环面。因为 $\rho|_T$ 满射到 $T'$ 且 $\ker\rho=\{\pm I\}\subseteq T$，有 $\rho^{-1}(T')=T$。若 $g$ 正规化 $T$，则 $\rho(g)$ 正规化 $T'$。反过来，若 $\rho(g)$ 正规化 $T'$，对 $T'=\rho(T)$ 的共轭取原像，便得 $gTg^{-1}=T$。由于 $\rho$ 满射，正规化子诱导的商同态满射；若一个 $g$ 的像落入 $T'$，则 $g\in T$，故商同态也单射。
+
+对等式 $\rho\circ c_t=c_{\rho(t)}\circ\rho$ 求微分，得 $D\rho$ 交织两边的伴随作用。它把 $\operatorname{Lie}(T)$ 同构到 $\operatorname{Lie}(T')$，因而两边作用在各自环面李代数的商向量空间上的行列式相同。该商可用不变内积的正交补计算，所以 $J_{\mathrm{SO}(3)}(\rho(t(\theta)))=J_{\mathrm{SU}(2)}(t(\theta))=4\sin^2\theta$。若 $\phi$ 是 $\mathrm{SO}(3)$ 的旋转角，这个因子写作 $4\sin^2(\phi/2)$。最后，映射 $\phi=2\theta\bmod 2\pi$ 把归一化角度测度 $d\theta/(2\pi)$ 送到 $d\phi/(2\pi)$。把 $\theta$ 的区间分成两个长度为 $\pi$ 的半周，分别换元后每段贡献目标测度的一半，故两边的加权环面测度正按此覆盖相容。
+
+</div>

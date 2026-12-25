@@ -144,6 +144,11 @@
       "title": "第二十六章　李代数同态怎样积分为李群同态"
     },
     {
+      "id": "maximal-tori-and-weyl-integration",
+      "file": "27_maximal_tori_and_weyl_integration.md",
+      "title": "第二十七章　最大环面怎样给紧群的共轭类作坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
