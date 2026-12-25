@@ -32,6 +32,7 @@
 24. [颤抖手完美性：微小失误怎样筛掉边界均衡](24_trembling_hand_perfection_and_admissibility.md)
 25. [开局抽整张计划，能换成临场分别抽签吗](25_perfect_recall_and_kuhn_behavioral_equivalence.md)
 26. [不必把纯策略一张张列出，怎样精确解双人零和树](26_zero_sum_sequence_form_and_dual_certificates.md)
+27. [没有走到的两处，能各自怎么猜](27_sequential_equilibrium_and_consistent_beliefs.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +49,5 @@
 第二十一章区分复制子静止点、Nash 均衡与对称势，并在切向严格负定时证明全支持收敛。第二十二章对零和双群体给时均间隙、守恒与周期，并展示向内点均衡回拉怎样改变最后状态。
 
 第二十五章用自己的行动前缀证明 Kuhn 实现等价，并以遗忘反例区分边缘与联合；第二十六章用局部流量和线性对偶精确夹住双人零和树的均衡值。
+
+学完第十六章的信号博弈和第二十五章的完全记忆，可以读第二十七章。该章用同一列扰动计算所有信息集的信念，证明一步偏离判据与有限树上的序贯均衡存在性。
