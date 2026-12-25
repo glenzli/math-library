@@ -32,6 +32,7 @@
 23. [正则虚拟值与最优单物拍卖](23_regular_virtual_values_and_optimal_single_item_auctions.md)
 24. [上尾分位、定成交率与收益曲线凹包](24_quantile_revenue_curves_and_concave_envelopes.md)
 25. [熨平虚拟值与非正则单物最优拍卖](25_ironed_virtual_values_and_optimal_auctions.md)
+26. [大家都能使用的设施，怎样确定该建多少](26_public_goods_efficiency_and_voluntary_provision.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +49,5 @@
 第十八章计算完备状态商品下的风险分担；第十九章从支付空间推出正状态价格，区分可复制交付与非唯一报价。
 
 第二十四章将固定成交率的单买者收益解释为报价曲线的最小凹上包络；第二十五章证明熨平虚拟价的最优性，并以实现取等的平局规则和支付例完成非正则情形。
+
+[第二十六章](26_public_goods_efficiency_and_voluntary_provision.md)从两户居民共用步道出发，比较公共品有效供给、自愿出资均衡和个性化单位价格，并检验总收益增加后各户的效用变化。
