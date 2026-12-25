@@ -764,6 +764,11 @@
       "title": "第一百五十章 数据处理等号的统计充分性与相对熵定量恢复"
     },
     {
+      "id": "kolmogorov-extension-polish-coordinates",
+      "file": "151_kolmogorov_extension_polish_coordinates.md",
+      "title": "第一百五十一章 连续状态的柱集与 Kolmogorov 扩张"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

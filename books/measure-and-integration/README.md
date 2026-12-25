@@ -164,6 +164,7 @@
 148. [第一百四十八章 不同部件分拆精确约束产生的块互信息与全局信息代价](148_distinct_partition_conditioned_mutual_information.md)
 149. [第一百四十九章 凸函数散度的奇异部分、有限分割与数据处理不等式](149_convex_f_divergence_singular_perspective_partition_processing.md)
 150. [第一百五十章 数据处理等号的统计充分性与相对熵定量恢复](150_data_processing_equality_statistical_recovery_kl_deficit.md)
+151. [第一百五十一章 连续状态的柱集与 Kolmogorov 扩张](151_kolmogorov_extension_polish_coordinates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -217,7 +218,7 @@
 
 第五十五章用有限选择与精细覆盖证明 Vitali 区间定理；第五十六章从非中心极大函数推导 Lebesgue 点与密度定理。
 
-第五十七章证明集合代数前测度扩张及有限与 σ 有限唯一性；第五十八章从一致有限柱集表构造无穷有限字母乘积测度。
+从有限观测构造过程时，先读[第五十七章的前测度扩张](57_caratheodory_extension_from_algebra_premeasures.md)，再看[第五十八章的有限字母柱集](58_consistent_finite_cylinders_and_infinite_product_measures.md)。[第十三章的紧度量空间测度正则性](13_radon_measures_and_riesz_markov.md)给出紧内逼近的工具，[第一百五十一章](151_kolmogorov_extension_polish_coordinates.md)用它构造连续状态的轨迹概率，并说明任意指标时柱 σ 代数与积拓扑的 Borel σ 代数的关系。
 
 第五十九章构造测度完备化并区分因子与整体乘积的完备次序；第六十章以原域可测版本证明完备乘积上的截面及 Fubini 结论。
 
