@@ -164,6 +164,11 @@
       "title": "第三十章　发送端知道高斯偏置，为什么不必用功率先把它扣掉"
     },
     {
+      "id": "source-channel-separation",
+      "file": "31_source_channel_separation.md",
+      "title": "第三十一章　信源压缩和带噪传输何时可以分开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
