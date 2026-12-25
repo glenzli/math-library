@@ -224,6 +224,16 @@
       "title": "第四十二章　二元风险只看成功次数，怎样少付一点序贯代价"
     },
     {
+      "id": "continuous-time-martingale-regularization",
+      "file": "43_continuous_time_martingale_regularization.md",
+      "title": "第四十三章　只在网格上记账，怎样补全整条鞅路径"
+    },
+    {
+      "id": "continuous-time-optional-sampling",
+      "file": "44_continuous_time_optional_sampling.md",
+      "title": "第四十四章　时刻由观察决定，还能怎样取条件平均"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

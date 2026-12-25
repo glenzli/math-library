@@ -1708,3 +1708,92 @@ $P_0=u$ 给 $Y_0=0$、$\mathbb E M_\infty=0$。第一项鞅差的方差是 $u(1-
 **解 42.5。** 下一次成功的 Beta 混合预测为 $(2+1/2)/(5+1)=5/12$，失败为 $7/12$，故乘数为 $5/6,7/6$，按真实 $1/2,1/2$ 加权平均为一。用已经看过的样本只为**下一步**预测，经验成功率是 $2/5$，乘数为 $4/5,6/5$，条件均值也为一，因为预测权重在新读数到来前已经确定。若每一步用整段样本重新拟合所有旧数据，一个样本时最佳分子已经总为一，比真实路径概率 $1/2$ 大一倍，鞅性质在第一步就不成立。
 
 </div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 开始时只知道两个符号都公平且独立，故 $\mathbb E Y=0$。看到 $A$ 后，$\mathbb E[A(1+B)\mid A]=A$。当 $B$ 也已揭晓，$Y$ 本身可知。因此三个时间段 $[0,1/3)$、$[1/3,2/3)$、$[2/3,1]$ 的读数分别是 $0,A,A(1+B)$，两个跳幅分别是 $A$ 和 $AB$。若 $B=-1$，最后一段回到零，但中段的绝对值为一，故全程最大绝对值为一；若 $B=1$，终值的绝对值为二，故最大绝对值为二。因为 $B$ 公平，这两个最大值各以概率 $1/2$ 出现。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 按 $m,m-1,\ldots,n$ 排序时，信息域递增，塔式性质使 $U_k-U_\infty$ 成为可积鞅，绝对值是非负次鞅。对 $\varepsilon>0$，第六章引理 6.1 给
+$$
+\mathbb P\!\left(\max_{n\le k\le m}|U_k-U_\infty|>\varepsilon\right)
+\le \frac{\mathbb E|U_n-U_\infty|}{\varepsilon}.
+$$
+令 $m\to\infty$，左边的事件递增到 $\{\sup_{k\ge n}|U_k-U_\infty|>\varepsilon\}$。再令 $n\to\infty$，该尾事件递减，概率上界由引理 43.3 趋于零。对所有正有理 $\varepsilon$ 取共同的概率一事件，即证明几乎必然收敛。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $\mathcal F_{t+}$ 是子 $\sigma$-代数，并随 $t$ 递增；各旧信息域都含零集的子集，新滤过也含。对 $t<T$，若事件属于每个 $\mathcal F_{s+}$（$s>t$），则对任意 $u>t$ 可选 $s\in(t,u)$，事件属于 $\mathcal F_{s+}\subseteq\mathcal F_u$。因此它属于 $\mathcal F_{t+}$。反向包含由递增性得到，故新滤过右连续。由条件期望的塔式性质，$M'$ 对新滤过是真鞅，定理 43.4 给 càdlàg 修正。反例 43.6 在 $t_0$ 的右侧各信息域已经知道 $Y$，故 $\mathcal F_{t_0+}=\sigma(Y)$，新过程在 $t_0$ 为 $Y$，原过程在该刻为零。添入右侧信息改变了这次确定时刻的条件平均。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 在嵌套的 $D_n$ 上应用第六章定理 6.2。因为这些网格都以 $T$ 为终点，得到
+$$
+\mathbb E\!\left[\max_{s\in D_n}|\widetilde M_s|^p\right]
+\le (p/(p-1))^p\,\mathbb E|M_T|^p.
+$$
+最大值逐网格递增。对每条右连续路径，任一 $t<T$ 的值可用 $t$ 右侧的网格值逼近，且 $T$ 已在网格中，因此网格上确界等于全时域上确界。用单调收敛，再取 $p$ 次根即得结论。若滤过直到 $T$ 才揭晓一个公平符号，鞅可在 $t<T$ 时恒为零、在 $T$ 跳到这个符号。只读 $T$ 左侧的稠密网格会错过这一次跳跃。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 写 $M^{[n]}$ 为 $[0,n]$ 上的修正。$M^{[n+1]}$ 的限制与 $M^{[n]}$ 都是 $[0,n]$ 上的 càdlàg 修正，定理 43.4 给二者在同一满概率事件上逐时相等。对所有正整数 $n$ 取交，得到一个满概率事件 $C$，其补集属于 $\mathcal F_0$。在 $C$ 上，从任意覆盖 $t$ 的有限窗口取 $M^{[n]}_t$，所得值与窗口无关；在补集上定为零。每个固定时刻使用一个预先选定的窗口，故新值适应且是原 $M_t$ 的修正。每个有限区间上的路径都有所需单侧性质，因而全时间也是 càdlàg。任意两个这样的修正在每个整数窗口内不可区分，再取可数交便给出全时间的不可区分性。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 当 $t<1/3$，$\{\tau\le t\}$ 为空；在 $[1/3,2/3)$，此事件为 $\{A=1\}$，此时 $A$ 已知；$t\ge2/3$ 时为全空间。故 $\tau$ 是停时。由（44.1），$C\in\mathcal F_\tau$ 等价于 $C\cap\{A=1\}\in\mathcal F_{1/3}$、$C\cap\{A=-1\}\in\mathcal F_{2/3}$。前一条恰好检查第一次可能停下时的事件，后一条与第一条合起来保证全部 $C$ 已在 $2/3$ 时可知。若 $A=1$，停下时 $M_\tau=1$；若 $A=-1$，停下时 $M_\tau=-(1+B)$。所以 $M_\tau$ 在 $1,0,-2$ 处分别有概率 $1/2,1/4,1/4$，均值为零。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 对 $B$ 与 $-B$ 分别应用第 44.1 节的严格越线法，得到两个截在 $T$ 的停时；它们的最小值就是 $\tau_T$，仍为停时。布朗增量独立于 $\mathcal F_s$，且均值零、方差 $t-s$，所以对 $s\le t$ 有 $\mathbb E[B_t\mid\mathcal F_s]=B_s$ 及 $\mathbb E[B_t^2-t\mid\mathcal F_s]=B_s^2-s$，后一式由展开 $B_t=B_s+(B_t-B_s)$ 得到。两个过程都连续且逐时可积，定理 44.2 给 $\mathbb EB_{\tau_T}=0$、$\mathbb EB_{\tau_T}^2=\mathbb E\tau_T$。
+
+在 $\rho$ 以前路径一直留在 $[-b,a]$，连续性给 $B_{\tau_T}\in[-b,a]$。因此 $(a-B_{\tau_T})(B_{\tau_T}+b)\ge0$，展开、取期望并用均值零，得到 $\mathbb E\tau_T\le ab$。由单调收敛，$\mathbb E\rho\le ab$，所以 $\rho$ 几乎必然有限。严格越线的时刻可以从右方任意接近 $\rho$，再用连续性，得到 $B_\rho$ 只能是 $a$ 或 $-b$。在 $T\to\infty$ 时，$B_{\tau_T}$ 最终等于 $B_\rho$，它们都受确定的区间界支配，所以由两条取样式得到 $\mathbb EB_\rho=0$ 与 $\mathbb E\rho=\mathbb EB_\rho^2$。令 $p=\mathbb P(B_\rho=a)$，则 $ap-b(1-p)=0$，即 $p=b/(a+b)$；代入平方均值给 $\mathbb E\rho=a^2p+b^2(1-p)=ab$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 右连续性与包含终点的可数网格使 $A$ 属于 $\mathcal F_T$。当 $t<T$ 时，$\{\tau\le t\}$ 表示严格越线时刻有有限下确界且不晚于 $t$，因而包含于 $A$。故 $A\cap\{\tau\le t\}=\{\tau\le t\}\in\mathcal F_t$；$t=T$ 时用 $A\in\mathcal F_T$，得到 $A\in\mathcal F_\tau$。在 $A$ 上，若下确界早于 $T$，取严格越线的时刻从右侧逼近该下确界，右连续性给 $M_\tau\ge\lambda$；若只有 $T$ 严格越线，$M_T>\lambda$。在 $A$ 上对（44.2）取期望得
+$$
+\mathbb E[M_T\mathbf 1_A]=\mathbb E[M_\tau\mathbf 1_A]\ge\lambda\mathbb P(A).
+$$
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** $\mathcal F_\tau\subseteq\bigcap_n\mathcal F_{\tau_n}$ 来自 $\tau\le\tau_n$。反过来，取 $A$ 在右边的交集中。对 $0<t\le T$，
+$$
+A\cap\{\tau<t\}=\bigcup_n\bigl(A\cap\{\tau_n<t\}\bigr)\in\mathcal F_t.
+$$
+每项的可测性可用有理 $r<t$ 的 $A\cap\{\tau_n\le r\}$ 取可数并验证。对 $t<T$，令 $t_k\downarrow t$ 且 $t_k>t$，在上述 $\{\tau<t_k\}$ 的等式上取交，由滤过右连续性得 $A\cap\{\tau\le t\}\in\mathcal F_t$；$T$ 处直接用 $A\in\mathcal F_T$。故两信息域相等。
+
+对定理证明中的网格停时，已由有限值情形知 $M_{\tau_n}=\mathbb E[M_T\mid\mathcal F_{\tau_n}]$。各域递减到 $\mathcal F_\tau$，引理 43.3 因而直接给 $L^1$ 极限 $\mathbb E[M_T\mid\mathcal F_\tau]$。同时右连续性给逐点极限 $M_\tau$，故这就是 $L^1$ 极限。对一般递减停时列，可在定理已成立后同样使用这条推导。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 令 $\tau_n=\tau\wedge n$。定理 44.2 与塔式性质给 $M_{\tau_n}=\mathbb E[M_n\mid\mathcal F_{\tau_n}]=\mathbb E[Y\mid\mathcal F_{\tau_n}]$，因为 $\mathcal F_{\tau_n}\subseteq\mathcal F_n$。这些条件平均由共同的 $Y$ 保证一致可积。在 $\tau<\infty$ 的路径上 $M_{\tau_n}$ 最终等于 $M_\tau$，所以第四章命题 4.4 给 $M_\tau\in L^1$。在 $\tau=\infty$ 上把读数定为零。按引理 44.1 在每个有限窗口检查 $\{M_\tau\in C\}\cap\{\tau\le t\}$，得到 $\mathcal F_\tau$ 可测性。
+
+若 $A\in\mathcal F_\tau$，则 $A_n=A\cap\{\tau\le n\}\in\mathcal F_{\tau_n}$：截至 $t<n$，$A_n\cap\{\tau_n\le t\}=A\cap\{\tau\le t\}$；截至 $t\ge n$，交集就是 $A_n\in\mathcal F_n$。所以 $\mathbb E[\mathbf 1_{A_n}M_\tau]=\mathbb E[\mathbf 1_{A_n}M_{\tau_n}]=\mathbb E[\mathbf 1_{A_n}Y]$。令 $n\to\infty$，用 $M_\tau,Y$ 的可积性及 $\mathbf 1_{A_n}\to\mathbf 1_A$ 几乎必然得到结论。
+
+第二章反例中的随机游走 $S_k$ 可以写成连续时钟下的阶梯鞅 $M_t=S_{\lfloor t\rfloor}$，滤过取到 $\lfloor t\rfloor$ 为止的已完成信息并补齐零集。路径 càdlàg，滤过右连续。首次到 $1$ 的时刻几乎必然有限，而 $\mathbb E M_\tau=1$、$\mathbb E M_0=0$。这里每个确定时刻可积，但不可能有题设中的共同可积终值，否则刚证明的等式会保留均值。
+
+</div>
