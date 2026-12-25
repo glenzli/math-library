@@ -1613,6 +1613,34 @@ $$
 
 </div>
 
+<div data-mb-solution="ch37-ex06-answer" data-mb-for="ch37-ex06">
+
+**解 37.6。** 第一个关系给 $z=xyx^{-1}$，可将 $z$ 从呈示中消去。第二个关系 $yzy^{-1}=x$ 变为 $yxyx^{-1}y^{-1}=x$，即 $yxy=xyx$。第三个关系等价于 $zx=yz$，代入 $z$ 后也正是 $xyx=yxy$。所以群有呈示 $\langle x,y\mid xyx=yxy\rangle$。令 $x\mapsto(12)$、$y\mapsto(23)$，两边均为换位 $(13)$，且两个像生成 $\mathfrak S_3$，故给出满同态。阿贝尔化中关系成为 $2x+y=x+2y$，所以 $x=y$，剩一个自由整生成元。子午元的同调类就是其生成元。
+
+</div>
+
+<div data-mb-solution="ch37-ex07-answer" data-mb-for="ch37-ex07">
+
+**解 37.7。** 在阿贝尔化里，上弧的指数相消，每个交叉只给 $x_i=x_j$。沿任一分量走一周，这些等式依次识别同一分量的各长弧。不同分量的下弧不会在同一个交叉的进入端和离开端出现，所以不同分量的生成元之间无关系。没有下穿的分量本来就只用一个生成元。故阿贝尔化是 $\mathbb Z^m$，每个分量的任一正子午圈给对应基向量。
+
+Hopf 链环的两分量各一段长弧，设其生成元为 $a,b$。上弧为 $a$ 时，两下弧都是 $b$，给 $b=aba^{-1}$；上弧为 $b$ 时给 $a=bab^{-1}$。两关系都等价于 $ab=ba$，故完整基本群也是 $\mathbb Z^2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex08-answer" data-mb-for="ch37-ex08">
+
+**解 37.8。** 整条结反向时，交叉的上弧标签仍是 $o$，下弧的进入和离开互换为 $j,i$。上弧与下弧的方向都反转，故纸面行列式及其符号 $\varepsilon$ 保持。每条有向股的正子午方向反转，新生成元对应旧的 $x_a^{-1}$。新关系写回旧生成元就是 $x_j^{-1}=x_o^{-\varepsilon}x_i^{-1}x_o^{\varepsilon}$，这由反演 (37.4) 并移项得到。
+
+对给出的镜像映射，上下高度顺序未变，运输各股方向后 $o,i,j$ 的标签也未变。纸面的反射使符号变成 $-\varepsilon$。环境取向反转，所以旧的正子午圈映去是新结的负子午圈，仍可用 $x_a'\leftrightarrow x_a^{-1}$ 比较。代入新关系得到 $x_i^{-1}=x_o^{\varepsilon}x_j^{-1}x_o^{-\varepsilon}$，正是旧关系取逆。两种对应都可反向作一次，故确给互逆的呈示变换。
+
+</div>
+
+<div data-mb-solution="ch37-ex09-answer" data-mb-for="ch37-ex09">
+
+**解 37.9。** 把加卷后的进、出下弧分别记为 $x_i,x_j$。若上弧是 $x_i$，新关系为 $x_i=x_i^\varepsilon x_jx_i^{-\varepsilon}$，两侧共轭即得 $x_j=x_i$。若上弧是 $x_j$，右侧 $x_j^\varepsilon x_jx_j^{-\varepsilon}$ 已等于 $x_j$，结论相同。一旦用同一个生成元替代 $x_i,x_j$，其余交叉的读数恢复加卷前的呈示，新关系也可删去。计算只用了生成元与自身幂交换，所以 $\varepsilon=1$ 或 $-1$ 都适用。若原分量没有下穿，第一次加卷前后都只用一个子午元，此时两个标签本来相同，新关系直接化为恒等式。
+
+</div>
+
 ## 第三十八章
 
 <div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">

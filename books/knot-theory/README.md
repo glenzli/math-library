@@ -45,7 +45,7 @@
 34. [丝带的链接整数，怎样拆成边线扭转与中心线盘绕](34_ribbon_twist_writhe_and_self_linking_limit.md)
 35. [把一个交叉改掉，Conway 的二次项到底变多少](35_conway_second_coefficient_and_crossing_changes.md)
 36. [同时拨动几个交叉，为什么二次不变量只认弦是否交错](36_finite_type_differences_and_degree_two_classification.md)
-37. [沿关系词逐字走，为什么 Fox 导数就是覆盖的边界矩阵](37_fox_derivatives_and_meridional_alexander_presentations.md)
+37. [从结图的子午线呈示到 Fox 导数与覆盖边界](37_fox_derivatives_and_meridional_alexander_presentations.md)
 38. [闭辫的 Burau 行列式，为什么还要除掉一段几何级数](38_reduced_burau_and_alexander_closure_determinant.md)
 
 39. [Alexander 模的两条闭路之间还能留下怎样的分式链接数](39_seifert_blanchfield_pairing_and_s_equivalence.md)
