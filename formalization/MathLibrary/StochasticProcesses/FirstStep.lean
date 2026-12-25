@@ -229,7 +229,8 @@ private theorem outlet_tendsto (h : IsFiniteHomogeneousMarkov μ X P) (i : S)
   rw [iUnion_visitsBy, ← measureReal_congr (h.firstHitIn_ae_eq_visits hself hBA)] at hlim
   simpa only [he] using hlim
 
-private theorem ae_initial_state (h : IsFiniteHomogeneousMarkov μ X P) (i : S)
+/-- A point-mass initial distribution fixes the first recorded state almost surely. -/
+theorem ae_initial_state (h : IsFiniteHomogeneousMarkov μ X P) (i : S)
     (hi : marginal μ X 0 = pointMass i) : ∀ᵐ ω ∂μ, X 0 ω = i := by
   letI := h.probability
   have hm : MeasurableSet (stateEvent X 0 i) := h.measurable_state 0 (measurableSet_singleton i)
