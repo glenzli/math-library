@@ -347,6 +347,11 @@
       "title": "第六十七章　平均到达速度不变，间隔波动能让拥堵增长多少"
     },
     {
+      "id": "multiserver-fcfs-workload-recursion-and-stability",
+      "file": "68_multiserver_fcfs_workload_recursion_and_stability.md",
+      "title": "第六十八章　共用一条队时，下一位要等多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

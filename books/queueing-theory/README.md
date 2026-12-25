@@ -74,12 +74,15 @@
 65. [第六十五章　在繁忙时刻望向未来：剩余忙期的几何和与长尾](65_infinite_server_busy_residual_geometric_sum_and_service_tail.md)
 66. [第六十六章　不是泊松到达，为什么到达前的队长仍有几何分布](66_gim1_geometric_arrival_root_and_calendar_law.md)
 67. [第六十七章　平均到达速度不变，间隔波动能让拥堵增长多少](67_gim1_arrival_variability_and_heavy_traffic_roots.md)
+68. [第六十八章　共用一条队时，下一位要等多久](68_multiserver_fcfs_workload_recursion_and_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
+
+从第四章的指数服务多台队列出发，读完第六章的单台工作量递推后，可以直接读第六十八章。该章逐台记下公共队列的待做工时，并从过去输入构造有界服务时的到达时刻平稳解。
 
 第八章构造连续时间工作量，比较 Poisson 到达观察与时间观察；第九章讨论非抢占双类优先，第十章证明开放 Jackson 网络的乘积形式。第十一章从 M/G/1 的变换得到平稳重交通极限；第十二、十三章由反射映射处理一般到达的有限窗口扩散近似，再控制无限时段的最大值，证明一类一般到达的平稳指数极限。
 
