@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -41,10 +41,18 @@ done
 
 ## 循环模的核、余核与导出函子
 
-[CyclicModules.lean](CyclicModules.lean) 延用同一教材修订和两项自由分解。第二批新增两个完整的正文计算，以及一道分别标注题面和题解缺项的习题。累计 18 个来源对象，其中 3 个完整复用 Mathlib，5 个包含新增证明并完整匹配，9 个部分匹配，1 个待实现。七份已登记题解中，三份结论已匹配，四份部分匹配。
+[CyclicModules.lean](CyclicModules.lean) 延用同一教材修订和两项自由分解。第二批新增两个完整的正文计算，以及一道分别标注题面和题解缺项的习题。第二批验收时共登记 18 个来源对象，其中 3 个完整复用 Mathlib，5 个包含新增证明并完整匹配，9 个部分匹配，1 个待实现。七份已登记题解中，三份结论已匹配，四份部分匹配。
 
-第 6.4 节开头的三式在任意整数系数模上实现。零次的同态由生成元的像决定。一次以投射分解中次数一的映射在 1 的取值为坐标，Mathlib 的循环构造与零类判据给出余核 $B/mB$。高次由分解的长度界消失。练习 6.1 的两个阶三循环群已核对，其中同态由值取 $[3]_9$ 的映射生成。由 $[1]_9$ 代表的扩张及其推出呈示仍待对应。
+第 6.4 节开头的三式在任意整数系数模上实现。零次的同态由生成元的像决定。一次以投射分解中次数一的映射在 1 的取值为坐标，Mathlib 的循环构造与零类判据给出余核 $B/mB$。高次由分解的长度界消失。练习 6.1 的两个阶三循环群已核对，其中同态由值取 $[3]_9$ 的映射生成。练习 6.1 的扩张与呈示见下节。
 
 第 7.4 节第一段的整数计算在 Mathlib 的导出张量对象中实现。设 $g=\gcd(m,n)$。次数一的乘法核由 $[n/g]_n$ 生成，次数零的余核由模 $g$ 约化给出，高次数借助同一分解的零项判定。两种一次 Tor 分别通过各自的分解计算。后续双复形中的两条增广及其负号仍待对应，本批也未登记第 7.5 节的矩阵、Smith 化简与连接映射。
 
 复核第二批时，从固定修订读取原文并检验双 SHA。把上面生成的临时输出目录置于 LEAN_PATH 首位，加载索引声明所在模块并逐条重放 #check 与 #print axioms。
+
+## 练习 6.1 的推出扩张
+
+[CyclicPushout.lean](CyclicPushout.lean) 给出整数乘 $m$ 沿模 $n$ 约化的实际推出，中项为 $\mathbb Z/(mn)$。把 $p$ 取为该中项的 $[1]_{mn}$，把 $e$ 取为 $[1]_n$ 的像，则 $mp=e$ 且 $ne=0$。检验泛性质时，任取一个交换余锥，关系迫使自由生成元的像被 $mn$ 消去，所以从 $\mathbb Z/(mn)$ 唯一下降。对非零 $m$，箭头 $[b]_n\mapsto[mb]_{mn}$ 和 $[a]_{mn}\mapsto[a]_m$ 组成短正合列。
+
+取 $m=6$、$n=9$ 得到题解中的模五十四中项和阶五十四生成元。扩张类是整数循环列沿系数约化推出的类，关系生成元在这一约化下取 $[1]_9$。模九乘六的像不含 $[1]_9$，所以实际 Ext 类非零。这里沿用了教材的推出坐标。它与第二批投射分解坐标之间的符号比较仍待核对。
+
+练习 6.1 和配对题解沿用原定位与哈希，完成状态已回填。累计 18 个来源对象中，3 个完整复用 Mathlib，6 个包含新增证明并完整匹配，8 个部分匹配，1 个待实现。七份登记题解中，四份结论已匹配，三份部分匹配。
