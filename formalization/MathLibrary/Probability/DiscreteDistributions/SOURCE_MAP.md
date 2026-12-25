@@ -4,9 +4,9 @@
 
 | 原对象 | 完整复用 Mathlib | 完整匹配且用到新证明 | 部分匹配 | 待匹配 |
 | --- | ---: | ---: | ---: | ---: |
-| 第 3 章 16 个登记对象 | 4 | 9 | 2 | 1 |
+| 第 3 章 16 个登记对象 | 4 | 11 | 1 | 0 |
 
-两道例题及练习 3.1、3.2、3.4、3.5 的题解完整匹配。练习 3.3 的放回与无放回对照已经精确枚举复算，具体 Lean 模型待匹配。索引逐项标明扩展期望及附带反例的待核部分。 [逐对象索引](SOURCE_INDEX.jsonl)
+两道例题及五道练习的题解完整匹配。定义 3.2 的扩展期望与对称重尾反例仍是部分匹配，其有限绝对可积条件及积分求和公式已对应。 [逐对象索引](SOURCE_INDEX.jsonl)
 
 ## Lean 模块
 
@@ -14,14 +14,15 @@
 - 几何模型把 Mathlib 的失败次数 `n` 平移为教材的总试验次数 `n+1`。首次成功的质量来自有限前缀独立性，归一化给出几乎必然成功。严格尾和用非负积分表示，几何均值有限。无记忆性在正质量条件事件上给出条件剩余量的推送律。反过来，零概率尾部也满足递推，正整数概率律的单位总质量排除退化的 `q=1`。 [GeometricWaiting.lean](GeometricWaiting.lean)
 - 五次试验例题给出点概率 `80/243`、均值 `5/3` 和方差 `10/9`。四次全败例题由条件剩余律得到两次内成功概率 `5/9`，从最初计数的条件均值为 `7`。截尾试验在长度 `N` 的独立记录上区分作满和全败，保留正质量条件，并验证 `p=0`、`p=1` 和 `N=1`。 [ChapterThreeExamples.lean](ChapterThreeExamples.lean)
 - 练习 3.1 的可数权重通过望远镜求和得到归一常数 `4`、首项质量 `2/3`、包含 `m=0` 的严格尾概率及有限绝对一阶矩 `2`。练习 3.2 在参数的严格内点确定 `p=3/7`，并在恰两次成功的正质量事件上，按六次独立试验产生的等质量记录求得 `8/15`。 [ChapterThreeExercises.lean](ChapterThreeExercises.lean)
+- 练习 3.3 区分不放回的 12 个有序对与放回的 16 个有序对。不放回时两次标签的边缘同为 `1/2`，第一次标签为一时第二次的条件概率为 `1/3`，故标签不独立。放回模型是独立乘积。两种计数律、均值和方差均按各自记录核验。同一模块证明零成功边缘给出几乎必然永不成功，以及共用一份非退化 Bernoulli 记录时永不成功概率为 `1−p`。 [ChapterThreeSampling.lean](ChapterThreeSampling.lean)
 
 ## 验证
 
-使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。四个模块在临时目录内编译，逐一重放 66 个相关声明的 `#check` 和 `#print axioms`。公理清单限于 `propext`、`Classical.choice` 和 `Quot.sound`。同册前两章的证据见 [第 1–2 章来源映射](../SOURCE_MAP.md)。
+使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。五个模块在临时目录内编译，逐一重放 75 个相关声明的 `#check` 和 `#print axioms`。公理清单限于 `propext`、`Classical.choice` 和 `Quot.sound`。同册前两章的证据见 [第 1–2 章来源映射](../SOURCE_MAP.md)。
 
 在 `formalization` 目录运行以下目标可复核本批。 [工程验证说明](../../../README.md)
 
 ```sh
-lake build MathLibrary.Probability.DiscreteDistributions.ChapterThreeExamples MathLibrary.Probability.DiscreteDistributions.ChapterThreeExercises
+lake build MathLibrary.Probability.DiscreteDistributions.ChapterThreeExamples MathLibrary.Probability.DiscreteDistributions.ChapterThreeExercises MathLibrary.Probability.DiscreteDistributions.ChapterThreeSampling
 python3 verify_sources.py --index MathLibrary/Probability/DiscreteDistributions/SOURCE_INDEX.jsonl
 ```
