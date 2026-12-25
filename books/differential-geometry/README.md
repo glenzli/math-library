@@ -69,6 +69,27 @@
 52. [有限有效维究竟多出来什么：把光滑权重理解为一个收缩或膨胀的纤维](52_weighted_geometry_integer_warped_realization_and_laplacian.md)
 53. [边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积](53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md)
 
+54. [固定边界温度后，向外的通量会有哪些特征值](54_weighted_harmonic_extension_and_steklov_spectrum.md)
+55. [热量也能沿边界传开时，通量谱会怎么变](55_wentzel_boundary_diffusion_and_spectral_limits.md)
+
+56. [把边界向外推一点，里面的总温度怎样变化](56_weighted_torsion_and_hadamard_domain_variation.md)
+57. [改变边界形状后，哪个通量模式最先变快](57_steklov_hadamard_shape_derivative.md)
+
+58. [几个通量模式原本同速，变形后如何分开](58_multiple_steklov_values_and_first_order_splitting.md)
+59. [同样多的材料，为什么圆球的最低通量谱值最大](59_ball_steklov_optimality_and_quadrupole_response.md)
+
+60. [固定周长时，能否把任意平面区域和圆盘比较](60_conformal_boundary_mass_and_weinstock_inequality.md)
+61. [在圆盘上挖一个孔，为什么周长谱界会失效](61_annulus_steklov_spectrum_and_perimeter_counterexample.md)
+
+62. [把球面捏变形后，第一种温差会消散得更快吗](62_hersch_bound_and_spherical_conformal_balancing.md)
+63. [一张曲面盖住圆球几次，谱界就多出几份球面积](63_yang_yau_degree_bound_and_meromorphic_maps.md)
+
+64. [什么时候几条特征函数拼在一起，真的画出一张极小子流形](64_takahashi_minimal_immersions_and_eigenfunction_maps.md)
+65. [第一种温差要达到极大值，为什么往往需要几种模式](65_conformal_first_eigenvalue_extrema_and_eigenmaps.md)
+
+66. [极小曲面碰到球壁时，坐标为什么变成通量模式](66_free_boundary_minimal_immersions_and_steklov_coordinates.md)
+67. [球内的临界悬链面，怎样让三个坐标都同为首个模式](67_critical_catenoid_and_explicit_steklov_spectrum.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -113,3 +134,17 @@
 第五十、五十一章以有限有效维加权 Riccati 比较得到距离 Laplace 与 Bishop–Gromov 相对体积、切割通量及小球归一化差别；再在积分指标型中配出权重平方，证明光滑正权有限维 Myers 严格直径、基本群有限性和无穷有效维反例。
 
 第五十二、五十三章以整数维翘曲纤维恢复有限维加权 Ricci、Laplace 与 Hessian，辨析垂直曲率条件；再用完整边界 Reilly 公式得到光滑权重严格 Dirichlet/Neumann 谱界及 Heintze–Karcher 体积比较。
+
+第五十四、五十五章从加权调和延拓的最小能量得到 Steklov 边界谱，接入切向扩散并推导 Wentzel 谱隙的强扩散极限；球与双端面圆筒分别展示频率增长和最低模式换位。
+
+第五十六、五十七章把运动区域的能量拉回固定空间，通过边界散度和归一化分别导出加权扭转刚度及单重 Steklov 谱值的 Hadamard 公式，区分环境固定权重与沿流运输的权重。
+
+第五十八、五十九章以固定内积紧算子证明多重 Steklov 值的一阶分裂，用有限矩阵计算圆筒与球的有序谱左右导数，并用坐标试探及边界矩给出无权 Euclidean 球的定体积全局谱界。
+
+第六十、六十一章用二维能量保角不变性和平衡圆盘坐标证明 Weinstock 边界谱界及等号；用圆环保角参数的二端面通量矩阵计算最低谱值、给出明确的周长谱界反例，并比较边界密度分配。
+
+第六十二、六十三章将保角测度平衡移到闭曲面，推出 Hersch 球面锐界及等号，再以全纯映射的次数读出 Yang–Yau 型上界，用 Riemann–Roch 接上亏格的粗预算并区分两者。
+
+第六十四、六十五章以向量 Laplace 算子建立 Takahashi 极小浸入判据并区分一般调和映射；再用多重特征值分裂和平方凸包证明首个谱乘积的保角一阶极大条件，辨析调和性与浸入性。
+
+第六十六、六十七章由面积第一变分得到自由边界条件，将极小浸入坐标接入 Steklov 问题；再直接计算临界悬链面的首谱、三重性、尺度关系和多重覆盖反例。

@@ -279,6 +279,76 @@
       "title": "第五十三章　边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积"
     },
     {
+      "id": "weighted-harmonic-extension-and-steklov-spectrum",
+      "file": "54_weighted_harmonic_extension_and_steklov_spectrum.md",
+      "title": "第五十四章　固定边界温度后，向外的通量会有哪些特征值"
+    },
+    {
+      "id": "wentzel-boundary-diffusion-and-spectral-limits",
+      "file": "55_wentzel_boundary_diffusion_and_spectral_limits.md",
+      "title": "第五十五章　热量也能沿边界传开时，通量谱会怎么变"
+    },
+    {
+      "id": "weighted-torsion-and-hadamard-domain-variation",
+      "file": "56_weighted_torsion_and_hadamard_domain_variation.md",
+      "title": "第五十六章　把边界向外推一点，里面的总温度怎样变化"
+    },
+    {
+      "id": "steklov-hadamard-shape-derivative",
+      "file": "57_steklov_hadamard_shape_derivative.md",
+      "title": "第五十七章　改变边界形状后，哪个通量模式最先变快"
+    },
+    {
+      "id": "multiple-steklov-values-and-first-order-splitting",
+      "file": "58_multiple_steklov_values_and_first_order_splitting.md",
+      "title": "第五十八章　几个通量模式原本同速，变形后如何分开"
+    },
+    {
+      "id": "ball-steklov-optimality-and-quadrupole-response",
+      "file": "59_ball_steklov_optimality_and_quadrupole_response.md",
+      "title": "第五十九章　同样多的材料，为什么圆球的最低通量谱值最大"
+    },
+    {
+      "id": "conformal-boundary-mass-and-weinstock-inequality",
+      "file": "60_conformal_boundary_mass_and_weinstock_inequality.md",
+      "title": "第六十章　固定周长时，能否把任意平面区域和圆盘比较"
+    },
+    {
+      "id": "annulus-steklov-spectrum-and-perimeter-counterexample",
+      "file": "61_annulus_steklov_spectrum_and_perimeter_counterexample.md",
+      "title": "第六十一章　在圆盘上挖一个孔，为什么周长谱界会失效"
+    },
+    {
+      "id": "hersch-bound-and-spherical-conformal-balancing",
+      "file": "62_hersch_bound_and_spherical_conformal_balancing.md",
+      "title": "第六十二章　把球面捏变形后，第一种温差会消散得更快吗"
+    },
+    {
+      "id": "yang-yau-degree-bound-and-meromorphic-maps",
+      "file": "63_yang_yau_degree_bound_and_meromorphic_maps.md",
+      "title": "第六十三章　一张曲面盖住圆球几次，谱界就多出几份球面积"
+    },
+    {
+      "id": "takahashi-minimal-immersions-and-eigenfunction-maps",
+      "file": "64_takahashi_minimal_immersions_and_eigenfunction_maps.md",
+      "title": "第六十四章　什么时候几条特征函数拼在一起，真的画出一张极小子流形"
+    },
+    {
+      "id": "conformal-first-eigenvalue-extrema-and-eigenmaps",
+      "file": "65_conformal_first_eigenvalue_extrema_and_eigenmaps.md",
+      "title": "第六十五章　第一种温差要达到极大值，为什么往往需要几种模式"
+    },
+    {
+      "id": "free-boundary-minimal-immersions-and-steklov-coordinates",
+      "file": "66_free_boundary_minimal_immersions_and_steklov_coordinates.md",
+      "title": "第六十六章　极小曲面碰到球壁时，坐标为什么变成通量模式"
+    },
+    {
+      "id": "critical-catenoid-and-explicit-steklov-spectrum",
+      "file": "67_critical_catenoid_and_explicit_steklov_spectrum.md",
+      "title": "第六十七章　球内的临界悬链面，怎样让三个坐标都同为首个模式"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -179,6 +179,16 @@
       "title": "第三十三章　二维晶格生成树的对数权重为什么出现 Catalan 常数"
     },
     {
+      "id": "matrix-forest-determinant-and-root-indicator-statistics",
+      "file": "34_matrix_forest_determinant_and_root_indicator_statistics.md",
+      "title": "第三十四章　格点 Laplace 的质量项怎样把生成树问题变成有根森林的统计"
+    },
+    {
+      "id": "periodic-rooted-forest-density-and-small-mass-dimension",
+      "file": "35_periodic_rooted_forest_density_and_small_mass_dimension.md",
+      "title": "第三十五章　周期格点的有根森林中，小质量参数使根越来越少，其速度为何依赖空间维数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

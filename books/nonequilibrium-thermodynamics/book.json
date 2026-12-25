@@ -194,6 +194,16 @@
       "title": "第三十六章　周期环境中的长时间位移方差，怎样与定常流联系起来"
     },
     {
+      "id": "periodic-diffusion-poisson-equation-functional-clt",
+      "file": "37_periodic_diffusion_poisson_equation_functional_clt.md",
+      "title": "第三十七章　周期扩散的有效方差之外，整条长时间轨迹是否也趋于 Brownian 运动"
+    },
+    {
+      "id": "reversible-periodic-diffusion-finite-time-variance-green-kubo",
+      "file": "38_reversible_periodic_diffusion_finite_time_variance_green_kubo.md",
+      "title": "第三十八章　处于平衡的周期扩散，其有限观测时间的位移方差为什么逐渐降低"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

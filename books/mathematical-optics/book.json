@@ -214,6 +214,16 @@
       "title": "第四十章　为什么一块圆形不透明遮挡的影子正中间会有亮点"
     },
     {
+      "id": "fractional-fourier-hermite-spectral-group-and-mehler-kernel",
+      "file": "41_fractional_fourier_hermite_spectral_group_and_mehler_kernel.md",
+      "title": "第四十一章　Fourier 变换怎样从谐振子谱自然地延伸为任意实角度的酉变换"
+    },
+    {
+      "id": "fractional-fourier-phase-space-rotation-and-uncertainty",
+      "file": "42_fractional_fourier_phase_space_rotation_and_uncertainty.md",
+      "title": "第四十二章　分数 Fourier 群怎样在位置和频率之间旋转，并保持二阶不确定性面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

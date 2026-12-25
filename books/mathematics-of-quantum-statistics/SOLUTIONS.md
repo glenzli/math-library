@@ -1676,3 +1676,86 @@ $t_N=N^{-2}$ 时 $Nt_N\to0$，第一种情形，$K/N$ 趋 $[0,1]$ 均匀；$t_N=
 先取未截断几何变量 $G$。若 $G\le N$，令 $K=G$；若 $G>N$，独立另抽一个条件于不超过 $N$ 的几何变量并赋给 $K$。在第一个事件内，$G$ 的条件法已经是所需截断法，两个分支都给该法，故 $K$ 的边际正确。两者不相等恰在 $G>N$，失败概率为 $e^{-(N+1)t_N}$。在第二种尺度该概率趋零，任何确定缩放后成功事件内两变量仍相等，故对有界测试函数的期望差至多其上界乘两倍失败概率而趋零，与未截断变量的弱极限相同。
 
 </div>
+
+
+## 第34章　等能模式的数量也随粒子数增长时，一个模式还能占据宏观数目的粒子吗
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+这里 $r=2,s=1$，剩下的两个模式分两个粒子，有 $\binom{3}{1}=3$ 种；总分割数为 $\binom63=20$，故概率 $3/20$。用 (34.4)，比值为
+$(g-1)_{\underline 2}(N)_{\underline1}/(N+g-1)_{\underline3}
+ =3\cdot2\cdot3/(6\cdot5\cdot4)=3/20$，两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$\gamma=2$，$q=1/(1+2)=1/3$。固定二维极限为独立几何变量，所求联合概率趋 $(1-q)^2q^{2+1}=(2/3)^2(1/3)^3=4/243$。单个模式均值 $N/g_N=1/2$（精确），由 (34.6) 方差极限为 $(1+\gamma)/\gamma^2=3/4$，也就是几何分布的 $q/(1-q)^2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+单个模式插入生成因子 $2z^2/(1-z)^3$，其余 $g-1$ 模式因子为 $(1-z)^{-(g-1)}$，乘积为 $2z^2/(1-z)^{g+2}$。$z^N$ 系数为 $2\binom{N+g-1}{g+1}$（$N=1$ 时为零），除以总分割数 $\binom{N+g-1}{g-1}$ 得 $2N(N-1)/(g(g+1))$。再由交换性和 (34.6)，
+$$
+ \operatorname{Var}\left(\sum_iK_i\right)
+ =g\operatorname{Var}(K_1)+g(g-1)\operatorname{Cov}(K_1,K_2)=0
+$$
+因为两项大小完全相同、符号相反，与固定总粒子数严格相容。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+经验空模式比例是 $\widehat p_N(0)$。其均值由一维几何极限趋 $1-q=\gamma/(1+\gamma)$。其方差为单个指示方差除以 $g_N$，加上 $(g_N-1)/g_N$ 倍的两个不同指示协方差。第一项趋零；定理34.1 已证明二维极限独立，故后一协方差也趋零。因此经验比例依均方、从而依概率趋所述常数。有限系统中指示变量并不独立，但交换性和有限维的极限结论已经足够。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+按模式等概率抽样时，占据至少 $m$ 的经验比例是 $\sum_{k\ge m}\widehat p_N(k)$。全变差界直接保证它趋 $\sum_{k\ge m}(1-q)q^k=q^m$ 依概率。若在原样本的 $N$ 个粒子中等概率抽取一个，给定占据向量，所在模式占据为 $k$ 的概率是 $k\,\#\{i:K_i=k\}/N=(g_N/N) k\widehat p_N(k)$，即按粒子数加权而非按模式均匀抽样。对固定 $k$，这个量趋 $\gamma k(1-q)q^k$（$k=0$ 时为零），它也是归一化概率质量，因为 $\gamma\sum k(1-q)q^k=\gamma q/(1-q)=1$。
+
+</div>
+
+## 第35章　从数量越来越多的等能模式中寻找占据最多的那个，它到底会有多大
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$N+g-1=7$。由 (35.1)，$\Pr(K_1\ge2)=(5\cdot4)/(7\cdot6)=10/21$。两模式都至少占据2个粒子，需要先减去4个，故联合概率
+$A_N(4)=(5\cdot4\cdot3\cdot2)/(7\cdot6\cdot5\cdot4)=1/7$。比较 $1/7=63/441<(10/21)^2=100/441$，与 (35.2) 的负相关界相符。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$\gamma=3$，所以 $q=1/4$。定理35.2 给 $M_N/\log g_N\to1/\log4$ 依概率，且 $\mathbb EM_N\sim\log g_N/\log4$。因 $g_N/N\to3$，$\log g_N/N\to0$，所以 $M_N/N\to0$ 依概率。这是对所有模式最大值的结论，比一个固定编号模式的比例趋零强。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+随机变量 $\binom{X_N(d)}j$ 等于相互不同的 $j$ 个模式组成的无序子集之数，条件是该子集内所有模式都达到阈值。将它写成对全部 $\binom gj$ 个子集的指示变量之和，取期望后由交换性及 (35.1) 得 $\binom gj A_N(jd)$。若 $g_Nq_N^{d_N}\to2$，定理35.3 给 $\operatorname{Poisson}(2)$ 极限。因此没有超限模式的概率趋 $e^{-2}$，恰有两个的概率趋 $e^{-2}2^2/2!=2e^{-2}$。后者可由整数分布的弱收敛，在 $2\pm1/2$ 的两个连续点相减得到。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+每个超限指标的均值为 $p=A_N(d_N)$、方差 $p(1-p)$。两个不同指标的协方差 $A_N(2d_N)-p^2\le0$，所以总数方差至多 $gp=\mathbb E X_N(d_N)$。因 $d_N=O(\log g_N)$，(35.3) 给 $A_N(d_N)=q_N^{d_N}(1+o(1))$；又 $d_N\le(1-\epsilon)b_N$，故 $\mathbb E X_N\ge g_N^{\epsilon}(1+o(1))$。因此
+$$
+ \Pr(M_N<d_N)=\Pr(X_N(d_N)=0)
+   \le\frac{\operatorname{Var}(X_N)}{(\mathbb E X_N)^2}
+   \le\frac1{\mathbb EX_N}=O(g_N^{-\epsilon})\to0 .
+$$
+这个推导没有假定所有超限指标独立。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+若 $g_N=N$，则 $\log(1/q_N)=\log(2-1/N)=\log2+O(1/N)$，且严格小于 $\log2$。所以
+$$
+ b_N-\log_2N=O((\log N)/N)\to0
+$$
+且为正。在 $N=2^k$ 时，$b_N=k+o(1)$ 且略大于 $k$，小数部分趋零；(35.10) 在 $y=0,q=1/2$ 给概率极限 $\exp(-1/2)$。而 $N=3\cdot2^{k-1}$ 时 $\log_2N=k+\log_2(3/2)$，小数部分趋 $\eta=\log_2(3/2)\in(0,1)$，故 $q^{1-\eta}=2^{\eta-1}=3/4$，概率极限为 $\exp(-3/4)$。两种极限不同，反映整数阈值的格点效应；不是 (35.5) 的首阶尺度错误。
+
+</div>

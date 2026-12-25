@@ -46,6 +46,9 @@
 38. [第三十八章　薄的球对称发光体，从一张亮度剖面能否恢复其径向发光率](38_spherical_emissivity_abel_projection_and_inversion.md)
 39. [第三十九章　亮度测量有一点误差时，能把局部发光率恢复到什么精度](39_abel_noisy_inversion_cumulative_and_sharp_holder_rate.md)
 
+40. [第四十章　越向中心越亮的球对称发光体，为什么可以看成许多个均匀发光球](40_monotone_emissivity_uniform_ball_mixture_and_half_light.md)
+41. [第四十一章　只知道投影亮度的二阶矩，累计光度还能被限制得多紧](41_monotone_emissivity_moment_bounds_convex_envelopes.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十六章由圆对称亮度的径向 Fourier–Bessel 可见度求精确矩展开、幂律临边与均匀盘尺度；第三十七章证明紧支撑平方数据连续区间的解析唯一性、有限数据非唯一性及总变差不稳定反例。
 
 第三十八章对光学薄球对称发光体推导 Abel 投影、唯一反演、边缘幂律及三维光度矩；第三十九章利用差分核绝对积分，求累积与局部反演的确定性噪声界，并证明 Hölder 类上的尖锐恢复误差阶。
+
+第四十章用均匀球混合刻画非增球对称发光率，推出中心亮度、全光度集中及半光度半径界；第四十一章利用凸下包络和凹上包络精确求固定二阶矩下的累计光度范围。

@@ -1712,3 +1712,90 @@ $C_t$ 对角元为 $e^{-tb_j}$，故 $\eta(t)=\max_j e^{-2tb_j}=e^{-2t\min_jb_j}
 矩阵指数半群及范数的次乘性给 $\eta(t+s)\le\eta(t)\eta(s)$，并且 $\eta(s)\le1$。写 $t=nt_0+s$，$n=\lfloor t/t_0\rfloor$、$0\le s<t_0$，则 $\eta(t)\le\rho^n\le\rho^{t/t_0-1}=\rho^{-1}e^{(\log\rho)t/t_0}$。$\rho>0$ 来自矩阵指数可逆；$\rho<1$ 来自严格收缩判据。所得指数界前置因子 $\rho^{-1}>1$，在 $t=0$ 附近并不要求真正的初始负斜率，因此与 (35.9) 的三阶最小损失相容。
 
 </div>
+
+
+## 第36章　Gaussian 扩散不仅让范数变小，还能让函数具有更高阶的可积性
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+当 $r\equiv p$ 时 $r'=0$，(36.3) 化为
+$$
+ \frac d{dt}\log\|P_tf\|_p
+ =-\frac{p-1}{\int (P_tf)^pd\gamma_d}
+         \int (P_tf)^{p-2}|\nabla P_tf|^2d\gamma_d\le0 .
+$$
+这对引理中的正光滑函数严格成立；一般函数的普通 $L^p$ 收缩由 (36.1) 的 Jensen 不等式已经得到。无需求解随时间变化指数，也没有使用对数 Sobolev 上界。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$p-1=1/2,q-1=4$，故临界条件 $e^{2t}\ge8$，最短 $t_*=(\log8)/2$。在 $t=t_*/2$ 时 $e^{2t}=\sqrt8<8$，故由 (36.8) 取 $f_a(v)=e^{a\cdot v}$ 且 $|a|\to\infty$，范数比的指数二次系数为 $(4e^{-2t}-1/2)/2>0$，无界。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+在 $p=2,q=3$ 时 (36.8) 为
+$$
+ \frac{\|P_tf\|_3}{\|f\|_2}
+   =\exp\left(\frac{a^2}{2}(2e^{-2t}-1)\right).
+$$
+对于 $a\ne0$，当且仅当 $2e^{-2t}=1$ 取等号，即 $t=(\log2)/2$。更短的时间下指数系数为正，放大 $|a|$ 使比值趋无穷；更长时则该指数函数的比值小于一（常数函数仍取等号）。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+取 $r(s)=1+e^{2s}$，则 $r(0)=2,r'(0)=2$，$A(0)=\int f^2d\gamma_d$。临界超收缩断言 $N(s)\le N(0)$，所以 $N'(0+)\le0$。代入 (36.3)，
+$$
+ N'(0+)=\frac{\operatorname{Ent}_\gamma(f^2)}{2A(0)}
+             -\frac{\int|\nabla f|^2d\gamma_d}{A(0)}\le0.
+$$
+乘 $2A(0)>0$ 得对数 Sobolev 不等式，常数 $2$ 来自熵项系数 $r'/r^2=1/2$ 与耗散项系数 $r-1=1$ 的比，而不是任意归一化。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+令$v'=v/\sqrt T$，则 $N(0,TI_d)$ 的 $L^p$ 范数与 $v'$ 上标准 Gaussian 的对应范数相同，时间变量为 $s=\lambda t=2t$。所以门槛为 $10-1\le(2-1)e^{4t}$，最短时间 $t=(\log9)/4=(\log3)/2$。坐标缩放保持所比较的两个范数，故任意正温度参数都不改变实际时间门槛。
+
+</div>
+
+## 第37章　各向异性的 Gaussian 通道把函数送进多高阶的可积空间
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+最大奇异值为 $r=1/2$，条件 $(q-1)/4\le1$，故最大 $q=5$。若 $q>5$，取 $f_a(x)=e^{a x_1}$、$a\in\mathbb R$，因 $Ce_1=e_1/2$，(37.4) 的比值为 $\exp\{\frac{a^2}{2}[(q-1)/4-1]\}$。括号严格正，故 $|a|\to\infty$ 时无界。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+一次转移的最大奇异值为 $1/2$，故 $2\le q\le5$ 时 $L^2\to L^q$ 范数为一，$q>5$ 无界。两次转移的矩阵 $C^2=0$，算子成为全局平均，对所有有限 $q\ge2$ 均有范数一的界。如果仅使用两步范数乘积 $1/4$，会给出 $q\le17$ 的充分范围，却不能看出实际范围包含全部有限 $q$。精确门槛取决于组合矩阵的奇异值而非逐步最坏方向的简单相乘。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+三个标准基向量为 $h_{(2,0)}=\mathrm H_2(x_1)/\sqrt2$、$h_{(1,1)}=x_1x_2$、$h_{(0,2)}=\mathrm H_2(x_2)/\sqrt2$。对应乘子分别为 $(1/2)^2=1/4$、$(1/2)(1/4)=1/8$、$(1/4)^2=1/16$。最大乘子 $1/4=r^2$，取第一向量即可达等号，说明消去低于第2阶的空间上的 $L^2$ 精确收缩常数为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+给定正交条件意味着零阶、第一阶均为零，故可取 $m=2$。$r\sqrt{q-1}=(1/4)\cdot2=1/2\le1$，所以 (37.7) 给
+$\|T_C f\|_5\le(1/2)^2\|f\|_2=\tfrac14\|f\|_2$。
+而二阶的精确统一常数由 (37.6) 为 $r^2=1/16$。由于 $L^5$ 范数较强，得到较大的允许常数是相容的；本题没有证明 $L^5$ 常数 $1/4$ 也能完全达到。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+$C_t=\operatorname{diag}(e^{-t},e^{-3t})$，最大奇异值 $r(t)=e^{-t}$。取 $p=3/2,q=5$，条件 $4e^{-2t}\le1/2$，故最短 $t=(\log8)/2$。对于 $L^2$ 初态并已消去低于第3阶的分量，应用 (37.7) 的条件是 $2e^{-t}\le1$，即 $t\ge\log2$。在此条件下
+$$
+ \|T_{C_t}f\|_5\le (2e^{-t})^3\|f\|_2=8e^{-3t}\|f\|_2.
+$$
+两种最短时间不同，因为原初态指数和所求输出估计不同；前一项不依赖任何低阶消去。
+
+</div>

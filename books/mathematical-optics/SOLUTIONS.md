@@ -2003,3 +2003,67 @@ $$
 当 $\alpha D$ 不是 $2\pi$ 的整数倍时它严格随 $a^2$ 增大。这说明相同环面积可有相同轴上光强，却有不同轴附近复振幅变化；仅知道轴上强度不足以识别环形孔径的几何形状。
 
 </div>
+
+## 第41章　Fourier 变换怎样从谐振子谱自然地延伸为任意实角度的酉变换
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+逐 Hermite 模态 $\mathcal U_\alpha\mathcal U_{-\alpha}$ 的乘子为 $e^{-in\alpha}e^{in\alpha}=1$，由完备性得恒等。$\mathcal U_{3\pi/2}=\mathcal U_{-\pi/2}$（$2\pi$ 周期），又 $\mathcal U_{\pi/2}=\mathcal F$，群的逆性质给 $\mathcal U_{-\pi/2}=\mathcal F^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+输出一般为 $(h_0+e^{-2i\alpha}h_2)/\sqrt2$。四个角依次给 $(h_0+h_2)/\sqrt2$、$(h_0-i h_2)/\sqrt2$、$(h_0-h_2)/\sqrt2$、$(h_0+h_2)/\sqrt2$。$h_n$ 实，所以强度交叉项为 $h_0h_2\cos2\alpha$，在所列四角中仅 $\alpha=\pi/4$ 时恰消失。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$M_\alpha$ 是乘单位模相位，保持 $L^2$ 范数且逆为其共轭相位。$\mathcal D_s g(x)=s^{-1/2}g(x/s)$ 由换元保持范数、逆为 $\mathcal D_{1/s}$；Fourier 由 Plancherel 为酉，常相位也保持范数且可逆。因此 (41.4) 的复合酉。$\alpha=\pi/2$ 时 $\cot\alpha=0$ 使两相位乘法恒等、$\sin\alpha=1$ 使扩张恒等，常相位也为一，剩下 Fourier 变换。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+代 $h_0(y)=\pi^{-1/4}e^{-y^2/2}$，令 $A=1-i\cot\alpha$、$B=-ix\csc\alpha$，则积分因子为 $\sqrt{2\pi/A}\exp(B^2/(2A))$。由于 $A=e^{i(\alpha-\pi/2)}/\sin\alpha$，其平方根支使候选核的常系数与 Gaussian 积分系数准确抵消。余项指数 $i x^2\cot\alpha/2+B^2/(2A)=-x^2/2$，故输出 $h_0(x)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+差商的第 $n$ 个系数为 $e^{-in\alpha}\langle h_n,f\rangle(e^{-inh}-1)/h$，当 $h\to0$ 逐项趋 $-in e^{-in\alpha}\langle h_n,f\rangle$。由 $|e^{-inh}-1|\le n|h|$，差商系数及目标导数均被 $n|\langle h_n,f\rangle|$ 控制；其平方和有限。对平方差用支配收敛即得 $L^2$ 导数，正是 $-i\mathcal N\mathcal U_\alpha f$。
+
+</div>
+
+## 第42章　分数 Fourier 群怎样在位置和频率之间旋转，并保持二阶不确定性面积
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\mathcal U_\alpha^*A^\dagger\mathcal U_\alpha h_n=e^{-in\alpha}\sqrt{n+1}e^{i(n+1)\alpha}h_{n+1}=e^{i\alpha}A^\dagger h_n$。结合 $A$ 的对应乘子 $e^{-i\alpha}$，$Q$ 共轭为 $(e^{-i\alpha}A+e^{i\alpha}A^\dagger)/\sqrt2=Q\cos\alpha+P\sin\alpha$，与 (42.1) 一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$\Sigma$ 的本征值为 $3$、$1$。在 $\alpha=\pi/4$，$R_\alpha=\frac1{\sqrt2}\begin{pmatrix}1&1\\-1&1\end{pmatrix}$，第一行取大本征方向、第二行取小本征方向，得到 $R_\alpha\Sigma R_\alpha^{\mathsf T}=\operatorname{diag}(3,1)$。两者行列式均为 $3$，协方差则旋转为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+由 (42.8)，$V_Q=1/4,V_P=5/4,C=1/4$，行列式为 $5/16-1/16=1/4$。若 $\kappa=0$，则 $V_Q=1/4$ 不变、$V_P=1$、$C=0$，行列式仍为 $1/4$。二次相位使频率方差和对称协方差增大，但不改变该不确定性面积。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$Qh_n=(\sqrt n h_{n-1}+\sqrt{n+1}h_{n+1})/\sqrt2$、$Ph_n=(\sqrt n h_{n-1}-\sqrt{n+1}h_{n+1})/(i\sqrt2)$。由正交性两均值为零，平方范数均 $[n+(n+1)]/2=n+1/2$。交叉内积 $[n-(n+1)]/(2i)=i/2$ 为纯虚，故 $C=0$，行列式 $(n+1/2)^2$，仅 $n=0$ 时达 $1/4$ 的等号。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由 (42.4)、(42.5)，所有角度的位置方差恰取协方差矩阵的单位向量二次型，最大和最小是两个本征值 $v_+,v_-$。它们的积是 $\det\Sigma\ge1/4$。达到等号恰为定理42.3 的行列式等号条件，即函数属于具有正衰减参数的复 Gaussian 形式 (42.7)。该等价不要求 $C=0$。
+
+</div>

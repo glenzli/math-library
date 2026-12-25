@@ -1823,3 +1823,67 @@ $$
 令 $g(\tau)=\int w\rho(\kappa_w-c)^2\ge0$。由 (39.8) 和单调收敛，$\int_0^\infty g(\tau)d\tau$ 有限。因而对每个整数 $j\ge1$，存在 $\tau_j\ge j$ 使 $g(\tau_j)\le1/j$；否则整个半轴 $[j,\infty)$ 上的非负积分发散。所得序列趋于无穷而耗散趋零。该耗散控制的是随时间变化的权重 $w\rho$ 下的平方平均，不自动给 $\rho$ 的一致正下界或 $\kappa_w$ 的等度连续性，也不控制序列间所有时刻。因此不能仅凭这一步推出曲率一致收敛。
 
 </div>
+
+## 第40章　等周亏损小，凸体离一个圆到底能够有多近
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$h+h''=r-3\epsilon\cos2\theta>0$，故严格凸。角平均为 $r$，周长 $2\pi r$；由 (40.3)，面积 $\pi r^2-\frac{3\pi}2\epsilon^2$。无一次谐波，中心零；由 (40.1)，到 $rB_1$ 的距离为 $\|\epsilon\cos2\theta\|_\infty=|\epsilon|$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$r=P/(2\pi)=1$，面积亏损 $D=\pi-0.99\pi=0.01\pi$，所以距离上界 $\sqrt{3D/(2\pi)}=\sqrt{0.015}\approx0.12247$。用 (40.6) 以一次谐波中心作圆心，内半径 $1-\sqrt{0.015}$、外半径 $1+\sqrt{0.015}$，约为 $0.87753$、$1.12247$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+若 $K$ 平移 $x=(x_1,x_2)$，支撑函数变为 $h(\theta)+x_1\cos\theta+x_2\sin\theta$。一次谐波系数从 $(a_1,b_1)$ 变为 $(a_1+x_1,b_1+x_2)$，其他系数不变。因此比较圆盘中心也增加 $x$，$K$ 与圆盘共同平移，Hausdorff 距离、周长和面积亏损均不变。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+$1/(j^2-1)=\tfrac12[1/(j-1)-1/(j+1)]$，故 $S_N=\frac12(1+1/2-1/N-1/(N+1))=\frac34-\frac1{2N}-\frac1{2(N+1)}$。随 $N\to\infty$ 趋 $3/4$，定理40.3 的比值 $2S_N/\pi$ 便趋 $3/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由 Cauchy，统一偏差平方不超过 $(2D/\pi)\sum_{j=m}^\infty1/(j^2-1)$。望远镜级数给尾和 $\frac12[1/(m-1)+1/m]$，因此上界为 $(D/\pi)[1/(m-1)+1/m]$，由支撑距离等式即所求。$m=2$ 恢复前章常数。
+
+</div>
+
+## 第41章　等宽凸体为什么有同样周长，中心对称化又为何总能增加面积
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+四阶是偶谐波，宽度变成 $2r+2\epsilon\cos4\theta$，非零 $\epsilon$ 下不等宽；曲率半径 $r-15\epsilon\cos4\theta$，充分条件 $15|\epsilon|<r$。五阶是奇谐波，宽度恒为 $2r$，曲率半径 $r-24\epsilon\sin5\theta$，充分条件 $24|\epsilon|<r$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$r=2,\epsilon=1/8$ 满足 $8|\epsilon|=1<2$。宽度 $4$，周长 $4\pi$，面积 $4\pi-4\pi/64=63\pi/16$（$4\pi-\pi/16$），距离为 $1/8$。亏损 $D=\pi/16$，上界距离平方 $D/(2\pi)=1/32$，实际平方 $1/64$，满足。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$h+h''=r-3a\cos2\theta-8b\sin3\theta>0$ 由假设保证。中心对称化去掉三阶项，$h^\#=r+a\cos2\theta$。面积差 $A(K^\#)-A(K)=\frac{\pi}2(9-1)b^2=4\pi b^2$。原宽度和对称化宽度皆 $2r+2a\cos2\theta$，三阶完全抵消。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$T_N=\frac14\sum_{m=1}^N1/[m(m+1)]=\frac14\sum_{m=1}^N(1/m-1/(m+1))=\frac14(1-1/(N+1))$。锐性构造的距离平方与面积亏损比为 $2T_N/\pi\to1/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+中心在原点时 $-K=K$，故 $K^\#=K$，面积收益零。若与同周长圆盘距离为零，两个紧凸集相同，与非圆矛盾。例如 $h=r+a\cos2\theta$，$0<|a|<r/3$，其曲率半径 $r-3a\cos2\theta>0$，为严格凸支撑函数；支撑函数具有 $\pi$ 周期中心对称，中心对称化不变，但同周长圆盘的支撑函数为常数 $r$，到它距离 $|a|>0$。
+
+</div>

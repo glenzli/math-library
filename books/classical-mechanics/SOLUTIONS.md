@@ -2010,3 +2010,67 @@ $|\mathcal I(t)-\mathcal I(0)|\le|\mathcal I(t)-I(t)|+|I(t)-I(0)|+|I(0)-\mathcal
 $\{F,S\}+\frac12\{\{H_0,S\},S\}$。而 $\{H_0,S\}=F_0-F$，代入得 $\tfrac12\{F,S\}+\tfrac12\{F_0,S\}$，其余项为 $O(\varepsilon^3)$ 在紧集上（可再用一次积分 Taylor 公式）。第38.1题中 $F_0=0$，且 $F$ 与 $S$ 都不依赖 $I$，故 $\{F,S\}=0$，二阶项确实消失，与精确解相符。
 
 </div>
+
+## 第39章　平衡点附近如何把 Hamilton 多项式整理到四次正规形
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+由 $z_j=(q_j+ip_j)/\sqrt2$、$\bar z_k=(q_k-ip_k)/\sqrt2$，直接用 $\{q_j,p_k\}=\delta_{jk}$、$\{p_j,q_k\}=-\delta_{jk}$ 得 $\{z_j,\bar z_k\}=\tfrac12(-i\delta_{jk}-i\delta_{jk})=-i\delta_{jk}$。$H_2=\sum\omega_j z_j\bar z_j$，据 Leibniz 得 $\{H_2,z_j\}=i\omega_jz_j,\{H_2,\bar z_j\}=-i\omega_j\bar z_j$。对各单项式的乘积再应用 Leibniz，每个 $z_j$ 因子加 $i\omega_j$、每个共轭因子减 $i\omega_j$，求和给 (39.2)。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+对 $z_1^2\bar z_2$，$\alpha-\gamma=(2,-1)$，与 $\omega=(1,2)$ 的内积为零，故共振。对 $z_1z_2\bar z_2$，差为 $(1,0)$，内积一，非共振。由于存在前一个共振三次单项式，定理39.2 的无三次共振假设失效，若该系数非零，三次正规形必须保留它。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+设整数差 $(m_1,m_2)=\alpha-\gamma$ 满足 $m_1\omega_1+m_2\omega_2=0$。若 $m_1\ne0$，则 $\omega_1/\omega_2=-m_2/m_1$ 为有理数，矛盾；故 $m_1=0$ 也迫使 $m_2=0$。因此 $\alpha=\gamma$，四次时 $|\alpha|=|\gamma|=2$，仅有 $I_1^2,I_1I_2,I_2^2$ 三种单项式。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+式 (39.4) 的四次项为 $H_4+\{H_3,S_3\}+\frac12\{\{H_2,S_3\},S_3\}$。由 $\{H_2,S_3\}=-H_3$，最后一项化为 $-\frac12\{H_3,S_3\}$，所以两括号贡献之和恰为 $\frac12\{H_3,S_3\}$。因此不能只考虑 $H_3$ 沿辅助流的一次变化而遗漏 $H_2$ 的二次变化。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$F(\theta)=2\sqrt2 a(3\cos\theta+\cos3\theta)/4$，所以可取 $G(\theta)=\frac{a}{\sqrt2\omega}(3\sin\theta+\frac13\sin3\theta)$，其导数正比于 $F$。同例题计算，$\langle\{H_3,S_3\}\rangle=(3/2)I^2\langle F'G-FG'\rangle=-3I^2\langle F^2\rangle/\omega$。余弦谐波正交给 $\langle F^2\rangle=(a^2/2)(9/2+1/2)=5a^2/2$，故平均括号为 $-15a^2 I^2/(2\omega)$，取一半即四次正规形贡献 $-15a^2I^2/(4\omega)$。
+
+</div>
+
+## 第40章　两个振子的频率一样时，为什么四次共振形可约化到一个球面上
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+一比一共振令 z 因子数与共轭因子数相同；四次单项式只能是两个 $z$ 与两个 $\bar z$，可各自配成 $(z_i\bar z_j)(z_k\bar z_l)$。$z_1^2\bar z_2^2=\bar c^2=(S_x-iS_y)^2$，取实部给 $S_x^2-S_y^2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$c=\bar z_1z_2$、$\bar c=z_1\bar z_2$。Leibniz 给 $\{c,\bar c\}=i z_2\bar z_2-i z_1\bar z_1=-2iS_z$。又 $\{I_1,c\}=-ic,\{I_2,c\}=ic$，故 $\{S_z,c\}=-ic$，共轭给 $\{S_z,\bar c\}=i\bar c$。$S_x=(c+\bar c)/2,S_y=(c-\bar c)/(2i)$。代入得 $\{S_x,S_y\}=-\{c,\bar c\}/(2i)=S_z$、$\{S_z,S_x\}=(-ic+i\bar c)/2=S_y$、$\{S_z,S_y\}=(-ic-i\bar c)/(2i)=-S_x$，正是 (40.3)。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+在 $Re_x$，特征值平方 $4R^2(4-1)(1-2)=-12R^2$，故谱为 $\pm 2i\sqrt3 R$，对应最小 $A_x$ 的稳定型。在 $Re_y$，切空间 $(S_z,S_x)$ 的循环形式给特征值平方 $4R^2(A_x-A_y)(A_y-A_z)=4R^2(-1)(-2)=8R^2$，故为 $\pm2\sqrt2 R$，对应中间系数的双曲鞍型。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+旋转频率 $2A S_x(0)=A$，所以 $S_y(t)+iS_z(t)=i(\sqrt3/2)e^{iAt}$，即 $S_y(t)=-(\sqrt3/2)\sin(At),S_z(t)=(\sqrt3/2)\cos(At)$。于是 $I_1(t)=1+(\sqrt3/2)\cos(At)$、$I_2(t)=1-(\sqrt3/2)\cos(At)$，二者各自最大 $1+\sqrt3/2$、最小 $1-\sqrt3/2>0$，总和恒二。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+固定 $J$ 后，新增项相对于 $S$ 的梯度为 $2bS$，代入 (40.4) 得 $-S\times2bS=0$，所以约化方程不变。而且由 (40.2)，这一新增多项式在原 $z$ 变量上恒等为零。因此同一个以 $z,\bar z$ 表示的四次正规形在用 $J,S$ 表示时可以添加该代数恒等式，不影响物理或数学状态。
+
+</div>

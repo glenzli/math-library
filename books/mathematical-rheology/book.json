@@ -189,6 +189,16 @@
       "title": "第三十五章　除了正支路下界，能否构造一个上界把真实松弛核夹在中间"
     },
     {
+      "id": "stieltjes-gauss-exact-error-and-chebyshev-ritz-bound",
+      "file": "36_stieltjes_gauss_exact_error_and_chebyshev_ritz_bound.md",
+      "title": "第三十六章　正松弛谱的 Stieltjes 变换，为什么 Gauss 下界也等价于一个最佳多项式问题"
+    },
+    {
+      "id": "relaxation-measure-jacobi-matrix-and-stieltjes-continued-fractions",
+      "file": "37_relaxation_measure_jacobi_matrix_and_stieltjes_continued_fractions.md",
+      "title": "第三十七章　正交多项式的三项递推，如何将正松弛谱写成三对角矩阵和连分式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

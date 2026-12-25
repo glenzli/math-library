@@ -269,6 +269,16 @@
       "title": "第五十一章　标量二阶算子在共形缩放下为何要连同曲率项一起改变"
     },
     {
+      "id": "weyl-schouten-curvature-and-conformal-invariance",
+      "file": "52_weyl_schouten_curvature_and_conformal_invariance.md",
+      "title": "第五十二章　共形缩放改变了 Ricci 曲率，Riemann 曲率中的哪部分却能够保持"
+    },
+    {
+      "id": "minkowski-conformal-cylinder-null-boundaries-and-radial-waves",
+      "file": "53_minkowski_conformal_cylinder_null_boundaries_and_radial_waves.md",
+      "title": "第五十三章　把 Minkowski 时空的无穷远画到有限圆柱上，它的因果边界是什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

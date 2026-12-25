@@ -2033,3 +2033,67 @@ $\int r^{2n+1}d\mu-Q_n^a(r^{2n+1})=h_n^a$（该首一多项式的求积为零）
 两模型分别由正权支路表示，取平均就是将每组支路的权重各缩小半倍并合并相同速率，因此仍为正权。逐点 $K$ 位于 $K_n$ 与 $K_n^a$ 之间，距它们的中点至多半个区间宽度，取一致范数得所求。至 $2n-1$ 阶两种求积均精确，平均自然仍精确；但第 $2n$ 阶普通 Gauss 的矩差由第34.4题恰为 $h_n>0$，Radau 此阶精确。因此平均模型在该阶的矩差为 $h_n/2>0$，并不匹配至 $2n$ 阶。
 
 </div>
+
+## 第36章　正松弛谱的 Stieltjes 变换，为什么 Gauss 下界也等价于一个最佳多项式问题
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+记平均速率 $\bar r=M^{-1}\int r\,d\mu$。对常数 $v=c_0$，目标是 $2Mc_0-M(s+\bar r)c_0^2$，严格凹，其唯一最大点 $c_0=1/(s+\bar r)$，值为 $M/(s+\bar r)$。单节点 Gauss 的节点 $\bar r$、权 $M$，Stieltjes 值恰一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+因 $p_n(-s)\ne0$，分子是在 $r=-s$ 取零的 $2n$ 次多项式，可被一次因子 $r+s$ 整除，故 $P$ 次数不超过 $2n-1$。在 Gauss 节点 $p_n(r_i)=0$，于是 $P(r_i)=1/(s+r_i)$。利用求积精确性，$\int P\,d\mu=H_n(s)$，而逐点差 $(s+r)^{-1}-P(r)=p_n(r)^2/[(s+r)p_n(-s)^2]$，积分即 (36.5)。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+单位质量均匀区间 $[1,3]$ 的均值 $2$、方差 $1/3$。故 $p_1=r-2$、$h_1=1/3$，$p_1(-1)=-3$。由 (36.6)，误差在 $1/(3\cdot4\cdot9)=1/108$ 和 $1/(3\cdot2\cdot9)=1/54$ 之间。实际值为 $\frac12\log2-1/3\approx0.01324$，而区间约为 $[0.00926,0.01852]$，符合。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$H-H_n$ 是 (36.7) 中次数至多 $n$ 的可行多项式上的最小残差积分。升到 $n+1$ 时可行集合扩大，故最小误差不增，因此 $H_n$ 单调不减。几何界 $0\le H-H_n\le4H\rho^{-2n}$ 且 $\rho>1$ 固定，给误差趋零，即 $H_n\uparrow H$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$\kappa=(1+8)/(1+1)=9/2$，$\sqrt\kappa=3/\sqrt2$，故 $\rho=(3+\sqrt2)/(3-\sqrt2)\approx2.7836$。要求 $4\rho^{-2n}<10^{-4}$ 等价于 $n>\log(40000)/(2\log\rho)$；该右侧约为 $5.17$，所以最小正整数为 $6$。这只是保证给定不等式的小节点数，并非真实误差必达到该界。
+
+</div>
+
+## 第37章　正交多项式的三项递推，如何将正松弛谱写成三对角矩阵和连分式
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+写 $u_j=c_j p_j$，$c_j>0$ 是归一多项式的最高项系数。比较 (37.1) 最高项，$b_{j+1}c_{j+1}=c_j$。将该递推整体除以 $c_j$，得到 $r p_j=p_{j+1}+a_j p_j+b_j(c_{j-1}/c_j)p_{j-1}$。又 $b_j=c_{j-1}/c_j$，故最后系数 $b_j^2$，移项即为首一递推。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+若 $J_nv=rv$ 且首坐标 $v_0=0$，第一行 $b_1v_1=0$ 得下一坐标零，递推每行给其余全零，与非零特征向量矛盾。对同一本征值，若有两个线性无关向量，可取它们的非零线性组合消去首坐标，同样矛盾。所以每个本征空间至多一维；自伴矩阵可正交对角化，代数重数等于几何重数，故简单。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$J_2=\begin{pmatrix}2&1/\sqrt3\\1/\sqrt3&2\end{pmatrix}$，两个特征值 $2+1/\sqrt3,\,2-1/\sqrt3$ 对应归一特征向量 $(1,1)/\sqrt2,(1,-1)/\sqrt2$。$M=1$，每个首坐标模平方均为 $1/2$，按 (37.3) 后的权重关系即 Gauss 权。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$A_2=\begin{pmatrix}s+a_0&b_1\\b_1&s+a_1\end{pmatrix}$，正定故 $\Delta=(s+a_0)(s+a_1)-b_1^2>0$。逆首元为 $(s+a_1)/\Delta$，因此 $H_2=M(s+a_1)/\Delta$。$H_1=M/(s+a_0)$，差为 $Mb_1^2/((s+a_0)\Delta)>0$。而 (37.5) 在 $n=1$ 时 $e_0^{\mathsf T}A_1^{-1}e_0=1/(s+a_0)$、$d_1=\Delta/(s+a_0)$，得到相同差值。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+谱界给 $s+a\le\lambda_i(A_n)\le s+b$，逆的谱界在 $(s+b)^{-1}$ 到 $(s+a)^{-1}$ 之间。单位向量 $e_0$ 的逆矩阵二次型也被这两数夹住，乘 $M$ 得 $H_n$ 的界。直接在积分 $H(s)$ 上使用 $(s+b)^{-1}\le(s+r)^{-1}\le(s+a)^{-1}$ 且总质量 $M$，恰给同一夹界，但不包含更细的 Gauss 误差方向。
+
+</div>

@@ -1890,3 +1890,115 @@ $z/x=0$、$(\theta-z)/(1-x)=1$，两块熵均零，而 $h(\theta)=\log2$，故�
 总比例 $\theta=0/4+1/4+(1/2)(1/2)=1/2$。三块率 $\log2-\frac14 h(0)-\frac14h(1)-\frac12h(1/2)=\frac12\log2$。合并前两块后，其长度 $1/2$、高阻计数比例 $z=1/4$，块内比例也是 $1/2$，与第三块一样，于是新率为零。原三块要求前两块分别纯低阻与纯高阻，属于罕见的细尺度分离；合并后的粗观测只要求两个半段的整体组成均为典型值，故不再具有正的指数代价。
 
 </div>
+
+
+## 第38章　极厚尾的随机热阻不再有有限均值时，等效导热率怎样失去通常的均匀化极限
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由尾积分，
+$$
+ \mathbb EB_1=\int_0^\infty\Pr(B_1>t)dt=1+\int_1^\infty t^{-\alpha}dt.
+$$
+仅当 $\alpha>1$ 有限，此时为 $1+1/(\alpha-1)=\alpha/(\alpha-1)$。对于 $\alpha=2$，均值为 $2$，由强大数定律 $S_n/n\to2$ 几乎必然，故 $\kappa_n\to1/2$。但 $\mathbb EB_1^2=\int_0^\infty2t\Pr(B_1>t)dt=1+\int_1^\infty2/t\,dt=\infty$，不满足普通有限方差中心极限定理的假设；进一步的波动尺度需额外分析。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+代 $\alpha=1/2$，由 (38.3) 得
+$$
+ \frac{1-\phi(s)}{\sqrt s}
+  =\frac{1-e^{-s}}{\sqrt s}+\int_s^\infty e^{-v}v^{-1/2}dv
+  \longrightarrow\Gamma(1/2)=\sqrt\pi .
+$$
+因独立性，$S_n/n^2$ 的 Laplace 变换为 $\phi(\lambda/n^2)^n$，趋 $e^{-\sqrt\pi\sqrt\lambda}$，即对应的正稳定极限。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+当 $\alpha=2/3$，有 $1/\alpha-1=1/2$，故 $\sqrt n\,\kappa_n\Rightarrow 1/W_{2/3}$。在 (38.7) 取 $p=1$ 和 $c_{2/3}=\Gamma(1/3)$，得
+$$
+ \mathbb EW_{2/3}^{-1}
+ =\frac32\Gamma(3/2)\Gamma(1/3)^{-3/2}.
+$$
+函数 $w\mapsto w^{-1}$ 在零附近无界；即使已证明倒数的分布收敛，求其期望也是对无界函数取积分，通常还需证明一致可积性，不能仅凭分布收敛推出。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+因为 $Y\le n$，且在 $0<t<n$ 有 $\Pr(Y>t)=\Pr(B_1>t)$，所以
+$\mathbb EY=\int_0^1dt+\int_1^n t^{-1}dt=1+\log n$；
+$\mathbb EY^2=\int_0^1 2t\,dt+\int_1^n2t\,t^{-1}dt=2n-1$。
+对独立截断和 $H_n=\sum_iY_{i,n}$，有
+$$
+ \Pr\!\left(\left|\frac{H_n}{n\log n}
+             -\frac{1+\log n}{\log n}\right|>\varepsilon\right)
+ \le\frac{2}{\varepsilon^2(\log n)^2}\to0 .
+$$
+这一界来自 $\operatorname{Var}(Y)\le\mathbb EY^2$，与均值趋一结合得到截断和的结论；并不自动控制截断后丢掉的极厚尾部分。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+由独立性，其 Laplace 变换为
+$$
+ \exp[-c_\alpha(r_1\lambda)^\alpha-c_\alpha(r_2\lambda)^\alpha]
+ =\exp[-c_\alpha(r_1^\alpha+r_2^\alpha)\lambda^\alpha].
+$$
+这正是 $(r_1^\alpha+r_2^\alpha)^{1/\alpha}W_\alpha$ 的变换，Laplace 变换唯一性得二者同分布。该等式计算的是分布而非某个耦合下随机变量逐样本相等。
+
+</div>
+
+## 第39章　厚尾热阻集中在少数层时，归一化温度曲线的随机涨落究竟有多大
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+两个块极限 $(Z_1,Z_2)$ 的联合 Laplace 变换为
+$\exp[-(c_\alpha/3)\lambda_1^\alpha-(2c_\alpha/3)\lambda_2^\alpha]$。归一化权重为 $w_1=1/3,w_2=2/3$，故由 (39.3)–(39.4)，
+$$
+ \mathbb EP_1=\frac13,\qquad
+ \operatorname{Var}(P_1)=\frac{2(1-\alpha)}9,\qquad
+ \operatorname{Cov}(P_1,P_2)=-\frac{2(1-\alpha)}9.
+$$
+最后一个关系也因 $P_2=1-P_1$ 直接成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+代 $w=(1/4,1/4,1/2)$ 和 $1-\alpha=1/2$ 到 (39.4)，得到
+$$
+ \operatorname{Cov}(P)=\frac1{32}
+ \begin{pmatrix}3&-1&-2\\-1&3&-2\\-2&-2&4\end{pmatrix}.
+$$
+每行和零，符合 $P_1+P_2+P_3=1$ 的固定总温差条件。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+由 (39.5)–(39.6)，两点各自方差趋 $(1/3)(1/4)(3/4)=1/16$，交叉协方差趋 $(1/3)[1/4-(1/4)(3/4)]=1/48$。两点归一化温度变量始终位于 $[0,1]$，其边际极限也在此闭区间，而且方差正。非退化单变量 Gaussian 的支撑无界，故这些边际不能是非退化 Gaussian 分布。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+因交换对称且总和恒一，所有不同权重的协方差相等，方差恒等式 $0=n a_n+n(n-1)b_n$ 给 $b_n=-a_n/(n-1)$。两个部分和交叉有 $\min(m,l)$ 个同指标项，$ml-\min(m,l)$ 个异指标项，故协方差为
+$$
+ a_n\min(m,l)-\frac{a_n}{n-1}(ml-\min(m,l))
+ =\frac{n^2a_n}{n-1}
+      \left(\min(m/n,l/n)-\frac{ml}{n^2}\right).
+$$
+取 $m=l=\lfloor n/2\rfloor$，左侧方差趋 $(1-\alpha)/4$，括号趋 $1/4$，于是 $n^2a_n/(n-1)\to1-\alpha$。最后 $\mathbb E\sum W_{i,n}^2=n a_n+1/n\to1-\alpha$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+令 $m=\lfloor n/3\rfloor$，则由 (38.8)，$S_m/(m\log m)\to1$ 依概率，且 $m/n\to1/3,\log m/\log n\to1$，故 $S_m/(n\log n)\to1/3$。与 $S_n/(n\log n)\to1$ 相除得到网格归一温度极限，再用插值误差趋零依概率给 $U_n(1/3)\to1/3$。由 (39.8) 也可直接推出这一点。所有归一温度在 $[0,1]$，故有界随机变量依概率收敛到常数时，其一阶、二阶矩也收敛（对偏差先按是否超过小阈值分割期望），方差趋零。有限 $n$ 时 $E W_{i,n}=1/n$，所以在网格处 $E U_n(m/n)=m/n$，线性插值的期望仍为 $x$；因此 $E U_n(1/3)=1/3$ 对每个 $n$ 都精确成立。
+
+</div>

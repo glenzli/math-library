@@ -41,6 +41,9 @@
 32. [第三十二章　固定数目的玻色粒子处在几个简并基态时，大量粒子怎样分配](32_canonical_bose_degenerate_ground_and_excited_geometric_limits.md)
 33. [第三十三章　基态之间若只差极微小的能量，大量玻色粒子会不会放大这个差别](33_near_degenerate_bose_ground_splitting_and_simplex_tilt.md)
 
+34. [第三十四章　等能模式的数量也随粒子数增长时，一个模式还能占据宏观数目的粒子吗](34_growing_degenerate_bose_modes_geometric_marginals_and_empirical_law.md)
+35. [第三十五章　从数量越来越多的等能模式中寻找占据最多的那个，它到底会有多大](35_growing_degenerate_bose_maximum_and_poisson_exceedances.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -66,3 +69,5 @@
 第三十章由二维热和求有限盒的对数容量和常数项，直接证明固定面密度下正则无宏观基态占据；第三十一章求容量附近的非高斯极限及其正则截断。
 
 第三十二章研究固定有限模式的正则 Bose 系综，证明简并基态随机比例与独立几何激发的联合极限和配分修正；第三十三章处理反粒子数能隙的单纯形 Gibbs 倾斜、响应协方差及两低能级尺度。
+
+第三十四章转向与粒子数同阶增长的等能模式，求几何边际、有限矩和经验律；第三十五章用均匀分割的联合尾和阶乘矩得到最大占据对数尺度、Poisson超限及细尺度格点效应。

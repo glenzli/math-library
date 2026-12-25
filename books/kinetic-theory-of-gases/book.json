@@ -189,6 +189,16 @@
       "title": "第三十五章　不同速度方向耦合之后，怎样找出最慢的熵收缩方向"
     },
     {
+      "id": "gaussian-mehler-hypercontractivity-log-sobolev",
+      "file": "36_gaussian_mehler_hypercontractivity_log_sobolev.md",
+      "title": "第三十六章　Gaussian 扩散不仅让范数变小，还能让函数具有更高阶的可积性"
+    },
+    {
+      "id": "gaussian-channel-sharp-lp-lq-and-hermite-rank",
+      "file": "37_gaussian_channel_sharp_lp_lq_and_hermite_rank.md",
+      "title": "第三十七章　各向异性的 Gaussian 通道把函数送进多高阶的可积空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

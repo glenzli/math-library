@@ -53,6 +53,9 @@
 42. [第四十二章　周期弹性位移的横向与纵向分量，为什么可以分别求逆](42_periodic_korn_and_lame_fourier_projections.md)
 43. [第四十三章　体积变形越来越昂贵，周期弹性极限中的压力从哪里出来](43_periodic_incompressible_elastic_limit_and_pressure.md)
 
+44. [第四十四章　从体积惩罚走向精确约束时，怎样在一般 Hilbert 空间内理解压力与能量误差](44_hilbert_quadratic_constraint_penalty_and_pressure_schur.md)
+45. [第四十五章　剪切模量随位置变化后，不可压缩弹性的压力误差仍能控制到一阶](45_variable_shear_periodic_incompressible_elasticity_schur_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -84,3 +87,5 @@
 第四十章从全厚度弹性与自由牵引导出两组无极点的 Lamb 行列式，识别厚度驻波截止；第四十一章去掉静态势的零因子，求伸缩、弯曲波的长波首项和首个修正。
 
 第四十二章在周期均值零空间证明 Korn 恒等式、Lamé 横纵投影逆及精确极小能量；第四十三章构造周期不可压缩约束解与压力，给出体积惩罚的尖锐误差及能量差。
+
+第四十四章建立 Hilbert 二次能量的抽象约束惩罚 Schur 补、精确乘子和能量差；第四十五章用周期 Korn 与等距散度右逆推得变剪切系数不可压缩极限及压力谱界和单坐标加权响应。

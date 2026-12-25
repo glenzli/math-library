@@ -179,6 +179,16 @@
       "title": "第三十三章　基态之间若只差极微小的能量，大量玻色粒子会不会放大这个差别"
     },
     {
+      "id": "growing-degenerate-bose-modes-geometric-marginals-and-empirical-law",
+      "file": "34_growing_degenerate_bose_modes_geometric_marginals_and_empirical_law.md",
+      "title": "第三十四章　等能模式的数量也随粒子数增长时，一个模式还能占据宏观数目的粒子吗"
+    },
+    {
+      "id": "growing-degenerate-bose-maximum-and-poisson-exceedances",
+      "file": "35_growing_degenerate_bose_maximum_and_poisson_exceedances.md",
+      "title": "第三十五章　从数量越来越多的等能模式中寻找占据最多的那个，它到底会有多大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

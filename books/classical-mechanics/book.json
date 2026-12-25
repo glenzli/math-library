@@ -204,6 +204,16 @@
       "title": "第三十八章　Hamilton 扰动的一阶平均怎样在保持正则结构的条件下进行"
     },
     {
+      "id": "polynomial-birkhoff-normal-form-through-fourth-order",
+      "file": "39_polynomial_birkhoff_normal_form_through_fourth_order.md",
+      "title": "第三十九章　平衡点附近如何把 Hamilton 多项式整理到四次正规形"
+    },
+    {
+      "id": "one-to-one-hamiltonian-resonance-and-reduced-poisson-sphere",
+      "file": "40_one_to_one_hamiltonian_resonance_and_reduced_poisson_sphere.md",
+      "title": "第四十章　两个振子的频率一样时，为什么四次共振形可约化到一个球面上"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

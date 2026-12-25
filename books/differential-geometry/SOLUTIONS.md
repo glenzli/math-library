@@ -2620,3 +2620,701 @@ $$
 **53.5 解。** 高度函数在赤道为零、半球内部为正，且 Hessian 的迹为 $\Delta u=-nu$，所以 $n$ 是 Dirichlet 特征值。单位球面的 Ricci 为 $(n-1)g$，赤道平均曲率为零，普通 Reilly 公式结合 $|\nabla^2u|^2\ge(\Delta u)^2/n$ 给任一正 Dirichlet 特征值至少为 $n$，故该函数的特征值即第一特征值。它自身 Hessian 纯迹，边界项为零，因此所有相关不等式取等。本章排除等号的条件是 $N>n$，并使用正的 $d=N-n$；这里 $d=0$，不适用该论证。
 
 </div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**练习 54.1 解。** 换成 $f+b$ 不改变 $\nabla f$，故 $L_f$、同迹的调和延拓和 $T_f$ 的法向导数读数不变（对偶配对相应改用新权重）。$q(z,z)$ 与 $\|z\|_\Sigma^2$ 同乘 $e^{-b}$，故 Rayleigh 商及所有 $\sigma_k$ 不变。
+
+换成 $s^2g$ 时，Levi-Civita 联络不变，但 Laplace 算子与漂移项都用一个逆度量，故新的内部算子是 $s^{-2}L_f$；调和延拓不变。外单位法向从 $\nu$ 变为 $s^{-1}\nu$，新的 $T_f$ 是 $s^{-1}T_f$（先对光滑迹理解）。体能量乘 $s^{n-2}$，边界范数平方乘 $s^{n-1}$，也直接给 Rayleigh 商乘 $s^{-1}$，从 (54.3) 得所有 $\sigma_k$ 同乘 $s^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**练习 54.2 解。** 写 $S_{n-1}$ 为单位球面面积。边界权重 $e^{-bR^2/2}$ 是常数，$x_1$ 的迹由反射对称性均值为零。由球面对称性，$n$ 个坐标的平方积分相等，且它们的平方和为 $R^2$。另一方面 $|\nabla x_1|^2=1$。于是
+$$
+ \frac{E(x_1)}{\|\operatorname{Tr}x_1\|_\Sigma^2}
+ =\frac{S_{n-1}\int_0^R e^{-br^2/2}r^{n-1}\,dr}
+         {e^{-bR^2/2}(R^2/n)S_{n-1}R^{n-1}}
+ =\frac n{R^{n+1}}\int_0^R e^{b(R^2-r^2)/2}r^{n-1}\,dr .
+$$
+当 $0\le r<R$，指数因子小于 $1$，故商小于 $n R^{-n-1}(R^n/n)=1/R$。由 (54.2) 和 (54.4) 即得所求。坐标函数不是调和延拓，因为 $L_fx_1=0-bx_1$ 并非恒零；事实上用真调和延拓还会严格降低这次试探的分子。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**练习 54.3 解。** 令两端边值为 $z_0,z_a$，设 $I=\int_0^a e^{bt}\,dt$。函数
+$$
+ U(t)=z_0+C\int_0^t e^{b\tau}\,d\tau,\qquad C=(z_a-z_0)/I
+$$
+满足 $U''-bU'=0$ 及相应边值，故按唯一性就是加权延拓。外法向导数分别为 $-C$ 与 $C e^{ba}$，所以该子空间在 $T_f$ 下不变。$z_0=z_a$ 是零特征空间。输出向量 $(-1,e^{ba})$ 的边界均值为零，因为两端的加权面积之比为 $1:e^{-ba}$；将这个向量代作输入，输出等于自身乘 $(1+e^{ba})/I$，给唯一正特征值。当 $b\ne0$，它等于 $b(e^{ba}+1)/(e^{ba}-1)$；当 $b\to0$，$I\to a$、分子趋于 $2$，极限为 $2/a$，也就是无漂移时的计算结果。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**练习 54.4 解。** 令 $v=\partial_\nu U_z$，于是 $L_fU_z=0$，并由边界 Green 公式得 $\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma_f=\lambda\|z\|_\Sigma^2$。把这些条件和 $L_f^\Sigma z=-\lambda z$ 代入 (53.2)，右侧不大于零（左侧是两个非正量的和），但右侧至少为
+$$
+ \begin{aligned}
+ h\|v\|_\Sigma^2-2\lambda(v,z)_\Sigma+c\lambda\|z\|_\Sigma^2
+ &=h\|v-(\lambda/h)z\|_\Sigma^2+
+       (c\lambda-\lambda^2/h)\|z\|_\Sigma^2 .
+ \end{aligned}
+$$
+故 $c\lambda-\lambda^2/h\le0$，由 $\lambda>0$ 得 $\lambda\ge hc$。无权球上 $c=1/R$、$h=(n-1)/R$；一次球谐的 $\lambda=(n-1)/R^2=hc$，且 $v=z/R=(\lambda/h)z$，确实取等。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**练习 54.5 解。** 令 $U=U_z$。Green 公式给 $E(U)=\int_\Sigma z\partial_\nu U\,d\sigma_f=\sigma\|z\|_\Sigma^2$。在 (53.2) 中，左侧至多为 $-K E(U)$，右侧至少为 $h\sigma^2\|z\|_\Sigma^2+(c-2\sigma)d(z,z)$，这里 $d(z,z)=\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma_f$。移项得到
+$$
+ (2\sigma-c)d(z,z)\ \ge\ (K\sigma+h\sigma^2)\|z\|_\Sigma^2.
+$$
+由 (54.5)，$2\sigma-c>0$，所以可以除以它和正的 $\|z\|_\Sigma^2$。在无权球的坐标模式上取 $K=0$、$\sigma=c=1/R$、$h=(n-1)/R$，所得下界为 $(n-1)/R^2$，确等于该模式的边界 Laplace 特征值，也就是所求能量比。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**练习 55.1 解。** 对 $\ell$ 次球谐，上一章给 $T_0$ 的作用为乘 $\ell/R$，第三十九章给边界的 $P$ 作用为乘 $\ell(\ell+n-2)/R^2$。由于球谐完备，全部特征值按次数写为
+$$
+ \frac{\ell}{R}+\beta\frac{\ell(\ell+n-2)}{R^2},\qquad
+ \ell=0,1,\ldots ,
+$$
+重数为该次球谐空间的维数。第一项随次数严格增加、第二项不减，故前两个不同的正值来自 $\ell=1,2$，分别为 $1/R+\beta(n-1)/R^2$、$2/R+2n\beta/R^2$。一次球谐同时给 $\sigma_1=1/R$ 和 $\lambda_*=(n-1)/R^2$，故首个正值确为两项下界之和。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**练习 55.2 解。** 若总下界取等，对一个归一零均值的最小者 $z$ 展开偏差，
+$$
+ 0=w_1(\beta)-\sigma_1-\beta\lambda_*
+   =[q(z,z)-\sigma_1]+\beta[d(z,z)-\lambda_*].
+$$
+括号各自非负，且 $\beta>0$，故两者都为零。若存在这样的同时最小者，代入任意正 $\beta$ 的变分式便给反向上界。条件只涉及两种原始能量是否有共同的最小者；因此要么对所有正 $\beta$ 取等，要么没有一个正 $\beta$ 取等。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**练习 55.3 解。** 由 (55.6)，两支相遇时
+$$
+ \beta=r^2\left(\frac2a-\frac1r\tanh\frac a{2r}\right)
+       =r(1/x-\tanh x),\qquad x=a/(2r)>0 .
+$$
+因此正阈值存在恰在 $x\tanh x<1$ 时。若 $x\tanh x=1$，相遇只在 $\beta=0$，正系数下常值反号支已是唯一最低支；若 $x\tanh x>1$，即使 $\beta=0$ 它也更低。在有正阈值的情形，阈值以下是 $m=1$ 同号端面模式最低，基函数 $\cos\theta$、$\sin\theta$ 给重数 $2$。阈值以上是常值反号模式，重数 $1$。阈值处两空间独立而同谱，且其他角频率或同频反号支严格更高，故重数为 $3$。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**练习 55.4 解。** 为区分度量写 $w_k(g,\beta)$。令 $g'=s^2g$。由练习 54.1，内部调和延拓不变，$q_{g'}=s^{n-2}q_g$。边界的切向梯度平方乘 $s^{-2}$，面积乘 $s^{n-1}$，故 $d_{g'}=s^{n-3}d_g$。对固定 $z\ne0$，
+$$
+ \frac{q_{g'}(z,z)+\beta d_{g'}(z,z)}{\|z\|_{\Sigma,g'}^2}
+ =s^{-1}\frac{q_g(z,z)+(\beta/s)d_g(z,z)}{\|z\|_{\Sigma,g}^2}.
+$$
+等比例伸缩不改变 Sobolev 子空间，最小最大式给 $w_k(s^2g,\beta)=s^{-1}w_k(g,\beta/s)$。再用系数 $s\beta$ 代替式左边的 $\beta$，得到 $w_k(s^2g,s\beta)=s^{-1}w_k(g,\beta)$。$\beta=0$ 时用 $H^{1/2}$，同一算式退回 Steklov 缩放律。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**练习 55.5 解。** $\lambda_*=0$，$\mathcal E_*$ 由两分支上的常数 $c_0,c_1$ 满足 $A_0 c_0+A_1 c_1=0$ 给出。由线性及唯一性，延拓为 $c_0+(c_1-c_0)u$，所以 $q(z,z)=(c_1-c_0)^2\mathcal C_f$。另一方面，零均值约束给
+$$
+ A_0c_0^2+A_1c_1^2=\frac{A_0A_1}{A_0+A_1}(c_1-c_0)^2 .
+$$
+取边界范数为 $1$，由 (55.5) 得
+$$
+ \lim_{\beta\to\infty}w_1(\beta)=\mathcal C_f(1/A_0+1/A_1).
+$$
+无权圆筒上两端面积（圆周长度）同为 $A=2\pi r$，边值由 $u=t/a$ 延拓，$\mathcal C_0=(1/a^2)(aA)=A/a$，所以极限为 $2/a$，与 (55.6) 一致。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**练习 56.1 解。** 拉回到 $D$ 后，环境函数的值变成 $\psi\circ\Phi_t$，而加权体测度拉回因子的导数为 $\operatorname{div}_fV$。于是
+$$
+ \left.\frac d{dt}\right|_0\int_{D_t}\psi\,d\mu
+  =\int_D[V(\psi)+\psi\operatorname{div}_fV]\,d\mu
+  =\int_D\operatorname{div}_f(\psi V)\,d\mu
+  =\int_\Sigma\psi\rho\,d\sigma_f.
+$$
+这里 $\ell'_0(\psi)$ 只对拉回体测度求导，默认送到 $D_t$ 的函数是随流运输的 $\psi\circ\Phi_t^{-1}$，所以不产生 $V(\psi)$。而 $u'_0$ 是随域改变重新求解的扭转函数在固定坐标中的变化；本题的环境函数 $\psi$ 是预先给定的，不涉及重解方程。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**练习 56.2 解。** 把 $D_1$ 上的极大者 $u_1$ 延拓为 $D_2$ 上的零延拓 $\widetilde u_1$。它属于 $H^1_0(D_2)$：用 $D_1$ 内光滑紧支撑函数逼近 $u_1$，然后将这些函数视为 $D_2$ 上的函数，估计保持不变。于是
+$$
+ \mathcal T_f(D_2)\ge 2\int_{D_2}\widetilde u_1\,d\mu-
+             \int_{D_2}|\nabla\widetilde u_1|^2\,d\mu=\mathcal T_f(D_1).
+$$
+若取等，$\widetilde u_1$ 就是 $D_2$ 上的唯一极大者，因而满足其弱扭转方程。然而取支撑在非空开集 $D_2\setminus\overline{D_1}$ 中且不恒零的非负光滑测试函数，弱式左边为零，右边是正的积分，矛盾。因此不等式严格。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**练习 56.3 解。** 由旋转保持方程与边值且解唯一，$u=u(r)$。对 $r>0$ 令 $A(r)=r^{n-1}e^{-F(r)}$；径向方程为 $(A(r)u'(r))'=-A(r)$。中心光滑性及 $n\ge2$ 给 $A(r)u'(r)\to0$（$r\downarrow0$），故
+$$
+ \partial_\nu u=u'(R)=-\frac{\int_0^R A(s)\,ds}{A(R)}.
+$$
+写 $S_{n-1}=n\omega_n$ 为单位球面面积，应用 (56.3) 时 $\rho=1$，故
+$$
+ \frac{d}{dR}\mathcal T_f(B_R)
+   =S_{n-1}A(R)\,[u'(R)]^2
+   =S_{n-1}\frac{(\int_0^R A(s)\,ds)^2}{A(R)}.
+$$
+若 $F=0$，则 $u'(R)=-R/n$，并得到 $\omega_n R^{n+1}/n$，与正文的无权计算一致。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**练习 56.4 解。** 固定权重时，平移 $\Phi_t(x)=x+t e_1$ 拉回 Euclidean 度量不变，权重密度统一乘 $e^{-bt}$。弱方程两边乘同一个因子，故拉回扭转解不变；刚度等于 $e^{-bt}\mathcal T_f(D)$。用 $\rho=\langle e_1,\nu\rangle$ 代入 (56.3)，于是
+$$
+ \int_\Sigma \langle e_1,\nu\rangle\,(\partial_\nu u)^2\,d\sigma_f
+     =-b\mathcal T_f(D).
+$$
+若权重随区域运动，$f_t\circ\Phi_t=f$，拉回密度也不变，故刚度恒为 $\mathcal T_f(D)$。只有 $b=0$ 时两个变化律相同；事实上 $\mathcal T_f(D)>0$，因为它等于非零解的能量，而零函数不满足右端为 $1$ 的方程。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**练习 56.5 解。** 写 $A=\operatorname{Vol}(Y)>0$。函数 $u(s,y)=s(a-s)/2$ 满足 $-L_0u=-u''=1$ 及两端为零，所以由唯一性它就是扭转函数。积分得 $\mathcal T_0(D)=Aa^3/12$。两个端面以速度 $p,q$ 向外时，新长度为 $a+t(p+q)$，于是直接求导得 $Aa^2(p+q)/4$。两端外法向相反，$s=0$ 时 $\partial_\nu u=-u'(0)=-a/2$，$s=a$ 时 $\partial_\nu u=u'(a)=-a/2$；代入 (56.3) 也得 $Aa^2(p+q)/4$。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**练习 57.1 解。** 令 $c\in\mathbb R^n$ 为任意常向量。平移将 $D$ 的调和函数、边界测度和外法向导数等距搬到 $D+tc$，因此 Steklov 谱保持不变。选取光滑紧支撑的 $V$，使它在包含 $\overline D$ 的邻域内为 $c$；由紧性，在充分小的 $t$ 内，原区域点的流始终在这一邻域，故确实给出 $D+tc$。此时 (57.2) 的 $\rho=c\cdot\nu$，导数为零，得到 $c$ 和所求向量积分的内积为零。因为 $c$ 任意，该向量积分为零。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**练习 57.2 解。** 在缩放 $D\mapsto(1+t)D$ 的拉回坐标中，Euclidean 度量乘 $(1+t)^2$。由练习 54.1，特征值变为 $\sigma/(1+t)$，导数为 $-\sigma$。该缩放和 $x\mapsto e^t x$ 在 $t=0$ 的速度同为 $V(x)=x$；把后者的生成场截断到 $\overline D$ 外，得到相同的一阶域变分且 $\rho=x\cdot\nu$，所以代 (57.2) 即为所求。
+
+在球上，$x\cdot\nu=R$、$\sigma=1/R$、$H=(n-1)/R$，一次球谐归一后有 $\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma=(n-1)/R^2$。所以边界积分为 $R[(n-1)/R^2-1/R^2-(n-1)/R^2]=-1/R=-\sigma$。球的一次球谐有 $n$ 维，这个核对是直接算式，并未对这个多重值套用单重分支定理。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**练习 57.3 解。** 写 $I(a)=\int_0^a e^{bs}\,ds$、$E=e^{ba}$。由练习 54.3，$\sigma=(1+E)/I$，迹向量与 $(-1,E)$ 成比例。若 $Y$ 的无权体积为 $A$，两端的加权面积是 $A$ 与 $A/E$，因而归一后 $a$ 端承载的平方范数为
+$$
+ \frac{(A/E)E^2}{A+(A/E)E^2}=\frac E{1+E}.
+$$
+$a$ 端的外法向是 $+\partial_s$，故 $H=0$、$H_f=-b$。又迹在端面恒定，(57.2) 给
+$$
+ \sigma'(a)=(-\sigma^2+b\sigma)\frac{E}{1+E}
+                 =\frac{E(bI-1-E)}{I^2}=-\frac{2E}{I^2},
+$$
+其中 $bI=E-1$，该恒等式也涵盖 $b=0$。直接对 $(1+E)/I$ 求导，用 $E'=bE$、$I'=E$ 正好给同一结果。$b=0$ 时 $I=a$、$E=1$，所以导数为 $-2/a^2$。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**练习 57.4 解。** 写 $G=|\nabla_\Sigma z|^2-(\sigma^2+\sigma H_f)z^2$，记 $\overline G=(\int_\Sigma G\,d\sigma_f)/\int_\Sigma 1\,d\sigma_f$。一阶保体积等价于 $\int_\Sigma\rho\,d\sigma_f=0$；若 $G$ 全局常值，则 (57.2) 给零导数。反过来，选择 $\rho=G-\overline G$，它在边界光滑且可通过法向邻域延拓，满足一阶保体积。由 (57.2)，零导数等于 $\int_\Sigma (G-\overline G)^2\,d\sigma_f$，使 $G$ 在全边界恒等于 $\overline G$。各分支的常数若不同，用同一个速度仍可得到正积分，因此仅分别恒定不够。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**练习 57.5 解。** 拉回已无需移动坐标，只把两种积分密度分别乘 $e^{-t h}$。两型再次在算子范数下 $C^1$，故第五十七章的单重隐函数论证仍适用。求导 $a_t(u_t,u_t)=\sigma_t$ 与 $b_t(u_t,u_t)=1$ 后消去 $u'_0$，得到
+$$
+ \sigma'_0=-\int_D h|\nabla u|^2\,d\mu
+               +\sigma\int_\Sigma h z^2\,d\sigma_f .
+$$
+若 $h$ 为常数，则用 $\int_D|\nabla u|^2\,d\mu=\sigma$、$\int_\Sigma z^2\,d\sigma_f=1$ 得零，和练习 54.1 一致。若 $h\ge0$ 且支撑在内部，边界项为零，导数非正；严格为负恰在积分中的连续函数 $h|\nabla u|^2$ 在某点为正时，即 $\{h>0\}$ 中有 $\nabla u\ne0$ 的点。因为测度有光滑正密度，这个逐点条件等价于积分严格为正。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+**练习 58.1 解。** 由 (58.2)，第一个簇成员有双侧导数就要求 $\gamma_1=\gamma_m$。由于中间各值都夹在二者之间，这等价于全部 $\gamma_i$ 相同。实对称矩阵可正交对角化，因此这等价于 $C=\gamma_1 I$。反之，矩阵为标量倍时每个成员的两侧导数都等于该标量。全部导数同时为零，当且仅当这个标量为零，即 $C=0$。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+**练习 58.2 解。** 令尺度为 $1+t$，把函数随区域缩放。梯度平方乘 $(1+t)^{-2}$，体积乘 $(1+t)^n$，而边界面积乘 $(1+t)^{n-1}$，故 $a_t=(1+t)^{n-2}a_0$、$b_t=(1+t)^{n-1}b_0$。在选定的簇上，$b_0(u_i,u_j)=\delta_{ij}$，$a_0(u_i,u_j)=\sigma\delta_{ij}$。于是
+$$
+ C_{ij}=[(n-2)-(n-1)]\sigma\delta_{ij}=-\sigma\delta_{ij}.
+$$
+所以任一成员左右导数都为 $-\sigma$。实际上每个有序特征值都精确地变为 $\sigma/(1+t)$（练习 54.1 或直接用这两个型的比值），它在零点的导数正是 $-\sigma$。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+**练习 58.3 解。** 第 58.3 节的同号端面特征函数在两端的迹相同，切向梯度的内积也相同；两端面积元相等且都满足 $H=0$。把速度一正一负代入 (58.4)，每一对矩阵元的上下端积分恰好抵消。因此 $C=0$，由 (58.2)，两个有序正谱值均为 $\sigma+o(|t|)$。不能由这个一阶结论推断二者仍然相等。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+**练习 58.4 解。** 两个对角项都含 $\sin2\theta$ 与只含常数及 $\cos2\theta$ 的因子相乘，积分为零。非对角元为
+$$
+ -\frac{r^{-2}+\sigma^2}{A}\int_{S_r^1}
+       \sin\theta\cos\theta\sin2\theta\,d\sigma
+ =-\tfrac14(r^{-2}+\sigma^2)=-c .
+$$
+故 $C$ 的两个对角元为零，两个非对角元均为 $-c$。组合 $(z_1+z_2)/\sqrt2$ 对应 $-c$，$(z_1-z_2)/\sqrt2$ 对应 $+c$。因为 $\sin2\theta=\cos(2(\theta-\pi/4))$，把原角度改为 $\theta-\pi/4$ 后，较低斜率的模式就是新角度的余弦，较高的则是正弦（整体符号无关），与正文一致。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+**练习 58.5 解。** 第 58.2 节到 (58.3) 的算子论证只需要正型及一阶展开，因此对固定区域的光滑权重变分也适用。在这里 $b'_0=0$，$a'_0(u_i,u_j)=-\int_D h\langle\nabla u_i,\nabla u_j\rangle\,d\mu$，故 $C$ 为负半定；其所有斜率非正。
+
+要得到负定，考虑给定谱簇在 $b_0$ 范数下的单位球面。每个单位元 $u$ 非常数，且在某个内部点 $x$ 满足 $\nabla u(x)\ne0$；否则连通性给出常数，与正特征值矛盾。对每个内部点，具有这一性质的集合在有限维球面上是开的，因为点态导数是系数的线性函数。由紧性可取有限个点 $x_1,\ldots,x_l$，使这些开集覆盖单位球面。取在每个 $x_i$ 为正的非负光滑内部支撑函数 $h$，例如把有限个小邻域内的凸起函数相加。每个非零 $u$ 都在某处同时满足 $h>0$ 与 $|\nabla u|>0$，因而 $\int_D h|\nabla u|^2\,d\mu>0$。于是该 $C$ 负定，所有斜率严格为负。
+
+</div>
+
+## 第五十九章
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+**练习 59.1 解。** 线性映射的行列式为 $\prod_i e^{c_i t}=1$，故体积不变。在原球面上，速度第 $i$ 分量为 $c_i R\theta_i$，法向速度 $\rho=R\sum_i c_i\theta_i^2$。区域附近用这个线性向量场、外部用光滑截断，就可直接应用 (59.3)。由反射，对非对角元积分为零；对第 $i$ 个对角元，使用第 59.3 节的四阶平均，
+$$
+ \frac1A\int_\Sigma \rho\theta_i^2\,d\sigma
+   =\frac R{n(n+2)}\left(3c_i+\sum_{k\ne i}c_k\right)
+   =\frac{2R c_i}{n(n+2)}.
+$$
+故各矩阵特征值为 $-2(n+1)c_i/[(n+2)R]$。最低谱值的右导数是这些量中最小者，即 $-\frac{2(n+1)}{(n+2)R}\max_i c_i$；左导数是最大者，即 $-\frac{2(n+1)}{(n+2)R}\min_i c_i$。全为零时两者都为零；否则零和约束使 $\max_i c_i>0>\min_i c_i$。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+**练习 59.2 解。** 面积元在对径映射下不变，$\rho$ 和 $\rho\theta_i\theta_j$ 都是奇函数，故 (59.3) 中所有积分为零。若整体以常向量 $a$ 平移，法向速度为 $a\cdot\theta$，符合条件，且等距平移确实保持全部谱值。
+
+然而一阶矩阵只读出在 $t=0$ 的速度，并未读出二阶变化。以 $D_t=B_{R+t^2}$ 为例，边界在 $t=0$ 的速度为零（是反对称速度的特例），故一阶矩阵为零，但 $\sigma_1(t)=1/(R+t^2)$ 对 $t\ne0$ 与 $1/R$ 不同。平移时谱不变依赖等距性，而非仅靠一次导数为零。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+**练习 59.3 解。** 记 $A=\int_{\partial D}1\,d\sigma>0$、$c=A^{-1}\int_{\partial D} x\,d\sigma$。展开平方并用 $\int_{\partial D}(x-c)\,d\sigma=0$，
+$$
+ \int_{\partial D}|x-a|^2\,d\sigma
+       =\int_{\partial D}|x-c|^2\,d\sigma+A|c-a|^2.
+$$
+右端第二项只在 $a=c$ 时为零，故极小点唯一。逐个使用坐标 $x_i-a_i$ 时，迹的积分是 $A(c_i-a_i)$；若 $a\ne c$，至少有一项不为零，不能对该项直接应用零边界均值的 Rayleigh 原理。正确做法是先从坐标函数减去它的边界均值，相当于重新以 $c$ 为中心。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+**练习 59.4 解。** 区域关于原点对称，故边界质心为零。体积是 $\omega_n(b^n-a^n)$，而两个球面的距离平方积分之和是 $n\omega_n(b^{n+1}+a^{n+1})$。由 (59.1)，
+$$
+ \sigma_1(D)\le \frac{b^n-a^n}{b^{n+1}+a^{n+1}}<\frac1b.
+$$
+等体积球的半径满足 $R^n=b^n-a^n$，所以 $R<b$，其首个正值 $1/R$ 还严格大于 $1/b$。因此这个直接试探已给出比等体积球上界更强的不等式。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+**练习 59.5 解。** 在 (59.2) 的第一项中限制到 $D\setminus B_{R+\delta}$，则 $r-R\ge\delta$，所以下界至少为 $\delta q$。第二项非负，故
+$$
+ \int_D r\,dx\ge\int_{B_R}r\,dx+\delta q,
+$$
+再用边界二阶矩的散度估计及 (59.1) 得
+$$
+ \sigma_1(D)\le
+ \frac{n|D|}{n\omega_nR^{n+1}+(n+1)\delta q}.
+$$
+当 $q=0$ 时只退回无额外项的球上界，并没有声称它取等。例如取 $B_R$ 的小幅非平凡定体积椭球伸缩（练习 59.1），它的边界质心仍在原点，可选伸缩足够小使整个椭球留在 $B_{R+\delta}$ 内，却不是球。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**练习 60.1 解。** 在二维，$dV_{g'}=e^{2\omega}dV_g$，而梯度平方范数用逆度量，故 $|\nabla_{g'}u|_{g'}^2=e^{-2\omega}|\nabla_gu|_g^2$。因此两种内部能量相同；在同一个迹约束中最小化，调和延拓也相同。边界只有一维，$ds_{g'}=e^\omega ds_g$，故 $g'$ 的 Rayleigh 商及零均值约束恰对应 $g$ 下边界密度 $\varrho=e^{\omega|_{\partial M}}$ 的问题。两个型的最小最大表述相同，因而全部谱值一致。点态条件也可核对：$\nu_{g'}=e^{-\omega}\nu_g$，所以 $\partial_{\nu_{g'}}u=\sigma u$ 等价于 $\partial_{\nu_g}u=\sigma e^\omega u$。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**练习 60.2 解。** 对 $m\ge1$ 的模式 $\cos(m\theta)$ 或 $\sin(m\theta)$，调和延拓乘径向因子 $(s/R)^m$（$s$ 是到圆心的距离），故边界外导数等于边界值乘 $m/R$。边界条件是 $\partial_\nu U=\sigma c z$，所以谱值为 $m/(cR)$。圆周模式按 Fourier 定理在加权边界 $L^2$ 完备，各个正值的重数为 $2$；零值由常数给出且为单重。总质量为 $\mathcal L=2\pi cR$，因此 $\sigma_1\mathcal L=2\pi$。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**练习 60.3 解。** 商法则给 $m_a'(z)=(1-|a|^2)/(1-\overline a z)^2$，故 $\varrho(\zeta)=(1-|a|^2)/|1-\overline a\zeta|^2$。在圆周作变量替换 $\eta=m_a(\zeta)$，有 $ds_\eta=|m_a'(\zeta)|ds_\zeta$，所以总质量为 $2\pi$，推前密度恒为 $1$。由 (60.2)，此变换保持内部能量，且它保持相应的边界范数。因而谱与无权单位盘完全相同：常数给单重 $0$，每个正整数 $m$ 给重数 $2$ 的特征值 $m$。其特征函数可把无权模式的调和延拓与 $m_a$ 复合得到。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**练习 60.4 解。** 权重在 $\theta\mapsto\theta+\pi$ 下不变，而 $\cos\theta,\sin\theta$ 在这一变换下反号，因此这两个试探函数的加权边界平均为零。圆盘上对应的两个坐标函数能量都为 $\pi$。利用 $\cos^2\theta=(1+\cos2\theta)/2$ 与 $\sin^2\theta=(1-\cos2\theta)/2$，两个加权范数平方分别为 $\pi(1+\epsilon/2)$、$\pi(1-\epsilon/2)$。取二者中较大的分母，得到 $\sigma_1\le(1+|\epsilon|/2)^{-1}<1$。总质量仍为 $2\pi$，故这严格优于只使用 (60.3) 所得到的 $\sigma_1\le1$。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**练习 60.5 解。** 把总测度除以质量归一，并把质量 $p$ 的原子与其余测度分开。对任意 $a$，因 $|m_a|=1$ 在圆周成立，原子对平均向量贡献的长度为 $p$，其余部分贡献的长度至多为 $1-p$。所以总长度至少为 $2p-1>0$，没有平衡参数。第 60.2 节要求无原子，正是为了在参数趋近圆周一点时可忽略该单点；本题不满足这一假设。
+
+</div>
+
+## 第六十一章
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**练习 61.1 解。** 写 $c_m=\coth(ma)$。因 $\coth^2(ma)-\operatorname{csch}^2(ma)=1$，广义行列式为
+$$
+ \det(T_m-sW)=pq s^2-m(p+q)c_m s+m^2 .
+$$
+所以两个正根是
+$$
+ s_m^\pm=\frac{m}{2pq}\left[(p+q)c_m
+                   \ \pm\sqrt{(p+q)^2c_m^2-4pq}\right].
+$$
+因为 $c_m>1$，判别式严格为正；根的和与积均为正。若 $p=q$，则 $W=p I$，可直接取 $T_m$ 的同号、反号端面方向，得到 $m\tanh(ma/2)/p$ 与 $m\coth(ma/2)/p$；在上式中用 $\sqrt{c_m^2-1}=\operatorname{csch}(ma)$ 也一样。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**练习 61.2 解。** 取 $m=1,p=r,q=1$，将上一题较小根的分子有理化，令 $h=(1+r)\coth a$，则
+$$
+ s_1^-=\frac{2}{h+\sqrt{h^2-4r}},\qquad
+ h=\frac{1+r^2}{1-r}.
+$$
+由 $h=1+r+2r^2+O(r^3)$ 得 $h^2-4r=1-2r+5r^2+O(r^3)$，故由平方根在 $1$ 附近的 Taylor 展开，$\sqrt{h^2-4r}=1-r+2r^2+O(r^3)$。分母为 $2+4r^2+O(r^3)$，给 $s_1^-=1-2r^2+O(r^3)$。而 $s_{\mathrm c}=(1+1/r)/\log(1/r)\to\infty$（$r\log(1/r)\to0$），由 (61.3)，小 $r$ 时 $\sigma_1=s_1^-$。乘周长后得到
+$$
+ \frac{\sigma_1|\partial D_r|}{2\pi}
+ =(1+r)s_1^-=1+r-2r^2+O(r^3)>1
+$$
+对足够小的正 $r$ 成立。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**练习 61.3 解。** 令 $r=e^{-a}\uparrow1$。此时 $h=(1+r)\coth a\sim 2/a$，且 $\sqrt{h^2-4r}/h\to1$。于是上题的有理化表达式给 $s_1^-\sim a/2$。零频率正根 $s_{\mathrm c}=(1+1/r)/a\sim2/a$，两者比值 $s_1^-/s_{\mathrm c}\sim a^2/4\to0$，故小 $a>0$ 时由 (61.3) 确实取 $s_1^-$。总周长为 $2\pi(1+r)\sim4\pi$，所以 $\sigma_1(D_r)\sim a/2$，$\sigma_1(D_r)|\partial D_r|\sim2\pi a$。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**练习 61.4 解。** 在 $p=q=1$ 的情形，(61.3) 为 $\min\{2/a,\tanh(a/2)\}$。第一支严格递减，第二支严格递增，且它们恰在 $a_*=2x_*$ 相遇，其中 $x_*\tanh x_*=1$。这个唯一根的存在来自 $x\tanh x$ 在 $x>0$ 上从零严格增至无穷。较短圆筒的最小值在增加，较长圆筒的最小值在减少，所以最大值恰在 $a_*$。因为 $2\tanh2>1$，有 $x_*<2$，故相应 $\sigma_1=1/x_*>1/2$，乘以 $2\pi(p+q)=4\pi$ 后严格大于 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**练习 61.5 解。** 写 $s=pq\in(0,1]$、$c=\coth a$。由 (61.2) 与一次模式的根式，两个候选分别为
+$$
+ \frac{2}{a s},\qquad \frac{1}{c+\sqrt{c^2-s}}.
+$$
+第一项随 $s$ 严格递减并在 $s\downarrow0$ 时趋于无穷；第二项随 $s$ 严格递增且保持有限。若 $a\le a_*$，在 $s=1$ 时第一项 $2/a$ 仍不小于第二项 $\tanh(a/2)$，所以在整个区间最小值由第二项给出，最大在 $s=1$ 即 $p=q=1$。
+
+若 $a>a_*$，在 $s=1$ 时第一项反而较小，所以在 $(0,1)$ 内恰有一次相遇；较小值先严格增加后严格减小，故相遇点是唯一最优乘积。将此处的一次根 $2/(as)$ 代入广义特征多项式 $s\lambda^2-2c\lambda+1=0$，得到
+$$
+ pq=s=\frac{4c}{a}-\frac4{a^2}.
+$$
+这里由已证明的相遇保证它落在 $(0,1)$ 且确为较小根对应的解。两种端面密度是 $1\pm\sqrt{1-s}$，无序地确定。
+
+</div>
+
+## 第六十二章
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**练习 62.1 解。** 用 $H^1(M)$ 及体 $L^2$ 配对代替第五十七章的带边界空间及边界配对。由于 $H^1(M)$ 紧嵌入 $L^2(M)$，且第一正值单重，原来的算子与隐函数论证适用；Dirichlet 能量型和 $L^2$ 型的和仍给等价 $H^1$ 范数。现在 $a_t=a_0$（二维保角不变），$b_t(v,w)=\int_M vw e^{2t h}\,dA_g$。用 $\int_M u^2\,dA_g=1$ 归一特征函数，沿分支求导并消去特征函数导数，得
+$$
+ \lambda'_1(0)=a'_0(u,u)-\lambda_1 b'_0(u,u)
+            =-2\lambda_1\int_M h u^2\,dA_g.
+$$
+同时 $\mathcal A'(0)=2\int_M h\,dA_g$，所以
+$$
+ (\lambda_1\mathcal A)'(0)
+   =2\lambda_1\int_M h(1-\mathcal A u^2)\,dA_g .
+$$
+函数 $1-\mathcal A u^2$ 的积分为零，但它不恒零：否则 $|u|$ 为正的常数，由连通性和连续性 $u$ 本身为常数，违背其零均值。令 $h=1-\mathcal A u^2$，可知该方向的一阶面积导数为零，而谱乘积导数严格为正。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**练习 62.2 解。** 对 $x=e_3$，代入得 $G_{te_3}(x)=(1+t)e_3-t e_3=e_3$；对 $x=-e_3$，得到同一个南极。若 $x\cdot e_3=0$，则
+$$
+ G_{te_3}(x)=\frac{1-t^2}{1+t^2}x-\frac{2t}{1+t^2}e_3.
+$$
+所以赤道送到第三坐标恒为 $-2t/(1+t^2)$ 的纬线。该处球面长度倍率为 $(1-t^2)/(1+t^2)$，由第 62.2 节的反演微分直接得到。$t=0$ 为恒等；$t\uparrow1$ 时整个赤道趋于南极，倍率趋零，但每个有限 $t<1$ 时仍是保角微分同胚。两个极点对每个参数都保持不动。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**练习 62.3 解。** 对径映射下，$dA_g=e^{2\omega}dA_0$ 不变而每个坐标 $x_i$ 反号，故积分为零。能量在保角改变中不变，三个坐标能量之和为 $8\pi$，平方和为 $1$，把三个商的不等式相加即给 $\lambda_1\mathcal A\le8\pi$。如果取等，三个坐标都成为该 $g$ 的 Laplace 特征函数。按第 62.3 节的乘积法则，恒等映射到圆球的能量密度满足 $|d\mathrm{id}|^2=2e^{-2\omega}=\lambda_1$，迫使 $\omega$ 恒定。故在非恒定假设下严格。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**练习 62.4 解。** $1+\epsilon P_2(x_3)$ 正且在对径映射下不变，故各坐标有零均值。标准球面平均下，$x_3$ 在 $[-1,1]$ 均匀分布（用高度和经度作面积坐标），因而
+$$
+ \mathbb E x_3^2=\tfrac13,\qquad
+ \mathbb E x_3^4=\tfrac15,\qquad
+ \mathbb E[x_3^2 P_2(x_3)]=\tfrac{2}{15}.
+$$
+同时 $\mathbb E P_2(x_3)=0$，绕轴旋转对称与 $\sum_i x_i^2=1$ 给 $\mathbb E[x_1^2 P_2(x_3)]=\mathbb E[x_2^2 P_2(x_3)]=-1/15$。所以总面积仍是 $4\pi$；保角不变性与圆球坐标的 Laplace 特征方程使每个坐标能量仍为 $8\pi/3$。对 $\epsilon>0$ 用 $x_3$ 得 $\lambda_1\le2/(1+2\epsilon/5)<2$；对 $\epsilon<0$ 用 $x_1$ 得 $\lambda_1\le2/(1-\epsilon/5)<2$。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**练习 62.5 解。** $G_{te_3}$ 与绕轴旋转交换，故推前测度也旋转不变，平均向量的水平分量为零。写 $s=x_3$，直接化简第三分量为
+$$
+ (G_{te_3}(x))_3
+   =\frac{(1+t^2)s-2t}{1+t^2-2ts}
+   =\frac{s-v}{1-vs},\qquad v=\frac{2t}{1+t^2}.
+$$
+$v$ 随 $t\in(-1,1)$ 严格从 $-1$ 增到 $1$；分式对 $v$ 的导数为 $(s^2-1)/(1-vs)^2<0$（$-1<s<1$）。两极的测度为零，故积分对 $t$ 连续且严格递减。被积函数绝对值至多为 $1$，两端点态极限分别为 $1$ 和 $-1$（除去两极）；支配收敛给平均值的两端极限异号。于是恰有一个轴上参数使垂直分量也为零。
+
+</div>
+
+## 第六十三章
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**练习 63.1 解。** 在球面上排除 $\Psi$ 的临界值及 $\Psi$ 作用在 $\Phi$ 的临界值集合上所得的点。剩下任一 $y$ 有 $d$ 个不同的 $\Psi$ 原像，每一个都是 $\Phi$ 的正则值，各自又有 $e$ 个不同的原像。不同中间点对应的原像集合互不交，而且两层导数都非零，故 $y$ 是复合的正则值，正则原像数为 $ed$。由 (63.2) 得 $\lambda_1(g)\operatorname{Area}_g(M)\le8\pi ed$；若 $ed>1$ 则严格。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**练习 63.2 解。** 紧连通性和最大模定理给 $\ell(0)=1$。在 Riemann–Roch 中取 $D=0$ 得 $1-\ell(K)=1-\gamma$，所以 $\ell(K)=\gamma=2$。再取 $D=K$，有 $\ell(K)-1=\deg K+1-\gamma$，推出 $\deg K=2\gamma-2=2$。$\ell(K)$ 是全纯一形式空间的维数。
+
+若 $\omega_1,\omega_2$ 线性无关，亚纯函数 $f=\omega_1/\omega_2$ 非恒定，其极点只可能落在 $\omega_2$ 的零点，且总极点阶数不超过 $\deg K=2$。所以映射次数不超过 $2$；次数一将使曲面为球面，和亏格二矛盾，故恰为 $2$。应用 (63.2) 得 $\lambda_1\mathcal A<16\pi$。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**练习 63.3 解。** 在有限复平面上，复导数的面积换元因子是 $d^2|z|^{2d-2}$，故用极坐标并令 $s=r^{2d}$，得到
+$$
+ \int F^*dA_0
+ =8\pi d^2\int_0^\infty\frac{r^{2d-1}\,dr}{(1+r^{2d})^2}
+ =4\pi d\int_0^\infty\frac{ds}{(1+s)^2}=4\pi d .
+$$
+无穷远单点不改变积分。若 $d>1$，$z=0$ 是临界点；即使再作球面平衡，也不能消掉临界点，而取等会迫使 $|dF|^2=\lambda_1>0$ 处处成立，矛盾。事实上圆球的 $\lambda_1\mathcal A=8\pi$，与 $8\pi d$ 有严格差距。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**练习 63.4 解。** 周期坐标 $x\sim x+a,\ y\sim y+b$ 中，函数 $\exp(2\pi i(mx/a+ny/b))$ 对 $-\Delta$ 的特征值是 $4\pi^2(m^2/a^2+n^2/b^2)$，其中 $m,n$ 为整数。这些 Fourier 模式完备，最小的非零值为 $4\pi^2/\max(a,b)^2$，由较长边的一次频率给出。面积为 $ab$，所以
+$$
+ \lambda_1\mathcal A=4\pi^2\,\frac{\min(a,b)}{\max(a,b)}
+              \le4\pi^2<16\pi.
+$$
+第一个不等式恰在 $a=b$ 时取等，因此方形在这族矩形环面中最好，但没有达到亏格一的次数二上界。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**练习 63.5 解。** 对 $N$ 用第 63.3 节的 Riemann–Roch 预算，构造到球面次数 $d\le\eta+1$ 的全纯映射。复合后从 $M$ 出发的次数为 $ed$，所以
+$$
+ \lambda_1(g)\mathcal A\le8\pi e(\eta+1).
+$$
+要比较的是这条简明上界和 (63.3) 的数值：条件为 $e(\eta+1)<\gamma+1$。由题给等式 $\gamma+1=e(\eta-1)+R/2+2$，该条件等价于 $R>4(e-1)$。若等于这个阈值，两条数值上界相同；若低于阈值，仍可能通过选取 $N$ 上次数低于 $\eta+1$ 的映射进一步改进，但不能只从这条预算判定。
+
+</div>
+
+## 第六十四章
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**练习 64.1 解。** 对坐标逐个分部积分并相加，
+$$
+ m\,\operatorname{Vol}_g(M)=\int_M|dF|^2\,dV_g
+       =-\int_M\langle F,\Delta_g F\rangle\,dV_g
+       =\lambda\int_M|F|^2\,dV_g .
+$$
+左端严格为正，若 $\lambda\le0$ 则右端非正，矛盾。非紧的 Euclidean 例子是标准等距嵌入 $\mathbb R^m\to\mathbb R^{m+1}$，$x\mapsto(x,0)$。各坐标都是线性函数，所以 $\Delta F=0$。此时不能套用紧无边界的积分论证。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**练习 64.2 解。** 令 $m=p+q$。积浸入落在半径 $R$ 的球面上要求 $r^2+s^2=R^2$。极小时由 (64.2) 坐标共同特征值为 $m/R^2$；而两块坐标由乘积 Laplace 算给 $p/r^2,q/s^2$，所以条件恰为
+$$
+ r^2=\frac{pR^2}{m},\qquad s^2=\frac{qR^2}{m}.
+$$
+反过来这些式子让共同值为 $m/R^2$，Takahashi 判据给极小性。球谐谱中两个因子的第一正值分别为 $p/r^2,q/s^2$，乘积谱是因子谱的两两和，含一因子常数的模式可取到二者的最小值。故此极小积的首个正值也是 $m/R^2$。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**练习 64.3 解。** 对 $u,v$ 求导，两个切向量分别只在第一对和第二对坐标中非零，长度平方为 $k^2/2$、$1/2$。故诱导度量为 $g=(k^2/2)du^2+(1/2)dv^2$，$\Delta_g=(2/k^2)\partial_u^2+2\partial_v^2$。所以 $\Delta_gF=-2F$；共同值为 $2$，等于 $m/R^2$，这个浸入为极小。
+
+但一般环面模式 $\exp(i(lu+jv))$ 对 $-\Delta_g$ 的值为 $2l^2/k^2+2j^2$，其中 $l,j$ 是整数。最小正值由 $l=\pm1,j=0$ 给出，等于 $2/k^2<2$。给定浸入在 $u$ 方向绕了 $k$ 圈，坐标自身只用了频率 $k$，没有取尽定义域的低频函数。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**练习 64.4 解。** 对 $g=du^2+dv^2$，有 $\Delta_g(\cos u,\sin u)=-(\cos u,\sin u)$，且 $|dU|^2=|\partial_uU|^2+|\partial_vU|^2=1+0=1$。由 (64.3)，$U$ 是到单位圆的调和映射。其拉回度量为 $du^2$，在 $\partial_v$ 方向退化而在 $\partial_u$ 方向非零，不可能是 $du^2+dv^2$ 的单一倍率；而且秩恒为一，不是浸入。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**练习 64.5 解。** $P=xx^{\mathsf T}$ 满足 $P^2=P$、$\operatorname{tr}P=1$，所以
+$$
+ |F|^2=\tfrac32\operatorname{tr}(P-I/3)^2
+      =\tfrac32(1-2/3+1/3)=1 .
+$$
+对切向量 $v\perp x$，$dF_x(v)=\sqrt{3/2}(vx^{\mathsf T}+xv^{\mathsf T})$，用 Frobenius 内积可得 $|dF_x(v)|^2=3|v|^2$。极化说明 $F$ 的拉回度量是 $3g_0$，故相对于这份度量为等距浸入。各矩阵元正比于限制到球上的齐次调和二次多项式 $x_i x_j-\delta_{ij}|x|^2/3$（在 $\mathbb R^3$ 中两项的 Laplace 分别为 $2\delta_{ij}$ 和 $2\delta_{ij}$）。在 $g_0$ 下特征值是 $2(2+1)=6$，缩放到 $3g_0$ 下变为 $2$。Takahashi 判据于是给出到目标单位球的极小性。$F(-x)=F(x)$，所以它不是单射；实际上相等的矩阵 $xx^{\mathsf T}$ 决定同一条无向直线，只有这一对点相同。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**练习 65.1 解。** 写正交基向量 $\boldsymbol u=(u_1,\ldots,u_m)^{\mathsf T}$，任一另选基可写成 $O\boldsymbol u$，其中 $OO^{\mathsf T}=I$。公式 (65.1) 的第一项为标量矩阵，第二项由积分 $\int h\boldsymbol u\boldsymbol u^{\mathsf T}\,dA_g$ 给出，故新矩阵是 $O D(h) O^{\mathsf T}$。若 $h=c$ 为常数，积分中 $\int h u_i u_j=c\delta_{ij}$、$\int h=c\mathcal A$，得 $D(h)=0$。精确度量是 $e^{2tc}g$，谱值乘 $e^{-2tc}$，面积乘 $e^{2tc}$，所以 $\Lambda$ 本来就完全不变。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**练习 65.2 解。** 令 $\theta=2\pi x/a$，$\mathcal A=ab$，取 $u_1=\sqrt{2/\mathcal A}\cos\theta$、$u_2=\sqrt{2/\mathcal A}\sin\theta$。$h=\cos2\theta$ 有均值零。对角积分由倍角公式得 $\int h u_1^2\,dA_g=1/2$、$\int h u_2^2\,dA_g=-1/2$，交叉积分为零，因为 $\sin2\theta$ 与 $\cos2\theta$ 正交。因此 $D(h)=\operatorname{diag}(-\lambda\mathcal A,\lambda\mathcal A)$。右斜率为 $-\lambda\mathcal A$，左斜率为 $\lambda\mathcal A$，两侧合起来写成
+$$
+ \Lambda(g_t)=\Lambda(g)-\lambda\mathcal A\,|t|+o(|t|),
+$$
+所以这个方向上任一侧的小非零变形都降低谱量。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**练习 65.3 解。** 若 $B$ 秩为 $1$ 且迹为一，则 $c=\mathcal A^{-1}=\boldsymbol u^{\mathsf T}B\boldsymbol u$ 是某个实归一首特征函数 $v$ 的平方。这使 $v$ 的绝对值为正的常数；连通性使其符号不能变化，故 $v$ 是非零常数，与正特征值矛盾。若 $B$ 秩为 $2$，谱分解得到的 $f_i$ 只有两个非零坐标，所以球面映射实际落在一个圆上，微分秩至多一。对于边长 $a>b$ 的矩形平坦环面，归一基为上题的 $u_1,u_2$，取 $B=I_2/2$ 得 $(u_1^2+u_2^2)/2=1/\mathcal A$；构造出来正是第 65.3 节的圆值映射。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**练习 65.4 解。** 取 $\int u^2\,dA_g=1$ 的实首特征函数 $u$，令 $h=\mathcal A u^2-1$，则 $h$ 光滑且积分为零。它不恒为零，否则 $u$ 的平方为正的常数，由连通性得 $u$ 常值，与特征值为正矛盾。由 (65.2)，
+$$
+ Q_h(u)=2\lambda\mathcal A\int_M
+        (\mathcal A u^2-1)(\mathcal A^{-1}-u^2)\,dA_g
+       =-2\lambda\int_M h^2\,dA_g<0 .
+$$
+而 $\Lambda$ 的右导数是所有这些二次型值之最小值，故严格为负；于是任意小邻域都有保角度量使 $\Lambda$ 变小，不能是局部极小。若要求面积也精确保留，再给变形度量作常数缩放，不改变 $\Lambda$。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**练习 65.5 解。** 此处 $\mathcal A=4\pi$、$\lambda=2$，归一基 $u_i=\sqrt{3/\mathcal A}\,x_i$。练习 62.4 给 $\int h\,dA_0=0$、$\int h u_3^2\,dA_0=2/5$、$\int h u_1^2\,dA_0=\int h u_2^2\,dA_0=-1/5$。交叉项因反射对称为零。因此 $D(h)$ 的特征值是 $-32\pi/5$ 和两重的 $16\pi/5$。较小者 $-32\pi/5$ 是 $\Lambda$ 的右导数，较大者 $16\pi/5$ 是其左导数。二者异号，和圆度量为全局极大一致，也说明极大值不要求对甲乙两侧都给同一个导数。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**练习 66.1 解。** 平面内的球体浸入为仿射线性，平均曲率为零；其边缘的外法向沿径向，故满足 (66.1)。相对于该平面的一组正交坐标，$x_1,\ldots,x_m$ 为线性无关的调和函数，边界上 $\partial_\nu x_i=x_i/R$。其余环境坐标在适当旋转后恒为零，所以坐标张成空间的维数为 $m$。由第五十四章，球体谱为 $\ell/R$，$\ell=0,1,\ldots$，首个正值对应一次球谐，恰由这 $m$ 个坐标张成。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**练习 66.2 解。** 由 $\Delta_gF=0$、$|dF|^2=m$ 及 (66.1)，
+$$
+ \Delta_g|F|^2=2m,\qquad
+ \partial_\nu|F|^2=2\langle F,\partial_\nu F\rangle=2R .
+$$
+对第一式积分，应用 Green 公式与第二式，得 $2m\operatorname{Vol}_g(M)=2R\operatorname{Area}_g(\Sigma)$。另外
+$$
+ u=\frac{R^2-|F|^2}{2m}
+$$
+满足 $\Delta_g u=-1$ 且在边界为零。两个这样的函数之差是零迹调和函数，故由唯一性它就是扭转函数。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**练习 66.3 解。** 由等距性和调和性，$\Delta_g|F|^2=2m>0$。在任一内点的局部最大处，Hessian 半负定，Laplace 不可能为正；在紧 $M$ 上，全局最大值因而只能在边界达到，等于 $R^2$。同理没有任何内点可以达到 $R^2$，故内部在开球中。在边界由等距性知 $|dF(\nu)|=1$，共同条件给 $\sigma R=1$，也就有 $dF(\nu)=F/R$。再由 (64.1) 的 $\Delta_g F=m H^{\mathbb R}$ 得极小性。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**练习 66.4 解。** 新度量为 $g'=s^2g$，外单位法向 $\nu'=s^{-1}\nu$，所以 $d(sF)(\nu')=dF(\nu)=F/R=(sF)/(sR)$，仍满足自由边界。Laplace 乘 $s^{-2}$，故新位置向量仍调和，极小性保留。坐标对应的 Steklov 值变为 $1/(sR)$，与练习 54.1 的总体缩放律一致。体积变为 $s^m\operatorname{Vol}_g(M)$，边界面积变为 $s^{m-1}\operatorname{Area}_g(\Sigma)$，因此 (66.4) 的两边均乘 $s^m$。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**练习 66.5 解。** 对一对坐标用 Green 公式，$\int_M\langle\nabla F_i,\nabla F_j\rangle\,dV_g=\int_\Sigma F_i\,\partial_\nu F_j\,dS_g$，因为 $\Delta_g F_j=0$。由 $\partial_\nu F_j=F_j/R$ 即得矩阵恒等式。它还说明，这些坐标任一线性组合的内部能量正是其边界范数平方乘 $1/R$。这 $d$ 维边界空间都满足零均值（见 (66.4)），与常数正交。加入常数，得到一个 $d+1$ 维的试探空间：分子不变而分母只会增加，因此所有非零向量的 Rayleigh 商至多为 $1/R$。由 (54.3) 得 $\sigma_d\le1/R$，亦即不超过该共同值的正谱值按重数至少有 $d$ 个。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**练习 67.1 解。** 因 $\tanh1<1$，有 $1\cdot\tanh1<1$；而 $e^3>5$ 给 $\tanh(3/2)=(e^3-1)/(e^3+1)>2/3$，故 $(3/2)\tanh(3/2)>1$。由严格单调，$1<T_*<3/2$。上端面半径为 $c\cosh T_*=1/T_*$，高度为 $cT_*=1/\cosh T_*$。二者的平方之和为 $\tanh^2 T_*+\operatorname{sech}^2 T_*=1$，所以它落在单位球面上。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**练习 67.2 解。** 取 $T=T_*$，诱导面积元是 $c^2\cosh^2s\,ds\,d\theta$，故
+$$
+ \operatorname{Area}(M)=2\pi c^2\left(T+\tfrac12\sinh(2T)\right).
+$$
+由 $\tanh T=1/T$，有 $\sinh T\cosh T=\cosh^2T/T$；再用 $c=1/(T\cosh T)$，可将括号乘 $c^2$ 化为 $1/(T\cosh^2T)+1/T^3=1/T$。故面积为 $2\pi/T$。两个边界圆各长 $2\pi/T$，而 (66.4) 对 $m=2,R=1$ 说面积是边界总长的一半，得同样结果。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**练习 67.3 解。** $k$ 重参数化不改变局部的自由边界极小性；其诱导度量是 $c^2\cosh^2s\,(ds^2+k^2d\theta^2)$。因此保角模型为平圆筒，圆周半径 $k$、长度 $2T_*$，两端相对于平圆筒的密度都是 $p=1/T_*$。零频率正根仍是 $1/(T_*p)=1$；一次角频率是 $1/k$，同号端面模式给
+$$
+ \frac{1}{kp}\tanh(T_*/k)=\frac{T_*}{k}\tanh(T_*/k)<1,
+$$
+因为 $x\tanh x$ 递增且 $T_*\tanh T_*=1$。所有更高的同号端面模式严格更大，反号同频模式也更大，故此值为 $\sigma_1$，重数由 $\cos\theta,\sin\theta$ 给出，为二。环境坐标中的角模式却是 $\cos(k\theta),\sin(k\theta)$，共同值仍是 $1$；它们不再产生 $\sigma_1$。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**练习 67.4 解。** 诱导度量乘 $R^2$，全部 Steklov 值乘 $1/R$。由单位球里的首个正值重数三，按重数的前三个正值均为 $1/R$。边界长度变为 $4\pi R/T_*$，面积变为 $2\pi R^2/T_*$，所以 $\sigma_1|\partial M|=4\pi/T_*$ 与半径无关。面积关系也吻合 $2\operatorname{Area}(M)=R|\partial M|$。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**练习 67.5 解。** 由 (67.4) 和 $|\partial M|=4\pi p$，谱乘积为 $4\pi\min\{1/T,\tanh T\}$。若 $T<T_*$，$T\tanh T<1$，故取严格递增的 $\tanh T$；若 $T>T_*$，恰取严格递减的 $1/T$。在相遇点的左导数为 $4\pi\operatorname{sech}^2T_*>0$，右导数为 $-4\pi/T_*^2<0$。这使用的是 (67.1) 给出的特定一参数度量与其完全可分的谱；别的变形可能改变角方向和两端的质量分配，不必遵循这两支函数，所以计算只证明了族内极大。
+
+</div>

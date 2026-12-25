@@ -42,6 +42,8 @@
 33. [第三十三章　恢复很慢和永久拉长，到底是不是一回事](33_positive_retardation_spectra_recovery_and_work.md)
 34. [第三十四章　正松弛谱的有限支路近似，能否更多地保留速率矩](34_positive_relaxation_gauss_quadrature_and_lower_bounds.md)
 35. [第三十五章　除了正支路下界，能否构造一个上界把真实松弛核夹在中间](35_positive_relaxation_radau_upper_bounds_and_monotone_brackets.md)
+36. [第三十六章　正松弛谱的 Stieltjes 变换，为什么 Gauss 下界也等价于一个最佳多项式问题](36_stieltjes_gauss_exact_error_and_chebyshev_ritz_bound.md)
+37. [第三十七章　正交多项式的三项递推，如何将正松弛谱写成三对角矩阵和连分式](37_relaxation_measure_jacobi_matrix_and_stieltjes_continued_fractions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -66,3 +68,5 @@
 第三十二章反解分数阶蠕变及有限脉冲，证明加载积分矩抵消如何加速晚期恢复；第三十三章从正迟滞谱分离永久应变和慢恢复，证明长加载使相对衰减速率降低，推导幂律尾部与脉冲总功。
 
 第三十四章构造紧支撑正松弛谱的 Gauss 正权支路，并证明 Hermite 余项和松弛核、Stieltjes 变换下界；第三十五章以左端 Radau 正权上界给出逐阶单调夹逼和可计算的核/应力误差界。
+
+第三十六章对正松弛谱 Stieltjes 变换证明 Ritz 最佳逼近、精确 Gauss 误差及 Chebyshev 几何界；第三十七章用 Jacobi 三对角矩阵恢复 Gauss 节点正权、有限连分式和严格逐阶增量。

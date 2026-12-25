@@ -39,6 +39,9 @@
 31. [第三十一章　有限 Fourier 变换与共同微分模态，如何读出小带宽时的谱阶数](31_finite_fourier_common_modes_and_small_bandwidth_asymptotics.md)
 32. [第三十二章　带限积分谱的增长率，为什么精确地由本征函数的端点值决定](32_sinc_eigenvalue_derivative_endpoint_and_monotonicity.md)
 
+33. [第三十三章　sinc 积分算子的一串非整数谱权重，怎样组成一个整数计数的概率分布](33_sinc_fredholm_spectral_count_bernoulli_and_clt.md)
+34. [第三十四章　整数谱计数不仅有中心极限，单个整数的概率和较远尾部也能被定量](34_sinc_spectral_count_local_clt_and_moderate_deviation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -60,3 +63,5 @@
 第二十九章由带限积分算子的迹、平方迹控制有限区间相干模态计数和对数谱过渡；第三十章明确 Legendre 型自伴微分算子的定义域，证明与 sinc 核交换并得到共同本征基。
 
 第三十一章建立有限 Fourier 与 sinc、Legendre 扰动的共同模态，给出小参数谱首项；第三十二章证明共同谱分支的端点导数公式与严格递增性，核对小带宽对数导数和迹。
+
+第三十三章引入由 sinc 谱构造的独立 Bernoulli 整数计数与 Fredholm 行列式，证明对数涨落尺度中心极限；第三十四章用全频率特征函数界和指数倾斜证明统一局部中心极限与精确中偏差率。

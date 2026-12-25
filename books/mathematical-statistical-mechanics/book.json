@@ -239,6 +239,16 @@
       "title": "第四十五章　平均场球面模型在临界点为何出现四次涨落而不是普通正态"
     },
     {
+      "id": "dirichlet-gaussian-free-field-domain-markov-and-monotonicity",
+      "file": "46_dirichlet_gaussian_free_field_domain_markov_and_monotonicity.md",
+      "title": "第四十六章　固定边界的高斯自由场，为什么能够把区域内部的涨落和外部条件分开"
+    },
+    {
+      "id": "killed-walk-green-function-and-gaussian-boundary-schur-reduction",
+      "file": "47_killed_walk_green_function_and_gaussian_boundary_schur_reduction.md",
+      "title": "第四十七章　随机游走的访问次数为什么就是 Green 核，消去隐藏顶点又怎样改变边界场"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

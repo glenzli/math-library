@@ -224,6 +224,16 @@
       "title": "第四十二章　把温度分成很多小步，每一步怎样安排才使总熵增加最少"
     },
     {
+      "id": "finite-gibbs-partition-second-order-entropy-correction",
+      "file": "43_finite_gibbs_partition_second_order_entropy_correction.md",
+      "title": "第四十三章　等热力学长度方案的下一阶误差，为什么只在两端留下一个对数比"
+    },
+    {
+      "id": "finite-gibbs-fisher-sphere-geodesic-and-two-level-equality",
+      "file": "44_finite_gibbs_fisher_sphere_geodesic_and_two_level_equality.md",
+      "title": "第四十四章　两个 Gibbs 平衡态之间的长度，在所有概率分布中是否已经最短"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

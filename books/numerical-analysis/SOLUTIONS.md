@@ -9085,3 +9085,751 @@ $$
 对任何固定 $d$，充分小 $t>0$ 有 $td_1<1$ 且 $\max(td_2/2,0)<1$，上述点自然属于原三角形（因此也在更小约束集合中最优）。准确表达为 $x(td)=(0,t\max(d_2/2,0))^T$，除以 $t$ 得 $v(d)=(0,\max(d_2/2,0))^T$，也正是约束 $v_1=0,v_2\ge0$ 下令 $v_2^2-d_2v_2$ 最小的解。若 $d=(0,1)^T$，方向导数为 $(0,1/2)^T$；若 $d=(0,-1)^T$，方向导数为0，不等于前者的负向量。所以这不是线性响应。
 
 </div>
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+**解答。** 投影最优性给 $\langle n,p\rangle\ge0$：在 $P_Cz$ 的法向条件中测试 $P_Cz'$，在 $P_Cz'$ 的法向条件中测试 $P_Cz$，再相加。将 $z-z'=p+n$ 的平方范数展开可知，当且仅当 $\langle p,n\rangle=0$ 时取等。若 $C=c+V$，$p\in V$，且每个 $z-P_Cz$ 与 $V$ 正交（法向不等式可分别沿 $v$ 与 $-v$ 测试），所以 $n\in V^\perp$，总是取等。
+
+在 $C=[0,\infty)$ 上，两点同为非负时 $n=0$，同为非正时 $p=0$；例如 $z=2,z'=1$ 得 $1=1+0$。而取 $z=2,z'=-1$，有 $p=2,n=1$，所以 $5<9$。取等关乎两次分解之间的差，不是说一般凸集上每一个投影点都和它的残差向量正交。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+**解答。** 分解 $z=c+u+v$，其中 $u\in V,v\in V^\perp$；此时 $P_Cz=c+u$，$\Phi_a(z)=a(Ac+Au+b)+v$。记 $P=P_V,Q=I-P$，则依次求
+
+$$
+(PA|_V)u=a^{-1}Pr-P(Ac+b),\qquad v=Qr-aQ(A(c+u)+b).
+$$
+
+对 $u\in V$，$\langle u,PAu\rangle=\langle u,Au\rangle\ge m\|u\|^2$，故 $PA|_V$ 核为零，在有限维 $V$ 上可逆。若 $V=\{0\}$，第一式只是 $u=0$；第二式仍成立。
+
+给定的数据令 $u=(s,0)^T,v=(0,t)^T$，有 $F(c+u)=(2s-1,3s+2)^T$。第一坐标 $2(2s-1)=6$ 给 $s=2$，第二坐标 $2(3s+2)+t=-1$ 给 $t=-17$。所以 $z=(2,-15)^T$、$P_Cz=(2,2)^T$，直接代入得 $\Phi_2(z)=(6,16-17)^T=(6,-1)^T$。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+**解答。** 当 $z\le0$，投影是0，故 $\Phi_a(z)=z+a\gamma$；当 $z\ge0$，投影是 $z$，故 $\Phi_a(z)=a\lambda z+a\gamma$。两式在0处一致，并且两个分支斜率 $1,a\lambda$ 都为正。任意不跨0的割线斜率就是相应的分支斜率；跨0时把差值按两侧区间长度拆开，割线斜率是两个斜率的加权平均。因此最佳下界为 $\min\{1,a\lambda\}$、最佳上界为 $\max\{1,a\lambda\}$，两侧各能取到相应斜率。
+
+若 $r\le a\gamma$，逆像为 $r-a\gamma$；若 $r\ge a\gamma$，逆像为 $(r-a\gamma)/(a\lambda)$；等号时均为0。条件数为 $\max\{a\lambda,(a\lambda)^{-1}\}$，最小值1且仅当 $a=1/\lambda$ 取到。这个选择使两侧斜率相同，不需要改变约束。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+**解答。** 取 $p=x(r)-x(r')$，由两点都在 $C$ 知 $p\in V$，所以 $p^T(r-r')=p^TP_V(r-r')$。第147.3节内积估计给
+
+$$
+am\|p\|^2\le p^TP_V(r-r')\le\|p\|\,\|P_V(r-r')\|.
+$$
+
+对 $p\ne0$ 除以 $am\|p\|$，$p=0$ 时同一结论直接成立。因此 $\|x(r)-x(r')\|\le\|P_V(r-r')\|/(am)$。若 $r-r'\in V^\perp$，则 $x(r)=x(r')$。从 $z(r)=x(r)+r-aF(x(r))$ 消去公共项，得到 $z(r)-z(r')=r-r'$。这时方程变量发生变化，实际可行解没有变化。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+**解答。** 令 $x=P_Cz$，真实残差为 $r_0=aF(x)+z-x-a\beta$。于是
+
+$$
+\|\widetilde r-r_0\|
+=\|(\widetilde x-x)-a(F(\widetilde x)-F(x))\|
+\le q_a\delta .
+$$
+
+所以 $a m\|x-x_*\|\le\|r_0\|\le\|\widetilde r\|+q_a\delta$；再加上投影误差，得
+
+$$
+\|\widetilde x-x_*\|\le\delta+\frac{\|\widetilde r\|+q_a\delta}{am}.
+$$
+
+右端不超过目标精度就是充分条件。此式只认证距离，若另要求 $\widetilde x\in C$，仍需核对可行性。反例取 $d=1$、$C=[0,\infty)$、$F(x)=x$、$a=1,\beta=z=0$，则 $x_*=0$ 而 $\widetilde r=0$ 对任意 $\widetilde x\ge0$ 成立。令 $\widetilde x$ 任意大，可见哪怕近似量本身可行，残差也可能看不到它和真实投影的差。
+
+</div>
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+**解答。** 记 $P=P_V,Q=I-P$，分解 $p=p_V+p_\perp$。因为 $Gp=p_\perp+aAp_V$，先在 $V$ 上解 $a(PA|_V)p_V=Pw$，再取 $p_\perp=Qw-aQAp_V$。约化算子单射来自 $\langle v,PAv\rangle=\langle v,Av\rangle\ge m\|v\|^2$ 对 $v\in V$，从而在有限维 $V$ 上可逆。若 $V=0$，则 $p=w$；若 $V=\mathbb R^d$，则 $p=a^{-1}A^{-1}w$。
+
+数值例中 $Pw=(2,2)^T$、$Qw=(1,-1)^T$。对 $(t,t)^T$ 有 $A(t,t)^T=(t,3t)^T$，其切向投影为 $(2t,2t)^T$，乘以 $a=1/2$ 后恰为 $(t,t)^T$。故 $p_V=(2,2)^T$，$aQAp_V=(-1,1)^T$，从而 $p_\perp=(2,-2)^T$、$p=(4,0)^T$。检查 $p_\perp+aAp_V=(2,-2)^T+(1,3)^T=(3,1)^T$。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+**解答。** 取 $z_*=(1,0)^T$，其投影是本身，且 $A(1,0)^T+b=(0,0)^T$，所以 $\Phi_a(z_*)=0$；由强单调假设下的双射性它是唯一根。在 $z=(2,0)^T$，当前片区允许 $D=\operatorname{diag}(1,t)$，$0\le t\le1$，得到
+
+$$
+G=\begin{pmatrix}1&-t/2\\1/2&1\end{pmatrix},\qquad
+\Phi_a(z)=(1,1/2)^T .
+$$
+
+此矩阵第一列就是残差，且 $\det G=1+t/4>0$，所以所有这些矩阵都给 $p=(-1,0)^T$。
+
+从 $z=(1,-1)^T$ 出发时 $P_Cz=z_*$，因此 $\Phi_a(z)=(0,-1)^T$。此区域取 $t=0$，矩阵第二列为 $(0,1)^T$，故精确步 $p=(0,1)^T$ 也一步到根。两次都不需要为根处为零的第二坐标规定唯一活动状态。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+**解答。** 第 $k$ 步之后距离上界为 $3\cdot4(3/4)^k$。要使它严格小于 $1/8$，等价于 $(4/3)^k>96$。整数比较给 $4^{15}<96\cdot 3^{15}$、$4^{16}>96\cdot 3^{16}$，故满足给定上界条件的最小 $k$ 为16。这里的“最少”只说这些估计在第15步之前不能保证进入，并不排除实际迭代更早到达。若第16步还没终止，已经进入邻域，下一次精确 Newton 候选为根且一定被接受。故上界是17步。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+**解答。** 设 $z_j=z+p_j$。两线性残差相减给 $G(z_1-z_2)=e_1-e_2$，直接用逆界得 $\|z_1-z_2\|\le K_a\|e_1-e_2\|$。在已知邻域内，$\Phi_a(z)=G(z-z_*)$，所以对每个 $j$ 都有 $G(z_j-z_*)=e_j$，从投影非扩张得到
+
+$$
+\|P_Cz_j-P_Cz_*\|\le\|z_j-z_*\|\le K_a\|e_j\|.
+$$
+
+因此，若 $\min(\|e_1\|,\|e_2\|)\le\varepsilon/K_a$，可选达到较小范数的那一候选，其可行误差保证不超过 $\varepsilon$。比较的是误差证书而不是未知的实际误差大小。若缺少邻域条件，两个候选间距离的估计仍成立，但第二式需要根和当前点共享仿射表达。例如第4节的纯 Newton 步线性误差恰为零，却不去根；停机前应检验实际残差。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+**解答。** 这里 $q_a^2=1-2a+13a^2=13(a-1/13)^2+12/13$，故唯一最小点为 $a=1/13$，最小值 $q_a=\sqrt{12/13}$。循环中的正坐标为 $a$，负坐标为 $-1,-3a$，符号与计算的三个局部零点在每个 $a>0$ 都保持不变；因而取此尺度也不能消除纯 Newton 循环。
+
+在 $a=1/10$ 时，$P_Cu_1=(a,0,0)^T$，所以 $S(u_1)=(-a^2,-a-2a^2,-a+2a^2)^T=(-1,-12,-8)^T/100$。其三个坐标均为负，故 $P_C S(u_1)=0$、$\Phi_a(S(u_1))=(9,-2,2)^T/100$，平方范数为 $89/10000$。另一方面，将起点 $u_1$ 的投影和余项直接代入，$\Phi_a(u_1)=(11,-18,-92)^T/100$，平方范数为 $8909/10000$。后备步确实严格下降，而单调收缩证书并不要求下一点仍在旧片区。
+
+</div>
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+**解答。** 当 $z_0=(-2,3)^T$ 时，$x_0=(0,3)^T,n_0=(-2,0)^T$，切锥为 $\{v:v_1\ge0\}$，所以 $K=\{0\}\times\mathbb R$。对 $h=(h_1,h_2)^T$，等式左边是 $(\max(-2+h_1,0),3+h_2)^T$，右边是 $(0,3+h_2)^T$，恰当 $h_1\le2$ 时相等。因此半径2可用；任何 $\rho>2$ 取 $h_1\in(2,\rho),h_2=0$ 即失败。
+
+当 $z_0=(0,3)^T$ 时，$n_0=0$，$K=\{v:v_1\ge0\}$。左边和右边都等于 $(\max(h_1,0),3+h_2)^T$，对所有 $h$ 成立，半径无上界。两基点投影相同，改变的是法向量与可沿用的一阶片区。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+**解答。** 令 $v=v(d),u=v(d')$，分别在两个 VI 中取对方为试点，得 $(Av-d)^T(u-v)\ge0$、$(Au-d')^T(v-u)\ge0$。相加整理，
+
+$$
+m\|v-u\|^2\le(v-u)^TA(v-u)\le(v-u)^T(d-d')\le\|v-u\|\|d-d'\|.
+$$
+
+若 $v\ne u$，约去其差的范数即得结论；差为零时显然成立。对 $K=[0,\infty)$、$A=2$，解必须满足 $v\ge0,2v-d\ge0,v(2v-d)=0$，故 $v(d)=\max(d/2,0)$。任意两个不同正右端给 Lipschitz 比值 $1/2=1/m$，因此不能普遍改小常数；但 $v(-1)=0\ne-v(1)=-1/2$，所以正齐次性不能扩大到所有实尺度。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+**解答。** 当 $d=(1,0)^T$，取 $v=(1,0)^T$，给 $Av-d=(0,2)^T$，满足非负与坐标互补，故是唯一解。当 $d=(0,1)^T$，矩阵逆给 $A^{-1}d=(2/5,1/5)^T$，两坐标为正且余项为0，因而也是唯一解。两者相加为 $(7/5,1/5)^T$，而合方向 $d=(1,1)^T$ 的解为 $(1,0)^T$。若 $x(\beta)$ 在 $\beta=0$ 有 Fréchet 导数 $B$，沿每个固定方向的正差商必趋于 $Bd$。第149.3节已证明正差商趋于 $v(d)$，于是 $Bd=v(d)$ 对每个 $d$ 成立，与上面的不可加性矛盾。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+**解答。** $F'(x)=1+c\sin x$ 在 $[1-c,1+c]$，由中值定理可用 $m=1-c>0,L=1+c$。原解 $x_0=0$ 且法向为零，故 $K=[0,\infty)$；$A=F'(0)=1$，所以 $v(d)=\max(d,0)$。当 $d\le0$，在 $x=0$ 有 $F(0)-d=-d\ge0$，故实际解与预报都为0。对 $d>0$，$x=0$ 不满足 VI，因此实际解 $x(d)>0$，在两侧取充分小的可行试步可知 $F(x(d))=d$。
+
+由解映射 Lipschitz 性，$x(d)\to0$；以等式 $F(x(d))=d$ 除以 $x(d)$，并用 $F'(0)=1$，得 $x(d)/d\to1$。于是
+
+$$
+\lim_{d\downarrow0}\frac{x(d)-v(d)}{d^2}
+=-c\lim_{d\downarrow0}\frac{1-\cos x(d)}{x(d)^2}
+       \left(\frac{x(d)}d\right)^2=-\frac c2 .
+$$
+
+最后一步用余弦在0处的二阶 Taylor 展开。这说明即使只有一个坐标，临界锥预报的二阶项也不必消失。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+**解答。** 由 $z=x+a(\beta-F(x))$，取 $h(d)=v(d)+a(d-Av(d))$。将预报从真实差分中扣去，
+
+$$
+z(\beta_0+d)-z_0-h(d)=(I-aA)(\Delta x-v(d))-aR(\Delta x).
+$$
+
+根据线性化矩阵的强单调和范数界，$\|I-aA\|\le q_a$；同时 $\|\Delta x-v(d)\|\le\|R(\Delta x)\|/m$ 对小扰动成立。取范数并应用三角不等式便得到所求界。该界以及 $h$ 的正齐次性和连续性给方程变量的 Hadamard 方向导数 $h(d)$。
+
+若 $F(x)=x+b,a=1$，原公式化为 $z(\beta)=\beta-b$，与 $x$ 的活动状态无关，故真实差分为 $d$。在预报式里也有 $A=I$、$h(d)=v(d)+d-v(d)=d$。可行解映射即使有折点，方程变量也可能完全线性。
+
+</div>
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+**解答。** 在 $Q_1$，$P_Cz=2$，故 $\Phi_{1/2}(z)=\tfrac12(3\cdot2-1)+z-2=z+1/2$。在 $Q_2$，$P_Cz=z$，故 $\Phi_{1/2}(z)=(3z-1)/2$。右端 $\beta=2\Phi_{1/2}(z)$，从而 $R_1=(-\infty,5],R_2=[5,\infty)$。反解得
+
+$$
+(z(\beta),x(\beta))=
+\begin{cases}
+((\beta-1)/2,2),&\beta\le5,\\
+((\beta+1)/3,(\beta+1)/3),&\beta\ge5.
+\end{cases}
+$$
+
+在重叠点 $\beta=5$ 两式都给 $(2,2)$。特别地，在 $\beta<5$ 时方程变量随参数变化，但物理约束中的可行变量钉在端点。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+**解答。** $t=0$ 的唯一解为 $z=x=0$，临界锥是整个第一象限。对 $d=(1,1)^T$，$v=(1,0)^T$ 给 $Av-d=(0,1)^T$，满足互补，所以 $h=v+a(d-Av)=(1,-a)^T$。对 $t\ge0$，取 $x=(t,0)^T$，则 $Ax-\beta=(0,t)^T$；二者非负且坐标互补，故 $z=(t,-at)^T$。对 $t\le0$ 取 $x=0$，有 $Ax-\beta=(-t,-t)^T\ge0$，故 $z=(at,at)^T$。在 $t=0$ 两式给同一原点。假如两个可行坐标在 $t>0$ 都为正，必须有 $x=tA^{-1}d=(3t/5,-t/5)^T$，第二坐标为负，矛盾。因此两个同时触零不代表两个都在下一段开启。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+**解答。** 取 $x(t)=(t,0)^T\in C$，则 $Ax(t)=t(1,2)^T=\beta(t)$，原 VI 成立。由唯一性 $z(t)=x(t)$。在 $Q_-=\{z_1\ge0,z_2\le0\}$ 上投影为 $(z_1,0)^T$；在 $Q_+=\{z_1\ge0,z_2\ge0\}$ 上投影为 $z$。轨迹恒在两者的公共边界。验证两片区线性部均满足 $G_\pm(1,0)^T=aA(1,0)^T=ad$，故给同一个斜率 $h=(1,0)^T$。
+
+对两片区的约束 $-z_1\le0$，沿 $h$ 的方向导数是 $-1$；对 $z_2\le0$ 或 $-z_2\le0$，导数均为0。没有正分母，故最大前向片区步长是 $+\infty$。持久的等号不是一个不断重复发生的零长度事件。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+**解答。** 若同一片区 $Q_i$ 包含端点方程解，则其凸性也包含二者的连线。在 $t=(1-\lambda)t_1+\lambda t_2$、$0\le\lambda\le1$ 时，设 $\widehat z=(1-\lambda)z(\beta(t_1))+\lambda z(\beta(t_2))$。由于 $\Phi_a$ 在该片区仿射，
+
+$$
+\Phi_a(\widehat z)=(1-\lambda)a\beta(t_1)+\lambda a\beta(t_2)=a\beta(t).
+$$
+
+唯一性给 $\widehat z=z(\beta(t))$，再用 $P_C$ 在同片区仿射，即得 $x$ 也可插值。当 $t_1=t_2$，两解相等，结论不需除以时间差。
+
+在指定例子中，$x(-1)=(1/5,8/5)^T,x(3)=(1,0)^T$，中点插值得 $(3/5,4/5)^T$，真实 $x(1)=0$，误差范数为 $\sqrt{9/25+16/25}=1$。插值点仍在第一象限，故可行性检查不能发现这项误差；必须验证 VI 或确证两端的方程解共享片区。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+**解答。** 因 $F(x)=x,a=1$，$\Phi_1(z)=P_Cz+z-P_Cz=z$，所以 $z(\beta(t))=(t,t)^T$ 对全部 $t$ 成立。可行解是它在三角形上的投影。当 $t\le0$，原点的残差 $(t,t)^T$ 对每个 $u\in C$ 的内积为 $t(u_1+u_2)\le0$，所以投影为0。当 $0\le t\le1/2$，输入已经可行，投影等于输入。当 $t\ge1/2$，在 $q=(1/2,1/2)^T$ 残差为 $(t-1/2)(1,1)^T$，对 $u-q$ 的内积为 $(t-1/2)(u_1+u_2-1)\le0$，所以 $q$ 是投影。相邻公式在端点一致，而可行速度在 $t=0$ 从0变为 $(1,1)^T$，在 $t=1/2$ 又变回0。方程变量的速度始终为 $(1,1)^T$，所以监控方程变量的速度不足以识别可行变量的活动变化。
+
+</div>
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+**解答。** 设乘数为 $\gamma>0$，则新约束左侧系数是 $\gamma g_j$、右侧是 $\gamma c_j$。松弛量近似值乘 $\gamma$，而残差给出的松弛量半径 $\|g_j\|K_a e$ 同样乘 $\gamma$；所以对下界是否非负、上界是否严格负的比较都不变。斜率区间上下界也乘 $\gamma$，其正负分支不变；在有限事件时间的分式中，两次缩放相消。将初始松弛量下界与0取最大值也与正倍数缩放交换。若 $g_j=0$，约束变为 $0\le c_j$，既然片区非空，必有 $c_j\ge0$，该行不影响片区归属且无有限退出时间，删去不改变任何判定。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+**解答。** 正半轴分支是 $G_i=2,\ell_i=0$，唯一约束写为 $-z\le0$，松弛量就是 $z$。用 $m=L=2$ 有 $q_a=1,K_a=3/2$。当 $\beta=1/50,\widetilde z=-1/1000$，线性残差范数是 $|-2/1000-1/50|=11/500$，松弛量误差半径为 $33/1000$，得到区间 $[-34/1000,32/1000]$。它跨过0，不能据此判出片区；精确分支解是 $z=1/100$，确实在正半轴。近似点为负并不是判据。
+
+再取 $\beta=-1/50,\widetilde z=-1/100$，此时近似值就是精确的分支逆像，松弛为负，故真实 $z(\beta)$ 不在正半轴。对真实法映射，$\Phi_1(\widetilde z)=\widetilde z$（投影为0），残差为 $-1/100+1/50=1/100$，并未收敛到根。实际根是负侧的 $-1/50$。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+**解答。** 前两条的斜率下界都为正，所以各自用最小松弛量除最大斜率、最大松弛量除最小斜率，得到
+
+$$
+[\ell_1,u_1]=[19/11,7/3],\qquad
+[\ell_2,u_2]=[29/21,31/19].
+$$
+
+第三条斜率上界为0，故 $\ell_3=u_3=+\infty$。因为 $31/19<19/11$（交叉相乘即 $341<361$），第二条的最晚可能时刻仍比第一条最早可能时刻早，而且第三条永不退出。所以可认证第二条唯一最早，整体括区恰用第二条给出的 $[29/21,31/19]$；并未确定区间里的哪个值是真时刻。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+**解答。** 松弛量上下界都为0，斜率上界 $\delta>0$、下界 $-\delta<0$，故 $\ell=0/\delta=0,u=+\infty$。一维取 $C=(-\infty,0]$、$F(x)=x,a=1$；在 $Q_i=C$ 上约束是 $z\le0$，而实际法映射恒为恒等。以 $\beta_0=0$ 开始，初始 $z_0=0$ 在边界。若 $\beta(u)=\delta u$，斜率为 $\delta$，任何正步都违反当前片区，时间上限是0；若 $\beta(u)=-\delta u$，斜率为 $-\delta$，一直往内走，时间上限是 $+\infty$。因此无论 $\delta$ 多小，初始松弛为零时，分母的方向比绝对大小更关键。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+**解答。** 由 $G_i\widetilde z-G_i\zeta_i=r$ 可知 $\zeta_i=\widetilde z-G_i^{-1}r$。精确松弛量等于
+
+$$
+s_j=c_j-g_j^T\widetilde z+g_j^TG_i^{-1}r
+=\widetilde s_j+w^T r .
+$$
+
+如果 $w$ 只算到 $\widetilde w$，则 $\|w-\widetilde w\|\le K_a\|G_i^T\widetilde w-g_j\|$，因为欧氏算子范数下 $\|G_i^{-T}\|=\|G_i^{-1}\|\le K_a$。据此可用中心 $\widetilde s_j+\widetilde w^T r$ 和半径 $K_a\|G_i^T\widetilde w-g_j\|\|r\|$ 构造区间。给定矩阵下 $G_i^T\widetilde w=g_j$，故半径为零，中心修正 $\widetilde w^Tr=(1/6)(3/5)=1/10$。残差中很大的第二分量并不影响这一条约束的松弛量。
+
+</div>
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+**解答。** 第147章的可行变量误差界用于两个真实方程解时，给 $\|x(t)-x(s)\|\le \|d\||t-s|/m$。把 $\widetilde x(t)=(1-\lambda)\widetilde x_0+\lambda\widetilde x_1$ 与 $x(t)$ 的差按相同权重拆开，再加减 $x(t_j)$，得到
+
+$$
+\|\widetilde x(t)-x(t)\|
+\le(1-\lambda)\delta_0+\lambda\delta_1
++\frac{2\|d\|\Delta}{m}\lambda(1-\lambda).
+$$
+
+由 $\lambda(1-\lambda)\le1/4$，全段误差不超过 $\max(\delta_0,\delta_1)+\|d\|\Delta/(2m)$。因为 $C$ 凸且两个计算端点都在 $C$，它们的连线自动可行，不必再投影。该证书适用于直接插值可行变量，并不主张它与先插值方程变量所得轨迹相等。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+**解答。** 弦为 $\widehat z(t)=(3t-1)/4$。当 $-1\le t\le0$，有 $\widehat z(t)-z(t)=-(1+t)/4$；当 $0\le t\le1$，差为 $(t-1)/4$，所以方程误差在 $t=0$ 达最大值 $1/4$。真实可行解 $x(t)=\max(t,0)/2$，计算可行解是 $\max((3t-1)/4,0)$。在 $[-1,0]$ 二者都是0；在 $[0,1/3]$ 可行误差为 $t/2$；在 $[1/3,1]$ 可行误差为 $(1-t)/4$。因此可行误差最大值为 $1/6$，发生在 $t=1/3$。
+
+当 $t\le1/3$，弦在非正侧，真实残差是 $\widehat z(t)-t=-(1+t)/4$；当 $t\ge1/3$，弦在非负侧，残差是 $2\widehat z(t)-t=(t-1)/2$。残差范数在 $1/3$ 达最大值 $1/3$。因此后两者最大时刻相同，方程变量误差的最大时刻不同。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+**解答。** 两点的第一坐标为正、第二坐标为负，故同处于 $z_1\ge0,z_2\le0$ 的闭片区。在此 $P_Cz=(z_1,0)^T$，故 $\Phi_{1/2}(z)=(z_1,z_1/2+z_2)^T$（这里的 $z_1,z_2$ 表示坐标）。代入时间端点 $(1,-9/10)^T,(3/2,-27/20)^T$，并分别减去 $(1,-1/2)^T,(3/2,-1/2)^T$，得端点残差 $(0,1/10)^T,(0,-1/10)^T$。同片区证明残差沿弦仿射，故全段为 $(0,(1-2t)/10)^T$，范数最大为 $1/10$ 且在两个端点达到。中点残差恰为零，所以在中点弦落在真实根上，尽管端点并不是根。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+**解答。** 样点误差对整段贡献最多 $\varepsilon/2$，还需保证 $\tfrac12 aK_a\|d\| T/2^k\le\varepsilon/2$。代入数值，等价于 $2^k\ge 6\cdot3/(1/5)=90$。因为 $2^6=64<90\le128=2^7$，仅凭给定界最迟在深度7停止。若每段均一直二分到这一层，有128个子区间，因相邻区间共享端点，只需129个样点，而非256个。若 $d=0$，时间项为零，深度0，按双端点方案最多两个样点；由于右端恒定，其实同一个已认证近似可以在两端复用。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+**解答。** 令 $r_j=\Phi_a(z_j)-a\beta(t_j)$，则
+
+$$
+\|\widetilde r_j-r_j\|
+=\|a(F(\widetilde x_j)-F(P_Cz_j))-(\widetilde x_j-P_Cz_j)\|
+\le q_a\delta_j .
+$$
+
+因此可取 $E_j=\|\widetilde r_j\|+q_a\delta_j$。若 $\widetilde r_j$ 还存在独立的求值误差，应先取其范数的认证上界再加 $q_a\delta_j$。对输出，使用三角不等式可得
+
+$$
+\|\widetilde x(t)-x(t)\|
+\le\delta_{\rm out}(t)+
+\frac{(1-\lambda)E_0+\lambda E_1+
+2q_a\|z_1-z_0\|\lambda(1-\lambda)}{am}.
+$$
+
+例如若全段 $\delta_{\rm out}(t)\le D$，统一界可取 $D+[\max(E_0,E_1)+q_a\|z_1-z_0\|/2]/(am)$。该界仍只认证距离，如果必须严格可行，还应另验 $\widetilde x(t)\in C$。
+
+</div>
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+**解答。** 从 $p_\mu(s)=(s+\sqrt{s^2+4\mu^2})/2$ 出发，分子同时乘 $\sqrt{s^2+4\mu^2}-s$，得到
+
+$$
+p_\mu(s)=\frac{2\mu^2}{\sqrt{s^2+4\mu^2}-s}.
+$$
+
+当 $s<0$，这个分母是两个正数之和，没有 $\sqrt{s^2+4\mu^2}$ 与 $|s|$ 相减的消去。对 $s=-8,\mu=3$，根号内为100，所以 $p_\mu(s)=18/(10+8)=1$。另一因子 $p_\mu(s)-s=9$，乘积为 $1\cdot9=9=\mu^2$，差为 $1-9=-8=s$。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+**解答。** 每个 $u_j\ne v_j$ 的坐标由中值定理给 $\lambda_j\in(0,1)$，其对 $\langle p,r\rangle$ 的贡献是 $\lambda_j(1-\lambda_j)(u_j-v_j)^2>0$。相等的坐标贡献为零，而 $u\ne v$ 保证至少有一个严格正项。对实数令 $J(s)=s-p_\mu(s)$，则 $J'(s)=1-p'_\mu(s)\to0$ 当 $s\to+\infty$。所以 $J(t+1)-J(t)=J'(\xi_t)\to0$，其中 $\xi_t\in(t,t+1)$。若 $J$ 全局强单调、常数为 $m_0>0$，对这个单位步差就必须有 $J(t+1)-J(t)\ge m_0$，矛盾。严格正并没有给出一个远离零的统一常数。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+**解答。** $x(2x+1)=3$ 即 $(x-1)(2x+3)=0$，唯一正解 $x_\tau=1$，所以 $y_\tau=3$。当 $a=2$，$\mu=\sqrt{2}\sqrt3=\sqrt6$、$z_{\tau,a}=1-2\cdot3=-5$，此时 $p_{\sqrt6}(-5)=(-5+\sqrt{49})/2=1$，而 $\Phi_{\sqrt6,2}(-5)=2\cdot3-5-1=0$。当 $a=1/3$，$\mu=1$、$z_{\tau,a}=0$，于是 $p_1(0)=1$、$\Phi_{1,1/3}(0)=3/3-1=0$。尺度变化改变的是方程变量与平滑参数，正乘积的两个因子不变。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+**解答。** 原解的 $y_*=F(x_*)-\beta$ 也非负，且 $\langle x_*,y_*\rangle=0$。因此
+
+$$
+m\|x-x_*\|^2
+\le\langle x-x_*,y-y_*\rangle
+=\langle x,y\rangle-\langle x,y_*\rangle-\langle x_*,y\rangle
+\le \sum_j B_j .
+$$
+
+开平方即可认证 $\|x-x_*\|\le\sqrt{\sum_j B_j/m}$。这里非负性用于保证被减项不小于零。若漏验 $y\ge0$，例如 $F(x)=x-1$、$\beta=0,C=[0,\infty)$，可取试点 $x=0$，此时 $xy=0$ 但 $y=-1$，真实解 $x_*=1$。仅凭乘积无法排除这一错误。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+**解答。** 原解是 $x_*=(0,1,0)^T$，对应 $y_*=(0,0,2)^T$，二者非负且逐坐标乘积为0。三个正乘积方程分别是 $x_1^2=\tau^2$、$x_2(x_2-1)=\tau^2$、$x_3(x_3+2)=\tau^2$，选正解得到
+
+$$
+x_\tau=\left(\tau,\frac{1+\sqrt{1+4\tau^2}}2,\sqrt{1+\tau^2}-1\right)^T .
+$$
+
+第二坐标的偏差是 $2\tau^2/(\sqrt{1+4\tau^2}+1)$，第三坐标的偏差是 $\tau^2/(\sqrt{1+\tau^2}+1)$，两者都是 $O(\tau^2)$；第一坐标偏差恰为 $\tau$，不是 $O(\tau^2)$。因此把总偏差向量除以 $\tau$ 后趋于 $(1,0,0)^T$，范数极限为1。严格互补在后两个坐标成立，却不能消除第一个坐标的退化。
+
+</div>
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+**解答。** 对不同的 $\mu,\nu\ge0$，取 $s=0$，有 $p_\mu(0)=\mu,p_\nu(0)=\nu$，所以 $|p_\mu(0)-p_\nu(0)|/|\mu-\nu|=1$。主文给出的全局上界也是1，因此不能再减小。第154.4节中 $z_\mu=-\mu/\sqrt2$，实际任意两个参数下的根距离恰为 $|\mu-\nu|/\sqrt2$，漂移系数 $1/\sqrt2$；而统一估计用 $M=3/2$，较保守。前者来自该例的显式根，不能直接替换一般模型的 $M$。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+**解答。** 当 $F(x)=x+b,a=1$ 时，$g_\mu(z)=z+b-\beta$，因平滑正部的系数 $I-aA=0$ 而完全相消，所以 $G_\mu=1$、$g_\mu''=0$。当 $F(x)=2x+b$ 时，$g_\mu(z)=z+p_\mu(z)+b-\beta$，因而 $G_\mu=1+p'_\mu(z)$，
+
+$$
+g_\mu''(z)=\frac{2\mu^2}{(z^2+4\mu^2)^{3/2}}\le\frac1{4\mu}.
+$$
+
+在 $z=0$ 分母达到最小值 $(4\mu^2)^{3/2}=8\mu^3$，故等号成立。这是方程的曲率上界，不是 Jacobian 逆的上界；后者可以保持与 $\mu$ 无关。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+**解答。** 由 $\eta=1/(8c)=1/2$，允许的最大降幅为 $\eta/(M+2\eta)=(1/2)/(3+1)=1/8$，所以 $\sigma=7/8$ 恰好通过。误差证书是 $(M+\eta)\mu_0\sigma^k=\frac72(7/8)^k$，要至多 $1/10$，等价于 $(8/7)^k\ge35$。整数幂比较 $8^{26}<35\cdot7^{26}$、$8^{27}>35\cdot7^{27}$，故最小步数为27。这里只按保证计算，并不排除真正的可行误差更早达标。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+**解答。** 由正部平滑关系，$x_j(x_j-z_{s,j})=\nu^2$，且 $x_j$ 和 $x_j-z_{s,j}$ 都正。因此 $x_jy_j=\nu^2/s=\tau^2$。令 $z_a=x-ay$，就有 $x_j(x_j-z_{a,j})=a\tau^2=\mu^2$；由唯一正根刻画 $p_\mu(z_a)=x$。于是两个实际平滑残差分别为
+
+$$
+r_s=sF(x)+z_s-x-s\beta=s(F(x)-\beta-y),\qquad
+r_a=a(F(x)-\beta-y)=\tfrac as r_s .
+$$
+
+若旧尺度残差范数已有上界 $E_s$，那么 $K_a(a/s)E_s\le\eta\mu$ 即足以认证 $\|z_a-z_\mu\|\le\eta\mu$ 并开始第154.3节的续算。这个变换也允许用收缩的较小尺度做初始化，再回到所选的大尺度。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+**解答。** 设 $\nu=\mu_{k+1}$。比例条件和旧误差不变量给 $\|w^k-z_\nu\|\le2\eta\nu$。由于 $g_\nu(z_\nu)=0$ 且第153章给 $g_\nu$ 的 Lipschitz 常数至多 $1+aL$，
+
+$$
+\|g_\nu(w^k)\|\le 2(1+aL)\eta\nu .
+$$
+
+若 $0\le\theta\le 1/[4K(1+aL)]$，则实际线性系统残差上界 $\theta\|g_\nu(w^k)\|$ 至多 $\eta\nu/(2K)$，满足第154.3节的绝对阈值。因此同一误差不变量成立。该相对容限没有除以残差范数，预报已经是根时也一致：线性残差应为0，零步可用。
+
+</div>
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+**解答。** $D=0$ 时 $E=0,M=I$，故 $y=0,p=r$。$D=I$ 时 $E=I$，$M=I+B=aA$，解 $y=(aA)^{-1}r$。由于 $r=(I+B)y$，恢复式 $p=r-By$ 化成 $p=y$。第三种情形 $Er=0$ 时，$M$ 仍是原定义下的可逆平衡矩阵，辅助右端为0，故 $y=0,p=r$。直接代回 $Gp=r+BD r=r+BE(Er)=r$，这一检验不需要 $E$ 可逆。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+**解答。** 这里 $B=\begin{pmatrix}0&-k\\k&0\end{pmatrix}$、$E=\operatorname{diag}(1,\varepsilon)$，所以
+
+$$
+G=\begin{pmatrix}1&-k\varepsilon^2\\k&1\end{pmatrix},\qquad
+M=\begin{pmatrix}1&-k\varepsilon\\k\varepsilon&1\end{pmatrix},\qquad
+E^{-1}=\operatorname{diag}(1,\varepsilon^{-1}).
+$$
+
+直接相乘得到 $M^TM=(1+k^2\varepsilon^2)I$，故两个奇异值均为 $\sqrt{1+k^2\varepsilon^2}$。当 $\varepsilon\downarrow0$，$\|E^{-1}\|=\varepsilon^{-1}$ 无界，乘以它可以放大辅助变量某个坐标的绝对误差；无除法恢复 $p=r-BEy$ 对同一 $y$ 扰动的放大至多 $\|BE\|\le|k|$，且辅助系统的逆范数不超过1。显式逆平方根也不能扩展到 $\varepsilon=0$，恢复式则依旧有效。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+**解答。** 极端取法 $A=mI$ 满足全部假设。若 $am\le1$，令 $D=I$，则 $M=amI$，每个非零向量的二次型比值都是 $am$；若 $am\ge1$，令 $D=0$，则 $M=I$，比值是1。故仅凭给定条件不能提高 $\gamma$。
+
+因为 $E$ 对称，
+
+$$
+\tfrac12(M+M^T)=I-D+aE\,\tfrac12(A+A^T)\,E,\qquad
+\tfrac12(M-M^T)=aE\,\tfrac12(A-A^T)\,E.
+$$
+
+令 $H=(A-A^T)/2$。第二项为零当且仅当对所有 $u,v\in\operatorname{ran}E$ 有 $u^THv=0$：将 $u,v$ 写为 $E$ 作用在任意输入上的像即可互证。特别地，若 $E$ 秩为1，两个像向量共线，反对称二次型为0，所以这项消失；若 $E$ 可逆且 $H\ne0$，则不会消失。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+**解答。** 直接使用 $r$ 时，残差为 $Gr-r=BD r=BE(Er)$，所以其范数不超过 $\|BE\|\|Er\|$。精确恢复式 $p=r-BEM^{-1}Er$ 给
+
+$$
+\|p_{\mathrm{trial}}-p\|\le\|BE\|\,\|M^{-1}\|\,\|Er\|\le\frac{\|BE\|}{\gamma}\|Er\|.
+$$
+
+如果没单独计算 $\|BE\|$，可用 $\|B\|$ 替代。这两个式子表明是否能省去求解应由缩放后的右端和传递常数一起决定，而不能只看 $\|Er\|$ 的量级。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+**解答。** 不用交换性，直接写成
+
+$$
+E^2-\widetilde E^2=E(E-\widetilde E)+(E-\widetilde E)\widetilde E .
+$$
+
+由于两平方根范数都不超过1，$\|D-\widetilde D\|\le2\epsilon$。$\widetilde D$ 同样是谱在 $[0,1]$ 的实对称矩阵，所以第148章的逆界给 $\|\widetilde p\|\le K_a\|r\|$。再用 $(I+B\widetilde D)\widetilde p=r$ 得
+
+$$
+\|(I+BD)\widetilde p-r\|
+=\|B(D-\widetilde D)\widetilde p\|
+\le2\epsilon\|B\|K_a\|r\|.
+$$
+
+因此近似平方根即使在自己的辅助系统内精确求解，仍要把这项模型误差计入原方程的精度。
+
+</div>
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+**解答。** 展开 $\|(I-\omega M)v\|^2$，交叉项是 $-2\omega v^TMv$，利用 $\omega>0$、$v^TMv\ge\gamma\|v\|^2$ 作上界 $-2\omega\gamma\|v\|^2$，最后一项至多 $\omega^2\Lambda^2\|v\|^2$。将系数配方为
+
+$$
+1-2\omega\gamma+\omega^2\Lambda^2
+=\Lambda^2(\omega-\gamma/\Lambda^2)^2+1-\gamma^2/\Lambda^2,
+$$
+
+故最佳保证取 $\omega_*=\gamma/\Lambda^2$。若 $\gamma=\Lambda$，任一非零 $v$ 满足
+
+$$
+\gamma\|v\|^2\le v^TMv\le\|v\|\|Mv\|\le\gamma\|v\|^2 .
+$$
+
+全链取等，正的 Cauchy–Schwarz 取等给 $Mv=\lambda v$，再由内积唯一确定 $\lambda=\gamma$。所以 $M=\gamma I$，此时 $\omega_*=1/\gamma$，用一次定步更新就精确解出方程。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+**解答。** $r^0=(2,0)^T,Mr^0=(2,3)^T$ 线性无关，故第二步的 Krylov 空间为 $\mathbb R^2$。从 $My=(2,0)^T$ 得 $y_2=-3y_1/2$，并由第一行 $y_1+9y_1/4=2$ 得 $y_1=8/13,y_2=-12/13$。此时 $E=\operatorname{diag}(1,1/2)$，所以 $BEy=(18/13,24/13)^T$，恢复
+
+$$
+p=(2,0)^T-(18/13,24/13)^T=(8/13,-24/13)^T.
+$$
+
+一步时 $y_1$ 已取到 $8/13$，但 $y_2=0$，恢复出 $(2,-24/13)^T$。漏掉的是辅助第二坐标；因 $B$ 把它耦合到恢复步的第一坐标，原系统的两个残差分量都可能不为零。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+**解答。** 由 $q_*=\sqrt{1-(3/5)^2}=4/5$，需要 $2(4/5)^j\le1/20$，即 $(5/4)^j\ge40$。精确比较 $5^{16}<40\cdot4^{16}$、$5^{17}>40\cdot4^{17}$，所以只凭这个界要17步。若每四步重启，4个完整轮次给同样的16步因子，最后再做1步即可；因各轮的乘数相乘，累计步数的保证不变。若实现死板地只在完整轮结束时才验收，则第五轮结束才检查，实际会多花3步。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+**解答。** 这里 $E=D$、$B=\begin{pmatrix}1&1\\-1&1\end{pmatrix}$，所以 $M=\operatorname{diag}(2,1)$、$b=Er=(2,0)^T$。取 $\widetilde y=(1,1)^T$，则辅助残差 $b-M\widetilde y=(0,-1)^T$ 非零，但被 $E$ 消成0，所以原残差 $BE(b-M\widetilde y)=0$。实际恢复 $\widetilde p=(2,3)^T-(1,-1)^T=(1,4)^T$，而 $G=\begin{pmatrix}2&0\\-1&1\end{pmatrix}$，确有 $G\widetilde p=(2,3)^T$。辅助残差小是安全的充分条件，不是原残差小的必要条件；因此无需为达到辅助系统的精确解而继续做无助于原精度的内步。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+**解答。** 第154章允许的原线性残差阈值是 $\xi=\eta\mu/(2K)=(1/3)(1/10)/4=1/120$。用传递因子上界3，辅助残差范数取至多 $(1/120)/3=1/360$ 即可。若真实的原残差已核对并满足 $\|G\widetilde p-r\|\le1/120$，应直接停，不必等辅助残差也小于 $1/360$；后一个要求只是没有直接检查时可用的保守代理。
+
+</div>
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+**解答。** 原解为 $x_*=0$。因 $x\ge\tau$，有 $R=x-\tau^2/x\ge0$，并且 $x^2-Rx-\tau^2=0$。正根为
+
+$$
+x=\frac{R+\sqrt{R^2+4\tau^2}}2,
+$$
+
+这恰是用 $m=n=1$ 得到的原解距离上界。分开估计给 $R+\tau$；当 $R=0$ 两界相同。当 $R>0$ 且 $\tau>0$，$(R+2\tau)^2>R^2+4\tau^2$，故合并式严格更小。在此例中 Cauchy–Schwarz 没有损失，因为误差与残差同方向。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+**解答。** 当前点的障碍残差为 $H_{1/2}(2)=2-2-(1/4)/2=-1/8$。由 $x_\tau^2-2x_\tau-1/4=0$ 得 $x_\tau=1+\sqrt5/2$，所以真实障碍解误差为 $(\sqrt5-2)/2=1/[2(\sqrt5+2)]<1/8$，符合到障碍根的 $R/m$ 证书。原解为 $x_*=2$，实际原误差等于0，当然也不超过合并上界 $(1+\sqrt{65})/16$。障碍残差还测量了正乘积近似本身的改动，并不是原方程误差的下界。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+**解答。** 此时 $E=\sqrt D$、$J=D^{-1}$，且 $B=aA-I=0,G=M=1$。若直接用 $\widetilde u=E\widetilde y$，第157.3节公式给原变量线性残差 $e/E=e/\sqrt D$。固定非零的辅助残差 $e$，其绝对值随 $D\downarrow0$ 发散。若用 $\widetilde p=r-BE\widetilde y=r$ 再取 $\widetilde u=D\widetilde p$，则 $J\widetilde u+H_\tau(x)=r+H_\tau(x)=0$，因为 $r=-H_\tau(x)$。近似值 $\widetilde y$ 并没有污染此特例的恢复步，尽管它会污染直接的原变量候选。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+**解答。** $z=(0,3/2)^T$，$T=\operatorname{diag}(1,1/4)$，所以
+
+$$
+D=\operatorname{diag}(1/2,4/5),\qquad
+J=\begin{pmatrix}3&-1\\1&9/4\end{pmatrix},\qquad
+G=JD=\begin{pmatrix}3/2&-4/5\\1/2&9/5\end{pmatrix}.
+$$
+
+同时 $Ax=(0,5)^T$，$H_\tau(x)=(-1,9/2)^T$。$J$ 的行列式为 $31/4$，解 $Ju=(1,-9/2)^T$ 得 $u=(-9/31,-58/31)^T$。逆变换斜率给 $p=D^{-1}u=(-18/31,-145/62)^T$。直接乘 $G$，第一分量为 $-27/31+58/31=1$，第二分量为 $-9/31-261/62=-9/2$。因此它确实是方程变量步，乘 $D$ 又恢复原变量方向。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+**解答。** $a=1,F(x)=x$ 使平滑法映射为 $g_\mu(z)=z$，故 $p=-2$。在 $z=2,\mu=1$，$x=p_1(2)=1+\sqrt2$，其导数 $D=\frac12(1+1/\sqrt2)$，原变量 Newton 方向 $u=Dp=-1-1/\sqrt2$。因此 $x+u=\sqrt2-1/\sqrt2=1/\sqrt2$，而走完方程变量的步再变回去是 $p_1(z+p)=p_1(0)=1$。两个量均正但不相等；$Dp$ 计算的是变换的一阶项，不是变换后的实际有限差分。
+
+</div>
+
+## 第一百五十八章
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+**解答。** 此点 $r_d=1+4-1=4$、$r_c=1-1=0$，$H=1+1=2$，故 $u=-2$、$v=u+r_d=2$。完整步给 $x^+=-1$，违反正性。取 $\alpha=1/4$，得到 $x^+=1/2,y^+=3/2$，二者正；$r_d^+=3$、$r_c^+=-1/4$，所以 $R^+=3\le(1-\frac12\cdot\frac14)4=7/2$，可接受。初始 $R_0=4>\tau^2/2=1/2$，因此此例可说明每个正点有足够小的允许步，却不能引用第158.3节的整条轨迹收敛定理。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+**解答。** 展开仿射块与逐坐标乘积，有
+
+$$
+r_d^+=(1-\alpha)r_d+\alpha e_d,\qquad
+r_c^+=(1-\alpha)r_c+\alpha e_c+\alpha^2(u\circ v).
+$$
+
+结合不精确线性残差条件，两块范数均不超过 $(1-\alpha)R+\alpha\theta R+\alpha^2\|u\circ v\|$。因此对 $0<\alpha\le1$，若 $\alpha\|u\circ v\|\le(1-\sigma-\theta)R$，则 $R^+\le(1-\sigma\alpha)R$。为通过完整试步，还须核对 $x+\alpha u>0,y+\alpha v>0$。这里的近似方向给的是一条条件式，不能凭线性残差小就无条件通过所有试步。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+**解答。** 平衡残差给 $x+3/4\le y\le x+5/4$；乘积残差给 $3/4\le xy\le5/4$。因 $x>0$，可推出 $x(x+3/4)\le5/4$、$x(x+5/4)\ge3/4$。这两个二次函数在正轴严格递增，各取相应正根，得
+
+$$
+\frac{-5+\sqrt{73}}8\le x\le \frac{-3+\sqrt{89}}8 .
+$$
+
+故 $y\ge x+3/4\ge(1+\sqrt{73})/8>0$。这些界全由计算状态的两个残差给出，没有使用未知中央解的坐标。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+**解答。** 若 $u=0$，由第二块 $Xv=-r_c$，逐坐标有 $x_j(y_j+v_j)=\tau^2$，所以 $y_j+v_j=\tau^2/x_j>0$，而 $x$ 不变仍严格正。完整步的残差公式给第一块为零、第二块为 $u\circ v=0$，故得到中央解并可接受。若 $v=0$，同理不是靠对称性猜结果，而是从 $Yu=-r_c$ 逐坐标得到 $x_j+u_j=\tau^2/y_j>0$，且 $y$ 不变；两块残差仍同时为零。论证只用正性和线性方程，事实上无需初始残差门槛。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+**解答。** 定义量到的 $G$ 方程残差 $e=Gp+a(r_d+X^{-1}r_c)$，并令 $H=A+X^{-1}Y$。由 $aHD=G$，有 $Hu+r_d+X^{-1}r_c=e/a$。因选 $v=Au+r_d$，第一块线性残差 $Au-v+r_d$ 恰为0。第二块是
+
+$$
+Yu+Xv+r_c=X(Hu+r_d+X^{-1}r_c)=Xe/a.
+$$
+
+所求足够条件为 $\|e\|\le a\theta R/\|X\|$；$\|X\|>0$ 因为当前各坐标严格正。若可直接计算 $\|Xe\|/a$，可以用真实值验收，避免对较大坐标使用统一上界带来的保守性。
+
+</div>
+
+## 第一百五十九章
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+**解答。** 由平方标度估计，所有 $|u_i|/x_i,|v_i|/y_i$ 都不超过 $(\theta+\sqrt n\,\delta)/(1-\theta)$。所以条件
+
+$$
+\frac{\theta+\sqrt n\,\delta}{1-\theta}<1
+$$
+
+可保证完整更新后严格正。平衡等式自动保持，乘积残差的范数至多 $t(\theta+\sqrt n\,\delta)^2/[2(1-\theta)]$，所以另一条充分条件是
+
+$$
+\frac{(\theta+\sqrt n\,\delta)^2}{2(1-\theta)}
+\le\theta(1-\delta).
+$$
+
+当 $\theta=1/4,\sqrt n\,\delta=1/8$，第一条左边为 $1/2<1$；第二条左边为 $3/32$，而右边至少 $7/32$，故两条都成立。第一条是保证严格正性的充分条件，而非说相对绝对值达到或超过1必定产生负坐标。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+**解答。** 平衡给 $u=v$，而乘积条件的 Newton 方程为 $\sqrt t(u+v)=-\delta t$。所以 $u=v=-\delta\sqrt t/2$，完整更新得到 $x^+=y^+=(1-\delta/2)\sqrt t>0$。实际乘积为 $(1-\delta/2)^2t=(1-\delta)t+\delta^2t/4$，故与新目标的差是 $\delta^2t/4$，与 $uv$ 相同。当 $\delta=1/8$ 时，$u=v=-\sqrt t/16$，新乘积为 $225t/256$，目标为 $224t/256$、残差正好 $t/256$。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+**解答。** 取 $A=I$、$b=\beta=0$、各坐标的 $x_i=y_i=\sqrt t$，直接应用上一题的逐坐标公式。每个新坐标 $(1-\delta/2)\sqrt t$ 正，但新乘积误差向量的欧氏范数为 $\sqrt n\,\delta^2 t/4$，若 $\sqrt n>4\theta(1-\delta)/\delta^2$，就严格大于新邻域半径 $\theta(1-\delta)t$。因此对任意固定的 $\delta\in(0,1)$，维数足够大时都会失败。反例只推出这里保持邻域所需的规模至多常数乘 $n^{-1/4}$（由 $\delta^2\le4\theta(1-\delta)/\sqrt n$），不能仅凭它推出一般问题必须使用 $O(n^{-1/2})$ 的更小幅度。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+**解答。** 解 $Ax_*=\beta$ 得 $x_*=(2/5,6/5)^T$，两坐标均正，因此配 $y_*=0$ 满足原互补条件，并由强单调性知为唯一解。新点 $x^+=(1-\delta/2,1)^T$ 给
+
+$$
+Ax^+-\beta=(1-\delta/2,1-\delta)^T=y^+.
+$$
+
+实际新乘积残差为 $(\delta^2/4,0)^T$，在 $n=2,t=1$ 时范数 $1/512$。而第159.3节的中间上界是 $3/32=48/512$。较大的通用上界没有用到此例起点乘积误差恰为零以及一个方向坐标恰为零的事实，因而保守。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+**解答。** $n+\theta\sqrt n=17$，目标比值为 $R=17/[2(1/10)^2]=850$，$\delta=1/32$。指数估计给 $\lceil32\log850\rceil=216$（$215<32\log850<216$）。若直接用几何因子，要满足 $(31/32)^k\le1/850$；精确比较 $32^{212}<850\cdot31^{212}$、$32^{213}>850\cdot31^{213}$，所以213步即可认证。两者不同，但都是充分的外层上界，不是该实例实际达到目标的必要步数。
+
+</div>
+
+## 第一百六十章
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+**解答。** 令 $s=\|u\|$、$r=\|r_d\|$，则 $ms^2-rs=m(s-r/(2m))^2-r^2/(4m)\ge-r^2/(4m)$。在一维令 $A=m$，任取 $r_d=d\ne0$，取 $u=-d/(2m)$。此时 $u$ 与 $r_d$ 符号相反，而 $|u|=|r_d|/(2m)$，所以 $u(Au+r_d)=-d^2/(4m)$。这说明仅从 $A$ 的强单调下界和两向量的范数关系出发，负偏差上界不能普遍改小；它没有证明某个实际的 Newton 方向会通过第二块系统恰好取得该值。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+**解答。** $r_d=0$ 时 $p^Tq=u^TAu\ge0$，不需要额外的 $t/128$ 偏差项。故 $\|p\|^2+\|q\|^2\le49t/192$，相对步幅至多 $\sqrt{(49/192)/(3/4)}=7/12<1$。新乘积残差的范数至多
+
+$$
+t/16+\frac12\frac{49}{192}t=\frac{73}{384}t.
+$$
+
+它小于 $7t/32=84t/384\le t'/4$，所以完整步仍在新邻域。允许保留的线性残差没有变，得到改善的是两个标度方向之间的非负内积条件。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+**解答。** 精确地令 $e=0$，则 $\tfrac{15}{16}u+v=-1/16$、$v=u+1/16$，从而 $u=-2/31,v=-1/496$。更新点为 $x^+=y^+=29/31$，平衡误差为零且二者均正。实际乘积差是 $841/961-7/8=1/7688=uv$。文中的近似方向给新乘积差 $473/7688$，比精确方向大，但两者都小于 $7/32$，故都通过新邻域判据。续算需要的是保持下一阶段条件，并不需要两种方向产生完全相同的更新点。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+**解答。** $\|X\|=3/2$，允许的乘积线性残差是 $t/16=1/64$。因 $e=Xe_G/a$，可将原线性系统残差阈值取为
+
+$$
+\frac{a t}{16\|X\|}=\frac{(1/2)(1/4)}{16(3/2)}=\frac1{192}.
+$$
+
+若只知道 $\|BE\|\le2$，则把平衡系统残差阈值取为 $(1/192)/2=1/384$ 即可。已直接验算乘积线性残差小于 $1/64$ 时，并不要求同时把平衡系统残差解到这一充分阈值。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+**解答。** 此时 $p^Tq=u^T(Au+r_d+f)\ge-\|r_d+f\|^2/(4m)$；由所给范数和的界，它至少为 $-t/256$。第二块仍有 $p_i+q_i=(c'_i+e_i)/d_i$，故正文的 $\|p\|^2+\|q\|^2\le101t/384$、相对步幅 $\le\sqrt{101/288}$ 仍成立，保持正性。新乘积误差仍是 $e+p\circ q$，范数至多 $149t/768\le t'/4$。平衡块用仿射性直接计算，$r_d^+=r_d+Au-v=-f$，因此范数至多 $\sqrt{mt'}/8$，可按同一个近似预算进入下一尺度。但若 $f\ne0$，就不是精确平衡，不能将近似保持误写成正文定理的精确保持。
+
+</div>

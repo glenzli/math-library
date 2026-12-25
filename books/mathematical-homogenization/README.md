@@ -47,6 +47,9 @@
 36. [第三十六章　随机层的等效导热率偏离平均值很多时，这样的样本有多罕见](36_binary_random_layers_effective_conductivity_large_deviations.md)
 37. [第三十七章　固定整块材料的导热率之后，中间温度仍会怎样偏离直线](37_conditioned_binary_layer_profile_and_hypergeometric_rate.md)
 
+38. [第三十八章　极厚尾的随机热阻不再有有限均值时，等效导热率怎样失去通常的均匀化极限](38_pareto_layer_resistance_stable_limit_and_critical_logarithm.md)
+39. [第三十九章　厚尾热阻集中在少数层时，归一化温度曲线的随机涨落究竟有多大](39_normalized_stable_layer_increments_temperature_covariance.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -74,3 +77,5 @@
 第三十四章将随机层表观系数中心极限推广到整条 Dirichlet 温度曲线的 Brownian bridge 及精确有限层协方差；第三十五章给出确定体源下温度与数学通量的联合高斯正确子、独立性与时间变换桥分解。
 
 第三十六章用二元随机层的精确组合计数求表观导热率大偏差、有限层数 Jensen 偏差及率函数的典型二次项；第三十七章固定总组成，求条件温度桥协方差、超几何点率及多块代价。
+
+第三十八章由 Pareto 热阻的 Laplace 小参数展开得逆稳定表观系数和临界对数尺度；第三十九章计算固定空间块的归一稳定比例均值与桥形协方差、热阻平方集中量及临界温度一致概率极限。

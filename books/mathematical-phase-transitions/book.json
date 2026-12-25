@@ -199,6 +199,16 @@
       "title": "第三十七章　两条反周期相壁之间拉开距离，最小能量为什么趋向两条独立界面的成本"
     },
     {
+      "id": "antiperiodic-phase-field-hessian-translation-kernel-and-gap",
+      "file": "38_antiperiodic_phase_field_hessian_translation_kernel_and_gap.md",
+      "title": "第三十八章　反周期相场的最小构型如何变形，只有整体平移可以不付二阶能量代价"
+    },
+    {
+      "id": "periodic-phase-field-morse-index-and-orbital-coercivity",
+      "file": "39_periodic_phase_field_morse_index_and_orbital_coercivity.md",
+      "title": "第三十九章　同一条双壁构型，在允许一般周期扰动时为什么仍可能是鞍点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

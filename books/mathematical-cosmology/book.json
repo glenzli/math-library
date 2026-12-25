@@ -199,6 +199,16 @@
       "title": "第三十七章　超过一个温度阈值的球面面积，除了平均值还能求出哪些涨落"
     },
     {
+      "id": "spherical-excursion-area-cross-threshold-covariance-and-parity",
+      "file": "38_spherical_excursion_area_cross_threshold_covariance_and_parity.md",
+      "title": "第三十八章　同一张球面随机图在不同阈值上的面积变化，哪些部分是共同的"
+    },
+    {
+      "id": "single-degree-spherical-area-energy-conditioning",
+      "file": "39_single_degree_spherical_area_energy_conditioning.md",
+      "title": "第三十九章　单一球谐角阶的幅度波动与超阈面积，怎样从同一个随机能量中分离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

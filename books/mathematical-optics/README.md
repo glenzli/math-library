@@ -49,6 +49,8 @@
 38. [涡旋模的圆环不会转，两种角向模的干涉条纹却会](38_laguerre_gaussian_vortex_basis_and_interference_rotation.md)
 39. [第三十九章　笔直的遮光边缘，为什么不能给出一条笔直的明暗分界](39_fresnel_halfplane_edge_and_oscillatory_tail.md)
 40. [第四十章　为什么一块圆形不透明遮挡的影子正中间会有亮点](40_fresnel_disk_aperture_babinet_and_poisson_spot.md)
+41. [第四十一章　Fourier 变换怎样从谐振子谱自然地延伸为任意实角度的酉变换](41_fractional_fourier_hermite_spectral_group_and_mehler_kernel.md)
+42. [第四十二章　分数 Fourier 群怎样在位置和频率之间旋转，并保持二阶不确定性面积](42_fractional_fourier_phase_space_rotation_and_uncertainty.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -75,3 +77,5 @@
 第三十七章把自由旁轴传播精确变为振子演化，建立 Hermite–Gaussian 基及 Gouy 相位；第三十八章构造 Laguerre–Gaussian 基，比较角动量和相干干涉旋转。
 
 第三十九章从有截断极限的 Fresnel 积分求直边精确场、互补关系与亮暗两侧渐近；第四十章计算圆孔轴上振荡、圆片的 Babinet 互补泊松亮斑以及近轴 Taylor 系数和环形孔径。
+
+第四十一章从 Hermite 基定义分数 Fourier 酉群并用 Gaussian 生成函数严格验证 Mehler 核；第四十二章求位置频率算子的旋转、二阶协方差和不确定性行列式等号条件。

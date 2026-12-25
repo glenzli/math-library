@@ -2187,3 +2187,67 @@ $$
 在 $\eta$ 的任意固定有界邻域，四次负指数支配乘 $1,|y|,y^2$ 的指数函数，故可两次对 $\eta$ 作积分下求导。于是 $\partial_\eta A=\int y\exp(\cdots)dy$、$\partial_\eta^2 A=\int y^2\exp(\cdots)dy$。对数导数分别为 $\partial_\eta A/A=\mathbb E Y$ 和 $\partial_\eta^2 A/A-(\partial_\eta A/A)^2=\operatorname{Var}(Y)$。当 $\eta=0$，密度偶对称，均值零；该密度在整个实轴严格正，不集中在一点，方差严格正。
 
 </div>
+
+## 第46章　固定边界的高斯自由场，为什么能够把区域内部的涨落和外部条件分开
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+能量为 $\frac12[a(x-\eta_0)^2+b(\eta_2-x)^2]$，内部矩阵 $L_{DD}=a+b$。求导令零得到 $h_1=(a\eta_0+b\eta_2)/(a+b)$。由配方 $X_1\sim N(h_1,1/[\beta(a+b)])$。代入 $h_1-\eta_0=b(\eta_2-\eta_0)/(a+b)$、$\eta_2-h_1=a(\eta_2-\eta_0)/(a+b)$，最小能量 $\mathcal E(h)=ab(\eta_2-\eta_0)^2/[2(a+b)]$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+由 (46.9)，$G_D(2,2)=2(4-2)/4=1$，故无条件方差 $1/\beta$。给定 $X_1,X_3$，内部只有 $X_2$，条边权一各连一个条件边界，均值为 $(X_1+X_3)/2$、方差 $1/(2\beta)$。条件方差严格下降，且其差由 (46.6) 中条件调和平均的方差承担。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+固定 $j$，左斜率（每增加一格的差值）为 $(n-j)/n$，右斜率为 $-j/n$。在 $i=j$ 负二阶差分等于左斜率减右斜率，即 $(n-j+j)/n=1$，其他内部格点斜率不变所以为零；边界又为零。故该列恰满足 $L_{DD}G_D(\cdot,j)=e_j$。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+由域 Markov 分解，$(\widetilde\Phi_U)_U=\Phi_U-A\Phi_W$，$A=-L_{UU}^{-1}L_{UW}$。令 $G=G_D$，从 $L_{DD}G=I$ 的 $(U,W)$ 块得 $L_{UU}G_{UW}+L_{UW}G_{WW}=0$，即 $G_{UW}=AG_{WW}$。所以 $\operatorname{Cov}(\Phi_U-A\Phi_W,\Phi_W)=\beta^{-1}(G_{UW}-AG_{WW})=0$。任意两线性观测交叉协方差因之为零。联合向量是原 Gaussian 向量的线性变换，仍为联合 Gaussian，因此不相关意味着独立。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+任意正定 $A$，配方 $2b^{\mathsf T}z-z^{\mathsf T}Az=b^{\mathsf T}A^{-1}b-(z-A^{-1}b)^{\mathsf T}A(z-A^{-1}b)$，最大值即第一项。取 $A=L_{DD}$，若把最大化的 $z$ 限制在 $W$ 均为零，所得子问题的最大值为 $b_U^{\mathsf T}L_{UU}^{-1}b_U$，因其二次型变成 $L_{UU}$。完整空间的最大值不少于限制空间的值，故 $b^{\mathsf T}G_D b\ge b^{\mathsf T}\overline G_U b$ 对全部 $b$，即半正定序 (46.7)。
+
+</div>
+
+## 第47章　随机游走的访问次数为什么就是 Green 核，消去隐藏顶点又怎样改变边界场
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+从内部点 $1$ 出发，下一步必到边界 $0$ 或 $2$，因此到边界前只访问一点一次（时刻零），$H_D(1,1)=1$。度 $d_1=2$，所以 $G_D(1,1)=1/2$，Gaussian 方差 $1/(2\beta)$，也可从 $L_{DD}=2$ 直接得到。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+从点 $1$ 一步必到边界，命中 $0$ 的概率 $a/(a+b)$、命中 $2$ 的概率 $b/(a+b)$。加权边界高度的期望为 $(a\eta_0+b\eta_2)/(a+b)$，与第46.1题配方得到的调和均值一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$D=\{1,2\}$，每点度为二，所以 $P_D=\begin{pmatrix}0&1/2\\1/2&0\end{pmatrix}$。逆矩阵 $(I-P_D)^{-1}=\begin{pmatrix}4/3&2/3\\2/3&4/3\end{pmatrix}$。右乘度逆 $I/2$ 得 $G_D=\begin{pmatrix}2/3&1/3\\1/3&2/3\end{pmatrix}$，全部非负且对称，与 (46.9) 在 $n=3$ 时匹配。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+约化后两个端点有效权为 $ab/(a+b)$，固定端点 $3$ 为零，端点 $1$ 的方差为 $(a+b)/(\beta ab)$。原图固定点 $3$ 后的内部矩阵在顺序 $(1,2)$ 上为 $\begin{pmatrix}a&-a\\-a&a+b\end{pmatrix}$，行列式 $ab$，逆矩阵为 $\frac1{ab}\begin{pmatrix}a+b&a\\a&a\end{pmatrix}$，故观测端点方差为其左上元乘 $1/\beta$，与约化结果一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+块矩阵 $L_{DD}=\begin{pmatrix}L_{UU}&L_{UR}\\L_{RU}&L_{RR}\end{pmatrix}$ 左乘 $\begin{pmatrix}I&0\\-L_{RU}L_{UU}^{-1}&I\end{pmatrix}$，后者行列式为一，得到块上三角矩阵，对角块为 $L_{UU}$、$L_{RR}-L_{RU}L_{UU}^{-1}L_{UR}=S_{RR}$。乘积行列式即所求。原零边界归一化常数 $(2\pi/\beta)^{|D|/2}(\det L_{DD})^{-1/2}$，由 (47.6) 边际中消去内部的因子 $(2\pi/\beta)^{|U|/2}(\det L_{UU})^{-1/2}$；剩余归一化常数之商为 $(2\pi/\beta)^{|R|/2}(\det S_{RR})^{-1/2}$，正是保留 Gaussian 的积分常数。
+
+</div>

@@ -2479,3 +2479,67 @@ $a''/a=2/\eta^2$，故 $\xi=0$ 时零阶系数为 $-2/\eta^2$，$\xi=1/6$ 时为
 $(\Box_{\tilde g}-\operatorname{Scal}_{\tilde g}/6)(\chi/a)=a^{-3}\Box_{g_0}\chi=0$，正是此时的 (51.4)。若 $\chi=1$，则 $\phi=a^{-1}$。在 (51.3) 中直接代入 $\phi'= -a'/a^2$、$\phi''=-a''/a^2+2(a')^2/a^3$，一阶耦合项抵消平方导数，得到 $\Box_{\tilde g}\phi=a''/a^4$；而 $\operatorname{Scal}_{\tilde g}\phi/6=(a''/a^3)/a=a''/a^4$，相减为零。
 
 </div>
+
+## 第52章　共形缩放改变了 Ricci 曲率，Riemann 曲率中的哪部分却能够保持
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+四项缩并依次为 $dP_{jl}$、$g_{jl}\operatorname{tr}_gP$、$-P_{jl}$、$-P_{jl}$，总和即 $(d-2)P_{jl}+g_{jl}\operatorname{tr}_gP$。若该式等于 Ricci，再取迹，左侧为 $2(d-1)\operatorname{tr}_gP$，右侧为 $\operatorname{Scal}$，故迹唯一。代回并除 $d-2$（$d\ge3$）即唯一得到 (52.4)。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+$d=4$ 有 $\operatorname{Scal}=4\Lambda$，所以 $P=\frac12(\Lambda g-4\Lambda g/6)=\Lambda g/6$。若 $W=0$，则 $R=g\mathbin{\wedge} P$，由 (52.2) 得 $R_{ijkl}=\frac{\Lambda}{3}(g_{ik}g_{jl}-g_{il}g_{jk})$，正是对应常截面曲率 $\Lambda/3$ 的形式（Einstein 常数按给定常数理解）。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+由 (52.9)，$\tilde W_{ijkl}=e^{2u}W_{ijkl}$、$\tilde W^k{}_{lij}=W^k{}_{lij}$。若提升全部四个指标，每个逆度量乘 $e^{-2u}$，故 $\tilde W^{ijkl}=e^{-6u}W^{ijkl}$。全缩并平方乘 $e^{2u}e^{-6u}=e^{-4u}$。Lorentz 签名下全缩并平方未必非负，这里只讨论缩放权。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+平直度量 Hessian 仅有 $u_{00}=u''$，梯度外积仅有 $(du\otimes du)_{00}=(u')^2$；$|du|^2=-(u')^2$。故 $Q_{00}=-u''+(u')^2-\frac12(u')^2=-u''+(u')^2/2$，$Q_{ij}=(u')^2\delta_{ij}/2$，混合分量零。因平直 $P=0$，由 (52.7) 得 $\tilde P=Q$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+当 $K_2=-K_1$，$P|_1=K_1g_1/2$、$P|_2=K_2g_2/2$。混合的 $g\mathbin{\wedge} P$ 分量由两系数之和零而消失；在每个因子内部，$g\mathbin{\wedge} P$ 恰为各常截面曲率 $K_i$ 的 Riemann 曲率。原图直积曲率仅来自这两个因子，没有其他混合项，所以 $W=0$。然而 $\operatorname{Ric}=K_1g_1-K_1g_2$，只要 $K_1\ne0$ 即非零。
+
+</div>
+
+## 第53章　把 Minkowski 时空的无穷远画到有限圆柱上，它的因果边界是什么
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+由正切和差公式，$\tan V+\tan U=\sin(V+U)/(\cos U\cos V)$，$\tan V-\tan U=\sin(V-U)/(\cos U\cos V)$。因此 $t=\sin T/(2\cos U\cos V)$、$r=\sin R/(2\cos U\cos V)$。再用 $2\cos U\cos V=\cos T+\cos R$ 得 (53.4)。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+固定 $v=v_0$ 等价于 $V=\arctan v_0$ 常数，$u\to-\infty$ 则 $U\to-\pi/2$。边界点满足 $T-R=2U\to-\pi$、$R=V+\pi/2\in(0,\pi)$，故落在 $\mathscr I^-$ 内部。新仿射增量 $\int_{-\infty}^{u_0}\Omega^2du=\frac4{1+v_0^2}\int_{-\infty}^{u_0}(1+u^2)^{-1}du=\frac4{1+v_0^2}(\arctan u_0+\pi/2)$，有限；原参数增量无穷。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+$t=0$ 给 $u=-r,v=r$，所以 $U=-\arctan r,V=\arctan r$，得 $T=0,R=2\arctan r\in[0,\pi)$，随 $r\to\infty$ 单调趋 $\pi$。球面径向度量是 $dR^2+\sin^2R\,d\Omega_2^2$，此切片在共形圆柱中恰是三球面去掉另一极点的域。其共形因子 $2\cos^2(\arctan r)=2/(1+r^2)$。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+在 $\mathscr I^-$ 内部，$U\to-\pi/2$、$V$ 有限，紧支撑给 $F(\tan U)$ 最终恒零。故由 (53.7)，边界值为 $-F(\tan V)/\sin R$，其中 $R=V+\pi/2\in(0,\pi)$。符号不同因为原径向规则波 $\chi=F(u)-F(v)$ 由向外项与向内项之差构成，过去无穷远保留下来的恰是第二项。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+圆柱度量的径向体积元正比于 $\sin^2R\,dR$，故径向 Laplace 算子是 $\sin^{-2}R\,\partial_R(\sin^2R\,\partial_R)$，给 $\Box_{\widehat g}f=-f_{TT}+f_{RR}+2\cot R\,f_R$。令 $f=w/\sin R$，$\sin^2R\,f_R=\sin R\,w_R-\cos R\,w$，对 $R$ 再求导得 $\sin R\,w_{RR}+\sin R\,w$。加时间项 $-w_{TT}/\sin R$ 及减去 $f=w/\sin R$，两项 $w$ 抵消，得到所求。
+
+</div>

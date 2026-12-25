@@ -1998,3 +1998,105 @@ $A_a-A_b=(4\pi)^{-1}\int{\bf1}_{a<Z(n)\le b}d\sigma(n)$。由 Fubini 及单点�
 此时 $Z(n)=G$ 全球共享一个标准正态，故 $A_a={\bf1}_{G>a}$，Bernoulli 参数 $Q(a)$，其方差 $Q(a)(1-Q(a))$。在 (37.6) 中所有 $b_k=1$，由 (37.4) 的 Parseval 关系，级数恰为该方差；该推导允许这种退化相关情形。零阈值再用 (37.10)，积分为 $\int_{-1}^1\pi/2\,dt=\pi$，除以 $4\pi$ 为 $1/4$，也与 $Q(0)=1/2$ 一致。与上一章的等值曲线证明不同，本章面积方差的公式不需要梯度方差严格正。
 
 </div>
+
+
+## 第38章　同一张球面随机图在不同阈值上的面积变化，哪些部分是共同的
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由 $\mathrm H_0=1,\mathrm H_1(z)=z,\mathrm H_2(z)=z^2-1$，在 $a=0,b=1$ 时前三项分别为 $\varphi(0)\varphi(1)b_1$、零、零（第二项因 $\mathrm H_1(0)=0$，第三项因 $\mathrm H_2(1)=0$）。换成 $a=b=0$ 后第三项为 $\varphi(0)^2b_3/3!$，因为 $\mathrm H_2(0)=-1$ 两次相乘为一；是否严格为正还由 $b_3$ 决定。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+记权重顺序为 $w_-,w_0,w_+$，令 $w_0=-2$。第二阶条件为 $-w_-\varphi(1)+w_+\varphi(1)=0$，故两边权重相等。第一阶条件为 $(w_-+w_+)\varphi(1)-2\varphi(0)=0$，得到 $w_-=w_+=\varphi(0)/\varphi(1)=e^{1/2}$。第三阶系数为
+$$
+ C_3=\frac1{3!}\sum_j w_j\varphi(a_j)(a_j^2-1)
+     =\frac{2\varphi(0)}6=\frac{\varphi(0)}3.
+$$
+正负一处第三阶系数都为零，非零贡献完全来自零阈值。如果场的 $b_3=0$，这一阶面积积分也会消失，但那不是阈值权重导致的系数消失。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+纯奇角阶使 $Z(-n)=-Z(n)$。由对径映射保持面积，$\mu\{Z>a\}=\mu\{Z<-a\}$；对固定阈值 $-a$，等值集几乎必然面积零（可由 Fubini 和点值的连续分布得到），故 $A_{-a}=1-\mu\{Z<-a\}=1-A_a$ 几乎必然。因此
+$\operatorname{Cov}(A_a,A_{-a})=\operatorname{Cov}(A_a,1-A_a)=-\operatorname{Var}(A_a)$。这既可由反对称性直接推出，也与 (38.4) 中奇阶积分消失一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+令 $p=Q(a)$，则中间带指示的成功概率 $1-2p$，故 $\operatorname{Var}(E_a)=(1-2p)2p$。$O_a$ 以概率 $p,p,1-2p$ 分别取 $1,-1,0$，均值零，方差 $2p$。由于 $E_a$ 在 $G>a$ 与 $G<-a$ 时取相同值、$O_a$ 在这两事件符号相反，而中间带 $O_a=0$，乘积期望恰为零。二者不独立：$|O_a|=0$ 恰当 $E_a=2p$，两个事件完全等价且概率 $1-2p$ 严格在零和一之间。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+无零角阶时 $Z$ 在球面上的平均为零，因为所有正角阶球谐与常数正交，所以 $B_1=0$，由 (38.7) 第一积分恒为零。第二积分为 $B_2/2$，由 $\operatorname{Var}(B_2)=2b_2$ 得
+$$
+ \operatorname{Var}\left(\int_{\mathbb R}aX_a\,da\right)
+ =\frac{b_2}{2}=\frac12\sum_{\ell\ge1}\frac{p_\ell^2}{2\ell+1}.
+$$
+单一角阶时仅一个谱权重为一，结果为 $1/[2(2\ell+1)]$。
+
+</div>
+
+## 第39章　单一球谐角阶的幅度波动与超阈面积，怎样从同一个随机能量中分离
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$\ell=2$ 给 $d=5$。实际样本能量为 $S/5$，其中 $S\sim\chi_5^2$，故均值一、方差 $10/25=2/5$，中心化得到 $B_2=S/5-1$ 仍有方差 $2/5$。第三十七章单角阶 $b_2=1/5$，因此 $2!b_2=2/5$ 与此一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+当 $d=5$，有 $\Gamma(5/2)=3\sqrt\pi/4$、$\Gamma(2)=1$，故 $f_5(v)=\tfrac34(1-v^2)$，$|v|<1$。令 $t=a/r\in(0,1)$，从 (39.4) 得
+$$
+ Q_5(t)=\frac34\int_t^1(1-v^2)dv
+       =\frac12-\frac34t+\frac14t^3
+       =\frac12-\frac{3a}{4r}+\frac{a^3}{4r^3}.
+$$
+当 $r\le a$ 时条件均值为零，本题开区间公式在 $t=1$ 也连续到零。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+由 (39.6) 对 $a>0$ 有 $A_a=0$ 恰当 $R\le a$（包括端点零概率），所以该点质量为 $\Pr(\chi_3^2\le a^2)$。当 $r>a$ 时，$y=(1-a/r)/2$ 严格单调，值域 $(0,1/2)$，反函数 $r=a/(1-2y)$、导数 $2a/(1-2y)^2$。由 $\chi_3$ 密度 $f_R(r)=\sqrt{2/\pi}\,r^2e^{-r^2/2}$，连续部分的无条件密度为
+$$
+ f_{A_a}(y)=\sqrt{\frac2\pi}
+          \frac{2a^3}{(1-2y)^4}
+          \exp\left[-\frac{a^2}{2(1-2y)^2}\right],
+ \qquad0<y<1/2.
+$$
+其积分为 $\Pr(R>a)$，与上述零点质量相加为一；不应把这一连续部分单独重新归一化，除非明确条件于 $R>a$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+记 $\mu_j=\mathbb ES^j$。由给定矩式，
+$$
+ \mathbb ET_2=\mu_2-2(d+2)\mu_1+d(d+2)=0,
+$$
+且 $\mathbb ET_1T_2=\mathbb E ST_2=\mu_3-2(d+2)\mu_2+d(d+2)\mu_1=0$。由前述正交关系，$\mathbb ET_2^2=\mathbb E[S^2T_2]$，故
+$$
+ \begin{aligned}
+ \mathbb ET_2^2
+ &=\mu_4-2(d+2)\mu_3+d(d+2)\mu_2\\
+ &=d(d+2)[(d+4)(d+6)-2(d+2)(d+4)+d(d+2)]\\
+ &=8d(d+2).
+ \end{aligned}
+$$
+对于 $a=1,d=5$，下界两项合计为 $\varphi(1)^2[1/10+4/(8\cdot5\cdot7)]=\varphi(1)^2(4/35)$。其中四阶径向项为 $\varphi(1)^2/70$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+归一后一阶场为 $\widetilde Z(n)=\sqrt3\,U\cdot n$（可作确定旋转坐标变换）。对任意 $U$，$U\cdot n$ 在均匀球面点上都均匀分布于 $[-1,1]$，故 $\widetilde A_a$ 恒为 $Q_3(a/\sqrt3)$，在 $a=1$ 时为 $(1-1/\sqrt3)/2$。单点分布不再是标准正态，而是 $[-\sqrt3,\sqrt3]$ 上均匀。从尾部可见差别：$a\ge\sqrt3$ 时它恒为零，可是有限 $a$ 的标准正态尾概率 $Q(a)>0$。
+
+</div>

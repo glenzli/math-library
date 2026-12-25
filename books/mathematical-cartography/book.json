@@ -169,6 +169,16 @@
       "title": "第三十一章　沿球面凸区域的外法向移动时，面积和周长如何一起改变"
     },
     {
+      "id": "spherical-crofton-arc-crossing-and-convex-perimeter",
+      "file": "32_spherical_crofton_arc_crossing_and_convex_perimeter.md",
+      "title": "第三十二章　随机大圆穿过球面图形的次数，为什么能给出边界长度"
+    },
+    {
+      "id": "spherical-convex-polygon-random-rotation-kinematic-formula",
+      "file": "33_spherical_convex_polygon_random_rotation_kinematic_formula.md",
+      "title": "第三十三章　两个球面凸多边形随机转动后相交的概率，如何由面积和周长决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

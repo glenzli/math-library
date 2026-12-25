@@ -42,6 +42,9 @@
 34. [第三十四章　速度扩散回到 Maxwell 分布时，相对熵为什么也按指数衰减](34_gaussian_velocity_entropy_and_log_sobolev.md)
 35. [第三十五章　不同速度方向耦合之后，怎样找出最慢的熵收缩方向](35_gaussian_channel_entropy_contraction_and_nonnormal_ou.md)
 
+36. [第三十六章　Gaussian 扩散不仅让范数变小，还能让函数具有更高阶的可积性](36_gaussian_mehler_hypercontractivity_log_sobolev.md)
+37. [第三十七章　各向异性的 Gaussian 通道把函数送进多高阶的可积空间](37_gaussian_channel_sharp_lp_lq_and_hermite_rank.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第三十二章对空间均匀一维 Kac 概率碰撞方程构造 Wild 级数、随机树和四阶六阶精确矩演化；第三十三章在共同能量的概率测度上证明 Fourier 距离收缩、高斯平衡极限及四阶距离的尖锐指数。
 
 第三十四章从速度 OU 半群证明 Gaussian 对数 Sobolev 与尖锐相对熵衰减；第三十五章推广到保持 Gaussian 的线性随机通道，给出非对称漂移下最坏熵收缩的奇异值公式与退化耗散的短时三阶损失。
+
+第三十六章由随时间变化的范数导数与对数 Sobolev 得到 Mehler 超收缩的尖锐门槛；第三十七章推广至各向异性 Gaussian 通道，求完整的 Lp–Lq 有界条件与 Hermite 低阶消去后的范数收缩。

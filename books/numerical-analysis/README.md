@@ -160,6 +160,27 @@
 145. [第一百四十五章 多面体投影的分片仿射结构与半光滑 Newton 法](145_polyhedral_projection_piecewise_affine_semismooth_newton.md)
 146. [第一百四十六章 多面体临界锥投影与约束极小点的方向灵敏度](146_polyhedral_critical_cone_directional_sensitivity.md)
 
+147. [第一百四十七章 强单调变分不等式的法映射与残差条件数](147_strongly_monotone_vi_normal_map_conditioning.md)
+148. [第一百四十八章 多面体法映射的 Newton 法：片区误判与有限终止](148_polyhedral_normal_map_newton_finite_termination.md)
+
+149. [第一百四十九章 非对称变分不等式的临界锥灵敏度](149_nonsymmetric_vi_critical_cone_sensitivity.md)
+150. [第一百五十章 沿右端路径跟踪仿射变分不等式](150_affine_vi_piecewise_affine_parameter_path.md)
+
+151. [第一百五十一章 用线性求解残差括住片区事件](151_certified_polyhedral_vi_event_brackets.md)
+152. [第一百五十二章 整条变分不等式轨迹的插值误差证书](152_certified_vi_path_interpolation_and_sampling.md)
+
+153. [第一百五十三章 把正部函数的折点变成光滑互补路径](153_smooth_orthant_complementarity_central_path.md)
+154. [第一百五十四章 随平滑尺度缩小的 Newton 续算](154_smoothing_newton_parameter_continuation.md)
+
+155. [第一百五十五章 用平方根平衡法映射的 Newton 线性系统](155_square_root_balancing_normal_map_newton_systems.md)
+156. [第一百五十六章 平衡后怎样认证 Krylov 内层的精度](156_balanced_normal_map_gmres_residual_certification.md)
+
+157. [第一百五十七章 障碍方程、法映射与同一个 Newton 方向](157_barrier_normal_map_scaling_and_residual.md)
+158. [第一百五十八章 保持正性的原始–对偶 Newton 校正](158_positive_primal_dual_newton_fixed_barrier.md)
+
+159. [第一百五十九章 每降一次乘积目标，只做一个短步校正](159_primal_dual_short_step_central_neighborhood.md)
+160. [第一百六十章 短步续算中，线性系统只需解到哪一位](160_inexact_short_step_scaled_forcing.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -305,3 +326,17 @@
 第一百四十三章建立箱投影残差的半光滑 Newton、退化折点的统一逆界与局部快速率；第一百四十四章建立全局残差保护、后备收缩及不精确内层精度和停机证书。
 
 第一百四十五章建立多面体投影有限闭仿射片区、半光滑 Newton 矩阵与全局残差保护；第一百四十六章建立临界锥投影 Hadamard 方向导数、线性目标扰动的临界锥正定二次规划灵敏度。
+
+第一百四十七章建立强单调变分不等式的法映射、双射性和原变量及方程变量的双边控制；第一百四十八章建立多面体法映射 Newton 的统一逆界、循环反例、真实残差保护与精确有限终止。
+
+第一百四十九章建立非对称变分不等式的临界锥响应及一阶预报的二阶余量；第一百五十章建立逐片区的仿射参数轨迹、并列边界事件的前向判定与有限续算。
+
+第一百五十一章建立分支归属的可算残差证书与有误差的片区退出事件括区；第一百五十二章建立整段插值误差、共享片区快捷认证与自适应采点的有限性。
+
+第一百五十三章建立象限互补的光滑正乘积路径、任意尺度良定性与退化/严格互补误差阶；第一百五十四章建立平滑根的移动界、曲率尺度和精确及不精确单步 Newton 续算。
+
+第一百五十五章建立容许零斜率的平方根平衡、无除法恢复及精确残差传递；第一百五十六章建立平衡系统 GMRES 的统一残差率、重启步数和外层精度认证。
+
+第一百五十七章建立障碍方程与法映射的线性方向等价及无逆平方根的原残差验收；第一百五十八章建立固定正障碍尺度的保正原始–对偶 Newton、紧的乘积邻域及最终完整步。
+
+第一百五十九章建立相对中央邻域内的一步短步续算与外层复杂度；第一百六十章建立允许小平衡和线性残差的短步不变量及内层停机证书。

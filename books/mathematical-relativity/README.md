@@ -60,6 +60,8 @@
 49. [第四十九章　宇宙的过去聚焦是否一定意味着时空曲率无穷大](49_flrw_congruence_energy_condition_and_curvature_boundary.md)
 50. [第五十章　共形缩放保持光锥，为什么却会改变仿射参数和曲率](50_conformal_connection_null_geodesics_and_ricci_transform.md)
 51. [第五十一章　标量二阶算子在共形缩放下为何要连同曲率项一起改变](51_conformal_scalar_operator_covariance_and_flrw_rescaling.md)
+52. [第五十二章　共形缩放改变了 Ricci 曲率，Riemann 曲率中的哪部分却能够保持](52_weyl_schouten_curvature_and_conformal_invariance.md)
+53. [第五十三章　把 Minkowski 时空的无穷远画到有限圆柱上，它的因果边界是什么](53_minkowski_conformal_cylinder_null_boundaries_and_radial_waves.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -96,3 +98,5 @@
 第四十八章由类时 Jacobi 矩阵推导 Raychaudhuri 膨胀、剪切与涡量，证明无转动束的有限固有时聚焦界；第四十九章把共动 FLRW 聚焦条件连接 Einstein 方程与曲率不变量，区别幂律曲率发散和 Milne 坐标退化。
 
 第五十章证明共形联络、零测地线仿射参数及Ricci标量曲率的变换；第五十一章推导共形权重及标量算子协变恒等式，并在平直空间切片FLRW数学模型中核对重标度。
+
+第五十二章建立曲率的 Schouten–Weyl 分解，证明完整曲率共形变换及 Weyl 不变性；第五十三章构造 Minkowski 共形圆柱、各类无穷远，并求紧支撑径向标量波的共形边界。

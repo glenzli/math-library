@@ -51,6 +51,9 @@
 41. [第四十一章　把两个温度的平衡态放在一起，能否用熵给它们之间的差异定量](41_finite_gibbs_relative_entropy_fisher_and_thermodynamic_length.md)
 42. [第四十二章　把温度分成很多小步，每一步怎样安排才使总熵增加最少](42_discrete_thermalization_entropy_and_equal_length_partitions.md)
 
+43. [第四十三章　等热力学长度方案的下一阶误差，为什么只在两端留下一个对数比](43_finite_gibbs_partition_second_order_entropy_correction.md)
+44. [第四十四章　两个 Gibbs 平衡态之间的长度，在所有概率分布中是否已经最短](44_finite_gibbs_fisher_sphere_geodesic_and_two_level_equality.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -82,3 +85,5 @@
 第三十九章从量子谐振子求 Debye 热容的维数律、Gamma–zeta 系数及高低温边界；第四十章以周期标量晶格精确谱区分有限尺寸能隙、热力学低温律及同时尺度的过渡函数。
 
 第四十一章求有限 Gibbs 族的相对熵、Fisher 信息和热力学长度，以及两能级的精确积分；第四十二章把逐级完全热化的熵代价化为相对熵，证明等热力学长度分区的渐近最优性与有限步驻点方程。
+
+第四十三章从驻点条件证明最优网格的长度二阶一致性和总熵的端点对数修正；第四十四章以概率平方根的球面几何求 Fisher 最短距离，并证明 Gibbs 路径等号恰在不同能级数至多为二时成立。

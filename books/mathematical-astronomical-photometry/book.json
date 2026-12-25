@@ -209,6 +209,16 @@
       "title": "第三十九章　亮度测量有一点误差时，能把局部发光率恢复到什么精度"
     },
     {
+      "id": "monotone-emissivity-uniform-ball-mixture-and-half-light",
+      "file": "40_monotone_emissivity_uniform_ball_mixture_and_half_light.md",
+      "title": "第四十章　越向中心越亮的球对称发光体，为什么可以看成许多个均匀发光球"
+    },
+    {
+      "id": "monotone-emissivity-moment-bounds-convex-envelopes",
+      "file": "41_monotone_emissivity_moment_bounds_convex_envelopes.md",
+      "title": "第四十一章　只知道投影亮度的二阶矩，累计光度还能被限制得多紧"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

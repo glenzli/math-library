@@ -1648,3 +1648,98 @@ $O(v)$ 即使趋零，也不一定可积，足以与主 $1/\ell$ 项一起修改
 任意 $0<\epsilon<\lambda$，充分大 $s$ 时 $e^{-(\lambda+\epsilon)s}\le G(s)\le e^{-(\lambda-\epsilon)s}$。于是尾积分夹在 $e^{-(\lambda+\epsilon)L}/(\lambda+\epsilon)$ 与 $e^{-(\lambda-\epsilon)L}/(\lambda-\epsilon)$ 之间。取对数除以 $L$ 再令 $\epsilon\downarrow0$ 即得结论。反例取 $G(s)=e^{-\lambda s}(2+\sin s)$，其中正的有界因子保证同样的对数极限，但尾积分为 $e^{-\lambda L}[2/\lambda+(\lambda\sin L+\cos L)/(\lambda^2+1)]$，它与 $G(L)/\lambda$ 的比随 $L$ 周期变化并不趋一，故仅有对数极限不能确定前因子。
 
 </div>
+
+
+## 第38章　反周期相场的最小构型如何变形，只有整体平移可以不付二阶能量代价
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由 $W(u)=\frac14-\frac12u^2+\frac14u^4$，逐次展开得到精确多项式
+$$
+ E_L(u+\varepsilon v)-E_L(u)
+ =\varepsilon\int_0^L(u'v'+(u^3-u)v)dx
+   +\frac{\varepsilon^2}{2}Q_u(v)
+   +\varepsilon^3\int_0^Luv^3dx
+   +\frac{\varepsilon^4}{4}\int_0^L v^4dx .
+$$
+周期分部积分把一次系数变为 $\int_0^L(-u''+u^3-u)v\,dx=0$。该展开在固定周期 $H^1$ 下合法，因为一维 $H^1$ 连续嵌入 $L^\infty$，所有多项式积分都有限。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+由 $b(a)=a\sqrt{1-a^2/2}$，求导为 $\sqrt{1-a^2/2}-a^2/[2\sqrt{1-a^2/2}]=(1-a^2)/\sqrt{1-a^2/2}>0$。$u_a'$ 的初始数据为 $(b(a),u_a''(0))=(b(a),0)$，而 $w_a$ 的初始数据为 $(0,b'(a))$，二者行列式为 $b(a)b'(a)=a(1-a^2)>0$。两个解满足同一实二阶方程 $v''=V_u v$，Wronskian $u_a' w_a'-(u_a')' w_a$ 的导数恒零，因此常数为 $a(1-a^2)$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+对半周期关系求参数导数得
+$$
+ w_a(x+P(a)/2)+\frac{P'(a)}2 u_a'(x+P(a)/2)=-w_a(x).
+$$
+空间导数满足 $u_a'(x+P(a)/2)=-u_a'(x)$，故整理为 (38.7)。因为 $P'(a)>0$ 且 $u_a'\not\equiv0$，右边多出非零失配项，$w_a$ 并非固定原长度的反周期函数；不能把它作为允许的振幅零模。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+半周移位不改变 $V_u$、积分和导数平方型。记对应双线性型为 $Q_u(v_+,v_-)$，有
+$Q_u(v_+,v_-)=Q_u(Sv_+,Sv_-)=Q_u(v_+,-v_-)=-Q_u(v_+,v_-)$，
+故交叉项为零，得二次型分解。对反周期 $v$，令 $v_0=v-\langle v,u'\rangle u'/\|u'\|_2^2$，则 $v_0\perp u'$，且因 $\mathcal H_u u'=0$，有 $Q_u(v)=Q_u(v_0)$。用 (38.8) 得所要求的下界。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+$L=2\pi$ 时反周期只允许奇数 Fourier 编号，Hessian 本征值为 $k^2-1$。去除 $k=\pm1$ 的两个实模态后，最小剩余本征值为 $3^2-1=8$。对 $v=c\sin x$，二次项因 $\int v'^2=\int v^2$ 为零，四次项为 $\frac{c^4}4\int_0^{2\pi}\sin^4x\,dx=3\pi c^4/16$，当 $c\ne0$ 时严格正。故 Hessian 有零本征值不等于这些方向上能量恒定；此处首先出现的是严格正的四次能量代价。
+
+</div>
+
+## 第39章　同一条双壁构型，在允许一般周期扰动时为什么仍可能是鞍点
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+令 $z=f/\theta$，则 $f'=\theta'z+\theta z'$，所以
+$$
+ f'^2+V_u f^2=\theta^2 z'^2+2\theta\theta'zz'
+                           +(\theta'^2+V_u\theta^2)z^2 .
+$$
+由于 $\theta''=V_u\theta$，后两项恰等于 $(\theta\theta'z^2)'$，在 $f$ 紧支撑时边界值为零，给身份。若端点 $f$ 不为零，由于 $\theta$ 在端点为零，$z=f/\theta$ 会产生奇异性，全导数边界项也未必消失；因此此身份不能直接对所有周期函数使用。推到 Dirichlet 形式域时采用紧支撑函数稠密性，而非任意忽略边界项。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+因为 $Q_u(u')=0$ 且绝对值不改变模方积分，有 $Q_u(f)=0$。由峰谷区间积分与 $\theta''=V_u\theta$，
+$$
+ Q_u(f,1)=2[\theta'(x_0+L/2)-\theta'(x_0)]=-4a(1-a^2).
+$$
+取 $a=1/2$，得到 $Q_u(f,1)=-3/2$，于是
+$Q_u(f+\varepsilon)=2\varepsilon Q_u(f,1)+\varepsilon^2Q_u(1)
+ =-3\varepsilon+\varepsilon^2Q_u(1)$，一次系数为 $-3$。充分小的正 $\varepsilon$ 给严格负值。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+在 $\mathcal P_+$ 上，点值 $v_+(x_0)$ 为连续的线性泛函且在常数函数 $1$ 上取非零值，因此其零空间余维一。在完整空间，映射 $v\mapsto(v+Sv)(x_0)/2$ 同样是非零线性泛函，零空间即定理39.2 用的余维一空间。对任意二维线性子空间 $D$，限制该泛函到 $D$ 后，核维数至少一；取一个非零核向量，由半周期 Dirichlet 非负性和反周期非负性得 $Q_u(v)\ge0$，与 $D$ 上严格负定矛盾。更高维同理，所以负定子空间维数至多一。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+由上一章二阶强制性，$Q_{u_\tau}(w)\ge c_*\|w\|_{H^1}^2$。Taylor 展开及 $|u_\tau|\le1$ 给
+$$
+ E_L(v)-M(L)=\frac12Q_{u_\tau}(w)+\int u_\tau w^3dx+\frac14\int w^4dx
+ \ge\frac{c_*}{2}\|w\|_{H^1}^2-\|w\|_\infty\|w\|_2^2 .
+$$
+以 $\|w\|_\infty\le c_*/4$ 代入，再用 $\|w\|_2^2\le \|w\|_{H^1}^2$，得到 $E_L(v)-M(L)\ge(c_*/4)\|w\|_{H^1}^2$，即所需下界。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+当 $L=2\pi$、$u=0$，Hessian 为 $-\partial_x^2-1$。完整周期 Fourier 模态 $k\in\mathbb Z$ 的本征值为 $k^2-1$，负值仅 $k=0$（常数模态）一个，零值 $k=\pm1$ 为两个实模态。反周期只允许奇数 $k$，排除了常数方向，故负值零个、零值仍两个。这里 $u'=0$，相位平移不能产生非零核向量，零核是均匀态跨越临界长度时的两条振幅方向；在 $L>2\pi$ 的非零单周期反周期最小点，由定理38.2 唯一零核是非零的平移导数，维数一。
+
+</div>

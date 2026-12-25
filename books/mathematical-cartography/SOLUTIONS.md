@@ -1638,3 +1638,91 @@ $t_*=\arctan((2\pi-A)/L)$，此前导数正、此后负。最大值由三角函�
 全等意味着 $A(K)=A(K^*)$、$L(K)=L(K^*)$，故由任一公式 $A+L=2\pi$。球冠角半径 $\rho$ 的极球冠角半径 $\pi/2-\rho$，在 $(0,\pi/2)$ 区间上球冠面积关于半径严格递增，所以全等当且仅当 $\rho=\pi/2-\rho$，即 $\rho=\pi/4$。此时 $A=2\pi(1-1/\sqrt2)$、$L=2\pi/\sqrt2$，和为 $2\pi$。
 
 </div>
+
+
+## 第32章　随机大圆穿过球面图形的次数，为什么能给出边界长度
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+两端夹角为 $\ell=\pi/3$。取投影角 $\theta\in[0,2\pi)$，两内积符号分别为 $\cos\theta,\cos(\theta-\pi/3)$ 的符号。前者负后者正的区间为 $(\pi/2,5\pi/6)$，前者正后者负的区间为 $(3\pi/2,11\pi/6)$。两区间总长 $2\pi/3$，故概率 $1/3$；端点事件零概率。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+角弧长和为 $\pi(1/4+1/3+1/3+1/2)=17\pi/12$，故 $\mathbb E N=17/12$。在半径 $2$ 的球上实际总长度 $2(17\pi/12)=17\pi/6$，也等于 $\pi R(17/12)$，与 (32.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+前两条从北极出发的弧长均为 $\rho$；其余两个顶点内积为 $\cos^2\rho$，第三边长为 $\arccos(\cos^2\rho)$。所以周长为 $2\rho+\arccos(\cos^2\rho)$，穿过概率为
+$$
+ \frac{2\rho+\arccos(\cos^2\rho)}{2\pi}.
+$$
+在 $\rho\uparrow\pi/2$ 时，第三边长度趋 $\pi/2$，周长趋 $3\pi/2$，概率趋 $3/4$，即正交卦限的例子。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+一条随机大圆穿过原弧时，六次单程全都穿过同一点；反之均不穿过。故按重数计数时 $N=6X$，其中 $\Pr(X=1)=\ell/\pi$，期望为 $6\ell/\pi$；仅不同交点计数时为 $\mathbb EX=\ell/\pi$。路径长度是 $6\ell$，而图像作为集合的弧长仅 $\ell$。Crofton 公式 (32.2) 采用前者的长度和相交重数。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+对凸多边形，穿过内部的概率为 $L(K)/(2\pi)$。避开的概率等于 $A(K^*)/(2\pi)$，而由命题 30.1，$K^*$ 有非空内点，面积严格为正。因此 $L(K)/(2\pi)<1$，即 $L(K)<2\pi$。若 $K\subset H$，任何大圆穿过 $\operatorname{int}K$ 也穿过 $\operatorname{int}H$，用概率包含关系和 (32.4) 即得 $L(K)\le L(H)$，不需建立边的配对。
+
+</div>
+
+## 第33章　两个球面凸多边形随机转动后相交的概率，如何由面积和周长决定
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+代入 $\ell=\pi/3,m=\pi/2$，得到 $\mathbb EX=\ell m/(2\pi^2)=1/12$，以及 $\mathbb E(X\theta)=\ell m/(4\pi)=\pi/24$。在已相交条件下夹角均值为 $\pi/2$；这并不意味着该夹角在所有角度上取值等概率。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+这里 $A=B=\pi/2,L=M=3\pi/2$。每类原顶点的期望外角和为 $(2\pi-A)B/(4\pi)=3\pi/16$，共 $3\pi/8$；新交点的期望外角和为 $LM/(4\pi)=9\pi/16$。平均交集面积为 $AB/(4\pi)=\pi/16$。所以
+$$
+ 2\pi\Pr(J_g\ne\varnothing)
+ =\pi/16+3\pi/16+3\pi/16+9\pi/16=\pi.
+$$
+概率为 $1/2$。原顶点外角、新交点外角和交集面积都是获得该值所需的项。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+极多边形 $H^*$ 的面积为 $2\pi-M$，周长为 $2\pi-B$。代入 (33.3) 后概率是
+$$
+ \frac{2\pi[A+2\pi-M]-A(2\pi-M)+L(2\pi-B)}{8\pi^2}
+ =\frac{4\pi^2-2\pi M+AM+2\pi L-LB}{8\pi^2}.
+$$
+它与原概率相加一般不为一。例如 $H$ 取自对偶的正交卦限、$K$ 不是同一大小的卦限而逐渐收缩到一点，两个概率相等且都趋 $B/(4\pi)=1/8$（由 (33.3) 交换两个形状即可得此极限），总和趋 $1/4$。因此存在足够小的非退化 $K$ 使总和不为一；极对偶不是球面集合补集。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+记新形状的面积、周长分别为 $A',L'$。面积包含直接给 $A'\ge A$；由推论 32.3 和事件包含，$L'\ge L$。差值为
+$$
+ \frac{(2\pi-B)(A'-A)+M(L'-L)}{8\pi^2}\ge0,
+$$
+因为 $B<2\pi$（$H$ 紧含于开半球）且 $M>0$。这与每一个旋转下交集非空事件的包含关系一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+面积放大 $R^2$ 倍、周长放大 $R$ 倍，(33.1) 变成
+$$
+ \mathbb E A_R(J_g)=\frac{A_RB_R}{4\pi R^2},\qquad
+ \mathbb E L_R(J_g)=\frac{L_RB_R+A_RM_R}{4\pi R^2}.
+$$
+在 (33.3) 代入归一化量 $A=A_R/R^2,B=B_R/R^2,L=L_R/R,M=M_R/R$，即得 (33.4)。保持两个形状的角坐标不变而将球半径加倍，两个实际面积变四倍、实际周长变两倍，所以相交概率不变，平均重叠面积四倍，平均重叠周长两倍。
+
+</div>

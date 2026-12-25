@@ -424,6 +424,106 @@
       "file": "82_quadratic_split_prime_ideal_orders_by_primitive_norms.md"
     },
     {
+      "id": "ramanujan-sums-and-divisibility-projections",
+      "title": "第八十三章　Ramanujan 和：只保留既约频率，怎样识别整除",
+      "file": "83_ramanujan_sums_and_divisibility_projections.md"
+    },
+    {
+      "id": "ramanujan-expansions-for-divisor-weights",
+      "title": "第八十四章　因子权重的 Ramanujan 展开：逐点求和与平均系数",
+      "file": "84_ramanujan_expansions_for_divisor_weights.md"
+    },
+    {
+      "id": "shifted-divisor-weight-correlations",
+      "title": "第八十五章　平移的除数和：相距多少会改变共同平均",
+      "file": "85_shifted_divisor_weight_correlations.md"
+    },
+    {
+      "id": "squarefree-shift-patterns-and-local-densities",
+      "title": "第八十六章　无平方因子的平移组：从小素数障碍算出密度",
+      "file": "86_squarefree_shift_patterns_and_local_densities.md"
+    },
+    {
+      "id": "floor-sums-and-lattice-triangle-reciprocity",
+      "title": "第八十七章　斜线下面有几个格点：取整和与有限互反",
+      "file": "87_floor_sums_and_lattice_triangle_reciprocity.md"
+    },
+    {
+      "id": "dedekind-sums-and-weighted-lattice-reciprocity",
+      "title": "第八十八章　Dedekind 和：斜线两侧的加权计数怎样互反",
+      "file": "88_dedekind_sums_and_weighted_lattice_reciprocity.md"
+    },
+    {
+      "id": "sawtooth-fourier-and-cotangent-sums",
+      "title": "第八十九章　锯齿数列的有限傅里叶变换：为何出现余切",
+      "file": "89_sawtooth_fourier_and_cotangent_sums.md"
+    },
+    {
+      "id": "three-term-dedekind-reciprocity-by-partial-fractions",
+      "title": "第九十章　三项 Dedekind 互反：把三个模数放进一个有理函数",
+      "file": "90_three_term_dedekind_reciprocity_by_partial_fractions.md"
+    },
+    {
+      "id": "dedekind-alternating-euclidean-quotients",
+      "title": "第九十一章　把互反叠起来：Dedekind 和的交错商列公式",
+      "file": "91_dedekind_alternating_euclidean_quotients.md"
+    },
+    {
+      "id": "dedekind-denominators-and-prime-modulus-values",
+      "title": "第九十二章　从分母到相等判据：素数模数下的 Dedekind 和",
+      "file": "92_dedekind_denominators_and_prime_modulus_values.md"
+    },
+    {
+      "id": "bernoulli-polynomials-and-power-sum-averages",
+      "title": "第九十三章　Bernoulli 多项式：把所有幂的离散原函数放在一起",
+      "file": "93_bernoulli_polynomials_and_power_sum_averages.md"
+    },
+    {
+      "id": "von-staudt-clausen-from-modular-power-sums",
+      "title": "第九十四章　Bernoulli 数的精确分母：一个素数怎样出现一次",
+      "file": "94_von_staudt_clausen_from_modular_power_sums.md"
+    },
+    {
+      "id": "integer-valued-polynomials-and-fixed-divisors",
+      "title": "第九十五章　整数值不等于整数系数：二项式基与固定除数",
+      "file": "95_integer_valued_polynomials_and_fixed_divisors.md"
+    },
+    {
+      "id": "lucas-digits-and-integer-valued-polynomial-periods",
+      "title": "第九十六章　从二项式数位读出整数值多项式的精确周期",
+      "file": "96_lucas_digits_and_integer_valued_polynomial_periods.md"
+    },
+    {
+      "id": "gcd-matrices-and-divisor-incidence",
+      "title": "第九十七章　最大公约数矩阵：整除关系怎样把行列式拆成乘积",
+      "file": "97_gcd_matrices_and_divisor_incidence.md"
+    },
+    {
+      "id": "gcd-power-moments-and-three-scaling-regimes",
+      "title": "第九十八章　最大公约数的幂平均：一阶为什么正好长出对数",
+      "file": "98_gcd_power_moments_and_three_scaling_regimes.md"
+    },
+    {
+      "id": "lcm-matrices-and-sign-counts",
+      "title": "第九十九章　最小公倍数矩阵：为什么所有条目为正，二次型却有负方向",
+      "file": "99_lcm_matrices_and_sign_counts.md"
+    },
+    {
+      "id": "lcm-power-averages-and-summable-signed-weights",
+      "title": "第一百章　最小公倍数的幂平均：带符号的公共因子仍给出正主项",
+      "file": "100_lcm_power_averages_and_summable_signed_weights.md"
+    },
+    {
+      "id": "tuple-gcd-and-local-valuation-laws",
+      "title": "第一百零一章　多元公约数的极限分布：把同一素数的最小与最大分开",
+      "file": "101_tuple_gcd_and_local_valuation_laws.md"
+    },
+    {
+      "id": "coprimality-graphs-and-prime-density-products",
+      "title": "第一百零二章　让图规定谁和谁互素：素数局部因子怎样乘起来",
+      "file": "102_coprimality_graphs_and_prime_density_products.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

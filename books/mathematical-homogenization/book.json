@@ -199,6 +199,16 @@
       "title": "第三十七章　固定整块材料的导热率之后，中间温度仍会怎样偏离直线"
     },
     {
+      "id": "pareto-layer-resistance-stable-limit-and-critical-logarithm",
+      "file": "38_pareto_layer_resistance_stable_limit_and_critical_logarithm.md",
+      "title": "第三十八章　极厚尾的随机热阻不再有有限均值时，等效导热率怎样失去通常的均匀化极限"
+    },
+    {
+      "id": "normalized-stable-layer-increments-temperature-covariance",
+      "file": "39_normalized_stable_layer_increments_temperature_covariance.md",
+      "title": "第三十九章　厚尾热阻集中在少数层时，归一化温度曲线的随机涨落究竟有多大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

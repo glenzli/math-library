@@ -1586,3 +1586,96 @@ $K_c'$ 是两个秩一实正算子的和，系数 $1/\pi>0$，故正。对实 $f
 记 $R(c)=\log[\lambda_n(c)/c^{2n+1}]$，由于 $\lambda_n(c)>0$ 可定义。由 (32.5)，$R'(c)=O(c)$ 在充分小的正 $c$ 上成立。因此 $\int_0^{c_0}|R'(c)|dc<\infty$，$R(c)=R(c_0)-\int_c^{c_0}R'(s)ds$ 在 $c\downarrow0$ 时趋于某个有限实值。指数化得比值趋有限严格正数；该常数的具体值需要如 (31.7) 的低次矩计算。
 
 </div>
+
+
+## 第33章　sinc 积分算子的一串非整数谱权重，怎样组成一个整数计数的概率分布
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+生成多项式是
+$$
+ (1/2+z/2)(2/3+z/3)(3/4+z/4).
+$$
+零次系数 $(1/2)(2/3)(3/4)=1/4$，三次系数 $(1/2)(1/3)(1/4)=1/24$。均值 $1/2+1/3+1/4=13/12$；方差 $1/4+2/9+3/16=95/144$。此处总成功次数至多三，生成函数因而是多项式，而无限秩 sinc 算子的生成函数通常不是有限多项式。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+被删去的计数为 $R_m=\sum_{j>m}X_j$。对任一有限尾部，独立性给均值为各 $\lambda_j$ 之和，方差为各 $v_j$ 之和，二阶矩为两者中的方差加上均值平方。因有限尾和非负递增，平方也递增，由单调收敛可取无限尾部，得到 $\mathbb E R_m^2=\sum_{j>m}v_j+(\sum_{j>m}\lambda_j)^2$。因为 $0\le v_j\le\lambda_j$ 且 $\sum\lambda_j<\infty$，两个尾部均趋零，故删尾误差在均方中消失。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+令 $q(s)=e^s/(3+e^s)$，求导累积母函数得 $q$，且 $q'=q(1-q)$。在 $s=0$ 有 $\lambda=1/4$、$v=3/16$，因此前四阶累积量为
+$$
+ \kappa_1=1/4,\quad\kappa_2=3/16,\quad
+ \kappa_3=(3/16)(1/2)=3/32,\quad
+ \kappa_4=(3/16)(1-18/16)=-3/128 .
+$$
+这与 (33.6) 在单个谱权重下的形式一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+由命题33.3，标准化三阶累积量的绝对值不超过 $D_c^{-1/2}$，四阶累积量的绝对值不超过 $D_c^{-1}$。因 $D_c=\pi^{-2}\log(2c)+O(1)$，分别是 $O((\log c)^{-1/2})$、$O((\log c)^{-1})$。前四阶矩匹配的概率法不必相同，特别是非 Gaussian 随机变量也可能有相同的前四阶矩；所以还需完整特征函数的收敛或其他极限定理，才能证明分布收敛。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+由 (33.7)，该事件的概率趋于 $\Phi(2)-\Phi(-2)=2\Phi(2)-1$，约为 $0.9545$。另一方面在任何正 $c$，由 Chebyshev 不等式，
+$\Pr(|N_c-S_c|\ge2\sqrt{D_c})\le1/4$，于是所问闭区间事件的概率至少 $3/4$。后一界适用于全部 $c$，不要求大参数，但较宽松；前一值是严格的大参数极限而非保证每个有限 $c$ 都达到该概率。
+
+</div>
+
+## 第34章　整数谱计数不仅有中心极限，单个整数的概率和较远尾部也能被定量
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+中心化试验取值 $\pm1/2$ 且等概率，特征函数为 $\cos(s/2)$，模长 $|\cos(s/2)|=\sqrt{1-\sin^2(s/2)}\le e^{-\sin^2(s/2)/2}$。因该单因子的 $D=1/4$，右侧正是 (34.1) 的形式。在 $s=\pi$ 实际值为零，但指数界为 $e^{-1/2}>0$；这个界来自 $\sqrt{1-z}\le e^{-z/2}$ 的宽松比较，不须保留某个因子恰为零的性质。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 Gaussian 密度的全局最大为 $1/\sqrt{2\pi}$，(34.3) 给
+$\sqrt D\,\sup_m\Pr(N_c=m)\le1/\sqrt{2\pi}+o(1)$。取最近于 $S$ 的整数 $m_c$，其标准化差趋零，由同一定理给相反的渐近下界，故 $\sup_m\Pr(N_c=m)\sim 1/\sqrt{2\pi D_c}$。使用 $D_c\sim\pi^{-2}\log(2c)$，得
+$$
+ \sup_m\Pr(N_c=m)\sim\frac{\sqrt{\pi/2}}{\sqrt{\log(2c)}} .
+$$
+这没有具体确定在哪个整数处出现最大单点概率。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由 $\log(1+x)=x-x^2/2+x^3/3+O(x^4)$，得
+$H(x)=x^2/2-x^3/6+O(x^4)$，常数和一次项都为零。若 $z=D^{2/3}$，$z/D=D^{-1/3}$，则 $D H(z/D)=\frac12D^{1/3}-1/6+O(D^{-1/3})$。上界的领先指数为 $-\tfrac12D^{1/3}$（前置因子二不改变首项）。对应 $a_c=z/\sqrt D=D^{1/6}\to\infty$ 且 $a_c/\sqrt D=D^{-1/3}\to0$，确属定理34.4 的中偏差范围。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+计算 $1-q(s)=(1-\lambda)/(1-\lambda+\lambda e^s)$，因此
+$$
+ \frac{q(s)(1-q(s))}{\lambda(1-\lambda)}
+   =\frac{e^s}{(1-\lambda+\lambda e^s)^2}.
+$$
+由于 $0<\lambda<1$，分母未平方前的量是 $1,e^s$ 之间的凸组合，故比值下界是 $e^s/\max(1,e^s)^2=e^{-|s|}$，上界是 $e^s/\min(1,e^s)^2=e^{|s|}$。这些界与 $\lambda$ 无关；乘各自原方差并求和得到 (34.9)。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+有 $a_c=D_c^{1/4}\to\infty$ 且 $a_c/\sqrt{D_c}=D_c^{-1/4}\to0$。因此由 (34.8)，
+$$
+ \log\Pr(N_c-S_c\ge D_c^{3/4})
+     =-\frac12D_c^{1/2}(1+o(1))
+     =-\frac{1}{2\pi}\sqrt{\log(2c)}\,(1+o(1)).
+$$
+这是对数概率的领先阶；将对数中 $o(D_c^{1/2})$ 的误差指数化，可能产生不趋于一的乘法因子，故这里未得到原概率的相对误差趋零。
+
+</div>

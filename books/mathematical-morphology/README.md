@@ -46,6 +46,8 @@
 37. [第三十七章　凸多边形的角被圆盘磨掉以后，究竟会损失多少面积](37_convex_polygon_inner_offsets_and_opening_area_law.md)
 38. [第三十八章　用有方向偏好的模板膨胀，面积的一阶变化还能给出等周不等式吗](38_planar_mixed_area_wulff_perimeter_inequality.md)
 39. [第三十九章　异向模板何时能滚遍边界，曲率的变化为何会降低带权周长](39_anisotropic_opening_radius_and_area_preserving_dissipation.md)
+40. [第四十章　等周亏损小，凸体离一个圆到底能够有多近](40_isoperimetric_deficit_fourier_and_sharp_support_distance.md)
+41. [第四十一章　等宽凸体为什么有同样周长，中心对称化又为何总能增加面积](41_constant_width_odd_harmonics_and_minkowski_symmetrization.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -68,3 +70,5 @@
 第三十六章从凸支撑函数的二阶条件证明圆盘开运算无损尺度恰为最小曲率半径；第三十七章推出凸多边形边长、内偏移和圆盘开运算的角损失系数，并区分临界尺度跳跃与外切多边形的全范围公式。
 
 第三十八章以混合面积的 Fourier 二次型证明异向 Steiner 公式、Wulff 等周不等式及等号；第三十九章求异向开运算的曲率比阈值，并建立光滑保面积异向曲率运动的周长耗散。
+
+第四十章建立支撑函数等周亏损的锐 Hausdorff 稳定界与高频反例；第四十一章研究等宽体的奇谐波、Barbier 周长和 Minkowski 中心对称化精确面积收益。

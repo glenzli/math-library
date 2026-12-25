@@ -44,6 +44,9 @@
 36. [第三十六章　随机天空图上的等值线平均有多长，能否仅从角谱算出来](36_bandlimited_spherical_gaussian_level_length_rice_crofton.md)
 37. [第三十七章　超过一个温度阈值的球面面积，除了平均值还能求出哪些涨落](37_spherical_excursion_area_hermite_covariance_and_parity.md)
 
+38. [第三十八章　同一张球面随机图在不同阈值上的面积变化，哪些部分是共同的](38_spherical_excursion_area_cross_threshold_covariance_and_parity.md)
+39. [第三十九章　单一球谐角阶的幅度波动与超阈面积，怎样从同一个随机能量中分离](39_single_degree_spherical_area_energy_conditioning.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +78,5 @@
 第三十四章由无限各向同性 Gaussian 球谐角谱构造有限方差场并求小角增量幂律与临界对数；第三十五章判别几乎必然 Sobolev 阈值、Hölder 连续修改和均方方向导数。
 
 第三十六章对有限球谐 Gaussian 随机场证明正则等值集、大圆穿越与 Crofton 期望长度；第三十七章求超阈面积的 Hermite 方差级数、低阶角谱项、零阈反正弦公式与纯奇角阶半面积约束。
+
+第三十八章计算球面随机面积的跨阈值协方差、按奇偶 Hermite 阶分解并恢复积分矩；第三十九章固定单角阶能量求超阈面积条件均值、径向正交投影和固定能量归一化。

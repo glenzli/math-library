@@ -52,6 +52,8 @@
 43. [第四十三章　为什么二维高斯自由场的高度涨落只按对数增长](43_gaussian_free_field_torus_dimension_and_logarithmic_variance.md)
 44. [第四十四章　将离散自旋换成一个大球面，平均场相变还会存在吗](44_mean_field_spherical_spin_pressure_and_symmetry_breaking.md)
 45. [第四十五章　平均场球面模型在临界点为何出现四次涨落而不是普通正态](45_spherical_spin_critical_window_and_fluctuation_scales.md)
+46. [第四十六章　固定边界的高斯自由场，为什么能够把区域内部的涨落和外部条件分开](46_dirichlet_gaussian_free_field_domain_markov_and_monotonicity.md)
+47. [第四十七章　随机游走的访问次数为什么就是 Green 核，消去隐藏顶点又怎样改变边界场](47_killed_walk_green_function_and_gaussian_boundary_schur_reduction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -88,3 +90,5 @@
 第四十二章建立有限图高斯自由场与图 Laplace 逆的协方差、单位流变分及有效电阻；第四十三章在周期格点求一维线性、二维对数与高维有限的涨落，并计算最近邻差值和质量截断。
 
 第四十四章从高维球面投影密度证明平均场球面模型的压力与磁化选择；第四十五章分析高温正态波动、临界四次窗口、低温条件峰和易感量三种有限尺寸标度。
+
+第四十六章对固定边界离散 Gaussian 自由场证明调和分解、域 Markov 性质和协方差矩阵单调；第四十七章给吸收随机游走的 Green 占用表示、边界命中调和函数及 Schur 约化的有效二次能量。

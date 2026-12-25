@@ -41,6 +41,8 @@
 31. [改一颗质点的质量，和把它拴住，为什么是两种低温热导](31_mass_defect_pin_scattering_and_low_temperature_crossover.md)
 32. [第三十二章　晶格的振动矩阵为何还会计数所有生成树](32_periodic_lattice_laplacian_and_spanning_tree_entropy.md)
 33. [第三十三章　二维晶格生成树的对数权重为什么出现 Catalan 常数](33_anisotropic_tree_entropy_catalan_and_edge_count_fluctuations.md)
+34. [第三十四章　格点 Laplace 的质量项怎样把生成树问题变成有根森林的统计](34_matrix_forest_determinant_and_root_indicator_statistics.md)
+35. [第三十五章　周期格点的有根森林中，小质量参数使根越来越少，其速度为何依赖空间维数](35_periodic_rooted_forest_density_and_small_mass_dimension.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -63,3 +65,5 @@
 第三十章从方向计数推导弹道声子热导量子及带边激活；第三十一章精确解单点质量缺陷与钉扎，比较低温线性、立方和联合标度。
 
 第三十二章证明加权矩阵树公式、周期方格谱乘积与对数奇点可控的生成树熵极限；第三十三章显式计算异向权熵和 Catalan 常数，并由 Bernoulli 生成函数推导水平边数均值/方差及中心极限。
+
+第三十四章从 Cauchy–Binet 证明图 Laplace 有根森林行列式、根数 Bernoulli 谱及根指标行列式边际；第三十五章求周期格点根密度、方差密度小质量维数律和固定质量中心极限。

@@ -2085,3 +2085,81 @@ $p_0=(1/2,1/2)$，$p_\alpha=(3/4,1/4)$。故 $D(p_0\mid p_\alpha)=\frac12\log(2/
 等长度分区每段 $d_j=L/N$，但 $d_j=\int_{t_{j-1}}^{t_j}\sqrt V\,ds\ge\sqrt{v_-}h_j$，故 $h_j\le L/(N\sqrt{v_-})$。由 (42.7)，单步误差至多 $C h_j d_j^2$，求和不超过 $C[L/(N\sqrt{v_-})]\cdot N(L/N)^2=C L^3/(\sqrt{v_-}N^2)$，即 $O(N^{-2})$。
 
 </div>
+
+
+## 第43章　等热力学长度方案的下一阶误差，为什么只在两端留下一个对数比
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由 $V=g^2,V'=2gg'$，有 $D=g^2h^2/2+(gg'/3)h^3+O(h^4)$；而 $d^2/2=g^2h^2/2+(gg'/2)h^3+O(h^4)$。相减得到 $D-d^2/2=-(gg'/6)h^3+O(h^4)$。因 $h^3=d^3/g^3+O(d^4)$，系数为 $-g'/(6g^2)=-V'/(12V^{3/2})$。在坐标 $u=\ell(\beta)$ 下 $du/d\beta=\sqrt V$，所以 $\frac d{du}\log V(\ell^{-1}(u))=V'/V^{3/2}$，如题所示。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+这里 $K=2,B-A=2$，由 (43.2) 有 $|\log(h_{j+1}/h_j)|\le2h_j$。任意两项沿相邻步相乘得到 $|\log(h_i/h_j)|\le2\sum h_j=4$，故任意两步之比都在 $[e^{-4},e^4]$。平均步长为 $2/N$，由最大最小步长比界得每一步
+$$
+  \frac{2e^{-4}}{N}\le h_j\le\frac{2e^4}{N}.
+$$
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+记 $l=L/N$，直接展开 $\sum_j(l+\epsilon_j)^2=Nl^2+2l\sum_j\epsilon_j+\sum_j\epsilon_j^2=L^2/N+\sum_j\epsilon_j^2$。后项介于 $0,C^2/N^3$。另外
+$$
+ |d_j^3-l^2d_j|=|d_j||\epsilon_j||d_j+l|\le
+ |d_j|\frac{C}{N^2}\left(\frac{2L}{N}+\frac C{N^2}\right).
+$$
+对长度步长有 $d_j\ge0$ 且 $\sum_jd_j=L$，故和不超过 $2CL^2/N^3+C^2L/N^4$，为 $O(N^{-3})$。若只按题中的代数条件，不预先使用 $d_j>0$，也可由 $\sum|d_j|\le L+C/N$ 得同样阶。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+高能态概率为 $z(\beta)=1/(1+e^\beta)$，所以 $V=z(1-z)=e^\beta/(1+e^\beta)^2$。对 $\beta>0$，$z<1/2$ 且 $z'=-z(1-z)<0$，因此 $V'=(1-2z)z'<0$。所以 $V(B)<V(A)$，$\log(V(B)/V(A))<0$，(43.7) 的二阶修正为正（在领先项之上）。反向热化交换两个端点，长度仍相同、对数比反号，二阶修正为负。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+若 $V(A)=V(B)>0$，对数修正为零，故 $m_N=L^2/(2N)+O(N^{-3})$，等长度分区具有同样的渐近式。命题43.3还给最优分区的每个 $d_j=L/N+O(N^{-2})$，相邻步差 $O(N^{-3})$。端点相等只是一个边界条件，不能使整个区间的 $V$ 必为常数；内部变化仍会进入更高阶项和驻点条件。所证是误差阶而非有限 $N$ 的严格等长度最优性。
+
+</div>
+
+## 第44章　两个 Gibbs 平衡态之间的长度，在所有概率分布中是否已经最短
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+根向量分别为 $(2,1)/\sqrt5,(1,2)/\sqrt5$，其内积为 $4/5$，所以 Fisher 距离为 $2\arccos(4/5)$。在 $t=1/2$，(44.4) 两系数相同，根向量正比于 $(3,3)$；单位长度确定其为 $(1,1)/\sqrt2$，故中点概率为 $(1/2,1/2)$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+因 $Z'/Z=-\sum_i E_i p_\beta(i)=-U(\beta)$，对 $p_\beta(i)=e^{-\beta E_i}/Z$ 求导给 $\partial_\beta p_\beta(i)=(-E_i+U)p_\beta(i)$。代入 Fisher 线元平方并化简得到 $\sum_i(E_i-U)^2p_\beta(i)=V(\beta)$。又
+$$
+ \sum_i\sqrt{p_A(i)p_B(i)}
+ =\frac{\sum_i e^{-(A+B)E_i/2}}{\sqrt{Z(A)Z(B)}}
+ =\frac{Z((A+B)/2)}{\sqrt{Z(A)Z(B)}}.
+$$
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+高能级总概率 $z(\beta)=3e^{-2\beta}/(1+3e^{-2\beta})$。在 $A$ 时 $e^{-2A}=1/3$，故 $z(A)=1/2$；在 $B$ 时 $e^{-2B}=1/9$，故 $z(B)=1/4$。由 (44.8)，$L=2(\arcsin(1/\sqrt2)-\arcsin(1/2))=2(\pi/4-\pi/6)=\pi/6$。这也等于所有严格正概率路径的最短 Fisher 长度。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+若有非零系数 $c_0,c_1,c_2$ 使对整段温度 $c_0u_0+c_1u_1+c_2u_2=0$，乘 $\sqrt{Z(\beta)}$ 得 $c_0+c_1e^{-\beta/2}+c_2e^{-\beta}=0$。令 $y=e^{-\beta/2}$，则二次多项式 $c_0+c_1y+c_2y^2$ 在非退化区间 $[e^{-B/2},e^{-A/2}]$ 恒为零，所有系数必为零，矛盾。于是 Gibbs 轨迹不在一个过球心的二维平面，不能是短大圆弧，由定理44.1 的等号刻画，(44.7) 必严格不等。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+令总高能态概率为 $z$，四微观态概率为 $((1-z)/2,(1-z)/2,z/2,z/2)$。根向量恰写成 $\sqrt{1-z}\,u_0+\sqrt z\,u_1$，其中 $u_0=(1,1,0,0)/\sqrt2,u_1=(0,0,1,1)/\sqrt2$ 正交归一。故两端内积与二维分组向量 $(\sqrt{1-z},\sqrt z)$ 的内积相同；路径导数在这组正交基中的欧氏长度也相同，由 (44.2) Fisher 长度保持。等号判据数的是不同能值，即有效根坐标空间中指数函数的不同指数数目，而不是概率向量的总坐标数。
+
+</div>

@@ -744,6 +744,76 @@
       "title": "第一百四十六章 多面体临界锥投影与约束极小点的方向灵敏度"
     },
     {
+      "id": "strongly-monotone-vi-normal-map-conditioning",
+      "file": "147_strongly_monotone_vi_normal_map_conditioning.md",
+      "title": "第一百四十七章 强单调变分不等式的法映射与残差条件数"
+    },
+    {
+      "id": "polyhedral-normal-map-newton-finite-termination",
+      "file": "148_polyhedral_normal_map_newton_finite_termination.md",
+      "title": "第一百四十八章 多面体法映射的 Newton 法：片区误判与有限终止"
+    },
+    {
+      "id": "nonsymmetric-vi-critical-cone-sensitivity",
+      "file": "149_nonsymmetric_vi_critical_cone_sensitivity.md",
+      "title": "第一百四十九章 非对称变分不等式的临界锥灵敏度"
+    },
+    {
+      "id": "affine-vi-piecewise-affine-parameter-path",
+      "file": "150_affine_vi_piecewise_affine_parameter_path.md",
+      "title": "第一百五十章 沿右端路径跟踪仿射变分不等式"
+    },
+    {
+      "id": "certified-polyhedral-vi-event-brackets",
+      "file": "151_certified_polyhedral_vi_event_brackets.md",
+      "title": "第一百五十一章 用线性求解残差括住片区事件"
+    },
+    {
+      "id": "certified-vi-path-interpolation-and-sampling",
+      "file": "152_certified_vi_path_interpolation_and_sampling.md",
+      "title": "第一百五十二章 整条变分不等式轨迹的插值误差证书"
+    },
+    {
+      "id": "smooth-orthant-complementarity-central-path",
+      "file": "153_smooth_orthant_complementarity_central_path.md",
+      "title": "第一百五十三章 把正部函数的折点变成光滑互补路径"
+    },
+    {
+      "id": "smoothing-newton-parameter-continuation",
+      "file": "154_smoothing_newton_parameter_continuation.md",
+      "title": "第一百五十四章 随平滑尺度缩小的 Newton 续算"
+    },
+    {
+      "id": "square-root-balancing-normal-map-newton-systems",
+      "file": "155_square_root_balancing_normal_map_newton_systems.md",
+      "title": "第一百五十五章 用平方根平衡法映射的 Newton 线性系统"
+    },
+    {
+      "id": "balanced-normal-map-gmres-residual-certification",
+      "file": "156_balanced_normal_map_gmres_residual_certification.md",
+      "title": "第一百五十六章 平衡后怎样认证 Krylov 内层的精度"
+    },
+    {
+      "id": "barrier-normal-map-scaling-and-residual",
+      "file": "157_barrier_normal_map_scaling_and_residual.md",
+      "title": "第一百五十七章 障碍方程、法映射与同一个 Newton 方向"
+    },
+    {
+      "id": "positive-primal-dual-newton-fixed-barrier",
+      "file": "158_positive_primal_dual_newton_fixed_barrier.md",
+      "title": "第一百五十八章 保持正性的原始–对偶 Newton 校正"
+    },
+    {
+      "id": "primal-dual-short-step-central-neighborhood",
+      "file": "159_primal_dual_short_step_central_neighborhood.md",
+      "title": "第一百五十九章 每降一次乘积目标，只做一个短步校正"
+    },
+    {
+      "id": "inexact-short-step-scaled-forcing",
+      "file": "160_inexact_short_step_scaled_forcing.md",
+      "title": "第一百六十章 短步续算中，线性系统只需解到哪一位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

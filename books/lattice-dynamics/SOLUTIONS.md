@@ -1650,3 +1650,67 @@ $$
 由 (33.8)（$t=1$）及 Slutsky 定理即得。
 
 </div>
+
+## 第34章　格点 Laplace 的质量项怎样把生成树问题变成有根森林的统计
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+单位权三点路径的生成树恰是两条边全选，只有一个分量，三种根选择，权总 $3t$。选恰一条边有两种边选择，每种分量大小为二与一、根选择数二，权总 $4t^2$。空边集每点独立为根，权 $t^3$。故配分为 $t^3+4t^2+3t=t(t+1)(t+3)$。该路径 Laplace 的特征值为 $0,1,3$（例如由常向量、$(1,0,-1)$、$(1,-2,1)$ 三特征向量核对），谱的行列式即同一式。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 (34.4)，$p_0=1$，所有其他 $p_j=t/(t+\lambda_j)\to0$。所以根数一的概率为 $\prod_{j\ge1}(1-p_j)\to1$（有限乘积）。给定根数一，森林是一棵生成树；对每棵无根树，全部根选择的权为 $nt\prod_{e\in F}w_e$。约去相同因子 $nt$，故无根生成树的条件概率为其边权乘积除以所有树边权乘积之和 $\tau(G)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+对每个谱项 $t/(t+\lambda)$ 求导为 $\lambda/(t+\lambda)^2$，乘 $t$，求和恰为 (34.5) 的方差。若 $n\ge2$ 且图连通，至少有一个正特征值，故该方差及导数严格正，平均根数严格增加。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$\mathbb P(I_y=1\mid I_x=1)-\mathbb P(I_y=1)=\operatorname{Cov}(I_x,I_y)/\mathbb P(I_x=1)$。由 (34.7) 分子等于 $-t_xt_y(A^{-1})_{xy}^2\le0$，分母正，故结论成立。等号当且仅当 $(A^{-1})_{xy}=0$（因 $t_x,t_y>0$）。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+两点的根边际概率均为 $(wt+t^2)/(2wt+t^2)=(w+t)/(2w+t)$，联合为根概率 $t^2/(2wt+t^2)=t/(2w+t)$。协方差 $t/(t+2w)-(t+w)^2/(t+2w)^2=-w^2/(t+2w)^2$。各指标方差为 $w(t+w)/(t+2w)^2$，故根数方差为 $2w(t+w)/(t+2w)^2-2w^2/(t+2w)^2=2wt/(t+2w)^2$。由谱特征值 $0,2w$ 代 (34.5)，恰得同式。
+
+</div>
+
+## 第35章　周期格点的有根森林中，小质量参数使根越来越少，其速度为何依赖空间维数
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由 $\Lambda(\theta)=4\sin^2(\theta/2)$，利用偶性及 $u=\tan(\theta/2)$，积分变为 $(2t/\pi)\int_0^\infty[t+(t+4)u^2]^{-1}du$，再缩放 $u=\sqrt{t/(t+4)}\,v$，结果是 $\sqrt{t/(t+4)}$。$t\downarrow0$ 时领先项 $\sqrt t/2$，与 (35.5) 相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$t/(t+\Lambda)>0$，除零点外又严格小于一，且积分用概率归一测度，故 $0<\rho_d<1$。方差被积函数为 $p(1-p)$，其中 $p=t/(t+\Lambda)$；它非负不超过 $1/4$ 且几乎处处严格正，所以 $0<\sigma_d^2\le1/4$。由 (35.4)，$\rho_d'=\sigma_d^2/t>0$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+二维球内归一化积分为 $\frac{2\pi}{(2\pi)^2}\int_0^\epsilon tr/(t+r^2)\,dr$。原函数是 $\frac t2\log(t+r^2)$，故结果 $t/(4\pi)\log[(t+\epsilon^2)/t]$。因 $\epsilon>0$ 固定，$\log(t+\epsilon^2)$ 有界，主项是 $(t/(4\pi))\log(1/t)$，系数为 $1/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由 (35.5)，一维比值 $\sigma_1^2/\rho_1=2/(t+4)$，小 $t$ 极限 $1/2$。二维由 (35.6)、(35.9) 共有领先项 $t\log(1/t)/(4\pi)$，比值趋一。$d\ge3$ 由 (35.7)、(35.9) 共有严格正的 $tg_d$，比值亦趋一。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+固定有限周期格点的 Laplace 仅零波数本征值为零。由 (35.2)，该项恒为一，其他有限个正本征值的 $t/(t+\lambda_k)$ 均趋零。因此密度趋 $1/N^d$。若先让 $N\to\infty$，零本征值单点的归一贡献趋零，谱求和改为含任意靠近零的频率的积分；一维积分在小 $t$ 下为 $\sqrt t/2$。两个结果分别描述有限盒最低根对应的贡献与大盒连续低频结构，不能将固定 $N$ 的结果直接视为联合极限的统一公式。
+
+</div>

@@ -45,6 +45,8 @@
 36. [第三十六章　小振幅振子的频率怎样从势能的高阶项里冒出来](36_nonlinear_frequency_shift_and_action_coefficients.md)
 37. [第三十七章　匀速角变量上求一个原函数，为什么有时会被小除数阻挡](37_torus_cohomological_equation_small_divisors.md)
 38. [第三十八章　Hamilton 扰动的一阶平均怎样在保持正则结构的条件下进行](38_hamiltonian_first_order_averaging_and_resonant_remainder.md)
+39. [第三十九章　平衡点附近如何把 Hamilton 多项式整理到四次正规形](39_polynomial_birkhoff_normal_form_through_fourth_order.md)
+40. [第四十章　两个振子的频率一样时，为什么四次共振形可约化到一个球面上](40_one_to_one_hamiltonian_resonance_and_reduced_poisson_sphere.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -69,3 +71,5 @@
 第三十五章从一维周期积分的 Abel 反演恢复势阱宽度，构造非对称全局等时剪切；第三十六章从逆坐标奇偶性计算非线性首阶频移、精确等时的判据与作用量中的非线性修正。
 
 第三十七章研究环面共轭方程、Diophantine小除数的正则性损失与Liouville反例；第三十八章用有限Fourier共轭方程构造Hamilton一阶正则平均、共振余项及动作量误差界。
+
+第三十九章建立 Cartesian 复正则坐标的有限四阶 Birkhoff 正规形及三次势贡献；第四十章以一比一共振共同相位约化为 Poisson 球面，求二次球面模型的主轴平衡和精确模态交换。

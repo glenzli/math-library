@@ -229,6 +229,16 @@
       "title": "第四十三章　体积变形越来越昂贵，周期弹性极限中的压力从哪里出来"
     },
     {
+      "id": "hilbert-quadratic-constraint-penalty-and-pressure-schur",
+      "file": "44_hilbert_quadratic_constraint_penalty_and_pressure_schur.md",
+      "title": "第四十四章　从体积惩罚走向精确约束时，怎样在一般 Hilbert 空间内理解压力与能量误差"
+    },
+    {
+      "id": "variable-shear-periodic-incompressible-elasticity-schur-bounds",
+      "file": "45_variable_shear_periodic_incompressible_elasticity_schur_bounds.md",
+      "title": "第四十五章　剪切模量随位置变化后，不可压缩弹性的压力误差仍能控制到一阶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

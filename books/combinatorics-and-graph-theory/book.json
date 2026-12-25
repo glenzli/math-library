@@ -1564,6 +1564,146 @@
       "file": "308_weighted_matroid_partition_fpras_and_truncation.md"
     },
     {
+      "id": "matroid-chow-ring-and-rank-three-hodge-index",
+      "title": "第三百零九章　拟阵 Chow 环与秩三 Hodge 指标：怎样把闭包格的 incidence 关系变成可计算的交数？",
+      "file": "309_matroid_chow_ring_and_rank_three_hodge_index.md"
+    },
+    {
+      "id": "characteristic-coefficients-and-matroid-intersection-degrees",
+      "title": "第三百一十章　拟阵特征多项式与交数：秩三的显式 Hodge 指标怎样推出系数对数凹性？",
+      "file": "310_characteristic_coefficients_and_matroid_intersection_degrees.md"
+    },
+    {
+      "id": "matroid-broken-circuits-and-whitney-involution",
+      "title": "第三百一十一章　拟阵无破圈计数与 Whitney 对消：特征多项式的交替符号为什么来自真实子集数？",
+      "file": "311_matroid_broken_circuits_and_whitney_involution.md"
+    },
+    {
+      "id": "broken-circuit-complex-shelling-and-h-vector",
+      "title": "第三百一十二章　无破圈复形的纯性、词典序 shelling 与 h 向量：为什么特征多项式的计数结构可以分批构造？",
+      "file": "312_broken_circuit_complex_shelling_and_h_vector.md"
+    },
+    {
+      "id": "matroid-basis-activities-and-tutte-expansion",
+      "title": "第三百一十三章　拟阵基的内外活动性与 Tutte 展开：为什么符号看似复杂的秩求和有非负整数系数？",
+      "file": "313_matroid_basis_activities_and_tutte_expansion.md"
+    },
+    {
+      "id": "tutte-activity-intervals-and-nbc-h-vector",
+      "title": "第三百一十四章　Tutte 活动区间分割与 NBC 的 h 向量：怎样将全部地面子集唯一归属于各个基？",
+      "file": "314_tutte_activity_intervals_and_nbc_h_vector.md"
+    },
+    {
+      "id": "hyperplane-arrangements-and-finite-field-method",
+      "title": "第三百一十五章　超平面配置、交叉偏序与有限域方法：怎样把几何上的避障计数写成一个多项式？",
+      "file": "315_hyperplane_arrangements_and_finite_field_method.md"
+    },
+    {
+      "id": "zaslavsky-chambers-and-bounded-regions",
+      "title": "第三百一十六章　Zaslavsky 区域数定理与有界区域：实空间的几何分割如何由特征多项式在正负一处给出？",
+      "file": "316_zaslavsky_chambers_and_bounded_regions.md"
+    },
+    {
+      "id": "zonotopes-and-hyperplane-face-fans",
+      "title": "第三百一十七章　带状多胞体与超平面配置的面对应：中心配置的符号区域怎样变成一个凸多胞体的顶点和面？",
+      "file": "317_zonotopes_and_hyperplane_face_fans.md"
+    },
+    {
+      "id": "zonotope-volume-and-spanning-trees",
+      "title": "第三百一十八章　带状多胞体体积的行列式展开：为什么图带状多胞体的归一化体积恰数生成树？",
+      "file": "318_zonotope_volume_and_spanning_trees.md"
+    },
+    {
+      "id": "shi-arrangement-and-parking-functions",
+      "title": "第三百一十九章　Shi 配置与停车函数：为什么一个仿射超平面配置的区域数是带根树式的幂次？",
+      "file": "319_shi_arrangement_and_parking_functions.md"
+    },
+    {
+      "id": "catalan-arrangement-and-dyck-path-counts",
+      "title": "第三百二十章　Catalan 配置、Fuss–Catalan 数与圆周间隔：为什么对称的单位差禁区产生格路型的计数？",
+      "file": "320_catalan_arrangement_and_dyck_path_counts.md"
+    },
+    {
+      "id": "extended-shi-arrangements-and-worpitzky-identity",
+      "title": "第三百二十一章　扩展 Shi 配置的下降统计与 Worpitzky 恒等式：相差一个偏移边界，为什么产生一个整数幂？",
+      "file": "321_extended_shi_arrangements_and_worpitzky_identity.md"
+    },
+    {
+      "id": "generalized-parking-functions-and-cyclic-allocation",
+      "title": "第三百二十二章　广义停车函数与圆形多位分配：当每个请求需要多个位置时，怎样仍然得到整数幂的计数？",
+      "file": "322_generalized_parking_functions_and_cyclic_allocation.md"
+    },
+    {
+      "id": "orlik-solomon-algebra-and-nbc-flag-basis",
+      "title": "第三百二十三章　Orlik–Solomon 代数与无破圈基：为什么拟阵的回路关系在外代数中恰留下 NBC 单项式？",
+      "file": "323_orlik_solomon_algebra_and_nbc_flag_basis.md"
+    },
+    {
+      "id": "complex-arrangement-logarithmic-forms-and-cohomology",
+      "title": "第三百二十四章　复超平面配置的对数形式与 Orlik–Solomon 上同调：拟阵回路的外代数关系如何成为真实的几何周期？",
+      "file": "324_complex_arrangement_logarithmic_forms_and_cohomology.md"
+    },
+    {
+      "id": "orlik-solomon-deletion-contraction-exact-sequence",
+      "title": "第三百二十五章　Orlik–Solomon 代数的删除、收缩正合序列：Tutte 递推怎样提升为分次模的结构关系？",
+      "file": "325_orlik_solomon_deletion_contraction_exact_sequence.md"
+    },
+    {
+      "id": "reduced-orlik-solomon-and-affine-coning",
+      "title": "第三百二十六章　约化 Orlik–Solomon 代数、射影补集与仿射锥化：怎样把共同的一维对数方向精确分离？",
+      "file": "326_reduced_orlik_solomon_and_affine_coning.md"
+    },
+    {
+      "id": "hall-inner-product-and-skew-schur-functions",
+      "title": "第三百二十七章　Hall 内积、幂和基与斜 Schur 函数：乘积中的系数为何等于一块斜形表的展开系数？",
+      "file": "327_hall_inner_product_and_skew_schur_functions.md"
+    },
+    {
+      "id": "murnaghan-nakayama-border-strip-rule",
+      "title": "第三百二十八章　Murnaghan–Nakayama 边带规则：为何 Schur 函数乘一个幂和只需要移动一行交替行列式？",
+      "file": "328_murnaghan_nakayama_border_strip_rule.md"
+    },
+    {
+      "id": "skew-tableau-signature-and-crystal-operators",
+      "title": "第三百二十九章　斜半标准表的签名匹配与晶体升降算子：怎样局部修改一个字母而保持所有行列约束？",
+      "file": "329_skew_tableau_signature_and_crystal_operators.md"
+    },
+    {
+      "id": "littlewood-richardson-rule-by-last-wall-reflection",
+      "title": "第三百三十章　Littlewood–Richardson 规则的最后触壁反射：怎样从交替行列式中对消所有非格词表？",
+      "file": "330_littlewood_richardson_rule_by_last_wall_reflection.md"
+    },
+    {
+      "id": "frobenius-characteristic-and-induction-product",
+      "title": "第三百三十一章　Frobenius 特征映射与诱导乘法：为什么对称函数的幂和内积恰是对称群类函数的内积？",
+      "file": "331_frobenius_characteristic_and_induction_product.md"
+    },
+    {
+      "id": "schur-characters-young-rule-and-branching",
+      "title": "第三百三十二章　Schur 特征标、Young 规则与分支：怎样仅从对称函数恒等式识别对称群的全部不可约表示？",
+      "file": "332_schur_characters_young_rule_and_branching.md"
+    },
+    {
+      "id": "kronecker-coefficients-and-standard-representation",
+      "title": "第三百三十三章　Kronecker 系数、符号扭转与标准表示乘积：同一个对称群的张量积分解，为什么对应对称函数的另一种乘法？",
+      "file": "333_kronecker_coefficients_and_standard_representation.md"
+    },
+    {
+      "id": "schur-weyl-duality-and-tensor-powers",
+      "title": "第三百三十四章　Schur–Weyl 对偶与张量幂：为什么 Schur 多项式同时描述对称群和一般线性群的共同分解？",
+      "file": "334_schur_weyl_duality_and_tensor_powers.md"
+    },
+    {
+      "id": "principal-specialization-and-q-hook-content",
+      "title": "第三百三十五章　Schur 函数的主特化与 q-钩含量公式：怎样同时记录半标准表的格数权重而不逐张枚举？",
+      "file": "335_principal_specialization_and_q_hook_content.md"
+    },
+    {
+      "id": "standard-tableau-major-index-and-q-hook-formula",
+      "title": "第三百三十六章　标准 Young 表主指标的 q-钩长公式：怎样从半标准表的无限特化恢复排列式下降统计？",
+      "file": "336_standard_tableau_major_index_and_q_hook_formula.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

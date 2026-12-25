@@ -2102,3 +2102,98 @@ $u_\infty=(0,\sin x/\mu)$，$u_\lambda=(\cos x/(\lambda+2\mu),\sin x/\mu)$。$f_
 由 (43.5)，$\|\operatorname{div}u_\lambda\|_2^2=\|f_L\|_{\dot H^{-1}}^2/(\lambda+2\mu)^2$。乘 $\lambda$ 后趋零；这相当于体积惩罚能量（差常因子 $1/2$）趋零。乘 $\lambda^2$ 后趋 $\|f_L\|_{\dot H^{-1}}^2=\|p_\infty\|_2^2$，这是惩罚压力的平方范数极限；当 $f_L\ne0$ 时，有限压力效应可保持非零，虽对应的惩罚能量趋零，两者量纲和定义不同。
 
 </div>
+
+
+## 第44章　从体积惩罚走向精确约束时，怎样在一般 Hilbert 空间内理解压力与能量误差
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$B^*p=(p,0)$，故 $S=BA^{-1}B^*=1/2$，$g=BA^{-1}f=1/2$。由 (44.6)，
+$$
+ p_\infty=-1,\quad u_\infty=(0,2/3),\qquad
+ p_\lambda=-\frac{\lambda}{\lambda+2},\quad
+ u_\lambda=\left(\frac1{\lambda+2},\frac23\right).
+$$
+核对 $p_\lambda=-\lambda Bu_\lambda$，与上述值一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+记 $w=A^{-1}B^*q$，则 $\langle q,Bv\rangle_Q=a(w,v)$。在 $a$ 内积中使用 Cauchy，$|a(w,v)|^2/a(v,v)\le a(w,w)=\langle Sq,q\rangle_Q$，取 $v=w$ 达等号（若 $w=0$ 两边都是零）。若 $\|R\|\le1$，取 $v=Rq$ 给商的下界至少 $\|q\|_Q^4/(\mu_+\|q\|_Q^2)=\|q\|_Q^2/\mu_+$，可取 $s_-=1/\mu_+$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+由 (44.8)，
+$$
+ \|p_{10}-p_\infty\|_Q\le\frac2{1+10/4}=\frac47,
+ \qquad \|Bu_{10}\|_Q\le\frac2{10}=\frac15.
+$$
+若 $p_\infty\ne0$，由 (44.9) 可知 $\lambda(p_\lambda-p_\infty)\to-S^{-1}p_\infty\ne0$ 且 $\lambda Bu_\lambda\to-p_\infty\ne0$，故两误差在强范数中确为一阶，不能普遍改善为 $o(\lambda^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$S(S+\lambda^{-1}I)^{-1}=(2/(2+\lambda^{-1}))I$。所以 (44.10) 给
+$$
+ m_\infty-m_\lambda=\frac{\|p_\infty\|_Q^2}{2(\lambda+1/2)}
+   =\frac{\|p_\infty\|_Q^2}{2\lambda}
+     -\frac{\|p_\infty\|_Q^2}{4\lambda^2}+O(\lambda^{-3}).
+$$
+由于 $S^{-1}=\tfrac12I$，(44.11) 的第二项正是 $-\|p_\infty\|^2/(4\lambda^2)$，一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+若 $g=0$，由 (44.6) 有 $p_\infty=p_\lambda=0$，因此 $u_\lambda=u_\infty=A^{-1}f$，且该向量满足 $B A^{-1}f=g=0$。它本来就是无约束二次能量的唯一最小点，并且可行，所以无论惩罚参数如何都不会改变它。由 (44.7) 和 (44.10) 误差、能量差都恒为零；所谓一阶误差精确是在非零乘子的条件下，不能对该退化载荷硬说存在非零一阶误差。
+
+</div>
+
+## 第45章　剪切模量随位置变化后，不可压缩弹性的压力误差仍能控制到一阶
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+$(Rq)_{-k}=-i(-k)q_{-k}/|k|^2=\overline{-ikq_k/|k|^2}$（因为 $q$ 实），故 $Rq$ 为实向量场。每个 $k\ne0$ 上 $ik\cdot(Rq)_k=q_k$，零模也为零，得 $\operatorname{div}Rq=q$。梯度范数平方由 Parseval 为
+$\sum_{k\ne0}|k|^2|k|^2|q_k|^2/|k|^4=\sum_{k\ne0}|q_k|^2=\|q\|_2^2$，故 $Rq$ 属于零均值 $H^1$ 并且等距。于是 $B R=I$ 且连续算子范数为一，恰满足 (44.2)。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+代 $\mu_{\min}=1/2,\mu_{\max}=3$，(45.6) 给 $(1/6)\|q\|_2^2\le\langle Sq,q\rangle\le\|q\|_2^2$。在 $\lambda=12$ 时，
+$$
+ \|p_\lambda-p_\infty\|_2\le\frac6{12+6}\|p_\infty\|_2
+                           =\frac13\|p_\infty\|_2 .
+$$
+该界只使用给出的系数范围，无需知道特定位置的剪切系数分布。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+常系数时 (45.6) 两端相同，即 $\langle Sq,q\rangle=(2\mu_0)^{-1}\langle q,q\rangle$ 对任意 $q$ 成立。在实 Hilbert 空间对二次型极化，得 $S=(2\mu_0)^{-1}I$。此时 (45.9) 两端也相同，故精确能量差为 $\|p_\infty\|_2^2/[2(\lambda+2\mu_0)]$，与常系数投影求逆的 (43.6) 一致，因为 $\|p_\infty\|_2=\|f_L\|_{\dot H^{-1}}$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+按定义 $\overline q_w=\int wq/\int w$，所以 $\int Sq=\int wq-\overline q_w\int w=0$，压力响应仍属于零均值空间。另有
+$$
+ \int q\,Sq=\int wq(q-\overline q_w)
+    =\int w(q-\overline q_w)^2
+       +\overline q_w\int w(q-\overline q_w)
+    =\int w(q-\overline q_w)^2 .
+$$
+因 $w>0$ 几乎处处，这一积分非负；若为零则 $q$ 几乎处处为常数，而 $q$ 零均值，故 $q=0$。因此这个层状方向上的响应严格正定。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+两半区间 $w=1/2,1/6$，故 $\overline q_w=(1/2-1/6)/(1/2+1/6)=1/2$。两个区间的 $Sq$ 值分别是 $(1/2)(1-1/2)=1/4$ 与 $(1/6)(-1-1/2)=-1/4$，即 $Sq=q/4$。对纯梯度力，精确约束解 $u_\infty=0,p_\infty=q$。由 $p_\lambda=(S+\lambda^{-1}I)^{-1}Sp_\infty$，在该方向 $p_\lambda=(\lambda/(\lambda+4))q$，故 $\operatorname{div}u_\lambda=-p_\lambda/\lambda=-q/(\lambda+4)$。其压力乘子与散度满足 (45.8) 的一般一阶界。
+
+</div>

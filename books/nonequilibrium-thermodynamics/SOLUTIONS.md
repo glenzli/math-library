@@ -1937,3 +1937,100 @@ $$
 漂移与扩散均乘以 $c$ 以后，$\Phi$ 由比值 $b/D$ 决定而不变，$\mathcal A,q_\pm,Z,p_{\mathrm s}$ 及修正子导数 $g$ 均不变。于是 (36.6) 中唯一改变的前因子是 $D$，给 $D_{\mathrm{eff}}^{\mathrm{new}}=cD_{\mathrm{eff}}$。平衡点若将附加漂移也按同样的时间重标记为 $F'=cF$，则新的平均速度关系为 $v_{\mathrm{new}}(F')=c v(F'/c)$，对 $F'$ 在零点求导正好仍为 $v'(0)$。该无量纲响应就是 $D_{\mathrm{eff}}/D$，分子分母同时乘 $c$，只依赖相对空间漂移结构，不依赖选定的微观时间速率单位。
 
 </div>
+
+
+## 第37章　周期扩散的有效方差之外，整条长时间轨迹是否也趋于 Brownian 运动
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+常漂移下 $\Phi(x)=b_0x/D$，$\mathcal A=b_0L/D\ne0$，由 (37.2) 给
+$$
+ C=\frac{\int_0^L e^{b_0y/D}h(y)dy}{D(e^{b_0L/D}-1)} .
+$$
+该值使 $w(L)=w(0)$，所以解周期。积分方程 $Dw'+b_0w=h$ 于一整周期，导数积分为零，故 $b_0\int w=\int h=0$，由于 $b_0\ne0$，得到 $\int w=0$。这里常漂移的定常密度为 $1/L$，故中心化确等于普通平均零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+此时 $\mathcal L=D\partial_x^2$，取 $\zeta(x)=-D^{-1}\cos x$，则 $D\zeta''=\cos x$ 且周期均值零。其函数范数与导数范数都是 $D^{-1}$。代入 (37.4) 得
+$$
+ \mathbb E\sup_{u\in[0,1]}
+   \left|\frac1T\int_0^{Tu}\cos X_s\,ds\right|^2
+ \le\frac{8}{D^2T^2}+\frac{16}{DT}.
+$$
+这只是统一上界，不是主修正子的精确有限时方差。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由 (37.6)，$\mathbb E M_t=0$（被积函数有界），因而 $\mathbb E(X_t-X_0)-vt=-\mathbb E[\chi(X_t)-\chi(X_0)]$，绝对值至多 $2\|\chi\|_\infty$。由 (37.7) 在 $u=1$ 的均方估计，$\mathbb E\langle M\rangle_t=2D_*t+O(\sqrt t+1)$，即 $\mathbb EM_t^2$ 同样。正确子差的平方期望有界，鞅与该差的交叉项绝对值由 Cauchy 为 $O(\sqrt t+1)$，所以中心化于 $vt$ 的平方期望为 $2D_*t+O(\sqrt t+1)$。再减去均值与 $vt$ 的差的平方（有界），得方差除以 $2t$ 的极限为 $D_*$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+常漂移时 $v=b_0$，由 (36.2) 可取 $g=1$（满足周期及平均条件），于是 $\chi'=g-1=0$，选 $\chi=0$。鞅为 $M_t=\sqrt{2D}W_t$，二次变差正好为 $2Dt$，因此 $D_*=D$。此时 $Z_T(u)=\sqrt{2D}W_{Tu}/\sqrt T$，由 Brownian 缩放性对每个 $T>0$ 即具有 $\sqrt{2D}B_u$ 的路径分布，不仅是极限。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+在连续路径空间中取值和相减都是连续映射，所以由 (37.8)，固定 $u$ 的 $Z_T(u)$ 趋 $N(0,2D_*u)$。两个增量 $Z_T(u_2)-Z_T(u_1)$、$Z_T(u_4)-Z_T(u_3)$ 联合趋于两个独立的中心正态，其方差分别为 $2D_*(u_2-u_1)$、$2D_*(u_4-u_3)$，由 Brownian 不相交时间段增量独立而来，联合极限的协方差为零。本结论是极限分布的独立性，不断言原周期过程在所有有限时间内这些增量已独立。
+
+</div>
+
+## 第38章　处于平衡的周期扩散，其有限观测时间的位移方差为什么逐渐降低
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+周期分部积分给
+$$
+ \int f(Dg''+bg')p
+ =-D\int f'g'p+\int f g'(bp-Dp')=-D\int f'g'p,
+$$
+因为平衡时 $bp=Dp'$。又取普通周期平均 $\bar f$，有 $\operatorname{Var}_p f\le p_{\max}\int(f-\bar f)^2\le (p_{\max}/p_{\min})(L/2\pi)^2\int f'^2p$。在中心化半群像上对平方范数求导，得到导数至多 $-2D(p_{\min}/p_{\max})(2\pi/L)^2\|P_t f\|_p^2$。这给范数的衰减指数 $\rho=D(p_{\min}/p_{\max})(2\pi/L)^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+对固定 $s$，反向方程使 $P_{s-r}b(X_r)$ 为鞅，得
+$b(X_s)=P_s b(X_0)+\sqrt{2D}\int_0^s(P_{s-r}b)'(X_r)dW_r$。
+与 $W_t$ 取期望，初始项为零，随机积分项由交叉 Itô 等距变为 $\sqrt{2D}\int_0^s\mathbb E(P_{s-r}b)'(X_r)dr$。在这里使用初始相位定常，期望替换为 $\int p(P_{s-r}b)'$；再由周期分部积分及零流平衡的 $p'=bp/D$，它等于 $-C(s-r)/D$，换元即得 $-\sqrt{2/D}\int_0^s C(r)dr$。缺少定常性或零流关系，都不能未经修改得到该式。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+若 $b\ne0$，由 (38.2) 的半群表示，$C(r)>0$ 对所有有限 $r$。于是 (38.7) 中的积分对任意 $t>0$ 严格正，故 $D_t$ 严格递减。由于 $C(r)=C(0)+o(1)$ 在 $r\downarrow0$ 时成立，
+$$
+ D_t=D-C(0)\int_0^t(1-r/t)dr+o(t)
+    =D-\frac{t}{2}\|b\|_p^2+o(t).
+$$
+因此非平凡漂移的初始斜率为负；此处 $D_t$ 不是无量纲归一化过程的方差本身，而是方差除以两倍观测时间。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+直接积分，
+$$
+ \int_0^t(1-r/t)c e^{-\omega r}dr=
+      \frac c\omega-\frac{c}{\omega^2 t}(1-e^{-\omega t}).
+$$
+故 $D_t=D-c/\omega+c(1-e^{-\omega t})/(\omega^2t)$，长时间形式为 $D-c/\omega+c/(\omega^2t)+O(e^{-\omega t}/t)$。这里的 $1/t$ 系数 $c/\omega^2$ 恰等于 $\int_0^\infty r C(r)dr$。若任意给定的 $c,\omega,D$ 使 $D-c/\omega<0$，该关联函数不能满足本周期扩散模型的真实关系；本题仅检验积分恒等式的代数计算，不宣称这些任意参数都对应物理扩散。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+平衡正确子由 $\mathcal L\chi=-b$ 仅确定至常数，而 (38.9) 的 $\chi=\int_0^\infty P_r b\,dr$ 具有零 $p$-平均。若用 $\widetilde\chi=\chi+c$，其平方范数为 $\|\chi\|_p^2+c^2$（因为 $\int p=1,\int\chi p=0$），不应让这一任意常数进入观测方差。正确系数为
+$$
+ \operatorname{Var}_p(\widetilde\chi)
+ =\int(\widetilde\chi-\int\widetilde\chi p)^2p=\|\chi\|_p^2 .
+$$
+若 $b=0$，周期 $\mathcal L\widetilde\chi=0$ 的解为常数，故方差为零，与自由扩散没有 $1/t$ 修正一致。
+
+</div>

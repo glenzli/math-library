@@ -40,6 +40,9 @@
 30. [第三十章　把球面凸多边形的内向法向当作顶点，为什么面积会变成周长](30_spherical_convex_polygon_polar_area_perimeter_duality.md)
 31. [第三十一章　沿球面凸区域的外法向移动时，面积和周长如何一起改变](31_spherical_convex_parallel_area_and_smooth_polar_law.md)
 
+32. [第三十二章　随机大圆穿过球面图形的次数，为什么能给出边界长度](32_spherical_crofton_arc_crossing_and_convex_perimeter.md)
+33. [第三十三章　两个球面凸多边形随机转动后相交的概率，如何由面积和周长决定](33_spherical_convex_polygon_random_rotation_kinematic_formula.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -57,3 +60,5 @@
 第二十八章把球面分区的面积导数写成活动分界组成的图 Laplace 矩阵；第二十九章求目标面积的权重灵敏度及最小分配误差的边际代价。
 
 第三十章研究开半球内球面凸多边形的极对偶与面积–周长交换；第三十一章证明光滑严格凸球面区域的唯一外法向管坐标、Steiner 外偏移面积及光滑极形公式。
+
+第三十二章由随机大圆的短弧相交概率证明 Crofton 长度与凸形对偶公式；第三十三章用均匀旋转的边对外角期望与 Gauss–Bonnet 求凸多边形相交的概率。

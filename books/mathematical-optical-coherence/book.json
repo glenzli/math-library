@@ -174,6 +174,16 @@
       "title": "第三十二章　带限积分谱的增长率，为什么精确地由本征函数的端点值决定"
     },
     {
+      "id": "sinc-fredholm-spectral-count-bernoulli-and-clt",
+      "file": "33_sinc_fredholm_spectral_count_bernoulli_and_clt.md",
+      "title": "第三十三章　sinc 积分算子的一串非整数谱权重，怎样组成一个整数计数的概率分布"
+    },
+    {
+      "id": "sinc-spectral-count-local-clt-and-moderate-deviation",
+      "file": "34_sinc_spectral_count_local_clt_and_moderate_deviation.md",
+      "title": "第三十四章　整数谱计数不仅有中心极限，单个整数的概率和较远尾部也能被定量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

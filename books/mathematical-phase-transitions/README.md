@@ -47,6 +47,9 @@
 36. [第三十六章　圆周上必须交替出现两种相，从多长开始才真的分相](36_antiperiodic_phase_field_minimizer_and_period_amplitude.md)
 37. [第三十七章　两条反周期相壁之间拉开距离，最小能量为什么趋向两条独立界面的成本](37_periodic_phase_field_energy_derivative_and_interface_limit.md)
 
+38. [第三十八章　反周期相场的最小构型如何变形，只有整体平移可以不付二阶能量代价](38_antiperiodic_phase_field_hessian_translation_kernel_and_gap.md)
+39. [第三十九章　同一条双壁构型，在允许一般周期扰动时为什么仍可能是鞍点](39_periodic_phase_field_morse_index_and_orbital_coercivity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -68,3 +71,5 @@
 第三十四章证明一维双井相场的 Gamma 界面能及质量约束的最小跳点数；第三十五章比较 Allen–Cahn 与 Cahn–Hilliard 的线性谱并求单壁平移核及谱隙。
 
 第三十六章在反周期双井相场类证明精确临界长度和周期—振幅一一对应，刻画非零最小点；第三十七章求该有限长度能量分支的精确导数、临界能量差、对数周期与双界面成本极限。
+
+第三十八章由周期导数刻画反周期单周期最小点的平移零核与固定长度谱隙；第三十九章用峰谷区间基态变换给完整周期 Hessian 一维负方向，并证明反周期平移轨道附近能量的二次强制性。

@@ -209,6 +209,16 @@
       "title": "第三十九章　异向模板何时能滚遍边界，曲率的变化为何会降低带权周长"
     },
     {
+      "id": "isoperimetric-deficit-fourier-and-sharp-support-distance",
+      "file": "40_isoperimetric_deficit_fourier_and_sharp_support_distance.md",
+      "title": "第四十章　等周亏损小，凸体离一个圆到底能够有多近"
+    },
+    {
+      "id": "constant-width-odd-harmonics-and-minkowski-symmetrization",
+      "file": "41_constant_width_odd_harmonics_and_minkowski_symmetrization.md",
+      "title": "第四十一章　等宽凸体为什么有同样周长，中心对称化又为何总能增加面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
