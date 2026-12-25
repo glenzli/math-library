@@ -1,0 +1,40 @@
+# 同调代数首批 Lean 核对
+
+来源为《同调代数》固定修订 3bb707c9eda2c58e8adda713fac856dd5270d748。本批覆盖第 4、6、7 章的选定对象，使用 Lean 4.29.1 和 Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6。[逐对象来源索引](SOURCE_INDEX.jsonl)
+
+| 章节 | 完整复用 Mathlib | 完整匹配且有新证明 | 部分匹配 | 待实现 |
+| --- | ---: | ---: | ---: | ---: |
+| 4 投射与内射分解 | 3 | 1 | 1 | 0 |
+| 6 Ext 与扩张 | 0 | 0 | 4 | 0 |
+| 7 Tor 与平坦分解 | 0 | 2 | 3 | 1 |
+| 合计 | 3 | 3 | 8 | 1 |
+
+六道进入索引的习题各附独立题解定位，其中三份题解结论已匹配，其余三份为部分匹配。覆盖单位为索引中的教材对象。
+
+[循环整数模与两项分解](IntegerResolutions.lean) 使用实际的 Mathlib 左导出函子和 Ext。任意非零模数的乘法与约化组成短正合列。两项投射分解定理给出从第一个左导出函子到映射核的同构，并计算两个方向的整数 Tor。模六乘四的循环为 $0,3$，模四乘六的循环为 $0,2$，两份导出张量结果均加法同构于 $\mathbb Z/2$。无挠情形的消失和循环模的非平坦性也由这一计算得到。第一个 Ext 的自系数结果由短正合列的连接箭头给出，另核对了整系数扩张类非零。
+
+[平坦因子的正次消失](FlatModules.lean) 在交换环的模范畴，对平坦第一因子的第二变量导出及平坦第二因子的第一变量导出，分别证明正次数 Tor 消失。证明把一个已存在的投射分解逐次张量并保持正合。
+
+## 尚待对应的原文断言
+
+定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接号与整数余类坐标、练习 6.4 的 $\mathbb Q/\mathbb Z$ 内射分解尚待形式化。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
+
+## 来源身份与验证
+
+Math Workspace 0.16.0 对固定修订的原样书册运行了隔离的 prepare 和 lean verify，识别到的原生 h-* 为零。正文用登记定位符、原标题及原字节行区间标识。习题与题解分别保留原 data-mb-exercise、data-mb-solution 和配对身份。file_sha256 计算整份原文件，sha256 计算保留行尾的闭行区间。
+
+两个 Lean 模块的目标编译都把 .olean 输出到临时目录。从固定 Git 修订重读取所有原文并核对双 SHA，再加载这两个模块和相应 Mathlib 模块重放 #check 及 #print axioms。验证涵盖索引中的声明和两个文件的全部公开声明。传递公理限于 propext、Classical.choice 与 Quot.sound。
+
+在 formalization/ 可从已有的 Mathlib 编译缓存重现模块检查。
+
+~~~sh
+homological_output=$(mktemp -d)
+homological_dependencies=$(lake env printenv LEAN_PATH)
+homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
+mkdir -p "$homological_module_dir"
+for homological_module in FlatModules IntegerResolutions; do
+  LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
+    -o "$homological_module_dir/$homological_module.olean" \
+    "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
+done
+~~~
