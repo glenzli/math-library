@@ -77,6 +77,49 @@ $$
 
 正规性的差别来自商映射的方向：群代数的商把群元素认成陪集，而函数代数的商是把定义域缩到子群，并不在 $G$ 中认同陪集。
 
+## 7.5 子代数的指标和陪集余代数
+
+任一子群 $L\le G$ 都有陪集集，只有在正规时，代表元的乘积才给陪集定义群运算。在群代数里，也可以先把属于同一个陪集的基元认成一个向量，再检查余乘和乘法各能走多远。对一般的有限维 Hopf 代数，向量空间的维数还可由子代数的维数算出。
+
+**外部输入 7.7（Nichols–Zoeller 自由定理）。** 设 $H$ 是域 $k$ 上的有限维 Hopf 代数，$K\subseteq H$ 为 Hopf 子代数。通过乘法令 $H$ 成为 $K$ 的左模或右模，两种模都自由。本节只调用右模自由性。定理的证明见 [W. D. Nichols 与 M. B. Zoeller，*A Hopf Algebra Freeness Theorem*，American Journal of Mathematics 111（1989），381–385 页](https://www.jstor.org/stable/2374514)。
+
+记 $K^+=\ker(\varepsilon_H|_K)$，它是 $K$ 的余单位的核。在 $H$ 中令 $HK^+$ 为所有 $hz$（$h\in H,\ z\in K^+$）的线性张成。
+
+**命题 7.8（指标与商余代数）。** 在外部输入 7.7 的假设下，$\dim_k K$ 整除 $\dim_k H$。子空间 $HK^+$ 是左理想，商向量空间 $Q=H/HK^+$ 有诱导的余乘、余单位与左 $H$ 作用，且
+$$
+\dim_k Q=\frac{\dim_k H}{\dim_k K}.
+$$
+记 $q:H\to Q$ 为投影，则结构由
+$$
+\Delta_Qq(h)=(q\otimes q)\Delta_H(h),\qquad
+\varepsilon_Qq(h)=\varepsilon_H(h),\qquad
+a\cdot q(h)=q(ah)
+$$
+给出。若用 Sweedler 记号写 $\Delta_H(a)=\sum a_{(1)}\otimes a_{(2)}$、$\Delta_Q(u)=\sum u_{(1)}\otimes u_{(2)}$，则左作用还满足
+$$
+\Delta_Q(a\cdot u)=\sum(a_{(1)}\cdot u_{(1)})\otimes(a_{(2)}\cdot u_{(2)}),
+\qquad
+\varepsilon_Q(a\cdot u)=\varepsilon_H(a)\varepsilon_Q(u).
+$$
+
+**证明。** 取自由右 $K$ 模的一组基 $h_1,\ldots,h_r$，则 $H=\bigoplus_i h_iK$。余单位把 $K$ 映满 $k$，因为 $\varepsilon_H(1)=1$，故 $K/K^+$ 是一维的。$K^+$ 是 $K$ 的双边理想，所以 $HK^+=\bigoplus_i h_iK^+$。每项 $h_iK/h_iK^+$ 都是一维，因而 $\dim_k H=r\dim_k K$，且 $\dim_k Q=r$。
+
+左乘保持 $HK^+$，所以 $a\cdot q(h)$ 良定义。$H$ 的结合律与单位元给出左模公理。对 $z\in K^+$，有 $\Delta_H(z)\in K\otimes K$。在分解 $K=k1\oplus K^+$ 下，该余乘的 $k1\otimes k1$ 分量为零，因为 $(\varepsilon_H\otimes\varepsilon_H)\Delta_H(z)=\varepsilon_H(z)=0$。因此
+$$
+\Delta_H(z)\in K^+\otimes K+K\otimes K^+.
+$$
+将 $\Delta_H(h)$ 左乘到这两个张量项上，得到 $\Delta_H(hz)\in HK^+\otimes H+H\otimes HK^+$。同时 $\varepsilon_H(hz)=0$。这使余乘与余单位都能取商。余结合与余单位恒等式由在任意原像上计算再施加投影得到。对 $u=q(h)$，将 $\Delta_H(ah)=\Delta_H(a)\Delta_H(h)$ 逐项投影，便得到左作用与余乘的相容式。余单位的相容式由 $\varepsilon_H$ 保持乘法得到。
+
+由第三章，有限维 $H$ 中互异的群状元线性无关，所以群 $G(H)$ 有限，且它们张成的 Hopf 子代数同构于 $kG(H)$。把它代作 $K$，便得到 $|G(H)|$ 整除 $\dim_kH$。
+
+**例题 7.9（不正规时仍有陪集余代数）。** 取 $H=kS_3$ 和 $K=kL$，其中 $L=\{1_G,(12)\}$ 是练习 7.2 的子群。求商 $H/HK^+$ 的基和余乘，检查乘法是否能沿同一个投影进入商。
+
+**解。** $K^+$ 由 $[(12)]-[1_G]$ 张成，故 $HK^+$ 由同一左陪集 $gL$ 中的基元差张成。以单个基元代表每个陪集，得到三个向量构成的商基 $q([g])$。各基元余乘后都是自己与自己的张量，余单位均为 $1$，左群作用把陪集 $gL$ 送到 $agL$。令 $s=(12)$、$b=(123)$，有 $[s]-[1_G]\in HK^+$，但
+$$
+q\bigl(([s]-[1_G])[b]\bigr)=q([sb])-q([b])\ne0,
+$$
+因为 $b^{-1}sb\notin L$，所以 $sbL\ne bL$。这说明该左理想不是右理想。若投影还要保乘法，右乘任意元素都应保持它的核，与这个计算冲突。对正规子群，定理 7.5 的群商正好给出了还保乘法的情形。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第七章)
@@ -108,5 +151,17 @@ $$
 <div data-mb-exercise="ch07-ex05">
 
 **练习 7.5。** 令 $H=k[x,y]$，令 $x,y$ 都本原。证明理想 $(xy)$ 在余单位下为零且由反极保持，却不是 Hopf 理想。说明为什么一般不能仅靠代数关系 $xy=0$ 来保留原来的本原余乘公式。
+
+</div>
+
+<div data-mb-exercise="ch07-ex06">
+
+**练习 7.6。** 设有限维 Hopf 代数 $H$ 有维数 $12$，且 $K\subseteq H$ 是四维的 Hopf 子代数。计算 $HK^+$ 与 $H/HK^+$ 的维数。问 $K$ 能否含三维 Hopf 子代数，以及 $H$ 能否含乘法阶为五的群状元。分别指出维数整除用在哪个子代数上。
+
+</div>
+
+<div data-mb-exercise="ch07-ex07">
+
+**练习 7.7。** 设 $\dim_k H=p$ 是素数，且 $H$ 有一个不同于 $1$ 的群状元。证明 $H$ 是阶为 $p$ 的循环群的群代数。说明论证中哪些步骤只用到了 Hopf 结构与维数。
 
 </div>
