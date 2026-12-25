@@ -1,8 +1,16 @@
 # 蒙特卡洛数值方法
 
-本书从具体例子进入蒙特卡洛数值方法，逐步建立定义与基本结论。
+从成对随机积分出发，比较在相同模拟预算下怎样减小误差，再进入相关抽样、稀有事件和粒子系统。贯穿全书的两种计算是估计量的期望与误差，前者检查目标是否对准，后者用不同方法量出有限预算带来的波动。
 
-当前版本为扩写中的阶段稿。
+## 先修与阅读路线
+
+第一部分可以从[非负函数的 Lebesgue 积分](https://github.com/glenzli/math-library/blob/main/books/measure-and-integration/04_nonnegative_lebesgue_integrals.md)与[方差有限时的弱大数律](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/07_weak_law_of_large_numbers.md)起步。使用比值的渐近标准误时，接着读[独立样本的中心极限与 Slutsky 法则](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/52_vector_limits_and_delta_method.md)。链抽样用到《随机过程》的[平稳分布与详细平衡](https://github.com/glenzli/math-library/blob/main/books/stochastic-processes/04_stationary_reversal_detailed_balance.md)及[可逆链的谱隙与混合](https://github.com/glenzli/math-library/blob/main/books/stochastic-processes/07_reversible_spectral_gap_and_mixing.md)。
+
+- **独立重复与方差。** 第 1–6 章处理配对、重要性权重、控制变量、分层和误差区间。读[第 2 章](02_importance_sampling_variance.md)时先区分积分与自归一化读数，第 27–36 章再把格点、先导样本和混合提议带回同样的方差问题。
+- **构造链与评估链。** 从[第 39 章](39_peskun_order_and_reversible_acceptance.md)的双向流和连续 MH 起步，用第 9、13–14 章计算依赖读数的均值误差。第 23–24 章给 HMC，第 43–46 章给从过去耦合与椭圆切片，第 47–48 章则将密度评估误差纳入链的状态。
+- **分辨率、稀有事件与时间演化。** 第 8、11–12 章在多层模型间分配预算或消除截断偏差，第 19–22 章处理尾事件和改变模型路径时的权重。第 15–18 章可与第 37–38 章并读，跟踪粒子从重抽到平滑、再到条件采样的误差来源。
+
+[MSC2020](https://msc2020.org/) 中，蒙特卡洛积分与误差控制归于 65C05，随机粒子构造及链抽样分别与 65C35、65C40 相接。
 
 ## 正文
 
@@ -92,7 +100,7 @@
 
 第三十七章将加权粒子重抽的条件误差拆成多项、残差和独立分层三种方差；第三十八章给系统重抽的次序反例、确定总变差界与一维排序条件。
 
-第三十九章用可逆链的能量与逆算子变分证明 Peskun 序；第四十章给出延迟接受的精确平衡、随机步成本换算及两状态的单位工时临界点。
+第三十九章用可逆链的能量与逆算子变分证明 Peskun 序，再由接受流量构造连续提议 MH，并给有界权重的独立提议估算初值偏差。第四十章给出延迟接受的精确平衡、随机步成本换算及两状态的单位工时临界点。
 
 第四十一章证明切线包络自适应更新下的精确拒绝抽样与弦筛选；第四十二章优化高斯右尾的移位指数包络，区分抽条件样本与估算尾概率。
 

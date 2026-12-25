@@ -125,6 +125,71 @@ $$
 
 实际取点时，每次以概率 $\delta$ 做一次均匀抽样，否则从 $r$ 抽样。对任意可测区域，它被抽中的概率就是两种抽法给出的区域概率按 $\delta$ 和 $1-\delta$ 加权之和，因此总密度是 $q_\delta$。记账时除以的是这个总密度，不是恰好选中的那一路的密度。比如给反例 2.4 的密度混入 $5/18$ 的均匀抽样后，抽到 $A$ 的概率成了 $1-(9/10)(5/18)=3/4$，两段内仍是均匀的，恰好回到例题 2.1 的抽法。上界只保证方差有限；是否比均匀抽样更省方差，仍要看实际的二阶矩。
 
+## 2.6 用同一批样本估计归一化常数
+
+前面要估计的是一个积分。若问题换成“高台上的质量占全部质量的多少”，则需要用两个积分相除，即使全部质量未知也能计算。设 $u:[0,1]\to[0,\infty)$ 是可测的未归一化密度，$0<Z=\int_0^1 u(x)\,dx<\infty$，目标概率为 $\pi(dx)=u(x)\,dx/Z$。给定实值可测函数 $g$，要求 $\int |g|u\,dx<\infty$，所求读数为 $\mu=\int g\,d\pi$。
+
+**定义 2.8（自归一化重要性抽样）。** 取覆盖 $u$ 的概率密度 $q$，从中独立同分布抽取 $X_1,X_2,\ldots$。令 $W_i=u(X_i)/q(X_i)$，并按定义 2.2 在 $q=0$ 处将权重函数填为零。记 $\overline{Wg}_n=n^{-1}\sum_{i=1}^n W_i g(X_i)$、$\bar W_n=n^{-1}\sum_{i=1}^n W_i$。当 $\bar W_n>0$ 时定义
+$$
+\widehat\mu_n=\frac{\overline{Wg}_n}{\bar W_n}
+             =\sum_{i=1}^n\frac{W_i}{\sum_{j=1}^nW_j}g(X_i).
+\tag{2.1}
+$$
+将 $u$ 乘以任意正常数不改变这个比值。覆盖在此针对整个 $u$。即使 $g$ 在某块区域为零，该区域的 $u$ 仍进入分母。若 $q$ 漏掉了 $u$ 的一部分，且 $Z_q=\int_{S_q} u\,dx>0$，同样的比值会收敛到 $\int_{S_q} gu\,dx/Z_q$，即把目标限制在 $S_q$ 后的均值。若 $Z_q=0$，每个权重都以概率一为零。
+
+即使满足覆盖条件，有限样本仍可能没抽到任何正权重点。若 $r=\mathbb P_q(W_1=0)$，则 $\mathbb P_q(\bar W_n=0)=r^n$。由 $\mathbb E_q W_1=Z>0$ 知 $r<1$。这时应报告比值未定义。为表述随机变量的极限定理，可在这个事件上临时令 $\widehat\mu_n=0$，该延拓不会影响下述极限。
+
+**定理 2.9（一致性、误差尺度与有限样本偏差）。** 在定义 2.8 下令 $Y_i=W_i(g(X_i)-\mu)$。
+
+1. $\widehat\mu_n\to\mu$ 几乎必然。若 $\mathbb E_qY_1^2<\infty$，则
+   $$
+   \sqrt n(\widehat\mu_n-\mu)\Rightarrow N(0,v),\qquad v=\frac{\mathbb E_qY_1^2}{Z^2}.
+   \tag{2.2}
+   $$
+   $v=0$ 时以原点的点质量解读右侧。
+2. 若另有 $\mathbb E_qW_1^2<\infty$，则下式在分母非零的样本上可计算，并且 $\widehat v_n\to v$ 几乎必然：
+   $$
+   \widehat v_n=\frac{n^{-1}\sum_{i=1}^n W_i^2(g(X_i)-\widehat\mu_n)^2}{\bar W_n^2}.
+   \tag{2.3}
+   $$
+   若 $v>0$，则固定样本量的渐近标准误可用 $\sqrt{\widehat v_n/n}$ 估计。
+3. 若 $W_1$ 和 $g(X_1)$ 都几乎必然有界，且在 $\bar W_n=0$ 的事件上以零补定义 $\widehat\mu_n$，则
+   $$
+   \mathbb E_q\widehat\mu_n-\mu
+   =-\frac{\mathbb E_q[W_1^2(g(X_1)-\mu)]}{n Z^2}+O(n^{-3/2}).
+   \tag{2.4}
+   $$
+
+**证明。** 由密度换算及覆盖条件，$\mathbb E_q W_1=Z$、$\mathbb E_q W_1g(X_1)=Z\mu$，两者绝对可积。使用《概率论与数理统计》[第四十六章的一阶矩强大数律](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/46_integrable_iid_strong_law_by_truncation_and_maximal_control.md)，可知 $\bar W_n\to Z$、$\overline{Wg}_n\to Z\mu$ 几乎必然，分母在几乎每条样本路径上最终保持为正。同一论证也给出失去覆盖时的截断比值。分母为正时有精确等式
+$$
+\widehat\mu_n-\mu=\frac{\bar Y_n}{\bar W_n},
+\qquad \bar Y_n=n^{-1}\sum_{i=1}^n Y_i.
+$$
+若 $\mathbb E_qY_1^2<\infty$，用独立同分布的有限方差中心极限定理处理分子，再用 Slutsky 法则将分母换为其正的概率极限 $Z$，得到（2.2）。这两项先修的精确版本见《概率论与数理统计》[推论 52.4 与命题 52.5](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/52_vector_limits_and_delta_method.md)。方差为零时每个 $Y_i$ 都以概率一为零。
+
+式（2.3）的分子展开为
+$$
+\overline{Y^2}_n-2(\widehat\mu_n-\mu)\overline{WY}_n
+         +(\widehat\mu_n-\mu)^2\overline{W^2}_n,
+$$
+其中横线表示相应同批样本的平均。由 Cauchy–Schwarz，$\mathbb E_q|W_1Y_1|\le(\mathbb E_q W_1^2\,\mathbb E_qY_1^2)^{1/2}<\infty$。因此强大数律分别适用于三个平均，后两项趋于零，分母趋于 $Z^2$，得到一致的误差尺度。
+
+对于（2.4），令 $A_n=\bar W_n-Z$。展开 $\mathbb E_q A_n^4$，只有一个指标出现四次或两个指标各出现两次才可能有非零期望。因为单项四阶矩有界，这两类项给 $\mathbb E_q A_n^4=O(n^{-2})$。故由 Markov 不等式，小分母事件 $\bar W_n<Z/2$ 的概率为 $O(n^{-2})$。在其补事件上把
+$$
+\frac{1}{\bar W_n}=\frac1Z-\frac{A_n}{Z^2}+\frac{A_n^2}{Z^2\bar W_n}
+$$
+乘以 $\bar Y_n$。估计量在定义有效时是有界读数的加权平均，零分母时填的零也有界。前两项 $\bar Y_n/Z$、$-\bar Y_n A_n/Z^2$ 同样有界。因此，把估计量和前两项的期望延及全部样本，只增添 $O(n^{-2})$ 的误差。第一项的期望为零。由于不同抽样独立且中心化，$\mathbb E_q(\bar Y_n A_n)=n^{-1}\mathbb E_q[Y_1(W_1-Z)]=n^{-1}\mathbb E_q(W_1Y_1)$。最后一项只在 $\bar W_n\ge Z/2$ 上计算，有
+$$
+\mathbb E_q|\bar Y_n A_n^2|
+\le (\mathbb E_q\bar Y_n^2)^{1/2}(\mathbb E_qA_n^4)^{1/2}
+=O(n^{-3/2}).
+$$
+第一因子是 $O(n^{-1/2})$，第二因子为 $O(n^{-1})$。代回即得（2.4）。
+
+**例题 2.10（一次读数为什么抹掉了权重）。** 用均匀提议 $q=1$，取 $A=[0,1/2)$、$u=1+2\mathbf 1_A$、$g=\mathbf 1_A$。此时 $Z=2$、$\mu=3/4$。若 $n$ 点中有 $K$ 个落在 $A$，则 $\widehat\mu_n=3K/(n+2K)$。$n=1$ 时比值只是 $g(X_1)$，均值为 $1/2$。$n=2$ 时，$K=0,1,2$ 的概率分别为 $1/4,1/2,1/4$，估计量的期望为 $5/8$。在大样本误差中，$Y_1$ 以相等概率取 $3/4,-3/4$，故 $v=9/64$。由 $\mathbb E_q(W_1Y_1)=3/4$，可见首阶偏差是 $-3/(16n)$。正态尺度由中心化的加权残差驱动，偏差的首项则来自同一次抽样里残差与权重的共同变化。
+
+[第二十一章](21_annealed_importance_weights_and_reverse_paths.md)把权重改为一条退火路径上的乘积，利用的是未归一化积分的无偏性。如果最后用这些权重来估计目标下的读数，仍然要把比值的性质单独检验。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第二章)
@@ -150,5 +215,11 @@ $$
 <div data-mb-exercise="ch02-ex04">
 
 **练习 2.4。** 设 $f:[0,1]\to\mathbb R$ 可测且绝对可积。记 $f_+(x)=\max\{f(x),0\}$、$f_-(x)=\max\{-f(x),0\}$，并设 $a=\int_0^1 f_+(x)\,dx>0$、$b=\int_0^1 f_-(x)\,dx>0$。固定正整数 $n$，在所有覆盖 $f$ 的密度中，求用 $n$ 个独立点构造的估计量的最小方差，以及达到它的全部密度。达到最小时，单次加权值有哪些可能取值？各以多大概率出现？
+
+</div>
+
+<div data-mb-exercise="ch02-ex05">
+
+**练习 2.5（没有有效样本与抽到零读数）。** 令 $A=[0,1/4)$、$B=[1/4,1/2)$，取 $u=4\mathbf 1_A+2\mathbf 1_B$ 和 $g=\mathbf 1_A$。在 $q=1$ 下求真实 $\mu$、$n$ 点比值无定义的概率、单点且比值有定义时的条件期望，以及（2.2）的 $v$。若提议改为在 $A\cup B$ 上均匀抽样，求新的 $v$，并核对为什么略去其余区域仍满足覆盖。
 
 </div>
