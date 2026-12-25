@@ -1092,6 +1092,16 @@ $$
 
 </div>
 
+<div data-mb-solution="ch18-ex06-answer" data-mb-for="ch18-ex06">
+
+**解。** 记 $a_j=2^{-j}$、$b_j=a_j+2^{-j-2}$。各区间互不相交，均取正向，故 $T$ 是对应并集上的整数重数一的整流流，且
+$$
+\mathbf M(T)=\sum_{j\ge1}(b_j-a_j)=\sum_{j\ge1}2^{-j-2}=\tfrac14.
+$$
+对光滑测试函数 $\eta$，$\partial T(\eta)=\sum_j(\eta(b_j)-\eta(a_j))$。这级数绝对收敛，因为每项绝对值至多 $\|\eta'\|_\infty(b_j-a_j)$。固定 $N$，为前 $N$ 对端点分别取互不相交的小邻域，并避开其余端点。用这些小邻域中的光滑鼓包构造 $\eta_N$，使 $\eta_N(b_j)=1$、$\eta_N(a_j)=-1$ 对 $j\le N$ 成立，且 $|\eta_N|\le1$。其余端点上的测试值为零，所以 $\partial T(\eta_N)=2N$。由质量的上确界定义，$\mathbf M(\partial T)=+\infty$。这个 $T$ 的重数为整数，但 $T$ 不是整数流。
+
+</div>
+
 ## 第十九章
 
 <div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
@@ -1126,6 +1136,48 @@ $$
 <div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
 
 **解。** $T_h=0+\partial R_h$ 是一个可用分解，故 $\mathcal F(T_h)\le\mathbf M(R_h)=h$，后一个等号由平面面积上界与测试 $dx\wedge dy$ 的紧支截断得到。另一方面，$T_h$ 由两条长 $1$ 的水平边和两条长 $h$ 的竖边组成，故质量至多 $2+2h$。避开四个角，对每条边的主体取互不相交的细邻域，填入沿该边取向的单位一形式乘紧支截断；各项支集不交，合成形式的余质量仍不超过一。令被避开的角邻段长度趋零，测试读数可趋于 $2+2h$，所以质量恰为 $2+2h\to2$。式（19.2）只控制固定测试形式的读数，或同时约束测试形式及其外微分的上界；追踪越来越近的反向边所用来测质量的形式，其导数不能维持这种统一约束。
+
+</div>
+
+<div data-mb-solution="ch19-ex06-answer" data-mb-for="ch19-ex06">
+
+**解。** $T_j$ 由 $j$ 个长 $h=1/(2j)$ 的正向小区间组成，故质量为 $jh=\tfrac12$。共有 $2j$ 个互不重合的端点，各自在边界中带系数 $+1$ 或 $-1$，故 $\mathbf M(\partial T_j)=2j$。
+
+用 $f\,dx$ 测试。在第 $i$ 个小格 $[a_i,a_i+2h]$ 中，$T_j-\tfrac12[0,1]$ 的读数为
+$$
+\frac12\int_{a_i}^{a_i+h}\bigl(f(x)-f(x+h)\bigr)\,dx .
+$$
+若 $\omega_f(h)$ 是 $f$ 在 $[0,1]$ 的一致连续模，把 $j$ 项相加，绝对值至多 $\tfrac14\omega_f(h)\to0$。所以极限是 $\tfrac12[0,1]$。在实线上，方向只有两个符号，流的一维系数就是对应的带符号测度。此极限在 $[0,1]$ 上的密度为 $\tfrac12$，由测度表示唯一性，它不能表示为整数重数整流流。因为一维是环境顶次数，$\mathcal F=\mathbf M$。差流的密度在各半格分别为 $\tfrac12$ 和 $-\tfrac12$，故 $\mathcal F(T_j-\tfrac12[0,1])=\tfrac12$。本例缺少统一的边界质量界。
+
+</div>
+
+<div data-mb-solution="ch19-ex07-answer" data-mb-for="ch19-ex07">
+
+**解。** 每个 $T_j$ 的质量为 $1$，边界质量为 $0$。任意固定的紧支集测试函数在足够大的 $j$ 上取值为零，所以 $T_j$ 弱收敛到零。但对不同的整数 $j,\ell$，由（19.3），
+$$
+\mathcal F(T_j-T_\ell)=\min\{|j-\ell|,2\}\ge1 .
+$$
+所以没有平坦 Cauchy 子列，也没有平坦收敛子列。虽然每一项分别具有紧支集，这些支集无法包含在一个固定紧集中。
+
+</div>
+
+<div data-mb-solution="ch19-ex08-answer" data-mb-for="ch19-ex08">
+
+**解。** 设 $e=(b-a)/|b-a|$，取 $f(x)=\langle e,x-a\rangle$。对任一竞争者 $T$，选 $0\le\chi\le1$ 的光滑紧支集函数，在 $\operatorname{supp}T\cup\{a,b\}$ 的邻域等于一。由边界定义，
+$$
+T(df)=T(d(\chi f))=(\partial T)(\chi f)=f(b)-f(a)=|b-a|.
+$$
+第一等号是因为两个形式在 $T$ 的支集邻域相同。用 $\chi\,df$ 测 $T$ 时得到同一读数，其余质量全局至多一，故 $\mathbf M(T)\ge |b-a|$。从 $a$ 指向 $b$ 的有向线段是整数流，边界为 $[b]-[a]$，质量正是 $|b-a|$，达到下界。
+
+</div>
+
+<div data-mb-solution="ch19-ex09-answer" data-mb-for="ch19-ex09">
+
+**解。** 令 $D$ 为正向圆盘积分流，$\partial D=B$，$\mathbf M(D)=\pi R^2$。对任一竞争者 $T$，选 $0\le\chi\le1$ 的紧支光滑截断，在 $T$ 和 $D$ 的支集邻域等于一。由 $\partial(T-D)=0$，
+$$
+T(dx\wedge dy)-D(dx\wedge dy)=(T-D)\bigl(d(\chi x\,dy)\bigr)=0.
+$$
+常形式 $dx\wedge dy$ 在任一单位正交二标架上的绝对值至多一，那正是投影到 $xy$ 平面的面积系数。乘 $\chi$ 后仍是可用的测试形式，故 $\mathbf M(T)\ge T(dx\wedge dy)=D(dx\wedge dy)=\pi R^2$。圆盘达到这一最小值，质量下界对空间内的竞争者同样成立。
 
 </div>
 
