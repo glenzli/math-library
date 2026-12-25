@@ -369,6 +369,11 @@
       "file": "71_chordal_clique_trees_face_ring_fiber_products_and_series.md"
     },
     {
+      "id": "macaulay-growth-and-cohen-macaulay-h-vectors",
+      "title": "第七十二章　哪些 $h$ 向量能由 Cohen–Macaulay 复形实现",
+      "file": "72_macaulay_growth_and_cohen_macaulay_h_vectors.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

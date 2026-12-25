@@ -78,6 +78,7 @@
 69. [第六十九章　旗复形面环的 Golod 判据：一条无弦圈为什么让 Koszul 乘积非零](69_flag_face_rings_golod_chordal_and_induced_cycle_products.md)
 70. [第七十章　弦图消去次数的 Betti 闭公式：不枚举全部诱导子图也能求分解](70_chordal_elimination_degrees_and_closed_betti_formula.md)
 71. [第七十一章　弦图的团树与面环纤维积：按最大团和分隔团合并级数](71_chordal_clique_trees_face_ring_fiber_products_and_series.md)
+72. [第七十二章　哪些 $h$ 向量能由 Cohen–Macaulay 复形实现](72_macaulay_growth_and_cohen_macaulay_h_vectors.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -88,3 +89,5 @@
 第六、七章分别从单项式生成元和对偶链接读取多分次 Betti 数。第八、九章由线性商计算多分次 Betti 数，再将移位复形的对偶线性分解与链接消失对应起来。第十章用多分次局部上同调证明 Reisner 判据，第十一章将纯壳化、链接消失与 $h$ 向量联系起来。第十二章用标签截面的约化同调判断单纯分解，第十三章从相同标签的区间证明强通用理想的 Scarf 极小分解。第十四章用诱导匹配与删邻域计算森林边理想的正则度，第十五章证明补图的弦性如何控制二次边理想的线性分解。后续可比较不壳化的 Cohen–Macaulay 复形与更强的同调条件。
 
 第二十四章比较对偶链接的 Betti 数和局部上同调，推出深度—正则度恒等式与 Eagon–Reiner 线性判据；第二十五章用 Koszul 多次数证明平方自由逐次判据，并把不同面维数分别放进纯骨架检测。
+
+第四十六、四十七章用 Kruskal–Katona 判据检验普通面数。第七十二章把第三章的 Hilbert 分子和第十一章的壳化限制面接起来，用 Macaulay 增长检验 Cohen–Macaulay 复形的 $h$ 向量，并将每个合格向量构造成纯可壳化复形。
