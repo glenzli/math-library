@@ -1408,3 +1408,106 @@ $$
 $4<4\log3<16/3$，与逆序吻合。第一条严格因两谱值不同，后一条也严格在这个方向。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$V^*TV=(2+8)/2=5$，故左侧 $1/5$。而 $V^*T^{-1}V=(1/2+1/8)/2=5/16$，两侧之差为 $5/16-1/5=9/80>0$。映入的直线不在 $T$ 下不变，所以由引理30.1也能预知严格差值。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+左侧为 $-\log5$，右侧为
+$$
+ \frac{-\log2-\log8}{2}=-\log4 .
+$$
+因此右减左为 $\log(5/4)>0$，符合定理30.2。该直线不是 $T$ 的特征子空间，故完全等号不可能。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$T$ 的前二阶主块 $\begin{pmatrix}4&1\\1&3\end{pmatrix}$ 正定（首主元四、行列式十一），而第三个对角元二，所以 $T>0$。第一种压缩的像由 $e_1,e_2$ 张成，在 $T$ 下不变，因此两种不等式均取等。第二种像由 $e_1,e_3$ 张成，$Te_1=4e_1+e_2$ 不在该像中，所以两种不等式均不取完全矩阵等号。但此处差矩阵可有非零核，例如沿 $e_3$ 方向取等，不能将非完全等号误说为差严格正定。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+共同特征基下，
+$$
+ \mathscr P(A,B)
+ =\operatorname{diag}(2\log(2/1),\log(1/4))
+ =\operatorname{diag}(2\log2,-\log4).
+$$
+两个特征值一正一负，因此不属于正半定或负半定锥。将输入同时乘 $c>0$ 后，两个标量 $a/b$ 比值不变，而各自乘数 $a$ 乘 $c$，故新透视矩阵恰为 $c\mathscr P(A,B)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+$C_0^*C_0=1/2$，$C_1^*C_1=1/4+1/4=1/2$，所以和为一。压缩后的矩阵（标量）为
+$$
+ C_0^*T_0C_0+C_1^*T_1C_1=\frac12+\frac44+\frac94=\frac{15}4.
+$$
+(30.4) 左侧为 $-\log(15/4)$，右侧为
+$-\frac14\log4-\frac14\log9=-\frac12\log6$。右减左为 $\log((15/4)/\sqrt6)>0$，因为 $(15/4)^2>6$。直和空间中的像向量有三个非零分量，而三个对应特征值 $1,4,9$ 不同，故像空间不变条件不成立，等号确实不取。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+对角计算得
+$$
+ D(A\Vert B)=\log(1/2)+3\log(3/2)
+ =3\log3-4\log2 .
+$$
+由齐次性，$D(2A\Vert2B)=6\log3-8\log2$；逐项计算比例保持也得到同值。另取 $A=I_2$、$B=2I_2$，则 $D=-2\log2<0$，两输入的迹不同，故不与第三章的归一化非负性矛盾。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+等权混合后 $A=B=I_2/2$，左侧相对熵为零。两对原输入的相对熵相同，均为
+$$
+ \frac34\log(3/2)+\frac14\log(1/2)
+ =\frac34\log3-\log2.
+$$
+这是右侧。各自 $A_i\ne B_i$ 且均为严格正定迹一态，故第三章引理3.2说明该数严格正（也可用 $3^3>2^4$ 验证），从而联合凸性严格。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$n=2$ 时 $S=\begin{pmatrix}0&1\\1&0\end{pmatrix}$、$Z=\operatorname{diag}(1,-1)$，四项依次为
+$$
+ \begin{pmatrix}a&b\\c&d\end{pmatrix},\quad
+ \begin{pmatrix}a&-b\\-c&d\end{pmatrix},\quad
+ \begin{pmatrix}d&c\\b&a\end{pmatrix},\quad
+ \begin{pmatrix}d&-c\\-b&a\end{pmatrix}.
+$$
+逐项相加除以四得 $(a+d)I_2/2$，恰为全迹（$m=1$ 情况的偏迹）乘归一化单位矩阵，验证 (31.5)。无需 $X$ 为正定。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+由张量积对数公式，
+$$
+ \log A-\log B=
+ (\log A_0-\log B_0)\otimes I+
+ I\otimes(\log C-\log E).
+$$
+乘 $A_0\otimes C$ 取迹，并使用张量积迹因子分解与 $\operatorname{tr}A_0=\operatorname{tr}C=1$，得到所需加法式。偏迹后相对熵为 $D(A_0\Vert B_0)$，故差额正是 $D(C\Vert E)\ge0$。第三章等号条件给出取等充要条件 $C=E$，这是仅针对所给独立乘积结构的条件。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+对迹一输入 $C,E$，张量积对数公式给 $S(C\otimes E)=S(C)+S(E)$，因为迹分解且两个迹均一。于是所给完全独立状态的 (31.7) 两侧都为 $S(\rho_U)+2S(\rho_V)+S(\rho_W)$，恰取等。如因子 $V$ 一维，其唯一归一矩阵为 $(1)$，熵为零；$\rho_{UVW}$ 可认同为两因子 $\rho_{UW}$，$\rho_{UV},\rho_{VW}$ 则分别对应 $\rho_U,\rho_W$。代入 (31.7) 得 $S(\rho_U)+S(\rho_W)\ge S(\rho_{UW})$，即普通次可加性。
+
+</div>

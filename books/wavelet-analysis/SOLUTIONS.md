@@ -1576,3 +1576,113 @@ $h=2,\theta=1/4$，令 $k(t)=\mathbf1_{[0,1/2]}(t)-1/4$；$\|k\|_2^2=(1/2)(3/4)^
 预算二必须先分根，剩下一次只能分左子或右子，最大收益二，由右子达到。预算四可以分根、左右两子以及左子的高收益后代，收益 $0+1+2+100=103$；这已包含所有正收益节点，所以不可能再增加，确为全局最优。
 
 </div>
+
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由 (35.2)，
+$$
+ B_1(t)=tZ_0+\tfrac12 Z_{0,0}\varphi_{0,0}(t).
+$$
+在 $t=1/2$，帐篷值为一，所以 $B_1(1/2)=(Z_0+Z_{0,0})/2$。两变量独立标准正态，故方差为 $1/4+1/4=1/2$，正是 Brownian 在时刻 $1/2$ 的方差。后续帐篷在该网格点值均为零，因此中点值此后也保持不变。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+由定义，
+$$
+ c_{0,0}=B(1/2)-[B(0)+B(1)]/2,\quad
+ c_{1,0}=B(1/4)-[B(0)+B(1/2)]/2.
+$$
+利用区间左右独立增量，第一项方差 $1/4$、第二项方差 $1/8$。取 $B(0)=0$，用 $\min(s,t)$ 协方差核得到
+$$
+ \begin{aligned}
+ \operatorname{Cov}(c_{0,0},c_{1,0})
+ &=1/4-(1/2)(1/2)-(1/2)(1/4)+(1/4)(1/2)=0.
+ \end{aligned}
+$$
+二者是联合 Gaussian 的线性组合，故协方差零意味着独立，核对定理35.2。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+当 $j\ge J$，网格端点 $t=k2^{-J}=(k2^{j-J})2^{-j}$ 也是第 $j$ 层的区间端点。因此任何第 $j$ 层帐篷要么不含该点，要么将该点作为端点，其值均为零。故 $B(t)=B_J(t)$ 在所有 $J$ 层端点成立。而有限级数 $B_J$ 在这些端点之间是连续仿射函数，所以正好是完整过程的二进折线插值。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由 Brownian 核，
+$$
+ \operatorname{Cov}(W(t),B(1))=t-t\cdot1=0,\qquad
+ \operatorname{Var}W(1/2)=\tfrac12-(\tfrac12)^2=\tfrac14.
+$$
+任意有限组 $W(t)$ 和 $B(1)$ 是原过程有限坐标的线性变换，因此联合 Gaussian，所有与 $B(1)$ 的交叉协方差零，故任意有限组桥坐标与 $B(1)$ 独立。连续路径的可数稠密坐标产生其随机函数信息，因此桥整体也独立。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+$B_J(0)=0,B_J(1)=Z_0$，其各层系数为 $c_{j,k}=2^{-1-j/2}Z_{j,k}$（$j<J$），由 (34.2)，
+$$
+ \mathbb E\int_0^1|B_J'|^2dt
+ =\mathbb E Z_0^2+\sum_{j<J}\sum_k\mathbb E Z_{j,k}^2
+ =1+\sum_{j=0}^{J-1}2^j=2^J.
+$$
+期望发散本身不能保证随机变量逐路径发散；例如一个几乎处处有限的重尾随机变量也可能有无穷期望。因此需第35.5节的独立正态系数平方和几乎处处发散论证，结合 $H^1$ 必要系数条件，才能得到完整路径的几乎处处结论。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+由 (36.1)，实际误差为 $\sqrt h\,W_{k,N}(1/2)$。标准 bridge 中点方差 $1/4$，所以实际误差服从 $N(0,h/4)$，标准差 $\sqrt h/2$。由定理36.1，整个桥族与网格值独立，因此中点误差也与所有网格端点值独立。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+只需令 $2N e^{-2Na^2}\le\delta$。解得
+$$
+ a=\sqrt{\frac{\log(2N/\delta)}{2N}}.
+$$
+因 $N\ge1,0<\delta<1$，根下严格正。这是由 (36.6) 得到的一个充分阈值，并未宣称它是达到给定概率水平的精确分位数。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$N=1024$，网格长 $h=1/1024$。单中点误差标准差为 $1/(2\sqrt N)=1/64$。全区间尺度 $b_N=\sqrt{\log N/(2N)}$，与单中点标准差之比是
+$$
+ b_N/(1/(2\sqrt N))=\sqrt{2\log N}=\sqrt{20\log2}\approx3.72.
+$$
+这展示取多个区间最大值产生的对数因子，而不是单区间误差的方差发生变化。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+由于 $W(1/2)\sim N(0,1/4)$，
+$$
+ \mathbb P(M>a)\ge\mathbb P(|W(1/2)|>a)
+ =\mathbb P(|Z|>2a)
+ \ge c(2a)^{-1}e^{-2a^2}
+$$
+对 $2a\ge1$ 成立；令 $c'=c/2$。上界来自 (36.4)。取对数除以 $a^2$ 后，附加的 $\log a$ 和常数项都除以 $a^2$ 趋零，两端均趋 $-2$，故所求极限为 $-2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+二进折线插值 $I_N$ 是线性算子，且对任何仿射函数 $g(t)=at+b$ 有 $I_Ng=g$，因为其端点值连成的折线仍是同一仿射函数。对于每条路径，$tB(1)$ 是一个仿射函数，因此
+$$
+ W-I_NW=(B-tB(1))-(I_NB-tB(1))=B-I_NB.
+$$
+于是二者一致误差逐路径相同，在所有 $J$ 上的几乎处处极限也完全相同，由定理36.3即得桥版本 (36.12)。
+
+</div>

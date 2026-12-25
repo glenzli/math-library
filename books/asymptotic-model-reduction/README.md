@@ -37,6 +37,9 @@
 28. [第二十八章　如果一簇特征空间始终有统一谱隙，缓慢演化的误差怎样由交换子严格控制](28_uniform_gap_adiabatic_transport_and_commutator_bound.md)
 29. [第二十九章　特征空间转一圈回到原处，为什么里面的向量却可能没有回到原相位](29_projection_parallel_transport_and_geometric_holonomy.md)
 
+30. [第三十章　移动特征空间的局部曲率怎样决定微小闭环的返回矩阵](30_projection_connection_curvature_and_rectangle_transport.md)
+31. [第三十一章　球面上的复直线为什么可能不能用一个全局单位向量描述](31_line_projection_sphere_chern_integer_and_nontriviality.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -54,3 +57,5 @@
 第二十六章由 Weber 联结完整求两态线性避免交叉的复散射振幅；第二十七章计算反向双通过的相干干涉、随机相位及有限窗误差。
 
 第二十八章在有限维统一谱隙及单一可简并特征值簇下构造投影交换子输运与严格 O(ε) 误差界；第二十九章从内禀平行条件推导标架连接与规范变化，计算闭环秩一几何相位并说明多秩返回矩阵。
+
+第三十章从抽象正交投影束的局部标架建立曲率的投影表示和规范协变，严格给出微小正方形返回矩阵的二阶展开；第三十一章在球面秩一复投影束中由相位绕数证明曲率积分整数、全局标架障碍与变形不变量，并计算具体球面投影的非零整数。

@@ -1387,3 +1387,88 @@ $$
 取 $f(x)=h(x_k)$ 且 $\sum_i\pi_i^{(k)}h_i=1$，则全乘积平均为一且 $\sum_x\Pi(x)f(x)\log f(x)=\sum_i\pi_i^{(k)}h_i\log h_i$（其它坐标概率和为一），故全熵等于该单因子熵。所有非 $k$ 坐标的边上 $f$ 不变，耗散为零；第 $k$ 坐标的耗散乘其它概率权后求和，恰为单因子耗散。因此只对这些函数取耗散熵比，所得下确界为 $\alpha_k$，而乘积的全部函数集合包含它们，故 $\alpha_\Pi\le\alpha_k$。对所有 $k$ 取最小，与正向张量化下界合用即得等号。
 
 </div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$f^2=(0,1)$ 的平均值为 $1/2$，故平方熵为 $0-(1/2)\log(1/2)=(\log2)/2$。右侧 $(0-1)^2/2=1/2$。因 $\log2<1$，不等式严格。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+因为 $|f|^2=f^2$，按定义平方熵不变。逐边由 $||a|-|b||\le |a-b|$，得 $\mathcal E_\pi(|f|)\le \mathcal E_\pi(f)$。如果 $|f|$ 非恒定，连接性保证其能量正，所以同一分子除以不更大的分母不会减小比值。如果 $|f|$ 是常值，则平方熵为零，原函数即使因变号有正能量，其比值也为零，不会提高锐常数的上确界。对非负函数的上确界已包含靠近正的常值非恒定扰动所给的正比值，故限制不损失最优常数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+平衡权为 $1/2$，故 $r=2c=3$，谱隙 $2r=6$，由定理29.1得 $C_{\rm LS}=1/r=1/3$。边系数乘二后翻转率为六、谱隙为十二、常数为 $1/6$：前两者乘二，后者除二。原因是二次能量随边系数乘二，而函数平方熵不受其改变。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+三个因子常数分别为 $1,1/4,1/9$，故 (29.6) 给乘积锐常数一。取仅依赖最慢的第一坐标的非负函数 $f_\varepsilon(x)=\sqrt{1+\varepsilon x_1}$，$0<|\varepsilon|<1$。其平方熵为 $H(\varepsilon)=\varepsilon^2/2+O(\varepsilon^4)$，第一坐标边系数 $c=r_1/2=1/2$，能量为
+$$
+ \frac12(\sqrt{1+\varepsilon}-\sqrt{1-\varepsilon})^2
+ =\varepsilon^2/2+O(\varepsilon^4).
+$$
+两者比值趋一，说明该常数可由这一族函数逼近。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+令 $p=2^{-m}$。$f^2=f$ 且条目只取零、一，平方熵为 $-p\log p=p\,m\log2$。每条与 $x_0$ 邻接的边的乘积导通系数为 $p r$（由 $L$ 翻转率与平衡质量的关系），该顶点恰有 $m$ 条无向邻边，且边平方差一，其余为零。因此能量 $m p r$，比值为 $\log2/r<1/r$，严格小于锐常数，与定理29.1的两点边界例相容。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$q=2$ 时左侧 $(4-1)^2=9$，右侧 $4(1)/4\cdot(4-1)^2=9$，取等。$q=4$ 时左侧 $(4^3-1^3)(4-1)=63\cdot3=189$，右侧 $\frac{12}{16}(4^2-1^2)^2=\frac34\cdot225=675/4=168.75$，故严格不等式成立。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+由定理30.4的充分必要关系，$q-1\le(p-1)e^{4rt}$，代入 $q=4,p=2,r=1$ 得 $3\le e^{4t}$，所以最小时间为 $(\log3)/4$。更早时要求对全部函数成立会违反必要关系。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+由 $P_tf=1+\varepsilon e^{-2t}x_1$，利用 $x_1^2=x_1^4=1$ 且奇次均值为零，
+$$
+ \|P_tf\|_4^4
+ =1+6\varepsilon^2 e^{-4t}+\varepsilon^4e^{-8t}.
+$$
+同时 $\|f\|_2^4=(1+\varepsilon^2)^2=1+2\varepsilon^2+\varepsilon^4$。若 $t<(\log3)/4$，二阶系数 $6e^{-4t}>2$，故对充分小非零 $\varepsilon$，左侧严格大于右侧（四阶项不能抵消二阶正差），统一范数估计失败。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+由 Walsh 正交基与生成元的谱公式，
+$$
+ \mathcal E(f)=-\langle f,Lf\rangle_\Pi
+ =2r\sum_S|S|\,|\widehat f(S)|^2 .
+$$
+给定函数的三个非零 Walsh 系数分别为 $1,1,2$，基的次数为零、一、二。故
+$$
+ P_t f=1+e^{-2rt}x_1+2e^{-4rt}x_1x_2,\qquad
+ \|P_tf\|_2^2=1+e^{-4rt}+4e^{-8rt}.
+$$
+由 Parseval 直接得范数平方，无需重新枚举全部立方体点。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+均匀独立的 $x_1,x_2$ 给 $f$ 取 $2,-2$ 各概率 $1/4$，取零概率 $1/2$。于是 $\mathbb E f^2=2,\mathbb E f^4=8$，$\|f\|_4/\|f\|_2=8^{1/4}/\sqrt2=2^{1/4}$。由 (30.7) 的上界为 $\sqrt3$，而 $2^{1/4}<\sqrt3$（四次方比较 $2<9$），所以这个特定函数不达到上界。这不妨碍超收缩指数关系对全部函数是锐的。
+
+</div>

@@ -1796,3 +1796,94 @@ $$
 选整数 $N\ge1$ 足够大，使右侧不超过 $\epsilon$ 即可。一个简单的充分条件是 $x+N\ge\max(1,2/\epsilon)$，此时右侧至多 $2/(x+N)\le\epsilon$。这给可预先确定截断长度的严格尾证书。
 
 </div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+由 Gamma 的整数取值，$B(3,4)=2!3!/6!=1/60$。直接展开来核对：
+$$
+ \int_0^1s^2(1-s)^3ds
+ =\int_0^1(s^2-3s^3+3s^4-s^5)ds
+ =\frac13-\frac34+\frac35-\frac16=\frac1{60}.
+$$
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 (34.4)，$\mathbb E S=2/5,\mathbb E S^2=2\cdot3/(5\cdot6)=1/5$，故方差 $1/5-4/25=1/25$。另
+$\mathbb E[S(1-S)^2]=(2)_1(3)_2/(5)_3=24/210=4/35$。将参数改成 $2r,3r$ 后，均值仍为 $2/5$，方差变为 $6/[25(5r+1)]$，随 $r$ 增大严格减少并趋零。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+取 $x=n+1/2$，则 $\Gamma(x+1/2)=n!$，$\Gamma(2x)=(2n)!$，$2^{1-2x}=4^{-n}$。所以
+$$
+ \Gamma(n+1/2)=\frac{(2n)!\sqrt\pi}{4^n n!}.
+$$
+$n=0$ 时给 $\Gamma(1/2)=\sqrt\pi$。这与逐次乘 $1/2,3/2,\ldots,n-1/2$ 的计算完全相同。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由 (34.8)，$I_2=\pi/4,I_3=2/3,I_4=3\pi/16,I_5=8/15$。$n=2$ 的积为 $(4/3)(16/15)=64/45$。每个新乘因子 $(2j)^2/[(2j)^2-1]$ 严格大于一，故部分积严格递增。任意部分积严格小于较后的一项；由定理34.5 后者的极限为 $\pi/2$，故每个有限部分积严格小于 $\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$F_2(1)=2\Gamma(1/2)\Gamma(1)=2\sqrt\pi$。于是
+$2^x\Gamma(x/2)\Gamma((x+1)/2)=2\sqrt\pi\Gamma(x)$。
+令 $x=2z$ 即得到 (34.7)。一般 $m$ 时唯一性仍只给常数 $F_m(1)=m\prod_{j=1}^{m}\Gamma(j/m)$，其中含未知的分数参数值；它确定了整个函数比值的参数不变性，但未计算这些值的乘积。需要独立归一化信息，例如下一章的渐近常数。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$S(1)=1$，$S(2)=\log2-(5/2)\log2+2=2-(3/2)\log2$，所以相邻差 $(3/2)\log2-1$。令 $z=1/3$，由 (35.3) 它为 $\sum_{j\ge1}3^{-2j}/(2j+1)$。首项 $1/27>1/72$；另一方面各系数不超过 $1/3$，严格有
+$$
+ d(1)<\frac13\frac{1/9}{1-1/9}=\frac1{24}.
+$$
+这与 (35.3) 中 $x=1$ 的下、上界 $1/72,1/24$ 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+由尾和表示，
+$R(x)-\sum_{k=0}^{N-1}d(x+k)=R(x+N)$。
+定理35.3直接给遗漏尾和的严格区间
+$$
+ \frac1{12(x+N+1)}<R(x+N)<\frac1{12(x+N)} .
+$$
+上下界宽度恰为 $1/[12(x+N)(x+N+1)]$，量级是 $N^{-2}$。因此若已算出前 $N$ 个差项（精确或另行控制舍入误差），可用这个区间进一步限制原余项，而无需把剩余尾和粗略地置零。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+相对比值等于 $e^{R(x)}$。用 (35.8) 有 $R=1/(12x)+O(x^{-3})$，从而 $R^2=1/(144x^2)+O(x^{-4})$。Taylor 公式 $e^R=1+R+R^2/2+O(|R|^3)$（$R\to0$）给
+$$
+ e^{R(x)}=1+\frac1{12x}+\frac1{288x^2}+O(x^{-3}).
+$$
+所以对数展开虽没有二阶项，相对比值却有明确的二阶项。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+取 $m=3,z=1/3$，左边为 $\Gamma(1/3)\Gamma(2/3)\Gamma(1)$，右边为 $2\pi\cdot3^{-1/2}\Gamma(1)$，故乘积为 $2\pi/\sqrt3$。取 $z=2/3$，左边为 $\Gamma(2/3)\Gamma(1)\Gamma(4/3)=\tfrac13\Gamma(2/3)\Gamma(1/3)$，右边为 $2\pi\cdot3^{-3/2}\Gamma(2)=2\pi/(3\sqrt3)$，两边相等，确为第一式的三分之一。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+尾和相减立即给 $R(x)-R(x+1)=d(x)>0$。级数 (35.3) 首项为 $z^2/3$，其余项小于 $z^4/[3(1-z^2)]$，而 $xz\to1/2$，所以 $x^2d(x)\to1/12$。单有 $R(x)=O(x^{-1})$ 不足以得到差的精确极限；例如 $R(x)=c/x$ 对任意常数 $c$ 都符合该量级，但 $x^2(R(x)-R(x+1))\to c$。必须使用递推或更精确的余项结构确定常数。
+
+</div>

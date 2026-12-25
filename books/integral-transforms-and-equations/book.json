@@ -209,6 +209,16 @@
       "title": "第三十九章　导数完全单调的非负函数，为什么能够生成一整族非负 Laplace 混合"
     },
     {
+      "id": "complete-bernstein-functions-and-stieltjes-representations",
+      "file": "40_complete_bernstein_functions_and_stieltjes_representations.md",
+      "title": "第四十章　在 Bernstein 函数中再要求混合密度完全单调，怎样得到 Stieltjes 型积分"
+    },
+    {
+      "id": "stieltjes-reciprocals-rational-interlacing-and-measure-closure",
+      "file": "41_stieltjes_reciprocals_rational_interlacing_and_measure_closure.md",
+      "title": "第四十一章　非零 Stieltjes 函数与完全 Bernstein 函数为什么互为倒数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -42,6 +42,9 @@
 32. [第三十二章　阶乘的递推关系若推广到连续自变量，怎样用对数凸性选出唯一的函数](32_gamma_function_recursion_and_log_convex_uniqueness.md)
 33. [第三十三章　不用先知道 Stirling 公式，怎样从 Gamma 递推得到比值界、对数导数和细修正](33_gamma_ratio_log_derivative_and_recurrence_bounds.md)
 
+34. [第三十四章　两个连续阶乘的乘积、倍乘关系与 Wallis 无穷积](34_beta_integral_duplication_and_wallis_product.md)
+35. [第三十五章　由阶乘递推建立 Stirling 公式，并把误差精确控制在三阶](35_stirling_recurrence_remainder_and_gauss_multiplication.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -65,3 +68,5 @@
 第三十章证明实对角主矩阵的加权可和余项乘积收敛与谱差阈值，给出普通可和却逐坐标归一发散的反例；第三十一章以相对指数的前向和、反向尾和及有界序列收缩构造所有渐近幂律基解，无需加权可和条件。
 
 第三十二章从 Euler 积分、对数凸割线夹逼证明 Bohr–Mollerup 阶乘递推唯一性，并导出独立乘积极限；第三十三章以分数步长凸性、对数乘积导数一致收敛及带符号梯形误差求 Gamma 比值的严格界和一次相对修正。
+
+第三十四章通过正象限和比例变量换元建立完整 Beta–Gamma 关系、Beta 矩、Legendre 倍乘、三角积分递推和独立 Wallis 极限，并由对数凸唯一性确认一般倍乘的参数依赖；第三十五章利用相邻阶乘余项的正系数级数、Wallis 归一化和尾和估计证明实 Stirling 公式，识别三阶对数修正及 Gauss 倍乘常数。

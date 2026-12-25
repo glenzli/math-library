@@ -2164,6 +2164,136 @@
       "file": "428_graph_cover_times_matthews_bounds_and_tree_traversal.md"
     },
     {
+      "id": "stationary-return-times-and-renewal-occupation",
+      "title": "第四百二十九章　平稳分布、首次返回与再生占用：一段随机游走的平均长度为何等于顶点概率的倒数？",
+      "file": "429_stationary_return_times_and_renewal_occupation.md"
+    },
+    {
+      "id": "reversible-walks-spectral-relaxation-and-mixing",
+      "title": "第四百三十章　可逆游走的谱松弛与混合时间：怎样定量控制初始状态的影响？",
+      "file": "430_reversible_walks_spectral_relaxation_and_mixing.md"
+    },
+    {
+      "id": "coupling-path-contraction-and-coloring-chains",
+      "title": "第四百三十一章　耦合、路径收缩与随机图着色：怎样同时运行两条链来证明混合？",
+      "file": "431_coupling_path_contraction_and_coloring_chains.md"
+    },
+    {
+      "id": "strong-stationary-times-and-separation",
+      "title": "第四百三十二章　强平稳时间与分离距离：如何识别一条游走已经完全忘记初态？",
+      "file": "432_strong_stationary_times_and_separation.md"
+    },
+    {
+      "id": "restart-walks-pagerank-and-resolvent",
+      "title": "第四百三十三章　重启游走、PageRank 与 resolvent：怎样用随机路径给有向图定义稳定的访问权重？",
+      "file": "433_restart_walks_pagerank_and_resolvent.md"
+    },
+    {
+      "id": "markov-fundamental-matrix-and-poisson-equation",
+      "title": "第四百三十四章　Markov 基本矩阵、Poisson 方程与稳态响应：怎样统一计算累积偏差和命中时间？",
+      "file": "434_markov_fundamental_matrix_and_poisson_equation.md"
+    },
+    {
+      "id": "continuous-time-graph-walks-and-uniformization",
+      "title": "第四百三十五章　连续时间图游走、生成元与均匀化：怎样把随机跳转变成可控的时间演化？",
+      "file": "435_continuous_time_graph_walks_and_uniformization.md"
+    },
+    {
+      "id": "killed-walks-green-kernels-and-quasi-stationarity",
+      "title": "第四百三十六章　杀死游走、Green 矩阵与准平稳分布：怎样描述尚未到达边界的随机路径？",
+      "file": "436_killed_walks_green_kernels_and_quasi_stationarity.md"
+    },
+    {
+      "id": "cayley-walks-abelian-fourier-and-cycle-mixing",
+      "title": "第四百三十七章　Cayley 图游走与有限交换群 Fourier 分解：怎样由一步增量读出整个混合过程？",
+      "file": "437_cayley_walks_abelian_fourier_and_cycle_mixing.md"
+    },
+    {
+      "id": "random-to-top-shuffles-and-permutation-mixing",
+      "title": "第四百三十八章　随机移顶洗牌与置换混合：为何集齐大部分标号就足以忘记整副牌的初始排列？",
+      "file": "438_random_to_top_shuffles_and_permutation_mixing.md"
+    },
+    {
+      "id": "rotor-router-stabilization-and-walk-discrepancy",
+      "title": "第四百三十九章　转子路由、最小作用与游走差异：不用随机数也能近似随机游走的平均流量吗？",
+      "file": "439_rotor_router_stabilization_and_walk_discrepancy.md"
+    },
+    {
+      "id": "rotor-routers-and-rooted-tree-group-action",
+      "title": "第四百四十章　转子路由与根生成树上的临界群作用：为何添加筹码可以产生一套自由传递的树变换？",
+      "file": "440_rotor_routers_and_rooted_tree_group_action.md"
+    },
+    {
+      "id": "aldous-broder-spanning-tree-sampling",
+      "title": "第四百四十一章　Aldous–Broder 生成树采样：一条随机游走的首次到达边为何具有准确的树权分布？",
+      "file": "441_aldous_broder_spanning_tree_sampling.md"
+    },
+    {
+      "id": "directed-arborescence-sampling-and-tree-chain-coupling",
+      "title": "第四百四十二章　有向根树采样、反向转移与覆盖耦合：当随机游走不再满足详细平衡时怎么办？",
+      "file": "442_directed_arborescence_sampling_and_tree_chain_coupling.md"
+    },
+    {
+      "id": "finite-graph-log-sobolev-and-entropy-dissipation",
+      "title": "第四百四十三章　有限图的对数 Sobolev 不等式与熵耗散：为何初始概率极小时也能获得有效混合界？",
+      "file": "443_finite_graph_log_sobolev_and_entropy_dissipation.md"
+    },
+    {
+      "id": "log-sobolev-tensorization-and-product-graph-mixing",
+      "title": "第四百四十四章　熵张量化、两点最优常数与乘积图混合：怎样把小系统的函数不等式扩展到巨大状态空间？",
+      "file": "444_log_sobolev_tensorization_and_product_graph_mixing.md"
+    },
+    {
+      "id": "hypercontractivity-and-bonami-beckner-noise",
+      "title": "第四百四十五章　超收缩与 Bonami–Beckner 噪声算子：为什么随机更新可以将较低阶范数控制提高到较高阶？",
+      "file": "445_hypercontractivity_and_bonami_beckner_noise.md"
+    },
+    {
+      "id": "boolean-influences-kkl-and-noise-stability",
+      "title": "第四百四十六章　布尔函数的影响力、KKL 界与噪声稳定：一个二值决定能否平均分摊到所有坐标上？",
+      "file": "446_boolean_influences_kkl_and_noise_stability.md"
+    },
+    {
+      "id": "biased-boolean-fourier-influences-and-russo",
+      "title": "第四百四十七章　偏置布尔 Fourier 展开、关键坐标与 Russo 导数：随机组合性质的出现速度由什么决定？",
+      "file": "447_biased_boolean_fourier_influences_and_russo.md"
+    },
+    {
+      "id": "transitive-monotone-properties-and-sharp-thresholds",
+      "title": "第四百四十八章　传递单调性质与锐阈值：为何坐标对称的随机组合结构常在窄概率窗口内改变行为？",
+      "file": "448_transitive_monotone_properties_and_sharp_thresholds.md"
+    },
+    {
+      "id": "friedgut-junta-approximation-and-fourier-truncation",
+      "title": "第四百四十九章　Friedgut junta 近似与 Fourier 截断：总影响力很小时能否只观察少数坐标来做出决定？",
+      "file": "449_friedgut_junta_approximation_and_fourier_truncation.md"
+    },
+    {
+      "id": "hypercube-edge-isoperimetry-and-entropy",
+      "title": "第四百五十章　超立方体的边等周不等式与熵：为什么子立方体给出最小的边界代价？",
+      "file": "450_hypercube_edge_isoperimetry_and_entropy.md"
+    },
+    {
+      "id": "exact-cube-edge-isoperimetry-binary-segments",
+      "title": "第四百五十一章　超立方体的精确整数边等周：为何取最初的二进制整数就能达到最大内部边数？",
+      "file": "451_exact_cube_edge_isoperimetry_binary_segments.md"
+    },
+    {
+      "id": "boolean-degree-support-and-nisan-szegedy-juntas",
+      "title": "第四百五十二章　布尔函数的精确次数与相关坐标：低次多项式能否真正依赖无限多的输入？",
+      "file": "452_boolean_degree_support_and_nisan_szegedy_juntas.md"
+    },
+    {
+      "id": "boolean-sensitivity-block-sensitivity-certificates",
+      "title": "第四百五十三章　敏感性、块敏感性与证书复杂度：怎样定量描述计算布尔决定需要知道多少信息？",
+      "file": "453_boolean_sensitivity_block_sensitivity_certificates.md"
+    },
+    {
+      "id": "huang-sensitivity-theorem-and-polynomial-relations",
+      "title": "第四百五十四章　Huang 的敏感性定理：带符号立方体矩阵为何能控制布尔函数的精确次数？",
+      "file": "454_huang_sensitivity_theorem_and_polynomial_relations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

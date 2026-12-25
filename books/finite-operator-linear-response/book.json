@@ -159,6 +159,16 @@
       "title": "第二十九章　把不同权重的调和平均混起来，怎样得到矩阵幂平均和对数平均"
     },
     {
+      "id": "operator-logarithm-compression-and-convex-perspective",
+      "file": "30_operator_logarithm_compression_and_convex_perspective.md",
+      "title": "第三十章　矩阵的负对数在压缩后为何变小，两个输入怎样保持联合凸性"
+    },
+    {
+      "id": "matrix-relative-entropy-joint-convexity-and-partial-trace",
+      "file": "31_matrix_relative_entropy_joint_convexity_and_partial_trace.md",
+      "title": "第三十一章　从矩阵透视到相对熵：联合凸性、偏迹与强次可加性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

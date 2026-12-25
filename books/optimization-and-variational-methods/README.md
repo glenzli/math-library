@@ -40,6 +40,9 @@
 29. [线性约束只差一点时，离可行集合真的只有一点吗](29_polyhedral_hoffman_error_bounds_from_active_cones.md)
 30. [可行性残差能罚到完全可行，平坦的最优解集也能线性收敛](30_exact_penalties_and_quadratic_growth_in_polyhedral_least_squares.md)
 
+31. [第三十一章　解不唯一时，二次增长怎样变成可检验的次梯度与近端残差误差界](31_convex_quadratic_growth_subgradient_and_proximal_error_bounds.md)
+32. [第三十二章　二次增长如何穿过 Moreau 包络，并使近端迭代线性收敛](32_moreau_envelope_growth_transfer_and_proximal_linear_convergence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -67,3 +70,5 @@
 第二十七章以幂次梯度不等式控制梯度流有限长度及三类时间速率；第二十八章结合充分下降与相对误差证明离散迭代有限长度、驻点收敛和能量及位置速率。
 
 第二十九章由活跃法向锥给多面体 Hoffman 距离界；第三十章推导精确罚、非严格凸最小二乘的解集二次增长及近端几何收敛。
+
+第三十一章在一般真闭凸函数全局假设下证明二次增长、次梯度误差界和近端残差误差界等价及常数转换；第三十二章严格证明 Moreau 包络光滑、锐增长常数传递、近端迭代的距离与目标线性收敛和完整序列收敛，并由包络梯度证书解释其下降过程。

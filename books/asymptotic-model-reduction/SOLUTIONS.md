@@ -1579,3 +1579,97 @@ $$
 换任意初始正交标架只会以一个固定酉矩阵共轭该返回矩阵，因此这两个特征值（含重数）保持不变。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+对 $a=x,y$，微分 $P^2=P$ 得 $P_aP+PP_a=P_a$。左、右同时乘以 $P$，得 $2PP_aP=PP_aP$，故 $PP_aP=0$；同时乘 $Q=I-P$ 得 $QP_aQ=0$。于是 $P_a=PP_aQ+QP_aP$ 只有非对角块，$P_xP_y$ 与 $P_yP_x$ 两个非对角矩阵相乘均只有对角块（$PQ=QP=0$）。这样的乘积与 $P$ 交换，所以其差 $[P_x,P_y]$ 也与 $P$ 交换。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+在原点 $v=e_1$、$v_x=e_2$、$v_y=\mathrm i e_2$，$Q$ 为投向 $e_2$ 的投影。所以
+$$
+ v_x^*Qv_y-v_y^*Qv_x=\mathrm i-(-\mathrm i)=2\mathrm i .
+$$
+另一方面，
+$$
+ P_x=e_2e_1^*+e_1e_2^*=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+ \quad
+ P_y=\mathrm i e_2e_1^*-\mathrm i e_1e_2^*
+     =\begin{pmatrix}0&-\mathrm i\\\mathrm i&0\end{pmatrix}.
+$$
+直接相乘给 $[P_x,P_y]=2\mathrm i\operatorname{diag}(1,-1)$，与 $v=e_1$ 合同取二次型也是 $2\mathrm i$。两种方式得到相同曲率。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+令 $\chi=x^2+xy$，则 $v=e^{\mathrm i\chi}v_0$ 给 $A=\mathrm i(2x+y)$、$B=\mathrm i x$。因其为标量，交换子零，且 $\partial_xB-\partial_yA=\mathrm i-\mathrm i=0$。沿任意闭合路径，积分的连接为 $\mathrm i\oint d\chi=0$，坐标返回因子为 $e^0=1$。这也因为投影 $P=v_0v_0^*$ 始终常值，原先的连接只是变化的相位标架所产生。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+正向矩阵为 $T_h=I-h^2\Omega+O(h^3)$，反向矩阵因线性传播可逆而为 $T_h^{-1}=I+h^2\Omega+O(h^3)$。这里 $(h^2\Omega)^2=O(h^4)$，吸收到余项内。两者相减、除以 $h^2$，极限 $-2\Omega$。若 $\Omega=2\mathrm i$，即 $-4\mathrm i$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+同一次内禀输运在新基点标架的矩阵为 $G_0^*T_hG_0$；由定理30.1，曲率亦为 $G_0^*\Omega G_0$。所以新展开是 $I-h^2G_0^*\Omega G_0+O(h^3)$，其中酉变换保持算子范数。返回矩阵和曲率分别仅作酉相似变换，迹由迹循环性不变，特征多项式由行列式的乘法性不变，故各自的特征值不变。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+此时 $g=e^{\mathrm i m\phi}$，故 $\bar gg'=\mathrm i m$，积分为 $2\pi\mathrm i m$，绕数为 $m$。按 (31.6) 的符号约定 $C(P)=-m$。球面取向反转使全局二形式积分变号，故整数改为 $m$；等价地，北半球的正向边界也会反转，绕数符号改变。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+由 $1-Z=2\sin^2(\theta/2)$、$X-\mathrm iY=e^{-\mathrm i\phi}\sin\theta$，在 $Z<1$ 的区域
+$$
+ v_S=\begin{pmatrix}
+ (X-\mathrm iY)/\sqrt{2(1-Z)}\\
+ \sqrt{(1-Z)/2}
+ \end{pmatrix}.
+$$
+范数平方为 $(X^2+Y^2)/(2(1-Z))+(1-Z)/2$，用 $X^2+Y^2=1-Z^2$ 化简为 $(1+Z)/2+(1-Z)/2=1$。在南极 $Z=-1,X=Y=0$，该式为 $(0,1)^{\mathsf T}$，分母为二且根号自变量正。故在其邻域由光滑笛卡尔坐标函数和正实平方根构成光滑延拓。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+该纬圈的北球冠积分为 $\mathcal I_N=\mathrm i\pi(1-\cos(\pi/3))=\mathrm i\pi/2$，来自对 $\sin\theta$ 积分。整个球面积分为 $2\pi\mathrm i$，所以正向南球冠的积分为 $3\pi\mathrm i/2$。为了让它的边界仍沿给定纬圈的正向，取负向南球冠，则积分为 $\mathcal I_{-S}=-3\pi\mathrm i/2$。两者相差 $2\pi\mathrm i$，故
+$$
+ e^{-\mathcal I_N}=e^{-\mathrm i\pi/2}
+ =e^{3\mathrm i\pi/2}=e^{-\mathcal I_{-S}}=-\mathrm i.
+$$
+这核对了有向曲面选择与同一返回相位相容。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$P^*=P$ 蕴含 $\overline P$ 同样自伴；$(\overline P)^2=\overline{P^2}=\overline P$，复共轭是可逆反线性映射，保持像维数。因此 $\widetilde P$ 为秩一正交投影。由 (31.1)，$\widetilde{\mathcal F}=\overline{\mathcal F}$，而 $\mathcal F$ 为纯虚二形式，故等于 $-\mathcal F$。积分中分母 $2\pi\mathrm i$ 的约定固定不变，得到 $C(\widetilde P)=-C(P)$。对 (31.7) 的 $P$，整数为一，所以其共轭投影的整数为 $-1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+由于 $U_t$ 不依赖球面坐标，有 $(P_t)_x=U_t(P_0)_xU_t^*$、$(P_t)_y=U_t(P_0)_yU_t^*$。故
+$$
+ \operatorname{tr}(P_t[(P_t)_x,(P_t)_y])
+ =\operatorname{tr}(U_t P_0[(P_0)_x,(P_0)_y]U_t^*)
+ =\operatorname{tr}(P_0[(P_0)_x,(P_0)_y]).
+$$
+因此 $\mathcal F_t=\mathcal F_0$，比积分不变更强。若 $C(P_0)=1$，那么任何这类变换得到的投影仍有整数一，而常投影因导数零具有整数零，所以不可能变成常投影。
+
+</div>

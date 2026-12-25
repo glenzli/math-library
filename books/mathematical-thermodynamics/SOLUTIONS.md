@@ -2356,3 +2356,82 @@ $$
 全部支持不交，$\mathcal J_\pi=S(\pi)=\log L$。不同来源两两的 $J$ 均为 $\log2$，相同来源为零；因此 $M_\pi=(1-1/L)\log2$。当 $L\ge2$，这个量最多小于 $\log2$，而 $\log L\ge\log2$，故 $M_\pi<\mathcal J_\pi$，说明平方根散度的两两几何平均并不能替代整体来源标签混合熵。
 
 </div>
+
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+相对熵为 $(3/4)\log(3/2)+(1/4)\log(1/2)$。Pearson 散度为 $[(1/4)^2+(-1/4)^2]/(1/2)=1/4$。Hellinger 平方距离由 $\sum_ip_i+\sum_iq_i-2\sum_i\sqrt{p_iq_i}$ 得
+$$
+ 2-2\left(\sqrt{3/8}+\sqrt{1/8}\right)
+ =2-\frac{\sqrt3+1}{\sqrt2}.
+$$
+三者非负，由引理49.1可直接解释。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+四个输入比值为 $(8/5,8/5,2/5,2/5)$。第一种分组每组内比值相同，输出概率分别为 $P=(4/5,1/5),Q=(1/2,1/2)$，由定理49.2任意严格凸散度保持原值。第二种分组每组内比值不同，输出 $P=Q=(1/2,1/2)$，故散度为零，严格小于原输入的正散度。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+第一种分组时按 $q$ 的组内条件分布构造
+$$
+ R=\begin{pmatrix}1/2&1/2&0&0\\0&0&1/2&1/2\end{pmatrix}.
+$$
+则 $(4/5,1/5)R=(2/5,2/5,1/10,1/10)=p$，而 $(1/2,1/2)R=(1/4,1/4,1/4,1/4)=q$。第二种输出两分布完全相同，任一固定矩阵乘上这两相同的概率结果也必相同，不可能同时恢复两个不同的输入概率。故不存在共同恢复核。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+$v_i=\log(p_i/q_i)$ 给 $\sum_iq_i e^{v_i}=\sum_ip_i=1$，所以 (49.5) 中证书值正为 $\sum_i p_i\log(p_i/q_i)$，达到等号。若 $v$ 加公共常数 $c$，第一项增加 $c\sum_i p_i=c$，第二项中的归一化和乘 $e^c$、取对数也增加 $c$，二者恰好相消，证书不变。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+令 $D(\varepsilon)=(1/2+\varepsilon)\log(1+2\varepsilon)+(1/2-\varepsilon)\log(1-2\varepsilon)$。则 $D(0)=D'(0)=0$，且
+$$
+ D''(\varepsilon)=\frac1{1/2+\varepsilon}+\frac1{1/2-\varepsilon}
+                =\frac4{1-4\varepsilon^2}.
+$$
+因此 $D(\varepsilon)=2\varepsilon^2+o(\varepsilon^2)$，而全变差为 $|\varepsilon|$。比值趋二，恰逼近 (49.6) 的常数。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+$w=(3/4-t/2,\ 1/4-t/2)$。$t=1/2$ 时 $w=(1/2,0)$，负质量零；$t=1$ 时 $w=(1/4,-1/4)$，两侧质量均为 $1/4$；$t=3/2$ 时 $w=(0,-1/2)$，正质量零；$t=2$ 时两分量均负，正质量仍零。因此利用 (50.4)，这四个折线散度分别为 $0,1/4,0,0$，与直接代 (50.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+两行的差为 $(1-2\varepsilon,-1+2\varepsilon)$，故 $\eta=|1-2\varepsilon|$。原 Pearson 散度为 $h^2/(1/2)+h^2/(1/2)=4h^2$，输出仍以均匀概率为参考，其偏移为 $(1-2\varepsilon)h$，故新散度为 $4(1-2\varepsilon)^2h^2$。因原散度正，比例为 $\eta^2$；当 $0<\eta<1$ 时严格小于统一上界 $\eta$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+两不同输入行只在共享标签重叠，重叠质量为 $3/10$，所以 $\eta=7/10$。由 (50.11)，相对熵精确乘 $7/10$。两个不同输入点质量的输出都以 $3/10$ 落在公共标签，但另有各自互不重叠的标签质量 $7/10$，因此输出全变差为 $7/10$，与输入全变差一的比例正确核对系数。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+第一、二行差为 $(1/2,0,-1/2)$，全变差 $1/2$；第一、三行差 $(1/4,1/4,-1/2)$，全变差 $1/2$；第二、三行差 $(-1/4,1/4,0)$，全变差 $1/4$。所以 $\eta(K)=1/2$。由 (50.9) 归纳得 $\eta(K^m)\le2^{-m}$ 对所有正整数 $m$ 成立。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+编号 $0,\ldots,5$，相距三个边的顶点（例如零和三）的单步支撑分别是 $\{5,0,1\}$ 与 $\{2,3,4\}$，互不重叠，故 $\eta(K)=1$。任意两顶点最短环距离不超过三，沿最短路走，再用原地步补足三步；每一指定步的概率至少 $1/4$，故存在概率不小于 $(1/4)^3=1/64$ 的路径，得到全部三步矩阵项至少为 $1/64$。任意两行的重叠质量至少为 $6/64=3/32$，故 $\eta(K^3)\le29/32$。均匀分布 $q$ 平稳，由 (50.10) 对 $K^3$ 幂迭代得 $D_{\rm KL}(pK^{3m}\Vert q)\le(29/32)^mD_{\rm KL}(p\Vert q)$；额外的一或两步再由数据处理保证不增加。这里取严格正输入 $p$，与定理50.4的假设一致。
+
+</div>

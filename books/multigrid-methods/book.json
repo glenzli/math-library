@@ -149,6 +149,16 @@
       "title": "第二十七章　斜粗校正额外放大能量时，怎样判断带平滑的两网格过程仍然收缩"
     },
     {
+      "id": "random-subspace-correction-conditional-energy-and-sharp-one-step",
+      "file": "28_random_subspace_correction_conditional_energy_and_sharp_one_step.md",
+      "title": "第二十八章　每次随机选择一个子空间修正，怎样给出准确的一步平均能量"
+    },
+    {
+      "id": "random-projection-second-moment-operator-and-two-line-rate",
+      "file": "29_random_projection_second_moment_operator_and_two_line_rate.md",
+      "title": "第二十九章　独立随机正交投影的长期平均能量怎样由二阶矩算子精确决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -159,6 +159,16 @@
       "title": "第二十九章　子集约束下的最大最小公平，为什么能逐层冻结瓶颈并等于最小范数基"
     },
     {
+      "id": "general-submodular-base-lovasz-extension-and-threshold-minima",
+      "file": "30_general_submodular_base_lovasz_extension_and_threshold_minima.md",
+      "title": "第三十章　离散子集函数如何延拓成连续凸函数：Lovász 延拓"
+    },
+    {
+      "id": "lovasz-proximal-base-projection-and-nested-set-minimizers",
+      "file": "31_lovasz_proximal_base_projection_and_nested_set_minimizers.md",
+      "title": "第三十一章　Lovász 延拓的近端点为什么同时给出一族嵌套最小集合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

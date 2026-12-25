@@ -154,6 +154,16 @@
       "title": "第二十八章　把许多独立方向组成乘积图，为什么熵衰减常数不需要再除以维数"
     },
     {
+      "id": "gross-log-sobolev-two-point-and-tensorization",
+      "file": "29_gross_log_sobolev_two_point_and_tensorization.md",
+      "title": "第二十九章　相对熵之外的平方函数熵：两点与乘积图上的 Gross 对数 Sobolev 不等式"
+    },
+    {
+      "id": "cube-hypercontractivity-and-low-degree-polynomial-norms",
+      "file": "30_cube_hypercontractivity_and_low_degree_polynomial_norms.md",
+      "title": "第三十章　扩散能把低阶范数压进高阶范数：Boolean 立方体上的锐超收缩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

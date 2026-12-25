@@ -44,6 +44,9 @@
 32. [第三十二章　把原胞分成有限的分数网格，怎样准确数出不同的对称轨道](32_finite_torus_grids_smith_counts_and_burnside.md)
 33. [第三十三章　不只数对称不等价位置，怎样按稳定子和轨道大小把有限网格拆开](33_stabilizer_inversion_and_square_dihedral_grid_orbits.md)
 
+34. [第三十四章　从群元素的特征值一次清点所有次数的不变量](34_molien_formula_and_harmonic_character_counts.md)
+35. [第三十五章　四面体点群的显式不变量与旋转后保留的镜映奇部分](35_tetrahedral_invariant_algebras_and_reflection_odd_sectors.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十章以无迹对称矩阵参数化平面晶格的等面积形变，推导 Gaussian 和的一、二阶变分及二阶、四阶壳矩对称条件；第三十一章运用平面单位面积倒格的旋转关系与整数 Gaussian 矩，严格证明全尺度方格鞍点及三角格非退化局部极小，并明确区分局部与全局比较。
 
 第三十二章在有理仿射晶体环面网格上用 Smith 同余解数与 Burnside 平均证明轨道计数的准多项式性，区分奇偶网格与平移条件；第三十三章通过子群 Möbius 反演和正规化子计算稳定子共轭类型，给方格循环群和八元二面体群的全部轨道重数及精确规范形。
+
+第三十四章用 Reynolds 投影和齐次幂字符推导一般有限正交群的 Molien 公式、符号加权公式及三维调和字符计数；第三十五章对完整四面体群与旋转群构造显式不变代数、唯一的镜映奇分解和差积平方关系，并由全部群元素类型独立核对 Hilbert 与调和级数。

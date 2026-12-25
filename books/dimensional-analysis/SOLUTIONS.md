@@ -1641,3 +1641,123 @@ $$
 原式为 $F(x)=\log x[1+(\log x)^{-\eta}]$，因 $\eta>\beta$，有 $(\log x)^{-\eta}=o((\log x)^{-\beta})$，以题给 $\beta$ 表达确实是 $a=0$。但使用真正的 $\eta$ 作为指数并取 $p=1,a=1$，(29.7) 给 $\log G(y)=y-y^{1-\eta}+o(y^{1-\eta})$，故 $G(y)/e^y\to0$。只知道 $u-t=o(t^{1-\beta})$ 不能推出 $u-t\to0$，因此不能推出逆尺度的相对误差趋零。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+记 $L(x)=2+\sin(\log\log x)\in[1,3]$。固定 $\lambda>0$ 时，$\log\log(\lambda x)-\log\log x=\log(1+\log\lambda/\log x)\to0$。正弦函数为 Lipschitz，故 $|L(\lambda x)-L(x)|\to0$；再除以 $L(x)\ge1$ 得比值趋一。乘回 $\lambda^\alpha$ 即得 (30.1)。对数尺度上 $g(t)=\log(2+\sin(\log t))$（$t>1$）。取 $x=\exp(\exp(\pi/2+2\pi n))$ 与 $x=\exp(\exp(3\pi/2+2\pi n))$，慢变因子分别为三与一，故没有极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+因 $\lambda_0>0$，充分大的 $x$ 有 $\lambda(x)\in[\lambda_0/2,2\lambda_0]$。于是
+$$
+ \left|\frac{F(\lambda(x)x)}{F(x)}-\lambda_0^\alpha\right|
+ \le
+ \sup_{\lambda\in[\lambda_0/2,2\lambda_0]}
+ \left|\frac{F(\lambda x)}{F(x)}-\lambda^\alpha\right|
+ +|\lambda(x)^\alpha-\lambda_0^\alpha|\to0.
+$$
+首项由一致收敛，次项由连续性。原逐点极限只为每个固定倍率提供一个最终尺度阈值，未直接保证变化倍率共享该阈值，必须补上统一性。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+固定任意 $\eta>0$，取 (30.5) 对应的 $X$，对 $x\ge X$ 用 $X$ 作比较基点，
+$$
+ C^{-1}F(X)(x/X)^{\alpha-\eta}
+ \le F(x)\le C F(X)(x/X)^{\alpha+\eta}.
+$$
+取对数除以 $\log x$，其下极限至少为 $\alpha-\eta$，上极限至多为 $\alpha+\eta$。让 $\eta$ 趋零得到极限 $\alpha$。如果 $\alpha>0$，可选 $\eta<\alpha$，则上述下界随 $x$ 趋无穷，所以 $F(x)\to\infty$；不需 $F$ 单调。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+括号趋一且为正，所以 $F$ 正则变动指数为 $-3/2$，定理30.4给
+$$
+ \int_x^\infty F(y)dy\sim 2xF(x)\sim2x^{-1/2}.
+$$
+直接展开积分，主项 $\int_x^\infty y^{-3/2}dy=2x^{-1/2}$，而振荡项绝对值至多为
+$$
+ \frac12\int_x^\infty y^{-5/2}dy=\frac13x^{-3/2}.
+$$
+故直接误差已有 $O(x^{-3/2})$，比所求主项低一阶，无需求振荡积分的精确值。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+对 $x>1,\lambda\ge1$，归一化比值为
+$$
+ \frac{\log(\lambda x)}{\log x}
+ =1+\frac{\log\lambda}{\log x}.
+$$
+固定 $x$ 时误差随 $\lambda$ 无界，所以 $\lambda\in[1,\infty)$ 上的上确界是无穷，不能一致趋零。即使选取 $\lambda(x)=x$，其比值也恒为二。定理30.2只针对固定的紧正区间，而此例的倍率可以无界增长，故不冲突。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+选 $x_1=e,c(x)=1,\epsilon(s)=\beta/\log s$。由于
+$$
+ \int_e^x\frac{\beta}{s\log s}ds=\beta\log\log x
+$$
+及 $\epsilon(s)\to0$，其指数恰为 $(\log x)^\beta$。若 $\beta<0$，该积分趋负无穷，指数项趋零。慢变不要求积分有有限极限。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+令 $x_1=e,c(x)=1,\epsilon(s)=\cos(\log\log s)/\log s$。换元 $u=\log\log s$，有
+$$
+ \int_e^x\frac{\epsilon(s)}s ds
+ =\int_0^{\log\log x}\cos u\,du=\sin(\log\log x).
+$$
+故 (31.5) 成立，且 $|\epsilon(s)|\le1/\log s\to0$，由定理31.1的反向结论 $L$ 慢变。沿 $x_n=\exp(\exp(\pi/2+2\pi n))$，取值 $e$；沿 $y_n=\exp(\exp(3\pi/2+2\pi n))$，取值 $e^{-1}$，故不收敛。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+先求 $D\log F_*=xF_*'/F_*$，再求导得
+$$
+ D^2\log F_*=
+ \frac{xF_*'}{F_*}+\frac{x^2F_*''}{F_*}
+ -\left(\frac{xF_*'}{F_*}\right)^2.
+$$
+由 (31.7)，左边趋零，第一项趋 $\alpha$，最后的平方趋 $\alpha^2$。移项得 $x^2F_*''/F_*\to\alpha^2-\alpha$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+记 $P_n(D)=D(D-1)\cdots(D-n+1)$。对 $n=1$ 恒等式显然；若 $P_n(D)F_*=x^n F_*^{(n)}$，对两边应用 $D-n$，由乘积求导得
+$$
+ (D-n)(x^nF_*^{(n)})=x^{n+1}F_*^{(n+1)}.
+$$
+因 $D$ 的多项式彼此可交换，归纳证明恒等式。令 $H=\log F_*$，则 $DF_*=F_* DH$。一般的 $D^jF_*/F_*$ 是 $DH,\ldots,D^jH$ 的多项式：从 $Q_0=1$、$Q_{j+1}=DQ_j+(DH)Q_j$ 逐次得到，其中 $D$ 对任意 $D^rH$ 作用产生 $D^{r+1}H$。在 $DH\to\alpha$ 且 $D^rH\to0$（$r\ge2$）时，该多项式只有 $(DH)^j$ 的项保留，因归纳中 $DQ_j$ 的每项都至少含一个高阶导数。因此 $D^jF_*/F_*\to\alpha^j$。将 $P_n$ 的有限多项式展开代入即得
+$$
+ \frac{x^n F_*^{(n)}}{F_*}\to P_n(\alpha)
+ =\alpha(\alpha-1)\cdots(\alpha-n+1).
+$$
+若某个因子为零，对应的极限是零，不意味着存在非零领先渐近项。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+记 $L(x)=1+\sin(x^2)/(4x)>0$。因 $L(x)\to1$，$x^2/F(x)\to1$，且 $x^2$ 的对数导数为二、高阶对数导数为零。原函数却有
+$$
+ xF'/F=2+\frac{x\cos(x^2)/2-\sin(x^2)/(4x)}
+                         {1+\sin(x^2)/(4x)}.
+$$
+沿 $x_n=\sqrt{2\pi n}$，正弦为零、余弦为一，所求量为 $2+x_n/2\to+\infty$；沿 $y_n=\sqrt{(2n+1)\pi}$，正弦为零、余弦为负一，所求量为 $2-y_n/2\to-\infty$。函数等价不能推出导数等价。
+
+</div>

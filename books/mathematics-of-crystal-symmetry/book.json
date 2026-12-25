@@ -179,6 +179,16 @@
       "title": "第三十三章　不只数对称不等价位置，怎样按稳定子和轨道大小把有限网格拆开"
     },
     {
+      "id": "molien-formula-and-harmonic-character-counts",
+      "file": "34_molien_formula_and_harmonic_character_counts.md",
+      "title": "第三十四章　从群元素的特征值一次清点所有次数的不变量"
+    },
+    {
+      "id": "tetrahedral-invariant-algebras-and-reflection-odd-sectors",
+      "file": "35_tetrahedral_invariant_algebras_and_reflection_odd_sectors.md",
+      "title": "第三十五章　四面体点群的显式不变量与旋转后保留的镜映奇部分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

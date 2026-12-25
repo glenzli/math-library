@@ -39,6 +39,9 @@
 28. [第二十八章　响应尺度的第二项怎样传入反函数，又怎样在串联变换中消失](28_two_term_power_inverse_and_composition_cancellation.md)
 29. [第二十九章　逆尺度带对数时，怎样求下一项；主指数为零又为何完全不同](29_logarithmic_inverse_corrections_and_zero_index_instability.md)
 
+30. [第三十章　没有单调性时，固定倍率的正则变动仍能控制所有相近倍率吗](30_measurable_regular_variation_uniformity_potter_bounds.md)
+31. [第三十一章　不规则慢变函数为什么总能换成具有小对数导数的平滑等价函数](31_slow_variation_integral_representation_smooth_equivalence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第二十六章严格区分两项幂积分的非临界、对数与全局常数修正，并计算对数慢变化的相对次项；第二十七章证明低频Laplace两项展开及临界转换，以正测度振荡尾部反例说明二阶Tauberian障碍，并在余累计具额外单调性时恢复第二项。
 
 第二十八章在明确两项幂展开下证明严格逆函数的次项与精度判据，并分类复合修正的竞争和消项；第二十九章细化幂与对数的逆尺度展开，给出零指数反演的三种误差敏感情形及快速变动结论。
+
+第三十章在可测正则变动的比例定义下，借两个大测度集合的交叠证明移动倍率局部一致性，推出双向 Potter 幂界及无单调性的积分渐近；第三十一章在对数尺度构造移动平均与光滑平均，严格证明 Karamata 积分表示及光滑渐近等价代表，区分函数值等价与原函数导数的不可替换性。

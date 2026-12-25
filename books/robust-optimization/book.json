@@ -159,6 +159,16 @@
       "title": "第二十九章　只知道区间随机量的前两个矩，第三个矩最多和最少可以是多少"
     },
     {
+      "id": "interval-fourth-moment-gaussian-lobatto-extremizers",
+      "file": "30_interval_fourth_moment_gaussian_lobatto_extremizers.md",
+      "title": "第三十章　前三个区间矩固定后，第四阶矩的边界为何分别由两点和三点实现"
+    },
+    {
+      "id": "interval-canonical-moment-width-and-reflection",
+      "file": "31_interval_canonical_moment_width_and_reflection.md",
+      "title": "第三十一章　从嵌套矩区间提取无量纲坐标：前四阶规范矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

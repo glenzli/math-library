@@ -54,6 +54,9 @@
 38. [第三十八章　交替导数的符号如何刻画非负 Laplace 混合：Bernstein–Widder 表示](38_bernstein_widder_via_hausdorff_sampling.md)
 39. [第三十九章　导数完全单调的非负函数，为什么能够生成一整族非负 Laplace 混合](39_bernstein_functions_and_exponential_laplace_mixtures.md)
 
+40. [第四十章　在 Bernstein 函数中再要求混合密度完全单调，怎样得到 Stieltjes 型积分](40_complete_bernstein_functions_and_stieltjes_representations.md)
+41. [第四十一章　非零 Stieltjes 函数与完全 Bernstein 函数为什么互为倒数](41_stieltjes_reciprocals_rational_interlacing_and_measure_closure.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -91,3 +94,5 @@
 第三十六章从稳定正跳的小运行时间跨越概率求逆时钟的精确负矩和分数热核的维数相关中心奇性；第三十七章区分核可积性、亚临界 Young 估计、临界弱型与内部强型及不可逾越的强范数端点。
 
 第三十八章由交替差分与 Hausdorff 抽样构造完全单调函数的 Bernstein–Widder 唯一非负 Laplace 表示，借指数倾斜推广到无限质量；第三十九章积分导数表示建立 Bernstein 函数三元组刻画，用正卷积级数与紧化证明指数完全单调、表示测度卷积恒等及反向判据。
+
+第四十章由完全单调混合密度和非负积分交换完整证明完全 Bernstein 函数、Stieltjes 函数的等价结构、紧区间有限表示及导数矩唯一性；第四十一章证明有限 Stieltjes 与完全 Bernstein 有理函数的实零点交错及留数符号，再用紧区间非负测度的点态闭性与有限原子逼近建立一般非零倒数定理。

@@ -254,6 +254,16 @@
       "title": "第四十八章　混合许多有限概率态时，额外熵正好记录了多少来源标签的信息"
     },
     {
+      "id": "convex-f-divergence-data-processing-and-variational-duality",
+      "file": "49_convex_f_divergence_data_processing_and_variational_duality.md",
+      "title": "第四十九章　相对熵背后的共同凸性：有限概率分布的散度、粗粒化及对偶证书"
+    },
+    {
+      "id": "dobrushin-hinge-divergence-contraction-and-sharp-erasure",
+      "file": "50_dobrushin_hinge_divergence_contraction_and_sharp_erasure.md",
+      "title": "第五十章　随机粗粒化的散度下降有多快：折线凸函数与 Dobrushin 收缩系数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

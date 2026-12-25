@@ -159,6 +159,16 @@
       "title": "第二十九章　逆尺度带对数时，怎样求下一项；主指数为零又为何完全不同"
     },
     {
+      "id": "measurable-regular-variation-uniformity-potter-bounds",
+      "file": "30_measurable_regular_variation_uniformity_potter_bounds.md",
+      "title": "第三十章　没有单调性时，固定倍率的正则变动仍能控制所有相近倍率吗"
+    },
+    {
+      "id": "slow-variation-integral-representation-smooth-equivalence",
+      "file": "31_slow_variation_integral_representation_smooth_equivalence.md",
+      "title": "第三十一章　不规则慢变函数为什么总能换成具有小对数导数的平滑等价函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

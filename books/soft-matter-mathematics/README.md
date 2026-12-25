@@ -40,6 +40,9 @@
 30. [第三十章　端点相距不远，整条 Gaussian 开链的空间范围仍可以很大](30_gaussian_open_chain_gyration_neumann_modes.md)
 31. [第三十一章　把理想 Gaussian 链闭合成环，回转半径的谱与涨落怎样改变](31_gaussian_ring_chain_bridge_periodic_modes.md)
 
+32. [第三十二章　很小的 Gaussian 链回转半径怎样出现：指数倾斜与小偏差率](32_gaussian_chain_small_deviation_exponential_tilting.md)
+33. [第三十三章　很大的 Gaussian 链回转半径主要来自第一模式](33_gaussian_chain_large_tail_first_mode.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第二十八章用球面切向扩散建立理想半柔性链的方向记忆、精确二阶位移和方向条件协方差；第二十九章推导四阶矩线性封闭、短链方差及四时刻积分核，以连续鞅分解证明长链的完整 Brownian 路径极限。
 
 第三十章以中心化 Brownian 开链的 Neumann 协方差谱求平方回转半径的表示、矩和 Laplace 变换；第三十一章对 Gaussian 闭环的中心化 bridge 推出周期双重谱及完整分布，以严格谱耦合比较开链与环链，并区分路径条件化与普通弱收敛。
+
+第三十二章从理想 Gaussian 开链与环链平方回转半径的 Laplace 变换建立相同的精确对数小偏差率，并说明固定模式截断为何失效；第三十三章用 Gamma 尾的卷积定理给出两种大值尾各自的指数率、幂次和完整首常数，区分最大特征值与高模式校正。

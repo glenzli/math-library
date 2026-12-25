@@ -1396,3 +1396,119 @@ $\|E\|_2^2=(1+2^2)(1/2)^2=5/4>1$。对 $A=I$，$B=I-E^\mathsf TE=\operatorname{d
 $F=\operatorname{diag}(0,0.2,0.85)$，而 $T$ 仅在第 $(1,2)$ 处为 $0.6$。分开估计平方和 $0.85^2+0.6^2=1.0825>1$，无法认证。但是 $E^\mathsf TE=\operatorname{diag}(0,0.4,0.7225)$，所以 $\|E\|_2^2=0.7225<1$。同时 $H=\operatorname{diag}(1,0.96,0.2775)$，$\|TH^{-1/2}\|_2^2=0.36/0.96=3/8<1$，精确判据成功。失败的粗界将分别实现最大值的不同误差方向叠加起来，实际并无这个方向。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$Q_1=\operatorname{diag}(1,0),Q_2=\operatorname{diag}(0,1)$，故
+$S=\operatorname{diag}(1/4,3/4)$，$\mu=1/4$，由 (28.4) 得 $b_1=1-\mu=3/4$。水平方向向量属于 $S$ 最小特征空间，故达到最坏比例；直接看，只有概率 $1/4$ 抽到水平线才把该误差消除。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+两个松弛系数均给 $\omega(2-\omega)=3/4$。于是
+$$
+ b_{1/2}=b_{3/2}=1-(3/4)(1/4)=13/16,
+ \qquad b_1=3/4=12/16.
+$$
+较小或较大的系数都使最坏一步平均能量比例增加 $1/16$，完全修正 $\omega=1$ 较优。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+水平分量在前 $k$ 次从未抽到水平空间时仍为二，概率 $(3/4)^k$；垂直分量在前 $k$ 次从未抽到垂直空间时仍为一，概率 $(1/4)^k$。故
+$$
+ \mathbb E e_k=(2(3/4)^k,(1/4)^k)^{\mathsf T},
+ \qquad
+ \mathbb E\|e_k\|^2=4(3/4)^k+(1/4)^k.
+$$
+每个分量只有原值或零，平方能量分量相加，不需要声称两事件独立；对于 $k\ge1$ 它们实际上互斥。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+$S=\operatorname{diag}(p_1+p_3,p_2)$，故 $\mu=\min(p_1+p_3,p_2)\le1/2$，因为两数相加一。等号的充要条件为 $p_2=1/2,p_1+p_3=1/2$，因此所有最优严格正概率为 $(t,1/2,1/2-t)$，$0<t<1/2$。三空间均匀抽样给 $\mu=1/3$，水平重复空间被过度分配，故不是最优。几何方向与选择编号并不等价。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由 (28.5)，$\mathbb E\|e_k\|_A^2\le9(4/5)^k$，所以 Markov 不等式给
+$$
+ \mathbb P(\|e_k\|_A^2>1)\le\min(1,9(4/5)^k).
+$$
+要使上界至多 $1/10$，需 $(4/5)^k\le1/90$，即 $k\ge\log90/\log(5/4)$。该比值约为 $20.17$，故取整数 $k=21$ 足够，且这是该几何证书给出的最小整数步数。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+此时 $c=0$，故 $T=\operatorname{diag}(1/3,2/3)$，由 (29.6) 得 $\rho=2/3$。$S$ 的特征值为 $1/3,2/3$，从而 $b=1-\mu=2/3$。两个因子相等，因正交方向不会在不同投影间产生新方向。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+代入公式，
+$$
+ \rho=(1+1/4)/2=5/8,\qquad
+ b=(1+1/2)/2=3/4,\qquad b^2=9/16.
+$$
+因 $9/16<10/16<12/16$，三个数满足 $b^2<\rho<b$。它们分别为最坏平均误差的平方指数、最坏平均能量的长期指数和重复使用锐一步最坏界的指数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+记 $d_i=u_i^{\mathsf T}y_0$。由 (29.1)，
+$$
+ X_1=p d_1^2R_1+(1-p)d_2^2R_2.
+$$
+再乘一次二维传递矩阵，
+$$
+ \begin{aligned}
+ X_2={}&[p^2d_1^2+p(1-p)c^2d_2^2]R_1\\
+ &+[p(1-p)c^2d_1^2+(1-p)^2d_2^2]R_2 .
+ \end{aligned}
+$$
+因 $\operatorname{tr}R_i=1$，取迹得
+$$
+ \mathbb E\|y_2\|^2
+ =[p^2+p(1-p)c^2]d_1^2+
+ [(1-p)^2+p(1-p)c^2]d_2^2.
+$$
+这保留初始方向在两个余空间投影的分量，并不只使用初始单位能量。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+记 $E_{ij}=e_i e_j^{\mathsf T}$。第 $i$ 个修正的余投影 $R_i$ 为将第 $i$ 坐标置零而保持其它坐标的对角矩阵。于是 $R_iE_{jj}R_i$ 在 $i=j$ 时为零，否则恒为 $E_{jj}$，故 $M(E_{jj})=(1-p_j)E_{jj}$。对 $j\ne k$，$R_i(E_{jk}+E_{kj})R_i$ 在 $i\in\{j,k\}$ 时为零，否则保持，故这类基的特征值为 $1-p_j-p_k$。最大值因此为 $\rho=1-\min_i p_i$，正好等于 $b$。又 $M^k(I)=\sum_j(1-p_j)^kE_{jj}$，所以 $b_k=b^k$ 对每个整数步数成立，此时重复一步最坏界确实锐。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+用 $R_1R_2R_1=c^2R_1$ 及对称式，
+$$
+ M(R_1+R_2)=\tfrac12(1+c^2)(R_1+R_2)
+ =\rho(R_1+R_2).
+$$
+而 $M(I)=\tfrac12(R_1+R_2)$，故对 $k\ge1$，
+$$
+ M^k(I)=\tfrac12\rho^{k-1}(R_1+R_2).
+$$
+两个余投影与原校正投影一样具有夹角 $\theta$，其和的特征值为 $1+c$、$1-c$（也由迹二及行列式 $1-c^2$ 可直接核对）。由 (29.3)，
+$$
+ b_k=\frac{1+c}{2}\rho^{k-1}=b\rho^{k-1}.
+$$
+这给每步最坏平均平方能量的精确值，不仅是渐近指数。
+
+</div>

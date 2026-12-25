@@ -159,6 +159,16 @@
       "title": "第二十九章　有限色立体的表面积、方向投影及体积灵敏度，为什么能从每对或每组三个向量直接得到"
     },
     {
+      "id": "symmetric-john-ellipsoid-contact-certificate",
+      "file": "30_symmetric_john_ellipsoid_contact_certificate.md",
+      "title": "第三十章　中心对称凸体的最大内接椭球，怎样由有限接触方向精确认证"
+    },
+    {
+      "id": "loewner-ellipsoid-polarity-and-zonotope-frame-bounds",
+      "file": "31_loewner_ellipsoid_polarity_and_zonotope_frame_bounds.md",
+      "title": "第三十一章　最小外接椭球与最大内接椭球的极对偶，以及 zonotope 的显式上下界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

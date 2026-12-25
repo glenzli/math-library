@@ -154,6 +154,16 @@
       "title": "第二十八章　对大正定矩阵只改变几个方向时，怎样把行列式与正定性证书缩到小矩阵"
     },
     {
+      "id": "polynomial-minimax-alternation-and-divided-difference-duality",
+      "file": "29_polynomial_minimax_alternation_and_divided_difference_duality.md",
+      "title": "第二十九章　用有限交错点证明一个多项式已达到全区间最优一致逼近"
+    },
+    {
+      "id": "remez-exchange-and-global-uniform-error-brackets",
+      "file": "30_remez_exchange_and_global_uniform_error_brackets.md",
+      "title": "第三十章　交错点怎样逐次提高严格下界，以及怎样补上全区间的误差上界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

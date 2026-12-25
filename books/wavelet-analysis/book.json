@@ -184,6 +184,16 @@
       "title": "第三十四章　把帐篷函数求导就回到 Haar：能量正交与任意二进网格的锐误差"
     },
     {
+      "id": "levy-ciesielski-brownian-faber-schauder-series",
+      "file": "35_levy_ciesielski_brownian_faber_schauder_series.md",
+      "title": "第三十五章　给每个 Faber–Schauder 帐篷一个独立高斯系数，就得到 Brownian 连续路径"
+    },
+    {
+      "id": "brownian-bridge-dyadic-interpolation-sharp-uniform-rate",
+      "file": "36_brownian_bridge_dyadic_interpolation_sharp_uniform_rate.md",
+      "title": "第三十六章　二进折线何时逼近 Brownian 路径，最大误差为什么多一个对数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

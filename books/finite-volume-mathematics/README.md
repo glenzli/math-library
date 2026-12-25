@@ -38,6 +38,9 @@
 27. [第二十七章　只有两个网格点，为什么相对熵的最快统一衰减常数仍不总等于两倍谱隙](27_two_point_modified_log_sobolev_sharp_and_asymmetric.md)
 28. [第二十八章　把许多独立方向组成乘积图，为什么熵衰减常数不需要再除以维数](28_tensorized_entropy_dissipation_product_graphs.md)
 
+29. [第二十九章　相对熵之外的平方函数熵：两点与乘积图上的 Gross 对数 Sobolev 不等式](29_gross_log_sobolev_two_point_and_tensorization.md)
+30. [第三十章　扩散能把低阶范数压进高阶范数：Boolean 立方体上的锐超收缩](30_cube_hypercontractivity_and_low_degree_polynomial_norms.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -61,3 +64,5 @@
 第二十五章对非线性扩散势构造逆变量的凸隐式解，证明单元加权比较、L1 收缩和一般凸熵不等式；第二十六章用锐离散链式差、正均值的协方差界与图谱隙证明退化幂通量的连续及隐式平方偏差指数收缩。
 
 第二十七章精确化简两点可逆扩散熵耗散为双向相对熵，证明平衡对称时锐常数为两倍谱隙、偏权时严格降低且在非平衡点达到；第二十八章从条件熵凸性与切片分解证明乘积图的最优熵耗散常数为最慢坐标常数，适用于相关初态和隐式推进。
+
+第二十九章区分平方熵 Gross 对数 Sobolev 与修正熵耗散不等式，证明对称两点的锐常数及其乘积图张量化；第三十章由离散幂差、变化指数范数微分推导立方体锐超收缩关系及低次数 Walsh 多项式范数界。

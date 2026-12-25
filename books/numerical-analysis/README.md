@@ -302,6 +302,38 @@
 274. [第二百七十四章 积分 Legendre 基、稀疏谱矩阵与求积扰动](274_integrated_legendre_galerkin_basis_sparse_matrices_and_quadrature.md)
 275. [第二百七十五章 平衡通量、超圆恒等式与能量误差证书](275_equilibrated_flux_hypercircle_and_energy_error_certificates.md)
 276. [第二百七十六章 一维谱元静态凝聚、界面 Schur 补与误差分解](276_spectral_element_static_condensation_interface_schur_and_error_split.md)
+277. [第二百七十七章 加性与乘性 Schwarz 修正、稳定分解和谱界](277_additive_multiplicative_schwarz_subspace_corrections_and_stable_splitting.md)
+278. [第二百七十八章 变分两网格：平滑、粗校正与一维 Poisson 的统一收缩](278_variational_two_grid_smoothing_coarse_approximation_and_uniform_poisson_bound.md)
+279. [第二百七十九章 不精确粗解、递归 W 循环与多层统一谱界](279_inexact_coarse_solves_recursive_w_cycles_and_uniform_multilevel_bounds.md)
+280. [第二百八十章 多重网格工作量、嵌套迭代与残量精度预算](280_multigrid_work_nested_iteration_and_residual_accuracy_budget.md)
+281. [第二百八十一章 标量守恒律有限体积、单调性、L1 收缩与迎风扩散](281_scalar_finite_volume_monotonicity_l1_contraction_and_upwind_diffusion.md)
+282. [第二百八十二章 Godunov 与 Rusanov 数值通量、离散 Kružkov 熵不等式](282_godunov_rusanov_fluxes_and_discrete_kruzkov_entropy_inequality.md)
+283. [第二百八十三章 Minmod 通量限制、TVD 高分辨率与线性阶数障碍](283_minmod_flux_limiting_tvd_and_godunov_linear_order_barrier.md)
+284. [第二百八十四章 SSP Runge–Kutta 凸组合、TVD 时间步与阶段精度](284_ssp_runge_kutta_convex_decomposition_tvd_and_stage_accuracy.md)
+285. [第二百八十五章 有限体积 WENO5 重构、候选模板与最优权重](285_finite_volume_weno5_cell_average_reconstruction_and_optimal_weights.md)
+286. [第二百八十六章 WENO-JS 光滑指示器、临界点与权重渐近精度](286_weno_js_smoothness_indicators_critical_points_and_weight_asymptotics.md)
+287. [第二百八十七章 不连续 Galerkin 平流、单元守恒与跳跃能量恒等式](287_discontinuous_galerkin_advection_conservation_and_jump_energy_identity.md)
+288. [第二百八十八章 DG 迹与逆不等式、时间离散能量和中心通量 CFL](288_dg_trace_inverse_estimates_and_time_discrete_energy_stability.md)
+289. [第二百八十九章 对称内部惩罚 DG、扩散通量与强制性证书](289_symmetric_interior_penalty_dg_coercivity_and_consistency_error.md)
+290. [第二百九十章 Nitsche 弱 Dirichlet 边界、一致性与惩罚阈值](290_nitsche_weak_dirichlet_enforcement_penalty_threshold_and_consistency.md)
+291. [第二百九十一章 混合 Poisson 通量与势、离散 inf-sup 和交换投影](291_mixed_poisson_flux_potential_infsup_and_commuting_projection.md)
+292. [第二百九十二章 Raviart–Thomas RT0 通量基、Piola 映射与散度交换](292_raviart_thomas_rt0_flux_basis_piola_mapping_and_divergence_commutation.md)
+293. [第二百九十三章 RT0 混合杂交化、局部消元与骨架 Schur 补](293_hybridized_rt0_local_elimination_and_skeleton_schur_complement.md)
+294. [第二百九十四章 离散 Stokes inf-sup、压力 Schur 补与精确块预条件谱](294_stokes_discrete_infsup_pressure_schur_and_exact_block_preconditioning.md)
+295. [第二百九十五章 质量加权散度约束投影、压力校正与分裂误差](295_mass_weighted_divergence_free_projection_and_pressure_splitting_error.md)
+296. [第二百九十六章 增广 Lagrangian、Schur 逆恒等式与罚法误差](296_augmented_lagrangian_schur_inverse_identity_and_penalty_method_error.md)
+297. [第二百九十七章 Theta 时间法的 A/L 稳定与非线性收缩边界](297_theta_methods_a_l_stability_and_nonlinear_contractivity.md)
+298. [第二百九十八章 BDF2 的 G 稳定、变步长零稳定与真实缺陷预算](298_bdf2_g_stability_variable_step_zero_stability_and_defect_budget.md)
+299. [第二百九十九章 隐式 Runge–Kutta 代数稳定、Gauss 与 Radau 收缩结构](299_implicit_runge_kutta_algebraic_stability_gauss_radau_contractivity.md)
+300. [第三百章 Radau IIA2 配点、三阶一致性与刚性阶段残量证书](300_radau_iia2_collocation_third_order_and_stiff_stage_residual_certificate.md)
+301. [第三百零一章 IMEX Euler 刚性–非刚性分裂、收缩与残量预算](301_imex_euler_stiff_nonstiff_splitting_contractivity_and_residual_budget.md)
+302. [第三百零二章 Lie–Strang 流分裂、交换子缺陷和收缩误差预算](302_lie_strang_operator_splitting_commutator_defect_and_contractive_budget.md)
+303. [第三百零三章 指数 Euler 与 ETD2：时变源项逼近及误差预算](303_exponential_euler_etd2_time_dependent_source_and_error_budget.md)
+304. [第三百零四章 指数 Rosenbrock Euler：冻结雅可比与近似作用认证](304_exponential_rosenbrock_euler_frozen_jacobian_and_residual_certificates.md)
+305. [第三百零五章 辛 Euler：保持正则辛形式与谐振子修正能量](305_symplectic_euler_canonical_two_form_and_modified_oscillator_energy.md)
+306. [第三百零六章 Störmer–Verlet：对称辛积分与长时间能量预算](306_stormer_verlet_symplectic_reversibility_and_long_time_energy_budget.md)
+307. [第三百零七章 Euler–Maruyama：均方矩与强收敛半阶](307_euler_maruyama_mean_square_moments_and_strong_convergence.md)
+308. [第三百零八章 标量 Milstein：Itô–Taylor 余项与强一阶误差传播](308_scalar_milstein_ito_taylor_defect_and_strong_order_one.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -578,3 +610,35 @@
 第二百七十三章从一维椭圆弱形式推导能量投影与真实残量的精确误差尺度，辨别离散残量与连续误差；第二百七十四章构造积分Legendre导数归一基、稀疏变系数谱矩阵，给出求积精确次数、欠积分反例及组装和代数误差预算。
 
 第二百七十五章证明平衡通量超圆能量误差恒等式、严格正反应项的配对平衡及不精确平衡预算，并处理系数界面；第二百七十六章推导谱元内部静态凝聚、界面Schur补及纯扩散有效刚度，给出离散求解能量在局部内部与界面之间的精确分解。
+
+第二百七十七章以能量投影推导加性和乘性Schwarz子空间修正、覆盖正性和稳定分解谱界；第二百七十八章建立变分两网格平滑/逼近收缩判据，并对一维Dirichlet Poisson逐边证明网格规模无关的收缩界。
+
+第二百七十九章从不精确粗解能量正交分解推导对称V/W循环递推、统一W循环收缩与近似逆谱夹逼；第二百八十章分析递归工作量、嵌套迭代精度尺度、一维线性有限元相邻解差及预条件残量验收证书。
+
+第二百八十一章建立标量有限体积守恒、CFL保序、L1收缩/TVD与迎风二项扩散、真实缺陷预算；第二百八十二章建立Godunov/Rusanov通量单调性与Burgers界面传播、离散Kružkov熵不等式和其适用边界。
+
+第二百八十三章由Minmod受限通量严格证明TVD和增量最大值原理、局部二阶条件及线性单调阶数障碍；第二百八十四章推导SSP RK2/RK3阶段凸组合、非线性Taylor阶条件、一般SSP步长与守恒预算。
+
+第二百八十五章从有限体积单元积分矩推导WENO5三阶候选、五阶理想权重及非线性精度条件；第二百八十六章建立Jiang–Shu光滑指示器、非临界/临界权重渐近及跨间断抑制预算，辨析正则参数和保界限制。
+
+第二百八十七章推导不连续Galerkin平流的单元守恒、Legendre质量矩阵和中心/迎风跳跃能量恒等式；第二百八十八章建立多项式迹与逆界、显式Euler反例和隐式能量恒等式、中心通量RK3充分CFL条件。
+
+第二百八十九章构造周期扩散SIPG一致对称型、惩罚强制性和Céa型扩充范数误差，并给出惩罚不足反例；第二百九十章构造Nitsche弱Dirichlet一致性、非齐次载荷及惩罚尺度，推导单线性单元精确正定阈值和弱边界误差证书。
+
+第二百九十一章构造一维连续通量/分片常数势混合有限元，证明离散inf-sup、交换投影、Schur正定和局部守恒误差；第二百九十二章构造二维RT0通量基、Piola映射、散度交换及图论满射、边通量守恒与块求解。
+
+第二百九十三章推导RT0杂交化局部消元、内部骨架Schur正定及原混合方程等价；第二百九十四章建立离散Stokes inf-sup、压力Schur质量矩阵谱夹逼、精确块预条件三点谱和粘性尺度。
+
+第二百九十五章推导质量加权散度约束投影、整体与压力分裂度量、动量残量及能量误差证书；第二百九十六章建立增广Lagrangian逆Schur恒等式、速度/压力谱权衡和单独罚法近似误差。
+
+第二百九十七章证明Theta时间法线性A/L稳定性、阶数、内点评价非线性耗散收缩及梯形反例；第二百九十八章推导BDF2固定步长G稳定、A稳定根、变步长比值零稳定和真实缺陷联合能量预算。
+
+第二百九十九章证明隐式Runge–Kutta代数稳定非线性耗散收缩、Gauss与Radau IIA系数和A/L稳定；第三百章建立Radau IIA2配点系数、非线性三阶Taylor条件、全空间耗散阶段可解性和刚性无关真实阶段残量预算。
+
+第三百零一章建立IMEX Euler分量稳定性、隐式耗散resolvent、整体收缩和实际子解残量预算；第三百零二章推导Lie/Strang精确流分裂交换子缺陷、嵌套交换子常数与全程子流近似误差认证。
+
+第三百零三章由变常数卷积的时变源项插值证明指数 Euler/ETD2 的局部与全局阶及实现误差预算；第三百零四章冻结雅可比局部线性化，证明指数 Rosenbrock Euler 的余项、扰动与近似作用认证。两章各给出五道完整配对题解。
+
+第三百零五章构造辛 Euler 的正则子流、谐振子修正能量与稳定范围；第三百零六章证明 Störmer–Verlet 的对称性、二阶一致性、振子长时能量/相位界与状态依赖步长边界。两章各给出五道完整配对题解。
+
+第三百零七章建立Euler–Maruyama条件矩、连续插值强半阶及几何布朗运动精确耦合误差；第三百零八章从Itô二重积分推导标量Milstein、条件局部余项和均方传播、强一阶与精确例证。两章各给出五道完整配对题解。

@@ -219,6 +219,16 @@
       "title": "第四十一章　用正多面体的顶点取球面平均，为什么有的六个点已精确到三次，有的十二个点精确到五次"
     },
     {
+      "id": "positive-odd-spherical-cubature-hemisphere-rank-and-antipodality",
+      "file": "42_positive_odd_spherical_cubature_hemisphere_rank_and_antipodality.md",
+      "title": "第四十二章　不预设反足对称，奇次数球面求积为何仍需足够多的节点"
+    },
+    {
+      "id": "tight-spherical-cubature-reproducing-kernel-and-low-degree-obstructions",
+      "file": "43_tight_spherical_cubature_reproducing_kernel_and_low_degree_obstructions.md",
+      "title": "第四十三章　当节点数达到秩下界，再生核怎样强制球面节点的夹角"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

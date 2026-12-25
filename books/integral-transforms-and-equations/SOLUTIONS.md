@@ -2111,3 +2111,92 @@ $$
 表示中 $\nu=0$，故 $\rho_t=e^{-tb}\delta_{ta}$。其 Laplace 变换为 $e^{-tb}e^{-tax}$。卷积 $\rho_t*\rho_s=e^{-(t+s)b}\delta_{(t+s)a}=\rho_{t+s}$。对 $t>0$，总质量等于一当且仅当 $b=0$；$t=0$ 时无论 $b$ 为何均为 $\delta_0$。
 
 </div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+(40.5) 的常数和线性系数分别为 $a=2,b=3$，测度 $\mu=5\delta_4$。由 $m(r)=\int s e^{-sr}\mu(ds)$，密度为 $20e^{-4r}$，且 $\int_0^\infty(1-e^{-xr})20e^{-4r}dr=5x/(x+4)$。除以 $x$ 后为 $F(x)/x=2/x+3+5/(x+4)$，正是 Stieltjes 表示。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$g'=-x^{-2}-3(x+4)^{-2}$，$g''=2x^{-3}+6(x+4)^{-3}$。对任意 $k\ge1$，
+$$
+ (-1)^k g^{(k)}(x)=k!\left(x^{-k-1}+3(x+4)^{-k-1}\right)>0.
+$$
+又 $g(x)>0$，所以包括零阶在内完全单调。常数项二对所有正阶导数无贡献。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+用 (40.6) 对 $\mu(ds)=\mathbf1_{\{s\ge1\}}ds/s$ 交换积分，得到
+$$
+ \log(1+x)=\int_0^\infty(1-e^{-xr})
+                  \left(\int_1^\infty e^{-sr}ds\right)dr
+           =\int_0^\infty(1-e^{-xr})e^{-r}\frac{dr}{r}.
+$$
+密度 $e^{-r}/r$ 本身正是非负测度 $\mathbf1_{\{s\ge1\}}ds$ 的 Laplace 变换，所以完全单调。其零端按 $r$ 加权为 $e^{-r}$ 可积，无穷端指数衰减，满足 Bernstein 表示条件。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+普通 Bernstein 表示为 $a=b=0,\nu=\delta_1+2\delta_3$。由定理39.1的唯一性，其他 Bernstein 表示的测度必须相同。该测度在两个单点各有正质量，而所有对 Lebesgue 测度绝对连续的测度对任一单点质量为零，因此不可能改为具有完全单调密度的表示。故它是普通 Bernstein 函数，但不是完全 Bernstein。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+两端原子质量是 $2,3$，中间 $\mu=4\delta_1$ 加权后质量为 $4/(1+1)=2$，对应 $t=1/2$。故 $\rho=2\delta_0+2\delta_{1/2}+3\delta_1$。其总质量为七，和 $g(1)=2+3+2=7$ 相同。由 (40.8)，$g'(1)=-[2+2(1/2)]=-3$，直接微分也为 $-2-4/4=-3$。$x\to\infty$ 时 $g\to3$，$x\downarrow0$ 时 $xg\to2$，分别为一端和零端的原子质量。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$1/g=(x+3)/2=3/2+x/2$，所以 $A=3/2,B=1/2$，原子测度为空，函数是一次多项式，无有限极点。原 $g$ 只有 $-3$ 一个极点，没有有限零点；这也与 $b=0,n=1$ 的引理41.1一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$g(x)=2(x+1)/[x(x+2)]$，故极点为 $0,-2$，零点为 $-1$，正好夹在极点之间。倒数
+$$
+ \frac{x(x+2)}{2(x+1)}
+       =\frac x2+\frac{x}{2(x+1)}
+$$
+具有零常数、线性系数 $1/2$、一个 $s=1$ 的权重 $1/2$，全为非负。极点 $-1$ 的留数为 $-1/2$，符合定理41.2的符号要求。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$F(x)=(2x+2)/(x+2)$，极点 $-2$、零点 $-1$，后者位于最右极点与零之间。倒数
+$$
+ \frac{x+2}{2(x+1)}=\frac12+\frac1{2(x+1)}.
+$$
+故 Stieltjes 的常数 $b=1/2$、零端质量 $a=0$，混合测度 $\mu=\tfrac12\delta_1$。留数为 $+1/2$，符合定理41.3。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+直接有 $1/F=(x+1)/x=1+1/x$，所以 $b=1,a=1$ 而 $\mu=0$。$F$ 在零端等于零且右导数非零；倒数正好有 $x=0$ 处的简单极点，不属于 $s>0$ 上的普通原子项。也可借 (40.3) 确认 $\lim_{x\downarrow0}x/F(x)=1$，所以任何 Stieltjes 表示都必须有端点系数一。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+例40.5证明 $x^\alpha$ 完全 Bernstein 且正，定理41.5立即给倒数 $x^{-\alpha}$ 是 Stieltjes。直接令
+$C=\int_0^\infty t^{-\alpha}/(1+t)dt$，它有限正：零端幂指数 $-\alpha>-1$，无穷端为 $-\alpha-1<-1$。换元 $s=xt$ 给
+$$
+ \int_0^\infty\frac{s^{-\alpha}}{x+s}ds=x^{-\alpha}C.
+$$
+因此可取 $a=b=0$、$\mu(ds)=s^{-\alpha}ds/C$，其 (40.1) 的加权积分恰等于一。两种证明得到相同类型的表示，测度唯一性由命题40.3保证。
+
+</div>

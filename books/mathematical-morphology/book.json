@@ -249,6 +249,16 @@
       "title": "第四十七章　每次挑一个仍偏离对称的方向，为什么凸体最终能被压成圆盘"
     },
     {
+      "id": "affine-inertia-covariance-determinant-and-ellipse-equality",
+      "file": "48_affine_inertia_covariance_determinant_and_ellipse_equality.md",
+      "title": "第四十八章　不区分形状的拉长和压扁：协方差行列式为何由椭圆最小化"
+    },
+    {
+      "id": "inertia-deficit-symmetric-difference-and-convex-hausdorff-stability",
+      "file": "49_inertia_deficit_symmetric_difference_and_convex_hausdorff_stability.md",
+      "title": "第四十九章　接近最优的仿射惯量，究竟能保证形状离椭圆有多近"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

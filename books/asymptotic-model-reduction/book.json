@@ -159,6 +159,16 @@
       "title": "第二十九章　特征空间转一圈回到原处，为什么里面的向量却可能没有回到原相位"
     },
     {
+      "id": "projection-connection-curvature-and-rectangle-transport",
+      "file": "30_projection_connection_curvature_and_rectangle_transport.md",
+      "title": "第三十章　移动特征空间的局部曲率怎样决定微小闭环的返回矩阵"
+    },
+    {
+      "id": "line-projection-sphere-chern-integer-and-nontriviality",
+      "file": "31_line_projection_sphere_chern_integer_and_nontriviality.md",
+      "title": "第三十一章　球面上的复直线为什么可能不能用一个全局单位向量描述"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

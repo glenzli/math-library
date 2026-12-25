@@ -179,6 +179,16 @@
       "title": "第三十三章　不用先知道 Stirling 公式，怎样从 Gamma 递推得到比值界、对数导数和细修正"
     },
     {
+      "id": "beta-integral-duplication-and-wallis-product",
+      "file": "34_beta_integral_duplication_and_wallis_product.md",
+      "title": "第三十四章　两个连续阶乘的乘积、倍乘关系与 Wallis 无穷积"
+    },
+    {
+      "id": "stirling-recurrence-remainder-and-gauss-multiplication",
+      "file": "35_stirling_recurrence_remainder_and_gauss_multiplication.md",
+      "title": "第三十五章　由阶乘递推建立 Stirling 公式，并把误差精确控制在三阶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

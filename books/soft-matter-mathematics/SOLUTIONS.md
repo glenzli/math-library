@@ -1708,3 +1708,131 @@ $S=\pi^4/90-\pi^2/3+4\log2$。
 所求方差为 $2d(qL)^2 S/\pi^4$。它不是边缘方差之差，因为 $A,C$ 共用 Gaussian 平方，有 $\operatorname{Cov}(A,C)=2d(qL)^2\sum_k a_kc_k$；一般恒等式是 $\operatorname{Var}(A-C)=\operatorname{Var}A+\operatorname{Var}C-2\operatorname{Cov}(A,C)$。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+对 $d=3,Q=2$，开链 $(b,c)=(3/2,2)$，环链 $(b,c)=(3,1)$，二者均给 $a=3$，故由 (32.8)，所求对数率均为 $-9/4$。但 $\mathbb EA=dQ/6=1$、$\mathbb EC=dQ/12=1/2$，所以均值不同。主对数率相同并不表示整个分布相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由引理32.1，
+$$
+ \frac{\sqrt{v_\lambda}}{m_\lambda}
+ \sim \frac{\sqrt a/(2\lambda^{3/4})}
+            {a/(2\sqrt\lambda)}
+ =\frac1{\sqrt a\,\lambda^{1/4}}.
+$$
+分母均值本身趋零，但相对标准差也趋零，这保证 (32.7) 的概率集中结论。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+代入 $\lambda=k^2/\varepsilon^2$，由 (32.4) 得
+$$
+ \limsup_{\varepsilon\downarrow0}
+ \varepsilon\log\mathbb P(X\le\varepsilon)
+ \le k^2-ak
+ =(k-a/2)^2-a^2/4 .
+$$
+由于 $a>0$，$k=a/2$ 是允许的正数，令平方项消失，得到最小上界 $-a^2/4$。该上界还必须与定理32.2的概率下界合用才能确定极限。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+一般地令 $\mu=\mathbb EX>0$，则 $Y=X/\mu$ 有
+$$
+ s\log\mathbb P(Y\le s)=
+ \frac1\mu(\mu s)\log\mathbb P(X\le\mu s)
+ \longrightarrow-\frac{d^2Q}{8\mu}.
+$$
+代入 $\mathbb EA=dQ/6$ 得 $-3d/4$，代入 $\mathbb EC=dQ/12$ 得 $-3d/2$。因两种尺度不同，归一化后的压缩率不再相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+置 $m=\nu/2>0$。由 $\chi_\nu^2$ 密度，经变量 $t=(\varepsilon/\gamma)u$ 的替换，
+$$
+ \mathbb P(X\le\varepsilon)
+ =\frac{(\varepsilon/\gamma)^m}{2^m\Gamma(m)}
+ \int_0^1 u^{m-1}e^{-\varepsilon u/(2\gamma)}du
+ \sim\frac{\varepsilon^m}{(2\gamma)^m\Gamma(m+1)}.
+$$
+支配收敛合法，因为 $u^{m-1}$ 可积；积分极限 $1/m$ 并用 $\Gamma(m+1)=m\Gamma(m)$。于是 $\varepsilon\log\mathbb P(X\le\varepsilon)\to0$，单模式只能得到幂律衰减，与无穷模式的负小偏差常数有本质差别。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+将 $Y$ 换成截断 $Y_N=\gamma\sum_{n=2}^N W_n/n^2$（$N=1$ 时取零）。它仍有额外指数矩，且
+$$
+ \mathbb E e^{\rho Y_N}
+ =\left(\frac{N+1}{2N}\right)^{-k}
+ =\left(\frac{2N}{N+1}\right)^k.
+$$
+由 (33.6)，
+$$
+ \mathbb P(X_N>x)\sim
+ \frac{\rho^{k-1}}{\Gamma(k)}
+ \left(\frac{2N}{N+1}\right)^k
+ x^{k-1}e^{-\rho x}.
+$$
+$N=1$ 时括号为一，正好是引理33.2；当 $N\to\infty$，此首常数趋向全模式首常数 (33.7)。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+当 $d=2,Q=1$，开链 $k=1,\rho=\pi^2/2$，环链 $k=2,\rho=2\pi^2$。代入 (33.7)，利用 $\Gamma(1)=\Gamma(2)=1$，有
+$$
+ \mathbb P(A>x)\sim2e^{-\pi^2x/2},
+ \qquad
+ \mathbb P(C>x)\sim8\pi^2 x e^{-2\pi^2 x}.
+$$
+环链的最大模式重数较高，使其多项式幂次为一，但指数衰减快四倍。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+写 $\mu_A=dQ/6,\mu_C=dQ/12$。一般地，若 $x^{-1}\log\mathbb P(X>x)\to-\rho$，则取阈值 $\mu x$ 给
+$$
+ \lim_{x\to\infty}\frac1x\log\mathbb P(X/\mu>x)
+ =-\mu\rho .
+$$
+于是开链为 $-d\pi^2/12$，环链为 $-d\pi^2/6$，环链绝对值为开链的两倍，区别于未归一化情形的四倍。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+当 $x>y_0$ 时，$\mathbb P(G+y_0>x)=T_G(x-y_0)$。用 (33.4)，它与 $Dx^{k-1}e^{-\rho x}$ 的比值渐近为
+$$
+ ((x-y_0)/x)^{k-1}e^{\rho y_0}
+ \longrightarrow e^{\rho y_0}.
+$$
+而 $\mathbb E e^{\rho Y}=e^{\rho y_0}$，与卷积定理一致。确定平移不是改变 Gamma 的指数衰减率，而是改变尾首常数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+对 $0\le h<\rho$，因 $G,Y$ 独立，
+$$
+ \mathbb E e^{hX}=(1-h/\rho)^{-k}\mathbb E e^{hY}
+ =\prod_{n\ge1}(1-h/(\rho n^2))^{-k}<\infty.
+$$
+若 $h\ge\rho$，$X\ge G$；积分 (33.2) 后，$\mathbb E e^{hG}$ 在 $h=\rho$ 时尾积分为正的 $t^{k-1}$，因 $k>0$ 发散，$h>\rho$ 更发散。故 $X$ 的非负有限指数矩区间恰是 $[0,\rho)$。
+
+同理，引理33.1给 $Y$ 在 $[0,4\rho)$ 有限。其最大系数是 $\gamma/4$，所以 $Y\ge\gamma W_2/4$；该项具有形状 $k$、率 $4\rho$ 的 Gamma 密度，在 $h=4\rho$ 时积分已发散。因此 $Y$ 的区间恰为 $[0,4\rho)$。
+
+</div>

@@ -60,6 +60,9 @@
 47. [第四十七章　把两份概率态混在一起，多出来的熵为何能定义一个真正的距离](47_jensen_shannon_hilbert_metric_and_sharp_hellinger_bounds.md)
 48. [第四十八章　混合许多有限概率态时，额外熵正好记录了多少来源标签的信息](48_weighted_mixing_entropy_labels_and_coarse_graining.md)
 
+49. [第四十九章　相对熵背后的共同凸性：有限概率分布的散度、粗粒化及对偶证书](49_convex_f_divergence_data_processing_and_variational_duality.md)
+50. [第五十章　随机粗粒化的散度下降有多快：折线凸函数与 Dobrushin 收缩系数](50_dobrushin_hinge_divergence_contraction_and_sharp_erasure.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -97,3 +100,5 @@
 第四十五章通过能量中心矩计算 Gibbs 根曲线的球面测地曲率及局部长度超额；第四十六章在严格正内侧概率空间求自由中间态有限步相对熵的最优领先项，并计算等长测地线方案三次有向系数与二阶积分修正，区分可行方案精确展开与全路径最小值。
 
 第四十七章从有限态二元混合熵证明 Jensen–Shannon 平方差的 Hilbert 嵌入、度量及尖锐 Hellinger 常数；第四十八章将加权混合熵刻画为来源标签的信息，给出组内外分解、粗粒化的精确损失和等号以及两两几何方差的区别。
+
+第四十九章从概率比的条件平均与 Jensen 凸性建立一般凸散度、粗粒化的精确等号和恢复核、凸共轭对偶以及尖锐 Pinsker 下界；第五十章从带符号折线散度的正负质量与凸函数积分表示证明 Dobrushin 共同收缩界，给出公共标签精确等号、有限块收缩及特定散度的非尖锐情形。

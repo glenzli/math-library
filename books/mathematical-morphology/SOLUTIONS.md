@@ -2143,3 +2143,100 @@ $$
 两个被积函数均非负，且除零面积圆周外严格正。所以取等迫使两集合的对称差二维面积为零。对于有非空内部的紧凸体，集合是其内部的闭包（取任意内部点与边界点的凸组合逼近边界）；若两闭凸体有不同点，闭性与此性质保证一方在另一方外有一小块非空开集，导致正面积差，矛盾。因此等号严格强制 $K=B_r$。
 
 </div>
+
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+用 $x_1=\rho\cos\theta,x_2=\rho\sin\theta$，有
+$$
+ \int_{B_r}x_1^2dx=\int_0^r\rho^3d\rho\int_0^{2\pi}\cos^2\theta\,d\theta
+ =\pi r^4/4,
+$$
+而交叉矩角向积分为 $\int_0^{2\pi}\cos\theta\sin\theta\,d\theta=0$，故 $\int_{B_r}x_1x_2dx=0$。对 $x_2^2$ 同理为 $\pi r^4/4$。质心零、面积 $\pi r^2$，除以面积即得 $\Sigma=(r^2/4)I_2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+该椭圆是单位圆盘在 $T=\operatorname{diag}(a,b)$ 下的像。由 (48.2)，面积 $\pi ab$、质心为零、协方差为 $\operatorname{diag}(a^2/4,b^2/4)$，故 $\sqrt{\det\Sigma}=ab/4$，$\mathcal I=4\pi(ab/4)/(\pi ab)=1$。无论半轴比例如何变化，它仍是圆盘的可逆仿射像，所以指标保持最小值。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+原正方形 $\Sigma=I_2/3$，迹为 $2/3$、行列式 $1/9$、面积四。剪切矩阵行列式一，所以面积不变，新协方差
+$$
+ T\Sigma T^{\mathsf T}=\frac13\begin{pmatrix}1+k^2&k\\k&1\end{pmatrix},
+$$
+迹为 $(2+k^2)/3$、行列式为 $1/9$。由 (48.3) 两者的 $\mathcal I$ 均为 $\pi/3$，尽管未优化的惯量迹随剪切量增加。这展示迹和行列式不同的仿射行为。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+区域为 $0\le x_1\le1,0\le x_2\le1-x_1$，面积 $1/2$。对均匀分布
+$$
+ \mathbb E x_1=2\int_0^1 x_1(1-x_1)dx_1=1/3,
+ \quad
+ \mathbb E x_1^2=2\int_0^1 x_1^2(1-x_1)dx_1=1/6.
+$$
+对 $x_2$ 对称，且 $\mathbb E x_1x_2=2\int_0^1 x_1(1-x_1)^2/2\,dx_1=1/12$。故质心 $(1/3,1/3)$，中心化协方差为
+$$
+ \Sigma=\begin{pmatrix}1/18&-1/36\\-1/36&1/18\end{pmatrix},
+ \quad
+ \sqrt{\det\Sigma}=\frac{\sqrt3}{36}.
+$$
+所以 $\mathcal I=4\pi(\sqrt3/36)/(1/2)=2\pi\sqrt3/9>1$（也可由定理48.2因三角形不是椭圆而知严格）。所有非退化三角形仿射等价，其指标都是这个数值。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+将 $x-z=(x-g_K)+(g_K-z)$ 展开平方，交叉项积分为 $2(g_K-z)^{\mathsf T}\int_K(x-g_K)dx=0$，因为 $g_K$ 为质心。第一项积分是 $A\operatorname{tr}\Sigma_K$，最后常数项积分为 $A|g_K-z|^2$。得到所述恒等式；因 $A>0$，后一项唯一在 $z=g_K$ 处为零，故质心为唯一极小基点。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+$r_+=\sqrt{1+1/4}=\sqrt5/2$、$r_-=\sqrt{1-1/4}=\sqrt3/2$。外环与内环的加权积分均为 $\delta^2/(2\pi)=(\pi^2/16)/(2\pi)=\pi/32$。对径向交换集合 (49.4)，二阶矩差是两项和 $\pi/16$，正好等于 $|K\triangle B_1|^2/(4\pi)=(\pi/2)^2/(4\pi)=\pi/16$，故取等。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+$\mathcal I=4\pi\sqrt{\det\Sigma_K}/A=1.01$，故 $\Delta=0.01$。由 (49.6)，
+$$
+ |K\triangle E_K|/A\le\sqrt{2\cdot0.01}=\sqrt{0.02}
+ \approx0.14142.
+$$
+即约为原面积百分之十四点一四的上界。这里同时计入了椭圆内遗漏部分与椭圆外多出部分。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+$\Delta=\pi/3-1\approx0.0472$，大于 $1/128\approx0.00781$，不满足定理49.5的充分前提，所以不能引用其 Hausdorff 上界。该矩形仍满足定理49.3的对称差估计，并可由面积保持变换化为正方形求实际 Hausdorff 距离；但 (49.9) 的特定推导依赖 $\delta<A/16$，不能在缺额条件不满足时照搬。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+以 $z=(r-d/2)u$ 为中心，半径 $d/2$ 的圆盘满足 $|z|+d/2=r$，故完全在 $B_r$ 内。对任一点 $x$ 在该小圆盘内有 $x\cdot u\ge z\cdot u-d/2=r-d=h_L(u)$，严格不等除一个切点外成立，所以其内部与 $L$ 不相交。该圆盘的面积 $\pi(d/2)^2$ 全计入 $B_r\setminus L$（除切点零测度外），得所求下界。这个局部估计只使用已知的支撑上界与圆盘的几何，并不需要 $L$ 凸；但由所有支撑函数估计推导集合包含及 Hausdorff 距离的步骤需要凸性。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+由 (48.7)，$T_*^{-1}=(\det\Sigma_K)^{-1/4}\Sigma_K^{1/2}$，其正特征值为 $\sqrt{\sigma_i}/(\sigma_1\sigma_2)^{1/4}$。所以
+$$
+ \|T_*^{-1}\|_2=
+ \frac{\sqrt{\sigma_1}}{(\sigma_1\sigma_2)^{1/4}}
+ =(\sigma_1/\sigma_2)^{1/4}.
+$$
+当协方差方向比值很大，这一因子也大；将归一化形状的距离变回原欧氏坐标时某个方向被放大，所以 (49.10) 的证书会变弱。归一化后的 (49.9) 不受该因子影响。
+
+</div>

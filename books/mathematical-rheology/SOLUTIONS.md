@@ -2222,3 +2222,86 @@ $$
 两端求积同在相容集合，因此界准确。对于 $f(r)=1/(s+r)$，同一阶导数为负，插值误差的符号全部反转，所以右 Radau 给响应下界、左 Radau 给上界。
 
 </div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+实根二的重数为二，非实根为 $\pm\mathrm i$。取复因子 $R(t)=(t-2)(t+\mathrm i)$，则
+$$
+ Q(t)=|R(t)|^2=[t(t-2)]^2+(t-2)^2.
+$$
+故 $U=t(t-2),V=t-2$，次数分别为二、一，均不超过 $\deg Q/2=2$。直接展开为 $(t-2)^2(t^2+1)$，正确。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$0\le x\le1$ 时乘积非负，但例如 $x=2$ 时 $p=-2<0$。任意若干实多项式平方的无权和在整个实轴上非负，因此不能等于这个 $p$。用 (40.5) 的 $n=1$，取 $a_1=a_2=0,b_1=1,b_2=0$，得到 $p=x(1-x)b_1^2$，次数界满足。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+取 $n=1,a_1=x+1,b_1=2x-1$，另两个多项式为零，均满足次数至多一，$p$ 次数至多三。对 $0<x<1$，$(1-x)(x+1)^2$ 严格正，故 $p$ 严格正。端点 $p(0)=1,p(1)=1$，因此在整个闭区间上无零点。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+代入 (40.3)，
+$$
+ Q(t)=(1+t^2)^2\frac{t^2}{1+t^2}
+             \left(1-\frac{t^2}{1+t^2}\right)=t^2.
+$$
+所以可选 $U=t,V=0$，全部来自奇部，偶部零，$B_1(t^2)=1$。恢复区间时 $n=1$，$b_1=(1-x)^0\cdot1=1$，得到 $p=x(1-x)$ 的表示。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+对于 $D=3$，$n=1$。取 $a_1=b_1=x-1/2,a_2=b_2=0$，则
+$$
+ (1-x)(x-1/2)^2+x(x-1/2)^2=(x-1/2)^2.
+$$
+两组多项式次数均为一，满足 (40.6)，虽然 $p$ 实际次数仅为二。定理允许实际次数低于所指定截断 $D$，正是后续矩泛函测试所需要的范围。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$H_1=\begin{pmatrix}1&m\\m&s\end{pmatrix}$，$K_0=(m-s)$。第一个矩阵半正定当且仅当 $s\ge m^2$（左上角为一）；第二个当且仅当 $s\le m$。合并得 $m^2\le m$，所以 $0\le m\le1$。反过来 $0\le m\le1,m^2\le s\le m$ 立即保证两矩阵半正定，因此是完整的可行条件。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+奇数截断 $D=3$，两块为
+$$
+ H_1^x=\begin{pmatrix}m&s\\s&t\end{pmatrix},\qquad
+ H_1^{1-x}=\begin{pmatrix}1-m&m-s\\m-s&s-t\end{pmatrix}.
+$$
+因左上角分别 $m>0$、$1-m>0$，Schur 补给 $t\ge s^2/m$ 及 $s-t\ge(m-s)^2/(1-m)$，即 $t\le s-(m-s)^2/(1-m)$。再结合定理41.2，这两个半正定约束是三阶矩可行性的精确证书，而不仅仅是必要条件。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$H_1=\begin{pmatrix}1&1/3\\1/3&1/9\end{pmatrix}\ge0$（行列式零），$K_0=2/9>0$，所以可行。取核向量 $(-1/3,1)^{\mathsf T}$，对应多项式 $x-1/3$。定理41.3使全部可行测度支持在其唯一零点 $1/3$，质量一则唯一测度是 $\delta_{1/3}$；核对其一、二阶矩正如所给。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$H_1=\begin{pmatrix}1&1/4\\1/4&1/4\end{pmatrix}$ 严格正定（左上角一、行列式 $3/16>0$），$K_0=(m_1-m_2)=(0)$ 半正定且奇异。取其非零核向量一，对应非负加权平方为 $x(1-x)$，零点为 $0,1$，故支持包含这两点。由总质量一及一阶矩 $1/4$，唯一分布为 $(3/4)\delta_0+(1/4)\delta_1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+这些矩来自 $[0,1]$ 上均匀概率测度 $dx$，所以半正定性由定理41.2的必要性已经成立。对于任何测试块的非零系数向量，对应一个非零多项式；其零点有限。权重为 $1,x(1-x),x$ 或 $1-x$，均在开区间 $(0,1)$ 上严格正（只就实际出现的块而言）。因此该带权平方在某个非空内部开区间严格正，积分严格正。故所有测试块均严格正定；由推论41.4，归一化矩向量位于可行域内部。
+
+</div>

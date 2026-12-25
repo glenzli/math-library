@@ -1394,6 +1394,166 @@
       "title": "第二百七十六章 一维谱元静态凝聚、界面 Schur 补与误差分解"
     },
     {
+      "id": "additive-multiplicative-schwarz-subspace-corrections-and-stable-splitting",
+      "file": "277_additive_multiplicative_schwarz_subspace_corrections_and_stable_splitting.md",
+      "title": "第二百七十七章 加性与乘性 Schwarz 修正、稳定分解和谱界"
+    },
+    {
+      "id": "variational-two-grid-smoothing-coarse-approximation-and-uniform-poisson-bound",
+      "file": "278_variational_two_grid_smoothing_coarse_approximation_and_uniform_poisson_bound.md",
+      "title": "第二百七十八章 变分两网格：平滑、粗校正与一维 Poisson 的统一收缩"
+    },
+    {
+      "id": "inexact-coarse-solves-recursive-w-cycles-and-uniform-multilevel-bounds",
+      "file": "279_inexact_coarse_solves_recursive_w_cycles_and_uniform_multilevel_bounds.md",
+      "title": "第二百七十九章 不精确粗解、递归 W 循环与多层统一谱界"
+    },
+    {
+      "id": "multigrid-work-nested-iteration-and-residual-accuracy-budget",
+      "file": "280_multigrid_work_nested_iteration_and_residual_accuracy_budget.md",
+      "title": "第二百八十章 多重网格工作量、嵌套迭代与残量精度预算"
+    },
+    {
+      "id": "scalar-finite-volume-monotonicity-l1-contraction-and-upwind-diffusion",
+      "file": "281_scalar_finite_volume_monotonicity_l1_contraction_and_upwind_diffusion.md",
+      "title": "第二百八十一章 标量守恒律有限体积、单调性、L1 收缩与迎风扩散"
+    },
+    {
+      "id": "godunov-rusanov-fluxes-and-discrete-kruzkov-entropy-inequality",
+      "file": "282_godunov_rusanov_fluxes_and_discrete_kruzkov_entropy_inequality.md",
+      "title": "第二百八十二章 Godunov 与 Rusanov 数值通量、离散 Kružkov 熵不等式"
+    },
+    {
+      "id": "minmod-flux-limiting-tvd-and-godunov-linear-order-barrier",
+      "file": "283_minmod_flux_limiting_tvd_and_godunov_linear_order_barrier.md",
+      "title": "第二百八十三章 Minmod 通量限制、TVD 高分辨率与线性阶数障碍"
+    },
+    {
+      "id": "ssp-runge-kutta-convex-decomposition-tvd-and-stage-accuracy",
+      "file": "284_ssp_runge_kutta_convex_decomposition_tvd_and_stage_accuracy.md",
+      "title": "第二百八十四章 SSP Runge–Kutta 凸组合、TVD 时间步与阶段精度"
+    },
+    {
+      "id": "finite-volume-weno5-cell-average-reconstruction-and-optimal-weights",
+      "file": "285_finite_volume_weno5_cell_average_reconstruction_and_optimal_weights.md",
+      "title": "第二百八十五章 有限体积 WENO5 重构、候选模板与最优权重"
+    },
+    {
+      "id": "weno-js-smoothness-indicators-critical-points-and-weight-asymptotics",
+      "file": "286_weno_js_smoothness_indicators_critical_points_and_weight_asymptotics.md",
+      "title": "第二百八十六章 WENO-JS 光滑指示器、临界点与权重渐近精度"
+    },
+    {
+      "id": "discontinuous-galerkin-advection-conservation-and-jump-energy-identity",
+      "file": "287_discontinuous_galerkin_advection_conservation_and_jump_energy_identity.md",
+      "title": "第二百八十七章 不连续 Galerkin 平流、单元守恒与跳跃能量恒等式"
+    },
+    {
+      "id": "dg-trace-inverse-estimates-and-time-discrete-energy-stability",
+      "file": "288_dg_trace_inverse_estimates_and_time_discrete_energy_stability.md",
+      "title": "第二百八十八章 DG 迹与逆不等式、时间离散能量和中心通量 CFL"
+    },
+    {
+      "id": "symmetric-interior-penalty-dg-coercivity-and-consistency-error",
+      "file": "289_symmetric_interior_penalty_dg_coercivity_and_consistency_error.md",
+      "title": "第二百八十九章 对称内部惩罚 DG、扩散通量与强制性证书"
+    },
+    {
+      "id": "nitsche-weak-dirichlet-enforcement-penalty-threshold-and-consistency",
+      "file": "290_nitsche_weak_dirichlet_enforcement_penalty_threshold_and_consistency.md",
+      "title": "第二百九十章 Nitsche 弱 Dirichlet 边界、一致性与惩罚阈值"
+    },
+    {
+      "id": "mixed-poisson-flux-potential-infsup-and-commuting-projection",
+      "file": "291_mixed_poisson_flux_potential_infsup_and_commuting_projection.md",
+      "title": "第二百九十一章 混合 Poisson 通量与势、离散 inf-sup 和交换投影"
+    },
+    {
+      "id": "raviart-thomas-rt0-flux-basis-piola-mapping-and-divergence-commutation",
+      "file": "292_raviart_thomas_rt0_flux_basis_piola_mapping_and_divergence_commutation.md",
+      "title": "第二百九十二章 Raviart–Thomas RT0 通量基、Piola 映射与散度交换"
+    },
+    {
+      "id": "hybridized-rt0-local-elimination-and-skeleton-schur-complement",
+      "file": "293_hybridized_rt0_local_elimination_and_skeleton_schur_complement.md",
+      "title": "第二百九十三章 RT0 混合杂交化、局部消元与骨架 Schur 补"
+    },
+    {
+      "id": "stokes-discrete-infsup-pressure-schur-and-exact-block-preconditioning",
+      "file": "294_stokes_discrete_infsup_pressure_schur_and_exact_block_preconditioning.md",
+      "title": "第二百九十四章 离散 Stokes inf-sup、压力 Schur 补与精确块预条件谱"
+    },
+    {
+      "id": "mass-weighted-divergence-free-projection-and-pressure-splitting-error",
+      "file": "295_mass_weighted_divergence_free_projection_and_pressure_splitting_error.md",
+      "title": "第二百九十五章 质量加权散度约束投影、压力校正与分裂误差"
+    },
+    {
+      "id": "augmented-lagrangian-schur-inverse-identity-and-penalty-method-error",
+      "file": "296_augmented_lagrangian_schur_inverse_identity_and_penalty_method_error.md",
+      "title": "第二百九十六章 增广 Lagrangian、Schur 逆恒等式与罚法误差"
+    },
+    {
+      "id": "theta-methods-a-l-stability-and-nonlinear-contractivity",
+      "file": "297_theta_methods_a_l_stability_and_nonlinear_contractivity.md",
+      "title": "第二百九十七章 Theta 时间法的 A/L 稳定与非线性收缩边界"
+    },
+    {
+      "id": "bdf2-g-stability-variable-step-zero-stability-and-defect-budget",
+      "file": "298_bdf2_g_stability_variable_step_zero_stability_and_defect_budget.md",
+      "title": "第二百九十八章 BDF2 的 G 稳定、变步长零稳定与真实缺陷预算"
+    },
+    {
+      "id": "implicit-runge-kutta-algebraic-stability-gauss-radau-contractivity",
+      "file": "299_implicit_runge_kutta_algebraic_stability_gauss_radau_contractivity.md",
+      "title": "第二百九十九章 隐式 Runge–Kutta 代数稳定、Gauss 与 Radau 收缩结构"
+    },
+    {
+      "id": "radau-iia2-collocation-third-order-and-stiff-stage-residual-certificate",
+      "file": "300_radau_iia2_collocation_third_order_and_stiff_stage_residual_certificate.md",
+      "title": "第三百章 Radau IIA2 配点、三阶一致性与刚性阶段残量证书"
+    },
+    {
+      "id": "imex-euler-stiff-nonstiff-splitting-contractivity-and-residual-budget",
+      "file": "301_imex_euler_stiff_nonstiff_splitting_contractivity_and_residual_budget.md",
+      "title": "第三百零一章 IMEX Euler 刚性–非刚性分裂、收缩与残量预算"
+    },
+    {
+      "id": "lie-strang-operator-splitting-commutator-defect-and-contractive-budget",
+      "file": "302_lie_strang_operator_splitting_commutator_defect_and_contractive_budget.md",
+      "title": "第三百零二章 Lie–Strang 流分裂、交换子缺陷和收缩误差预算"
+    },
+    {
+      "id": "exponential-euler-etd2-time-dependent-source-and-error-budget",
+      "file": "303_exponential_euler_etd2_time_dependent_source_and_error_budget.md",
+      "title": "第三百零三章 指数 Euler 与 ETD2：时变源项逼近及误差预算"
+    },
+    {
+      "id": "exponential-rosenbrock-euler-frozen-jacobian-and-residual-certificates",
+      "file": "304_exponential_rosenbrock_euler_frozen_jacobian_and_residual_certificates.md",
+      "title": "第三百零四章 指数 Rosenbrock Euler：冻结雅可比与近似作用认证"
+    },
+    {
+      "id": "symplectic-euler-canonical-two-form-and-modified-oscillator-energy",
+      "file": "305_symplectic_euler_canonical_two_form_and_modified_oscillator_energy.md",
+      "title": "第三百零五章 辛 Euler：保持正则辛形式与谐振子修正能量"
+    },
+    {
+      "id": "stormer-verlet-symplectic-reversibility-and-long-time-energy-budget",
+      "file": "306_stormer_verlet_symplectic_reversibility_and_long_time_energy_budget.md",
+      "title": "第三百零六章 Störmer–Verlet：对称辛积分与长时间能量预算"
+    },
+    {
+      "id": "euler-maruyama-mean-square-moments-and-strong-convergence",
+      "file": "307_euler_maruyama_mean_square_moments_and_strong_convergence.md",
+      "title": "第三百零七章 Euler–Maruyama：均方矩与强收敛半阶"
+    },
+    {
+      "id": "scalar-milstein-ito-taylor-defect-and-strong-order-one",
+      "file": "308_scalar_milstein_ito_taylor_defect_and_strong_order_one.md",
+      "title": "第三百零八章 标量 Milstein：Itô–Taylor 余项与强一阶误差传播"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

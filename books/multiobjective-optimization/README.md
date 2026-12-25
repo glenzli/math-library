@@ -38,6 +38,9 @@
 28. [第二十八章　子集上的资源上限具有边际递减时，Pareto 前沿怎样化为贪心基多面体](28_polymatroid_pareto_bases_and_greedy_support.md)
 29. [第二十九章　子集约束下的最大最小公平，为什么能逐层冻结瓶颈并等于最小范数基](29_polymatroid_principal_partition_and_minimum_norm_base.md)
 
+30. [第三十章　离散子集函数如何延拓成连续凸函数：Lovász 延拓](30_general_submodular_base_lovasz_extension_and_threshold_minima.md)
+31. [第三十一章　Lovász 延拓的近端点为什么同时给出一族嵌套最小集合](31_lovasz_proximal_base_projection_and_nested_set_minimizers.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -61,3 +64,5 @@
 第二十六章从升序前缀建立相等总量时的 majorization / Lorenz 次序、排列凸包及双随机矩阵等价，并刻画所有对称凹福利；第二十七章以不足量函数推广到一般总量，论证广义 Lorenz 有效支撑、有序加权与线性规划扩张，并区分字典序最大最小。
 
 第二十八章从归一单调次模上限的边际递减构造贪心基，证明任意序线性支持、前缀紧约束以及 Pareto 前沿恰为基凸包；第二十九章用最小子集平均比率及紧面收缩构造严格递增主分割，证明其为唯一字典序最大最小分配和唯一 Euclidean 最小范数基，并给平方范数锐证书。
+
+第三十章去掉单调性建立一般次模基的贪心支持、Lovász 延拓凸性与次模性的等价、阈值最小化及图割的全变差表示；第三十一章用基多面体欧氏投影严格求近端点，并同时刻画所有参数阈值下的极小集合及其包含极端解，给出两点显式算例和稳定性证书。

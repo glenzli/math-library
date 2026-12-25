@@ -1278,3 +1278,107 @@ $x^*=(1,2,5/2,5/2)$。$y=(1,2,1,4)$ 满足各元素上限与总和八，故是�
 第一比率零仅由 $\{1\}$ 达到，故 $B_1=\{1\},\theta_1=0$。收缩后两元素单独上限分别为二和三，共同上限三；最小比率 $3/2$ 由全体剩余两元素达到。因此 $B_2=\{2,3\},\theta_2=3/2$，唯一 leximin 及最小范数基均为 $(0,3/2,3/2)$。第一层只要非负就能构造统一分配；证明用的是层值严格递增以及紧前缀，并不要求 $\theta_1>0$。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+这就是权重二的单边图割函数，非单调但次模。$B(f)$ 要求 $b_1+b_2=0$、$b_i\le2$，故
+$B(f)=\{(a,-a):-2\le a\le2\}$。由支持函数表示，
+$$
+ \widehat f(w)=\max_{-2\le a\le2}a(w_1-w_2)
+   =2|w_1-w_2|.
+$$
+它在 $w_1=w_2$ 时为零，与空集、全集的指示向量函数值一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$f(\{1\})+f(\{2\})=0<1=f(E)+f(\varnothing)$，违反次模性。由排序式，若 $w_1\ge w_2$，延拓为 $w_2$；反之为 $w_1$，故 $\widehat f(w)=\min(w_1,w_2)$。取 $u=(1,0)$、$v=(0,1)$，两端延拓值均为零，但 $\widehat f((u+v)/2)=1/2>0$，非凸。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+排序即原顺序，$f(S_1)=1,f(S_2)=2,f(E)=3$，由 (30.3)
+$$
+ \widehat f(w)=(-3)\cdot3+(2-(-1))\cdot1+
+              ((-1)-(-3))\cdot2=-2.
+$$
+基多面体中各坐标不超过一，总和三，故只有 $(1,1,1)$ 一个基。其支持值 $w^{\mathsf T}(1,1,1)=2-1-3=-2$，一致。若漏去负末权重的总和项将错误地得到正数。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+图割函数次模，由命题30.5；额外项 $-2\mathbf1_S(2)$ 是模函数（满足次模式取等），所以和次模。排序延拓对集合函数的加法和常数倍运算是线性的，因此
+$$
+ \widehat f(w)=|w_1-w_2|+|w_2-w_3|-2w_2 .
+$$
+若集合不含二号点，则 $f$ 为非负的割大小；若含二号点，则割大小减二，最小可能为 $-2$，恰在割大小零时得到。路径连通，包含二号点且割为空的集合只能为全集，故唯一最小集合是 $E$，最小值 $-2$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+模函数的延拓为 $\widehat f(w)=-w_1$，故方形上的全部最优点为 $w_1=1,0\le w_2\le1$。原集合最小者为所有含元素一的集合，即 $\{1\}$ 与 $E$。当 $w=(1,1/2)$ 时，$0\le t<1/2$ 给 $S_t=E$；$1/2\le t<1$ 给 $S_t=\{1\}$；$t=1$ 给空集。最后一个阈值是单点零测度，故不违反定理30.4的几乎处处最优结论。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由单坐标上界 $b_i\le d_i$ 和总和 $b(E)=\sum d_i$，只能有 $b=d$；该向量确实满足每个子集等式。故 $B(f)=\{d\}$，延拓 $\widehat f(x)=d^{\mathsf T}x$，(31.2) 给 $x_*=y-\lambda d$。而
+$$
+ G_t(S)=\sum_{i\in S}(\lambda d_i-y_i+t)
+       =\sum_{i\in S}(t-x_{*,i}).
+$$
+最小集合必须取入所有系数负的坐标、排除系数正的坐标，并任意选择系数为零的坐标。这里每个集合都是基紧集，故完全与 (31.8) 一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+无约束投影坐标为 $(3-1)/(2\cdot1)=1< c=2$，故 $b=1$、$x_*=(2,2)$。阈值 $t=2$ 时 $G_t(\varnothing)=0$，$G_t(E)=0-(3+1)+4=0$，而 $G_t(\{1\})=2-3+2=1$、$G_t(\{2\})=2-1+2=3$。因此最小者只有 $\varnothing,E$。尽管两近端坐标都与阈值相等，单点集不紧（$b_*(\{1\})=1<2,b_*(\{2\})=-1<2$），所以不能任意插入平局元素。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+按 (31.2)，$x_*=y-\lambda b_*$，而所有基满足 $b_*(E)=f(E)$。因此 $x_*(E)=y(E)-\lambda f(E)$。若 $f$ 是无向图割函数，全集割为空，$f(E)=0$，所以该近端映射保持数据的坐标总和（也保持算术均值），即使改变了许多坐标的相对差。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+未截断投影坐标为 $(7-0)/(2\cdot2)=7/4>1$，故 $b=1$、$x_*=(5,2)$。由 (31.9)，最优值为
+$$
+ \min G_t=
+ \begin{cases}
+ 2t-7,&t\le2,\\
+ t-5,&2\le t\le5,\\
+ 0,&t\ge5.
+ \end{cases}
+$$
+在 $t=2$，包含最小者为 $\{1\}$、最大者为 $E$；在 $t=5$，最小者为空集、最大者为 $\{1\}$。各式在断点一致，故最优值连续。其斜率随 $t$ 依次为二、一、零，确为凹的参数函数。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+记投影基为 $b_*,\widetilde b_*$。变分式 (31.4) 给
+$$
+ x_*^{\mathsf T}(\widetilde b_*-b_*)\le0,\qquad
+ \widetilde x_*^{\mathsf T}(b_*-\widetilde b_*)\le0.
+$$
+相加并移项得 $(x_*-\widetilde x_*)^{\mathsf T}(b_*-\widetilde b_*)\ge0$。由 (31.2)，$\lambda(b_*-\widetilde b_*)=(y-\widetilde y)-(x_*-\widetilde x_*)$，代入得
+$$
+ \|x_*-\widetilde x_*\|^2\le
+ (x_*-\widetilde x_*)^{\mathsf T}(y-\widetilde y).
+$$
+Cauchy–Schwarz 控制右端；若差向量非零，除以其范数得到非扩张界，若为零则显然成立。这一稳定估计不要求 $f$ 单调或近端点没有坐标平局。
+
+</div>

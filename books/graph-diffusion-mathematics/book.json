@@ -184,6 +184,16 @@
       "title": "第三十四章　用删点 Green 矩阵精确算覆盖时间分布，再看完全图与环图的波动"
     },
     {
+      "id": "fundamental-matrix-and-kemeny-random-target-identity",
+      "file": "35_fundamental_matrix_and_kemeny_random_target_identity.md",
+      "title": "第三十五章　把目标按平稳分布随机抽取，为什么平均击中时间竟然与起点无关"
+    },
+    {
+      "id": "product-chain-kemeny-spectral-scaling-and-hypercube",
+      "file": "36_product_chain_kemeny_spectral_scaling_and_hypercube.md",
+      "title": "第三十六章　懒惰步和独立坐标混合怎样改变随机目标时间，超立方体中又会出现怎样的尺度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

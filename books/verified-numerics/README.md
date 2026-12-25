@@ -38,6 +38,9 @@
 27. [第二十七章　近似 Cholesky 因子已经有了，怎样认证正定性和对数行列式的误差](27_positive_logdet_factor_residual_trace_certificates.md)
 28. [第二十八章　对大正定矩阵只改变几个方向时，怎样把行列式与正定性证书缩到小矩阵](28_low_rank_logdet_updates_and_small_matrix_certificates.md)
 
+29. [第二十九章　用有限交错点证明一个多项式已达到全区间最优一致逼近](29_polynomial_minimax_alternation_and_divided_difference_duality.md)
+30. [第三十章　交错点怎样逐次提高严格下界，以及怎样补上全区间的误差上界](30_remez_exchange_and_global_uniform_error_brackets.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -59,3 +62,5 @@
 第二十五章由周期 Fourier 混叠、复解析条带及 Poisson 核明确样例推导指数求积证书，区分采样一致与先验范数验证；第二十六章由 Bernstein 椭圆、离散余弦正交及 Clenshaw–Curtis 正权证明普通区间的解析余项和读数舍入包围。
 
 第二十七章用归一化三角因子残差认证正定性与对数行列式，借迹及 Frobenius 平方建立两侧界和三阶余量；第二十八章将正负低秩更新化为小矩阵的正定与对数行列式证书，并用真实方程残差围界所需 Gram 项。
+
+第二十九章从差商消去与符号分隔多项式完整证明一致多项式逼近的 Chebyshev 交错充要条件、唯一性及有限节点对偶最大值；第三十章构造等幅线性系统、证明保交错交换严格提高下界，并结合读数包围、导数覆盖与凸函数显式解建立全区间最优性间隙证书。

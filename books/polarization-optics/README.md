@@ -36,6 +36,9 @@
 27. [第二十七章　同一批偏振相位矩可以用最少几个离散相位精确实现](27_phase_unitary_quadrature_and_christoffel_atom_bound.md)
 28. [第二十八章　转动一个边界相位，离散谱的节点为何交错，又怎样平均回连续谱](28_paraorthogonal_interlacing_and_continuous_spectrum_mixture.md)
 
+29. [第二十九章　越来越多的圆周矩怎样揭示整个谱的平均对数：Szegő 极限](29_circle_log_density_duality_and_szego_limit.md)
+30. [第三十章　最大平均对数谱的密度究竟如何收敛，奇异质量又到哪里去了](30_circle_szego_density_convergence_and_singular_mass.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -55,3 +58,5 @@
 第二十五章求圆周矩下一阶可行圆盘、反射递推与边界有限原子唯一性；第二十六章建立 Toeplitz 行列式和平方范数乘积、严格反射参数的无限相容性及最大平均对数圆心补全。
 
 第二十七章从有限矩 Hilbert 空间的酉补全得到最少原子求积及指定原子的 Christoffel 尖锐质量；第二十八章证明节点严格交错、再生核对角恒等式以及参数均匀混合恰好恢复最大平均对数连续谱。
+
+第二十九章建立一般圆周测度平均对数的连续变分表示与上半连续性，由有限最大平均对数谱弱收敛得到 Szegő 极小范数、反射参数乘积和 Toeplitz 行列式一阶极限；第三十章在有限平均对数下证明密度比值的定量强收敛、依测度收敛及含奇异质量的精确 L¹ 和总变差缺口，并由点质量混合例核验。

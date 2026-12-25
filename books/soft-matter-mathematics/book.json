@@ -169,6 +169,16 @@
       "title": "第三十一章　把理想 Gaussian 链闭合成环，回转半径的谱与涨落怎样改变"
     },
     {
+      "id": "gaussian-chain-small-deviation-exponential-tilting",
+      "file": "32_gaussian_chain_small_deviation_exponential_tilting.md",
+      "title": "第三十二章　很小的 Gaussian 链回转半径怎样出现：指数倾斜与小偏差率"
+    },
+    {
+      "id": "gaussian-chain-large-tail-first-mode",
+      "file": "33_gaussian_chain_large_tail_first_mode.md",
+      "title": "第三十三章　很大的 Gaussian 链回转半径主要来自第一模式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

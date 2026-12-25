@@ -45,6 +45,9 @@
 33. [第三十三章　从分段常数平均改为折线插值，帐篷系数怎样记录连续函数的正则性](33_faber_schauder_expansion_and_holder_regularities.md)
 34. [第三十四章　把帐篷函数求导就回到 Haar：能量正交与任意二进网格的锐误差](34_faber_schauder_energy_and_sharp_local_interpolation.md)
 
+35. [第三十五章　给每个 Faber–Schauder 帐篷一个独立高斯系数，就得到 Brownian 连续路径](35_levy_ciesielski_brownian_faber_schauder_series.md)
+36. [第三十六章　二进折线何时逼近 Brownian 路径，最大误差为什么多一个对数](36_brownian_bridge_dyadic_interpolation_sharp_uniform_rate.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -70,3 +73,5 @@
 第三十一章用一维 BV 的同层局部变差预算证明 Haar 系数的弱序列计数与最佳少项锐速度，覆盖无数个跳点；第三十二章以变差阈值构造有限二叉切分树，证明树约束下仍有同阶最优量级，并区分自由稀疏与完整祖先链的预算。
 
 第三十三章从二进折线插值建立 Faber–Schauder 一致展开与 Hölder 系数充要刻画，给 Lipschitz 端点反例；第三十四章通过帐篷导数的 Haar 正交关系得到精确 Sobolev 能量、任意有限二进树上的唯一能量最优插值、局部锐点值界与祖先约束预算递推。
+
+第三十五章建立 Lévy–Ciesielski Brownian 运动的 Gaussian Faber–Schauder 级数、一致收敛和中点创新独立性；第三十六章用独立 Brownian bridge 分解、反射原理及极值尾概率的 Borel–Cantelli 双边估计，证明二进折线一致误差的锐几乎处处渐近常数。

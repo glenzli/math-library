@@ -1287,3 +1287,85 @@ $s=2$ 时体积 $1+3s=7$，表面积 $6+6\sqrt2s=6+12\sqrt2$，沿 $e_3$ 投影�
 生成向量的长度分别为 $L,w,w$，故平均宽度为 $(L+2w)/2$。叉积范数为 $Lw,Lw,w^2$，平均投影为 $(2Lw+w^2)/2$。当 $w\downarrow0$，平均宽度趋 $L/2>0$，而平均投影趋零，因为集合接近一条有长度的线段，在各视野的二维投影面积趋零。这强调宽度是一维尺寸的方向平均，不等于平面投影面积的方向平均。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+长方体为 $A[-1,1]^2$，其中 $A=\operatorname{diag}(2,3)$，所以 $Q_*=AA^{\mathsf T}=\operatorname{diag}(4,9)$，椭圆方程 $x_1^2/4+x_2^2/9\le1$，面积 $\pi\sqrt{\det Q_*}=6\pi$。角点 $(\pm2,\pm3)$ 都使左侧等于二，恰处在 $\sqrt2$ 倍椭圆的边界，核对维数乘子。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+三个单位向量的外积和为
+$$
+ \begin{pmatrix}1&0\\0&0\end{pmatrix}
+ +\begin{pmatrix}1/4&-\sqrt3/4\\-\sqrt3/4&3/4\end{pmatrix}
+ +\begin{pmatrix}1/4&\sqrt3/4\\\sqrt3/4&3/4\end{pmatrix}
+ =\frac32 I_2.
+$$
+每个方向均是单位球接触方向（支持函数为一）；乘公共权重 $2/3$ 正好得到 $I_2$，满足定理30.2。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+若这些方向不张成空间，就存在非零向量 $y$ 与所有 $u_i$ 垂直。用 (30.3) 对左右取 $y^{\mathsf T}(\cdot)y$，左侧为 $\sum_i c_i(u_i^{\mathsf T}y)^2=0$，右侧为 $\|y\|^2>0$，矛盾。因此方向必须张成全空间，数量至少为 $d$；单个方向的外积秩一，不能在 $d\ge2$ 时正加权得到满秩单位矩阵。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+由上一节的可逆线性变换论证，
+$$
+ Q_*=AA^{\mathsf T}
+   =\begin{pmatrix}2&2\\2&4\end{pmatrix},\qquad \det Q_*=4.
+$$
+最大内接椭球面积为 $2\pi$。乘半径 $\sqrt2$ 后二维面积放大两倍，故 (30.4) 的外侧椭圆面积为 $4\pi$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+若 $Q$ 满足全部约束，则尤其对接触方向有 $u_i^{\mathsf T}Qu_i\le1$。加权求和并用 $I=\sum_i c_i u_i u_i^{\mathsf T}$ 得 $\operatorname{tr}Q\le\sum_i c_i=3$。但指定特征值的迹为 $2+1+1/2=7/2>3$，矛盾。虽然行列式 $2\cdot1\cdot1/2=1$，体积碰巧和单位球相等，仍至少有一个接触方向违反内接条件。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+对 $|x|_1\le1$，$u^{\mathsf T}x\le\max_i|u_i|\sum_i|x_i|\le\|u\|_\infty$；在取得最大绝对坐标的带符号单位向量处等号成立。因此 $h_K(u)=\|u\|_\infty$，极体为 $[-1,1]^d$。上一章所得立方体 John 椭球为 $B$、本章所得 Löwner 椭球为 $\sqrt d B$。由 (31.4) 及双极对偶得到交叉多面体的 Löwner 椭球为 $B$，John 椭球为 $d^{-1/2}B$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$E(Q)$ 为 $x_1^2/4+x_2^2/9\le1$，面积 $6\pi$。其极体由 $Q^{-1}$ 的椭球给 $4u_1^2+9u_2^2\le1$，半轴 $1/2,1/3$，面积 $\pi/6$。面积乘积为 $\pi^2=\operatorname{vol}(B)^2$，与定理31.2证明中的体积反比相符。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+平方和
+$$
+ G=\begin{pmatrix}1&1\\1&1\end{pmatrix}
+   +\begin{pmatrix}1&-1\\-1&1\end{pmatrix}=2I.
+$$
+因两个向量线性无关，推论31.5给最优内接椭球半径为 $\sqrt2$、外接椭球半径为 $2$。四个顶点为 $v_1+v_2=(2,0),v_1-v_2=(0,2)$ 及其相反点，全在半径二的外接圆边界。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+原凸体仍是正方形，没有变化，所以最优内、外椭球半径始终为 $1,\sqrt2$。但新的平方和矩阵为 $G'=I/k$，生成元总数 $2k$。按 (31.7)，显式内半径为 $1/\sqrt k$，显式外半径为 $\sqrt{2k}/\sqrt k=\sqrt2$。随 $k$ 增大显式内侧近似不断缩小，而真实最优者不变。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+内接标准化把原六边形缩小 $1/\sqrt3$，六个单位接触方向取角度 $\pi/6+j\pi/3$（$j=0,\ldots,5$）：这些原支持函数值恰为 $\sqrt3$，归一后等于一。外接标准化把原六边形缩小 $1/2$，取角度 $j\pi/3$ 的六个单位顶点（例如原点向量 $v_0+v_1-v_2=(2,0)$ 经缩放为 $(1,0)$，其余由旋转得到）。两组六方向都等角分布，故各组的外积和为 $3I_2$：求和 $\cos^2,\sin^2$ 各为三，而 $\sum\cos\theta\sin\theta=0$ 可由二倍角的单位根求和得到。每个权重取 $1/3$，两个组分别得到 $I_2$。因此直接符合定理30.2及推论31.3的接触证书。
+
+</div>

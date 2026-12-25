@@ -174,6 +174,16 @@
       "title": "第三十章　可行性残差能罚到完全可行，平坦的最优解集也能线性收敛"
     },
     {
+      "id": "convex-quadratic-growth-subgradient-and-proximal-error-bounds",
+      "file": "31_convex_quadratic_growth_subgradient_and_proximal_error_bounds.md",
+      "title": "第三十一章　解不唯一时，二次增长怎样变成可检验的次梯度与近端残差误差界"
+    },
+    {
+      "id": "moreau-envelope-growth-transfer-and-proximal-linear-convergence",
+      "file": "32_moreau_envelope_growth_transfer_and_proximal_linear_convergence.md",
+      "title": "第三十二章　二次增长如何穿过 Moreau 包络，并使近端迭代线性收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

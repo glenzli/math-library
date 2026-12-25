@@ -1845,3 +1845,104 @@ $$
 **30.5** 近端目标为 $u_1^2/2+[(u_1-x_1)^2+(u_2-x_2)^2]/(2\tau)$，最优得 $u_1=x_1/(1+\tau)$、$u_2=x_2$。解集为第一坐标为零的直线，因此真实距离因子为 $(1+\tau)^{-1}$。式 (30.3) 使用 $m=1$ 时保证的因子为 $(1+\tau)^{-1/2}$，这一例的精确收缩更快，两者都小于一。
 
 </div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+解集为 $S=\{(x,y):x=y\}$，距离为 $|x-y|/\sqrt2$。所以目标 $f=3d^2$，最小值零，按约定 $f-f_*\ge(\mu/2)d^2$ 的最佳 $\mu=6$。梯度为 $3(x-y)(1,-1)$，范数 $3\sqrt2|x-y|=6d$，故 $d\le\kappa\|\nabla f\|$ 的最佳常数 $\kappa=1/6$。非零距离点都实现这两个比值，解集非单点。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+令 $z=P_\tau x$。由次梯度界及 (31.2)，
+$$
+ d(z,S)\le\frac\kappa\tau\|x-z\|,\qquad
+ d(x,S)\le(1+\kappa/\tau)\|x-z\|.
+$$
+再由 $z$ 处次梯度不等式，
+$f(x)-f_*\ge\|x-z\|^2/\tau
+ \ge[\tau/(\tau+\kappa)^2]d(x,S)^2$。
+这是所求系数。令 $g(\tau)=\tau/(\tau+\kappa)^2$，则
+$g'(\tau)=(\kappa-\tau)/(\tau+\kappa)^3$，所以最大值在 $\tau=\kappa$，为 $1/(4\kappa)$，正是定理31.2的选择。如果原函数在某个 $x$ 为 $+\infty$，不等式也自动成立。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+近端目标求导为 $az+(z-x)/\tau$，唯一零点 $z=x/(1+\tau a)$，故
+$$
+ r_\tau(x)=\frac{\tau a}{1+\tau a}x.
+$$
+解集为零点，除 $x=0$ 外比值 $d(x,S)/|r_\tau(x)|=(1+\tau a)/(\tau a)$，这就是最佳常数 $C$。定理31.3给增长常数为
+$$
+ \mu_{\rm cert}=\frac{2}{\tau C^2}
+ =\frac{2\tau a^2}{(1+\tau a)^2}.
+$$
+它小于 $a$，因为 $\mu_{\rm cert}/a=2t/(1+t)^2$（$t=\tau a>0$）至多 $1/2$。一般残差转换保持性质，但此例不保留锐增长常数。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+最小值零、$S=C$。因近端目标只有 $z\in C$ 时有限，$P_\tau x=\operatorname{proj}_C x$ 与 $\tau$ 无关，残差范数恰为 $d(x,C)$，所以 $C=1$ 是可用常数；若 $C$（集合）不是整个空间，它也是最佳常数。对 $x\in C$，目标差和距离均为零；对 $x\notin C$，目标为正无穷，故任意 $\mu>0$ 的二次增长式都成立。这体现广义值约束问题的二次增长不等同于普通可微目标的曲率。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+对 $f=|x|$，次梯度在正数处为 $1$、负数处为 $-1$、零处为 $[-1,1]$。由 (31.2) 得
+$$
+ P_\tau x=
+ \begin{cases}
+ x-\tau,&x>\tau,\\
+ 0,&|x|\le\tau,\\
+ x+\tau,&x<-\tau.
+ \end{cases}
+$$
+因此 $|r_\tau(x)|=\min(|x|,\tau)$，而 $d(x,S)=|x|$。当 $|x|$ 无界增长时残差保持为 $\tau$，没有有限全局常数 $C$。但在 $|x|\le\tau$ 内，残差正是 $|x|$，故局部常数一成立。这说明全局误差界与局部误差界确实不同。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由近端目标分别对两个坐标极小化，$P_\tau(x,y)=(x/(1+\tau a),y)$。代回得 $F_\tau(x,y)=a x^2/[2(1+\tau a)]$。解集为 $S=\{x=0\}$，距离为 $|x|$，最佳增长常数为 $a/(1+\tau a)$。包络沿 $y$ 方向仍完全不变，故不是强凸函数；平滑化和增长传递均未消除原有的多解结构。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+直接迭代 $x_{k+1}=x_k/(1+\tau a)$，所以当 $x_0\ne0$，距离平方比例为
+$$
+ \frac{|x_k|^2}{|x_0|^2}=(1+\tau a)^{-2k}.
+$$
+真实二次增长常数 $\mu=a$，(32.7) 的统一估计为 $(1+\tau a)^{-k}$。在 $k>0$ 时前者严格更小；一般证明保留了到解集的可保证收缩率，并非在单点二次函数上锐。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+对于指示函数，包络只在 $z\in C$ 中最小化平方距离，所以 $F_\tau(x)=d(x,C)^2/(2\tau)$，$S=C$。如果 $C\ne\mathbb R^n$，存在正距离点且该表达式恰为二次增长系数 $1/\tau$ 的等式，故它是最佳常数。上一章证明原函数满足任意有限 $\mu>0$ 的增长界；在 (32.4) 中令 $\mu\to\infty$，下界系数 $\mu/(1+\tau\mu)\to1/\tau$，与精确表达相符。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$1+\tau\mu=2$，故 $d(x_k,S)^2\le9\,2^{-k}$。欲使其不大于 $(3/8)^2=9/64$，取 $k=6$ 即足够，按这个证书是最少整数步。对于同一步 $x_6$ 的目标差，由 (32.7) 的第二式取 $k=5$，
+$$
+ f(x_6)-f_*\le\frac9{2\tau}2^{-5}=\frac9{32}.
+$$
+不能直接将该第二式的下标 $k$ 填六而误得关于 $x_7$ 的上界。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+对任意 $z$，因 $\tau_2>\tau_1>0$，有
+$f(z)+\|z-x\|^2/(2\tau_2)\le f(z)+\|z-x\|^2/(2\tau_1)$。对 $z$ 取下确界得两个包络的次序；取 $z=x$ 给 $F_{\tau_1}(x)\le f(x)$（$f(x)=+\infty$ 时显然）。传递的增长常数为 $\mu_{\tau_i}=\mu/(1+\tau_i\mu)$，故 $\mu_{\tau_2}<\mu_{\tau_1}$。增大包络尺度使统一的增长下界系数变小，而不是变强；同时其梯度 Lipschitz 上界 $1/\tau$ 也变小。
+
+</div>

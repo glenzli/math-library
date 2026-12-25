@@ -58,6 +58,9 @@
 46. [第四十六章　把平行截弦逐条居中，为什么面积不变而周长和直径都不会增加](46_steiner_symmetrization_convex_slices_and_perimeter.md)
 47. [第四十七章　每次挑一个仍偏离对称的方向，为什么凸体最终能被压成圆盘](47_steiner_moment_descent_and_adaptive_disk_convergence.md)
 
+48. [第四十八章　不区分形状的拉长和压扁：协方差行列式为何由椭圆最小化](48_affine_inertia_covariance_determinant_and_ellipse_equality.md)
+49. [第四十九章　接近最优的仿射惯量，究竟能保证形状离椭圆有多近](49_inertia_deficit_symmetric_difference_and_convex_hausdorff_stability.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -87,3 +90,5 @@
 第四十四章将平面支撑函数混合面积推广到一般凸集，证明 Brunn–Minkowski、差体面积下界及等直径不等式；第四十五章以重叠函数根凹性、差体规范量和三角形精确公式证明 Rogers–Shephard 锐上界及各正幂重叠积分界。
 
 第四十六章从凸截弦居中构造 Steiner 对称化，证明面积保持、直径周长非增与周长等号结构；第四十七章用固定原点面积矩精确下降、Hausdorff 紧性及适应方向选择证明收敛到同面积圆盘，给出平面等周及等号的另一证明。
+
+第四十八章从同面积圆盘径向惯量极小性与面积保持白化证明协方差行列式的锐仿射不等式和椭圆取等，并求最小惯量变换；第四十九章通过最优内外环交换给出仿射惯量缺额的锐对称差稳定性，再在凸体类别用支撑线与三角形获得显式 Hausdorff 证书。

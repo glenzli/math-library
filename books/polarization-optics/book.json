@@ -154,6 +154,16 @@
       "title": "第二十八章　转动一个边界相位，离散谱的节点为何交错，又怎样平均回连续谱"
     },
     {
+      "id": "circle-log-density-duality-and-szego-limit",
+      "file": "29_circle_log_density_duality_and_szego_limit.md",
+      "title": "第二十九章　越来越多的圆周矩怎样揭示整个谱的平均对数：Szegő 极限"
+    },
+    {
+      "id": "circle-szego-density-convergence-and-singular-mass",
+      "file": "30_circle_szego_density_convergence_and_singular_mass.md",
+      "title": "第三十章　最大平均对数谱的密度究竟如何收敛，奇异质量又到哪里去了"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

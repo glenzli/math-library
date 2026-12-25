@@ -1388,3 +1388,101 @@ $$
 对参数取上确界即得结论，且可对所有满足次数约束的 $q$ 取下确界。这个界只用共有的矩与概率归一性，完全不需要逐一匹配两个离散节点的位置；严格交错的不同节点也符合它。
 
 </div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+此时 $w=1$，变分测试值为 $\int(g-1-\log g)\,dm$。标量函数在 $g>0$ 时非负、且仅在 $g=1$ 处为零。因此 $g\equiv1$ 达到下确界零。若另一连续正 $g$ 也使积分为零，连续性与均匀测度在每个非空开弧具有正质量说明非负被积函数处处零，从而 $g\equiv1$。唯一性成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$w=1-s$，故 $\mathcal S(\nu)=\log(1-s)$。取常数 $a=1/(1-s)$。对每个整数 $M$ 足够大，在 $1$ 的一个长度趋零的开弧 $J_M$ 上选连续函数 $g_M$，取值在 $[1/M,a]$，点 $1$ 处为 $1/M$，开弧外恒为 $a$。例如按到 $1$ 的弧长距离线性过渡。选 $m(J_M)\le1/M$，则 $\int g_M\,dm\to a$，且 $\int\log g_M\,dm\to\log a$，因为弧内对数差的绝对积分至多为 $M^{-1}(\log M+|\log a|)\to0$。于是测试值趋
+$$
+ (1-s)a-1-\log a=\log(1-s).
+$$
+对任意严格正连续的 $g$，有 $(1-s)g-1-\log g\ge\log(1-s)$，并且奇异贡献 $s g(1)>0$，因而测试值严格大于目标值，不能取得下确界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+所有 $|\rho_j|=r<1$，由定理26.2存在唯一相容测度且各截断正定。由 (26.1)，$\delta_n=(1-r^2)^n\to0$，故 $\mathcal S(\nu)=-\infty$。这只说明绝对连续密度的负对数积分无穷（包括它可能在正测度集合上消失），不单独证明绝对连续部分为零。例如另一个有密度的测度取密度在半圆为二、另一半圆为零，其平均对数同样为负无穷。因此这个平均对数信息不足以辨别是否纯奇异。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+由 (26.1)，
+$$
+ \delta_n=\prod_{k=2}^{n+1}(1-k^{-2})
+ =\frac{n+2}{2(n+1)}.
+$$
+可通过拆为 $(k-1)(k+1)/k^2$ 望远镜消去得到。故 $\delta_\infty=1/2$，由 (29.6) 得 $\mathcal S(\nu)=\log(1/2)=-\log2$。再由 (29.9) 得 $(\det T_N)^{1/(N+1)}\to1/2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+任意连续函数 $h$ 在紧圆周上一致连续，其在 $j$ 个等距点上的均匀平均恰是把角度积分作等间距 Riemann 和，因而趋于 $\int h\,dm$，即弱收敛。每个 $\nu_j$ 都纯原子，绝对连续密度为零，故 $\mathcal S(\nu_j)=-\infty$；极限 $m$ 的平均对数为零。于是 $\limsup_j\mathcal S(\nu_j)=-\infty<0=\mathcal S(m)$，符合上半连续性但否定一般连续性。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+若 $u\le1-a$，(30.6) 右侧为 $(1-u)^2/2\ge a^2/2$。若 $u\ge1+a$，写 $v=u-1\ge a$，则
+$$
+ \frac{v^2}{2(1+v)}\ge\frac{a^2}{2(1+a)},
+$$
+因为交叉相乘后差值为 $(v-a)(v+a+av)\ge0$。两支合并得所求下界，不需对 $\ell$ 直接求导。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+由 (30.8)，$\int|w/f_n-1|dm\le2\sqrt{10^{-4}}=0.02$。对非负误差使用 Markov 不等式，
+$$
+ m(|w/f_n-1|>1/5)\le5(0.02)=0.1 .
+$$
+两者是从有限矩和平均对数差推得的相对比值误差界，不是 $\int|w-f_n|$ 的同一数值界。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+取 $s=1/2$，对 $n\ge1$，
+$$
+ \delta_n=\frac{n+2}{2(n+1)},\qquad p_n(1)=\frac1{n+1},
+ \qquad f_n(1)=\frac{(n+2)(n+1)}2 .
+$$
+这些式子由 (30.11)–(30.13) 直接代入。真实绝对连续密度为 $1/2$，奇异质量为 $1/2$。故由 (30.9)–(30.10)，$\int|f_n-1/2|dm\to1/2$，并且 $d_{\mathrm{TV}}(f_n\,dm,\nu)\to1/2$。采用本章概率总变差距离的约定，二者恰巧有相同极限，但其定义不同。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+因 $\nu_s=s\delta_1$，由 (30.11)、(30.13)，
+$$
+ \frac{\int|p_n|^2d\nu_s}{\delta_n}
+ =\frac{s(1-s)}{(1+ns)(1+(n-1)s)} .
+$$
+而
+$$
+ L_n=\log\left(\frac{1+ns}{1+(n-1)s}\right)
+ =\log\left(1+\frac{s}{1+(n-1)s}\right)
+ \sim\frac1n .
+$$
+前一项渐近为 $(1-s)/(s n^2)$，所以比值趋零。奇异概率质量 $s$ 明明保持非零，其由极小多项式重新加权后的损失却快速消失。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+若某个 $T_n$ 非正定，它仍为半正定 Gram 矩阵，但会有非零多项式 $p$（次数不超过 $n$）满足 $\int|p|^2d\nu=0$，从而支持被限制在有限零点，与无限支持矛盾。因此所有截断正定，构造 $f_n\,dm$ 合法；由第29章的三角多项式逼近论证，$f_n\,dm$ 弱收敛到 $\nu$。然而 $\nu$ 纯奇异，存在 $m$ 零测集承载全部原测度质量；任一 $f_n\,dm$ 在该集合的质量为零，故总变差距离至少一，也至多一，恒为一。此时 $\mathcal S(\nu)=-\infty$，不满足定理30.2的有限平均对数条件，所以不违反该定理。
+
+</div>
