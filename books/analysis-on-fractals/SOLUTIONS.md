@@ -551,6 +551,19 @@ $$
 
 </div>
 
+<div data-mb-solution="ch08-ex06-answer" data-mb-for="ch08-ex06">
+
+**练习 8.6 解答。** 令 $P=p_{I_1}$。尾地址给出的点 $X'$ 与 $P$ 独立，且 $X'$ 与 $X$ 同分布。按 $F_{I_1}$ 的公式有 $X=(P+X')/2$。所有向量都落在有界三角形内，故均值和协方差存在。取均值得 $\mathbb E X=(\bar p+\mathbb E X)/2$，即 $\mathbb E X=\bar p$。取协方差时交叉项由独立性消失，所以 $\operatorname{Cov}(X)=(\operatorname{Cov}(P)+\operatorname{Cov}(X))/4$，得 $\operatorname{Cov}(X)=\operatorname{Cov}(P)/3$。
+
+令 $X^{(m)}$ 为从第 $m+1$ 个符号开始的尾地址点，则 $X=F_{I_1\cdots I_m}(X^{(m)})$。该仿射映射的线性部分为 $2^{-m}$ 倍恒等映射。因此
+$$
+X_m-X=2^{-m}(p_0-X^{(m)}),\qquad
+\mathbb E X_m-\mathbb E X=2^{-m}(p_0-\bar p).
+$$
+取 $f(x)=\langle p_0-\bar p,x\rangle$，其求积结果是 $\mathbb E f(X_m)$，而目标积分为 $\mathbb E f(X)$，两者之差恰为 $2^{-m}|p_0-\bar p|^2>0$。这个固定线性函数每一层都保有一项同阶误差。
+
+</div>
+
 ## 第九章
 
 <div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
