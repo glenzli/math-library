@@ -362,12 +362,17 @@ private theorem missed_eq_compl (X : ℕ → Ω → S) (A : Set S) (n : ℕ) :
     hittingAfter_le_iff
   simpa [Set.mem_Icc, Set.mem_Iic] using he
 
+/-- Missing the target through a fixed time is a measurable event. -/
+theorem IsFiniteHomogeneousMarkov.measurableSet_hittingTail (h : IsFiniteHomogeneousMarkov μ X P)
+    (A : Set S) (n : ℕ) : MeasurableSet {ω | (n : WithTop ℕ) < hittingAfter X A 0 ω} := by
+  change MeasurableSet (missed X A n)
+  rw [missed_eq_compl, visitsBy]
+  exact (MeasurableSet.iUnion fun k : Set.Iic n =>
+    h.measurable_state k.val (Set.to_countable A).measurableSet).compl
+
 private theorem lintegral_hitting_eq_tsum (h : IsFiniteHomogeneousMarkov μ X P) :
     (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) = ∑' n, μ (missed X A n) := by
-  have he (n : ℕ) : MeasurableSet (missed X A n) := by
-    rw [missed_eq_compl, visitsBy]
-    exact (MeasurableSet.iUnion fun k : Set.Iic n =>
-      h.measurable_state k.val (Set.to_countable A).measurableSet).compl
+  have he (n : ℕ) : MeasurableSet (missed X A n) := h.measurableSet_hittingTail A n
   let f (n : ℕ) := (missed X A n).indicator (fun _ => (1 : ℝ≥0∞))
   have hf : (fun ω => ENat.toENNReal (hittingAfter X A 0 ω)) = fun ω => ∑' n, f n ω := by
     funext ω
@@ -385,13 +390,15 @@ private theorem lintegral_hitting_eq_tsum (h : IsFiniteHomogeneousMarkov μ X P)
   rw [lintegral_indicator_const (he n), one_mul]
 
 omit [MeasurableSpace S] [MeasurableSingletonClass S] in
-private theorem survivalMass_succ (P : Matrix S S ℝ) (A : Set S) (n : ℕ) (i : S) :
+/-- One transition followed by an `n`-step survival row yields the next survival mass. -/
+theorem survivalMass_succ (P : Matrix S S ℝ) (A : Set S) (n : ℕ) (i : S) :
     survivalMass P A (n + 1) i = ∑ j, P i j * survivalMass P A n j := by
   simp only [survivalMass, pow_succ', ← Matrix.mulVec_mulVec]
   rfl
 
 omit [MeasurableSpace S] [MeasurableSingletonClass S] in
-private theorem survivalMass_zero_outside (P : Matrix S S ℝ) {A : Set S} {i : S} (hi : i ∉ A) :
+/-- Before any transitions, a point start outside the target contributes full mass. -/
+theorem survivalMass_zero_outside (P : Matrix S S ℝ) {A : Set S} {i : S} (hi : i ∉ A) :
     survivalMass P A 0 i = 1 := by
   classical
   rw [survivalMass, pow_zero, Matrix.one_mulVec]
@@ -407,7 +414,8 @@ variable (laws : ∀ i, Measure (Space i)) (chains : ∀ i, ℕ → Space i → 
 noncomputable def meanFirstHit (A : Set S) (i : S) : ℝ :=
   (∫⁻ ω, ENat.toENNReal (hittingAfter (chains i) A 0 ω) ∂laws i).toReal
 
-private theorem hasSum_survivalMass (hA : IsAbsorbingSet P A) (i : S)
+/-- For a finite mean, the sum of survival masses equals the actual mean hitting time. -/
+theorem hasSum_survivalMass (hA : IsAbsorbingSet P A) (i : S)
     (h : IsFiniteHomogeneousMarkov (laws i) (chains i) P)
     (hstart : marginal (laws i) (chains i) 0 = pointMass i)
     (hfin : (∫⁻ ω, ENat.toENNReal (hittingAfter (chains i) A 0 ω) ∂laws i) ≠ ∞) :
