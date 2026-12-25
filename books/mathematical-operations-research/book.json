@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "mathematical-operations-research",
   "title": "运筹学的数学基础",
-  "description": "从线性模型、可行多面体和资源约束进入对偶、网络与决策的数学。",
+  "description": "从线性与整数规划的证书进入不确定决策、库存、调度、设施选址和线路规划。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -147,6 +147,16 @@
       "id": "exponential-job-networks-and-completion-state-recursion",
       "file": "27_exponential_job_networks_and_completion_state_recursion.md",
       "title": "第二十七章　指数工期的依赖项目，能否只用已完成任务来算剩余时间"
+    },
+    {
+      "id": "facility-location-capacity-and-covering-cuts",
+      "file": "28_facility_location_capacity_and_covering_cuts.md",
+      "title": "第二十八章　先决定开哪些站，再决定货怎么送"
+    },
+    {
+      "id": "route-planning-assignment-relaxation-and-metric-tours",
+      "file": "29_route_planning_assignment_relaxation_and_metric_tours.md",
+      "title": "第二十九章　每站都有来路和去路，为什么巡回还会断开"
     },
     {
       "id": "solutions",

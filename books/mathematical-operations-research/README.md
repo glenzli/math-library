@@ -1,6 +1,8 @@
 # 运筹学的数学基础
 
-由两种课堂活动的资源分配例子入手，需要线性代数、线性不等式和凸性。
+由两种课堂活动的资源分配入手，练习把一份计划写成数学模型，再用对偶价、不可行证书、整数下界和可行方案核对结果。库存、调度、设施选址和线路规划分别展示这些方法在何处有效。
+
+第一至十一章用到矩阵秩、线性方程组和凸组合，可查[《线性代数》](https://github.com/glenzli/math-library/blob/main/books/linear-algebra/README.md)及[《优化与变分方法》的凸性一章](https://github.com/glenzli/math-library/blob/main/books/optimization-and-variational-methods/01_convexity_and_minimization.md)。随机需求与随机工期用到有限分布、条件期望和指数分布，可查[《概率论与数理统计》](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/README.md)。项目依赖与线路模型需要路径、圈和树，可先读[《组合数学与图论》的图与树一章](https://github.com/glenzli/math-library/blob/main/books/combinatorics-and-graph-theory/02_graphs_and_trees.md)。
 
 当前版本为扩写中的阶段稿。
 
@@ -33,16 +35,20 @@
 25. [双机划分的精确子集和递推与舍入近似](25_two_machine_partition_dynamic_programming_and_rounding.md)
 26. [工期会波动时，平均关键路径还会低估什么](26_random_precedence_projects_and_expected_critical_paths.md)
 27. [指数工期的依赖项目，能否只用已完成任务来算剩余时间](27_exponential_job_networks_and_completion_state_recursion.md)
+28. [先决定开哪些站，再决定货怎么送](28_facility_location_capacity_and_covering_cuts.md)
+29. [每站都有来路和去路，为什么巡回还会断开](29_route_planning_assignment_relaxation_and_metric_tours.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-与优化和变分、组合数学、概率统计及博弈论互补。
+每条应用线都可以从相应的模型读起。要串联原问题、松弛与证书，先读第一至十一章，再选一条应用线复做例题。
 
-第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。后续可并读《网络流优化》，再考察排队与随机决策、多目标优化。
+第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。《网络流优化》可在这之后并读，分别从[最大流与最小割](https://github.com/glenzli/math-library/blob/main/books/network-flow-optimization/01_introduction_to_network_flow_optimization.md)、[最短增广与指派](https://github.com/glenzli/math-library/blob/main/books/network-flow-optimization/04_successive_shortest_paths_and_assignment.md)和[流整数性](https://github.com/glenzli/math-library/blob/main/books/network-flow-optimization/06_total_unimodularity_and_flow_vertices.md)进入。
 
 第八章用资源价格生成块线性规划的候选列，第九章分别用可行性与成本证据生成主问题的约束行。第十章证明耦合资源的拉格朗日价格精确界定哪一个凸化问题；第十一章从超额量更新价格，并用平均与可行混合恢复凸化原问题的近似方案。
+
+第十二章按不确定集合计算稳健约束，第十三章在给定场景概率时处理尾部风险、完美信息价值和均值方案的实际评价。逐期观测后才决策的问题，可接读[《稳健优化》的情景树](https://github.com/glenzli/math-library/blob/main/books/robust-optimization/07_scenario_trees_and_nonanticipative_recursion.md)及[《随机控制》](https://github.com/glenzli/math-library/blob/main/books/stochastic-control/README.md)。长期需求与处理时间引出的等待和拥堵，见[《排队论》](https://github.com/glenzli/math-library/blob/main/books/queueing-theory/README.md)。多个目标间的取舍，见[《多目标优化》](https://github.com/glenzli/math-library/blob/main/books/multiobjective-optimization/README.md)。
 
 第十六章以有向 K 凸性证明一次固定费订货阈值；第十七章保持这一结构并回溯有限期随机库存策略。
 
@@ -55,3 +61,5 @@
 第二十四章从最后完工工作和大小件交换证明相同并行机列表贪心锐界及 LPT 近似界；第二十五章用子集和可达表给双机最优证书，缩放舍入后得到有相对误差保证的完全多项式近似。
 
 第二十六章从依赖图的实际最长路径区分平均工期与平均关键路径，并核对共享任务的截止风险；第二十七章用指数剩余时间将任意依赖图化为已完成集合上的精确递推。
+
+第二十八章把[第九章](09_benders_feasibility_and_optimality_cuts.md)的两类证书用于设施选址，分别用客户子集检验供货能力、用价格检验配送成本。第二十九章从指派下界建立巡回的连通性约束，再用生成树构造可走的路线，并把[第八章](08_dantzig_wolfe_and_column_generation.md)的列生成接到多车路线选择。
