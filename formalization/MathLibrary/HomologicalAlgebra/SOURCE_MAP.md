@@ -1,6 +1,8 @@
 # 同调代数 Lean 核对
 
-来源为《同调代数》固定修订 3bb707c9eda2c58e8adda713fac856dd5270d748。本批覆盖第 4、6、7 章的选定对象，使用 Lean 4.29.1 和 Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6。[逐对象来源索引](SOURCE_INDEX.jsonl)
+来源为《同调代数》固定修订 3bb707c9eda2c58e8adda713fac856dd5270d748。已核对第 4、6、7 章的选定对象，使用 Lean 4.29.1 和 Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6。[逐对象来源索引](SOURCE_INDEX.jsonl)
+
+下表记录首批验收结果。累计结果见末节。
 
 | 章节 | 完整复用 Mathlib | 完整匹配且有新证明 | 部分匹配 | 待实现 |
 | --- | ---: | ---: | ---: | ---: |
@@ -9,7 +11,7 @@
 | 7 Tor 与平坦分解 | 0 | 2 | 3 | 1 |
 | 合计 | 3 | 3 | 8 | 1 |
 
-六道进入索引的习题各附独立题解定位，其中三份题解结论已匹配，其余三份为部分匹配。覆盖单位为索引中的教材对象。
+首批六道进入索引的习题各附独立题解定位，其中三份题解结论已匹配，其余三份为部分匹配。覆盖单位为索引中的教材对象。
 
 [循环整数模与两项分解](IntegerResolutions.lean) 使用实际的 Mathlib 左导出函子和 Ext。任意非零模数的乘法与约化组成短正合列。两项投射分解定理给出从第一个左导出函子到映射核的同构，并计算两个方向的整数 Tor。模六乘四的循环为 $0,3$，模四乘六的循环为 $0,2$，两份导出张量结果均加法同构于 $\mathbb Z/2$。无挠情形的消失和循环模的非平坦性也由这一计算得到。第一个 Ext 的自系数结果由短正合列的连接箭头给出，另核对了整系数扩张类非零。
 
@@ -17,7 +19,7 @@
 
 ## 尚待对应的原文断言
 
-定理 4.4 的目标允许任意正合增广列，当前复用的比较定理要求目标逐次投射。命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接与练习 6.4 的内射分解见各自小节。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
+命题 6.4 的 Mathlib 维数谓词从 Ext 消失定义。由有限分解定义的两种维数与该谓词的通用比较，仍在部分匹配中。练习 6.2 的上链连接与练习 6.4 的内射分解见各自小节。定理 7.3 的一般平衡同构和平坦替代、推论 7.4 的两变量长正合列、命题 7.5 的任意长度判据列在索引中。非交换环的右模与左模混合张量保留原文类型。
 
 ## 来源身份与验证
 
@@ -32,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -99,4 +101,12 @@ done
 
 实际张量由张量函子保持呈示余核，将 $R/(t^b)$ 再模去乘 $t^a$ 的像，所得商是 $R/(t^d)$。次数二及以上的导出张量在这条两项分解上消失。固定来源仅登记第 81–87 行的多项式例。
 
-本册累计 22 个来源对象，其中 3 个完整复用 Mathlib，12 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+第九批验收时共登记 22 个来源对象，其中 3 个完整复用 Mathlib，12 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 定理 4.4 的增广比较
+
+[AugmentedComparison.lean](AugmentedComparison.lean) 以通往零次单项复形的链映射表示 $Q_\bullet\to N$ 的增广。目标的假设是增广满、$Q_1\to Q_0\to N$ 正合及各正次数正合。先沿 $Q_0\to N$ 提升 $P_0\to M\to N$。此后，前一步交换关系使 $P_n\to P_{n-1}\to Q_{n-1}$ 落入相应的核，由 $P_n$ 的投射性选出下一分量。所得链映射在增广上给出原来的 $M\to N$。
+
+对两个同增广的链映射，令 $u$ 为其差。$u_0$ 沿 $Q_1\to\ker(Q_0\to N)$ 提升。在正次数，递推等式使 $u_n-h_{n-1}d_n^P$ 落入 $\ker d_n^Q$，由此构造链同伦的下一分量。验证还取 $\mathbb{Z}/2$ 集中在次数零、增广为恒等的目标，检查次数零确实非投射且仍可应用比较提升。
+
+第十批完成原索引中的定理 4.4。固定范围为第 34–51 行。累计 22 个来源对象，其中 3 个完整复用 Mathlib，13 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
