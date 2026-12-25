@@ -19,11 +19,19 @@ import MathLibrary.Analysis.SeriesIntegralExamples
 import MathLibrary.Analysis.Taylor
 import MathLibrary.Analysis.TaylorCubic
 import MathLibrary.Analysis.UniformConvergenceExamples
+import MathLibrary.Geometry.ConicNucleus
+import MathLibrary.Geometry.DicksonPlane
+import MathLibrary.InformationTheory.FiniteEntropy
+import MathLibrary.InformationTheory.FiniteExamples
+import MathLibrary.InformationTheory.FiniteMutualInformation
 import MathLibrary.LinearAlgebra.DeterminantExamples
 import MathLibrary.LinearAlgebra.Eigenvalues
+import MathLibrary.LinearAlgebra.JordanEigenvalueExamples
+import MathLibrary.LinearAlgebra.JordanEigenvalues
 import MathLibrary.LinearAlgebra.LeastSquares
 import MathLibrary.LinearAlgebra.LinearMaps
 import MathLibrary.LinearAlgebra.LinearSystems
+import MathLibrary.LinearAlgebra.NilpotentJordanChains
 import MathLibrary.LinearAlgebra.Orthogonality
 import MathLibrary.LinearAlgebra.QuadraticForms
 import MathLibrary.LinearAlgebra.SingularValueExamples
@@ -32,6 +40,8 @@ import MathLibrary.LinearAlgebra.SingularValues
 import MathLibrary.LinearAlgebra.SpectralExamples
 import MathLibrary.LinearAlgebra.SpectralTheorem
 import MathLibrary.LinearAlgebra.VectorSpaces
+import MathLibrary.Probability.ConditionalExpectation.Risk
+import MathLibrary.Probability.ConditionalExpectation.SquareObservation
 
 /-! # Math Library
 
