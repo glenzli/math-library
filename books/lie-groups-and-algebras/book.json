@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "lie-groups-and-algebras",
   "title": "李群与李代数",
-  "description": "从矩阵交换子、单参数子群和李群同态进入三维旋转的双覆盖。",
+  "description": "从矩阵交换子和单参数子群出发，经同态、覆盖与齐性空间进入紧李群的表示与积分。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -41,7 +41,7 @@
     {
       "id": "lie-group-homomorphisms-and-kernels",
       "file": "06_lie_group_homomorphisms_and_kernels.md",
-      "title": "第六章　李群同态的微分、核与覆盖"
+      "title": "第六章　李群同态、覆盖与齐性空间"
     },
     {
       "id": "su2-so3-and-the-double-cover",

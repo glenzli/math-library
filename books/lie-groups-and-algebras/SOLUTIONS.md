@@ -569,6 +569,48 @@ $$
 
 </div>
 
+<div data-mb-solution="ch06-ex06-answer" data-mb-for="ch06-ex06">
+
+**练习 6.6 的解答。** 从加法群 $\mathbb R^2$ 到乘法与加法的积群 $S^1\times\mathbb R$，映射 $f(x,y)=(e^{2\pi\mathrm i x},y)$ 是满射李群同态。其核为 $H$，所以定理 6.12 将 $G/H$ 与 $S^1\times\mathbb R$ 识别。对 $z\in S^1\setminus\{-1\}$，令
+$$
+t(z)=\frac1\pi\arctan\!\left(\frac{\operatorname{Im} z}{1+\operatorname{Re} z}\right).
+$$
+分母为正，且半角公式给出 $t(z)\in(-1/2,1/2)$ 和 $e^{2\pi\mathrm i t(z)}=z$。故 $s(z,y)=(t(z),y)$ 是单位陪集附近的一个光滑截面。$H$ 离散，$T_0H=\{0\}$。识别目标切空间为 $\mathrm i\mathbb R\times\mathbb R$ 后，商投影的微分为 $(u,v)\mapsto(2\pi\mathrm i u,v)$，是线性同构。
+
+</div>
+
+<div data-mb-solution="ch06-ex07-answer" data-mb-for="ch06-ex07">
+
+**练习 6.7 的解答。** $G$ 在 $\mathbb R^n\setminus\{0\}$ 上按矩阵乘法作用。任何非零向量 $v$ 都能补成一组基，从而作某个可逆矩阵的第一列，故作用传递。$e_1$ 的稳定子正是 $H$。由定理 6.11，$gH\mapsto ge_1$ 将商识别为 $\mathbb R^n\setminus\{0\}$。在 $v_1\ne0$ 的开集上，取 $s(v)=(v\ \ e_2\ \cdots\ e_n)$。其行列式是 $v_1$，所以 $s(v)\in G$，且 $s(v)e_1=v$。
+
+$H$ 是仿射子空间 $\{A\in M_n(\mathbb R):Ae_1=e_1\}$ 与可逆开集的交，故 $T_IH=\{X:Xe_1=0\}$。第一列的 $n$ 个分量全被固定，其余 $n^2-n$ 个分量可以自由变化，所以 $\dim H=n^2-n$。当 $n\ge2$，取 $h=\operatorname{diag}(1,2,1,\ldots,1)\in H$，令 $g$ 交换 $e_1,e_2$ 并固定其他标准基向量，则 $g^{-1}hg\,e_1=2e_1$，故 $g^{-1}hg\notin H$。当 $n=1$ 时，$H$ 是单位子群，截面公式给出单列矩阵 $(v)$。
+
+</div>
+
+<div data-mb-solution="ch06-ex08-answer" data-mb-for="ch06-ex08">
+
+**练习 6.8 的解答。** 正交矩阵 $A$ 有 $(\det A)^2=1$，所以 $\det:O(n)\to\{1,-1\}$ 是到离散乘法群的同态。它在每点附近为常值，故光滑。反射矩阵 $R=\operatorname{diag}(-1,1,\ldots,1)$ 的行列式为 $-1$，故同态满射。其核为 $\mathrm{SO}(n)$，因此商李群就是 $\{1,-1\}$。为 $1$ 取代表 $I_n$，为 $-1$ 取代表 $R$，给出全局截面，因定义域离散而光滑。$\mathrm{SO}(n)$ 是 $O(n)$ 中含 $I_n$ 的开子集，故两者在该点有同一个切空间。$n=1$ 时两切空间都是零空间，上述代表仍成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex09-answer" data-mb-for="ch06-ex09">
+
+**练习 6.9 的解答。** 记 $p_{12}:G_1\times G_2\to (G_1\times G_2)/(H_1\times H_2)$ 和 $p_i:G_i\to G_i/H_i$ 为投影。两个元素在同一 $H_1\times H_2$ 陪集内，恰好是各自的两个分量分别在同一 $H_i$ 陪集内。故题设映射 $T$ 良定义且双射。由 $T\circ p_{12}=p_1\times p_2$，定理 6.10 的判据给出 $T$ 光滑。若 $s_i$ 是 $p_i$ 在开集 $U_i$ 上的截面，则 $T^{-1}$ 在 $U_1\times U_2$ 上写成 $(x_1,x_2)\mapsto p_{12}(s_1(x_1),s_2(x_2))$，因而光滑。若两个 $H_i$ 正规，乘积子群也正规，且 $T$ 在两侧将分量代表元的乘积送到分量陪集的乘积，故它保持群运算。
+
+</div>
+
+<div data-mb-solution="ch06-ex10-answer" data-mb-for="ch06-ex10">
+
+**练习 6.10 的解答。** 分别记 $p_H:G\to G/H$、$p_K:G\to G/K$。因为 $H\subseteq K$，同一 $H$ 陪集的元素也在同一 $K$ 陪集内。故 $F$ 良定义，由 $p_K$ 满射得 $F$ 满射。等式 $F\circ p_H=p_K$ 与截面判据给出 $F$ 光滑。微分满足
+$$
+(dF)_{gH}\circ(dp_H)_g=(dp_K)_g.
+$$
+右边满射，所以 $(dF)_{gH}$ 满射。按常秩坐标，$C=F^{-1}(eK)$ 是 $G/H$ 的嵌入子流形。
+
+因为 $gK=eK$ 等价于 $g\in K$，$C$ 的元素恰是由 $K$ 中元素表示的 $H$ 陪集。故题设映射 $\iota:K/H\to C$ 双射。$p_H|_K$ 取值于 $C$，在 $C$ 的嵌入坐标里投影到自由分量即看出它作为到 $C$ 的映射是光滑的。于是 $\iota$ 由 $K\to K/H$ 的截面判据知为光滑。反过来，若 $s:U\to G$ 是 $p_H$ 的局部截面，则对 $x\in C\cap U$，有 $p_K(s(x))=F(x)=eK$，所以 $s(x)\in K$。$K$ 是 $G$ 的嵌入子流形，故 $s|_{C\cap U}$ 是到 $K$ 的光滑映射。将它与投影 $K\to K/H$ 复合得到 $\iota^{-1}|_{C\cap U}$，所以逆也光滑。
+
+</div>
+
 ## 第七章
 
 <div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
