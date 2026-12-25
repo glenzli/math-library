@@ -422,6 +422,39 @@ $$
 
 </div>
 
+<div data-mb-solution="ch07-ex06-answer" data-mb-for="ch07-ex06">
+
+**练习 7.6 解答。** 将负赋值根 $t^{-1}$ 的因子写成 $T-t^{-1}=-t^{-1}(1-tT)$，得
+$$
+P(T)=-(T-1)^2(T-t)(1-tT)\in\mathcal O[T].
+$$
+取余给出 $\overline P(T)=-T(T-1)^2$。原多项式的三个不同根是 $1,t,t^{-1}$，赋值依次为 $0,1,-1$，重数依次为 $2,1,1$。$\overline P$ 的非零根 $1$ 重数为 $2$，恰来自原来的 $(T-1)^2$。根 $t$ 的取余为零，贡献了因子 $T$。根 $t^{-1}$ 的因子经正规化后取余为 $1$，所以没有给 $\overline P$ 增加根。
+
+</div>
+
+<div data-mb-solution="ch07-ex07-answer" data-mb-for="ch07-ex07">
+
+**练习 7.7 解答。** 初始式是 $(U-V)^2$，所以 $(1,1)$ 是初始零点。若 $X=Y$，则 $f=t\ne0$。改沿 $X=S,\ Y=S^2$，得到
+$$
+Q(S)=(S-S^2)^2+t,\qquad
+\overline Q(S)=S^2(1-S)^2.
+$$
+引理 7.6 表明约化根 $1$ 可提升，计重数共有两个。具体地，令 $\tau=t^{1/2}$，将方程拆成 $S-S^2=\varepsilon i\tau$，其中 $\varepsilon\in\{1,-1\}$。每个二次方程的两个解为 $(1\pm\sqrt{1-4\varepsilon i\tau})/2$，这里平方根取常项为 $1$ 的形式级数。取正号的解常项为 $1$，取负号的解常项为 $0$，故指定的两个解为
+$$
+S_\varepsilon=\frac{1+\sqrt{1-4\varepsilon i\tau}}{2}
+=1-\varepsilon i\tau+O(\tau^2).
+$$
+两解的一次系数不同。代入 $(S_\varepsilon,S_\varepsilon^2)$ 后，两个坐标赋值均为零，余数均为 $1$，且满足原方程。
+
+</div>
+
+<div data-mb-solution="ch07-ex08-answer" data-mb-for="ch07-ex08">
+
+**练习 7.8 解答。** 对 $w=(\sqrt2,0)$，三项 $X,Y,-1$ 对应的数依次为 $\sqrt2,0,0$，最小值由后两项共同取得。Puiseux 域只取有理赋值，所以没有恰好实现 $w$ 的 Puiseux 点。
+
+取任意正有理数列 $r_j\to\sqrt2$，设 $X_j=t^{r_j}$、$Y_j=1-t^{r_j}$。有 $X_j+Y_j-1=0$，且 $r_j>0$ 使 $Y_j$ 的常项 $1$ 成为首项，所以 $(\nu(X_j),\nu(Y_j))=(r_j,0)\to(\sqrt2,0)$。换成全书前面的最大值图坐标，极限是 $(-\sqrt2,0)$。
+
+</div>
 
 ## 第八章
 
