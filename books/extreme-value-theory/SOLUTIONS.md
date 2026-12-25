@@ -247,6 +247,24 @@ $$
 
 </div>
 
+<div data-mb-solution="ch03-ex06-answer" data-mb-for="ch03-ex06">
+
+**练习 3.6 解。** $v\mapsto r-v-v^2$ 在 $(0,1)$ 上严格递减，所以 $\mathbb P(X>r-t^{-1}-t^{-2})=\mathbb P(V<1/t)=1/t$，得到
+$$
+U(t)=r-t^{-1}-t^{-2},\qquad
+\frac{U(tx)-U(t)}{1/t}=1-x^{-1}+\frac{1-x^{-2}}{t}
+\longrightarrow D_{-1}(x).
+$$
+定理 3.9 给 $n(M_n-U(n))$ 依分布收敛到 $G_{-1}$，其分布函数在 $z<1$ 为 $e^{z-1}$，在 $z\ge1$ 为一。
+
+对 $r-2<u<r$，用 $u=U(t)$ 得 $u+\sigma(u)=r-t^{-2}$。因此超过缩放后的数值一，等价于 $V+V^2<t^{-2}$。令 $v_*=(\sqrt{1+4t^{-2}}-1)/2$，它满足 $0<v_*<1/t$，因为 $V+V^2$ 严格递增，且在 $V=1/t$ 处大于 $t^{-2}$。条件 $X>u$ 意味着 $V$ 在 $(0,1/t)$ 上均匀，故所求概率为
+$$
+t v_*=\frac{2}{t(1+\sqrt{1+4t^{-2}})}\sim\frac1t.
+$$
+它在每个有限阈值 $u$ 处为正，却在 $u\uparrow r$ 时趋零。实际缩放端点为 $(r-u)/\sigma(u)=1+1/t$，逐渐靠近标准 GPD 的端点一，与推论 3.10 相符。
+
+</div>
+
 ## 第四章
 
 <div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">

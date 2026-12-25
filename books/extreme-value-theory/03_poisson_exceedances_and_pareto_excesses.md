@@ -99,12 +99,96 @@ $$
 \frac{\bar F(u+uy/\alpha)}{\bar F(u)}
 =\left(1+\frac{y}{\alpha}\right)^{-\alpha}.
 $$
-所以只要用 $u/\alpha$ 缩放，超额在任何该范围内的阈值上已经精确服从形状参数 $1/\alpha$ 的 GPD。一般总体只是在阈值趋于端点时逼近这种形状。定理 3.7 只证明了上一章充分条件下的结果，没有在任意吸引域与 GPD 极限间证明一个完整的充要条件。
+所以只要用 $u/\alpha$ 缩放，超额在该范围内的每个阈值上都精确服从形状参数 $1/\alpha$ 的 GPD。以下改用尾分位处理只能在极限中读出尾形的总体。
+
+## 3.5 从样本量选择的门槛走到任意高阈值
+
+计算块最大值时，自然会把门槛放在尾概率约为 $1/n$ 的位置。做超额分析时，门槛 $u$ 可以是任一实数。在第二章定义 2.3 的连续严格尾区，每个充分高的 $u$ 都对应实数 $t=1/\bar F(u)$，并满足 $u=U(t)$。因此可以先看尾概率从 $1/t$ 变成 $1/(tx)$ 时，门槛移动了多少。
+
+对 $x>0$ 和形状参数 $\xi$，记
+$$
+D_\xi(x)=
+\begin{cases}
+(x^\xi-1)/\xi,&\xi\ne0,\\
+\log x,&\xi=0.
+\end{cases}
+$$
+它严格递增，将 $(0,\infty)$ 映到 GEV 分布函数严格递增的区间 $I_\xi$，且 $\tau_\xi(D_\xi(x))=1/x$。这里 $I_0=\mathbb R$，$\xi\ne0$ 时 $I_\xi=\{z:1+\xi z>0\}$。直接计算还给出对所有 $x,y>0$ 成立的恒等式
+$$
+D_\xi(xy)=D_\xi(x)+x^\xi D_\xi(y).
+\tag{3.1}
+$$
+
+**定理 3.9（连续严格尾下的最大值吸引域与超额极限）。** 设独立同分布样本的分布函数 $F$ 满足第二章定义 2.3 的尾区条件，形状参数 $\xi\in\mathbb R$ 固定。下列三项等价：
+
+1. $F$ 处于标准 GEV 分布 $G_\xi$ 的最大值吸引域，即存在 $c_n>0,b_n\in\mathbb R$ 使 $F(b_n+c_n z)^n\to G_\xi(z)$ 对每个实数 $z$ 成立。
+2. 存在正函数 $a(t)$，使对每个 $x>0$，有
+   $$
+   \frac{U(tx)-U(t)}{a(t)}\longrightarrow D_\xi(x)
+   \qquad(t\to\infty).
+   \tag{3.2}
+   $$
+   此条件称为尾分位的扩展正则变化。
+3. 存在定义于充分高实阈值 $u<r$ 的正函数 $\sigma(u)$，使在 $u\uparrow r$ 时，条件 $X>u$ 下 $(X-u)/\sigma(u)$ 依分布收敛至定义 3.6 的标准 GPD，形状为 $\xi$。
+
+若（3.2）成立，可用 $U(n)$、$a(n)$ 作为最大值的中心和尺度，并取 $\sigma(u)=a(1/\bar F(u))$。任意满足（3.2）的尺度还满足 $a(tx)/a(t)\to x^\xi$ 对每个 $x>0$ 成立。第三项的生存函数收敛可在全部 $y\ge0$ 上取一致收敛。
+
+**证明。** 先由第一项推出第二项。第二章命题 2.1 给 $n\bar F(b_n+c_n z)\to \tau_\xi(z)$，其中 $z\in I_\xi$。固定 $x>0$，取 $z_-<D_\xi(x)<z_+$，两端都在 $I_\xi$ 中，则 $\tau_\xi(z_-)>1/x>\tau_\xi(z_+)$。对任意充分大的实 $t$ 令 $n=\lfloor t\rfloor$，此时 $n/(tx)\to1/x$。因此对充分大的 $t$，
+$$
+\bar F(b_n+c_n z_-)>\frac1{tx}>\bar F(b_n+c_n z_+).
+$$
+中间恰是 $\bar F(U(tx))$。由单调性，$(U(tx)-b_n)/c_n$ 被夹在 $z_-,z_+$ 之间。令两端逼近 $D_\xi(x)$，得到该比值的极限。对 $x=1$，极限为零。两式相减即给（3.2），可取 $a(t)=c_{\lfloor t\rfloor}$。这一步已经处理了实 $t$，所以无需另假定连续两个样本量的中心或尺度有何关系。
+
+再由第二项推出第一、三项。给定 $z\in I_\xi$，取 $x>0$ 使 $z=D_\xi(x)$。选 $0<x_-<x<x_+$，由（3.2），对充分大的 $t$ 有
+$$
+U(tx_-)<U(t)+a(t)z<U(tx_+).
+$$
+所以 $t\bar F(U(t)+a(t)z)$ 在 $1/x_+$ 与 $1/x_-$ 之间。送 $x_\pm$ 到 $x$，得极限 $\tau_\xi(z)$。若 $\xi<0$ 且 $z\ge -1/\xi$，则比较任意 $z'\in I_\xi$ 且 $z'<-1/\xi$ 的尾比。原尾比非负、不超过 $z'$ 处的尾比；令 $z'\uparrow-1/\xi$，上界的极限趋于零。这个论证同时覆盖 $z=-1/\xi$，即使有限 $t$ 时 $U(t)+a(t)z$ 仍在实际端点以下。若 $\xi>0$ 且 $z\le-1/\xi$，用任意内点 $z'>-1/\xi$ 给尾比下界，再令 $z'\downarrow-1/\xi$，得到无穷极限。于是对所有实 $z$，尾比极限都是按定义 2.2 补齐的 $-\log G_\xi(z)$，其中 $-\log 0=+\infty$。
+
+取 $t=n$，应用命题 2.1，即得以 $U(n),a(n)$ 归一化的 GEV 极限。另一方面，尾区的任一高阈值 $u$ 都可写成 $U(t)$，其中 $t=1/\bar F(u)$。取 $\sigma(u)=a(t)$，对 $y\ge0$，归一化超额的生存概率是 $t\bar F(U(t)+a(t)y)$，极限恰为 $Q_\xi(y)$；对 $y<0$，生存概率恒为一。连续性给出所求弱收敛。
+
+最后由第三项推出第二项。令 $a(t)=\sigma(U(t))$。对每个 $x>1$，$d=D_\xi(x)>0$ 位于标准 GPD 的内部，且 $Q_\xi(d)=1/x$。取内部点 $0<z_-<d<z_+$。由第三项，充分大 $t$ 时 $t\bar F(U(t)+a(t)z_-)>1/x>t\bar F(U(t)+a(t)z_+)$。将它们与 $t\bar F(U(tx))=1/x$ 比较，再让两端靠近 $d$，得到（3.2）在 $x>1$ 时成立。
+
+要处理 $x<1$，先比较同一段分位间距所用的两个尺度。对任一 $x>0$，固定 $y_2>y_1>\max(1,1/x)$。于是 $y_i$ 和 $xy_i$ 都大于一，刚证出的正向间距给出
+$$
+\begin{aligned}
+\frac{U(txy_2)-U(txy_1)}{a(t)}
+&\longrightarrow D_\xi(xy_2)-D_\xi(xy_1),\\
+\frac{U(txy_2)-U(txy_1)}{a(tx)}
+&\longrightarrow D_\xi(y_2)-D_\xi(y_1)>0.
+\end{aligned}
+$$
+两行是同一段间距，由（3.1）相除，得 $a(tx)/a(t)\to x^\xi$。此推导只用了（3.2）在参数大于一时的结论，也适用于第二项中的任意尺度。对 $0<x<1$，现在可以把负向间距写成
+$$
+\frac{U(tx)-U(t)}{a(t)}
+=-\frac{a(tx)}{a(t)}\,\frac{U((tx)/x)-U(tx)}{a(tx)}
+\longrightarrow -x^\xi D_\xi(1/x)=D_\xi(x).
+$$
+$x=1$ 时两边均为零，故（3.2）全部成立。
+
+第三项从逐点到一致的收敛只用单调性与极限的连续性。给定 $\varepsilon>0$，先取 $K$ 使 $Q_\xi(K)<\varepsilon$，再把 $[0,K]$ 分为有限小段，使每段上 $Q_\xi$ 的变化小于 $\varepsilon$。对充分高的实 $u$，各端点处的生存概率与极限相差不到 $\varepsilon$。利用单调性夹住段内值，误差至多为 $2\varepsilon$；在 $K$ 之外也由生存概率的单调性得到同一上界。
+
+例如可以直接用正的分位间距 $a_*(t)=[U(2t)-U(t)]/D_\xi(2)$ 给出尺度。由（3.2），$a_*(t)/a(t)\to1$，所以 $a_*$ 同样适用。两种模型的共同形状参数由尾分位的相对间距决定。
+
+**推论 3.10（负形状参数的实际端点）。** 在定理 3.9 的条件下，若等价结论成立且 $\xi<0$，则右端点 $r$ 有限，而且任一满足（3.2）的尺度都满足
+$$
+\frac{r-U(t)}{a(t)}\longrightarrow-\frac1\xi,
+\qquad\text{因此}\quad \sigma(u)\sim-\xi(r-u)
+\quad\text{当 }\sigma(u)=a(1/\bar F(u)).
+$$
+
+**证明。** 选 $2^\xi<q<1$。对充分大的 $s$，由尺度比和值域的间距极限，有 $a(2s)/a(s)\le q$，且 $(U(2s)-U(s))/a(s)$ 由一个常数 $C$ 控制。于是对充分大的 $t$，在每个 $2^jt$ 处比较相邻分位，得到
+$$
+0\le\frac{U(2^{j+1}t)-U(2^jt)}{a(t)}
+\le Cq^j\qquad(j\ge0).
+$$
+求和说明 $U(2^jt)$ 有有限上界，故其极限 $r$ 有限。对固定的 $j$，左方比值趋于 $2^{j\xi}D_\xi(2)$；几何上界允许逐项取极限，给 $(r-U(t))/a(t)\to D_\xi(2)/(1-2^\xi)=-1/\xi$。令 $u=U(t)$ 即得阈上尺度的渐近式。
 
 ## 继续阅读
 
 - Sidney I. Resnick，[Extreme Values, Regular Variation and Point Processes](https://link.springer.com/book/10.1007/978-0-387-75953-1)，给出极值点过程的严格空间及收敛理论。
-- James Pickands III，[Statistical Inference Using Extreme Order Statistics](https://doi.org/10.1214/aos/1176343003)，可读作这一阈上方法与尾部推断的经典来源。
+- 定理 3.9 是 Pickands–Balkema–de Haan 阈上极限定理在定义 2.3 的连续严格尾范围内的一种证明。Balkema 与 de Haan 研究余寿命分布的极限及吸引域，载于 *The Annals of Probability* 2(5), 792–804（1974）。[Residual Life Time at Great Age](https://doi.org/10.1214/aop/1176996548)
+- Pickands 将极端顺序统计量用于尾部推断，载于 *The Annals of Statistics* 3(1), 119–131（1975）。[Statistical Inference Using Extreme Order Statistics](https://doi.org/10.1214/aos/1176343003)
 
 ## 习题
 
@@ -137,5 +221,11 @@ $$
 <div data-mb-exercise="ch03-ex05">
 
 **练习 3.5（超额的矩什么时候存在）。** 设非负随机变量 $Y$ 服从标准 GPD，形状参数为 $\xi$。对 $p>0$ 判定 $\mathbb E Y^p$ 是否有限，并求 $\mathbb E Y$ 在有限情形下的值。提示：把 $Y^p$ 写成对区间 $[0,Y]$ 的积分，再用 Tonelli 定理。说明为何这些结果不自动意味着任意阈上归一化超额的同阶矩收敛。
+
+</div>
+
+<div data-mb-exercise="ch03-ex06">
+
+**练习 3.6（极限端点处还可能看见超越）。** 设 $r$ 有限，$V$ 在 $(0,1)$ 均匀，$X=r-V-V^2$。求实参数 $t>1$ 的尾分位 $U(t)$，用 $a(t)=1/t$ 检验（3.2），并写出标准化块最大值的极限。对任意 $r-2<u<r$，取 $t=1/\bar F(u)$ 和 $\sigma(u)=1/t$，求 $\mathbb P((X-u)/\sigma(u)>1\mid X>u)$。说明这一概率如何与极限 GPD 的端点相容。
 
 </div>
