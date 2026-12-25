@@ -6,7 +6,7 @@
 
 ## 10.1 同一批集合上的两种测度
 
-设 $(X,\mathcal A)$ 为可测空间。本章论及的测度均非负，除非明确说某个集合函数是两个有限测度之差。沿用第七章的约定：若 $X$ 是可数个有限测度可测集的并，就称该测度 $\sigma$ 有限。
+设 $(X,\mathcal A)$ 为可测空间，$\mu$ 为其上的非负测度。若 $X$ 能由可数个 $\mu$ 测度有限的可测集覆盖，就称 $\mu$ 为 $\sigma$ 有限。
 
 **定义 10.1（绝对连续和奇异）。** 设 $\mu,\nu$ 是 $(X,\mathcal A)$ 上的测度。若对每个 $A\in\mathcal A$，
 $$
@@ -38,18 +38,24 @@ $$
 
 先处理 $\mu(X)$ 与 $\nu(X)$ 都有限的情形。若已经找到一份密度 $f$ 且 $f\mu\le\nu$，便可逐集合相减，留下非负的余量。为判断这份余量是否还能给出密度，需要找到一个集合，在其所有可测子集上余量都不小于同一倍数的参考测度。
 
-**引理 10.4（两个有限测度之差的 Hahn 分割）。** 设 $\alpha,\beta$ 是有限测度，$\kappa(A)=\alpha(A)-\beta(A)$。存在可测集 $P$，使 $\kappa(A)\ge0$ 对每个可测 $A\subseteq P$ 成立，且 $\kappa(A)\le0$ 对每个可测 $A\subseteq X\setminus P$ 成立。
+称 $\kappa:\mathcal A\to\mathbb R$ 为**有限有符号测度**，若 $\kappa(\varnothing)=0$，且对任何两两不交的可测集列 $(A_j)$，实数级数 $\sum_j\kappa(A_j)$ 收敛并等于 $\kappa(\bigcup_j A_j)$。两个有限非负测度之差符合此定义。要反过来从一般的 $\kappa$ 分离正负质量，先要确保能把某个集合的净值压到最小。
 
-**证明。** 令 $m=\inf_{A\in\mathcal A}\kappa(A)$，它为有限实数，因为 $-\beta(X)\le\kappa(A)\le\alpha(X)$。选 $E_j\in\mathcal A$ 使 $m\le\kappa(E_j)<m+2^{-j}$。由有限可加性，
+**引理 10.4（Hahn 分割）。** 设 $\kappa$ 是 $(X,\mathcal A)$ 上的有限有符号测度，则 $\sup_{A\in\mathcal A}|\kappa(A)|<\infty$，且存在可测集 $P$，使 $\kappa(A)\ge0$ 对每个可测 $A\subseteq P$ 成立，且 $\kappa(A)\le0$ 对每个可测 $A\subseteq X\setminus P$ 成立。
+
+**证明。** 对可测集 $B$，令 $M(B)$ 为所有可测子集 $A\subseteq B$ 的 $|\kappa(A)|$ 的上确界。若有 $M(B)=\infty$，则可选 $C\subseteq B$ 可测，满足 $|\kappa(C)|>|\kappa(B)|+1$。由 $\kappa(B\setminus C)=\kappa(B)-\kappa(C)$，两片的绝对质量都大于一。至少一片的 $M$ 仍为无穷，因为任一可测子集可沿这两片切分而得 $M(B)\le M(C)+M(B\setminus C)$。若 $M(X)=\infty$，从 $B=X$ 开始反复保留一片 $M$ 无穷的区域，再把每次未保留的那片记为 $A_j$。这些 $A_j$ 两两不交，且 $|\kappa(A_j)|>1$。可列可加性要求 $\sum_j\kappa(A_j)$ 收敛到有限值，其项绝对值却不趋于零。故 $M(X)<\infty$。
+
+对递增可测集列，把其并写成第一项与相邻差集的不交并，可列可加性说明 $\kappa$ 从下连续。对 $B_n\downarrow B$，用它对 $B_1\setminus B_n$ 的从下连续，再从有限实数 $\kappa(B_1)$ 中相减，得到从上连续。
+
+现在 $m=\inf_{A\in\mathcal A}\kappa(A)$ 是有限实数。选 $E_j\in\mathcal A$ 使 $m\le\kappa(E_j)<m+2^{-j}$。由有限可加性，
 $$
 \kappa(A\cap B)=\kappa(A)+\kappa(B)-\kappa(A\cup B)
 \le\kappa(A)+\kappa(B)-m.
 $$
-因此对 $N\ge n$，归纳得 $\kappa(\bigcap_{j=n}^{N}E_j)\le m+\sum_{j=n}^{N}2^{-j}$。令 $B_n=\bigcap_{j\ge n}E_j$。对 $\alpha,\beta$ 分别用有限测度的从上连续性，再相减，就得到
+因此对 $N\ge n$，归纳得 $\kappa(\bigcap_{j=n}^{N}E_j)\le m+\sum_{j=n}^{N}2^{-j}$。令 $B_n=\bigcap_{j\ge n}E_j$。用从上连续性得到
 $$
 m\le \kappa(B_n)\le m+\sum_{j\ge n}2^{-j}.
 $$
-$B_n$ 随 $n$ 增加，令 $B=\bigcup_n B_n$。同理用从下连续性得 $\kappa(B)=m$。若有可测 $A\subseteq B$ 使 $\kappa(A)>0$，那么 $\kappa(B\setminus A)=m-\kappa(A)<m$；若有可测 $A\subseteq X\setminus B$ 使 $\kappa(A)<0$，那么 $\kappa(B\cup A)=m+\kappa(A)<m$。两者皆矛盾，故 $P=X\setminus B$ 符合要求。证明中所有相减的量都是有限实数。
+$B_n$ 随 $n$ 增加，令 $B=\bigcup_n B_n$。由从下连续性得 $\kappa(B)=m$。若有可测 $A\subseteq B$ 使 $\kappa(A)>0$，那么 $\kappa(B\setminus A)=m-\kappa(A)<m$。若有可测 $A\subseteq X\setminus B$ 使 $\kappa(A)<0$，那么 $\kappa(B\cup A)=m+\kappa(A)<m$。两者皆矛盾，故 $P=X\setminus B$ 符合要求。证明中所有相减的量都是有限实数。
 
 **定理 10.5（有限情形的密度与奇异余量）。** 若 $\mu,\nu$ 同在 $(X,\mathcal A)$ 上且均有限，则存在非负可测函数 $f$ 与有限非负测度 $\rho$，使得
 $$
@@ -134,6 +140,35 @@ $$
 
 有限分组的条件均值是这一定义的特例：在一个正概率的块上，式 (10.3) 让常值乘块概率等于该块上的积分。在一般的子 $\sigma$ 代数中，不必把空间先分为有正概率的块；决定条件期望的是所有 $\mathcal G$ 事件上的积分要求。
 
+## 10.5　正负质量怎样分别取得密度
+
+设一份净质量在某处增加、另一处减少。如果只看全集上的净值，两部分可以恰好抵消。Hahn 分割允许把它们分开计量，而且每部分在给定可测集上的质量都能用净质量本身算出来。
+
+**定理 10.11（Jordan 分解与总变差）。** 设 $\kappa$ 是 $(X,\mathcal A)$ 上的有限有符号测度。存在唯一一对有限非负测度 $\kappa^+,\kappa^-$，使 $\kappa=\kappa^+-\kappa^-$ 且 $\kappa^+\perp\kappa^-$。对每个 $A\in\mathcal A$，有
+$$
+\kappa^+(A)=\sup_{D\in\mathcal A,\ D\subseteq A}\kappa(D),
+\qquad
+\kappa^-(A)=-\inf_{D\in\mathcal A,\ D\subseteq A}\kappa(D).
+\tag{10.4}
+$$
+对 $A$ 的有限可测分割 $(A_j)$ 取 $\sum_j|\kappa(A_j)|$ 的上确界所得的**总变差** $|\kappa|(A)$，恰好等于 $\kappa^+(A)+\kappa^-(A)$。空集上的和取零。
+
+**证明。** 按引理 10.4 取 $P$ 及其补 $N=X\setminus P$，令 $\kappa^+(A)=\kappa(A\cap P)$、$\kappa^-(A)=-\kappa(A\cap N)$。两个集合函数因分割两侧的符号条件非负，由 $\kappa$ 的可列可加性知是有限测度。它们分别集中在互不相交的 $P,N$ 上，且相减恰得 $\kappa$。
+
+对每个可测 $D\subseteq A$，有 $\kappa(D)\le\kappa^+(A)$ 和 $-\kappa(D)\le\kappa^-(A)$。分别令 $D=A\cap P$ 和 $D=A\cap N$，对应的上界达到，给出 (10.4)。对任何另一个互相奇异的非负测度分解，在两部分各自集中之处也能得到这两个达到等号的集合，因此同样满足 (10.4) 且必相同。对任何有限分割，$|\kappa(A_j)|\le\kappa^+(A_j)+\kappa^-(A_j)$，加总给出总变差的上界。用 $A\cap P$ 与 $A\cap N$ 这两片就能达到上界。故总变差是两份有限测度之和，亦为有限测度。
+
+**推论 10.12（有限有符号测度的 Radon–Nikodym 导数）。** 设 $\kappa$ 为有限有符号测度，$\mu$ 为同一可测空间上的 $\sigma$ 有限非负测度。称 $\kappa\ll\mu$，若每个 $\mu$ 零集 $A$ 都满足 $\kappa(A)=0$。此条件等价于存在实函数 $h\in L^1(\mu)$，使对所有可测 $A$ 有
+$$
+\kappa(A)=\int_A h\,\mathrm d\mu.
+$$
+这样的 $h$ 在 $\mu$ 几乎处处意义下唯一，且 $\kappa^+=h^+\mu$、$\kappa^-=h^-\mu$、$|\kappa|=|h|\mu$。
+
+**证明。** 若 $\kappa\ll\mu$，任一 $\mu$ 零集的可测子集也都是 $\mu$ 零集，故 (10.4) 说明 $\kappa^+,\kappa^-\ll\mu$。推论 10.7 为这两个有限非负测度分别给出非负密度 $u,v$。两者的总积分有限，故 $\{u=+\infty\}\cup\{v=+\infty\}$ 是 $\mu$ 零集。在这个并集上将 $u,v$ 都置零后，$h=u-v$ 可测且 $\int|h|\,\mathrm d\mu\le\int(u+v)\,\mathrm d\mu<\infty$，表示式由相减得到。反过来，有表示式时，零集上的积分为零。
+
+任一这样的 $h$ 的正负部在互不相交的 $\{h>0\}$ 和 $\{h<0\}$ 上给出两份互相奇异的有限正测度。由定理 10.11 的唯一性，它们分别等于 $\kappa^+$ 和 $\kappa^-$，相加即给出总变差的表示。由非负密度的唯一性，$h^+,h^-$ 均几乎处处唯一，所以 $h$ 也唯一。
+
+例如在两点空间上，一份有符号测度给第一个点质量 $2$，给第二个点质量 $-2$。全集的净质量是零，Jordan 正部与负部的全空间质量都是 $2$，总变差为 $4$。若取只给第一个点正质量的参考测度，第二个点虽是参考零集，却仍有负质量，因此不存在相对它的密度。对可取正负值的密度，须检验的是每个参考零集上的净质量。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十章)
@@ -177,5 +212,17 @@ $$
 \quad\mathbb P\text{ 几乎处处}.
 $$
 再取 $[0,1]$ 上的长度概率测度，$Y(t)=t$，令 $\mathcal G_2$ 由左右两个半区间组成的分割生成，$\mathcal G_1=\{\varnothing,[0,1]\}$。算出这两个条件期望，并核对等式。
+
+</div>
+
+<div data-mb-exercise="ch10-ex06">
+
+**练习 10.6（分开有符号的密度与原子）。** 在 $[0,1]$ 上令 $\kappa=(2t-1)\lambda+2\delta_0-3\delta_{1/2}$，其中第一项按 $A\mapsto\int_A(2t-1)\,\mathrm d\lambda$ 定义。写出 $\kappa^+$、$\kappa^-$，计算总变差的全空间质量。分别判断相对于 $\lambda$ 和相对于 $\mu=\lambda+\delta_0+2\delta_{1/2}$ 是否有密度。有密度时写出密度，并核对其 $L^1(\mu)$ 范数。
+
+</div>
+
+<div data-mb-exercise="ch10-ex07">
+
+**练习 10.7（总净质量收敛时，能否给所有子集赋值）。** 在正整数上令 $\kappa_n=\sum_{j=1}^n(-1)^{j+1}j^{-1}\delta_j$。证明 $\kappa_n(\mathbb N)$ 收敛而 $|\kappa_n|(\mathbb N)$ 无界。说明不存在定义在全体子集上的有限有符号测度 $\kappa$，使每个 $\kappa(\{j\})$ 都等于 $\lim_n\kappa_n(\{j\})$。
 
 </div>

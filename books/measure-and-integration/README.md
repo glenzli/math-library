@@ -178,7 +178,7 @@
 
 第十九章从紧集正则性建立 Lusin 连续近似与实空间的积分稠密性；第二十章用完备测度代数证明 Vitali–Hahn–Saks，并从集合测试恢复弱 L1 收敛。
 
-第二十一章证明 Pettis 可测性判据、构造 Bochner 积分并计算向量测度的变差；第二十二章从标量坐标拼出 Hilbert 值 Radon–Nikodym 导数，对照无原子的 L¹ 反例。
+[第十章](10_radon_nikodym_and_lebesgue_decomposition.md)用 Hahn 分割构造 Jordan 正负部和总变差，进而给出有限有符号测度的 Radon–Nikodym 导数。第二十一章把积分和变差推广到 Banach 值，[第二十二章](22_hilbert_vector_radon_nikodym_and_l1_counterexample.md)从有符号的标量坐标密度拼出 Hilbert 值导数，并给出无原子的 L¹ 反例。
 
 第二十三章把一致可积与相对弱紧性连起来，精确区分集中和振荡；第二十四章用折线构造超线性积分控制，并从严格凸的 Jensen 差证明弱收敛升级为强收敛。
 

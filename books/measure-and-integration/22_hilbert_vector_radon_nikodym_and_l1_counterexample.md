@@ -11,7 +11,7 @@ $$
 m(E)=\int_E h\,d\mu\quad(E\in\Sigma),\qquad \|h\|=\rho\quad\text{几乎处处}.
 $$
 
-**证明。** 取 $H$ 的正交规范基 $(e_i)_{i\in I}$，不预先限制指标集 $I$ 的大小。定义有限带符号测度 $m_i(E)=\langle m(E),e_i\rangle$；它绝对连续，因此有标量密度 $h_i=dm_i/d\mu$。对任何有限 $J\subset I$ 与系数 $(a_i)_{i\in J}$，Cauchy–Schwarz 给
+**证明。** 取 $H$ 的正交规范基 $(e_i)_{i\in I}$，不预先限制指标集 $I$ 的大小。定义 $m_i(E)=\langle m(E),e_i\rangle$。坐标泛函连续且取有限实值，所以 $m_i$ 继承了 $m$ 的可数可加性，是有限有符号测度。对每个 $\mu$ 零集 $E$，由 $m(E)=0$ 得 $m_i(E)=0$。由[第十章推论 10.12](10_radon_nikodym_and_lebesgue_decomposition.md)，$m_i$ 有可积标量密度 $h_i=\mathrm dm_i/\mathrm d\mu$。对任何有限 $J\subset I$ 与系数 $(a_i)_{i\in J}$，Cauchy–Schwarz 给
 $$
 \left|\int_E\sum_{i\in J} a_i h_i\,d\mu\right|
 \le\left(\sum_{i\in J}|a_i|^2\right)^{1/2}|m|(E)
