@@ -1,3 +1,5 @@
+import Mathlib.Algebra.Polynomial.Eval.SMul
+import Mathlib.RingTheory.Polynomial.DegreeLT
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.Matrix.Basis
 import Mathlib.LinearAlgebra.Matrix.Notation
@@ -324,6 +326,256 @@ theorem idempotent_mixed_bases_example :
       norm_num [N, Matrix.mul_apply, Fin.sum_univ_two] at h_entry
     apply h_square_ne
     rw [← h, ← LinearMap.toMatrix_comp b b b, h_idempotent]
+
+section PolynomialExamples
+
+open Polynomial
+
+private noncomputable abbrev QuadraticPolynomials := Polynomial.degreeLT ℝ 3
+
+private noncomputable def quadratic_evaluation : QuadraticPolynomials →ₗ[ℝ] R2 :=
+  LinearMap.pi fun i =>
+    (Polynomial.leval (if i = 0 then 0 else 1)).comp (Polynomial.degreeLT ℝ 3).subtype
+
+private theorem quadratic_evaluation_apply (p : QuadraticPolynomials) :
+    quadratic_evaluation p = ![p.val.eval 0, p.val.eval 1] := by
+  ext i
+  fin_cases i <;> rfl
+
+private noncomputable def quadratic_sample : QuadraticPolynomials :=
+  (Polynomial.degreeLT.basis ℝ 3).equivFun.symm ![2, -1, 3]
+
+private theorem quadratic_sample_value :
+    quadratic_sample.val = 2 - Polynomial.X + 3 * Polynomial.X ^ 2 := by
+  rw [quadratic_sample, Basis.equivFun_symm_apply]
+  change (Polynomial.degreeLT ℝ 3).subtype (∑ i : Fin 3, ![2, -1, 3] i •
+    Polynomial.degreeLT.basis ℝ 3 i) = _
+  simp only [map_sum, map_smul, Submodule.subtype_apply, Polynomial.degreeLT.basis_val]
+  simp [Fin.sum_univ_three, Matrix.cons_val_two, Algebra.smul_def, Polynomial.C_ofNat]
+  ring
+
+private theorem quadratic_evaluation_sample :
+    quadratic_evaluation quadratic_sample = ![2, 4] := by
+  rw [quadratic_evaluation_apply, quadratic_sample_value]
+  ext i
+  fin_cases i <;> norm_num
+
+private noncomputable def evaluation_target_basis : Basis (Fin 2) ℝ R2 :=
+  basis_from_columns !![1, 0; 1, 1] (by norm_num [Matrix.det_fin_two_of])
+
+private theorem evaluation_target_basis_to_standard :
+    (Pi.basisFun ℝ (Fin 2)).toMatrix evaluation_target_basis = !![1, 0; 1, 1] :=
+  basis_from_columns_to_standard _ _
+
+private theorem standard_to_evaluation_target_basis :
+    evaluation_target_basis.toMatrix (Pi.basisFun ℝ (Fin 2)) = !![1, 0; -1, 1] := by
+  apply standard_to_basis_from_columns
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    norm_num [Matrix.mul_apply, Matrix.one_apply, Fin.sum_univ_two]
+
+private theorem quadratic_evaluation_standard_matrix :
+    LinearMap.toMatrix (Polynomial.degreeLT.basis ℝ 3) (Pi.basisFun ℝ (Fin 2))
+      quadratic_evaluation = !![1, 0, 0; 1, 1, 1] := by
+  ext i j
+  rw [LinearMap.toMatrix_apply, Pi.basisFun_repr, quadratic_evaluation_apply]
+  fin_cases i <;> fin_cases j <;>
+    norm_num [Polynomial.degreeLT.basis_val, Matrix.cons_val_two]
+
+private theorem quadratic_evaluation_target_matrix :
+    LinearMap.toMatrix (Polynomial.degreeLT.basis ℝ 3) evaluation_target_basis
+      quadratic_evaluation = !![1, 0, 0; 0, 1, 1] := by
+  rw [← basis_toMatrix_mul_linearMap_toMatrix (Polynomial.degreeLT.basis ℝ 3) evaluation_target_basis
+    (Pi.basisFun ℝ (Fin 2)) quadratic_evaluation, standard_to_evaluation_target_basis,
+    quadratic_evaluation_standard_matrix]
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    norm_num [Matrix.mul_apply, Fin.sum_univ_two, Matrix.cons_val_two]
+
+/-- 记录多项式在两点的取值. The two-point evaluation of real quadratics in the
+power basis and the specified output basis, including the evaluated sample. -/
+theorem quadratic_evaluation_in_oblique_basis :
+    ∃ (b : Basis (Fin 3) ℝ QuadraticPolynomials) (c : Basis (Fin 2) ℝ R2)
+      (T : QuadraticPolynomials →ₗ[ℝ] R2) (p : QuadraticPolynomials),
+      (∀ j : Fin 3, (b j).val = Polynomial.X ^ (j : ℕ)) ∧
+      c 0 = ![1, 1] ∧ c 1 = ![0, 1] ∧
+      (∀ q : QuadraticPolynomials, T q = ![q.val.eval 0, q.val.eval 1]) ∧
+      p.val = 2 - Polynomial.X + 3 * Polynomial.X ^ 2 ∧
+      b.equivFun p = ![2, -1, 3] ∧
+      LinearMap.toMatrix b c T = !![1, 0, 0; 0, 1, 1] ∧
+      c.equivFun (T p) = ![2, 2] ∧ T p = ![2, 4] := by
+  let b := Polynomial.degreeLT.basis ℝ 3
+  let c := evaluation_target_basis
+  have h_c₀ : c 0 = ![1, 1] := by
+    rw [show c = evaluation_target_basis by rfl, evaluation_target_basis, basis_from_columns_apply]
+    ext i
+    fin_cases i <;> rfl
+  have h_c₁ : c 1 = ![0, 1] := by
+    rw [show c = evaluation_target_basis by rfl, evaluation_target_basis, basis_from_columns_apply]
+    ext i
+    fin_cases i <;> rfl
+  have h_input : b.equivFun quadratic_sample = ![2, -1, 3] :=
+    b.equivFun.apply_symm_apply _
+  have h_out : c.equivFun (quadratic_evaluation quadratic_sample) = ![2, 2] := by
+    rw [Basis.equivFun_apply]
+    have h_product := (LinearMap.toMatrix_mulVec_repr b c quadratic_evaluation quadratic_sample).symm
+    rw [show LinearMap.toMatrix b c quadratic_evaluation = _ from quadratic_evaluation_target_matrix,
+      ← Basis.equivFun_apply b, h_input] at h_product
+    refine h_product.trans ?_
+    ext i
+    fin_cases i <;> norm_num [Matrix.mulVec, dotProduct, Fin.sum_univ_three, Matrix.cons_val_two]
+  refine ⟨b, c, quadratic_evaluation, quadratic_sample, Polynomial.degreeLT.basis_val,
+    h_c₀, h_c₁, quadratic_evaluation_apply, quadratic_sample_value, h_input,
+    quadratic_evaluation_target_matrix, h_out, quadratic_evaluation_sample⟩
+
+/-- 两端同时换基. The input basis is changed from the powers to `1, X, X² - X`
+and the output basis is changed to the standard one. -/
+theorem quadratic_evaluation_change_both_bases :
+    let b := Polynomial.degreeLT.basis ℝ 3
+    let E := Pi.basisFun ℝ (Fin 2)
+    let P : Matrix (Fin 3) (Fin 3) ℝ := !![1, 0, 0; 0, 1, -1; 0, 0, 1]
+    let Q : Matrix (Fin 2) (Fin 2) ℝ := !![1, 0; 1, 1]
+    let A : Matrix (Fin 2) (Fin 3) ℝ := !![1, 0, 0; 0, 1, 1]
+    ∃ b' : Basis (Fin 3) ℝ QuadraticPolynomials,
+      (∀ j : Fin 3, (b' j).val = ![1, Polynomial.X, Polynomial.X ^ 2 - Polynomial.X] j) ∧
+      b.toMatrix b' = P ∧ E.toMatrix evaluation_target_basis = Q ∧
+      LinearMap.toMatrix b evaluation_target_basis quadratic_evaluation = A ∧
+      A * P = !![1, 0, 0; 0, 1, 0] ∧
+      LinearMap.toMatrix b' E quadratic_evaluation = Q * A * P ∧
+      LinearMap.toMatrix b' E quadratic_evaluation = !![1, 0, 0; 1, 1, 0] ∧
+      quadratic_sample.val = 2 - Polynomial.X + 3 * Polynomial.X ^ 2 ∧
+      b'.equivFun quadratic_sample = ![2, 2, 3] ∧
+      (LinearMap.toMatrix b' E quadratic_evaluation) *ᵥ b'.equivFun quadratic_sample = ![2, 4] ∧
+      quadratic_evaluation quadratic_sample = ![2, 4] := by
+  intro b E P Q A
+  have h_det : IsUnit P.det := by
+    norm_num [P, Matrix.det_fin_three, Matrix.cons_val_two]
+  let b' := b.map (P.toLinearEquiv b h_det)
+  have hP : b.toMatrix b' = P := by
+    rw [← LinearMap.toMatrix_toLin b b P]
+    ext i j
+    rw [Basis.toMatrix_apply, LinearMap.toMatrix_apply]
+    rfl
+  have h_bas (j : Fin 3) : (b' j).val = ![1, Polynomial.X, Polynomial.X ^ 2 - Polynomial.X] j := by
+    have h_coeff : b.equivFun (b' j) = P.col j := by
+      rw [Basis.equivFun_apply]
+      ext i
+      rw [← Basis.toMatrix_apply, hP, Matrix.col_apply]
+    have h_vector : b' j = b.equivFun.symm (P.col j) := by
+      rw [← h_coeff, LinearEquiv.symm_apply_apply]
+    rw [h_vector, Basis.equivFun_symm_apply]
+    change (Polynomial.degreeLT ℝ 3).subtype (∑ i : Fin 3, P.col j i • b i) = _
+    simp only [map_sum, map_smul, Submodule.subtype_apply, b, Polynomial.degreeLT.basis_val]
+    fin_cases j <;>
+      norm_num [P, Matrix.col_apply, Fin.sum_univ_three, Matrix.cons_val_two, Algebra.smul_def,
+        sub_eq_add_neg]
+    ring
+  have hA : LinearMap.toMatrix b evaluation_target_basis quadratic_evaluation = A :=
+    quadratic_evaluation_target_matrix
+  have hQ : E.toMatrix evaluation_target_basis = Q := evaluation_target_basis_to_standard
+  have h_AP : A * P = !![1, 0, 0; 0, 1, 0] := by
+    ext i j
+    fin_cases i <;> fin_cases j <;>
+      norm_num [A, P, Matrix.mul_apply, Fin.sum_univ_three, Matrix.cons_val_two]
+  have h_change : LinearMap.toMatrix b' E quadratic_evaluation = Q * A * P := by
+    rw [← basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix b' b E evaluation_target_basis
+      quadratic_evaluation, hP, hQ, hA]
+  have h_matrix : LinearMap.toMatrix b' E quadratic_evaluation = !![1, 0, 0; 1, 1, 0] := by
+    rw [h_change, Matrix.mul_assoc, h_AP]
+    ext i j
+    fin_cases i <;> fin_cases j <;>
+      norm_num [Q, Matrix.mul_apply, Fin.sum_univ_two, Matrix.cons_val_two]
+  have h_coord : b'.equivFun quadratic_sample = ![2, 2, 3] := by
+    apply b'.equivFun.symm.injective
+    apply b.equivFun.injective
+    rw [LinearEquiv.symm_apply_apply]
+    have h_input : b.equivFun quadratic_sample = ![2, -1, 3] := b.equivFun.apply_symm_apply _
+    have h_product := Basis.toMatrix_mulVec_repr b' b (b'.equivFun.symm ![2, 2, 3])
+    rw [hP, ← Basis.equivFun_apply b', LinearEquiv.apply_symm_apply,
+      ← Basis.equivFun_apply b] at h_product
+    rw [h_input, ← h_product]
+    ext i
+    fin_cases i <;> norm_num [P, Matrix.mulVec, dotProduct, Fin.sum_univ_three, Matrix.cons_val_two]
+  have h_product : (LinearMap.toMatrix b' E quadratic_evaluation) *ᵥ b'.equivFun quadratic_sample =
+      ![2, 4] := by
+    rw [h_matrix, h_coord]
+    ext i
+    fin_cases i <;> norm_num [Matrix.mulVec, dotProduct, Fin.sum_univ_three, Matrix.cons_val_two]
+  refine ⟨b', h_bas, hP, hQ, hA, h_AP, h_change, h_matrix, quadratic_sample_value, h_coord,
+    h_product, quadratic_evaluation_sample⟩
+
+end PolynomialExamples
+
+/-- 翻折的两张坐标表. The reflection negates the second standard coordinate and
+exchanges the two oblique coordinates, including the sample vector and its coordinates. -/
+theorem reflection_in_standard_and_oblique_bases :
+    let E := Pi.basisFun ℝ (Fin 2)
+    let A : Matrix (Fin 2) (Fin 2) ℝ := !![1, 0; 0, -1]
+    let P : Matrix (Fin 2) (Fin 2) ℝ := !![1, 1; 1, -1]
+    ∃ (F : Basis (Fin 2) ℝ R2) (R : R2 →ₗ[ℝ] R2),
+      F 0 = ![1, 1] ∧ F 1 = ![1, -1] ∧ (∀ x : R2, R x = ![x 0, -x 1]) ∧
+      LinearMap.toMatrix E E R = A ∧ E.toMatrix F = P ∧
+      P * P = (2 : ℝ) • (1 : Matrix (Fin 2) (Fin 2) ℝ) ∧ P⁻¹ = (1 / 2 : ℝ) • P ∧
+      LinearMap.toMatrix F F R = P⁻¹ * A * P ∧
+      LinearMap.toMatrix F F R = !![0, 1; 1, 0] ∧
+      F.equivFun ![3, 1] = ![2, 1] ∧ F.equivFun (R ![3, 1]) = ![1, 2] ∧
+      R ![3, 1] = ![3, -1] := by
+  intro E A P
+  let Q : Matrix (Fin 2) (Fin 2) ℝ := !![1 / 2, 1 / 2; 1 / 2, -(1 / 2)]
+  have h_det : IsUnit P.det := by
+    norm_num [P, Matrix.det_fin_two_of, isUnit_iff_ne_zero]
+  have h_PQ : P * Q = 1 := by
+    ext i j
+    fin_cases i <;> fin_cases j <;>
+      norm_num [P, Q, Matrix.mul_apply, Matrix.one_apply, Fin.sum_univ_two]
+  let F := basis_from_columns P h_det
+  let R := Matrix.toLin' A
+  have h_EF : E.toMatrix F = P := basis_from_columns_to_standard P h_det
+  have h_FE : F.toMatrix E = Q := standard_to_basis_from_columns P Q h_det h_PQ
+  have h_reflect (x : R2) : R x = ![x 0, -x 1] := by
+    ext i
+    fin_cases i <;>
+      simp [R, A, Matrix.toLin'_apply, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
+  have h_A : LinearMap.toMatrix E E R = A := by
+    rw [show LinearMap.toMatrix E E = LinearMap.toMatrix' from LinearMap.toMatrix_eq_toMatrix',
+      show R = Matrix.toLin' A by rfl, LinearMap.toMatrix'_toLin']
+  have h_square : P * P = (2 : ℝ) • (1 : Matrix (Fin 2) (Fin 2) ℝ) := by
+    ext i j
+    fin_cases i <;> fin_cases j <;>
+      norm_num [P, Matrix.mul_apply, Matrix.one_apply, Matrix.smul_apply, Fin.sum_univ_two]
+  have h_inverse : P⁻¹ = Q := Matrix.inv_eq_right_inv h_PQ
+  have h_half : Q = (1 / 2 : ℝ) • P := by
+    ext i j
+    fin_cases i <;> fin_cases j <;> norm_num [Q, P, Matrix.smul_apply]
+  have h_change : LinearMap.toMatrix F F R = P⁻¹ * A * P := by
+    rw [← basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix F E F E R, h_FE, h_EF, h_A, h_inverse]
+  have h_matrix : LinearMap.toMatrix F F R = !![0, 1; 1, 0] := by
+    rw [h_change, h_inverse]
+    ext i j
+    fin_cases i <;> fin_cases j <;> norm_num [Q, A, P, Matrix.mul_apply, Fin.sum_univ_two]
+  have h_coord (v : R2) : F.equivFun v = Q *ᵥ v := by
+    have h_repr : ⇑(E.repr v) = v := by
+      ext i
+      exact Pi.basisFun_repr _ _ _ _
+    rw [Basis.equivFun_apply]
+    simpa only [h_FE, h_repr] using (Basis.toMatrix_mulVec_repr E F v).symm
+  have h_eval : R ![3, 1] = ![3, -1] := by
+    rw [h_reflect]
+    rfl
+  refine ⟨F, R, ?_, ?_, h_reflect, h_A, h_EF, h_square, h_inverse.trans h_half, h_change, h_matrix,
+    ?_, ?_, h_eval⟩
+  · rw [basis_from_columns_apply]
+    ext i
+    fin_cases i <;> rfl
+  · rw [basis_from_columns_apply]
+    ext i
+    fin_cases i <;> rfl
+  · rw [h_coord]
+    ext i
+    fin_cases i <;> norm_num [Q, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
+  · rw [h_eval, h_coord]
+    ext i
+    fin_cases i <;> norm_num [Q, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
 
 end CoordinateExercises
 
