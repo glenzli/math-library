@@ -28,10 +28,11 @@
 | 22 Borel 光滑导数实现与平坦截断 | 1 | 8 | 0 | 0 |
 | 23 一维闭集 Whitney 延拓 | 0 | 10 | 0 | 0 |
 | 24 Rademacher 可微性与方向一致性 | 2 | 7 | 0 | 0 |
-| 25 高维 Whitney 立方体与大紧集 | 0 | 8 | 2 | 0 |
-| 合计 | 72 | 237 | 2 | 0 |
+| 25 高维 Whitney 立方体与大紧集 | 0 | 12 | 0 | 0 |
+| 26 McShane–Whitney 极值 Lipschitz 延拓 | 1 | 7 | 0 | 0 |
+| 合计 | 73 | 248 | 0 | 0 |
 
-前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。累计 311 项中有 309 项完整匹配。123 份配对题解中有 123 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
+前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。累计 321 项中有 321 项完整匹配。129 份配对题解中有 129 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
 
 ## 后续章节的核验范围
 
@@ -44,7 +45,8 @@
 - 第 22 章已核验平坦基函数、显式截断、一维 Borel 定理及带参数版本。联合光滑、各参数的真实逐阶导数、公共横向支撑和紧参数集上的混合导数一致可和均有对应。已核验练习 22.1、22.2、22.3、22.4、22.5 与配对解答。
 - 第 23 章已核验 Whitney 余项的统一条件、可数开空隙分解、Hermite 两端数据与实际导数界，以及完整的非空紧集一维 C¹ 延拓。在闭集积点用小空隙余项和长空隙端点估计求出真实导数。构造对固定紧集上的数据线性，并满足教材给出的函数值与导数一致范数界。已核验练习 23.1、23.2、23.3、23.4、23.5 与配对解答。
 - 第 24 章已核验真实线导数的可测性、存在性、线性相容与弱积分恒等式，以及有限维开集上局部 Lipschitz 映射的 Rademacher 定理。相应标量弱导数以实际 Fréchet 导数表示。全方向可导却不全微分的连续函数反例与有限方向网升级也有精确核验。已核验练习 24.1、24.2、24.3、24.4、24.5 与配对解答。
-- 第 25 章已核验 Whitney 双项模量的必要性、实际最大半开二进制网格、距离比较与扩大后局部有限和一致重叠。原光滑坐标乘积截断及梯度界也通过。有限单位分割的仿射误差和闭集边界步骤已验证，完整高维延拓仍需接上实际截断、归一化和求和。大紧集选点已经核验，完整同时吻合推论仍取决于该延拓。已核验练习 25.1、25.2、25.3、25.4 与配对解答。
+- 第 25 章已核验紧集上的高维 Whitney 一阶延拓。用真实最大二进制块、固定坐标乘积截断和最近点切平面，验证了局部有限拼接、外部光滑性、全局 C¹ 和原指定值与梯度。已核验 Lipschitz 函数在任意小测度损失的大紧集上同时保留值与梯度的推论。原 dyadic 延拓的 Hölder 速率与练习 25.1、25.2、25.3、25.4、25.5 的配对解答均通过核验。
+- 第 26 章已核验真实上下包络的极值、全区间可达及稳定性。任意指标集上 ℓ∞ 的延拓直接对应 Mathlib。练习 26.1、26.2、26.3、26.4、26.5 已与配答核对，包含裁剪、同常数 Hölder 延拓和逐坐标欧氏上包络的尖锐常数。
 
 ## 来源身份
 
@@ -59,11 +61,11 @@ Math Workspace `prepare`、`lean verify` 与 `lean coverage` 在固定来源的�
 
 ## 复验
 
-累计 102 个分析模块通过 Lake 构建，本轮新增的 125 个公开声明和 42 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 311 条源记录与 1576 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
+累计 107 个分析模块通过 Lake 构建，本轮新增的 40 个公开声明和 19 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 321 条源记录与 1639 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
 
 在 `formalization` 内可运行模块目标和对应索引验证。
 
 ```sh
-lake build MathLibrary.Analysis.FiniteWhitneyGradientJets MathLibrary.Analysis.WhitneyGradientCompatibility MathLibrary.Analysis.WhitneyAbsStripExample MathLibrary.Analysis.WhitneyCubePartitionBounds MathLibrary.Analysis.WhitneyAffineEstimates MathLibrary.Analysis.WhitneyLipschitzLargeSet MathLibrary.Analysis.WhitneyDyadicCover MathLibrary.Analysis.WhitneyCubeCutoff
+lake build MathLibrary.Analysis.WhitneyExteriorGluing MathLibrary.Analysis.McShaneWhitneyExtensions MathLibrary.Analysis.EuclideanUpperEnvelopeExample MathLibrary.Analysis.WhitneyHolderRates MathLibrary.Analysis.McShaneWhitneyExamples
 python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
 ```
