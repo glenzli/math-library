@@ -3264,3 +3264,51 @@ $$
 因为群只在各自由轨道内置换有向环边，不产生定向符号，所以每个轨道对应一个左正则模。这说明不变生成树条件可给群作用的直接模结构。
 
 </div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**解 72.1。** $X^{\{1\}}=X^H=B=\{H,gH\}$，因为 $H$ 正规且恰是 $B$ 上两点的稳定子。$X^G=\varnothing$，因为 $g$ 交换两点。两条从 $A$ 到 $B$ 的箭头由 $e$ 的像 $H$ 或 $gH$ 唯一确定，分别是 $u$、$u\circ u_g$。预合成 $u_g$ 交换它们，因为 $g^2H=H$。
+
+固定点图在两条箭头上的限制逆向从 $X^H$ 到 $X^{\{1\}}$。按 (72.1)，$u(e)=H$ 给 $x\mapsto x$，$(u\circ u_g)(e)=gH$ 给 $x\mapsto gx$，后者交换两点。由此见同一对子群之间的限制可以随所选的轨道箭头改变。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**解 72.2。** 给定 $S\xrightarrow{\xi}O_0\xrightarrow{\alpha}O_1\xrightarrow{\beta}O_2$ 及 $a\in D(O_2)_2$。水平取面改变链，竖直取同编号的面改变末值，因此
+$$
+\begin{aligned}
+d_0(\xi,\alpha,\beta,a)&=(\alpha\circ\xi,\beta,d_0 a),\\
+d_1(\xi,\alpha,\beta,a)&=(\xi,\beta\circ\alpha,d_1 a),\\
+d_2(\xi,\alpha,\beta,a)&=(\xi,\alpha,D(\beta)(d_2 a)).
+\end{aligned}
+$$
+前两式的末值在 $D(O_2)_1$，后一式的末值在 $D(O_1)_1$。对第一式应用 $\eta_D(S)$ 得 $D(\beta\circ\alpha\circ\xi)(d_0a)$，等于原读数的第零面，因为 $D(\beta\circ\alpha\circ\xi)$ 是单纯集映射。对最后一式读数为 $D(\alpha\circ\xi)D(\beta)(d_2a)$，由逆变性化成 $D(\beta\circ\alpha\circ\xi)(d_2a)$，同样等于原读数的最后一面。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**解 72.3。** 记 $C=G/K$。一个 $n$ 单形给首点 $x\in O_0$、中间箭头链与最后的箭头 $a:O_n\to C$。沿复合把 $x$ 送到 $C$，就是评价 $R(P_K)\to C$。截面把 $y\in C$ 放入所有对象均为 $C$、各箭头均恒等的单纯形，以 $y$ 作首点，末箭头 $\operatorname{id}_C$ 作值。它等变，且评价截面是恒等。
+
+给 $(x,\alpha_1,\ldots,\alpha_n,a)$ 配一个 $\tau:[n]\to[1]$。把后缀中每个标为一的对象换成 $C$，后缀箭头及末值均取 $\operatorname{id}_C$。若既有保留位置也有替换位置，跨界箭头是从最后一个保留对象沿原链到 $O_n$，再用 $a$ 到 $C$ 的复合。首点仍为 $x$。若所有位置都替换，首点取评价后的点。若全保留，维持原单纯形。取子序列只会复合这些箭头，删除整个后缀时新的末值正是上述跨界复合，重复位置仍添恒等。故该规则与单纯算子交换。它对首点等变，两个端点分别给恒等和截面复合评价，证明所述等变单纯同伦等价。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**解 72.4。** 取每个值的 $\pi_0$ 得集合值图。任何逐项弱等价在 $\pi_0$ 上变为逐项双射，这些双射与限制交换，故是集合值图的同构。折线也会得到一个同构。因此从全群轨道到自由轨道的限制的像大小在折线的两端相同。题给两图的像大小分别为一、二，故无法用这样的折线相连。
+
+若两实现之间有一条等变弱等价的折线，取固定点图，再用 (72.6) 与原图比较，就会得到一条已排除的逐项弱等价折线。两个实现分别在每个子群上给离散二点的弱同伦型，但两处固定空间之间的限制记录了不同的等变同伦数据。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**解 72.5。** 若有 $G/H\to G/K$ 且 $K\in\mathcal F$，则 $H$ 共轭于 $K$ 的一个子群，故 $H\in\mathcal F$。所以存在唯一的反向限制 $D_{\mathcal F}(G/K)\to D_{\mathcal F}(G/H)$：源非空时两边都是单点，源为空时取唯一空映射。唯一性保证这些限制按要求复合。
+
+当 $H\in\mathcal F$，命题 72.6 给到单点的单纯同伦等价，故 (72.2) 的固定空间可缩。当 $H\notin\mathcal F$，若有一个该固定分量的单纯形，则 (72.5) 给箭头 $G/H\to O_n$，且末值非空。这会使 $H$ 属于 $\mathcal F$，矛盾，故固定空间为空。取族 $\{\{1\}\}$ 后，普通空间即平凡子群的固定空间，所以可缩。非平凡稳定子将固定某个点，而相应的固定空间为空，故作用自由。
+
+</div>

@@ -79,6 +79,7 @@
 69. [一般等变图的 Borel 同调正合列](69_borel_graph_homology_exact_sequence.md)
 70. [有限等变树的中心固定点与测地收缩](70_equivariant_finite_trees_and_geodesic_contraction.md)
 71. [不变森林的压缩与不变生成树判据](71_invariant_spanning_trees_and_forest_collapses.md)
+72. [从固定点轨道图重建等变同伦型](72_orbit_diagram_realization_and_elmendorf.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -103,3 +104,5 @@
 第二十章从有限群的轨道范畴构造 Bredon 胞腔上同调，并计算反射圆周的几组系数；第二十一章用双陪集拆分 Burnside 系数的限制与转移，给出二阶循环群的相容性判据。
 
 第二十四章用奇素数群环的互补幂比较固定集的约化同调，得到固定球面的维数和奇偶约束；第二十五章用 Borel 谱序列的两行比较证明高秩初等阿贝尔群不能在有限的模素数同调球面上自由作用。
+
+第七十二章接上第二十章的固定点轨道图。把相容的限制箭头排成 bar 单纯形，再在每个子群处给出收缩，便能实现任意轨道图的等变同伦型。可在第四十三章的固定点判据之后阅读，并与第五十二、五十六章的线性可表对象和余端对照。

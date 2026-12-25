@@ -369,6 +369,11 @@
       "title": "第七十一章　不变森林的压缩与不变生成树判据"
     },
     {
+      "id": "orbit-diagram-realization-and-elmendorf",
+      "file": "72_orbit_diagram_realization_and_elmendorf.md",
+      "title": "第七十二章　从固定点轨道图重建等变同伦型"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
