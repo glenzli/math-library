@@ -2336,3 +2336,47 @@ $$
 第一、第二项各含重复因子 $c$；第三项含重复因子 $e$；第四项含重复因子 $b$。故四项均在余链层为零，整个杯积为零。这次不需要另外找出使非零外积变成边界的原像。
 
 </div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**练习 48.1 的解答。** 例题 48.6 给出 $\rho=2\epsilon_1+\epsilon_2$，权空间的 Killing 对偶配对是标准内积的 $1/12$。若 $\lambda=x_1\epsilon_1+x_2\epsilon_2$，则命题 48.4 的公式变为
+$$
+c_\lambda=\frac{x_1(x_1+4)+x_2(x_2+2)}{12}.
+$$
+依次代入 $\omega_1=\epsilon_1$、$\omega_2=\epsilon_1+\epsilon_2$ 和 $2\omega_1=2\epsilon_1$，得 $5/12,\,8/12,\,1$。伴随模的权为各个根和零。根 $2\epsilon_1=2\alpha_1+\alpha_2$ 在全部权中最高，因为其与任一正根以及零的差都在 $Q_+$ 内，负根更低。因此正根算子杀死 $\mathfrak g_{2\epsilon_1}$ 中的向量，伴随模的最高权为 $2\omega_1$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**练习 48.2 的解答。** 在第一条简单根的秩一三元组中，$e_1v=0$，$h_1v=-2v$。对 $k\ge1$，秩一公式给
+$$
+e_1 f_1^k v=-k(k+1)f_1^{k-1}v.
+$$
+若 $f_1^kv$ 首次为零，等式右边的系数非零且 $f_1^{k-1}v\ne0$，矛盾。故所有降根向量非零。由 $[h_1,f_1]=-2f_1$，其 $h_1$ 特征值是 $-2-2k$，彼此不同，因而给出无穷个线性无关向量。这个论证只在第一条简单根的 $\mathfrak{sl}_2$ 中进行，每一步所用的最高权标签都是 $\lambda(h_1)=-2$，第二条简单根的标签并不进入这些等式。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**练习 48.3 的解答。** 写 $v_1,v_2$ 为两侧的最高向量，令 $V=L_{\mathfrak g_1}(\lambda_1)\otimes L_{\mathfrak g_2}(\lambda_2)$。各李代数分量作用于独立槽，因而给出直和李代数的表示。$v_1\otimes v_2$ 为权 $(\lambda_1,\lambda_2)$ 的最高向量，且该权空间就是 $\mathbb C v_1\otimes\mathbb C v_2$。任一张量 $(u_1v_1)\otimes(u_2v_2)$ 均可通过两个包络代数分别作用于此向量得到，而这些张量张成全空间，故最高向量生成 $V$。由定理 48.5 拆成简单模后，每个因子都须收到生成向量的非零投影。各投影均在同一最高权空间中，所以由该空间一维知只有一个因子。于是 $V\simeq L(\lambda_1,\lambda_2)$。
+
+在两个 $\mathfrak{sl}_2$ 因子的情形，秩一权集分别是 $\{2,0,-2\}$ 与 $\{1,-1\}$，各权重数一。六个有序对 $(2,1),(2,-1),(0,1),(0,-1),(-2,1),(-2,-1)$ 因而各出现一次。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**练习 48.4 的解答。** 由命题 48.2，有限维模的 Weyl 轨道重数恒定，故 $w_0\lambda$ 出现且重数一。$L(\lambda)$ 的所有权在 $\lambda-Q_+$ 中；用 $w_0$ 作变换，它们也在 $w_0\lambda+Q_+$ 中。对偶作用规定 $(X\varphi)(v)=-\varphi(Xv)$，所以对偶权为原权的相反数，重数相同。因此对偶模的权都不超过 $-w_0\lambda$，该权空间一维且被正根向量杀死。对偶模仍简单，因为它的任一非零真子模的零化子会是原模的非零真子模。于是定理 48.3 给出 $L(\lambda)^*\simeq L(-w_0\lambda)$。
+
+对于 $C_2$，反射根 $2\epsilon_1$ 与 $2\epsilon_2$ 分别翻转两个坐标，两者复合为 $-I$，把全部正根送到负根，故可取 $w_0=-I$。于是 $-w_0\lambda=\lambda$，每个简单模都与其对偶同构。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**练习 48.5 的解答。** $\Omega$ 中心，所以 $K=\ker\Omega^N$ 是子模。取 $K$ 的有限组成列。$\Omega^N$ 在各个简单商上为零，故这些商的 Casimir 标量均为零，命题 48.4 与 $L(0)\simeq\mathbb C$ 表明每个商都平凡。因为 $\mathfrak g$ 完满，引理 6.3 使整个 $K$ 上的作用为零，故 $K\subseteq M^{\mathfrak g}$。反过来，若 $v\in M^{\mathfrak g}$，每项 $b_a b^a v$ 都为零，因为 $b^a\in\mathfrak g$，故 $\Omega v=0$ 且 $v\in K$。因此对每个 $N\ge1$ 都有 $\ker\Omega^N=M^{\mathfrak g}$，整个证明只用了简单组成因子。
+
+</div>

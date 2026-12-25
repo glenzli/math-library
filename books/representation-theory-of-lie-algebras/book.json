@@ -249,6 +249,11 @@
       "file": "47_strict_upper_triangular_rank_four_integral_torsion_and_mod_two.md"
     },
     {
+      "id": "semisimple-highest-weights-and-weyl-complete-reducibility",
+      "title": "第四十八章　复半单李代数的最高权分类与完全可约性",
+      "file": "48_semisimple_highest_weights_and_weyl_complete_reducibility.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
