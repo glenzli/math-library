@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -91,4 +91,12 @@ done
 
 设 $e$ 是这条短正合列的 Ext 类。若 $e=0$，余系数的恒等必须沿常数项箭头提升。从余系数到正则模的任何同态在 1 上的值都在 $\epsilon R$，其常数项为零，与恒等的取值矛盾。正次右复合 $e$ 后若得到零，协变 Ext 正合要求原类来自 $\operatorname{Ext}^n_R(k,R)$，该群已在练习 6.3 中核对为零。因此从同一个 $e$ 逐次复合得到的所有 $e^n$ 均非零。
 
-固定来源仅登记第 130 行的具体周期例。本册累计 21 个来源对象，其中 3 个完整复用 Mathlib，11 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+固定来源仅登记第 130 行的具体周期例。第八批验收时共登记 21 个来源对象，其中 3 个完整复用 Mathlib，11 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 7.4 节的多项式幂商
+
+[PolynomialCyclicTor.lean](PolynomialCyclicTor.lean) 在 $R=k[t]$ 上指定分解第一项 $R/(t^a)$，对应 Mathlib 的第一变量 Tor。令 $d=\min(a,b)$ 与 $c=\max(0,b-a)$。实际一次 Tor 通过乘 $t^a$ 的核与 $R/(t^d)$ 作 $R$ 线性比较。其逆坐标在核中送 $[p]$ 到 $[t^c p]$。生成元 $[t^c]$ 的湮没理想是 $(t^d)$。
+
+实际张量由张量函子保持呈示余核，将 $R/(t^b)$ 再模去乘 $t^a$ 的像，所得商是 $R/(t^d)$。次数二及以上的导出张量在这条两项分解上消失。固定来源仅登记第 81–87 行的多项式例。
+
+本册累计 22 个来源对象，其中 3 个完整复用 Mathlib，12 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
