@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt IntegerSmithPushout UniversalCoefficientShear; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt IntegerSmithPushout UniversalCoefficientShear CyclicGroupTrivialCoefficients; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -157,4 +157,12 @@ done
 
 `groupCohomologyIsoExt` 将实际群上同调与平凡表示作首变量的 Ext 识别。在隔离 Lean 探针中，群环的范畴等价把同一周期分解运到 $\operatorname{ModuleCat}(\mathbb Z[G])$。全忠实 Hom 同构逐次保持预复合，经同调与 `ProjectiveResolution.isoExt` 得到 `Ext ℤ (ModuleCat (MonoidAlgebra ℤ G)) n` 在相应模上的对象。这个比较由现有接口组合在隔离探针中验证。秩一自由项的 Hom 以在单位元取值识别为系数模。零次是 $M^G=\ker(g-1)$。正奇数次是 $\ker\mathcal N/(g-1)M$，正偶数次是 $\ker(g-1)/\mathcal NM$。奇偶两种商的代表判据也已直接核对。固定范围为第 21–31 行。
 
-累计 29 个来源对象，其中 5 个完整复用 Mathlib，18 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。第 33 行的平凡系数特化及第 35 行起的 Yoneda 乘积留待对应。
+第十六批验收时共登记 29 个来源对象，其中 5 个完整复用 Mathlib，18 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。第 33 行的平凡系数特化见下节。第 35 行起的 Yoneda 乘积留待对应。
+
+## 第 12 章的平凡系数与符号系数计算
+
+对平凡系数，周期 Hom 上链的差分为零，范数为乘群阶 $m$。实际群上同调在正奇数次等于乘 $m$ 的核，在正偶数次等于除以 $mM$ 的商。对整数系数，奇数次为零，偶数次的实际余核由模 $m$ 约化识别为 $\mathbb Z/m$。对模 $p$ 系数，$p\mid m$ 使两个微分均为零。正次数由周期复形得到 $\mathbb Z/p$，零次由群不变量得到同一结果。固定范围为第 33 行。
+
+符号系数使用整数单位群，其中 $g=-1$。实际周期分解在自由单位基的微分为 $g+(-1)^n$，增广将零次的基送到 $1$。对符号表示取 Hom 后，生成元差分为乘 $-2$，范数为零。每个奇数次由模二约化读出 $\mathbb Z/2$。每个正偶数次因乘 $-2$ 单射而消失，零次由于没有非零整数不变量也为零。固定范围为第 122 行。[Lean 源码](CyclicGroupTrivialCoefficients.lean)
+
+累计 31 个来源对象，其中 5 个完整复用 Mathlib，20 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。第 124 行起的杯积和练习 12.1 的连接另待对应。
