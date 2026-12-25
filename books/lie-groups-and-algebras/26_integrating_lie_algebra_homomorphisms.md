@@ -76,6 +76,38 @@ $$
 
 **解。** $\mathrm{SU}(2)\simeq S^3$ 单连通，故 $\rho$ 是 $\mathrm{SO}(3)$ 的普遍覆盖同态，核为 $\{1,-1\}$。在覆盖上需积分 $(D\rho)^{-1}\circ D\rho=\operatorname{id}_{\mathfrak{su}(2)}$。由定理 26.2，所得同态是 $\mathrm{SU}(2)$ 的恒等映射。它把 $-1$ 仍送到 $-1$，所以无法下降。绕固定轴一圈的回路从 $1$ 起升时，终点正是这个妨碍下降的 $-1$。
 
+## 26.5 一个李代数有哪些连通实现
+
+前面的积分从两个已有的李群出发。若只给定一个抽象李代数，存在性的第一步是把它放进一个能够取切空间的群里。对某个矩阵群做到这一步以后，换成单连通覆盖，便可用定理 26.2 比较各种实现。
+
+**外部输入定理（Ado 定理的实域情形）。** 设 $\mathfrak a$ 是有限维实李代数。存在有限维实向量空间 $V$ 和单射李代数同态 $r:\mathfrak a\to\mathfrak{gl}(V)$，其中 $\mathfrak{gl}(V)=\operatorname{End}_{\mathbb R}(V)$ 取交换子括号。这里的忠实性是 $r$ 的单射性，用来把 $\mathfrak a$ 识别为一个矩阵李子代数。调用的是特征零版本在实数域上的结论。[Milne《Lie Algebras, Algebraic Groups, and Lie Groups》v2.00，定理 6.27](https://jmilne.org/math/CourseNotes/LAG.pdf#page=64)
+
+**定理 26.8（李第三定理）。** 对任意有限维实李代数 $\mathfrak a$，存在单连通李群 $G_{\mathrm{sc}}$ 和李代数同构 $j:\mathfrak a\to\operatorname{Lie}(G_{\mathrm{sc}})$。若 $(G'_{\mathrm{sc}},j')$ 是另一个这样的实现，则存在唯一李群同构 $F:G_{\mathrm{sc}}\to G'_{\mathrm{sc}}$ 满足 $DF\circ j=j'$。
+
+**证明。** 取 Ado 定理给出的 $r$。必要时给表示空间直加一个一维平凡表示，使 $\dim V\ge1$。$\mathrm{GL}(V)$ 的单位元切空间是 $\mathfrak{gl}(V)$，括号是矩阵交换子。按 §26.1 的连通积分子群定理，存在连通浸入李子群 $L$，其包含 $i:L\to\mathrm{GL}(V)$ 的微分把 $\operatorname{Lie}(L)$ 同构到 $r(\mathfrak a)$。关键是以 $L$ 的内在流形结构取覆盖。定理 26.4 给出它的单连通覆盖李群 $\pi:G_{\mathrm{sc}}\to L$，$D\pi$ 是李代数同构，所以
+$$
+j=(D\pi)^{-1}\circ (Di)^{-1}\circ r
+$$
+是所需识别，其中 $(Di)^{-1}$ 定义在 $r(\mathfrak a)$ 上。
+
+若还有 $(G'_{\mathrm{sc}},j')$，则 $j'\circ j^{-1}$ 和 $j\circ(j')^{-1}$ 可按定理 26.2 分别积分为 $F:G_{\mathrm{sc}}\to G'_{\mathrm{sc}}$ 和 $E:G'_{\mathrm{sc}}\to G_{\mathrm{sc}}$。两个方向的复合均有恒等微分，由该定理的唯一性，它们都是相应群的恒等映射。于是 $F$ 是所需的同构，唯一性也来自同一定理。
+
+**定理 26.9（连通实现由离散中心商给出）。** 固定定理 26.8 中的 $(G_{\mathrm{sc}},j)$。对任意连通李群 $G$ 和指定的同构 $\iota:\mathfrak a\to\operatorname{Lie}(G)$，存在唯一覆盖同态 $p:G_{\mathrm{sc}}\to G$ 使 $Dp\circ j=\iota$。它的核 $\Gamma$ 是闭离散中心子群，且 $p$ 给出 $G_{\mathrm{sc}}/\Gamma\simeq G$。反过来，每个在相对拓扑下离散的中心子群 $\Gamma\subseteq Z(G_{\mathrm{sc}})$ 都给出一个这样的连通实现。
+
+对两个离散中心子群 $\Gamma_1,\Gamma_2$，记 $q_i$ 为相应商投影，用 $Dq_i\circ j$ 识别商群李代数。若要求商群同构与这两个识别相容，则同构存在当且仅当 $\Gamma_1=\Gamma_2$。若只比较李群本身，则同构存在当且仅当 $G_{\mathrm{sc}}$ 的某个李群自同构将 $\Gamma_1$ 送到 $\Gamma_2$。
+
+**证明。** 由定理 26.2 将 $\iota\circ j^{-1}$ 积分为 $p$。其微分可逆，引理 26.1 保证它满射且为覆盖。核因 $G$ 的单位元闭而闭，因覆盖的局部微分同胚而离散。对 $k\in\Gamma$，共轭映射 $x\mapsto xkx^{-1}$ 从连通的 $G_{\mathrm{sc}}$ 取值于离散的 $\Gamma$，故恒为它在单位元的值 $k$。因此 $\Gamma$ 在中心，定理 6.12 将 $G_{\mathrm{sc}}/\Gamma$ 识别为 $G$。
+
+反过来，离散子群 $\Gamma$ 的单位元有环境开邻域 $U$，使 $U\cap\Gamma=\{e\}$。闭包 $\overline\Gamma$ 是子群，且 $U\cap\overline\Gamma=\{e\}$，因为 $U$ 开而 $\{e\}$ 在 $U$ 中闭。对任意 $x\in\overline\Gamma$，开邻域 $xU$ 含某个 $\gamma\in\Gamma$，于是 $x^{-1}\gamma\in U\cap\overline\Gamma$，故 $x=\gamma$。这证明 $\Gamma$ 闭。若它在中心，就同时正规，故定理 6.12 构造商李群。它连通，而商投影 $q_\Gamma$ 的单位元微分核是 $T_e\Gamma=\{0\}$，微分也满射，所以 $Dq_\Gamma\circ j$ 给出所需识别。
+
+若一个同构 $F:G_{\mathrm{sc}}/\Gamma_1\to G_{\mathrm{sc}}/\Gamma_2$ 相容于指定的李代数识别，则 $Fq_1$ 和 $q_2$ 有相同的微分。由定理 26.2，$Fq_1=q_2$，比较核得 $\Gamma_1=\Gamma_2$。反之，两个子群相等时可取恒等同构。
+
+对任意李群同构 $F$，将李代数自同构 $(Dq_2)^{-1} DF\,Dq_1$ 积分为 $A:G_{\mathrm{sc}}\to G_{\mathrm{sc}}$。由定理 26.8 的唯一性论证，$A$ 是李群自同构。$q_2 A$ 和 $F q_1$ 有相同微分，所以二者相同，比较核得 $A^{-1}(\Gamma_2)=\Gamma_1$。反之，若 $A(\Gamma_1)=\Gamma_2$，则 $q_2 A$ 消去 $\Gamma_1$，按商同态的分解性给出两商之间的同态。用 $A^{-1}$ 同样构造反向同态，由 $q_1,q_2$ 的满射性，两者互为逆。
+
+**例题 26.10（三维旋转李代数的两种实现）。** 分类李代数同构于 $\mathfrak{so}(3)$ 的连通实李群。
+
+**解。** 由第七章，$\mathrm{SU}(2)$ 单连通，且 $D\rho$ 将它的李代数同构到 $\mathfrak{so}(3)$。在单位四元数模型中，若 $q$ 是 $\mathrm{SU}(2)$ 的中心元，它与纯虚的三个单位四元数 $\mathbf i,\mathbf j,\mathbf k$ 都交换，所以其共轭作用在纯虚空间上恒等。由第七章定理 7.4，$q\in\ker\rho=\{1,-1\}$。反过来，$1,-1$ 都是中心元。因此中心恰有两个元素，离散中心子群只有平凡子群和整个中心。相应的连通群是 $\mathrm{SU}(2)$ 与 $\mathrm{SO}(3)$。前者单连通而后者有二阶基本群，因而两者互不同构。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第二十六章)
@@ -112,5 +144,23 @@ $$
 <div data-mb-exercise="ch26-ex05">
 
 **练习 26.5（微分同构何时来自群同构）。** 设 $G,H$ 连通，$\ell:\mathfrak g\to\mathfrak h$ 是李代数同构。用 $D\pi_G,D\pi_H$ 把 $\ell$ 搬到普遍覆盖李代数之间。证明所得积分 $\widetilde F:\widetilde G\to\widetilde H$ 是李群同构，且恰在 $\widetilde F(\ker\pi_G)=\ker\pi_H$ 时，$\ell$ 是某个 $G\to H$ 的李群同构的微分。
+
+</div>
+
+<div data-mb-exercise="ch26-ex06">
+
+**练习 26.6（二维交换李代数的全局形式）。** 设 $G$ 连通，$\operatorname{Lie}(G)$ 是二维交换实李代数。利用定理 26.9，证明 $G$ 同构于 $\mathbb R^2$、$\mathbb R\times S^1$、$S^1\times S^1$ 之一，并说明三者为何互不同构。提示可按离散子群张成的实线性空间的维数分类。
+
+</div>
+
+<div data-mb-exercise="ch26-ex07">
+
+**练习 26.7（Heisenberg 群的中心方向取商）。** 令 $P(x,y,z)=\left(\begin{smallmatrix}1&x&z\\0&1&y\\0&0&1\end{smallmatrix}\right)$，$x,y,z\in\mathbb R$，记这些矩阵组成的群为 $N$。求其中心，并分类李代数同构于 $\operatorname{Lie}(N)$ 的连通李群。说明不同正数 $a$ 所给的中心格点子群 $\{P(0,0,ma):m\in\mathbb Z\}$ 为什么给出互相同构的商。
+
+</div>
+
+<div data-mb-exercise="ch26-ex08">
+
+**练习 26.8（固定识别后的圆）。** 对 $a>0$，写 $G_a=\mathbb R/a\mathbb Z$、$q_a:\mathbb R\to G_a$。用 $Dq_a$ 将 $\mathbb R$ 识别为 $\operatorname{Lie}(G_a)$。给定 $a,b>0$，求 $G_a\to G_b$ 的任意同构在这些识别下可能的微分，并判断在何时存在微分为 $1$ 的同构。
 
 </div>
