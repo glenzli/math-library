@@ -139,6 +139,16 @@
       "title": "第二十五章　粗系统的少数减项接近临界时，怎样避免每个方向都多花工作"
     },
     {
+      "id": "petrov-galerkin-oblique-coarse-projection",
+      "file": "26_petrov_galerkin_oblique_coarse_projection.md",
+      "title": "第二十六章　粗空间和检验空间不一样时，粗校正还是能量投影吗"
+    },
+    {
+      "id": "oblique-two-grid-and-symmetric-error-certificates",
+      "file": "27_oblique_two_grid_and_symmetric_error_certificates.md",
+      "title": "第二十七章　斜粗校正额外放大能量时，怎样判断带平滑的两网格过程仍然收缩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2044,6 +2044,126 @@
       "file": "404_twin_quotient_connected_domination_and_vertex_cover.md"
     },
     {
+      "id": "twin-type-transition-hamiltonian-cycle-feasibility",
+      "title": "第四百零五章　类型转移矩阵与 Hamilton 圈的 Euler 回路证书：怎样在少量类型上决定是否能走遍所有真实顶点？",
+      "file": "405_twin_type_transition_hamiltonian_cycle_feasibility.md"
+    },
+    {
+      "id": "twin-type-hamiltonian-cycle-counting-via-euler-tours",
+      "title": "第四百零六章　类型转移上的 Hamilton 圈精确计数：怎样区分弧标签、类型位置与真实顶点？",
+      "file": "406_twin_type_hamiltonian_cycle_counting_via_euler_tours.md"
+    },
+    {
+      "id": "twin-type-metric-dimension-and-weighted-resolving-sets",
+      "title": "第四百零七章　孪生类型上的度量维数与带权分辨集：怎样选择少量距离坐标区分全部顶点？",
+      "file": "407_twin_type_metric_dimension_and_weighted_resolving_sets.md"
+    },
+    {
+      "id": "twin-type-locating-domination-and-identifying-codes",
+      "title": "第四百零八章　定位支配集和闭邻域识别码的类型判据：怎样从地标邻接信息恢复具体顶点？",
+      "file": "408_twin_type_locating_domination_and_identifying_codes.md"
+    },
+    {
+      "id": "strong-metric-dimension-and-mutually-maximal-distance-graph",
+      "title": "第四百零九章　强度量维数与相互极大距离图：怎样把最短路上的强分辨要求化为顶点覆盖？",
+      "file": "409_strong_metric_dimension_and_mutually_maximal_distance_graph.md"
+    },
+    {
+      "id": "fault-tolerant-metric-dimension-and-multiplicity-constraints",
+      "title": "第四百一十章　多重距离分辨与抗地标失效的精确判据：怎样在地标损坏之后仍保证位置唯一？",
+      "file": "410_fault_tolerant_metric_dimension_and_multiplicity_constraints.md"
+    },
+    {
+      "id": "median-graphs-geodesic-convexity-gates-and-helly",
+      "title": "第四百一十一章　中位图、测地凸性与门控投影：怎样从三点最短路交会推出凸集的 Helly 性质？",
+      "file": "411_median_graphs_geodesic_convexity_gates_and_helly.md"
+    },
+    {
+      "id": "partial-cubes-convex-semicubes-and-isometric-embeddings",
+      "title": "第四百一十二章　部分立方体与凸半立方体切割：什么时候图距离恰能写成二进制切割的计数？",
+      "file": "412_partial_cubes_convex_semicubes_and_isometric_embeddings.md"
+    },
+    {
+      "id": "finite-l1-metrics-cut-cone-and-hypermetric-obstructions",
+      "title": "第四百一十三章　有限 $\\ell_1$ 度量与割锥：怎样用非负切割权重描述距离并寻找不可嵌入证书？",
+      "file": "413_finite_l1_metrics_cut_cone_and_hypermetric_obstructions.md"
+    },
+    {
+      "id": "tree-metrics-four-point-condition-and-additive-reconstruction",
+      "title": "第四百一十四章　树度量的四点条件与逐点加法重建：怎样仅凭距离表恢复带权树上的位置？",
+      "file": "414_tree_metrics_four_point_condition_and_additive_reconstruction.md"
+    },
+    {
+      "id": "ultrametrics-dendrograms-and-single-linkage-mst",
+      "title": "第四百一十五章　超三角度量、层次树与单链接最小生成树：怎样从阈值连通性恢复一个严格的聚类距离？",
+      "file": "415_ultrametrics_dendrograms_and_single_linkage_mst.md"
+    },
+    {
+      "id": "gromov-hyperbolicity-and-finite-tree-approximation",
+      "title": "第四百一十六章　有限度量的 Gromov 四点双曲性与近似树距离：怎样把局部四点误差控制成全局对数误差？",
+      "file": "416_gromov_hyperbolicity_and_finite_tree_approximation.md"
+    },
+    {
+      "id": "random-metric-partitions-padding-and-harmonic-separation",
+      "title": "第四百一十七章　有限度量中的随机球划分与调和分离界：怎样随机分组而不过早切开相近的点？",
+      "file": "417_random_metric_partitions_padding_and_harmonic_separation.md"
+    },
+    {
+      "id": "hierarchical-random-tree-embeddings-logarithmic-expected-stretch",
+      "title": "第四百一十八章　多尺度随机划分与对数期望树失真：怎样让任意有限度量得到一个可分析的随机树模型？",
+      "file": "418_hierarchical_random_tree_embeddings_logarithmic_expected_stretch.md"
+    },
+    {
+      "id": "l1-metric-distortion-and-expander-cut-lower-bound",
+      "title": "第四百一十九章　有限 $\\ell_1$ 度量嵌入的对数失真与扩张图下界：为什么一般图距离不能只靠更多坐标就消除失真？",
+      "file": "419_l1_metric_distortion_and_expander_cut_lower_bound.md"
+    },
+    {
+      "id": "hilbert-metric-distortion-spectral-and-cube-lower-bounds",
+      "title": "第四百二十章　Hilbert 空间中的距离失真：扩张谱隙与超立方体的 Fourier 下界",
+      "file": "420_hilbert_metric_distortion_spectral_and_cube_lower_bounds.md"
+    },
+    {
+      "id": "bourgain-metric-embedding-by-random-subset-distances",
+      "title": "第四百二十一章　Bourgain 型随机子集距离嵌入：怎样把任意有限度量装进欧氏空间并获得对数失真？",
+      "file": "421_bourgain_metric_embedding_by_random_subset_distances.md"
+    },
+    {
+      "id": "johnson-lindenstrauss-gaussian-projection-and-dimension-bounds",
+      "title": "第四百二十二章　Johnson–Lindenstrauss 随机降维与高斯集中：为什么有限点对距离只需要对数数量的欧氏坐标？",
+      "file": "422_johnson_lindenstrauss_gaussian_projection_and_dimension_bounds.md"
+    },
+    {
+      "id": "spectral-sparsification-laplacian-resistance-leverage-scores",
+      "title": "第四百二十三章　谱稀疏化、Laplacian 能量与有效电阻杠杆：哪些边真正决定一个图的全部二次型？",
+      "file": "423_spectral_sparsification_laplacian_resistance_leverage_scores.md"
+    },
+    {
+      "id": "effective-resistance-sampling-and-matrix-chernoff-sparsifiers",
+      "title": "第四百二十四章　有效电阻重要性采样与矩阵 Chernoff 估计：怎样同时为所有顶点向量保证谱稀疏化？",
+      "file": "424_effective_resistance_sampling_and_matrix_chernoff_sparsifiers.md"
+    },
+    {
+      "id": "graph-laplacian-schur-complements-and-terminal-elimination",
+      "title": "第四百二十五章　图 Laplacian 的 Schur 补与终端消元：怎样删去内部点仍严格保持终端能量和电阻？",
+      "file": "425_graph_laplacian_schur_complements_and_terminal_elimination.md"
+    },
+    {
+      "id": "harmonic-extensions-trace-walks-and-schur-stability",
+      "title": "第四百二十六章　调和扩展、终端迹链与近似 Schur 补：怎样从首达概率理解网络消元并稳定组合近似？",
+      "file": "426_harmonic_extensions_trace_walks_and_schur_stability.md"
+    },
+    {
+      "id": "random-walk-hitting-commute-times-and-resistance-identities",
+      "title": "第四百二十七章　随机游走的命中时间、往返时间与有效电阻：怎样将平均到达步数化成 Laplacian 的逆问题？",
+      "file": "427_random_walk_hitting_commute_times_and_resistance_identities.md"
+    },
+    {
+      "id": "graph-cover-times-matthews-bounds-and-tree-traversal",
+      "title": "第四百二十八章　图随机游走的覆盖时间、Matthews 界与生成树遍历：怎样控制访问全部顶点所需的平均时间？",
+      "file": "428_graph_cover_times_matthews_bounds_and_tree_traversal.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

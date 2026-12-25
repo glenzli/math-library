@@ -37,6 +37,9 @@
 28. [第二十八章　不断交替归一两个边际，为什么在严格正的核上会有几何收敛速度](28_positive_kernel_projective_contraction_and_sinkhorn_rates.md)
 29. [第二十九章　不知道精确端点权时，怎样凭两轮迭代给出整个最优桥的误差证书](29_projective_residual_certificates_for_entropic_bridges.md)
 
+30. [第三十章　几份有限支撑的分布怎样在高维取 Wasserstein 重心](30_finite_quadratic_barycenters_and_multimarginal_couplings.md)
+31. [第三十一章　有限重心如何给出精确对偶证书，并从最优标签组读出不分裂与距离约束](31_barycenter_dual_certificates_and_support_exchange.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第二十六章将有限 Schrödinger 桥精确降为端点相对熵耦合；第二十七章用前后向消息恢复中间分布、Markov 转移与动态熵账。
 
 第二十八章由概率似然比和严格正核交叉比证明 Hilbert 射影收缩、Sinkhorn 唯一射影固定点及几何速度；第二十九章把相邻校准权的后验残差转成端点耦合、路径律、全部中间边际和条件转移的 TV 与相对熵误差证书。
+
+第三十章以加权方差分解和公共位置条件拼接精确化有限输入的高维二次 Wasserstein 重心为多边缘耦合，证明所有重心的有限候选支撑及稀疏最优解界；第三十一章给全表多势对偶证书、最优支撑的强部分坐标交换条件、重心至各输入的不分裂 Lipschitz 最优映射及非紧组质量后验界。

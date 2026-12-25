@@ -149,6 +149,16 @@
       "title": "第二十七章　切换专家时不只是次数重要，怎样让不同转移模式也自动获得相应的权重"
     },
     {
+      "id": "internal-and-swap-regret-stationary-reduction",
+      "file": "28_internal_and_swap_regret_stationary_reduction.md",
+      "title": "第二十八章　只比一个固定专家还不够时，怎样把逐类替换的后悔量降为多条普通专家学习"
+    },
+    {
+      "id": "regret-matching-and-finite-correlated-equilibrium",
+      "file": "29_regret_matching_and_finite_correlated_equilibrium.md",
+      "title": "第二十九章　从累积替换收益的正部出发，怎样构造匹配过程并证明有限相关均衡存在"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

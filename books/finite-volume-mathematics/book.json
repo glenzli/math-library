@@ -144,6 +144,16 @@
       "title": "第二十六章　扩散系数在零处退化，为什么有限连通网格上的偏差仍可指数下降"
     },
     {
+      "id": "two-point-modified-log-sobolev-sharp-and-asymmetric",
+      "file": "27_two_point_modified_log_sobolev_sharp_and_asymmetric.md",
+      "title": "第二十七章　只有两个网格点，为什么相对熵的最快统一衰减常数仍不总等于两倍谱隙"
+    },
+    {
+      "id": "tensorized-entropy-dissipation-product-graphs",
+      "file": "28_tensorized_entropy_dissipation_product_graphs.md",
+      "title": "第二十八章　把许多独立方向组成乘积图，为什么熵衰减常数不需要再除以维数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

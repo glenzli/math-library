@@ -1288,3 +1288,72 @@ $$
 线性目标取 $\sum_{v\ne r,j}\ell_{(\operatorname{par}(v),v)}\alpha_jt_{vj}$。所有目标系数严格正，因此最优时降低任何过大的 $t_{vj}$ 会严格改进目标，故每个都恰为绝对值。这样线性规划与 (32.2) 同值；用 $q(v)=s_v-\sum_ws_w$ 读出的合法概率即为重心。
 
 </div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+最短路径是 $a-b-c$，代价二。沿这两边各从 $a$ 经 $b$ 至 $c$ 送一单位，$ac$ 边流为零。取 $\varphi_a=2,\varphi_b=1,\varphi_c=0$，两条实际正流边势降都为一，未用 $ac$ 边的势差为二、不超过边长三，故对偶可行且 $b^T\varphi=2$，(33.4) 的缺口为零，确证最优。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+直达 $a$ 至 $c$ 一单位只需 $1.5$。取 $\varphi_a=1.5,\varphi_b=.75,\varphi_c=0$，短边各势差 $.75\le1$，直达边势降为 $1.5$，达到等号，故流与代价最优。尽管 $ab,bc$ 的单边费用各小于直达边，两边串联总费用二反而更大；最优流不需要使用这两条边。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+两条路径 $a-b-c,a-d-c$ 均长二，各送半单位满足余额，总代价 $2(1/2)+2(1/2)=2$。取势 $\varphi_a=2,\varphi_b=\varphi_d=1,\varphi_c=0$，四条正流边势降均一，故由 (33.4) 最优。其非零边为全四边环，虽无有向循环却有无向回路。改为只沿 $a-b-c$ 送一单位，代价仍二，支撑为一条两边路径，恰是森林。这说明定理33.3是关于至少存在一个稀疏最优解，而非所有最优流皆森林支撑。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+总边长最小的生成树由 $ab,bc$ 组成，边长之和二；其它包含 $ac$ 的生成树总长 $2.5$。然而前树在 $a,c$ 间的路径长二，运输代价为二，而原图最短距离为 $1.5$。选包含 $ac,ab$ 的生成树，其 $a,c$ 距离为 $1.5$，故实现 (33.5)；这证明“最优运输树”并非按全部边长之和来决定。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+增加未用边费用，使该边的对偶约束放松，所以 $\varphi$ 仍可行。因 $f_e=0$，原流的费用不改变，其它边的互补条件仍满足。由 (33.4)，同一对仍有零缺口，故最优值保持不变。若降低费用，充分条件是每条改变后的长度仍不小于 $|(B^T\varphi)_e|$，并且所有非零流边上的互补等式仍成立；特别地，仅降低未用边的长度且仍不少于该势差绝对值时，同一证书有效。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+两点间的匹配量记 $t$，$0\le t\le\min(a,b)$，目标 $dt+\rho(a+b-2t)=\rho(a+b)+(d-2\rho)t$。当 $d<2\rho$ 取 $t=\min(a,b)$；当 $d>2\rho$ 取 $t=0$；恰等时任意 $t$ 均最优。因此
+$$
+ D_\rho=\rho|a-b|+\min(d,2\rho)\min(a,b).
+$$
+未匹配的不等总量始终需要支付 $\rho|a-b|$，其余是否运输则由距离与两端惩罚比较决定。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由 (34.5)，部分运输只依赖差向量 $b$，而 $(\mu+\eta)-(\nu+\eta)=\mu-\nu$，因此两值必相同。从原部分耦合的角度，也可将共同的 $\eta$ 质量完全留在各自地点，不花距离费用。两边总量之差并未因此改变，可能仍不为零；范数表示正是允许这种余量的。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+取 $f=0$、$g_a=1,g_c=-1,g_b=0$，边流费用零，余量费用 $2\rho=1.5$。取 $\varphi_a=.75,\varphi_b=0,\varphi_c=-.75$，其两个边势差均 $.75\le1$，各点绝对值不超过 $.75$，且 $b^T\varphi=1.5$。两处非零余量的势取界，同各自符号一致，(34.6) 恰为零，故此时不搬运是最优。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+沿两个实际边各送一单位，费用二，无余量。势取 $\varphi_a=1,\varphi_b=0,\varphi_c=-1$，边势降均一，绝对值不超过 $\rho=2$，对偶目标为二，核对最优。原图直径为二，而 $2\rho=4\ge2$，正是 (34.8) 保证部分运输已经退化到全量最短路运输的范围。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+在 (34.5) 的对偶中，常数势 $\varphi_v=\rho\operatorname{sgn}(m_\mu-m_\nu)$ 可行，费用为 $\rho|m_\mu-m_\nu|$，故给下界。取两份质量集中在同一点、$\mu=a\delta_x,\nu=b\delta_x$，可以免费保留 $\min(a,b)$ 的共同部分，余量惩罚恰等于下界，达到等号。若总量不等，原图边流的总净流出永远为零，不能满足 $Bf=b$，因此第三十一章的等质量切口公式缺少补偿总量的虚拟流，必须先改为符合实际余量条件的模型。
+
+</div>

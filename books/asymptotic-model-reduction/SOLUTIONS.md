@@ -1500,3 +1500,82 @@ $$
 $4p(1-p)\le1$ 当且仅当 $p=1/2$ 取等；正耦合下对应 $\lambda=\sqrt{\log 2/\pi}$。还必须使 $\sin^2(\varphi/2+\arg\beta)=1$，即 $\varphi=\pi-2\arg\beta$ 模 $2\pi$。这两项可以独立调节，因而理想双通过的确能完全翻转。相位完全随机时只能比较 $2p(1-p)$；最大值仍在 $p=1/2$，但只剩 $1/2$，不能由两次概率独立相乘来替代相干的完全翻转。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+从 $P^2=P$ 求导得 $P'P+PP'=P'$；左右同时乘 $P$，得到 $2PP'P=PP'P$，故 $PP'P=0$。左右乘 $Q=I-P$ 则得 $QP'Q=0$。因此
+$$
+ [K,P]=(P'P-PP')P-P(P'P-PP')=P'P+PP'=P'.
+$$
+在 $P'=0$ 的点，定义 $K=P'P-PP'$ 即为零。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$P'=0$，于是 $K=0,X=0$；两个传播算子 (28.2)、(28.5) 满足完全相同的初值问题，故 $U_A=U_\varepsilon$，误差恒为零。此时 $W=I$，选定空间内 $H=\lambda I$，所以 (28.13) 精确成为 $U_\varepsilon(s)P=e^{-(i/\varepsilon)\int_0^s\lambda}P$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+令 $w(s)=v'(s)=(-\sin s,\cos s)^T$，则 $w'=-v$，$Q=ww^T$。$H$ 在 $v$ 上为零、在 $w$ 上为二，故选定 $\lambda=0$ 时谱隙 $g=2$，$R=Q/2$。$P'=wv^T+vw^T$，所以
+$$
+ K=wv^T-vw^T=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+ \qquad X=\tfrac12(wv^T+vw^T).
+$$
+也可直接在正交基 $(v,w)$ 中核对 $[H,X]=K$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+在 $(v,w)$ 基下 $X$ 的非对角元均为 $1/2$，故其范数 $1/2$。求导得 $X'=ww^T-vv^T$，特征值 $\pm1$，故范数一。$K$ 是二维正交的直角转动生成矩阵，范数一。所以 (28.10) 给 $C_S\le1+(1+1/2)S=1+3S/2$，从而 (28.11) 的误差上界为 $\varepsilon(1+3S/2)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+$P(0)\psi_0=\psi_0$、$\|\psi_0\|=1$。由 (28.12)，余空间范数不超过 $\varepsilon C_S$，平方后得到 $\varepsilon^2C_S^2$。由于 $U_\varepsilon$ 酉且 $I-P(s)$ 为正交投影，该平方范数还不超过一。所以统一界可取 $\min(1,\varepsilon^2C_S^2)$；振幅的 $O(\varepsilon)$ 误差带来平方范数的 $O(\varepsilon^2)$ 上界。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\mathcal A=G^*G'$，方程解为 $T_{\mathcal A}(s)=G(s)^*G(0)$（直接求导核对）。实际空间输运的标架表达式为 $F(s)T_{\mathcal A}(s)=F_0G(s)G(s)^*G(0)=F_0G(0)=F(0)$，故原空间向量保持不变。也符合 $P'=K=0$ 从而 $W=I$ 的内禀定义。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$\widetilde v(2\pi)=-\widetilde v(0)$，端点因子为 $e^{i\pi}=-1$；新连接为 $i(1/2+\sin^2(\theta/2))d\phi$，积分为 $i\pi+i2\pi\sin^2(\theta/2)$。在 (29.7) 中将端点相位 $i\pi$ 与积分里的新增 $i\pi$ 相消，仍得 $\exp[-i2\pi\sin^2(\theta/2)]$。若漏掉端点比较，会得到多一个负号的错误返回值。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$\cos\theta=1/2$，故正向因子为 $e^{-i\pi/2}=-i$，反向积分符号相反，返回因子为 $e^{i\pi/2}=i$。二者乘积为一，因为沿反向路径的平行输运恰撤销原输运。这与 (29.9) 的直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+所给标架满足 $F'=KF$，且列在 $\operatorname{im}P(s)$ 内。于是 $F^*F'=F^*KF=F^*PKPF=0$。其坐标传播 $T_{\mathcal A}=I$，但实际输运返回矩阵为 $F(0)^*F(S)$，在闭合投影路径上这是一个酉比较矩阵，不必恒等。几何信息在这个标架中从连接矩阵转移到了端点比较因子。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+直和投影及 $K=[P',P]$ 均为两个块的直和，故 $W$ 和返回矩阵分别在两块中独立输运。在两条路径的初始单位向量作标架时，返回矩阵为对角矩阵，两个特征值分别为
+$$
+ e^{-i\pi(1-\cos\theta_1)},\qquad
+ e^{-i\pi(1-\cos\theta_2)}.
+$$
+换任意初始正交标架只会以一个固定酉矩阵共轭该返回矩阵，因此这两个特征值（含重数）保持不变。
+
+</div>

@@ -2036,3 +2036,78 @@ $$
 一维核径向非增，且在零点连续，由 (36.4)，其上确界为 $q_t(0)=t^{-\alpha/2}/(2\Gamma(1-\alpha/2))$。Young 不等式给相应算子范数上界。取 $f_\delta=(2\delta)^{-1}\mathbf1_{[-\delta,\delta]}$，其 $L^1$ 范数为一，$Q_tf_\delta(0)=(2\delta)^{-1}\int_{-\delta}^{\delta}q_t(y)dy\to q_t(0)$。卷积连续，故零点数值不超过本质上确界。由此得到匹配下界，算子范数就等于上述常数。
 
 </div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+反复微分给 $f^{(m)}(x)=(-1)^m(m+1)!\,x^{-m-2}$，所以交替导数均严格正。由 $\Gamma(2)=1$ 及换元 $\int_0^\infty s e^{-xs}ds=x^{-2}$，表示测度为 $\mu(ds)=s\,ds$，局部有限而总质量无穷。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$\Delta_h e^{-cx}=e^{-cx}(e^{-ch}-1)$。每再施加一次差分就乘同一个常数，故
+$$
+ (-1)^m\Delta_h^m f(x)=e^{-cx}(1-e^{-ch})^m\ge0.
+$$
+与完全单调性质的 (38.5) 一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+$a_k^{(n)}=e^{-2k/n!}=(e^{-2/n!})^k$，所以 Hausdorff 唯一性给 $\beta_n=\delta_{e^{-2/n!}}$。映射 $u\mapsto u^{n!}$ 把该原子送到 $e^{-2}$，所以所有 $\zeta_n=\delta_{e^{-2}}$。弱极限同一，经过 $s=-\log y$ 把 $e^{-2}$ 送到二，最终 $\mu=\delta_2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+$\mu_a(ds)=e^{-as}ds$，其质量为 $1/a$，且
+$\int_0^\infty e^{-xs}e^{-as}ds=1/(x+a)=f_a(x)$。
+若 $b>a$，乘指数倾斜 $e^{-(b-a)s}$ 后得到 $e^{-bs}ds=\mu_b(ds)$，吻合 (38.7)。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+$f(x)=e^{-x}+e^{-3x}$，故 $\mu=\delta_1+\delta_3$。由对数凸性证明中的 Cauchy–Schwarz，等号要求 $s$ 在倾斜测度 $e^{-xs}\mu(ds)$ 下几乎处处为常数。两个原子的质量始终严格正、位置不同，故等号不可能，$(\log f)''>0$，所以严格凸。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+常数 $b=2$、线性系数 $a=3$，正跳跃测度 $\nu=\delta_4$。导数 $f'(x)=3+4e^{-4x}$，在 $x\to\infty$ 时趋三，与漂移系数一致。导数的表示测度为 $3\delta_0+4\delta_4$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+零端 $\int_0^1s(e^{-s}/s)ds=\int_0^1e^{-s}ds<\infty$；无穷远 $\int_1^\infty e^{-s}/s\,ds\le\int_1^\infty e^{-s}ds<\infty$。令 $F(x)=\int_0^\infty(1-e^{-xs})e^{-s}ds/s$，依定理39.1的合法微分得 $F'(x)=\int e^{-(x+1)s}ds=1/(x+1)$，且 $F(0+)=0$。两者唯一确定 $F(x)=\log(1+x)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$\Gamma(1/2)=\sqrt\pi$，故 $\nu(ds)=s^{-3/2}ds/(2\sqrt\pi)$，$a=b=0$。零端以 $s$ 加权后 $\int_0^1 s^{-1/2}ds=2$，无穷端 $\int_1^\infty s^{-3/2}ds=2$，两块均有限，满足 (39.2)。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+此处 $b=a=0,\nu=\delta_2,m=1$。故
+$$
+ \rho_t=e^{-t}\sum_{k=0}^\infty\frac{t^k}{k!}\delta_{2k}.
+$$
+质量 $e^{-t}e^t=1$，Laplace 变换为 $e^{-t}\sum_k(t e^{-2x})^k/k!=e^{-t+t e^{-2x}}=e^{-t(1-e^{-2x})}$。这验证每个系数都为正且表示显式可核对。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+表示中 $\nu=0$，故 $\rho_t=e^{-tb}\delta_{ta}$。其 Laplace 变换为 $e^{-tb}e^{-tax}$。卷积 $\rho_t*\rho_s=e^{-(t+s)b}\delta_{(t+s)a}=\rho_{t+s}$。对 $t>0$，总质量等于一当且仅当 $b=0$；$t=0$ 时无论 $b$ 为何均为 $\delta_0$。
+
+</div>

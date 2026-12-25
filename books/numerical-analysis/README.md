@@ -272,6 +272,36 @@
 244. [第二百四十四章 灵活 GMRES：变预条件、搜索方向秩与不精确矩阵作用](244_flexible_gmres_variable_preconditioning_and_inexact_residual_gap.md)
 245. [第二百四十五章 增广 GMRES 的粗空间消元与投影算子的可逆性](245_augmented_gmres_coarse_elimination_and_projected_invertibility.md)
 246. [第二百四十六章 Krylov 回收：矩阵变化后的粗空间重认证与投影更新](246_recycled_krylov_matrix_change_and_coarse_image_update_certificates.md)
+247. [第二百四十七章 块 GMRES 的多右端搜索、秩亏消减与残量 Gram 矩阵](247_block_gmres_multiple_rhs_rank_deflation_and_residual_gram.md)
+248. [第二百四十八章 多移位 Krylov 方法：共用 Arnoldi 关系与重启残量共线性](248_multishift_krylov_shared_arnoldi_and_fom_residual_collinearity.md)
+249. [第二百四十九章 BiCG 的双正交残量、双共轭方向与停机判据](249_bicg_biorthogonality_biconjugacy_and_breakdown.md)
+250. [第二百五十章 CGS 的 BiCG 残量多项式平方与放大风险](250_cgs_squared_bicg_residual_polynomials_and_amplification.md)
+251. [第二百五十一章 BiCGSTAB 的局部残量稳定化与多项式递推](251_bicgstab_local_residual_stabilization_and_polynomial_recurrence.md)
+252. [第二百五十二章 双 Lanczos 与 QMR 准最小残量的基条件数证书](252_two_sided_lanczos_qmr_weighted_residual_and_basis_condition.md)
+253. [第二百五十三章 主元 Cholesky 低秩逼近：半正定残余、Nyström 形式与迹证书](253_pivoted_cholesky_psd_low_rank_nystrom_residual_certificates.md)
+254. [第二百五十四章 自适应交叉逼近：骨架矩阵、Schur 余量与主元证书](254_adaptive_cross_approximation_skeleton_schur_residual_and_pivot_certificates.md)
+255. [第二百五十五章 列主元 QR 的数值秩证书与列插值分解](255_column_pivoted_qr_numerical_rank_and_interpolative_residual.md)
+256. [第二百五十六章 列子集的体积交换：插值系数和局部秩揭示证书](256_column_subset_volume_exchange_and_interpolative_coefficient_bounds.md)
+257. [第二百五十七章 Tucker 张量分解与 HOSVD 的逐模投影误差](257_tucker_hosvd_mode_projections_and_quasioptimal_error.md)
+258. [第二百五十八章 张量列车 TT-SVD 的逐前缀正交接口与局部尾误差预算](258_tensor_train_svd_prefix_isometries_and_local_tail_error_budgets.md)
+259. [第二百五十九章 CP 张量秩、边界秩与最佳低秩逼近的不取到现象](259_cp_tensor_rank_border_rank_and_nonattainment.md)
+260. [第二百六十章 CP 交替最小二乘：Khatri–Rao 积与正则化驻点证书](260_cp_als_khatri_rao_normal_equations_and_regularized_stationarity.md)
+261. [第二百六十一章 张量列车的规范变换、正交化与秩截断](261_tensor_train_gauge_orthogonalization_and_rounding_error_identity.md)
+262. [第二百六十二章 TT 张量运算的秩增长、内积收缩与舍入误差传播](262_tensor_train_arithmetic_rank_growth_and_rounding_propagation.md)
+263. [第二百六十三章 基二 FFT 的蝶形分解、酉尺度和逐层误差](263_radix_two_fft_butterfly_unitarity_and_roundoff_certificates.md)
+264. [第二百六十四章 FFT 卷积：循环混叠、Toeplitz 嵌入与逆滤波证书](264_fft_convolution_aliasing_toeplitz_embedding_and_inverse_filtering.md)
+265. [第二百六十五章 Bluestein 任意长度 FFT：二次相位、卷积嵌入与相位误差](265_bluestein_arbitrary_length_fft_chirp_embedding_and_phase_errors.md)
+266. [第二百六十六章 离散正弦变换与 Dirichlet Poisson 方程的快速求解](266_discrete_sine_transform_dirichlet_poisson_solver_and_residual_bounds.md)
+267. [第二百六十七章 离散余弦变换与 Neumann Poisson 方程的相容性](267_discrete_cosine_neumann_poisson_compatibility_and_mean_zero.md)
+268. [第二百六十八章 周期 Fourier 谱微分与非线性乘积的去混叠](268_periodic_fourier_spectral_differentiation_and_dealiased_products.md)
+269. [第二百六十九章 Chebyshev–Lobatto 谱配点微分矩阵与噪声放大](269_chebyshev_lobatto_differentiation_matrix_and_noise_amplification.md)
+270. [第二百七十章 Chebyshev 边值配点：连续残量与最大值原理误差证书](270_chebyshev_bvp_collocation_continuous_residual_maximum_principle_certificates.md)
+271. [第二百七十一章 Chebyshev 系数微分、积分递推与导数尾误差](271_chebyshev_coefficient_differentiation_integration_and_tail_bounds.md)
+272. [第二百七十二章 Dirichlet Green 积分与谱配点的积分预条件](272_dirichlet_green_integral_preconditioning_and_collocation_stability.md)
+273. [第二百七十三章 谱 Galerkin 弱形式、能量最优性与残量认证](273_spectral_galerkin_weak_elliptic_problem_and_energy_residual.md)
+274. [第二百七十四章 积分 Legendre 基、稀疏谱矩阵与求积扰动](274_integrated_legendre_galerkin_basis_sparse_matrices_and_quadrature.md)
+275. [第二百七十五章 平衡通量、超圆恒等式与能量误差证书](275_equilibrated_flux_hypercircle_and_energy_error_certificates.md)
+276. [第二百七十六章 一维谱元静态凝聚、界面 Schur 补与误差分解](276_spectral_element_static_condensation_interface_schur_and_error_split.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -518,3 +548,33 @@
 第二百四十三章建立非对称 FOM 与 GMRES 精确残量比例、重启停滞反例及数值域收缩界；第二百四十四章推导灵活右预条件的搜索关系、秩亏终止反例、内外层误差分离与逐列真实残量预算。
 
 第二百四十五章推导增广GMRES粗空间精确消元、限制可逆条件及不变谱块剔除；第二百四十六章建立矩阵变化后的真实像空间重认证、QR缩放、正交投影差与粗恢复缺陷界。
+
+第二百四十七章建立多右端块Arnoldi可变宽度、块GMRES残量Gram最优性及秩亏处理；第二百四十八章推导多移位Krylov共用关系、FOM共线重启与GMRES反例、有理组合逐移位误差预算。
+
+第二百四十九章推导BiCG双正交残量、双共轭搜索与Petrov–Galerkin条件，区分两类零分母故障；第二百五十章从BiCG多项式推导CGS全原矩阵递推、残量平方放大反例和真实残量差额预算。
+
+第二百五十一章推导BiCGSTAB局部残量极小化、最高次系数比例与全原算子递推，区分稳定化零步故障；第二百五十二章建立双Lanczos三项关系、QMR准最小化与真实残量质量的基条件数及关系误差证书。
+
+第二百五十三章推导主元Cholesky半正定余量、迹及元素证书、精确Nyström关系与数值误差控制；第二百五十四章建立一般矩阵交叉逼近秩消减、骨架Schur补、围边行列式和局部主元/整体残差证书的区分。
+
+第二百五十五章建立列主元QR截断误差、数值秩双侧奇异值及列插值分解重构证书；第二百五十六章推导局部列体积交换比例、插值系数与余量界及所选列条件性认证。
+
+第二百五十七章建立Tucker逐模正交投影、HOSVD与顺序截断平方误差及非最优反例；第二百五十八章推导TT-SVD前缀接口等距、局部尾误差正交合计及目标秩准最优界。
+
+第二百五十九章建立CP秩与边界秩、不闭集低秩逼近反例和正则化存在性；第二百六十章推导CP-ALS列式Kronecker Gram结构、岭正则块下降与聚点驻点证书。
+
+第二百六十一章建立TT核心规范变换、左右正交接口、核心级rounding局部与全局平方误差身份；第二百六十二章推导TT加法/逐元素积/算子作用核心公式、内积收缩及迭代舍入误差传播。
+
+第二百六十三章推导基二FFT酉蝶形分解、逐层旋转与舍入证书；第二百六十四章建立FFT循环/线性卷积混叠、Toeplitz循环嵌入、卷积数值误差和正则化逆滤波。
+
+第二百六十五章建立任意长度Bluestein二次相位卷积嵌入、整数相位化简及误差证书；第二百六十六章推导DST-I奇延拓、矩形Dirichlet Poisson逐频率求解与离散/连续误差分离。
+
+第二百六十七章建立DCT-II偶延拓Neumann差分谱及零模态相容/最小范数误差证书；第二百六十八章推导周期Fourier谱微分、差分符号比较、乘积混叠与严格去混叠频带条件。
+
+第二百六十九章推导Chebyshev–Lobatto重心微分矩阵、端点显式与数据噪声放大；第二百七十章建立二阶Dirichlet配点及最大值原理连续残量证书、有限采样与Chebyshev系数的全区间验收。
+
+第二百七十一章建立Chebyshev系数微积分线性递推、导数加权尾部和几何衰减精确预算；第二百七十二章推导Dirichlet Green积分逆、第二类预条件及连续/离散积分残量证书。
+
+第二百七十三章从一维椭圆弱形式推导能量投影与真实残量的精确误差尺度，辨别离散残量与连续误差；第二百七十四章构造积分Legendre导数归一基、稀疏变系数谱矩阵，给出求积精确次数、欠积分反例及组装和代数误差预算。
+
+第二百七十五章证明平衡通量超圆能量误差恒等式、严格正反应项的配对平衡及不精确平衡预算，并处理系数界面；第二百七十六章推导谱元内部静态凝聚、界面Schur补及纯扩散有效刚度，给出离散求解能量在局部内部与界面之间的精确分解。

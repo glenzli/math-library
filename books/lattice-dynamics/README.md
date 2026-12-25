@@ -47,6 +47,9 @@
 36. [第三十六章　有限一维周期晶格的森林根数与根间距怎样同时计数](36_cycle_rooted_forest_partition_and_cyclic_spacings.md)
 37. [第三十七章　质量按环长的平方倒数缩小，根的位置如何趋于连续圆周上的随机点](37_cycle_forest_critical_mass_and_continuum_circle.md)
 
+38. [第三十八章　周期格点取消常数方向以后，Laplace 逆的迹怎样计算全部点对的电阻距离](38_graph_kirchhoff_index_and_cycle_inverse_trace.md)
+39. [第三十九章　周期方格的平均点对电阻为什么在二维对数增长，而高维可以收敛](39_periodic_torus_inverse_trace_dimensional_asymptotics.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -72,3 +75,5 @@
 第三十四章从 Cauchy–Binet 证明图 Laplace 有根森林行列式、根数 Bernoulli 谱及根指标行列式边际；第三十五章求周期格点根密度、方差密度小质量维数律和固定质量中心极限。
 
 第三十六章由有根森林相邻根弧的独立切边选择获得有限环精确计数、条件间距与谱行列式；第三十七章证明临界质量缩放下根数和圆周间距的联合极限，并从周期 Green 核取得连续行列式相关密度。
+
+第三十八章从有限图 Laplace 的常数正交补逆推导 Kirchhoff 指数、Foster 恒等式、周期环精确倒谱和与去零模正质量修正；第三十九章以统一小频率比较和格点胞积分证明二维逆迹的精确对数首项、高维统一可积收敛，并区分全点对平均与局部边电阻。

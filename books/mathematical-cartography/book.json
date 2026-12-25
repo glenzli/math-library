@@ -209,6 +209,16 @@
       "title": "第三十九章　把球面坐标作复分式变换，怎样直接读出全域共形尺度与两点弦长"
     },
     {
+      "id": "spherical-gauss-longitude-cubature-and-rank-bounds",
+      "file": "40_spherical_gauss_longitude_cubature_and_rank_bounds.md",
+      "title": "第四十章　在球面上只选有限个采样点，怎样使一定次数以内的多项式积分全部精确"
+    },
+    {
+      "id": "platonic-spherical-designs-and-antipodal-moments",
+      "file": "41_platonic_spherical_designs_and_antipodal_moments.md",
+      "title": "第四十一章　用正多面体的顶点取球面平均，为什么有的六个点已精确到三次，有的十二个点精确到五次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

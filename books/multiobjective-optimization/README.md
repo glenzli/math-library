@@ -35,6 +35,9 @@
 26. [第二十六章　分配总量相同时，怎样判断一种分配比另一种更均衡](26_majorization_lorenz_order_and_symmetric_concave_welfare.md)
 27. [第二十七章　总量不固定时，怎样寻找 Lorenz 有效前沿并用线性规划计算它](27_generalized_lorenz_efficiency_and_ordered_sum_linear_programs.md)
 
+28. [第二十八章　子集上的资源上限具有边际递减时，Pareto 前沿怎样化为贪心基多面体](28_polymatroid_pareto_bases_and_greedy_support.md)
+29. [第二十九章　子集约束下的最大最小公平，为什么能逐层冻结瓶颈并等于最小范数基](29_polymatroid_principal_partition_and_minimum_norm_base.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -56,3 +59,5 @@
 第二十二章证明加权 Nash 乘积与比例公平正权支撑，计算截顶资源分配；第二十三章推导幂效用与对数衔接、最大最小极限和有限参数误差界。
 
 第二十六章从升序前缀建立相等总量时的 majorization / Lorenz 次序、排列凸包及双随机矩阵等价，并刻画所有对称凹福利；第二十七章以不足量函数推广到一般总量，论证广义 Lorenz 有效支撑、有序加权与线性规划扩张，并区分字典序最大最小。
+
+第二十八章从归一单调次模上限的边际递减构造贪心基，证明任意序线性支持、前缀紧约束以及 Pareto 前沿恰为基凸包；第二十九章用最小子集平均比率及紧面收缩构造严格递增主分割，证明其为唯一字典序最大最小分配和唯一 Euclidean 最小范数基，并给平方范数锐证书。

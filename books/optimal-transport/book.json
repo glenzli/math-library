@@ -159,6 +159,16 @@
       "title": "第二十九章　不知道精确端点权时，怎样凭两轮迭代给出整个最优桥的误差证书"
     },
     {
+      "id": "finite-quadratic-barycenters-and-multimarginal-couplings",
+      "file": "30_finite_quadratic_barycenters_and_multimarginal_couplings.md",
+      "title": "第三十章　几份有限支撑的分布怎样在高维取 Wasserstein 重心"
+    },
+    {
+      "id": "barycenter-dual-certificates-and-support-exchange",
+      "file": "31_barycenter_dual_certificates_and_support_exchange.md",
+      "title": "第三十一章　有限重心如何给出精确对偶证书，并从最优标签组读出不分裂与距离约束"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

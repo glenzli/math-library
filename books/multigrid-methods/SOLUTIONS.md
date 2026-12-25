@@ -1322,3 +1322,77 @@ $$
 若 $\sigma_i=0$，则 $Bv_i=L_-^{1/2}Uv_i=0$，故可把零特征值方向的 $v_iv_i^\mathsf T$ 加进中间和而不改变整体。于是中间和成为 $(I-K)^{-1}$，正是 (24.6)。
 
 </div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$U=e_1,Z=e_2$，故 $C=0,\gamma=0$。误差取 $e=e_2$ 时右端 $Z^\mathsf T Ae=1$，粗系统 $0a=1$ 无解。取 $e=e_1$ 时右端为零，方程 $0a=0$ 的每个标量 $a$ 都是解，故粗校正不唯一。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$\cos(\pi/3)=1/2,\tan(\pi/3)=\sqrt3$，故 $Q=\begin{pmatrix}1&\sqrt3\\0&0\end{pmatrix}$，两投影范数均为二。取 $e=e_2$，正交剩余 $e_2$ 范数一；斜剩余 $(-\sqrt3,1)^\mathsf T$ 范数二，达到 (26.6) 等号。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$\|e_1\|_A=2$、$\|(1,2)^\mathsf T\|_A=\sqrt8=2\sqrt2$，故取 $U=e_1/2,\ Z=(1,2)^\mathsf T/(2\sqrt2)$。交叉 $C=Z^\mathsf T AU=1/\sqrt2$，所以 $\gamma=1/\sqrt2$。代入 (26.4)，得
+$$
+ Q=\begin{pmatrix}1&1/2\\0&0\end{pmatrix}.
+$$
+此算子的 Euclidean 范数不同于能量范数；作坐标变换 $A^{1/2}QA^{-1/2}$ 后即为 $\begin{pmatrix}1&1\\0&0\end{pmatrix}$，验证能量范数 $\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$\operatorname{ran}Q=\operatorname{span}(e_1)$，故 $P=\operatorname{diag}(1,0)$；$(I-P)e=(0,4)^\mathsf T$，$Q(I-P)e=(8,0)^\mathsf T$。于是 $(I-Q)e=(-8,4)^\mathsf T$，范数平方为八十，等于 $16+64$。正交剩余和附加斜分量确实正交。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+$\gamma=1/10$；由 (26.5) 投影范数为十。$C^{-1}\delta=(0,1/10)^\mathsf T$，而 $U$ 将系数等距映入能量空间，故粗校正误差范数为 $1/10$，达到 $\|\delta\|/\gamma=1/10$ 的上界。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\|E\|_A\le(1/2)/(2/3)=3/4<1$。于是该对称过程的误差因子至多 $9/16$，谱条件数上界为 $1/(1-9/16)=16/7$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+由 (27.10) 前的矩阵式，
+$$
+ E=\begin{pmatrix}0&-1/2\\0&1/4\end{pmatrix},\quad
+ E^\mathsf TE=\operatorname{diag}(0,5/16).
+$$
+因此 $\|E\|_2=\sqrt5/4<1$。$BA=I-E^\mathsf TE$ 的特征值为一和 $11/16$，条件数为 $16/11$，确实取到 (27.9) 的值。$s_1$ 不进入结果。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$(I-\omega Q)e_2=(-1/2,1)^\mathsf T$，因此输出范数为 $\sqrt{1+1/4}=\sqrt5/2>1$。阻尼虽为正且小于一，仍然不能使孤立的斜粗步骤在所有方向非扩张。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+$\|E\|_2^2=(1+2^2)(1/2)^2=5/4>1$。对 $A=I$，$B=I-E^\mathsf TE=\operatorname{diag}(1,-1/4)$，有负特征值，因此非正定。这说明定理27.3的收缩前提不可去掉。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$F=\operatorname{diag}(0,0.2,0.85)$，而 $T$ 仅在第 $(1,2)$ 处为 $0.6$。分开估计平方和 $0.85^2+0.6^2=1.0825>1$，无法认证。但是 $E^\mathsf TE=\operatorname{diag}(0,0.4,0.7225)$，所以 $\|E\|_2^2=0.7225<1$。同时 $H=\operatorname{diag}(1,0.96,0.2775)$，$\|TH^{-1/2}\|_2^2=0.36/0.96=3/8<1$，精确判据成功。失败的粗界将分别实现最大值的不同误差方向叠加起来，实际并无这个方向。
+
+</div>

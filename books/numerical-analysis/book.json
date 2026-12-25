@@ -1244,6 +1244,156 @@
       "title": "第二百四十六章 Krylov 回收：矩阵变化后的粗空间重认证与投影更新"
     },
     {
+      "id": "block-gmres-multiple-rhs-rank-deflation-and-residual-gram",
+      "file": "247_block_gmres_multiple_rhs_rank_deflation_and_residual_gram.md",
+      "title": "第二百四十七章 块 GMRES 的多右端搜索、秩亏消减与残量 Gram 矩阵"
+    },
+    {
+      "id": "multishift-krylov-shared-arnoldi-and-fom-residual-collinearity",
+      "file": "248_multishift_krylov_shared_arnoldi_and_fom_residual_collinearity.md",
+      "title": "第二百四十八章 多移位 Krylov 方法：共用 Arnoldi 关系与重启残量共线性"
+    },
+    {
+      "id": "bicg-biorthogonality-biconjugacy-and-breakdown",
+      "file": "249_bicg_biorthogonality_biconjugacy_and_breakdown.md",
+      "title": "第二百四十九章 BiCG 的双正交残量、双共轭方向与停机判据"
+    },
+    {
+      "id": "cgs-squared-bicg-residual-polynomials-and-amplification",
+      "file": "250_cgs_squared_bicg_residual_polynomials_and_amplification.md",
+      "title": "第二百五十章 CGS 的 BiCG 残量多项式平方与放大风险"
+    },
+    {
+      "id": "bicgstab-local-residual-stabilization-and-polynomial-recurrence",
+      "file": "251_bicgstab_local_residual_stabilization_and_polynomial_recurrence.md",
+      "title": "第二百五十一章 BiCGSTAB 的局部残量稳定化与多项式递推"
+    },
+    {
+      "id": "two-sided-lanczos-qmr-weighted-residual-and-basis-condition",
+      "file": "252_two_sided_lanczos_qmr_weighted_residual_and_basis_condition.md",
+      "title": "第二百五十二章 双 Lanczos 与 QMR 准最小残量的基条件数证书"
+    },
+    {
+      "id": "pivoted-cholesky-psd-low-rank-nystrom-residual-certificates",
+      "file": "253_pivoted_cholesky_psd_low_rank_nystrom_residual_certificates.md",
+      "title": "第二百五十三章 主元 Cholesky 低秩逼近：半正定残余、Nyström 形式与迹证书"
+    },
+    {
+      "id": "adaptive-cross-approximation-skeleton-schur-residual-and-pivot-certificates",
+      "file": "254_adaptive_cross_approximation_skeleton_schur_residual_and_pivot_certificates.md",
+      "title": "第二百五十四章 自适应交叉逼近：骨架矩阵、Schur 余量与主元证书"
+    },
+    {
+      "id": "column-pivoted-qr-numerical-rank-and-interpolative-residual",
+      "file": "255_column_pivoted_qr_numerical_rank_and_interpolative_residual.md",
+      "title": "第二百五十五章 列主元 QR 的数值秩证书与列插值分解"
+    },
+    {
+      "id": "column-subset-volume-exchange-and-interpolative-coefficient-bounds",
+      "file": "256_column_subset_volume_exchange_and_interpolative_coefficient_bounds.md",
+      "title": "第二百五十六章 列子集的体积交换：插值系数和局部秩揭示证书"
+    },
+    {
+      "id": "tucker-hosvd-mode-projections-and-quasioptimal-error",
+      "file": "257_tucker_hosvd_mode_projections_and_quasioptimal_error.md",
+      "title": "第二百五十七章 Tucker 张量分解与 HOSVD 的逐模投影误差"
+    },
+    {
+      "id": "tensor-train-svd-prefix-isometries-and-local-tail-error-budgets",
+      "file": "258_tensor_train_svd_prefix_isometries_and_local_tail_error_budgets.md",
+      "title": "第二百五十八章 张量列车 TT-SVD 的逐前缀正交接口与局部尾误差预算"
+    },
+    {
+      "id": "cp-tensor-rank-border-rank-and-nonattainment",
+      "file": "259_cp_tensor_rank_border_rank_and_nonattainment.md",
+      "title": "第二百五十九章 CP 张量秩、边界秩与最佳低秩逼近的不取到现象"
+    },
+    {
+      "id": "cp-als-khatri-rao-normal-equations-and-regularized-stationarity",
+      "file": "260_cp_als_khatri_rao_normal_equations_and_regularized_stationarity.md",
+      "title": "第二百六十章 CP 交替最小二乘：Khatri–Rao 积与正则化驻点证书"
+    },
+    {
+      "id": "tensor-train-gauge-orthogonalization-and-rounding-error-identity",
+      "file": "261_tensor_train_gauge_orthogonalization_and_rounding_error_identity.md",
+      "title": "第二百六十一章 张量列车的规范变换、正交化与秩截断"
+    },
+    {
+      "id": "tensor-train-arithmetic-rank-growth-and-rounding-propagation",
+      "file": "262_tensor_train_arithmetic_rank_growth_and_rounding_propagation.md",
+      "title": "第二百六十二章 TT 张量运算的秩增长、内积收缩与舍入误差传播"
+    },
+    {
+      "id": "radix-two-fft-butterfly-unitarity-and-roundoff-certificates",
+      "file": "263_radix_two_fft_butterfly_unitarity_and_roundoff_certificates.md",
+      "title": "第二百六十三章 基二 FFT 的蝶形分解、酉尺度和逐层误差"
+    },
+    {
+      "id": "fft-convolution-aliasing-toeplitz-embedding-and-inverse-filtering",
+      "file": "264_fft_convolution_aliasing_toeplitz_embedding_and_inverse_filtering.md",
+      "title": "第二百六十四章 FFT 卷积：循环混叠、Toeplitz 嵌入与逆滤波证书"
+    },
+    {
+      "id": "bluestein-arbitrary-length-fft-chirp-embedding-and-phase-errors",
+      "file": "265_bluestein_arbitrary_length_fft_chirp_embedding_and_phase_errors.md",
+      "title": "第二百六十五章 Bluestein 任意长度 FFT：二次相位、卷积嵌入与相位误差"
+    },
+    {
+      "id": "discrete-sine-transform-dirichlet-poisson-solver-and-residual-bounds",
+      "file": "266_discrete_sine_transform_dirichlet_poisson_solver_and_residual_bounds.md",
+      "title": "第二百六十六章 离散正弦变换与 Dirichlet Poisson 方程的快速求解"
+    },
+    {
+      "id": "discrete-cosine-neumann-poisson-compatibility-and-mean-zero",
+      "file": "267_discrete_cosine_neumann_poisson_compatibility_and_mean_zero.md",
+      "title": "第二百六十七章 离散余弦变换与 Neumann Poisson 方程的相容性"
+    },
+    {
+      "id": "periodic-fourier-spectral-differentiation-and-dealiased-products",
+      "file": "268_periodic_fourier_spectral_differentiation_and_dealiased_products.md",
+      "title": "第二百六十八章 周期 Fourier 谱微分与非线性乘积的去混叠"
+    },
+    {
+      "id": "chebyshev-lobatto-differentiation-matrix-and-noise-amplification",
+      "file": "269_chebyshev_lobatto_differentiation_matrix_and_noise_amplification.md",
+      "title": "第二百六十九章 Chebyshev–Lobatto 谱配点微分矩阵与噪声放大"
+    },
+    {
+      "id": "chebyshev-bvp-collocation-continuous-residual-maximum-principle-certificates",
+      "file": "270_chebyshev_bvp_collocation_continuous_residual_maximum_principle_certificates.md",
+      "title": "第二百七十章 Chebyshev 边值配点：连续残量与最大值原理误差证书"
+    },
+    {
+      "id": "chebyshev-coefficient-differentiation-integration-and-tail-bounds",
+      "file": "271_chebyshev_coefficient_differentiation_integration_and_tail_bounds.md",
+      "title": "第二百七十一章 Chebyshev 系数微分、积分递推与导数尾误差"
+    },
+    {
+      "id": "dirichlet-green-integral-preconditioning-and-collocation-stability",
+      "file": "272_dirichlet_green_integral_preconditioning_and_collocation_stability.md",
+      "title": "第二百七十二章 Dirichlet Green 积分与谱配点的积分预条件"
+    },
+    {
+      "id": "spectral-galerkin-weak-elliptic-problem-and-energy-residual",
+      "file": "273_spectral_galerkin_weak_elliptic_problem_and_energy_residual.md",
+      "title": "第二百七十三章 谱 Galerkin 弱形式、能量最优性与残量认证"
+    },
+    {
+      "id": "integrated-legendre-galerkin-basis-sparse-matrices-and-quadrature",
+      "file": "274_integrated_legendre_galerkin_basis_sparse_matrices_and_quadrature.md",
+      "title": "第二百七十四章 积分 Legendre 基、稀疏谱矩阵与求积扰动"
+    },
+    {
+      "id": "equilibrated-flux-hypercircle-and-energy-error-certificates",
+      "file": "275_equilibrated_flux_hypercircle_and_energy_error_certificates.md",
+      "title": "第二百七十五章 平衡通量、超圆恒等式与能量误差证书"
+    },
+    {
+      "id": "spectral-element-static-condensation-interface-schur-and-error-split",
+      "file": "276_spectral_element_static_condensation_interface_schur_and_error_split.md",
+      "title": "第二百七十六章 一维谱元静态凝聚、界面 Schur 补与误差分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

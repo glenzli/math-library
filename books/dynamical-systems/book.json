@@ -194,6 +194,16 @@
       "title": "第三十六章　有限回返长度的周期障碍、指数混合与回返次数方差"
     },
     {
+      "id": "irrational-rotation-mechanical-words-and-complexity",
+      "file": "37_irrational_rotation_mechanical_words_and_complexity.md",
+      "title": "第三十七章　无理数圆周旋转只记录跨界与否，为什么长度 n 的二元词恰有 n+1 种"
+    },
+    {
+      "id": "sturmian-uniform-word-frequencies-and-correlations",
+      "file": "38_sturmian_uniform_word_frequencies_and_correlations.md",
+      "title": "第三十八章　无理旋转编码的每个词出现得多频繁，为什么唯一遍历却仍没有混合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

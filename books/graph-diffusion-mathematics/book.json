@@ -174,6 +174,16 @@
       "title": "第三十二章　复返维数里的 Green 值都发散，怎样从有限差中恢复一组点的精确长尾系数"
     },
     {
+      "id": "matthews-cover-time-and-permutation-bounds",
+      "file": "33_matthews_cover_time_and_permutation_bounds.md",
+      "title": "第三十三章　从到达某个节点的时间，怎样估计首次走遍所有节点的时间"
+    },
+    {
+      "id": "cover-time-inclusion-exclusion-and-exact-cycle-moments",
+      "file": "34_cover_time_inclusion_exclusion_and_exact_cycle_moments.md",
+      "title": "第三十四章　用删点 Green 矩阵精确算覆盖时间分布，再看完全图与环图的波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

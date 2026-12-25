@@ -174,6 +174,16 @@
       "title": "第三十二章　把几份树上的分布合成一份，为什么不能逐边取中位数"
     },
     {
+      "id": "graph-wasserstein-flux-dual-and-forest-support",
+      "file": "33_graph_wasserstein_flux_dual_and_forest_support.md",
+      "title": "第三十三章　一般图上的一阶运输如何化成边净流，为什么总有一棵树承载一个最优解"
+    },
+    {
+      "id": "unbalanced-graph-transport-reservoir-and-flat-norm",
+      "file": "34_unbalanced_graph_transport_reservoir_and_flat_norm.md",
+      "title": "第三十四章　两份质量不一样或不值得远距离搬运时，怎样把创建和丢弃纳入同一个运输模型"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

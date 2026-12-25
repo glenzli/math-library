@@ -35,6 +35,9 @@
 26. [第二十六章　密度矩阵已经有零特征值，还能否定义局部可测信息](26_rank_deficient_state_tangents_and_regular_sld_information.md)
 27. [第二十七章　状态只发生二阶秩变化，为什么 Bures 距离仍能在一阶长度尺度上读到它](27_bures_second_order_metric_and_rank_creation.md)
 
+28. [第二十八章　不交换的两个正定矩阵之间，怎样定义几何平均](28_positive_matrix_geometric_mean_and_block_order.md)
+29. [第二十九章　把不同权重的调和平均混起来，怎样得到矩阵幂平均和对数平均](29_weighted_matrix_and_logarithmic_means.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -50,3 +53,5 @@
 第二十四章把粗粒化的 SLD 局部信息损失拆成两项并给取等判据；第二十五章分开计算制备比例、各分支和忘掉标签后保留下来的信息。
 
 第二十六章刻画秩亏密度矩阵的双侧切向量及实现曲线，证明 SLD 解的核块自由和常规 Fisher 信息最优性；第二十七章对固定正定支撑块作二阶平方根展开，分离局部 Bures 距离的 SLD 度量与新增秩修正项。
+
+第二十八章以正定 Riccati 方程与分块半正定最大交叉块构造矩阵几何平均，证明单调、联合凹及算术–几何–调和夹逼；第二十九章用加权调和变分和正权积分建立幂平均、对数平均及 Hilbert–Schmidt 空间中 Kubo–Mori 与 SLD 配对的次序。

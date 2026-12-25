@@ -149,6 +149,16 @@
       "title": "第二十七章　已经核准谱簇的重数，怎样认证稳定与不稳定子空间的位置"
     },
     {
+      "id": "simple-symmetric-eigenvalue-derivatives-and-curvature",
+      "file": "28_simple_symmetric_eigenvalue_derivatives_and_curvature.md",
+      "title": "第二十八章　对称矩阵的单重特征值沿参数移动时，怎样直接读出速度与曲率"
+    },
+    {
+      "id": "degenerate-symmetric-eigenspace-first-second-order-splitting",
+      "file": "29_degenerate_symmetric_eigenspace_first_second_order_splitting.md",
+      "title": "第二十九章　多个特征值在参数起点重合时，如何先看重空间内的分裂再计算二阶耦合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1416,3 +1416,76 @@ $$
 它只有一个非零行，范数为 $\sqrt{1+K^2/(a-b)^2}$，即该行的 Euclidean 长度（亦可由 $PP^\mathsf T$ 的唯一非零特征值得到）。当 $a,b$ 固定而 $|K|\to\infty$ 时，范数无界。谱间隔并没有控制非正规不变空间之间的夹角，这正是必须用轮廓逆或奇异值界而不能只看谱点距离的一个原因。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+在零附近最大特征值为 $2+t$，单位向量可取恒定 $u=e_1$。故 $\lambda'=1,\lambda''=0,u'=0$。$A'= \operatorname{diag}(1,-1)$，$A''=0$，$A'u=e_1$ 没有正交补分量，(28.3) 和 (28.4) 的耦合项均为零，完全一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$\lambda_+(0)=2,\lambda_-(0)=-2$，可取 $u_+(0)=(1,1)^\mathsf T/\sqrt2$，$u_-=(1,-1)^\mathsf T/\sqrt2$。$A'u_+=u_-$，故 $\lambda_+'(0)=0$，$u_+'(0)=u_-/(2-(-2))=u_-/4$，$\lambda_+''(0)=2/(2-(-2))=1/2$。此处单位特征向量的分支取与 $u_+(0)$ 同向，导数正交于它。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+中间特征值 $\lambda=0$ 对应 $u=e_2$。第一种扰动 $Bu=e_1$，唯一非零耦合分母为 $0-2=-2$，由 (28.4) 二阶导数 $2/(-2)=-1$。第二种扰动 $Bu=e_3$，分母为 $0-(-1)=1$，二阶导数为二。中间特征值的两种曲率符号均可出现。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+(28.3) 给 $\|u'\|_2\le0.1/0.4=1/4$，$\|P'\|_2=\|u'\|_2$ 具有同样的上界。(28.5) 给曲率附加项绝对值 $\le2(0.1)^2/0.4=0.05=1/20$。这些是保证值，并不意味着实际导数恰达到上界。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+引理28.5给每个排序特征值位移至多一，故目标与其他特征值的距离至少 $3-2=1>0$，仍单重。若位移上界为二，只得到 $3-4=-1$ 的无用下界，不能保证目标仍单重；也不能据此判断必然出现重根，需要更细谱证书。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$\lambda_0=1,r=2$，外部谱值 $C=4$，$B_{11}=\begin{pmatrix}2&1\\1&2\end{pmatrix}$，其降序特征值为三、一。依 (29.2)，正侧两个降序谱分别为 $1+3t+O(t^2)$ 与 $1+t+O(t^2)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$R=1/(4-1)=1/3$，上右块 $B_{12}=(3,0)^\mathsf T$，故 $L=(1,0)^\mathsf T$，
+$$
+ K=\begin{pmatrix}0&0&1\\0&0&0\\-1&0&0\end{pmatrix}.
+$$
+$[A_0,K]_{12}$（这里下标表示分块）等于 $\lambda_0 L-LC=(1,0)^\mathsf T-4(1,0)^\mathsf T=(-3,0)^\mathsf T$，正好消去 $B_{12}$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$B_{11}=0,D=0,R=1/5$。于是
+$$
+ H_2=-\tfrac15\begin{pmatrix}9&12\\12&16\end{pmatrix}.
+$$
+该矩阵为秩一，特征值零和 $-(9+16)/5=-5$，故两个谱展开分别为 $o(t^2)$、$-5t^2+o(t^2)$。事实上第一条精确为零，方向是正交于 $(3,4)$ 的重空间向量。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$\beta=1,R=1/2$；耦合修正 $B_{12}RB_{21}=\operatorname{diag}(2,0)$，故 $H_2=\operatorname{diag}(1,2)$。降序二阶系数为二、一，所以两侧参数上的簇降序展开分别为 $t+2t^2+o(t^2)$ 和 $t+t^2+o(t^2)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+$\epsilon/(g_0-2\epsilon)\le(1/5)/(2-2/5)=1/8$，故 $\|w\|\le\|v\|/8$，且 $v\ne0$ 因原向量归一。平方后代入 $\|v\|^2=1-\|w\|^2$ 得 $65\|w\|^2\le1$，所以 $\|w\|\le1/\sqrt{65}$。比仅用 $\|v\|\le1$ 得到的 $1/8$ 稍紧。
+
+</div>

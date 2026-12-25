@@ -2017,3 +2017,68 @@ $$
 令 $k(1+r^2)=1+k^2r^2$，因 $k\ne1$ 化为 $r^2=1/k$，即 $r=1/\sqrt k$。高度公式给 $h=(1-r^2)/(1+r^2)=(k-1)/(k+1)$。这条纬圈的局部长度和面积尺度确实为一，但北极尺度为 $k$、南极尺度为 $1/k$，故整球并不等积。真尺度圆只是局部无长度变形的点集。
 
 </div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$\phi_j=\pi j/2$，二次谐波在四点的值为 $1,-1,1,-1$，平均零，与连续平均一致。四次谐波在四点均为一，离散平均一，与连续平均零不一致。这验证最高频小于 $m$ 的充分条件，不可对任意同次数以上谐波随意延伸。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$x^2y^2z=(1-z^2)^2z\cos^2\phi\sin^2\phi$，而 $\cos^2\phi\sin^2\phi=\sin^2(2\phi)/4$ 的平均为 $1/8$，故经度平均为 $z(1-z^2)^2/8$，为五次多项式。$x^3z^2$ 对 $\cos\phi$ 反号的变换积分为零。三点 Gauss–Legendre 精确至五次，故两个结果都可精确积分；第一式为奇函数，积分也恰为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$t=5$，需 $m>5$、$2n-1\ge5$。取最小 $m=6,n=3$，总节点数十八。一般高度权重并非相同，因此不声称这是十八个等权节点的五次设计。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+高度均为 $\pm1/\sqrt3$，故每个节点 $z^2=1/3$。纬圈半径平方 $2/3$，四个经度上 $x^2$ 依次为 $2/3,0,2/3,0$，平均 $1/3$；$y^2$ 恰交换位置，平均亦为 $1/3$。三个平均之和一，吻合球面单位半径约束。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+$\lfloor t/2\rfloor=4$，故下界 $(4+1)^2=25$。直接乘积规则可取 $n=5,m=9$（$2n-1=9\ge8,m=9>8$），有四十五个节点。下界只提供必要条件，不能由此认定存在恰二十五节点的规则。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$\mathbb EZ^6=\tfrac12\int_{-1}^1z^6dz=1/7$。由交换对称性 $\mathbb EX^6=1/7$、$\mathbb EX^4Y^2=\mathbb EX^4Z^2$。对 $X^4(X^2+Y^2+Z^2)=X^4$ 取期望，得 $1/7+2\mathbb EX^4Y^2=1/5$，故混合矩为 $1/35$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+四个符号模式 $(+,+,+),(+,-,-),(-,+,-),(-,-,+)$，实际坐标都除以 $\sqrt3$。$X$ 的符号两正两负，平均零；$XY$ 的符号两正两负，平均零；每个 $XYZ=1/(3\sqrt3)$，平均同值而球面连续平均为零。三个平方矩均为 $1/3$，其余一次及二次交叉矩也由符号枚举为零，故二次精确而三次失败。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+由 $\varphi^2=\varphi+1$，得 $\varphi^4=(\varphi+1)^2=3\varphi+2$。于是 $5(1+\varphi^4)=5(3\varphi+3)=15\varphi+15$；而 $3(1+\varphi^2)^2=3(\varphi+2)^2=3(5\varphi+5)=15\varphi+15$，确相等。因此二十面体纯第四矩 $(1+\varphi^4)/[3(1+\varphi^2)^2]=1/5$。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+十四点等权等价于混合比例 $6/14=3/7$ 与 $8/14=4/7$。纯第四矩为 $(3/7)(1/3)+(4/7)(1/9)=1/7+4/63=13/63$，不等于 $1/5$（差 $2/315$）。故该等权并集甚至不达到四次，更非五次设计。这说明权重选择不能仅依据两集合节点数量。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+$t=7$ 时取 $s=3$，反足规则由 (41.5) 至少需 $(3+1)(3+2)=20$ 个不同节点。若不要求反足，(40.8) 给至少 $(3+1)^2=16$ 个节点。这两条都是必要条件，而不是节点数最优的存在性结论。
+
+</div>

@@ -1900,3 +1900,91 @@ $$
 **35.5** 若第一块概率为 $p$，固定点集为 $\{(0,x_2):x_2\in\mathbb R\}$，加权距离平方为 $x_1^2/p$。第一块一旦被抽到，该距离变零；否则仍保持原值，故其期望是 $(1-p)^k(x_1^0)^2/p$。第二坐标的残差总为零，始终保持初始值；这与收敛到固定点集完全相符。
 
 </div>
+
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$y_k-z=(x_k-z)+\alpha\Delta_k$，平方展开给 $a_k+2\alpha\langle x_k-z,\Delta_k\rangle+\alpha^2\|\Delta_k\|^2$。又 $\|x_{k-1}-z\|^2=\|(x_k-z)-\Delta_k\|^2=a_k-2\langle x_k-z,\Delta_k\rangle+\|\Delta_k\|^2$，所以 $2\langle x_k-z,\Delta_k\rangle=a_k-a_{k-1}+\|\Delta_k\|^2$。代回即为 $(1+\alpha)a_k-\alpha a_{k-1}+\alpha(1+\alpha)\|\Delta_k\|^2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\alpha=0$ 时 $\mathcal E_k(z)=\|x_k-z\|^2$，迭代为 $x_{k+1}=Tx_k$（若 $T$ 是预解就是普通近端点）。(36.8) 简化为
+$$
+ \|x_{k+1}-z\|^2+\|x_{k+1}-x_k\|^2\le\|x_k-z\|^2 ,
+$$
+而 (36.11) 简化为 $\min_{0\le k<N}\|x_k-x_{k+1}\|\le\|x_0-z\|/\sqrt N$，即标准牢固非扩张的 Fejér 位移预算。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$\alpha=1/4$ 时 $(1-\alpha)/(1-3\alpha)=(3/4)/(1/4)=3$，故总相邻位移平方和不超过 $3\cdot4=12$。再由 (36.11)，最佳残差不超过 $(1+\alpha)\sqrt{12/N}=(5/2)\sqrt{3/N}$。这是一条对前 $N$ 次中至少一个点的严格证书，不保证最后一点恰达到相同值。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$0\in A(z)$，且 $\eta_{k+1}/\gamma\in A(x_{k+1})$。强单调性给
+$$
+ \mu\|x_{k+1}-z\|^2\le
+     \langle\eta_{k+1}/\gamma,x_{k+1}-z\rangle
+ \le \|\eta_{k+1}\|\|x_{k+1}-z\|/\gamma.
+$$
+若距离为零结论直接成立；否则除以距离即得上界。这个将算子图残差转成解距离的结论真正使用了 $\mu>0$，普通单调性不足以给同样的系数。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+(36.8) 累加并用 $\mathcal E_k\ge0$，得到
+$$
+ \sum_{k\ge0}\|\Delta_{k+1}\|^2
+      \le \mathcal E_0(z)/(1-3\alpha).
+$$
+平方可和并不推出位移本身绝对可和，不能只从这个界推出 Cauchy 性。例如标量数列 $x_k=\sum_{j=1}^k1/j$ 的增量平方和为 $\sum 1/j^2<\infty$，但 $x_k$ 发散。即便要求有界，也可取 $x_k=\sin(\log(k+1))$，其增量绝对值至多 $\log(k+2)-\log(k+1)\le1/(k+1)$，而数列在不同趋无穷的整数子列上接近一和负一，故不收敛。因此本章使用固定点闭合性与能量距离极限的额外论证。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+最小化 $\lambda x^2/2+(x-y)^2/(2\gamma)$ 的一阶条件给 $(1+\gamma\lambda)x=y$，故 $T(y)=y/(1+\gamma\lambda)$、$q=1/(1+\gamma\lambda)$。最优点零，$\alpha=0$ 时 $x_{k+1}=q x_k$，因此 $x_k=q^kx_0$，非零初值的精确渐近根率为 $q$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$s=\sqrt{1-3/4}=1/2$，故 $\alpha_*=(1/2)/(3/2)=1/3$、$r_*=1/2$。最慢特征方程为
+$$
+ \xi^2-(3/4)(4/3)\xi+(3/4)(1/3)=\xi^2-\xi+1/4=(\xi-1/2)^2.
+$$
+不加惯性的最慢根模是 $3/4$，而在该参数下变为 $1/2$。这里即使 $\alpha_*=1/3$ 不满足上一章严格小于 $1/3$ 的充分条件，也能通过精确二次谱验证。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$r=1/2,\alpha=1/3$ 时，特征方程 $\xi^2-(2/3)\xi+1/6=0$ 的判别式 $4/9-2/3=-2/9<0$。两根互为共轭，模为 $\sqrt{1/6}<1/2=r_*$。这一方向仍比最慢方向衰减更快，虽然它的误差可能振荡。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+第一步 $a_1=q[(1+\alpha_*)-\alpha_*]=q$，而重根通解为 $(c_1+c_2k)r_*^k$。由 $a_0=1$ 得 $c_1=1$，由 $a_1=q$ 得 $c_2=q/r_*-1=s=\sqrt{1-q}>0$。因此
+$$
+ a_k=(1+sk)r_*^k .
+$$
+除以 $r_*^k$ 后为 $1+sk$，趋于无穷，证明对这种初值不可能存在统一常数 $C$ 使 $|a_k|\le C r_*^k$。其实渐近根率仍为 $r_*$，因为多项式因子的 $k$ 次方根趋于一。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+$s=\sqrt{0.1}\approx0.31623$，$\alpha_*=(1-s)/(1+s)\approx0.51949$。一般比较条件要求 $0.9(1+2\alpha)<1$，即 $\alpha<1/18\approx0.05556$，显然不允许该参数。但这个条件来自对真实二步误差使用三角不等式，忽略了相减的两项之间可能的相消；对称二次模型有精确标量递推，定理37.2给真正的渐近谱半径 $1-\sqrt{0.1}<1$，因此确实稳定。比较条件的失败只是该保守证明不能认证，而非实际不稳定的证据。
+
+</div>

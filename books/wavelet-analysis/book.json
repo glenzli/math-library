@@ -174,6 +174,16 @@
       "title": "第三十二章　不允许随意挑选系数，而要逐级切分网格时，BV 逼近还能保持最优速度吗"
     },
     {
+      "id": "faber-schauder-expansion-and-holder-regularities",
+      "file": "33_faber_schauder_expansion_and_holder_regularities.md",
+      "title": "第三十三章　从分段常数平均改为折线插值，帐篷系数怎样记录连续函数的正则性"
+    },
+    {
+      "id": "faber-schauder-energy-and-sharp-local-interpolation",
+      "file": "34_faber_schauder_energy_and_sharp_local_interpolation.md",
+      "title": "第三十四章　把帐篷函数求导就回到 Haar：能量正交与任意二进网格的锐误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

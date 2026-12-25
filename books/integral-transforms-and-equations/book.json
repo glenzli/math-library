@@ -199,6 +199,16 @@
       "title": "第三十七章　分数热算子究竟能把 Lp 函数提高到什么空间"
     },
     {
+      "id": "bernstein-widder-via-hausdorff-sampling",
+      "file": "38_bernstein_widder_via_hausdorff_sampling.md",
+      "title": "第三十八章　交替导数的符号如何刻画非负 Laplace 混合：Bernstein–Widder 表示"
+    },
+    {
+      "id": "bernstein-functions-and-exponential-laplace-mixtures",
+      "file": "39_bernstein_functions_and_exponential_laplace_mixtures.md",
+      "title": "第三十九章　导数完全单调的非负函数，为什么能够生成一整族非负 Laplace 混合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

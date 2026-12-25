@@ -1316,3 +1316,95 @@ $$
 习题26.3的核对角块为 $t^2|c|^2/(1+t^2|c|^2)=t^2|c|^2+O(t^4)$，故 $Y_{QQ}/2=|c|^2$。同时 $A=1$、$X_{QP}=\bar c$、$X_{PQ}=c$，故耦合项也是 $|c|^2$。两者之差零。一般支撑维数时，由 (26.2) 构造的矩阵 Schur 补严格等于零；归一化乘共同正标量后仍为零。引理27.1将此恒等式的二阶项提取出来，即 $Y_{QQ}/2=X_{QP}A^{-1}X_{PQ}$。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+两输入同时对角化，故 $H(A,B)=\operatorname{diag}(8/5,9/5)$、$A\#B=\operatorname{diag}(2,3)$、$M(A,B)=\operatorname{diag}(5/2,5)$。逐个坐标有 $8/5<2<5/2$、$9/5<3<5$，于是这里的两差矩阵均严格正定。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$G$ 的第一主子式为八、行列式为 $16-4=12>0$，所以 $G>0$。直接相乘
+$$
+ \begin{pmatrix}8&2\\2&2\end{pmatrix}
+ \begin{pmatrix}1/4&0\\0&1\end{pmatrix}
+ \begin{pmatrix}8&2\\2&2\end{pmatrix}
+ =\begin{pmatrix}20&8\\8&5\end{pmatrix}=B.
+$$
+故 $G=A\#B$。$\det A=4,\det B=100-64=36$，所以 $\sqrt{\det A\det B}=12=\det G$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+因 $A=I$，条件等价于 $X^2\le B$。$X_1^2=B$，所以可行，尽管它有负特征值；$X_2^2=\operatorname{diag}(4,16)$，不满足条件。最大交叉块为 $B^{1/2}=\operatorname{diag}(2,3)$，确有 $X_1\le B^{1/2}$。一般最大元性质说 $X\le G$，不假定交叉块一定正定。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+两对的几何平均均为 $2I$，右端为 $2I$。两个混合输入均为 $(5/2)I$，左端为 $(5/2)I$，故差为 $(1/2)I>0$。说明即使两对输入都是正定且分别交换，联合凹性仍可严格。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+规格化后的两差分别是
+$$
+ f(C)=\tfrac12(I+C)-C^{1/2},\qquad
+ g(C)=C^{1/2}-2C(I+C)^{-1}.
+$$
+二者标量谱函数在 $c>0$ 非负且唯一零点均为 $c=1$，故 $\ker f(C)=\ker g(C)=\ker(C-I)$。原两差是相应规格化差作合同 $A^{1/2}f(C)A^{1/2}$、$A^{1/2}g(C)A^{1/2}$。外侧乘子可逆，因而两核恰为 $A^{-1/2}\ker(C-I)$，也就是题述集合。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$H_t=(3/8+1/32)^{-1}=32/13$。由 (29.4)，$u=(3/8)(32/13)=12/13,\ v=(1/32)(32/13)=1/13$，确实 $u+v=1$。目标值为
+$$
+ \frac{2(12/13)^2}{3/4}+\frac{8(1/13)^2}{1/4}
+ =\frac{384+32}{169}=\frac{32}{13}.
+$$
+唯一性由正定二次增量或定理29.2得出。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+共同对角基中按 $a^{1-t}b^t$ 计算。$G_{1/4}(A,B)=\operatorname{diag}(81^{1/4},16^{3/4})=\operatorname{diag}(3,8)$。交换输入并取 $t'=3/4$ 后，指数仍分别落在原来的两个输入上，结果完全相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$c_{1/2}=\int_0^\infty\lambda^{-1/2}(1+\lambda)^{-1}d\lambda=2\int_0^\infty(1+u^2)^{-1}du=\pi$。在矩阵 $(I,C)$ 处，$H_{\lambda/(1+\lambda)}=(1+\lambda)C(C+\lambda I)^{-1}$。约掉积分权中的 $1+\lambda$，正好得到 (28.1)：
+$$
+ G_{1/2}(I,C)=\pi^{-1}\int_0^\infty
+       \lambda^{-1/2}C(C+\lambda I)^{-1}d\lambda=C^{1/2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$L(A,B)=\operatorname{diag}(3/\log4,4)$；另外三个平均分别为 $\operatorname{diag}(8/5,4)$、$\operatorname{diag}(2,4)$、$\operatorname{diag}(5/2,4)$。第一坐标 $8/5<2<3/\log4<5/2$，第二坐标完全相同，所以每个相邻差均为秩一半正定，但不是严格正定。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+在非对角矩阵单位上，三个平均的标量分别为 $j=(3/4+1/4)/2=1/2$，$k=(1/2)/\log3$，$h=[\tfrac12(4/3+4)]^{-1}=3/8$。由于 $X$ 的两处非零条目都为一，逆配对依次是
+$$
+ \langle X,\mathcal J_\rho^{-1}X\rangle=4,\quad
+ \langle X,\mathcal K_\rho^{-1}X\rangle=4\log3,\quad
+ \langle X,\mathcal H_\rho^{-1}X\rangle=16/3.
+$$
+$4<4\log3<16/3$，与逆序吻合。第一条严格因两谱值不同，后一条也严格在这个方向。
+
+</div>

@@ -39,6 +39,9 @@
 31. [树度量的一阶运输与切口净流](31_tree_wasserstein_distance_and_edge_mass_balance.md)
 32. [树运输重心与中位数兼容性](32_tree_wasserstein_barycenters_and_median_compatibility.md)
 
+33. [第三十三章　一般图上的一阶运输如何化成边净流，为什么总有一棵树承载一个最优解](33_graph_wasserstein_flux_dual_and_forest_support.md)
+34. [第三十四章　两份质量不一样或不值得远距离搬运时，怎样把创建和丢弃纳入同一个运输模型](34_unbalanced_graph_transport_reservoir_and_flat_norm.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -54,3 +57,5 @@
 第二十三章把多米诺配对写成格边增量并从整数高度反推铺法；第二十四章用高度格证明局部翻转的精确最短距离及三点中位铺法。
 
 第二十五章由轮廓有限状态建立矩形多米诺精确转移及窄矩形递推；第二十六章以奇向定向和反交换平方分离证明矩形格图 Pfaffian 的正弦谱乘积，并复核加权与薄矩形公式。
+
+第三十三章证明一般图最短路一阶运输的边净流表示、Lipschitz 势对偶与最优森林支撑，解释最优运输树与最小生成树的区别；第三十四章用虚拟储备顶点严格平衡部分运输，得到局部余量和有界 Lipschitz 势范数及惩罚阈值。

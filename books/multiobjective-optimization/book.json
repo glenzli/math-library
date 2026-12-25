@@ -149,6 +149,16 @@
       "title": "第二十七章　总量不固定时，怎样寻找 Lorenz 有效前沿并用线性规划计算它"
     },
     {
+      "id": "polymatroid-pareto-bases-and-greedy-support",
+      "file": "28_polymatroid_pareto_bases_and_greedy_support.md",
+      "title": "第二十八章　子集上的资源上限具有边际递减时，Pareto 前沿怎样化为贪心基多面体"
+    },
+    {
+      "id": "polymatroid-principal-partition-and-minimum-norm-base",
+      "file": "29_polymatroid_principal_partition_and_minimum_norm_base.md",
+      "title": "第二十九章　子集约束下的最大最小公平，为什么能逐层冻结瓶颈并等于最小范数基"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

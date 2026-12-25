@@ -35,6 +35,9 @@
 25. [第二十五章　周期函数的梯形求积为何可能有指数级精度，但仍需要解析性证书](25_periodic_analytic_trapezoidal_and_alias_certificates.md)
 26. [第二十六章　普通区间没有周期接缝，怎样仍然利用复解析性认证快速求积](26_bernstein_ellipse_clenshaw_curtis_error_bounds.md)
 
+27. [第二十七章　近似 Cholesky 因子已经有了，怎样认证正定性和对数行列式的误差](27_positive_logdet_factor_residual_trace_certificates.md)
+28. [第二十八章　对大正定矩阵只改变几个方向时，怎样把行列式与正定性证书缩到小矩阵](28_low_rank_logdet_updates_and_small_matrix_certificates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -54,3 +57,5 @@
 第二十一章验证带参数的整根解管与切线预测误差；第二十二章以重叠根证据接起分支，并通过增广坐标跨过参数折点。
 
 第二十五章由周期 Fourier 混叠、复解析条带及 Poisson 核明确样例推导指数求积证书，区分采样一致与先验范数验证；第二十六章由 Bernstein 椭圆、离散余弦正交及 Clenshaw–Curtis 正权证明普通区间的解析余项和读数舍入包围。
+
+第二十七章用归一化三角因子残差认证正定性与对数行列式，借迹及 Frobenius 平方建立两侧界和三阶余量；第二十八章将正负低秩更新化为小矩阵的正定与对数行列式证书，并用真实方程残差围界所需 Gram 项。

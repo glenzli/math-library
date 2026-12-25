@@ -45,6 +45,9 @@
 34. [第三十四章　把平滑增益变成空间中的核，为什么四阶平滑反而可能产生负值](34_periodic_smoothing_equivalent_kernels_and_sign.md)
 35. [第三十五章　降噪究竟该选多宽的平滑核，怎样由函数光滑性决定误差速度](35_periodic_smoothing_white_noise_risk_and_sobolev_rates.md)
 
+36. [第三十六章　B 样条不求插值方程，只取局部函数值，怎样自动重现直线并计算误差](36_marsden_identity_and_schoenberg_variance.md)
+37. [第三十七章　消去 Greville 采样的二次偏差，能否得到不依赖网格均匀性的三阶局部误差](37_local_quasi_interpolation_and_quadratic_reproduction.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -72,3 +75,5 @@
 第三十章由 Cardinal 卷积和差分恒等式区分系数平方惩罚、导数积分及边界；第三十一章用周期配点与差分的共同 Fourier 基求精确拟合增益、零模及固定空间频率的惩罚尺度。
 
 第三十四章由周期 Sobolev 平滑的 Fourier 乘子推导一阶与二阶惩罚的显式空间核、周期化及正负性；第三十五章在白噪声坐标模型中证明积分平方风险、带宽选择、偏差饱和与有限频率块的同阶估计下界。
+
+第三十六章从严格递增结点的 B 样条递推证明 Marsden 恒等式，构造 Greville 正采样 Schoenberg 算子及精确局部方差；第三十七章用局部二阶导数和仅三点函数值的差商分别构造二次重现拟插值，证明不依赖间距比的稳定常数、三阶误差和正权重二次精确性的限制。

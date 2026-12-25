@@ -51,6 +51,9 @@
 36. [第三十六章　每一层都是平滑高斯，为什么分数热核的中心仍可能无穷大](36_inverse_clock_small_times_and_fractional_heat_singularities.md)
 37. [第三十七章　分数热算子究竟能把 Lp 函数提高到什么空间](37_fractional_heat_lp_smoothing_and_endpoint_limits.md)
 
+38. [第三十八章　交替导数的符号如何刻画非负 Laplace 混合：Bernstein–Widder 表示](38_bernstein_widder_via_hausdorff_sampling.md)
+39. [第三十九章　导数完全单调的非负函数，为什么能够生成一整族非负 Laplace 混合](39_bernstein_functions_and_exponential_laplace_mixtures.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -86,3 +89,5 @@
 第三十四章构造逆稳定时钟并推导其概率变换；第三十五章用该时钟混合普通热核，核对分数扩散的守恒、尺度和非半群性。
 
 第三十六章从稳定正跳的小运行时间跨越概率求逆时钟的精确负矩和分数热核的维数相关中心奇性；第三十七章区分核可积性、亚临界 Young 估计、临界弱型与内部强型及不可逾越的强范数端点。
+
+第三十八章由交替差分与 Hausdorff 抽样构造完全单调函数的 Bernstein–Widder 唯一非负 Laplace 表示，借指数倾斜推广到无限质量；第三十九章积分导数表示建立 Bernstein 函数三元组刻画，用正卷积级数与紧化证明指数完全单调、表示测度卷积恒等及反向判据。

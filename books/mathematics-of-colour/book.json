@@ -149,6 +149,16 @@
       "title": "第二十七章　只测反射率的总和时，为什么最难恢复的颜色未必在中间记录处"
     },
     {
+      "id": "discrete-colour-zonotope-chambers-and-face-counts",
+      "file": "28_discrete_colour_zonotope_chambers_and_face_counts.md",
+      "title": "第二十八章　有限波段产生的三维物体色立体，为什么只有二次多的外部顶点"
+    },
+    {
+      "id": "colour-zonotope-surface-projection-and-volume-sensitivity",
+      "file": "29_colour_zonotope_surface_projection_and_volume_sensitivity.md",
+      "title": "第二十九章　有限色立体的表面积、方向投影及体积灵敏度，为什么能从每对或每组三个向量直接得到"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

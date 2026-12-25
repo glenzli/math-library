@@ -169,6 +169,16 @@
       "title": "第三十一章　逐坐标归一不能同时收敛时，怎样仍构造全部独立的幂律模态"
     },
     {
+      "id": "gamma-function-recursion-and-log-convex-uniqueness",
+      "file": "32_gamma_function_recursion_and_log_convex_uniqueness.md",
+      "title": "第三十二章　阶乘的递推关系若推广到连续自变量，怎样用对数凸性选出唯一的函数"
+    },
+    {
+      "id": "gamma-ratio-log-derivative-and-recurrence-bounds",
+      "file": "33_gamma_ratio_log_derivative_and_recurrence_bounds.md",
+      "title": "第三十三章　不用先知道 Stirling 公式，怎样从 Gamma 递推得到比值界、对数导数和细修正"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -189,6 +189,16 @@
       "title": "第三十五章　随机分块每一步省了工作，怎样选概率才不让某一块拖慢"
     },
     {
+      "id": "inertial-resolvent-lyapunov-and-residual-convergence",
+      "file": "36_inertial_resolvent_lyapunov_and_residual_convergence.md",
+      "title": "第三十六章　在近端更新前先沿旧速度走一小步，怎样证明惯性不会破坏收敛"
+    },
+    {
+      "id": "quadratic-inertial-proximal-spectral-optimality",
+      "file": "37_quadratic_inertial_proximal_spectral_optimality.md",
+      "title": "第三十七章　在强凸二次问题中，惯性近端参数怎样由谱精确选定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

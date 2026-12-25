@@ -149,6 +149,16 @@
       "title": "第二十七章　扫过能隙再扫回来，为什么两个概率不能直接相乘"
     },
     {
+      "id": "uniform-gap-adiabatic-transport-and-commutator-bound",
+      "file": "28_uniform_gap_adiabatic_transport_and_commutator_bound.md",
+      "title": "第二十八章　如果一簇特征空间始终有统一谱隙，缓慢演化的误差怎样由交换子严格控制"
+    },
+    {
+      "id": "projection-parallel-transport-and-geometric-holonomy",
+      "file": "29_projection_parallel_transport_and_geometric_holonomy.md",
+      "title": "第二十九章　特征空间转一圈回到原处，为什么里面的向量却可能没有回到原相位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -35,6 +35,9 @@
 26. [第二十六章　知道返回矩阵算得多准，怎样认证落在单位圆内外的乘子个数](26_contour_multiplier_counts_and_singular_value_certificates.md)
 27. [第二十七章　已经核准谱簇的重数，怎样认证稳定与不稳定子空间的位置](27_riesz_projector_residual_and_invariant_subspace_bounds.md)
 
+28. [第二十八章　对称矩阵的单重特征值沿参数移动时，怎样直接读出速度与曲率](28_simple_symmetric_eigenvalue_derivatives_and_curvature.md)
+29. [第二十九章　多个特征值在参数起点重合时，如何先看重空间内的分裂再计算二阶耦合](29_degenerate_symmetric_eigenspace_first_second_order_splitting.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -52,3 +55,5 @@
 第二十四章以带 Jacobian 包围的二次型判断平衡点局部稳定；第二十五章用变分方程残差、离散 Lyapunov 余量和相位区分验证返回映射的乘子。
 
 第二十六章利用连续轮廓最小奇异值、有限角度采样及矩阵同伦认证非正规返回矩阵的代数乘子计数；第二十七章构造 Riesz 投影，以残差和轮廓逆界控制整个广义谱簇的不变空间间隙与沿参数的投影变化。
+
+第二十八章从归一特征方程及正交补逆求实对称单重特征对的一阶导数、二阶曲率与谱隙证书；第二十九章以正交共轭消去孤立重空间的首阶外部块，并在首阶仍简并时得到有效二阶矩阵、谱簇分裂以及外部泄漏界。

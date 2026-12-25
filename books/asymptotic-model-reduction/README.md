@@ -34,6 +34,9 @@
 26. [第二十六章　扫过一个窄能隙，原来的两态振幅会留下多少](26_two_level_avoided_crossing_and_weber_scattering.md)
 27. [第二十七章　扫过能隙再扫回来，为什么两个概率不能直接相乘](27_coherent_double_pass_phase_and_finite_window_bounds.md)
 
+28. [第二十八章　如果一簇特征空间始终有统一谱隙，缓慢演化的误差怎样由交换子严格控制](28_uniform_gap_adiabatic_transport_and_commutator_bound.md)
+29. [第二十九章　特征空间转一圈回到原处，为什么里面的向量却可能没有回到原相位](29_projection_parallel_transport_and_geometric_holonomy.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -49,3 +52,5 @@
 第二十四章在非线性单阱中由作用量读出周期与势参数响应；第二十五章构造冻结轨道修正，证明慢变阱中的长时间绝热不变量界。
 
 第二十六章由 Weber 联结完整求两态线性避免交叉的复散射振幅；第二十七章计算反向双通过的相干干涉、随机相位及有限窗误差。
+
+第二十八章在有限维统一谱隙及单一可简并特征值簇下构造投影交换子输运与严格 O(ε) 误差界；第二十九章从内禀平行条件推导标架连接与规范变化，计算闭环秩一几何相位并说明多秩返回矩阵。

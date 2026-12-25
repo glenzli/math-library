@@ -169,6 +169,16 @@
       "title": "第三十一章　任意 Gaussian 尺度下，方格为什么是鞍点而三角格是局部极小"
     },
     {
+      "id": "finite-torus-grids-smith-counts-and-burnside",
+      "file": "32_finite_torus_grids_smith_counts_and_burnside.md",
+      "title": "第三十二章　把原胞分成有限的分数网格，怎样准确数出不同的对称轨道"
+    },
+    {
+      "id": "stabilizer-inversion-and-square-dihedral-grid-orbits",
+      "file": "33_stabilizer_inversion_and_square_dihedral_grid_orbits.md",
+      "title": "第三十三章　不只数对称不等价位置，怎样按稳定子和轨道大小把有限网格拆开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

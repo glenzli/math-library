@@ -149,6 +149,16 @@
       "title": "第二十七章　散度预算很小时，为什么先看见方差，下一阶才区分散度和偏斜"
     },
     {
+      "id": "compact-generalized-moment-duality-and-atomic-extremizers",
+      "file": "28_compact_generalized_moment_duality_and_atomic_extremizers.md",
+      "title": "第二十八章　当只知道若干连续矩时，最坏期望能否总由有限原子分布和一张函数上界证明"
+    },
+    {
+      "id": "interval-third-moment-bounds-and-psd-certificates",
+      "file": "29_interval_third_moment_bounds_and_psd_certificates.md",
+      "title": "第二十九章　只知道区间随机量的前两个矩，第三个矩最多和最少可以是多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

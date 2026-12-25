@@ -39,6 +39,9 @@
 30. [第三十章　每一步的矩阵余项很小，为什么逐模态除去主幂次后仍可能变大](30_harmonic_step_systems_weighted_product_stability.md)
 31. [第三十一章　逐坐标归一不能同时收敛时，怎样仍构造全部独立的幂律模态](31_summable_remainders_and_asymptotic_modal_bases.md)
 
+32. [第三十二章　阶乘的递推关系若推广到连续自变量，怎样用对数凸性选出唯一的函数](32_gamma_function_recursion_and_log_convex_uniqueness.md)
+33. [第三十三章　不用先知道 Stirling 公式，怎样从 Gamma 递推得到比值界、对数导数和细修正](33_gamma_ratio_log_derivative_and_recurrence_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -60,3 +63,5 @@
 第二十六章以基本轨道区间拼接 Abel 坐标和实参数迭代，区分不同迭代根；第二十七章以归一化轨道及统一导数乘积证明吸引固定点的规范 Schröder 共轭。
 
 第三十章证明实对角主矩阵的加权可和余项乘积收敛与谱差阈值，给出普通可和却逐坐标归一发散的反例；第三十一章以相对指数的前向和、反向尾和及有界序列收缩构造所有渐近幂律基解，无需加权可和条件。
+
+第三十二章从 Euler 积分、对数凸割线夹逼证明 Bohr–Mollerup 阶乘递推唯一性，并导出独立乘积极限；第三十三章以分数步长凸性、对数乘积导数一致收敛及带符号梯形误差求 Gamma 比值的严格界和一次相对修正。

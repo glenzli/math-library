@@ -1816,3 +1816,76 @@ $$
 长度为 $b$ 的每一整块观察窗，无论初始层都恰含一个基底时刻；余下 $r$ 个观测时刻恰覆盖 $r$ 种随机初相位。因此 $B_N=q+Y$，其中 $\mathbb P(Y=1)=r/b$、$\mathbb P(Y=0)=1-r/b$。均值 $q+r/b=N/b$，方差 $(r/b)(1-r/b)\le1/4$。虽然该例计数波动有界，但基底协方差在 $b$ 的倍数上始终是 $(b-1)/b^2$，其余时差为 $-1/b^2$，所以不绝对可和，不能用定理36.4的绝对和推导。此处必须利用相位计数的直接结构。
 
 </div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\alpha\approx0.4142$，$\lfloor k\alpha\rfloor$ 对 $k=0,\ldots,5$ 依次为 $0,0,0,1,1,2$。逐项差得到 $s_0,\ldots,s_4=0,0,1,0,1$，一的个数二，等于 $\lfloor5\alpha\rfloor=2$。因 $5\alpha$ 在二与三之间，该计数也符合 (37.4)。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$10\alpha=5(\sqrt5-1)$ 介于六、七之间，故由 (37.4)，长度十的块中一的个数只能为六或七。两个块的差至多一。实际上两种可能都出现，因为分数部分落在使取整结果分别为六与七的两个正长度区间，而无理轨道稠密。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+当 $1/2<\alpha<1$，$\{-\alpha\}=1-\alpha$、$\{-2\alpha\}=2-2\alpha$，且 $0<1-\alpha<2-2\alpha<1$。在 $[0,1-\alpha)$，两个前缀和 $(S_1,S_2)=(0,1)$，词 $01$；在 $[1-\alpha,2-2\alpha)$，前缀和 $(1,1)$，词 $10$；在 $[2-2\alpha,1)$，前缀和 $(1,2)$，词 $11$。半开端点会采用其右侧词，恰有三种；$00$ 不可能出现。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+若从某时刻 $j_0$ 起周期为 $p$，每个完整周期中的一数为整数 $m$。从 $j_0$ 开始截取 $Np$ 位，平均一数为 $Nm/(Np)=m/p$。但由 (37.5)，该平均与 $\alpha$ 的差小于 $1/(Np)$。令 $N\to\infty$，必须 $\alpha=m/p$，与无理性矛盾。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+由 $p(n)=n+1$，长度二十、一百的词数为二十一、一百零一；完整二元移位相应为 $2^{20}$、$2^{100}$。因此前者 $(\log p(n))/n=\log(n+1)/n\to0$，而完整二元移位为 $\log(2^n)/n=\log2$，分别为所述拓扑熵。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+公比 $q=e^{2\pi\mathrm i\alpha}$，所以平均为
+$$
+ e^{2\pi\mathrm i x}\frac{1-q^N}{N(1-q)},
+$$
+其绝对值不超过 $2/[N|1-q|]$，与 $x$ 无关。对不同非零整数 $\ell$，分母是 $|1-e^{2\pi\mathrm i\ell\alpha}|$；由无理旋转的稠密性，这些分母可任意接近零，所以不能给全部 $\ell$ 一个严格正的统一下界。定理38.1首先处理有限三角多项式，再作连续逼近，正好避开这一问题。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+在 $[0,1-2\alpha)$ 编码词为 $00$，频率 $1-2\alpha$；在 $[1-2\alpha,1-\alpha)$ 为 $01$，频率 $\alpha$；在 $[1-\alpha,1)$ 为 $10$，频率 $\alpha$。三项相加 $1-2\alpha+\alpha+\alpha=1$。这由定理38.3同时适用于整个符号轨道闭包。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+长度二中首位为一的唯一允许词为 $10$，其频率 $\alpha$。由圆柱 $[1]$ 是允许首位为一的二位圆柱的不交并，此处 $[1]=[10]$，故 $\mu_\alpha([1])=\alpha$，与编码区间 $[1-\alpha,1)$ 的长度一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+此时 $d_1=\alpha$，且 $1-\alpha>\alpha$，所以 (38.6) 的两项分别为零、零，交长零。因此 $C(1)=-\alpha^2$。也可由“11” 禁现得 $F(s)F(\sigma s)=0$，两个符号均值 $\alpha$，协方差恰为 $0-\alpha^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+由一致误差条件，对每个 $s$，
+$$
+ \frac1N\sum_{j=0}^{N-1}\mathbf1_{[w]}(\sigma^j s)>\ell-\ell/2=\ell/2>0.
+$$
+于是访问次数严格大于 $N\ell/2$，因为次数为整数，至少 $\lfloor N\ell/2\rfloor+1$ 次，故至少有一次进入该圆柱。整个结论对初始序列统一成立。
+
+</div>

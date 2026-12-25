@@ -189,6 +189,16 @@
       "title": "第三十五章　降噪究竟该选多宽的平滑核，怎样由函数光滑性决定误差速度"
     },
     {
+      "id": "marsden-identity-and-schoenberg-variance",
+      "file": "36_marsden_identity_and_schoenberg_variance.md",
+      "title": "第三十六章　B 样条不求插值方程，只取局部函数值，怎样自动重现直线并计算误差"
+    },
+    {
+      "id": "local-quasi-interpolation-and-quadratic-reproduction",
+      "file": "37_local_quasi_interpolation_and_quadratic_reproduction.md",
+      "title": "第三十七章　消去 Greville 采样的二次偏差，能否得到不依赖网格均匀性的三阶局部误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

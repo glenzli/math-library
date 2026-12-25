@@ -1695,3 +1695,104 @@ $$
 第二矩阵的左下角无界。这说明按每个基解的主因子整体归一，比按行坐标分别归一的要求弱，且可在后一种方法失败时仍成立。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+例如 $\widetilde F(x)=e^{\sin(2\pi x)}\Gamma(x)$。指数因子正、光滑且一周期，在一处取一，因此 $\widetilde F(x+1)=x\widetilde F(x)$ 且 $\widetilde F(1)=1$。例如 $x=1/4$ 时因子为 $e\ne1$，故它不是 Gamma 函数。由定理32.2的唯一性，此非 Gamma 的正解必不具有全正半轴对数凸性。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$n=3,x=1/2$ 时 $\prod_{j=0}^2(x+j)=(1/2)(3/2)(5/2)=15/8$，故
+$$
+ \frac{16\sqrt2}{15}\le F(1/2)\le\frac{16\sqrt3}{15}.
+$$
+上界与下界的比为 $\sqrt{3/2}$；一般 $n$ 的比为 $\sqrt{n/(n-1)}\to1$。这正是唯一性夹逼在半整数处的具体形式。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$\Gamma(3/2)=\frac12\sqrt\pi$，$\Gamma(5/2)=\frac32\Gamma(3/2)=\frac34\sqrt\pi$，$\Gamma(7/2)=\frac52\Gamma(5/2)=\frac{15}8\sqrt\pi$。公式 (32.6) 在 $n=1,2,3$ 时依次给 $2!/4=1/2$、$4!/(16\cdot2!)=3/4$、$6!/(64\cdot3!)=15/8$，一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+当 $x=2$，分母 $2\cdot3\cdots(n+2)=(n+2)!$。乘积式为 $n!n^2/(n+2)!=n^2/[(n+1)(n+2)]$，趋一，即 $\Gamma(2)=1!=1$，与递推吻合。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+积分被积函数可写为 $(t^{x-1}e^{-t})^{1-\theta}(t^{y-1}e^{-t})^\theta$。对 $0<\theta<1$ 用共轭 Hölder 指数 $1/(1-\theta)$ 与 $1/\theta$，得到
+$$
+ \Gamma((1-\theta)x+\theta y)
+ \le \Gamma(x)^{1-\theta}\Gamma(y)^\theta.
+$$
+若 $x\ne y$，两正被积函数的比值为 $t^{x-y}$，不可能在正半轴几乎处处为一个常数，故 Hölder 的等号条件不成立，不等式严格。$\theta=0$ 或一时显然等号。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+在 (33.1) 取 $h=1/2$ 得
+$$
+ \frac{x}{\sqrt{x+1/2}}<
+    \frac{\Gamma(x+1/2)}{\Gamma(x)}<\sqrt{x}.
+$$
+同除以 $\sqrt x$，下界为 $(1+1/(2x))^{-1/2}\to1$，上界为一，夹逼得比值 $\sim\sqrt x$。不需预先使用半整数公式或 Stirling 公式。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由 $\Psi(x+1)-\Psi(x)=1/x$，
+$$
+ \Psi(2)=1-\gamma_{\rm E},\quad
+ \Psi(3)=\tfrac32-\gamma_{\rm E},\quad
+ \Psi(4)=\tfrac{11}6-\gamma_{\rm E}.
+$$
+这与 $\Psi(n)=H_{n-1}-\gamma_{\rm E}$ 的整数形式一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$x=10$ 时 $1/(2x)=1/20$、$1/(8x^2)=1/800$，所以
+$$
+ \log10-\frac1{20}-\frac1{800}
+       \le\Psi(10)\le\log10-\frac1{20}.
+$$
+宽度恰为 $1/800=0.00125$。它不仅有显式误差界，而且指出真实值不超过带一次修正的上端。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+由两次递推，$\Gamma(x)=(x-1)(x-2)\Gamma(x-2)$，所以
+$$
+ \frac{\Gamma(x-2)}{\Gamma(x)}
+ =\frac1{(x-1)(x-2)}
+ =x^{-2}[1+3/x+O(x^{-2})].
+$$
+公式 (33.7) 在 $a=-2$ 时确有 $a(a-1)/2=3$，完全吻合。这也验证有向积分传递实负步长的符号。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+尾和为 $\sum_{j=N}^\infty(x+j)^{-2}$。递减函数的区间积分比较给
+$$
+ \frac1{x+N}\le\sum_{j=N}^\infty\frac1{(x+j)^2}
+ \le\frac1{(x+N)^2}+\frac1{x+N}.
+$$
+选整数 $N\ge1$ 足够大，使右侧不超过 $\epsilon$ 即可。一个简单的充分条件是 $x+N\ge\max(1,2/\epsilon)$，此时右侧至多 $2/(x+N)\le\epsilon$。这给可预先确定截断长度的严格尾证书。
+
+</div>

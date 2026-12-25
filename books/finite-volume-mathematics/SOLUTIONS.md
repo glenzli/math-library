@@ -1303,3 +1303,87 @@ $$
 最后的耗散项由 (26.4) 非负。在 $n=0,\ldots,K-1$ 上相加，方差望远镜相消，保留 $\frac12\sum_{n<K}\|u^{n+1}-u^n\|_M^2\le\mathcal V(u^0)$。令 $K\to\infty$ 得所述不等式。证明每步只要求 $\tau_n>0$，无固定步长要求。
 
 </div>
+
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\lambda=c/(pq)=4$，故 $a(t)=1/2+(1/4)e^{-4t}$。由 (27.6) 最优统一熵常数为 $8$，所以
+$$
+ H(a(t))\le e^{-8t}\left(\frac34\log\frac32+\frac14\log\frac12\right).
+$$
+锐的是指数八对所有初态的统一保证，不是说该固定初态在所有时间都恰取等。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$J(a)=-p\log(a/p)-q\log((1-a)/q)$。由 $\log r\le r-1$，
+$$
+ J(a)\ge-p(a/p-1)-q((1-a)/q-1)=0.
+$$
+严格凹对数的此不等式只在 $r=1$ 时取等，因此 $J(a)=0$ 当且仅当 $a=p$。由 (27.3) 得 $D=\lambda(H+J)\ge\lambda H$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$\lambda=1/(pq)=16/3$，于是 $2\lambda=32/3$，线性系数为
+$$
+ \frac{\lambda(2p-1)}{3pq}
+ =\frac{(16/3)(-1/2)}{3(3/16)}
+ =-\frac{128}{27}.
+$$
+当 $a=1/4+\delta$ 且 $\delta>0$ 充分小时，负的线性项支配 $O(\delta^2)$，故耗散比值严格小于 $32/3$。这直接显示局部上限并非不对称情况下的全局锐常数。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+由 (27.1)，$\delta(t)=a(t)-p=(a(0)-p)e^{-\lambda t}$。代进 (27.7)，得
+$$
+ H(a(t))=\frac{(a(0)-p)^2}{2pq}e^{-2\lambda t}
+                              +O(e^{-3\lambda t}).
+$$
+因初始偏差非零，领先系数严格正。这表明固定初态的长时间衰减指数是两倍谱隙，而 (27.8) 给的是对任何初态、从任意初始时刻起成立的统一指数，后一要求更强，因而其最大常数可以更小。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+第十四章隐式熵不等式给 $H^{j+1}+hD(a^{j+1})\le H^j$。使用 $D\ge\alpha_*H$（在平衡点两边都为零，其它内部点由定义成立），可得 $(1+h\alpha_*)H^{j+1}\le H^j$。给定对称参数时 $\alpha_*=8$，$h=1/8$，单步因子为 $(1+1)^{-1}=1/2$。这是从熵耗散证书得到的保守隐式界，不必是这个离散格式中所有初值的最优比值。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+设 $M=\sum_i\pi_i f_i$，则 $\sum_i\pi_i(tf_i)\log(tf_i)=t\sum_i\pi_i f_i\log f_i+tM\log t$；减去 $(tM)\log(tM)=tM\log M+tM\log t$，得 $\operatorname{Ent}(tf)=t\operatorname{Ent}(f)$。耗散每条边中的第一差乘 $t$，而对数差 $\log(tf_i)-\log(tf_j)$ 不变，故 $\mathcal D(tf)=t\mathcal D(f)$。固定其它坐标得到的函数切片一般平均值不是一；齐次性允许先归一再乘回平均值，使同一常数适用。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+由于 $f_{ij}=u_iv_j$ 归一，$\log f_{ij}=\log u_i+\log v_j$，故乘积熵恰为 $\operatorname{Ent}_\pi(u)+\operatorname{Ent}_\omega(v)$。固定 $j$，$f_{\cdot j}=v_j u$，其条件熵为 $v_j\operatorname{Ent}_\pi(u)$，按 $\omega$ 平均得第一项；固定 $i$ 的条件熵平均相同地给第二项。因此 (28.5) 的右侧等于左侧。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+第一因子锐常数 $\alpha_1=8\cdot1=8$，第二因子未调速时 $\alpha_2=8\cdot(3/2)=12$。乘生成元速率 $1/3$ 后第二因子变为四。由 (28.8)，乘积锐常数为 $\min(8,4)=4$。最慢因子决定统一常数，不需要再除以两个坐标数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+两个边缘概率均为 $(1/2,1/2)$，所以各自边缘相对熵为零。联合平衡的四个点各概率 $1/4$；两个有质量的点各贡献 $(1/2)\log[(1/2)/(1/4)]=(1/2)\log2$，余两项取零，故联合相对熵为 $\log2>0$。相关结构产生了额外熵，边缘已经平衡并不意味着整个联合分布平衡。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+取 $f(x)=h(x_k)$ 且 $\sum_i\pi_i^{(k)}h_i=1$，则全乘积平均为一且 $\sum_x\Pi(x)f(x)\log f(x)=\sum_i\pi_i^{(k)}h_i\log h_i$（其它坐标概率和为一），故全熵等于该单因子熵。所有非 $k$ 坐标的边上 $f$ 不变，耗散为零；第 $k$ 坐标的耗散乘其它概率权后求和，恰为单因子耗散。因此只对这些函数取耗散熵比，所得下确界为 $\alpha_k$，而乘积的全部函数集合包含它们，故 $\alpha_\Pi\le\alpha_k$。对所有 $k$ 取最小，与正向张量化下界合用即得等号。
+
+</div>

@@ -199,6 +199,16 @@
       "title": "第三十七章　质量按环长的平方倒数缩小，根的位置如何趋于连续圆周上的随机点"
     },
     {
+      "id": "graph-kirchhoff-index-and-cycle-inverse-trace",
+      "file": "38_graph_kirchhoff_index_and_cycle_inverse_trace.md",
+      "title": "第三十八章　周期格点取消常数方向以后，Laplace 逆的迹怎样计算全部点对的电阻距离"
+    },
+    {
+      "id": "periodic-torus-inverse-trace-dimensional-asymptotics",
+      "file": "39_periodic_torus_inverse_trace_dimensional_asymptotics.md",
+      "title": "第三十九章　周期方格的平均点对电阻为什么在二维对数增长，而高维可以收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

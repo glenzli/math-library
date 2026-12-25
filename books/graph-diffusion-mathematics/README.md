@@ -40,6 +40,9 @@
 31. [第三十一章　把单个占据时钟推广到有限点集，为什么仍只需求一个有限维线性系统](31_finite_set_occupation_resolvent_and_transient_capacity.md)
 32. [第三十二章　复返维数里的 Green 值都发散，怎样从有限差中恢复一组点的精确长尾系数](32_recurrent_finite_set_potential_energy_and_survival_asymptotics.md)
 
+33. [第三十三章　从到达某个节点的时间，怎样估计首次走遍所有节点的时间](33_matthews_cover_time_and_permutation_bounds.md)
+34. [第三十四章　用删点 Green 矩阵精确算覆盖时间分布，再看完全图与环图的波动](34_cover_time_inclusion_exclusion_and_exact_cycle_moments.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -65,3 +68,5 @@
 第二十九章求单点热汇的秩一剩余量变换；第三十章用单调密度逆向结论，给出一维、二维剩余质量的不同长尾及常数。
 
 第三十一章推广有限点集占据泛函的矩阵 Laplace 变换，推导暂留软容量的最小二次能量及相互作用；第三十二章分离复返 Green 矩阵公共发散量，由条件正定势差问题得到有限点集长尾的严格正主系数和一维双点例子。
+
+第三十三章以独立目标排列及强 Markov 性建立 Matthews 覆盖时间上下界、调和数因素与电阻比较；第三十四章用删点核容斥求覆盖尾及 Green 矩阵前两阶矩，通过独立新增节点阶段精确计算完全图与环图的均值和方差。

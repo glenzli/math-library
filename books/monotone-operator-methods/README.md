@@ -46,6 +46,9 @@
 34. [每次只更新一个随机块，为什么还能收敛到同一个固定点集合](34_randomized_block_averaged_operators_and_weighted_fejer.md)
 35. [随机分块每一步省了工作，怎样选概率才不让某一块拖慢](35_random_block_error_bounds_and_sampling_rate_balance.md)
 
+36. [第三十六章　在近端更新前先沿旧速度走一小步，怎样证明惯性不会破坏收敛](36_inertial_resolvent_lyapunov_and_residual_convergence.md)
+37. [第三十七章　在强凸二次问题中，惯性近端参数怎样由谱精确选定](37_quadratic_inertial_proximal_spectral_optimality.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -81,3 +84,5 @@
 第三十二章证明两次投影外梯度的Fejér下降、最后点收敛和平均Minty间隙；第三十三章用三点Bregman预算及相对Lipschitz条件得到镜像外梯度的平均间隙与凸凹鞍点函数差的速率。
 
 第三十四章说明随机分块更新在概率加权度量中的条件下降与几乎处处收敛；第三十五章用残差误差界给出均方速率，并精确比较独立线性块的配额。
+
+第三十六章以两时刻距离和旧速度构造惯性牢固非扩张迭代的严格 Lyapunov 预算、有限维强收敛及近端图残差界；第三十七章在对称强凸二次问题中求精确两步谱半径最优惯性、临界重根的多项式因子，并区分一般收缩的保守条件。
