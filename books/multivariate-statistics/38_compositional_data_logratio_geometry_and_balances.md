@@ -47,6 +47,8 @@ $$
 $$
 因为 $H^\top\mathbf1=0$，两式互反；由正交性，$d_A(x,y)=\|z(x)-z(y)\|_2$。若改用 $H'=HO$，其中 $O$ 为正交矩阵，坐标变成 $O^\top z$，距离不变。用 $d$ 个 $\operatorname{clr}$ 坐标直接做协方差分析时，由于其总和恒为零，协方差必有一个零方向；用 $d-1$ 个独立坐标避免了这个必然的约束。
 
+若 $d\ge2$、$n>d-1$，且各观测的等距对数比值坐标独立同服从协方差正定的高斯分布，就可在这些坐标中用普通 Hotelling 检验。因为 $\operatorname{clr}(x)=Hz$，两套样本协方差满足 $S_{\operatorname{clr}}=HS_zH^\top$，且 $S_{\operatorname{clr}}^+=HS_z^{-1}H^\top$。对数比值均值的候选也按 $\mu_{\operatorname{clr}}=H\mu_z$ 转换，所以两套坐标中的统计量相等。保留全部中心化坐标时，这正是[第五章 §5.4](05_hotelling_and_confidence_ellipsoids.md)的支持内检验。
+
 例如 $d=3$ 时可令两列分别为
 $$
  h_1=(1,-1,0)^\top/\sqrt2,\qquad
