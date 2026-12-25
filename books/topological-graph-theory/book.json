@@ -299,6 +299,11 @@
       "file": "57_four_point_metric_canonical_splits_and_rectangular_tight_span.md"
     },
     {
+      "id": "planarity-obstructions-and-certificates",
+      "title": "第五十八章　怎样用细分和小子证明图不可平面",
+      "file": "58_planarity_obstructions_and_certificates.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

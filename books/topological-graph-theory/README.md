@@ -64,6 +64,7 @@
 55. [第五十五章　加性树度量的紧包络与球交 Helly 性：从树枝到四边形的内部](55_tree_metric_tight_span_helly_and_four_cycle_example.md)
 56. [第五十六章　兼容分割与树度量的孤立指数：不用先建树也能读出边长](56_compatible_split_metrics_and_tree_isolation_indices.md)
 57. [第五十七章　任意四点度量的规范分割和矩形紧包络](57_four_point_metric_canonical_splits_and_rectangular_tight_span.md)
+58. [怎样用细分和小子证明图不可平面](58_planarity_obstructions_and_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -71,7 +72,7 @@
 
 各章从所需先修与可检验的例子出发。
 
-第 4 章用面长下界和显式嵌入夹定若干图的可定向亏格；第 5 章用对偶割辨认分离圈。
+第 4 章用面长下界和显式嵌入夹定若干图的可定向亏格。读过第 1、2、4 章后，可直接读第 58 章，检验由细分和图小子给出的非平面证书。第 5 章用对偶割辨认分离圈。
 
 第 6 章把非分离判据变成双层最短路，第 7 章用曲面定向本身作为双层状态。第 8 章计算沿简单圈切开后的边界和亏格，第 9 章用树–余树构造割图与单面配边。第 10、11 章把含重复边界的面盘细分成单纯复形，再研究凸多边形的翻边、Catalan 计数和 Delaunay 剖分。后续可比较一般曲面与内部散点的局部修改。
 
