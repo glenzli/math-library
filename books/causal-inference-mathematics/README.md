@@ -55,6 +55,7 @@
 46. [第四十六章　干预规则来自现有数据，影响函数为什么要多算一项](46_incremental_policy_influence_function_and_cross_fitting.md)
 47. [第四十七章　不必唯一重建隐状态，也可能唯一确定想要的平均值](47_proxy_target_identification_without_full_rank.md)
 48. [第四十八章　弱代理不必处处求逆，关键是平均值用到了哪些方向](48_weak_proxy_singular_directions_and_target_regularization.md)
+49. [第四十九章　新车间只提供设备档案，怎样估计那里的处理效应](49_transport_from_randomized_trial_and_target_covariates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -91,6 +92,8 @@
 第三十五、三十六章明确确定断点的潜在均值连续性识别与局部线性边界偏差方差及联合正态；再建立概率断点的局部服从者效应、共享两跳跃的协方差与弱分母极限/线性对比反演置信集合。
 
 第三十七章以有限协变量模型证明二元倾向平衡充要条件、可辨性及粗化的条件协方差偏差和区间宽度界。第三十八章刻画归一化目标权重唯一性、总变差最坏偏差、有限特征校准与结果残差的增强证书。
+
+[第四十九章](49_transport_from_randomized_trial_and_target_covariates.md)可接在第三十八章后阅读。目标协变量的比例由独立样本提供，源试验的条件效应由随机分配识别。该章说明何时可以把两份数据合在一起估计目标效应，并计算密度比加权与两样本增广量。
 
 第三十九章区分双重差分的反事实趋势和效应，用条件共同趋势识别背景标准化，并给趋势偏差敏感区间。第四十章为交错上线分解批次与日期的正权比较，展示双向固定效应在全部实际效应为正时也能给负系数。
 
