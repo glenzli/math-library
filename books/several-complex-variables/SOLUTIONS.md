@@ -5353,3 +5353,1075 @@ $$
 </div>
 
 [返回第一百二十一章习题](121_griffiths_positivity_and_demailly_skoda_twist.md#习题)
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+**122.1** 对局部光滑截面 $s\in S,q\in Q\simeq S^\perp$，$\langle s,q\rangle=0$。度量相容性使 $0=d\langle s,q\rangle=\langle P_QD_Es,q\rangle+\langle s,P_SD_Eq\rangle$，其中第二项按 Hermitian 约定共轭其形式系数。故 $P_SD_E|_Q=-(P_QD_E|_S)^*=-A^*$。由于 $S$ 为全纯子丛，$D_E^{0,1}=\bar\partial_E$ 保持 $S$ 的光滑截面（在全纯框架下仅对系数作 $\bar\partial$），故 $P_QD_E^{0,1}|_S=0$，这证明 $A$ 为 $(1,0)$ 形式。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+**122.2** 在光滑正交分裂中，$\operatorname{tr}R^E_{i\bar j}$ 等于两个对角块的迹之和。由 (122.2)，两诱导曲率的迹之和还包含 $-\operatorname{tr}_S(A_j^*A_i)+\operatorname{tr}_Q(A_iA_j^*)$。写矩阵元 $(A_i)_{\alpha a}$，这两个迹分别为 $\sum_{a,\alpha}\overline{(A_j)_{\alpha a}}(A_i)_{\alpha a}$ 和 $\sum_{\alpha,a}(A_i)_{\alpha a}\overline{(A_j)_{\alpha a}}$，相等，所以额外两项相消。无需两纤维维数相同。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+**122.3** 局部度量为 $h=1+|z|^{2m}$，曲率 $F_S=-\partial\bar\partial\log h$。令 $t=|z|^2$，径向函数 $u(t)$ 满足 $u_{z\bar z}=u'(t)+tu''(t)$，对 $u=\log(1+t^m)$ 得
+$$
+                F_S=-\frac{m^2|z|^{2m-2}}{(1+|z|^{2m})^2}\,
+                                 dz\wedge d\bar z.
+$$
+$m=1$ 时曲率系数在原点为 $-1$；$m>1$ 时系数为零，所有原点切向量都是零方向。在 $z\ne0$ 始终严格负。这也反映图像映射 $z\mapsto z^m$ 在原点是否一阶变化。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+**122.4** 由第 122.4 节，$R^S=-W^*W$、$R^Q=WW^*$。对 $W=\operatorname{diag}(1,2)$，两矩阵分别为 $\operatorname{diag}(-1,-4)$ 与 $\operatorname{diag}(1,4)$，行列式对偶线丛的曲率系数为 $1+4=5$，无非零纤维零方向。对 $W'=\operatorname{diag}(1,0)$，两矩阵变为 $\operatorname{diag}(-1,0)$、$\operatorname{diag}(1,0)$，二者的核均为第二坐标直线；但行列式线丛系数仍为 $1$，不为零。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+**122.5** 若 $A=0$，则 (122.1) 的两个反向分块均为零，特别地 $D_E^{0,1}$ 保持 $S^\perp$。在商丛取局部全纯框架并作正交提升，其提升的 $\bar\partial_E$ 投影为零，且仍在 $S^\perp$ 中，因而等于零；故得到 $S^\perp$ 的局部全纯框架。反之若正交分裂全纯，则 $D_E^{0,1}$ 两个非对角块都为零；其中从 $Q$ 到 $S$ 的块为 $-A^*$，所以 $A=0$。此时两个曲率恰为环境曲率在相应分量的限制，不再有第二基本形式的平方项。
+
+</div>
+
+[返回第一百二十二章习题](122_hermitian_subbundles_and_quotient_curvature.md#习题)
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+**123.1** 在 $z=0$，$f=(1,0,0)$、$f'=(0,1,0)$，故 (123.4) 为 $(1\cdot1-0)/1=1$。在 $z=1$，$f=(1,1,1)$、$f'=(0,1,2)$，于是 $\|f\|^2=3,\ \|f'\|^2=5,\ |\langle f',f\rangle|^2=9$，曲率系数为 $(15-9)/9=2/3$。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+**123.2** 在标准仿射图中度量势为 $\log(1+|z|^{2m})$，由径向微分有 $R_{z\bar z}=m^2|z|^{2m-2}/(1+|z|^{2m})^2$；另一仿射图给同样形式。$m=1$ 时 $\Phi$ 为恒等射影映射，同时分离点与方向，曲率处处严格正。$m>1$ 时在 $0,\infty$ 不浸入；任意非零有限 $z$ 与 $\zeta z$（$\zeta$ 为非平凡 $m$ 次单位根）具有相同射影像，因而不分离点。其它点局部导数非零，确为浸入点。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+**123.3** 唯一的生成截面 $s$ 处处非零，故 $(x,c)\mapsto cs(x)$ 给平凡线丛到 $L$ 的全纯同构，其逆由局部非零全纯系数之倒数给出。直接以 $s$ 为全局框架，则 $f=1$，(123.2) 给 $\|s\|^2_h=1$，曲率 $i\partial\bar\partial\log1=0$。若使用同一线性系的其它有限生成列表，其系数为常数，所得度量仅乘全局正常数，曲率仍为零。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+**123.4** 在 $X_0\ne0$ 图，度量势为 $u(z)=\log(1+\lambda^2|z|^2+|z|^4)$，因而 $u_{z\bar z}(0)=\lambda^2$。由于归一化 Fubini–Study 势 $\log(1+|z|^2)$ 在原点的曲率系数为 $1$，若整体曲率等于 $2\omega_{\mathrm{FS}}$ 就必须有 $\lambda^2=2$。另一方面若 $\lambda=\sqrt2$，势恰为 $2\log(1+|z|^2)$；曲率在仿射图中等于所求，并由光滑性延拓到整条射影直线。故充要条件为 $\lambda=\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+**123.5** 不能。在所给例子中，仿射映射为 $z\mapsto[1:z^2:z^3]$；若有限 $z,w$ 像相同，则 $z^2=w^2,\ z^3=w^3$。当 $w=0$ 时 $z=0$；否则由 $(z^3/z^2)=(w^3/w^2)$ 得 $z=w$。无穷远像为 $[0:0:1]$，不同于每个有限点的像，所以整个映射单射，线性系分离点。截面无共同零点，但 $z=0$ 处两仿射坐标 $z^2,z^3$ 的导数都为零。由 (123.4)，诱导曲率在该点为零。单射不足以保证浸入，故须另外验证一阶方向分离。
+
+</div>
+
+[返回第一百二十三章习题](123_linear_systems_and_projective_metrics.md#习题)
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+**124.1** 拉回为 $t^2-t^2w+t^3w^3=t^2(1-w+tw^3)$。在这一图中可整除 $t^2$，但在 $w=0,t=0$ 时括号非零，不能在全例外曲线邻域整除 $t^3$。另一图 $y=s,x=sv$ 给 $s^2(v^2-v+s)$，仍被 $s^2$ 整除。因此在整个例外曲线的除子意义下消失阶恰为 $2$；个别点处的括号可能额外消失，并不提高整体除子重数。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+**124.2** 若 $A$ 的零集为空，则紧性给 $A$ 的最小值 $\delta>0$，且 $c\ge-M$（取非负 $M$），选择整数 $m_0$ 使 $m_0\delta>M$ 即可。若零集非空，令 $K=\{c\le0\}$，它是紧集并与 $\{A=0\}$ 不交。若 $K$ 为空，任意正整数即满足结论；若不空，则 $A$ 在 $K$ 上有正最小值 $\delta$，仍选 $m_0\delta>M$。在 $K$ 上有 $mA+c\ge m_0\delta-M>0$，在补集上则 $c>0$ 且 $mA\ge0$。两部分均严格正。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+**124.3** 保留一次项意味着误差从总次数 $2$ 起，即 $r_1=2$；保留二次项则 $r_2=3$。典范丛的例外系数为 $n-1=2$，故正线丛为 $\pi^*(L^{\otimes m}\otimes K_X^{-1})\otimes\mathcal O_Y(-4E_1-5E_2)$。这两个正整数 $4,5$ 在沿各自例外除子的方向上为相应 FS 曲率的倍数。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+**124.4** $u$ 满足的是 $\bar\partial_{M_m}u=g$。用乘积求导法则及 $\bar\partial\tau_D=0$，得 $\bar\partial S=\bar\partial(\pi^*\widetilde\sigma)-\tau_Dg=0$，所以 $S$ 全纯；要求全局 $u$ 全纯反而一般与 $g\ne0$ 矛盾。各 $E_j$ 附近初始截面等于一个全纯多项式截面的拉回，故其 $\bar\partial$ 恒为零，定义的 $g$ 亦恒为零。在此邻域局部全纯框架下 $u$ 的系数满足普通 $\bar\partial u=0$，因而全纯。于是修正项 $\tau_Du$ 的消失阶至少为规定的 $r_j$，而不会影响低阶 Taylor 数据。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+**124.5** $\mathbb P^1$ 的 $\mathcal O(m)$ 全局截面在有限仿射图中对应次数至多 $m$ 的多项式。所求 Taylor 数据相当于规定模 $z^2$ 及模 $(z-1)^3$ 的余数。两多项式互素，由欧几里得算法得到 Bézout 恒等式 $uz^2+v(z-1)^3=1$。若给定两个余数 $A,B$，取 $A v(z-1)^3+Buz^2$ 即满足两余数条件，再模 $z^2(z-1)^3$ 取次数小于 $5$ 的余数，两个条件仍不改变。因此 $m=4$ 足够。数据空间维数为 $2+3=5$，当 $0\le m<4$ 时源空间维数 $m+1<5$，不可能对任意数据满射，所以最小 $m$ 恰为 $4$。
+
+</div>
+
+[返回第一百二十四章习题](124_positive_line_bundles_and_finite_jet_interpolation.md#习题)
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+**125.1** 写 $f_j=s_{p,j}/s_{p,0}$，则 $f_j(z)=z_j+O(|z|^2)$。分别取 $d$ 次幂后，以 $s_{p,0}^d$ 归一化的仿射坐标为 $f_j^d$，当 $d\ge2$，它们在 $p$ 的一阶导数全部为零。使用混合乘积 $(s_{p,0}^d,s_{p,0}^{d-1}s_{p,1},\ldots)$ 后，同样归一化得到的仍是 $f_j$，故在 $p$ 的微分为恒等矩阵，保留浸入性。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+**125.2** 若两个乘积向量代表同一射影点，比较首末分量，$a=0$ 当且仅当 $c=0$。若 $a=c=0$，原射影点均为 $[0:1]$。若 $a,c$ 非零，由前两个分量的比值可得 $b/a=d/c$，即原射影点相同。故不同的原点不会被合并。若只取两端 $(a^m,b^m)$，当 $m>1$ 时选 $[a:b]=[1:1]$、$[c:d]=[1:\zeta]$，其中 $\zeta\ne1,\zeta^m=1$，则原点不同但两端均为 $[1:1]$；这证明中间单项式不能任意省略。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+**125.3** 令 $W=\bigcup_i U_i\times U_i$，它是对角线的开邻域。所有未分离的异点对必须属于紧集 $C=(X\times X)\setminus W$。它们正是 $C$ 与闭集 $(\Phi\times\Phi)^{-1}(\Delta_{\mathbb P^N})$ 的交，其中目标对角线因射影空间 Hausdorff 而闭，所以该异点对集合紧。对其中任一点对选用两点插值给不同截面取值，使对应的 $2$ 阶行列式非零；这个条件在相对开邻域保持成立。这些邻域覆盖紧集，故可以取有限子覆盖。也可以如正文那样直接覆盖整个 $C$，虽然其中可能包含已分离的点对。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+**125.4** 分别取 $N_0=12,N_1=7,N_2=8$。由于 $L^{\otimes3}$ 无基点，任何一个已知无基点幂再乘 $L^{\otimes3}$ 的适当正幂仍无基点。所以对每个 $m\ge12$，可按剩余类写成 $m=N_r+3\ell$，其中 $\ell\ge0$；于是均无基点。再利用 $L^{\otimes3}$ 给嵌入以及第 125.4 节乘积准则，所有 $m\ge15$ 的 $L^{\otimes m}=L^{\otimes3}\otimes L^{\otimes(m-3)}$ 均具有嵌入线性系。因此 $15$ 是一个保证阈值；不声称最小。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+**125.5** 射影空间的 $\mathcal O(1)$ 标准度量曲率为 Fubini–Study 形式，故其拉回曲率为 $\iota^*\omega_{\mathrm{FS}}$。对任何非零切向量 $v$，因为 $\iota$ 浸入，$d\iota(v)\ne0$，Fubini–Study 的严格正性给拉回曲率严格正。原齐次坐标截面拉回形成无基点线性系且其映射就是 $\iota$。对正整数 $m$，取它们全部次数 $m$ 的乘积，映射就是 $\iota$ 后复合 Veronese 嵌入；后者的单射和浸入已见第 123.4 节，两嵌入复合仍为嵌入。所以任意正幂皆具有所需线性系。
+
+</div>
+
+[返回第一百二十五章习题](125_kodaira_embedding_by_compactness.md#习题)
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+**126.1** 将形式拉回 $\mathbb C^g$，可写作 $\sum_j f_j(z)dz_j$，每个 $f_j$ 全纯。作为从商拉回的形式，它在平移 $z\mapsto z+\lambda$ 下不变，而 $dz_j$ 平移不变，因此 $f_j$ 是格周期函数。它在紧基本平行多面体上有界，所以全空间有界。依次固定其它坐标，在每条坐标复直线上用 Liouville 定理，得到每个 $f_j$ 为常数。反向显然，常系数形式均下降为全纯形式。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+**126.2** 由 (126.1)，$h^{2,1}=\binom32\binom31=9$，$h^{1,1}=3^2=9$，$h^{3,0}=\binom33\binom30=1$。实环面实维为 $6$，故 $b_3=\binom63=20$；Hodge 求和为 $h^{3,0}+h^{2,1}+h^{1,2}+h^{0,3}=1+9+9+1=20$，一致。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+**126.3** 由于系数为整数，坐标二维子环面上的周期均为整数，故是整类。记实基向量为 $e_a=\partial_{x_a}$；$J^*dx_1=-dx_2,\ J^*dx_2=dx_1$，同理 $J^*dx_3=-dx_4,\ J^*dx_4=dx_3$。于是 $J^*\eta=dx_2\wedge dx_4+dx_1\wedge dx_3=\eta$，由 (126.3) 为 $(1,1)$ 型。但 $\eta(e_1,Je_1)=\eta(e_1,e_2)=0$，所以不严格正；实际上 $\eta(e_1+e_4,J(e_1+e_4))=\eta(e_1+e_4,e_2-e_3)=-2$，甚至不半正。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+**126.4** 由第 126.1 节，固定零点的全纯自映射为 $z\mapsto az$，其中 $a\Lambda\subset\Lambda$。代 $1\in\Lambda$ 得 $a=m+in$，$m,n\in\mathbb Z$；反向此种 $a$ 自动使 $ai=-n+im\in\Lambda$，故全部固定零点自映射恰由 Gaussian 整数给出。它是自同构当且仅当格映射有整数逆，矩阵为 $\left(\begin{smallmatrix}m&-n\\n&m\end{smallmatrix}\right)$、行列式为 $m^2+n^2$，故自同构当且仅当 $m^2+n^2=1$，即 $a\in\{1,-1,i,-i\}$。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+**126.5** 对两个因子本身的二维基本环面分别积分得到 $a,b$，其它混合二维坐标环面的周期为零，所以整性充要条件是 $a,b\in\mathbb Z$。在两因子方向分别测试，严格正性必须有 $a>0,b>0$；反之二者皆正时任意非零向量在至少一因子的分量非零，测试为严格正。因为 $\eta_1^2=\eta_2^2=0$ 且二形式楔积交换，$(a\eta_1+b\eta_2)^2=2ab\eta_1\wedge\eta_2$，积分为 $2ab$（复定向下各因子积分为 $1$）。
+
+</div>
+
+[返回第一百二十六章习题](126_complex_tori_flat_hodge_structure_and_periods.md#习题)
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+**127.1** 由 $E(Jv,Jw)=E(v,w)$ 替换 $w$ 为 $Jw$，得 $E(Jv,w)=-E(v,Jw)$。故 $E(w,Jv)=-E(Jv,w)=E(v,Jw)$，实部对称，虚部交错，从而 $H(v,w)=\overline{H(w,v)}$。并有 $H(Jv,w)=E(v,w)+iE(v,Jw)=iH(v,w)$；结合实线性和共轭对称，第一变量复线性、第二变量共轭线性，且 $H(v,v)=E(v,Jv)>0$。反之若 $E=-\operatorname{Im}H$，则 $H(v,Jv)=H(v,iv)=-iH(v,v)$，故 $E(v,Jv)=H(v,v)$，并且 $E(Jv,Jw)=E(v,w)$ 来自 $H(iv,iw)=H(v,w)$。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+**127.2** 公式给 $\chi(m+n\tau)=(-1)^{dmn}$。设 $\lambda=1+2\tau,\mu=3+\tau$，则 $E(\lambda,\mu)=d(1\cdot1-2\cdot3)=-5d$，$\chi(\lambda)=(-1)^{2d}$、$\chi(\mu)=(-1)^{3d}$。右侧 $\chi(\lambda)\chi(\mu)(-1)^{E(\lambda,\mu)}=(-1)^{2d+3d-5d}=1$，左侧 $\chi(4+3\tau)=(-1)^{12d}=1$，相等（负幂的 $-1$ 仍为 $\pm1$）。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+**127.3** 因 $\chi(1)=\chi(i)=1$，$a_1(z)=\exp(\pi dz+\pi d/2)$，$a_i(z)=\exp(-\pi idz+\pi d/2)$。两条顺序的乘积 $a_i(z+1)a_1(z)$ 与 $a_1(z+i)a_i(z)$ 的比为 $\exp(-2\pi id)=1$，所以相等。对任意 $\lambda\in\Lambda$，$|a_\lambda(z)|^2=\exp(2\pi d\operatorname{Re}(z\bar\lambda)+\pi d|\lambda|^2)$。将它乘 $e^{-\pi d|z+\lambda|^2}$，利用 $|z+\lambda|^2=|z|^2+2\operatorname{Re}(z\bar\lambda)+|\lambda|^2$，得到 $e^{-\pi d|z|^2}$，正是 (127.5) 的不变性。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+**127.4** 整矩阵由权 $2,3,5$ 的二阶交错块组成，故行列式 $2^2\cdot3^2\cdot5^2=900$，不是整数单位，非主极化。第一陈形式为 $2\eta_1+3\eta_2+5\eta_3$，立方中只有三种不同二形式都出现的项非零；二形式交换无符号，因此系数为 $3!\cdot2\cdot3\cdot5=180$，而 $\int_T\eta_1\wedge\eta_2\wedge\eta_3=1$。所以顶次交数为 $180$。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+**127.5** 在第 127.1 节的代数步骤中，严格正性只用于推出 $H(v,v)>0$；若原式半正，则同样得到 Hermitian 型且 $H(v,v)\ge0$。半特征 $\chi$ 的构造和群作用检查只使用整数性及交错性，不要求非退化。度量 (127.5) 的指数始终为实数，故是处处严格正的纤维范数，即使 $H$ 退化也不影响线丛度量本身的非退化。曲率计算 (127.6) 仍给原半正形式 $E$。例如两个椭圆环面的乘积上取 $E=\eta_1$（只取第一因子的单位周期形式），它非零、整且半正，沿第二因子切向量测试为零。Kodaira 嵌入的前提是线丛存在严格正曲率；这一度量不提供该前提，更不能由此直接推出所构造线丛的高幂给嵌入。例中的环面本身可借另一严格正形式 $\eta_1+\eta_2$ 证明射影性，二者并不冲突。
+
+</div>
+
+[返回第一百二十七章习题](127_riemann_forms_and_polarized_complex_tori.md#习题)
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+**128.1** 由 $E(e_i,f_j)=\delta_{ij}$，$E(e,f)=1$，$E(x,f)=E(e_2,f_1)=0$，$E(x,e)=E(f_1+2f_2,e_1+e_2)=-3$。故 $x_\perp=x-3f_1=e_2-2f_1+2f_2$。此时 $E(x_\perp,f)=0$，且 $E(x_\perp,e)=2-2=0$，验证了整数正交分解。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+**128.2** $\Omega$ 对称，虚部为 $\operatorname{diag}(1,2)>0$，所以属于 $\mathfrak H_2$，$G=Y^{-1}=\operatorname{diag}(1,1/2)$。按 (128.4) 或直接用标准辛基，$E(e_1+f_2,e_2+f_1)=E(e_1,f_1)+E(f_2,e_2)=1-1=0$，其余两项均为零。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+**128.3** 虽然 $\operatorname{Im}\Omega=I$ 严格正，但实部 $X=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ 不对称，故 $\Omega$ 不满足 (128.3)。此时 $f_1=ie_1,\ f_2=e_1+ie_2$，按 (128.2) 计算 $E(f_1,f_2)=0-e_1^{\mathsf T}e_1=-1$。因此后半周期不是各向同性的，违背 (128.1)，所以在所给标准基下不能成为主极化的归一化周期矩阵。这不排除该格的环面具有其它基或其它极化。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+**128.4** $-(2+i)^{-1}=-(2-i)/5=-2/5+i/5$，虚部 $1/5>0$。原格基 $e,f$ 满足 $E(e,f)=1$，变换为 $e'=f,\ f'=-e$ 后，$E(e',f')=-E(f,e)=E(e,f)=1$，故主极化的基本格交数未改变。这个变换的矩阵行列式为 $1$，确是整数辛基变化。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+**128.5** 对 $\Omega_1,\Omega_2\in\mathfrak H_g$ 和 $0\le t\le1$，凸组合 $\Omega_t=(1-t)\Omega_1+t\Omega_2$ 对称，其虚部满足对每个非零向量 $v$，$v^*(\operatorname{Im}\Omega_t)v=(1-t)v^*(\operatorname{Im}\Omega_1)v+t v^*(\operatorname{Im}\Omega_2)v>0$，故仍属于该空间。$g=4$ 时对称矩阵独立复参数数目为 $4\cdot5/2=10$，实维为 $20$。凸性只说明可用连续路径连接参数，并不说明路径对应同构；同构必须由保持格与极化的复线性映射实现。在固定标记的周期矩阵中，变换格的整数基只有可数种选择，每个给定环面可产生的这种矩阵至多可数，而 $\mathfrak H_4$ 有不可数多个点，因此不能全部同构为一个带主极化环面。
+
+</div>
+
+[返回第一百二十八章习题](128_principal_polarizations_and_siegel_period_matrices.md#习题)
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+**129.1** $\theta(x;i)=\sum_{k\in\mathbb Z}e^{-\pi k^2}e^{2\pi i kx}=1+2\sum_{k\ge1}e^{-\pi k^2}\cos(2\pi kx)$。因为 $\sum_k e^{-\pi k^2}<\infty$，该级数在整个实轴上一致绝对收敛，故可逐项积分。区间 $[0,1]$ 上每个非零整数频率积分为零，常数项积分为 $1$，所以总积分为 $1$。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+**129.2** 代入 Fourier 级数，左侧频率 $k$ 的系数是 $b_k e^{2\pi i k^{\mathsf T}\Omega n}$。右侧原频率 $k+\ell n$ 乘因子 $e^{-2\pi i\ell n^{\mathsf T}z}$ 后成为频率 $k$，系数是 $e^{-\pi i\ell n^{\mathsf T}\Omega n}b_{k+\ell n}$。系数唯一性给 (129.6)。当 $g=1,\ell=2$，偶数类支持 $k\equiv0\pmod2$，前三个按绝对值排序为 $0,2,-2$；奇数类支持 $k\equiv1\pmod2$，可取 $1,-1,3$（也可换第三项为 $-3$）。这些频率的指数系数均非零。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+**129.3** 代入 $\Omega$ 的对角形式，指数拆为各自仅含 $k_1,z_1,\tau_1$ 和 $k_2,z_2,\tau_2$ 的两项之和。由双重级数绝对收敛，可将求和分离为乘积：
+$$
+       \theta((z_1,z_2);\Omega)
+          =\theta(z_1;\tau_1)\theta(z_2;\tau_2).
+$$
+截面基按模 $3$ 的两个坐标分别选剩余类，总共有 $3^2=9$ 种，由 (129.8) 得 $h^0(T,L^{\otimes3})=9$。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+**129.4** 在 $\theta(-z;\Omega)$ 的绝对收敛级数中作 $k\mapsto-k$，二次项 $k^{\mathsf T}\Omega k$ 不变，而线性项符号恢复，故等于 $\theta(z;\Omega)$。对于 (129.7) 同样换指标，原来的 $k\equiv r$ 变成新指标 $-k\equiv-r$，所以 $\theta_{\ell,r}(-z;\Omega)=\theta_{\ell,-r}(z;\Omega)$。当 $r\equiv-r$ 时对应截面函数为偶函数。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+**129.5** 设 $f$ 是非零截面的对应整函数，取 $h=f'/f$。由 (129.5) 得 $h(z+1)=h(z)$、$h(z+\tau)=h(z)-2\pi i\ell$。截面的零点在紧环面上为有限集（局部非零全纯函数的零点离散，且零点集闭），故可取无边界零点的基本平行四边形，以逆时针方向积分。两条斜边积分相消，底边和顶边之和为 $\int_0^1(h(z+t)-h(z+t+\tau))\,dt=2\pi i\ell$，由辩值原理得到恰 $\ell$ 个零点按重数计。在 $\tau=a+ib$ 规范下，(129.3) 等于 $\frac{i}{2b}dz\wedge d\bar z=dx\wedge dy$（格坐标），在环面上的积分为 $1$；$\ell$ 次幂的曲率倍增为 $\ell$ 倍，故 $\int_T c_1(L^{\otimes\ell})=\ell$，与零点计数一致。
+
+</div>
+
+[返回第一百二十九章习题](129_theta_functions_and_line_bundle_sections.md#习题)
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+**130.1** 在覆盖空间上，两平凡丛的张量积的格作用因子是 $\rho(\lambda)\rho(\lambda)^{-1}=1$，所以常数单位张量框架下降为全局全纯非零框架，给 $L_\rho\otimes L_{\rho^{-1}}\simeq\mathcal O_T$。若 $\rho=1$，$L_\rho$ 自身也由常数框架平凡化。反之全纯平凡线丛有非零全纯截面，其对应整函数 $f$ 满足 $f(z+\lambda)=\rho(\lambda)f(z)$，由于 $\rho$ 酉，模有界周期，Liouville 给非零常数，故 $\rho=1$。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+**130.2** 格由 $1,i$ 生成，所以字符平凡当且仅当 $a,b\in\mathbb Z$。由第 130.2 节，这也是存在非零全纯截面的充要条件。正整数 $m$ 次张量幂对应字符 $\rho^m$，在 $1,i$ 上分别为 $e^{2\pi i ma},e^{2\pi i mb}$，所以它平凡当且仅当 $ma,mb\in\mathbb Z$。例如 $a=1/2,b=0$ 时原线丛非平凡，但二次幂平凡。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+**130.3** 由 $z=x+iy$ 得 $dx=(dz+d\bar z)/2$、$dy=(dz-d\bar z)/(2i)$，故 $(dx)^{0,1}=d\bar z/2$、$(dy)^{0,1}=i\,d\bar z/2$。整数实一形式由 $dx,dy$ 生成，其像为 $(\mathbb Z+i\mathbb Z)d\bar z/2$。认 $d\bar z$ 为一维复向量空间的基，(130.2) 给 $\mathbb C/(\tfrac12\mathbb Z+\tfrac i2\mathbb Z)$，通过乘 $2$ 与原平方椭圆环面同构。这里指数正合列取 $\exp(2\pi i\,\cdot)$ 的规范。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+**130.4** 第一陈类的加性给 $c_1(L_1\otimes L_2^{-1})=0$，由 $dd^c$ 引理改度量可使其 Chern 曲率为零。因此比丛唯一写成酉字符线丛 $L_\rho$。二者全纯同构当且仅当比丛全纯平凡，按第 130.2 节当且仅当 $\rho(\lambda)=1$ 对所有 $\lambda\in\Lambda$；实际只需在一个整数格基上检测这些因子即可。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+**130.5** 取 $L$ 的正曲率度量与 $L_\rho$ 的平坦度量，诱导张量度量的曲率为 $F_L+F_{L_\rho}=F_L$，所以严格正。复环面 $K_T$ 平凡且为紧 Kähler 流形，对任意整数 $m>0$，$(L\otimes L_\rho)^{\otimes m}$ 的曲率为原曲率乘 $m$，仍严格正；Kodaira 消失遂给 $H^q(T,(L\otimes L_\rho)^{\otimes m})=0$ 对 $q>0$。由 Kodaira 嵌入定理，它的所有充分高的正幂均有给全纯射影嵌入的有限线性系。不能由此声称单独 $L_\rho$ 有正曲率；它的曲率类本来为零。
+
+</div>
+
+[返回第一百三十章习题](130_flat_line_bundles_and_picard_torus.md#习题)
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+**131.1** 代 $X=0,Y=sI$ 给 $J=\left(\begin{smallmatrix}0&-sI\\s^{-1}I&0\end{smallmatrix}\right)$，两个对角乘积为 $-I$，非对角块为零，故 $J^2=-I$。先求 $EJ=\left(\begin{smallmatrix}s^{-1}B&-sA\\s^{-1}C&sB^{\mathsf T}\end{smallmatrix}\right)$，再左乘 $J^{\mathsf T}$，得 $\left(\begin{smallmatrix}s^{-2}C&B^{\mathsf T}\\-B&s^2A\end{smallmatrix}\right)$。当 $s=1$ 时 (131.2) 给 $A=C$ 及 $B=B^{\mathsf T}$，当 $s=2$ 时给 $A=C/4$。联立 $A=C$ 与 $A=C/4$ 得 $A=C=0$，而 $B$ 对称。
+
+</div>
+
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+**131.2** $E$ 的分块为 $A=C=0,B=I$，(131.3) 成为 $Y^{\mathsf T}=Y$，对该正对角矩阵成立，故 (131.2) 成立，是整数 $(1,1)$ 形式。对实向量 $v=(x,y)$，$Jv=(-Yy,Y^{-1}x)$，所以 $E(v,Jv)=x^{\mathsf T}Y^{-1}x+y^{\mathsf T}Yy$；两个矩阵均正定，对 $(x,y)\ne0$ 严格正。因此该例具有 Riemann 形式，甚至是主极化环面。
+
+</div>
+
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+**131.3** 由于 $B=I$，(131.3) 要求 $Y^{\mathsf T}=Y$，而所给矩阵不对称，故标准 $E$ 不是 $(1,1)$ 型。另一个具体核对是 $J^{\mathsf T}EJ$ 的右上块 $Y^{-\mathsf T}Y$ 等于 $\left(\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}\right)$，不是 $I$。不过射影性只要求存在某个满足正性与整性条件的交错矩阵，并不要求指定的这一矩阵满足条件；其它 $E$ 仍有可能，故这一项失败不能证明非射影。
+
+</div>
+
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+**131.4** 对任一非零整数交错矩阵，清除 (131.2) 分母后至少有一个非零多项式（第 131.2 节），其系数为整数，因为 $E$ 的矩阵为整数，$Y^{-1}$ 的分子为余子式。条目代数无关意味着任何非零有理系数多项式都不能在这些条目处取零值。因此不存在该类型的非零 $E$，由 Riemann 形式判据环面非射影。为证明存在性，考虑所有非零有理系数多项式：它们可数，而每个零集的补为开稠密集。由 Baire 定理，在非空开集 $\mathcal U$ 内它们的交稠密且非空；其中任一参数正满足代数无关条件。
+
+</div>
+
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+**131.5** 设 $\Phi:T\to\mathbb P^N$ 全纯。拉回齐次坐标截面得到 $L=\Phi^*\mathcal O(1)$ 的 $N+1$ 个全纯截面，且无共同零点。由假设 $L$ 的第一陈类为零，因此为某个酉字符线丛。无基点意味着至少有一个非零全局全纯截面，从而字符必平凡。选全局全纯非零框架，所有这些截面都变成紧连通环面上的全纯函数，即常数。于是 $\Phi$ 的齐次坐标为一组不全为零的常数，故 $\Phi$ 恒为常值。
+
+</div>
+
+[返回第一百三十一章习题](131_generic_nonprojective_complex_tori.md#习题)
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+**132.1** 若公共向量的原型别分量为 $v\in T^{1,0}$ 与 $u\in T^{0,1}$，则分别从两个图像得 $v=\mu u$、$u=\bar\mu v$，故 $\|v\|\le\|\mu\|^2\|v\|$。因为 $\|\mu\|<1$，必 $v=u=0$。两图像各复维 $n$，和因此等于全部复化切丛。若 $a\in L_\mu$，则 $J_\mu a=-ia$，其共轭 $\bar a$ 在另一图像中，$J_\mu\bar a=i\bar a=\overline{J_\mu a}$；在另一分量同理。故 $J_\mu$ 与共轭交换，保持实向量子空间，且平方在两个分量上皆为 $-I$，得到实殆复结构。
+
+</div>
+
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+**132.2** 有 $\mu=\varepsilon\bar z_2d\bar z_1\otimes\partial_{z_1}$，所以 $\bar\partial\mu=\varepsilon d\bar z_2\wedge d\bar z_1\otimes\partial_{z_1}=-\varepsilon d\bar z_1\wedge d\bar z_2\otimes\partial_{z_1}$。第二个向量场系数为零，故 $B(\mu)=0$。当 $\varepsilon\ne0$ 时可积方程不成立，假设范数足够小仅保证殆复结构存在，但不能保证可积；若 $\varepsilon=0$，退化为原可积结构。
+
+</div>
+
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+**132.3** $w=z-a\bar z$，共轭为 $\bar w=\bar z-\bar a z$。相加 $w+a\bar w=(1-|a|^2)z$，故逆为 $z=(w+a\bar w)/(1-|a|^2)$。若 $a=u+iv,z=x+iy$，则 $w=((1-u)x-vy)+i(-vx+(1+u)y)$，实矩阵 $\left(\begin{smallmatrix}1-u&-v\\-v&1+u\end{smallmatrix}\right)$ 的行列式为 $1-u^2-v^2=1-|a|^2>0$，与逆存在相符。
+
+</div>
+
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+**132.4** 新格由原来 $1,i$ 的像 $1-a,i-a\bar i=i(1+a)$ 生成，所以新格是 $(1-a)\mathbb Z+i(1+a)\mathbb Z$。两系数的实比例均为正，用非零复线性缩放除以 $1-a$，得到 $\mathbb Z+\tau_a\mathbb Z$，其中 $\tau_a=i(1+a)/(1-a)$，虚部为 $(1+a)/(1-a)>0$。$a=0$ 恢复原平方格。
+
+</div>
+
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+**132.5** 两个向量场系数均全纯，故 $\bar\partial\mu=0$；但
+$$
+        B(\mu)_{\bar1\bar2}
+              =\varepsilon^2[z_2\partial_{z_1},z_1\partial_{z_2}]
+              =\varepsilon^2(z_2\partial_{z_2}-z_1\partial_{z_1}).
+$$
+当 $\varepsilon\ne0$ 时这在任何包含原点的开邻域内都不是恒零函数，故可积方程不能在邻域成立。范数可通过缩小邻域或参数而满足小于 $1$，所以是真正的非可积殆复结构例子，而非图像线性代数失效。
+
+</div>
+
+[返回第一百三十二章习题](132_beltrami_differentials_and_integrability.md#习题)
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+**133.1** 写 $\xi=\sum_a\xi^a\partial_{z_a}$、$\bar\xi=\sum_a\overline{\xi^a}\partial_{\bar z_a}$。坐标向量场交换，因而
+$$
+          [W,\partial_{\bar z_j}]
+              =-\sum_a(\partial_{\bar z_j}\xi^a)\partial_{z_a}
+                    -\sum_a(\partial_{\bar z_j}\overline{\xi^a})\partial_{\bar z_a}.
+$$
+第一和是 $(1,0)$ 分量，第二和是 $(0,1)$ 分量。拉回框架的后一分量改变其到原 $T^{0,1}$ 的投影矩阵为 $I+O(t)$，将框架乘此矩阵的逆以归一化，仍不改变已含 $t$ 的第一分量的一阶系数。故图像系数 $\alpha_{\bar j}=-\sum_a\partial_{\bar z_j}\xi^a\partial_{z_a}$，即 $\alpha=-\bar\partial\xi$。
+
+</div>
+
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+**133.2** $\alpha=\bar\partial\xi$ 自动闭合，因为 $\bar\partial^2=0$。定义 $\gamma_{\bar j}=\tfrac12[\xi,\partial_{\bar z_j}\xi]$。对 $\bar\partial\gamma$ 展开，混合二阶导数相消，剩余
+$$
+ (\bar\partial\gamma)_{\bar j\bar k}
+ =\tfrac12[\partial_{\bar z_j}\xi,\partial_{\bar z_k}\xi]
+      -\tfrac12[\partial_{\bar z_k}\xi,\partial_{\bar z_j}\xi]
+ =B(\alpha)_{\bar j\bar k}.
+$$
+因此取 $\beta=-\gamma$ 得 $\bar\partial\beta=-B(\alpha)$。由全纯换图系数和反全纯一形式系数的性质，$\gamma$ 是全局定义的张量；故这是全局解，不仅仅是局部公式。
+
+</div>
+
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+**133.3** 由于切丛全纯平凡秩 $4$，这两个空间的维数分别为 $4\binom41=16$ 和 $4\binom42=24$。每个一阶类有一个常系数代表，向量场系数之间括号为零，因此实际的障碍映射 $[\alpha]\mapsto[B(\alpha)]$ 在这些方向恒为零，虽然障碍值域本身非零。还可令 $\mu(t)=t\alpha$ 得可积的真实小变形。障碍空间非零只说明可能容纳障碍，不代表具体障碍必须非零。
+
+</div>
+
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+**133.4** 左平移为 $L_{(a,b,c)}(x,y,z)=(a+x,b+y,c+z+ay)$，其微分在坐标基上为 $dL(\partial_x)=\partial_{x'}$、$dL(\partial_y)=\partial_{y'}+a\partial_{z'}$、$dL(\partial_z)=\partial_{z'}$。所以 $X_1$、$X_3$ 分别映为同样的坐标场，而 $dL(X_2)=\partial_{y'}+(a+x)\partial_{z'}=\partial_{y'}+x'\partial_{z'}=X_2$。它们对 $\Gamma$ 左平移不变，故下降。计算得 $[X_1,X_2]=\partial_z=X_3$，$[X_1,X_3]=0$、$[X_2,X_3]=0$，反向由 Lie 括号反对称性决定。
+
+</div>
+
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+**133.5** $\bar\partial\alpha'=0$，因为 $X_1,X_3$ 全纯而两个环面一形式 $\bar\partial$ 闭。二次项为 $d\bar w_1\wedge d\bar w_2\otimes[X_1,X_3]=0$，故二阶障碍类为零，可以直接选 $\beta=0$。原例中 $[X_1,X_2]=X_3\ne0$，且其乘以环面的非零 Dolbeault 顶次反全纯形式后仍给非零上同调类，因此差异真正来自所选向量场的非交换 Lie 括号，而不是一阶闭合性。
+
+</div>
+
+[返回第一百三十三章习题](133_kodaira_spencer_classes_and_second_order_obstructions.md#习题)
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+**134.1** 零次对象 $a$ 是单个 $(1,0)$ 向量场，(134.1) 给 $[a,a]$ 为其普通自 Lie 括号，等于零。一次对象 $a=\sum_jd\bar z_j\otimes a_j$ 的自括号为 $2\sum_{j<k}d\bar z_j\wedge d\bar z_k\otimes[a_j,a_k]$；普通括号反对称及楔积反对称给双重负号，所以不必为零。例如第 133.4 节的 $\alpha=d\bar w_1\otimes X_1+d\bar w_2\otimes X_2$ 满足 $[\alpha,\alpha]=2d\bar w_1\wedge d\bar w_2\otimes X_3\ne0$。
+
+</div>
+
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+**134.2** 所有 $\mu_i$ 次数都是一，故 $[\mu_i,\mu_j]=[\mu_j,\mu_i]$。当 $m=5$，配对指标是 $(1,4),(2,3),(3,2),(4,1)$，因此 $d\mu_5=-[\mu_1,\mu_4]-[\mu_2,\mu_3]$。当 $m=6$，配对为 $(1,5),(2,4),(3,3),(4,2),(5,1)$，故 $d\mu_6=-[\mu_1,\mu_5]-[\mu_2,\mu_4]-\tfrac12[\mu_3,\mu_3]$。对角配对只出现一次，因此保留因子 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+**134.3** 由分次 Leibniz，$d[\mu_1,\mu_2]=[d\mu_1,\mu_2]-[\mu_1,d\mu_2]=\tfrac12[\mu_1,[\mu_1,\mu_1]]$。而分次 Jacobi 给 $2[\mu_1,[\mu_1,\mu_1]]=[[\mu_1,\mu_1],\mu_1]=-[\mu_1,[\mu_1,\mu_1]]$，所以在特征零下三倍该式为零，原式为零。从而第三阶右端为闭形式，无需直接使用 (134.5)。
+
+</div>
+
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+**134.4** $d$ 从次数一映到次数二，$[\mu,\mu]$ 也为次数二；若 $\mathfrak g^2=0$，两项都为零，任何形式级数都满足 Maurer–Cartan 方程。对于真实光滑的 $\mu$，若图像满足非退化条件，则在复维一由 Newlander–Nirenberg 定理得到可积复结构。对于未证明收敛的形式级数，不能在非零参数处取它的值，只能断言每个 Taylor 系数满足方程；形式可积性并不额外保证解析收敛。
+
+</div>
+
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+**134.5** 因 $u=-d^*GQ$ 且 $v-u$ 满足 $d(v-u)=0$，由伴随定义 $\langle v-u,u\rangle=-\langle d(v-u),GQ\rangle=0$。从而 $v=u+(v-u)$ 是正交和，$\|v\|^2=\|u\|^2+\|v-u\|^2$。若 $\|v\|=\|u\|$，必 $v-u=0$，所以 $u$ 唯一达到最小范数。
+
+</div>
+
+[返回第一百三十四章习题](134_graded_brackets_and_formal_deformation_recursion.md#习题)
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+**135.1** 对常系数体积形式，散度等于 $\partial_{z_1}u^1+\partial_{z_2}u^2$。$u$ 的散度 $1-1=0$，$v$ 的散度为零；括号 $[u,v]=-\partial_{z_1}$，所以 $\iota_{[u,v]}\Omega=-dz_2$。另一方面 $\iota_v\Omega=dz_2$，$\iota_u\iota_v\Omega=-z_2$，其 $\partial$ 恰为 $-dz_2$。两边相等，直接验证 (135.4) 的符号。
+
+</div>
+
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+**135.2** 用 (135.2) 取 $h=e^{z_1}$。对 $u$，散度为 $h^{-1}\partial_{z_1}h=1$。对 $v$，$hv^1=e^{z_1}e^{-z_1}=1$，其它分量为零，散度为零。相对于标准 $\Omega_0=dz_1\wedge dz_2$，第一场散度为零而第二场的散度为 $-e^{-z_1}\ne0$。可见换体积形式改变了乘积导数中的 $h$ 因子，故会改变体积保持规范。
+
+</div>
+
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+**135.3** 由 $dd^c$ 引理，对同时 $\partial,\bar\partial$ 闭的纯型形式，$\partial$ 恰当意味着存在 $(n-2,1)$ 型形式 $\eta$ 使 $F=\partial\bar\partial\eta$。令 $\zeta=\partial\eta$，则 $\bar\partial\zeta=\bar\partial\partial\eta=-F$，同时 $\partial\zeta=\partial^2\eta=0$。两条件同时满足，这正是递推中需要保留的规范。当型别越出可用范围时如 $n=1$，原 $F$ 已为零，可直接取 $\zeta=0$。
+
+</div>
+
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+**135.4** $n=3$，一次切丛值形式收缩顶次形式后为 $(2,1)$，故 $I_\Omega(\mu_m)$ 为 $(2,1)$；二次切丛值形式收缩后为 $(2,2)$，即 $I_\Omega(Q_m)$。两个向量场分别收缩 $\Omega$ 后全纯次数降低两次，再楔两个反全纯形式，故 $P(\mu_i,\mu_j)$ 为 $(1,2)$；$\eta_m$ 为 $(1,1)$。于是 $\partial\bar\partial\eta_m$ 为 $(2,2)$，可等于 $I_\Omega(Q_m)$；$\partial\eta_m$ 为 $(2,1)$，可等于 $I_\Omega(\mu_m)$。再施 $\bar\partial$ 得 $(2,2)$ 与前式匹配，而 $\partial^2\eta_m=0$。
+
+</div>
+
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+**135.5** 平坦 Hodge 计算给 $\alpha$ 的常系数代表，记其矩阵为 $M$。用标准体积形式 $dz_1\wedge dz_2\wedge dz_3$，$I_\Omega(\alpha)$ 也是常系数形式，故 $\partial$ 闭；同时各向量场系数为常系数，括号为零，所以 $\bar\partial\alpha=0$ 且 $[\alpha,\alpha]=0$。令 $\mu(t)=t\alpha$，Maurer–Cartan 余量严格为零，所有高阶系数可直接取零。若 $|t|$ 充分小使 $\|tM\|<1$，则实线性同构 $w=z-tM\bar z$ 给新复坐标和变换后的满格，产生真实的复环面族（第 133.3 节）。此处仅有一次项，天然收敛，且显式坐标验证了可积性；这正是与一般形式递推不同之处。
+
+</div>
+
+[返回第一百三十五章习题](135_tian_todorov_bracket_and_formal_unobstructedness.md#习题)
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+**136.1** 若 $\|a\|\le r$，则 $\|T_h(a)\|\le r/2+Kr^2=r/2+r/4=3r/4\le r$。对球内 $a,b$，分解二次差为 $P(a-b,a)+P(b,a-b)$，得到 $\|T_h(a)-T_h(b)\|\le2Kr\|a-b\|=\tfrac12\|a-b\|$。所以为压缩常数至多 $1/2$ 的自映射，Banach 定理给球内唯一不动点。
+
+</div>
+
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+**136.2** 对 (136.3) 施 $\mathsf H$，由调和形式 $d$-闭，$\mathsf H d^*=0$，且 $\mathsf Hh=h$，故 $\mathsf H\mu=h$；再施 $d^*$，$d^*h=0$ 且 $(d^*)^2=0$，故 $d^*\mu=0$。反向两个条件只说明调和投影及余闭性，不直接规定 $d\mu$；用 Hodge 分解并交换 $G,d^*$，可由余闭性消去 $dd^*G\mu$，得到 $\mu=h+d^*Gd\mu$。只有再用 $d\mu=-[\mu,\mu]/2$，才成为 (136.3)。
+
+</div>
+
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+**136.3** 对 (136.5) 取范数，由 (136.2)，
+$$
+            \|R\|_{s-1}\le\|\kappa(h)\|_{s-1}
+                                      +K'\|\mu\|_s\|R\|_{s-1}
+                          \le\|\kappa(h)\|_{s-1}+\tfrac13\|R\|_{s-1}.
+$$
+移项得 $\tfrac23\|R\|_{s-1}\le\|\kappa(h)\|_{s-1}$，即所求上界。当 $\kappa(h)=0$，该式迫使 $R=0$，获得真正 Maurer–Cartan 方程。
+
+</div>
+
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+**136.4** 设 $\mu(t)=t\mu_1+t^2\mu_2+O(t^3)$。代 (136.3) 得 $\mu_1=h_1,\ \mu_2=-\tfrac12d^*G[h_1,h_1]$。故 $\kappa(t h_1)=\tfrac{t^2}{2}\mathsf H[h_1,h_1]+O(t^3)$。因 $h_1$ 调和从而闭，(134.5) 或第 133.2 节的闭性计算给 $[h_1,h_1]/2$ 为闭二次形式；调和投影正是其 Dolbeault 类的唯一调和代表。因此障碍映射的二次项等于上同调类 $[B(h_1)]$ 的调和代表，与此前的二阶障碍一致。
+
+</div>
+
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+**136.5** 在平坦环面，切丛用平凡全纯框架及平坦度量，$h$ 是常系数调和张量。由 (134.1) 其每个向量场系数都是常系数向量场，彼此交换，故 $[h,h]=0$。取 $\mu=h$ 即满足 (136.3)；当 $\|h\|_s$ 小于所选参数半径时，它在不动点球内，因而是唯一小解。$\kappa(h)=\mathsf H[h,h]/2=0$，这和此前显式变形复环面的结论相符。
+
+</div>
+
+[返回第一百三十六章习题](136_kuranishi_equation_and_sobolev_obstructions.md#习题)
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+**137.1** 对 $a,b\in H^s$，括号因含一次微分，利用 $H^{s-1}$ 乘积估计连续落在 $H^{s-1}$。光滑丛同构 $I$ 为零阶算子，保持 $H^{s-1}$。$G_{\bar\partial}$ 为二阶椭圆逆，升至 $H^{s+1}$；$\Lambda$ 是光滑零阶算子，仍为 $H^{s+1}$；$\partial$ 降为 $H^s$；$I^{-1}$ 再保持 $H^s$。所以合成 $\mathcal P$ 连续双线性地从 $H^s\times H^s$ 映至 $H^s$，恰好补回括号损失的一阶导数，由各算子范数的乘积给出 (137.4) 的统一常数。
+
+</div>
+
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+**137.2** $b_2=K A^2=4/3$，$b_3=2KA b_2=16/9$，$b_4=K(2A b_3+b_2^2)=\tfrac13(64/9+16/9)=80/27$。Catalan 数 $C_1=1,C_2=2,C_3=5$，代 $C_{m-1}K^{m-1}A^m$ 分别为 $4/3,16/9,80/27$，一致。$4KA=8/3$，故由几何上界保证 $|t|<3/8$ 的收敛（不声称必为实际解的最大收敛圆盘）。
+
+</div>
+
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+**137.3** 在 $4KA|t|<1$ 时求和得到 $\|\mu(t)\|_s\le \sum_{m\ge1}A|t|(4KA|t|)^{m-1}=A|t|/(1-4KA|t|)$。于是 $\|\mu(t)\|_{C^0}\le C_0A|t|/(1-4KA|t|)$。若 $A>0$，选择
+$$
+                           |t|<\frac1{A(4K+C_0)}
+$$
+就有分母为正且 $C_0A|t|<1-4KA|t|$，所以点态范数小于 $1$，图像退化不会发生。若 $A=0$，$\mu(t)=0$，无此参数限制。
+
+</div>
+
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+**137.4** $\mu_1(h)=\alpha(h)$ 为线性，且 $\mathcal P$ 为复双线性。归纳若低阶 $\mu_i,\mu_j$ 分别为次数 $i,j$ 的齐次多项式，则 $\mathcal P(\mu_i(h),\mu_j(h))$ 是次数 $i+j$ 的齐次多项式；(137.5) 的各项次数均为 $m$，故 $\mu_m(h)$ 是次数 $m$。由 $\|\mu_m(h)\|_s\le C\|h\|(4KC\|h\|)^{m-1}$，在任一紧参数子球上有统一几何上界，故和为复全纯。高于一次的各齐次项在原点的微分均为零，总和的微分为 $\alpha$；由于 $\alpha(h)$ 被选作 $h$ 的上同调代表，诱导的 Kodaira–Spencer 微分正是恒等映射。
+
+</div>
+
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+**137.5** 总空间分布的局部框架由 $D_{\bar j}(h)$ 和 $\partial_{\bar h_l}$ 构成。底空间括号由逐参数可积方程得零；参数方向之间显然括号为零；混合括号为 $\sum_a(\partial_{\bar h_l}\mu^a_{\bar j})\partial_{z_a}$，因参数全纯依赖而为零。由 Lie 括号乘积法则，这些框架括号为零使全部分布闭合；在图像不退化及总空间系数的联合有限正则性足够时，Newlander–Nirenberg 定理给可积复结构。若只有逐参数可积而不要求全纯依赖，则混合括号可能有非零原 $(1,0)$ 分量；图像分布到原 $(0,1)$ 方向的投影为同构，故这种纯 $(1,0)$ 非零分量不能落在相应分布中，破坏总空间可积性。
+
+</div>
+
+[返回第一百三十七章习题](137_convergent_tian_todorov_majorants.md#习题)
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+**138.1** $\theta_1=dz_1-a\,d\bar z_1,\ \theta_2=dz_2-b\,d\bar z_2$，所以
+$$
+     \Omega_\mu=dz_1\wedge dz_2
+        -b\,dz_1\wedge d\bar z_2-a\,d\bar z_1\wedge dz_2
+        +ab\,d\bar z_1\wedge d\bar z_2.
+$$
+第一项为原 $(2,0)$，中间两项为原 $(1,1)$，最后一项为原 $(0,2)$。其作为新 $(2,0)$ 形式并不要求这些原型别的非首项均为零。
+
+</div>
+
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+**138.2** 两个系数场仅第一个非零、且全纯，故 $\bar\partial\mu=B(\mu)=0$，新结构可积。但散度 $\partial_{z_1}\mu^1_{\bar1}=\varepsilon\ne0$，故体积规范失败。直接计算 $\Omega_\mu=(dz_1-\varepsilon z_1d\bar z_1)\wedge dz_2$，所以
+$$
+                    d\Omega_\mu=-\varepsilon dz_1\wedge d\bar z_1\wedge dz_2
+                                      \ne0.
+$$
+这表明可积性虽成立，但原体积形式按图像转换所得的这一特定顶次形式不全纯；并不表示局部没有任何全纯非零顶次形式。
+
+</div>
+
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+**138.3** 同样 $\bar\partial\mu=0$、另一系数场为零，所以 $B(\mu)=0$，可积。此时 $\partial_{z_1}\mu^1_{\bar1}=\partial_{z_1}(\varepsilon z_2)=0$，体积规范成立。直接求 $\Omega_\mu=(dz_1-\varepsilon z_2d\bar z_1)\wedge dz_2$ 后，$d\Omega_\mu=-\varepsilon dz_2\wedge d\bar z_1\wedge dz_2=0$。与前题的差异恰为散度：可积性在二者均成立，只有规范不同。
+
+</div>
+
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+**138.4** 由 $w=z-M\bar z$，因 $M$ 常系数，$dw_a=dz_a-\sum_jM_{aj}d\bar z_j=\theta_a$，故 (138.2) 正为 $dw_1\wedge\cdots\wedge dw_g$。新格 \(\Lambda_M\) 的每个平移 $w\mapsto w+\lambda'$ 都是常量平移，$dw_a$ 保持不变，因此顶次楔积也保持不变，给新复环面的全局全纯体积形式。
+
+</div>
+
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+**138.5** $\iota_\mu=t\iota_\alpha+t^2\iota_\beta+O(t^3)$，代入有限指数得到
+$$
+       \Omega_\mu=\Omega-t\iota_\alpha\Omega
+                  +t^2\left(\tfrac12\iota_\alpha^2\Omega-\iota_\beta\Omega\right)
+                  +O(t^3).
+$$
+一次项为原 $(n-1,1)$ 型，二次项第一部分为 $(n-2,2)$、第二部分为 $(n-1,1)$（若型别超出范围则相应部分为零）。若族满足可积性和体积规范，由 (138.5) 得 $d\Omega_\mu(t)=0$ 对所有小 $t$ 成立；底空间外微分连续，通过参数求导或幂级数系数比较得到每个系数 $d$-闭，但不必各型别分量分别 $d$-闭。
+
+</div>
+
+[返回第一百三十八章习题](138_holomorphic_volume_forms_under_beltrami_deformation.md#习题)
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+**139.1** 沿原周期 $1$，$\int dz=\int d\bar z=1$，故 $\int dw=1-a$；沿周期 $i$，$\int dz=i,\ \int d\bar z=-i$，故 $\int dw=i(1+a)$。用第一周期归一化得到 $\tau_a=i(1+a)/(1-a)$。其导数为 $2i/(1-a)^2$，在 $a=0$ 为 $2i\ne0$。这是顶次周期线能够检测该一阶方向的显式例子。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+**139.2** 取无零全纯顶次形式 $\Omega$，收缩给全纯丛同构 $T^{1,0}X\simeq\Omega_X^{n-1}$，并在 Dolbeault 复形层面给 (135.1) 的同构，所以 $H^{0,1}(X,T^{1,0}X)\simeq H^{n-1,1}(X)$，从而维数相等。复维 $3$ 的环面切丛平凡秩 $3$，左端维数为 $3h^{0,1}=9$，右端 $h^{2,1}=\binom32\binom31=9$，核对一致。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+**139.3** 令 $v(t)=[\Omega(t)]$，$f(0)\ne0$。新周期向量 $\widetilde v=fv$，导数 $\dot{\widetilde v}=f'(0)v(0)+f(0)\dot v(0)$。在商空间 $H/\ell$（$\ell=\mathbb Cv(0)$）中第一项消失；以 $\widetilde v(0)=f(0)v(0)$ 为输入，射影微分把它送到 $f(0)\dot v(0)\bmod\ell$，和原线性映射在该输入上的值完全相同，故周期线微分不变。实标记下任何非零参数标量缩放都不改变射影图像。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+**139.4** 记 $\theta_i(t)=dz_i-t\sum_k\alpha^i_{\bar k}d\bar z_k+O(t^2)$（沿实参数方向求导，以免共轭参数记号混淆），则 $\overline{\theta_j(t)}=d\bar z_j-t\sum_l\overline{\alpha^j_{\bar l}}dz_l+O(t^2)$。因而对系数 $c_{ij}(t)$，
+$$
+ \left.\frac{d}{dt}\left(c_{ij}(t)\theta_i(t)\wedge\overline{\theta_j(t)}\right)\right|_0
+  =c'_{ij}(0)dz_i\wedge d\bar z_j
+     -c_{ij}(0)\sum_k\alpha^i_{\bar k}d\bar z_k\wedge d\bar z_j
+     -c_{ij}(0)\sum_l\overline{\alpha^j_{\bar l}}dz_i\wedge dz_l .
+$$
+三项分别为原 $(1,1),(0,2),(2,0)$，没有其它型别。复参数的两个偏导可由实方向线性组合，型别限制相同。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+**139.5** 在 $P(0)$ 处选射影仿射图，缩小域使 $P$ 落在 $\mathbb C^N$ 的这张图内。局部表示为全纯映射 $F:U'\to\mathbb C^N$，其导数 $A:\mathbb C^d\to\mathbb C^N$ 为单射。有限维线性代数给左逆 $L:\mathbb C^N\to\mathbb C^d$，$LA=I$。则 $LF$ 在原点的导数可逆，由全纯反函数定理在足够小邻域单射；若其中 $P(x)=P(y)$，即 $F(x)=F(y)$，则 $LF(x)=LF(y)$，所以 $x=y$。这个定理只在原点周围的邻域给逆，不能传递到整个 $U$；例如 $z\mapsto [1:e^z]$ 在 $0$ 的导数非零，但相差 $2\pi i$ 的点射影像相同。
+
+</div>
+
+[返回第一百三十九章习题](139_period_map_derivative_and_local_torelli.md#习题)
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+**140.1** 用标准 Hermitian 度量 $g=1$，$|s|_h^2=e^{-|z|^2}$。直接求 $L|s|^2=(|z|^2-1)e^{-|z|^2}$，故原点值为 $-1$。Chern 曲率系数由 $\phi=|z|^2$ 得 $R_{z\bar z}=1$。协变导数 $D's=-\bar z\,dz$ 在原点为零。因此 (140.2) 的右端在原点为 $0-1\cdot1=-1$，与直接求导相同。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+**140.2** 对任一全纯截面，(140.3) 的左端为非负积分，右端为非正积分，因此二者均为零。连续非负函数积分为零必处处为零，得 $D's=0$；又 $D''s=\bar\partial_Es=0$，故 $Ds=0$。同理由连续性，处处非正函数 $\langle\mathcal R_E s,s\rangle$ 的积分为零使其恒为零；在某个 $\mathcal R_E$ 负定的点 $p$，这一条件迫使 $s(p)=0$。平行截面沿路径由初值唯一决定，$X$ 连通，故 $s=0$ 处处。严格负定只用于在一点确定零初值，而全局半负已保证平行性。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+**140.3** 余切丛第二外幂的三个指标对为 $(1,2),(1,3),(2,3)$，对应曲率迹特征值分别为 $-(1+2)=-3,\ -(1+4)=-5,\ -(2+4)=-6$。第三外幂只有一个指标组 $(1,2,3)$，特征值为 $-(1+2+4)=-7$。这最后的负迹亦符合典范丛曲率为负 Ricci 形式的关系。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+**140.4** $A$ 是 $T^{1,0}\otimes T^{1,0*}$ 的全纯截面。Ricci 曲率为零使两个因子的曲率迹均为零，故端同态丛曲率迹为零；由 (140.3)，$A$ 平行。沿任意从 $p$ 到 $q$ 的路径，其切丛平行传输若为 $P:T_p^{1,0}\to T_q^{1,0}$，则 $A(q)=PA(p)P^{-1}$。相似矩阵有相同特征多项式；紧连通流形上的任意两点可用路径相连，所以特征多项式与点无关。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+**140.5** 全纯一形式是余切丛的全纯截面，Ricci 平坦使余切曲率迹为零，由 Bochner 恒等式它平行。度量相容意味着 $d|\eta|^2=2\operatorname{Re}\langle D\eta,\eta\rangle=0$，故其范数为常数；若它不是零截面，某点范数正，从而处处正。固定一点 $p$，每个闭路的 holonomy 传输均固定 $\eta(p)\ne0$，故 holonomy 的余切表示具有一个非零不变向量。等价地通过 Hermitian 对偶得到切表示中的一个非零不变向量。
+
+</div>
+
+[返回第一百四十章习题](140_bochner_identity_for_holomorphic_tensors.md#习题)
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+**141.1** 同一 Kähler 类的体积积分固定，故若 $\omega_\varphi^n=C e^F\omega^n$，必须 $C\int_Xe^F\omega^n=\int_X\omega^n$，唯一可能的正数为这两个积分之比。由第 104 章的 Ricci 差公式，$\rho_{\omega_\varphi}=\rho_\omega-\mathcal D\log(\omega_\varphi^n/\omega^n)=\mathcal D F-\mathcal D(\log C+F)=0$。存在性仍需 Calabi–Yau 定理；这一步只是验证满足体积方程的解恰有目标 Ricci 曲率。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+**141.2** 把 $\Omega$ 改成 $a\Omega$ 后，$V_\Omega=i^{n^2}\Omega\wedge\bar\Omega$ 变成 $|a|^2V_\Omega$，积分亦乘因子 $|a|^2$。所以右端 $\frac{\int\omega^n}{\int V_\Omega}V_\Omega$ 不变。Calabi–Yau 存在性和第 104 章体积形式唯一性表明该同类解唯一（势只差常数），故 Ricci 平坦度量不变。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+**141.3** 由第 104 章使用的 Calabi–Yau 存在性定理及本章 (141.1)，实第一陈类为零时存在给定类中的 Ricci 平坦 Kähler 度量。因此典范丛有平坦 Chern 联络。单连通使所有闭路平行传输在典范线丛上为恒等：平坦联络的平行传输仅依闭路同伦类。固定非零典范纤维向量沿任意路径传输，得到处处非零的平行截面；因 Chern 联络的 $(0,1)$ 部分就是全纯结构，此截面全纯。所以 $K_X\simeq\mathcal O_X$。未使用完整 holonomy 分类定理，只用了 Ricci 平坦存在性及平坦联络性质。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+**141.4** 拉回覆盖到 $T$，全纯一形式为 $a\,dz+b\,dw$（第 126.2 节），而下降需要 $\sigma$-不变。因 $\sigma^*(dz)=dz$、$\sigma^*(dw)=-dw$，不变性迫使 $b=0$；$dz$ 本身确为不变非零截面且可下降，故空间恰为一维。对顶次形式，$\sigma^*\Omega_T=-\Omega_T$，全部全局全纯顶次形式是其倍数，所以没有非零不变者。但 $\Omega_T^{\otimes2}$ 的因子为 $(-1)^2=1$，它能下降为二次幂线丛的全纯非零框架。不能对商上的这一截面任意取全局全纯平方根：原典范线丛的 holonomy 正好是非平凡的符号字符。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+**141.5** 设仿射提升为 $z\mapsto U_Az+b_A$，其微分为 $U_A$，平移项的导数为零。故标准顶次形式 $\Omega=dz_1\wedge\cdots\wedge dz_n$ 被拉回为 $(\det U_A)\Omega$，且 $|\det U_A|=1$。自由有限群作用给全纯不分歧覆盖，商上的顶次形式对应原环面上的不变顶次形式。原环面顶次形式都是 $\Omega$ 的常数倍，因此商有非零全纯顶次形式当且仅当对每个 $A$ 都有 $\det U_A=1$。若成立，该标准形式下降且处处非零，给 $K_X$ 平凡；若失败，不存在非零全纯顶次形式，故 $K_X$ 不平凡。
+
+</div>
+
+[返回第一百四十一章习题](141_ricci_flat_metrics_canonical_holonomy_and_quotients.md#习题)
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+**142.1** 令 $\sigma_j=dz_{2j-1}\wedge dz_{2j}$，每个 $\sigma_j^2=0$，不同二形式楔积交换，所以
+$$
+                      \sigma^m=m!\,\sigma_1\wedge\cdots\wedge\sigma_m
+                                            =m!\,dz_1\wedge\cdots\wedge dz_{2m}.
+$$
+该顶次形式处处非零。若某个非零 $(1,0)$ 向量 $v$ 满足 $\iota_v\sigma=0$，则 $\iota_v\sigma^m=m(\iota_v\sigma)\wedge\sigma^{m-1}=0$，与非零顶次形式的收缩对非零向量非零矛盾。也可直接写 $\iota_v\sigma=\sum_j(v_{2j-1}dz_{2j}-v_{2j}dz_{2j-1})$，零条件强制每个分量均为零。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+**142.2** $\alpha$ 交错给 $g(Au,v)=\alpha(u,v)=-\alpha(v,u)=-g(u,Av)$，故 $A^*=-A$。因为 $\sigma$ 为 $(2,0)$ 型，$\alpha(Iu,v)=\alpha(u,Iv)$，故 $g(AIu,v)=g(Au,Iv)=-g(IAu,v)$，推出 $AI=-IA$。若 $\alpha(u,v)=0$ 对全部实向量 $v$ 成立，则也有 $\alpha(u,Iv)=0$，而 $\alpha(u,Iv)=-\beta(u,v)$，故 $\sigma(u,v)=0$。由复线性和 $\sigma$ 复非退化，实向量 $u$ 的 $(1,0)$ 部分为零，连同其共轭部分均为零，故实 $u=0$。因此 $\alpha$ 为实非退化形式。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+**142.3** $A^2=c^2 J_0^2=-c^2\operatorname{id}$，故正定平方根 $P=c\operatorname{id}$。新度量 $\widetilde g(u,v)=c\,g(u,v)$，$J=P^{-1}A=J_0$，$K=IJ_0=K_0$。所以在这个特殊情形归一化没有改变原四元数算子，仅将实度量乘常数 $c$，使相应 $\omega_J$、$\omega_K$ 也乘 $c$，和给定 $A$ 的尺度一致。若各方向尺度不一致，$P$ 就不必为常数倍恒等算子。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+**142.4** $K^2=IJIJ=-I^2J^2=-\operatorname{id}$。$JK=JIJ=-IJ^2=I$、$KI=IJI=-I^2J=J$；反向 $KJ=IJ^2=-I$，$IK=I^2J=-J$。结合已知 $JI=-IJ$，得任意两个不同的基本算子均反交换。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+**142.5** 由 $JI=-K,KI=J$ 得 $\sigma_I(Iu,v)=-g(Ku,v)+i g(Ju,v)=i\sigma_I(u,v)$，交错性给另一个槽位也复线性，故为 $(2,0)$ 型。三者平行，所以 $\omega_J,\omega_K$ 及 $\sigma_I$ 平行；其实部 $\omega_J$ 非退化，从而 $\sigma_I$ 在 $I$ 的复切丛上非退化，故 $\sigma_I^m$ 非零且平行。该顶次形式给典范线丛的平行非零框架，因此典范 Chern 联络曲率为零；在 Kähler 情形此曲率等于负 Ricci 曲率的相应形式。故原度量已经 Ricci 平坦，无需重新解体积方程。
+
+</div>
+
+[返回第一百四十二章习题](142_holomorphic_symplectic_forms_and_hyperkahler_metrics.md#习题)
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+**143.1** 展开 $(a_1I+a_2J+a_3K)(b_1I+b_2J+b_3K)$，同指标的三项给 $-\sum_i a_ib_i$ 倍恒等。异指标成对组合给 $(a_2b_3-a_3b_2)I+(a_3b_1-a_1b_3)J+(a_1b_2-a_2b_1)K$，恰为 $L_{a\times b}$。若 $a\cdot b=0$，乘积即 $L_{a\times b}$，反向乘积为 $L_{b\times a}=-L_{a\times b}$；且单位垂直向量的叉积仍为单位向量，得到新的复结构。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+**143.2** $\zeta=1$ 时 $a=(0,1,0), b=(-2,0,2i)$，故 $\Sigma_1=-2\omega_I+2i\omega_K$，对应复结构 $J$。叉积 $b\times a=(-2i,0,-2)=ib$。$\zeta=i$ 时 $a=(0,0,1),b=(-2i,2,0)$，故 $\Sigma_i=-2i\omega_I+2\omega_J$，对应复结构 $K$，叉积 $b\times a=(2,2i,0)=ib$。两者均为相应复结构的全纯辛形式且与标准选基的形式只相差非零复常数。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+**143.3** 像坐标为 $[x:y:z]=[s^2:-2st:-t^2]$，满足 $y^2+4xz=0$。反向若 $x\ne0$，归一化为 $[1:y/x:z/x]$ 并取 $t/s=-y/(2x)$，由方程得到 $z/x=-(t/s)^2$。若 $x=0$，方程强制 $y=0$，只剩 $[0:0:1]$，由 $[s:t]=[0:1]$ 给出。该二次方程的梯度为 $(4z,2y,4x)$，只有在三个齐次坐标都为零时才同时消失，但这不是射影点，因此曲线光滑。$[0:0:1]$ 为 $\zeta=\infty$ 的周期线，即 $-I$ 的全纯辛形式 $\bar\sigma$ 的直线。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+**143.4** 实四维时 $m=1$，代 $a=(1,2,3)$，得 $\int_X(\omega_I+2\omega_J+3\omega_K)^2=2\operatorname{Vol}_g(X)(1+4+9)=28\operatorname{Vol}_g(X)$。对 $\Sigma_\zeta$，其系数向量 $b(\zeta)$ 满足 $b\cdot b=0$，故按 (143.7) 的复化版本 $\int_X\Sigma_\zeta\wedge\Sigma_\zeta=0$。这是各向同性周期条件，不意味着 $\Sigma_\zeta$ 自身为零。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+**143.5** 实八维时 $2m=4$。在 $(a_1\omega_I+a_2\omega_J+a_3\omega_K)^4$ 中，由二形式可交换楔积，$a_1^2a_2^2$ 的系数为 $\frac{4!}{2!2!}\omega_I^2\wedge\omega_J^2=6\,\omega_I^2\wedge\omega_J^2$。右侧 (143.7) 在同一单项式的系数是 $4!\operatorname{Vol}_g(X)\cdot2=48\operatorname{Vol}_g(X)$。比较并除以 $6$ 得
+$$
+                         \int_X\omega_I^2\wedge\omega_J^2
+                                                =8\operatorname{Vol}_g(X).
+$$
+
+</div>
+
+[返回第一百四十三章习题](143_hyperkahler_rotations_and_twistor_period_conic.md#习题)
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+**144.1** 长正合列零次部分为 $H^0(\mathcal O(-d))\to H^0(\mathcal O)\to H^0(\mathcal O_{X_d})\to H^1(\mathcal O(-d))$，未带下标的层在 $\mathbb P^3$ 上。因为 $d>0$，第一项为零，第四项为零，第二项为 $\mathbb C$，故 $H^0(\mathcal O_{X_d})\simeq\mathbb C$。若 $X_d$ 多于一个连通分支，分支上取不同常数得到非常值全局全纯函数，矛盾，故连通。一次部分使 $H^1(\mathcal O_{X_d})$ 夹在 $H^1(\mathcal O)=0$ 和 $H^2(\mathcal O(-d))=0$ 之间，故为零。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+**144.2** 截断展开 $(1+H)^4=1+4H+6H^2$，$(1+dH)^{-1}=1-dH+d^2H^2$，相乘得 $1+(4-d)H+(d^2-4d+6)H^2$。顶陈数用 $\int_{X_d}H^2=d$ 得 $\chi_{\mathrm{top}}=d(d^2-4d+6)$。分别代入 $d=1,2,3,4$，得 $1\cdot3=3,\ 2\cdot2=4,\ 3\cdot3=9,\ 4\cdot6=24$。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+**144.3** 由伴随公式 $K_X\simeq\mathcal O_X$、结构层连通性给 $h^{2,0}=1$，由限制列 $h^{0,1}=0$。因 $X$ 紧 Kähler，Hodge 对称给 $h^{0,2}=1,h^{1,0}=0$，所以 $b_1=0$。Poincaré 对偶在紧定向实四维流形上给 $b_3=b_1=0,b_4=b_0=1$。由 Chern–Gauss–Bonnet 及 $c_2=6H^2$、$\int H^2=4$，Euler 示性数为 $24$，从而 $24=2+b_2$，$b_2=22$。最后 Hodge 二次分解给 $22=1+h^{1,1}+1$，即 $h^{1,1}=20$。无需以单连通性替代限制列求 $b_1$，也不是只从 Euler 数直接得出 Hodge 数。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+**144.4** 用全纯非零顶次形式收缩，$T^{1,0}X\simeq\Omega_X^1$，故 $H^{0,2}(X,T^{1,0}X)\simeq H^{1,2}(X)$。由 $b_3=0$ 和 Kähler Hodge 分解，后一空间为零。按第 134 章，每个高阶余量 $Q_m$ 都闭，而其上同调障碍位于这个零空间；故一阶闭方向总可逐阶延拓为形式解。真实解析变形还需要收敛性，例如第 136 章的 Sobolev 小解判据，或者典范平凡时第 137 章的收敛估计。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+**144.5** $K_{X_5}\simeq\mathcal O_{X_5}(1)$，扭转 (144.2) 得 $0\to\mathcal O(-4)\to\mathcal O(1)\to\mathcal O_{X_5}(1)\to0$。因为 $H^0(\mathcal O(-4))=H^1(\mathcal O(-4))=0$，全局截面由四个一次齐次坐标给出，故 $h^{2,0}=4$。同第一题，$H^1(\mathcal O_X)=0$、连通，Hodge 与 Poincaré 对偶给 $b_1=b_3=0,b_0=b_4=1$。Euler 数由 (144.4) 得 $5(25-20+6)=55$，故 $b_2=55-2=53$。Hodge 对称给 $h^{0,2}=4$，所以 $h^{1,1}=53-4-4=45$。
+
+</div>
+
+[返回第一百四十四章习题](144_quartic_k3_surfaces_chern_and_hodge_numbers.md#习题)
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+**145.1** 因 $*e^{12}=e^{34},*e^{34}=e^{12}$，得到 $*\alpha=e^{34}-e^{12}=-\alpha$；$\alpha^2=-2e^{1234}=-2dV$。又 $*e^{13}=-e^{24},*e^{24}=-e^{13}$，所以 $*\beta=-e^{24}+e^{13}=\beta$。由于 $e^{13}\wedge e^{24}=-e^{1234}$，有 $\beta^2=-2e^{13}\wedge e^{24}=2dV$。两者的平方范数均为 $2$，符号分别符合反自对偶及自对偶。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+**145.2** 复维二的环面由 (126.1) 给 $h^{2,0}=1,h^{1,1}=4$，故按 (145.4) 总签名为 $(1+2\cdot1,4-1)=(3,3)$。其实 $(1,1)$ 部分只含 Kähler 类提供的一个正方向，其正交补原始空间维数 $3$ 且负定，故签名为 $(1,3)$。整体额外的两个正方向来自全纯二形式的实部和虚部，属于实 $(2,0)+(0,2)$ 部分，不属于实 $(1,1)$ 部分。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+**145.3** 令 $c=Q(D,H)/Q(H,H)$，$D_0=D-cH$，则 $Q(D_0,H)=0$，并且
+$$
+                       Q(D,D)=c^2Q(H,H)+Q(D_0,D_0)
+                          \le\frac{Q(D,H)^2}{Q(H,H)}.
+$$
+乘正数 $Q(H,H)$ 得 (145.5)。等号成立只当 $Q(D_0,D_0)=0$；因正交补负定，等价于 $D_0=0$。给定数值有 $2^2=4\cdot1$，恰为等号，故 $D=(2/4)H=H/2$ 于实上同调。不意味着 $H/2$ 必为整数类；题目仅假定实 $(1,1)$ 类。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+**145.4** 第 144.5 题给光滑五次曲面 $h^{2,0}=4,h^{1,1}=45$。所以全实二次上同调签名为 $(1+2\cdot4,45-1)=(9,44)$，和为 $53=b_2$，相符。实 $(1,1)$ 部分签名为 $(1,44)$，另外八个正方向来自 $H^{2,0}\oplus H^{0,2}$ 的实部分。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+**145.5** 直线上 $Z_0=\lambda Z_1,Z_2=\mu Z_3$，所以 $\sum_j Z_j^4=(1+\lambda^4)Z_1^4+(1+\mu^4)Z_3^4=0$，因 $\lambda^4=\mu^4=-1$ 故位于 Fermat 曲面内。它是射影直线，度数为 $1$，故 $H\cdot C=1$；四次曲面 $H^2=4$。因典范丛平凡，伴随公式给 $\mathcal O(C)|_C\simeq K_C=K_{\mathbb P^1}$，度数为 $-2$，即 $C^2=-2$。展开
+$$
+                       (C-H/4)^2=-2-\tfrac12+\tfrac{4}{16}
+                                         =-\tfrac94 .
+$$
+它与 $H$ 交为 $1-4/4=0$，故这是正极化正交补中的负向量，符合公式 (145.2)。
+
+</div>
+
+[返回第一百四十五章习题](145_hodge_index_and_surface_intersection_signatures.md#习题)
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+**146.1** 按复双线性性，$Q(v,v)=Q(a,a)-Q(b,b)+2iQ(a,b)$，故 $Q(a,a)=Q(b,b)$、$Q(a,b)=0$。同时 $Q(v,\bar v)=Q(a,a)+Q(b,b)>0$，迫使两个平方都严格正。于是 $a,b$ 非零且互相正交，线性无关；其平面内 $Q(ra+sb,ra+sb)=(r^2+s^2)Q(a,a)>0$ 对非零 $(r,s)$ 成立。乘复数 $r+is\ne0$ 后实部和虚部分别为 $ra-sb,sa+rb$，变换行列式为 $r^2+s^2>0$，所以定向保持。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+**146.2** 对锥面的方程 $Q(v,v)=0$ 求导，得到 $2Q(v,\dot v)=0$，故允许的一阶向量是 $v^\perp$。因 $v\ne0$ 且 $Q$ 非退化，$Q(v,\cdot)$ 不为零泛函，确有一个独立复线性条件，所以 $v^\perp$ 复维 $21$。射影化再模去沿 $v$ 的缩放方向（它已在 $v^\perp$ 内），得到 $\operatorname{Hom}(\ell,\ell^\perp/\ell)$，复维 $21-1=20$。正性是不等式开条件，不引入新的切空间方程。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+**146.3** 记 $q=Q(w,w)$。因 $w\perp\Omega,\bar\Omega$，且 $Q(\Omega,\bar\Omega)=1$，计算
+$$
+                       Q(v(w),v(w))=q-2(q/2)=0.
+$$
+共轭为 $\bar v=\bar\Omega+\bar w-\tfrac12\bar q\Omega$，故
+$$
+                     Q(v(w),\bar v(w))=1+Q(w,\bar w)+\tfrac14|q|^2.
+$$
+当 $w=0$ 此值为 $1$，连续性保证所有充分小的 $w$ 上仍严格正，故代表给有效周期域点。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+**146.4** 原点处 $h$ 属于 $(1,1)$ 型，因而 $Q(h,\Omega)=Q(h,\bar\Omega)=0$。所以代 (146.6)，$Q(h,v(w))=Q(h,w)$，型别保持正好是该式为零。若 $w=ch$，则 $Q(h,w)=4c$，必须 $c=0$。这也直接说明该线性方程不是零方程，约束使局部复维降低一。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+**146.5** 第 139 章给周期微分将 $H^{0,1}(X,T^{1,0}X)$ 经体积收缩同构送到 $H^{1,1}(X)$（在周期线的射影切空间中按 $v$ 的取值识别）。由 (146.3) 和 (146.4)，这正是 $\mathcal D$ 在该点的整个切空间。局部实际变形族的参数切空间与前者同构且维数为 $20$，所以周期映射的微分可逆；全纯反函数定理推出它把原点附近的某邻域双全纯映到期域的一开邻域。这只使用原点微分及局部域，不能证明相隔很远的不同参数不产生相同周期，也不能证明任意遥远周期点均落在某个全局族中。因此与全局 Torelli、全局周期满射是不同层次的结论。
+
+</div>
+
+[返回第一百四十六章习题](146_k3_period_domain_and_polarized_local_deformation.md#习题)
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+**147.1** 链级映射 $\xi\mapsto\xi^{0,k}$ 与微分相容，因为 $(d\xi)^{0,k+1}=\bar\partial\xi^{0,k}$；在次数零上确实扩展常数函数的包含 $\mathbb C\subset\mathcal O_X$，所以通过 de Rham 与 Dolbeault 解消相应层给出的上同调映射，就是取复 de Rham 类后投影到 $H^{0,2}_{\bar\partial}$。紧 Kähler Hodge 分解将这一投影识别为 $(0,2)$ 分量。若类来自整数上同调，它的复像满足共轭实性，故 $(2,0)$ 分量为 $(0,2)$ 的共轭；一个消失就使另一个也消失，从而只剩 $(1,1)$。但任意复值上同调类未必满足共轭实性，单独 $(0,2)$ 分量为零不足以推出纯 $(1,1)$ 型。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+**147.2** $c$ 的实代表为 Kähler 形式 $\omega$，由 (147.2) 存在全纯线丛 $L$ 使 $c_1(L)=c$。取初始光滑度量 $h$，则差 $\omega-iF_h/(2\pi)$ 闭、实、型别 $(1,1)$，且为 $d$ 恰当。由 $dd^c$ 引理写成 $\frac i{2\pi}\partial\bar\partial\phi$，$\phi$ 实。因为 Chern 曲率局部为 $-\partial\bar\partial\log h$，令 $h'=e^{-\phi}h$ 后 $F_{h'}=F_h+\partial\bar\partial\phi$，故 $iF_{h'}/(2\pi)=\omega$。这里必须使用负号 $e^{-\phi}$，否则曲率沿相反方向变化。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+**147.3** $\delta_\perp=\delta-\frac{2}{4}h=\delta-h/2$，平方为 $\delta^2-(h\cdot\delta)^2/h^2=0-4/4=-1<0$。所以 $\delta_\perp\ne0$，$\delta$ 并非与 $h$ 成比例。在固定极化的周期域中，$\delta$ 的额外型别条件等于 $Q(\delta_\perp,v)=0$。因 $\delta_\perp$ 为负平方的实 $(1,1)$ 向量，不可能与各向同性周期 $v$ 成复比例，它在期域切空间上的线性泛函非零（否则由非退化性推出这种比例）。故在当前点是一个真正的复余维一条件，而非原极化条件的重复。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+**147.4** 假设非零 $\delta$ 的条件包含一个开邻域。在其中任一点 $\ell=\mathbb Cv$，由 $Q(\delta,v)=0$ 且线性函数沿全部切方向微分为零，得 $Q(\delta,w)=0$ 对 $w\in v^\perp$ 成立；因为切向量由 $v^\perp/\mathbb Cv$ 表示，而对 $v$ 本身亦为零。$Q$ 非退化使 $(v^\perp)^\perp=\mathbb Cv$，故 $\delta$ 为 $v$ 的复倍数。但开邻域含另一不同周期线，重复即迫使 $\delta$ 同时在两个不同直线中，即为零，矛盾。整数格非零元素可数，每一个条件是相对闭且无内点的集合，补集是开稠密的；局部周期域是有限维流形，从而 Baire 定理给可数个这样的开稠密集之交仍稠密。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+**147.5** 实像 Picard 秩为 $1$ 且包含非零整数向量 $h$，故其整数 Hodge 格的有理张成空间为 $\mathbb Qh$。原始向量的定义等价于它在某个整数格基中的各坐标最大公约数为 $1$。若整数格向量 $\delta=rh$，$r\in\mathbb Q$，则选整数 $c_j$ 使 $\sum_j c_jh_j=1$（Bézout 恒等式），有 $r=\sum_jc_j\delta_j\in\mathbb Z$，故 $\delta$ 是 $h$ 的整数倍。若 $h$ 不原始，例如 $h=2h_0$ 且 $h_0$ 原始，则 $h_0$ 亦为整数 $(1,1)$ 类，且非 $h$ 的整数倍；所以此时只能保证是相同有理直线内的整数点，不能推出以 $h$ 自身为格生成元。
+
+</div>
+
+[返回第一百四十七章习题](147_integral_hodge_classes_and_noether_lefschetz_loci.md#习题)
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+**148.1** 若 $dr$ 与 $dr\circ J$ 线性相关，由 $dr\ne0$ 可写 $dr\circ J=c\,dr$，$c$ 为实数。再右复合 $J$，左侧为 $-dr$、右侧为 $c^2dr$，即 $c^2=-1$，矛盾。因此两者独立，其公共核 $H_p$ 在实维 $2n$ 环境空间内余维 $2$，即实维 $2n-2$。它 $J$ 不变，其复化分解为 $+i,-i$ 特征空间且二者共轭、同维，故 $(1,0)$ 部分的复维为 $n-1$。也可直接由 (148.1) 的一个非零复线性约束得到这一维数。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+**148.2** 在 $M$ 上 $\theta'=e^\phi\theta$，故 $d\theta'=e^\phi(d\phi\wedge\theta+d\theta)$。对复切方向 $\theta=0$，因此 $\mathcal L_{\theta'}=e^\phi\mathcal L_\theta$，乘严格正常数（每点而言）不改变惯性指标及严格正性。若 $\theta$ 接触，尝试 $T'=e^{-\phi}T$，确有 $\theta'(T')=1$，但对 $U\in H$，
+$$
+                    d\theta'(T',U)
+                     =d\phi(T)\theta(U)-d\phi(U)\theta(T)+d\theta(T,U)
+                     =-d\phi(U).
+$$
+若 $d\phi|_H\ne0$，这个场不满足 Reeb 条件；必须再加由 $d\theta|_H$ 非退化决定的水平修正，所以一般并非仅缩放原场。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+**148.3** 在原点 $\partial r$ 只有 $z_3$ 的分量非零，故 $T^{1,0}_0M=\operatorname{span}_{\mathbb C}(\partial_{z_1},\partial_{z_2})$。复 Hessian 在这一空间的矩阵为 $\operatorname{diag}(1,-1)$，签名 $(1,1)$，一正一负而非退化。所以 $\theta$ 满足接触条件，但 Levi 不严格正，也不是严格拟凸的正侧例子。接触性只需要非退化，不要求正定性。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+**148.4** 场 $T(z)=iz$ 的常微分方程 $\dot z=iz$ 给流 $\varphi_t(z)=e^{it}z$，保持球面。计算 $\theta(T)=\sum_j|z_j|^2=1$，而对球面切向量 $V$，$d\theta(T,V)=-2\operatorname{Re}\sum_j\bar z_j V^j=0$，故确为 Reeb 流。若 $\varphi_t(z)=z$，因为球面点至少一分量非零，必 $e^{it}=1$。最小正周期因此为 $2\pi$，对每一点相同。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+**148.5** Levi 非退化意味着 $d\theta|_H$ 为实非退化交错形式。在任一点取非零 $u\in H_p$，存在 $v\in H_p$ 使 $d\theta(u,v)\ne0$（$n\ge2$ 保证 $H_p$ 非零）。通过局部光滑框架将 $u,v$ 延拓为 $H$ 的局部实截面 $U,V$，由 $\theta(U)=\theta(V)=0$ 得 $\theta([U,V])=-d\theta(U,V)$，因而在 $p$ 非零，证明括号在 $TM/H$ 中的投影非零。平坦超平面的 $d\theta=0$，同一恒等式给任何水平括号的横向分量均为零，所以不可能找到这样的场。
+
+</div>
+
+[返回第一百四十八章习题](148_cr_hypersurfaces_levi_and_contact_geometry.md#习题)
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+**149.1** $w=t+i\sum_j z_j\bar z_j$，代 $L_j=\partial_{z_j}+i\bar z_j\partial_t$ 得 $L_jw=i\bar z_j+i\bar z_j=2i\bar z_j$，$L_j\bar w=-i\bar z_j+i\bar z_j=0$，而 $L_j z_k=\delta_{jk},L_j\bar z_k=0$，故它对应环境的切向 $(1,0)$ 向量场 $\partial_{z_j}+2i\bar z_j\partial_w$。括号中唯一可能非零的分量来自 $t$ 系数的微分：
+$$
+        [L_j,\bar L_k]=\big(\partial_{z_j}(-iz_k)
+                                 -\partial_{\bar z_k}(i\bar z_j)\big)\partial_t
+                                  =-2i\delta_{jk}\partial_t .
+$$
+因为系数均与 $t$ 无关，不产生其他项。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+**149.2** 对 $(z,t)$ 左乘，取第二因子实方向 $(\epsilon,0)$ 得横向位移 $2\epsilon\operatorname{Im}z=2\epsilon y$，产生 $X=\partial_x+2y\partial_t$。取 $(i\epsilon,0)$，其共轭为 $-i\epsilon$，额外位移 $2\epsilon\operatorname{Im}(-iz)=-2\epsilon x$，得 $Y=\partial_y-2x\partial_t$。计算 $[X,Y]=(\partial_x(-2x)-\partial_y(2y))\partial_t=-4\partial_t$。而 (149.2) 展开为 $\theta=\tfrac12dt+xdy-ydx$，所以 $\theta(X)=y-y=0$、$\theta(Y)=-x+x=0$，确为水平场。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+**149.3** 极坐标积分，令 $u=2\lambda r^2$，得到
+$$
+              \|g\|^2=2\pi\int_0^\infty r^{2k+1}e^{-2\lambda r^2}dr
+                                  =\frac{\pi k!}{(2\lambda)^{k+1}}.
+$$
+这些 $e^{-\lambda|z|^2}z^k$ 在无权空间的角向积分正交，对应 Fock 空间的完整单项式基。按范数倒数求和，
+$$
+             P_\lambda(z,w)=e^{-\lambda(|z|^2+|w|^2)}
+                         \sum_{k\ge0}\frac{(2\lambda)^{k+1}}{\pi k!}
+                                                     z^k\bar w^k
+                  =\frac{2\lambda}{\pi}
+                           e^{-\lambda(|z|^2+|w|^2)+2\lambda z\bar w}.
+$$
+与 (149.8) 的一维情形一致。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+**149.4** 令 $h=e^{\lambda|z|^2}g$，方程给 $\partial_{\bar z_j}h=0$，故 $h$ 整。若 $\lambda<0$，有 $e^{-2\lambda|z|^2}\ge1$，由 $\|g\|^2=\int|h|^2e^{-2\lambda|z|^2}<\infty$ 知 $\int|h|^2<\infty$。对任意 $z_0$，$|h(z_0)|^2$ 不超过任意半径球中 $|h|^2$ 平均值，后者被常数除以球体积控制，半径趋于无穷使其为零，故 $h=g=0$。反之 $\lambda>0$ 时例如 $h=1$ 给非零的 $g=e^{-\lambda|z|^2}$，平方可积，且全体单项式给无限维解空间。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+**149.5** 代 $m=1,z=w=0$，式 (149.9) 化为
+$$
+                      S_\epsilon((0,t),(0,s))
+                                  =\frac1{\pi^2(\epsilon-i(t-s))^2}.
+$$
+当 $t=s$，此值为 $1/(\pi^2\epsilon^2)$，趋于正无穷，因此 $\epsilon\downarrow0$ 时对角线上不可能定义有限的点态核值。这并不否定算子极限的存在；由正频率衰减乘子和 Plancherel，可在 $L^2$ 中得到强算子收敛，核则以相应分布意义理解。
+
+</div>
+
+[返回第一百四十九章习题](149_heisenberg_cr_model_and_fourier_fock_modes.md#习题)

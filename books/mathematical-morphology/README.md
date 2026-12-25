@@ -44,6 +44,8 @@
 35. [同样宽的模糊，为什么能有不同的表面能和移动速度](35_gaussian_mixtures_surface_tension_mobility_and_volume.md)
 36. [第三十六章　一只多大的圆盘才能滚过整个凸物体的边界](36_convex_support_erosion_and_rolling_radius_threshold.md)
 37. [第三十七章　凸多边形的角被圆盘磨掉以后，究竟会损失多少面积](37_convex_polygon_inner_offsets_and_opening_area_law.md)
+38. [第三十八章　用有方向偏好的模板膨胀，面积的一阶变化还能给出等周不等式吗](38_planar_mixed_area_wulff_perimeter_inequality.md)
+39. [第三十九章　异向模板何时能滚遍边界，曲率的变化为何会降低带权周长](39_anisotropic_opening_radius_and_area_preserving_dissipation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -64,3 +66,5 @@
 第三十四章把各向异性 Gaussian 的单步阈值速度写成切向条件协方差；第三十五章区分混合核的表面张力和迁移率，并用带权阈值精确校正体积。
 
 第三十六章从凸支撑函数的二阶条件证明圆盘开运算无损尺度恰为最小曲率半径；第三十七章推出凸多边形边长、内偏移和圆盘开运算的角损失系数，并区分临界尺度跳跃与外切多边形的全范围公式。
+
+第三十八章以混合面积的 Fourier 二次型证明异向 Steiner 公式、Wulff 等周不等式及等号；第三十九章求异向开运算的曲率比阈值，并建立光滑保面积异向曲率运动的周长耗散。

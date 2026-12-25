@@ -619,6 +619,146 @@
       "title": "第一百二十一章　Griffiths 正性与行列式扭转"
     },
     {
+      "id": "hermitian-subbundles-and-quotient-curvature",
+      "file": "122_hermitian_subbundles_and_quotient_curvature.md",
+      "title": "第一百二十二章　全纯子丛、商丛与曲率比较"
+    },
+    {
+      "id": "linear-systems-and-projective-metrics",
+      "file": "123_linear_systems_and_projective_metrics.md",
+      "title": "第一百二十三章　线性系、射影映射与诱导度量"
+    },
+    {
+      "id": "positive-line-bundles-and-finite-jet-interpolation",
+      "file": "124_positive_line_bundles_and_finite_jet_interpolation.md",
+      "title": "第一百二十四章　正线丛与有限阶截面插值"
+    },
+    {
+      "id": "kodaira-embedding-by-compactness",
+      "file": "125_kodaira_embedding_by_compactness.md",
+      "title": "第一百二十五章　从有限阶插值到 Kodaira 射影嵌入"
+    },
+    {
+      "id": "complex-tori-flat-hodge-structure-and-periods",
+      "file": "126_complex_tori_flat_hodge_structure_and_periods.md",
+      "title": "第一百二十六章　复环面的平坦 Hodge 结构与周期"
+    },
+    {
+      "id": "riemann-forms-and-polarized-complex-tori",
+      "file": "127_riemann_forms_and_polarized_complex_tori.md",
+      "title": "第一百二十七章　Riemann 形式与复环面的极化"
+    },
+    {
+      "id": "principal-polarizations-and-siegel-period-matrices",
+      "file": "128_principal_polarizations_and_siegel_period_matrices.md",
+      "title": "第一百二十八章　主极化与 Siegel 周期矩阵"
+    },
+    {
+      "id": "theta-functions-and-line-bundle-sections",
+      "file": "129_theta_functions_and_line_bundle_sections.md",
+      "title": "第一百二十九章　theta 级数与极化线丛的截面"
+    },
+    {
+      "id": "flat-line-bundles-and-picard-torus",
+      "file": "130_flat_line_bundles_and_picard_torus.md",
+      "title": "第一百三十章　平坦线丛与 Picard 复环面"
+    },
+    {
+      "id": "generic-nonprojective-complex-tori",
+      "file": "131_generic_nonprojective_complex_tori.md",
+      "title": "第一百三十一章　一般复环面为何可以非射影"
+    },
+    {
+      "id": "beltrami-differentials-and-integrability",
+      "file": "132_beltrami_differentials_and_integrability.md",
+      "title": "第一百三十二章　Beltrami 张量与复结构的可积性"
+    },
+    {
+      "id": "kodaira-spencer-classes-and-second-order-obstructions",
+      "file": "133_kodaira_spencer_classes_and_second_order_obstructions.md",
+      "title": "第一百三十三章　Kodaira–Spencer 类与二阶延拓障碍"
+    },
+    {
+      "id": "graded-brackets-and-formal-deformation-recursion",
+      "file": "134_graded_brackets_and_formal_deformation_recursion.md",
+      "title": "第一百三十四章　分次 Lie 括号与高阶形式变形递推"
+    },
+    {
+      "id": "tian-todorov-bracket-and-formal-unobstructedness",
+      "file": "135_tian_todorov_bracket_and_formal_unobstructedness.md",
+      "title": "第一百三十五章　Tian–Todorov 括号恒等式与形式无障碍"
+    },
+    {
+      "id": "kuranishi-equation-and-sobolev-obstructions",
+      "file": "136_kuranishi_equation_and_sobolev_obstructions.md",
+      "title": "第一百三十六章　Kuranishi 型方程与 Sobolev 障碍映射"
+    },
+    {
+      "id": "convergent-tian-todorov-majorants",
+      "file": "137_convergent_tian_todorov_majorants.md",
+      "title": "第一百三十七章　Tian–Todorov 递推的收敛控制"
+    },
+    {
+      "id": "holomorphic-volume-forms-under-beltrami-deformation",
+      "file": "138_holomorphic_volume_forms_under_beltrami_deformation.md",
+      "title": "第一百三十八章　Beltrami 变形中的全纯体积形式"
+    },
+    {
+      "id": "period-map-derivative-and-local-torelli",
+      "file": "139_period_map_derivative_and_local_torelli.md",
+      "title": "第一百三十九章　周期映射微分与局部 Torelli 现象"
+    },
+    {
+      "id": "bochner-identity-for-holomorphic-tensors",
+      "file": "140_bochner_identity_for_holomorphic_tensors.md",
+      "title": "第一百四十章　全纯张量的 Bochner 恒等式"
+    },
+    {
+      "id": "ricci-flat-metrics-canonical-holonomy-and-quotients",
+      "file": "141_ricci_flat_metrics_canonical_holonomy_and_quotients.md",
+      "title": "第一百四十一章　Ricci 平坦度量、典范丛 holonomy 与有限商"
+    },
+    {
+      "id": "holomorphic-symplectic-forms-and-hyperkahler-metrics",
+      "file": "142_holomorphic_symplectic_forms_and_hyperkahler_metrics.md",
+      "title": "第一百四十二章　全纯辛形式与超 Kähler 度量"
+    },
+    {
+      "id": "hyperkahler-rotations-and-twistor-period-conic",
+      "file": "143_hyperkahler_rotations_and_twistor_period_conic.md",
+      "title": "第一百四十三章　超 Kähler 旋转与 twistor 周期二次曲线"
+    },
+    {
+      "id": "quartic-k3-surfaces-chern-and-hodge-numbers",
+      "file": "144_quartic_k3_surfaces_chern_and_hodge_numbers.md",
+      "title": "第一百四十四章　四次 K3 曲面的陈数与 Hodge 数"
+    },
+    {
+      "id": "hodge-index-and-surface-intersection-signatures",
+      "file": "145_hodge_index_and_surface_intersection_signatures.md",
+      "title": "第一百四十五章　Hodge 指标定理与复曲面的交叉形式签名"
+    },
+    {
+      "id": "k3-period-domain-and-polarized-local-deformation",
+      "file": "146_k3_period_domain_and_polarized_local_deformation.md",
+      "title": "第一百四十六章　K3 周期域与固定极化的局部变形"
+    },
+    {
+      "id": "integral-hodge-classes-and-noether-lefschetz-loci",
+      "file": "147_integral_hodge_classes_and_noether_lefschetz_loci.md",
+      "title": "第一百四十七章　整数 Hodge 类与 Noether–Lefschetz 跳跃"
+    },
+    {
+      "id": "cr-hypersurfaces-levi-and-contact-geometry",
+      "file": "148_cr_hypersurfaces_levi_and_contact_geometry.md",
+      "title": "第一百四十八章　CR 超曲面、Levi 形式与接触分布"
+    },
+    {
+      "id": "heisenberg-cr-model-and-fourier-fock-modes",
+      "file": "149_heisenberg_cr_model_and_fourier_fock_modes.md",
+      "title": "第一百四十九章　Heisenberg CR 模型与 Fourier–Fock 约化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

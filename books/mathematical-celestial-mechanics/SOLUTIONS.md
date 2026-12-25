@@ -1692,3 +1692,83 @@ $E_{J_rJ_r}=F''$、$E_{J_r L}=F''\ell'$、$E_{LL}=F''(\ell')^2+F'\ell''$。
 $\ell''=2\mu b/(L^2+4\mu b)^{3/2}>0$。因此可调一个方向只改方位推进，另一方向改径向时钟；当 $b=0$ 且 $L>0$，$\ell=L$，固定能量改变 $L$ 对两种频率都没有影响，这个第二方向的频率响应便消失。
 
 </div>
+
+## 第35章　开普勒反函数的傅里叶系数为什么恰好是 Bessel 函数
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由 $\Phi_e(2\pi-\chi)=2\pi-\Phi_e(\chi)$ 和唯一性，有 $\chi_e(2\pi-\ell)=2\pi-\chi_e(\ell)$。$h_e=e\sin\chi_e$，而 $\chi_e$ 为全实数上的双射，故最大绝对值为 $e$；当且仅当 $\chi_e=\pi/2+k\pi$ 时达到，此时 $\ell=\pi/2+k\pi-(-1)^ke$。$e=0$ 则恒为零且处处达到。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$J_n(0)=\pi^{-1}\int_0^\pi\cos(nx)dx=0$。对 (35.1) 求导得 $J_n'(0)=\pi^{-1}\int_0^\pi\sin(nx)\sin x\,dx$，由正交性等于 $1/2$（$n=1$）或 $0$（$n>1$）。余弦的 $n$ 次系数趋于 $2J_n'(0)/n$，仅 $n=1$ 时为一；正弦系数由 $J_n(ne)=ne J_n'(0)+o(e)$（固定 $n$），趋于 $2J_n'(0)$，同样仅 $n=1$ 为一。两常数项均趋于零。这样逐个系数与圆情形吻合，没有声称仅凭逐个系数收敛便得级数一致收敛。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由 $\chi_e'=(1-e\cos\chi_e)^{-1}$ 和换元，
+$$
+ \langle(\chi_e')^2\rangle
+ =\frac1{2\pi}\int_{-\pi}^{\pi}\frac{d\chi}{1-e\cos\chi}
+ =\frac1{\sqrt{1-e^2}}.
+$$
+最后用 $t=\tan(\chi/2)$ 换元，积分成为 $\int_\mathbb R 2\,dt/((1-e)+(1+e)t^2)$。另一方面逐项求导 (35.2) 给 $\chi_e'=1+2\sum_{n\ge1}J_n(ne)\cos(n\ell)$，故平方平均为 $1+2\sum_{n\ge1}J_n(ne)^2$。两式相等即所求。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$\cosh(\log 3)=(3+1/3)/2=5/3$，故 $\eta_e=\log3$；$e\sinh\eta_e=4/5$，$D(e)=\log3-4/5$。将 $N=10$ 代入 (35.6)，上界为
+$$
+ \frac{2(\exp(4/5)/3)^{11}}
+ {11(1-\exp(4/5)/3)}.
+$$
+由于 $\exp(4/5)/3<1$，分母为正。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+记 $d=2\sqrt2/3$。由 (35.7)，$D(1-\delta)\sim d\delta^{3/2}$、$N_\delta D(e)\to d\lambda$，所以所求指数极限为 $\exp(-d\lambda)$。同时 $(N_\delta+1)(1-\exp(-D(e)))\to d\lambda$，故 (35.6) 的右侧趋于 $2\exp(-d\lambda)/(d\lambda)$。这只是误差上界；对固定 $\lambda$ 它并不趋于零，但可令 $\lambda$ 增大使这一上界任意小。
+
+</div>
+
+## 第36章　指数衰减消失时，反函数为何仍然有一致收敛的级数
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+由 (36.1)，$\chi_1^2/|\ell|^{2/3}\to6^{2/3}$，利用 $1-\cos x\sim x^2/2$ 得第一极限 $6^{2/3}/2$。第二极限是 $6^{1/3}$，因为 $\ell/\sqrt[3]{\ell}=|\ell|^{2/3}\to0$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+与第35.3题一样，逆函数换元与半角换元给 $\langle(\chi_e')^2\rangle=1/\sqrt{1-e^2}$。从 (36.1) 看 $\chi_1'$ 在零附近的平方与正倍数的 $|\ell|^{-4/3}$ 等价，故平方积分发散。定理 36.4 是对函数本身的绝对一致收敛；每求一次导数系数界要乘一个 $n$，原来的 $n^{-4/3}$ 界不再足以保证导数级数绝对收敛，函数的一致收敛也不蕴含导数的 $L^2$ 收敛。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+固定 $|v|\le V$。取 $A>V+1$，对足够小的 $\delta$，(36.2) 的两端点值跨过 $[-V,V]$。记 $u_\delta=\delta^{-1/2}\chi_{1-\delta}(\delta^{3/2}v)$，则 $|u_\delta|\le A$。由 (36.2)，$|u_\delta+u_\delta^3/6-v|\le C_A\delta$；因 $P(u)=u+u^3/6$ 的导数 $\ge1$，得 $|u_\delta-U(v)|\le C_A\delta$。$P(2)=2+8/6=10/3$，因此由 $P$ 的严格递增性知 $U(10/3)=2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+仍用 $1-\cos\alpha\ge2\alpha^2/\pi^2$。第一段至多 $4^{1/3}n^{-1/3}$；第二段至多 $\pi^2/(n\alpha^2)=\pi^2 4^{-2/3}n^{-1/3}$。所以对 $n\ge4$，$C'=(4^{1/3}+\pi^2 4^{-2/3})/\pi$ 可用。利用 $|J_n(ne)|\le1$ 处理 $n=1,2,3$，例如取 $\widetilde C=\max(C',3^{1/3})$，所有 $n$ 适用。正弦尾和至多 $2\widetilde C\sum_{n>N}n^{-4/3}\le6\widetilde C N^{-1/3}$，其中最后比较 $\int_N^\infty x^{-4/3}dx$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+第 $n$ 个正弦系数是 $2J_n(ne_n)/n$（端点也成立），由 (36.6)，乘 $n^{4/3}$ 后趋于 $2^{4/3}\operatorname{Ai}(2^{1/3}s)$。若 $s>0$，(35.7) 给
+$$
+ nD(1-sn^{-2/3})\longrightarrow
+ \frac{2\sqrt2}3s^{3/2}.
+$$
+两者的过渡量均依赖于 $(1-e)n^{2/3}$。固定 $e<1$ 的指数估计在 $1-e$ 约为 $n^{-2/3}$ 时不再随 $n$ 指数趋零；三次相位的积分则在此尺度上给出有内容的 $n^{-1/3}$ 首项。
+
+</div>

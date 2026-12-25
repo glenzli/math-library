@@ -42,6 +42,8 @@
 33. [质量墙变宽时，零模之外还会出现多少对束缚态](33_dirac_tanh_wall_partner_potentials_and_bound_spectrum.md)
 34. [第三十四章　一维量子谐振子为什么有一列完整的离散能级](34_harmonic_oscillator_hermite_basis_and_self_adjoint_spectrum.md)
 35. [第三十五章　量子振子的波包可以转一圈回来，为什么宽度不总是圆形](35_coherent_gaussian_states_and_covariance_rotation.md)
+36. [第三十六章　单模高斯混合态的协方差为何足以给出纯度与熵](36_one_mode_gaussian_density_kernel_and_thermal_spectrum.md)
+37. [第三十七章　两个连续坐标组成的纯高斯态，为何单独看一边会得到热谱](37_two_mode_pure_gaussian_schmidt_and_reduced_entropy.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -70,3 +72,5 @@
 第三十二章证明一维 Dirac 质量符号与手征零模、Fredholm 指标；第三十三章由伙伴势递降穷尽双曲正切界面的开隙谱并计算附加态到达带边的尺度。
 
 第三十四章建立一维谐振子的 Hermite 完备基、自伴谱与微分算子图核心；第三十五章构造相干态，从位置动量的行列式不确定性等号刻画高斯态，证明谐振演化中的协方差精确旋转。
+
+第三十六章构造单模 Gaussian 密度核，证明协方差行列式控制正性、热谱、纯度及熵；第三十七章用热核得到双模纯 Gaussian 的 Schmidt 展开及约化谱、偏转置迹范数与跨系统二次矩相关。

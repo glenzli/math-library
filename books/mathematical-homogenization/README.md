@@ -42,6 +42,8 @@
 31. [临界对比谱带与点质量弦极限](31_critical_contrast_spectral_bands_and_point_mass_limit.md)
 32. [导热材料没有共同周期，为什么调和平均仍然对](32_quasiperiodic_conduction_resistance_and_torus_averaging.md)
 33. [有界正确子能给一阶误差，极慢的拍频却能拖过每一个幂](33_small_divisors_bounded_correctors_and_slow_conduction.md)
+34. [第三十四章　随机层的温度曲线不仅有高斯波动，它的两个端点还必须保持固定](34_random_layer_dirichlet_profile_functional_clt.md)
+35. [第三十五章　有体源时，同一个随机热阻怎样同时改变温度与端点通量](35_random_layer_source_corrector_and_joint_gaussian_flux.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -66,3 +68,5 @@
 第三十章用传递矩阵求临界对比下残留的软层相位与硬层惯性；第三十一章给出点质量弦的全部极限谱带及其高序号宽度。
 
 第三十二章以一维通量守恒证明准周期热阻的均匀平均及梯度缺陷；第三十三章给有界正确子速率、小除数慢收敛例和相位平均导热偏差。
+
+第三十四章将随机层表观系数中心极限推广到整条 Dirichlet 温度曲线的 Brownian bridge 及精确有限层协方差；第三十五章给出确定体源下温度与数学通量的联合高斯正确子、独立性与时间变换桥分解。

@@ -1863,3 +1863,74 @@ $$
 若 $M$ 不列满秩，存在非零向量 $v$ 使 $Mv=0$。取每个分量充分大的正向量 $C_0$，使 $C_0$ 与 $C_0+v$ 都非负。它们的理论伪谱均值完全一样；任何固定的线性恢复器 $R$ 对这两个均值的输出也一样，不可能分别恢复两个不同的输入谱。这证明了不可能存在对全部非负输入谱都无偏的线性恢复器。它不否认改变观测集合、使用额外统计量，或对输入谱作先验限制可能恢复部分信息。
 
 </div>
+
+## 第34章　角谱的大角阶尾部，怎样决定天空随机场在小角度上的起伏
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$\sum_{\ell\ge1}(2\ell+1)\ell^{-3}$ 与 $\sum\ell^{-2}$ 同阶收敛，故固定方向方差有限。$\beta=3$，由 (34.6) 得 $D(\theta)\asymp\theta$。加入任何有限 $C_0\ge0$ 给方差增加 $C_0/(4\pi)$，仍然有限；零阶随机项在两点差中抵消，所以 $D(\theta)$ 完全不变。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+(34.3) 给 $K(\theta)=3A\cos\theta/(4\pi)$，故 $D(\theta)=3A(1-\cos\theta)/(2\pi)$。由于 $1-\cos\theta\sim\theta^2/2$，$D(\theta)/\theta^2\to3A/(4\pi)$。代入 (34.8) 也给 $3A\cdot2/(8\pi)=3A/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由临界阶的 (34.6)，存在常数 $a,b>0$ 使小 $\theta$ 时
+$a\log(1/\theta)\le D(\theta)/\theta^2\le b\log(1/\theta)$，所以比值趋无穷；另一方面 $D(\theta)\le b\theta^2\log(1/\theta)\to0$。后者即两点趋近时的均方连续性，与有限方差的协方差连续性相符；前者说明平方律不成立，是更强的正则性问题。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由 Legendre 多项式的奇偶性，$P_\ell(-1)=(-1)^\ell$。仅有偶数阶时 (34.4) 在 $\theta=\pi$ 的所有项为零，因此增量方差零。仅有奇数阶时，(34.3) 得 $K(\pi)=-K(0)$。若非零，这表示对跖点具有完全负相关（零均值时其和的方差为零）。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+由独立系数和球谐加法公式的对角形式，
+$\mathbb E|X(\boldsymbol n)-X_L(\boldsymbol n)|^2=(4\pi)^{-1}\sum_{\ell>L}(2\ell+1)C_\ell$。因 $C_\ell\asymp\ell^{-\beta}$ 且 $\beta>2$，积分比较得该尾量 $\asymp L^{2-\beta}$。方向无关因为 $\sum_mY_{\ell m}(\boldsymbol n)^2=(2\ell+1)/(4\pi)$ 是常数。
+
+</div>
+
+## 第35章　天空图看起来平滑，是否意味着每次实现都具有同样阶数的导数
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$\beta=5$，所以几乎必然 $X\in H^s$ 当 $s<3/2$，而 $s\ge 3/2$ 时几乎必然不属于。命题 35.3 给所有 $0<\gamma<1$ 的 Hölder 修改，没有由此推出一阶经典路径导数必然存在。因为 $\sum(2\ell+1)\ell(\ell+1)\ell^{-5}$ 与 $\sum\ell^{-2}$ 同阶收敛，定理 35.4 给均方一阶方向导数存在。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$\beta=4$ 对应临界 $(\beta-2)/2=1$，定理 35.2（其共同比值收敛事件）给几乎必然对全部 $0\le s<1$ 属于 $H^s$，但不属 $H^1$。命题 35.3 给任意固定 $0<\gamma<1$ 的 Hölder 连续修改（例如 $\gamma=1/2$），故仍有连续修改；$H^1$ 正则性与连续性并非同义。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+(35.5) 自然成立（仅一个有限角阶）。方向导数的方差为 $(2\cdot2+1)A\cdot2(2+1)/(8\pi)=15A/(4\pi)$。该式没有依赖基点或切向，原因是固定点处方向导数平方和为梯度平方和的一半，且球谐加法公式使后者常数化。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$\beta=3$ 的界给 $\min(1,(\beta-2)/2)=1/2$。取 $\alpha=5/12$（介于 $1/3$ 与 $1/2$），再取 $p=36$，则 $p(\alpha-\gamma)=36(5/12-1/3)=3>2$。由高斯增量矩 $\mathbb E|\Delta X|^p\le C\theta^{p\alpha}$，二维 Kolmogorov 定理给所需的 $1/3$-Hölder 修改。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+有限角阶 $L$ 上，
+$$
+ \operatorname{Cov}(X_L(\boldsymbol n_0),\partial_{\boldsymbol e}X_L(\boldsymbol n_0))
+ =\sum_{\ell=0}^L C_\ell\sum_m Y_{\ell m}(\boldsymbol n_0)\partial_{\boldsymbol e}Y_{\ell m}(\boldsymbol n_0).
+$$
+角阶内的和是 $\frac12\partial_{\boldsymbol e} \sum_mY_{\ell m}^2=0$，因为加法公式对角和为常数。由 (34.2)、(35.5) 和定理 35.4，两个变量族各自在概率空间的 $L^2$ 中收敛，Cauchy 不等式保证协方差随之收敛，故极限协方差仍零。两变量共同高斯，因为它们是高斯有限展开的 $L^2$ 极限；共同高斯且协方差为零，故独立（退化零方差也成立）。
+
+</div>

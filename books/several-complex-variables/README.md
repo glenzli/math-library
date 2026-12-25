@@ -129,6 +129,34 @@
 119. [Dolbeault–Serre 对偶与负线丛消失](119_dolbeault_serre_duality_and_negative_bundles.md)
 120. [Nakano 正性与向量丛消失](120_nakano_positivity_and_vector_bundle_vanishing.md)
 121. [Griffiths 正性与 Demailly–Skoda 扭转](121_griffiths_positivity_and_demailly_skoda_twist.md)
+122. [全纯子丛、商丛与曲率比较](122_hermitian_subbundles_and_quotient_curvature.md)
+123. [线性系、射影映射与诱导度量](123_linear_systems_and_projective_metrics.md)
+124. [正线丛与有限阶截面插值](124_positive_line_bundles_and_finite_jet_interpolation.md)
+125. [从有限阶插值到 Kodaira 射影嵌入](125_kodaira_embedding_by_compactness.md)
+126. [复环面的平坦 Hodge 结构与周期](126_complex_tori_flat_hodge_structure_and_periods.md)
+127. [Riemann 形式与复环面的极化](127_riemann_forms_and_polarized_complex_tori.md)
+128. [主极化与 Siegel 周期矩阵](128_principal_polarizations_and_siegel_period_matrices.md)
+129. [theta 级数与极化线丛的截面](129_theta_functions_and_line_bundle_sections.md)
+130. [平坦线丛与 Picard 复环面](130_flat_line_bundles_and_picard_torus.md)
+131. [一般复环面为何可以非射影](131_generic_nonprojective_complex_tori.md)
+132. [Beltrami 张量与复结构的可积性](132_beltrami_differentials_and_integrability.md)
+133. [Kodaira–Spencer 类与二阶延拓障碍](133_kodaira_spencer_classes_and_second_order_obstructions.md)
+134. [分次 Lie 括号与高阶形式变形递推](134_graded_brackets_and_formal_deformation_recursion.md)
+135. [Tian–Todorov 括号恒等式与形式无障碍](135_tian_todorov_bracket_and_formal_unobstructedness.md)
+136. [Kuranishi 型方程与 Sobolev 障碍映射](136_kuranishi_equation_and_sobolev_obstructions.md)
+137. [Tian–Todorov 递推的收敛控制](137_convergent_tian_todorov_majorants.md)
+138. [Beltrami 变形中的全纯体积形式](138_holomorphic_volume_forms_under_beltrami_deformation.md)
+139. [周期映射微分与局部 Torelli 现象](139_period_map_derivative_and_local_torelli.md)
+140. [全纯张量的 Bochner 恒等式](140_bochner_identity_for_holomorphic_tensors.md)
+141. [Ricci 平坦度量、典范丛 holonomy 与有限商](141_ricci_flat_metrics_canonical_holonomy_and_quotients.md)
+142. [全纯辛形式与超 Kähler 度量](142_holomorphic_symplectic_forms_and_hyperkahler_metrics.md)
+143. [超 Kähler 旋转与 twistor 周期二次曲线](143_hyperkahler_rotations_and_twistor_period_conic.md)
+144. [四次 K3 曲面的陈数与 Hodge 数](144_quartic_k3_surfaces_chern_and_hodge_numbers.md)
+145. [Hodge 指标定理与复曲面的交叉形式签名](145_hodge_index_and_surface_intersection_signatures.md)
+146. [K3 周期域与固定极化的局部变形](146_k3_period_domain_and_polarized_local_deformation.md)
+147. [整数 Hodge 类与 Noether–Lefschetz 跳跃](147_integral_hodge_classes_and_noether_lefschetz_loci.md)
+148. [CR 超曲面、Levi 形式与接触分布](148_cr_hypersurfaces_levi_and_contact_geometry.md)
+149. [Heisenberg CR 模型与 Fourier–Fock 约化](149_heisenberg_cr_model_and_fourier_fock_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -245,3 +273,31 @@
 第一百一十八章推广 Kähler 交换子，计算曲率特征值并推出 Kodaira 消失；第一百一十九章由调和代表与积分配对建立 Serre 对偶，给出负线丛和射影空间上同调的解析证明。
 
 第一百二十章计算高秩曲率交换子的精确形式，证明 Nakano 消失；第一百二十一章用反对称张量区分正性，并以 Gaussian 四阶矩证明行列式扭转定理。
+
+第一百二十二章推导 Chern 联络的分块曲率并比较子丛与商丛正性，计算 Grassmann 行列式；第一百二十三章通过无基点线性系的商度量刻画曲率微分核，以及射影嵌入的点与一阶方向分离。
+
+第一百二十四章用爆破的例外曲率与 Kodaira 消失解决有限点高阶 Taylor 插值；第一百二十五章用紧性、混合乘积及 Veronese 映射得到 Kodaira 嵌入，并证明所有足够高的幂都可嵌入。
+
+第一百二十六章以格和 Fourier 模式计算复环面的 Hodge 上同调、全纯映射与整数周期；第一百二十七章由整 Riemann 形式构造格因子、Hermitian 度量及曲率，证明射影性充要条件并计算乘积极化。
+
+第一百二十八章从整辛基构造归一化 Siegel 周期矩阵，证明对称正虚部的充要性及两种基变换；第一百二十九章推导 theta 格因子、曲率、Fourier 递推及高幂全部截面基与 $\ell^g$ 维数公式。
+
+第一百三十章通过 ddᶜ、平坦酉字符和指数正合列完成复环面线丛分类；第一百三十一章用一般周期矩阵、整型别的真多项式约束与 Baire 定理构造非射影环面，并说明其全局亚纯函数性质。
+
+第一百三十二章以 Beltrami 图像及 Lie 括号推导复结构可积条件；第一百三十三章建立一阶 Kodaira–Spencer 类及二阶不变量，证明复环面的常系数方向可实现，并构造非交换紧商空间的实际非零障碍。
+
+第一百三十四章构造切丛值微分分次 Lie 代数，证明 Bianchi 型恒等式和任意高阶障碍递推；第一百三十五章用顶次形式收缩、Tian–Todorov 括号及 ddᶜ 引理证明紧 Kähler 典范丛平凡情形的形式无障碍，明确区分解析收敛。
+
+第一百三十六章由 Sobolev 增益与压缩映射构造 Kuranishi 规范小解并证明有限维障碍判据；第一百三十七章固定 Green 求解算子，以 Catalan 控制证明 Tian–Todorov 全阶收敛及局部实际全纯族存在，区分半普适模空间的额外问题。
+
+第一百三十八章计算新体积形式与散度规范的精确闭性条件；第一百三十九章由显式周期线收缩微分证明局部 Torelli，并说明 Griffiths 型别横截性的边界。
+
+第一百四十章由截面范数公式推出 Ricci 曲率下的全纯张量消失与平行性；第一百四十一章利用 Calabi–Yau 存在性输入、平坦典范丛及双层平坦商区分实第一陈类、整体 holonomy 和全纯体积形式。
+
+第一百四十二章用 Bochner、平行斜算子正平方根归一及四元数关系构造超 Kähler 度量；第一百四十三章计算球面旋转的全纯辛形式、twistor 周期二次曲线和三平面体积多项式。
+
+第一百四十四章由限制列、伴随及陈类计算四次 K3 的 Hodge 图与变形维数；第一百四十五章用实四维 Hodge 星证明曲面指标定理，计算 K3 签名和具体曲线自交数。
+
+第一百四十六章由 K3 交叉形式与局部 Torelli 构造二次周期域、极化局部坐标；第一百四十七章用指数正合列证明 Lefschetz (1,1) 定理、极化局部正性及一般 Picard 秩和 Noether–Lefschetz 超平面。
+
+第一百四十八章从内蕴复切括号建立 CR Levi 与接触分布、Reeb 场；第一百四十九章计算 Heisenberg 模型水平场、CR Fourier 正频 Fock 投影及带衰减边界核。

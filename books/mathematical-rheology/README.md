@@ -40,6 +40,8 @@
 31. [信号已经到了，为什么曲线还能平滑得像什么都没发生](31_square_root_wave_number_and_smooth_front.md)
 32. [第三十二章　卸掉所有外力之后，分数阶材料为什么还能慢慢恢复](32_fractional_creep_pulses_and_moment_cancellation.md)
 33. [第三十三章　恢复很慢和永久拉长，到底是不是一回事](33_positive_retardation_spectra_recovery_and_work.md)
+34. [第三十四章　正松弛谱的有限支路近似，能否更多地保留速率矩](34_positive_relaxation_gauss_quadrature_and_lower_bounds.md)
+35. [第三十五章　除了正支路下界，能否构造一个上界把真实松弛核夹在中间](35_positive_relaxation_radau_upper_bounds_and_monotone_brackets.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -62,3 +64,5 @@
 第三十章把正松弛连续谱联入空间动量守恒，分别用谱总量和一阶矩控制最早波前与阶跃跳幅；第三十一章给出具有连续前沿的可精确反演模型，区分真实到达与仪器阈值对应的延迟。
 
 第三十二章反解分数阶蠕变及有限脉冲，证明加载积分矩抵消如何加速晚期恢复；第三十三章从正迟滞谱分离永久应变和慢恢复，证明长加载使相对衰减速率降低，推导幂律尾部与脉冲总功。
+
+第三十四章构造紧支撑正松弛谱的 Gauss 正权支路，并证明 Hermite 余项和松弛核、Stieltjes 变换下界；第三十五章以左端 Radau 正权上界给出逐阶单调夹逼和可计算的核/应力误差界。

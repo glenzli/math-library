@@ -179,6 +179,16 @@
       "title": "第三十三章　恢复很慢和永久拉长，到底是不是一回事"
     },
     {
+      "id": "positive-relaxation-gauss-quadrature-lower-bounds",
+      "file": "34_positive_relaxation_gauss_quadrature_and_lower_bounds.md",
+      "title": "第三十四章　正松弛谱的有限支路近似，能否更多地保留速率矩"
+    },
+    {
+      "id": "positive-relaxation-radau-upper-bounds-monotone-brackets",
+      "file": "35_positive_relaxation_radau_upper_bounds_and_monotone_brackets.md",
+      "title": "第三十五章　除了正支路下界，能否构造一个上界把真实松弛核夹在中间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

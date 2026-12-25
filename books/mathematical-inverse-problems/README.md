@@ -38,6 +38,8 @@
 29. [只回看一半的扩散时间，为什么误差有幂律上界却没有统一的幂律等价](29_intermediate_heat_recovery_holder_envelope_and_spectral_gaps.md)
 30. [第三十章　一张半径对称的投影，怎样还原每层圆环的密度](30_radial_abel_projection_and_half_order_inversion.md)
 31. [第三十一章　有噪的 Abel 投影应当在多宽的范围上作差](31_abel_uniform_noise_regularization_and_sharp_holder_rate.md)
+32. [第三十二章　给出区间上所有的矩，怎样知道它们确实属于一个非负测度](32_hausdorff_moment_sequences_and_bernstein_reconstruction.md)
+33. [第三十三章　有限矩代数上可以反解，为何 Hilbert 矩阵的误差却按指数放大](33_shifted_legendre_moment_inversion_and_hilbert_conditioning.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -54,3 +56,5 @@
 第二十八章给反热初温恢复的对数极限及最坏误差首项；第二十九章用中间温度的精确最优滤波区分 Hölder 包络、谱节点与间隙。
 
 第三十章从径向弦投影推导 Abel 半阶积分、精确反演和值域判据与不稳定性；第三十一章利用相邻积分核抵消得到确定性均匀噪声下的差分正则化，并以局部 Hölder 凸起证明匹配的最坏误差率。
+
+第三十二章证明 Hausdorff 全矩非负差分判别及 Bernstein 格点测度逼近；第三十三章以移位 Legendre 多项式精确反演低阶矩、求 Hilbert 条件数指数率及先验约束下的截断误差。

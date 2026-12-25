@@ -48,6 +48,8 @@
 39. [临界 Ising 相关的 Cauchy 乘积与幂律](39_ising_critical_diagonal_cauchy_product_and_exponent.md)
 40. [正则树上的硬核格气：边界影响为什么有精确阈值](40_hard_core_tree_messages_and_exact_uniqueness_threshold.md)
 41. [临界边界影响只按平方根变弱，单条路径的相关却仍是指数小](41_hard_core_tree_critical_boundary_decay_and_staggered_order.md)
+42. [第四十二章　当邻点只为高低之差付出能量，整个随机表面怎样摆动](42_discrete_gaussian_free_field_graph_energy_and_resistance.md)
+43. [第四十三章　为什么二维高斯自由场的高度涨落只按对数增长](43_gaussian_free_field_torus_dimension_and_logarithmic_variance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -80,3 +82,5 @@
 第三十八章由有序侧的 Toeplitz 对角相关和强 Szegő 极限求出正相磁化；第三十九章直接计算临界 Cauchy 行列式，从相邻格距的相关比推出四分之一次幂。
 
 第四十章由腔消息和严格长度收缩求硬核格气 Gibbs 唯一性阈值；第四十一章算临界边界衰减、超临界根密度开口及路径相关。
+
+第四十二章建立有限图高斯自由场与图 Laplace 逆的协方差、单位流变分及有效电阻；第四十三章在周期格点求一维线性、二维对数与高维有限的涨落，并计算最近邻差值和质量截断。

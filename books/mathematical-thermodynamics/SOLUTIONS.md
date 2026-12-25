@@ -1940,3 +1940,84 @@ $$
 定理 38.5 说的是两个不同模型的曲线能够任意接近，不是它们精确相等。实解析延拓的唯一性并不自动给出对观测误差的稳定性。两条结论分别对应严格等式及近似数据，因此一致。
 
 </div>
+
+## 第39章　为什么谐振子各自难以被激发，一块低温晶体的热容却能呈现幂律
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+取 $x=\omega/T$。由 (39.3)，$\mathcal C(x)/(x^2\exp(-x))\to1$，而 $\mathcal C(2x)/(x^2\exp(-x))\sim4\exp(-x)\to0$。所以总热容除以上述量趋于一。高温时 $x\to0$，每模态的权重趋于一，故总热容趋于二。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$d=1$ 时 $G=M/\Omega$ 且 $\Gamma(3)=2,\zeta(2)=\pi^2/6$，故低温系数为 $M\pi^2/(3\Omega)$。由 (39.7)，$C_1/M=1-\Omega^2/(36T^2)+O(T^{-4})$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+换元后两项分别为 $GT^d\int_0^{\Omega/T} x^{d-1}\mathcal C(x)dx$ 与 $HT^{d+2}\int_0^{\Omega/T}x^{d+1}\mathcal C(x)dx$。由定理 39.2 得全上限均为无穷时对应积分值。第一项截断误差绝不可以只从定理 39.2 写成 $o(T^d)$ 就认为够用。实际对于 $\Omega/T\ge1$，尾积分至多常数倍 $\int_{\Omega/T}^\infty x^{d+1}\exp(-x)dx$，整数次分部积分给一个次数 $d+1$ 的多项式乘 $\exp(-\Omega/T)$。所以乘 $T^d$ 后比任意固定正的 $T$ 幂次都小，尤其为 $o(T^{d+2})$。第二项本身用可积尾趋零即得 $o(T^{d+2})$，故结论成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+频率小于 $\omega$ 的计数是 $(2\pi)^{-d}(\sigma_{d-1}/d)(\omega/c)^d$。对 $\omega$ 求导，$G=\sigma_{d-1}(2\pi)^{-d}c^{-d}$。独立分支可加，故两分支每单位体积的热容除以 $T^d$ 的极限是
+$$
+ \frac{\sigma_{d-1}}{(2\pi)^d}(c_1^{-d}+c_2^{-d})
+        \Gamma(d+2)\zeta(d+1).
+$$
+不需要把两种速度先作平均。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+在整个区间 $\omega\ge\omega_0$ 上，$\mathcal C(\omega/T)=(\omega/T)^2\exp(-\omega/T)(1+o(1))$，相对误差对 $\omega$ 一致趋零。令 $\omega=\omega_0+Ty$，积分热容等价于
+$$
+ G T^{-1}\exp(-\omega_0/T)
+   \int_0^{(\omega_1-\omega_0)/T}(\omega_0+Ty)^2\exp(-y)\,dy.
+$$
+将积分域外补零，因 $T$ 小且区间内 $\omega\le\omega_1$，被积函数由 $\omega_1^2\exp(-y)$ 支配，逐点趋于 $\omega_0^2\exp(-y)$，故积分趋 $\omega_0^2$。单个频率最低的离散模态前因子为 $\omega_0^2T^{-2}$，连续密度多积分了一个宽度约 $T$ 的频率区间，前因子相应少一阶逆温度。
+
+</div>
+
+## 第40章　有限晶格在降温时先看见能隙，还是先看见 Debye 幂律
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$L=2$ 时索引代表取 $\{-1,0\}$；每个非零分量贡献 $\sin^2(\pi/2)=1$。最低频率是 $2c$，且恰一个非零坐标的选择数为 $d$，因为正负索引在模二中相同。$d=1$ 时去掉零后只剩一项，总热容恰为 $\mathcal C(2c/T)$。此时 (40.3) 需要把重数 $2d$ 改成 $d$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+每点热容的高温极限是 $(L^d-1)/L^d$。由 (39.3)，
+$$
+ c_L(T)=1-L^{-d}-\frac1{12L^d T^2}\sum_n\omega_L(n)^2+O(T^{-4}),
+$$
+零索引加入平方和无影响。因为 $L^{-1}\sum_{n\in I_L}\sin^2(\pi n/L)=1/2$（用 $\cos(2\pi n/L)$ 的根单位和为零），$\sum_n\omega_L(n)^2/L^d=2dc^2$，二阶修正即 $-dc^2/(6T^2)$。固定 $L$ 时余项的估计来自有限多模态的 Taylor 公式。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$d=1$ 时 $\sigma_0=2$，$\Gamma(3)\zeta(2)=\pi^2/3$，(40.5) 给系数 $\pi/(3c)$。故先取 $L\to\infty$ 后取 $T\downarrow0$ 的归一化极限为 $\pi/(3c)$；由 (40.3)，固定有限 $L$ 的 $T^{-1}c_L(T)$ 趋于零，再取 $L\to\infty$ 仍是零。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+把 (40.1) 的分母分别改为 $L_i$，索引取 $\prod I_{L_i}$。固定 $n\ne0$ 时，$L\sin(\pi n_i/L_i)\to\pi n_i/\alpha_i$，故各项热容趋于所写的项。对于域内的索引，由正弦弦下界及 $L_i\le\alpha_i L$，频率除以 $T_L$ 至少为
+$4\sqrt{\sum_i n_i^2/\alpha_i^2}/\tau\ge4|n|/(\tau\max_i\alpha_i)$。
+利用 $\mathcal C$ 单调和指数衰减，在 $\mathbb Z^d$ 上有可和的统一支配。域外补零后由支配收敛得到结论。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+任意固定紧区间 $[\tau_0,\tau_1]\subset(0,\infty)$ 上，每项关于 $\tau$ 连续且由 $\mathcal C(2\pi|n|/\tau_1)$ 支配，该和式有限，故一致收敛给连续性。因 $\mathcal C$ 严格递减，非零索引的每一项随 $\tau$ 严格增加；正项和的差至少是某一项的严格正差，故 $F_d$ 严格递增。由 (40.7)，$F_2(\tau)/\tau^2$ 在 $\tau\downarrow0$ 时趋零；$\tau\to\infty$ 时趋
+$\sigma_1(2\pi)^{-2}\Gamma(4)\zeta(3)=3\zeta(3)/\pi$（$\sigma_1=2\pi$）。
+
+</div>

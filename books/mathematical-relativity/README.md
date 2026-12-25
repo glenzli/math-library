@@ -56,6 +56,8 @@
 45. [第四十五章　引力波过去以后，落体为什么还在继续靠近](45_sandwich_gravitational_wave_symplectic_velocity_memory.md)
 46. [无限久之前就开始膨胀的坐标，为什么仍可能漏掉半个时空](46_de_sitter_global_embedding_flat_patch_and_geodesic_completeness.md)
 47. [一个永远存在的观测者，为什么看不见整颗空间三球](47_de_sitter_conformal_horizons_and_static_observer_diamond.md)
+48. [第四十八章　一群自由下落的钟，什么时候会在有限固有时内聚在一起](48_timelike_jacobi_raychaudhuri_and_focusing_bound.md)
+49. [第四十九章　宇宙的过去聚焦是否一定意味着时空曲率无穷大](49_flrw_congruence_energy_condition_and_curvature_boundary.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -88,3 +90,5 @@
 第四十四章由 Brinkmann 真空平面波推导 Rosen 网格与测地束会聚；第四十五章用辛传递与弱波展开求平直后区的速度记忆和延迟焦点。
 
 第四十六章由环境超曲面证明 de Sitter 全局测地完备并求平直片的过去仿射长度；第四十七章以共形时间识别观测者的两个宇宙学视界及其静态因果域。
+
+第四十八章由类时 Jacobi 矩阵推导 Raychaudhuri 膨胀、剪切与涡量，证明无转动束的有限固有时聚焦界；第四十九章把共动 FLRW 聚焦条件连接 Einstein 方程与曲率不变量，区别幂律曲率发散和 Milne 坐标退化。

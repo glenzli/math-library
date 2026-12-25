@@ -219,6 +219,16 @@
       "title": "第四十一章　临界边界影响只按平方根变弱，单条路径的相关却仍是指数小"
     },
     {
+      "id": "discrete-gaussian-free-field-graph-energy-and-resistance",
+      "file": "42_discrete_gaussian_free_field_graph_energy_and_resistance.md",
+      "title": "第四十二章　当邻点只为高低之差付出能量，整个随机表面怎样摆动"
+    },
+    {
+      "id": "gaussian-free-field-torus-dimension-and-logarithmic-variance",
+      "file": "43_gaussian_free_field_torus_dimension_and_logarithmic_variance.md",
+      "title": "第四十三章　为什么二维高斯自由场的高度涨落只按对数增长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

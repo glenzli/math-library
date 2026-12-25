@@ -2299,3 +2299,108 @@ $$
 **47.5　解。** 由度量，$\Gamma^r_{t_s t_s}=f f'/2$。静止四速度只含 $u^{t_s}=f^{-1/2}$，故加速度径向分量为 $a^r=f'/2=-H^2r$，指向内，大小 $\sqrt{g_{rr}(a^r)^2}=H^2r/\sqrt f$。对光线守恒量 $E=-g(\partial_{t_s},k)$，静止观测者测频 $\omega(r)=-g(u,k)=E/\sqrt f$，中心 $f(0)=1$ 给 $\omega(0)=E$；所以中心收频与当地发频之比为 $\sqrt{f(r)}$。当 $r\uparrow H^{-1}$，维持静止的加速度发散，而固定当地发频所对应的中心收频趋零，两者反映的是静态观测者族，不表示曲率在该处发散。
 
 </div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+由 $l'/l=\theta/3$，
+$$
+ \frac{l''}{l}=\frac{\theta'}3+\frac{\theta^2}9
+ =-\frac{\|S\|_{\mathrm F}^2+\operatorname{Ric}(U,U)}3
+$$
+其中使用无转动条件 $\Omega=0$。若 Ricci 收敛条件成立，则 $l''\le0$，因 $l>0$。于是当 $l'(\tau_0)<0$ 时，凹函数切线估计给
+$$
+ l(\tau)\le l(\tau_0)+l'(\tau_0)(\tau-\tau_0).
+$$
+其右侧在 $\tau-\tau_0=l(\tau_0)/|l'(\tau_0)|=3/|\theta_0|$ 时等于零。若参考线和 Jacobi 方程在此之前光滑延伸，$l$ 就不可能始终为正，必发生聚焦。这个证明把膨胀率估计转化为直接的体积半径凹性。它不需要在焦点处继续定义 $B=A'A^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$\mathcal R=0$ 给 $A''=0$，所以 $A(\tau)=\operatorname{diag}(1-a_1\tau,1-a_2\tau,1-a_3\tau)$。最先有一项变零的时刻为
+$$
+ \tau_*=\frac1{\max_i a_i}.
+$$
+初始形变矩阵是 $B(0)=-\operatorname{diag}(a_1,a_2,a_3)$，其转动部分为零，初始膨胀率 $\theta_0=-(a_1+a_2+a_3)$。一般上界为 $3/(a_1+a_2+a_3)$，因为 $\max_i a_i\ge(a_1+a_2+a_3)/3$，确有 $\tau_*\le3/|\theta_0|$。等号成立当且仅当所有 $a_i$ 相同，也就是初始剪切为零的各向同性情况。更强的方向性压缩会提前产生一个退化方向。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+由 $\mathcal R=0$，$A(\tau)=I+\tau\Omega_0$，具体为
+$$
+ A(\tau)=\begin{pmatrix}1&-a\tau&0\\a\tau&1&0\\0&0&1\end{pmatrix}.
+$$
+行列式 $1+a^2\tau^2>0$，体积 $V=1+a^2\tau^2$，膨胀率
+$$
+ \theta(\tau)=V'/V=\frac{2a^2\tau}{1+a^2\tau^2}.
+$$
+所有有限 $\tau$ 都没有焦点。初始 $\theta(0)=0,S(0)=0$，但 $\|\Omega(0)\|_{\mathrm F}^2=2a^2>0$，由 (48.3) 得 $\theta'(0)=2a^2$，与显式解相符。因初始无转动假设及负膨胀假设不成立，不能对它使用定理 48.4。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+矩阵方程为 $A''+\kappa^2 A=0$，且初值为各向同性，故
+$$
+ A(\tau)=\left(\cos(\kappa\tau)-\frac a\kappa\sin(\kappa\tau)\right)I.
+$$
+首个正焦时刻满足 $\tan(\kappa\tau)=\kappa/a$，且位于 $(0,\pi/(2\kappa))$，故 $\tau_*=\arctan(\kappa/a)/\kappa$。正数 $y$ 满足 $\arctan y<y$（对其导数与 $1$ 比较后积分），于是 $\tau_*<1/a$。初始膨胀率为 $-3a$，一般界恰为 $1/a$；这里严格较早聚焦，符合正的各向同性潮汐矩阵带来的 $\operatorname{Ric}(U,U)=3\kappa^2>0$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+对任意固定 $\mathbf a$，例 48.5 的四速度恒为 $(\sqrt{1+c_0^2|\mathbf a|^2},-c_0\mathbf a)$。它的 Minkowski 范数平方为 $-(1+c_0^2|\mathbf a|^2)+c_0^2|\mathbf a|^2=-1$，四加速度为零，故在全部 $\tau\in\mathbb R$ 都是光滑单位类时测地线。在 $\mathbf a=0$ 对初始标记求导，Jacobi 矩阵是 $(1-c_0\tau)I$，在 $\tau=1/c_0$ 变成零矩阵。失效的是从邻近初始标签到参考线正交空间位移的微分映射，而不是任一固定 $\mathbf a$ 的测地线轨迹。不同标签对应的事件固有时坐标未必相同时间，但在参考线上正交变分的三维秩已消失，正是本章指定的焦点定义。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+$\dot a/a=p/t$，$\ddot a/a=p(p-1)/t^2$。根据 (49.2)，
+$$
+ \theta=3p/t,\qquad \operatorname{Ric}(U,U)=3p(1-p)/t^2\ge0
+$$
+（$0<p\le1$）。在 $t_0$ 处的 $H_0=p/t_0$，所以过去正尺度区间 $(0,t_0]$ 的实际固有时长度是 $t_0$，而定理 49.2 的上界为 $t_0/p$，确实 $t_0\le t_0/p$。当 $p=1$ 时恰取等；若 $0<p<1$，因严格减速作用而更早遇到 $a=0$ 的坐标边界。这个比较单独不能判定端点是否为曲率奇点。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+以 (49.5) 计算。对 $p=2/3$，有 $p^2(p-1)^2+p^4=4/81+16/81=20/81$，所以
+$$
+ K=\frac{80}{27t^4}.
+$$
+对 $p=1/2$，对应两项都是 $1/16$，故 $K=3/(2t^4)$。两个曲率缩并均在 $t\downarrow0$ 发散。它们是坐标不变量，不能通过形式上改变某个坐标将其光滑化为一个具有有限曲率的时空事件。因此沿共动世界线在这个有限固有时端点不存在以光滑 Lorentz 度量连接的那种延拓，区别于 Milne 坐标边界。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+由 (49.3)，收敛条件为 $4\pi G\rho(1+3w)-\Lambda\ge0$。若 $\rho>0,w=-1,\Lambda=0$，则 $\rho(1+3w)=-2\rho$，得到 $\operatorname{Ric}(U,U)=-8\pi G\rho<0$，条件不成立。若无物质 $\rho=p=0$ 且 $\Lambda>0$，同样 $\operatorname{Ric}(U,U)=-\Lambda<0$。二者在共动加速度方程中都有 $\ddot a/a>0$，说明正的宇宙学常数或这种负压力源可以违反共动 Ricci 收敛条件。它们并不需要使能量密度本身为负。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+在固定 $\chi_0$ 与单位三维方向 $\mathbf n$ 下，Milne 轨迹的 Minkowski 坐标为
+$$
+ (T,\mathbf R)=(t\cosh\chi_0,\ t\sinh\chi_0\,\mathbf n).
+$$
+对 $t$ 求导，Minkowski 范数平方为 $-\cosh^2\chi_0+\sinh^2\chi_0|\mathbf n|^2=-1$，速度是常向量。故四加速度为零，并可将同一个线性式定义在 $t$ 的全部实数上。$t<0$ 时直线进入原未来光锥之外的区域，已经不属于原 Milne 的正尺度坐标片，但它在全局 Minkowski 时空依然是光滑单位类时测地线。此处共动束在原点发生聚焦，然而原点处时空平直，不是几何曲率奇点。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+$a=e^{Ht}$ 给 $\dot a/a=H$、$\ddot a/a=H^2$。因此
+$$
+ \theta=3H,\qquad \operatorname{Ric}(U,U)=-3H^2,\qquad K=12(H^4+H^4)=24H^4 .
+$$
+最后用了 $k=0$。过去指向的共动束初始膨胀率虽变成 $-3H<0$，但沿其切向的 Ricci 二次型仍为 $-3H^2<0$，因此定理 48.4 的收敛条件不满足。定理 49.2 也要求过去区间中 $\ddot a\le0$，这里实际上 $\ddot a>0$。共动线的固有时为 $t$，可以在这个正尺度坐标片向过去趋于 $-\infty$，故不违背任何一条有条件的聚焦定理。至于该时空片的非共动测地线是否有有限过去长度，应单独分析，如第 46 章所做，不能从共动时间范围直接判定。
+
+</div>

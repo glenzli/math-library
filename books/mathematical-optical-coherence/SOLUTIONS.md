@@ -1441,3 +1441,84 @@ $$
 低频 $|H_\phi^+|=|f|/B$，因而按 $|f|^{-2}$ 发散；从带内接近上截止时 $|H_\phi^+|=(2B-|f|)/B$，按 $(2B-|f|)^{-2}$ 发散。在传递为零的频点，不能用这个估计量；想让逆问题稳定，需要额外角度、先验约束或放弃这些不可辨频率。
 
 </div>
+
+## 第29章　有限区间上的带限相干核，究竟拥有多少接近完整的模态
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+平移区间时，$f(x)\mapsto f(x-a)$ 是 $L^2([-T,T])$ 到 $L^2([a-T,a+T])$ 的酉映射。核只依赖差值 $x-y$，故两算子由该酉映射共轭。对缩放，取 $g(x)=\sqrt b\, f(bx)$，其定义域为 $[-T/b,T/b]$ 且范数不变。$k_{bW}(x-y)=b k_W(bx-by)$，变量替换 $u=by$ 给 $(K_{bW}g)(x)=\sqrt b\,(K_W f)(bx)$（各积分用各自区间）。因此两谱相同，迹也相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+每个正特征值在 $(0,1)$ 内且至少有一个，故 $D=\sum\lambda_j(1-\lambda_j)>0$，而 $S-D=\sum\lambda_j^2>0$ 给 $D<S$。又 $|\sin(Ws)|\le W|s|$ 给 $|k_W|\le W/\pi$，所以
+$$
+ \sum\lambda_j^2=\int_{I\times I}|k_W(x-y)|^2dxdy
+ \le(2T)^2 W^2/\pi^2=S^2.
+$$
+因此 $1-S\le D/S<1$，$TW\downarrow0$ 导致 $S\to0$，从而 $D/S\to1$。真正投影的相应亏损恒为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+在 $x,y\in[-T,T]$ 时，$|W(x-y)|\le 2TW=a$。所以 $k_W(x-y)/(W/\pi)=\sin(W(x-y))/(W(x-y))$ 一致趋于一（零处按连续值）。平方积分除以 $S^2=(2T)^2W^2/\pi^2$ 正是这个比值平方在 $I\times I$ 上的平均，故趋于一。$R_{\rm eff}=S^2/\operatorname{tr}K^2$ 随之趋一，这不意味着其他特征值严格为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+在 $\lambda_j<\alpha$ 时 $\lambda_j(1-\lambda_j)\ge(1-\alpha)\lambda_j$，所以所求上界为 $D/(1-\alpha)$。归一化后丢掉的迹占比为 $\sum_{\lambda_j<\alpha}\lambda_j/S\le D/((1-\alpha)S)$。由 $S=2TW/\pi$ 和 (29.4)，当阈值固定时该占比为 $O_\alpha(\log(2TW)/(TW))\to0$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+紧正算子最大特征值存在，且 $\sum_j\lambda_j^2\le \lambda_{\max}\sum_j\lambda_j=\lambda_{\max} S$。左侧为 $S-D$，除以 $S>0$ 即得结论。大 $TW$ 时 $D/S\to0$，而 $\lambda_{\max}<1$，夹逼给 $\lambda_{\max}\to1$，并不意味着某个有限参数下可恰好达到一。
+
+</div>
+
+## 第30章　为什么一张带限积分核也能由微分方程的本征模态来描述
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$L_0 f=-((1-x^2)f')'$，故 $L_0 1=0$、$L_0 x=2x$。令 $p=(3x^2-1)/2$，$p'=3x$，由 $L_0p=-3(1-3x^2)=6p$。三个本征值是 $0,2,6$，与 $n(n+1)$ 相合。非零 $n$ 次多项式 $f$ 的最高次项为 $a x^n$（$a\ne0$），乘法 $c^2x^2f$ 的最高次项 $c^2 a x^{n+2}$ 不会被保持次数的 $L_0$ 抵消；当 $c>0$ 时整体次数升两阶。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+对共同算子域乃至它们相同的二次型域，$0\le c^2\int x^2|f|^2 dx\le c^2\|f\|^2$，所以 $L_0$ 的 Rayleigh 商 $\le L_c$ 的 Rayleigh 商 $\le L_0$ 的 Rayleigh 商加 $c^2$。二者自伴且有紧预解式，应用极小极大原理（取维数 $n+1$ 子空间上的最大 Rayleigh 商再取最小）得本征值间同样的夹逼。$L_0$ 的本征值为 $n(n+1)$，得所求。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+将 (30.4) 的计算中的 $c^2x^2$ 换成 $\gamma^2x^2$，差式成为
+$(x+y)(\gamma^2-c^2)(x-y) k_c(x-y)$，因为其余项仍由 sinc 方程抵消。若要求它对所有 $x,y$ 均为零，可选 $x+y\ne0$ 且 $x-y$ 小而非零，使 $k_c(x-y)\ne0$。故 $\gamma^2=c^2$，正参数假设给 $\gamma=c$。反向即引理 30.2。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+计算积分核
+$$
+ (F_c^*F_c)(x,y)=\int_{-1}^1\exp(ic t(y-x))dt
+                  =\frac{2\sin(c(x-y))}{c(x-y)}
+                  =\frac{2\pi}{c}k_c(x-y),
+$$
+在对角线上也按连续极限成立。另一方面
+$$
+ L_{c,x}\exp(icxy)
+ = (c^2 y^2(1-x^2)+2icxy+c^2x^2)\exp(icxy),
+$$
+括号的表达式关于 $x,y$ 对称，所以两边微分作用相同。把微分移过积分，并在 $y$ 上分部积分，两次端点项均含 $1-y^2$，对多项式消失，故 $L_c F_c f=F_c L_c f$。这里复核的使用与 Hilbert 空间伴随的共轭规则相容，$F_c^*F_c$ 的计算已经单独体现了共轭。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+由第30.1题的最高项论证，任何非零多项式 $f$ 若次数为 $n$，则 $L_c f$ 次数为 $n+2$（$c>0$）。而 $\chi f$ 次数至多 $n$，不能相等。Legendre 多项式的有限线性组合可在图范数中逼近域内元素，并不意味着基向量自身已经对角化扰动后的 $L_c$；共同本征模态需要对新算子作谱分解。定理 30.4 证明共同基存在，但它的非零本征函数都不可能是多项式。
+
+</div>

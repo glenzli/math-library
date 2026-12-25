@@ -179,6 +179,16 @@
       "title": "第三十三章　天空的一些区域看不清，角功率之间为何会串到一起"
     },
     {
+      "id": "isotropic-gaussian-sphere-increment-power-laws",
+      "file": "34_isotropic_gaussian_sphere_increment_power_laws.md",
+      "title": "第三十四章　角谱的大角阶尾部，怎样决定天空随机场在小角度上的起伏"
+    },
+    {
+      "id": "spherical-gaussian-sobolev-holder-directional-derivatives",
+      "file": "35_spherical_gaussian_sobolev_holder_and_directional_derivatives.md",
+      "title": "第三十五章　天空图看起来平滑，是否意味着每次实现都具有同样阶数的导数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

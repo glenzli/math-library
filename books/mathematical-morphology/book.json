@@ -199,6 +199,16 @@
       "title": "第三十七章　凸多边形的角被圆盘磨掉以后，究竟会损失多少面积"
     },
     {
+      "id": "planar-mixed-area-wulff-perimeter-inequality",
+      "file": "38_planar_mixed_area_wulff_perimeter_inequality.md",
+      "title": "第三十八章　用有方向偏好的模板膨胀，面积的一阶变化还能给出等周不等式吗"
+    },
+    {
+      "id": "anisotropic-opening-radius-area-preserving-dissipation",
+      "file": "39_anisotropic_opening_radius_and_area_preserving_dissipation.md",
+      "title": "第三十九章　异向模板何时能滚遍边界，曲率的变化为何会降低带权周长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

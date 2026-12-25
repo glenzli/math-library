@@ -189,6 +189,16 @@
       "title": "第三十五章　星光既可能因为温度较低而偏红，也可能沿途被削弱，能不能区分"
     },
     {
+      "id": "radial-brightness-hankel-visibility-limb-profiles",
+      "file": "36_radial_brightness_hankel_visibility_and_limb_profiles.md",
+      "title": "第三十六章　圆对称恒星亮度的频率曲线为什么会记录不同的径向矩"
+    },
+    {
+      "id": "radial-squared-visibility-analytic-uniqueness-moment-instability",
+      "file": "37_radial_squared_visibility_analytic_uniqueness_and_moment_instability.md",
+      "title": "第三十七章　平方可见度的精确唯一性，为什么并不保证亮度反演稳定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

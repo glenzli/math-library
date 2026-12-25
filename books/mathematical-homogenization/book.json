@@ -179,6 +179,16 @@
       "title": "第三十三章　有界正确子能给一阶误差，极慢的拍频却能拖过每一个幂"
     },
     {
+      "id": "random-layer-dirichlet-profile-functional-clt",
+      "file": "34_random_layer_dirichlet_profile_functional_clt.md",
+      "title": "第三十四章　随机层的温度曲线不仅有高斯波动，它的两个端点还必须保持固定"
+    },
+    {
+      "id": "random-layer-source-corrector-joint-gaussian-flux",
+      "file": "35_random_layer_source_corrector_and_joint_gaussian_flux.md",
+      "title": "第三十五章　有体源时，同一个随机热阻怎样同时改变温度与端点通量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

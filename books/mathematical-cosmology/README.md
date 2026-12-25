@@ -39,6 +39,8 @@
 31. [第三十一章　两张天球图只错开一点，能在多细的角尺度上相互认出](31_scale_invariant_two_shell_cross_spectrum_and_radial_window.md)
 32. [第三十二章　只有一片天空，角功率谱能够测得多精确](32_full_sky_cosmic_variance_and_joint_angular_spectra.md)
 33. [第三十三章　天空的一些区域看不清，角功率之间为何会串到一起](33_weighted_sky_pseudo_spectra_and_exact_mode_coupling.md)
+34. [第三十四章　角谱的大角阶尾部，怎样决定天空随机场在小角度上的起伏](34_isotropic_gaussian_sphere_increment_power_laws.md)
+35. [第三十五章　天空图看起来平滑，是否意味着每次实现都具有同样阶数的导数](35_spherical_gaussian_sobolev_holder_and_directional_derivatives.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -67,3 +69,5 @@
 第三十章从普通 Sachs–Wolfe 大尺度近似推导薄壳的尺度不变角谱和球 Bessel 平台；第三十一章把两个半径的互谱化成正角核，区分固定壳距与角阶附近的联合尺度。
 
 第三十二章从实球谐高斯系数严格求全空角谱宇宙方差与互谱协方差，并说明相关场斜率的条件方差；第三十三章建立加权天空的伪角谱耦合矩阵，给出余弦权重的精确均值及相邻角阶相关。
+
+第三十四章由无限各向同性 Gaussian 球谐角谱构造有限方差场并求小角增量幂律与临界对数；第三十五章判别几乎必然 Sobolev 阈值、Hölder 连续修改和均方方向导数。

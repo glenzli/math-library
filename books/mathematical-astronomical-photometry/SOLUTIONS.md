@@ -1595,3 +1595,82 @@ $$
 第四频数据于是提供模型一致性检验，而不是一个额外自由参数。若放弃仿射消光或黑体假设，则可能考虑额外物理参数，但那已是改变模型后的另一个识别问题。
 
 </div>
+
+## 第36章　圆对称恒星亮度的频率曲线为什么会记录不同的径向矩
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$V=w+(1-w)J_0(\kappa R)$，$M_2=(1-w)R^2$，$M_4=(1-w)R^4$。由 (36.4)，平方可见度为
+$$
+ 1-\tfrac12(1-w)R^2\kappa^2+
+ \left(\tfrac{(1-w)^2}{16}+\tfrac{1-w}{32}\right)R^4\kappa^4
+ +O(\kappa^6).
+$$
+若 $w=1$ 则可见度恒为一，两个修正系数都为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+均匀圆盘的径向密度为 $2r/R^2$，故 $M_2=R^2/2,M_4=R^4/3$。于是 $V=1-(\kappa R)^2/8+(\kappa R)^4/192+O(\kappa^6)$。薄圆环 $M_2=R^2$，同一半径下二阶项为 $-(\kappa R)^2/4$，其绝对值是均匀圆盘的两倍。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$\alpha=1$ 时总通量为 $\pi I_0R^2/2$。利用 (36.6)，$M_2=R^2/3,M_4=R^4/6$。又 $\Gamma(3)=2$，故 $z=\kappa R>0$ 时 $V=8J_2(z)/z^2$，零处取连续值一。这个比值的归一化亦可从 $J_2(z)\sim z^2/8$ 核对。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+概率测度下 Cauchy 给 $(\int r^2 d\mu)^2\le\int r^4d\mu$，等号当且仅当 $r^2$ 几乎处处为常数，即测度集中于某个半径。另一方面逐点 $r^4\le R^2r^2$，等号只有 $r=0$ 或 $r=R$，所以积分的等号恰当 $\mu$ 的质量全在这两个半径（任选概率分配）。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+由 $V^2=1+b_2\kappa^2+b_4\kappa^4+O(\kappa^6)$ 与 (36.4)，得 $M_2=-2b_2$，$M_4=32b_4-2M_2^2=32b_4-8b_2^2$。它们只给两个径向矩，不能确定任意亮度。例如在正的基径向密度上加入一个非零连续扰动 $h$，只需满足 $\int h=\int r^2h=\int r^4h=0$：可用四个不交区间的光滑函数与三个线性方程构造，取小扰动保持非负，即得到同样的矩而分布不同。
+
+</div>
+
+## 第37章　平方可见度的精确唯一性，为什么并不保证亮度反演稳定
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+两者的归一化径向测度相同，由 (36.2) 可见度相同，连平方数据也完全一致。若同时知道各自真实通量，就可由唯一的归一化测度乘该通量，恢复未归一化的径向通量测度；对于圆对称亮度函数，这确定 $2\pi rI(r)dr$，因而除面积零集外确定亮度函数。原点单个点的普通函数取值不由积分观测确定。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+由 (36.2) 对复数 $z$ 的角积分表示，
+$|\exp(i z r\cos\varphi)|\le\exp(r|\operatorname{Im}z|)\le\exp(R|\operatorname{Im}z|)$。对圆周及概率测度积分得所求界，且在紧复集上积分给整函数（也由前章级数已证）。若存在不同实零点具有有限实聚点，则由解析唯一性 $V$ 恒为零，与 $V(0)=1$ 矛盾。因此实轴上的零点只能是离散的，允许向无穷累积。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$T_1(2t-1)=2t-1$。变换 $t=(1+\cos\theta)/2$ 后，两个概率密度为 $1\pm\varepsilon\cos\theta$ 相对于 $d\theta/\pi$，故各质量一。基准下 $\int t\,d\lambda=1/2$，并且
+$$
+ \int_0^1 t(2t-1)d\lambda
+ =\pi^{-1}\int_0^\pi (1+\cos\theta)\cos\theta/2\,d\theta
+ =1/4 .
+$$
+所以两个一阶矩分别是 $1/2\pm\varepsilon/4$，差 $\varepsilon/2\ne0$。这说明 $N=0$ 时匹配质量，而不匹配 $t$ 一阶矩（即 $r$ 二阶矩）。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+令 $a_j=(KR)^{2j}/(4^j(j!)^2)$。从首个尾项 $j=N+1$ 起，$a_{j+1}/a_j=(KR)^2/[4(j+1)^2]\le (KR)^2/[4(N+2)^2]\le1/2$。故 $\sum_{j>N}a_j\le2 a_{N+1}$，乘 $2\varepsilon$ 得可见度差上界 $4\varepsilon a_{N+1}$。平方差再乘二，得到 $8\varepsilon a_{N+1}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+任取连续函数 $f$ 于 $[0,R]$ 与 $\delta>0$，对 $g(t)=f(R\sqrt t)$ 作一致多项式逼近，选次数 $J$ 的多项式 $p$ 使误差不超过 $\delta$。当 $N\ge J$，定理 37.3 中两测度对 $p(r^2/R^2)$ 的积分相同，因此
+$|\int f\,d\mu_+^{(N)}-\int f\,d\mu_-^{(N)}|\le2\delta$。
+$\delta$ 任意，得测试函数积分差趋零。弱意义的差与总变差距离不同；这里每一个有限 $N$ 的可见度数据并非在整段开区间上严格相同，故也不违反定理 37.1 的精确唯一性。
+
+</div>

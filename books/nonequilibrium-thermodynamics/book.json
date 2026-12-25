@@ -184,6 +184,16 @@
       "title": "第三十四章　先顺走一圈还是先逆走一圈，为什么不决定花多久"
     },
     {
+      "id": "periodic-diffusion-stationary-flux-and-entropy-production",
+      "file": "35_periodic_diffusion_stationary_flux_and_entropy_production.md",
+      "title": "第三十五章　在一个圆周上不断扩散，为什么还会有方向恒定的净流"
+    },
+    {
+      "id": "periodic-diffusion-corrector-and-einstein-relation",
+      "file": "36_periodic_diffusion_corrector_and_einstein_relation.md",
+      "title": "第三十六章　周期环境中的长时间位移方差，怎样与定常流联系起来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

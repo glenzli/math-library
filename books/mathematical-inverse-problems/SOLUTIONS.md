@@ -1706,3 +1706,98 @@ $$
 用练习 31.1 的公式，噪声核质量为 $2\sqrt{L-h}-2\sqrt L+4\sqrt h$，至多 $4\sqrt h$，故噪声项仍不超过 $4\delta/(\pi\sqrt h)$。两个无噪估计分别是 $F$ 在 $[0,h]$ 与 $[L-h,L]$ 上的平均，偏差均不超过 $M h^\alpha/(\alpha+1)$。所有积分只依赖于 $[0,L]$ 内的数据；通过选择单侧差分避免了任何区间外的外推。
 
 </div>
+
+## 第32章　给出区间上所有的矩，怎样知道它们确实属于一个非负测度
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由 (32.1)，差分为 $a^r(1-a)^q\ge0$。对应测度为 $\delta_a$，唯一性由定理 32.1。$b_{nk}=\binom nk a^k(1-a)^{n-k}$，因此对应格点二项概率分布。若 $a=0$，全部质量在 $k=0$；若 $a=1$，全部质量在 $k=n$；两种端点情形每一个 $\mu_n$ 都恰为 $\mu$，无需极限。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$m_r=\int_0^1 x^r dx$ 对应单位区间上的均匀概率测度。由 (32.2)，
+$$
+ b_{nk}=\binom nk\int_0^1 x^k(1-x)^{n-k}dx
+ =\frac{n!}{k!(n-k)!}\frac{k!(n-k)!}{(n+1)!}
+ =\frac1{n+1}.
+$$
+总质量为一。二阶矩为 $\sum_{k=0}^n (k/n)^2/(n+1)=(2n+1)/(6n)$（$n\ge1$），使用平方和公式。其极限为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+由 (32.5)，$\sum b_{nk} k/n=m_1$，$\sum b_{nk}k(k-1)/(n(n-1))=m_2$。因此
+$$
+ \int x^2d\mu_n
+ =\frac{n-1}{n}m_2+\frac{m_1}{n}
+ =m_2+\frac{m_1-m_2}{n}.
+$$
+偏差非负，因为 $m_1-m_2=\int x(1-x)d\mu\ge0$，且仅当测度质量全部集中于端点（包括零测度）时偏差为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+对有限测度上的两个平方可积函数 $x^{r/2}$ 与 $x^{r/2+1}$ 使用 Cauchy 不等式，即得 $(\int x^{r+1}d\mu)^2\le m_r m_{r+2}$。例 $m_0=1,m_1=1/2,m_2=0$，再令其余项全为零，是非负递减序列，但 $m_1^2=1/4>m_0m_2$，不可能来自这样的测度。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+将每个矩误差记为 $e_j$。由 (32.1)-(32.2)，
+$$
+ |\widetilde b_{nk}-b_{nk}|
+ \le\binom nk\sum_{j=0}^{n-k}\binom{n-k}j\,|e_{k+j}|
+ \le\delta\binom nk2^{n-k}.
+$$
+求和得到 $\sum_{k=0}^n|\widetilde b_{nk}-b_{nk}|\le\delta\sum_k\binom nk2^{n-k}=\delta3^n$。原来非负权重被可能有任意符号的误差扰动；这个最简单的上界随 $n$ 指数增大。即使原 $\mu_n$ 弱收敛，固定误差下也不能由此保证带噪权重的弱收敛或非负性。
+
+</div>
+
+## 第33章　有限矩代数上可以反解，为何 Hilbert 矩阵的误差却按指数放大
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+由 (33.1)，$p_2=\sqrt5(6x^2-6x+1)$，故 $a_2=\sqrt5(6m_2-6m_1+m_0)$。直接计算
+$\int_0^1(6x^2-6x+1)dx=2-3+1=0$，
+$\int_0^1 x(6x^2-6x+1)dx=3/2-2+1/2=0$，
+所以同时与常数 $p_0$ 和一次多项式 $p_1$ 正交。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$C_1=\left(\begin{smallmatrix}1&0\\-\sqrt3&2\sqrt3\end{smallmatrix}\right)$。由 (33.3)，
+$$
+ C_1^{\mathsf T}C_1
+ =\begin{pmatrix}4&-6\\-6&12\end{pmatrix}.
+$$
+乘 $H_1$ 得第一行 $(4-3,-6+6)=(1,0)$，第二行 $(2-2,-3+4)=(0,1)$，验证为逆矩阵。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+误差 $\tilde a_n-a_n=\sum_{j=0}^n c_{nj}e_j$，三角不等式给绝对值上界 $\delta\sum|c_{nj}|$。令每个 $e_j=\delta\,\operatorname{sgn}(c_{nj})$（若系数为零则可选零），所有非零项同号，恰达到上界。若额外要求扰动后的矩必须属于某个非负测度或某一先验类，不能无条件选择这些误差符号，最大值可能改变。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$R_N$ 的首项系数 $u_N=\binom{2N}{N}$。任意首一的 $N$ 次多项式可唯一写成 $q=R_N/u_N+r$，其中 $r$ 次数小于 $N$。正交性给
+$$
+ \|q\|_2^2=\|R_N/u_N\|_2^2+\|r\|_2^2
+ \ge1/[(2N+1)u_N^2],
+$$
+等号唯一在 $r=0$ 取得。取该等号多项式的单项式系数向量 $v$，有 $\|v\|^2\ge1$（最高项系数一），故 Rayleigh 商 $v^{\mathsf T}H_Nv/\|v\|^2=\|q\|_2^2/\|v\|^2\le\|q\|_2^2$，最小本征值还不超过此商。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+取 $f_\pm=\pm R p_{N+1}/(N+2)^s$；两函数只有一个非零正交系数，满足 (33.6)。由 $p_{N+1}$ 与低次多项式正交，它们的已知矩均为零。任何估计量在相同数据下输出同一函数 $g$，由三角不等式 $\max(\|g-f_+\|_2,\|g-f_-\|_2)\ge\|f_+-f_-\|_2/2=R/(N+2)^s$。另一方面 (33.7) 在 $\delta=0$ 时，正交投影重构的误差上界恰为 $R/(N+2)^s$。故本题这个固定次数、无噪声的先验类中，精确最坏恢复误差尺度即该值。
+
+</div>

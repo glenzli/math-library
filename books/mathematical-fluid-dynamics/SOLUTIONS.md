@@ -1975,3 +1975,93 @@ $[S_0-b_1\pm\sqrt{(S_0-b_1)^2-4C/b_1}]/2$；所以 $(b_2-b_3)^2=(S_0-b_1)^2-4C/b
 **37.5　解。** 由 $s=|\kappa|(t_c-t)$，$z_i-Z=\sqrt s R_\theta w_i$，故其大小精确为 $\sqrt{|\kappa|(t_c-t)}|w_i|$。又 $\dot z_i=s^{-1/2} R_\theta[(\kappa/2)w_i+\omega_0Jw_i]$，若 $w_i\ne0$，括号的范数为 $\sqrt{\kappa^2/4+\omega_0^2}|w_i|>0$，所以速度按 $(t_c-t)^{-1/2}$ 增长。至少一个 $w_i\ne0$，因为初始三点互异，故至少一个这样的速度增长必然出现。到 $s=0$ 时原点涡方程的间距分母为零，局部存在唯一性定理的光滑定义域已失效，不能由此前相似律取得碰撞后的轨道定义。
 
 </div>
+
+## 第38章　二维理想周期流的两个守恒量为何能锁住最低谱壳
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+波数为 $k=(m/2,n)$，本征值 $m^2/4+n^2$。最小正本征值 $1/4$ 由 $(m,n)=(\pm1,0)$ 给出，对应实空间 $\operatorname{span}\{\cos(x/2),\sin(x/2)\}$，维数为二。下一不同本征值为 $1$，由 $(\pm2,0),(0,\pm1)$ 取得。故稳定性常数为 $(1-(1/4)/1)^{-1/2}=2/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+归一化面积下每个余弦的平方平均为 $1/2$，两个互相正交。$\lambda_1=1,\lambda_2=2$，另一初始模态 $\cos(2y)$ 的本征值为 $4$。因此 $E=a^2/4+b^2/16$、$Z=(a^2+b^2)/4$、$\mathcal D=3b^2/16$。初距恰为 $|b|/\sqrt2$。由 (38.3) 得任意光滑时刻的距离平方至多 $2\mathcal D/(1-1/2)=3b^2/4$，距离至多 $\sqrt3|b|/2$。若仅使用 (38.4)，上界为 $|b|$，所以知道精确谱差时可略紧。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+速度重构给
+$$
+ \|(I-P_1)\mathbf u\|_2^2
+ =\sum_{\lambda_k>\lambda_1}|\omega_k|^2/\lambda_k .
+$$
+乘以 $\lambda_2-\lambda_1$ 后，逐项因 $\lambda_k\ge\lambda_2$ 有
+$(\lambda_2-\lambda_1)|\omega_k|^2/\lambda_k
+ \le(1-\lambda_1/\lambda_k)|\omega_k|^2$。
+求和即 $\le2\mathcal D$；Euler 谱差守恒给所述统一上界。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+代入得 $E_a=(4-2)/(4-1)=2/3$，$E_b=(2-1)/(4-1)=1/3$。取 $f_a=\sqrt2\cos x$、$f_b=\sqrt2\cos(2y)$，分别为实归一化本征函数。令
+$\omega=\sqrt{4/3}f_a+\sqrt{8/3}f_b$。
+由正交性和 (38.1)，$E=2/3+1/3=1$，$Z=2/3+4/3=2$，且没有任何 $\lambda_*=2$ 壳的分量。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+在最低壳中，(38.1) 给 $Z=\lambda_1 E_*$，即 $\|\omega\|_2^2=2\lambda_1 E_*$、$\|\mathbf u\|_2^2=2E_*$，所以 $\|\omega\|_2=\sqrt{\lambda_1}\|\mathbf u\|_2$。反向若 $Z=\lambda_1 E$，则 $\mathcal D=0$。由每个高壳系数的权严格为正或 (38.3)，$\|(I-P_1)\omega\|_2=0$，因此初态属于最低壳（零解也包括在内）。
+
+</div>
+
+## 第39章　加入黏性后，最低谱壳为什么可能成为长时间流态的首项
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$\lambda=4$，所以 $\omega(t)=a e^{-4\nu t}\cos(2x)$，因同壳条件输运项恒为零。由 (38.1) 与 $\lambda_1=1$，
+$$
+ Z(t)=a^2e^{-8\nu t}/4,\quad
+ E(t)=a^2e^{-8\nu t}/16,\quad
+ \mathcal D(t)=3a^2e^{-8\nu t}/16.
+$$
+它从始至终没有最低壳分量，故 $\omega_\infty=0$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+与第38.2题相同，$\mathcal D(0)=3b^2/16$。$\lambda_1=1,\lambda_2=2$，所以
+$$
+ \|(I-P_1)\omega(t)\|_2
+ \le \frac{\sqrt3|b|}{2}e^{-2\nu t}.
+$$
+在无黏性时，相同谱差给 $\sqrt3|b|/2$ 的时间统一上界，不带指数衰减因子。若只用 (38.4) 则得到稍大的 $|b|$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$\mathcal D(0)=0$ 由 (39.1) 强迫高壳处处为零，故全解始终处于最低壳，其非线性输运为零。因此 $\partial_t\omega=-\nu\lambda_1\omega$，解为 $e^{-\nu\lambda_1t}\omega(0)$。缩放后的最低壳系数恒为原初态，故 $\omega_\infty=\omega(0)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+当 $\omega_\infty=0$，(39.3) 直接给全涡量的 $O(e^{-\nu\lambda_2 t})$ 界。由 $\|\mathbf u\|_2\le\|\omega\|_2/\sqrt{\lambda_1}$，速度具有相同上界。不能据此保证第二壳非零：例如取任意 $\lambda>\lambda_2$ 的单壳初态（方形环面可取 $\omega_0=\cos(2x)$，$\lambda=4>\lambda_2=2$），精确解是 $e^{-\nu\lambda t}\omega_0$，其第二壳也一直为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+直接由周期分部积分，
+$|\langle(\mathbf u\cdot\nabla\omega)\varphi_j\rangle|
+ \le\|\nabla\varphi_j\|_\infty\|\omega\|_2\|\mathbf u\|_2$。
+用 $\|\mathbf u\|_2\le\|\omega\|_2/\sqrt{\lambda_1}$、全涡量指数界和有限维投影，得到非线性输入至多 $C e^{-2\nu\lambda_1 t}$。乘 $e^{\nu\lambda_1 t}$，仍在时间上可积，故 $\omega_\infty$ 存在。尾积分乘回 $e^{-\nu\lambda_1t}$ 后只给
+$\|\omega_1(t)-e^{-\nu\lambda_1t}\omega_\infty\|_2=O(e^{-2\nu\lambda_1t})$。
+因 $\lambda_1+\lambda_2>2\lambda_1$，(39.4) 更强；它利用了纯低壳非线性恰为零的结构。
+
+</div>

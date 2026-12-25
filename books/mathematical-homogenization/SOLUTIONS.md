@@ -1740,3 +1740,89 @@ $|A_{\varepsilon_j}(0)-1/\beta|/\varepsilon_j\to a/(\pi\omega_1\beta^2)>0$。这
 **33.5　解。** 十进制非最终周期，故 $\alpha_*$ 仍无理，且 $0<\alpha_*<1$。在复环面的条带 $|\Im\theta_i|\le1/(8\pi)$ 上，$(-p_j,q_j)$ 的绝对分量和至多 $2q_j$，余弦模至多 $e^{q_j/2}$。乘 $e^{-q_j}$ 后正常收敛，故实轴上的和有解析延拓；实轴余弦级数的绝对振幅和远小于 $1/2$，所以严格正。$\delta_j=q_j\alpha_*-p_j\le 2q_j10^{-q_j^2}$，因第一遗漏位在 $\ell_{j+1}=q_j^2$。取 $\varepsilon_j=2\delta_j$，则 (33.3) 里 $k_j$ 项至少 $e^{-2q_j}/\pi^2$；(33.4) 因分母有界而给同量级的偏差下界。对任意 $p>0$，比值 $e^{-2q_j}/\varepsilon_j^p$ 的对数至少 $-2q_j+p q_j^2\log 10-p\log(4q_j)\to\infty$。所以解析正则本身不能给任何正幂率。
 
 </div>
+
+## 第34章　随机层的温度曲线不仅有高斯波动，它的两个端点还必须保持固定
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$\mu=2,\sigma^2=1,D=4$。桥在中点的极限方差为 $D^2\sigma^2/(4\mu^2)=1$。表观导热率的极限方差为 $\sigma^2/\mu^4=1/16$。由 (34.3) 的独立性，两者极限协方差为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+四个等概率样本 $(1,1),(1,3),(3,1),(3,3)$ 对应 $P_1=1/2,1/4,3/4,1/2$，中点温度即 $P_1$。均值 $1/2$，方差 $[(1/4)^2+(1/4)^2]/4=1/32$，所以 $v_2=1/32$。在 (34.5) 中 $n=2,k=l=1,D=1$，得 $v_2(2-1)/(2-1)=1/32$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+令 $c=D\sigma/\mu$。由桥协方差，$x\le y$ 时为 $c^2 x(1-y)$。两点增量方差是
+$c^2[y(1-y)+x(1-x)-2x(1-y)]=c^2[(y-x)-(y-x)^2]$。两端点的温差涨落为零，与令 $y-x=1$ 时的结果一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+令 $M=n/S_n=a_n^{\mathrm{app}}$，它对 $B_i$ 的排列不变，且有界。交换性使 $\mathbb E[P_i M]$ 对 $i$ 相同，求和得 $\mathbb E[P_i M]=\mathbb E[M]/n$，于是 $\operatorname{Cov}(P_i,M)=0$。温度是 $P_i$ 的线性组合加常数，故结论对格点及插值点均成立。练习 34.2 中，若中点温度为 $1/4$（或 $3/4$），则 $(B_1,B_2)$ 必为 $(1,3)$（或 $(3,1)$），此时 $M=1/2$ 必然成立；可是在无条件分布中 $\mathbb P(M=1/2)=1/2$。故不独立。极限联合高斯性质是由零协方差推出独立的重要条件。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$C([0,1])$ 的统一范数是连续函数，因此由 (34.3) 及连续映射定理，
+$$
+ \sqrt n\|u_n-u\|_\infty\Longrightarrow
+ \frac{|D|\sigma}{\mu}\max_{0\le x\le1}|W(x)-xW(1)|.
+$$
+若 $D=0$，由精确公式两端同温且无体源时温度恒为同一常数，误差恒零；若 $\sigma=0$，每个热阻几乎必然相等且为 $\mu$，温度也精确等于均匀化曲线，误差恒零。
+
+</div>
+
+## 第35章　有体源时，同一个随机热阻怎样同时改变温度与端点通量
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$f=0$ 给 $F=0,j=q=D/\mu$。所以 $Z(x)=(D\sigma/\mu)W(x)$，$U(x)=(D\sigma/\mu)(W(x)-xW(1))$，$V=-D\sigma W(1)/\mu^2$。数学通量是 $D a_n^{\mathrm{app}}$，故这个 $V$ 正好是 (34.3) 中表观导热率的高斯涨落乘 $D$。若 $D=0$，通量恒零，而表观导热率仍可有非零波动，不能通过除以 $D$ 反求该波动。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$Q(1)=1/12,Q(1/2)=1/24$，由 (35.7) 得
+$\operatorname{Var}(U(1/2))=\sigma^2[Q(1/2)-Q(1/2)+Q(1)/4]=\sigma^2/48$。
+在 $1/4$，
+$Q(1/4)=1/16-1/32+1/192=7/192$，而 $Q(1)/4=4/192$，差为 $1/64$，故协方差 $-\sigma^2/(64\mu)$。当 $\sigma>0$，中点温度与通量的极限协方差为零，联合高斯性给独立；四分之一点协方差非零，故不独立。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$F(x)=2x$，$j=D/\mu+\int_0^1F=1+1=2$；$q(x)=2-2x$。于是 $Q(x)=4x-4x^2+4x^3/3$、$Q(1)=4/3$，$\operatorname{Var}(V)=4\sigma^2/(3\mu^2)$。在中点 $Q(1/2)=7/6$，减 $Q(1)/2=2/3$ 后为 $1/2$，所以协方差为 $-\sigma^2/(2\mu)$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由 $Z(1)=-\mu V$ 与 (35.8)，且 $U_0$ 独立于 $V$、均值为零，
+$$
+ \mathbb E[U(x)\mid V=v]=-\mu\left(\frac{Q(x)}{Q(1)}-x\right)v,\quad
+ \operatorname{Var}(U(x)\mid V=v)
+ =\sigma^2\left(Q(x)-\frac{Q(x)^2}{Q(1)}\right).
+$$
+正方差的 $V$ 是非退化高斯随机量，因此对所有 $x$ 条件期望几乎处处恒零恰当 $Q(x)=xQ(1)$。命题 35.2 在当前条件下等价于无体源。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+令 $\Delta j_n=j_n-j$，则 $q_n=q+\Delta j_n$。
+$$
+ \sqrt n(E_n-E)
+ =(\mathcal I_{q^2}G_n)(1)
+   +2\sqrt n\Delta j_n\int_0^1 b_n q
+   +\sqrt n(\Delta j_n)^2R_n(1).
+$$
+因 $q^2\in C^1$，使用同一个 $G_n$ 的连续映射给第一项与温度、通量同时的高斯极限 $\sigma\int q^2dW$。又由 $b_n$ 弱星收敛，$\int b_nq\to\mu\int q=D$。由定理 35.1，$\sqrt n\Delta j_n$ 依分布收敛从而随机有界，$R_n(1)\le b_+$，故平方余项为 $(\sqrt n\Delta j_n)^2 R_n(1)/\sqrt n$，依概率趋零。第二项趋于 $2DV=-2D Z(1)/\mu$，同一随机输入给所求联合表达式。
+
+</div>

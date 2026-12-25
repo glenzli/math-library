@@ -2013,3 +2013,106 @@ $$
 **41.5　解。** $\lambda<\lambda_c$ 时 $r<r_c$，所以 $d\theta<1$。加绝对值的球面项得几何和 $\pi_1(1-\pi_1)[1+(d+1)\theta/(1-d\theta)]$。隐式式 $\lambda=r(1+r)^d$ 给 $d\theta/d(\log\lambda)=r/[(1+r)(1+(d+1)r)]$，在阈值是 $(d-1)/(2d^2)$。因此 $1-d\theta\sim (d-1)(1-\lambda/\lambda_c)/(2d)$。这个量是无固定外边界的唯一 Gibbs 分布中、一个根与不同顶点的相关绝对值求和；(41.2) 则比较距离固定的一整层外部限制对根条件概率的两个极端，两者相当于不同观测。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+若连通分量为 $V_1,V_2$，图 Laplace 的零空间由两个分量的常数向量张成，维数为 $2$。整体平均高度为零只消除其中一个方向，仍可在第一个分量上抬高常数、在第二个分量上降低另一常数以保持总和零，而能量不变。因此在这一剩余直线方向积分无穷，不能归一化。
+
+自然的约束是分别要求 $\sum_{v\in V_i}x_v=0$（$i=1,2$）。这两个约束消除全部零方向，剩余 $n-2$ 个正本征模态。由与 (42.4) 同样的高斯积分、每模平均能量为 $1/(2\beta)$，得总平均能量 $(n-2)/(2\beta)$。如果某个分量只有孤立的单个顶点，这个约束使它的高度恒为零，对应正模态数也为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+完全图的每点度数为 $n-1$，非对角元为 $-1$，故 $L=nI-\mathbf1\mathbf1^{\mathsf T}$。在常数方向本征值为零，而 $\mathcal H_0$ 上本征值恒为 $n$，所以
+$$
+ L^+=\frac1n\left(I-\frac1n\mathbf1\mathbf1^{\mathsf T}\right).
+$$
+由 (42.3)，单点方差为 $(n-1)/(\beta n^2)$，不同点协方差为 $-1/(\beta n^2)$。因此任意两点差值方差为 $2(n-1)/(\beta n^2)+2/(\beta n^2)=2/(\beta n)$，有效电阻为 $R(u,v)=2/n$。较多的平行路径降低了差值的方差。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+将路径顶点记为 $1,\ldots,n$，锚定 $x_1=0$，取增量 $z_i=x_{i+1}-x_i$。坐标变换 $(x_2,\ldots,x_n)\mapsto(z_1,\ldots,z_{n-1})$ 是行列式为 $1$ 的三角线性变换。能量恰为 $\sum_i w_i z_i^2/2$，所以 Gibbs 密度在这些增量坐标下分解为独立项 $z_i\sim N(0,1/(\beta w_i))$。对 $u<v$，
+$$
+ x_v-x_u=\sum_{i=u}^{v-1}z_i,\qquad
+ \operatorname{Var}(x_v-x_u)=\frac1\beta\sum_{i=u}^{v-1}w_i^{-1}.
+$$
+这正是唯一树路径上的各边电阻之和除以 $\beta$。由锚定与零均值规范保持高度差联合分布的结论，两种规范下此方差都相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+对任意目标点对 $u,v$，原图上的最小能量单位流 $j_*$ 可以直接扩展到新图：新边上的流设为零，旧边的流保持不变。这样各顶点的净流条件保持不变，而且目标值与旧图一样。新图的最优值至多为该可行方案，故有效电阻不增加，进而由 (42.5) 高度差方差也不增加。若只是将所有边权乘 $c>0$，则 $L$ 变为 $cL$，伪逆在 $\mathcal H_0$ 上变为 $c^{-1}L^+$ 并仍在常数方向取零，所以整个零均值协方差矩阵变为原来的 $1/c$。这也与单位流目标函数统一乘 $1/c$ 相符。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由 (42.7)，任取 $z_u=0,z_v=1$，减去共同均值后能量不改变，高度差仍为 $1$，故 $\sum_e w_e(Bz)_e^2\ge1/R(u,v)$。设 $h=L^+b$，有 $h_v-h_u=R(u,v)>0$，取 $z=(h-h_u\mathbf1)/R(u,v)$，满足端点条件且恰达到下界，所以 $C=R^{-1}$。
+
+若 $u,v$ 是一条单位边权路径长度为 $d$ 的两个端点，则按边从 $u$ 至 $v$ 的高度增量之和是 $1$。Cauchy–Schwarz 给 $\sum_{i=1}^d z_i^2\ge1/d$，等号恰在所有增量为 $1/d$。因此最小变化为沿路径线性增长，第 $j$ 点高度 $j/d$；无 $1/2$ 系数的最小目标能量为 $1/d$，按 (42.1) 的原能量计则为 $1/(2d)$。有效电阻是 $d$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+直接求和
+$$
+ \sum_{j=0}^{N-1}j(N-j)
+ =N\frac{N(N-1)}2-\frac{(N-1)N(2N-1)}6
+ =\frac{N(N^2-1)}6.
+$$
+故 (43.3) 的一维方差等于 $[2\beta N^2]^{-1}$ 乘该和，即 $(N^2-1)/(12\beta N)$。当 $N=4$，Fourier 本征值为 $0,2,4,2$，所以 $v_1(4)=\frac1{4\beta}(1/2+1/4+1/2)=5/(16\beta)$，与公式 $(16-1)/(48\beta)$ 相同。常数模态在零均值规范中完全移除，不能再计入一个倒数零本征值。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+在中心整数波数代表上，由 (43.5) 的误差界，$1/\lambda(k)$ 与 $N^2/(4\pi^2|k|^2)$ 的误差至多一个统一常数 $C$，而非零波数总数小于 $N^2$，所以在 (43.3) 除以 $\beta N^2$ 后，误差至多为 $C/\beta$。只保留 $|k|\le cN$ 时，删去的剩余非零波数的 $|k|$ 至少 $cN$，故各 $|k|^{-2}\le(cN)^{-2}$，删去总和至多 $1/c^2$。这是不随 $N$ 增大的有界项。结合格点和的对数首项 $2\pi\log N$，两种求和都具有 $v_2$ 的首项 $(2\pi\beta)^{-1}\log N$。因此固定比例的高波数截止不能改变这一低波数决定的系数。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+周期图共有 $n=N^d$ 个顶点及 $dn$ 条无向最近邻边。按平移和坐标置换对称性，每条边上的平均高度差平方相同，记为 $D$。由 (42.1)，平均能量为 $dnD/2$；由 (42.4) 又为 $(n-1)/(2\beta)$。相等即得
+$$
+ D=\frac{n-1}{\beta d n}=\frac1{\beta d}(1-N^{-d}).
+$$
+当 $N=3,d=2$，此方差为 $(1-1/9)/(2\beta)=4/(9\beta)$。这个结论取决于图的边数和每条边的统计对称性，并不需要逐个求解 Fourier 模式。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+令 $D(\theta)=4\sum_{i=1}^2\sin^2(\theta_i/2)$。在固定的充分小圆盘 $|\theta|\le r_0$ 内，$D(\theta)=|\theta|^2+O(|\theta|^4)$，且 $D(\theta)\ge c|\theta|^2$。所以
+$$
+ \left|\frac1{D(\theta)+\eta^2}-\frac1{|\theta|^2+\eta^2}\right|
+ \le C\frac{|\theta|^4}{(|\theta|^2+\eta^2)^2}\le C.
+$$
+将它在圆盘上积分仅产生统一有界误差；圆盘以外原积分也有界，因为 $D(\theta)$ 与零保持正距离。圆盘内比较核的积分为
+$$
+ 2\pi\int_0^{r_0}\frac{r}{r^2+\eta^2}dr
+ =\pi\log\frac{r_0^2+\eta^2}{\eta^2}
+ =2\pi\log(1/\eta)+O(1).
+$$
+除以 $\beta(2\pi)^2$ 即得 $v_{2,\eta}(\infty)=(2\pi\beta)^{-1}\log(1/\eta)+O(1)$。这明确是先取格点数趋无穷，再令质量趋零的结果；同时改变两个参数需要另作比较。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+令 $d_z=|z|$，当 $N>|z|$，一条路径长 $d_z$、另一条长 $N-d_z$。由 (42.8)
+$$
+ \mathbb E[(X_{x+z}-X_x)^2]=\frac{d_z(N-d_z)}{\beta N}
+ \longrightarrow\frac{|z|}{\beta}.
+$$
+而零均值规范下的单点方差是 $(N^2-1)/(12\beta N)\sim N/(12\beta)$，线性发散。固定差值可消去两点共同的慢尺度变化，因此在这个模型里两点高度本身可能存在很大的不确定性，但相对高度只受两点间有限距离的控制。在 Fourier 表达式 (43.7) 中，同一个区别表现为因子 $1-\cos(2\pi k z/N)$ 抵消低波数奇性。
+
+</div>

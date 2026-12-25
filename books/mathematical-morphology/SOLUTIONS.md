@@ -1711,3 +1711,115 @@ $$
 对最小曲率半径为正的光滑凸体，足够小半径的开运算完全无损，面积函数在该区间恒定，所以在 $r=0$ 的右一阶和右二阶导数都为零。对于有限边凸多边形，足够小的正半径保持原有边邻接，(37.3) 给面积函数 $A_0-(C_P-\pi)r^2$，故右一阶导数为零，右二阶导数为 $-2(C_P-\pi)<0$。二者的一阶导数同为零，但多边形的二阶导数已经记录了尖角的面积损失，而光滑正曲率半径的情形仍完全没有损失。
 
 </div>
+
+## 第38章　用有方向偏好的模板膨胀，面积的一阶变化还能给出等周不等式吗
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+记 $q=(m^2-1)/2>0$。由正交积分，
+$$
+ A(K)=\pi(R^2-qa^2),\quad A(W)=\pi(S^2-qb^2),\quad
+ P_w(K)=2\pi(RS-qab).
+$$
+因此等周余差
+$$
+ 4\pi^2\big((RS-qab)^2-(R^2-qa^2)(S^2-qb^2)\big)
+ =4\pi^2q(Rb-Sa)^2 .
+$$
+等号当且仅当 $a/R=b/S$，即两支撑函数是正比例关系。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+平移增加一次谐波 $l=u\cos\theta+v\sin\theta$，满足 $l+l''=0$，故 $B(f,l)=0$ 对任何周期 $f$ 成立。两参数分别平移，都不影响混合面积。带权弧长积分无论平移后权重是否处处正，仍为 $2B(h,w+l)=2B(h,w)$；若直接比较，增量是 $\int l\rho=\int h(l+l'')=0$。平移不保证新权重值处处正，运动中以它为正 mobility 则须另验正性。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+写 $h=a_0+\sum_{j\ge1}(a_j\cos j\theta+b_j\sin j\theta)$，由 $P(K)=\int\rho=\int h=2\pi a_0$ 及 (38.4)，
+$$
+ P(K)^2-4\pi A(K)
+ =2\pi^2\sum_{j\ge2}(j^2-1)(a_j^2+b_j^2).
+$$
+每项非负；等号时 $h=a_0+a_1\cos\theta+b_1\sin\theta$，$a_0>0$，故为平移后的半径 $a_0$ 的圆。一次谐波不影响余差。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+令 $A=A(K)$、$P=P_w(K)$、$W_0=A(W)>0$。由 (38.3)，
+$$
+ (P+2sW_0)^2-4W_0(A+sP+s^2W_0)
+ =P^2-4W_0A.
+$$
+相对亏损恰为这个不变余差除以 $4W_0(A+sP+s^2W_0)$。分母随 $s$ 增大且趋于无穷，故相对亏损趋零（若原余差为零则一直为零）。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+因为 $\min r>0$ 且 $\|f+f''\|_\infty<\infty$，充分小的 $|\varepsilon|$ 保证 $r+\varepsilon(f+f'')>0$，由引理 36.2 得严格凸支撑函数。双线性公式与 $B(f,w)=0$ 给
+$$
+ P_w(K_\varepsilon)=2A(W),\quad
+ A(K_\varepsilon)=A(W)+\varepsilon^2B(f,f),\quad
+ D=-4A(W)\varepsilon^2B(f,f).
+$$
+引理 38.2 给 $B(f,f)\le0$；若 $\varepsilon\ne0$，等号恰当 $f$ 为一次谐波，即 $K_\varepsilon$ 只相对 $W$ 平移。
+
+</div>
+
+## 第39章　异向模板何时能滚遍边界，曲率的变化为何会降低带权周长
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+因 $h=g+\lambda w$，有 $\rho=g+g''+\lambda r\ge\lambda r>0$。所以由 (39.1)，阈值 $s_*=\lambda+\min_\theta(g+g'')/r\ge\lambda$；因 $r>0$ 且两函数连续，$s_*=\lambda$ 恰当 $g+g''$ 在至少一个方向上为零。例如 $L$ 为一点时所有方向都为零。若 $g+g''$ 处处正，最大阈值严格大于 $\lambda$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+由 (39.3)，
+$$
+ s_*=\min\{(3-3/2)/(1-3/5),(3+3/2)/(1+3/5)\}
+     =\min\{15/4,45/16\}=45/16.
+$$
+中心集的支撑函数为
+$h-s_*w=3/16-(1/16)\cos2\theta$，其曲率半径为 $(3/16)(1+\cos2\theta)\ge0$，在若干方向为零。面积可由 (39.2) 或端点支撑函数取极限的 (38.4) 得
+$$
+ A(C_{s_*})=\pi\left((3/16)^2-\tfrac32(1/16)^2\right)
+ =15\pi/512>0 .
+$$
+所以发生曲率半径为零的首个阈值并不必然意味着整个中心集失去面积。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$w=r=1$，$\kappa_w=1/\rho=\kappa$，$P=\int\rho$。于是
+$c=2\pi/P$、$V=2\pi/P-\kappa$，面积变化率零，通常周长耗散为
+$$
+ P'=-\int_{\partial K}(\kappa-2\pi/P)^2\,ds .
+$$
+若为半径 $R$ 的圆，则 $P=2\pi R$、$\kappa=1/R=c$，故 $V=0$。反之耗散为零给常曲率，在严格凸条件下由 $h+h''=R$ 得圆（允许平移）。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+由 (39.5)，$D'=-2P_w\int w\rho\kappa_w^2+8A(W)^2$。Cauchy 不等式关于正测度 $w\rho\,d\theta$ 给
+$$
+ P_w\int w\rho\kappa_w^2
+ \ge \left(\int w\rho\kappa_w\right)^2
+ = (2A(W))^2 .
+$$
+代入得 $D'\le0$。等号当且仅当 $\kappa_w$ 为常数（连续且权重处处正），由定理 39.4 的齐次方程论证知此时 $K$ 是平移放缩后的 $W$。这里与 (38.3) 的匀速模板膨胀不同，$D$ 一般下降而非保持不变。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+令 $g(\tau)=\int w\rho(\kappa_w-c)^2\ge0$。由 (39.8) 和单调收敛，$\int_0^\infty g(\tau)d\tau$ 有限。因而对每个整数 $j\ge1$，存在 $\tau_j\ge j$ 使 $g(\tau_j)\le1/j$；否则整个半轴 $[j,\infty)$ 上的非负积分发散。所得序列趋于无穷而耗散趋零。该耗散控制的是随时间变化的权重 $w\rho$ 下的平方平均，不自动给 $\rho$ 的一致正下界或 $\kappa_w$ 的等度连续性，也不控制序列间所有时刻。因此不能仅凭这一步推出曲率一致收敛。
+
+</div>

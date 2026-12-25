@@ -46,6 +46,8 @@
 36. [第三十六章　陷阱不许反转时，怎样尽快放宽一团热涨落](36_nonnegative_stiffness_fastest_expansion_and_clipped_optimum.md)
 37. [第三十七章　为什么一次升温过程中可能遇到好几个热容峰](37_schottky_peaks_degeneracy_and_separated_thermal_scales.md)
 38. [第三十八章　只测量热容，能够恢复一个系统的能级吗](38_heat_capacity_inverse_finite_spectra_and_temperature_window.md)
+39. [第三十九章　为什么谐振子各自难以被激发，一块低温晶体的热容却能呈现幂律](39_harmonic_oscillator_debye_dimension_and_heat_capacity.md)
+40. [第四十章　有限晶格在降温时先看见能隙，还是先看见 Debye 幂律](40_periodic_harmonic_lattice_finite_size_thermal_crossover.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -74,3 +76,5 @@
 第三十五章从布朗谐势的概率流求有限时高斯最小耗散；第三十六章在非负刚度约束下求可达时间、分段最优协议和最短时的有限代价。
 
 第三十七章从简并比的热容峰精确关系，证明任意多个分离谱尺度可以分别形成热容极大点；第三十八章通过热容积分和有限指数和逐级识别能级，证明整谱唯一性与有限温度窗口的反演不稳定性。
+
+第三十九章从量子谐振子求 Debye 热容的维数律、Gamma–zeta 系数及高低温边界；第四十章以周期标量晶格精确谱区分有限尺寸能隙、热力学低温律及同时尺度的过渡函数。

@@ -204,6 +204,16 @@
       "title": "第三十八章　只测量热容，能够恢复一个系统的能级吗"
     },
     {
+      "id": "harmonic-oscillator-debye-dimension-heat-capacity",
+      "file": "39_harmonic_oscillator_debye_dimension_and_heat_capacity.md",
+      "title": "第三十九章　为什么谐振子各自难以被激发，一块低温晶体的热容却能呈现幂律"
+    },
+    {
+      "id": "periodic-harmonic-lattice-finite-size-thermal-crossover",
+      "file": "40_periodic_harmonic_lattice_finite_size_thermal_crossover.md",
+      "title": "第四十章　有限晶格在降温时先看见能隙，还是先看见 Debye 幂律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

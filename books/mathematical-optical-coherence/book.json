@@ -154,6 +154,16 @@
       "title": "第二十八章　把照明方向反过来，怎样从亮度中分出物体的相位"
     },
     {
+      "id": "bandlimited-sinc-coherence-trace-spectral-transition",
+      "file": "29_bandlimited_sinc_coherence_trace_and_spectral_transition.md",
+      "title": "第二十九章　有限区间上的带限相干核，究竟拥有多少接近完整的模态"
+    },
+    {
+      "id": "prolate-commuting-legendre-operator-common-modes",
+      "file": "30_prolate_commuting_legendre_operator_and_common_modes.md",
+      "title": "第三十章　为什么一张带限积分核也能由微分方程的本征模态来描述"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

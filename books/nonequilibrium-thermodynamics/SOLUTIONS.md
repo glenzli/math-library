@@ -1815,3 +1815,125 @@ $\|A-A^\top\|_F^2=2\operatorname{tr}(AA^\top)-2\operatorname{tr}(A^2)$。偶谱�
 **34.5　解。** 对每个 $s>0$ 和 (34.2) 的两根，停止时的指数因子变成 $z_\pm^{m_0}$ 或 $z_\pm^{-m_0}$。两本征向量值仍在同一个起点相位。与 (34.1) 相同的二元线性方程给 $F_+^{(m_0)}(s)=1/(z_+^{m_0}+z_-^{m_0})$，$F_-^{(m_0)}(s)=(z_+z_-)^{m_0}/(z_+^{m_0}+z_-^{m_0})$；两者比例等于 $(U/W)^{m_0}$，与 $s$ 无关。取 $s\downarrow0$ 给方向赔率，除以方向概率再用变换唯一性即得独立。若两端用不同圈数，线性方程中不再是同一正变量与它的倒数；解的比例一般含两根的和或差随 $s$ 的变化，不能消成固定乘积的幂。
 
 </div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+按 Leibniz 公式，
+$$
+ q_+'(x)=\Phi'(x)q_+(x)+e^{\Phi(x)}
+ [e^{-\Phi(x+L)}-e^{-\Phi(x)}]
+ =\frac{b(x)}Dq_+(x)-(1-e^{-\mathcal A}).
+$$
+因此 $bp_{\mathrm s}-Dp_{\mathrm s}'=D(1-e^{-\mathcal A})/Z$，与位置无关。由 (35.4) 可知 $q_+$ 连续、严格正且周期，故在紧区间 $[0,L]$ 上取得最小值，且最小值非零。这保证 $1/p_{\mathrm s}$ 在整个周期有界，使正文的熵产积分有限。这里不要求势有任何特殊对称性。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+因为 $b=-DU'$，
+$$
+ \Phi(x)=-U(x)+U(0)=a[1-\cos(2\pi x/L)].
+$$
+它为周期函数，故 $\mathcal A=0$。由 (35.6) 去掉共同因子 $e^a$ 后有
+$$
+ p_{\mathrm s}(x)=
+ \frac{e^{-a\cos(2\pi x/L)}}{\int_0^L e^{-a\cos(2\pi y/L)}dy},
+ \qquad J_{\mathrm s}=0,\qquad \sigma=0.
+$$
+当 $a\ne0$，不同位置的势能不同，所以平衡概率非均匀。但 $p_{\mathrm s}'=(b/D)p_{\mathrm s}$，漂移造成的概率流恰与扩散造成的反向概率流抵消。非均匀的平衡分布不等同于非零的定常净流。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+把漂移和扩散同时改为 $cb,cD$ 后，比值 $b/D$ 不变，所以 $\Phi,\mathcal A,q_+,Z,p_{\mathrm s}$ 都不变。式 (35.5) 给新流 $J_{\mathrm s}^{\mathrm{new}}=c J_{\mathrm s}$，平均速度 $v=LJ_{\mathrm s}$ 同样乘 $c$，式 (35.9) 给新熵产 $\sigma^{\mathrm{new}}=c\sigma$。这相当于把原过程的时间尺度加快 $c$ 倍，改变的是过程的速率而不是其定常概率。若仅改变漂移而保持 $D$，则一般会改变 $b/D$，进而连定常密度和沿周期的驱动积分都改变，不能作同样的时间重标解释。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+若 $J_{\mathrm s}=0$，由定常流方程 $bp-Dp'=0$ 且 $p>0$，可除以 $Dp$ 得 $b/D=p'/p=(\log p)'$。对一个周期积分，周期函数 $\log p$ 在两端相同，故 $\mathcal A=0$。反之若 $\mathcal A=0$，取 $U(x)=-\Phi(x)$，它因 (35.3) 是周期函数，且 $-DU'=D\Phi'=b$。因此 $p=e^{-U}/\int_0^L e^{-U}$ 是正归一化定常密度，代入流方程得 $J_{\mathrm s}=0$。该分布也由定理 35.1 的唯一性确定。两方向同时说明了零净流与存在一个周期势的等价性。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+由 (35.7)、(35.8) 和 $\int p_{\mathrm s}=1$，
+$$
+ \sigma=\frac{v^2}{DL^2}\int_0^L\frac{dx}{p_{\mathrm s}(x)}
+ \ge\frac{v^2}D ,
+$$
+其中使用 Cauchy–Schwarz 得到 $\int p_{\mathrm s}^{-1}\ge L^2$。取 $b(x)\equiv v$，定常密度均匀，净流 $v/L$，因此满足给定平均速度并恰有 $\sigma=v^2/D$。若 $p_{\mathrm s}$ 非均匀，Cauchy–Schwarz 等号条件失效，且 $v\ne0$ 保证前因子正，所以 $\sigma$ 严格大于 $v^2/D$。若 $v=0$，这种严格性不成立，不同非均匀平衡也可以都具有零熵产。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+设 $q_-=e^{-\Phi(x)}I(x)$，$I(x)=\int_{x-L}^x e^{\Phi(y)}dy$。则
+$$
+ \begin{aligned}
+ q_-'&=-\Phi' q_-+
+ e^{-\Phi(x)}[e^{\Phi(x)}-e^{\Phi(x-L)}]\\
+ &=-\frac bD q_-+(1-e^{-\mathcal A}).
+ \end{aligned}
+$$
+另一方面写成双重积分
+$$
+ \int_0^L q_-(x)\,dx=
+ \int_0^L\int_0^L e^{\Phi(x-s)-\Phi(x)}\,ds\,dx .
+$$
+固定 $s$ 后，令 $z=x-s$，内层关于位置的积分变为在 $[-s,L-s]$ 上积分 $e^{\Phi(z)-\Phi(z+s)}$。这是 $L$ 周期函数，故与在 $[0,L]$ 上积分相同。再积分 $s$ 就是 $Z=\int_0^L q_+\,dx$。因此 $g=Lq_-/Z$ 的积分恰为 $L$，$\int_0^L(g-1)dx=0$，所以 $g-1$ 是某个周期函数 $\chi$ 的导数。这正是 (36.1) 的修正子构造所需条件。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+对 $b_0\ne0$，$\Phi(x)=b_0x/D$，$\mathcal A=b_0L/D$。分别计算两个定长区间积分得
+$$
+ q_+=q_-=\frac{D}{b_0}(1-e^{-b_0L/D})=:q_*.
+$$
+此值严格正。故 $Z=Lq_*$，$p_{\mathrm s}=1/L,\ g=1$，而由 (36.6) 有效扩散为 $D$。对 $b_0=0$，两个积分直接为 $L$、$Z=L^2$，结论相同。另一方面显式过程 $X_t-X_0=b_0t+\sqrt{2D}W_t$ 的方差直接为 $2Dt$，恰核对有效扩散公式。相位空间均匀与常漂移不矛盾，漂移只改动位移的平均值。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+在平衡公式中 $\Phi_0=af$ 的共同常数不影响 $Z_+Z_-$。由于 $f$ 在有限区间有界且平均零，Taylor 展开与积分可交换，得
+$$
+ Z_\pm=L+\frac{a^2}{2}\int_0^L f(x)^2dx+O(a^3).
+$$
+而 $Z_+(a)Z_-(a)$ 关于 $a$ 为偶的解析函数，故三次项必消失，乘积为
+$$
+ Z_+Z_-=L^2\left[1+a^2\left(\frac1L\int_0^L f^2dx\right)+O(a^4)\right].
+$$
+由 (36.7) 取倒数即得
+$$
+ D_{\mathrm{eff}}/D=1-a^2\frac1L\int_0^L f^2dx+O(a^4).
+$$
+在正弦势的例子中 $f$ 可取 $\cos(2\pi x/L)$ 或其负值，其平均平方都为 $1/2$，所以得到 $1-a^2/2+O(a^4)$，与例 36.3 一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+这时 $\mathcal A=FL/D$ 且 $J_{\mathrm s}=v(F)/L$。由 (35.9) 得 $\sigma(F)=F v(F)/D$。式 (36.8) 是在零点附近的光滑函数，$v(0)=0$；利用 (36.9)，
+$$
+ v(F)=\frac{D_{\mathrm{eff}}(0)}{D}F+O(F^2).
+$$
+所以
+$$
+ \sigma(F)=\frac{D_{\mathrm{eff}}(0)}{D^2}F^2+O(F^3).
+$$
+这里 $F$ 具有附加漂移速度的单位，不是直接的物理力。二阶系数正，因为 $D_{\mathrm{eff}}(0)>0$。一阶项消失是因为无驱动参考状态既没有总驱动也没有定常净流，二者各自的一阶量相乘才是熵产。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+漂移与扩散均乘以 $c$ 以后，$\Phi$ 由比值 $b/D$ 决定而不变，$\mathcal A,q_\pm,Z,p_{\mathrm s}$ 及修正子导数 $g$ 均不变。于是 (36.6) 中唯一改变的前因子是 $D$，给 $D_{\mathrm{eff}}^{\mathrm{new}}=cD_{\mathrm{eff}}$。平衡点若将附加漂移也按同样的时间重标记为 $F'=cF$，则新的平均速度关系为 $v_{\mathrm{new}}(F')=c v(F'/c)$，对 $F'$ 在零点求导正好仍为 $v'(0)$。该无量纲响应就是 $D_{\mathrm{eff}}/D$，分子分母同时乘 $c$，只依赖相对空间漂移结构，不依赖选定的微观时间速率单位。
+
+</div>

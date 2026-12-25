@@ -41,6 +41,8 @@
 33. [短时长光度偏心效应与密度偏差](33_photoeccentric_density_shift_and_short_transit_error.md)
 34. [第三十四章　只比较两种颜色，为什么就能得到一个黑体温度](34_blackbody_color_temperature_and_ordered_bandpasses.md)
 35. [第三十五章　星光既可能因为温度较低而偏红，也可能沿途被削弱，能不能区分](35_three_band_planck_curvature_and_reddening_identifiability.md)
+36. [第三十六章　圆对称恒星亮度的频率曲线为什么会记录不同的径向矩](36_radial_brightness_hankel_visibility_and_limb_profiles.md)
+37. [第三十七章　平方可见度的精确唯一性，为什么并不保证亮度反演稳定](37_radial_squared_visibility_analytic_uniqueness_and_moment_instability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +67,5 @@
 第三十二章从圆轨道的两对接触时长反演尺度与密度；第三十三章用椭圆轨道的局部展开说明速度造成的密度偏差、接触偏移及偏心率下界。
 
 第三十四章证明理想黑体两色温度对逆温度的单调性，推广至分离的宽带积分并给出灵敏度；第三十五章在仿射消光的三频模型中用 Planck 曲率证明三参数识别，区分冷热端退化、噪声与额外频带检验。
+
+第三十六章由圆对称亮度的径向 Fourier–Bessel 可见度求精确矩展开、幂律临边与均匀盘尺度；第三十七章证明紧支撑平方数据连续区间的解析唯一性、有限数据非唯一性及总变差不稳定反例。

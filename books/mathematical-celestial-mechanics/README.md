@@ -41,6 +41,8 @@
 32. [非圆中心与四极相岛的临界尺度](32_relativistic_kozai_centers_and_critical_scaling.md)
 33. [第三十三章　不是点质量的引力场，为何也能保留开普勒的径向周期律](33_isochrone_potential_exact_radial_action_and_period.md)
 34. [第三十四章　径向时钟一样，为什么轨道却不一定回到原点](34_isochrone_anomaly_apsidal_advances_and_frequency_twist.md)
+35. [第三十五章　开普勒反函数的傅里叶系数为什么恰好是 Bessel 函数](35_kepler_inverse_fourier_bessel_and_analytic_decay.md)
+36. [第三十六章　指数衰减消失时，反函数为何仍然有一致收敛的级数](36_kepler_inverse_cubic_endpoint_and_spectral_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -63,3 +65,5 @@
 第三十一章在自然三重体系的四极平均中加入弱场近心进动，求圆失稳阈值和最大偏心率；第三十二章推出非圆中心、小摆动及相岛收拢的临界尺度。
 
 第三十三章精确求 Hénon 等时势的径向作用量、平滑质量剖面和能量周期律；第三十四章求近点推进、轨道闭合与频率图的可逆性。
+
+第三十五章从反函数的 Fourier 系数推出 Bessel 展开、平方平均和复积分指数界；第三十六章用三次尖点刻画端点正则性、统一振荡积分界及 Airy 过渡。

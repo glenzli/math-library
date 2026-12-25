@@ -189,6 +189,16 @@
       "title": "第三十五章　量子振子的波包可以转一圈回来，为什么宽度不总是圆形"
     },
     {
+      "id": "one-mode-gaussian-density-kernel-thermal-spectrum",
+      "file": "36_one_mode_gaussian_density_kernel_and_thermal_spectrum.md",
+      "title": "第三十六章　单模高斯混合态的协方差为何足以给出纯度与熵"
+    },
+    {
+      "id": "two-mode-pure-gaussian-schmidt-reduced-entropy",
+      "file": "37_two_mode_pure_gaussian_schmidt_and_reduced_entropy.md",
+      "title": "第三十七章　两个连续坐标组成的纯高斯态，为何单独看一边会得到热谱"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -184,6 +184,16 @@
       "title": "第三十四章　径向时钟一样，为什么轨道却不一定回到原点"
     },
     {
+      "id": "kepler-inverse-fourier-bessel-analytic-decay",
+      "file": "35_kepler_inverse_fourier_bessel_and_analytic_decay.md",
+      "title": "第三十五章　开普勒反函数的傅里叶系数为什么恰好是 Bessel 函数"
+    },
+    {
+      "id": "kepler-inverse-cubic-endpoint-spectral-limit",
+      "file": "36_kepler_inverse_cubic_endpoint_and_spectral_limit.md",
+      "title": "第三十六章　指数衰减消失时，反函数为何仍然有一致收敛的级数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

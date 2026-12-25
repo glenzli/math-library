@@ -41,6 +41,8 @@
 32. [逐频总耗散的符号与单坐标观测的盲区](32_ou_spectral_trace_positivity_and_partial_observations.md)
 33. [一个周期的两种绕法，为什么只改动倾斜特征式的常数项](33_periodic_jump_cycle_characteristic_polynomial_and_cumulants.md)
 34. [先顺走一圈还是先逆走一圈，为什么不决定花多久](34_completed_winding_first_passage_time_and_direction_independence.md)
+35. [第三十五章　在一个圆周上不断扩散，为什么还会有方向恒定的净流](35_periodic_diffusion_stationary_flux_and_entropy_production.md)
+36. [第三十六章　周期环境中的长时间位移方差，怎样与定常流联系起来](36_periodic_diffusion_corrector_and_einstein_relation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +67,5 @@
 第三十一章通过稳态涨落谱和线性响应之差读出逐坐标热率；第三十二章证明总偏离的逐频非负性，并给出单通道无法判断总耗散的反例。
 
 第三十三章以整圈置换求周期跳链净绕圈的特征式、均流与涨落；第三十四章用两支停止鞅求完整绕行的时间与方向分布，并拆分方向噪声和时钟噪声。
+
+第三十五章求连续一维周期扩散的正定常密度、净概率流与熵产生精确式；第三十六章构造周期修正子，从长时间鞅方差求有效扩散、平衡周期势公式和 Einstein 线性响应关系。

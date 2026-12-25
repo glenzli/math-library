@@ -34,6 +34,8 @@
 26. [两条闭环可以各自反向，亮度分布还是一模一样吗](26_cactus_coherence_intensity_and_independent_cycle_reversals.md)
 27. [两个频率各自都能过镜头，为什么却不一定能合成条纹](27_partial_coherence_transmission_cross_coefficients.md)
 28. [把照明方向反过来，怎样从亮度中分出物体的相位](28_weak_object_transfer_and_opposite_illumination_phase.md)
+29. [第二十九章　有限区间上的带限相干核，究竟拥有多少接近完整的模态](29_bandlimited_sinc_coherence_trace_and_spectral_transition.md)
+30. [第三十章　为什么一张带限积分核也能由微分方程的本征模态来描述](30_prolate_commuting_legendre_operator_and_common_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -52,3 +54,5 @@
 第二十五章证明联合亮度分布等价于全部有标签主子式；第二十六章区分可独立反向的闭环和共享边后相互约束的闭环。
 
 第二十七章从非相干叠加的倾斜照明推导部分相干传递交叉系数，区分各级透过与共同成纹；第二十八章借零级与弱侧带的配对，证明相反照明的和差分离并解出半孔径相衬传递频带。
+
+第二十九章由带限积分算子的迹、平方迹控制有限区间相干模态计数和对数谱过渡；第三十章明确 Legendre 型自伴微分算子的定义域，证明与 sinc 核交换并得到共同本征基。

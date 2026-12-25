@@ -199,6 +199,16 @@
       "title": "第三十七章　三角形保持形状却在有限时刻缩成一点，守恒量为什么不禁止它"
     },
     {
+      "id": "periodic-euler-gravest-shell-energy-enstrophy-stability",
+      "file": "38_periodic_euler_gravest_shell_energy_enstrophy_stability.md",
+      "title": "第三十八章　二维理想周期流的两个守恒量为何能锁住最低谱壳"
+    },
+    {
+      "id": "periodic-viscous-flow-gravest-shell-asymptotic",
+      "file": "39_periodic_viscous_flow_gravest_shell_asymptotic.md",
+      "title": "第三十九章　加入黏性后，最低谱壳为什么可能成为长时间流态的首项"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1898,3 +1898,85 @@ $$
 $\omega(\pi/\omega)=\pi$，旋转矩阵 $R_\pi=-I_2$。均值向量会乘 $-1$，协方差变换为 $(-I_2)\Gamma(-I_2)^{\mathsf T}=\Gamma$。对相干态，初始协方差为 $I_2/2$，任意正交旋转都保持它，所以任意时刻协方差不变。相干态向量本身仍由 (35.2) 的整体相位与参数旋转决定。在 $t=2\pi/\omega$ 时，参数已复原但整体相位为 $-1$；在 $t=4\pi/\omega$ 时整体相位也恢复。更一般地，若要求所有状态向量同时严格复原，基态的相位 $e^{-i\omega t/2}$ 必须为 $1$，即 $t$ 为 $4\pi/\omega$ 的整数倍，这同时使所有能级相位为 $1$。所以共同的最小正严格复原周期为 $4\pi/\omega$，而二次矩的复原可以更早。
 
 </div>
+
+## 第36章　单模高斯混合态的协方差为何足以给出纯度与熵
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$s=1/3$ 给 $\bar n=1/2,\nu=1$，纯度为 $1/(2\nu)=1/2$。熵为 $(3/2)\log(3/2)-(1/2)\log(1/2)=\tfrac32\log3-\log2>0$。因为 $s>0$ 不止一个正本征值，它是混合态。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+矩阵正定且行列式 $2-1=1$，所以 $\nu=1,v=2,\kappa=1/2$，由 (36.5) 得 $s=1/3$。满足 $\nu\ge1/2$，因此可构造合法高斯核。其纯度为 $1/2$；它与练习 36.1 的参考热型密度算子酉等价，虽然位置与动量的方差矩阵不相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+取
+$$
+ \psi(x)=(2\pi v)^{-1/4}
+ e^{-(x-q_0)^2/(4v)+ip_0(x-q_0)+i\kappa(x-q_0)^2/2}.
+$$
+高斯积分给 $\|\psi\|=1$。其与 $\bar\psi(y)$ 的乘积中，$(x-q_0)^2+(y-q_0)^2=2(X-q_0)^2+d^2/2$，二次相位差为 $i\kappa(X-q_0)d$。所以乘积正是 $\nu^2=1/4$ 的 (36.4)。这就是 (35.5) 给出的纯态高斯，达到了不确定性行列式的等号。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+参考态的协方差为 $\nu I_2$。伸缩后 $\Gamma=\operatorname{diag}(a^2\nu,\nu/a^2)$，行列式仍为 $\nu^2$。伸缩酉性保证谱和熵均不变。位置方差低于 $1/2$ 当 $a^2<1/(2\nu)$；动量方差低于 $1/2$ 当 $a^2>2\nu$。因 $\nu\ge1/2$，两个严格不等式不可能同时成立。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$\bar n=\nu-1/2>0$，故熵的导数为
+$dS/d\nu=\log((\bar n+1)/\bar n)>0$；纯度 $1/(2\nu)$ 的导数 $-1/(2\nu^2)<0$。若两个合法高斯核纯度相同，则 $\nu$ 相同，(36.5) 给 $s$ 相同。因此两谱完全相同、熵也相同。这一推断只用于具有 (36.4) 核的高斯族，不能外推到一般密度算子。
+
+</div>
+
+## 第37章　两个连续坐标组成的纯高斯态，为何单独看一边会得到热谱
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\exp(2r)=4$，所以 $t=(4-1)/(4+1)=3/5$，$\cosh(2r)=(4+1/4)/2=17/8$。首个约化本征值为 $1-t^2=16/25$，纯度为 $1/\cosh(2r)=8/17$，偏转置迹范数为 $\exp(2r)=4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+记 $a=\cosh(2r),b=\sinh(2r)$。完成关于 $y$ 的平方，
+$$
+ K_{\rm red}(x,x')=\frac1{\sqrt{\pi a}}\exp\!\left[
+   -\frac a2(x^2+x'^2)+\frac{b^2(x+x')^2}{4a}\right].
+$$
+令 $X=(x+x')/2,d=x-x'$，使用 $a^2-b^2=1$，指数化为 $-X^2/a-a d^2/4$。于是核为 $(2\pi\nu)^{-1/2}\exp[-X^2/(2\nu)-\nu d^2/2]$，其中 $\nu=a/2$。这正是第三十六章的参考热核。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+$\bar n=\sinh^2 r$ 对 $r>0$ 的导数为 $\sinh(2r)>0$。熵关于 $\bar n>0$ 的导数是 $\log((\bar n+1)/\bar n)>0$，所以约化熵严格增加。$r\downarrow0$ 时 $\bar n\to0$，由 $\bar n\log\bar n\to0$ 知熵趋零。全态一直为归一化向量的秩一投影，故其纯度恒为一。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+由协方差块，
+$\operatorname{Var}(Q_1+Q_2)=\cosh(2r)+\sinh(2r)=e^{2r}$，
+$\operatorname{Var}(P_1-P_2)=e^{2r}$，而 (37.6) 均为 $e^{-2r}$。所以所求乘积为 $e^{-2r}e^{2r}=1$。在 Schwartz 态上 $[Q_1-Q_2,P_1-P_2]=i+i=2i$，故这两种组合的不确定性乘积下界是 $|2i|^2/4=1$，这里恰取等号。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+前 $N+1$ 项的平方范数为 $w_N=\sum_{n=0}^N(1-t^2)t^{2n}=1-t^{2N+2}$。归一化后与原态的内积是 $\sqrt{w_N}$，其平方为 $1-t^{2N+2}$。约化谱仍在同一个 Hermite 基中，截断谱为 $p_n/w_N$（$0\le n\le N$）及零（$n>N$），原谱 $p_n=(1-t^2)t^{2n}$。迹范数距离恰为
+$$
+ \sum_{n=0}^N p_n(1/w_N-1)+\sum_{n>N}p_n
+ =2(1-w_N)=2t^{2N+2}.
+$$
+若用通常迹距离定义，还需将此范数乘 $1/2$。它随 $N$ 以几何速度趋零。
+
+</div>

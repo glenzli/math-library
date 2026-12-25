@@ -44,6 +44,8 @@
 35. [第三十五章　为什么这一条周期浅水波只打开一个有限谱隙](35_cnoidal_kdv_lame_one_gap_and_commuting_operator.md)
 36. [三点涡的三角形怎样变形，哪些量能只用边长表示](36_three_point_vortices_side_length_reduction_and_integrals.md)
 37. [三角形保持形状却在有限时刻缩成一点，守恒量为什么不禁止它](37_three_vortex_selfsimilar_collapse_and_logarithmic_rotation.md)
+38. [第三十八章　二维理想周期流的两个守恒量为何能锁住最低谱壳](38_periodic_euler_gravest_shell_energy_enstrophy_stability.md)
+39. [第三十九章　加入黏性后，最低谱壳为什么可能成为长时间流态的首项](39_periodic_viscous_flow_gravest_shell_asymptotic.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -76,3 +78,5 @@
 第三十四章用单周期矩阵的共轭演化证明光滑周期 KdV 保持全部谱带；第三十五章用对易算子和双周期点的局部展开精确求余弦椭圆行波的单隙谱。
 
 第三十六章回到纯平面点涡，证明三涡的平方边长与不变量约化；第三十七章算相似收缩的精确判据、尺度与对数转角。
+
+第三十八章以二维 Euler 能量–涡量平方谱差证明最低谱壳稳态集合距离稳定性；第三十九章建立无体力周期黏性流的第二谱壳耗散界及缩放最低壳首项。
