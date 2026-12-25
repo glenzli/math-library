@@ -76,6 +76,7 @@
 
 54. [树上的最优运输为什么能逐条边计算，而无需寻找所有点对的耦合](54_tree_wasserstein_one_cut_flux_and_transport.md)
 55. [为什么树距离可以被平方 Hilbert 距离表示，又如何从距离平均识别整个概率分布](55_tree_strong_negative_type_and_energy_distance.md)
+56. [平面的旋转商怎样满足三角比较的下界](56_lower_triangle_comparison_and_euclidean_quotients.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -118,3 +119,5 @@
 第五十二、五十三章由CAT(0)第一变分与强凸性证明全方向重心判据，转成实树分支一阶矩及Wasserstein严格粘滞；再用三脚树精确经验均值公式推导最终固定、单临界截断正态及两临界/非中心普通正态极限。
 
 第五十四、五十五章用下游切口质量、无回路路径流分解和离散逼近证明有限度量树 Wasserstein 一精确公式与最优 Lipschitz 势，再用路径指示 Hilbert 嵌入给强负型、能量距离与运输比较及指数正定核。
+
+读过[第十二章的中点上界](12_cat_zero_midpoint_comparison_and_projections.md)和[第三十章的欧氏锥](30_euclidean_cone_metric_and_geodesic_chords.md)，可以转读第五十六章。新章用轨道代表与平方距离恒等式证明有限欧氏商的曲率下界，并在半转商上算出两条最短路。

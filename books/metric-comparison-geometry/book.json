@@ -289,6 +289,11 @@
       "title": "第五十五章　为什么树距离可以被平方 Hilbert 距离表示，又如何从距离平均识别整个概率分布"
     },
     {
+      "id": "lower-triangle-comparison-and-euclidean-quotients",
+      "file": "56_lower_triangle_comparison_and_euclidean_quotients.md",
+      "title": "第五十六章　平面的旋转商怎样满足三角比较的下界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
