@@ -23,10 +23,12 @@
 | 17 反常积分与一致参数极限 | 0 | 10 | 0 | 0 |
 | 18 实幂级数与内点微积分 | 7 | 3 | 0 | 0 |
 | 19 部分求和与 Abel 端点 | 2 | 10 | 0 | 0 |
-| 20 Riemann–Stieltjes 和与分部积分 | 0 | 5 | 1 | 5 |
-| 合计 | 69 | 190 | 1 | 5 |
+| 20 Riemann–Stieltjes 和与分部积分 | 0 | 11 | 0 | 0 |
+| 21 Helly 选择与 Stieltjes 积分收敛 | 0 | 8 | 0 | 0 |
+| 22 Borel 光滑导数实现与平坦截断 | 1 | 2 | 0 | 0 |
+| 合计 | 70 | 206 | 0 | 0 |
 
-前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 19 章各自的 9、9、9、10、10、12 个索引对象也均完整匹配。累计 265 项中有 259 项完整匹配。100 份配对题解中有 95 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
+前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 20 章各自的 9、9、9、10、10、12、11 个已登记对象也均完整匹配。累计 276 项中有 276 项完整匹配。104 份配对题解中有 104 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
 
 ## 后续章节的核验范围
 
@@ -34,7 +36,9 @@
 - 第 15 章已核验三角换元、极坐标换元和扇形面积公式、三角剪切例及五道习题。反向三角参数的像域与有号 Jacobian、闭四分之一圆的两种积分方法均已核验。扇形面积式的第一象限竖切推导另计。
 - 第 16 章已核验小方格的统一误差模量、Jordan 面积双侧界、连续权函数换元及五道习题。复平方的精确两重覆盖、固定和变换的单射与实算积分均有实际 Riemann 证据。
 - 第 17 章已核验反常积分及一致参数极限。第 18、19 章保留实幂级数、逐项微积分与 Abel 端点的逐项验收记录。
-- 第 20 章已核验闭格 Riemann–Stieltjes 标记和、任意有界变差积分器的存在性与误差估计、分部积分、两种线性、正性以及跳跃和内点尖刺的作用。总变差分解保留部分证据，五道练习待核验。
+- 第 20 章已核验严格递增闭端点划分给出的总变差、规范 Jordan 分解、Stieltjes 标记和、存在性、两类公式、线性、正性、跳跃和点值改动，以及五道习题。光滑和带跳跃的多项式习题均实算两条积分路径。
+- 第 21 章已核验 Helly 逐点选择及选取子列的变差下极限、Helly–Bray 积分收敛、移动跳跃例，以及练习 21.1、21.2、21.4、21.5。还核验了任意有限非负权重的同子列紧性，两端点的原子权重都计入。
+- 第 22 章已核验平坦基函数与显式偶截断，包括原点与截断边界的各阶导数。一维 Borel 定理的任意紧支撑邻域和各阶指定导数也已核验。
 
 ## 来源身份
 
@@ -49,11 +53,11 @@ Math Workspace `prepare`、`lean verify` 与 `lean coverage` 在固定来源的�
 
 ## 复验
 
-累计 63 个分析模块通过 Lake 构建，本轮新增的 36 个公开声明和 50 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 265 条源记录与 980 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
+累计 74 个分析模块通过 Lake 构建，本轮新增的 74 个公开声明和 62 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 276 条源记录与 1116 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
 
 在 `formalization` 内可运行模块目标和对应索引验证。
 
 ```sh
-lake build MathLibrary.Analysis.ParabolicStripJordanIntegrals MathLibrary.Analysis.ReversedTriangularExample MathLibrary.Analysis.QuarterDiskIntegral MathLibrary.Analysis.RiemannStieltjesJumps
+lake build MathLibrary.Analysis.RiemannStieltjesPolynomialExamples MathLibrary.Analysis.BoundedVariationJordan MathLibrary.Analysis.StieltjesHellySelection MathLibrary.Analysis.RiemannStieltjesSinVariation MathLibrary.Analysis.RiemannStieltjesJumpExercises MathLibrary.Analysis.StieltjesHellyBray MathLibrary.Analysis.StieltjesHellyBrayExamples MathLibrary.Analysis.StieltjesMidpointQuadrature MathLibrary.Analysis.SmoothFlatCutoff MathLibrary.Analysis.StieltjesDiscreteCompactness MathLibrary.Analysis.BorelSmoothJets
 python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
 ```
