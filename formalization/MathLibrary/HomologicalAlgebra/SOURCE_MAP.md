@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt IntegerSmithPushout; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt IntegerSmithPushout UniversalCoefficientShear; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -141,4 +141,12 @@ done
 
 固定 Mathlib 版本的定锥三角用负投影作第三箭头。两项分解到定锥的提升保留正的关系分量。比较局部化后的两条屋顶，原呈示短正合列的 $\operatorname{extClass}$ 等于 $-\operatorname{extMk}(\mathrm{id}_{Q_1})$。沿 $\lambda$ 推出后，实际 $\operatorname{extClass}$ 等于 $-\operatorname{oldFunctionalClass}$。取负回到教材的行代表，沿原来的 $V$ 换基得到 $([1]_{N/2N},[-2]_{N/6N})$。实际类非零，模六第二分量区分这两个带符号的类。
 
-固定范围为第 126 行。后续凝聚转接仍待对应。累计 26 个来源对象，其中 3 个完整复用 Mathlib，17 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+固定范围为第 126 行。后续凝聚转接仍待对应。第十四批验收时共登记 26 个来源对象，其中 3 个完整复用 Mathlib，17 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 7.7 节的泛系数非自然分裂反例
+
+在同一个两项整数链复形中，`e` 的微分为 `mg`，`f` 的微分为零。链自同构把 `e` 送到 `e+f`，固定 `f` 与 `g`，在所有整数同调对象上为恒等。整数 Hom 上链复形使用 Mathlib 已有的线性 Yoneda，由逐次预复合给出。一次上同调以在 `e` 上取值的模 m 类和在 `f` 上的整数值作坐标，拉回作用为 $(a,b)\mapsto(a+b,b)$。右箭头由在整数循环上的限制给出，确实落在 $\operatorname{Hom}(H_1(C),\mathbb{Z})$。当 $m\ge2$ 时，读数 $b=1$ 的每个提升都被剪切移动。
+
+模 m 系数走实际的逐次张量，所有微分均为零，剪切在一次同调上作用为 $(a,b)\mapsto(a,b+a)$。到 $H_0(C)$ 的两项自由分解的链投影保留 `e` 并丢去 `f`，它在零次同调上保持模 m 坐标。张量后沿此链投影和左导出比较得到到实际 $\operatorname{Tor}_1$ 的右箭头，恰读 `e` 的系数。读数 $a=1$ 的每个提升同样被移动。两个右箭头均满，在这条链自同构下相容，因此都没有相容截面。[Lean 源码](UniversalCoefficientShear.lean)
+
+固定范围为第 181–183 行。一般泛系数短正合列和一般分裂存在性仍为外部输入。累计 27 个来源对象，其中 3 个完整复用 Mathlib，18 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
