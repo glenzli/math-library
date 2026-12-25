@@ -1,0 +1,29 @@
+# Math Library Lean 形式化
+
+Lake 工程根目录为 `formalization/`，Lean 模块根为 `MathLibrary`。`MathLibrary.lean` 导出已纳入公共构建的模块。线性代数模块位于 `MathLibrary/LinearAlgebra/`，数学分析模块位于 `MathLibrary/Analysis/`。
+
+## 构建和复核
+
+`lean-toolchain` 固定 Lean 4.29.1，`lake-manifest.json` 固定 Mathlib v4.29.1 及传递依赖的 Git 修订。本地已有依赖缓存时，直接运行以下命令。首次构建可以先用 `lake exe cache get` 取得依赖和编译缓存。
+
+```sh
+cd formalization
+lake build MathLibrary
+python3 verify_sources.py
+```
+
+在同一目录运行 `lake env lean <相对模块路径>.lean` 可以单独检查模块。模块文件按数学主题命名，公共入口由共享工程维护者集成。
+
+## 来源索引
+
+`SOURCE_INDEX.jsonl` 记录线性代数的逐对象审阅结果。每条记录附有教材 Git 修订、原始文件与字节行区间、原文标题、整文件与区间的 SHA-256、语义说明，以及可复核的 Lean 声明和传递公理。习题与题解分别保留原 `data-mb-exercise` 和 `data-mb-solution` 标识。正文中的显示编号用于定位。数学分析批次的条目见 [数学分析来源说明](MathLibrary/Analysis/SOURCE_MAP.md)。
+
+- `mathlib` 表示原对象的全部断言可由列出的 Mathlib 和 Lean 基础库声明直接对应。
+- `proved` 表示原对象的全部断言已对应，其中有本库新增的声明。
+- `partial` 记录已有证据和明确缺项。`pending` 记录仍待处理的对象，`correction` 记录有数学依据的待核定问题。
+
+配对题解另有状态和审阅说明。`conclusions_matched` 表示题解所给的答案或数学断言已核对。题面指定证明方法时，索引会同时核对相应方法条件。覆盖数按原对象计算。
+
+复核命令从指定 Git 修订读取教材，校验两个哈希和原文标识，再用 `#check` 与 `#print axioms` 重放声明检查。公理清单允许 `propext`、`Classical.choice` 和 `Quot.sound`。索引中的语义结论来自逐项对照。
+
+首批以 `3d168f1f9c5c91646fef8acdae71728fced63090` 为来源。Math Workspace 0.16.0 对隔离的原样教材快照运行 `prepare`，稳定 `h-*` 对象计数为零。正文条目以原文标题与语义说明关联，习题保留教材已有标识。题解哈希直接从该修订的 `SOLUTIONS.md` 计算。
