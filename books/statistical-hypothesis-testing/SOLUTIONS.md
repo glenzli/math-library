@@ -809,6 +809,24 @@ $\operatorname{FWER}=1-(1-\alpha)^m$，当 $m>1$ 时严格大于 $\alpha$。若�
 
 </div>
 
+<div data-mb-solution="ch13-ex06-answer" data-mb-for="ch13-ex06">
+
+**练习 13.6 解答。** 三个均值为 $0,1,2$，所以 $I_0=\{1\}$。独立性给出三个方差都是一，$\operatorname{Cov}(Z_1,Z_2)=\operatorname{Cov}(Z_1,Z_3)=1/2$，而 $\operatorname{Cov}(Z_2,Z_3)=1/4-3/4=-1/2$。两个假零之间的负协方差未出现在真零对应的一行中。联合向量由两个独立正态变量线性生成，协方差矩阵虽奇异，仍满足命题 13.6。BH 以水平 $\alpha$ 运行时，$\mathrm{FDR}\le\alpha/3$。
+
+</div>
+
+<div data-mb-solution="ch13-ex07-answer" data-mb-for="ch13-ex07">
+
+**练习 13.7 解答。** 由标准正态分布的对称性，$P_2=1-P_1$，$P_1$ 在 $(0,1)$ 上均匀。对 $0<t\le1$，
+$$
+\Pr(P_2\ge1/2\mid P_1\le t)=\frac{\min(t,1/2)}{t}.
+$$
+它在 $t>1/2$ 时递减，而事件 $\{p_2\ge1/2\}$ 是递增集合，因此该向量在真零索引上不满足阈值型 PRDS。
+
+第一秩门槛为 $3/10$，故 $P_1\in[0,3/10]\cup[7/10,1]$ 时至少一项通过。第二秩门槛为 $3/5$，两值同时不超过它，当且仅当 $P_1\in[2/5,3/5]$。三段互不相交，长度之和为 $3/10+1/5+3/10=4/5$。全为真零时，任何正拒绝数都给错误发现比例一，因此精确 FDR 为 $4/5$。
+
+</div>
+
 ## 第十四章　一边看一边决定何时停止，还能控制误拒吗
 
 <div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
