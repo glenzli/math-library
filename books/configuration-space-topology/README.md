@@ -61,8 +61,11 @@
 
 46. [球面整组转动的辫子，为什么是纯辫与全辫群唯一的非平凡中心元](46_spherical_braid_centers_and_binary_dihedral_three_points.md)
 47. [球面构型的整数上同调里，为什么会出现平面归一化看不到的二阶挠元](47_punctured_plane_cohomology_and_spherical_integral_ring.md)
+48. [一组小圆盘怎样成为一个可以复合的操作](48_little_disks_and_ordered_configurations.md)
 
 [习题解答](SOLUTIONS.md)
+
+读过[平面双点构型的半扭转](05_two_plane_points_braid.md)和[欧氏构型的一般位置](10_euclidean_configurations_and_general_position.md)，可以转读第四十八章。先给点构型连续地分配半径，再用圆盘的仿射嵌入定义插入，就能把交换路径与 Operad 的操作空间联系起来。
 
 ## 继续阅读
 
