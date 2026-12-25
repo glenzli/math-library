@@ -269,6 +269,11 @@
       "file": "51_partition_largest_part_and_length_asymptotic_independence.md"
     },
     {
+      "id": "singularity-transfer-and-multiple-dominant-points",
+      "title": "第五十二章　多个主奇点怎样共同决定系数",
+      "file": "52_singularity_transfer_and_multiple_dominant_points.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

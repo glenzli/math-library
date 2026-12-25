@@ -57,10 +57,13 @@
 49. [分拆轮廓的条件高斯波动：固定面积会减掉一条协方差方向](49_partition_profile_conditioned_gaussian_fluctuations.md)
 50. [让小部件和极端部件一起穿过固定总和](50_partition_small_and_extreme_parts_joint_transfer.md)
 51. [分拆的最长行和最高列：边际相同，极限却彼此独立](51_partition_largest_part_and_length_asymptotic_independence.md)
+52. [多个主奇点怎样共同决定系数](52_singularity_transfer_and_multiple_dominant_points.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
+
+第四章给出幂函数的系数模型，第五章用部分分式处理多个主极点，第十章在根树例子中证明单点复域余项估计。读过这三章后，可直接读第五十二章，由单点或多个同模奇点的局部展开求系数，再用第十六章的单圈图生成函数练习对数传递。
 
 第八、九章分别用 Lagrange 反演和 Prüfer 双射计算带标号树，再按指定的度数、边和根集细分森林计数。第十章从根树方程推出平方根奇点和带余项的系数估计；第十一章计算随机标号树的叶数、典型点度数和最大度。下一步可考察树的高度与按顶点标记的双变量生成函数。
 
