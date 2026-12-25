@@ -5,8 +5,8 @@
 | 章节 | 完整复用 Mathlib | 完整匹配且使用本地证明 | 部分匹配 | 待形式化 | 题解完整 / 部分 / 待形式化 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 有限马尔可夫链与转移算子 | 1 | 14 | 2 | 2 | 2 / 1 / 2 |
-| 2 吸收链与首次到达时间 | 1 | 12 | 0 | 1 | 4 / 0 / 1 |
-| 合计 | 2 | 26 | 2 | 3 | 6 / 1 / 3 |
+| 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
+| 合计 | 2 | 27 | 2 | 2 | 7 / 1 / 2 |
 
 ## 过程语义
 
@@ -24,10 +24,12 @@
 
 `FirstReturn.lean` 将每个有限首次命中事件分成不交的路径事件。改动目标内的转移行时，各有限原子保持，无穷原子由补集保持。三格改造链的实际首次命中均值为 $4,3,0$，原链由同分布得到这些均值。原链从右端出发的正时间回返先确定地走一步到中格，再从移位过程读出三步的剩余期望。
 
-余项包括周期的收敛推论、第一章部分配套习题及第二章可数状态习题。各项的状态和依赖见逐对象索引。
+`CountableAbsorption.lean` 从区间 $(0,1]$ 上的均匀测度构造可数状态链。状态仍在递增时，每段存活历史都对应一个区间，两个相邻区间的长度给出正概率历史上的条件转移。零状态保持吸收。实际首次命中的尾概率是 $i/(i+n)$，也等于存活路径上转移概率的连乘积。对固定正起点，尾概率趋于零，但等待时间的非负积分由调和级数比较为无穷。固定块长的捕获概率随起点趋于无穷而趋于零。实际吸收概率的常数函数和无界函数 $i\mapsto 1+i$ 均满足实值概率方程。
+
+第二章的 14 个源条目和 5 对习题题解均已匹配。第一章余项包括周期的收敛推论及部分配套习题。各项的状态和依赖见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean` 与 `FirstReturn.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean` 与 `CountableAbsorption.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 156 个公开声明执行 `#check` 和 `#print axioms`，包括 142 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 178 个公开声明执行 `#check` 和 `#print axioms`，包括 164 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。

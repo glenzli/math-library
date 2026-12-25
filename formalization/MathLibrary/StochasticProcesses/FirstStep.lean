@@ -371,24 +371,29 @@ theorem IsFiniteHomogeneousMarkov.measurableSet_hittingTail (h : IsFiniteHomogen
   exact (MeasurableSet.iUnion fun k : Set.Iic n =>
     h.measurable_state k.val (Set.to_countable A).measurableSet).compl
 
-private theorem lintegral_hitting_eq_tsum (h : IsFiniteHomogeneousMarkov μ X P) :
-    (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) = ∑' n, μ (missed X A n) := by
-  have he (n : ℕ) : MeasurableSet (missed X A n) := h.measurableSet_hittingTail A n
-  let f (n : ℕ) := (missed X A n).indicator (fun _ => (1 : ℝ≥0∞))
-  have hf : (fun ω => ENat.toENNReal (hittingAfter X A 0 ω)) = fun ω => ∑' n, f n ω := by
+/-- The integral of an extended natural waiting time is the sum of its strict tail masses. -/
+theorem lintegral_enat_eq_tsum_tails (T : Ω → ℕ∞)
+    (hT : ∀ n : ℕ, MeasurableSet {ω | (n : ℕ∞) < T ω}) :
+    (∫⁻ ω, ENat.toENNReal (T ω) ∂μ) = ∑' n : ℕ, μ {ω | (n : ℕ∞) < T ω} := by
+  let f (n : ℕ) := {ω | (n : ℕ∞) < T ω}.indicator (fun _ => (1 : ℝ≥0∞))
+  have hf : (fun ω => ENat.toENNReal (T ω)) = fun ω => ∑' n, f n ω := by
     funext ω
     have hg : (fun n => f n ω) = fun n : ℕ =>
-        if (n : ℕ∞) < hittingAfter X A 0 ω then (1 : ℝ≥0∞) else 0 := by
+        if (n : ℕ∞) < T ω then (1 : ℝ≥0∞) else 0 := by
       funext n
-      by_cases hn : (n : ℕ∞) < hittingAfter X A 0 ω
-      · exact (Set.indicator_of_mem (show ω ∈ missed X A n from hn) _).trans (if_pos hn).symm
-      · exact (Set.indicator_of_notMem (show ω ∉ missed X A n from hn) _).trans (if_neg hn).symm
+      by_cases hn : (n : ℕ∞) < T ω
+      · exact (Set.indicator_of_mem (show ω ∈ {ω | (n : ℕ∞) < T ω} from hn) _).trans (if_pos hn).symm
+      · exact (Set.indicator_of_notMem (show ω ∉ {ω | (n : ℕ∞) < T ω} from hn) _).trans (if_neg hn).symm
     rw [hg]
-    exact enat_eq_tsum_tails (hittingAfter X A 0 ω)
-  rw [hf, lintegral_tsum (fun n => (measurable_const.indicator (he n)).aemeasurable)]
+    exact enat_eq_tsum_tails (T ω)
+  rw [hf, lintegral_tsum (fun n => (measurable_const.indicator (hT n)).aemeasurable)]
   congr with n
   dsimp only [f]
-  rw [lintegral_indicator_const (he n), one_mul]
+  rw [lintegral_indicator_const (hT n), one_mul]
+
+private theorem lintegral_hitting_eq_tsum (h : IsFiniteHomogeneousMarkov μ X P) :
+    (∫⁻ ω, ENat.toENNReal (hittingAfter X A 0 ω) ∂μ) = ∑' n, μ (missed X A n) :=
+  lintegral_enat_eq_tsum_tails (hittingAfter X A 0) (h.measurableSet_hittingTail A)
 
 omit [MeasurableSpace S] [MeasurableSingletonClass S] in
 /-- One transition followed by an `n`-step survival row yields the next survival mass. -/
