@@ -151,6 +151,33 @@ $$
 $$
 这恰好取到同预算方差比的上界 $2$。两个点虽然分处中点两侧，两个高度却总在积分均值的同一侧，或同时等于均值。决定配对是否有效的，不是点的位置相反，而是函数值围绕均值的偏离能否相互抵消。
 
+## 1.5 从一批独立重复中读出标准误
+
+现在只保留本次运行的输出。即使知道命题 1.2 或命题 1.4 的方差公式，通常也不知道公式中的总体方差。若每个独立起点生成一个读数，先把同一起点生成的各项合并成一个读数，再测量这些读数彼此之间的波动。普通抽样的读数是 $f(U_i)$，反对偶抽样的读数是对平均 $Y_i$。后者每个读数用了两次函数求值。
+
+**命题 1.8（独立读数的经验标准误）。** 设 $\zeta_1,\zeta_2,\ldots$ 是独立同分布的实随机变量，$\mathbb E\zeta_1=\theta$，$\operatorname{Var}(\zeta_1)=\tau^2<\infty$。对 $m\ge2$，令
+$$
+\bar\zeta_m=\frac1m\sum_{i=1}^m\zeta_i,\qquad
+s_m^2=\frac1{m-1}\sum_{i=1}^m(\zeta_i-\bar\zeta_m)^2 .
+\tag{1.1}
+$$
+则 $s_m^2/m$ 是 $\operatorname{Var}(\bar\zeta_m)=\tau^2/m$ 的无偏估计，且 $s_m^2\to\tau^2$ 几乎必然。若 $\tau>0$，则 $\widehat{\mathrm{se}}_m=s_m/\sqrt m$ 相对于实际标准误 $\tau/\sqrt m$ 的比值趋于一，而且
+$$
+\frac{\bar\zeta_m-\theta}{\widehat{\mathrm{se}}_m}\Rightarrow N(0,1).
+\tag{1.2}
+$$
+为写（1.2），可在 $s_m=0$ 的样本上将这个商临时填为零。在 $\tau=0$ 的情形，各次读数本来就以概率一等于 $\theta$。
+
+**证明。** 把（1.1）的平方和改写为
+$$
+\sum_{i=1}^m(\zeta_i-\theta)^2-m(\bar\zeta_m-\theta)^2 .
+$$
+取期望得到 $m\tau^2-m(\tau^2/m)=(m-1)\tau^2$，因此 $s_m^2/m$ 无偏。二阶矩有限使强大数律适用于 $\zeta_i$ 及 $\zeta_i^2$，从而 $s_m^2=\frac{m}{m-1}(\overline{\zeta^2}_m-\bar\zeta_m^2)\to\tau^2$ 几乎必然。若 $\tau>0$，则几乎每条样本路径上的分母最终为正。有限方差中心极限定理和 Slutsky 法则给出（1.2）。这里使用的概率定理可分别见《概率论与数理统计》的[强大数律](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/46_integrable_iid_strong_law_by_truncation_and_maximal_control.md)及[推论 52.4 与命题 52.5](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/52_vector_limits_and_delta_method.md)。
+
+**例题 1.9（四次函数计算，两次独立读数）。** 用 $f(x)=x^2$，取两个起点 $1/5$、$2/5$，各自添上镜像点。四个高度是 $1/25,16/25,4/25,9/25$，成对读数为 $17/50,13/50$。两点读数的均值为 $3/10$，离均值的差分别为 $\pm1/25$。故样本方差为 $2/625$，均值的估计标准误为 $1/25$。例题 1.5 给该设计的真实方差为 $1/360$，本次算得的 $1/625$ 是对它的一次随机估计。
+
+若 $\tau>0$，从（1.2）可用 $\bar\zeta_m\pm z_{1-\alpha/2}\widehat{\mathrm{se}}_m$ 给出固定样本量下的渐近区间，其中 $0<\alpha<1$，$z_p$ 是标准正态的 $p$ 分位点，覆盖率在 $m\to\infty$ 时趋于 $1-\alpha$。只有一组独立读数时无法用（1.1）估计方差。若想要有限样本概率界或准备边跑边决定何时停止，分别见[第五章](05_median_of_means_and_finite_variance.md)和[第六章](06_time_uniform_confidence_and_stopping.md)。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第一章)
@@ -191,5 +218,11 @@ $$
 T=\frac{1}{m(m-1)}\sum_{i=1}^m(Y_i-A_m)^2.
 $$
 证明 $T$ 是 $\operatorname{Var}(A_m)$ 的无偏估计。说明为什么不能把对内的 $2m$ 个函数值直接当作 $2m$ 个独立观测来套用普通估计的方差公式。
+
+</div>
+
+<div data-mb-exercise="ch01-ex06">
+
+**练习 1.6（把相关的两点拆开会错估多少）。** 沿用定义 1.3 与命题 1.4 的 $\sigma^2,c$，令 $s_{\mathrm{raw}}^2$ 是将 $m$ 对的 $2m$ 个高度一并计算的样本方差，分母取 $2m-1$。求 $\mathbb E[s_{\mathrm{raw}}^2/(2m)]-\operatorname{Var}(A_m)$。用 $f(x)=x$ 检查其结果，说明为什么即使合并均值完全精确，这样估出的标准误也可能为正。
 
 </div>

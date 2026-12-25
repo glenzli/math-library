@@ -6,7 +6,7 @@
 
 第一部分可以从[非负函数的 Lebesgue 积分](https://github.com/glenzli/math-library/blob/main/books/measure-and-integration/04_nonnegative_lebesgue_integrals.md)与[方差有限时的弱大数律](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/07_weak_law_of_large_numbers.md)起步。使用比值的渐近标准误时，接着读[独立样本的中心极限与 Slutsky 法则](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/52_vector_limits_and_delta_method.md)。链抽样用到《随机过程》的[平稳分布与详细平衡](https://github.com/glenzli/math-library/blob/main/books/stochastic-processes/04_stationary_reversal_detailed_balance.md)及[可逆链的谱隙与混合](https://github.com/glenzli/math-library/blob/main/books/stochastic-processes/07_reversible_spectral_gap_and_mixing.md)。
 
-- **独立重复与方差。** 第 1–6 章处理配对、重要性权重、控制变量、分层和误差区间。读[第 2 章](02_importance_sampling_variance.md)时先区分积分与自归一化读数，第 27–36 章再把格点、先导样本和混合提议带回同样的方差问题。
+- **独立重复与方差。** 第 1–6 章处理配对、重要性权重、控制变量、分层和误差区间。第 1 章以互相独立的读数为单位计算经验标准误。读[第 2 章](02_importance_sampling_variance.md)时先区分积分与自归一化读数，第 27–36 章再把格点、先导样本和混合提议带回同样的方差问题。
 - **构造链与评估链。** 从[第 39 章](39_peskun_order_and_reversible_acceptance.md)的双向流和连续 MH 起步，用第 9、13–14 章计算依赖读数的均值误差。第 23–24 章给 HMC，第 43–46 章给从过去耦合与椭圆切片，第 47–48 章则将密度评估误差纳入链的状态。
 - **分辨率、稀有事件与时间演化。** 第 8、11–12 章在多层模型间分配预算或消除截断偏差，第 19–22 章处理尾事件和改变模型路径时的权重。第 15–18 章可与第 37–38 章并读，跟踪粒子从重抽到平滑、再到条件采样的误差来源。
 
@@ -78,7 +78,7 @@
 
 第十五章以有限状态重抽粒子构造乘积归一化量并证明无偏，区分归一经验概率。第十六章给滤波误差逐步传播与充分稳定条件，再算独立刷新模型的精确似然相对方差。
 
-第十七章比较中性谱系合并与后向重新抽样，给平滑边际误差的几何传播。第十八章用保留谱系的条件 SMC 构造粒子 Gibbs，证明有限粒子数的不变目标及最早坐标的滞留。
+第十七章比较中性谱系合并与后向重新抽样，给平滑边际误差的几何传播。第十八章用保留谱系的条件 SMC 构造粒子 Gibbs，证明有限粒子数的不变目标及最早坐标的滞留，再用两块条件抽样说明固定扫掠的联合平衡与路径边际可逆性的区别。
 
 第十九章精确比较高斯尾的直接模拟、正态平移与边界指数提议，区分对数效率和相对方差。第二十章以条件事件混合和覆盖次数校正估计并集，给有限方差界、半空间条件抽样及重叠概率决定的渐近效率。
 

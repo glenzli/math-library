@@ -95,6 +95,18 @@ $$
 
 </div>
 
+<div data-mb-solution="ch01-ex06-answer" data-mb-for="ch01-ex06">
+
+**练习 1.6 解。** 所有高度的样本均值仍是 $A_m$。由离均值平方和恒等式，
+$$
+(2m-1)\mathbb E s_{\mathrm{raw}}^2
+=2m\sigma^2-2m\operatorname{Var}(A_m)
+=(2m-1)\sigma^2-c.
+$$
+第一项来自每个高度各自有边际方差 $\sigma^2$，第二项按命题 1.4 计算，已经包括对内协方差。故所求差为 $-c/(2m-1)$。取 $f(x)=x$，对平均恒为 $1/2$，$\operatorname{Var}(A_m)=0$。对内协方差 $c=-\sigma^2=-1/12$，错误的平方标准误仍有正的期望 $1/[12(2m-1)]$。除非每个起点恰落在 $1/2$，原始高度围绕合并均值仍有波动，该例中的正值几乎必然出现。
+
+</div>
+
 ## 第二章
 
 <div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
@@ -899,6 +911,21 @@ $$
 
 </div>
 
+
+<div data-mb-solution="ch18-ex06-answer" data-mb-for="ch18-ex06">
+
+**练习 18.6 解。** 在联合正态的指数中，$x^2-2rxy+y^2=(y-rx)^2+(1-r^2)x^2$，所以 $Y\mid X=x$ 为 $N(rx,1-r^2)$。对交换坐标后的联合密度做相同配方，得 $X\mid Y=y$ 为 $N(ry,1-r^2)$。一轮更新用两个新鲜独立的标准正态 $\xi_k,\varepsilon_k$，故
+$$
+X_{k+1}=r(rX_k+\sqrt{1-r^2}\,\xi_k)+\sqrt{1-r^2}\,\varepsilon_k
+       =r^2X_k+\sqrt{1-r^2}(r\xi_k+\varepsilon_k).
+$$
+创新与过去独立，方差为 $(1-r^2)(1+r^2)=1-r^4$。平稳方差为一，迭代方程给 $\gamma_h=r^{2h}$ 对 $h\ge0$ 成立。用第九章对绝对可和协方差的结论，
+$$
+\Gamma=1+2\sum_{h\ge1}r^{2h}=\frac{1+r^2}{1-r^2}.
+$$
+因此 $n$ 次记录均值的方差首项为 $\Gamma/n$。从平稳高斯边际起步时，整段读数是独立高斯初值和创新的线性函数，均值本身为高斯，故 $\sqrt n\,\bar X_n$ 依分布趋于 $N(0,\Gamma)$。无论原联合分布里的 $r$ 为正或负，只要绝对值相同，边际 Gibbs 的一步系数 $r^2$ 和长期方差都相同。
+
+</div>
 
 ## 第十九章
 
