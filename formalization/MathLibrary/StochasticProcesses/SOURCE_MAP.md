@@ -6,8 +6,8 @@
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 有限马尔可夫链与转移算子 | 1 | 18 | 0 | 0 | 5 / 0 / 0 |
 | 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
-| 3 分布为何忘掉了马尔可夫链的起点 | 0 | 8 | 0 | 12 | 0 / 0 / 5 |
-| 合计 | 2 | 39 | 0 | 12 | 10 / 0 / 5 |
+| 3 分布为何忘掉了马尔可夫链的起点 | 0 | 10 | 0 | 10 | 1 / 0 / 4 |
+| 合计 | 2 | 41 | 0 | 10 | 11 / 0 / 4 |
 
 ## 过程语义
 
@@ -35,10 +35,12 @@
 
 `TotalVariation.lean` 使用有限概率行的半绝对差和。正差集合给出事件最大值，有限单点纤维的求和则把它对应到实际边缘的概率事件。对给定事件，各行的事件概率减去其中的最小值以后落在 $[0,\delta(P)]$，所以转移后的事件差至多为 $\delta(P)$ 乘以初始距离。取得最大行距的点初始表明这个常数最优。逐坐标共同质量之和等于一减行距，取行对极值便得到共同交集公式及严格收缩的两两重合判据。矩阵乘积使用 Mathlib 的行随机闭合和同一个事件收缩估计。
 
-第一、二章的 33 个源条目和 10 对习题题解均已匹配。第三章已登记总变差、事件公式、系数定义和一步收缩、共同交集、乘积估计与平稳分布的回顾。分块混合、原矩阵算例和五道题仍待形式化。各项的声明、依赖和剩余边界见逐对象索引。
+`UniformMixing.lean` 按 $n=km+r$ 分解行分布的转移。每个完整块乘一次收缩系数，剩余 $r$ 步不会放大距离。两个观察时刻之间的距离可用与间隔无关的几何量控制，逐坐标取柯西极限得到概率行。取一步更新的极限证明其平稳性，再用块系数小于一证明唯一性。系数为零时，从第一个完整块起，实际边缘就等于平稳律。一列有一致下界 $\varepsilon$ 时，块系数至多 $1-\varepsilon$。在练习 3.3 中，$m=3$、$\varepsilon=1/4$ 时，从第 30 步起误差上界小于 $1/16$。
+
+第一、二章的 33 个源条目和 10 对习题题解均已匹配。第三章的总变差、一步和分块收缩、共同交集，以及练习 3.3 已匹配。余项为原矩阵算例及相关论断和另外四对习题题解。各项的声明、依赖和剩余边界见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean` 与 `TotalVariation.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean`、`WeatherExercise.lean`、`TotalVariation.lean` 与 `UniformMixing.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 53 个原文条目和 15 份题解的原字节校验。声明审计对索引中全部 239 个公开声明执行 `#check` 和 `#print axioms`，包括 225 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 53 个原文条目和 15 份题解的原字节校验。声明审计对索引中全部 258 个公开声明执行 `#check` 和 `#print axioms`，包括 244 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
