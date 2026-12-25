@@ -252,6 +252,11 @@
       "title": "第四十八章　几万次成对比较，为什么仍只有几百份独立信息"
     },
     {
+      "id": "schoenfeld-residuals-and-proportional-hazards",
+      "file": "49_schoenfeld_residuals_and_proportional_hazards.md",
+      "title": "第四十九章　拟合了一个风险比，怎样检查它是否随时间变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

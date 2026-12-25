@@ -2003,3 +2003,53 @@ $$
 若末项为正，不能在这一有序条件比较里直接取同一个导数，再用第 48.1 节的无同值证明。这个计算不排除在某些模型中重新合并两种方向后有所抵消，但需要另行推导。
 
 </div>
+
+## 第四十九章
+
+[返回第四十九章习题](49_schoenfeld_residuals_and_proportional_hazards.md#习题)
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**解 49.1。** 三个指数权重为 $1/2,1,2$，除以 $7/2$ 得条件概率 $1/7,2/7,4/7$。加权均值是 $(-1+4)/7=3/7$。三种身份若分别故障，残差依次为 $-10/7,-3/7,4/7$，观测到的残差是 $4/7$。以条件概率加权，残差均值为 $(-10-6+16)/49=0$。协变量的条件二阶矩为 $5/7$，所以 $v=5/7-(3/7)^2=26/49$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**解 49.2。** 在 $\beta=0$ 时，各风险集内部等权。第一组均值为零、方差为一，第二组均值为 $1/2$、方差为 $1/4$，所以 $r_1=1,r_2=-1/2$，$U_\beta=1/2$、$U_\gamma=-1$。接着
+$$
+\bar g_v=\frac{2(1/4)}{1+1/4}=\frac25,\qquad
+S=-1-\frac25\cdot\frac12=-\frac65,\qquad
+J=\left(\frac25\right)^2+\frac14\left(\frac85\right)^2=\frac45 .
+$$
+方差权重把参考的时间分数拉近到第一组的 $g=0$。这里计算的是候选参数点上的得分与信息。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**解 49.3。** 在 $\gamma=0$ 下，换时间函数不改变常系数部分的似然或拟合残差。令 $g_j^\star=a+b g_j$，则 $\bar g_v^\star=a+b\bar g_v$，所以新权重的中心差是 $b(g_j-\bar g_v)$。代入式（49.4），得 $S^\star=bS$、$J^\star=b^2J$、$(S^\star)^2/J^\star=S^2/J$。若 $b=0$，则 $J^\star=0$，部分似然的有效参数只剩 $\beta+a\gamma$，无法分别识别 $\gamma$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**解 49.4。** 有 $\bar Y=\bar W=1/2$，晚段的残差和是 $S_m=3/2$，且 $J_m=(1/4)6(1/2)^2=3/8$，所以 $Q_m=6$。给定六个故障年龄及三个身份 $1$ 的总数，零假设下身份位置在 $\binom63=20$ 种选法中等概率。晚段全为 $1$ 和早段全为 $1$ 是绝对早晚差达到观测值的仅有两种分配。因此精确双侧尾概率为 $2/20=1/10$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**解 49.5。** 写 $p(w)=e^{\beta+\gamma w}/(1+e^{\beta+\gamma w})$。由指定故障年龄时的身份分配，$\mathbb E[Y\mid W]=p(W)$。故 $\operatorname{Cov}(W,Y)=\operatorname{Cov}(W,p(W))$。对独立同分布的 $W,W'$，展开得
+$$
+2\operatorname{Cov}(W,p(W))
+=\mathbb E[(W-W')(p(W)-p(W'))].
+$$
+若 $\gamma>0$，右端的乘积非负，并在 $\{W\ne W'\}$ 上严格为正。此事件有正概率，因为 $\mathbb E(W-W')^2=2\operatorname{Var}(W)>0$。若 $\gamma<0$，$p$ 严格递减，乘积符号反转。由有界观测的弱大数律，$S_m/m$ 趋于 $\operatorname{Cov}(W,Y)$，而 $J_m/m$ 趋于 $\mu_Y(1-\mu_Y)\operatorname{Var}(W)>0$，其中 $\mu_Y=\mathbb EY$。因此
+$$
+\frac{Q_m}{m}\xrightarrow{\mathbb P}
+\frac{\operatorname{Cov}(W,Y)^2}{\mu_Y(1-\mu_Y)\operatorname{Var}(W)} >0.
+$$
+这里的期望和方差均在给定的时变模型下计算。
+
+</div>

@@ -4,6 +4,8 @@
 
 当前版本为扩写中的阶段稿。
 
+读完第六章的 Cox 部分似然后，可以直接接读[第四十九章](49_schoenfeld_residuals_and_proportional_hazards.md)，用风险集残差检查已拟合的常风险比在不同故障年龄是否出现系统偏差。
+
 ## 正文
 
 1. [右删失下的风险集与乘积极限](01_introduction_to_survival_analysis.md)
@@ -55,6 +57,7 @@
 46. [检查日期连续变化：为什么误差只有立方根速度](46_current_status_continuous_inspections_and_cube_root_limit.md)
 47. [第四十七章　只知道一些试验什么时候停了，还能比较失效速度吗](47_gehan_rank_loss_for_censored_aft.md)
 48. [第四十八章　几万次成对比较，为什么仍只有几百份独立信息](48_gehan_u_statistic_expansion_and_sandwich_inference.md)
+49. [第四十九章　拟合了一个风险比，怎样检查它是否随时间变](49_schoenfeld_residuals_and_proportional_hazards.md)
 
 [习题解答](SOLUTIONS.md)
 
