@@ -1313,3 +1313,63 @@ $$
 当 $L=3,4$ 时值为四，第一次达到平台五是在 $L=5$。平台上的五步可在前两步各动第一、三堆，后三步各动第二、三堆，每次各取一颗。第三堆共取五颗，所以任何 $L\ge5$ 都可照此排程；再增加第三堆大小不会打破由两小堆总容量给出的上界。
 
 </div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**练习 34.1 题解。** 星号的两条停值都是 $0$，所以 $X$ 的候选停值为 $(a,b)=(0,1)$，$Y$ 的候选停值为 $(0,-1)$。
+
+对 $X$，在 $x=0$ 处，左选项 $*$ 与 $\mathbf0$ 不可比，右选项 $\mathbf1$ 大于 $\mathbf0$，因此 $P_X(0)$ 成立。$0$ 的高度为零，引理 34.2 给出 $X\equiv\mathbf0$。所以 $X$ 的实际右停值是 $0$。
+
+对 $Y$，由于 $a>b$，定理 34.3 给出 $\ell(Y)=0$、$r(Y)=-1$。要判定端点，先与 $\mathbf0$ 比较。$*$ 不大于等于 $\mathbf0$，且 $\mathbf0$ 没有右选项，所以 $Y\le\mathbf0$。右选项 $\mathbf{-1}\le\mathbf0$ 又排除 $Y\ge\mathbf0$，故 $Y<\mathbf0$。与 $\mathbf{-1}$ 比较时，右选项 $\mathbf{-1}$ 排除 $Y\ge\mathbf{-1}$。又因为 $-1<r(*)$，有 $*>\mathbf{-1}$，这个左选项排除 $Y\le\mathbf{-1}$。所以 $Y$ 与 $\mathbf{-1}$ 不可比。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**练习 34.2 题解。** 对每个二进有理数 $x$，取负反序给出 $-G<\mathbf x$ 当且仅当 $\mathbf{-x}<G$。前一个条件的 $x$ 集是后一个下侧集合的相反数集，故 $\ell(-G)=-r(G)$。同理，$\mathbf x<-G$ 当且仅当 $G<\mathbf{-x}$，从上侧集合取相反数得到 $r(-G)=-\ell(G)$。
+
+对热图按高度归纳。若 $G$ 等值于 $\mathbf x$，$-G$ 等值于 $\mathbf{-x}$，两局的壁都是常值，关系成立。若 $G$ 非数，$-G$ 的左选项是 $-G^R$，右选项是 $-G^L$。由选项的归纳假设，对每个 $\tau\ge0$，有
+$$
+\begin{aligned}
+u_{-G}(\tau)&=\max_{G^R}\big(-\ell_{G^R}(\tau)\big)-\tau=-v_G(\tau),\\
+v_{-G}(\tau)&=\min_{G^L}\big(-r_{G^L}(\tau)\big)+\tau=-u_G(\tau).
+\end{aligned}
+$$
+故两局的首次相等代价相同，所取的值互为相反数。冻结前的壁由这两式给出，冻结后的常值仍互为相反数。因此 $\ell_{-G}=-r_G$、$r_{-G}=-\ell_G$，并有 $\theta(-G)=\theta(G)$、$m(-G)=-m(G)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**练习 34.3 题解。** $H$ 的候选线是 $4-\tau$ 与 $\tau$，在 $2$ 处相等，故 $r_H(\tau)=\min(\tau,2)$。代入 $J$ 的选项，得
+$$
+u_J(\tau)=\min(\tau,2)-\tau,\qquad v_J(\tau)=-1+\tau .
+$$
+在 $0\le\tau\le2$，左候选线恒为零，右候选线在 $\tau=1$ 首次到零。因此 $\theta(J)=1$、$m(J)=0$，实际热图为 $\ell_J(\tau)=0$ 和 $r_J(\tau)=\min(\tau-1,0)$。
+
+在 $\tau=1$，$H_1=\{\mathbf3\mid\mathbf1\}$。由命题 10.2，$H_1-\mathbf1\equiv C=\{\mathbf2\mid\mathbf0\}$。故 $J_1\equiv\{C\mid\mathbf0\}$。因为 $C$ 有右选项 $\mathbf0$，所以 $C\not\ge\mathbf0$。由命题 4.8，$\{C\mid\mathbf0\}\le\mathbf0$；另一方面右选项 $\mathbf0$ 直接阻止 $\{C\mid\mathbf0\}\ge\mathbf0$。故 $J_1<\mathbf0$，而 $\tau>1$ 时 $J_\tau\equiv\mathbf0$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**练习 34.4 题解。** $-A=A$，所以 $A+A\equiv\mathbf0$，温度与冻结值都为零。$A,B$ 的候选线分别为 $2-\tau,-2+\tau$ 和 $1-\tau,-1+\tau$。故 $\theta(A)=2,\ \theta(B)=1$，两者的冻结值都是零。
+
+由推论 34.6，$m(A+B)=0$ 且 $\theta(A+B)\le2$。对任意二进有理 $1<\tau<2$，$B_\tau\equiv\mathbf0$，而 $A_\tau$ 的左停值 $2-\tau$ 严格大于右停值 $-2+\tau$。由外部输入 34.5，$(A+B)_\tau\equiv A_\tau$，所以 $A+B$ 的热图在每个这样的 $\tau$ 处仍未重合。将 $\tau$ 从下方逼近 $2$，得 $\theta(A+B)\ge2$，即温度恰为 $2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**练习 34.5 题解。** $S$ 的候选线 $5-\tau$ 和 $\tau$ 于 $5/2$ 相等，故其右壁为 $\min(\tau,5/2)$。由取负的公式，$-S$ 的左壁为 $-\min(\tau,5/2)$。代入 $K$ 的四个选项，得到
+$$
+u_K(\tau)=\max\{1,\min(\tau,5/2)\}-\tau,\qquad
+v_K(\tau)=-u_K(\tau).
+$$
+在 $0\le\tau<1$ 时 $u_K=1-\tau>0$，在 $1\le\tau\le5/2$ 时 $u_K=0$，在 $\tau>5/2$ 时 $u_K=5/2-\tau<0$。故两条候选线在整个 $[1,5/2]$ 上重合，温度取最早的 $1$，冻结值为 $0$。
+
+在 $\tau=1$，左方走到 $\mathbf1$ 后扣去 $\mathbf1$，右方走到 $\mathbf{-1}$ 后加上 $\mathbf1$，所以 $K_1$ 的两边各有等值于 $\mathbf0$ 的选项。命题 4.8 分别排除 $K_1\le\mathbf0$ 和 $K_1\ge\mathbf0$，因此临界局面与数 $\mathbf0$ 不可比。对所有二进有理 $\tau>1$，冻结规则给出 $K_\tau\equiv\mathbf0$。
+
+</div>

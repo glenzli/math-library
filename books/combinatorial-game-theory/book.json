@@ -179,6 +179,11 @@
       "title": "第三十三章　恰动 k 堆：最长排程何时等于 mex"
     },
     {
+      "id": "short-game-stops-and-thermographs",
+      "file": "34_short_game_stops_and_thermographs.md",
+      "title": "第三十四章　短博弈的停值、热图与降温"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
