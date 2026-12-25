@@ -214,6 +214,11 @@
       "title": "第四十章　最短同步词的精确长度：子集图和循环区间反像"
     },
     {
+      "id": "operational-semantics-and-loop-correctness",
+      "file": "41_operational_semantics_and_loop_correctness.md",
+      "title": "第四十一章　怎样证明一段循环会停在正确的状态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
