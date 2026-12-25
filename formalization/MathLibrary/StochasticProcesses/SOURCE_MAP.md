@@ -4,13 +4,15 @@
 
 | 章节 | 完整复用 Mathlib | 完整匹配且使用本地证明 | 部分匹配 | 待形式化 | 题解完整 / 部分 / 待形式化 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 1 有限马尔可夫链与转移算子 | 1 | 17 | 0 | 1 | 4 / 0 / 1 |
+| 1 有限马尔可夫链与转移算子 | 1 | 18 | 0 | 0 | 5 / 0 / 0 |
 | 2 吸收链与首次到达时间 | 1 | 13 | 0 | 0 | 5 / 0 / 0 |
-| 合计 | 2 | 30 | 0 | 1 | 9 / 0 / 1 |
+| 合计 | 2 | 31 | 0 | 0 | 10 / 0 / 0 |
 
 ## 过程语义
 
 有限链使用同一概率空间上的一族可测坐标、固定实转移矩阵、真实的时刻零边缘和每段正概率历史上的条件概率。马尔可夫条件直接使用联合事件概率除以历史概率。零概率历史的后继事件由包含关系得到零质量。任意概率行与任意行随机转移矩阵都有由 Mathlib Ionescu–Tulcea 构造得到的无限路径律。已核对时刻零的边缘与每段正概率历史的条件比值，再证明有限路径乘积、点初始的矩阵幂边缘和一般初始分布的实际积分。
+
+`WeatherExercise.lean` 对练习 1.3 的三个雨天指示量应用转移算子，求得从阴天出发的三日雨天数期望 $19/32$。在点初始下，未来 $n$ 日无雨的事件是各条无雨路径事件的不交并。按首个天气状态分组得到只含晴、阴两项的递推。递推给出从阴天出发三日无雨的概率 $41/64$，所以三日内至少一天下雨的概率为 $23/64$。
 
 `PeriodLimits.lean` 证明周期 $d>1$ 的状态在 $md+1$ 步上的实际返程概率为零。若这一坐标的边缘概率收敛，沿该子序列可知极限为零。确定性交替链的两个状态周期都是二，偶数时刻的返程概率为一。练习 1.5 的三态链也只在偶数时刻回到初始状态，但偶数返程概率为 $q^t$，全分布收敛到吸收态的点质量。
 
@@ -30,10 +32,10 @@
 
 `CountableAbsorption.lean` 从区间 $(0,1]$ 上的均匀测度构造可数状态链。状态仍在递增时，每段存活历史都对应一个区间，两个相邻区间的长度给出正概率历史上的条件转移。零状态保持吸收。实际首次命中的尾概率是 $i/(i+n)$，也等于存活路径上转移概率的连乘积。对固定正起点，尾概率趋于零，但等待时间的非负积分由调和级数比较为无穷。固定块长的捕获概率随起点趋于无穷而趋于零。实际吸收概率的常数函数和无界函数 $i\mapsto 1+i$ 均满足实值概率方程。
 
-第二章的 14 个源条目和 5 对习题题解均已匹配。第一章余项是练习 1.3 的实际三日天气统计。各项的状态和依赖见逐对象索引。
+第一章的 19 个源条目、第二章的 14 个源条目和两章共 10 对习题题解均已匹配。各项的形式化声明和依赖见逐对象索引。
 
 ## 重放证据
 
-使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean` 与 `TwoStateExercise.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
+使用 Lean `4.29.1` 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。按依赖顺序在隔离目录中编译 `FiniteChains.lean`、`Absorption.lean`、`FirstStep.lean`、`AbsorptionExamples.lean`、`SecondMoment.lean`、`PathLength.lean`、`FirstReturn.lean`、`CountableAbsorption.lean`、`PeriodLimits.lean`、`TwoStateExercise.lean` 与 `WeatherExercise.lean`，另直接复核倒数链 $N=1$ 的实例。原样源稿在临时目录的 Math Workspace 0.16.0 扫描给出零个原生 `h-*` 锚点。正文采用冻结路径、原标题和区间定位，习题题解采用原有 `data-mb` 标识。
 
-将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 199 个公开声明执行 `#check` 和 `#print axioms`，包括 185 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
+将本册索引作为 `formalization/verify_sources.py` 的输入，逐条重放 33 个原文条目和 10 份题解的原字节校验。声明审计对索引中全部 207 个公开声明执行 `#check` 和 `#print axioms`，包括 193 个本册作者声明及 14 个 Mathlib 声明。公理依赖限于 `propext`、`Classical.choice` 与 `Quot.sound`。
