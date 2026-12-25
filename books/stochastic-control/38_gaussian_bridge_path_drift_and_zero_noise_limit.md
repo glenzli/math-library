@@ -4,14 +4,26 @@
 
 ## 38.1 固定一对端点后的路径不必重新优化
 
-令 $Q$ 是[第三十七章](37_gaussian_endpoint_entropy_bridge_and_cross_covariance.md)的参考布朗路径律：在 $[0,1]$ 上，起点服从 $\mathcal N(m_0,A)$，扩散方差率为 $\varepsilon I_d$。对一个有有限相对熵的候选路径律 $P$，记其端点配对为 $\pi$，$Q$ 的端点配对为 $r$。条件分布的链式法则给
-$$
-D(P\Vert Q)
-=D(\pi\Vert r)+\int D(P^{xy}\Vert Q^{xy})\,\pi(dx,dy),
-$$
-其中 $P^{xy},Q^{xy}$ 是各自给定 $(X_0,X_1)=(x,y)$ 的正则条件路径律。可从密度理解这式：路径密度比的条件平均是端点密度比，除过这一项后就是条件路径密度比；将对数拆开取期望即可。匹配任意可行端点律后，取参考的条件路径便使最后一项恰为零。因此最优路径律 $P^\star$ 唯一：用定理 37.2 的高斯配对抽端点，再用布朗条件路径。
+令 $Q$ 是[第三十七章](37_gaussian_endpoint_entropy_bridge_and_cross_covariance.md)的参考布朗路径律。路径空间为 $\Omega=C([0,1],\mathbb R^d)$，取一致拓扑的 Borel 集，坐标过程记为 $X$。在 $Q$ 下，$X_t=X_0+\sqrt{\varepsilon}W_t$，$X_0\sim\mathcal N(m_0,A)$ 与标准 $d$ 维布朗运动 $W$ 独立，$\varepsilon>0$。端点映射 $e\colon\Omega\to\mathbb R^{2d}$ 取 $e(\omega)=(\omega(0),\omega(1))$。记 $r=e_\#Q$ 为参考端点律，$P$ 是候选路径律，端点律为 $\pi=e_\#P$。
 
-设 $\mathcal B_t$ 是独立于端点的标准 $d$ 维布朗桥。由于高斯残差 $W_t-tW_1$ 与 $W_1$ 独立，最优路径可显式写为
+若 $\pi\not\ll r$，存在一个端点集合 $N$ 满足 $r(N)=0$ 而 $\pi(N)>0$。由于 $Q(e^{-1}(N))=0$、$P(e^{-1}(N))>0$，任何这样的路径律 $P$ 都有 $D(P\Vert Q)=+\infty$。若 $\pi\ll r$，令 $\rho=d\pi/dr$，用端点给参考路径增权
+$$
+P_\pi(d\omega)=\rho(e(\omega))\,Q(d\omega).
+$$
+由推前的定义，$P_\pi$ 的总质量为 $\int\rho\,dr=1$，端点律为 $\pi$。于是固定端点律以后，路径成本可以拆成两个相对熵。
+
+**端点增权恒等式。** 对每个端点律为 $\pi\ll r$ 的 $P$，有
+$$
+D(P\Vert Q)=D(\pi\Vert r)+D(P\Vert P_\pi).
+\tag{38.1}
+$$
+若 $D(\pi\Vert r)<\infty$，则 $P_\pi$ 是这类路径律中唯一达到下界 $D(\pi\Vert r)$ 的路径律。
+
+**证明。** 若 $P\not\ll Q$，由 $P_\pi\ll Q$ 可知 $P\not\ll P_\pi$，等式两侧均为 $+\infty$。现在设 $P\ll Q$，取 $f=dP/dQ$。由于 $P(\rho(e)=0)=\pi(\rho=0)=0$，在 $P$ 有质量的部分，$\rho(e)$ 几乎处处为正。若一个路径集合对 $P_\pi$ 为零，它在 $\{\rho(e)>0\}$ 内也对 $Q$ 为零，从而对 $P$ 为零。因此 $P\ll P_\pi$，且其密度在 $\{\rho(e)>0\}$ 内可取 $f/\rho(e)$。这些密度可选择在对应参考测度下几乎处处有限。
+
+在 $P$ 下取对数得 $\log f=\log\rho(e)+\log(f/\rho(e))$。每一项都有可积的负部分。一般地，若 $h=d\mu/d\nu$，则 $\int(\log h)_-\,d\mu=\int (h\log h)_-\,d\nu\le 1/\mathrm e$，其中 $0\log0=0$，而 $\nu$ 为概率测度。把这条估计分别用于 $f$、$\rho$、$f/\rho(e)$，第二项用端点推前换成 $\pi$ 下的积分。故三个对数可以在扩展实数意义下求和取期望，即得 (38.1)。非负性和等号由 $h\log h-h+1\ge0$ 给出，且只有 $h=1$ 时取等。因而端点熵有限时，$D(P\Vert P_\pi)=0$ 恰要求 $P=P_\pi$。
+
+这个增权保留了参考路径的布朗桥部分。在 $Q$ 下令 $\mathcal B_t=W_t-tW_1$。它的任意有限个坐标与 $W_1$ 联合高斯、协方差为零，所以独立。连续路径的 Borel 信息由有理时刻的读数生成，因而整条桥独立于 $W_1$。又因 $X_0$ 独立于整条 $W$，桥与 $(X_0,W_1)$ 独立，因而也与端点对 $(X_0,X_1)$ 独立。对路径权重乘上 $\rho(e)$ 后，桥与端点对的联合分布仍分解为桥的原分布与新的端点律 $\pi$。由此，定理 37.2 给出的唯一最优端点律 $\pi^\star$ 具有有限端点熵，其提升 $P^\star=P_{\pi^\star}$ 是唯一最优路径律。实际抽样时，先按 $\pi^\star$ 抽端点，再独立抽一条标准 $d$ 维布朗桥 $\mathcal B$，路径为
 $$
 X_t=(1-t)X_0+tX_1+\sqrt{\varepsilon}\,\mathcal B_t.
 $$
