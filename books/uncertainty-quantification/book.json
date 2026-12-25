@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "uncertainty-quantification",
   "title": "不确定性量化",
-  "description": "不确定性量化的中文教材，含证明、例题与习题解答。",
+  "description": "从观测校准与输入传播进入不确定性量化，涵盖敏感性、随机积分、分位数和分布鲁棒界。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -167,6 +167,11 @@
       "id": "marginal-sum-quantile-inversion-and-continuous-nonattainment",
       "file": "31_marginal_sum_quantile_inversion_and_continuous_nonattainment.md",
       "title": "第三十一章　总量分位数如何反演，为什么最坏值有时只能逼近"
+    },
+    {
+      "id": "linear-gaussian-calibration-and-prediction",
+      "file": "32_linear_gaussian_calibration_and_prediction.md",
+      "title": "第三十二章　重复校准读数，哪一部分不确定性会传到预测"
     },
     {
       "id": "solutions",

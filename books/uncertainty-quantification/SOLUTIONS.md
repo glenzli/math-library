@@ -105,6 +105,14 @@ $$
 
 </div>
 
+<div data-mb-solution="ch01-ex06-answer" data-mb-for="ch01-ex06">
+
+**练习 1.6 解。** 设 $U\sim\operatorname{Unif}[-1,1]$，则 $\mathbb E U=0$、$\mathbb E U^2=1/3$、$\mathbb E U^4=1/5$。对于共享输入，$F(\varepsilon U,\varepsilon U)=b\varepsilon^2 U^2$，故均值为 $b\varepsilon^2/3$，方差为 $b^2\varepsilon^4(1/5-1/9)=4b^2\varepsilon^4/45$。标称点梯度为 $(1,-1)^{\mathsf T}$，而输入增量总在直线 $(U,U)$ 上，故线性投影 $L=U-U$ 恒为零。
+
+改成独立输入后，均值为零。线性项 $V_1-V_2$ 的方差为 $2/3$，乘积 $V_1V_2$ 的方差为 $1/9$。两项的交叉期望为 $\mathbb E[V_1^2]\mathbb E[V_2]-\mathbb E[V_1]\mathbb E[V_2^2]=0$，所以精确方差为 $2\varepsilon^2/3+b^2\varepsilon^4/9$。两个模型共享相同边缘，协方差和主导方差阶却不同。
+
+</div>
+
 ## 第二章
 
 <div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
@@ -1355,5 +1363,51 @@ $$
 <div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
 
 没有。$t=0$ 时上界为 $1/2$，达到它要求 $(0,0)$ 占去半质量，从而 $(1,1)$ 占剩余的一半。这样 $t=1$ 的累计只有 $1/2$，而反向配对可让它为一。分位端点反演只需要相应的一个门槛或其前一支持点达到界，不要求同一个联配在两个门槛都最佳。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**练习 32.1 解。** 先验精度为 $1/4$，两个观测各贡献精度一，故后验精度为 $9/4$、方差为 $4/9$。式（32.2）右端是 $2+4=6$，后验均值为 $(4/9)\cdot6=8/3$。两倍参数的预测分布为 $N(16/3,16/9)$。未来还需加上独立的读数噪声，因此观测的预测分布为 $N(16/3,25/9)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**练习 32.2 解。** $G=\begin{pmatrix}1&1\\2&1\end{pmatrix}$、$R=I_2$，且 $G^{\mathsf T}y=(5,3)^{\mathsf T}$。代入（32.2）得
+$$
+C^{-1}=\begin{pmatrix}6&3\\3&3\end{pmatrix},\quad
+C=\begin{pmatrix}1/3&-1/3\\-1/3&2/3\end{pmatrix},\quad
+m_y=C\begin{pmatrix}5\\3\end{pmatrix}=\begin{pmatrix}2/3\\1/3\end{pmatrix}.
+$$
+若两个设置各取得 $m$ 个读数，后验精度为 $I_2+mG^{\mathsf T}G$。$G$ 可逆，故 $G^{\mathsf T}G$ 的最小特征值 $\lambda_{\min}>0$。沿其正交特征基，后验协方差的各个特征值不超过 $(1+m\lambda_{\min})^{-1}$，两条坐标方向的后验方差因而都趋于零。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**练习 32.3 解。** $C_0G^{\mathsf T}=(1,r)^{\mathsf T}$、$GC_0G^{\mathsf T}+R=2$，于是后验均值的第二分量为 $ry/2$，其方差为 $1-r^2/2$。方差恰在 $r=0$ 时保持为一。观测同 $\theta_2$ 的先验协方差为 $r$，因此更新 $\theta_1$ 时也能更新与其相关的 $\theta_2$。似然对于固定 $\theta_1$ 后改变 $\theta_2$ 的方向保持不变，后验对 $\theta_2$ 的更新来自先验相关。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**练习 32.4 解。** 从例题 32.2 的后验得 $\operatorname{Var}(a+b\mid Y)=3/4+3/4+2(-1/4)=1$。每个未来读数另有一份方差一的独立噪声，故预测方差为 $2$。对 $j\ne k$，彼此独立的噪声没有交叉项，故 $\operatorname{Cov}(W_j,W_k\mid Y)=\operatorname{Var}(a+b\mid Y)=1$。平均值等于共用的 $a+b$ 加平均噪声，因此预测方差是 $1+1/J$。把各读数误作独立会给 $2/J$。两者的差 $1-1/J$ 来自一同带到未来的偏置和响应不确定性。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**练习 32.5 解。** 记 $t=n/2$、$c=\ell/r$。每次旧仪表观测贡献 $\frac12(1,1)^{\mathsf T}(1,1)$，参考测量只更新偏置方向。故后验精度和相应的 $a$ 后验方差为
+$$
+C^{-1}=
+\begin{pmatrix}1+t&t\\t&1+t+c\end{pmatrix},
+\qquad
+\operatorname{Var}(a\mid\text{观测})
+=\frac{1+t+c}{1+c+(2+c)t}.
+$$
+固定 $\ell$ 时，$c$ 固定，随着 $n\to\infty$，比值趋于 $1/(2+c)$。没有参考数据时回到 $1/2$。若 $n,\ell$ 都趋于无穷，则分母至少为 $ct$，方差不超过 $1/(ct)+1/c+1/t$，因此趋于零。
 
 </div>

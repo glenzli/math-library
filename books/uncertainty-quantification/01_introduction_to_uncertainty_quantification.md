@@ -179,6 +179,41 @@ $$
 
 这个反例里，固定 $X$ 后怎样改动 $Z$ 都不会改变响应。然而，在这套抽样方式下，知道 $Z$ 会帮助判断 $X$，所以按 $Z$ 求得的条件均值仍会变化。问题不在于响应表缺了格子，而在于给定一个输入后，另一个输入的条件权重不再等于它的边缘权重。条件均值和剩余项仍能计算，也仍然给出读数的代数分解，但不能再把它们的方差当成互不重叠的三份。
 
+## 1.5 各输入只在标称值附近波动
+
+两支仪表常被放在同一个环境里，用它们的差值做报告时，环境造成的共同偏移可能在相减时消掉。单独看两支仪表，各自的方差可以都很大。要知道差值还能波动多少，需要把响应随输入的变化和输入之间的协方差放在一起计算。
+
+**命题 1.7（相关小扰动的矩传播）。** 设 $F:U\to\mathbb R$ 是开集 $U\subseteq\mathbb R^d$ 上的 $C^3$ 函数，$d\ge1$。取标称点 $x_*\in U$ 和均值为零的随机向量 $V\in\mathbb R^d$，假定 $\|V\|\le R<\infty$ 几乎必然，记 $\Sigma=\mathbb E(VV^{\mathsf T})$。取使 $x_*+\varepsilon V$ 留在 $U$ 内同一个闭球的充分小实数 $\varepsilon$，定义 $Y_\varepsilon=F(x_*+\varepsilon V)$。记
+$$
+L=\nabla F(x_*)^{\mathsf T}V,\qquad
+Q=\frac12 V^{\mathsf T}D^2F(x_*)V.
+$$
+当 $\varepsilon\to0$ 时，
+$$
+\begin{aligned}
+\mathbb E Y_\varepsilon
+&=F(x_*)+\frac{\varepsilon^2}{2}\operatorname{tr}(D^2F(x_*)\Sigma)+O(|\varepsilon|^3),\\
+\operatorname{Var}(Y_\varepsilon)
+&=\varepsilon^2\nabla F(x_*)^{\mathsf T}\Sigma\nabla F(x_*)
+  +2\varepsilon^3\operatorname{Cov}(L,Q)+O(\varepsilon^4).
+\end{aligned}
+\tag{1.7}
+$$
+若 $\operatorname{Var}(L)=0$，则 $\operatorname{Var}(Y_\varepsilon)=\varepsilon^4\operatorname{Var}(Q)+O(|\varepsilon|^5)$。这些结论允许 $\Sigma$ 奇异，也允许输入分量相关。
+
+**证明。** 固定一个中心为 $x_*$ 的闭球包含在 $U$ 内，让 $|\varepsilon|R$ 不超出球半径。三阶导数在该闭球上有界。沿 $x_*+t\varepsilon V$ 作 Taylor 展开，得 $Y_\varepsilon=F(x_*)+\varepsilon L+\varepsilon^2Q+r_\varepsilon$，且 $|r_\varepsilon|\le C|\varepsilon|^3 R^3$ 几乎必然，常数与样本及 $\varepsilon$ 无关。$L,Q,r_\varepsilon$ 都有界，故所需的期望和协方差均存在。由 $\mathbb E L=0$ 和 $\mathbb E Q=\tfrac12\operatorname{tr}(D^2F(x_*)\Sigma)$ 得第一式。
+
+将中心化后的展开平方。$L$ 的平方项为 $\varepsilon^2\mathbb E L^2$，$L,Q$ 的乘积给 $2\varepsilon^3\operatorname{Cov}(L,Q)$。$Q$ 的平方及所有含余项的乘积均为 $O(\varepsilon^4)$ 或更小，因为 $\|r_\varepsilon-\mathbb E r_\varepsilon\|_\infty\le 2C|\varepsilon|^3R^3$。又 $\mathbb E L^2=\nabla F(x_*)^{\mathsf T}\Sigma\nabla F(x_*)$，得到第二式。若 $\operatorname{Var}(L)=0$，则 $L=0$ 几乎必然，剩下的最早项是 $\varepsilon^4\operatorname{Var}(Q)$，与中心化余项的交叉项至多为 $O(|\varepsilon|^5)$。
+
+**例 1.8（相减时共同偏移划掉多少）。** 取 $x_*=(0,0)$、$F(u,v)=u-v+uv$。令 $V_1,V_2$ 各以相等概率取 $-1,1$，联合分布允许相关，设 $\rho=\mathbb E(V_1V_2)$。此时 $L=V_1-V_2$、$Q=V_1V_2$。$L$ 与 $Q$ 的协方差等于 $\mathbb E(V_2-V_1)=0$，$Q$ 的方差为 $1-\rho^2$。因为响应是二次式，展开无余项，所以
+$$
+\mathbb E Y_\varepsilon=\varepsilon^2\rho,\qquad
+\operatorname{Var}(Y_\varepsilon)=2\varepsilon^2(1-\rho)+\varepsilon^4(1-\rho^2).
+$$
+若两支仪表总是同向偏移，$\rho=1$，差值中的线性两项逐次抵消，输出恒为 $\varepsilon^2$。若误把它们视作独立，就会多记 $2\varepsilon^2+\varepsilon^4$ 的方差。
+
+线性项 $\nabla F(x_*)^{\mathsf T}\Sigma\nabla F(x_*)$ 是整体方差，展开时的交叉项可以有符号，例 1.8 中的 $-2\rho$ 就来自两个响应斜率的相反方向。若要把一个非负份额分配给每个相关输入，需要另立分配定义。[第八章](08_dependent_inputs_and_shapley_effects.md)采用的是逐组揭示变量时条件方差的增益。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第一章)
@@ -221,5 +256,11 @@ $$
 \mathbb E\bigl[(Y-c-u(X)-v(Z))^2\bigr]
 $$
 在 $(c,u,v)=(\mu,A,B)$ 处取得唯一最小值，而最小值等于 $V_{XZ}$。
+
+</div>
+
+<div data-mb-exercise="ch01-ex06">
+
+**练习 1.6（相关可以把主导阶数移走）。** 设 $F(u,v)=u-v+buv$，其中 $b\ne0$，标称点为零。先取 $V_1=V_2=U$，$U$ 在 $[-1,1]$ 上均匀。再将 $V_1,V_2$ 改为独立且保持同样的边缘。分别计算 $F(\varepsilon V_1,\varepsilon V_2)$ 的期望和方差，说明为何在第一种设定下梯度非零，方差却从四次项才开始。
 
 </div>

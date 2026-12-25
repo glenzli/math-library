@@ -1,8 +1,14 @@
 # 不确定性量化
 
-本书从具体例子进入不确定性量化，逐步建立定义与基本结论。
+观测支持怎样的输入分布，输入经模型会产生怎样的输出，输出的波动又该怎样解释？本书从两个开关的方差和交互入手，推导传播、敏感性和数值误差，再将观测校准和预测放进同一条计算链。
 
-当前版本为扩写中的阶段稿。
+## 先修与阅读路线
+
+需要期望、方差、条件分布与矩阵乘法。处理连续输入可复习[非负函数的 Lebesgue 积分](https://github.com/glenzli/math-library/blob/main/books/measure-and-integration/04_nonnegative_lebesgue_integrals.md)，相关小扰动传播用到 [Taylor 公式和余项](https://github.com/glenzli/math-library/blob/main/books/mathematical-analysis/07_taylor_formula_and_remainders.md)。标定前可读《贝叶斯统计》的[正态均值更新与预测](https://github.com/glenzli/math-library/blob/main/books/bayesian-statistics/03_normal_mean_precision_and_prediction.md)，数值抽样则与《蒙特卡洛数值方法》的[重要性权重和自归一化读数](https://github.com/glenzli/math-library/blob/main/books/monte-carlo-methods/02_importance_sampling_variance.md)相接。
+
+- **从观测到输入，再到输出。** [第 32 章](32_linear_gaussian_calibration_and_prediction.md)用带噪观测求参数的后验，并预测共用偏置的未来读数。[第 1 章](01_introduction_to_uncertainty_quantification.md)给相关输入的小扰动传播，第 3–7、10–17 章从多项式展开和随机化数值方法计算整体误差。
+- **敏感性与输入依赖。** 第 1–2、5 章从条件平均得到独立输入的主效应与交互，第 8–9 章对相关输入用条件增益定义 Shapley 份额，第 18–19 章计算降维后可能损失的预测精度。若只有边缘而不知道联合律，第 30–31 章给总量分布与分位数的锐界。
+- **输出风险与有限观测。** 第 20–23 章处理分位数、上尾均值及容忍区间，第 26–27 章用误差证书刻画有限点值支持的积分精度，第 28–29 章在联合分布的移动预算内计算最坏期望与超限概率。
 
 ## 正文
 
@@ -37,6 +43,7 @@
 29. [第二十九章　最坏的超限概率，由离边界最近的概率质量决定](29_worst_event_probability_by_transport_distances.md)
 30. [第三十章　知道每一段等待的分布，仍然不知道总等待的分布](30_fixed_marginals_sharp_sum_bounds_by_nested_matching.md)
 31. [第三十一章　总量分位数如何反演，为什么最坏值有时只能逼近](31_marginal_sum_quantile_inversion_and_continuous_nonattainment.md)
+32. [第三十二章　重复校准读数，哪一部分不确定性会传到预测](32_linear_gaussian_calibration_and_prediction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -65,3 +72,5 @@
 第二十八章用紧凸代价损失图证明 Wasserstein 预算下的最坏期望与价格对偶；第二十九章把闭事件最坏概率化成可拆质量的排序问题，并区分开事件上确界与是否达到。
 
 第三十章借嵌套邻列与最大流证明两个固定边缘之和的有限锐界；第三十一章给出可达的分位反演、连续反例及有限网格误差。
+
+第三十二章由线性观测建立参数后验和未来读数的联合预测，再用重复校准解释共享偏置怎样留下可计算的参数方差。
