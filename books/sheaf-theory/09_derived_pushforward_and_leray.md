@@ -172,6 +172,77 @@ $$
 
 左边的每个元素只使用有限多个 $e_j$，所以它的像在所有 $n$ 处共享一个有限支撑集。右边的截面 $(e_n)_{n\ge1}$ 在每点都合法，却没有这样的共同有限支撑，故比较映射不满。
 
+## 9.6 闭支撑截面与余茎
+
+把实直线上的原点删去后，左、右两边可以各选一个常值。原来的常值截面在两边只能取相同值，因此限制的余核保留了一份两侧之差。把差记录到原点，就需要一份取闭支撑截面的导出复形。
+
+本节与下一节可取任意交换含幺环 $R$，在常值环层 $\underline R$ 的模层范畴 $\operatorname{Sh}_R(X)$ 中工作。第六章的内射层构造适用：每个茎先嵌入内射 $R$-模，再把这些内射模的点直接像取积。取茎仍正合，借助与点直接像的伴随，每个因子仍内射。第七章的芽族构造也保留 $R$-线性，故内射 $R$-模层松弛。在计算模层的层上同调时，忘去 $R$-作用后，同一个分解仍是阿贝尔群层的松弛分解。 [《同调代数》命题 4.2](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/homological-algebra/04_projective_and_injective_resolutions.md)
+
+令 $Z\subseteq X$ 为闭集，$i:Z\hookrightarrow X$ 及 $j:U=X\setminus Z\hookrightarrow X$ 为嵌入。记 $i^*=i^{-1}$、$j^*=j^{-1}$。对 $F\in\operatorname{Sh}_R(X)$，支撑在 $Z$ 中的截面组成层
+
+$$
+\mathcal\Gamma_Z F=\ker(F\longrightarrow j_*j^*F),\qquad
+(\mathcal\Gamma_Z F)(V)=\{s\in F(V):s|_{V\cap U}=0\}.
+$$
+
+截面 $s$ 的支撑是非零芽的集合，它在 $V$ 中闭，因为零芽在一个邻域上已为零。上式的条件等价于这个支撑包含于 $V\cap Z$。定义 $i^!F=i^*\mathcal\Gamma_Z F$，是 $Z$ 上的模层。第四章的开闭分解给出 $i_*i^!F\cong\mathcal\Gamma_Z F$，因为后者在 $U$ 上为零。对 $Z$ 上的层 $G$，任一 $i_*G\to F$ 再映到 $j_*j^*F$ 都为零，由开集限制与 $j_*$ 的伴随可见。它因而唯一因子化到 $\mathcal\Gamma_Z F\cong i_*i^!F$。再用 $i_*$ 的全忠实性得到
+
+$$
+\operatorname{Hom}_X(i_*G,F)\cong\operatorname{Hom}_Z(G,i^!F).
+$$
+
+所以 $i^!$ 是 $i_*$ 的右伴随，因而左正合。$i_*$ 正合，故 $i^!$ 还保持内射对象。$Z=\varnothing$ 时支撑层为零，$Z=X$ 时为 $F$。
+
+**定理 9.6（闭支撑的局部化三角）。** 对 $K\in D^+(\operatorname{Sh}_R(X))$，有自然的三角
+
+$$
+i_*R i^!K\longrightarrow K\longrightarrow Rj_*j^*K
+\longrightarrow(i_*R i^!K)[1].
+\tag{9.6}
+$$
+
+这里 $D^+$ 指上同调次数有界下方。$R i^!$ 在导出范畴中仍右伴随于 $i_*$，而 $Rj_*$ 右伴随于 $j^*$。应用正合函子 $i^*$，得到在 $Z$ 上的三角 $R i^!K\to i^*K\to i^*Rj_*j^*K\to(R i^!K)[1]$。
+
+**证明。** 取有界下方的逐次内射替代 $K\to I^\bullet$。每个 $I^n$ 松弛，故每个开集 $V$ 上的限制 $I^n(V)\to I^n(V\cap U)$ 满射，核即支撑在 $Z$ 中的截面。这给出逐次短正合列
+
+$$
+0\longrightarrow i_*i^!I^\bullet\longrightarrow I^\bullet
+\longrightarrow j_*j^*I^\bullet\longrightarrow0.
+$$
+
+由于 $j^*$ 的左伴随 $j_!$ 正合，$j^*I^\bullet$ 仍逐次内射。三项因此分别表示 $i_*R i^!K$、$K$、$Rj_*j^*K$，短正合列给出 (9.6)。有界下方内射复形之间的导出态射由链映射的同伦类表示，上述构造的限制、取核和短正合列彼此相容，所以三角自然于 $K$。在有界下方内射代表上，上述 $i_*$ 与 $i^!$ 的伴随逐次成立，且与微分与链同伦相容。由于 $i^!I^\bullet$ 仍逐次内射，这份伴随在导出范畴中计算了 $i_*\dashv R i^!$。对开嵌入用逐次伴随 $j^*\dashv j_*$ 和命题 9.2 的保内射性，得到第二个导出伴随。最后 $i^*i_*=\operatorname{id}$，得 $Z$ 上的三角。$\square$ [《同调代数》命题 9.3、定理 9.4 与第十章](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/homological-algebra/09_homotopy_and_derived_categories.md) · [短正合列的三角](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/homological-algebra/10_triangles_truncations_and_cohomology.md)
+
+对模层 $F$，取 $R$-模值左正合函子 $\Gamma_Z(X,F)=(\mathcal\Gamma_Z F)(X)$ 的右导出，记其第 $n$ 次上同调为 $H_Z^n(X,F)$。由上面的逐开集短正合列取全局截面，得到自然长正合列
+
+$$
+\cdots\to H_Z^n(X,F)\to H^n(X,F)\to H^n(U,j^*F)
+\to H_Z^{n+1}(X,F)\to\cdots .
+$$
+
+若 $z$ 是闭点且 $Z=\{z\}$，$R i^!K$ 称为 $K$ 在 $z$ 的余茎，取值于 $D^+(R\text{-}\mathrm{Mod})$。对 $K=F$，由于 $I^\bullet|_V$ 仍是内射分解，取支撑层的茎再取上同调给出
+
+$$
+H^n(R i^!F)\cong\varinjlim_{z\in V}H^n_{\{z\}}(V,F|_V),
+$$
+
+其中滤过余极限与核和余核交换。在实直线的例子里，取 $F=\underline A$，$A$ 为 $R$-模。每个小开区间在零次给 $A$，删掉原点后的两段给 $A\oplus A$，其余次数都由命题 7.6 消失。零次限制是 $a\mapsto(a,a)$。因此余茎的上同调只在一次非零（若 $A\ne0$），右段与左段的值之差将它识别为 $A$。这些识别与缩小区间相容。原点的普通茎则是零次的 $A$。
+
+## 9.7 从固定闭支撑到紧支撑
+
+在 Hausdorff 空间 $X$ 上，所有紧子集 $K$ 都闭，且任意两个紧集包含于一个较大的紧集。模层 $F$ 的紧支撑截面由所有位于某个紧集内的截面组成。因而
+
+$$
+\Gamma_c(X,F)=\varinjlim_{K\subseteq X\ \mathrm{compact}}\Gamma_K(X,F).
+$$
+
+这包括空支撑的零截面。滤过余极限正合，所以 $\Gamma_c(X,-)$ 左正合。在内射分解上逐次取这个余极限再取上同调，得到
+
+$$
+H_c^n(X,F)\cong\varinjlim_{K\subseteq X\ \mathrm{compact}}H_K^n(X,F).
+$$
+
+若 $X$ 紧，终端支撑 $K=X$ 给回普通上同调。对 $X=\mathbb R$、$F=\underline A$，可用 $K_m=[-m,m]$（$m\geq1$）计算余极限。$X\setminus K_m$ 有两个开区间分支，故第 9.6 节的长正合列又只留下对角映射 $A\to A\oplus A$。扩大 $K_m$ 时，补集缩小，左侧仍限制到左侧，右侧仍限制到右侧，因而各余核的过渡映射在右值减左值的坐标中为恒等。所以 $H_c^1(\mathbb R,\underline A)\cong A$，其他次数为零。普通上同调则在零次给出 $A$。这两种计算所读到的资料分别是两端的差与全线上的共同常值。
+
 ## 练习
 
 <div data-mb-exercise="sh-9-1">

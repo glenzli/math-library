@@ -4,7 +4,7 @@
 
 ## 37.1　正规化将两个分支分开
 
-设 $X$ 为紧致复结点曲线，$j:U=X_{\rm reg}\hookrightarrow X$，$\nu:\widetilde X\to X$ 为正规化。在结点 $p$ 的小邻域，$U$ 是两个穿孔圆盘的无交并；$\nu^{-1}(p)$ 为两个点，两块归一邻域是整圆盘。这时上一章的逐茎与余茎计算可对每个穿孔圆盘分别做后取直和。特别地，对 $U$ 上的常值系统 $\underline{k}_U$，两个单值化都是一。
+设 $X$ 为紧致复曲线，奇点仅为有限个普通结点，取复解析拓扑。记 $j:U=X_{\rm reg}\hookrightarrow X$，$\nu:\widetilde X\to X$ 为正规化，固定系数域 $k$。普通结点有两条圆盘分支，由局部模型 $zw=0$ 可见。在结点 $p$ 的足够小邻域内，开层是两个穿孔圆盘的无交并，正规化将两分支分别变成整圆盘。对 $U$ 上的常值系统 $\underline{k}_U$，两个穿孔盘的单值化都是恒等。
 
 **命题 37.1（曲线的交叉复形）。** 在通常的复维一归一化下，
 $$
@@ -14,7 +14,17 @@ $$
 $$
 定义 $IH^q(X;k)=\mathbb H^{q-1}(X,IC_X)$，则 $IH^q(X;k)\cong H^q(\widetilde X;k)$。
 
-**证明。** 普通直像 $j_*\underline{k}_U$ 在每条分支附近恰记录一个独立常值，与 $\nu_*\underline{k}_{\widetilde X}$ 一致：在结点可按两片穿孔圆盘分别延到两片整圆盘，且在光滑点两者本来相同。正如定理 36.1，开层上的 $[1]$ 在结点取此普通直像，茎只在 $-1$ 次，余茎只在 $1$ 次，因而满足反常条件且点上没有非零子或商；中间延拓的计算 (36.4) 在每个结点局部成立，故全局得到 (37.1)。其次，任一点有足够小邻域，其正规化反像是一个或两个圆盘，所以 $R^q\nu_*\underline{k}_{\widetilde X}=0$ 对 $q>0$。Leray 因此将 $H^q(X,\nu_*\underline{k})$ 识别为 $H^q(\widetilde X;k)$。最后按超上同调的平移约定即可得结论。$\square$
+**证明。** 先比较普通直像。限制到开层给出 $\nu_*\underline{k}_{\widetilde X}\to j_*\underline{k}_U$。在结点的茎上，两份穿孔圆盘的常值各自唯一延到对应的整圆盘。在光滑点两者同为常值层。这条自然映射逐茎为同构。
+
+再按定理 36.1 核对三种反常延拓。每个结点处的 $i_p^*Rj_*\underline{k}_U$ 由式 (36.1) 在两条分支上分别计算后取直和，故零次与一次各为 $k^2$。相应的局部化三角 (36.3) 给出零延拓、普通直像和导出直像移位后的余茎。特别是普通直像移位的茎集中在 $-1$ 次，余茎集中在 $1$ 次。对全部结点用第三十六章的拼接判据，三种延拓都在反常心中。普通短正合列 $0\to j_!\underline{k}_U\to j_*\underline{k}_U\to i_*W_0\to0$ 可逐茎验证，其中 $i$ 为结点集的闭嵌入，$W_0$ 是各点的零次直像茎。令 $W_1$ 为各点的 $R^1j_*$ 茎。平移第一列，并对 $Rj_*\underline{k}_U$ 取普通截断，就像 (36.4) 一样给反常心中的满射和单射
+
+$$
+j_!\underline{k}_U[1]\twoheadrightarrow (j_*\underline{k}_U)[1]\hookrightarrow Rj_*\underline{k}_U[1].
+$$
+
+其核与余核分别是 $i_*W_0$、$i_*W_1$，所以中间延拓就是 $(j_*\underline{k}_U)[1]$，得到 (37.1)。
+
+最后，任一点有一族足够小的邻域，其正规化反像是一个或两个开圆盘。由[常值层比较](08_cech_complexes_and_comparison.md#85-常值层与奇异上同调)，每个圆盘的常值层无环。有限个不交分支上的截面和内射分解逐分支计算，故它们的并也无环。由命题 9.1，$R^q\nu_*\underline{k}_{\widetilde X}=0$ 对 $q>0$ 成立。Leray 比较遂给出 $H^q(X,\nu_*\underline k)\cong H^q(\widetilde X;k)$。按 $H^{q-1}(C[1])=H^q(C)$ 换回超上同调的次数即可。$\square$
 
 常值层本身不同：在结点处它将两个分支的值约束成相同。若只一个结点 $p$，逐茎便有
 $$
@@ -24,7 +34,8 @@ $$
  \longrightarrow0,
 \tag{37.2}
 $$
-其中 $k_p=i_*k$ 为点层，要写差值时可固定两分支次序。若 $\widetilde X=\mathbf P^1$ 且识别两个不同点得到 $X$，全局截面的差值映射是零，因为 $\widetilde X$ 连通、两值相同。长正合列于是给
+其中 $k_p=i_*k$ 为点层，差值使用固定的分支次序。若 $\widetilde X=\mathbf P^1(\mathbb C)$ 且识别两个不同点得到 $X$，全局截面的差值映射是零，因为 $\widetilde X$ 连通、两值相同。$\mathbf P^1(\mathbb C)$ 同胚于 $S^2$，第 8.5 节将其常值层的上同调化为奇异上同调。球面的一枚零胞腔与一枚二胞腔给出自由同调群 $\mathbb Z$，集中在次数 $0,2$，取 $k$ 系数的上同调亦集中于这两次。于是 (37.2) 的长正合列给出以下各群，其余次数均为零。 [《代数拓扑》第七章的胞腔计算](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/algebraic-topology/07_cellular_homology.md) · [定理 8.1](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/algebraic-topology/08_cohomology_and_products.md)
+
 $$
  H^0(X;k)=k,\quad H^1(X;k)=k,\quad H^2(X;k)=k,
  \qquad IH^0(X;k)=k,\quad IH^1(X;k)=0,\quad IH^2(X;k)=k.
@@ -33,10 +44,11 @@ $$
 
 ## 37.2　一次分歧，端点茎仍只看不变向量
 
-令 $f:\Delta\to\Delta$、$f(z)=z^m$，$m\ge2$。在穿孔目标圆盘上，$f$ 是 $m$ 重覆盖，局部系统 $\mathcal L=(f_*\underline{k})|_{\Delta^\times}$ 的纤维为 $k^m$，单值化把 $m$ 个根的位置循环移位。由于 $f^{-1}$ 把足够小的整圆盘送回整圆盘，原点茎为 $k$ 而没有更高次直像；开层附近是 $m$ 块互不相交的圆盘，同样没有更高次。限制到穿孔层时，原点的 $k$ 恰映为常向量 $(c,\ldots,c)$，即单值化不变的那条线。所以
+令 $f:\Delta\to\Delta$、$f(z)=z^m$，$m\ge2$。在穿孔目标圆盘上，$f$ 是 $m$ 重覆盖，局部系统 $\mathcal L=(f_*\underline{k})|_{\Delta^\times}$ 的纤维为 $k^m$，单值化把 $m$ 个根的位置循环移位。以原点为中心的半径 $s$ 的圆盘，其原像是半径 $s^{1/m}$ 的圆盘。开层每点有可均匀覆盖的小邻域，原像由 $m$ 份与该邻域同胚的开圆盘组成。由圆盘无环性和命题 9.1，高次直像各茎都为零，普通直像的原点茎则为 $k$。限制到穿孔层时，这个 $k$ 恰映为常向量 $(c,\ldots,c)$，即单值化不变的那条线。所以
+
 $$
  Rf_*\underline{k}[1]
-   = (f_*\underline{k})[1]
+   \simeq (f_*\underline{k})[1]
    \simeq j_{!*}(\mathcal L[1]).
 \tag{37.3}
 $$

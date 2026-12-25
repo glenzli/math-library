@@ -139,6 +139,40 @@ $$
 
 它的像恰是满足 $d_{01}+d_{12}-d_{02}=0$ 的整数三元组。必要性由相减得出，充分性可取 $(a_0,a_1,a_2)=(0,d_{01},d_{02})$。无三重交，因此 $d_{01}+d_{12}-d_{02}$ 识别一次上同调为 $\mathbb Z$。将 $V_0$ 分到 $U_1$，将 $V_1,V_2$ 分到 $U_2$。$V_0\cap V_1$ 落在上弧，$V_0\cap V_2$ 落在下弧，而 $V_1\cap V_2$ 的两个指标同属 $U_2$。于是两弧覆盖的余链 $(u,v)$ 限制成 $(u,v,0)$，其一次坐标仍为 $u-v$。这给出比较映射在本例中的直接验算。
 
+## 8.5 常值层与奇异上同调
+
+两弧计算用到了开区间上的常值层无环。闭区间、圆盘或球面也会遇到常值层，判断它们的上同调时，可以从几何上熟悉的奇异单纯形出发。需要解释的是，一条奇异余链可以在任意大的单纯形上取值，层化却只保留每点附近的值。重心细分使这份局部信息足够计算上同调。
+
+固定阿贝尔群 $A$。对开集 $V$，令 $C_p(V)$ 为以连续映射 $\Delta^p\to V$ 为基的自由阿贝尔群，微分 $\partial$ 为带交替符号的面限制。奇异余链是 $C^p(V;A)=\operatorname{Hom}_{\mathbb Z}(C_p(V),A)$，余链微分为 $c\mapsto c\circ\partial$。开集包含诱导限制映射。令 $\mathcal S_A^p$ 为这一预层的层化。局部常值函数 $V\to A$ 在各个 $0$ 单纯形上求值，给出复形增广 $\underline A\to\mathcal S_A^\bullet$。每条 $1$ 单纯形的两个端点在同一连通分支，所以该增广落在闭元中。空集上的各群均为零。
+
+**定理 8.5（常值层比较）。** 设 $X$ 为度量空间，且每点有一族可缩开邻域形成邻域基。对每个 $p\geq0$，层化比较给出奇异上同调与层上同调的同构
+
+$$
+H^p_{\mathrm{sing}}(X;A)\xrightarrow{\ \sim\ }H^p(X,\underline A).
+$$
+
+这个同构关于系数群同态和开集限制自然。
+
+**证明。** 先取 $x\in X$ 处的茎。层化保持茎，滤过余极限与取上同调交换，因此茎复形的上同调为 $\varinjlim_{x\in V} H^p_{\mathrm{sing}}(V;A)$。可沿可缩邻域基计算这份余极限。《代数拓扑》第五章的棱柱等式把收缩写成链同伦，取 $\operatorname{Hom}_{\mathbb Z}(-,A)$ 后给出上链同伦。非空可缩邻域的奇异上同调因而与一点相同，零次为 $A$，其余为零。零次的 $A$ 由常值余链给出，在缩小邻域时限制为恒等。这说明增广逐茎正合。 [《代数拓扑》定理 5.3](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/algebraic-topology/05_singular_homology.md)
+
+接着证明对任一开集 $W\subseteq X$，层化映射 $C^p(W;A)\to\mathcal S_A^p(W)$ 满射。给定右侧截面 $s$，在覆盖 $U_\alpha\subseteq W$ 上选代表余链 $c_\alpha$。开子空间 $W$ 仍可度量，取从属于此覆盖的局部有限连续单位分解 $(\rho_\alpha)$。令 $W_\alpha=\{x\in W:\rho_\alpha(x)>0\}$，则 $\overline{W_\alpha}^{\,W}\subseteq U_\alpha$，这些闭包局部有限。 [《点集拓扑》定理 17.2 与 18.1](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/point-set-topology/18_partitions_of_unity_and_dugundji_extension.md)
+
+对像落在某个 $W_\alpha$ 中的单纯形 $\sigma$，选一个这样的 $\alpha$，置 $c(\sigma)=c_\alpha(\sigma)$。其余单纯形取值零，再按自由基线性延拓。固定 $x\in W_\beta$。缩小 $x$ 的邻域，使它位于 $W_\beta$ 内，且只遇到有限多个包含 $x$ 的闭包 $\overline{W_\alpha}^{\,W}$。对于这些 $\alpha$，$x$ 属于 $U_\alpha$，且 $c_\alpha$ 与 $c_\beta$ 在 $x$ 的芽相同。再缩小一次，令这些代表都在同一邻域上等于 $c_\beta$。邻域内的单纯形总有 $W_\beta$ 可用，且任何被选择的指标都在上述有限族内。因此 $c$ 的芽与 $s$ 相同。由层的逐点判据，$c$ 代表 $s$。这个满射还给出松弛性：先把较小开集上的层截面提升为余链，再在较大开集新增的基单纯形上补零，所得余链的层化就是所需延拓。
+
+最后考察 $C^\bullet(X;A)\to\Gamma(X,\mathcal S_A^\bullet)$ 的核。它由局部为零的余链组成。若 $c$ 为核中的闭元，可选覆盖 $\mathcal U$ 使 $c$ 在每个成员上的限制确为零。因此 $c$ 通过商链复形
+
+$$
+Q_*=C_*(X)/C_*^{\mathcal U}(X)
+$$
+
+因子化，其中 $C_*^{\mathcal U}(X)$ 由像包含在单个覆盖成员内的基单纯形生成。小链定理说明该子复形的包含诱导同调同构，所以 $Q_*$ 无环。各 $Q_p$ 仍是自由群，其基是尚未被除掉的单纯形。令 $B_p=\operatorname{im}(\partial:Q_{p+1}\to Q_p)$ 并置 $B_{-1}=0$。短正合列 $0\to B_p\to Q_p\to B_{p-1}\to0$ 从 $p=0$ 起依次分裂，因为右项已是投射群，分裂又使 $B_p$ 成为自由群的直和项而投射。因此 $\operatorname{Hom}_{\mathbb Z}(Q_*,A)$ 无环。在 $p>0$ 时，$c$ 可在此复形中取原像，拉回所得余链仍在核中。$p=0$ 时闭元已经为零。 [《代数拓扑》命题 6.2](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/algebraic-topology/06_relative_homology_and_excision.md)
+
+层化映射逐次满射且核无环，故为拟同构。前两步说明 $\mathcal S_A^\bullet$ 是 $\underline A$ 的松弛分解，第七章的无环分解计算便给出所求同构。比较用的是层化映射本身，选余链代表只用于证明满射，所以它与系数同态及开集限制交换。$\square$
+
+例如，开圆盘的每一点有可缩的开圆盘邻域，整个开圆盘也可缩。定理 8.5 给出 $H^0=A$，所有正次为零。正次数消失还适用于与开矩形同胚的区域。这就可用于第三十六章的切缝圆盘。
+
+可缩邻域基的条件影响比较。取带实直线子空间拓扑的 $X=\{0\}\cup\{1/n:n\geq1\}$，并令 $A\ne0$。每条连接不同点的连通子集都不存在，因为可用两点之间一个不属于 $X$ 的数分离它们。所以每条 $1$ 单纯形都是常值路径，任意 $A$ 值函数都给奇异零次类。层化后得到的全局截面必须在 $0$ 附近恒定。例如，令 $f(0)=0$、$f(1/n)=a\ne0$，则 $f$ 给出一个奇异余链闭元，但它在 $0$ 的任何邻域上都不等于某个常值余链。它不能由增广的层 $\underline A$ 在 $0$ 处提供。这时即使在零次，也不能通过常值层的增广识别二者。
+
 ## 练习
 
 <div data-mb-exercise="sh-8-1">
