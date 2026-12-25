@@ -1,4 +1,4 @@
-# 同调代数首批 Lean 核对
+# 同调代数 Lean 核对
 
 来源为《同调代数》固定修订 3bb707c9eda2c58e8adda713fac856dd5270d748。本批覆盖第 4、6、7 章的选定对象，使用 Lean 4.29.1 和 Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6。[逐对象来源索引](SOURCE_INDEX.jsonl)
 
@@ -32,9 +32,19 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions; do
+for homological_module in FlatModules IntegerResolutions CyclicModules; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
 done
 ~~~
+
+## 循环模的核、余核与导出函子
+
+[CyclicModules.lean](CyclicModules.lean) 延用同一教材修订和两项自由分解。第二批新增两个完整的正文计算，以及一道分别标注题面和题解缺项的习题。累计 18 个来源对象，其中 3 个完整复用 Mathlib，5 个包含新增证明并完整匹配，9 个部分匹配，1 个待实现。七份已登记题解中，三份结论已匹配，四份部分匹配。
+
+第 6.4 节开头的三式在任意整数系数模上实现。零次的同态由生成元的像决定。一次以投射分解中次数一的映射在 1 的取值为坐标，Mathlib 的循环构造与零类判据给出余核 $B/mB$。高次由分解的长度界消失。练习 6.1 的两个阶三循环群已核对，其中同态由值取 $[3]_9$ 的映射生成。由 $[1]_9$ 代表的扩张及其推出呈示仍待对应。
+
+第 7.4 节第一段的整数计算在 Mathlib 的导出张量对象中实现。设 $g=\gcd(m,n)$。次数一的乘法核由 $[n/g]_n$ 生成，次数零的余核由模 $g$ 约化给出，高次数借助同一分解的零项判定。两种一次 Tor 分别通过各自的分解计算。后续双复形中的两条增广及其负号仍待对应，本批也未登记第 7.5 节的矩阵、Smith 化简与连接映射。
+
+复核第二批时，从固定修订读取原文并检验双 SHA。把上面生成的临时输出目录置于 LEAN_PATH 首位，加载索引声明所在模块并逐条重放 #check 与 #print axioms。
