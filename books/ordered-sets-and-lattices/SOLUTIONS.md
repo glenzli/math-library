@@ -773,6 +773,32 @@ $$
 
 </div>
 
+<div data-mb-solution="ch12-ex06-answer" data-mb-for="ch12-ex06">
+
+**练习 12.6 题解。** 若 $a<b$ 且 $b\le\bigvee S$，则 $S$ 不能全由严格小于 $a$ 的点组成，因为那样 $a$ 就是一个上界，给出 $\bigvee S\le a<b$。故有 $s\in S$ 满足 $a\le s$，得到 $a\triangleleft b$。若 $a>b$，$\{b\}$ 立即排除。若 $a=b>0$，取 $S=[0,b)$，其上确界是 $b$，其中没有任何点盖住 $b$。在 $a=b=0$ 时取空集也排除。因此恰在 $a<b$ 时有 $a\triangleleft b$。对 $b>0$，完全低于它的点的并是 $b$，在 $b=0$ 时为 $0$ 的空并。定理 12.7 给出完全分配。
+
+在有限链上，任何 $b>0$ 都有直接前驱 $p<b$。若 $S$ 中没有一个元素至少为 $b$，它的所有元素都不超过 $p$，故 $\bigvee S\le p<b$。所以这时 $b\triangleleft b$。底元仍因空覆盖而不满足此关系。
+
+</div>
+
+<div data-mb-solution="ch12-ex07-answer" data-mb-for="ch12-ex07">
+
+**练习 12.7 题解。** 固定 $n$，每个 $x\in\mathbb R$ 距离某个格点 $k2^{-n}$ 至多 $2^{-n-1}$，因此落入对应的开区间。每行的并都是 $\mathbb R$，左边为 $\mathbb R$。任取一个逐行选择 $f$，所选区间的长度依次是 $2^{1-n}$。若两个不同的点同时落在所有区间，它们的距离就小于所有这些长度，矛盾。故集合交最多有一个点，其内部必为空。开集格的任意交正取这个内部，所以对每个 $f$ 都有 $\bigwedge_n f(n)=\varnothing$，右边的并就是 $\varnothing$。
+
+</div>
+
+<div data-mb-solution="ch12-ex08-answer" data-mb-for="ch12-ex08">
+
+**练习 12.8 题解。** 设 $0<a\triangleleft b$。用单元素覆盖得 $a\le b$。若 $0<c<a$，则 $(b\wedge c)\vee(b\wedge\neg c)=b$，而 $b\wedge c$ 不能盖住 $a$，$b\wedge\neg c$ 也不能盖住含有 $c$ 的 $a$。所以 $a$ 必是原子。
+
+反过来，设 $a$ 是不超过 $b$ 的原子。完备 Boolean 代数满足框架律，因为 $x\wedge a\le y$ 当且仅当 $x\le\neg a\vee y$，可用命题 12.2。对 $b\le\bigvee S$，有 $a=a\wedge\bigvee S=\bigvee_{s\in S}(a\wedge s)$。由于 $a$ 非零，其中至少有一项非零，而原子下方的非零元只能是 $a$，故有 $a\le s$，得到 $a\triangleleft b$。
+
+由定理 12.7，完全分配性恰要求每个 $b$ 是其下方原子的并，底元是空并。这使每个非零的 $b$ 下方都有一个原子。反过来，若每个非零元下方都有原子，记 $b$ 下方全部原子的并为 $c$。若 $c<b$，则 $b\wedge\neg c$ 非零，其下的原子在 $b$ 下却不在 $c$ 下，矛盾。因此 $c=b$。
+
+[第十三章](13_frame_nuclei_and_regular_opens.md)的 $\operatorname{RO}(\mathbb R)$ 是完备 Boolean 代数。任何非空正则开集都含有一个严格更小的非空开区间，而该区间自身是正则开集。故它没有原子，且顶元非零，所以不完全分配。
+
+</div>
+
 ## 第十三章
 
 <div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
