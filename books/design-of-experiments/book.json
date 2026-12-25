@@ -169,6 +169,11 @@
       "title": "第三十一章　哪种不完全区组最公平：成对平衡与加一组时的取舍"
     },
     {
+      "id": "stratified-randomization-and-treatment-quota",
+      "file": "32_stratified_randomization_and_treatment_quota.md",
+      "title": "第三十二章　各层抽签比例不同，怎样合成全体的处理效应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
