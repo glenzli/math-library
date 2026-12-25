@@ -1,5 +1,7 @@
+import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Data.Set.Card
 
 /-!
@@ -208,5 +210,97 @@ theorem endpoint_derivative_limit_counterexample :
       simpa [ContinuousWithinAt, f, nhdsWithin_Ioo_eq_nhdsGT (by norm_num : (0 : ℝ) < 1)]
         using hc
     exact one_ne_zero (tendsto_nhds_unique hone hzero)
+
+/-- The linear approximation at four gives the stated error bound at `4.04`. -/
+theorem sqrt_linear_approx_error_at_four_point_zero_four :
+    |Real.sqrt (101 / 25) - 201 / 100| ≤ 1 / 20000 := by
+  rw [abs_le, le_sub_iff_add_le, sub_le_iff_le_add]
+  exact ⟨Real.le_sqrt_of_sq_le (by norm_num), (Real.sqrt_le_iff.mpr ⟨by norm_num, by norm_num⟩)⟩
+
+/-- At the left endpoint of `[0,1]` the square-root secants diverge. At the
+right endpoint the derivative within the interval is one half. -/
+theorem sqrt_unit_interval_endpoints :
+    ContinuousWithinAt Real.sqrt (Icc 0 1) 0 ∧
+      ContinuousWithinAt Real.sqrt (Icc 0 1) 1 ∧
+      Tendsto (slope Real.sqrt 0) (𝓝[Ioc 0 1] 0) atTop ∧
+      ¬ DifferentiableWithinAt ℝ Real.sqrt (Icc 0 1) 0 ∧
+      HasDerivWithinAt Real.sqrt (1 / 2) (Icc 0 1) 1 := by
+  have hlimit : Tendsto Real.sqrt (𝓝[>] (0 : ℝ)) (𝓝[>] (0 : ℝ)) := by
+    apply tendsto_nhdsWithin_iff.mpr
+    refine ⟨?_, ?_⟩
+    · simpa using (Real.continuous_sqrt.continuousAt (x := (0 : ℝ))).tendsto.mono_left
+        (nhdsWithin_le_nhds (s := Ioi (0 : ℝ)))
+    · filter_upwards [eventually_mem_nhdsWithin] with x hx
+      exact Real.sqrt_pos.mpr hx
+  have hslope : Tendsto (slope Real.sqrt 0) (𝓝[Ioc 0 1] 0) atTop := by
+    rw [nhdsWithin_Ioc_eq_nhdsGT zero_lt_one]
+    refine (tendsto_inv_nhdsGT_zero.comp hlimit).congr' ?_
+    filter_upwards [eventually_mem_nhdsWithin] with x hx
+    have hx' : 0 < x := hx
+    have hs : Real.sqrt x ≠ 0 := (Real.sqrt_pos.mpr hx').ne'
+    change (Real.sqrt x)⁻¹ = slope Real.sqrt 0 x
+    simp only [slope_def_field, Real.sqrt_zero, sub_zero]
+    calc
+      (Real.sqrt x)⁻¹ = Real.sqrt x / (Real.sqrt x) ^ 2 := by field_simp
+      _ = Real.sqrt x / x := by rw [Real.sq_sqrt hx'.le]
+  refine ⟨Real.continuous_sqrt.continuousAt.continuousWithinAt,
+    Real.continuous_sqrt.continuousAt.continuousWithinAt, hslope, ?_, ?_⟩
+  · intro h
+    have hfinite := hasDerivWithinAt_iff_tendsto_slope.mp h.hasDerivWithinAt
+    rw [Icc_diff_left, nhdsWithin_Ioc_eq_nhdsGT zero_lt_one] at hfinite
+    rw [nhdsWithin_Ioc_eq_nhdsGT zero_lt_one] at hslope
+    exact (not_tendsto_atTop_of_tendsto_nhds hfinite) hslope
+  · simpa using (Real.hasDerivAt_sqrt (x := 1) one_ne_zero).hasDerivWithinAt
+
+/-- The origin is a stationary point of the cubic, and is neither kind of
+relative local extremum on `[-1,1]`. -/
+theorem cube_stationary_not_local_extremum :
+    let f : ℝ → ℝ := fun x => x ^ 3
+    HasDerivWithinAt f 0 (Icc (-1) 1) 0 ∧ ¬ IsLocalExtrOn f (Icc (-1) 1) 0 := by
+  dsimp only
+  have hn : Icc (-1 : ℝ) 1 ∈ 𝓝 (0 : ℝ) :=
+    Icc_mem_nhds (by norm_num) (by norm_num)
+  constructor
+  · rw [hasDerivWithinAt_iff_tendsto_slope]
+    have ht : Tendsto (fun x : ℝ => x ^ 2) (𝓝[Icc (-1) 1 \ {0}] (0 : ℝ)) (𝓝 0) := by
+      simpa using (((continuous_id : Continuous (id : ℝ → ℝ)).pow 2).continuousAt
+        (x := 0)).tendsto.mono_left (nhdsWithin_le_nhds (s := Icc (-1 : ℝ) 1 \ {0}))
+    refine ht.congr' ?_
+    filter_upwards [eventually_mem_nhdsWithin] with x hx
+    have hne : x ≠ 0 := hx.2
+    simp only [slope_def_field, zero_pow (by decide : (3 : ℕ) ≠ 0), sub_zero]
+    field_simp
+  · intro h
+    have hmono : StrictMono (fun x : ℝ => x ^ 3) :=
+      (by decide : Odd (3 : ℕ)).strictMono_pow
+    rcases h.isLocalExtr hn with hmin | hmax
+    · have hnear := hmin.filter_mono (nhdsWithin_le_nhds (s := Iio (0 : ℝ)))
+      have hfalse : ∀ᶠ x in 𝓝[<] (0 : ℝ), False := by
+        filter_upwards [hnear, eventually_mem_nhdsWithin] with x hle hx
+        have hlt : x < 0 := hx
+        exact (hmono hlt).not_ge hle
+      exact hfalse.exists.elim fun _ h' => h'
+    · have hnear := hmax.filter_mono (nhdsWithin_le_nhds (s := Ioi (0 : ℝ)))
+      have hfalse : ∀ᶠ x in 𝓝[>] (0 : ℝ), False := by
+        filter_upwards [hnear, eventually_mem_nhdsWithin] with x hle hx
+        have hlt : 0 < x := hx
+        exact (hmono hlt).not_ge hle
+      exact hfalse.exists.elim fun _ h' => h'
+
+/-- The negative absolute value is continuous and has a strict maximum at
+zero, where it lacks a derivative relative to `[-1,1]`. -/
+theorem neg_abs_strict_maximum_not_differentiable :
+    let f : ℝ → ℝ := fun x => -|x|
+    ContinuousOn f (Icc (-1) 1) ∧
+      (∀ᶠ x in 𝓝[Icc (-1) 1 \ {0}] (0 : ℝ), f x < f 0) ∧
+      ¬ DifferentiableWithinAt ℝ f (Icc (-1) 1) 0 := by
+  refine ⟨continuous_abs.neg.continuousOn, ?_, ?_⟩
+  · filter_upwards [eventually_mem_nhdsWithin] with x hx
+    simpa using abs_pos.mpr (show x ≠ 0 from hx.2)
+  · intro h
+    have hn : Icc (-1 : ℝ) 1 ∈ 𝓝 (0 : ℝ) :=
+      Icc_mem_nhds (by norm_num) (by norm_num)
+    apply not_differentiableAt_abs_zero
+    simpa using (h.differentiableAt hn).neg
 
 end MathLibrary.Analysis

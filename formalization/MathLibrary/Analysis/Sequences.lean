@@ -1,5 +1,6 @@
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Data.Nat.Sqrt
 import Mathlib.NumberTheory.Harmonic.Defs
 import Mathlib.Order.PartialSups
 import Mathlib.Topology.Instances.Real.Lemmas
@@ -503,5 +504,215 @@ theorem unbounded_unique_subsequence_limit :
     exact tendsto_nhds_unique hL ((tendsto_congr' hevent).mpr tendsto_const_nhds)
   · rintro ⟨L, hL⟩
     exact hunbounded (Metric.isBounded_range_of_tendsto u hL).bddAbove
+
+/-! ## Subsequential limit and Cauchy counterexamples -/
+
+/-- The three interleaved sequences are `1/k`, `2+1/k`, and `k`, respectively. -/
+noncomputable def three_residue_sequence (n : ℕ) : ℝ :=
+  let k : ℝ := (n / 3 : ℕ) + 1
+  if n % 3 = 0 then 1 / k else if n % 3 = 1 then 2 + 1 / k else k
+
+/-- Zero and two are the only real subsequential limits of the three interleaved
+sequences, and the full sequence is not Cauchy. -/
+theorem three_residue_subsequence_limits :
+    {L : ℝ | ∃ φ : ℕ → ℕ, StrictMono φ ∧ Tendsto (three_residue_sequence ∘ φ) atTop (𝓝 L)} =
+      ({0, 2} : Set ℝ) ∧ ¬ CauchySeq three_residue_sequence := by
+  have hx0 (k : ℕ) : three_residue_sequence (3 * k) = 1 / ((k : ℝ) + 1) := by
+    have hmod : 3 * k % 3 = 0 := by omega
+    have hdiv : 3 * k / 3 = k := by omega
+    simp [three_residue_sequence, hmod, hdiv]
+  have hx1 (k : ℕ) : three_residue_sequence (3 * k + 1) = 2 + 1 / ((k : ℝ) + 1) := by
+    have hmod : (3 * k + 1) % 3 = 1 := by omega
+    have hdiv : (3 * k + 1) / 3 = k := by omega
+    simp [three_residue_sequence, hmod, hdiv]
+  have hx2 (k : ℕ) : three_residue_sequence (3 * k + 2) = (k : ℝ) + 1 := by
+    have hmod : (3 * k + 2) % 3 = 2 := by omega
+    have hdiv : (3 * k + 2) / 3 = k := by omega
+    simp [three_residue_sequence, hmod, hdiv]
+  have hrecip : Tendsto (fun k : ℕ ↦ 1 / ((k : ℝ) + 1)) atTop (𝓝 0) :=
+    tendsto_one_div_add_atTop_nhds_zero_nat
+  have hx0lim : Tendsto (fun k : ℕ ↦ three_residue_sequence (3 * k)) atTop (𝓝 0) := by
+    simpa only [hx0] using hrecip
+  have hx1lim : Tendsto (fun k : ℕ ↦ three_residue_sequence (3 * k + 1)) atTop (𝓝 2) := by
+    simpa only [hx1, add_zero] using (tendsto_const_nhds (x := (2 : ℝ))).add hrecip
+  have hindex (r : ℕ) : StrictMono (fun k : ℕ ↦ 3 * k + r) := by
+    intro i j hij
+    change 3 * i + r < 3 * j + r
+    omega
+  have hunbounded {q : ℕ → ℕ} (hq : StrictMono q) :
+      ¬ BddAbove (range (fun n : ℕ ↦ three_residue_sequence (3 * q n + 2))) := by
+    rintro ⟨B, hB⟩
+    obtain ⟨n, hn⟩ := exists_nat_gt B
+    have hqcast : (n : ℝ) ≤ (q n : ℝ) := by exact_mod_cast (hq.id_le n)
+    have hbound := hB (mem_range_self n)
+    change three_residue_sequence (3 * q n + 2) ≤ B at hbound
+    rw [hx2] at hbound
+    linarith
+  constructor
+  · ext L
+    simp only [Set.mem_setOf_eq, Set.mem_insert_iff, Set.mem_singleton_iff]
+    constructor
+    · rintro ⟨φ, hφ, hL⟩
+      have hbranch (r : ℕ) (hr : ∃ᶠ n in atTop, φ n % 3 = r) :
+          ∃ q : ℕ → ℕ, StrictMono q ∧
+            Tendsto (fun n : ℕ ↦ three_residue_sequence (3 * q n + r)) atTop (𝓝 L) := by
+        obtain ⟨ψ, hψ, hresidue⟩ := extraction_of_frequently_atTop hr
+        let q (n : ℕ) := φ (ψ n) / 3
+        have hq : StrictMono q := by
+          intro i j hij
+          change φ (ψ i) / 3 < φ (ψ j) / 3
+          have hφij := hφ (hψ hij)
+          have hi := hresidue i
+          have hj := hresidue j
+          omega
+        have hform (n : ℕ) : 3 * q n + r = φ (ψ n) := by
+          have h := hresidue n
+          dsimp [q]
+          omega
+        exact ⟨q, hq, by simpa only [hform, Function.comp_def] using hL.comp hψ.tendsto_atTop⟩
+      have hfreq : ∃ᶠ n in atTop, φ n % 3 = 0 ∨ φ n % 3 = 1 ∨ φ n % 3 = 2 :=
+        Frequently.of_forall fun n ↦ by omega
+      simp only [frequently_or_distrib] at hfreq
+      rcases hfreq with h0 | h1 | h2
+      · obtain ⟨q, hq, hl⟩ := hbranch 0 h0
+        have hzero : Tendsto (fun n : ℕ ↦ three_residue_sequence (3 * q n + 0)) atTop (𝓝 0) := by
+          simpa only [Function.comp_def, add_zero] using hx0lim.comp hq.tendsto_atTop
+        exact Or.inl (tendsto_nhds_unique hl hzero)
+      · obtain ⟨q, hq, hl⟩ := hbranch 1 h1
+        exact Or.inr (tendsto_nhds_unique hl (hx1lim.comp hq.tendsto_atTop))
+      · obtain ⟨q, hq, hl⟩ := hbranch 2 h2
+        exact (hunbounded hq (Metric.isBounded_range_of_tendsto _ hl).bddAbove).elim
+    · rintro (rfl | rfl)
+      · exact ⟨_, hindex 0, by simpa only [Function.comp_def, add_zero] using hx0lim⟩
+      · exact ⟨_, hindex 1, hx1lim⟩
+  · intro hc
+    have hlast : CauchySeq (fun n : ℕ ↦ three_residue_sequence (3 * n + 2)) :=
+      hc.comp_tendsto (hindex 2).tendsto_atTop
+    exact hunbounded (q := id) strictMono_id hlast.isBounded_range.bddAbove
+
+/-- Concatenate the textbook's triangular blocks. Block `k` begins at
+zero-based index `k²-1` and has positions `0, …, 2k`. -/
+noncomputable def triangular_blocks (n : ℕ) : ℝ :=
+  let k := Nat.sqrt (n + 1)
+  let j := n + 1 - k * k
+  (min j (2 * k - j) : ℕ) / (k : ℝ)
+
+theorem triangular_blocks_at {k j : ℕ} (hk : 0 < k) (hj : j ≤ 2 * k) :
+    triangular_blocks (k * k - 1 + j) = (min j (2 * k - j) : ℕ) / (k : ℝ) := by
+  have hk2 := Nat.mul_pos hk hk
+  have hindex : k * k - 1 + j + 1 = k * k + j := by omega
+  have hsqrt : Nat.sqrt (k * k + j) = k := Nat.sqrt_add_eq k (by omega)
+  simp [triangular_blocks, hindex, hsqrt]
+
+private theorem triangular_blocks_index (n : ℕ) :
+    let k := Nat.sqrt (n + 1)
+    let j := n + 1 - k * k
+    0 < k ∧ j ≤ 2 * k ∧ n = k * k - 1 + j := by
+  intro k j
+  have hk : 0 < k := Nat.sqrt_pos.mpr (Nat.succ_pos n)
+  have hlo : k * k ≤ n + 1 := Nat.sqrt_le _
+  have hhi : n + 1 ≤ k * k + k + k := Nat.sqrt_le_add _
+  have hpos := Nat.mul_pos hk hk
+  exact ⟨hk, by dsimp [j]; omega, by dsimp [j]; omega⟩
+
+/-- Inside each block every successive distance equals its step size. -/
+theorem triangular_blocks_internal_step {k j : ℕ} (hk : 0 < k) (hj : j < 2 * k) :
+    |triangular_blocks (k * k - 1 + (j + 1)) - triangular_blocks (k * k - 1 + j)| =
+      1 / (k : ℝ) := by
+  rw [triangular_blocks_at hk (by omega : j + 1 ≤ 2 * k), triangular_blocks_at hk hj.le, ← sub_div]
+  have hkReal : 0 < (k : ℝ) := by exact_mod_cast hk
+  rw [abs_div, abs_of_pos hkReal]
+  by_cases hhalf : j < k
+  · have hjMin : min j (2 * k - j) = j := min_eq_left (by omega)
+    have hsMin : min (j + 1) (2 * k - (j + 1)) = j + 1 := min_eq_left (by omega)
+    rw [hjMin, hsMin, Nat.cast_add, Nat.cast_one, add_sub_cancel_left]
+    simp
+  · have hjMin : min j (2 * k - j) = 2 * k - j := min_eq_right (by omega)
+    have hsMin : min (j + 1) (2 * k - (j + 1)) = 2 * k - (j + 1) := min_eq_right (by omega)
+    have hstep : 2 * k - j = (2 * k - (j + 1)) + 1 := by omega
+    rw [hjMin, hsMin, hstep, Nat.cast_add, Nat.cast_one, sub_add_cancel_left]
+    simp
+
+/-- The last term of each block and the first term of the next block are both zero. -/
+theorem triangular_blocks_boundary {k : ℕ} (hk : 0 < k) :
+    triangular_blocks (k * k - 1 + 2 * k) = 0 ∧
+      triangular_blocks (k * k - 1 + 2 * k + 1) = 0 := by
+  constructor
+  · simp [triangular_blocks_at hk (le_refl (2 * k))]
+  · have hk2 := Nat.mul_pos hk hk
+    have hnext : (k + 1) * (k + 1) = k * k + 2 * k + 1 := by ring
+    have hjoin : k * k - 1 + 2 * k + 1 = (k + 1) * (k + 1) - 1 + 0 := by omega
+    rw [hjoin, triangular_blocks_at (Nat.succ_pos k) (Nat.zero_le _)]
+    simp
+
+/-- The concatenated triangular blocks lie in `[0,1]`, have successive
+distances tending to zero, and fail the Cauchy criterion. -/
+theorem triangular_blocks_counterexample :
+    (∀ n, triangular_blocks n ∈ Icc (0 : ℝ) 1) ∧
+      Tendsto (fun n : ℕ ↦ |triangular_blocks (n + 1) - triangular_blocks n|) atTop (𝓝 0) ∧
+      ¬ CauchySeq triangular_blocks := by
+  have hstep (n : ℕ) :
+      |triangular_blocks (n + 1) - triangular_blocks n| ≤ 1 / (Nat.sqrt (n + 1) : ℝ) := by
+    let k := Nat.sqrt (n + 1)
+    let j := n + 1 - k * k
+    obtain ⟨hk, hj, hn⟩ := triangular_blocks_index n
+    change 0 < k at hk
+    change j ≤ 2 * k at hj
+    change n = k * k - 1 + j at hn
+    change _ ≤ 1 / (k : ℝ)
+    rw [hn]
+    rcases hj.lt_or_eq with hlt | heq
+    · exact (triangular_blocks_internal_step hk hlt).le
+    · rw [heq, (triangular_blocks_boundary hk).1, (triangular_blocks_boundary hk).2]
+      simpa only [sub_self, abs_zero] using
+        (one_div_nonneg.mpr (Nat.cast_nonneg k) : 0 ≤ 1 / (k : ℝ))
+  refine ⟨?_, ?_, ?_⟩
+  · intro n
+    let k := Nat.sqrt (n + 1)
+    let j := n + 1 - k * k
+    obtain ⟨hk, hj, hn⟩ := triangular_blocks_index n
+    change 0 < k at hk
+    change j ≤ 2 * k at hj
+    change n = k * k - 1 + j at hn
+    rw [hn, triangular_blocks_at hk hj]
+    have hkReal : 0 < (k : ℝ) := by exact_mod_cast hk
+    have hmin : min j (2 * k - j) ≤ k := by omega
+    exact ⟨by positivity, (div_le_one₀ hkReal).mpr (by exact_mod_cast hmin)⟩
+  · rw [Metric.tendsto_atTop]
+    intro ε hε
+    obtain ⟨K, hK⟩ := exists_nat_gt (1 / ε)
+    let k := K + 1
+    have hk : 0 < k := Nat.succ_pos K
+    have hk2 := Nat.mul_pos hk hk
+    refine ⟨k * k - 1, fun n hn ↦ ?_⟩
+    have hsqrt : k ≤ Nat.sqrt (n + 1) := Nat.le_sqrt.mpr (by omega)
+    have hkReal : 0 < (k : ℝ) := by exact_mod_cast hk
+    have hcast : (k : ℝ) ≤ (Nat.sqrt (n + 1) : ℝ) := by exact_mod_cast hsqrt
+    have hlt : 1 / (k : ℝ) < ε := by
+      have hbig : 1 / ε < (k : ℝ) := by
+        dsimp [k]
+        push_cast
+        linarith
+      exact (div_lt_iff₀ hkReal).mpr (by simpa [mul_comm] using (div_lt_iff₀ hε).mp hbig)
+    rw [Real.dist_eq, sub_zero, abs_abs]
+    exact ((hstep n).trans (one_div_le_one_div_of_le hkReal hcast)).trans_lt hlt
+  · intro hc
+    obtain ⟨N, hN⟩ := Metric.cauchySeq_iff.mp hc (1 / 2) (by norm_num)
+    let k := N + 1
+    have hk : 0 < k := Nat.succ_pos N
+    have hstart : N ≤ k * k - 1 := by
+      have hkk : k ≤ k * k := by
+        simpa using Nat.mul_le_mul_left k (Nat.succ_le_of_lt hk)
+      change N + 1 ≤ k * k at hkk
+      omega
+    have hmid : triangular_blocks (k * k - 1 + k) = 1 := by
+      rw [triangular_blocks_at hk (by omega : k ≤ 2 * k)]
+      have hsub : 2 * k - k = k := by omega
+      rw [hsub, min_self, div_self (by positivity : (k : ℝ) ≠ 0)]
+    have hfirst : triangular_blocks (k * k - 1) = 0 := by
+      simpa using triangular_blocks_at hk (Nat.zero_le (2 * k))
+    have hnear := hN (k * k - 1 + k) (by omega) (k * k - 1) hstart
+    rw [Real.dist_eq, hmid, hfirst] at hnear
+    norm_num at hnear
 
 end MathLibrary.Analysis
