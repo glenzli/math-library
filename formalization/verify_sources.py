@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Replay pinned textbook source and Lean declaration evidence."""
 
+import argparse
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -45,19 +46,23 @@ def verify_location(revision, location, blobs):
     return excerpt
 
 
-def verify_index():
+def verify_index(index_paths=None):
     blobs, objects, declarations, modules = {}, set(), {}, set()
-    records = (PROJECT / "SOURCE_INDEX.jsonl").read_text(encoding="utf-8").splitlines()
-    if not records:
-        raise ValueError("The source index is empty")
-    for line_number, line in enumerate(records, 1):
+    indexed_lines = []
+    for index in index_paths or [Path("SOURCE_INDEX.jsonl")]:
+        path = PROJECT / index
+        records = path.read_text(encoding="utf-8").splitlines()
+        if not records:
+            raise ValueError(f"The source index is empty: {path}")
+        indexed_lines.extend((f"{path}:{number}", line) for number, line in enumerate(records, 1))
+    for location, line in indexed_lines:
         record = json.loads(line)
         revision, source, status = record["revision"], record["source"], record["status"]
         locator = revision, source["path"], source["start_line"]
         if not re.fullmatch(r"[0-9a-f]{40}", revision) or locator in objects:
-            raise ValueError(f"Invalid revision or duplicate object at index line {line_number}")
+            raise ValueError(f"Invalid revision or duplicate object at {location}")
         if status not in STATUSES or not record["summary"].strip() or not record["review"].strip():
-            raise ValueError(f"Missing status or semantic review at index line {line_number}")
+            raise ValueError(f"Missing status or semantic review at {location}")
         objects.add(locator)
         excerpt = verify_location(revision, source, blobs)
 
@@ -74,19 +79,19 @@ def verify_index():
                 or f'data-mb-solution="{solution["id"]}"'.encode() not in answer
                 or solution["status"] not in SOLUTION_STATUSES
                 or not solution["review"].strip()):
-                raise ValueError(f"Invalid solution pairing at index line {line_number}")
+                raise ValueError(f"Invalid solution pairing at {location}")
 
         evidence = record["lean"]
         if status == "mathlib" and (
             not evidence or any(not claim["module"].startswith(STANDARD_MODULE_PREFIXES) for claim in evidence)
         ):
-            raise ValueError(f"Missing Mathlib evidence at index line {line_number}")
+            raise ValueError(f"Missing Mathlib evidence at {location}")
         if status == "proved" and not any(c["module"].startswith("MathLibrary.") for c in evidence):
-            raise ValueError(f"Missing Math Library evidence at index line {line_number}")
+            raise ValueError(f"Missing Math Library evidence at {location}")
         for claim in evidence:
             name, module, axioms = claim["name"], claim["module"], set(claim["axioms"])
             if not LEAN_NAME.fullmatch(name) or not LEAN_NAME.fullmatch(module):
-                raise ValueError(f"Invalid Lean declaration or module at index line {line_number}")
+                raise ValueError(f"Invalid Lean declaration or module at {location}")
             if not axioms <= ALLOWED_AXIOMS or declarations.setdefault(name, axioms) != axioms:
                 raise ValueError(f"Unexpected or inconsistent axiom record for {name}")
             modules.add(module)
@@ -113,8 +118,12 @@ def verify_declarations(declarations, modules):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--index", action="append", type=Path,
+                        help="source index relative to the Lean project or an absolute path; repeat for multiple indexes")
+    arguments = parser.parse_args()
     try:
-        object_count, declarations, modules = verify_index()
+        object_count, declarations, modules = verify_index(arguments.index)
         verify_declarations(declarations, modules)
         print(f"Verified source hashes for {object_count} index records and replayed axiom reports "
               f"for {len(declarations)} Lean declarations.")

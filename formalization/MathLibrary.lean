@@ -1,9 +1,36 @@
+import MathLibrary.Analysis.CalculusExamples
 import MathLibrary.Analysis.Continuity
 import MathLibrary.Analysis.Darboux
+import MathLibrary.Analysis.DarbouxExamples
+import MathLibrary.Analysis.DarbouxProperties
+import MathLibrary.Analysis.DarbouxStep
 import MathLibrary.Analysis.Derivatives
+import MathLibrary.Analysis.FunctionSequenceExamples
+import MathLibrary.Analysis.FunctionSequences
+import MathLibrary.Analysis.InverseExamples
+import MathLibrary.Analysis.InverseImplicit
+import MathLibrary.Analysis.LevelSetExamples
+import MathLibrary.Analysis.MultivariateDerivatives
+import MathLibrary.Analysis.PartialDerivativeCriterion
+import MathLibrary.Analysis.RationalBisection
 import MathLibrary.Analysis.Sequences
+import MathLibrary.Analysis.Series
+import MathLibrary.Analysis.SeriesIntegralExamples
+import MathLibrary.Analysis.Taylor
+import MathLibrary.Analysis.TaylorCubic
+import MathLibrary.Analysis.UniformConvergenceExamples
+import MathLibrary.LinearAlgebra.DeterminantExamples
+import MathLibrary.LinearAlgebra.Eigenvalues
+import MathLibrary.LinearAlgebra.LeastSquares
 import MathLibrary.LinearAlgebra.LinearMaps
 import MathLibrary.LinearAlgebra.LinearSystems
+import MathLibrary.LinearAlgebra.Orthogonality
+import MathLibrary.LinearAlgebra.QuadraticForms
+import MathLibrary.LinearAlgebra.SingularValueExamples
+import MathLibrary.LinearAlgebra.SingularValueTruncationExamples
+import MathLibrary.LinearAlgebra.SingularValues
+import MathLibrary.LinearAlgebra.SpectralExamples
+import MathLibrary.LinearAlgebra.SpectralTheorem
 import MathLibrary.LinearAlgebra.VectorSpaces
 
 /-! # Math Library

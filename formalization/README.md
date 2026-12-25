@@ -26,4 +26,10 @@ python3 verify_sources.py
 
 复核命令从指定 Git 修订读取教材，校验两个哈希和原文标识，再用 `#check` 与 `#print axioms` 重放声明检查。公理清单允许 `propext`、`Classical.choice` 和 `Quot.sound`。索引中的语义结论来自逐项对照。
 
+分目录索引可通过 `--index` 复核。路径相对于 `formalization/`，可重复提供 `--index`，在同一次运行中检查多份索引。
+
+```sh
+python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
+```
+
 首批以 `3d168f1f9c5c91646fef8acdae71728fced63090` 为来源。Math Workspace 0.16.0 对隔离的原样教材快照运行 `prepare`，稳定 `h-*` 对象计数为零。正文条目以原文标题与语义说明关联，习题保留教材已有标识。题解哈希直接从该修订的 `SOLUTIONS.md` 计算。
