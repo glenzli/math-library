@@ -2438,6 +2438,30 @@ $$
 
 </div>
 
+<div data-mb-solution="ch54-ex06-answer" data-mb-for="ch54-ex06">
+
+**54.6 解。** 归一积分给 $\mathcal A([w])=[w]$，因此 $s_z$ 局部就是 $\theta(w-\widetilde z)$。由 §54.5，恰在 $[w]=z+\delta$ 取零，重数为一。故 $D_z$ 是点 $z+\delta$，其 Abel–Jacobi 和也是 $z+\delta$。在（54.10）中应取 $\kappa=-\delta=\delta$，最后一个等号来自 $2\delta=[1+\tau]=0$。有效次数零除子只有 $0$，于是 $W_0+\kappa=\{\delta\}$，正是 $\theta$ 的零集。这个算例中 $\delta$ 是二挠点，常数的两个符号约定给同一个点。
+
+</div>
+
+<div data-mb-solution="ch54-ex07-answer" data-mb-for="ch54-ex07">
+
+**54.7 解。** 对任一点 $q$，$\ell(q)=1$，因为非恒定的函数若只有一个简单极点，就会给出到球面的次数一映射。若 $\mathcal A(p)=\mathcal A(q)$ 且 $p\ne q$，Abel 定理会给出除子为 $p-q$ 的函数，违反 $\ell(q)=1$。所以 $\mathcal A$ 单射。另一方面，Riemann–Roch 给 $\ell(K_X-q)=\ell(q)=1$，而 $\ell(K_X)=2$，故总有一条全纯微分在 $q$ 不为零。这正是 Abel–Jacobi 映射在 $q$ 的导数非零所需的条件。因此 $\mathcal A$ 是紧源的单射全纯浸入，给出嵌入。$W_1=\mathcal A(X)$ 且定理 54.2 保证 Theta 除子约化，所以它是这条光滑曲线平移 $\kappa$ 后所得的单重除子。
+
+设二重覆盖中 $p_0$ 的纤维是 $p_0+q$，其中 $q\ne p_0$。在目标球面取一个亚纯函数，它在 $x(p_0)$ 有唯一的简单极点。拉回后在 $p_0,q$ 各有一个简单极点，因为两点都不分歧。因此 $\ell(p_0+q)\ge2$。取 $z=\mathcal A(q)+\kappa$，则 $\mathcal A(p_0+q)=z-\kappa$，故推论 54.3 给 $s_z\equiv0$。这个 $z$ 仍在光滑的 Theta 曲线上。
+
+</div>
+
+<div data-mb-solution="ch54-ex08-answer" data-mb-for="ch54-ex08">
+
+**54.8 解。** 记 $E_j=\mathbb C/(\mathbb Z+\tau_j\mathbb Z)$ 及 $\delta_j=[(1+\tau_j)/2]$。因两变量级数绝对收敛，且指数按两个坐标拆开，
+$$
+\theta((z_1,z_2)\mid\Omega)=\theta(z_1\mid\tau_1)\theta(z_2\mid\tau_2).
+$$
+故零集是 $\{\delta_1\}\times E_2$ 与 $E_1\times\{\delta_2\}$ 的并，交点为 $(\delta_1,\delta_2)$。取交点处局部坐标 $(u,v)$，两一维因子的展开分别为 $c_1u+O(u^2)$、$c_2v+O(v^2)$，其中 $c_1c_2\ne0$。乘积的最低次非零项为 $c_1c_2uv$。每个分支的重数都是一，所以除子约化，交点处有两个横交分支。若 $\Omega$ 来自亏格 $2$ 曲面的归一周期，定理 54.2 将迫使这个零除子不可约，矛盾。
+
+</div>
+
 ## 第五十五章
 
 <div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">

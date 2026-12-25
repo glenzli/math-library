@@ -112,6 +112,17 @@ $$
 
 一般主极化 Abel 簇上 $3\Theta$ 很 ample 的更广结论还包括可约 Theta 除子情形；这里的证明明确假设不可约且约化，并没有使用或证明所有主极化环面的这一额外情形。
 
+**推论 57.4（Jacobian 的二层与三层映射）。** 设 $X$ 是亏格 $g\ge1$ 的紧连通黎曼曲面，并取 $J(X)$ 上由归一周期矩阵配出的 Theta 线丛 $L$。则
+$$
+\begin{aligned}
+\mathcal K:J(X)&\longrightarrow\mathbb P^{2^g-1}
+       &&\text{恰把每个反演轨道 }\{x,-x\}\text{ 映为一点},\\
+\mathcal T:J(X)&\longrightarrow\mathbb P^{3^g-1}
+       &&\text{为全纯嵌入}.
+\end{aligned}
+$$
+**证明。** 由[定理 54.2](54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md)，此时 $\mathcal D$ 的支撑是次数 $g-1$ 的有效除子的 Abel–Jacobi 像的一次平移，且 $\mathcal D$ 不可约、约化。故定理 57.2 和定理 57.3 的假设均成立。
+
 ## 习题
 
 <div data-mb-exercise="ch57-ex01">

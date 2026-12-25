@@ -2,6 +2,8 @@
 
 第九章用归一化全纯微分得到具有正定虚部的周期矩阵，第二十、二十一章把除子积分放进 Jacobi 环面。为了从这个环面进一步研究全纯线丛和除子，一个关键工具是 Riemann Theta 级数。它不是环面上的单值全纯函数，而是满足精确准周期关系的全纯截面。这些变换因子还直接给出线丛的一阶 Chern 类及其主极化。
 
+把这个截面沿 Abel–Jacobi 映射拉回曲面，就可以用曲面上的零点解释环面上的零除子。先算拉回后有多少个零点，再跟踪这批零点的 Abel–Jacobi 和。
+
 ## 54.1 全纯多变量高斯级数
 
 设 $g\ge1$，$\Omega$ 为复对称 $g\times g$ 矩阵，$Y=\operatorname{Im}\Omega$ 实对称正定。取复向量 $z\in\mathbb C^g$。定义
@@ -130,7 +132,89 @@ $$
  \frac1{2\pi i}\oint_{\partial P}q(z)\,dz=1.
 $$
 
-由辐角原理，每个格平移意义下的基本域恰有一个零点且为单根。结合 (54.9)，它就是 $\tfrac12(1+\tau)$ 模周期格的像。这个一维结论和 (54.8) 的线丛次数一一致。高维 Theta 零除子如何对应曲面上的特殊除子，需要 Riemann 消失定理等更深的结果；上述计算本身并未证明那种对应。
+由辐角原理，每个格平移意义下的基本域恰有一个零点且为单根。结合 (54.9)，它就是 $\tfrac12(1+\tau)$ 模周期格的像。这个一维结论和 (54.8) 的线丛次数一一致。
+
+## 54.6 沿 Abel–Jacobi 曲线计算零点和它们的和
+
+设 $X$ 是亏格 $g\ge1$ 的紧连通黎曼曲面，取[第九章](09_harmonic_representatives_and_period_matrices.md)的归一全纯微分 $\omega_1,\ldots,\omega_g$，让 $\Omega$ 等于它们的 $b$ 周期矩阵。于是 $A_\Omega$ 就是 Jacobian $J(X)$。固定 $p_0\in X$，记 $\mathcal A=\mathcal A_{p_0}$ 为[第二十章](20_abel_theorem_and_third_kind_periods.md)的 Abel–Jacobi 映射，并按加法把 $\mathcal A$ 用到除子上。记 $\Theta$ 为 $\theta$ 在 $J(X)$ 上的有效零除子，$\operatorname{Supp}(\Theta)$ 为其支撑。
+
+给定 $z\in J(X)$，令 $\iota_z(p)=\mathcal A(p)-z$，把 $\theta$ 拉回为 $\iota_z^*L$ 的全纯截面 $s_z$。选局部积分支和 $z$ 的提升 $\widetilde z$ 后，这个截面写成 $\theta(\widetilde{\mathcal A}(p)-\widetilde z)$。准周期因子从不为零，所以是否恒零以及各点的零阶不依赖这些选择。记
+$$
+U=\{z\in J(X):s_z\not\equiv0\}.
+$$
+在某个点的非零取值能保持于参数的小邻域，故 $U$ 是开集。取任意 $\theta(-\widetilde z)\ne0$ 的参数即可在 $p_0$ 处看到 $s_z\ne0$，所以 $U$ 非空。
+
+**命题 54.1（拉回的零点总数与 Abel–Jacobi 和）。** 对每个 $z\in U$，记 $D_z$ 为 $s_z$ 的零除子，则 $\deg D_z=g$。存在与参数 $z$ 无关的 $\kappa\in J(X)$，使得
+$$
+\mathcal A(D_z)=z-\kappa\qquad(z\in U).
+\tag{54.10}
+$$
+这里把 $\kappa$ 称为 **Riemann 常数**，并以（54.10）固定它的符号。
+
+**证明。** 非零截面的零阶和等于拉回 Chern 形式的积分。可直接在去掉各零点小圆盘的剩余区域上用截面作标架。令 $d^c=(i/4\pi)(\bar\partial-\partial)$，Chern 形式在这个标架中就是 $-dd^c\log\|s_z\|^2$。Stokes 公式把积分变成沿小圆的正向积分。零阶 $m$ 的局部坐标 $\zeta$ 中，$\log\|s_z\|^2=m\log|\zeta|^2$ 加一光滑函数，小圆积分的极限为 $m$。
+
+由（54.5）及 $d\mathcal A=(\omega_1,\ldots,\omega_g)^{\mathsf T}$，再用[第八章的双线性关系](08_riemann_bilinear_relations_and_real_periods.md)，得到
+$$
+\begin{aligned}
+\int_X\omega_j\wedge\overline{\omega_k}
+ &=\overline{\Omega}_{jk}-\Omega_{kj}=-2iY_{jk},\\
+\deg D_z
+ &=\int_X\iota_z^*\omega_L
+ =\frac i2\sum_{j,k}(Y^{-1})_{jk}(-2iY_{jk})
+ =\operatorname{tr}(Y^{-1}Y)=g .
+\end{aligned}
+\tag{54.11}
+$$
+
+固定一个参考参数 $z_*\in U$。用相同的积分支写 $s_z/s_{z_*}$。换支时分子、分母的变换因子之商只依赖周期间隔和两个参数，与 $p$ 无关，故
+$$
+\eta=d\log(s_z/s_{z_*})
+$$
+是曲面上的亚纯微分。在各零点处，它有至多简单极点，留数是 $D_z-D_{z_*}$ 的系数。沿 $a_j$ 绕行，按（54.3）局部商乘 $1$。沿 $b_j$ 绕行，局部商乘 $\exp(2\pi i(\widetilde z-\widetilde z_*)_j)$。对避开这些零点的环路积分，取两组整向量 $u,v\in\mathbb Z^g$，便有
+$$
+\frac1{2\pi i}\left(\int_{a_j}\eta\right)_j=u,\qquad
+\frac1{2\pi i}\left(\int_{b_j}\eta\right)_j=\widetilde z-\widetilde z_*+v.
+$$
+从 $\eta$ 减去 $2\pi i\sum_j u_j\omega_j$ 使 $a$ 周期为零。所得 $b$ 周期向量除以 $2\pi i$，再对周期格取模，就是 $z-z_*$。命题 20.1 说明这正是 $\mathcal A(D_z-D_{z_*})$。取 $\kappa=z_*-\mathcal A(D_{z_*})$ 得到（54.10），也说明结果与参考参数无关。
+
+## 54.7 Theta 的零点对应次数 g−1 的有效除子
+
+把各点的 Abel–Jacobi 像相加，得到
+$$
+W_{g-1}=\{\mathcal A(E): E\ge0,\ \deg E=g-1\}\subseteq J(X).
+$$
+当 $g=1$，唯一的次数零有效除子是 $0$，故 $W_0=\{0\}$。一般地 $W_{g-1}$ 是紧空间 $X^{g-1}$ 的连续像，因而闭。
+
+**定理 54.2（Riemann 消失定理）。** 在命题 54.1 的符号约定下，
+$$
+\operatorname{Supp}(\Theta)=W_{g-1}+\kappa.
+\tag{54.12}
+$$
+而且 Jacobian 上的这个 Theta 零除子不可约且约化。
+
+**证明。** 由（54.1）重排 $n\mapsto-n$ 得 $\theta(-z)=\theta(z)$。如果 $z\in\operatorname{Supp}(\Theta)\cap U$，则 $s_z(p_0)=0$，所以 $D_z-p_0$ 是次数 $g-1$ 的有效除子。由（54.10），
+$$
+z=\mathcal A(D_z-p_0)+\kappa\in W_{g-1}+\kappa .
+$$
+为了把这个结论延伸到 $s_z\equiv0$ 的参数，要知道 $U$ 在 $\Theta$ 的每个不可约分支上稠密。这里使用复解析超曲面的不可约分解及恒等原理。分支局部有限，紧致性使全局只有有限个分支。在一个不可约分支的相对开集上消失的全纯截面，在该分支上处处消失。[Lebl，《Tasty Bits of Several Complex Variables》，§6.7](https://math.libretexts.org/Bookshelves/Analysis/Tasty_Bits_of_Several_Complex_Variables_%28Lebl%29/06%3A_Complex_Analytic_Varieties/6.07%3A_Irreducibility_Local_Parametrization_and_Puiseux_Theorem)
+
+若不可约分支 $C$ 上有一块相对开集由恒零参数组成，则对每个 $p\in X$，$\theta(z-\mathcal A(p))$ 在这块开集上为零，因而在所有 $z\in C$ 上为零。于是每个 $C-\mathcal A(p)$ 都是 $\operatorname{Supp}(\Theta)$ 的一个分支，因为它不可约且与超曲面同维。这些平移随 $p$ 连续变化而只取有限个不同的紧集。具体地，以环面上的平移不变距离量度，两份平移的 Hausdorff 距离不超过平移量之差的距离。因此 $X$ 连通迫使分支恒定，在 $p=p_0$ 处是 $C$ 自身。由[定理 21.2](21_jacobi_inversion_and_fibers_of_divisors.md)，任意环面点是 $g$ 个 $\mathcal A(p)$ 之和，故 $C$ 将在所有平移下不变，这与 $C$ 是真超曲面矛盾。于是 $U$ 在每个分支都稠密。由 $W_{g-1}+\kappa$ 的闭性，得到整个 $\operatorname{Supp}(\Theta)$ 的包含。
+
+再证反向包含。先取一个次数 $g-1$ 的有效除子 $E$，满足 $E$ 不含 $p_0$ 且 $\ell(E+p_0)=1$。这样的 $E$ 在有序点组成的 $X^{g-1}$ 中构成稠密集，理由如下。$\ell(p_0)=1$，因为单个简单极点给出的非常数函数次数为一，会把 $X$ 双全纯地映到球面，与 $g\ge1$ 矛盾。由[定理 11.2](11_riemann_roch_by_residue_duality.md)，恰有 $g-1$ 维全纯微分在 $p_0$ 消失。依次在不同于 $p_0$ 和已选点的位置加上独立的消失条件，每次取一个当前剩余的非零微分不消失的点，就得到使 $\ell(K_X-E-p_0)=0$ 的 $g-1$ 个点。这里 $K_X$ 是典范除子。由 Riemann–Roch，$\ell(E+p_0)=1$。相应的微分取值行列式有一处非零，所以它的非零处在连通的 $X^{g-1}$ 中开且稠密。排除与 $p_0$ 重合和点彼此重合的位置仍保留稠密性。$g=1$ 时使用空除子，条件由 $\ell(p_0)=1$ 立即成立。
+
+对上述 $E$ 取 $z=\mathcal A(E)+\kappa$。若 $s_z\equiv0$，当然有 $s_z(p_0)=0$。若 $s_z\not\equiv0$，则由（54.10），$\mathcal A(D_z)=\mathcal A(E+p_0)$。两者次数都是 $g$，Abel 定理给出线性等价。由 $\ell(E+p_0)=1$，同一线性系中唯一的有效除子是 $E+p_0$，所以 $D_z=E+p_0$。仍有 $s_z(p_0)=0$，即 $z\in\operatorname{Supp}(\Theta)$。由上述稠密性和闭性，得出全部 $W_{g-1}+\kappa$ 都包含在 $\operatorname{Supp}(\Theta)$ 中。
+
+最后，由（54.12），连通复流形 $X^{g-1}$ 通过全纯映射 $(p_1,\ldots,p_{g-1})\mapsto\sum_i\mathcal A(p_i)+\kappa$ 映满 $\operatorname{Supp}(\Theta)$。若像有多个分支，各分支的原像便是有限个真闭解析子集，不能覆盖连通复流形。因此像不可约。因为 $U$ 在像中稠密，$U$ 的原像是非空开集，故和满足上段条件的稠密集相交。取交集中的 $E$，则 $p_0$ 在 $D_z=E+p_0$ 中恰出现一次。$\theta$ 沿局部曲线 $\iota_z$ 在 $p_0$ 有简单零点，故它在 $\iota_z(p_0)=-z$ 的一阶微分非零。这给出不可约零除子上的一个单重光滑点，因而它的分支重数为一，零除子约化。
+
+若把基点改为 $q_0$ 并记 $a=\mathcal A_{p_0}(q_0)$，新的点映射为 $\mathcal A_{q_0}(p)=\mathcal A_{p_0}(p)-a$。新基点对应的参数 $z$ 给出原来参数 $z+a$ 的零除子 $D$，且 $\mathcal A_{q_0}(D)=\mathcal A_{p_0}(D)-ga$。由（54.10），$\kappa_{q_0}=\kappa_{p_0}+(g-1)a$，恰好补偿 $W_{g-1}$ 的平移。另一种常用记法写 $W_{g-1}-\mathcal K$，对应此处 $\mathcal K=-\kappa$。[Grava，《Riemann Surfaces》，§5.3，定理 5.17](https://people.sissa.it/~grava/Chapt1_5_2018.pdf#page=109)
+
+## 54.8 何时拉回截面在整条曲面上恒零
+
+**推论 54.3。** 给 $z\in J(X)$，取满足 $\mathcal A(D)=z-\kappa$ 的次数 $g$ 有效除子 $D$，这样的 $D$ 由 Jacobi 反演保证存在。则 $s_z\equiv0$ 当且仅当 $\ell(D)\ge2$。若 $\ell(D)=1$，则 $s_z$ 的零除子就是 $D$。
+
+**证明。** 对任一点 $p$，由 Theta 的偶性和（54.12），$s_z(p)=0$ 等价于 $z-\mathcal A(p)=\mathcal A(E)+\kappa$ 对某个次数 $g-1$ 的有效除子 $E$ 成立。结合 $\mathcal A(D)=z-\kappa$ 和 Abel 定理，这又等价于存在一个形如 $E+p$ 的除子与 $D$ 线性等价。
+
+如果 $\ell(D)\ge2$，在 $p$ 取线丛 $\mathcal O_X(D)$ 的截面值至多给一个线性条件，所以有非零截面在 $p$ 消失。这使 $E+p$ 对每个 $p$ 都存在，故 $s_z\equiv0$。如果 $\ell(D)=1$，则 $D$ 是类中唯一的有效除子，只有在 $p$ 属于 $D$ 的支撑时才有 $s_z(p)=0$。于是 $s_z\not\equiv0$，而（54.10）和 Abel 定理给出 $D_z\sim D$，所以 $D_z=D$，包括各个零阶。
 
 ## 习题
 
@@ -161,6 +245,24 @@ $$
 <div data-mb-exercise="ch54-ex05">
 
 **练习 54.5。** 对 $g=2$，用 (54.6) 直接计算 $\omega_L^2$ 的积分，并验证格上的交替型矩阵行列式。
+
+</div>
+
+<div data-mb-exercise="ch54-ex06">
+
+**练习 54.6。** 取 $X=\mathbb C/(\mathbb Z+\tau\mathbb Z)$、$p_0=0$、归一微分 $dw$，记 $\delta=[(1+\tau)/2]$。直接求每个 $s_z$ 的零除子及其 Abel–Jacobi 和，从而核对（54.10）和（54.12）中 $\kappa$ 的取值。
+
+</div>
+
+<div data-mb-exercise="ch54-ex07">
+
+**练习 54.7。** 若 $X$ 的亏格为 $2$，用 Abel 定理和 Riemann–Roch 证明 $\mathcal A:X\to J(X)$ 是嵌入，并由定理 54.2 识别 Theta 的零除子。若 $x:X\to\mathbb P^1$ 是二重覆盖，且 $p_0$ 所在的纤维由两个不同点组成，求一个使 $s_z\equiv0$ 的 $z$。
+
+</div>
+
+<div data-mb-exercise="ch54-ex08">
+
+**练习 54.8。** 取 $\Omega=\operatorname{diag}(\tau_1,\tau_2)$，$\operatorname{Im}\tau_i>0$。由级数分解计算 $\Theta$ 的两个分支，并在其交点写出局部方程的最低次非零项。由此判断零除子是否约化，以及 $\Omega$ 能否是亏格 $2$ 曲面的归一周期矩阵。
 
 </div>
 
