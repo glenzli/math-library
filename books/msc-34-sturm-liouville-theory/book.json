@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-sturm-liouville-theory",
+  "title": "Sturm–Liouville 理论",
+  "description": "正规分离边值问题的 Green 恒等式、Prüfer 相位、实特征值与节点计数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "regular-problems-and-green-identity",
+      "file": "01_regular_problems_and_green_identity.md"
+    },
+    {
+      "id": "pruefer-phase-and-oscillation",
+      "file": "02_pruefer_phase_and_oscillation.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
