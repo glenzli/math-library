@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-groundwater-flow",
+  "title": "地下水流动的数学",
+  "description": "从饱和介质的 Darcy 定律和局部守恒，推导分层稳态边值、承压储水扩散与环域径向流动。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hydraulic-head-and-darcy-flow",
+      "file": "01_hydraulic_head_and_darcy_flow.md",
+      "title": "第一章　水头、Darcy 通量与饱和守恒"
+    },
+    {
+      "id": "layered-aquifers-and-steady-boundaries",
+      "file": "02_layered_aquifers_and_steady_boundaries.md",
+      "title": "第二章　层状含水层的稳态边值问题"
+    },
+    {
+      "id": "confined-storage-transients-and-radial-flow",
+      "file": "03_confined_storage_transients_and_radial_flow.md",
+      "title": "第三章　承压储水、瞬态扩散与径向水头"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

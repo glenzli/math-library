@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-85-stellar-structure",
+  "title": "恒星结构的数学",
+  "description": "从牛顿球对称静力平衡出发，推导多方星体、Lane–Emden 方程、维里恒等式与同形缩放的能量判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "spherical-mass-and-hydrostatic-equilibrium",
+      "file": "01_spherical_mass_and_hydrostatic_equilibrium.md",
+      "title": "第一章　星体内部每一层如何承受上方的重量"
+    },
+    {
+      "id": "polytropes-and-lane-emden",
+      "file": "02_polytropes_and_lane_emden.md",
+      "title": "第二章　给压力一条幂律，星体的形状如何出现"
+    },
+    {
+      "id": "virial-identity-and-homologous-variations",
+      "file": "03_virial_identity_and_homologous_variations.md",
+      "title": "第三章　压缩整颗星时，能量往哪边变"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

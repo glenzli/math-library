@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-mathematical-fracture-mechanics",
+  "title": "反平面断裂力学的数学",
+  "description": "从一条直裂纹的调和位移，推到路径积分、再平衡后的能量释放率与准静态裂纹判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "antiplane-crack-tip-fields", "file": "01_antiplane_crack_tip_fields.md", "title": "第一章　切开一条缝之后，位移在尖端怎样变化"},
+    {"id": "path-independent-crack-integral", "file": "02_path_independent_crack_integral.md", "title": "第二章　沿不同的线量，为什么得到同一能量通量"},
+    {"id": "shape-variation-and-energy-release", "file": "03_shape_variation_and_energy_release.md", "title": "第三章　裂纹向前移一点，重新平衡后少了多少能量"},
+    {"id": "griffith-criterion-and-load-control", "file": "04_griffith_criterion_and_load_control.md", "title": "第四章　能量相等时，裂纹会不会接着走"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

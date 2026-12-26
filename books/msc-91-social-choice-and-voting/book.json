@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-social-choice-and-voting",
+  "title": "社会选择与投票的数学",
+  "description": "从排序选票出发，学习位置计分、多数锦标赛与跨议程的选择一致性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "positional-scoring",
+      "file": "01_positional_scoring.md",
+      "title": "第一章　从一张排序选票到一张总分表"
+    },
+    {
+      "id": "majority-tournaments",
+      "file": "02_majority_tournaments.md",
+      "title": "第二章　多数关系成环时，有哪些候选项可以先排除"
+    },
+    {
+      "id": "agenda-and-path-independence",
+      "file": "03_agenda_and_path_independence.md",
+      "title": "第三章　先分组再选，结果会变吗"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
