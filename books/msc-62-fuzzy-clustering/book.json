@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-fuzzy-clustering",
+  "title": "模糊聚类",
+  "description": "用严格凸分配、幂权重中心和改进量分析平方距离的模糊 c-means。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "memberships-and-weighted-centers",
+      "file": "01_memberships_and_weighted_centers.md",
+      "title": "第一章　一个样本怎样分给几个簇"
+    },
+    {
+      "id": "alternating-descent-and-cluster-points",
+      "file": "02_alternating_descent_and_cluster_points.md",
+      "title": "第二章　交替下降能保证什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

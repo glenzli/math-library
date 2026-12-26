@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-regression-influence-diagnostics",
+  "title": "线性回归的影响诊断",
+  "description": "固定设计的最小二乘删点、Cook 距离、正态学生化残差与固定行检验。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "case-deletion-and-cook-distance",
+      "file": "01_case_deletion_and_cook_distance.md",
+      "title": "第一章　删掉一条记录，拟合会移动多少"
+    },
+    {
+      "id": "studentized-residuals-and-fixed-row-tests",
+      "file": "02_studentized_residuals_and_fixed_row_tests.md",
+      "title": "第二章　怎样用删点后的尺度衡量残差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

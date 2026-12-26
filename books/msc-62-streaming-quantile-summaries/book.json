@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-streaming-quantile-summaries",
+  "title": "流式分位数摘要",
+  "description": "加权经验秩、按值分桶的确定性误差、并行合并预算及二进层再压缩。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "weighted-empirical-ranks-and-bucketing",
+      "file": "01_weighted_empirical_ranks_and_bucketing.md",
+      "title": "第一章　移动一桶质量会改变哪些秩"
+    },
+    {
+      "id": "budgeted-merging-and-binary-levels",
+      "file": "02_budgeted_merging_and_binary_levels.md",
+      "title": "第二章　合并与再压缩时怎样支付秩误差"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-simultaneous-comparisons",
+  "title": "高斯均值的同时比较",
+  "description": "用学生化极差和加权投影证明成对差值与所有线性对比的精确同时区间。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "studentized-range-and-pairwise-intervals", "file": "01_studentized_range_and_pairwise_intervals.md"},
+    {"id": "scheffe-envelope-and-weighted-contrasts", "file": "02_scheffe_envelope_and_weighted_contrasts.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
