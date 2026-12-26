@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-strict-lf-test-function-spaces",
+  "title": "测试函数空间的严格 LF 拓扑",
+  "description": "从固定支撑的 Fréchet 空间构造严格归纳极限，证明测试函数的共同支撑、有界性与分布连续性判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "inductive-limit-and-uniform-support",
+      "file": "01_inductive_limit_and_uniform_support.md",
+      "title": "第一章　测试函数的支撑为什么不能随序列逃走"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
