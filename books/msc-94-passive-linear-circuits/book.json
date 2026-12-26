@@ -15,6 +15,8 @@
     { "id": "rlc-damping-and-port-passivity", "file": "03_rlc_damping_and_port_passivity.md", "title": "第三章　电感与电容交换的能量怎样从端口计算" },
     { "id": "reciprocity-and-resistive-multiports", "file": "04_reciprocity_and_resistive_multiports.md", "title": "第四章　在一个端口注流，另一个端口怎样读电压" },
     { "id": "rc-driving-point-impedance-and-residues", "file": "05_rc_driving_point_impedance_and_residues.md", "title": "第五章　端口从哪些 RC 模态读到留数" },
+    { "id": "foster-realization-for-rc-impedance", "file": "06_foster_realization_for_rc_impedance.md", "title": "第六章　怎样用电阻与电容实现给定的阻抗" },
+    { "id": "cauer-rc-ladder-extraction", "file": "07_cauer_rc_ladder_extraction.md", "title": "第七章　从阻抗的高频项逐段取出梯形网络" },
     { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
   ]
 }

@@ -238,3 +238,79 @@ $$
 **解 5.5。** $C=(2\,\mathrm s)G$，所以 $H=(2\,\mathrm s)I_2$。以 $\xi=s(1\,\mathrm s)$ 记频率数值，$Z(s)=\operatorname{diag}(1,1/4)\Omega/(1+2\xi)$。两条模态共享同一个分母，分子相加便得到一个简单极点 $s=-1/(2\,\mathrm s)$。留数矩阵为 $\operatorname{diag}(1/2,1/8)\,\Omega/\mathrm s$，两个对角元都非零，所以秩为 $2$。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="plc-06-ex01-answer" data-mb-for="plc-06-ex01">
+
+**解 6.1。** 串联项为 $1\,\Omega$。两段分别取 $C_1=1/6\,\mathrm F,\ R_1=6/3=2\,\Omega$ 与 $C_2=1/2\,\mathrm F,\ R_2=2/4=1/2\,\Omega$。直流阻抗为 $(1+2+1/2)\,\Omega=7/2\,\Omega$。当 $\xi=1$，阻抗是 $(1+6/4+2/5)\,\Omega=29/10\,\Omega$。
+
+</div>
+
+<div data-mb-solution="plc-06-ex02-answer" data-mb-for="plc-06-ex02">
+
+**解 6.2。** 极点的频率数值是 $-3,-1$，常量项为零。命题 6.3 给出一个且仅一个零点，位于 $(-3,-1)$。同分母后分子为 $2\xi+4$，所以零点为 $\xi=-2$；两个极点处都没有发生约分。直流阻抗为 $(1+1/3)\,\Omega=4/3\,\Omega$。
+
+</div>
+
+<div data-mb-solution="plc-06-ex03-answer" data-mb-for="plc-06-ex03">
+
+**解 6.3。** 两段的参数依次为 $R_1=2/5\,\Omega,\ C_1=1/2\,\mathrm F$ 与 $R_2=3/5\,\Omega,\ C_2=1/3\,\mathrm F$。相加后的项是 $5\,\Omega/(\xi+5)$，用一段 $R=5/5\,\Omega=1\,\Omega,\ C=1/5\,\mathrm F$ 即可。由于两个端口函数完全相等，端口函数只有一个非零留数，其值是两段留数之和，无法还原这两个加数分别是多少。
+
+</div>
+
+<div data-mb-solution="plc-06-ex04-answer" data-mb-for="plc-06-ex04">
+
+**解 6.4。** 在指定半平面，$\operatorname{Re}(1+\xi)\ge1$。另一方面，$|1/(1+\xi)^2|\le1$，所以 $\operatorname{Re}(1+1/(1+\xi)^2)\ge0$。但 $Z_1$ 随正实频率无界增长，而定理 6.1 的每个分式趋于零，极限必为有限的 $D$。$Z_2$ 的高频极限虽有限，却在 $\xi=-1$ 有二阶极点，与定理中的简单极点条件不符。
+
+</div>
+
+<div data-mb-solution="plc-06-ex05-answer" data-mb-for="plc-06-ex05">
+
+**解 6.5。** 记 $\vartheta=t/(1\,\mathrm s)$。第一个支段满足 $i=v_1/R_1+C_1\dot v_1$，从零电压起解得 $v_1=2(1-e^{-2\vartheta})\,\mathrm V$。第二段同理解得 $v_2=(1-e^{-\vartheta})\,\mathrm V$。串联电阻的压降恒为 $1\,\mathrm V$，故端口电压是 $(4-2e^{-2\vartheta}-e^{-\vartheta})\,\mathrm V$。刚施加电流时，两个电容电压仍为零，端口电压为 $1\,\mathrm V$。长时间后各段接近其电阻的直流压降，端口电压趋于 $4\,\mathrm V$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="plc-07-ex01-answer" data-mb-for="plc-07-ex01">
+
+**解 7.1。** 串联电阻是 $2\,\Omega$。余下阻抗的倒数在 SI 数值式中为 $(\xi+4)/3=\xi/3+4/3$，所以接地电容为 $1/3\,\mathrm F$，末端电阻为 $3/4\,\Omega$。把电容导纳 $\xi/3$ 和电阻导纳 $4/3$ 相加，取倒数为 $3/(\xi+4)$，再串联 $2\,\Omega$ 就还原了给定阻抗。
+
+</div>
+
+<div data-mb-solution="plc-07-ex02-answer" data-mb-for="plc-07-ex02">
+
+**解 7.2。** 串联的常量项为零。在 SI 数值式中，第一次取倒数得到
+
+$$
+\frac{(\xi+2)(\xi+6)}{2\xi+8}=\frac{\xi}{2}+2-\frac2{\xi+4}.
+$$
+
+所以第一级电容为 $1/2\,\mathrm F$。余下阻抗的数值为 $(\xi+4)/(2\xi+6)=1/2+(1/2)/(\xi+3)$。第二级串联电阻是 $1/2\,\Omega$。剩余分式取倒数为 $2\xi+6$，给出电容 $2\,\mathrm F$ 和末端电阻 $1/6\,\Omega$。两只电阻之和为 $2/3\,\Omega$，原函数在零频所给的 $1/2+1/6$ 同样为 $2/3$。
+
+</div>
+
+<div data-mb-solution="plc-07-ex03-answer" data-mb-for="plc-07-ex03">
+
+**解 7.3。** 并联部分的导纳数值是 $2\xi+1/3$。取倒数并加上串联电阻，得到
+
+$$
+Z(s)=\left(1+\frac{1/2}{\xi+1/6}\right)\Omega.
+$$
+
+常量项给 $1\,\Omega$。余下的倒数又是 $2\xi+1/3$，系数给出 $2\,\mathrm F$，截距给出的末端电导为 $1/3\,\mathrm S$，即 $3\,\Omega$。
+
+</div>
+
+<div data-mb-solution="plc-07-ex04-answer" data-mb-for="plc-07-ex04">
+
+**解 7.4。** $Z(s)$ 的高频极限是 $2\,\Omega$，所以 $1/Z(s)$ 有界，高频一次项的系数为零。删去这项串联阻抗后，剩余部分的倒数为 $(\xi+1)\,\mathrm S$，一次项对应 $1\,\mathrm F$。前面串联的电阻限制了端口总导纳，接地电容的导纳须从真正跨在它两端的阻抗读取。
+
+</div>
+
+<div data-mb-solution="plc-07-ex05-answer" data-mb-for="plc-07-ex05">
+
+**解 7.5。** 在 $Z(s)=D+(sC_*+1/Z_1(s))^{-1}$ 中令 $s=0$。因为 $Z_1(0)$ 有限且严格为正，立即得 $Z(0)=D+Z_1(0)$。直流下接地电容无支路电流，电流经串联电阻继续走入下一段。两级网络的直流阻抗因此为 $(1+3+4)\,\Omega=8\,\Omega$。在高频时，一级并联部分的导纳以 $sC_*$ 增长，其阻抗趋于零，所以高频极限为最前的 $1\,\Omega$。
+
+</div>
