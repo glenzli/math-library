@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-80-enthalpy-discretization-for-phase-change",
+  "title": "相变传热的焓离散",
+  "description": "用焓同时记录显热与潜热，推导保守的显式和隐式有限体积更新。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"enthalpy-and-phase-fronts","file":"01_enthalpy_and_phase_fronts.md","title":"第一章　温度不变时，进入的热量去了哪里"},
+    {"id":"explicit-conservative-update","file":"02_explicit_conservative_update.md","title":"第二章　逐格传热怎样保持全区间的焓"},
+    {"id":"implicit-monotone-update","file":"03_implicit_monotone_update.md","title":"第三章　隐式步怎样在熔点反求出焓"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

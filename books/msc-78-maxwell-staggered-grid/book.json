@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-78-maxwell-staggered-grid",
+  "title": "Maxwell 交错差分的数学",
+  "description": "从周期 Yee 网格的两次显式更新，推导离散能量、色散和电荷约束的保持。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"staggered-energy","file":"01_staggered_energy.md","title":"第一章　电场和磁场各走半步，能量怎样保持"},
+    {"id":"fourier-dispersion-and-cfl","file":"02_fourier_dispersion_and_cfl.md","title":"第二章　同一条波在网格上为何换了速度"},
+    {"id":"discrete-gauss-constraint","file":"03_discrete_gauss_constraint.md","title":"第三章　怎样在差分之后仍然保持 Gauss 约束"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-geomagnetic-potential-fields",
+  "title": "球壳地磁势的数学",
+  "description": "从无源球壳、零总磁通和偶极场推导球谐内外源分离、径向延拓与确定性谱截断误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "source-free-shell-flux-and-dipole",
+      "file": "01_source_free_shell_flux_and_dipole.md",
+      "title": "第一章　无源球壳、总磁通与偶极场"
+    },
+    {
+      "id": "spherical-harmonics-and-source-separation",
+      "file": "02_spherical_harmonics_and_source_separation.md",
+      "title": "第二章　球谐分离与两个径向分支"
+    },
+    {
+      "id": "upward-downward-continuation-and-truncation",
+      "file": "03_upward_downward_continuation_and_truncation.md",
+      "title": "第三章　球面上延、下延与谱截断"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

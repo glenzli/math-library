@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-actuarial-risk-processes",
+  "title": "精算风险过程的数学",
+  "description": "用合成赔付模型推导复合泊松余额、有限时 Lundberg 界和折现首过时间变换。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "compound-claims-and-reserve",
+      "file": "01_compound_claims_and_reserve.md",
+      "title": "第一章　赔付次数和单次金额怎样共同改变余额"
+    },
+    {
+      "id": "finite-horizon-lundberg-bound",
+      "file": "02_finite_horizon_lundberg_bound.md",
+      "title": "第二章　有限期限内，怎样界定余额跌破零的概率"
+    },
+    {
+      "id": "exponential-overshoot-and-discounted-ruin",
+      "file": "03_exponential_overshoot_and_discounted_ruin.md",
+      "title": "第三章　赔付具有记忆无关性时，怎样读出破产时刻"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

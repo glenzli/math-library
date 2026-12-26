@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-85-statistical-astronomy-selection",
+  "title": "统计天文学的选择效应",
+  "description": "用合成天体巡天推导通量截断、Malmquist 偏移、Poisson 目录与逆可见体积估计。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "flux-limits-visible-volume-and-counts",
+      "file": "01_flux_limits_visible_volume_and_counts.md",
+      "title": "第一章　通量阈值降一半，为什么不会只多看见一半天体"
+    },
+    {
+      "id": "malmquist-shift-and-magnitude-distributions",
+      "file": "02_malmquist_shift_and_magnitude_distributions.md",
+      "title": "第二章　同一总体的星等均值，为什么在目录中偏亮"
+    },
+    {
+      "id": "poisson-catalogs-and-inverse-visible-volume",
+      "file": "03_poisson_catalogs_and_inverse_visible_volume.md",
+      "title": "第三章　怎样用有限目录估计空间数密度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

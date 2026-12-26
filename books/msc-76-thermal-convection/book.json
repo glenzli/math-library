@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-thermal-convection",
+  "title": "热浮力对流的数学",
+  "description": "从传导态、热浮力做功和自由滑移边界出发，推导失稳阈值与非线性能量判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"conduction-and-buoyancy","file":"01_conduction_and_buoyancy.md","title":"第一章　受热的流体层什么时候可以保持不动"},
+    {"id":"free-slip-normal-modes","file":"02_free_slip_normal_modes.md","title":"第二章　哪一种扰动会让传导态出现对流卷"},
+    {"id":"critical-rayleigh-and-energy","file":"03_critical_rayleigh_and_energy.md","title":"第三章　最先出现的波长和能量阈值怎样求"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}
