@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-matrix-orders-over-discrete-valuation-rings",
+  "title": "离散赋值环上的矩阵整阶",
+  "description": "用格的自同态环分类分裂矩阵代数的极大整阶，并在二阶情形计算 Eichler 交及全部极大上整阶。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "lattices-and-maximal-orders",
+      "file": "01_lattices_and_maximal_matrix_orders.md",
+      "title": "第一章　用保持格的矩阵构造极大整阶"
+    },
+    {
+      "id": "eichler-intersections",
+      "file": "02_eichler_intersections_and_stable_lattices.md",
+      "title": "第二章　用两个格的相对位置计算整阶交"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
