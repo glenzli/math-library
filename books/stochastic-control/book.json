@@ -219,6 +219,16 @@
       "title": "第四十一章　看到当前模式后，怎样求能稳定的反馈"
     },
     {
+      "id": "finite-horizon-markov-jump-lq",
+      "file": "42_finite_horizon_markov_jump_lq.md",
+      "title": "第四十二章　当前模式已知，怎样倒推有限期最优反馈"
+    },
+    {
+      "id": "markov-jump-lq-disturbance-costs",
+      "file": "43_markov_jump_lq_disturbance_costs.md",
+      "title": "第四十三章　沿跳变边注入的噪声，怎样进入最优代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

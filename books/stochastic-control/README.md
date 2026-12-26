@@ -92,3 +92,11 @@
 [第四十一章　看到当前模式后，怎样求能稳定的反馈](41_observed_mode_feedback_and_coupled_lmis.md)
 
 到达模式作用的无扰动投影模型见[《多重网格方法》第三十一章](https://github.com/glenzli/math-library/blob/34c981199c5e2b1d61c77145bc79075a89a2524a/books/multigrid-methods/31_markov_projection_schedules_and_conditional_covariance_rates.md)。本段使用出发模式矩阵以及给定跳变边的噪声二阶矩。
+
+## 跳变系统的有限期二次最优控制
+
+若当前模式可见，可以从各到达模式的终端矩阵出发，逐步求出模式相关的最优反馈。加性扰动满足边条件矩约束时，沿同一次倒推还可以算出最优代价中的噪声项。
+
+[第四十二章　当前模式已知，怎样倒推有限期最优反馈](42_finite_horizon_markov_jump_lq.md)
+
+[第四十三章　沿跳变边注入的噪声，怎样进入最优代价](43_markov_jump_lq_disturbance_costs.md)

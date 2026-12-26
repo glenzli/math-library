@@ -154,6 +154,16 @@
       "title": "第二十八章　有界扰动下，怎样给滚动计划留出一条管束"
     },
     {
+      "id": "controlled-invariant-subspaces",
+      "file": "29_controlled_invariant_subspaces.md",
+      "title": "第二十九章　怎样用反馈把状态留在线性子空间"
+    },
+    {
+      "id": "disturbance-decoupling-and-internal-stability",
+      "file": "30_disturbance_decoupling_and_internal_stability.md",
+      "title": "第三十章　怎样让扰动始终留在输出看不见的方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

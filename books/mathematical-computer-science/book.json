@@ -229,6 +229,11 @@
       "title": "第四十三章　类型怎样保证闭程序还能继续求值"
     },
     {
+      "id": "strong-normalization-of-typed-lambda-terms",
+      "file": "44_strong_normalization_of_typed_lambda_terms.md",
+      "title": "第四十四章　有类型的布尔函数为什么每条归约路都走得完"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

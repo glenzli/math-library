@@ -1902,3 +1902,79 @@ $$
 **43.5** 沿有限步序列逐次使用定理 43.4，终点仍在空上下文中具有类型 $\mathsf B$。它没有下一步，由定理 43.5 必是值，再由命题 43.1 知只能是 $\mathsf{tt}$ 或 $\mathsf{ff}$。而 $\mathsf{if}(\mathsf{tt},\mathsf{ff},(\mathsf{tt}\,\mathsf{ff}))$ 会立即取真分支返回 $\mathsf{ff}$，正确检查器却必须检查第三项，其中应用左侧无箭头类型。故对某次运行观察到布尔结果，无法推出原项有静态类型。
 
 </div>
+
+## 第四十四章　有类型的布尔函数为什么每条归约路都走得完
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1** $I$ 有类型 $\mathsf B\to\mathsf B$。在 $G$ 的两层函数体内，上下文为 $(\mathsf B,\mathsf B\to\mathsf B)$，先用 $\underline1$ 作用于 $\underline0$ 得到布尔项，再用同一个 $\underline1$ 作用于结果。故 $G$ 有类型 $(\mathsf B\to\mathsf B)\to(\mathsf B\to\mathsf B)$，$(G\,I)$ 有类型 $\mathsf B\to\mathsf B$。
+
+按值的一步把 $I$ 代入两处，因 $I$ 闭合，提升不改变它。结果 $L=\lambda[\mathsf B].(I\,(I\,\underline0))$ 已是值。全归约也允许第一步到 $L$，随后在函数体内先对内层的 $(I\,\underline0)$ 收缩，得到 $\lambda[\mathsf B].(I\,\underline0)$，再在函数体内收缩一次，得到正规形 $\lambda[\mathsf B].\underline0$。按值求值在函数体外时，给 $L$ 传入布尔实参才会继续，轨迹为
+
+$$
+((G\,I)\,\mathsf{tt})\longrightarrow(L\,\mathsf{tt})
+\longrightarrow (I\,(I\,\mathsf{tt}))
+\longrightarrow (I\,\mathsf{tt})\longrightarrow\mathsf{tt}.
+$$
+
+后两步先动右侧是因为左侧 $I$ 已是值，而内层应用尚未成为值。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2** 在最内层，$\underline0$ 指向内层函数参数，$\underline1$ 指向外层函数参数，$\underline2$ 指向 $\Gamma$ 唯一的布尔变量。整个 $r$ 是用这一外部变量作为实参的应用，因此在 $\Gamma$ 中有类型 $\mathsf B\to\mathsf B$。
+
+先做根收缩时，内层的 0 保持原位，1 变为移位后的实参 $\operatorname{wk}(\underline0)=\underline1$，2 因去掉外层参数而也变为 1。得到 $\lambda[\mathsf B].\mathsf{if}(\underline1,\underline1,\underline0)$，其中两个 $\underline1$ 都指向 $\Gamma$ 的变量。作 $\sigma$ 时穿过一层绑定，两处都由 $\sigma^+(1)=\mathsf{ff}$ 替换。
+
+先作 $\sigma$ 时，传入的实参变成 $\mathsf{ff}$，两层函数内只有索引 2 由 $(\sigma^+)^+(2)=\mathsf{ff}$ 替换。于是收缩的应用是 $((\lambda[\mathsf B].\lambda[\mathsf B].\mathsf{if}(\mathsf{ff},\underline1,\underline0))\,\mathsf{ff})$。根收缩时原索引 1 现在被实参 $\mathsf{ff}$ 代入。两条路线到同一个闭项 $\lambda[\mathsf B].\mathsf{if}(\mathsf{ff},\mathsf{ff},\underline0)$。在函数体内选择假分支，得到 $\lambda[\mathsf B].\underline0$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3** 收缩条件根时得到 $(I\,\mathsf{ff})$，收缩第一分支时得到 $\mathsf{if}(\mathsf{tt},\mathsf{ff},(I\,\mathsf{tt}))$，收缩第二分支时得到 $\mathsf{if}(\mathsf{tt},(I\,\mathsf{ff}),\mathsf{tt})$。判断项已是常量，而且 $I$ 的体为变量，这两处都无后继。可先归约两个分支，再选支，得到长度为 3 的链
+
+$$
+s\rightsquigarrow\mathsf{if}(\mathsf{tt},\mathsf{ff},(I\,\mathsf{tt}))
+\rightsquigarrow\mathsf{if}(\mathsf{tt},\mathsf{ff},\mathsf{tt})
+\rightsquigarrow\mathsf{ff}.
+$$
+
+每个分支至多贡献一次 $\beta$ 步，外层条件至多贡献一次选支步。选支不会新造可收缩式，故不存在更长的链，$h(s)=3$。按值规则先选中第一分支，再收缩 $(I\,\mathsf{ff})$，正好两步。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4** 左式有类型 $A$ 时，读取 $\mathsf{fix}$ 的类型规则可知 $f:A\to A$。右式用 $f$ 作用于已有类型 $A$ 的 $\mathsf{fix}[A](f)$，因而仍有类型 $A$。特别地，空上下文中 $I:\mathsf B\to\mathsf B$，故 $X:\mathsf B$。全归约可作
+
+$$
+X\rightsquigarrow(I\,X)\rightsquigarrow X,
+$$
+
+第二步在根处作 $\beta$ 归约，不要求参数已是值。重复这一环得到保持布尔类型的无限链。按值规则中 $I$ 是值，扩充后的根步可沿最右一层的实参反复使用
+
+$$
+X\longrightarrow (I\,X)\longrightarrow (I\,(I\,X))
+\longrightarrow (I\,(I\,(I\,X)))\longrightarrow\cdots .
+$$
+
+每次在最内层的 $X$ 展开一次，所有外层应用均由按值的右侧上下文规则许可。这个反例利用了新增的递归构造。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5** 每个这样的闭函数项应用到任一布尔常量，结果都是空上下文的布尔良型项。推论 44.6 保证按值计算得到布尔值，命题 42.1 保证结果唯一。所以每项对应一个有序结果对，分量次序为输入 $\mathsf{tt},\mathsf{ff}$。每分量只有两个选择，至多四类。
+
+| 闭项代表 | 两个结果 |
+| --- | --- |
+| $\lambda[\mathsf B].\mathsf{tt}$ | $(\mathsf{tt},\mathsf{tt})$ |
+| $\lambda[\mathsf B].\mathsf{ff}$ | $(\mathsf{ff},\mathsf{ff})$ |
+| $\lambda[\mathsf B].\underline0$ | $(\mathsf{tt},\mathsf{ff})$ |
+| $\lambda[\mathsf B].\mathsf{if}(\underline0,\mathsf{ff},\mathsf{tt})$ | $(\mathsf{ff},\mathsf{tt})$ |
+
+每行的函数体在 $(\mathsf B)$ 中具有布尔类型，故其函数具有所需的类型。应用后先代入输入，末行再按输入选择分支，所以表中结果均达到。恒等函数 $I$ 与 $J=\lambda[\mathsf B].\mathsf{if}(\underline0,\mathsf{tt},\mathsf{ff})$ 都对应 $(\mathsf{tt},\mathsf{ff})$。两者的函数体不同。$J$ 的判断项是变量，不能选支，其他子项也无步，故 $J$ 与 $I$ 均为不同的全归约正规形。
+
+</div>

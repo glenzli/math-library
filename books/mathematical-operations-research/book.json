@@ -184,6 +184,11 @@
       "title": "第三十四章　用产出减去标价后的时间，逐步找到最佳比值"
     },
     {
+      "id": "indicator-constraints-and-binary-products",
+      "file": "35_indicator_constraints_and_binary_products.md",
+      "title": "第三十五章　设备切换状态以后，哪些界要一起变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

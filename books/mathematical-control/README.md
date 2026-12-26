@@ -66,3 +66,11 @@
 [第二十七章　滚动重算时，怎样让下一次优化仍有解](27_receding_horizon_feasibility_and_stability.md)
 
 [第二十八章　有界扰动下，怎样给滚动计划留出一条管束](28_tube_mpc_and_robust_tightening.md)
+
+## 几何控制的子空间方法
+
+调节和稳定可以先从状态的传播方向出发。受控不变子空间给出能靠同一反馈留住的状态，扰动解耦则考察哪些传播方向始终不能被输出读到。
+
+[第二十九章　怎样用反馈把状态留在线性子空间](29_controlled_invariant_subspaces.md)
+
+[第三十章　怎样让扰动始终留在输出看不见的方向](30_disturbance_decoupling_and_internal_stability.md)

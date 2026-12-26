@@ -1327,3 +1327,79 @@ $$
 **解答 28.5。** $F=1/2$，有 $FE\oplus\mathcal W=[-1,1]$。收紧状态集为 $[-1/4,1/4]$，收紧输入保持原样。零终端动作使 $z^+=z/2$，保持终端集，且 $V_f(z^+)-V_f(z)=-z^2=-\ell(z,0)$。从中心零出发，零输入给零代价并最优，故下一标称中心仍为零。加入扰动 $1/2$ 后实际状态为 $1/2$，误差在 $E$ 内。继续用中心零，下一问题仍可行；若改以实测的 $1/2$ 为中心，它已处在收紧状态集之外，下一问题在第一项约束上即不可行。
 
 </div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解答 29.1。** 因为 $Ae_1=e_2$，$V$ 对 $A$ 不变的条件失败。另一方面，$Ae_1$ 落在 $\operatorname{im}B$ 中，故 $AV\subseteq V+\operatorname{im}B$。对行反馈 $F=(f_1,f_2)$，有 $(A+BF)e_1=(1+f_1)e_2$。这向量属于 $V$ 当且仅当 $f_1=-1$。第二分量 $f_2$ 在 $V$ 上不起作用，可以任取。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解答 29.2。** 起始 $V_0=W=\operatorname{span}(e_1,e_2,e_3)$，且 $B$ 的像已在 $V_0$ 内。要使 $Ax\in V_0$，第三个系数须为零，因此 $V_1=\operatorname{span}(e_1,e_2)$。$V_1+\operatorname{im}B=V_1$，再要求 $Ax\in V_1$，则第二、第三系数均为零，所以 $V_2=\operatorname{span}(e_1)$。此时 $V_2+\operatorname{im}B=\operatorname{span}(e_1,e_2)$，故 $V_3=V_2=V_*$。取 $F=(-1,0,0,0)$，有 $(A+BF)e_1=e_2-e_2=0$，保持 $V_*$ 不变。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解答 29.3。** $V_0=W$。任一非零的 $a e_1$ 一步后到 $a e_2$，不属于 $W$，且没有输入可抵消它。因此 $V_1=0$，以后不变，$V_*=0$。若只检查时刻零，整个第一坐标轴都可行。若要求一直满足，只有原点可行。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解答 29.4。** 对 $x=(s,t,0)\in W$，$Ax=(t,0,s+t)$，而输入不改变第三坐标。因此 $V_1=\operatorname{span}\{(1,-1,0)^{\mathsf T}\}$。$V_1+\operatorname{im}B=W$，故下一轮还是 $V_1$，即 $V_*=V_1$。对基向量 $v=(1,-1,0)^{\mathsf T}$，用输入 $u=1$ 得 $Av+Bu=(-1,1,0)^{\mathsf T}=-v$。取 $F=(1,0,0)$，便满足 $Fv=1$，从而给出所需的线性延拓。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解答 29.5。** 若 $V,S$ 都受控不变，则 $A(V+S)=AV+AS\subseteq V+S+\operatorname{im}B$，因同一个输入像空间与自身相加仍是它自身。题给三维例中，$V+\operatorname{im}B$ 包含 $e_1,e_2,e_3$，因为已有 $e_2$ 并可加入 $e_2+e_3$。$S+\operatorname{im}B$ 同理等于全空间。所以两个子空间各自受控不变。交集是 $\operatorname{span}(e_1)$，而 $Ae_1=e_2$ 不属于 $\operatorname{span}(e_1,e_2+e_3)$。所以交集的受控不变条件失败。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解答 30.1。** 当 $E=e_1$，扰动像包含在 $V_*=\operatorname{span}(e_1)$ 中，用 $F=(-1,0,0)$ 可把闭环在 $V_*$ 上的作用变为零，从而解耦。当 $E=e_2$，时刻零的单位扰动给时刻一的差态 $e_2$，输出仍为零。但再过一步，$C(A+BF)e_2=CAe_2+CBFe_2=1$，因为 $CB=0$。最早在时刻二即可出现非零输出差，因此没有成功的状态反馈。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解答 30.2。** 由于 $E=e_1$，第零、第一、第二个传递向量分别是 $e_1,e_2,e_3$。乘 $C=e_3^{\mathsf T}$ 后得到 $CE=0,CAE=0,CA^2E=1$。从零状态起，在时刻零注入单位扰动，三个正时刻的输出依次为 $0,0,1$。所以只检查前两项会遗漏这次扰动传播。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解答 30.3。** 取 $F=(f_1,f_2)$，则
+
+$$
+A+BF=\begin{pmatrix}f_1&1+f_2\\0&1/2\end{pmatrix}.
+$$
+
+所以 $V=\operatorname{span}(e_1)$ 始终不变，且 $E$ 的像在 $V$ 内，故任意 $F$ 都解耦。第二坐标的方程为 $x_{k+1,2}=x_{k,2}/2$，输出 $y_k=2^{-k}x_{0,2}$。矩阵特征值为 $f_1$ 与 $1/2$，故内部 Schur 稳定恰要求 $|f_1|<1$，$f_2$ 可以任取。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解答 30.4。** $B(u_1,u_2)^{\mathsf T}=u_1e_1+u_2e_3$，所以 $U_V$ 由 $u_2=0$ 描述。原来的 $A$ 已保持 $V$，可取 $F_0=0$。在 $V$ 上用 $u_1=-2x_1$，使限制矩阵为零。以 $(x_2,x_3)$ 为商坐标，原商转移矩阵是 $\operatorname{diag}(1/2,3/2)$，商输入只有 $u_2$ 作用于第二个商坐标，所以选 $u_2=-(3/2)x_3$。组合给
+
+$$
+F=\begin{pmatrix}-2&0&0\\0&0&-3/2\end{pmatrix}.
+$$
+
+所得闭环矩阵为上三角，对角项是 $0,1/2,0$，故内部 Schur 稳定。又因 $V$ 仍不变、$E$ 的像在 $V$ 内且输出在 $V$ 上为零，故同时实现精确解耦。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解答 30.5。** 写 $F=(f_1,f_2)$。对单位扰动方向有 $C(A+BF)E=f_1$，故解耦迫使 $f_1=0$。于是在 $e_1$ 方向有 $(A+BF)e_1=3e_1$，留下特征值 $3$。若只要求内部稳定，闭环的迹与行列式分别是 $7/2+f_1+f_2$ 和 $3/2+f_1/2+3f_2$。取 $f_1=-18/5,f_2=1/10$ 使两者同为零，特征多项式为 $\lambda^2$，因此两特征值均为零，闭环 Schur 稳定。
+
+</div>
