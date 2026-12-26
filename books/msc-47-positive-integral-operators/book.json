@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-47-positive-integral-operators",
+  "title": "严格正积分算子的主特征值与谱隙",
+  "description": "由比值迭代构造严格正特征函数，用 Markov 归一化证明几何收敛和谱隙。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "positive-kernels-and-ratio-iteration",
+      "file": "01_positive_kernels_and_ratio_iteration.md",
+      "title": "第一章　反复用正核平均，怎样找到保持形状的函数"
+    },
+    {
+      "id": "markov-normalization-and-spectral-gap",
+      "file": "02_markov_normalization_and_spectral_gap.md",
+      "title": "第二章　抽去总体放大后，剩下的变化为什么会衰减"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
