@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-distribution-free-tolerance-intervals",
+  "title": "分布无关的容忍区间",
+  "description": "从次序统计量的间距推导双端总体内容、尾部约束和样本量保证。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "population-content-between-fixed-ranks",
+      "file": "01_population_content_between_fixed_ranks.md",
+      "title": "第一章　样本两端之间包含多少总体"
+    },
+    {
+      "id": "sample-size-tail-budgets-and-atoms",
+      "file": "02_sample_size_tail_budgets_and_atoms.md",
+      "title": "第二章　按尾部要求决定样本量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-chain-ladder-reserving",
+  "title": "链梯法与赔款发展三角形",
+  "description": "赔款发展三角形的加权发展因子、链梯预测和麦克模型的一步条件预测误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "development-triangle-and-chain-ladder",
+      "file": "01_development_triangle_and_chain_ladder.md",
+      "title": "第一章　从赔款发展三角形估计尚未支付的金额"
+    },
+    {
+      "id": "mack-one-step-prediction-error",
+      "file": "02_mack_one_step_prediction_error.md",
+      "title": "第二章　一步预测会出现多大的误差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

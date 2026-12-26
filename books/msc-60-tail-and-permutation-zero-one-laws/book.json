@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-tail-and-permutation-zero-one-laws",
+  "title": "尾事件与对称事件的零一律",
+  "description": "从有限窗口逼近、尾独立和置换独立窗口证明两种零一律。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "tail-sigma-fields-and-kolmogorov-law", "file": "01_tail_sigma_fields_and_kolmogorov_law.md"},
+    {"id": "permutation-invariance-and-hewitt-savage", "file": "02_permutation_invariance_and_hewitt_savage.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-probabilistic-dependence-trees",
+  "title": "概率依赖树",
+  "description": "从有限离散概率的固定树相对熵投影推导 Chow–Liu 最大互信息生成树与经验极大似然。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "fixed-tree-projection-and-support",
+      "file": "01_fixed_tree_projection_and_support.md",
+      "title": "第一章　沿着给定的树保留两两分布"
+    },
+    {
+      "id": "mutual-information-spanning-trees-and-likelihood",
+      "file": "02_mutual_information_spanning_trees_and_likelihood.md",
+      "title": "第二章　互信息怎样决定该留下哪些边"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
