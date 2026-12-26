@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-17-jordan-algebras",
+  "title": "Jordan 代数",
+  "description": "从对称乘积证明幂结合性和 Peirce 分解，再用实对称矩阵计算谱投影、标架与平方锥。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "symmetrized-products-and-jordan-identity",
+      "file": "01_symmetrized_products_and_jordan_identity.md",
+      "title": "第一章　从对称乘积到 Jordan 恒等式"
+    },
+    {
+      "id": "idempotents-and-peirce-decomposition",
+      "file": "02_idempotents_and_peirce_decomposition.md",
+      "title": "第二章　幂等元与 Peirce 分解"
+    },
+    {
+      "id": "symmetric-matrices-spectral-and-positive-cone",
+      "file": "03_symmetric_matrices_spectral_and_positive_cone.md",
+      "title": "第三章　实对称矩阵的谱、Jordan 标架与平方锥"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
