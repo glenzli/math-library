@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-krein-spaces-and-indefinite-operators",
+  "title": "Kreĭn 空间与不定度量上的算子",
+  "description": "从基本分解和最大非负收缩图，进入 J 自伴算子的共轭谱与矩阵特征值碰撞。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fundamental-decompositions-and-nonnegative-graphs",
+      "file": "01_fundamental_decompositions_and_nonnegative_graphs.md",
+      "title": "第一章　正负方向共存时，怎样选一个大的非负空间"
+    },
+    {
+      "id": "j-selfadjoint-operators-and-krein-collision",
+      "file": "02_j_selfadjoint_operators_and_krein_collision.md",
+      "title": "第二章　两个实特征值怎样碰到一起再离开实轴"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
