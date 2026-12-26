@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-35-biharmonic-boundary-problems",
+  "title": "双调和边值问题",
+  "description": "四阶方程的夹持弱解、Navier 边界分解和圆盘上正的显式双调和 Green 核。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "clamped-and-navier-boundary-conditions",
+      "file": "01_clamped_and_navier_boundary_conditions.md"
+    },
+    {
+      "id": "disk-green-function-and-positivity",
+      "file": "02_disk_green_function_and_positivity.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
