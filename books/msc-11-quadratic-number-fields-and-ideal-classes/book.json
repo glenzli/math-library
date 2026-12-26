@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-quadratic-number-fields-and-ideal-classes",
+  "title": "二次数域与理想类群",
+  "description": "从二次整基与素理想分解出发，证明理想范数乘法，并完整计算 Q(√−5) 的理想类群。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "quadratic-integers-and-integral-bases",
+      "file": "01_quadratic_integers_and_integral_bases.md",
+      "title": "第一章　在二次数域中找出所有代数整数"
+    },
+    {
+      "id": "prime-splitting-and-ideal-factorization",
+      "file": "02_prime_splitting_and_ideal_factorization.md",
+      "title": "第二章　从素数的分裂读出理想的分解"
+    },
+    {
+      "id": "ideal-norms-and-class-group",
+      "file": "03_ideal_norms_and_the_class_group_of_q_sqrt_minus_five.md",
+      "title": "第三章　用复平面面积算出一个理想类群"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
