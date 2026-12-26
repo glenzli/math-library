@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-05-latin-squares-and-orthogonal-arrays",
+  "title": "拉丁方与正交阵列",
+  "description": "用交替路补全拉丁矩形，再通过正交阵列、有限域和计数理解成组的正交拉丁方。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "latin-rectangles-and-completion",
+      "file": "01_latin_rectangles_and_completion.md",
+      "title": "第一章　怎样给拉丁矩形续上一行"
+    },
+    {
+      "id": "orthogonality-and-orthogonal-arrays",
+      "file": "02_orthogonality_and_orthogonal_arrays.md",
+      "title": "第二章　叠放的拉丁方怎样覆盖所有符号对"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
