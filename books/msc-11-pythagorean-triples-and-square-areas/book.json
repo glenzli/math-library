@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-pythagorean-triples-and-square-areas",
+  "title": "勾股三元组与平方数面积",
+  "description": "证明本原勾股三元组的参数化、Fermat 的平方面积下降及有理平方等差列的对应。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "primitive-pythagorean-triples",
+      "file": "01_primitive_pythagorean_triples.md",
+      "title": "第一章　从两段互素的半长恢复勾股三元组"
+    },
+    {
+      "id": "square-areas-and-fermat-descent",
+      "file": "02_square_areas_and_fermat_descent.md",
+      "title": "第二章　平方面积如何迫使斜边下降"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
