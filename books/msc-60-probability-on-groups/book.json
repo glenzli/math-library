@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-probability-on-groups",
+  "title": "群上的概率与随机游走",
+  "description": "从有限群上的独立增量出发，用卷积、不变概率和频率来理解轨迹的长期分布。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "finite-convolution-and-invariance", "file": "01_finite_convolution_and_invariance.md"},
+    {"id": "circle-convolution-and-weak-limits", "file": "02_circle_convolution_and_weak_limits.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-linear-models-and-estimable-contrasts",
+  "title": "线性模型与可估对比",
+  "description": "从任意秩固定设计的可估性、投影拟合和 Gauss–Markov 定理进入高斯精确推断。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fixed-design-and-estimable-contrasts",
+      "file": "01_fixed_design_and_estimable_contrasts.md",
+      "title": "第一章　系数有几种写法，哪些量仍由观测决定"
+    },
+    {
+      "id": "gaussian-projection-and-exact-inference",
+      "file": "02_gaussian_projection_and_exact_inference.md",
+      "title": "第二章　从剩余的方向读出误差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

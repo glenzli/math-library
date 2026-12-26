@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-decision-theory",
+  "title": "统计决策论",
+  "description": "从有限统计试验和风险向量出发，建立 Bayes 规则、极小极大规则和最不利先验的中文教材。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-experiments-and-bayes-rules",
+      "file": "01_finite_experiments_and_bayes_rules.md",
+      "title": "第一章　读到信号之后怎样选择行动"
+    },
+    {
+      "id": "minimax-and-least-favorable-priors",
+      "file": "02_minimax_and_least_favorable_priors.md",
+      "title": "第二章　怎样用先验给最坏风险作证"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

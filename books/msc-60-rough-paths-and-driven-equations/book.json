@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-rough-paths-and-driven-equations",
+  "title": "粗糙路径与驱动方程",
+  "description": "从路径正则性和 Young 积分出发，构造二阶提升并计算驱动方程中的面积效应。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "variation-and-young-integration",
+      "file": "01_variation_and_young_integration.md",
+      "title": "第一章　把短段积分缝成一条路径"
+    },
+    {
+      "id": "second-level-and-chen-relation",
+      "file": "02_second_level_and_chen_relation.md",
+      "title": "第二章　闭环归零以后留下的二阶增量"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
