@@ -44,7 +44,7 @@
 | 44 | — | 44A | — | — |
 | 45 | 45A, 45B, 45C, 45H, 45J, 45K, 45N, 45P | 45D, 45E, 45F, 45G, 45L, 45M, 45Q, 45R | — | — |
 | 46 | 46F, 46L, 46M, 46N, 46T | 46A, 46B, 46C, 46E, 46F, 46G, 46H, 46J, 46K, 46N, 46S, 46T | — | — |
-| 47 | 47E, 47F, 47G, 47H, 47J, 47L, 47N | 47A, 47B, 47S | — | 47C, 47D |
+| 47 | 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N | 47A, 47B, 47S | — | — |
 | 49 | 49M, 49N, 49Q, 49R, 49S | 49J, 49K, 49L, 49M, 49N | — | — |
 | 51 | 51D, 51E, 51F, 51K, 51M, 51N | 51A, 51G, 51K, 51L | — | 51B, 51C, 51H, 51J, 51P |
 | 52 | 52B, 52C | 52A, 52C | 52A | — |
@@ -58,7 +58,7 @@
 | 65 | 65C, 65H, 65J, 65K, 65M, 65N, 65P, 65R, 65T, 65Z | 65A, 65B, 65D, 65E, 65F, 65G, 65L, 65N, 65Q, 65S, 65Y | 65F | — |
 | 68 | 68M, 68N, 68R, 68U, 68V, 68W | 68P, 68Q, 68T, 68W | — | — |
 | 70 | 70E, 70M, 70Q | 70A, 70B, 70C, 70F, 70G, 70H, 70J, 70K, 70L, 70P, 70S | — | — |
-| 74 | 74K | 74A, 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74M, 74P, 74R | — | 74J, 74L, 74N, 74Q, 74S |
+| 74 | 74K, 74L, 74N, 74Q, 74S | 74A, 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74M, 74P, 74R | — | — |
 | 76 | 76D, 76L, 76M, 76N, 76P, 76Q, 76S, 76U | 76A, 76B, 76E, 76F, 76G, 76R, 76T, 76V, 76W, 76X, 76Y, 76Z | — | 76H, 76J, 76K |
 | 78 | — | 78A, 78M | — | — |
 | 80 | 80A | 80A, 80M | — | — |
@@ -68,13 +68,13 @@
 | 85 | — | 85A | — | — |
 | 86 | — | 86A | — | — |
 | 90 | 90B | 90C | 90C | — |
-| 91 | 91C | 91A, 91B, 91D, 91E, 91G | — | 91F |
+| 91 | 91C | 91A, 91B, 91D, 91E, 91F, 91G | — | — |
 | 92 | 92D | 92B, 92C, 92E, 92F | — | — |
 | 93 | 93A, 93C, 93D, 93E | 93B, 93C, 93D | — | — |
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
-| 97 | — | 97D, 97F, 97G, 97M, 97U | — | 97A, 97B, 97C, 97E, 97H, 97I, 97K, 97N, 97P |
+| 97 | — | 97B, 97D, 97F, 97G, 97H, 97I, 97M, 97N, 97U | — | 97A, 97C, 97E, 97K, 97P |
 
-全表唯一代码 534；已有入口 266，新正文章入口 293，新研究导读入口 12（可能交叉）。尚未定位入口 37。2026-12-26 18:16 根从精确已验收、已提交正文复核新增9册、11个二级码新正文入口，另独立核对14个此前漏记的已有入口，其中25个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
+全表唯一代码 534；已有入口 272，新正文章入口 299，新研究导读入口 12（可能交叉）。尚未定位入口 25。2026-12-26 18:20 根从精确已验收、已提交正文复核新增5册、6个二级码新正文入口，另独立核对6个此前漏记的已有入口，其中12个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
 
 ## 具体章证据
 
@@ -358,6 +358,8 @@
 | 46T | [第一章　从范数余项到球面的切向量](msc-58-banach-manifolds/01_frechet_calculus_and_tangents.md) | [第一章　降低输出指数，逐点线性化才有统一的余项](msc-46-superposition-operators-in-lp/01_differentiability_with_integrability_loss.md) | — |
 | 47A | — | [有界线性算子](functional-analysis/02_bounded_linear_operators.md)；[第一章　一条线性轨道怎样走进每个开集](msc-47-hypercyclic-operators/01_dense_orbits_and_topological_transitivity.md) | — |
 | 47B | — | [第一章　把圆盘重新取点，平方平均会放大多少](msc-47-hardy-composition-operators/01_hardy_space_and_bounded_composition.md)；[第一章　反复用正核平均，怎样找到保持形状的函数](msc-47-positive-integral-operators/01_positive_kernels_and_ratio_iteration.md) | — |
+| 47C | [第二章　两个实特征值怎样碰到一起再离开实轴](msc-46-krein-spaces-and-indefinite-operators/02_j_selfadjoint_operators_and_krein_collision.md) | — | — |
+| 47D | [第一章　热模态半群、紧化与吸收集](msc-37-infinite-dimensional-dissipative-dynamics/01_heat_semigroups_and_absorbing_sets.md)；[第一章　时变有界扰动怎样生成演化族](msc-34-nonautonomous-linear-evolution-equations/01_bounded_time_dependent_perturbations.md) | — | — |
 | 47E | [第一章　正规分离边值问题与 Green 恒等式](msc-34-sturm-liouville-theory/01_regular_problems_and_green_identity.md) | — | — |
 | 47F | [第十三章　椭圆方程的模态为什么排成一个序列](partial-differential-equations/13_compact_elliptic_resolvent_and_minmax.md) | — | — |
 | 47G | [第一章　反复用正核平均，怎样找到保持形状的函数](msc-47-positive-integral-operators/01_positive_kernels_and_ratio_iteration.md) | — | — |
@@ -503,10 +505,15 @@
 | 74F | — | [第一章　标量电焓与两种切线刚度](msc-74-piezoelectric-elasticity/01_electric_enthalpy_and_tangent_stiffness.md)；[第一章　应力、孔隙压力和流体储量怎样耦合](msc-74-poroelastic-consolidation/01_equations_storage_and_energy.md) | — |
 | 74G | — | [第一章　只看到杆的伸长，能知道它哪里软吗](msc-74-static-rod-inverse-problems/01_static_displacement_and_local_compliance.md) | — |
 | 74H | — | [第一章　加入材料内部黏性后，怎样定义和求解运动](msc-74-kelvin-voigt-evolution/01_damped_modal_energy_and_weak_solutions.md) | — |
+| 74J | — | [第一章　两个场耦合在一起时，怎样分出两族特征](msc-74-nonlinear-elastic-simple-waves/01_elastic_p_system_and_riemann_invariants.md) | — |
 | 74K | [Kirchhoff–Love 薄板能量与边界](mathematical-elasticity/32_kirchhoff_love_plate_energy_and_natural_boundaries.md) | — | — |
+| 74L | [第三十三章　山脊往下压，为什么有时两侧的地面反而隆起](mathematical-geophysical-models/33_floating_elastic_plate_flexure_and_load_green_function.md)；[第二章　排水如何逐渐改变压缩量](msc-74-poroelastic-consolidation/02_drained_load_and_consolidation_modes.md) | — | — |
 | 74M | — | [第一章　间隙闭合时，哪个支点会开始承载](msc-74-elastic-contact-and-friction/01_normal_gap_and_reaction.md) | — |
+| 74N | [第十二章　两种变形能不能接成一层一层](mathematical-elasticity/12_rank_one_interfaces_and_laminate_tests.md)；[第十三章　两个低能态若接不上，平均以后还能免费吗](mathematical-elasticity/13_two_well_compatibility_and_determinant_gap.md) | — | — |
 | 74P | — | [第一章　刚度矩阵奇异时，哪些载荷还能承受](msc-74-discrete-compliance-optimization/01_generalized_compliance.md) | — |
+| 74Q | [第二十一章　同一应力和同一应变，为什么给出不同的多晶弹性界](mathematics-of-crystal-symmetry/21_cubic_compliance_and_voigt_reuss_bounds.md)；[第八章　同样的振动谱带，为什么还要看振幅的相位](lattice-dynamics/08_alternating_springs_and_bulk_winding.md)；[第四章　把珠子排得更密，什么时候看起来像连续波](lattice-dynamics/04_periodic_chain_continuum_limit.md) | — | — |
 | 74R | — | [反平面裂纹尖端场](msc-74-mathematical-fracture-mechanics/01_antiplane_crack_tip_fields.md) | — |
+| 74S | [第四章　把珠子排得更密，什么时候看起来像连续波](lattice-dynamics/04_periodic_chain_continuum_limit.md)；[第二十六章　把质量搬到节点上之后，振型的频谱怎样改变](finite-element-mathematics/26_mass_lumping_and_uniform_string_spectrum.md)；[第一章　加入材料内部黏性后，怎样定义和求解运动](msc-74-kelvin-voigt-evolution/01_damped_modal_energy_and_weak_solutions.md) | — | — |
 | 76A | — | [固定矩形守恒、连续性方程与速度散度](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
 | 76B | — | [常正密度的不可压缩质量守恒先修](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
 | 76D | [第八章　截下有限个波，怎样构造真正的二维黏性流](mathematical-fluid-dynamics/08_galerkin_construction_of_periodic_viscous_flow.md) | — | — |
@@ -557,6 +564,7 @@
 | 91C | [第一章　总分相同时，答对的是哪一题](msc-62-statistical-psychometrics/01_rasch_model_and_score_conditioning.md) | — | — |
 | 91D | — | [第一章　合并单元会抹去多少差异](msc-91-mathematical-segregation/01_dissimilarity_and_aggregation.md) | — |
 | 91E | — | [第一章　命中与虚报怎样一起读](msc-91-psychophysical-discrimination/01_gaussian_discrimination_and_criterion.md)；[第一章　反复看到同一个线索，误差怎样变化](msc-91-associative-learning-dynamics/01_fixed_cue_prediction_error.md) | — |
+| 91F | — | [第一章　一个词是从左边还是右边寻找搭配](msc-91-categorial-grammar-and-scope/01_directional_word_types_and_order.md) | — |
 | 91G | — | [第一章　有限信息树、自融资与二叉节点定价](msc-91-dynamic-asset-pricing/01_filtration_self_financing_and_binary_nodes.md)；[第一章　赔付次数和单次金额怎样共同改变余额](msc-91-actuarial-risk-processes/01_compound_claims_and_reserve.md)；[第一章　每个节点能付多少，要和它收到的款一起算](msc-91-financial-network-clearing/01_proportional_clearing_fixed_points.md) | — |
 | 92B | — | [第一章　固定树上的最少形态改变](msc-92-morphological-character-parsimony/01_fitch_parsimony_on_fixed_trees.md) | — |
 | 92C | — | [第一章　双组分扩散失稳的模态判据](msc-92-diffusion-driven-patterns/01_two_component_diffusion_instability.md)；[第一章　输入怎样决定下一次放电时刻](msc-92-neuron-firing-dynamics/01_leaky_model_and_first_passage.md) | — |
@@ -572,10 +580,14 @@
 | 94B | — | [坐标投影与码距](msc-94-erasure-correcting-codes/01_coordinate_projections_and_distance.md) | — |
 | 94C | — | [第一章　给定一处电势，哪些结点电压就能确定](msc-94-passive-linear-circuits/01_kirchhoff_node_equations_and_boundary_potentials.md) | — |
 | 94D | — | [第一章　同一张程度表怎样应对不同门槛](msc-94-fuzzy-relations-and-inference/01_graded_sets_and_cuts.md) | — |
+| 97B | — | [第一章　比较两个班，究竟在估计哪一种平均改进](msc-97-classroom-pair-randomized-studies/01_paired_classroom_effects_and_estimation_targets.md) | — |
 | 97D | — | [第一章　相同的一致率可以有不同的 κ](msc-97-rater-agreement/01_binary_kappa_and_margins.md) | — |
 | 97F | — | [第一章　一份有多长：把单位和份数分清楚](msc-97-fraction-strips-and-number-lines/01_same_whole_and_common_refinement.md) | — |
 | 97G | — | [第一章　剪拼改变形状，哪些量不会改变](msc-97-grid-area-and-modeling/01_area_conservation_and_perimeter_contrast.md) | — |
+| 97H | — | [第一章　天平怎样变，等式的答案就怎样留下](msc-97-equations-and-solution-checks/01_balance_and_equivalent_linear_equations.md) | — |
+| 97I | — | [第一章　两点决定割线，一点的变化率从哪里来](msc-97-derivatives-and-measured-differences/01_secants_one_sided_limits_and_derivative.md) | — |
 | 97M | — | [第二章　斜边不能整齐数格时，如何估计花坛面积](msc-97-grid-area-and-modeling/02_polygon_grid_estimation_with_bounds.md) | — |
+| 97N | — | [第二章　步长为什么不能盲目缩小：读数误差与差商](msc-97-derivatives-and-measured-differences/02_rounding_error_and_step_size_choice.md) | — |
 | 97U | — | [第一章　一份有多长：把单位和份数分清楚](msc-97-fraction-strips-and-number-lines/01_same_whole_and_common_refinement.md) | — |
 
 ## 已细化的首轮写作单位

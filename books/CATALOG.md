@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 483 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 488 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -21,6 +21,9 @@
 - [用分数纸条理解同一个单位](msc-97-fraction-strips-and-number-lines/README.md)
 - [阿基米德《圆的度量》中的有理界](msc-01-archimedes-measurement-of-circle/README.md)
 - [数方格与估计面积](msc-97-grid-area-and-modeling/README.md)
+- [解方程时，哪些步骤能保留原来的答案](msc-97-equations-and-solution-checks/README.md)
+- [数学课堂研究中的配对班级随机试验](msc-97-classroom-pair-randomized-studies/README.md)
+- [从割线斜率到带误差的变化率](msc-97-derivatives-and-measured-differences/README.md)
 
 <a name="logic"></a>
 
@@ -537,6 +540,7 @@
 - [低速空气势流的数学](msc-76-low-speed-air-potential/README.md)
 - [一维弹性杆的静力反问题](msc-74-static-rod-inverse-problems/README.md)
 - [Kelvin–Voigt 固体的阻尼演化](msc-74-kelvin-voigt-evolution/README.md)
+- [非线性弹性方程的经典简单波](msc-74-nonlinear-elastic-simple-waves/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -574,3 +578,4 @@
 - [怎样从有限数据辨识线性系统](msc-93-linear-system-identification/README.md)
 - [形态性状的树上简约法](msc-92-morphological-character-parsimony/README.md)
 - [湖盆混合与停留时间](msc-92-lake-mixing-and-residence-time/README.md)
+- [词序、范畴语法与量词作用域](msc-91-categorial-grammar-and-scope/README.md)
