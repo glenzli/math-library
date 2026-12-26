@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-complete-triangular-holomorphic-flows",
+  "title": "三角全纯流的完备性与共振",
+  "description": "复时间全纯作用、纤维仿射性、平移与伸缩底流以及回归平移。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "completeness-and-entire-automorphisms",
+      "file": "01_complete_triangular_flows_and_entire_automorphisms.md",
+      "title": "第一章　整个复时间都能走，向量场必须长什么样"
+    },
+    {
+      "id": "normal-forms-and-resonance",
+      "file": "02_translation_scaling_normal_forms_and_resonance.md",
+      "title": "第二章　底坐标走直线或转一周，纤维留下什么"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

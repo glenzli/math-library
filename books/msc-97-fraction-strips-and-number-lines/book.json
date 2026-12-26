@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-fraction-strips-and-number-lines",
+  "title": "用分数纸条理解同一个单位",
+  "description": "面向基础分数教学的同单位纸条、数轴与方格操作、精确通分、分数加减和乘法算理。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "same-whole-and-common-refinement", "file": "01_same_whole_and_common_refinement.md", "title": "第一章　一份有多长：把单位和份数分清楚"},
+    {"id": "fraction-arithmetic-and-area-grid", "file": "02_fraction_arithmetic_and_area_grid.md", "title": "第二章　分数的运算：什么时候拼接，什么时候缩放"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

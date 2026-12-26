@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-banach-holomorphic-slice-tests",
+  "title": "Banach 空间上的全纯映射与切片检验",
+  "description": "标量读数、Banach 值 Cauchy 展开、全纯切片与范数一致的多项式。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "scalar-probes-and-cauchy",
+      "file": "01_scalar_probes_and_banach_valued_cauchy.md",
+      "title": "第一章　标量读数何时决定范数意义的 Cauchy 展开"
+    },
+    {
+      "id": "holomorphic-slices-and-taylor",
+      "file": "02_holomorphic_slices_and_norm_taylor_series.md",
+      "title": "第二章　逐条直线全纯，何时能得到整个球上的 Taylor 展开"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

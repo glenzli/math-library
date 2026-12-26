@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-kelvin-voigt-evolution",
+  "title": "Kelvin–Voigt 固体的阻尼演化",
+  "description": "固定区间的标量强阻尼模型：能量解、初值良定性、一致衰减与高频正则性边界。",
+  "language": "zh-CN",
+  "license":{"name":"CC BY-NC-ND 4.0","url":"https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters":[
+    {"id":"contents","file":"README.md"},
+    {"id":"energy-solutions","file":"01_damped_modal_energy_and_weak_solutions.md","title":"第一章　加入材料内部黏性后，怎样定义和求解运动"},
+    {"id":"uniform-decay","file":"02_uniform_decay_and_slow_high_modes.md","title":"第二章　高频运动消失得快，就一定变得光滑吗"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

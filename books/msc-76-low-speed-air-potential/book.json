@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-low-speed-air-potential",
+  "title": "低速空气势流的数学",
+  "description": "普通低速等温空气的理想定常势流、密度误差界、线性化和条带椭圆问题。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "isothermal-potential", "file": "01_isothermal_potential_and_density_bound.md", "title": "第一章　缓慢空气怎样得到一个椭圆型方程"},
+    {"id": "linearized-strip", "file": "02_linearized_strip_and_mode_uniqueness.md", "title": "第二章　轻微改变势，条带上的线性方程怎样响应"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

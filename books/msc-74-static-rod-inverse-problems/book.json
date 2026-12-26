@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-static-rod-inverse-problems",
+  "title": "一维弹性杆的静力反问题",
+  "description": "从静态平衡与位移读数反求局部柔度，分析端点信息、矩观测、不可辨识性与先验稳定性。",
+  "language": "zh-CN",
+  "license":{"name":"CC BY-NC-ND 4.0","url":"https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters":[
+    {"id":"contents","file":"README.md"},
+    {"id":"local-compliance","file":"01_static_displacement_and_local_compliance.md","title":"第一章　只看到杆的伸长，能知道它哪里软吗"},
+    {"id":"boundary-moments","file":"02_boundary_reactions_and_compliance_moments.md","title":"第二章　改变体力输入，端点读数怎样恢复材料信息"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}
