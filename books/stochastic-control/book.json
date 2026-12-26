@@ -209,6 +209,16 @@
       "title": "第三十九章　环境持续波动时，怎样核验连续反馈最优"
     },
     {
+      "id": "forced-markov-jump-moments",
+      "file": "40_forced_markov_jump_moments.md",
+      "title": "第四十章　随机跳变时，扰动会在哪些模式留下能量"
+    },
+    {
+      "id": "observed-mode-feedback-and-coupled-lmis",
+      "file": "41_observed_mode_feedback_and_coupled_lmis.md",
+      "title": "第四十一章　看到当前模式后，怎样求能稳定的反馈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

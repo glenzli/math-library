@@ -214,6 +214,16 @@
       "title": "第三十八章　从透视函数的对偶集合读出次梯度与近端点：支撑最优面和欧氏投影"
     },
     {
+      "id": "linear-program-log-barrier-central-path",
+      "file": "39_linear_program_log_barrier_central_path.md",
+      "title": "第三十九章　留在可行域内部，怎样知道离最优还差多少"
+    },
+    {
+      "id": "feasible-newton-for-linear-program-barriers",
+      "file": "40_feasible_newton_for_linear_program_barriers.md",
+      "title": "第四十章　怎样走 Newton 步而不越过零坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

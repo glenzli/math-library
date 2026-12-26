@@ -82,3 +82,13 @@
 第三十七章通过同矩高斯替换和协方差的严格凸优化，求 Brownian 参考的最优高斯端点配对。第三十八章恢复整条高斯熵桥、最优仿射漂移和与高斯二次输运一致的零噪路径极限。
 
 第三十九章用时变 Itô 公式导出扩散控制的 HJB 残差恒等式，区分逐点取等、可测反馈与闭环可行性，并以一维加性噪声的线性二次模型复算最优反馈和实际成本差。
+
+## 有限 Markov 跳变的状态能量与反馈
+
+当模式在控制之前已知，可以用模式依赖的能量函数给反馈作均方证书，进而计算扰动在不同跳变边上造成的稳态能量。
+
+[第四十章　随机跳变时，扰动会在哪些模式留下能量](40_forced_markov_jump_moments.md)
+
+[第四十一章　看到当前模式后，怎样求能稳定的反馈](41_observed_mode_feedback_and_coupled_lmis.md)
+
+到达模式作用的无扰动投影模型见[《多重网格方法》第三十一章](https://github.com/glenzli/math-library/blob/34c981199c5e2b1d61c77145bc79075a89a2524a/books/multigrid-methods/31_markov_projection_schedules_and_conditional_covariance_rates.md)。本段使用出发模式矩阵以及给定跳变边的噪声二阶矩。

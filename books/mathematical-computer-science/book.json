@@ -219,6 +219,16 @@
       "title": "第四十一章　怎样证明一段循环会停在正确的状态"
     },
     {
+      "id": "boolean-lambda-small-step-and-scope",
+      "file": "42_boolean_lambda_small_step_and_scope.md",
+      "title": "第四十二章　函数靠近哪个绑定，求值就替换哪个变量"
+    },
+    {
+      "id": "static-type-safety-and-checking",
+      "file": "43_static_type_safety_and_checking.md",
+      "title": "第四十三章　类型怎样保证闭程序还能继续求值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

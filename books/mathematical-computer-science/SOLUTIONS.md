@@ -1838,3 +1838,67 @@ $$
 **41.5** 若存在从某个正值 $x$ 出发的终止树，从所有正初值的这类树中选取高度最小的一棵。循环条件为真，先执行赋值，再从 $x+1>0$ 开始执行余下循环。后者的子树有更小高度，矛盾。固定所有其他变量的值，令 $\sigma_j(x)=j$，其中 $j=1,2,\ldots$。赋值把 $\sigma_j$ 送到 $\sigma_{j+1}$。若自然数值函数 $v$ 每次都严格减少，就有 $v(\sigma_j)\le v(\sigma_1)-(j-1)$，取 $j=v(\sigma_1)+2$ 即与其取值为自然数矛盾。
 
 </div>
+
+## 第四十二章　函数靠近哪个绑定，求值就替换哪个变量
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 在第一项的应用处有两层绑定。$\underline1$ 指向外层注解为 $A$ 的参数，$\underline0$ 指向内层注解为 $B$ 的参数。两个索引都小于 2，故整个项闭合。第二项在函数体内只能给一个绑定编号 $0$，所以 $\underline1$ 指向函数外部，整个项不闭合。对第二项弱化时，在函数体用提升映射，$1=0+1$ 被送到 $(0+1)+1=2$，因此结果为 $\lambda[A].\underline2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 进入 $t$ 的函数体时，使用 $\sigma_s^+$。它固定 $\underline0$，把 $\underline1$ 换作 $\operatorname{wk}(s)$。在 $s=\lambda[\mathsf B].\underline1$ 内的外部索引由 1 移到 2，所以 $\operatorname{wk}(s)=\lambda[\mathsf B].\underline2$。最终结果为 $\lambda[\mathsf B].((\lambda[\mathsf B].\underline2)\,\underline0)$。其中 $\underline2$ 跳过来项自带的绑定和插入它的函数体绑定，再指向原来的外部绑定。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** $I$ 已是值，先由应用右侧规则使用条件的假分支步骤，得到 $I\,\mathsf{ff}$。随后参数代换把 $I$ 的函数体 $\underline0$ 换为 $\mathsf{ff}$，故返回 $\mathsf{ff}$。第二个条件的判断项已经是 $\mathsf{tt}$，一步选择 $\mathsf{ff}$。它不检查另一个分支的运行，因此其中的自应用不造成此次求值发散。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** $(\mathsf{tt}\,\mathsf{ff})$ 的两个子项都是值，但左项不是函数，故整个应用不能做参数代换，也无其他规则可用。它不是值，所以是堵住项。$\lambda[\mathsf B].(D\,D)$ 本身是值，规则不会进入它的函数体。$(D\,D)$ 则是两个值构成的函数应用。代换把函数体的两个 $\underline0$ 都替换为 $D$，因此一步又得到 $(D\,D)$，反复走出无限序列。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** 按作用域的递归定义对项作归纳。变量索引 $n<d$，重命名后的 $\rho(n)<e$ 来自假设。布尔常量不使用索引；应用和条件对各子项用归纳假设。对函数体，原深度为 $d+1$，新深度为 $e+1$。索引 0 由提升固定。若索引为 $n+1<d+1$，则 $n<d$，所以提升映射送它到 $\rho(n)+1<e+1$。于是函数体也适用归纳，再包上函数绑定就得到所需结论。取 $\rho(n)=n+1$ 与 $e=d+1$，便得 $\operatorname{wk}$ 把深度 $d$ 的项送到深度 $d+1$ 的项。若进入函数体时不提升，而直接把每个索引加一，闭项 $\lambda[A].\underline0$ 会错误变为 $\lambda[A].\underline1$，使原本由该函数绑定的变量跑到函数外。
+
+</div>
+
+## 第四十三章　类型怎样保证闭程序还能继续求值
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1** 第一项进入两层函数后，上下文是 $(\mathsf B,\mathsf B)$，其中 $\underline1:\mathsf B$。向外两次引入函数，得到 $\mathsf B\to(\mathsf B\to\mathsf B)$。第二项的最内层上下文是 $(\mathsf B,\mathsf B\to\mathsf B)$，所以函数位置 $\underline1$ 有类型 $\mathsf B\to\mathsf B$，参数 $\underline0$ 有类型 $\mathsf B$，应用结果为 $\mathsf B$。因此整个项的类型是 $(\mathsf B\to\mathsf B)\to(\mathsf B\to\mathsf B)$。第三项的函数体里，应用左侧 $\underline0$ 的类型是 $\mathsf B$，不能作为箭头类型，故拒绝。第四项遇到 $\underline2$ 时，上下文只有索引 0、1 两项，所以索引超界而拒绝。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2** $v$ 的体在上下文 $(\mathsf B,\mathsf B)$ 中使用 $\underline1:\mathsf B$，所以 $v:C$。待应用函数的最内层上下文是 $(\mathsf B,C,\mathsf B)$，体的 $\underline1$ 有类型 $C$，所以左侧函数的类型是 $C\to(\mathsf B\to C)$，应用的类型是 $\mathsf B\to C$。实参为值，可以一步代换。进入左侧的内层函数时，$\underline1$ 被换成 $\operatorname{wk}(v)=\lambda[\mathsf B].\underline2$，故结果为 $\lambda[\mathsf B].\lambda[\mathsf B].\underline2$。结果的最内层上下文有三条 $\mathsf B$，$\underline2$ 指向原来的 $\Gamma$，所以结果有类型 $\mathsf B\to(\mathsf B\to\mathsf B)=\mathsf B\to C$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3** 查表得到 $\Gamma[0]=\mathsf B$，故 $\underline0$ 有类型 $\mathsf B$。两分支也都是布尔值，因此整个条件有类型 $\mathsf B$。但原始小步规则中没有直接求值变量的规则，故 $\underline0$ 无步。把它放进条件判断项，它既没有步，也不是两个能够选支的布尔常量，故条件同样无步。这不违反进展，因为上下文不空。把条件包进 $\lambda[\mathsf B]$ 并应用到值 $\mathsf{ff}$ 后，先代换得到 $\mathsf{if}(\mathsf{ff},\mathsf{tt},\mathsf{ff})$，下一步选假分支返回 $\mathsf{ff}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4** 错误检查器看到判断项 $\mathsf{ff}$ 与第一分支 $\mathsf{tt}$ 都有类型 $\mathsf B$，所以将 $s$ 错标为 $\mathsf B$。但按假支规则，$s$ 一步走到 $\lambda[\mathsf B].\underline0$，它的类型只能是 $\mathsf B\to\mathsf B$，错误系统失去了类型保持。现在取 $\mathsf{if}(s,\mathsf{tt},\mathsf{ff})$，错误检查器接受它，因为把 $s$ 误作布尔判断项。先在判断项走一步，得到 $\mathsf{if}(\lambda[\mathsf B].\underline0,\mathsf{tt},\mathsf{ff})$。该判断项是函数值，无下一步且不能决定布尔分支，所以整个条件堵住。正确检查器已经在 $s$ 内部发现了分支类型不同。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5** 沿有限步序列逐次使用定理 43.4，终点仍在空上下文中具有类型 $\mathsf B$。它没有下一步，由定理 43.5 必是值，再由命题 43.1 知只能是 $\mathsf{tt}$ 或 $\mathsf{ff}$。而 $\mathsf{if}(\mathsf{tt},\mathsf{ff},(\mathsf{tt}\,\mathsf{ff}))$ 会立即取真分支返回 $\mathsf{ff}$，正确检查器却必须检查第三项，其中应用左侧无箭头类型。故对某次运行观察到布尔结果，无法推出原项有静态类型。
+
+</div>
