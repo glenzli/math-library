@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-ultraproducts-and-adic-quotients",
+  "title": "截断多项式环的超积与进完备化",
+  "description": "构造截断局部环的非 Noether 超积，计算其无穷小理想、各有限截断和形式幂级数完备化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "ultraproducts",
+      "file": "01_ultraproducts_of_truncated_polynomial_rings.md",
+      "title": "第一章　截断环的超积为何会失去 Noether 性"
+    },
+    {
+      "id": "adic-quotient",
+      "file": "02_formal_power_series_and_adic_quotient.md",
+      "title": "第二章　逐次保留系数得到形式幂级数环"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
