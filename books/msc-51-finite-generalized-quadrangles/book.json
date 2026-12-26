@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-finite-generalized-quadrangles",
+  "title": "有限广义四边形",
+  "description": "从点线的唯一投影推出有限广义四边形的计数，再用四维辛空间构造经典模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "unique-projection-and-counting",
+      "file": "01_unique_projection_and_counting.md",
+      "title": "第一章　唯一投影怎样数出全部点和线"
+    },
+    {
+      "id": "symplectic-quadrangles",
+      "file": "02_symplectic_quadrangles.md",
+      "title": "第二章　在四维辛空间中选出允许的线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

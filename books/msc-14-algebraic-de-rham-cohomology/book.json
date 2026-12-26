@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-algebraic-de-rham-cohomology",
+  "title": "代数 de Rham 上同调",
+  "description": "从 Kähler 微分和多穿孔直线的留数到射影直线的 Čech–de Rham 总复形。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "kahler-differentials-and-affine-residues", "file": "01_kahler_differentials_and_affine_residues.md", "title": "第一章　从万有导子到穿孔直线的留数" },
+    { "id": "projective-line-cech-de-rham", "file": "02_projective_line_cech_de_rham.md", "title": "第二章　射影直线的二次类为何来自重叠处" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

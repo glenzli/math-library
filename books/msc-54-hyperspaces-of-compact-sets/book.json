@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-54-hyperspaces-of-compact-sets",
+  "title": "紧集的超空间",
+  "description": "用 Hausdorff 距离和 Vietoris 拓扑比较紧子集，证明紧性和 Blaschke 选择定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hausdorff-distance-and-vietoris-topology",
+      "title": "第一章　两个紧集之间怎样测距离",
+      "file": "01_hausdorff_distance_and_vietoris_topology.md"
+    },
+    {
+      "id": "compactness-and-set-limits",
+      "title": "第二章　从一列紧集里挑出一个极限",
+      "file": "02_compactness_and_set_limits.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-54-solenoids-and-inverse-limits",
+  "title": "逆极限与圆上的螺线群",
+  "description": "从紧连通度量空间的逆极限出发，研究圆上螺线群的道路分支与投影纤维。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "inverse-limits-of-compact-connected-spaces",
+      "file": "01_inverse_limits_of_compact_connected_spaces.md",
+      "title": "第一章　怎样同时满足无穷多层约束"
+    },
+    {
+      "id": "solenoid-paths-and-fibers",
+      "file": "02_solenoid_paths_and_fibers.md",
+      "title": "第二章　每个道路分支稠密，为什么仍有多个"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

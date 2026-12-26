@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-quotient-stacks",
+  "title": "有限群作用的商栈",
+  "description": "从作用群胚和拓扑扭子出发，用二次扭子计算仿射平面同时反号商栈的域值对象、箭头和不变坐标。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "action-groupoids-and-torsors", "file": "01_action_groupoids_and_torsors.md", "title": "第一章　把作用箭头与局部坐标一起留下" },
+    { "id": "quadratic-torsors-and-sign-quotient", "file": "02_quadratic_torsors_and_sign_quotient.md", "title": "第二章　二次扭子怎样填满不变二次锥" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

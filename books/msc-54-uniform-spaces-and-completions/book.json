@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-54-uniform-spaces-and-completions",
+  "title": "一致空间与完备化",
+  "description": "把距离阈值换成邻近关系，并以不可度量的积与有限支撑函数建立一致完备化的具体例子。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "entourages-and-uniform-topology",
+      "title": "第一章　从点对的邻近关系得到拓扑",
+      "file": "01_entourages_and_uniform_topology.md"
+    },
+    {
+      "id": "product-uniformity-and-finite-support-completion",
+      "title": "第二章　有限支撑函数如何逼近整个积",
+      "file": "02_product_uniformity_and_finite_support_completion.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

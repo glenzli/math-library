@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-affine-toric-normalization",
+  "title": "仿射环面簇的正规化",
+  "description": "从有限生成指数半群和所在格出发，用半开有界集与最小权重算出仿射单项式环的整闭包。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "semigroup-saturation-and-lattice-cones", "file": "01_semigroup_saturation_and_lattice_cones.md", "title": "第一章　从指数半群到锥中的格点" },
+    { "id": "integral-closure-and-weight-separation", "file": "02_integral_closure_and_weight_separation.md", "title": "第二章　正规化如何补齐单项式" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-55-cech-cohomology-of-compacta",
+  "title": "紧空间的 Čech 上同调",
+  "description": "从有限开覆盖神经和细化的棱柱同伦定义 Čech 上同调，用柱状覆盖计算螺线群。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "nerves-refinements-and-direct-limits",
+      "title": "第一章　把有限开覆盖连成一个有向系",
+      "file": "01_nerves_refinements_and_direct_limits.md"
+    },
+    {
+      "id": "inverse-sequences-and-solenoid-cohomology",
+      "title": "第二章　用柱状覆盖计算螺线群",
+      "file": "02_inverse_sequences_and_solenoid_cohomology.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

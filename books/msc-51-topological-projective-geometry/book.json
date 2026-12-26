@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-topological-projective-geometry",
+  "title": "拓扑射影几何",
+  "description": "从实射影平面的商拓扑出发，研究闭关联、连线与交点的连续性及旗空间的局部平凡化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "projective-quotients-and-incidence",
+      "file": "01_projective_quotients_and_incidence.md",
+      "title": "第一章　连线与交点怎样随坐标移动"
+    },
+    {
+      "id": "incidence-flags-and-local-trivializations",
+      "file": "02_incidence_flags_and_local_trivializations.md",
+      "title": "第二章　关联旗怎样成为圆周丛中的点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

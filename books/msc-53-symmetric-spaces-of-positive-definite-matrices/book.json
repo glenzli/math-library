@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-symmetric-spaces-of-positive-definite-matrices",
+  "title": "正定矩阵的黎曼对称空间",
+  "description": "由合同不变的迹度量构造正定矩阵空间的点对称，并从 Levi-Civita 联络推导矩阵指数测地线。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "congruences-and-point-symmetries",
+      "file": "01_congruences_and_point_symmetries.md",
+      "title": "第一章　在每个正定矩阵处作点对称"
+    },
+    {
+      "id": "levi-civita-connection-and-geodesics",
+      "file": "02_levi_civita_connection_and_geodesics.md",
+      "title": "第二章　用矩阵指数写出测地线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

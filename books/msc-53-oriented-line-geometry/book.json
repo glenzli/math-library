@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-oriented-line-geometry",
+  "title": "有向直线的微分几何",
+  "description": "用单位方向与垂足建立三维有向直线的余切模型，从典范一形式恢复直线族的正则法面。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "oriented-lines-and-cotangent-bundle",
+      "file": "01_oriented_lines_and_cotangent_bundle.md",
+      "title": "第一章　用垂足和方向给直线编号"
+    },
+    {
+      "id": "normal-congruences-and-reconstruction",
+      "file": "02_normal_congruences_and_reconstruction.md",
+      "title": "第二章　沿同一批法线恢复曲面"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

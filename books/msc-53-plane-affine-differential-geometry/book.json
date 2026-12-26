@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-plane-affine-differential-geometry",
+  "title": "平面曲线的等仿射几何",
+  "description": "以有向面积归一化定义等仿射弧长和曲率，证明曲线重建并分类常曲率二次曲线。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "equiaffine-arclength-and-curvature",
+      "title": "第一章　用有向面积量出曲线的弧长",
+      "file": "01_equiaffine_arclength_and_curvature.md"
+    },
+    {
+      "id": "reconstruction-and-constant-curvature",
+      "title": "第二章　从曲率重建曲线并辨认二次曲线",
+      "file": "02_reconstruction_and_constant_curvature.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

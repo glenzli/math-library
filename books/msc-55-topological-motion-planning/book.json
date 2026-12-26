@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-55-topological-motion-planning",
+  "title": "拓扑运动规划",
+  "description": "从路径空间的端点评价进入拓扑复杂度，证明拓扑群的范畴等式与二维环面的精确值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "path-space-and-local-rules",
+      "file": "01_path_space_and_local_rules.md",
+      "title": "第一章　端点变化时，路径怎样连续变化"
+    },
+    {
+      "id": "group-category-and-the-torus",
+      "file": "02_group_category_and_the_torus.md",
+      "title": "第二章　把终点差化为群中的范畴问题"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

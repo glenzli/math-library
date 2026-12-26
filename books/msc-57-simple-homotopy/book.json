@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-57-simple-homotopy",
+  "title": "简单同伦与初等塌缩",
+  "description": "从自由面和重心坐标出发，学习初等塌缩、扩张、有限锥和图的 2-核。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "free-faces-and-elementary-collapses",
+      "file": "01_free_faces_and_elementary_collapses.md",
+      "title": "第一章　沿自由面怎样塌缩一个单形"
+    },
+    {
+      "id": "cones-trees-and-two-cores",
+      "file": "02_cones_trees_and_two_cores.md",
+      "title": "第二章　锥的塌缩与图的 2-核"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

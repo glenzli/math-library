@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-55-cellular-obstruction-theory",
+  "title": "胞腔延拓与绕数障碍",
+  "description": "用实数路径提升计算圆周绕数，再证明有限二维复形上圆周值映射的相对胞腔延拓判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "winding-and-disk-extension",
+      "title": "第一章　一条圆周映射何时能填进圆盘",
+      "file": "01_winding_and_disk_extension.md"
+    },
+    {
+      "id": "relative-cellular-obstruction",
+      "title": "第二章　从逐面绕数读出相对障碍类",
+      "file": "02_relative_cellular_obstruction.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

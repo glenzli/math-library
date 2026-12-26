@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-52-spherical-convexity-and-polarity",
+  "title": "球面凸性与极对偶",
+  "description": "在开半球中用中心投影处理凸性，再从极锥证明球面三角形的边角对偶。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hemispheres-and-central-projection",
+      "title": "第一章　怎样把短大圆弧变成平面线段",
+      "file": "01_hemispheres_and_central_projection.md"
+    },
+    {
+      "id": "spherical-polarity-and-triangles",
+      "title": "第二章　球面三角形的边界怎样变成对偶顶点",
+      "file": "02_spherical_polarity_and_triangles.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

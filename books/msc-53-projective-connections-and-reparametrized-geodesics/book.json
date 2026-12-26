@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-projective-connections-and-reparametrized-geodesics",
+  "title": "射影联络与测地线换参",
+  "description": "证明无挠联络在无参数测地线意义下的等价判据，并由双曲面计算 Klein 联络及弧参数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "projective-equivalence-of-torsion-free-connections",
+      "file": "01_projective_equivalence_of_torsion_free_connections.md",
+      "title": "第一章　同样的轨迹允许不同的时钟"
+    },
+    {
+      "id": "constant-one-forms-and-the-klein-connection",
+      "file": "02_constant_one_forms_and_the_klein_connection.md",
+      "title": "第二章　从欧氏参数换到 Klein 弧参数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

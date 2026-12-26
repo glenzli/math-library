@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-52-planar-lattice-voronoi-tilings",
+  "title": "平面格的 Voronoi 铺砌",
+  "description": "从最近格点与半平面出发，证明平面格的平移铺砌、单胞面积与四边形和六边形分类。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "nearest-sites-and-translation-tiles",
+      "title": "第一章　从最近的点切出一个平移单胞",
+      "file": "01_nearest_sites_and_translation_tiles.md"
+    },
+    {
+      "id": "rectangles-and-hexagons",
+      "title": "第二章　为什么格的单胞只有四条或六条边",
+      "file": "02_rectangles_and_hexagons.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

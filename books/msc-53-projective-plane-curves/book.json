@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-projective-plane-curves",
+  "title": "射影平面曲线",
+  "description": "从行列式规范的齐次提升进入射影微分几何，导出三次微分并证明二次曲线的局部判别。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "normalized-projective-lift",
+      "file": "01_normalized_projective_lift.md",
+      "title": "第一章　选定同一个齐次代表"
+    },
+    {
+      "id": "cubic-differential-and-conics",
+      "file": "02_cubic_differential_and_conics.md",
+      "title": "第二章　用三次微分识别二次曲线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-support-functions-of-convex-surfaces",
+  "title": "凸曲面的支撑函数",
+  "description": "由球面支撑函数计算三维凸曲面的主曲率和面积，并用大圆积分证明凸体的全局恢复。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "inverse-gauss-map-and-curvature",
+      "file": "01_inverse_gauss_map_and_curvature.md",
+      "title": "第一章　从法向读出接触点和曲率"
+    },
+    {
+      "id": "global-reconstruction-from-support",
+      "file": "02_global_reconstruction_from_support.md",
+      "title": "第二章　用支撑半空间恢复整个凸体"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

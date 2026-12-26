@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-jet-bundles",
+  "title": "有限阶射流丛",
+  "description": "构造局部截面的有限阶射流和仿射截断，用接触形式识别真正的导数表，并延拓微分方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "jets-of-local-sections",
+      "title": "第一章　从局部截面取出有限阶导数",
+      "file": "01_jets_of_local_sections.md"
+    },
+    {
+      "id": "contact-forms-and-prolongation",
+      "title": "第二章　用接触形式找回真正的截面",
+      "file": "02_contact_forms_and_prolongation.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

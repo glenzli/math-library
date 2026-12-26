@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-planar-elastica",
+  "title": "平面弹性曲线",
+  "description": "用弧长切线角表达平面细杆的弯曲能，证明闭合圆形的下界和夹持端点的变分方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "tangent-angle-and-bending-energy",
+      "title": "第一章　用切线角量出弯曲能",
+      "file": "01_tangent_angle_and_bending_energy.md"
+    },
+    {
+      "id": "clamped-elastica-and-the-pendulum",
+      "title": "第二章　夹住端点之后的变分问题",
+      "file": "02_clamped_elastica_and_the_pendulum.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

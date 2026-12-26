@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-57-pl-regular-neighborhoods",
+  "title": "分片线性拓扑中的正规邻域",
+  "description": "用重心坐标构造正规邻域的层集，证明强形变收缩，计算嵌入曲面中的有限图边界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "full-subcomplexes-and-coordinate-neighborhoods",
+      "title": "第一章　用重心坐标切出邻域",
+      "file": "01_full_subcomplexes_and_coordinate_neighborhoods.md"
+    },
+    {
+      "id": "pl-regular-neighborhoods-of-embedded-graphs",
+      "title": "第二章　在曲面上给边和圈加厚",
+      "file": "02_pl_regular_neighborhoods_of_embedded_graphs.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

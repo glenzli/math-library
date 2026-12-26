@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-55-james-construction-and-loop-spaces",
+  "title": "James 约化积与球面环路空间",
+  "description": "用约化标记串、压缩积与胞腔过滤计算球面环路空间的整数同调。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "reduced-words-and-smash-quotients",
+      "title": "第一章　按标记串长度过滤约化积",
+      "file": "01_reduced_words_and_smash_quotients.md"
+    },
+    {
+      "id": "spherical-cells-and-loop-space-homology",
+      "title": "第二章　从球面的一个胞腔读出环路空间的同调",
+      "file": "02_spherical_cells_and_loop_space_homology.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

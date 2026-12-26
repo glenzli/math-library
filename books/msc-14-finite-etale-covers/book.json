@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-finite-etale-covers",
+  "title": "有限 étale 覆盖",
+  "description": "从首一多项式、几何纤维与平方零提升出发，计算平方覆盖的两重重叠及函数下降。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "monic-algebras-and-etale-criterion", "file": "01_monic_algebras_and_etale_criterion.md", "title": "第一章　首一方程何时给出有限 étale 态射" },
+    { "id": "etale-site-and-quadratic-descent", "file": "02_etale_site_and_quadratic_descent.md", "title": "第二章　在平方覆盖的重叠上检验下降" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

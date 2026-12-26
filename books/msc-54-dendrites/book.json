@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-54-dendrites",
+  "title": "树枝状连续统",
+  "description": "从唯一弧和割点构造首点回缩，证明有限子树的统一逼近，给出局部连通性的反例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "unique-arcs-cut-points-and-convexity",
+      "title": "第一章　唯一弧与割点",
+      "file": "01_unique_arcs_cut_points_and_convexity.md"
+    },
+    {
+      "id": "first-point-retractions-and-finite-trees",
+      "title": "第二章　首点回缩与有限子树",
+      "file": "02_first_point_retractions_and_finite_trees.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

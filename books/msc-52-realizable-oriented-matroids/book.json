@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-52-realizable-oriented-matroids",
+  "title": "可实现的定向拟阵",
+  "description": "从实矩阵的带符号子式和最小依赖理解定向基、带符号回路与 Radon 分割。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "basis-orientations-and-plucker-relations",
+      "title": "第一章　从子式的符号读出定向基",
+      "file": "01_basis_orientations_and_plucker_relations.md"
+    },
+    {
+      "id": "signed-circuits-and-radon-partitions",
+      "title": "第二章　从最小依赖读出带符号回路",
+      "file": "02_signed_circuits_and_radon_partitions.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

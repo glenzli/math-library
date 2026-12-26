@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-differential-spaces",
+  "title": "奇异子集上的微分空间",
+  "description": "以局部可延拓函数、函数芽和点导子计算交叉与尖点的切向信息。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "restricted-functions-and-tangent-derivations",
+      "title": "第一章　从可延拓函数定义切向量",
+      "file": "01_restricted_functions_and_tangent_derivations.md"
+    },
+    {
+      "id": "crossings-cusps-and-curve-velocities",
+      "title": "第二章　交叉与尖点怎样区分曲线速度和导子",
+      "file": "02_crossings_cusps_and_curve_velocities.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

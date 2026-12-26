@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-polynomial-automorphisms-of-affine-plane",
+  "title": "仿射平面的多项式自同构",
+  "description": "用多项式代入、形式 Jacobian 和交替剪切的次数递推研究二维仿射自同构。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "polynomial-inverses-and-jacobians",
+      "file": "01_polynomial_inverses_and_jacobians.md",
+      "title": "第一章　多项式变换怎样在坐标环上求逆"
+    },
+    {
+      "id": "alternating-shears-and-degree-growth",
+      "file": "02_alternating_shears_and_degree_growth.md",
+      "title": "第二章　交替剪切怎样改变次数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

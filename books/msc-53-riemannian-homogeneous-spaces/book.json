@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-riemannian-homogeneous-spaces",
+  "title": "齐性空间的黎曼度量",
+  "description": "通过单位元内积与稳定子作用构造不变黎曼度量，计算双不变曲率和齐性球面例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "invariant-metrics-on-lie-groups",
+      "title": "第一章　把单位元的内积搬到整个 Lie 群",
+      "file": "01_invariant_metrics_on_lie_groups.md"
+    },
+    {
+      "id": "homogeneous-quotients-and-isotropy",
+      "title": "第二章　固定基点的子群决定商空间的度量",
+      "file": "02_homogeneous_quotients_and_isotropy.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

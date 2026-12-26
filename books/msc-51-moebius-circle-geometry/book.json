@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-moebius-circle-geometry",
+  "title": "Möbius 圆几何",
+  "description": "用圆块和交比建立经典 Möbius 平面，构造导出仿射平面并验证相切公理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "circle-blocks-and-cross-ratio",
+      "file": "01_circle_blocks_and_cross_ratio.md",
+      "title": "第一章　无穷远点、圆块与交比"
+    },
+    {
+      "id": "derived-affine-plane-and-tangency",
+      "file": "02_derived_affine_plane_and_tangency.md",
+      "title": "第二章　从一点导出仿射平面与相切关系"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

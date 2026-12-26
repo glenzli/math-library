@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-smooth-supermanifolds",
+  "title": "光滑超流形",
+  "description": "从实 Grassmann 代数和局部结构层出发，在有限测试点上计算幂零 Taylor 代入与超坐标变换。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "grassmann-algebras-and-smooth-superdomains",
+      "file": "01_grassmann_algebras_and_smooth_superdomains.md",
+      "title": "第一章　奇变量与光滑函数怎样同处一层"
+    },
+    {
+      "id": "grassmann-points-and-coordinate-changes",
+      "file": "02_grassmann_points_and_coordinate_changes.md",
+      "title": "第二章　在 Grassmann 测试点上换超坐标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

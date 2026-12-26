@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-planar-kinematic-geometry",
+  "title": "平面运动几何",
+  "description": "从平面保向等距变换进入 Blaschke–Grünwald 运动映射，将点对应转化为实射影直线的关联。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "direct-isometries-of-the-plane",
+      "file": "01_direct_isometries_of_the_plane.md",
+      "title": "第一章　平面保向等距变换的复数坐标"
+    },
+    {
+      "id": "blaschke-grunwald-kinematic-mapping",
+      "file": "02_blaschke_grunwald_kinematic_mapping.md",
+      "title": "第二章　把点对应写成运动空间中的直线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-spaces-of-curve-embeddings",
+  "title": "闭曲线的映射空间与嵌入",
+  "description": "从周期 C^r 曲线的范数、完备性与求值，走向浸入和嵌入的 C^1 扰动稳定性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "periodic-curves-and-evaluation",
+      "file": "01_periodic_curves_and_evaluation.md",
+      "title": "第一章　把整条闭曲线放进一个 Banach 空间"
+    },
+    {
+      "id": "immersion-and-embedding-openness",
+      "file": "02_immersion_and_embedding_openness.md",
+      "title": "第二章　微小扰动何时保住浸入与嵌入"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

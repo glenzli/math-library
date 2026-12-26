@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-fisher-geometry-of-finite-models",
+  "title": "有限概率模型的 Fisher 几何",
+  "description": "由对数概率变化定义 Fisher 度量，计算有限单纯形的球面距离及指数族的 Hessian 和相对熵。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fisher-metric-and-the-simplex",
+      "title": "第一章　用平方根给概率变化量长度",
+      "file": "01_fisher_metric_and_the_simplex.md"
+    },
+    {
+      "id": "exponential-families-and-convex-potentials",
+      "title": "第二章　对数配分函数如何生成 Hessian 度量",
+      "file": "02_exponential_families_and_convex_potentials.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

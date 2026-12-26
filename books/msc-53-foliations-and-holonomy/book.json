@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-foliations-and-holonomy",
+  "title": "叶状结构与叶回路",
+  "description": "从光滑叶图与环面直线叶进入叶状结构，用圆微分同胚的悬挂计算闭叶的 holonomy。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "foliation-charts-and-torus-leaves",
+      "file": "01_foliation_charts_and_torus_leaves.md",
+      "title": "第一章　从叶片拼出环面上的叶"
+    },
+    {
+      "id": "suspension-and-holonomy",
+      "file": "02_suspension_and_holonomy.md",
+      "title": "第二章　把圆上的回位映射变成叶回路"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-nash-functions-and-manifolds",
+  "title": "Nash 函数与流形",
+  "description": "从解析半代数的函数图出发，证明多项式关系，构造正则局部隐图和 Nash 坐标图册。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "nash-functions-and-polynomial-relations", "file": "01_nash_functions_and_polynomial_relations.md", "title": "第一章　解析函数的图何时给出多项式关系" },
+    { "id": "polynomial-implicit-graphs-and-nash-atlases", "file": "02_polynomial_implicit_graphs_and_nash_atlases.md", "title": "第二章　从正则方程得到 Nash 坐标图" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

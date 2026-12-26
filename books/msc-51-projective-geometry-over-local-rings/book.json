@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-projective-geometry-over-local-rings",
+  "title": "局部环上的射影几何",
+  "description": "从交换对偶数环的局部坐标出发，研究约化、邻近纤维与 Hjelmslev 射影平面的点线关联。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "dual-numbers-projective-charts",
+      "file": "01_dual_numbers_projective_charts.md",
+      "title": "第一章　从单位坐标到邻近纤维"
+    },
+    {
+      "id": "neighbor-pairs-and-projective-incidence",
+      "file": "02_neighbor_pairs_and_projective_incidence.md",
+      "title": "第二章　哪些点对仍然只有一条连线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

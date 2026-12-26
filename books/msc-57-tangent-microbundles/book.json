@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-57-tangent-microbundles",
+  "title": "切微丛与对角线邻域",
+  "description": "从拓扑流形的对角线定义切微丛，用零截面附近的指数映射比较向量切丛。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "tangent-microbundles-and-germs",
+      "title": "第一章　从对角线附近得到切微丛",
+      "file": "01_tangent_microbundles_and_germs.md"
+    },
+    {
+      "id": "smooth-tangent-bundle-comparison",
+      "title": "第二章　从小切向量找回附近的点",
+      "file": "02_smooth_tangent_bundle_comparison.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

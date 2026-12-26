@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-57-homology-of-topological-groups",
+  "title": "拓扑群的同调乘法",
+  "description": "从奇异链外积和连续群乘法构造 Pontryagin 乘积及 Hopf 结构，再计算环面与 SU(2)。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "pontryagin-product-and-hopf-structure",
+      "file": "01_pontryagin_product_and_hopf_structure.md",
+      "title": "第一章　群乘法怎样进入奇异同调"
+    },
+    {
+      "id": "tori-and-special-unitary-group",
+      "file": "02_tori_and_special_unitary_group.md",
+      "title": "第二章　计算环面与 SU(2) 的同调乘法"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
