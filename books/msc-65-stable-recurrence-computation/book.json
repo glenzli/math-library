@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-stable-recurrence-computation",
+  "title": "递推计算的稳定性与误差控制",
+  "description": "由误差传递、最小解的反向递推和两点边值残差建立差分方程的数值计算方法。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "error-propagation",
+      "file": "01_error_propagation.md",
+      "title": "第一章　这一步的误差会留多久"
+    },
+    {
+      "id": "backward-recurrence",
+      "file": "02_backward_recurrence.md",
+      "title": "第二章　从远端向回算出最小解"
+    },
+    {
+      "id": "discrete-boundary-residuals",
+      "file": "03_discrete_boundary_residuals.md",
+      "title": "第三章　用两端条件和残差核对整条序列"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
