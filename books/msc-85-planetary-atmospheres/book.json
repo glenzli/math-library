@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-85-planetary-atmospheres",
+  "title": "行星大气的数学",
+  "description": "从静力柱与尺度高度推导多组分扩散平衡，再从三维速度分布计算 Jeans 外逸通量。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hydrostatic-column-and-mass-coordinate",
+      "file": "01_hydrostatic_column_and_mass_coordinate.md",
+      "title": "第一章　静力气柱与质量坐标"
+    },
+    {
+      "id": "diffusive-equilibrium-in-mixtures",
+      "file": "02_diffusive_equilibrium_in_mixtures.md",
+      "title": "第二章　多组分的扩散平衡"
+    },
+    {
+      "id": "collisionless-jeans-flux",
+      "file": "03_collisionless_jeans_flux.md",
+      "title": "第三章　外逸边界上的 Jeans 通量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

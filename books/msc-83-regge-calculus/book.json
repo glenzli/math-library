@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-83-regge-calculus",
+  "title": "三维 Regge 演算",
+  "description": "沿内边亏角与回转进入三维欧氏 Schläfli 恒等式，推导闭三角剖分上的 Regge 真空边方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "edge-defects-and-normal-holonomy",
+      "file": "01_edge_defects_and_normal_holonomy.md",
+      "title": "第一章　绕着一条内边走，平行移动转了多少"
+    },
+    {
+      "id": "euclidean-schlafli-identity",
+      "file": "02_euclidean_schlafli_identity.md",
+      "title": "第二章　四面体的二面角变化怎样彼此抵消"
+    },
+    {
+      "id": "regge-action-and-edge-variations",
+      "file": "03_regge_action_and_edge_variations.md",
+      "title": "第三章　改变一条边长，怎样读出 Regge 方程"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

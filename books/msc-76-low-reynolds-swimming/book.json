@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-low-reynolds-swimming",
+  "title": "低雷诺数游动的数学",
+  "description": "从 Stokes 互易性和无外力约束推导运动学可逆性，并计算形状循环的净位移。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "stokes-reciprocity", "file": "01_stokes_reciprocity_and_force_free_motion.md", "title": "第一章　黏性流动怎样把形变变成位移速度"},
+    {"id": "kinematic-reversibility", "file": "02_kinematic_reversibility_and_shape_cycles.md", "title": "第二章　往返形变为何回到原位"},
+    {"id": "shape-loop-displacement", "file": "03_shape_loop_displacement_and_area.md", "title": "第三章　怎样从形状回路算出净位移"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

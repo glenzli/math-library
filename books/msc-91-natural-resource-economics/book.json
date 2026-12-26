@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-natural-resource-economics",
+  "title": "自然资源经济学的数学",
+  "description": "用库存约束、稀缺租和一维动力系统研究不可再生资源开采与可更新资源采收。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-stock-allocation",
+      "file": "01_finite_stock_allocation.md",
+      "title": "第一章　同一份库存，今天用还是明天用"
+    },
+    {
+      "id": "hotelling-rent-and-exit",
+      "file": "02_hotelling_rent_and_exit.md",
+      "title": "第二章　稀缺租怎样增长，开采何时结束"
+    },
+    {
+      "id": "renewable-harvest-thresholds",
+      "file": "03_renewable_harvest_thresholds.md",
+      "title": "第三章　同一采收量为什么能对应两种库存"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

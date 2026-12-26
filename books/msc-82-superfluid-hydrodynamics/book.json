@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-superfluid-hydrodynamics",
+  "title": "超流体流动的数学",
+  "description": "从 Gross–Pitaevskii 方程推导局部密度和相位方程、Bogoliubov 色散以及带节点的驻暗孤波。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "madelung-density-and-phase",
+      "file": "01_madelung_density_and_phase.md",
+      "title": "第一章　Gross–Pitaevskii 方程的密度和相位"
+    },
+    {
+      "id": "bogoliubov-dispersion-about-uniform-state",
+      "file": "02_bogoliubov_dispersion_about_uniform_state.md",
+      "title": "第二章　均匀态的 Bogoliubov 色散"
+    },
+    {
+      "id": "standing-dark-soliton-and-relative-energy",
+      "file": "03_standing_dark_soliton_and_relative_energy.md",
+      "title": "第三章　驻暗孤波的节点与相对能量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
