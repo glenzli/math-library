@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-differential-operators-in-positive-characteristic",
+  "title": "正特征多项式环的微分算子",
+  "description": "用交换子和 Hasse 导数构造多项式环的有限阶微分算子，证明正特征中的 Frobenius 矩阵层列。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "commutators-and-hasse-derivatives",
+      "file": "01_commutators_and_hasse_derivatives.md",
+      "title": "第一章　用交换子定义微分算子的阶"
+    },
+    {
+      "id": "normal-forms-and-principal-parts",
+      "file": "02_finite_order_normal_forms_and_principal_parts.md",
+      "title": "第二章　用 Hasse 导数唯一展开有限阶算子"
+    },
+    {
+      "id": "frobenius-stages-and-matrix-units",
+      "file": "03_frobenius_stages_and_matrix_units.md",
+      "title": "第三章　在 Frobenius 子环上把算子写成矩阵"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
