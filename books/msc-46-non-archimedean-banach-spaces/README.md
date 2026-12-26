@@ -8,5 +8,7 @@
 
 1. [只用最大一项控制级数的尾部](01_ultrametric_fields_series_and_c0.md)
 2. [用一列测量或一张矩阵处理无穷坐标](02_duals_and_matrix_operators_on_c0.md)
+3. [延拓一个泛函需要哪串球有交点](03_spherical_completeness_and_hahn_banach.md)
+4. [删去多少输出坐标才能逼近一个算子](04_finite_rank_approximation_and_compact_operators.md)
 
 [习题解答](SOLUTIONS.md)

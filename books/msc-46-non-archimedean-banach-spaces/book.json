@@ -24,6 +24,16 @@
       "title": "第二章　用一列测量或一张矩阵处理无穷坐标"
     },
     {
+      "id": "spherical-completeness-and-hahn-banach",
+      "file": "03_spherical_completeness_and_hahn_banach.md",
+      "title": "第三章　延拓一个泛函需要哪串球有交点"
+    },
+    {
+      "id": "finite-rank-approximation-and-compact-operators",
+      "file": "04_finite_rank_approximation_and_compact_operators.md",
+      "title": "第四章　删去多少输出坐标才能逼近一个算子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }
