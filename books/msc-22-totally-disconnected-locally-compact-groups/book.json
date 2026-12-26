@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-22-totally-disconnected-locally-compact-groups",
+  "title": "全不连通局部紧群",
+  "description": "证明 van Dantzig 定理和 profinite 群的有限商刻画，再计算局部有限树自同构群的紧开稳定子。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "compact-open-subgroups-and-van-dantzig",
+      "file": "01_compact_open_subgroups_and_van_dantzig.md",
+      "title": "第一章　怎样在邻域里找到紧开子群"
+    },
+    {
+      "id": "profinite-groups-and-finite-inverse-limits",
+      "file": "02_profinite_groups_and_finite_inverse_limits.md",
+      "title": "第二章　用有限商重建 profinite 群"
+    },
+    {
+      "id": "tree-automorphisms-and-stabilizers",
+      "file": "03_tree_automorphisms_and_stabilizers.md",
+      "title": "第三章　树自同构群的有限球与紧开稳定子"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
