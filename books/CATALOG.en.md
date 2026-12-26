@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 301 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 322 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -44,6 +44,7 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Matroid Theory](matroid-theory/README.md)
 - [Topological Graph Theory](topological-graph-theory/README.md)
 - [Latin Squares and Orthogonal Arrays](msc-05-latin-squares-and-orthogonal-arrays/README.md)
+- [Cyclic Difference Sets and Symmetric Designs](msc-05-cyclic-difference-sets-and-symmetric-designs/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -68,6 +69,8 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Finite Semigroups and Green Relations](msc-20-finite-semigroups-and-green-relations/README.md)
 - [Goldie Rings and Classical Right Quotients](msc-16-goldie-rings-and-classical-quotients/README.md)
 - [Metrization and Completion of Topological Groups](msc-22-topological-groups-metrization-and-completion/README.md)
+- [Differential Algebra and First-Order Picard–Vessiot Extensions](msc-12-differential-algebra-and-picard-vessiot/README.md)
+- [Permutation Groups and Primitivity](msc-20-permutation-groups-and-primitivity/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -100,6 +103,7 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Metric Equidistribution and Normal Numbers](msc-11-metric-equidistribution-and-normal-numbers/README.md)
 - [Irrationality and Rational Approximation](msc-11-irrationality-and-rational-approximation/README.md)
 - [Quadratic Forms and Witt Theory](msc-11-quadratic-forms-and-witt-theory/README.md)
+- [Quadratic Number Fields and Ideal Classes](msc-11-quadratic-number-fields-and-ideal-classes/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -143,6 +147,11 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Calculus on Time Scales](msc-26-time-scale-calculus/README.md)
 - [Universal Holomorphic Functions and Taylor Series](msc-30-universal-holomorphic-functions/README.md)
 - [Monotone Capacities and Choquet Integration](msc-28-choquet-integration/README.md)
+- [Gevrey Regularity and Quasianalytic Classes](msc-26-gevrey-and-quasianalytic-classes/README.md)
+- [Discrete Analytic Functions on Square Lattices](msc-30-discrete-analytic-functions/README.md)
+- [Harmonic Sheaves and Axiomatic Potential Theory](msc-31-harmonic-sheaves-and-measures/README.md)
+- [Numerical Evaluation of the Incomplete Gamma Function](msc-33-incomplete-gamma-evaluation/README.md)
+- [Stieltjes–Wigert Polynomials and Lognormal Moments](msc-33-stieltjes-wigert-polynomials/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -161,6 +170,7 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Harmonic Analysis on Locally Compact Abelian Groups](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
 - [Non-Archimedean Banach Spaces and Operators](msc-46-non-archimedean-banach-spaces/README.md)
 - [Nyström Approximation of Integral Equations](msc-45-nystrom-integral-equation-approximation/README.md)
+- [Banach Algebras with Involution](msc-46-involutive-banach-algebras/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -179,6 +189,8 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Stochastic Volterra Equations](msc-45-stochastic-volterra-equations/README.md)
 - [Sturm–Liouville Theory](msc-34-sturm-liouville-theory/README.md)
 - [Mixed-Type Partial Differential Equations](msc-35-mixed-type-partial-differential-equations/README.md)
+- [Random-Coefficient Ordinary Differential Equations](msc-34-random-ordinary-differential-equations/README.md)
+- [Arithmetic Dynamics](msc-37-arithmetic-dynamics/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -284,6 +296,10 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Information Geometry of Finite Statistical Models](msc-62-information-geometry/README.md)
 - [Poisson Counting and Background Subtraction](msc-62-poisson-counting-and-background/README.md)
 - [Robust Parameter Design](msc-62-robust-parameter-design/README.md)
+- [Fuzzy Clustering](msc-62-fuzzy-clustering/README.md)
+- [Regression Influence Diagnostics](msc-62-regression-influence-diagnostics/README.md)
+- [Simultaneous Comparisons of Gaussian Means](msc-62-simultaneous-comparisons/README.md)
+- [Streaming Quantile Summaries](msc-62-streaming-quantile-summaries/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -367,6 +383,11 @@ This catalog lists 301 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Scalar–Tensor Gravity](msc-83-scalar-tensor-gravity/README.md)
 - [Mathematics of Thermal Buoyancy Convection](msc-76-thermal-convection/README.md)
 - [Mathematics of Maxwell Staggered Grids](msc-78-maxwell-staggered-grid/README.md)
+- [Mathematics of Random Vibrations](msc-70-random-vibrations/README.md)
+- [Mathematics of Special Relativistic Fluids](msc-76-special-relativistic-fluids/README.md)
+- [Mathematics of Nonlinear Optical Frequency Conversion](msc-78-nonlinear-optical-frequency-conversion/README.md)
+- [Two-Mode Quantum Optical Interference](msc-81-quantum-optical-interference/README.md)
+- [Monte Carlo Methods for Finite Spin Systems](msc-82-monte-carlo-for-spin-systems/README.md)
 
 <a name="applied-modeling"></a>
 

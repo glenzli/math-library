@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 301 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 322 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -44,6 +44,7 @@
 - [拟阵论](matroid-theory/README.md)
 - [拓扑图论](topological-graph-theory/README.md)
 - [拉丁方与正交阵列](msc-05-latin-squares-and-orthogonal-arrays/README.md)
+- [循环差集与对称区组设计](msc-05-cyclic-difference-sets-and-symmetric-designs/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -68,6 +69,8 @@
 - [有限半群与 Green 关系](msc-20-finite-semigroups-and-green-relations/README.md)
 - [Goldie 环与经典右商环](msc-16-goldie-rings-and-classical-quotients/README.md)
 - [拓扑群的度量化与完备化](msc-22-topological-groups-metrization-and-completion/README.md)
+- [微分代数与一阶 Picard–Vessiot 扩张](msc-12-differential-algebra-and-picard-vessiot/README.md)
+- [置换群与本原性](msc-20-permutation-groups-and-primitivity/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -100,6 +103,7 @@
 - [度量等分布与正规数](msc-11-metric-equidistribution-and-normal-numbers/README.md)
 - [无理数与有理逼近](msc-11-irrationality-and-rational-approximation/README.md)
 - [二次型与 Witt 理论](msc-11-quadratic-forms-and-witt-theory/README.md)
+- [二次数域与理想类群](msc-11-quadratic-number-fields-and-ideal-classes/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -143,6 +147,11 @@
 - [时间尺度上的微积分](msc-26-time-scale-calculus/README.md)
 - [万有全纯函数与 Taylor 级数](msc-30-universal-holomorphic-functions/README.md)
 - [单调容量与 Choquet 积分](msc-28-choquet-integration/README.md)
+- [Gevrey 光滑性与准解析类](msc-26-gevrey-and-quasianalytic-classes/README.md)
+- [方格上的离散解析函数](msc-30-discrete-analytic-functions/README.md)
+- [调和层与公理势论](msc-31-harmonic-sheaves-and-measures/README.md)
+- [不完全 Gamma 函数的数值求值](msc-33-incomplete-gamma-evaluation/README.md)
+- [Stieltjes–Wigert 多项式与对数正态矩](msc-33-stieltjes-wigert-polynomials/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -161,6 +170,7 @@
 - [局部紧阿贝尔群上的调和分析](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
 - [非阿基米德 Banach 空间与算子](msc-46-non-archimedean-banach-spaces/README.md)
 - [积分方程的 Nyström 近似](msc-45-nystrom-integral-equation-approximation/README.md)
+- [带对合的 Banach 代数](msc-46-involutive-banach-algebras/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -179,6 +189,8 @@
 - [随机 Volterra 方程](msc-45-stochastic-volterra-equations/README.md)
 - [Sturm–Liouville 理论](msc-34-sturm-liouville-theory/README.md)
 - [混合型偏微分方程](msc-35-mixed-type-partial-differential-equations/README.md)
+- [随机系数常微分方程](msc-34-random-ordinary-differential-equations/README.md)
+- [算术动力系统](msc-37-arithmetic-dynamics/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -284,6 +296,10 @@
 - [有限统计模型的信息几何](msc-62-information-geometry/README.md)
 - [Poisson 计数与背景扣除](msc-62-poisson-counting-and-background/README.md)
 - [稳健参数设计](msc-62-robust-parameter-design/README.md)
+- [模糊聚类](msc-62-fuzzy-clustering/README.md)
+- [线性回归的影响诊断](msc-62-regression-influence-diagnostics/README.md)
+- [高斯均值的同时比较](msc-62-simultaneous-comparisons/README.md)
+- [流式分位数摘要](msc-62-streaming-quantile-summaries/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -367,6 +383,11 @@
 - [标量–张量引力的数学](msc-83-scalar-tensor-gravity/README.md)
 - [热浮力对流的数学](msc-76-thermal-convection/README.md)
 - [Maxwell 交错差分的数学](msc-78-maxwell-staggered-grid/README.md)
+- [随机振动的数学](msc-70-random-vibrations/README.md)
+- [狭义相对论流体的数学](msc-76-special-relativistic-fluids/README.md)
+- [非线性光学频率转换的数学](msc-78-nonlinear-optical-frequency-conversion/README.md)
+- [两模量子光学干涉](msc-81-quantum-optical-interference/README.md)
+- [有限自旋系统的蒙特卡洛方法](msc-82-monte-carlo-for-spin-systems/README.md)
 
 <a name="applied-modeling"></a>
 
