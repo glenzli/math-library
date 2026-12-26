@@ -39,6 +39,16 @@
       "title": "第五章　从各项分数的截集读出综合等级"
     },
     {
+      "id": "mamdani-rule-aggregation-and-exact-centroids",
+      "file": "06_mamdani_rule_aggregation_and_exact_centroids.md",
+      "title": "第六章　把多条规则的输出合成一张程度图"
+    },
+    {
+      "id": "centroid-stability-and-input-intervals",
+      "file": "07_centroid_stability_and_input_intervals.md",
+      "title": "第七章　规则等级有误差时，重心还能读到多准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

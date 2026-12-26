@@ -14,3 +14,8 @@
 
 4. [由单个状态的可能性给事件划界](04_possibility_and_necessity_measures.md)
 5. [从各项分数的截集读出综合等级](05_sugeno_integral_and_score_cuts.md)
+
+第六章把有限个规则的后件合成为输出区间上的连续程度函数，用分段面积和一阶矩计算重心。第七章追踪规则等级的误差，给重心和它的可定义性建立区间证书。
+
+6. [把多条规则的输出合成一张程度图](06_mamdani_rule_aggregation_and_exact_centroids.md)
+7. [规则等级有误差时，重心还能读到多准](07_centroid_stability_and_input_intervals.md)
