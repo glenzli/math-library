@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 227 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 260 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -59,6 +59,8 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Ore Extensions and Noncommutative Localization](msc-16-ore-extensions-and-localization/README.md)
 - [Jordan Algebras](msc-17-jordan-algebras/README.md)
 - [Groups Acting on Trees](msc-20-groups-acting-on-trees/README.md)
+- [Ordered Fields and Real Closures](msc-12-ordered-fields-and-real-closures/README.md)
+- [Totally Disconnected Locally Compact Groups](msc-22-totally-disconnected-locally-compact-groups/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -77,6 +79,9 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Operads and Multivariable Composition](operad-theory/README.md)
 - [Singularity Theory](singularity-theory/README.md)
 - [Tropical Geometry](tropical-geometry/README.md)
+- [Affine Group Schemes](msc-14-affine-group-schemes/README.md)
+- [Real Algebraic Geometry](msc-14-real-algebraic-geometry/README.md)
+- [Steinberg Groups and Algebraic K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -84,6 +89,7 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 
 - [Classical Number Theory](classical-number-theory/README.md)
 - [Introduction to the Langlands Program](langlands-program/README.md)
+- [Metric Equidistribution and Normal Numbers](msc-11-metric-equidistribution-and-normal-numbers/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -105,6 +111,9 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Extrapolation and Convergence Acceleration](msc-65-extrapolation-and-convergence-acceleration/README.md)
 - [Numerical Complex Analysis](msc-65-numerical-complex-analysis/README.md)
 - [Stable Recurrence Computation and Error Control](msc-65-stable-recurrence-computation/README.md)
+- [Certified Numerical Tables](msc-65-certified-numerical-tables/README.md)
+- [Certified Contour Plotting](msc-65-certified-contour-plotting/README.md)
+- [Numerical Computation Cost Models](msc-65-numerical-computation-cost-models/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -119,6 +128,8 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Spline Theory](spline-theory/README.md)
 - [Newtonian Potential and Capacity](msc-31-newtonian-potential-and-capacity/README.md)
 - [Summability Methods and Tauberian Theorems](msc-40-summability-and-tauberian-theorems/README.md)
+- [Loeb Measure and Hyperfinite Grids](msc-28-loeb-measure/README.md)
+- [Quaternionic Slice-Regular Functions](msc-30-quaternionic-slice-regular-functions/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -134,6 +145,7 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Nonlinear Functional Analysis](nonlinear-functional-analysis/README.md)
 - [Operator Algebras](operator-algebras/README.md)
 - [Wavelet Analysis](wavelet-analysis/README.md)
+- [Harmonic Analysis on Locally Compact Abelian Groups](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -146,6 +158,8 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematical Homogenization](mathematical-homogenization/README.md)
 - [Topological Dynamics](topological-dynamics/README.md)
 - [Delay Differential Equations](msc-34-delay-differential-equations/README.md)
+- [Subelliptic Equations](msc-35-subelliptic-equations/README.md)
+- [Random Dynamical Systems](msc-37-random-dynamical-systems/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -176,6 +190,16 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Spectral Geometry](spectral-geometry/README.md)
 - [Symplectic Geometry](symplectic-geometry/README.md)
 - [Three-Manifold Topology](three-manifold-topology/README.md)
+- [Finite Distance Geometry](msc-51-distance-geometry/README.md)
+- [Ordered Geometry](msc-51-ordered-geometry/README.md)
+- [Vertices of Plane Curves](msc-51-vertices-of-plane-curves/README.md)
+- [Equal-Disk Packings in the Plane](msc-52-planar-disk-packings/README.md)
+- [Plane Curve-Shortening Flow](msc-53-curve-shortening-flow/README.md)
+- [Ricci Flow](msc-53-ricci-flow/README.md)
+- [Nonstandard Topology of Metric Spaces](msc-54-nonstandard-topology/README.md)
+- [Local Homology and Homology Manifolds](msc-57-homology-manifolds/README.md)
+- [Banach Manifolds and Nonlinear Differentiation](msc-58-banach-manifolds/README.md)
+- [Lie Groupoids and Local Symmetry](msc-58-lie-groupoids/README.md)
 
 <a name="probability-statistics-and-information"></a>
 
@@ -225,6 +249,10 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Statistical Tables and Certified Quantiles](msc-62-quantile-tables-and-certified-tails/README.md)
 - [Statistical Graphics and Finite-Sample Calibration](msc-62-statistical-graphics-and-calibration/README.md)
 - [Statistical Process Monitoring and Control Charts](msc-62-statistical-process-monitoring/README.md)
+- [Path Signatures and Shuffle Identities](msc-60-path-signatures-and-shuffle-identities/README.md)
+- [Random Walks in Random Environments](msc-60-random-walks-in-random-environments/README.md)
+- [Mathematical Psychometrics](msc-62-statistical-psychometrics/README.md)
+- [Statistics in Metric Spaces](msc-62-statistics-in-metric-spaces/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -263,6 +291,7 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Social Choice and Voting](msc-91-social-choice-and-voting/README.md)
 - [Discrete Switched Dynamical Systems](msc-93-switched-dynamical-systems/README.md)
 - [Dynamic Asset Pricing on Finite Trees](msc-91-dynamic-asset-pricing/README.md)
+- [Continuous-Time Deterministic Optimal Control](msc-49-deterministic-optimal-control/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -297,6 +326,10 @@ This catalog lists 227 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Elastic Contact and Dry Friction](msc-74-elastic-contact-and-friction/README.md)
 - [Mathematics of Free Scalar Quantum Fields](msc-81-free-scalar-quantum-fields/README.md)
 - [Circle Reduction in Kaluza–Klein Geometry](msc-83-circle-reduction-in-kaluza-klein-geometry/README.md)
+- [Mathematics of Small-Strain Plasticity](msc-74-small-strain-plasticity/README.md)
+- [Two-Point Energy Balance in Homogeneous Turbulence](msc-76-homogeneous-turbulence/README.md)
+- [Mathematics of Electrostatic Plasma](msc-82-electrostatic-plasma-models/README.md)
+- [Mathematics of Astronomical Radiative Transfer](msc-85-astronomical-radiative-transfer/README.md)
 
 <a name="applied-modeling"></a>
 

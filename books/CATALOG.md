@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 227 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 260 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -59,6 +59,8 @@
 - [Ore 扩张与非交换局部化](msc-16-ore-extensions-and-localization/README.md)
 - [Jordan 代数](msc-17-jordan-algebras/README.md)
 - [树上的群作用](msc-20-groups-acting-on-trees/README.md)
+- [有序域与实闭包](msc-12-ordered-fields-and-real-closures/README.md)
+- [全不连通局部紧群](msc-22-totally-disconnected-locally-compact-groups/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -77,6 +79,9 @@
 - [Operad 与多元复合](operad-theory/README.md)
 - [奇点理论](singularity-theory/README.md)
 - [热带几何](tropical-geometry/README.md)
+- [仿射群概形](msc-14-affine-group-schemes/README.md)
+- [实代数几何](msc-14-real-algebraic-geometry/README.md)
+- [Steinberg 群与代数 K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -84,6 +89,7 @@
 
 - [经典数论](classical-number-theory/README.md)
 - [Langlands 纲领入门](langlands-program/README.md)
+- [度量等分布与正规数](msc-11-metric-equidistribution-and-normal-numbers/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -105,6 +111,9 @@
 - [外推与收敛加速](msc-65-extrapolation-and-convergence-acceleration/README.md)
 - [数值复分析](msc-65-numerical-complex-analysis/README.md)
 - [递推计算的稳定性与误差控制](msc-65-stable-recurrence-computation/README.md)
+- [可认证数表的生成与查用](msc-65-certified-numerical-tables/README.md)
+- [怎样给等值线作图附上误差保证](msc-65-certified-contour-plotting/README.md)
+- [数值计算的成本模型](msc-65-numerical-computation-cost-models/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -119,6 +128,8 @@
 - [样条理论](spline-theory/README.md)
 - [牛顿位势与容量](msc-31-newtonian-potential-and-capacity/README.md)
 - [求和方法与 Tauber 定理](msc-40-summability-and-tauberian-theorems/README.md)
+- [Loeb 测度与超有限网格](msc-28-loeb-measure/README.md)
+- [四元数切片正则函数](msc-30-quaternionic-slice-regular-functions/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -134,6 +145,7 @@
 - [非线性泛函分析](nonlinear-functional-analysis/README.md)
 - [算子代数](operator-algebras/README.md)
 - [小波分析](wavelet-analysis/README.md)
+- [局部紧阿贝尔群上的调和分析](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -146,6 +158,8 @@
 - [数学均匀化](mathematical-homogenization/README.md)
 - [拓扑动力系统](topological-dynamics/README.md)
 - [延迟微分方程](msc-34-delay-differential-equations/README.md)
+- [次椭圆方程](msc-35-subelliptic-equations/README.md)
+- [随机动力系统](msc-37-random-dynamical-systems/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -176,6 +190,16 @@
 - [谱几何](spectral-geometry/README.md)
 - [辛几何](symplectic-geometry/README.md)
 - [三维流形拓扑](three-manifold-topology/README.md)
+- [有限距离几何](msc-51-distance-geometry/README.md)
+- [有序几何](msc-51-ordered-geometry/README.md)
+- [平面曲线的顶点](msc-51-vertices-of-plane-curves/README.md)
+- [平面等圆盘堆积](msc-52-planar-disk-packings/README.md)
+- [平面曲线缩短流](msc-53-curve-shortening-flow/README.md)
+- [Ricci 流](msc-53-ricci-flow/README.md)
+- [度量空间的非标准拓扑](msc-54-nonstandard-topology/README.md)
+- [局部同调与同调流形](msc-57-homology-manifolds/README.md)
+- [Banach 流形与非线性微分](msc-58-banach-manifolds/README.md)
+- [Lie 群胚与局部对称](msc-58-lie-groupoids/README.md)
 
 <a name="probability-statistics-and-information"></a>
 
@@ -225,6 +249,10 @@
 - [统计数表与有证分位数](msc-62-quantile-tables-and-certified-tails/README.md)
 - [统计图形与有限样本校准](msc-62-statistical-graphics-and-calibration/README.md)
 - [统计过程监测与控制图](msc-62-statistical-process-monitoring/README.md)
+- [路径签名与交织恒等式](msc-60-path-signatures-and-shuffle-identities/README.md)
+- [随机环境中的随机游走](msc-60-random-walks-in-random-environments/README.md)
+- [数理心理测量](msc-62-statistical-psychometrics/README.md)
+- [度量空间中的统计](msc-62-statistics-in-metric-spaces/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -263,6 +291,7 @@
 - [社会选择与投票的数学](msc-91-social-choice-and-voting/README.md)
 - [离散切换动力系统](msc-93-switched-dynamical-systems/README.md)
 - [有限树上的动态资产定价](msc-91-dynamic-asset-pricing/README.md)
+- [连续时间确定性最优控制](msc-49-deterministic-optimal-control/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -297,6 +326,10 @@
 - [弹性接触与干摩擦的数学](msc-74-elastic-contact-and-friction/README.md)
 - [自由标量量子场的数学](msc-81-free-scalar-quantum-fields/README.md)
 - [Kaluza–Klein 圆纤维约化的数学](msc-83-circle-reduction-in-kaluza-klein-geometry/README.md)
+- [小应变塑性的数学](msc-74-small-strain-plasticity/README.md)
+- [均匀湍流的两点能量平衡](msc-76-homogeneous-turbulence/README.md)
+- [静电等离子体的数学](msc-82-electrostatic-plasma-models/README.md)
+- [天体辐射输运的数学](msc-85-astronomical-radiative-transfer/README.md)
 
 <a name="applied-modeling"></a>
 
