@@ -21,3 +21,5 @@
 
 6. [给阵列的行和列同时加上检查](06_product_codes_and_local_erasure_recovery.md)
 7. [从空格连成的图读出阵列的恢复能力](07_erasure_graphs_for_parity_product_codes.md)
+
+8. [每次少读几处，对最坏的擦除有什么代价](08_repair_locality_and_distance_rank_bound.md)

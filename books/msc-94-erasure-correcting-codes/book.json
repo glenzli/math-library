@@ -49,6 +49,11 @@
       "title": "第七章　从空格连成的图读出阵列的恢复能力"
     },
     {
+      "id": "repair-locality-and-distance-rank-bound",
+      "file": "08_repair_locality_and_distance_rank_bound.md",
+      "title": "第八章　每次少读几处，对最坏的擦除有什么代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
