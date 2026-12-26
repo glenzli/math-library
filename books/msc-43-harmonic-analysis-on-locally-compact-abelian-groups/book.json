@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "id": "msc-43-harmonic-analysis-on-locally-compact-abelian-groups",
+  "title": "局部紧阿贝尔群上的调和分析",
+  "description": "Haar 测度、特征标对偶与紧逆极限群的傅里叶展开。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "translation-invariance-and-haar-measure",
+      "title": "第一章　换一个原点以后怎样积分",
+      "file": "01_translation_invariance_and_haar_measure.md"
+    },
+    {
+      "id": "character-duals-and-subgroup-annihilators",
+      "title": "第二章　平移可以被哪些频率辨认",
+      "file": "02_character_duals_and_subgroup_annihilators.md"
+    },
+    {
+      "id": "fourier-analysis-on-binary-inverse-limits",
+      "title": "第三章　用越来越细的有限商读出傅里叶系数",
+      "file": "03_fourier_analysis_on_binary_inverse_limits.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
