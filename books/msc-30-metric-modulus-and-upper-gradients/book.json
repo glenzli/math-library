@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-30-metric-modulus-and-upper-gradients",
+  "title": "度量空间的曲线族模与弱上梯度",
+  "description": "用曲线积分约束定义 p-模，以零模刻画异常曲线，并证明弱上梯度的曲线收敛性质。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "curve-modulus-and-metric-distortion",
+      "file": "01_curve_modulus_and_metric_distortion.md",
+      "title": "第一章　怎样给一族曲线计量"
+    },
+    {
+      "id": "fuglede-and-weak-upper-gradients",
+      "file": "02_fuglede_and_weak_upper_gradients.md",
+      "title": "第二章　弱上梯度沿哪些曲线控制函数变化"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
