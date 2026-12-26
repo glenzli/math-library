@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-hermite-proof-of-transcendence",
+  "title": "Hermite 的 e 超越性证明",
+  "description": "由多端点的导数整除与固定区间上的阶乘估计，完成 e 及其非零有理幂的超越性证明。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "endpoint-divisibility-and-integral-identity",
+      "file": "01_endpoint_divisibility_and_integral_identity.md",
+      "title": "第一章　把整数指数的端点值分成两种整除情形"
+    },
+    {
+      "id": "transcendence-of-e-and-rational-powers",
+      "file": "02_transcendence_of_e_and_rational_powers.md",
+      "title": "第二章　一个非零整数不可能被阶乘压到一以下"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
