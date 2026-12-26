@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-45-nystrom-integral-equation-approximation",
+  "title": "积分方程的 Nyström 近似",
+  "description": "连续核的中点求积、集体紧稳定性和解误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "midpoint-nystrom-operators",
+      "title": "第一章　把积分换成有限次读数",
+      "file": "01_midpoint_nystrom_operators.md"
+    },
+    {
+      "id": "stability-and-midpoint-error",
+      "title": "第二章　节点加密以后怎样保证解也靠近",
+      "file": "02_stability_and_midpoint_error.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
