@@ -217,6 +217,34 @@
 209. [Bernoulli 移位的本质自由、混合与群测度空间例子](209_bernoulli_shift_free_mixing_group_measure_space_examples.md)
 210. [整数 Bernoulli 移位的稀有标记与嵌套有限轨道切分](210_bernoulli_z_marker_finite_orbit_segments.md)
 211. [整数 Bernoulli 群测度空间的递增有限矩阵逼近](211_bernoulli_z_hyperfinite_factor_nested_matrix_approximations.md)
+212. [不变均值、Reiter 逼近与 Følner 集的等价性](212_amenability_to_folner_reiter_level_sets.md)
+213. [概率保测可和群交叉积的半离散性与内射性判别](213_pmp_amenable_crossed_product_semidiscrete_injectivity.md)
+214. [交换群遍历作用中的群代数 MASA 与 Fourier 期望](214_group_algebra_masa_inside_abelian_pmp_crossed_products.md)
+215. [混合作用与群代数包含的混合性和奇异性](215_mixing_action_group_masa_singularity.md)
+216. [二值 Bernoulli 移位的 Walsh 基与自由群作用谱隙](216_bernoulli_walsh_basis_and_free_group_spectral_gap.md)
+217. [自由群 Bernoulli 因子的双重谱隙与非 Gamma 刚性](217_free_group_bernoulli_crossed_product_fullness_and_no_gamma.md)
+218. [二值 Bernoulli 交叉积与有限灯配置的花环积群因子](218_bernoulli_crossed_product_wreath_product_group_factor.md)
+219. [花环积群的树墙距离与 Haagerup 完全正紧逼近](219_wreath_product_tree_walls_haagerup_approximation.md)
+220. [树墙的仿射余循环、群 Fourier 导子与闭能量形式](220_wall_cocycle_fourier_derivation_and_dirichlet_form.md)
+221. [Markov 半群的预解式、完整收缩律和 Poincaré 不等式](221_markov_resolvent_spectral_gap_and_poincare_inequality.md)
+222. [墙长度的分数幂、从属 Markov 半群与非 Schatten 紧逼近](222_fractional_wall_generators_and_compact_subordination.md)
+223. [花环积树墙长度的生成函数与热迹收敛的精确阈值](223_wreath_length_growth_series_and_heat_trace_threshold.md)
+224. [群测度空间函数对角的基本构造与半有限矩阵迹](224_pmp_cartan_basic_construction_and_semifinite_trace.md)
+225. [群测度空间基本构造中的相对可和性与不变均值](225_relative_amenability_basic_construction_invariant_means.md)
+226. [作用子群交叉积的陪集矩阵基本构造](226_crossed_subgroup_basic_construction_coset_matrix_model.md)
+227. [有限陪集轨道、基本构造不变投影与有限矩阵交织](227_finite_coset_orbits_and_intertwining_into_subgroup_crossed_products.md)
+228. [离散群集合的可和作用、Reiter 条件与 Følner 集](228_amenable_coset_actions_reiter_and_folner.md)
+229. [作用子群交叉积之间的相对可和性与共可和子群](229_relative_amenability_over_subgroup_crossed_products_coamenability.md)
+230. [无限陪集轨道的有限集逃逸与相对 Fourier 混合酉元](230_coset_escape_and_relative_fourier_mixing_unitaries.md)
+231. [基本构造中的有限迹投影与酉混合判据](231_basic_construction_finite_trace_projection_and_unitary_mixing_criterion.md)
+232. [有限迹投影的中心裁切与有限矩阵模实现](232_finite_trace_projection_central_cut_and_finite_amplification.md)
+233. [平方可积交织行的极分解与有限角交织判据](233_square_integrable_intertwiner_polar_decomposition_and_full_criterion.md)
+234. [二值乘积噪声半群与尖锐的二至四范数超收缩](234_binary_noise_semigroup_and_sharp_l2_l4_hypercontractivity.md)
+235. [Bernoulli 噪声的交叉积延拓、相对 Poincaré 谱隙与非紧性](235_bernoulli_noise_crossed_product_relative_poincare_and_noncompactness.md)
+236. [二值乘积计数能量的尖锐对数 Sobolev 不等式](236_binary_log_sobolev_inequality_sharp_tensorization.md)
+237. [Gross 微分方法与二值噪声的一般尖锐超收缩参数](237_gross_hypercontractivity_sharp_general_p_q.md)
+238. [一般离散群 Bernoulli 作用的 Koopman 谱隙与不可和性](238_bernoulli_koopman_regular_spectral_gap_nonamenable_groups.md)
+239. [Følner 多数决集合与可和 Bernoulli 作用的强遍历性失败](239_folner_majority_sets_amenable_bernoulli_failure_strong_ergodicity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -419,3 +447,31 @@ Fock 创建消去与保持算子累积量模型，紧支撑自由无限可分的
 第二百零八至二百零九章建立概率保测群测度空间的忠实正规规范迹、可测Cartan与II1因子判据，再构造任意无限群Bernoulli移位的无原子、本质自由、混合遍历和交叉矩。
 
 第二百一十至二百一十一章从整数Bernoulli稀有标记构造嵌套有界轨道段及可测塔，建立塔矩阵单位、相容底分区精修与递增有限维强逼近，构造证明超有限II1。
+
+第二百一十二至二百一十三章：不变均值、Reiter概率和Følner条件的等价性，以及概率保测可和群交叉积的正规完全正矩阵逼近与内射性判别。
+
+第二百一十四至二百一十五章：概率保测交叉积的群代数期望、交换群遍历作用的群MASA与无原子性、动力混合等价于包含混合，以及奇异MASA和特征函数反例。
+
+第二百一十六至二百一十七章：Bernoulli Walsh基及自由群正则谱隙、强遍历性、共轭和函数谱隙合成全交叉积交换子估计、中心序列刚性和非Gamma。
+
+第二百一十八至二百一十九章：Bernoulli交叉积与花环积群因子的显式同构、ICC和可和性，以及树墙适当距离、衰减正定函数和Haagerup紧逼近。
+
+第二百二十至二百二十一章：墙距离余循环、Hilbert双模闭Fourier导子/生成算子、Markov预解式、完全Dirichlet收缩律和最优Poincaré谱隙。
+
+第二百二十二至二百二十三章：分数墙长度正定性和Markov从属半群虽紧却无Schatten性；树配置/标记路径生成函数及墙长度热迹精确阈值。
+
+第二百二十四至二百二十五章：群测度空间基本构造的群矩阵实现、正规半有限迹与Jones乘积公式；Følner有限窗口中心态和作用子群相对可和性判别。
+
+第二百二十六至二百二十七章：子群交叉积陪集矩阵基本构造和半有限迹；有限陪集轨道等价于有限迹相对交换子及全子代数有限矩阵交织。
+
+第二百二十八至二百二十九章：离散集合Reiter/Følner与不变均值等价、共可和子群；基于陪集矩阵的相对可和性完整判别及与绝对内射和有限交织的区别。
+
+第二百三十至二百三十一章：无限陪集轨道的凸包逃逸、相对Fourier混合酉元；任意子代数在具体基本构造中的有限迹投影—混合酉元等价判据。
+
+第二百三十二至二百三十三章：有限迹投影中心裁切进入有限矩阵角、平方可积交织行；隶属算子极分解提取有界部分等距交织、完整有限角判据。
+
+第二百三十四至二百三十五章：二值噪声正规Markov半群与尖锐二至四超收缩；Bernoulli交叉积配置噪声、相对Poincaré和非紧性/全局超收缩失败。
+
+第二百三十六至二百三十七章：尖锐二值对数Sobolev不等式张量化和无限能量域；Gross移动指数微分方法及完整最优p至q噪声超收缩曲线。
+
+第二百三十八至二百三十九章：任意不可和群的Bernoulli Koopman谱隙、有限稳定子准正规嵌入；可和群Følner多数决集合、强遍历完整分类及Gamma中心序列。
