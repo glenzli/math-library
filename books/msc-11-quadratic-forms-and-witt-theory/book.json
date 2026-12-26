@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-quadratic-forms-and-witt-theory",
+  "title": "二次型与 Witt 理论",
+  "description": "从迷向向量的双曲分裂和 Witt 消去出发，理解实 Witt 群与有理二元型的表示值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hyperbolic-splitting-and-witt-cancellation",
+      "file": "01_hyperbolic_splitting_and_witt_cancellation.md",
+      "title": "第一章　怎样从一个零值向量拆出双曲平面"
+    },
+    {
+      "id": "witt-groups-and-rational-binary-forms",
+      "file": "02_witt_groups_and_rational_binary_forms.md",
+      "title": "第二章　签名什么时候决定一个 Witt 类"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
