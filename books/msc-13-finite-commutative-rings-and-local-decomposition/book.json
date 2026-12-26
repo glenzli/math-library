@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-finite-commutative-rings-and-local-decomposition",
+  "title": "有限交换环与局部分解",
+  "description": "证明有限交换环的局部直积分解，计算有限链环的理想、剩余域层次与单位。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "local-factors",
+      "file": "01_finite_rings_and_local_factors.md",
+      "title": "第一章　用极大理想分离有限交换环的局部因子"
+    },
+    {
+      "id": "chain-rings",
+      "file": "02_finite_chain_rings_and_ideal_layers.md",
+      "title": "第二章　用一个生成元读出局部环的理想层"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
