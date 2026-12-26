@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-15-totally-positive-matrices",
+  "title": "全正矩阵与变号递减",
+  "description": "用有序子式和广义 Vandermonde 矩阵证明全非负线性变换的变号递减定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "ordered-minors-and-products",
+      "file": "01_ordered_minors_and_products.md",
+      "title": "第一章　有序子式与全非负矩阵的乘积"
+    },
+    {
+      "id": "generalized-vandermonde-and-smoothing",
+      "file": "02_generalized_vandermonde_and_smoothing.md",
+      "title": "第二章　广义 Vandermonde 矩阵与严格子式"
+    },
+    {
+      "id": "variation-diminution",
+      "file": "03_variation_diminution.md",
+      "title": "第三章　从列的符号块证明变号递减"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
