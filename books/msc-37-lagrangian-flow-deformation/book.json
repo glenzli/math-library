@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-37-lagrangian-flow-deformation",
+  "title": "平面流的 Lagrange 变形",
+  "description": "平面不可压流的变形梯度、有限时间伸长与被动标量梯度，以及周期剪切的长期速率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "flow-variation-and-finite-time-stretching",
+      "file": "01_flow_variation_and_finite_time_stretching.md"
+    },
+    {
+      "id": "passive-gradients-and-periodic-shears",
+      "file": "02_passive_gradients_and_periodic_shears.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
