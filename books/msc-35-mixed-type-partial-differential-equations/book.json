@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-35-mixed-type-partial-differential-equations",
+  "title": "混合型偏微分方程",
+  "description": "从 Tricomi 型别变化和跨线条件进入 Airy 模态、Cauchy 反例与椭圆侧边值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "tricomi-types-characteristics-and-matching",
+      "file": "01_tricomi_types_characteristics_and_matching.md"
+    },
+    {
+      "id": "airy-modes-and-cauchy-instability",
+      "file": "02_airy_modes_and_cauchy_instability.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
