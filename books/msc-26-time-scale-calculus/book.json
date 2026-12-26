@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-26-time-scale-calculus",
+  "title": "时间尺度上的微积分",
+  "description": "从闭时间集合的前跳定义 Delta 微分与积分，再统一含连续段和跳跃的一阶标量方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "delta-differentiation-and-integration",
+      "file": "01_delta_differentiation_and_integration.md",
+      "title": "第一章　读数有空档时怎样定义导数与积分"
+    },
+    {
+      "id": "regressive-exponentials-and-first-order-equations",
+      "file": "02_regressive_exponentials_and_first_order_equations.md",
+      "title": "第二章　一阶方程怎样跨过连续段与跳跃"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
