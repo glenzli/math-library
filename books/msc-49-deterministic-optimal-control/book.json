@@ -34,6 +34,16 @@
       "title": "第四章　只改一小段动作，终点的变化从哪里来"
     },
     {
+      "id": "time-discretization-and-euler-bellman",
+      "file": "05_time_discretization_and_euler_bellman.md",
+      "title": "第五章　多少次换挡足以逼近连续控制"
+    },
+    {
+      "id": "state-grids-and-monotone-interpolation",
+      "file": "06_state_grids_and_monotone_interpolation.md",
+      "title": "第六章　车停在两个格点之间，下一步怎样计价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

@@ -10,5 +10,7 @@
 2. [用一条微分不等式核验整段行程](02_hjb_equation_and_feedback_verification.md)
 3. [在值函数的折角上怎样检验方程](03_viscosity_solution_and_comparison.md)
 4. [只改一小段动作，终点的变化从哪里来](04_adjoint_and_pontryagin_minimum_principle.md)
+5. [多少次换挡足以逼近连续控制](05_time_discretization_and_euler_bellman.md)
+6. [车停在两个格点之间，下一步怎样计价](06_state_grids_and_monotone_interpolation.md)
 
 [习题解答](SOLUTIONS.md)

@@ -230,3 +230,106 @@ $$
 等式来自绝对连续函数的乘积法则。所以任意可行控制的成本都不低于 $a^*$。
 
 </div>
+
+## 第五章　多少次换挡足以逼近连续控制
+
+<div data-mb-solution="sol-det-opt-05-01" data-mb-for="det-opt-05-01">
+
+**5.1** 写 $\tau=mh$。若有 $k$ 段取动作 $1$，其余 $m-k$ 段取 $-1$，终态为
+
+$$
+x+kh-(m-k)h=x-\tau+2kh,\qquad k=0,1,\ldots,m .
+$$
+
+每个整数 $k$ 都可以通过选择相应数量的正动作实现。连续时间问题在 $y\in[x-\tau,x+\tau]$ 时可达零误差，因为先取正动作 $(y-x+\tau)/2$ 时间，再取负动作走完余下的时间，恰好到 $y$。目标 $y$ 位于两个相邻离散终点之间或恰好在离散终点上。离散间距为 $2h$，故存在距 $y$ 不超过 $h$ 的离散终点，带截断的目标误差也至多 $h$。两值均非负，因此离散值相对真实值的差在 $[0,h]$ 内。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-05-02" data-mb-for="det-opt-05-02">
+
+**5.2** 真实终点为 $\int_0^1 s\,ds=1/2$。左端 Euler 添加 $h(jh)$，$j=0,\ldots,m-1$，故 $Y_m=h^2m(m-1)/2=(1-h)/2$。真实成本减离散成本为
+
+$$
+\arctan(1/2)-\arctan((1-h)/2).
+$$
+
+在 $[0,1/2]$ 上，$\arctan$ 的导数在 $[4/5,1]$ 内。两个终点之差是 $h/2$，故成本差在 $[2h/5,h/2]$ 内。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-05-03" data-mb-for="det-opt-05-03">
+
+**5.3** 只有在 $\theta$ 与 $kh$ 之间，两个控制取不同动作，且动作之差的绝对值为 $2$。所以 $\|a-a^h\|_{L^1}=2|\theta-kh|\leq h$。原终点是 $x+2\theta-1$，网格控制的终点是 $x+2kh-1$。于是后者减前者的有号误差为 $2(kh-\theta)$，绝对值与上述 $L^1$ 距离相同。当 $\theta$ 正好在两个网格时刻正中，任取其中之一均符合此界。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-05-04" data-mb-for="det-opt-05-04">
+
+**5.4** 若各段选择索引 $j_1,\ldots,j_m\in\{0,\ldots,2q\}$，终点为 $x-1+(j_1+\cdots+j_m)/(mq)$。反过来，对每个整数 $k\in[0,2mq]$，写成 $k=2q\ell+r$，其中 $0\leq r<2q$。先取 $\ell$ 个索引等于 $2q$，若 $r>0$ 再取一个索引等于 $r$，其余取零。若 $\ell=m$ 必有 $r=0$，因此总能用 $m$ 段实现。由此得到所述格点。真实问题可以取常动作 $y-x$ 到达 $y$，所以真实值为零；最接近 $y$ 的离散格点距它至多 $1/(2mq)$，于是离散值与真实值之差至多 $1/(2mq)$。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-05-05" data-mb-for="det-opt-05-05">
+
+**5.5** 时间连续模可取 $\omega_f(h)\leq L_{f,t}h$、$\omega_\ell(h)\leq L_{\ell,t}h$，所以命题 5.3 中
+
+$$
+E_h\leq \tau e^{L_f\tau}(L_{f,t}+L_f M_f)h .
+$$
+
+代入成本界可取
+
+$$
+K=(L_g+\tau L_\ell)\tau e^{L_f\tau}(L_{f,t}+L_f M_f)
++\tau(L_{\ell,t}+L_\ell M_f).
+$$
+
+这个常数控制的是同一条分段常值控制下，把真实轨迹的积分与终端读数换成 Euler 轨迹和左端求和的误差。它没有量化任意可测近优控制改成分段常值控制的误差。
+
+</div>
+
+## 第六章　车停在两个格点之间，下一步怎样计价
+
+<div data-mb-solution="sol-det-opt-06-01" data-mb-for="det-opt-06-01">
+
+**6.1** 对任一坐标 $i$，权重乘积允许先对其余坐标求和，得到 $\sum_\epsilon w_\epsilon\epsilon_i=\theta_i$，因为其余各坐标的两个权重和为 $1$。故
+
+$$
+\sum_\epsilon w_\epsilon z_\epsilon=\delta(k+\theta)=y.
+$$
+
+于是 $\sum_\epsilon w_\epsilon(b\cdot z_\epsilon+c)=b\cdot y+c$，即插值精确。公共面上的公式由两边相同的顶点权重给出，结论也适用于立方体边界。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-06-02" data-mb-for="det-opt-06-02">
+
+**6.2** 单步从 $z=0$ 出发，后继为 $a\in[0,1]$。只用时间网格时，选择 $a=1/3$ 得到成本 $0$，是最小值。状态格点表在 $0$ 和 $1$ 的终值分别为 $1/3$ 和 $2/3$。因此在整个动作可达区间 $[0,1]$ 上，线性插值是 $(1-a)/3+2a/3=(1+a)/3$，由 $a=0$ 取得最小值 $1/3$。网格终值没有在真正的折点 $1/3$ 处取样，所以插值后的最低成本较高。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-06-03" data-mb-for="det-opt-06-03">
+
+**6.3** 记两张表第 $j$ 层的最大范数距离为 $d_j$。在相同先前格点与相同动作下，首步运行成本差至多 $h e_j$，后继点相同，后续插值值之差由命题 6.1 控制在 $d_{j+1}$ 内。取两侧最小值可得 $d_j\leq h e_j+d_{j+1}$。由 $d_m\leq b$ 逐步倒推，得到 $d_0\leq b+h\sum_{j=0}^{m-1}e_j$。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-06-04" data-mb-for="det-opt-06-04">
+
+**6.4** 对每个顶点 $z_\epsilon$，从 $y$ 作一阶 Taylor 展开。沿连接线段积分二阶导数，余项绝对值至多 $\tfrac12M\|z_\epsilon-y\|^2$。对展开加权求和，习题 6.1 中的 $\sum_\epsilon w_\epsilon z_\epsilon=y$ 使一阶项抵消。再按坐标求平方距离的权平均，得到
+
+$$
+\sum_\epsilon w_\epsilon \|z_\epsilon-y\|^2
+=\delta^2\sum_{i=1}^d\bigl[(1-\theta_i)\theta_i^2+\theta_i(1-\theta_i)^2\bigr]
+=\delta^2\sum_{i=1}^d\theta_i(1-\theta_i)\leq d\delta^2/4.
+$$
+
+因此插值误差不超过 $Md\delta^2/8$。若所有 $W_j^D$ 都有统一的 Hessian 界 $M$，每层误差增长项可改为 $Md\delta^2/8$，第 $0$ 层再进行一次插值，总状态误差至多 $(m+1)Md\delta^2/8$。当 $\delta^2/h\to0$ 时这项趋零。
+
+</div>
+
+<div data-mb-solution="sol-det-opt-06-05" data-mb-for="det-opt-06-05">
+
+**6.5** 从任一格点 $z$ 出发，正动作的后继为 $z+\delta/2$，两个插值顶点 $z,z+\delta$ 的权重均为 $1/2$。负动作同样给出 $z-\delta,z$ 两个顶点。这两个动作一起使下一层依赖集从当前每个格点增加左邻、原点和右邻。初层依赖集为 $\{0\}$。如果第 $j$ 层为 $\{k\delta:-j\leq k\leq j,\ k\in\mathbb Z\}$，则下一层的三个平移的并恰好是 $\{k\delta:-(j+1)\leq k\leq j+1,\ k\in\mathbb Z\}$，其中每个格点都来自某个正权插值。因此归纳得第 $j$ 层正好需要 $2j+1$ 个格点。
+
+</div>
