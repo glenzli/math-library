@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-78-electrostatic-boundary-moments",
+  "title": "双边界圆环的静电矩量",
+  "description": "在同心圆环上计算平均通量、双端静电矩量系统与薄环的谱和带宽误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "annular-mean-potential-and-flux",
+      "file": "01_annular_mean_potential_and_flux.md",
+      "title": "第一章　圆环两端的平均电势差怎样决定通量"
+    },
+    {
+      "id": "two-boundary-modes-and-moment-matrix",
+      "file": "02_two_boundary_modes_and_moment_matrix.md",
+      "title": "第二章　同一角模怎样在两个圆之间传递"
+    },
+    {
+      "id": "thin-annulus-limits-and-bandwidth",
+      "file": "03_thin_annulus_limits_and_bandwidth.md",
+      "title": "第三章　两条圆边界靠近时，哪些模式会变得敏感"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

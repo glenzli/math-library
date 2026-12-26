@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-timing-games",
+  "title": "等待退出博弈的数学",
+  "description": "在抽象两方等待模型中求纯均衡、连续指数混合均衡与离散几何均衡。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "waiting-payoffs-and-pure-equilibria",
+      "file": "01_waiting_payoffs_and_pure_equilibria.md",
+      "title": "第一章　何时退出以及何时值得再等"
+    },
+    {
+      "id": "continuous-mixing-and-hazards",
+      "file": "02_continuous_mixing_and_hazards.md",
+      "title": "第二章　让各个退出时刻具有相同的期望收益"
+    },
+    {
+      "id": "geometric-equilibria-on-a-grid",
+      "file": "03_geometric_equilibria_on_a_grid.md",
+      "title": "第三章　离散时间的平局怎样改写均衡"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

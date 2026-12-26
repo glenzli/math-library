@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-granular-stress-models",
+  "title": "干颗粒应力模型的数学",
+  "description": "从二维应力的 Mohr 圆推导库仑屈服条件，再从截面力平衡求解 Janssen 模型及部分摩擦动员的反例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "mohr-circle-and-coulomb-yield",
+      "file": "01_mohr_circle_and_coulomb_yield.md",
+      "title": "第一章　Mohr 圆与正压下的库仑屈服"
+    },
+    {
+      "id": "janssen-balance-and-partial-mobilization",
+      "file": "02_janssen_balance_and_partial_mobilization.md",
+      "title": "第二章　Janssen 平衡与部分摩擦动员"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

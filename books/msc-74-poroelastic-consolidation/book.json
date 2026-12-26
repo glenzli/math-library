@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-poroelastic-consolidation",
+  "title": "一维孔弹性与固结的数学",
+  "description": "从应力与储量的耦合推导固结扩散、边界耗散和封闭端的平均约束。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"poroelastic-energy-and-storage","file":"01_equations_storage_and_energy.md","title":"第一章　应力、孔隙压力和流体储量怎样耦合"},
+    {"id":"drained-load-consolidation","file":"02_drained_load_and_consolidation_modes.md","title":"第二章　排水如何逐渐改变压缩量"},
+    {"id":"sealed-mean-constraint","file":"03_sealed_ends_and_mean_constraints.md","title":"第三章　封闭排水端时的平均约束"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}
