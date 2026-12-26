@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 417 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 446 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -35,6 +35,7 @@
 - [超实数与一元微积分](msc-03-hyperreal-calculus/README.md)
 - [直觉主义线性逻辑的乘法片段](msc-03-multiplicative-linear-logic/README.md)
 - [认识逻辑与公共知识](msc-03-epistemic-logic-and-common-knowledge/README.md)
+- [连续统的四个组合基数](msc-03-cardinal-characteristics-of-the-continuum/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -51,6 +52,7 @@
 - [拉丁方与正交阵列](msc-05-latin-squares-and-orthogonal-arrays/README.md)
 - [循环差集与对称区组设计](msc-05-cyclic-difference-sets-and-symmetric-designs/README.md)
 - [相交族与位移法](msc-05-intersecting-families-and-shifting/README.md)
+- [Bollobás 集合对不等式](msc-05-bollobas-set-pairs-inequality/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -87,6 +89,9 @@
 - [真作用与轨道空间](msc-22-proper-group-actions-and-quotients/README.md)
 - [Leibniz 代数与李商](msc-17-leibniz-algebras-and-lie-quotients/README.md)
 - [离散群胚与作用](msc-20-discrete-groupoids-and-actions/README.md)
+- [有限群的交换概率与生成概率](msc-20-commuting-and-generating-probabilities/README.md)
+- [有限群转移与正规补](msc-20-group-transfer-and-normal-complements/README.md)
+- [紧拓扑半格与序极限](msc-22-compact-semilattices-and-order-limits/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -112,6 +117,7 @@
 - [正特征多项式环的微分算子](msc-13-differential-operators-in-positive-characteristic/README.md)
 - [截断多项式环的超积与进完备化](msc-13-ultraproducts-and-adic-quotients/README.md)
 - [有限交换环与局部分解](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
+- [完备离散赋值环上的 Hensel 提升](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -128,6 +134,7 @@
 - [Sidon 集与不同和](msc-11-sidon-sets-and-distinct-sums/README.md)
 - [Dirichlet 级数与 Riemann ζ 函数](msc-11-dirichlet-series-and-the-riemann-zeta-function/README.md)
 - [勾股三元组与平方数面积](msc-11-pythagorean-triples-and-square-areas/README.md)
+- [Hermite 的 e 超越性证明](msc-11-hermite-proof-of-transcendence/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -186,6 +193,9 @@
 - [Kolmogorov–Arnold 连续叠加定理](msc-26-kolmogorov-superposition/README.md)
 - [度量空间的曲线族模与弱上梯度](msc-30-metric-modulus-and-upper-gradients/README.md)
 - [无穷测度与 Hopf 比值遍历定理](msc-28-infinite-measure-ergodic-theory/README.md)
+- [Sobolev 容量与准连续代表](msc-31-sobolev-capacity-and-quasicontinuity/README.md)
+- [Heisenberg 边界上的 CR 函数与全纯延拓](msc-32-cr-functions-and-heisenberg-extension/README.md)
+- [算子值矩阵求和](msc-40-operator-valued-summability/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -211,6 +221,8 @@
 - [圆周上的谱综合](msc-43-circle-spectral-synthesis/README.md)
 - [Hardy 空间上的复合算子](msc-47-hardy-composition-operators/README.md)
 - [严格正积分算子的主特征值与谱隙](msc-47-positive-integral-operators/README.md)
+- [测试函数空间的严格 LF 拓扑](msc-46-strict-lf-test-function-spaces/README.md)
+- [一致函数代数的字符与边界](msc-46-uniform-algebras-and-boundaries/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -240,6 +252,9 @@
 - [调和圆环的外圈 Cauchy 问题](msc-35-overdetermined-harmonic-boundary-data/README.md)
 - [弱奇异非线性 Volterra 方程](msc-45-nonlinear-weakly-singular-volterra-equations/README.md)
 - [非自治线性演化方程](msc-34-nonautonomous-linear-evolution-equations/README.md)
+- [扩散耦合方程的同步](msc-34-synchronization-of-coupled-equations/README.md)
+- [平面流的 Lagrange 变形](msc-37-lagrangian-flow-deformation/README.md)
+- [Volterra 卷积核的辨识与稳定性](msc-45-volterra-kernel-identification/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -373,6 +388,8 @@
 - [格点样本和的鞍点近似](msc-62-lattice-saddlepoint-probabilities/README.md)
 - [局部平稳时间序列](msc-62-locally-stationary-time-series/README.md)
 - [正态总体的容限区间](msc-62-normal-tolerance-intervals/README.md)
+- [固定置信的序贯选优](msc-62-fixed-confidence-sequential-selection/README.md)
+- [小域估计与 Fay–Herriot 模型](msc-62-small-area-estimation/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -386,6 +403,7 @@
 - [有限状态搜索与启发式规划](msc-68-heuristic-search-and-planning/README.md)
 - [模糊关系与分级推断](msc-94-fuzzy-relations-and-inference/README.md)
 - [外存有序字典与 B 树](msc-68-external-memory-search-trees/README.md)
+- [数据流的频数摘要](msc-68-streaming-frequency-summaries/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -417,6 +435,7 @@
 - [椭圆方程约束优化](msc-49-elliptic-pde-constrained-optimization/README.md)
 - [半定优化：从矩阵约束到最优值证书](msc-90-semidefinite-optimization/README.md)
 - [多项式优化与矩松弛](msc-90-polynomial-optimization-and-moments/README.md)
+- [半无限线性规划：连续约束与有限证书](msc-90-semi-infinite-linear-optimization/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -477,6 +496,12 @@
 - [Ising 模型的精确重整化](msc-82-exact-ising-renormalization/README.md)
 - [方格二聚体的精确计数与概率](msc-82-planar-dimer-models/README.md)
 - [球对称 Einstein–Maxwell 电真空](msc-83-einstein-maxwell-spherical/README.md)
+- [一维压电弹性的数学](msc-74-piezoelectric-elasticity/README.md)
+- [一维孔弹性与固结的数学](msc-74-poroelastic-consolidation/README.md)
+- [一维应变梯度弹性的数学](msc-74-strain-gradient-elasticity/README.md)
+- [干颗粒应力模型的数学](msc-76-granular-stress-models/README.md)
+- [双边界圆环的静电矩量](msc-78-electrostatic-boundary-moments/README.md)
+- [单量子位态层析的数学](msc-81-qubit-state-tomography/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -508,3 +533,7 @@
 - [浅冰流的数学](msc-86-shallow-ice-flow/README.md)
 - [扩散驱动斑图的线性数学](msc-92-diffusion-driven-patterns/README.md)
 - [神经元放电的动力系统](msc-92-neuron-firing-dynamics/README.md)
+- [薄层重力势与反演](msc-86-gravity-potential-inversion/README.md)
+- [联结学习的预测误差动力学](msc-91-associative-learning-dynamics/README.md)
+- [等待退出博弈的数学](msc-91-timing-games/README.md)
+- [怎样从有限数据辨识线性系统](msc-93-linear-system-identification/README.md)

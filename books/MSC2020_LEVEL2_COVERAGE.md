@@ -18,32 +18,32 @@
 | 08 | 08B | 08A | — | 08C |
 | 11 | 11G | 11A, 11B, 11C, 11D, 11E, 11F, 11J, 11K, 11M, 11N, 11P, 11R | — | 11H, 11L, 11S, 11T, 11U, 11Y, 11Z |
 | 12 | 12E, 12F | 12D, 12H, 12J, 12K | — | 12G, 12L |
-| 13 | 13A, 13C, 13D, 13E, 13H, 13J | 13A, 13F, 13H, 13L, 13M, 13N | — | 13B, 13G, 13P |
+| 13 | 13A, 13C, 13D, 13E, 13H, 13J | 13A, 13F, 13H, 13J, 13L, 13M, 13N | — | 13B, 13G, 13P |
 | 14 | 14A, 14B, 14C, 14D, 14E, 14F, 14G, 14H, 14J, 14K, 14L, 14M, 14N, 14Q, 14T | 14A, 14L, 14P, 14R | 14F | — |
 | 15 | — | 15A, 15B | — | — |
 | 16 | 16D, 16E, 16G | 16H, 16P, 16R, 16S, 16U | — | 16B, 16K, 16L, 16N, 16T, 16W, 16Y, 16Z |
 | 17 | — | 17A, 17B, 17C, 17D | — | — |
 | 18 | 18A, 18B, 18C, 18D, 18E, 18F, 18G, 18M, 18N | — | — | — |
 | 19 | — | 19A, 19C, 19D | — | 19B, 19E, 19F, 19G, 19J, 19K, 19L, 19M |
-| 20 | 20A, 20C, 20D, 20K | 20B, 20C, 20E, 20G, 20L, 20M, 20N | — | 20F, 20H, 20J, 20P |
+| 20 | 20A, 20C, 20D, 20K | 20B, 20C, 20D, 20E, 20G, 20L, 20M, 20N, 20P | — | 20F, 20H, 20J |
 | 22 | 22A | 22A, 22C, 22D, 22E, 22F | — | 22B |
 | 26 | 26A, 26D | 26A, 26B, 26E | — | 26C |
 | 28 | 28B, 28C | 28A, 28B, 28D, 28E | 28A | — |
 | 30 | 30B, 30C, 30D, 30E, 30H, 30J | 30A, 30G, 30K, 30L | — | 30F |
 | 31 | 31A, 31E | 31B, 31C, 31D, 31E | — | — |
-| 32 | 32C, 32Q | 32A, 32B | — | 32D, 32E, 32F, 32G, 32H, 32J, 32K, 32L, 32M, 32N, 32P, 32S, 32T, 32U, 32V, 32W |
+| 32 | 32C, 32Q | 32A, 32B, 32V | — | 32D, 32E, 32F, 32G, 32H, 32J, 32K, 32L, 32M, 32N, 32P, 32S, 32T, 32U, 32W |
 | 33 | — | 33B, 33D, 33F | — | 33C, 33E |
-| 34 | 34B, 34C, 34D, 34E, 34M | 34A, 34B, 34F, 34G, 34K, 34L, 34N | — | 34H |
+| 34 | 34B, 34C, 34D, 34E, 34M | 34A, 34B, 34D, 34F, 34G, 34K, 34L, 34N | — | 34H |
 | 35 | 35A, 35B, 35D, 35E, 35F, 35J, 35P, 35R, 35S | 35G, 35H, 35K, 35L, 35M, 35N | 35Q | 35C |
-| 37 | 37A, 37D, 37E, 37G | 37B, 37C, 37H, 37L, 37M, 37P | — | 37F, 37J, 37K, 37N |
+| 37 | 37A, 37D, 37E, 37G | 37B, 37C, 37H, 37L, 37M, 37N, 37P | — | 37F, 37J, 37K |
 | 39 | 39B | 39A | — | — |
-| 40 | 40E | 40A, 40C, 40E, 40G | — | 40B, 40D, 40F, 40H, 40J |
+| 40 | 40E | 40A, 40C, 40E, 40G, 40J | — | 40B, 40D, 40F, 40H |
 | 41 | — | 41A | 41A | — |
 | 42 | 42C | 42A | 42A | 42B |
 | 43 | — | 43A | — | — |
 | 44 | — | 44A | — | — |
-| 45 | 45A | 45D, 45E, 45F, 45G, 45L, 45M, 45R | — | 45B, 45C, 45H, 45J, 45K, 45N, 45P, 45Q |
-| 46 | 46L, 46M | 46B, 46C, 46E, 46K, 46S | — | 46A, 46F, 46G, 46H, 46J, 46N, 46T |
+| 45 | 45A | 45D, 45E, 45F, 45G, 45L, 45M, 45Q, 45R | — | 45B, 45C, 45H, 45J, 45K, 45N, 45P |
+| 46 | 46L, 46M | 46A, 46B, 46C, 46E, 46J, 46K, 46S | — | 46F, 46G, 46H, 46N, 46T |
 | 47 | — | 47A, 47B, 47S | — | 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N |
 | 49 | — | 49J, 49K, 49L | — | 49M, 49N, 49Q, 49R, 49S |
 | 51 | 51D, 51E, 51F, 51K, 51M, 51N | 51A, 51G, 51K, 51L | — | 51B, 51C, 51H, 51J, 51P |
@@ -54,11 +54,11 @@
 | 57 | 57K, 57M, 57N, 57P, 57Q, 57S, 57T, 57Z | 57P, 57R | — | — |
 | 58 | 58E, 58H, 58J, 58K | 58A, 58B, 58C, 58H | — | 58D, 58Z |
 | 60 | 60A, 60B, 60C, 60D, 60E, 60F, 60G, 60H, 60J, 60K, 60L | 60A, 60B, 60E, 60F, 60G, 60J, 60K, 60L | 60F | — |
-| 62 | 62A, 62B, 62C, 62D, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62R | 62A, 62B, 62C, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62Q, 62R | — | — |
+| 62 | 62A, 62B, 62C, 62D, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62R | 62A, 62B, 62C, 62D, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62Q, 62R | — | — |
 | 65 | 65C, 65H, 65J, 65K, 65M, 65N, 65P, 65R, 65T, 65Z | 65A, 65B, 65D, 65E, 65F, 65G, 65L, 65N, 65Q, 65S, 65Y | 65F | — |
-| 68 | 68M, 68N, 68R, 68U, 68V, 68W | 68P, 68Q, 68T | — | — |
+| 68 | 68M, 68N, 68R, 68U, 68V, 68W | 68P, 68Q, 68T, 68W | — | — |
 | 70 | 70E | 70B, 70H, 70J, 70L, 70S | — | 70A, 70C, 70F, 70G, 70K, 70M, 70P, 70Q |
-| 74 | 74K | 74A, 74C, 74M, 74P, 74R | — | 74B, 74D, 74E, 74F, 74G, 74H, 74J, 74L, 74N, 74Q, 74S |
+| 74 | 74K | 74A, 74C, 74F, 74M, 74P, 74R | — | 74B, 74D, 74E, 74G, 74H, 74J, 74L, 74N, 74Q, 74S |
 | 76 | — | 76A, 76B, 76E, 76F, 76R, 76T, 76W, 76X, 76Y, 76Z | — | 76D, 76G, 76H, 76J, 76K, 76L, 76M, 76N, 76P, 76Q, 76S, 76U, 76V |
 | 78 | — | 78A, 78M | — | — |
 | 80 | 80A | 80A, 80M | — | — |
@@ -74,7 +74,7 @@
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | 97D | — | 97A, 97B, 97C, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
 
-全表唯一代码 534；已有入口 177，新正文章入口 237，新研究导读入口 12（可能交叉）。尚未定位入口 165。2026-12-26 17:22 根从精确已验收、已提交正文复核新增18册、17个二级码新正文入口，其中7个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
+全表唯一代码 534；已有入口 177，新正文章入口 250，新研究导读入口 12（可能交叉）。尚未定位入口 157。2026-12-26 17:37 根从精确已验收、已提交正文复核新增29册、29个二级码新正文入口，其中8个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
 
 ## 具体章证据
 
@@ -83,14 +83,14 @@
 | 03B | [正则逻辑的范畴解释](category-theory/45_exact_completions_relations_allegories_and_regular_logic.md) | [命题与量词](formal-mathematics/02_propositions_and_quantifiers.md)；[第一章　用多重集记录乘法相继式](msc-03-multiplicative-linear-logic/01_multiplicative_sequents_and_resource_balance.md)；[第一章　信息划分与多主体知识](msc-03-epistemic-logic-and-common-knowledge/01_information_partitions_and_multiagent_knowledge.md) | — |
 | 03C | [语法范畴及模型接口](category-theory/44_syntactic_categories_classifying_toposes_and_tripos.md) | — | — |
 | 03D | — | [第一章　预言机计算与图灵归约](msc-03-computability-and-turing-degrees/01_oracle_computation_and_turing_reducibility.md) | — |
-| 03E | [集合层级与小性](condensed-mathematics/volume-1/A_universes_and_size.md) | [集合、函数、关系](logic-and-set-theory/01_sets_relations_and_functions.md) | — |
+| 03E | [集合层级与小性](condensed-mathematics/volume-1/A_universes_and_size.md) | [集合、函数、关系](logic-and-set-theory/01_sets_relations_and_functions.md)；[第一章　最终支配与两种无界性问题](msc-03-cardinal-characteristics-of-the-continuum/01_eventual_domination_and_bounding.md) | — |
 | 03F | — | [依赖指标等式与保表传输（纸笔）](formal-mathematics/06_equality_substitution_and_transport.md)；[第一章　用多重集记录乘法相继式](msc-03-multiplicative-linear-logic/01_multiplicative_sequents_and_resource_balance.md) | [Carleson 定理形式化和语义核对](formal-mathematics/FRONTIER.md) |
 | 03G | [正则逻辑的代数结构](category-theory/45_exact_completions_relations_allegories_and_regular_logic.md) | [第一章　给赋值集合做柱化与坐标替换](msc-03-cylindric-set-algebras/01_cylindrification_and_coordinate_replacement.md) | — |
 | 03H | — | [第一章　超实有序域与有限量的标准部](msc-03-hyperreal-calculus/01_hyperreal_field_and_standard_part.md) | — |
 | 05A | — | [整数系数形式生成函数和计数规则](combinatorics-and-graph-theory/06_generating_functions.md) | — |
 | 05B | [Steiner 三元系与仿射平行类（05B07，必要条件及具体构造）](combinatorics-and-graph-theory/213_steiner_triples_and_affine_resolutions.md) | [第一章　怎样给拉丁矩形续上一行](msc-05-latin-squares-and-orthogonal-arrays/01_latin_rectangles_and_completion.md)；[第一章　怎样用同一个区组的平移覆盖所有点对](msc-05-cyclic-difference-sets-and-symmetric-designs/01_cyclic_difference_sets_and_development.md) | — |
 | 05C | — | [平面图和 Euler 公式](combinatorics-and-graph-theory/04_planar_graphs_and_euler.md) | — |
-| 05D | — | [Mantel 与 Turán 极值定理](combinatorics-and-graph-theory/07_extremal_graphs_and_turan.md)；[第一章　把相交族移向小标号，再数它的大小](msc-05-intersecting-families-and-shifting/01_shifting_and_ekr_bound.md) | [Ramsey 上界](combinatorics-and-graph-theory/FRONTIER.md) |
+| 05D | — | [Mantel 与 Turán 极值定理](combinatorics-and-graph-theory/07_extremal_graphs_and_turan.md)；[第一章　把相交族移向小标号，再数它的大小](msc-05-intersecting-families-and-shifting/01_shifting_and_ekr_bound.md)；[第一章　在一条随机排列中数集合对](msc-05-bollobas-set-pairs-inequality/01_random_permutations_and_set_pairs.md) | [Ramsey 上界](combinatorics-and-graph-theory/FRONTIER.md) |
 | 05E | [Schur 基与 Pieri 乘法（05E05，对称函数）](enumerative-algebraic-combinatorics/05_schur_basis_and_pieri_rule.md) | — | — |
 | 06A | — | [偏序、链、上界和确界](ordered-sets-and-lattices/01_partial_orders_and_bounds.md) | — |
 | 06B | — | [完备格、闭包及 Tarski 不动点](ordered-sets-and-lattices/03_complete_lattices_and_monotone_maps.md) | — |
@@ -105,7 +105,7 @@
 | 11E | — | [第一章　怎样从一个零值向量拆出双曲平面](msc-11-quadratic-forms-and-witt-theory/01_hyperbolic_splitting_and_witt_cancellation.md) | — |
 | 11F | — | [有限群表示作为先修](langlands-program/03_finite_representations_and_invariant_subspaces.md) | — |
 | 11G | [算术张量几何专题入口](arithmetic-tensor-geometry/13_applications.md) | — | — |
-| 11J | — | [第一章　怎样用一个小于一的正整数证明无理性](msc-11-irrationality-and-rational-approximation/01_integer_witnesses_for_irrationality.md) | — |
+| 11J | — | [第一章　怎样用一个小于一的正整数证明无理性](msc-11-irrationality-and-rational-approximation/01_integer_witnesses_for_irrationality.md)；[第一章　把整数指数的端点值分成两种整除情形](msc-11-hermite-proof-of-transcendence/01_endpoint_divisibility_and_integral_identity.md) | — |
 | 11K | — | [第一章　把参数平均以后，怎样得到几乎处处等分布](msc-11-metric-equidistribution-and-normal-numbers/01_orthogonality_and_metric_weyl_theorem.md) | — |
 | 11M | — | [第一章　整数的乘法怎样进入 Dirichlet 级数](msc-11-dirichlet-series-and-the-riemann-zeta-function/01_absolute_convergence_and_euler_products.md) | — |
 | 11N | — | [除数和的平均与基本渐近界](classical-number-theory/03_harmonic_sums_and_arithmetic_means.md) | — |
@@ -123,7 +123,7 @@
 | 13E | [Noether 条件](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
 | 13F | — | [第一章　从整除全序读出赋值环](msc-13-valuation-domains-and-pruefer-rings/01_divisibility_and_valuation_rings.md)；[第一章　用相邻的样值判定多项式是否整值](msc-11-integer-valued-polynomials-and-fixed-divisors/01_newton_basis_and_integer_values.md) | — |
 | 13H | [局部环的先修](abstract-algebra/13_localization_and_base_change.md) | [局部化和局部环](commutative-algebra-and-algebraic-geometry/03_local_rings_and_localization.md) | — |
-| 13J | [完备化](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
+| 13J | [完备化](abstract-algebra/14_noetherian_rings_and_completion.md) | [第一章　把根和互素因子逐阶提升](msc-13-hensel-lifting-over-complete-valuation-rings/01_simple_roots_and_coprime_factorizations.md) | — |
 | 13L | — | [第一章　截断环的超积为何会失去 Noether 性](msc-13-ultraproducts-and-adic-quotients/01_ultraproducts_of_truncated_polynomial_rings.md) | — |
 | 13M | — | [第一章　用极大理想分离有限交换环的局部因子](msc-13-finite-commutative-rings-and-local-decomposition/01_finite_rings_and_local_factors.md) | — |
 | 13N | — | [第一章　用交换子定义微分算子的阶](msc-13-differential-operators-in-positive-characteristic/01_commutators_and_hasse_derivatives.md) | — |
@@ -173,14 +173,15 @@
 | 20A | [群与同态](abstract-algebra/01_groups_and_homomorphisms.md) | — | — |
 | 20B | — | [第一章　传递作用、块系与陪集](msc-20-permutation-groups-and-primitivity/01_transitive_actions_and_block_systems.md) | — |
 | 20C | [表示基础](abstract-algebra/15_group_algebras_and_representations.md) | [Schur 引理与特征标正交](langlands-program/04_schur_lemma_and_characters.md) | — |
-| 20D | [有限群作用及 Sylow](abstract-algebra/03_group_actions_and_sylow.md) | — | — |
+| 20D | [有限群作用及 Sylow](abstract-algebra/03_group_actions_and_sylow.md) | [第一章　从右陪集的循环提取群同态](msc-20-group-transfer-and-normal-complements/01_transfer_from_right_cosets.md) | — |
 | 20E | — | [第一章　从树上的自由作用读出商图的回路](msc-20-groups-acting-on-trees/01_tree_actions_and_free_quotients.md) | — |
 | 20G | — | [第一章　哪些矩阵条件会留下一个群](msc-20-linear-algebraic-groups-and-bruhat-decomposition/01_zariski_closed_matrix_groups.md) | — |
 | 20K | [有限生成阿贝尔群的模论入口](abstract-algebra/10_pid_modules_and_smith_normal_form.md) | — | — |
 | 20L | — | [第一章　从一个对象到另一个对象有几条箭头](msc-20-discrete-groupoids-and-actions/01_discrete_groupoids_and_action_arrows.md) | — |
 | 20M | — | [第一章　从主理想读出半群的层次](msc-20-finite-semigroups-and-green-relations/01_principal_ideals_and_green_relations.md) | — |
 | 20N | — | [第一章　可以消元的乘法怎样得到单位元](msc-20-loops-and-moufang-constructions/01_quasigroups_loops_and_nuclei.md) | — |
-| 22A | [profinite 对象的拓扑先修](point-set-topology/12_profinite_spaces_and_finite_quotients.md) | [第一章　从单位邻域得到左右一致结构](msc-22-topological-groups-metrization-and-completion/01_identity_neighbourhoods_and_group_uniformities.md) | — |
+| 20P | — | [第一章　把有限群中可交换的有序对数两遍](msc-20-commuting-and-generating-probabilities/01_commuting_probability_and_conjugacy.md) | — |
+| 22A | [profinite 对象的拓扑先修](point-set-topology/12_profinite_spaces_and_finite_quotients.md) | [第一章　从单位邻域得到左右一致结构](msc-22-topological-groups-metrization-and-completion/01_identity_neighbourhoods_and_group_uniformities.md)；[第一章　有限次取交以后，极限还在半格里](msc-22-compact-semilattices-and-order-limits/01_compact_meet_semilattices_and_order_limits.md) | — |
 | 22C | — | [第一章　怎样从有限维矩阵商重建紧群](msc-22-compact-groups-and-lie-quotients/01_finite_unitary_quotients_and_inverse_limits.md) | — |
 | 22D | — | [第一章　怎样在邻域里找到紧开子群](msc-22-totally-disconnected-locally-compact-groups/01_compact_open_subgroups_and_van_dantzig.md) | — |
 | 22E | — | [矩阵指数与单参数子群](lie-groups-and-algebras/03_exponential_and_one_parameter_groups.md) | — |
@@ -206,20 +207,21 @@
 | 30L | — | [第一章　怎样给一族曲线计量](msc-30-metric-modulus-and-upper-gradients/01_curve_modulus_and_metric_distortion.md) | — |
 | 31A | [圆盘 Dirichlet 问题的 Poisson 积分](complex-analysis/11_harmonic_functions_and_poisson_integral.md) | — | — |
 | 31B | — | [第一章　球面平均怎样辨认点源](msc-31-newtonian-potential-and-capacity/01_newtonian_kernel_and_spherical_means.md) | — |
-| 31C | — | [第一章　把同一目标的到达机会相除](msc-31-martin-boundary-of-random-walks/01_green_kernels_and_normalized_limits.md) | — |
+| 31C | — | [第一章　把同一目标的到达机会相除](msc-31-martin-boundary-of-random-walks/01_green_kernels_and_normalized_limits.md)；[第一章　把一个集合托到高度一需要多少能量](msc-31-sobolev-capacity-and-quasicontinuity/01_sobolev_capacity_and_point_threshold.md) | — |
 | 31D | — | [第一章　边界值的正延拓怎样给出概率核](msc-31-harmonic-sheaves-and-measures/01_regular_sets_and_harmonic_kernels.md) | — |
 | 31E | [定理 7.2（存在、唯一与比较](analysis-on-fractals/07_weak_dirichlet_problems_and_green_kernel.md)；[37.1 从有限柱容量到任意紧集的能量](analysis-on-fractals/37_sparse_branching_capacity_and_critical_logarithms.md) | [第二章　弱上梯度沿哪些曲线控制函数变化](msc-30-metric-modulus-and-upper-gradients/02_fuglede_and_weak_upper_gradients.md) | — |
 | 32A | — | [圆盘积上的柯西公式和局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) | — |
 | 32B | — | [第一章　有限个解析符号能描述哪些集合](msc-32-semianalytic-and-subanalytic-sets/01_local_signs_and_vanishing_germs.md) | — |
 | 32C | [第三卷复几何专题目录，正文待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
 | 32Q | [复几何专题目录，待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
+| 32V | — | [第一章　在实超曲面上找出复切方向](msc-32-cr-functions-and-heisenberg-extension/01_complex_tangency_and_heisenberg_fields.md) | — |
 | 33B | — | [Gamma 积分及递推](special-functions/01_gamma_function_and_factorials.md) | — |
 | 33D | — | [第一章　对数正态矩怎样变成一串几何零点](msc-33-stieltjes-wigert-polynomials/01_lognormal_moments_and_monic_polynomials.md) | — |
 | 33F | — | [第一章　用正项级数计算靠近原点的一段积分](msc-33-incomplete-gamma-evaluation/01_positive_series_for_the_lower_integral.md) | — |
 | 34A | — | [常系数线性系统](differential-equations-and-computation/03_linear_ode_systems.md)；[第一章　固定跳时、初值与逐段拼接](msc-34-impulsive-ordinary-differential-equations/01_event_times_and_well_posedness.md) | — |
 | 34B | [定理 6.6（存在、唯一及能量估计](partial-differential-equations/06_weak_dirichlet_problem_on_an_interval.md) | [第一章　正规分离边值问题与 Green 恒等式](msc-34-sturm-liouville-theory/01_regular_problems_and_green_identity.md) | — |
 | 34C | [命题 4.2（给定周期附近的返回分支](dynamical-systems/04_poincare_map_and_return_time.md) | — | — |
-| 34D | [定理 5.8（线性化的指数稳定判据](dynamical-systems/05_linearization_at_hyperbolic_sinks.md) | — | — |
+| 34D | [定理 5.8（线性化的指数稳定判据](dynamical-systems/05_linearization_at_hyperbolic_sinks.md) | [第一章　图 Laplace 量与共识速率](msc-34-synchronization-of-coupled-equations/01_graph_laplacians_and_consensus_rates.md) | — |
 | 34E | [定理 31.2（与二阶返回映射匹配的慢方程](dynamical-systems/31_periodic_averaging_primitives_and_slow_time_errors.md) | — | — |
 | 34F | — | [第一章　两态切换路径与停留比例](msc-34-random-ordinary-differential-equations/01_switching_paths_and_occupation_times.md) | — |
 | 34G | — | [第一章　时变有界扰动怎样生成演化族](msc-34-nonautonomous-linear-evolution-equations/01_bounded_time_dependent_perturbations.md) | — |
@@ -252,13 +254,15 @@
 | 37H | — | [第一章　随机迭代、余循环与转移核](msc-37-random-dynamical-systems/01_random_iteration_and_cocycles.md) | — |
 | 37L | — | [第一章　热模态半群、紧化与吸收集](msc-37-infinite-dimensional-dissipative-dynamics/01_heat_semigroups_and_absorbing_sets.md) | — |
 | 37M | — | [第一章　从概率搬运得到转移算子与 Ulam 矩阵](msc-37-computational-ergodic-theory/01_transfer_operators_and_ulam_matrices.md) | — |
+| 37N | — | [第一章　流映射的变分与有限时间伸长](msc-37-lagrangian-flow-deformation/01_flow_variation_and_finite_time_stretching.md) | — |
 | 37P | — | [第一章　有理轨道、分母增长与实逃逸](msc-37-arithmetic-dynamics/01_rational_orbits_and_denominator_growth.md) | — |
 | 39A | — | [一阶线性递推与初值解](difference-and-functional-equations/01_linear_recurrences_and_initial_data.md)；[第一章　Lyness 递推怎样把轨道锁在等值线上](msc-39-integrable-recurrences/01_lyness_recurrence_and_invariant_levels.md) | — |
 | 39B | [二次函数方程的双加极化](difference-and-functional-equations/22_quadratic_functional_equation_and_parallelogram_polarization.md)；[定理 7.4（可测加性函数是直线](difference-and-functional-equations/07_cauchy_jensen_and_regularity.md) | — | — |
 | 40A | — | [数项级数的收敛、绝对收敛及交错判据](mathematical-analysis/08_series_and_absolute_convergence.md) | — |
-| 40C | — | [第一章　什么时候带权读数保留极限](msc-40-summability-and-tauberian-theorems/01_regular_matrix_methods.md) | — |
+| 40C | — | [第一章　什么时候带权读数保留极限](msc-40-summability-and-tauberian-theorems/01_regular_matrix_methods.md)；[第一章　怎样判断算子矩阵传递极限](msc-40-operator-valued-summability/01_row_group_norms_and_regularity.md) | — |
 | 40E | [正测度的 Laplace–Karamata 反向极限](integral-transforms-and-equations/30_power_law_laplace_karamata_tauberian_equivalence.md) | [第三章　怎样从平均值恢复部分和](msc-40-summability-and-tauberian-theorems/03_tauberian_recovery.md) | — |
 | 40G | — | [第二章　等权平均与几何折扣](msc-40-summability-and-tauberian-theorems/02_cesaro_and_abel_summability.md) | — |
+| 40J | — | [第二章　正交方向怎样改变行范数与收敛](msc-40-operator-valued-summability/02_orthogonal_rows_and_weak_limits.md) | — |
 | 41A | — | [Bernstein 一致逼近](approximation-theory/01_bernstein_polynomials_and_uniform_approximation.md) | [再生核空间中的 Bernstein 逼近](approximation-theory/FRONTIER.md) |
 | 42A | — | [Dirichlet、Fejér 核及一致收敛](fourier-and-harmonic-analysis/02_dirichlet_and_fejer_kernels.md) | [Fejér 平均在连续点闭集上一致收敛](fourier-and-harmonic-analysis/FRONTIER.md) |
 | 42C | [定理 2.4（Haar 基与平方误差](wavelet-analysis/02_dyadic_averages_and_continuous_haar_basis.md) | — | — |
@@ -271,10 +275,13 @@
 | 45G | — | [第一章　弱奇异核怎样累积 Picard 迭代](msc-45-nonlinear-weakly-singular-volterra-equations/01_fractional_kernel_and_picard_convergence.md) | — |
 | 45L | — | [第一章　把积分换成有限次读数](msc-45-nystrom-integral-equation-approximation/01_midpoint_nystrom_operators.md) | — |
 | 45M | — | [第二章　周期非线性反馈何时给出多条解](msc-45-periodic-integral-equations/02_nonlinear_periodic_feedback_and_multiplicity.md) | — |
+| 45Q | — | [第一章　怎样从一条响应中确定卷积核](msc-45-volterra-kernel-identification/01_exact_identification_from_a_known_input.md) | — |
 | 45R | — | [第一章　过去的噪声怎样继续影响现在](msc-45-stochastic-volterra-equations/01_stochastic_convolution_and_memory.md) | — |
+| 46A | — | [第一章　测试函数的支撑为什么不能随序列逃走](msc-46-strict-lf-test-function-spaces/01_inductive_limit_and_uniform_support.md) | — |
 | 46B | — | [Banach 完备空间](functional-analysis/01_norms_and_banach_spaces.md) | — |
 | 46C | — | [第一章　正负方向共存时，怎样选一个大的非负空间](msc-46-krein-spaces-and-indefinite-operators/01_fundamental_decompositions_and_nonnegative_graphs.md) | — |
 | 46E | — | [连续泛函与对偶完备性](functional-analysis/03_linear_functionals_and_dual_spaces.md) | — |
+| 46J | — | [第一章　边界上的函数为什么还能在孔里取值](msc-46-uniform-algebras-and-boundaries/01_polynomial_hulls_and_characters.md) | — |
 | 46K | — | [第一章　把群的乘法延伸到绝对可和系数](msc-46-involutive-banach-algebras/01_banach_star_algebras_and_group_convolution.md) | — |
 | 46L | [von Neumann 代数中投影的中心分量比较（46L10）](operator-algebras/54_murray_von_neumann_projection_comparison.md) | — | — |
 | 46M | [liquid 化、连续与正合](condensed-mathematics/volume-4/06_liquid_functional_analysis_examples.md) | — | — |
@@ -350,14 +357,14 @@
 | 62A | [第五章　抽样、估计量与均方误差](probability-and-statistics/05_sampling_and_estimators.md)；[第一章　贝叶斯统计的对象与第一个例子](bayesian-statistics/01_introduction_to_bayesian_statistics.md) | [第一章　分位数图上的点应当落在哪里](msc-62-statistical-graphics-and-calibration/01_order_statistics_and_qq_plots.md) | — |
 | 62B | [充分统计量与无偏估计](probability-and-statistics/11_sufficient_statistics_and_unbiased_estimation.md)；[第十一章　充分统计量与无偏估计](probability-and-statistics/11_sufficient_statistics_and_unbiased_estimation.md)；[第十二章　似然、费舍尔信息与估计下界](probability-and-statistics/12_likelihood_fisher_information_and_estimation.md) | [第一章　从一种读数能否重现另一种](msc-62-comparison-of-statistical-experiments/01_blackwell_comparison.md)；[第一章　概率开平方以后，距离怎样计算](msc-62-information-geometry/01_fisher_metric_and_square_root_sphere.md) | — |
 | 62C | [第一章　贝叶斯统计的对象与第一个例子](bayesian-statistics/01_introduction_to_bayesian_statistics.md)；[第三十八章　这里只有一个异常坐标，为什么仍然很难找出是否有异常](statistical-hypothesis-testing/38_one_sparse_gaussian_testing_and_mixture_risk.md) | [有限统计试验与 Bayes 规则](msc-62-statistical-decision-theory/01_finite_experiments_and_bayes_rules.md) | — |
-| 62D | [不等纳入概率抽样总量估计](survey-sampling/01_introduction_to_survey_sampling.md)；[第一章　不等纳入概率怎样估计总体总量](survey-sampling/01_introduction_to_survey_sampling.md) | — | — |
+| 62D | [不等纳入概率抽样总量估计](survey-sampling/01_introduction_to_survey_sampling.md)；[第一章　不等纳入概率怎样估计总体总量](survey-sampling/01_introduction_to_survey_sampling.md) | [第一章　怎样把直接估计和共同回归合在一起](msc-62-small-area-estimation/01_area_model_and_linear_unbiased_prediction.md) | — |
 | 62E | [第三十五章　指数随机删失的竞争时钟与精确推断](survival-analysis/35_exponential_random_censoring_and_exact_competing_clock.md) | [联合和条件分布的统计先修](probability-and-statistics/04_joint_distributions_and_conditioning.md)；[第一章　和与差同时独立时，原变量是什么分布](msc-62-independence-characterizations-of-distributions/01_independent_sum_and_difference.md)；[第一章　把罕见的格点搬到新分布的中心](msc-62-lattice-saddlepoint-probabilities/01_tilted_lattice_local_normal_bound.md) | — |
 | 62F | [第五章　抽样、估计量与均方误差](probability-and-statistics/05_sampling_and_estimators.md)；[第十二章　似然、费舍尔信息与估计下界](probability-and-statistics/12_likelihood_fisher_information_and_estimation.md)；[第十三章　从极大似然到大样本置信区间](probability-and-statistics/13_maximum_likelihood_and_asymptotic_confidence.md) | [有限参数模型和偏差方差分解](probability-and-statistics/05_sampling_and_estimators.md)；[第一章　在采样前计算选对最优总体的概率](msc-62-ranking-and-selection/01_normal_probability_of_correct_selection.md)；[第一章　怎样保证总体的一定比例低于一个上限](msc-62-normal-tolerance-intervals/01_one_sided_normal_content.md) | — |
 | 62G | [核密度估计](nonparametric-statistics/02_kernel_density_bias_variance.md)；[第二章　从局部计数到核密度估计](nonparametric-statistics/02_kernel_density_bias_variance.md)；[第三章　从窗口中的读数估计一条回归曲线](nonparametric-statistics/03_kernel_regression.md) | [第一章　样本两端之间包含多少总体](msc-62-distribution-free-tolerance-intervals/01_population_content_between_fixed_ranks.md) | — |
 | 62H | [分块高斯条件协方差](multivariate-statistics/02_gaussian_conditional_covariance.md)；[第二章　分块高斯的条件协方差](multivariate-statistics/02_gaussian_conditional_covariance.md)；[第三章　数据点云里的主轴为何是最大投影方差方向](multivariate-statistics/03_principal_components_sample.md) | [第一章　方位和轴线要怎样平均](msc-62-directional-statistics/01_resultant_vectors_and_axes.md)；[第一章　一个样本怎样分给几个簇](msc-62-fuzzy-clustering/01_memberships_and_weighted_centers.md)；[第一章　单看灰度怎样给像素分组](msc-62-statistical-image-segmentation/01_gaussian_pixel_labels.md)；[第一章　协方差标准化后还剩什么](msc-62-multivariate-normality-diagnostics/01_mardia_population_moments.md)；[第一章　沿着给定的树保留两两分布](msc-62-probabilistic-dependence-trees/01_fixed_tree_projection_and_support.md)；[第一章　把列联表的行轮廓画到同一个空间](msc-62-correspondence-analysis-of-contingency-tables/01_profiles_chi_square_distance_and_inertia.md) | — |
 | 62J | [第二十章　如果只估一个对比，信息该往哪里放](design-of-experiments/20_c_optimal_design_and_elfving_geometry.md)；[第三十章　区组装不下所有处理，怎样知道两个处理还能比较](design-of-experiments/30_incomplete_block_information_and_effective_resistance.md) | [最小二乘为线性回归先修](optimization-and-variational-methods/02_projections_and_least_squares.md)；[固定设计与可估对比](msc-62-linear-models-and-estimable-contrasts/01_fixed_design_and_estimable_contrasts.md)；[第一章　删掉一条记录，拟合会移动多少](msc-62-regression-influence-diagnostics/01_case_deletion_and_cook_distance.md)；[第一章　用学生化极差同时比较所有组均值差](msc-62-simultaneous-comparisons/01_studentized_range_and_pairwise_intervals.md)；[第一章　组内读数与批次均值各保留哪种波动](msc-62-variance-components-and-mixed-models/01_gaussian_random_intercepts_and_mean_squares.md)；[第一章　零次数由哪些过程产生](msc-62-zero-altered-count-models/01_zero_truncation_and_identification.md)；[第一章　什么时候逻辑回归没有有限的最大似然估计](msc-62-logistic-separation-and-bias-reduction/01_separation_and_finite_mle.md)；[第一章　先收缩的系数怎样校正一次](msc-62-debiased-sparse-linear-inference/01_lasso_error_and_one_step_correction.md) | — |
 | 62K | [区组随机化](design-of-experiments/02_blocked_randomization.md)；[第一章　四个单位的完全随机分配](design-of-experiments/01_introduction_to_design_of_experiments.md)；[第二章　先配对再抽签究竟改变了什么](design-of-experiments/02_blocked_randomization.md)；[第三章　两个因素一起改变时怎样辨别交互](design-of-experiments/03_factorial_randomization_contrasts.md) | [第一章　把控制设置和噪声水平交叉起来](msc-62-robust-parameter-design/01_crossed_control_noise_designs.md) | — |
-| 62L | [序贯置信序列与误拒控制](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md)；[第十四章　一边看一边决定何时停止，还能控制误拒吗](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md)；[第十八章　一条一条收读数，证据够了能不能提前停](statistical-hypothesis-testing/18_sequential_likelihood_ratio_and_overshoot.md)；[第十九章　只看“通过或不通过”，一共花了多少信息](statistical-hypothesis-testing/19_sequential_information_lower_bounds.md) | [第一章　等到第几个成功，观察了什么](msc-62-inverse-binomial-sampling/01_stopping_on_success_and_unbiased_estimation.md)；[第一章　两次查看的数据怎样合在一起](msc-62-group-sequential-error-spending/01_gaussian_increments_and_finite_boundaries.md) | — |
+| 62L | [序贯置信序列与误拒控制](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md)；[第十四章　一边看一边决定何时停止，还能控制误拒吗](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md)；[第十八章　一条一条收读数，证据够了能不能提前停](statistical-hypothesis-testing/18_sequential_likelihood_ratio_and_overshoot.md)；[第十九章　只看“通过或不通过”，一共花了多少信息](statistical-hypothesis-testing/19_sequential_information_lower_bounds.md) | [第一章　等到第几个成功，观察了什么](msc-62-inverse-binomial-sampling/01_stopping_on_success_and_unbiased_estimation.md)；[第一章　两次查看的数据怎样合在一起](msc-62-group-sequential-error-spending/01_gaussian_increments_and_finite_boundaries.md)；[第一章　边测边淘汰，什么时候可以停](msc-62-fixed-confidence-sequential-selection/01_summable_budgets_and_safe_elimination.md) | — |
 | 62M | [时间序列基础](time-series-analysis/01_introduction_to_time_series_analysis.md)；[第一章　时间序列分析的对象与第一个例子](time-series-analysis/01_introduction_to_time_series_analysis.md)；[第七章　自回归和移动平均混在一起时，怎样认出模型](time-series-analysis/07_arma11_causality_identification.md) | [第一章　固定转移次数后，哪些路径还能出现](msc-62-exact-tests-for-markov-data/01_binary_markov_fibers.md)；[第一章　在一个时刻固定递推系数](msc-62-locally-stationary-time-series/01_frozen_time_autoregression.md) | — |
 | 62N | [右删失与乘积极限](survival-analysis/01_introduction_to_survival_analysis.md)；[第一章　右删失下的风险集与乘积极限](survival-analysis/01_introduction_to_survival_analysis.md)；[第二章　风险集如何累加成累计风险](survival-analysis/02_nelson_aalen.md) | [第一章　从部件的开关推到系统的可靠度](msc-62-structure-and-system-reliability/01_structure_functions_and_component_reliability.md) | — |
 | 62P | [第四十七章　只知道一些试验什么时候停了，还能比较失效速度吗](survival-analysis/47_gehan_rank_loss_for_censored_aft.md) | [第一章　逐批报警的概率与运行长度](msc-62-statistical-process-monitoring/01_batch_alarms_and_run_length.md)；[第一章　总分相同时，答对的是哪一题](msc-62-statistical-psychometrics/01_rasch_model_and_score_conditioning.md)；[第一章　给精度不同的研究分配权重](msc-62-statistical-meta-analysis/01_common_effect_and_exact_q.md)；[第一章　从当期笔数算到总损失](msc-62-actuarial-loss-and-ruin/01_aggregate_losses_and_panjer_recursion.md)；[第一章　低于检出限的样本留下了什么](msc-62-environmental-detection-limits/01_detection_record_and_censored_likelihood.md)；[第一章　两次计数，怎样把背景从信号里分开](msc-62-poisson-counting-and-background/01_on_off_poisson_counts.md)；[第一章　多加一项以后，两组平均计数相差多少](msc-62-item-count-survey-experiments/01_randomization_and_prevalence.md)；[第一章　从赔款发展三角形估计尚未支付的金额](msc-62-chain-ladder-reserving/01_development_triangle_and_chain_ladder.md)；[第一章　怎样用有限样本控制接收与拒收风险](msc-62-finite-lot-acceptance-sampling/01_exact_operating_characteristic.md) | — |
@@ -391,15 +398,16 @@
 | 68T | — | [第一章　计划是一条带代价的路径](msc-68-heuristic-search-and-planning/01_finite_state_paths_and_termination.md) | — |
 | 68U | [仿射像素重映射的多边形裁切与矩算法](mathematical-imaging/24_polygon_overlap_moments_and_conservative_affine_pixels.md) | — | — |
 | 68V | [第四十五章　怎样逐节点核对一份自然演绎证明](formal-mathematics/45_natural_deduction_certificate_checker.md) | — | — |
-| 68W | [非数值图算法的广搜层次和阻塞流正确性](network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md) | — | — |
+| 68W | [非数值图算法的广搜层次和阻塞流正确性](network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md) | [第一章　固定几个计数器，哪些高频项一定留下](msc-68-streaming-frequency-summaries/01_bounded_counters_and_frequency_error.md) | — |
 | 70B | — | [一维位置、速度、加速度](classical-mechanics/01_motion_and_energy.md) | — |
 | 70E | [自由刚体与主轴稳定性](classical-mechanics/13_euler_top_and_principal_axis_stability.md) | — | — |
 | 70H | — | [驻轨和 Lagrange 方程](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) | — |
 | 70J | — | [理想谐振子初值解](classical-mechanics/01_motion_and_energy.md) | — |
 | 70L | — | [第一章　每一记随机力怎样进入位移](msc-70-random-vibrations/01_transient_langevin_oscillator.md) | — |
 | 70S | — | [第一章　只在内部拨动一下，怎样得到场方程](msc-70-classical-field-variations/01_local_actions_and_compactly_supported_variations.md) | — |
-| 74A | — | [小应变、形变梯度和刚体运动](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) | — |
+| 74A | — | [小应变、形变梯度和刚体运动](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md)；[第一章　应变梯度怎样改变变分方程和端部条件](msc-74-strain-gradient-elasticity/01_variation_and_end_conditions.md) | — |
 | 74C | — | [第一章　卸去载荷后，为什么试件还会伸长](msc-74-small-strain-plasticity/01_ideal_uniaxial_plasticity.md) | — |
+| 74F | — | [第一章　标量电焓与两种切线刚度](msc-74-piezoelectric-elasticity/01_electric_enthalpy_and_tangent_stiffness.md)；[第一章　应力、孔隙压力和流体储量怎样耦合](msc-74-poroelastic-consolidation/01_equations_storage_and_energy.md) | — |
 | 74K | [Kirchhoff–Love 薄板能量与边界](mathematical-elasticity/32_kirchhoff_love_plate_energy_and_natural_boundaries.md) | — | — |
 | 74M | — | [第一章　间隙闭合时，哪个支点会开始承载](msc-74-elastic-contact-and-friction/01_normal_gap_and_reaction.md) | — |
 | 74P | — | [第一章　刚度矩阵奇异时，哪些载荷还能承受](msc-74-discrete-compliance-optimization/01_generalized_compliance.md) | — |
@@ -409,16 +417,16 @@
 | 76E | — | [第二章　哪一种扰动会让传导态出现对流卷](msc-76-thermal-convection/02_free_slip_normal_modes.md) | — |
 | 76F | — | [第一章　两支探针比较的是速度还是速度差](msc-76-homogeneous-turbulence/01_increments_and_structure_functions.md) | — |
 | 76R | — | [第一章　受热的流体层什么时候可以保持不动](msc-76-thermal-convection/01_conduction_and_buoyancy.md) | — |
-| 76T | — | [第一章　颗粒往下走，浓度变化为何可能往上走](msc-76-suspension-sedimentation/01_phase_balance_and_flux.md) | — |
+| 76T | — | [第一章　颗粒往下走，浓度变化为何可能往上走](msc-76-suspension-sedimentation/01_phase_balance_and_flux.md)；[第一章　Mohr 圆与正压下的库仑屈服](msc-76-granular-stress-models/01_mohr_circle_and_coulomb_yield.md) | — |
 | 76W | — | [第一章　无散感应、磁应力与能量收支](msc-76-incompressible-magnetohydrodynamics/01_induction_stress_and_energy_exchange.md) | — |
 | 76X | — | [第一章　Poisson 约束、场能与 Debye 屏蔽](msc-82-electrostatic-plasma-models/01_poisson_constraint_and_debye_screening.md) | — |
 | 76Y | — | [第一章　相对论流体的守恒式怎样分出能量和加速度](msc-76-special-relativistic-fluids/01_four_velocity_and_perfect_fluid_projection.md)；[第一章　Gross–Pitaevskii 方程的密度和相位](msc-82-superfluid-hydrodynamics/01_madelung_density_and_phase.md) | — |
 | 76Z | — | [第一章　黏性流动怎样把形变变成位移速度](msc-76-low-reynolds-swimming/01_stokes_reciprocity_and_force_free_motion.md) | — |
 | 78A | — | [光程极小与平面界面折射](mathematical-optics/01_optical_paths_and_refraction.md)；[第一章　二次项怎样积累出另一个频率](msc-78-nonlinear-optical-frequency-conversion/01_quadratic_mixing_and_pump.md) | — |
-| 78M | — | [第一章　电场和磁场各走半步，能量怎样保持](msc-78-maxwell-staggered-grid/01_staggered_energy.md) | — |
+| 78M | — | [第一章　电场和磁场各走半步，能量怎样保持](msc-78-maxwell-staggered-grid/01_staggered_energy.md)；[第一章　圆环两端的平均电势差怎样决定通量](msc-78-electrostatic-boundary-moments/01_annular_mean_potential_and_flux.md) | — |
 | 80A | [一相 Stefan 熔化和潜热平衡](mathematical-thermodynamics/27_one_phase_stefan_melting_and_latent_heat_balance.md) | [第一章　Lambert 核与角系数](msc-80-radiative-exchange/01_lambert_kernel_and_view_factors.md) | — |
 | 80M | — | [第一章　温度不变时，进入的热量去了哪里](msc-80-enthalpy-discretization-for-phase-change/01_enthalpy_and_phase_fronts.md) | — |
-| 81P | — | [有限维状态及正交测量的数学基础](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md) | — |
+| 81P | — | [有限维状态及正交测量的数学基础](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md)；[第一章　Bloch 球与三轴概率的逆映射](msc-81-qubit-state-tomography/01_bloch_ball_and_three_axis_inversion.md) | — |
 | 81T | — | [第一章　什么样的高斯场能跨过时间反射面](msc-81-free-scalar-quantum-fields/01_euclidean_covariance_and_reflection_positivity.md) | — |
 | 81V | — | [第一章　两模酉变换与 Fock 空间](msc-81-quantum-optical-interference/01_unitary_path_modes_and_fock_action.md)；[第一章　怎样用谱投影计算 Berry 曲率](msc-81-chern-bands/01_band_projectors_and_berry_curvature.md) | — |
 | 82B | — | [有限 Gibbs 分布与配分函数](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md)；[第一章　怎样把两条 Ising 键合成一条](msc-82-exact-ising-renormalization/01_ising_chain_decimation.md)；[第一章　怎样让行列式数出二聚体铺法](msc-82-planar-dimer-models/01_weighted_matching_determinant.md) | — |
@@ -428,19 +436,19 @@
 | 83D | — | [第一章　曲率前的标量怎样进入两条场方程](msc-83-scalar-tensor-gravity/01_nonminimal_action_and_field_variations.md) | — |
 | 83E | — | [第一章　沿底空间走一圈，圆纤维转过多少](msc-83-circle-reduction-in-kaluza-klein-geometry/01_circle_metrics_and_holonomy.md) | — |
 | 85A | — | [球对称质量与静水平衡](msc-85-stellar-structure/01_spherical_mass_and_hydrostatic_equilibrium.md)；[第一章　同一层气体，为什么斜着看更厚](msc-85-astronomical-radiative-transfer/01_optical_depth_and_finite_slab_transfer.md)；[第一章　通量阈值降一半，为什么不会只多看见一半天体](msc-85-statistical-astronomy-selection/01_flux_limits_visible_volume_and_counts.md)；[第一章　静力气柱与质量坐标](msc-85-planetary-atmospheres/01_hydrostatic_column_and_mass_coordinate.md)；[第一章　哈密顿特征与平稳分布](msc-85-collisionless-stellar-dynamics/01_hamiltonian_characteristics_and_steady_distributions.md) | — |
-| 86A | — | [水头与 Darcy 流动](msc-86-groundwater-flow/01_hydraulic_head_and_darcy_flow.md)；[第一章　无源球壳、总磁通与偶极场](msc-86-geomagnetic-potential-fields/01_source_free_shell_flux_and_dipole.md)；[第一章　薄层受到什么力，截面就通过多少物质](msc-86-lava-flow-models/01_thin_layer_stress_and_flux.md)；[第一章　穿过几层介质时，哪条路走时最短](msc-86-seismic-travel-times/01_layered_fermat_and_snell_slowness.md)；[第一章　Glen 剪切律与浅冰通量](msc-86-shallow-ice-flow/01_glen_shear_and_shallow_ice_flux.md) | — |
+| 86A | — | [水头与 Darcy 流动](msc-86-groundwater-flow/01_hydraulic_head_and_darcy_flow.md)；[第一章　无源球壳、总磁通与偶极场](msc-86-geomagnetic-potential-fields/01_source_free_shell_flux_and_dipole.md)；[第一章　薄层受到什么力，截面就通过多少物质](msc-86-lava-flow-models/01_thin_layer_stress_and_flux.md)；[第一章　穿过几层介质时，哪条路走时最短](msc-86-seismic-travel-times/01_layered_fermat_and_snell_slowness.md)；[第一章　Glen 剪切律与浅冰通量](msc-86-shallow-ice-flow/01_glen_shear_and_shallow_ice_flux.md)；[第一章　埋藏薄层怎样把密度图变成上方的重力数据](msc-86-gravity-potential-inversion/01_periodic_mass_sheet_and_upward_continuation.md) | — |
 | 90B | [固定需求下的库存批量调度](mathematical-operations-research/14_deterministic_lot_sizing_and_inventory_intervals.md)；[作业排序的 Johnson 规则与最短总工期](mathematical-operations-research/22_two_machine_flow_shop_and_johnson_exchange.md) | — | — |
-| 90C | — | [凸次梯度、最优性与求和条件](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md)；[第一章　一道二次约束怎样变成矩阵可行性](msc-90-semidefinite-optimization/01_positive_semidefinite_models.md)；[第一章　把猜到的多项式下界交给矩阵核对](msc-90-polynomial-optimization-and-moments/01_gram_coefficients_and_moment_dual.md) | [光滑凸优化步长研究](optimization-and-variational-methods/FRONTIER.md) |
-| 91A | — | [有限零和博弈及 minimax 定理](mathematical-game-theory/01_finite_zero_sum_games.md) | — |
+| 90C | — | [凸次梯度、最优性与求和条件](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md)；[第一章　一道二次约束怎样变成矩阵可行性](msc-90-semidefinite-optimization/01_positive_semidefinite_models.md)；[第一章　把猜到的多项式下界交给矩阵核对](msc-90-polynomial-optimization-and-moments/01_gram_coefficients_and_moment_dual.md)；[第一章　量程上的要求都要满足，最优值由哪几条决定](msc-90-semi-infinite-linear-optimization/01_continuous_constraints_and_finite_active_certificates.md) | [光滑凸优化步长研究](optimization-and-variational-methods/FRONTIER.md) |
+| 91A | — | [有限零和博弈及 minimax 定理](mathematical-game-theory/01_finite_zero_sum_games.md)；[第一章　何时退出以及何时值得再等](msc-91-timing-games/01_waiting_payoffs_and_pure_equilibria.md) | — |
 | 91B | — | [位置计分规则](msc-91-social-choice-and-voting/01_positional_scoring.md)；[第一章　同一份库存，今天用还是明天用](msc-91-natural-resource-economics/01_finite_stock_allocation.md) | — |
 | 91D | — | [第一章　合并单元会抹去多少差异](msc-91-mathematical-segregation/01_dissimilarity_and_aggregation.md) | — |
-| 91E | — | [第一章　命中与虚报怎样一起读](msc-91-psychophysical-discrimination/01_gaussian_discrimination_and_criterion.md) | — |
+| 91E | — | [第一章　命中与虚报怎样一起读](msc-91-psychophysical-discrimination/01_gaussian_discrimination_and_criterion.md)；[第一章　反复看到同一个线索，误差怎样变化](msc-91-associative-learning-dynamics/01_fixed_cue_prediction_error.md) | — |
 | 91G | — | [第一章　有限信息树、自融资与二叉节点定价](msc-91-dynamic-asset-pricing/01_filtration_self_financing_and_binary_nodes.md)；[第一章　赔付次数和单次金额怎样共同改变余额](msc-91-actuarial-risk-processes/01_compound_claims_and_reserve.md)；[第一章　每个节点能付多少，要和它收到的款一起算](msc-91-financial-network-clearing/01_proportional_clearing_fixed_points.md) | — |
 | 92C | — | [第一章　双组分扩散失稳的模态判据](msc-92-diffusion-driven-patterns/01_two_component_diffusion_instability.md)；[第一章　输入怎样决定下一次放电时刻](msc-92-neuron-firing-dynamics/01_leaky_model_and_first_passage.md) | — |
 | 92D | [中性 Wright–Fisher 漂变和固定](mathematical-biology/19_neutral_wright_fisher_drift_and_fixation.md) | — | — |
 | 92E | — | [第一章　从反应图到非负动力学](msc-92-chemical-reaction-networks/01_reaction_graph_and_invariant_states.md) | — |
 | 93A | [离散时间状态、输入与轨迹的一般描述（部分入口）](mathematical-control/01_linear_state_models_and_reachability.md) | — | — |
-| 93B | — | [离散线性状态可达性](mathematical-control/01_linear_state_models_and_reachability.md) | — |
+| 93B | — | [离散线性状态可达性](mathematical-control/01_linear_state_models_and_reachability.md)；[第一章　看得见每次状态，记录要有多丰富才够](msc-93-linear-system-identification/01_measured_state_data_and_rank.md) | — |
 | 93C | [线性连续控制系统的状态转移与可控性](mathematical-control/03_continuous_linear_evolution_and_reachability_gramian.md) | [离散切换与乘积增长](msc-93-switched-dynamical-systems/01_discrete_switching_and_product_growth.md) | — |
 | 93D | [线性控制系统的 Lyapunov 稳定性](mathematical-control/04_linear_stability_and_lyapunov_equations.md) | [公共范数与二次 Lyapunov 函数](msc-93-switched-dynamical-systems/02_common_norms_and_quadratic_lyapunov_functions.md) | — |
 | 93E | [扩散系统有限时域随机控制与 HJB 验证](stochastic-control/39_finite_horizon_diffusion_control_and_hjb_verification.md) | — | — |

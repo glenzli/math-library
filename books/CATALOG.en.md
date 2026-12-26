@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 417 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 446 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -35,6 +35,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Hyperreal Calculus](msc-03-hyperreal-calculus/README.md)
 - [Multiplicative Linear Logic](msc-03-multiplicative-linear-logic/README.md)
 - [Epistemic Logic and Common Knowledge](msc-03-epistemic-logic-and-common-knowledge/README.md)
+- [Cardinal Characteristics of the Continuum](msc-03-cardinal-characteristics-of-the-continuum/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -51,6 +52,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Latin Squares and Orthogonal Arrays](msc-05-latin-squares-and-orthogonal-arrays/README.md)
 - [Cyclic Difference Sets and Symmetric Designs](msc-05-cyclic-difference-sets-and-symmetric-designs/README.md)
 - [Intersecting Families and Shifting](msc-05-intersecting-families-and-shifting/README.md)
+- [Bollobás Set-Pairs Inequality](msc-05-bollobas-set-pairs-inequality/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -87,6 +89,9 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Proper Group Actions and Quotients](msc-22-proper-group-actions-and-quotients/README.md)
 - [Leibniz Algebras and Lie Quotients](msc-17-leibniz-algebras-and-lie-quotients/README.md)
 - [Discrete Groupoids and Actions](msc-20-discrete-groupoids-and-actions/README.md)
+- [Commuting and Generating Probabilities](msc-20-commuting-and-generating-probabilities/README.md)
+- [Group Transfer and Normal Complements](msc-20-group-transfer-and-normal-complements/README.md)
+- [Compact Semilattices and Order Limits](msc-22-compact-semilattices-and-order-limits/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -112,6 +117,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Differential Operators in Positive Characteristic](msc-13-differential-operators-in-positive-characteristic/README.md)
 - [Ultraproducts and Adic Quotients](msc-13-ultraproducts-and-adic-quotients/README.md)
 - [Finite Commutative Rings and Local Decomposition](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
+- [Hensel Lifting over Complete Valuation Rings](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -128,6 +134,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Sidon Sets and Distinct Sums](msc-11-sidon-sets-and-distinct-sums/README.md)
 - [Dirichlet Series and the Riemann Zeta Function](msc-11-dirichlet-series-and-the-riemann-zeta-function/README.md)
 - [Pythagorean Triples and Square Areas](msc-11-pythagorean-triples-and-square-areas/README.md)
+- [Hermite’s Proof of Transcendence](msc-11-hermite-proof-of-transcendence/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -186,6 +193,9 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Kolmogorov–Arnold Superposition](msc-26-kolmogorov-superposition/README.md)
 - [Metric Modulus and Weak Upper Gradients](msc-30-metric-modulus-and-upper-gradients/README.md)
 - [Infinite-Measure Ergodic Theory](msc-28-infinite-measure-ergodic-theory/README.md)
+- [Sobolev Capacity and Quasicontinuity](msc-31-sobolev-capacity-and-quasicontinuity/README.md)
+- [CR Functions and Heisenberg Extension](msc-32-cr-functions-and-heisenberg-extension/README.md)
+- [Operator-Valued Summability](msc-40-operator-valued-summability/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -211,6 +221,8 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Spectral Synthesis on the Circle](msc-43-circle-spectral-synthesis/README.md)
 - [Hardy-Space Composition Operators](msc-47-hardy-composition-operators/README.md)
 - [Positive Integral Operators](msc-47-positive-integral-operators/README.md)
+- [Strict LF Test Function Spaces](msc-46-strict-lf-test-function-spaces/README.md)
+- [Uniform Algebras and Boundaries](msc-46-uniform-algebras-and-boundaries/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -240,6 +252,9 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Overdetermined Harmonic Boundary Data](msc-35-overdetermined-harmonic-boundary-data/README.md)
 - [Weakly Singular Nonlinear Volterra Equations](msc-45-nonlinear-weakly-singular-volterra-equations/README.md)
 - [Nonautonomous Linear Evolution Equations](msc-34-nonautonomous-linear-evolution-equations/README.md)
+- [Synchronization of Coupled Equations](msc-34-synchronization-of-coupled-equations/README.md)
+- [Lagrangian Flow Deformation](msc-37-lagrangian-flow-deformation/README.md)
+- [Volterra Kernel Identification](msc-45-volterra-kernel-identification/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -373,6 +388,8 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Lattice Saddlepoint Probabilities](msc-62-lattice-saddlepoint-probabilities/README.md)
 - [Locally Stationary Time Series](msc-62-locally-stationary-time-series/README.md)
 - [Normal Tolerance Intervals](msc-62-normal-tolerance-intervals/README.md)
+- [Fixed-Confidence Sequential Selection](msc-62-fixed-confidence-sequential-selection/README.md)
+- [Small-Area Estimation](msc-62-small-area-estimation/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -386,6 +403,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Finite-State Search and Heuristic Planning](msc-68-heuristic-search-and-planning/README.md)
 - [Fuzzy Relations and Graded Inference](msc-94-fuzzy-relations-and-inference/README.md)
 - [External-Memory Search Trees](msc-68-external-memory-search-trees/README.md)
+- [Streaming Frequency Summaries](msc-68-streaming-frequency-summaries/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -417,6 +435,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Elliptic PDE-Constrained Optimization](msc-49-elliptic-pde-constrained-optimization/README.md)
 - [Semidefinite Optimization](msc-90-semidefinite-optimization/README.md)
 - [Polynomial Optimization and Moments](msc-90-polynomial-optimization-and-moments/README.md)
+- [Semi-Infinite Linear Optimization](msc-90-semi-infinite-linear-optimization/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -477,6 +496,12 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Exact Ising Renormalization](msc-82-exact-ising-renormalization/README.md)
 - [Planar Dimer Models](msc-82-planar-dimer-models/README.md)
 - [Spherical Einstein–Maxwell Electrovacuum](msc-83-einstein-maxwell-spherical/README.md)
+- [Piezoelectric Elasticity](msc-74-piezoelectric-elasticity/README.md)
+- [Poroelastic Consolidation](msc-74-poroelastic-consolidation/README.md)
+- [Strain Gradient Elasticity](msc-74-strain-gradient-elasticity/README.md)
+- [Granular Stress Models](msc-76-granular-stress-models/README.md)
+- [Electrostatic Boundary Moments](msc-78-electrostatic-boundary-moments/README.md)
+- [Qubit State Tomography](msc-81-qubit-state-tomography/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -508,3 +533,7 @@ This catalog lists 417 textbooks in 16 subject groups. Volumes within a series a
 - [Shallow Ice Flow](msc-86-shallow-ice-flow/README.md)
 - [Diffusion-Driven Patterns](msc-92-diffusion-driven-patterns/README.md)
 - [Neuron Firing Dynamics](msc-92-neuron-firing-dynamics/README.md)
+- [Gravity Potential Inversion](msc-86-gravity-potential-inversion/README.md)
+- [Associative Learning Dynamics](msc-91-associative-learning-dynamics/README.md)
+- [Timing Games](msc-91-timing-games/README.md)
+- [Linear System Identification](msc-93-linear-system-identification/README.md)
