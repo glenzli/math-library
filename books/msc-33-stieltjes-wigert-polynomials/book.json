@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-33-stieltjes-wigert-polynomials",
+  "title": "Stieltjes–Wigert 多项式与对数正态矩",
+  "description": "从对数正态矩构造 q 正交多项式，计算范数和递推，并给出同矩测度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lognormal-moments-and-monic-polynomials",
+      "title": "第一章　对数正态矩怎样变成一串几何零点",
+      "file": "01_lognormal_moments_and_monic_polynomials.md"
+    },
+    {
+      "id": "distinct-measures-with-the-same-moments",
+      "title": "第二章　为什么全部矩也可能认不出原来的测度",
+      "file": "02_distinct_measures_with_the_same_moments.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
