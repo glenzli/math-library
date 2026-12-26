@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "msc-22-compact-semilattices-and-order-limits",
+  "title": "紧拓扑半格与序极限",
+  "description": "从紧 Hausdorff 交半格的闭序和尾闭包证明有限交网及有向网的收敛，并核对连续交同态的保持性质。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "compact-meet-semilattices-and-order-limits", "file": "01_compact_meet_semilattices_and_order_limits.md", "title": "第一章　有限次取交以后，极限还在半格里" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
