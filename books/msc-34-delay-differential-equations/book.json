@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-delay-differential-equations",
+  "title": "延迟微分方程",
+  "description": "从标量固定延迟的历史初值和分步法进入半流、可计算的指数估计与特征模态。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "history-spaces-and-method-of-steps",
+      "file": "01_history_spaces_and_method_of_steps.md"
+    },
+    {
+      "id": "exponential-stability-and-characteristic-modes",
+      "file": "02_exponential_stability_and_characteristic_modes.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
