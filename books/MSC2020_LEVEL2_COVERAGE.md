@@ -46,7 +46,7 @@
 | 46 | 46F, 46L, 46M, 46N, 46T | 46A, 46B, 46C, 46E, 46F, 46G, 46H, 46J, 46K, 46N, 46S, 46T | — | — |
 | 47 | 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N | 47A, 47B, 47S | — | — |
 | 49 | 49M, 49N, 49Q, 49R, 49S | 49J, 49K, 49L, 49M, 49N | — | — |
-| 51 | 51D, 51E, 51F, 51K, 51M, 51N | 51A, 51B, 51C, 51E, 51G, 51H, 51J, 51K, 51L | — | 51P |
+| 51 | 51D, 51E, 51F, 51K, 51M, 51N, 51P | 51A, 51B, 51C, 51E, 51G, 51H, 51J, 51K, 51L | — | — |
 | 52 | 52B, 52C | 52A, 52C | 52A | — |
 | 53 | 53D, 53E, 53Z | 53A, 53B, 53C, 53E | 53C | — |
 | 54 | 54A, 54B, 54C, 54D, 54E, 54F, 54G, 54H | 54B, 54E, 54F, 54J | — | — |
@@ -74,7 +74,7 @@
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U | — | — |
 
-全表唯一代码 534；已有入口 272，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 14。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。51P仍待独立正文证据；仍须逐项补全。
+全表唯一代码 534；已有入口 273，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 13。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。另复核既有《数学相对论》第一章的 Minkowski 二次型、零线与 Lorentz 等距变换及五题解，按 51P05 和 83A 交叉标引已有章入口；仍须逐项补全。
 
 ## 具体章证据
 
@@ -389,6 +389,7 @@
 | 51L | — | [第一章　沿外法向的方向测量凸曲线](msc-51-vertices-of-plane-curves/01_support_functions_and_normal_angle.md) | — |
 | 51M | [第十三章　双曲垂足与双曲三角形的余弦律](affine-and-projective-geometry/13_hyperbolic_perpendiculars_and_cosine_rule.md) | — | — |
 | 51N | [第二章　实射影平面的齐次坐标](affine-and-projective-geometry/02_projective_points_and_lines.md) | — | — |
+| 51P | [第一章　Minkowski 平面与 Lorentz 变换](mathematical-relativity/01_minkowski_plane_and_lorentz_transformations.md) | — | — |
 | 52A | — | [Carathéodory 凸包定理和支撑函数](convex-and-discrete-geometry/01_convex_hulls_and_support.md)；[第一章　怎样把短大圆弧变成平面线段](msc-52-spherical-convexity-and-polarity/01_hemispheres_and_central_projection.md) | [Bourgain 切片定理](convex-and-discrete-geometry/FRONTIER.md) |
 | 52B | [第三章　多面体、支撑面与冗余约束](convex-and-discrete-geometry/03_polyhedra_faces_and_redundant_constraints.md) | — | — |
 | 52C | [第四十五章　平面 Delaunay 翻边的角差为何正是局部圆角能量，球上凸网格怎样达到零](discrete-differential-geometry/45_planar_delaunay_circle_angles_and_inscribed_convex_meshes.md) | [第一章　从观察窗数到格点基本胞](msc-52-planar-disk-packings/01_lattice_packings_and_density.md)；[第一章　从最近的点切出一个平移单胞](msc-52-planar-lattice-voronoi-tilings/01_nearest_sites_and_translation_tiles.md)；[从子式的符号读出定向基](msc-52-realizable-oriented-matroids/01_basis_orientations_and_plucker_relations.md) | — |
