@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-mathematical-segregation",
+  "title": "分区与群组分离的数学",
+  "description": "用合成计数表学习差异指数、跨分区熵差及固定边际的随机分配基线。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "dissimilarity-and-aggregation",
+      "file": "01_dissimilarity_and_aggregation.md",
+      "title": "第一章　合并单元会抹去多少差异"
+    },
+    {
+      "id": "multigroup-entropy-and-refinement",
+      "file": "02_multigroup_entropy_and_refinement.md",
+      "title": "第二章　从粗分区到细分区，多读出了多少标签信息"
+    },
+    {
+      "id": "fixed-margin-random-allocation",
+      "file": "03_fixed_margin_random_allocation.md",
+      "title": "第三章　随机摆放也会产生多大的分离指数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

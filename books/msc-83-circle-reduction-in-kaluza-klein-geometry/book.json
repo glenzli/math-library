@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-83-circle-reduction-in-kaluza-klein-geometry",
+  "title": "Kaluza–Klein 圆纤维约化的数学",
+  "description": "从圆纤维上的度量、水平搬运和测地线，推到带联络的标量 Fourier 模态及其谱。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"circle-metrics-and-holonomy","file":"01_circle_metrics_and_holonomy.md","title":"第一章　沿底空间走一圈，圆纤维转过多少"},
+    {"id":"geodesic-reduction","file":"02_geodesic_reduction.md","title":"第二章　高一维的测地线怎样投影"},
+    {"id":"scalar-fourier-modes","file":"03_scalar_fourier_modes.md","title":"第三章　一个额外圆周怎样改变标量的谱"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

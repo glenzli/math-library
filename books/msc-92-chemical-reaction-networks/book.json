@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-92-chemical-reaction-networks",
+  "title": "化学反应网络的数学",
+  "description": "从有限反应图、化学计量和非负轨迹，推导单分子平衡与质量作用复合平衡中的熵耗散。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "reaction-graph-and-invariant-states",
+      "file": "01_reaction_graph_and_invariant_states.md",
+      "title": "第一章　从反应图到非负动力学"
+    },
+    {
+      "id": "monomolecular-graphs-and-positive-equilibria",
+      "file": "02_monomolecular_graphs_and_positive_equilibria.md",
+      "title": "第二章　有向路径、矩阵正性与单分子平衡"
+    },
+    {
+      "id": "complex-balance-and-entropy",
+      "file": "03_complex_balance_and_entropy.md",
+      "title": "第三章　复合平衡与熵耗散"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-81-free-scalar-quantum-fields",
+  "title": "自由标量量子场的数学",
+  "description": "在有限正频率模态下，从欧氏反射正性构造量子态、一粒子能量和玻色 Fock 场算子。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "euclidean-covariance-and-reflection-positivity",
+      "file": "01_euclidean_covariance_and_reflection_positivity.md",
+      "title": "第一章　什么样的高斯场能跨过时间反射面"
+    },
+    {
+      "id": "reconstruction-and-euclidean-time-translations",
+      "file": "02_reconstruction_and_euclidean_time_translations.md",
+      "title": "第二章　怎样从正时间观测得到状态和能量"
+    },
+    {
+      "id": "boson-fock-space-and-field-operators",
+      "file": "03_boson_fock_space_and_field_operators.md",
+      "title": "第三章　多项式里的次数怎样变成粒子数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
