@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 488 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 493 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -24,6 +24,11 @@
 - [解方程时，哪些步骤能保留原来的答案](msc-97-equations-and-solution-checks/README.md)
 - [数学课堂研究中的配对班级随机试验](msc-97-classroom-pair-randomized-studies/README.md)
 - [从割线斜率到带误差的变化率](msc-97-derivatives-and-measured-differences/README.md)
+- [把 Rhind 纸草的分数表带进数学课堂](msc-97-rhind-fraction-table-as-historical-evidence/README.md)
+- [用结果表理解概率](msc-97-outcome-tables-and-conditional-draws/README.md)
+- [交错练习中的方法选择与执行](msc-97-mixed-practice-route-choice/README.md)
+- [在卡片上跟踪搜索程序](msc-97-search-algorithms-by-card-traces/README.md)
+- [数学课上的新符号：定义、选择与额外条件](msc-97-definitions-as-symbol-extensions/README.md)
 
 <a name="logic"></a>
 

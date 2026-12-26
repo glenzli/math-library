@@ -72,9 +72,9 @@
 | 92 | 92D | 92B, 92C, 92E, 92F | — | — |
 | 93 | 93A, 93C, 93D, 93E | 93B, 93C, 93D | — | — |
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
-| 97 | — | 97B, 97D, 97F, 97G, 97H, 97I, 97M, 97N, 97U | — | 97A, 97C, 97E, 97K, 97P |
+| 97 | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U | — | — |
 
-全表唯一代码 534；已有入口 272，新正文章入口 299，新研究导读入口 12（可能交叉）。尚未定位入口 25。2026-12-26 18:20 根从精确已验收、已提交正文复核新增5册、6个二级码新正文入口，另独立核对6个此前漏记的已有入口，其中12个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
+全表唯一代码 534；已有入口 272，新正文章入口 304，新研究导读入口 12（可能交叉）。尚未定位入口 20。2026-12-26 18:30 根从精确已验收、已提交正文复核新增5册、5个二级码新正文入口，本批不新增已有章定位，其中5个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
 
 ## 具体章证据
 
@@ -580,14 +580,19 @@
 | 94B | — | [坐标投影与码距](msc-94-erasure-correcting-codes/01_coordinate_projections_and_distance.md) | — |
 | 94C | — | [第一章　给定一处电势，哪些结点电压就能确定](msc-94-passive-linear-circuits/01_kirchhoff_node_equations_and_boundary_potentials.md) | — |
 | 94D | — | [第一章　同一张程度表怎样应对不同门槛](msc-94-fuzzy-relations-and-inference/01_graded_sets_and_cuts.md) | — |
+| 97A | — | [第一章　从历史数表中读到怎样的数学等式](msc-97-rhind-fraction-table-as-historical-evidence/01_reading_a_historical_table_and_checking_records.md) | — |
 | 97B | — | [第一章　比较两个班，究竟在估计哪一种平均改进](msc-97-classroom-pair-randomized-studies/01_paired_classroom_effects_and_estimation_targets.md) | — |
+| 97C | — | [第一章　知道答案对不对，够不够区分选法和计算](msc-97-mixed-practice-route-choice/01_method_choice_execution_and_observed_scores.md) | — |
 | 97D | — | [第一章　相同的一致率可以有不同的 κ](msc-97-rater-agreement/01_binary_kappa_and_margins.md) | — |
+| 97E | — | [第一章　给旧性质一个新名字时，旧命题会不会改变](msc-97-definitions-as-symbol-extensions/01_predicate_abbreviations_and_conservative_meaning.md) | — |
 | 97F | — | [第一章　一份有多长：把单位和份数分清楚](msc-97-fraction-strips-and-number-lines/01_same_whole_and_common_refinement.md) | — |
 | 97G | — | [第一章　剪拼改变形状，哪些量不会改变](msc-97-grid-area-and-modeling/01_area_conservation_and_perimeter_contrast.md) | — |
 | 97H | — | [第一章　天平怎样变，等式的答案就怎样留下](msc-97-equations-and-solution-checks/01_balance_and_equivalent_linear_equations.md) | — |
 | 97I | — | [第一章　两点决定割线，一点的变化率从哪里来](msc-97-derivatives-and-measured-differences/01_secants_one_sided_limits_and_derivative.md) | — |
+| 97K | — | [第一章　先数具体结果，再数我们关心的事件](msc-97-outcome-tables-and-conditional-draws/01_equal_outcomes_and_sum_table.md) | — |
 | 97M | — | [第二章　斜边不能整齐数格时，如何估计花坛面积](msc-97-grid-area-and-modeling/02_polygon_grid_estimation_with_bounds.md) | — |
 | 97N | — | [第二章　步长为什么不能盲目缩小：读数误差与差商](msc-97-derivatives-and-measured-differences/02_rounding_error_and_step_size_choice.md) | — |
+| 97P | — | [第一章　一张张翻卡片，怎样找到第一个目标](msc-97-search-algorithms-by-card-traces/01_first_match_and_loop_trace.md) | — |
 | 97U | — | [第一章　一份有多长：把单位和份数分清楚](msc-97-fraction-strips-and-number-lines/01_same_whole_and_common_refinement.md) | — |
 
 ## 已细化的首轮写作单位

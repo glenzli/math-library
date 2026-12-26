@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 488 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 493 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -24,6 +24,11 @@ This catalog lists 488 textbooks in 16 subject groups. Volumes within a series a
 - [Equivalent Equation Transformations and Candidate Roots](msc-97-equations-and-solution-checks/README.md)
 - [Matched-Class Randomized Studies in Mathematics Education](msc-97-classroom-pair-randomized-studies/README.md)
 - [From Secant Slopes to Measured Rates of Change](msc-97-derivatives-and-measured-differences/README.md)
+- [The Rhind Papyrus Fraction Table as Historical Evidence](msc-97-rhind-fraction-table-as-historical-evidence/README.md)
+- [Outcome Tables and Conditional Draws](msc-97-outcome-tables-and-conditional-draws/README.md)
+- [Interleaved Practice and Choice of Mathematical Method](msc-97-mixed-practice-route-choice/README.md)
+- [Tracing Search Algorithms with Cards](msc-97-search-algorithms-by-card-traces/README.md)
+- [New Mathematical Symbols: Definitions, Choices and Additional Conditions](msc-97-definitions-as-symbol-extensions/README.md)
 
 <a name="logic"></a>
 
