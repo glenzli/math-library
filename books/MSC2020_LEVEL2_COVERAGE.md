@@ -13,7 +13,7 @@
 | 00 | — | — | — | 00A, 00B |
 | 01 | — | — | — | 01A |
 | 03 | 03B, 03C, 03E, 03G | 03B, 03E, 03F | 03F | 03A, 03D, 03H |
-| 05 | — | 05A, 05C, 05D | 05D | 05B, 05E |
+| 05 | 05B, 05E | 05A, 05C, 05D | 05D | — |
 | 06 | 06E | 06A, 06B | — | 06C, 06D, 06F |
 | 08 | 08B | 08A | — | 08C |
 | 11 | 11G | 11A, 11F, 11N | — | 11B, 11C, 11D, 11E, 11H, 11J, 11K, 11L, 11M, 11P, 11R, 11S, 11T, 11U, 11Y, 11Z |
@@ -43,7 +43,7 @@
 | 43 | — | — | — | 43A |
 | 44 | — | 44A | — | — |
 | 45 | — | 45D | — | 45A, 45B, 45C, 45E, 45F, 45G, 45H, 45J, 45K, 45L, 45M, 45N, 45P, 45Q, 45R |
-| 46 | 46M | 46B, 46E | — | 46A, 46C, 46F, 46G, 46H, 46J, 46K, 46L, 46N, 46S, 46T |
+| 46 | 46L, 46M | 46B, 46E | — | 46A, 46C, 46F, 46G, 46H, 46J, 46K, 46N, 46S, 46T |
 | 47 | — | 47A | — | 47B, 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N, 47S |
 | 49 | — | 49J, 49K | — | 49L, 49M, 49N, 49Q, 49R, 49S |
 | 51 | 51F | 51A | — | 51B, 51C, 51D, 51E, 51G, 51H, 51J, 51K, 51L, 51M, 51N, 51P |
@@ -74,7 +74,7 @@
 | 94 | — | 94A | — | 94B, 94C, 94D |
 | 97 | — | — | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
 
-全表唯一代码 534；已有入口 57，新正文章入口 75，新研究导读入口 12（可能交叉）。尚未定位入口 407。未定位须继续查书或安排新章。
+全表唯一代码 534；已有入口 60，新正文章入口 75，新研究导读入口 12（可能交叉）。尚未定位入口 404。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。未定位须继续查书或安排新章。
 
 ## 具体章证据
 
@@ -86,8 +86,10 @@
 | 03F | — | [依赖指标等式与保表传输（纸笔）](formal-mathematics/06_equality_substitution_and_transport.md) | [Carleson 定理形式化和语义核对](formal-mathematics/FRONTIER.md) |
 | 03G | [正则逻辑的代数结构](category-theory/45_exact_completions_relations_allegories_and_regular_logic.md) | — | — |
 | 05A | — | [整数系数形式生成函数和计数规则](combinatorics-and-graph-theory/06_generating_functions.md) | — |
+| 05B | [Steiner 三元系与仿射平行类（05B07，必要条件及具体构造）](combinatorics-and-graph-theory/213_steiner_triples_and_affine_resolutions.md) | — | — |
 | 05C | — | [平面图和 Euler 公式](combinatorics-and-graph-theory/04_planar_graphs_and_euler.md) | — |
 | 05D | — | [Mantel 与 Turán 极值定理](combinatorics-and-graph-theory/07_extremal_graphs_and_turan.md) | [Ramsey 上界](combinatorics-and-graph-theory/FRONTIER.md) |
+| 05E | [Schur 基与 Pieri 乘法（05E05，对称函数）](enumerative-algebraic-combinatorics/05_schur_basis_and_pieri_rule.md) | — | — |
 | 06A | — | [偏序、链、上界和确界](ordered-sets-and-lattices/01_partial_orders_and_bounds.md) | — |
 | 06B | — | [完备格、闭包及 Tarski 不动点](ordered-sets-and-lattices/03_complete_lattices_and_monotone_maps.md) | — |
 | 06E | [Boolean 代数与 Stone 对偶](point-set-topology/13_boolean_algebras_and_stone_duality.md) | — | — |
@@ -154,6 +156,7 @@
 | 45D | — | [ODE 的特殊 Volterra 积分式](differential-equations-and-computation/01_initial_value_and_integral_equations.md) | — |
 | 46B | — | [Banach 完备空间](functional-analysis/01_norms_and_banach_spaces.md) | — |
 | 46E | — | [连续泛函与对偶完备性](functional-analysis/03_linear_functionals_and_dual_spaces.md) | — |
+| 46L | [von Neumann 代数中投影的中心分量比较（46L10）](operator-algebras/54_murray_von_neumann_projection_comparison.md) | — | — |
 | 46M | [liquid 化、连续与正合](condensed-mathematics/volume-4/06_liquid_functional_analysis_examples.md) | — | — |
 | 47A | — | [有界线性算子](functional-analysis/02_bounded_linear_operators.md) | — |
 | 49J | — | [有限维凸极小问题入口](optimization-and-variational-methods/01_convexity_and_minimization.md) | — |
