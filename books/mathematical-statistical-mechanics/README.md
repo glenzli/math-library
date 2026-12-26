@@ -61,6 +61,9 @@
 50. [第五十章　允许一张图分成若干有根树时，质量项为什么成为森林的根权重](50_rooted_forest_partition_and_killed_green_kernel.md)
 51. [第五十一章　森林根的位置会互相排斥，根数却能用独立 Bernoulli 谱完整描述](51_root_determinantal_process_and_component_count_limits.md)
 
+52. [第五十二章　任意半正定收缩矩阵是否都定义了一种随机点集：有限行列式概率律的构造](52_finite_determinantal_laws_spectral_mixture_and_l_ensemble.md)
+53. [第五十三章　行列式点过程中已知一些点的出现或缺失后，新核怎样由 Schur 补精确给出](53_determinantal_complement_and_conditioning_schur_kernels.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -102,3 +105,5 @@
 第四十八章从关联矩阵树子式证明加权矩阵树公式，将锚定高斯配分函数、有效电阻及单边改权与随机生成树联系起来；第四十九章用梯度协方差投影推导多边包含的行列式关系、两边协方差、边集计数的独立 Bernoulli 谱表示与准确支持。
 
 第五十章由辅助顶点的生成树双射建立有根森林配分函数、根边边缘概率和终止随机游走 Green 核；第五十一章推导根集主子式概率、两点负相关与根数 Bernoulli 谱表示、涨落响应及固定图小质量生成树和大质量孤立根极限。
+
+第五十二章由投影行列式平方、独立谱 Bernoulli 混合证明任意有限半正定收缩核的行列式点过程存在唯一及严格收缩的 L-ensemble 公式；第五十三章由主子式与 Schur 补推导边缘、补集、条件包含排除及混合条件核，明确多点包含事件负相关范围。

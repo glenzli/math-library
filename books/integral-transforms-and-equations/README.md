@@ -60,6 +60,9 @@
 42. [第四十二章　Poisson 核的共轭核怎样在实直线上分离正负频率](42_real_line_hilbert_poisson_and_frequency_projections.md)
 43. [第四十三章　上半平面解析函数的平方可积边界：Cauchy 跳跃关系与 Hardy 空间的完整频率刻画](43_half_plane_cauchy_jump_and_hardy_l2_characterization.md)
 
+44. [第四十四章　圆盘 Hardy 空间中的解析函数，为什么有限个取值能由核函数构造最小范数插值](44_disk_hardy_reproducing_kernels_and_minimum_norm_interpolation.md)
+45. [第四十五章　Hardy 函数的零点为什么受限，有限 Blaschke 因子怎样解释插值核的正交补](45_jensen_zero_condition_and_finite_blaschke_subspaces.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -101,3 +104,5 @@
 第四十章由完全单调混合密度和非负积分交换完整证明完全 Bernstein 函数、Stieltjes 函数的等价结构、紧区间有限表示及导数矩唯一性；第四十一章证明有限 Stieltjes 与完全 Bernstein 有理函数的实零点交错及留数符号，再用紧区间非负测度的点态闭性与有限原子逼近建立一般非零倒数定理。
 
 第四十二章从指数频率积分推导实直线 Poisson 与共轭核，建立 Hilbert 的 L² 乘子、Schwartz 主值及正负频率投影；第四十三章由 Cauchy 积分得到范数边界跳跃，并以 Cauchy–Riemann–Fourier 方程证明半平面 Hardy L² 的完整正频率等距表征。
+
+第四十四章建立圆盘 Hardy 空间 Taylor 系数及 L² 边界范数、再生核和有限 Gram 最小范数插值；第四十五章由 Jensen 圆周均值给零点必要条件，有限 Blaschke 因子等距与零点约束的闭子空间、显式正交基及 Hermite 数据最小范数解。

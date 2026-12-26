@@ -214,6 +214,16 @@
       "title": "第四十章　只用 Fourier 频率切分证明 Nash 不等式：整数格与有限环面热核"
     },
     {
+      "id": "resistance-metric-negative-type-and-graph-reconstruction",
+      "file": "41_resistance_metric_negative_type_and_graph_reconstruction.md",
+      "title": "第四十一章　有限图的电阻距离为何既是度量又是平方欧氏距离，怎样由全部距离恢复图"
+    },
+    {
+      "id": "resistance-trace-sum-foster-and-weighted-variance",
+      "file": "42_resistance_trace_sum_foster_and_weighted_variance.md",
+      "title": "第四十二章　从局部电阻距离到全图谱和：Foster 恒等式、Kirchhoff 指数及带权平方离散度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

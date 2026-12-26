@@ -229,6 +229,16 @@
       "title": "第四十三章　上半平面解析函数的平方可积边界：Cauchy 跳跃关系与 Hardy 空间的完整频率刻画"
     },
     {
+      "id": "disk-hardy-reproducing-kernels-and-minimum-norm-interpolation",
+      "file": "44_disk_hardy_reproducing_kernels_and_minimum_norm_interpolation.md",
+      "title": "第四十四章　圆盘 Hardy 空间中的解析函数，为什么有限个取值能由核函数构造最小范数插值"
+    },
+    {
+      "id": "jensen-zero-condition-and-finite-blaschke-subspaces",
+      "file": "45_jensen_zero_condition_and_finite_blaschke_subspaces.md",
+      "title": "第四十五章　Hardy 函数的零点为什么受限，有限 Blaschke 因子怎样解释插值核的正交补"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

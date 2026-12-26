@@ -279,6 +279,16 @@
       "title": "第五十三章　面积乘积接近八时，凸体为什么必须接近平行四边形"
     },
     {
+      "id": "santalo-center-existence-uniqueness-and-polar-centroid",
+      "file": "54_santalo_center_existence_uniqueness_and_polar_centroid.md",
+      "title": "第五十四章　非中心对称凸体应从哪里取极：Santaló 点的存在、唯一和极体重心判据"
+    },
+    {
+      "id": "polygon-polar-area-triangle-and-trapezoid-centers",
+      "file": "55_polygon_polar_area_triangle_and_trapezoid_centers.md",
+      "title": "第五十五章　凸多边形的极体怎样由边法向组成：三角形与梯形的最优极化中心"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

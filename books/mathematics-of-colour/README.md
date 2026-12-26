@@ -45,6 +45,9 @@
 32. [第三十二章　不让重复生成元改变椭球归一化：zonotope 的加权各向同性位置](32_zonotope_lewis_position_and_weighted_isotropic_frames.md)
 33. [第三十三章　从有限线段和到连续 zonoid：内禀均值宽度目标与归一化的稳定性](33_zonoid_lewis_position_continuous_measure_and_stability.md)
 
+34. [第三十四章　平面中心对称凸体的生成方向为何可由支撑函数唯一恢复](34_planar_cosine_transform_curvature_measure_and_unique_generators.md)
+35. [第三十五章　支撑函数几乎相同，生成方向测度能差多大：余弦变换的弱反演稳定性与二阶频率损失](35_cosine_transform_weak_inverse_stability_and_sharp_frequency_loss.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -66,3 +69,5 @@
 第三十章以支持函数和最大行列式证明中心对称凸体 John 最大内接椭球的存在、唯一性、有限接触外积证书及尖锐维数放大界；第三十一章以极体证明唯一 Löwner 最小外接椭球及其接触证书，再给有限 zonotope 的生成元平方和显式包围、重复表示的局限及正六边形精确椭球。
 
 第三十二章用保行列式的矩阵插值证明有限 zonotope 生成长度优化的存在唯一性、一阶加权各向同性证书与维数夹逼；第三十三章在连续 zonoid 中以球面平均支持函数表达内禀目标、证明归一化的线性协变性及有限生成方向逼近的稳定性。
+
+第三十四章由绝对余弦核的分布二阶恒等式反演唯一偶生成测度，并证明所有二维中心对称凸体的生成表示；第三十五章证明弱反演连续性、频率二阶损失和 Lipschitz 测试的平方根稳定界及高频正测度的最优性反例。

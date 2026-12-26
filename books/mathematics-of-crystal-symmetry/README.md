@@ -50,6 +50,9 @@
 36. [第三十六章　四面体不变量能否找回轨道：判别式、半代数商空间与镜映分支](36_tetrahedral_orbit_space_discriminant_and_chirality.md)
 37. [第三十七章　均匀球面如何变成不变量区域上的非均匀面积：四面体商的 Jacobian 与矩](37_tetrahedral_spherical_quotient_jacobian_and_moments.md)
 
+38. [第三十八章　三维有限旋转群在球面上能有几类特殊轨道：由固定点计数得到的轴阶数组](38_finite_rotation_groups_and_spherical_stabilizer_signatures.md)
+39. [第三十九章　四面体、八面体和二十面体如何实现三个例外旋转阶数组](39_polyhedral_rotation_groups_explicit_realizations_and_order_counts.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +86,5 @@
 第三十四章用 Reynolds 投影和齐次幂字符推导一般有限正交群的 Molien 公式、符号加权公式及三维调和字符计数；第三十五章对完整四面体群与旋转群构造显式不变代数、唯一的镜映奇分解和差积平方关系，并由全部群元素类型独立核对 Hilbert 与调和级数。
 
 第三十六章用非负根三次式的判别式和符号选择重建完整与旋转四面体群的半代数商空间，计算边界及稳定子；第三十七章独立推导球面商的 Jacobian、精确面积推前密度与 Gamma 偶次矩，用积分矩检验参数映射与两旋转分支。
+
+第三十八章由非恒等三维旋转的两固定点双计数得球面稳定子阶数组并证明循环、旋转二面体结构；第三十九章以显式正多面体点集实现三个例外阶数组，黄金比例坐标验证五重旋转，并给全部非恒等旋转元素阶数计数。

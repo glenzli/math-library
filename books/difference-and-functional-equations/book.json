@@ -199,6 +199,16 @@
       "title": "第三十七章　q-Gamma 的乘积关系怎样变成离散 Beta 积分：q 二项恒等式与弱收敛"
     },
     {
+      "id": "complex-gamma-continuation-and-weierstrass-product",
+      "file": "38_complex_gamma_continuation_and_weierstrass_product.md",
+      "title": "第三十八章　阶乘递推进入复平面后，怎样确定 Gamma 的全部极点及其倒数的整函数乘积"
+    },
+    {
+      "id": "gamma-reflection-and-sine-product",
+      "file": "39_gamma_reflection_and_sine_product.md",
+      "title": "第三十九章　Beta 积分中的互补参数为何产生正弦，Gamma 反射又如何给出三角函数无穷乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

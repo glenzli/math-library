@@ -1980,3 +1980,116 @@ $$
 若用通常迹距离定义，还需将此范数乘 $1/2$。它随 $N$ 以几何速度趋零。
 
 </div>
+
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+参考降序向量 $(4,2,-1,-1)$ 的部分和为 $(4,6,5,4)$。第一个候选的部分和为 $(3,5,5,4)$，第二个为 $(4,5,5,4)$，逐项均不超过参考且总和相等，所以都满足主序。第三个候选的部分和为 $(2,4,6,4)$，第三项六大于五，故不满足主序。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+取 $\alpha=(5-1)/(7-1)=2/3$，令
+
+$$
+ Q=\begin{pmatrix}\sqrt{2/3}&-\sqrt{1/3}\\
+                 \sqrt{1/3}& \sqrt{2/3}\end{pmatrix}.
+$$
+
+其列向量正交归一，故 $Q^{\mathsf T}Q=I$。由二次型计算两对角元为 $7(2/3)+1(1/3)=5$ 与 $7(1/3)+1(2/3)=3$。非对角元为 $(1-7)\sqrt{2/9}=-2\sqrt2$，故绝对值为 $2\sqrt2$。亦可核对行列式 $15-8=7$ 与原矩阵相同。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+原谱的部分和为 $(5,8,11,11)$，目标的为 $(3,6,9,11)$，满足主序。按证明取最后一个满足 $\lambda_k\ge d_1=3$ 的 $k=3$，有 $\lambda_3=3>\lambda_4=0$。于是 $\alpha=1$，首向量即 $e_3$，配对的 $w=e_4$。正交补的降序谱由 (38.7) 得 $(5,3,0)$。目标残余向量为 $(3,3,2)$，其部分和 $(3,6,8)$ 被压缩谱的 $(5,8,8)$ 控制；因此仍可继续归纳。这里重复谱值并未引入零分母。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+设 $u_1,\ldots,u_4$ 为按谱值排序的正交本征基。分别投影到 $\operatorname{span}(u_1,u_2)$ 和 $\operatorname{span}(u_1,u_3)$，得到两个不同秩二投影，每个的迹配对都是 $6+2=8$。因为 $\lambda_2=\lambda_3=2$，没有定理38.2唯一性所需的严格谱隙。这些空间也可通过在两个谱值二的本征向量之间取其他方向而连续变化。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+$A$ 的谱为 $(1,0,\ldots,0)$。任意概率向量的每个真部分和都至多一，且总和一，所以被该谱主序控制；定理38.3给出可实现性。反向更直接：在任意正交基 $v_i$ 下，对角元 $d_i=|v_i^*u|^2\ge0$，其和为 $\|u\|^2=1$。
+
+不使用定理38.3时，设 $z=(\sqrt{d_1},\ldots,\sqrt{d_n})^{\mathsf T}$，它与 $u$ 都是单位向量。可分别补成两组正交基，并取把 $z$ 送到 $u$ 的酉矩阵 $U$；于是 $U^*u=z$，从而 $U^*AU=zz^*$ 的对角元恰为 $d_i$。
+
+</div>
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$\lambda(A)=(4,1,-2)$、$\lambda(B)=(3,2,-2)$，部分和为 $(4,5,3)$ 和 $(3,5,3)$，故后者被前者主序控制，定理39.1适用。设 $P$ 交换前两个坐标并固定第三个坐标，则
+
+$$
+ \frac23 A+\frac13 PAP^*
+ =\operatorname{diag}\Bigl(\frac83+\frac13,\frac23+\frac43,-2\Bigr)
+ =B .
+$$
+
+两项权重均正且和为一。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+按超过阈值的坐标个数分别计算：
+
+$$
+ H_x(t)=\begin{cases}
+  3-3t,&t\le-1,\\
+  4-2t,&-1\le t\le1,\\
+  3-t,&1\le t\le3,\\
+  0,&3\le t.
+ \end{cases}
+$$
+
+相邻段在端点给相同值。$2t+H_x(t)$ 的相应四段为 $3-t,4,3+t,2t$，它们的最小值是四，刚好在 $[-1,1]$ 全部取得。故 $S_2(x)=4=3+1$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+节点为 $0,1,2,3$，函数值为 $0,1,8,27$，逐段斜率分别为 $1,7,19$，所以插值折线为 $L(t)=t+6(t-1)_++12(t-2)_+$。两向量总和都为三，故线性项相消。阈值一处 $H_x(1)=1,H_y(1)=2$；阈值二处 $H_x(2)=0,H_y(2)=1$。因此
+
+$$
+ \sum_i y_i^3-\sum_i x_i^3=6(2-1)+12(1-0)=18.
+$$
+
+直接核对为 $27-(8+1)=18$，吻合。这里 $t^3$ 只需在非负区间上凸。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+写 $A=uu^*$，$\|u\|=1$。$B$ 的非零谱为 $\beta_i>0$（$1\le i\le r$），$\sum_{i=1}^r\beta_i=1$，相应单位本征向量 $v_i$ 正交。选择酉矩阵 $U_i$ 将 $u$ 映到 $v_i$，例如补全两组正交基得到这样的酉变换。于是 $B=\sum_{i=1}^r\beta_i v_iv_i^*=\sum_{i=1}^r\beta_iU_iAU_i^*$，所用 $r$ 项都为正权重。
+
+每个酉共轭秩一矩阵的像包含在一条直线中。$m$ 项的线性组合的像包含于这 $m$ 条直线的张成空间，所以秩至多 $m$。要得到秩 $r$ 的 $B$ 必须 $m\ge r$。故该表示的项数最少。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+记 $C_j=U_jAU_j^*$，则所有 $C_j$ 的 Frobenius 范数平方都是 $\operatorname{tr} A^2$，而 $\sum_jp_jC_j=B$。Hermitian 实向量空间上的内积是 $\operatorname{tr}(CD)$，展开平方得
+
+$$
+ \begin{aligned}
+ \sum_jp_j\|C_j-B\|_F^2
+ &=\sum_jp_j\|C_j\|_F^2
+      -2\operatorname{tr}\Bigl(B\sum_jp_j C_j\Bigr)
+      +\|B\|_F^2\\
+ &=\operatorname{tr}A^2-\operatorname{tr}B^2=0.
+ \end{aligned}
+$$
+
+每一项非负且权重正，所以每一项范数为零，即 $C_j=B$。若某些权重为零，相应项则不受此结论约束。
+
+</div>

@@ -54,6 +54,9 @@
 42. [第四十二章　给定一个内部矩前缀，下一阶 Hausdorff 矩的全部允许值如何精确计算](42_hausdorff_next_moment_schur_interval_and_support.md)
 43. [第四十三章　矩区间的两端表示为何严格交错，及内部矩空间的规范坐标](43_hausdorff_principal_representations_interlacing_and_canonical_coordinates.md)
 
+44. [第四十四章　无限个区间矩何时来自唯一概率测度：由完全单调差分构造 Bernstein 离散近似](44_infinite_hausdorff_moments_bernstein_positivity_and_determinacy.md)
+45. [第四十五章　二值可交换序列为什么必是独立 Bernoulli 的混合：无限矩表示与有限前缀误差](45_binary_exchangeability_moment_mixtures_and_finite_approximation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +88,5 @@
 第四十章从实轴非负多项式的复根分解与偶奇平方分离证明固定区间 Markov–Lukács 型次数受控平方表示；第四十一章利用该表示和有限维矩凸包分离证明一般截断 Hausdorff 矩的半正定充要条件、奇异块强制的有限支持唯一性及严格正定的内点刻画。
 
 第四十二章由严格内部矩前缀和两半正定块 Schur 补给任意下一阶 Hausdorff 矩的精确区间及唯一端点支持数；第四十三章用矩消去与 Vandermonde/Lagrange 证明两端支持严格交错和差权重公式，再构造内部规范矩的开立方体光滑坐标及 Jacobian。
+
+第四十四章由完全单调差分、Bernstein 离散测度及下降阶乘误差构造唯一无限 Hausdorff 矩表示；第四十五章以该矩定理证明无限二值可交换性等价唯一 Bernoulli 混合，再给有限交换的无放回前缀全变差界与经验参数弱收敛。

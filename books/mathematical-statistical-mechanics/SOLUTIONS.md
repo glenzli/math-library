@@ -2424,3 +2424,107 @@ $$
 两种计算一致。
 
 </div>
+
+
+## 第五十二章习题解答
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+由包含反演，二点集概率为 $1/6$。仅选点一的概率为 $1/2-1/6=1/3$，仅选点二的概率为 $1/3-1/6=1/6$，空集概率为 $1-1/2-1/3+1/6=1/3$。四项非负并恰好相加为一。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+这是秩一投影核，定理52.2 使随机集合大小恒为一，位置概率为 $|u_i|^2$。所以 $\mathbb P(X=\{1\})=\mathbb P(X=\{2\})=1/2$，第三点的单点集概率零，其他大小的集合也为零。任意两点包含概率由集合大小恒一立即为零；同时秩一矩阵的每个二阶主子式都为零，与 (52.2) 相符。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+选中谱指标一的 Bernoulli 概率为一，指标二为一半，指标三为零。对应谱向量是标准坐标向量，所以条件投影点集必恰等于被选的谱位置。由此 $X=\{1\}$ 和 $X=\{1,2\}$ 各以概率 $1/2$ 发生。总点数为 $1+\operatorname{Bernoulli}(1/2)$，期望 $3/2$、方差 $1/4$；也等于 $\operatorname{tr}K=3/2$、$\operatorname{tr}(K-K^2)=1/4$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+$\det(I+L_0)=\det\begin{pmatrix}3&1\\1&3\end{pmatrix}=8$，主子式为一（空集）、二、二、三，因此四个概率依次是 $1/8,1/4,1/4,3/8$。核为
+
+$$
+ K=\begin{pmatrix}2&1\\1&2\end{pmatrix}
+        \frac18\begin{pmatrix}3&-1\\-1&3\end{pmatrix}
+   =\frac18\begin{pmatrix}5&1\\1&5\end{pmatrix}.
+$$
+
+$\det K=(25-1)/64=3/8$，恰是同时选两点的概率，与精确集合公式一致。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+秩二投影的 DPP 由定理52.2 每次恰选两个点，所以空集概率零。若存在有限半正定 $L_0$ 用 (52.8) 描述同一概率律，则空集概率按空行列式约定为 $1/\det(I+L_0)$，因 $L_0$ 有有限非负本征值，分母为正有限数，所以该概率严格正，矛盾。
+
+</div>
+
+## 第五十三章习题解答
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+边缘核为 $\operatorname{diag}(1/3,1/2)$（按点一、三排序）；补集核为 $I-K=\operatorname{diag}(2/3,1/3,1/2)$。给定点二出现时，块 $K_{R,\{2\}}$ 为零，所以 Schur 修正项为零，剩余条件核同样为 $\operatorname{diag}(1/3,1/2)$。这符合原核对角时各位置独立的情形。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+由 (53.1)，空集概率为 $\det(I-K)=(1/2)^2-(1/4)^2=3/16$。包含反演亦给
+
+$$
+ \mathbb P(X=\varnothing)
+ =1-\mathbb P(1\in X)-\mathbb P(2\in X)
+                   +\mathbb P(1,2\in X)
+ =1-1/2-1/2+3/16=3/16,
+$$
+
+与补集公式一致。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+按 $R=(1,3),A=\{2\}$ 排列，$K_{RR}=(1/2)I_2$，$K_{RA}=(1/4,1/4)^{\mathsf T}$，$K_{AA}^{-1}=2$。由 (53.2)，
+
+$$
+ K^{+A}=\frac12 I_2-\frac18\begin{pmatrix}1&1\\1&1\end{pmatrix}
+       =\begin{pmatrix}3/8&-1/8\\-1/8&3/8\end{pmatrix}.
+$$
+
+两点同时出现的条件概率为行列式 $(9-1)/64=1/8$。单点条件包含概率均为 $3/8$，比无条件的 $1/2$ 小。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+此时 $(I_A-K_{AA})^{-1}=2$，块修正大小相同但符号为正：
+
+$$
+ K^{-A}=\frac12 I_2+\frac18\begin{pmatrix}1&1\\1&1\end{pmatrix}
+       =\begin{pmatrix}5/8&1/8\\1/8&5/8\end{pmatrix}.
+$$
+
+所以剩余两个点的单点条件包含概率均为 $5/8$，高于原边缘概率 $1/2$。也可核对其本征值为 $3/4,1/2$，确实仍是半正定收缩核。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+首先排除点一，事件概率为 $1-1/3=2/3$。由例53.5 的公式，剩余核在点二、三上为
+
+$$
+ K^{-\{1\}}=\frac{1}{2/3}
+                      \begin{pmatrix}1/3&1/3\\1/3&1/3\end{pmatrix}
+             =\begin{pmatrix}1/2&1/2\\1/2&1/2\end{pmatrix}.
+$$
+
+再条件包含点二，概率为 $1/2$，由 (53.2)，剩余点三的核为 $1/2-(1/2)^2/(1/2)=0$，即点集必为空。混合事件概率为 $(2/3)(1/2)=1/3$，也等于原秩一过程中唯一被选点是二的概率。
+
+</div>

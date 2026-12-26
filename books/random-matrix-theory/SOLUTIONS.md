@@ -4356,3 +4356,841 @@ $$
 积分表示同时给 $(u_s-q)/s=\int_{(0,\infty)}(s+x)^{-1}d\mu_\gamma(x)$。当 $s\downarrow0$，单调收敛知极限就是 $\int_{(0,\infty)}x^{-1}d\mu_\gamma(x)$，这里具体为有限正数。它不包括位于零点的质量，且未对非零部分重新归一化。
 
 </div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+此时 $F(u)=(1+u)(1+\gamma u)$，故 $Z(u)=u^{-1}+(1+\gamma)+\gamma u$。令 $Z'=-u^{-2}+\gamma=0$，得 $u_*=\gamma^{-1/2}$，$b=(1+\sqrt\gamma)^2$，$Z''(u_*)=2\gamma^{3/2}$。代入 (106.5)，密度主系数为 $1/(\pi b\gamma^{3/4})$。第五章的 MP 密度为 $\sqrt{(b-x)(x-a)}/(2\pi\gamma x)$，其中 $a=(1-\sqrt\gamma)^2$，$b-a=4\sqrt\gamma$，故它除以 $\sqrt{b-x}$ 的极限也是 $\sqrt{b-a}/(2\pi\gamma b)=1/(\pi b\gamma^{3/4})$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+当 $F=(1+u)^{d+1}$，$u_*=1/d$，每个 $p_j=1/(d+1)$，故 $\sigma^2=d/(d+1)$。矩渐近主系数为 $\sqrt{d+1}/(\sqrt{2\pi}\,d^{3/2})$。由 Stirling 公式，独立计算
+$$
+\binom{(d+1)k}{k}\sim
+\sqrt{\frac{d+1}{2\pi d k}}
+\left(\frac{(d+1)^{d+1}}{d^d}\right)^k .
+$$
+第一百零三章矩公式还除以 $dk+1\sim dk$，所以所得常数为上述值，同时出现 $k^{-3/2}$ 与 $b^k$，核对正确。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+由 (106.1) 及 $H'(u_*)>0$，实隐函数定理给 $u_*$ 随 $\gamma_i>0$ 可微。由于 $b=Z(u_*,\gamma)$ 且 $Z'_u(u_*,\gamma)=0$，
+$$
+\frac{\partial b}{\partial\gamma_i}
+=\left.\frac{\partial Z}{\partial\gamma_i}\right|_{u=u_*}
+=b\frac{u_*}{1+\gamma_i u_*}>0 .
+$$
+链式求导中含 $\partial u_*/\partial\gamma_i$ 的项由驻点条件精确消去。故右端随任一正长宽比严格增大；在一条连续参数曲线上，导数处处正即推出严格单调。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+式 (106.1) 成为 $u/(1+u)+4u/(1+2u)=1$，通分即 $4u^2+2u-1=0$，唯一正根为 $u_*=(\sqrt5-1)/4$。由于 $Z(u)=1/u+5+8u+4u^2$，代入并化简得 $b=(11+5\sqrt5)/2$，约为 $11.09$，严格大于 $27/4=6.75$。这也可用习题 106.3 的严格单调性直接比较，而无需比较两个根的近似数值。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+由于 $b$ 处无原子，且在左邻域测度有连续密度，
+$$
+\nu([b-h,b])=\int_{b-h}^bf(x)\,dx
+=\frac{2}{3\pi b}\sqrt{\frac{2}{Z''(u_*)}}\,h^{3/2}+O(h^2).
+$$
+误差项来自对 $O(b-x)$ 积分。如果 $b$ 处有正原子，右侧还会有一个与 $h$ 无关的正项，区间质量不会趋零。因此仅证明开区间上的密度主项还不足以得出包含端点的质量公式。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+$\gamma=1$ 给 $q=0$、$\ell=1$，所以 $r=2,C=1$。由 (107.7)，$f(x)\sim\pi^{-1}x^{-1/2}$。第五章的参数一密度为 $\sqrt{(4-x)x}/(2\pi x)=\sqrt{4-x}/(2\pi\sqrt x)$，其乘以 $\sqrt x$ 后趋于 $1/\pi$，正与公式吻合。零原子没有出现，但连续密度的发散仍可积，故零附近的质量趋零。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+最大参数为 $\Gamma=4$，故 $q=3/4$，最大参数出现两次给 $r=2$。由 (107.3)，$C=(q/(1-q))4^2(1-2/4)=3\cdot16\cdot1/2=24$。于是连续密度为 $f(x)\sim(\pi\sqrt{24})^{-1}x^{-1/2}$，由 (107.8) 得 $\nu((0,h])\sim2h^{1/2}/(\pi\sqrt{24})$。这不包括质量 $3/4$ 的真正零原子；若区间写作 $[0,h]$，要再加上 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+虽然 $q$ 仍然是 $3/4$，但最大长宽比四仅出现一次，故 $r=1$，且 $C=3\cdot4(1-3/4)(1-2/4)=3/2$。由 (107.6)，未归一化正谱的第一逆矩是 $2/3$。这次 $q/z$ 之外的柯西变换在零邻域解析、实轴取实值，Stieltjes 反演给出正谱与零的间隙，故不存在连续密度在原点的发散。这与两个参数四并列最大时有实质区别。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+两个临界值一给 $q=0,r=3,C=1$，故 (107.7) 的密度主项为 $\sqrt3\,x^{-2/3}/(2\pi)$。对 $p\ge0$，负矩有限恰当 $p<1/3$。临界指数 $p=1/3$ 使乘积为 $\sqrt3\,x^{-1}/(2\pi)+O(x^{-2/3})$，误差在原点可积，而远离零的积分有界，所以
+$$
+\int_{[h,\infty)}x^{-1/3}\,d\nu(x)=\frac{\sqrt3}{2\pi}\log(1/h)+O(1).
+$$
+这里 $q=0$，故无需从零处另外扣除一个原子，截断纯粹用于处理连续密度的临界发散。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+全部 $\gamma_j<1$ 时 $q=0,\ell=0,r=1$，$C=\prod_j(1-\gamma_j)>0$，故 $I_1=\prod_j(1-\gamma_j)^{-1}$。单个 $\gamma<1$ 时由第五章 (5.7) 在 $z=0$ 处取极限，$G(0)$ 有限，因为当时正谱支撑与零隔开，于是 $(1-\gamma)G(0)+1=0$，得到 $I_1=-G(0)=1/(1-\gamma)$。该值是归一化逆谱的平均，而非最小特征值的倒数极限。例如 $\gamma=1/4$，定理 55.3 的最小特征值极限为 $1/4$、倒数为四，但 $I_1=4/3$。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+$\alpha(1-\beta)=1/9$，$\beta(1-\alpha)=4/9$，因此两端为 $x_-=1/9$ 与 $x_+=1$。全空间零原子为 $2/3$，一原子为零；压缩谱零原子为 $(2/3-1/3)/(2/3)=1/2$，一原子仍为零。因为连续谱右端恰好是一，密度在足够接近一点的左侧严格正，且由 (108.5) 呈可积的 $O((1-x)^{-1/2})$ 发散；这与真正的一原子是两种不同的现象。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+对自由投影 $P,R$，有 $m_1(P)=m_2(P)=\alpha$、$m_1(R)=m_2(R)=\beta$。代入习题 104.3 的二阶乘积矩公式得 $\varphi(PRPR)=\alpha\beta^2+\alpha^2\beta-\alpha^2\beta^2=\alpha\beta(\alpha+\beta-\alpha\beta)$。取所给参数得到 $5/64$，即全空间二阶矩。压缩空间除以 $\beta$ 得二阶矩 $5/32$，均值为 $\alpha=1/4$，故方差为 $5/32-1/16=3/32$。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+取 $v\in\operatorname{im}R$，$Rv=v$，则 $v^*RPRv=\|Pv\|^2$。因此若 $RPRv=0$，必有 $Pv=0$；反向若 $Pv=0$，显然 $RPRv=0$。若 $RPRv=v$，则 $\|(I-P)v\|^2=\|v\|^2-\|Pv\|^2=0$，得到 $Pv=v$；反向也立即成立。这给出零、一特征空间的精确交集。因 $\dim(U\cap W)\ge(\dim U+\dim W-n)_+$，压缩零根数至少 $(q_n-p_n)_+$，一根数至少 $(p_n+q_n-n)_+$。分别除以 $q_n$，即可得到 (108.5) 的几何下界；自由谱的计算进一步证明极限质量确实等于这些下界。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+$V^*(I-P)V=I-V^*PV=I-C$，故压缩谱由 $x\mapsto1-x$ 推前。对原子公式，新零原子为 $(\beta-(1-\alpha))_+/\beta=(\alpha+\beta-1)_+/\beta$，新一原子为 $(1-\alpha+\beta-1)_+/\beta=(\beta-\alpha)_+/\beta$。对端点，旧端点之和还可用新参数表达：若 $A=\alpha(1-\beta),B=\beta(1-\alpha)$，旧 $x_\pm=A+B\pm2\sqrt{AB}$；新 $A'=(1-\alpha)(1-\beta),B'=\alpha\beta$，满足 $A'+B'=1-A-B$、$A'B'=AB$，所以新 $x_-=1-x_+$、新 $x_+=1-x_-$。分母 $x(1-x)$ 不变，密度也按反射正确变换。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+压缩谱无原子，密度为 $(\pi\sqrt{x(1-x)})^{-1}$。令 $x=\sin^2\theta$（$0<\theta<\pi/2$），测度化为 $(2/\pi)d\theta$。积分得总质量一、均值 $(2/\pi)\int_0^{\pi/2}\sin^2\theta\,d\theta=1/2$、二阶矩 $(2/\pi)\int_0^{\pi/2}\sin^4\theta\,d\theta=3/8$（用半角公式）。方差为 $1/8$。全空间还含质量 $1/2$ 的零原子，连续部分只有原压缩质量的一半，故均值 $1/4$、二阶矩 $3/16$，方差 $3/16-1/16=1/8$。本例方差恰好相同，但经验谱测度显然不等。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+$a=b=1/2$ 给 $\Delta=3/4$，故 $y_\pm=(2\pm\sqrt3)^2$，两端都严格正。由 (109.5)，均值为二、二阶矩为 $1/(1/2)^3+(1/2)/(1/2)^2=8+2=10$，方差为六。分子长宽比 $a<1$，零原子 $(1-1/a)_+=0$，极限谱完全由正谱带中的连续部分组成。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+此时 $\Delta=2+1/2-1=3/2$，故正谱两端为 $4(1\pm\sqrt{3/2})^2$。$\sqrt{3/2}>1$，故左端 $y_-=4(1-\sqrt{3/2})^2>0$；而零原子为 $1-1/2=1/2$。因此整个极限谱的一半质量是位于零的孤立点，剩余半数连续质量位于严格正的区间，$(0,y_-)$ 内没有任何质量。这与分子临界平方阵 $a=1$ 的无零原子硬边不同。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+当 $b\downarrow0$，$\Delta\to a$、$y_\pm\to(1\pm\sqrt a)^2$，零原子恒为 $(1-1/a)_+$。对正实 $y$（排除极限带端点），(109.4) 的密度 $f_b(y)$ 逐点趋于
+$$
+f_0(y)=\frac{\sqrt{((1+\sqrt a)^2-y)(y-(1-\sqrt a)^2)}}{2\pi a y}
+\mathbf1_{\{(1-\sqrt a)^2<y<(1+\sqrt a)^2\}} .
+$$
+这就是第五章的连续 MP 密度。各密度积分均为 $1-(1-1/a)_+$，而第五章 (5.3) 已核对 $f_0$ 的积分也为此值。由 $\min(f_b,f_0)\le f_0$ 及支配收敛有 $\int\min(f_b,f_0)\to\int f_0$，所以 $\int|f_b-f_0|\to0$。加上恒定零原子，得到弱收敛，实际上更强的总变差收敛。支撑右端也有统一紧界，故各固定非负阶矩收敛。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+最终 $A_n,B_n$ 都正定，故 $F_n^{-1}=B_n^{1/2}A_n^{-1}B_n^{1/2}=M_nM_n^*$，其中 $M_n=B_n^{1/2}A_n^{-1/2}$。交换分子与分母得到 $A_n^{-1/2}B_n A_n^{-1/2}=M_n^*M_n$。这两者的谱均为 $M_n$ 的奇异值平方，相同。由定理 55.3，$\lambda_{\min}(A_n)$ 最终远离零，且 $\|B_n\|$ 最终有界，故 $\lambda_{\min}(F_n)\ge\lambda_{\min}(A_n)/\|B_n\|$ 最终有严格正的确定下界。由弱收敛可对 $1/y$ 取积分，所得极限就是交换参数 Fisher 矩阵的均值；根据 (109.5)，它等于 $1/(1-a)$。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+$b\uparrow1$ 时 $\Delta=a+b-ab\to1$，于是 $(1-b)^2y_+=(1+\sqrt\Delta)^2\to4$，即 $y_+\sim4(1-b)^{-2}$。均值恰为 $(1-b)^{-1}$，方差 $\Delta/(1-b)^3\sim(1-b)^{-3}$。因此三个发散阶数分别为一、三、二（均值、方差、右端）。定理假定固定极限长宽比 $b<1$，用到分母最小特征值严格远离零的结论；这些公式没有控制随 $n$ 同时变化且趋向一的分母参数，不能未经一致估计就交换两个极限。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+中心化后的原谱自由累积量为 $\kappa_1=0,\kappa_2=\sigma^2,\kappa_3=c_3,\kappa_4=c_4-2\sigma^4$。压缩后的中心化不会影响二阶以上累积量，且 (110.2) 使这些累积量分别乘 $t,t^2,t^3$。利用第一百章中心化时的矩公式，压缩中心二、三、四阶矩依次为
+$$
+t\sigma^2,\qquad
+t^2c_3,\qquad
+t^3(c_4-2\sigma^4)+2t^2\sigma^4.
+$$
+其中四阶存在两个二阶块的非交叉分拆，故不能仅将原四阶矩乘 $t^3$。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+原谱中心化且二、四阶矩均为一，故二阶自由累积量为一，四阶为 $1-2=-1$。压缩后二阶矩为 $t$，四阶矩为 $-t^3+2t^2$。放大 $1/\sqrt t$ 后二阶矩为一、四阶矩为 $2-t\to2$，与标准半圆律的四阶矩一致。原谱只有两个原子，与半圆密度十分不同，这反映出薄压缩的普适性。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+由 (110.2) 压缩 MP 参数为 $t\gamma$。取 $t=1/2$ 得参数 $3/2$，故零原子为 $1-2/3=1/3$，均值一、方差 $3/2$，右端 $(1+\sqrt{3/2})^2$。取 $t=1/4$ 得参数 $3/4$，零原子为零，均值一、方差 $3/4$，右端 $(1+\sqrt3/2)^2$。两次压缩比例不同导致正谱形状与零点质量不同，但都保持原谱均值。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+若原谱第六阶自由累积量为 $\kappa_6$，两次压缩后的第六阶为 $(1/3)^5(1/2)^5\kappa_6=(1/6)^5\kappa_6$，正是一次压缩同一比例的结果。实际上每阶累积量皆有此乘法性，定理 110.3 由此推出谱律半群性。这个等式需要每一次压缩谱极限满足自由性。有限维确定投影可能选择不同特征向量子空间，例如同一对角矩阵保留最小或最大特征值方向，其压缩谱即使维数完全相同也可以截然不同。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+$\rho_t$ 的前三个累积量为 $0,1,\sqrt t\,c$，中心化情形第三矩等于第三累积量，故其三阶矩是 $c\sqrt t$，而标准半圆律三阶矩为零。这给出三阶矩偏差的精确 $\sqrt t$ 标度；即使某个单独的多项式矩知道其偏差量级，也不能控制所有可测集合上的概率偏差。总变差需要更全面的密度或概率比较，而薄压缩定理的证明只建立弱收敛及固定阶矩收敛。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+$G_\mu(\omega)=1/(\omega-a)$，固定点成为 $\omega=z+(1-t)(\omega-a)$，解得 $\omega=(z-(1-t)a)/t$，其虚部为 $\operatorname{Im}z/t>0$。因此 $G_\nu(z)=G_\mu(\omega)/t=1/(z-a)$，恢复 $\nu=\delta_a$。原子公式也给 $(1+t-1)_+/t=1$。具体到矩阵，标量倍单位阵压缩后仍是相同标量倍新单位阵。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+用 Cauchy–Schwarz 对函数 $(\omega-x)^{-1}$ 与常数函数一取积分，因 $\mu$ 为概率测度，
+$$
+|G_\mu(\omega)|^2\le\int|\omega-x|^{-2}d\mu(x).
+$$
+所以所给比值至少一。记 $\eta'=\operatorname{Im}\omega,\eta=\operatorname{Im}z$，式 (111.4) 于是给 $1-\eta/\eta'\ge1-t$，即 $\eta'\ge\eta/t$。点质量时上式可以取等号，如习题 111.1；对于非点质量，则该 Cauchy–Schwarz 严格不等，因为预解式函数不可能在两个不同实点同时取同一值。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+$t=4/5$ 时阈值为 $1/5$，三个原子的剩余归一化质量分别为 $(1/2-1/5)/(4/5)=3/8$、$(3/10-1/5)/(4/5)=1/8$、$(1/5-1/5)_+/(4/5)=0$。当 $t=1/2$，阈值等于 $1/2$，三个原始质量都不严格超过该阈值，所以全部消失。在其他任何点 $a$，原始原子质量为零，由 (111.5) 也不能产生新原子。因此前一种压缩有总原子质量 $1/2$，后一种压缩完全无原子；无原子本身并不推出密度处处存在。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+第一次压缩原子质量为 $p_t=(p+t-1)_+/t$，第二次为 $(p_t+s-1)_+/s$。若 $p+t-1\le0$，则 $p_t=0$，第二次仍为零，且 $p+st-1\le p+t-1\le0$。若 $p+t-1>0$，代入得
+$$
+\frac{(p_t+s-1)_+}{s}
+=\frac{(p+t-1+t(s-1))_+}{st}
+=\frac{(p+st-1)_+}{st}.
+$$
+故两次压缩与一次比例 $st$ 的原子规则完全一致，这也是自由累积量半群性的一个独立核对。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+在 $z=i$ 时二次方程变为 $\omega^2+(1-2i)\omega+i=0$，判别式为 $-3-8i$。令 $A=\sqrt{(\sqrt{73}-3)/2}$、$B=\sqrt{(\sqrt{73}+3)/2}$，则 $A,B>0$，$A^2-B^2=-3$、$2AB=8$，平方根之一为 $A-iB$。两根为 $(-1+2i\pm(A-iB))/2$。因 $B>2$，取加号的虚部为 $(2-B)/2<0$；取减号的根 $\omega=(-1-A+i(2+B))/2$ 位于上半平面，且是唯一的正确根。由 (111.1) 与 $t=1/2$，$G_\nu(i)=1/(\omega-i)=2/(-1-A+iB)$，其虚部确实严格负。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+三阶不交叉分拆按块数分为一块、三个两块分拆、一个三块分拆。因此
+$$
+m_3(\nu)=h_3+3\gamma h_1h_2+\gamma^2h_1^3.
+$$
+由伴随迹关系 $m_k(\underline\nu)=\gamma m_k(\nu)$，得到 $m_2(\underline\nu)=\gamma h_2+\gamma^2 h_1^2$ 及 $m_3(\underline\nu)=\gamma h_3+3\gamma^2h_1h_2+\gamma^3h_1^3$。这也可直接使用伴随自由累积量 $\kappa_j=\gamma h_j$ 代入前三阶矩公式获得。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+代入 $H=\delta_1$，有 $z=1/g+\gamma/(1-g)$，即 $zg^2-(z+1-\gamma)g+1=0$。令 $G=G_\nu(z)$，代入 $g=(1-\gamma)/z+\gamma G$ 展开，$z^{-1}$ 级别的两项恰好相消；剩余为 $\gamma^2 zG^2-\gamma(z+\gamma-1)G+\gamma=0$。除以非零 $\gamma$ 得
+$$
+\gamma zG^2-(z+\gamma-1)G+1=0,
+$$
+恰为 (5.7)。正确根由无穷远归一化与对应的伴随变换虚部符号确定，不能取另一二次根。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+$r=2/3$、$b=2$，有效比例 $r\gamma=4/3$。由 (112.6) 或降维例子，样本谱零原子为 $\max(1/3,1-1/2)=1/2$；伴随谱零原子为 $(1-2(2/3))_+=0$。由 $2/3$ 权重的缩放 MP 部分产生正谱，其端点为 $2(1\pm\sqrt{4/3})^2$，其中左端严格正。样本零原子的来源包括零总体坐标及非零总体部分在高变量低样本时的秩限制，两部分不能各自按未降维长宽比统计再简单相加。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+这里 $z=-1/v+1/[4(1+v)]+1/(1+4v)$。乘以 $4v(1+v)(1+4v)$，右边化为 $-4-15v-8v^2$，移项得
+$$
+16z v^3+(20z+8)v^2+(4z+15)v+4=0 .
+$$
+若 $z$ 位于上半平面，真正的伴随 Stieltjes 变换 $v$ 必须满足 $\operatorname{Im}v>0$，从定理 112.2 知满足原有理方程的该类根唯一。清分母时要求 $v\ne0,-1,-1/4$；这些值即原方程的极点，不能作为解。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+对任意 $k\ge1$，$m_k(\nu_\gamma)=\sum_\pi\gamma^{|\pi|-1}\prod_{B\in\pi}h_{|B|}$。当 $\gamma\downarrow0$，只有全块分拆贡献 $h_k$，余项趋零。若总体谱支撑于 $[0,M]$，则 $h_j\le M^j$，当 $0<\gamma\le1$ 有 $m_k(\nu_\gamma)\le C_k M^k\le(4M)^k$，其中 $C_k$ 是不交叉分拆的 Catalan 数。由任意阶矩上界可知所有这些非负测度都支撑在 $[0,4M]$（区间外正质量将违反高阶矩上界），故矩收敛与多项式稠密性推出弱收敛到 $H$。若 $M=0$ 则均为零点质量。伴随谱所有正阶矩为 $\gamma$ 倍样本谱矩，反而趋零，其极限为 $\delta_0$。这正是冗余样本空间的强制零方向占主导的结果。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+$Z(v)=-1/v+(1/4)/(1+v)$，故 $Z'=v^{-2}-1/[4(1+v)^2]$。令导数为零等价于 $1+v=\pm v/2$，给出根 $v=-2,-2/3$，都不是极点零、负一。分别代入得到 $Z(-2)=1/2-1/4=1/4$，$Z(-2/3)=3/2+3/4=9/4$。这正好是 $(1\pm1/2)^2$，即第五章 MP 参数 $1/4$ 的左右谱端。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+$v_0=-1/2$ 时，$Z=2+\frac1{10}(\frac12/(1/2)+\frac12\cdot 4/(-1))=19/10$。而 $Z'=4-\frac1{10}[\frac12/(1/2)^2+\frac12\cdot16/(-1)^2]=4-1=3>0$。$v_0$ 不等于极点零、负一、负四分之一，故按定理 113.1，$x=19/10$ 严格处于样本谱支撑之外，并存在包含它的开空隙。单靠此计算仅保证这个空隙，并未计算所有谱带端点。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+右端对应 $v_*=-2/3$。$Z''(v)=-2/v^3+(1/2)/(1+v)^3$，代入得 $Z''(v_*)=27/4+27/2=81/4$，故 $D=81/8>0$。由 (113.3) 密度的主系数为 $1/[\pi(1/4)\sqrt{81/8}]=8\sqrt2/(9\pi)$。另一方面 MP 密度 $\sqrt{(b-x)(x-a)}/(2\pi\gamma x)$ 的对应系数是 $\sqrt{b-a}/(2\pi\gamma b)$，代入 $b=9/4,a=1/4,\gamma=1/4$ 得相同值。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+$v_*=-1/2$ 给 $r_1=-1$、$r_2=2$，前两阶驻点条件为 $\gamma(4-3w)=1$、$\gamma(8-9w)=1$。两式相减并用 $\gamma>0$，得 $6w-4=0$，所以 $w=2/3$，再代回得 $\gamma=1/2$。它们分别在所需权重和参数范围内，故解唯一。$Z(v_*)=2+\frac12(\frac23/(1/2)+\frac13\cdot4/(-1))=2$，即尖点正好位于二。
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+记 $A=\sqrt3/(2\pi\gamma c^{1/3})>0$。定理 113.4 已排除 $x_*$ 处原子，且左右均有连续密度主项 $A|x-x_*|^{1/3}$。积分得到
+$$
+\nu([x_*-h,x_*+h])=\frac32 A h^{4/3}+O(h^{5/3}).
+$$
+而常规平方根端点仅在一侧有谱，密度主项为 $B\sqrt{|x-x_*|}$，所以该侧长为 $h$ 的区间质量主项为 $(2/3)Bh^{3/2}$。因为 $4/3<3/2$，相同小邻域尺度下，尖点两侧累计谱质量的幂次衰减更慢。不过这些幂次只描述整体谱质量，不能直接推出相应局部点过程的分布。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+对角中心化项为 $\sum_i A_{ii}(\xi_i^2-1)$，其方差是 $(\mu_4-1)\sum_i A_{ii}^2$。非对角部分因 $A$ 对称，可写作 $2\sum_{i<j}A_{ij}\xi_i\xi_j$，不同无序对的交叉项至少有一个指标仅出现一次，期待为零，故其方差为 $4\sum_{i<j}A_{ij}^2=2\sum_{i\ne j}A_{ij}^2$。两部分的协方差也为零，因为对角项与一个非对角对相乘至少有一个独立中心化条目只出现一次。因此总方差为
+$$
+(\mu_4-1)\sum_i A_{ii}^2+2\sum_{i\ne j}A_{ij}^2 .
+$$
+这说明 (114.1) 的普适上界在常见实对称情形可以进一步精确计算。
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+秩一预解式公式给减量 $q_2/(1+q_1)$，其中 $q_i=w^*R_0^i w\ge0$。由于 $R_0^2\preceq s^{-1}R_0$，有 $q_2\le q_1/s$，故 $0\le q_2/(1+q_1)\le s^{-1}q_1/(1+q_1)\le1/s$。换列时两个矩阵可先去除相应列，二者对共同背景的减量分别落在同一实区间 $[0,1/s]$，两减量之差的绝对值至多该区间长度 $1/s$，而不是简单加总两个减量上界 $2/s$。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+因 $p/n\to1/2$，最终 $p\ge n/3$，取 $s=2$ 时 (114.5) 给
+$$
+\mathbb P(|F_n-\mathbb EF_n|>\varepsilon)\le
+2\exp(-8\varepsilon^2p^2/n)\le2\exp(-8\varepsilon^2n/9).
+$$
+右边是可求和的几何衰减，故第一 Borel–Cantelli 引理说明任何固定偏离阈值最终几乎必然不再发生。该引理只需要各事件概率之和有限，不要求事件彼此独立，所以即使不同 $n$ 之间共享某些随机变量，也可以得出该结论。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+Rademacher 条目独立、均值零、二阶绝对矩为一、四阶绝对矩为一，因此定理 114.4 的条件完全满足。它的弱谱极限就是同样总体谱和长宽比的高斯样本谱。由 (112.6)，$q_0=1/2,\gamma=3$，样本零原子为 $\max(1/2,1-1/3)=2/3$，伴随零原子为 $(1-3(1-1/2))_+=0$。这是整体极限谱的原子质量，定理不宣称每张 Rademacher 样本在有限维精确达到最大可能秩。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+取 $\lambda_n=(1-1/n)\delta_1+(1/n)\delta_n$。对任意 $s>0$，
+$$
+\int\frac{1}{x+s}d\lambda_n(x)=\frac{1-1/n}{1+s}+\frac1{n(n+s)}
+\longrightarrow\frac1{1+s},
+$$
+等于 $\delta_1$ 的相应负轴变换。但是二阶矩为 $1-1/n+n$，趋于无穷而不是一。虽然逃至大特征值的质量趋零、整体谱弱收敛仍成立，却可由这些离群特征值主导大阶矩；这就是整体谱普适性不自动给出未有界矩测试的理由。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+代入 $f\equiv1$ 得 $m_\nu(-s)=1/[s(1+a v_s)]$（此处 $m$ 取 Stieltjes 正符号）。由 (115.5)，$1-sv_s=\gamma av_s/(1+av_s)$，所以
+$$
+sv_s=1-\gamma+\frac{\gamma}{1+av_s},
+\qquad
+v_s=\frac{1-\gamma}{s}+\gamma m_\nu(-s).
+$$
+这恰是将 (112.2) 对 $1/(x+s)$ 作积分后的关系。若总体常数 $a>0$，加权迹矩阵也只是普通预解式乘以 $a$，与总体无方向差异这一事实相符。
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+式 (115.5) 化为 $1-v=v/(1+2v)$。乘以 $1+2v$ 得 $1-2v^2=0$，唯一正根 $v_s=1/\sqrt2$，位于 $(0,1]$。对 $f(x)=x$ 用 (115.4)，得到加权迹 $\frac12\cdot2/(1+2/\sqrt2)=1/(1+\sqrt2)=\sqrt2-1$。普通迹则为 $\frac12+\frac1{2(1+\sqrt2)}=1/\sqrt2$。因 $\gamma=1$，样本与伴随极限测度相同，后一结果恰好等于 $v_s$。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+取 (112.5) 的虚部，利用 $z=x+i0$ 和 $y>0$，
+$$
+0=\frac{y}{|v|^2}-\gamma y\sum_j\frac{w_j a_j^2}{|1+a_jv|^2},
+$$
+从而 $1/|v|^2=\gamma\sum_j w_j a_j^2/|1+a_jv|^2$。再取实部，
+$$
+x=-\frac{u}{|v|^2}
++\gamma\sum_j\frac{w_j a_j(1+a_ju)}{|1+a_jv|^2}.
+$$
+将前一个等式代入，所有含 $u$ 的项恰好抵消，得到 $x=\gamma\sum_j w_j a_j/|1+a_jv|^2$。把各份额的 (115.7) 相加，正是此等式的右边除以 $x$，故为一。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+当 $v=i/2$，两个组在共同因子 $\gamma/x$ 之外的份额分别为 $(1/2)/(1+1/4)=2/5$ 与 $(3/2)/(1+9/4)=6/13$。它们的相对比为 $(2/5):(6/13)=13:15$，因而归一化份额为 $13/28,15/28$。这里共同因子在取比时抵消，不需要知道 $\gamma$ 的具体数值（但给定边界值能否在某个参数模型中出现，仍受从属方程约束）。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+若重特征值 $\lambda$ 的特征空间投影为 $Q_\lambda$，在该空间任取规范正交基 $\{u_i\}$，都有 $Q_\lambda=\sum_i u_i u_i^*$，于是
+$$
+\sum_{\lambda_i=\lambda}\langle u_i,P_{j,p}u_i\rangle
+=\operatorname{Tr}(P_{j,p}Q_\lambda),
+$$
+此值仅依赖两个投影，与基的选择无关。整个加权测度每个原子处的总权重因而定义良好。公式 (115.7) 由归一化加权迹的弱极限获得，只确定在谱区间内累积的组投影质量；局部单个特征向量的极限涉及更细的随机信息，归一化迹对任何有限数量的特征向量变化都不敏感，因此不能仅凭该公式证明单向量极限。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+由 $R_\lambda=(c+\lambda)^{-1}I$，条件风险 (116.2) 变为
+$$
+\mathcal E_n(\lambda)=m\frac{\tau^2\lambda^2+\sigma^2\gamma_n c}{(c+\lambda)^2}.
+$$
+求导得到 $\mathcal E_n'(\lambda)=2mc(\tau^2\lambda-\sigma^2\gamma_n)/(c+\lambda)^3$。当 $\tau^2,\sigma^2$ 均为正数时，导数在 $\lambda_{*,n}=\sigma^2\gamma_n/\tau^2$ 下方为负，在上方为正，故这是唯一最小点。若训练噪声为零而参数方差正，则风险随 $\lambda>0$ 增大而增大，其下确界在 $\lambda\downarrow0$；若参数方差为零而噪声正，则风险随 $\lambda$ 增大而减小，其下确界在 $\lambda\to\infty$。两者均零时风险恒零。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+代入 $H=\delta_a$ 得 $h(v)=a/(1+av)$、$J(v)=a/(1+av)^2$、$K(v)=a^2/(1+av)^2$。伴随方程变为 $1-sv_s=\gamma av_s/(1+av_s)$，乘以 $1+av_s$ 并移项得到
+$$
+sa v_s^2+[s+(\gamma-1)a]v_s-1=0.
+$$
+因为 $sa>0$、常数项为负，两根符号相反，故唯一正解为 $[-(s+(\gamma-1)a)+\sqrt{(s+(\gamma-1)a)^2+4sa}]/(2sa)$。将它与上述三个有理式代入 (116.6) 即得任意正岭参数的风险，无需计算谱密度。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+若总体不是退化的零点谱，(116.7) 给 $\lambda_*=3\cdot1/2=3/2$。由 (116.8)，在 $\lambda=1/2$ 处 $\tau^2\lambda-\sigma^2\gamma=1-3=-2<0$，故风险严格递减；在 $\lambda=2$ 处该差为 $4-3=1>0$，故风险严格递增。若 $H=\delta_0$，测试协方差在整体平均尺度上退化，极限风险恒零，不再有唯一最优正则参数。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+在 $\lambda_*=\gamma\sigma^2/\tau^2$ 时，$\sigma^2\gamma=\tau^2\lambda_*$，积分分子为 $\tau^2\lambda_*^2+\tau^2\lambda_* x=\tau^2\lambda_*(x+\lambda_*)$。一次约分得到
+$$
+\mathcal E(\lambda_*)=\tau^2\lambda_*\int\frac{d\omega(x)}{x+\lambda_*}
+=\sigma^2\gamma T(\lambda_*).
+$$
+若测试响应还包含独立中心化噪声且方差为 $\sigma^2$，则总风险在这一步再加上 $\sigma^2$，因该测试噪声与估计误差的交叉项为零。这不会改变使预测超额风险最小的正则参数。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+偏差的被积函数为 $\tau^2\lambda^2/(x+\lambda)^2$，对每个非负 $x$ 趋于 $\tau^2$，且由 $\tau^2$ 控制。因为 $\omega$ 是总质量 $h_1$ 的有限非负测度，支配收敛给偏差趋于 $\tau^2 h_1$。另一方面 $x/(x+\lambda)^2\le1/(4\lambda)$，由 $(x-\lambda)^2\ge0$ 即可验证，故训练噪声方差不超过 $\sigma^2\gamma h_1/(4\lambda)\to0$。总风险趋于 $\tau^2 h_1$，与强正则化将估计量压向零、只剩未知参数本身的预测误差相符。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+由 $\gamma av_0/(1+av_0)=1$ 解得 $v_0=1/[a(\gamma-1)]$。且 $K(v_0)/J(v_0)=a$，故 (117.4) 中偏差为 $\tau^2 a(1-1/\gamma)$，方差为 $\sigma^2/(\gamma-1)$。统一总体尺度 $a$ 增大会按同一倍率放大未识别参数方向的预测偏差，但在趋零正则的极限中噪声方差不变，因为样本设计尺度与测试协方差尺度的作用相互抵消。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+$\gamma=2$ 时的根方程为 $v_0/(1+v_0)+4v_0/(1+4v_0)=1$。通分后 $4v_0^2=1$，故唯一正根 $v_0=1/2$。总体加权零质量为 $1/(\gamma v_0)=1$，尽管未加权样本谱的零质量为 $1-1/\gamma=1/2$。又
+$$
+J(v_0)=\tfrac12\frac{1}{(3/2)^2}+\tfrac12\frac{4}{3^2}=\frac49,\qquad
+K(v_0)=\tfrac12\frac{1}{(3/2)^2}+\tfrac12\frac{16}{3^2}=\frac{10}9 .
+$$
+因此训练噪声风险趋于 $\sigma^2 v_0K/J=5\sigma^2/4$，偏差趋于 $\tau^2$，两者相加即为总超额风险极限。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+此总体的第一逆矩是 $m_{-1}=\frac12+\frac18=5/8$。由 (117.6)，
+$$
+V(s)=\sigma^2\sqrt{\frac25}\,s^{-1/2}+o(s^{-1/2}),\qquad
+B(s)=\tau^2\sqrt{\frac25}\,s^{1/2}+o(s^{1/2}).
+$$
+故训练噪声方差非零时风险按 $s^{-1/2}$ 发散；其系数相比白总体的 $\sigma^2/2$ 发生变化。偏差项仍然趋零，不能抵消噪声发散。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+这里 $\tau^2=4,\sigma^2=1$，故 $\gamma>1$ 时的曲线为 $4(1-1/\gamma)+1/(\gamma-1)$。由 $\tau>\sigma$，唯一驻点 $\gamma_*=\tau/(\tau-\sigma)=2$。在该处风险为 $4(1-1/2)+1/(2-1)=3$，它是过参数化区域的最小值，因为导数在其左侧负、右侧正。$\gamma\to\infty$ 时风险趋于四，所以该模型的第二次下降之后还有一段逐步回升，不是严格递减到无穷宽度。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+取 $\sigma^2=0$，欠参数化时 (117.3) 给风险极限为零；临界时 (117.6) 中偏差为 $\tau^2\sqrt{s}/2+o(\sqrt s)$，仍趋于零；过参数化时 (117.4) 的方差项为零而偏差为 $\tau^2(1-1/\gamma)$。因此此模型临界发散完全来自训练噪声经近零样本特征值的放大；无训练噪声时，即便存在硬边，也不必有平均超额预测风险的无穷峰值。若有不可约测试噪声，应在相应预测总风险另外加入其方差。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+给定样本基下总体对角元为二和三，所以由 (118.1) 最优估计为 $\operatorname{diag}(2,3)$，平方 Frobenius 误差仅剩两个绝对值为一的非对角条目，总平方误差为二，除以维数二得到归一化损失一。如果取消保持样本特征向量的约束，直接估计为给定的真实总体矩阵，损失为零；这说明样本基内的最优性与任意矩阵类中的最优性不同。在实际任务中真实矩阵未知，后者只是另一项理想基准的比较。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+由 (115.7)，当 $H=w\delta_a+(1-w)\delta_b$ 且 $a,b>0$，$d_\Sigma(x)=a\pi_a(x)+b\pi_b(x)$，其中 $\pi_i=\gamma w_i a_i/[x|1+a_i v|^2]$ 是各总体组的相对份额。习题 115.3 已核对 $\pi_a+\pi_b=1$ 且两者非负，所以校正值落在 $a,b$ 构成的闭区间。若 $0<w<1$、$a\ne b$ 且当前正谱位置满足定理的严格正虚部条件，两份额都严格正，从而校正值严格位于两端之间。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+习题 115.4 给出两个总体方向的相对份额为 $13/28$ 与 $15/28$，从而最优协方差校正值为
+$$
+d_\Sigma=1\cdot\frac{13}{28}+3\cdot\frac{15}{28}
+=\frac{58}{28}=\frac{29}{14}.
+$$
+因此它严格位于一与三之间。这不是简单的总体均值二，因为该样本谱位置对两个总体方向的平均投影份额并不相同。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+样本一、二阶矩为 $m_1(\nu)=h_1$、$m_2(\nu)=h_2+\gamma h_1^2$。由定理 118.3 证明中的 $m_\omega(z)=-z^{-1}\int a/(1+a v(z))dH(a)$，利用 $v(z)=-1/z+O(z^{-2})$，展开为 $-h_1/z-h_2/z^2+O(z^{-3})$。因此 $\int d_\Sigma\,d\nu=h_1$，$\int x d_\Sigma(x)d\nu(x)=\int x\,d\omega=h_2$。最小化 $L^2(\nu)$ 中的 $\int(u+cx-d_\Sigma(x))^2d\nu$，两个正规方程为
+$u+ch_1=h_1$、$uh_1+c(h_2+\gamma h_1^2)=h_2$。由于 $h_1>0$ 和 $\gamma>0$ 保证样本方差严格正，方程唯一解为
+$$
+c=\frac{h_2-h_1^2}{h_2-h_1^2+\gamma h_1^2},\qquad
+u=(1-c)h_1.
+$$
+极限样本谱紧支撑，所以可在支撑外将该仿射函数延拓为有界连续函数而不改变泛函损失。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+常数类最小于 $f=h_1$，其损失为 $h_2-h_1^2$。非线性泛函最优损失为 $h_2-\int d_\Sigma^2d\nu$，所以常数损失减去非线性损失等于 $\int d_\Sigma^2d\nu-h_1^2=\operatorname{Var}_\nu(d_\Sigma)\ge0$。若 $H=\delta_a$，加权测度为 $a\nu$，故 $d_\Sigma=a$ 恒定，两者损失相同。样本谱可以按 MP 律具有宽连续谱带，但这种分散源于高维有限样本噪声，并不表示总体方向的方差真的不同。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+由于 $P_x$ 与 $H$ 等价且 $H=\delta_a$，有 $P_x=\delta_a$，故 $d_{\mathrm{prec}}(x)=\int a^{-1}dP_x=a^{-1}$，协方差校正同样为 $a$。若 $\gamma>1$，$v_0=1/[a(\gamma-1)]$，$h_{-1}=1/a$，故零方向精度值由 (119.7) 为
+$$
+\frac{\gamma}{a(\gamma-1)}-\frac1{a(\gamma-1)}=\frac1a .
+$$
+协方差零方向校正 (119.6) 也是 $a$。在整个样本谱上两个最优校正互为倒数，因为所有方向的总体方差完全一样。
+
+</div>
+
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+由 $q_0=1/3,\gamma=2$，样本零原子质量 $q=\max(1/3,1/2)=1/2$，且 $\gamma r=2\cdot2/3=4/3>1$。正根方程 $\gamma\int av_0/(1+a v_0)dH=1$ 化为 $(8/3)v_0/(1+2v_0)=1$，给 $v_0=3/2$。因此加权零原子质量为 $1/(\gamma v_0)=1/3$，除以 $q$ 得 $d_\Sigma(0)=2/3$。零样本方向虽然还包含真正的零总体空间，但因为样本数不足以覆盖整体有效正方向，仍必须给该零谱组分配正的协方差值。
+
+</div>
+
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+习题 117.2 得 $v_0=1/2$，而 $q=1-1/2=1/2$、$h_{-1}=\frac12+\frac18=5/8$。因此 (119.6) 给 $d_\Sigma(0)=1/[(2-1)/2]=2$；(119.7) 给 $d_{\mathrm{prec}}(0)=(5/8)/(1/2)-1/2=3/4$。协方差值的倒数是 $1/2$，明显小于最优精度值 $3/4$，二者乘积为 $3/2$。这是对样本零方向的总体方差平均再倒数与相反顺序计算的差别。
+
+</div>
+
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+第一个总体方向特征值为一、份额 $13/28$；第二个为三、份额 $15/28$。精度校正为 $d_{\mathrm{prec}}=13/28+(15/28)(1/3)=18/28=9/14$。习题 118.3 得协方差校正 $29/14$，乘积为 $261/196>1$。两个不同的正总体方向对该样本谱位置都有严格正的份额，所以 Cauchy–Schwarz 不等式严格；直接将协方差校正值取倒数 $14/29$ 无法达到精度损失的最优校正。
+
+</div>
+
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+总体有效正比例 $r=1/4$，所以 $\gamma r=3/4<1$，而样本零原子为 $\max(3/4,1-1/3)=3/4$。伴随参数 $v_s\to\infty$，故加权零原子 $\lim h(v_s)=0$，除以非零 $q=3/4$ 得最优协方差校正为零。若总体有严格正下界而同样 $\gamma=3$，则有效比例为一，$\gamma r=3>1$，样本零原子为 $2/3$，伴随参数趋于严格正有限根 $v_0$，零方向协方差校正 $1/(2v_0)>0$。前者零空间由总体真正退化方向产生，后者还缺少观测正总体方向的样本，故两者不能同样处理。
+
+</div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+对三阶不交叉分拆，全单点分拆有一个（补为全块），贡献 $b_1^3a_3$；全块分拆有一个（补为全单点），贡献 $\gamma^2 b_3a_1^3$；其余三个二块分拆各由一对和一单点构成，其补也有两个块，块大小为二和一，因此每个贡献 $\gamma b_1 b_2 a_1 a_2$。求和得到
+$$
+m_3(\nu)=b_1^3 a_3+3\gamma b_1 b_2 a_1a_2+\gamma^2 b_3 a_1^3.
+$$
+若 $B_n$ 为单位阵，所有 $b_j=1$，恢复 (112.3) 的一般总体三阶矩公式。
+
+</div>
+
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+根据常数谱的 S 变换，$S_{H_A}=1/2,S_{H_B}=1/3$，故 (120.4) 给 $S_\nu(w)=1/[6(1+w/2)]$。这正是 $6$ 倍 MP 参数 $1/2$ 的 S 变换，其均值六、方差 $6^2(1/2)=18$，谱带端点 $6(1\pm1/\sqrt2)^2$。直接代入 $A_p=2I_p,B_n=3I_n$ 时样本矩阵就是 $6X_nX_n^*/n$，因此也从高斯 Gram 直接得到同样的整体谱律。
+
+</div>
+
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+MP 参数 $\alpha$ 和 $\beta$ 的 S 变换分别是 $(1+\alpha w)^{-1}$ 和 $(1+\beta w)^{-1}$。所以可分离谱的 S 变换为
+$$
+[(1+\alpha w)(1+\gamma w)(1+\beta\gamma w)]^{-1}.
+$$
+它对应于参数 $\alpha,\gamma,\beta\gamma$ 的三个自由 MP 因子的正谱乘积。由常数项与一次项公式得到均值一、二阶矩 $1+\alpha+\gamma+\beta\gamma$。也可用 (120.3) 的前两阶矩公式，代入 $a_1=b_1=1,a_2=1+\alpha,b_2=1+\beta$ 核对。
+
+</div>
+
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+降维后有效长宽比为 $\gamma r/c=2(1/2)/(1/3)=3$，非零块缩放为 $abc=2$。总体样本谱为 $(1/2)\delta_0+(1/2)(x\mapsto2x)_\#\mu_3$。其零质量为 $1/2+(1/2)(1-1/3)=5/6$，正连续谱两端为 $2(1\pm\sqrt3)^2$，整体均值为 $(1/2)\cdot2\cdot1=1$。这也等于总体两侧的一阶矩乘积 $(ar)(bc)=1$。
+
+</div>
+
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+由 (120.2)，前三个自由累积量为 $\kappa_1=1$、$\kappa_2=2\cdot2=4$、$\kappa_3=2^2\cdot5=20$。所以前三矩为一、$4+1=5$、$20+3\cdot4+1=33$。独立代入 (120.3) 的低阶公式和习题 120.1 的三阶公式，此时 $a_k=1$，所得 $m_1=1$、$m_2=1+2\cdot2=5$、$m_3=1+3\cdot2\cdot2+2^2\cdot5=33$，与累积量重建一致。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+耦合方程变为 $d=1/(1+c)$、$c=1/(1+d)$。第一式给 $d+dc=1$，第二式给 $c+dc=1$，相减即 $d=c$，因而 $d^2+d-1=0$ 的唯一正根为 $d=c=(\sqrt5-1)/2$。由 (121.4)，$m_\nu(-1)=1/(1+c)=d$。MP 参数一的伴随变换与样本变换相同，其负轴公式 $-1=-1/v+1/(1+v)$ 化简为 $v^2+v-1=0$，正根一致。
+
+</div>
+
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+$d=1/(6+2c)$、$c=3/(1+3d)$。代回得 $d(6+6/(1+3d))=1$，乘以 $1+3d$ 并化简为 $18d^2+9d-1=0$。因为常数项负而二次项正，只有一个非负根，$d=(\sqrt{17}-3)/12$。$c$ 即由第二式唯一确定，$m_\nu(-6)=1/(6+2c)=d$。非零均值常数模型也可直接看成 $6$ 倍 MP 参数 $1/2$，其负轴预解式为原 MP 测度在 $-1$ 处的正 Stieltjes 变换除以六，数值同样是上述根。
+
+</div>
+
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+对每个正 $a$，有 $a/(s+c_i a)<1/c_i$，故
+$$
+\gamma\int\frac{a^2}{(s+c_ia)^2}dH_A
+<\frac{\gamma}{c_i}\int\frac{a}{s+c_i a}dH_A
+=\frac{d_i}{c_i}.
+$$
+严格性来自 $s>0$ 与正轴总体质量 $r_A>0$。同样在正 $b$ 处有 $b/(1+b d_i)<1/d_i$，推出 $Q_{ii}<c_i/d_i$，严格性来自 $r_B>0$。若错误地允许两者等号，Cauchy–Schwarz 只能推出 $P_{12}Q_{12}\le1$，不再与不同两解必有乘积一的等式矛盾；因此严格不等式是唯一性证明的关键。
+
+</div>
+
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+两侧有效非零比例为 $r_A=2/3,r_B=1/2$。$\gamma=1/2$ 时，样本零质量为 $\max(1/3,1-(1/2)/(1/2))=1/3$，伴随零质量为 $\max(1-(1/2)(2/3),1/2)=2/3$，主导瓶颈是变量总体端的秩亏损。$\gamma=2$ 时，样本零质量为 $\max(1/3,1-(1/2)/2)=3/4$，伴随零质量为 $\max(1-2(2/3),1/2)=1/2$，主导瓶颈是加权后的有效样本数量不足。这些原子公式仅需要原总体谱的极限非零质量，而不需要计算完整连续密度。
+
+</div>
+
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+记新的标量为 $d_s^{(k)},c_s^{(k)}$。取 $d_s^{(k)}=d_{s/k}/k$、$c_s^{(k)}=k c_{s/k}$，则第一式右边
+$$
+\gamma\int\frac{a}{s+k c_{s/k}a}dH_A(a)=d_{s/k}/k .
+$$
+第二式右边 $\int kb/(1+kb\,d_{s/k}/k)dH_B(b)=k c_{s/k}$，两式均成立，由唯一性这就是新模型的解。新谱的负轴变换为 $\int[s+k c_{s/k}a]^{-1}dH_A(a)=k^{-1}m_\nu(-s/k)$。若 $\nu^{(k)}$ 是将 $\nu$ 经 $x\mapsto kx$ 推前，直接积分其负轴变换同样为 $k^{-1}m_\nu(-s/k)$，由变换唯一性得到新谱等于该尺度推前。
+
+</div>
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+由 (122.3)，$d_s\le\gamma a_1/s\to0$、$c_s\le b_1$。所以在 $c_s$ 的表达式中对 $s\to\infty$ 用支配收敛，得到 $c_s\to b_1$；再将第一式乘以 $s$，得到
+$$
+s d_s=\gamma\int\frac{a}{1+a c_s/s}dH_A(a)\to\gamma a_1.
+$$
+由 (122.4)，$s^2\mathcal I'(s)=-c_s(s d_s)/\gamma\to-a_1b_1$，与 $\mathcal I(s)$ 的首项 $a_1b_1/s$ 一致。若某一均值为零，则谱为零点质量，导数极限同样为零。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+由习题 121.1，$d_1=c_1=(\sqrt5-1)/2=\phi^{-1}$，且 $1+\phi^{-1}=\phi$。因此 (122.5) 给
+$$
+\mathcal I(1)=\log(1+c_1)+\log(1+d_1)-c_1 d_1
+=2\log\phi-\phi^{-2}.
+$$
+其中乘积减项不可省略；若只累加两个对数项，结果便无法与预解式导数及归一化条件 (122.4) 一致。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+对任意固定 $x\ge0$，函数 $s\mapsto\log(1+x/s)$ 的一阶导数为 $1/(s+x)-1/s\le0$，二阶导数为 $1/s^2-1/(s+x)^2\ge0$。因此 $\mathcal I(s)$ 非增且凸；固定正 $s$ 的小邻域内导数都有统一上界，故亦可直接在积分内求导。若 $\nu((0,\infty))>0$，两种被积导数在正谱部分分别严格负和严格正，故 $\mathcal I$ 严格递减且严格凸。若全部谱为零点质量，则 $\mathcal I$ 恒为零。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+在解处，对 $(d,c)$ 的二阶导数分别是 $-\gamma^{-1}Q_s$、$-\gamma^{-1}P_s$，混合导数为 $-\gamma^{-1}$。于是 Hessian 为 $-\gamma^{-1}\begin{pmatrix}Q_s&1\\1&P_s\end{pmatrix}$，其行列式 $(P_sQ_s-1)/\gamma^2<0$，严格性由定理 121.3 的正解比较给出。实对称二阶矩阵行列式为负意味着有一个正、一个负特征值；在正解处的小邻域中可沿不同方向分别增大与减小 $F$，因此它是鞍点，不是联合最小值。若某一总体完全为零，退化解与公式可直接核对，不能把此正域内的鞍点论证当作边界优化证明。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+这里 $a_1=2,a_2=4,b_1=3,b_2=9,\gamma=1/2$，所以 $m_1=6$、$m_2=4\cdot9+(1/2)\cdot4\cdot9=54$。由对数 Taylor 展开，
+$$
+\mathcal I(s)=\frac6s-\frac{27}{s^2}+O(s^{-3}).
+$$
+直接缩放 MP 参数 $1/2$，其一、二阶矩分别为一与 $3/2$，将变量乘以六后分别为六与 $6^2(3/2)=54$，所以同一展开从高斯 Gram 的简单缩放也可以得到。
+
+</div>
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+$r_A=2/3,r_B=1/2$，$\gamma=2$，故 (123.1) 给 $\min(2/3,(1/2)/2)=1/4$。因此 $\mathcal I(s)$ 在主对数尺度的系数为 $1/4$，其余 $3/4$ 的样本谱质量在零原子。本章精确常数 (123.4) 的推导假定两个总体谱均支撑在严格正的紧区间，而这里两侧总体都有零原子，$L_A,L_B$ 的完整测度对数积分均为负无穷。不能直接代入该常数式，必须先处理总体有效秩与非零尺度。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+白总体时 $\int(1+b d_0)^{-1}dH_B=(1+d_0)^{-1}$，令它等于 $1-\gamma$ 得 $d_0=\gamma/(1-\gamma)$、$c_0=\gamma/d_0=1-\gamma$。又 $L_A=0$，所以由 (123.4)，
+$$
+C_\gamma=\log(1-\gamma)+\gamma^{-1}\log(1/(1-\gamma))-1
+=(1-1/\gamma)\log(1-\gamma)-1 .
+$$
+当 $\gamma\uparrow1$，$(1-1/\gamma)\log(1-\gamma)=-(1-\gamma)\log(1-\gamma)/\gamma\to0$，故常数趋于 $-1$，与比例一的精确常数一致。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+$e_0$ 的方程是 $1/(1+a e_0)=1-1/\gamma$，解得 $e_0=1/[a(\gamma-1)]$，$D_0=a(\gamma-1)$。因此
+$$
+C_\gamma=\log\frac{\gamma}{\gamma-1}
++\frac1\gamma\left(\log(ab(\gamma-1))-1\right).
+$$
+若 $a$ 乘以 $t>0$，$e_0$ 缩小 $t$ 倍，而 $D_0$ 乘以 $t$，所以第一项不变，第二项只增大 $(1/\gamma)\log t$。该变化也来自正谱全部乘以 $t$，非零谱质量为 $1/\gamma$，因此非零部分对数矩增加恰为该质量乘 $\log t$。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+总体对数矩分别为 $L_A=\frac12\log1+\frac12\log4=\log2$、$L_B=\log2$，故常数为 $\log4-1$。第一逆矩为 $A_{-1}=1/2+1/8=5/8$、$B_{-1}=1/2$，乘积为 $5/16$。由 (123.7)，
+$$
+\mathcal I(s)=\log(1/s)+\log4-1+\frac{\sqrt5}{2}\sqrt s+o(\sqrt s).
+$$
+整体主对数系数是一（两侧正谱且比例一时没有零原子），而次阶平方根的系数由两侧总体的第一逆矩精确决定。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+方程等价于 $\int b d_0/(1+b d_0)dH_B(b)=\gamma$。因为总体与零隔开，左边是从零严格增至一的函数；故 $\gamma\downarrow0$ 迫使 $d_0\downarrow0$。再除以 $d_0>0$，由支配收敛得 $\gamma/d_0\to b_1>0$，即 $d_0/\gamma\to1/b_1$、$c_0\to b_1$。同时 $\log(1+b d_0)/d_0\to b$，且由 $\log(1+t)\le t$ 可用 $b$ 支配，故
+$$
+\gamma^{-1}\int\log(1+b d_0)dH_B
+=\frac{d_0}{\gamma}\int\frac{\log(1+b d_0)}{d_0}dH_B\longrightarrow1.
+$$
+代入欠参数化常数第一式，后一极限正好与负一项抵消，最终 $C_\gamma\to L_A+\log b_1$。这与有效样本数远超变量维数时，样本协方差总体谱趋向样本平均权重 $b_1$ 乘变量总体谱的现象相符。
+
+</div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+$N=2$ 时联合密度对 $d\theta_1d\theta_2/(2\pi)^2$ 为 $\frac12|e^{i\theta_1}-e^{i\theta_2}|^2=1-\cos(\theta_1-\theta_2)$。设 $\phi=(\theta_1-\theta_2)\bmod2\pi$，换变量并积分其中一个均匀的绝对角度，得 $\phi$ 对 $d\phi/(2\pi)$ 的密度为 $1-\cos\phi$，即对 Lebesgue 测度的密度为 $(1-\cos\phi)/(2\pi)$。独立均匀角的相对角仍为均匀分布，密度恒为 $1/(2\pi)$；Haar 酉谱的相对角在零附近密度为 $\phi^2/(4\pi)+O(\phi^4)$，体现短距离排斥。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+由 (124.3)，$\mathbb E |p_1|^2=1,\ \mathbb E |p_2|^2=2,\ \mathbb E |p_5|^2=3$（最后一个因阶数超过维数而饱和）。不同正阶的带共轭协方差为零，且全部不带共轭的二阶矩也为零。由于这些变量均值零，协方差就是相应二阶积期待。不过非高斯变量的零协方差并不保证独立，必须进一步检查高阶联合矩或联合分布。下一章会在稳定次数条件下给出这些联合矩的精确公式。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+非零 Fourier 系数为 $\widehat f(\pm1)=1$、$\widehat f(2)=3/(2i)$、$\widehat f(-2)=-3/(2i)$，且常数项零。因此均值零，方差
+$$
+2\min(1,N)+\frac92\min(2,N).
+$$
+当 $N=1$，结果为 $2+9/2=13/2$；当 $N\ge2$，结果为 $2+9=11$。这也可通过将统计写为 $2\operatorname{Re} p_1+3\operatorname{Im}p_2$、利用零交叉协方差与各分量实虚方差求得。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+$N=1$ 时 Haar 特征角 $\theta$ 均匀分布，$L_1(f)=f(\theta)$，其均值为 $\widehat f(0)$。经典 Fourier Parseval 恒等式给 $\mathbb E|f(\theta)|^2=\sum_{k\in\mathbb Z}|\widehat f(k)|^2$，所以方差是 $\sum_{k\ne0}|\widehat f(k)|^2$。在 (124.4) 中，$\min(|k|,1)$ 恰为非零频率的指示函数，故公式完全一致。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+该 Fourier 级数由 $\sum k^{-2}<\infty$ 一致绝对收敛，正负频率的系数均为 $\widehat f(\pm k)=1/(2k^2)$。由 (124.4)，方差为 $\frac12\sum_{k\ge1}\min(k,N)/k^4$，极限为 $\frac12\sum_{k\ge1}k^{-3}=\zeta(3)/2$。两者差为
+$$
+\frac12\sum_{k>N}\frac{k-N}{k^4}
+\le\frac12\sum_{k>N}k^{-3}\le \frac1{4N^2}.
+$$
+因此方差极限不仅有限，还可得到显式的有限维误差上界。
+
+</div>
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+$|\operatorname{Tr}U|^6=|p_1^3|^2$ 对应分拆 $(1,1,1)$，其中 $m_1=3$，$z_\rho=1^3 3!=6$，故期待为六。$|\operatorname{Tr}U^3|^2=|p_3|^2$ 对应分拆 $(3)$，$z_\rho=3^1 1!=3$，故期待为三。二者的分拆大小都是三，而 $N\ge3$ 满足定理 125.3 的稳定次数条件。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+第一项等于 $|p_1^2p_2|^2$，对应分拆 $(2,1,1)$，总大小四，$z_\rho=2^1 1!\cdot1^2 2!=4$，故期待为四。第二项是 $p_{(1,1)}$ 与 $p_{(2)}$ 的内积，两个分拆同为总大小二，但不相同；由稳定公式期待为零。这一次并非两个总次数不同而由整体相位不变性消去，而是同一次数中的幂和基已经正交。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+对两个变量，$s_{(2)}=(z_1^3-z_2^3)/(z_1-z_2)=z_1^2+z_1z_2+z_2^2$，而 $s_{(1,1)}=z_1z_2$。因此 $p_1^2=s_{(2)}+s_{(1,1)}$，$p_2=s_{(2)}-s_{(1,1)}$。由 Schur 基的归一正交性，
+$$
+\mathbb E(p_1^2\overline{p_2})=1-1=0,\qquad
+\mathbb E|p_1^2|^2=2,\quad\mathbb E|p_2|^2=2.
+$$
+这与 $(1,1)$ 和 $(2)$ 的 $z_\rho$ 分别为二的稳定公式一致。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+函数常数项为零，统计量等于 $\operatorname{Re}p_1+\operatorname{Im}p_3$。由定理 125.4，$p_1$ 与 $p_3$ 在极限中是相互独立、复方差分别为一与三的中心复高斯，所以 $\operatorname{Re}p_1$ 的实方差极限为 $1/2$，$\operatorname{Im}p_3$ 的方差极限为 $3/2$，总方差为二。或者从 $\widehat f(\pm1)$ 与 $\widehat f(\pm3)$ 的绝对值均为 $1/2$，代入 (125.6) 的方差公式也得到 $2(1+3)/4=2$。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+设弧段为 $[u,u+L]$（角度参数按 $2\pi$ 取模），$0<L<2\pi$。当 $k\ne0$，直接积分得
+$$
+\widehat f(k)=e^{-ik(u+L/2)}\frac{\sin(kL/2)}{\pi k}.
+$$
+于是 $\sum_{k\ne0}|k||\widehat f(k)|^2=(2/\pi^2)\sum_{k\ge1}\sin^2(kL/2)/k$。用 $2\sin^2(kL/2)=1-\cos(kL)$，且 $L$ 不为 $2\pi$ 的整数倍，$\cos(kL)$ 的部分和由等比公式一致有界，Dirichlet 判别法说明 $\sum\cos(kL)/k$ 收敛，而 $\sum1/k$ 发散，所以所需半范数发散。作为适用但非有限三角多项式的例子，可取 $f(\theta)=\sum_{k\ge1}k^{-2}\cos(k\theta)$，习题 124.5 已证明其半范数平方为有限的 $\zeta(3)/2$，故满足 CLT 条件。
+
+</div>

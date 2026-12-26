@@ -48,6 +48,9 @@
 36. [第三十六章　将整数步递推变形为 q 步尺度：q-Gamma 函数的唯一性与经典极限](36_qgamma_logconvex_recurrence_and_classical_limit.md)
 37. [第三十七章　q-Gamma 的乘积关系怎样变成离散 Beta 积分：q 二项恒等式与弱收敛](37_qbinomial_jackson_beta_and_discrete_probability_limit.md)
 
+38. [第三十八章　阶乘递推进入复平面后，怎样确定 Gamma 的全部极点及其倒数的整函数乘积](38_complex_gamma_continuation_and_weierstrass_product.md)
+39. [第三十九章　Beta 积分中的互补参数为何产生正弦，Gamma 反射又如何给出三角函数无穷乘积](39_gamma_reflection_and_sine_product.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +78,5 @@
 第三十四章通过正象限和比例变量换元建立完整 Beta–Gamma 关系、Beta 矩、Legendre 倍乘、三角积分递推和独立 Wallis 极限，并由对数凸唯一性确认一般倍乘的参数依赖；第三十五章利用相邻阶乘余项的正系数级数、Wallis 归一化和尾和估计证明实 Stirling 公式，识别三阶对数修正及 Gauss 倍乘常数。
 
 第三十六章用收敛乘积构造 q-Gamma、利用对数凸性夹逼证明递推唯一性与局部一致经典极限；第三十七章由级数系数递推证明 q 二项恒等式，建立 Jackson–Beta 积分及其准确矩，并严格区分离散概率向连续概率的弱收敛和总变差距离。
+
+第三十八章由复 Gamma 积分及递推拼接唯一亚纯延拓，证明倒 Gamma 的整函数乘积和对数 Taylor 展开；第三十九章计算互补 Beta 积分，建立复反射及对数导数关系，再推出正弦乘积与平方、四次倒数和。

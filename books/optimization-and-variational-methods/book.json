@@ -194,6 +194,16 @@
       "title": "第三十四章　对偶为何有时缺一块：值函数闭包、二次共轭与乘子不取到"
     },
     {
+      "id": "convex-recession-functions-and-level-boundedness",
+      "file": "35_convex_recession_functions_and_level_boundedness.md",
+      "title": "第三十五章　凸函数走到无穷远时是否仍有下降方向：后退函数与子水平集有界性"
+    },
+    {
+      "id": "infimal-convolution-vertical-recession-and-closedness",
+      "file": "36_infimal_convolution_vertical_recession_and_closedness.md",
+      "title": "第三十六章　两个凸函数的下确界卷积何时闭且可达到：消去变量的后退方向判据"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

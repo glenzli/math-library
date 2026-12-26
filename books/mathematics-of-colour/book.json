@@ -179,6 +179,16 @@
       "title": "第三十三章　从有限线段和到连续 zonoid：内禀均值宽度目标与归一化的稳定性"
     },
     {
+      "id": "planar-cosine-transform-curvature-measure-and-unique-generators",
+      "file": "34_planar_cosine_transform_curvature_measure_and_unique_generators.md",
+      "title": "第三十四章　平面中心对称凸体的生成方向为何可由支撑函数唯一恢复"
+    },
+    {
+      "id": "cosine-transform-weak-inverse-stability-and-sharp-frequency-loss",
+      "file": "35_cosine_transform_weak_inverse_stability_and_sharp_frequency_loss.md",
+      "title": "第三十五章　支撑函数几乎相同，生成方向测度能差多大：余弦变换的弱反演稳定性与二阶频率损失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

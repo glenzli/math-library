@@ -52,6 +52,9 @@
 39. [第三十九章　将谱隙限制在局部支持集上：谱轮廓与热核的短时平方平滑](39_support_spectral_profile_and_heat_smoothing.md)
 40. [第四十章　只用 Fourier 频率切分证明 Nash 不等式：整数格与有限环面热核](40_lattice_fourier_nash_and_finite_torus_plateau.md)
 
+41. [第四十一章　有限图的电阻距离为何既是度量又是平方欧氏距离，怎样由全部距离恢复图](41_resistance_metric_negative_type_and_graph_reconstruction.md)
+42. [第四十二章　从局部电阻距离到全图谱和：Foster 恒等式、Kirchhoff 指数及带权平方离散度](42_resistance_trace_sum_foster_and_weighted_variance.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +88,5 @@
 第三十七章用平稳加权条件投影构造可逆粗链，严格刻画精确合并与子空间不变性，给粗细能量及谱交错；第三十八章量化近似分块残量，证明有限时刻提升动力学误差、块均值二阶残量界以及粗细谱隙和耦合的整体谱隙证书。
 
 第三十九章从支持受限的 Dirichlet 谱轮廓与截断平方质量证明热核下降时间及与全局谱隙的连接，计算完整图和离散圆环轮廓；第四十章用 Fourier 频率切分严格证明整数格 Nash 不等式和有限周期格局部版，得到热核平方平滑、有限体积平台和支持集谱能量界。
+
+第四十一章证明有限图电阻度量与平方欧氏嵌入、割顶三角等号、严格条件负型及双中心化的图权重唯一重建；第四十二章由边空间投影给 Foster 恒等式和桥判据，并计算 Kirchhoff 指数、加权概率平均及总权重固定的精确谱下界。

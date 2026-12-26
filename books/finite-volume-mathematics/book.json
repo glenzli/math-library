@@ -184,6 +184,16 @@
       "title": "第三十四章　Boolean 立方体的一次谱质量接近一时，为什么函数接近常数或单坐标"
     },
     {
+      "id": "boolean-cube-edge-isoperimetry-and-binary-initial-segments",
+      "file": "35_boolean_cube_edge_isoperimetry_and_binary_initial_segments.md",
+      "title": "第三十五章　布尔超立方体中给定点数的集合，最少能有多少条跨边界的棱"
+    },
+    {
+      "id": "boolean-cube-normalized-edge-profile-and-takagi-function",
+      "file": "36_boolean_cube_normalized_edge_profile_and_takagi_function.md",
+      "title": "第三十六章　立方体的精确边界曲线为何长出无限折线：Takagi 函数与二进制尺度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

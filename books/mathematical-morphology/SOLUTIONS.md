@@ -2404,3 +2404,83 @@ $$
 因此原体的相对膨胀给极体的比例收缩控制，并且乘积估计所用的面积变化是二次尺度。
 
 </div>
+
+
+## 第五十四章习题解答
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+单位圆盘关于原点中心对称，(54.10) 推出 $s(B)=-s(B)$，故 $s(B)=0$。此时支撑函数恒为 $h_0=1$，由 (54.1) 得 $P_B(0)=\pi$。式 (54.2) 给 $\nabla P_B(0)=\int u(\theta)d\theta=0$；Hessian 为 $3\int u u^{\mathsf T}d\theta=3\pi I_2$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+第一题给 $s(B)=0$、$P_B(0)=\pi$。由仿射相容性 $s(K)=b$，极小极面积为 $P_K(b)=\pi/|\det A|$。而原凸体面积 $|K|=\pi|\det A|$，两者相乘得到 $\pi^2$。极面积单独依赖线性面积缩放因子，但面积乘积不依赖。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+代入下界即
+
+$$
+ \frac12\left(j-\frac1{1/j+1}\right)
+   =\frac12\left(j-\frac{j}{j+1}\right)
+   =\frac{j^2}{2(j+1)}.
+$$
+
+除以 $j$ 后为 $j/[2(j+1)]\to1/2$。所以该情形已能给出至少线性发散的下界；真实极面积也可能发散得更快。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+由 (54.7)，
+
+$$
+ \frac{3\pi}{2\cdot3^4}\|z-s(K)\|^2
+       \le\frac{\pi}{54}.
+$$
+
+左系数恰为 $\pi/54$，故 $\|z-s(K)\|^2\le1$，即距离至多一。此估计只使用直径和凸体的中心优化结构，而未使用对称性。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+该镜像是仿射映射 $T(x,y)=(4-x,y)$。由 $TK=K$ 与 (54.10) 得 $Ts(K)=s(K)$。写 $s(K)=(s_x,s_y)$，则 $4-s_x=s_x$，所以 $s_x=2$，而第二坐标方程恒真，无法单靠这条对称轴确定 $s_y$。还需研究沿该轴的极面积最小化，或利用另一条独立的对称条件。
+
+</div>
+
+## 第五十五章习题解答
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+四条边的缩放外法向依次为 $(1/a,0),(0,1/b),(-1/a,0),(0,-1/b)$，极体为四边形，四个相邻行列式都是 $1/(ab)$。故其面积为 $2/(ab)$。矩形面积为 $4ab$，乘积为八。原点是矩形对称中心，依 (54.10) 也是唯一最优极化中心。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+中心的重心坐标为 $a=1/2,b=c=1/4$。定理55.1 给极体三个顶点 $(0,-4),(4,4),(-2,0)$。由 (55.5)，极面积 $1/(2abc)=16$，乘原面积 $1/2$ 得乘积八。八严格大于 $27/4$，所以该中心并非最优。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+仿射映射 $T(x,y)=(x,1-y)$ 将 $K_{1,2}$ 变成 $K_{2,1}$。由 (54.10) 和 (55.10) 得 $s(K_{2,1})=(0,1-1/\sqrt3)$，面积乘积不变，仍为 $9\sqrt3/2$。此纵坐标小于 $1/2$，与 $b<a$ 时定理55.4的方向一致。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+由 (55.8)，$t=1/2$ 时的前两项抵消，剩余 $d/(a+d/2)$。由于分母正，只有 $d=0$ 即 $a=b$ 时导数为零，且该零点对应唯一极小点。把 $t=1/2$ 代入 (55.7)，分母为 $(1/4)(a+b)/2=(a+b)/8$，故面积乘积恰为八，对任意 $a,b>0$ 都如此。若 $a\ne b$，此点不最优，由严格性，真正最小面积乘积严格小于八。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+由 (55.5)，$\log(|T|P_T(t,t))=-\log4-2\log t-\log(1-2t)$。一阶导数是 $-2/t+2/(1-2t)$，令其为零得 $t=1/3$。二阶导数为 $2/t^2+4/(1-2t)^2>0$，所以该点是唯一极小点。在 $t=1/3$ 时二阶导数等于 $18+36=54$。
+
+</div>

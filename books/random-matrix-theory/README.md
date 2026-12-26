@@ -133,6 +133,36 @@
 104. [S 变换：用中心化预解式证明自由乘法公式](104_free_s_transform_centered_resolvent_identity.md)
 105. [矩形 Wishart 的自由乘积：长宽比、零原子与硬边标度](105_rectangular_wishart_products_s_transform_zero_atoms.md)
 
+106. [Wishart 自由乘积的右端点：鞍点、矩渐近与平方根边缘](106_wishart_product_right_edge_saddle_density.md)
+107. [Wishart 自由乘积的硬边：零原子后面的连续谱与 Puiseux 幂](107_wishart_product_hard_edge_puiseux_zero_atom.md)
+
+108. [两个随机子空间的夹角：自由投影与 Jacobi 整体谱](108_two_free_projections_wachter_jacobi_law.md)
+109. [高维 Fisher 矩阵：由压缩 Jacobi 谱得到协方差比值律](109_fisher_ratio_matrices_global_spectral_law.md)
+
+110. [随机压缩的一般规律：自由累积量缩放与薄压缩半圆律](110_free_compression_cumulants_thin_semicircle.md)
+111. [自由压缩的预解式从属：唯一上半平面分支与原子存留](111_free_compression_resolvent_subordination_atoms.md)
+
+112. [一般总体协方差的样本谱：伴随矩阵与 Silverstein 方程](112_general_population_sample_covariance_companion_equation.md)
+113. [原子总体的样本谱支撑：实参数间隙、平方根边与三次根尖点](113_population_covariance_atomic_support_edges_cusp.md)
+
+114. [离开高斯总体样本：用逐列替换比较负轴预解式](114_population_covariance_nongaussian_column_universality.md)
+115. [总体方向的加权预解式：确定性等价与谱带内的方向份额](115_population_weighted_resolvents_deterministic_equivalent.md)
+
+116. [高维岭回归的预测风险：从总体加权谱到最优正则参数](116_high_dimensional_ridge_prediction_weighted_spectral_risk.md)
+117. [趋零正则化的预测风险：一般总体谱的双下降与临界标度](117_ridgeless_double_descent_population_critical_scaling.md)
+
+118. [协方差谱收缩：从有限维旋转等变 oracle 到非线性谱校正](118_covariance_nonlinear_shrinkage_weighted_spectral_oracle.md)
+119. [精度矩阵的谱校正与零样本根：为什么不能先收缩再简单求逆](119_precision_shrinkage_zero_modes_inverse_mismatch.md)
+
+120. [行与列都有总体结构：可分离协方差的自由乘积矩](120_separable_covariance_two_sided_free_product_moments.md)
+121. [独立加权样本的双标量预解式：唯一正解与两侧秩瓶颈](121_weighted_sample_covariance_coupled_resolvents_zero_mass.md)
+
+122. [可分离协方差的对数行列式：从双标量方程得到驻点公式](122_weighted_covariance_logdet_stationary_scalar_transform.md)
+123. [双端协方差在小正则参数下的对数体积：秩斜率、常数项与临界修正](123_separable_logdet_high_snr_constants_critical_correction.md)
+
+124. [Haar 酉矩阵的特征角：Weyl 体积与 Fourier 迹方差](124_haar_unitary_eigenangle_weyl_fourier_covariance.md)
+125. [酉矩阵幂迹的高斯极限：Schur 正交性与稳定联合矩](125_cue_schur_stable_trace_moments_linear_statistics_clt.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -236,3 +266,23 @@
 第一百零二章由圆盘区域构造 Kreweras 补的块数与双射，推导自由乘积矩和单位 MP 因子的特殊递推。第一百零三章以条件 Haar 自由性严格控制独立 Ginibre 乘积 Gram，推导 Fuss–Catalan 矩、整体谱右端及零端无原子性质。
 
 第一百零四章由中心化形式预解式恒等式证明 S 变换的自由乘法公式。第一百零五章建立不同长宽比的独立矩形 Wishart 自由乘积的矩公式，严格求出最大零原子规则、严格高矩形支撑下界与临界长宽比控制的负轴硬边标度。
+
+第一百零六章以唯一正鞍点及精确 Bernoulli 系数倾斜证明多参数 Wishart 乘积的右端、精确矩渐近及平方根密度。第一百零七章反演负轴代数关系的零端重数，区分孤立零原子与连续谱的 Puiseux 幂发散，并求正谱逆矩门槛。
+
+第一百零八章由 Haar 自由投影及 S 变换得到 Jacobi 整体谱的连续密度、零一原子和压缩归一化。第一百零九章将压缩 Jacobi 谱严格推前为矩形协方差 Fisher 比值律，计算两端、零原子、均值方差和参数边界。
+
+第一百一十章由自由投影的 Kreweras 补确定一般 Hermitian 谱的压缩累积量、比例半群和薄压缩半圆极限。第一百一十一章从 R 变换推广到全上半平面预解式从属式，严格证明解唯一以及原子质量的存留阈值。
+
+第一百一十二章由一般确定总体与白 Wishart 自由乘积获得伴随累积量、Silverstein 上半平面自洽与唯一性、秩亏损零点质量。第一百一十三章通过有理实参数严格判定有限原子总体的正轴谱空隙，证明常规平方根谱边、退化三阶导数的符号及三次根尖点，并显式构造双原子临界谱。
+
+第一百一十四章用四阶二次型集中、逐列负轴预解式替换和秩一有界差异严格建立非高斯总体样本整体谱普适性。第一百一十五章获得有界测试矩阵的归一化迹确定性等价，识别总体权重谱测度和连续谱带内的方向平均份额。
+
+第一百一十六章由有限条件风险、总体加权谱与伴随导数精确推导高维岭预测风险及各向同性随机参数下的最优正则参数。第一百一十七章在非退化总体谱下建立趋零正则化的非临界两侧公式、临界硬边标度与白总体双下降曲线，严格区分极限次序。
+
+第一百一十八章由有限维 Frobenius oracle 及总体加权谱导数构建协方差非线性谱收缩极限和最优风险。第一百一十九章给出精度矩阵的独立谱校正、协方差与精度倒数的不等价，以及总体退化和样本不足两种零方向的精确校正。
+
+第一百二十章通过交换两侧 Gram 和自由乘积建立双端可分离总体协方差的矩规律、S 变换及投影降维。第一百二十一章对一般独立加权列推导双标量确定性等价、正解唯一性及两侧总体的精确零原子瓶颈，并证明对应整体谱的非高斯普适性。
+
+第一百二十二章以实际一阶矩浓缩控制对数尾部，证明双标量驻点形式的可分离谱对数行列式极限与一阶导数。第一百二十三章计算小正则参数的有效秩斜率、双侧正总体的对数矩精确常数以及临界平方根修正，并区分整体谱积分与有限矩阵伪行列式极限。
+
+第一百二十四章从 Haar 双不变度量证明 CUE 特征角的 Weyl 密度、圆形 Fourier 投影核与幂迹精确协方差。第一百二十五章由 Schur 正交和 Cauchy 双变量恒等式证明稳定幂迹联合矩、固定阶独立复高斯极限和圆周 H^{1/2} 线性统计 CLT。

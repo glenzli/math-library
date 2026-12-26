@@ -214,6 +214,16 @@
       "title": "第四十章　用平方函数的停止区间把 Hardy 函数拆成局部原子"
     },
     {
+      "id": "dyadic-haar-transform-weak-type-and-lp-boundedness",
+      "file": "41_dyadic_haar_transform_weak_type_and_lp_boundedness.md",
+      "title": "第四十一章　独立改变每个 Haar 系数的符号，为什么还能在所有中间积分指数下控制范数"
+    },
+    {
+      "id": "randomized-haar-square-function-equivalence-and-unconditional-basis",
+      "file": "42_randomized_haar_square_function_equivalence_and_unconditional_basis.md",
+      "title": "第四十二章　给 Haar 系数抛硬币：平方函数与普通 Lp 范数的等价及无条件展开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

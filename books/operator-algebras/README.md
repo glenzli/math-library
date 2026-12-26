@@ -103,6 +103,28 @@
 95. [Bott 投影怎样把球面的粘接绕数写成 K0 类](95_bott_projection_and_sphere_clutching_k0.md)
 96. [为什么球面上的酉矩阵总能连续消去](96_sphere_unitary_homotopies_and_column_lifting.md)
 97. [低维悬挂怎样将绕数和 Bott 类放进不含幺代数](97_low_dimensional_suspensions_and_bott_classes.md)
+98. [不同 Hilbert 模之间的 Fredholm 指数怎样定义](98_inter_module_fredholm_and_finite_rank_augmentations.md)
+99. [奇偶 Fredholm 模如何检测酉类和投影类](99_odd_even_fredholm_modules_and_k_index_pairings.md)
+100. [只在模紧意义下归一化的相位怎样给出 K 群配对](100_bounded_fredholm_phases_and_homotopy_pairings.md)
+101. [改变基础代数时 Fredholm 指数怎样随之搬运](101_kasparov_cycles_scalar_extension_and_index_naturality.md)
+102. [有界 Fredholm 循环的直和为何已经具有群逆元](102_bounded_fredholm_cycle_groups_and_rotation_inverses.md)
+103. [标量源的有界奇偶循环群怎样完整计算](103_scalar_source_cycle_classification_and_corona_bott_classes.md)
+104. [两个相差模紧算子的投影怎样拥有相对维数](104_relative_projection_indices_and_compact_projection_classes.md)
+105. [两份模紧接近的表示怎样产生 K 群差分映射](105_quasihomomorphisms_and_relative_k_theory_maps.md)
+106. [从连续的时间演化中取出闭导子](106_point_norm_flows_and_closed_star_derivations.md)
+107. [用高斯积分建立解析观测量与不变态的幺正演化](107_gaussian_analytic_elements_and_invariant_state_implementers.md)
+108. [KMS 条件为何是复时间的边界条件](108_kms_strip_equivalence_invariance_and_gibbs_states.md)
+109. [KMS 态怎样把左乘、右乘与模算子联系起来](109_kms_gns_commutant_and_modular_operator.md)
+110. [热平衡态的中心化子就是不随时间改变的观测代数](110_kms_extension_to_von_neumann_algebras_and_centralizers.md)
+111. [把时间平均变成保态正规条件期望](111_ergodic_conditional_expectations_for_invariant_normal_states.md)
+112. [算子空间的矩阵范数如何变成算子系统的正性](112_operator_space_amplifications_and_paulsen_systems.md)
+113. [完全有界映射怎样分解成表示夹乘与完全正之差](113_completely_bounded_factorization_and_wittstock_decomposition.md)
+114. [逐元素乘法怎样由两组向量控制其全部矩阵范数](114_finite_schur_multipliers_and_gram_factorizations.md)
+115. [有限矩阵的一致范数怎样控制无穷 Schur 乘子](115_infinite_schur_multipliers_and_compactness_criterion.md)
+116. [Haagerup 张量范数为何由行与列的因子决定](116_haagerup_tensor_norm_and_matrix_factorizations.md)
+117. [Haagerup 张量的结合性与行列次序的实质差别](117_haagerup_associativity_and_row_column_calculations.md)
+118. [完全有界的代数表示怎样通过一次相似变成星表示](118_cb_homomorphisms_and_paulsen_similarity.md)
+119. [完全有界导子如何通过三角表示找到内实现](119_cb_derivations_and_triangular_representations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -191,3 +213,25 @@
 构造指数型边界的连续自伴提升与稳定投影同伦，结合六项列计算余代数 K0；球面粘接绕数分类和显式 Bott 投影 K0(C(S²))。
 
 通过高维球面近似收缩、单位列酉提升及球面全局辐角直接证明 K1(C(S²))=0，计算直线和平面的低维悬挂与显式 Bott 基类。
+
+将有限增广和 K0 指数推广到跨模 Fredholm 算子，建立归一化奇偶 Fredholm 数据的压缩、稳定等价及 K1/K0 指标配对。
+
+推广到余代数有界奇相位并证明奇偶配对同伦/退化不变，构造基础代数扩张及跨模指数和两变量配对自然性，连接有界 Kasparov 循环数据。
+
+定义限定范围的奇偶有界循环群并显式旋转构造逆元；独立通过有限增广与余代数稳定投影分类标量源循环群为 K0、K1。
+
+建立模紧相差投影的相对余维与显式单位化投影差类，构造拟同态 K0/K1 差分、三份加法及变形和基础扩张自然性。
+
+第一百零六至一百零七章建立点范数连续流的闭生成导子及双向实预解算子，用高斯积分构造图范数稠密的整解析星代数；证明不变态的 GNS 强连续幺正实现，并以矩阵和圆周平移具体计算。
+
+第一百零八至一百零九章证明一般非零逆温 KMS 态不变、解析恒等式与闭条带边界等价及稠密不变解析空间检验；分类有限矩阵 Gibbs 态，从 KMS 推出 GNS 忠实商、半虚时间反幺正变换、解析右乘交换性和显式模算子。
+
+第一百一十至一百一十一章在GNS弱闭包上用有界强星网和复高斯积分延拓KMS，刻画中心化子为固定点；以Hilbert平均遍历投影推出代数强星时间平均及唯一保态正规忠实条件期望，比较范数收敛和无谱隙反例。
+
+第一百一十二至一百一十三章建立算子空间矩阵范数、行列CB距离与Paulsen算子系统的完全收缩等价；结合Arveson延拓和Stinespring证明完全有界表示夹乘、Wittstock不增范数延拓与自伴完全正差，计算转置CB范数。
+
+第一百一十四至一百一十五章建立有限及无限Schur乘子的正核和双组Gram范数因子、普通范数等于完全有界范数、有限截断一致性与正规性；以Fourier符号和三角截断展示逐坐标有界不足。
+
+第一百一十六至一百一十七章构造Haagerup矩形张量范数、Ruan相容性与完全有界函子/乘法；通过密子空间精确因子论证完成结合性，并计算列乘行的算子范数与行乘列的迹范数及交换差异。
+
+第一百一十八至一百一十九章由完全有界夹乘构造Paulsen相似及最优条件数、给不变子空间交换补投影；将导子放进三角代数同态证明完全有界导子的内实现及自伴实现，区分普通有界/无界情形。

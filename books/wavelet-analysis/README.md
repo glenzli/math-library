@@ -54,6 +54,9 @@
 39. [第三十九章　把 Haar 能量沿路径开平方：二进 Hardy 空间与 BMO 的对偶](39_dyadic_square_hardy_space_feffer_pairing_and_bmo_duality.md)
 40. [第四十章　用平方函数的停止区间把 Hardy 函数拆成局部原子](40_dyadic_hardy_atoms_square_stopping_and_maximal_control.md)
 
+41. [第四十一章　独立改变每个 Haar 系数的符号，为什么还能在所有中间积分指数下控制范数](41_dyadic_haar_transform_weak_type_and_lp_boundedness.md)
+42. [第四十二章　给 Haar 系数抛硬币：平方函数与普通 Lp 范数的等价及无条件展开](42_randomized_haar_square_function_equivalence_and_unconditional_basis.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +88,5 @@
 第三十七章由局部 Haar Parseval 恒等式得到二进 BMO 平方振荡的精确 Carleson 树能量刻画、细尺度截断与 VMO 充要条件及乘子不变性；第三十八章通过递归停止区间证明二进 John–Nirenberg 指数尾、一次平方振荡等价和各阶矩，再由最大算子界建立 Carleson 嵌入和 Haar 副乘积有界性的双向判据。
 
 第三十九章从累计平方能量与 Carleson 树总量直接证明二进 Fefferman 配对，建立均值零平方 Hardy 空间的完备性、稠密性及 Hardy–BMO 对偶，并构造不属于 Hardy 空间的普通可积函数；第四十章以累计平方能量的停止层构造局部原子，证明范数等价与有符号最大函数控制，说明取消条件与配对的局部意义。
+
+第四十一章通过大平均区间停止的 Calderón–Zygmund 分解、层蛋糕积分和对偶性证明任意实 Haar 对角变换的弱一型及中间 Lp 强界；第四十二章由独立符号矩估计与随机变换推出完整二进平方函数的 Lp 等价及任意顺序的无条件 Haar 展开。

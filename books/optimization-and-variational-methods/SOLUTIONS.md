@@ -2017,3 +2017,77 @@ $w^*(y)=0$ 对任意 $y$，因为唯一有限值的点为零。因此 $w^{**}(z)
 原值 $\inf_x(e^{-x}+2)=2$，但有限 $x$ 上严格大于二，所以不能取得。$B=0$ 给 $f^*(0)=-2$、$g^*(y)=0$，故 $d(y)=2$ 对所有 $y$，对偶取得且无间隙。扰动函数仅在 $z=0$ 有有限值二，其余为 $+\infty$，因此任意实斜率都支撑它于零，$\partial v(0)=\mathbb R$。这与全部 $y$ 均为对偶最大点一致。
 
 </div>
+
+
+## 第三十五章习题解答
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+若方向 $d=(a,b)$ 属于后退锥，从 $(0,0)\in C$ 出发的射线必须满足 $tb\ge t^2a^2$ 对所有 $t\ge0$。取 $t>0$ 除去 $t$ 后得 $b\ge ta^2$；令 $t\to\infty$ 即迫使 $a=0$，再有 $b\ge0$。反过来这样的方向保持任意点的首坐标不变，只使第二坐标增加，故属于后退锥。于是 $\operatorname{rec}C=\{(0,b):b\ge0\}$。存在非零后退方向，所以 $C$ 无界。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+从原点计算 (35.2)，由于 $f(td)=t\max(2d,-d)$ 对 $t>0$，有 $f^\infty(d)=\max(2d,-d)$。共轭为 $\sup_x(px-\max(2x,-x))$。若 $-1\le p\le2$，对 $x\ge0$ 有 $(p-2)x\le0$，对 $x<0$ 有 $(p+1)x\le0$，且 $x=0$ 取零，所以 $f^*(p)=0$；若 $p>2$，令 $x\to+\infty$ 得无穷，若 $p<-1$，令 $x\to-\infty$ 得无穷。故有效域为 $[-1,2]$，其支撑函数是 $\max(2d,-d)$，核对 (35.4)。每个 $d\ne0$ 时该值严格正，故所有非空子水平集紧。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+展开方向斜率，
+
+$$
+ \frac{\|Ax-b+tAd\|^2-\|Ax-b\|^2}t
+ =2(Ax-b)\cdot Ad+t\|Ad\|^2.
+$$
+
+所以当 $Ad\ne0$ 时后退函数为 $+\infty$，当 $Ad=0$ 时为零。严格正条件恰等价于 $\ker A=\{0\}$，即 $A$ 单射。即使不单射，最小二乘仍有解：有限维线性子空间 $\operatorname{im}A$ 闭，$b$ 在此子空间有正交投影，取其任意原像即可最小化距离。若核非平凡，最优原像加任意核向量仍最优，故存在极小点不意味着子水平集有界。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+取 $x\in C$，则 $f(x)=0$。若 $d\in\operatorname{rec}C$，所有 $x+td\in C$，斜率恒零，后退函数为零。若 $d\notin\operatorname{rec}C$，根据引理35.1，从该起点的射线不可能全部留在 $C$ 内，所以存在 $t>0$ 使 $f(x+td)=+\infty$；由割线斜率单调性，后退函数为 $+\infty$。这正是示性函数 $\iota_{\operatorname{rec}C}$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+从原点计算，$f^\infty(d_1,d_2)=d_1+|d_2|$。方向 $(-1,0)$ 的值为 $-1$，沿该方向从原点出发 $f(-t,0)=-t\to-\infty$，故下确界为 $-\infty$。非零方向 $(-1,1)$ 的后退值则是 $-1+1=0$。
+
+</div>
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+两函数对任意非零方向的后退值均为 $+\infty$，所以 (36.4) 成立。在 (36.8) 取 $a=1,b=3$，得 $y_*=x/4$，$h(x)=x^2/8$。独立计算共轭函数 $f^*(p)=p^2/2$、$g^*(p)=3p^2/2$，其和为 $2p^2$。再共轭时 $\sup_p(px-2p^2)$ 由 $p=x/4$ 取最大，值为 $x^2/8$，一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+后退函数分别是 $|d|$ 和 $|-d|$，和为 $2|d|>0$ 对非零方向成立。三角不等式得 $|y|+|x-y|\ge |x|$，当 $y$ 与 $x-y$ 同号或其中一个为零时取等，即 $y$ 位于端点 $0,x$ 之间的闭区间。故 $h(x)=|x|$，所有最优 $y\in[\min(0,x),\max(0,x)]$。当 $x\ne0$ 时有无穷多个最优分配，所以取得并不保证唯一。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+后退和为 $c\cdot d+\|d\|_2$，由 Cauchy–Schwarz 至少为 $(1-\|c\|_2)\|d\|_2$。若 $\|c\|_2<1$，它对所有非零 $d$ 严格正；若 $\|c\|_2\ge1$，取 $d=-c\ne0$ 得 $-\|c\|_2^2+\|c\|_2\le0$，故条件不成立。因此 (36.4) 恰等价于 $\|c\|_2<1$。
+
+在严格情形，令 $z=x-y$，则目标为 $c\cdot x+(\|z\|_2-c\cdot z)$，括号内至少为 $(1-\|c\|_2)\|z\|_2$，仅在 $z=0$ 取到最小零。故 $h(x)=c\cdot x$，唯一最优分配为 $y=x,z=0$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+对于任意 $(u,v)\in\mathbb R^2$，都有 $(u,v)=(u,u^2)+(0,v-u^2)$，对应两分量分别在 $C,L$ 中，所以 $C+L=\mathbb R^2$。于是 $h$ 恒为零，闭、凸，而且每个观测点均具有上述取得下确界的分配。由第35章示性函数的后退公式，取 $d=(0,1)$，它属于 $\operatorname{rec}C$，而 $-d\in L=\operatorname{rec}L$，故两项后退值均为零，(36.4) 不成立。此例说明条件并非必要。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+由于 $z_j$ 的第一坐标为零，$y_j$ 第一坐标必须是 $1/j$。从 $y_j\in C$，其第二坐标至少 $1/(1/j)=j$，所以 $\|y_j\|\ge j$，与选择哪个可行分配无关。对应 $z_j$ 的第二坐标则必须至多 $-j$ 才能抵消成观测第二坐标零。观测点列本身有界且趋向 $(0,0)$，但所有可行分配无界，直接体现竖直逃逸及值函数的不闭性。
+
+</div>

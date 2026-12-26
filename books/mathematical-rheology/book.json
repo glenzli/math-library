@@ -229,6 +229,16 @@
       "title": "第四十三章　矩区间的两端表示为何严格交错，及内部矩空间的规范坐标"
     },
     {
+      "id": "infinite-hausdorff-moments-bernstein-positivity-and-determinacy",
+      "file": "44_infinite_hausdorff_moments_bernstein_positivity_and_determinacy.md",
+      "title": "第四十四章　无限个区间矩何时来自唯一概率测度：由完全单调差分构造 Bernstein 离散近似"
+    },
+    {
+      "id": "binary-exchangeability-moment-mixtures-and-finite-approximation",
+      "file": "45_binary_exchangeability_moment_mixtures_and_finite_approximation.md",
+      "title": "第四十五章　二值可交换序列为什么必是独立 Bernoulli 的混合：无限矩表示与有限前缀误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

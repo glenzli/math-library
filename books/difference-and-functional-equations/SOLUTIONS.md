@@ -2022,3 +2022,94 @@ $$
 对给定 $q$，取可数网格集 $E_q=\{q^n:n\ge0\}$，离散测度在该集上质量一，而具有 Lebesgue 密度的连续 Beta 测度在可数集上质量零。因此总变差距离至少一；两概率质量之差至多一，故恰等于一。弱收敛只控制每个固定连续函数的积分，并不控制所有可测集合的概率差的上确界；这里用来见证距离一的集合还可以随 $q$ 改变，所以并无矛盾。
 
 </div>
+
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+在 $-2$ 的邻域（且 $\operatorname{Re}z>-3$），
+
+$$
+ \Gamma(z)=\frac{G(z+3)}{z(z+1)(z+2)}.
+$$
+
+故留数是 $G(1)/((-2)(-1))=1/2$，与 (38.3) 一致。由递推 $\Gamma(1/2)=(-1/2)(-3/2)(-5/2)\Gamma(-5/2)$，三个因子乘积为 $-15/8$，所以 $\Gamma(-5/2)=-8\sqrt\pi/15$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+因为 $N=25>2R=4$，定理的尾部对数界为 $|L_{25}(z)|\le 4/25$，适用于所有 $|z|\le2$。故尾因子与一之差的绝对值不超过 $e^{4/25}-1$。取 $z=-1$ 时，完整乘积和有限前缀都因 $n=1$ 处因子为零而为零；但尾因子只含 $n>25$ 的非零因子，并仍被同一指数界控制。这里没有取完整函数值与前缀函数值之比，所以不存在 $0/0$ 的问题。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+由 (38.8)，
+
+$$
+ \log\Gamma(1+z)=-\gamma_{\rm E}z+\zeta(2)z^2/2+O(z^3).
+$$
+
+用指数级数展开，$\Gamma(1+z)=1-\gamma_{\rm E}z+
+(\zeta(2)+\gamma_{\rm E}^2)z^2/2+O(z^3)$。所以 $\Gamma(z)=\Gamma(1+z)/z$ 的 $z^1$ 系数是 $(\zeta(2)+\gamma_{\rm E}^2)/2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+对 $\Gamma(z+1)=z\Gamma(z)$ 求导，并在两个 Gamma 函数全纯且非零且 $z\ne0$ 处除以原式，得 $\psi(z+1)=1/z+\psi(z)$。它因此作为亚纯恒等式成立。由 (38.8) 得 $\psi(1)=-\gamma_{\rm E}$、$\psi'(1)=\zeta(2)$。递推两次，
+
+$$
+ \psi(3)=-\gamma_{\rm E}+1+1/2=3/2-\gamma_{\rm E}.
+$$
+
+微分递推 $\psi'(z+1)=\psi'(z)-1/z^2$ 则给 $\psi'(3)=\zeta(2)-1-1/4=\zeta(2)-5/4$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+由留数，$\Gamma(z)=c/(z+m)+g(z)$ 在 $-m$ 附近成立，其中 $c=(-1)^m/m!\ne0$，$g$ 全纯。故 $F(z)=(z+m)/(c+(z+m)g(z))$，直接微分于 $z=-m$ 得 $F'(-m)=1/c=(-1)^m m!$。原递推取倒数给 $zF(z+1)=F(z)$，两者都是整函数，因而处处成立。在 $z=0$，$F(0)=0$、$F'(0)=1$，所以 $F(z)/z$ 的可去值是一，与 $F(1)=1$ 相符。
+
+</div>
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+上侧辐角趋零，下侧辐角趋 $2\pi$，复幂因子 $w^{x-1}$ 相差 $\exp(2\pi i(x-1))=\exp(2\pi i x)=e^{2\pi i/3}$。另外下侧路径朝内，会带来独立的负方向符号，故两段之和乘数是 $1-e^{2\pi i/3}$。从 (39.2) 得 $I(1/3)=\pi/\sin(\pi/3)=2\pi/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+第一式由反射为 $\pi/\sin(\pi/6)=2\pi>0$。又 $\Gamma(7/6)=(1/6)\Gamma(1/6)$，且 $\Gamma(5/6)=(-1/6)\Gamma(-1/6)$，因此第二个乘积为 $-\Gamma(1/6)\Gamma(5/6)=-2\pi$。也可直接使用 $\sin(7\pi/6)=-1/2$ 核对。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$z=4$ 时 $1-z=-3$，$\Gamma$ 在 $-3$ 处的留数是 $-1/6$。由于 $1-z+3=4-z=-(z-4)$，作为 $z$ 函数，$\Gamma(1-z)$ 的留数变成 $+1/6$。再乘 $\Gamma(4)=3!=6$，得到整体留数一。右端 $\pi/\sin\pi z$ 的分母导数在四处为 $\pi\cos(4\pi)=\pi$，留数也是一。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+(39.6) 取 $z=1/3$ 得第一乘积 $\sin(\pi/3)/(\pi/3)=3\sqrt3/(2\pi)$。取 $z=i/3$ 则每项为 $1+1/(9n^2)$；由复正弦指数定义 $\sin(iu)=i\sinh u$，故第二乘积为 $3\sinh(\pi/3)/\pi$。两次代入均受到定理39.4的全复平面结论保证。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+由 (33.3) 和平方倒数和，
+
+$$
+ \psi'(1/2)=4\sum_{n=0}^\infty(2n+1)^{-2}
+     =4(1-1/4)\frac{\pi^2}{6}=\frac{\pi^2}{2}.
+$$
+
+$3/2$ 处的级数为从 $n=1$ 开始的同一列平方倒数，因此 $\psi'(3/2)=\psi'(1/2)-(1/2)^{-2}=\pi^2/2-4$。正好与递推相同。$1/2$ 的计算又与反射式 (39.4) 的结果吻合。
+
+</div>

@@ -119,6 +119,26 @@
 111. [共享节点若允许删除后重算，能多节省多少存储位置](111_shared_proof_dag_recomputation_tradeoff.md)
 112. [为什么归纳、最小反例和严格下降可以承担同样的证明责任](112_induction_schemas_least_number_and_descent.md)
 113. [每个可定义集合都有最小元素的算术模型，为何仍可能有无限下降链](113_nonstandard_arithmetic_and_overspill.md)
+114. [初始子结构与有界公式的真值绝对性](114_bounded_arithmetic_formulas_and_initial_substructures.md)
+115. [受限公式类的归纳、对偶最小化与反向传播](115_formula_class_induction_and_dual_minimization.md)
+116. [从逐点存在到统一见证上界：有界汇集](116_bounded_collection_from_one_block_induction.md)
+117. [有界量词怎样被归并到一个无界量词块](117_bounded_quantifiers_and_existential_block_normalization.md)
+118. [初始子结构能够继承哪些受限算术原理](118_initial_cuts_inherit_bounded_induction_and_collection.md)
+119. [共尾有界初等嵌入与前两层量词绝对性](119_cofinal_bounded_elementary_embeddings_and_two_blocks.md)
+120. [全汇集与任意有限量词交替层的有界闭包](120_full_collection_and_bounded_closure_of_quantifier_levels.md)
+121. [从有界初等到完全初等：共尾嵌入的逐层证明](121_cofinal_elementarity_via_all_finite_quantifier_levels.md)
+122. [最小见证函数与算术模型中的初等壳](122_least_witness_skolem_hulls_in_arithmetic.md)
+123. [可数递归饱和算术模型的构造](123_countable_recursively_saturated_arithmetic_extensions.md)
+124. [可定义闭包与递归饱和给出的外部界](124_definable_closure_and_saturation_bounds.md)
+125. [非标准整数的标准二进制迹与递归饱和树路径](125_standard_binary_traces_and_tree_paths_in_saturated_models.md)
+126. [标准系统的相对可计算闭包与公式真值列编码](126_standard_systems_relative_computability_and_type_coding.md)
+127. [可数递归饱和算术模型的来回构造与分类](127_back_and_forth_classification_of_countable_saturated_arithmetic.md)
+128. [有限序列的算术编码与计算记录的存在量词表示](128_beta_sequence_codes_and_sigma_one_computation.md)
+129. [统一算术量词层谓词与逐层严格性](129_universal_arithmetic_hierarchy_predicates_and_strictness.md)
+130. [可计算归约下的算术层完备性](130_computable_preimages_and_arithmetic_level_completeness.md)
+131. [真单块存在句的有限证明与算术真理集的无层界](131_sigma_one_completeness_and_nonarithmetical_truth.md)
+132. [反复加入一致性断言的严格证明进程](132_finite_consistency_progressions_and_effective_limits.md)
+133. [局部反射、统一反射与一致性的不同强度](133_local_uniform_reflection_and_omega_inconsistency.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -225,3 +245,23 @@
 第一百一十章证明固定二元证明树的最小原子替换存储峰值恰等于 Strahler 数；第一百一十一章定量分析共享依赖图的单次计算与重算缓存权衡，求出各容量下的精确最小计算次数。
 
 第一百一十二章在明确离散序公理上证明普通归纳、完全归纳、最小数及可定义下降模式等价；第一百一十三章从紧致性构造非标准算术模型并证标准段不可定义、溢出欠溢出与外部下降区分。
+
+第一百一十四章证明初始子结构的有界公式绝对性、无界单向传播和非标准幂初始段；第一百一十五章在明确的对偶闭包与四条算术加法条件下证明受限归纳、最小数和反向传播等价。
+
+第一百一十六章从一块无界存在的归纳模式建立有界矩阵及隐藏见证的统一汇集；第一百一十七章构造正负生成类的单块规范形并证明四种受限归纳模式等价，明确避免循环使用汇集。
+
+第一百一十八章证明初始子结构保有界归纳与有界汇集，并精确识别最小公共界的归属；第一百一十九章建立共尾有界初等蕴涵单块初等，结合多坐标汇集与统一反例检测界推进至两块。
+
+第一百二十章从全归纳推出全汇集模式，并证明任意有限前束交替层的同层有界闭包；第一百二十一章从共尾与有界初等逐层反映全部一阶公式，得到全汇集条件下的 Gaifman 共尾初等定理。
+
+第一百二十二章由初等见证判据和全最小数函数构造最小初等 Skolem 壳及真算术标准子模型；第一百二十三章利用初等图、可数壳和两层初等链构造可数递归饱和初等扩张。
+
+第一百二十四章证明定义闭包等于 Skolem 壳，并用递归饱和给有限参数壳统一界；第一百二十五章构造标准二进制迹，证明可计算集合编码、布尔闭包及编码无限二叉树路径，并给可数模型的未实现类型。
+
+第一百二十六章用有限查询记录证明标准系统的 Turing 理想、Scott 集合和有限参数真值列编码；第一百二十七章跨模型传递完整类型，以来回构造分类可数递归饱和算术模型并刻画有限参数固定点。
+
+第一百二十八章由中国剩余构造 Gödel 余数序列码并建立有限寄存器运行的一块存在表示与可判定关系双表示；第一百二十九章用统一有界矩阵求值和末块极性合并构造固定层统一谓词，对角证明算术层级的同层分离和相邻真包含。
+
+第一百三十章建立正负算术层可计算预像闭包及统一谓词配对集合的多对一完备性；第一百三十一章证明标准参数有界求值的有限证明、真单块存在完备性、真算术非算术可定义及非递归可枚举。
+
+第一百三十二章建立严格一致性有限进程与有效可枚举的极限、区分可靠与仅一致的扩张；第一百三十三章区分局部和统一反射，证明与标准可靠性及ω一致性的关系和一致但反射扩张不一致的例子。

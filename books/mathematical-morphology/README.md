@@ -67,6 +67,9 @@
 52. [第五十二章　原体与极体的面积乘积最小能有多小：平面中心对称 Mahler 不等式](52_symmetric_planar_mahler_quadrant_area_lower_bound.md)
 53. [第五十三章　面积乘积接近八时，凸体为什么必须接近平行四边形](53_planar_mahler_deficit_normalized_parallelogram_stability.md)
 
+54. [第五十四章　非中心对称凸体应从哪里取极：Santaló 点的存在、唯一和极体重心判据](54_santalo_center_existence_uniqueness_and_polar_centroid.md)
+55. [第五十五章　凸多边形的极体怎样由边法向组成：三角形与梯形的最优极化中心](55_polygon_polar_area_triangle_and_trapezoid_centers.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -102,3 +105,5 @@
 第五十章建立平面极体双极、径向与支撑互易、面积乘积线性不变及一般 Lipschitz 支撑的面积公式；第五十一章通过反周期角重参数化和 Wirtinger 不等式直接证明中心对称平面 Blaschke–Santaló 及椭圆取等，并给精确 Fourier 缺额和一次支撑模式误差证书。
 
 第五十二章由最大行列式归一化、象限相对极性和两个面积比较凸包，完整证明中心对称平面 Mahler 下界八及平行四边形等号；第五十三章利用局部面积余量、公共圆盘的 Hausdorff 估计与跨象限缺额，给出小缺额下接近平行四边形的显式平方根稳定性。
+
+第五十四章证明一般凸体极面积的严格凸性、边界发散和 Santaló 点唯一存在及极重心、误差下界与仿射相容性；第五十五章以多边形边法向求极体顶点，显式计算三角形及等腰梯形的最优中心与面积乘积。

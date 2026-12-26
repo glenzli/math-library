@@ -2115,3 +2115,87 @@ $$
 若 $f(x)=s\ne0$，则 $a=N^d|s|$、$u=N^d s^2$，故 $u/a^2=N^{-d}$。每条边差为零，所以能量零。由于 $2^{d+1}>1$，它不满足 (40.9)。若把无限格 Nash 界不加限制地应用于它，左侧为零而右侧严格正，矛盾。原因是在无限格上非零常数不属于 $\ell^1$，有限格上却是正常的零能量常数模式。
 
 </div>
+
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+对于任意 $i\ne j$，解 $Lu=e_i-e_j$ 后的势差 $u(i)-u(j)$ 即是 $R_{ij}$，因为解与 $L^+(e_i-e_j)$ 只差常数向量。该图的 Laplace 矩阵为
+
+$$
+ L=\begin{pmatrix}1&-1&0\\-1&2&-1\\0&-1&1\end{pmatrix}.
+$$
+
+对 $i=1,j=2$，取 $u=(1,0,0)^{\mathsf T}$ 则 $Lu=(1,-1,0)^{\mathsf T}$，故 $R_{12}=1$。对 $i=2,j=3$，取 $u=(1,1,0)^{\mathsf T}$，有 $Lu=(0,1,-1)^{\mathsf T}$，故 $R_{23}=1$。对 $i=1,j=3$，取 $u=(2,1,0)^{\mathsf T}$，得 $Lu=(1,0,-1)^{\mathsf T}$，所以 $R_{13}=2=R_{12}+R_{23}$，吻合顶点二分离端点的等号判据。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$J=I_3-\mathbf1\mathbf1^{\mathsf T}/3$，$L=3I_3-\mathbf1\mathbf1^{\mathsf T}=3J$。在 $\mathbf1^\perp$ 上 $L$ 是三倍恒等，故 $L^+=J/3$。所有不同顶点差向量在 $\mathbf1^\perp$ 且平方范数为二，所以 $R_{ij}=2/3$。任意三个两两不同的顶点均有 $2/3<2/3+2/3$，三角不等式严格；完整图中两个端点总有不经过第三点的直接路径。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+展开
+
+$$
+ \sum_{i,j}c_ic_j\|v_i-v_j\|^2
+ =\sum_{i,j}c_ic_j(\|v_i\|^2+\|v_j\|^2-2v_i\cdot v_j).
+$$
+
+因零和条件，前两项分别消失，最后一项等于 $-2\|\sum_i c_i v_i\|^2$。而 $\sum_i c_i v_i=(L^+)^{1/2}c$，$c$ 是非零的 $\mathbf1^\perp$ 中向量，$L^+$ 在该空间正定，故平方范数严格正，整个二次型严格负。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+实轴上点 $0,1,2$ 的平方距离确实给指定矩阵，但它违反三角不等式 $4>1+1$，故由定理41.2不可能是有效电阻矩阵。它的双中心化 Gram 矩阵对应一维中心化点列 $(-1,0,1)$，即 $B=(-1,0,1)^{\mathsf T}(-1,0,1)$，秩仅一。三点连通图必须使 $B$ 在二维的 $\mathbf1^\perp$ 上严格正定，故条件一中的核要求已经失败。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+$D=r(\mathbf1\mathbf1^{\mathsf T}-I_4)$，故 $B=-JDJ/2=(r/2)J$，其广义逆为 $L=(2/r)J$。不同坐标之间 $J_{ij}=-1/4$，所以 $w_{ij}=-L_{ij}=1/(2r)>0$。重建的是四顶点完整等权图，所有六条边的权重均为 $1/(2r)$。
+
+</div>
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+三点完整图的 $L=6J$，故每对不同顶点电阻 $R_e=2/6=1/3$。边权均二，所以 $w_eR_e=2/3$，三条边相加等于二，即 $n-1$。三个不同顶点对的电阻之和为 $\mathcal K(G)=3(1/3)=1$，也等于 $3\operatorname{tr}(J/6)=3(2/6)=1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+记路径的连续顶点为 $1,2,3$。两条边皆为桥定理42.1给 $a R_{12}=1,b R_{23}=1$，故 $R_{12}=1/a,R_{23}=1/b$。因顶点二位于所有从一到三的路径上，定理41.2给 $R_{13}=1/a+1/b$。总电阻为三项之和 $2/a+2/b$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+四点单位路径的两个端点电阻为三。两个独立端点抽样不相同的概率为 $1/2$，故 $\mathbb ER_{XY}=3/2$。均匀四点独立采样由 (42.5) 和 $\mathcal K(G)=10$ 给 $2\mathcal K(G)/16=20/16=5/4$。因此在这个图上，将概率集中于两个端点所得平均电阻大于均匀四点抽样。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+由 (42.6)，$\mathcal K(G)\ge 5\cdot4^2/(2\cdot10)=4$。五点完整图有十条边，每边权重一刚好使总权重十，并满足定理42.4的等号条件。其每对不同顶点电阻为 $2/5$，十对总和四，所以确实取等号。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+不同顶点的距离都是 $2/(nw)$，相同顶点为零；独立采样相同的概率为 $\sum_i p_i^2$。因此
+
+$$
+ \mathbb ER_{XY}=\frac2{nw}\left(1-\sum_i p_i^2\right).
+$$
+
+由 Cauchy–Schwarz，$1=(\sum_i p_i)^2\le n\sum_i p_i^2$，仅在全部 $p_i=1/n$ 时等号。故平均电阻的唯一最大分布为均匀分布，最大值 $2(n-1)/(n^2 w)$。
+
+</div>

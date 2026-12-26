@@ -1889,3 +1889,77 @@ $$
 于是访问次数严格大于 $N\ell/2$，因为次数为整数，至少 $\lfloor N\ell/2\rfloor+1$ 次，故至少有一次进入该圆柱。整个结论对初始序列统一成立。
 
 </div>
+
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+由 $1/\alpha=2+\alpha$，连分数数字均为二。初始化 $(p_0,q_0)=(0,1)$、$(p_{-1},q_{-1})=(1,0)$，递推得
+
+$$
+ (p_1,q_1)=(1,2),\quad (p_2,q_2)=(2,5),\quad
+ (p_3,q_3)=(5,12),\quad(p_4,q_4)=(12,29).
+$$
+
+所以由 (39.2)，$|\alpha-2/5|<1/(5\cdot12)=1/60$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+缩放到间距为一的整数网格，长度 $2/7$ 对应长度二的半开区间，永远恰含两个整数。这包括端点恰落整数时，因为左闭右开只计一个端点。长度 $3/10$ 对应 $21/10=2.1$，点数可能为二或三，例如缩放后的 $[0.2,2.3)$ 含 $1,2$，而 $[0,2.1)$ 含 $0,1,2$。两种情形与期望 $2.1$ 的误差均小于一。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+黄金分割的分母依序为 $1,1,2,3,5,8,13,21,\ldots$。贪心先取 $21=q_7$，剩下八，恰为 $q_5=8$。因此 $29=q_7+q_5$，数字之和为二。每块偏差小于三，对任何起点、区间，整体误差小于六，故上界可取六。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$A=3$、$\lfloor\log_2 1024\rfloor=10$，由 (39.7) 偏差上界为 $6\cdot3\cdot11=198$；频率误差上界是 $198/1024=99/512$。若 $N=q_k$ 恰为一个连分数分母，第39.2节直接给偏差绝对值小于三，频率误差小于 $3/q_k$。一般长度须将多个块误差相加，因而最坏估计可以明显更大。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+由有限求和与积分线性性，所求偏差正好是 $\sum_i c_i D_q(x,I_i;\alpha)$。定理39.2 给每个偏差绝对值小于三，所以三角不等式给 $3\sum_i|c_i|$。各区间相交不影响线性表达。对于一般长度 $N$，由 (39.6) 对每个 $D_N$ 使用相同块数上界，得到 $3(\sum_k b_k)(\sum_i|c_i|)$。
+
+</div>
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+令 $g(x)=h(x-u-\alpha)+h(x-u-2\alpha)+h(x-u-3\alpha)$。计算 $g(x+\alpha)=h(x-u)+h(x-u-\alpha)+h(x-u-2\alpha)$，所以两者之差仅余 $h(x-u-3\alpha)-h(x-u)$，由周期性和 (40.3) 就是 $\mathbf1_I(x)-\{3\alpha\}$。$g$ 在 $[0,3)$ 内，因此由首尾相消得偏差绝对值小于三（也可取三为统一上界）。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+取 $g(x)=-h(x-u)-h(x-u+\alpha)$，$Ug(x)=-h(x-u+\alpha)-h(x-u+2\alpha)$。二者相减得 $h(x-u+2\alpha)-h(x-u)$，在模一意义正是 $h(x-u-\ell)-h(x-u)$。由 (40.3) 得 $\mathbf1_I-\ell$，包括端点在内逐点成立。$g$ 在 $(-2,0]$，故偏差绝对值小于二。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$Uw(x)=e^{2\pi i k(x+\alpha)}=e^{2\pi i k\alpha}w(x)$。若某非零 $L^2$ 函数 $v$ 满足 $Uv=\lambda v$，展开 Fourier 级数，得到每个频率的系数满足 $(e^{2\pi i j\alpha}-\lambda)\widehat v(j)=0$。至少有一个非零系数，故 $\lambda=e^{2\pi i k\alpha}$ 对某整数 $k$ 成立；无理性保证不同整数的相位不同，所以仅频率 $k$ 的系数可能非零，即 $v$ 是 $e_k$ 的非零倍数。所有这些特征值均实际存在，各特征空间一维。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+若 $1/3=\{m\alpha\}$，则 $m\alpha$ 为有理数，而 $m$ 非零，与 $\alpha$ 无理矛盾，故第一种不成立。第二种 $1-\alpha=\{-\alpha\}$，由 $m=-1$ 得统一界一。因为 $1/2<\alpha<1$，$2\alpha-1$ 属 $(0,1)$ 且是 $\{2\alpha\}$，故第三种成立并得统一界二。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+互不相交使 $\mathbf1_E=\mathbf1_{I_1}+\mathbf1_{I_2}$，且 $m_{\mathbb T}(E)=m_{\mathbb T}(I_1)+m_{\mathbb T}(I_2)$，故中心化指标也相加。两段的统一偏差分别由定理40.1控制，用三角不等式即得 $|m_1|+|m_2|$。
+
+对于任意可测 $E$，中心化指标仍为均值零的实 $L^2$ 函数。若满足 (40.7)，引理40.2产生 $g$，之后与定理40.3相同，取 $w=e^{2\pi i g}$ 便得到 $Uw=e^{2\pi i m_{\mathbb T}(E)}w$。其非零 Fourier 系数强制 $m_{\mathbb T}(E)$ 与某个整数倍 $\alpha$ 模一相等。充分性构造 (40.3) 针对一个半开区间的位置和形状，不能直接推广成只依赖测度的所有可测集合的充分性。
+
+</div>

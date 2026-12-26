@@ -537,6 +537,106 @@
       "title": "第一百零五章　矩形 Wishart 的自由乘积：长宽比、零原子与硬边标度"
     },
     {
+      "id": "wishart-product-right-edge-saddle-density",
+      "file": "106_wishart_product_right_edge_saddle_density.md",
+      "title": "第一百零六章　Wishart 自由乘积的右端点：鞍点、矩渐近与平方根边缘"
+    },
+    {
+      "id": "wishart-product-hard-edge-puiseux-zero-atom",
+      "file": "107_wishart_product_hard_edge_puiseux_zero_atom.md",
+      "title": "第一百零七章　Wishart 自由乘积的硬边：零原子后面的连续谱与 Puiseux 幂"
+    },
+    {
+      "id": "two-free-projections-wachter-jacobi-law",
+      "file": "108_two_free_projections_wachter_jacobi_law.md",
+      "title": "第一百零八章　两个随机子空间的夹角：自由投影与 Jacobi 整体谱"
+    },
+    {
+      "id": "fisher-ratio-matrices-global-spectral-law",
+      "file": "109_fisher_ratio_matrices_global_spectral_law.md",
+      "title": "第一百零九章　高维 Fisher 矩阵：由压缩 Jacobi 谱得到协方差比值律"
+    },
+    {
+      "id": "free-compression-cumulants-thin-semicircle",
+      "file": "110_free_compression_cumulants_thin_semicircle.md",
+      "title": "第一百一十章　随机压缩的一般规律：自由累积量缩放与薄压缩半圆律"
+    },
+    {
+      "id": "free-compression-resolvent-subordination-atoms",
+      "file": "111_free_compression_resolvent_subordination_atoms.md",
+      "title": "第一百一十一章　自由压缩的预解式从属：唯一上半平面分支与原子存留"
+    },
+    {
+      "id": "general-population-sample-covariance-companion-equation",
+      "file": "112_general_population_sample_covariance_companion_equation.md",
+      "title": "第一百一十二章　一般总体协方差的样本谱：伴随矩阵与 Silverstein 方程"
+    },
+    {
+      "id": "population-covariance-atomic-support-edges-cusp",
+      "file": "113_population_covariance_atomic_support_edges_cusp.md",
+      "title": "第一百一十三章　原子总体的样本谱支撑：实参数间隙、平方根边与三次根尖点"
+    },
+    {
+      "id": "population-covariance-nongaussian-column-universality",
+      "file": "114_population_covariance_nongaussian_column_universality.md",
+      "title": "第一百一十四章　离开高斯总体样本：用逐列替换比较负轴预解式"
+    },
+    {
+      "id": "population-weighted-resolvents-deterministic-equivalent",
+      "file": "115_population_weighted_resolvents_deterministic_equivalent.md",
+      "title": "第一百一十五章　总体方向的加权预解式：确定性等价与谱带内的方向份额"
+    },
+    {
+      "id": "high-dimensional-ridge-prediction-weighted-spectral-risk",
+      "file": "116_high_dimensional_ridge_prediction_weighted_spectral_risk.md",
+      "title": "第一百一十六章　高维岭回归的预测风险：从总体加权谱到最优正则参数"
+    },
+    {
+      "id": "ridgeless-double-descent-population-critical-scaling",
+      "file": "117_ridgeless_double_descent_population_critical_scaling.md",
+      "title": "第一百一十七章　趋零正则化的预测风险：一般总体谱的双下降与临界标度"
+    },
+    {
+      "id": "covariance-nonlinear-shrinkage-weighted-spectral-oracle",
+      "file": "118_covariance_nonlinear_shrinkage_weighted_spectral_oracle.md",
+      "title": "第一百一十八章　协方差谱收缩：从有限维旋转等变 oracle 到非线性谱校正"
+    },
+    {
+      "id": "precision-shrinkage-zero-modes-inverse-mismatch",
+      "file": "119_precision_shrinkage_zero_modes_inverse_mismatch.md",
+      "title": "第一百一十九章　精度矩阵的谱校正与零样本根：为什么不能先收缩再简单求逆"
+    },
+    {
+      "id": "separable-covariance-two-sided-free-product-moments",
+      "file": "120_separable_covariance_two_sided_free_product_moments.md",
+      "title": "第一百二十章　行与列都有总体结构：可分离协方差的自由乘积矩"
+    },
+    {
+      "id": "weighted-sample-covariance-coupled-resolvents-zero-mass",
+      "file": "121_weighted_sample_covariance_coupled_resolvents_zero_mass.md",
+      "title": "第一百二十一章　独立加权样本的双标量预解式：唯一正解与两侧秩瓶颈"
+    },
+    {
+      "id": "weighted-covariance-logdet-stationary-scalar-transform",
+      "file": "122_weighted_covariance_logdet_stationary_scalar_transform.md",
+      "title": "第一百二十二章　可分离协方差的对数行列式：从双标量方程得到驻点公式"
+    },
+    {
+      "id": "separable-logdet-high-snr-constants-critical-correction",
+      "file": "123_separable_logdet_high_snr_constants_critical_correction.md",
+      "title": "第一百二十三章　双端协方差在小正则参数下的对数体积：秩斜率、常数项与临界修正"
+    },
+    {
+      "id": "haar-unitary-eigenangle-weyl-fourier-covariance",
+      "file": "124_haar_unitary_eigenangle_weyl_fourier_covariance.md",
+      "title": "第一百二十四章　Haar 酉矩阵的特征角：Weyl 体积与 Fourier 迹方差"
+    },
+    {
+      "id": "cue-schur-stable-trace-moments-linear-statistics-clt",
+      "file": "125_cue_schur_stable_trace_moments_linear_statistics_clt.md",
+      "title": "第一百二十五章　酉矩阵幂迹的高斯极限：Schur 正交性与稳定联合矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -4708,3 +4708,911 @@ $$
 **97.5 解。** 命题 97.2 已证明任何 $M_n(C_0(\mathbb R^2))$ 投影都为零：连续投影的秩在连通平面上恒定，而无穷远处范数小于一迫使某处投影为零，继而整个投影为零。若 $\beta_2$ 来自此类实际投影，只能为零；但它的紧化球面坐标为 $(0,1)$，显然非零。这里没有 K 理论的矛盾，因为非含幺代数的 $K_0$ 以单位化群的标量核定义，元素可由两个在无穷远具有相同非零投影值的单位化投影之差给出。$\beta_2$ 正是这种元素，而不是由消失于无穷远的单个非零投影给出的类。
 
 </div>
+
+## 第九十八章
+
+<div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
+
+**98.1 解。** 对标准列基 $e_1,\ldots,e_m$，任取 $x\in\mathcal A^m$ 有 $x=\sum_i e_i\langle e_i,x\rangle$。因此
+$$
+Bx=\sum_i(Be_i)\langle e_i,x\rangle,
+\qquad B=\sum_i\theta_{Be_i,e_i},
+$$
+实际为有限秩一和，所以模紧。反方向任取 $T\in\mathcal L(F,E)$，其伴随 $T^*$ 是从有限列模 $E$ 到 $F$ 的算子，已知模紧；再利用命题 98.1 的伴随性质，$T$ 也模紧。$m=0$ 时均为零映射，结论成立。
+
+</div>
+
+<div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
+
+**98.2 解。** 有限生成投射模的恒等算子模紧，故任意 $T$ 取参数逆零便满足 $0T-1_E$、$T0-1_F$ 模紧，因此 Fredholm。又 $T=T1_E$ 本身模紧，所以由定理 98.3，指数与零算子相同。对零算子选 $F$ 的有限 Parseval 框架 $(\eta_i)_{i=1}^m$，令 $B:\mathcal A^m\to F$ 为生成行，满足 $BB^*=1_F$。于是 $(0,B)$ 满射，核为 $E\oplus\ker B$。又 $B^*B$ 为投影，$\mathcal A^m\cong F\oplus\ker B$（由 $B$ 限制到 $B^*F$ 后酉同构），故
+$$
+\operatorname{ind}(T)=[E]+[\ker B]-[\mathcal A^m]=[E]-[F].
+$$
+若 $F=0$，取空增广，仍得到同式。
+
+</div>
+
+<div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
+
+**98.3 解。** 取 $S:F\to E$ 为 $(x,a)\mapsto x$，它正是 $T^*$，有 $ST=1_E$、$TS=\operatorname{diag}(1_E,0)$。所以 $TS-1_F$ 等于额外有限自由模投影的负值，模紧，故 Fredholm。以 $B:\mathcal A^m\to F$、$Ba=(0,a)$ 作增广，得到 $R=(T,B):(x,a)\mapsto(x,a)$，它本身是酉同构，所以核为零。因此 $\operatorname{ind}(T)=-[\mathcal A^m]$。其负号表示多出的有限目标坐标。
+
+</div>
+
+<div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
+
+**98.4 解。** 以 $V^*$ 作参数逆，有 $V^*V=1_E$，且 $VV^*-1_F$ 模紧，所以 Fredholm。令 $q=1_F-VV^*$，它是模紧投影，故 $qF$ 有限生成投射。选其有限 Parseval 框架 $(x_i)_{i=1}^m$，令 $B:\mathcal A^m\to qF\subset F$ 为对应生成行，有 $BB^*=q$。于是 $R=(V,B)$ 满射，因为 $RR^*=VV^*+q=1_F$。两个值域正交且 $V$ 单射，故 $\ker R\cong\ker B$（第一分量必须为零）。又 $\mathcal A^m\cong qF\oplus\ker B$，得到
+$$
+\operatorname{ind}(V)=[\ker B]-[\mathcal A^m]=-[qF].
+$$
+当 $q=0$ 时可选空增广，结果为零。
+
+</div>
+
+<div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
+
+**98.5 解。** 从 $0$ 到 $E$ 的唯一映射为零，所以参数逆检验为 $0-1_E\in\mathcal K(E)$ 以及零目标上的恒等算子（等于零）模紧。故 $0_E:E\to0$ Fredholm 当且仅当 $1_E$ 模紧，由命题 74.2 恰为 $E$ 有限生成投射。此时空增广已满射到零模，核为 $E$，所以 $\operatorname{ind}(0_E)=[E]$。若源、目标都是标准无限列模，则两个恒等算子都不模紧，零算子无参数逆，故不 Fredholm。这些结论针对不同源目标的模紧理想，并不冲突。
+
+</div>
+
+## 第九十九章
+
+<div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
+
+**99.1 解。** 记双边右移为 $U$。当 $k\ge0$ 时，坐标函数 $z^k$ 的表示为 $U^k$，压缩到非负坐标后为单边右移 $S^k$；当 $k=-m<0$ 时，压缩 $U^{-m}$ 后为 $(S^*)^m$。由第八十九章的指数公式，前者指数为 $-k$，后者为 $m=-k$。故对所有整数 $k$，奇模配对 $[z^k]\mapsto-k$，尤其绕数生成元 $[z]$ 的配对值为负一。
+
+</div>
+
+<div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
+
+**99.2 解。** $P$ 为模紧投影时，由命题 88.3，$P E$ 有限生成投射，有限份直和 $P_nE^n\cong(PE)^n$ 也有限生成投射。任意商酉代表 $u$ 的压缩是同一个有限投射模到自身的算子。因此由练习 98.2，其指数为
+$$
+[P_nE^n]-[P_nE^n]=0.
+$$
+所以每个稳定酉类的配对都为零。事实上此时交换子条件也自动满足，因模紧算子构成双边理想。
+
+</div>
+
+<div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
+
+**99.3 解。** 对 $p=0$，两侧压缩模都为零，压缩算子为零模上的唯一算子，指数为零。对 $p=1_\mathcal C$，因两表示含幺，压缩投影分别为 $1_{E_0}$ 和 $1_{E_1}$，压缩就是 $V:E_0\to E_1$ 本身，因此配对值为 $\operatorname{ind}_{\mathcal A}(V)$。原 $V$ 的 Fredholm 性由 $V^*$ 作为参数逆给出。这说明单位类的偶配对记录的是原准酉算子的跨模指数，而没有额外的压缩障碍。
+
+</div>
+
+<div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
+
+**99.4 解。** $V^*V-1=VV^*-1=0$，且 $V\rho(c)-\rho(c)V=0$，因此所有偶数据条件都成立。任取投影 $p$，两压缩投影相同，为 $P=\rho^{(n)}(p)$；压缩 $V_p$ 就是 $PE^n$ 的恒等算子。恒等为可逆算子，取空增广即可，其指数为零。于是每个投影类映到零，对投影形式差也为零，整个偶配对是零同态。
+
+</div>
+
+<div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
+
+**99.5 解。** 两个表示分别读取第一与第二中心分量，而 $V=0$，所以压缩后的零算子指数由源维数减去目标维数给出。投影 $(1,0)$ 的源维数为一、目标为零，配对为 $1$；$(0,1)$ 的配对为 $-1$。单位 $(1,1)$ 两侧维数均为一，故值为零。一般矩阵投影 $p=(p_0,p_1)$ 的配对值为 $\operatorname{rank}p_0-\operatorname{rank}p_1$，所以在 $K_0(\mathcal C)\cong\mathbb Z^2$ 的秩坐标 $(a,b)$ 中，整个指标同态为 $(a,b)\mapsto a-b$。例如 $(1,-1)$ 的值为二，不可仅由两个分量的秩和得到。
+
+</div>
+
+## 第一百章
+
+<div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
+
+**100.1 解。** 对 $F=2P-1$，商中相位投影为 $p=q(P)$。圆周坐标的表示为双边右移 $U$，相应商酉元 $w_u=pq(U)+1-p$ 的一个提升是
+$$
+T=PUP+1-P .
+$$
+在 $P E\oplus(1-P)E$ 的正交分解中，$T$ 为单边右移 $S$ 与恒等算子的直和。依第九十九章 Hardy 例子的移位指数和跨模指数直和公式，得 $\operatorname{ind}(T)=-1+0=-1$。所以定理 100.2 的配对恰是原 Hardy 投影压缩的整数 $-1$。
+
+</div>
+
+<div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
+
+**100.2 解。** $G=(F+F^*)/2$ 自伴，并且 $G-F=(F^*-F)/2$ 模紧。于是 $q(G)=q(F)$，所以 $q(G)^2=1$、$[q(G),q(\rho(c))]=0$，即 $G^2-1,[G,\rho(c)]$ 都模紧；自伴条件更是严格成立。因此 $G$ 满足全部有界相位条件。它与 $F$ 的商相位投影相同，故对任何矩阵酉元得出的 $w_u$ 完全一致，进而所有配对相同。这里并没有把 $G$ 升级成真正的自伴酉元。
+
+</div>
+
+<div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
+
+**100.3 解。** 原投影为 $p=(1+q(F))/2$，负相位给 $1-p$。略去矩阵大小下标，令 $W=\bar\rho^{(n)}(u)$，则两相位给
+$$
+w_u=pW+(1-p),\qquad w'_u=(1-p)W+p.
+$$
+由于 $p$ 与 $W$ 交换，$w_uw'_u=W$。稳定酉类的乘法公式及 $\partial_{\mathrm{ind}}$ 的加法性于是给
+$$
+\partial_{\mathrm{ind}}([w'_u])
+=-\partial_{\mathrm{ind}}([w_u])+\partial_{\mathrm{ind}}([W]).
+$$
+而 $W=q^{(n)}(\rho^{(n)}(u))$ 有实际酉提升，故 $\partial_{\mathrm{ind}}([W])=0$。因此负相位的配对恰好是原配对的负值。
+
+</div>
+
+<div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
+
+**100.4 解。** 令 $\widetilde V=V+K$。展开
+$$
+\widetilde V^*\widetilde V-1=(V^*V-1)+V^*K+K^*V+K^*K ,
+$$
+每一项模紧；$\widetilde V\widetilde V^*-1$ 同理。交织误差增加项为 $K\rho_0(c)-\rho_1(c)K$，也模紧。故仍为偶数据。对固定投影 $p$ 及压缩投影 $P,Q$，新旧跨模压缩之差为 $QK_nP$ 的限制，模紧。所以由第九十八章紧扰动不变性，两个压缩的指数相同，对所有投影类以及形式差的配对一致。
+
+</div>
+
+<div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
+
+**100.5 解。** 若 $q(F)=1$，则 $p=1$，所以 $w_u=\bar\rho^{(n)}(u)$；它有原算子代数中的酉提升 $\rho^{(n)}(u)$，故指数为零。若 $q(F)=-1$，则 $p=0$，所以 $w_u=1_n$，直接也给零指数。因此两种极端相位对应的配对同态都是零。原算子未必实际等于 $\pm1$；只要商相位有此形式，结论便成立。
+
+</div>
+
+## 第一百零一章
+
+<div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
+
+**101.1 解。** $E=pB$ 是非零有限投射模，投影 $p=(0,1)$。由命题 101.2，$E_\psi\cong\psi(p)D$。由于 $\psi(p)=0$，得到 $E_\psi=0$。也可直接看 $\langle x\otimes1,x\otimes1\rangle_D=\psi(\langle x,x\rangle_B)=0$ 对每个 $x$ 成立，所有纯张量均在零范数子模中。于是原模的非零恒等算子扩张为零算子，范数从一变为零，说明在 $\psi$ 非忠实时，扩张映射只保证收缩而不保证等距。
+
+</div>
+
+<div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
+
+**101.2 解。** 扩张秩一算子在纯张量上的作用为
+$$
+(\theta_{x,y})_\psi(z\otimes d)
+=x\langle y,z\rangle\otimes d
+=x\otimes\psi(\langle y,z\rangle)d.
+$$
+另一方面，$\langle y\otimes1,z\otimes d\rangle_D=\psi(\langle y,z\rangle)d$，所以右边等于 $\theta_{x\otimes1,y\otimes1}(z\otimes d)$。两边有界且纯张量线性张成稠密，故恒等式成立。若 $K$ 由有限秩一和 $K_n$ 范数逼近，那么 $(K_n)_\psi$ 是有限秩一和，扩张的收缩性给 $\|(K-K_n)_\psi\|\le\|K-K_n\|\to0$。所以 $K_\psi$ 模紧。
+
+</div>
+
+<div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
+
+**101.3 解。** 在有限块的标准列扩张识别下，$D_p$ 的逐块左乘变为逐块左乘 $\psi^{(n)}(p)$；右移 $S$ 则只涉及坐标索引，与基础代数无关，因而仍扩张为相同的右移。故
+$$
+(T_p)_\psi=S D_{\psi^{(n)}(p)}+(1-D_{\psi^{(n)}(p)})=T_{\psi^{(n)}(p)}.
+$$
+它的初始缺陷为零，最终缺陷是首块投影 $\psi^{(n)}(p)$，故由命题 89.4 指数为 $-[\psi^{(n)}(p)]$。这又恰等于 $\psi_*(-[p])$，与定理 101.3 一致。若 $\psi^{(n)}(p)=0$，扩张算子成为恒等，指数自然为零。
+
+</div>
+
+<div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
+
+**101.4 解。** $\alpha$ 把圆周坐标函数 $u$ 送到 $u^r$。拉回后用于压缩的酉表示就是原 Hardy 表示中的双边移位的 $r$ 次幂；其非负坐标压缩为 $S^r$。由练习 99.1，指标配对为 $-r$。也可直接利用命题 101.4 的逆变公式，
+$$
+\langle[u],\alpha^*\mathscr D\rangle
+=\langle[u^r],\mathscr D\rangle=-r.
+$$
+这一变化发生在被表示的代数端，不是对模的基础代数进行扩张。
+
+</div>
+
+<div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
+
+**101.5 解。** 对 $\rho(c)=\operatorname{diag}(\rho_0(c),\rho_1(c))$ 与所给 $F$，直接相乘得
+$$
+F^2-1=
+\begin{pmatrix}V^*V-1_{E_0}&0\\0&VV^*-1_{E_1}\end{pmatrix},
+$$
+并且
+$$
+[F,\rho(c)]=
+\begin{pmatrix}
+0&V^*\rho_1(c)-\rho_0(c)V^*\\
+V\rho_0(c)-\rho_1(c)V&0
+\end{pmatrix}.
+$$
+若这些算子模紧，则逐块压缩仍模紧，前者给出 $V^*V-1$、$VV^*-1$ 模紧，后者的左下块给 $V\rho_0(c)-\rho_1(c)V$ 模紧，正是偶数据定义。右上块条件也可由左下块在 $c^*$ 处取伴随推出（相差负号不影响模紧性）。反过来这些偶条件也保证两个块矩阵模紧，因为有限块嵌入保持各秩一算子及其范数闭包。
+
+</div>
+
+## 第一百零二章
+
+<div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
+
+**102.1 解。** 令 $A=(F+F^*)/2$、$K=A-F=(F^*-F)/2\in\mathcal K(E)$。取 $F_t=F+tK$，$0\le t\le1$，范数连续。则 $F_t-F_t^*$ 仍模紧；$F_t^2-1=(F^2-1)+t(FK+KF)+t^2K^2$ 模紧；$[F_t,\rho(c)]=[F,\rho(c)]+t[K,\rho(c)]$ 同样模紧。表示可固定不变，故这是从原 $F$ 到其自伴部分的允许同伦，并不要求途中实际自伴。
+
+</div>
+
+<div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
+
+**102.2 解。** 写 $a=\cos t,b=\sin t$，于是
+$$
+\begin{aligned}
+\begin{pmatrix}aF&b1\\b1&-aF\end{pmatrix}^2
+&=\begin{pmatrix}a^2F^2+b^21&abF-abF\\abF-abF&b^21+a^2F^2\end{pmatrix}\\
+&=1+a^2\operatorname{diag}(F^2-1,F^2-1).
+\end{aligned}
+$$
+相同表示的块对角矩阵与两个非对角单位块交换，所以
+$$
+[F_t,\rho(c)\oplus\rho(c)]
+=\begin{pmatrix}a[F,\rho(c)]&0\\0&-a[F,\rho(c)]\end{pmatrix}.
+$$
+再直接取伴随，$F_t-F_t^*$ 只有对角项 $a(F-F^*)$ 与其负值。这三类误差都是模紧，故整条旋转合法。
+
+</div>
+
+<div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
+
+**102.3 解。** 设 $a=\cos t,b=\sin t$，则 $T_t^*$ 从 $E_1\oplus E_0$ 映回 $E_0\oplus E_1$，矩阵为
+$$
+T_t^*=\begin{pmatrix}aV^*&b1_{E_0}\\-b1_{E_1}&aV\end{pmatrix}.
+$$
+乘回 $T_t$，两个对角块分别为 $a^2V^*V+b^21_{E_0}$ 和 $b^21_{E_1}+a^2VV^*$；第一行第二列为 $-abV^*+abV^*=0$，另一非对角块同理。终点 $T_{\pi/2}(x,y)=(-y,x)$，它把源表示 $(\rho_0(c)x,\rho_1(c)y)$ 送到 $(-\rho_1(c)y,\rho_0(c)x)$，这恰是目标表示作用于 $(-y,x)$。因此终点是精确交织的酉同构。
+
+</div>
+
+<div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
+
+**102.4 解。** 有限生成投射给 $1_E\in\mathcal K(E)$。取 $V_t=t1_E$，$0\le t\le1$，则
+$$
+V_t^*V_t-1_E=V_tV_t^*-1_E=(t^2-1)1_E
+$$
+模紧，且 $V_t\rho(c)-\rho(c)V_t=0$。这是允许的固定模同伦，起点为零算子，终点为精确交织的单位酉元，故退化。有限投射条件用于恒等算子模紧；在标准无限列模上，$t<1$ 时非零倍数的恒等并不模紧，该同伦就不满足准酉条件。
+
+</div>
+
+<div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
+
+**102.5 解。** $V^*V-1_{E_0}$ 模紧，所以 $V^*V$ 为 Fredholm 且是单位的模紧扰动。由指数稳定性，其指数为零。再用跨模乘法公式，
+$$
+0=\operatorname{ind}(V^*V)=\operatorname{ind}(V^*)+\operatorname{ind}(V),
+$$
+即所求变号。对偶配对压缩同样成立，因为交换后的压缩正是原压缩的伴随。因此偶型交换分次这一实际循环逆元在指标配对下也恰对应加法逆元。
+
+</div>
+
+## 第一百零三章
+
+<div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
+
+**103.1 解。** 复数代数的第零 K 群按有限矩阵秩分类为 $\mathbb Z$，第一 K 群为零（所有复酉矩阵都可连接到单位）。因此定理 103.2 与 103.4 给
+$$
+\mathfrak F_0(\mathbb C,\mathbb C)\cong\mathbb Z,\qquad
+\mathfrak F_1(\mathbb C,\mathbb C)=0.
+$$
+偶型生成代表可取 $(\mathbb C,0,0)$，其指数为 $[\mathbb C]-0=1$；交换两个模得到负生成元。奇型在所定义的循环等价下没有非零类。
+
+</div>
+
+<div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
+
+**103.2 解。** $F^*=F$ 且 $F^2=4P^2-4P+1=1$，标量乘法与它精确交换，所以为退化数据。对应商投影是 $(1+q(F))/2=q(P)$，这是原乘子代数的实际投影 $P$ 的像。由 $K_0(L)=0$，其投影类映入 $K_0(Q)$ 仍为零。若为了构造 $\chi$ 再加入退化标准分量，新增的单位投影类也由乘子代数提升而为零，因此结果一致。
+
+</div>
+
+<div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
+
+**103.3 解。** 原商投影为 $(1+q(F))/2$。给它补单位块，对应于相位补上一个商值为 $+1$ 的恒等算子，所以可以直接加入退化奇数据 $(H_B,1)$。给它补零块，则对应在相位中补 $-1$，可直接加入 $(H_B,-1)$，同样为退化。在标量表示下这两个算子都是实际自伴酉并精确交换表示，添加退化分量不改变循环类。这正是定理 103.4 中稳定投影等价可转化为循环等价的关键。
+
+</div>
+
+<div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
+
+**103.4 解。** 对有限投射源目标，零算子的指标由练习 98.2 为 $[P]-[Q]$；另一个同理为 $[P']-[Q']$。若循环同类，则指数映射良定义给两差相同。反过来若两差相同，由定理 103.2 指数映射为单射，两循环必同类。或者用该定理中的逆映射 $\kappa$，两循环分别为 $\kappa([P]-[Q])$ 和 $\kappa([P']-[Q'])$，因差相同类也相同。这里不要求投影幺半群本身具有消去律，等价只比较群完备化中的差。
+
+</div>
+
+<div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
+
+**103.5 解。** 圆周代数的两个 K 群均为整数群，第零 K 群用秩坐标，第一 K 群用绕数坐标。因此
+$$
+\mathfrak F_0(\mathbb C,C(\mathbb T))\cong\mathbb Z,\qquad
+\mathfrak F_1(\mathbb C,C(\mathbb T))\cong\mathbb Z.
+$$
+偶型的正生成元为 $(B,0,0)$。对奇型，取 $K_1(B)$ 的绕数一生成元，经推论 94.3 的余代数指数型边界同构的逆，得到 $K_0(Q)$ 的一个生成类。将它表示为两个有限矩阵投影类之差，分别选自伴提升 $h_p,h_q$，产生相位 $2h_p-1,2h_q-1$；在循环群中取第一类减去第二类（用负相位实现逆元），就是相应的奇型生成类。这里虽未写出具体提升的系数，但满射及同构已经证明了所述生成类的存在与非零性。
+
+</div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+**104.1 解。** $P=1,Q=1-P_1$ 时，$T_{P,Q}=Q:H_B\to(1-P_1)H_B$ 满射，核为首坐标 $P_1H_B\cong B$。故 $\mathrm{ec}(P,Q)=[1_B]$。交换后 $T_{Q,P}$ 为包含 $(1-P_1)H_B\to H_B$，是等距模 Fredholm 算子，最终缺陷 $P_1$，由练习 98.4 得指数 $-[1_B]$。也可直接应用相对指数反对称性得到后者。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+**104.2 解。** 由于投影嵌套，$Q-R=Q(P-R)Q$、$P-Q=(1-Q)(P-R)(1-Q)$，故两差为模紧投影。它们正交且和为 $P-R$，所以实际像模正交直和分解为
+$$
+(P-R)E=(P-Q)E\oplus(Q-R)E .
+$$
+由命题 104.2 的嵌套投影公式，左侧的类是 $\mathrm{ec}(P,R)$，右侧两个分量的类分别为 $\mathrm{ec}(P,Q)$ 与 $\mathrm{ec}(Q,R)$。投射模的直接和对应投影类加法，故得到所求等式。这里不需要对无限的 $PE$ 或 $RE$ 本身指定有限类。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+**104.3 解。** $P,Q$ 的矩阵分别为 $\operatorname{diag}(1,0)$ 与 $\operatorname{diag}(0,1)$，所以 $QP=0$。压缩算子从一维源 $PE$ 到一维目标 $QE$，为零映射。二者均是有限投射，故指数为 $1-1=0$。但 $P\ne Q$，且 $\|P-Q\|=\|\operatorname{diag}(1,-1)\|=1$，并不小于一。由此相对指数零并不能推出投影相同或小范数距离。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+**104.4 解。** 若 $P=Q$，由 $Q(1-Q)=0$，
+$$
+\begin{pmatrix}Q&1-Q\\1-Q&Q\end{pmatrix}
+\begin{pmatrix}Q&0\\0&1-Q\end{pmatrix}
+\begin{pmatrix}Q&1-Q\\1-Q&Q\end{pmatrix}
+=\begin{pmatrix}Q+(1-Q)&0\\0&0\end{pmatrix}
+=r_0.
+$$
+所以 $e=r_0$，其差类严格为零。压缩 $QP=PP=P$ 在 $PH$ 上为单位，亦具有零指数，二者相符。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+**104.5 解。** 因 $\langle e_1p,e_1p\rangle=p$ 且 $p^2=p^*=p$，秩一算子 $\theta_{e_1p,e_1p}$ 是正交投影。它的像为首坐标的 $pB$，故 $Q$ 也是投影且 $Q\le P$，$P-Q$ 模紧。由命题 104.2，
+$$
+\mathrm{ec}(P,Q)=[pB]=[p]=(1,0)
+$$
+在 $K_0(B)\cong\mathbb Z^2$ 的两个分量秩坐标中成立。被删除的只是第一中心分量上的一个自由秩一坐标，而非两个中心分量各一个。
+
+</div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+**105.1 解。** 两映射都是含幺星同态，因为 $P$ 与 $1-P$ 是互补正交投影；差 $\rho_0(a,b)-\rho_1(a,b)=(a-b)P$ 模紧，故为拟同态。第一中心投影 $(1,0)$ 的两像为 $P,0$，由命题 104.2 得 $d_0([(1,0)])=[PH]$。第二中心投影 $(0,1)$ 的两像为 $1-P,1$，由同一命题及反对称性得到 $d_0([(0,1)])=-[PH]$。总单位的两像均为 $1$，故 $d_0([(1,1)])=0$。这也与两个中心类相加得到总单位相符。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+**105.2 解。** $U$ 是酉元且 $U-1_H$ 仅在首坐标有乘以 $z-1$ 的项，模紧。所以 $q(U)=1_Q$，其中 $q$ 为模紧商映射。连续函数演算与星同态相容，故对任意 $f\in C(\mathbb T)$，
+$$
+q(\rho_0(f))=f(1)1_Q=q(\rho_1(f)).
+$$
+两表示之差遂模紧。对坐标酉元 $z$，有 $w_z=\rho_0(z)\rho_1(z)^*=U$，它在紧单位化的第一有限角中对应 $(z,1)$。按定理 93.3 的同构，其 $K_1(K)$ 类对应于 $K_1(B)$ 中圆周坐标 $[z]$，即绕数一的生成类。因此 $d_1([z])=[z]$（在此以各自 K1 的绕数坐标识别），为非零。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+**105.3 解。** 对同一矩阵酉代表 $u$，令 $U_i=\rho_i^{(n)}(u)$。因
+$$
+(U_0U_1^*)(U_1U_0^*)=1_n,
+$$
+所以在紧单位化的稳定酉类中两因子互逆，$d_1^{01}([u])+d_1^{10}([u])=0$。对投影 $p$，设两像为 $P_0,P_1$，相对加法给
+$$
+\mathrm{ec}(P_0,P_1)+\mathrm{ec}(P_1,P_0)
+=\mathrm{ec}(P_0,P_0)=0.
+$$
+因此在第零 K 群的每个投影类上和为零，对其形式差也为零。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+**105.4 解。** 令 $C_t$ 为命题 76.1 的标量块旋转，取
+$$
+R_t=\operatorname{diag}(W,1_n)C_t\operatorname{diag}(W^*,1_n)C_t^*.
+$$
+这给乘子矩阵代数中的范数连续酉路径，从 $1_{2n}$ 到 $\operatorname{diag}(W,W^*)$。共轭后的路径满足
+$$
+R_t\operatorname{diag}(v,1_n)R_t^*-1_{2n}
+=R_t\operatorname{diag}(v-1_n,0)R_t^*\in M_{2n}(K),
+$$
+因为 $v-1_n$ 模紧且模紧算子构成双边理想。因此每个共轭酉元均为 $M_{2n}(K^+)$ 中标量部分为单位的酉元。该路径的两端是 $\operatorname{diag}(v,1)$、$\operatorname{diag}(WvW^*,1)$，故它证明了在紧理想 K1 上的相等，而非仅在乘子代数的 K1 中相等。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+**105.5 解。** 原来 $PH$ 的有限投射类为 $(0,1)$，所以练习 105.1 给 $d_0([(1,0)])=(0,1)$、$d_0([(0,1)])=(0,-1)$。第一分量评价 $\psi$ 在 K0 上将 $(a,b)$ 送到整数 $a$，两类因此均变为零。由命题 105.5，这正是两扩张表示的 $d_0$ 值。也可直接看原投影 $P$ 的有限角是 $(0,1)$，基础扩张后变成零投影，于是两份扩张表示都只读取参数的第二个复数分量，两份像完全相同，任何相对投影指数均为零。
+
+</div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+**106.1 解。** 由实轴换元的差商论证，$\delta a_\varphi=-a_{\varphi'}$。由于 $\varphi'\in C_c^\infty$，可以将同样计算用于 $a_{\varphi'}$。递归得到 $\delta^k a_\varphi=(-1)^k a_{\varphi^{(k)}}=(-1)^k\int\varphi^{(k)}(s)\alpha_s(a)\,ds$，在每一步所得函数仍是紧支撑光滑函数，故相应定义域条件确实满足。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+**106.2 解。** 写 $R_\lambda=R_\lambda^+$。对 $a\in A$，$R_\mu a$ 在定义域内，且 $(\lambda-\delta)R_\mu a=a+(\lambda-\mu)R_\mu a$。左乘 $R_\lambda$ 用双侧逆得 $R_\mu a=R_\lambda a+(\lambda-\mu)R_\lambda R_\mu a$。移项即 $R_\lambda-R_\mu=(\mu-\lambda)R_\lambda R_\mu$。交换 $\lambda,\mu$ 再乘负号得到同一左端等于 $(\mu-\lambda)R_\mu R_\lambda$；$\lambda\ne\mu$ 时除系数即可，参数相同当然交换。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+**106.3 解。** $HE_{13}=-2E_{13}$、$E_{13}H=4E_{13}$，所以 $\delta E_{13}=-6iE_{13}$，$\alpha_t(E_{13})=e^{-6it}E_{13}$。积分 $\int_0^\infty e^{-(3+6i)t}\,dt=(3+6i)^{-1}$，故 $R_3^+(E_{13})=E_{13}/(3+6i)$。中心化矩阵 $H-I$ 的范数为三，给出 $\|\delta\|\le6$，而 $E_{13}$ 为范数一并达到六，故相等。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+**106.4 解。** 由于 $||\sin(\theta+t)|-|\sin\theta||\le|\sin(\theta+t)-\sin\theta|\le |t|$，轨道范数连续。但在 $\theta=0$，右差商趋于一，左差商趋于负一，因此生成元所要求的两侧范数极限不可能存在。取平滑卷积 $f_n\to f$ 虽可一致逼近，但如果 $\delta f_n$ 也一致收敛，生成元闭性就会给出 $f\in\mathcal D(\delta)$，矛盾。闭性只约束元素和变化率都收敛的情形。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+**106.5 解。** 定理 106.4 给出 $\lambda R_\lambda^+a\in\mathcal D(\delta)$。令 $s=\lambda t$，
+
+$$
+\|\lambda R_\lambda^+a-a\|\le\int_0^\infty e^{-s}\|\alpha_{s/\lambda}(a)-a\|\,ds\to0,
+$$
+
+由点范数连续性和支配函数 $2\|a\|e^{-s}$ 得极限。若某个 $\lambda R_\lambda^+a=a$，则 $a$ 已在定义域内，且 $(\lambda-\delta)a=\lambda a$，故 $\delta a=0$；积分公式推出固定。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+**107.1 解。** $\alpha_z(E_{12})=e^{-2iz}E_{12}$，$\alpha_z(E_{21})=e^{2iz}E_{21}$，于是 $\alpha_{iy}(E_{12})=e^{2y}E_{12}$，$\alpha_{iy}(E_{21})=e^{-2y}E_{21}$。$\alpha_{iy}(E_{12}^*)=e^{-2y}E_{21}=\alpha_{-iy}(E_{12})^*$。原矩阵单位范数均为一；$y\ne0$ 时其中一个延拓范数大于一，另一个小于一，因此不等距，也不保持星。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+**107.2 解。** 双重积分的范数由 $\|a\|g_\eta(t)g_\varepsilon(s)$ 支配，积分有限；因此可先在有限矩形内用一致逼近及 Riemann 积分换序，再控制矩形外的尾部。流性质使被积观测量成为 $\alpha_{s+t}(a)$。卷积核为
+
+$$
+(g_\eta*g_\varepsilon)(r)=\frac1{\pi\eta\varepsilon}\int_{\mathbb R}
+e^{-s^2/\varepsilon^2-(r-s)^2/\eta^2}\,ds
+=\frac{e^{-r^2/(\varepsilon^2+\eta^2)}}{\sqrt{\pi(\varepsilon^2+\eta^2)}}.
+$$
+
+后式由配平方并用高斯积分得到。因此合成等于参数为 $\sqrt{\varepsilon^2+\eta^2}$ 的滤波。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+**107.3 解。** $\alpha_t(f_1)=e^{it}f_1$。令 $G(n)=\int_{\mathbb R}g_\varepsilon(s)e^{ins}\,ds$，由 $sg_\varepsilon(s)=-\varepsilon^2 g_\varepsilon'(s)/2$ 及分部积分，$G'(n)=-\varepsilon^2nG(n)/2$、$G(0)=1$，故 $G(n)=e^{-\varepsilon^2 n^2/4}$。取 $n=1$，得到 $(f_1)_\varepsilon=e^{-\varepsilon^2/4}f_1$，其生成元为 $ie^{-\varepsilon^2/4}f_1$ 并非零。该元素整解析且随 $\varepsilon\downarrow0$ 图范数收敛到 $f_1$，但从未成为固定点。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+**107.4 解。** $\rho$、$H$ 均为对角矩阵，故对易且态不变。$\rho$ 的三个特征值严格正，因此可用完整的 Hilbert–Schmidt 空间实现。若 $(h_1,h_2,h_3)=(0,1,3)$，则 $L(E_{ij})=(h_i-h_j)E_{ij}$，九个矩阵单位构成正交归一基。谱集合为 $\{-3,-2,-1,0,1,2,3\}$，零具有三个对角本征向量，其他六个本征值各一次。$\Omega=\operatorname{diag}(1,\sqrt2,\sqrt3)/\sqrt6$ 为对角矩阵，所以 $L\Omega=0$。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+**107.5 解。** 取 $\eta=(1,-1)^T/\sqrt2$，令 $a=\eta\eta^*$ 为秩一投影，则 $a\xi=0$，所以 $\|\pi(a)\Omega\|^2=\omega(a^*a)=0$。而 $e^{i\pi H}=\operatorname{diag}(1,-1)$ 恰好交换 $\xi,\eta$，故 $\alpha_\pi(a)=\xi\xi^*$，其态值和平方范数均为一。因此零向量会被公式送到非零向量，不能定义线性实现者。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+**108.1 解。** $a$ 整解析且 $\alpha_{i\beta}(a)=e^{-\beta\lambda}a$。在 KMS 恒等式中取 $b=1$ 得 $(1-e^{-\beta\lambda})\omega(a)=0$，由于 $\beta\lambda$ 为非零实数，系数不零。零逆温时可取圆周平移，$a(e^{i\theta})=e^{i\theta}$ 是度一元；在 $1$ 处的点值态为迹所以为零逆温 KMS 态，却有 $\omega(a)=1$。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+**108.2 解。** $e^{-\beta H}=\operatorname{diag}(1,1/4)$，归一密度为 $\operatorname{diag}(4/5,1/5)$。$\alpha_z(E_{21})=e^{2iz}E_{21}$，所以 $a\alpha_z(b)=e^{2iz}E_{11}$，$F(z)=(4/5)e^{2iz}$。下边界即此实时间值；上边界 $F(t+i\beta)=(1/5)e^{2it}$，因 $\alpha_t(b)a=e^{2it}E_{22}$，恰等于交换次序后的期望。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+**108.3 解。** 三角多项式构成范数稠密且平移不变的解析星代数。对 $u^m=e^{im\theta}$，其中 $m$ 为整数，取 $m\ne0$ 得 $\omega(u^m)=0$ 由练习 108.1；且 $\omega(1)=1$。Haar 积分恰满足这些值，故由稠密性它是唯一候选。对 $u^m,u^n$，若 $m+n\ne0$ 两边都零；若 $m+n=0$，KMS 右端可能出现系数 $e^{-\beta m}$，所以 Haar 积分在 $m=-n\ne0$ 时左端为一、右端为 $e^{-\beta m}\ne1$。因此实际没有满足 KMS 的态。结论为 $\beta\ne0$ 无 KMS 态，Haar 只是唯一不变态。三角多项式的检验证出失败，而无需调用推广命题；若通过才可用命题 108.3 推广。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+**108.4 解。** 第一块归一 Gibbs 密度为 $\operatorname{diag}(3/4,1/4)$，第二块只有一个态。故全部 KMS 态为
+
+$$
+\omega_p(a,z)=p(3a_{11}+a_{22})/4+(1-p)z,\qquad 0\le p\le1.
+$$
+
+两块各自的态均忠实，直和态忠实当且仅当两块权均严格正，即 $0<p<1$；端点分别杀掉一个整个矩阵块。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+**108.5 解。** 密度为 $\operatorname{diag}(1,1,e^{-2\beta},e^{-5\beta})/(2+e^{-2\beta}+e^{-5\beta})$。正无穷极限为 $\operatorname{diag}(1/2,1/2,0,0)$，负无穷时除分子分母以 $e^{-5\beta}$ 得 $\operatorname{diag}(0,0,0,1)$。任何固定有限实逆温的 Gibbs 密度严格正，矩阵因子中又唯一，故这两个极限都不是固定有限温度的 KMS 态。若 $H$ 为标量，所有温度的 Gibbs 态相同，才不存在这种由极端温度导致的失秩。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+**109.1 解。** 流恒等，任意 $\beta$ 的 KMS 公式均退化为迹条件，给定态满足。$\omega((a,b)^*(a,b))=\operatorname{Tr}(a^*a)/2$，其零点恰当 $a=0$。因此 $N_\omega=0\oplus M_3(\mathbb C)$，GNS 忠实商为 $M_2(\mathbb C)$ 并带归一迹。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+**109.2 解。** $\rho=\operatorname{diag}(2/3,1/3)$，且 $\Lambda(a)$ 对应 $X=a\rho^{1/2}$。右乘 $b$ 的像是 $ab\rho^{1/2}=X\rho^{-1/2}b\rho^{1/2}$。对 $b=E_{21}$，$\rho^{-1/2}b\rho^{1/2}=\sqrt2 E_{21}$，故 $R_b(X)=\sqrt2 XE_{21}$。HS 范数中右乘 $E_{21}$ 的算子范数为一（例如 $E_{12}E_{21}=E_{11}$ 达到），所以 $\|R_b\|=\sqrt2$。另一方面，$\alpha_{-i\beta/2}(E_{21})=e^{\beta/2}E_{21}=\sqrt2 E_{21}$，正好达到定理的界。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+**109.3 解。** $L(X)=HX-XH$，故对 $(E_{11},E_{12},E_{21},E_{22})$ 的相应本征值为 $(0,-1,1,0)$；$\Delta=e^{-\beta L}$ 的相应本征值为 $(1,2,1/2,1)$。$J$ 作用将 $X=a\rho^{1/2}$ 送到 $\alpha_{i\beta/2}(a^*)\rho^{1/2}=e^{-\beta H/2}a^*e^{\beta H/2}\rho^{1/2}$。因为 $\rho^{1/2}=Z^{-1/2}e^{-\beta H/2}$，该式等于 $\rho^{1/2}a^*=X^*$，所以 $J$ 是 HS 空间上的共轭转置。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+**109.4 解。** $T e_n=e^{-\beta n/2}e_n$，所以定义域为 $\{\xi=(\xi_n)\in\ell^2:\sum_{n\in\mathbb Z}e^{-\beta n}|\xi_n|^2<\infty\}$。当 $n\to-\infty$，本征值无界，故并非整个空间。$G_\varepsilon$ 的系数为 $e^{-\varepsilon^2n^2/4}\le1$，而 $TG_\varepsilon$ 的系数为
+
+$$
+e^{-\beta n/2-\varepsilon^2n^2/4}
+=e^{\beta^2/(4\varepsilon^2)}e^{-\varepsilon^2(n+\beta/\varepsilon^2)^2/4},
+$$
+
+一致不超过 $e^{\beta^2/(4\varepsilon^2)}$，所以也有界。这个结论只用谱计算，不表示任意 $L$ 都能作为热平衡的 GNS 生成元。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+**109.5 解。** 对稠密向量 $\Lambda(a)$，$R_bR_c\Lambda(a)=R_b\Lambda(ac)=\Lambda(acb)=R_{cb}\Lambda(a)$。再用定理 109.3，记 $d=\alpha_{-i\beta/2}(b)$，则 $R_b^*=J\pi(d)J$。取 $c=\alpha_{i\beta}(b^*)$，注意星运算使复参数共轭，于是 $\alpha_{-i\beta/2}(c)^*=\alpha_{i\beta/2}(c^*)=\alpha_{-i\beta/2}(b)=d$，故 $R_b^*=R_{\alpha_{i\beta}(b^*)}$。乘法次序反转且伴随经虚时间扭转，所以它不是原代数的普通星表示。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+**110.1 解。** 在第二变量线性的内积约定下，对任意 $\xi,\eta$，
+$$
+\langle\eta,x_k\xi\rangle=\int k(s)\langle\eta,\gamma_s(x)\xi\rangle\,ds
+=\left\langle\int \bar k(s)\gamma_s(x^*)\eta\,ds,\xi\right\rangle.
+$$
+故 $(x_k)^*=(x^*)_{\bar k}$。若 $k\ge0$ 且积分为一，单位始终固定；对任意矩阵级 $[x_{ij}]\ge0$ 和向量组 $(\xi_i)$，$\sum_{ij}\langle\xi_i,\gamma_s(x_{ij})\xi_j\rangle\ge0$，乘非负权再积分仍非负，故完全正。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+**110.2 解。** 若 $C=0$ 则全为零。否则给 $\eta>0$，紧集 $K$ 由有限个半径 $\eta/(2C)$ 球覆盖，选球中心 $\xi_1,\ldots,\xi_m$。对各中心强收敛，可取一个共同的网指标，使往后每个 $\|T_j\xi_i\|<\eta/2$。任取 $\xi\in K$，选适当中心，便有 $\|T_j\xi\|\le\|T_j\xi_i\|+C\|\xi-\xi_i\|<\eta$。缺乏一致有界性时，固定有限覆盖不能统一控制球内误差。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+**110.3 解。** $e^{-\beta H}=\operatorname{diag}(1,1,1/2)$，归一密度 $\rho=\operatorname{diag}(2/5,2/5,1/5)$。由定理 110.4，中心化子为 $\{x:[x,H]=0\}=M_2(\mathbb C)\oplus\mathbb C$（前两坐标构成完整矩阵块，与第三坐标的交叉元为零）。两块的态总权为 $4/5$ 与 $1/5$，第一块上的态是 $(2/5)\operatorname{Tr}$。$E_{12},E_{21}$ 均属该代数，但其乘积为 $E_{11}$ 和 $E_{22}$，不相等。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+**110.4 解。** 密度 $\rho=\operatorname{diag}(3/4,1/4)$。取 $a=E_{12},b=E_{21}$，则 $\phi(ab)=3/4$、$\phi(ba)=1/4$。中心化子为对角矩阵代数（两个能级不同），其中乘法本来交换，因此态限制必为迹。它是加权的对角迹，两个权无须相等。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+**110.5 解。** Haar 积分对非零非负连续函数严格为正（由该函数在某邻域正并且 Haar 测度赋予非空开集正测度），故忠实。平移不改变 Haar 积分，且交换代数的任何态为迹，所以在零逆温满足 KMS。它的中心化子是全 $C(\mathbb T)$；平移固定函数只是常数。定理 110.4 如果要求 $F(z+i\beta)=F(z)$，在 $\beta=0$ 时只得到恒等的零周期，不能从虚方向的单个紧区间覆盖全平面，Liouville 论证失效。同样的反例在其 GNS 弱闭包 $L^\infty(\mathbb T)$ 中成立，固定函数几乎处处为常数（可从各非零 Fourier 系数为零得到）。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+**111.1 解。** 负时间平均的谱乘子对 $\lambda\ne0$ 为 $(1-e^{-iT\lambda})/(iT\lambda)=\overline{m_T(\lambda)}$，零处为一。其模不超过一且在非零频率处趋零，故同样向量范数趋向 $P_0\xi$。在 $\Omega$ 上，平均算子趋 $P_0x\Omega$；在 $M'\Omega$ 上及再由一致范数界推广到所有向量，得到强及伴随强收敛。两种极限在 $\Omega$ 上相同且都在 $M$ 中，由分离性它们相等，即仍为 $E(x)$。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+**111.2 解。** 谱投影分别为 $P_0=E_{11}+E_{33}$ 和 $P_3=E_{22}$，此处 $P_0$ 是 $H$ 的零能级投影而不是 Hilbert 空间平均投影。$E(x)$ 保留 $x_{11},x_{13},x_{31},x_{33},x_{22}$，其他元素置零。固定代数是坐标 $\{1,3\}$ 上的 $M_2(\mathbb C)$ 和坐标 $\{2\}$ 上的 $\mathbb C$。密度 $\rho=Z^{-1}\operatorname{diag}(1,e^{-3\beta},1)$ 与两个投影对易，$\sum_\lambda P_\lambda\rho P_\lambda=\rho$，故 $\operatorname{Tr}(\rho E(x))=\operatorname{Tr}(\rho x)$。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+**111.3 解。** 令 $F(x)=T_0^{-1}\int_0^{T_0}\gamma_t(x)\,dt$。由于周期性，实轴上平移一个完整周期积分不变，故 $\gamma_s(F(x))=F(x)$。写 $T=nT_0+r$，$0\le r<T_0$。于是
+$$
+E_T(x)-F(x)=-\frac rT F(x)+\frac1T\int_0^r\gamma_t(x)\,dt.
+$$
+范数不超过 $2r\|x\|/T<2T_0\|x\|/T$，所以 $E_T(x)$ 甚至范数收敛到 $F(x)$。而已知强星极限为 $E(x)$，由唯一性两者相等。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+**111.4 解。** $E(x)\Omega=P_0 x\Omega$，因此 $\|E(x)\|_{\phi,2}=\|P_0x\Omega\|\le\|x\Omega\|=\|x\|_{\phi,2}$。同时 $(x-E(x))\Omega=(1-P_0)x\Omega$。因正交投影的两部分互相正交，
+$$
+\|x\|_{\phi,2}^2=\|E(x)\|_{\phi,2}^2+\|x-E(x)\|_{\phi,2}^2.
+$$
+这是保态期望的正交性，并不声称其为算子范数下的最小距离投影。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+**111.5 解。** 第 $n$ 块平均为 $m_T(-1/n)E_{12}$，对每个固定 $n$ 趋零且模不超过一。对向量 $\xi=(\xi_n)\in\mathcal K$，$\|E_T(x)\xi\|^2=\sum_n |m_T(-1/n)|^2\|E_{12}\xi_n\|^2\to0$，用可求和的 $\|\xi_n\|^2$ 支配。固定有限 $T$ 后让 $n\to\infty$，$m_T(-1/n)\to1$，故算子范数为一。若只剩前 $N_0$ 块，$|m_T(-1/n)|\le\min(1,2n/T)$，所以范数不超过 $\min(1,2N_0/T)$，给出 $O(T^{-1})$ 的收敛速率。无限块中此界无法统一趋零。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+**112.1 解。** 令 $X_j=E_{j1}\in M_3$，$X=\sum_{j=1}^3 X_j\otimes E_{1j}$。行范数平方为 $\|\sum_jX_jX_j^*\|=\|I_3\|=1$。其像的列范数平方为 $\|\sum_jX_j^*X_j\|=\|3E_{11}\|=3$。因此比例 $\sqrt3$，在标量层 $X_j$ 均为复标量，$\sum X_jX_j^*=\sum X_j^*X_j=\sum|X_j|^2$，故没有差异。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+**112.2 解。** 若 $\eta\in\ker Q$，取向量 $(s\xi,\eta)$，其中 $s\in\mathbb C$。正性意味着 $|s|^2\langle\xi,P\xi\rangle+2\operatorname{Re}(\bar s\langle\xi,X\eta\rangle)\ge0$ 对所有 $s$ 成立。若 $\langle\xi,X\eta\rangle\ne0$，可让 $s$ 沿使线性项为负的方向且模足够小，线性负项压倒二次项，矛盾。因此对任意 $\xi$ 都有内积为零，$X\eta=0$。交换两块并以 $X^*$ 代替 $X$，证 $X^*|_{\ker P}=0$。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+**112.3 解。** 对 $X=[x_{ij}]\in M_n(E)$，任取 $\mathbb C^n$ 的单位列向量 $\xi,\eta$，有
+$$
+|\xi^* f^{(n)}(X)\eta|=|f(\xi^*X\eta)|\le\|f\|\|\xi^*X\eta\|\le\|f\|\|X\|.
+$$
+最后一步是标量矩阵夹乘范数关系；$\xi^*X\eta$ 属于 $E$ 的线性组合。取两个单位列的上确界得 $\|f^{(n)}(X)\|\le\|f\|\|X\|$，于是 $\|f\|_{\rm cb}\le\|f\|$，而一级已经给反向不等式。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+**112.4 解。** 令 $s=\begin{pmatrix}0&E_{12}\\0&0\end{pmatrix}$，则 $s,s^*\in\mathcal S(E)$，但 $ss^*=\operatorname{diag}(E_{11},0)$，第一对角块不是 $I_2$ 的标量倍数，故 $ss^*\notin\mathcal S(E)$。$|z|\le1$ 当且仅当 $u$ 普通收缩（$E_{12}$ 范数一）；由练习 112.3 对标量泛函而言也等价于完全收缩。定理 112.4 即给 $\Psi_u$ 的完全正性刻画。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+**112.5 解。** 单级的 $u$ 等距，给任意 $\mathcal S(R_d)$ 的正块使用定理 112.4 反向证明的 $n=1$ 情形，得 $\Psi_u$ 在单级保正。令 $X=\sum_{j=1}^d E_{j1}\otimes E_{1j}\in M_d(R_d)$，由命题 112.2 $\|X\|=1$，而 $\|u^{(d)}(X)\|=\sqrt d>1$。因此重排后的 $M_d(\mathcal S(R_d))$ 元素 $\begin{pmatrix}I&X\\X^*&I\end{pmatrix}$ 是正元，逐块映射后因右上块范数超过一而不正。故 $\Psi_u$ 不是完全正。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+**113.1 解。** 取 $K$ 为有限个原 Hilbert 空间副本的直和，$\sigma(a)=\operatorname{diag}(a,\ldots,a)$，$V\xi=(A_i^*\xi)_i$、$W\xi=(B_i\xi)_i$。则 $V^*\sigma(a)W=\sum_i A_i a B_i$，且 $V^*V=\sum_i A_i A_i^*$、$W^*W=\sum_i B_i^*B_i$。由表示夹乘上界，
+$$
+\|u\|_{\rm cb}\le\|V\|\|W\|=\|\sum_i A_i A_i^*\|^{1/2}\|\sum_i B_i^*B_i\|^{1/2}.
+$$
+不要求任一 $B_i$ 等于 $A_i^*$。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+**113.2 解。** 取 $\sigma$ 为 $M_2$ 的标准表示，$V:\mathbb C\to\mathbb C^2$ 为 $V(1)=e_1$、$W(1)=e_2$，则 $\widetilde u(a)=\langle e_1,ae_2\rangle=a_{12}$。它延拓给定的 $u$，且表示夹乘范数上界为一，$E_{12}$ 取到一。令正元 $p=\frac12\begin{pmatrix}1&i\\-i&1\end{pmatrix}$（为秩一投影），则 $\widetilde u(p)=i/2$ 不是非负实数，故该延拓不是正映射。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+**113.3 解。** 取投影 $P=(I+D)/2=E_{11}$、$Q=(I-D)/2=E_{22}$。直接展开有 $PaP-QaQ=(Da+aD)/2=u(a)$，令 $u_+(a)=PaP$、$u_-(a)=QaQ$，两者完全正。其和是含幺对角压缩，范数为一。也可由 $\|u^{(n)}(X)\|\le(\|D\|\|X\|+\|X\|\|D\|)/2=\|X\|$ 给完全有界范数上界，取 $a=E_{11}$ 达到一，故 $\|u\|_{\rm cb}=1=\|u_++u_-\|$。$u(E_{22})=-E_{22}$，说明它并非正映射。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+**113.4 解。** 可取 $\widetilde u_1(a,b,c)=(a,a,c)$、$\widetilde u_2(a,b,c)=(b,b,c)$。它们都是含幺星同态（逐坐标运算），故完全正且完全收缩，值域皆为 $E$，在 $(a,a,c)$ 上均为恒等。但对 $(1,0,0)$，前者取 $(1,1,0)$，后者取 $(0,0,0)$，所以延拓不唯一。本例并没有给出对一般非交换值域的延拓定理。
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+**113.5 解。** 在基 $(e_1\otimes e_1,e_1\otimes e_2,e_2\otimes e_1,e_2\otimes e_2)$ 上，
+$$
+F=\begin{pmatrix}1&0&0&0\\0&0&1&0\\0&1&0&0\\0&0&0&1\end{pmatrix}.
+$$
+取单位向量 $(e_1\otimes e_2-e_2\otimes e_1)/\sqrt2$，则 $F$ 将其送到负自身，所以 $F$ 不正。设 $\zeta=e_1\otimes e_1+e_2\otimes e_2$，正元 $|\zeta\rangle\langle\zeta|=\sum_{i,j}E_{ij}\otimes E_{ij}$ 经 $\tau^{(2)}$ 恰为 $F$，故不保正。而 $F$ 范数为一、$\tau^{(2)}(F)$ 的范数为二，故 $\|\tau^{(2)}\|\ge2$；命题 113.4 给上界二，所以等号。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+**114.1 解。** 完全正使 $m$ 为正，可写 $m_{ij}=\langle v_i,v_j\rangle$。$m_{ii}=\|v_i\|^2=0$ 推出 $v_i=0$，所以所有 $m_{ij}$ 和 $m_{ji}$ 均为零。一般符号无此约束：例如 $m=E_{12}$ 对角全零，但非对角 $(1,2)$ 元为一；其乘子保留一个非对角坐标，且不保正。
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+**114.2 解。** 两个特征值为 $1\pm|z|$，因此正性恰当 $|z|\le1$，而对角为一。可在 $\mathbb C^2$ 中取 $v_1=(1,0)^T$、$v_2=(z,\sqrt{1-|z|^2})^T$，则 $\langle v_1,v_2\rangle=z$，两向量范数均为一，Gram 矩阵就是 $m$。由定理 114.1 得结论。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+**114.3 解。** 令 $D_p=\operatorname{diag}(p_i)$、$D_q=\operatorname{diag}(q_j)$，则 $S_m(a)=D_p^*aD_q$，范数不超过 $\max_i|p_i|\max_j|q_j|$，而取使乘积最大的一对矩阵单位 $E_{ij}$ 达到上界。取 $d=2$、$p=(1,1)$、$q=(1,-1)$，则范数一，映射 $a\mapsto a\operatorname{diag}(1,-1)$ 把正单位送到含负特征值的算子，故不保正。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+**114.4 解。** 该符号是 $d=2$ 的 Fourier 矩阵，故命题 114.4 给范数 $\sqrt2$。具体取输入 $a=m/\sqrt2$，因 $mm^*=2I$，其范数为一，而 $S_m(a)=\mathbf1\mathbf1^*/\sqrt2$ 范数为 $\sqrt2$。符号 $m$ 的第二对角元为负，故不正，乘子也不保正（例如 $S_m(E_{22})=-E_{22}$）。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+**114.5 解。** 取 $\widetilde\xi_i=\xi_i\otimes u_i$、$\widetilde\eta_j=\eta_j\otimes v_j$，由 Hilbert 张量积内积，
+$$
+\langle\widetilde\xi_i,\widetilde\eta_j\rangle=\langle\xi_i,\eta_j\rangle\langle u_i,v_j\rangle=m_{ij}n_{ij}.
+$$
+各范数为相应分量范数乘积，故两族上界乘积不超过两个原因子的上界乘积。分别选择定理 114.3 的最优因子，得到 $\|S_{m\circ n}\|\le\|S_m\|\|S_n\|$。这也和两个乘子的复合范数界一致。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+**115.1 解。** 若 $\xi\in\ell^2(I)$，对于每个整数 $n\ge1$，集合 $F_n=\{i:|\xi_i|\ge1/n\}$ 必为有限，否则平方和无有限上界。非零坐标集合包含于 $\bigcup_nF_n$，至多可数。又平方和有限，截取有限个坐标可使尾部平方和任意小，给稠密性。因此只需在有限支撑向量上定义矩阵系数半双线性型，一致范数界就使其唯一延拓到全空间。
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+**115.2 解。** 令 $v_i=\sqrt{1-r^2}\sum_{k\ge0}r^k e_{i-k}$。级数在 $\ell^2$ 收敛，且 $\|v_i\|^2=(1-r^2)\sum_{k\ge0}r^{2k}=1$（$r=0$ 时仅首项）。若 $i\ge j$，重合坐标满足 $i-k=j-l$，即 $k=l+i-j$，于是
+$$
+\langle v_i,v_j\rangle=(1-r^2)\sum_{l\ge0} r^{l+i-j}r^l=r^{i-j}.
+$$
+若 $i<j$，由取共轭的对称性仍为 $r^{|i-j|}$，因 $r$ 实数。于是符号是对角为一的正 Gram 核，命题 115.4 给正规含幺完全正。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+**115.3 解。** 取 $v_i=e_i\in\ell^2(I)$ 为单位向量，$\langle v_i,v_j\rangle=\delta_{ij}$，故是正核且对角为一，由命题 115.4 得正规含幺完全正。输出算子仅有对角系数 $\langle e_i,ae_i\rangle$，这些系数有界于 $\|a\|$；其值域是全部有界对角算子，即自然表示的 $\ell^\infty(I)$，因为每个对角算子被截取映射固定。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+**115.4 解。** 定义有界对角算子 $D_p,D_q$ 后，$S_m(a)=D_p^*aD_q$，其范数上界为 $\|p\|_\infty\|q\|_\infty$。取任意 $\varepsilon>0$，用坐标 $i,j$ 使 $|p_i|>\|p\|_\infty-\varepsilon$、$|q_j|>\|q\|_\infty-\varepsilon$（若相应上确界为零则乘子本身零）。输入范数一的秩一单位 $E_{ij}$，输出范数 $|p_iq_j|$，让 $\varepsilon\downarrow0$ 给反向不等式。故范数正是两上确界乘积，即使没有最大值。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+**115.5 解。** 对 $n\ge2$，利用 $1/t$ 递减，$\sum_{k=1}^{n-1}1/k\ge\int_1^n dt/t=\log n$，且 $(n-1)/n\le1$，所以给定下界成立；$n=1$ 时右侧为负也成立。闭下三角符号等于严格下三角符号加 $\delta_{ij}$，对角乘子范数一。若闭下三角乘子有界，则减去对角截取会给出有界严格下三角乘子，与命题 115.5 矛盾。故闭下三角也不定义全 $B(\ell^2(\mathbb N))$ 上的有界 Schur 乘子。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+**116.1 解。** $\|a\|=2,\|b\|=1$，由纯张量公式 $\|a\otimes b\|_h=2$。取 $f(x)=\langle e_1,xe_1\rangle$、$g(x)=\langle e_1,xe_2\rangle$，两者范数均为一，且 $f(a)g(b)=2$，给匹配下界。乘法输出 $ab=2E_{12}$ 范数为二，也达到 Haagerup 上界。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+**116.2 解。** 设 $P:\mathbb C^p\to\mathbb C^{p+q}$、$Q:\mathbb C^q\to\mathbb C^{p+q}$ 为相应坐标等距嵌入，角矩阵写为 $\widetilde X=PXQ^*$。由矩阵标量夹乘不等式，$\|\widetilde X\|_h\le\|X\|_h$。又 $P^*\widetilde XQ=X$，再次应用得 $\|X\|_h\le\|\widetilde X\|_h$。故等距。矩形放大可视为一个方阵放大的角，完全有界范数的统一上界仍有效。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+**116.3 解。** 行因子 $[E_{11},E_{21},\ldots,E_{d1}]$ 的范数平方等于 $\|\sum_i E_{i1}E_{1i}\|=\|I_d\|=1$；列因子 $[E_{11},E_{12},\ldots,E_{1d}]^T$ 的范数平方也为 $\|\sum_i E_{i1}E_{1i}\|=1$。因此 $\|x\|_h\le1$。乘法输出 $\mu(x)=\sum_i E_{i1}E_{1i}=I_d$，范数一，而 $\mu$ 完全收缩，故 $\|x\|_h\ge1$。结论为一。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+**116.4 解。** 映射 $\lambda\otimes a\mapsto\lambda a$ 在代数上是同构。若 $X=A\odot_m B$，$A$ 为标量矩阵、$B$ 为 $E$ 矩阵，则其像为通常的 $AB$，范数不超过 $\|A\|\|B\|$，故完全收缩。反向对任意 $E$ 的矩阵 $Y=[y_{ij}]$，$[1\otimes y_{ij}]=I_p\odot_m Y$，范数不超过 $\|Y\|$。所以各矩阵层两映射均收缩且互逆，完成后为完全等距同构。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+**116.5 解。** 由标量行列夹乘，$\|X_{ij}\|_h\le\|X\|_h$；反向，利用单条目矩阵 $\iota_i X_{ij}\iota_j^*$ 的范数等于 $\|X_{ij}\|_h$（角嵌入），三角不等式给 $\|X\|_h\le\sum_{ij}\|X_{ij}\|_h$。两界作用于差值，给出矩阵范数收敛等价于每个条目收敛。有限个条目都可在完成空间逐个逼近，故矩阵完成恰为逐条目完成。用最大条目作为上界时本证明给常数 $pq$，不独立于尺寸；实际上标量全一 $p\times q$ 矩阵范数为 $\sqrt{pq}$、最大条目为一，已排除统一常数。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+**117.1 解。** 取三因子尺寸 $r=s=1$ 得上界 $\|a\|\|b\|\|c\|$。由代数结合性，$N_3(a\otimes b\otimes c)=\|(a\otimes b)\otimes c\|_h$。先将 $E\odot F$ 赋予 Haagerup 矩阵范数，并在其完成中使用纯张量公式，则右端为 $\|a\otimes b\|_h\|c\|=\|a\|\|b\|\|c\|$。由密子空间引理，完成前的同一范数也没有改变，故等号成立。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+**117.2 解。** $x^*x=\begin{pmatrix}1&2\\2&4\end{pmatrix}$，特征值为五和零，故奇异值为 $\sqrt5,0$。算子范数是最大奇异值 $\sqrt5$，迹范数是奇异值总和 $\sqrt5$。由定理 117.4 与 117.5，两张量范数相同；原因是矩阵秩一，只有一个非零奇异值。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+**117.3 解。** 奇异值为 $3,1,0$，故列乘行范数为三，而行乘列范数为四。取 $A=B=\operatorname{diag}(\sqrt3,1,0)$，$AB=x$ 且 $\|A\|_2=\|B\|_2=2$，这正是行乘列的最优因子，乘积为四。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+**117.4 解。** 交换因子使矩阵 $x$ 转置为 $x^{\mathsf T}$，二者有相同非零奇异值（由 SVD 转置即可）。因此范数比例为 $\|x\|_1/\|x\|\le\operatorname{rank}(x)\le\min(d,e)$。取矩形矩阵 $x$ 的前 $\min(d,e)$ 个对角元为一，其他为零，所有非零奇异值均为一，达到比例 $\min(d,e)$。逆映射的比例是 $\|x\|/\|x\|_1\le1$，秩一矩阵达到一，故逆映射标量层范数为一。这些是标量层结论，不自动提供逆映射完全有界范数的精确值。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+**117.5 解。** 前者输出 $\sum_i E_{i1}E_{1i}=\sum_i E_{ii}=I_d$，范数一；它为列乘行张量，对应矩阵 $I_d$ 的 Haagerup 范数一。后者输出 $\sum_i E_{1i}E_{i1}=dE_{11}$，范数 $d$；它为行乘列张量，对应 $I_d$ 的 Haagerup 范数 $d$。两者都恰达到乘法完全收缩的范数上界。不同是普通矩阵乘法不交换，交换工具中的两个张量因子同时改变了实际乘法次序。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+**118.1 解。** 含幺给 $\|u\|_{\rm cb}\ge1$，完全收缩故等于一。定理 118.2 给正可逆 $S$，$\|S\|\|S^{-1}\|=1$。正可逆算子的最大、最小谱值分别为 $\|S\|$ 与 $\|S^{-1}\|^{-1}$，所以它们相等，$S=\lambda I$，$\lambda>0$。于是相似不改变表示，$u(a)=\pi(a)$ 即为含幺星表示。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+**118.2 解。** $QW=I$，对 $P_1$ 为 $\ker Q$ 的正交补投影，有 $Q(1-P_1)=0$ 故 $Q(P_1W)=I$；$P_1W$ 的像在 $K_1$，而 $Q_1$ 单射，因此是其逆。若 $WH$ 含有 $\ker Q$ 的部分，$W$ 自身不映到 $K_1$，不能作为 $Q_1^{-1}$。交织等式 $Q\sigma(a)=u(a)Q$ 使核对 $\sigma(a)$ 不变，而 $a^*$ 也遍历代数，核对全部伴随不变，故约化。若 $u$ 不保乘法，则 $Q\sigma(a)\sigma(b)W\xi=u(ab)\xi$ 未必等于 $u(a)u(b)\xi$，连交织等式都无法推出。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+**118.3 解。** 由 $S$ 自伴正可逆，$u(a)^*=S^{-1}\pi(a^*)S$，故
+$$
+u(a)^*G=S^{-1}\pi(a^*)S^{-1}=Gu(a^*).
+$$
+反向设正可逆 $G$ 满足等式，取 $S=G^{-1/2}$，定义 $\pi(a)=G^{1/2}u(a)G^{-1/2}$。该映射含幺保乘法，且
+$$
+\pi(a)^*=G^{-1/2}u(a)^*G^{1/2}
+=G^{1/2}u(a^*)G^{-1/2}=\pi(a^*).
+$$
+所以 $\pi$ 为星表示，且 $u=S\pi S^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+**118.4 解。** $P$ 的非零行是 $(1,3/4)$，其范数 $\sqrt{1+9/16}=5/4$。命题 118.4 的公式给 $\|2P-I\|=\sqrt{1+9/16}+3/4=2$，同样 $\|u\|_{\rm cb}=2$，定理 118.2 说明最优相似条件数为二。只取范数一的输入 $(1,0)$、输出 $P$ 得下界 $5/4$；用另一个范数一输入 $(1,-1)$ 得更强的二，故前者未捕获整个同态范数。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+**118.5 解。** 若 $\xi\in\ker P$，则 $Pu(a)\xi=u(a)P\xi=0$，所以 $\ker P$ 不变，且有界投影的核为闭空间。由构造 $P=SP_0S^{-1}$，$\ker P=S(\ker P_0)$，$\operatorname{ran}P=S(\operatorname{ran}P_0)$；在相似变换之前这两者是正交且约化的空间。原内积的正交补未必不变：命题 118.4 的非正交 $P$，$M=\mathbb C e_1$ 不变，但 $t\ne0$ 时 $P e_2=t e_1$，故 $M^\perp=\mathbb C e_2$ 不变性失败，而 $\ker P$ 给另外一个不变补空间。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+**119.1 解。** 比较 $u_d(ab)$ 的右上块 $d(ab)$ 与 $u_d(a)u_d(b)$ 的右上块 $\pi(a)d(b)+d(a)\pi(b)$，直接得 Leibniz 关系。若 $u_d$ 还保星，则 $u_d(a^*)$ 为上三角，而 $u_d(a)^*$ 为下三角（左下块 $d(a)^*$），相等迫使 $d(a)^*=0$ 对所有 $a$ 成立，因此 $d=0$。所以非零星导子并不会令这种上三角同态成为星表示。
+
+</div>
+
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+**119.2 解。** 直接矩阵相乘得 $P^2=P$；$P(\eta,\xi)=(\eta+T\xi,0)$，零条件等价于 $\eta=-T\xi$。交换方程右上角比较为 $d(a)+T\pi(a)=\pi(a)T$，其余三块自动相同，故恰当 $d(a)=\pi(a)T-T\pi(a)$ 成立。核作为这样的图空间是闭的。
+
+</div>
+
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+**119.3 解。** 最大与最小能级差为四，故对 $E_{13}$，$d(E_{13})=-4iE_{13}$ 取得普通范数下界四。用 $L=H-2I=\operatorname{diag}(-2,-1,2)$ 得同一导子，范数二，命题 119.1 给完全有界范数上界四，故相等。任意其他自伴实现 $L'$ 与 $H$ 之差和整个 $M_3$ 对易，故是实标量矩阵；$\max(|c|,|1+c|,|4+c|)\ge2$，且 $c=-2$ 达到。因此最小实现者范数二。
+
+</div>
+
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+**119.4 解。** 由命题 119.1，$\|d\|_{\rm cb}\le2\|E_{12}\|=2$。自伴输入 $a=E_{11}$ 给 $d(a)=E_{11}E_{12}-E_{12}E_{11}=E_{12}$，不是自伴矩阵。若 $L$ 自伴，$i[L,a]$ 对自伴 $a$ 必为自伴（取星会同时改变 $i$ 和交换子符号），故这种实现不可能。
+
+</div>
+
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+**119.5 解。** 因为 $P_sP_s^*$ 的唯一非零对角块为 $I+T_sT_s^*$，其范数为 $1+\|T_s\|^2$，故 $1+\|T_s\|^2\le(1+sD)^2$，移项除以 $s^2$ 得界。取 $s\to\infty$ 的有界子网使 $T_s/s$ 超弱趋于 $T$，范数下半连续给最终范数不超过 $D$。每个 $T_s/s$ 的交换子均精确等于 $d(a)$，而固定 $\pi(a)$ 的左右乘超弱连续，故极限的交换子仍为 $d(a)$。若 $D>0$ 且 $s$ 有限，右端 $\sqrt{D^2+2D/s}>D$，该不等式只保证趋近上界，不能直接证明任一有限 $s$ 已达到不超过 $D$ 的范数；紧性步骤正好补上此处。
+
+</div>

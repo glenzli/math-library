@@ -199,6 +199,16 @@
       "title": "第三十七章　两个连续坐标组成的纯高斯态，为何单独看一边会得到热谱"
     },
     {
+      "id": "hermitian-diagonals-and-schur-horn-majorization",
+      "file": "38_hermitian_diagonals_and_schur_horn_majorization.md",
+      "title": "第三十八章　固定 Hermitian 矩阵的谱，基底改变能产生哪些对角元"
+    },
+    {
+      "id": "unitary-orbit-convex-hull-and-convex-trace-inequalities",
+      "file": "39_unitary_orbit_convex_hull_and_convex_trace_inequalities.md",
+      "title": "第三十九章　酉共轭的凸混合、谱主序与凸函数的迹不等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

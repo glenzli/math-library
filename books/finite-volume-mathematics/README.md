@@ -47,6 +47,9 @@
 33. [第三十三章　总影响较小的 Boolean 函数可以用多少个坐标近似](33_boolean_junta_approximation_from_total_influence.md)
 34. [第三十四章　Boolean 立方体的一次谱质量接近一时，为什么函数接近常数或单坐标](34_boolean_degree_one_stability_and_poincare_deficit.md)
 
+35. [第三十五章　布尔超立方体中给定点数的集合，最少能有多少条跨边界的棱](35_boolean_cube_edge_isoperimetry_and_binary_initial_segments.md)
+36. [第三十六章　立方体的精确边界曲线为何长出无限折线：Takagi 函数与二进制尺度](36_boolean_cube_normalized_edge_profile_and_takagi_function.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -76,3 +79,5 @@
 第三十一章把立方体坐标差分、影响量、方差和独立噪声的协方差统一为 Walsh 展开，并证明方差的精确坐标噪声积分；第三十二章由 Gross 超收缩与一二范数插值导出 Talagrand 型对数方差界、KKL 型最大影响界，并以独立分块 AND–OR 函数证明对数阶的匹配量级。
 
 第三十三章用高次数影响尾与低次数超收缩估计建立显式 Friedgut 型少坐标近似，并用条件平均完成最优 Boolean 取整；第三十四章从一次值域刚性及低次范数比较证明 FKN 型稳定性和 Poincaré 亏损的近等号定量刻画，区分未加权谱尾与次数加权亏损。
+
+第三十五章证明布尔立方体熵型边等周不等式及子立方体等号刻画，再由二进制数位和归纳给任意顶点数的精确最优边界；第三十六章以最高位分解推出归一化边界的 Takagi 函数展开、连续及有限维最大值和二进制尖点。

@@ -204,6 +204,16 @@
       "title": "第三十八章　无理旋转编码的每个词出现得多频繁，为什么唯一遍历却仍没有混合"
     },
     {
+      "id": "continued-fraction-blocks-and-uniform-rotation-discrepancy",
+      "file": "39_continued_fraction_blocks_and_uniform_rotation_discrepancy.md",
+      "title": "第三十九章　无理旋转的区间访问频率，怎样通过连分数分母得到有限时间误差"
+    },
+    {
+      "id": "bounded-remainder-intervals-and-circle-coboundaries",
+      "file": "40_bounded_remainder_intervals_and_circle_coboundaries.md",
+      "title": "第四十章　无理旋转的哪些区间永远只有有界访问偏差：余界区间与上边界函数的精确刻画"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

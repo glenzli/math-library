@@ -579,6 +579,106 @@
       "title": "第一百一十三章　每个可定义集合都有最小元素的算术模型，为何仍可能有无限下降链"
     },
     {
+      "id": "bounded-arithmetic-formulas-and-initial-substructures",
+      "file": "114_bounded_arithmetic_formulas_and_initial_substructures.md",
+      "title": "第一百一十四章　初始子结构与有界公式的真值绝对性"
+    },
+    {
+      "id": "formula-class-induction-and-dual-minimization",
+      "file": "115_formula_class_induction_and_dual_minimization.md",
+      "title": "第一百一十五章　受限公式类的归纳、对偶最小化与反向传播"
+    },
+    {
+      "id": "bounded-collection-from-one-block-induction",
+      "file": "116_bounded_collection_from_one_block_induction.md",
+      "title": "第一百一十六章　从逐点存在到统一见证上界：有界汇集"
+    },
+    {
+      "id": "bounded-quantifiers-and-existential-block-normalization",
+      "file": "117_bounded_quantifiers_and_existential_block_normalization.md",
+      "title": "第一百一十七章　有界量词怎样被归并到一个无界量词块"
+    },
+    {
+      "id": "initial-cuts-inherit-bounded-induction-and-collection",
+      "file": "118_initial_cuts_inherit_bounded_induction_and_collection.md",
+      "title": "第一百一十八章　初始子结构能够继承哪些受限算术原理"
+    },
+    {
+      "id": "cofinal-bounded-elementary-embeddings-and-two-blocks",
+      "file": "119_cofinal_bounded_elementary_embeddings_and_two_blocks.md",
+      "title": "第一百一十九章　共尾有界初等嵌入与前两层量词绝对性"
+    },
+    {
+      "id": "full-collection-and-bounded-closure-of-quantifier-levels",
+      "file": "120_full_collection_and_bounded_closure_of_quantifier_levels.md",
+      "title": "第一百二十章　全汇集与任意有限量词交替层的有界闭包"
+    },
+    {
+      "id": "cofinal-elementarity-via-all-finite-quantifier-levels",
+      "file": "121_cofinal_elementarity_via_all_finite_quantifier_levels.md",
+      "title": "第一百二十一章　从有界初等到完全初等：共尾嵌入的逐层证明"
+    },
+    {
+      "id": "least-witness-skolem-hulls-in-arithmetic",
+      "file": "122_least_witness_skolem_hulls_in_arithmetic.md",
+      "title": "第一百二十二章　最小见证函数与算术模型中的初等壳"
+    },
+    {
+      "id": "countable-recursively-saturated-arithmetic-extensions",
+      "file": "123_countable_recursively_saturated_arithmetic_extensions.md",
+      "title": "第一百二十三章　可数递归饱和算术模型的构造"
+    },
+    {
+      "id": "definable-closure-and-saturation-bounds",
+      "file": "124_definable_closure_and_saturation_bounds.md",
+      "title": "第一百二十四章　可定义闭包与递归饱和给出的外部界"
+    },
+    {
+      "id": "standard-binary-traces-and-tree-paths-in-saturated-models",
+      "file": "125_standard_binary_traces_and_tree_paths_in_saturated_models.md",
+      "title": "第一百二十五章　非标准整数的标准二进制迹与递归饱和树路径"
+    },
+    {
+      "id": "standard-systems-relative-computability-and-type-coding",
+      "file": "126_standard_systems_relative_computability_and_type_coding.md",
+      "title": "第一百二十六章　标准系统的相对可计算闭包与公式真值列编码"
+    },
+    {
+      "id": "back-and-forth-classification-of-countable-saturated-arithmetic",
+      "file": "127_back_and_forth_classification_of_countable_saturated_arithmetic.md",
+      "title": "第一百二十七章　可数递归饱和算术模型的来回构造与分类"
+    },
+    {
+      "id": "beta-sequence-codes-and-sigma-one-computation",
+      "file": "128_beta_sequence_codes_and_sigma_one_computation.md",
+      "title": "第一百二十八章　有限序列的算术编码与计算记录的存在量词表示"
+    },
+    {
+      "id": "universal-arithmetic-hierarchy-predicates-and-strictness",
+      "file": "129_universal_arithmetic_hierarchy_predicates_and_strictness.md",
+      "title": "第一百二十九章　统一算术量词层谓词与逐层严格性"
+    },
+    {
+      "id": "computable-preimages-and-arithmetic-level-completeness",
+      "file": "130_computable_preimages_and_arithmetic_level_completeness.md",
+      "title": "第一百三十章　可计算归约下的算术层完备性"
+    },
+    {
+      "id": "sigma-one-completeness-and-nonarithmetical-truth",
+      "file": "131_sigma_one_completeness_and_nonarithmetical_truth.md",
+      "title": "第一百三十一章　真单块存在句的有限证明与算术真理集的无层界"
+    },
+    {
+      "id": "finite-consistency-progressions-and-effective-limits",
+      "file": "132_finite_consistency_progressions_and_effective_limits.md",
+      "title": "第一百三十二章　反复加入一致性断言的严格证明进程"
+    },
+    {
+      "id": "local-uniform-reflection-and-omega-inconsistency",
+      "file": "133_local_uniform_reflection_and_omega_inconsistency.md",
+      "title": "第一百三十三章　局部反射、统一反射与一致性的不同强度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

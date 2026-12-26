@@ -499,6 +499,116 @@
       "title": "第九十七章　低维悬挂怎样将绕数和 Bott 类放进不含幺代数"
     },
     {
+      "id": "inter-module-fredholm-and-finite-rank-augmentations",
+      "file": "98_inter_module_fredholm_and_finite_rank_augmentations.md",
+      "title": "第九十八章　不同 Hilbert 模之间的 Fredholm 指数怎样定义"
+    },
+    {
+      "id": "odd-even-fredholm-modules-and-k-index-pairings",
+      "file": "99_odd_even_fredholm_modules_and_k_index_pairings.md",
+      "title": "第九十九章　奇偶 Fredholm 模如何检测酉类和投影类"
+    },
+    {
+      "id": "bounded-fredholm-phases-and-homotopy-pairings",
+      "file": "100_bounded_fredholm_phases_and_homotopy_pairings.md",
+      "title": "第一百章　只在模紧意义下归一化的相位怎样给出 K 群配对"
+    },
+    {
+      "id": "kasparov-cycles-scalar-extension-and-index-naturality",
+      "file": "101_kasparov_cycles_scalar_extension_and_index_naturality.md",
+      "title": "第一百零一章　改变基础代数时 Fredholm 指数怎样随之搬运"
+    },
+    {
+      "id": "bounded-fredholm-cycle-groups-and-rotation-inverses",
+      "file": "102_bounded_fredholm_cycle_groups_and_rotation_inverses.md",
+      "title": "第一百零二章　有界 Fredholm 循环的直和为何已经具有群逆元"
+    },
+    {
+      "id": "scalar-source-cycle-classification-and-corona-bott-classes",
+      "file": "103_scalar_source_cycle_classification_and_corona_bott_classes.md",
+      "title": "第一百零三章　标量源的有界奇偶循环群怎样完整计算"
+    },
+    {
+      "id": "relative-projection-indices-and-compact-projection-classes",
+      "file": "104_relative_projection_indices_and_compact_projection_classes.md",
+      "title": "第一百零四章　两个相差模紧算子的投影怎样拥有相对维数"
+    },
+    {
+      "id": "quasihomomorphisms-and-relative-k-theory-maps",
+      "file": "105_quasihomomorphisms_and_relative_k_theory_maps.md",
+      "title": "第一百零五章　两份模紧接近的表示怎样产生 K 群差分映射"
+    },
+    {
+      "id": "point-norm-flows-and-closed-star-derivations",
+      "file": "106_point_norm_flows_and_closed_star_derivations.md",
+      "title": "第一百零六章　从连续的时间演化中取出闭导子"
+    },
+    {
+      "id": "gaussian-analytic-elements-and-invariant-state-implementers",
+      "file": "107_gaussian_analytic_elements_and_invariant_state_implementers.md",
+      "title": "第一百零七章　用高斯积分建立解析观测量与不变态的幺正演化"
+    },
+    {
+      "id": "kms-strip-equivalence-invariance-and-gibbs-states",
+      "file": "108_kms_strip_equivalence_invariance_and_gibbs_states.md",
+      "title": "第一百零八章　KMS 条件为何是复时间的边界条件"
+    },
+    {
+      "id": "kms-gns-commutant-and-modular-operator",
+      "file": "109_kms_gns_commutant_and_modular_operator.md",
+      "title": "第一百零九章　KMS 态怎样把左乘、右乘与模算子联系起来"
+    },
+    {
+      "id": "kms-extension-to-von-neumann-algebras-and-centralizers",
+      "file": "110_kms_extension_to_von_neumann_algebras_and_centralizers.md",
+      "title": "第一百一十章　热平衡态的中心化子就是不随时间改变的观测代数"
+    },
+    {
+      "id": "ergodic-conditional-expectations-for-invariant-normal-states",
+      "file": "111_ergodic_conditional_expectations_for_invariant_normal_states.md",
+      "title": "第一百一十一章　把时间平均变成保态正规条件期望"
+    },
+    {
+      "id": "operator-space-amplifications-and-paulsen-systems",
+      "file": "112_operator_space_amplifications_and_paulsen_systems.md",
+      "title": "第一百一十二章　算子空间的矩阵范数如何变成算子系统的正性"
+    },
+    {
+      "id": "completely-bounded-factorization-and-wittstock-decomposition",
+      "file": "113_completely_bounded_factorization_and_wittstock_decomposition.md",
+      "title": "第一百一十三章　完全有界映射怎样分解成表示夹乘与完全正之差"
+    },
+    {
+      "id": "finite-schur-multipliers-and-gram-factorizations",
+      "file": "114_finite_schur_multipliers_and_gram_factorizations.md",
+      "title": "第一百一十四章　逐元素乘法怎样由两组向量控制其全部矩阵范数"
+    },
+    {
+      "id": "infinite-schur-multipliers-and-compactness-criterion",
+      "file": "115_infinite_schur_multipliers_and_compactness_criterion.md",
+      "title": "第一百一十五章　有限矩阵的一致范数怎样控制无穷 Schur 乘子"
+    },
+    {
+      "id": "haagerup-tensor-norm-and-matrix-factorizations",
+      "file": "116_haagerup_tensor_norm_and_matrix_factorizations.md",
+      "title": "第一百一十六章　Haagerup 张量范数为何由行与列的因子决定"
+    },
+    {
+      "id": "haagerup-associativity-and-row-column-calculations",
+      "file": "117_haagerup_associativity_and_row_column_calculations.md",
+      "title": "第一百一十七章　Haagerup 张量的结合性与行列次序的实质差别"
+    },
+    {
+      "id": "cb-homomorphisms-and-paulsen-similarity",
+      "file": "118_cb_homomorphisms_and_paulsen_similarity.md",
+      "title": "第一百一十八章　完全有界的代数表示怎样通过一次相似变成星表示"
+    },
+    {
+      "id": "cb-derivations-and-triangular-representations",
+      "file": "119_cb_derivations_and_triangular_representations.md",
+      "title": "第一百一十九章　完全有界导子如何通过三角表示找到内实现"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

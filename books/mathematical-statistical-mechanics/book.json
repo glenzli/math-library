@@ -269,6 +269,16 @@
       "title": "第五十一章　森林根的位置会互相排斥，根数却能用独立 Bernoulli 谱完整描述"
     },
     {
+      "id": "finite-determinantal-laws-spectral-mixture-and-l-ensemble",
+      "file": "52_finite_determinantal_laws_spectral_mixture_and_l_ensemble.md",
+      "title": "第五十二章　任意半正定收缩矩阵是否都定义了一种随机点集：有限行列式概率律的构造"
+    },
+    {
+      "id": "determinantal-complement-and-conditioning-schur-kernels",
+      "file": "53_determinantal_complement_and_conditioning_schur_kernels.md",
+      "title": "第五十三章　行列式点过程中已知一些点的出现或缺失后，新核怎样由 Schur 补精确给出"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -45,6 +45,9 @@
 36. [第三十六章　单模高斯混合态的协方差为何足以给出纯度与熵](36_one_mode_gaussian_density_kernel_and_thermal_spectrum.md)
 37. [第三十七章　两个连续坐标组成的纯高斯态，为何单独看一边会得到热谱](37_two_mode_pure_gaussian_schmidt_and_reduced_entropy.md)
 
+38. [第三十八章　固定 Hermitian 矩阵的谱，基底改变能产生哪些对角元](38_hermitian_diagonals_and_schur_horn_majorization.md)
+39. [第三十九章　酉共轭的凸混合、谱主序与凸函数的迹不等式](39_unitary_orbit_convex_hull_and_convex_trace_inequalities.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -74,3 +77,5 @@
 第三十四章建立一维谐振子的 Hermite 完备基、自伴谱与微分算子图核心；第三十五章构造相干态，从位置动量的行列式不确定性等号刻画高斯态，证明谐振演化中的协方差精确旋转。
 
 第三十六章构造单模 Gaussian 密度核，证明协方差行列式控制正性、热谱、纯度及熵；第三十七章用热核得到双模纯 Gaussian 的 Schmidt 展开及约化谱、偏转置迹范数与跨系统二次矩相关。
+
+第三十八章用投影迹、二维旋转与正交补压缩归纳证明 Schur–Horn 对角元主序定理；第三十九章以有限相位平均刻画酉轨道凸包，再从阈值和的极值表示推出凸函数谱和比较与严格凸等号。

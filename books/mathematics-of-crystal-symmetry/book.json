@@ -199,6 +199,16 @@
       "title": "第三十七章　均匀球面如何变成不变量区域上的非均匀面积：四面体商的 Jacobian 与矩"
     },
     {
+      "id": "finite-rotation-groups-and-spherical-stabilizer-signatures",
+      "file": "38_finite_rotation_groups_and_spherical_stabilizer_signatures.md",
+      "title": "第三十八章　三维有限旋转群在球面上能有几类特殊轨道：由固定点计数得到的轴阶数组"
+    },
+    {
+      "id": "polyhedral-rotation-groups-explicit-realizations-and-order-counts",
+      "file": "39_polyhedral_rotation_groups_explicit_realizations_and_order_counts.md",
+      "title": "第三十九章　四面体、八面体和二十面体如何实现三个例外旋转阶数组"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

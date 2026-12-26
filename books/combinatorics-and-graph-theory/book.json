@@ -2564,6 +2564,96 @@
       "file": "508_hedge_exponential_weights_and_full_information_regret.md"
     },
     {
+      "id": "full-information-expert-regret-lower-bound-blocks",
+      "title": "第五百零九章　完全反馈预测的后悔下界：用独立硬币与分块专家刻画信息限制",
+      "file": "509_full_information_expert_regret_lower_bound_blocks.md"
+    },
+    {
+      "id": "no-regret-learning-zero-sum-matrix-games",
+      "title": "第五百一十章　零和矩阵博弈与无悔学习：双方反复调整策略，平均策略为什么逼近均衡？",
+      "file": "510_no_regret_learning_zero_sum_matrix_games.md"
+    },
+    {
+      "id": "adversarial-bandits-importance-weighted-exponential-weights",
+      "title": "第五百一十一章　部分反馈下的指数权重：只看到自己选中的损失，还能如何更新其他动作？",
+      "file": "511_adversarial_bandits_importance_weighted_exponential_weights.md"
+    },
+    {
+      "id": "adversarial-bandit-regret-lower-bound-kl-divergence",
+      "title": "第五百一十二章　多臂反馈的信息下界：当只有一只手臂更好时，需要多少尝试才能识别它？",
+      "file": "512_adversarial_bandit_regret_lower_bound_kl_divergence.md"
+    },
+    {
+      "id": "sqrt-regularized-ftrl-bandit-optimal-order-regret",
+      "title": "第五百一十三章　平方根正则化的多臂学习：改变权重几何怎样去掉额外的对数因子？",
+      "file": "513_sqrt_regularized_ftrl_bandit_optimal_order_regret.md"
+    },
+    {
+      "id": "combinatorial-semibandits-marginal-importance-sampling",
+      "title": "第五百一十四章　组合半反馈与边际重要性估计：一次选中的是集合，怎样共享每个对象的反馈？",
+      "file": "514_combinatorial_semibandits_marginal_importance_sampling.md"
+    },
+    {
+      "id": "weighted-fixed-cardinality-subsets-partition-sampling",
+      "title": "第五百一十五章　固定基数子集的乘积权重分布：用基本对称多项式精确抽样和计算边际",
+      "file": "515_weighted_fixed_cardinality_subsets_partition_sampling.md"
+    },
+    {
+      "id": "dag-path-product-partition-forward-backward-sampling",
+      "title": "第五百一十六章　无环有向图上的路径配分：前向权重与后向权重怎样拼出精确的边际概率？",
+      "file": "516_dag_path_product_partition_forward_backward_sampling.md"
+    },
+    {
+      "id": "determinantal-basis-distributions-projection-kernel-marginals",
+      "title": "第五百一十七章　行列式基分布与投影核：为什么矩阵的主子式能给出随机基的联合包含概率？",
+      "file": "517_determinantal_basis_distributions_projection_kernel_marginals.md"
+    },
+    {
+      "id": "determinantal-conditioning-and-exact-sequential-sampling",
+      "title": "第五百一十八章　行列式随机基的条件化与抽样：决定一个元素后，怎样更新剩余的投影核？",
+      "file": "518_determinantal_conditioning_and_exact_sequential_sampling.md"
+    },
+    {
+      "id": "l-ensemble-determinantal-process-cardinality-and-marginals",
+      "title": "第五百一十九章　一般行列式系综的配分与随机基数：一个半正定矩阵如何规定全部子集概率？",
+      "file": "519_l_ensemble_determinantal_process_cardinality_and_marginals.md"
+    },
+    {
+      "id": "determinantal-spectral-mixture-and-fixed-size-sampling",
+      "title": "第五百二十章　行列式随机集合的谱混合：先选特征方向，再选具体元素",
+      "file": "520_determinantal_spectral_mixture_and_fixed_size_sampling.md"
+    },
+    {
+      "id": "congestion-games-rosenthal-exact-potential",
+      "title": "第五百二十一章　有限拥塞博弈与 Rosenthal 精确势：各自改进策略为什么能够通向一个纯均衡？",
+      "file": "521_congestion_games_rosenthal_exact_potential.md"
+    },
+    {
+      "id": "affine-congestion-price-of-anarchy-atomic-and-nonatomic",
+      "title": "第五百二十二章　仿射拥塞博弈的无序价格：个体理性究竟会损失多少社会效率？",
+      "file": "522_affine_congestion_price_of_anarchy_atomic_and_nonatomic.md"
+    },
+    {
+      "id": "polynomial-wardrop-price-of-anarchy-tight-bound",
+      "title": "第五百二十三章　多项式延迟的 Wardrop 效率界：拥塞曲线越陡，自私路径选择会付出多少代价？",
+      "file": "523_polynomial_wardrop_price_of_anarchy_tight_bound.md"
+    },
+    {
+      "id": "marginal-cost-tolls-and-system-optimal-flows",
+      "title": "第五百二十四章　边际成本收费与社会最优流量：如何让个人改善的方向恰好成为全局改善的方向？",
+      "file": "524_marginal_cost_tolls_and_system_optimal_flows.md"
+    },
+    {
+      "id": "braess-paradox-network-extension-and-equilibrium",
+      "title": "第五百二十五章　Braess 反常与网络扩容：增加一条零成本捷径，为什么全体旅行者反而更慢？",
+      "file": "525_braess_paradox_network_extension_and_equilibrium.md"
+    },
+    {
+      "id": "smooth-games-coarse-correlated-equilibrium-no-regret-efficiency",
+      "title": "第五百二十六章　光滑博弈与无悔动态的社会效率：即使玩家没有收敛到纯均衡，能否仍然限制总成本？",
+      "file": "526_smooth_games_coarse_correlated_equilibrium_no_regret_efficiency.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

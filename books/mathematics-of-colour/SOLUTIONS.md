@@ -1441,3 +1441,109 @@ $$
 由最后一节，小块加权代表向量的支持函数误差至多 $\eta\nu(S^{d-1})=(1/60)6=1/10$。于是单位方向 $h_{K_n}\ge1/2-1/10=2/5>0$，所以离散凸体非退化。相对误差由 $\delta=(1/10)/(1/2)=1/5$ 控制；(33.8) 给最小目标值相对误差不超过 $20\%$。平均宽度目标只是该目标乘 $2c_d$，故其相对误差界相同。
 
 </div>
+
+
+## 第三十四章习题解答
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$h(\theta)=3|\cos(\theta-\pi/6)|$；对径偶化测度为 $\nu_{\rm ev}=(3/2)(\delta_{\pi/6}+\delta_{7\pi/6})$。由 (34.5)，$h''+h=4(R_{\pi/2})_\#\nu_{\rm ev}=6\delta_{2\pi/3}+6\delta_{5\pi/3}$。两个点质量都是六，恰对应绝对余弦在两个垂直零点处的导数跳量。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+矩形支撑函数为 $h_K(\theta)=a|\cos\theta|+b|\sin\theta|$，因为两坐标可分别取使线性函数最大的端值。产生它的偶测度为
+
+$$
+ \nu=\tfrac a2(\delta_0+\delta_\pi)
+      +\tfrac b2(\delta_{\pi/2}+\delta_{3\pi/2}).
+$$
+
+代入余弦积分，两个水平质量贡献 $a|\cos\theta|$，两个竖直质量贡献 $b|\sin\theta|$。根据定理34.4 该偶测度唯一，总质量为 $a+b$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+支撑函数恒二，曲率测度为 $h''+h=2d\theta$。按 (34.6) 平移不改变均匀角长度，所以 $d\nu=(1/2)d\varphi$，总质量 $\pi$。代入积分得 $(1/2)\int_0^{2\pi}|\cos(\theta-\varphi)|d\varphi=(1/2)\cdot4=2$，核对一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由 (34.6)，相同支撑函数给相同的对径偶化测度。对任何 $\pi$ 周期的连续测试函数 $\psi$，有
+
+$$
+ \int\psi\,d(\nu_i)_{\rm ev}
+   =\tfrac12\int(\psi(\varphi)+\psi(\varphi+\pi))\,d\nu_i(\varphi)
+   =\int\psi\,d\nu_i.
+$$
+
+故两测度对这类测试积分相等。反向成立，因为对每个固定 $\theta$，$\psi(\varphi)=|\cos(\theta-\varphi)|$ 就是连续 $\pi$ 周期测试函数，其积分正是支撑函数值。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$h''+h=R-3c\cos(2\theta)$（作为分布带对应角长度测度），由 $|c|\le R/3$ 保证其非负。逆向平移 $\pi/2$ 并除以四，得
+
+$$
+ d\nu(\varphi)=\tfrac14(R+3c\cos(2\varphi))\,d\varphi .
+$$
+
+它是有限正对径偶测度。若 $g$ 为它生成的支撑函数，则定理34.2给 $g''+g=h''+h$。与定理34.4 同理，$g-h$ 连续且 $\pi$ 周期，满足 $(g-h)''+(g-h)=0$，全部 Fourier 系数必须为零，故 $g=h$。所以此密度确实生成指定支撑函数，而不只是形式地满足导数等式。
+
+</div>
+
+## 第三十五章习题解答
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+已知积分 $\int h_\nu\,d\theta=2\pi$。由 (35.1)，它等于 $4\nu(\mathbb T)$，所以总质量为 $\pi/2$。这和单位圆盘的常数支撑函数所需的生成测度质量一致。这里不需要逐个方向恢复测度。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+依次在 (35.5) 取 $\ell=0,1,2,3$，得到
+
+$$
+ c_0=2/\pi,\quad c_2=2/(3\pi),\quad
+ c_4=-2/(15\pi),\quad c_6=2/(35\pi).
+$$
+
+由 (35.6)，第六频率系数误差至多 $(\pi/2)|1-36|\cdot10^{-3}=35\pi/2000$。虽然支撑观测误差只有千分之一，但该频率反演已有明确的放大倍数。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由 (35.11)，$\delta_2=4(1/2)/[\pi(4\cdot4-1)]=2/(15\pi)$；由 (35.12)，密度 $L^1$ 差为 $4(1/2)/\pi=2/\pi$。测试函数 $f_2(\varphi)=\cos(4\varphi)/4$ 给距离至少 $\epsilon/(2\ell)=(1/2)/4=1/8$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+证明中的上界 $2\eta+(\pi/2)\delta(1+C_\rho/\eta)$ 在 $\eta=1/10$ 时为
+
+$$
+ \frac15+\frac{\pi}{200}(1+10 C_\rho).
+$$
+
+若取 $\eta=\delta=1/100$，上界变为 $1/50+(\pi/200)(1+100C_\rho)$。平滑近似项变小，但微分项由 $(\pi/200)10C_\rho$ 增至 $(\pi/200)100C_\rho$，增大十倍。平方根尺度正是为了平衡这两个误差类型（具体最优常数还取决于核）。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+$f''+f=(1-4m^2)\cos(2m\varphi)$，其绝对值全圈积分为 $4|1-4m^2|$。故 (35.3) 直接给
+
+$$
+ \left|\int \cos(2m\varphi)\,d(\mu-\nu)\right|
+              \le |1-4m^2|\delta .
+$$
+
+右端随频率 $m$ 二次增长，与 (35.6) 所揭示的二阶反演损失一致。这里利用了这个特定实测试函数绝对值积分的准确常数；对一般复 Fourier 指数测试，则得到 (35.6) 的另一充分界。
+
+</div>
