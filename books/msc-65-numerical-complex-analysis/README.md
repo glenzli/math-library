@@ -9,3 +9,8 @@
 3. [从围道上的读数得到零点数与位置](03_logarithmic_derivative_and_zero_localization.md)
 
 [习题解答](SOLUTIONS.md)
+
+## 局部认证与边值取样
+
+4. [在小圆盘里认证复 Newton 迭代](04_certified_complex_newton_disks.md)
+5. [从圆周样本认证圆盘内的调和值](05_certified_poisson_disk_sampling.md)

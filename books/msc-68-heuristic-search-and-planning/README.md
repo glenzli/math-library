@@ -9,3 +9,8 @@
 3. [怎样从简化状态算出可靠的下界](03_abstraction_and_combining_lower_bounds.md)
 
 [习题解答](SOLUTIONS.md)
+
+## 进一步的搜索规则
+
+4. [沿一条路线向下找，并逐轮放宽阈值](04_iterative_deepening_and_thresholds.md)
+5. [把余下的估计加权后，计划最多贵多少](05_weighted_astar_and_quality_bounds.md)

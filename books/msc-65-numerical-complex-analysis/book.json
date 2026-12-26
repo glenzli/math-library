@@ -30,6 +30,16 @@
       "title": "第三章　从围道上的读数得到零点数与位置"
     },
     {
+      "id": "certified-complex-newton-disks",
+      "file": "04_certified_complex_newton_disks.md",
+      "title": "第四章　在小圆盘里认证复 Newton 迭代"
+    },
+    {
+      "id": "certified-poisson-disk-sampling",
+      "file": "05_certified_poisson_disk_sampling.md",
+      "title": "第五章　从圆周样本认证圆盘内的调和值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

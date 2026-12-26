@@ -144,3 +144,97 @@ $$
 反例可取单结点加单支路，$C=1\,\mathrm F$、$L=1\,\mathrm H$、$G=R=0$、$D_L=-1$，频率为 $\omega=1\,\mathrm s^{-1}$。非零振幅 $\widehat v=1\,\mathrm V$、$\widehat i=\mathrm i\,\mathrm A$ 使第一行 $\mathrm i\omega C\widehat v-\widehat i$ 和第二行 $\mathrm i\omega L\widehat i+\widehat v$ 均为零。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="plc-04-ex01-answer" data-mb-for="plc-04-ex01">
+
+**解 4.1。** 结点矩阵为 $G=\begin{pmatrix}3&-1\\-1&2\end{pmatrix}\mathrm S$。它的数值行列式为 $5$，且 $B=I_2$，所以
+
+$$
+Z=G^{-1}=\frac15\begin{pmatrix}2&1\\1&3\end{pmatrix}\Omega.
+$$
+
+乘以 $i=(1,2)^{\mathsf T}\mathrm A$，得 $u=(4/5,7/5)^{\mathsf T}\mathrm V$。输入功率为 $1\cdot(4/5)+2\cdot(7/5)=18/5\,\mathrm W$。两个交叉阻抗都为 $1/5\,\Omega$。
+
+</div>
+
+<div data-mb-solution="plc-04-ex02-answer" data-mb-for="plc-04-ex02">
+
+**解 4.2。** 方向反转对应 $S=\operatorname{diag}(1,-1)$。由于新列矩阵为 $BS$，得到
+
+$$
+Z'=S^{\mathsf T}ZS=\frac15\begin{pmatrix}2&-1\\-1&3\end{pmatrix}\Omega.
+$$
+
+新矩阵的两个交叉项相等。对任意实电流 $i$，$i^{\mathsf T}Z'i=(Si)^{\mathsf T}Z(Si)\ge0$，因为原来的 $Z=G^{-1}$ 正定，且 $S$ 只改变坐标方向。
+
+</div>
+
+<div data-mb-solution="plc-04-ex03-answer" data-mb-for="plc-04-ex03">
+
+**解 4.3。** 令 $B=\begin{pmatrix}1&0&1\\0&1&-1\end{pmatrix}$。以 4.3 节的 $G^{-1}$ 代入，有
+
+$$
+Z=\frac13\begin{pmatrix}2&1&1\\1&2&-1\\1&-1&2\end{pmatrix}\Omega.
+$$
+
+由 $\ker Z=\ker B$，解 $i_1+i_3=0,\ i_2-i_3=0$ 得零空间为 $(1,-1,-1)^{\mathsf T}$ 的实倍数。这组电流在每个结点造成的各端口注流互相抵消，因而 $Bi=0$。由于 $G$ 正定，结点电势为零，所有端口电压也为零。
+
+</div>
+
+<div data-mb-solution="plc-04-ex04-answer" data-mb-for="plc-04-ex04">
+
+**解 4.4。** 每个分量的结点方程都要求其正端的注流与流过唯一电阻的电流相等，因此其端口电势差为注流除以该电导。两处各自决定，没有交叉响应，故 $Z=\operatorname{diag}(1/2,1/3)\,\Omega$。跨分量的第三端口若有非零电流，则在一个分量注入净电流，在另一个抽出相同的净电流。前两个分量内端口各自的净注流均为零，无法补偿这两个不相容量。第三端口的电流只有取零才相容，所以三个电流不能自由指定。
+
+</div>
+
+<div data-mb-solution="plc-04-ex05-answer" data-mb-for="plc-04-ex05">
+
+**解 4.5。** 令新电压读数为 $w=M^{\mathsf T}u$，则 $w^{\mathsf T}\eta=u^{\mathsf T}M\eta=u^{\mathsf T}i$，且 $w=M^{\mathsf T}ZM\eta$。新的端口列是 $BM$，定理 4.1 给出 $\ker(M^{\mathsf T}ZM)=\ker(BM)$。新阻抗对称半正定，因此正定当且仅当 $BM$ 无核，即列满秩。对两端口的例子，$M^{\mathsf T}ZM=(2+2-1-1)\Omega/3=2/3\,\Omega$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="plc-05-ex01-answer" data-mb-for="plc-05-ex01">
+
+**解 5.1。** $H=\operatorname{diag}(1/2,1/4)\,\mathrm s$，所以两个时间常数分别为 $1/2\,\mathrm s$ 与 $1/4\,\mathrm s$。记 $\xi=s(1\,\mathrm s)$，直接求逆得
+
+$$
+Z(s)=\operatorname{diag}\!\left(\frac{1}{\xi+2},\frac{1/2}{\xi+4}\right)\Omega.
+$$
+
+在速率 $2\,\mathrm s^{-1}$ 处的留数矩阵是 $\operatorname{diag}(1,0)\,\Omega/\mathrm s$，在速率 $4\,\mathrm s^{-1}$ 处的是 $\operatorname{diag}(0,1/2)\,\Omega/\mathrm s$。直流阻抗为 $\operatorname{diag}(1/2,1/8)\,\Omega$，高频极限为零矩阵。
+
+</div>
+
+<div data-mb-solution="plc-05-ex02-answer" data-mb-for="plc-05-ex02">
+
+**解 5.2。** $b$ 与共同方向正交，在差异方向的投影是 $b$ 自己，且 $b^{\mathsf T}b=2$。所以新的驱动点阻抗为 $2\Omega/(\xi+3)$，其中 $\xi=s(1\,\mathrm s)$。直流值是 $2/3\,\Omega$，共同模态对应的 $1\,\mathrm s^{-1}$ 从读数中消失。
+
+</div>
+
+<div data-mb-solution="plc-05-ex03-answer" data-mb-for="plc-05-ex03">
+
+**解 5.3。** 写 $\vartheta=t/(1\,\mathrm s)$，并在代入所列单位后运算。第一结点满足 $\mathrm dv_1/\mathrm d\vartheta+v_1=1$，零初值给 $v_1=(1-e^{-\vartheta})\,\mathrm V$。第二结点没有导数项，直接有 $2v_2=4\vartheta$，即 $v_2=2\vartheta\,\mathrm V$。它在零时刻的值必须为零。如果指定它为 $1\,\mathrm V$，方程在正时间仍迫使 $v_2=2\vartheta\,\mathrm V$，其右极限为零，故没有满足该初值的连续轨迹。
+
+</div>
+
+<div data-mb-solution="plc-05-ex04-answer" data-mb-for="plc-05-ex04">
+
+**解 5.4。** 两个标准化特征向量为 $(1,1)^{\mathsf T}/\sqrt2$ 和 $(1,-1)^{\mathsf T}/\sqrt2$，$w$ 在这两个方向上的系数分别为 $(1+\mathrm i)/\sqrt2$ 和 $(1-\mathrm i)/\sqrt2$，模平方均为 $1$。代入 $\xi=2\mathrm i$，得到
+
+$$
+\operatorname{Re}(w^*Z(s)w)=
+\left(\frac{1}{1+2^2}+\frac{3}{3^2+2^2}\right)\Omega
+=\frac{28}{65}\,\Omega.
+$$
+
+</div>
+
+<div data-mb-solution="plc-05-ex05-answer" data-mb-for="plc-05-ex05">
+
+**解 5.5。** $C=(2\,\mathrm s)G$，所以 $H=(2\,\mathrm s)I_2$。以 $\xi=s(1\,\mathrm s)$ 记频率数值，$Z(s)=\operatorname{diag}(1,1/4)\Omega/(1+2\xi)$。两条模态共享同一个分母，分子相加便得到一个简单极点 $s=-1/(2\,\mathrm s)$。留数矩阵为 $\operatorname{diag}(1/2,1/8)\,\Omega/\mathrm s$，两个对角元都非零，所以秩为 $2$。
+
+</div>

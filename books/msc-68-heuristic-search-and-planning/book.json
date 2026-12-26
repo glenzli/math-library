@@ -13,6 +13,8 @@
     {"id": "finite-state-paths", "file": "01_finite_state_paths_and_termination.md", "title": "第一章　计划是一条带代价的路径"},
     {"id": "astar-optimality", "file": "02_astar_optimality_and_reopening.md", "title": "第二章　什么时候可以取出目标并停机"},
     {"id": "abstraction-bounds", "file": "03_abstraction_and_combining_lower_bounds.md", "title": "第三章　怎样从简化状态算出可靠的下界"},
+    {"id": "iterative-deepening-and-thresholds", "file": "04_iterative_deepening_and_thresholds.md", "title": "第四章　沿一条路线向下找，并逐轮放宽阈值"},
+    {"id": "weighted-astar-and-bounds", "file": "05_weighted_astar_and_quality_bounds.md", "title": "第五章　把余下的估计加权后，计划最多贵多少"},
     {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
   ]
 }

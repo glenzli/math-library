@@ -9,3 +9,10 @@
 3. [电感与电容交换的能量怎样从端口计算](03_rlc_damping_and_port_passivity.md) 把电感电流纳入状态，检查串联 RLC 的阻尼、端口无源性和无损共振。
 
 接地电阻图的消元问题可接到[《多重网格方法》第八章](https://github.com/glenzli/math-library/blob/e69a9ade6e2e063fe84e0c6da1f3728bf6aed549/books/multigrid-methods/08_harmonic_elimination_on_grounded_graphs.md)。抽象无源系统的互连和功率平衡见[《控制理论的数学基础》第十章](https://github.com/glenzli/math-library/blob/e69a9ade6e2e063fe84e0c6da1f3728bf6aed549/books/mathematical-control/10_passive_coupling_and_energy_balance.md)。每章五道习题的完整推导见[习题解答](SOLUTIONS.md)。
+
+## 多端口续读
+
+以电流注入和电压读取共用的端口矩阵为起点，可以从纯电阻互易关系继续追到 RC 阻抗的模态。
+
+4. [在一个端口注流，另一个端口怎样读电压](04_reciprocity_and_resistive_multiports.md) 推出电阻多端口阻抗的对称性与零方向，并处理浮动分量。
+5. [端口从哪些 RC 模态读到留数](05_rc_driving_point_impedance_and_residues.md) 求驱动点和交叉阻抗的各项留数，以及奇异电容矩阵造成的常量项。
