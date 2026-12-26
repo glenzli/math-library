@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-17-leibniz-algebras-and-lie-quotients",
+  "title": "Leibniz 代数与李商",
+  "description": "证明左 Leibniz 代数的平方理想与李商，构造单边半直积，并以截面函数计算左零化扩张。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "left-leibniz-and-quotient",
+      "file": "01_left_leibniz_identity_and_lie_quotient.md",
+      "title": "第一章　从左 Leibniz 恒等式得到李商"
+    },
+    {
+      "id": "modules-and-extensions",
+      "file": "02_modules_and_left_central_extensions.md",
+      "title": "第二章　用李代数模构造和拆解扩张"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
