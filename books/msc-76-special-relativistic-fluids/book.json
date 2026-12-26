@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-special-relativistic-fluids",
+  "title": "狭义相对论流体的数学",
+  "description": "在平直时空推导完美流体投影方程、一维声学特征速度与守恒变量的显式状态恢复。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "four-velocity-and-perfect-fluid-projection",
+      "file": "01_four_velocity_and_perfect_fluid_projection.md",
+      "title": "第一章　相对论流体的守恒式怎样分出能量和加速度"
+    },
+    {
+      "id": "acoustic-characteristics-and-lorentz-velocity-addition",
+      "file": "02_acoustic_characteristics_and_lorentz_velocity_addition.md",
+      "title": "第二章　静止流体的声速到了另一惯性系会变成什么"
+    },
+    {
+      "id": "conservation-energy-conditions-and-primitive-recovery",
+      "file": "03_conservation_energy_conditions_and_primitive_recovery.md",
+      "title": "第三章　怎样从守恒的能量和动量恢复流体状态"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

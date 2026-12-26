@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-78-nonlinear-optical-frequency-conversion",
+  "title": "非线性光学频率转换的数学",
+  "description": "从二次混频的两模方程推导相位匹配、基频耗减与失配时的转换上界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"quadratic-mixing-and-pump","file":"01_quadratic_mixing_and_pump.md","title":"第一章　二次项怎样积累出另一个频率"},
+    {"id":"exact-phase-matched-depletion","file":"02_exact_phase_matched_depletion.md","title":"第二章　基频也会变化时，转换怎样演化"},
+    {"id":"phase-mismatch-invariants","file":"03_phase_mismatch_invariants.md","title":"第三章　相位失配怎样限制最高转换率"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-random-vibrations",
+  "title": "随机振动的数学",
+  "description": "从受随机力的单自由度振子出发，推导暂态响应、平稳协方差和位移功率谱。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"transient-langevin-oscillator","file":"01_transient_langevin_oscillator.md","title":"第一章　每一记随机力怎样进入位移"},
+    {"id":"stationary-covariance-and-energy","file":"02_stationary_covariance_and_energy.md","title":"第二章　随机力不停，振子的能量为何能平衡"},
+    {"id":"correlation-and-power-spectrum","file":"03_correlation_and_power_spectrum.md","title":"第三章　随机振动的谱峰在哪里"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

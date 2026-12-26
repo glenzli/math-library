@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-monte-carlo-for-spin-systems",
+  "title": "有限自旋系统的蒙特卡洛方法",
+  "description": "在有限 Ising 图上精确比较单点热浴、Swendsen–Wang 更新和簇估计的时间平均方差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "single-site-heat-bath",
+      "file": "01_single_site_heat_bath.md",
+      "title": "第一章　只重抽一颗自旋，怎样保留 Gibbs 分布"
+    },
+    {
+      "id": "swendsen-wang-transition",
+      "file": "02_swendsen_wang_transition.md",
+      "title": "第二章　先抽边再抽自旋，得到怎样的整图更新"
+    },
+    {
+      "id": "cluster-estimates-and-time-average-variance",
+      "file": "03_cluster_estimates_and_time_average_variance.md",
+      "title": "第三章　从簇估计到平稳时间平均"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

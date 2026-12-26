@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-81-quantum-optical-interference",
+  "title": "两模量子光学干涉",
+  "description": "从两模酉变换的 Fock 提升推导双光子重合、内态重叠和双路干涉仪的有限光子数相位响应。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "unitary-path-modes-and-fock-action",
+      "file": "01_unitary_path_modes_and_fock_action.md",
+      "title": "第一章　两模酉变换与 Fock 空间"
+    },
+    {
+      "id": "two-photon-coincidence-and-internal-states",
+      "file": "02_two_photon_coincidence_and_internal_states.md",
+      "title": "第二章　双光子重合与内态的可辨识性"
+    },
+    {
+      "id": "two-path-interferometer-and-finite-photon-counts",
+      "file": "03_two_path_interferometer_and_finite_photon_counts.md",
+      "title": "第三章　双路干涉仪与有限光子数的相位响应"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
