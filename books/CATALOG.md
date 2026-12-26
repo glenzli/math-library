@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 187 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 191 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -203,6 +203,10 @@
 - [调查抽样](survey-sampling/README.md)
 - [生存分析](survival-analysis/README.md)
 - [时间序列分析](time-series-analysis/README.md)
+- [群上的概率与随机游走](msc-60-probability-on-groups/README.md)
+- [粗糙路径与驱动方程](msc-60-rough-paths-and-driven-equations/README.md)
+- [线性模型与可估对比](msc-62-linear-models-and-estimable-contrasts/README.md)
+- [统计决策论](msc-62-statistical-decision-theory/README.md)
 
 <a name="mathematical-computing"></a>
 

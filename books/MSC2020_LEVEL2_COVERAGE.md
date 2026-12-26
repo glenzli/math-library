@@ -53,8 +53,8 @@
 | 55 | 55M, 55N, 55P, 55Q, 55R, 55T, 55U | — | — | 55S |
 | 57 | 57N, 57Q | 57R | — | 57K, 57M, 57P, 57S, 57T, 57Z |
 | 58 | — | 58A | — | 58B, 58C, 58D, 58E, 58H, 58J, 58K, 58Z |
-| 60 | — | 60A, 60E, 60F | 60F | 60B, 60C, 60D, 60G, 60H, 60J, 60K, 60L |
-| 62 | — | 62E, 62F, 62J | — | 62A, 62B, 62C, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62P, 62Q, 62R |
+| 60 | 60B, 60C, 60D, 60G, 60H, 60J, 60K | 60A, 60B, 60E, 60F, 60L | 60F | — |
+| 62 | 62B, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62R | 62C, 62E, 62F, 62J | — | 62A, 62P, 62Q |
 | 65 | — | 65D, 65F, 65G, 65L | 65F | 65A, 65B, 65C, 65E, 65H, 65J, 65K, 65M, 65N, 65P, 65Q, 65R, 65S, 65T, 65Y, 65Z |
 | 68 | — | 68Q | — | 68M, 68N, 68P, 68R, 68T, 68U, 68V, 68W |
 | 70 | — | 70B, 70H, 70J | — | 70A, 70C, 70E, 70F, 70G, 70K, 70L, 70M, 70P, 70Q, 70S |
@@ -74,7 +74,7 @@
 | 94 | — | 94A | — | 94B, 94C, 94D |
 | 97 | — | — | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
 
-全表唯一代码 534；已有入口 60，新正文章入口 75，新研究导读入口 12（可能交叉）。尚未定位入口 404。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。未定位须继续查书或安排新章。
+全表唯一代码 534；已有入口 76，新正文章入口 78，新研究导读入口 12（可能交叉）。尚未定位入口 386。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。本日14:45 概率与统计池核实16项原有正文入口，并新增4册首批入口（其中62J原有入口，60B同时有既有与新增材料），仍不代表整类全部完成。未定位须继续查书或安排新章。
 
 ## 具体章证据
 
@@ -187,11 +187,29 @@
 | 57R | — | [光滑结构入口](differential-geometry/02_charts_and_smooth_manifolds.md) | — |
 | 58A | — | [矩形取向及平面 Stokes 公式](differential-geometry/06_stokes_on_rectangles.md) | — |
 | 60A | — | [有限概率空间](probability-and-statistics/01_finite_probability_and_conditioning.md) | — |
+| 60B | [Hilbert 空间坐标高斯随机级数](infinite-dimensional-probability/01_infinite_dimensional_probability_foundations.md) | [有限群卷积与不变概率](msc-60-probability-on-groups/01_finite_convolution_and_invariance.md) | — |
+| 60C | [占位问题与泊松化](probability-and-statistics/43_occupancy_empty_classes_and_poissonization.md) | — | — |
+| 60D | [随机截线和 Buffon 相交](geometric-probability/01_random_lines_and_buffon_counts.md) | — | — |
 | 60E | — | [连续密度和分布函数](probability-and-statistics/06_continuous_probability_densities.md) | — |
 | 60F | — | [独立同分布的弱大数定律](probability-and-statistics/07_weak_law_of_large_numbers.md) | [高维正态逼近](probability-and-statistics/FRONTIER.md) |
+| 60G | [滤过、鞅与越界概率](martingale-theory/01_introduction_to_martingale_theory.md) | — | — |
+| 60H | [简单被积过程与 Itô 等距](stochastic-calculus/01_introduction_to_stochastic_calculus.md) | — | — |
+| 60J | [有限马尔可夫链与转移算子](stochastic-processes/01_stochastic_processes_foundations.md) | — | — |
+| 60K | [离散更新方程与寿命](renewal-theory/01_introduction_to_renewal_theory.md) | — | — |
+| 60L | — | [变差与 Young 积分](msc-60-rough-paths-and-driven-equations/01_variation_and_young_integration.md) | — |
+| 62B | [充分统计量与无偏估计](probability-and-statistics/11_sufficient_statistics_and_unbiased_estimation.md) | — | — |
+| 62C | — | [有限统计试验与 Bayes 规则](msc-62-statistical-decision-theory/01_finite_experiments_and_bayes_rules.md) | — |
+| 62D | [不等纳入概率抽样总量估计](survey-sampling/01_introduction_to_survey_sampling.md) | — | — |
 | 62E | — | [联合和条件分布的统计先修](probability-and-statistics/04_joint_distributions_and_conditioning.md) | — |
 | 62F | — | [有限参数模型和偏差方差分解](probability-and-statistics/05_sampling_and_estimators.md) | — |
-| 62J | — | [最小二乘为线性回归先修](optimization-and-variational-methods/02_projections_and_least_squares.md) | — |
+| 62G | [核密度估计](nonparametric-statistics/02_kernel_density_bias_variance.md) | — | — |
+| 62H | [分块高斯条件协方差](multivariate-statistics/02_gaussian_conditional_covariance.md) | — | — |
+| 62J | — | [最小二乘为线性回归先修](optimization-and-variational-methods/02_projections_and_least_squares.md)；[固定设计与可估对比](msc-62-linear-models-and-estimable-contrasts/01_fixed_design_and_estimable_contrasts.md) | — |
+| 62K | [区组随机化](design-of-experiments/02_blocked_randomization.md) | — | — |
+| 62L | [序贯置信序列与误拒控制](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md) | — | — |
+| 62M | [时间序列基础](time-series-analysis/01_introduction_to_time_series_analysis.md) | — | — |
+| 62N | [右删失与乘积极限](survival-analysis/01_introduction_to_survival_analysis.md) | — | — |
+| 62R | [有限点云连通分支条形码](statistical-topology/01_statistical_topology_foundations.md) | — | — |
 | 65D | — | [Lagrange 插值和余项估计](numerical-analysis/03_interpolation_and_error.md) | — |
 | 65F | — | [三角分解与残差误差界](numerical-analysis/05_linear_systems_factorization_and_residuals.md) | [数值秩的随机估计](linear-algebra/FRONTIER.md) |
 | 65G | — | [相对误差与条件数](numerical-analysis/01_errors_and_conditioning.md) | — |

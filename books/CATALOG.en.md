@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 187 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 191 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -203,6 +203,10 @@ This catalog lists 187 textbooks in 16 subject groups. Volumes within a series a
 - [Survey Sampling](survey-sampling/README.md)
 - [Survival Analysis](survival-analysis/README.md)
 - [Time Series Analysis](time-series-analysis/README.md)
+- [Probability on Groups and Random Walks](msc-60-probability-on-groups/README.md)
+- [Rough Paths and Driven Equations](msc-60-rough-paths-and-driven-equations/README.md)
+- [Linear Models and Estimable Contrasts](msc-62-linear-models-and-estimable-contrasts/README.md)
+- [Statistical Decision Theory](msc-62-statistical-decision-theory/README.md)
 
 <a name="mathematical-computing"></a>
 
