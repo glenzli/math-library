@@ -1445,3 +1445,95 @@ $$
 两端与中点残差等幅交错，且曲率处处等于二，(30.7) 两端均为 $(b-a)^2/8$，因此确为等号。
 
 </div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$\ell_0=(1-x)/2,\ell_1=(1+x)/2$。在 $[-1,1]$ 上二者均非负且和为一，故 $\Lambda(x)=1$ 恒成立，$\Lambda_1=1$。这是数据最大误差不会在区间内被放大的一个特例。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+三个 Lagrange 基按 $-1,0,1$ 排列为 $x(x-1)/2,1-x^2,x(x+1)/2$。在 $x\in[0,1]$ 上，第一项非正而其余非负，故 $\Lambda(x)=1+x-x^2$；在 $x\in[-1,0]$ 上，第三项非正而其余非负，故 $\Lambda(x)=1-x-x^2$。合并为 $1+|x|-x^2$，在 $x=\pm1/2$ 取得最大值 $5/4$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+由定理31.1，最坏误差为 $(1/100)(5/4)=1/80$。在 $x=1/2$，第一基为负、其余为正，故可取 $(e_0,e_1,e_2)=(-1/100,1/100,1/100)$。插值误差在 $x=1/2$ 恰为 $1/80$，达到统一最坏上界。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$D_2(t)=(1+2\cos t+\cos2t)/4$。分别取 $t=0,\pi/2,\pi,3\pi/2$，分子为 $4,0,0,0$，故核值为 $1,0,0,0$。移位到任一节点处同理保持基插值关系。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$\widehat\Lambda_4=1+(2/\pi)H_7$，其中 $H_7=363/140$。截断误差界 $2M\rho^{-N}/(\rho-1)=1/8$，所以 (31.13) 给
+$$
+ \|f-\mathcal I(y)\|_\infty\le
+       \frac18(1+\widehat\Lambda_4)
+       +\frac1{100}\widehat\Lambda_4
+       =\frac18+\frac{27}{200}
+                   \left(1+\frac{363}{70\pi}\right).
+$$
+因 $\pi>3$，右式小于 $1/8+(27/200)(1+363/210)=6907/14000<3/5$。第一部分为解析截断误差乘插值近似因子，第二部分为数据误差乘 Lebesgue 因子。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+首一节点因子 $x(x^2-1)$，导数在 $1,0,-1$ 分别为 $2,-1,2$，故 (32.1) 给 $(1/2,-1,1/2)$。在 (32.4) 中 $N=2$，端点半权、中间全权、符号交替，同样给 $(1/2,-1,1/2)$，比例恰为一。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+数据全为五时，分子为五倍的分母，只要分母非零，商就严格等于五。在节点若按数据值直接返回，也等于五。若准确权重整体乘 $-7$，分子和分母共同乘这一非零因子，商完全不变，故共同尺度不是重心插值的误差来源。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$\eta\Lambda_N\le2/100=1/50<1$，所以分母安全证书成立。代入 (32.11)，得到
+$$
+ \|\widetilde p-p\|_\infty
+ \le\frac{(101/100)\cdot2/200+(1/100)\cdot2\cdot3}
+             {1-2/100}
+ =\frac{701}{9800}<0.072 .
+$$
+这个数同时包含数据误差项与权重误差项，而不是只估计其中之一。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+准确插值为 $p(x)=(x+1)/2$。扰动有理式在非节点为
+$$
+ \widetilde p(x)
+ =\frac{2/(x-1)}{-1/(x+1)+2/(x-1)}
+ =\frac{2(x+1)}{x+3}.
+$$
+在 $[-1,1]$ 此商的简化分母非零，首尾极限仍为零、一。但 $\widetilde p(0)=2/3$，相对准确值 $p(0)=1/2$ 的差为 $1/6$，说明扰动权重保留通过节点的性质，却改变了区间内部的准确多项式。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+节点数三意味着 $N=2$。$\tau=2\epsilon/\Delta=(2/100)/(1/2)=1/25<1$，故节点仍互异。比例范围为
+$$
+ (1+\tau)^{-2}=(25/26)^2
+ \le\widehat\lambda_j/\lambda_j
+ \le(25/24)^2=(1-\tau)^{-2}.
+$$
+若只在原节点上误用权重，可由此得相对权重误差界；若同时移动节点，插值公式的分母中的自变量差及 Lagrange 基也发生变化，必须另行控制，不能用这个比例界单独认证整个插值误差。
+
+</div>

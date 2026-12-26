@@ -159,6 +159,16 @@
       "title": "第二十九章　什么时候“始终稳定并且能量账守恒”就等价于局部迟滞演化"
     },
     {
+      "id": "continuous-bv-sweeping-arc-length-and-set-stability",
+      "file": "30_continuous_bv_sweeping_arc_length_and_set_stability.md",
+      "title": "第三十章　当移动凸约束连续却没有普通速度时，怎样用总变差作为扫掠过程的时钟"
+    },
+    {
+      "id": "cadlag-bv-sweeping-step-projection-and-jump-rule",
+      "file": "31_cadlag_bv_sweeping_step_projection_and_jump_rule.md",
+      "title": "第三十一章　当移动凸约束突然跳跃，如何用投影规则定义与逼近有界变差扫掠解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

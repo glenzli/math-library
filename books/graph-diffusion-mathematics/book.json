@@ -194,6 +194,16 @@
       "title": "第三十六章　懒惰步和独立坐标混合怎样改变随机目标时间，超立方体中又会出现怎样的尺度"
     },
     {
+      "id": "reversible-markov-lumping-conditional-projection-and-spectrum",
+      "file": "37_reversible_markov_lumping_conditional_projection_and_spectrum.md",
+      "title": "第三十七章　把图上的多个状态合成一个状态时，什么时候仍得到精确的 Markov 链"
+    },
+    {
+      "id": "approximate-lumping-residual-and-coarse-fine-gap-bounds",
+      "file": "38_approximate_lumping_residual_and_coarse_fine_gap_bounds.md",
+      "title": "第三十八章　分块 Markov 性只有近似成立时，怎样认证块动力学误差与完整谱隙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

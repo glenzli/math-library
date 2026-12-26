@@ -44,6 +44,9 @@
 32. [第三十二章　矩阵相对熵的奇异边界与一般有限 Kraus 映射下的单调性](32_singular_matrix_relative_entropy_and_channel_pinsker.md)
 33. [第三十三章　迹距离很小时矩阵熵能差多少：有序谱的比较与最大耦合界](33_ordered_spectrum_distance_and_entropy_continuity.md)
 
+34. [第三十四章　有限矩阵状态的混合熵增加多少，何时完整保留了混合标签的熵](34_matrix_entropy_mixture_gap_and_orthogonal_support_equality.md)
+35. [第三十五章　标签与有限矩阵状态的互信息，如何约束测量读数及分量间的距离](35_flagged_state_relative_entropy_centroid_and_holevo_bound.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -65,3 +68,5 @@
 第三十章从分块逆压缩及其等号条件建立负对数的算子 Jensen 不等式、矩阵透视联合凸性和变分表达；第三十一章使用 Hilbert–Schmidt 左右乘算子把非交换相对熵表示为透视的二次型，从有限酉平均得到偏迹单调性和熵的强次可加性，并严格区分正定证明与半正定连续延拓。
 
 第三十二章建立半正定奇异参考下相对熵精确支撑与正定化极限，推广联合凸性、偏迹及有限 Kraus 映射单调性并证明尖锐矩阵 Pinsker 不等式；第三十三章从有序谱的迹距离比较和最大公共质量耦合证明有限维矩阵熵连续性证书、小距离等号及零特征值和维数导致的非 Lipschitz 障碍。
+
+第三十四章建立秩亏有限状态混合的熵缺口恒等式与上下界，通过正序 resolvent 等号严格刻画相同分量及两两正交支撑；第三十五章以标签块的联合相对熵和有限测量单调性证明 Holevo 界、完美标签区分条件、共同参考中心分解及迹距离与熵连续性证书。

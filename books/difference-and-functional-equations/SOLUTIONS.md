@@ -1887,3 +1887,138 @@ $$
 尾和相减立即给 $R(x)-R(x+1)=d(x)>0$。级数 (35.3) 首项为 $z^2/3$，其余项小于 $z^4/[3(1-z^2)]$，而 $xz\to1/2$，所以 $x^2d(x)\to1/12$。单有 $R(x)=O(x^{-1})$ 不足以得到差的精确极限；例如 $R(x)=c/x$ 对任意常数 $c$ 都符合该量级，但 $x^2(R(x)-R(x+1))\to c$。必须使用递推或更精确的余项结构确定常数。
 
 </div>
+
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+取 $q=1/2$，有 $[1]_q=1,[2]_q=3/2,[3]_q=7/4,[4]_q=15/8$。从归一化 $\Gamma_q(1)=1$ 出发逐次相乘，得
+
+$$
+ \Gamma_q(2)=1,\quad \Gamma_q(3)=3/2,\quad
+ \Gamma_q(4)=21/8,\quad \Gamma_q(5)=315/64.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+用 (36.2) 代入 $aq^N=1/128$、$1-q=1/2$，得
+
+$$
+ 0\le\log(a;q)_6-\log(a;q)_\infty
+ \le\frac{1/128}{(1/2)(127/128)}=\frac2{127}.
+$$
+
+每个被省略的乘子均严格在零、一之间，所以保留六项的近似乘积严格大于无穷乘积；这个对数尾项还给相对比值的上界 $\exp(2/127)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+由 (36.6) 宽度为
+
+$$
+ \frac12\log\frac{1-1/32}{1-1/16}
+ =\frac12\log\frac{31}{30}.
+$$
+
+由 (36.7) 上界为
+
+$$
+ \frac12\frac{(1/2)(1/16)}{1-1/16}=\frac1{60},
+$$
+
+与 $\log(31/30)\le1/30$ 一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+乘子的指数函数严格正、连续、一周期，且在 $x=1$ 等于一，故与原解相乘保持归一化和递推。若它在全正半轴对数凸，定理36.2 的唯一性要求它等于 $\Gamma_q$；但在 $x=1/4$，乘子为 $e^\eta\ne1$，矛盾。因此这个解不能在全域对数凸。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+对 $j\ge0$，$1-q^{x+j}\ge1-q^x$。于是 (36.4) 给
+
+$$
+ 0<g_q''(x)
+ \le\frac{(\log q)^2 q^x}{(1-q)(1-q^x)^2}\to0.
+$$
+
+严格凸只要求凸性不等式严格（此处由每个有限 $x$ 的二阶导数正保证），并不要求存在统一的正二阶导数下界。故远端曲率趋零与严格凸性无矛盾。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+由有限乘积消去公共因子，
+
+$$
+ c_n=\frac{(q^2;q)_n}{(q;q)_n}
+     =\frac{1-q^{n+1}}{1-q}
+$$
+
+（$n=0$ 也成立）。于是
+
+$$
+ H_{q^2}(z)=\frac1{1-q}
+       \left(\frac1{1-z}-\frac{q}{1-qz}\right)
+       =\frac1{(1-z)(1-qz)} .
+$$
+
+此值恰等于 $(q^2z;q)_\infty/(z;q)_\infty$，因为后者的分母比其分子多最前两个乘子。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+按定义，网格权乘函数值得到 $(1-q)\sum_{n\ge0}q^{n(r+1)}$。因 $r+1>0$，几何级数收敛，故
+
+$$
+ \int_0^1t^r\,d_qt
+ =\frac{1-q}{1-q^{r+1}}=\frac1{[r+1]_q}
+ \longrightarrow\frac1{r+1}.
+$$
+
+当 $r<0$ 时函数在零端无界，仍可用这个准确级数求和，而不必强行调用连续函数 Riemann 逼近。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由上一章题解，$\Gamma_q(2)=1,\Gamma_q(4)=21/8$，所以 $B_q(2,2)=8/21$。另一方面 $y=2$ 时 $(qt;q)_1=1-qt$，故由前题
+
+$$
+ B_q(2,2)=\int_0^1(t-qt^2)\,d_qt
+   =\frac1{[2]_q}-\frac{q}{[3]_q}
+   =\frac23-\frac27=\frac8{21}.
+$$
+
+两种计算吻合。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$x=y=1$ 时 $B_q(1,1)=1$，(37.9) 的乘积比为一，所以第 $n$ 个网格点 $2^{-n}$ 的质量为 $2^{-(n+1)}$。由 (37.10) 有
+
+$$
+ \mathbb E[T]=\frac1{[2]_q}=\frac23,\qquad
+ \mathbb E[T^2]=\frac1{[3]_q}=\frac47.
+$$
+
+故方差 $4/7-4/9=8/63$。由 (37.11) 也可直接得到 $(1/2)/((3/2)^2(7/4))=8/63$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对给定 $q$，取可数网格集 $E_q=\{q^n:n\ge0\}$，离散测度在该集上质量一，而具有 Lebesgue 密度的连续 Beta 测度在可数集上质量零。因此总变差距离至少一；两概率质量之差至多一，故恰等于一。弱收敛只控制每个固定连续函数的积分，并不控制所有可测集合的概率差的上确界；这里用来见证距离一的集合还可以随 $q$ 改变，所以并无矛盾。
+
+</div>

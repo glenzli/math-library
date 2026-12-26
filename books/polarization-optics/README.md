@@ -39,6 +39,9 @@
 29. [第二十九章　越来越多的圆周矩怎样揭示整个谱的平均对数：Szegő 极限](29_circle_log_density_duality_and_szego_limit.md)
 30. [第三十章　最大平均对数谱的密度究竟如何收敛，奇异质量又到哪里去了](30_circle_szego_density_convergence_and_singular_mass.md)
 
+31. [第三十一章　圆周正交多项式如何构造统一的五对角酉算子](31_circle_orthonormal_laurent_bases_and_cmv_factorization.md)
+32. [第三十二章　有限 CMV 矩阵如何精确终止，怎样从局部酉块验证离散相位谱的稳定性](32_finite_cmv_termination_moments_and_normal_spectral_stability.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -60,3 +63,5 @@
 第二十七章从有限矩 Hilbert 空间的酉补全得到最少原子求积及指定原子的 Christoffel 尖锐质量；第二十八章证明节点严格交错、再生核对角恒等式以及参数均匀混合恰好恢复最大平均对数连续谱。
 
 第二十九章建立一般圆周测度平均对数的连续变分表示与上半连续性，由有限最大平均对数谱弱收敛得到 Szegő 极小范数、反射参数乘积和 Toeplitz 行列式一阶极限；第三十章在有限平均对数下证明密度比值的定量强收敛、依测度收敛及含奇异质量的精确 L¹ 和总变差缺口，并由点质量混合例核验。
+
+第三十一章以标准化圆周反射递推构造两套交替 Laurent 正交基，精确证明无限 CMV 五对角酉块因子分解及循环矩读数；第三十二章在奇偶末索引上以标量边界相位精确终止有限 CMV，并证明局部块误差对正常谱节点集合及指定相位矩的稳定性证书。

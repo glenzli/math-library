@@ -259,6 +259,16 @@
       "title": "第四十九章　接近最优的仿射惯量，究竟能保证形状离椭圆有多近"
     },
     {
+      "id": "planar-polar-body-support-radial-area-and-affine-invariance",
+      "file": "50_planar_polar_body_support_radial_area_and_affine_invariance.md",
+      "title": "第五十章　凸体取极以后，为什么支撑函数的倒数成为径向函数，面积乘积又为何具有仿射不变性"
+    },
+    {
+      "id": "symmetric-planar-santalo-wirtinger-and-fourier-deficit",
+      "file": "51_symmetric_planar_santalo_wirtinger_and_fourier_deficit.md",
+      "title": "第五十一章　为什么中心对称平面凸体的面积乘积由椭圆最大化，一次 Wirtinger 不等式就足够"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

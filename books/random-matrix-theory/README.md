@@ -65,6 +65,40 @@
 55. [第五十五章　双对角 Gram 的整体谱：由局部反正弦分布拼成 MP 律](55_beta_laguerre_arcsine_mixture_mp_law.md)
 56. [第五十六章　多项式谱迹的波动：从有限闭路到高斯极限](56_beta_hermite_polynomial_trace_gaussian_limits.md)
 57. [第五十七章　换成 Chebyshev 多项式，谱迹波动为什么彼此独立](57_chebyshev_diagonalization_of_trace_fluctuations.md)
+58. [第五十八章　只改一个条目，谱迹最多能跳多少](58_beta_hermite_lipschitz_trace_variance.md)
+59. [第五十九章　不止多项式的谱迹：光滑检验函数与谱外对数行列式](59_beta_hermite_smooth_trace_clt_and_log_determinants.md)
+60. [第六十章　当排斥参数随维数缩小，半圆律会变成什么](60_high_temperature_beta_hermite_moment_limit.md)
+61. [第六十一章　同一个高温谱族的两端：半圆与正态](61_high_temperature_hermite_interpolation_and_moments.md)
+62. [第六十二章　双对角 Gram 的高温极限：慢变的 Gamma 链](62_high_temperature_beta_laguerre_moment_limit.md)
+63. [第六十三章　高温 Laguerre 从 MP 到零点：为什么均值并不随之消失](63_high_temperature_laguerre_ends_and_moment_escape.md)
+64. [第六十四章　秩一增量后的全部谱点：从交错反推出方向权重](64_rank_one_addition_interlacing_jacobian.md)
+65. [第六十五章　不断加入复高斯列：交错随机谱的多步转移](65_complex_rank_one_growth_gamma_transition.md)
+66. [第六十六章　从重根初谱开始增长：差商怎样消去零分母](66_confluent_initial_spectrum_gamma_growth.md)
+67. [第六十七章　非正交的谱核：多次添加如何得到有限秩相关函数](67_biorthogonal_kernel_for_complex_gram_growth.md)
+
+68. [非正规矩阵的谱点有多敏感：复 Schur 条件下的重叠乘积](68_ginibre_eigenvector_overlap_schur_product.md)
+69. [圆心处的非正规重叠：从径向 Gamma 到逆 Beta](69_ginibre_center_overlap_inverse_beta_law.md)
+
+70. [在圆盘的任意位置观测重叠：行列式与 Poisson 缺口](70_ginibre_overlap_intensity_and_poisson_deficit.md)
+71. [内区、圆周与外区的谱敏感性为何不同](71_ginibre_overlap_bulk_edge_exterior.md)
+
+72. [从酉矩阵裁下一角：矩阵球与平面谱的幂权](72_haar_unitary_truncation_matrix_ball_density.md)
+73. [截断酉矩阵的独立半径与非均匀极限圆盘](73_truncated_unitary_beta_radii_and_limiting_disk.md)
+
+74. [相乘的高斯矩阵：循环 Schur 分解为何只排斥乘积谱](74_ginibre_products_cyclic_schur_jacobian.md)
+75. [多张高斯阵的乘积谱：独立 Gamma 半径和幂律圆盘](75_ginibre_products_independent_gamma_radii.md)
+
+76. [矩阵阶数固定、乘积越来越长：特征值的对数增长率](76_long_ginibre_products_eigenvalue_logarithmic_exponents.md)
+77. [不跟踪特征向量的 Lyapunov 指数：用正交列的体积增长](77_long_ginibre_products_singular_lyapunov_exponents.md)
+
+78. [确定矩阵加高斯扰动：如何控制最小奇异值](78_gaussian_perturbation_directional_inverse_small_ball.md)
+79. [控制零附近的不只一个奇异值：对数行列式的可积性](79_gaussian_perturbation_intermediate_singular_log_integrability.md)
+
+80. [Hermitization：怎样用实轴上的奇异值读回平面谱](80_hermitization_logarithmic_potential_and_resolvent.md)
+81. [低秩改动会不会毁掉整片复谱：高斯平滑后的替换原理](81_gaussian_smoothed_low_rank_spectral_stability.md)
+
+82. [逐个替换矩阵条目：正则化对数行列式的 Lindeberg 比较](82_regularized_logdet_lindeberg_entry_replacement.md)
+83. [趋于零的高斯平滑也足以传递圆律吗](83_vanishing_gaussian_smoothing_circular_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -121,3 +155,29 @@
 第五十四章使用卡方集中与慢变三对角闭路，得到一般正参数 Hermite 模型的半圆律和谱边。第五十五章冻结 Laguerre 双对角因子，以局部反正弦混合的柯西变换识别 MP 律，并将两个确定谱边转移给随机矩阵。
 
 第五十六章将一般参数 Hermite 的多项式迹波动化成局部一次项，对精确中心化的统计证明联合高斯极限。第五十七章用两权正交多项式对角化协方差，得到独立的 Chebyshev 模态和方差公式。
+
+第五十八章用秩一谱位移和独立坐标重抽样建立 Lipschitz 谱迹的统一方差界。第五十九章经导数逼近延续到连续可微检验函数，并给出谱外对数行列式的显式高斯协方差与中心化边界。
+
+第六十章在 Hermite 高温尺度下用局部随机闭路、第四中心矩和指数矩确定唯一的极限谱律。第六十一章精确给出第二、第四矩，并由全部路径矩证明其两个端点分别为半圆与缩放后的标准正态。
+
+第六十二章在 Laguerre 高温尺度下保留共享 Gamma 变量，证明慢变路径矩决定几乎必然的极限谱。第六十三章给出其前三阶矩、无界支撑、大参数 MP 极限，以及小参数下弱收敛到零点但一阶矩逃逸的分数矩证明。
+
+第六十四章用特征多项式残数建立秩一正增量的交错双射和精确 Jacobian，并给固定强度、新谱的 Dirichlet 条件密度。第六十五章随机化强度，通过阶梯行列式与一维卷积，证明独立复高斯列连续添加的多步转移核和条件均匀中间谱。
+
+第六十六章在核光滑性所需的步数条件下，用组内差商处理重根初谱，得到合流密度并恢复单组 Laguerre。第六十七章由矩配对构造双正交投影核，证明所有相关函数和有限计数生成行列式，并区分幂等与自伴。
+
+第六十八章用简单特征值扰动导数定义重叠，再沿复 Schur 的独立列得到条件乘积。第六十九章在圆心条件谱中将剩余径向 Gamma 形状与指数因子配对，得到逆 Beta 精确律、二阶矩发散和逆 Gamma 极限。
+
+第七十章通过重叠权的一点强度、三对角矩与精确行列式递推，得到条件 Poisson 缺口均值并求均匀标签的总体均值。第七十一章从内区大数律、软边正态积分与圆外几何缺口得到三个严格的固定尺度条件均值极限。
+
+第七十二章从高斯列极分解推导全维截断 Haar 酉矩阵的矩阵球密度，并用 Schur 补逐列积分得到圆盘幂权谱密度。第七十三章求独立 Beta 半径表示和比例截断的非均匀极限圆盘，以二项尾排除固定距离的最大模离群点。
+
+第七十四章构造循环 Schur 旗标并计算联合下三角 Jacobian，导出复 Ginibre 乘积谱及标量乘积基准测度。第七十五章由独立 Gamma 乘积半径、有限阶矩与正交核方差证明固定因子数的幂律圆盘谱和最大模极限。
+
+第七十六章研究固定阶数的长复高斯乘积，通过独立 Gamma 对数、可求和尾界与排序联合中心极限求特征值模的指数。第七十七章用每步正交列体积的独立律、坐标外幂范数比较求全部奇异 Lyapunov 指数，并区分固定子空间高斯波动及各奇异值的联合波动问题。
+
+第七十八章由固定右端线性方程的高斯投影小球与独立随机测试方向得到统一最小奇异值和逆分数矩界。第七十九章以矩形行距离负矩、删行交错控制中间小奇异值，导出期待计数与零端对数可积性以及对数行列式收敛判据。
+
+第八十章建立平面对数势的分布 Laplace 反演、奇异值 Hermitization 块及正则化势预解式积分。第八十一章从非正规低秩反例出发，以奇异值秩比较、统一高斯对数尾及对数势反演证明共同高斯平滑下的低秩谱替换原理。
+
+第八十二章通过 Hermitization 的秩二单条目方向导数、二维矩匹配 Taylor 替换及重抽样方差界控制正则化势。第八十三章用小奇异值期待计数积分定量消除正则化，证明固定或缓慢趋零的独立高斯平滑圆律，并明确未平滑与更快下降强度的结论边界。

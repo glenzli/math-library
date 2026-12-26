@@ -41,6 +41,9 @@
 29. [第二十九章　相对熵之外的平方函数熵：两点与乘积图上的 Gross 对数 Sobolev 不等式](29_gross_log_sobolev_two_point_and_tensorization.md)
 30. [第三十章　扩散能把低阶范数压进高阶范数：Boolean 立方体上的锐超收缩](30_cube_hypercontractivity_and_low_degree_polynomial_norms.md)
 
+31. [第三十一章　立方体上的扩散谱怎样解释单坐标差分、方差和随机翻转后的相关性](31_boolean_walsh_coordinate_influence_and_noise_covariance.md)
+32. [第三十二章　超收缩怎样把分散的小坐标影响累积为全局方差的必要下界](32_boolean_hypercontractive_variance_kkl_and_block_example.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -66,3 +69,5 @@
 第二十七章精确化简两点可逆扩散熵耗散为双向相对熵，证明平衡对称时锐常数为两倍谱隙、偏权时严格降低且在非平衡点达到；第二十八章从条件熵凸性与切片分解证明乘积图的最优熵耗散常数为最慢坐标常数，适用于相关初态和隐式推进。
 
 第二十九章区分平方熵 Gross 对数 Sobolev 与修正熵耗散不等式，证明对称两点的锐常数及其乘积图张量化；第三十章由离散幂差、变化指数范数微分推导立方体锐超收缩关系及低次数 Walsh 多项式范数界。
+
+第三十一章把立方体坐标差分、影响量、方差和独立噪声的协方差统一为 Walsh 展开，并证明方差的精确坐标噪声积分；第三十二章由 Gross 超收缩与一二范数插值导出 Talagrand 型对数方差界、KKL 型最大影响界，并以独立分块 AND–OR 函数证明对数阶的匹配量级。

@@ -1347,3 +1347,85 @@ $$
 例如依次得到 $c_2=1/3,c_3=1/4,c_4=7/36$，往后无需额外选择规范坐标。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+非零二次多项式最多有两个实根，因此可选择某个内部开区间，使 $p$ 的绝对值有严格正下界且 $x(1-x)$ 亦严格正且有正下界。$\mu$ 对此区间有正质量，所以积分严格正。若支撑仅在 $\{0,1\}$，则 $x(1-x)$ 在整个支撑上为零，故对任意 $p$ 上述积分都为零，正定性消失。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+首一一次多项式 $p_1=x-a$ 与常数正交，其根为 $a$，Gaussian 规则为 $\delta_a$。Lobatto 在 $m=1$ 时只有两个端点，由权重和一及均值为 $a$，得到 $(1-a)\delta_0+a\delta_1$。两规则均有质量一、一次矩 $a$，且因 $0<a<1$ 权和节点满足要求。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+左 Radau 权为 $x$，首一多项式 $q_1=x-b/a$，因 $\int xq_1\,d\mu=b-(b/a)a=0$。节点为零与 $r=b/a$，一次矩约束给非零节点权 $a/r=a^2/b$、端点权 $1-a^2/b$。内部正质量确保 $0<a$、$b<a$（由 $x(1-x)$ 的正积分），且 $b>a^2$（方差严格正），所以 $0<b/a<1$，两个权均严格正。代入二次矩，$(a^2/b)(b/a)^2=b$，核对二次精确。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$\int p_2d\mu=1/3-1/2+1/6=0$，而 $\int xp_2d\mu=1/4-1/3+1/12=0$。解二次方程得根 $1/2\pm1/(2\sqrt3)$，两根和为一，故等权 $1/2$ 匹配一次矩 $1/2$。二次矩为 $(1/2)^2+(1/(2\sqrt3))^2=1/4+1/12=1/3$，正确。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+取 $v(x)=x(1-x)$，为次数二非负多项式，在两端点为零，在内部节点 $r$ 严格正。由三次精确性，
+$$
+ \int x(1-x)\,d\mu=a_r r(1-r),
+$$
+其中 $a_r$ 为内部节点权重。左侧严格正、$r(1-r)>0$，所以 $a_r>0$。这一证明不需使用可能达到四次的 Lagrange 基平方。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$f''=2>0$。上一章的一节点 Gaussian 为 $\delta_a$，两端点 Lobatto 为 $(1-a)\delta_0+a\delta_1$。代入 (33.2)，下界为 $a^2$、上界为 $a$，严格导数条件保证两端达到者分别唯一为上述测度。其凸组合得到全部中间值，所以这既是熟知的矩不等式，也是准确区间。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+因 $f''=-2<0$，对 $-f=x^2$ 应用定理33.2再将不等式反向，得到
+$$
+       -a\le\int -x^2\,d\nu\le-a^2 .
+$$
+下界由 Lobatto 规则唯一达到，上界由 Gaussian 规则唯一达到。改变导数符号改变 Hermite 余项符号，故上下界的角色互换。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$f'''=6>0$，所以左 Radau 为三阶矩下界达到者。由上一章习题32.3，内部节点 $b/a$、权 $a^2/b$，零点权 $1-a^2/b$。三次矩为
+$$
+ (a^2/b)(b/a)^3=b^2/a.
+$$
+于是精确下界为 $b^2/a$，严格正导数保证达到分布唯一，即 $(1-a^2/b)\delta_0+(a^2/b)\delta_{b/a}$，其权及节点已核对满足已知矩约束。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+令 $u=1/2,v=1/(2\sqrt3)$。Gaussian 两等权节点给四次矩
+$u^4+6u^2v^2+v^4=1/16+1/8+1/144=7/36$。Lobatto 三节点权 $1/6,2/3,1/6$ 给四次矩 $0+(2/3)/16+1/6=5/24$。故宽度为 $5/24-7/36=1/72$，均匀测度的四阶矩为 $1/5$，确实有 $7/36<1/5<5/24$。两端分别由对应规则的严格正导数极值定理给出。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$f''=e^x>0$，由定理33.2和 $m=1$ 的两种规则，精确区间为
+$$
+ e^a\le\int e^x\,d\nu\le(1-a)+ae.
+$$
+下界与上界唯一由 $\delta_a$、$(1-a)\delta_0+a\delta_1$ 达到。对于 $g(x)=1+x$，二阶导数恒为零，整个期望只由已知矩决定，恒为 $1+a$。每个相容的概率测度都达到该值，不能主张极值分布唯一。
+
+</div>

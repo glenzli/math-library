@@ -209,6 +209,16 @@
       "title": "第三十九章　每个支撑只采样有限个点，怎样实现完整次数重现并控制各阶导数误差"
     },
     {
+      "id": "general-degree-bspline-divided-differences-and-knot-insertion",
+      "file": "40_general_degree_bspline_divided_differences_and_knot_insertion.md",
+      "title": "第四十章　任意次数的样条怎样精确保形插结：从截断幂差商到相邻控制系数公式"
+    },
+    {
+      "id": "general-degree-collocation-total-nonnegativity-and-sign-variation",
+      "file": "41_general_degree_collocation_total_nonnegativity_and_sign_variation.md",
+      "title": "第四十一章　保形插结怎样证明任意次数配点矩阵的全非负和变号缩减"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

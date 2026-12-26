@@ -369,6 +369,106 @@
       "title": "第七十一章　直觉主义消去蕴涵时，为什么要交换一次左右"
     },
     {
+      "id": "relational-classical-interpolation-and-names",
+      "file": "72_relational_classical_interpolation_and_names.md",
+      "title": "第七十二章　插值式从别处借了名字，怎样再把名字绑定起来"
+    },
+    {
+      "id": "relational-intuitionistic-interpolation-and-quantifiers",
+      "file": "73_relational_intuitionistic_interpolation_and_quantifiers.md",
+      "title": "第七十三章　直觉主义一阶插值中，见证到底来自哪一侧"
+    },
+    {
+      "id": "monadic-types-without-equality",
+      "file": "74_monadic_types_without_equality.md",
+      "title": "第七十四章　只有一元关系且没有等号时，多少对象就足够"
+    },
+    {
+      "id": "monadic-equality-and-quantifier-rank",
+      "file": "75_monadic_equality_and_quantifier_rank.md",
+      "title": "第七十五章　能写下不等号以后，为什么仍只需有限多个代表"
+    },
+    {
+      "id": "monadic-counting-profiles-and-rank-normal-forms",
+      "file": "76_monadic_counting_profiles_and_rank_normal_forms.md",
+      "title": "第七十六章　截断类型表不仅能检查模型，还能写成一条公式"
+    },
+    {
+      "id": "finite-round-games-and-rank-equivalence",
+      "file": "77_finite_round_games_and_rank_equivalence.md",
+      "title": "第七十七章　有限回合的选点游戏，怎样检验量词能够分辨什么"
+    },
+    {
+      "id": "finite-linear-order-games-and-gap-thresholds",
+      "file": "78_finite_linear_order_games_and_gap_thresholds.md",
+      "title": "第七十八章　有限线序中，多一个元素要问几次才看得见"
+    },
+    {
+      "id": "balanced-interval-counting-and-rank-optimality",
+      "file": "79_balanced_interval_counting_and_rank_optimality.md",
+      "title": "第七十九章　把计数句从逐个数，改成向两侧平衡地问"
+    },
+    {
+      "id": "finite-multiset-ordinal-descent",
+      "file": "80_finite_multiset_ordinal_descent.md",
+      "title": "第八十章　一个大任务分出许多小任务，什么量才真的在下降"
+    },
+    {
+      "id": "gentzen-cut-height-majorants",
+      "file": "81_gentzen_cut_height_majorants.md",
+      "title": "第八十一章　消切虽然终止，还能估计新证明有多高吗"
+    },
+    {
+      "id": "finite-intuitionistic-prime-contexts",
+      "file": "82_finite_intuitionistic_prime_contexts.md",
+      "title": "第八十二章　有限子公式中，怎样造出直觉主义命题逻辑的全部反模型见证"
+    },
+    {
+      "id": "intuitionistic-tree-countermodels-and-height",
+      "file": "83_intuitionistic_tree_countermodels_and_height.md",
+      "title": "第八十三章　把反模型变成树时，哪些分支和层数真的不能省"
+    },
+    {
+      "id": "godel-dummett-linear-kripke-completeness",
+      "file": "84_godel_dummett_linear_kripke_completeness.md",
+      "title": "第八十四章　给直觉主义推导加上一条公理，为什么所有未来世界都可以排成直线"
+    },
+    {
+      "id": "finite-godel-chains-and-sharp-degrees",
+      "file": "85_finite_godel_chains_and_sharp_degrees.md",
+      "title": "第八十五章　线性信息世界可以用多少级真值表示"
+    },
+    {
+      "id": "glivenko-and-stable-conclusions",
+      "file": "86_glivenko_and_stable_conclusions.md",
+      "title": "第八十六章　经典命题证明何时只须给结论添两层否定"
+    },
+    {
+      "id": "double-negation-nucleus-and-booleanization",
+      "file": "87_double_negation_nucleus_and_booleanization.md",
+      "title": "第八十七章　双重否定究竟把哪些直觉主义真值压成了布尔真值"
+    },
+    {
+      "id": "godel-modal-translation-and-persistence",
+      "file": "88_godel_modal_translation_and_persistence.md",
+      "title": "第八十八章　用方框把经典的局部真假变成直觉主义的持久信息"
+    },
+    {
+      "id": "s4-canonical-models-and-transitive-filtration",
+      "file": "89_s4_canonical_models_and_transitive_filtration.md",
+      "title": "第八十九章　从一条不能证明的模态公式造出有限自反传递反模型"
+    },
+    {
+      "id": "definitional-cnf-and-unique-extensions",
+      "file": "90_definitional_cnf_and_unique_extensions.md",
+      "title": "第九十章　把一条大公式拆成许多小子句，为什么不必指数地展开"
+    },
+    {
+      "id": "tree-resolution-and-falsifying-decision-trees",
+      "file": "91_tree_resolution_and_falsifying_decision_trees.md",
+      "title": "第九十一章　归结证明的最少叶子，为什么等于找冲突的最少决策分支"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

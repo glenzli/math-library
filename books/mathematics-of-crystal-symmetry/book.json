@@ -189,6 +189,16 @@
       "title": "第三十五章　四面体点群的显式不变量与旋转后保留的镜映奇部分"
     },
     {
+      "id": "tetrahedral-orbit-space-discriminant-and-chirality",
+      "file": "36_tetrahedral_orbit_space_discriminant_and_chirality.md",
+      "title": "第三十六章　四面体不变量能否找回轨道：判别式、半代数商空间与镜映分支"
+    },
+    {
+      "id": "tetrahedral-spherical-quotient-jacobian-and-moments",
+      "file": "37_tetrahedral_spherical_quotient_jacobian_and_moments.md",
+      "title": "第三十七章　均匀球面如何变成不变量区域上的非均匀面积：四面体商的 Jacobian 与矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

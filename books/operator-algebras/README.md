@@ -61,6 +61,28 @@
 53. [弱闭理想为什么一定切出一个中心分量](53_central_support_and_closed_von_neumann_ideals.md)
 54. [两个投影怎样在中心分量上比较大小](54_murray_von_neumann_projection_comparison.md)
 55. [投影能装下自己的一部分，什么才叫无限](55_projection_schroeder_bernstein_and_infinite_projections.md)
+56. [群的共轭类为什么决定弱闭代数的中心](56_group_von_neumann_algebras_and_icc_factors.md)
+57. [有有限迹的因子为什么只有离散和连续两种投影刻度](57_finite_factors_minimal_projections_and_trace_scales.md)
+58. [保迹条件期望怎样从平方误差最小化得到](58_trace_preserving_expectations_in_finite_von_neumann_algebras.md)
+59. [交替保留两份信息为什么最终只剩交代数](59_alternating_expectations_and_intersection_convergence.md)
+60. [迹平方空间的左乘与右乘为何互为交换子](60_tracial_standard_representation_and_bounded_vectors.md)
+61. [正规泛函怎样成为迹密度与正向量](61_trace_l1_predual_and_positive_vector_representations.md)
+62. [改用一份不交换的密度，模演化从哪里来](62_tracial_modular_operators_for_bounded_densities.md)
+63. [对数的不等式与保迹粗粒化的熵](63_operator_logarithm_and_relative_entropy_for_expectations.md)
+64. [没有有界密度时怎样定义取伴随的模算子](64_cyclic_separating_vectors_and_closed_tomita_operators.md)
+65. [一个对角密度如何产生真正无界的模算子](65_unbounded_diagonal_modular_operators_on_hilbert_schmidt_space.md)
+66. [当群不断改变观测量，怎样建立交叉积](66_discrete_crossed_products_and_fourier_coefficients.md)
+67. [Følner 窗口怎样保住交叉积的全部协变表示](67_amenable_discrete_actions_and_nuclear_crossed_products.md)
+68. [Hilbert $C^*$ 模怎样把内积和矩阵同时推广](68_hilbert_cstar_modules_and_adjointable_operators.md)
+69. [满角怎样保留代数的模结构](69_full_corners_and_morita_equivalence.md)
+70. [无限列模上的紧矩阵怎样通过有限截断识别](70_standard_infinite_hilbert_modules_and_compact_matrices.md)
+71. [模紧算子如何决定全部可伴随算子](71_hilbert_module_multiplier_algebras_and_strict_convergence.md)
+72. [怎样从可数生成向量构造正的稠密作用算子](72_countably_generated_hilbert_modules_and_positive_frames.md)
+73. [可数生成的模怎样吸收标准无限列模](73_kasparov_stabilization_by_resolvent_telescope.md)
+74. [什么时候一个 Hilbert 模真的是有限投影切出的列模](74_finitely_generated_projective_hilbert_modules.md)
+75. [为什么满角保留投影的稳定等价类](75_full_corner_invariance_of_projection_k_theory.md)
+76. [酉元的稳定路径类为什么组成交换群](76_stable_unitary_paths_and_k1_group.md)
+77. [怎样把满角中的稳定酉元搬来搬去](77_full_corner_invariance_of_unitary_k_theory.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -107,3 +129,25 @@
 第五十二章在弱闭代数中构造投影格、支撑和极分解；第五十三章以中心支撑比较两角，并区分弱闭理想的中心块与弱闭遗传子代数的一般角。
 
 第五十四章用中心支撑证明 von Neumann 投影比较；第五十五章拼接两次单向比较，并区分有限、无限和真无限投影。
+
+第五十六章建立群 von Neumann 代数的正则迹、群系数与 ICC 因子判据；第五十七章用极小投影与连续迹刻度区分有限矩阵和 II₁ 型因子，并证明归一化迹唯一性。
+
+第五十八章从迹平方投影构造保迹正规条件期望；第五十九章证明交替期望收敛到交代数，并计算其统一迹平方速率。
+
+第六十章证明迹平方表示的左右乘法互为交换子；第六十一章用迹 L¹ 完备化识别预对偶，并以平方根估计构造正规正泛函的向量表示。
+
+第六十二章计算有界可逆密度的模算子、自同构、复时间关系及中心化子；第六十三章证明算子逆/对数不等式、有限矩阵相对熵和固定参考密度的保迹分解。
+
+第六十四章从循环分离向量构造闭 Tomita 算子及正自伴因子；第六十五章在 Hilbert–Schmidt 模型精确求无界模算子的定义域、谱和强连续演化。
+
+第六十六章构造一般离散群约化交叉积及忠实期望和 Fourier 系数；第六十七章用 Følner 窗口计算全与约化范数，并把完全正矩阵逼近和核性传到交叉积。
+
+建立代数值内积不等式、可伴随与模紧算子的矩阵表示，并证明满投影、联结代数及强 Morita 等价的有限列模构造。
+
+构造标准无限列模，刻画紧矩阵的有限截断判据，并用双中心化子恢复可伴随算子，证明有界网严格收敛的逐向量双侧刻画。
+
+证明可数生成模与序列逼近单位等价，显式构造可伴随等距嵌入、Kasparov 稳定化及 Parseval 模框架。
+
+刻画代数有限生成、有限 Parseval 框架和投射模同构；用矩形部分等距证明含幺代数满矩阵角的投影幺半群与 K0 正部分不变。
+
+构造稳定酉元交换群及指数、极分解路径判据，利用部分等距转移显式证明满角 K1 不变性。

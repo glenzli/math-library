@@ -41,6 +41,9 @@
 30. [第三十章　前三个区间矩固定后，第四阶矩的边界为何分别由两点和三点实现](30_interval_fourth_moment_gaussian_lobatto_extremizers.md)
 31. [第三十一章　从嵌套矩区间提取无量纲坐标：前四阶规范矩](31_interval_canonical_moment_width_and_reflection.md)
 
+32. [第三十二章　任意阶区间矩怎样确定 Gaussian、Radau 和 Lobatto 三类正权求积](32_general_interval_positive_quadrature_gauss_radau_lobatto.md)
+33. [第三十三章　为什么这些正权规则恰好给矩约束下函数期望的两个极值](33_hermite_sign_moment_functional_extrema_and_uniqueness.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -62,3 +65,5 @@
 第二十八章用紧矩凸包证明广义矩问题的有限原子最优分布、无间隙仿射上界及相对内部达到性，给边界对偶不取等例；第二十九章精确求区间三阶截断矩的两个二原子端点、取等多项式及两个二阶 PSD 充要判据。
 
 第三十章给出有界区间四阶矩精确条件范围、正交二次多项式的二节点下极值和区间局部化权的三节点上极值及完整半正定证书；第三十一章用前四阶规范矩统一条件区间宽度的乘积递推、坐标化、端点退化和反射奇偶法则。
+
+第三十二章在明确的区间内部正质量假设下，由已知矩构造任意阶 Gaussian、Radau、Lobatto 正权求积并证明节点、权及精确性；第三十三章用带重数 Hermite 余项的符号给相应光滑期望的精确极值及唯一性，导出下一阶矩条件区间的正交多项式平方范数宽度表达。

@@ -289,6 +289,116 @@
       "title": "第五十五章　投影能装下自己的一部分，什么才叫无限"
     },
     {
+      "id": "group-von-neumann-algebras-and-icc-factors",
+      "file": "56_group_von_neumann_algebras_and_icc_factors.md",
+      "title": "第五十六章　群的共轭类为什么决定弱闭代数的中心"
+    },
+    {
+      "id": "finite-factors-minimal-projections-and-trace-scales",
+      "file": "57_finite_factors_minimal_projections_and_trace_scales.md",
+      "title": "第五十七章　有有限迹的因子为什么只有离散和连续两种投影刻度"
+    },
+    {
+      "id": "trace-preserving-expectations-in-finite-von-neumann-algebras",
+      "file": "58_trace_preserving_expectations_in_finite_von_neumann_algebras.md",
+      "title": "第五十八章　保迹条件期望怎样从平方误差最小化得到"
+    },
+    {
+      "id": "alternating-expectations-and-intersection-convergence",
+      "file": "59_alternating_expectations_and_intersection_convergence.md",
+      "title": "第五十九章　交替保留两份信息为什么最终只剩交代数"
+    },
+    {
+      "id": "tracial-standard-representation-and-bounded-vectors",
+      "file": "60_tracial_standard_representation_and_bounded_vectors.md",
+      "title": "第六十章　迹平方空间的左乘与右乘为何互为交换子"
+    },
+    {
+      "id": "trace-l1-predual-and-positive-vector-representations",
+      "file": "61_trace_l1_predual_and_positive_vector_representations.md",
+      "title": "第六十一章　正规泛函怎样成为迹密度与正向量"
+    },
+    {
+      "id": "tracial-modular-operators-for-bounded-densities",
+      "file": "62_tracial_modular_operators_for_bounded_densities.md",
+      "title": "第六十二章　改用一份不交换的密度，模演化从哪里来"
+    },
+    {
+      "id": "operator-logarithm-and-relative-entropy-for-expectations",
+      "file": "63_operator_logarithm_and_relative_entropy_for_expectations.md",
+      "title": "第六十三章　对数的不等式与保迹粗粒化的熵"
+    },
+    {
+      "id": "cyclic-separating-vectors-and-closed-tomita-operators",
+      "file": "64_cyclic_separating_vectors_and_closed_tomita_operators.md",
+      "title": "第六十四章　没有有界密度时怎样定义取伴随的模算子"
+    },
+    {
+      "id": "unbounded-diagonal-modular-operators-on-hilbert-schmidt-space",
+      "file": "65_unbounded_diagonal_modular_operators_on_hilbert_schmidt_space.md",
+      "title": "第六十五章　一个对角密度如何产生真正无界的模算子"
+    },
+    {
+      "id": "discrete-crossed-products-and-fourier-coefficients",
+      "file": "66_discrete_crossed_products_and_fourier_coefficients.md",
+      "title": "第六十六章　当群不断改变观测量，怎样建立交叉积"
+    },
+    {
+      "id": "amenable-discrete-actions-and-nuclear-crossed-products",
+      "file": "67_amenable_discrete_actions_and_nuclear_crossed_products.md",
+      "title": "第六十七章　Følner 窗口怎样保住交叉积的全部协变表示"
+    },
+    {
+      "id": "hilbert-cstar-modules-and-adjointable-operators",
+      "file": "68_hilbert_cstar_modules_and_adjointable_operators.md",
+      "title": "第六十八章　Hilbert $C^*$ 模怎样把内积和矩阵同时推广"
+    },
+    {
+      "id": "full-corners-and-morita-equivalence",
+      "file": "69_full_corners_and_morita_equivalence.md",
+      "title": "第六十九章　满角怎样保留代数的模结构"
+    },
+    {
+      "id": "standard-infinite-hilbert-modules-and-compact-matrices",
+      "file": "70_standard_infinite_hilbert_modules_and_compact_matrices.md",
+      "title": "第七十章　无限列模上的紧矩阵怎样通过有限截断识别"
+    },
+    {
+      "id": "hilbert-module-multiplier-algebras-and-strict-convergence",
+      "file": "71_hilbert_module_multiplier_algebras_and_strict_convergence.md",
+      "title": "第七十一章　模紧算子如何决定全部可伴随算子"
+    },
+    {
+      "id": "countably-generated-hilbert-modules-and-positive-frames",
+      "file": "72_countably_generated_hilbert_modules_and_positive_frames.md",
+      "title": "第七十二章　怎样从可数生成向量构造正的稠密作用算子"
+    },
+    {
+      "id": "kasparov-stabilization-by-resolvent-telescope",
+      "file": "73_kasparov_stabilization_by_resolvent_telescope.md",
+      "title": "第七十三章　可数生成的模怎样吸收标准无限列模"
+    },
+    {
+      "id": "finitely-generated-projective-hilbert-modules",
+      "file": "74_finitely_generated_projective_hilbert_modules.md",
+      "title": "第七十四章　什么时候一个 Hilbert 模真的是有限投影切出的列模"
+    },
+    {
+      "id": "full-corner-invariance-of-projection-k-theory",
+      "file": "75_full_corner_invariance_of_projection_k_theory.md",
+      "title": "第七十五章　为什么满角保留投影的稳定等价类"
+    },
+    {
+      "id": "stable-unitary-paths-and-k1-group",
+      "file": "76_stable_unitary_paths_and_k1_group.md",
+      "title": "第七十六章　酉元的稳定路径类为什么组成交换群"
+    },
+    {
+      "id": "full-corner-invariance-of-unitary-k-theory",
+      "file": "77_full_corner_invariance_of_unitary_k_theory.md",
+      "title": "第七十七章　怎样把满角中的稳定酉元搬来搬去"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

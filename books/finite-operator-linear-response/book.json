@@ -179,6 +179,16 @@
       "title": "第三十三章　迹距离很小时矩阵熵能差多少：有序谱的比较与最大耦合界"
     },
     {
+      "id": "matrix-entropy-mixture-gap-and-orthogonal-support-equality",
+      "file": "34_matrix_entropy_mixture_gap_and_orthogonal_support_equality.md",
+      "title": "第三十四章　有限矩阵状态的混合熵增加多少，何时完整保留了混合标签的熵"
+    },
+    {
+      "id": "flagged-state-relative-entropy-centroid-and-holevo-bound",
+      "file": "35_flagged_state_relative_entropy_centroid_and_holevo_bound.md",
+      "title": "第三十五章　标签与有限矩阵状态的互信息，如何约束测量读数及分量间的距离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

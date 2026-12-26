@@ -2384,6 +2384,96 @@
       "file": "472_polymatroid_intersection_minmax_and_threshold_duality.md"
     },
     {
+      "id": "spanning-tree-polytope-and-partition-packing",
+      "title": "第四百七十三章　生成树多面体与划分打包定理：一张图能够同时容纳多少棵互不争用边的生成树？",
+      "file": "473_spanning_tree_polytope_and_partition_packing.md"
+    },
+    {
+      "id": "metric-tsp-subtour-relaxation-and-christofides",
+      "title": "第四百七十四章　度量旅行商、子圈松弛与 Christofides 近似：如何把低成本连接结构补成一条闭合巡回？",
+      "file": "474_metric_tsp_subtour_relaxation_and_christofides.md"
+    },
+    {
+      "id": "t-joins-parity-corrections-and-metric-matching",
+      "title": "第四百七十五章　奇偶修正、T-联接与最短路匹配：只指定哪些顶点应具有奇度时，怎样找最便宜的边集？",
+      "file": "475_t_joins_parity_corrections_and_metric_matching.md"
+    },
+    {
+      "id": "undirected-directed-postman-and-min-cost-balancing",
+      "title": "第四百七十六章　无向与有向邮递员巡回：怎样最省成本地补齐 Euler 遍历条件？",
+      "file": "476_undirected_directed_postman_and_min_cost_balancing.md"
+    },
+    {
+      "id": "weighted-set-cover-greedy-dual-fitting-and-gap",
+      "title": "第四百七十七章　加权集合覆盖、调和贪心与对偶装配：怎样让每个新覆盖元素分担恰当的成本？",
+      "file": "477_weighted_set_cover_greedy_dual_fitting_and_gap.md"
+    },
+    {
+      "id": "vertex-cover-half-integrality-persistence-and-kernel",
+      "title": "第四百七十八章　顶点覆盖的半整数松弛、持久性与核化：怎样提前确定一些必须保留或可以排除的顶点？",
+      "file": "478_vertex_cover_half_integrality_persistence_and_kernel.md"
+    },
+    {
+      "id": "bounded-frequency-set-cover-primal-dual",
+      "title": "第四百七十九章　有限频率集合覆盖与原始对偶算法：每个元素的候选集合不多时，为什么只需常数倍费用？",
+      "file": "479_bounded_frequency_set_cover_primal_dual.md"
+    },
+    {
+      "id": "randomized-cover-rounding-alteration-derandomization",
+      "title": "第四百八十章　覆盖的随机舍入、修补与条件期望：如何让分数覆盖转化为总能成功的离散选择？",
+      "file": "480_randomized_cover_rounding_alteration_derandomization.md"
+    },
+    {
+      "id": "metric-facility-location-primal-dual-pruning",
+      "title": "第四百八十一章　度量设施选址、原始对偶价格与冲突裁剪：怎样避免为同一个客户重复支付多家设施？",
+      "file": "481_metric_facility_location_primal_dual_pruning.md"
+    },
+    {
+      "id": "metric-k-center-and-k-supplier-thresholds",
+      "title": "第四百八十二章　度量 k-中心与 k-供应者：怎样用分离点证书控制最坏服务距离？",
+      "file": "482_metric_k_center_and_k_supplier_thresholds.md"
+    },
+    {
+      "id": "metric-k-median-single-swap-local-search",
+      "title": "第四百八十三章　度量 k-中位数与单交换局部搜索：没有全局最优证明时，一次换一个服务点能保证多好？",
+      "file": "483_metric_k_median_single_swap_local_search.md"
+    },
+    {
+      "id": "multiway-cut-isolating-cuts-and-path-relaxation",
+      "title": "第四百八十四章　多终端割、隔离割与路径松弛：怎样用多个二终端最小割分离一组终端？",
+      "file": "484_multiway_cut_isolating_cuts_and_path_relaxation.md"
+    },
+    {
+      "id": "maximum-concurrent-flow-and-sparsest-cut-metric-duality",
+      "title": "第四百八十五章　最大并发多商品流与稀疏割度量对偶：为什么同时传输许多需求会引入全图距离？",
+      "file": "485_maximum_concurrent_flow_and_sparsest_cut_metric_duality.md"
+    },
+    {
+      "id": "l1-metric-rounding-and-logarithmic-flow-cut-gap",
+      "title": "第四百八十六章　割锥舍入与对数流割间隙：如何从分数距离找到一条真正稀疏的割？",
+      "file": "486_l1_metric_rounding_and_logarithmic_flow_cut_gap.md"
+    },
+    {
+      "id": "multicut-path-relaxation-and-region-growing",
+      "title": "第四百八十七章　多重割的路径松弛与区域增长：怎样连续切下小区域并控制总割费？",
+      "file": "487_multicut_path_relaxation_and_region_growing.md"
+    },
+    {
+      "id": "tree-multicut-random-shift-rounding-and-gap",
+      "title": "第四百八十八章　树上的多重割与随机深度阈值：唯一连接路径为什么带来二倍而非对数近似？",
+      "file": "488_tree_multicut_random_shift_rounding_and_gap.md"
+    },
+    {
+      "id": "unsplittable-path-rounding-and-congestion-bounds",
+      "title": "第四百八十九章　不可分路径的随机舍入与拥塞界：每个商品只允许走一条路径时，怎样控制网络边的过载？",
+      "file": "489_unsplittable_path_rounding_and_congestion_bounds.md"
+    },
+    {
+      "id": "bounded-length-disjoint-path-packing-and-alterations",
+      "title": "第四百九十章　有界长度的加权不相交路径打包：与其允许拥塞，能否只保留足够多的互斥路由？",
+      "file": "490_bounded_length_disjoint_path_packing_and_alterations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

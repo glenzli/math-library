@@ -2710,3 +2710,1059 @@ $$
 **55.5 解。** 若 $v^*v=p$、$vv^*\le q$，则 $z(q)v=v$，因为 $z(q)$ 覆盖 $v$ 的末投影。由 $z(q)$ 中心得到 $z(q)p=z(q)v^*v=v^*z(q)v=p$，即 $p\le z(q)$。中心支撑的最小性给 $z(p)\le z(q)$。若 $p\sim q$，再用 $v^*$ 得反向不等式，故两者相等。取 $M_2(\mathbb C)\oplus\mathbb C$ 中的 $p=E_{11}\oplus1$ 和 $q=I_2\oplus1$。二者在每块均非零，所以共同的中心支撑是整个单位；但在第一块秩是一与二，故不等价。
 
 </div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1 解。** 因 $G$ 有限，所有群多项式构成有限维子空间，已弱算子闭，所以 $L(G)$ 就等于其线性张成。三个共轭类分别是单位、换位、三循环，由定理 56.4 证明中的中心系数刻画，中心恰为 $I,s,t$ 的线性张成。每个换位平方为单位，六个由两个不同换位组成的有序积都是三循环；将两个因子的次序反过来得到逆元，所以两个三循环各出现三次。故 $s^2=3I+3t$。固定一个三循环后，右乘它将三个换位置换（各积仍为奇置换且不重复），两个三循环各给一份和，故 $st=2s$。若 $c$ 是其中一个三循环，则另一个是 $c^{-1}=c^2$，所以
+$$
+t^2=(\lambda_c+\lambda_{c^{-1}})^2=2I+\lambda_c+\lambda_{c^{-1}}=2I+t.
+$$
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2 解。** $T\delta_y=\sum_g a_g\delta_{gy}$。取第 $x$ 个坐标，只在 $g=xy^{-1}$ 时保留系数，所以得到 $\langle\delta_x,T\delta_y\rangle=a_{xy^{-1}}$。又 $T^*=\sum_g\overline{a_g}\lambda_{g^{-1}}$，因此 $\widehat{T^*}(h)=\overline{a_{h^{-1}}}$。由 (56.1) 的平方和公式和映射 $h\mapsto h^{-1}$ 是双射，
+$$
+\tau(TT^*)=\sum_h|a_{h^{-1}}|^2=\sum_h |a_h|^2=\tau(T^*T).
+$$
+若把 $xy^{-1}$ 改作 $y^{-1}x$，不交换时一般会读到另一个不同的群元素。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3 解。** 由于 $z$ 是中心群元，有 $\lambda_g\lambda_z=\lambda_z\lambda_g$ 对每个 $g$ 成立，故定理 56.4 的证明给 $\lambda_z$ 位于 $L(G)$ 的中心。由于 $\lambda_z\delta_e=\delta_z$ 且 $z\ne e$，它不是标量单位。若 $G$ 交换，则群多项式两两交换；固定一个多项式把另一因子弱逼近，再固定任意已得到的元素把第一因子弱逼近，交换等式保持，因此 $L(G)$ 交换。交换代数的中心就是自身，所以要成为因子必须等于 $\mathbb CI$。只要有非单位元素，上面的中心元即否定这一点；反之平凡群的代数确是 $\mathbb C$，是因子。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4 解。** 若 $g$ 的约化词首字母为 $u$、末字母为 $v$，从四个字母（两生成元及其逆）中选 $s\notin\{u^{-1},v\}$，至少还剩两个选择。则 $s$ 与 $g$ 起始相接处不会消去，而 $g$ 末尾与 $s^{-1}$ 相接处也不会消去。并且 $s^m$ 自身以及 $s^{-m}$ 自身均不含相邻逆字母。所以这个共轭词的约化长度是 $\ell(g)+2m$，对 $m\ge1$ 彼此不同，对应不同群元素。每个 $g\ne e$ 的共轭类由此无限，定理 56.4 给 $L(F_2)$ 是因子。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5 解。** 由单位向量读数，
+$$
+\tau(S^*T)=\langle S\delta_e,T\delta_e\rangle
+=\sum_g\overline{\widehat S(g)}\widehat T(g).
+$$
+两族系数都平方可和，因此右侧绝对可和，由 Cauchy–Schwarz 控制。$T_F$ 的群系数在 $F$ 内与 $T$ 相同、外部为零，所以 (56.1) 给
+$$
+\tau((T-T_F)^*(T-T_F))=\sum_{g\notin F}|\widehat T(g)|^2.
+$$
+平方和有限，故给任意 $\varepsilon>0$ 可取有限 $F_0$ 使尾和小于 $\varepsilon$。当 $F\supseteq F_0$，尾和也小于 $\varepsilon$，证明所述网收敛。这里只得到迹平方范数收敛，没有比较算子范数所需的上界。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**57.1 解。** 投影由酉基变换化为 $\operatorname{diag}(\underbrace{1,\ldots,1}_{r},0,\ldots,0)$，其中 $r$ 为整数秩，归一化迹为 $r/n$。这些值都可用对角投影取到，所以集合恰为 $\{0,1/n,\ldots,1\}$。非零投影极小当且仅当秩为一，因为秩至少为二时可截取一条真直线，而秩一投影下没有非零的真子投影，因此极小投影迹为 $1/n$。同秩投影可用各自的正交基构造部分等距（练习 54.1）；不同秩则不能在两个像空间之间建立等距双射，故不等价。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**57.2 解。** 由连续迹刻度，先取 $p_1$ 的迹为 $1/n$；若已取正交 $p_1,\ldots,p_k$，剩余投影的迹是 $1-k/n$，在其中再取迹为 $1/n$ 的子投影。这样得到 $n$ 份。它们和的迹为一，忠实性给和为单位。推论 54.4 说明各 $p_i$ 等价，故可取 $v_i^*v_i=p_1$、$v_iv_i^*=p_i$。令 $e_{ij}=v_iv_j^*$，验证 $e_{ij}e_{kl}=\delta_{jk}e_{il}$、$e_{ij}^*=e_{ji}$，且对角和为一。逐项乘 $v_i^*,v_j$ 可确认这些矩阵单位线性无关，于是它们的线性张成是一个含幺的 $M_n(\mathbb C)$ 副本。这个副本里的秩一投影是相对于副本而言的极小投影，而在 $M$ 里不极小：由命题 57.2 它下面还能找迹 $1/(2n)$ 的非零真子投影。所以副本不是整个 $M$。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**57.3 解。** 按给定次序逐项构造：从 $p$ 中先取迹 $t_1$ 的 $q_1$；若已得到 $q_1,\ldots,q_{k-1}$，则剩余投影 $p-\sum_{i<k}q_i$ 的迹为 $\tau(p)-\sum_{i<k}t_i\ge t_k$，用命题 57.2 取其中的 $q_k$。这样每次新投影都与此前各项正交。当 $t_k=0$ 时就取零。余下投影是 $p-\sum_i q_i$，迹为 $\tau(p)-\sum_i t_i$。等价必要地要求所有迹相同，反过来若所有规定的迹都相同，则构造完成后由推论 54.4 它们两两等价；这包括全为零的情形。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**57.4 解。** 由定义 $q_0=I$、$q_4=0$。在 $j=1,2,3$ 时，正部的支撑只保留严格大于 $j/4$ 的特征值所对应坐标，所以
+$$
+q_1=\operatorname{diag}(0,0,1,1),\qquad
+q_2=q_3=\operatorname{diag}(0,0,0,1).
+$$
+第三个坐标的特征值 $1/2$ 恰等于 $j=2$ 的阈值，于是它不在 $q_2$ 中。代入分块和得 $b_4=\operatorname{diag}(0,0,1/4,3/4)$，从而 $a-b_4=\operatorname{diag}(0,1/5,1/4,1/4)$，范数为 $1/4$。本例说明一般误差上界为 $1/m$ 而非严格小于 $1/m$；使用正部支撑时，精确落在网格右端点的谱值可能被前一块记录。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**57.5 解。** 命题 56.2 给 $L(G)$ 的忠实正规迹，练习 56.4 证明自由群 $F_2$ 满足 ICC，故 $L(F_2)$ 是因子。群元素无限，而任何有限线性关系 $\sum_g a_g\lambda_g=0$ 在 $\delta_e$ 上给 $\sum_g a_g\delta_g=0$，迫使各系数都为零，所以 $L(F_2)$ 无限维。若它有极小投影，命题 57.1 就会给一个有限矩阵代数的同构，与无限维矛盾。因此它没有极小投影，是本章意义下的 $\mathrm{II}_1$ 因子。由推论 54.4，两个投影等价当且仅当正则迹相等；由命题 57.2 取 $p=1$，投影可取的迹值恰为整个 $[0,1]$。定理 57.3 还说明其归一化迹态唯一。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+**58.1 解。** 写 $E_N(x)=\operatorname{diag}(b_1,b_2)$。在 (58.1) 中分别取 $y=E_{11},E_{22}$，归一化迹给 $b_1/2=x_{11}/2$、$b_2/2=x_{22}/2$，故 $E_N(x)=\operatorname{diag}(x_{11},x_{22})$。差矩阵只有两个非对角条目，平方范数为
+$$
+\|x-E_N(x)\|_2^2=\tfrac12(|x_{12}|^2+|x_{21}|^2).
+$$
+一般矩阵不需要自伴，两个非对角条目可独立指定。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+**58.2 解。** 练习 47.2 已给定该分块公式为条件期望；由迹性质，
+$$
+\tau\!\left(\sum_jp_jxp_j\right)=\sum_j\tau(xp_j)=\tau(x).
+$$
+所以由定理 58.2 的唯一性，它就是 $E_N$。对 $x_{ij}=p_i x p_j$，若 $i\ne k$，有 $x_{ij}^*x_{kl}=0$；若 $j\ne l$，即使 $i=k$，循环移动末端投影得到 $\tau(x_{ij}^*x_{kl})=0$。因此不同的 $(i,j)$ 给迹平方空间中的正交块。由于 $x=\sum_{ij}x_{ij}$，减去对角块后只剩 $i\ne j$ 的项，它们的迹平方范数平方直接相加，得到所求。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+**58.3 解。** 由于 $E_N(x)=P_N x$，正交分解给
+$$
+\tau(x^*x)=\|x\|_2^2
+=\|E_N(x)\|_2^2+\|x-E_N(x)\|_2^2.
+$$
+由忠实性，最后一项为零恰等价于 $x=E_N(x)$，也就是 $x\in N$。给定的 $x$ 是秩一投影，故 $\tau(x^*x)=1/2$；$E_N(x)=I_2/2$，所以 $\tau(E_N(x)^*E_N(x))=1/4$。虽然期望保留 $x$ 的迹，却未保持其平方的迹。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+**58.4 解。** $p$ 是投影，$b=2p-(I-p)$，故谱为 $2,-1$，裁剪到 $[0,1]$ 给 $c=p$。此时 $x$ 与 $p$ 不交换。记归一化迹为 $\tau$，则 $\tau(x^2)=1/2$、$\tau(b^2)=5/2$、$\tau(xb)=1/4$。因此
+$$
+\|x-b\|_2^2=1/2+5/2-2(1/4)=5/2.
+$$
+对 $c$，$\tau(c^2)=1/2$、$\tau(xc)=1/4$，故 $\|x-c\|_2^2=1/2+1/2-2(1/4)=1/2$。裁剪确使误差下降。也可计算 $d_+=p$、$d_-=I-p$ 后代入引理 58.1 的展开，两误差之差恰为 $2$。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+**58.5 解。** $E_N(x)$ 是标量倍 $I$，在 (58.1) 中取 $y=I$ 可知标量必为 $\tau(x)$，所以 $E_N(x)=\tau(x)I$。正交分解给误差平方 $\tau(x^*x)-\|\tau(x)I\|_2^2=\tau(x^*x)-|\tau(x)|^2$，因为 $\tau(I)=1$。若该量为零，忠实性给 $x=\tau(x)I$，即 $x$ 是标量单位；反向也成立。
+
+</div>
+
+## 第五十九章
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+**59.1 解。** 记 $r=\cos\theta$、$s=\sin\theta$。在给定坐标下，
+$$
+P=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+Q=\begin{pmatrix}r^2&rs\\rs&s^2\end{pmatrix},\qquad
+PQ=\begin{pmatrix}r^2&rs\\0&0\end{pmatrix}.
+$$
+相乘一次多出因子 $r^2$，所以 $(PQ)^m=r^{2m-2}PQ$。其唯一非零奇异值为 $r^{2m-2}\sqrt{r^4+r^2s^2}=r^{2m-1}$。两条不同直线的交为零，于是 $R=0$、$c=r$，与 (59.1) 一致。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+**59.2 解。** 记 $r=\cos(2\theta)$、$s=\sin(2\theta)$，令 $W=rZ+sX$。$E_2(Z)=\langle W,Z\rangle_2 W=rW$，因为 $Z$ 与单位正交。又 $E_1(W)=rZ$，故 $(E_1E_2)(Z)=r^2 Z$，反复便得 $(E_1E_2)^m(Z)=r^{2m}Z$，其迹平方范数为 $|r|^{2m}$。交代数的期望在 $Z$ 上为零。对于所有迹平方单位向量的统一界是 $|r|^{2m-1}$；当 $0<|r|<1$ 时，该特定输入 $Z$ 的误差严格更小，少一个因子 $|r|$。当 $r=0$ 时两者都为零。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+**59.3 解。** 把有界直积表示在 $\bigoplus_{k\ge1}\mathbb C^2$ 上；它及所给逐块子代数均弱算子闭，因为块对角条件与每个有限块内的线性闭条件都可用矩阵元写出。迹由直接和上的正迹类算子 $\bigoplus_{k\ge1}2^{-k-1}I_2$ 给出，因此正规。各权重正，故迹忠实。逐块的两个子代数交为标量矩阵，所以 $N_1\cap N_2=\{(a_kI_2)_k:\sup_k|a_k|<\infty\}$。由于有限支撑族在迹平方空间稠密，该空间就是各块迹平方空间的带权 Hilbert 直和，各投影对应逐块正交投影。因此 (59.4) 中的范数是块范数的上确界：
+$$
+c=\sup_{k\ge1}\cos(2\theta_k)=\sup_{k\ge1}\cos(1/(2k))=1.
+$$
+虽然每块的余弦都严格小于一，但没有共同的严格上界。定理 59.2 仍保证每个固定输入迹平方收敛；也可先用有限块近似，再用共同的收缩性控制尾项。由 (59.4)，对所有固定 $m$，整体迹平方算子范数误差依旧为一。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+**59.4 解。** 由于 $L^2(N_1,\tau)\subseteq L^2(N_2,\tau)$，在第一个空间上的向量全部由 $P_2$ 固定，故 $P_2P_1=P_1$。取伴随得 $P_1P_2=P_1$。限制到 $M$ 就得到两种次序的期望复合都为 $E_1$。此时交子代数是 $N_1$，所以 (59.4) 给 $c=\|P_1-P_1\|=0$。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+**59.5 解。** 若 $E_1,E_2$ 交换，则它们在稠密子空间 $M$ 上的迹平方投影复合交换；由有界性延到整个 $L^2$。交换的正交投影之积是到值域交的正交投影，由 (59.2) 它是 $P_N$，限制到 $M$ 得 $E_1E_2=E_N$。反过来，若在 $M$ 上有此积等式，连续延拓给 $P_1P_2=P_N$；取伴随即得 $P_2P_1=P_N$。因此在 $M$ 上交换。若不交换，命题 59.1 的证明只用两个正交投影的自伴和幂等性，不要求交换，因此交替投影仍有强极限，定理 59.2 仍适用。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**60.1 解。** 由 $\operatorname{tr}_n(E_{ij}^*E_{kl})=\delta_{ik}\delta_{jl}/n$，$\sqrt n E_{ij}$ 是正交标准基。在 $\sqrt n E_{ij}\mapsto e_i\otimes e_j$ 的识别下，
+$$
+L_a E_{ij}=\sum_k a_{ki} E_{kj},\qquad
+R_b E_{ij}=\sum_l b_{jl}E_{il}.
+$$
+前者只在第一因子作用，后者在第二因子的列 $j$ 上给坐标 $l$ 的值 $b_{jl}$，所以分别得到 $L_a=a\otimes I_n$、$R_b=I_n\otimes b^{\mathsf T}$。右侧出现转置，正与右乘反转乘法顺序相符。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**60.2 解。** 由正则迹，$\|x\delta_e\|^2=\tau(x^*x)=\|x\|_2^2$，所以映射等距。对每个 $g$，$\lambda_g\delta_e=\delta_g$，故像含全部标准基的有限线性张成；延拓后既等距又具有稠密像，因而是酉同构。左乘 $\lambda_g$ 送 $x$ 到 $\lambda_gx$，故酉识别后就是左正则算子 $\lambda_g$。对右乘，
+$$
+(x\lambda_g)\delta_e=x\delta_g=R_{g^{-1}}(x\delta_e),
+$$
+末步使用第五十六章定义的右正则表示 $R_h\delta_t=\delta_{th^{-1}}$ 与 $x$ 交换。因此右乘 $\lambda_g$ 对应右正则表示的 $R_{g^{-1}}$，要注意群标的逆与右乘反表示一致。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**60.3 解。** 迹平方范数为 $\|x\|_2^2=\sum_j2^{-j}|x_j|^2$。有限支撑序列已在 $M$ 中，且在所有满足此平方和有限的序列中稠密，所以完备化恰是相应的加权 $\ell^2$。右乘逐坐标进行。若 $\sup_j|\xi_j|\le C$，则逐项平方和给 $\|\xi x\|_2\le C\|x\|_2$。反过来，令 $x$ 为第 $j$ 个坐标的指示序列，则 $\|\xi x\|_2=2^{-j/2}|\xi_j|$、$\|x\|_2=2^{-j/2}$，故 (60.1) 迫使 $|\xi_j|\le C$ 对所有 $j$ 成立。取 $\xi_j=j$，$\sum_j j^2 2^{-j}<\infty$（例如用比值判别），但坐标无共同界，故它不是右有界向量。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**60.4 解。** 因 $\||a|\|=\|a\|>t$，$\sigma(|a|)$ 的最大点严格大于 $t$，所以 $(|a|-tI)_+\ne0$，其支撑 $p\ne0$。又 $(tI-|a|)_+$ 与生成 $p$ 的正部相乘为零，故它在 $pH$ 上为零，从而 $|a|p\ge t p$。$p$ 与 $|a|$ 交换，因此 $p|a|^2p\ge t^2 p$。由忠实性有 $\|p\|_2>0$，并且
+$$
+\left\|L_a\frac{p}{\|p\|_2}\right\|_2^2
+=\frac{\tau(p|a|^2p)}{\tau(p)}\ge t^2.
+$$
+故 $\|L_a\|\ge t$。令 $t\uparrow\|a\|$，再结合左乘估计 $\|L_a\|\le\|a\|$，即得等距。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**60.5 解。** 若 $L_a=R_b$，作用于单位向量 $\Omega$ 给 $a=b$ 作为迹平方向量；忠实性使它们作为原代数元素也相等。再作用于任意 $x\in M$，得到 $ax=xa$，所以 $a\in Z(M)$。反过来，若 $a$ 中心，则左右乘在稠密的 $M$ 上完全相同，故 $L_a=R_a$。因此交空间正是 $L(Z(M))$。若 $M$ 为因子，中心仅为 $\mathbb CI$，所以交空间就是 $K$ 上的标量恒等算子。
+
+</div>
+
+## 第六十一章
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**61.1 解。** 由于 $\tau(nDx)=\operatorname{Tr}(Dx)$，对应的密度元为 $a=nD$。$D$ 正且 $\operatorname{Tr}(D)=1$，所以 $\|a\|_1=\tau(nD)=1$。可取平方根向量 $\xi=(nD)^{1/2}$，它属于 $M_+$。迹性质给
+$$
+\langle\xi,L_x\xi\rangle_2
+=\tau((nD)^{1/2}x(nD)^{1/2})
+=\tau(nDx)=\omega(x).
+$$
+并且 $\|\xi\|_2^2=\tau(nD)=1$。归一化迹与未归一化迹的选择改变密度元的因子 $n$，不是在两个表示中改变同一条态。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**61.2 解。** $x^*x=E_{22}$、$y^*y=E_{11}$，所以 $\|x\|_2=\|y\|_2=1/\sqrt n$。而 $xy=E_{11}$ 是正投影，故 $\|xy\|_1=\tau(E_{11})=1/n=\|x\|_2\|y\|_2$。等号在非零元素上实现，因此如果把不等式右侧统一乘一个小于一的常数，这个例子就会违反它。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**61.3 解。** 在该交换代数上，迹范数、迹平方范数分别是对应权重的 $\ell^1$ 范数、$\ell^2$ 范数；有限支撑序列均在 $M$ 中，且在这两种相应序列空间中稠密，所以其完备化就是这两个空间。给定的 $a$ 有
+$$
+\sum_{j\ge1}2^{-j}a_j=\sum_{j\ge1}2^{-j/2}=\sqrt2+1=:A<\infty,\qquad
+\sum_{j\ge1}2^{-j} a_j^2=\sum_{j\ge1}1=\infty .
+$$
+故正密度 $a$ 可积但不平方可积。将之除以 $A$，得到正规态 $\omega(x)=A^{-1}\sum_j 2^{-j/2}x_j$。其正向量取 $\xi_j=2^{j/4}/\sqrt A$，于是 $\sum_j2^{-j}|\xi_j|^2=1$，而对每个有界 $x$，$\langle \xi,L_x\xi\rangle_2=A^{-1}\sum_j2^{-j/2}x_j$，恰为此态。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**61.4 解。** 由 $pq=qp=0$，$a^{1/2}=\sqrt\alpha p$、$b^{1/2}=\sqrt\beta q$，故
+$$
+\|a^{1/2}-b^{1/2}\|_2^2=\alpha\tau(p)+\beta\tau(q).
+$$
+另一方面，$a-b$ 在两块上分别为非负、非正，且在正交补为零，所以 $|a-b|=\alpha p+\beta q$，其迹范数同为 $\alpha\tau(p)+\beta\tau(q)$。例如取两个非零正交投影并取 $\alpha=\beta=1$，由忠实性知共同数值严格为正，故任何统一小于一的系数都会使不等式失败。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**61.5 解。** 令 $\xi$ 为定理 61.4 的正向量。第六十章的反酉对合 $J$ 固定正元，因此固定其迹平方闭包中的 $\xi$，且 $JR_xJ=L_{x^*}$。于是
+$$
+\|\xi x\|_2^2=\|J R_x \xi\|_2^2=\|L_{x^*}\xi\|_2^2
+=\omega(xx^*)\le C\tau(xx^*)=C\|x\|_2^2.
+$$
+由定理 60.2，$\xi$ 来自某个 $b\in M$，且 $\|b\|\le\sqrt C$。$J\xi=\xi$ 及忠实性给 $b=b^*$。取 $M_+$ 中的一列 $b_j\to \xi$ 于迹平方范数，令 $h=b_-\in M_+$。则 $\tau(h b_j)\ge0$，取迹平方内积极限得 $\tau(hb)\ge0$。但 $\tau(hb)=-\tau(h^2)$，由忠实性得 $h=0$，所以 $b\ge0$。令 $d=b^2$，则 $0\le d\le CI$，并由 (61.3) 和迹性质得 $\omega(x)=\tau(bxb)=\tau(dx)$。若 $d'$ 是另一个这样的密度，取 $x=d-d'$ 测试差的配对，可知 $\tau((d-d')^2)=0$，由忠实性得到 $d=d'$。整个证明没有把正向量的闭包条件直接当作算子正性，而是用负部实际检测。
+
+</div>
+
+## 第六十二章
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**62.1 解。** 写 $h_1=3/2$、$h_2=1/2$。$L_h R_{h^{-1}}$ 在 $E_{ij}$ 上乘的标量为 $h_i/h_j$，所以
+$$
+\Delta(E_{11})=E_{11},\quad\Delta(E_{22})=E_{22},\quad
+\Delta(E_{12})=3E_{12},\quad\Delta(E_{21})=\tfrac13 E_{21}.
+$$
+特征值为 $1$（重数二）、$3$、$1/3$。由 $S=J\Delta^{1/2}$，$S(E_{ij})=(h_i/h_j)^{1/2}E_{ji}$，对系数的作用反线性。因此 $S$ 固定两个对角矩阵单位，另外将 $E_{12}$ 送到 $\sqrt3 E_{21}$、将 $E_{21}$ 送到 $E_{12}/\sqrt3$。而
+$\sigma_t(E_{ij})=(h_i/h_j)^{it} E_{ij}$，
+故两个对角单位固定，非对角的相位分别为 $3^{it}$、$3^{-it}$。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**62.2 解。** 若 $h=I$，则 $\omega=\tau$、$\Omega_h=I$、$\Delta=L_I R_I=I_K$，$S=J$，$\sigma_t$ 全部为恒等，中心化子为整个 $M$。若 $h$ 中心，虽然向量 $\Omega_h$ 不一定等于单位，但是对每个 $x\in M$，$hx=xh$，故 $L_h=R_h$（在稠密的 $M$ 上核对后延拓）。于是 $\Delta=L_hR_{h^{-1}}=R_h R_{h^{-1}}=I_K$；此时模演化仍为恒等。中心中的密度不会破坏迹性质。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**62.3 解。** 由推论 62.3，中心化子是与 $h$ 交换的矩阵。相同特征值对应的前两个坐标可任意混合，第三坐标与它们的交叉条目必须为零（等式逐条目为 $(h_i-h_j)a_{ij}=0$）。因此中心化子是块对角的 $M_2(\mathbb C)\oplus\mathbb C$。另外 $\sigma_t(E_{13})=2^{-it}E_{13}$、$\sigma_t(E_{31})=2^{it}E_{31}$，分别来自特征值比 $1/2,2$。对任何 $a$，由 $\sigma_t$ 为共轭星自同构及迹循环，
+$$
+\|\sigma_t(a)\|_2^2=\tau(h^{it}a^*a h^{-it})=\tau(a^*a)=\|a\|_2^2 .
+$$
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**62.4 解。** $ab=E_{11}$，所以 $\omega(ab)=(3/2)/2=3/4$。由题设密度权重比，
+$$
+\sigma_{-i}(a)=3 E_{12},\qquad \sigma_i(a)=\tfrac13 E_{12}.
+$$
+故 $\omega(b\sigma_{-i}(a))=3\omega(E_{22})=3/4$，而 $\omega(b\sigma_i(a))=\omega(E_{22})/3=1/12$。因此 (62.4) 的符号正确；在本章采用的 $\sigma_t=h^{it}(\cdot)h^{-it}$ 约定下改成 $+i$ 一般不会保持该等式。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**62.5 解。** 此时 $\Omega_h=\sqrt2 E_{11}$。取 $a=E_{12}$，则 $a\Omega_h=0$，但
+$$
+a^*\Omega_h=\sqrt2 E_{21}E_{11}=\sqrt2 E_{21}\ne0.
+$$
+所以 $L_a\Omega_h=0$ 并不能推出 $a=0$，该向量不是分离向量。若在零输入 $a\Omega_h=0$ 上直接按规则给 $a^*\Omega_h$，就给出非零输出；而选 $a=0$ 又给零输出。因此 $S_0$ 在这一规定域上根本不良定义，不能沿用可逆密度的构造。
+
+</div>
+
+## 第六十三章
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**63.1 解。** $\Phi(a)=(2+1/2)/2=5/4$，所以 $\Phi(a)^{-1}=4/5$，而 $\Phi(a^{-1})=(1/2+2)/2=5/4$，故严格大于前者。另有
+$$
+\Phi(\log a)=\tfrac12(\log2+\log(1/2))=0,\qquad
+\log\Phi(a)=\log(5/4)>0.
+$$
+所以对数的 Jensen 界也严格不取等。尽管 $\Phi$ 在单位上取一，且完全正，它仍未保留对角元的逆或非线性函数演算。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**63.2 解。** 因 $p$ 是投影，$b$ 在 $p$ 对应谱值为 $2$、在 $I-p$ 对应谱值为 $1$。故 $b^{-1}=I-p/2$、$\log b=(\log2)p$，而 $a^{-1}=I$、$\log a=0$。因此
+$$
+a^{-1}-b^{-1}=\tfrac12 p,\qquad \log b-\log a=(\log2)p.
+$$
+系数均严格正，所以两个差都是正元，且分别乘 $I-p$ 得零。在 $p$ 对应的方向上则确实严格改变。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**63.3 解。** 逐项代入，得到
+$$
+\begin{aligned}
+D(a\Vert b)&=\tfrac34\log(3/2)+\tfrac14\log(1/2)
+=\tfrac34\log3-\log2,\\
+D(b\Vert a)&=\tfrac12\log(2/3)+\tfrac12\log2
+=\log2-\tfrac12\log3.
+\end{aligned}
+$$
+两个密度不等，故由定理 63.3 两个相对熵都严格正。它们的差为 $\tfrac54\log3-2\log2=\tfrac14\log(243/256)<0$，所以相对熵不对称。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**63.4 解。** $a$ 的两个特征值是 $3/4,1/4$，而 $E(a)=I_2/2$，因此
+$$
+\operatorname{Tr}(a\log a)=\tfrac34\log3-2\log2,\qquad
+D(a\Vert E(a))=\tfrac34\log3-\log2.
+$$
+因为 $b$ 对角，
+$$
+D(E(a)\Vert b)
+=-\log2-\tfrac12\log(2/3)-\tfrac12\log(1/3)
+=\log3-\tfrac32\log2 .
+$$
+计算 $D(a\Vert b)$ 时，由于 $\log b$ 对角，而 $a$ 的对角元均为 $1/2$，
+$$
+D(a\Vert b)=\tfrac34\log3-2\log2-\tfrac12\log(2/3)-\tfrac12\log(1/3)
+=\tfrac74\log3-\tfrac52\log2.
+$$
+前两份贡献相加正好得到最后的值。因为保留的对角元均为 $1/2$，被消除的非对角部分给出的熵增正是第一份相对熵。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**63.5 解。** 此时 $a=b$，所以 $D(a\Vert b)=0$。但 $E(a)=I_2/2\ne a$，由定理 63.3，
+$$
+D(a\Vert E(a))>0,\qquad D(E(a)\Vert b)=D(E(a)\Vert a)>0.
+$$
+因此不能在 $b\notin N$ 时使用 (63.4) 的等式；其证明中将 $\operatorname{Tr}(a\log b)$ 换成 $\operatorname{Tr}(E(a)\log b)$ 的那一步已没有依据。这个例子没有否定把两份密度同时送入 $E$ 的相对熵比较问题：这里 $a=b$，故 $E(a)=E(b)$，两份输入和两份输出的相对熵都为零。
+
+</div>
+
+## 第六十四章
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**64.1 解。** 给任意 $\xi\in H$，秩一算子 $a$ 定义为 $a\eta=\xi\langle\Omega,\eta\rangle$，则 $a\Omega=\xi$，所以向量循环。因为 $\dim H\ge2$，到 $\Omega^\perp$ 的正交投影非零而消灭 $\Omega$，故不分离。由 $\mathcal B(H)$ 的交换子为 $\mathbb CI$（练习 53.5 已证明），$\Omega$ 对这个交换子分离：标量倍单位消灭非零单位向量只可能标量为零。但其循环子空间只有 $\mathbb C\Omega$，为真子空间，所以不循环，与命题 64.1 相符。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**64.2 解。** 若 $\Omega$ 可逆，则对任意 $x$ 可取 $a=x\Omega^{-1}$，使 $a\Omega=x$，故循环；若 $a\Omega=0$ 则 $a=0$，故分离。若 $\Omega$ 不可逆，它的像是真子空间，到其正交补的投影是非零左乘算子且消灭 $\Omega$，从而不分离。此时线性映射 $a\mapsto a\Omega$ 具有非零核，由有限维性其像不是全部矩阵空间，故也不循环。在可逆情形，$x=a\Omega$ 唯一确定 $a=x\Omega^{-1}$，所以 $S_0(x)=(\Omega^{-1})^*x^*\Omega$。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**64.3 解。** 若 $\omega$ 是迹，则 $\|S_0(a\Omega)\|^2=\omega(aa^*)=\omega(a^*a)=\|a\Omega\|^2$。反过来，若 $S_0$ 为反线性等距，对内积极化得
+$$
+\omega(a b^*)=\langle S_0(a\Omega),S_0(b\Omega)\rangle
+=\overline{\langle a\Omega,b\Omega\rangle}
+=\omega(b^*a).
+$$
+因为 $b^*$ 也遍历 $M$，故 $\omega$ 是迹。若 $S_0$ 只知为收缩，由它在定义域上的平方为恒等，得到 $\|x\|=\|S_0^2x\|\le\|S_0 x\|\le\|x\|$，于是等距。等距性使 $S_0$ 延拓为遍布全空间的反酉对合（原定义域稠密且值域也稠密），其闭包 $S$ 正是此延拓，因而 $\Delta=S^*S=I$。这里取伴随仍按照反线性伴随的定义。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**64.4 解。** 对伴随定义中的每个基向量作测试，可知 $T^*$ 的作用仍是 $j$ 倍坐标，最大平方可和定义域与 $T$ 相同，故 $T$ 自伴。因此 $(Ax)_j=j^2x_j$，定义域为 $\{x:\sum_j j^4|x_j|^2<\infty\}$。$B$ 是有界对角算子，$(Bx)_j=x_j/(1+j^2)$，其像恰为 $D(A)$：因为 $(1+j^2)/j^2$ 在 $j\ge1$ 上有界且远离零。正平方根 $A^{1/2}$ 乘以 $j$，最大平方可和定义域恰为 $D(T)$。给 $x\in D(T)$，取其前 $N$ 个坐标截断 $x^{[N]}$，它属于 $D(A)$，且
+$$
+\|x-x^{[N]}\|^2+\|T(x-x^{[N]})\|^2
+=\sum_{j>N}(1+j^2)|x_j|^2\longrightarrow0.
+$$
+因此 $D(A)$ 在 $T$ 的图范数下稠密。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**64.5 解。** 若向量态忠实且 $a\Omega=0$，则 $\omega(a^*a)=\|a\Omega\|^2=0$；忠实性给 $a^*a=0$、$a=0$，所以分离。反过来，设 $\Omega$ 分离，对正元 $x$ 若 $\omega(x)=0$，则 $\|x^{1/2}\Omega\|^2=0$，故 $x^{1/2}=0$，得到 $x=0$，即态忠实。两个方向都未使用循环性。例如让 $M=\mathbb CI_H$ 且 $H$ 维数大于一，则任一单位向量分离且其态忠实，但循环子空间只有一条直线。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**65.1 解。** 因 $\Delta E_{ij}=2^{j-i}E_{ij}$，每个 $2^k$（$k\in\mathbb Z$）都出现：可取正整数 $i,j$ 满足 $j-i=k$。若 $\lambda$ 不属于这批值，逐项看本征等式 $(2^{j-i}-\lambda)x_{ij}=0$，就迫使全部条目为零。因此这些正值为全部特征值，零不是其中之一。
+
+然而 $\|\Delta E_{i1}\|_2=2^{1-i}\to0$，而各 $E_{i1}$ 为单位向量，故 $\Delta$ 不可能有全空间有界逆，零属于谱。若 $z\notin\{0\}\cup\{2^k:k\in\mathbb Z\}$，则这些特征值到 $z$ 的距离有正下界 $\eta$，因为它们的唯一有限聚点是零。逐项逆乘 $(2^{j-i}-z)^{-1}$ 给有界算子。同时
+$$
+\left|\frac{2^{j-i}}{2^{j-i}-z}\right|\le1+|z|/\eta,
+$$
+所以它的每个输出均满足 (65.1) 中 $D(\Delta)$ 的条件。逐项乘回验证它为 $\Delta-zI$ 的逆，因而 $z$ 在预解集中。完整谱就是 $\{0\}\cup\{2^k:k\in\mathbb Z\}$。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**65.2 解。** 只有位置 $(1,j)$ 的系数非零，故 $\|x_\alpha\|_2^2=\sum_j2^{-2\alpha j}$，给定的所有 $\alpha>0$ 都使它属于 $K$。由 (65.1)，
+$$
+\sum_j\frac{d_1}{d_j}|2^{-\alpha j}|^2
+=\tfrac12\sum_j 2^{(1-2\alpha)j},
+\qquad
+\sum_j\left(\frac{d_1}{d_j}\right)^2|2^{-\alpha j}|^2
+=\tfrac14\sum_j 2^{(2-2\alpha)j}.
+$$
+因此 $D(S)$ 条件为 $\alpha>1/2$，$D(\Delta)$ 条件为 $\alpha>1$；两个临界指数处都是非零常数之和，故发散。取 $\alpha=3/4$ 给 $D(S)\setminus D(\Delta)$ 的向量，取 $\alpha=1/4$ 给 $K\setminus D(S)$ 的向量。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**65.3 解。** 这些交换对互不相交，故规定的置换确为一个酉元。令 $i_k=2^{2k}$、$j_k=2^{2k+1}$、$t_k=\pi/(2^{2k}\log2)$，则 $t_k\to0$。由 $a e_{i_k}=e_{j_k}$，
+$$
+\sigma_{t_k}(a)e_{i_k}=(d_{j_k}/d_{i_k})^{it_k} e_{j_k}
+=e^{-it_k(j_k-i_k)\log2}e_{j_k}=-e_{j_k}.
+$$
+所以在该单位向量上差的长度为二，给范数下界二；两算子都是酉元，三角不等式给上界二。另一方面，对固定 $\eta\in H_0$，
+$$
+\|u_t a u_t^*\eta-a\eta\|
+\le\|a\|\|(u_t^*-I)\eta\|+\|(u_t-I)a\eta\|\to0,
+$$
+因为 $u_t,u_t^*$ 都强连续。故这个固定 $a$ 的模演化确实强连续而非范数连续。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**65.4 解。** 将两个指标改写为 $r,s$，虚数单位仍记 $i$。由对角共轭，
+$$
+\sigma_t(E_{rs})=(d_r/d_s)^{it}E_{rs}
+=2^{it(s-r)}E_{rs},\qquad
+\sigma_{-i}(E_{rs})=2^{s-r}E_{rs}.
+$$
+令 $a=E_{rs}, b=E_{sr}$。则 $ab=E_{rr}$，故 $\omega(ab)=d_r=2^{-r}$。另一方面 $b\sigma_{-i}(a)=2^{s-r}E_{ss}$，其读数是 $2^{s-r}2^{-s}=2^{-r}$，二者一致。这里 $r,s$ 固定，复时间计算只用一个有限支撑矩阵，未使用全空间上的 $d^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**65.5 解。** 对每个矩阵元，
+$$
+(\sigma_t(a))_{rs}=e^{it(\log d_r-\log d_s)}a_{rs}.
+$$
+若 $r\ne s$，则由权重互异，$\log d_r-\log d_s\ne0$，可取 $t$ 使指数不为一。固定点条件于是迫使 $a_{rs}=0$。所有非对角矩阵元为零给出对角算子。反过来，每个有界对角算子与所有对角酉 $u_t$ 交换，故确实由 $\sigma_t$ 固定。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**66.1 解。** 当作用平凡，正则实现中 $\widetilde\pi_0(a)$ 在每个群坐标上都作用为同一个 $\pi_0(a)$。识别 $\ell^2(G,H_0)$ 为 $H_0\otimes\ell^2(G)$，两份作用分别为 $\pi_0(a)\otimes I$、$I\otimes\lambda_g$。所以有限和的算子像为 $\sum_g\pi_0(a_g)\otimes\lambda_g$。其范数闭包恰是最小张量积：$\mathcal A$ 和 $C_r^*(G)$ 的所用表示忠实，且 $\mathbb C[G]$ 在线性群算子生成的约化群代数中稠密，因此代数张量中的一般第二因子也可由有限群和逼近。规范期望在 $a\otimes\lambda_e$ 上取 $a$，在 $a\otimes\lambda_g$（$g\ne e$）上取零；这由单位群坐标的压缩直接得到。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**66.2 解。** $E$ 是收缩，$u_g$ 是酉，所以
+$$
+\|a_g\|=\|E(xu_g^*)\|\le\|x u_g^*\|_r=\|x\|_r .
+$$
+另一方面，$\|a_g u_g\|_r=\|a_g\|$ 来自 $\mathcal A$ 的等距嵌入及乘酉不改变范数，三角不等式给上界；单项时两界相同。取平凡作用的 $\mathcal A=\mathbb C^2$、$G=\mathbb Z$，令 $p=(1,0)$、$q=(0,1)$，$x=p+q u_1$。因为两投影互补且与群酉元交换，$x^*x=xx^*=I$，故 $\|x\|_r=1$；而两个非零系数的范数和为 $2$，上界不取等。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**66.3 解。** $\tau\circ E$ 是正的且在单位取一，故为态。给两个单项 $a u_g,b u_h$，若 $gh\ne e$，则也有 $hg\ne e$，所以交换次序后的两个乘积在 $E$ 下都为零。若 $h=g^{-1}$，则
+$$
+\tau(E(a u_g b u_{g^{-1}}))
+=\tau(a\alpha_g(b))
+=\tau(\alpha_g(b)a)
+=\tau(b\alpha_{g^{-1}}(a))
+=\tau(E(bu_{g^{-1}}a u_g)).
+$$
+中间用到了迹的循环性以及 $\alpha_{g^{-1}}$ 保迹。线性和范数连续性将等式推广到约化交叉积。若 $x\ge0$ 且 $\tau(E(x))=0$，则由 $\tau$ 忠实及 $E(x)\ge0$ 得 $E(x)=0$，再由定理 66.2 的期望忠实性得 $x=0$。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**66.4 解。** 直接用 (66.2)，乘积中指数 $gh=k$ 的项满足 $h=g^{-1}k$，所以
+$$
+\widehat{xy}(k)=\sum_g a_g\alpha_g(b_{g^{-1}k}),\qquad
+\widehat{x^*}(k)=\alpha_k(a_{k^{-1}}^*).
+$$
+若 $x$ 有限支撑而 $y$ 任意，取有限和 $y_j$ 在约化范数下趋于 $y$。由系数映射的连续性，每个 $b_h^{(j)}=\widehat{y_j}(h)$ 在 $\mathcal A$ 的范数下趋于 $\widehat y(h)$。右侧对 $g$ 只需对齐固定的有限支撑，因此可逐项取极限，得到同一公式。左侧由乘法的范数连续性和系数映射连续性取到 $\widehat{xy}(k)$。若两份支撑都无限，这个论证不再提供整个卷积和的收敛性，故不能由有限和公式直接作无穷求和。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**66.5 解。** 在两个群坐标 $e,s$ 上，表示 $\pi_0$ 分别测试 $a$ 的第一个坐标和 $\alpha_{s^{-1}}(a)=\alpha_s(a)$ 的第一个坐标。所以
+$$
+\widetilde\pi_0(a)=\begin{pmatrix}a_1&0\\0&a_2\end{pmatrix},\qquad
+V_s=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+两个坐标投影是对角矩阵单位，逐侧乘 $V_s$ 又得到两个非对角单位，所以协变像是整个 $M_2(\mathbb C)$。代数交叉积由两个 $\mathbb C^2$ 系数组成，复维数为四，因此这张实际代数表示已为双射。由定理 66.1，它是对约化范数收缩的星同态。原代数交叉积有限维故已完备，延拓后仍为单射，从而是等距星同构。最先的一次坐标取值虽不忠实，但群作用把另一个坐标也纳入了正则实现。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**67.1 解。** 在 $\ell^2(G)$ 上让 $f\in C(G)$ 逐坐标相乘，群作用取 $\lambda_g$。$\lambda_g M_f\lambda_g^*$ 对第 $t$ 坐标乘以 $f(g^{-1}t)$，所以满足协变关系。记 $p_t$ 为单点指示函数所给的投影，则
+$$
+p_s\lambda_{s t^{-1}}p_t=E_{s,t},
+$$
+因为它只把 $\delta_t$ 送到 $\delta_s$，消灭其他基向量。故协变表示的值域是 $M_{|G|}(\mathbb C)$。代数交叉积的形式系数有 $|G|$ 个，每个系数空间维数为 $|G|$，所以总向量空间维数为 $|G|^2$，恰与目标相同；满的代数同态因此单射。有限群满足 Følner 条件（取整个群），故定理 67.1 给全与约化范数一致，所以该协变表示对约化范数收缩，并因代数单射而等距。有限维空间已经完备，得所求等距星同构。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**67.2 解。** 平凡作用时，协变关系化成 $U_g\pi(a)=\pi(a)U_g$。由全群代数的定义，每个 $U$ 唯一延拓为 $C^*(G)$ 的含幺星表示 $\rho$。由于所有群酉元都与 $\pi(\mathcal A)$ 交换，线性和范数闭合推出 $\rho(C^*(G))$ 也与之交换。反过来，任何这样的一对交换表示限制到群酉元都给协变表示。所以同一有限和的全范数就是 $\|\sum_g a_g\otimes u_g\|_{\max}$（第二因子中的 $u_g$ 表示全群酉元），而这些有限和在最大张量积中稠密，故两完备化一致。若 $G$ 满足 Følner 条件，定理 67.1 给全与约化交叉积一致，定理 51.2 给 $C^*(G)=C_r^*(G)$；而约化交叉积按练习 66.1 就是最小张量积，所以两种表述的范数与完成后的代数一致。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**67.3 解。** 两个整数区间交集大小为 $\max(N-|k|,0)$，所以 (67.1) 的倍率为 $\max(1-|k|/N,0)$，与作用 $\alpha$ 无关。因为 $\|a_k u_k\|_r=\|a_k\|$，有
+$$
+\|\psi_{F_N}\phi_{F_N}(x)-x\|_r
+\le\sum_k\min(1,|k|/N)\|a_k\|
+\le N^{-1}\sum_k |k|\|a_k\|.
+$$
+有限支撑使右侧求和有限，给固定群多项式的显式误差界。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**67.4 解。** $C(\mathbb T)$ 是紧 Hausdorff 空间上的连续函数代数，推论 49.4 已给出有限函数值采样与连续分割权重的含幺完全正逼近，符合 (49.2)。$\mathbb Z$ 满足 Følner 条件，见练习 51.1。故由定理 67.3，此作用的约化交叉积为核。定理 67.1 给全交叉积与之相同。证明没有用到角度的有理性或无理性，所以任意角度都成立，包括恒等旋转。相比于单独讨论无理旋转的简单性或唯一迹，这里的核性条件不需要区分角度。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**67.5 解。** 在每个项中，$u_s b_{st}u_t^*=\alpha_s(b_{st})u_{st^{-1}}$；期望只取群指数为单位的系数，而 $st^{-1}=e$ 当且仅当 $s=t$，所以
+$$
+E(\psi_F([b_{st}]))=\frac1{|F|}\sum_s\alpha_s(b_{ss}).
+$$
+对有限和 $x$，压缩 $\phi_F(x)$ 的 $(s,s)$ 条目恰为 $\alpha_{s^{-1}}(E(x))$，故每项 $\alpha_s$ 作用后均为 $E(x)$。于是 $E\psi_F\phi_F=E$ 在有限和成立，由连续性在整个代数成立。若 $F=\{s\}$，上述压缩就是一阶矩阵（即 $\mathcal A$）中的 $\alpha_{s^{-1}}(E(x))$，回程用 $u_s$ 共轭后得到 $E(x)$。所以单点窗口的整个复合就是规范条件期望，而不是原交叉积的恒等映射。
+
+</div>
+
+## 第六十八章
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**68.1 解。** 逐点计算，$\langle x,y\rangle(t)=t-t=0$，两份自内积均为 $1+t^2$，所以 $\|x\|=\|y\|=\sqrt2$。由于两份交叉内积全为零，自内积 $\langle x+y,x+y\rangle(t)=2+2t^2$；其上确界为 $4$，于是 $\|x+y\|=2$。这里的正交是函数恒等于零，而非某个积分等于零。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**68.2 解。** 在标准模中 $\theta_{x,y}(z)=xy^*z$，所以第一个算子是左乘 $E_{11}E_{12}=E_{12}$，第二个是左乘 $E_{21}E_{11}=E_{21}$。两个合成分别为左乘 $E_{12}E_{21}=E_{11}$ 和 $E_{21}E_{12}=E_{22}$；它们不同。也可由秩一积公式得出，因为 $y^*u=E_{11}$，$v^*x=E_{11}$，但两个外侧列的位置不同。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**68.3 解。** 展开内积，
+$$
+\langle Tx,y\rangle=x_2^* b^*y_1
+=\langle x,(0,b^*y_1)\rangle.
+$$
+所以 $T^*(y_1,y_2)=(0,b^*y_1)$，$T^*T(x_1,x_2)=(0,b^*bx_2)$。其范数满足 $\|Tx\|=\|bx_2\|\le\|b\|\|x_2\|\le\|b\|\|x\|$，在单位列 $(0,1)$ 上则有 $\|T(0,1)\|=\|b\|$。因此 $\|T\|=\|b\|$；$b=0$ 的情形也包括在此。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**68.4 解。** 乘法映射有范数界 $\|J_g(f)\|\le\|g\|\|f\|$。若伴随为 $R$，取 $y=1$，内积等式给出 $\bar f\bar g=\bar fR(1)$。以 $f(t)=t$ 测试，得到 $R(1)(t)=\bar g(t)$ 对 $t>0$ 成立，由连续性在 $0$ 处也成立。由于 $R(1)\in I$，必须 $g(0)=0$。反之若 $g(0)=0$，$R(y)=\bar g y$ 落在 $I$ 并且是有界右模线性映射，恒有 $\langle J_gf,y\rangle=\langle f,Ry\rangle$，这就是所求伴随。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**68.5 解。** 若 $h\in I^\perp$，则 $\bar f h=0$ 对全部 $f\in I$ 成立。令 $f(t)=t$，得到 $h(t)=0$ 对 $t>0$ 成立，连续性给 $h(0)=0$。所以 $I^\perp=\{0\}$，但常函数 $1$ 不在 $I$，故 $I$ 为真闭子模。若可伴随正交投影 $P=P^*=P^2$ 的值域是 $I$，则任意 $x$ 满足 $(1-P)x\in I^\perp$，因为对 $y=Pz$ 有 $\langle y,(1-P)x\rangle=\langle z,P(1-P)x\rangle=0$。结果强制 $P=1$，矛盾。
+
+</div>
+
+## 第六十九章
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**69.1 解。** $E$ 由前 $k$ 个坐标自由、其余为零的列构成，故与 $\mathcal A^k$ 内积等距同构。角内矩阵仅左上 $k\times k$ 块可非零，故 $B\cong M_k(\mathcal A)$。由于 $e_1\in E$ 且 $e_1^*e_1=1$，右内积理想包含单位，定理 69.1 给出满性。$k=n$ 时得到全矩阵代数，结论不变。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**69.2 解。** 令 $k_i=\operatorname{rank}p_i$。在第 $i$ 个分量，若 $p_i\ne0$，存在单位向量 $\xi$ 在其像中，故相应列模的自内积可以取 $1$；若 $p_i=0$，列模为零且内积只取零。由两分量相互独立，$I=I_1\oplus I_2$，其中 $I_i=\mathbb C$ 当 $k_i>0$，否则 $I_i=0$。所以 $p$ 满当且仅当两秩均正。分别将两个投影酉对角化，则 $B\cong M_{k_1}(\mathbb C)\oplus M_{k_2}(\mathbb C)$，约定 $M_0(\mathbb C)=0$。若其中一秩为零，即使另一投影非零，角也遗漏了一个中心分量。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**69.3 解。** $d=\operatorname{diag}(p,1)$ 为秩 $k+1$ 的投影，故将其像选为前 $k+1$ 个正交基方向，可得 $dM_{n+1}(\mathbb C)d\cong M_{k+1}(\mathbb C)$。在此识别下 $P$ 和 $Q$ 分别秩 $k$ 和 $1$，且正交互补；由于两者都非零，在全矩阵代数内都满（任取一个非零矩阵元素，用左右矩阵单位生成所有矩阵单位）。两个角分别为 $M_k(\mathbb C)$ 和 $\mathbb C$，非对角块为列空间 $\mathbb C^k$ 及其共轭行空间。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**69.4 解。** $p(t)$ 是有限维正交投影，其普通矩阵迹等于秩。迹作为矩阵元素的线性组合随 $t$ 连续，而秩为整数值，所以在连通区间 $[0,1]$ 上恒为某个 $k\in\{0,\ldots,n\}$。若 $p\ne0$ 则 $k>0$。由定理 69.1 的证明，右内积理想含各个 $p_{ii}$，所以含函数 $\sum_i p_{ii}(t)=k$，乘以常数 $1/k$ 即含单位。因此 $p$ 满。而零投影生成零理想，不满。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**69.5 解。** 若有保持内积且满射的模映射 $T:E_p\to E_q$，正定性给出单射，范数保持给出有界性；其逆同样有界且右模线性。任取 $y\in E_q$，用 $y=Tz$ 得 $\langle Tx,y\rangle=\langle x,T^{-1}y\rangle$，故其伴随为逆。扩展到标准列模的映射 $\widetilde T(x)=T(px)$，其伴随为 $\widetilde T^*(y)=T^{-1}(qy)$，因为投影 $p,q$ 各自自伴。逐坐标用标准列测试，$\widetilde T$ 由矩形矩阵 $v$ 左乘实现，伴随对应 $v^*$。两个合成在标准列模上恰为 $p,q$ 的作用，故 $v^*v=p$、$vv^*=q$。
+
+反之若矩形矩阵满足这两个等式，则 $v=vp=qv$：例如 $(v-vp)^*(v-vp)=(1-p)p(1-p)=0$，所以 $v=vp$，从 $vv^*v=vp$ 得 $qv=v$。于是 $x\mapsto vx$ 把 $E_p$ 映入 $E_q$，且 $\langle vx,vy\rangle=x^*py=x^*y$。对 $z\in E_q$，$v^*z$ 落在 $E_p$ 并满足 $vv^*z=z$，所以该映射满射。即使一个投影为零，等式也迫使 $v=0$、另一投影为零，因此零模情形也成立。
+
+</div>
+
+## 第七十章
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**70.1 解。** $x_j^*x_j=4^{-j}1$，故平方和为 $(\sum_{j\ge1}4^{-j})1=\frac13 1$，在范数下收敛。于是 $\|x\|=1/\sqrt3$。尾段正平方和为
+$$
+\sum_{j>N}4^{-j}1=\frac{4^{-N}}{3}1,
+$$
+所以 $\|x-P_Nx\|=2^{-N}/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**70.2 解。** 第一个对角列随 $j$ 递减到零，最大值是 $j=1$ 给出的 $1/2$，故 $\|D_b\|=1/2$。截断后的误差范数为 $\sup_{j>N}(1+j)^{-1}=1/(N+2)$，因此模紧。第二个对角列的每项范数都是 $1$，对角算子范数和每次截断误差范数都为 $1$，故不模紧。交替号并不能提供范数变小的尾段。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**70.3 解。** 约定 $P_0=0$。逐坐标计算 $P_NS P_N=S P_{N-1}$，因此 $S-P_NS P_N=S(1-P_{N-1})$。由于 $S$ 为等距算子，范数为 $\|1-P_{N-1}\|=1$（可在 $e_N$ 上取得），任意有限截断都不能给出小于一的范数误差。不过，对固定 $x$ 的误差范数为 $\|(1-P_{N-1})x\|\to0$，故确实逐向量收敛。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**70.4 解。** $F_{ij}(a)$ 将 $x$ 的第 $j$ 个坐标左乘 $a$ 放到第 $i$ 位，其余坐标为零。因而其伴随为 $F_{ji}(a^*)$；两个矩阵作用先后合成时，只有 $k=j$ 才保留坐标，结果为 $F_{i\ell}(ab)$，否则为零。又 $\|F_{ij}(a)x\|=\|ax_j\|\le\|a\|\|x\|$，而在 $e_j$ 上等号成立，所以 $\|F_{ij}(a)\|=\|a\|$，包括 $a=0$。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**70.5 解。** 该形式矩阵在有限支撑列上的值为 $(\sum_j x_j,0,\ldots)$，因而每个有限支撑输入都合法。令 $x^{(N)}$ 的前 $N$ 个坐标均为 $N^{-1/2}1$，其余为零。其平方和恰为 $1$，所以 $\|x^{(N)}\|=1$，矩阵作用的输出只有首坐标 $\sqrt N\,1$，范数为 $\sqrt N$。没有统一的有限算子范数界，故不可能存在有界延拓。元素逐项有界不是无限矩阵定义有界模算子的充分条件。
+
+</div>
+
+## 第七十一章
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+**71.1 解。** 第六十八章给出上界 $\|\theta_{x,x}\|\le\|x\|^2$。设 $x\ne0$ 并令 $a=\langle x,x\rangle$。因为 $\theta_{x,x}x=xa$，有
+$$
+\|\theta_{x,x}x\|^2=\|a^*aa\|=\|a^3\|=\|a\|^3=\|x\|^6.
+$$
+其中正元素的幂范数等式由连续函数演算得到。因此 $\|\theta_{x,x}\|\ge\|\theta_{x,x}x\|/\|x\|=\|x\|^2$。若 $x=0$，两个范数均为零。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+**71.2 解。** 若 $u$ 为 $K$ 的单位，则 $(1_E-u)K=0$，命题 71.1 给出 $u=1_E$。反之 $1_E\in K$ 时当然是该理想的单位；又 $K$ 是 $L$ 的双边理想，若含 $1_E$，每个 $T=T1_E$ 都属于 $K$，故 $K=L$。若 $K=L$，它自然含单位。这些条件在 $\mathcal A^n$（$n\ge1$）中全成立，因为 $1_E=\sum_{j=1}^n\theta_{e_j,e_j}$；在 $H_{\mathcal A}$ 中全不成立，因为恒等算子的截断误差恒为一。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+**71.3 解。** $\|P_NTP_N\|\le\|T\|$，所以这是一列统一有界的算子。对任意 $x$，
+$$
+\|P_NTP_Nx-Tx\|
+\le\|T\|\|P_Nx-x\|+\|P_NTx-Tx\|\longrightarrow0.
+$$
+因为 $(P_NTP_N)^*=P_NT^*P_N$，同一估计适用于伴随。定理 71.3 给出严格收敛。若 $T=1_E$，截断为 $P_N$，且 $\|P_N-1_E\|=1$，不在算子范数下收敛。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+**71.4 解。** 由定理 71.3，原两网及其伴随逐向量收敛。令 $M=\sup_\lambda\|T_\lambda\|$，则
+$$
+\|(T_\lambda U_\lambda-TU)x\|
+\le M\|(U_\lambda-U)x\|+\|(T_\lambda-T)Ux\|\to0.
+$$
+伴随的积是 $U_\lambda^*T_\lambda^*$；令 $N=\sup_\lambda\|U_\lambda\|$，类似地，
+$$
+\|(U_\lambda^*T_\lambda^*-U^*T^*)x\|
+\le N\|(T_\lambda^*-T^*)x\|+\|(U_\lambda^*-U^*)T^*x\|\to0.
+$$
+两乘积网范数有界（不超过 $MN$），再应用定理 71.3 即得严格收敛。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+**71.5 解。** $\|S^{*N}x\|^2=\|\sum_{j>N} x_j^*x_j\|\to0$，由标准列模定义成立。取 $p=\theta_{e_1,e_1}\in K$。$pS^{*N}$ 的范数至多一，然而 $pS^{*N}e_{N+1}=e_1$，所以 $\|pS^{*N}\|=1$，不能严格趋零。也可从 $\|S^Nx\|=\|x\|$ 知伴随没有逐向量趋零，与定理 71.3 一致。
+
+</div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**72.1 解。** $Ta=(c_i a_i)_{1\le i\le m}$。直接比较内积得 $T^*x=(c_1x_1,\ldots,c_mx_m,0,\ldots)$，从而 $hx=(c_i^2 x_i)_{1\le i\le m}$。设 $M=\max_i c_i$，由正元素序，
+$$
+\|Ta\|^2=\left\|\sum_{i=1}^m c_i^2 a_i^*a_i\right\|
+\le M^2\left\|\sum_{i\ge1} a_i^*a_i\right\|.
+$$
+在达到最大 $c_i$ 的单位列上得到等号，所以 $\|T\|=M$。每个 $x\in E$ 都可取前 $m$ 坐标 $a_i=c_i^{-1}x_i$、以后全零的列作原像，故满射；同样 $h$ 也可逐坐标逆转。正数条件不可删，若某个 $c_i=0$ 就无法覆盖该坐标。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**72.2 解。** 因 $(t-\varepsilon)^2\ge0$，有 $(t+\varepsilon)^2\ge4t\varepsilon$。所以 $\varepsilon^2t/(t+\varepsilon)^2\le\varepsilon/4$，而在 $t=\varepsilon$ 等号成立。在一维空间取 $T$ 为乘 $\sqrt{\varepsilon}$ 的算子，于是 $h=TT^*=\varepsilon1$，$R_\varepsilon=\frac12 1$，故 $\|R_\varepsilon T\|^2=\varepsilon/4$。若还要求 $T$ 为收缩，这个例子适用于 $0<\varepsilon\le1$；任意 $\varepsilon>0$ 的标量极值对一般有界 $T$ 成立。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**72.3 解。** 对任意 $f\in I$，函数 $g_\varepsilon(t)=f(t)/(t+\varepsilon)$ 连续，且
+$$
+f(t)-z(t)g_\varepsilon(t)=\frac{\varepsilon}{t+\varepsilon}f(t).
+$$
+给定 $\delta>0$，由 $f(0)=0$ 取 $s>0$ 使 $t\le s$ 时 $|f(t)|<\delta$；而在 $t\ge s$ 的区间上误差至多 $\varepsilon\|f\|/s$。所以当 $\varepsilon\to0$，$zg_\varepsilon$ 在一致范数下逼近 $f$。另一方面 $\sqrt t$ 属于 $I$，却不能写作 $tg$ 且 $g$ 连续，因为在 $t>0$ 必须 $g(t)=1/\sqrt t$，在零点附近无界。因此一个生成向量指的是其右倍数的闭线性张成，而非代数线性张成。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**72.4 解。** $f_n$ 的第 $j$ 个对角项为 $\frac{4^{-j}}{4^{-j}+1/n}1=\frac{n}{n+4^j}1$。固定 $n$ 后它随 $j\to\infty$ 趋零，故由命题 70.3 模紧。$1-f_n$ 的对角系数为 $4^j/(n+4^j)$；上确界为 $1$，所以误差范数恒为一。但每个固定 $j$ 上，$n/(n+4^j)\to1$。在有限支撑列上因此逐向量收敛到单位，且 $\|f_n\|\le1$，故由稠密性推广到任意标准列。$f_n$ 自伴，定理 71.3 则给出严格收敛到单位，即模紧代数的两侧范数逼近单位。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**72.5 解。** 对 $x\in\ell^2(J)$，平方和按有限子集之和的上确界定义。对任意 $k\ge1$，集合 $J_k=\{j:|x_j|\ge1/k\}$ 必有限；否则任取其中 $m$ 个坐标，它们平方和至少 $m/k^2$，无法被一个有限数控制。每个非零坐标都属于某个 $J_k$，所以支撑为可数集。若存在可数生成向量族，其支撑的并仍可数，选 $j_0$ 在该并之外。所有生成向量的有限线性组合在 $j_0$ 坐标为零，闭张成也如此（坐标泛函连续），但单位列 $e_{j_0}$ 在该坐标为一。矛盾。于是模不可数生成，定理 72.2 推出模紧代数没有序列逼近单位；这并不排除以有限子集作指标的逼近单位网。
+
+</div>
+
+## 第七十三章
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+**73.1 解。** 有 $T^*x=(rx,0,\ldots)$，$h=r^2 1_E$、$q=(1-r^2)1_E$。所以第 $j+1$ 行是
+$$
+(Vx)_{j+1}=(r(1-r^2)^{j/2}x,0,\ldots),\qquad j=0,1,\ldots .
+$$
+两这样的列的内积为
+$$
+\sum_{j=0}^\infty r^2(1-r^2)^j x^*y=x^*y,
+$$
+因为几何级数的和为 $1/r^2$，乘以 $r^2$ 恰为 $1$。当 $r=1$ 时，仅第一行非零，零次幂取单位，这一等式仍成立。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+**73.2 解。** $h$ 第 $j$ 个系数为 $4^{-j}$，故 $q^N$ 的系数为 $(1-4^{-j})^N$。对每个固定 $j$ 它趋零，所以在有限支撑列上逐向量趋零，又所有 $q^N$ 的范数不超过 $1$，稠密性给出对任意 $x$ 的结论。固定 $N$ 后，令 $j\to\infty$ 则 $(1-4^{-j})^N\to1$，故其范数上确界为一。由于有限行分析算子满足 $1-V_N^*V_N=q^N$，误差在每个向量上趋零，但算子范数恒为一。完整的 $V$ 保持内积并不意味着其有限行统一逼近等距条件。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+**73.3 解。** $\langle Vx,Vx\rangle=\langle x,V^*Vx\rangle=\langle x,x\rangle$，故 $V$ 是等距映射，其像因 $E$ 完备而闭。若 $z$ 正交于 $VE$，则 $\langle x,V^*z\rangle=\langle Vx,z\rangle=0$ 对每个 $x$ 成立，取 $x=V^*z$ 得 $V^*z=0$。反之若 $V^*z=0$，同一式表明正交。$P=VV^*$ 为自伴投影，故
+$$
+z=VV^*z+(1-VV^*)z,
+$$
+第一项属于 $VE$，第二项因 $V^*(1-VV^*)=0$ 属于 $\ker V^*$。两分量正交且分解唯一。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+**73.4 解。** 定义
+$$
+W((a_1,\ldots,a_m),(b_1,b_2,\ldots))
+=(a_1,\ldots,a_m,b_1,b_2,\ldots).
+$$
+有限个坐标添到位于标准列模的序列前，不改变其尾段收敛性，故良定义。其逆是从目标列中拆出前 $m$ 个坐标和剩余无限列。两边内积都是前 $m$ 个坐标的有限和加上无穷尾段内积，所以保持内积；拆分的逆同理，因而为酉模同构。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+**73.5 解。** $\langle \eta_i,x\rangle=x/\sqrt2$，因此
+$$
+\sum_{i=1}^2\langle x,\eta_i\rangle\langle\eta_i,y\rangle=x^*y,\qquad
+\sum_{i=1}^2\eta_i\langle\eta_i,x\rangle=x.
+$$
+但 $\langle\eta_1,\eta_2\rangle=1/2$ 倍单位，不为零。分析算子 $Vx=(x/\sqrt2,x/\sqrt2)$，其伴随 $V^*(u,v)=(u+v)/\sqrt2$。对应像投影为
+$$
+VV^*(u,v)=\tfrac12(u+v,u+v),\qquad
+VV^*=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix},
+$$
+矩阵里的 $1$ 是 $\mathcal A$ 的单位。这是一个正交投影，但框架向量不正交。
+
+</div>
+
+## 第七十四章
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+**74.1 解。** $T(a,b)=a+2b$，$T^*y=(y,2y)$。因此 $h=TT^*=5\cdot1_E$，$Vy=(y,2y)/\sqrt5$，其像投影为
+$$
+p=T^*h^{-1}T=\frac15
+\begin{pmatrix}1&2\\2&4\end{pmatrix},
+$$
+各标量乘 $\mathcal A$ 的单位。有限框架是 $\eta_1=1/\sqrt5$、$\eta_2=2/\sqrt5$（也乘单位），两份秩一算子在标准模上分别是左乘 $1/5$ 与 $4/5$，其和为单位。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+**74.2 解。** 令 $S=\sum_i\theta_{u_i,v_i}$。由 Neumann 级数，
+$$
+S^{-1}=\sum_{k=0}^\infty(1_E-S)^k,\qquad
+\|S^{-1}\|\le(1-\delta)^{-1}.
+$$
+所以 $x=SS^{-1}x=\sum_i u_i a_i$，其中 $a_i=\langle v_i,S^{-1}x\rangle$。由模 Cauchy–Schwarz 不等式，
+$$
+\|a_i\|\le\|v_i\|\|S^{-1}x\|\le\frac{\|v_i\|\|x\|}{1-\delta}.
+$$
+同一有限向量族对所有 $x$ 都给出代数表示，且系数由有界右模线性方式选出。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+**74.3 解。** 秩一算子 $\theta_{u,v}f=u\bar v f$，$u,v\in I$。任意有限和是乘以 $g=\sum_i u_i\bar v_i\in I$。对固定 $t>0$，可选 $f\in I$ 满足 $\|f\|=1,f(t)=1$，例如 $f(s)=\min(s/t,1)$。因此 $\|1_E-M_g\|\ge |1-g(t)|$ 对所有 $t>0$ 成立。令 $t\downarrow0$，由于 $g(0)=0$ 且连续，得到 $\|1_E-M_g\|\ge1$。故恒等算子不在有限秩一和的范数闭包中，不是模紧算子。命题 74.2 推出 $I$ 不代数有限生成，这与练习 72.3 的单向量稠密生成不矛盾。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+**74.4 解。** 对 $x\in p\mathcal A^n$，$\langle pe_i,x\rangle=e_i^*px=e_i^*x=x_i$。于是
+$$
+\sum_{i=1}^n pe_i\langle pe_i,x\rangle
+=\sum_i pe_i x_i=px=x.
+$$
+故 $\sum_i\theta_{pe_i,pe_i}=1_E$。分析算子把 $x$ 送到坐标列 $(x_i)_i$，正是 $E$ 到 $\mathcal A^n$ 的包含；其伴随把任意列 $y$ 送到 $py$，所以像投影为 $p$。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+**74.5 解。** $b$ 行列式为 $2$，所以左乘 $b$ 有左乘 $b^{-1}$ 作逆，且右模线性。但单位 $1$ 的范数为一，$b$ 的算子范数至少为 $\|b(1,0)^{\mathsf T}\|_2=2$，故 $J$ 非等距。$b^*b$ 正可逆，令 $c=(b^*b)^{-1/2}$，则 $u=bc$ 是可逆矩阵且
+$$
+u^*u=c b^*b c=1.
+$$
+因 $u$ 可逆，$u^*=u^{-1}$，故 $uu^*=1$。因此左乘 $u$ 保持代数值内积：$(ux)^*(uy)=x^*y$，并且满射，即为所求酉模同构。
+
+</div>
+
+## 第七十五章
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+**75.1 解。** $u_j^*u_j=E_{j1}(1)E_{1j}(1)=E_{jj}(1)$，所以 $u^*u=\sum_j E_{jj}(1)=1_C$。第 $(i,j)$ 块为
+$$
+(uu^*)_{ij}=E_{1i}(1)E_{j1}(1)=\delta_{ij}p.
+$$
+所以 $uu^*=P_n$，此时单位恰与 $n$ 个 $p$ 的直和等价，而不仅仅是次等价。定理 75.2 的反向也说明 $p$ 满。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+**75.2 解。** $M_n(C)\cong M_n(\mathbb C)\oplus M_n(\mathbb C)$。投影稳定等价由两个分量的矩阵秩分别决定：必要性由部分等距保持秩，充分性由补零后每个分量的酉对角化。因此 $V(C)\cong\mathbb N_0^2$（加法逐分量）。角 $pCp\cong\mathbb C$，故 $V(pCp)\cong\mathbb N_0$，包含映射为 $r\mapsto(r,0)$。它单射但不能覆盖 $(0,1)$，恰好反映了 $p$ 只生成第一个中心分量。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+**75.3 解。** $M_m(C)\cong M_{mn}(\mathbb C)$，秩分类稳定投影等价，且任意非负整数为某个足够大的矩阵中的投影秩，所以 $V(C)\cong\mathbb N_0$。$pCp\cong M_k(\mathbb C)$，由同理得到 $V(pCp)\cong\mathbb N_0$。将内角投影包含到外层矩阵后，其像仍作用于同一个秩维子空间，秩不变，因此包含在秩坐标下就是恒等映射。群完备化均为 $\mathbb Z$，映射仍为恒等，正部分均为 $\mathbb N_0$。两个单位类分别是 $k$ 和 $n$，仅在 $k=n$ 时相等。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+**75.4 解。** 定义 $\tau_s(a)=\sum_{i=1}^s\tau(a_{ii})$，这是非归一化扩张。由矩形矩阵乘积，
+$$
+\begin{aligned}
+\tau_n(v^*v)&=\sum_{i=1}^n\sum_{j=1}^m\tau(v_{ji}^*v_{ji})\\
+&=\sum_{j=1}^m\sum_{i=1}^n\tau(v_{ji}v_{ji}^*)=\tau_m(vv^*).
+\end{aligned}
+$$
+中间一步用迹性质。补零不改变扩张值，块直和时迹相加，所以 $[p]\mapsto\tau_n(p)$ 定义 $V(C)$ 到非负实数加法幺半群的映射。形式差 $[p]-[q]$ 取值 $\tau(p)-\tau(q)$（按投影大小选相应扩张）在群完备化中良定义：若两个差经加同一稳定类交叉相等，则相加后的迹等式中共同类的迹可在实数中消去。因而得群同态 $K_0(C)\to\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+**75.5 解。** $u^*u=E_{11}+E_{22}=1$。计算，
+$$
+uq=\binom{E_{11}E_{22}}{E_{12}E_{22}}=\binom{0}{E_{12}},
+\qquad
+uqu^*=\begin{pmatrix}0&0\\0&E_{12}E_{21}\end{pmatrix}
+=\begin{pmatrix}0&0\\0&E_{11}\end{pmatrix}.
+$$
+它的所有块都属于 $pCp$，并显然是投影。矩形见证 $v=uq$ 满足 $v^*v=E_{21}E_{12}=q$、$vv^*=uqu^*$，故二者补零后稳定等价。这个计算具体展示了角虽为秩一，放大后却能表示外层另一个秩一坐标上的投影。
+
+</div>
+
+## 第七十六章
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+**76.1 解。** 沿用旋转矩阵 $R_t$，令
+$$
+W_t=\operatorname{diag}(u,1_m)R_t\operatorname{diag}(u^*,1_m)R_t^*,
+\qquad 0\le t\le\pi/2 .
+$$
+所有因子都酉且范数连续，故这是一条酉路径。$W_0=\operatorname{diag}(uu^*,1_m)=1_{2m}$，而 $W_{\pi/2}=\operatorname{diag}(u,u^*)$。整个构造不需要 $u$ 自己到单位有路径；正是增加互逆块，才得到稳定类相消。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+**76.2 解。** 距离为 $|1-(-1)|=2$，取 $t\mapsto e^{i\pi t}$，$0\le t\le1$，可沿单位圆连接两端。命题 76.3 在距离小于二时保证去掉 $-1$ 的主辐角支可用；这里条件不满足，但仍可在点 $-1$ 单独选择辐角 $\pi$，路径依然存在。充分条件不等于必要条件。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+**76.3 解。** 对任意 $m\ge1$，$M_m(C)\cong M_{md}(\mathbb C)$。每个酉元 $u$ 都由复有限维正规矩阵的谱定理写为 $a\,\operatorname{diag}(e^{i\theta_1},\ldots,e^{i\theta_{md}})a^*$，其中 $a$ 酉、$\theta_i\in\mathbb R$。于是
+$$
+u_t=a\,\operatorname{diag}(e^{it\theta_1},\ldots,e^{it\theta_{md}})a^*
+$$
+是从单位到 $u$ 的范数连续酉路径。所以每个矩阵大小下的酉元都与单位同伦，无需进一步稳定化，故 $K_1(C)=0$。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+**76.4 解。** $a^*a(s)=(1+s)^2$，为严格正连续函数。故
+$$
+F(a,t)(s)=(1+s)^{1-t}e^{i\pi s}
+$$
+全程可逆，由 $t=0$ 的 $a$ 到 $t=1$ 的酉函数 $u(s)=e^{i\pi s}$。随后令 $u_t(s)=e^{i(1-t)\pi s}$，$0\le t\le1$，即从 $u$ 连接到恒等函数 $1$。两条路径对 $s,t$ 都连续，紧区间上的一致连续性保证它们也对函数的一致范数连续。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+**76.5 解。** 若 $[z]=0$，则某个有限大小的 $\operatorname{diag}(z,1,\ldots,1)$ 与单位矩阵有酉元路径。逐点取行列式会得到圆周上单位复数值函数的一条同伦，因为行列式是矩阵元素的有限多项式。稳定化的单位块行列式为一，故初端的行列式仍是圆周坐标函数 $z$，绕数为一；终端恒等函数绕数为零。绕数在这种同伦下不变，故矛盾。由此 $[z]\ne0$，即使允许增加任意多个单位块，行列式检测也不会消失。
+
+</div>
+
+## 第七十七章
+
+<div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
+
+**77.1 解。** $s^*s=E_{11}(1)=p_0$、$ss^*=E_{22}(1)=q_0$。第一角里的酉元是 $v=E_{11}(w)$，其外层单位补足为 $\operatorname{diag}(w,1)$。转移后 $svs^*=E_{22}(w)$，补足为 $\operatorname{diag}(1,w)$。命题 77.1 给出二者在 $K_1(C)$ 中相等，即使 $w$ 在 $\mathcal A$ 的酉群中不能连接到单位。
+
+</div>
+
+<div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
+
+**77.2 解。** $s^*s=1_C$、$ss^*=\operatorname{diag}(1,0,0)$，并且 $sws^*=\operatorname{diag}(w,0,0)$。所以
+$$
+sws^*+1_3-ss^*=\operatorname{diag}(w,1,1).
+$$
+这正是给酉元 $w$ 补两个单位块，定义上与 $w$ 具有相同的稳定类。这里不需要构造另外的路径；对齐大小后两代表已逐项相等。
+
+</div>
+
+<div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
+
+**77.3 解。** 由矩阵单位乘法，
+$$
+u^*u=E_{11}(1)+E_{22}(1)=1_C,\qquad
+uu^*=\operatorname{diag}(p,p)=P_2.
+$$
+所以 $\Phi_1(x)=u x u^*$，没有额外的互补项。若 $x=(x_{ij})_{i,j=1}^2$，则第 $(i,j)$ 块是
+$$
+E_{1i}(1)x E_{j1}(1)=E_{11}(x_{ij}).
+$$
+识别 $pCp$ 中的 $E_{11}(a)$ 与 $a\in\mathcal A$ 后，$\Phi_1(x)$ 就是矩阵 $x$ 本身。这说明此满角逆映射在酉元层面恰为重新分块，而非某种依赖路径选择的操作。
+
+</div>
+
+<div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
+
+**77.4 解。** 逐矩阵有 $M_m(A_1\oplus A_2)\cong M_m(A_1)\oplus M_m(A_2)$，酉元、范数连续路径和块直和都分量化，所以存在加法映射到两个 $K_1$ 的直和。给两个类选代表 $u_i\in U_{m_i}(A_i)$，通过补单位令它们处在共同大小 $m$，就能用一对酉矩阵作为 $A_1\oplus A_2$ 的酉元代表，证明满射。若两个这样的代表对在每个分量稳定等价，分别有某个大小下的酉路径，把两份路径都补单位到共同更大大小即可组成一条直和路径。因而原来两个类已相等，证明单射。
+
+</div>
+
+<div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
+
+**77.5 解。** 角 $pCp\cong C(\mathbb T)$，任意角内酉矩阵对应第一分量的 $v$，补外层互补单位后为 $(v,1_m)$。故在直和识别下，$\iota_*:[v]\mapsto([v],0)$。两分量酉元 $(1,z)$（$z(\zeta)=\zeta$）对应 $(0,[z])$，第二分量由练习 76.5 非零，所以不在该像中。$p$ 位于第一中心分量，生成的双边理想为 $C(\mathbb T)\oplus0$，确实非满。
+
+</div>

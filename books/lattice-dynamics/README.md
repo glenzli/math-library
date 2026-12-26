@@ -50,6 +50,9 @@
 38. [第三十八章　周期格点取消常数方向以后，Laplace 逆的迹怎样计算全部点对的电阻距离](38_graph_kirchhoff_index_and_cycle_inverse_trace.md)
 39. [第三十九章　周期方格的平均点对电阻为什么在二维对数增长，而高维可以收敛](39_periodic_torus_inverse_trace_dimensional_asymptotics.md)
 
+40. [第四十章　平均电阻可能发散时，固定两个格点之间的电阻为什么仍有无限格极限](40_periodic_point_resistance_and_infinite_lattice_potential_kernel.md)
+41. [第四十一章　无限周期格中的两个点越离越远时，为什么二维距离按对数增长而三维以上趋于常数](41_lattice_potential_kernel_long_distance_dimension_law.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -77,3 +80,5 @@
 第三十六章由有根森林相邻根弧的独立切边选择获得有限环精确计数、条件间距与谱行列式；第三十七章证明临界质量缩放下根数和圆周间距的联合极限，并从周期 Green 核取得连续行列式相关密度。
 
 第三十八章从有限图 Laplace 的常数正交补逆推导 Kirchhoff 指数、Foster 恒等式、周期环精确倒谱和与去零模正质量修正；第三十九章以统一小频率比较和格点胞积分证明二维逆迹的精确对数首项、高维统一可积收敛，并区分全点对平均与局部边电阻。
+
+第四十章从周期格逐点 Fourier 电阻公式消去固定点差的谱奇性，严格取无限周期势核并推导离散 Poisson 方程、单位步及距离性质；第四十一章以径向低频分解与角振荡估计证明一维线性、二维对数首项和三维以上有限平台的逐次极限。

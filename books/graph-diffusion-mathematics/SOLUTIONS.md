@@ -1936,3 +1936,97 @@ $$
 差距为 $2k/d$，最小正差距 $2/d$ 的倒数是 $d/2$。对任意 $k=1,\ldots,d$，$2k/d\le2$，所以每个非恒定模式的倒数至少 $1/2$，总计 $2^d-1$ 个模式，因此 $K\ge(2^d-1)/2$。由 (36.8)，真实 $K\sim2^d$，粗下界已抓住正确的指数规模，但渐近常数只是其一半；单独用 $d/2$ 则连数量级也错了。
 
 </div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+令 $\mu=\sum_x\pi_xf(x)=\sum_a\bar\pi_a(Ef)(a)$。由 $f-\mu\mathbf1=J(Ef-\mu\mathbf1)+(I-\Pi)f$，且两部分分别属于正交的 $H_c,H_f$，故由 Pythagoras 及 $J$ 的等距性，
+$$
+ \|f-\mu\mathbf1\|_\pi^2
+ =\|Ef-\mu\mathbf1\|_{\bar\pi}^2+\|(I-\Pi)f\|_\pi^2.
+$$
+这正是所需方差分解。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+任取分块，$p_x(b)=|V_b|/n$ 与 $x$ 无关，故精确合并。粗矩阵各行均为 $\bar\pi_b=|V_b|/n$。它将粗函数映为其加权均值的常数函数，恰为到常数方向的正交投影，所以谱为一（单重）和零（重数 $m-1$），粗 $I-\bar P$ 的非零特征值全为一。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+第一块内两节点进入第二块的概率分别为零和 $1/4$，故按块内均匀条件分布平均为 $1/8$；第二块唯一状态三进入第一块概率 $1/4$。所以
+$$
+ \bar P=\begin{pmatrix}7/8&1/8\\1/4&3/4\end{pmatrix}.
+$$
+因第一块中两节点的转移概率不同，定理37.1的精确合并条件不成立。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+从节点一出发，下一步到第二块（节点三）的概率为 $P_{13}=0$；从节点二出发则为 $P_{23}=1/4$。两个原状态虽位于同一块，下一块的转移概率却不同，故存在两个初始分布要求粗矩阵同一个元素取不同值，不可能同时由同一粗 Markov 规则表示。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+$n-m=2$，故 $\lambda_2\le\bar\lambda_2\le\lambda_4$、$\lambda_3\le\bar\lambda_3\le\lambda_5$。代入给 $1/4\le\bar\lambda_2\le3/4$，$1/2\le\bar\lambda_3\le1$。交错只给区间约束，并未唯一确定具体粗链的谱。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+块内 $p_x(b)$ 恒定时，其加权均值 $\bar P_{ab}$ 恰等于这个恒值，故 (38.2) 的每项概率差为零，得 $B=0,\Xi=0$。所以 $\epsilon=0$，由 (38.4) 和 (38.6) 对所有 $k$ 都有 $P^kJ=J\bar P^k$ 与 $EP^kJ=\bar P^k$，完全复核精确合并。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$k=4$，(38.4) 给完整提升动力学之差至多 $4/20=1/5$。块均值用 (38.6) 得
+$$
+ \frac{4\cdot3}{2}(1/20)^2=6/400=3/200 .
+$$
+后者更小，因为一阶残量进入细空间，其块均值为零，需要再通过耦合返回粗空间才影响这类读数。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+可逆性给 $P^*=P$，所以
+$$
+ EP^2J=(PJ)^*(PJ)=(J\bar P+B)^*(J\bar P+B).
+$$
+因 $J^*J=I$、$J^*B=EB=0$，且 $\bar P$ 自伴，右侧为 $\bar P^2+B^*B$，即 (38.7)。Hilbert 空间中 $\|B^*B\|=\|B\|^2$（例如由 Rayleigh 最大值 $\sup_{\|g\|=1}\langle g,B^*Bg\rangle=\sup_{\|g\|=1}\|Bg\|^2$），因此准确误差范数为 $\epsilon^2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+取 $e=1/6$，则 $a+b=1$、$(a-b)/2=-1/6$。由 (38.10)，
+$$
+ \gamma\ge\frac12-\sqrt{\frac1{36}+\frac1{36}}
+          =\frac12-\frac{\sqrt2}{6}
+          =\frac{3-\sqrt2}{6}>0.
+$$
+也可先核查 $e^2=1/36<ab=2/9$，保证证书严格正。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+均匀 $\pi$ 下 $\|h\|_\pi^2=(1+1+0)/3=2/3$。由正文 $A$ 的路径 Laplace 型，
+$$
+ \langle h,Ah\rangle_\pi
+ =\tfrac1{12}[(1-(-1))^2+((-1)-0)^2]
+ =5/12.
+$$
+故 Rayleigh 商为 $(5/12)/(2/3)=5/8$。由于 $H_f$ 只由该非零向量张成，细空间所有非零向量的 Rayleigh 商均相同，得 $\gamma_f=5/8$。
+
+</div>

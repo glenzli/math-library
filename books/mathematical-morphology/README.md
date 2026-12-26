@@ -61,6 +61,9 @@
 48. [第四十八章　不区分形状的拉长和压扁：协方差行列式为何由椭圆最小化](48_affine_inertia_covariance_determinant_and_ellipse_equality.md)
 49. [第四十九章　接近最优的仿射惯量，究竟能保证形状离椭圆有多近](49_inertia_deficit_symmetric_difference_and_convex_hausdorff_stability.md)
 
+50. [第五十章　凸体取极以后，为什么支撑函数的倒数成为径向函数，面积乘积又为何具有仿射不变性](50_planar_polar_body_support_radial_area_and_affine_invariance.md)
+51. [第五十一章　为什么中心对称平面凸体的面积乘积由椭圆最大化，一次 Wirtinger 不等式就足够](51_symmetric_planar_santalo_wirtinger_and_fourier_deficit.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -92,3 +95,5 @@
 第四十六章从凸截弦居中构造 Steiner 对称化，证明面积保持、直径周长非增与周长等号结构；第四十七章用固定原点面积矩精确下降、Hausdorff 紧性及适应方向选择证明收敛到同面积圆盘，给出平面等周及等号的另一证明。
 
 第四十八章从同面积圆盘径向惯量极小性与面积保持白化证明协方差行列式的锐仿射不等式和椭圆取等，并求最小惯量变换；第四十九章通过最优内外环交换给出仿射惯量缺额的锐对称差稳定性，再在凸体类别用支撑线与三角形获得显式 Hausdorff 证书。
+
+第五十章建立平面极体双极、径向与支撑互易、面积乘积线性不变及一般 Lipschitz 支撑的面积公式；第五十一章通过反周期角重参数化和 Wirtinger 不等式直接证明中心对称平面 Blaschke–Santaló 及椭圆取等，并给精确 Fourier 缺额和一次支撑模式误差证书。

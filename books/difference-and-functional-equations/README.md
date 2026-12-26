@@ -45,6 +45,9 @@
 34. [第三十四章　两个连续阶乘的乘积、倍乘关系与 Wallis 无穷积](34_beta_integral_duplication_and_wallis_product.md)
 35. [第三十五章　由阶乘递推建立 Stirling 公式，并把误差精确控制在三阶](35_stirling_recurrence_remainder_and_gauss_multiplication.md)
 
+36. [第三十六章　将整数步递推变形为 q 步尺度：q-Gamma 函数的唯一性与经典极限](36_qgamma_logconvex_recurrence_and_classical_limit.md)
+37. [第三十七章　q-Gamma 的乘积关系怎样变成离散 Beta 积分：q 二项恒等式与弱收敛](37_qbinomial_jackson_beta_and_discrete_probability_limit.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -70,3 +73,5 @@
 第三十二章从 Euler 积分、对数凸割线夹逼证明 Bohr–Mollerup 阶乘递推唯一性，并导出独立乘积极限；第三十三章以分数步长凸性、对数乘积导数一致收敛及带符号梯形误差求 Gamma 比值的严格界和一次相对修正。
 
 第三十四章通过正象限和比例变量换元建立完整 Beta–Gamma 关系、Beta 矩、Legendre 倍乘、三角积分递推和独立 Wallis 极限，并由对数凸唯一性确认一般倍乘的参数依赖；第三十五章利用相邻阶乘余项的正系数级数、Wallis 归一化和尾和估计证明实 Stirling 公式，识别三阶对数修正及 Gauss 倍乘常数。
+
+第三十六章用收敛乘积构造 q-Gamma、利用对数凸性夹逼证明递推唯一性与局部一致经典极限；第三十七章由级数系数递推证明 q 二项恒等式，建立 Jackson–Beta 积分及其准确矩，并严格区分离散概率向连续概率的弱收敛和总变差距离。

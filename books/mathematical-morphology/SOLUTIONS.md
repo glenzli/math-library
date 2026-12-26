@@ -2240,3 +2240,75 @@ $$
 当协方差方向比值很大，这一因子也大；将归一化形状的距离变回原欧氏坐标时某个方向被放大，所以 (49.10) 的证书会变弱。归一化后的 (49.9) 不受该因子影响。
 
 </div>
+
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+矩形的支撑函数为 $2|y_1|+3|y_2|$，故极体为 $2|y_1|+3|y_2|\le1$，两条对角线长分别为一和 $2/3$，菱形面积为 $(1\cdot2/3)/2=1/3$。原矩形面积为 $4\cdot6=24$，面积乘积为 $24/3=8$。该乘积不依赖矩形两边比例。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+$K=AB$，$A=\operatorname{diag}(a,b)$，故极体 $A^{-\mathsf T}B=\{(u,v):a^2u^2+b^2v^2\le1\}$。原支撑为
+$h_K(u_\theta)=\|A^{\mathsf T}u_\theta\|=\sqrt{a^2\cos^2\theta+b^2\sin^2\theta}$。
+由 (50.4)，极径向为其倒数。两体面积分别为 $\pi ab$ 与 $\pi/(ab)$，故乘积为 $\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+圆盘包含关系给 $\pi\le |K|\le4\pi$，反向极包含 $(1/2)B\subseteq K^\circ\subseteq B$ 给 $\pi/4\le |K^\circ|\le\pi$。直接相乘得到 $\pi^2/4\le |K||K^\circ|\le4\pi^2$。此界没有利用原体与极体面积之间的相互依赖，只是独立地使用内外圆盘上下界，所以不应当理解为最优通用面积乘积不等式。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+$r=1,\eta\le1/10$，由 (50.9)，
+$$
+ (11/10)^{-2}\le |L^\circ|/|K^\circ|
+                           \le(9/10)^{-2},
+$$
+即范围 $[100/121,100/81]$。这里使用统一内半径一确保倒数运算不接近零分母。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+$h+h''=1-8\epsilon\cos3\theta>0$。有 $\int h^2=2\pi+\pi\epsilon^2$、$\int(h')^2=9\pi\epsilon^2$，故面积为 $\pi(1-4\epsilon^2)$。中心对称且中心在原点要求 $h(\theta+\pi)=h(\theta)$，但 $\cos(3(\theta+\pi))=-\cos3\theta$，故只有 $\epsilon=0$ 才满足这一原点中心对称性。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$h(\theta)=R$，故 $J=2\pi/R^2,c=R^2$，由 (51.2)，$t(\theta)=R^2\theta/R^2=\theta$。于是 $W(\theta)=R(\cos\theta,\sin\theta)^{\mathsf T}$，仅一次频率。由 (51.9) 缺额为零；原面积 $\pi R^2$、极面积 $\pi/R^2$，乘积 $\pi^2$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+将周期积分拆为两段。对偶数 $k$，$\cos(k(\theta+\pi))=\cos(k\theta)$、$\sin(k(\theta+\pi))=\sin(k\theta)$，而 $g$ 取反，所以后一半的各 Fourier 系数积分等于前一半的相反数，合为零。对常数项同理，因常数函数关于平移不变，故积分为零。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+由 (51.5)，$h(\theta)=\sqrt{4\cos^2\theta+\sin^2\theta}$，故 $K=\operatorname{diag}(2,1)B$，即半轴二与一的中心椭圆盘。其原面积 $2\pi$，极为半轴 $1/2$ 与一的椭圆盘，面积 $\pi/2$，乘积 $\pi^2$。注意实际 $t$ 仍由 (51.2) 确定，而给定 $u,v$ 已足以确定原支撑。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+设二者共同原面积为 $A>0$。中心矩形面积乘积恒八，故极面积 $8/A$；中心椭圆盘面积乘积恒 $\pi^2$，极面积 $\pi^2/A$。由于 $\pi^2>8$，椭圆极面积较大，差为 $(\pi^2-8)/A$。这一比较不需要指定矩形长宽比或椭圆长短轴比。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+$A^\circ=2,D=1/20$。代入 (51.10) 得 $\int\|W-W_1\|^2\le(1/20)/8=1/160$；代入 (51.11) 得 $\int\|(W-W_1)'\|^2\le9/160$。这两个证书是平方积分误差；若要求对应 $L^2$ 范数误差，则分别开平方。
+
+</div>

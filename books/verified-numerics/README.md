@@ -41,6 +41,9 @@
 29. [第二十九章　用有限交错点证明一个多项式已达到全区间最优一致逼近](29_polynomial_minimax_alternation_and_divided_difference_duality.md)
 30. [第三十章　交错点怎样逐次提高严格下界，以及怎样补上全区间的误差上界](30_remez_exchange_and_global_uniform_error_brackets.md)
 
+31. [第三十一章　多项式插值到底能放大多少数据误差，为什么 Chebyshev 节点使增长仅为对数阶](31_interpolation_lebesgue_norm_and_lobatto_logarithmic_bound.md)
+32. [第三十二章　重心插值为什么可以只计算一个商，权重近似又如何影响结果和误差证书](32_barycentric_interpolation_and_weight_data_error_certificates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -64,3 +67,5 @@
 第二十七章用归一化三角因子残差认证正定性与对数行列式，借迹及 Frobenius 平方建立两侧界和三阶余量；第二十八章将正负低秩更新化为小矩阵的正定与对数行列式证书，并用真实方程残差围界所需 Gram 项。
 
 第二十九章从差商消去与符号分隔多项式完整证明一致多项式逼近的 Chebyshev 交错充要条件、唯一性及有限节点对偶最大值；第三十章构造等幅线性系统、证明保交错交换严格提高下界，并结合读数包围、导数覆盖与凸函数显式解建立全区间最优性间隙证书。
+
+第三十一章以 Lebesgue 常数刻画插值数据的精确最坏放大、最佳近似和解析截断误差，并从偶圆周三角核证明 Lobatto 点的显式对数界；第三十二章严格推导两种重心公式及 Lobatto 权、分母非零证书、数据与权重同时扰动的统一界，并区分节点移动与实数运算误差。

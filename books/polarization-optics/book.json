@@ -164,6 +164,16 @@
       "title": "第三十章　最大平均对数谱的密度究竟如何收敛，奇异质量又到哪里去了"
     },
     {
+      "id": "circle-orthonormal-laurent-bases-and-cmv-factorization",
+      "file": "31_circle_orthonormal_laurent_bases_and_cmv_factorization.md",
+      "title": "第三十一章　圆周正交多项式如何构造统一的五对角酉算子"
+    },
+    {
+      "id": "finite-cmv-termination-moments-and-normal-spectral-stability",
+      "file": "32_finite_cmv_termination_moments_and_normal_spectral_stability.md",
+      "title": "第三十二章　有限 CMV 矩阵如何精确终止，怎样从局部酉块验证离散相位谱的稳定性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

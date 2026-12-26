@@ -38,6 +38,9 @@
 28. [第二十八章　一次增量能量最小化为何等于在另一把尺上作凸投影](28_rate_independent_incremental_minimization_and_weighted_projection.md)
 29. [第二十九章　什么时候“始终稳定并且能量账守恒”就等价于局部迟滞演化](29_global_stability_energy_balance_and_rate_independence.md)
 
+30. [第三十章　当移动凸约束连续却没有普通速度时，怎样用总变差作为扫掠过程的时钟](30_continuous_bv_sweeping_arc_length_and_set_stability.md)
+31. [第三十一章　当移动凸约束突然跳跃，如何用投影规则定义与逼近有界变差扫掠解](31_cadlag_bv_sweeping_step_projection_and_jump_rule.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -55,3 +58,5 @@
 第二十六章以阈值的统一 Lipschitz 界控制 stop 谱离散化；第二十七章用有限嵌套反转构造阈值试验，从而辨认全历史输出距离。
 
 第二十八章把各向异性二次储能和支撑函数耗散的增量最小化精确改写为对偶加权投影，并给出含附加二次项的离散功平衡；第二十九章证明凸储能绝对连续模型的全局稳定及耗散能量账与局部法向演化等价，并用度量变换和时间重参数建立速率无关性。
+
+第三十章用连续集合路径的累计 Hausdorff 变差作时钟，构造连续 BV 扫掠解、总变差及投影网格误差证书；第三十一章建立阶梯扫掠的集合扰动平方距离界，以保变差一致逼近构造 càdlàg BV 投影跳跃解，并严格核验跳跃规则和历史惯例。

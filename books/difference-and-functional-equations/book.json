@@ -189,6 +189,16 @@
       "title": "第三十五章　由阶乘递推建立 Stirling 公式，并把误差精确控制在三阶"
     },
     {
+      "id": "qgamma-logconvex-recurrence-and-classical-limit",
+      "file": "36_qgamma_logconvex_recurrence_and_classical_limit.md",
+      "title": "第三十六章　将整数步递推变形为 q 步尺度：q-Gamma 函数的唯一性与经典极限"
+    },
+    {
+      "id": "qbinomial-jackson-beta-and-discrete-probability-limit",
+      "file": "37_qbinomial_jackson_beta_and_discrete_probability_limit.md",
+      "title": "第三十七章　q-Gamma 的乘积关系怎样变成离散 Beta 积分：q 二项恒等式与弱收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

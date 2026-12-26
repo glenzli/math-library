@@ -164,6 +164,16 @@
       "title": "第三十章　交错点怎样逐次提高严格下界，以及怎样补上全区间的误差上界"
     },
     {
+      "id": "interpolation-lebesgue-norm-and-lobatto-logarithmic-bound",
+      "file": "31_interpolation_lebesgue_norm_and_lobatto_logarithmic_bound.md",
+      "title": "第三十一章　多项式插值到底能放大多少数据误差，为什么 Chebyshev 节点使增长仅为对数阶"
+    },
+    {
+      "id": "barycentric-interpolation-and-weight-data-error-certificates",
+      "file": "32_barycentric_interpolation_and_weight_data_error_certificates.md",
+      "title": "第三十二章　重心插值为什么可以只计算一个商，权重近似又如何影响结果和误差证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

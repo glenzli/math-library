@@ -297,6 +297,136 @@
       "title": "第五十七章　换成 Chebyshev 多项式，谱迹波动为什么彼此独立"
     },
     {
+      "id": "beta-hermite-lipschitz-trace-variance",
+      "file": "58_beta_hermite_lipschitz_trace_variance.md",
+      "title": "第五十八章　只改一个条目，谱迹最多能跳多少"
+    },
+    {
+      "id": "beta-hermite-smooth-trace-clt-and-log-determinants",
+      "file": "59_beta_hermite_smooth_trace_clt_and_log_determinants.md",
+      "title": "第五十九章　不止多项式的谱迹：光滑检验函数与谱外对数行列式"
+    },
+    {
+      "id": "high-temperature-beta-hermite-moment-limit",
+      "file": "60_high_temperature_beta_hermite_moment_limit.md",
+      "title": "第六十章　当排斥参数随维数缩小，半圆律会变成什么"
+    },
+    {
+      "id": "high-temperature-hermite-interpolation-and-moments",
+      "file": "61_high_temperature_hermite_interpolation_and_moments.md",
+      "title": "第六十一章　同一个高温谱族的两端：半圆与正态"
+    },
+    {
+      "id": "high-temperature-beta-laguerre-moment-limit",
+      "file": "62_high_temperature_beta_laguerre_moment_limit.md",
+      "title": "第六十二章　双对角 Gram 的高温极限：慢变的 Gamma 链"
+    },
+    {
+      "id": "high-temperature-laguerre-ends-and-moment-escape",
+      "file": "63_high_temperature_laguerre_ends_and_moment_escape.md",
+      "title": "第六十三章　高温 Laguerre 从 MP 到零点：为什么均值并不随之消失"
+    },
+    {
+      "id": "rank-one-addition-interlacing-jacobian",
+      "file": "64_rank_one_addition_interlacing_jacobian.md",
+      "title": "第六十四章　秩一增量后的全部谱点：从交错反推出方向权重"
+    },
+    {
+      "id": "complex-rank-one-growth-gamma-transition",
+      "file": "65_complex_rank_one_growth_gamma_transition.md",
+      "title": "第六十五章　不断加入复高斯列：交错随机谱的多步转移"
+    },
+    {
+      "id": "confluent-initial-spectrum-gamma-growth",
+      "file": "66_confluent_initial_spectrum_gamma_growth.md",
+      "title": "第六十六章　从重根初谱开始增长：差商怎样消去零分母"
+    },
+    {
+      "id": "biorthogonal-kernel-for-complex-gram-growth",
+      "file": "67_biorthogonal_kernel_for_complex_gram_growth.md",
+      "title": "第六十七章　非正交的谱核：多次添加如何得到有限秩相关函数"
+    },
+    {
+      "id": "ginibre-eigenvector-overlap-schur-product",
+      "file": "68_ginibre_eigenvector_overlap_schur_product.md",
+      "title": "第六十八章　非正规矩阵的谱点有多敏感：复 Schur 条件下的重叠乘积"
+    },
+    {
+      "id": "ginibre-center-overlap-inverse-beta-law",
+      "file": "69_ginibre_center_overlap_inverse_beta_law.md",
+      "title": "第六十九章　圆心处的非正规重叠：从径向 Gamma 到逆 Beta"
+    },
+    {
+      "id": "ginibre-overlap-intensity-and-poisson-deficit",
+      "file": "70_ginibre_overlap_intensity_and_poisson_deficit.md",
+      "title": "第七十章　在圆盘的任意位置观测重叠：行列式与 Poisson 缺口"
+    },
+    {
+      "id": "ginibre-overlap-bulk-edge-exterior",
+      "file": "71_ginibre_overlap_bulk_edge_exterior.md",
+      "title": "第七十一章　内区、圆周与外区的谱敏感性为何不同"
+    },
+    {
+      "id": "haar-unitary-truncation-matrix-ball-density",
+      "file": "72_haar_unitary_truncation_matrix_ball_density.md",
+      "title": "第七十二章　从酉矩阵裁下一角：矩阵球与平面谱的幂权"
+    },
+    {
+      "id": "truncated-unitary-beta-radii-and-limiting-disk",
+      "file": "73_truncated_unitary_beta_radii_and_limiting_disk.md",
+      "title": "第七十三章　截断酉矩阵的独立半径与非均匀极限圆盘"
+    },
+    {
+      "id": "ginibre-products-cyclic-schur-jacobian",
+      "file": "74_ginibre_products_cyclic_schur_jacobian.md",
+      "title": "第七十四章　相乘的高斯矩阵：循环 Schur 分解为何只排斥乘积谱"
+    },
+    {
+      "id": "ginibre-products-independent-gamma-radii",
+      "file": "75_ginibre_products_independent_gamma_radii.md",
+      "title": "第七十五章　多张高斯阵的乘积谱：独立 Gamma 半径和幂律圆盘"
+    },
+    {
+      "id": "long-ginibre-products-eigenvalue-logarithmic-exponents",
+      "file": "76_long_ginibre_products_eigenvalue_logarithmic_exponents.md",
+      "title": "第七十六章　矩阵阶数固定、乘积越来越长：特征值的对数增长率"
+    },
+    {
+      "id": "long-ginibre-products-singular-lyapunov-exponents",
+      "file": "77_long_ginibre_products_singular_lyapunov_exponents.md",
+      "title": "第七十七章　不跟踪特征向量的 Lyapunov 指数：用正交列的体积增长"
+    },
+    {
+      "id": "gaussian-perturbation-directional-inverse-small-ball",
+      "file": "78_gaussian_perturbation_directional_inverse_small_ball.md",
+      "title": "第七十八章　确定矩阵加高斯扰动：如何控制最小奇异值"
+    },
+    {
+      "id": "gaussian-perturbation-intermediate-singular-log-integrability",
+      "file": "79_gaussian_perturbation_intermediate_singular_log_integrability.md",
+      "title": "第七十九章　控制零附近的不只一个奇异值：对数行列式的可积性"
+    },
+    {
+      "id": "hermitization-logarithmic-potential-and-resolvent",
+      "file": "80_hermitization_logarithmic_potential_and_resolvent.md",
+      "title": "第八十章　Hermitization：怎样用实轴上的奇异值读回平面谱"
+    },
+    {
+      "id": "gaussian-smoothed-low-rank-spectral-stability",
+      "file": "81_gaussian_smoothed_low_rank_spectral_stability.md",
+      "title": "第八十一章　低秩改动会不会毁掉整片复谱：高斯平滑后的替换原理"
+    },
+    {
+      "id": "regularized-logdet-lindeberg-entry-replacement",
+      "file": "82_regularized_logdet_lindeberg_entry_replacement.md",
+      "title": "第八十二章　逐个替换矩阵条目：正则化对数行列式的 Lindeberg 比较"
+    },
+    {
+      "id": "vanishing-gaussian-smoothing-circular-law",
+      "file": "83_vanishing_gaussian_smoothing_circular_law.md",
+      "title": "第八十三章　趋于零的高斯平滑也足以传递圆律吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

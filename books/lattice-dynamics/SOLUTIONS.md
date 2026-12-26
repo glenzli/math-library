@@ -1893,3 +1893,101 @@ $d=4$ 时每个整数环带点数 $O(m^3)$，乘以每个倒平方上界 $m^{-2}
 节点数 $n=4^3=64$，边数 $3n=192$；格的平移和坐标交换等对称使所有边等价。由 (38.7)，相邻点电阻为 $(64-1)/192=21/64$。与 $1/3$ 的差 $1/3-21/64=1/192$。这一计算仅需连通性、边数和边传递性，不需逐一计数特征值。
 
 </div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+顶点数为 $4^2=16$，边数为 $2\cdot16=32$，所有边由平移和坐标对称可互相映射。由 Foster 恒等式，边电阻和为 $16-1=15$，每边为 $15/32$。二维无限周期的相邻距离为 $1/2$，与 $N\to\infty$ 后 $(1-N^{-2})/2$ 的极限一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$|z|^2=5$，故由 (40.5) 被积函数处处非负且（原点可任选定义）
+$$
+ \frac{2[1-\cos(\theta\cdot z)]}{\lambda(\theta)}
+       \le5\pi^2/4.
+$$
+在小频率中，沿 $\theta=\varepsilon v$、$|v|=1$，Taylor 公式给分子为 $\varepsilon^2(v\cdot z)^2+O(\varepsilon^4)$，分母为 $\varepsilon^2+O(\varepsilon^4)$，比值趋 $(v\cdot z)^2$。例如沿第一坐标方向极限一、沿第二坐标方向极限四，故原点不存在统一方向无关的极限。但有限有界性已经足够用于定理40.2的 Riemann 和论证。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+对有限环面上的任何函数 $g$，每个平移项求和与原函数和相同，所以 $\sum_zL_Ng(z)=0$。在 (40.8) 的右侧，求和给 $-2+N^d(2N^{-d})=0$。若省掉均匀项，右侧总和为 $-2$，与左侧恒为零矛盾，故有限图的常数方向必须以此项平衡。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+非零格点处 $\mathcal LR_d(z)=0$，即
+$$
+  R_d(z)=\frac1{2d}\sum_{j=1}^d
+             [R_d(z+\mathbf e_j)+R_d(z-\mathbf e_j)] .
+$$
+取 $z=(1,0)$、$d=2$，有 $R_2(z)=1/2$，左邻点 $(0,0)$ 的值零，上下邻点 $(1,\pm1)$ 的值相同。于是 $4(1/2)=R_2((2,0))+0+2R_2((1,1))$，所求和为二。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由 (40.10)，$R_3((3,-2,1))\le(3+2+1)/3=2$。反三角不等式给
+$$
+ |R_3((3,-2,1))-R_3((2,-2,1))|
+       \le R_3((1,0,0))=1/3.
+$$
+最后一步为三维格上单位步的精确距离。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+由 (41.1)，无限周期距离 $R_1(-7)=|-7|=7$。长度二十的环面值为 $7(20-7)/20=91/20$，比极限小 $49/20$；一般固定点差 $k$ 下，差恰为 $k^2/N$，随 $N$ 增大趋零。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+由 $0\le1-\cos(t\cos\alpha)\le t^2\cos^2\alpha/2$，角度平均得到
+$$
+ 0\le1-J(t)\le(t^2/2)(1/2)=t^2/4.
+$$
+故 $\int_0^1(1-J(t))dt/t\le\int_0^1t/4\,dt=1/8$。这给低频积分的一个无特殊函数的有限上界。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+使用绝对值积分界，
+$$
+ \left|\int_M^\infty J(t)\frac{dt}{t}\right|
+ \le C\int_M^\infty t^{-3/2}dt=\frac{2C}{\sqrt M}.
+$$
+所以 $\int_1^{ar}J(t)dt/t$ 当 $r\to\infty$ 不但有界而且收敛。来自常数一的积分 $\int_1^{ar}dt/t=\log(ar)$ 才产生对数发散项，角振荡平均不会改变它的系数。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+$\|(n,n)\|_2=\sqrt2 n$，故 $\log\|(n,n)\|=\log n+\tfrac12\log2$。式 (41.7) 给
+$R_2(z_n)/\log n=1/\pi+O(1/\log n)\to1/\pi$。
+而 $A_2=R_2/2$，其比值极限为 $1/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+由于 $\vartheta$ 是归一化测度，且 $\lambda>0$ 几乎处处，Cauchy–Schwarz 给
+$$
+ 1=\left(\int\sqrt\lambda\,\frac1{\sqrt\lambda}\,d\vartheta\right)^2
+ \le \left(\int\lambda\,d\vartheta\right)
+        \left(\int\frac1\lambda\,d\vartheta\right)
+ =2d\,G_d^\infty.
+$$
+所以 $2G_d^\infty\ge1/d$。而单位格点距离为 $R_d(\mathbf e_1)=1/d$，即大距离平台不小于这一局部距离。实际上 $\lambda$ 非常数，Cauchy–Schwarz 严格，平台严格大于单位距离。这里使用逆谱可积性，故只在 $d\ge3$ 使用有限常数 $G_d^\infty$ 的定义。
+
+</div>

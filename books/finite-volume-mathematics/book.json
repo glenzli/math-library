@@ -164,6 +164,16 @@
       "title": "第三十章　扩散能把低阶范数压进高阶范数：Boolean 立方体上的锐超收缩"
     },
     {
+      "id": "boolean-walsh-coordinate-influence-and-noise-covariance",
+      "file": "31_boolean_walsh_coordinate_influence_and_noise_covariance.md",
+      "title": "第三十一章　立方体上的扩散谱怎样解释单坐标差分、方差和随机翻转后的相关性"
+    },
+    {
+      "id": "boolean-hypercontractive-variance-kkl-and-block-example",
+      "file": "32_boolean_hypercontractive_variance_kkl_and_block_example.md",
+      "title": "第三十二章　超收缩怎样把分散的小坐标影响累积为全局方差的必要下界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

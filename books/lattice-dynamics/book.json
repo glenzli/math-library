@@ -209,6 +209,16 @@
       "title": "第三十九章　周期方格的平均点对电阻为什么在二维对数增长，而高维可以收敛"
     },
     {
+      "id": "periodic-point-resistance-and-infinite-lattice-potential-kernel",
+      "file": "40_periodic_point_resistance_and_infinite_lattice_potential_kernel.md",
+      "title": "第四十章　平均电阻可能发散时，固定两个格点之间的电阻为什么仍有无限格极限"
+    },
+    {
+      "id": "lattice-potential-kernel-long-distance-dimension-law",
+      "file": "41_lattice_potential_kernel_long_distance_dimension_law.md",
+      "title": "第四十一章　无限周期格中的两个点越离越远时，为什么二维距离按对数增长而三维以上趋于常数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -77,6 +77,26 @@
 69. [无限公共项图，为什么总有有限一层足以分开](69_finite_depth_ground_interpolation.md)
 70. [无切树如何逐节点写出极性插值式](70_cut_free_lyndon_interpolants_for_classical_proofs.md)
 71. [直觉主义消去蕴涵时，为什么要交换一次左右](71_maehara_interpolation_for_intuitionistic_proofs.md)
+72. [插值式从别处借了名字，怎样再把名字绑定起来](72_relational_classical_interpolation_and_names.md)
+73. [直觉主义一阶插值中，见证到底来自哪一侧](73_relational_intuitionistic_interpolation_and_quantifiers.md)
+74. [只有一元关系且没有等号时，多少对象就足够](74_monadic_types_without_equality.md)
+75. [能写下不等号以后，为什么仍只需有限多个代表](75_monadic_equality_and_quantifier_rank.md)
+76. [截断类型表不仅能检查模型，还能写成一条公式](76_monadic_counting_profiles_and_rank_normal_forms.md)
+77. [有限回合的选点游戏，怎样检验量词能够分辨什么](77_finite_round_games_and_rank_equivalence.md)
+78. [有限线序中，多一个元素要问几次才看得见](78_finite_linear_order_games_and_gap_thresholds.md)
+79. [把计数句从逐个数，改成向两侧平衡地问](79_balanced_interval_counting_and_rank_optimality.md)
+80. [一个大任务分出许多小任务，什么量才真的在下降](80_finite_multiset_ordinal_descent.md)
+81. [消切虽然终止，还能估计新证明有多高吗](81_gentzen_cut_height_majorants.md)
+82. [有限子公式中，怎样造出直觉主义命题逻辑的全部反模型见证](82_finite_intuitionistic_prime_contexts.md)
+83. [把反模型变成树时，哪些分支和层数真的不能省](83_intuitionistic_tree_countermodels_and_height.md)
+84. [给直觉主义推导加上一条公理，为什么所有未来世界都可以排成直线](84_godel_dummett_linear_kripke_completeness.md)
+85. [线性信息世界可以用多少级真值表示](85_finite_godel_chains_and_sharp_degrees.md)
+86. [经典命题证明何时只须给结论添两层否定](86_glivenko_and_stable_conclusions.md)
+87. [双重否定究竟把哪些直觉主义真值压成了布尔真值](87_double_negation_nucleus_and_booleanization.md)
+88. [用方框把经典的局部真假变成直觉主义的持久信息](88_godel_modal_translation_and_persistence.md)
+89. [从一条不能证明的模态公式造出有限自反传递反模型](89_s4_canonical_models_and_transitive_filtration.md)
+90. [把一条大公式拆成许多小子句，为什么不必指数地展开](90_definitional_cnf_and_unique_extensions.md)
+91. [归结证明的最少叶子，为什么等于找冲突的最少决策分支](91_tree_resolution_and_falsifying_decision_trees.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -141,3 +161,23 @@
 第六十八章用公共闭项生成的部分对齐带函数的模型并给出深度下界；第六十九章从闭文字紧致性找出有限分离层，构造含未解释函数的闭式插值。
 
 第七十章沿经典无切树构造带正负极性限制的插值式；第七十一章用单后件的分组归纳，在蕴涵左规则中交换前件方向，得到直觉主义的同类构造。
+
+第七十二章在无正元函数的经典一阶证明中抽象掉局部使用的私名；第七十三章分别用单后件的全称和存在规则重建带极性限制的一阶关系句插值。
+
+第七十四章将无等号的一元关系结构压到有限个对象类型上；第七十五章加入等号后，按量词深度保留每类的截断计数，得到有限模型和最小域大小的锐界。
+
+第七十六章将一元截断类型表写成定量公式，给出级数相同的正规形；第七十七章用有限等价代表证明一般有限关系签名的游戏与量词级数等价。
+
+第七十八章精确计算有限线序的有限回合间距门槛；第七十九章用平衡区间分割导出对数量词级数计数式、最优性和有限线序正规形。
+
+第八十章以有限多重集 Cantor 正规形刻画下降及有界分支的步骤预算；第八十一章逐一核对 Gentzen 消切主规则，建立同背景切和整树消切的高度上界。
+
+第八十二章在有限子公式表构造完整直觉主义命题证明搜索与素上下文反模型；第八十三章逐个保留失败蕴涵的见证生成有限树，并证明分支和深度的独立下界。
+
+第八十四章由全语言素理论与有限迹构造 Gödel–Dummett 线性中间逻辑的有限 Kripke 完备性；第八十五章给出有限 Gödel 真值链计算、字母数量控制的判定及其最坏情形精确性。
+
+第八十六章通过完整文字赋值与稳定的分类讨论证明命题 Glivenko 定理及有限前件版本；第八十七章建立 Heyting 代数双否定核、正则布尔化及蕴涵的精确搬运等式。
+
+第八十八章以方框最大持久化及预序取商建立 Gödel 模态翻译真值等价；第八十九章给出 S4 典范完备性、保传递有限过滤，并完成命题直觉主义可证性的模态嵌入。
+
+第九十章给定义式 CNF 的唯一延拓和原语言指数下界；第九十一章建立树形归结与寻找原冲突决策树的精确叶数、高度对应，并计算矛盾传递链的最优代价。

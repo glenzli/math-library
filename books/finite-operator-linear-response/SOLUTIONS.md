@@ -1596,3 +1596,97 @@ $|S(\rho)-S(\sigma)|\le h(1/3)+(1/3)\log3$。
 由于 $1/10<1/3<3/4$ 而该区间内函数严格递增，前者更紧。两者都是严格有效的上界，只是所依据的独立输入信息不同。
 
 </div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$\bar\rho=I_2/2$，其两个本征值均为 $1/2$，故 $S(\bar\rho)=\log2$。各分量纯态熵均零，所以 $\chi=\log2$，而权重概率熵 $H(p)=\log2$。支撑是两个正交的一维空间，故取定理34.3的上界而非下界。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+平均态为 $\operatorname{diag}(2/3,1/3)$，所有分量自身熵零，故
+$$
+ \chi=-\tfrac23\log(2/3)-\tfrac13\log(1/3)
+      =\log3-\tfrac23\log2<\log3=H(p).
+$$
+前两个正权标签的分量具有同一支撑，无法满足两两正交的取等条件；混合后不能完整保留区分这两个标签的信息。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$aR=\operatorname{diag}(1/3,0)$，虽然它秩亏，但 $R$ 只在第一坐标上有支撑，因此
+$\operatorname{tr}R\log B=\log(1/3)$、$\operatorname{tr}R\log(aR)=\log(1/3)$，差为零。
+又 $(B-aR)R=\operatorname{diag}(0,2/3)\operatorname{diag}(1,0)=0$，与 (34.5) 的等号条件吻合。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+在 (34.11) 中 $4p(1-p)=1$，根号内为 $c^2=1/4$，故 $\lambda_+=3/4,\lambda_-=1/4$，于是 $\chi=h(1/4)$。这里两态既不同也不正交，所以由定理34.3严格有 $0<h(1/4)<\log2$，也可由二元熵在 $(0,1/2)$ 严格增加验证。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+由 (34.3) 与 Pinsker，
+$$
+ 0=\chi=\sum_i p_iD(\rho_i\Vert\bar\rho)
+                  \ge2\sum_i p_i\delta(\rho_i,\bar\rho)^2 .
+$$
+若 $p_i>0$ 则对应非负项必为零，故 $\rho_i=\bar\rho$，所有正权分量都相同。若某个 $p_i=0$，无论该分量如何，混合态及缺口都不包含它的信息，因此不能对其作相同断言。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+取标签与状态基按 $(1,0),(1,1),(2,0),(2,1)$ 排列，联合态为 $\operatorname{diag}(1/2,0,0,1/2)$，乘积参考态为 $I_4/4$，四个本征值均 $1/4$。相对熵的两个非零项各为 $(1/2)\log[(1/2)/(1/4)]=(1/2)\log2$，故和为 $\log2$。这与 $\chi=S(I_2/2)=\log2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+唯一结果在每种分量下概率均为一，$q_i=\bar q=(1)$。所以每个经典相对熵为零，$I(X;Y)=0$。除非 $\chi=0$（全部正权分量相同），这个测量不能达到 Holevo 上界，它事实上没有提供任何标签信息。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由 (35.5)，准确差为 $D(I_2/2\Vert\sigma)$。两矩阵均为对角态，故
+$$
+ D(I_2/2\Vert\sigma)
+ =\tfrac12\log(2/3)+\tfrac12\log2
+ =\tfrac12\log(4/3)>0 .
+$$
+因此共同参考代价为 $\chi+\tfrac12\log(4/3)$，严格高于唯一中心 $\bar\rho$ 处的最小值。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由 (35.7)，
+$$
+ \chi\ge 2\cdot\tfrac13\cdot\tfrac23\cdot(1/2)^2
+        =\tfrac19 .
+$$
+该值是自然对数单位下的非平凡下界，不声称在给定迹距离时一定达到等号。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+固定等权给 $\bar\delta\le1/10$。在二维 $F_2(t)=h(t)$ 当 $0\le t\le1/2$，且在此区间单调增加。因此 (35.8) 给
+$$
+ |\chi-\widetilde\chi|
+ \le h(1/10)+\tfrac12 h(1/10)+\tfrac12 h(1/10)
+ =2h(1/10).
+$$
+熵连续性界来自有限概率谱的连续约定及迹距离比较，并未要求正定；所以允许某些分量本征值等于零。
+
+</div>

@@ -46,6 +46,9 @@
 35. [第三十五章　把目标按平稳分布随机抽取，为什么平均击中时间竟然与起点无关](35_fundamental_matrix_and_kemeny_random_target_identity.md)
 36. [第三十六章　懒惰步和独立坐标混合怎样改变随机目标时间，超立方体中又会出现怎样的尺度](36_product_chain_kemeny_spectral_scaling_and_hypercube.md)
 
+37. [第三十七章　把图上的多个状态合成一个状态时，什么时候仍得到精确的 Markov 链](37_reversible_markov_lumping_conditional_projection_and_spectrum.md)
+38. [第三十八章　分块 Markov 性只有近似成立时，怎样认证块动力学误差与完整谱隙](38_approximate_lumping_residual_and_coarse_fine_gap_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +78,5 @@
 第三十三章以独立目标排列及强 Markov 性建立 Matthews 覆盖时间上下界、调和数因素与电阻比较；第三十四章用删点核容斥求覆盖尾及 Green 矩阵前两阶矩，通过独立新增节点阶段精确计算完全图与环图的均值和方差。
 
 第三十五章从有限不可约转移矩阵的常数投影精确推导基本矩阵、全部击中时间、Kemeny 随机目标恒等式和可用于周期链的 Abel 极限，并连接电阻与谱；第三十六章求懒惰链和随机坐标乘积链的精确谱尺度、唯一最佳混合比例，使用 Walsh 谱及二项式尾部和矩估计给出超立方体高维随机目标时间的首个渐近修正。
+
+第三十七章用平稳加权条件投影构造可逆粗链，严格刻画精确合并与子空间不变性，给粗细能量及谱交错；第三十八章量化近似分块残量，证明有限时刻提升动力学误差、块均值二阶残量界以及粗细谱隙和耦合的整体谱隙证书。

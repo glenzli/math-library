@@ -1486,3 +1486,81 @@ $$
 若某个 $T_n$ 非正定，它仍为半正定 Gram 矩阵，但会有非零多项式 $p$（次数不超过 $n$）满足 $\int|p|^2d\nu=0$，从而支持被限制在有限零点，与无限支持矛盾。因此所有截断正定，构造 $f_n\,dm$ 合法；由第29章的三角多项式逼近论证，$f_n\,dm$ 弱收敛到 $\nu$。然而 $\nu$ 纯奇异，存在 $m$ 零测集承载全部原测度质量；任一 $f_n\,dm$ 在该集合的质量为零，故总变差距离至少一，也至多一，恒为一。此时 $\mathcal S(\nu)=-\infty$，不满足定理30.2的有限平均对数条件，所以不违反该定理。
 
 </div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由 (25.1)，$\rho_0=c_1=a$（$\delta_0=1$），$q_0=\sqrt{1-|a|^2}$。递推给
+$$
+ \phi_1=(z-a)/q_0,\qquad
+ \phi_1^*=(1-\overline a z)/q_0.
+$$
+于是 $a\cdot1+q_0\phi_1=z$，$q_0\cdot1-\bar a\phi_1=(q_0^2+|a|^2-\overline a z)/q_0=\phi_1^*$，恰为 (31.3) 的两行。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$\Theta^*=\begin{pmatrix}\bar\rho&q\\q&-\rho\end{pmatrix}$，相乘可见对角为 $|\rho|^2+q^2=1$，非对角分别为 $\bar\rho q-q\bar\rho=0$ 及其共轭，所以 $\Theta^*\Theta=I$。行列式 $-|\rho|^2-q^2=-1$。显然两非对角元相等，故复对称；若 $\rho$ 不实，则对角元并非全实，因此矩阵不 Hermitian。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+均匀测度使各整数阶单项式正交归一，故首一普通正交多项式恰为 $P_n=z^n$、$p_n=1$、$\delta_n=1$，由递推 $\rho_n=0$，标准化结果一样。于是 (31.4) 给 $\chi_{2k}=z^{-k}$、$\chi_{2k+1}=z^{k+1}$。前五个函数为 $1,z,z^{-1},z^2,z^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+乘以 $z$ 给 $z\chi_0=\chi_1$、$z\chi_1=\chi_3$，所以 $\mathcal C\mathbf e_0=\mathbf e_1,\ \mathcal C\mathbf e_1=\mathbf e_3$。在该情形 $\Theta_j=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ 都为相邻坐标交换块。$\mathcal M\mathbf e_0=\mathbf e_0$、$\mathcal L\mathbf e_0=\mathbf e_1$；而 $\mathcal M\mathbf e_1=\mathbf e_2$、$\mathcal L\mathbf e_2=\mathbf e_3$，故乘积复核结果。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+由正文的首列首行，$(\mathcal C)_{00}=\rho_0$，且 $\mathcal C_{01}=q_0\rho_1,\mathcal C_{10}=q_0$，第一列其他元皆零，因此 $(\mathcal C^2)_{00}=\rho_0^2+q_0^2\rho_1$。由 $P_1(z)=z-\rho_0$、$\delta_1=q_0^2$，(25.1) 给 $\rho_1=(c_2-\rho_0c_1)/q_0^2$，而 $c_1=\rho_0$，恰为同一关系。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由 (32.4)，$q_0=1$，
+$$
+ C=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+$$
+特征多项式 $z^2+1$，特征值 $i,-i$；可以取两个单位本征向量 $(1,-i)^{\mathsf T}/\sqrt2$、$(1,i)^{\mathsf T}/\sqrt2$，所以首坐标谱权重各 $1/2$。一次矩为 $(i-i)/2=0$，也等于 $C_{00}=0$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由于 $q_0=q_1=1$，代入 (32.5) 得
+$$
+ C=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix}.
+$$
+这是三阶循环置换，特征多项式为 $z^3-1$。由 $C\mathbf e_0=\mathbf e_1$、$C^2\mathbf e_0=\mathbf e_2$、$C^3\mathbf e_0=\mathbf e_0$，首坐标读数分别为零、零、一。原已知的前两阶矩完全复现，第三阶读数取决于边界参数（此处为一）。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$r=3/5$ 时 $\sqrt{1-r^2}=4/5$，比例 $r/\sqrt{1-r^2}=3/4$。故由 (32.7)，$|q-\widetilde q|\le(3/4)(1/100)=3/400$。加上 $|\rho-\widetilde\rho|\le1/100=4/400$，块差范数上界为 $7/400$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+由 (32.8)，两矩阵算子差范数至多 $1/100+1/200=3/200$，因此 (32.9) 给谱集合 Hausdorff 距离不超过 $3/200$。由 (32.10)，第五阶首坐标矩之差至多 $5\cdot3/200=3/40$。这是集合位置和指定矩读数的分别认证，并没有据此声称各个谱权重也以相同常数稳定。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+奇偶因子中仅一个含有边界标量块，另一个完全不变。该因子差矩阵所有块均为零，除最后标量差 $\beta-\widetilde\beta$，故因子差范数为 $|\beta-\widetilde\beta|$，另一因子差范数为零。(32.8) 因而给矩阵差范数至多 $|\beta-\widetilde\beta|$。实际上定理27.2说明两套酉补全复现同一批至 $n$ 阶的已知矩，所以所有 $|k|\le n$ 的矩读数差恰为零，而非仅由 (32.10) 估计出的保守界。
+
+</div>

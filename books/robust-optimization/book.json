@@ -169,6 +169,16 @@
       "title": "第三十一章　从嵌套矩区间提取无量纲坐标：前四阶规范矩"
     },
     {
+      "id": "general-interval-positive-quadrature-gauss-radau-lobatto",
+      "file": "32_general_interval_positive_quadrature_gauss_radau_lobatto.md",
+      "title": "第三十二章　任意阶区间矩怎样确定 Gaussian、Radau 和 Lobatto 三类正权求积"
+    },
+    {
+      "id": "hermite-sign-moment-functional-extrema-and-uniqueness",
+      "file": "33_hermite_sign_moment_functional_extrema_and_uniqueness.md",
+      "title": "第三十三章　为什么这些正权规则恰好给矩约束下函数期望的两个极值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
