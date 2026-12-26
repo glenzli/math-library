@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-image-segmentation",
+  "title": "统计图像分割",
+  "description": "用高斯像素判别、二元标签后验和非负容量图割分析合成图像。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "gaussian-pixel-labels",
+      "file": "01_gaussian_pixel_labels.md",
+      "title": "第一章　单看灰度怎样给像素分组"
+    },
+    {
+      "id": "binary-map-and-graph-cuts",
+      "file": "02_binary_map_and_graph_cuts.md",
+      "title": "第二章　相邻像素怎样一起决定标签"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

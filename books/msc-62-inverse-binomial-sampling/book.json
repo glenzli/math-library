@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-inverse-binomial-sampling",
+  "title": "固定成功次数的序贯估计",
+  "description": "用逆二项抽样证明成功率无偏估计、完全充分性及停止时刻的精确区间。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "stopping-on-success-and-unbiased-estimation", "file": "01_stopping_on_success_and_unbiased_estimation.md"},
+    {"id": "tail-inversion-at-the-stopping-time", "file": "02_tail_inversion_at_the_stopping_time.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-structure-and-system-reliability",
+  "title": "系统结构与可靠性",
+  "description": "从相干结构、独立部件与可靠度多项式推导结构签名、次序统计量混合及 Bernstein 系数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "structure-functions-and-component-reliability",
+      "file": "01_structure_functions_and_component_reliability.md",
+      "title": "第一章　从部件的开关推到系统的可靠度"
+    },
+    {
+      "id": "structure-signatures-and-order-statistics",
+      "file": "02_structure_signatures_and_order_statistics.md",
+      "title": "第二章　系统停在第几次部件失效"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

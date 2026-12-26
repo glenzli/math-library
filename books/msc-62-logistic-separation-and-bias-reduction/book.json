@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-logistic-separation-and-bias-reduction",
+  "title": "逻辑回归的分离与偏差修正",
+  "description": "固定设计下的逻辑回归分离、有限极大似然的判据、Firth 惩罚与调整得分。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "separation-and-finite-mle",
+      "file": "01_separation_and_finite_mle.md",
+      "title": "第一章　什么时候逻辑回归没有有限的最大似然估计"
+    },
+    {
+      "id": "firth-penalty-and-adjusted-score",
+      "file": "02_firth_penalty_and_adjusted_score.md",
+      "title": "第二章　用信息行列式得到有限估计"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
