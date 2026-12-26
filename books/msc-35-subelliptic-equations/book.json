@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-35-subelliptic-equations",
+  "title": "次椭圆方程",
+  "description": "用圆柱 Grushin 模型建立尖锐半阶能量估计、加权二阶控制与解的光滑性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "grushin-fields-and-sharp-subelliptic-energy",
+      "file": "01_grushin_fields_and_sharp_subelliptic_energy.md"
+    },
+    {
+      "id": "grushin-resolvent-and-energy-solution-regularity",
+      "file": "02_grushin_resolvent_and_energy_solution_regularity.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
