@@ -54,6 +54,9 @@
 40. [第四十章　任意次数的样条怎样精确保形插结：从截断幂差商到相邻控制系数公式](40_general_degree_bspline_divided_differences_and_knot_insertion.md)
 41. [第四十一章　保形插结怎样证明任意次数配点矩阵的全非负和变号缩减](41_general_degree_collocation_total_nonnegativity_and_sign_variation.md)
 
+42. [第四十二章　实直线上的均匀样条整移位，为什么具有统一的平方范数稳定性](42_cardinal_spline_fourier_gram_and_riesz_bounds.md)
+43. [第四十三章　局部 B 样条的双对偶基为何具有指数衰减，怎样得到无限样条空间的正交投影](43_cardinal_spline_inverse_gram_exponential_duals_and_projection.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -87,3 +90,5 @@
 第三十八章完整建立任意阶对称多重仿射极形式、Marsden 多项式系数、归一化仿射换元、Bernstein 凸混合及相邻极形式的导数差分；第三十九章从支撑内固定等距样本构造全次数重现局部拟插值、证明不依赖间距比的点值稳定和误差，并由非均匀基函数导数递推给出准均匀网格中各阶导数误差证书。
 
 第四十章通过截断幂差商、插入差商恒等式和逐结点极限严格导出任意次数 B 样条（含重复结点）的保形插结；第四十一章由一般次数的相邻控制凸组合与满重读值建立全部有序配点矩阵的全非负性、变号缩减及正权有理样条的符号证书，并区分零子式与可逆性。
+
+第四十二章以 cardinal B 样条卷积 Fourier 变换及周期 Gram 符号给实直线整移位的正 Riesz 界和有限重叠系数；第四十三章通过有限带宽 Neumann 级数证明逆 Gram 指数衰减，构造双正交 Riesz 基和精确 L² 投影，并计算一次样条逆系数。

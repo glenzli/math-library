@@ -179,6 +179,16 @@
       "title": "第三十三章　质量没配齐时怎样认证代价缺口，一维 Laguerre 权重又怎样精确求出"
     },
     {
+      "id": "infinity-wasserstein-limit-and-quantile-formula",
+      "file": "34_infinity_wasserstein_limit_and_quantile_formula.md",
+      "title": "第三十四章　当运输不再看平均代价而是看最大位移：无穷阶 Wasserstein 距离"
+    },
+    {
+      "id": "finite-bottleneck-transport-and-weighted-hall-criterion",
+      "file": "35_finite_bottleneck_transport_and_weighted_hall_criterion.md",
+      "title": "第三十五章　有限瓶颈运输的可行阈值，怎样由加权 Hall 条件完整刻画"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

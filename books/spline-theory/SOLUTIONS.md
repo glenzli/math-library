@@ -2107,3 +2107,101 @@ $p+1$ 重结点已经使左右两侧的局部 $p$ 次基的支撑在该点分离
 减去水平线三后，原系数成为 $(-2,2,-1,1,3)$，符号列为 $-,+,-,+,+$，共有三次变号。对有理样条，减去常数三后的值与 $\sum_jw_j(P_j-3)N_{j,p}$ 同号，因分母严格正；全部 $w_j>0$ 也不改变分子控制系数的符号。于是定理41.5给任意严格增序采样相对水平线的变号数至多三。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$p=2$ 对应卷积阶 $m=3$，(42.1) 给 $\widehat B_2(\xi)=e^{-3i\xi/2}[\sin(\xi/2)/(\xi/2)]^3$。在 $\xi=2\pi$，正弦因子有单零点，而分母非零、指数非零，故三次幂使它恰为三阶零点。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$B_0$ 为 $[0,1)$ 指标，$\int B_0^2=1$，整数非零移位与它支撑几乎处处不交，所以 $g_0=1,g_k=0$（$k\ne0$）。由 (42.6)，$G_0(\theta)=1$，这也吻合 (42.3) 的上界及方盒整移位的正交性。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+生成 $s=B_1(x)-B_1(x-1)$。用 (42.7) 的重叠系数计算
+
+$$
+ \|s\|_2^2=2g_0-2g_1=4/3-1/3=1.
+$$
+
+系数平方和为二，(42.4) 给 $2/3\le\|s\|_2^2\le2$，计算值一落在区间内。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$p=3$ 时 $m=4$，故可取下界 $(2/\pi)^8>0$。系数平方和四，由 (42.4) 及 (42.3) 得 $4(2/\pi)^8\le\|S_3c\|_2^2\le4$。这是通用的充分界，真实最优下界可由 $G_3$ 的最小值进一步确定。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由 (42.6) 取 $\theta=0$，$\sum_{k=-p}^p g_k=G_p(0)=1$。另一方面因为 $g_k=0$ 当 $|k|>p$，交换有限重叠和与积分并使用第30章单位分解，
+
+$$
+ \sum_{k=-p}^p g_k
+    =\int B_p(x)\sum_{k\in\mathbb Z}B_p(x-k)\,dx
+    =\int B_p(x)\,dx=1 .
+$$
+
+在 $B_p$ 支撑内只有有限个移位可能有非零贡献，交换积分与和合法。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$p=0$ 时 $G_0=1$，故 $b_0=1$、$b_k=0$（$k\ne0$）。于是 $\widetilde B_0=B_0=\mathbf1_{[0,1)}$。由投影公式，$\Pi_{V_0}f$ 在 $[j,j+1)$ 上为常数 $\langle f,\mathbf1_{[j,j+1)}\rangle=\int_j^{j+1}f(x)\,dx$，即该单位区间上的平均值。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$\gamma=2/(1+1/3)=3/2$，$q=(1-1/3)/(1+1/3)=1/2$。因为 $p=1$，由 (43.5)，$|b_3|\le(\gamma/(1-q))q^3=3/8$。精确公式给 $|b_3|=\sqrt3(2-\sqrt3)^3$，约为 $0.0333$，确实更小。通用 Neumann 上界取得了指数衰减，但不是这里最精确的比例。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+由双正交性，$\langle B_2,\widetilde B_j\rangle=\delta_{2j}$，这里 $B_2$ 表示移位 $B_p(\cdot-2)$。所以投影系数仅在 $j=2$ 处为一，其余为零，投影函数仍为 $B_p(\cdot-2)$，与其本来已属于 $V_p$ 一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+由 $S_p^*S_p=\mathcal G$，
+
+$$
+ \Pi_{V_p}^2=S_p\mathcal G^{-1}(S_p^*S_p)\mathcal G^{-1}S_p^*
+             =S_p\mathcal G^{-1}S_p^*=\Pi_{V_p}.
+$$
+
+$\mathcal G$ 是自伴严格正定算子，故其逆也自伴。取整个算式的伴随，得 $(S_p\mathcal G^{-1}S_p^*)^*=S_p\mathcal G^{-1}S_p^*$，即投影自伴。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+记 $r=-2+\sqrt3$，则 $b_0=\sqrt3,\ b_1=\sqrt3 r,\ b_2=\sqrt3 r^2$。由 $r^2+4r+1=0$，
+
+$$
+ b_0+4b_1+b_2=\sqrt3(1+4r+r^2)=0,
+$$
+
+核对 $k=1$ 的齐次式。利用 $\widetilde B_1=\sum_k b_k B_1(\cdot-k)$ 及其与原移位基的双正交性（或者利用 (43.9) 对应的 Fourier 能量表达），
+
+$$
+ \|\widetilde B_1\|_2^2
+   =\sum_k b_k\langle B_1(\cdot-k),\widetilde B_1\rangle
+   =b_0=\sqrt3 .
+$$
+
+</div>

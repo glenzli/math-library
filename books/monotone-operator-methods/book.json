@@ -209,6 +209,16 @@
       "title": "第三十九章　误差界怎样将弱收敛改成线性范数收敛，而平面旋转为何阻止普遍更快的残差幂次"
     },
     {
+      "id": "averaged-operator-composition-parameters-and-common-fixed-points",
+      "file": "40_averaged_operator_composition_parameters_and_common_fixed_points.md",
+      "title": "第四十章　多个平均映射复合后还可以平均到什么程度：参数合成与共同不动点"
+    },
+    {
+      "id": "cyclic-and-simultaneous-projection-linear-regularity-rates",
+      "file": "41_cyclic_and_simultaneous_projection_linear_regularity_rates.md",
+      "title": "第四十一章　多个凸集的投影何时线性收敛：循环、同步与集合相交的几何正则性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

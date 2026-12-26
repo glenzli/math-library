@@ -5194,3 +5194,890 @@ $$
 于是 $\sum_{k\ne0}|k||\widehat f(k)|^2=(2/\pi^2)\sum_{k\ge1}\sin^2(kL/2)/k$。用 $2\sin^2(kL/2)=1-\cos(kL)$，且 $L$ 不为 $2\pi$ 的整数倍，$\cos(kL)$ 的部分和由等比公式一致有界，Dirichlet 判别法说明 $\sum\cos(kL)/k$ 收敛，而 $\sum1/k$ 发散，所以所需半范数发散。作为适用但非有限三角多项式的例子，可取 $f(\theta)=\sum_{k\ge1}k^{-2}\cos(k\theta)$，习题 124.5 已证明其半范数平方为有限的 $\zeta(3)/2$，故满足 CLT 条件。
 
 </div>
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+$N=1$ 时 $U=e^{i\Theta}$，其中 $\Theta$ 均匀，且 $|1-e^{i\Theta}|=2|\sin(\Theta/2)|$。故对数为 $\log(2|\sin(\Theta/2)|)$。由 (126.4) 的径向 $L^2$ 极限，该函数的 Fourier 级数为 $-\sum_{j\ge1}\cos(j\Theta)/j$，没有常数项，所以均值零。由正交性，其方差 $\frac12\sum_{j\ge1}1/j^2=\pi^2/12$。尽管函数在零角处有对数奇性，该点概率为零且对数平方可积，故方差有限。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+$u=e_2$ 给 $v=e_1-e_2,c=1$，由 $R=I-vv^*$ 得前两个坐标上的块为
+$$
+\begin{pmatrix}1&0\\0&1\end{pmatrix}-
+\begin{pmatrix}1&-1\\-1&1\end{pmatrix}
+=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+其余坐标均保持恒等，且前块把 $e_1$ 变为 $e_2$、把 $e_2$ 变为 $e_1$。直接计算其共轭转置乘自身为单位阵；这例中 $R$ 甚至是实对称 involution，而一般复球面向量对应的秩一酉变换未必具有实反射的所有特性。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+$R_2^2$ 为均匀 $[0,1]$ 变量，故 $\mathbb E R_2^{2j}=1/(j+1)$。方差为
+$$
+\frac12\sum_{j\ge1}\frac1{j^2(j+1)}
+=\frac12\sum_{j\ge1}\left(\frac1{j^2}-\frac1j+\frac1{j+1}\right)
+=\frac12\left(\frac{\pi^2}{6}-1\right).
+$$
+最后两项的部分和望远镜相消，极限为负一。该方差比维数一的因子方差 $\pi^2/12$ 小 $1/2$，与随因子维数增大而集中到零的现象一致。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+由 (126.7)，方差减去 $\frac12\log N$ 后是
+$$
+\frac12\left(\sum_{j=1}^N\frac1j-\log N\right)+\frac N2\sum_{j>N}\frac1{j^2}.
+$$
+第一括号趋于 Euler 常数 $\gamma_{\rm E}$；而积分比较给 $1/(N+1)\le\sum_{j>N}j^{-2}\le1/N$，所以第二项趋于 $1/2$。故所求极限为 $(\gamma_{\rm E}+1)/2$。这比仅由独立因子方差主阶得到 $O(1)$ 余项提供了更精确的常数。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+当 $Z_k=r e^{i\theta}$、$r<1$，解析对数的实部和虚部分别为 $-\sum_{j\ge1}(r^j/j)\cos(j\theta)$ 与 $-\sum_{j\ge1}(r^j/j)\sin(j\theta)$。对固定 $r$ 用角度正交性，两者条件均值零、条件方差同为 $\frac12\sum_{j\ge1} r^{2j}/j^2$、条件乘积均值零。再按 $r$ 积分即得所述结果。不过二者并不独立：$1-Z_k=e^{L_k+i\Theta'_k}$ 位于以一为中心的单位圆盘内，因而 $e^{L_k}\le2\cos\Theta'_k$。例如 $L_k>0$ 与 $|\Theta'_k|>\pi/3$ 的事件分别有正概率，却不可能同时发生。零协方差只是二阶统计结论。
+
+</div>
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+$a=1$ 时单因子比为 $(k+1)/k$，故 $M_N(1)=N+1$。当 $a=2$，单因子比为
+$\Gamma(k)\Gamma(k+4)/\Gamma(k+2)^2=(k+2)(k+3)/(k(k+1))$。分别对两个分式累乘并望远镜化简得到
+$$
+M_N(2)=\frac{(N+1)(N+2)}2\cdot\frac{(N+2)(N+3)}6
+=\frac{(N+1)(N+2)^2(N+3)}{12}.
+$$
+它们的主项分别为 $N$ 与 $N^4/12$，指数正是 $a^2=1,4$，并确定了 $C(1)=1,C(2)=1/12$。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+对 $r=3$，系数 $1-2^{-2}=3/4$；$\psi_2(k)=-2\sum_{\ell\ge0}(k+\ell)^{-3}$。交换绝对收敛和式，$\sum_{k\ge1}\psi_2(k)=-2\sum_{j\ge1}j/j^3=-2\zeta(2)$，故三阶经典累积量极限为 $-3\zeta(2)/2$。对 $r=4$，系数 $7/8$、$\psi_3(k)=6\sum_{\ell\ge0}(k+\ell)^{-4}$，所以四阶极限为 $(21/4)\zeta(3)$。标准化对数需要除以其标准差，而方差趋于无穷，标准化的三、四阶累积量分别还要除以方差的 $3/2$ 次与二次方，所以二者趋零。原始未标准化累积量的有限非零极限并不和标准化高斯结论矛盾。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+当 $\theta$ 在零附近，$|1-e^{i\theta}|=2|\sin(\theta/2)|$ 与 $|\theta|$ 具有正的上下常数倍比较。故单位圆角积分的奇性由 $\int_0^\delta \theta^{-p}d\theta$ 决定，后者有限恰当 $p<1$。其余角度上函数有界，故有限性阈值正是一。由 (126.3)，任意 $N$ 的特征多项式仍然包含独立的维数一因子，其他因子严格正，不能抵消此因子的无穷负次矩；而 $p<1$ 对应 $a=-p/2>-1/2$，由定理 127.2 保证整个乘积的相关矩有限。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+记 $b=1/2-\varepsilon>0$，取 $a=-b$。事件 $L_N\le-x\log N$ 上，$e^{-2bL_N}\ge N^{2bx}$，故
+$$
+\Pr(L_N\le-x\log N)\le N^{-2bx} M_N(-b)
+=O_{b,x}(N^{b^2-2bx}).
+$$
+代入 $b=1/2-\varepsilon$，指数为 $1/4-x+(2x-1)\varepsilon+\varepsilon^2$。对每个固定 $\varepsilon$ 先取 $N\to\infty$ 的对数上极限，再令 $\varepsilon\downarrow0$，得 $\limsup_N\log\Pr(L_N\le-x\log N)/\log N\le1/4-x$。不能直接令 $a=-1/2$，因为此时 Mellin 矩发散；这里也不主张该尾界指数精确等于真实衰减指数。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+由习题 127.1，
+$$
+\frac{M_N(2)}{M_N(1)^2}
+=\frac{(N+2)^2(N+3)}{12(N+1)}
+\sim\frac{N^2}{12}.
+$$
+这正是随机变量 $|D_N|^2/\mathbb E|D_N|^2$ 的二阶矩，所以它不是有界的，并且其方差也发散。标准化对数的高斯极限只描述相对典型的 $\sqrt{\log N}$ 波动尺度；指数函数对应的未有界矩测试对较大的正对数尾部很敏感，不能由分布弱收敛自动传递。
+
+</div>
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+由 (128.1) 的一次与二次系数，$F_N'(0)=-p_1$，$F_N''(0)=-p_2$。定理 124.3 给 $\mathbb E|F_N'(0)|^2=\min(1,N)=1$、$\mathbb E|F_N''(0)|^2=\min(2,N)$，以及 $\mathbb E[F_N'(0)\overline{F_N''(0)}]=\mathbb E[p_1\overline{p_2}]=0$。极限场相应导数为 $-Z_1$ 和 $-\sqrt2 Z_2$，所以极限不仅协方差一致，而且已知二者是独立复高斯。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+由 (128.5)，实部协方差为 $-\frac12\log|1-r(-r)|=-\frac12\log(1+r^2)<0$。两个实部方差均为 $-\frac12\log(1-r^2)>0$，所以相关系数为
+$$
+\frac{\log(1+r^2)}{\log(1-r^2)}<0 .
+$$
+两个内点使用的 Fourier 模式在奇数阶上相位相反而偶数阶相同，两类贡献的加权和产生这个负值；高斯场并不是每对位置都正相关。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+局部一致收敛的解析级数可逐项求导，得 $F'(z)=-\sum_{k\ge1}\sqrt k\,Z_k z^{k-1}$。由独立复高斯的正交性和平方可和性，$\mathbb E|F'(z)|^2=\sum_{k\ge1}k|z|^{2k-2}=(1-|z|^2)^{-2}$。定理 128.3 给固定点导数的分布极限为 $F'(z)$，而有限维导数的二阶绝对矩也可直接由 (124.3) 计算为 $\sum_{k\ge1}\min(k,N)|z|^{2k-2}$，按支配收敛趋于同一值。这避免了仅凭弱分布收敛就交换无界二阶矩的误区。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+$z=1/2$ 给 $q=|z|^2=1/4$，复方差极限 $V_\infty=-\log(3/4)=\log(4/3)$。有限方差只在 $k>N$ 时用 $N$ 替代 $k$，故
+$$
+0\le V_\infty-V_N=\sum_{k>N}\frac{k-N}{k^2}4^{-k}
+\le\frac{4^{-(N+1)}}{(N+1)(1-1/4)}.
+$$
+这是关于 $N$ 的指数衰减上界。实部因伪协方差为零（见 (128.2)），方差为复方差的一半，故 $\log|D_N(1/2)|$ 的极限方差为 $\frac12\log(4/3)$。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+$1-r_N^2=2N^{-a}-N^{-2a}\sim2N^{-a}$，故
+$\log(\min(N,(1-r_N^2)^{-1}))/\log N\to\min(1,a)$。由 (128.7) 及实部方差减半，所求极限为 $\frac12\min(1,a)$。这只确定了对数统计的二阶波动尺度；不同分布可以具有相同方差，且观察点 $r_N$ 移动到单位圆边界附近而不再受任意固定子圆盘的一致收敛控制。证明移动点的高斯极限还需使用下一章的稳定联合矩和截断误差控制。
+
+</div>
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+对固定 $0<\xi<1$，$\sum_{k\ge1}\xi^k/k=-\log(1-\xi)$，可由逐项积分几何级数直接推出。此值随 $\xi\uparrow1$ 发散，主项恰为 $\log(1/(1-\xi))$。在 (129.4) 中 $\delta=1-\xi$；当 $K$ 足够大以超过 $1/\delta$ 时，估计中的有效截止为 $1/\delta$，与上述无限级数的对数发散一致。若 $K$ 尚较小，则只保留 $\log K$ 的有限截断增长。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+两点都在单位圆，所以 $\beta_{11}=\beta_{22}=+\infty$。交叉距离 $|1-e^{-iN^{-1/3}}|\sim N^{-1/3}$，故 $\beta_{12}=\beta_{21}=1/3$。由 (129.6) 极限协方差矩阵为
+$$
+\begin{pmatrix}1&1/3\\1/3&1\end{pmatrix}.
+$$
+两个已经除以 $\sqrt{\log N/2}$ 的对数变量之差，其极限方差为 $1+1-2/3=4/3$，由于联合极限为高斯，差值也趋于均值零、方差 $4/3$ 的正态变量。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+第一点的自距离 $1-|z_{1,N}|^2=2N^{-2/5}-N^{-4/5}\sim2N^{-2/5}$，第二点自距离零，交叉距离恰等于 $N^{-2/5}$。故极限协方差矩阵是
+$$
+\begin{pmatrix}2/5&2/5\\2/5&1\end{pmatrix}.
+$$
+两个变量的归一化方差分别为 $2/5$ 和一，交叉协方差为 $2/5$，所以相关系数为 $(2/5)/\sqrt{(2/5)\cdot1}=\sqrt{2/5}$，不是 $2/5$。这是径向平滑后第一个变量自身方差已经变小的结果。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+由正文最后的固定角差公式，差 $\pi/3$ 时 $|1-e^{i\pi/3}|=1$，故未归一化协方差极限为零；差 $\pi$ 时 $|1-e^{i\pi}|=2$，协方差极限为 $-\tfrac12\log2$。两种情况下各变量方差都约为 $\frac12\log N$，因此归一化协方差均趋于零，定理 129.3 进一步给联合高斯极限，两分量在极限中独立。这不表示第二种情形原来未归一化的负相关项也趋于零。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+对任何固定矩阶 $m$，$m K_N/N\le m N^{-1/10}\to0$，所以稳定联合矩比较成立。在单位圆单点，截断的方差为 $\frac12\sum_{k\le K_N}k^{-1}\sim\frac9{20}\log N$，原方差为 $\frac12\log N+O(1)$，保留比例趋于 $9/10$。由 Fourier 不同频率正交，残余方差恰是两者之差，比例趋于 $1/10$，并没有在原归一化尺度下趋零。原截断 $N/(\log N)^2$ 仍保持 $mK_N<N$，同时丢失方差仅为 $O(\log\log N)=o(\log N)$，所以更适合推出完整对数统计的高斯极限。
+
+</div>
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+$\widehat g(0)=1,\widehat g(\pm1)=\varepsilon/2$，其他系数为零，因此
+$$
+T_2(g)=\begin{pmatrix}1&\varepsilon/2\\\varepsilon/2&1\end{pmatrix},
+\quad D_2(g)=1-\varepsilon^2/4 .
+$$
+由 (130.1)，这个值恰为 Haar 酉阵两个无序特征角的期待 $\mathbb E[(1+\varepsilon\cos\theta_1)(1+\varepsilon\cos\theta_2)]$。由于每个角边缘均匀，一次项均值零；二次项体现排斥产生的负角度相关，不应将这两个角当作独立均匀变量。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+由两变量行列式定义，$s_{(2)}(z_1,z_2)=(z_1^3-z_2^3)/(z_1-z_2)=z_1^2+z_1z_2+z_2^2$，$s_{(1,1)}(z_1,z_2)=z_1z_2$。令 $z_2=0$，得到前者为 $z_1^2$、后者为零。长度一的分拆 $(2)$ 在一变量时仍是该 Schur 多项式 $z_1^2$，而长度二的 $(1,1)$ 超出一变量的允许范围，特化为零，验证了引理。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+当 $f=2t\cos\theta$，只有 $a_1=t$，齐次项为 $P_m=t^m p_1^m/m!$。对应分拆 $(1,\ldots,1)$ 大小为 $m$，$z_\rho=m!$，故当 $N\ge m$ 时 $\|P_m\|^2=t^{2m}/m!$；较小维数的范数由定理 130.3 的特化论证不超过它。对所有 $m$ 求和，可得 $\mathbb E e^{X_N(f)}\le\sum t^{2m}/m!=e^{t^2}$，且当 $N\to\infty$ 逐项趋于上界并被可求和级数支配，因此极限正好为 $e^{t^2}$。这里的中心化常数为零。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+$N=1$ 时 $\theta$ 均匀，且 $e^{2t\cos\theta}=|e^{t e^{i\theta}}|^2$。对后一指数展开为 $\sum_{m\ge0}t^m e^{im\theta}/m!$，按角积分时只保留相同频率相乘的项，得到 $\mathbb E e^{X_1(f)}=\sum_{m\ge0}t^{2m}/(m!)^2$。由于 $m!>1$ 对 $m\ge2$ 成立，且 $t\ne0$ 时这些项严格正，所以该和严格小于 $\sum_{m\ge0}t^{2m}/m!=e^{t^2}$。有限维上界的严格性在这个最简单例子中可以直接看出。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+$f$ 的正频系数为 $a_1=1/2,a_2=1/(2i)$，常数项零。对 $tf$，$\sum k|t a_k|^2=t^2(1/4+2/4)=3t^2/4$，故 $\mathbb E e^{tX_N(f)}\le e^{3t^2/4}$，且维数无穷时趋于该值。标准中心高斯方差 $\sigma^2$ 的矩母函数是 $e^{\sigma^2 t^2/2}$，于此对应 $\sigma^2=3/2$，也可由 (124.4) 的高维 Fourier 方差 $2(1/4+2/4)$ 得到。
+
+</div>
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+$f=c+h$ 的均值系数为 $c$，中心化统计等于 $L_N(h)$，其半阶范数平方为三。因此 (131.2) 取 $t=1$ 给
+$$
+1\le e^{-Nc}D_N(e^{c+h})\le e^{3/2}.
+$$
+由 (131.4)，中间量当 $N\to\infty$ 趋于 $e^{3/2}$。也就是说，行列式主要由几何均值项 $e^{Nc}$ 控制，其余固定常数是 $\exp(\sigma_h^2/2)$；不需要假定 $h$ 本身是有界连续函数。
+
+</div>
+
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+该级数一致绝对收敛，$\widehat f(0)=0,\widehat f(\pm k)=1/(2k^2)$，故半阶平方和为 $\sigma_f^2=\frac12\sum_{k\ge1}k^{-3}=\zeta(3)/2<\infty$。强 Szegő 公式给 $\lim_N D_N(e^f)=\exp(\zeta(3)/4)$。由统一指数矩界或推论 131.3 的单侧证明，对于 $x\ge0$ 有
+$$
+\mathbb P(X_N(f)\ge x)\le\exp[-x^2/(2\sigma_f^2)]=\exp[-x^2/\zeta(3)].
+$$
+因原函数均值零，$X_N(f)$ 在这里正是未经额外中心化的 $L_N(f)$。
+
+</div>
+
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+行列式展开为 $\det(I-rU_N)=\sum_{k=0}^N(-r)^k e_k(z)$，其中 $e_k$ 是第 $k$ 个基本对称多项式，而 $e_0=1$。事实上 $e_k=s_{(1^k)}$：将 Vandermonde 行列式每行乘 $1+t z_i$，每列变为原幂次与提高一个幂次的线性组合；按列多线性展开时，若某个提高幂次的列之前紧邻一列未提高，就会产生两列相同而为零，故有效项只有最前 $k$ 列同时提高幂次。这些指数恰为 Schur 分拆 $(1^k)$，比较 $\prod_i(1+t z_i)$ 的系数即得该恒等式。因此由 (125.2)，所有 $e_k$ 两两正交且范数一，故
+$$
+\mathbb E|\det(I-rU_N)|^2=\sum_{k=0}^N r^{2k}
+=\frac{1-r^{2(N+1)}}{1-r^2}.
+$$
+固定 $r<1$ 取极限为 $(1-r^2)^{-1}$，与 (131.6) 在 $a=1$ 时完全一致。
+
+</div>
+
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+代入 $r_N=e^{-c/N}$ 到有限维精确公式，得到
+$$
+\frac1N \mathbb E|\det(I-r_NU_N)|^2
+=\frac{1-e^{-2c(N+1)/N}}{N(1-e^{-2c/N})}
+\longrightarrow\frac{1-e^{-2c}}{2c}.
+$$
+若错误地把固定半径极限 $(1-r_N^2)^{-1}$ 代替有限维值，再除以 $N$，所得是 $1/(2c)$，多出因子误差 $1-e^{-2c}$。这是因为 $r_N^{2(N+1)}\to e^{-2c}$ 而不是零，所以 (131.6) 对这种移动半径并不能直接使用。固定参数的极限可能在临界尺度失去一致性。
+
+</div>
+
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+$g_+$ 对应指数 $a=1$，$g_-$ 对应 $a=-1/4$；二者均满足边界可积条件 $a>-1/2$。但 $\log g_\pm$ 的非零 Fourier 系数均为 $-a/|k|$，且 $a\ne0$，所以加权平方和包含 $a^2\sum_{k\ge1}1/k$，均不满足强 Szegő 半阶条件。由定理 127.2 的精确 Mellin Gamma 乘积和 (131.7)，二者 Toeplitz 行列式分别按 $N^{1}$（实际恰为 $N+1$）以及 $N^{1/16}$ 增长，后一项乘以有限常数 $C(-1/4)>0$。负指数的符号并不意味着其归一化行列式必按负幂衰减；决定幂阶的是指数平方。
+
+</div>
+
+## 第一百三十二章
+
+[返回本章习题](132_orthogonal_polynomial_ensemble_characteristic_products.md#习题)
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+在 $n=1$ 时随机点 $X$ 正是均匀概率测度，$\mathbb EX=0$，$\mathbb EX^2=1/3$。所以 $\mathbb E(z-X)(w-X)=zw+1/3$。首一多项式 $p_0=1,p_1(z)=z,p_2(z)=z^2-1/3$，范数 $h_0=1,h_1=1/3$。由 (132.2)，当 $z\ne w$ 时结果为
+$$
+\frac{z(w^2-1/3)-w(z^2-1/3)}{w-z}=zw+1/3.
+$$
+由 (132.4)，$h_1\mathcal K_2(z,w)=(1/3)(1+3zw)=zw+1/3$，也包括观测点重合的情形。
+
+</div>
+
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+奇偶性给 $p_3(z)=z^3-cz$。令它和 $p_1$ 正交，得 $c=(1/5)/(1/3)=3/5$，而和偶多项式自动正交。直接展开得到 $\mathbb E(z-X)^3=z^3+z$。由 (132.3)，行列式为
+$$
+\det\begin{pmatrix}z&z^2-1/3&z^3-3z/5\\1&2z&3z^2-3/5\\0&1&3z\end{pmatrix}
+=z(3z^2+3/5)-3z(z^2-1/3)+z^3-3z/5=z^3+z.
+$$
+最末行使用二阶导数除以 $2!$；遗漏这个因子会使计算多出一倍。
+
+</div>
+
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+由固定权的 Hermite 多项式，$p_0(0)=1,p_1(0)=0,p_2(0)=-1/3,p_3(0)=0$。故 $\mathbb E Q_3(0)=p_3(0)=0$。平方范数之比由 (10.2) 给 $h_3/h_0=3!/3^3=2/9$、$h_3/h_2=3/3=1$。利用 (132.4)，
+$$
+\mathbb E Q_3(0)^2=h_3\sum_{j=0}^3p_j(0)^2/h_j=2/9+1/9=1/3.
+$$
+均值为零，所以方差也为 $1/3$，这与 (132.5) 不包含 $j=3$ 项的计算完全一致。归一化权里的三没有变成四。
+
+</div>
+
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+展开 $Q_n$ 的系数可知 $A=\sum_i x_i$，所以 $Q_n-p_n$ 的 $z^{n-1}$ 项系数为 $-(A-\mathbb EA)$。左侧的指定项系数是 $\mathbb E(A-\mathbb EA)^2$。右边为 $h_n\sum_{j<n}p_j(z)p_j(w)/h_j$，只有 $j=n-1$ 可能含该项，其系数为 $h_n/h_{n-1}$，因为多项式首一。故得到所需等式。GUE 中 $h_n/h_{n-1}=n/n=1$，正与矩阵对角独立坐标给出的迹方差一致。
+
+</div>
+
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+由 (132.4)，$\mathbb E Q_n(a)^2=h_n\sum_{j=0}^n p_j(a)^2/h_j\ge h_n/h_0>0$。任取互异的实点 $a_1,\ldots,a_n$，(132.5) 给协方差矩阵 $C=h_n V\operatorname{diag}(h_0^{-1},\ldots,h_{n-1}^{-1})V^\mathsf T$，其中 $V_{ij}=p_{j-1}(a_i)$。首一列变换使 $\det V=\Delta_n(a)\ne0$，而中间对角矩阵严格正定。因此 $C$ 严格正定。若超过 $n$ 个观测点，协方差矩阵的秩至多 $n$，所以严格正定在这一点数条件下不能继续推广。
+
+</div>
+
+## 第一百三十三章
+
+[返回本章习题](133_christoffel_weight_transform_palm_kernel.md#习题)
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+由第 132.1 题，$\mathcal K_2(x,y)=1+3xy$，且 $\mathcal K_2(x,0)=\mathcal K_2(0,0)=1$。所以 (133.4) 给 $\mathcal K^0(x,y)=3xy$。新权是 $d\nu=x^2d\mu$，次数小于一的空间只含常数，其范数平方 $\tilde h_0=\int x^2d\mu=1/3$，于是 $\widetilde{\mathcal K}_1(x,y)=3$。乘以 $R(x)R(y)=xy$ 恰给 $3xy$，核对成功。剩余点关于 $\mu$ 的概率密度为 $3x^2$，其积分为一。
+
+</div>
+
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+直接固定点后，两个点的间距平方给剩余点权 $(x-1/2)^2 d\mu$。其积分为 $1/3+1/4=7/12$，故所求条件密度相对于 $\mu$ 为 $12(x-1/2)^2/7$。核公式中 $k(x)=1+3x/2$、$G=7/4$，所以
+$$
+\mathcal K^a(x,y)=1+3xy-\frac{(1+3x/2)(1+3y/2)}{7/4}
+=\frac{12}7(x-1/2)(y-1/2).
+$$
+取对角线恰给上述概率密度。若改以 Lebesgue 测度为参考，则还需乘 $\mathbf1_{[-1,1]}(x)/2$。
+
+</div>
+
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+此时 $R(x)=x^2-1/4$，$n=1$，故归一化比即 $\int R^2d\mu=1/5-1/6+1/16=23/240$。在原测度中 $h_0=1,h_1=1/3,h_2=\int(x^2-1/3)^2d\mu=4/45$。原投影核为 $1+3xy+(45/4)(x^2-1/3)(y^2-1/3)$。代入两点得
+$$
+G=\frac1{64}\begin{pmatrix}117&21\\21&117\end{pmatrix},\qquad \det G=\frac{207}{64}.
+$$
+由于 $\Delta_2(a)=1$，(133.5) 右侧是 $h_1 h_2\det G=(4/135)(207/64)=23/240$，与直接积分一致。
+
+</div>
+
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+在原空间 $\mathcal P_{<N}$ 中，第一次固定 $a_1$ 后，乘 $x-a_1$ 给新空间的等距实现 $V_1=\{f:f(a_1)=0\}$。在新权下固定 $a_2$ 时，剩余多项式 $g$ 应满足 $g(a_2)=0$；对应的原空间元素是 $f=(x-a_1)g$。由于 $a_2\ne a_1$，条件 $g(a_2)=0$ 等价于 $f(a_2)=0$。因此最终子空间是 $V_1\cap\{f:f(a_2)=0\}$，恰为一次固定两点得到的子空间。两个核若都以原 $\mu$ 为参考，都是投影到这一子空间的多项式核，所以相同（交换固定次序也相同）。若把 $a_2=a_1$，上述等价失效，重复根涉及不同的导数约束，不应当直接使用定理中的互异点 Gram 逆。
+
+</div>
+
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+以 $\mu$ 为参考，由各自一阶相关函数，期望差为
+$$
+\int_B[\mathcal K_N(x,x)-\mathcal K^a(x,x)]d\mu(x)=\int_B k(x)^\mathsf T G^{-1}k(x)d\mu(x).
+$$
+被积函数非负，因此差至少为零；积分扩展到全实轴只会增大，由 (133.6) 上界为 $q$。但这里比较的是两个不同点过程的分布均值，并未在同一概率空间构造任何耦合，更没有证明谱点逐个匹配的关系。例如两个过程若独立取样，即使均值差很小也可能取得明显不同的计数。要获得几乎必然的计数差界，需要额外耦合定理及验证，而这些不包含在本章的投影恒等式中。
+
+</div>
+
+## 第一百三十四章
+
+[返回本章习题](134_determinantal_ensemble_multiplicative_tilt_void_condition.md#习题)
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+原密度相对于 $\mu$ 为 $|\phi_1(x)|^2$，乘权 $h$ 后质量为 $g_h=\int h(x)|\phi_1(x)|^2d\mu(x)$。若 $g_h>0$，归一化后密度为 $h(x)|\phi_1(x)|^2/g_h$。式 (134.3) 中 $G_h$ 是标量 $g_h$，所以 $K^{(h)}(x,y)=\sqrt{h(x)h(y)}\phi_1(x)\overline{\phi_1(y)}/g_h$，核的对角线正好是同一个密度。若 $g_h=0$，全部质量在乘权后为零，不能作概率条件化。
+
+</div>
+
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+积分相对于 $\mu=dx/2$，故 $M_{11}=1/2$、$M_{22}=(3/2)\int_0^1x^2dx=1/2$、$M_{12}=M_{21}=\sqrt3/4$。所以
+$$
+M=\begin{pmatrix}1/2&\sqrt3/4\\\sqrt3/4&1/2\end{pmatrix},\qquad
+C=\begin{pmatrix}1/2&-\sqrt3/4\\-\sqrt3/4&1/2\end{pmatrix},\qquad\det C=1/16.
+$$
+因此空区间概率为 $1/16$，$C^{-1}=\begin{pmatrix}8&4\sqrt3\\4\sqrt3&8\end{pmatrix}$。在 $B$ 上，利用 $v=(1,\sqrt3x)^\mathsf T$ 得条件强度为 $8+24x+24x^2$，在 $A$ 上为零。对 $[-1,0)$ 积分，其值为 $(8-12+8)/2=2$。原强度为 $1+3x^2$，在 $A$ 上积分为一，而条件强度对 $B$ 的积分比原来的同一区域强度多一，核对 (134.5)。
+
+</div>
+
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+按 (134.6) 的导数公式，特征值 $0,1$ 倾斜后不变，另外两个分别变成 $3(1/4)/(3/4+3/4)=1/2$、$3(3/4)/(1/4+9/4)=9/10$。因此均值为 $0+1+1/2+9/10=12/5$，方差为 $1/4+9/100=17/50$。因为原压缩有特征值一，空区间概率为零；即使有限正 $e^t$ 倾斜，这个特征值仍为一，不能通过普通条件概率给出 $N_A=0$ 的过程。
+
+</div>
+
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+条件强度和原强度之差在 $B$ 上为 $v(x)^*(C^{-1}-I)v(x)\ge0$，因为 $C\preceq I$ 且正定。故对 $D\subseteq B$ 取积分，差非负，而且不超过对全补集积分的值。后者按 (134.5) 正是 $\int_A K(x,x)d\mu(x)=\mathbb E N_A$。空窗口条件要求原来可能出现在 $A$ 的点都重新分布到补集；总点数固定，检测到空窗口后其他区域平均计数上升并不和谱排斥矛盾。它也没有声称任意两个独立抽取的配置能够逐点以同一方式配对。
+
+</div>
+
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+原密度乘权后第一次乘 $\prod_i h_1(x_i)/\det G_{h_1}$，然后再乘 $\prod_i h_2(x_i)$ 并以新的总质量归一化。由于乘积权就是 $\prod_i(h_1h_2)(x_i)$，两者相同。矩阵上令 $G_1=G_{h_1}$、$G_{12}=G_{h_1h_2}$。第一次倾斜后的列为 $u(x)=\sqrt{h_1(x)}G_1^{-1/2}v(x)$，对第二次权的 Gram 矩阵是 $G_2'=G_1^{-1/2}G_{12}G_1^{-1/2}$，正定，逆为 $G_1^{1/2}G_{12}^{-1}G_1^{1/2}$。代入第二次核公式，左右相应的 $G_1^{-1/2}$ 和 $G_1^{1/2}$ 抵消，得到 $\sqrt{h_1(x)h_2(x)h_1(y)h_2(y)}v(x)^*G_{12}^{-1}v(y)$，正是直接倾斜的核。
+
+</div>
+
+## 第一百三十五章
+
+[返回本章习题](135_janossy_densities_and_conditional_spectral_mixtures.md#习题)
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+第 134.2 题给 $\det C=1/16$、$C^{-1}=\begin{pmatrix}8&4\sqrt3\\4\sqrt3&8\end{pmatrix}$。在 $A$ 上取 $v(x)=(1,\sqrt3x)^\mathsf T$，故
+$$
+J_A(x,y)=8+12(x+y)+24xy,\qquad j_1^A(x)=\frac12+\frac32x+\frac32x^2.
+$$
+恰有一点评价按 (135.1) 为 $\int_0^1 j_1^A(x)dx/2=1/4+3/8+1/4=7/8$。压缩 $M$ 的两个特征值为 $\lambda_\pm=1/2\pm\sqrt3/4$，其和一、乘积 $1/16$。独立 Bernoulli 恰一个成功的概率为 $\lambda_++\lambda_--2\lambda_+\lambda_-=7/8$，一致。条件于恰有一个点的密度相对于 $\mu$ 为 $j_1^A/(7/8)$。
+
+</div>
+
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+若取第一个谱坐标、未取第二个，概率 $(1/4)(1-3/4)=1/16$；只取第二个概率 $(1-1/4)(3/4)=9/16$。故恰有一个点的概率 $10/16=5/8$，给定此事件后两个条件权重分别为 $1/10$、$9/10$。若对应的正交归一函数记为 $\eta_1,\eta_2$，两种秩一过程的强度分别为 $|\eta_1(x)|^2$ 和 $|\eta_2(x)|^2$，混合强度即 $(1/10)|\eta_1(x)|^2+(9/10)|\eta_2(x)|^2$，在 $A$ 上积分为一。
+
+</div>
+
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+第一坐标必被选中、第三坐标必不被选中，第二坐标以概率 $1/2$ 选中。因此恰一个点、恰两个点的概率各 $1/2$，前者的谱集合为 $\{1\}$，后者为 $\{1,2\}$，各自条件下均为确定的投影核。由于存在压缩特征值一，$\det C=0$、$C^{-1}$ 不存在，赔率公式 (135.2) 不能直接使用。但定理 135.2 无需可逆性，在原函数给定后仍由 (135.3) 给出所有正概率条件的位置分布。
+
+</div>
+
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+对 $J_A=\sum_j\omega_j\eta_j\overline{\eta_j}$ 的 $r$ 阶行列式用 Cauchy–Binet，得所有大小 $r$ 的谱集合的非负项 $\prod_{j\in I}\omega_j$ 乘以 $|\det[\eta_j(x_i)]_{i,j\in I}|^2$。后者对 $A^r$ 积分，由正交归一性及排列展开恰为 $r!$。零特征值视为赔率零而不必定义其函数，所以所得积分为 $r!\sum_{|I|=r}\prod_{j\in I}\omega_j=r!e_r(\omega)$。加上 $r=0$ 的空积，概率和为 $\det C\sum_{r=0}^N e_r(\omega)=\prod_j (1-\lambda_j)(1+\omega_j)=1$，验证归一化。
+
+</div>
+
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+原正交函数分别支撑于 $\{1,3\}$ 和 $\{2,4\}$，故原不带标号配置只有 $\{1,2\},\{1,4\},\{3,2\},\{3,4\}$ 四种可能，每个模平方行列式均为 $1/4$，对应各概率 $1/4$；同支撑的两个点行列式为零。窗口 $A=\{1,2\}$ 中点数分别为 $2,1,1,0$，故概率为 $1/4,1/2,1/4$（按 $0,1,2$ 顺序）。条件于恰一点，两个中间配置等可能，窗口位置均匀分布于 $1,2$。压缩特征值都是 $1/2$，独立 Bernoulli 选择的四个谱集合也是各 $1/4$；$\eta_1,\eta_2$ 分别为窗口上两个点的指示函数，选中集合就是窗口配置。定理 135.2 给完全相同的规律。空窗口条件则确定窗口没有点（其余两个点只能在 $3,4$），显然不是同一个条件过程。
+
+</div>
+
+## 第一百三十六章
+
+[返回本章习题](136_cue_microscopic_sine_kernel_gap_limits.md#习题)
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+若 $r=e^{2\pi it/N}\ne1$，则 $N^{-1}\sum_{j=0}^{N-1}r^j=(1-r^N)/(N(1-r))=e^{\pi i(N-1)t/N}\sin(\pi t)/(N\sin(\pi t/N))$。去掉相位因子即为 (136.1)，在零点由原和式或正弦比连续极限可知值为一。由 $u/\sin u=1+u^2/6+O(u^4)$，对固定 $L$ 一致有
+$$
+S_N(t)=S(t)+\frac{\pi^2t^2}{6N^2}S(t)+O_L(N^{-4}).
+$$
+因此可得到 (136.2) 的误差阶，且零点处修正常数项为零。
+
+</div>
+
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+对任意复系数 $c_i$，二次型 $\sum_{i,j}\overline{c_i}S(x_i-x_j)c_j=\int_{-1/2}^{1/2}|\sum_j c_j e^{-2\pi itx_j}|^2dt\ge0$。所以核矩阵非负定；由于 $S(0)=1$、$S$ 实偶，二阶行列式是 $\det\begin{pmatrix}1&S(x-y)\\S(x-y)&1\end{pmatrix}=1-S(x-y)^2$。在 $t\to0$ 时 $S(t)=1-\pi^2t^2/6+O(t^4)$，其平方为 $1-\pi^2t^2/3+O(t^4)$，故二阶相关函数的首个非零项为 $\pi^2t^2/3$。
+
+</div>
+
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+由 Gram 行列式界，$r$ 阶项的绝对值至多 $L^r/r!$。用 $r=m+1+k$ 表示所有余项，注意 $(m+1+k)!\ge(m+1)!k!$，得到
+$$
+\sum_{r=m+1}^\infty L^r/r!\le \frac{L^{m+1}}{(m+1)!}\sum_{k=0}^\infty L^k/k!=e^L\frac{L^{m+1}}{(m+1)!}.
+$$
+这个误差上界对全部 $s\in[0,L]$ 同时成立，也适用于有限 $N$ 级数的截断误差。
+
+</div>
+
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+压缩 Gram 的特征值 $\lambda_j$ 满足 $0\le\lambda_j\le1$ 且 $\sum_j\lambda_j=s$。由算术几何均值不等式，$E_N(s)=\prod_j(1-\lambda_j)\le(\sum_j(1-\lambda_j)/N)^N=(1-s/N)^N$。因 $s<N$ 使算术平均值严格正，此处等号恰在全部 $\lambda_j=s/N$ 时成立。然后由 $1-t\le e^{-t}$ 取 $t=s/N$，得到 $E_N(s)\le e^{-s}$。当 $s>0$ 时第二个不等式严格。
+
+</div>
+
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+$S(t)^2=1-(\pi^2/3)t^2+O(t^4)$。故在 $[0,s]^2$ 上，其积分等于 $s^2-(\pi^2/3)\int_0^s\int_0^s(x-y)^2dxdy+O(s^6)$。直接积分或使用两均匀点之差得到二次项积分为 $s^4/6$。于是 (136.8) 给
+$$
+\operatorname{Var}(X_s)=s-s^2+\pi^2s^4/18+O(s^6).
+$$
+泊松变量的同一均值 $s$ 对应方差恰为 $s$；这里最初的修正为负，说明局部点之间的排斥使计数方差下降。
+
+</div>
+
+## 第一百三十七章
+
+[返回本章习题](137_stationary_gap_derivatives_spacing_repulsion.md#习题)
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+两个间距被均匀选择，故典型间距以各 $1/2$ 的概率取 $1/2$ 或 $3/2$。由长度加权公式，
+$$
+E_2(s)=\tfrac12(1/2-s)_++\tfrac12(3/2-s)_+=
+\begin{cases}1-s,&0\le s\le1/2,\\3/4-s/2,&1/2\le s\le3/2,\\0,&s\ge3/2.\end{cases}
+$$
+典型间距尾概率在 $0\le s<1/2$ 是一，在 $1/2\le s<3/2$ 是 $1/2$，在 $s\ge3/2$ 是零。它恰等于 $E_2$ 的负右导数；因为该例有原子，两个折点处的双侧导数不存在，与 CUE 的无原子假设不同。
+
+</div>
+
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+在 (136.5) 令 $s=0$，所有正阶积分为零，零阶项为一，所以 $E(0)=1$。在 (137.2) 中仅保留 $r=1$ 项，其符号为负、大小为 $F_1=1$，所以 $E'(0)=-1$。在 (137.3) 中仅可能留下 $r=2$ 项，但 $F_2(0,0)=0$（两个相同的核行），所以 $E''(0)=0$。这些分别表示零长度区间为空的概率一、典型正间距的尾概率在零点为一、相邻间距密度从零开始（后者的非零阶为下一命题给出的二次项）。
+
+</div>
+
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+由积分关系 $E(s)=\mathbb E(D-s)_+$，在连续点取负导数得 $\Pr(D>s)=e^{-s}$，密度为 $e^{-s}$，均值 $\int_0^\infty e^{-s}ds=1$，即率一的指数分布。其密度在零点为一且小于 $s$ 的概率为 $1-e^{-s}=s+O(s^2)$；而正弦核极限的密度为 $(\pi^2/3)s^2+O(s^4)$、累计概率为 $(\pi^2/9)s^3+O(s^5)$。这两个典型间距虽然均值相同，但很短的间距出现的概率阶完全不同。
+
+</div>
+
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+由命题 137.4，$E''(s)=(\pi^2/3)s^2+O(s^4)$，从 $E'(0)=-1$ 积分得 $E'(s)=-1+\pi^2s^3/9+O(s^5)$。再用 $E(0)=1$ 积分，得
+$$
+E(s)=1-s+\pi^2s^4/36+O(s^6).
+$$
+空区间的最早修正是正的四次项，正反映出现多个很近谱点的概率受排斥抑制。仅有线性近似在 $s>1$ 甚至会变成负数，不能作为全域概率。完整 $E$ 必须使用级数 (136.5) 或相应行列式，并满足 (136.6)。
+
+</div>
+
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+固定 $N\ge2$，$S_N(s)=\sin(\pi s)/(N\sin(\pi s/N))=1-(\pi^2/6)(1-N^{-2})s^2+O(s^4)$，故 $F_2(0,s)=(\pi^2/3)(1-N^{-2})s^2+O(s^4)$。用中心化频率 $\xi_j=(j-(N-1)/2)/N$，$j=0,\ldots,N-1$ 的 Fourier Gram 向量，向量差平方范数不超过 $s^2N^{-1}\sum_j(2\pi\xi_j)^2=(\pi^2/3)(1-N^{-2})s^2$。因此对 $r\ge3$ 的 Gram 行列式，用一列与其余列相减的估计与命题 137.4 相同，有限求和的误差为 $O(s^5)$（若 $r>N$ 直接为零）。由 (137.3) 的有限公式，典型间距密度 $p_N(s)=(\pi^2/3)(1-N^{-2})s^2+O(s^4)$；当 $N\to\infty$，首项系数趋于 $\pi^2/3$。这里 $N=1$ 有确定间距，不在连续密度论证之内。
+
+</div>
+
+## 第一百三十八章
+
+[返回本章习题](138_cue_rare_close_pair_gram_estimates.md#习题)
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+由有限和公式 $\mathbb EJ=(N-1)/2$、$\mathbb EJ^2=(N-1)(2N-1)/6$，得到 $\operatorname{Var}(J/N)=(N^2-1)/(12N^2)$。若 $J'$ 为独立同分布副本，则 $|k_N(u)|^2=\mathbb E\cos(2\pi(J-J')u/N)$（虚部因交换性抵消）。展开余弦给
+$$
+1-|k_N(u)|^2=\frac{(2\pi)^2u^2}2\,\mathbb E[(J-J')/N]^2+O(u^4)
+=\frac{\pi^2}3(1-N^{-2})u^2+O(u^4).
+$$
+余项常数统一，因为 $|(J-J')/N|\le1$。这与 (138.2) 一致。
+
+</div>
+
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+由 (138.1)、(138.2)，$\mathbb EW_N=N[a_N\epsilon_N^3/3+O(\epsilon_N^5)]$，其中 $a_N\to\pi^2/3$。代入 $\epsilon_N=tN^{-\alpha}$，得 $\mathbb EW_N\sim(\pi^2/9)t^3N^{1-3\alpha}$。所以 $\alpha=1/3$ 是期望维持有限非零量的尺度；更小的 $\alpha$ 使期望发散（仅凭期望不保证高概率出现），更大的 $\alpha$ 使期望趋零，由 Markov 得 $\Pr(W_N\ge1)\le\mathbb EW_N\to0$。即以更窄的短距阈值观察，出现任何符合条件的点对的概率趋零。
+
+</div>
+
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+将两差商写成 $u^{-1}\int_0^u v_N'(x+r)dr$ 和 $w^{-1}\int_0^w v_N'(y+s)ds$，它们的内积等于双积分平均下的导向量内积。后者是 $k_N$ 的二阶导数（至多有一个负号或共轭，不影响绝对值）。因两积分区间上每对点的圆距离至少 $L-2\epsilon>L/2$，引理 138.1 给二阶导数绝对值不超过 $2C_2/L$。对积分平均保持此界。若只用零阶核上界，对两次差作三角不等式，再除以 $uw$ 会给 $O(1/(Luw))$，当两内部间距趋零时失去控制。导数积分形式正好保留差商消去的两个小量。
+
+</div>
+
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+两个共享端点的边组成一个连通三顶点图，因此 $v=3,c=1$，(138.7) 给 $O(N\epsilon^{6})$。取 $\epsilon=tN^{-1/3}$，为 $O(t^6N^{-1})$，趋零。加入一个完全不相交的短边后 $v=5,c=2$，上界为 $O(N^2\epsilon^9)=O(t^9N^{-1})$，同样趋零。一般而言，每添加一个独立的两点分量，$2c-v$ 指数不变；真正压缩概率的是至少一个含三个顶点的连通分量。
+
+</div>
+
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+对固定的一对基点索引 $i<j$，先给 $x_i$ 位置长度 $N$，再给 $x_j$ 在距它小于 $L_N$ 的圆弧内位置长度 $2L_N$，其余 $m-2$ 个坐标各有长度 $N$。故该事件体积至多 $2L_N N^{m-1}$。对 $\binom m2$ 个索引对取并集界，得到 $m(m-1)L_N N^{m-1}$。由定理 138.2 的统一上界，相关函数不超过 $C_m\prod_i u_i^2$，所以积分贡献至多
+$$
+C_m m(m-1)L_N N^{m-1}\left(\int_0^{\epsilon_N}u^2du\right)^m
+=O_{m,t}(L_N/N),
+$$
+因为 $\epsilon_N^3=t^3/N$。若 $L_N=o(N)$，则趋于零；另一方面选择 $L_N\to\infty$ 保证好区域的核导数衰减，这两个条件可同时满足。
+
+</div>
+
+## 第一百三十九章
+
+[返回本章习题](139_cue_smallest_gaps_poisson_marked_limit.md#习题)
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+令 $X_N=N^{1/3}d_{\min,N}$，由 (139.2)，$\Pr(cX_N>s)\to\exp[-(\pi^2/9)(s/c)^3]$。因此欲使指数为 $-s^3$，取 $c=(\pi^2/9)^{1/3}$。原始弧度坐标到展开坐标乘 $N/(2\pi)$，所以原最小角间距应乘 $(\pi^2/9)^{1/3}N^{4/3}/(2\pi)$，而不是仅乘 $N^{1/3}$。两个尺度的差异来自先将平均间距归一为一的步骤。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+令 $\lambda=\pi^2t^3/9$。前后半圆基点标记窗口互不相交、各有长度比例 $1/2$，所以由定理 139.3 并利用相邻间距替换结论，两计数联合趋于相互独立的 $\operatorname{Pois}(\lambda/2)$ 变量。恰有一个且在前半圆的事件是前半圆计数一、后半圆计数零，极限概率 $e^{-\lambda/2}(\lambda/2)e^{-\lambda/2}=e^{-\lambda}\lambda/2$。若忽略起点只问总数恰一，结果为 $e^{-\lambda}\lambda$。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+记 $\lambda(u)=\pi^2u^3/9$。最小间距在 $(s,t]$ 的事件等价为大于 $s$ 减去大于 $t$，所以极限概率 $e^{-\lambda(s)}-e^{-\lambda(t)}$。第二小间距大于阈值 $t$，恰等价于相邻间距数在这个阈值内至多为一。由相邻间距数和 $W_N(t)$ 在概率趋一的事件上一致，以及 Poisson 极限，后一个概率趋于 $e^{-\lambda(t)}(1+\lambda(t))$。不必假设各个连续排序间距都独立。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+$(W_N)_2$ 是有序选择两个不同的合法有向点对，因此不共享端点部分为
+$$
+\mathbb E\sum_{i,j,k,\ell\ {\rm distinct}}\mathbf1_{\{0<[x_j-x_i]_N\le\epsilon_N\}}\mathbf1_{\{0<[x_\ell-x_k]_N\le\epsilon_N\}}.
+$$
+按四阶相关函数定义，这恰是对四个坐标的 $\rho_{4,N}$ 乘两个指标后积分；将 $x_i,x_k$ 取成两基点，另外两个点用短顺时针增量表示，得到第 139.1 节的 $I_{2,N}$。四阶相关函数已经计入有序互异标号，在每个无序近点对的两个方向中至多有一个满足短顺时针条件，所以既不除 $2$ 也不除 $2!$。一般 $m$ 时两种同样的计数规则保持不变。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+取 $\lambda=\pi^2t^3/9$，(139.3) 给两个不交窗口均值分别为 $\lambda$ 与 $(2^3-1)\lambda=7\lambda$。独立 Poisson 变量总和恰为一的概率为 $8\lambda e^{-8\lambda}$，且恰一个在第二窗口的概率为 $7\lambda e^{-8\lambda}$。所以条件概率为 $7/8$。嵌套窗口的总计数分别为 $W(R_1)$ 及 $W(R_1)+W(R_2)$，具有共享的正方差项 $\operatorname{Var}(W(R_1))=\lambda>0$，不能独立。独立的是两个不交的尺寸增量窗口，而非累计窗口。
+
+</div>
+
+## 第一百四十章
+
+[返回本章习题](140_haar_unitary_power_spectrum_independent_blocks.md#习题)
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+$11=2\cdot4+3$，因此模四的原下标集合依次为 $\{0,4,8\},\{1,5,9\},\{2,6,10\},\{3,7\}$，块维数为 $3,3,3,2$，得到四个独立 Haar 酉谱的并。若 $m=13$，$11=0\cdot13+11$，前十一类各含一个下标，其余两类为空。由定理 140.1，非空块各是独立的一阶 Haar 酉角，故整个幂谱是十一独立均匀圆周角的未标号配置。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+$5=1\cdot3+2$，所以块维数为 $2,2,1$。$\widehat g(0)=1,\widehat g(\pm1)=\varepsilon/2$，其余为零，因此 $D_2(g)=1-\varepsilon^2/4$、$D_1(g)=1$。由 (140.3)，
+$$
+D_5(g(3\cdot))=(1-\varepsilon^2/4)^2.
+$$
+根据 (140.1)，这等于原五阶 Haar 酉角中计算 $\mathbb E\prod_{i=1}^5(1+\varepsilon\cos(3\theta_i))$。两个二阶块各贡献同一行列式、一阶块贡献一，并非五个原角独立。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+$f(\theta)=\cos(2\theta)$ 的非零 Fourier 系数为 $\widehat f(\pm2)=1/2$。式 (140.4) 给方差 $2\min(3\cdot2,8)/4=3$。另一方面，$\sum_i\cos(6\theta_i)=\operatorname{Re} P_{8,2}^{(3)}$。由 (140.5)，$\mathbb E|P|^2=6,\mathbb EP^2=0$，而 $\mathbb EP=0$；故实部方差是 $\tfrac12\mathbb E|P|^2+\tfrac12\operatorname{Re}\mathbb EP^2=3$。两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+当 $N$ 足够大，$m_Nk<N$（$k=1,2$），所以归一化分母分别为 $\sqrt{m_N}\sim N^{1/4}$ 和 $\sqrt{2m_N}\sim\sqrt2N^{1/4}$。独立非空块数为 $B_N=m_N\sim\sqrt N$。在任意实线性组合中，被归一化的每块实变量的四阶矩由 (140.6) 统一界定为 $O(B_N^{-2})$，对全部块求和是 $O(B_N^{-1})\to0$；总方差由精确二阶公式已固定为 (非零组合时) 正常数。因此 Lyapunov 条件只要求这一四阶总量趋零，不需要知道各个小块的四阶矩是否达到稳定的精确极限。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+在独立均匀谱的表示中，令每个点在 $A,B$ 的两个指标为 $I_{i,A},I_{i,B}$。对不同 $i$ 两指标独立，协方差为零；同一个点不能同时落在互不相交的两弧，故 $\operatorname{Cov}(I_{i,A},I_{i,B})=0-p_Ap_B=-p_Ap_B$。求和得两计数的协方差为 $-Np_Ap_B$。除非某个弧长度为零，否则不独立，这是固定总点数下的多项分布计数，而非独立 Poisson 计数。下一章的局部 Poisson 极限另有窗口大小和块强度渐近条件。
+
+</div>
+
+## 第一百四十一章
+
+[返回本章习题](141_cue_power_spectra_local_poisson_crossover.md#习题)
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+由 (141.3)，空区间概率极限是 $E(s/2)^2$，方差极限为 $2\operatorname{Var}(X_{s/2})$。第 136.5 题给 $\operatorname{Var}(X_u)=u-u^2+\pi^2u^4/18+O(u^6)$，代入 $u=s/2$ 得
+$$
+V_2(s)=s-s^2/2+\pi^2s^4/144+O(s^6).
+$$
+和原单块的 $s-s^2+\pi^2s^4/18+O(s^6)$ 比较，短窗口的计数方差减少得更慢，因为不同块点之间不发生排斥。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+由 $S(0)=1$，(141.4) 在 $x=y$ 的连续延拓为 $1-1/3=2/3$。由 $E(0)=1,E'(0)=-1,E''(0)=0$，(141.7) 在零点的值也是 $(3-1)/3=2/3$。二阶相关函数记录任意两个不同谱点，而典型间距密度要求两个谱点相邻，二者在正间距时通常不同。在间距趋零的极限，两谱点之间再出现一个点的影响趋小；本题的相等是两个分别严格导出的公式在零点的值，并不是把整个间距密度等同于二阶相关函数。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+由定理 141.2，两区域计数趋于相互独立的 $\operatorname{Pois}(2)$ 变量。因此同时为空的概率极限为 $e^{-2}\cdot e^{-2}=e^{-4}$。总窗口长度 $L=4$，根据 (141.6)，存在某块提供至少两个窗口点的概率，利用并集界及 $\mathbf1_{\{Z_a\ge2\}}\le(Z_a)_2/2$，至多为
+$$
+\frac12\sum_a\mathbb E(Z_a)_2\le8\max_a\rho_a\le8(1/\lfloor\log N\rfloor+1/N),
+$$
+趋于零。窗口位置只要互不相交且维持固定有限坐标段即可，具体距离不影响这个上界。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+因为总展开圆长为 $N$，一个独立均匀点不落在长度 $s$ 的区间的概率为 $1-s/N$（$0<s<N$）。所以 $E_{N,m}(s)=(1-s/N)^N$，这也等于 (141.2) 中 $N$ 个一阶块 $E_1(s/N)$ 的乘积。由长度加权关系，$D_{N,m}$ 的尾概率在 $0<s<N$ 为 $-E_{N,m}'(s)=(1-s/N)^{N-1}$（$s\ge N$ 时为零）。两函数在固定 $s$ 下都趋于 $e^{-s}$，因此空区间概率趋于 Poisson 空区间概率，而典型间距趋于率一的指数分布，符合推论 141.3。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+由 $E(0)=1,E'(0)=-1$，有 $E(s/m)=1-s/m+o(1/m)$，对足够大的 $m$ 该值严格正。取对数并乘 $m$，得 $m\log E(s/m)=-s+o(1)$，再取指数即 $E(s/m)^m\to e^{-s}$。这一证明先使用第 141.1 节对固定 $m$ 的 $N\to\infty$ 极限结果，再用 $m\to\infty$，因此只涉及迭代极限。它本身不给任意 $m=m_N\to\infty$ 的联合增长下误差控制。定理 141.2 用 $\max_a\rho_a\le1/m_N+1/N$ 控制所有块的二阶稀少事件及特征函数展开，因此直接在增长幂次情形成立，并且给出所有固定不交窗口的联合独立 Poisson 极限。
+
+</div>
+
+## 第一百四十二章
+
+[返回本章习题](142_haar_special_orthogonal_angles_weyl_trigonometric_kernels.md#习题)
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+将平面识别为复直线，混合块 $Y$ 写为 $Y(z)=az+b\bar z$。于是 $R(\theta_i)YR(-\theta_j)(z)=ae^{i(\theta_i-\theta_j)}z+be^{i(\theta_i+\theta_j)}\bar z$，即两个相位分别对应角差与角和。二维旋转角 $h$ 的 Jacobian 因子 $\det(I-R(h))=2(1-\cos h)=4\sin^2(h/2)$。两者乘积为
+$$
+16\sin^2((\theta_i-\theta_j)/2)\sin^2((\theta_i+\theta_j)/2)
+=4(\cos\theta_i-\cos\theta_j)^2,
+$$
+其中使用 $\cos a-\cos b=-2\sin((a+b)/2)\sin((a-b)/2)$。因前面的四是与角度无关的常数，所以在归一化密度中可吸收进常数。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+$n=1$ 时 Vandermonde 为空积一。偶维 $SO(2)$ 的正角度密度为 $1/\pi$；奇维 $SO(3)$ 的随机正角度密度为 $(1-\cos\theta)/\pi$，因为 $\int_0^\pi(1-\cos\theta)d\theta=\pi$。所以前者的余弦期望为零，后者为
+$$
+\frac1\pi\int_0^\pi\cos\theta(1-\cos\theta)d\theta=-1/2.
+$$
+$SO(3)$ 永远有一个实特征值 $+1$，其角度是确定的零，不是随机旋转平面的正角度；它在 Haar 体积中通过平面与固定轴的混合方向贡献 $1-\cos\theta$，但不另作为随机变量出现在密度中。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+此处 $n=2$，$K_2^+(\theta,\varphi)=1+2\cos\theta\cos\varphi$。令 $a=\cos\theta,b=\cos\varphi$，二阶相关函数为
+$$
+(1+2a^2)(1+2b^2)-(1+2ab)^2=2(a-b)^2.
+$$
+除以 $2!$，得到两个均匀重标号正角度的联合密度 $(a-b)^2$（相对于 $d\theta\,d\varphi/\pi^2$），与 (142.1) 的 Vandermonde 平方吻合。直接积分也可核对其归一化为 $\int a^2+\int b^2-2(\int a)(\int b)=1/2+1/2=1$，其中积分对相应均匀角度测度。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+对两个函数乘积使用恒等式
+$$
+2\sin((j+1/2)\theta)\sin((k+1/2)\theta)=\cos((j-k)\theta)-\cos((j+k+1)\theta).
+$$
+若 $j\ne k$，两项都是非零整数频率，积分 $\int_0^\pi\cos(\ell\theta)d\theta/\pi=0$，故正交。若 $j=k$，第一项是常数一，第二项是正整数频率 $2j+1$，积分为一。因此带系数 $\sqrt2$ 的函数各自范数平方都为一。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+在偶维，所有 $\cos(j\cdot0)=1$、$\cos(j\pi)=(-1)^j$，平方均为一，故两个端点的连续对角强度都是 $1+2(n-1)=2n-1$。在奇维，$\sin((j+1/2)\cdot0)=0$，而 $\sin((j+1/2)\pi)=(-1)^j$；故零端的强度为零、$\pi$ 端为 $2n$。奇维固定特征值是 $+1$，对应零端，并不是该随机正角强度的一部分；奇维的一般位置不含 $-1$，偶维的一般位置两个实端点都没有固定特征值。
+
+</div>
+
+## 第一百四十三章
+
+[返回本章习题](143_haar_so_microscopic_reflected_sine_edges.md#习题)
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+由 (143.5)，对任意有限坐标和实或复系数，核矩阵二次型分别等于 $2\int_0^1|\sum_i c_i\cos(\pi t x_i)|^2dt$、$2\int_0^1|\sum_i c_i\sin(\pi t x_i)|^2dt$，皆非负，所以二者是正半定核。对角线为 $1+S(2x)$ 和 $1-S(2x)$，在 $x=0$ 分别为二和零；由于 $S(2x)\to0$，当 $x\to\infty$ 两者对角强度均趋于一。这符合远离端点时所恢复的单位强度普通正弦核。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+对于整数 $j$，
+$$
+\sin((j+1/2)(\pi-\pi x/n))=(-1)^j\cos((j+1/2)\pi x/n).
+$$
+故乘上 $y$ 的对应函数后相位符号抵消，展开核为 $\frac2n\sum_{j=0}^{n-1}\cos((j+1/2)\pi x/n)\cos((j+1/2)\pi y/n)$。令 $n\to\infty$，这是 $2\int_0^1\cos(\pi t x)\cos(\pi t y)dt=S(x-y)+S(x+y)=H_+(x,y)$ 的 Riemann 和。零端原本使用正弦积，对应反射相减，但在另一端半整数相位改变了这一选择。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+使用 $S(2x)=1-(2\pi^2/3)x^2+O(x^4)$，均值由 (143.7) 积分得到
+$$
+\mathbb E X_{+,s}=2s-(2\pi^2/9)s^3+O(s^5),\quad
+\mathbb E X_{-,s}=(2\pi^2/9)s^3+O(s^5).
+$$
+两个窗口均值之比 $\mathbb E X_{+,s}/\mathbb E X_{-,s}$ 的首阶为 $9/(\pi^2s^2)$，而反向之比的首阶为 $\pi^2s^2/9$。这一比较绝不包括奇维固定特征值，因为它若被计入将额外增加一个确定计数。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+奇维零端的核为 $H_-$、$\pi$ 端为 $H_+$。定理 143.4 给固定 $s$ 下两端极限独立，所以两窗口各有至少一个随机正角度的极限概率为命题 143.3 的两概率乘积：
+$$
+\left(\frac{2\pi^2}9s^3+O(s^5)\right)\left(2s+O(s^2)\right)
+=\frac{4\pi^2}9s^4+O(s^5).
+$$
+固定实特征值 $+1$ 对应角度零，不计入这两个随机正角度窗口，且零端窗口是向内的开区间。如果改问包括固定点的闭区间是否非空，则零端必非空，只余另一端非空概率的线性阶；两种问题不能混同。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+跨端点时 $\theta-\varphi=-\pi+O(1/n)$、$\theta+\varphi=\pi+O(1/n)$，所以两种积化和差产生的余弦和均由几何级数界 $2/|1-e^{ih}|$ 统一控制。归一化除以 $n$ 得 $O(1/n)$，常数可取为有界局部坐标上对整个范围有效。两个窗口不交，计数协方差由二阶相关公式减去一阶强度乘积得到
+$$
+\operatorname{Cov}(X_{n,0},X_{n,\pi})=-\int_0^s\int_0^t\left|n^{-1}K_n^\pm(\pi x/n,\pi-\pi y/n)\right|^2dy\,dx.
+$$
+被积函数非负而有 $O(n^{-2})$ 的一致界，故协方差非正且绝对值 $O_{s,t}(n^{-2})$。这直接给二阶不相关的速度；联合独立的强结论仍需正文中的整个生成函数收敛，不仅是协方差趋零。
+
+</div>
+
+## 第一百四十四章
+
+[返回本章习题](144_haar_symplectic_negative_orthogonal_angle_laws.md#习题)
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+单位四元数构成 $S^3$，左乘一个单位四元数是实四维正交变换，所以 $S^3$ 上归一化球面体积具有左不变性，等于 $Sp(1)$ 的 Haar 概率。参数 $(\theta,\mathbf u)$ 中，$\theta$ 方向速度一，而单位纯虚球面 $S^2$ 上的两个切向方向各乘 $\sin\theta$；两类方向正交，因此球面体积的因子为 $\sin^2\theta\,d\theta d\mathrm{vol}_{S^2}$。积分掉 $\mathbf u$ 后，以 $\int_0^\pi\sin^2\theta d\theta=\pi/2$ 归一化，得到密度 $(2/\pi)\sin^2\theta$，正是 (144.1) 在 $n=1$ 的情形。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+由定理 144.2，随机正角度密度与 $Sp(1)$ 相同，即 $(2/\pi)\sin^2\theta$。完整谱为 $1,-1,e^{i\theta},e^{-i\theta}$。取 $X=\cos\theta$，由 $\theta\mapsto\pi-\theta$ 对称性有 $\mathbb EX=0$；又
+$$
+\mathbb E X^2=\frac2\pi\int_0^\pi\sin^2\theta\cos^2\theta d\theta
+=\frac1{2\pi}\int_0^\pi\sin^2(2\theta)d\theta=\frac14.
+$$
+故方差为 $1/4$，与单位四元数均匀球面上任一实坐标的方差相同。额外固定的两点不是独立随机值，也不改变这一随机正角度的密度。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+两个基函数为 $\psi_1(\theta)=\sqrt2\sin\theta$、$\psi_2(\theta)=2\sqrt2\sin\theta\cos\theta$，故两个点的函数矩阵行列式为 $4\sin\theta\sin\varphi(\cos\varphi-\cos\theta)$。平方即二阶相关函数
+$$
+16\sin^2\theta\sin^2\varphi(\cos\varphi-\cos\theta)^2.
+$$
+除以 $2!$ 得关于 $d\lambda(\theta)d\lambda(\varphi)$ 的对称联合密度，即常数八乘上述角依赖因子（不含十六）。两个基函数正交归一保障该密度积分为一；换为 Lebesgue 测度再除 $\pi^2$。这核对了 (144.1) 的归一化。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+紧辛群的两个端点均为反射相减型，且两个局部窗口计数在维数趋于无穷时独立。根据 (143.8)，固定 $s$ 的极限两端非空联合概率在 $s\downarrow0$ 时为
+$$
+\left(\frac{2\pi^2}{9}s^3+O(s^5)\right)^2=\frac{4\pi^4}{81}s^6+O(s^8).
+$$
+这是两个分别受到端点排斥的稀少事件的概率乘积。注意采用的是先维数、再窗口大小的迭代极限，不能自动变成任意 $s=s_n$ 同时缩小的误差断言。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+在奇数维，$\det(-I)=-1$，故 $Q\mapsto -Q$ 是 $O^-(2n+1)$ 到 $SO(2n+1)$ 的双射，并且是乘固定正交矩阵的平移，保持归一化 Haar 分量概率。因此 $-Q$ 为 Haar $SO(2n+1)$。它的固定谱点 $+1$ 对应原 $Q$ 的固定谱点 $-1$；若 $-Q$ 的一对谱为 $e^{\pm i\theta}$，则 $Q$ 的相应正角度是 $\pi-\theta$。这样原 $Q$ 的零端对应 $SO(2n+1)$ 的 $\pi$ 端，为 $H_+$；其 $\pi$ 端对应 $SO(2n+1)$ 的零端，为 $H_-$。奇数负分量只有一个固定实谱点，故交换两种端点类型，并不构成双端相减的紧辛群模型。
+
+</div>
+
+## 第一百四十五章
+
+[返回本章习题](145_classical_compact_group_characteristic_polynomial_moments.md#习题)
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+$n=1$，$C_Q(z)=z^2-2zX+1$，其中 $X=\cos\theta$。由第 144.2 题或直接积分，$\mathbb EX=0,\mathbb EX^2=1/4$。于是 $\mathbb EC_Q(z)=z^2+1$，在 $z=1$ 有 $C_Q(1)=2-2X$，二阶矩为 $4-8\mathbb EX+4\mathbb EX^2=5$。表 (145.3) 给 $1+z^2$；(145.5) 的相减型在 $n=1$ 给 $(2\cdot3\cdot5)/6=5$，均与独立计算吻合。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+偶维没有强制固定因子，$C_Q(1)=\widetilde C_Q(1)=\det(I-Q)$。按 (145.5)，均值为二，二阶矩为 $2(2n+1)=4n+2$。所以方差为 $4n+2-2^2=4n-2$。两者的大 $n$ 首阶都为 $4n$，尽管一阶矩没有随 $n$ 增长。这个结果是在本书的 Haar 概率标准下的精确矩，而非对实际每个矩阵的点值进行上界估计。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+因 $C_Q(z)=(z-1)\widetilde C_Q(z)$，在 $z=1$ 完整多项式恒为零，期望也是零。导数满足 $C_Q'(1)=\widetilde C_Q(1)$。由奇维的 (145.5)，其期望为 $2n+1$，方差为
+$$
+\frac{(n+1)(2n+1)(2n+3)}3-(2n+1)^2
+=\frac{n(2n-1)(2n+1)}3.
+$$
+这说明固定零点和随机导数有本质区别。固定零点来自确定的实特征值，而导数保留其他随机共轭对的全部乘积。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+负正交分量有 $C_Q(z)=(z^2-1)\widetilde C_Q(z)$，所以 $C_Q'(1)=2\widetilde C_Q(1)$。利用相减型的矩表 (145.5)，
+$$
+\mathbb E C_Q'(1)=2(n+1),\qquad
+\mathbb E[C_Q'(1)^2]=\frac{4(n+1)(n+2)(2n+3)}6.
+$$
+乘二后平方须乘四。$C_Q(1)$ 恒为零，均值、方差及所有正阶矩都为零，所求非零矩完全属于去掉固定因子后的导数，而不是原多项式在 $1$ 的值。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+两个模型均无固定实谱点，故用 (145.4) 的 $z=1,w=-1$。由于 $T_j(-1)=(-1)^j$，偶维归一化核求和是 $1+2\sum_{j=1}^n(-1)^j=(-1)^n$，前因子为 $4^n(-1)^nh_n=2(-1)^n$，结果为二。对于 $Sp(n)$，$U_j(1)=j+1,U_j(-1)=(-1)^j(j+1)$，相应前因子为 $(-1)^n$，所以
+$$
+\mathbb E[C_Q(1)C_Q(-1)]=(-1)^n\sum_{j=0}^n(-1)^j(j+1)^2=\frac{(n+1)(n+2)}2.
+$$
+最后一步可对项数作归纳：添加第 $n+1$ 个平方项时，前一项和与该项符号相反，恰得到带符号三角数。偶维混合矩恒为二、紧辛群则按 $n^2/2$ 增长，均由全局特征多项式的核关联给出，不能从固定两端短窗口的渐近独立直接推出（这些多项式使用全部谱点）。
+
+</div>

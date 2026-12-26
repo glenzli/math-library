@@ -52,6 +52,9 @@
 38. [第三十八章　非扩张映射为什么需要松弛迭代，怎样同时证明残差衰减与弱收敛](38_krasnoselskii_mann_fejer_residual_and_weak_convergence.md)
 39. [第三十九章　误差界怎样将弱收敛改成线性范数收敛，而平面旋转为何阻止普遍更快的残差幂次](39_nonexpansive_error_bounds_and_rotation_worst_case_residual.md)
 
+40. [第四十章　多个平均映射复合后还可以平均到什么程度：参数合成与共同不动点](40_averaged_operator_composition_parameters_and_common_fixed_points.md)
+41. [第四十一章　多个凸集的投影何时线性收敛：循环、同步与集合相交的几何正则性](41_cyclic_and_simultaneous_projection_linear_regularity_rates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -91,3 +94,5 @@
 第三十六章以两时刻距离和旧速度构造惯性牢固非扩张迭代的严格 Lyapunov 预算、有限维强收敛及近端图残差界；第三十七章在对称强凸二次问题中求精确两步谱半径最优惯性、临界重根的多项式因子，并区分一般收缩的保守条件。
 
 第三十八章由 Hilbert 平方恒等式完整证明 Krasnosel'skiĭ–Mann 松弛的 Fejér 下降、单调残差和可和尾界、弱–强闭性及弱收敛；第三十九章将局部残差误差界转化为线性集合距离与具体极限的范数收敛，并给平面旋转族的精确最佳最坏残差、固定序列与一致估计的极限差异。
+
+第四十章给平均映射的平方判据、复合与凸组合参数及共同固定点和轮残差界；第四十一章用线性正则性从投影 Fejér 下降得到循环与同步投影的几何距离及强迭代尾误差，展示相切凸集的正则性反例。

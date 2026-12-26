@@ -2081,3 +2081,97 @@ $$
 对固定非零旋转，$\sigma_\theta=|\cos(\theta/2)|<1$，所以 $r_n=2|\sin(\theta/2)|\sigma_\theta^n\|x_0\|$ 的几何衰减压过 $\sqrt n$ 的增长，乘积趋零（若 $\sigma=0$ 则一步后为零）。达到 (39.7) 的角度可取 $\theta_n=2\arcsin(1/\sqrt{n+1})$，它随 $n$ 趋零。对该逐步选取的映射族和单位初值，$\sqrt n r_n\to2e^{-1/2}>0$。故固定每个 $\theta$ 后取 $n$ 极限与先取所有 $\theta$ 上的最坏值不是同一个结论，一致的小 $o$ 不成立。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$Tx-Ty=c(x-y)$，残差差值为 $(1-c)(x-y)$，故 (40.2) 对任意非零差向量等价于
+
+$$
+ c^2\le1-\frac{1-\alpha}{\alpha}(1-c)^2.
+$$
+
+因为 $1-c>0$，整理为 $2(1-c)\ge(1-c)^2/\alpha$，即 $\alpha\ge(1-c)/2$。该值位于 $(0,1)$ 中且使不等式取等，故为最小参数。$c=0$ 时为 $1/2$，与投影到 $\{0\}$ 坚定非扩张一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+三个比值 $\alpha_i/(1-\alpha_i)$ 分别为 $1,1/2,2$，故 $\xi=7/2$，由 (40.4) 可取复合平均参数 $(7/2)/(9/2)=7/9$。等权平均参数为 $(1/2+1/3+2/3)/3=1/2$。两种参数分别表达顺序复合与并行平均的保证界。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+坚定非扩张给 $\alpha_1=\alpha_2=1/2$，所以 $\xi=1+1=2$，代入 (40.6) 得 $r_k=\|x_k-T_2T_1x_k\|\le\sqrt{2/(k+1)}d(x_0,F)$。此处 $r_k$ 是整轮初点和末点之差的范数，两个内部向量差可能相互抵消，所以不能把该数值直接当作每一项 $\|x_k-T_1x_k\|$ 或 $\|T_1x_k-T_2T_1x_k\|$ 的独立界。内部平方和的控制应使用 (40.7)。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+任意常值映射 $T$ 的两输出之差为零，(40.2) 在 $\alpha=1/2$ 时成为 $0\le\|x-y\|^2-\|x-y\|^2=0$，故两个映射坚定非扩张。各自固定集为 $\{0\},\{1\}$，交集为空。$T_2T_1$ 恒等于一的常值映射，其固定集是 $\{1\}$；等权平均 $S=(T_1+T_2)/2$ 恒等于 $1/2$ 的常值映射，固定集是 $\{1/2\}$。定理40.4 要求共同固定集非空，此例不满足假设，故不是反例。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+设 $T=(1-\alpha)I+\alpha N$，$N$ 非扩张，则
+
+$$
+ S_\lambda=(1-\lambda)I+\lambda[(1-\alpha)I+\alpha N]
+           =(1-\lambda\alpha)I+\lambda\alpha N .
+$$
+
+因 $0<\lambda\alpha<1$，这正是平均参数 $\lambda\alpha$ 的表示。$S_\lambda x=x$ 当且仅当 $\lambda(Tx-x)=0$，因 $\lambda>0$ 等价于 $Tx=x$。这里仅要求乘积 $\lambda\alpha$ 在 $(0,1)$，故允许 $1<\lambda<1/\alpha$。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+交集是第一象限。设 $u_-=\max(-u,0)$、$v_-=\max(-v,0)$，则 $d(x,C_1)=u_-$、$d(x,C_2)=v_-$，而 $d(x,C)=\sqrt{u_-^2+v_-^2}$。由 $\sqrt{u_-^2+v_-^2}\le\sqrt2\max(u_-,v_-)$ 得全局正则性。取 $u=v=-a$、$a>0$，两距离均为 $a$，交集距离 $\sqrt2a$，故等号成立且为非可行点。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$\kappa^2m=4\cdot4=16$，由 (41.7) 平方距离收缩因子为 $15/16$，距离收缩因子 $\rho_{\rm cyc}=\sqrt{15}/4$。同步等权时 $\omega_{\min}=1/4$，由 (41.9) 平方距离因子也是 $1-(1/4)/4=15/16$，所以两个理论上界相同，但实际收敛率未必相同。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+最小权重 $\omega_{\min}=1/8$，代入 (41.9) 得平方距离收缩因子 $1-(1/8)/4=31/32$。等权重的因子为 $15/16=30/32$，故此不等权分配的统一上界更弱（更接近一）。这只是由最小权重推出的保守界；特定集合中的实际迭代误差仍可能较小。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由 (41.11) 取 $\rho=1/2$，得
+
+$$
+ \|x_k-x_\infty\|\le
+ \frac{2(1/2)^k}{1-1/2}d(x_0,C)
+      =4(1/2)^k d(x_0,C).
+$$
+
+当 $d(x_0,C)=1,k=10$，上界为 $4/1024=1/256$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+两单独圆盘距离都为 $\sqrt{1+t^2}-1$，所以距离和是 $2(\sqrt{1+t^2}-1)$，而交集距离为 $|t|$。对应比值
+
+$$
+ \frac{|t|}{2(\sqrt{1+t^2}-1)}
+ =\frac{\sqrt{1+t^2}+1}{2|t|}
+ \longrightarrow+\infty
+$$
+
+当 $t\to0,t\ne0$，因此用距离和替代最大距离也不能让该比值有统一有限上界。这两种距离违反量只相差最多常数二，无法消除切触点附近的退化。
+
+</div>

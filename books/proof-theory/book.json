@@ -679,6 +679,116 @@
       "title": "第一百三十三章　局部反射、统一反射与一致性的不同强度"
     },
     {
+      "id": "definitional-extensions-and-elimination-of-new-symbols",
+      "file": "134_definitional_extensions_and_elimination_of_new_symbols.md",
+      "title": "第一百三十四章　定义扩张为何增加表达方式而不增加旧语言定理"
+    },
+    {
+      "id": "skolemization-equisatisfiability-and-conservative-witness-extensions",
+      "file": "135_skolemization_equisatisfiability_and_conservative_witness_extensions.md",
+      "title": "第一百三十五章　Skolem 见证扩张与前束存在量词的消去"
+    },
+    {
+      "id": "definable-quotient-interpretations-and-relative-consistency",
+      "file": "136_definable_quotient_interpretations_and_relative_consistency.md",
+      "title": "第一百三十六章　可定义商结构的解释与公式翻译"
+    },
+    {
+      "id": "integer-group-completion-as-an-arithmetic-interpretation",
+      "file": "137_integer_group_completion_as_an_arithmetic_interpretation.md",
+      "title": "第一百三十七章　从有序自然数半环解释整数环"
+    },
+    {
+      "id": "composition-of-quotient-interpretations-and-biinterpretability",
+      "file": "138_composition_of_quotient_interpretations_and_biinterpretability.md",
+      "title": "第一百三十八章　商解释的复合、可定义同构与双向解释"
+    },
+    {
+      "id": "positive-cone-and-integer-ring-biinterpretation",
+      "file": "139_positive_cone_and_integer_ring_biinterpretation.md",
+      "title": "第一百三十九章　非负半环与离散有序整环的双向解释"
+    },
+    {
+      "id": "quantifier-elimination-for-dense-linear-orders",
+      "file": "140_quantifier_elimination_for_dense_linear_orders.md",
+      "title": "第一百四十章　稠密无端点线性序中的精确量词消去"
+    },
+    {
+      "id": "quantifier-elimination-in-divisible-ordered-abelian-groups",
+      "file": "141_quantifier_elimination_in_divisible_ordered_abelian_groups.md",
+      "title": "第一百四十一章　非平凡可除有序交换群的线性量词消去"
+    },
+    {
+      "id": "presburger-congruences-and-effective-quantifier-elimination",
+      "file": "142_presburger_congruences_and_effective_quantifier_elimination.md",
+      "title": "第一百四十二章　Presburger 算术：同余条件与整数线性量词消去"
+    },
+    {
+      "id": "presburger-unary-periodicity-and-nondefinability-of-multiplication",
+      "file": "143_presburger_unary_periodicity_and_nondefinability_of_multiplication.md",
+      "title": "第一百四十三章　Presburger 算术的一元可定义集合与最终周期性"
+    },
+    {
+      "id": "dickson-lemma-and-nonnegative-linear-diophantine-systems",
+      "file": "144_dickson_lemma_and_nonnegative_linear_diophantine_systems.md",
+      "title": "第一百四十四章　Dickson 引理与非负整数线性方程组"
+    },
+    {
+      "id": "presburger-semilinear-sets-and-effective-finite-descriptions",
+      "file": "145_presburger_semilinear_sets_and_effective_finite_descriptions.md",
+      "title": "第一百四十五章　多维 Presburger 可定义集合与半线性表示"
+    },
+    {
+      "id": "presburger-functions-and-eventual-affinity-on-residue-classes",
+      "file": "146_presburger_functions_and_eventual_affinity_on_residue_classes.md",
+      "title": "第一百四十六章　Presburger 可定义函数与剩余类上的最终仿射性"
+    },
+    {
+      "id": "presburger-definable-choice-and-multivariable-linear-growth",
+      "file": "147_presburger_definable_choice_and_multivariable_linear_growth.md",
+      "title": "第一百四十七章　Presburger 可定义选择与多变量线性增长界"
+    },
+    {
+      "id": "digit-automata-and-bounded-carry-for-linear-equations",
+      "file": "148_digit_automata_and_bounded_carry_for_linear_equations.md",
+      "title": "第一百四十八章　数字自动机与整数线性等式的有界进位"
+    },
+    {
+      "id": "synchronous-automata-projection-and-presburger-decision",
+      "file": "149_synchronous_automata_projection_and_presburger_decision.md",
+      "title": "第一百四十九章　同步自动机的补零投影与 Presburger 判定"
+    },
+    {
+      "id": "algebraically-closed-fields-and-parametric-polynomial-elimination",
+      "file": "150_algebraically_closed_fields_and_parametric_polynomial_elimination.md",
+      "title": "第一百五十章　代数闭域中的参数多项式消元"
+    },
+    {
+      "id": "quantifier-elimination-and-definable-closure-in-algebraically-closed-fields",
+      "file": "151_quantifier_elimination_and_definable_closure_in_algebraically_closed_fields.md",
+      "title": "第一百五十一章　代数闭域的量词消去、强极小性与可定义闭包"
+    },
+    {
+      "id": "algebraically-closed-field-types-and-prime-ideals",
+      "file": "152_algebraically_closed_field_types_and_prime_ideals.md",
+      "title": "第一百五十二章　代数闭域中的完全型与多项式素理想"
+    },
+    {
+      "id": "hilbert-basis-via-dickson-and-omega-stability-of-acf",
+      "file": "153_hilbert_basis_via_dickson_and_omega_stability_of_acf.md",
+      "title": "第一百五十三章　从 Dickson 引理到 Hilbert 基础定理与可数型"
+    },
+    {
+      "id": "transcendence-bases-and-categoricity-of-algebraically-closed-fields",
+      "file": "154_transcendence_bases_and_categoricity_of_algebraically_closed_fields.md",
+      "title": "第一百五十四章　超越基、代数扩张嵌入与代数闭域的范畴性"
+    },
+    {
+      "id": "saturation-and-transcendence-degree-in-algebraically-closed-fields",
+      "file": "155_saturation_and_transcendence_degree_in_algebraically_closed_fields.md",
+      "title": "第一百五十五章　代数闭域的饱和性与超越次数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

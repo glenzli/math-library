@@ -163,6 +163,36 @@
 124. [Haar 酉矩阵的特征角：Weyl 体积与 Fourier 迹方差](124_haar_unitary_eigenangle_weyl_fourier_covariance.md)
 125. [酉矩阵幂迹的高斯极限：Schur 正交性与稳定联合矩](125_cue_schur_stable_trace_moments_linear_statistics_clt.md)
 
+126. [Haar 酉阵的特征多项式：秩一递推与独立对数因子](126_haar_characteristic_polynomial_independent_rank_one_factors.md)
+127. [CUE 特征多项式的 Mellin 矩：Gamma 乘积与精确幂阶增长](127_cue_characteristic_polynomial_mellin_moments_growth.md)
+
+128. [单位圆内的对数特征多项式：随机解析函数与高斯场](128_haar_log_characteristic_analytic_gaussian_field.md)
+129. [靠近单位圆的多点对数场：稳定矩截断与角度碰撞尺度](129_cue_log_characteristic_mesoscopic_joint_clt.md)
+
+130. [Toeplitz 行列式与 CUE：从 Schur 基得到有限维指数矩界](130_cue_toeplitz_determinants_finite_szego_bound.md)
+131. [强 Szegő 极限：从有限三角多项式延伸到平方可和的半阶边界](131_strong_szego_limit_h_half_fisher_hartwig_boundary.md)
+
+132. [实谱系综的特征多项式积：扩充 Vandermonde 行列式](132_orthogonal_polynomial_ensemble_characteristic_products.md)
+133. [改变谱权与固定谱点：Christoffel 变换及投影核降秩](133_christoffel_weight_transform_palm_kernel.md)
+
+134. [行列式点系综的乘法倾斜：空区间条件下的投影核](134_determinantal_ensemble_multiplicative_tilt_void_condition.md)
+135. [限制窗口内完整位置分布：Janossy 密度与条件计数的谱混合](135_janossy_densities_and_conditional_spectral_mixtures.md)
+
+136. [圆谱的微观正弦核极限：从有限投影到空区间行列式](136_cue_microscopic_sine_kernel_gap_limits.md)
+137. [从空区间到相邻间距：平稳谱的导数公式与二次排斥](137_stationary_gap_derivatives_spacing_repulsion.md)
+
+138. [CUE 的极小谱间距：稀少近点对的 Gram 估计](138_cue_rare_close_pair_gram_estimates.md)
+139. [最小 CUE 间距的 Poisson 极限与稀有标记计数](139_cue_smallest_gaps_poisson_marked_limit.md)
+
+140. [Haar 酉阵整数幂的谱：独立 CUE 小块的精确分解](140_haar_unitary_power_spectrum_independent_blocks.md)
+141. [酉阵幂谱的局部极限：正弦谱叠加到 Poisson 计数](141_cue_power_spectra_local_poisson_crossover.md)
+
+142. [Haar 特殊正交矩阵的特征角：实旋转平面与三角投影核](142_haar_special_orthogonal_angles_weyl_trigonometric_kernels.md)
+143. [Haar 特殊正交谱的微观端点：反射正弦核与两端独立极限](143_haar_so_microscopic_reflected_sine_edges.md)
+
+144. [紧辛群与负行列式正交分量：相同的随机正角谱](144_haar_symplectic_negative_orthogonal_angle_laws.md)
+145. [经典紧群的特征多项式：Chebyshev 平均与特殊实点的精确矩](145_classical_compact_group_characteristic_polynomial_moments.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -286,3 +316,23 @@
 第一百二十二章以实际一阶矩浓缩控制对数尾部，证明双标量驻点形式的可分离谱对数行列式极限与一阶导数。第一百二十三章计算小正则参数的有效秩斜率、双侧正总体的对数矩精确常数以及临界平方根修正，并区分整体谱积分与有限矩阵伪行列式极限。
 
 第一百二十四章从 Haar 双不变度量证明 CUE 特征角的 Weyl 密度、圆形 Fourier 投影核与幂迹精确协方差。第一百二十五章由 Schur 正交和 Cauchy 双变量恒等式证明稳定幂迹联合矩、固定阶独立复高斯极限和圆周 H^{1/2} 线性统计 CLT。
+
+第一百二十六章由 Haar 第一列的秩一酉递推得到单点特征多项式独立复球面因子及中心化对数 CLT 和精确方差。第一百二十七章以角度 Fourier、Beta 积分与解析延拓求精确 Mellin Gamma 乘积、负矩阈值，推导固定矩的幂阶常数、经典累积量及对数尾部上界。
+
+第一百二十八章以幂迹级数和稳定联合极限证明 Haar 对数特征多项式在圆盘内的随机解析场局部一致分布收敛、协方差及径向方差尺度。第一百二十九章通过增长频率截断和稳定精确矩，建立径向、角度移动观测点的联合对数高斯极限及碰撞尺度相关系数。
+
+第一百三十章证明 Heine–Szegő Toeplitz 行列式恒等式及 Schur 降维特化，从稳定矩建立三角多项式有限维指数矩上界、单调性与极限。第一百三十一章以统一可积性和圆谱 CLT 严格建立实 H^{1/2} 强 Szegő 极限，附统一尾界、特征多项式正则符号和边界 Fisher–Hartwig 型例。
+
+第一百三十二章以扩充 Vandermonde 行列式证明固定权正交多项式系综的多点特征多项式乘积、重合点导数公式、两点协方差精确核。第一百三十三章由点值约束和等距乘法推导平方 Christoffel 权的投影核 Schur 补，给出固定谱点约化条件分布、归一化比和强度降秩。
+
+第一百三十四章从有限 Gram 行列式得到投影行列式系综的非负乘法权、空区间条件核、补集强度补偿与计数指数倾斜。第一百三十五章证明窗口恰有固定点数的位置 Janossy 行列式及包含零一特征值的独立谱子集混合，明确条件计数后的各投影权重。
+
+第一百三十六章通过圆谱 Fourier 核的局部一致极限与各阶 Gram 支配，建立正弦核空隙 Fredholm 级数、计数生成函数及局部方差。第一百三十七章以平稳谱长度加权和两个边界导数级数严格证明单位平均间距的极限密度、均值和二次小间距排斥。
+
+第一百三十八章以有限圆谱近点对精确均值、周期 Fourier 导数衰减、归一化 Gram 差商、生成树共享端点界建立极小间距所需的所有统一估计。第一百三十九章严格求全部及混合阶乘矩，证明极小间距 Poisson 极限、最小及第二小间距统计、尺寸位置标记窗口的独立计数。
+
+第一百四十章由 Toeplitz 模剩余类分块证明 Haar 酉阵整数幂谱的独立 Rains 分解、线性统计方差及增长基础频率的联合幂迹 CLT。第一百四十一章证明固定幂次数的稀释正弦谱叠加、增长幂次的局部独立 Poisson 计数及典型相邻间距的指数极限。
+
+第一百四十二章由实旋转平面伴随混合 Jacobian 推导 Haar SO 偶奇维的正角谱 Weyl 密度及余弦/半整数正弦核。第一百四十三章证明内部普通正弦核和端点反射正弦核、短端窗口线性/立方概率阶、端点计数及双端渐近独立。
+
+第一百四十四章从四元数辛群与负正交分量的伴随 Jacobian 证明相同随机正角谱、整数正弦核与双端相减反射。第一百四十五章将各紧群的随机共轭谱变为 Chebyshev 正交系综，证明四类平均特征多项式、特殊实点与固定零导数的精确一二阶及混合矩。

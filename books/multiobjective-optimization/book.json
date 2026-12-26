@@ -179,6 +179,16 @@
       "title": "第三十三章　为什么在整数次模基上，只检查单位交换就能判定分离凸目标的全局最优"
     },
     {
+      "id": "submodular-base-minkowski-sums-and-exposed-edge-directions",
+      "file": "34_submodular_base_minkowski_sums_and_exposed_edge_directions.md",
+      "title": "第三十四章　次模基多面体的和、最优面与边方向：从集合函数恢复凸几何"
+    },
+    {
+      "id": "graph-cut-zonotope-acyclic-orientation-and-face-dimension",
+      "file": "35_graph_cut_zonotope_acyclic_orientation_and_face_dimension.md",
+      "title": "第三十五章　图割基多面体为何是线段和：无环定向与最优面的精确维数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

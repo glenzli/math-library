@@ -2091,3 +2091,78 @@ $$
 由于 $z_j$ 的第一坐标为零，$y_j$ 第一坐标必须是 $1/j$。从 $y_j\in C$，其第二坐标至少 $1/(1/j)=j$，所以 $\|y_j\|\ge j$，与选择哪个可行分配无关。对应 $z_j$ 的第二坐标则必须至多 $-j$ 才能抵消成观测第二坐标零。观测点列本身有界且趋向 $(0,0)$，但所有可行分配无界，直接体现竖直逃逸及值函数的不闭性。
 
 </div>
+
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+沿方向 $d$ 的割线斜率恒为 $ad$，故 $f^\infty(d)=ad$。正尺度透视为 $ax+bt$，零尺度为 $ax$，所以 $P_f(x,t)=ax+bt$ 当 $t\ge0$，否则 $+\infty$。共轭 $f^*(p)=\sup_z[(p-a)z-b]$ 在 $p=a$ 时为 $-b$，其他处无穷。因此 $C_f=\{(a,r):r\le b\}$。其支撑函数在 $t\ge0$ 时为 $ax+bt$（$t=0$ 时任意允许 $r$ 均可），负尺度时为无穷，和闭透视相同。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$f^\infty(d)=|d|$，因为常数在分子的两个 $f$ 值中相消，范数差的割线斜率趋于 $|d|$。因此 $P_f(x,t)=|x|+2t$ 当 $t>0$，$P_f(x,0)=|x|$，$t<0$ 时为 $+\infty$。也可统一写成在 $t\ge0$ 时 $|x|+2t$。常数二乘尺度后趋零，由此和后退函数的定义完全一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+当 $t>0$，$x/t\in[1,\infty)$ 等价于 $x\ge t$，在那里透视值为零、其他处无穷。零尺度处 $\operatorname{rec}[1,\infty)=[0,\infty)$，故 $P_f(x,0)=0$ 当且仅当 $x\ge0$。负尺度无穷。合并得 $P_f$ 为闭凸锥 $\{(x,t):x\ge t\ge0\}$ 的指示函数。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$f$ 的后退函数在 $d=0$ 时为零，在 $d\ne0$ 时为无穷，因为二次割线斜率含 $s d^2/2$。因此 $P_f(0,0)=0$、$P_f(1,0)=+\infty$。取 $x=t$ 且 $t\downarrow0$，则 $P_f(t,t)=t f(1)=0$ 恒成立，且趋于 $(0,0)$，直接展现正确闭边界值。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+配平方得 $f^*(p)=\|p\|^2/2$，故 $C_f=\{(p,r):r\le-\|p\|^2/2\}$。当 $t>0$，固定 $p$ 时取最高 $r$，于是
+
+$$
+ \sup_{p}\left(p\cdot x-\frac{t}{2}\|p\|^2\right)
+   =\frac{\|x\|^2}{2t},
+$$
+
+极大点 $p=x/t$，可配平方为 $\|x\|^2/(2t)-t\|p-x/t\|^2/2$。这与 (37.7) 相同。
+
+</div>
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+由习题37.1，$f^*(a)=-b$、其他处无穷，且 $\partial f(z)=\{a\}$。所以 $t>0$ 时 (38.4) 给唯一 $(a,b)$。零尺度处 $f^\infty(x)=ax$，因此 $p=a$ 自动达到支持值，由 (38.6) 得 $\partial P_f(x,0)=\{(a,r):r\le b\}$。差异是正尺度要求尺度系数在对偶约束下达到最大，零尺度不再要求这一最大化；向下全部可行，因为负尺度禁止。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+使用 (38.10)。对 $(5,-1)$，$\gamma=2$ 给第一坐标 $5-2=3$，第二坐标 $\max(-1,0)=0$，故输出 $(3,0)$。对 $(1,3)$，第一坐标因 $|1|\le2$ 缩为零，第二坐标 $3$ 保留，输出 $(0,3)$。这是范数阈值操作与非负尺度投影独立作用的结果。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+缩放输入仍为 $(a,b)=(2,-3)$。$b+a^2/2=-3+2=-1\le0$，故 $(a,b)\in C_f$，投影即输入本身。由 (38.9)，近端点为 $(0,0)$。这也符合平方透视在零尺度仅允许原点的事实。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+此时 $(a,b)=(2,1/2)$，$b+a^2/2=5/2>0$。方程为 $\lambda-1/2-2/(1+\lambda)^2=0$，代入 $\lambda=1$ 得零，严格单调性给唯一正根。于是 $p=2/(1+1)=1$、$r=1/2-1=-1/2$，近端点由 (38.14) 为 $(1,1)$。
+
+在 $t>0$ 时平方透视为 $x^2/(2t)$，两个偏导为 $x/t,-x^2/(2t^2)$。在 $(1,1)$ 得 $(1,-1/2)$，加上距离平方项在 $\gamma=1$ 下的梯度 $(1-2,1-1/2)=(-1,1/2)$，总梯度为零。全局凸性和强凸距离项保证唯一最优，与投影结果相符。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+由上一章 $P_f=\iota_K$，其中
+$K=\overline{\{(tz,t):t>0,z\in D\}}$ 是相应的闭凸锥。对任何 $\gamma>0$，近端目标的有限值仅在 $K$ 上，且等于 $\|v-y\|^2/(2\gamma)$；最小化时正系数不影响极小者。因此 $\operatorname{prox}_{\gamma P_f}(y)=\Pi_K(y)$。从 (38.8) 看，$C_f=\{c:\sigma_K(c)\le0\}=K^\circ$（这里 $K^\circ$ 指极锥 $\{c:c\cdot v\le0\ \forall v\in K\}$）。确实 $\iota_K^*=\sigma_K$，而 $P_f^*=\iota_{C_f}$，且对锥的支持函数非零方向只有零或无穷，所以二者识别为同一极锥指示函数。于是 $\gamma\Pi_{C_f}(y/\gamma)=\Pi_{C_f}(y)$（闭凸锥的投影由缩放不变性为正齐次），得到 $\Pi_K(y)=y-\Pi_{C_f}(y)$，亦显示与 $\gamma$ 无关。
+
+</div>

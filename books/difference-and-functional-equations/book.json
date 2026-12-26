@@ -209,6 +209,16 @@
       "title": "第三十九章　Beta 积分中的互补参数为何产生正弦，Gamma 反射又如何给出三角函数无穷乘积"
     },
     {
+      "id": "polygamma-hurwitz-sums-laplace-integrals-and-multiplication",
+      "file": "40_polygamma_hurwitz_sums_laplace_integrals_and_multiplication.md",
+      "title": "第四十章　Gamma 对数的高阶导数为何交替变号：Hurwitz 级数、Laplace 积分与分组恒等式"
+    },
+    {
+      "id": "gamma-ratio-beta-laplace-and-log-complete-monotonicity",
+      "file": "41_gamma_ratio_beta_laplace_and_log_complete_monotonicity.md",
+      "title": "第四十一章　Gamma 比值的强单调性：Beta 积分与归一化后的 Laplace 核"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -70,6 +70,9 @@
 54. [第五十四章　非中心对称凸体应从哪里取极：Santaló 点的存在、唯一和极体重心判据](54_santalo_center_existence_uniqueness_and_polar_centroid.md)
 55. [第五十五章　凸多边形的极体怎样由边法向组成：三角形与梯形的最优极化中心](55_polygon_polar_area_triangle_and_trapezoid_centers.md)
 
+56. [第五十六章　最大体积内接椭球如何由有限接触点决定：John 条件与凸体归一化](56_john_ellipsoid_contact_moments_and_affine_sandwich.md)
+57. [第五十七章　最小体积外接椭球及其接触矩：Löwner 条件与对称极体对偶](57_loewner_ellipsoid_contact_moments_and_symmetric_polarity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -107,3 +110,5 @@
 第五十二章由最大行列式归一化、象限相对极性和两个面积比较凸包，完整证明中心对称平面 Mahler 下界八及平行四边形等号；第五十三章利用局部面积余量、公共圆盘的 Hausdorff 估计与跨象限缺额，给出小缺额下接近平行四边形的显式平方根稳定性。
 
 第五十四章证明一般凸体极面积的严格凸性、边界发散和 Santaló 点唯一存在及极重心、误差下界与仿射相容性；第五十五章以多边形边法向求极体顶点，显式计算三角形及等腰梯形的最优中心与面积乘积。
+
+第五十六章由闭矩锥分离与迹–行列式估计建立 John 最大内接椭球的存在唯一性、有限接触矩证书与仿射包围界；第五十七章独立证明 Löwner 最小外接椭球的相应条件、内球包围界及中心对称凸体的椭球极对偶。

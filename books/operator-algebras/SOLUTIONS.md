@@ -5616,3 +5616,833 @@ $$
 **119.5 解。** 因为 $P_sP_s^*$ 的唯一非零对角块为 $I+T_sT_s^*$，其范数为 $1+\|T_s\|^2$，故 $1+\|T_s\|^2\le(1+sD)^2$，移项除以 $s^2$ 得界。取 $s\to\infty$ 的有界子网使 $T_s/s$ 超弱趋于 $T$，范数下半连续给最终范数不超过 $D$。每个 $T_s/s$ 的交换子均精确等于 $d(a)$，而固定 $\pi(a)$ 的左右乘超弱连续，故极限的交换子仍为 $d(a)$。若 $D>0$ 且 $s$ 有限，右端 $\sqrt{D^2+2D/s}>D$，该不等式只保证趋近上界，不能直接证明任一有限 $s$ 已达到不超过 $D$ 的范数；紧性步骤正好补上此处。
 
 </div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+**120.1 解。** 普通未归一化迹给 $\|A\|_1=6$、$\|A\|_2=\sqrt{4^2+2^2}=\sqrt{20}$、$\|A\|_\infty=4$，且 $6\ge\sqrt{20}\ge4$。由于 $n=4$，归一迹范数为 $\|A\|_{1,\tau}=6/4=3/2$、$\|A\|_{2,\tau}=\sqrt{20}/2=\sqrt5$、$\|A\|_{\infty,\tau}=4$，即 $3/2\le\sqrt5\le4$。不同方向来自迹是否归一化。
+
+</div>
+
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+**120.2 解。** $A$ 的奇异值为 $3,1$，故 $\|A\|_3=(27+1)^{1/3}=28^{1/3}$。将 $A$ 写为 $\operatorname{diag}(3,1)V^*$，其中 $V^*=\begin{pmatrix}0&1\\1&0\end{pmatrix}$。按定理 120.3 取
+$$
+B=28^{-2/3}\begin{pmatrix}0&9\\1&0\end{pmatrix}.
+$$
+其 $3/2$ 次幂奇异值之和为 $(9^{3/2}+1)/28=(27+1)/28=1$，所以 $\|B\|_{3/2}=1$；迹配对为 $28^{-2/3}(9\cdot3+1)=28^{1/3}$。
+
+</div>
+
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+**120.3 解。** von Neumann 迹不等式给最大值不超过 $4\cdot3+2\cdot2+1\cdot0=16$。取 $A=\operatorname{diag}(4,2,1)$、$B=\operatorname{diag}(3,2,0)$，直接达到十六。若 $B$ 改为 $\operatorname{diag}(0,2,3)$，奇异值（非增排列）仍为 $(3,2,0)$，但迹配对为 $4\cdot0+2\cdot2+1\cdot3=7<16$。同一奇异值列不能决定具体迹值。
+
+</div>
+
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+**120.4 解。** 正交投影的奇异值为 $r$ 个一和 $n-r$ 个零，所以 $\|P\|_p=r^{1/p}$ 对有限 $p$，$\|P\|_\infty=1$。由理想性质，$\|AP\|_p\le \|A\|_p\|P\|_\infty=\|A\|_p$。取非零 $A=P$，则 $AP=P$，等号成立。
+
+</div>
+
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+**120.5 解。** 因 $\operatorname{Tr}(B^*A)=\sum_{ij}\bar B_{ij} A_{ij}$，故 $B_{12}=2$、$B_{21}=i$，其余为零，即 $B=\begin{pmatrix}0&2\\i&0\end{pmatrix}$。其奇异值为 $2,1$。当输入空间范数为迹范数 $p=1$，对偶范数为 $\|B\|_\infty=2$；$p=2$ 时为 $\|B\|_2=\sqrt5$；$p=\infty$ 时为 $\|B\|_1=3$。注意系数 $-i$ 必须取共轭得到 $B_{21}=i$。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+**121.1 解。** 奇异值为 $(5,3,2,0)$。由命题 121.1，各个外幂范数依次为 $5,15,30,0$。任意秩二矩阵至多有两个非零奇异值，所以第三外幂及所有存在的更高外幂都为零，第二外幂非零；若矩阵维数恰为二，则第三外幂空间本身为零。
+
+</div>
+
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+**121.2 解。** $s(A)=s(B)=(2,1)$、$s(AB)=(2,2)$。$k=1$ 时 $2\le2\cdot2=4$；$k=2$ 时 $2\cdot2=4=(2\cdot2)(1\cdot1)$，全体乘积等号。几何上两组后一个奇异向量方向不同，故不能逐项界每个奇异值。$r=2$ 时左边为 $2^2+2^2=8$，右边为 $(2\cdot2)^2+(1\cdot1)^2=17$，幂次和不等式为严格。
+
+</div>
+
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+**121.3 解。** 两个矩阵均为 $\operatorname{diag}(3,1)$ 时，$\|A\|_4=\|B\|_4=(3^4+1^4)^{1/4}=82^{1/4}$，故右边为 $\sqrt{82}$。$AB=\operatorname{diag}(9,1)$ 的 Hilbert–Schmidt 范数为 $\sqrt{81+1}=\sqrt{82}$，确实取等。改 $B$ 为 $\operatorname{diag}(1,3)$ 后，右边不变，但 $AB=3I$，左边为 $\sqrt{18}<\sqrt{82}$。
+
+</div>
+
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+**121.4 解。** 直接计算
+$$
+A^*BA=\begin{pmatrix}2&4\\4&9\end{pmatrix}
+$$
+为正矩阵，因此迹范数等于迹 $2+9=11$，无需计算其奇异值。$B$ 算子范数为二，$\|A\|_2^2=1^2+2^2+0^2+1^2=6$，所以右边为十二，界严格成立。
+
+</div>
+
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+**121.5 解。** 指数倒数之和为 $1/2+1/4+1/4=1$。由推论 121.6，普通迹的绝对值不超过 $\|A\|_2\|B\|_4\|C\|_4$。两端除以 $n$，并用 $n^{-1/2}n^{-1/4}n^{-1/4}=n^{-1}$，即得归一迹公式。取 $A=B=C=I_n$，归一迹为一，各归一范数也都是一，取等。若左端改为普通迹，其值变成 $n$，右端仍是一；$n>1$ 就违背常数一。
+
+</div>
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+**122.1 解。** 非零投影的所有正幂均为自身，故对有限 $p$ 有 $\|e\|_p=t^{1/p}$，无穷指数为一。共轭指数有限时取 $b=t^{-1/q}e$，则 $\|b\|_q=1$ 且 $\tau(b^*e)=t^{1-1/q}=t^{1/p}$。若 $q=\infty$（即 $p=1$），取 $b=e$，配对值为 $t$，范数一。对于 $p=\infty$，$q=1$ 的上述公式取 $b=e/t$，配对值一。
+
+</div>
+
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+**122.2 解。** 写 $a=u|a|$ 极分解。由迹性质 $\tau(ab)=\tau(bu|a|)$，引理 122.1 给 $|\tau(ab)|\le\|bu\|\tau(|a|)\le\|b\|_\infty\|a\|_1$。取 $b=u^*$ 为收缩，$u^*u$ 为 $|a|$ 的支撑投影，于是 $\tau(au^*)=\tau(u^*u|a|)=\tau(|a|)$，达到上界。
+
+</div>
+
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+**122.3 解。** 本质上确界为一（每个靠近一的非空区间有正测度）。对 $0<\delta<1$，令 $b_\delta=\delta^{-1}1_{(1-\delta,1]}$，积分绝对值为一，配对
+$$
+\tau(b_\delta^*a)=\delta^{-1}\int_{1-\delta}^1t\,dt=1-\delta/2\to1.
+$$
+若存在 $\|b\|_1\le1$ 真正取到一，则 $1=|\int t\bar b(t)\,dt|\le\int t|b(t)|\,dt\le\int |b(t)|\,dt\le1$。这迫使 $\int(1-t)|b(t)|\,dt=0$，因 $1-t$ 在几乎处处严格正，故 $b=0$ 几乎处处，矛盾。没有取到上确界的元素。
+
+</div>
+
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+**122.4 解。** 非平凡投影 $e$ 在 $1-e$ 上谱值为零，$\log0$ 不是有限实数，不能得到有界的 $\log|a|$。正则化后 $e+\varepsilon1=(1+\varepsilon)e+\varepsilon(1-e)$，故
+$$
+(e+\varepsilon1)^z=(1+\varepsilon)^ze+\varepsilon^z(1-e).
+$$
+当 $z=it$，两个标量模均为一，因 $e$ 与 $1-e$ 为互补正交投影，乘其伴随得到单位，故是幺正算子。
+
+</div>
+
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+**122.5 解。** 记原迹范数为 $\|a\|_{p,0}$，则有限 $p$ 有 $\|a\|_{p,\tau}=c^{-1/p}\|a\|_{p,0}$，无穷范数不变。归一不等式给 $c^{-1}|\operatorname{Tr}_0(ab)|\le c^{-1/p-1/q}\|a\|_{p,0}\|b\|_{q,0}=c^{-1}\|a\|_{p,0}\|b\|_{q,0}$，约去 $c^{-1}$ 即证。指数单调方向不能直接照搬；取 $a=1$，$\|1\|_{p,0}=c^{1/p}$。若 $c>1$，此随有限 $p$ 增加而减小；$c<1$ 时方向相反。概率总质量一的假设正是归一比较的关键。
+
+</div>
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+**123.1 解。** 四个指数均为四，倒数之和为一，(123.2) 直接给第一式。对第二式，任取 $x\in M$ 且 $\|x\|_2\le1$，用三因子指数 $2,4,4$ 得 $|\tau(x^*ab)|\le\|x\|_2\|a\|_4\|b\|_4$。对 $x$ 取上确界，由 $L^2$ 范数的迹对偶表达式得到 $\|ab\|_2\le\|a\|_4\|b\|_4$。这里需要将标量迹估计通过对偶转成范数，不能直接把迹绝对值当作 $L^2$ 范数。
+
+</div>
+
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+**123.2 解。** $\theta=1/p_1=1/2$，所以 $p'_2=(1-\theta)3=3/2$、$p'_3=(1-\theta)6=3$。倒数 $2/3+1/3=1$。新的正元为 $H_2=h_2^{1/(1-\theta)}=h_2^2$、$H_3=h_3^2$，因此 $\tau(H_2^{3/2})=\tau(h_2^3)=1$、$\tau(H_3^3)=\tau(h_3^6)=1$，与归纳假设的归一化条件相容。
+
+</div>
+
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+**123.3 解。** 拆分
+$$
+x_ny_n-x_n'y_n'=(x_n-x_n')y_n+x_n'(y_n-y_n').
+$$
+由 (123.3)，其 $L^r$ 范数不超过 $\|x_n-x_n'\|_p\|y_n\|_q+\|x_n'\|_p\|y_n-y_n'\|_q$。两列差范数趋零，另外两个因子范数有界，因此整个上界趋零。这证明完成空间中的乘法与具体的 Cauchy 代表列无关。
+
+</div>
+
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+**123.4 解。** $\|f\|_2^2=\int_0^1t^{-1/2}\,dt=2$，所以 $\|f\|_2=\sqrt2$。平方 $f^2=t^{-1/2}$ 的 $L^1$ 范数也是二，因此 $\|f^2\|_1=\|f\|_2^2$，正好取等。若 $f^2$ 属于 $L^2$，则其平方积分应有限；但 $\int_0^1|f^2|^2\,dt=\int_0^1t^{-1}\,dt=\infty$，矛盾。可积指数的下降不是假设中的技术限制。
+
+</div>
+
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+**123.5 解。** 对 $x$ 在 $M$ 中时，取乘积 Hölder 指数 $\infty,p,p$ 得 $\|ax\|_p\le\|a\|_\infty\|x\|_p$；连续延拓后对全完成空间仍成立。若 $a$ 为幺正，$\|a\|_\infty=\|a^*\|_\infty=1$，故 $\|ax\|_p\le\|x\|_p=\|a^*ax\|_p\le\|ax\|_p$。乘以 $a^*$ 是左乘 $a$ 的逆（结合性来自定理 123.5），因此为等距满射。
+
+</div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+**124.1 解。** $1/p_\theta=(1/2)\cdot1+(1/2)\cdot(1/4)=5/8$，故 $p_\theta=8/5$。$1/q_\theta=(1/2)\cdot(1/2)+(1/2)\cdot0=1/4$，故 $q_\theta=4$，$q_\theta'=4/3$。中间映射范数不超过 $2^{1/2}8^{1/2}=4$。
+
+</div>
+
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+**124.2 解。** $q_\theta'=\infty$ 意味 $q_\theta=1$；由于 $q_j\ge1$，倒数都不超过一，而 $(1-\theta)/q_0+\theta/q_1=1$、两权严格正，必有 $q_0=q_1=1$。所以两个共轭指数均为无穷，用算子范数一的常函数 $b_z=b$ 就在两边界满足要求，避免把无穷乘以零写入幂指数。类似地，$p_\theta=\infty$ 时倒数线性组合为零，全部倒数非负，故 $p_0=p_1=\infty$；直接取 $a_z=a$。
+
+</div>
+
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+**124.3 解。** $y=E_{12}$ 的 $|y|=E_{22}$、$|y^*|=E_{11}$。用 $u=E_{12}$，
+$$
+\begin{pmatrix}E_{11}&E_{12}\\E_{21}&E_{22}\end{pmatrix}
+=\begin{pmatrix}u\\1\end{pmatrix}E_{22}\begin{pmatrix}u^*&1\end{pmatrix}\ge0.
+$$
+归一迹下 $2\|y\|_1=2\tau(E_{22})=1$，右侧 $\tau(E_{11})+\tau(E_{22})=1$，确实取等。
+
+</div>
+
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+**124.4 解。** $\Phi(x)=x_{11}I$ 可写为 $E_{11}xE_{11}+E_{21}xE_{12}$，是两个 Kraus 形式的和，故完全正，且 $\Phi(I)=I$。但 $\tau(\Phi(E_{11}))=1$、$\tau(E_{11})=1/2$，不保迹。取 $x=E_{11}$，其归一 $p$ 范数为 $2^{-1/p}$（有限 $p$），而 $\Phi(x)=I$ 的范数为一，严格增大。
+
+</div>
+
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+**124.5 解。** $\Psi(x)=E_{11}xE_{11}+E_{12}xE_{21}$，故完全正。$\tau(\Psi(x))=\operatorname{Tr}(x)/2=\tau(x)$，所以保归一迹。但 $\Psi(I)=2E_{11}\ne I$，故不含幺。算子范数由 $\|I\|_\infty=1$ 增大为 $\|\Psi(I)\|_\infty=2$，因此不收缩。这与保迹映射在迹范数上的端点收缩没有矛盾。
+
+</div>
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+**125.1 解。** 对角期望为 $E_N(x)=\operatorname{diag}(1,4)$。归一迹平方范数给 $\|E_N(x)\|_2^2=(1+16)/2=17/2$、$\|x\|_2^2=(1+4+9+16)/2=15$，确实收缩。$y^*=\operatorname{diag}(2,-i)$，两边的迹只读取相同的对角项 $2$ 和 $-4i$，故 $\tau(y^*E_N(x))=\tau(y^*x)=(2-4i)/2=1-2i$。
+
+</div>
+
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+**125.2 解。** 因 $E_{N_1}$ 值域在 $N_1\subset N_2$，$E_{N_2}$ 固定它，所以 $E_{N_2}E_{N_1}=E_{N_1}$。反方向，对 $n\in N_1$ 和 $x\in M$，由第 58 章关系，
+$$
+\tau(n^*E_{N_1}E_{N_2}(x))=\tau(n^*E_{N_2}(x))=\tau(n^*x)=\tau(n^*E_{N_1}(x)).
+$$
+两像的差在 $N_1$，取测试元为该差，忠实性推出差为零。或者直接使用 $L^2$ 的嵌套正交投影关系。所有 $L^p$ 中的延拓有界且 $M$ 稠密，故等式连续延拓；$p=\infty$ 已是原等式。
+
+</div>
+
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+**125.3 解。** 归一迹下 $\|a_k\|_1\le\|a_k\|_2\le D/k$。对 $p=4$，谱序给 $\|a_k\|_4^4\le C^2\|a_k\|_2^2\le C^2D^2/k^2$，故 $\|a_k\|_4\le(CD)^{1/2}k^{-1/2}$。一般 $p>2$，
+$$
+\|a_k\|_p\le C^{1-2/p}D^{2/p}k^{-2/p}.
+$$
+当 $C=0$ 或 $D=0$ 时全部元素为零，公式亦相容。
+
+</div>
+
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+**125.4 解。** 含 $\alpha=1/3$ 的第 $k$ 级区间左端为 $\lfloor2^k/3\rfloor2^{-k}$，故相对位置 $\lambda_k$ 是 $2^k/3$ 的小数部分。$2^k$ 模三在 $1,2$ 交替，故 $\lambda_k$ 为 $1/3$ 或 $2/3$。无穷误差 $\max(\lambda_k,1-\lambda_k)=2/3$；平方误差为
+$$
+2^{-k}\big(\lambda_k(1-\lambda_k)^2+(1-\lambda_k)\lambda_k^2\big)
+=2^{-k}\lambda_k(1-\lambda_k)=2^{-k}\cdot2/9.
+$$
+因此 $L^2$ 误差精确为 $2^{-k/2}\sqrt2/3$，尽管整个无穷范数误差保持不变。
+
+</div>
+
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+**125.5 解。** 记 $d_m=(E_1E_2)^m(a)-E_N(a)$，则 $\|d_m\|_2\le c^{2m-1}\|a\|_2$，且 $\|d_m\|_\infty\le2\|a\|_\infty$。对 $1\le p\le2$，有 $\|d_m\|_p\le c^{2m-1}\|a\|_2$。对 $p>2$，使用幂次比较得
+$$
+\|d_m\|_p\le(2\|a\|_\infty)^{1-2/p}\big(c^{2m-1}\|a\|_2\big)^{2/p}.
+$$
+两界对每个有限 $p$ 都趋零；$p\to\infty$ 时指数 $2/p$ 趋零，不能从这些界得到无穷范数的收敛。$L^2$ 小误差也可能集中于迹很小却保持较大算子范数的谱投影上，因此单独的 $L^2$ 算子界并不蕴含无穷范数界。
+
+</div>
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+**126.1 解。** $\|I_2\|_2^2=1$、$\|E_{11}\|_2^2=1/2$，故 $\|(a,b)\|_{2,\rho}^2=(1+1/2)/2=3/4$，其范数为 $\sqrt3/2$。$a+b=\operatorname{diag}(2,1)$、$a-b=\operatorname{diag}(0,1)$，两者迹平方值分别为 $5/2$ 与 $1/2$。于是 $\|F(a,b)\|_{2,\rho}^2=(5/2+1/2)/2=3/2$，范数 $\sqrt{3/2}$，比例为 $\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+**126.2 解。** 当 $a=b=E_{11}$，$\|a+b\|_4^4=\tau(16E_{11})=8$，差为零；右边 $2^3(\tau(E_{11})+\tau(E_{11}))=8$，取等。若 $b=E_{22}$，$a+b=I$、$a-b=\operatorname{diag}(1,-1)$，故左侧为 $1+1=2$，右侧仍为八，严格小于。
+
+</div>
+
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+**126.3 解。** $\delta_4(1)=1-(1-1/16)^{1/4}=1-(15/16)^{1/4}$，简单下界为 $1/(4\cdot16)=1/64$。若两向量 $a_n,b_n$ 的迹四次范数均不超过一，且 $\|(a_n+b_n)/2\|_4\to1$，由 (126.2) 得 $\|(a_n-b_n)/2\|_4^4\le1-\|(a_n+b_n)/2\|_4^4\to0$，故 $\|a_n-b_n\|_4\to0$。
+
+</div>
+
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+**126.4 解。** $a=2E_{11},b=2E_{22}$ 在迹范数里各为一，距离二，中点 $I$ 仍为一，违反严格凸性；算子范数的 $a=I,b=\operatorname{diag}(1,-1)$ 各为一，距离二，中点为 $E_{11}$，范数仍为一，也不严格凸。然而 $M=\mathbb C$ 时归一迹为恒等，所有指数范数都化为复数绝对值，这是二维实 Hilbert 范数（或一维复 Hilbert），本身一致凸。所以端点的失效是一般情形的反例，并不是每种代数在端点都必然不一致凸。
+
+</div>
+
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+**126.5 解。** (126.2) 给 $\|(a-b)/2\|_3^3\le(\|a\|_3^3+\|b\|_3^3)/2-\|(a+b)/2\|_3^3\le8-1.8^3=8-5.832=2.168$。故 $\|a-b\|_3\le2(2.168)^{1/3}=4(1-0.9^3)^{1/3}$，约为 $2.59$。与普通三角不等式的四相比已有改进。
+
+</div>
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+**127.1 解。** $c_0$ 是趋零序列的空间，在上确界范数中闭且真包含于 $\ell^\infty$；例如常数一序列不属于 $c_0$。若 $x\in\ell^1$ 非零，则某个 $x_j\ne0$，取 $c_0$ 中仅第 $j$ 个坐标为一的序列即可得到对偶值 $x_j\ne0$，所以它的像分离点。这不违背引理 127.2，因为 $\ell^1$ 并不自反（例如它的单位基列无弱收敛子网到原空间：各坐标测试趋零迫使候选为零，但常数一的对偶测试恒为一，矛盾）。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+**127.2 解。** 对复标量 $\lambda$，$(\lambda y)^*=\bar\lambda y^*$，所以 $\tau((\lambda y)^*x)=\bar\lambda\tau(y^*x)$，参数映射共轭线性；无星的 $\tau(\lambda yx)=\lambda\tau(yx)$ 为线性。又 $y\mapsto y^*$ 在 $L^q$ 中共轭线性、等距、满射；前一配对正是将该映射与 $J_q$ 复合。因此两者的泛函范数相同，且其中一个参数映射满射则另一个也满射。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+**127.3 解。** 指数三满足第 126 章的 Clarkson 不等式，故 $L^3$ 一致凸，由 Milman–Pettis 自反。共轭指数为 $3/2$。命题 127.1 已给等距嵌入 $L^{3/2}\hookrightarrow(L^3)^*$，其像分离 $L^3$ 的非零元素；引理 127.2 因 $L^3$ 自反，给嵌入满射。故 $L^{3/2}$ 与自反空间 $L^3$ 的对偶等距同构，也自反。再次应用引理 127.2 至 $L^3\hookrightarrow(L^{3/2})^*$，得到满射。全过程完全不需要首先证明小指数的 Clarkson 界。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+**127.4 解。** 第 58、125 章表明 $E_N$ 在 $L^2$ 中是到 $K$ 的正交投影。对任意 $y\in K$，
+$$
+x-y=(x-E_N(x))+(E_N(x)-y).
+$$
+第一项与整个 $K$ 正交，第二项属于 $K$，于是
+$$
+\|x-y\|_2^2=\|x-E_N(x)\|_2^2+\|E_N(x)-y\|_2^2.
+$$
+第二项平方非负，且为零恰当 $y=E_N(x)$，故它是唯一的最小化元素。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+**127.5 解。** $(x_n)$ 为 $L^2([0,1])$ 中的正交归一序列。对任意 $y\in L^2$，Bessel 不等式给 $\sum_{n\ge1}|\langle y,x_n\rangle|^2\le\|y\|_2^2$，故单项配对趋零，即 $x_n$ 弱趋向零。但 $\|x_n\|_2=1$ 对所有 $n$ 成立，所以不范数收敛到零。定理 127.6 还要求 $\|x_n\|_2\to\|0\|_2=0$，而本例没有满足。
+
+</div>
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+**128.1 解。** 两个不同的一维子空间交为零，张成 $\mathbb C^2$，所以 $e\wedge f=0,e\vee f=I_2$，其迹之和为一，等于 $\tau(e)+\tau(f)=1/2+1/2$。但 $ef=\frac12\begin{pmatrix}1&1\\0&0\end{pmatrix}$ 非零且不自伴，不能是正交投影；真正的交投影为零。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+**128.2 解。** $|x|$ 为自身。阈值二的严格尾部仅含特征值四，故 $d_x(2)=1/4$。取 $e=\operatorname{diag}(0,1,1,1)$，范数 $\|xe\|=2$、迹缺口 $1/4$，由定理 128.2 为最小。阈值一的严格尾部含四和二，迹 $1/2$；若秩三投影满足 $\|xe\|\le1$，其缺口仅 $1/4$，违反该定理的必要性，所以不存在。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+**128.3 解。** $xe=2E_{11}E_{22}=0$，$yf=E_{12}$ 的范数为一。但 $xy(e\wedge f)=2E_{12}E_{22}=2E_{12}$，范数二，超过 $0\cdot1$。构造 $z=(1-e)y=E_{11}E_{12}=E_{12}$，右支撑为 $E_{22}$，故 $p=f\wedge(1-s_r(z))=E_{11}$。于是 $yp=0=eyp$，$\|xyp\|=0$，且 $\tau(1-p)=1/2\le\tau(1-e)+\tau(1-f)=1/2$。虽然邻域定义的阈值是正数，本例直接用所给投影的实际零范数说明中间像裁切的必要性。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+**128.4 解。** $x^*x=9E_{22}$、$xx^*=9E_{11}$，所以 $|x|=3E_{22}$、$|x^*|=3E_{11}$。当 $0<\varepsilon<3$ 时两者的尾部迹均为 $1/2$，当 $\varepsilon\ge3$ 时均为零。对于前一种阈值，尾投影分别为 $E_{22},E_{11}$，不同但迹相等。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+**128.5 解。** 固定 $\varepsilon>0$，因 $\alpha>0$，最终 $n^\alpha>\varepsilon$，故 $d_{x_n}(\varepsilon)=1/n\to0$，给测度收敛。有限 $p$ 时 $\|x_n\|_p^p=n^{\alpha p}/n=n^{\alpha p-1}$，所以 $\|x_n\|_p=n^{\alpha-1/p}$，趋零恰当 $\alpha<1/p$；等号时恒一，大于时发散。测度收敛本身无法区分这三个范数行为。
+
+</div>
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+**129.1 解。** $|a|=|\lambda|e$，故 $d_a(s)=t$ 当 $0<s<|\lambda|$，而 $d_a(s)=0$ 当 $s\ge|\lambda|$。条件 $a\in V(s,s)$ 等价于 $d_a(s)\le s$。若 $t<|\lambda|$，最小的合适阈值为 $s=t$；否则可取 $s=|\lambda|$ 且所有更小 $s<t$ 不合适。故 $d_{\rm m}(a,0)=\min(t,|\lambda|)$。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+**129.2 解。** 对给定 $\delta>0$，取整数 $N\ge1/\delta$，当 $n>N$ 时，$d_{x_n}(N)=1/n\le\delta$；当 $n\le N$，$|x_n|\le N$，尾部为零。因此统一阈值 $C=N$ 即满足测度有界。而 $\|x_n\|_\infty=n\to\infty$。又 $x_n\to0$ 在测度中，故以自身分别作为零列及测度有界列应用引理 129.3，得 $x_n^2\to0$ 在测度中；直接算其尾部也为 $1/n$（固定阈值下最终）。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+**129.3 解。** 当 $n,k\ge m$，在 $t\ge m^{-3}$ 时 $f(t)\le m$，两个截断相同，例外集测度至多 $m^{-3}$，所以测度 Cauchy。$f^2=t^{-2/3}$ 可积，$|f_n-f|^2\le f^2$ 且逐点趋零，由支配收敛 $(f_n)$ 在 $L^2$ 中 Cauchy，故测度完成元素属于 $\iota_2(L^2)$。若假设也由某个 $L^3$ 元素表示，可取 $L^\infty$ 中的 $L^3$ Cauchy 列 $g_n$ 与 $(f_n)$ 测度等价；于是对每个固定 $m$，$\min(|g_n|,m)\to f_m$ 在测度中（标量截断为 Lipschitz，且 $\min(f_n,m)=f_m$ 最终）。这些截断一致有界于 $m$，所以它们在 $L^3$ 中趋向 $f_m$：例如对任意 $\eta>0$，积分三次幂差可在差值不超过 $\eta$ 和超过 $\eta$ 两区域分别估计为 $\eta^3$ 与 $(2m)^3$ 乘例外测度。因此 $\|f_m\|_3\le\liminf_n\|g_n\|_3$，右边由于 Cauchy 性有限且不依赖 $m$。但
+$$
+\|f_m\|_3^3=\int_0^{m^{-3}}m^3\,dt+\int_{m^{-3}}^1t^{-1}\,dt
+=1+3\log m\longrightarrow\infty,
+$$
+矛盾。故它不属于 $\iota_3(L^3)$。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+**129.4 解。** 对 $a\in M$，归一迹范数比较 $\|a\|_p\le\|a\|_q$ 使恒等映射延拓为收缩 $j_{q,p}:L^q\to L^p$。若 $x$ 由 $M$ 中的 $q$ 范数 Cauchy 列表示，则 $j_{q,p}(x)$ 用同一个列在 $p$ 完成中表示。因此 $\iota_p(j_{q,p}(x))=\iota_q(x)$。由 $\iota_q$ 单射，若 $j_{q,p}(x)=0$ 就推出 $x=0$，故 $j_{q,p}$ 也单射。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+**129.5 解。** 给定 $\varepsilon,\delta>0$，先由两列测度有界，选 $C\ge1$ 使每个 $x_k,y_n\in V(C,\delta/4)$。然后由 Cauchy 性取共同指标 $N$，使 $n,k\ge N$ 时两个差 $x_n-x_k,y_n-y_k\in V(\varepsilon/(2C),\delta/4)$。于是 $(x_n-x_k)y_n$ 和 $x_k(y_n-y_k)$ 都属于 $V(\varepsilon/2,\delta/2)$，和即 $x_ny_n-x_ky_k\in V(\varepsilon,\delta)$。测度 Cauchy 并不意味着算子范数有界，例 $n1_{[0,1/n]}$ 测度趋零而算子范数发散。因此必需的是这种统一尾部阈值而非统一算子范数界。
+
+</div>
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+**130.1 解。** 任何在 $[\varepsilon,1]$ 上支撑的 $L^2$ 函数都在定义域内；这些函数随 $\varepsilon\downarrow0$ 逼近每个 $L^2$ 函数，故定义域稠密。若 $\xi_j\to\xi$ 且 $t^{-1}\xi_j\to\eta$ 于 $L^2$，对每个 $\varepsilon>0$，在 $[\varepsilon,1]$ 上乘 $t^{-1}$ 有界，故 $1_{[\varepsilon,1]}\eta=1_{[\varepsilon,1]}t^{-1}\xi$。令 $\varepsilon\downarrow0$，得 $\eta=t^{-1}\xi$ 几乎处处，因 $\eta\in L^2$，$\xi$ 属定义域并满足 $X\xi=\eta$，所以闭。$L^\infty$ 乘法代数在 $L^2$ 上为最大交换 von Neumann 代数（其交换方仍为自身），其幺正为模一函数乘法，保持定义域且与 $X$ 交换，所以隶属。$X$ 正，谱裁切为 $e_n=1_{[1/n,1]}$，缺口迹为 $1/n$，趋零。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+**130.2 解。** 定理的图投影估计仅使用 $p_nH\subset\mathcal D(X)$、$p_n\in M$ 和 $Xp_n$ 有界；交换方的幺正与两者均相容，受限图闭且图上第一坐标的支撑为 $p_n$，没有使用 $p_nX=Xp_n$。若 $q_n$ 不递增，选趋无穷的指标 $n_k$ 使 $\tau(1-q_{n_k})\le2^{-k}$，令 $r_j=\bigwedge_{k\ge j}q_{n_k}$。则 $r_j$ 递增且 $r_j\le q_{n_j}\le p_{n_j}$，故像在定义域中；迹缺口至多 $\sum_{k\ge j}2^{-k}\to0$。定理 130.5 给 $\bigcup_jr_jH$ 为图核。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+**130.3 解。** 定义列算子 $T:\mathbb C^d\to\mathbb C^{2d}$，$T=\binom{I}{A}$，其值域为图。$T^*T=I+A^*A$ 正可逆。到其值域的正交投影为
+$$
+G=T(T^*T)^{-1}T^*
+=\begin{pmatrix}
+R&RA^*\\ AR&ARA^*
+\end{pmatrix},
+\qquad R=(I+A^*A)^{-1}.
+$$
+直接计算 $G^*=G,G^2=G$，且固定 $T\xi$。其未归一化迹为 $\operatorname{Tr}R+\operatorname{Tr}(A^*AR)=\operatorname{Tr}((I+A^*A)R)=d$，所以归一于 $2d$ 维后为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+**130.4 解。** $(Xp)(1-p)=X(p(1-p))=0$，故 $\ker(Xp)$ 包含 $(1-p)H$，右支撑 $s_r(Xp)$ 不超过 $p$。极分解左右支撑迹相等，从而 $\tau(s_\ell(Xp))=\tau(s_r(Xp))\le\tau(p)$。这无需 $p$ 和 $X$ 交换，因为仅在右侧裁切并从算子的核得到支撑包含。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+**130.5 解。** 令 $D_0=\bigcup_n p_nH$。由定理 130.5，$D_0$ 对 $X$ 和 $Y$ 都是图范数核。所以 $\mathcal G(X)$ 和 $\mathcal G(Y)$ 分别是受限图的闭包。但 $X|_{D_0}=Y|_{D_0}$，二者受限图完全相同，故其在 $H\oplus H$ 的闭包相同。两个闭算子的图相同，立即给第一坐标集合（定义域）相同，且每个该坐标对应的第二坐标相同，所以 $X=Y$。
+
+</div>
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+**131.1 解。** 有界 $X$ 的 $|X|$ 谱包含于 $[0,\|X\|]$，故 $n\ge\|X\|$ 时 $e_n(X)=1$，$Xe_n(X)=X$。谱裁切列最终恒为 $X$，与常序列等价，故 $j(X)$ 等于普通嵌入。若两个有界算子在测度完成中嵌入相同，原距离的非退化性已给二者相等；具体实现唯一性给出同样结论，并且排除另一个不同的闭无界隶属算子具有同一嵌入。
+
+</div>
+
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+**131.2 解。** 可数交投影的迹缺口满足
+$$
+\tau(1-p_j)\le\sum_{k\ge j}3^{-k}=\frac{3^{1-j}}2.
+$$
+$p_j$ 递增，其上确界的缺口迹由正规性为零，再由忠实性该上确界为单位。对 $k\ge j$，$p_j\le e_k$，故 $\|(a_{k+1}-a_k)p_j\|\le3^{-k}$，范数 Cauchy 后得到极限 $Xp_j$ 与 $a_jp_j$ 的距离不超过同一几何级数，即 $3^{1-j}/2$。
+
+</div>
+
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+**131.3 解。** 若 $\xi_n\in\mathcal D(X_0)$、$\xi_n\to0$ 且 $X_0\xi_n\to\zeta$，则对所有 $\eta\in\mathcal D(Y_0)$，$\langle\eta,\zeta\rangle=\lim_n\langle Y_0\eta,\xi_n\rangle=0$。由 $\mathcal D(Y_0)$ 稠密，$\zeta=0$，这恰是可闭判据。仅有原定义域稠密并不能推出伴随稠密，例如在 $\ell^2(\mathbb N)$ 的有限支撑向量上定义 $T\xi=(\sum_n n\xi_n)e_1$，定义域稠密，但 $\xi^{(n)}=e_n/n\to0$ 且 $T\xi^{(n)}=e_1$ 恒非零，所以不可闭。
+
+</div>
+
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+**131.4 解。** 对 $\xi\in L^2(0,1)$，有 $t^{-1/2}\xi\in L^2$ 必推出 $t^{-1/4}\xi\in L^2$（因为 $0<t\le1$）。因此 $\mathcal D(XX)=\{\xi:t^{-1/2}\xi\in L^2\}$，$XX$ 即乘以 $t^{-1/2}$ 的闭算子（同 130.1 的闭性证明），闭包不改变它。$X$ 的谱裁切 $Xe_n$ 为 $t^{-1/4}1_{\{t^{-1/4}\le n\}}$，逐项平方为 $t^{-1/2}1_{\{t^{-1/2}\le n^2\}}$，即 $XX$ 的谱截断子列（阈值 $n^2$）。故在测度完成中二者对应同一等价列，$j(\overline{XX})=j(X)^2$。
+
+</div>
+
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+**131.5 解。** $r_n$ 是 $z_n=(1-e_n)Yf_n$ 的右支撑，所以 $z_n(1-r_n)=0$。又 $p_n\le f_n$、$p_n\le1-r_n$，于是 $(1-e_n)Yp_n=(1-e_n)Yf_np_n=z_np_n=0$。故 $Yp_n$ 的像落在 $e_nH$ 内，即 $Yp_n=e_nYp_n$。$z_n$ 左支撑不超过 $1-e_n$，极分解给 $\tau(r_n)\le\tau(1-e_n)$。投影交界给 $\tau(1-p_n)\le\tau(1-f_n)+\tau(r_n)\le\tau(1-f_n)+\tau(1-e_n)$。若只选 $e_n\wedge f_n$，只能保证输入在两个谱裁切内，不能保证经 $Y$ 之后的向量仍在 $e_nH$ 内，故缺少足以控制 $X$ 作用的中间像条件。
+
+</div>
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+**132.1 解。** 对 $s>0$，$t^{-1/2}>s$ 当且仅当 $t<s^{-2}$。故 $D_X(s)=1$ 若 $0<s\le1$，而 $D_X(s)=s^{-2}$ 若 $s>1$。尾部积分给
+$$
+I_1(X)=\int_0^1 ds+\int_1^\infty s^{-2}\,ds=2,
+$$
+而
+$$
+I_2(X)=\int_0^1 2s\,ds+\int_1^\infty 2s\cdot s^{-2}\,ds
+=1+\int_1^\infty 2/s\,ds=\infty.
+$$
+因此同一算子迹可积但不平方可积。
+
+</div>
+
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+**132.2 解。** $x_n=v|X|1_{[0,n]}(|X|)$，极分解的初始投影在 $|X|$ 支撑上恒一，故其绝对值为正算子 $|X|1_{[0,n]}(|X|)$。该谱函数把大于 $n$ 的谱值变成零，因此在正阈值 $t$ 以上恰保留原来的 $(t,n]$ 区间（$n\le t$ 时为空）。这些谱投影随 $n$ 递增到 $1_{(t,\infty)}(|X|)$，正规迹给 $d_{x_n}(t)\uparrow D_X(t)$。
+
+</div>
+
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+**132.3 解。** $D_X(s)=\min(1,1/s)$。由于距离不超过一，且 $0<s<1$ 时尾迹一大于 $s$，故 (132.2) 给距离一。对 $X/4$，尾部为 $\min(1,1/(4s))$；当 $s\le1/4$ 时尾迹一大于 $s$，在 $s>1/4$ 时要使 $1/(4s)\le s$，最小可行值为 $s=1/2$。因此其距离为 $1/2$，并不等于原距离乘以 $1/4$。该平移不变度量不是齐次范数。
+
+</div>
+
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+**132.4 解。** 对固定 $s>0$，随着 $n>s$，$D_{X_n}(s)=1/n\to0$，所以测度趋零。谱积分 $I_1(X_n)=n\cdot (1/n)=1$，而 $I_1(0)=0$，故 $0<\liminf I_1(X_n)=1$。依测度收敛允许较大值集中在越来越小的例外区域内，积分不一定同时收敛。
+
+</div>
+
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+**132.5 解。** $D_X(t)=1$ 若 $t<2$、$D_X(t)=0$ 若 $t\ge2$，故在 $t=2$ 从右连续。而闭尾 $\widetilde D_X(t)=\tau(1_{[t,\infty)}(|X|))$ 在 $t=2$ 的值是一，从 $t+\varepsilon>2$ 趋来的极限却是零。这说明 $D_X(t+\varepsilon)\to D_X(t)$ 由严格尾区间的递增极限保证；若把它替换成闭尾函数，在具有该谱原子的阈值上会失败。
+
+</div>
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+**133.1 解。** $I_p(X)=\int_0^1t^{-\alpha p}dt$，有限恰当 $\alpha p<1$，其值为 $(1-\alpha p)^{-1}$，故对应范数为 $(1-\alpha p)^{-1/p}$。若 $\alpha p=1$，对谱裁切 $Xe_n$，在 $t\ge n^{-1/\alpha}$ 时保留原函数，其 $p$ 次范数幂为
+$$
+\int_{n^{-1/\alpha}}^1 t^{-1}\,dt=\alpha^{-1}\log n\to\infty.
+$$
+范数 Cauchy 列必范数有界，所以该列不可能在 $p$ 范数中 Cauchy。
+
+</div>
+
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+**133.2 解。** 依次在 $(0,1/4)$、$(1/4,1/2)$、$(1/2,3/4)$、$(3/4,1)$ 上，分位值为 $5,2,2,0$。因此
+$$
+\|A\|_2^2=\int_0^1s_A(u)^2du
+=\tfrac14(25+4+4+0)=33/4.
+$$
+故 $\|A\|_2=\sqrt{33}/2$。分位端点不影响积分。
+
+</div>
+
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+**133.3 解。** 该算子的尾部在 $s\le1$ 时为一、$s>1$ 时为 $s^{-2}$。对 $0<u<1$，满足尾部不超过 $u$ 的最小正阈值 $s=u^{-1/2}$，故 $s_X(u)=u^{-1/2}$。从分位积分，
+$$
+I_p(X)=\int_0^1u^{-p/2}\,du,
+$$
+有限恰当 $p<2$，且此时为 $(1-p/2)^{-1}$。与实际函数的积分相合。
+
+</div>
+
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+**133.4 解。** 对投影 $e$，当 $0<t<1$ 时 $D_e(t)=a$，当 $t\ge1$ 时为零。所以 $s_e(u)=1$ 当 $0<u<a$，而 $s_e(u)=0$ 当 $a\le u<1$。特别地 $u=a$ 时任意小正阈值都满足尾部不超过 $a$，故下确界零。若 $u>a$，$s_e(u)=0$，由命题 133.5，
+$$
+0\le s_{ef}(u+v)\le s_e(u)s_f(v)=0,
+$$
+所以分位值为零。
+
+</div>
+
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+**133.5 解。** 允许迹 $1/2$ 时，可丢去前两个坐标，取 $e=\operatorname{diag}(0,0,1,1)$，缺口为 $1/2$，剩余范数 $\|Ae\|=1$。若阈值低于一，则严格尾部至少包含三个正特征值，迹至少 $3/4>1/2$，由裁切等价不能达到更小值，故最小为一。若允许迹 $1/5$，每个非零投影的最小正迹为 $1/4>1/5$，于是只能选单位裁切 $e=I$，最小范数为五；也可由分位函数在 $0<u<1/4$ 上为五得到。
+
+</div>
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+**134.1 解。** $f=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}$，故 $ef=\frac12\begin{pmatrix}1&1\\0&0\end{pmatrix}$，归一迹为 $1/4$。两投影像为不同的一维子空间，交为零，所以 $\tau(e\wedge f)=0$。引理 134.1 对 $u=v=1$ 给 $|\tau(ef)|=1/4\le\min(1/2,1/2)=1/2$；若右边用交迹零替代，就会给出错误的 $1/4\le0$。
+
+</div>
+
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+**134.2 解。** 每个分位区间 $((j-1)/n,j/n)$ 上两广义奇异值分别为 $s_j(X),s_j(Y)$，故
+$$
+\int_0^1s_X(u)s_Y(u)\,du=\frac1n\sum_j s_j(X)s_j(Y).
+$$
+左边迹配对是 $\tau(XY)=\operatorname{Tr}(XY)/n$。在 (134.1) 两边乘 $n$，恰恢复所给未归一化迹的不等式。普通的 $\operatorname{Tr}(B^*A)$ 形式只需以 $B^*$ 代替第一个因子，因为伴随的奇异值不变。
+
+</div>
+
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+**134.3 解。** $3/8=1/4+1/8$，先取全部最大的奇异值五，再取第二个区间的一半，所以 $K_{3/8}(A)=5/4+2/8=3/2$。选 $Y=\operatorname{diag}(1,1/2,0,0)$，则 $\|Y\|_\infty=1$、$\|Y\|_1=(1+1/2)/4=3/8$，而 $\tau(AY)=(5+1)/4=3/2$，达到最优值。第二谱块使用部分权重而非投影。
+
+</div>
+
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+**134.4 解。** 第 133 章已知 $s_X(u)=u^{-1/2}$，所以 $K_t(X)=\int_0^t u^{-1/2}\,du=2\sqrt t$。取有界测试函数 $Y=1_{(0,t)}$，其无穷范数一、迹范数为 $t$，迹配对 $\tau(XY)=\int_0^t x^{-1/2}\,dx=2\sqrt t$，达到最优上确界。
+
+</div>
+
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+**134.5 解。** 两个秩一投影归一迹均为 $1/2$，所以 $K_t(e)=K_t(f)=\min(t,1/2)$。$e+f=I_2$，$K_t(e+f)=t$。于是三角界为 $t\le2\min(t,1/2)$：若 $t\le1/2$，为 $t\le2t$；若 $1/2<t\le1$，为 $t\le1$。在给定范围 $t>0$ 内，仅 $t=1$ 取等。
+
+</div>
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+**135.1 解。** 投影的分位值在 $0<u<t$ 为一、$t\le u<1$ 为零，因此 $W_p(e)=\sup_{u<t}u^{1/p}=t^{1/p}$。如果 $p\ge1$ 有对应强范数，也为 $\tau(e)^{1/p}=t^{1/p}$，故这个例子中强弱范数相等。
+
+</div>
+
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+**135.2 解。** 谱尾 $D_X(s)=\min(1,s^{-2})$，故 $\sup_s s D_X(s)^{1/2}=1$，即 $W_2(X)=1$。另一方面，$\|X\|_1=\int_0^1t^{-1/2}\,dt=2$。(135.4) 的常数 $(2/(2-1))^{1}=2$，恰达到。平方迹幂 $\int_0^1t^{-1}\,dt$ 发散，因此不属于强 $L^2$。
+
+</div>
+
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+**135.3 解。** $t^{-1/4}$ 的谱尾为 $\min(1,s^{-4})$，故 $W_4(X)=W_4(Y)=1$。乘积为 $t^{-1/2}$，其 $W_2=1$。弱 Hölder 的右侧为 $2^{1/2}$，的确控制左边一，但未取等。若用强 $L^4$，两个输入的四次积分均为 $\int_0^1dt/t=\infty$，它们都不属于该空间，故强 Hölder 无法提供有限的乘积 $L^2$ 范数界。
+
+</div>
+
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+**135.4 解。** $X_n=n^\alpha e_n$，其中 $\tau(e_n)=1/n$。投影弱范数及齐次性给 $W_p(X_n)=n^\alpha n^{-1/p}=n^{\alpha-1/p}$。恰当 $\alpha<1/p$ 时趋零，等于 $1/p$ 时恒一，大于时发散。另一方面固定阈值 $s>0$，最终 $n^\alpha>s$，$D_{X_n}(s)=1/n\to0$，所以这些情况全部都在测度中趋零。
+
+</div>
+
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+**135.5 解。** 由尾界 $D_{X_n-X_m}(\varepsilon)\le\varepsilon^{-p}W_p(X_n-X_m)^p$，准范数 Cauchy 推出测度 Cauchy；测度代数完备给 $X$ 使 $X_m\to X$。固定 $n$ 后 $X_n-X_m\to X_n-X$，下半连续性给 $W_p(X_n-X)\le\liminf_m W_p(X_n-X_m)$。再使用原 Cauchy 条件让 $n\to\infty$，得到弱准范数趋零，并由准三角证明 $X$ 的弱准范数有限。仅凭测度收敛不足：上一题的 $\alpha=1/p$ 情形测度趋零而弱准范数恒一，正好展示两种收敛的区别。这里利用的是比测度 Cauchy 更强的原准范数 Cauchy 条件。
+
+</div>
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+**136.1 解。** 写 $a=a^\circ+\varphi(a)1$、$b=b^\circ+\varphi(b)1$；期望展开中两个中心化乘积由自由性为零，单个中心化项也为零，所以 $\varphi(ab)=\varphi(a)\varphi(b)$。对 $aba$，先将 $b$ 中心化：
+$$
+\varphi(aba)=\varphi(a b^\circ a)+\varphi(b)\varphi(a^2).
+$$
+把左右 $a$ 都展开为 $a^\circ+\varphi(a)$，第一项中的交替中心化三因子、两个中心化因子及孤立 $b^\circ$ 的期望均零，所以 $\varphi(aba)=\varphi(b)\varphi(a^2)$。不需要额外的迹条件。
+
+</div>
+
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+**136.2 解。** 三阶展开八个词，纯词为 $x^3,y^3$。$x^2y,xy^2,yx^2,y^2x$ 可按两子代数乘积公式计算，其中至少一个单独因子的期望为零，故都为零。其余交替词 $xyx,yxy$ 全部中心化，且相邻指标均不同，由自由条件均取零。只剩两纯词所给的期望。
+
+</div>
+
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+**136.3 解。** 由于态为正，$\varphi(a^*)=\overline{\varphi(a)}=0$，所以 $a^*,b$ 来自不同标签且中心化，$\varphi(a^*b)=0$。GNS 公式给 $\langle\Lambda(a),\Lambda(b)\rangle=\varphi(a^*b)=0$。反向不成立：取经典独立的两个 Rademacher 变量 $x,y$，分别产生的函数代数的中心化元素都是相应变量的标量倍数，故二阶正交。但 $xyxy=x^2y^2=1$，期望一，违反自由交替四词条件。
+
+</div>
+
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+**136.4 解。** 自伴幺正有 $x^2=y^2=1$，故 $v_x=v_y=1$、$\varphi(x^4)=\varphi(y^4)=1$。由推论 136.5，二阶矩为二、四阶矩为 $1+1+4=6$。又 $x^*=x,y^*=y$，所以 $\varphi(xyx^*y^*)=\varphi(xyxy)=0$（全中心化且交替）。
+
+</div>
+
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+**136.5 解。** 两个 Rademacher 变量均值为零，经典独立给 $\varphi(xy)=\varphi(x)\varphi(y)=0$。又 $xyx=x^2y=y$，期望也零。但是 $xyxy=x^2y^2=1$ 的期望为一，而自由条件要求对来自两不同代数且相邻交替的四个中心化因子给零。因此它们不是自由独立。
+
+</div>
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+**137.1 解。** 令 $\alpha=\varphi_i(a),\beta=\varphi_j(b)$，$h=\pi_i(a^\circ)\Omega_i,k=\pi_j(b^\circ)\Omega_j$。第一步 $\lambda_j(b)\Omega=\beta\Omega+k$。因 $j\ne i$，$\Omega$ 和 $k$ 属于 $\mathcal H(i)$，用 (137.2) 得
+$$
+\lambda_i(a)\lambda_j(b)\Omega
+=\alpha\beta\Omega+\beta h+\alpha k+h\otimes k.
+$$
+前三种长度分别为零、一、二，长度一中两标签正交，长度二也是另外一个正交子空间，因此真空期望是 $\alpha\beta$，符合两因子矩公式。
+
+</div>
+
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+**137.2 解。** 因 $\lambda_i$ 是星表示，$\lambda_i(a)\lambda_i(b)=\lambda_i(ab)$，故 $\lambda_i(a)\lambda_i(b)\Omega=\varphi_i(ab)\Omega+\pi_i((ab)^\circ)\Omega_i$（长度一向量嵌入约化词空间）。真空部分是乘积的期望，长度一为其中心化部分。相同标签不能连续张量拼接，而是由 $\pi_i$ 在同一个 $H_i$ 中作乘法合并；式 (137.1) 中根本没有 $(i,i)$ 的长度二子空间。
+
+</div>
+
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+**137.3 解。** GNS 内积由 $\varphi_1((a,b)^*(c,d))=\bar a c$ 给出，零长度空间为 $0\oplus\mathbb C$，商后完备为 $H_1=\mathbb C$，循环向量一。故 $H_1^\circ=0$，$\pi_1(a,b)$ 是乘以 $a$ 的标量。于是 $\lambda_1(a,b)=aI_\mathcal H$，所有 $(0,b)$ 被杀掉，含第一标签的非空张量空间也为零，所以该副本只贡献标量（减少自由积实际上由第二副本生成）。
+
+</div>
+
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+**137.4 解。** $\varphi(u)=\varphi(v)=0$，因为两个标准生成元都不是群单位元。$uvu^*v^*$ 是非空约化群词（交替出自两个循环因子且没有消去），不等于单位，故期望零。而 $uvv^*u^*=uu^*=1$，故期望一。这个词中相邻 $v,v^*$ 属于同一个子代数，不满足自由独立的相邻标签不同条件；直接使用自由条件判零是错误的。
+
+</div>
+
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+**137.5 解。** 首先 $\|bc\Omega\|^2=\varphi(c^*b^*bc)$。由迹循环，等于 $\varphi(bcc^*b^*)$。因 $0\le cc^*\le\|c\|^2I$，夹乘得到 $0\le bcc^*b^*\le\|c\|^2bb^*$，故期望不超过 $\|c\|^2\varphi(bb^*)=\|c\|^2\varphi(b^*b)=0$。所以 $bc\Omega=0$。循环向量给这些测试的 $c\Omega$ 稠密，因而 $b=0$。若没有迹性质，通常无法交换 $\varphi(c^*b^*bc)$ 为 $\varphi(bcc^*b^*)$，也不能由 $\varphi(b^*b)=0$ 推出 $\varphi(bb^*)=0$；因此单凭循环性和向量态并不能完成忠实性证明。
+
+</div>
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+**138.1 解。** $Se_0=e_1$，所以 $S^2e_0=e_2+e_0$。进一步 $S^3e_0=(e_3+e_1)+e_1=e_3+2e_1$。再作用一次得 $S^4e_0=(e_4+e_2)+2(e_2+e_0)=e_4+3e_2+2e_0$。故二、三、四阶真空矩分别为 $1,0,2$，与 Catalan 数一致。
+
+</div>
+
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+**138.2 解。** 命题 138.1 给 $\ell(h)^*\ell(h)=\langle h,h\rangle I=I$。但 $\ell^*\Omega=0$，所以 $\ell\ell^*\Omega=0$，其真空期望为零而单位的真空期望为一，故 $\ell\ell^*\ne I$。这样两个因子不交换；将展开简化为普通二项式会将合法的 $\ell^*\ell$ 与在真空上为零的 $\ell\ell^*$ 混在一起，改变矩值。
+
+</div>
+
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+**138.3 解。** 首次回到零可发生在第 $2,4,6$ 步。对应第一个上步与匹配下步之间有 $0,2,4$ 步，其余部分有 $4,2,0$ 步。因此按 Dyck 路径递推共有 $C_0C_2+C_1C_1+C_2C_0=1\cdot2+1\cdot1+2\cdot1=5$ 条。公式 $\binom{6}{3}/4=20/4=5$ 与之相同。
+
+</div>
+
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+**138.4 解。** 写 $h=3\hat h$，单位 $\hat h$。算子为 $S(h)=3S(\hat h)$，故范数为六、方差 $3^2C_1=9$、四阶矩 $3^4C_2=162$，谱为 $[-6,6]$。缩放后的概率密度为
+$$
+\frac1{18\pi}\sqrt{36-t^2}\,1_{[-6,6]}(t)\,dt.
+$$
+
+</div>
+
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+**138.5 解。** $G(\zeta)=\zeta^{-1}F(\zeta^{-2})$，且 $F=1+zF^2$，代入得 $G=\zeta^{-1}(1+G^2)$，即 $\zeta G=1+G^2$。又预解级数使 $G(\zeta)=1/\zeta+O(\zeta^{-3})$ 当正实 $\zeta\to+\infty$。二次方程两根为 $(\zeta\pm\sqrt{\zeta^2-4})/2$，加号根随 $\zeta$ 线性增长而减号根趋于零且与 $1/\zeta$ 渐近一致。预解变换在 $\zeta>2$ 连续，两根不相交，故整个区间须选减号。
+
+</div>
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+**139.1 解。** 四个位置共有两个非交叉配对 $(1,2)(3,4)$ 和 $(1,4)(2,3)$，而 $(1,3)(2,4)$ 交叉。对标签 $(i,i,j,j)$，仅分离配对 $(1,2)(3,4)$ 标签匹配，故期望一。对 $(i,j,i,j)$，唯一标签匹配的配对交叉，故期望零。对 $(i,j,j,i)$，仅嵌套配对 $(1,4)(2,3)$ 标签匹配，故期望一。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+**139.2 解。** 首标签 $i$ 能与第 $4,5,6$ 位匹配。配第4位，内部词 $S_j^2$ 和外部词 $S_i^2$ 的期望均为一，贡献一。配第5位，内部长度三及外部长度一均为奇数，故零。配第6位，内部词为 $S_j^2S_i^2$，由上一题期望一，外部为空词期望一，再贡献一。总矩为二。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+**139.3 解。** 因 $\eta\in\mathcal F(i)$，$\ell(e_i)^*\eta=0$，所以 $S_i\eta=e_i\otimes\eta$。再次作用得 $S_i^2\eta=e_i\otimes e_i\otimes\eta+\eta$（$\|\mathrm e_i\|=1$）。真空态的 $S_i^2$ 期望为一，故中心化后的作用只剩 $e_i\otimes e_i\otimes\eta$，首标签为 $i$ 且前置长度二。这正是一般中心化多项式把 $\mathcal F(i)$ 送进非空首标签 $i$ 空间的实例。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+**139.4 解。** $Z=S((e_1+2e_2-2e_3)/3)$，由于方向正交，括号中向量平方范数为 $(1+4+4)/9=1$。故定理 138.3 给方差一的半圆分布、范数二，而第六阶矩为 Catalan 数 $C_3=5$。这里的系数全为实数，故可把线性和写成一个创建加消去算子。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+**139.5 解。** $\ell(ih)=i\ell(h)$，其伴随为 $-i\ell(h)^*$，故 $S(ih)=i(\ell(h)-\ell(h)^*)$；而 $iS(h)=i(\ell(h)+\ell(h)^*)$。它们差为 $-2i\ell(h)^*$，对非零 $h$ 不为零。对 $h,k$，$S(k)\Omega=k$，作用 $S(h)$ 得 $h\otimes k+\langle h,k\rangle\Omega$，所以 $\varphi(S(h)S(k))=\langle h,k\rangle$，正交时为零。
+
+</div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+**140.1 解。** 标签 $2$ 仅在 $b$ 处出现，而且 $\varphi(b)=0$，所以直接应用引理 140.1 就得到零。也可合并同一代数中的 $cd$ 得 $\varphi(ab(cd))$，再将 $a,cd$ 分别展开为中心化部分加标量，所有展开项均含单个中心化的 $b$，自由交替项和更短词的期望皆零。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+**140.2 解。** 词 $xyyzzx$ 的相同标签对为 $(1,6),(2,3),(4,5)$，所有对不交叉，所以由引理 140.2，期望 $\varphi(x^2)\varphi(y^2)\varphi(z^2)=1$。词 $xyzyzx$ 的对为 $(1,6),(2,4),(3,5)$，其中 $(2,4)$ 与 $(3,5)$ 交叉（$2<3<4<5$），故期望为零。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+**140.3 解。** 归一化为 $N^{-2}$。单标签词共有 $N$ 项，每项四阶矩 $a_4$；两标签恰各出现两次的词中，非交叉配对有 $C_2=2$ 种，每种分配不同标签有 $N(N-1)$ 方式，每项期望为一。其他词有唯一标签或交叉配对，期望为零。因此
+$$
+\varphi(Z_N^4)=\frac{Na_4+2N(N-1)}{N^2}
+=2+\frac{a_4-2}{N}\longrightarrow2.
+$$
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+**140.4 解。** 展开三阶和，任何含多个标签的词都有某个标签只出现一次，故期望为零。其余 $N$ 项为 $x_j^3$，每项期望 $\gamma$，所以
+$$
+\varphi(Z_N^3)=N^{-3/2}N\gamma=\gamma/\sqrt N.
+$$
+若 $\gamma=0$，对每个 $N$ 三阶矩都精确为零，不必等到极限。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+**140.5 解。** 对任意 $T>2R$，Markov 不等式给
+$$
+\nu(\{|t|\ge T\})\le T^{-2m}\int t^{2m}\,d\nu
+\le(4R^2/T^2)^m.
+$$
+让 $m\to\infty$，右侧趋零，故该尾部测度零。再让 $T\downarrow2R$，得到支撑在 $[-2R,2R]$。若只有二阶矩有限上界，则只能得尾部不超过某个常数乘 $T^{-2}$，不能对固定 $T$ 让阶数趋无穷从而推出尾部精确为零。例如任何非退化高斯分布均有有限二阶矩却支撑整个实轴。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+**141.1 解。** 分块大小类型和计数依次为：$(4)$ 一个，$(3,1)$ 四个（选择单点即可），$(2,2)$ 两个（两个非交叉配对，第三个配对交叉），$(2,1,1)$ 六个（选唯一二元块的两个位置即可，单点不会产生交叉），$(1,1,1,1)$ 一个。因此
+$$
+m_4=\kappa_4+4\kappa_3\kappa_1+2\kappa_2^2+6\kappa_2\kappa_1^2+\kappa_1^4.
+$$
+总计十四个非交叉分拆。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+**141.2 解。** $\kappa_1=m_1=0$，低阶矩公式给 $\kappa_2=m_2=3$、$\kappa_3=m_3=2$。四阶为 $m_4=\kappa_4+2\kappa_2^2$，故 $\kappa_4=25-2\cdot9=7$。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+**141.3 解。** 由中心化和幂次关系 $m_1=m_3=0,m_2=m_4=1$，所以 $\kappa_1=0,\kappa_2=1,\kappa_3=0,\kappa_4=1-2=-1$。标准半圆分布只有二阶非零累积量而四阶累积量为零（且四阶矩为二），所以该 Bernoulli 变量不是标准半圆。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+**141.4 解。** 方程为 $\zeta=1/G+c$，即 $G(\zeta)=1/(\zeta-c)$。形式 Laurent 展开为 $\sum_{n\ge0}c^n\zeta^{-n-1}$，故 $m_n=c^n$。若 $c$ 实数，这是 $c$ 处的单位点质量的矩序列（也等于常数自伴变量 $c1$ 的谱分布）。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+**141.5 解。** 此时 $C(z)=vz^2$，故 (141.2) 给 $M(z)=1+v z^2M(z)^2$。比较系数，$m_1=0$，$m_2=v$，$m_3=0$，$m_4=2v m_2=2v^2$，$m_5=0$，$m_6=v(2m_4+m_2^2)=5v^3$。这些系数由常数项为一的形式级数方程递归唯一决定，仅需代数幂级数运算及累积量假设，不依赖证明先存在某个实现它们的算子模型。若要识别为实际概率分布，则可另用第 138 章的半圆模型验证。
+
+</div>

@@ -264,6 +264,16 @@
       "title": "第五十章　随机粗粒化的散度下降有多快：折线凸函数与 Dobrushin 收缩系数"
     },
     {
+      "id": "finite-entropy-moment-projection-exponential-family",
+      "file": "51_finite_entropy_moment_projection_exponential_family.md",
+      "title": "第五十一章　给定矩约束后哪种分布最接近参考分布：相对熵投影、指数族与精确分解"
+    },
+    {
+      "id": "alternating-entropy-marginal-projections-and-scaling-convergence",
+      "file": "52_alternating_entropy_marginal_projections_and_scaling_convergence.md",
+      "title": "第五十二章　交替修正行和列的概率分布是否会收敛：相对熵边缘投影与矩阵缩放"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

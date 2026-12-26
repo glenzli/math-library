@@ -224,6 +224,16 @@
       "title": "第四十二章　给 Haar 系数抛硬币：平方函数与普通 Lp 范数的等价及无条件展开"
     },
     {
+      "id": "dyadic-ultrametric-fractional-energy-haar-eigenvalues",
+      "file": "43_dyadic_ultrametric_fractional_energy_haar_eigenvalues.md",
+      "title": "第四十三章　如果距离改由二分树决定，分数差分能量如何在 Haar 基上精确对角化"
+    },
+    {
+      "id": "dyadic-fractional-heat-semigroup-positive-kernels-and-trace",
+      "file": "44_dyadic_fractional_heat_semigroup_positive_kernels_and_trace.md",
+      "title": "第四十四章　二分谱的指数演化为何保持非负：热半群的层均值表示与热迹增长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

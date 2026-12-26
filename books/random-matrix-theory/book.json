@@ -637,6 +637,106 @@
       "title": "第一百二十五章　酉矩阵幂迹的高斯极限：Schur 正交性与稳定联合矩"
     },
     {
+      "id": "haar-characteristic-polynomial-independent-rank-one-factors",
+      "file": "126_haar_characteristic_polynomial_independent_rank_one_factors.md",
+      "title": "第一百二十六章　Haar 酉阵的特征多项式：秩一递推与独立对数因子"
+    },
+    {
+      "id": "cue-characteristic-polynomial-mellin-moments-growth",
+      "file": "127_cue_characteristic_polynomial_mellin_moments_growth.md",
+      "title": "第一百二十七章　CUE 特征多项式的 Mellin 矩：Gamma 乘积与精确幂阶增长"
+    },
+    {
+      "id": "haar-log-characteristic-analytic-gaussian-field",
+      "file": "128_haar_log_characteristic_analytic_gaussian_field.md",
+      "title": "第一百二十八章　单位圆内的对数特征多项式：随机解析函数与高斯场"
+    },
+    {
+      "id": "cue-log-characteristic-mesoscopic-joint-clt",
+      "file": "129_cue_log_characteristic_mesoscopic_joint_clt.md",
+      "title": "第一百二十九章　靠近单位圆的多点对数场：稳定矩截断与角度碰撞尺度"
+    },
+    {
+      "id": "cue-toeplitz-determinants-finite-szego-bound",
+      "file": "130_cue_toeplitz_determinants_finite_szego_bound.md",
+      "title": "第一百三十章　Toeplitz 行列式与 CUE：从 Schur 基得到有限维指数矩界"
+    },
+    {
+      "id": "strong-szego-limit-h-half-fisher-hartwig-boundary",
+      "file": "131_strong_szego_limit_h_half_fisher_hartwig_boundary.md",
+      "title": "第一百三十一章　强 Szegő 极限：从有限三角多项式延伸到平方可和的半阶边界"
+    },
+    {
+      "id": "orthogonal-polynomial-ensemble-characteristic-products",
+      "file": "132_orthogonal_polynomial_ensemble_characteristic_products.md",
+      "title": "第一百三十二章　实谱系综的特征多项式积：扩充 Vandermonde 行列式"
+    },
+    {
+      "id": "christoffel-weight-transform-palm-kernel",
+      "file": "133_christoffel_weight_transform_palm_kernel.md",
+      "title": "第一百三十三章　改变谱权与固定谱点：Christoffel 变换及投影核降秩"
+    },
+    {
+      "id": "determinantal-ensemble-multiplicative-tilt-void-condition",
+      "file": "134_determinantal_ensemble_multiplicative_tilt_void_condition.md",
+      "title": "第一百三十四章　行列式点系综的乘法倾斜：空区间条件下的投影核"
+    },
+    {
+      "id": "janossy-densities-and-conditional-spectral-mixtures",
+      "file": "135_janossy_densities_and_conditional_spectral_mixtures.md",
+      "title": "第一百三十五章　限制窗口内完整位置分布：Janossy 密度与条件计数的谱混合"
+    },
+    {
+      "id": "cue-microscopic-sine-kernel-gap-limits",
+      "file": "136_cue_microscopic_sine_kernel_gap_limits.md",
+      "title": "第一百三十六章　圆谱的微观正弦核极限：从有限投影到空区间行列式"
+    },
+    {
+      "id": "stationary-gap-derivatives-spacing-repulsion",
+      "file": "137_stationary_gap_derivatives_spacing_repulsion.md",
+      "title": "第一百三十七章　从空区间到相邻间距：平稳谱的导数公式与二次排斥"
+    },
+    {
+      "id": "cue-rare-close-pair-gram-estimates",
+      "file": "138_cue_rare_close_pair_gram_estimates.md",
+      "title": "第一百三十八章　CUE 的极小谱间距：稀少近点对的 Gram 估计"
+    },
+    {
+      "id": "cue-smallest-gaps-poisson-marked-limit",
+      "file": "139_cue_smallest_gaps_poisson_marked_limit.md",
+      "title": "第一百三十九章　最小 CUE 间距的 Poisson 极限与稀有标记计数"
+    },
+    {
+      "id": "haar-unitary-power-spectrum-independent-blocks",
+      "file": "140_haar_unitary_power_spectrum_independent_blocks.md",
+      "title": "第一百四十章　Haar 酉阵整数幂的谱：独立 CUE 小块的精确分解"
+    },
+    {
+      "id": "cue-power-spectra-local-poisson-crossover",
+      "file": "141_cue_power_spectra_local_poisson_crossover.md",
+      "title": "第一百四十一章　酉阵幂谱的局部极限：正弦谱叠加到 Poisson 计数"
+    },
+    {
+      "id": "haar-special-orthogonal-angles-weyl-trigonometric-kernels",
+      "file": "142_haar_special_orthogonal_angles_weyl_trigonometric_kernels.md",
+      "title": "第一百四十二章　Haar 特殊正交矩阵的特征角：实旋转平面与三角投影核"
+    },
+    {
+      "id": "haar-so-microscopic-reflected-sine-edges",
+      "file": "143_haar_so_microscopic_reflected_sine_edges.md",
+      "title": "第一百四十三章　Haar 特殊正交谱的微观端点：反射正弦核与两端独立极限"
+    },
+    {
+      "id": "haar-symplectic-negative-orthogonal-angle-laws",
+      "file": "144_haar_symplectic_negative_orthogonal_angle_laws.md",
+      "title": "第一百四十四章　紧辛群与负行列式正交分量：相同的随机正角谱"
+    },
+    {
+      "id": "classical-compact-group-characteristic-polynomial-moments",
+      "file": "145_classical_compact_group_characteristic_polynomial_moments.md",
+      "title": "第一百四十五章　经典紧群的特征多项式：Chebyshev 平均与特殊实点的精确矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

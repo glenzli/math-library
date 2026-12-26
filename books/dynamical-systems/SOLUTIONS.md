@@ -1963,3 +1963,99 @@ $Uw(x)=e^{2\pi i k(x+\alpha)}=e^{2\pi i k\alpha}w(x)$。若某非零 $L^2$ 函�
 对于任意可测 $E$，中心化指标仍为均值零的实 $L^2$ 函数。若满足 (40.7)，引理40.2产生 $g$，之后与定理40.3相同，取 $w=e^{2\pi i g}$ 便得到 $Uw=e^{2\pi i m_{\mathbb T}(E)}w$。其非零 Fourier 系数强制 $m_{\mathbb T}(E)$ 与某个整数倍 $\alpha$ 模一相等。充分性构造 (40.3) 针对一个半开区间的位置和形状，不能直接推广成只依赖测度的所有可测集合的充分性。
 
 </div>
+
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+只有非零频率 $k=1$ 的系数为一，所以归一化解为
+
+$$
+ u(x)=\frac{e^{2\pi ix}}{e^{2\pi i\alpha}-1}.
+$$
+
+沿轨道相加得到 $S_N f(x)=e^{2\pi ix}(e^{2\pi iN\alpha}-1)/(e^{2\pi i\alpha}-1)$，从而 $\|S_N f\|_\infty\le 2/|e^{2\pi i\alpha}-1|$ 对全部 $N$ 成立。这个估计也可由端点差 (41.2) 和 $2\|u\|_\infty$ 得到。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$f$ 只在频率 $k=\pm1$ 的系数各为 $1/2$。故 $\widehat u(1)=[2(e^{2\pi i\alpha}-1)]^{-1}$、$\widehat u(-1)=\overline{\widehat u(1)}$，其他系数（含零频）均为零，给实值解。由 Parseval，
+
+$$
+ \|u\|_2^2=2\left(\frac1{2\delta_1}\right)^2
+                                    =\frac1{2\delta_1^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+取 $r=1$，则 $r+\nu=3$，定理41.3 给 $u\in H^1$。系数常数 $1/(4c)=5/4$，所以 $\|u\|_{H^1}\le(5/4)\|f\|_{H^3}$。这个结论是由已给的算术指数和函数正则性保证的下限，不排除特定 $f$ 有更光滑的解。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+令 $M=7$。定理41.2 证明中的积分估计先给 $\widehat f(0)=0$，再由有限频率集合上的时间均方平均得到
+
+$$
+ \sum_{k\ne0}\frac{|\widehat f(k)|^2}{|e^{2\pi ik\alpha}-1|^2}
+                                     \le M^2/2=49/2 .
+$$
+
+定理41.1 因此给存在唯一令零频系数为零的 $L^2$ 解。由 Parseval，其平方范数正好为左侧的和，故范数至多 $7/\sqrt2$。其他不归一化解只相差常数。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+$2\alpha=\sqrt5-1$ 最接近整数一（因 $2<\sqrt5<5/2$，它在一与 $3/2$ 之间），故取 $k=2,p=1$，代数乘积为 $1+2-4=-1$。因此 $|2\alpha-1|=1/|2\alpha'-1|=1/(\sqrt5+2)<1$，并由 $\sqrt5+2<6$ 得 $\|2\alpha\|_{\mathbb Z}>1/6$。第41.5节的一般下界可取 $\nu=1,c=1/3$，对 $f\in H^2$ 取 $r=1$，故 $\|u\|_{H^1}\le(3/4)\|f\|_{H^2}$。
+
+</div>
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\ell=3$ 时 $\ell!=6$，所以 $q_3=10^6$。前几项为 $10^{-1}+10^{-2}+10^{-6}$，分子 $110001$。由 (42.3)，$0<\alpha-p_3/q_3<2\cdot10^{-24}$，故 $\|10^6\alpha\|_{\mathbb Z}\le10^6|\alpha-p_3/q_3|<2\cdot10^{-18}$。下一小数项到第 $4!=24$ 位，故乘以 $10^6$ 后仍十分接近整数。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+$N\varepsilon\in[1/2-\varepsilon,1/2]\subseteq[1/4,1/2]$，所以分子 $|e^{2\pi ikN\alpha}-1|=2|\sin(\pi N\varepsilon)|\ge\sqrt2$。分母由 (41.7) 不超过 $2\pi\varepsilon$。有限几何和为 $e_k(x)(e^{2\pi ikN\alpha}-1)/(e^{2\pi ik\alpha}-1)$，因 $|e_k|=1$，其一致范数至少 $\sqrt2/(2\pi\varepsilon)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+当 $j\ge J\ge m+2$，第 $j$ 项的 $m$ 阶导数模不超过 $(2\pi)^m k_j^{m-j}\le(2\pi)^m 2^{-2j}$。对尾部求和得到统一上界
+
+$$
+ (2\pi)^m\sum_{j=J}^{\infty}2^{-2j}
+   =\frac{(2\pi)^m\,2^{-2J}}{1-1/4}.
+$$
+
+随 $J\to\infty$ 趋于零，因此不仅原函数一致收敛，各阶导数也分别一致收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+若存在有界可测解 $u$（方程几乎处处成立），则有限测度的圆周上 $u\in L^2$，与定理42.1 的无解结论矛盾。式 (42.8) 只给 $\|S_N f\|_\infty=o(N)$，不要求其保持有界；(42.7) 给某些很长时间上无界的累积，两者可以同时成立。故一致平均趋零不能推出有界余边界解的存在。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+令
+
+$$
+ u(x)=\sum_{0<|k|\le m}\frac{c_k}{e^{2\pi ik\alpha}-1}e_k(x).
+$$
+
+每个分母非零且仅有限项，故这是零均值三角多项式解，由定理41.1 唯一。对固定 $m,\alpha$，非零频率有限，设 $\delta_{\min}=\min_{0<|k|\le m}|e^{2\pi ik\alpha}-1|>0$，Parseval 给 $\|u\|_2\le\|p\|_2/\delta_{\min}$。若允许 $m$ 增长，不能再把 $\delta_{\min}^{-1}$ 视为固定常数；例如 Diophantine 下界能提供带导数损失的统一估计 (41.9)，而 Liouville 情形的反例表明一般不能从光滑性得到这样的固定阶数控制。
+
+</div>

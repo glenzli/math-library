@@ -139,6 +139,28 @@
 131. [真单块存在句的有限证明与算术真理集的无层界](131_sigma_one_completeness_and_nonarithmetical_truth.md)
 132. [反复加入一致性断言的严格证明进程](132_finite_consistency_progressions_and_effective_limits.md)
 133. [局部反射、统一反射与一致性的不同强度](133_local_uniform_reflection_and_omega_inconsistency.md)
+134. [定义扩张为何增加表达方式而不增加旧语言定理](134_definitional_extensions_and_elimination_of_new_symbols.md)
+135. [Skolem 见证扩张与前束存在量词的消去](135_skolemization_equisatisfiability_and_conservative_witness_extensions.md)
+136. [可定义商结构的解释与公式翻译](136_definable_quotient_interpretations_and_relative_consistency.md)
+137. [从有序自然数半环解释整数环](137_integer_group_completion_as_an_arithmetic_interpretation.md)
+138. [商解释的复合、可定义同构与双向解释](138_composition_of_quotient_interpretations_and_biinterpretability.md)
+139. [非负半环与离散有序整环的双向解释](139_positive_cone_and_integer_ring_biinterpretation.md)
+140. [稠密无端点线性序中的精确量词消去](140_quantifier_elimination_for_dense_linear_orders.md)
+141. [非平凡可除有序交换群的线性量词消去](141_quantifier_elimination_in_divisible_ordered_abelian_groups.md)
+142. [Presburger 算术：同余条件与整数线性量词消去](142_presburger_congruences_and_effective_quantifier_elimination.md)
+143. [Presburger 算术的一元可定义集合与最终周期性](143_presburger_unary_periodicity_and_nondefinability_of_multiplication.md)
+144. [Dickson 引理与非负整数线性方程组](144_dickson_lemma_and_nonnegative_linear_diophantine_systems.md)
+145. [多维 Presburger 可定义集合与半线性表示](145_presburger_semilinear_sets_and_effective_finite_descriptions.md)
+146. [Presburger 可定义函数与剩余类上的最终仿射性](146_presburger_functions_and_eventual_affinity_on_residue_classes.md)
+147. [Presburger 可定义选择与多变量线性增长界](147_presburger_definable_choice_and_multivariable_linear_growth.md)
+148. [数字自动机与整数线性等式的有界进位](148_digit_automata_and_bounded_carry_for_linear_equations.md)
+149. [同步自动机的补零投影与 Presburger 判定](149_synchronous_automata_projection_and_presburger_decision.md)
+150. [代数闭域中的参数多项式消元](150_algebraically_closed_fields_and_parametric_polynomial_elimination.md)
+151. [代数闭域的量词消去、强极小性与可定义闭包](151_quantifier_elimination_and_definable_closure_in_algebraically_closed_fields.md)
+152. [代数闭域中的完全型与多项式素理想](152_algebraically_closed_field_types_and_prime_ideals.md)
+153. [从 Dickson 引理到 Hilbert 基础定理与可数型](153_hilbert_basis_via_dickson_and_omega_stability_of_acf.md)
+154. [超越基、代数扩张嵌入与代数闭域的范畴性](154_transcendence_bases_and_categoricity_of_algebraically_closed_fields.md)
+155. [代数闭域的饱和性与超越次数](155_saturation_and_transcendence_degree_in_algebraically_closed_fields.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -265,3 +287,25 @@
 第一百三十章建立正负算术层可计算预像闭包及统一谓词配对集合的多对一完备性；第一百三十一章证明标准参数有界求值的有限证明、真单块存在完备性、真算术非算术可定义及非递归可枚举。
 
 第一百三十二章建立严格一致性有限进程与有效可枚举的极限、区分可靠与仅一致的扩张；第一百三十三章区分局部和统一反射，证明与标准可靠性及ω一致性的关系和一致但反射扩张不一致的例子。
+
+第一百三十四章建立谓词及总单值函数定义的唯一模型扩充、保守性与复合项消去；第一百三十五章证明 Skolem 见证扩张和前束式化的等可满足性、依赖约束及原语言后承保持。
+
+第一百三十六章建立可定义商结构的项值图、公式翻译、真值引理及相对一致性；第一百三十七章以可消去非负半环的形式差构造离散有序整环，落实算术对环理论的商解释。
+
+第一百三十八章证明商解释复合的维数与显式同构、相对一致性传递及相互解释与可定义恢复的区分；第一百三十九章建立非负锥和形式差环的双向解释、可定义恢复与 PA/非负环归纳的相互转化。
+
+第一百四十章以有限区间交叉条件证明稠密无端点线性序有效量词消去及初等嵌入；第一百四十一章以线性项、正分母及上下界消去证明非平凡可除有序交换群的原语言量词消去，及整数不可消去反例。
+
+第一百四十二章用系数公倍数、同余缩放和最近标准余数位移证明 Presburger 量词消去；第一百四十三章证明闭句可判定完备、一元集合双尾最终周期的充要刻画及平方乘法不可定义。
+
+第一百四十四章以逐坐标偏序的 Dickson 引理、非零极小齐次解和良基归纳证明非负整数线性方程组的有限平移生成；第一百四十五章通过量词消去、松弛变量、同余商和投影证明 Presburger 可定义集合的半线性刻画及有效有限表示算法。
+
+第一百四十六章由一维生成幺半群尾部、图像单值的斜率一致性证明一元 Presburger 部分函数的分剩余类最终仿射刻画；第一百四十七章建立良序可定义选择、多变量线性增长界、小见证及有限纤维计数上界，并区分可定义计数。
+
+第一百四十八章构造同步低位二进制数字自动机，用有界整数进位不变式精确检查固定线性等式；第一百四十九章建立布尔闭包、子集构造、补零存在投影及 Presburger 自动机判定，并证明数字正则语言的严格额外表达能力。
+
+第一百五十章证明代数闭域的公因子避根判据、分支式参数多项式除法和单变量合取消元；第一百五十一章推出完整量词消去、固定特征的完备性和初等嵌入、强极小性，以及模型论代数闭包与正特征纯不可分可定义闭包的精确刻画。
+
+第一百五十二章以参数多项式零关系、张量积极大理想拼合和分式域构造证明完全型与素理想双射；第一百五十三章以分次字典序良基下降和 Dickson 极小首项指数证明 Hilbert 基础定理、理想升链及代数闭域的 omega 稳定性。
+
+第一百五十四章由代数闭包交换性质证明超越基基数唯一，以代数域嵌入延拓完成代数闭域同构分类和不可数范畴性；第一百五十五章通过参数外的有限超越资源及素理想实现证明代数闭域饱和性与超越次数的精确等价关系。

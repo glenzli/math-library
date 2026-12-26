@@ -204,6 +204,16 @@
       "title": "第三十六章　两个凸函数的下确界卷积何时闭且可达到：消去变量的后退方向判据"
     },
     {
+      "id": "closed-convex-perspective-recession-and-epigraph-cone",
+      "file": "37_closed_convex_perspective_recession_and_epigraph_cone.md",
+      "title": "第三十七章　凸函数与尺度变量如何共同保持凸性：闭透视函数及零尺度的后退边界"
+    },
+    {
+      "id": "perspective-support-subgradients-and-proximal-projection",
+      "file": "38_perspective_support_subgradients_and_proximal_projection.md",
+      "title": "第三十八章　从透视函数的对偶集合读出次梯度与近端点：支撑最优面和欧氏投影"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1955,3 +1955,74 @@ $$
 由 Haar 正交归一性，平方系数和为 $\sum_{n\ge1} n^{-3/2}<\infty$，因此级数按任意枚举无条件在 $L^2$ 中收敛（任意剩余项集合的平方范数是相应的平方系数和，随已纳入前若干项而统一趋零）。极限 $f$ 的范数平方正是 $\sum_{n\ge1}n^{-3/2}$。但各项范数为 $n^{-3/4}$，其和发散，因此不是按范数绝对可和的级数。
 
 </div>
+
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由 (43.5) 代入 $\beta=2$，得 $\lambda_j=2^j+(2^j-1)/2=(3\cdot2^j-1)/2$。因此 $\lambda_0=1,\lambda_1=5/2,\lambda_2=11/2,\lambda_3=23/2$。这显示第一尺度固定为一，细尺度以 $2^j$ 增长。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+当 $j\le N=1$，(43.4) 给 $\lambda_{0,1}=1,\lambda_{1,1}=5/2$。当 $j>1$，所有更细尺度均被核截断，故 $\lambda_{2,1}=\lambda_{3,1}=\tfrac12(1+2)=3/2$。高层失去了本格的对半差分项 $\beta^j$，只剩两个保留的粗祖先外部贡献，所以有限截断的特征值不必随 Haar 层单调增加；完整未截断谱才具有严格增加性。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+跨越根的两个半区间时，函数差平方为一，最小共同区间长度为一，故分母为一；同一半内差值为零。两种跨半方向区域面积均为 $1/4$，所以 (43.2) 给 $\mathcal E_s(f)=\tfrac12(1/4+1/4)=1/4$。又 $f=(1+h_{[0,1)})/2$，唯一非零的 Haar 系数为 $1/2$，乘 $\lambda_0=1$ 再平方得 $1/4$。此例只涉及最大二分距离一，核在距离一处与指数 $s$ 无关。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+不同层的 Haar 函数正交归一，所以系数平方和 $\sum_{j\ge0}\beta^{-2j}<\infty$，给 $L^2$ 收敛。由 (43.7)，能量至多 $M_s\sum_j\beta^j\beta^{-2j}=M_s\sum_j\beta^{-j}<\infty$，$M_s=1+[2(\beta-1)]^{-1}$。然而算子定义域要求 $\sum_j\lambda_j^2\beta^{-2j}<\infty$，而 $\lambda_j\ge\beta^j$ 使其中每项至少一，故该和发散，$f$ 不在 $\operatorname{dom}L_s$ 内。这严格区分了二次型和原算子的定义域。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+Parseval 给 $\|f-\bar f\|_2^2=\sum_{j,I}|a_I|^2$。由 (43.6)，在能量有限时两侧差为 $\sum_{j,I}(\lambda_j-1)|a_I|^2$。各项非负，而且 $\lambda_0=1$、$j\ge1$ 时 $\lambda_j>1$，所以差为零当且仅当全部 $j\ge1$ 的系数为零。能量无穷时因 $f\in L^2$ 不可能等号。故等号正好刻画只含常数及唯一零层 Haar 分量的函数。
+
+</div>
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+根 Haar 函数归一，均值零，特征值 $\lambda_0=1$，所以 $T_\tau h=e^{-\tau}h$。平方范数为 $e^{-2\tau}$，由 (43.6) 能量也为 $e^{-2\tau}$，从而范数平方导数 $-2e^{-2\tau}$ 恰等于负两倍能量，核查 (44.12)。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$s=1/2$ 时特征值前几项 $1,5/2,11/2$，且 $\tau=\log2$，所以
+
+$$
+ a_0=1/2,\quad a_1=2^{-5/2},\quad a_2=2^{-11/2}.
+$$
+
+于是 $b_0=1/2$，$b_1=1/2-2^{-5/2}$，$b_2=2^{-5/2}-2^{-11/2}$。三项之和伸缩为 $1-a_2=1-2^{-11/2}<1$，与后续还有严格正权的层均值一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+由 (44.6)，第零层最小共同区间时 $k_\tau=b_0=1-a_0$。第一层时 $k_\tau=b_0+2b_1=1-a_0+2(a_0-a_1)=1+a_0-2a_1$。后者比前者大 $2(a_0-a_1)>0$，因为 $\lambda_1>\lambda_0$ 且 $\tau>0$。这反映共同祖先越细，热核值越大。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$s=1/4$ 给 $1/(2s)=2$，因此存在固定正数 $c,C$ 使 $c\tau^{-2}\le\Theta_{1/4}(\tau)\le C\tau^{-2}$。这里 $\beta=2^{1/2}$，当 $\tau=2^{-k}$ 时，$\log_\beta(1/\tau)=\log_{2^{1/2}}(2^k)=2k$，故 $J=2k$。细节层重数累计到这一层的数量阶为 $2^J=2^{2k}=\tau^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+$f=(1+h_{[0,1)})/2$，所以 (44.1) 给 $T_\tau f=(1+e^{-\tau}h_{[0,1)})/2$。在左半区间取 $(1+e^{-\tau})/2$，右半区间取 $(1-e^{-\tau})/2$。两值均非负，均不超过一，平均值为两值之和的一半即 $1/2$，与初始平均相同。$\tau\to\infty$ 时两值都趋 $1/2$，即均匀常数平衡。
+
+</div>

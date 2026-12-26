@@ -51,6 +51,9 @@
 39. [第三十九章　无理旋转的区间访问频率，怎样通过连分数分母得到有限时间误差](39_continued_fraction_blocks_and_uniform_rotation_discrepancy.md)
 40. [第四十章　无理旋转的哪些区间永远只有有界访问偏差：余界区间与上边界函数的精确刻画](40_bounded_remainder_intervals_and_circle_coboundaries.md)
 
+41. [第四十一章　圆周旋转中的累积误差何时能写成一个端点差：Fourier 上同调方程与小除数界](41_circle_rotation_fourier_cohomology_diophantine_regularities.md)
+42. [第四十二章　为什么无限光滑也未必能消除旋转累积：Liouville 小除数与 Birkhoff 和反例](42_liouville_smooth_coboundary_obstruction_and_birkhoff_growth.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -84,3 +87,5 @@
 第三十七章从无理圆周旋转的稠密性与取整伸缩和建立 Sturmian 机械词的平衡性、非周期、精确 n+1 词复杂度与零熵；第三十八章用 Fourier 平均和连续区间夹逼证明整个符号轨道闭包的统一词频、最小性与唯一遍历，并由两区间交长的显式相关式证明不混合。
 
 第三十九章由连分数逼近与同向网格位移给分母块的统一偏差及全时间贪心分块估计；第四十章构造锯齿函数上边界，并由弱紧性和 Fourier 特征值证明半开区间有界余量的精确长度刻画。
+
+第四十一章从 Fourier 基得到无理旋转上同调方程的平方可积充要条件及 Birkhoff 和均方有界判别，并证 Diophantine 下界的正则性传递；第四十二章构造 Liouville 小除数下的无限光滑无解反例，证明共振累积无界与一致平均趋零可同时成立。

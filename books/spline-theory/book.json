@@ -219,6 +219,16 @@
       "title": "第四十一章　保形插结怎样证明任意次数配点矩阵的全非负和变号缩减"
     },
     {
+      "id": "cardinal-spline-fourier-gram-and-riesz-bounds",
+      "file": "42_cardinal_spline_fourier_gram_and_riesz_bounds.md",
+      "title": "第四十二章　实直线上的均匀样条整移位，为什么具有统一的平方范数稳定性"
+    },
+    {
+      "id": "cardinal-spline-inverse-gram-exponential-duals-and-projection",
+      "file": "43_cardinal_spline_inverse_gram_exponential_duals_and_projection.md",
+      "title": "第四十三章　局部 B 样条的双对偶基为何具有指数衰减，怎样得到无限样条空间的正交投影"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

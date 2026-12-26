@@ -214,6 +214,16 @@
       "title": "第四十章　无理旋转的哪些区间永远只有有界访问偏差：余界区间与上边界函数的精确刻画"
     },
     {
+      "id": "circle-rotation-fourier-cohomology-diophantine-regularities",
+      "file": "41_circle_rotation_fourier_cohomology_diophantine_regularities.md",
+      "title": "第四十一章　圆周旋转中的累积误差何时能写成一个端点差：Fourier 上同调方程与小除数界"
+    },
+    {
+      "id": "liouville-smooth-coboundary-obstruction-and-birkhoff-growth",
+      "file": "42_liouville_smooth_coboundary_obstruction_and_birkhoff_growth.md",
+      "title": "第四十二章　为什么无限光滑也未必能消除旋转累积：Liouville 小除数与 Birkhoff 和反例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

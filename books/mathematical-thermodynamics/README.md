@@ -63,6 +63,9 @@
 49. [第四十九章　相对熵背后的共同凸性：有限概率分布的散度、粗粒化及对偶证书](49_convex_f_divergence_data_processing_and_variational_duality.md)
 50. [第五十章　随机粗粒化的散度下降有多快：折线凸函数与 Dobrushin 收缩系数](50_dobrushin_hinge_divergence_contraction_and_sharp_erasure.md)
 
+51. [第五十一章　给定矩约束后哪种分布最接近参考分布：相对熵投影、指数族与精确分解](51_finite_entropy_moment_projection_exponential_family.md)
+52. [第五十二章　交替修正行和列的概率分布是否会收敛：相对熵边缘投影与矩阵缩放](52_alternating_entropy_marginal_projections_and_scaling_convergence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -102,3 +105,5 @@
 第四十七章从有限态二元混合熵证明 Jensen–Shannon 平方差的 Hilbert 嵌入、度量及尖锐 Hellinger 常数；第四十八章将加权混合熵刻画为来源标签的信息，给出组内外分解、粗粒化的精确损失和等号以及两两几何方差的区别。
 
 第四十九章从概率比的条件平均与 Jensen 凸性建立一般凸散度、粗粒化的精确等号和恢复核、凸共轭对偶以及尖锐 Pinsker 下界；第五十章从带符号折线散度的正负质量与凸函数积分表示证明 Dobrushin 共同收缩界，给出公共标签精确等号、有限块收缩及特定散度的非尖锐情形。
+
+第五十一章研究有限线性矩约束下的相对熵投影、相对内部全支撑、指数族和三项分解；第五十二章精确导出联合概率表逐行逐列的熵投影，证明正参考与边缘约束下交替缩放的整体收敛和唯一最优性。

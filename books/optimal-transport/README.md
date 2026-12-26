@@ -43,6 +43,9 @@
 32. [第三十二章　连续源要送到有限个点，为什么只需调整一组 Laguerre 权重](32_semidiscrete_quadratic_transport_laguerre_dual_weights.md)
 33. [第三十三章　质量没配齐时怎样认证代价缺口，一维 Laguerre 权重又怎样精确求出](33_semidiscrete_mass_residual_certificates_and_interval_hessian.md)
 
+34. [第三十四章　当运输不再看平均代价而是看最大位移：无穷阶 Wasserstein 距离](34_infinity_wasserstein_limit_and_quantile_formula.md)
+35. [第三十五章　有限瓶颈运输的可行阈值，怎样由加权 Hall 条件完整刻画](35_finite_bottleneck_transport_and_weighted_hall_criterion.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十章以加权方差分解和公共位置条件拼接精确化有限输入的高维二次 Wasserstein 重心为多边缘耦合，证明所有重心的有限候选支撑及稀疏最优解界；第三十一章给全表多势对偶证书、最优支撑的强部分坐标交换条件、重心至各输入的不分裂 Lipschitz 最优映射及非紧组质量后验界。
 
 第三十二章由有限权重弱对偶、严格比较超平面、梯度质量残差和零和权重强制有界证明半离散二次传输 Laguerre 最优分配、耦合及连通支撑上的权重唯一性；第三十三章构造精确边缘质量修补、独立代价缺口上界及一维分位数权重差分和带权路径 Hessian，证明局部权重误差证书。
+
+第三十四章在 Polish 空间建立无穷阶 Wasserstein 扩展度量、有限最优耦合存在性、有限阶极限及实直线分位/分布夹逼；第三十五章以有限实容量最大流最小割证明加权 Hall 瓶颈运输判据，等质量的交替路径完全匹配及阈值有限性。

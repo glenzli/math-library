@@ -2484,3 +2484,68 @@ $$
 由 (55.5)，$\log(|T|P_T(t,t))=-\log4-2\log t-\log(1-2t)$。一阶导数是 $-2/t+2/(1-2t)$，令其为零得 $t=1/3$。二阶导数为 $2/t^2+4/(1-2t)^2>0$，所以该点是唯一极小点。在 $t=1/3$ 时二阶导数等于 $18+36=54$。
 
 </div>
+
+
+## 第五十六章习题解答
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+可逆线性映射 $(x,y)\mapsto(x/a,y/b)$ 将矩形映成 $[-1,1]^2$。该正方形的单位圆在四点 $\pm e_1,\pm e_2$ 接触，每点权 $1/2$ 给零一阶矩和二阶矩 $I_2$，由定理56.1 是唯一全局最大内接椭圆。映回原坐标得到中心零、矩阵 $A=\operatorname{diag}(a,b)$，面积 $\pi ab$。这里只给轴对齐候选不能说明没有更大的旋转或平移椭圆；证书通过作用于任意正定矩阵与任意中心的 (56.8) 排除了所有其他候选。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+对接触点 $u_i$，以它在二阶矩等式中左右相乘，得 $1=u_i^{\mathsf T}I_nu_i=\sum_j a_j(u_j\cdot u_i)^2\ge a_i$，故 $a_i\le1$。又 $\sum_i a_i=n$，所以点数至少 $n$。若恰 $n$ 点，则这些点因二阶矩恒等而张成整个空间；$n$ 个张成 $\mathbb R^n$ 的向量线性无关，但 $\sum_i a_i u_i=0$ 是全部系数严格正的非零线性关系，矛盾。因此至少 $n+1$ 点。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+三个向量之和为零。三个外积的对角和分别为 $1+1/4+1/4=3/2$ 与 $0+3/4+3/4=3/2$，两个非对角项的 $\pm\sqrt3/4$ 相消，所以未加权外积和为 $(3/2)I_2$，乘 $2/3$ 正好得 $I_2$。三角形约束为 $x\le1$、$-x/2+\sqrt3 y/2\le1$、$-x/2-\sqrt3 y/2\le1$。后两条切线相交点满足 $y=0,x=-2$，所以反向顶点为 $(-2,0)$，范数为二。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+因为 $K=-K$，椭球 $-c+A\mathbb B$ 与原极大者一样可行且体积相同，唯一性给二者相等。椭球中心唯一，故 $c=-c$ 即 $c=0$。变换 $A^{-1}$ 将极大者映为单位球，所得凸体仍中心对称，由定理56.2 有 $\mathbb B\subseteq A^{-1}K\subseteq\sqrt n\,\mathbb B$。映回即 $A\mathbb B\subseteq K\subseteq\sqrt n\,A\mathbb B$，以 $J(K)=A\mathbb B$ 表示为 $J(K)\subseteq K\subseteq\sqrt n\,J(K)$。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+凸包的支持函数为 $h_K(u)=\max(1,2u_1)$（这里 $u$ 为单位向量），因为线性函数在凸包上之最大值等于生成集上的最大值。前三个所列接触点的第一坐标分别为零、零、负一，均给支持值一；$(1,0)$ 给二，故不是接触方向。如果只用 $(0,1),(0,-1),(-1,0)$ 三点，其正权向量和的第一坐标始终是第三点权重的负数，不可能为零。因此这三点本身不存在严格正权证书；这并未排除从更多其他接触点构造证书的可能。
+
+</div>
+
+## 第五十七章习题解答
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+候选是半径 $\sqrt2$ 的原点中心圆。将矩形缩放 $1/\sqrt2$ 后，其四顶点成为 $(\pm1,\pm1)/\sqrt2$，均在单位圆上，归一矩形位于单位圆内（平方范数至多一）。四向量之和为零，四外积之和为 $2I_2$，每点取权 $1/2$ 给二阶矩 $I_2$。故定理57.1 保证单位圆为唯一最小外接椭圆，映回得到半径 $\sqrt2$ 的圆，面积 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+三个点本来就是单位圆上的接触点，而它们的凸包包含于凸性给出的单位圆内。习题56.3 已核查等权 $2/3$ 的矩条件，故定理57.1 给单位圆为唯一最小外接椭圆。任意一条三角形边的两个端点与原点夹角为 $120^\circ$，从原点到该边直线的垂距是 $\cos60^\circ=1/2$，垂足即边中点。三边到原点距离同为 $1/2$，所以最大原点中心内接圆半径为 $1/2$。这恰等于一般包围界 $1/n$ 在 $n=2$ 时的数值。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+由 (57.7)，$J(K^\circ)=L(K)^\circ=A^{-1}\mathbb B$。两椭球体积分别 $|\mathbb B|\det A$ 与 $|\mathbb B|/\det A$，所以乘积恰为 $|\mathbb B|^2$，与各半轴如何变化无关。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+若单位球最优，必须存在 (57.3) 的有限接触点正权组合。对零一阶矩与 $v$ 作内积，得 $\sum_i a_i u_i\cdot v=0$，但每项严格正，矛盾。若完全无接触点，因 $K$ 紧且 $K\subseteq\mathbb B$，函数 $\|x\|$ 在 $K$ 上最大值 $R<1$，所以半径 $R$ 的原点中心球已包含 $K$ 且体积更小（有内部故 $R>0$），仍表明单位球不最优。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+由中心对称极对偶，$J(K^\circ)=L(K)^\circ=\mathbb B$。$K^\circ$ 同样原点中心对称，应用 John 包围界得 $K^\circ\subseteq\sqrt n\,\mathbb B$。取极体使包含反向，得到 $(\sqrt n\,\mathbb B)^\circ=(1/\sqrt n)\mathbb B\subseteq(K^\circ)^\circ=K$，正是所需结论。
+
+</div>

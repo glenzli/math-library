@@ -125,6 +125,28 @@
 117. [Haagerup 张量的结合性与行列次序的实质差别](117_haagerup_associativity_and_row_column_calculations.md)
 118. [完全有界的代数表示怎样通过一次相似变成星表示](118_cb_homomorphisms_and_paulsen_similarity.md)
 119. [完全有界导子如何通过三角表示找到内实现](119_cb_derivations_and_triangular_representations.md)
+120. [Schatten 范数怎样用奇异值与迹配对来测量矩阵](120_schatten_norms_trace_inequality_and_duality.md)
+121. [从外幂的奇异值乘积到非交换 Hölder 不等式](121_singular_value_product_majorization_and_holder_inequality.md)
+122. [有限迹代数的 Lp 范数怎样从解析条带获得](122_finite_tracial_lp_norms_and_analytic_trace_holder.md)
+123. [多因子迹 Hölder 怎样建立非交换 Lp 的乘法](123_multifactor_trace_holder_and_lp_multiplication.md)
+124. [有限迹的 Lp 插值怎样从两个端点控制中间范数](124_interpolation_of_finite_tracial_lp_maps_and_channel_contractions.md)
+125. [条件期望的 Lp 收敛怎样从迹平方空间推广](125_lp_conditional_expectations_and_monotone_martingale_limits.md)
+126. [Clarkson 不等式如何量化有限迹 Lp 的凸性](126_clarkson_inequality_and_uniform_convexity_of_tracial_lp.md)
+127. [有限迹 Lp 的完整对偶如何由自反性补全](127_tracial_lp_full_duality_reflexivity_and_weak_compactness.md)
+128. [有限迹代数的测度收敛怎样由投影裁切来描述](128_measure_topology_projection_cuts_and_distribution_tails.md)
+129. [测度拓扑的完成如何容纳各个非交换 Lp 空间](129_measure_completion_and_tracial_lp_embeddings.md)
+130. [隶属算子的图投影为何仍可用有限迹测量](130_affiliated_operators_graph_projections_and_measure_cores.md)
+131. [测度 Cauchy 列怎样唯一成为闭隶属算子](131_affiliated_realization_of_measure_completion_and_closed_operations.md)
+132. [无界隶属算子的谱分布与测度 Fatou 不等式](132_affiliated_spectral_distributions_and_measure_fatou.md)
+133. [把 Lp 完备化实现为有限迹幂算子与广义奇异值](133_tracial_lp_realization_and_generalized_singular_values.md)
+134. [从迹重排不等式到 Ky Fan 变分量](134_trace_rearrangement_and_ky_fan_variational_norms.md)
+135. [弱 Lp 空间怎样通过谱尾容纳临界不可积算子](135_weak_tracial_lp_spaces_and_quantile_holder.md)
+136. [自由独立怎样规定不交换观测量的混合矩](136_free_independence_and_reduced_word_moments.md)
+137. [减少自由积怎样把自由独立的矩变成真正的态](137_reduced_free_product_representations_and_traciality.md)
+138. [创建与消去算子如何产生半圆分布](138_fock_creation_operators_and_semicircular_moments.md)
+139. [自由半圆族的混合矩为何由非交叉配对计算](139_free_semicircular_families_and_noncrossing_wick_formula.md)
+140. [自由中心极限定理为什么只留下非交叉配对](140_free_central_limit_theorem_by_word_counting.md)
+141. [非交叉累积量如何把矩序列变成形式 R 变换](141_noncrossing_cumulants_and_formal_r_transform.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -235,3 +257,25 @@
 第一百一十六至一百一十七章构造Haagerup矩形张量范数、Ruan相容性与完全有界函子/乘法；通过密子空间精确因子论证完成结合性，并计算列乘行的算子范数与行乘列的迹范数及交换差异。
 
 第一百一十八至一百一十九章由完全有界夹乘构造Paulsen相似及最优条件数、给不变子空间交换补投影；将导子放进三角代数同态证明完全有界导子的内实现及自伴实现，区分普通有界/无界情形。
+
+第一百二十至一百二十一章由奇异值分解与双次随机重排证明von Neumann迹不等式、Schatten对偶和理想性质，再经外幂乘积主序、对数凸性及奇异矩阵逼近证明有限维非交换Hölder和多项乘积迹界，区分归一/普通迹。
+
+第一百二十二至一百二十三章以有限正规迹代数的复幂解析条带证明两因子迹Hölder及全端点对偶范数，交错收缩归纳得到多因子迹界和乘积Lp范数Hölder，建立完成空间的连续结合乘法和等距对偶嵌入（不冒称完整对偶）。
+
+第一百二十四至一百二十五章证明有限迹Lp映射的解析三线插值与保迹含幺完全正信道全指数收缩，将保迹条件期望延拓于Lp，并借递增/递减迹平方投影及弱紧性证明所有有限p的鞅/交替收敛，构造dyadic无穷范数反例。
+
+第一百二十六至一百二十七章用有限迹Lp三线插值于加减映射证明Clarkson大指数一致凸及显式模量，以Milman–Pettis自反性和Hahn–Banach对偶总性补全所有中间指数的迹对偶、自反弱紧，应用于闭凸最优逼近与大指数弱加强判据。
+
+第一百二十八至一百二十九章证明投影迹维数与谱尾裁切等价、非交换测度加法乘法裁切及Markov；构造有界平移度量及完备拓扑星代数，由尾部一致控制建立乘法，并证明有限Lp到共同测度完成的连续单射及乘法兼容。
+
+第一百三十至一百三十一章建立闭稠密隶属算子的谱裁切及图投影迹维数、大投影图核；从测度Cauchy列同时裁切伴随构造唯一闭隶属算子，实现与测度完成双射及加乘闭包/伴随相容。
+
+第一百三十二至一百三十三章将测度完成距离与闭隶属谱尾等价、尾和积控制和层饼Fatou；由谱裁切与单射证明Lp恰为有限扩展迹幂，建立广义奇异值分位、积分、和积不等式。
+
+第一百三十四至一百三十五章以双投影迹界及层饼证明非交换Hardy–Littlewood迹重排和Ky Fan局部积分精确变分/弱主序，建立弱Lp尾-分位准范数、弱Hölder、强弱嵌入、测度Fatou完备性及有界元非稠密反例。
+
+第一百三十六至一百三十七章建立带态非交换概率、自由独立及中心化约化词混合矩递归和四阶差异；构造GNS约化词Hilbert空间和减少自由积表示，证明自由性、循环性、自由积的忠实正规迹及自由群例。
+
+第一百三十八至一百三十九章构造全Fock创建/消去及Dyck路径Catalan半圆矩和密度/预解变换，证明正交方向生成全代数自由、非交叉Wick配对与首位递推、实线性半圆和及忠实正规真空迹。
+
+第一百四十至一百四十一章用唯一标签消去、非交叉双出现配对和计数误差证明自由CLT矩及谱弱收敛；建立单变量非交叉累积量递归、首块分解及形式R/Cauchy互逆，识别半圆仅二阶累积量。

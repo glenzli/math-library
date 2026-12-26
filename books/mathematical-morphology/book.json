@@ -289,6 +289,16 @@
       "title": "第五十五章　凸多边形的极体怎样由边法向组成：三角形与梯形的最优极化中心"
     },
     {
+      "id": "john-ellipsoid-contact-moments-and-affine-sandwich",
+      "file": "56_john_ellipsoid_contact_moments_and_affine_sandwich.md",
+      "title": "第五十六章　最大体积内接椭球如何由有限接触点决定：John 条件与凸体归一化"
+    },
+    {
+      "id": "loewner-ellipsoid-contact-moments-and-symmetric-polarity",
+      "file": "57_loewner_ellipsoid_contact_moments_and_symmetric_polarity.md",
+      "title": "第五十七章　最小体积外接椭球及其接触矩：Löwner 条件与对称极体对偶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

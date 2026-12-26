@@ -2113,3 +2113,127 @@ $$
 $3/2$ 处的级数为从 $n=1$ 开始的同一列平方倒数，因此 $\psi'(3/2)=\psi'(1/2)-(1/2)^{-2}=\pi^2/2-4$。正好与递推相同。$1/2$ 的计算又与反射式 (39.4) 的结果吻合。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+由 (40.3)，$\Psi''(3)=-2Z_3(3)$、$\Psi'''(2)=6Z_4(2)$。整数值 (40.6) 给
+
+$$
+ \Psi''(3)=-2[\zeta(3)-1-1/8]
+            =-2[\zeta(3)-9/8]<0,
+ \qquad
+ \Psi'''(2)=6[\zeta(4)-1]>0.
+$$
+
+括号内分别是从整数三和二起的正项逆幂和，均严格正。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+有限和为
+
+$$
+ Z_{3,4}(1)=1+1/8+1/27+1/64=2035/1728 .
+$$
+
+由 (40.5)，尾项严格介于 $1/(2\cdot5^2)=1/50$ 与 $1/(2\cdot4^2)=1/32$ 之间。因此 $Z_3(1)=\zeta(3)$ 严格落在 $(2035/1728+1/50,\ 2035/1728+1/32)$ 内。这里所有界均可用有理数精确比较。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+因 $\Gamma(2)=1$，对 (40.7) 微分得到
+
+$$
+ Z_2'(x)=-\int_0^\infty\frac{t^2e^{-xt}}{1-e^{-t}}\,dt.
+$$
+
+零处被积函数绝对值为 $O(t)$，无穷端可用常数倍 $t^2 e^{-\alpha t}$ 控制，其中 $\alpha>0$ 是紧区间的下端点。所以微分具有可积统一支配。又 $\Gamma(3)=2$，由 (40.7) 该积分恰为 $2Z_3(x)$ 的负值，即 $Z_2'=-2Z_3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+由 (40.12)，
+
+$$
+ \Psi'(1/3)+\Psi'(2/3)+\Psi'(1)=9\Psi'(1).
+$$
+
+故两项和为 $8\Psi'(1)=8\zeta(2)=4\pi^2/3$。第39章反射的导数公式给 $\Psi'(1-z)+\Psi'(z)=\pi^2\csc^2(\pi z)$，取 $z=1/3$ 得 $\pi^2/(3/4)=4\pi^2/3$，相符。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+取比值的对数 $L(x)=\log Z_s(x+h)-\log Z_s(x)$，由 (40.9)，$(\log Z_s)'$ 严格增加。所以
+
+$$
+ L'(x)=(\log Z_s)'(x+h)-(\log Z_s)'(x)>0 .
+$$
+
+指数化仍严格增加。另一方面 $Z_s'(x)=-sZ_{s+1}(x)<0$，故 $Z_s(x+h)<Z_s(x)$ 且两者正，比值始终小于一。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$\Gamma(1)=1$，$(1-e^{-t})^0=1$，所以 (41.1) 给 $R_1(x)=\int_0^\infty e^{-xt}dt=1/x$。逐阶微分得 $R_1^{(k)}(x)=(-1)^k k!/x^{k+1}$。Gamma 递推也直接给 $\Gamma(x)/\Gamma(x+1)=1/x$，故完全一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+因为 $0<q=e^{-t/2}<1$，有
+
+$$
+ D_{1/2}(t)=\frac{1-q}{1-q^2}-\frac12
+            =\frac{1-q}{2(1+q)}>0.
+$$
+
+$t\to0^+$ 时 $1-q=t/2+O(t^2)$、$1+q\to2$，所以 $D_{1/2}(t)/t\to1/8$，与 (41.7) 的 $a(1-a)/2$ 在 $a=1/2$ 时的值一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$D_2(t)=(1-e^{-2t})/(1-e^{-t})-2=e^{-t}-1$。由 (41.8) 及提示，
+
+$$
+ \begin{aligned}
+ -g_2(x)
+ &=\int_0^\infty e^{-xt}\frac{1-e^{-t}}t\,dt\\
+ &=\int_0^1\int_0^\infty e^{-(x+s)t}\,dt\,ds\\
+ &=\int_0^1\frac{ds}{x+s}
+   =\log(1+1/x).
+ \end{aligned}
+$$
+
+交换积分由被积函数非负的 Tonelli 定理保证。指数化给 $1/G_2=1+1/x$，与整数递推一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+令 $J=F^pH^q>0$，则 $\log J=p\log F+q\log H$。对任意 $k\ge1$，$(-1)^k(\log J)^{(k)}$ 是两个非负量的正线性组合，故非负，证明对数完全单调性。引理41.2 对 $J$ 取正幂一即得 $J$ 完全单调，也可得到 $J$ 的任意正幂完全单调。无须逐阶展开原乘积。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+整数步递推给 $\Gamma(x+3)=x(x+1)(x+2)\Gamma(x)$，故
+
+$$
+ G_3(x)=\frac{x^2}{(x+1)(x+2)},\qquad
+ 1/G_3(x)=1+\frac3x+\frac2{x^2}.
+$$
+
+倒数是正的常数加正系数的逆幂，所以完全单调，严格下降趋一，并且大于一。因而 $G_3$ 严格增加且小于一，与 $a>1$ 的定理41.1 一致。取倒数展开得 $G_3(x)=1-3/x+O(x^{-2})$，首阶系数 $-3$ 正是 $a(1-a)/2$ 于 $a=3$ 的值。
+
+</div>

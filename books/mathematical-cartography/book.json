@@ -239,6 +239,16 @@
       "title": "第四十五章　当球面求积仅比秩下界多一个节点时，缺失的一维空间如何约束全部夹角"
     },
     {
+      "id": "positive-cubature-compact-moments-and-affine-compression",
+      "file": "46_positive_cubature_compact_moments_and_affine_compression.md",
+      "title": "第四十六章　把任意球面正测度的多项式积分压缩到有限节点：矩凸包与仿射消元"
+    },
+    {
+      "id": "spherical-polynomial-approximate-identity-and-cubature-error",
+      "file": "47_spherical_polynomial_approximate_identity_and_cubature_error.md",
+      "title": "第四十七章　精确积分多项式为什么足以逼近一般球面函数：正核逼近与求积误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

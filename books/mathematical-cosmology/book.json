@@ -219,6 +219,16 @@
       "title": "第四十一章　改变不同角谱块的能量会怎样改变长短，等值线长度的二次 Gaussian 投影能否精确求出"
     },
     {
+      "id": "spherical-zonal-kernel-legendre-multipliers-and-positivity",
+      "file": "42_spherical_zonal_kernel_legendre_multipliers_and_positivity.md",
+      "title": "第四十二章　只依赖球面夹角的积分核为何是逐角阶乘子"
+    },
+    {
+      "id": "spherical-heat-kernel-semigroup-and-trace-asymptotics",
+      "file": "43_spherical_heat_kernel_semigroup_and_trace_asymptotics.md",
+      "title": "第四十三章　球面热核为什么既按角阶指数衰减，又必须处处非负"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

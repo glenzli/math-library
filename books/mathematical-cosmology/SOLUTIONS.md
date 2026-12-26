@@ -2211,3 +2211,101 @@ $$
 若 $|A|>|B|$ 没有零线，长度为零；等号的情况概率为零。独立非退化系数使 $|A|<|B|$ 与 $|A|>|B|$ 都有正概率，因此长度并非几乎必然的同一常数，与例题41.5的严格正方差下界一致。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+由 $t^2=\frac13P_0(t)+\frac23P_2(t)$，利用 Legendre 正交性 $\frac12\int_{-1}^1P_jP_\ell=\delta_{j\ell}/(2\ell+1)$，得 $\lambda_0=1/3,\lambda_2=(2/3)/5=2/15$，其余乘子为零。亦可直接积分 $\frac12\int t^2=1/3$、$\frac12\int t^2(3t^2-1)/2=2/15$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+由 (42.4) 和正交关系，$\lambda_\ell(P_j)=\delta_{j\ell}/(2j+1)$。因此 $T_{P_j}$ 仅保留 $\mathcal H_j$ 分量并乘 $1/(2j+1)$，即是到该空间的正交投影算子的 $1/(2j+1)$ 倍。也可直接从加法核 (42.2) 的比例关系看到。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+由 $\mathcal P_\ell(x,y)=\sum_m Z_{\ell m}(x)Z_{\ell m}(y)$ 与各 $Z_{\ell m}$ 的正交归一性，
+
+$$
+ \int \mathcal P_\ell(x,y)^2d\sigma(y)
+ =\sum_mZ_{\ell m}(x)^2=\mathcal P_\ell(x,x)=2\ell+1.
+$$
+
+再把核替换为 $(2\ell+1)P_\ell(x\cdot y)$，并用内积变量在 $[-1,1]$ 上密度为 $1/2$，得 $(2\ell+1)^2\frac12\int_{-1}^1P_\ell(t)^2dt=2\ell+1$，即 $\frac12\int P_\ell^2=1/(2\ell+1)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+对 $t\in[-1,1]$，$k(t)\ge1-1/2=1/2>0$，所以若 $f\ge0$，积分 (42.3) 的被积函数非负，得到 $T_kf\ge0$。但 $k=P_0-\frac12 P_1$，由 (42.4) 给 $\lambda_0=1,\lambda_1=-1/6$，其余为零。第一个非零角阶乘子为负，所以由推论42.3，不是半正定算子。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+对任意给定 $t\in[-1,1]$ 选两个球面点 $x,y$ 使 $x\cdot y=t$。有限核矩阵的半正定性给
+
+$$
+ \begin{pmatrix}k(1)&k(t)\\k(t)&k(1)\end{pmatrix}\succeq0 .
+$$
+
+以 $(1,1)^{\mathsf T}$ 和 $(1,-1)^{\mathsf T}$ 作二次型测试，分别给 $2(k(1)+k(t))\ge0$、$2(k(1)-k(t))\ge0$。因此 $-k(1)\le k(t)\le k(1)$，即所求。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+零角阶的乘子为一，第一角阶为 $e^{-2t}$，第二角阶为 $e^{-6t}$。于是 $H_t f=3+e^{-2t}Y_1+2e^{-6t}Y_2$。两个非零角阶互相正交，且各函数单位范数，所以
+
+$$
+ \|H_tf-3\|_2^2=e^{-4t}+4e^{-12t}.
+$$
+
+这也说明不同角阶的能量有不同的精确衰减时标。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+由对称性和 (43.3)，对固定 $y$，$\int k_t(x,y)d\sigma(x)=1$。因连续 $f$ 有界，可交换积分，
+
+$$
+ \int H_tf(x)d\sigma(x)=\int f(y)\left(\int k_t(x,y)d\sigma(x)\right)d\sigma(y)
+ =\int f\,d\sigma.
+$$
+
+对每个 $x$，$k_t(x,y)d\sigma(y)$ 是概率测度，所以由 Cauchy–Schwarz
+$|H_tf(x)|^2\le\int k_t(x,y)|f(y)|^2d\sigma(y)$。对 $x$ 积分再用另一变量质量一，即 $\|H_tf\|_2^2\le\|f\|_2^2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+$H_tf=0$ 的 Fourier–球谐分量满足 $e^{-t\ell(\ell+1)}f_\ell=0$，每个乘子严格正，所以全部 $f_\ell=0$，完备性给 $f=0$。然而任取每个角阶的单位球谐 $Z_\ell$，有 $\|Z_\ell\|_2=1$ 且 $\|H_tZ_\ell\|_2=e^{-t\ell(\ell+1)}\to0$。若存在有界逆（甚至只在其像上的有界逆），就应有 $1=\|Z_\ell\|_2\le C\|H_tZ_\ell\|_2$，矛盾。因此无有界逆，不能将纯数学热平滑的形式逆当作有界算子。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+三层部分迹为
+
+$$
+ \Theta_{\le2}(t)=1+3e^{-2t}+5e^{-6t},
+$$
+
+因为相应特征值重数为一、三、五。真实热迹后续每项 $(2\ell+1)e^{-t\ell(\ell+1)}$（$\ell\ge3$）均严格正，因此 $t>0$ 时真实迹严格大于部分迹。部分迹只说明这些低角阶的有限贡献，并不近似计入全部小时间高阶增长。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+由第43.4节，对角核恒为 $\Theta(t)$，且规范化测度质量一，所以 $\int k_t(x,x)d\sigma(x)=\Theta(t)$。乘 $t$ 并取极限由 (43.9) 得一。若使用面积测度写核，$\widetilde k_t(x,x)=\Theta(t)/(4\pi)$，所以固定点的 $t\widetilde k_t(x,x)$ 极限为 $1/(4\pi)$。而对全球面积积分乘 $t$ 仍趋一，因为规范化因子被面积测度总质量抵消。
+
+</div>

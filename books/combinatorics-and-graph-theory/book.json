@@ -2654,6 +2654,96 @@
       "file": "526_smooth_games_coarse_correlated_equilibrium_no_regret_efficiency.md"
     },
     {
+      "id": "equal-cost-sharing-and-potential",
+      "title": "第五百二十七章　共享资源的成本分摊：调和势函数与最优均衡",
+      "file": "527_equal_cost_sharing_and_potential.md"
+    },
+    {
+      "id": "submodular-cost-games-and-shapley-value",
+      "title": "第五百二十八章　次模成本博弈：合作核心与 Shapley 边际分摊",
+      "file": "528_submodular_cost_games_and_shapley_value.md"
+    },
+    {
+      "id": "balanced-collections-and-core-duality",
+      "title": "第五百二十九章　联盟的平衡条件：用线性规划检测核心是否为空",
+      "file": "529_balanced_collections_and_core_duality.md"
+    },
+    {
+      "id": "assignment-games-matching-core-and-dual-prices",
+      "title": "第五百三十章　二部指派合作博弈：最大权匹配、核心与对偶价格",
+      "file": "530_assignment_games_matching_core_and_dual_prices.md"
+    },
+    {
+      "id": "indivisible-goods-ef1-round-robin-envy-cycles",
+      "title": "第五百三十一章　不可分物品的公平分配：轮选、单件消嫉妒与嫉妒环",
+      "file": "531_indivisible_goods_ef1_round_robin_envy_cycles.md"
+    },
+    {
+      "id": "maximin-share-singletons-bag-filling",
+      "title": "第五百三十二章　最大最小份额：大件先分与小件袋填充",
+      "file": "532_maximin_share_singletons_bag_filling.md"
+    },
+    {
+      "id": "maximum-nash-welfare-ef1-pareto",
+      "title": "第五百三十三章　最大 Nash 福利：不可分物品的公平与 Pareto 效率",
+      "file": "533_maximum_nash_welfare_ef1_pareto.md"
+    },
+    {
+      "id": "fractional-nash-welfare-fisher-prices",
+      "title": "第五百三十四章　可分物品的 Nash 福利：对数最优化与 Fisher 价格",
+      "file": "534_fractional_nash_welfare_fisher_prices.md"
+    },
+    {
+      "id": "single-parameter-monotonicity-payment-identity",
+      "title": "第五百三十五章　单参数分配的激励相容性：单调规则与支付积分",
+      "file": "535_single_parameter_monotonicity_payment_identity.md"
+    },
+    {
+      "id": "combinatorial-allocation-vcg-pivot",
+      "title": "第五百三十六章　组合分配中的 Groves 规则：福利最大化与外部性转移",
+      "file": "536_combinatorial_allocation_vcg_pivot.md"
+    },
+    {
+      "id": "graph-pebbling-distance-potential-paths",
+      "title": "第五百三十七章　图上的卵石移动：距离势函数与路径的精确阈值",
+      "file": "537_graph_pebbling_distance_potential_paths.md"
+    },
+    {
+      "id": "tree-pebbling-exact-rooted-capacity",
+      "title": "第五百三十八章　树上的精确卵石数：根容量、子树分解与路径分区",
+      "file": "538_tree_pebbling_exact_rooted_capacity.md"
+    },
+    {
+      "id": "complete-multipartite-pebbling-capacity",
+      "title": "第五百三十九章　完全多部图的卵石容量：配对数量与奇偶势",
+      "file": "539_complete_multipartite_pebbling_capacity.md"
+    },
+    {
+      "id": "complete-multipartite-pebbling-threshold",
+      "title": "第五百四十章　完全多部图的多卵石阈值：两类极端分布",
+      "file": "540_complete_multipartite_pebbling_threshold.md"
+    },
+    {
+      "id": "optimal-path-pebbling-smoothing",
+      "title": "第五百四十一章　最优卵石摆放：路径上的平滑引理与三点分组",
+      "file": "541_optimal_path_pebbling_smoothing.md"
+    },
+    {
+      "id": "fractional-optimal-pebbling-lp-symmetry",
+      "title": "第五百四十二章　分数卵石的最优摆放：距离矩阵、线性规划与图对称性",
+      "file": "542_fractional_optimal_pebbling_lp_symmetry.md"
+    },
+    {
+      "id": "m-convex-exchange-local-global",
+      "title": "第五百四十三章　离散 M 凸性：交换不等式与局部全局最优",
+      "file": "543_m_convex_exchange_local_global.md"
+    },
+    {
+      "id": "integer-polymatroid-bases-separable-convex",
+      "title": "第五百四十四章　整数多拟阵基的双向交换：紧集证书与可分凸分配",
+      "file": "544_integer_polymatroid_bases_separable_convex.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
