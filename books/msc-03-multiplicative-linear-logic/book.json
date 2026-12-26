@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-03-multiplicative-linear-logic",
+  "title": "直觉主义线性逻辑的乘法片段",
+  "description": "用有限多重集定义乘法相继式，证明切消去和有限搜索，并建立交换剩余有序幺半群的模型完备性。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "multiplicative-sequents-and-resource-balance",
+      "file": "01_multiplicative_sequents_and_resource_balance.md",
+      "title": "第一章　用多重集记录乘法相继式"
+    },
+    {
+      "id": "cut-elimination-and-finite-proof-search",
+      "file": "02_cut_elimination_and_finite_proof_search.md",
+      "title": "第二章　切消去与有限的倒推搜索"
+    },
+    {
+      "id": "commutative-residuated-monoids-and-completeness",
+      "file": "03_commutative_residuated_monoids_and_completeness.md",
+      "title": "第三章　交换剩余有序幺半群与完备性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
