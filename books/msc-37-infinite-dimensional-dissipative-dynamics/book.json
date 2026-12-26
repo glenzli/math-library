@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-37-infinite-dimensional-dissipative-dynamics",
+  "title": "无限维耗散动力系统",
+  "description": "从对角热半群、紧化和吸收集到全局吸引子的构造与完整有界轨道。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "heat-semigroups-and-absorbing-sets",
+      "file": "01_heat_semigroups_and_absorbing_sets.md"
+    },
+    {
+      "id": "global-attractors-and-bounded-complete-trajectories",
+      "file": "02_global_attractors_and_bounded_complete_trajectories.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
