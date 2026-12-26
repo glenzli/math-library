@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-40-operator-valued-summability",
+  "title": "算子值矩阵求和",
+  "description": "算子行范数、正则矩阵、正交输入与弱极限。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "row-group-norms-and-regularity",
+      "title": "第一章　怎样判断算子矩阵传递极限",
+      "file": "01_row_group_norms_and_regularity.md"
+    },
+    {
+      "id": "orthogonal-rows-and-weak-limits",
+      "title": "第二章　正交方向怎样改变行范数与收敛",
+      "file": "02_orthogonal_rows_and_weak_limits.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
