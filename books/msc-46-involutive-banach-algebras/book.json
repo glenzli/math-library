@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-involutive-banach-algebras",
+  "title": "带对合的 Banach 代数",
+  "description": "从群卷积和对合构造 Banach 代数，再由正泛函与自伴平方根证明 GNS 表示。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "banach-star-algebras-and-group-convolution",
+      "file": "01_banach_star_algebras_and_group_convolution.md",
+      "title": "第一章　把群的乘法延伸到绝对可和系数"
+    },
+    {
+      "id": "positive-functionals-and-gns-representation",
+      "file": "02_positive_functionals_and_gns_representation.md",
+      "title": "第二章　怎样从正读数构造内积和表示"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
