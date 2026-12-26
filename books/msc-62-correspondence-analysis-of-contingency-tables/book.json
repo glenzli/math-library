@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-correspondence-analysis-of-contingency-tables",
+  "title": "列联表的对应分析",
+  "description": "从列联表的轮廓与 χ² 距离推导惯量、奇异值坐标、双向重心与精确重构。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "profiles-chi-square-distance-and-inertia",
+      "file": "01_profiles_chi_square_distance_and_inertia.md",
+      "title": "第一章　把列联表的行轮廓画到同一个空间"
+    },
+    {
+      "id": "barycentric-coordinates-and-reconstruction",
+      "file": "02_barycentric_coordinates_and_reconstruction.md",
+      "title": "第二章　用重心坐标还原格子里的关联"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

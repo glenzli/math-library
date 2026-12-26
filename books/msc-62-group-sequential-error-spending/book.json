@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-group-sequential-error-spending",
+  "title": "组序贯检验的错误率花费",
+  "description": "从有限高斯增量递归确定上边界，计算预定查看时点的功效和平均用量。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "gaussian-increments-and-finite-boundaries",
+      "file": "01_gaussian_increments_and_finite_boundaries.md",
+      "title": "第一章　两次查看的数据怎样合在一起"
+    },
+    {
+      "id": "information-spending-power-and-sample-size",
+      "file": "02_information_spending_power_and_sample_size.md",
+      "title": "第二章　把误拒概率分给多少次查看"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

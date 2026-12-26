@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-locally-stationary-time-series",
+  "title": "局部平稳时间序列",
+  "description": "从时变一阶自回归证明平稳近似，并给出局部协方差和自回归系数的窗口估计。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "frozen-time-autoregression", "file": "01_frozen_time_autoregression.md"},
+    {"id": "local-covariance-and-window-width", "file": "02_local_covariance_and_window_width.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

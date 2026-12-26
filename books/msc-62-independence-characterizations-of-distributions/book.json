@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-independence-characterizations-of-distributions",
+  "title": "由独立性刻画正态与 Gamma 分布",
+  "description": "有二阶矩的 Kac–Bernstein 和差刻画与处处正的光滑密度的 Lukacs 和比例刻画。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "independent-sum-and-difference",
+      "file": "01_independent_sum_and_difference.md",
+      "title": "第一章　和与差同时独立时，原变量是什么分布"
+    },
+    {
+      "id": "independent-sum-and-proportion",
+      "file": "02_independent_sum_and_proportion.md",
+      "title": "第二章　总和与份额独立时，原密度是什么形状"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
