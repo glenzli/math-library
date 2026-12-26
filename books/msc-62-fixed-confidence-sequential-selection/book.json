@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-fixed-confidence-sequential-selection",
+  "title": "固定置信的序贯选优",
+  "description": "用可和误差额度证明同步淘汰的安全性、正确停止与依均值差距的读数上界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "summable-budgets-and-safe-elimination",
+      "file": "01_summable_budgets_and_safe_elimination.md",
+      "title": "第一章　边测边淘汰，什么时候可以停"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

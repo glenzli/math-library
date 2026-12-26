@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-small-area-estimation",
+  "title": "小域估计与 Fay–Herriot 模型",
+  "description": "连接抽样调查的地区直接估计与共同回归，证明小域的最佳线性无偏预测，并分析平衡方差情形。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "area-model-and-linear-unbiased-prediction", "file": "01_area_model_and_linear_unbiased_prediction.md"},
+    {"id": "balanced-variance-estimation-and-empirical-prediction", "file": "02_balanced_variance_estimation_and_empirical_prediction.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
