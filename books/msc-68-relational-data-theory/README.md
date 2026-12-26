@@ -24,3 +24,8 @@
 
 8. [交错的读写何时等价于依次完成](08_transaction_schedules_and_conflict_serializability.md)用相邻交换与优先图判定冲突可串行化，并区分读源和读值。
 9. [用锁点确定串行次序，用资源全序排除循环等待](09_two_phase_locking_and_deadlock.md)以共享锁和独占锁证明两阶段锁的串行化保证，再核对资源全序排除死锁的前提。
+
+## 递归查询
+
+10. [规则递归时怎样得到最小的关系答案](10_positive_datalog_and_least_fixed_points.md)从活跃域与正规则出发，证明逐轮推导得到最小不动点，并用有限证明树和路径长度解释首次出现的轮次。
+11. [怎样只用新事实推动递归](11_seminaive_evaluation_and_delta_joins.md)按规则中第一个新事实的位置划分连接，证明半朴素计算与直接计算逐轮等价。

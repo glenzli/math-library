@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-93-linear-system-identification",
+  "title": "怎样从有限数据辨识线性系统",
+  "description": "从可见状态的满秩回归到无噪脉冲的移位 Hankel 实现。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "导读" },
+    { "id": "measured-state-data-and-rank", "file": "01_measured_state_data_and_rank.md", "title": "第一章　看得见每次状态，记录要有多丰富才够" },
+    { "id": "impulse-data-and-shifted-hankel-realization", "file": "02_impulse_data_and_shifted_hankel_realization.md", "title": "第二章　看不见状态时，怎样从脉冲读数重建模型" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

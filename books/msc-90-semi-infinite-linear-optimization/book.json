@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-90-semi-infinite-linear-optimization",
+  "title": "半无限线性规划：连续约束与有限证书",
+  "description": "证明紧指标约束的有限活动证书和交换法收敛，构造可复算的可行上界及非有限终止算例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "continuous-constraints-and-finite-active-certificates",
+      "file": "01_continuous_constraints_and_finite_active_certificates.md",
+      "title": "第一章　量程上的要求都要满足，最优值由哪几条决定"
+    },
+    {
+      "id": "constraint-exchange-and-accuracy-certificates",
+      "file": "02_constraint_exchange_and_accuracy_certificates.md",
+      "title": "第二章　每次添加一条最违约束，能把误差压到多小"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

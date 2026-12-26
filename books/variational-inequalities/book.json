@@ -169,6 +169,11 @@
       "title": "第三十一章　当移动凸约束突然跳跃，如何用投影规则定义与逼近有界变差扫掠解"
     },
     {
+      "id": "linear-complementarity-and-p-matrices",
+      "file": "32_linear_complementarity_and_p_matrices.md",
+      "title": "第三十二章　从归零的坐标判定线性互补的解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
