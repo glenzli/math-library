@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-hensel-lifting-over-complete-valuation-rings",
+  "title": "完备离散赋值环上的 Hensel 提升",
+  "description": "证明完备离散赋值环中的单根提升、赋值加强形式和互素因子提升，给出有限层计算与边界反例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "hensel-lifting",
+      "file": "01_simple_roots_and_coprime_factorizations.md",
+      "title": "第一章　把根和互素因子逐阶提升"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
