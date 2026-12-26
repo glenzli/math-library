@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-47-hardy-composition-operators",
+  "title": "Hardy 空间上的复合算子",
+  "description": "用 Poisson 核和再生核分析 Hardy 复合算子的有界性与紧性，并比较两个边界接触符号。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hardy-space-and-bounded-composition",
+      "file": "01_hardy_space_and_bounded_composition.md",
+      "title": "第一章　把圆盘重新取点，平方平均会放大多少"
+    },
+    {
+      "id": "reproducing-kernels-and-compactness",
+      "file": "02_reproducing_kernels_and_compactness.md",
+      "title": "第二章　符号接触单位圆周时，哪些复合算子仍然紧"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
