@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-banach-manifolds",
+  "title": "Banach 流形与非线性微分",
+  "description": "用序列与函数空间中的具体方程学习 Fréchet 微分、Banach 流形坐标和分裂隐函数定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "frechet-calculus-and-tangents",
+      "file": "01_frechet_calculus_and_tangents.md",
+      "title": "第一章　从范数余项到球面的切向量"
+    },
+    {
+      "id": "inverse-and-split-implicit-functions",
+      "file": "02_inverse_and_split_implicit_functions.md",
+      "title": "第二章　局部求逆、分裂与解集"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

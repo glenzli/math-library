@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-58-lie-groupoids",
+  "title": "Lie 群胚与局部对称",
+  "description": "从箭头的源靶与复合出发，学习 Lie 群胚、局部双截面和光滑局部变换的芽。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "arrows-and-fiber-products",
+      "file": "01_arrows_and_fiber_products.md",
+      "title": "第一章　有源有靶的箭头怎样复合"
+    },
+    {
+      "id": "bisections-and-germs",
+      "file": "02_bisections_and_germs.md",
+      "title": "第二章　局部双截面与变换的芽"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

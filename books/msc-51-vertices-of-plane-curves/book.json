@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-vertices-of-plane-curves",
+  "title": "平面曲线的顶点",
+  "description": "从支撑函数和闭合矩条件出发，证明正曲率严格凸平面曲线的四顶点定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "support-functions-and-normal-angle",
+      "file": "01_support_functions_and_normal_angle.md",
+      "title": "第一章　沿外法向的方向测量凸曲线"
+    },
+    {
+      "id": "four-vertex-theorem",
+      "file": "02_four_vertex_theorem.md",
+      "title": "第二章　凸闭曲线为何至少有四个顶点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-affine-group-schemes",
+  "title": "仿射群概形",
+  "description": "从点函子和坐标 Hopf 代数出发，讨论仿射群概形、核、基变换与非约化实例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "points-functors-and-hopf-algebras",
+      "file": "01_points_functors_and_hopf_algebras.md",
+      "title": "第一章　群律如何写进坐标环"
+    },
+    {
+      "id": "kernels-base-change-and-infinitesimal-points",
+      "file": "02_kernels_base_change_and_infinitesimal_points.md",
+      "title": "第二章　群概形的核与非约化纤维"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

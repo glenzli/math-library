@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-57-homology-manifolds",
+  "title": "局部同调与同调流形",
+  "description": "用相对同调、顶点链接和实射影开锥区分欧氏邻域与具有同一局部同调的空间。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "local-homology-and-links",
+      "title": "第一章　删去一点以后，链接留下什么",
+      "file": "01_local_homology_and_links.md"
+    },
+    {
+      "id": "homology-manifolds-and-projective-cones",
+      "title": "第二章　同调流形与锥顶的两种检验",
+      "file": "02_homology_manifolds_and_projective_cones.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-distance-geometry",
+  "title": "有限距离几何",
+  "description": "从有限平方距离表的欧氏实现与最小维数出发，计算单形体积，并用锚点精确重建未知点。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "euclidean-distance-matrices",
+      "title": "第一章　有限距离表什么时候来自欧氏空间",
+      "file": "01_euclidean_distance_matrices.md"
+    },
+    {
+      "id": "simplex-volumes-and-anchor-reconstruction",
+      "title": "第二章　单形体积与锚点重建",
+      "file": "02_simplex_volumes_and_anchor_reconstruction.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

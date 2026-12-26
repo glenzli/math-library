@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-curve-shortening-flow",
+  "title": "平面曲线缩短流",
+  "description": "从平面闭曲线的周长变分进入曲线缩短流，推导面积律、圆的收缩解和局部图像方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "arclength-and-first-variation",
+      "file": "01_arclength_and_first_variation.md",
+      "title": "第一章　用弧长和曲率测量周长的变化"
+    },
+    {
+      "id": "curve-shortening-and-graphs",
+      "file": "02_curve_shortening_and_graphs.md",
+      "title": "第二章　从收缩的圆到图像扩散"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

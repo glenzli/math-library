@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-14-real-algebraic-geometry",
+  "title": "实代数几何",
+  "description": "从实多项式的符号分解出发，研究实代数集、半代数集与低次纤维的投影。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "polynomial-signs-and-semialgebraic-sets",
+      "file": "01_polynomial_signs_and_semialgebraic_sets.md",
+      "title": "第一章　多项式的符号怎样截出一条曲线分支"
+    },
+    {
+      "id": "quadratic-fibers-and-projection",
+      "file": "02_quadratic_fibers_and_projection.md",
+      "title": "第二章　投影怎样保留二次方程的退化纤维"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

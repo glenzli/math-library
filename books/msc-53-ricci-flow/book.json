@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-53-ricci-flow",
+  "title": "Ricci 流",
+  "description": "从圆球与乘积度量的显式演化进入 Ricci 流，推导体积变分和曲面的共形扩散方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "ricci-flow-metric-and-volume",
+      "file": "01_ricci_flow_metric_and_volume.md",
+      "title": "第一章　让度量随曲率演化"
+    },
+    {
+      "id": "surface-ricci-flow-and-area",
+      "file": "02_surface_ricci_flow_and_area.md",
+      "title": "第二章　曲面上的共形扩散与面积律"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

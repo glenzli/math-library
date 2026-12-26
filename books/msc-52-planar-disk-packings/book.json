@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-52-planar-disk-packings",
+  "title": "平面等圆盘堆积",
+  "description": "建立圆盘的有限窗口密度，用格点基本胞和饱和堆积的空圆剖分证明平面上的精确密度上界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lattice-packings-and-density",
+      "title": "第一章　从观察窗数到格点基本胞",
+      "file": "01_lattice_packings_and_density.md"
+    },
+    {
+      "id": "saturation-empty-circles-and-thue",
+      "title": "第二章　空圆怎样限制非格点堆积",
+      "file": "02_saturation_empty_circles_and_thue.md"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

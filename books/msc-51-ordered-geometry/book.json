@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-51-ordered-geometry",
+  "title": "有序几何",
+  "description": "在任意有序域的仿射模型中研究介于关系、非阿基米德线序、半平面及 Pasch 截线性质。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "ordered-fields-and-betweenness",
+      "file": "01_ordered_fields_and_betweenness.md",
+      "title": "第一章　从仿射直线的介于关系读出方向"
+    },
+    {
+      "id": "half-planes-and-pasch",
+      "file": "02_half_planes_and_pasch.md",
+      "title": "第二章　直线怎样截过三角形"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

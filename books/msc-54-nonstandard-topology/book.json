@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-54-nonstandard-topology",
+  "title": "度量空间的非标准拓扑",
+  "description": "用固定自由超滤构造度量超幂，以单子和标准部分研究连续性与紧致性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "metric-ultrapowers-and-monads",
+      "file": "01_metric_ultrapowers_and_monads.md",
+      "title": "第一章　怎样把一个序列变成一个点"
+    },
+    {
+      "id": "continuity-and-compactness",
+      "file": "02_continuity_and_compactness.md",
+      "title": "第二章　单子怎样判定连续性与紧致性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
