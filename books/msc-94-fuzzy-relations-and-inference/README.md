@@ -9,3 +9,8 @@
 3. [从合成结果的上限反推允许的输入](03_residuation_and_constraints.md)
 
 [习题解答](SOLUTIONS.md)
+
+前面各章用阈值解释关系上的程度值。第四章把单个状态的程度值提升为事件的可能性与必要性，并说明它们在什么意义下可以给概率划界。第五章从得分达到门槛的项目集合出发，用有限容量及其 Sugeno 积分给出一个综合等级。
+
+4. [由单个状态的可能性给事件划界](04_possibility_and_necessity_measures.md)
+5. [从各项分数的截集读出综合等级](05_sugeno_integral_and_score_cuts.md)

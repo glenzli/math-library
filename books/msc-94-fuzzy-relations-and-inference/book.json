@@ -29,6 +29,16 @@
       "title": "第三章　从合成结果的上限反推允许的输入"
     },
     {
+      "id": "possibility-and-necessity-measures",
+      "file": "04_possibility_and_necessity_measures.md",
+      "title": "第四章　由单个状态的可能性给事件划界"
+    },
+    {
+      "id": "sugeno-integral-and-score-cuts",
+      "file": "05_sugeno_integral_and_score_cuts.md",
+      "title": "第五章　从各项分数的截集读出综合等级"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
