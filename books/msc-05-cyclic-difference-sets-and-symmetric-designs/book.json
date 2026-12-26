@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-05-cyclic-difference-sets-and-symmetric-designs",
+  "title": "循环差集与对称区组设计",
+  "description": "由循环差集发展对称区组设计，在三次有限域扩张中用迹构造 Singer 差集。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "cyclic-difference-sets-and-development",
+      "file": "01_cyclic_difference_sets_and_development.md",
+      "title": "第一章　怎样用同一个区组的平移覆盖所有点对"
+    },
+    {
+      "id": "singer-difference-sets-from-trace",
+      "file": "02_singer_difference_sets_from_trace.md",
+      "title": "第二章　一个迹条件怎样给出 Singer 差集"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
