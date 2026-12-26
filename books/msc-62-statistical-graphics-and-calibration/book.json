@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-graphics-and-calibration",
+  "title": "统计图形与有限样本校准",
+  "description": "用次序统计量、分位数图和有限模拟参照带研究统计图形的中文教材。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "order-statistics-and-qq-plots",
+      "file": "01_order_statistics_and_qq_plots.md",
+      "title": "第一章　分位数图上的点应当落在哪里"
+    },
+    {
+      "id": "exchangeable-simulation-envelopes",
+      "file": "02_exchangeable_simulation_envelopes.md",
+      "title": "第二章　给整张图画一个同时参照带"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

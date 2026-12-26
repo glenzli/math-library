@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-quantile-tables-and-certified-tails",
+  "title": "统计数表与有证分位数",
+  "description": "用整数累加、积分夹逼和向外舍入复算离散临界值与连续分位数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "binomial-tails-and-integer-cutoffs",
+      "file": "01_binomial_tails_and_integer_cutoffs.md",
+      "title": "第一章　数表里的临界格"
+    },
+    {
+      "id": "normal-quantiles-with-integral-bounds",
+      "file": "02_normal_quantiles_with_integral_bounds.md",
+      "title": "第二章　把正态分位数夹在两个可复算的数之间"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

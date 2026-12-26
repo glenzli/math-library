@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-regularity-structures-foundations",
+  "title": "正则结构基础",
+  "description": "以各向异性 Taylor 展开为起点，构造多项式模型，证明正指数下的重构唯一性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "polynomial-models-and-scaling",
+      "file": "01_polynomial_models_and_scaling.md",
+      "title": "第一章　局部展开怎样换基点"
+    },
+    {
+      "id": "modelled-distributions-and-reconstruction",
+      "file": "02_modelled_distributions_and_reconstruction.md",
+      "title": "第二章　怎样从相容的局部模型读出分布"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

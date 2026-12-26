@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-process-monitoring",
+  "title": "统计过程监测与控制图",
+  "description": "用独立批次和有限状态模型推导报警概率、运行长度及累积和控制图的精确标定。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "batch-alarms-and-run-length", "file": "01_batch_alarms_and_run_length.md"},
+    {"id": "finite-cusum-and-run-length", "file": "02_finite_cusum_and_run_length.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
