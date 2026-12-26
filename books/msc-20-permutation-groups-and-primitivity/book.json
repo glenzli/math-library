@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-permutation-groups-and-primitivity",
+  "title": "置换群与本原性",
+  "description": "从传递陪集作用、块系与正规子群的轨道，证明有限可解本原群的仿射结构。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "transitive-actions-and-block-systems",
+      "file": "01_transitive_actions_and_block_systems.md",
+      "title": "第一章　传递作用、块系与陪集"
+    },
+    {
+      "id": "normal-orbits-and-primitivity",
+      "file": "02_normal_orbits_and_primitivity.md",
+      "title": "第二章　正规子群的轨道与本原性"
+    },
+    {
+      "id": "affine-actions-and-solvable-primitive-groups",
+      "file": "03_affine_actions_and_solvable_primitive_groups.md",
+      "title": "第三章　仿射作用与可解本原群"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
