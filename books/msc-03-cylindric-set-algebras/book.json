@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-03-cylindric-set-algebras",
+  "title": "柱状集合代数与一阶关系演算",
+  "description": "从赋值空间的柱化和对角出发，解释一阶公式商的集合表示，并在三坐标内计算关系复合。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "cylindrification-and-coordinate-replacement",
+      "file": "01_cylindrification_and_coordinate_replacement.md",
+      "title": "第一章　给赋值集合做柱化与坐标替换"
+    },
+    {
+      "id": "first-order-formulas-as-assignment-sets",
+      "file": "02_first_order_formulas_as_assignment_sets.md",
+      "title": "第二章　把一阶公式解释成赋值集合"
+    },
+    {
+      "id": "relation-composition-and-three-variables",
+      "file": "03_relation_composition_and_three_variables.md",
+      "title": "第三章　二元关系复合为什么用到三个变元"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
