@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-39-integrable-recurrences",
+  "title": "可积差分方程入门：Lyness 递推",
+  "description": "正实 Lyness 递推的不变量、紧等值线、对数面积和各层的圆周旋转表示。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lyness-recurrence-and-invariant-levels",
+      "file": "01_lyness_recurrence_and_invariant_levels.md"
+    },
+    {
+      "id": "logarithmic-area-and-circle-rotation",
+      "file": "02_logarithmic_area_and_circle_rotation.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
