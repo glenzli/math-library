@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 343 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 363 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -30,6 +30,7 @@
 - [模型论](model-theory/README.md)
 - [证明论](proof-theory/README.md)
 - [可计算性与图灵度](msc-03-computability-and-turing-degrees/README.md)
+- [柱状集合代数与一阶关系演算](msc-03-cylindric-set-algebras/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -73,6 +74,8 @@
 - [置换群与本原性](msc-20-permutation-groups-and-primitivity/README.md)
 - [近域、有限半域与平移平面](msc-12-nearfields-semifields-and-translation-planes/README.md)
 - [线性代数群与 Bruhat 分解](msc-20-linear-algebraic-groups-and-bruhat-decomposition/README.md)
+- [矩阵代数的多项式恒等式](msc-16-polynomial-identities-of-matrix-algebras/README.md)
+- [幺拟群与 Moufang 构造](msc-20-loops-and-moufang-constructions/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -109,6 +112,7 @@
 - [二次数域与理想类群](msc-11-quadratic-number-fields-and-ideal-classes/README.md)
 - [整值多项式与固定除数](msc-11-integer-valued-polynomials-and-fixed-divisors/README.md)
 - [平面格点计数](msc-11-planar-lattice-point-counting/README.md)
+- [Sidon 集与不同和](msc-11-sidon-sets-and-distinct-sums/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -134,6 +138,7 @@
 - [怎样给等值线作图附上误差保证](msc-65-certified-contour-plotting/README.md)
 - [数值计算的成本模型](msc-65-numerical-computation-cost-models/README.md)
 - [全正矩阵与变号递减](msc-15-totally-positive-matrices/README.md)
+- [二进制舍入与可认证算术](msc-65-binary-rounding-and-certified-arithmetic/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -160,6 +165,8 @@
 - [Stieltjes–Wigert 多项式与对数正态矩](msc-33-stieltjes-wigert-polynomials/README.md)
 - [可测选择与 Aumann 积分](msc-28-aumann-integration/README.md)
 - [Mikusiński 运算微积分](msc-44-mikusinski-operational-calculus/README.md)
+- [随机游走的 Martin 边界](msc-31-martin-boundary-of-random-walks/README.md)
+- [半解析集与次解析投影](msc-32-semianalytic-and-subanalytic-sets/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -179,6 +186,8 @@
 - [非阿基米德 Banach 空间与算子](msc-46-non-archimedean-banach-spaces/README.md)
 - [积分方程的 Nyström 近似](msc-45-nystrom-integral-equation-approximation/README.md)
 - [带对合的 Banach 代数](msc-46-involutive-banach-algebras/README.md)
+- [Kreĭn 空间与不定度量上的算子](msc-46-krein-spaces-and-indefinite-operators/README.md)
+- [线性算子的稠密轨道](msc-47-hypercyclic-operators/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -202,6 +211,8 @@
 - [脉冲常微分方程](msc-34-impulsive-ordinary-differential-equations/README.md)
 - [计算遍历论入门：从分箱矩阵到不变密度](msc-37-computational-ergodic-theory/README.md)
 - [线性积分方程组](msc-45-systems-of-linear-integral-equations/README.md)
+- [可积差分方程入门：Lyness 递推](msc-39-integrable-recurrences/README.md)
+- [周期积分方程](msc-45-periodic-integral-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -315,6 +326,10 @@
 - [名单实验的统计推断](msc-62-item-count-survey-experiments/README.md)
 - [随机效应与方差分量](msc-62-variance-components-and-mixed-models/README.md)
 - [零调整计数模型](msc-62-zero-altered-count-models/README.md)
+- [固定成功次数的序贯估计](msc-62-inverse-binomial-sampling/README.md)
+- [逻辑回归的分离与偏差修正](msc-62-logistic-separation-and-bias-reduction/README.md)
+- [统计图像分割](msc-62-statistical-image-segmentation/README.md)
+- [系统结构与可靠性](msc-62-structure-and-system-reliability/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -356,6 +371,7 @@
 - [连续时间确定性最优控制](msc-49-deterministic-optimal-control/README.md)
 - [精算风险过程的数学](msc-91-actuarial-risk-processes/README.md)
 - [椭圆方程约束优化](msc-49-elliptic-pde-constrained-optimization/README.md)
+- [半定优化：从矩阵约束到最优值证书](msc-90-semidefinite-optimization/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -408,6 +424,9 @@
 - [超流体流动的数学](msc-82-superfluid-hydrodynamics/README.md)
 - [三维 Regge 演算](msc-83-regge-calculus/README.md)
 - [行星大气的数学](msc-85-planetary-atmospheres/README.md)
+- [两能带模型的 Chern 数与霍尔响应](msc-81-chern-bands/README.md)
+- [无碰撞恒星动力学的数学](msc-85-collisionless-stellar-dynamics/README.md)
+- [熔岩薄层流动的数学](msc-86-lava-flow-models/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -434,3 +453,4 @@
 - [统计天文学的选择效应](msc-85-statistical-astronomy-selection/README.md)
 - [球壳地磁势的数学](msc-86-geomagnetic-potential-fields/README.md)
 - [自然资源经济学的数学](msc-91-natural-resource-economics/README.md)
+- [金融网络清算的数学](msc-91-financial-network-clearing/README.md)
