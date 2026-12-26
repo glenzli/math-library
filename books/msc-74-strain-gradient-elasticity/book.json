@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-strain-gradient-elasticity",
+  "title": "一维应变梯度弹性的数学",
+  "description": "从杆的变分能量推导双重端部条件、Fourier 尺度响应与夹持边界层。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "strain-gradient-variation", "file": "01_variation_and_end_conditions.md", "title": "第一章　应变梯度怎样改变变分方程和端部条件"},
+    {"id": "periodic-spectral-limit", "file": "02_periodic_fourier_response_and_limit.md", "title": "第二章　周期杆的高频响应和经典极限"},
+    {"id": "clamped-end-boundary-layer", "file": "03_clamped_end_boundary_layers.md", "title": "第三章　夹持端的边界层和轴向刚度"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

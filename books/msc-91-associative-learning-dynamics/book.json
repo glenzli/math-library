@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-associative-learning-dynamics",
+  "title": "联结学习的预测误差动力学",
+  "description": "用合成线索推导固定模式的稳定性、竞争与投影，以及随机更新下均值和轨迹的区别。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fixed-cue-prediction-error",
+      "file": "01_fixed_cue_prediction_error.md",
+      "title": "第一章　反复看到同一个线索，误差怎样变化"
+    },
+    {
+      "id": "cue-competition-and-projections",
+      "file": "02_cue_competition_and_projections.md",
+      "title": "第二章　线索共用一个误差，为什么有的权重不动"
+    },
+    {
+      "id": "random-cues-mean-and-paths",
+      "file": "03_random_cues_mean_and_paths.md",
+      "title": "第三章　均值稳定下来以后，轨迹还会不会动"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

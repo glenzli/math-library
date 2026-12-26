@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-81-qubit-state-tomography",
+  "title": "单量子位态层析的数学",
+  "description": "从 Bloch 球与三轴测量的逆映射推导有限样本估计、带权投影和四面体 POVM 的可行概率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "bloch-ball-and-three-axis-inversion",
+      "file": "01_bloch_ball_and_three_axis_inversion.md",
+      "title": "第一章　Bloch 球与三轴概率的逆映射"
+    },
+    {
+      "id": "finite-sample-estimation-and-weighted-projection",
+      "file": "02_finite_sample_estimation_and_weighted_projection.md",
+      "title": "第二章　有限样本估计与带权投影"
+    },
+    {
+      "id": "tetrahedral-povm-and-feasible-probabilities",
+      "file": "03_tetrahedral_povm_and_feasible_probabilities.md",
+      "title": "第三章　四面体 POVM、可行概率与协方差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

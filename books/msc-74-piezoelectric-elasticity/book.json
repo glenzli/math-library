@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-piezoelectric-elasticity",
+  "title": "一维压电弹性的数学",
+  "description": "从标量电焓推导固定位移通量内能，求解双层混合边值，并检验端点抵消与局部电场。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "electric-enthalpy-and-tangent-stiffness",
+      "file": "01_electric_enthalpy_and_tangent_stiffness.md",
+      "title": "第一章　标量电焓与两种切线刚度"
+    },
+    {
+      "id": "two-layer-equilibrium-and-boundary-elimination",
+      "file": "02_two_layer_equilibrium_and_boundary_elimination.md",
+      "title": "第二章　双层平衡与混合边值消元"
+    },
+    {
+      "id": "opposite-coupling-and-local-fields",
+      "file": "03_opposite_coupling_and_local_fields.md",
+      "title": "第三章　相反耦合系数与层内电场"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

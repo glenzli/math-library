@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-gravity-potential-inversion",
+  "title": "薄层重力势与反演",
+  "description": "从周期薄层的 Poisson 跳跃推导外部重力谱、等效源与有噪反演的对数误差阶。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "periodic-mass-sheet-and-upward-continuation",
+      "file": "01_periodic_mass_sheet_and_upward_continuation.md",
+      "title": "第一章　埋藏薄层怎样把密度图变成上方的重力数据"
+    },
+    {
+      "id": "exact-single-sheet-and-equivalent-sources",
+      "file": "02_exact_single_sheet_and_equivalent_sources.md",
+      "title": "第二章　什么条件下能唯一找回薄层，什么条件下会有等效源"
+    },
+    {
+      "id": "truncated-inversion-and-logarithmic-rate",
+      "file": "03_truncated_inversion_and_logarithmic_rate.md",
+      "title": "第三章　截断反算误差为什么只按对数下降"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
