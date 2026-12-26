@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 493 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 533 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -138,6 +138,12 @@ This catalog lists 493 textbooks in 16 subject groups. Volumes within a series a
 - [Grothendieck Groups for Persistence](msc-19-grothendieck-groups-for-persistence/README.md)
 - [Border Bases and Finite Free Quotient Families](msc-13-border-bases-and-quotient-families/README.md)
 - [Newton Polyhedra and Integral Closure of Monomial Ideals](msc-13-newton-polyhedra-and-monomial-ideal-closure/README.md)
+- [Normalization of Affine Toric Varieties](msc-14-affine-toric-normalization/README.md)
+- [Algebraic de Rham Cohomology](msc-14-algebraic-de-rham-cohomology/README.md)
+- [Finite Étale Covers](msc-14-finite-etale-covers/README.md)
+- [Nash Functions and Manifolds](msc-14-nash-functions-and-manifolds/README.md)
+- [Polynomial Automorphisms of the Affine Plane](msc-14-polynomial-automorphisms-of-affine-plane/README.md)
+- [Quotient Stacks for Finite Group Actions](msc-14-quotient-stacks/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -325,6 +331,40 @@ This catalog lists 493 textbooks in 16 subject groups. Volumes within a series a
 - [Local Homology and Homology Manifolds](msc-57-homology-manifolds/README.md)
 - [Banach Manifolds and Nonlinear Differentiation](msc-58-banach-manifolds/README.md)
 - [Lie Groupoids and Local Symmetry](msc-58-lie-groupoids/README.md)
+- [Finite Generalized Quadrangles](msc-51-finite-generalized-quadrangles/README.md)
+- [Möbius Circle Geometry](msc-51-moebius-circle-geometry/README.md)
+- [Planar Kinematic Geometry](msc-51-planar-kinematic-geometry/README.md)
+- [Projective Geometry over Local Rings](msc-51-projective-geometry-over-local-rings/README.md)
+- [Topological Projective Geometry](msc-51-topological-projective-geometry/README.md)
+- [Planar Lattice Voronoi Tilings](msc-52-planar-lattice-voronoi-tilings/README.md)
+- [Realizable Oriented Matroids](msc-52-realizable-oriented-matroids/README.md)
+- [Spherical Convexity and Polarity](msc-52-spherical-convexity-and-polarity/README.md)
+- [Fisher Geometry of Finite Probability Models](msc-53-fisher-geometry-of-finite-models/README.md)
+- [Foliations and Holonomy](msc-53-foliations-and-holonomy/README.md)
+- [Differential Geometry of Oriented Lines](msc-53-oriented-line-geometry/README.md)
+- [Equiaffine Geometry of Plane Curves](msc-53-plane-affine-differential-geometry/README.md)
+- [Projective Connections and Reparametrized Geodesics](msc-53-projective-connections-and-reparametrized-geodesics/README.md)
+- [Projective Plane Curves](msc-53-projective-plane-curves/README.md)
+- [Riemannian Metrics on Homogeneous Spaces](msc-53-riemannian-homogeneous-spaces/README.md)
+- [Support Functions of Convex Surfaces](msc-53-support-functions-of-convex-surfaces/README.md)
+- [Symmetric Spaces of Positive-Definite Matrices](msc-53-symmetric-spaces-of-positive-definite-matrices/README.md)
+- [Dendrites](msc-54-dendrites/README.md)
+- [Hyperspaces of Compact Sets](msc-54-hyperspaces-of-compact-sets/README.md)
+- [Inverse Limits and Solenoids](msc-54-solenoids-and-inverse-limits/README.md)
+- [Uniform Spaces and Completions](msc-54-uniform-spaces-and-completions/README.md)
+- [Čech Cohomology of Compact Spaces](msc-55-cech-cohomology-of-compacta/README.md)
+- [Cellular Extension and Winding Obstructions](msc-55-cellular-obstruction-theory/README.md)
+- [The James Construction and Sphere Loop Spaces](msc-55-james-construction-and-loop-spaces/README.md)
+- [Topological Motion Planning](msc-55-topological-motion-planning/README.md)
+- [Homology Multiplication of Topological Groups](msc-57-homology-of-topological-groups/README.md)
+- [Regular Neighborhoods in PL Topology](msc-57-pl-regular-neighborhoods/README.md)
+- [Simple Homotopy and Elementary Collapses](msc-57-simple-homotopy/README.md)
+- [Tangent Microbundles](msc-57-tangent-microbundles/README.md)
+- [Differential Spaces on Singular Subsets](msc-58-differential-spaces/README.md)
+- [Finite-Order Jet Bundles](msc-58-jet-bundles/README.md)
+- [Planar Elastica](msc-58-planar-elastica/README.md)
+- [Smooth Supermanifolds](msc-58-smooth-supermanifolds/README.md)
+- [Spaces of Closed Curve Embeddings](msc-58-spaces-of-curve-embeddings/README.md)
 
 <a name="probability-statistics-and-information"></a>
 

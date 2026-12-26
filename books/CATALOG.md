@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 493 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 533 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -138,6 +138,12 @@
 - [用 Grothendieck 群给持久同调记账](msc-19-grothendieck-groups-for-persistence/README.md)
 - [边界基与有限自由商的族](msc-13-border-bases-and-quotient-families/README.md)
 - [Newton 多面体与单项式理想的整闭包](msc-13-newton-polyhedra-and-monomial-ideal-closure/README.md)
+- [仿射环面簇的正规化](msc-14-affine-toric-normalization/README.md)
+- [代数 de Rham 上同调](msc-14-algebraic-de-rham-cohomology/README.md)
+- [有限 étale 覆盖](msc-14-finite-etale-covers/README.md)
+- [Nash 函数与流形](msc-14-nash-functions-and-manifolds/README.md)
+- [仿射平面的多项式自同构](msc-14-polynomial-automorphisms-of-affine-plane/README.md)
+- [有限群作用的商栈](msc-14-quotient-stacks/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -325,6 +331,40 @@
 - [局部同调与同调流形](msc-57-homology-manifolds/README.md)
 - [Banach 流形与非线性微分](msc-58-banach-manifolds/README.md)
 - [Lie 群胚与局部对称](msc-58-lie-groupoids/README.md)
+- [有限广义四边形](msc-51-finite-generalized-quadrangles/README.md)
+- [Möbius 圆几何](msc-51-moebius-circle-geometry/README.md)
+- [平面运动几何](msc-51-planar-kinematic-geometry/README.md)
+- [局部环上的射影几何](msc-51-projective-geometry-over-local-rings/README.md)
+- [拓扑射影几何](msc-51-topological-projective-geometry/README.md)
+- [平面格的 Voronoi 铺砌](msc-52-planar-lattice-voronoi-tilings/README.md)
+- [可实现的定向拟阵](msc-52-realizable-oriented-matroids/README.md)
+- [球面凸性与极对偶](msc-52-spherical-convexity-and-polarity/README.md)
+- [有限概率模型的 Fisher 几何](msc-53-fisher-geometry-of-finite-models/README.md)
+- [叶状结构与叶回路](msc-53-foliations-and-holonomy/README.md)
+- [有向直线的微分几何](msc-53-oriented-line-geometry/README.md)
+- [平面曲线的等仿射几何](msc-53-plane-affine-differential-geometry/README.md)
+- [射影联络与测地线换参](msc-53-projective-connections-and-reparametrized-geodesics/README.md)
+- [射影平面曲线](msc-53-projective-plane-curves/README.md)
+- [齐性空间的黎曼度量](msc-53-riemannian-homogeneous-spaces/README.md)
+- [凸曲面的支撑函数](msc-53-support-functions-of-convex-surfaces/README.md)
+- [正定矩阵的黎曼对称空间](msc-53-symmetric-spaces-of-positive-definite-matrices/README.md)
+- [树枝状连续统](msc-54-dendrites/README.md)
+- [紧集的超空间](msc-54-hyperspaces-of-compact-sets/README.md)
+- [逆极限与圆上的螺线群](msc-54-solenoids-and-inverse-limits/README.md)
+- [一致空间与完备化](msc-54-uniform-spaces-and-completions/README.md)
+- [紧空间的 Čech 上同调](msc-55-cech-cohomology-of-compacta/README.md)
+- [胞腔延拓与绕数障碍](msc-55-cellular-obstruction-theory/README.md)
+- [James 约化积与球面环路空间](msc-55-james-construction-and-loop-spaces/README.md)
+- [拓扑运动规划](msc-55-topological-motion-planning/README.md)
+- [拓扑群的同调乘法](msc-57-homology-of-topological-groups/README.md)
+- [分片线性拓扑中的正规邻域](msc-57-pl-regular-neighborhoods/README.md)
+- [简单同伦与初等塌缩](msc-57-simple-homotopy/README.md)
+- [切微丛与对角线邻域](msc-57-tangent-microbundles/README.md)
+- [奇异子集上的微分空间](msc-58-differential-spaces/README.md)
+- [有限阶射流丛](msc-58-jet-bundles/README.md)
+- [平面弹性曲线](msc-58-planar-elastica/README.md)
+- [光滑超流形](msc-58-smooth-supermanifolds/README.md)
+- [闭曲线的映射空间与嵌入](msc-58-spaces-of-curve-embeddings/README.md)
 
 <a name="probability-statistics-and-information"></a>
 

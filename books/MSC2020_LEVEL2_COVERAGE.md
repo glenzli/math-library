@@ -19,7 +19,7 @@
 | 11 | 11G, 11H, 11L, 11T, 11U, 11Y, 11Z | 11A, 11B, 11C, 11D, 11E, 11F, 11J, 11K, 11M, 11N, 11P, 11R | — | 11S |
 | 12 | 12E, 12F, 12G, 12L | 12D, 12G, 12H, 12J, 12K | — | — |
 | 13 | 13A, 13B, 13C, 13D, 13E, 13H, 13J, 13P | 13A, 13B, 13F, 13G, 13H, 13J, 13L, 13M, 13N, 13P | — | — |
-| 14 | 14A, 14B, 14C, 14D, 14E, 14F, 14G, 14H, 14J, 14K, 14L, 14M, 14N, 14Q, 14T | 14A, 14L, 14P, 14R | 14F | — |
+| 14 | 14A, 14B, 14C, 14D, 14E, 14F, 14G, 14H, 14J, 14K, 14L, 14M, 14N, 14Q, 14T | 14A, 14F, 14L, 14M, 14P, 14R | 14F | — |
 | 15 | — | 15A, 15B | — | — |
 | 16 | 16D, 16E, 16G, 16K, 16L, 16N, 16T, 16W, 16Y | 16B, 16H, 16P, 16R, 16S, 16U, 16Z | — | — |
 | 17 | — | 17A, 17B, 17C, 17D | — | — |
@@ -46,13 +46,13 @@
 | 46 | 46F, 46L, 46M, 46N, 46T | 46A, 46B, 46C, 46E, 46F, 46G, 46H, 46J, 46K, 46N, 46S, 46T | — | — |
 | 47 | 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N | 47A, 47B, 47S | — | — |
 | 49 | 49M, 49N, 49Q, 49R, 49S | 49J, 49K, 49L, 49M, 49N | — | — |
-| 51 | 51D, 51E, 51F, 51K, 51M, 51N | 51A, 51G, 51K, 51L | — | 51B, 51C, 51H, 51J, 51P |
+| 51 | 51D, 51E, 51F, 51K, 51M, 51N | 51A, 51B, 51C, 51E, 51G, 51H, 51J, 51K, 51L | — | 51P |
 | 52 | 52B, 52C | 52A, 52C | 52A | — |
 | 53 | 53D, 53E, 53Z | 53A, 53B, 53C, 53E | 53C | — |
-| 54 | 54A, 54B, 54C, 54D, 54E, 54F, 54G, 54H | 54J | — | — |
-| 55 | 55M, 55N, 55P, 55Q, 55R, 55S, 55T, 55U | — | — | — |
-| 57 | 57K, 57M, 57N, 57P, 57Q, 57S, 57T, 57Z | 57P, 57R | — | — |
-| 58 | 58E, 58H, 58J, 58K | 58A, 58B, 58C, 58H | — | 58D, 58Z |
+| 54 | 54A, 54B, 54C, 54D, 54E, 54F, 54G, 54H | 54B, 54E, 54F, 54J | — | — |
+| 55 | 55M, 55N, 55P, 55Q, 55R, 55S, 55T, 55U | 55M, 55N, 55P, 55S | — | — |
+| 57 | 57K, 57M, 57N, 57P, 57Q, 57S, 57T, 57Z | 57P, 57Q, 57R, 57T | — | — |
+| 58 | 58E, 58H, 58J, 58K | 58A, 58B, 58C, 58D, 58E, 58H, 58Z | — | — |
 | 60 | 60A, 60B, 60C, 60D, 60E, 60F, 60G, 60H, 60J, 60K, 60L | 60A, 60B, 60E, 60F, 60G, 60J, 60K, 60L | 60F | — |
 | 62 | 62A, 62B, 62C, 62D, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62R | 62A, 62B, 62C, 62D, 62E, 62F, 62G, 62H, 62J, 62K, 62L, 62M, 62N, 62P, 62Q, 62R | — | — |
 | 65 | 65C, 65H, 65J, 65K, 65M, 65N, 65P, 65R, 65T, 65Z | 65A, 65B, 65D, 65E, 65F, 65G, 65L, 65N, 65Q, 65S, 65Y | 65F | — |
@@ -74,7 +74,7 @@
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U | — | — |
 
-全表唯一代码 534；已有入口 272，新正文章入口 304，新研究导读入口 12（可能交叉）。尚未定位入口 20。2026-12-26 18:30 根从精确已验收、已提交正文复核新增5册、5个二级码新正文入口，本批不新增已有章定位，其中5个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
+全表唯一代码 534；已有入口 272，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 14。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。51P仍待独立正文证据；仍须逐项补全。
 
 ## 具体章证据
 
@@ -144,22 +144,22 @@
 | 13M | — | [第一章　用极大理想分离有限交换环的局部因子](msc-13-finite-commutative-rings-and-local-decomposition/01_finite_rings_and_local_factors.md) | — |
 | 13N | — | [第一章　用交换子定义微分算子的阶](msc-13-differential-operators-in-positive-characteristic/01_commutators_and_hasse_derivatives.md) | — |
 | 13P | [第二十七章　多项式等式是已知方程的推论吗，怎样交出正反两侧的证书](formal-mathematics/27_polynomial_ideal_membership_and_grobner_certificates.md) | [第一章　怎样从边界表反向恢复商环](msc-13-border-bases-and-quotient-families/01_border_tables_and_commutation.md) | — |
-| 14A | [仿射和射影直线](sheaf-theory/10_affines_and_projective_line.md) | [闭子概形与幂零结构](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md) | — |
+| 14A | [仿射和射影直线](sheaf-theory/10_affines_and_projective_line.md) | [闭子概形与幂零结构](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md)；[第一章　把作用箭头与局部坐标一起留下](msc-14-quotient-stacks/01_action_groupoids_and_torsors.md) | — |
 | 14B | [第十二章　曲线的正规化、导理想与半群缺口](birational-geometry/12_curve_normalization_conductor_and_semigroup_gaps.md) | — | — |
 | 14C | [第六章　光滑曲线上的零极阶与除子](algebraic-intersection-theory/06_orders_and_divisors_on_smooth_curves.md) | — | — |
 | 14D | [第三十章　两个点碰到一起，为什么还留下一个方向](algebraic-deformation-theory/30_length_two_hilbert_charts_and_tangent_directions.md) | — | — |
 | 14E | [第六章　理想的爆破与唯一提升](birational-geometry/06_ideal_blowups_and_universal_property.md) | — | — |
-| 14F | [Čech 比较与上同调接口](sheaf-theory/08_cech_complexes_and_comparison.md) | — | [几何 Langlands 范畴等价](commutative-algebra-and-algebraic-geometry/FRONTIER.md) |
+| 14F | [Čech 比较与上同调接口](sheaf-theory/08_cech_complexes_and_comparison.md) | [第一章　从万有导子到穿孔直线的留数](msc-14-algebraic-de-rham-cohomology/01_kahler_differentials_and_affine_residues.md)；[第一章　首一方程何时给出有限 étale 态射](msc-14-finite-etale-covers/01_monic_algebras_and_etale_criterion.md) | [几何 Langlands 范畴等价](commutative-algebra-and-algebraic-geometry/FRONTIER.md) |
 | 14G | [既有算术比较专题](arithmetic-tensor-geometry/13_applications.md) | — | — |
 | 14H | [第十四章　把平方根的两张纸接成紧黎曼曲面](riemann-surfaces/14_hyperelliptic_models_and_infinity_charts.md) | — | — |
 | 14J | [第三十四章　把平面爆破六次以后，为什么恰有二十七条负一曲线](birational-geometry/34_six_point_blowup_and_twenty_seven_exceptional_curves.md) | — | — |
 | 14K | [第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛](riemann-surfaces/54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md) | — | — |
 | 14L | [第二十五章　根栈上的线丛：稳定子权何时看得见](sheaf-theory/25_root_stack_picard_and_weight_zero_descent.md) | [第一章　群律如何写进坐标环](msc-14-affine-group-schemes/01_points_functors_and_hopf_algebras.md) | — |
-| 14M | [第三十二章　右主元怎样给出 Schubert 胞腔与它们的闭包](affine-and-projective-geometry/32_grassmann_schubert_echelon_cells_and_closures.md) | — | — |
+| 14M | [第三十二章　右主元怎样给出 Schubert 胞腔与它们的闭包](affine-and-projective-geometry/32_grassmann_schubert_echelon_cells_and_closures.md) | [第一章　从指数半群到锥中的格点](msc-14-affine-toric-normalization/01_semigroup_saturation_and_lattice_cones.md) | — |
 | 14N | [第二十一章　二十七条线怎样两两相交](algebraic-intersection-theory/21_cubic_surface_line_incidence_and_tritangent_planes.md) | — | — |
-| 14P | — | [第一章　多项式的符号怎样截出一条曲线分支](msc-14-real-algebraic-geometry/01_polynomial_signs_and_semialgebraic_sets.md) | — |
+| 14P | — | [第一章　多项式的符号怎样截出一条曲线分支](msc-14-real-algebraic-geometry/01_polynomial_signs_and_semialgebraic_sets.md)；[第一章　解析函数的图何时给出多项式关系](msc-14-nash-functions-and-manifolds/01_nash_functions_and_polynomial_relations.md) | — |
 | 14Q | [第三章　把一个变量消掉，怎样数出一束交点的重数](algebraic-intersection-theory/03_intersection_resultant_length.md) | — | — |
-| 14R | — | [素谱的拓扑入口](commutative-algebra-and-algebraic-geometry/02_prime_spectrum_and_basic_opens.md) | — |
+| 14R | — | [素谱的拓扑入口](commutative-algebra-and-algebraic-geometry/02_prime_spectrum_and_basic_opens.md)；[第一章　多项式变换怎样在坐标环上求逆](msc-14-polynomial-automorphisms-of-affine-plane/01_polynomial_inverses_and_jacobians.md) | — |
 | 14T | [第二章　热带折线的三条边为何配重平衡](tropical-geometry/02_tropical_curve_weights.md) | — | — |
 | 15A | — | [特征空间与对角化](linear-algebra/06_eigenvalues_and_invariant_subspaces.md) | — |
 | 15B | — | [实对称矩阵的谱定理](linear-algebra/07_spectral_theorem_for_real_symmetric_matrices.md)；[第一章　有序子式与全非负矩阵的乘积](msc-15-totally-positive-matrices/01_ordered_minors_and_products.md) | — |
@@ -377,56 +377,62 @@
 | 49R | [第七章　第一 Dirichlet 特征值的 Hadamard 变分公式](shape-optimization/07_hadamard_variation_of_first_dirichlet_eigenvalue.md) | — | — |
 | 49S | [第一章　只在内部拨动一下，怎样得到场方程](msc-70-classical-field-variations/01_local_actions_and_compactly_supported_variations.md) | — | — |
 | 51A | — | [仿射子空间与重心坐标](affine-and-projective-geometry/01_affine_lines_and_barycentric_coordinates.md) | — |
+| 51B | — | [第一章　无穷远点、圆块与交比](msc-51-moebius-circle-geometry/01_circle_blocks_and_cross_ratio.md) | — |
+| 51C | — | [第一章　从单位坐标到邻近纤维](msc-51-projective-geometry-over-local-rings/01_dual_numbers_projective_charts.md) | — |
 | 51D | [第十四章　给每个基一个代价：从子式估值到赋值拟阵](tropical-geometry/14_valuated_matroid_exchange_from_minors.md) | — | — |
-| 51E | [第二十章　有限射影平面有多少点和线](affine-and-projective-geometry/20_finite_projective_planes_coordinates_and_incidence.md) | — | — |
+| 51E | [第二十章　有限射影平面有多少点和线](affine-and-projective-geometry/20_finite_projective_planes_coordinates_and_incidence.md) | [第一章　唯一投影怎样数出全部点和线](msc-51-finite-generalized-quadrangles/01_unique_projection_and_counting.md) | — |
 | 51F | [度量与收敛的先修](point-set-topology/01_metric_spaces_and_convergence.md) | — | — |
 | 51G | — | [第一章　从仿射直线的介于关系读出方向](msc-51-ordered-geometry/01_ordered_fields_and_betweenness.md) | — |
+| 51H | — | [第一章　连线与交点怎样随坐标移动](msc-51-topological-projective-geometry/01_projective_quotients_and_incidence.md) | — |
+| 51J | — | [第一章　平面保向等距变换的复数坐标](msc-51-planar-kinematic-geometry/01_direct_isometries_of_the_plane.md) | — |
 | 51K | [第五十五章　为什么树距离可以被平方 Hilbert 距离表示，又如何从距离平均识别整个概率分布](metric-comparison-geometry/55_tree_strong_negative_type_and_energy_distance.md) | [第一章　有限距离表什么时候来自欧氏空间](msc-51-distance-geometry/01_euclidean_distance_matrices.md) | — |
 | 51L | — | [第一章　沿外法向的方向测量凸曲线](msc-51-vertices-of-plane-curves/01_support_functions_and_normal_angle.md) | — |
 | 51M | [第十三章　双曲垂足与双曲三角形的余弦律](affine-and-projective-geometry/13_hyperbolic_perpendiculars_and_cosine_rule.md) | — | — |
 | 51N | [第二章　实射影平面的齐次坐标](affine-and-projective-geometry/02_projective_points_and_lines.md) | — | — |
-| 52A | — | [Carathéodory 凸包定理和支撑函数](convex-and-discrete-geometry/01_convex_hulls_and_support.md) | [Bourgain 切片定理](convex-and-discrete-geometry/FRONTIER.md) |
+| 52A | — | [Carathéodory 凸包定理和支撑函数](convex-and-discrete-geometry/01_convex_hulls_and_support.md)；[第一章　怎样把短大圆弧变成平面线段](msc-52-spherical-convexity-and-polarity/01_hemispheres_and_central_projection.md) | [Bourgain 切片定理](convex-and-discrete-geometry/FRONTIER.md) |
 | 52B | [第三章　多面体、支撑面与冗余约束](convex-and-discrete-geometry/03_polyhedra_faces_and_redundant_constraints.md) | — | — |
-| 52C | [第四十五章　平面 Delaunay 翻边的角差为何正是局部圆角能量，球上凸网格怎样达到零](discrete-differential-geometry/45_planar_delaunay_circle_angles_and_inscribed_convex_meshes.md) | [第一章　从观察窗数到格点基本胞](msc-52-planar-disk-packings/01_lattice_packings_and_density.md) | — |
-| 53A | — | [正则曲线与弧长](differential-geometry/01_regular_curves_and_arclength.md) | — |
-| 53B | — | [切空间与切丛](differential-geometry/03_tangent_vectors_and_differentials.md) | — |
-| 53C | — | [黎曼度量坐标律及曲线长度](differential-geometry/07_riemannian_metrics.md) | [稳定极小超曲面](differential-geometry/FRONTIER.md) |
+| 52C | [第四十五章　平面 Delaunay 翻边的角差为何正是局部圆角能量，球上凸网格怎样达到零](discrete-differential-geometry/45_planar_delaunay_circle_angles_and_inscribed_convex_meshes.md) | [第一章　从观察窗数到格点基本胞](msc-52-planar-disk-packings/01_lattice_packings_and_density.md)；[第一章　从最近的点切出一个平移单胞](msc-52-planar-lattice-voronoi-tilings/01_nearest_sites_and_translation_tiles.md)；[从子式的符号读出定向基](msc-52-realizable-oriented-matroids/01_basis_orientations_and_plucker_relations.md) | — |
+| 53A | — | [正则曲线与弧长](differential-geometry/01_regular_curves_and_arclength.md)；[第一章　用垂足和方向给直线编号](msc-53-oriented-line-geometry/01_oriented_lines_and_cotangent_bundle.md)；[用有向面积量出曲线的弧长](msc-53-plane-affine-differential-geometry/01_equiaffine_arclength_and_curvature.md)；[第一章　选定同一个齐次代表](msc-53-projective-plane-curves/01_normalized_projective_lift.md) | — |
+| 53B | — | [切空间与切丛](differential-geometry/03_tangent_vectors_and_differentials.md)；[用平方根给概率变化量长度](msc-53-fisher-geometry-of-finite-models/01_fisher_metric_and_the_simplex.md)；[第一章　同样的轨迹允许不同的时钟](msc-53-projective-connections-and-reparametrized-geodesics/01_projective_equivalence_of_torsion_free_connections.md) | — |
+| 53C | — | [黎曼度量坐标律及曲线长度](differential-geometry/07_riemannian_metrics.md)；[第一章　从叶片拼出环面上的叶](msc-53-foliations-and-holonomy/01_foliation_charts_and_torus_leaves.md)；[把单位元的内积搬到整个 Lie 群](msc-53-riemannian-homogeneous-spaces/01_invariant_metrics_on_lie_groups.md)；[第一章　从法向读出接触点和曲率](msc-53-support-functions-of-convex-surfaces/01_inverse_gauss_map_and_curvature.md)；[第一章　在每个正定矩阵处作点对称](msc-53-symmetric-spaces-of-positive-definite-matrices/01_congruences_and_point_symmetries.md) | [稳定极小超曲面](differential-geometry/FRONTIER.md) |
 | 53D | [第二章　哈密顿流为什么保存辛形式](symplectic-geometry/02_hamiltonian_flows_symplectic.md) | — | — |
 | 53E | [第八章　三角面面积的一阶变分与平均曲率](discrete-differential-geometry/08_area_variation_and_discrete_mean_curvature.md) | [第一章　用弧长和曲率测量周长的变化](msc-53-curve-shortening-flow/01_arclength_and_first_variation.md)；[第一章　让度量随曲率演化](msc-53-ricci-flow/01_ricci_flow_metric_and_volume.md) | — |
 | 53Z | [第四章　同一条周期轨道能否用一个角度走完整圈](symplectic-geometry/04_action_angle_cylinder_oscillator.md) | — | — |
 | 54A | [拓扑与基](point-set-topology/02_topological_spaces_and_bases.md) | — | — |
-| 54B | [子空间、积及商](point-set-topology/03_subspaces_products_and_quotients.md) | — | — |
+| 54B | [子空间、积及商](point-set-topology/03_subspaces_products_and_quotients.md) | [两个紧集之间怎样测距离](msc-54-hyperspaces-of-compact-sets/01_hausdorff_distance_and_vietoris_topology.md)；[第一章　怎样同时满足无穷多层约束](msc-54-solenoids-and-inverse-limits/01_inverse_limits_of_compact_connected_spaces.md) | — |
 | 54C | [连续映射与度量化](point-set-topology/10_continuous_functions_and_metrization.md) | — | — |
 | 54D | [分离与可数性](point-set-topology/05_separation_and_countability.md) | — | — |
-| 54E | [度量空间](point-set-topology/01_metric_spaces_and_convergence.md) | — | — |
-| 54F | [连通与道路](point-set-topology/08_connectedness_and_paths.md) | — | — |
+| 54E | [度量空间](point-set-topology/01_metric_spaces_and_convergence.md) | [第一章　从点对的邻近关系得到拓扑](msc-54-uniform-spaces-and-completions/01_entourages_and_uniform_topology.md) | — |
+| 54F | [连通与道路](point-set-topology/08_connectedness_and_paths.md) | [唯一弧与割点](msc-54-dendrites/01_unique_arcs_cut_points_and_convexity.md)；[第二章　每个道路分支稠密，为什么仍有多个](msc-54-solenoids-and-inverse-limits/02_solenoid_paths_and_fibers.md) | — |
 | 54G | [极不连通空间](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md) | — | — |
 | 54H | [拓扑与 Boolean 代数接口](point-set-topology/13_boolean_algebras_and_stone_duality.md) | — | — |
 | 54J | — | [第一章　怎样把一个序列变成一个点](msc-54-nonstandard-topology/01_metric_ultrapowers_and_monads.md) | — |
-| 55M | [基本群与 van Kampen](algebraic-topology/02_fundamental_group_and_van_kampen.md) | — | — |
-| 55N | [奇异同调](algebraic-topology/05_singular_homology.md) | — | — |
-| 55P | [同伦与形变收缩](algebraic-topology/01_homotopy_and_deformation_retracts.md) | — | — |
+| 55M | [基本群与 van Kampen](algebraic-topology/02_fundamental_group_and_van_kampen.md) | [第一章　端点变化时，路径怎样连续变化](msc-55-topological-motion-planning/01_path_space_and_local_rules.md) | — |
+| 55N | [奇异同调](algebraic-topology/05_singular_homology.md) | [把有限开覆盖连成一个有向系](msc-55-cech-cohomology-of-compacta/01_nerves_refinements_and_direct_limits.md) | — |
+| 55P | [同伦与形变收缩](algebraic-topology/01_homotopy_and_deformation_retracts.md) | [第一章　按标记串长度过滤约化积](msc-55-james-construction-and-loop-spaces/01_reduced_words_and_smash_quotients.md) | — |
 | 55Q | [高阶同伦](algebraic-topology/10_higher_homotopy_and_fibrations.md) | — | — |
 | 55R | [纤维化](algebraic-topology/10_higher_homotopy_and_fibrations.md) | — | — |
-| 55S | [第十九章　Thom 类的 Steenrod 平方与嵌入的 Gysin 映射](characteristic-classes/19_thom_steenrod_squares_and_gysin.md) | — | — |
+| 55S | [第十九章　Thom 类的 Steenrod 平方与嵌入的 Gysin 映射](characteristic-classes/19_thom_steenrod_squares_and_gysin.md) | [第一章　一条圆周映射何时能填进圆盘](msc-55-cellular-obstruction-theory/01_winding_and_disk_extension.md) | — |
 | 55T | [Serre 谱序列](algebraic-topology/12_serre_spectral_sequence.md) | — | — |
 | 55U | [同伦中的范畴工具](algebraic-topology/14_homotopy_limits_and_colimits.md) | — | — |
 | 57K | [第三章　Dehn 填充与结外部的子午线、经线](three-manifold-topology/03_dehn_filling_and_knot_exteriors.md) | — | — |
 | 57M | [第三十七章　沿关系词逐字走，为什么 Fox 导数就是覆盖的边界矩阵](knot-theory/37_fox_derivatives_and_meridional_alexander_presentations.md) | — | — |
 | 57N | [流形定向与对偶](algebraic-topology/09_orientation_and_duality.md) | — | — |
 | 57P | [第二十七章　有旋转对称的形状，附近究竟是不是普通空间](configuration-space-topology/27_rotation_strata_and_prime_order_shape_links.md) | [第一章　删去一点以后，链接留下什么](msc-57-homology-manifolds/01_local_homology_and_links.md) | — |
-| 57Q | [胞腔结构的先修](algebraic-topology/04_cw_complexes_and_cofibrations.md) | — | — |
-| 57R | — | [光滑结构入口](differential-geometry/02_charts_and_smooth_manifolds.md) | — |
+| 57Q | [胞腔结构的先修](algebraic-topology/04_cw_complexes_and_cofibrations.md) | [用重心坐标切出邻域](msc-57-pl-regular-neighborhoods/01_full_subcomplexes_and_coordinate_neighborhoods.md)；[第一章　沿自由面怎样塌缩一个单形](msc-57-simple-homotopy/01_free_faces_and_elementary_collapses.md)；[从对角线附近得到切微丛](msc-57-tangent-microbundles/01_tangent_microbundles_and_germs.md) | — |
+| 57R | — | [光滑结构入口](differential-geometry/02_charts_and_smooth_manifolds.md)；[第二章　把圆上的回位映射变成叶回路](msc-53-foliations-and-holonomy/02_suspension_and_holonomy.md) | — |
 | 57S | [第三章　同一张图上哪里保留了更多对称](equivariant-topology/03_orbit_stabilizer_strata.md) | — | — |
-| 57T | [第四十七章　把两条环路先后走完，为什么奇偶维球面得到不同的杯积环](morse-theory/47_loop_sphere_pontryagin_and_divided_power_cohomology.md) | — | — |
+| 57T | [第四十七章　把两条环路先后走完，为什么奇偶维球面得到不同的杯积环](morse-theory/47_loop_sphere_pontryagin_and_divided_power_cohomology.md) | [第一章　群乘法怎样进入奇异同调](msc-57-homology-of-topological-groups/01_pontryagin_product_and_hopf_structure.md) | — |
 | 57Z | [第三十三章　狭长框里许多圆盘排成一列，多宽才允许交换次序](configuration-space-topology/33_hard_disk_strip_chambers_and_exchange_threshold.md) | — | — |
-| 58A | — | [矩形取向及平面 Stokes 公式](differential-geometry/06_stokes_on_rectangles.md) | — |
+| 58A | — | [矩形取向及平面 Stokes 公式](differential-geometry/06_stokes_on_rectangles.md)；[从可延拓函数定义切向量](msc-58-differential-spaces/01_restricted_functions_and_tangent_derivations.md)；[从局部截面取出有限阶导数](msc-58-jet-bundles/01_jets_of_local_sections.md)；[第一章　奇变量与光滑函数怎样同处一层](msc-58-smooth-supermanifolds/01_grassmann_algebras_and_smooth_superdomains.md) | — |
 | 58B | — | [第一章　从范数余项到球面的切向量](msc-58-banach-manifolds/01_frechet_calculus_and_tangents.md) | — |
 | 58C | — | [第二章　局部求逆、分裂与解集](msc-58-banach-manifolds/02_inverse_and_split_implicit_functions.md) | — |
-| 58E | [第四十六章　两端之间有无穷多条测地线，怎样知道它们真的给出不同的同调类](morse-theory/46_path_loop_serre_homology_and_morse_indices.md) | — | — |
+| 58D | — | [第一章　把整条闭曲线放进一个 Banach 空间](msc-58-spaces-of-curve-embeddings/01_periodic_curves_and_evaluation.md) | — |
+| 58E | [第四十六章　两端之间有无穷多条测地线，怎样知道它们真的给出不同的同调类](morse-theory/46_path_loop_serre_homology_and_morse_indices.md) | [第二章　夹住端点之后的变分问题](msc-58-planar-elastica/02_clamped_elastica_and_the_pendulum.md) | — |
 | 58H | [第十章　箭头复合时，辛形式怎样传到底空间](poisson-geometry/10_symplectic_groupoids_and_base_poisson.md) | [第一章　有源有靶的箭头怎样复合](msc-58-lie-groupoids/01_arrows_and_fiber_products.md) | — |
 | 58J | [第二章　区间和圆的热迹](spectral-geometry/02_heat_traces_for_one_dimensional_spectra.md) | — | — |
 | 58K | [第二章　怎样用一个补充参数穿过折叠](singularity-theory/02_singularity_transversality.md) | — | — |
+| 58Z | — | [第一章　用切线角量出弯曲能](msc-58-planar-elastica/01_tangent_angle_and_bending_energy.md) | — |
 | 60A | [第一章　有限概率空间与条件概率](probability-and-statistics/01_finite_probability_and_conditioning.md) | [有限概率空间](probability-and-statistics/01_finite_probability_and_conditioning.md) | — |
 | 60B | [Hilbert 空间坐标高斯随机级数](infinite-dimensional-probability/01_infinite_dimensional_probability_foundations.md)；[第一章　坐标高斯分布与 Hilbert 空间随机级数](infinite-dimensional-probability/01_infinite_dimensional_probability_foundations.md)；[第三章　Hilbert 空间上的高斯测度](infinite-dimensional-probability/03_gaussian_measures_on_hilbert_spaces.md) | [有限群卷积与不变概率](msc-60-probability-on-groups/01_finite_convolution_and_invariance.md)；[第一章　连续观测怎样控制事件概率](msc-60-weak-convergence-in-metric-spaces/01_portmanteau_and_continuity_sets.md) | — |
 | 60C | [占位问题与泊松化](probability-and-statistics/43_occupancy_empty_classes_and_poissonization.md)；[第四十三章　抽了这么多次，还有多少种类根本没见到](probability-and-statistics/43_occupancy_empty_classes_and_poissonization.md)；[第四十四章　集齐最后一种标签，为什么要抽到类别数乘上对数](probability-and-statistics/44_coupon_collector_waiting_stages_and_coverage_threshold.md) | — | — |
