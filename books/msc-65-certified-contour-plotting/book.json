@@ -13,6 +13,8 @@
     { "id": "linear-interpolation-and-root-location", "file": "01_linear_interpolation_and_root_location.md", "title": "第一章　两次采样之间，图线可能偏离多远" },
     { "id": "bilinear-contour-pairing", "file": "02_bilinear_contour_pairing.md", "title": "第二章　方格四边都遇到等值线，该怎样配对" },
     { "id": "grid-stitching-and-curve-location", "file": "03_grid_stitching_and_curve_location.md", "title": "第三章　把单元曲线拼起来，再定位真实曲线" },
+    { "id": "adaptive-meshes-and-safe-interfaces", "file": "04_adaptive_meshes_and_safe_interfaces.md", "title": "第四章　只细分一侧时，怎样保证图线不会断在边上" },
+    { "id": "certifying-closed-contours-and-area", "file": "05_certifying_closed_contours_and_area.md", "title": "第五章　怎样确认一条闭合曲线，并给它的面积加围栏" },
     { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
   ]
 }

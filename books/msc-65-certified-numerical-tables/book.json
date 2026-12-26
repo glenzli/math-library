@@ -13,6 +13,8 @@
     {"id": "rational-series", "file": "01_rational_series_and_table_generation.md", "title": "第一章　用有限个有理数确定表值的范围"},
     {"id": "decimal-rounding", "file": "02_decimal_rounding_and_certified_digits.md", "title": "第二章　表上最后一位怎样确定"},
     {"id": "lookup-and-inversion", "file": "03_certified_lookup_and_inverse_lookup.md", "title": "第三章　怎样查表中间的数和反查自变量"},
+    {"id": "logarithm-range-reduction-and-budgets", "file": "04_logarithm_range_reduction_and_budgets.md", "title": "第四章　用一小段尾数表覆盖正数的多种量级"},
+    {"id": "compact-index-and-cross-interval-inverse", "file": "05_compact_index_and_cross_interval_inverse.md", "title": "第五章　跨尺度查表和反查怎样接上"},
     {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
   ]
 }

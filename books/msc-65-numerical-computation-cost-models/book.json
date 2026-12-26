@@ -30,6 +30,16 @@
       "title": "第三章　稀疏矩阵的行怎样分工并共享向量"
     },
     {
+      "id": "parallel-prefix-scans",
+      "file": "04_parallel_prefix_scans.md",
+      "title": "第四章　先算前缀，再让并行任务各写一处"
+    },
+    {
+      "id": "stable-sparse-transpose",
+      "file": "05_stable_sparse_transpose.md",
+      "title": "第五章　稀疏转置乘法怎样避开同一位置的写入"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

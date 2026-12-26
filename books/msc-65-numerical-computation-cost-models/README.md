@@ -9,3 +9,8 @@
 3. [稀疏矩阵的行怎样分工并共享向量](03_sparse_matrix_vector_and_row_scheduling.md)
 
 [习题解答](SOLUTIONS.md)
+
+## 共享内存上的组合内核
+
+4. [先算前缀，再让并行任务各写一处](04_parallel_prefix_scans.md)
+5. [稀疏转置乘法怎样避开同一位置的写入](05_stable_sparse_transpose.md)

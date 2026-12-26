@@ -9,3 +9,8 @@
 3. [怎样查表中间的数和反查自变量](03_certified_lookup_and_inverse_lookup.md)
 
 [习题解答](SOLUTIONS.md)
+
+## 对数尾数表
+
+4. [用一小段尾数表覆盖正数的多种量级](04_logarithm_range_reduction_and_budgets.md)
+5. [跨尺度查表和反查怎样接上](05_compact_index_and_cross_interval_inverse.md)
