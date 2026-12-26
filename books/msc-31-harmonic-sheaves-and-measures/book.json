@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-31-harmonic-sheaves-and-measures",
+  "title": "调和层与公理势论",
+  "description": "从正则开集的正延拓构造调和概率核，并在有限度量图上验证调和层及 Harnack 收敛。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "regular-sets-and-harmonic-kernels",
+      "file": "01_regular_sets_and_harmonic_kernels.md",
+      "title": "第一章　边界值的正延拓怎样给出概率核"
+    },
+    {
+      "id": "harmonic-sheaf-on-metric-graphs",
+      "file": "02_harmonic_sheaf_on_metric_graphs.md",
+      "title": "第二章　在度量图上怎样验证调和公理"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
