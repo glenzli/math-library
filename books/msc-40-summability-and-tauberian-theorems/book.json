@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "id": "msc-40-summability-and-tauberian-theorems",
+  "title": "求和方法与 Tauber 定理",
+  "description": "正则矩阵、Cesàro 与 Abel 求和及其 Tauber 型逆定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "regular-matrix-methods",
+      "file": "01_regular_matrix_methods.md",
+      "title": "第一章　什么时候带权读数保留极限"
+    },
+    {
+      "id": "cesaro-and-abel-summability",
+      "file": "02_cesaro_and_abel_summability.md",
+      "title": "第二章　等权平均与几何折扣"
+    },
+    {
+      "id": "tauberian-recovery",
+      "file": "03_tauberian_recovery.md",
+      "title": "第三章　怎样从平均值恢复部分和"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
