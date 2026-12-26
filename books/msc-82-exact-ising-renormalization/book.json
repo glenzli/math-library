@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-exact-ising-renormalization",
+  "title": "Ising 模型的精确重整化",
+  "description": "从一维链的精确消元到菱形层级格的临界不动点与尺度指数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "ising-chain-decimation", "file": "01_ising_chain_decimation.md", "title": "第一章　怎样把两条 Ising 键合成一条"},
+    {"id": "diamond-hierarchy-fixed-point", "file": "02_diamond_hierarchy_and_fixed_point.md", "title": "第二章　菱形层级格为何出现临界不动点"},
+    {"id": "exit-scale-and-critical-exponent", "file": "03_exit_scale_and_critical_exponent.md", "title": "第三章　离开临界区需要多少次粗粒化"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

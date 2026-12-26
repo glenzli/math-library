@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-rater-agreement",
+  "title": "评分一致性的数学",
+  "description": "用合成列联表推导 Cohen κ 的可达范围、有序二次加权一致性与固定边际排列的精确分布。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "binary-kappa-and-margins",
+      "file": "01_binary_kappa_and_margins.md",
+      "title": "第一章　相同的一致率可以有不同的 κ"
+    },
+    {
+      "id": "quadratic-kappa-and-order",
+      "file": "02_quadratic_kappa_and_order.md",
+      "title": "第二章　有序评分相差一档还是两档"
+    },
+    {
+      "id": "fixed-margin-permutations",
+      "file": "03_fixed_margin_permutations.md",
+      "title": "第三章　保留两边的计数，随机重配会怎样"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

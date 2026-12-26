@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-planar-dimer-models",
+  "title": "方格二聚体的精确计数与概率",
+  "description": "用带相位的匹配矩阵计算矩形铺法，并从逆矩阵求取边的联合占据概率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "weighted-matching-determinant", "file": "01_weighted_matching_determinant.md", "title": "第一章　怎样让行列式数出二聚体铺法"},
+    {"id": "rectangular-sine-count", "file": "02_rectangular_sine_count.md", "title": "第二章　矩形方格的正弦乘积公式"},
+    {"id": "inverse-matrix-edge-probabilities", "file": "03_inverse_matrix_edge_probabilities.md", "title": "第三章　一条边被占据的概率怎样计算"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

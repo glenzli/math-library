@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-shallow-ice-flow",
+  "title": "浅冰流的数学",
+  "description": "由 Glen 剪切律推导浅冰通量，再计算 Vialov 稳态和非均匀质量收支下的正厚度条件。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "glen-shear-and-shallow-ice-flux",
+      "file": "01_glen_shear_and_shallow_ice_flux.md",
+      "title": "第一章　Glen 剪切律与浅冰通量"
+    },
+    {
+      "id": "vialov-profile-with-constant-accumulation",
+      "file": "02_vialov_profile_with_constant_accumulation.md",
+      "title": "第二章　恒定积累下的 Vialov 厚度剖面"
+    },
+    {
+      "id": "variable-mass-balance-and-positive-thickness",
+      "file": "03_variable_mass_balance_and_positive_thickness.md",
+      "title": "第三章　非均匀收支与正厚度条件"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

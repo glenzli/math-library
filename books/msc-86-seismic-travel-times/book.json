@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-seismic-travel-times",
+  "title": "层状介质中的地震波走时",
+  "description": "在平面层状介质上推导最短走时、双层头波初至和返回射线的 Abel 深度反演。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "layered-fermat-and-snell-slowness",
+      "file": "01_layered_fermat_and_snell_slowness.md",
+      "title": "第一章　穿过几层介质时，哪条路走时最短"
+    },
+    {
+      "id": "two-layer-head-waves-and-first-arrivals",
+      "file": "02_two_layer_head_waves_and_first_arrivals.md",
+      "title": "第二章　快层中的头波何时可行，何时成为初至"
+    },
+    {
+      "id": "turning-rays-and-abel-depth-inversion",
+      "file": "03_turning_rays_and_abel_depth_inversion.md",
+      "title": "第三章　返回射线的慢度怎样反推出转向深度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
