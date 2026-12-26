@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-45-systems-of-linear-integral-equations",
+  "title": "线性积分方程组",
+  "description": "矩阵 Volterra 预解核、有序耦合、块 Fredholm 消去与有限秩相容条件。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "matrix-valued-volterra-resolvents",
+      "title": "第一章　矩阵 Volterra 核怎样记录传递顺序",
+      "file": "01_matrix_valued_volterra_resolvents.md"
+    },
+    {
+      "id": "block-fredholm-reduction-and-resonance",
+      "title": "第二章　块 Fredholm 方程怎样消去一个未知量",
+      "file": "02_block_fredholm_reduction_and_resonance.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
