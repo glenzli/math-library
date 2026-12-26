@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-nonautonomous-linear-evolution-equations",
+  "title": "非自治线性演化方程",
+  "description": "Banach 空间上时变有界扰动生成的演化族、图范数充分条件和定义域保持的反例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "bounded-time-dependent-perturbations",
+      "file": "01_bounded_time_dependent_perturbations.md"
+    },
+    {
+      "id": "graph-norm-and-domain-invariance",
+      "file": "02_graph_norm_and_domain_invariance.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
