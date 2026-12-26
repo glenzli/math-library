@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-47-hypercyclic-operators",
+  "title": "线性算子的稠密轨道",
+  "description": "从 Birkhoff 拓扑传递定理进入单侧带权后移的超循环和混合乘积判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "dense-orbits-and-topological-transitivity",
+      "file": "01_dense_orbits_and_topological_transitivity.md",
+      "title": "第一章　一条线性轨道怎样走进每个开集"
+    },
+    {
+      "id": "unilateral-weighted-shifts-and-product-criteria",
+      "file": "02_unilateral_weighted_shifts_and_product_criteria.md",
+      "title": "第二章　一长串权重什么时候足以放大目标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
