@@ -144,6 +144,16 @@
       "title": "第二十六章　上游的扰动怎样传到后一级状态"
     },
     {
+      "id": "receding-horizon-feasibility-and-stability",
+      "file": "27_receding_horizon_feasibility_and_stability.md",
+      "title": "第二十七章　滚动重算时，怎样让下一次优化仍有解"
+    },
+    {
+      "id": "tube-mpc-and-robust-tightening",
+      "file": "28_tube_mpc_and_robust_tightening.md",
+      "title": "第二十八章　有界扰动下，怎样给滚动计划留出一条管束"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

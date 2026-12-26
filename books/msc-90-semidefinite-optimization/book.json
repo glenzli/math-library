@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-90-semidefinite-optimization",
+  "title": "半定优化：从矩阵约束到最优值证书",
+  "description": "用迹内积与 Schur 补建立半定规划，推导强对偶条件，并用加权分堆的 Gram 松弛给出显式证书。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "positive-semidefinite-models",
+      "file": "01_positive_semidefinite_models.md",
+      "title": "第一章　一道二次约束怎样变成矩阵可行性"
+    },
+    {
+      "id": "duality-slater-and-attainment",
+      "file": "02_duality_slater_and_attainment.md",
+      "title": "第二章　从半正定约束读出一个最优值证书"
+    },
+    {
+      "id": "weighted-sign-partition-gram-relaxation",
+      "file": "03_weighted_sign_partition_gram_relaxation.md",
+      "title": "第三章　把每个正负号放宽为一个单位向量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

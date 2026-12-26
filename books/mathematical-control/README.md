@@ -58,3 +58,11 @@
 [第二十六章　上游的扰动怎样传到后一级状态](26_cascades_and_fading_inputs.md)
 
 自治系统的双曲线性化与 LaSalle 不变原理可接续《动力系统》的[双曲汇章](https://github.com/glenzli/math-library/blob/59972a2bc8eac2c8529e1654437aa800f1eb49d0/books/dynamical-systems/05_linearization_at_hyperbolic_sinks.md)和[耗散与不变原理章](https://github.com/glenzli/math-library/blob/59972a2bc8eac2c8529e1654437aa800f1eb49d0/books/dynamical-systems/06_energy_dissipation_and_lasalle.md)。
+
+## 带硬约束的滚动控制
+
+有限时域计划反复重算时，终端条件既能延长计划，也能控制累计代价。有界扰动下，可把标称计划与误差反馈一起放进原约束。
+
+[第二十七章　滚动重算时，怎样让下一次优化仍有解](27_receding_horizon_feasibility_and_stability.md)
+
+[第二十八章　有界扰动下，怎样给滚动计划留出一条管束](28_tube_mpc_and_robust_tightening.md)

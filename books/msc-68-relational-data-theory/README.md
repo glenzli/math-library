@@ -19,3 +19,8 @@
 
 6. [怎样证明一个查询的答案永远包含在另一个里面](06_conjunctive_queries_and_containment.md)用规范数据库刻画带输出与常量的查询包含性，并讨论哪些原子可从查询体删去。
 7. [连接树上的局部见证怎样合成完整记录](07_acyclic_joins_and_semijoin_reduction.md)用双向半连接删去无法参与无环全局连接的行。
+
+## 并发事务与调度
+
+8. [交错的读写何时等价于依次完成](08_transaction_schedules_and_conflict_serializability.md)用相邻交换与优先图判定冲突可串行化，并区分读源和读值。
+9. [用锁点确定串行次序，用资源全序排除循环等待](09_two_phase_locking_and_deadlock.md)以共享锁和独占锁证明两阶段锁的串行化保证，再核对资源全序排除死锁的前提。
