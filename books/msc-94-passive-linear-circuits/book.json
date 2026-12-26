@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-94-passive-linear-circuits",
+  "title": "无源线性电路的数学",
+  "description": "从 Kirchhoff 结点方程到 RC 储能与 RLC 的时域及频域无源性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "导读" },
+    { "id": "kirchhoff-node-equations-and-boundary-potentials", "file": "01_kirchhoff_node_equations_and_boundary_potentials.md", "title": "第一章　给定一处电势，哪些结点电压就能确定" },
+    { "id": "rc-matrix-evolution-and-storage", "file": "02_rc_matrix_evolution_and_storage.md", "title": "第二章　电容加入后，结点电压怎样随时间变化" },
+    { "id": "rlc-damping-and-port-passivity", "file": "03_rlc_damping_and_port_passivity.md", "title": "第三章　电感与电容交换的能量怎样从端口计算" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

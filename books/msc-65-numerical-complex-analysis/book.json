@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-numerical-complex-analysis",
+  "title": "数值复分析",
+  "description": "从圆周求积的复误差界出发，认证离散绕数、零点数与零点位置。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录与阅读准备"
+    },
+    {
+      "id": "annular-contour-quadrature",
+      "file": "01_annular_contour_quadrature.md",
+      "title": "第一章　圆周积分怎样变成有限个复数的平均"
+    },
+    {
+      "id": "certified-sampled-winding",
+      "file": "02_certified_sampled_winding.md",
+      "title": "第二章　有限个样本何时能认证整个绕数"
+    },
+    {
+      "id": "logarithmic-derivative-and-zero-localization",
+      "file": "03_logarithmic_derivative_and_zero_localization.md",
+      "title": "第三章　从围道上的读数得到零点数与位置"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
