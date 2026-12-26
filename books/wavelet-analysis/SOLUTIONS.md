@@ -1764,3 +1764,108 @@ $$
 取 $g=1$，单位区间上 $\|g\|_2=1$，每个局部平均 $g_I=1$，所以 $\Pi_bg=b$。由 Haar 正交性 $\|b\|_2=\sqrt{1+1/4}=\sqrt5/2$，验证由根区间测试得到的下界。只靠这一次测试不声称已算出算子的精确范数。
 
 </div>
+
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$Sf=|a||I|^{-1/2}\mathbf1_I$，而 $|f|$ 刚好是同一个函数。因此 $\|f\|_{H^1_d}=\|f\|_1=|a|\sqrt{|I|}$，且由 Haar 归一化有 $\|f\|_2=|a|$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+根处 $r_I=1$；左半区间的归一化新增平方量为 $|1/\sqrt2|^2/(1/2)=1$，故 $r_J=\sqrt2$。平方函数在左半区间为 $\sqrt2$，右半为一，因而 $\|Sf\|_1=(1+\sqrt2)/2$。式 (39.5) 左侧只有两个非零项，等于 $1+1/(2\sqrt2)$，右侧为 $1+\sqrt2$，确有前者不超过后者。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+该 $f$ 的平方函数支持于 $J$，所以由 Cauchy–Schwarz、Parseval，
+
+$$
+ \|f\|_{H^1_d}\le \sqrt{|J|}\left(\sum_{I\subseteq J}c_I^2\right)^{1/2}.
+$$
+
+而 $\Lambda_b(f)=\sum_{I\subseteq J}c_I^2$。当此和非零时除以范数即得到所需不等式。这也是定理39.4的逆向测试核心。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+每个局部平均 $b'_J=b_J+c$，故 $b'-b'_J=b-b_J$，半范数不变。又各 $h_I$ 均值零，所以 $a_I(b')=a_I(b)$，配对不变。反之若 $\Lambda_b=\Lambda_{b'}$，对测试 $h_I$ 有 $a_I(b-b')=0$ 对所有 $I$ 成立。Haar 函数与常数构成 $L^2$ 完备正交系统，故 $b-b'$ 的零均值部分为零，即几乎处处为常数。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+每个非负项 $m^{-2}|I_m|^{-1}\mathbf1_{I_m}$ 的积分为 $m^{-2}$，这些积分和有限，所以非负级数在 $L^1$ 中收敛。减去其积分的常数后均值零，得到 $f\in L^1$。对 $I_j$，$j\ge2$，所有 $m\le j$ 的项在 $I_j$ 上为常数，故不贡献其 Haar 系数；所有 $m>j$ 的区间都落在 $I_j$ 的左半部，其 Haar 值为 $|I_j|^{-1/2}$。因此
+
+$$
+ a_{I_j}(f)=|I_j|^{-1/2}\sum_{m>j}m^{-2}.
+$$
+
+在 $I_j$ 的右半部，平方函数至少为 $|a_{I_j}(f)|/\sqrt{|I_j|}$。这些右半区间对于不同的 $j$ 两两不交，各自对 $\|Sf\|_1$ 的贡献至少为
+
+$$
+ \frac12\sum_{m>j}m^{-2}\ge\frac{1}{2(j+1)},
+$$
+
+其中尾和下界由积分比较得到。对 $j\ge2$ 求和发散，故 $f\notin H^1_d$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$a$ 支持于 $J$ 且均值零，$\|a\|_2=|J|^{-1/2}$，故为原子。由题39.1，Hardy 范数恰为一。在 $J$ 的每个半区间上 $a$ 为常数且绝对值 $|J|^{-1}$；对含 $x\in J$ 的足够小二进区间，其平均绝对值达到此数。任一区间平均绝对值不超过该数，而 $J$ 外有符号最大值为零，所以 $a_d^*=|J|^{-1}\mathbf1_J$，积分亦为一。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+如题39.2，$r_I=1,r_J=\sqrt2$。因 (40.3) 使用左开右闭，$r_I=1$ 落在 $k=-1$ 层的 $(1/2,1]$，其极大停止区间为根 $I$，对应组 $b_{-1,I}=h_I$，系数 $\lambda_{-1,I}=2^0|I|=1$。$r_J=\sqrt2$ 落在 $k=0$ 层的 $(1,2]$，对应的极大停止区间为 $J$，组为 $b_{0,J}=(1/\sqrt2)h_J$，$\lambda_{0,J}=2|J|=1$。于是两个原子就分别是这两个组，展开等于 $f$。系数绝对和为二，不超过 $4\|Sf\|_1=2(1+\sqrt2)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+有符号最大函数在 $J$ 外为零由命题40.4直接得到。对 $x\in[2^{-j-1},2^{-j})$、$j<m$，区间 $I_j=[0,2^{-j})$ 包含 $x$ 和全部 $J$。因 $|a|=|J|^{-1}\mathbf1_J$，
+
+$$
+ (|a|)_{I_j}=\frac{\int_{I_j}|a|}{|I_j|}=2^j,
+$$
+
+所以 $M_da(x)\ge2^j$。所述区间彼此不交、长度为 $2^{-j-1}$，每个对积分贡献至少 $1/2$，共 $m$ 个，给 $\|M_da\|_1\ge m/2$。这说明有符号最大函数的原子统一界不能直接换成绝对值平均的最大算子统一界。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+令 $g=(b-b_J)\mathbf1_J$。它均值零且非零。取 $a=g/(|J|^{1/2}\|g\|_2)$，则它支持于 $J$、在 $J$ 上均值零、$\|a\|_2=|J|^{-1/2}$，故为原子。配对为
+
+$$
+ \int ab=\int_J a(b-b_J)
+         =\frac{\|g\|_2}{\sqrt{|J|}}
+         =\left(\frac1{|J|}\int_J |b-b_J|^2\right)^{1/2}.
+$$
+
+这给局部 Cauchy–Schwarz 界的等号。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+记尾部 $R_N=\sum_{j>N}\lambda_j a_j$。由 (40.2)、原子的 $L^1$ 范数界，以及命题40.4 对每个原子的最大函数估计，
+
+$$
+ \|R_N\|_{H^1_d}\le C2^{-N},\quad
+ \|R_N\|_1\le C2^{-N},\quad
+ \|(R_N)_d^*\|_1\le2C2^{-N},
+$$
+
+这里使用几何级数 $\sum_{j>N}2^{-j}=2^{-N}$。若还想比较截断 $f_N$ 与 $f$ 的各自最大函数，则点态 $|f_d^*-(f_N)_d^*|\le(R_N)_d^*$，同样得到最后一个 $L^1$ 误差界。
+
+</div>

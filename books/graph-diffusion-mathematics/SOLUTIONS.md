@@ -2030,3 +2030,88 @@ $$
 故 Rayleigh 商为 $(5/12)/(2/3)=5/8$。由于 $H_f$ 只由该非零向量张成，细空间所有非零向量的 Rayleigh 商均相同，得 $\gamma_f=5/8$。
 
 </div>
+
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+完整图模型中 $\Lambda(r)=1-\lfloor Nr\rfloor/N$。故 $\Lambda(0.21)=1-2/10=4/5$，$\Lambda(0.79)=1-7/10=3/10$。在均值零的子空间上 $L=I$，全局谱隙一。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$m=\lfloor8\cdot3/8\rfloor=3$，由 (39.9) $\Lambda(3/8)=2-2\cos(\pi/4)=2-\sqrt2$。取三个相邻点，最小严格正特征向量比例为 $\sin(\pi/4):\sin(2\pi/4):\sin(3\pi/4)=1:\sqrt2:1$，其余点为零，给该特征值。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+阈值 $a=u/4=4$，$g=(f-4)_+$。由均值一，$\pi(\operatorname{supp}g)\le1/4$；由逐点平方比较得 $\|g\|_2^2\ge8$。又 $\mathcal E(f,f)\ge\mathcal E(g,g)\ge8\Lambda(1/4)$，就是引理39.1的结论。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+这里 $\alpha=1,c=2$，比较函数为 $(1/16+t/2)^{-1}$，故 $u(t)\le\max\{4,(1/16+t/2)^{-1}\}$。它达到四时满足 $1/16+t/2=1/4$，即 $t=3/8$；在该时刻及之后 $u(t)\le4$。若实际下降更快，首次到四的时间可比此更短。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+由 (39.8) 及总变差的平方范数比较，$\|\pi f_{t_0+s}-\pi\|_{\rm TV}\le(\sqrt3/2)e^{-s/5}$。要使它不超过 $1/10$，取 $e^{-s/5}\le1/(5\sqrt3)$ 即可，所以 $s=5\log(5\sqrt3)$ 为所需等待时间的一个上界。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$d=1$ 给 $C_1=2^{1-2}=1/2$，Nash 不等式为 $\mathcal E\|f\|_1^4\ge\tfrac12\|f\|_2^6$。在单点初值下 (40.7) 给 $P_{2t}(x,y)\le(1+2t)^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+帐篷两侧对称，故
+
+$$
+ a=1+2\sum_{j=1}^{M-1}(1-j/M)=M,\qquad
+ u=1+2\sum_{j=1}^{M-1}(1-j/M)^2=\frac{2M^2+1}{3M}.
+$$
+
+相邻的非零差共有 $2M$ 个，差的绝对值为 $1/M$，故 $\mathcal E=2/M$。在改写为 $\mathcal E\ge (1/2)u^3/a^4$ 的一维 Nash 界中，左边为 $2/M$、右边为 $(2M^2+1)^3/(54 M^7)\sim4/(27M)$，二者具有同一 $M^{-1}$ 尺度（若使用原式两边，则同乘 $a^4=M^4$，同为 $M^3$ 量级）。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$d=2$ 时 $c_d=2^{-2}=1/4$，阈值 $2^{3}16^{-2}=1/32$。代入 (40.11) 的 $a=u(0)=1$，得
+
+$$
+ \|P_t\mathbf1_{\{x\}}\|_2^2
+ \le\max\left\{\frac1{32},\frac1{1+t/2}\right\}.
+$$
+
+实际均匀平衡概率质量为每点 $1/256$，平方和 $256(1/256)^2=1/256$，所以粗上界的平台是实际平衡平方和的八倍。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+由 Cauchy–Schwarz，$a^2\le m u\le N^d u/2^{d+1}$，移项正是 (40.9)。于是 (40.10) 除以 $a^{4/d}u$，得到
+
+$$
+ \mathcal E(f,f)/u\ge c_d(u/a^2)^{2/d}\ge c_d m^{-2/d}.
+$$
+
+概率归一化时能量与平方范数同乘 $N^{-d}$，Rayleigh 商保持不变。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+若 $f(x)=s\ne0$，则 $a=N^d|s|$、$u=N^d s^2$，故 $u/a^2=N^{-d}$。每条边差为零，所以能量零。由于 $2^{d+1}>1$，它不满足 (40.9)。若把无限格 Nash 界不加限制地应用于它，左侧为零而右侧严格正，矛盾。原因是在无限格上非零常数不属于 $\ell^1$，有限格上却是正常的零能量常数模式。
+
+</div>

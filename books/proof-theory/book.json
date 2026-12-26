@@ -469,6 +469,116 @@
       "title": "第九十一章　归结证明的最少叶子，为什么等于找冲突的最少决策分支"
     },
     {
+      "id": "davis-putnam-projection-and-resolution-elimination",
+      "file": "92_davis_putnam_projection_and_resolution_elimination.md",
+      "title": "第九十二章　把一个命题字母消掉时，到底要保留哪些归结结果"
+    },
+    {
+      "id": "elimination-width-and-resolution-size",
+      "file": "93_elimination_width_and_resolution_size.md",
+      "title": "第九十三章　变量消元的图宽度，怎样限制归结证明的子句宽度和规模"
+    },
+    {
+      "id": "tree-decompositions-and-exact-elimination-width",
+      "file": "94_tree_decompositions_and_exact_elimination_width.md",
+      "title": "第九十四章　把字母图拆成许多小袋，为什么恰好描述最好的消元宽度"
+    },
+    {
+      "id": "tree-decomposition-satisfiability-tables",
+      "file": "95_tree_decomposition_satisfiability_tables.md",
+      "title": "第九十五章　沿分解树计算边界赋值，怎样判断整个子句系统可否满足"
+    },
+    {
+      "id": "binary-clause-implication-graphs-and-refutations",
+      "file": "96_binary_clause_implication_graphs_and_refutations.md",
+      "title": "第九十六章　当所有子句只有两个文字时，矛盾为何会成为图上的双向路径"
+    },
+    {
+      "id": "majority-closed-relations-and-binary-clause-definability",
+      "file": "97_majority_closed_relations_and_binary_clause_definability.md",
+      "title": "第九十七章　哪些布尔关系能够完全由二元子句表示"
+    },
+    {
+      "id": "horn-definability-and-least-models",
+      "file": "98_horn_definability_and_least_models.md",
+      "title": "第九十八章　Horn 子句为何有最小模型，哪些模型关系又能够由 Horn 子句描述"
+    },
+    {
+      "id": "affine-boolean-relations-and-linear-certificates",
+      "file": "99_affine_boolean_relations_and_linear_certificates.md",
+      "title": "第九十九章　异或关系的反证为什么可以用几条等式相加得到"
+    },
+    {
+      "id": "boolean-quotient-and-polynomial-infeasibility-certificates",
+      "file": "100_boolean_quotient_and_polynomial_infeasibility_certificates.md",
+      "title": "第一百章　把子句系统的不相容写成一个多项式等式"
+    },
+    {
+      "id": "resolution-simulation-by-boolean-polynomial-calculus",
+      "file": "101_resolution_simulation_by_boolean_polynomial_calculus.md",
+      "title": "第一百零一章　子句归结的每一步，能否保持小次数地搬到多项式证明中"
+    },
+    {
+      "id": "boolean-function-degree-and-finite-differences",
+      "file": "102_boolean_function_degree_and_finite_differences.md",
+      "title": "第一百零二章　从一个布尔函数的值表，怎样看出最少需要多少代数次数"
+    },
+    {
+      "id": "degree-bounded-certificates-and-nonintegral-cardinality",
+      "file": "103_degree_bounded_certificates_and_nonintegral_cardinality.md",
+      "title": "第一百零三章　一个看起来只有一次的矛盾方程，为什么证书次数仍可能很高"
+    },
+    {
+      "id": "boolean-polynomial-support-and-sharp-degree",
+      "file": "104_boolean_polynomial_support_and_sharp_degree.md",
+      "title": "第一百零四章　一个低次布尔多项式，最少要在多少赋值上非零"
+    },
+    {
+      "id": "sums-of-squares-and-affine-moment-obstructions",
+      "file": "105_sums_of_squares_and_affine_moment_obstructions.md",
+      "title": "第一百零五章　平方和证书的非负性，怎样被低次数的矩条件检验和阻挡"
+    },
+    {
+      "id": "local-marginals-and-boolean-moment-relaxations",
+      "file": "106_local_marginals_and_boolean_moment_relaxations.md",
+      "title": "第一百零六章　只记录少数变量的概率分布，能够替代完整模型吗"
+    },
+    {
+      "id": "tree-gluing-and-signed-cycle-relaxation-gap",
+      "file": "107_tree_gluing_and_signed_cycle_relaxation_gap.md",
+      "title": "第一百零七章　局部概率何时能拼成全局模型，以及多看一个字母为何打破环上的假解"
+    },
+    {
+      "id": "resolution-width-and-partial-assignment-games",
+      "file": "108_resolution_width_and_partial_assignment_games.md",
+      "title": "第一百零八章　为何找不到窄归结反证，可以由一个有限部分赋值策略来证明"
+    },
+    {
+      "id": "tseitin-parity-and-balanced-cut-width-bounds",
+      "file": "109_tseitin_parity_and_balanced_cut_width_bounds.md",
+      "title": "第一百零九章　奇偶矛盾在图上移动时，归结证明为什么必须变宽"
+    },
+    {
+      "id": "tree-proof-memory-and-strahler-number",
+      "file": "110_tree_proof_memory_and_strahler_number.md",
+      "title": "第一百一十章　同样一棵归结证明树，先计算哪个分支会改变需要保留的节点数"
+    },
+    {
+      "id": "shared-proof-dag-recomputation-tradeoff",
+      "file": "111_shared_proof_dag_recomputation_tradeoff.md",
+      "title": "第一百一十一章　共享节点若允许删除后重算，能多节省多少存储位置"
+    },
+    {
+      "id": "induction-schemas-least-number-and-descent",
+      "file": "112_induction_schemas_least_number_and_descent.md",
+      "title": "第一百一十二章　为什么归纳、最小反例和严格下降可以承担同样的证明责任"
+    },
+    {
+      "id": "nonstandard-arithmetic-and-overspill",
+      "file": "113_nonstandard_arithmetic_and_overspill.md",
+      "title": "第一百一十三章　每个可定义集合都有最小元素的算术模型，为何仍可能有无限下降链"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

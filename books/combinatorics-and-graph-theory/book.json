@@ -2474,6 +2474,96 @@
       "file": "490_bounded_length_disjoint_path_packing_and_alterations.md"
     },
     {
+      "id": "online-matching-greedy-and-fractional-water-filling",
+      "title": "第四百九十一章　在线二部匹配与分数水位：为什么不知道未来，均匀地分配仍有用？",
+      "file": "491_online_matching_greedy_and_fractional_water_filling.md"
+    },
+    {
+      "id": "ranking-online-bipartite-matching",
+      "title": "第四百九十二章　在线二部匹配的随机排序：把随机决定固定成一张优先级表",
+      "file": "492_ranking_online_bipartite_matching.md"
+    },
+    {
+      "id": "online-matching-random-nested-neighborhood-lower-bound",
+      "title": "第四百九十三章　在线匹配的信息下界：把将被淘汰的资源藏在随机排列里",
+      "file": "493_online_matching_random_nested_neighborhood_lower_bound.md"
+    },
+    {
+      "id": "vertex-weighted-online-matching-perturbed-greedy",
+      "title": "第四百九十四章　带离线顶点权重的在线匹配：优先级应同时考虑价值与随机扰动",
+      "file": "494_vertex_weighted_online_matching_perturbed_greedy.md"
+    },
+    {
+      "id": "secretary-problem-record-threshold-and-optimal-stopping",
+      "title": "第四百九十五章　随机次序的秘书问题：放弃多少候选人，才能抓住真正最好的一个？",
+      "file": "495_secretary_problem_record_threshold_and_optimal_stopping.md"
+    },
+    {
+      "id": "prophet-inequality-independent-values-and-fixed-threshold",
+      "title": "第四百九十六章　先知不等式与固定阈值：怎样用一半的信息优势换回一半的期望收益？",
+      "file": "496_prophet_inequality_independent_values_and_fixed_threshold.md"
+    },
+    {
+      "id": "random-order-weighted-matching-prefix-optimal-proposals",
+      "title": "第四百九十七章　随机到达的一般边权匹配：每次重算最优前缀，但只采用当前请求的建议",
+      "file": "497_random_order_weighted_matching_prefix_optimal_proposals.md"
+    },
+    {
+      "id": "multi-choice-prophet-inequality-partition-constraints",
+      "title": "第四百九十八章　多个选择名额的先知不等式：如何用一个阈值同时控制收益与容量？",
+      "file": "498_multi_choice_prophet_inequality_partition_constraints.md"
+    },
+    {
+      "id": "matroid-residual-weight-and-marginal-opportunity-cost",
+      "title": "第四百九十九章　拟阵中的剩余最优值与边际机会成本：已经选定的元素怎样改变未来的可选空间？",
+      "file": "499_matroid_residual_weight_and_marginal_opportunity_cost.md"
+    },
+    {
+      "id": "matroid-prophet-inequality-balanced-thresholds",
+      "title": "第五百章　一般拟阵的先知不等式：用剩余最优价值给每一次在线选择标价",
+      "file": "500_matroid_prophet_inequality_balanced_thresholds.md"
+    },
+    {
+      "id": "ski-rental-problem-optimal-randomized-competitive-ratio",
+      "title": "第五百零一章　租赁还是购买：不知道使用期限时，最优竞争比是多少？",
+      "file": "501_ski_rental_problem_optimal_randomized_competitive_ratio.md"
+    },
+    {
+      "id": "online-paging-lru-potential-and-deterministic-lower-bound",
+      "title": "第五百零二章　在线分页缓存与最近最少使用：有限容量为何必然带来整数竞争因子？",
+      "file": "502_online_paging_lru_potential_and_deterministic_lower_bound.md"
+    },
+    {
+      "id": "randomized-paging-marking-phases-and-harmonic-bound",
+      "title": "第五百零三章　随机标记分页法：通过保护阶段中的已用页面，将竞争因子降至调和量级",
+      "file": "503_randomized_paging_marking_phases_and_harmonic_bound.md"
+    },
+    {
+      "id": "paging-randomized-lower-bound-coupon-collector",
+      "title": "第五百零四章　随机分页的收集券下界：即使算法随机化，也无法消除调和因子",
+      "file": "504_paging_randomized_lower_bound_coupon_collector.md"
+    },
+    {
+      "id": "resource-augmentation-paging-lru-unequal-capacities",
+      "title": "第五百零五章　资源扩充下的分页缓存：多一点容量能减少多少竞争损失？",
+      "file": "505_resource_augmentation_paging_lru_unequal_capacities.md"
+    },
+    {
+      "id": "landlord-weighted-variable-size-caching",
+      "title": "第五百零六章　带权可变尺寸缓存与 Landlord 算法：让每份空间以同样的信用速率消耗",
+      "file": "506_landlord_weighted_variable_size_caching.md"
+    },
+    {
+      "id": "online-prediction-weighted-majority-mistake-bounds",
+      "title": "第五百零七章　在线二元预测与加权多数：专家犯错时，何必要把他们永久淘汰？",
+      "file": "507_online_prediction_weighted_majority_mistake_bounds.md"
+    },
+    {
+      "id": "hedge-exponential-weights-and-full-information-regret",
+      "title": "第五百零八章　指数权重与完全信息后悔界：为什么小心调整权重就能追上事后最佳专家？",
+      "file": "508_hedge_exponential_weights_and_full_information_regret.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

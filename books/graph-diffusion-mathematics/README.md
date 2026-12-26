@@ -49,6 +49,9 @@
 37. [第三十七章　把图上的多个状态合成一个状态时，什么时候仍得到精确的 Markov 链](37_reversible_markov_lumping_conditional_projection_and_spectrum.md)
 38. [第三十八章　分块 Markov 性只有近似成立时，怎样认证块动力学误差与完整谱隙](38_approximate_lumping_residual_and_coarse_fine_gap_bounds.md)
 
+39. [第三十九章　将谱隙限制在局部支持集上：谱轮廓与热核的短时平方平滑](39_support_spectral_profile_and_heat_smoothing.md)
+40. [第四十章　只用 Fourier 频率切分证明 Nash 不等式：整数格与有限环面热核](40_lattice_fourier_nash_and_finite_torus_plateau.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +83,5 @@
 第三十五章从有限不可约转移矩阵的常数投影精确推导基本矩阵、全部击中时间、Kemeny 随机目标恒等式和可用于周期链的 Abel 极限，并连接电阻与谱；第三十六章求懒惰链和随机坐标乘积链的精确谱尺度、唯一最佳混合比例，使用 Walsh 谱及二项式尾部和矩估计给出超立方体高维随机目标时间的首个渐近修正。
 
 第三十七章用平稳加权条件投影构造可逆粗链，严格刻画精确合并与子空间不变性，给粗细能量及谱交错；第三十八章量化近似分块残量，证明有限时刻提升动力学误差、块均值二阶残量界以及粗细谱隙和耦合的整体谱隙证书。
+
+第三十九章从支持受限的 Dirichlet 谱轮廓与截断平方质量证明热核下降时间及与全局谱隙的连接，计算完整图和离散圆环轮廓；第四十章用 Fourier 频率切分严格证明整数格 Nash 不等式和有限周期格局部版，得到热核平方平滑、有限体积平台和支持集谱能量界。

@@ -43,6 +43,9 @@
 32. [第三十二章　很小的 Gaussian 链回转半径怎样出现：指数倾斜与小偏差率](32_gaussian_chain_small_deviation_exponential_tilting.md)
 33. [第三十三章　很大的 Gaussian 链回转半径主要来自第一模式](33_gaussian_chain_large_tail_first_mode.md)
 
+34. [第三十四章　固定 Gaussian 开链两个端点的距离，整个回转半径会怎样分布](34_gaussian_chain_fixed_endpoint_conditional_gyration.md)
+35. [第三十五章　指数加权压缩 Gaussian 开链时，端点统计和协方差怎样一起改变](35_gaussian_chain_tilted_neumann_kernel_and_joint_transform.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -68,3 +71,5 @@
 第三十章以中心化 Brownian 开链的 Neumann 协方差谱求平方回转半径的表示、矩和 Laplace 变换；第三十一章对 Gaussian 闭环的中心化 bridge 推出周期双重谱及完整分布，以严格谱耦合比较开链与环链，并区分路径条件化与普通弱收敛。
 
 第三十二章从理想 Gaussian 开链与环链平方回转半径的 Laplace 变换建立相同的精确对数小偏差率，并说明固定模式截断为何失效；第三十三章用 Gamma 尾的卷积定理给出两种大值尾各自的指数率、幂次和完整首常数，区分最大特征值与高模式校正。
+
+第三十四章借助固定端点的 Brownian bridge 与中心化直线的周期 Fourier 模式，证明非中心 Gaussian 平方半径条件变换、条件前两矩及端距协方差；第三十五章在同一开链模型上证明平方半径倾斜后的 Gaussian 模式与 Neumann Green 核，给出联合端点 Fourier–Laplace 变换并独立检验条件配分公式。

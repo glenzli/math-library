@@ -1537,3 +1537,98 @@ $$
 若只在原节点上误用权重，可由此得相对权重误差界；若同时移动节点，插值公式的分母中的自变量差及 Lagrange 基也发生变化，必须另行控制，不能用这个比例界单独认证整个插值误差。
 
 </div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$M=2,n=4$，导数 $8\cos(4\theta+\phi)$。所以
+
+$$
+ |T'|^2+n^2|T|^2=64\cos^2(4\theta+\phi)+64\sin^2(4\theta+\phi)=64=n^2M^2.
+$$
+
+导数范数为八，即 $nM$，达到锐常数，与相位无关。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$T_4'(x)=32x^3-16x$，在 $x=1$ 等于十六，又 $T_4$ 的区间范数为一，所以 Markov 界 $4^2=16$ 取得。在 $x=0$，$T_4(0)=1,T_4'(0)=0$，式 (33.2) 左侧为 $16$，等于右侧，因此该点也取等。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+Bernstein 界给 $|p'(1/2)|\le12/\sqrt{1-1/4}=8\sqrt3$，约 $13.86$；Markov 全局界为 $144$。在区间内部，带权 Bernstein 界明显更精细，而后者的主要意义是保证包含端点在内的统一上界。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+三个基分别为 $L_0=x(x+1)/2$、$L_1=1-x^2$、$L_2=x(x-1)/2$。导数为 $(2x+1)/2,-2x,(2x-1)/2$；当 $x\ge\sqrt2/2$，其符号依次正、负、正。因此
+
+$$
+ \sum_{j=0}^2|L_j'(x)|=(2x+1)/2+2x+(2x-1)/2=4x=T_2'(x).
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+区间长度四，(33.7) 给 $\|p'\|_\infty\le (2\cdot25/4)3=75/2$。由于 $p'$ 次数至多四，再用同式得 $\|p''\|_\infty\le(2\cdot16/4)(75/2)=300$。这是反复使用一阶界给出的合法二阶上界。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+均匀实网格有 $\delta_x=1/N$，要使 $1/(1-n^2/N)\le2$，需 $N\ge2n^2=20000$，即可用二万个小区间。Chebyshev 角度网格取 $N=2n=200$，因子 $\sec(\pi/4)=\sqrt2$。两者的差别源于实坐标最坏导数与角度坐标导数的次数增长不同。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$m_{\rm lo}\ge1.2-0.01=1.19$，$m_{\rm hi}\le1.2+0.01=1.21$。由 (34.5) 和第34.5节有理因子，
+
+$$
+ 1.19\le\|p\|_\infty\le\frac{64}{59}\frac{121}{100}
+ =\frac{1936}{1475}.
+$$
+
+最后约为 $1.313$，实际使用小数上界时应向上取整，而不是将近似显示值当成严格上界。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+此时 (34.4) 的节点最大绝对值为零且分母正，故 $\|p\|_\infty=0$，多项式恒零。代数上，次数至多 $n$ 的非零多项式不能有超过 $n$ 个不同根，节点数 $N+1>n$，同样得结论。若 $N=n-1$（假设 $n\ge2$ 使该网格有至少两个点），节点恰 $n$ 个，非零多项式 $\prod_{j=0}^{N}(x-x_j)$ 次数为 $n$ 且所有节点值零，所以结论不再成立。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$\delta_\theta=\pi/64$，由 (34.6) 全区间下界为
+
+$$
+ 2-4\cdot3\cdot\frac{\pi}{64}=2-\frac{3\pi}{16}>0.
+$$
+
+因此认证了严格正性。需要有理保守界时，例如 $\pi<4$ 给下界严格大于 $5/4$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$\delta_\theta=\pi/80$，(34.7) 给
+
+$$
+ \|f-p\|_\infty\le0.001+(1+5\cdot2)\frac{\pi}{80}
+ =0.001+\frac{11\pi}{80}.
+$$
+
+若取消目标函数的变化约束，仅保留节点残差，结论不能推出。可在任意相邻节点之间取一个连续窄峰、节点上为零的附加函数，加到 $p$ 上而不改变任何节点残差，但使全区间误差任意大。
+
+</div>

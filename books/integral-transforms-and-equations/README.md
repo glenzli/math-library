@@ -57,6 +57,9 @@
 40. [第四十章　在 Bernstein 函数中再要求混合密度完全单调，怎样得到 Stieltjes 型积分](40_complete_bernstein_functions_and_stieltjes_representations.md)
 41. [第四十一章　非零 Stieltjes 函数与完全 Bernstein 函数为什么互为倒数](41_stieltjes_reciprocals_rational_interlacing_and_measure_closure.md)
 
+42. [第四十二章　Poisson 核的共轭核怎样在实直线上分离正负频率](42_real_line_hilbert_poisson_and_frequency_projections.md)
+43. [第四十三章　上半平面解析函数的平方可积边界：Cauchy 跳跃关系与 Hardy 空间的完整频率刻画](43_half_plane_cauchy_jump_and_hardy_l2_characterization.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -96,3 +99,5 @@
 第三十八章由交替差分与 Hausdorff 抽样构造完全单调函数的 Bernstein–Widder 唯一非负 Laplace 表示，借指数倾斜推广到无限质量；第三十九章积分导数表示建立 Bernstein 函数三元组刻画，用正卷积级数与紧化证明指数完全单调、表示测度卷积恒等及反向判据。
 
 第四十章由完全单调混合密度和非负积分交换完整证明完全 Bernstein 函数、Stieltjes 函数的等价结构、紧区间有限表示及导数矩唯一性；第四十一章证明有限 Stieltjes 与完全 Bernstein 有理函数的实零点交错及留数符号，再用紧区间非负测度的点态闭性与有限原子逼近建立一般非零倒数定理。
+
+第四十二章从指数频率积分推导实直线 Poisson 与共轭核，建立 Hilbert 的 L² 乘子、Schwartz 主值及正负频率投影；第四十三章由 Cauchy 积分得到范数边界跳跃，并以 Cauchy–Riemann–Fourier 方程证明半平面 Hardy L² 的完整正频率等距表征。

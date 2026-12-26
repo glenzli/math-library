@@ -1836,3 +1836,118 @@ $$
 同理，引理33.1给 $Y$ 在 $[0,4\rho)$ 有限。其最大系数是 $\gamma/4$，所以 $Y\ge\gamma W_2/4$；该项具有形状 $k$、率 $4\rho$ 的 Gamma 密度，在 $h=4\rho$ 时积分已发散。因此 $Y$ 的区间恰为 $[0,4\rho)$。
 
 </div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+条件质心为 $\int_0^1 r_u(Lt)dt=u/2+\sqrt Q\int_0^1W(t)dt$，均值为 $u/2$，因为 bridge 中心。条件中心化路径为 $(t-1/2)u+\sqrt Q\,PW(t)$，均值路径恰为中心化直线 $(t-1/2)u$，其平方范数为 $|u|^2/12$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+代入 (34.9) 得条件均值 $(3\cdot2+6)/12=1$，方差
+
+$$
+ \frac{3\cdot4}{360}+\frac{2\cdot6}{180}
+ =\frac1{30}+\frac1{15}=\frac1{10}.
+$$
+
+环链对应 $u=0$，均值 $1/2$、方差 $1/30$。给定的非零端点使均值成为环链的两倍、方差成为环链的三倍。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+因 $v=z/2$ 且 $z^2=2\lambda Q$，有 $v^2=\lambda Q/2$、$v^4=\lambda^2Q^2/4$。所以
+
+$$
+ \begin{aligned}
+ \log\mathbb E e^{-\lambda G_u}
+ &=-d\left(\frac{\lambda Q}{12}-\frac{\lambda^2 Q^2}{720}\right)
+   -\frac{|u|^2}{2Q}
+        \left(\frac{\lambda Q}{6}-\frac{\lambda^2Q^2}{180}\right)
+          +O(\lambda^3)\\
+ &=-\frac{dQ+|u|^2}{12}\lambda
+   +\left(\frac{dQ^2}{720}+\frac{Q|u|^2}{360}\right)\lambda^2
+          +O(\lambda^3).
+ \end{aligned}
+$$
+
+一次系数为负均值，二次系数为方差的一半，恰为 (34.9)。前两矩有限，所以对零点的右导数可以由支配收敛解释。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+由于 (34.5) 每个模态贡献非负，在同一个实现上截掉高模态只能减小平方和。尾期望为
+
+$$
+ 2dQ\sum_{n>N}\ell_n+|u|^2\sum_{n>N}b_n^2
+ =\frac{dQ+|u|^2}{2\pi^2}\sum_{n>N}\frac1{n^2}
+ \le\frac{dQ+|u|^2}{2\pi^2 N}.
+$$
+
+因此既得到确定的误差方向，也得到尾期望衰减率。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+由 $\operatorname{Var}(|E|^2)=2dQ^2$、$\operatorname{Var}(R_g^2)=dQ^2/45$ 和 (34.11)，
+
+$$
+ \operatorname{Corr}(|E|^2,R_g^2)
+ =\frac{dQ^2/6}{\sqrt{(2dQ^2)(dQ^2/45)}}
+ =\sqrt{\frac58}.
+$$
+
+在任意正 $Q$、正整数 $d$ 下该值相同，且严格小于一，符合条件方差严格正的结论。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由 (35.2) 新旧方差比例为 $n^2\pi^2/(n^2\pi^2+z^2)$，取 $z=\pi$ 即 $n^2/(n^2+1)$，三个所求比例依次为 $1/2,4/5,25/26$。高频相对压缩较小。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+由定理35.2的证明，函数 $v(t)=\int_0^1 H_z(t,s)ds$ 满足 $-v''+z^2v=1$ 且两端导数零。常数函数 $1/z^2$ 满足同一方程和边界条件，由能量唯一性两者必相同。于是 (35.5) 的积分正为零，符合中心化路径对常数函数正交。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$e_n(1)-e_n(0)=\sqrt2((-1)^n-1)$，平方为八（奇数）或零（偶数）。因此由独立模式或 (35.3)，端距方差为题中级数。第三十章的级数给
+
+$$
+ \begin{aligned}
+ \sum_{n\text{ 奇}}\frac1{n^2\pi^2+z^2}
+ &=\frac{\coth z-1/z}{2z}
+   -\frac{\coth(z/2)-2/z}{4z}\\
+ &=\frac{2\coth z-\coth(z/2)}{4z}
+   =\frac{\tanh(z/2)}{4z}.
+ \end{aligned}
+$$
+
+最后用双曲双角恒等式 $2\coth(2v)=\coth v+\tanh v$。乘 $8Q$ 得 $2Q\tanh(z/2)/z$，即 (35.6)。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+这里 $z=\sqrt{2\lambda Q}=2$，$v=1$。由 (35.7) $Z_\lambda=2/\sinh 2$，由 (35.6) 单坐标新方差为 $\tanh1$。两个坐标独立且为中心 Gaussian，所以平方端距均值 $2\tanh1$，方差 $4(\tanh1)^2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+若路径整体乘确定性常数 $c$，每个正交模式系数也乘 $c$，所有方差比例都必须为 $c^2$。然而由 (35.2)，前两个模式的比例分别为 $\pi^2/(\pi^2+z^2)$ 和 $4\pi^2/(4\pi^2+z^2)$；因 $z^2>0$，后者严格大于前者，无法同时等于同一常数。因此指数加权的路径分布不能用单一整体缩放得到。
+
+</div>

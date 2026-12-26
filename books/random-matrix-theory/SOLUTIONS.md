@@ -3526,3 +3526,833 @@ $$
 若 $\alpha_n=n^{-1/6}$，第一项的量级为 $n^{1/6-\gamma}$，要趋于零必须 $\gamma>1/6$。第二项量级为 $n^{-1/2+3\gamma}$，要趋于零必须 $\gamma<1/6$。同一个幂次不可能同时满足二者；在相等时两界也不能推出趋零。因此这个误差估计不能用该选择证明结论，而不是说 $\alpha_n=n^{-1/6}$ 的矩阵实际不满足圆律。
 
 </div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+令 $a=\sqrt{(1+\tau)/2}$、$b=\sqrt{(1-\tau)/2}$。独立 GUE 的均值零且 $\mathbb E(H_\ell)_{ij}(H_\ell)_{ji}=1$，故
+$$
+\mathbb E(A_{ij}A_{ji})=a^2-b^2=\tau,\qquad
+\mathbb E|A_{ij}|^2=a^2+b^2=1.
+$$
+交叉项均因两个 Hermitian 因子独立且中心化而消失。$\tau=0$ 时 (84.2) 简化为 $\exp(-\operatorname{tr}AA^*)$，归一化后正是独立标准复高斯全矩阵密度。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+生成函数中 $t^4$ 的系数为 $z^4/4!-\tau z^2/4+\tau^2/8$，故 $P_4=z^4-6\tau z^2+3\tau^2$。首一递推给 $P_4=zP_3-3\tau P_2=z(z^3-3\tau z)-3\tau(z^2-\tau)$，得到同式。由 (84.6)，平方范数为 $4!=24$，与 $\tau$ 无关。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+$n=1$ 时 Vandermonde 为空积，(84.7) 即为 $\gamma_\tau$。实虚坐标分别是均值零、方差 $(1+\tau)/2$、$(1-\tau)/2$ 的独立正态，因此 $\mathbb E z^2=\mathbb E x^2-\mathbb E y^2+2i\mathbb E xy=\tau$。$\tau>0$ 时实轴方向的方差较大，$\tau<0$ 时虚轴方向较大；两方向方差总和为一。
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+两个独立 $\gamma_\tau$ 标量 $Z_1,Z_2$ 均值零、模平方期望一。故 $|Z_1-Z_2|^2$ 展开后的两个交叉项因独立中心化而期望零，剩余对角项的期望和为二。归一化分母 $2!\cdot0!\cdot1!=2$，与 (84.7) 一致。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+$P_0=1,P_1=z$，所以 $K_{2,\tau}(z,u)=1+z\bar u$。对角强度积分为 $\int(1+|z|^2)d\gamma_\tau(z)=1+1=2$。但它是相对于 $\gamma_\tau$ 的核对角强度，平面面积强度还须乘 (84.3) 的各向异性高斯密度，其中明确含有参数 $\tau$，故整个谱分布仍依赖参数。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+式 (85.1) 在 $p=q=1$ 时是 $\frac1n\sum_{k<n}\|M_np_k\|^2$。正交性及 (85.2) 给单项 $(k+1+\tau^2 k)/n$，所以
+$$
+\mathbb E\int |w|^2d\nu_n(w)
+=\frac{1+\tau^2}{2}+\frac{1-\tau^2}{2n}.
+$$
+极限为 $(1+\tau^2)/2$。均匀单位圆盘点模平方期望为 $1/2$，二次角矩为零，故 $\mathbb E|W+\tau\bar W|^2=(1+\tau^2)/2$，与之相同。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+连续两步回到指标 $k$，只可能先上升再下降（系数为 $\tau(k+1)/n$）或先下降再上升（系数为 $\tau k/n$；$k=0$ 时为零）。故 $\langle p_k,M_n^2p_k\rangle=\tau(2k+1)/n$。求和再除以 $n$ 得 $\tau\sum_{k=0}^{n-1}(2k+1)/n^2=\tau$，这是每个有限尺寸的精确结果。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+均匀圆盘中两个坐标各有方差 $1/4$（模平方均值 $1/2$ 且旋转对称），所以两个方向的二阶矩分别为 $(1+\tau)^2/4$、$(1-\tau)^2/4$。展开 $(W+\tau\bar W)^4$，除 $6\tau^2 W^2\bar W^2$ 外，每项在角度上含有非零频率，角积分为零。因为 $\mathbb E|W|^4=1/3$，故 $\mathbb E Z^4=2\tau^2$。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+半轴分别为 $1+\tau=3/2$ 与 $1-\tau=1/2$；椭圆面积为 $3\pi/4$，面积密度为 $4/(3\pi)$ 于内部。两条半轴各缩为一半后面积缩为原来四分之一，极限密度均匀，故内椭圆质量为 $1/4$。这不同于轴长度的简单平均，但与二维面积缩放完全一致。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+先由较高一阶偶矩的有界性统一控制某一固定偶矩在大圆盘外的尾积分，故弱极限的每个径向偶矩仍等于候选测度的对应矩。于是对任意 $\varepsilon>0$，
+$$
+\mu(|z|>R+\varepsilon)\le(R/(R+\varepsilon))^{2m},
+$$
+令 $m\to\infty$ 知该质量为零，取可数 $\varepsilon\downarrow0$ 得所述支撑；当 $R=0$ 同理。不考虑角度时，$\delta_1$ 与单位圆周均匀概率就拥有相同的所有径向偶矩，而二者角度分布显然不同。因此要确定平面谱，还需混合复矩或其他包含角度的信息。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+以 $\gamma=(1\,2\,3\,4)$，配对 $(1\,2)(3\,4)$ 使 $\gamma\pi$ 为 $(1\,3)(2)(4)$，有三循环；$(1\,4)(2\,3)$ 使其为 $(1)(2\,4)(3)$，同样三循环；交叉配对 $(1\,3)(2\,4)$ 给单个循环 $(1\,4\,3\,2)$，只有一循环。因此 $r=2$ 时 (86.2) 的三项分别为 $1,1,n^{-2}$，精确四阶迹期望为 $2+n^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+$XYXY$ 中两种颜色各出现两次，唯一同色配对为 $(1\,3)(2\,4)$，故按练习 86.1 的循环计数贡献 $n^{-2}$。而 $X^2Y^2$ 的唯一同色配对为 $(1\,2)(3\,4)$，贡献一。这两个精确值在大维数下趋于零和一，尽管词中两颜色的出现次数完全相同。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+同色 Wick 条件要求每种颜色的位置都能在本颜色内部两两配对。若某颜色出现奇数次，此要求无法满足，(86.2) 的求和集合为空，期待迹恰为零；若词的总长为奇数，也由高斯奇数矩为零。例如长度六的 $XXXYYY$ 中两种颜色各出现三次，所以期待归一化迹对任意 $n$ 都为零。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+位置一的伙伴必须为偶数位置，划分的两段都必须具有偶数个位置。令 $C_r$ 是 $2r$ 个同色位置的不交叉配对数，则选伙伴为 $2j$ 时得到 $C_{j-1}C_{r-j}$，相加给 $C_r=\sum_{j=1}^r C_{j-1}C_{r-j}$。由 $C_0=C_1=1$、$C_2=2$，得 $C_3=C_0C_2+C_1C_1+C_2C_0=5$。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+归一化迹为 $\frac1n\sum_iH_{ii}$。对角变量独立中心实正态，方差 $1/n$，故迹的均值零、方差 $n^{-2}\cdot n\cdot n^{-1}=n^{-2}$。对任何固定 $\varepsilon>0$，Chebyshev 偏离概率至多 $1/(n^2\varepsilon^2)$，关于 $n$ 可求和。第一 Borel–Cantelli 引理不要求这些事件独立，取可数误差阈值即可得到几乎必然收敛到零。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+因为 $\varphi(x^2)=\varphi(y^2)=1$，两个括号均中心化且颜色不同，自由性给其乘积的迹状态为零。展开得到 $\varphi(x^2y^2)-\varphi(x^2)-\varphi(y^2)+1=0$，故 $\varphi(x^2y^2)=1$。这与词 $xxyy$ 唯一不交叉同色配对 $(1,2),(3,4)$ 的计数恰为一吻合。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+三个因子 $x,y^2-1,x$ 的迹状态均为零，相邻颜色不同，因此自由性给结果零。直接展开为 $\varphi(xyyx)-\varphi(x^2)$：前者唯一同色配对是外弦 $(1,4)$ 与内弦 $(2,3)$，彼此不交叉，所以为一；后者是同色一对也为一，二者相减得零。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+词中两个 $y$ 位置是该颜色的全部出现位置，所以在每个匹配颜色的配对中必须彼此相配，第二块必内部封闭。三个平方减一均为中心化项，相邻颜色交替，自由性给乘积的迹状态为零。也可以直接在定理 87.4 的容斥证明中观察：每个完整不交叉配对具有第二块这一可删的内部配对，删除或保留它的两项贡献符号相反而相消。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+二阶矩展开后交叉项同色配对不存在，故为 $a^2+b^2$。四阶同色词有两个不交叉配对，贡献 $2a^4+2b^4$；两次 $x$、两次 $y$ 的六种词中，$xyxy,yxyx$ 交叉贡献零，其余四种各有一个非交叉配对，贡献 $4a^2b^2$。含奇数颜色次数的项为零。总四阶矩为 $2(a^2+b^2)^2$，恰是方差 $a^2+b^2$ 的半圆律二阶与四阶矩。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+普通实变量可交换，$xyxy=x^2y^2$，独立性给 $\mathbb E x^2y^2=(\mathbb E x^2)(\mathbb E y^2)=1$。自由生成元虽为中心化、方差一，但四个交替颜色满足自由性的零矩条件，因此 $\varphi(xyxy)=0$；而 $\varphi(x^2y^2)=1$。这两个不同词的极限不同，正体现自由性保留了普通独立变量不具有的乘法次序结构。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+不交叉配对 $(1,2),(3,4)$ 对应闭路 $a,b,a,c,a$（在根顶点访问两个不同叶）。配对 $(1,4),(2,3)$ 对应闭路 $a,b,c,b,a$（沿两条边进入再逐次退回）。两种闭路均有三个相异顶点、两条不同无向边且每条往返一次；这就是长度四的两个主阶相等模式。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+唯一匹配颜色的配对为 $(1,3),(2,4)$，它在圆周上交叉，因而由引理 88.1，不可能源于一条每边往返恰一次的主阶树闭路。定理 88.2 给期待绝对值至多 $O(n^{-1})$，极限为零。这是一般矩假设下的统一阶估计；对特定模型可以进一步计算更小的有限阶误差。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+可能非零的项中每条带色边至少出现两次，若总长度 $2r+1$ 为奇数，至多有 $r$ 条带色边，故顶点数至多 $r+1$。归一化因子 $n^{-1-(2r+1)/2}$ 乘至多 $n^{r+1}$ 个赋值，为 $n^{-1/2}$。长度三时顶点数至多二，归一化因子 $n^{-5/2}$，故至多 $n^{-1/2}$。一般条目的奇数矩虽未必零，归一化仍使此类贡献消失。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+展开为 $\mathbb E\operatorname{tr}_n W^2=n^{-2}\sum_{i,j}\mathbb E\xi_{ij}^2$。非对角输入二阶矩一，共 $n(n-1)$ 个位置（有序计数），故
+$$
+\mathbb E\operatorname{tr}_n W^2=1-1/n+\frac1{n^2}\sum_{i=1}^n\mathbb E\xi_{ii}^2.
+$$
+对角二阶矩有统一上界，最后一项为 $O(1/n)$，极限一。若对角方差并不全为一，有限 $n$ 的归一化值一般不会恰等于一。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+删除树中共享边后图断成两个分量，任何闭路每次跨到另一侧都最终需跨回，故对已使用该边的闭路，使用次数为至少二的偶数。两条闭路都使用它，总次数至少四。于是方差中可能共享边的主阶树（每边总出现两次）不能成立，定理 88.3 得 $O(n^{-2})$。Chebyshev 给偏离概率可求和，Borel–Cantelli 给单词几乎必然收敛；有限颜色的所有有限词可数，再取这些事件的交集，即得同时性。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+背景 $\delta_a$ 时 $m=1/(a-z-m)$，整理为 $m^2+(z-a)m+1=0$。两根形式为 $\frac{-(z-a)\pm\sqrt{(z-a)^2-4}}{2}$，平方根选择在上半平面解析且无穷远渐近为 $z-a$ 的分支，取加号即得 $m\sim-1/(z-a)\sim-1/z$ 并具有正虚部；由定理 89.4 唯一性排除另一根。该根就是第二章标准半圆变换的平移版本，极限密度为 $\frac1{2\pi}\sqrt{4-(t-a)^2}\mathbf1_{\{|t-a|<2\}}$。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+两点对称背景给
+$$
+m=\tfrac12\left(\frac1{-a-z-m}+\frac1{a-z-m}\right)
+=\frac{z+m}{a^2-(z+m)^2}.
+$$
+令 $z=i\eta$，由于背景关于零对称，如果 $m$ 是解，则 $-\bar m$ 同样满足方程且虚部正；上半平面唯一性给 $m=-\bar m$，故 $m=iv_\eta$、$v_\eta>0$。代入得 $v_\eta=(\eta+v_\eta)/[a^2+(\eta+v_\eta)^2]$，这是一维正根方程。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+由概率测度 $\nu$ 与 Cauchy–Schwarz，
+$$
+|m|^2=\left|\int(d-z-m)^{-1}d\nu\right|^2
+\le \int |d-z-m|^{-2}d\nu.
+$$
+而取虚部的方程说明末项等于 $\operatorname{Im}m/(\eta+\operatorname{Im}m)$，严格小于一。取平方根即得该界。这种小于一的界来自特定自洽方程的反馈结构，当 $\eta$ 很小时比通用 $1/\eta$ 界强；并非对任意 Hermitian 预解式均成立。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+展开归一化迹得到 $n^{-1}\operatorname{Tr}D_n^2+2n^{-1}\operatorname{Tr}(D_nH_n)+n^{-1}\operatorname{Tr}H_n^2$。中项期待零（高斯中心化），末项期待恰为一，因为每个归一化矩阵条目模平方期望为 $1/n$。所以有限尺寸的期待二阶矩为 $n^{-1}\sum_i d_i^2+1$，若背景二阶矩趋于 $b$，其极限为 $b+1$。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+(89.1) 的平方根为 $\sqrt2\pi/(\sqrt n\,\eta)$。乘上 $|R_{ii}|\le1/\eta$，由 Cauchy–Schwarz 得对角方程协方差绝对值不超过 $\sqrt2\pi/(\sqrt n\,\eta^2)$。再除以模至少 $\eta$ 的分母 $d_i-z-\bar m_n$，对 $i$ 平均，不增常数，得 $\sqrt2\pi/(\sqrt n\,\eta^3)$。例如若 $\eta=n^{-1/4}$，该上界按 $n^{1/4}$ 增长，不能证明小尺度误差趋零；固定 $\eta>0$ 则明确趋于零。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+此时 $I(u,v)=1/(u^2+v^2)$。故 $|u|<1$ 时 $v=\sqrt{1-u^2}$，否则为零。正高度时 $m_\nu(u+iv)=-1/(u+iv)=-u+iv$，因此 $\chi(u)=2u$。真实谱正密度区间为 $|x|<2$，区间内 $\rho(x)=\pi^{-1}\sqrt{1-x^2/4}=(2\pi)^{-1}\sqrt{4-x^2}$，其他位置为零，确与标准半圆律一致。
+
+</div>
+
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+$I(u,v)=1/[(a-u)^2+v^2]$，故正高度区间为 $|u-a|<1$，在其中 $v=\sqrt{1-(u-a)^2}$，$m_\nu=a-u+iv$，从而 $\chi(u)=2u-a$。两辅助端点 $a\pm1$ 映射为实际端点 $a\pm2$；最大高度一在 $u=a$ 取得，真实坐标为 $a$，密度最高值 $1/\pi$。所以全部谱密度正是标准半圆律向右平移 $a$（若 $a<0$ 则向左）。
+
+</div>
+
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+若 $v>0$，$1=I(u,v)\le\sum_j p_j/v^2=1/v^2$，故 $v\le1$。若至少两个原子位置互异，则任意 $u$ 至少与一个位置不同，该原子权重严格正，故上式严格小于 $1/v^2$，即 $v<1$。零高度时同样有 $v\le1$。由 (90.6) 得 $\rho(x)\le1/\pi$，在多原子背景的正密度区域甚至逐点严格小于此值。
+
+</div>
+
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+将每个背景原子 $b_j$ 与其对称原子 $-b_j$ 对应，权重不变。由定义 $I(-u,v)=I(u,v)$，正高度唯一性及零规则给 $v(-u)=v(u)$。相同的换元给 $\operatorname{Re}m_\nu(-u+iv)=-\operatorname{Re}m_\nu(u+iv)$，所以 $\chi$ 奇。由 $\chi^{-1}$ 也为奇函数，$\rho(x)=v(\chi^{-1}(x))/\pi$ 是偶函数。
+
+</div>
+
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+记 $B=\max_j|b_j|$。当 $|u|>B+1$，有 $|u-b_j|\ge |u|-|b_j|>1$ 对每个 $j$ 成立，故 $I(u,0)<\sum_j p_j=1$，所以 $v(u)=0$。这仅限制辅助坐标；实际谱坐标由 $\chi(u)=u-m_\nu(u)$ 在零高度处给出，一般并非恒等映射。例如单原子零背景的辅助端点是 $\pm1$，真实谱端点却为 $\pm2$。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+$a=1$ 时 $q_\pm=3/2\pm3/2$，即 $q_+=3,q_-=0$，所以 $u_+=\sqrt3$。实际右端点为 $x_+=\sqrt3+\sqrt3/(3-1)=3\sqrt3/2$，左端点为其相反数。定理 91.1 的正密度区间是这两个端点之间除零之外的集合，其闭包含零；而 $v(0)=0$ 给 $\rho(0)=0$，故确为支撑内部的零密度临界点。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+$a=1/2<1$ 时 $\rho_a(0)=\sqrt{1-1/4}/\pi=\sqrt3/(2\pi)>0$。谱支撑是单个闭区间，内点都具有正密度。$a=2>1$ 时中心密度为零，而且定理 91.1 给出两段不相接的谱带，因为 $q_->0$ 导致实际内端点 $x_->0$；中间是开间隙而不是单点零密度。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+由 (91.1) 得 $(a^2-q)^2=a^2+q$，整理为 $q^2-(2a^2+1)q+a^4-a^2=0$。判别式为 $(2a^2+1)^2-4(a^4-a^2)=8a^2+1$，即得到 (91.2)。对于 $a>1$，两根乘积 $a^2(a^2-1)>0$，和 $2a^2+1>0$，故均正；二次多项式在 $q=a^2$ 的值为 $-2a^2<0$，所以 $a^2$ 严格位于两根之间。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+单原子零背景在 $u_0=1$ 处 $I(u_0,0)=1$，并且 $B_0=1/(0-1)^3=-1$，真实右端点为 $x_0=\chi(1)=2$。引理 91.3 给 $\rho(x)\sim\pi^{-1}\sqrt{2-x}$（从左趋近）。标准半圆律 $\rho(x)=\sqrt{(2-x)(2+x)}/(2\pi)$ 在 $x\uparrow2$ 时也恰有这一首项。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+由密度的偶对称及 (91.5)，
+$$
+\mu_1([-\varepsilon,\varepsilon])=2\int_0^\varepsilon\rho_1(x)dx
+\sim\frac{\sqrt3}{\pi}\int_0^\varepsilon x^{1/3}dx
+=\frac{3\sqrt3}{4\pi}\varepsilon^{4/3}.
+$$
+渐近关系可由密度首项的上下乘法误差夹住积分严格转移。对于 $a<1$ 且中心密度严格正的情形，其密度连续，区间质量反而为 $2\rho_a(0)\varepsilon+o(\varepsilon)$；尖点处的 $4/3$ 次增长是不同的局部质量尺度。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+此时 $H$ 恒为零，(92.3) 各自变为 $m_a(z)=(d_a-z)^{-1}$，恰是 $\delta_{d_a}$ 的 Stieltjes 变换。整体极限谱为 $\sum_a c_a\delta_{d_a}$，与确定对角矩阵的组比例直接计数相同。定理只要求方差矩阵非负对称，允许全为零；上半平面解也显然唯一。
+
+</div>
+
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+方程分离为 $m_1=(d_1-z-s_{11}c_1m_1)^{-1}$、$m_2=(d_2-z-s_{22}c_2m_2)^{-1}$。每个都是方差参数 $s_{aa}c_a$ 的平移半圆变换方程，因此 $\mu_a$ 是中心 $d_a$、半径 $2\sqrt{s_{aa}c_a}$ 的半圆分布。整体极限为 $c_1\mu_1+c_2\mu_2$。这与矩阵本身分裂成两个不同维数且独立的 GUE 缩放块一致。
+
+</div>
+
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+所有分量的右端均为 $(d-z-s\sum_b c_bm_b)^{-1}$，故必须相同。记共同值为 $m$，因 $\sum_b c_b=1$，方程化为 $m=(d-z-sm)^{-1}$。这是中心 $d$、谱方差 $s$ 的半圆变换，极限密度为 $(2\pi s)^{-1}\sqrt{4s-(x-d)^2}\mathbf1_{\{|x-d|<2\sqrt s\}}$。总谱与每组局部谱相同。
+
+</div>
+
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+第一组二阶矩的期待极限为 $0^2+2/3+2/3=4/3$；第二组为 $1^2+1/3+8/3=4$。按组比例加权，整体二阶矩为 $(1/3)(4/3)+(2/3)4=28/9$。这里二阶矩收敛也可由高斯各组的四阶矩一致控制得到：对固定有限块的高斯矩阵展开归一化四阶迹可用 Wick 配对与有限方差上界使其期待一致有界，再用截断转移二阶矩。
+
+</div>
+
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+第 $a$ 行 $S$ 全为零时，(92.3) 给 $m_a=(d_a-z)^{-1}$，虚部为 $\eta/((d_a-\operatorname{Re}z)^2+\eta^2)>0$，且该分量确定。唯一性证明中的左端 $|m_a\tilde m_a|\sum_bS_{ab}h_b$ 此时为零，严格小于 $h_a>0$，所以没有问题。一般行的严格缩短来自 (92.4) 中的正 $\eta$，若直接设 $\eta=0$，只能得到非严格不等式，最大值论证未必能够矛盾；边界唯一性需要进一步的分析。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+$|\Delta|=|1/4-3/4|=1/2$，故零原子质量一半。$r_-=|\sqrt{1/4}-\sqrt{3/4}|=(\sqrt3-1)/2$，$r_+=(1+\sqrt3)/2$。两段连续谱为 $[-r_+,-r_-]$ 与 $[r_-,r_+]$，总质量为 $1-|\Delta|=1/2$。较大组是第二组，局部原子质量 $(b-a)/b=(1/2)/(3/4)=2/3$，加权后为 $(3/4)(2/3)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+$a=b=1/2$ 时，交换两个分量仍给同一 Dyson 方程，而上半平面解唯一，故 $m_1=m_2=m$。标量式为 $m=-1/(z+m/2)$，对应方差 $1/2$ 的中心半圆律，半径 $2\sqrt{1/2}=\sqrt2$。这与 (93.4) 中 $r_-=0,r_+=\sqrt2$ 所得密度 $\pi^{-1}\sqrt{2-x^2}$ 一致。
+
+</div>
+
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+$A_n(x,y)=(Xy,X^*x)$，所以零空间为 $\ker X^*\oplus\ker X$。若 $n_1<n_2$ 且 $X$ 几乎必然满行秩 $n_1$，则 $\ker X^*=\{0\}$，而 $\dim\ker X=n_2-n_1$，全部零向量都位于第二组。该组局部原点质量为 $(n_2-n_1)/n_2$，当 $n_1/n\to a<b$ 时趋于 $(b-a)/b$，符合 (93.5)。
+
+</div>
+
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+第九十二章局部二阶矩期待公式给第一组二阶矩极限 $s_{12}b=b$，第二组 $s_{21}a=a$，总谱按 $a,b$ 加权为 $2ab$。有限矩阵整体二阶迹是 $n^{-1}\operatorname{Tr}A_n^2=2\operatorname{Tr}XX^*/n$，其期待等于 $2n_1n_2/n^2$，也趋于 $2ab$。两组相应二阶矩分别衡量每组坐标从对面组收到的方差总量，组比例不等时一般不同；统一高斯四阶矩界及弱收敛使这些二阶矩期待极限也是确定极限测度的二阶矩。
+
+</div>
+
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+记 $\delta=a-1/2$，则 $b=1/2-\delta$，零原子质量恰为 $2|\delta|$。又
+$$
+r_-=\frac{|a-b|}{\sqrt a+\sqrt b}=\frac{2|\delta|}{\sqrt a+\sqrt b}\sim\sqrt2|\delta|,
+$$
+因为分母趋于 $\sqrt2$。二者都线性趋零，但此时外端点 $r_+\to\sqrt2$，总谱二阶矩趋于 $1/2$，所以得到的是半径 $\sqrt2$ 的半圆律，并非方差一、半径二的标准半圆。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+标量偶阶高斯矩为 $(2p-1)!!$，故 $\mathbb E\operatorname{Tr}X^{2p}=(2p-1)!!\operatorname{Tr}B^{2p}$，此时 $V=B^2$。第一上界用 $\operatorname{Tr}B^{2p}\le n\|B\|^{2p}$，当所有特征值的模均等于 $\|B\|$ 时取等（含 $B=0$）。第二上界为 $(2p-1)^p\operatorname{Tr}B^{2p}$，常数一般较松，但保留了具体谱分布。
+
+</div>
+
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+两矩阵平方均为 $I_2$，且 $B_1B_2+B_2B_1=0$，故 $V=2I_2$、$v=2$、$X^2=(g_1^2+g_2^2)I_2$。独立性和高斯四阶矩三给 $\mathbb E\operatorname{Tr}X^4=2(3+2+3)=16$。第一上界为 $3\cdot 2\cdot2^2=24$，第二上界为 $3^2\operatorname{Tr}(4I_2)=72$，两者均有效但不等于精确值。
+
+</div>
+
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+$X=\operatorname{diag}(g_1,\ldots,g_n)$，其范数为 $\max_i|g_i|$，且 $V=\sum_i e_ie_i^*=I_n$。随机符号和为 $Y=\operatorname{diag}(\epsilon_1,\ldots,\epsilon_n)$，任意样本中范数恒一。通用的 (94.5) 期望界 $\sqrt{\pi\log(2n)}$ 仍有效，但不紧；对角符号的特殊结构使它不需要通用的对数因子。
+
+</div>
+
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+把 Gaussian 尾上界的右端设为 $\delta$，得 $t_G=\sqrt{2v\log(2n/\delta)}$。同理 Rademacher 上界对应 $t_R=\sqrt{\pi v\log(2n/\delta)}$。因此两者分别以至少 $1-\delta$ 的概率范数不超过这些值；后一统一上界的常数平方根较前者多出 $\sqrt{\pi/2}$ 倍，来自高斯绝对值均值的比较，而非声称随机符号真实范数必较大。
+
+</div>
+
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+对任意 $u\in\ker V$，有 $\sum_i\|B_i u\|^2=u^*Vu=0$，故每个 $B_i u=0$。由于 $B_i$ Hermitian，对任意 $w\perp\ker V$ 及 $u\in\ker V$，$\langle u,B_iw\rangle=\langle B_iu,w\rangle=0$，故其正交补不变。将每个矩阵限制在这个 $r$ 维子空间上，随机和在其余子空间为零，范数不变，平方和的有效范数仍为 $v$。应用同一证明即可把有效维数从 $n$ 改成 $r$。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+直接乘积得到 $(xx^*)(xx^*)=x(x^*x)x^*=\|x\|^2B$。对任意 $u$，$u^*B^2u=\|x\|^2|x^*u|^2\le L |x^*u|^2=u^*(LB)u$，故半定序不等式成立。$x=0$ 时 $B=0$，两式都是零矩阵等式。
+
+</div>
+
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+由 (95.2)，$e\le q+\sqrt q$，其中 $q=4\pi n\log(2n)/m$。令 $q\le\varepsilon^2/4$，则 $\sqrt q\le\varepsilon/2$，且 $q\le\varepsilon/4$（因为 $\varepsilon\le1$），相加不超过 $\varepsilon$。所以
+$$
+m\ge \frac{16\pi n\log(2n)}{\varepsilon^2}
+$$
+（取上整）是一个显式充分条件。
+
+</div>
+
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+$q=4\pi n\log(2n)/m=O(1/\log n)$，所以 $q+\sqrt q=O((\log n)^{-1/2})$。对固定 $\delta>0$，Markov 给以至少 $1-\delta$ 的概率误差至多 $O(\delta^{-1}(\log n)^{-1/2})$。因为 $\log n\to\infty$，期待误差及这一固定失败概率阈值均趋零，因而谱依概率趋近一。
+
+</div>
+
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+固定 $j$ 时 $N_j\sim\operatorname{Bin}(m,1/n)$，故 $(n/m)N_j$ 的均值为一，方差为 $(n/m)^2m(1/n)(1-1/n)=(n-1)/m$。若 $m/n\to\infty$，该方差趋零，但全部 $n$ 个坐标的同时控制是规模随 $n$ 变化的问题，单个方差界不足以排除至少一个坐标未出现；定理 95.4 正说明在某些 $m/n\to\infty$ 但 $m<(1-\eta)n\log n$ 的序列中，零特征值仍几乎必然出现。
+
+</div>
+
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+有 $\log\mathbb EZ=\log n+m_n\log(1-1/n)$。代入 $m_n=n\log n-cn+O(1)$ 与 $\log(1-1/n)=-1/n+O(n^{-2})$，得 $\log\mathbb EZ=c+O(\log n/n)\to c$，故 $\mathbb EZ\to e^c$。定理证明中的 $\operatorname{Var}(Z)\le\mathbb EZ$ 仍成立，于是
+$$
+\limsup\Pr(\widehat\Sigma\text{ 可逆})=\limsup\Pr(Z=0)\le\limsup 1/\mathbb EZ=e^{-c}.
+$$
+这是一个上界，不是等式；临界窗口需进一步研究 $Z$ 的分布而不是仅用一、二阶矩。
+
+</div>
+
+## 第九十六章
+
+<div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
+
+$\mathbb E X^2=B^2$，而 $\mathbb E e^{\theta X}=(e^{\theta B}+e^{-\theta B})/2=\cosh(\theta B)$。由谱分解对任意 $|\lambda|\le L$ 的特征值应用引理 96.1 的标量界，得 $\cosh(\theta\lambda)\le1+g_L(\theta)\lambda^2$，即 $\cosh(\theta B)\preceq I+g_L(\theta)B^2\preceq e^{g_L(\theta)\|B\|^2}I$。最后的标量化在方向不同或 $L$ 较粗时可能损失明显。
+
+</div>
+
+<div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
+
+$k=2$ 时 $2!=2\cdot3^0$，每次将 $k$ 加一，左端新乘因子 $k+1\ge3$，因此 $k!\ge2\cdot3^{k-2}$。由指数级数，
+$$
+g_L(\theta)\le\frac{\theta^2}{2}\sum_{j\ge0}(\theta L/3)^j
+=\frac{\theta^2}{2(1-\theta L/3)}.
+$$
+这一步使用几何级数收敛，必须有 $\theta L/3<1$；若不满足，原指数级数仍收敛，但此比较不能得到所写的有限上界。
+
+</div>
+
+<div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
+
+每项 $\mathbb EX_i^2=B^2$，故 $v=mL^2$。由定理 96.3，
+$$
+\Pr(\|S\|\ge t)\le\min(1,2n e^{-t^2/(2(mL^2+Lt/3))}).
+$$
+实际上 $S=(\sum_i\epsilon_i)B$，范数精确等于 $L|\sum_i\epsilon_i|$，即 $L$ 乘一维随机符号和的绝对值。因此对这个可交换且共方向的特例可应用更好的标量浓缩，而通用矩阵界仍正确。
+
+</div>
+
+<div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
+
+每个 $\mathbb E X_i^2=e_ie_i^*$，算子范数一，故标量预算为 $v=n$；方差矩阵总和为 $I_n$，算子范数却为一。本文的迹指数累积在每一步用标量单位阵替代该项的方差方向，所以证明只提供 $v=n$ 的估计。这个例子表明两种预算一般不等价；要获得总矩阵方差作为参数的更强不等式需要额外工具或特殊结构。
+
+</div>
+
+<div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
+
+将不等式写成 $t^2-(2Lh/3)t-2vh\ge0$，最小非负根为
+$$
+t_*=\frac{Lh}{3}+\sqrt{(Lh/3)^2+2vh}.
+$$
+由 $\sqrt{u^2+w^2}\le u+w$（$u,w\ge0$）得到 $t_*\le2Lh/3+\sqrt{2vh}$，即推论 96.4 给的阈值。选择较大的简式便于分辨方差项和单项幅度项。
+
+</div>
+
+## 第九十七章
+
+<div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
+
+期待矩阵为 $pLI$，且指数的期待为 $[(1-p)+pe^{\theta L}]I=[1+p(e^{\theta L}-1)]I$。弦线在端点 $0,L$ 本来取等，故第一步恰好等式。后续将其用 $\exp(p(e^{\theta L}-1))I$ 上界，是标量 $1+u\le e^u$；除 $u=0$ 等退化情况外不等式严格。
+
+</div>
+
+<div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
+
+取 $L=n$、相对误差 $\varepsilon=0.1$、失败概率 $\zeta=0.01$。式 (97.6) 的充分条件为
+$$
+m\ge \frac{3n}{(0.1)^2}\log(2n/0.01)
+=300n\log(200n).
+$$
+取上整即可。由于 $\Sigma=I_n$，半定序 $(1-\varepsilon)I\preceq\widehat\Sigma\preceq(1+\varepsilon)I$ 恰等价于全部特征值落在指定区间内。
+
+</div>
+
+<div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
+
+$\|\Sigma^{-1/2}x_i\|^2=x_i^*\Sigma^{-1}x_i\le\|\Sigma^{-1}\|\,\|x_i\|^2\le B/\lambda_*$，故可取 $L=B/\lambda_*$。相对误差 $\varepsilon$、失败概率 $\zeta$ 的充分样本量为 $3B\log(2n/\zeta)/(\lambda_*\varepsilon^2)$。如果真实样本向量在最小方差方向上的分量受更强的约束，白化范数可有较小上界；(97.6) 直接随 $L$ 线性缩放，故应优先使用更精确的白化界。
+
+</div>
+
+<div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
+
+将 $\delta=1/4$ 代入 (97.7)，得到
+$$
+\tfrac45 u^*\Sigma^{-1}u\le u^*\widehat\Sigma^{-1}u\le\tfrac43 u^*\Sigma^{-1}u.
+$$
+由 (97.8)，归一化对数行列式差介于 $\log(3/4)$ 与 $\log(5/4)$。这些是同时对全部向量及整体行列式的确定不等式，成立于同一个已控制概率的相对谱事件中。
+
+</div>
+
+<div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
+
+坐标抽样模型 $\Sigma=I$、$\|x\|^2=n$，故 $L=n$。若 $m\ge c n\log n$，对 $n>1$，(97.5) 的失败概率上界为 $2n e^{-c\delta^2\log n/3}=2n^{1-c\delta^2/3}$。要求其不超过 $\zeta$，例如取
+$$
+c\ge \frac{3}{\delta^2}\left(1+\frac{\log(2/\zeta)}{\log n}\right).
+$$
+此条件保证所有坐标的出现次数都相对接近 $m/n$，并非仅保证每个坐标至少出现一次。前者需要更高的样本量（尤其若 $\delta$ 小），后者只是集齐事件，故门槛常数不应相互等同。
+
+</div>
+
+## 第九十八章
+
+<div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
+
+换位固定标准张量基 $e_i\otimes e_j$ 当且仅当 $i=j$，这样的基向量共有 $n$ 个，故迹为 $n$。恒等算子和换位算子均为维数 $n^2$ 空间上的酉矩阵，Hilbert–Schmidt 范数平方为 $n^2$（范数为 $n$）；二者内积为 $\operatorname{Tr}(I^*P_{(12)})=n$。这组成 (98.1) 的二阶 Gram 阵。
+
+</div>
+
+<div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
+
+对于 $|U_{11}|^4$，两组指标各自重复一次，所有置换对都使 Kronecker 因子为一，故期待为 $2/(n^2-1)-2/[n(n^2-1)]=2/[n(n+1)]$。对于 $|U_{11}|^2|U_{12}|^2$，行指标均为一，行置换有两种，而列指标 $(1,2)$ 强制列置换为恒等，故期待为 $1/(n^2-1)-1/[n(n^2-1)]=1/[n(n+1)]$。
+
+</div>
+
+<div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
+
+未共轭部分的行、列指标均为 $(1,2)$，共轭部分的行指标为 $(1,2)$、列指标为 $(2,1)$。公式中行置换强制为恒等，列置换强制为换位，故只有 Gram 逆的非对角项，结果 $-1/[n(n^2-1)]$。被积量本身是四个复条目的交错乘积，并非模平方或其他非负量，因此负的实期望没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
+
+恒等置换循环数三，和恒等位置相交的元素为 $n^3$；换位循环数二，元素为 $n^2$；三循环循环数一，元素为 $n$。$S_3$ 中有一个恒等、三个换位、两个三循环，所以该行元素和为 $n^3+3n^2+2n=n(n+1)(n+2)$。
+
+</div>
+
+<div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
+
+任一标准张量基 $e_{i_1}\otimes\cdots\otimes e_{i_k}$ 当 $k>n$ 时必有两个相等指标。交换这两个位置的换位 $\rho$ 不改变该基向量；在交错和中，将每一 $\sigma$ 与 $\sigma\rho$ 成对，它们作用的结果相同且符号相反，故抵消。由于所有标准张量基都被送到零，完全反对称算子恒零。这是置换算子的一个非平凡线性关系，故 $k>n$ 时不具有本章所用的普通 Gram 逆。
+
+</div>
+
+## 第九十九章
+
+<div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
+
+对于对角项，置换距离为零，精确系数 $1/(n^2-1)=n^{-2}(1+O(n^{-2}))$。对于非对角项，两个不同置换的相对置换为换位，故距离一；精确系数 $-1/[n(n^2-1)]=O(n^{-3})$。两者分别与引理 99.1 给的 $n^{-k-d}$ 阶匹配。
+
+</div>
+
+<div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
+
+此时唯一置换为恒等，Gram 逆值 $W=1/n$。式 (99.2) 给未归一化迹的期待 $\mathbb E\operatorname{Tr}(AUBU^*)=\operatorname{Tr}A\operatorname{Tr}B/n$。除以 $n$ 得 $\mathbb E\operatorname{tr}_n(AUBU^*)=\operatorname{tr}_n A\,\operatorname{tr}_n B$。若任一矩阵无迹，期待为零，另一矩阵的内部谱不影响此结论。
+
+</div>
+
+<div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
+
+无迹条件使 $\gamma\sigma^{-1}$ 不能为恒等（否则两个单点），故取 $\sigma=\mathrm{id}$；同理 $\tau$ 必须为换位。唯一系数为 $W_{\mathrm{id},(12)}=-1/[n(n^2-1)]$，循环迹为 $\operatorname{Tr}(A^2)\operatorname{Tr}(B^2)$。除以归一化的 $n$ 得
+$$
+\mathbb E\operatorname{tr}_n(AUBU^*AUBU^*)=-\frac{\operatorname{tr}_n(A^2)\operatorname{tr}_n(B^2)}{n^2-1}.
+$$
+若二者范数有界，此式为 $O(n^{-2})$，从而与渐近自由的零极限期待一致。
+
+</div>
+
+<div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
+
+将 $A_n^2$ 和 $B_n^2$ 分别减去 $\operatorname{tr}_n(A_n^2)I$、$\operatorname{tr}_n(B_n^2)I$ 得有限尺寸中心化矩阵，两者范数仍一致有界。展开乘积归一化迹，两个交叉的单中心化项恰为零，而中心化交替迹由定理 99.3 几乎必然趋零。剩余为 $\operatorname{tr}_n(A_n^2)\operatorname{tr}_n(B_n^2)\to s_A s_B$，即所求极限。
+
+</div>
+
+<div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
+
+迹循环性将三块词改写为 $A^2UBU^*$ 的迹。令 $a_{2,n}=\operatorname{tr}_n(A^2)$，分解为 $(A^2-a_{2,n}I)UBU^*+a_{2,n}UBU^*$。第一项在用有限尺寸中心化处理 $B$ 后，是偶数块的中心化交替词，极限为零；由于极限中心化与有限尺寸中心化差趋零，替换不改变极限。第二项的归一化迹为 $a_{2,n}\operatorname{tr}_n B\to0$，因为 $a_{2,n}$ 有界且 $B$ 已按极限迹中心化。故总极限为零，正好体现奇数块合并后剩余单块中心化的归纳逻辑。
+
+</div>
+
+## 第一百章
+
+<div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
+
+四位置的全块分拆一个、四单点一个；大小三和一的分拆有四个（选择其单点）；大小二和两个单点有六个（任选一对）；大小二和二的三种候选配对中只有交叉的 $(1,3),(2,4)$ 应排除，剩两个。相乘各块的累积量，得到 $\kappa_4+4\kappa_3\kappa_1+2\kappa_2^2+6\kappa_2\kappa_1^2+\kappa_1^4$，与 (100.2) 相同。
+
+</div>
+
+<div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
+
+只有二阶自由累积量时，(100.3) 为 $M=1+t^2M^2$。比较逐阶系数得 $m_0=1$，奇数矩全为零，$m_2=1$，$m_4=2$，$m_6=2m_4+m_2^2=5$。在 (100.1) 中，除全部块大小为二以外没有非零贡献，因此这些数正是相应长度不交叉配对的计数，也就是半圆律的 Catalan 偶阶矩。
+
+</div>
+
+<div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
+
+代入 $\kappa_r=\gamma^{r-1}$ 得
+$$
+m_1=1,\quad m_2=1+\gamma,\quad m_3=1+3\gamma+\gamma^2,\quad
+m_4=1+6\gamma+6\gamma^2+\gamma^3.
+$$
+四阶中 $\kappa_4=\gamma^3$，$4\kappa_3\kappa_1+2\kappa_2^2=6\gamma^2$，另外 $6\kappa_2\kappa_1^2=6\gamma$。这与样本协方差树矩的前几项相同。
+
+</div>
+
+<div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
+
+对 $\mu'$ 为 $a+b x$ 的像测度，有 $G_{\mu'}(z)=b^{-1}G_\mu((z-a)/b)$。因此在零附近的局部逆 $G_{\mu'}^{-1}(w)=a+bG_\mu^{-1}(bw)$，减去 $1/w$ 得 $\mathcal R_{\mu'}(w)=a+b\mathcal R_\mu(bw)$。比较系数，一阶累积量变成 $a+b\kappa_1$，$r\ge2$ 时变成 $b^r\kappa_r$。该公式也允许负的 $b$，因为只在无穷远与零附近讨论解析变换。
+
+</div>
+
+<div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
+
+由 (100.4) 有 $z=1/G+a$，所以在无穷远邻域 $G(z)=1/(z-a)$。其 Laurent 级数给各阶矩 $m_k=a^k$。概率测度满足 $\int(x-a)^2d\mu(x)=m_2-2am_1+a^2=0$，被积函数非负且仅在 $a$ 为零，故 $\mu$ 必为点质量 $\delta_a$，与直接反演一致。
+
+</div>
+
+## 第一百零一章
+
+<div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
+
+第二阶递归为 $\kappa_2(x,y)=\varphi(xy)-\varphi(x)\varphi(y)=\varphi((x-\varphi(x)1)(y-\varphi(y)1))$。自由独立的两子代数中，两个经过中心化的交替因子乘积迹为零，因此 $\kappa_2(x,y)=0$。反过来该混合二阶累积量为零恰等价于这两个中心化变量相乘的迹为零；要推出完全自由性则仍需所有阶数的消去。
+
+</div>
+
+<div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
+
+三位置合并 $1,2$ 后若要成为全块，原分拆可为全块 $\{1,2,3\}$，也可为 $\{1,3\},\{2\}$ 或 $\{1\},\{2,3\}$。若第三点孤立且其他两点已经同块，压缩后仍孤立，不满足要求；全单点也不满足。故
+$$
+\kappa_2(ab,c)=\kappa_3(a,b,c)+\kappa_2(a,c)\kappa_1(b)
++\kappa_1(a)\kappa_2(b,c).
+$$
+亦可将 $\kappa_2(ab,c)=\varphi(abc)-\varphi(ab)\varphi(c)$ 用 (101.1) 展开直接核对。
+
+</div>
+
+<div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
+
+两者的 R 变换分别为 $s w,t w$，由 (101.4) 得和的变换 $(s+t)w$。它仅有二阶自由累积量 $s+t$，其余阶均为零。因此和是中心零、方差 $s+t$ 的半圆律；由不交叉配对的两种四阶配对，四阶矩为 $2(s+t)^2$。若 $s+t=0$，则退化为零点质量。
+
+</div>
+
+<div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
+
+单个 MP 的 R 变换为 $1/(1-\gamma w)$，故和的变换为 $2/(1-\gamma w)$，前三阶自由累积量依次为 $2,2\gamma,2\gamma^2$。使用练习 100.4 的缩放公式，将该和乘 $1/2$，得到变换
+$$
+\tfrac12\,\frac{2}{1-\gamma w/2}=\frac1{1-(\gamma/2)w}.
+$$
+因此归一化的和恰具有参数 $\gamma/2$ 的 MP 分布矩。
+
+</div>
+
+<div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
+
+因中心化，两个变量的一阶累积量均为零。对 $xyxy$，任何非零同色分拆必须没有单点且每块同色；唯一可行的两对为 $\{1,3\}$ 与 $\{2,4\}$，却相互交叉，故不存在满足要求的不交叉分拆，联合矩为零。对 $xxyy$，唯一非单点同色不交叉分拆为 $\{1,2\}$、$\{3,4\}$，其贡献 $\kappa_2(x)\kappa_2(y)=1$，所以联合矩为一。
+
+</div>
+
+## 第一百零二章
+
+<div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
+
+若所有无横线顶点各自成单点，则没有任何弦阻隔，圆盘仅一个区域，所有带横线位置属于同一个补块。相反无横线顶点同属一块时，所作链恰有 $k-1$ 条弦，分成 $k$ 个区域，每个区域恰含一个带横线位置，补分拆就是完全单点。$k=1$ 时二者相同；$k=2,3$ 时也分别给 $k+1$ 的两块数之和。
+
+</div>
+
+<div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
+
+原圆周顺序为 $1,\bar1,2,\bar2,3,\bar3$，唯一无横线弦连接位置 $1,2$。它把 $\bar1$ 与其余带横线位置分开，故
+$$
+K(\pi)=\{\{\bar1\},\{\bar2,\bar3\}\}.
+$$
+$\pi$ 的块数二，$K(\pi)$ 块数也是二，合计四，符合 $k+1=4$。
+
+</div>
+
+<div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
+
+$k=2$ 的不交叉分拆有全块和两个单点，二者互为补。故 (102.2) 给
+$$
+\varphi(xyxy)=\kappa_2(x)m_1(y)^2+\kappa_1(x)^2m_2(y).
+$$
+再用 $\kappa_1(x)=m_1(x)$、$\kappa_2(x)=m_2(x)-m_1(x)^2$，得到
+$$
+m_2(x)m_1(y)^2+m_1(x)^2m_2(y)-m_1(x)^2m_1(y)^2.
+$$
+该表达对交换 $x,y$ 也保持不变，与迹循环性相容。
+
+</div>
+
+<div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
+
+(102.3) 的一阶只有单块项 $m_1(y)=1$。二阶有全块与两个单点，得 $m_2(y)+m_1(y)^2=2+1=3$。三阶为单块、三种一对一单点及全单点，故为 $m_3(y)+3m_2(y)m_1(y)+m_1(y)^3=5+6+1=12$。等价地，$M_y=1+tM_y^2$，代入 (102.5) 得 $M_{xy}=1+tM_{xy}^3$；逐次比系数，得到 $1,3,12$ 的同一前三阶矩。
+
+</div>
+
+<div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
+
+因为 $y=a1$，其 $k$ 阶矩为 $a^k$。由 (102.4)，乘积的自由累积量为 $\kappa_k(xy)=a^k$。而 $xy=ax$，多线性给 $\kappa_k(ax)=a^k\kappa_k(x)$，单位 MP 的每阶自由累积量恰为一，故得到同一值。这里该标量代数与另一代数的自由性成立，因为标量中的中心化元素只能为零。
+
+</div>
+
+## 第一百零三章
+
+<div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
+
+用 $m_{2,k}=\binom{3k}{k}/(2k+1)$ 依次得 $1,3,12,55$。又 $M_2=1+tM_2^3$，比较 $t,t^2,t^3$ 系数分别为 $m_{2,1}=1$、$m_{2,2}=3m_{2,1}=3$、$m_{2,3}=3m_{2,2}+3m_{2,1}^2=12$，与直接公式一致。
+
+</div>
+
+<div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
+
+由 Fuss–Catalan 公式，$m_{d,1}=(d+1)/(d+1)=1$，$m_{d,2}=\binom{2d+2}{2}/(2d+1)=d+1$，故方差 $d$。因此因子数增加时正实轴奇异值平方的均值保持一，分布的二阶离散程度却增大；而第七十五章对于复平面特征值绝对平方的极限均值为 $1/(d+1)$，说明这两个谱统计不能互换。
+
+</div>
+
+<div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
+
+由 Stirling，$\log\binom{(d+1)k}{k} = k[(d+1)\log(d+1)-d\log d]+O_d(\log k)$，而分母 $dk+1$ 的对数仅为 $O_d(\log k)$。所以 $k^{-1}\log m_{d,k}$ 趋于 $(d+1)\log(d+1)-d\log d$，取指数得 $(d+1)^{d+1}/d^d$。非负紧支撑测度的支撑右端等于该矩根极限。因此 $d=1,2,3$ 的右端依次为 $4,27/4,256/27$。
+
+</div>
+
+<div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
+
+由推论的等式及已知 $u_s\to0$，
+$$
+\frac{u_s}{s^{1/(d+1)}}=(1-u_s)^{1/(d+1)}\longrightarrow1.
+$$
+它给出了负实轴上的原点附近 Stieltjes 变换的精确增长量级：$-G(-s)=u_s/s\sim s^{-d/(d+1)}$。无零原子只断言 $u_s\to0$，不说明其下降速率；上式则定量反映零附近存在很强的连续小奇异值贡献。
+
+</div>
+
+<div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
+
+取确定正半定对角阵 $D_n$，其有界谱分布趋于 $\mu_1$（例如均匀分位点离散化）。令两个因子 $A_{1,n}=A_{2,n}=D_n^{1/2}$，则各自 Gram 都是 $D_n$，谱满足既定边缘极限；但乘积 $P_{2,n}=D_n$，所以乘积 Gram 为 $D_n^2$。它的二阶谱矩极限是 $\mu_1$ 的四阶矩 $14$，而自由乘积的二阶矩应为三。二者不同，说明各自谱信息不能决定乘积谱，独立酉旋转或相应自由性条件是证明中的关键。
+
+</div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+记 $\chi_x(w)=a_1w+a_2w^2+a_3w^3+O(w^4)$，则一次与二次项给 $a_1=1/m_1$、$a_2=-m_2/m_1^3$。三次项满足 $m_1a_3+2m_2a_1a_2+m_3a_1^3=0$，故
+$$
+a_3=\frac{2m_2^2-m_1m_3}{m_1^5},
+\qquad
+[w^2]S_x=a_2+a_3=\frac{2m_2^2-m_1m_3-m_1^2m_2}{m_1^5}.
+$$
+只需前三个矩，其中第一矩必须非零。这与反函数递推每阶只使用对应阶数以内的矩一致。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+该分布的 $k$ 阶矩为 $pb^k$（$k\ge1$），故 $\psi(t)=pbt/(1-bt)$。由 $w(1-bt)=pbt$ 解得 $\chi(w)=w/[b(p+w)]$，于是 $S(w)=(1+w)/[b(p+w)]$。当 $p=1$，变量恒等于 $b$，S 变换为 $1/b$。当 $p\downarrow0$，分布趋于 $\delta_0$，但 $S(0)=1/(bp)$ 发散；零均值极限不满足定义的必要假设，不能把这个过程当成零点附近具有有限解析极限。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+写 $x=a+X,\ y=b+Y$，其中 $a=\varphi(x),b=\varphi(y),\varphi(X)=\varphi(Y)=0$。把四因子展开，单中心化项为零，异色双项为零，三中心化项或本身交替而为零，或可把相邻同色元素乘起来再中心化，以自由性消去。四中心化项 $XYXY$ 也为零。仅余常数与同色双项：
+$$
+\varphi(xyxy)=a^2b^2+b^2\varphi(X^2)+a^2\varphi(Y^2)
+=b^2m_2(x)+a^2m_2(y)-a^2b^2.
+$$
+因 $m_1(xy)=ab$，则 $S_{xy}$ 的一次项是 $[2a^2b^2-b^2m_2(x)-a^2m_2(y)]/(a^3b^3)$。而 $S_xS_y$ 的一次项为 $(a^2-m_2(x))/(a^3b)+(b^2-m_2(y))/(ab^3)$，两者一致。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+前三矩 $1,2,5$ 代入习题 104.1 给 $S_x=1-w+(8-5-2)w^2+O(w^3)=1-w+w^2+O(w^3)$。MP 参数二给 $S_y=(1+2w)^{-1}=1-2w+4w^2+O(w^3)$，故 $S_{xy}=1-3w+7w^2+O(w^3)$。由常数项知乘积的一阶矩一；由一次项 $1-m_2=-3$ 知 $m_2=4$。二次项为 $2m_2^2-m_3-m_2=7$，解得 $m_3=32-4-7=21$。这个计算只用前三阶矩和自由乘法定理。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+参数一 MP 的一阶矩为一，二阶矩为二，由定义或 (104.2) 有 $S_{xy}(0)=1/\varphi(x^2)=1/2$；而 $S_x(0)S_y(0)=1\cdot1=1$。可见自由独立性不可删去。实际上取中心化元素 $X=x-1$ 分别视为来自两个变量的子代数，期待 $\varphi(X^2)=m_2(x)-m_1(x)^2=1$，而若两子代数自由独立，这个二块交替乘积的期待应该为零。
+
+</div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+令 $a_0=1,a_j=\gamma_j$。在 $\prod_{j=0}^d(1+a_j u)^3$ 中取二次系数，可以在某个因子选二次项 $3a_j^2$，也可以在两个不同因子各选一次项，贡献 $9a_i a_j$。除以三得 $m_3=\sum_{j=0}^d a_j^2+3\sum_{0\le i<j\le d}a_i a_j$。当所有参数为一，这等于 $(d+1)+3d(d+1)/2=(d+1)(3d+2)/2$，与 $\binom{3(d+1)}3/(3d+1)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+三个边缘谱的零原子分别为 $0,2/3,4/5$，所以 (105.4) 给 $\nu(\{0\})=4/5$，不是将两个正值相加。矩式给 $m_1=1$，$m_2=1+1/2+3+5=19/2$，故方差为 $17/2$。这与有限维秩不能超过维数最小的因子相一致；但最大零原子恰为 $4/5$ 的等号是自由乘积的额外性质。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+此时 $\ell=2$，$C=(1-1/4)(1-1/2)=3/8$。由 (105.7)，
+$$
+\lim_{s\downarrow0}u_s/s^{1/3}=(8/3)^{1/3},
+\qquad -G_\nu(-s)=u_s/s\sim (8/3)^{1/3}s^{-2/3}.
+$$
+若存在 $a>0$ 使整个概率测度支撑在 $[a,\infty)$，则 $u_s\le s/a$，从而 $u_s/s^{1/3}\to0$，与所求严格正极限矛盾。因此零虽非原子，却属于支撑。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+式 (105.6) 给 $(1-1/2)^2(1-1/3)^2=(1/4)(4/9)=1/9$。有限维下，对任意单位向量 $v$，有 $v^*Q_2v\ge\lambda_{\min}(W_2)\|W_1^{1/2}v\|^2\ge\lambda_{\min}(W_2)\lambda_{\min}(W_1)$，利用 Rayleigh 商得到相同乘积下界。两个因子的最小特征值分别几乎必然收敛到 $1/4,4/9$，所以 $\liminf_n\lambda_{\min}(Q_{2,n})\ge1/9$。这不是断言真实乘积下边缘等于 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+取 $q=1-1/\gamma>0$，由 (105.5)，$s(1-u_s)=\gamma u_s(u_s-q)$。又 $u_s\to q$ 且 $u_s>q$，故
+$$
+\lim_{s\downarrow0}\frac{u_s-q}{s}=\frac{1-q}{\gamma q}=\frac1{\gamma(\gamma-1)}.
+$$
+积分表示同时给 $(u_s-q)/s=\int_{(0,\infty)}(s+x)^{-1}d\mu_\gamma(x)$。当 $s\downarrow0$，单调收敛知极限就是 $\int_{(0,\infty)}x^{-1}d\mu_\gamma(x)$，这里具体为有限正数。它不包括位于零点的质量，且未对非零部分重新归一化。
+
+</div>

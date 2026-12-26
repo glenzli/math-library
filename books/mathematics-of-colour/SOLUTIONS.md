@@ -1369,3 +1369,75 @@ $$
 内接标准化把原六边形缩小 $1/\sqrt3$，六个单位接触方向取角度 $\pi/6+j\pi/3$（$j=0,\ldots,5$）：这些原支持函数值恰为 $\sqrt3$，归一后等于一。外接标准化把原六边形缩小 $1/2$，取角度 $j\pi/3$ 的六个单位顶点（例如原点向量 $v_0+v_1-v_2=(2,0)$ 经缩放为 $(1,0)$，其余由旋转得到）。两组六方向都等角分布，故各组的外积和为 $3I_2$：求和 $\cos^2,\sin^2$ 各为三，而 $\sum\cos\theta\sin\theta=0$ 可由二倍角的单位根求和得到。每个权重取 $1/3$，两个组分别得到 $I_2$。因此直接符合定理30.2及推论31.3的接触证书。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+取 $B=\operatorname{diag}(1/2,1/8)$，两个变换后的生成元为 $e_1,e_2$，证书 (32.6) 成立，故是所需归一化。其行列式为 $1/16$，令 $s=(\det B)^{1/2}=1/4$，由充分性证明 $A_*=(B/s)^2=\operatorname{diag}(4,1/4)$。于是 $F(A_*)=|A_*^{1/2}v_1|+|A_*^{1/2}v_2|=4+4=8$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+拆分后的三个长度总和恰等于旧向量长度，对每个 $A$ 都成立，所以目标函数、唯一极小矩阵和归一化完全相同。原平方和矩阵为 $\operatorname{diag}(4,64)$，新矩阵为 $\operatorname{diag}(4/3,64)$，因为旧第一轴外积变成原来的 $3(1/3)^2=1/3$；第三十一章的显式内椭球依赖这种表示变化，新的加权标架归一化则不依赖。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+矩阵均为对角，(32.3) 等于对应对角元的几何插值；在中点为 $\operatorname{diag}(\sqrt{4/9},\sqrt{9/4})=\operatorname{diag}(2/3,3/2)$，行列式一。算术平均为 $\operatorname{diag}(37/18,37/8)$，行列式 $1369/144>1$，故不是可行矩阵。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+由 $B=(2/3)I$，每个生成元的新长度为 $2/3$，权重总和为二即维数。旧支持函数最小 $\sqrt3$、最大二（第三十一章已算），故新最小 $2\sqrt3/3$、最大 $4/3$。二者均处于 $[1,\sqrt2]$，符合 (32.7)，且双侧都可存在余量。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+取 $A_t=\operatorname{diag}(t^2,t^{-2})$、$t>0$，它正定且行列式一。目标为 $\sqrt{v^{\mathsf T}A_tv}=t\to0$ 当 $t\downarrow0$。但任何正定矩阵下非零 $v$ 的长度严格正，故零下确界不能达到。这里未被生成元覆盖的第二轴可无代价扩张，正是引理32.1的跨度假设排除的现象。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+均匀方向测度旋转不变，目标在 $A$ 的任意旋转共轭下不变。由唯一性 $A_*$ 必与全部旋转可交换，实对称正定矩阵因而为标量矩阵；行列式一给 $A_*=I$。$F_\nu(A_*)=M$，所以 $c=M/2$、$B=(2/M)I$。对于单位方向 $x$，
+
+$$
+ h_K(x)=\frac{M}{2\pi}\int_0^{2\pi}|\cos\theta|d\theta
+        =\frac{2M}{\pi}.
+$$
+
+归一化后支持值为 $(2/M)(2M/\pi)=4/\pi$。该值介于一与 $\sqrt2$ 之间，符合 (33.4)。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+支持函数为 $2|x_1|+3|x_2|+5|x_3|$，对应盒体 $K=[-2,2]\times[-3,3]\times[-5,5]$。取 $B=\operatorname{diag}(1/2,1/3,1/5)$；三方向长度加权外积恰给 $I$，故由证书充分性该变换就是归一化。于是 $E_K=\operatorname{diag}(2,3,5)B_2^3$，而 $BK=[-1,1]^3$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+因为单位方向 $h_K(x)\ge2$，误差 $1/10$ 至多 $\delta h_K(x)$，其中 $\delta=(1/10)/2=1/20$。由支持函数正齐次，该相对不等式对任意方向成立。最小值由 (33.8) 位于 $(19/20)F(A_*)$ 与 $(21/20)F(A_*)$ 之间，即相对误差不超过 $5\%$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+单位坐标生成元已满足各向同性证书，故 $E_K=B_2^2$。由协变性 $E_{LK}=L B_2^2$，即所有满足 $|L^{-1}x|\le1$ 的 $x$（此处 $L^{-1}=\begin{pmatrix}1/2&-1/2\\0&1\end{pmatrix}$）。行列式 $|\det L|=2$，所以该椭球面积为 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+由最后一节，小块加权代表向量的支持函数误差至多 $\eta\nu(S^{d-1})=(1/60)6=1/10$。于是单位方向 $h_{K_n}\ge1/2-1/10=2/5>0$，所以离散凸体非退化。相对误差由 $\delta=(1/10)/(1/2)=1/5$ 控制；(33.8) 给最小目标值相对误差不超过 $20\%$。平均宽度目标只是该目标乘 $2c_d$，故其相对误差界相同。
+
+</div>

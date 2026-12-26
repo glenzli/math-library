@@ -427,6 +427,116 @@
       "title": "第八十三章　趋于零的高斯平滑也足以传递圆律吗"
     },
     {
+      "id": "elliptic-ginibre-schur-planar-hermite",
+      "file": "84_elliptic_ginibre_schur_planar_hermite.md",
+      "title": "第八十四章　转置位置的相关性：椭圆高斯矩阵与平面 Hermite 多项式"
+    },
+    {
+      "id": "elliptic-law-frozen-planar-recurrence",
+      "file": "85_elliptic_law_frozen_planar_recurrence.md",
+      "title": "第八十五章　把平面 Hermite 递推局部冻结：椭圆律的矩证明"
+    },
+    {
+      "id": "independent-gue-colored-wick-joint-moments",
+      "file": "86_independent_gue_colored_wick_joint_moments.md",
+      "title": "第八十六章　多张独立 GUE 如何共同取矩：带颜色 Wick 配对"
+    },
+    {
+      "id": "gue-asymptotic-freeness-centered-blocks",
+      "file": "87_gue_asymptotic_freeness_centered_blocks.md",
+      "title": "第八十七章　独立高斯阵的渐近自由性：中心化交替块的配对消去"
+    },
+    {
+      "id": "wigner-joint-moment-universality-colored-trees",
+      "file": "88_wigner_joint_moment_universality_colored_trees.md",
+      "title": "第八十八章　离开高斯之后，自由联合矩为何仍然存在"
+    },
+    {
+      "id": "deformed-gue-pastur-equation",
+      "file": "89_deformed_gue_pastur_equation.md",
+      "title": "第八十九章　确定背景叠加 GUE：变形半圆分布的 Pastur 方程"
+    },
+    {
+      "id": "pastur-atomic-boundary-density-parametrization",
+      "file": "90_pastur_atomic_boundary_density_parametrization.md",
+      "title": "第九十章　Pastur 方程的实轴边界：怎样找出变形谱的各段支撑"
+    },
+    {
+      "id": "pastur-two-point-band-merger-cusp",
+      "file": "91_pastur_two_point_band_merger_cusp.md",
+      "title": "第九十一章　双原子背景的谱带分离与合并：从平方根边到三次根尖点"
+    },
+    {
+      "id": "finite-block-variance-profile-dyson-equation",
+      "file": "92_finite_block_variance_profile_dyson_equation.md",
+      "title": "第九十二章　矩阵不同区域有不同方差：有限块 Dyson 自洽方程"
+    },
+    {
+      "id": "bipartite-dyson-equation-zero-atom",
+      "file": "93_bipartite_dyson_equation_zero_atom.md",
+      "title": "第九十三章　二部块矩阵的零点原子与双侧谱：一个可精确解的 Dyson 方程"
+    },
+    {
+      "id": "matrix-gaussian-series-trace-moment-concentration",
+      "file": "94_matrix_gaussian_series_trace_moment_concentration.md",
+      "title": "第九十四章　不交换的随机矩阵和：用高斯分部积分获得范数浓缩"
+    },
+    {
+      "id": "bounded-covariance-symmetrization-coupon-threshold",
+      "file": "95_bounded_covariance_symmetrization_coupon_threshold.md",
+      "title": "第九十五章　有界向量的样本协方差：为什么维数有时还要乘一个对数"
+    },
+    {
+      "id": "trace-exponential-scalar-variance-bernstein",
+      "file": "96_trace_exponential_scalar_variance_bernstein.md",
+      "title": "第九十六章　从迹指数到矩阵 Bernstein 界：非交换和的标量方差预算"
+    },
+    {
+      "id": "matrix-chernoff-relative-covariance-concentration",
+      "file": "97_matrix_chernoff_relative_covariance_concentration.md",
+      "title": "第九十七章　半定矩阵的 Chernoff 控制：白化之后的相对协方差精度"
+    },
+    {
+      "id": "haar-unitary-weingarten-gram-projection",
+      "file": "98_haar_unitary_weingarten_gram_projection.md",
+      "title": "第九十八章　Haar 酉矩阵的高阶矩：不变张量的 Gram 投影"
+    },
+    {
+      "id": "haar-conjugation-asymptotic-freeness",
+      "file": "99_haar_conjugation_asymptotic_freeness.md",
+      "title": "第九十九章　随机旋转使两个确定矩阵族渐近自由"
+    },
+    {
+      "id": "free-cumulants-moment-series-r-transform",
+      "file": "100_free_cumulants_moment_series_r_transform.md",
+      "title": "第一百章　从不交叉分拆到自由累积量：为什么 R 变换是矩的另一种编码"
+    },
+    {
+      "id": "mixed-free-cumulants-additive-convolution",
+      "file": "101_mixed_free_cumulants_additive_convolution.md",
+      "title": "第一百零一章　自由变量相加为何只需加 R 变换：混合累积量的消去"
+    },
+    {
+      "id": "kreweras-complement-free-product-moments",
+      "file": "102_kreweras_complement_free_product_moments.md",
+      "title": "第一百零二章　交替乘积的另一半分拆：Kreweras 补与自由乘积矩"
+    },
+    {
+      "id": "ginibre-singular-products-fuss-catalan-law",
+      "file": "103_ginibre_singular_products_fuss_catalan_law.md",
+      "title": "第一百零三章　高斯矩阵乘积的奇异值：Fuss–Catalan 极限律"
+    },
+    {
+      "id": "free-s-transform-centered-resolvent-identity",
+      "file": "104_free_s_transform_centered_resolvent_identity.md",
+      "title": "第一百零四章　S 变换：用中心化预解式证明自由乘法公式"
+    },
+    {
+      "id": "rectangular-wishart-products-s-transform-zero-atoms",
+      "file": "105_rectangular_wishart_products_s_transform_zero_atoms.md",
+      "title": "第一百零五章　矩形 Wishart 的自由乘积：长宽比、零原子与硬边标度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

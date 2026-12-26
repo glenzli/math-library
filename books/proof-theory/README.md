@@ -97,6 +97,28 @@
 89. [从一条不能证明的模态公式造出有限自反传递反模型](89_s4_canonical_models_and_transitive_filtration.md)
 90. [把一条大公式拆成许多小子句，为什么不必指数地展开](90_definitional_cnf_and_unique_extensions.md)
 91. [归结证明的最少叶子，为什么等于找冲突的最少决策分支](91_tree_resolution_and_falsifying_decision_trees.md)
+92. [把一个命题字母消掉时，到底要保留哪些归结结果](92_davis_putnam_projection_and_resolution_elimination.md)
+93. [变量消元的图宽度，怎样限制归结证明的子句宽度和规模](93_elimination_width_and_resolution_size.md)
+94. [把字母图拆成许多小袋，为什么恰好描述最好的消元宽度](94_tree_decompositions_and_exact_elimination_width.md)
+95. [沿分解树计算边界赋值，怎样判断整个子句系统可否满足](95_tree_decomposition_satisfiability_tables.md)
+96. [当所有子句只有两个文字时，矛盾为何会成为图上的双向路径](96_binary_clause_implication_graphs_and_refutations.md)
+97. [哪些布尔关系能够完全由二元子句表示](97_majority_closed_relations_and_binary_clause_definability.md)
+98. [Horn 子句为何有最小模型，哪些模型关系又能够由 Horn 子句描述](98_horn_definability_and_least_models.md)
+99. [异或关系的反证为什么可以用几条等式相加得到](99_affine_boolean_relations_and_linear_certificates.md)
+100. [把子句系统的不相容写成一个多项式等式](100_boolean_quotient_and_polynomial_infeasibility_certificates.md)
+101. [子句归结的每一步，能否保持小次数地搬到多项式证明中](101_resolution_simulation_by_boolean_polynomial_calculus.md)
+102. [从一个布尔函数的值表，怎样看出最少需要多少代数次数](102_boolean_function_degree_and_finite_differences.md)
+103. [一个看起来只有一次的矛盾方程，为什么证书次数仍可能很高](103_degree_bounded_certificates_and_nonintegral_cardinality.md)
+104. [一个低次布尔多项式，最少要在多少赋值上非零](104_boolean_polynomial_support_and_sharp_degree.md)
+105. [平方和证书的非负性，怎样被低次数的矩条件检验和阻挡](105_sums_of_squares_and_affine_moment_obstructions.md)
+106. [只记录少数变量的概率分布，能够替代完整模型吗](106_local_marginals_and_boolean_moment_relaxations.md)
+107. [局部概率何时能拼成全局模型，以及多看一个字母为何打破环上的假解](107_tree_gluing_and_signed_cycle_relaxation_gap.md)
+108. [为何找不到窄归结反证，可以由一个有限部分赋值策略来证明](108_resolution_width_and_partial_assignment_games.md)
+109. [奇偶矛盾在图上移动时，归结证明为什么必须变宽](109_tseitin_parity_and_balanced_cut_width_bounds.md)
+110. [同样一棵归结证明树，先计算哪个分支会改变需要保留的节点数](110_tree_proof_memory_and_strahler_number.md)
+111. [共享节点若允许删除后重算，能多节省多少存储位置](111_shared_proof_dag_recomputation_tradeoff.md)
+112. [为什么归纳、最小反例和严格下降可以承担同样的证明责任](112_induction_schemas_least_number_and_descent.md)
+113. [每个可定义集合都有最小元素的算术模型，为何仍可能有无限下降链](113_nonstandard_arithmetic_and_overspill.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -181,3 +203,25 @@
 第八十八章以方框最大持久化及预序取商建立 Gödel 模态翻译真值等价；第八十九章给出 S4 典范完备性、保传递有限过滤，并完成命题直觉主义可证性的模态嵌入。
 
 第九十章给定义式 CNF 的唯一延拓和原语言指数下界；第九十一章建立树形归结与寻找原冲突决策树的精确叶数、高度对应，并计算矛盾传递链的最优代价。
+
+第九十二章证明 Davis–Putnam 消元精确保留剩余字母的可延拓赋值并重建归结证据；第九十三章用消元填边图的团不变量建立共享归结证明宽度和节点规模界。
+
+第九十四章从消元袋与叶袋两方向构造精确的最小消元宽度和树宽等价；第九十五章证明团同袋及分隔集一致性，建立树分解上的满足性边界表与规模界。
+
+第九十六章以文字蕴涵图的强连通分量判定二元 CNF 并提取线性规模树形归结反证；第九十七章证明多数闭包恰刻画二元可定义布尔关系，及其存在投影和局部赋值延拓性质。
+
+第九十八章证明交闭合精确刻画 Horn 可定义性，并用前向闭包取得最小模型与矛盾证据；第九十九章证明三元异或闭合等价于二元域仿射可定义性，建立带来源的线性反证、模型计数和投影闭包。
+
+第一百章在布尔商环建立唯一多线性代表、指示函数及不可满足多项式证书；第一百零一章构造逐归结节点的多项式演算模拟，量化原子句宽度和节点数量给出的次数与证明行数界。
+
+第一百零二章用子集反演和有限差分精确判定布尔函数次数及系数域依赖；第一百零三章从逆函数和低次数对偶泛函两方向证明非整数基数约束的最佳静态证书次数。
+
+第一百零四章建立任意域布尔多项式支撑的精确次数下界；第一百零五章从有限布尔非负函数的平方表示和线性矩泛函得到平方因子次数界及非整数计数的一阶平方和严格阻碍。
+
+第一百零六章建立布尔局部边缘表与非负指示矩松弛的等价；第一百零七章证明树分解上的概率拼接和树宽精确层，求出奇符号环的二阶可行、三阶不可行间隙。
+
+第一百零八章建立部分赋值有限记忆策略与归结宽度的精确对应及候选删减算法；第一百零九章通过图奇偶缺陷沿未赋值路径移动，证明由平衡割控制的归结宽度真实下界。
+
+第一百一十章证明固定二元证明树的最小原子替换存储峰值恰等于 Strahler 数；第一百一十一章定量分析共享依赖图的单次计算与重算缓存权衡，求出各容量下的精确最小计算次数。
+
+第一百一十二章在明确离散序公理上证明普通归纳、完全归纳、最小数及可定义下降模式等价；第一百一十三章从紧致性构造非标准算术模型并证标准段不可定义、溢出欠溢出与外部下降区分。

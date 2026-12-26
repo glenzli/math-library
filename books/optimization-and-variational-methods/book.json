@@ -184,6 +184,16 @@
       "title": "第三十二章　二次增长如何穿过 Moreau 包络，并使近端迭代线性收敛"
     },
     {
+      "id": "fenchel-perturbation-value-relative-interior-duality",
+      "file": "33_fenchel_perturbation_value_relative_interior_duality.md",
+      "title": "第三十三章　通过扰动值函数建立 Fenchel 对偶：为什么相对内部能保证精确乘子"
+    },
+    {
+      "id": "value-epigraph-biconjugate-gap-and-dual-attainment",
+      "file": "34_value_epigraph_biconjugate_gap_and_dual_attainment.md",
+      "title": "第三十四章　对偶为何有时缺一块：值函数闭包、二次共轭与乘子不取到"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

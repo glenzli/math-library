@@ -399,6 +399,106 @@
       "title": "第七十七章　怎样把满角中的稳定酉元搬来搬去"
     },
     {
+      "id": "completely-positive-maps-and-module-stinespring-dilation",
+      "file": "78_completely_positive_maps_and_module_stinespring_dilation.md",
+      "title": "第七十八章　完全正映射怎样在 Hilbert 模中恢复乘法表示"
+    },
+    {
+      "id": "interior-tensor-products-and-composition-of-cp-correspondences",
+      "file": "79_interior_tensor_products_and_composition_of_cp_correspondences.md",
+      "title": "第七十九章　对应模的内张量积怎样承载完全正映射的复合"
+    },
+    {
+      "id": "fock-correspondences-and-creation-operators",
+      "file": "80_fock_correspondences_and_creation_operators.md",
+      "title": "第八十章　对应模的 Fock 空间如何把添加一个张量变成算子"
+    },
+    {
+      "id": "fock-toeplitz-algebras-vacuum-ideal-and-gauge-action",
+      "file": "81_fock_toeplitz_algebras_vacuum_ideal_and_gauge_action.md",
+      "title": "第八十一章　有限框架怎样在 Fock 代数中检测真空和紧理想"
+    },
+    {
+      "id": "finite-frame-fock-cores-and-injective-tensor-actions",
+      "file": "82_finite_frame_fock_cores_and_injective_tensor_actions.md",
+      "title": "第八十二章　忠实左作用怎样使 Fock 商的核代数成为递增极限"
+    },
+    {
+      "id": "covariant-correspondence-representations-and-gauge-uniqueness",
+      "file": "83_covariant_correspondence_representations_and_gauge_uniqueness.md",
+      "title": "第八十三章　何时规范对称足以保证对应模的表示忠实"
+    },
+    {
+      "id": "finite-covering-correspondences-and-fiber-inner-products",
+      "file": "84_finite_covering_correspondences_and_fiber_inner_products.md",
+      "title": "第八十四章　有限覆盖映射怎样产生带纤维内积的对应模"
+    },
+    {
+      "id": "covering-cstar-algebras-transfer-operators-and-circle-endomorphisms",
+      "file": "85_covering_cstar_algebras_transfer_operators_and_circle_endomorphisms.md",
+      "title": "第八十五章　转移算子怎样把有限覆盖压缩为一个等距生成元"
+    },
+    {
+      "id": "automorphism-correspondences-and-toeplitz-crossed-product-extensions",
+      "file": "86_automorphism_correspondences_and_toeplitz_crossed_product_extensions.md",
+      "title": "第八十六章　整数群自同构的 Toeplitz 扩张怎样来自单边张量移位"
+    },
+    {
+      "id": "multivariable-endomorphism-correspondences-and-twisted-cores",
+      "file": "87_multivariable_endomorphism_correspondences_and_twisted_cores.md",
+      "title": "第八十七章　多个端同态怎样共同扭转字空间及其核代数"
+    },
+    {
+      "id": "hilbert-module-fredholm-operators-and-finite-augmentations",
+      "file": "88_hilbert_module_fredholm_operators_and_finite_augmentations.md",
+      "title": "第八十八章　模 Fredholm 算子怎样用有限列修复满射性"
+    },
+    {
+      "id": "module-fredholm-index-homotopy-and-projection-defects",
+      "file": "89_module_fredholm_index_homotopy_and_projection_defects.md",
+      "title": "第八十九章　增广 Fredholm 指数怎样记录投影类并保持稳定"
+    },
+    {
+      "id": "corona-unitary-k1-and-module-index-boundary",
+      "file": "90_corona_unitary_k1_and_module_index_boundary.md",
+      "title": "第九十章　余代数的稳定酉类怎样给出模 Fredholm 指数"
+    },
+    {
+      "id": "partial-isometry-defects-and-finite-stabilization",
+      "file": "91_partial_isometry_defects_and_finite_stabilization.md",
+      "title": "第九十一章　部分等距的两份缺陷怎样刻画指数为零"
+    },
+    {
+      "id": "multiplier-k-groups-and-infinite-swindles",
+      "file": "92_multiplier_k_groups_and_infinite_swindles.md",
+      "title": "第九十二章　标准模乘子代数为什么会消去自己的 K 群"
+    },
+    {
+      "id": "standard-module-compact-k-groups-by-finite-corners",
+      "file": "93_standard_module_compact_k_groups_by_finite_corners.md",
+      "title": "第九十三章　标准模紧代数的 K 群怎样由有限角计算"
+    },
+    {
+      "id": "exponential-boundary-and-corona-projection-k-groups",
+      "file": "94_exponential_boundary_and_corona_projection_k_groups.md",
+      "title": "第九十四章　商中的投影怎样通过指数函数记录提升障碍"
+    },
+    {
+      "id": "bott-projection-and-sphere-clutching-k0",
+      "file": "95_bott_projection_and_sphere_clutching_k0.md",
+      "title": "第九十五章　Bott 投影怎样把球面的粘接绕数写成 K0 类"
+    },
+    {
+      "id": "sphere-unitary-homotopies-and-column-lifting",
+      "file": "96_sphere_unitary_homotopies_and_column_lifting.md",
+      "title": "第九十六章　为什么球面上的酉矩阵总能连续消去"
+    },
+    {
+      "id": "low-dimensional-suspensions-and-bott-classes",
+      "file": "97_low_dimensional_suspensions_and_bott_classes.md",
+      "title": "第九十七章　低维悬挂怎样将绕数和 Bott 类放进不含幺代数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

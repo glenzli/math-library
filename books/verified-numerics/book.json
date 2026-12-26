@@ -174,6 +174,16 @@
       "title": "第三十二章　重心插值为什么可以只计算一个商，权重近似又如何影响结果和误差证书"
     },
     {
+      "id": "sharp-bernstein-markov-polynomial-derivative-bounds",
+      "file": "33_sharp_bernstein_markov_polynomial_derivative_bounds.md",
+      "title": "第三十三章　多项式在端点能变化得多快：Bernstein 与 Markov 导数界的直接证明"
+    },
+    {
+      "id": "chebyshev-angle-norming-mesh-and-residual-bounds",
+      "file": "34_chebyshev_angle_norming_mesh_and_residual_bounds.md",
+      "title": "第三十四章　只检查有限个 Chebyshev 角节点，怎样认证全区间的误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -43,6 +43,9 @@
 31. [第三十一章　解不唯一时，二次增长怎样变成可检验的次梯度与近端残差误差界](31_convex_quadratic_growth_subgradient_and_proximal_error_bounds.md)
 32. [第三十二章　二次增长如何穿过 Moreau 包络，并使近端迭代线性收敛](32_moreau_envelope_growth_transfer_and_proximal_linear_convergence.md)
 
+33. [第三十三章　通过扰动值函数建立 Fenchel 对偶：为什么相对内部能保证精确乘子](33_fenchel_perturbation_value_relative_interior_duality.md)
+34. [第三十四章　对偶为何有时缺一块：值函数闭包、二次共轭与乘子不取到](34_value_epigraph_biconjugate_gap_and_dual_attainment.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -72,3 +75,5 @@
 第二十九章由活跃法向锥给多面体 Hoffman 距离界；第三十章推导精确罚、非严格凸最小二乘的解集二次增长及近端几何收敛。
 
 第三十一章在一般真闭凸函数全局假设下证明二次增长、次梯度误差界和近端残差误差界等价及常数转换；第三十二章严格证明 Moreau 包络光滑、锐增长常数传递、近端迭代的距离与目标线性收敛和完整序列收敛，并由包络梯度证书解释其下降过程。
+
+第三十三章从有限维扰动值函数构造相对内部次梯度，严格证明 Fenchel–Rockafellar 强对偶及次梯度证书；第三十四章将对偶识别为值函数二次共轭，完整证明上图闭包公式并给原取得、对偶取得及正间隙的反例。

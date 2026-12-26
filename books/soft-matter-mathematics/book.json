@@ -179,6 +179,16 @@
       "title": "第三十三章　很大的 Gaussian 链回转半径主要来自第一模式"
     },
     {
+      "id": "gaussian-chain-fixed-endpoint-conditional-gyration",
+      "file": "34_gaussian_chain_fixed_endpoint_conditional_gyration.md",
+      "title": "第三十四章　固定 Gaussian 开链两个端点的距离，整个回转半径会怎样分布"
+    },
+    {
+      "id": "gaussian-chain-tilted-neumann-kernel-and-joint-transform",
+      "file": "35_gaussian_chain_tilted_neumann_kernel_and_joint_transform.md",
+      "title": "第三十五章　指数加权压缩 Gaussian 开链时，端点统计和协方差怎样一起改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

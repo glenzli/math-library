@@ -44,6 +44,9 @@
 31. [第三十一章　多项式插值到底能放大多少数据误差，为什么 Chebyshev 节点使增长仅为对数阶](31_interpolation_lebesgue_norm_and_lobatto_logarithmic_bound.md)
 32. [第三十二章　重心插值为什么可以只计算一个商，权重近似又如何影响结果和误差证书](32_barycentric_interpolation_and_weight_data_error_certificates.md)
 
+33. [第三十三章　多项式在端点能变化得多快：Bernstein 与 Markov 导数界的直接证明](33_sharp_bernstein_markov_polynomial_derivative_bounds.md)
+34. [第三十四章　只检查有限个 Chebyshev 角节点，怎样认证全区间的误差](34_chebyshev_angle_norming_mesh_and_residual_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -69,3 +72,5 @@
 第二十九章从差商消去与符号分隔多项式完整证明一致多项式逼近的 Chebyshev 交错充要条件、唯一性及有限节点对偶最大值；第三十章构造等幅线性系统、证明保交错交换严格提高下界，并结合读数包围、导数覆盖与凸函数显式解建立全区间最优性间隙证书。
 
 第三十一章以 Lebesgue 常数刻画插值数据的精确最坏放大、最佳近似和解析截断误差，并从偶圆周三角核证明 Lobatto 点的显式对数界；第三十二章严格推导两种重心公式及 Lobatto 权、分母非零证书、数据与权重同时扰动的统一界，并区分节点移动与实数运算误差。
+
+第三十三章分别以严格三角比较的零点计数和 Chebyshev 极值节点 Lagrange 导数符号证明锐 Bernstein–Markov 导数界；第三十四章由反余弦 Lipschitz 性建立 Chebyshev 角网格余弦范数证书，明确节点误差、全区间符号及非多项式残差控制。

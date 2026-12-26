@@ -3766,3 +3766,945 @@ $$
 **77.5 解。** 角 $pCp\cong C(\mathbb T)$，任意角内酉矩阵对应第一分量的 $v$，补外层互补单位后为 $(v,1_m)$。故在直和识别下，$\iota_*:[v]\mapsto([v],0)$。两分量酉元 $(1,z)$（$z(\zeta)=\zeta$）对应 $(0,[z])$，第二分量由练习 76.5 非零，所以不在该像中。$p$ 位于第一中心分量，生成的双边理想为 $C(\mathbb T)\oplus0$，确实非满。
 
 </div>
+
+## 第七十八章
+
+<div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
+
+**78.1 解。** 令 $E=\overline{b^{1/2}F}$，这是闭右子模，令 $\pi(\lambda)y=\lambda y$。定义 $V:F\to E$ 为 $Vx=b^{1/2}x$；它有界，伴随 $V^*:E\to F$ 是 $b^{1/2}$ 在 $E$ 上的限制，因为 $\langle b^{1/2}x,y\rangle=\langle x,b^{1/2}y\rangle$。故 $V^*\pi(\lambda)V=\lambda b$，由定理 78.2 的反向结论完全正。$VF$ 在 $E$ 中稠密，所以这是最小扩张。它也与张量构造一致：$\lambda\otimes x\mapsto\lambda b^{1/2}x$ 保持所定义的半内积，零范数商后等距延拓到 $E$，并且像稠密。$b=0$ 时 $E=0$。
+
+</div>
+
+<div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
+
+**78.2 解。** 取 $E=\mathcal A$、$\xi=1$、$\pi(a)x=ax$，右内积为 $\langle x,y\rangle=x^*y$。左乘的伴随为左乘 $a^*$，所以 $\pi$ 是含幺星表示；$\langle\xi,\pi(a)\xi\rangle=a$。其循环张成包含每个 $\pi(a)\xi=a$，故最小。定理 78.3 证明它与张量构造所得最小模酉同构。
+
+</div>
+
+<div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
+
+**78.3 解。** 令 $E=\mathbb C^2$，$\pi(a)=a$ 的标准矩阵表示，$V:\mathbb C\to E$ 为 $V(\lambda)=\lambda e_1$。其伴随为 $V^*x=\langle e_1,x\rangle$。于是 $\Phi(a)=V^*aV$，完全正由定理 78.2 的反向结论成立。任意 $x\in\mathbb C^2$ 都是某张矩阵 $a$ 的第一列，故 $x=a e_1$，循环空间就是全部 $\mathbb C^2$，此扩张最小，循环压缩向量正为 $e_1$。
+
+</div>
+
+<div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
+
+**78.4 解。** 若 $a\ge0$，可写 $a=c^*c$，其转置为 $c^{\mathsf T}\bar c=(\bar c)^*\bar c\ge0$，所以转置为正映射。取块矩阵 $X=(E_{ij})_{i,j=1}^2$，其中 $E_{ij}=e_ie_j^*$。这是向量 $\Omega=e_1\otimes e_1+e_2\otimes e_2$ 的外积 $\Omega\Omega^*$，故正。逐块转置变成 $Y=(E_{ji})_{i,j}$，它作用为交换两个 $\mathbb C^2$ 张量因子的翻转算子。因此 $y=(e_1\otimes e_2-e_2\otimes e_1)/\sqrt2$ 满足 $Yy=-y$，从而 $Y$ 非正，转置不是完全正。定理 78.2 的任意压缩都完全正，故该转置不能拥有那样的扩张；其构造半内积的矩阵正性关键步骤失败。
+
+</div>
+
+<div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
+
+**78.5 解。** 令 $E=\bigoplus_j E_j$，$\pi(a)=\operatorname{diag}(\pi_j(a))$，$Vx=(V_jx)_j$，其伴随为 $V^*(y_j)=\sum_jV_j^*y_j$。有限直和使这些映射都有界，且逐项计算给
+$$
+V^*\pi(a)V=\sum_j V_j^*\pi_j(a)V_j.
+$$
+因此这是完全正映射的一个扩张，未必最小。定理 78.2 的范数结论（或直接代入 $1$ 及压缩范数上界）给出 $\|\Phi\|=\|\Phi(1)\|=\|\sum_jV_j^*V_j\|$。各项为正，和的范数不必等于各范数之和。
+
+</div>
+
+## 第七十九章
+
+<div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
+
+**79.1 解。** 标准模 $B$ 的内积为 $b^*b'$。对纯张量，定义 $W(b\otimes y)=\sigma(b)y$，它尊重平衡关系，因为 $\sigma(bb')y=\sigma(b)\sigma(b')y$。并且
+$$
+\langle\sigma(b)y,\sigma(b')y'\rangle_C
+=\langle y,\sigma(b^*b')y'\rangle_C.
+$$
+所以对有限和也保持半内积，经过零范数商延拓为等距模映射。$\sigma$ 含幺，$W(1\otimes y)=y$，故满射，因而酉同构。其逆为 $y\mapsto1\otimes y$。
+
+</div>
+
+<div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
+
+**79.2 解。** 左作用为左乘时，79.1 的公式化为乘法 $W(a\otimes b)=ab$，内积等式为 $\langle ab,a'b'\rangle=b^*a^*a'b'=\langle a\otimes b,a'\otimes b'\rangle$。故酉同构结论成立。平衡关系明确给出 $a\otimes b=(1\cdot a)\otimes b=1\otimes ab$，而不是等到某个表示的像中才偶然相等。于是每个有限和都能写成 $1\otimes c$ 的形式。
+
+</div>
+
+<div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
+
+**79.3 解。** 对列 $b=(b_i)\in B^n$，令
+$$
+W(b\otimes y)=(\sigma(b_i)y)_{i=1}^n.
+$$
+这尊重平衡关系。两纯张量像的内积为
+$$
+\sum_i\langle y,\sigma(b_i^*b'_i)y'\rangle
+=\langle y,\sigma(\langle b,b'\rangle_B)y'\rangle.
+$$
+因此它延拓为内积保持映射。标准列 $e_i$ 的张量像恰在第 $i$ 位放任意 $y$，故有限和可表示整个 $F^n$，映射满射。若 $a=(a_{ij})$ 左乘 $B^n$，则
+$$
+W((ab)\otimes y)_i=\sum_j\sigma(a_{ij})\sigma(b_j)y,
+$$
+所以在此酉同构下 $a\otimes1$ 就是矩阵 $[\sigma(a_{ij})]$ 作用于 $F^n$。
+
+</div>
+
+<div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
+
+**79.4 解。** 由内积定义，
+$$
+\langle\xi\otimes\eta,\xi\otimes\eta\rangle_C
+=\langle\eta,\sigma(\langle\xi,\xi\rangle_B)\eta\rangle_C
+=\Psi(\Phi(1_{\mathcal A})).
+$$
+两映射均含幺时该值为 $1_C$，故范数平方为一，范数为一。一般情形中该值仍正，但范数不必为一；若 $\Phi=0$ 则 $\xi$ 本身为零（因自内积零），张量向量也为零，内积为零。
+
+</div>
+
+<div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
+
+**79.5 解。** 对 $\Phi(\lambda)=\lambda1_B$，取 $E_\Phi=B$，内积 $x^*y$、左作用标量乘法、循环向量 $1_B$。因为循环向量的右 $B$ 倍数就是整个 $B$，它最小。对 $\Psi(b)=\frac12\operatorname{Tr}(b)$，取 $E_\Psi=M_2(\mathbb C)$，内积 $\frac12\operatorname{Tr}(x^*y)$、左作用矩阵乘法、循环向量 $1_B$；此内积正定且有限维完备，左矩阵作用伴随为共轭转置，且左倍数生成整个矩阵空间，故最小。两模内张量 $B\otimes_B E_\Psi$ 由练习 79.1 等同于 $E_\Psi$，复维数为四，循环张量向量 $1_B\otimes1_B$ 对应矩阵单位 $1_B$。复合为 $\Psi(\Phi(\lambda))=\lambda$，其最小循环模为 $\mathbb C$，维数一。张量后左代数和右代数都为标量，所以循环张成在四维模中只包含单位矩阵的一维线性空间，严格小于整个张量模。
+
+</div>
+
+## 第八十章
+
+<div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
+
+**80.1 解。** $E^{\otimes n}\cong\mathcal A$ 由连续乘法逐次利用练习 79.2 得出；例如 $x_1\otimes\cdots\otimes x_n$ 对应 $x_1\cdots x_n$，保持正确乘法次序及内积。从次数零开始取这些标准模的可数直和，即得 $H_{\mathcal A}$（仅将指标重新起为零）。于是 $T_x(a_0,a_1,\ldots)=(0,xa_0,xa_1,\ldots)$，伴随为 $(b_0,b_1,\ldots)\mapsto(x^*b_1,x^*b_2,\ldots)$。对 $x=1$ 是右移。
+
+</div>
+
+<div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
+
+**80.2 解。** 由于 $\langle e_i,e_j\rangle=\delta_{ij}1$，命题 80.3 给
+$$
+T_{e_i}^*T_{e_j}=\delta_{ij}1_{\mathcal F(E)}.
+$$
+每个伴随都杀掉真空层，故 $T_{e_i}^*\Omega=0$。对长度 $n$ 的字 $\mu=(i_1,\ldots,i_n)$，记 $S_\mu=T_{e_{i_1}}\cdots T_{e_{i_n}}$。则 $S_\mu^*S_\nu=T_{e_{i_n}}^*\cdots T_{e_{i_1}}^*T_{e_{j_1}}\cdots T_{e_{j_n}}$，依次由内侧比较 $i_1,j_1$，若不同则为零，相同则消去首对继续比较。最终为 $\delta_{\mu\nu}1$。因此这些字产生算子均等距且等长异字的值域正交。空字对应单位。
+
+</div>
+
+<div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
+
+**80.3 解。** 定义中 $\pi_\infty(a)$ 在第 $n$ 层的作用是 $\varphi_n(a)$，没有次数之间的混合。它在 $\Omega$ 上给 $(a,0,\ldots)$，所以 $\langle\Omega,\pi_\infty(a)\Omega\rangle=1^*a=a$。$T_x\Omega$ 只在一次层有分量 $x$，因直和内积中不同次数正交，$\langle\Omega,T_x\Omega\rangle=0$。若 $\pi_\infty(a)=0$，第一项内积就强制 $a=0$。因此真空层已经保证 Fock 表示忠实，与 $E$ 上的原左作用是否忠实无关。
+
+</div>
+
+<div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
+
+**80.4 解。** 自内积 $(|x|^2,0)$ 正且正定，范数为 $|x|$；右模性和伴随对称直接成立，所以 $E$ 完备。左乘第二坐标是含幺星同态到可伴随算子，因为标量乘法的伴随为共轭乘法。取 $p=(1,0)$，则 $xp=x$ 对每个 $x$ 成立，但 $\varphi(p)y=0$ 对每个 $y$ 成立。因此平衡关系给 $x\otimes y=xp\otimes y=x\otimes\varphi(p)y=0$。全部代数张量为零，故二次层和其后全部高次层均为零，Fock 模只有 $\mathcal A\oplus E$ 两层。
+
+</div>
+
+<div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
+
+**80.5 解。** 由产生关系，
+$$
+T_x^*T_yT_z\Omega=\pi_\infty(\langle x,y\rangle)T_z\Omega.
+$$
+在一次层的值为 $\varphi(\langle x,y\rangle)z$，其余层零。再利用 $(T_xT_y)^*=T_y^*T_x^*$ 及第一项结果，
+$$
+T_y^*T_x^*T_zT_w\Omega
+=T_y^*\bigl(\varphi(\langle x,z\rangle)w\bigr).
+$$
+于是答案在真空层为 $\langle y,\varphi(\langle x,z\rangle)w\rangle\in\mathcal A$。这正是两个二次张量的内积；不能将 $\langle x,z\rangle$ 当成可与其余因子随意交换的复数。
+
+</div>
+
+## 第八十一章
+
+<div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
+
+**81.1 解。** 在标准模中 $\theta_{1,1}x=1\langle1,x\rangle=x$，故 $\{1\}$ 为有限框架。由练习 80.1，$S=T_1$ 为右移，命题 81.1 给 $1-SS^*=P_0$，而命题 80.3 给 $S^*S=1$。商中 $P_0$ 变为零，所以 $\overline S\overline S^*=\overline S^*\overline S=1$。该例每个次数层都是非零的 $\mathcal A$，故由 81.2 节的判据商不是零代数，$\overline S$ 确为非零商的酉元。
+
+</div>
+
+<div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
+
+**81.2 解。** $\sum_i\theta_{e_i,e_i}=1_E$，所以命题 81.1 给 $1-\sum_i T_{e_i}T_{e_i}^*=P_0$。另一方面命题 80.3 给 $T_{e_i}^*T_{e_j}=\delta_{ij}1$。取商后真空投影消失，便得到两条所求关系。因为 $r\ge1$，练习 80.2 中字 $S_{1\cdots1}=T_{e_1}^n$ 是等距，其作用于单位真空向量所得的第 $n$ 层向量范数为一，故每个次数层非零。由 81.2 节商非零结论，它的单位非零。
+
+</div>
+
+<div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
+
+**81.3 解。** 在标准无限列中，$S^n\Omega=e_n$，其中 $e_n$ 是第 $n$ 次坐标的单位列。故
+$$
+S^nP_0(S^m)^*=S^n\theta_{\Omega,\Omega}(S^m)^*=\theta_{e_n,e_m}.
+$$
+这只把输入的第 $m$ 次坐标值放到第 $n$ 次，其余坐标为零。记这个算子为 $F_{nm}$，则 $F_{nm}F_{k\ell}=\delta_{mk}F_{n\ell}$，$F_{nm}^*=F_{mn}$，均由秩一乘积公式或直接逐坐标计算得到。
+
+</div>
+
+<div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
+
+**81.4 解。** 由生成元的规范权重，$\pi_\infty(a)T_xT_y^*$ 的次数权重为 $0+1-1=0$，$T_x^*\pi_\infty(b)$ 的权重为 $-1$，$T_xT_y$ 的权重为 $2$。归一化圆周测度下 $\int z^k\,dz=0$ 对非零整数 $k$ 成立，而 $k=0$ 时为一。所以
+$$
+\mathbb E_\gamma(\pi_\infty(a)T_xT_y^*)=\pi_\infty(a)T_xT_y^*,\qquad
+\mathbb E_\gamma(T_x^*\pi_\infty(b))=0,\qquad
+\mathbb E_\gamma(T_xT_y)=0.
+$$
+这三式是按总次数权重判断，而不是按单项式的字面长度判断。
+
+</div>
+
+<div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
+
+**81.5 解。** 在该模 $E=\mathbb C$ 中取 $\eta=1$，有 $\langle\eta,x\rangle=(x,0)$，因此 $\theta_{\eta,\eta}x=\eta(x,0)=x$，故为单向量框架。由练习 80.4，$\mathcal F(E)=\mathcal A\oplus E$。其中 $\Omega=(1,0)$ 和 $\widehat\eta=(0,\eta)$ 的两份秩一算子分别是两直和分量的投影，故它们的和为模恒等算子。这给出 Fock 模有限框架并说明 $1\in\mathcal K(\mathcal F(E))$。由定理 81.2，模紧代数是 Fock Toeplitz 代数的双边理想；含单位的双边理想必为全代数，故具体商为零。这并不反驳练习 81.2，因为本例只有有限多个非零次数层。
+
+</div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+**82.1 解。** 令 $p=(1,0)\ne0$，$S$ 在标准模 $X=\mathcal A$ 上为左乘 $p$，所以也是非零正交投影。由练习 79.1，$X\otimes_\mathcal A E\cong E$，识别映射为 $a\otimes y\mapsto\varphi(a)y$。在此识别下，$(S\otimes1)(a\otimes y)=(pa)\otimes y$ 对应 $\varphi(pa)y=\varphi(p)\varphi(a)y=0$，因为原左作用只读取第二分量。因此它是零算子，证实忠实性假设的作用。
+
+</div>
+
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+**82.2 解。** 单层标准列内积为 $\langle e_i,e_j\rangle=\delta_{ij}1$，且 $\sum_i\theta_{e_i,e_i}=1_E$。对长度 $n$ 的标准张量字，内积按从第一因子到最后的递归计算。第一因子相异时中间代数元素为零，内积为零；相同时该元素为单位，递归到后一层的标准字。因此两字的内积恰为 Kronecker δ 乘单位。命题 82.2 保证这些字构成有限框架，所以它们的右倍数线性张成整个张量模。令 $e_\mu$ 表示标准字，映射 $(a_\mu)\mapsto\sum_\mu e_\mu a_\mu$ 保持内积且满射，因此 $E^{\otimes n}\cong\mathcal A^{r^n}$。由命题 68.4，$K_n\cong M_{r^n}(\mathcal A)$。$n=0$ 约定只有空字，对应 $K_0\cong\mathcal A$。
+
+</div>
+
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+**82.3 解。** 每个次数层都与 $\mathcal A$ 同构，且 $a\in K_n\cong\mathcal A$ 代表左乘 $a$。$j_n(a)$ 把次数低于 $n$ 的坐标置零，对所有次数 $\ell\ge n$ 的坐标 $\xi_\ell$ 左乘 $a$。而在相同识别下 $\alpha_n(a)=a$。故 $j_n(a)-j_{n+1}(a)$ 仅在第 $n$ 次坐标有左乘 $a$ 的作用，即 $\theta_{e_n a,e_n}$，这是模秩一算子，当然模紧。
+
+</div>
+
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+**82.4 解。** 由上一题，每个 $K_n\cong\mathcal A$，而 $\alpha_n$ 在此识别下恒等。故递增极限还是 $\mathcal A$，其在商中由基础代数的忠实像识别。记 $S=T_1$，对任意次数 $n$ 和 $x,y\in E^{\otimes n}\cong\mathcal A$，有 $T^{(n)}_x=S^n\pi_\infty(x)$。$S$ 与逐坐标左乘交换，在商中 $S$ 化为酉，故
+$$
+\overline T^{(n)}_x(\overline T^{(n)}_y)^*
+=\overline S^n \overline\pi(xy^*)\overline S^{*n}
+=\overline\pi(xy^*).
+$$
+因此全部同次词已经落入基础代数的像，符合核代数的识别。
+
+</div>
+
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+**82.5 解。** 在内侧先利用 $T_y^*T_z=\pi_\infty(\langle y,z\rangle)$，得到
+$$
+T_xT_y^*T_zT_w^*
+=T_x\pi_\infty(\langle y,z\rangle)T_w^*
+=T_{x\langle y,z\rangle}T_w^*.
+$$
+最后一步为右模作用关系 $T_x\pi_\infty(a)=T_{xa}$。该结果的产生向量中是 $x$ 右乘代数内积，而不能将这一内积无条件移到 $x$ 左侧。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+**83.1 解。** Toeplitz 关系以及 $C^*$ 恒等式给
+$$
+\|t(x)\|^2=\|t(x)^*t(x)\|
+=\|\pi(\langle x,x\rangle)\|\le\|\langle x,x\rangle\|=\|x\|^2.
+$$
+故 $\|t(x)\|\le\|x\|$，若 $\pi$ 忠实还得到等号。对于指定字，范数次乘性和星同态收缩性给出
+$$
+\|\pi(a_1)t(x)t(y)^*\pi(a_2)\|
+\le\|a_1\|\|x\|\|y\|\|a_2\|.
+$$
+右侧只依赖于所给生成元，故对所有表示一致成立；这正是普遍范数可取有限上确界的原因。
+
+</div>
+
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+**83.2 解。** $t_2(\eta_i\otimes\eta_j)=t(\eta_i)t(\eta_j)$，所以有限求和
+$$
+\begin{aligned}
+\sum_{i,j}t_2(\eta_i\otimes\eta_j)t_2(\eta_i\otimes\eta_j)^*
+&=\sum_i t(\eta_i)\left(\sum_jt(\eta_j)t(\eta_j)^*\right)t(\eta_i)^*\\
+&=\sum_i t(\eta_i)t(\eta_i)^*=1_D .
+\end{aligned}
+$$
+两次单位替换分别使用单层有限框架的协变关系。这里不要求 $t(\eta_i)$ 具有正交值域，框架不一定正交。
+
+</div>
+
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+**83.3 解。** 由高次 Toeplitz 关系及右模性，
+$$
+t_n(x)t_n(y)^*t_n(z)t_n(w)^*
+=t_n(x)\pi(\langle y,z\rangle)t_n(w)^*
+=t_n(x\langle y,z\rangle)t_n(w)^*.
+$$
+模紧秩一算子满足 $\theta_{x,y}\theta_{z,w}=\theta_{x\langle y,z\rangle,w}$。在 $J_n$ 的秩一实现下正好得到上式，所以两个乘法规则相容。
+
+</div>
+
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+**83.4 解。** 取标准正交基 $(e_i)_{i=1}^r$，基础表示只能是 $\pi(\lambda)=\lambda1_D$。令 $s_i=t(e_i)$，则 Toeplitz 内积关系恰为 $s_i^*s_j=\delta_{ij}1_D$；这说明每个 $s_i$ 等距且异 $i$ 的值域正交。而协变关系为 $\sum_i s_i s_i^*=1_D$。反之给定这些等距元，令 $t(x)=\sum_i x_i s_i$，直接验证内积、标量左右作用、协变式，便得到上述对应表示。若代数由这些 $s_i$ 生成，存在范数连续规范作用 $s_i\mapsto zs_i$，且 $D$ 非零使标量表示忠实，那么定理 83.3 保证从普遍协变代数的映射为同构。特别地本章的有限模推广在此恢复第23章的 Cuntz 型关系和规范唯一性。
+
+</div>
+
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+**83.5 解。** $\mathcal A=E=\mathbb C$，在 $D=\mathbb C$ 中取 $\pi(\lambda)=\lambda$，$t(x)=x$。有 $t(x)^*t(y)=\bar x y=\pi(\langle x,y\rangle)$，左右标量作用相容，且 $t(1)t(1)^*=1$，所以是协变表示。$\pi$ 显然忠实。普遍代数中的 $s=t_u(1)$ 为酉元，且 $s\ne1$：若 $s=1$，规范作用固定 $1$，却应将 $s$ 送为 $zs=z1$ 对任意 $z\in\mathbb T$ 成立，取 $z=-1$ 矛盾。因此 $s-1$ 是一个非零元素，而该协变表示的普遍映射将其送到 $1-1=0$，故不忠实。缺少的是对应生成代数上的规范作用；在标量代数中不存在把单位送到非平凡圆周倍数的含幺星自同构。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+**84.1 解。** $d=1$ 意味每个点有且仅有一个原像，$\sigma$ 连续双射；紧空间到 Hausdorff 空间的连续双射为同胚。因此
+$$
+\langle\xi,\eta\rangle(y)
+=\overline{\xi(\sigma^{-1}(y))}\eta(\sigma^{-1}(y)).
+$$
+对框架向量常函数 $1$，$(1\langle1,\xi\rangle)(x)=\langle1,\xi\rangle(\sigma(x))=\xi(x)$，故 $\theta_{1,1}=1_E$。定义 $W:E\to\mathcal A$，$W\xi=\xi\circ\sigma^{-1}$，则 $W(\xi a)=(W\xi)a$，由内积表达式见它保持内积，并且逆为 $b\mapsto b\circ\sigma$。所以这是标准右模的酉同构。在此识别下左作用由函数 $a\circ\sigma^{-1}$ 的左乘给出。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+**84.2 解。** 若 $x^2=y$，两原像为 $x,-x$。由于 $|x|=1$，
+$$
+\langle\xi,\xi\rangle(y)=|1+x|^2+|1-x|^2=4.
+$$
+所以 $\|\xi\|_E=2$。一致范数 $\sup_{|z|=1}|1+z|=2$（在 $z=1$ 达到），恰也为二。虽在此函数上两范数相等，但这不是一般恒等式，例如常函数 $1$ 的模范数为 $\sqrt2$、一致范数为一。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+**84.3 解。** 因纤维包含 $d$ 个点，$\langle1,1\rangle=d\cdot1$，故 $\|\xi\|_E=\sqrt d$。张量内积为
+$$
+\langle1\otimes1,1\otimes1\rangle
+=\langle1,\varphi(d\cdot1)1\rangle=d^2\cdot1,
+$$
+所以 $\|\xi\otimes\eta\|=d$。也可用定理 84.3：$W(1\otimes1)=1$，而 $\sigma^2$ 的每个纤维有 $d^2$ 个点，给出同样答案。对这里的常函数，纯张量范数界恰达到等号。
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+**84.4 解。** 固定 $y$。对某个 $\alpha$，若 $\chi_\alpha(y)=0$，这组框架向量在全部纤维点上为零；否则每个片 $W_{\alpha,j}$ 有恰好一个纤维点，其上 $|\eta_{\alpha,j}|^2=\chi_\alpha(y)$，所以 $\langle\eta_{\alpha,j},\eta_{\alpha,j}\rangle(y)=\chi_\alpha(y)$。对 $j=1,\ldots,d$ 求和得 $d\chi_\alpha(y)$，再对 $\alpha$ 求和为 $d$。这个证明只使用覆盖片性质以及 $\sum_\alpha\chi_\alpha=1$，完全不要求框架正交；不同 $\alpha$ 的框架向量可能在同一纤维有重叠。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+**84.5 解。** 对 $k<d-1$，逐点左乘坐标给 $\varphi(z)\eta_k=\eta_{k+1}$。而对于最后一项，$\varphi(z)\eta_{d-1}=d^{-1/2}z^d=\eta_0\cdot z$，这里右模乘 $z$ 恰在 $\sigma(x)=x^d$ 处取值。故左作用矩阵在第 $k$ 列（$0\le k<d-1$）的第 $k+1$ 行放 $1$，最后一列的首行放坐标函数 $z$，其余为零，即带末端相位的循环置换矩阵。每列恰有一个酉系数，不同列在不同行，故矩阵的共轭转置乘它和它乘共轭转置都为单位。$d=1$ 时矩阵就是单个酉函数 $z$。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+**85.1 解。** 沿三次单位根相位的纤维平均，$-4$ 不被三整除，故 $L(z^{-4})=0$。$6=3\cdot2$，所以 $L(z^6)(y)=y^2$，即 $L(z^6)=z^2$。再拉回 $\alpha$ 得 $\alpha L(z^6)(x)=(x^3)^2=x^6$。此外 $L(z)=L(z^{-1})=0$，但 $L(zz^{-1})=L(1)=1$，所以 $L$ 不是乘法映射。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+**85.2 解。** $V_i=U^iS$ 都等距且值域投影为 $P_i=V_iV_i^*$。由假设 $\sum_iP_i=1$，各 $P_i$ 为正交投影。对固定 $i$，$\sum_{j\ne i}P_iP_jP_i=0$，每项正，故每项为零，继而 $P_jP_i=0$。因此若 $i\ne j$，$V_i^*V_j=V_i^*P_iP_jV_j=0$。而 $i=j$ 时 $V_i^*V_i=S^*S=1$。这同时说明第三条关系可以看成正交等距族的值域投影和为单位。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+**85.3 解。** $-5=2(-3)+1$，所以由命题 85.3 中的整数除法计算 $S^*U^{-5}S=0$。$-4=2(-2)+0$，故 $S^*U^{-4}S=U^{-2}$。第一条关系对负整数成立，$SU^{-3}=U^{-6}S$。纤维平均 $L$ 在奇数指数上给零，在偶数指数上将指数除以二；$\alpha$ 则将指数乘以二。这三个答案分别与 $S^*\pi(a)S=\pi(L(a))$ 及 $S\pi(a)=\pi(\alpha(a))S$ 一致。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+**85.4 解。** 二次覆盖的标准框架为 $\eta_0(z)=1/\sqrt2$、$\eta_1(z)=z/\sqrt2$。因为 $t(\xi)=\sqrt2\,\pi(\xi)S$，其产生元分别为 $S$ 与 $US$。于是
+$$
+(US)(US)=U(SU)S=U^3S^2,\qquad
+S(US)=(SU)S=U^2S^2.
+$$
+因 $z\mapsto z^4$ 对应的四元框架为 $z^k/2$（$0\le k<4$），这两个结果也可理解为二次覆盖框架中指数为三和二的产生字。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+**85.5 解。** $d=1$ 时每个 $y$ 的唯一原像为 $\sigma^{-1}(y)$，故 $L(a)(y)=a(\sigma^{-1}(y))$。$\alpha(a)=a\circ\sigma$ 现在是自同构，且 $L=\alpha^{-1}$。由练习 84.1，框架为常函数 $1$，所以协变关系给 $SS^*=1$，此外 $S^*S=1$，它为酉。由 $S\pi(a)=\pi(\alpha(a))S$ 得
+$$
+S\pi(a)S^*=\pi(\alpha(a)).
+$$
+于是整数 $n\mapsto S^n$ 是酉表示，协变作用为 $n\mapsto\alpha^n$；转移关系 $S^*\pi(a)S=\pi(\alpha^{-1}(a))$ 由该等式自动推出。不再有额外约束，所有自同构的协变酉表示都能满足覆盖关系，故普遍生成代数正是对应整数群作用的全交叉积。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+**86.1 解。** 第1层已按标准右模识别，所以命题 86.1 的公式给
+$$
+W(\xi\otimes\eta)=\beta^{-1}(\xi)\eta.
+$$
+左作用在第一因子，$\varphi(a)\xi=\beta^{-1}(a)\xi$。于是
+$$
+W(\varphi(a)\xi\otimes\eta)
+=\beta^{-1}(\beta^{-1}(a)\xi)\eta
+=\beta^{-2}(a)W(\xi\otimes\eta).
+$$
+因此左作用变为左乘 $\beta^{-2}(a)$，如所求。乘法次序始终是扭转后的第一因子在左，第二因子在右。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+**86.2 解。** 对 $x=(x_n)_{n\ge0}$，$S^*D_\beta(a)x$ 的第 $n$ 个坐标是 $\beta^{-(n+1)}(a)x_{n+1}$，这也正是 $D_\beta(\beta^{-1}(a))S^*x$ 的第 $n$ 坐标。因此 $S^*D_\beta(a)S=D_\beta(\beta^{-1}(a))$，用了 $S^*S=1$。另一方面，
+$$
+SD_\beta(a)S^*=D_\beta(\beta(a))SS^*
+=D_\beta(\beta(a))(1-P_0).
+$$
+第二式无法在原单边空间上消掉 $P_0$；只有商中该投影为零才得到完整的自同构实现。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+**86.3 解。** $(S^*)^m$ 把原第 $m$ 次坐标 $x_m$ 移到真空位；$P_0$ 保留它而删除其他坐标。$D_\beta(a)$ 在真空位作用为左乘 $a$，随后 $S^n$ 把 $ax_m$ 放到第 $n$ 位。因此该算子只从第 $m$ 个输入坐标向第 $n$ 个输出坐标左乘 $a$，其余位置全为零。它恰是 $\theta_{e_n a,e_m}$，其中标准列以次数零为起点。特别地全部单项矩阵算子都由真空投影生成。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+**86.4 解。** 取 $X=U,Y=U^{-1}$ 时，$PXY P$ 在单边列模上为单位，而 $PX PYP$ 限制为 $SS^*=1-P_0$，故缺陷恰为 $P_0$。交换二者后，$PXY P$ 仍为单位，但两份压缩相乘为 $S^*S=1$，缺陷为零。这说明压缩缺陷取决于因子的顺序。第一种次序中从真空位向负次数移动再返回的部分被中间投影遗漏，第二种次序没有此问题。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+**86.5 解。** $\beta=\operatorname{id}$ 时，$D_\beta(a)$ 是在每个坐标上都左乘 $a$ 的常对角算子；$S$ 仍是右移且与 $D_\beta(a)$ 交换。商中 $\bar S$ 为酉，与基础表示 $\bar D_\beta(\mathcal A)$ 交换。由连续函数演算，任意这样一个酉元给出 $C(\mathbb T)$ 的含幺表示，把坐标函数送为该酉元；此表示的像与基础代数的像交换。于是平凡自同构的全交叉积所普遍规定的协变表示，恰等价于 $\mathcal A$ 与 $C(\mathbb T)$ 的两份含幺交换表示。后者正是最大张量积的普遍性质，故两代数的普遍同态在生成元上互逆，得到 $\mathcal A\otimes_{\max}C(\mathbb T)$。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+**87.1 解。** 从左端开始，通过第一个 $S_2$ 得
+$$
+\begin{aligned}
+\pi(a)S_2S_1S_2
+&=S_2\pi(\alpha_2(a))S_1S_2\\
+&=S_2S_1\pi(\alpha_1(\alpha_2(a)))S_2\\
+&=S_2S_1S_2\pi((\alpha_2\circ\alpha_1\circ\alpha_2)(a)).
+\end{aligned}
+$$
+对示例的坐标函数 $u$，依次为 $\alpha_2(u)=u^2$，$\alpha_1(u^2)=e^{2i\theta}u^2$，$\alpha_2(e^{2i\theta}u^2)=e^{2i\theta}u^4$。故最后系数为 $\pi(e^{2i\theta}u^4)$。这来自字母次序实际规定的复合，而不是可以交换的指数计数。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+**87.2 解。** 由定理 87.3，末字母分组后，两个块分别为
+$$
+\begin{pmatrix}0&\alpha_1(b)\\0&0\end{pmatrix},
+\qquad
+\begin{pmatrix}0&\alpha_2(b)\\0&0\end{pmatrix}.
+$$
+第一层矩阵 $B$ 在普遍代数中实现为 $S_1\pi(b)S_2^*$。插入 $\sum_jS_jS_j^*=1$ 并移动 $\pi(b)$，
+$$
+S_1\pi(b)S_2^*
+=\sum_{j=1}^2 S_{1j}\pi(\alpha_j(b))S_{2j}^*.
+$$
+这正是在末字母为 $j$ 的块内，仅有第一行第二列的矩阵元素 $\alpha_j(b)$，与上述矩阵完全一致。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+**87.3 解。** 第 $n$ 层有 $r^n$ 份标准列，因此
+$$
+K_n\cong M_{r^n}(M_d(\mathbb C))\cong M_{dr^n}(\mathbb C).
+$$
+各端同态恒等，所以末字母重新排序后，嵌入 $K_n\to K_{n+1}$ 为 $B\mapsto\operatorname{diag}(B,\ldots,B)$，重复 $r$ 次。它保持单位、乘法和范数。由定理 87.3，核代数为这些有限维矩阵代数经嵌入后的并的范数闭包，因此是 AF 代数。若 $r=1$，每层都是 $M_d(\mathbb C)$，嵌入恒等，极限就是该矩阵代数本身。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+**87.4 解。** 利用 $S_i^*S_j=\delta_{ij}1$，从靠近乘积中央的首字母对开始依次消去。如果 $\nu=\mu\lambda$，则 $S_\mu^*S_\nu=S_\mu^*S_\mu S_\lambda=S_\lambda$；如果 $\mu=\nu\lambda$，则 $S_\mu^*S_\nu=S_\lambda^*S_\nu^*S_\nu=S_\lambda^*$。两字相等时 $\lambda$ 为空字，两条公式都给单位。若二者均非对方前缀，则在某一共同位置出现不同字母且之前的字母都相等，逐对消去后在此位置得到零。因此 $S_\mu^*S_\nu=0$。这里没有插入任何基础代数系数，故没有额外扭转。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+**87.5 解。** 规范作用固定 $\pi(a)$，而每个 $S_i$ 乘同一个 $z\in\mathbb T$，其伴随乘 $\bar z$。因此
+$$
+\gamma_z(S_\mu\pi(a)S_\nu^*)=z^{|\mu|-|\nu|}S_\mu\pi(a)S_\nu^*.
+$$
+当 $|\mu|=3,|\nu|=2$，指数为一，圆周平均为零；若两字等长，指数为零，平均等于原元素。端同态只决定移动 $\pi(a)$ 穿过字时的系数变换，而 $\pi(a)$ 本身的规范权重为零，所以复合端同态的次序不会改变总次数差。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+**88.1 解。** 单边右移满足 $S^*S=1_H$、$SS^*=1_H-P_1$，其中 $P_1=\theta_{e_1,e_1}$ 为首坐标投影。故在模紧商里 $q(S)^*q(S)=q(S)q(S)^*=1$，$q(S)^*=q(S^*)$ 是其逆。同理 $q(S)$ 是 $q(S^*)$ 的逆。两份算子因此都模 Fredholm；选择对方为参数逆时，一侧乘积没有缺陷，另一侧缺陷为 $-P_1$，模紧。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+**88.2 解。** $T-1_H$ 仅在首坐标出现左乘 $a-1$ 的算子，是秩一算子 $\theta_{e_1(a-1),e_1}$，所以 $q(T)=1$，$T$ 模 Fredholm。若 $Tx=0$，则首坐标函数满足 $t x_1(t)=0$，对 $t>0$ 得 $x_1(t)=0$，连续性给 $x_1(0)=0$；其余坐标本来就是 $x_j=0$，故核为零。
+
+但是首坐标值域为 $a\mathcal A$。令 $f(t)=\sqrt t$，它不是 $a\mathcal A$ 的元素，因为若 $f=ag$ 则 $g(t)=1/\sqrt t$ 对 $t>0$，不能连续延拓至零。另一方面 $g_\varepsilon(t)=\sqrt t/(t+\varepsilon)$ 是连续函数，$a g_\varepsilon\to f$ 一致（例如误差 $\varepsilon\sqrt t/(t+\varepsilon)\le\sqrt{\varepsilon}/2$）。于是标准列 $(a g_\varepsilon,0,\ldots)$ 属于值域，并收敛至不在值域的 $(f,0,\ldots)$，所以值域不闭。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+**88.3 解。** $R=(T,i_1)$，故 $RR^*=TT^*+P_1$。由于 $T$ 自伴，其首坐标对角系数为 $t$、其他为单位，$RR^*$ 的首坐标对角系数为 $t^2+1$，其他为单位，因此 $RR^*\ge1_H$，存在有界对角逆。直接看 $R(x,b)=0$，对 $j\ge2$ 必有 $x_j=0$，且 $b=-a x_1$。故
+$$
+\ker R=\{((g,0,\ldots),-ag):g\in\mathcal A\}.
+$$
+这个模与 $\mathcal A$ 代数同构；更具体地取 $g=(1+a^*a)^{-1/2}h$，则核向量的自内积为 $h^*h$，得到酉模同构。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+**88.4 解。** $RQ=1_Y$，且 $(QR)^*=R^*(RR^*)^{-1}R=QR$，$(QR)^2=Q(RQ)R=QR$。所以 $QR$ 与 $1_X-QR$ 是互补自伴投影。$QR$ 的像为 $QY$：一方向由公式，另一方向由 $QRQy=Qy$。$1_X-QR$ 的像为 $\ker R$，因为 $R(1_X-QR)=0$，且在核上该算子是恒等。因此 $X=QY\oplus\ker R$ 为正交直和。$Q$ 为有界右逆但不必等距；这里的正交性来自投影而非对 $Q$ 范数的额外假设。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+**88.5 解。** 若模紧算子 $K$ 在 $\mathcal L(H_\mathcal A)$ 中可逆，则 $1_H=K^{-1}K$ 属于模紧双边理想，与第七十章恒等非紧的结论矛盾。若增广核投影恰等于源模的恒等投影，而它又模紧，则源模恒等是模紧的。将其压缩到标准无限列直和分量，秩一算子的压缩仍是该分量上的秩一算子，取范数极限即得此分量的恒等模紧，仍矛盾。事实上满射到非零标准模的核也不可能是整个源模。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+**89.1 解。** 若 $T$ 可逆，则可选空增广 $R=T$，核为零，故指数为零。对任意模紧 $K$，$q(1_H+K)=1$，因此是 Fredholm。定理 89.2 由模紧扰动不变性给 $\operatorname{ind}_{\mathcal A}(1_H+K)=\operatorname{ind}_{\mathcal A}(1_H)=0$。即使 $1_H+K$ 不可逆，指数仍然为零；例如 $K=-P_1$ 时有非零有限坐标核，却仍满足这个结论。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+**89.2 解。** 选 $R=(T,i_1)$。练习 88.3 已证它满射且 $\ker R\cong\mathcal A$，因此
+$$
+\operatorname{ind}_{\mathcal A}(T)
+=[\mathcal A]-[\mathcal A]=0.
+$$
+虽然原来的 $T$ 核为零，却不满射，其值域甚至不闭，不能直接取空增广来使用指数定义。原核的类也不能单独确定一般 Fredholm 指数；例如单边右移同样具有零核，却有负的单位投影类作为指数。此题通过增广核减去自由增广类才得到合法结论。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+**89.3 解。** 商中 $q(T)^*$ 可逆，所以 $T^*$ Fredholm。$q(T^*T)=q(T)^*q(T)$ 为正可逆元，存在 $\delta>0$ 使它不小于 $\delta1$。令 $T_t=(1-t)T^*T+t1_H$，$0\le t\le1$。商中
+$$
+q(T_t)\ge ((1-t)\delta+t)1\ge\min(\delta,1)1>0,
+$$
+故全程 Fredholm。由连续路径不变性，$\operatorname{ind}_{\mathcal A}(T^*T)=0$。再由乘法公式，$0=\operatorname{ind}_{\mathcal A}(T^*)+\operatorname{ind}_{\mathcal A}(T)$，即二者相反。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+**89.4 解。** 取 $p=1$ 的单向量块，$T_p=S$。命题 89.4 给 $\operatorname{ind}(S)=-[1]=-1$，$\operatorname{ind}(S^*)=1$（使用复矩阵秩坐标识别 $K_0(\mathbb C)$）。乘法公式随即给出
+$$
+\operatorname{ind}(S^n)=-n,\qquad
+\operatorname{ind}((S^*)^m)=m,\qquad
+\operatorname{ind}((S^*)^mS^n)=m-n.
+$$
+$m$ 或 $n$ 为零时，相应幂为恒等，公式自然包含。最后一式也不要求先决定两份移位是否相互抵消或哪一侧保留缺陷。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+**89.5 解。** 有限投影矩阵的两个标量分量分别用秩分类，因此 $K_0(\mathbb C\oplus\mathbb C)\cong\mathbb Z^2$，$[p]=(1,0)$、$[q]=(0,1)$。命题 89.4 于是给
+$$
+\operatorname{ind}(T_p)=(-1,0),\qquad
+\operatorname{ind}(T_q)=(0,-1).
+$$
+由伴随变号和乘法公式，
+$$
+\operatorname{ind}(T_p^*T_q)=(1,-1).
+$$
+两分量的指数分别记录第一中心分量和第二中心分量上的移位缺陷，不能以它们的和零来替换有序对本身。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+**90.1 解。** 第八十九章已知 $\operatorname{ind}_{\mathcal A}(S)=-[1_\mathcal A]$。故 $\partial_{\mathrm{ind}}([u])=-[1_\mathcal A]$。稳定酉群的乘法对应加法，所以对任意整数 $k$ 有 $[u^k]=k[u]$，因此
+$$
+\partial_{\mathrm{ind}}([u^k])=-k[1_\mathcal A].
+$$
+具体地，对 $k\ge0$ 可取 $S^k$ 为提升；若 $k=-m<0$，取 $(S^*)^m$ 为提升，因为在模紧商中 $q(S^*)=q(S)^*=u^{-1}$。$k=0$ 为单位，指数零。
+
+</div>
+
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+**90.2 解。** 选择提升 $U$。它在 $H^m$ 上为酉，因此可逆，指数为零，所以 $\partial_{\mathrm{ind}}([u])=0$。若另有提升 $T$，有 $q^{(m)}(T-U)=0$，即 $T-U$ 模紧。虽然 $T$ 可能不可逆，但它仍 Fredholm，且定理 89.2 给 $\operatorname{ind}_{\mathcal A}(T)=\operatorname{ind}_{\mathcal A}(U)=0$，不会改变商稳定酉类的指数。
+
+</div>
+
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+**90.3 解。** 取 $T\oplus1_{H^r}$，其商像为 $\operatorname{diag}(u,1_r)$。命题 90.1 的块直和公式给
+$$
+\operatorname{ind}_{\mathcal A}(T\oplus1_{H^r})
+=\operatorname{ind}_{\mathcal A}(T)+\operatorname{ind}_{\mathcal A}(1_{H^r})
+=\operatorname{ind}_{\mathcal A}(T).
+$$
+所以补单位矩阵不改变指数。同时定义允许所有 $H^{m+r}$ 按酉坐标重排识别为标准模，这种识别也不改变有限增广所得核类。因此不同大小的稳定代表可合法比较。
+
+</div>
+
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+**90.4 解。** 在含幺代数 $M_m(Q)$ 本身应用命题 76.3：令 $w=u^*v$，$\|1-w\|<2$ 排除谱点 $-1$，所以存在自伴 $h=\arg(w)$ 使 $w=e^{ih}$。商中路径 $\gamma(t)=u e^{ith}$ 是连接 $u,v$ 的范数连续酉路径。引理 90.2 已证明商路径上的指数局部常值，不需要此路径的酉提升。因此它在整个参数区间恒定，两个端点指数相等。等价地，$u,v$ 已在原大小下同伦，定理 90.3 给同一像。
+
+</div>
+
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+**90.5 解。** 两个 $q(T_p),q(T_r)$ 均酉，故 $u$ 是酉元。练习 89.5 已算出
+$$
+\partial_{\mathrm{ind}}([u])
+=\operatorname{ind}_{\mathcal A}(T_p^*T_r)=(1,-1)
+$$
+在 $K_0(\mathcal A)\cong\mathbb Z^2$ 中。该有序对非零，因此 $[u]$ 不可能为零：若 $[u]=0$，群同态 $\partial_{\mathrm{ind}}$ 必将其映为零。这表明商中并行的两个中心分量能产生不能通过简单加总消去的稳定酉障碍。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+**91.1 解。** 右移 $k$ 次仍是等距算子，故 $V^*V=(S^*)^kS^k=1$，初始缺陷为零。最终投影 $VV^*=S^k(S^*)^k$ 是去掉前 $k$ 个坐标后的投影，所以最终缺陷 $P_k$ 是前 $k$ 个自由坐标的投影，模紧，其像与 $\mathcal A^k$ 酉同构。定理 91.1 给
+$$
+\operatorname{ind}_{\mathcal A}(S^k)=[0]-[\mathcal A^k]=-k[1_\mathcal A].
+$$
+这里只直接计算了投影缺陷，没有使用指数乘法公式。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+**91.2 解。** 因 $P_1$ 自伴且幂等，$V=1-P_1$ 也为自伴投影，所以 $V^*V=VV^*=V$，它是部分等距。两个缺陷均为 $1-V=P_1$，有限坐标投影模紧，故 $V$ Fredholm。两个缺陷像同为 $\mathcal A$，由定理 91.1 得 $\operatorname{ind}_{\mathcal A}(V)=[\mathcal A]-[\mathcal A]=0$。这也是单位的模紧扰动，和第八十九章的扰动不变性一致。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+**91.3 解。** 记坐标函数为 $a(t)=t$。练习 88.3 给 $h=RR^*$ 的首坐标系数 $1+a^2$，其余为单位，所以 $h^{-1/2}$ 的首坐标系数为 $(1+a^2)^{-1/2}$，其余仍为单位。由命题 91.2，
+$$
+W((x_1,x_2,\ldots),b)
+=\left(((1+a^2)^{-1/2}(ax_1+b),x_2,\ldots),0\right).
+$$
+其最终缺陷为额外坐标投影，像为 $\mathcal A$。初始缺陷为增广的核投影，像就是 $\{((g,0,\ldots),-ag):g\in\mathcal A\}$，通过 $g=(1+a^2)^{-1/2}c$ 的识别酉同构于 $\mathcal A$。两份缺陷类均为 $[1_\mathcal A]$，差为零。因此即使原算子首坐标的值域不闭，增广后的部分等距仍有明确的缺陷类。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+**91.4 解。** 令 $p=W^*W,q=Z^*Z$，则二者为互补正交投影；令 $r=WW^*,s=ZZ^*$，也是互补正交投影。部分等距满足 $W=rWp$、$Z=sZq$。于是
+$$
+W^*Z=W^*rsZ=0,\qquad Z^*W=0;
+\qquad
+WZ^*=Wp qZ^*=0,\qquad ZW^*=0.
+$$
+从而 $(W+Z)^*(W+Z)=p+q=1$，$(W+Z)(W+Z)^*=r+s=1$。故 $W+Z$ 为酉。证明同时使用了初始投影互补与最终投影互补；只控制一侧不足以消去所有交叉项。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+**91.5 解。** 令 $i_1:\mathcal A\to H$ 为首坐标包含，重排酉为 $U(x,a)=Sx+i_1a$。因此 $U^*y=(S^*y,i_1^*y)$。展开得到
+$$
+UAU^*=STS^*+SBi_1^*+i_1CS^*+i_1Di_1^*.
+$$
+其余三项均通过有限自由模 $\mathcal A$，是模紧算子（可用该模的单位向量展开为秩一）。所以 $q(UAU^*)=q(S)q(T)q(S)^*$。若 $q(T)$ 酉，则这个商像也为酉，并由定理 76.2 的共轭不变性，它与 $q(T)$ 给出同一个 $K_1(Q)$ 类；无需假设单边右移 $S$ 本身酉，因为 $q(S)$ 已是酉。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+**92.1 解。** 标准坐标按从零起编号，定义 $V_0e_j=e_{2j}$、$V_1e_j=e_{2j+1}$，并逐坐标右模线性延拓。它们保持各自的代数值内积，伴随分别抽取偶、奇坐标，故 $V_i^*V_i=1_H$，两个值域投影 $V_iV_i^*$ 为偶、奇坐标投影，正交且和为 $1_H$。行矩阵 $v=(V_0,V_1)$ 从 $H\oplus H$ 到 $H$，满足 $v^*v=\operatorname{diag}(1,1)$，$vv^*=1$。因此两投影补零后等价，在 $V(L)$ 中得到 $[1]+[1]=[1]$。这给出单位类被无限分量吸收的最简单见证。
+
+</div>
+
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+**92.2 解。** 若有 $v^*v=1$ 且 $vv^*=0$，则由 $C^*$ 恒等式 $\|v\|^2=\|vv^*\|=0$，故 $v=0$，进而 $v^*v=0$。这与非零代数的单位非零矛盾。因此实际投影等价关系不能把单位压成零。定理 92.1 则使用 $V(L)$ 内的吸收式 $[1]+[p]=[1]$，随后在 Grothendieck 群中减去共同的 $[1]$，得到 $[p]=0$。群完备化一般不保留原半群中不同元素的区分，所以实际不等价的投影仍可代表同一群类，二者没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+**92.3 解。** 若 $x=(x_j)$ 属于可数直和，则 $\sum_j\langle x_j,x_j\rangle$ 范数收敛。由于 $u^*u=1_H$，
+$$
+\sum_{j=m}^n\langle ux_j,ux_j\rangle
+=\sum_{j=m}^n\langle x_j,x_j\rangle.
+$$
+所以变换后平方和仍收敛，且全范数完全相同。两个不同的列的内积也逐项不变。因此这是有界等距右模映射，逆为逐项 $u^*$，也是它的伴随，故为酉。非零模上的酉范数严格为一；即使重复无穷多次，直和范数由平方和控制，等距保持使范数不增长。
+
+</div>
+
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+**92.4 解。** $K_0(\mathbb C\oplus\mathbb C)\cong\mathbb Z^2$，由两个分量的矩阵秩分别计算。因此推论 92.3 给 $K_1(Q)\cong\mathbb Z^2$。令 $p=(1,0)$、$q=(0,1)$，用命题 89.4 的投影控制移位 $T_p,T_q$，其商酉元的指数分别为 $(-1,0)$、$(0,-1)$。这两个已经构成 $\mathbb Z^2$ 的一组生成元；若需要标准正基，则可取 $q(T_p^*)$、$q(T_q^*)$ 的稳定类（此处前面的 $q(\cdot)$ 为商映射），其指数分别为 $(1,0)$、$(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+**92.5 解。** 定理 91.1 给
+$$
+\partial_{\mathrm{ind}}([q(V)])=[(1-V^*V)H]-[(1-VV^*)H],
+$$
+对 $W$ 的同样公式也成立。由推论 92.3 的同构性，两商酉元的稳定类相等当且仅当右侧的两个形式差相等。如果差相等，只知道商酉元补单位之后存在酉路径关系，不能推出原算子相等；例如 $V=1_H,W=-1_H$ 两者都无缺陷、指数同为零，却是不同的算子。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+**93.1 解。** $C_N$ 的两个支撑块的单位分别为 $P_N$ 与 $1-P_N$，两块之和为 $1_H$。而 $P_N$ 对尾段上的元素 $1-P_N$ 左乘为零，所以并非整个 $C_N$ 的单位。因为
+$$
+b+\lambda(1-P_N)=b+\lambda(P_{N+1}-P_N)+\lambda(1-P_{N+1}),
+$$
+在 $C_{N+1}\cong M_{N+1}(\mathcal A)\oplus\mathbb C$ 中其坐标正为 $(\operatorname{diag}(b,\lambda1_\mathcal A),\lambda)$。第一分量增添一个由标量系数指定的坐标，而不是简单补零。
+
+</div>
+
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+**93.2 解。** 当 $\mathcal A=\mathbb C$ 时，$[1_\mathcal A]=1$。一步嵌入的秩坐标为 $(x,k)\mapsto(x+k,k)$，连续两步得到 $(x,k)\mapsto(x+2k,k)$。在第 $N+1$ 阶段对一步嵌入的结果作坐标变换，得到
+$$
+(x+k-(N+1)k,k)=(x-Nk,k),
+$$
+正好与在原第 $N$ 阶段的坐标变换一致。因此变换后的递增系统每一步都是恒等，解释了为什么其 K 群可与两个整数坐标识别。
+
+</div>
+
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+**93.3 解。** $M_d(\mathbb C)$ 的稳定投影类由通常矩阵秩分类，故 $K_0(\mathcal A)\cong\mathbb Z$（非零秩一投影给正向生成元）；$K_1(\mathcal A)=0$，因为每个矩阵酉元都有到单位的路径。定理 93.3 给 $K_0(K)\cong\mathbb Z$、$K_1(K)=0$。第一坐标投影 $P_1$ 在第一有限角里对应 $1_\mathcal A$，通常矩阵秩为 $d$，所以在上述坐标下其类是 $d$ 而不是 $1$。若第一有限角中取的是一个 $\mathcal A$ 的秩一投影，其类才是 $1$。
+
+</div>
+
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+**93.4 解。** 酉元在 $H$ 上作用为 $U=\operatorname{diag}(u,1,1,\ldots)$。因 $U-1_H$ 只有第一坐标的一个矩阵元素 $u-1$，属于模紧理想，所以 $U\in K^+$，标量商为单位。在阶段 $C_1\cong\mathcal A\oplus\mathbb C$ 中，它就是 $(u,1)$，因 $K_1(\mathbb C)=0$，类等于 $[u]\in K_1(\mathcal A)$。根据定理 93.3，随阶段嵌入这个第一 K 群类保持不变并给出 $K_1(K)$ 的对应类。而练习 76.5 已通过绕数说明 $[u]\ne0$；所以 $[U]$ 在 $K_1(K)$ 中非零。
+
+</div>
+
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+**93.5 解。** $\mathcal A$ 的两中心分量的稳定投影分别按通常秩分类，故 $K_0(\mathcal A)=\mathbb Z^2$，$[p]=(1,0)$、$[q]=(0,1)$。两分量的有限矩阵酉群都与单位路径连通，故 $K_1(\mathcal A)=0$。定理 93.3 得 $K_0(K)\cong\mathbb Z^2$、$K_1(K)=0$。将 $p,q$ 放入第一有限角时标量坐标为零，所以在定理 93.3 的同构下仍分别对应 $(1,0)$ 与 $(0,1)$。这两个类在不同中心分量上的秩不同，稳定化只增加零块并未混合中心分量，故二者不同。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+**94.1 解。** 取连续函数 $f:\mathbb R\to[0,1]$，$f(t)=\min(1,\max(0,t))$，令 $b=f(h)$。由连续自伴函数演算，$0\le b\le1$；且
+$$
+q(b)=f(q(h))=f(p)=p,
+$$
+因为投影的谱只包含零和一，函数在这两点不改变值。$h,b$ 都是同一投影的自伴提升，所以直线段 $(1-t)h+tb$ 的商恒为 $p$，取指数得到单位化酉路径。由定理 94.2，两者给出相同边界类。虽然正收缩提升总能这样取得，它仍未必是投影。
+
+</div>
+
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+**94.2 解。** 若 $h$ 自伴且 $q_m(h)=p$，则 $1_m-h$ 自伴并提升 $1_m-p$。因单位与 $h$ 交换，
+$$
+\exp(2\pi i(1_m-h))=\exp(2\pi i1_m)\exp(-2\pi ih)
+=(\exp(2\pi ih))^*.
+$$
+稳定酉群中取伴随给相反类，因此 $\partial_{\exp}[1_m-p]=-\partial_{\exp}[p]$。这也与 $\partial_{\exp}[1_m]=0$ 相符，因为单位投影本身可提升为单位。
+
+</div>
+
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+**94.3 解。** 由于 $e=e^*=e^2$，连续函数演算给
+$$
+\exp(2\pi i e)=(1-e)+e^{2\pi i}e=1.
+$$
+这是用 $e$ 作自伴提升时得到的酉元，故 $\partial_{\exp}[p]=0$。这里证明的是存在投影提升所推出的零边界必要条件。反向从指数类为零只能说明相应的单位化酉元稳定路径类为零；上述计算没有构造原矩阵大小的投影提升，因此不能自动推出这一更强结论。
+
+</div>
+
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+**94.4 解。** 由两个分量的投影秩和酉矩阵连通性，$K_0(\mathbb C\oplus\mathbb C)\cong\mathbb Z^2$、$K_1(\mathbb C\oplus\mathbb C)=0$。标准模余代数 $Q$ 的指数型边界同构给 $K_0(Q)\cong K_1(\mathcal A)=0$；而模 Fredholm 指数同构给 $K_1(Q)\cong K_0(\mathcal A)\cong\mathbb Z^2$。前者由自伴提升的 $\exp(2\pi i h)$ 构造并结合六项正合列；后者由提升的有限增广核指数（若部分等距则为初始缺陷减去最终缺陷）构造并证明正合，再由乘子 K 群消去得到同构。
+
+</div>
+
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+**94.5 解。** 取自伴提升 $\operatorname{diag}(h,0_r)$。由于复指数作用于块对角矩阵逐块计算，
+$$
+\exp(2\pi i \operatorname{diag}(h,0_r))
+=\operatorname{diag}(\exp(2\pi ih),1_r).
+$$
+右边只是给原单位化酉元补上单位块，由 $K_1$ 稳定路径等价的定义，与 $\exp(2\pi ih)$ 代表同一个类。因此投影侧补零不改变指数型边界。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+**95.1 解。** 令 $w=x+iy$。有 $|w|^2=1-z^2$。直接相乘，
+$$
+4p_B^2=
+\begin{pmatrix}
+(1+z)^2+|w|^2& (1+z)\bar w+\bar w(1-z)\\
+w(1+z)+(1-z)w& |w|^2+(1-z)^2
+\end{pmatrix}
+=2\begin{pmatrix}1+z&\bar w\\w&1-z\end{pmatrix}.
+$$
+因此 $p_B^2=p_B$，而矩阵显然自伴，迹为一，故秩一。北框架 $F_N=((1+z),w)^{\mathsf T}/\sqrt{2(1+z)}$ 的模长平方为 $((1+z)^2+|w|^2)/(2(1+z))=1$，并且外积 $F_NF_N^*$ 恰为 $p_B$。在北半球 $z\ge0$，分母非零，故连续良定义。
+
+</div>
+
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+**95.2 解。** 若存在这样的全局 $F$，其北、南半球限制都可以当作 $p_B$ 的局部单位框架。在赤道，两份框架完全相同，过渡函数为 $F^*F=1$，绕数为零。但 95.4 节用另一套框架计算得 $c(p_B)=1$，且命题 95.2 证明改换框架不改变绕数。矛盾，因此不存在全局连续单位框架。这不妨碍存在全局连续投影本身，因为投影只规定子空间，并没有选择每点的全局基。
+
+</div>
+
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+**95.3 解。** 两份投影的秩均为一，粘接绕数分别为 $1$ 与 $-1$。直和投影的秩—绕数为 $(2,0)$。常秩二投影（例如 $2\times2$ 单位）具有恒定框架，故也对应 $(2,0)$。由定理 95.3，它们稳定 Murray–von Neumann 等价。因此
+$$
+[p_B]+[p_{-1}]=2[1]=(2,0)\quad\text{于 }K_0(C(S^2)).
+$$
+各自的非平凡绕数在相加后正好消去，但单独一份投影仍不是平凡秩一投影。
+
+</div>
+
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+**95.4 解。** 秩—绕数坐标下 $[p_B]=(1,1)$，$[1]=(1,0)$，故形式差为 $(0,1)$，在 $\mathbb Z^2$ 中非零。正部分 $K_0(C(S^2))^+$ 按定义是实际投影的群类。由 95.4 节的分类，实际投影若秩为零，必为零投影，绕数也为零；其他实际投影的秩至少为一。因此 $(0,1)$ 不是正类，虽它与零不同。这是一个不能用某个单一实际投影直接表示的秩零形式差。
+
+</div>
+
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+**95.5 解。** $p_2\oplus p_{-1}$ 的秩为二、绕数为 $2-1=1$；$p_B\oplus1$ 的秩也为二、绕数为 $1+0=1$。二者都对应 $(2,1)$，由定理 95.3 稳定等价。$p_2\oplus p_{-2}$ 则对应 $(2,0)$，虽然与 $p_B\oplus1$ 秩相同，但绕数不同，故它们不稳定等价。这个例子中所有纤维都是二维复空间，而粘接方式仍然区分全局投影类。
+
+</div>
+
+## 第九十六章
+
+<div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
+
+**96.1 解。** 三角不等式给 $\|g_0\|\ge\|f\|-\|g_0-f\|>1-\varepsilon>0$，故可归一化。又
+$$
+\|g-g_0\|=\left\|\frac{g_0}{\|g_0\|}-g_0\right\|
+=|1-\|g_0\||\le\|f-g_0\|<\varepsilon.
+$$
+因此 $\|g-f\|\le\|g-g_0\|+\|g_0-f\|<2\varepsilon$。特别当 $\varepsilon<1$ 时小于二，两单位向量不可能互为负号，可以通过归一化线性同伦连接它们。
+
+</div>
+
+<div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
+
+**96.2 解。** 因 $\eta=e^{i\theta}\xi$，$q=\eta\eta^*=\xi\xi^*=p$。于是 $w=qp+(1-q)(1-p)=p+(1-p)=1$，$u=1$。但
+$$
+\lambda=\eta^*u\xi=e^{-i\theta},\qquad
+V=(\bar\lambda q+1-q)u=e^{i\theta}p+1-p.
+$$
+确实 $V\xi=e^{i\theta}\xi=\eta$，而单纯的投影共轭取 $u=1$ 时只把一维像保持为同一个子空间，具体向量仍为 $\xi$，未必等于 $\eta$。这个例子恰说明额外相位修正的必要性。
+
+</div>
+
+<div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
+
+**96.3 解。** 全局辐角可直接取 $h(x,y,z)=\pi z$，连续且 $e^{ih}=f$。故 $f_t(x,y,z)=e^{i(1-t)\pi z}$，$0\le t\le1$，给出从 $f$ 到恒等单位的路径。若北、南半球采用不同连续辐角 $h_N,h_S$，在赤道上因为 $e^{ih_N}=e^{ih_S}=1$，各值都是 $2\pi$ 的整数倍；赤道连通使差 $h_N-h_S$ 恒为 $2\pi k$。将 $h_S$ 加上这个常数就取得赤道一致，拼成全局辐角。
+
+</div>
+
+<div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
+
+**96.4 解。** $p_B$ 自伴幂等，故 $U^*=U$ 且 $U^2=4p_B^2-4p_B+1=1$，所以是酉矩阵函数。取自伴投影 $1-p_B$，定义
+$$
+U_t=\exp(i\pi(1-t)(1-p_B)),\qquad0\le t\le1.
+$$
+$t=0$ 时由投影函数演算得到 $p_B-(1-p_B)=2p_B-1$，$t=1$ 时为单位；全过程酉且范数连续。因此 $U$ 的酉路径类为零。但是 $p_B$ 的秩—绕数为 $(1,1)$，常秩一投影为 $(1,0)$，并非同一个 K0 类。酉元同伦的零类不强制其构造中使用的两个投影也等价。
+
+</div>
+
+<div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
+
+**96.5 解。** $A$ 处处可逆且球面紧，$\det A$ 连续不为零，逆矩阵函数 $A^{-1}$ 由连续伴随矩阵公式得到连续，故 $A$ 为 $M_n(C(S^2))$ 的可逆元。由定理 76.5，$A_t=A(A^*A)^{-t/2}$ 是从 $A$ 到其酉极因子 $A(A^*A)^{-1/2}$ 的连续可逆路径。定理 96.5 再将该酉矩阵函数连接到恒等矩阵；连接的第二段当然也属于可逆元。拼接两段即得结论。
+
+</div>
+
+## 第九十七章
+
+<div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
+
+**97.1 解。** 令 $t=-\cot(\theta/2)$，则把分子分母同乘 $-\sin(\theta/2)$ 得
+$$
+\frac{t-i}{t+i}
+=\frac{\cos(\theta/2)+i\sin(\theta/2)}
+{\cos(\theta/2)-i\sin(\theta/2)}
+=e^{i\theta}.
+$$
+随着 $\theta$ 从 $0$ 增至 $2\pi$，$t$ 从 $-\infty$ 增至 $+\infty$。故 $z(t)^k=e^{ik\theta}$ 的绕数是 $k$ 对任意整数成立，负数给反向绕行，零给常单位。通过 97.2 节的同构，这正是 $K_1(C_0(\mathbb R))$ 中与生成元 $[z]$ 的 $k$ 倍对应的类。
+
+</div>
+
+<div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
+
+**97.2 解。** 代入球面坐标 $s_3=(|w|^2-1)/(1+|w|^2)$、$s_1+is_2=2w/(1+|w|^2)$，得到
+$$
+P(w)=\frac1{1+|w|^2}\begin{pmatrix}|w|^2&\bar w\\w&1\end{pmatrix}
+$$
+以及
+$$
+P(w)-P_\infty=\frac1{1+|w|^2}\begin{pmatrix}-1&\bar w\\w&1\end{pmatrix}.
+$$
+所有对角元素的绝对值为 $1/(1+|w|^2)\to0$，非对角元素的绝对值为 $|w|/(1+|w|^2)\to0$，故各元素连续并在无穷远消失，即 $P-P_\infty\in M_2(C_0(\mathbb R^2))$。有限矩阵的范数也随之趋零。
+
+</div>
+
+<div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
+
+**97.3 解。** 交换 $w,\bar w$ 后，球面投影公式中 $s_1+i s_2$ 变成 $s_1-i s_2$（第三坐标不变），对应第九十五章的绕数族 $k=-1$。在赤道，原来两个框架的过渡相位为 $e^{i\theta}$，现在变为 $e^{-i\theta}$，所以秩—绕数类为 $(1,-1)$。无穷远投影仍为 $P_\infty$，类为 $(1,0)$。因此
+$$
+[P_-]-[P_\infty]=(0,-1)=-\beta_2.
+$$
+这一符号来自固定的赤道方向约定，而不是矩阵秩的改变。
+
+</div>
+
+<div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
+
+**97.4 解。** 取 $j:\mathbb C\to C(S^2)$ 为 $j(\lambda)(s)=\lambda$，这是含幺星同态，在北极取值给 $\epsilon(j(\lambda))=\lambda$。因此常数单位类 $(1,0)$ 的整数倍恰为标量分量。任意 $(r,k)$（$r,k$ 为整数）分解为
+$$
+(r,k)=r[1]+k\beta_2=r(1,0)+k(0,1).
+$$
+取值映射只读秩坐标，所以第二项在核中，且这两个分量交集为零。这正是命题 97.1 的分裂在此具体情形的表达。
+
+</div>
+
+<div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
+
+**97.5 解。** 命题 97.2 已证明任何 $M_n(C_0(\mathbb R^2))$ 投影都为零：连续投影的秩在连通平面上恒定，而无穷远处范数小于一迫使某处投影为零，继而整个投影为零。若 $\beta_2$ 来自此类实际投影，只能为零；但它的紧化球面坐标为 $(0,1)$，显然非零。这里没有 K 理论的矛盾，因为非含幺代数的 $K_0$ 以单位化群的标量核定义，元素可由两个在无穷远具有相同非零投影值的单位化投影之差给出。$\beta_2$ 正是这种元素，而不是由消失于无穷远的单个非零投影给出的类。
+
+</div>

@@ -174,6 +174,16 @@
       "title": "第三十二章　超收缩怎样把分散的小坐标影响累积为全局方差的必要下界"
     },
     {
+      "id": "boolean-junta-approximation-from-total-influence",
+      "file": "33_boolean_junta_approximation_from_total_influence.md",
+      "title": "第三十三章　总影响较小的 Boolean 函数可以用多少个坐标近似"
+    },
+    {
+      "id": "boolean-degree-one-stability-and-poincare-deficit",
+      "file": "34_boolean_degree_one_stability_and_poincare_deficit.md",
+      "title": "第三十四章　Boolean 立方体的一次谱质量接近一时，为什么函数接近常数或单坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

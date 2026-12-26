@@ -100,6 +100,39 @@
 82. [逐个替换矩阵条目：正则化对数行列式的 Lindeberg 比较](82_regularized_logdet_lindeberg_entry_replacement.md)
 83. [趋于零的高斯平滑也足以传递圆律吗](83_vanishing_gaussian_smoothing_circular_law.md)
 
+84. [转置位置的相关性：椭圆高斯矩阵与平面 Hermite 多项式](84_elliptic_ginibre_schur_planar_hermite.md)
+85. [把平面 Hermite 递推局部冻结：椭圆律的矩证明](85_elliptic_law_frozen_planar_recurrence.md)
+
+86. [多张独立 GUE 如何共同取矩：带颜色 Wick 配对](86_independent_gue_colored_wick_joint_moments.md)
+87. [独立高斯阵的渐近自由性：中心化交替块的配对消去](87_gue_asymptotic_freeness_centered_blocks.md)
+
+88. [离开高斯之后，自由联合矩为何仍然存在](88_wigner_joint_moment_universality_colored_trees.md)
+89. [确定背景叠加 GUE：变形半圆分布的 Pastur 方程](89_deformed_gue_pastur_equation.md)
+
+90. [Pastur 方程的实轴边界：怎样找出变形谱的各段支撑](90_pastur_atomic_boundary_density_parametrization.md)
+91. [双原子背景的谱带分离与合并：从平方根边到三次根尖点](91_pastur_two_point_band_merger_cusp.md)
+
+92. [矩阵不同区域有不同方差：有限块 Dyson 自洽方程](92_finite_block_variance_profile_dyson_equation.md)
+93. [二部块矩阵的零点原子与双侧谱：一个可精确解的 Dyson 方程](93_bipartite_dyson_equation_zero_atom.md)
+
+94. [不交换的随机矩阵和：用高斯分部积分获得范数浓缩](94_matrix_gaussian_series_trace_moment_concentration.md)
+95. [有界向量的样本协方差：为什么维数有时还要乘一个对数](95_bounded_covariance_symmetrization_coupon_threshold.md)
+
+96. [从迹指数到矩阵 Bernstein 界：非交换和的标量方差预算](96_trace_exponential_scalar_variance_bernstein.md)
+97. [半定矩阵的 Chernoff 控制：白化之后的相对协方差精度](97_matrix_chernoff_relative_covariance_concentration.md)
+
+98. [Haar 酉矩阵的高阶矩：不变张量的 Gram 投影](98_haar_unitary_weingarten_gram_projection.md)
+99. [随机旋转使两个确定矩阵族渐近自由](99_haar_conjugation_asymptotic_freeness.md)
+
+100. [从不交叉分拆到自由累积量：为什么 R 变换是矩的另一种编码](100_free_cumulants_moment_series_r_transform.md)
+101. [自由变量相加为何只需加 R 变换：混合累积量的消去](101_mixed_free_cumulants_additive_convolution.md)
+
+102. [交替乘积的另一半分拆：Kreweras 补与自由乘积矩](102_kreweras_complement_free_product_moments.md)
+103. [高斯矩阵乘积的奇异值：Fuss–Catalan 极限律](103_ginibre_singular_products_fuss_catalan_law.md)
+
+104. [S 变换：用中心化预解式证明自由乘法公式](104_free_s_transform_centered_resolvent_identity.md)
+105. [矩形 Wishart 的自由乘积：长宽比、零原子与硬边标度](105_rectangular_wishart_products_s_transform_zero_atoms.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -181,3 +214,25 @@
 第八十章建立平面对数势的分布 Laplace 反演、奇异值 Hermitization 块及正则化势预解式积分。第八十一章从非正规低秩反例出发，以奇异值秩比较、统一高斯对数尾及对数势反演证明共同高斯平滑下的低秩谱替换原理。
 
 第八十二章通过 Hermitization 的秩二单条目方向导数、二维矩匹配 Taylor 替换及重抽样方差界控制正则化势。第八十三章用小奇异值期待计数积分定量消除正则化，证明固定或缓慢趋零的独立高斯平滑圆律，并明确未平滑与更快下降强度的结论边界。
+
+第八十四章由两个 GUE 构造椭圆 Ginibre，计算 Schur 联合谱和各向异性平面 Hermite 正交核与乘法递推。第八十五章冻结递推并利用混合矩、投影核方差和紧支撑矩判别，完整证明固定参数高斯椭圆律。
+
+第八十六章由带颜色 Wick 指标循环数证明独立 GUE 的全部联合非交换矩及可求和的方差界。第八十七章从内部封闭块与中心化容斥消去证明渐近自由性，构造极限迹状态并计算非交换次序的量化差异。
+
+第八十八章用带色闭路树、指标等价模式与共享边的双闭路方差计数，将 GUE 的联合自由半圆矩推广至统一矩条件下的独立实 Wigner 族。第八十九章由高斯分部积分和秩重抽样方差直接推出变形 GUE 的 Pastur 自洽方程、上半平面唯一解及经验谱弱收敛。
+
+第九十章对有限原子背景构造 Pastur 方程的连续辅助高度、严格递增谱坐标与实轴连续密度参数式。第九十一章计算对称双原子的谱带分离阈值及端点，给出非退化平方根边缘和临界三次根密度尖点的证明。
+
+第九十二章由有限组方差高斯阵的局部谱投影测度、行组重抽样和加权最大值唯一性证明向量 Dyson 方程及整体极限。第九十三章显式求解二部方差结构的双侧连续谱与大小组局部零原子，核对奇异值及坐标组零模式。
+
+第九十四章由高斯分部积分、交错迹项及矩阵平方和导出 Gaussian/Rademacher 矩阵和的迹矩与算子范数浓缩。第九十五章对有界向量协方差作独立副本对称化、自洽期待误差估计，并以坐标集齐证明一般各向同性有界样本的对数可逆门槛。
+
+第九十六章通过 Golden–Thompson 迹指数累积和单项指数上界证明标量方差预算的矩阵 Bernstein 型浓缩。第九十七章以正谱指数弦线给出标量期待矩阵 Chernoff、白化相对协方差精度及其对逆二次型和对数行列式的传递。
+
+第九十八章从酉张量交换子与 Haar 正交投影推导 Weingarten Gram 逆及全部平衡条目矩。第九十九章估计固定阶 Gram 逆，展开酉共轭循环迹，借中心化消去单点循环证明确定矩阵族的几乎必然渐近自由性。
+
+第一百章从不交叉分拆首块递推定义自由累积量、矩级数和解析 R 变换，识别半圆与 MP。第一百零一章证明相邻乘积累积量公式及自由性与混合累积量消失的等价，导出加法自由卷积 R 变换相加以及 Pastur 关系。
+
+第一百零二章由圆盘区域构造 Kreweras 补的块数与双射，推导自由乘积矩和单位 MP 因子的特殊递推。第一百零三章以条件 Haar 自由性严格控制独立 Ginibre 乘积 Gram，推导 Fuss–Catalan 矩、整体谱右端及零端无原子性质。
+
+第一百零四章由中心化形式预解式恒等式证明 S 变换的自由乘法公式。第一百零五章建立不同长宽比的独立矩形 Wishart 自由乘积的矩公式，严格求出最大零原子规则、严格高矩形支撑下界与临界长宽比控制的负轴硬边标度。

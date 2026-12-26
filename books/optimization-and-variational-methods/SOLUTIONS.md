@@ -1946,3 +1946,74 @@ $$
 $f(z)+\|z-x\|^2/(2\tau_2)\le f(z)+\|z-x\|^2/(2\tau_1)$。对 $z$ 取下确界得两个包络的次序；取 $z=x$ 给 $F_{\tau_1}(x)\le f(x)$（$f(x)=+\infty$ 时显然）。传递的增长常数为 $\mu_{\tau_i}=\mu/(1+\tau_i\mu)$，故 $\mu_{\tau_2}<\mu_{\tau_1}$。增大包络尺度使统一的增长下界系数变小，而不是变强；同时其梯度 Lipschitz 上界 $1/\tau$ 也变小。
 
 </div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+两个定义域都为 $\mathbb R$，所以 $D=\mathbb R$，相对内部条件成立。$f^*(a)=2a+a^2/2$、$g^*(y)=\delta_{[-1,1]}(y)$，故在 $|y|\le1$ 时对偶目标为 $2y-y^2/2$，其他点为 $-\infty$。区间内目标严格递增，最大点 $y_*=1$，最大值 $3/2$。原最优点为 $x_*=1$，因为 $-y_*=-1=f'(1)$、$y_*=1\in\partial|x|(1)$；由 (33.7) 得精确证书。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$B=0$、$\operatorname{dom}g=\{0\}$，故 $D=\{0\}$，其相对内部正是自身。原问题 $\inf_x(x^2+1)=1$；$v(0)=1$、$v(z)=+\infty$ 对 $z\ne0$。因 $f^*(0)=-1$ 且 $g^*(y)=0$ 对所有 $y$ 成立，$d(y)=1$ 与 $y$ 无关。因此任意 $y$ 均为最大点，对应 $\partial v(0)=\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+扰动约束 $x+z=0$ 给 $x=-z$，故 $v(z)=(z+3)^2/2$。其在零处的次梯度为斜率 $3$，原值 $9/2$。由 $f^*(a)=3a+a^2/2$、$g^*=0$，得 $d(y)=3y-y^2/2$，最大值在 $y=3$ 取得，恰等于原值。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+若 $z_2=0$，扰动约束 $Bx+z=(1,0)$ 迫使 $x=1-z_1$，故 $v(z)=(1-z_1)^2/2$；否则不可行，值为 $+\infty$。零处次梯度的第一分量为 $-1$，第二分量任意，即集合 $\{(-1,y_2):y_2\in\mathbb R\}$。原最优点 $x=1$ 时 $-B^{\mathsf T}y=-y_1=1=f'(1)$，而 $g$ 是单点的示性函数，$\partial g((1,0))=\mathbb R^2$。两个次梯度条件同时成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$C$ 凸：两点的真正凸组合若第一坐标正，第二坐标不受限制；若第一坐标零，则原两点第一坐标皆零、第二坐标皆非负，组合仍可行。故 $f$ 真凸（本章未要求它闭）。扰动约束给 $s=-z$，所以 $D=(-\infty,0]$。在 $z=0$ 时只能取 $u\ge0$，原值 $v(0)=0$；在 $z<0$ 时，$s>0$，允许 $u$ 任意负，故 $v(z)=-\infty$；在 $z>0$ 时无可行点，值为 $+\infty$。虽然原值有限，但零仅是 $D$ 的端点，不在相对内部，故不满足引理33.1的相对内部假设。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+对 $z<0$，共轭候选为 $yz$；在零点候选为 $-2$。若 $y<0$，令 $z\to-\infty$ 得 $w^*(y)=+\infty$；若 $y\ge0$，对负 $z$ 的上确界为零，因此 $w^*(y)=0$。所以 $w^{**}(0)=\sup_y(-w^*(y))=0$，原值却为二。这里的差正是由零点向上的跳跃造成。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+原约束 $s=0$ 迫使 $t=a$，原值 $a$ 并且取得。若 $s>0$，取 $t=0,u=a^2/s$ 即可行。于是对偶 $d(y)=\inf_{C}(t+ys)$ 在 $y\ge0$ 时为零（非负下界，令上述 $s\downarrow0$），在 $y<0$ 时为 $-\infty$（令 $s\to+\infty$）。最大值零、所有 $y\ge0$ 为对偶最大点，间隙为 $a>0$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+令 $r=x^{1/3}\ge0$，则 $d(y)=\inf_{r\ge0}(yr^3-r)$。当 $y>0$ 时导数 $3yr^2-1=0$ 给唯一最小点 $r=(3y)^{-1/2}$，目标值
+
+$$
+ d(y)=\frac{r}{3}-r=-\frac{2}{3\sqrt{3y}}.
+$$
+
+当 $y\le0$，下确界 $-\infty$。原值为零，对偶上确界随 $y\to+\infty$ 趋零，却未被任意有限 $y$ 取得。故仍无间隙但无对偶最大点。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$w^*(y)=0$ 对任意 $y$，因为唯一有限值的点为零。因此 $w^{**}(z)=\sup_y yz$，当 $z=0$ 时值零；当 $z\ne0$ 时，取 $y=k\,\operatorname{sgn}(z)$、$k\to+\infty$，值趋 $+\infty$。所有 $u\mapsto yu$ 都在唯一的域点零与 $w$ 相等，因此都是全局仿射下界。这对应上图闭包证明中定义域外可使用斜率无界的分离情形。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+原值 $\inf_x(e^{-x}+2)=2$，但有限 $x$ 上严格大于二，所以不能取得。$B=0$ 给 $f^*(0)=-2$、$g^*(y)=0$，故 $d(y)=2$ 对所有 $y$，对偶取得且无间隙。扰动函数仅在 $z=0$ 有有限值二，其余为 $+\infty$，因此任意实斜率都支撑它于零，$\partial v(0)=\mathbb R$。这与全部 $y$ 均为对偶最大点一致。
+
+</div>

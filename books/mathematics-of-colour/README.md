@@ -42,6 +42,9 @@
 30. [第三十章　中心对称凸体的最大内接椭球，怎样由有限接触方向精确认证](30_symmetric_john_ellipsoid_contact_certificate.md)
 31. [第三十一章　最小外接椭球与最大内接椭球的极对偶，以及 zonotope 的显式上下界](31_loewner_ellipsoid_polarity_and_zonotope_frame_bounds.md)
 
+32. [第三十二章　不让重复生成元改变椭球归一化：zonotope 的加权各向同性位置](32_zonotope_lewis_position_and_weighted_isotropic_frames.md)
+33. [第三十三章　从有限线段和到连续 zonoid：内禀均值宽度目标与归一化的稳定性](33_zonoid_lewis_position_continuous_measure_and_stability.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -61,3 +64,5 @@
 第二十八章用有限生成向量的球面大圆符号区域建立一般位置三维色立体的顶点/棱/二维面计数及顶点反射率唯一性；第二十九章在任意全维生成组中以叉积求表面积和方向投影，以三重积求体积的单波段灵敏度，并区分方向宽度、面积与体积。
 
 第三十章以支持函数和最大行列式证明中心对称凸体 John 最大内接椭球的存在、唯一性、有限接触外积证书及尖锐维数放大界；第三十一章以极体证明唯一 Löwner 最小外接椭球及其接触证书，再给有限 zonotope 的生成元平方和显式包围、重复表示的局限及正六边形精确椭球。
+
+第三十二章用保行列式的矩阵插值证明有限 zonotope 生成长度优化的存在唯一性、一阶加权各向同性证书与维数夹逼；第三十三章在连续 zonoid 中以球面平均支持函数表达内禀目标、证明归一化的线性协变性及有限生成方向逼近的稳定性。

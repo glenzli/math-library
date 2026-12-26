@@ -44,6 +44,9 @@
 31. [第三十一章　立方体上的扩散谱怎样解释单坐标差分、方差和随机翻转后的相关性](31_boolean_walsh_coordinate_influence_and_noise_covariance.md)
 32. [第三十二章　超收缩怎样把分散的小坐标影响累积为全局方差的必要下界](32_boolean_hypercontractive_variance_kkl_and_block_example.md)
 
+33. [第三十三章　总影响较小的 Boolean 函数可以用多少个坐标近似](33_boolean_junta_approximation_from_total_influence.md)
+34. [第三十四章　Boolean 立方体的一次谱质量接近一时，为什么函数接近常数或单坐标](34_boolean_degree_one_stability_and_poincare_deficit.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -71,3 +74,5 @@
 第二十九章区分平方熵 Gross 对数 Sobolev 与修正熵耗散不等式，证明对称两点的锐常数及其乘积图张量化；第三十章由离散幂差、变化指数范数微分推导立方体锐超收缩关系及低次数 Walsh 多项式范数界。
 
 第三十一章把立方体坐标差分、影响量、方差和独立噪声的协方差统一为 Walsh 展开，并证明方差的精确坐标噪声积分；第三十二章由 Gross 超收缩与一二范数插值导出 Talagrand 型对数方差界、KKL 型最大影响界，并以独立分块 AND–OR 函数证明对数阶的匹配量级。
+
+第三十三章用高次数影响尾与低次数超收缩估计建立显式 Friedgut 型少坐标近似，并用条件平均完成最优 Boolean 取整；第三十四章从一次值域刚性及低次范数比较证明 FKN 型稳定性和 Poincaré 亏损的近等号定量刻画，区分未加权谱尾与次数加权亏损。

@@ -42,6 +42,9 @@
 33. [第三十三章　把循环音级上的有限子集按平移与反射分类，到底有多少种](33_pitch_class_subset_orbits_necklace_bracelet_counts.md)
 34. [第三十四章　循环集合自己的周期能有多短，怎样把真正满周期的类型精确分离出来](34_primitive_cyclic_subsets_and_reflection_orbit_counts.md)
 
+35. [第三十五章　相同的差值重数并不唯一确定有限点集：直和反转与循环提升](35_abstract_homometric_sets_direct_sum_and_cyclic_lifting.md)
+36. [第三十六章　整数点集的二阶信息等价类可以完全分解为互反多项式因子](36_integer_autocorrelation_reciprocal_factor_classification.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第二十五章用窗口计数与前缀偏差分类圆周平衡节奏，并证明全部尺度的整数方差最优；第二十六章由相邻起音导出 Euclid 递推，以及离散频率和循环相关的精确公式。
 
 第三十三章通过Burnside引理精确计数固定基数循环集合的平移、二面体轨道及反射自配对类型；第三十四章以普通及重复因子加权的Möbius反演求最小周期和原始镜像分类，区分均匀实际集合与均匀等价类的抽样。
+
+第三十五章用抽象整数集合直和反转构造同差值重数非等价集、证明循环无混叠提升及指数多个非等价类；第三十六章通过首一整系数多项式的互反不可约因子分配完整刻画整数自相关等价集合，由平方和刚性保证二值系数，并计算反射识别后的精确类数。

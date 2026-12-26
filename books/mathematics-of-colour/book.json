@@ -169,6 +169,16 @@
       "title": "第三十一章　最小外接椭球与最大内接椭球的极对偶，以及 zonotope 的显式上下界"
     },
     {
+      "id": "zonotope-lewis-position-and-weighted-isotropic-frames",
+      "file": "32_zonotope_lewis_position_and_weighted_isotropic_frames.md",
+      "title": "第三十二章　不让重复生成元改变椭球归一化：zonotope 的加权各向同性位置"
+    },
+    {
+      "id": "zonoid-lewis-position-continuous-measure-and-stability",
+      "file": "33_zonoid_lewis_position_continuous_measure_and_stability.md",
+      "title": "第三十三章　从有限线段和到连续 zonoid：内禀均值宽度目标与归一化的稳定性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

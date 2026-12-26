@@ -204,6 +204,16 @@
       "title": "第三十八章　分块 Markov 性只有近似成立时，怎样认证块动力学误差与完整谱隙"
     },
     {
+      "id": "support-spectral-profile-and-heat-smoothing",
+      "file": "39_support_spectral_profile_and_heat_smoothing.md",
+      "title": "第三十九章　将谱隙限制在局部支持集上：谱轮廓与热核的短时平方平滑"
+    },
+    {
+      "id": "lattice-fourier-nash-and-finite-torus-plateau",
+      "file": "40_lattice_fourier_nash_and_finite_torus_plateau.md",
+      "title": "第四十章　只用 Fourier 频率切分证明 Nash 不等式：整数格与有限环面热核"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

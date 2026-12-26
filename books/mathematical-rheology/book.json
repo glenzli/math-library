@@ -219,6 +219,16 @@
       "title": "第四十一章　任意有限阶区间矩的可行性，何时完全等价于几个半正定矩阵"
     },
     {
+      "id": "hausdorff-next-moment-schur-interval-and-support",
+      "file": "42_hausdorff_next_moment_schur_interval_and_support.md",
+      "title": "第四十二章　给定一个内部矩前缀，下一阶 Hausdorff 矩的全部允许值如何精确计算"
+    },
+    {
+      "id": "hausdorff-principal-representations-interlacing-and-canonical-coordinates",
+      "file": "43_hausdorff_principal_representations_interlacing_and_canonical_coordinates.md",
+      "title": "第四十三章　矩区间的两端表示为何严格交错，及内部矩空间的规范坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

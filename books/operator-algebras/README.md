@@ -83,6 +83,26 @@
 75. [为什么满角保留投影的稳定等价类](75_full_corner_invariance_of_projection_k_theory.md)
 76. [酉元的稳定路径类为什么组成交换群](76_stable_unitary_paths_and_k1_group.md)
 77. [怎样把满角中的稳定酉元搬来搬去](77_full_corner_invariance_of_unitary_k_theory.md)
+78. [完全正映射怎样在 Hilbert 模中恢复乘法表示](78_completely_positive_maps_and_module_stinespring_dilation.md)
+79. [对应模的内张量积怎样承载完全正映射的复合](79_interior_tensor_products_and_composition_of_cp_correspondences.md)
+80. [对应模的 Fock 空间如何把添加一个张量变成算子](80_fock_correspondences_and_creation_operators.md)
+81. [有限框架怎样在 Fock 代数中检测真空和紧理想](81_fock_toeplitz_algebras_vacuum_ideal_and_gauge_action.md)
+82. [忠实左作用怎样使 Fock 商的核代数成为递增极限](82_finite_frame_fock_cores_and_injective_tensor_actions.md)
+83. [何时规范对称足以保证对应模的表示忠实](83_covariant_correspondence_representations_and_gauge_uniqueness.md)
+84. [有限覆盖映射怎样产生带纤维内积的对应模](84_finite_covering_correspondences_and_fiber_inner_products.md)
+85. [转移算子怎样把有限覆盖压缩为一个等距生成元](85_covering_cstar_algebras_transfer_operators_and_circle_endomorphisms.md)
+86. [整数群自同构的 Toeplitz 扩张怎样来自单边张量移位](86_automorphism_correspondences_and_toeplitz_crossed_product_extensions.md)
+87. [多个端同态怎样共同扭转字空间及其核代数](87_multivariable_endomorphism_correspondences_and_twisted_cores.md)
+88. [模 Fredholm 算子怎样用有限列修复满射性](88_hilbert_module_fredholm_operators_and_finite_augmentations.md)
+89. [增广 Fredholm 指数怎样记录投影类并保持稳定](89_module_fredholm_index_homotopy_and_projection_defects.md)
+90. [余代数的稳定酉类怎样给出模 Fredholm 指数](90_corona_unitary_k1_and_module_index_boundary.md)
+91. [部分等距的两份缺陷怎样刻画指数为零](91_partial_isometry_defects_and_finite_stabilization.md)
+92. [标准模乘子代数为什么会消去自己的 K 群](92_multiplier_k_groups_and_infinite_swindles.md)
+93. [标准模紧代数的 K 群怎样由有限角计算](93_standard_module_compact_k_groups_by_finite_corners.md)
+94. [商中的投影怎样通过指数函数记录提升障碍](94_exponential_boundary_and_corona_projection_k_groups.md)
+95. [Bott 投影怎样把球面的粘接绕数写成 K0 类](95_bott_projection_and_sphere_clutching_k0.md)
+96. [为什么球面上的酉矩阵总能连续消去](96_sphere_unitary_homotopies_and_column_lifting.md)
+97. [低维悬挂怎样将绕数和 Bott 类放进不含幺代数](97_low_dimensional_suspensions_and_bott_classes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -151,3 +171,23 @@
 刻画代数有限生成、有限 Parseval 框架和投射模同构；用矩形部分等距证明含幺代数满矩阵角的投影幺半群与 K0 正部分不变。
 
 构造稳定酉元交换群及指数、极分解路径判据，利用部分等距转移显式证明满角 K1 不变性。
+
+从代数值半内积构造 Hilbert 模 Stinespring 扩张与最小唯一性，建立对应模内张量积及结合、完全正映射复合的循环表示。
+
+构造 Fock 对应模及可伴随产生关系，证明有限框架真空投影生成模紧理想以及规范作用的忠实条件期望。
+
+证明忠实对应模张量放大的等距性、Fock 商核的递增极限以及有限框架协变代数的规范唯一性与普遍实现。
+
+构造有限覆盖函数对应模与纤维内积、局部有限框架和迭代张量；建立转移算子生成关系及圆周整数覆盖的显式酉元—等距元普遍表示。
+
+将自同构整数群交叉积实现为 Fock Toeplitz 模紧扩张，构造多个端同态的行协变与扭转矩阵核递增系统。
+
+建立标准 Hilbert 模 Fredholm 的有限增广正投射核、K0 指数独立性与连续扰动稳定、复合加法和任意投影类实现。
+
+建立余代数稳定 K1 的满射模指数映射，并用有限增广部分等距的投影缺陷与稳定核填补证明零指数类等于酉提升类的像。
+
+通过无限直和吸收证明标准模乘子 K 群消去与余代数 K1 分类；以有限阶段逼近及单位化标量核计算模紧 K 群。
+
+构造指数型边界的连续自伴提升与稳定投影同伦，结合六项列计算余代数 K0；球面粘接绕数分类和显式 Bott 投影 K0(C(S²))。
+
+通过高维球面近似收缩、单位列酉提升及球面全局辐角直接证明 K1(C(S²))=0，计算直线和平面的低维悬挂与显式 Bott 基类。

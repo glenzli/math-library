@@ -2200,3 +2200,106 @@ $$
 因此可取 $a=b=0$、$\mu(ds)=s^{-\alpha}ds/C$，其 (40.1) 的加权积分恰等于一。两种证明得到相同类型的表示，测度唯一性由命题40.3保证。
 
 </div>
+
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\widehat{P_a}(\xi)=e^{-a|\xi|}$，乘 Hilbert 乘子 $-i\operatorname{sgn}\xi$ 恰得 $\widehat{Q_a}$。再乘一次该乘子得到 $-e^{-a|\xi|}$（零频点忽略），故 $HP_a=Q_a$、$HQ_a=-P_a$。两者均由 Plancherel 在 $L^2$ 中成立。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+两核的 Fourier 变换绝对值都等于 $e^{-a|\xi|}$（除不影响积分的零频点）。因此
+
+$$
+ \|P_a\|_2^2=\|Q_a\|_2^2
+ =\frac1{2\pi}\int_{\mathbb R}e^{-2a|\xi|}d\xi
+ =\frac1{2\pi a}.
+$$
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+在整个谱支持内 $\operatorname{sgn}\xi=1$，故 $\widehat{Hf}=-i\widehat f$，即 $Hf=-if$。同时 $\Pi_+f=f$、$\Pi_-f=0$。再次施加 $H$ 得 $H^2f=(-i)^2f=-f$，这对复值 $L^2$ 输入亦成立，来自乘子与线性性，不要求输入实值。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+由两正规卷积的乘子相乘，
+
+$$
+ \big(-i\operatorname{sgn}\xi\big)^2
+ e^{-a|\xi|}e^{-b|\xi|}
+ =-e^{-(a+b)|\xi|},
+$$
+
+即 $-\mathcal P_{a+b}$ 的乘子。若前一个使用 Poisson 乘子，只保留一次 $-i\operatorname{sgn}\xi$，得 $\mathcal Q_{a+b}$ 的乘子，故两式成立。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+实值函数的 Fourier 变换具有共轭对称性，所以正负频率的平方质量相等，且总和给原平方范数。于是 $\|\Pi_+f\|_2^2=\|f\|_2^2/2$。又 $f+iHf=2\Pi_+f$，取二范数平方得 $\|f+iHf\|_2^2=4\|\Pi_+f\|_2^2=2\|f\|_2^2$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由 (43.3)，上边界为 $\Pi_+f$，下边界为 $-\Pi_-f$。实值输入的两投影范数平方各为原范数平方的一半，符号负号不影响范数，故两边界能量均为 $\|f\|_2^2/2$。两者之差为 $f$，差的范数平方为 $\|f\|_2^2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$F(x+ia)=1/(x+i(a+1))$，所以由反正切积分，
+
+$$
+ \|F(\cdot+ia)\|_2^2
+   =\int_{\mathbb R}\frac{dx}{x^2+(a+1)^2}
+   =\frac{\pi}{a+1}.
+$$
+
+上确界在 $a\downarrow0$ 时趋 $\pi$，故 $\|F\|_{\mathcal H^2}^2=\pi$。边界函数 $g(x)=1/(x+i)$；点态极限显然，由定理43.2也知道 $L^2$ 边界存在且必与该点态极限一致。还可由 $1/(x+i)=-i\int_0^\infty e^{ix\xi-\xi}d\xi$ 直接核对其 Fourier 变换为 $-2\pi i e^{-\xi}\mathbf1_{\{\xi>0\}}$，只具有正频率。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+积分频率限于紧区间，指数函数解析且在任意紧复平面子集上可逐项求导，所以 $F$ 解析。对固定 $a>0$，横线值的 Fourier 变换在 $[-2,-1]$ 为 $e^{-a\xi}$，平方积分有限。但
+
+$$
+ \|F(\cdot+ia)\|_2^2
+ =\frac1{2\pi}\int_{-2}^{-1}e^{-2a\xi}d\xi
+ \ge\frac{e^{2a}}{2\pi}\longrightarrow+\infty.
+$$
+
+所以横线二范数虽分别有限，却无统一上界，$F$ 不属于所定义的 Hardy 空间。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+在 $[0,R]$ 上 $|1-e^{-a\xi}|\le a\xi\le aR$。于是 Plancherel 给
+
+$$
+ \|F_g(\cdot+ia)-g\|_2^2
+ =\frac1{2\pi}\int_0^R |e^{-a\xi}-1|^2|\widehat g(\xi)|^2d\xi
+ \le a^2R^2\|g\|_2^2.
+$$
+
+取平方根得 $\|F_g(\cdot+ia)-g\|_2\le aR\|g\|_2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+令 $h$ 为 $F-G$ 的二范数边界。由定理43.2，$h\in L^2_+$。边界实部相同使 $h$ 纯虚，因此 $h/i$ 为实值 $L^2$ 函数，乘常数不会改变正频率支持。实值函数的 Fourier 变换共轭对称；若负半轴几乎处处为零，正半轴也几乎处处为零，而零频率单点不承载平方质量。故 $h/i=0$、$h=0$。再由 Hardy 表征的唯一性得 $F=G$。
+
+</div>

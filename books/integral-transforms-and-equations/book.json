@@ -219,6 +219,16 @@
       "title": "第四十一章　非零 Stieltjes 函数与完全 Bernstein 函数为什么互为倒数"
     },
     {
+      "id": "real-line-hilbert-poisson-and-frequency-projections",
+      "file": "42_real_line_hilbert_poisson_and_frequency_projections.md",
+      "title": "第四十二章　Poisson 核的共轭核怎样在实直线上分离正负频率"
+    },
+    {
+      "id": "half-plane-cauchy-jump-and-hardy-l2-characterization",
+      "file": "43_half_plane_cauchy_jump_and_hardy_l2_characterization.md",
+      "title": "第四十三章　上半平面解析函数的平方可积边界：Cauchy 跳跃关系与 Hardy 空间的完整频率刻画"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

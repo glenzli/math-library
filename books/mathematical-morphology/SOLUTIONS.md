@@ -2312,3 +2312,95 @@ $h(\theta)=R$，故 $J=2\pi/R^2,c=R^2$，由 (51.2)，$t(\theta)=R^2\theta/R^2=\
 $A^\circ=2,D=1/20$。代入 (51.10) 得 $\int\|W-W_1\|^2\le(1/20)/8=1/160$；代入 (51.11) 得 $\int\|(W-W_1)'\|^2\le9/160$。这两个证书是平方积分误差；若要求对应 $L^2$ 范数误差，则分别开平方。
 
 </div>
+
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+矩形的支持函数为 $3|u_1|+2|u_2|$，故极体方程为 $3|u_1|+2|u_2|\le1$。原体面积 $6\cdot4=24$，极体菱形的两半对角长为 $1/3,1/2$，面积 $2(1/3)(1/2)=1/3$。乘积为八。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+$s=7/10+3/5=13/10$，$|T|=s/2=13/20$。由命题52.4证明中的公式，
+
+$$
+ |T^*|=1-\frac{(3/10)^2}{2(7/10)(3/5)}
+      =1-\frac3{28}=\frac{25}{28}.
+$$
+
+$1/s=10/13$，严格小于 $25/28$。因此此非端点构型的实际面积乘积 $65/112$ 严格大于象限下界 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+取相邻顶点 $a=(1,1)$、$b=(-1,1)$，有 $\det(a,b)=2$。对任意两点 $(x,y),(u,v)\in[-1,1]^2$，$|xv-yu|\le2$，故达到最大值。原正方形正是 $\operatorname{conv}\{\pm a,\pm b\}$，以 $a,b$ 为新基后即为 $\operatorname{conv}\{\pm e_1,\pm e_2\}=D_1$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+按完整面积的合并公式，乘积为 $4(1/2+1)(1+1/2)=9$。尽管两个局部象限乘积都等于 $1/2$，面积之比分别为 $1/2$ 与二，Cauchy–Schwarz 不取等，故合并严格大于八。这一题只研究形式面积数据，并未声称这组数据一定由同一满足相对象限极性的凸体实现。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+$\det L=4-3=1$，而 $|D_1|=2$、$|D_1^\circ|=4$。由 (50.7)，原体面积乘 $|\det L|=1$，极体面积乘其倒数一，故两面积分别为二、四，乘积八。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+由 (53.1)，每个 $\delta_i\le\mathfrak d/4=2.5\times10^{-9}$。由 (53.2)，比较凸包面积余量不超过 $\mathfrak d/2=5\times10^{-9}$。式 (53.4) 给 Hausdorff 上界 $2\sqrt{10^{-8}}=2\times10^{-4}$。最终 (53.7) 的膨胀因子为 $1+60\sqrt{10^{-8}}=1.006$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+在六个生成顶点间，绝对行列式至多一：对 $e_1,e_2$ 为一；对 $e_1,(1,t)$ 为 $t\le1$；对 $e_2,(1,t)$ 为一；带负号不改变绝对值。由双线性和凸组合，任意两个 $K_t$ 内点的绝对行列式也至多一（将两点都展开为顶点的凸组合，使用三角不等式）。而 $e_1,e_2$ 实现一。
+
+第一、第三象限面积都为 $(1+t)/2$，第二、第四象限都是面积 $1/2$ 的直角三角形，因此 $|K_t|=2+t$。极体由
+
+$$
+ |u|\le1,\quad |v|\le1,\quad |u+tv|\le1
+$$
+
+刻画。最后一个约束从单位正方形切去右上、左下两个直角三角形，每个直角边长一与 $t$、面积 $t/2$，所以 $|K_t^\circ|=4-t$。从而
+
+$$
+ |K_t||K_t^\circ|=(2+t)(4-t)=8+2t-t^2,\qquad
+ \mathfrak d=2t-t^2.
+$$
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+四个带符号坐标向量已包含在 $K_t$，故其凸包 $D_1$ 被包含。所有六个顶点的坐标一范数不超过 $1+t$，所以由一范数凸性，$K_t\subseteq(1+t)D_1$。点 $(1,t)$ 恰达到此一范数，故该同心同向菱形外包含因子中的额外量最少为 $t$。前题给 $\mathfrak d=t(2-t)$；当 $0<t\le1$ 有 $t\le\mathfrak d\le2t$。所以这个特定族的相对形变和缺额是线性同阶的，比定理53.4的粗平方根上界更紧，不代表一般情形已经证明相同的最佳指数。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+(53.3) 给 $d_H(V,U)^2\le4\sqrt2(0)=0$。紧集间的 Hausdorff 距离为零意味着双向包含，所以 $U=V$。证明没有使用边界的任何可微性。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+应用极体包含反转及 $(cT)^\circ=c^{-1}T^\circ$，得 $(1+\epsilon)^{-1}T^\circ\subset K^\circ\subset T^\circ$。取平面面积得到
+
+$$
+ (1+\epsilon)^{-2}
+       \le |K^\circ|/|T^\circ|\le1 .
+$$
+
+因此原体的相对膨胀给极体的比例收缩控制，并且乘积估计所用的面积变化是二次尺度。
+
+</div>

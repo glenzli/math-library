@@ -51,6 +51,9 @@
 37. [第三十七章　Haar 系数怎样精确测量局部平均振荡：二进 BMO 和消失振荡](37_dyadic_haar_bmo_carleson_and_vanishing_oscillation.md)
 38. [第三十八章　一次平均振荡为什么已有指数尾界，Carleson 树能量又怎样控制副乘积](38_dyadic_john_nirenberg_carleson_embedding_and_paraproducts.md)
 
+39. [第三十九章　把 Haar 能量沿路径开平方：二进 Hardy 空间与 BMO 的对偶](39_dyadic_square_hardy_space_feffer_pairing_and_bmo_duality.md)
+40. [第四十章　用平方函数的停止区间把 Hardy 函数拆成局部原子](40_dyadic_hardy_atoms_square_stopping_and_maximal_control.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +83,5 @@
 第三十五章建立 Lévy–Ciesielski Brownian 运动的 Gaussian Faber–Schauder 级数、一致收敛和中点创新独立性；第三十六章用独立 Brownian bridge 分解、反射原理及极值尾概率的 Borel–Cantelli 双边估计，证明二进折线一致误差的锐几乎处处渐近常数。
 
 第三十七章由局部 Haar Parseval 恒等式得到二进 BMO 平方振荡的精确 Carleson 树能量刻画、细尺度截断与 VMO 充要条件及乘子不变性；第三十八章通过递归停止区间证明二进 John–Nirenberg 指数尾、一次平方振荡等价和各阶矩，再由最大算子界建立 Carleson 嵌入和 Haar 副乘积有界性的双向判据。
+
+第三十九章从累计平方能量与 Carleson 树总量直接证明二进 Fefferman 配对，建立均值零平方 Hardy 空间的完备性、稠密性及 Hardy–BMO 对偶，并构造不属于 Hardy 空间的普通可积函数；第四十章以累计平方能量的停止层构造局部原子，证明范数等价与有符号最大函数控制，说明取消条件与配对的局部意义。

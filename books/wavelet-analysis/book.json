@@ -204,6 +204,16 @@
       "title": "第三十八章　一次平均振荡为什么已有指数尾界，Carleson 树能量又怎样控制副乘积"
     },
     {
+      "id": "dyadic-square-hardy-space-feffer-pairing-and-bmo-duality",
+      "file": "39_dyadic_square_hardy_space_feffer_pairing_and_bmo_duality.md",
+      "title": "第三十九章　把 Haar 能量沿路径开平方：二进 Hardy 空间与 BMO 的对偶"
+    },
+    {
+      "id": "dyadic-hardy-atoms-square-stopping-and-maximal-control",
+      "file": "40_dyadic_hardy_atoms_square_stopping_and_maximal_control.md",
+      "title": "第四十章　用平方函数的停止区间把 Hardy 函数拆成局部原子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

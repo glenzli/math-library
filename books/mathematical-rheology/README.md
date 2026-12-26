@@ -51,6 +51,9 @@
 40. [第四十章　区间上一元多项式非负性可以精确化成有次数界的平方和](40_interval_polynomial_nonnegativity_markov_lukacs_squares.md)
 41. [第四十一章　任意有限阶区间矩的可行性，何时完全等价于几个半正定矩阵](41_truncated_hausdorff_moment_psd_equivalence_and_boundary_support.md)
 
+42. [第四十二章　给定一个内部矩前缀，下一阶 Hausdorff 矩的全部允许值如何精确计算](42_hausdorff_next_moment_schur_interval_and_support.md)
+43. [第四十三章　矩区间的两端表示为何严格交错，及内部矩空间的规范坐标](43_hausdorff_principal_representations_interlacing_and_canonical_coordinates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +83,5 @@
 第三十八章构造两端 Gauss–Lobatto 正权求积，并将奇偶阶截断矩的 Gauss/Lobatto 与双 Radau 夹逼证明为可达且唯一的响应极值；第三十九章求 Stieltjes 夹逼的精确分式宽度与未知下一阶矩的范围，导出截断矩信息的绝对及单点相对 minimax 估计。
 
 第四十章从实轴非负多项式的复根分解与偶奇平方分离证明固定区间 Markov–Lukács 型次数受控平方表示；第四十一章利用该表示和有限维矩凸包分离证明一般截断 Hausdorff 矩的半正定充要条件、奇异块强制的有限支持唯一性及严格正定的内点刻画。
+
+第四十二章由严格内部矩前缀和两半正定块 Schur 补给任意下一阶 Hausdorff 矩的精确区间及唯一端点支持数；第四十三章用矩消去与 Vandermonde/Lagrange 证明两端支持严格交错和差权重公式，再构造内部规范矩的开立方体光滑坐标及 Jacobian。

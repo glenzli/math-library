@@ -269,6 +269,16 @@
       "title": "第五十一章　为什么中心对称平面凸体的面积乘积由椭圆最大化，一次 Wirtinger 不等式就足够"
     },
     {
+      "id": "symmetric-planar-mahler-quadrant-area-lower-bound",
+      "file": "52_symmetric_planar_mahler_quadrant_area_lower_bound.md",
+      "title": "第五十二章　原体与极体的面积乘积最小能有多小：平面中心对称 Mahler 不等式"
+    },
+    {
+      "id": "planar-mahler-deficit-normalized-parallelogram-stability",
+      "file": "53_planar_mahler_deficit_normalized_parallelogram_stability.md",
+      "title": "第五十三章　面积乘积接近八时，凸体为什么必须接近平行四边形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
