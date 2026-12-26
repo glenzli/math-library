@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-dirichlet-series-and-the-riemann-zeta-function",
+  "title": "Dirichlet 级数与 Riemann ζ 函数",
+  "description": "证明 Dirichlet 卷积和 Euler 乘积，再由部分求和与小数部积分延拓 Riemann ζ 函数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "absolute-convergence-and-euler-products",
+      "file": "01_absolute_convergence_and_euler_products.md",
+      "title": "第一章　整数的乘法怎样进入 Dirichlet 级数"
+    },
+    {
+      "id": "fractional-part-and-meromorphic-continuation",
+      "file": "02_fractional_part_and_meromorphic_continuation.md",
+      "title": "第二章　用小数部积分越过级数的绝对收敛边界"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
