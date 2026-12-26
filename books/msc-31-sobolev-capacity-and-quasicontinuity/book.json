@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-31-sobolev-capacity-and-quasicontinuity",
+  "title": "Sobolev 容量与准连续代表",
+  "description": "以 Sobolev 能量衡量集合上的单位障碍，计算点容量阈值，并建立准连续代表的存在与准处处唯一性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "sobolev-capacity-and-point-threshold",
+      "file": "01_sobolev_capacity_and_point_threshold.md",
+      "title": "第一章　把一个集合托到高度一需要多少能量"
+    },
+    {
+      "id": "quasicontinuity-and-representatives",
+      "file": "02_quasicontinuity_and_representatives.md",
+      "title": "第二章　去掉小容量的开集以后恢复连续性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
