@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-05-intersecting-families-and-shifting",
+  "title": "相交族与位移法",
+  "description": "用位移与末元素分裂证明 Erdős–Ko–Rado 上界，再利用不交图还原取等号的单星。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "shifting-and-ekr-bound",
+      "file": "01_shifting_and_ekr_bound.md",
+      "title": "第一章　把相交族移向小标号，再数它的大小"
+    },
+    {
+      "id": "star-uniqueness-and-reverse-shifting",
+      "file": "02_star_uniqueness_and_reverse_shifting.md",
+      "title": "第二章　怎样从位移后的单星还原原族"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
