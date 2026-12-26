@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-28-choquet-integration",
+  "title": "单调容量与 Choquet 积分",
+  "description": "用层集构造非加性积分，从共单调表征进入一般可测空间上的收敛定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-capacities-and-comonotone-representation",
+      "file": "01_finite_capacities_and_comonotone_representation.md",
+      "title": "第一章　只知道各层阈值的权重，怎样给整个函数计分"
+    },
+    {
+      "id": "choquet-convergence-on-measurable-spaces",
+      "file": "02_choquet_convergence_on_measurable_spaces.md",
+      "title": "第二章　容量对集合的连续性怎样变成积分的收敛"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
