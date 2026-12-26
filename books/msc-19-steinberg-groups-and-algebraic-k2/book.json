@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-19-steinberg-groups-and-algebraic-k2",
+  "title": "Steinberg 群与代数 K₂",
+  "description": "从初等矩阵的稳定呈示到通用中央扩张与域上的 Steinberg 符号。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "elementary-matrices-and-stable-steinberg-groups",
+      "file": "01_elementary_matrices_and_stable_steinberg_groups.md",
+      "title": "第一章　初等矩阵与稳定 Steinberg 群"
+    },
+    {
+      "id": "the-universal-central-extension",
+      "file": "02_the_universal_central_extension.md",
+      "title": "第二章　从交换子提升得到通用中央扩张"
+    },
+    {
+      "id": "steinberg-symbols-and-matsumoto-theorem",
+      "file": "03_steinberg_symbols_and_matsumoto_theorem.md",
+      "title": "第三章　对角提升、Steinberg 符号与 Matsumoto 定理"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
