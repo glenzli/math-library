@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-37-arithmetic-dynamics",
+  "title": "算术动力系统",
+  "description": "用有理数上的 x^d+c 建立既约分母增长、实逃逸、规范高度与预周期判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "rational-orbits-and-denominator-growth",
+      "file": "01_rational_orbits_and_denominator_growth.md"
+    },
+    {
+      "id": "canonical-height-and-preperiodicity",
+      "file": "02_canonical_height_and_preperiodicity.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
