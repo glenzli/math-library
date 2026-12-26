@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-linear-algebraic-groups-and-bruhat-decomposition",
+  "title": "线性代数群与 Bruhat 分解",
+  "description": "从 Zariski 闭矩阵群证明 Lie–Kolchin 定理，用三角消元和相交维数读出 Bruhat 分解及完整旗的相对位置。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "zariski-closed-matrix-groups", "file": "01_zariski_closed_matrix_groups.md", "title": "第一章　哪些矩阵条件会留下一个群" },
+    { "id": "lie-kolchin-and-borel-subgroups", "file": "02_lie_kolchin_and_borel_subgroups.md", "title": "第二章　怎样从连通可解群找到一条旗" },
+    { "id": "bruhat-decomposition-and-relative-flags", "file": "03_bruhat_decomposition_and_relative_flags.md", "title": "第三章　只用上三角运算能留下什么" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
