@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 279 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 301 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -43,6 +43,7 @@
 - [生成函数与枚举](generating-functions/README.md)
 - [拟阵论](matroid-theory/README.md)
 - [拓扑图论](topological-graph-theory/README.md)
+- [拉丁方与正交阵列](msc-05-latin-squares-and-orthogonal-arrays/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -65,6 +66,8 @@
 - [有序阿贝尔群与格序群](msc-06-ordered-abelian-and-lattice-ordered-groups/README.md)
 - [交替代数与八元数](msc-17-alternative-algebras-and-octonions/README.md)
 - [有限半群与 Green 关系](msc-20-finite-semigroups-and-green-relations/README.md)
+- [Goldie 环与经典右商环](msc-16-goldie-rings-and-classical-quotients/README.md)
+- [拓扑群的度量化与完备化](msc-22-topological-groups-metrization-and-completion/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -86,6 +89,7 @@
 - [仿射群概形](msc-14-affine-group-schemes/README.md)
 - [实代数几何](msc-14-real-algebraic-geometry/README.md)
 - [Steinberg 群与代数 K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
+- [正合范畴与 Quillen K 理论](msc-19-exact-categories-and-quillen-k-theory/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -138,6 +142,7 @@
 - [四元数切片正则函数](msc-30-quaternionic-slice-regular-functions/README.md)
 - [时间尺度上的微积分](msc-26-time-scale-calculus/README.md)
 - [万有全纯函数与 Taylor 级数](msc-30-universal-holomorphic-functions/README.md)
+- [单调容量与 Choquet 积分](msc-28-choquet-integration/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -155,6 +160,7 @@
 - [小波分析](wavelet-analysis/README.md)
 - [局部紧阿贝尔群上的调和分析](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
 - [非阿基米德 Banach 空间与算子](msc-46-non-archimedean-banach-spaces/README.md)
+- [积分方程的 Nyström 近似](msc-45-nystrom-integral-equation-approximation/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -171,6 +177,8 @@
 - [随机动力系统](msc-37-random-dynamical-systems/README.md)
 - [无限维耗散动力系统](msc-37-infinite-dimensional-dissipative-dynamics/README.md)
 - [随机 Volterra 方程](msc-45-stochastic-volterra-equations/README.md)
+- [Sturm–Liouville 理论](msc-34-sturm-liouville-theory/README.md)
+- [混合型偏微分方程](msc-35-mixed-type-partial-differential-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -268,6 +276,14 @@
 - [副受控分布基础](msc-60-paracontrolled-distributions-foundations/README.md)
 - [方向数据的统计](msc-62-directional-statistics/README.md)
 - [统计荟萃分析](msc-62-statistical-meta-analysis/README.md)
+- [非线性期望与随机过程](msc-60-nonlinear-expectations-and-stochastic-processes/README.md)
+- [随机重置与扩散](msc-60-stochastic-resetting/README.md)
+- [精算损失与破产概率](msc-62-actuarial-loss-and-ruin/README.md)
+- [环境浓度的检出限](msc-62-environmental-detection-limits/README.md)
+- [Markov 数据的精确检验](msc-62-exact-tests-for-markov-data/README.md)
+- [有限统计模型的信息几何](msc-62-information-geometry/README.md)
+- [Poisson 计数与背景扣除](msc-62-poisson-counting-and-background/README.md)
+- [稳健参数设计](msc-62-robust-parameter-design/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -307,6 +323,7 @@
 - [离散切换动力系统](msc-93-switched-dynamical-systems/README.md)
 - [有限树上的动态资产定价](msc-91-dynamic-asset-pricing/README.md)
 - [连续时间确定性最优控制](msc-49-deterministic-optimal-control/README.md)
+- [精算风险过程的数学](msc-91-actuarial-risk-processes/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -348,6 +365,8 @@
 - [不可压缩磁流体力学的数学](msc-76-incompressible-magnetohydrodynamics/README.md)
 - [超导规范模型的数学](msc-82-superconducting-gauge-models/README.md)
 - [标量–张量引力的数学](msc-83-scalar-tensor-gravity/README.md)
+- [热浮力对流的数学](msc-76-thermal-convection/README.md)
+- [Maxwell 交错差分的数学](msc-78-maxwell-staggered-grid/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -370,3 +389,6 @@
 - [化学反应网络的数学](msc-92-chemical-reaction-networks/README.md)
 - [无源线性电路的数学](msc-94-passive-linear-circuits/README.md)
 - [知觉分辨的数学](msc-91-psychophysical-discrimination/README.md)
+- [相变传热的焓离散](msc-80-enthalpy-discretization-for-phase-change/README.md)
+- [统计天文学的选择效应](msc-85-statistical-astronomy-selection/README.md)
+- [球壳地磁势的数学](msc-86-geomagnetic-potential-fields/README.md)
