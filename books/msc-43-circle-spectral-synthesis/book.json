@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-43-circle-spectral-synthesis",
+  "title": "圆周上的谱综合",
+  "description": "平移不变闭空间、Fejér 重建、卷积理想与弱星谱综合。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "translation-invariance-and-norm-synthesis",
+      "title": "第一章　平移不变空间怎样由频率决定",
+      "file": "01_translation_invariance_and_norm_synthesis.md"
+    },
+    {
+      "id": "convolution-ideals-and-the-weak-star-endpoint",
+      "title": "第二章　卷积所能生成的函数与端点限制",
+      "file": "02_convolution_ideals_and_the_weak_star_endpoint.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
