@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-12-differential-algebra-and-picard-vessiot",
+  "title": "微分代数与一阶 Picard–Vessiot 扩张",
+  "description": "从导子延拓、常数域与 Wronskian，到一阶 Picard–Vessiot 分类、微分 Galois 群和固定域。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "derivations-and-differential-field-extensions",
+      "file": "01_derivations_and_differential_field_extensions.md",
+      "title": "第一章　微分域、导子延拓与常数"
+    },
+    {
+      "id": "wronskians-and-linear-differential-equations",
+      "file": "02_wronskians_and_linear_differential_equations.md",
+      "title": "第二章　Wronskian 与线性微分方程的解空间"
+    },
+    {
+      "id": "first-order-picard-vessiot-extensions",
+      "file": "03_first_order_picard_vessiot_extensions.md",
+      "title": "第三章　从对数导数分类一阶 Picard–Vessiot 扩张"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
