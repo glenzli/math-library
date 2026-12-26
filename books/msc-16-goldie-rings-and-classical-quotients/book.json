@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-goldie-rings-and-classical-quotients",
+  "title": "Goldie 环与经典右商环",
+  "description": "从本质右理想中的正则元和右 Ore 条件，到半单 Artin 经典右商环。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "essential-right-ideals-and-regular-elements",
+      "file": "01_essential_right_ideals_and_regular_elements.md",
+      "title": "第一章　本质右理想与正则元"
+    },
+    {
+      "id": "regular-denominators-and-classical-right-quotients",
+      "file": "02_regular_denominators_and_classical_right_quotients.md",
+      "title": "第二章　正则分母与经典右商环"
+    },
+    {
+      "id": "goldie-theorem-and-matrix-quotients",
+      "file": "03_goldie_theorem_and_matrix_quotients.md",
+      "title": "第三章　Goldie 定理与矩阵商环"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
