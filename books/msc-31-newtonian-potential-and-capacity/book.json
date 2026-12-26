@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-31-newtonian-potential-and-capacity",
+  "title": "牛顿位势与容量",
+  "description": "用球面平均读出点源的位势，再从相互作用能量构造紧集的容量与平衡测度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "newtonian-kernel-and-spherical-means",
+      "file": "01_newtonian_kernel_and_spherical_means.md",
+      "title": "第一章　球面平均怎样辨认点源"
+    },
+    {
+      "id": "newtonian-energy-and-compact-set-capacity",
+      "file": "02_newtonian_energy_and_compact_set_capacity.md",
+      "title": "第二章　单位电荷怎样在紧集上取得最低能量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
