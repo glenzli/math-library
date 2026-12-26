@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-94-erasure-correcting-codes",
+  "title": "擦除纠正码",
+  "description": "从坐标投影、线性校验与多项式求值建立有限擦除纠正码的基本理论。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "coordinate-projections-and-distance",
+      "file": "01_coordinate_projections_and_distance.md",
+      "title": "第一章　从剩下的位置读回整条记录"
+    },
+    {
+      "id": "linear-erasure-recovery",
+      "file": "02_linear_erasure_recovery.md",
+      "title": "第二章　把空缺位置写成未知量"
+    },
+    {
+      "id": "polynomial-evaluation-codes",
+      "file": "03_polynomial_evaluation_codes.md",
+      "title": "第三章　用多项式在不同点的取值保存一条记录"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
