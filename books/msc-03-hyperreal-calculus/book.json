@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "msc-03-hyperreal-calculus",
+  "title": "超实数与一元微积分",
+  "description": "从实超幂的有序域与有限量的标准部出发，刻画一元函数的连续性、导数与一致连续性。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hyperreal-field-and-standard-part",
+      "file": "01_hyperreal_field_and_standard_part.md",
+      "title": "第一章　超实有序域与有限量的标准部"
+    },
+    {
+      "id": "derivatives-and-uniform-continuity",
+      "file": "02_derivatives_and_uniform_continuity.md",
+      "title": "第二章　用超实差商判定导数和一致连续"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
