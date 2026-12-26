@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-path-signatures-and-shuffle-identities",
+  "title": "路径签名与交织恒等式",
+  "description": "构造分段光滑路径的任意阶签名，证明 Chen 恒等式、交织、重参数化与回走规则。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "iterated-integrals-and-chen-identity",
+      "file": "01_iterated_integrals_and_chen_identity.md",
+      "title": "第一章　把一段路径写成张量序列"
+    },
+    {
+      "id": "shuffle-reparametrization-and-reversal",
+      "file": "02_shuffle_reparametrization_and_reversal.md",
+      "title": "第二章　交织、换时钟与原路回走"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

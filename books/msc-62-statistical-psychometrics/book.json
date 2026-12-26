@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-psychometrics",
+  "title": "数理心理测量",
+  "description": "从 Rasch 的总分充分性到题目难度的条件似然与精确比较。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "rasch-model-and-score-conditioning",
+      "file": "01_rasch_model_and_score_conditioning.md",
+      "title": "第一章　总分相同时，答对的是哪一题"
+    },
+    {
+      "id": "conditional-item-calibration",
+      "file": "02_conditional_item_calibration.md",
+      "title": "第二章　哪些难度差能从作答记录定标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

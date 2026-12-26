@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-random-walks-in-random-environments",
+  "title": "随机环境中的随机游走",
+  "description": "一维近邻静态随机环境中的路径律、尺度、首达概率、常返与方向逃逸。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "quenched-scale-and-hitting",
+      "file": "01_quenched_scale_and_hitting.md",
+      "title": "第一章　沿着一段介质，先碰到哪一端"
+    },
+    {
+      "id": "iid-recurrence-and-transience",
+      "file": "02_iid_recurrence_and_transience.md",
+      "title": "第二章　两侧介质怎样决定常返方向"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

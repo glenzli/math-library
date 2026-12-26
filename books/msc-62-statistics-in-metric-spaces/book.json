@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistics-in-metric-spaces",
+  "title": "度量空间中的统计",
+  "description": "从距离和平方损失建立 Fréchet 平均，证明几何唯一性与经验权重稳定性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "frechet-means-and-examples", "file": "01_frechet_means_and_examples.md"},
+    {"id": "midpoint-inequality-and-empirical-means", "file": "02_midpoint_inequality_and_empirical_means.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
