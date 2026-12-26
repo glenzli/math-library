@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-commuting-and-generating-probabilities",
+  "title": "有限群的交换概率与生成概率",
+  "description": "由共轭类计算有限群的交换概率，由 Frattini 商计算有限 p 群的生成概率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "commuting-pairs",
+      "file": "01_commuting_probability_and_conjugacy.md",
+      "title": "第一章　把有限群中可交换的有序对数两遍"
+    },
+    {
+      "id": "generating-tuples",
+      "file": "02_frattini_quotient_and_random_generators.md",
+      "title": "第二章　用 Frattini 商计算生成概率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
