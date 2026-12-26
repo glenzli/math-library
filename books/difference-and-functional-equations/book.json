@@ -219,6 +219,16 @@
       "title": "第四十一章　Gamma 比值的强单调性：Beta 积分与归一化后的 Laplace 核"
     },
     {
+      "id": "gamma-product-ratios-weak-majorization-and-hinge",
+      "file": "42_gamma_product_ratios_weak_majorization_and_hinge.md",
+      "title": "第四十二章　多个 Gamma 因子的比值怎样由移位的前缀和比较"
+    },
+    {
+      "id": "gamma-ratio-kernel-necessity-and-integer-shift-examples",
+      "file": "43_gamma_ratio_kernel_necessity_and_integer_shift_examples.md",
+      "title": "第四十三章　对数完全单调性是否真的等价于核非负"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

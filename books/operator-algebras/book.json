@@ -719,6 +719,146 @@
       "title": "第一百四十一章　非交叉累积量如何把矩序列变成形式 R 变换"
     },
     {
+      "id": "mixed-free-cumulants-and-adjacent-products",
+      "file": "142_mixed_free_cumulants_and_adjacent_products.md",
+      "title": "第一百四十二章　混合自由累积量与相邻乘积公式"
+    },
+    {
+      "id": "free-additive-convolution-and-analytic-r-transform",
+      "file": "143_free_additive_convolution_and_analytic_r_transform.md",
+      "title": "第一百四十三章　自由加法卷积与解析 R 变换"
+    },
+    {
+      "id": "free-poisson-limit-and-noncrossing-counts",
+      "file": "144_free_poisson_limit_and_noncrossing_counts.md",
+      "title": "第一百四十四章　自由稀有事件极限与非交叉分拆的计数"
+    },
+    {
+      "id": "marchenko-pastur-density-atoms-and-scaling",
+      "file": "145_marchenko_pastur_density_atoms_and_scaling.md",
+      "title": "第一百四十五章　Marchenko–Pastur 分布的密度、原子和缩放"
+    },
+    {
+      "id": "fock-creation-gauge-and-conditional-cumulants",
+      "file": "146_fock_creation_gauge_and_conditional_cumulants.md",
+      "title": "第一百四十六章　Fock 空间的保持算子与自由累积量实现"
+    },
+    {
+      "id": "compact-free-infinite-divisibility-and-hankel-positivity",
+      "file": "147_compact_free_infinite_divisibility_and_hankel_positivity.md",
+      "title": "第一百四十七章　紧支撑自由无限可分性与累积量 Hankel 判据"
+    },
+    {
+      "id": "kreweras-regions-and-free-compression",
+      "file": "148_kreweras_regions_and_free_compression.md",
+      "title": "第一百四十八章　Kreweras 区域补与自由投影压缩"
+    },
+    {
+      "id": "two-free-projections-and-free-jacobi-law",
+      "file": "149_two_free_projections_and_free_jacobi_law.md",
+      "title": "第一百四十九章　两个自由投影的角谱分布与自由 Jacobi 律"
+    },
+    {
+      "id": "s-transform-and-free-multiplicative-convolution",
+      "file": "150_s_transform_and_free_multiplicative_convolution.md",
+      "title": "第一百五十章　S 变换与自由乘法卷积的解析证明"
+    },
+    {
+      "id": "fuss-catalan-moments-and-free-product-spectral-edges",
+      "file": "151_fuss_catalan_moments_and_free_product_spectral_edges.md",
+      "title": "第一百五十一章　Fuss–Catalan 矩与 Marchenko–Pastur 自由乘积的谱边缘"
+    },
+    {
+      "id": "free-conjugate-variables-and-fisher-information",
+      "file": "152_free_conjugate_variables_and_fisher_information.md",
+      "title": "第一百五十二章　自由共轭变量与非微状态 Fisher 信息"
+    },
+    {
+      "id": "mixed-free-difference-quotients-and-stam-inequality",
+      "file": "153_mixed_free_difference_quotients_and_stam_inequality.md",
+      "title": "第一百五十三章　混合自由差商、共轭变量投影与 Stam 不等式"
+    },
+    {
+      "id": "logarithmic-energy-and-signed-measure-negativity",
+      "file": "154_logarithmic_energy_and_signed_measure_negativity.md",
+      "title": "第一百五十四章　对数能量与零质量符号测度的 Fourier 负定性"
+    },
+    {
+      "id": "semicircular-log-energy-variational-principle",
+      "file": "155_semicircular_log_energy_variational_principle.md",
+      "title": "第一百五十五章　半圆的对数势与固定方差的唯一极大原理"
+    },
+    {
+      "id": "free-brownian-fock-model-and-quadratic-variation",
+      "file": "156_free_brownian_fock_model_and_quadratic_variation.md",
+      "title": "第一百五十六章　自由 Brownian 运动的 Fock 构造与平方变差"
+    },
+    {
+      "id": "adapted-biprocesses-and-free-ito-isometry",
+      "file": "157_adapted_biprocesses_and_free_ito_isometry.md",
+      "title": "第一百五十七章　适应双过程与自由 Itô 等距积分"
+    },
+    {
+      "id": "free-polynomial-ito-formula-and-adapted-quadratic-terms",
+      "file": "158_free_polynomial_ito_formula_and_adapted_quadratic_terms.md",
+      "title": "第一百五十八章　自由多项式 Itô 公式的离散推导"
+    },
+    {
+      "id": "free-heat-flow-cauchy-burgers-and-subordination",
+      "file": "159_free_heat_flow_cauchy_burgers_and_subordination.md",
+      "title": "第一百五十九章　自由热流的 Cauchy–Burgers 方程与解析从属"
+    },
+    {
+      "id": "semicircle-smoothing-density-and-boundary-parameter",
+      "file": "160_semicircle_smoothing_density_and_boundary_parameter.md",
+      "title": "第一百六十章　半圆平滑的密度界与实轴边界参数"
+    },
+    {
+      "id": "atomic-initial-heat-support-and-bernoulli-gap-transition",
+      "file": "161_atomic_initial_heat_support_and_bernoulli_gap_transition.md",
+      "title": "第一百六十一章　有限原子初值的自由热流支持与 Bernoulli 间隙转变"
+    },
+    {
+      "id": "finite-quasibases-and-von-neumann-basic-construction",
+      "file": "162_finite_quasibases_and_von_neumann_basic_construction.md",
+      "title": "第一百六十二章　有限拟基与 von Neumann 基本构造的迹"
+    },
+    {
+      "id": "complete-index-bound-and-finite-index-group-inclusions",
+      "file": "163_complete_index_bound_and_finite_index_group_inclusions.md",
+      "title": "第一百六十三章　完全正下界的最优值与有限指标群包含"
+    },
+    {
+      "id": "finite-index-jones-tower-and-markov-trace",
+      "file": "164_finite_index_jones_tower_and_markov_trace.md",
+      "title": "第一百六十四章　有限拟基 Jones 塔与 Markov 迹关系"
+    },
+    {
+      "id": "jones-wenzl-positivity-and-index-quantization",
+      "file": "165_jones_wenzl_positivity_and_index_quantization.md",
+      "title": "第一百六十五章　Jones–Wenzl 投影正性与低指数的量子化"
+    },
+    {
+      "id": "index-multiplicativity-and-relative-commutant-dimension",
+      "file": "166_index_multiplicativity_and_relative_commutant_dimension.md",
+      "title": "第一百六十六章　指数乘法与相对交换子的维数上界"
+    },
+    {
+      "id": "irreducible-inclusions-and-outer-group-actions",
+      "file": "167_irreducible_inclusions_and_outer_group_actions.md",
+      "title": "第一百六十七章　不可约包含、外部有限群作用与相对交换子"
+    },
+    {
+      "id": "infinite-tensor-product-states-and-factoriality",
+      "file": "168_infinite_tensor_product_states_and_factoriality.md",
+      "title": "第一百六十八章　无限矩阵乘积态的表示、条件期望与因子性"
+    },
+    {
+      "id": "itpfi-modular-eigenbasis-and-trace-obstruction",
+      "file": "169_itpfi_modular_eigenbasis_and_trace_obstruction.md",
+      "title": "第一百六十九章　无穷矩阵乘积的模特征基与正常迹障碍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

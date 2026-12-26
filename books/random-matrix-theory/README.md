@@ -193,6 +193,37 @@
 144. [紧辛群与负行列式正交分量：相同的随机正角谱](144_haar_symplectic_negative_orthogonal_angle_laws.md)
 145. [经典紧群的特征多项式：Chebyshev 平均与特殊实点的精确矩](145_classical_compact_group_characteristic_polynomial_moments.md)
 
+146. [Jacobi 系综的精确归一化：Rodrigues 多项式与 Selberg 乘积](146_jacobi_selberg_normalization_rodrigues_moments.md)
+147. [经典紧群的双端点 Mellin 矩：精确负矩边界、增长常数与对数高斯极限](147_classical_compact_group_endpoint_mellin_growth.md)
+
+148. [Jacobi 硬边缘的 Bessel 核：从多项式级数到正交和式](148_jacobi_mehler_heine_bessel_hard_edge_kernel.md)
+149. [Jacobi 两个硬边缘：Bessel 空区间分布与渐近独立](149_jacobi_bessel_hard_edge_counts_two_end_limits.md)
+
+150. [Laguerre 硬边缘与 Wishart 最小特征值：同一个 Bessel 核](150_laguerre_hard_edge_bessel_kernel_wishart_scaling.md)
+151. [整数 Laguerre 参数的最小根：有限 Laguerre 行列式与修正 Bessel 公式](151_integer_laguerre_smallest_root_modified_bessel_determinant.md)
+
+152. [长 Ginibre 乘积的奇异值联合高斯极限：由 Haar 旗标消除方向误差](152_long_ginibre_singular_value_joint_clt_haar_flags.md)
+153. [长 Ginibre 乘积的指数矩与大偏差：Haar 方向误差的精确负矩](153_long_ginibre_singular_volume_log_mgf_large_deviations.md)
+
+154. [截断 Haar 矩阵的 QR 体积：独立 Beta 增量与乘积指数](154_truncated_haar_qr_beta_diagonal_and_product_exponents.md)
+155. [非平稳截断 Haar 乘积：时变漂移、高斯波动与固定参数大偏差](155_nonstationary_truncated_haar_product_fluctuations_and_deviations.md)
+
+156. [截断 Haar 矩阵的矩阵球密度与非正规特征值联合律](156_truncated_haar_matrix_ball_schur_eigenvalue_density.md)
+157. [截断 Haar 谱的独立 Beta 半径及宏观圆盘极限](157_truncated_haar_beta_radii_macroscopic_circular_limits.md)
+
+158. [Beta 半径的统一中等偏差：从密度展开到相对尾概率](158_beta_uniform_moderate_deviation_tail_estimates.md)
+159. [截断 Haar 最大模的 Gumbel 波动：独立半径的非同分布极值](159_truncated_haar_spectral_radius_gumbel_limit.md)
+160. [截断 Haar 盘内核的 Möbius 协变与微观 Ginibre 极限](160_truncated_haar_bulk_kernel_mobius_covariance.md)
+161. [截断 Haar 内区局部计数、空洞与远隔窗口的独立极限](161_truncated_haar_bulk_local_statistics_separation.md)
+162. [截断 Haar 谱边的复 Beta 尾与 Ginibre 边缘核](162_truncated_haar_edge_kernel_complex_beta_limit.md)
+163. [截断 Haar 谱圆周的外侧点数、临界环带与高斯波动](163_truncated_haar_edge_exterior_count_fluctuations.md)
+164. [Dyson 矩阵布朗运动：从特征值微分到不碰撞](164_dyson_brownian_eigenvalue_sde_noncollision.md)
+165. [不碰撞布朗运动的转移行列式与 GUE 平衡](165_dyson_doob_transform_heat_kernel_ou_equilibrium.md)
+166. [一般 β 的束缚 Dyson 过程：可逆平衡与同步耦合收缩](166_dyson_ou_general_beta_reversibility_contraction.md)
+167. [Dyson 谱流的经验矩闭合层级与动态半圆律](167_dyson_empirical_moment_hierarchy_semicircle_flow.md)
+168. [Dyson 谱流的复特征线：不要求初始高阶矩的极限](168_dyson_resolvent_characteristics_weak_initial_data.md)
+169. [Dyson 宏观谱半群、Wasserstein 收缩及半圆平衡](169_dyson_hydrodynamic_semigroup_wasserstein_equilibrium.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -336,3 +367,27 @@
 第一百四十二章由实旋转平面伴随混合 Jacobian 推导 Haar SO 偶奇维的正角谱 Weyl 密度及余弦/半整数正弦核。第一百四十三章证明内部普通正弦核和端点反射正弦核、短端窗口线性/立方概率阶、端点计数及双端渐近独立。
 
 第一百四十四章从四元数辛群与负正交分量的伴随 Jacobian 证明相同随机正角谱、整数正弦核与双端相减反射。第一百四十五章将各紧群的随机共轭谱变为 Chebyshev 正交系综，证明四类平均特征多项式、特殊实点与固定零导数的精确一二阶及混合矩。
+
+第一百四十六章由 Rodrigues 首一化、范数 Beta 积分与 Gamma 消去严格证明 Jacobi 二次 Vandermonde 配分 Selberg 乘积和双端实负矩的精确边界。第一百四十七章将经典紧群去根特征因子映射为 Jacobi 双端点，给出 Mellin 精确矩、收敛级数首常数和两个对数端点联合独立高斯极限。
+
+第一百四十八章由 Jacobi 多项式的对称微分算子、有限超几何级数及全频段 Mehler–Heine 界，严格求固定参数硬边缘的 Bessel 核加权一致极限。第一百四十九章用可积对角支配和跨端 Christoffel–Darboux 衰减证明 Bessel 空区间、短距概率、两端联合计数及极端根独立极限。
+
+第一百五十章以 Laguerre 级数及全频统一界证明与 Jacobi 同一 Bessel 硬边核，厘清复 Wishart 三种最小特征值归一尺度。第一百五十一章以平移谱、合流行列式和 Laguerre 列差得固定整数参数最小根有限精确式与修正 Bessel Toeplitz 行列式极限。
+
+第一百五十二章补足第七十七章仅证明 Lyapunov 指数的波动边界：全 QR 旗标独立 Gamma 增量及 Haar 重合量统一紧界导出真实奇异值联合独立高斯极限。第一百五十三章证明重合负矩精确阈值、独立方向比较给最大外幂体积对数指数矩增长，并严谨确定可达斜率上的两尾与局部大偏差率。
+
+第一百五十四章由截断 Haar 列的条件复球面投影证明 QR 对角平方独立 Beta，导出长乘积实际奇异指数、联合高斯及条件数。第一百五十五章严格处理任意时变截断参数的累积中心/方差与实际奇异波动、扩大环境时的修正漂移和固定截断参数的大偏差。
+
+第一百五十六章对足够深的 Haar 截断证明条件列球密度的行列式望远镜消去、矩阵球密度、Schur 自由列积分与复谱盘内核。第一百五十七章证明独立 Beta 半径、有限环境比值宏观非均匀圆盘密度与最外根界，以及极深截断放大后的圆律。
+
+第一百五十八章用 Stirling 局部密度与对数凹远尾控制一致证明同阶 Beta 参数的相对中等偏差。第一百五十九章由最高形状尾部窗口、Gaussian算术尾和及Poisson超阈计数证明截断Haar精确中心下的Gumbel谱半径极限及第二极值。
+
+第一百六十章以负二项核尾部指数小估计、Möbius 自同构与面积相位换元严格证明非均匀谱盘内的局部 Ginibre 核。第一百六十一章从全阶相关密度的支配级数得到局部计数、圆盘空洞概率和面积刚性周长方差，证明固定宏观分离窗口的联合独立极限。
+
+第一百六十二章由有限核截断因子的精确多项式微分及解析 Beta 密度紧集一致估计证明谱边复 Gaussian 尾核，并区分边缘强度与二阶排斥。第一百六十三章用独立 Beta 半径的形状窗口统一近似、远形状尾和和三角阵中心极限定理严格证明边缘外侧点数及临界环带的联合波动。
+
+第一百六十四章从简单谱的二阶微分及各向同性矩阵噪声推导 Dyson 方程，由平方半径和对数 Vandermonde 的障碍函数证明 $\beta\ge1$ 全局不碰撞。第一百六十五章以杀死布朗热核的反对称反射、调和 Vandermonde 的 Doob 变换得到复 Hermitian 谱转移核，再用束缚时间变换与矩阵 OU 证明 GUE 详细平衡和收敛。
+
+第一百六十六章严格用杀死区域内的局部 Girsanov 路径权重及布朗桥反转，证明一般 Gaussian β 平衡可逆，再用同步耦合逐对消去建立指数收缩与唯一平衡。第一百六十七章推导有限谱经验矩精确层级和协变差，用一致高阶矩界及鞅消失证明确定性矩流及近零初值的动态半圆律。
+
+第一百六十八章从有限粒子的精确复 resolvent 随机式、上半平面不动点唯一性和确定性特征线估计得到任意弱初值的概率谱极限与复 Burgers 方程。第一百六十九章证明宏观谱半群和缩放规律，将同步粒子耦合经分位函数逼近及弱极限传为 Wasserstein 收缩，得到半圆律唯一平衡及最优指数速度。

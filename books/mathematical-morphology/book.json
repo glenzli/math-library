@@ -299,6 +299,16 @@
       "title": "第五十七章　最小体积外接椭球及其接触矩：Löwner 条件与对称极体对偶"
     },
     {
+      "id": "convex-centroid-directional-width-and-homothetic-bounds",
+      "file": "58_convex_centroid_directional_width_and_homothetic_bounds.md",
+      "title": "第五十八章　凸体的体积重心为什么不会太接近任一支持面：同心缩放子集与方向宽度界"
+    },
+    {
+      "id": "minkowski-asymmetry-center-support-linear-program-and-simplex",
+      "file": "59_minkowski_asymmetry_center_support_linear_program_and_simplex.md",
+      "title": "第五十九章　一个凸体离中心对称有多远：Minkowski 不对称度、最优中心与多面体线性规划"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

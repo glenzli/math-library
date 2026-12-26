@@ -46,6 +46,9 @@
 34. [第三十四章　当运输不再看平均代价而是看最大位移：无穷阶 Wasserstein 距离](34_infinity_wasserstein_limit_and_quantile_formula.md)
 35. [第三十五章　有限瓶颈运输的可行阈值，怎样由加权 Hall 条件完整刻画](35_finite_bottleneck_transport_and_weighted_hall_criterion.md)
 
+36. [第三十六章　一般度量空间里的闭邻域质量判据](36_infinity_transport_closed_neighborhood_hall.md)
+37. [第三十七章　无穷阶 Wasserstein 的完备性、直线插值与不同拓扑](37_infinity_wasserstein_completeness_and_geodesic.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -78,3 +81,5 @@
 第三十二章由有限权重弱对偶、严格比较超平面、梯度质量残差和零和权重强制有界证明半离散二次传输 Laguerre 最优分配、耦合及连通支撑上的权重唯一性；第三十三章构造精确边缘质量修补、独立代价缺口上界及一维分位数权重差分和带权路径 Hessian，证明局部权重误差证书。
 
 第三十四章在 Polish 空间建立无穷阶 Wasserstein 扩展度量、有限最优耦合存在性、有限阶极限及实直线分位/分布夹逼；第三十五章以有限实容量最大流最小割证明加权 Hall 瓶颈运输判据，等质量的交替路径完全匹配及阈值有限性。
+
+第三十六章用紧集有限分割和耦合弱极限证明一般完整可分度量空间的闭邻域质量充要判据；第三十七章证明无穷阶有限距离分支完备、欧氏凸域中的常速测地线，以及 Hausdorff 下界和与弱拓扑的区别。

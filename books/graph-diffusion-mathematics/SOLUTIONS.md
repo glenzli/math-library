@@ -2199,3 +2199,80 @@ $$
 由 Cauchy–Schwarz，$1=(\sum_i p_i)^2\le n\sum_i p_i^2$，仅在全部 $p_i=1/n$ 时等号。故平均电阻的唯一最大分布为均匀分布，最大值 $2(n-1)/(n^2 w)$。
 
 </div>
+
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+锚定自由精度是标量 $w$，故第二个顶点值为 $N(0,1/w)$，差值方差为 $1/w$。中心化约束 $X_1+X_2=0$ 蕴涵 $X_2-X_1=2X_2$，差值方差同为 $1/w$，所以中心化两个坐标各方差 $1/(4w)$，彼此协方差为 $-1/(4w)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$L=4(I-\mathbf1\mathbf1^{\mathsf T}/4)$，所以 $L^+=(I-\mathbf1\mathbf1^{\mathsf T}/4)/4$，不同两点的 $R_{ij}=(e_i-e_j)^{\mathsf T}(e_i-e_j)/4=1/2$。锚定三个自由坐标的方差分别为 $1/2$，任何不同两个的协方差由 (43.3) 为 $(1/2+1/2-1/2)/2=1/4$，即自由协方差矩阵 $(I_3+\mathbf1_3\mathbf1_3^{\mathsf T})/4$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+中点值记为 $y$，二次型为 $ay^2+b(y-v)^2=(a+b)(y-bv/(a+b))^2+abv^2/(a+b)$。所以条件法是 $N(bv/(a+b),1/(a+b))$。均值也正是两端按边权的加权平均。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+在两端顺序下 $L_{BB}=\operatorname{diag}(a,b)$、$L_{BD}=(-a,-b)^{\mathsf T}$、$L_{DD}=a+b$。代入 (43.6) 得
+$$
+ S_B=\frac{ab}{a+b}\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+若边界值任意为 $u,v$，对中点值最小化 $a(y-u)^2+b(y-v)^2$，最小值为 $\tfrac{ab}{a+b}(u-v)^2$，与边界二次型一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+固定中心锚点零后，每个叶子只有与中心相连的一项能量 $w_iY_i^2$，无叶子间交叉项。自由精度矩阵是 $\operatorname{diag}(w_i)$，故密度归一化后为一维正态密度的乘积：各叶子独立，方差分别 $1/w_i$。
+
+</div>
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+树的各边差值独立，方差为 $1,1/2,1/4$，不论选什么方向均是如此。三条边差联合协方差为 $\operatorname{diag}(1,1/2,1/4)$；沿全路径求和，端点差方差为 $1+1/2+1/4=7/4$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$r_i=1,T=4$，所以每条边方差 $1-1/4=3/4$，任意不同边协方差 $-1/4$。四边和的方差为对角和 $4(3/4)=3$ 加上十二个非对角项 $12(-1/4)=-3$，总和零，符合闭环约束。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$T=6$，(44.5) 给
+$$
+ \begin{pmatrix}
+ 5/6&-1/3&-1/2\\
+ -1/3&4/3&-1\\
+ -1/2&-1&3/2
+ \end{pmatrix}.
+$$
+每行和零符合总差约束。第一条边两端的有效电阻就是其差值方差 $5/6$，也等于 (44.6) 中 $s=1,T=6$ 的值。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+闭环全部差值之和恒零，因此一条弧的差值和恰等于其余弧差值和的负值。由 (44.5)，若一条弧的电阻参数和为 $s$，其方差为 $s-s^2/T$；另一条弧为 $(T-s)-(T-s)^2/T=s(T-s)/T$。负号不改变方差，两种表达式完全一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+取 $C_1=1,C_{n-1}=n-1,T=n$。由 (44.7)，协方差是 $1-(n-1)/n=1/n$，方差 $(n-1)-(n-1)^2/n=(n-1)/n>0$。$H_n$ 的零值来自总增量约束，并不令每个部分和为零；内部累计差仍有非零方差，是桥而非恒零过程。
+
+</div>

@@ -55,6 +55,9 @@
 40. [第四十章　多个平均映射复合后还可以平均到什么程度：参数合成与共同不动点](40_averaged_operator_composition_parameters_and_common_fixed_points.md)
 41. [第四十一章　多个凸集的投影何时线性收敛：循环、同步与集合相交的几何正则性](41_cyclic_and_simultaneous_projection_linear_regularity_rates.md)
 
+42. [第四十二章　原问题、对偶问题与 Douglas–Rachford 不动点的精确配对](42_attouch_thera_dual_and_douglas_rachford_fixed_point_pairs.md)
+43. [第四十三章　为什么某些原解与对偶解可以任意配对，以及最近不动点如何分解](43_paramonotonicity_and_orthogonal_solution_projection.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -96,3 +99,5 @@
 第三十八章由 Hilbert 平方恒等式完整证明 Krasnosel'skiĭ–Mann 松弛的 Fejér 下降、单调残差和可和尾界、弱–强闭性及弱收敛；第三十九章将局部残差误差界转化为线性集合距离与具体极限的范数收敛，并给平面旋转族的精确最佳最坏残差、固定序列与一致估计的极限差异。
 
 第四十章给平均映射的平方判据、复合与凸组合参数及共同固定点和轮残差界；第四十一章用线性正则性从投影 Fejér 下降得到循环与同步投影的几何距离及强迭代尾误差，展示相切凸集的正则性反例。
+
+第四十二章由原对偶解对建立 Attouch–Théra 包含式与 Douglas–Rachford 不动点双射、配对距离和 skew 反例；第四十三章证明次微分参数单调性、全部交叉配对与正交仿射解空间，再给最近不动点的独立投影公式。

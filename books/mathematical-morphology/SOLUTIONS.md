@@ -2549,3 +2549,70 @@ $$
 由中心对称极对偶，$J(K^\circ)=L(K)^\circ=\mathbb B$。$K^\circ$ 同样原点中心对称，应用 John 包围界得 $K^\circ\subseteq\sqrt n\,\mathbb B$。取极体使包含反向，得到 $(\sqrt n\,\mathbb B)^\circ=(1/\sqrt n)\mathbb B\subseteq(K^\circ)^\circ=K$，正是所需结论。
 
 </div>
+
+
+## 第五十八章习题解答
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+$n=2$，由定理58.2，重心到每个支持面的距离至少 $12/3=4$、至多 $2\cdot12/3=8$。两距离之和为十二，故每一个均在 $[4,8]$ 内，较大与较小的距离比至多二。三角形的底边和顶点支持线可以达到此比。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+由第58.4节，尖点以下高度截段为同心缩放锥，$F(t)=t^3$ 对 $t\in[0,1]$。重心高度 $\int_0^1(1-t^3)dt=3/4$。距尖点支持面为 $3/4$，距底面为 $1/4$，距离之比为三，达到维数常数。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+若含球 $x_0+r\mathbb B$，则任何单位方向的最大、最小支持位置分别至少 $u\cdot x_0+r$ 和至多 $u\cdot x_0-r$，故方向宽度至少 $2r$。由 (58.6)，$h_K(u)-u\cdot g_K\ge2r/(n+1)$。原点半径 $2r/(n+1)$ 球平移至 $g_K$ 后，其支持函数是 $u\cdot g_K+2r/(n+1)$，对所有单位方向不超过 $h_K(u)$，故该球包含于 $K$，即 (58.7)。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+从高度一处顶点作比例 $1-t$ 的缩放，其高度至少 $t$ 的三角形面积比例为 $(1-t)^2$，所以 $F(t)=1-(1-t)^2=2t-t^2$，密度为 $2(1-t)$。于是
+$\mathbb E H=2\int_0^1t(1-t)dt=1/3$，
+$\mathbb E H^2=2\int_0^1t^2(1-t)dt=1/6$。重心高度 $1/3$，恰达到 (58.5) 的下端。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+中心反射保持 $K$ 且其 Jacobian 行列式的绝对值是一。换元 $y=2c-x$ 得 $\int_K x\,dx=\int_K(2c-y)\,dy=2c|K|-\int_K y\,dy$，所以 $g_K=2c-g_K$，即 $g_K=c$。作 $F(x)=Lx+b$ 后，$F(2c-x)=2F(c)-F(x)$，因此像凸体仍关于 $F(c)$ 对称，而 (58.2) 也给 $g_{F(K)}=F(c)$。
+
+</div>
+
+## 第五十九章习题解答
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+中心 $c=2$ 时左右支持距离分别为二和六，故 $s(K,c)=\max(6/2,2/6)=3$。区间关于中点四中心对称，由命题59.2，$s(K)=1$。若其他中心也达到一，则左右支持距离必须相等，故中点四是唯一最优中心。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+四个单位外法向为 $\pm e_1,\pm e_2$，各原支持值及反向支持值均为一。对 $c=(1/2,0)$，沿 $e_1$ 的比值为 $(1+1/2)/(1-1/2)=3$；沿 $-e_1$ 为 $1/3$；两竖直方向均为一。由面约束的精确性，最大比 $s(K,c)=3$。但正方形关于原点中心对称，取原点使放大倍数一，故全局最优值 $s(K)=1$。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+重心坐标为 $(a_0,a_1,a_2)=(1-x_1-x_2,x_1,x_2)=(1/2,1/4,1/4)$，最小值为 $1/4$。由 (59.11)，$s(K,c)=1/(1/4)-1=3$。单纯形最佳中心要求三个坐标均为 $1/3$，即 $(1/3,1/3)$，由 (59.12)，最优放大倍数为二维常数二。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+法向可以同时缩放支持值，不影响不等式，因此可直接使用所列法向。其反向支持值分别为一、一、零。令换变量 $z=(s+1)c=(z_1,z_2)$，(59.9) 给 $-z_1\le-1,-z_2\le-1,z_1+z_2-s\le0$，附加 $s\ge1$。前三个推出 $z_1,z_2\ge1$ 及 $s\ge z_1+z_2\ge2$。取 $s=2,z=(1,1)$ 恰满足所有约束，故最优解中心 $z/3=(1/3,1/3)$。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+因 $-(LK+b-(Lc^*+b))=-L(K-c^*)$，可逆 $L$ 保持包含的充要性，所以 $s(LK+b,Lc^*+b)=s(K,c^*)=s(K)$。对所有中心变换是一一对应，故 $s(LK+b)=s(K)$，像中心确为最优。若 $K$ 中心对称，$s(K)=1$，每个最优中心均是一个中心对称点；由第58章重心恒等式，它只能等于体积重心，所以最优中心集合是单点。
+
+</div>

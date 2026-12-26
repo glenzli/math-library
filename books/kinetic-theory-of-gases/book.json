@@ -209,6 +209,16 @@
       "title": "第三十九章　线性速度松弛在二阶运输距离下收缩多快，为什么换一种加权距离可能更合适"
     },
     {
+      "id": "gaussian-one-dimensional-transport-entropy-quantile-proof",
+      "file": "40_gaussian_one_dimensional_transport_entropy_quantile_proof.md",
+      "title": "第四十章　相对熵为何能控制到 Gaussian 的二阶距离：一维单调运输的精确余项"
+    },
+    {
+      "id": "gaussian-transport-entropy-tensorization-and-lipschitz-concentration",
+      "file": "41_gaussian_transport_entropy_tensorization_and_lipschitz_concentration.md",
+      "title": "第四十一章　多维 Gaussian 的运输—熵不等式如何从一维拼接：条件分位数耦合与 Lipschitz 集中"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

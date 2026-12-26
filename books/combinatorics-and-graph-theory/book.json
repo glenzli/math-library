@@ -2744,6 +2744,106 @@
       "file": "544_integer_polymatroid_bases_separable_convex.md"
     },
     {
+      "id": "polymatroid-dummy-coordinate-discrete-convexity",
+      "title": "第五百四十五章　可变总量的离散凸分配：虚拟坐标与增删交换",
+      "file": "545_polymatroid_dummy_coordinate_discrete_convexity.md"
+    },
+    {
+      "id": "polymatroid-greedy-separable-convex-expansion",
+      "title": "第五百四十六章　多拟阵边际贪心：复制元素、拟阵增广与凸成本",
+      "file": "546_polymatroid_greedy_separable_convex_expansion.md"
+    },
+    {
+      "id": "discrete-convex-difference-midpoint-local-optimum",
+      "title": "第五百四十七章　整数势的凸差分：离散中点不等式与单向子集局部最优",
+      "file": "547_discrete_convex_difference_midpoint_local_optimum.md"
+    },
+    {
+      "id": "convex-difference-binary-shift-min-cut",
+      "title": "第五百四十八章　凸差分调整的最小割：同步向上与向下的一次搜索",
+      "file": "548_convex_difference_binary_shift_min_cut.md"
+    },
+    {
+      "id": "ordered-label-monge-threshold-graph-cut",
+      "title": "第五百四十九章　有序多标号的全局割：Monge 混合差分与阈值展开",
+      "file": "549_ordered_label_monge_threshold_graph_cut.md"
+    },
+    {
+      "id": "discrete-total-variation-coarea-nested-cuts",
+      "title": "第五百五十章　离散总变分的共面积公式：逐层最小割与嵌套最优阈值",
+      "file": "550_discrete_total_variation_coarea_nested_cuts.md"
+    },
+    {
+      "id": "graph-total-variation-box-flow-duality",
+      "title": "第五百五十一章　图总变分的连续模型：有界边流对偶与最优性证书",
+      "file": "551_graph_total_variation_box_flow_duality.md"
+    },
+    {
+      "id": "graph-tv-fusion-threshold-cut-conditions",
+      "title": "第五百五十二章　图总变分的全融合阈值：切割条件与最小可行流",
+      "file": "552_graph_tv_fusion_threshold_cut_conditions.md"
+    },
+    {
+      "id": "graph-l1-cheeger-median-coarea",
+      "title": "第五百五十三章　图的一范数等周常数：中位数归一化与精确共面积变分",
+      "file": "553_graph_l1_cheeger_median_coarea.md"
+    },
+    {
+      "id": "graph-tv-dual-cut-norm-worst-fusion",
+      "title": "第五百五十四章　总变分的割对偶范数：有界散度与最坏融合强度",
+      "file": "554_graph_tv_dual_cut_norm_worst_fusion.md"
+    },
+    {
+      "id": "graph-wasserstein-transport-flow-lipschitz-duality",
+      "title": "第五百五十五章　有限图上的 Wasserstein 传输：最小边流与 Lipschitz 对偶",
+      "file": "555_graph_wasserstein_transport_flow_lipschitz_duality.md"
+    },
+    {
+      "id": "tree-cycle-wasserstein-prefix-median",
+      "title": "第五百五十六章　树与环上的精确传输：割偏差累积和与循环中位数",
+      "file": "556_tree_cycle_wasserstein_prefix_median.md"
+    },
+    {
+      "id": "entropic-finite-transport-positive-scaling",
+      "title": "第五百五十七章　有限传输的熵正则化：正矩阵核与唯一对角缩放",
+      "file": "557_entropic_finite_transport_positive_scaling.md"
+    },
+    {
+      "id": "sinkhorn-alternating-kl-convergence",
+      "title": "第五百五十八章　Sinkhorn 行列归一化：交替信息投影与严格收敛",
+      "file": "558_sinkhorn_alternating_kl_convergence.md"
+    },
+    {
+      "id": "sparse-transport-hall-tight-support",
+      "title": "第五百五十九章　稀疏传输的 Hall 判据：邻域容量与强制零边",
+      "file": "559_sparse_transport_hall_tight_support.md"
+    },
+    {
+      "id": "sparse-matrix-scaling-support-sinkhorn",
+      "title": "第五百六十章　稀疏核的矩阵缩放：支撑可行性、分量规范与边界迭代",
+      "file": "560_sparse_matrix_scaling_support_sinkhorn.md"
+    },
+    {
+      "id": "sinkhorn-boundary-feasible-support-convergence",
+      "title": "第五百六十一章　稀疏归一化的边界收敛：活动支撑与熵投影",
+      "file": "561_sinkhorn_boundary_feasible_support_convergence.md"
+    },
+    {
+      "id": "zero-temperature-transport-max-entropy-face",
+      "title": "第五百六十二章　零温传输的选解：最大熵最优面与对偶紧边支撑",
+      "file": "562_zero_temperature_transport_max_entropy_face.md"
+    },
+    {
+      "id": "sinkhorn-projective-span-contraction-rate",
+      "title": "第五百六十三章　正核 Sinkhorn 的几何收缩：对数振幅与显式误差界",
+      "file": "563_sinkhorn_projective_span_contraction_rate.md"
+    },
+    {
+      "id": "transport-marginal-rounding-dual-certificate",
+      "title": "第五百六十四章　近似传输的边际修复：舍入误差与原费用对偶证书",
+      "file": "564_transport_marginal_rounding_dual_certificate.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

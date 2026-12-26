@@ -6081,3 +6081,1011 @@ $$
 最后一步可对项数作归纳：添加第 $n+1$ 个平方项时，前一项和与该项符号相反，恰得到带符号三角数。偶维混合矩恒为二、紧辛群则按 $n^2/2$ 增长，均由全局特征多项式的核关联给出，不能从固定两端短窗口的渐近独立直接推出（这些多项式使用全部谱点）。
 
 </div>
+
+## 第一百四十六章
+
+[返回本章习题](146_jacobi_selberg_normalization_rodrigues_moments.md#习题)
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+直接微分 $t^{1+\alpha}(1-t)^{1+\beta}$ 并除以 $w$，得 $R_1(t)=(1+\alpha)(1-t)-(1+\beta)t=(1+\alpha)-(2+\alpha+\beta)t$。故 $L_1=2+\alpha+\beta>0$，$p_1(t)=t-(1+\alpha)/(2+\alpha+\beta)$。由 Beta 递推 $B(\alpha+2,\beta+1)/B(\alpha+1,\beta+1)=(\alpha+1)/(\alpha+\beta+2)$，是原权下变量 $t$ 的归一化均值，代入上述 $p_1$，可见 $\int p_1w=0$。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+当权为一，$R_2=d^2[t^2(1-t)^2]/dt^2=2-12t+12t^2$，而 $L_2=4\cdot3=12$，故首一多项式为 $p_2=t^2-t+1/6$。直接平方积分得
+$$
+\int_0^1(t^4-2t^3+\tfrac43t^2-\tfrac13t+\tfrac1{36})dt=\frac1{180}.
+$$
+公式 (146.2) 给 $h_2=(2/12)B(3,3)=(1/6)(1/30)=1/180$，一致。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+此时 $Z_2=\int_0^1\int_0^1(t_1-t_2)^2dt_1dt_2=2/3-2(1/2)^2=1/6$。代入 (146.3)，$j=0$ 因子为 $\Gamma(1)^2\Gamma(2)/\Gamma(3)=1/2$，$j=1$ 因子为 $\Gamma(2)^2\Gamma(3)/\Gamma(4)=1/3$，相乘 $1/6$。因密度对称且对角线零测，有序开室 $t_1<t_2$ 上的积分为无序立方体积分的一半，即 $1/12$；若以该有序区间为参考测度，则归一化常数应相应改变。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+在 (146.4) 取 $s=1,r=0$，Gamma 递推 $\Gamma(x+1)=x\Gamma(x)$ 得
+$$
+\mathbb ED_0=\prod_{j=0}^{n-1}\frac{j+\alpha+1}{n+j+\alpha+\beta+1}.
+$$
+相似地取 $s=0,r=1$，$\mathbb ED_1=\prod_{j=0}^{n-1}(j+\beta+1)/(n+j+\alpha+\beta+1)$。两者在参数交换下互换。在 $n=2$、权为一时均为 $1\cdot2/(3\cdot4)=1/6$。直接积分，$\int\int t_1t_2(t_1-t_2)^2dt_1dt_2=2(1/4)(1/2)-2(1/3)^2=1/36$，除以第 146.3 题的 $Z_2=1/6$ 得 $1/6$，$D_1$ 由 $t\mapsto1-t$ 对称性相同。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+第一组指数 $s=r=-1/2$ 给更新左端参数 $-1/2-1/2=-1$，达到不可积边界，所以该矩无限（右端参数为零不能抵消左端的局部发散）。第二组 $s=-1/4,r=-1$ 给新参数 $-3/4,-1/2$，都严格大于负一，矩有限。$n=1$ 时配分函数就是 Beta 积分，所以该矩为 $B(1/4,1/2)/B(1/2,3/2)$。这里用原参数加幂后的指数再加一作为 Beta 函数参数，不能直接使用幂指数本身。
+
+</div>
+
+## 第一百四十七章
+
+[返回本章习题](147_classical_compact_group_endpoint_mellin_growth.md#习题)
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+由 $t=(1-\cos\theta)/2$，有 $d\theta=dt/\sqrt{t(1-t)}$。因此偶维原角度权为常数，给 Jacobi 参数 $\alpha=\beta=-1/2$；奇维角度权额外乘 $1-\cos\theta=2t$，给 $\alpha=1/2,\beta=-1/2$；紧辛群及负偶维正交分量角度权乘 $\sin^2\theta=4t(1-t)$，给 $\alpha=\beta=1/2$。Vandermonde 每个余弦差通过 $\cos\theta=1-2t$ 变为 $-2$ 倍的 $t$ 差，总体常数被归一化吸收。固定实谱点在去根多项式的定义中已经分离，不能再作为 Jacobi 积分中的额外坐标；它们造成的 Haar 权变化已经体现在这些端点参数中。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+偶维特殊正交群的 $\alpha=\beta=-1/2$，左端指数 $-1$ 不满足 $s>-1/2$，故 $\mathbb E H_0^{-1}=\infty$。双端指数 $s=r=-1/2$ 同样在两个不可积阈值上，亦无限。紧辛群 $\alpha=\beta=1/2$，两个矩的指数都严格大于 $-3/2$，故均有限。第一个 $s=-1,r=0$ 在 (147.3) 给 $\alpha s+s^2/2=0$，幂阶零；第二个每端 $(-1/2)(1/2)+(-1/2)^2/2=-1/8$，相加指数为 $-1/4$。它们的首常数严格正，且幂阶零不意味着有限样本的矩恒为一。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+左端 $s=1,r=0$ 的幂阶是 $\alpha+1/2=1$；右端 $s=0,r=1$ 是 $\beta+1/2=0$。由 (145.3)，$\mathbb EC_Q(z)=z^{2n+1}-1$，而 $C_Q(z)=(z-1)\widetilde C_Q(z)$。多项式相除得 $\mathbb E\widetilde C_Q(z)=\sum_{j=0}^{2n}z^j$，所以 $z=1$ 给 $\mathbb EH_0=2n+1$，$z=-1$ 给交错和 $\mathbb EH_1=1$。首阶确实分别为 $2n$ 和一，与幂阶计算一致。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+辛群两参数均为 $1/2$。取 $s=r=t>-3/2$，总幂阶为 $2(t/2+t^2/2)=t+t^2$。当 $t=1$，第 145.5 题的精确值是 $(n+1)(n+2)/2$，所以常数为 $1/2$。而若直接相乘单点矩，其首常数为一，不能得到双端常数。定理 147.3 只控制中心化后除以 $\sqrt{\log n}$ 的对数变量的固定尺度联合弱极限；原 $H_0H_1$ 的一阶矩对应尺度化对数上的指数参数随 $n$ 增大，涉及更远的尾部与 $O(1)$ 累积量，超出该弱极限的直接结论。常数需要精确矩（如 (147.4)）来获得。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+由 (147.7) 的联合极限及连续映射定理，两个端点对数的差减去 $(\alpha-\beta)\log n$，再除以 $\sqrt{2\log n}$，趋于 $(Z_0-Z_1)/\sqrt2\sim\mathcal N(0,1)$。和减去 $(\alpha+\beta)\log n$ 再除以同一个 $\sqrt{2\log n}$，趋于 $(Z_0+Z_1)/\sqrt2\sim\mathcal N(0,1)$。这两个极限是联合高斯线性组合，协方差为 $(1-1)/2=0$，故相互独立。这个结论不声称有限 $n$ 的差、和已经独立。
+
+</div>
+
+## 第一百四十八章
+
+[返回本章习题](148_jacobi_mehler_heine_bessel_hard_edge_kernel.md#习题)
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+$j=1$ 时，(148.1) 的前因子为 $\alpha+1$，有限级数是 $1-(\alpha+\beta+2)t/(\alpha+1)$。因此 $Q_1(t)=(\alpha+1)-(\alpha+\beta+2)t$，与第 146.1 题的 $R_1$ 完全相同。由于 $Q_1''=0$、$Q_1'=-(\alpha+\beta+2)$，直接代入 $\mathcal L$ 得 $\mathcal L Q_1=-(\alpha+\beta+2)[\alpha+1-(\alpha+\beta+2)t]=-(\alpha+\beta+2)Q_1$，恰是 $-j(j+\alpha+\beta+1)$ 在 $j=1$ 的本征值。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+权均匀时 $H_j=\Gamma(j+1)^2/[(2j+1)\Gamma(j+1)^2]=1/(2j+1)$，$H_0=1$ 也符合。式 (148.3) 给 $G_0(x)=\sum_{k\ge0}(-x/4)^k/(k!)^2=J_0(\sqrt x)$，尤其 $G_0(0)=1$。代入 (148.6) 得 $\overline{\mathcal B}_0(0,0)=(2/4)\int_0^1v\,dv=1/4$。有限核上 $Q_j(0)=1$，故在 $x=y=0$ 的展开核为 $\mathcal K_n(0,0)=(4n^2)^{-1}\sum_{j=0}^{n-1}(2j+1)=1/4$，已经等于极限值。这里权因子为一，实际核与加权核没有区别。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+在 $\alpha=-3/4$ 时，低次项的估计是 $C_L(\delta+1/n)^{2\alpha+2}=C_L(\delta+1/n)^{1/2}$，故先取 $n\to\infty$ 再令 $\delta\downarrow0$，误差按平方根尺度控制。该端点实际核对角线的首项为正比例的 $x^{-3/4}$，会在零点发散，不能用一个对零端所有 $x$ 同时成立的一致常数界替代 $C_Lx^{-3/4}$。需要保留这个奇异性，才能正确描述密度；另一方面 $\int_0^Lx^{-3/4}dx$ 有限，故它仍足够用于计数及空区间的逐项积分支配。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+由 $G_\alpha(0)=\Gamma(\alpha+1)^{-1}$，(148.6) 给
+$$
+\overline{\mathcal B}_\alpha(0,0)=\frac2{4^{\alpha+1}\Gamma(\alpha+1)^2}\int_0^1v^{2\alpha+1}dv
+=\frac1{4^{\alpha+1}(\alpha+1)\Gamma(\alpha+1)^2}.
+$$
+因为 $G_\alpha$ 在零点附近解析，其相对首项误差为 $O(x)$，积分中的 $v^{2\alpha+1}$ 可积且 $v^2x\le x$，故 $\mathcal B_\alpha(x,x)=x^\alpha\overline{\mathcal B}_\alpha(x,x)$ 的首项是上述常数乘 $x^\alpha$，相对误差 $O(x)$。$\alpha$ 负、零、正分别对应发散、有限正值、消失的强度。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+由 (148.7)，对任意有限正点 $x_i$ 及复系数 $c_i$，相应核二次型为 $\frac14\int_0^1|\sum_i c_i J_\alpha(\sqrt{ux_i})|^2du\ge0$。$\alpha>-1$ 保证每个函数的平方在 $u=0$ 可积，故得到合法的 Gram 表示。对角积分根据上一题首项取积，得到
+$$
+\int_0^s\mathcal B_\alpha(x,x)dx\sim\frac{s^{\alpha+1}}{4^{\alpha+1}(\alpha+1)^2\Gamma(\alpha+1)^2}.
+$$
+正是 $\alpha>-1$ 使 $x^\alpha$ 在零端可积，并且幂级数中使用的 Gamma 参数均正。本章不把这一公式直接推广到参数阈值外的非可积情形。
+
+</div>
+
+## 第一百四十九章
+
+[返回本章习题](149_jacobi_bessel_hard_edge_counts_two_end_limits.md#习题)
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+在均匀端权中，要求所有根落入 $[s/(4n^2),1]$，等比例换元把 $n$ 个 Lebesgue 因子和 $n(n-1)$ 个差值幂全部提出，概率为 $(1-s/(4n^2))^{n^2}$（在阈值超出区间时为零）。对固定 $s$ 取极限，得到 $E_0(s)=e^{-s/4}$。由 Taylor 展开，非空概率 $1-E_0(s)=s/4+O(s^2)$。而 (149.2) 在 $\alpha=0$ 的首常数 $1/[4\cdot1^2\Gamma(1)^2]=1/4$，一致。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+在 $\alpha=-1/2$ 时，(149.2) 的常数为 $1/[2(1/2)^2\Gamma(1/2)^2]=2/\pi$，幂阶 $s^{1/2}$；在 $\alpha=1/2$ 时，常数为 $1/[8(3/2)^2\Gamma(3/2)^2]=2/(9\pi)$，幂阶 $s^{3/2}$。代入角度局部坐标对应的 $s=\pi^2u^2$，第一个首项为 $2u$，第二个为 $(2\pi^2/9)u^3$。这分别与第 143 章反射相加、反射相减端点窗口的线性及三次非空概率首项一致。原余弦变量的平方尺度换成了角度的一次尺度，幂指数因而加倍。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+均匀端权下所有根落在 $[s/(4n^2),1-t/(4n^2)]$ 的概率由第 37 章给 $(1-(s+t)/(4n^2))^{n^2}$（固定 $s,t$ 时充分大 $n$ 区间非空）。取极限后为 $e^{-(s+t)/4}=e^{-s/4}e^{-t/4}$。由第 149.1 题，每个边际 Bessel 尾函数恰为 $E_0(u)=e^{-u/4}$，因此得到两个边际尾函数的乘积，严格核对 (149.5) 在该情形的常数与尺度。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+在充分大 $n$ 时两个原窗口不交。二阶相关函数减去一阶强度的乘积，等于核模平方的负值；换为两端局部坐标后
+$$
+\operatorname{Cov}(N_n^{(0)}(s),N_n^{(1)}(t))=-\int_0^s\int_0^t\big|(4n^2)^{-1}K_n(x/(4n^2),1-y/(4n^2))\big|^2dy\,dx.
+$$
+由 (149.3)，被积函数不超过 $C_{s,t}^2 n^{-2}x^\alpha y^\beta$，所以协方差非正且绝对值至多 $C_{s,t}^2 n^{-2}s^{\alpha+1}t^{\beta+1}/[(\alpha+1)(\beta+1)]$。尽管端点参数可负，两个指数严格大于负一保证相应积分都有限。这给出协方差衰减速度；联合独立仍需定理 149.4 的整个生成函数论证。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+对每个固定 $s$，由定理 149.4 的联合计数极限，两端都非空的概率趋于 $(1-E_\alpha(s))(1-E_\beta(s))$。再由 (149.2) 的各自首项，其在 $s\downarrow0$ 的首项为
+$$
+\frac{s^{\alpha+\beta+2}}{4^{\alpha+\beta+2}(\alpha+1)^2(\beta+1)^2\Gamma(\alpha+1)^2\Gamma(\beta+1)^2}.
+$$
+其中两个正的常数相乘，而余项为 $o(s^{\alpha+\beta+2})$，因为 $\alpha+1,\beta+1>0$。在每个有限 $n$ 下两个窗口仍来自同一个 Jacobi 谱，且由总粒子数及核交叉项相互联系；所述乘积极限需要先取高维极限，不能作为有限样本的独立性假设，也不能在没有一致误差控制时交换两个极限。
+
+</div>
+
+## 第一百五十章
+
+[返回本章习题](150_laguerre_hard_edge_bessel_kernel_wishart_scaling.md#习题)
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+由 (150.1) 取 $j=1,2$ 直接得
+$$
+L_1^\alpha(t)=\alpha+1-t,\qquad
+L_2^\alpha(t)=\tfrac12(\alpha+2)(\alpha+1)-(\alpha+2)t+\tfrac12t^2.
+$$
+首系数分别为 $-1$ 和 $1/2$，与 $(-1)^j/j!$ 一致。以 $\Gamma(\alpha+1)$ 为归一化常数，Gamma 权下变量的一、二阶矩为 $\alpha+1$、$(\alpha+1)(\alpha+2)$。故 $L_1^\alpha$ 的未归一化平方积分等于 $\Gamma(\alpha+1)(\alpha+1)=\Gamma(\alpha+2)$。$L_2^\alpha$ 的平方积分可用二次 Rodrigues 公式核对：将一个 $L_2^\alpha$ 换成 $(2w_\alpha)^{-1}(t^{\alpha+2}e^{-t})''$，两次分部积分，另一 $L_2^\alpha$ 的二阶导数为一，故平方积分等于 $\frac12\int_0^\infty t^{\alpha+2}e^{-t}dt=\Gamma(\alpha+3)/2$，正合 (150.2)。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+$\alpha=0$ 时，$L_j^0(0)=1$，平方范数 $H_j^0=\Gamma(j+1)/j!=1$，权在零点为一。因此 $\mathscr K_n(0,0)=(4n)^{-1}\sum_{j=0}^{n-1}1=1/4$。又 $G_0(0)=1$，代入 (150.6) 得 $\overline{\mathcal B}_0(0,0)=\tfrac14\int_0^1dv=1/4$。Jacobi 均匀端权中原核零点为 $\sum_{j=0}^{n-1}(2j+1)=n^2$，乘硬边尺度因子 $1/(4n^2)$ 后也正好为 $1/4$。这显示两个不同原尺度的归一化都准确得到同一强度。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+Laguerre 低次部分的加权核上界是 $C_L(\delta+1/n)^{\alpha+1}$，所以 $\alpha=-3/4$ 时对 $\delta$ 的误差幂为 $1/4$。Jacobi 的同一参数由定理 148.3 给幂 $2\alpha+2=1/2$。这两个低次范围在 Riemann 和的坐标含义并不相同：在 Jacobi 积分中 $v^2$ 是 Laguerre 积分中 $v$ 的对应参数。用变量代换 $v_{\mathrm L}=v_{\mathrm J}^2$ 后，Jacobi 的被积函数及系数变成 Laguerre 的一样，因此得到同一个加权 Bessel 核。不同的低次频段误差与同一极限并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+列数差 $q=2$，未归一化 $W=XX^*$ 的 Laguerre 权参数为二。其最小值应乘 $4n$，即 $4n\lambda_{\min}(W)$ 的极限尾函数为 $E_2(s)$。对于 $S_1=W/n$，须乘 $4n^2$；对于 $S_2=W/(n+2)$，须乘 $4n(n+2)$，这三个随机量在有限 $n$ 完全相等。所以得到同一 $E_2$ 尾函数。因为 $(n+2)/n\to1$，若用 $4n^2$ 乘第三个矩阵的最小值，高维极限也相同，但三者不再有限维严格相等。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+由 (150.7)，极限最小根低于 $s$ 的概率为 $1-E_\alpha(s)$，由 (149.2) 得首项
+$$
+\frac{s^{\alpha+1}}{4^{\alpha+1}(\alpha+1)^2\Gamma(\alpha+1)^2}.
+$$
+$\alpha=0$ 时为 $s/4$（线性）；$\alpha=1$ 时为 $s^2/64$（二次）。所以端点权从常数阶改为线性消失阶后，极限中极短的最小根向零逼近的概率多下降一个幂次。这是关于硬边缘最小根的概率规律，并不意味着其他每个相邻间距都按相同指数变化。
+
+</div>
+
+## 第一百五十一章
+
+[返回本章习题](151_integer_laguerre_smallest_root_modified_bessel_determinant.md#习题)
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+令 $q=2$，行列式为
+$$
+\Pr_2(T_{\min}>a)=e^{-na}\Big[(L_n^0(-a))^2-L_{n+1}^{-1}(-a)L_{n-1}^1(-a)\Big].
+$$
+在 $a=0$ 时，由 (151.2)，$L_n^0(0)=1$、$L_{n+1}^{-1}(0)=\binom n{n+1}=0$、$L_{n-1}^1(0)=\binom n{n-1}=n$，因此行列式为 $1-0\cdot n=1$，和有限最小根严格正的概率相符。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+(151.2) 直接给 $L_2^{-1}(z)=-z+z^2/2$，而 $L_2^{-2}(z)=z^2/2$。用 (151.4)，前者为 $(-z)(1!/2!)L_1^1(z)=(-z/2)(2-z)=-z+z^2/2$，后者为 $z^2(0!/2!)L_0^2(z)=z^2/2$。一致。虽然对应原权 $z^{-1}e^{-z}$ 或 $z^{-2}e^{-z}$ 在零点不可积，这里使用的只是有限多项式恒等式，不要求负参数处存在正交测度。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+由修正 Bessel 级数，$I_0(\sqrt s)=1+s/4+s^2/64+s^3/2304+O(s^4)$，$I_1(\sqrt s)=\sqrt s/2+s^{3/2}/16+s^{5/2}/384+O(s^{7/2})$。因此
+$$
+I_0^2-I_1^2=1+s/4+s^2/32+5s^3/2304+O(s^4).
+$$
+乘 $e^{-s/4}=1-s/4+s^2/32-s^3/384+O(s^4)$ 后，一次项和二次项都抵消，得到 $E_2(s)=1-s^3/2304+O(s^4)$。在 (149.2) 取 $\alpha=2$，首常数为 $1/[4^3\cdot3^2\Gamma(3)^2]=1/2304$，吻合。这次抵消必须保留到三次项才看得到正确的零端概率阶。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+由 Toeplitz 表示 $E_q(s)=e^{-s/4}D_q(e^f)$，其中 $f(\theta)=\sqrt s\cos\theta$，常数 Fourier 项为零，正频系数为 $a_1=\sqrt s/2$、其余为零。定理 130.3 给 $1\le D_q(e^f)\le\exp(|a_1|^2)=e^{s/4}$，乘前因子即 $e^{-s/4}\le E_q(s)\le1$。且定理 130.3 给 $D_q(e^f)$ 在 $q\to\infty$ 时趋于 $e^{s/4}$，故 $E_q(s)\to1$；$q=0$ 的空行列式值也在此界内。这里先取点数的硬边缘极限定义 $E_q$，然后让固定参数整数 $q$ 增大，不能直接得出原始点数、参数同时增长的完整极值规律。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+由 $q=1$ 公式，$\Pr(T_{\min}>t/n)=e^{-t}L_n^0(-t/n)$。将定理 150.1 的参数取为 $\alpha=0,x=-4t$ 得 $L_n^0(-t/n)\to G_0(-4t)=I_0(2\sqrt t)$，所以极限尾概率为 $e^{-t}I_0(2\sqrt t)$。因硬边缘尺度 $4nT_{\min}$ 的阈值 $s=4t$，(151.7) 给 $E_1(s)=e^{-s/4}I_0(\sqrt s)=e^{-t}I_0(2\sqrt t)$，完全一致。若写成 $nT_{\min}$ 的极限，必须保留参数 $2\sqrt t$，不要漏掉因坐标约定产生的二。
+
+</div>
+
+## 第一百五十二章
+
+[返回本章习题](152_long_ginibre_singular_value_joint_clt_haar_flags.md#习题)
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+$n=2$ 时，$F_{1,d}=\frac12\sum_{a=1}^d\log G_{a,1}$，$F_{2,d}-F_{1,d}=\frac12\sum_{a=1}^d\log G_{a,2}$，其中 $G_{a,1}\sim\operatorname{Gamma}(2,1)$、$G_{a,2}\sim\operatorname{Gamma}(1,1)$ 且全部独立。两奇异值的对数中心分别为 $d\psi(2)/2=d(1-\gamma)/2$ 和 $d\psi(1)/2=-d\gamma/2$，各自除以 $\sqrt d$ 后的极限方差为 $\psi_1(2)/4=\pi^2/24-1/4$、$\psi_1(1)/4=\pi^2/24$。定理 152.4 保证这两个极限独立；有限 $d$ 的两个奇异值并不因此独立。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+原矩阵的右奇异基为坐标基，最佳一维体积为 $s_1$。给定向量像的范数归一化为
+$$
+\frac{\|PQ\|}{s_1}=\sqrt{\cos^2\theta+(s_2/s_1)^2\sin^2\theta}.
+$$
+由于 $0<s_2/s_1\le1$，该式介于 $|\cos\theta|$ 与一之间，而重合子块行列式正是 $\cos\theta$。若 $s_2/s_1\to0$，归一化体积趋于 $|\cos\theta|$，说明一个固定方向的体积可能远小于最优方向，但比例误差受一个只由两者方向重合决定的量控制。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+$n=3$ 时，条件数对数增长中心为 $d(\psi(3)-\psi(1))/2=d(1+1/2)/2=3d/4$。除以 $\sqrt d$ 的中心化极限方差是
+$$
+\tfrac14[\psi_1(3)+\psi_1(1)]=\tfrac14[2(\pi^2/6)-1-1/4]=\pi^2/12-5/16.
+$$
+两个端高斯是不同分量，独立性允许方差相加。$n=1$ 时最大、最小奇异值是同一个量；条件数恒为一，其对数恒为零，增长率与波动方差均为零，而不能把同一变量的相减按独立变量处理。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+极限最大二体积中心化量为 $Z_1+Z_2$，全四体积为 $Z_1+Z_2+Z_3+Z_4$。因各 $Z_j$ 相互独立，协方差是 $\operatorname{Var}Z_1+\operatorname{Var}Z_2=[\psi_1(4)+\psi_1(3)]/4>0$。所以它们虽然各自高斯、联合高斯，但不是独立的；这来自共享同样的前两个增量，而非随机矩阵各方向的简单双重计数。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+夹逼 (77.4) 表明最优体积和有限个坐标体积的最大值只差固定因子，除以长度取对数时可忽略这固定因子，从而得强大数律。但是要控制 $\sqrt d$ 尺度波动，仍需要知道各个坐标体积的联合分布及其最大值如何波动；一个个固定方向的 CLT 不能证明最大值仍有同一个高斯极限。定理 152.3 用 Haar 旗标与右奇异子空间的重合量 $B_{n,r}$，给最佳体积与一个固定旗标（借右不变性的分布替换）的对数差在全部乘积长度上一致紧。其差除以 $\sqrt d$ 遂依概率趋零，直接将固定旗标的联合 CLT 转移到奇异值。这一方向误差控制补足了原最大值夹逼留下的缺口。
+
+</div>
+
+## 第一百五十三章
+
+[返回本章习题](153_long_ginibre_singular_volume_log_mgf_large_deviations.md#习题)
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+由 (153.1)，$n=3,r=1$ 时 $b_{3,1}(p)=2\Gamma(1+p/2)/\Gamma(3+p/2)$，故 $b_{3,1}(2)=1/3$、$b_{3,1}(-1)=2\Gamma(1/2)/\Gamma(5/2)=8/3$。Haar 第一列是复均匀球面，第一坐标模平方 $D$ 服从 Beta$(1,2)$（可由独立标准复高斯模平方的 Gamma 比值证明）。所以 $\mathbb ED=1/3$，$\mathbb E D^{-1/2}=2\int_0^1x^{-1/2}(1-x)dx=8/3$，恰与前两矩相同。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+取 $n=4,r=2,p=-1$，分子各项为 $\Gamma(1/2)/\Gamma(1)=\sqrt\pi$、$\Gamma(3/2)/\Gamma(2)=\sqrt\pi/2$。分母对应 $j=3,4$，分别为 $\Gamma(5/2)/\Gamma(3)=3\sqrt\pi/8$、$\Gamma(7/2)/\Gamma(4)=5\sqrt\pi/16$。因此 $b_{4,2}(-1)=(\pi/2)/(15\pi/128)=64/15$。由 (153.2)，所求尾界为 $\Pr(S_2(P_d)-F_{2,d}>t)\le(64/15)e^{-t}$，对全部 $d$ 成立。若右侧大于一，可同时取概率的平凡上界一。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+$\Lambda_2(2)=\log(\Gamma(2)/\Gamma(1))+\log(\Gamma(3)/\Gamma(2))=\log 2$。当 $r=n=2$，$S_{2,d}=\log|\det P_d|$ 恰等于全旗标对数体积，两者无方向误差，Haar 重合因子 $B_{2,2}=1$。所以 $\mathbb E e^{2S_{2,d}}=\exp(d\Lambda_2(2))=2^d$ 是每个 $d$ 的精确式，$d^{-1}\log\mathbb E e^{2S_{2,d}}=\log2$ 不只在极限中成立。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+$n=3,r=1$ 时，$\Lambda_1(p)=\log\Gamma(3+p/2)-\log\Gamma(3)$，因此 $\mu_1=\Lambda_1'(0)=\psi(3)/2=3/4-\gamma/2$；$\ell_1=\lim_{p\downarrow-2}\psi(3+p/2)/2=\psi(2)/2=(1-\gamma)/2$。故严格左尾速率公式 (153.8) 适用于 $(1-\gamma)/2<x<3/4-\gamma/2$。在 $x$ 不大于 $\ell_1$ 时，所需倾斜参数不在已证明的 $p>-2$ 范围，本章不声称该左尾区间的完整速率。右尾公式则适用于所有 $x>\mu_1$。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+令 $v_r=\Lambda_r''(0)=\tfrac14\sum_{j=n-r+1}^n\psi_1(j)>0$。当 $x\to\mu_r$，由 $\Lambda_r'(p_x)=x$ 与 Taylor 展开，$p_x=(x-\mu_r)/v_r+O((x-\mu_r)^2)$。再用 $\Lambda_r(p)=\mu_r p+v_rp^2/2+O(p^3)$（$\Lambda_r(0)=0$），得
+$$
+I_r(x)=p_x(x-\mu_r)-v_r p_x^2/2+O(p_x^3)
+=\frac{(x-\mu_r)^2}{2v_r}+O((x-\mu_r)^3).
+$$
+第 152.5 节最大外幂体积的中心化高斯极限方差为对应 $r$ 个独立增量的方差之和，恰等于 $v_r$。因此速率函数的局部二次项和该中心极限方差一致。这里从精确指数矩得出了局部率函数，不是反过来只用中心极限定理猜测大偏差。
+
+</div>
+
+## 第一百五十四章
+
+[返回本章习题](154_truncated_haar_qr_beta_diagonal_and_product_exponents.md#习题)
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+由 (154.2)，$R_{11}^2\sim\operatorname{Beta}(2,1)$、$R_{22}^2\sim\operatorname{Beta}(1,1)$，密度在 $(0,1)$ 上分别为 $2x$、一，均值为 $2/3,1/2$，相互独立。截断块是 $3$ 阶酉阵的 $2$ 阶左上方块，底下共有一行，故上一章的恒等式 $A^*A=I-B^*B$ 说明至少有一个奇异值平方等于一。QR 的两个对角平方衡量在固定列顺序中每步正交化产生的方向残差，和奇异值平方不是同一个集合，故它们服从连续 Beta 律并无矛盾。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+$n=3,M=2$，所以 $k_1=3,k_2=2,k_3=1$。由 (154.8)，
+$$
+(\mu_1,\mu_2,\mu_3)=(-7/24,-5/12,-3/4),\qquad
+(v_1,v_2,v_3)=(25/576,13/144,5/16).
+$$
+其中 $\mu_1=-\frac12(1/3+1/4)$、$v_1=\frac14(1/9+1/16)$；其余同理。可见 $\mu_1>\mu_2>\mu_3$，它们皆负，对应降序奇异值的长期衰减。方差均为正，且在这里随更快衰减的方向增大。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+QR 给 $|\det A|^2=\prod_{j=1}^n R_{jj}^2$，由定理 154.1 这些 Beta 因子独立。$\operatorname{Beta}(k,M)$ 的均值（取 (154.3) 的 $p=1$）为 $k/(k+M)$，故
+$$
+\mathbb E|\det A|^2=\prod_{k=1}^n\frac{k}{k+M}=\frac{n!M!}{(n+M)!}.
+$$
+这一结果也正说明完整 $n$ 维体积平均有所损失。即使部分奇异值在每次截断中等于一，全部奇异值的积的平方的均值仍严格小于一（$M\ge1$）。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+$n=2,M=3$ 时，两个中心分别为 $\mu_1=-\frac12(1/2+1/3+1/4)=-13/24$、$\mu_2=-\frac12(1+1/2+1/3)=-11/12$。故 $\log\kappa_2(P_d)$ 的长期中心为 $d(\mu_1-\mu_2)=3d/8$。联合独立高斯极限使差的方差为
+$$
+v_1+v_2=\tfrac14(1/4+1/9+1/16+1+1/4+1/9)=257/576.
+$$
+所以中心化后除以 $\sqrt d$ 趋于 $N(0,257/576)$，不需要假设有限长度的两个奇异值相互独立。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+若所有因子均乘 $c$，则新的乘积为 $c^d P_d$。任意奇异值乘以 $c^d$，故对数加 $d\log c$，长期指数全部平移 $\log c$、中心化波动和奇异值之比完全不变。对确定酉阵 $V,W$，$V(cA)W=c(VAW)\stackrel d=cA$，所以左右酉不变性仍成立。这也可用第 154 章的 QR 增量看出：每步对角线乘 $c$，其对数只是增加确定常数而保留原随机方差。
+
+</div>
+
+## 第一百五十五章
+
+[返回本章习题](155_nonstationary_truncated_haar_product_fluctuations_and_deviations.md#习题)
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+$n=1$ 时 $k_1=1$，$M=1$ 的均值为 $-1/2$、方差为 $1/4$，$M=2$ 的均值为 $-3/4$、方差为 $5/16$。当 $d$ 为偶数，二类各出现 $d/2$ 次，故 $m_{d,1}=-5d/8$，$v_{d,1}=9d/32$。由定理 155.1，$\log s_1(P_d)/d\to-5/8$ 几乎必然（奇数步多出至多一个固定均值的影响不改变该极限）；沿偶数步，$(\log s_1(P_d)+5d/8)/\sqrt{9d/32}\Rightarrow N(0,1)$，全序列也可使用各自的精确累计中心和方差。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+Beta 对数的一半的累积量由对数 Gamma 比的微分给 $\kappa_4=[\psi_3(k)-\psi_3(k+M)]/16=(6/16)\sum_{h=0}^{M-1}(k+h)^{-4}$，非负且被 $\psi_3(k)/16=\tfrac38\sum_{h\ge0}(k+h)^{-4}$ 统一控制。当 $M=1$，$\kappa_4=3/(8k^4)$，方差为 $1/(4k^2)$。中心化指数矩在四阶的 Taylor 系数告诉我们第四中心矩为 $\kappa_4+3v^2$，故其值是 $3/(8k^4)+3/(16k^4)=9/(16k^4)$。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+当 $M_a=a$，$N_a=n+a$，所以 $\sum_{a\le d}N_a^{-1}\le\sum_{a\le d}a^{-1}=O(\log d)=o(\sqrt d)$。由 (155.5)，$m_{d,j}-d\psi(k_j)/2=o(\sqrt d)$。且 $v_{d,j}/d\to\psi_1(k_j)/4$ 由 Cesàro 平均成立。因而 (155.4) 经 Slutsky 变换后给
+$$
+\left(\frac{\log s_j(P_d)-d\psi(k_j)/2}{\sqrt d}\right)_{j=1}^n
+\Rightarrow (Z_j)_{j=1}^n,
+\qquad Z_j\sim N(0,\psi_1(k_j)/4)\text{ 独立}.
+$$
+这正好与固定维数标准 Ginibre 乘积的中心极限相同，但这里是通过时变 Beta 增量的精确中心及方差得到，不是将长矩阵乘积直接替换为一个 Ginibre 乘积。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+因为 $N_a=n+\lfloor\sqrt a\rfloor=\sqrt a+O(1)$，得 $N_a^{-1}=a^{-1/2}+O(a^{-1})$。用积分比较 $\sum_{a\le d}a^{-1/2}=2\sqrt d+O(1)$，且 $\sum_{a\le d}N_a^{-2}=O(\log d)$。代入 (155.5)，
+$$
+\frac{m_{d,j}-d\psi(k_j)/2}{\sqrt d}\to\frac{j-1/2}{2}\cdot2=j-1/2.
+$$
+故若使用固定 Ginibre 中心并除以 $\sqrt d$，极限分量应为 $N(j-1/2,\psi_1(k_j)/4)$（相互独立），而不是均值零。中心每一步的误差虽然趋零，累计在波动尺度上却不可忽略，这一例说明用逐步精确漂移的必要性。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+此时 $k=1,M=1$，Beta 律在 $(0,1)$ 均匀，所以 $\mathbb EB^{p/2}=1/(1+p/2)$ 对 $p>-2$ 有效。故 $\Lambda_{1,1}(p)=-\log(1+p/2)$、$\Lambda_{1,1}'(p)=-1/(p+2)$，斜率范围是 $(-\infty,0)$。当 $x<0$，逆参数为 $p_x=-1/x-2$，速率函数为
+$$
+I(x)=p_xx+\log(1+p_x/2)=-1-2x+\log(-1/(2x)).
+$$
+均值 $\mu=-1/2$ 令首二项和为零、对数项为零，故 $I(\mu)=0$。所有 $x<0$ 的非均值阈值都在命题 155.2 的对应两尾范围内，但正 $x$ 在本收缩模型中不可能出现。
+
+</div>
+
+## 第一百五十六章
+
+[返回本章习题](156_truncated_haar_matrix_ball_schur_eigenvalue_density.md#习题)
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+当 $n=1,N=M+1$ 时，(156.2) 给圆盘内密度 $\Gamma(M+1)/[\pi\Gamma(M)]\cdot(1-|a|^2)^{M-1}=(M/\pi)(1-|a|^2)^{M-1}$，盘外为零。令 $t=|a|^2$，则 $d^2a=dt\,d\theta/2$，角度积分给模平方密度 $M(1-t)^{M-1}$，$0<t<1$。这恰是 Beta$(1,M)$；标量的 QR 对角平方就是 $|a|^2$，与 (154.2) 一致。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+$n=2,M=2,N=4$，(156.2) 的幂指数为零，常数为 $\Gamma(4)\Gamma(3)/(\pi^4\Gamma(2)\Gamma(1))=12/\pi^4$，密度在 $I_2-AA^*\succ0$ 的开算子球内为该常数。该约束涉及全部元素的联合 Gram 矩阵。比如四个元素全部接近正实数 $0.8$ 的一个开邻域，各元素模均小于一，但矩阵算子范数接近 $1.6>1$，因此这一区域在分量独立均匀圆盘分布中具有正概率，却在算子球分布中概率为零。约束域不同，故不能视为独立乘积律。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+在 $m=2$ 时，$T=\begin{pmatrix}b&v\\0&z\end{pmatrix}$。正定约束等价于 $|b|,|z|<1$ 且 $|v|^2<(1-|b|^2)(1-|z|^2)$，行列式为 $(1-|b|^2)(1-|z|^2)-|v|^2$。置 $v=\sqrt{(1-|b|^2)(1-|z|^2)}u$，积分变为 $(1-|b|^2)^{p+1}(1-|z|^2)^{p+1}\int_{|u|<1}(1-|u|^2)^p d^2u$。极坐标给 $c_{2,p}=\pi\int_0^1(1-t)^pdt=\pi/(p+1)$。两对角因子的幂均是 $p+1$，与 (156.3) 先消去 $z$ 得 $p+m-1=p+1$、最后内块幂 $p+1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+$n=M=2$ 时，$h_0=\pi B(1,2)=\pi/2$、$h_1=\pi B(2,2)=\pi/6$。所以 $K_{2,2}(z,z)=(1-|z|^2)(2+6|z|^2)/\pi$（$|z|<1$），盘外为零。换元 $t=|z|^2$ 后积分为 $\int_0^1(1-t)(2+6t)dt=2$，正好等于谱点总数。这里的强度并非已归一为一的单个随机标号点密度，后者需再除以二。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+从最初 $n$ 个完整 Haar 正交列的正交性，$A^*A+B^*B=I_n$，其中底部 $B$ 只有 $M$ 行，故 $B^*B$ 的秩至多 $M<n$。所以 $A^*A$ 必有特征值一，其重数至少 $n-M$，严格正定的约束 $I-A^*A\succ0$ 失效。$I-AA^*$ 也因平方奇异值相同而非严格正定。然而模一奇异值不是模一特征值。例如 $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ 具有奇异值一和零，却只有零特征值；它甚至可由一个 $3$ 阶循环置换酉矩阵的左上 $2$ 阶块得到。故对矩阵球边界的这一确定性结论并不能自动推出随机特征值一定在单位圆周上。
+
+</div>
+
+## 第一百五十七章
+
+[返回本章习题](157_truncated_haar_beta_radii_macroscopic_circular_limits.md#习题)
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+根据表示，$B_1\sim\operatorname{Beta}(1,2)$、$B_2\sim\operatorname{Beta}(2,2)$ 独立。它们的 CDF 分别为 $1-(1-t)^2$ 和 $3t^2-2t^3$。在 $t=1/2$ 处为 $3/4,1/2$，所以 $\Pr(R(A)^2\le1/2)=(3/4)(1/2)=3/8$。原特征值的任意均匀重标号相当于把这两个独立但不同分布的 Beta 随机变量随机排序，标号后的各变量均有混合边际，联合密度却是两个配对项的混合，一般不等于边际之积。独立的明确标签是 Beta 表示中的形状参数 $k$，而非原谱随意编号。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+$\gamma=2$ 时，支持半径 $1/\sqrt3$。模平方 CDF 在 $t\le1/3$ 为 $2t/(1-t)$，故在 $1/4$ 处为 $2/3$。由平面密度 (157.3)，整个支持盘的总质量为
+$$
+\int_0^{1/3}\frac{2}{(1-t)^2}dt=2[(1-t)^{-1}]_0^{1/3}=1.
+$$
+这里积分变量是平方半径，角度积分产生的 $\pi$ 因子已经和密度分母的 $\pi$ 抵消。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+经验模平方均值的极限由推前分布给 $\int_0^1v/(v+\gamma)dv=1-\gamma\log((\gamma+1)/\gamma)$。$\gamma=1$ 时为 $1-\log2$。当 $\gamma\to\infty$，展开 $\log(1+1/\gamma)=1/\gamma-1/(2\gamma^2)+O(\gamma^{-3})$，得到均值 $1/(2\gamma)+O(\gamma^{-2})$。因而放大模平方乘 $\gamma$ 后的极限平均值趋于 $1/2$，与单位圆盘均匀面积概率的模平方均值相符。这个先固定比值再令比值增长的迭代计算，与推论 157.4 的直接增长比值结论是两个不同的逻辑步骤。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+在同一个概率空间取独立指数变量 $E_1,\ldots,E_n$、独立 $H\sim\operatorname{Gamma}(M,1)$，令 $G_k=\sum_{i=1}^kE_i$，则各 $G_k\sim\operatorname{Gamma}(k,1)$。对每个 $k$，比值 $G_k/(G_k+H)$ 服从 Beta$(k,M)$，并因 $G_k$ 非减而依路径随 $k$ 非减。所以在分布上 $\Pr(B_k>u)\le\Pr(B_n>u)$。该耦合是用于比较边际分布，并不声称定理 157.1 中那组独立变量也路径有序。对原谱半径使用未标号独立表示和并集界，得到 $\Pr(R(A)^2>u)\le\sum_{k=1}^n\Pr(B_k>u)\le n\Pr(B_n>u)$，正是定理 157.3 的关键上界。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+$M_n=n^2$ 给放大因子 $\sqrt{M_n/n}=\sqrt n$。推论 157.4 说明 $\sqrt n R(A)\to1$ 依概率，故原谱半径的首阶概率尺度为 $n^{-1/2}$。放大谱的经验模平方均值趋于 $\int_0^1t\,dt=1/2$（用放大谱半径趋一额外控制原本无界的平方测试函数）。虽然原经验谱在不放大时趋于 $\delta_0$，这个结论只说谱都缩向零，不能给出缩小的具体速率或放大后仍保留的非退化圆盘分布。推论 157.4 提供了这两个额外信息。
+
+</div>
+
+## 第一百五十八章
+
+[返回本章习题](158_beta_uniform_moderate_deviation_tail_estimates.md#习题)
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+$a=b=n$ 时 $S=2n$、$\mu=1/2$、$\sigma^2=1/[4(2n+1)]$。$g(x)=(n-1)[\log x+\log(1-x)]$，故 $g'(1/2)=(n-1)(2-2)=0$、$g''(1/2)=-8(n-1)$。于是 $\sigma^2g''(1/2)=-2(n-1)/(2n+1)=-1+3/(2n+1)$，与所需的 $-1+O(n^{-1})$ 一致。对称 Beta 在均值处对数密度的一阶导数严格为零，而一般不对称参数中此导数只是有界量。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+由 Mills 渐近 $\bar\Phi(u)\sim\phi(u)/u$，在 $u=\sqrt{\log n}$ 时，$e^{-u^2/2}=n^{-1/2}$，故
+$$
+\bar\Phi(\sqrt{\log n})\sim\frac{1}{\sqrt{2\pi n\log n}}.
+$$
+该尾概率趋零。普通 CLT 甚至只直接给固定阈值的分布函数收敛；即使另有某个绝对误差为 $o(1)$ 的近似，在本阈值处其误差仍可能远大于这个 $n^{-1/2}(\log n)^{-1/2}$ 主项，不能由此断言相对误差趋零。定理 158.3 正是针对这种问题证明的更强估计。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+$t=(\log n)^2$ 对任意固定 $L$，最终都会超过 $L\log n$，因此不在原定理 (158.4) 的直接量词范围内。但这本身并不说明相对近似失效。事实上可沿用证明扩大窗口：对固定 $D>1$，$|u|\le D(\log n)^2$ 时仍有 $\mu+\sigma u$ 远离两个端点，且 Taylor 余项 $O((1+|u|^3)/\sqrt n)=O((\log n)^6/\sqrt n)\to0$。截断处对数密度导数仍至多 $-D(\log n)^2/2$，因此对数凹的远端尾积分界成立。相比于阈值 $(\log n)^2$ 的 Gaussian 尾，截断位置多出的指数因子约为 $\exp[-(D^2-1)(\log n)^4/2]$，仍可忽略。所以对这一扩大后的尺度，可以经过相应重做的统一证明得到相对近似，而不是直接援引原定理的范围。若增大更快的阈值，则须继续检查 Taylor 和远端控制，不能仅由本章推断无限范围。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+在此 $(1+t_n)|\varepsilon_n|=O((\log n)^3/\sqrt n)\to0$，所以根据 (158.5)，$\bar\Phi(t_n+\varepsilon_n)=(1+o(1))\bar\Phi(t_n)$。选择比 $C_0$ 大任意固定常数作为定理 158.3 中的 $L$，则充分大 $n$ 后移动阈值仍在其合法范围内。故 $\Pr(Z>t_n+\varepsilon_n)=(1+o(1))\bar\Phi(t_n)$，其中 $o(1)$ 仍能在给定合法 Beta 参数范围及统一误差常数内一致。阈值误差虽然除以单点概率看似很敏感，但这里的控制正好小于尾概率相对变化的尺度。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+由 (158.4) 取 $L=c_0$，充分大 $n$ 有 $\Pr(Z>c_0\log n)\le2\bar\Phi(c_0\log n)$。根据 Mills 上界，
+$$
+n^p\Pr(Z>c_0\log n)\le\frac{2}{\sqrt{2\pi}c_0\log n}\exp\left(p\log n-\tfrac12 c_0^2(\log n)^2\right)\to0.
+$$
+估计与 Beta 参数无关，所以在合法参数区间一致。当 $n$ 个较小形状的半径尾概率均被这样一个尾界支配时，求和后仍趋零；这一性质将在下一章排除远离最高形状的贡献。
+
+</div>
+
+## 第一百五十九章
+
+[返回本章习题](159_truncated_haar_spectral_radius_gumbel_limit.md#习题)
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+$M_n=n$ 时，$\mu_n=1/2$、$\sigma_n^2=1/[4(2n+1)]$、$\delta_n=\sqrt{2n+1}/(2n)$。所以 $b_n=\log(4n^2/(2n+1))=\log n+\log2+o(1)$。由 (159.3)，
+$$
+a_n^2=\log n-2\log\log n-\log\pi+o(1).
+$$
+其中常数是 $\log2-\log(2\pi)=-\log\pi$，且 $\log b_n=\log\log n+o(1)$。这给中心上移的精度，而不是只取 $a_n=\sqrt{\log n}$。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+令 $v_n=a_n+x/a_n$。由最高形状的 (159.5) 和 Mills 近似，$\Pr(B_{n,n}>t_n(x))\sim\phi(v_n)/v_n$。利用 (159.2) 的 $\phi(a_n)=\delta_n a_n^2$ 及 $\phi(v_n)/\phi(a_n)\to e^{-x}$，得到首项 $\delta_n a_n e^{-x}$。若误把所有半径都当作最高形状，估计的超阈数为 $n\delta_n a_n e^{-x}$，它因 $\delta_n\asymp n^{-1/2}$、$a_n\asymp\sqrt{\log n}$ 而发散，与 (159.8) 的有限极限不同。真正有贡献的只有最高区域内形状参数差大约 $1/(\delta_n a_n)$ 的有效数量级的谱点；各形状的尾概率随参数降低明显衰减。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+标准 Gumbel 分布函数为 $F(x)=e^{-e^{-x}}$，令 $F(x)=1/2$，解得 $e^{-x}=\log2$，故中位数为 $-\log\log2$。因为极限分布函数连续严格递增，有限标准化最大值的任一中位数也趋于该值。另一方面，在 $t_n(0)$ 阈值处 Poisson 超阈计数的极限均值为 $e^0=1$，恰两点的概率为 $e^{-1}1^2/2!=1/(2e)$。同一超阈计数的零点概率为 $1/e$，核对 $F(0)$。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+例如取 $M_n=n+\lfloor n^{3/4}\rfloor$，则 $\gamma=1$ 且 $M_n\ge n$。但实际中心的主项 $\mu_n=1/(2+n^{-1/4}+o(n^{-1/4}))=1/2-\tfrac14 n^{-1/4}+o(n^{-1/4})$，而 Gumbel 波动尺度为 $\sigma_n/a_n\asymp n^{-1/2}/\sqrt{\log n}$。二者的中心替换误差之比约为常数倍 $n^{1/4}\sqrt{\log n}\to\infty$。所以仅有环境比值收敛不保证能够在 Gumbel 尺度上以极限比例替代实际 $\mu_n$；必须保留有限维参数，或另有更强的比例收敛速率保证误差可忽略。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+归一化后的第二大模平方不超过 $x$ 等价于超过阈值 $t_n(x)$ 的特征值至多一个。由定理 159.6，该计数趋于均值 $\lambda=e^{-x}$ 的 Poisson 变量，故极限概率为 $e^{-\lambda}(1+\lambda)=e^{-e^{-x}}(1+e^{-x})$。最大模对应计数为零，故其分布函数只是 $e^{-e^{-x}}$。第二大值的分布函数在每个有限 $x$ 都更大，这也与其位置始终不超过最大值的确定性排序吻合。
+
+</div>
+
+## 第一百六十章
+
+[返回本章习题](160_truncated_haar_bulk_kernel_mobius_covariance.md#习题)
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+设 $p=|z|^2$。此时有限核仅含 $j=0$ 项，所以 $K_{1,2}(z,z)=2(1-p)/\pi$；由 (160.1)，$L_2(z,z)=2/[\pi(1-p)^2]$，对角比为 $(1-p)^3$。负二项模型等待三次成功，在此前没有失败等价于最初三次全部成功，概率也恰是 $(1-p)^3$。因而当 $p$ 接近一时，即使有限核及完整核都定义在盘内，二者也不能处处相互近似。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+宏观谱半径为 $r_*=1/\sqrt{1+3}=1/2$，所以 $|z_0|=1/3<r_*$，可以选择 $r$ 介于两者之间。由 (160.2) 的对角式，强度为 $M/[\pi(1-1/9)^2](1+o(1))=81M/(64\pi)(1+o(1))\sim243n/(64\pi)$。面积坐标的变化须乘以尺度平方，取局部长度 $\ell=(8/9)/\sqrt M$，则 $\ell^2 K_{n,M}(z_0,z_0)\to1/\pi$。此处直接线性化的首项与 Möbius 坐标的导数完全相符。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+取 $z=f(\zeta)$，由 (160.3) 有 $(1-|z|^2)^2=h^2(1-|\zeta|^2)^2/|d(\zeta)|^4$，而 $d^2z=h^2|d(\zeta)|^{-4}d^2\zeta$。因此
+$$
+L_M(z,z)d^2z=\frac{M}{\pi(1-|\zeta|^2)^2}d^2\zeta=L_M(\zeta,\zeta)d^2\zeta .
+$$
+这只说明完整核的强度面积形式不变，甚至尚未说明有限核的全盘行为。谱点相互独立还需高阶密度因子化；(160.6) 的两点密度在任意有限两点距离时已经严格小于一阶密度乘积，说明局部极限也不独立。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+由 (160.6) 强度归一化比为 $1-e^{-|u-v|^2}$。取 $u=0,v=1$ 后为 $1-e^{-1}$。令其等于 $1/2$ 得 $e^{-s^2}=1/2$，故两点间距 $s=\sqrt{\log2}$。这里距离是在局部 Ginibre 坐标中测量的，无需再乘 $\sqrt\pi$；一阶强度已经归一为 $1/\pi$。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+此时对角比为 $\Pr(J\le n-1)$，其中 $J$ 是直到第 $n+1$ 次成功（成功率 $1/2$）之前的失败数。写成 $n+1$ 个独立几何失败数的和，每项均值 1、方差 2，故 $J$ 的均值 $n+1$、方差 $2(n+1)$。标准化门槛为 $-2/\sqrt{2(n+1)}\to0$，由独立同分布中心极限定理和连续分布函数，该对角比趋于 $1/2$ 而不是 1。这是谱边处完整级数的有效截断，正说明引理的严格内区假设不能删去。
+
+</div>
+
+## 第一百六十一章
+
+[返回本章习题](161_truncated_haar_bulk_local_statistics_separation.md#习题)
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+对 $R>0$，每个 $0<p_k<1$，所以 $\log(1-p_k)<-p_k$，并且 $\sum_k p_k=R^2$。从第一项的严格不等式与其他项的非严格上界可得 $\sum_k\log(1-p_k)<-R^2$；该对数级数已证明有限。这给出 $0<\Pr(N_G(D_R)=0)<e^{-R^2}$。由于强度 $1/\pi$ 的均匀 Poisson 点过程在此盘内有均值 $R^2$ 的 Poisson 计数，其空洞概率恰为 $e^{-R^2}$，故谱排斥降低整个固定窗口为空的概率。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+独立 Bernoulli 部分和的方差为 $\sum_{k\le m}p_k(1-p_k)$，且独立尾部的均值趋零、方差不超过其均值，故部分和在 $L^2$ 收敛到 (161.2) 的几乎必然有限和。取极限得到方差级数 $\sum_{k\ge1}p_k(1-p_k)=R^2-\sum_{k\ge1}p_k^2$。因为第一项已经有严格正的方差且 $p_1^2>0$，总方差严格大于零、严格小于 $R^2$。无需把无限 Bernoulli 和当作有限生成多项式。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+不交窗口内的有序点对都是不同点，故 $E[N_G(B)N_G(C)]=\int_{B\times C}\rho_2(u,v)d^2u d^2v$。减去一阶均值乘积并用 (160.6)，得
+$$
+\operatorname{Cov}(N_G(B),N_G(C))=-\pi^{-2}\int_{B\times C}e^{-|u-v|^2}\,d^2u\,d^2v.
+$$
+指数处处严格正，若两集合面积正，积分严格正而协方差严格负。若距离至少为 $d$，则绝对值至多 $|B||C|e^{-d^2}/\pi^2$，量化了固定局部尺度下的相关衰减。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+令 $s=R^2$。有 $p_1=1-e^{-s}=s+O(s^2)$，故 $q=\sum_{k\ge2}p_k=s-p_1=O(s^2)$。由独立性，两个成功事件的交概率等于 $p_ip_j$；总二阶和至多 $p_1q+q^2/2=O(s^3)$。对任意有限子集，第一和第二阶 Bonferroni 不等式给空洞概率介于 $1-\sum p_k$ 与 $1-\sum p_k+\sum_{i<j}p_ip_j$ 之间。令子集扩为全部指标即得 $1-s+O(s^3)=1-R^2+O(R^6)$。这里不需逐项控制更高阶交事件，因为 Bonferroni 已经把它们的总体影响夹住。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+两中心都满足 $|z|<1/\sqrt3$，且相距 $1/3>0$ 固定。因此由定理 161.3，两个计数独立收敛，两窗皆空的极限为
+$$
+\prod_{i=1}^2\prod_{k=1}^\infty
+\left(e^{-R_i^2}\sum_{j=0}^{k-1}\frac{R_i^{2j}}{j!}\right).
+$$
+固定原坐标距离保证定理 161.3 证明中的完整核归一化比例有统一小于一的上界，指数幂消灭交叉核。若距离仅为 $O(M^{-1/2})$，两中心可能出现在同一个有界微观区域内；若两者在共同局部坐标下形成不交的正面积极限窗口，也有严格负计数协方差（见习题 161.3），不能由宏观分离定理断言两个窗口独立。
+
+</div>
+
+## 第一百六十二章
+
+[返回本章习题](162_truncated_haar_edge_kernel_complex_beta_limit.md#习题)
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+此时 $H_{2,2}(p)=(1-p)^3(1+3p)=1-6p^2+8p^3-3p^4$，故 $H'=-12p+24p^2-12p^3=-12p(1-p)^2$。另一方面 $B(2,3)=1!2!/4!=1/12$，确实有 $-H'$ 等于相应的 Beta 密度。$H(0)=1,H(1)=0$，所以在实区间 $(0,1)$ 中它是 Beta$(2,3)$ 的存活概率；对复变量该等式的多项式部分仍成立，但不作概率解释。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+因为 $e^{-v^2/2}$ 是偶函数，变量替换 $v\mapsto-v$ 后，$\int_0^{-\xi}e^{-v^2/2}dv=-\int_0^\xi e^{-v^2/2}dv$，故 $\Psi(-\xi)=1-\Psi(\xi)$。对于 $\xi=it$，取虚轴线段 $v=is$，有
+$$
+\Psi(it)=\frac12-\frac{i}{\sqrt{2\pi}}\int_0^t e^{s^2/2}ds.
+$$
+实部恒等于 $1/2$，而当 $t\ne0$ 时虚部非零，故不可能作为实数概率。这也说明边缘关联所需的复尾值与单点强度采用的实尾值具有不同角色。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+$M=n$ 给 $r_n=1/\sqrt2$、$h_n=1/2$，局部长度为 $1/(2\sqrt n)$。中心 $u=0$ 的强度由 (162.7) 为 $1/(2\pi)$，而朝外一单位取 $u=1$，对应原坐标 $z=r_n+1/(2\sqrt n)+O(n^{-1})$（省略总旋转），其极限局部强度为 $\bar\Phi(2)/\pi$。后者严格小于中心强度。这是局部面积归一后的值，非原平面的未归一密度。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+根据 (162.7) 及紧致窗口上强度的一致收敛，极限平均点数为 $T/\pi\int_{-x}^x\bar\Phi(2s)ds$。把积分按正负两段合并并用 $\bar\Phi(2s)+\bar\Phi(-2s)=1$，得到 $\int_{-x}^x\bar\Phi(2s)ds=x$，所以均值为 $xT/\pi$。这恰等于同面积完整内区极限均值的一半，但不能由此推断高阶统计也恰好减少一半。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+此时一阶强度均为 $1/(2\pi)$，两点密度是
+$$
+\rho_2(0,it)=\pi^{-2}(1/4-e^{-t^2}|\Psi(-it)|^2).
+$$
+由习题 162.2 的表达式，$|\Psi(-it)|^2=1/4+(2\pi)^{-1}t^2+O(t^4)$，因 $\int_0^t e^{s^2/2}ds=t+O(t^3)$。乘 $e^{-t^2}=1-t^2+O(t^4)$，即得
+$$
+\rho_2(0,it)=\pi^{-2}\left(\frac14-\frac1{2\pi}\right)t^2+O(t^4).
+$$
+系数严格为正（$\pi>2$），仍表现二次排斥，但与完整内区的 $\pi^{-2}t^2$ 不同，也不等于简单把完整内核乘以 $1/2$ 的二点密度。
+
+</div>
+
+## 第一百六十三章
+
+[返回本章习题](163_truncated_haar_edge_exterior_count_fluctuations.md#习题)
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+$\gamma=1$，由 (163.6) 得 $E O_n(0)\sim\sqrt{n/\pi}$，$\operatorname{Var} O_n(0)\sim\sqrt{n/(2\pi)}$。所以方差与均值之比趋于 $1/\sqrt2$。Poisson 计数不论均值是否依赖 $n$，方差都严格等于均值；这里该比值严格小于 1，说明独立非同分布的 Bernoulli 表示不能近似成同均值 Poisson 法则来计算波动首项。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+$\sqrt n\delta_n\to\sqrt3/2$，所以 (163.5) 给
+$$
+\lim_{n\to\infty}\frac{EO_n(1)}{\sqrt n}
+=\frac2{\sqrt3}(\phi(1)-\bar\Phi(1)).
+$$
+用 $\phi(1)\approx0.241971$、$\bar\Phi(1)\approx0.158655$，约得 $0.0962$。这时阈值位于边缘中心之外一标准差，计数的均值仍按 $\sqrt n$ 增长，而不是趋于某个常数。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+由 (163.4) 的积分形式和被积函数连续性，$A'(x)=-\bar\Phi(x)$；也可对 $A(x)=\phi(x)-x\bar\Phi(x)$ 求导，用 $\phi'=-x\phi$ 与 $\bar\Phi'=-\phi$ 相消。因 $O_n(x)-O_n(y)$ 正好数两阈值之间的环带，由 (163.5)，归一均值极限为 $A(x)-A(y)=\int_x^y\bar\Phi(u)du$。这里阈值定义使用实际有限维均值和标准差，因而无需额外的环境比收敛速度假设。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+每个独立半径给环带成功概率 $q_{j,n}=p_{j,n}(x)-p_{j,n}(y)$，故方差为 $\sum_j q_{j,n}(1-q_{j,n})$。令 $q(u)=\bar\Phi(x+u)-\bar\Phi(y+u)$（$u\ge0$）。由引理 163.1 有窗口一致近似，远处 $0\le q_{j,n}(1-q_{j,n})\le p_{j,n}(x)$，使用引理 163.2 的尾和后，Riemann 极限给归一方差 $\int_0^\infty q(u)(1-q(u))du$。写 $a=\bar\Phi(x+u),b=\bar\Phi(y+u)$，则 $(a-b)(1-a+b)=a(1-a)+b(1-b)-2b(1-a)$。逐项积分即等于 $V(x)+V(y)-2C(x,y)$，也正是由两次外侧计数的方差与协方差所得结果。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+定理中的随机波动乘 $\sqrt{\delta_n}$，故若要保持同一中心 Gaussian 极限，需要 $\sqrt{\delta_n}(EO_n(0)-\sqrt{n/\pi})\to0$。因为 $\delta_n\asymp n^{-1/2}$，等价于中心替换误差为 $o(n^{1/4})$。但均值等价式只保证误差 $o(\sqrt n)$；例如一个误差量级 $n^{1/3}$ 与等价式相容，却在 $n^{1/4}$ 的波动尺度上发散。这不是说实际均值必有如此误差，而是说明需要另外证明更高精度才可替换，不能从首项等价式直接推断。
+
+</div>
+
+## 第一百六十四章
+
+[返回本章习题](164_dyson_brownian_eigenvalue_sde_noncollision.md#习题)
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+特征值为
+$$
+\lambda_{1,2}(s)=\frac{a+b}{2}\mp\frac12\sqrt{(b-a)^2+4s^2|e|^2}.
+$$
+用 $\sqrt{1+t}=1+t/2+O(t^2)$ 得较小者 $a-s^2|e|^2/(b-a)+O(s^4)$，较大者 $b+s^2|e|^2/(b-a)+O(s^4)$。一阶均为零，两倍二次系数分别是 $2|e|^2/(a-b)$ 与 $2|e|^2/(b-a)$，恰为 (164.1)。二阶改变把两个特征值互相推离，且和不变。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+每对 $i,j$ 在求和中贡献 $(\lambda_i-\lambda_j)^{-1}+(\lambda_j-\lambda_i)^{-1}=0$，所以
+$$
+d\bar\lambda=\frac{\sqrt{2/\beta}}n\sum_i dB_i=\sqrt{\frac{2}{\beta n}}d\bar B,
+$$
+其中 $\bar B=n^{-1/2}\sum_iB_i$ 是标准布朗运动。给定确定性初值，时刻 $t$ 质心严格服从 $N(\bar\lambda(0),2t/(\beta n))$。成对漂移对两个谱点方向相反而大小相等，只改变距离，不移动质心；矩阵情形下这一质心就是归一化迹。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+令 $g=\lambda_2-\lambda_1>0$，两噪声差为 $\sqrt2$ 倍的独立标准布朗运动，故 $dg=2dB/\sqrt\beta+2dt/g$。令 $R=\sqrt\beta g/2$，得到
+$$
+dR=dB+\frac{\beta}{2R}dt .
+$$
+按标准 Bessel SDE 的维数参数定义 $dR=dB+(d-1)dt/(2R)$，这里 $d=\beta+1$。所以 $\beta\ge1$ 对应 $d\ge2$，从非零初值的 Bessel 在这些维数下不达零；这与定理 164.3 相容，且定理本身已经在任意粒子数下证明这一不碰撞性质。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+代入 $(-1,0,2)$ 得 $s_1=-1-1/3=-4/3$、$s_2=1-1/2=1/2$、$s_3=1/3+1/2=5/6$。故平方和 $16/9+1/4+25/36=49/18$。右侧的三个间隔绝对值为 $1,2,3$，所以 $2(1+1/4+1/9)=49/18$，完全相等。这个交叉项抵消不是仅在等距三点上发生，证明使用了任意三个不同实数的通分恒等式。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+Hermitian 情形有 $n$ 个方差 $t$ 的独立对角元、$n(n-1)/2$ 个均方模 $t$ 的独立上三角元。迹平方 $\operatorname{Tr}H_t^2=\|H_t\|_F^2$ 中每个非对角模平方算两次，且初值与零均值噪声的交叉期望为零。故期望为 $S_0+nt+n(n-1)t=S_0+n^2 t$，与 (164.3) 的 $\beta=2$ 漂移一致。实对称情形对角元方差为 $2t$，其他相同，故期望 $S_0+(2n+n(n-1))t=S_0+n(n+1)t$，正是 $\beta=1$ 的公式。
+
+</div>
+
+## 第一百六十五章
+
+[返回本章习题](165_dyson_doob_transform_heat_kernel_ou_equilibrium.md#习题)
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+记 $g=x_2-x_1$、$r=y_2-y_1$，二者为正。反配对的 Gaussian 指数平方差为 $(x_1-y_2)^2+(x_2-y_1)^2-(x_1-y_1)^2-(x_2-y_2)^2=2gr$，所以
+$$
+q_t^0(x,y)=p_t(x_1,y_1)p_t(x_2,y_2)(1-e^{-gr/t}).
+$$
+在内部 $g,r>0$ 时因子严格正，当 $x_1=x_2$ 或 $y_1=y_2$ 时因子为零，验证了吸收边界的形状。它不是两个互相独立热核简单相乘，而是减去了交换端点对应的反射项。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+设 $a=x_2-x_1,b=x_3-x_2$，则 $h=ab(a+b)=a^2b+ab^2$，且 $\partial_{x_1}=-\partial_a$、$\partial_{x_2}=\partial_a-\partial_b$、$\partial_{x_3}=\partial_b$。故 Laplacian 等于 $2(\partial_a^2+\partial_b^2-\partial_a\partial_b)$。代入 $\partial_a^2h=2b$、$\partial_b^2h=2a$、$\partial_a\partial_bh=2a+2b$，得到零。这里以差坐标运算保留了原 Euclidean Laplacian 的交叉项，不能误用差坐标中独立的 Laplacian。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+记初始质心 $c_x=(x_1+x_2)/2$、末端质心 $c_y=(y_1+y_2)/2$。换元 $(y_1,y_2)=(c_y-r/2,c_y+r/2)$ 的 Jacobian 绝对值为一。顺配对平方和是 $2(c_x-c_y)^2+(r-g)^2/2$，反配对平方和则为 $2(c_x-c_y)^2+(r+g)^2/2$。将 (165.1) 乘 $h(y)/h(x)=r/g$，在 $c_y\in\mathbb R$ 积分（Gaussian 因子积分为 $\sqrt{\pi t}$），得距离转移密度
+$$
+\frac{r}{g\sqrt{4\pi t}}\left[e^{-(r-g)^2/(4t)}-e^{-(r+g)^2/(4t)}\right],\qquad r>0 .
+$$
+它积分为一（也由整体转移律的归一化保证），是三维 Bessel 距离过程乘 $\sqrt2$ 的转移核。这与习题 164.3 在 $\beta=2$ 的结论一致。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+束缚方程使 (164.3) 的平方半径漂移再减去 $S_tdt$，故 $dS_t=2\sum_i\lambda_i dB_i+(n^2-S_t)dt$。为合法取期望，可直接使用定理 165.4 的矩阵 OU 表示：$H_t=e^{-t/2}H_0$ 加上各迹正交坐标方差 $1-e^{-t}$ 的中心 Gaussian，维数为 $n^2$，交叉期望为零。因此 $ES_t=e^{-t}S_0+n^2(1-e^{-t})$，也确实满足取期望后的标量微分方程。长期极限为 $n^2$，正是 (165.6) 对应的标准 GUE 矩阵所有 $n^2$ 个实正交坐标平方和的期望。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+$n=1$ 时 $h=1$（空积），$d=0$，序室是实轴，没有碰撞边界。因此 (165.3) 化为标准一维布朗热核 $p_t$，(165.5) 化为一维 OU 核 $p_t^{\rm OU}$，(165.6) 是 $N(0,1)$ 的密度 $(2\pi)^{-1/2}e^{-x^2/2}$。这正与一个一维 OU 过程 $dX=dB-Xdt/2$ 的显式解一致，没有任何排斥漂移项或路径权重改变。
+
+</div>
+
+## 第一百六十六章
+
+[返回本章习题](166_dyson_ou_general_beta_reversibility_contraction.md#习题)
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+令 $c=n^{-1}\sum_iX_i$，成对排斥相加为零，得到
+$$
+dc=\sqrt{2/(\beta n)}dB-\tfrac12 cdt .
+$$
+其解是 $c_t=e^{-t/2}c_0+\sqrt{2/(\beta n)}\int_0^t e^{-(t-s)/2}dB_s$，从确定性初值的均值 $e^{-t/2}c_0$、方差 $2(1-e^{-t})/(\beta n)$。唯一不变律为中心正态，方差 $2/(\beta n)$。沿整体平移的方向，所有间隔不变，排斥漂移完全相同，只剩质心束缚的线性衰减。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+换元 $x_1=c-r/2,x_2=c+r/2$ 的实 Jacobian 为一，且 $h=r$、$|x|^2=2c^2+r^2/2$。所以联合密度正比于 $e^{-\beta c^2/2} r^\beta e^{-\beta r^2/8}\mathbf1_{r>0}$，两个因子各自可归一，故质心与间距独立。质心为 $N(0,1/\beta)$；记 $q=(\beta+1)/2,\ell=\beta/8$，间距的密度为 $2\ell^q r^\beta e^{-\ell r^2}/\Gamma(q)$。令 $s=r^2$，密度变为 $\ell^q s^{q-1}e^{-\ell s}/\Gamma(q)$，即 shape $q$、rate $\ell$ 的 Gamma 分布。这正与间距 Bessel 加线性束缚的方程相符。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+$n=1$ 时 $U(x)=-\beta x^2/8+\text{常数}$，故 $U'= -\beta x/4,U''=-\beta/4$，$\sigma^2/2=1/\beta$ 给
+$$
+V(x)=-1/4+\beta x^2/16.
+$$
+平衡密度为 $e^{-\beta x^2/4}$ 归一化后的 $N(0,2/\beta)$。势函数在零点严格负，但在 (166.5) 中 $e^{-\int Vdt}$ 仍为正。反时间证明只需要该积分在时间反转下不变，并要求所用的局部区域内有界以合法构造路径权重，不要求 $V\ge0$。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+若 $X$ 从 $x$ 出发，设 $Y_i(t)=X_i(t)+ce^{-t/2}$。所有间隔满足 $Y_i-Y_j=X_i-X_j$，且加入的平移微分为 $-ce^{-t/2}dt/2$，因此 $dY_i$ 正好满足相同布朗驱动及初值 $y$ 的 (166.1)。由全局强唯一性，这就是实际的 $Y$。所以 $|Y_t-X_t|^2=n c^2e^{-t}=e^{-t}|y-x|^2$，当 $c\ne0$ 每时刻取等。因而对于所有初值普适的无额外条件平方距离收缩指数不能大于 1。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+令 $Y_0\sim\pi_\beta$，与固定的 $X_0=x$ 用同一布朗驱动，$Y_t$ 仍处于平衡。若 $f$ 的 Lipschitz 常数为 $L$，则
+$$
+|P_tf(x)-\pi_\beta(f)|\le L E|X_t-Y_t|\le Le^{-t/2}(E|x-Y_0|^2)^{1/2}
+\le Le^{-t/2}\left(|x|+\left(\int |y|^2\pi_\beta(y)dy\right)^{1/2}\right).
+$$
+第一式用共同耦合，第二式由路径收缩加 Cauchy–Schwarz，最后一式是 $L^2$ 三角不等式。平衡二阶矩有限，故这个指数上界对所有 Lipschitz 测试函数成立；不需要测试函数本身有界，只要其至多线性增长。
+
+</div>
+
+## 第一百六十七章
+
+[返回本章习题](167_dyson_empirical_moment_hierarchy_semicircle_flow.md#习题)
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+取 $k=2$、$m_0=1$，得到
+$$
+dm_2=dM_2+(-m_2+c_n)dt,\qquad c_n=1+\frac{2/\beta-1}{n}.
+$$
+由平方矩的有限时间界及 (167.4)（此处只需二阶矩控制），$M_2$ 是平方可积零均值鞅。故取期望并解线性方程，$Em_2(t)=e^{-t}m_2(0)+c_n(1-e^{-t})$。平衡后期望为 $c_n$，也可由 (164.3) 加束缚漂移时原平方半径的恒定项 $2n/\beta+n(n-1)$ 除以 $n^2$ 核对。当 $\beta=2$ 时常数恰为 1，其他 β 有精确 $1/n$ 修正。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+取 $k=3$，二重矩和是 $2m_1$，故漂移为
+$$
+-\tfrac32m_3+3m_1+\tfrac6n(1/\beta-1/2)m_1 .
+$$
+取 $k=4$，二重矩和为 $2m_2+m_1^2$，故漂移是
+$$
+-2m_4+4m_2+2m_1^2+\tfrac{12}{n}(1/\beta-1/2)m_2 .
+$$
+可见奇数阶在这一例中由更低奇数阶 $m_1$ 驱动；偶数阶则即使 $m_1=0$ 仍受偶数阶低阶矩驱动。但随机有限维的 $m_1,m_3$ 不因其初始为零就在全部时刻保持零，因为仍有鞅项。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+初始矩 $a_1(0)=c,a_2(0)=c^2$，而定理 167.3 给 $a_1'= -a_1/2$、$a_2'=-a_2+1$，故
+$$
+a_1(t)=ce^{-t/2},\quad a_2(t)=c^2e^{-t}+1-e^{-t},\quad a_2(t)-a_1(t)^2=1-e^{-t}.
+$$
+前两式确定极限中心衰减和二阶展宽；中心化的二阶矩不依赖初始平移 $c$。这与第 166 章的整体平移路径公式吻合，并没有仅凭这两个矩确定整个谱律形状。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+$C_1=1,C_2=2,C_3=5$，记 $v=1-e^{-t}$。所以 $a_4=2v^2$、$a_6=5v^3$，其导数分别为 $4v(1-v)$、$15v^2(1-v)$。利用零奇数矩和 $a_2=v$，方程 (167.5) 对 $k=4$ 的右侧为 $-2a_4+4a_2=-4v^2+4v$；对 $k=6$ 为 $-3a_6+3(2a_4+a_2^2)=-15v^3+15v^2$，分别与上述导数一致。两偶数矩初值都为零，故确为各阶的递推解。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+初始四阶矩 $m_4(0)\le C^4$，由引理 167.2 有 $\sup_{n,t\le T}E m_4(t)\le K_{T,C,\beta}$。根据 (167.2)，$E\langle M_3\rangle_T=18/(\beta n^2)\int_0^T Em_4(s)ds\le18TK_{T,C,\beta}/(\beta n^2)$。Doob 的 $L^2$ 最大不等式和 Markov 不等式给
+$$
+\Pr(\sup_{t\le T}|M_3(t)|\ge\varepsilon)\le72TK_{T,C,\beta}/(\beta n^2\varepsilon^2).
+$$
+谱间隔的奇异分母只存在于原坐标漂移，在经验矩方程中已按每对粒子精确相消为多项式；鞅的二次变差也只含四阶矩，因此这个界不需要逐对求谱间距的概率尾。
+
+</div>
+
+## 第一百六十八章
+
+[返回本章习题](168_dyson_resolvent_characteristics_weak_initial_data.md#习题)
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+此时 $G_0(w)=1/(w-a)$，故 (168.3) 为 $g=1/(z-a-tg)$，即 $tg^2-(z-a)g+1=0$。当 $t>0$ 时选 $g=(z-a-\sqrt{(z-a)^2-4t})/(2t)$，其中平方根是上半平面内、在无穷虚轴渐近于 $z-a$ 的解析分支；这一选择给负虚部及概率测度归一，另一根不满足无穷远归一。由 Stieltjes 反演，密度是 $(2\pi t)^{-1}\sqrt{(4t-(x-a)^2)_+}$，即中心 $a$、方差 $t$ 的半圆律。$t=0$ 时直接为 $\delta_a$ 的变换。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+对于 $\operatorname{Im}z>0$，以积分变量 $x$ 的下半平面半圆闭合围道，函数 $[\pi(z-x)(1+x^2)]^{-1}$ 只有下半平面极点 $x=-i$，其留数为 $1/[\pi(z+i)(-2i)]$。半圆弧积分趋零（有理函数衰减为三次倒数），闭合方向顺时针，所以实积分为 $1/(z+i)$。将此代入 (168.3)，得 $g=1/(z+i-tg)$，即 $tg^2-(z+i)g+1=0$，用命题 168.2 的负虚部分支。这种初始测度甚至没有有限二阶矩，不能从第 167 章的所有幂矩收敛条件得到结论，而第 168 章的有界 resolvent 仍完全适用。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+定义全纯映射 $F(w)=w+tG_0(w)$，$F'(w)=1+tG_0'(w)$。在目标 $w$ 处由命题 168.2 的虚部恒等式，$|tG_0'(w)|\le t\int |w-x|^{-2}\mu_0(dx)<1$，因此 $F'(w)\ne0$。复解析逆函数定理给附近的解析局部逆，由上半平面解唯一性，它就是 $w(t,z)$。对 $F(w(t,z))=z$ 微分即得 $\partial_z w=1/(1+tG_0'(w))$。当 $t=0$ 时直接为 1。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+由 (168.4)、$|a+b+c|^2\le3(|a|^2+|b|^2+|c|^2)$ 及其中的鞅二阶最大界，
+$$
+E|G_n(t,z)-g(t,z)|^2\le
+\frac{3e^{2t/\eta^2}}{n^2}\left(C^2+\frac{8t}{\beta\eta^4}+
+\frac{4t^2|1/\beta-1/2|^2}{\eta^6}\right).
+$$
+因此固定目标位置和时间的均方误差为 $O(n^{-2})$（均方根误差 $O(n^{-1})$）。这个推论要求初始变换的对应速率；一般初始弱收敛只保证初始项趋零。另外 $\eta$ 的分母及指数明确说明它并非任意微观虚部下的统一局域律估计。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+对每个实 $x$ 有 $|z-x|\ge\operatorname{Im}z$，故积分取绝对值给 $|G_\nu(z)|\le1/\operatorname{Im}z$。但在一个固定上半平面点的变换收敛不是概率测度不逃向无穷的保证；例如 $\nu_n=\delta_n$ 在每个固定 $z$ 的变换都趋零，而序列不紧，零函数不是概率测度的 Stieltjes 变换。在推论 168.4 中 $iyg(t,iy)\to1$ 由初始概率测度及特征线得到，保证无穷虚轴的质量归一；配合对虚轴的一点点收敛和尾概率不等式，排除了质量流向无穷的失败。
+
+</div>
+
+## 第一百六十九章
+
+[返回本章习题](169_dyson_hydrodynamic_semigroup_wasserstein_equilibrium.md#习题)
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+由 (169.4)，$a=e^{-t/2},b=1-e^{-t}$ 时 $g=1/(z-ac-bg)$，即 $bg^2-(z-ac)g+1=0$。当 $t>0$，由习题 168.1 的分支和 Stieltjes 反演得中心 $ac$、方差 $b$ 的半圆律，均值为 $e^{-t/2}c$，半圆支持左右端点 $ac\pm2\sqrt b$。$t=0$ 的极限就是 $\delta_c$（半径零）。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+因为 $\sigma_v=H_v\delta_0$，由 (169.1) 得 $H_t\sigma_v=H_{v+t}\delta_0=\sigma_{v+t}$。其变换 $g$ 唯一满足 $(v+t)g^2-zg+1=0$ 且虚部负、概率质量为一；这个结论也能把 $G_v(w)=1/(w-vG_v(w))$ 代入 $g=G_v(z-tg)$ 直接核对。由 (169.3)，束缚流将方差 $v+(e^t-1)$ 乘 $e^{-t}$，得 $e^{-t}v+1-e^{-t}$，满足两个时间先后复合的递推且固定点为 $v=1$。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+令 $m_2=\int x^2\mu(dx)$。由 $Q_t\delta_0=\sigma_{1-e^{-t}}$ 及收缩定理，
+$$
+W_2(Q_t\mu,\sigma_1)\le e^{-t/2}W_2(\mu,\delta_0)+W_2(\sigma_{1-e^{-t}},\sigma_1)
+=e^{-t/2}\sqrt{m_2}+1-\sqrt{1-e^{-t}}.
+$$
+最后一个等式来自同一标准半圆变量 $S$ 的比例耦合 $(\sqrt{1-e^{-t}}S,S)$，其距离平方为 $(1-\sqrt{1-e^{-t}})^2$，该耦合由共同分位函数最优；也可用 $L^2$ 反三角不等式给匹配下界。这一上界随 $t\to\infty$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+记 $T_c$ 为平移 $c$。有 $G_{T_c\nu}(z)=G_\nu(z-c)$，把其代入 (168.3) 且用唯一性可得 $H_t(T_c\nu)=T_c H_t\nu$。再由 $D_a T_c=T_{ac}D_a$ 及 $Q_t\sigma_1=\sigma_1$，得到 $Q_t(T_c\sigma_1)=T_{e^{-t/2}c}\sigma_1$。任意有限二阶矩测度和平移后的同一测度之间，直接平移耦合给距离至多 $|c|$；任意耦合的均值差为 $c$，Cauchy–Schwarz 给其平方成本至少 $c^2$。故实际距离等于 $|c|$，演化后为 $e^{-t/2}|c|$，(169.6) 正好取等。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+设 $Q_{t_0}\mu=\mu$ 且 $t_0>0$。由有限二阶矩，$d=W_2(\mu,\sigma_1)$ 有限。应用 (169.6) 得 $d\le e^{-t_0/2}d$，由于指数严格小于 1，只能 $d=0$，所以 $\mu=\sigma_1$。半圆律本身是每个时间的固定点，因此没有有限二阶矩类中的其他周期轨道。这一论证不依赖周期 $t_0$ 属于整数时间网格。
+
+</div>

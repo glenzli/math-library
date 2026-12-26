@@ -2209,3 +2209,82 @@ $$
 故两个指数分别为 $\alpha-1$ 与 $2\alpha-1$，与 (43.3) 的 Beta 参数一致。
 
 </div>
+
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+分母为 $2\cdot3=6$，一个三元素块概率为 $(1/2)(3/2)/6=1/8$。任意指定的二加一划分概率为 $(3/2)(1/2)/6=1/8$，三种故总概率 $3/8$；全单元素划分概率为 $(3/2)2/6=1/2$。三者之和为 $1/8+3/8+1/2=1$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+当首块始终包含所有旧编号时，下一编号加入其内的概率为 $(j-\alpha)/(j+\theta)$，$j=1,\dots,n-1$。所以所求为 $(1-\alpha)_{n-1}/(1+\theta)_{n-1}$，空乘积 $n=1$ 时为一。(44.3) 中 $r=n$ 的二项式系数为一、Beta 比值正是同一上升阶乘比。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+混合表示中 $R_n=1+Y$，给定 $V$ 后 $Y$ 二项分布，条件均值 $(n-1)V$。于是 $\mathbb E R_n=1+(n-1)(1-\alpha)/(1+\theta)$。由 (44.4) 极限法为 Beta$(a,b)$，其中 $a=1-\alpha$、$b=\theta+\alpha$，其方差通过头两阶矩得到 $ab/[(a+b)^2(a+b+1)]$，即 $(1-\alpha)(\theta+\alpha)/[(1+\theta)^2(2+\theta)]$。参数范围保证分子、分母严格正。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+删除固定的首块后，剩余两个编号按 $(\alpha,\theta+\alpha)=(1/2,1/2)$ 重新分块。第二个编号进入第一个块的概率为 $(1-1/2)/(1+1/2)=1/3$；两编号属于不同块的概率为 $2/3$。条件事件有正概率，因 (44.3) 中各 Beta 参数严格正。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+(44.6) 给数量 $6!/[(2!)^2\,2!\,2!]=45$。每个指定划分的概率为
+$$
+ \frac{(1/2)(1)(3/2)}{5!}(1/2)^2=\frac1{640}.
+$$
+故该大小组合的概率为 $45/640=9/128$。
+
+</div>
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+(45.1) 的公共上升阶乘分母 $(1)_2=2$。对 $r=1,2,3$，分别得到 $3(1/2)(3/2)/2=9/8$、$3(1/2)(1/2)/2=3/8$、$(1/2)(3/2)/2=3/8$。加权和为 $9/8+6/8+9/8=3$，普通和 $15/8$ 则为总块数的期望。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+由 Gamma 函数递推，$q_1=\alpha$，$q_2=\alpha(1-\alpha)/2$，$q_3=\alpha(1-\alpha)(2-\alpha)/6$。任意 $r\ge1$ 有
+$$
+ \frac{q_{r+1}}{q_r}=\frac{r-\alpha}{r+1},
+$$
+故各项严格为正且递减。例如 $\alpha=1/2$ 时前三项为 $1/2,1/8,1/16$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+此时 $c=1$，$\Gamma(1/2)=\sqrt\pi$，$\Gamma(2)=1$。由 (45.6)，$\mathbb ES=2/\sqrt\pi$，$\mathbb ES^2=2$；方差为 $2-4/\pi>0$，因此极限确实不是常数。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+按大小加权后，现有大小 $r$ 的块若长大，源项贡献 $-r$、目标项贡献 $r+1$，总增加一。新建块也增加一。由 (45.9)，加权和的增量为
+$$
+ \frac{\theta+\alpha\mathbb EK_n+\sum_{r=1}^n(r-\alpha)\mu_{n,r}}
+      {n+\theta}
+ =\frac{\theta+\alpha\mathbb EK_n+n-\alpha\mathbb EK_n}{n+\theta}=1.
+$$
+其中 $\sum_r r\mu_{n,r}=n$ 来自当前划分的编号总数，因此新的加权和为 $n+1$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+Gamma 比值给 $\Gamma(r-\alpha)/\Gamma(r+1)\sim r^{-1-\alpha}$。所以 $r q_r\sim[\alpha/\Gamma(1-\alpha)] r^{-\alpha}$，当 $0<\alpha<1$ 时级数发散（与发散的正项幂级数比较）；但 $q_r$ 本身类似 $r^{-1-\alpha}$，其级数收敛且已证和为一。一个概率分布有无穷均值并不矛盾，因为概率总质量有限只控制零阶矩。
+
+</div>

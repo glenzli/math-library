@@ -6446,3 +6446,1222 @@ $$
 **141.5 解。** 此时 $C(z)=vz^2$，故 (141.2) 给 $M(z)=1+v z^2M(z)^2$。比较系数，$m_1=0$，$m_2=v$，$m_3=0$，$m_4=2v m_2=2v^2$，$m_5=0$，$m_6=v(2m_4+m_2^2)=5v^3$。这些系数由常数项为一的形式级数方程递归唯一决定，仅需代数幂级数运算及累积量假设，不依赖证明先存在某个实现它们的算子模型。若要识别为实际概率分布，则可另用第 138 章的半圆模型验证。
 
 </div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+**142.1 解。** 展开三阶累积量，每项若至少有一个标量乘单位参数就因命题 142.1 为零，故只剩 $\kappa_3(a,b,c)$。二阶的非交叉分拆为单块和两个单点，所以
+$$
+\kappa_2(a,b)=\varphi(ab)-\varphi(a)\varphi(b).
+$$
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+**142.2 解。** 分拆必须为单块，或恰有两块且 $2,3$ 位于不同块。单块为 $1234$；两个块的非交叉可能是 $2|134$、$3|124$、$12|34$（$13|24$ 是交叉，而 $14|23$ 未分离 $2,3$；单点为 $1$ 或 $4$ 也未分离）。故
+$$
+\kappa_3(a,bc,d)=\kappa_4(a,b,c,d)
++\kappa_1(b)\kappa_3(a,c,d)+\kappa_1(c)\kappa_3(a,b,d)
++\kappa_2(a,b)\kappa_2(c,d).
+$$
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+**142.3 解。** 纯标签非零项必须由两个二元块组成，因为中心化时单点因子为零，混合块因自由性为零。词 $xyxy$ 的同标签配对 $13|24$ 交叉，故其矩为零。词 $xyyx$ 的配对 $14|23$ 非交叉，唯一贡献 $\kappa_2(x,x)\kappa_2(y,y)=st$，故矩为 $st$。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+**142.4 解。** 记 $\alpha_i=\varphi(a_i)$、$\beta_i=\varphi(b_i)$。纯标签非交叉分拆只有全单点、$13|2|4$ 与 $1|24|3$；两纯标签二元块同时出现时交叉。于是
+$$
+\begin{aligned}
+\varphi(a_1b_1a_2b_2)
+&=\alpha_1\alpha_2\beta_1\beta_2
++(\varphi(a_1a_2)-\alpha_1\alpha_2)\beta_1\beta_2\\
+&\quad+(\varphi(b_1b_2)-\beta_1\beta_2)\alpha_1\alpha_2\\
+&=\varphi(a_1a_2)\beta_1\beta_2
++\varphi(b_1b_2)\alpha_1\alpha_2
+-\alpha_1\alpha_2\beta_1\beta_2.
+\end{aligned}
+$$
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+**142.5 解。** 对 $a\in A_1\cap A_2$，令 $c=a-\varphi(a)1$，则 $c^*$ 也中心化。指定 $c^*$ 来自 $A_1$、$c$ 来自 $A_2$，由自由独立得到 $\varphi(c^*c)=0$，忠实性给 $c=0$。含幺性又保证 $\mathbb C1$ 包含于交集。若不忠实，取 $A=\mathbb C\oplus\mathbb C$，$\varphi(z,w)=z$，令两个带不同标签的子代数均为 $A$。任何中心化元素第一分量为零，因此任何非空中心化词第一分量为零，它们满足自由独立定义，但交集为整个 $A$，不止标量。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+**143.1 解。** 由尺度、平移与加法公式，
+$$
+\kappa_1=3\cdot2-2(-1)+5=13,\qquad
+\kappa_2=3^2\cdot3+(-2)^2\cdot2=35,\qquad
+\kappa_3=3^3\cdot4+(-2)^3\cdot1=100.
+$$
+负尺度在三阶产生负号。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+**143.2 解。** $H_\mu(z)=z+m_1z^2+m_2z^3+O(z^4)$。令逆函数 $h(w)=w+Aw^2+Bw^3+O(w^4)$；比较 $H_\mu(h(w))=w$ 的二、三阶系数得 $A+m_1=0$ 和 $B+2Am_1+m_2=0$，即
+$$
+h(w)=w-m_1w^2+(2m_1^2-m_2)w^3+O(w^4).
+$$
+故 $1/h(w)-1/w=m_1+(m_2-m_1^2)w+O(w^2)$。因此 $R_\mu(0)=m_1$、$R_\mu'(0)=m_2-m_1^2$，与一阶、二阶自由累积量相符。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+**143.3 解。** 两变量均有二阶与四阶矩等于一。由 143.4 节公式，和变量二阶矩为二，四阶矩为 $1+1+4=6$。经典独立均匀随机符号之和取 $-2,0,2$，概率分别 $1/4,1/2,1/4$，二阶矩为二，四阶矩为八。故两种卷积不同，尽管方差一致。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+**143.4 解。** $2X$ 的中心为四，方差为 $2^2\cdot3=12$。相加再平移给中心 $4-1-4=-1$，方差 $12+5=17$。由 R 变换唯一性是半圆分布 $\sigma_{-1,17}$，其严格支撑为 $[-1-2\sqrt{17},-1+2\sqrt{17}]$：半径由标准半圆的尺度变换得到，且该区间内部密度严格正。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+**143.5 解。** 对等式两侧取 R 芽，可消去 $R_\eta$，得 $R_\mu=R_\nu$，命题 143.4 保证 $\mu=\nu$。然而差不是任意可实现的 R 芽。例如 $R_{\delta_0}-R_{\sigma_{0,1}}=-w$ 对应一阶累积量为零，二阶为 $-1$，由二阶矩公式将要求实概率测度具有负方差，不可能。因此该交换幺半群有消去律却不能直接将所有 R 芽差解释为概率测度。
+
+</div>
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+**144.1 解。** 由 $m_n=q$，
+$$
+\kappa_1=q,\quad\kappa_2=q-q^2,\quad
+\kappa_3=q-3\kappa_2q-q^3=q-3q^2+2q^3.
+$$
+四阶非交叉分拆公式给
+$$
+\kappa_4=q-4\kappa_3q-2\kappa_2^2-6\kappa_2q^2-q^4
+=q-6q^2+10q^3-5q^4.
+$$
+$q^4$ 的系数为 $-8-2+6-1=-5$。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+**144.2 解。** 取 $q=\lambda/N$，由自由可加性，
+$$
+\kappa_1(X_N)=\lambda,\quad
+\kappa_2(X_N)=\lambda-\lambda^2/N,\quad
+\kappa_3(X_N)=\lambda-3\lambda^2/N+2\lambda^3/N^2.
+$$
+一阶累积量就是均值，二阶就是方差，三阶即中心化三阶矩。三者的极限均为 $\lambda$。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+**144.3 解。** 乘以 $1-zM(z)$ 后得到 $M=1+zM^2+(\lambda-1)zM$。故令 $m_0=1$，
+$$
+m_n=\sum_{i=0}^{n-1}m_im_{n-1-i}+(\lambda-1)m_{n-1}.
+$$
+当 $n=5$，给 $m_5=(1+\lambda)m_4+2m_1m_3+m_2^2$。将正文前四阶矩代入并合并同类项得
+$$
+m_5=\lambda+10\lambda^2+20\lambda^3+10\lambda^4+\lambda^5.
+$$
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+**144.4 解。** 取 $\nu_N=(1-1/N)\delta_0+N^{-1}\delta_N$，$N\ge1$。任意有界连续测试函数 $f$ 的积分为 $f(0)+[f(N)-f(0)]/N\to f(0)$，所以弱收敛。其一阶矩为 $N/N=1$，不收敛到零，二阶矩为 $N^2/N=N$，正好缺少统一高阶矩控制。如果二阶矩统一有界，尾部一阶积分可由统一上界除以截断阈值控制，弱收敛伴随该控制将使一阶矩趋零，这与本例矛盾。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+**144.5 解。** 按仿射尺度和自由加法，固定 $k$ 的累积量为
+$$
+a^kN\kappa_k(\lambda/N)+b^kN\kappa_k(\gamma/N)
+\ \longrightarrow\ \lambda a^k+\gamma b^k,
+$$
+这里 $\kappa_k(q)$ 是期望为 $q$ 的投影累积量。极限 R 形式芽为 $\lambda a/(1-aw)+\gamma b/(1-bw)$（大小为零时此项为零）。已存在的自由 Poisson 分布经过实数尺度推前（允许负数、零）再自由卷积，即 $D_a\pi_\lambda\boxplus D_b\pi_\gamma$，正具有这些累积量。故其矩是逐阶极限的候选，且紧支撑，唯一由矩决定。这个候选的识别不需要预先假设任意累积量数列可由分布实现。
+
+</div>
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+**145.1 解。** $a+b=2(1+\lambda)$、$ab=(1-\lambda)^2$，故判别式相乘正确。因 $S(z)/z\to1$，以该分支展开
+$$
+S(z)=z-(1+\lambda)-2\lambda z^{-1}+O(z^{-2}).
+$$
+系数可由平方比较：常数项为 $-(1+\lambda)$，$z^0$ 项要求 $(1+\lambda)^2+2C=(1-\lambda)^2$，故 $C=-2\lambda$。代入 (145.1) 得 $G(z)=z^{-1}+\lambda z^{-2}+O(z^{-3})$，与总质量一、均值 $\lambda$ 一致。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+**145.2 解。** 当 $\lambda=1/4$，$a=1/4,b=9/4$，支撑 $\{0\}\cup[1/4,9/4]$，原子质量 $3/4$，连续质量 $1/4$。当 $\lambda=1$，支撑 $[0,4]$，原子零，连续质量一。当 $\lambda=4$，支撑 $[1,9]$，原子零，连续质量一。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+**145.3 解。** 强度一时，$f(x)=(2\pi)^{-1}\sqrt{(4-x)/x}$，以 $x=4\sin^2\theta$、$0<\theta<\pi/2$ 代换，得
+$$
+f(x)\,dx=\frac4\pi\cos^2\theta\,d\theta.
+$$
+故积分为 $(4/\pi)(\pi/4)=1$。一阶矩为 $(16/\pi)\int_0^{\pi/2}\sin^2\theta\cos^2\theta\,d\theta=(16/\pi)(\pi/16)=1$。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+**145.4 解。** $r=9/4$，$\sqrt r=3/2$，端点 $A_r=1/4,B_r=25/4$，零处原子质量 $1-1/r=5/9$，支撑 $\{0\}\cup[1/4,25/4]$。由 $R(w)=1/(1-rw)$，一阶累积量一、二阶累积量 $9/4$，所以均值一、方差 $9/4$。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+**145.5 解。** 当 $\lambda>0,\lambda\ne1$，$a>0$，所以在 $x\downarrow a$ 有
+$$
+f(x)\sim \frac{\sqrt{b-a}}{2\pi a}\sqrt{x-a};
+$$
+而 $x\uparrow b$ 有
+$$
+f(x)\sim \frac{\sqrt{b-a}}{2\pi b}\sqrt{b-x}.
+$$
+这是将其余连续非零因子直接代入端点得到。强度一时 $a=0$，分母 $x$ 同时趋零，必须保留它和分子中的 $\sqrt{x}$ 的比，给左端 $1/(\pi\sqrt{x})$ 的可积发散，而不是平方根趋零。
+
+</div>
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+**146.1 解。** 位置 $1$ 消去，$2$ 消去，$3$ 创建，$4$ 保持，$5$ 标量，$6$ 创建。从右至左执行：创建 $f$，乘 $c$，使 $f$ 变为 $Tf$，创建 $f$ 到栈顶得 $f\otimes Tf$，消去该顶层贡献 $\langle f,f\rangle$ 并恢复 $Tf$，最后消去贡献 $\langle f,Tf\rangle$，得到
+$$
+c\|f\|^2\langle f,Tf\rangle\Omega.
+$$
+真空矩贡献为其标量系数。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+**146.2 解。** $\kappa_k=2(-1)^k+3\cdot2^k$，所以
+$$
+\kappa_1=4,\quad\kappa_2=14,\quad\kappa_3=22,\quad\kappa_4=50.
+$$
+均值四、方差十四。R 芽为 $-2/(1+w)+6/(1-2w)$。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+**146.3 解。** 对 $k\ge2$ 有 $\kappa_k=2^{k-2}+4(-3)^{k-2}$。故 $\kappa_2=5,\kappa_3=-10,\kappa_4=40$，并且
+$$
+R(w)=\frac{w}{1-2w}+\frac{4w}{1+3w}.
+$$
+三阶累积量为负，因为 $T$ 可有负谱；自伴的实分布并不要求所有奇阶累积量非负。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+**146.4 解。** $\kappa_k=\frac12\int_{-1}^1 t^k\,dt$，故 $\kappa_1=0,\kappa_2=1/3,\kappa_3=0,\kappa_4=1/5$。第四阶矩 $m_4=\kappa_4+2\kappa_2^2=1/5+2/9=19/45$。模型中 $c=0,\|f\|^2=1/3,\|T\|=1$，所以分布支撑在 $[-1-2/\sqrt3,1+2/\sqrt3]$ 内，未主张该界精确。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+**146.5 解。** Fock 公式给
+$$
+R_X(w)=m+\lambda t+vw+\frac{\lambda t^2w}{1-tw}
+=m+vw+\frac{\lambda t}{1-tw}.
+$$
+这是 $\sigma_{m,v}\boxplus D_t\pi_\lambda$ 的 R 芽。因此由紧支撑唯一性，$X$ 正具有该分布。这包括 $t=0$ 或 $\lambda=0$ 时自由 Poisson 项变为零点质量，以及 $v=0$ 时半圆退化为 $\delta_m$。
+
+</div>
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+**147.1 解。** 中心化不会改变二阶及更高累积量。中心化矩关系给 $\kappa_2=v,\kappa_3=m_3,\kappa_4=m_4-2v^2$。Hankel 条件的二阶主子矩阵非负，因此行列式 $v(m_4-2v^2)-m_3^2\ge0$，除以 $v>0$ 即得所述不等式。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+**147.2 解。** 条件 Hankel 非负给 $\kappa_2\kappa_{2j}\ge|\kappa_{j+1}|^2$，来自指标 $1,j$ 的 $2\times2$ 主矩阵。由于 $\kappa_2=0$，每个 $j\ge2$ 都有 $\kappa_{j+1}=0$。连同 $\kappa_2=0$ 即所有高阶皆零。R 芽只有常数 $\kappa_1$，由递归唯一性其紧支撑实概率测度为 $\delta_{\kappa_1}$。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+**147.3 解。** 标准正态测度 $\gamma$ 的矩满足 $\sum\bar a_i a_j s_{i+j}=\int|\sum a_it^i|^2d\gamma(t)\ge0$。对任意有限 $R\ge0$，选 $T>R$。$\gamma(\{|t|\ge T\})$ 为某个正数 $d$，故 $s_{2n}\ge d T^{2n}$。若有界 $s_k\le CR^k$，将两式比较并让 $n\to\infty$ 矛盾。若存在有界自伴 $T_0$ 和向量 $f$ 实现全部矩，则 $|s_k|\le\|f\|^2\|T_0\|^k$，也矛盾。因此非负 Hankel 矩阵本身不保证有界表示。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+**147.4 解。** $R_\mu(w)=3+2w+4w/(1-2w)=1+2w+2/(1-2w)$，故
+$$
+R_{\mu_u}(w)=u+\ 2uw+\frac{2u}{1-2w}.
+$$
+均值 $3u$，方差 $6u$，第三阶累积量 $8u$。由 R 芽相加，$\mu_u=\delta_u\boxplus\sigma_{0,2u}\boxplus D_2\pi_u$。$u=0$ 时三项均退化为零点质量。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+**147.5 解。** 在 (147.6) 中有 $\int1\,d\rho=\kappa_2=v>0$、$\int t\,d\rho=\kappa_3$、$\int t^2\,d\rho=\kappa_4$。令 $t_0=\kappa_3/v$，则
+$$
+\int(t-t_0)^2\,d\rho=\kappa_4-\kappa_3^2/v=0.
+$$
+非负积分为零，故 $\rho=v\delta_{t_0}$。若 $t_0=0$，R 芽为 $\kappa_1+vw$，即 $\sigma_{\kappa_1,v}$。若 $t_0\ne0$，令 $\lambda=v/t_0^2>0$，则
+$$
+R_\mu(w)=\kappa_1+\frac{vw}{1-t_0w}
+=(\kappa_1-\lambda t_0)+\frac{\lambda t_0}{1-t_0w}.
+$$
+故分布为 $\delta_{\kappa_1-\lambda t_0}\boxplus D_{t_0}\pi_\lambda$（尺度可为负），由 R 芽唯一性证明。
+
+</div>
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+**148.1 解。** 唯一弦为 $a_1a_3$，将 $b_1,b_2$ 与 $b_3,b_4$ 分开。因此 $K(\pi)=\{\{b_1,b_2\},\{b_3,b_4\}\}$，两块各自允许整块或两单点，故有 $2\cdot2=4$ 个相容分拆。块数也等于 $4+1-3=2$。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+**148.2 解。** 若 $\pi$ 为单块，弦连接相继 $a_i$，共 $n-1$ 条，切出 $n$ 个区域，每个含一个 $b_i$，故 $K(\pi)$ 全单点，相容分拆唯一，块数 $n=n+1-1$。若 $\pi$ 全单点，圆盘无弦，$K(\pi)$ 为全体 $b$ 的单块，所有 $NC(n)$ 分拆均相容，按命题 144.3 共 $C_n$ 个，块数 $1=n+1-n$。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+**148.3 解。** 原迹由循环性给 $\tau(apbp)$。两个 $a,b$ 位置若成单块，$p$ 位置必须各为单点，贡献 $\kappa_2(a,b)t^2$；两个 $a,b$ 位置若均为单点，两个 $p$ 位置可以任意非交叉分拆，累积贡献之和为 $\tau(p^2)=t$，于是贡献 $\tau(a)\tau(b)t$。总和除以 $t$，得 $t\kappa_2(a,b)+\tau(a)\tau(b)=t\tau(ab)+(1-t)\tau(a)\tau(b)$。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+**148.4 解。** 角 R 芽为 $tw$，故角分布为 $\sigma_{0,t}$，二阶矩为 $t$，四阶为 $2t^2$。原迹下 $(1-t)\delta_0+t\sigma_{0,t}$，因为互补角上 $y=0$；因此非零阶矩为角矩乘 $t$，二阶为 $t^2$、四阶为 $2t^3$。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+**148.5 解。** 取自由投影 $p,q$ 的迹均为 $1/2$，令 $B_i=\operatorname{span}(1,q)$、$y=pqp-p/2$。原变量 $q-1/2$ 为中心化取值 $\pm1/2$ 的 Bernoulli 变量，二、三、四阶累积量分别为 $1/4,0,-1/16$。自由压缩以 $t=1/2$ 缩放后，$y$ 在角迹下满足
+$$
+\tau_p(y)=0,\qquad \tau_p(y^2)=1/8,\qquad
+\tau_p(y^3)=0,\qquad \tau_p(y^4)=-1/128+2(1/8)^2=3/128.
+$$
+若 $pB_ip=\operatorname{span}(p,y)$ 对乘法闭合，则 $y^2=\alpha p+\beta y$。先取角迹得 $\alpha=1/8$，再乘 $y$ 取迹得 $\beta=0$，随即 $\tau_p(y^4)=1/64$，矛盾。
+
+对自由性，压缩公式 (148.3) 保证由单个压缩元素组成的所有混合标签累积量皆为零。现考虑每个参数都是某一标签的若干压缩元素的非空乘积，按这些参数的总因子数与参数数之差作归纳（为零时即单因子情形）。若某参数含两个以上因子，把它分解为两个相邻同标签的非空乘积参数。以 (142.2) 把原混合累积量写成拆后词中各分拆的累积量贡献，分拆必须是单块，或者恰有两个块且拆开的相邻参数分居两块。拆后词的总因子数不变、参数数增一，因而复杂度严格减一；其任意子块的复杂度至多为这个新复杂度。若为单块，仍混合，归纳给零；若为两块且两块均纯标签，则因拆开的两个参数同标签而分居两块，两块标签也相同，与原词混合矛盾，所以至少有一个混合子块，由归纳其累积量为零。故原累积量亦为零。最后，多线性扩展到这些乘积的线性组合，单位项由高阶单位消失性质处理，得到生成子代数之间的混合累积量皆零。由定理 142.5，这些子代数自由独立；若取其范数闭包，自由矩条件亦由连续性保持。
+</div>
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+**149.1 解。** 角均值 $s=2/3$、角方差 $ts(1-s)=2/27$，角二阶矩为 $s^2+ts(1-s)=4/9+2/27=14/27$。原迹的一、二阶矩由 (149.5) 分别乘 $t=1/3$，故为 $2/9,14/81$。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+**149.2 解。** $a=(1-\sqrt3)^2/8=(2-\sqrt3)/4$，$b=(1+\sqrt3)^2/8=(2+\sqrt3)/4$。角分布在零处质量 $(3/4-1/2)/(3/4)=1/3$，一处质量 $(3/4+1/2-1)/(3/4)=1/3$，连续质量 $1/3$。原迹在零处质量 $1-t+t/3=1/4+1/4=1/2$，一处质量 $t/3=1/4$。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+**149.3 解。** 代换 $x=\sin^2\theta$ 后 $f(x)\,dx=(2/\pi)\,d\theta$，其中 $0<\theta<\pi/2$，故总积分为一。一阶矩 $(2/\pi)\int_0^{\pi/2}\sin^2\theta\,d\theta=1/2$，二阶矩 $(2/\pi)\int_0^{\pi/2}\sin^4\theta\,d\theta=3/8$，方差 $3/8-1/4=1/8$。与角迹均值 $s=1/2$、方差 $ts(1-s)=1/8$ 一致。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+**149.4 解。** 由 $p^2=p,q^2=q$ 和迹性，对 $n\ge1$，
+$$
+\tau((pqp)^n)=\tau((pq)^n)=\tau((qp)^n)=\tau((qpq)^n).
+$$
+原迹均为概率测度且支撑在 $[0,1]$，故矩相同推出分布相同。也可从 (149.4)–(149.5) 看见端点 $a,b$ 对 $t,s$ 对称，连续原迹密度的 $t$ 因子消掉，原迹零原子为 $1-t+(t-s)_+=1-\min(t,s)$，一原子为 $(t+s-1)_+$，均对称。角谱分布的归一单位质量不同，均值分别为 $s,t$，当 $s\ne t$ 时显然不同。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+**149.5 解。** 在 Hilbert 空间表示中限制到 $pH$。若 $\xi=p\xi$ 且 $pqp\,\xi=\xi$，则
+$$
+\|(1-q)\xi\|^2=\langle\xi,(1-q)\xi\rangle
+=\|\xi\|^2-\langle\xi,pqp\,\xi\rangle=0,
+$$
+故 $\xi\in pH\cap qH$；反过来显然是特征值一向量。若 $pqp\,\xi=0$，则 $\|q\xi\|^2=\langle\xi,pqp\,\xi\rangle=0$，所以 $\xi\in pH\cap(1-q)H$，反向亦显然。在 von Neumann 代数中交空间正交投影就是投影格的交，并且正规迹给谱测度的原子权重。因此
+$$
+\tau(p\wedge q)=(t+s-1)_+,\qquad
+\tau(p\wedge(1-q))=(t-s)_+.
+$$
+这里使用的是角代数谱投影而非整个代数的零特征投影，因此计算第二个交投影时不额外计入 $1-p$。
+
+</div>
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+**150.1 解。** $\psi(z)=mz+qz^2+O(z^3)$。设 $\chi(w)=Aw+Bw^2+O(w^3)$，组合 $\psi(\chi(w))=w$ 得 $mA=1$、$mB+qA^2=0$，故
+$$
+\chi(w)=\frac wm-\frac{q}{m^3}w^2+O(w^3),\qquad
+S(w)=\frac1m+\left(\frac1m-\frac{q}{m^3}\right)w+O(w^2).
+$$
+所以 $S(0)=1/m$，$S'(0)=(m^2-q)/m^3$。对于均值一的实自伴变量，斜率恰是负方差。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+**150.2 解。** 置 $\alpha=1+w$、$c=(\alpha w)^{-1}$。左右乘后展开
+$$
+(1-ua)(1-vb)-c(-w+\alpha ua)(-w+\alpha vb).
+$$
+常数项 $1-cw^2=1-w/\alpha=1/\alpha$；$ua,vb$ 的系数均为 $-1+c\alpha w=0$；$uvab$ 系数为 $1-c\alpha^2=1-\alpha/w=-1/w$。故结果 $1/\alpha-uvab/w$。全程的乘法顺序都是先 $a$ 后 $b$，不出现交换 $ab$ 为 $ba$，因此非交换时仍有效。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+**150.3 解。** 由上一题 S 芽初项，两变量分别为 $1-v_xw+O(w^2)$、$1-v_yw+O(w^2)$。乘法公式给卷积 S 芽 $1-(v_x+v_y)w+O(w^2)$，因此均值一、方差 $v_x+v_y$。这里乘积有界但一般非自伴；自由卷积分布由正的对称乘积定义，并具有相同矩，所以可谈其实分布的方差。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+**150.4 解。** 投影的所有非零阶矩均为 $t$，所以 $\psi_p(z)=tz/(1-z)$，$\chi_p(w)=w/(t+w)$，故 $S_p(w)=(1+w)/(t+w)$。若 $t=0$，$\psi_p=0$，没有局部复合逆；上述表达式直接代 $t=0$ 会在原点有真极点，不能作为定义中的解析芽。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+**150.5 解。** 正非零测度的均值严格正且卷积均值为乘积，因此在 $\eta\ne\delta_0$ 时，一边为零测度恰当且仅当对应因子为零；这覆盖 $\mu$ 或 $\nu$ 为 $\delta_0$ 的情形。其余两者均非零，S 芽等式为 $S_\mu S_\eta=S_\nu S_\eta$。$S_\eta(0)=1/m_1(\eta)>0$，故在足够小邻域可除，得到 $S_\mu=S_\nu$，由局部逆和紧支撑矩唯一性得 $\mu=\nu$。若 $\eta=\delta_0$，所有卷积结果均为 $\delta_0$，取不同点质量即可反例。
+
+</div>
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+**151.1 解。** 用 (151.4)，$m=2$ 时 $b_n=(2n+1)^{-1}\binom{3n}{n}$，得到 $1,3,12,55,273$；$m=3$ 时 $b_n=(3n+1)^{-1}\binom{4n}{n}$，得到 $1,4,22,140,969$。两者 $b_1=1$，$b_2$ 分别为三、四，故方差为二、三，即 $m$。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+**151.2 解。** $S(w)=[(1+rw)(1+sw)]^{-1}$，所以 $\chi(w)=w/[(1+w)(1+rw)(1+sw)]$。取 $w=W(z)$ 并使用逆函数恒等式，得到题中的方程。由引理 151.2，$b_n=n^{-1}[u^{n-1}]((1+u)(1+ru)(1+su))^n$。将 $F(u)=1+Au+Bu^2+rs u^3$，其中 $A=1+r+s,B=r+s+rs$，代入前三阶：
+$$
+b_1=1,\qquad b_2=A,\qquad b_3=A^2+B
+=(1+r+s)^2+r+s+rs.
+$$
+例如 $r=s=1$，得到 $b_2=3,b_3=12$。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+**151.3 解。** $b_n=(3n)!/[(2n+1)!n!]$，因此
+$$
+\frac{b_{n+1}}{b_n}=
+\frac{(3n+1)(3n+2)(3n+3)}
+{(n+1)(2n+2)(2n+3)}
+\ \longrightarrow\ \frac{3^3}{2^2}=\frac{27}4.
+$$
+以对数平均取 $n$ 次根极限，再用引理 151.4，得到上端 $27/4$。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+**151.4 解。** 记 $C=\prod_{j=1}^m c_j>0$。各尺度因子的 S 芽为 $1/[c_j(1+w)]$，相乘给 $S(w)=1/[C(1+w)^m]$，恰是 $D_C\rho_m$ 的 S 芽。由唯一性即该尺度推前分布，$n$ 阶矩为
+$$
+C^n\frac1{mn+1}\binom{(m+1)n}{n}.
+$$
+尺度为正，支撑最小点仍零、最大点为 $CL_m$；原零点无原子，推前亦无零点原子。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+**151.5 解。** 写 $M_m(-r)=\varepsilon v_\varepsilon$，则 $v_\varepsilon^d+\varepsilon v_\varepsilon=1$。定理 151.6 已给 $v_\varepsilon\to1$。设 $F(v,\varepsilon)=v^d+\varepsilon v-1$，在 $(1,0)$ 处 $F=0$ 且 $\partial_vF=d\ne0$，由解析隐函数定理，存在唯一局部解析解 $v(\varepsilon)$，$v(0)=1$。对方程求导在零处得 $dv'(0)+1=0$，所以 $v(\varepsilon)=1-\varepsilon/d+O(\varepsilon^2)$。实际 $v_\varepsilon$ 趋一，故属于该唯一局部分支。乘以 $\varepsilon$ 就得到题设展开。
+
+</div>
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+**152.1 解。** 取 $p(t)=(t-1)(t+1)^2$，则 $p(1)=p(-1)=0$，故 $p(X)=0$。在非对角谱点对，差商为零；对角导数 $p'(1)=4,p'(-1)=0$，所以 $L_X(p)=4q^2>0$。共轭关系左侧为零，矛盾。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+**152.2 解。** $\partial(t^2)=1\otimes t+t\otimes1$，其双迹为 $2m$。$\partial(t^3)=1\otimes t^2+t\otimes t+t^2\otimes1$，双迹为 $2\tau(X^2)+m^2=2v+3m^2$。故共轭变量的两个内积分别为这两值。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+**152.3 解。** $\xi_X=X/v$，故内积等于 $\tau(X^6)/v=5v^3/v=5v^2$。另一方面差商的双迹为
+$$
+\tau(1)\tau(X^4)+\tau(X)\tau(X^3)+\tau(X^2)^2
++\tau(X^3)\tau(X)+\tau(X^4)\tau(1)
+=2v^2+v^2+2v^2=5v^2,
+$$
+与显式共轭变量一致。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+**152.4 解。** 自由 Poisson 在 $\lambda\in(0,1)$ 时零点有质量 $1-\lambda>0$ 的原子；$\lambda=0$ 时为零处单位点质量。两种情形均由定理 152.4 排除有限 Fisher 信息。$\lambda=1$ 时该原子消失，但原子障碍只是必要条件，并非充分判据；要判定有限性还需证明共轭变量的平方可积表示，不能仅从无原子推断。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+**152.5 解。** 记 $Z=X-m1$。由 (152.3)，$\langle\xi_X,Z\rangle_2=1$，且 $\|Z\|_2^2=v$，所以
+$$
+\left\|\xi_X-\frac{Z}{v}\right\|_2^2
+=\|\xi_X\|_2^2-\frac2v\operatorname{Re}\langle\xi_X,Z\rangle_2
++\frac1{v^2}\|Z\|_2^2
+=\Phi^*(X)-\frac1v.
+$$
+该差为零恰当且仅当 $\xi_X=Z/v$，由定理 152.2 等价于相应中心、方差的半圆分布。
+
+</div>
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+**153.1 解。** 三次 $x$ 位置给
+$$
+\partial_xP=1\otimes yx^2+xy\otimes x+xyx\otimes1,\qquad
+\partial_yP=x\otimes x^2.
+$$
+令 $m=\tau(X),v_2=\tau(X^2),b=\tau(Y)$。由自由性 $\tau(YX^2)=bv_2,\tau(XY)=mb$，并用迹得到 $\tau(XYX)=\tau(YX^2)=bv_2$。所以定理 153.3 给 $\langle\xi_X,XYX^2\rangle_2=2bv_2+m^2b$、$\langle\xi_Y,XYX^2\rangle_2=mv_2$。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+**153.2 解。** 三个词相对于 $x$ 的差商分别为 $0,1\otimes y,y\otimes y$，故双迹分别为 $0,\tau(Y),\tau(Y)^2$。由混合共轭定理这就是所求三个迹。若 $\tau(Y)=0$，三者全部为零。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+**153.3 解。** 代入 $\beta=1-\alpha$，配方得
+$$
+\alpha^2 A+(1-\alpha)^2 B
+=(A+B)\left(\alpha-\frac B{A+B}\right)^2+\frac{AB}{A+B}.
+$$
+因此唯一最优为 $\alpha=B/(A+B),\beta=A/(A+B)$。$A=2,B=6$ 时最小值 $12/8=3/2$，由 (153.5) 为和的 Fisher 上界。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+**153.4 解。** $3X,-2Y$ 自由且仍为中心半圆，方差分别为 $9,16$。和 $Z=3X-2Y$ 为中心半圆方差 $25$。其共轭变量为 $Z/25$，Fisher 信息 $1/25$；各输入信息由尺度式为 $1/9,1/16$，倒数之和 $9+16=25$ 与和的信息倒数相等，故 Stam 等号成立。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+**153.5 解。** 将 $kN$ 个变量分为 $k$ 组，每组 $N$ 个，令 $W_j=N^{-1/2}\sum_{i=(j-1)N+1}^{jN}X_i$。各组生成的代数自由，且 $W_j$ 同分布于 $Z_N$（自由同分布的矩由共同累积量确定）。有 $Z_{kN}=k^{-1/2}\sum_{j=1}^kW_j$，对这些变量应用推论 153.6 的上界，得 $\Phi^*(Z_{kN})\le\Phi^*(Z_N)$。这比较的是倍数关系 $N\mid kN$，相邻 $N,N+1$（$N>1$）一般不满足此关系，所以不能由这里的分组论证推出全部相邻单调性。
+
+</div>
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+**154.1 解。** 对 $\tfrac12\log(u^2+\varepsilon^2)$ 求导即给 $u/(u^2+\varepsilon^2)$。在 (154.2) 中积分核对 $u$ 的导数为 $e^{-\varepsilon r}\sin(ru)$，绝对值不超过可积函数 $e^{-\varepsilon r}$，故可交换求导与积分。由指数积分取虚部得到
+$$
+\int_0^\infty e^{-\varepsilon r}\sin(ru)\,dr
+=\operatorname{Im}(\varepsilon-iu)^{-1}=\frac{u}{\varepsilon^2+u^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+**154.2 解。** 因核为偶函数，
+$$
+E_\varepsilon(\eta,\eta)=2k_\varepsilon(0)-2k_\varepsilon(a-b)
+=2\log\varepsilon-\log((a-b)^2+\varepsilon^2)<0.
+$$
+当 $\varepsilon\downarrow0$ 时趋向负无穷。这里 $\delta_a$ 和 $\delta_b$ 各自对数能量均为负无穷，不满足定理 154.4 对有限能量的假设，因而不能把这个极限当成该定理中的有限实二次型。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+**154.3 解。** 定理 154.4 给 $A+B-2E(\mu,\nu)\le0$，移项即得 $E(\mu,\nu)\ge(A+B)/2$。由该定理的严格负定性，等号当且仅当 $\mu-\nu=0$，即两测度相同。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+**154.4 解。** 中心零均匀分布在区间 $[-h,h]$ 上，方差为 $(2h)^{-1}\int_{-h}^h x^2\,dx=h^2/3$，所以 $h=\sqrt{3v}$。区间长度 $2\sqrt{3v}$，从 $[0,1]$ 均匀分布推前的尺度为此值。因此对数能量
+$$
+\log(2\sqrt{3v})-\frac32=\frac12\log(12v)-\frac32.
+$$
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+**154.5 解。** 对任意两个不同的紧支撑有限能量测度和 $0<\theta<1$，其凸混合仍紧支撑、能量有限；$E$ 严格凹，而 $\int V\,d\mu$ 对测度线性且在紧支撑上有限。因此 $J_V$ 严格凹。如果某个凸约束集合存在两个不同且均取有限最大值的测度，那么其内部凸混合仍在约束集合中，且 $J_V$ 严格大于原最大值，矛盾。唯一性不自动保证最大化测度存在。
+
+</div>
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+**155.1 解。** 记 $D=\sqrt{x^2-4}>0$，则 $D'=x/D$。第一项导数为 $(2x-D-x^2/D)/4$，第二项导数 $(1+x/D)/(x+D)=1/D$，合并为
+$$
+\frac x2-\frac14D-\frac{x^2-4}{4D}
+=\frac x2-\frac D2.
+$$
+即所求。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+**155.2 解。** $\sigma_{m,v}$ 是经 $t\mapsto m+\sqrt v\,t$ 的标准半圆推前，故
+$$
+U_{m,v}(x)=\frac12\log v+U\left(\frac{x-m}{\sqrt v}\right).
+$$
+在支撑 $[m-2\sqrt v,m+2\sqrt v]$ 上由标准势公式得
+$$
+U_{m,v}(x)=\frac12\log v+\frac{(x-m)^2}{4v}-\frac12.
+$$
+在其余实点严格小于该二次表达。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+**155.3 解。** 同方差均匀能量由练习 154.4 为 $\tfrac12\log(12v)-\tfrac32$；半圆能量由 (155.5) 等号为 $\tfrac12\log v-\tfrac14$，差值
+$$
+\frac54-\frac12\log12.
+$$
+它不依赖中心和方差，并由推论 155.5 的严格式为正，因为两测度的密度形状不同、不可能相同。也可用 $e^{5/2}>12$ 验证：指数级数截取 $0$ 到 $7$ 阶之和已大于十二。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+**155.4 解。** 置 $a=(2c)^{-1/2}>0$，令 $\nu$ 为 $\mu$ 在 $x\mapsto(x-m)/a$ 下的推前。则 $E(\mu)=E(\nu)+\log a$，且 $c\int(x-m)^2 d\mu=ca^2\int y^2 d\nu=\frac12\int y^2 d\nu$。所以
+$$
+J_{m,c}(\mu)=J(\nu)+\log a\le-\frac34-\frac12\log(2c).
+$$
+由定理 155.6，唯一等号是 $\nu=\sigma$，即 $\mu=\sigma_{m,1/(2c)}$，给所述最大值。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+**155.5 解。** 在 $[-2,2]$ 上 (155.3) 等号成立，故 (155.6) 第一项为零。因 $\mu,\sigma$ 的二阶矩都是一，$J(\sigma)-J(\mu)=E(\sigma)-E(\mu)=-1/4-E(\mu)$，得要求恒等式。若左侧为零，则非负积分为零；由 Fourier 变换连续性它们在全部正轴相等，再由实测度共轭及零点总质量在全实轴相等。紧支撑下逐阶微分得全部矩相同，再由多项式一致逼近，推出 $\mu=\sigma$。
+
+</div>
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+**156.1 解。** 协方差由 (156.1) 为 $\min(2,5)=2$。$S_5-2S_2=(S_5-S_2)-S_2$，后两个变量自由独立、方差分别三与二，故线性和为中心零方差五的半圆变量，其算子范数为 $2\sqrt5$（也可直接看对应实指标函数在两个不相交区间分别为 $-1,1$）。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+**156.2 解。** 等距时每个 $h_i=T/n$，由 (156.2) 得误差平方范数 $n(T/n)^2=T^2/n$，故范数 $T/\sqrt n$。对任意恰有 $n$ 个子区间的分割，由 Cauchy–Schwarz，
+$$
+\sum_i h_i^2\ge(\sum_i h_i)^2/n=T^2/n,
+$$
+等号当且仅当所有 $h_i$ 相等，因此等距最小。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+**156.3 解。** 写 $A=S_s,D=S_t-S_s$，$h=t-s$，展开 $(A+D)^3$。含一次 $D$ 的三项条件期望均零；$E_s(AD^2)=E_s(D^2 A)=hA$。对于夹心 $DAD$，任意 $B\in\mathcal M_s$，将 $A,B$ 中心化后展开 $\tau(BDAD)$，只有两个标量项贡献 $h\tau(B)\tau(A)$，因为交替中心化四词为零、单个中心化过去因子可循环后由自由性消失。因此 $E_s(DAD)=h\tau(A)1=0$（$\tau(S_s)=0$）。$E_s(D^3)=\tau(D^3)1=0$，所以 $E_s(S_t^3)=S_s^3+2hS_s$。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+**156.4 解。** $A,B$ 都中心化且自由，故交替中心化词 $ABAB$ 迹为零。对 $ABBA$，利用迹性等于 $\tau(A^2B^2)=\tau(A^2)\tau(B^2)=s(t-s)$（自由两个元素的二阶矩分解）。当 $0<s<t$ 时该乘积严格正，因此两种次序的四阶矩不同。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+**156.5 解。** 由半圆的自由加法，$X+S_t$ 仍为中心零、方差 $v+t$ 的半圆，故 Fisher 信息 $1/(v+t)$. 这小于 $1/t$，而第二个界倒数为 $v+t$，恰取得等号。
+
+</div>
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+**157.1 解。** 记 $D=S_t-S_s,h=t-s$。引理 157.1 给 $E_s(DS_sD)=h\tau(S_s)1=0$。同理 $\tau(S_s^2 D S_s^2 D)=h\tau(S_s^2)^2=hs^2$。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+**157.2 解。** $I(g)=s(g)$、$I(h)=s(h)=S_2$，均中心化半圆。各自方差为 $\int g^2=1+4=5$、$\int h^2=2$。协方差 $\tau(I(g)I(h))=\int gh=1+2=3$，并非自由独立，因为该值非零。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+**157.3 解。** 令 $A=S_s,Q=S_t-S_s,h=t-s$。双张量范数平方
+$$
+\|A\otimes1+1\otimes A\|_{\otimes_2}^2
+=2\tau(A^2)+2|\tau(A)|^2=2s.
+$$
+等距得到随机积分 $AQ+QA$ 的平方范数为 $2sh$。直接看交叉项 $\langle AQ,QA\rangle_2=\tau(QAQA)=h\tau(A)^2=0$（夹心迹且 $\tau(A)=0$），各自平方范数均为 $hs$，验证相同值。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+**157.4 解。** 单区间积分为 $cA(S_t-S_s)B$，由等距，
+$$
+\|cA(S_t-S_s)B\|_2^2=|c|^2(t-s)\tau(A^*A)\tau(B^*B).
+$$
+内积中的伴随已自动处理复系数和非自伴因子，证明夹心公式及等距时没有要求过去元素自伴，因此此公式一般成立。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+**157.5 解。** 对分割 $0=t_0<\cdots<t_n=T$，取 $U_r^{\mathcal P}=S_{t_k}\otimes1$ 于 $(t_k,t_{k+1}]$，显然适应。对 $r$ 在对应子区间内，
+$$
+\|S_r\otimes1-S_{t_k}\otimes1\|_{\otimes_2}^2
+=\|S_r-S_{t_k}\|_2^2=r-t_k.
+$$
+故与目标连续过程的平方范数差为 $\tfrac12\sum_k(t_{k+1}-t_k)^2\le T|\mathcal P|/2\to0$。这说明任意细分近似皆 Cauchy 且确定同一完备化元素。其平方范数为 $\int_0^T\tau(S_r^2)\,dr=\int_0^T r\,dr=T^2/2$，由等距，积分平方范数也为 $T^2/2$。
+
+</div>
+
+## 第一百五十八章
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+**158.1 解。** 自由 Brownian 增量 $\|Q\|^2=4h$。由统一范数界，
+$$
+\|AQBQC\|_2\le4h,\qquad\|h\tau(B)AC\|_2\le h,
+$$
+三角不等式给总误差最多 $5h$。每个误差的过去条件期望为零，由引理 157.1 的夹心条件迹及双模性。较早误差属于较晚时间步的过去代数，所以保迹条件期望将二者的内积化为较早误差与较晚误差零条件期望的内积，故正交。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+**158.2 解。** 二阶 Itô 公式给左侧等于 $S_T^2-T1$。右侧由半圆二、四阶矩得平方范数 $2T^2-2T^2+T^2=T^2$。另一方面，$\tau(S_t)=0$，两个张量 $S_t\otimes1,1\otimes S_t$ 正交，平方范数各为 $t$。Itô 等距给左侧平方范数 $\int_0^T2t\,dt=T^2$，一致。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+**158.3 解。** 对 $i+j+k=3$，按固定 $j=0,1,2,3$ 分类，有 $4-j$ 个 $i,k$ 对，故
+$$
+V_5=4Z_t^3+3m_1Z_t^2+2m_2 Z_t+m_3 1.
+$$
+取迹得 $m_5'=4m_3+3m_1m_2+2m_2m_1+m_3=5m_3+5m_1m_2$。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+**158.4 解。** $m_1(0)=0$ 故恒零，$m_2(t)=v+t$。从 $n=4$ 的矩演化，
+$$
+m_4'(t)=3m_2(t)+2m_1(t)^2+m_2(t)=4(v+t),
+$$
+所以 $m_4(t)=a_4+4vt+2t^2$。在初值为中心半圆时 $a_4=2v^2$，结果为 $2(v+t)^2$，同半圆自由加法一致。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+**158.5 解。** 每个时间步恰含 $m$ 个增量的有序展开字词有 $\binom nm$ 个，每个范数至多 $K^{n-m}(2\sqrt{h_\ell})^m$。由于 $m\ge3$ 且 $h_\ell\le1$，有 $h_\ell^{m/2}\le h_\ell^{3/2}\le h_\ell|\mathcal P|^{1/2}$。对 $m=3,\ldots,n$、再对 $\ell$ 求和，利用 $\sum_\ell h_\ell=T$，得到题中上界，随网格宽度趋零。
+
+</div>
+
+## 第一百五十九章
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+**159.1 解。** $-G\partial_zG$ 的前几项是
+$$
+z^{-3}+3m_1 z^{-4}+(4m_2+2m_1^2)z^{-5}+O(z^{-6}).
+$$
+而 $\partial_tG=m_1'z^{-2}+m_2'z^{-3}+m_3'z^{-4}+m_4'z^{-5}+\cdots$。比较系数得 $m_1'=0,m_2'=1,m_3'=3m_1,m_4'=4m_2+2m_1^2$，与 (158.3) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+**159.2 解。** 自伴预解的范数至多 $(\operatorname{Im}z)^{-1}$，预解恒等式给两个预解之差的范数至多 $\|Z_t-Z_s\|/(\operatorname{Im}z)^2$。这里 $\|Z_t-Z_s\|=2\sqrt{|t-s|}$，取归一迹不增加范数，就得到所述估计。它只给时间上的半 Hölder 连续性，除以 $|t-s|$ 后右侧随两时刻靠近而发散，不能单独推出时间导数存在；需定理 159.2 的矩积分方程解析延拓。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+**159.3 解。** 设 $b_j=-\operatorname{Im}w_j>0$、$y=\operatorname{Im}z>0$。方程给 $b_j=(y+tb_j)I_j$，故 $tI_j=tb_j/(y+tb_j)<1$。若 $w_1\ne w_2$，两个 Cauchy 核相减并消去差值，得到
+$$
+1=\left|t\int\frac{d\mu_0(x)}{(u_1-x)(u_2-x)}\right|
+\le t\sqrt{I_1I_2}<1,
+$$
+矛盾。故负虚部解最多一个。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+**159.4 解。** 初值 Cauchy 变换为 $G_0(u)=u/(u^2-1)$，所求满足
+$$
+w=\frac{z-tw}{(z-tw)^2-1}.
+$$
+分母在 $u=z-tw\in\mathbb H$ 时非零。整理得
+$$
+t^2w^3-2tz w^2+(z^2-1+t)w-z=0.
+$$
+实际 Cauchy 变换为满足 $\operatorname{Im}w<0$ 的解，此时由定理 159.4 存在且唯一；不能任取三次方程根。$t=0$ 时退化为初值的线性方程，仍满足相同原则。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+**159.5 解。** R 芽满足 $R_{\mu_{s+t}}=R_{\mu_0}+(s+t)w=(R_{\mu_0}+sw)+tw$，由自由加法唯一性 $\mu_{s+t}=\mu_s\boxplus\sigma_{0,t}$。一阶累积量保持为初值均值 $m$；二阶累积量从初值方差 $v$ 增至 $v+t$。若 $v=0$，初值测度必为 $\delta_m$，自由加法卷积仅平移，故正时刻分布为 $\sigma_{m,t}$。
+
+</div>
+
+## 第一百六十章
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+**160.1 解。** $\delta_a\boxplus\sigma_{0,t}=\sigma_{a,t}$，密度为 $(2\pi t)^{-1}\sqrt{4t-(x-a)^2}$ 在支撑内部的值。中心处等于 $1/(\pi\sqrt t)$，且密度连续。任取严格更小的常数，在中心附近正长度区间内密度都超过该较小常数，所以即使允许零测集合例外，也无法统一改善界。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+**160.2 解。** $I(a,v)=1/(a^2+v^2)$，因此 $\Omega_t=(-\sqrt t,\sqrt t)$，正解 $v_t(a)=\sqrt{t-a^2}$。在正集合上 $G_\mu(a+iv)=1/(a+iv)=(a-iv)/t$，所以 $\psi_t(a)=a+t(a-iv)/t+iv=2a$。相应密度 $f_t(x)=\sqrt{t-x^2/4}/(\pi t)=\sqrt{4t-x^2}/(2\pi t)$，$|x|<2\sqrt t$。此已经给出整个半圆连续部分并积分为一，故其他区间无测度。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+**160.3 解。** 记 $v=v_t(a)>0$、$D=(a-x)^2+v^2$。以隐函数法则，
+$$
+v_t'(a)=-\frac{\partial_a I}{\partial_v I}
+=-\frac{\int(a-x)D^{-2}d\mu(x)}
+{v\int D^{-2}d\mu(x)}.
+$$
+设 $F_t'(u)=A+iB$，实边界约束的微分给 $0=B+A v_t'$，故参数图实导数为 $A-Bv_t'=A+B^2/A$。必须先证明 $A>0$ 才能保证该实数严格正；单有 $|F_t'|>0$ 只足以推出复解析局部可逆，并不能确定实参数方向是否严格递增。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+**160.4 解。** 由定理 160.2，$\mu_t$ 受 $(\pi\sqrt t)^{-1}$ 倍 Lebesgue 测度支配，故任意 Lebesgue 零测 Borel 集亦为 $\mu_t$ 零测集。长度 $\ell$ 的区间最多含质量 $\ell/(\pi\sqrt t)$，同时总质量一，故统一界为 $\min(1,\ell/(\pi\sqrt t))$。区间端点无原子，不影响结果。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+**160.5 解。** $I(0,v)=1/(c^2+v^2)$，故 $v_t(0)>0$ 当且仅当 $t>c^2$，此时 $v_t(0)=\sqrt{t-c^2}$。对称性使 $G_\mu(iv)$ 纯虚，且由正参数条件 $\operatorname{Im}F_t(iv)=0$，因此 $\psi_t(0)=0$。密度公式给零处连续密度为 $\sqrt{t-c^2}/(\pi t)$。当 $t\le c^2$ 时，正参数局部公式不能直接用于零处。
+
+</div>
+
+## 第一百六十一章
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+**161.1 解。** 当 $|a-c|<\sqrt t$，$v_t(a)=\sqrt{t-(a-c)^2}$；其他情形 $v_t(a)=0$。由 (161.1)，正参数区间内 $\psi_t(a)=a+(a-c)=2a-c$；外部 $\psi_t(a)=a+t/(a-c)$，在边界 $|a-c|=\sqrt t$ 时两公式一致。内导数二，外部严格区间导数 $1-t/(a-c)^2>0$，故全局严格递增。正集合端点像为 $c\pm2\sqrt t$，因而支撑为 $[c-2\sqrt t,c+2\sqrt t]$，与平移半圆吻合。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+**161.2 解。** 非原子实点乘以公共分母后，
+$$
+\prod_{j=1}^m(a-a_j)^2-t\sum_{j=1}^m p_j\prod_{k\ne j}(a-a_k)^2=0.
+$$
+该多项式次数恰为 $2m$，首项系数一，因为第二项次数至多 $2m-2$，故不同实根至多 $2m$。$\Omega_t$ 为有界开集，其分量端点均为这些根。不同分量可能在某个临界点相接（两个分量共用一个端点），所以单凭不同根数只能立即推出分量数至多 $2m-1$。进一步计代数重数：从负集合跨到正集合或反向须根的奇重数，共用端点而两侧均为正集合须根的偶重数至少二。因此每个分量的两个端点各耗费一个根重数，$2m$ 总重数限制给分量数至多 $m$。也可注意该多项式在非根处符号决定正集合：公共分母非负，正集合对应多项式负值，且在原子点该多项式严格负；从实轴两端的正值出发，以上重数计数立即成立。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+**161.3 解。** $t=1$ 时 $r_+=(3+\sqrt9)/2=3$、$r_-=0$。故 $B_1=2\cdot3^{3/2}/4=3\sqrt3/2$，支撑为 $[-3\sqrt3/2,3\sqrt3/2]$。中心密度连续代表元为零，但零的任意邻域内存在正密度区间的一部分，所以零仍属于支撑；两个闭谱区间在这一点相接。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+**161.4 解。** 初值尺度 $c=3$，标准化时间 $u=t/9$，故临界时间为九。$t=10>9$ 时，可直接用练习 160.5，中心密度为 $\sqrt{10-9}/(10\pi)=1/(10\pi)$。也可将标准时间 $10/9$ 的中心密度除以三，得到同值。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+**161.5 解。** 两根的乘积为 $r_+r_-=1-t$，而 $t\uparrow1$ 时 $r_+(t)\to3$，所以 $r_-(t)=(1-t)/r_+(t)\sim(1-t)/3$。再代入
+$$
+A_t=\frac{2r_-(t)^{3/2}}{1+r_-(t)}
+$$
+并用 $1+r_-(t)\to1$，得到所述 $3/2$ 次幂关闭速率。
+
+</div>
+
+## 第一百六十二章
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+**162.1 解。** 对任意 $x\in M$，作为 $L^2$ 向量作用，有
+$$
+x=1(x)=\sum_i v_i e_N(v_i^*x)=\sum_i v_i E(v_i^*x).
+$$
+右边与左边均在原代数 $M$ 中，忠实迹使 $L^2$ 等式等价于代数等式，所以满足重建条件。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+**162.2 解。** 对每个原指标 $i$，新拟基中的 $k$ 个相同元素贡献
+$$
+k\cdot\frac{v_i}{\sqrt k}E\left(\frac{v_i^*x}{\sqrt k}\right)
+=v_iE(v_i^*x),
+$$
+故重建不变。指数元每组的贡献为 $k(v_iv_i^*/k)=v_iv_i^*$，不变。拟基长度却增加 $k$ 倍，说明一般过完备拟基长度并非指数；只有附加正交单位 Gram 等条件时，才直接等于归一迹指数。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+**162.3 解。** Gram 投影 $P=I_r$，所以 (162.4) 给 $M_1\cong M_r(N)$。未归一迹取对角项和，$\operatorname{Tr}_1(1)=r$。若 $M$ 为因子，指数元为标量 $d1$，且 $d=\operatorname{Tr}_1(1)=r$，归一 Jones 投影迹为 $1/r$。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+**162.4 解。** 由新拟基重建每个旧 $v_i$，
+$$
+\sum_i v_iv_i^*=\sum_{i,j}w_jE(w_j^*v_i)v_i^*
+=\sum_j w_j w_j^*,
+$$
+第二式正是旧拟基的伴随重建 (162.3) 应用于 $w_j^*$。因迹循环性，其迹为 $\sum_i\tau(v_i^*v_i)=\sum_j\tau(w_j^*w_j)$，正是规范基本构造迹的总质量。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+**162.5 解。** $M_2$ 上标准矩阵拟基为 $\sqrt2 E_{ij}$，由第 35 章及命题 162.4，指数元 $4I$，故 $d=4$。对偶期望公式 (162.7) 给 $E_M(E_{12}e_NE_{21})=\tfrac14 E_{12}E_{21}=\tfrac14 E_{11}$，而 $E_M(e_N)=\tfrac14 I$。
+
+</div>
+
+## 第一百六十三章
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+**163.1 解。** 对正矩阵 $A$，$E(A)=\operatorname{Tr}(A)I_r/r\ge A/r$（每个特征值不超过迹）。秩一投影 $P$ 给 $E(P)=I_r/r$，在其像上任何 $c>1/r$ 的 $E(P)\ge cP$ 都不成立，故普通最优常数为 $1/r$。标准矩阵拟基指数元为 $r^2 I$，由定理 163.2 最优完全正下界为 $1/r^2$。$r=1$ 时二者一致。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+**163.2 解。** $VV^*=z_E=d1$，故 $\|V^*V\|=\|V\|^2=\|VV^*\|=d$。对逐项条件期望 $E^{(r)}$，$E^{(r)}(V^*V)=P$ 为 Gram 投影，故 $P\le I_r$。若放大后的 $E-c\,\mathrm{id}$ 为正，必有 $cV^*V\le P\le I_r$，取范数得 $cd\le1$。当 $c>1/d$ 时矛盾，所以该具体正矩阵见证不完全正。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+**163.3 解。** 陪集代表为 $0,\ldots,k-1$（加法记号）；对应拟基为 $\lambda_{\mathbb Z}(0),\ldots,\lambda_{\mathbb Z}(k-1)$。由定理 163.3，基本构造为 $M_k(L(k\mathbb Z))$，其中 $L(k\mathbb Z)\cong L(\mathbb Z)$。Jones 投影归一迹为 $1/k$，最优完全正下界同为 $1/k$。这些代数不是 ICC 因子，但有限拟基构造依旧有效。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+**163.4 解。** 记 $v_i=\lambda(g_i)$、$n_i=\lambda(h_i)\in N$（酉），新拟基为 $w_i=v_i n_i$。利用条件期望左 $N$-线性，
+$$
+\sum_iw_iE(w_i^*x)=\sum_i v_i n_i E(n_i^*v_i^*x)=\sum_i v_i n_i n_i^*E(v_i^*x)=x.
+$$
+且 $w_iw_i^*=v_iv_i^*$，故指数元仍为陪集数乘单位。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+**163.5 解。** 交叉积群酉元有限族为拟基，所以重建条件等价于 $\sum_g u_g e_N u_g^*=1$。由规范未归一迹的公式，
+$$
+\operatorname{Tr}_1(u_g e_Nu_h^*)=\tau(u_g u_h^*)=\tau(u_{gh^{-1}})=\delta_{g,h}.
+$$
+特别地每个 $g=h$ 的项迹为一，相加得基本构造单位的规范迹为 $k$，和指数元一致。
+
+</div>
+
+## 第一百六十四章
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+**164.1 解。** $w_i^*w_j=d\,e_Nv_i^*v_j e_N=dE_N(v_i^*v_j)e_N$。对偶公式给
+$$
+E_M(w_i^*w_j)=E_N(v_i^*v_j).
+$$
+若原 Gram 取值 $\delta_{ij}1_N$，则作为 $M$ 内元素仍为 $\delta_{ij}1_M$，所以对偶拟基也是正交拟基。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+**164.2 解。** 单位即拟基，指数 $d=1$。每一步条件期望为恒等，Jones 投影等于单位，基本构造与前一层相同，所以全塔均为原因子 $M$。各层归一迹为原迹；$U_i=\sqrt d\,e_i=1$。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+**164.3 解。** $(e_i e_{i+1})^*(e_i e_{i+1})=e_{i+1}e_i e_{i+1}=d^{-1}e_{i+1}$。因 $e_{i+1}$ 是非零投影（迹为 $1/d$），范数一，故乘积范数为 $d^{-1/2}$。其平方迹为 $d^{-1}\tau(e_{i+1})=d^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+**164.4 解。** 递增指标乘积由 Markov 迹逐次消除右边项，故 $\tau(e_1e_2e_3)=d^{-3}$。相邻三项关系 $e_1e_2e_1=d^{-1}e_1$ 给
+$$
+\tau(e_1e_2e_1e_3)=d^{-1}\tau(e_1e_3)=d^{-3},\qquad
+\tau(e_1e_2e_1e_2)=d^{-1}\tau(e_1e_2)=d^{-3}.
+$$
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+**164.5 解。** 由 ICC 假设，两群 von Neumann 代数为有限因子；有限指标拟基的指数为 $k$。Jones 塔指数逐层不变，故每步为 $k$，每个 Jones 投影的归一迹为 $1/k$。由相邻投影夹心关系，积的范数为 $1/\sqrt k$。
+
+</div>
+
+## 第一百六十五章
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+**165.1 解。** 因 $d>1$，$[3]=d-1>0$。$\alpha_2=d/(d-1)$，故
+$$
+f_3=(1-e_1)-\frac d{d-1}(1-e_1)e_2(1-e_1).
+$$
+由 Jones 投影关系及定理 165.1，它确为投影；其迹 $\tau(f_3)=[4]/\delta^3=1-2/d$。若 $1<d<2$，此迹严格负，矛盾。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+**165.2 解。** $\delta=\sqrt2$，所以 $[1]=1,[2]=\sqrt2,[3]=1,[4]=0$。$f_2$ 的迹 $[3]/\delta^2=1/2$，$f_3$ 的迹 $[4]/\delta^3=0$。因构造 $f_3$ 只需 $[1],[2],[3]>0$，此投影合法存在；有限因子的忠实归一迹使零迹投影为零，即 $f_3=0$。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+**165.3 解。** 此时 $\delta=2$，$[0]=0,[1]=1$，若 $[n]=n,[n-1]=n-1$，则 $[n+1]=2n-(n-1)=n+1$，归纳成立。因此所有正编号均正，递推可在每个有限阶继续，且 $\tau(f_n)=[n+1]/2^n=(n+1)/2^n>0$。正迹保证每个投影非零（未由此额外证明指数四的包含存在）。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+**165.4 解。** $\delta^2=5/2$，故 $[2]=\delta>0$、$[3]=d-1=3/2>0$、$[4]=\delta(d-2)=\delta/2>0$。但
+$$
+[5]=d^2-3d+1=25/4-15/2+1=-1/4<0.
+$$
+构造 $f_4$ 所需直到 $[4]$ 的正性满足，因此存在该投影，迹为 $[5]/\delta^4<0$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+**165.5 解。** 取 $\theta=\pi/5$，由三角式 $[k]=\sin(k\pi/5)/\sin(\pi/5)$，$k=1,2,3,4$ 均正、$[5]=0$。于是 $f_1,f_2,f_3$ 的迹为正，而 $f_4$ 的迹 $[5]/\delta^4=0$，由忠实性 $f_4=0$。另一方面递推给 $[5]=d^2-3d+1$，故 $d$ 为 $(3\pm\sqrt5)/2$ 两根之一。因 $d\ge1$，较小根不足一，故正确根为 $(3+\sqrt5)/2$。
+
+</div>
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+**166.1 解。** 由复合期望与双模关系，
+$$
+E_P^M((v_iw_j)^*(v_kw_\ell))
+=E_P^N(w_j^* E_N^M(v_i^*v_k) w_\ell)
+=\delta_{ik}\delta_{j\ell}1_P.
+$$
+由定理 166.2 已知该乘积族是拟基，故它为正交拟基；长度为原两族长度的乘积。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+**166.2 解。** 由非零投影迹下界 $1/D=2/7$，正交投影个数最多 $\lfloor D\rfloor=3$。由完全正线性维数界，复维数至多 $\lfloor D\rfloor=3$。一个 $M_2(\mathbb C)$ 分块单独就有复维数四，超过上界，故不可能存在。普通投影个数约束本身不会排除两枚对角极小投影，因此需要较强维数论证。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+**166.3 解。** 由全矩阵第一因子的交换子性质，
+$$
+(M_d\otimes I_r)'\cap(M_d\otimes M_r)=I_d\otimes M_r.
+$$
+其复维数为 $r^2$。第 35 与 162 章给指数元 $r^2 I$、因子迹指数 $r^2$，所以维数界取等。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+**166.4 解。** 两分块复维数为四与一，故定理 166.5 给 $d\ge5$。若 $d=5$，证明中的分块质量不等式要求矩阵分块单位的迹至少 $4/5$、标量分块单位至少 $1/5$；总和必须等于一，所以只能分别恰为 $4/5,1/5$。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+**166.5 解。** 对偶包含 $M\subseteq M_1$ 有有限拟基且指数同为 $d$，故由有限拟基指数乘法，$[M_1:N]=d^2$。定理 166.5 应用于 $N\subseteq M_1$ 即得 $\dim_\mathbb C(N'\cap M_1)\le d^2$。一般 $N'\cap M$ 只是其中子代数；例如 $N=\mathbb C1\subset M_r$ 时 $N'\cap M=M_r$，而 $N'\cap M_1=M_{r^2}$，复维数分别为 $r^2$ 与 $r^4$，当 $r>1$ 时不等。
+
+</div>
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+**167.1 解。** 由引理 167.1，任何 $h\ne e$ 在 $H$ 内的共轭轨道无限。若 $h$ 为非单位中心元，其 $H$ 共轭轨道只有它自己，矛盾，故中心平凡。证明仅使用有限个左陪集 $g_iH$ 分解 $G$，对任意 $g_i h$ 的共轭写成 $g_i$ 平移后的 $H$ 共轭，不使用 $H$ 正规。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+**167.2 解。** 若 $na=a u n u^*$，则右乘 $u$ 得 $n(au)=(au)n$ 对所有 $n\in N$ 成立。因因子中心为标量，$au=c1$，故 $a=cu^*$。反向任取 $a=cu^*$，有 $a\alpha(n)=cu^*u n u^*=n a$，故所有这样的元素确为相应一维空间。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+**167.3 解。** 外部作用定理给 $N'\cap M=\mathbb C1$，复维数一；对偶相对交换子反同构给 $\dim_\mathbb C(M'\cap M_1)=1$（因含幺而只能标量）。原包含指数 $k$、对偶包含指数亦 $k$，故 $[M_1:N]=k^2$。由维数线性上界，$\dim_\mathbb C(N'\cap M_1)\le k^2$。不能由前两个交换子都一维就断言远一层交换子仍一维。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+**167.4 解。** 平凡作用由诚实表示 $w_g=1$ 实现，故 $N\rtimes F\cong N\bar\otimes L(F)$，相对交换子为 $1\otimes L(F)$，维数 $k$。规范群酉元拟基给指数元 $k1$，最优完全正下界 $1/k$。因 $F$ 非平凡，$L(F)$ 中的中心投影 $k^{-1}\sum_g\lambda_F(g)$ 非零且非单位（其迹为 $1/k$），故交叉积具有非平凡中心，不是因子。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+**167.5 解。** 若 $x=\sum a_g u_g$ 与所有 $n\in N$ 交换，则由系数唯一性 $n a_g=a_g\alpha_g(n)$。外部 $\alpha_g$ 的该交织空间由引理 167.3 为零。若 $\alpha_g(n)=u_g' n (u_g')^*$ 由 $N$ 内某酉元 $u_g'$ 实现，则练习 167.2 给可选系数空间为 $\mathbb C (u_g')^*$，实际恰一维。对不同 $g$ 的系数独立，因为每个 Fourier 候选系数满足上述等式已足以使整个有限和与 $N$ 交换。这里不需要假定这些内部作用的实现酉元组成诚实群表示。
+
+</div>
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+**168.1 解。** $\Omega=\operatorname{diag}(\sqrt p,\sqrt{1-p})$，故 $E_{12}\Omega=\sqrt{1-p}\,E_{12}$，$\Omega E_{12}=\sqrt p\,E_{12}$。所以左乘矩阵可取 $(1-p)^{-1/2}E_{12}$，右乘矩阵可取 $p^{-1/2}E_{12}$。严格正性使两系数有限。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+**168.2 解。** $\varphi_j(E_{11})=p$、$\varphi_j(E_{22})=1-p$。$E_1$ 对第 2、3 位都取尾部态，故输出 $p(1-p)L_1(E_{12})$。$E_2$ 保留前两位，只对第 3 位取态，故为 $(1-p)L_1(E_{12})L_2(E_{11})$。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+**168.3 解。** 取 $D=\operatorname{diag}(1,0)$，则 $\Omega=D^{1/2}=E_{11}$。非零矩阵 $E_{22}$ 的左乘算子使参考向量为零，因为 $E_{22}E_{11}=0$。所以它不是分离向量；证明忠实乘积态所依靠的局部右乘作用稠密性也不能直接沿用。严格正密度矩阵的假设因此具有实际作用。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+**168.4 解。** 由嵌套子空间的正交投影性质 $Q_mQ_n=Q_nQ_m=Q_m$，利用 (168.1) 得 $E_m(E_n(x))\Omega=E_m(x)\Omega$，反向复合同样。由 $\Omega$ 分离性，二者在算子上相等。又 $(E_n(x)-x)\Omega=Q_n(x\Omega)-x\Omega$，是 $x\Omega$ 到递增闭子空间的距离，故该范数随 $n$ 递减。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+**168.5 解。** $P_j$ 两两交换且 $P_j^2=P_j$，故
+$$
+e^{uN_n}=\prod_{j=1}^n (1+(e^u-1)P_j),
+\quad
+\varphi(e^{uN_n})=(1-p+pe^u)^n.
+$$
+求导在 $u=0$ 处得均值 $np$、二阶矩 $np+n(n-1)p^2$，故方差 $np(1-p)$。
+
+</div>
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+**169.1 解。** 模特征值为密度特征值的两两比值；不同值为 $\{1,2,1/2,3,1/3,3/2,2/3\}$。$E_{13}$ 的比值为 $1/3$，$E_{32}$ 为 $3/2$，因此模作用分别为 $(1/3)^{is}E_{13}$、$(3/2)^{is}E_{32}$。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+**169.2 解。** 所有有限激发只贡献有限个 $r,r^{-1},s,s^{-1}$ 因子，且奇偶位置都无穷多，可为任意整数 $k,\ell$ 选择足够多相应正或负比值的激发，所以全部对角特征值正是 $r^ks^\ell$。若 $\log r/\log s=a/b$、$a,b$ 为互素正整数，令 $h=\log r/a=\log s/b>0$，由 Bézout 恒等式 $k\log r+\ell\log s$ 恰取 $h\mathbb Z$，故谱为 $\{0\}\cup\{e^{hm}:m\in\mathbb Z\}$。若比值无理，整数线性组合 $k\log r+\ell\log s$ 在 $\mathbb R$ 稠密：由鸽巢原理对比值的分数部分可得到任意小的非零整数线性组合，再取其整数倍逼近任意给定实数，误差小于该小组合的绝对值。因此正特征值集合在 $(0,\infty)$ 中稠密，闭包为 $[0,\infty)$，由定理 169.2 即谱。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+**169.3 解。** 若 $\xi=\sum c_{\mathbf k}e_{\mathbf k}$ 在 $\Delta_\varphi^{1/2}$ 定义域，则 $\sum |c_{\mathbf k}|^2$ 与 $\sum \Lambda_{\mathbf k}|c_{\mathbf k}|^2$ 都有限。有限项截断 $\xi_n$ 的向量范数差和平方根像范数差同时趋零，故有限激发基线性张成为图范数核。Hilbert 空间还允许有无穷多个非零基系数的平方可和向量，这些向量一般不在代数的有限线性张成中，所以稠密性不等于代数张成全部。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+**169.4 解。** $\varphi$ 下均值 $3/4$，频率方差 $3/(16n)$，而 $1-q_n$ 表示偏离均值至少 $1/8$。Chebyshev 给
+$$
+\varphi(1-q_n)\le \frac{3/(16n)}{(1/8)^2}=\frac{12}{n}.
+$$
+若假设正规归一迹存在，它在局部的频率均值 $1/2$、方差 $1/(4n)$。$q_n$ 的频率至少超过 $5/8$（开区间端点差别不影响这个界），偏离 $1/2$ 至少 $1/8$，故 $\tau(q_n)\le 16/n$。两者均趋零，正是反证所需的相反集中现象。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+**169.5 解。** 模自同构在局部 $E_{12}$ 上乘以 $r^{is}$，在 $E_{21}$ 上乘以其逆，在对角矩阵上恒等。如果群作用整体恒等，则 $E_{12}$ 的系数必须等于一，即 $s\log r\in2\pi\mathbb Z$。反向该条件保证所有局部矩阵单位都逐点固定，而局部代数强生成 $M$，所以整体恒等。若时间不满足条件，自同构非恒等；但非恒等的自同构仍可能由代数内某酉元共轭实现，因此这个计算不能直接推出其他时刻必为外部，还需要另外证明无法由内酉实现。
+
+</div>

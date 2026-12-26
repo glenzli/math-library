@@ -229,6 +229,16 @@
       "title": "第四十三章　局部 B 样条的双对偶基为何具有指数衰减，怎样得到无限样条空间的正交投影"
     },
     {
+      "id": "centered-cardinal-spline-sampling-and-fundamental-interpolants",
+      "file": "44_centered_cardinal_spline_sampling_and_fundamental_interpolants.md",
+      "title": "第四十四章　无限等距节点上的样条插值为何可逆：中心基数 B 样条的采样符号与基本插值函数"
+    },
+    {
+      "id": "cardinal-interpolation-moments-polynomial-reproduction-and-error",
+      "file": "45_cardinal_interpolation_moments_polynomial_reproduction_and_error.md",
+      "title": "第四十五章　基本插值函数为何不只是通过整数点：周期矩、全阶多项式再现与一致误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

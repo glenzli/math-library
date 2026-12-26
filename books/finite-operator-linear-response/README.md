@@ -47,6 +47,9 @@
 34. [第三十四章　有限矩阵状态的混合熵增加多少，何时完整保留了混合标签的熵](34_matrix_entropy_mixture_gap_and_orthogonal_support_equality.md)
 35. [第三十五章　标签与有限矩阵状态的互信息，如何约束测量读数及分量间的距离](35_flagged_state_relative_entropy_centroid_and_holevo_bound.md)
 
+36. [第三十六章　正矩阵幂在子空间压缩下向哪一侧变化：预解式积分、等号和迹幂透视](36_operator_power_resolvent_compression_and_trace_perspectives.md)
+37. [第三十七章　Petz 型 Rényi 散度的参数顺序与偏迹单调性：从谱概率到非交换迹幂](37_finite_petz_renyi_order_monotonicity_and_partial_trace.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -70,3 +73,5 @@
 第三十二章建立半正定奇异参考下相对熵精确支撑与正定化极限，推广联合凸性、偏迹及有限 Kraus 映射单调性并证明尖锐矩阵 Pinsker 不等式；第三十三章从有序谱的迹距离比较和最大公共质量耦合证明有限维矩阵熵连续性证书、小距离等号及零特征值和维数导致的非 Lipschitz 障碍。
 
 第三十四章建立秩亏有限状态混合的熵缺口恒等式与上下界，通过正序 resolvent 等号严格刻画相同分量及两两正交支撑；第三十五章以标签块的联合相对熵和有限测量单调性证明 Holevo 界、完美标签区分条件、共同参考中心分解及迹距离与熵连续性证书。
+
+第三十六章由正预解式积分证明矩阵幂压缩 Jensen 及等号、矩阵透视与联合迹幂凸凹性；第三十七章通过辅助谱概率和矩阵联合凸凹性，建立正定 Petz 型 Rényi 散度的参数顺序、阶数一及无穷阶极限和适用阶数内的偏迹单调性。

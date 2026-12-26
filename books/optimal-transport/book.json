@@ -189,6 +189,16 @@
       "title": "第三十五章　有限瓶颈运输的可行阈值，怎样由加权 Hall 条件完整刻画"
     },
     {
+      "id": "infinity-transport-closed-neighborhood-hall",
+      "file": "36_infinity_transport_closed_neighborhood_hall.md",
+      "title": "第三十六章　一般度量空间里的闭邻域质量判据"
+    },
+    {
+      "id": "infinity-wasserstein-completeness-and-geodesic",
+      "file": "37_infinity_wasserstein_completeness_and_geodesic.md",
+      "title": "第三十七章　无穷阶 Wasserstein 的完备性、直线插值与不同拓扑"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

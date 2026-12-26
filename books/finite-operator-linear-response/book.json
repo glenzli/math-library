@@ -189,6 +189,16 @@
       "title": "第三十五章　标签与有限矩阵状态的互信息，如何约束测量读数及分量间的距离"
     },
     {
+      "id": "operator-power-resolvent-compression-and-trace-perspectives",
+      "file": "36_operator_power_resolvent_compression_and_trace_perspectives.md",
+      "title": "第三十六章　正矩阵幂在子空间压缩下向哪一侧变化：预解式积分、等号和迹幂透视"
+    },
+    {
+      "id": "finite-petz-renyi-order-monotonicity-and-partial-trace",
+      "file": "37_finite_petz_renyi_order_monotonicity_and_partial_trace.md",
+      "title": "第三十七章　Petz 型 Rényi 散度的参数顺序与偏迹单调性：从谱概率到非交换迹幂"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

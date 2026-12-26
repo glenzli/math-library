@@ -147,6 +147,34 @@
 139. [自由半圆族的混合矩为何由非交叉配对计算](139_free_semicircular_families_and_noncrossing_wick_formula.md)
 140. [自由中心极限定理为什么只留下非交叉配对](140_free_central_limit_theorem_by_word_counting.md)
 141. [非交叉累积量如何把矩序列变成形式 R 变换](141_noncrossing_cumulants_and_formal_r_transform.md)
+142. [混合自由累积量与相邻乘积公式](142_mixed_free_cumulants_and_adjacent_products.md)
+143. [自由加法卷积与解析 R 变换](143_free_additive_convolution_and_analytic_r_transform.md)
+144. [自由稀有事件极限与非交叉分拆的计数](144_free_poisson_limit_and_noncrossing_counts.md)
+145. [Marchenko–Pastur 分布的密度、原子和缩放](145_marchenko_pastur_density_atoms_and_scaling.md)
+146. [Fock 空间的保持算子与自由累积量实现](146_fock_creation_gauge_and_conditional_cumulants.md)
+147. [紧支撑自由无限可分性与累积量 Hankel 判据](147_compact_free_infinite_divisibility_and_hankel_positivity.md)
+148. [Kreweras 区域补与自由投影压缩](148_kreweras_regions_and_free_compression.md)
+149. [两个自由投影的角谱分布与自由 Jacobi 律](149_two_free_projections_and_free_jacobi_law.md)
+150. [S 变换与自由乘法卷积的解析证明](150_s_transform_and_free_multiplicative_convolution.md)
+151. [Fuss–Catalan 矩与 Marchenko–Pastur 自由乘积的谱边缘](151_fuss_catalan_moments_and_free_product_spectral_edges.md)
+152. [自由共轭变量与非微状态 Fisher 信息](152_free_conjugate_variables_and_fisher_information.md)
+153. [混合自由差商、共轭变量投影与 Stam 不等式](153_mixed_free_difference_quotients_and_stam_inequality.md)
+154. [对数能量与零质量符号测度的 Fourier 负定性](154_logarithmic_energy_and_signed_measure_negativity.md)
+155. [半圆的对数势与固定方差的唯一极大原理](155_semicircular_log_energy_variational_principle.md)
+156. [自由 Brownian 运动的 Fock 构造与平方变差](156_free_brownian_fock_model_and_quadratic_variation.md)
+157. [适应双过程与自由 Itô 等距积分](157_adapted_biprocesses_and_free_ito_isometry.md)
+158. [自由多项式 Itô 公式的离散推导](158_free_polynomial_ito_formula_and_adapted_quadratic_terms.md)
+159. [自由热流的 Cauchy–Burgers 方程与解析从属](159_free_heat_flow_cauchy_burgers_and_subordination.md)
+160. [半圆平滑的密度界与实轴边界参数](160_semicircle_smoothing_density_and_boundary_parameter.md)
+161. [有限原子初值的自由热流支持与 Bernoulli 间隙转变](161_atomic_initial_heat_support_and_bernoulli_gap_transition.md)
+162. [有限拟基与 von Neumann 基本构造的迹](162_finite_quasibases_and_von_neumann_basic_construction.md)
+163. [完全正下界的最优值与有限指标群包含](163_complete_index_bound_and_finite_index_group_inclusions.md)
+164. [有限拟基 Jones 塔与 Markov 迹关系](164_finite_index_jones_tower_and_markov_trace.md)
+165. [Jones–Wenzl 投影正性与低指数的量子化](165_jones_wenzl_positivity_and_index_quantization.md)
+166. [指数乘法与相对交换子的维数上界](166_index_multiplicativity_and_relative_commutant_dimension.md)
+167. [不可约包含、外部有限群作用与相对交换子](167_irreducible_inclusions_and_outer_group_actions.md)
+168. [无限矩阵乘积态的表示、条件期望与因子性](168_infinite_tensor_product_states_and_factoriality.md)
+169. [无穷矩阵乘积的模特征基与正常迹障碍](169_itpfi_modular_eigenbasis_and_trace_obstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -279,3 +307,31 @@
 第一百三十八至一百三十九章构造全Fock创建/消去及Dyck路径Catalan半圆矩和密度/预解变换，证明正交方向生成全代数自由、非交叉Wick配对与首位递推、实线性半圆和及忠实正规真空迹。
 
 第一百四十至一百四十一章用唯一标签消去、非交叉双出现配对和计数误差证明自由CLT矩及谱弱收敛；建立单变量非交叉累积量递归、首块分解及形式R/Cauchy互逆，识别半圆仅二阶累积量。
+
+混合自由累积量的相邻乘积纤维、自由性充要刻画及自由加法卷积与解析 R 变换
+
+自由 Poisson 稀有投影极限及 Marchenko–Pastur 密度、原子和尺度
+
+Fock 创建消去与保持算子累积量模型，紧支撑自由无限可分的 Hankel 判据和正测度表示
+
+第一百四十八至一百四十九章以弦森林Kreweras区域补刻画相容非交叉分拆，证明自由压缩累积量精确缩放及两个自由投影Jacobi谱密度、端点原子和交投影迹。
+
+第一百五十至一百五十一章以交替中心化预解算子证明S乘法定理，建立正测度自由乘法卷积，推导Fuss–Catalan局部反演矩、精确谱上端及零支撑/无原子。
+
+第一百五十二至一百五十三章建立自由共轭变量/Fisher方差界的半圆等号及原子障碍，以单L²参数累积量延拓证明混合差商共轭关系和自由Stam信息不等式。
+
+第一百五十四至一百五十五章建立正则对数核零质量Fourier严格负定及交互能量有限性，推导标准半圆势常数、任意方差唯一能量极大和二次外势精确亏损。
+
+第一百五十六至一百五十七章构造Fock自由Brownian运动、增量自由性/过去条件期望/L²平方变差及半圆平滑，建立适应双过程自由Itô等距积分及鞅性质。
+
+第一百五十八至一百五十九章严证自由多项式Itô一次/二次/高次分割极限，矩热演化及全上半平面Cauchy–Burgers方程和解析从属唯一解。
+
+第一百六十至一百六十一章以从属虚部严格证明半圆加噪L∞密度界/正参数局部解析，建立有限原子初值全局单调图与Bernoulli自由热流间隙合并和关闭速率。
+
+第一百六十二至一百六十三章建立有限拟基Jones基本构造矩阵角、规范迹/中心指数及对偶期望，证明最优完全正下界和有限指标群包含/交叉积实例。
+
+第一百六十四至一百六十五章证明有限拟基对偶系统、Jones塔与Temperley–Lieb/Markov迹关系，以Jones–Wenzl投影严格递推导出低于4的指数必要离散量子化。
+
+第一百六十六至一百六十七章有限拟基指数乘法、相对交换子完全正线性维数界及基本构造对偶反同构，ICC有限指标和外部群作用不可约、内部群作用锐性。
+
+第一百六十八至一百六十九章构造无限带态矩阵乘积及忠实正规因子、有限头强星期望，计算模张量特征基/模组谱并用频率集中证明非均匀乘积因子不存在正规归一迹。

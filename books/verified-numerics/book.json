@@ -184,6 +184,16 @@
       "title": "第三十四章　只检查有限个 Chebyshev 角节点，怎样认证全区间的误差"
     },
     {
+      "id": "bernstein-degree-elevation-and-strict-positivity-certificates",
+      "file": "35_bernstein_degree_elevation_and_strict_positivity_certificates.md",
+      "title": "第三十五章　严格正的多项式能否最终取得全正 Bernstein 系数：升阶恒等式与显式证书预算"
+    },
+    {
+      "id": "interval-nonnegative-polynomial-square-factorization",
+      "file": "36_interval_nonnegative_polynomial_square_factorization.md",
+      "title": "第三十六章　区间上非负的多项式能否总写成平方证书：三角因式分解与 Markov–Lukács 表示"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

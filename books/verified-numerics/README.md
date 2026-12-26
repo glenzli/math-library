@@ -47,6 +47,9 @@
 33. [第三十三章　多项式在端点能变化得多快：Bernstein 与 Markov 导数界的直接证明](33_sharp_bernstein_markov_polynomial_derivative_bounds.md)
 34. [第三十四章　只检查有限个 Chebyshev 角节点，怎样认证全区间的误差](34_chebyshev_angle_norming_mesh_and_residual_bounds.md)
 
+35. [第三十五章　严格正的多项式能否最终取得全正 Bernstein 系数：升阶恒等式与显式证书预算](35_bernstein_degree_elevation_and_strict_positivity_certificates.md)
+36. [第三十六章　区间上非负的多项式能否总写成平方证书：三角因式分解与 Markov–Lukács 表示](36_interval_nonnegative_polynomial_square_factorization.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -74,3 +77,5 @@
 第三十一章以 Lebesgue 常数刻画插值数据的精确最坏放大、最佳近似和解析截断误差，并从偶圆周三角核证明 Lobatto 点的显式对数界；第三十二章严格推导两种重心公式及 Lobatto 权、分母非零证书、数据与权重同时扰动的统一界，并区分节点移动与实数运算误差。
 
 第三十三章分别以严格三角比较的零点计数和 Chebyshev 极值节点 Lagrange 导数符号证明锐 Bernstein–Markov 导数界；第三十四章由反余弦 Lipschitz 性建立 Chebyshev 角网格余弦范数证书，明确节点误差、全区间符号及非多项式残差控制。
+
+第三十五章证明 Bernstein 升阶围栏的统一网格误差、严格正性有限证书预算及内部零的本质障碍；第三十六章由实偶非负三角多项式的共轭倒数根配对证明 Fejér–Riesz 因子及 Markov–Lukács 区间非负的带权平方精确表示。

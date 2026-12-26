@@ -229,6 +229,16 @@
       "title": "第四十三章　先按热阻比例抽走一个原子，再抽走下一个，为什么剩余比例能写成独立 Beta 变量"
     },
     {
+      "id": "two-parameter-exchangeable-partitions-and-deletion",
+      "file": "44_two_parameter_exchangeable_partitions_and_deletion.md",
+      "title": "第四十四章　加入第二个参数后，可交换分块的预测律为何仍然自洽"
+    },
+    {
+      "id": "partition-block-size-spectrum-and-martingale",
+      "file": "45_partition_block_size_spectrum_and_martingale.md",
+      "title": "第四十五章　不同大小的块各有多少：精确期望谱与发现数的随机极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -48,6 +48,9 @@
 38. [第三十八章　比较两个 Gaussian 速度分布，最少的平均平方位移怎样从协方差读出](38_gaussian_wasserstein_covariance_and_displacement_geodesics.md)
 39. [第三十九章　线性速度松弛在二阶运输距离下收缩多快，为什么换一种加权距离可能更合适](39_gaussian_ou_wasserstein_sharp_contraction_and_weighted_metrics.md)
 
+40. [第四十章　相对熵为何能控制到 Gaussian 的二阶距离：一维单调运输的精确余项](40_gaussian_one_dimensional_transport_entropy_quantile_proof.md)
+41. [第四十一章　多维 Gaussian 的运输—熵不等式如何从一维拼接：条件分位数耦合与 Lipschitz 集中](41_gaussian_transport_entropy_tensorization_and_lipschitz_concentration.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十六章由随时间变化的范数导数与对数 Sobolev 得到 Mehler 超收缩的尖锐门槛；第三十七章推广至各向异性 Gaussian 通道，求完整的 Lp–Lq 有界条件与 Hermite 低阶消去后的范数收缩。
 
 第三十八章由白化交叉协方差的奇异值迹证明 Gaussian 二阶概率运输公式、唯一最优仿射映射及等速路径；第三十九章证明共同噪声的精确运输倍率、OU不变协方差白化及Lyapunov加权收缩，并在Gaussian族内证明熵—运输尖锐比较。
+
+第四十章从一维 Gaussian 分位数运输及分部积分证明相对熵的精确非负余项和任意有限熵目标的锐二阶运输界；第四十一章借助条件熵链式分解与逐坐标分位数耦合完成无维数损失张量化，并导出 Lipschitz 指数矩、尾概率和方差保证。

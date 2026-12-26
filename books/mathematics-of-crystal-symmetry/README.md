@@ -53,6 +53,9 @@
 38. [第三十八章　三维有限旋转群在球面上能有几类特殊轨道：由固定点计数得到的轴阶数组](38_finite_rotation_groups_and_spherical_stabilizer_signatures.md)
 39. [第三十九章　四面体、八面体和二十面体如何实现三个例外旋转阶数组](39_polyhedral_rotation_groups_explicit_realizations_and_order_counts.md)
 
+40. [第四十章　二十面体旋转群的调和维数：黄金比例怎样在群平均中消去](40_icosahedral_rotation_character_and_harmonic_counts.md)
+41. [第四十一章　二十面体不变量的具体生成元：顶点幂和与 Jacobian 的镜映符号](41_icosahedral_vertex_moments_and_invariant_algebra.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -88,3 +91,5 @@
 第三十六章用非负根三次式的判别式和符号选择重建完整与旋转四面体群的半代数商空间，计算边界及稳定子；第三十七章独立推导球面商的 Jacobian、精确面积推前密度与 Gamma 偶次矩，用积分矩检验参数映射与两旋转分支。
 
 第三十八章由非恒等三维旋转的两固定点双计数得球面稳定子阶数组并证明循环、旋转二面体结构；第三十九章以显式正多面体点集实现三个例外阶数组，黄金比例坐标验证五重旋转，并给全部非恒等旋转元素阶数计数。
+
+第四十章由二十面体纯旋转的精确转角类推导不变量和调和维数级数、周期递推及任意球面轨道的五次求积；第四十一章构造二次、六次、十次顶点不变量并用精确 Jacobian 核对代数独立，再以十五次镜映奇因子证明全部不变代数结构。

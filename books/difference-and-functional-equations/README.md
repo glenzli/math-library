@@ -54,6 +54,9 @@
 40. [第四十章　Gamma 对数的高阶导数为何交替变号：Hurwitz 级数、Laplace 积分与分组恒等式](40_polygamma_hurwitz_sums_laplace_integrals_and_multiplication.md)
 41. [第四十一章　Gamma 比值的强单调性：Beta 积分与归一化后的 Laplace 核](41_gamma_ratio_beta_laplace_and_log_complete_monotonicity.md)
 
+42. [第四十二章　多个 Gamma 因子的比值怎样由移位的前缀和比较](42_gamma_product_ratios_weak_majorization_and_hinge.md)
+43. [第四十三章　对数完全单调性是否真的等价于核非负](43_gamma_ratio_kernel_necessity_and_integer_shift_examples.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +88,5 @@
 第三十八章由复 Gamma 积分及递推拼接唯一亚纯延拓，证明倒 Gamma 的整函数乘积和对数 Taylor 展开；第三十九章计算互补 Beta 积分，建立复反射及对数导数关系，再推出正弦乘积与平方、四次倒数和。
 
 第四十章建立高阶 Gamma 对数导数的 Hurwitz 级数、严格截断尾及非负 Laplace 核，推出完全单调性与乘法恒等式；第四十一章从 Beta 积分及对数导数差严格证明 Gamma 比值和归一化比值的完全单调性，给步长一两侧的分界及首阶修正。
+
+第四十二章把多 Gamma 比值对数导数改写为 Laplace 核，并由升序前缀和及折线函数比较证明强单调性；第四十三章以高阶 Gamma 密度局部化证明核非负为必要且充分条件，再给严格超出前缀条件的整数移位例子与失败机制。

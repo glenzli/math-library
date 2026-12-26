@@ -57,6 +57,9 @@
 42. [第四十二章　实直线上的均匀样条整移位，为什么具有统一的平方范数稳定性](42_cardinal_spline_fourier_gram_and_riesz_bounds.md)
 43. [第四十三章　局部 B 样条的双对偶基为何具有指数衰减，怎样得到无限样条空间的正交投影](43_cardinal_spline_inverse_gram_exponential_duals_and_projection.md)
 
+44. [第四十四章　无限等距节点上的样条插值为何可逆：中心基数 B 样条的采样符号与基本插值函数](44_centered_cardinal_spline_sampling_and_fundamental_interpolants.md)
+45. [第四十五章　基本插值函数为何不只是通过整数点：周期矩、全阶多项式再现与一致误差](45_cardinal_interpolation_moments_polynomial_reproduction_and_error.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -92,3 +95,5 @@
 第四十章通过截断幂差商、插入差商恒等式和逐结点极限严格导出任意次数 B 样条（含重复结点）的保形插结；第四十一章由一般次数的相邻控制凸组合与满重读值建立全部有序配点矩阵的全非负性、变号缩减及正权有理样条的符号证书，并区分零子式与可逆性。
 
 第四十二章以 cardinal B 样条卷积 Fourier 变换及周期 Gram 符号给实直线整移位的正 Riesz 界和有限重叠系数；第四十三章通过有限带宽 Neumann 级数证明逆 Gram 指数衰减，构造双正交 Riesz 基和精确 L² 投影，并计算一次样条逆系数。
+
+第四十四章证明偶阶中心基数 B 样条采样符号的严格正性及 Laurent 倒数指数衰减，构造无限网格稳定基本插值函数与三次闭式反卷积；第四十五章由低阶 Fourier 零点和周期矩证明全阶多项式再现、任意均匀网格的 Taylor 一致误差和节点噪声界。

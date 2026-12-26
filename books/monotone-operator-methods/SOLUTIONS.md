@@ -2175,3 +2175,73 @@ $$
 当 $t\to0,t\ne0$，因此用距离和替代最大距离也不能让该比值有统一有限上界。这两种距离违反量只相差最多常数二，无法消除切触点附近的退化。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+每个 $x$ 都满足 $0\in Ax+Bx$，所以 $Z=H$；$u\in Ax$ 则 $u=0$，而 $-u=0\in Bx$，故 $K=\{0\}$、$\mathcal S=H\times\{0\}$。零算子的解算子与反射均为恒等映射，所以 $T=I$，不动点集为全空间，(42.5) 把 $(x,0)$ 映为 $x$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+和为 $(x-1)+(2x+1)=3x$，原解为 $x=0$。由 $u=Ax=-1$、$Bx=1=-u$，解对为 $(0,-1)$，由 (42.5) 在 $\gamma=1$ 时唯一不动点为 $z=-1$。独立核对：$J_A(z)=(z+1)/2$，故 $J_A(-1)=0$，且 $J_B(2\cdot0-(-1))=J_B(1)=0$，确为不动点。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+不能推出，因为 (42.6) 还需对偶分量才能确定 $z$。例如 $A=B=N_{\{0\}}$，法锥在零点值为 $H$、其余为空；每个解算子恒零、反射为 $-I$，故 $T=(I+(-I)^2)/2=I$，任意两个不同 $z,w$ 均为不动点且解算子取值均零。解对在这个例子中为 $(0,u)$、$u\in H$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+已知任意 $x\in H$ 的对应解对为 $(x,Sx)$，其不动点状态是 $(I+\gamma S)x$。由于 $S^2=-I$，
+$(I+\gamma S)(I-\gamma S)=(1+\gamma^2)I$，故 $I+\gamma S$ 为双射，所有 $z\in H$ 都是不动点。对于每个 $z$，配对为
+$$
+ x=\frac{I-\gamma S}{1+\gamma^2}z,\qquad u=Sx .
+$$
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+由定理42.1，$\mathcal S$ 与 $\operatorname{Fix}T$ 之间为双射，所以单元素集合必对应单元素集合，其元素由 (42.5) 为 $x_*+\gamma u_*$。反向若不动点唯一，应用 (42.6) 也只会得到唯一解对；即两者唯一性等价。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$(x,u),(y,v)\in\operatorname{gra}N_C$ 意味着 $x,y\in C$、$\langle u,z-x\rangle\le0$ 和 $\langle v,z-y\rangle\le0$ 对全部 $z\in C$ 成立。取 $z=y,x$ 分别代入，若 $\langle x-y,u-v\rangle=0$，两个各非负的量 $\langle u,x-y\rangle$ 与 $\langle v,y-x\rangle$ 之和为零，所以均为零。于是对于任意 $z\in C$，$\langle u,z-y\rangle=\langle u,z-x\rangle+\langle u,x-y\rangle\le0$，故 $u\in N_C y$；类似地 $v\in N_C x$，证得参数单调性。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+对 $x\in U$，$N_U(x)=U^\perp$；其余点法锥为空，因此 $Z=U$、$K=U^\perp$，每个 $(x,u)\in U\times U^\perp$ 都满足解对条件。$M=U+\gamma U^\perp=H$。取任意 $x_0\in U,u_0\in U^\perp$，有 $P_U(z-\gamma u_0)=P_Uz$、$\gamma P_{U^\perp}((z-x_0)/\gamma)=P_{U^\perp}z$，二者相加即 $z=P_Mz$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+非空共同定义域仅零点，且 $N_{[0,\infty)}(0)=(-\infty,0]$、$N_{(-\infty,0]}(0)=[0,\infty)$，所以 $Z=\{0\}$、$K=(-\infty,0]$，解对为 $(0,u)$、$u\le0$。由 (43.3)，$M=(-\infty,0]$ 对任意 $\gamma>0$ 成立。最近不动点即 $P_Mz=\min(z,0)$；(43.4) 右侧为 $0+\gamma\min(z/\gamma,0)=\min(z,0)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+按 (43.5)，对候选解对的距离平方为
+$\|e-(x-x_0)\|^2+\|f-\gamma(u-u_0)\|^2+\|h\|^2$。最后一项不依赖候选 $x,u$，所以增大、减小或改动 $h$ 的方向都不会改变各自的唯一最小解，也不改变最近不动点。它只改变最小距离平方中的加法常数。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+若 $Z=\{x_*\},K=\{u_*\}$，总有 $\mathcal S\subset Z\times K$。又假设至少存在一对解，故 $\mathcal S=\{(x_*,u_*)\}$。这里没有机会构造新的交叉解对，不需要参数单调性。由定理42.1，不动点唯一为 $x_*+\gamma u_*$。
+
+</div>

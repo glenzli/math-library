@@ -2205,3 +2205,90 @@ $$
 $$
 
 </div>
+
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+两盒函数的卷积在位置 $x$ 等于两个长度为一且中心相距 $|x|$ 的区间重叠长度，即 $\beta_2(x)=\max(1-|x|,0)$。整数处仅 $x=0$ 的值为一，所以 $a_j=\delta_{j0}$、采样符号 $A_2=1$，反卷积 $b_j=\delta_{j0}$，因此 $L_2=\beta_2$。这就是分片线性节点插值的三角形基本函数。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+因 $-1\le\cos\theta\le1$，有 $1/3\le A_4(\theta)\le1$，两端分别在 $\theta=\pi$ 和 $\theta=0$ 达到。反卷积在 $\ell^2$ 上对应 Fourier 乘子 $1/A_4$，算子范数为其本质上确界三（连续函数在 $\pi$ 邻域任意接近三，有正测度）。因此最优范数为三，不只是定理44.1 中较保守的 $(\pi/2)^4$ 界。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+设 $r_0=-2+\sqrt3$，则 $r_0^2+4r_0+1=0$。在 $j=0$ 时 $b_{-1}+4b_0+b_1=\sqrt3(4+2r_0)=6$；在 $j=1$ 时 $b_0+4b_1+b_2=\sqrt3(1+4r_0+r_0^2)=0$，$j=-1$ 由偶性相同。系数绝对可和，令 $z=1$ 在 $B(z)=1/A(z)$ 合法，且 $A(1)=2/3+2(1/6)=1$，故 $\sum_j b_j=1$。也可以直接对几何级数求和得到 $\sqrt3(1+r_0)/(1-r_0)=1$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+由于只有节点零的样值为一，(44.12) 直接得 $\mathcal I_m y=L_m$。系数为 $c=b*y=b$。一般它与节点序列 $\delta$ 不同，例如三次时 $b_0=\sqrt3$ 且邻位系数非零。尽管这些样条组合系数不同，反卷积保证最终函数在整数节点仍等于 $\delta$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+由插值线性性及 (44.13)，
+$\|\mathcal I_m\widetilde y-\mathcal I_m y\|_\infty
+\le\Lambda_m\|\widetilde y-y\|_{\ell^\infty}\le\Lambda_m\varepsilon$。
+若只有第 $n$ 个节点变化量为 $\eta$，任意评价点的变化恰为 $\eta L_m(x-n)$，由 (44.11) 其模至多 $|\eta|C_1\rho^{|x-n|}$，因此离该节点越远，影响越指数减弱。
+
+</div>
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+定理45.1 对 $r=0$ 给 $\sum_k\beta_m(x-k)=\mu_0=1$。对 $r=1$，因 $\beta_m$ 为偶函数 $\mu_1=0$，(45.4) 给 $\sum_k k\beta_m(x-k)=x-\mu_1=x$。所以一般线性函数 $p(x)=ax+b$ 的原样条系数就是 $ak+b$，此处恰等于样值；更高阶一般则需要修正。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+单个均匀变量的二阶矩为 $\int_{-1/2}^{1/2}t^2dt=1/12$ 且均值零。四个独立变量和的方差为各方差和 $4/12=1/3$，故 $\mu_2=1/3$。由 $T_2=x^2+1/3$、$T_1=x$、$T_0=1$，
+
+$$
+ 2x^2-3x+1=2T_2(x)-3T_1(x)+(1-2/3)T_0(x).
+$$
+
+所以系数 $c_k=2k^2-3k+1/3$，一般不等于 $p(k)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+因次数二小于四，定理45.2 给 $\sum_n n^2L_4(x-n)=x^2$；类似地 $\sum_n nL_4(x-n)=x$、$\sum_n L_4(x-n)=1$。所以
+
+$$
+ \sum_n(x-n)^2L_4(x-n)=x^2-2x\cdot x+x^2=0,
+$$
+
+与 (45.9) 一致。尽管每个 $(x-n)^2$ 非负，基本函数 $L_4$ 并非在所有实点都非负，不能由此推导单个项都为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+利用平移周期性只需取 $0\le y\le1$。只有 $n=0,1$ 的三角形项可能非零，故
+
+$$
+ \sum_n |y-n|^2 L_2(y-n)
+  =y^2(1-y)+(1-y)^2y=y(1-y).
+$$
+
+最大值为 $1/4$，乘 $1/2!$ 得 $C_2=1/8$。对 $f(x)=x^2$，分片线性插值在每个长度 $h$ 的区间中点误差正好 $h^2/4$（例如在 $[0,h]$，插值值为 $h^2/2$，真实值为 $h^2/4$），而上界为 $(1/8)h^2\|f''\|_\infty=h^2/4$，因此取等。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+原误差上界为 $C_4h^4M+\Lambda_4\varepsilon$。将 $h$ 改为 $h/2$ 后变为 $C_4h^4M/16+\Lambda_4\varepsilon$，第一项缩小为原来的 $1/16$，第二项不变。若一致噪声占主导，继续加密网格只能进一步减小近似误差上界，却不能依靠网格本身减小给定最坏噪声影响。
+
+</div>

@@ -279,6 +279,16 @@
       "title": "第五十三章　行列式点过程中已知一些点的出现或缺失后，新核怎样由 Schur 补精确给出"
     },
     {
+      "id": "determinantal-generating-polynomial-real-stability-and-count-logconcavity",
+      "file": "54_determinantal_generating_polynomial_real_stability_and_count_logconcavity.md",
+      "title": "第五十四章　行列式概率律的多元生成多项式为什么没有上半平面零点：实稳定性与点数对数凹性"
+    },
+    {
+      "id": "determinantal-external-field-kernel-and-fixed-count-conditioning",
+      "file": "55_determinantal_external_field_kernel_and_fixed_count_conditioning.md",
+      "title": "第五十五章　改变每个状态的相对权重以后行列式点过程是否仍封闭：外场核变换与固定点数条件律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

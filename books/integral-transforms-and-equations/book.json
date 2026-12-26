@@ -239,6 +239,16 @@
       "title": "第四十五章　Hardy 函数的零点为什么受限，有限 Blaschke 因子怎样解释插值核的正交补"
     },
     {
+      "id": "infinite-blaschke-product-and-zero-subspace",
+      "file": "46_infinite_blaschke_product_and_zero_subspace.md",
+      "title": "第四十六章　无限 Blaschke 乘积：何时能以一个等距因子容纳所有指定零点"
+    },
+    {
+      "id": "hardy-outer-integral-and-polynomial-factorization",
+      "file": "47_hardy_outer_integral_and_polynomial_factorization.md",
+      "title": "第四十七章　从边界模量重建解析因子，以及多项式内外分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

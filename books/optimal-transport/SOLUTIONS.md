@@ -1791,3 +1791,68 @@ $$
 选切割的源侧含左子集 $S$ 和右子集 $N_R(S)$，以及源点本身，不含汇点。由邻集定义，无允许边从 $S$ 指向其右邻集的补集，故切割容量为 $1-a(S)+b(N_R(S))=1-0.7+0.5=0.8$。任何流值都不超过该切割容量，因此最大流至多 $0.8<1$，不足以实现全单位质量的合法耦合。由定理35.1，所给阈值 $R$ 不可行，意味着 $W_\infty>R$。
 
 </div>
+
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+取 $F=\{0\}$，当 $0\le R<1$，则 $\mu(F)=1/2$ 而 $\nu(F^{[R]})=0$，违反判据，故 $W_\infty\ge1$。耦合 $\tfrac12\delta_{(0,1)}+\tfrac12\delta_{(2,3)}$ 具有给定边缘、每项位移恰为一，因此 $W_\infty=1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+任意闭集 $F$ 按概率测度的内正则性，可对任意 $\varepsilon>0$ 取紧集 $K\subset F$，使 $\mu(K)\ge\mu(F)-\varepsilon$。紧集上的条件和 $K^{[R]}\subset F^{[R]}$ 给 $\mu(F)-\varepsilon\le\nu(F^{[R]})$，令 $\varepsilon\downarrow0$，得到全部闭集条件，再应用 (36.5)。所用正则性正是从任意闭集内部抽取几乎保留其全部测度的紧集。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+平移耦合 $(x,x+h)_\#\mu$ 使位移恒为 $h$，故上界 $h$。若 $0\le R<h$，$F^{[R]}=[-R,1+R]$ 与目标区间 $[h,1+h]$ 相交长度严格小于一（因为右端 $1+R<1+h$），故 $\mu(F)=1>\nu(F^{[R]})$。下界 $h$；当 $h=0$ 上界已经为零。因此距离等于 $h$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+分别记舍入推前为 $\mu',\nu'$。由各自的点和舍入点构成耦合，$W_\infty(\mu,\mu')\le\delta_1$、$W_\infty(\nu,\nu')\le\delta_2$。三角不等式给 $W_\infty(\mu,\nu)\le W_\infty(\mu',\nu')+\delta_1+\delta_2$，交换原测度和舍入测度角色给反向，合并即绝对差界。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+因目标是 Dirac 测度，耦合被唯一确定为 $\mu_n\otimes\delta_0$，其中质量 $1/n>0$ 跨越距离 $n$，其余质量位移零。因此 $W_\infty=n$。若舍弃尾部质量并将其余在原点的质量重新归一化，得到的测度正好等于 $\nu$，但原距离趋无穷。故仅以尾部概率趋零控制不了无穷阶距离。
+
+</div>
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+两个 Dirac 的唯一耦合为 $\delta_{(x,y)}$，所以距离为 $d(x,y)$。若 $\delta_{x_n}$ 在 $W_\infty$ 内收敛至某测度，则 Dirac 序列 Cauchy，上式给 $(x_n)$ 是底空间的 Cauchy 序列，存在 $x_n\to x$。再由该式 $\delta_{x_n}\to\delta_x$，度量极限唯一性迫使原极限为 $\delta_x$，从而子空间闭合。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+第三十六章第一题给距离一，平移耦合达到最优。由 (37.2)，$\mu_t=(\delta_t+\delta_{2+t})/2$。根据 (37.3)，在 $s=1/4,t=3/4$ 时间差为 $1/2$，距离等于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+若 $a\ge b$，源 $x$ 处至少有 $a-b$ 质量必须流向 $y$，反之若 $b>a$ 至少有 $b-a$ 质量从 $y$ 流向 $x$。保留每点源、目标质量的最小值作为对角配对，再移走差额，即可达到最少非对角质量 $|a-b|$。有限阶总代价 $D^p|a-b|$，故 $W_p=D|a-b|^{1/p}$。当 $a\ne b$，无穷阶距离为 $D$，与 $a-b$ 多么小无关；当 $a=b$，所有这些距离为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+取所有给定界同时成立的满概率事件，三角不等式给 $d(Y_k,Y_l)\le\sum_{j=k}^{l-1}3^{-j}$，在完整空间中逐样本 Cauchy 收敛至 $Y$。令 $l\to\infty$，得到 $d(Y_k,Y)\le\sum_{j=k}^{\infty}3^{-j}=(3/2)3^{-k}$ 几乎必然。用 $(Y_k,Y)$ 的联合律作耦合，得到分布之间的距离不超过这个界。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+取二点空间 $\{0,1\}$、通常距离。令 $\rho_a=a\delta_0+(1-a)\delta_1$，$\rho=\rho_{1/2}$，$\rho_n=\rho_{1/2+1/(4n)}$。每个测度的两点质量均正、支撑集合完全一样，所以 Hausdorff 距离为零。两点权重趋于目标权重，任意连续测试函数积分趋近，故 $\rho_n$ 弱收敛到 $\rho$；但每个权重都与 $1/2$ 不同，(37.5) 给距离恒一。此处没有任何支撑点出现、消失或远移，问题仅是质量配比改变，故直接显示集合支撑本身不足以刻画无穷阶运输距离。
+
+</div>

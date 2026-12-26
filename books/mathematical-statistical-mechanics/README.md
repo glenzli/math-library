@@ -64,6 +64,9 @@
 52. [第五十二章　任意半正定收缩矩阵是否都定义了一种随机点集：有限行列式概率律的构造](52_finite_determinantal_laws_spectral_mixture_and_l_ensemble.md)
 53. [第五十三章　行列式点过程中已知一些点的出现或缺失后，新核怎样由 Schur 补精确给出](53_determinantal_complement_and_conditioning_schur_kernels.md)
 
+54. [第五十四章　行列式概率律的多元生成多项式为什么没有上半平面零点：实稳定性与点数对数凹性](54_determinantal_generating_polynomial_real_stability_and_count_logconcavity.md)
+55. [第五十五章　改变每个状态的相对权重以后行列式点过程是否仍封闭：外场核变换与固定点数条件律](55_determinantal_external_field_kernel_and_fixed_count_conditioning.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -107,3 +110,5 @@
 第五十章由辅助顶点的生成树双射建立有根森林配分函数、根边边缘概率和终止随机游走 Green 核；第五十一章推导根集主子式概率、两点负相关与根数 Bernoulli 谱表示、涨落响应及固定图小质量生成树和大质量孤立根极限。
 
 第五十二章由投影行列式平方、独立谱 Bernoulli 混合证明任意有限半正定收缩核的行列式点过程存在唯一及严格收缩的 L-ensemble 公式；第五十三章由主子式与 Schur 补推导边缘、补集、条件包含排除及混合条件核，明确多点包含事件负相关范围。
+
+第五十四章由有限 DPP 多元生成多项式的半正定矩阵表示直接证明实稳定性，给任意子区计数的谱 Bernoulli 和、对数凹性及区域协方差；第五十五章证明逐位置正外场封闭及新核公式，讨论固定大小条件律并给不存在普通包含核的五点反例。

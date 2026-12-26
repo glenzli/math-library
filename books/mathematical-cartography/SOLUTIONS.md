@@ -2325,3 +2325,84 @@ $$
 用 (47.11) 取 $M=3,b=(0,0,1)$，得 $A_3f=(3/5)f$。单位球上 $|y_3|$ 的最大值一，故一致误差为 $2/5$。因为 $f\in\mathcal P_1\subseteq\mathcal P_3$，直接用 $Q_3$ 积分时由精确性知误差严格为零。核逼近的目的在于给一般连续函数构造某个多项式，并不保证对低次多项式原样保持；求积的精确性则正是要求对有限多项式空间保持积分。
 
 </div>
+
+
+## 第四十八章习题解答
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+模平方为 $\sum_{j,l=0}^{m-1}e^{i(j-l)\theta}$。对于固定差 $k\ge0$，符合 $j-l=k$ 的有序对恰有 $m-k$ 个；负差具有同样数量。零差总项为 $m$，对 $1\le k<m$ 将正、负差配对得到 $(m-k)(e^{ik\theta}+e^{-ik\theta})=2(m-k)\cos(k\theta)$，相加为 (48.2)。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$m=2$ 时模平方 $|1+e^{i\theta}|^2=2+2s$，所以 $q_2=4(1+s)^2$。由归一化极坐标，$Z_2=\tfrac12\int_{-1}^1 4(1+s)^2ds=16/3$，故 $K_2(x,y)=(3/4)(1+x\cdot y)^2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+未归一化二阶矩至多
+$$
+ \frac12m^4\int_0^{1/m}\theta^3d\theta+
+ \frac{\pi^4}2\int_{1/m}^\pi\theta^{-1}d\theta
+ =\frac18+\frac{\pi^4}2\log(\pi m).
+$$
+除以 $Z_m\ge8m^2/\pi^5$，得上界
+$\tfrac{\pi^5}{8m^2}\bigl(\tfrac18+\tfrac{\pi^4}2\log(\pi m)\bigr)$，确为 $O(m^{-2}\log(m+1))$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+弧距正是 $\theta$。因此
+$|\mathcal J_m f(x)-f(x)|\le L\int\theta K_m\,d\sigma\le LC_1/m$，无需将弧距改写成弦距。取 $m=1+\lfloor t/2\rfloor$，则 $2(m-1)\le t$ 且 $m\ge t/2$，从而误差至多 $2LC_1/t$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+由核非负，非负函数乘核后的积分仍非负，所以 $\mathcal J_m f\ge0$。若 $f(x)=c$ 恒定，则 $\mathcal J_m f(x)=c\int K_m(x,y)d\sigma(y)=c$；所有 $m$ 的误差都恰为零。
+
+</div>
+
+## 第四十九章习题解答
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+对任意固定 $y$，$x\mapsto K_m(x,y)$ 的次数至多 $2(m-1)\le t$，故
+$$
+ \sum_iw_iK_m(x_i,y)=\int K_m(x,y)d\sigma(x)=1.
+$$
+对第二坐标的任意 Borel 集 $B$，(49.1) 的边缘质量为 $\int_B \sum_iw_iK_m(x_i,y)d\sigma(y)=\sigma(B)$，所以整个测度相等。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+次数条件 $2(m-1)\le9$ 等价于 $m\le 11/2$，故最大的整数 $m=5$。由 (49.2)，耦合平均弦距不超过 $C_1/5$，一阶 Wasserstein 距离也至多此数。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+在均匀概率测度下 $u\cdot y$ 均匀于 $[-1,1]$。边界层对应区间 $[h-\delta,h+\delta]\cap[-1,1]$，长度不超过 $2\delta$，乘均匀密度 $1/2$ 即概率不超过 $\delta$。若 $h=1$ 或 $-1$，且 $\delta\le1$，长度仅为 $\delta$，概率为 $\delta/2$，同样满足上界。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+唯一耦合是 $\delta_x\otimes\sigma$。令 $s=x\cdot y$，它在第二边缘均匀于 $[-1,1]$，则弦距均值为
+$$
+ \frac12\int_{-1}^1\sqrt{2-2s}\,ds=\frac43.
+$$
+与 (49.5) 在 $N=1$ 得出的 $4/3$ 相等，所以此情形下界取得。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+令 $m=1+\lfloor t/2\rfloor$，定理49.1 给 $W_1\le C_1/m$，定理49.3 给 $4/(3\sqrt N)\le W_1$，故 $N\ge16m^2/(9C_1^2)$。因 $m\ge t/2$，可再写为 $N\ge4t^2/(9C_1^2)$，这是一个显式但不追求最优常数的二次增长下界。
+
+</div>

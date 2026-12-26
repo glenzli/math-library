@@ -209,6 +209,16 @@
       "title": "第三十九章　四面体、八面体和二十面体如何实现三个例外旋转阶数组"
     },
     {
+      "id": "icosahedral-rotation-character-and-harmonic-counts",
+      "file": "40_icosahedral_rotation_character_and_harmonic_counts.md",
+      "title": "第四十章　二十面体旋转群的调和维数：黄金比例怎样在群平均中消去"
+    },
+    {
+      "id": "icosahedral-vertex-moments-and-invariant-algebra",
+      "file": "41_icosahedral_vertex_moments_and_invariant_algebra.md",
+      "title": "第四十一章　二十面体不变量的具体生成元：顶点幂和与 Jacobian 的镜映符号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

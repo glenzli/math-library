@@ -224,6 +224,16 @@
       "title": "第四十二章　从局部电阻距离到全图谱和：Foster 恒等式、Kirchhoff 指数及带权平方离散度"
     },
     {
+      "id": "graph-gaussian-field-resistance-and-markov-property",
+      "file": "43_graph_gaussian_field_resistance_and_markov_property.md",
+      "title": "第四十三章　图上的高斯随机函数：电阻距离恰是差值的方差"
+    },
+    {
+      "id": "tree-gaussian-increments-and-cycle-bridge",
+      "file": "44_tree_gaussian_increments_and_cycle_bridge.md",
+      "title": "第四十四章　树上的高斯差值独立，环上则成为一个高斯桥"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

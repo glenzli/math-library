@@ -737,6 +737,126 @@
       "title": "第一百四十五章　经典紧群的特征多项式：Chebyshev 平均与特殊实点的精确矩"
     },
     {
+      "id": "jacobi-selberg-normalization-rodrigues-moments",
+      "file": "146_jacobi_selberg_normalization_rodrigues_moments.md",
+      "title": "第一百四十六章　Jacobi 系综的精确归一化：Rodrigues 多项式与 Selberg 乘积"
+    },
+    {
+      "id": "classical-compact-group-endpoint-mellin-growth",
+      "file": "147_classical_compact_group_endpoint_mellin_growth.md",
+      "title": "第一百四十七章　经典紧群的双端点 Mellin 矩：精确负矩边界、增长常数与对数高斯极限"
+    },
+    {
+      "id": "jacobi-mehler-heine-bessel-hard-edge-kernel",
+      "file": "148_jacobi_mehler_heine_bessel_hard_edge_kernel.md",
+      "title": "第一百四十八章　Jacobi 硬边缘的 Bessel 核：从多项式级数到正交和式"
+    },
+    {
+      "id": "jacobi-bessel-hard-edge-counts-two-end-limits",
+      "file": "149_jacobi_bessel_hard_edge_counts_two_end_limits.md",
+      "title": "第一百四十九章　Jacobi 两个硬边缘：Bessel 空区间分布与渐近独立"
+    },
+    {
+      "id": "laguerre-hard-edge-bessel-kernel-wishart-scaling",
+      "file": "150_laguerre_hard_edge_bessel_kernel_wishart_scaling.md",
+      "title": "第一百五十章　Laguerre 硬边缘与 Wishart 最小特征值：同一个 Bessel 核"
+    },
+    {
+      "id": "integer-laguerre-smallest-root-modified-bessel-determinant",
+      "file": "151_integer_laguerre_smallest_root_modified_bessel_determinant.md",
+      "title": "第一百五十一章　整数 Laguerre 参数的最小根：有限 Laguerre 行列式与修正 Bessel 公式"
+    },
+    {
+      "id": "long-ginibre-singular-value-joint-clt-haar-flags",
+      "file": "152_long_ginibre_singular_value_joint_clt_haar_flags.md",
+      "title": "第一百五十二章　长 Ginibre 乘积的奇异值联合高斯极限：由 Haar 旗标消除方向误差"
+    },
+    {
+      "id": "long-ginibre-singular-volume-log-mgf-large-deviations",
+      "file": "153_long_ginibre_singular_volume_log_mgf_large_deviations.md",
+      "title": "第一百五十三章　长 Ginibre 乘积的指数矩与大偏差：Haar 方向误差的精确负矩"
+    },
+    {
+      "id": "truncated-haar-qr-beta-diagonal-and-product-exponents",
+      "file": "154_truncated_haar_qr_beta_diagonal_and_product_exponents.md",
+      "title": "第一百五十四章　截断 Haar 矩阵的 QR 体积：独立 Beta 增量与乘积指数"
+    },
+    {
+      "id": "nonstationary-truncated-haar-product-fluctuations-and-deviations",
+      "file": "155_nonstationary_truncated_haar_product_fluctuations_and_deviations.md",
+      "title": "第一百五十五章　非平稳截断 Haar 乘积：时变漂移、高斯波动与固定参数大偏差"
+    },
+    {
+      "id": "truncated-haar-matrix-ball-schur-eigenvalue-density",
+      "file": "156_truncated_haar_matrix_ball_schur_eigenvalue_density.md",
+      "title": "第一百五十六章　截断 Haar 矩阵的矩阵球密度与非正规特征值联合律"
+    },
+    {
+      "id": "truncated-haar-beta-radii-macroscopic-circular-limits",
+      "file": "157_truncated_haar_beta_radii_macroscopic_circular_limits.md",
+      "title": "第一百五十七章　截断 Haar 谱的独立 Beta 半径及宏观圆盘极限"
+    },
+    {
+      "id": "beta-uniform-moderate-deviation-tail-estimates",
+      "file": "158_beta_uniform_moderate_deviation_tail_estimates.md",
+      "title": "第一百五十八章　Beta 半径的统一中等偏差：从密度展开到相对尾概率"
+    },
+    {
+      "id": "truncated-haar-spectral-radius-gumbel-limit",
+      "file": "159_truncated_haar_spectral_radius_gumbel_limit.md",
+      "title": "第一百五十九章　截断 Haar 最大模的 Gumbel 波动：独立半径的非同分布极值"
+    },
+    {
+      "id": "truncated-haar-bulk-kernel-mobius-covariance",
+      "file": "160_truncated_haar_bulk_kernel_mobius_covariance.md",
+      "title": "第一百六十章　截断 Haar 盘内核的 Möbius 协变与微观 Ginibre 极限"
+    },
+    {
+      "id": "truncated-haar-bulk-local-statistics-separation",
+      "file": "161_truncated_haar_bulk_local_statistics_separation.md",
+      "title": "第一百六十一章　截断 Haar 内区局部计数、空洞与远隔窗口的独立极限"
+    },
+    {
+      "id": "truncated-haar-edge-kernel-complex-beta-limit",
+      "file": "162_truncated_haar_edge_kernel_complex_beta_limit.md",
+      "title": "第一百六十二章　截断 Haar 谱边的复 Beta 尾与 Ginibre 边缘核"
+    },
+    {
+      "id": "truncated-haar-edge-exterior-count-fluctuations",
+      "file": "163_truncated_haar_edge_exterior_count_fluctuations.md",
+      "title": "第一百六十三章　截断 Haar 谱圆周的外侧点数、临界环带与高斯波动"
+    },
+    {
+      "id": "dyson-brownian-eigenvalue-sde-noncollision",
+      "file": "164_dyson_brownian_eigenvalue_sde_noncollision.md",
+      "title": "第一百六十四章　Dyson 矩阵布朗运动：从特征值微分到不碰撞"
+    },
+    {
+      "id": "dyson-doob-transform-heat-kernel-ou-equilibrium",
+      "file": "165_dyson_doob_transform_heat_kernel_ou_equilibrium.md",
+      "title": "第一百六十五章　不碰撞布朗运动的转移行列式与 GUE 平衡"
+    },
+    {
+      "id": "dyson-ou-general-beta-reversibility-contraction",
+      "file": "166_dyson_ou_general_beta_reversibility_contraction.md",
+      "title": "第一百六十六章　一般 β 的束缚 Dyson 过程：可逆平衡与同步耦合收缩"
+    },
+    {
+      "id": "dyson-empirical-moment-hierarchy-semicircle-flow",
+      "file": "167_dyson_empirical_moment_hierarchy_semicircle_flow.md",
+      "title": "第一百六十七章　Dyson 谱流的经验矩闭合层级与动态半圆律"
+    },
+    {
+      "id": "dyson-resolvent-characteristics-weak-initial-data",
+      "file": "168_dyson_resolvent_characteristics_weak_initial_data.md",
+      "title": "第一百六十八章　Dyson 谱流的复特征线：不要求初始高阶矩的极限"
+    },
+    {
+      "id": "dyson-hydrodynamic-semigroup-wasserstein-equilibrium",
+      "file": "169_dyson_hydrodynamic_semigroup_wasserstein_equilibrium.md",
+      "title": "第一百六十九章　Dyson 宏观谱半群、Wasserstein 收缩及半圆平衡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

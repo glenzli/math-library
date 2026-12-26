@@ -219,6 +219,16 @@
       "title": "第四十一章　多个凸集的投影何时线性收敛：循环、同步与集合相交的几何正则性"
     },
     {
+      "id": "attouch-thera-dual-and-douglas-rachford-fixed-point-pairs",
+      "file": "42_attouch_thera_dual_and_douglas_rachford_fixed_point_pairs.md",
+      "title": "第四十二章　原问题、对偶问题与 Douglas–Rachford 不动点的精确配对"
+    },
+    {
+      "id": "paramonotonicity-and-orthogonal-solution-projection",
+      "file": "43_paramonotonicity_and_orthogonal_solution_projection.md",
+      "title": "第四十三章　为什么某些原解与对偶解可以任意配对，以及最近不动点如何分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

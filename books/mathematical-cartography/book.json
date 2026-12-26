@@ -249,6 +249,16 @@
       "title": "第四十七章　精确积分多项式为什么足以逼近一般球面函数：正核逼近与求积误差"
     },
     {
+      "id": "spherical-jackson-positive-polynomial-kernel",
+      "file": "48_spherical_jackson_positive_polynomial_kernel.md",
+      "title": "第四十八章　更尖锐的球面正多项式核：从平方根尺度到反次数尺度"
+    },
+    {
+      "id": "positive-spherical-cubature-transport-and-cap-discrepancy",
+      "file": "49_positive_spherical_cubature_transport_and_cap_discrepancy.md",
+      "title": "第四十九章　正球面求积的概率耦合、运输误差与球冠偏差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -55,6 +55,9 @@
 41. [第四十一章　有限图的电阻距离为何既是度量又是平方欧氏距离，怎样由全部距离恢复图](41_resistance_metric_negative_type_and_graph_reconstruction.md)
 42. [第四十二章　从局部电阻距离到全图谱和：Foster 恒等式、Kirchhoff 指数及带权平方离散度](42_resistance_trace_sum_foster_and_weighted_variance.md)
 
+43. [第四十三章　图上的高斯随机函数：电阻距离恰是差值的方差](43_graph_gaussian_field_resistance_and_markov_property.md)
+44. [第四十四章　树上的高斯差值独立，环上则成为一个高斯桥](44_tree_gaussian_increments_and_cycle_bridge.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -90,3 +93,5 @@
 第三十九章从支持受限的 Dirichlet 谱轮廓与截断平方质量证明热核下降时间及与全局谱隙的连接，计算完整图和离散圆环轮廓；第四十章用 Fourier 频率切分严格证明整数格 Nash 不等式和有限周期格局部版，得到热核平方平滑、有限体积平台和支持集谱能量界。
 
 第四十一章证明有限图电阻度量与平方欧氏嵌入、割顶三角等号、严格条件负型及双中心化的图权重唯一重建；第四十二章由边空间投影给 Foster 恒等式和桥判据，并计算 Kirchhoff 指数、加权概率平均及总权重固定的精确谱下界。
+
+第四十三章建立图中心化与锚定 Gaussian 法、差值电阻方差和 Dirichlet 条件独立性；第四十四章由边差投影证明树的独立增量、环的闭合 Gaussian 桥及累计差协方差。

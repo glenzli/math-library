@@ -229,6 +229,16 @@
       "title": "第四十三章　球面热核为什么既按角阶指数衰减，又必须处处非负"
     },
     {
+      "id": "spherical-poisson-kernel-harmonic-extension-and-semigroup",
+      "file": "44_spherical_poisson_kernel_harmonic_extension_and_semigroup.md",
+      "title": "第四十四章　球面信号怎样向球体内部调和延拓：Poisson 核、球谐衰减与半群"
+    },
+    {
+      "id": "ball-dirichlet-energy-stecklov-spectrum-and-poisson-trace",
+      "file": "45_ball_dirichlet_energy_stecklov_spectrum_and_poisson_trace.md",
+      "title": "第四十五章　调和延拓的体积能量怎样变成球面的一阶谱能量：Steklov 谱与 Poisson 热迹"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

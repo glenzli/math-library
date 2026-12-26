@@ -73,6 +73,9 @@
 56. [第五十六章　最大体积内接椭球如何由有限接触点决定：John 条件与凸体归一化](56_john_ellipsoid_contact_moments_and_affine_sandwich.md)
 57. [第五十七章　最小体积外接椭球及其接触矩：Löwner 条件与对称极体对偶](57_loewner_ellipsoid_contact_moments_and_symmetric_polarity.md)
 
+58. [第五十八章　凸体的体积重心为什么不会太接近任一支持面：同心缩放子集与方向宽度界](58_convex_centroid_directional_width_and_homothetic_bounds.md)
+59. [第五十九章　一个凸体离中心对称有多远：Minkowski 不对称度、最优中心与多面体线性规划](59_minkowski_asymmetry_center_support_linear_program_and_simplex.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -112,3 +115,5 @@
 第五十四章证明一般凸体极面积的严格凸性、边界发散和 Santaló 点唯一存在及极重心、误差下界与仿射相容性；第五十五章以多边形边法向求极体顶点，显式计算三角形及等腰梯形的最优中心与面积乘积。
 
 第五十六章由闭矩锥分离与迹–行列式估计建立 John 最大内接椭球的存在唯一性、有限接触矩证书与仿射包围界；第五十七章独立证明 Löwner 最小外接椭球的相应条件、内球包围界及中心对称凸体的椭球极对偶。
+
+第五十八章由支持点同心缩放证明均匀凸体高度分布及重心方向宽度锐界，推出重心反射包围；第五十九章定义 Minkowski 不对称度，证明最佳中心达到、仿射不变、对称判别及多面体有限线性规划，并以单纯形达到维数常数。

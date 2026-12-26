@@ -53,6 +53,9 @@
 42. [第四十二章　只依赖球面夹角的积分核为何是逐角阶乘子](42_spherical_zonal_kernel_legendre_multipliers_and_positivity.md)
 43. [第四十三章　球面热核为什么既按角阶指数衰减，又必须处处非负](43_spherical_heat_kernel_semigroup_and_trace_asymptotics.md)
 
+44. [第四十四章　球面信号怎样向球体内部调和延拓：Poisson 核、球谐衰减与半群](44_spherical_poisson_kernel_harmonic_extension_and_semigroup.md)
+45. [第四十五章　调和延拓的体积能量怎样变成球面的一阶谱能量：Steklov 谱与 Poisson 热迹](45_ball_dirichlet_energy_stecklov_spectrum_and_poisson_trace.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -90,3 +93,5 @@
 第四十章由单角阶系数球面条件坐标及 Crofton 计算给定总能量的等值线平均长度及径向方差首项；第四十一章用各有效角谱块 Gaussian 密度尺度导数求长度与能量的协方差，证明完整二次投影并给出零阈值取消判据。
 
 第四十二章以球谐轴平均和加法核证明 Funk–Hecke Legendre 乘子、核矩阵半正定与逐点非负的区别；第四十三章由球谐指数谱构造球面热核，最大原理给非负及 Markov 性质，再求精确谱隙、半群合成与直接热迹渐近。
+
+第四十四章从 Legendre 生成函数求和得到球面 Poisson 核、正性与一致调和延拓及乘法半群；第四十五章由 Green 恒等式计算球体精确 Dirichlet 能量及光滑竞争类最小性，识别 Steklov 边界谱、Poisson 生成算子和精确热迹。

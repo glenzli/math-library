@@ -1880,3 +1880,75 @@ $$
 $\lambda=4$ 时 $W_2^2=(2-1)^2=1$，$2D=4-1-\log4=3-2\log2$，两者差 $2-2\log2>0$。若 $\lambda\downarrow0$，$W_2^2=(\sqrt\lambda-1)^2\to1$，而 $2D=\lambda-1-\log\lambda\to\infty$。因此不存在对全部这类正定 Gaussian 的有限常数 $c$ 使 $D\le cW_2^2$。
 
 </div>
+
+
+## 第四十章习题解答
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+平移量二，密度比为 $f(y)=e^{2y-2}$，在目标律下期望 $y=2$，所以 $D=2\cdot2-2=2$。平移耦合给距离平方至多四，任意耦合的差均值二，Jensen 给下界四，因此 $W_2^2=4=2D$，常数二达到。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+该分位数映射把标准 Gaussian 推为方差 $\lambda$ 的 Gaussian，$T'=\sqrt\lambda$。由 (40.5) 积分得到 $D=(\lambda-1)/2-\log\sqrt\lambda=(\lambda-1-\log\lambda)/2$。右侧 (40.7) 的代价项为 $(\sqrt\lambda-1)^2/2$，余项为 $\sqrt\lambda-1-\log\sqrt\lambda$，相加后正好为 $(\lambda-1-\log\lambda)/2$。虽然此目标在 $\lambda\ne1$ 时未必具备第40.2节的密度比双侧有界假设，但这一具体映射的各积分直接可算，公式的代数核查仍严格有效。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+函数 $H(z)=z-1-\log z$ 的导数为 $1-1/z$，当 $0<z<1$ 负、当 $z>1$ 正，在 $z=1$ 唯一达到最小值零。所以余项被积函数始终非负。若其积分为零，则 $H(T')=0$ 几乎处处，故 $T'=1$ 几乎处处；在第40.2节的光滑映射类中导数连续而 Gaussian 密度处处正，因此 $T'=1$ 处处成立，积分得 $T(x)=x+c$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+取截断 $g_N(x)=\min(x^2/4,N)$ 以合法使用 (40.8)。右侧至多 $D+\log\sqrt2=D+(\log2)/2$。令 $N\to\infty$ 用单调收敛得 $\tfrac14\int x^2d\mu\le D+(\log2)/2$，故
+
+$$
+ \int x^2\,d\mu\le4D(\mu\Vert\gamma)+2\log2 .
+$$
+
+这也独立确认有限熵蕴含有限二阶矩；这里不是二阶矩最优界。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+记共同密度 $h=\min(f,g)$、剩余密度 $r=f-h,s=g-h$，二者剩余质量同为 $a=1-\int h\,d\gamma$。若 $a=0$，测度相同，结论直接成立。否则构造耦合：以质量 $\int h$ 在对角线上按 $h$ 分布，剩余质量 $a$ 用边际密度 $r/a$ 与 $s/a$ 的独立耦合。对角部分成本零；剩余部分成本由 $|x-y|^2\le2x^2+2y^2$ 给至多 $2\int x^2r\,d\gamma+2\int x^2s\,d\gamma=2\int x^2|f-g|d\gamma$。取最优成本不超过该耦合成本即得结论。
+
+</div>
+
+## 第四十一章习题解答
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$\|c\|^2=1+4+9=14$。标准 Gaussian 的平移熵为 $\|c\|^2/2=7$；平移耦合及 Jensen 的下界给 $W_2^2=14$，故 (41.4) 取等。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+最大协方差特征值为四，所以 (41.6) 的系数为八。选择平移 $c=(0,2)$，目标 $N(c,\Sigma)$。相对熵为 $c^{\mathsf T}\Sigma^{-1}c/2=(4/4)/2=1/2$（也可白化后用标准平移公式）；普通距离平方为 $\|c\|^2=4$，右边 $8(1/2)=4$，达到系数。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+对于独立目标，第二坐标条件律与第一坐标取值无关，等于 $\mu_2$。所以 (41.1) 给
+$D(\mu\Vert\gamma_2)=D(\mu_1\Vert\gamma)+D(\mu_2\Vert\gamma)$。选两个独立均匀变量，分别分位数耦合每个目标坐标与标准 Gaussian 坐标。两目标边际独立、参考也独立，因此是合法全维耦合，成本为两个一维成本之和。所以直接将上一章的两项分位数代价上界相加，即得到全维运输—熵界。对乘积目标，不会产生额外的相关条件项；无需在此额外证明选出的耦合是否最优。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+令 $L=2,\lambda=1/2$，指数矩界为 $\exp((1/2)^2\cdot 2^2/2)=e^{1/2}$。阈值 $t=6$ 的双尾界为 $2\exp(-6^2/(2\cdot2^2))=2e^{-9/2}$。前一个控制指数期望，后一个由正负两侧 Markov 界求和得到。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+反三角不等式给 $|\|x\|-\|y\||\le\|x-y\|$，故 $L=1$。由第41.5节方差界得 $\operatorname{Var}(\|X\|)\le1$；取 $t=2$ 的一侧尾界为 $e^{-2}$。这些都是统一上界，不依赖 $d$，因为乘积 Gaussian 运输—熵定理的常数二无维数损失，而范数函数的 Lipschitz 常数也不随 $d$ 改变。这不意味着 $\mathbb E\|X\|$ 与维数无关。
+
+</div>

@@ -2309,3 +2309,95 @@ $$
 由第43.4节，对角核恒为 $\Theta(t)$，且规范化测度质量一，所以 $\int k_t(x,x)d\sigma(x)=\Theta(t)$。乘 $t$ 并取极限由 (43.9) 得一。若使用面积测度写核，$\widetilde k_t(x,x)=\Theta(t)/(4\pi)$，所以固定点的 $t\widetilde k_t(x,x)$ 极限为 $1/(4\pi)$。而对全球面积积分乘 $t$ 仍趋一，因为规范化因子被面积测度总质量抵消。
 
 </div>
+
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+因 $P_\ell(1)=1$，生成函数为 $F(r)=1/(1-r)$，故 $F(r)+2rF'(r)=(1+r)/(1-r)^2$。而对角线 $x=y$ 的 (44.4) 分母是 $(1-r)^3$，故 $K_r(x,x)=(1-r^2)/(1-r)^3=(1+r)/(1-r)^2$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+常数二属于零次球谐，$x_3$ 属于一次球谐（它是齐次调和多项式 $z_3$ 的边界值）。由 (44.6) 得 $U(rx)=2+rx_3$。因为 $z=rx$，故 $U(z)=2+z_3$，直接是球内调和函数且在边界等于 $f$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$f\in\mathcal H_3$ 时 $\mathcal P_r f=r^3f$，所以
+$\mathcal P_{1/2}\mathcal P_{1/3}f=(1/2)^3(1/3)^3f=(1/6)^3f$，恰等于 $\mathcal P_{1/6}f$，与 (44.11) 的乘法半群关系一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+令 $\varepsilon=(1-r)^{1/4}$，则 $\omega_f(\varepsilon)\le L(1-r)^{1/4}$。在 $r\ge1/2$ 时利用 $1-r^2\le2(1-r)$ 和 $r^{-3/2}\le2^{3/2}$，(44.9) 第二项至多
+$2\|f\|_\infty\cdot2^{5/2}(1-r)^{1/4}$。
+于是
+
+$$
+ \|\mathcal P_r f-f\|_\infty
+ \le (L+2^{7/2}\|f\|_\infty)(1-r)^{1/4}.
+$$
+
+这是由简单核尾界得到的显式保证，并非最佳可能速率。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+零均值给 $\Pi_0 f=0$，由正交展开
+$\|\mathcal P_r f\|_2^2=\sum_{\ell\ge1}r^{2\ell}\|\Pi_\ell f\|_2^2\le r^2\sum_{\ell\ge1}\|\Pi_\ell f\|_2^2=r^2\|f\|_2^2$。若 $0<r<1$，则 $\ell>1$ 时 $r^{2\ell}<r^2$，故等号恰要求全部高于一次的分量为零，即 $f\in\mathcal H_1$（包括零函数）。
+
+</div>
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+一次球谐的调和延拓为 $U(z)=z_3$，梯度是单位向量 $e_3$，其平方范数恒一。单位球体积 $4\pi/3$，所以归一能量为 $1/3$。法向导数 $\partial_\nu U(x)=e_3\cdot x=x_3$，即 $\Lambda f=f$。球面三个坐标的平方平均由对称性相同、和恒一，故 $\|x_3\|_2^2=1/3$，与 (45.3) 的一次谱能量一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+由 (45.5)，$\mathcal D(U)=2\cdot3+4\cdot2=14$。由 $\Lambda$ 的谱公式，平方范数 $\|\Lambda f\|_2^2=2^2\cdot3+4^2\cdot2=44$。半径 $R=1/2$ 内使用 (45.4)，得到
+
+$$
+ 6(1/2)^5+8(1/2)^9
+  =\frac3{16}+\frac1{64}
+  =\frac{13}{64}.
+$$
+
+零次分量在三者中均无贡献。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$\nabla U=e_3$，$\nabla W=-2z$，交叉梯度点积为 $-2z_3$，在关于原点对称球体上的积分为零。故能量差仅为
+
+$$
+ \mathcal D(W)=\frac1{4\pi}\int_{\mathbb B^3}4\|z\|^2\,dz
+      =4\int_0^1r^4\,dr=\frac45.
+$$
+
+所以 $\mathcal D(V)-\mathcal D(U)=4/5>0$。边界上 $W=0$，二者确实满足同一边界值，核对 Dirichlet 最小能量原理。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+因 $e^{-\tau}=1/2$，(45.10) 给 $\Theta_P(\tau)=(1+1/2)/(1-1/2)^2=6$，核对角值也为六。直接由几何级数 $\sum_{\ell\ge0}2^{-\ell}=2$、$\sum_{\ell\ge0}\ell 2^{-\ell}=2$，原和为 $2+2\cdot2=6$，一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+$T_\tau f=e^{-\tau}f_1+e^{-2\tau}f_2$，故正交性给
+$\|T_\tau f\|_2^2=e^{-2\tau}+e^{-4\tau}$。对这一边界值作调和延拓，其能量为 $e^{-2\tau}+2e^{-4\tau}$。范数平方时间导数为 $-2e^{-2\tau}-4e^{-4\tau}$，恰为负两倍该能量。这说明边界 Poisson 半群的 $L^2$ 耗散与球体内 Dirichlet 能量的对应。
+
+</div>

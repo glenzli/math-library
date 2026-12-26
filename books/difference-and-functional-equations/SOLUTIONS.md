@@ -2237,3 +2237,93 @@ $$
 倒数是正的常数加正系数的逆幂，所以完全单调，严格下降趋一，并且大于一。因而 $G_3$ 严格增加且小于一，与 $a>1$ 的定理41.1 一致。取倒数展开得 $G_3(x)=1-3/x+O(x^{-2})$，首阶系数 $-3$ 正是 $a(1-a)/2$ 于 $a=3$ 的值。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+升序前缀分别 $(0,3,6)$ 与 $(1,3,6)$，所有不等式成立且首项严格，总和相同。定理42.2 给严格对数完全单调性及 $R(x)>1$。消去共有的 $\Gamma(x+3)$ 后，
+$$
+ R(x)=\frac{\Gamma(x)\Gamma(x+3)}{\Gamma(x+1)\Gamma(x+2)}
+       =\frac{x+2}{x}.
+$$
+它也直接满足大于一并递减到一。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+若两个函数 $H_a,H_b$ 完全相同，则对每个 $k$，$A_k=\sup_s(ks-H_a(s))$ 与 $B_k$ 相同。做相邻前缀差得 $a_k=A_k-A_{k-1}=B_k-B_{k-1}=b_k$，故列表相同，和假设不同矛盾。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+前缀为 $(1,3)$ 与 $(2,6)$，均严格满足条件，所以比值对数完全单调。代入递推并消去公因子，
+$$
+ R(x)=\frac{\Gamma(x+1)}{\Gamma(x+4)}
+ =\frac1{(x+1)(x+2)(x+3)}.
+$$
+故 $L(x)=-\log((x+1)(x+2)(x+3))<0$ 对 $x>0$ 成立，尽管所有一阶及更高阶对数导数满足交替符号。总和差为负三，$R(x)\sim x^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+此时 $K(t)=D(t)/(1-e^{-t})=1-e^{-t}$。由 (42.4) 与 Gamma 积分，
+$$
+ (-1)^kL^{(k)}(x)=\int_0^\infty t^{k-1}
+              (e^{-xt}-e^{-(x+1)t})\,dt
+ =(k-1)!\left(x^{-k}-(x+1)^{-k}\right)>0.
+$$
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+新列表升序为 $(u-d,v+d)$，旧列表为 $(u,v)$。新列表首前缀严格小于旧列表、总和相等，因此定理42.2 给 $-L'(x)>0$ 与 $R>1$。由于 $R>0$，$R'=RL'<0$，严格递减。等总和又由 (42.11) 得 $R(x)\to1$。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由 Gamma 积分，
+$$
+ \mathbb ET_n=\frac{(n+1)!x_n^{n+1}}{n!x_n^{n+2}}
+       =\frac{n+1}{x_n},\quad
+ \mathbb ET_n^2=\frac{(n+2)(n+1)}{x_n^2}.
+$$
+减均值平方得方差 $(n+1)/x_n^2$。选 $x_n=(n+1)/t_0$ 后得到固定均值 $t_0$、趋零方差；若 $x_n$ 固定为 $x>0$，均值 $(n+1)/x$ 反而趋无穷，无法用这一选择定位有限的 $t_0$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+计算
+$$
+ P(z)=1+2z^3-2z-z^4=(1-z)^3(1+z)>0
+ $$
+在 $0<z<1$ 成立，所以定理43.2 给严格对数完全单调性。前三个升序前缀和分别 $(0,3,6)$ 与 $(1,2,6)$；第二个不等式 $3\le2$ 失败，故核判据仍成立而前缀条件不成立。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+从 (43.6) 展开分子、分母，差为 $x^2+3x+3>0$，而分母 $x(x+2)^2>0$，所以 $R>1$。从 (43.5) 知 $D(t)>0$，由 (42.2) 得 $-L'>0$，所以 $R'=RL'<0$。这两步分别核对数值界与对共同基点的单调性。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+设共同最小移位 $c$，对应重数分别 $r_a<r_b$。乘 (43.3) 的两边以 $e^{ct}$ 后，所有严格大于 $c$ 的移位项均趋零，其余项各为一。令 $t\to\infty$，若 (43.3) 成立便推出 $r_a\ge r_b$，矛盾。故由必要性，$R$ 非对数完全单调。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+证明引理43.1 时的 $\mathbb EK(T_n)$ 趋于 $K(t_0)<0$，因此从某个有限 $n_0$ 起，此期望均严格负；其值等于 $(-1)^n u^{(n)}((n+1)/t_0)$ 乘一个正因子，故该导数符号也严格负。论证使用 $n\to\infty$ 的集中机制，没有把 $n_0$ 控制为零或一；低阶积分可能将负核区间与其他正核区间平均后仍为非负。
+
+</div>

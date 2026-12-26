@@ -64,6 +64,9 @@
 46. [第四十六章　把任意球面正测度的多项式积分压缩到有限节点：矩凸包与仿射消元](46_positive_cubature_compact_moments_and_affine_compression.md)
 47. [第四十七章　精确积分多项式为什么足以逼近一般球面函数：正核逼近与求积误差](47_spherical_polynomial_approximate_identity_and_cubature_error.md)
 
+48. [第四十八章　更尖锐的球面正多项式核：从平方根尺度到反次数尺度](48_spherical_jackson_positive_polynomial_kernel.md)
+49. [第四十九章　正球面求积的概率耦合、运输误差与球冠偏差](49_positive_spherical_cubature_transport_and_cap_discrepancy.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -97,3 +100,5 @@
 第四十四章把带权球面再生核能量缺口化为 Gram 矩阵 Frobenius 误差，导出精确和近紧权重夹角界、秩不足障碍与独立均匀节点的平均缺口；第四十五章以一额外节点的秩一补投影得到全部核与权重的符号约束，证明等权奇偶障碍和五节点非等权二次精确规则。
 
 第四十六章由紧支撑矩凸包与仿射消元证明任意球面概率测度的有限正求积及反足对称节点预算；第四十七章构造显式正多项式近似核，求弦距二阶矩和连续、Hölder 函数逼近界，再传递到一般正求积的积分误差。
+
+第四十八章由有限几何级数四次模构造球面 Jackson 型正多项式核、严格集中矩和反次数 Hölder 逼近；第四十九章以正求积精确性构造均匀边缘的概率耦合，证明运输与球冠偏差上界、节点数定量下界。
