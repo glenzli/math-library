@@ -18,26 +18,26 @@
 | 08 | 08B | 08A | — | 08C |
 | 11 | 11G | 11A, 11F, 11N | — | 11B, 11C, 11D, 11E, 11H, 11J, 11K, 11L, 11M, 11P, 11R, 11S, 11T, 11U, 11Y, 11Z |
 | 12 | 12E, 12F | 12J | — | 12D, 12G, 12H, 12K, 12L |
-| 13 | 13A, 13C, 13D, 13E, 13H, 13J | 13A, 13H | — | 13B, 13F, 13G, 13L, 13M, 13N, 13P |
+| 13 | 13A, 13C, 13D, 13E, 13H, 13J | 13A, 13F, 13H | — | 13B, 13G, 13L, 13M, 13N, 13P |
 | 14 | 14A, 14F, 14G | 14A, 14R | 14F | 14B, 14C, 14D, 14E, 14H, 14J, 14K, 14L, 14M, 14N, 14P, 14Q, 14T |
 | 15 | — | 15A, 15B | — | — |
-| 16 | 16D, 16E, 16G | — | — | 16B, 16H, 16K, 16L, 16N, 16P, 16R, 16S, 16T, 16U, 16W, 16Y, 16Z |
-| 17 | — | 17B | — | 17A, 17C, 17D |
+| 16 | 16D, 16E, 16G | 16S, 16U | — | 16B, 16H, 16K, 16L, 16N, 16P, 16R, 16T, 16W, 16Y, 16Z |
+| 17 | — | 17B, 17C | — | 17A, 17D |
 | 18 | 18A, 18B, 18C, 18D, 18E, 18F, 18G, 18M, 18N | — | — | — |
 | 19 | — | 19A | — | 19B, 19C, 19D, 19E, 19F, 19G, 19J, 19K, 19L, 19M |
-| 20 | 20A, 20C, 20D, 20K | 20C | — | 20B, 20E, 20F, 20G, 20H, 20J, 20L, 20M, 20N, 20P |
+| 20 | 20A, 20C, 20D, 20K | 20C, 20E | — | 20B, 20F, 20G, 20H, 20J, 20L, 20M, 20N, 20P |
 | 22 | 22A | 22E | — | 22B, 22C, 22D, 22F |
 | 26 | — | 26A | — | 26B, 26C, 26D, 26E |
 | 28 | 28C | 28A | 28A | 28B, 28D, 28E |
 | 30 | — | 30A | — | 30B, 30C, 30D, 30E, 30F, 30G, 30H, 30J, 30K, 30L |
-| 31 | — | — | — | 31A, 31B, 31C, 31D, 31E |
+| 31 | — | 31B | — | 31A, 31C, 31D, 31E |
 | 32 | 32C, 32Q | 32A | — | 32B, 32D, 32E, 32F, 32G, 32H, 32J, 32K, 32L, 32M, 32N, 32P, 32S, 32T, 32U, 32V, 32W |
 | 33 | — | 33B | — | 33C, 33D, 33E, 33F |
-| 34 | — | 34A | — | 34B, 34C, 34D, 34E, 34F, 34G, 34H, 34K, 34L, 34M, 34N |
+| 34 | — | 34A, 34K | — | 34B, 34C, 34D, 34E, 34F, 34G, 34H, 34L, 34M, 34N |
 | 35 | — | 35K, 35L | 35Q | 35A, 35B, 35C, 35D, 35E, 35F, 35G, 35H, 35J, 35M, 35N, 35P, 35R, 35S |
 | 37 | — | 37B, 37C | — | 37A, 37D, 37E, 37F, 37G, 37H, 37J, 37K, 37L, 37M, 37N, 37P |
 | 39 | — | 39A | — | 39B |
-| 40 | — | 40A | — | 40B, 40C, 40D, 40E, 40F, 40G, 40H, 40J |
+| 40 | — | 40A, 40C, 40E, 40G | — | 40B, 40D, 40F, 40H, 40J |
 | 41 | — | 41A | 41A | — |
 | 42 | — | 42A | 42A | 42B, 42C |
 | 43 | — | — | — | 43A |
@@ -54,27 +54,27 @@
 | 57 | 57N, 57Q | 57R | — | 57K, 57M, 57P, 57S, 57T, 57Z |
 | 58 | — | 58A | — | 58B, 58C, 58D, 58E, 58H, 58J, 58K, 58Z |
 | 60 | 60B, 60C, 60D, 60G, 60H, 60J, 60K | 60A, 60B, 60E, 60F, 60L | 60F | — |
-| 62 | 62B, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62R | 62C, 62E, 62F, 62J | — | 62A, 62P, 62Q |
-| 65 | — | 65B, 65D, 65F, 65G, 65L | 65F | 65A, 65C, 65E, 65H, 65J, 65K, 65M, 65N, 65P, 65Q, 65R, 65S, 65T, 65Y, 65Z |
-| 68 | — | 68P, 68Q | — | 68M, 68N, 68R, 68T, 68U, 68V, 68W |
-| 70 | 70E | 70B, 70H, 70J | — | 70A, 70C, 70F, 70G, 70K, 70L, 70M, 70P, 70Q, 70S |
-| 74 | 74K | 74A, 74R | — | 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74L, 74M, 74N, 74P, 74Q, 74S |
-| 76 | — | 76A, 76B | — | 76D, 76E, 76F, 76G, 76H, 76J, 76K, 76L, 76M, 76N, 76P, 76Q, 76R, 76S, 76T, 76U, 76V, 76W, 76X, 76Y, 76Z |
+| 62 | 62B, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62R | 62A, 62B, 62C, 62E, 62F, 62J, 62P, 62Q, 62R | — | — |
+| 65 | — | 65B, 65D, 65E, 65F, 65G, 65L, 65Q | 65F | 65A, 65C, 65H, 65J, 65K, 65M, 65N, 65P, 65R, 65S, 65T, 65Y, 65Z |
+| 68 | — | 68P, 68Q, 68T | — | 68M, 68N, 68R, 68U, 68V, 68W |
+| 70 | 70E | 70B, 70H, 70J, 70S | — | 70A, 70C, 70F, 70G, 70K, 70L, 70M, 70P, 70Q |
+| 74 | 74K | 74A, 74M, 74R | — | 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74L, 74N, 74P, 74Q, 74S |
+| 76 | — | 76A, 76B, 76T | — | 76D, 76E, 76F, 76G, 76H, 76J, 76K, 76L, 76M, 76N, 76P, 76Q, 76R, 76S, 76U, 76V, 76W, 76X, 76Y, 76Z |
 | 78 | — | 78A | — | 78M |
 | 80 | 80A | — | — | 80M |
-| 81 | — | 81P | — | 81Q, 81R, 81S, 81T, 81U, 81V |
+| 81 | — | 81P, 81T | — | 81Q, 81R, 81S, 81U, 81V |
 | 82 | — | 82B | — | 82C, 82D, 82M |
-| 83 | — | — | — | 83A, 83B, 83C, 83D, 83E, 83F |
+| 83 | — | 83E | — | 83A, 83B, 83C, 83D, 83F |
 | 85 | — | 85A | — | — |
 | 86 | — | 86A | — | — |
 | 90 | — | 90C | 90C | 90B |
-| 91 | — | 91A, 91B | — | 91C, 91D, 91E, 91F, 91G |
-| 92 | 92D | — | — | 92B, 92C, 92E, 92F |
+| 91 | — | 91A, 91B, 91D, 91G | — | 91C, 91E, 91F |
+| 92 | 92D | 92E | — | 92B, 92C, 92F |
 | 93 | — | 93B, 93C, 93D | — | 93A, 93E |
-| 94 | — | 94A, 94B | — | 94C, 94D |
+| 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | — | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
 
-全表唯一代码 534；已有入口 80，新正文章入口 87，新研究导读入口 12（可能交叉）。尚未定位入口 373。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。本日14:45 概率与统计池核实16项原有正文入口，并新增4册首批入口（其中62J原有入口，60B同时有既有与新增材料），仍不代表整类全部完成。14:55 再核实4项既有正文入口、8册新教材首批9个分类入口，均不代表整类完成。未定位须继续查书或安排新章。
+全表唯一代码 534；已有入口 80，新正文章入口 115，新研究导读入口 12（可能交叉）。尚未定位入口 347。2026-12-26 15:15 根从精确已验收、已提交正文复核新增28册、30个二级码入口，其中26个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。仍须逐项补全。
 
 ## 具体章证据
 
@@ -106,6 +106,7 @@
 | 13C | [模、生成元与关系](abstract-algebra/09_modules_and_presentations.md) | — | — |
 | 13D | [Tor 与平坦分解](homological-algebra/07_tor_and_flat_resolutions.md) | — | — |
 | 13E | [Noether 条件](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
+| 13F | — | [第一章　从整除全序读出赋值环](msc-13-valuation-domains-and-pruefer-rings/01_divisibility_and_valuation_rings.md) | — |
 | 13H | [局部环的先修](abstract-algebra/13_localization_and_base_change.md) | [局部化和局部环](commutative-algebra-and-algebraic-geometry/03_local_rings_and_localization.md) | — |
 | 13J | [完备化](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
 | 14A | [仿射和射影直线](sheaf-theory/10_affines_and_projective_line.md) | [闭子概形与幂零结构](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md) | — |
@@ -117,7 +118,10 @@
 | 16D | [模与表示](abstract-algebra/09_modules_and_presentations.md) | — | — |
 | 16E | [投射、内射分解](homological-algebra/04_projective_and_injective_resolutions.md) | — | — |
 | 16G | [群代数表示](abstract-algebra/15_group_algebras_and_representations.md) | — | — |
+| 16S | — | [第一章　从算子关系构造 Ore 扩张](msc-16-ore-extensions-and-localization/01_ore_extensions_and_left_normal_form.md) | — |
+| 16U | — | [第三章　从共同倍式构造分式除环](msc-16-ore-extensions-and-localization/03_ore_fraction_division_rings.md) | — |
 | 17B | — | [交换子及李代数理想](lie-groups-and-algebras/01_lie_brackets_and_matrix_algebras.md) | — |
+| 17C | — | [第一章　从对称乘积到 Jordan 恒等式](msc-17-jordan-algebras/01_symmetrized_products_and_jordan_identity.md) | — |
 | 18A | [范畴、函子、自然变换](category-theory/01_categories_functors_natural_transformations.md) | — | — |
 | 18B | [可表对象与生成元](category-theory/05_representables_density_generators.md) | — | — |
 | 18C | [单子与代数](category-theory/07_monads_and_algebras.md) | — | — |
@@ -131,6 +135,7 @@
 | 20A | [群与同态](abstract-algebra/01_groups_and_homomorphisms.md) | — | — |
 | 20C | [表示基础](abstract-algebra/15_group_algebras_and_representations.md) | [Schur 引理与特征标正交](langlands-program/04_schur_lemma_and_characters.md) | — |
 | 20D | [有限群作用及 Sylow](abstract-algebra/03_group_actions_and_sylow.md) | — | — |
+| 20E | — | [第一章　从树上的自由作用读出商图的回路](msc-20-groups-acting-on-trees/01_tree_actions_and_free_quotients.md) | — |
 | 20K | [有限生成阿贝尔群的模论入口](abstract-algebra/10_pid_modules_and_smith_normal_form.md) | — | — |
 | 22A | [profinite 对象的拓扑先修](point-set-topology/12_profinite_spaces_and_finite_quotients.md) | — | — |
 | 22E | — | [矩阵指数与单参数子群](lie-groups-and-algebras/03_exponential_and_one_parameter_groups.md) | — |
@@ -138,11 +143,13 @@
 | 28A | — | [单调收敛及 Riemann–Lebesgue 积分一致性](measure-and-integration/05_monotone_convergence_and_additivity.md) | [Kakeya 的覆盖维数入口](mathematical-analysis/FRONTIER.md) |
 | 28C | [凝聚框架中的测度例子](condensed-mathematics/volume-4/05_analytic_ring_examples.md) | — | — |
 | 30A | — | [幂级数、Liouville 定理及代数基本定理](complex-analysis/04_holomorphic_power_series_and_liouville.md) | — |
+| 31B | — | [第一章　球面平均怎样辨认点源](msc-31-newtonian-potential-and-capacity/01_newtonian_kernel_and_spherical_means.md) | — |
 | 32A | — | [圆盘积上的柯西公式和局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) | — |
 | 32C | [第三卷复几何专题目录，正文待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
 | 32Q | [复几何专题目录，待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
 | 33B | — | [Gamma 积分及递推](special-functions/01_gamma_function_and_factorials.md) | — |
 | 34A | — | [常系数线性系统](differential-equations-and-computation/03_linear_ode_systems.md) | — |
+| 34K | — | [第一章　历史函数、分步法与半流](msc-34-delay-differential-equations/01_history_spaces_and_method_of_steps.md) | — |
 | 35K | — | [热方程弱最大值原理](partial-differential-equations/02_heat_maximum_principle.md) | — |
 | 35L | — | [一维波方程、达朗贝尔公式与能量](partial-differential-equations/03_wave_equation_and_energy.md) | — |
 | 35Q | — | — | [流体方程的残差估计](differential-equations-and-computation/FRONTIER.md) |
@@ -150,6 +157,9 @@
 | 37C | — | [自治方程、最大局部流和连续依赖](dynamical-systems/03_continuous_flows_from_ode.md) | — |
 | 39A | — | [一阶线性递推与初值解](difference-and-functional-equations/01_linear_recurrences_and_initial_data.md) | — |
 | 40A | — | [数项级数的收敛、绝对收敛及交错判据](mathematical-analysis/08_series_and_absolute_convergence.md) | — |
+| 40C | — | [第一章　什么时候带权读数保留极限](msc-40-summability-and-tauberian-theorems/01_regular_matrix_methods.md) | — |
+| 40E | — | [第三章　怎样从平均值恢复部分和](msc-40-summability-and-tauberian-theorems/03_tauberian_recovery.md) | — |
+| 40G | — | [第二章　等权平均与几何折扣](msc-40-summability-and-tauberian-theorems/02_cesaro_and_abel_summability.md) | — |
 | 41A | — | [Bernstein 一致逼近](approximation-theory/01_bernstein_polynomials_and_uniform_approximation.md) | [再生核空间中的 Bernstein 逼近](approximation-theory/FRONTIER.md) |
 | 42A | — | [Dirichlet、Fejér 核及一致收敛](fourier-and-harmonic-analysis/02_dirichlet_and_fejer_kernels.md) | [Fejér 平均在连续点闭集上一致收敛](fourier-and-harmonic-analysis/FRONTIER.md) |
 | 44A | — | [Laplace 变换、导数公式和初值方程](integral-transforms-and-equations/01_laplace_transforms_of_functions.md) | — |
@@ -187,7 +197,7 @@
 | 57R | — | [光滑结构入口](differential-geometry/02_charts_and_smooth_manifolds.md) | — |
 | 58A | — | [矩形取向及平面 Stokes 公式](differential-geometry/06_stokes_on_rectangles.md) | — |
 | 60A | — | [有限概率空间](probability-and-statistics/01_finite_probability_and_conditioning.md) | — |
-| 60B | [Hilbert 空间坐标高斯随机级数](infinite-dimensional-probability/01_infinite_dimensional_probability_foundations.md) | [有限群卷积与不变概率](msc-60-probability-on-groups/01_finite_convolution_and_invariance.md) | — |
+| 60B | [Hilbert 空间坐标高斯随机级数](infinite-dimensional-probability/01_infinite_dimensional_probability_foundations.md) | [有限群卷积与不变概率](msc-60-probability-on-groups/01_finite_convolution_and_invariance.md)；[第一章　连续观测怎样控制事件概率](msc-60-weak-convergence-in-metric-spaces/01_portmanteau_and_continuity_sets.md) | — |
 | 60C | [占位问题与泊松化](probability-and-statistics/43_occupancy_empty_classes_and_poissonization.md) | — | — |
 | 60D | [随机截线和 Buffon 相交](geometric-probability/01_random_lines_and_buffon_counts.md) | — | — |
 | 60E | — | [连续密度和分布函数](probability-and-statistics/06_continuous_probability_densities.md) | — |
@@ -196,8 +206,9 @@
 | 60H | [简单被积过程与 Itô 等距](stochastic-calculus/01_introduction_to_stochastic_calculus.md) | — | — |
 | 60J | [有限马尔可夫链与转移算子](stochastic-processes/01_stochastic_processes_foundations.md) | — | — |
 | 60K | [离散更新方程与寿命](renewal-theory/01_introduction_to_renewal_theory.md) | — | — |
-| 60L | — | [变差与 Young 积分](msc-60-rough-paths-and-driven-equations/01_variation_and_young_integration.md) | — |
-| 62B | [充分统计量与无偏估计](probability-and-statistics/11_sufficient_statistics_and_unbiased_estimation.md) | — | — |
+| 60L | — | [变差与 Young 积分](msc-60-rough-paths-and-driven-equations/01_variation_and_young_integration.md)；[第一章　局部展开怎样换基点](msc-60-regularity-structures-foundations/01_polynomial_models_and_scaling.md) | — |
+| 62A | — | [第一章　分位数图上的点应当落在哪里](msc-62-statistical-graphics-and-calibration/01_order_statistics_and_qq_plots.md) | — |
+| 62B | [充分统计量与无偏估计](probability-and-statistics/11_sufficient_statistics_and_unbiased_estimation.md) | [第一章　从一种读数能否重现另一种](msc-62-comparison-of-statistical-experiments/01_blackwell_comparison.md) | — |
 | 62C | — | [有限统计试验与 Bayes 规则](msc-62-statistical-decision-theory/01_finite_experiments_and_bayes_rules.md) | — |
 | 62D | [不等纳入概率抽样总量估计](survey-sampling/01_introduction_to_survey_sampling.md) | — | — |
 | 62E | — | [联合和条件分布的统计先修](probability-and-statistics/04_joint_distributions_and_conditioning.md) | — |
@@ -209,38 +220,53 @@
 | 62L | [序贯置信序列与误拒控制](statistical-hypothesis-testing/14_anytime_evidence_and_confidence_sequences.md) | — | — |
 | 62M | [时间序列基础](time-series-analysis/01_introduction_to_time_series_analysis.md) | — | — |
 | 62N | [右删失与乘积极限](survival-analysis/01_introduction_to_survival_analysis.md) | — | — |
-| 62R | [有限点云连通分支条形码](statistical-topology/01_statistical_topology_foundations.md) | — | — |
+| 62P | — | [第一章　逐批报警的概率与运行长度](msc-62-statistical-process-monitoring/01_batch_alarms_and_run_length.md) | — |
+| 62Q | — | [第一章　数表里的临界格](msc-62-quantile-tables-and-certified-tails/01_binomial_tails_and_integer_cutoffs.md) | — |
+| 62R | [有限点云连通分支条形码](statistical-topology/01_statistical_topology_foundations.md) | [第一章　固定行列总数以后，还有哪些表](msc-62-algebraic-statistics/01_contingency_fibers_and_exact_conditioning.md)；[第一章　一批曲线的主成分怎样由 Gram 矩阵读出](msc-62-functional-data-analysis/01_curves_and_sample_components.md) | — |
 | 65B | — | [Richardson 外推和误差展开](msc-65-extrapolation-and-convergence-acceleration/01_richardson_and_error_expansions.md) | — |
 | 65D | — | [Lagrange 插值和余项估计](numerical-analysis/03_interpolation_and_error.md) | — |
+| 65E | — | [第一章　圆周积分怎样变成有限个复数的平均](msc-65-numerical-complex-analysis/01_annular_contour_quadrature.md) | — |
 | 65F | — | [三角分解与残差误差界](numerical-analysis/05_linear_systems_factorization_and_residuals.md) | [数值秩的随机估计](linear-algebra/FRONTIER.md) |
 | 65G | — | [相对误差与条件数](numerical-analysis/01_errors_and_conditioning.md) | — |
 | 65L | — | [显式中点法全局误差](differential-equations-and-computation/07_midpoint_time_stepping_and_error.md) | — |
+| 65Q | — | [第一章　这一步的误差会留多久](msc-65-stable-recurrence-computation/01_error_propagation.md) | — |
 | 68P | — | [有限关系与查询](msc-68-relational-data-theory/01_finite_relations_and_queries.md) | — |
 | 68Q | — | [有限字和确定自动机的形式语言](mathematical-computer-science/01_finite_words_and_automata.md) | — |
+| 68T | — | [第一章　计划是一条带代价的路径](msc-68-heuristic-search-and-planning/01_finite_state_paths_and_termination.md) | — |
 | 70B | — | [一维位置、速度、加速度](classical-mechanics/01_motion_and_energy.md) | — |
 | 70E | [自由刚体与主轴稳定性](classical-mechanics/13_euler_top_and_principal_axis_stability.md) | — | — |
 | 70H | — | [驻轨和 Lagrange 方程](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) | — |
 | 70J | — | [理想谐振子初值解](classical-mechanics/01_motion_and_energy.md) | — |
+| 70S | — | [第一章　只在内部拨动一下，怎样得到场方程](msc-70-classical-field-variations/01_local_actions_and_compactly_supported_variations.md) | — |
 | 74A | — | [小应变、形变梯度和刚体运动](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) | — |
 | 74K | [Kirchhoff–Love 薄板能量与边界](mathematical-elasticity/32_kirchhoff_love_plate_energy_and_natural_boundaries.md) | — | — |
+| 74M | — | [第一章　间隙闭合时，哪个支点会开始承载](msc-74-elastic-contact-and-friction/01_normal_gap_and_reaction.md) | — |
 | 74R | — | [反平面裂纹尖端场](msc-74-mathematical-fracture-mechanics/01_antiplane_crack_tip_fields.md) | — |
 | 76A | — | [固定矩形守恒、连续性方程与速度散度](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
 | 76B | — | [常正密度的不可压缩质量守恒先修](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
+| 76T | — | [第一章　颗粒往下走，浓度变化为何可能往上走](msc-76-suspension-sedimentation/01_phase_balance_and_flux.md) | — |
 | 78A | — | [光程极小与平面界面折射](mathematical-optics/01_optical_paths_and_refraction.md) | — |
 | 80A | [一相 Stefan 熔化和潜热平衡](mathematical-thermodynamics/27_one_phase_stefan_melting_and_latent_heat_balance.md) | — | — |
 | 81P | — | [有限维状态及正交测量的数学基础](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md) | — |
+| 81T | — | [第一章　什么样的高斯场能跨过时间反射面](msc-81-free-scalar-quantum-fields/01_euclidean_covariance_and_reflection_positivity.md) | — |
 | 82B | — | [有限 Gibbs 分布与配分函数](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md) | — |
+| 83E | — | [第一章　沿底空间走一圈，圆纤维转过多少](msc-83-circle-reduction-in-kaluza-klein-geometry/01_circle_metrics_and_holonomy.md) | — |
 | 85A | — | [球对称质量与静水平衡](msc-85-stellar-structure/01_spherical_mass_and_hydrostatic_equilibrium.md) | — |
 | 86A | — | [水头与 Darcy 流动](msc-86-groundwater-flow/01_hydraulic_head_and_darcy_flow.md) | — |
 | 90C | — | [凸次梯度、最优性与求和条件](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md) | [光滑凸优化步长研究](optimization-and-variational-methods/FRONTIER.md) |
 | 91A | — | [有限零和博弈及 minimax 定理](mathematical-game-theory/01_finite_zero_sum_games.md) | — |
 | 91B | — | [位置计分规则](msc-91-social-choice-and-voting/01_positional_scoring.md) | — |
+| 91D | — | [第一章　合并单元会抹去多少差异](msc-91-mathematical-segregation/01_dissimilarity_and_aggregation.md) | — |
+| 91G | — | [第一章　有限信息树、自融资与二叉节点定价](msc-91-dynamic-asset-pricing/01_filtration_self_financing_and_binary_nodes.md) | — |
 | 92D | [中性 Wright–Fisher 漂变和固定](mathematical-biology/19_neutral_wright_fisher_drift_and_fixation.md) | — | — |
+| 92E | — | [第一章　从反应图到非负动力学](msc-92-chemical-reaction-networks/01_reaction_graph_and_invariant_states.md) | — |
 | 93B | — | [离散线性状态可达性](mathematical-control/01_linear_state_models_and_reachability.md) | — |
 | 93C | — | [离散切换与乘积增长](msc-93-switched-dynamical-systems/01_discrete_switching_and_product_growth.md) | — |
 | 93D | — | [公共范数与二次 Lyapunov 函数](msc-93-switched-dynamical-systems/02_common_norms_and_quadratic_lyapunov_functions.md) | — |
 | 94A | — | [熵的链式法则与有限条件独立](information-theory/03_chain_rules_and_finite_markov_relations.md) | — |
 | 94B | — | [坐标投影与码距](msc-94-erasure-correcting-codes/01_coordinate_projections_and_distance.md) | — |
+| 94C | — | [第一章　给定一处电势，哪些结点电压就能确定](msc-94-passive-linear-circuits/01_kirchhoff_node_equations_and_boundary_potentials.md) | — |
+| 94D | — | [第一章　同一张程度表怎样应对不同门槛](msc-94-fuzzy-relations-and-inference/01_graded_sets_and_cuts.md) | — |
 
 ## 已细化的首轮写作单位
 

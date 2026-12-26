@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 199 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 227 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -55,6 +55,10 @@
 - [序理论与格](ordered-sets-and-lattices/README.md)
 - [李代数表示论](representation-theory-of-lie-algebras/README.md)
 - [通用代数](universal-algebra/README.md)
+- [赋值环与 Prüfer 整环](msc-13-valuation-domains-and-pruefer-rings/README.md)
+- [Ore 扩张与非交换局部化](msc-16-ore-extensions-and-localization/README.md)
+- [Jordan 代数](msc-17-jordan-algebras/README.md)
+- [树上的群作用](msc-20-groups-acting-on-trees/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -99,6 +103,8 @@
 - [不确定性量化](uncertainty-quantification/README.md)
 - [验证数值计算](verified-numerics/README.md)
 - [外推与收敛加速](msc-65-extrapolation-and-convergence-acceleration/README.md)
+- [数值复分析](msc-65-numerical-complex-analysis/README.md)
+- [递推计算的稳定性与误差控制](msc-65-stable-recurrence-computation/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -111,6 +117,8 @@
 - [多复变函数与复几何入门](several-complex-variables/README.md)
 - [特殊函数](special-functions/README.md)
 - [样条理论](spline-theory/README.md)
+- [牛顿位势与容量](msc-31-newtonian-potential-and-capacity/README.md)
+- [求和方法与 Tauber 定理](msc-40-summability-and-tauberian-theorems/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -137,6 +145,7 @@
 - [差分方程与泛函方程](difference-and-functional-equations/README.md)
 - [数学均匀化](mathematical-homogenization/README.md)
 - [拓扑动力系统](topological-dynamics/README.md)
+- [延迟微分方程](msc-34-delay-differential-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -208,6 +217,14 @@
 - [粗糙路径与驱动方程](msc-60-rough-paths-and-driven-equations/README.md)
 - [线性模型与可估对比](msc-62-linear-models-and-estimable-contrasts/README.md)
 - [统计决策论](msc-62-statistical-decision-theory/README.md)
+- [正则结构基础](msc-60-regularity-structures-foundations/README.md)
+- [度量空间中的弱收敛](msc-60-weak-convergence-in-metric-spaces/README.md)
+- [代数统计](msc-62-algebraic-statistics/README.md)
+- [统计试验的比较](msc-62-comparison-of-statistical-experiments/README.md)
+- [曲线观测与函数数据分析](msc-62-functional-data-analysis/README.md)
+- [统计数表与有证分位数](msc-62-quantile-tables-and-certified-tails/README.md)
+- [统计图形与有限样本校准](msc-62-statistical-graphics-and-calibration/README.md)
+- [统计过程监测与控制图](msc-62-statistical-process-monitoring/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -218,6 +235,8 @@
 - [项重写理论](term-rewriting-theory/README.md)
 - [擦除纠正码](msc-94-erasure-correcting-codes/README.md)
 - [关系数据的数学基础](msc-68-relational-data-theory/README.md)
+- [有限状态搜索与启发式规划](msc-68-heuristic-search-and-planning/README.md)
+- [模糊关系与分级推断](msc-94-fuzzy-relations-and-inference/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -243,6 +262,7 @@
 - [变分不等式](variational-inequalities/README.md)
 - [社会选择与投票的数学](msc-91-social-choice-and-voting/README.md)
 - [离散切换动力系统](msc-93-switched-dynamical-systems/README.md)
+- [有限树上的动态资产定价](msc-91-dynamic-asset-pricing/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -273,6 +293,10 @@
 - [软物质数学](soft-matter-mathematics/README.md)
 - [反平面断裂力学的数学](msc-74-mathematical-fracture-mechanics/README.md)
 - [恒星结构的数学](msc-85-stellar-structure/README.md)
+- [经典场的变分与守恒](msc-70-classical-field-variations/README.md)
+- [弹性接触与干摩擦的数学](msc-74-elastic-contact-and-friction/README.md)
+- [自由标量量子场的数学](msc-81-free-scalar-quantum-fields/README.md)
+- [Kaluza–Klein 圆纤维约化的数学](msc-83-circle-reduction-in-kaluza-klein-geometry/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -290,3 +314,7 @@
 - [音乐的数学](mathematics-of-music/README.md)
 - [潮汐的数学](mathematics-of-tides/README.md)
 - [地下水流动的数学](msc-86-groundwater-flow/README.md)
+- [悬浮液沉降的数学](msc-76-suspension-sedimentation/README.md)
+- [分区与群组分离的数学](msc-91-mathematical-segregation/README.md)
+- [化学反应网络的数学](msc-92-chemical-reaction-networks/README.md)
+- [无源线性电路的数学](msc-94-passive-linear-circuits/README.md)

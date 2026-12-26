@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 199 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 227 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -55,6 +55,10 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Order Theory and Lattices](ordered-sets-and-lattices/README.md)
 - [Representation Theory of Lie Algebras](representation-theory-of-lie-algebras/README.md)
 - [Universal Algebra](universal-algebra/README.md)
+- [Valuation Domains and Prüfer Rings](msc-13-valuation-domains-and-pruefer-rings/README.md)
+- [Ore Extensions and Noncommutative Localization](msc-16-ore-extensions-and-localization/README.md)
+- [Jordan Algebras](msc-17-jordan-algebras/README.md)
+- [Groups Acting on Trees](msc-20-groups-acting-on-trees/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -99,6 +103,8 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Uncertainty Quantification](uncertainty-quantification/README.md)
 - [Verified Numerical Computation](verified-numerics/README.md)
 - [Extrapolation and Convergence Acceleration](msc-65-extrapolation-and-convergence-acceleration/README.md)
+- [Numerical Complex Analysis](msc-65-numerical-complex-analysis/README.md)
+- [Stable Recurrence Computation and Error Control](msc-65-stable-recurrence-computation/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -111,6 +117,8 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Introduction to Several Complex Variables and Complex Geometry](several-complex-variables/README.md)
 - [Special Functions](special-functions/README.md)
 - [Spline Theory](spline-theory/README.md)
+- [Newtonian Potential and Capacity](msc-31-newtonian-potential-and-capacity/README.md)
+- [Summability Methods and Tauberian Theorems](msc-40-summability-and-tauberian-theorems/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -137,6 +145,7 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Difference and Functional Equations](difference-and-functional-equations/README.md)
 - [Mathematical Homogenization](mathematical-homogenization/README.md)
 - [Topological Dynamics](topological-dynamics/README.md)
+- [Delay Differential Equations](msc-34-delay-differential-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -208,6 +217,14 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Rough Paths and Driven Equations](msc-60-rough-paths-and-driven-equations/README.md)
 - [Linear Models and Estimable Contrasts](msc-62-linear-models-and-estimable-contrasts/README.md)
 - [Statistical Decision Theory](msc-62-statistical-decision-theory/README.md)
+- [Foundations of Regularity Structures](msc-60-regularity-structures-foundations/README.md)
+- [Weak Convergence in Metric Spaces](msc-60-weak-convergence-in-metric-spaces/README.md)
+- [Algebraic Statistics](msc-62-algebraic-statistics/README.md)
+- [Comparison of Statistical Experiments](msc-62-comparison-of-statistical-experiments/README.md)
+- [Functional Data Analysis](msc-62-functional-data-analysis/README.md)
+- [Statistical Tables and Certified Quantiles](msc-62-quantile-tables-and-certified-tails/README.md)
+- [Statistical Graphics and Finite-Sample Calibration](msc-62-statistical-graphics-and-calibration/README.md)
+- [Statistical Process Monitoring and Control Charts](msc-62-statistical-process-monitoring/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -218,6 +235,8 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Term Rewriting Theory](term-rewriting-theory/README.md)
 - [Erasure-Correcting Codes](msc-94-erasure-correcting-codes/README.md)
 - [Mathematical Foundations of Relational Data](msc-68-relational-data-theory/README.md)
+- [Finite-State Search and Heuristic Planning](msc-68-heuristic-search-and-planning/README.md)
+- [Fuzzy Relations and Graded Inference](msc-94-fuzzy-relations-and-inference/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -243,6 +262,7 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Variational Inequalities](variational-inequalities/README.md)
 - [Mathematics of Social Choice and Voting](msc-91-social-choice-and-voting/README.md)
 - [Discrete Switched Dynamical Systems](msc-93-switched-dynamical-systems/README.md)
+- [Dynamic Asset Pricing on Finite Trees](msc-91-dynamic-asset-pricing/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -273,6 +293,10 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Soft Matter](soft-matter-mathematics/README.md)
 - [Mathematics of Antiplane Fracture Mechanics](msc-74-mathematical-fracture-mechanics/README.md)
 - [Mathematics of Stellar Structure](msc-85-stellar-structure/README.md)
+- [Variations and Conservation in Classical Fields](msc-70-classical-field-variations/README.md)
+- [Mathematics of Elastic Contact and Dry Friction](msc-74-elastic-contact-and-friction/README.md)
+- [Mathematics of Free Scalar Quantum Fields](msc-81-free-scalar-quantum-fields/README.md)
+- [Circle Reduction in Kaluza–Klein Geometry](msc-83-circle-reduction-in-kaluza-klein-geometry/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -290,3 +314,7 @@ This catalog lists 199 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Music](mathematics-of-music/README.md)
 - [Mathematics of Tides](mathematics-of-tides/README.md)
 - [Mathematics of Groundwater Flow](msc-86-groundwater-flow/README.md)
+- [Mathematics of Suspension Sedimentation](msc-76-suspension-sedimentation/README.md)
+- [Mathematics of Partition and Group Segregation](msc-91-mathematical-segregation/README.md)
+- [Mathematics of Chemical Reaction Networks](msc-92-chemical-reaction-networks/README.md)
+- [Mathematics of Passive Linear Circuits](msc-94-passive-linear-circuits/README.md)
