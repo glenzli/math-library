@@ -1988,3 +1988,96 @@ $$
 $s=\sqrt{0.1}\approx0.31623$，$\alpha_*=(1-s)/(1+s)\approx0.51949$。一般比较条件要求 $0.9(1+2\alpha)<1$，即 $\alpha<1/18\approx0.05556$，显然不允许该参数。但这个条件来自对真实二步误差使用三角不等式，忽略了相减的两项之间可能的相消；对称二次模型有精确标量递推，定理37.2给真正的渐近谱半径 $1-\sqrt{0.1}<1$，因此确实稳定。比较条件的失败只是该保守证明不能认证，而非实际不稳定的证据。
 
 </div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$x_{k+1}=(1-\alpha)x_k+\alpha(-x_k)=(1-2\alpha)x_k$，故 $x_k=(1-2\alpha)^k x_0$，残差 $r_k=2|1-2\alpha|^k|x_0|$。当 $0<\alpha<1$ 时 $|1-2\alpha|<1$，趋于零；$\alpha=0$ 时原地不动，$\alpha=1$ 时正负值交替，非零初始点不收敛。$\alpha=1/2$ 时一次迭代到零。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$S_n=(n+1)/4$，所以
+$$
+ r_n\le\frac{2\operatorname{dist}(x_0,F)}{\sqrt{n+1}}.
+$$
+这是适用于任意该类映射、任意初值的统一非渐近上界。对于固定映射和固定初值，命题38.4还给 $\sqrt n\,r_n\to0$（平方残差可和且单调），也就是这一固定序列的实际渐近系数趋零；但没有得到对全类一致的更小幂次。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+每项 $\alpha_k(1-\alpha_k)=(k+1)/(k+2)^2\ge1/[2(k+2)]$，故和发散。由积分比较，
+$$
+ S_n\ge\frac12\sum_{k=0}^n\frac1{k+2}
+       \ge\frac12\log\frac{n+3}{2}.
+$$
+所以
+$r_n\le\sqrt{2/\log((n+3)/2)}\operatorname{dist}(x_0,F)$。
+该上界趋零，从而满足弱收敛定理；其速度估计比固定中间松弛参数更慢。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+直接迭代时 $x_k=R_{\pi/2}^k x_0$，范数始终 $\|x_0\|>0$，残差为 $\|x_k-R_{\pi/2}x_k\|=\sqrt2\|x_0\|$（位移正交的两项平方相加）。序列以四个不同点周期重复，没有唯一聚点，而唯一不动点为零。此时 $\sum \alpha_k(1-\alpha_k)=0$，无有效平方下降，从而定理38.6的条件不成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+把 $S=(I+T)/2$ 代入超松弛，得到 $\alpha=\lambda/2=3/4$，仍在 $(0,1)$ 内，且 $\alpha(1-\alpha)=3/16$ 每步相同，和发散。又 $\|x-Sx\|=r(x)/2$，故
+$$
+ \|x_n-Sx_n\|\le
+ \frac12\frac{\operatorname{dist}(x_0,F)}{\sqrt{(n+1)3/16}}
+ =\frac{2\,\operatorname{dist}(x_0,F)}{\sqrt{3(n+1)}} .
+$$
+这里 $F=\operatorname{Fix}T=\operatorname{Fix}S$；虽然原来的 $\lambda$ 超过一，有效凸组合系数未超过一，因此定理仍适用。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$r(x)=\|x-P_Fx\|=\operatorname{dist}(x,F)$ 按投影定义成立，故 $\kappa=1$。若 $F$ 是闭线性子空间，将 $x_0=p+u$ 分解为 $p=P_Fx_0$ 和 $u\in F^\perp$，则 $x_k=p+(1-\alpha)^ku$，所以 $d_k=(1-\alpha)^kd_0$。通用界取 $\gamma=\alpha(1-\alpha)$ 得 $q^2=1-\alpha(1-\alpha)$；而精确因子平方 $(1-\alpha)^2$ 比该界小 $\alpha>0$，说明通用界可保守。直接使用投影的额外正交性则更锋利。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+对指定不动点 $p$，(38.2) 给 $\|x_k-p\|\le\|x_0-p\|$。若初值在闭球内，则全部轨道仍在该闭球，局部误差界每一步都适用。固定 $\alpha=1/2$ 时 $\gamma=1/4$，取允许增大的 $\kappa\ge1$，有 $q=\sqrt{1-1/(4\kappa^2)}$。因此定理39.1–39.2均可在该局部球内使用。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+$2\sin(\theta/2)=2\sin(\pi/6)=1$，故 $r(x)=\|x\|$，最佳误差界常数 $\kappa=1$。$\alpha=1/2$ 下复数步因子模为 $\cos(\pi/6)=\sqrt3/2$，因此 $r_n/\|x_0\|=(\sqrt3/2)^n$。在该旋转例中，(39.3) 的距离因子也取同一数，因为 $\gamma=1/4,\kappa=1$，所以距离估计恰好取等号。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+对 $x\ne0$，$T'(x)=1/(1+|x|)^2$，在零处导数也为一，故由中值定理非扩张。若 $T(x)=x$，非零 $x$ 可约去给 $1/(1+|x|)=1$，矛盾；所以 $F=\{0\}$。对 $x>0$ 有 $r(x)=x^2/(1+x)$，而距 $F$ 是 $x$，比值 $(1+x)/x$ 在零右侧发散，不存在局部有限误差界。
+
+当 $\alpha=1/2$ 时
+$$
+ x_{k+1}=x_k-\frac{x_k^2}{2(1+x_k)}
+         =x_k\frac{2+x_k}{2(1+x_k)} .
+$$
+正初值使所有迭代严格正且下降，极限 $L\ge0$ 由递推连续性满足 $L^2/[2(1+L)]=0$，所以 $L=0$。再计算
+$$
+ \frac1{x_{k+1}}-\frac1{x_k}=\frac1{2+x_k}\to\frac12.
+$$
+求和并除以 $k$，由 Cesàro 平均得 $(1/x_k)/k\to1/2$，故 $k x_k\to2$。这个例子的距离按倒数下降而非几何下降，与缺少局部误差界相符。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+对固定非零旋转，$\sigma_\theta=|\cos(\theta/2)|<1$，所以 $r_n=2|\sin(\theta/2)|\sigma_\theta^n\|x_0\|$ 的几何衰减压过 $\sqrt n$ 的增长，乘积趋零（若 $\sigma=0$ 则一步后为零）。达到 (39.7) 的角度可取 $\theta_n=2\arcsin(1/\sqrt{n+1})$，它随 $n$ 趋零。对该逐步选取的映射族和单位初值，$\sqrt n r_n\to2e^{-1/2}>0$。故固定每个 $\theta$ 后取 $n$ 极限与先取所有 $\theta$ 上的最坏值不是同一个结论，一致的小 $o$ 不成立。
+
+</div>

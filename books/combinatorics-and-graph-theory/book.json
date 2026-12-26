@@ -2294,6 +2294,96 @@
       "file": "454_huang_sensitivity_theorem_and_polynomial_relations.md"
     },
     {
+      "id": "randomized-query-complexity-and-yao-minimax",
+      "title": "第四百五十五章　随机查询复杂度与 Yao 极小极大原理：允许少量错误是否能省掉大量输入查询？",
+      "file": "455_randomized_query_complexity_and_yao_minimax.md"
+    },
+    {
+      "id": "approximate-degree-and-chebyshev-or-polynomials",
+      "title": "第四百五十六章　近似多项式次数与 Chebyshev 型 OR 近似：为什么低次连续曲线能够逼近离散决定？",
+      "file": "456_approximate_degree_and_chebyshev_or_polynomials.md"
+    },
+    {
+      "id": "communication-rectangles-rank-and-fooling-sets",
+      "title": "第四百五十七章　通信复杂性、组合矩形与秩下界：输入分散在两个人手里时至少需要传输多少比特？",
+      "file": "457_communication_rectangles_rank_and_fooling_sets.md"
+    },
+    {
+      "id": "randomized-communication-discrepancy-and-hadamard",
+      "title": "第四百五十八章　随机通信、矩形差异与 Hadamard 内积函数：为何有些关系可以短消息随机检查而另一些不行？",
+      "file": "458_randomized_communication_discrepancy_and_hadamard.md"
+    },
+    {
+      "id": "nondeterministic-communication-rectangle-covers",
+      "title": "第四百五十九章　非确定性通信、矩形覆盖与双颜色协议：给出短证书是否一定意味着可以短通信？",
+      "file": "459_nondeterministic_communication_rectangle_covers.md"
+    },
+    {
+      "id": "karchmer-wigderson-formula-games-and-leaf-lower-bounds",
+      "title": "第四百六十章　Karchmer–Wigderson 公式游戏与叶复杂度：计算过程的逻辑深度为何可以化为两方寻找差异坐标？",
+      "file": "460_karchmer_wigderson_formula_games_and_leaf_lower_bounds.md"
+    },
+    {
+      "id": "nonnegative-rank-and-rectangle-factorizations",
+      "title": "第四百六十一章　非负矩阵秩、矩形分解与概率混合：为什么有时普通低秩仍不是可行的分解？",
+      "file": "461_nonnegative_rank_and_rectangle_factorizations.md"
+    },
+    {
+      "id": "slack-matrix-factorization-and-extension-complexity",
+      "title": "第四百六十二章　多面体松弛矩阵分解与线性扩展复杂度：投影之前的高维表示能省下多少不等式？",
+      "file": "462_slack_matrix_factorization_and_extension_complexity.md"
+    },
+    {
+      "id": "layered-path-flow-and-parity-polytope-extended-formulations",
+      "title": "第四百六十三章　分层路径流、动态规划与奇偶多面体：如何避免枚举所有可行的二进制向量？",
+      "file": "463_layered_path_flow_and_parity_polytope_extended_formulations.md"
+    },
+    {
+      "id": "disjunctive-convex-hulls-and-scaled-polyhedra",
+      "title": "第四百六十四章　析取凸包与缩放多面体：怎样用线性变量表示必须在若干情形中择一的约束？",
+      "file": "464_disjunctive_convex_hulls_and_scaled_polyhedra.md"
+    },
+    {
+      "id": "bipartite-stable-set-polytope-and-weighted-vertex-cover",
+      "title": "第四百六十五章　二部图稳定集多面体与加权顶点覆盖：什么时候只检查每条边就已经足够？",
+      "file": "465_bipartite_stable_set_polytope_and_weighted_vertex_cover.md"
+    },
+    {
+      "id": "odd-cycle-stable-set-polytope-and-integer-rounding-cuts",
+      "title": "第四百六十六章　奇圈稳定集多面体与整数舍入割：怎样利用整数性排除边约束留下的分数解？",
+      "file": "466_odd_cycle_stable_set_polytope_and_integer_rounding_cuts.md"
+    },
+    {
+      "id": "fractional-matching-half-integrality-and-odd-cycle-rounding",
+      "title": "第四百六十七章　分数匹配的半整数极点与奇圈舍入：局部度约束允许哪些分数结构？",
+      "file": "467_fractional_matching_half_integrality_and_odd_cycle_rounding.md"
+    },
+    {
+      "id": "matching-polytope-odd-cuts-and-contraction-proof",
+      "title": "第四百六十八章　匹配多面体的奇割、收缩与凸分解：所有奇集限制为什么恰好刻画整数匹配？",
+      "file": "468_matching_polytope_odd_cuts_and_contraction_proof.md"
+    },
+    {
+      "id": "minimum-odd-terminal-cuts-and-matching-separation",
+      "title": "第四百六十九章　最小奇终端割与匹配奇集约束的分离：指数多个不等式如何避免逐一检查？",
+      "file": "469_minimum_odd_terminal_cuts_and_matching_separation.md"
+    },
+    {
+      "id": "matching-duality-and-laminar-odd-cut-certificates",
+      "title": "第四百七十章　完美匹配对偶与层状奇割证书：指数多个奇割乘子为什么仍能整理成嵌套结构？",
+      "file": "470_matching_duality_and_laminar_odd_cut_certificates.md"
+    },
+    {
+      "id": "integral-polymatroid-intersection-and-tight-set-chains",
+      "title": "第四百七十一章　整数多拟阵交与紧集链：为什么两套次模约束能保持交集的整数性？",
+      "file": "471_integral_polymatroid_intersection_and_tight_set_chains.md"
+    },
+    {
+      "id": "polymatroid-intersection-minmax-and-threshold-duality",
+      "title": "第四百七十二章　多拟阵交的最小最大公式与双链价格：怎样把所有子集乘子压缩成一个最优划分？",
+      "file": "472_polymatroid_intersection_minmax_and_threshold_duality.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

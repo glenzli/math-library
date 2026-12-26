@@ -43,6 +43,24 @@
 35. [矩阵因子的 Jones 投影、基本构造与指数](35_matrix_factor_jones_projection_and_finite_index.md)
 36. [矩阵 Jones 塔与 Temperley–Lieb 关系](36_finite_matrix_jones_tower_and_temperley_lieb_relations.md)
 37. [只给代数运算和范数，怎样重新得到算子](37_abstract_cstar_positivity_and_gelfand_naimark.md)
+38. [没有单位时，怎样逼近单位并计算商范数](38_approximate_identities_and_closed_ideals.md)
+39. [正元的压缩怎样确定一个遗传子代数](39_hereditary_subalgebras_and_positive_compression.md)
+40. [一个正元何时能给全代数提供逼近单位](40_strictly_positive_elements_and_sigma_unitality.md)
+41. [哪些外部算子能同时在左右乘回原代数](41_multiplier_algebras_and_extension_of_representations.md)
+42. [怎样只用原代数来检测乘子收敛](42_strict_topology_and_bounded_multiplier_limits.md)
+43. [扩张怎样由商到冠代数的一张映射重建](43_corona_algebras_and_busby_extensions.md)
+44. [怎样把完全正映射还原成表示后的压缩](44_stinespring_dilation_and_multiplicative_domain.md)
+45. [一个完全正映射怎样测量另一个的份额](45_completely_positive_order_and_radon_nikodym.md)
+46. [只规定一部分观测量，怎样把完全正映射延拓出去](46_operator_systems_and_arveson_extension.md)
+47. [怎样用条件期望刻画内射算子代数](47_injectivity_and_conditional_expectations.md)
+48. [把两个代数放在一起，为什么会有两种张量范数](48_spatial_and_maximal_cstar_tensor_norms.md)
+49. [有限矩阵逼近怎样消掉两种张量范数的差](49_completely_positive_approximation_and_nuclearity.md)
+50. [先取商还是先张量，什么时候得到同一个代数](50_tensor_quotients_and_exactness.md)
+51. [有限窗口怎样逼近离散群的平移算子](51_discrete_group_cstar_algebras_and_folner_approximation.md)
+52. [弱闭代数为什么能取任意投影上确界](52_projection_lattices_supports_and_polar_decomposition.md)
+53. [弱闭理想为什么一定切出一个中心分量](53_central_support_and_closed_von_neumann_ideals.md)
+54. [两个投影怎样在中心分量上比较大小](54_murray_von_neumann_projection_comparison.md)
+55. [投影能装下自己的一部分，什么才叫无限](55_projection_schroeder_bernstein_and_infinite_projections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -71,3 +89,21 @@
 第三十三章用非周期路径压缩证明有出口条件下的 Cuntz–Krieger 唯一性；第三十四章给出有限无汇图代数的简单性判据，并在任一非零遗传子代数中构造真无限投影。
 
 第三十五章从迹正交投影求矩阵因子的基本构造及两种指数；第三十六章将迭代写成张量塔，逐个坐标验证 Temperley–Lieb 关系与 Markov 迹递推。
+
+第三十八章用连续函数演算构造双侧逼近单位，并给出闭理想的商范数公式；第三十九章以夹乘刻画遗传子代数，区分正元生成的范数闭包与它在表示空间里的支撑。
+
+第四十章用严格正元刻画可数逼近单位，并给出正泛函与表示的检测方式；第四十一章通过双中心化子构造乘子代数，再延拓任意非退化表示。
+
+第四十二章用两侧理想范数定义乘子的严格拓扑；第四十三章从冠代数中的 Busby 映射重建扩张，并用 Fredholm 指数排除 Toeplitz 扩张的星同态分裂。
+
+第四十四章由矩阵正性构造 Stinespring 最小膨胀与乘法域；第四十五章用膨胀的交换子刻画完全正序，并区分纯映射和含幺凸集的极端点。
+
+第四十六章用矩阵级压缩和 Hahn–Banach 证明 Arveson 延拓；第四十七章通过含幺完全正投影得到条件期望，并刻画算子系统意义的内射性。
+
+第四十八章比较空间实现与交换实现的最小、最大张量范数；第四十九章证明两种张量下的完全正范数控制，并从有限矩阵逼近推出核性。
+
+第五十章计算最大张量积的商，追踪最小张量核并证明核性推出正合性；第五十一章用 Følner 窗口比较离散群全与约化范数，并显式给出完全正矩阵逼近。
+
+第五十二章在弱闭代数中构造投影格、支撑和极分解；第五十三章以中心支撑比较两角，并区分弱闭理想的中心块与弱闭遗传子代数的一般角。
+
+第五十四章用中心支撑证明 von Neumann 投影比较；第五十五章拼接两次单向比较，并区分有限、无限和真无限投影。

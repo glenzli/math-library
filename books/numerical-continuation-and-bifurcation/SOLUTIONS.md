@@ -1489,3 +1489,84 @@ $\beta=1,R=1/2$；耦合修正 $B_{12}RB_{21}=\operatorname{diag}(2,0)$，故 $H
 $\epsilon/(g_0-2\epsilon)\le(1/5)/(2-2/5)=1/8$，故 $\|w\|\le\|v\|/8$，且 $v\ne0$ 因原向量归一。平方后代入 $\|v\|^2=1-\|w\|^2$ 得 $65\|w\|^2\le1$，所以 $\|w\|\le1/\sqrt{65}$。比仅用 $\|v\|\le1$ 得到的 $1/8$ 稍紧。
 
 </div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+由迹与差得到 $b=2,x=2,y=3$，故 $r=\sqrt{13}$，谱值为 $2\pm\sqrt{13}$。代 (30.3)，最大谱投影为
+$$
+ P_+=\frac12\begin{pmatrix}
+ 1+2/\sqrt{13}&3/\sqrt{13}\\
+ 3/\sqrt{13}&1-2/\sqrt{13}
+ \end{pmatrix}.
+$$
+它对称、迹为一且平方为自身，因为 $T(2,3)^2=13I$；故确为一维正交投影。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+初始二重值 $\lambda_0=2$，外部值为五。用 (30.5)，两个压缩导数分别是 $\operatorname{diag}(1,-1)$ 与 $\begin{pmatrix}1&1\\1&1\end{pmatrix}$，即 $T(1,0)$ 和 $I+T(0,1)$。因此 $J=I_2$、$Db(0)u=t$。由 (30.7) 得
+$$
+ \lambda_\pm(s,t)=2+t\pm\sqrt{s^2+t^2}+O(s^2+t^2).
+$$
+该展开对所有趋向原点的方向统一，第三坐标耦合不进入一阶。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+令 $h=\|u\|$，$J=\operatorname{diag}(2,1)$ 的奇异值为一、二。故
+$h-3h^2\le \|F(u)\|\le2h+3h^2$。当 $0<h\le1/6$，有 $3h^2\le h/2$，从而 $h/2\le\|F(u)\|\le5h/2$。谱隙是 $2\|F(u)\|$，乘二即得所需严格正的下界与上界。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+此时 $F(s,t)=(s^2,t)$，故 $F=0$ 等价于 $s=t=0$，重谱点孤立；导数 $J=\begin{pmatrix}0&0\\0&1\end{pmatrix}$ 为奇异矩阵。沿 $u=(s,0)$ 非零趋于原点时，谱隙为 $2s^2$，与 $\|u\|=|s|$ 的比值为 $2|s|\to0$。因此任何固定 $c>0$ 的统一线性下界都不成立。孤立重合与横截条件的差别正在分裂的阶数。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+由 (30.8)，$Db(0)v=1-3=-2$，$\|Jv\|=\sqrt{4+1}=\sqrt5$，最大谱值沿 $v$ 的单侧导数为 $-2+\sqrt5$。沿 $-v$ 则是 $2+\sqrt5$。两导数之和 $2\sqrt5$ 非零，而如果存在 Fréchet 导数，则线性性要求两者和为零，因此原点不可微。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+取连续抬角 $\theta(a)=4\pi a$，由 (31.1) 最大特征向量为 $(\cos(2\pi a),\sin(2\pi a))^{\mathsf T}$。抬角总增量为 $4\pi$，绕数 $w=2$，终点向量为自身，符号 $(-1)^2=+1$。绕数二和零的闭路径虽然不同，这个符号指标只记录绕数的奇偶性。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+写 $z(a)=J(\cos(2\pi a),\sin(2\pi a))^{\mathsf T}$，$J=\operatorname{diag}(2,-3)$。用非奇异矩阵族 $\operatorname{diag}(2-v,-3+2v)$，$0\le v\le1$，给出从 $J$ 到 $\operatorname{diag}(1,-1)$ 的非零闭路径同伦。后一路径的抬角为 $-2\pi a$，所以原路径绕数为 $-1$；最大特征线连续单位向量终点为初值的相反数。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+取 $z^{(v)}(a)=(2+(1-v)\cos(2\pi a),(1-v)\sin(2\pi a))$。第一个坐标始终至少为一，所以整族路径非零、各自闭合；$v=1$ 为常值 $(2,0)$，绕数零。由引理31.2，原路径绕数也是零，故终点符号 $+1$。虽然参数曲线为圆形，其是否围住无迹坐标的零点才是关键。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+取直线同伦 $z^{(v)}=z_0+v(z_1-z_0)$，$0\le v\le1$。反三角不等式给 $\|z^{(v)}(a)\|\ge2-v/2\ge3/2>0$，每个 $v$ 的路径亦首尾闭合，故引理31.2给绕数相同。定理31.3的符号只由绕数奇偶决定，故两条对应无迹对称矩阵路径的最大、最小实特征线都具有相同的终点符号。加任意连续闭合标量部分亦不改变结果。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+前三个内积均为 $\cos(\pi/4)=1/\sqrt2>0$，最后一个为 $\cos(3\pi/4)=-1/\sqrt2<0$，于是乘积 $S=-1$。正谱投影为
+$$
+ P(a)=\tfrac12[I+T(\cos(2\pi a),\sin(2\pi a))].
+$$
+其导数是 $\pi T(-\sin(2\pi a),\cos(2\pi a))$，故由 (30.1) 的平方关系知算子范数为 $\pi$。每段长度为 $1/4$，有 $\pi/4<1$，定理31.4的采样证书成立，离散乘积必是真实连续路径的终点符号。
+
+</div>

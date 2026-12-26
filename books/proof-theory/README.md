@@ -63,6 +63,20 @@
 55. [从归结反证抽取插值电路：证明中的每一步究竟贡献什么](55_resolution_interpolation_and_monotone_circuits.md)
 56. [一阶单后件相继式怎样逐步消去切](56_gentzen_cut_elimination_for_single_succedent_sequents.md)
 57. [经典一阶消切怎样留下有限见证](57_classical_single_sided_first_order_cut_elimination.md)
+58. [经典证明搬进直觉主义以后，结论要改成什么](58_godel_gentzen_negative_translation.md)
+59. [什么时候能从直觉主义证明里读出一支和一个见证](59_harrop_disjunction_and_existence_extraction.md)
+60. [一棵无切证明到底读了哪些 Horn 实例](60_horn_forward_closures_and_cut_free_certificates.md)
+61. [一条全称引理能省下多少证明节点](61_quantified_cuts_and_exponential_horn_proof_size.md)
+62. [判断有限个闭等式，只需要记录哪些项](62_finite_congruence_closure_and_ground_equality.md)
+63. [等式与 Horn 规则怎样轮流触发](63_ground_horn_equality_and_joint_closure.md)
+64. [项可以无限多，哪一步仍能给出有限证据](64_universal_horn_finite_stages_and_term_quotients.md)
+65. [有一个对象，什么时候就能写出一个项](65_initial_term_models_and_positive_existential_witnesses.md)
+66. [把闭公式拆到文字以后，怎样检查相等的项](66_ground_tableaux_with_congruence_certificates.md)
+67. [只在公共常量处重合，两份模型还能拼起来吗](67_constant_diagram_amalgamation_and_interpolation.md)
+68. [可以拼合的不只是公共常量，还有它们造出的项](68_common_term_amalgamation_with_functions.md)
+69. [无限公共项图，为什么总有有限一层足以分开](69_finite_depth_ground_interpolation.md)
+70. [无切树如何逐节点写出极性插值式](70_cut_free_lyndon_interpolants_for_classical_proofs.md)
+71. [直觉主义消去蕴涵时，为什么要交换一次左右](71_maehara_interpolation_for_intuitionistic_proofs.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -113,3 +127,17 @@
 第五十二章以有穷逻辑深度的单公式 omega 树刻画标准自然数真理，并说明递归析取选择的障碍；第五十三章用公平有限队列的保留式相继式构造递归规范树，由真公式下降证明良基性。
 
 第五十四章用真值拼接给经典命题极性插值的两种极端范式；第五十五章沿归结证明图抽取共享布尔电路，并在共同变量极性相反时保持单调门结构。
+
+第五十八章逐条搬运经典一阶规则，说明负翻译在保留经典真值时怎样改变析取和存在后件。第五十九章用 Harrop 前提限制可遇到的左规则，从未翻译的直觉主义结论抽取一支证明和实际见证。
+
+第六十章用确定 Horn 规则的正向闭包核对无切证明真正读取的闭实例；第六十一章以二叉规则族对照无量词切的实例下界与有全称切的线性节点构造。
+
+第六十二章用子项封闭表构造最小同余及同一有限反模型；第六十三章把这个同余与闭 Horn 事实联合起来，逐项检查函数、关系与禁止规则。
+
+第六十四章用有限深度的递增闭包接成全称 Horn 的闭项模型；第六十五章用闭项模型的唯一同态从正存在结论读出见证、析取支及有限实例证据。
+
+第六十六章在闭解析表末端用同余合并验证等号和带相等参数的关系冲突；第六十七章通过公共常量图的有限拼合构造无正元函数闭式的插值。
+
+第六十八章用公共闭项生成的部分对齐带函数的模型并给出深度下界；第六十九章从闭文字紧致性找出有限分离层，构造含未解释函数的闭式插值。
+
+第七十章沿经典无切树构造带正负极性限制的插值式；第七十一章用单后件的分组归纳，在蕴涵左规则中交换前件方向，得到直觉主义的同类构造。

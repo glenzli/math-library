@@ -159,6 +159,16 @@
       "title": "第二十九章　从累积替换收益的正部出发，怎样构造匹配过程并证明有限相关均衡存在"
     },
     {
+      "id": "blackwell-convex-set-approachability-and-projection",
+      "file": "30_blackwell_convex_set_approachability_and_projection.md",
+      "title": "第三十章　有限向量博弈的可接近性：将长期平均向量推向一个闭凸集"
+    },
+    {
+      "id": "vector-approachability-residual-certificates-and-orthant-regret",
+      "file": "31_vector_approachability_residual_certificates_and_orthant_regret.md",
+      "title": "第三十一章　半空间条件只近似满足时怎样处理误差，以及遗憾向量为什么可被推入负正交体"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

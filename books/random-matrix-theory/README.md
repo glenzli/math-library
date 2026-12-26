@@ -47,6 +47,24 @@
 37. [第三十七章　Jacobi 谱一个区间里有几个根，两端的最近根又如何变化](37_jacobi_counting_determinants_and_joint_hard_edges.md)
 38. [第三十八章　许多无关方向中，为什么也会找到一对很相似的方向](38_maximum_null_correlations_and_poisson_exceedances.md)
 39. [第三十九章　维数和列数同时增长，最大相关在哪里发生相变](39_high_dimensional_correlation_extremes_and_phase_transitions.md)
+40. [第四十章　独立方向的相关矩阵：体积与密度怎样逐列算出](40_spherical_correlation_matrix_density_and_gram_volume.md)
+41. [第四十一章　把每列拉到同样长，谱会变多少](41_correlation_spectrum_under_column_normalization.md)
+42. [第四十二章　矩形高斯阵的极端奇异值：两次比较，各管一端](42_gaussian_rectangular_singular_value_comparison.md)
+43. [第四十三章　标准化后最外侧的特征值：谱边与条件数](43_sharp_correlation_spectral_edges_and_conditioning.md)
+44. [第四十四章　逆协方差的一个方向：把其他列投影掉还剩什么](44_inverse_covariance_directional_pivots.md)
+45. [第四十五章　逆迹的波动：离方阵只差几行时还会稳定吗](45_inverse_wishart_trace_fluctuations_and_small_gaps.md)
+46. [第四十六章　GUE 的预解式：一个精确方程与一次虚部增益](46_gue_resolvent_loop_equation_and_ward_bound.md)
+47. [第四十七章　从平滑谱到缩小区间：GUE 的介观计数](47_gue_mesoscopic_counts_from_resolvent.md)
+48. [第四十八章　行列式核再压一次方差：能数到多短的区间](48_gue_determinantal_resolvent_and_near_microscopic_counts.md)
+49. [第四十九章　半圆谱边的缩窗：从平方根密度数回特征值](49_gue_soft_edge_mesoscopic_counts.md)
+50. [第五十章　把高斯矩阵压到三条线：哪些独立性仍在](50_gaussian_tridiagonal_reduction_and_interlacing.md)
+51. [第五十一章　用特征值和首坐标作变量：一般 β 的 Hermite 系综](51_beta_hermite_tridiagonal_spectral_coordinates.md)
+52. [第五十二章　矩形高斯阵的双对角化：一列和一行轮流消去](52_gaussian_bidiagonal_reduction_and_gram_matrices.md)
+53. [第五十三章　把双对角自由度延伸到任意正参数：Laguerre 谱和最小点](53_beta_laguerre_bidiagonal_hard_edge.md)
+54. [第五十四章　把三对角系数冻结，半圆律还在吗](54_beta_hermite_frozen_tridiagonal_semicircle.md)
+55. [第五十五章　双对角 Gram 的整体谱：由局部反正弦分布拼成 MP 律](55_beta_laguerre_arcsine_mixture_mp_law.md)
+56. [第五十六章　多项式谱迹的波动：从有限闭路到高斯极限](56_beta_hermite_polynomial_trace_gaussian_limits.md)
+57. [第五十七章　换成 Chebyshev 多项式，谱迹波动为什么彼此独立](57_chebyshev_diagonalization_of_trace_fluctuations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -85,3 +103,21 @@
 第三十六章从双复 Wishart 和随机子空间投影得到复 Jacobi 密度及行列式独立 Beta 乘积。第三十七章推导精确谱计数矩行列式，并在均匀端权下给出双边距的联合分布和独立极限。
 
 第三十八章用独立球面方向的森林条件独立与固定阶图计数，证明最大绝对相关的稀少超阈 Poisson 极限，并推出固定维数的 Weibull 标尺。第三十九章由精确尾积分误差界统一导出次指数、指数和超指数列数增长下的相变与涨落，区分对数变换与二次近似的条件。
+
+第四十章逐列求实球面 Gram 矩阵的独立 Beta 体积分解与联合相关密度。第四十一章用逐特征值比较与球面网区分列长度的集中、算子范数的收缩和整体相关谱律。
+
+第四十二章通过两类高斯比较得到矩形高斯阵最外侧奇异值的非渐近期望及概率界；第四十三章把这些界与整体谱律合用，证明样本相关矩阵的精确谱边，并区分普通条件数与正谱条件数。
+
+第四十四章从回归残差得到固定方向的逆协方差枢轴、矩门槛和精确偏差校正。第四十五章由两个残差共享的角度计算逆迹方差，区分比例缺口、增长缺口和固定缺口，说明可逆性并不保证逆谱统计稳定。
+
+第四十六章由 Hermitian 高斯坐标分部积分导出 GUE 精确回路方程，并以 Ward 恒等式和高斯 Poincaré 控制中心化误差。第四十七章将虚部因子用于选根与缩窗去平滑，证明宽于 $n^{-2/3}$ 的介观区间计数。
+
+第四十八章将 Hermite 投影核的复方差界代入回路方程，把体内缩窗推进到任意发散数量的平均间距。第四十九章用软边平方根衰减改进局部期望和去平滑估计，得到 $n\ell^{3/2}$ 归一化下的真实边缘计数。
+
+第五十章以条件不变性证明 GOE/GUE 独立三对角表示，并用特征多项式递推得到严格交错。第五十一章构造 Jacobi 谱权重坐标，经由矩映射求两个 Jacobian，导出一般正参数的 Hermite 特征值密度与独立 Dirichlet 权重。
+
+第五十二章以条件高斯不变性将实、复矩形阵谱化为独立双对角变量。第五十三章经 Cholesky 与谱权重 Jacobian 构造一般正参数的 Laguerre 系综，并求出零端幂权消失时最小点与平移谱的精确独立分解。
+
+第五十四章使用卡方集中与慢变三对角闭路，得到一般正参数 Hermite 模型的半圆律和谱边。第五十五章冻结 Laguerre 双对角因子，以局部反正弦混合的柯西变换识别 MP 律，并将两个确定谱边转移给随机矩阵。
+
+第五十六章将一般参数 Hermite 的多项式迹波动化成局部一次项，对精确中心化的统计证明联合高斯极限。第五十七章用两权正交多项式对角化协方差，得到独立的 Chebyshev 模态和方差公式。

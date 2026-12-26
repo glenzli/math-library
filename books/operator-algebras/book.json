@@ -199,6 +199,96 @@
       "title": "第三十七章　只给代数运算和范数，怎样重新得到算子"
     },
     {
+      "id": "approximate-identities-and-closed-ideals",
+      "file": "38_approximate_identities_and_closed_ideals.md",
+      "title": "第三十八章　没有单位时，怎样逼近单位并计算商范数"
+    },
+    {
+      "id": "hereditary-subalgebras-and-positive-compression",
+      "file": "39_hereditary_subalgebras_and_positive_compression.md",
+      "title": "第三十九章　正元的压缩怎样确定一个遗传子代数"
+    },
+    {
+      "id": "strictly-positive-elements-and-sigma-unitality",
+      "file": "40_strictly_positive_elements_and_sigma_unitality.md",
+      "title": "第四十章　一个正元何时能给全代数提供逼近单位"
+    },
+    {
+      "id": "multiplier-algebras-and-extension-of-representations",
+      "file": "41_multiplier_algebras_and_extension_of_representations.md",
+      "title": "第四十一章　哪些外部算子能同时在左右乘回原代数"
+    },
+    {
+      "id": "strict-topology-and-bounded-multiplier-limits",
+      "file": "42_strict_topology_and_bounded_multiplier_limits.md",
+      "title": "第四十二章　怎样只用原代数来检测乘子收敛"
+    },
+    {
+      "id": "corona-algebras-and-busby-extensions",
+      "file": "43_corona_algebras_and_busby_extensions.md",
+      "title": "第四十三章　扩张怎样由商到冠代数的一张映射重建"
+    },
+    {
+      "id": "stinespring-dilation-and-multiplicative-domain",
+      "file": "44_stinespring_dilation_and_multiplicative_domain.md",
+      "title": "第四十四章　怎样把完全正映射还原成表示后的压缩"
+    },
+    {
+      "id": "completely-positive-order-and-radon-nikodym",
+      "file": "45_completely_positive_order_and_radon_nikodym.md",
+      "title": "第四十五章　一个完全正映射怎样测量另一个的份额"
+    },
+    {
+      "id": "operator-systems-and-arveson-extension",
+      "file": "46_operator_systems_and_arveson_extension.md",
+      "title": "第四十六章　只规定一部分观测量，怎样把完全正映射延拓出去"
+    },
+    {
+      "id": "injectivity-and-conditional-expectations",
+      "file": "47_injectivity_and_conditional_expectations.md",
+      "title": "第四十七章　怎样用条件期望刻画内射算子代数"
+    },
+    {
+      "id": "spatial-and-maximal-cstar-tensor-norms",
+      "file": "48_spatial_and_maximal_cstar_tensor_norms.md",
+      "title": "第四十八章　把两个代数放在一起，为什么会有两种张量范数"
+    },
+    {
+      "id": "completely-positive-approximation-and-nuclearity",
+      "file": "49_completely_positive_approximation_and_nuclearity.md",
+      "title": "第四十九章　有限矩阵逼近怎样消掉两种张量范数的差"
+    },
+    {
+      "id": "tensor-quotients-and-exactness",
+      "file": "50_tensor_quotients_and_exactness.md",
+      "title": "第五十章　先取商还是先张量，什么时候得到同一个代数"
+    },
+    {
+      "id": "discrete-group-cstar-algebras-and-folner-approximation",
+      "file": "51_discrete_group_cstar_algebras_and_folner_approximation.md",
+      "title": "第五十一章　有限窗口怎样逼近离散群的平移算子"
+    },
+    {
+      "id": "projection-lattices-supports-and-polar-decomposition",
+      "file": "52_projection_lattices_supports_and_polar_decomposition.md",
+      "title": "第五十二章　弱闭代数为什么能取任意投影上确界"
+    },
+    {
+      "id": "central-support-and-closed-von-neumann-ideals",
+      "file": "53_central_support_and_closed_von_neumann_ideals.md",
+      "title": "第五十三章　弱闭理想为什么一定切出一个中心分量"
+    },
+    {
+      "id": "murray-von-neumann-projection-comparison",
+      "file": "54_murray_von_neumann_projection_comparison.md",
+      "title": "第五十四章　两个投影怎样在中心分量上比较大小"
+    },
+    {
+      "id": "projection-schroeder-bernstein-and-infinite-projections",
+      "file": "55_projection_schroeder_bernstein_and_infinite_projections.md",
+      "title": "第五十五章　投影能装下自己的一部分，什么才叫无限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -299,6 +299,76 @@
       "title": "第五十七章　经典一阶消切怎样留下有限见证"
     },
     {
+      "id": "godel-gentzen-negative-translation",
+      "file": "58_godel_gentzen_negative_translation.md",
+      "title": "第五十八章　经典证明搬进直觉主义以后，结论要改成什么"
+    },
+    {
+      "id": "harrop-disjunction-and-existence-extraction",
+      "file": "59_harrop_disjunction_and_existence_extraction.md",
+      "title": "第五十九章　什么时候能从直觉主义证明里读出一支和一个见证"
+    },
+    {
+      "id": "horn-forward-closures-and-cut-free-certificates",
+      "file": "60_horn_forward_closures_and_cut_free_certificates.md",
+      "title": "第六十章　一棵无切证明到底读了哪些 Horn 实例"
+    },
+    {
+      "id": "quantified-cuts-and-exponential-horn-proof-size",
+      "file": "61_quantified_cuts_and_exponential_horn_proof_size.md",
+      "title": "第六十一章　一条全称引理能省下多少证明节点"
+    },
+    {
+      "id": "finite-congruence-closure-and-ground-equality",
+      "file": "62_finite_congruence_closure_and_ground_equality.md",
+      "title": "第六十二章　判断有限个闭等式，只需要记录哪些项"
+    },
+    {
+      "id": "ground-horn-equality-and-joint-closure",
+      "file": "63_ground_horn_equality_and_joint_closure.md",
+      "title": "第六十三章　等式与 Horn 规则怎样轮流触发"
+    },
+    {
+      "id": "universal-horn-finite-stages-and-term-quotients",
+      "file": "64_universal_horn_finite_stages_and_term_quotients.md",
+      "title": "第六十四章　项可以无限多，哪一步仍能给出有限证据"
+    },
+    {
+      "id": "initial-term-models-and-positive-existential-witnesses",
+      "file": "65_initial_term_models_and_positive_existential_witnesses.md",
+      "title": "第六十五章　有一个对象，什么时候就能写出一个项"
+    },
+    {
+      "id": "ground-tableaux-with-congruence-certificates",
+      "file": "66_ground_tableaux_with_congruence_certificates.md",
+      "title": "第六十六章　把闭公式拆到文字以后，怎样检查相等的项"
+    },
+    {
+      "id": "constant-diagram-amalgamation-and-interpolation",
+      "file": "67_constant_diagram_amalgamation_and_interpolation.md",
+      "title": "第六十七章　只在公共常量处重合，两份模型还能拼起来吗"
+    },
+    {
+      "id": "common-term-amalgamation-with-functions",
+      "file": "68_common_term_amalgamation_with_functions.md",
+      "title": "第六十八章　可以拼合的不只是公共常量，还有它们造出的项"
+    },
+    {
+      "id": "finite-depth-ground-interpolation",
+      "file": "69_finite_depth_ground_interpolation.md",
+      "title": "第六十九章　无限公共项图，为什么总有有限一层足以分开"
+    },
+    {
+      "id": "cut-free-lyndon-interpolants-for-classical-proofs",
+      "file": "70_cut_free_lyndon_interpolants_for_classical_proofs.md",
+      "title": "第七十章　无切树如何逐节点写出极性插值式"
+    },
+    {
+      "id": "maehara-interpolation-for-intuitionistic-proofs",
+      "file": "71_maehara_interpolation_for_intuitionistic_proofs.md",
+      "title": "第七十一章　直觉主义消去蕴涵时，为什么要交换一次左右"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

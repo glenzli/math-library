@@ -169,6 +169,16 @@
       "title": "第三十一章　不规则慢变函数为什么总能换成具有小对数导数的平滑等价函数"
     },
     {
+      "id": "de-bruijn-conjugacy-and-general-asymptotic-inverses",
+      "file": "32_de_bruijn_conjugacy_and_general_asymptotic_inverses.md",
+      "title": "第三十二章　反演任意慢变修正时，怎样从原因子构造 de Bruijn 共轭因子"
+    },
+    {
+      "id": "stretched-log-conjugacy-and-finite-inverse-iterations",
+      "file": "33_stretched_log_conjugacy_and_finite_inverse_iterations.md",
+      "title": "第三十三章　拉伸对数慢变因子为何不能简单取倒数，怎样用有限次反演恢复正确精度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

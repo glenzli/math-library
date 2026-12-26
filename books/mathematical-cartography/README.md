@@ -58,6 +58,9 @@
 42. [第四十二章　不预设反足对称，奇次数球面求积为何仍需足够多的节点](42_positive_odd_spherical_cubature_hemisphere_rank_and_antipodality.md)
 43. [第四十三章　当节点数达到秩下界，再生核怎样强制球面节点的夹角](43_tight_spherical_cubature_reproducing_kernel_and_low_degree_obstructions.md)
 
+44. [第四十四章　不再要求节点数恰好最少，怎样用再生核能量衡量球面求积的误差](44_weighted_spherical_kernel_frame_defect_and_stability.md)
+45. [第四十五章　当球面求积仅比秩下界多一个节点时，缺失的一维空间如何约束全部夹角](45_one_excess_node_cubature_rank_one_complement.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -87,3 +90,5 @@
 第四十章从球面高度–经度面积均匀化、离散谐波平均和 Gauss–Legendre 高度求积构造任意多项式精确次数的正乘积公式，并证球面多项式求值维数节点界；第四十一章核查正多面体二、三、五次等权设计及正加权组合，由齐次多项式和反足配对给更强节点界。
 
 第四十二章在不预设反足性的正权奇次数精确规则中证明每个一般位置半球的秩下界，并推出紧规则的反足配对及每对等权；第四十三章利用再生核方阵等距刻画紧偶次与奇次规则的统一等权及夹角约束，导出四次九节点规则不存在性。
+
+第四十四章把带权球面再生核能量缺口化为 Gram 矩阵 Frobenius 误差，导出精确和近紧权重夹角界、秩不足障碍与独立均匀节点的平均缺口；第四十五章以一额外节点的秩一补投影得到全部核与权重的符号约束，证明等权奇偶障碍和五节点非等权二次精确规则。

@@ -229,6 +229,16 @@
       "title": "第四十三章　当节点数达到秩下界，再生核怎样强制球面节点的夹角"
     },
     {
+      "id": "weighted-spherical-kernel-frame-defect-and-stability",
+      "file": "44_weighted_spherical_kernel_frame_defect_and_stability.md",
+      "title": "第四十四章　不再要求节点数恰好最少，怎样用再生核能量衡量球面求积的误差"
+    },
+    {
+      "id": "one-excess-node-cubature-rank-one-complement",
+      "file": "45_one_excess_node_cubature_rank_one_complement.md",
+      "title": "第四十五章　当球面求积仅比秩下界多一个节点时，缺失的一维空间如何约束全部夹角"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

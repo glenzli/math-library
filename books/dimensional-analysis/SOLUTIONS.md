@@ -1761,3 +1761,106 @@ $$
 沿 $x_n=\sqrt{2\pi n}$，正弦为零、余弦为一，所求量为 $2+x_n/2\to+\infty$；沿 $y_n=\sqrt{(2n+1)\pi}$，正弦为零、余弦为负一，所求量为 $2-y_n/2\to-\infty$。函数等价不能推出导数等价。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+括号中的修正绝对值不超过 $1/(2\log x)\to0$，且始终正，故 $F(x)\sim x^2$，指数为二。定理32.2保证存在指数 $1/2$ 的渐近逆。具体令 $H(y)=\sqrt y$，则
+$$
+ F(H(y))/y=1+\frac{\sin(y^{3/2})}{2\log\sqrt y}\to1,
+ \qquad
+ H(F(x))/x=\sqrt{1+\frac{\sin(x^3)}{2\log x}}\to1.
+$$
+无需假设原响应最终单调或控制其导数。事实上正负振荡的导数项会随 $x^3$ 的相位快速变化，而函数值的相对近似仍有效。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+取 $M(y)\equiv1/4$，则 $M(y)L(yM(y))=1$、$L(x)M(xL(x))=1$ 对充分大的输入均严格成立。$F(x)=4x$ 的精确逆为 $G(y)=y/4$，恰等于 $yM(y)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+令 $s=\log y$，有 $\log(y/L(y))=s-2\log s$，故
+$$
+ \frac{L(y/L(y))}{L(y)}
+ =\left(1-\frac{2\log s}{s}\right)^2\to1.
+$$
+由 (32.7)，$L^\#(y)\sim1/L(y)=(\log y)^{-2}$。这里不是直接用固定倍率极限，而是显式核对移动倍率后的比值。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+在 (32.6) 中 $C=9,\alpha=3,\gamma=6,\eta=-3$。因此常数为 $9^{-1/3}3^2=9^{2/3}$，对数与双层对数的指数分别为 $-2,1$。最终
+$$
+ G(y)\sim9^{2/3}y^{1/3}(\log y)^{-2}\log\log y.
+$$
+也可直接代回：$\log G(y)\sim(\log y)/3$，$\log\log G(y)\sim\log\log y$，因此候选的三次方给 $81y(\log y)^{-6}(\log\log y)^3$，乘以原响应的其他因子 $9((\log y)/3)^6(\log\log y)^{-3}$ 的主项，恰得 $81\cdot9/3^6=1$ 倍的 $y$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+有
+$$
+ \frac{F(H_1(y))}{F(H_2(y))}
+ =\frac{F(H_1(y))/y}{F(H_2(y))/y}\to1 .
+$$
+两输入均趋于无穷，且 $F$ 指数正，由引理32.1给 $H_1/H_2\to1$，其中完全没有要求 $H_i$ 单调。反例取 $F(x)=\log x$，$H_1=e^y,H_2=e^{y+1}$，则两个复合比值分别为一与 $(y+1)/y\to1$，但是 $H_1/H_2=e^{-1}$，并不趋一。零指数下唯一性失败。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+置 $t=\log x$，固定 $\lambda>0$，由中值定理 $(t+\log\lambda)^{1/3}-t^{1/3}\to0$，指数化得慢变。又
+$$
+ \log\frac{L(x)}{(\log x)^p}=t^{1/3}-p\log t\to+\infty,
+$$
+故商趋无穷。因 $\gamma=1/3<1/2$，由定理33.1及倒数共轭判据，$L^\#(y)\sim\exp[-(\log y)^{1/3}]$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+令 $u=\sqrt t$，方程为 $u^2-2u=s$，最终正根 $u=1+\sqrt{1+s}$（另一根为负）。故
+$$
+ t=(1+\sqrt{1+s})^2=s+2+2\sqrt{1+s}.
+$$
+由 $s=\log y$，得 $t-s=2+2\sqrt{s}+O(s^{-1/2})$，共轭 $L^\#(y)\sim e^2 \exp(2\sqrt{\log y})$。乘回 $L(y)=\exp(-2\sqrt{\log y})$，乘积趋 $e^2$，与 (33.8) 的 $e^{a^2/2}$ 一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+这里 $2\gamma-1=1/5$、$3\gamma-2=-1/5$，且 $a^2\gamma=27/5$。由 (33.7)
+$$
+ \log L^\#(y)=-3s^{3/5}+\tfrac{27}{5}s^{1/5}+O(s^{-1/5}).
+$$
+余项绝对值趋零，故确可指数化为相对等价
+$L^\#(y)\sim\exp[-3(\log y)^{3/5}+(27/5)(\log y)^{1/5}]$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$\gamma/(1-\gamma)=4$。由定理33.3与命题33.4，最少需严格超过四轮，即五轮。少一轮 $k=4$ 时 (33.15) 的幂指数为零，领先系数 $a(-a\gamma)^4=(-4/5)^4=256/625$，故
+$$
+ \frac{\exp(t_4(s))}{\exp(t(s))}
+      \to\exp(256/625)\ne1 .
+$$
+四轮虽把绝对对数误差压到有界，但还留下不可忽略的常数倍率。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+式 (33.15) 给 $k=1$ 的误差主项为 $2(-3/2)s^{1/2}=-3s^{1/2}$，趋负无穷，故比值趋零；$k=2$ 时主项为 $2(9/4)s^{1/4}=(9/2)s^{1/4}$，趋正无穷，故比值趋无穷。另一方面 $t_k,t$ 均在 $I_s$，且 $I_s$ 两端与 $s$ 的比值趋一，所以 $t_k/t\to1$。这说明只控制对数的相对误差不能确保指数化后的相对误差。
+
+</div>

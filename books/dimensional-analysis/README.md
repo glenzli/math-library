@@ -42,6 +42,9 @@
 30. [第三十章　没有单调性时，固定倍率的正则变动仍能控制所有相近倍率吗](30_measurable_regular_variation_uniformity_potter_bounds.md)
 31. [第三十一章　不规则慢变函数为什么总能换成具有小对数导数的平滑等价函数](31_slow_variation_integral_representation_smooth_equivalence.md)
 
+32. [第三十二章　反演任意慢变修正时，怎样从原因子构造 de Bruijn 共轭因子](32_de_bruijn_conjugacy_and_general_asymptotic_inverses.md)
+33. [第三十三章　拉伸对数慢变因子为何不能简单取倒数，怎样用有限次反演恢复正确精度](33_stretched_log_conjugacy_and_finite_inverse_iterations.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -63,3 +66,5 @@
 第二十八章在明确两项幂展开下证明严格逆函数的次项与精度判据，并分类复合修正的竞争和消项；第二十九章细化幂与对数的逆尺度展开，给出零指数反演的三种误差敏感情形及快速变动结论。
 
 第三十章在可测正则变动的比例定义下，借两个大测度集合的交叠证明移动倍率局部一致性，推出双向 Potter 幂界及无单调性的积分渐近；第三十一章在对数尺度构造移动平均与光滑平均，严格证明 Karamata 积分表示及光滑渐近等价代表，区分函数值等价与原函数导数的不可替换性。
+
+第三十二章用一致正则变动和光滑等价代表证明一般正指数响应的双侧渐近逆、de Bruijn 共轭的存在唯一性、常数律及倒数判据；第三十三章以拉伸对数慢变因子说明倒数判据的临界指数，并证明固定轮数反演的精确误差主项和相对等价所需的有限迭代次数。

@@ -169,6 +169,16 @@
       "title": "第三十一章　有限重心如何给出精确对偶证书，并从最优标签组读出不分裂与距离约束"
     },
     {
+      "id": "semidiscrete-quadratic-transport-laguerre-dual-weights",
+      "file": "32_semidiscrete_quadratic_transport_laguerre_dual_weights.md",
+      "title": "第三十二章　连续源要送到有限个点，为什么只需调整一组 Laguerre 权重"
+    },
+    {
+      "id": "semidiscrete-mass-residual-certificates-and-interval-hessian",
+      "file": "33_semidiscrete_mass_residual_certificates_and_interval_hessian.md",
+      "title": "第三十三章　质量没配齐时怎样认证代价缺口，一维 Laguerre 权重又怎样精确求出"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -207,6 +207,96 @@
       "title": "第三十九章　维数和列数同时增长，最大相关在哪里发生相变"
     },
     {
+      "id": "spherical-correlation-matrix-density-and-gram-volume",
+      "file": "40_spherical_correlation_matrix_density_and_gram_volume.md",
+      "title": "第四十章　独立方向的相关矩阵：体积与密度怎样逐列算出"
+    },
+    {
+      "id": "correlation-spectrum-under-column-normalization",
+      "file": "41_correlation_spectrum_under_column_normalization.md",
+      "title": "第四十一章　把每列拉到同样长，谱会变多少"
+    },
+    {
+      "id": "gaussian-rectangular-singular-value-comparison",
+      "file": "42_gaussian_rectangular_singular_value_comparison.md",
+      "title": "第四十二章　矩形高斯阵的极端奇异值：两次比较，各管一端"
+    },
+    {
+      "id": "sharp-correlation-spectral-edges-and-conditioning",
+      "file": "43_sharp_correlation_spectral_edges_and_conditioning.md",
+      "title": "第四十三章　标准化后最外侧的特征值：谱边与条件数"
+    },
+    {
+      "id": "inverse-covariance-directional-pivots",
+      "file": "44_inverse_covariance_directional_pivots.md",
+      "title": "第四十四章　逆协方差的一个方向：把其他列投影掉还剩什么"
+    },
+    {
+      "id": "inverse-wishart-trace-fluctuations-and-small-gaps",
+      "file": "45_inverse_wishart_trace_fluctuations_and_small_gaps.md",
+      "title": "第四十五章　逆迹的波动：离方阵只差几行时还会稳定吗"
+    },
+    {
+      "id": "gue-resolvent-loop-equation-and-ward-bound",
+      "file": "46_gue_resolvent_loop_equation_and_ward_bound.md",
+      "title": "第四十六章　GUE 的预解式：一个精确方程与一次虚部增益"
+    },
+    {
+      "id": "gue-mesoscopic-counts-from-resolvent",
+      "file": "47_gue_mesoscopic_counts_from_resolvent.md",
+      "title": "第四十七章　从平滑谱到缩小区间：GUE 的介观计数"
+    },
+    {
+      "id": "gue-determinantal-resolvent-and-near-microscopic-counts",
+      "file": "48_gue_determinantal_resolvent_and_near_microscopic_counts.md",
+      "title": "第四十八章　行列式核再压一次方差：能数到多短的区间"
+    },
+    {
+      "id": "gue-soft-edge-mesoscopic-counts",
+      "file": "49_gue_soft_edge_mesoscopic_counts.md",
+      "title": "第四十九章　半圆谱边的缩窗：从平方根密度数回特征值"
+    },
+    {
+      "id": "gaussian-tridiagonal-reduction-and-interlacing",
+      "file": "50_gaussian_tridiagonal_reduction_and_interlacing.md",
+      "title": "第五十章　把高斯矩阵压到三条线：哪些独立性仍在"
+    },
+    {
+      "id": "beta-hermite-tridiagonal-spectral-coordinates",
+      "file": "51_beta_hermite_tridiagonal_spectral_coordinates.md",
+      "title": "第五十一章　用特征值和首坐标作变量：一般 β 的 Hermite 系综"
+    },
+    {
+      "id": "gaussian-bidiagonal-reduction-and-gram-matrices",
+      "file": "52_gaussian_bidiagonal_reduction_and_gram_matrices.md",
+      "title": "第五十二章　矩形高斯阵的双对角化：一列和一行轮流消去"
+    },
+    {
+      "id": "beta-laguerre-bidiagonal-hard-edge",
+      "file": "53_beta_laguerre_bidiagonal_hard_edge.md",
+      "title": "第五十三章　把双对角自由度延伸到任意正参数：Laguerre 谱和最小点"
+    },
+    {
+      "id": "beta-hermite-frozen-tridiagonal-semicircle",
+      "file": "54_beta_hermite_frozen_tridiagonal_semicircle.md",
+      "title": "第五十四章　把三对角系数冻结，半圆律还在吗"
+    },
+    {
+      "id": "beta-laguerre-arcsine-mixture-mp-law",
+      "file": "55_beta_laguerre_arcsine_mixture_mp_law.md",
+      "title": "第五十五章　双对角 Gram 的整体谱：由局部反正弦分布拼成 MP 律"
+    },
+    {
+      "id": "beta-hermite-polynomial-trace-gaussian-limits",
+      "file": "56_beta_hermite_polynomial_trace_gaussian_limits.md",
+      "title": "第五十六章　多项式谱迹的波动：从有限闭路到高斯极限"
+    },
+    {
+      "id": "chebyshev-diagonalization-of-trace-fluctuations",
+      "file": "57_chebyshev_diagonalization_of_trace_fluctuations.md",
+      "title": "第五十七章　换成 Chebyshev 多项式，谱迹波动为什么彼此独立"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

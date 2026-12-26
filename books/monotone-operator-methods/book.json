@@ -199,6 +199,16 @@
       "title": "第三十七章　在强凸二次问题中，惯性近端参数怎样由谱精确选定"
     },
     {
+      "id": "krasnoselskii-mann-fejer-residual-and-weak-convergence",
+      "file": "38_krasnoselskii_mann_fejer_residual_and_weak_convergence.md",
+      "title": "第三十八章　非扩张映射为什么需要松弛迭代，怎样同时证明残差衰减与弱收敛"
+    },
+    {
+      "id": "nonexpansive-error-bounds-and-rotation-worst-case-residual",
+      "file": "39_nonexpansive_error_bounds_and_rotation_worst_case_residual.md",
+      "title": "第三十九章　误差界怎样将弱收敛改成线性范数收敛，而平面旋转为何阻止普遍更快的残差幂次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

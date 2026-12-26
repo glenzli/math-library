@@ -159,6 +159,16 @@
       "title": "第二十九章　独立随机正交投影的长期平均能量怎样由二阶矩算子精确决定"
     },
     {
+      "id": "greedy-projection-and-covering-window-contraction",
+      "file": "30_greedy_projection_and_covering_window_contraction.md",
+      "title": "第三十章　局部投影校正不按固定顺序时，贪心选择和有界覆盖窗口仍怎样保证收缩"
+    },
+    {
+      "id": "markov-projection-schedules-and-conditional-covariance-rates",
+      "file": "31_markov_projection_schedules_and_conditional_covariance_rates.md",
+      "title": "第三十一章　相关的随机投影序列怎样仍然收敛，状态条件协方差又如何给出精确速率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

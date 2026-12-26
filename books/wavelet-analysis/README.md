@@ -48,6 +48,9 @@
 35. [第三十五章　给每个 Faber–Schauder 帐篷一个独立高斯系数，就得到 Brownian 连续路径](35_levy_ciesielski_brownian_faber_schauder_series.md)
 36. [第三十六章　二进折线何时逼近 Brownian 路径，最大误差为什么多一个对数](36_brownian_bridge_dyadic_interpolation_sharp_uniform_rate.md)
 
+37. [第三十七章　Haar 系数怎样精确测量局部平均振荡：二进 BMO 和消失振荡](37_dyadic_haar_bmo_carleson_and_vanishing_oscillation.md)
+38. [第三十八章　一次平均振荡为什么已有指数尾界，Carleson 树能量又怎样控制副乘积](38_dyadic_john_nirenberg_carleson_embedding_and_paraproducts.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +78,5 @@
 第三十三章从二进折线插值建立 Faber–Schauder 一致展开与 Hölder 系数充要刻画，给 Lipschitz 端点反例；第三十四章通过帐篷导数的 Haar 正交关系得到精确 Sobolev 能量、任意有限二进树上的唯一能量最优插值、局部锐点值界与祖先约束预算递推。
 
 第三十五章建立 Lévy–Ciesielski Brownian 运动的 Gaussian Faber–Schauder 级数、一致收敛和中点创新独立性；第三十六章用独立 Brownian bridge 分解、反射原理及极值尾概率的 Borel–Cantelli 双边估计，证明二进折线一致误差的锐几乎处处渐近常数。
+
+第三十七章由局部 Haar Parseval 恒等式得到二进 BMO 平方振荡的精确 Carleson 树能量刻画、细尺度截断与 VMO 充要条件及乘子不变性；第三十八章通过递归停止区间证明二进 John–Nirenberg 指数尾、一次平方振荡等价和各阶矩，再由最大算子界建立 Carleson 嵌入和 Haar 副乘积有界性的双向判据。

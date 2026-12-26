@@ -199,6 +199,16 @@
       "title": "第三十七章　消去 Greville 采样的二次偏差，能否得到不依赖网格均匀性的三阶局部误差"
     },
     {
+      "id": "marsden-polar-forms-and-local-polynomial-coefficients",
+      "file": "38_marsden_polar_forms_and_local_polynomial_coefficients.md",
+      "title": "第三十八章　任意次数的多项式怎样变成局部 B 样条系数：对称极形式与错开参数"
+    },
+    {
+      "id": "full-order-local-quasi-interpolation-and-derivative-estimates",
+      "file": "39_full_order_local_quasi_interpolation_and_derivative_estimates.md",
+      "title": "第三十九章　每个支撑只采样有限个点，怎样实现完整次数重现并控制各阶导数误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

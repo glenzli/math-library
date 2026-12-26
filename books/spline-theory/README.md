@@ -48,6 +48,9 @@
 36. [第三十六章　B 样条不求插值方程，只取局部函数值，怎样自动重现直线并计算误差](36_marsden_identity_and_schoenberg_variance.md)
 37. [第三十七章　消去 Greville 采样的二次偏差，能否得到不依赖网格均匀性的三阶局部误差](37_local_quasi_interpolation_and_quadratic_reproduction.md)
 
+38. [第三十八章　任意次数的多项式怎样变成局部 B 样条系数：对称极形式与错开参数](38_marsden_polar_forms_and_local_polynomial_coefficients.md)
+39. [第三十九章　每个支撑只采样有限个点，怎样实现完整次数重现并控制各阶导数误差](39_full_order_local_quasi_interpolation_and_derivative_estimates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -77,3 +80,5 @@
 第三十四章由周期 Sobolev 平滑的 Fourier 乘子推导一阶与二阶惩罚的显式空间核、周期化及正负性；第三十五章在白噪声坐标模型中证明积分平方风险、带宽选择、偏差饱和与有限频率块的同阶估计下界。
 
 第三十六章从严格递增结点的 B 样条递推证明 Marsden 恒等式，构造 Greville 正采样 Schoenberg 算子及精确局部方差；第三十七章用局部二阶导数和仅三点函数值的差商分别构造二次重现拟插值，证明不依赖间距比的稳定常数、三阶误差和正权重二次精确性的限制。
+
+第三十八章完整建立任意阶对称多重仿射极形式、Marsden 多项式系数、归一化仿射换元、Bernstein 凸混合及相邻极形式的导数差分；第三十九章从支撑内固定等距样本构造全次数重现局部拟插值、证明不依赖间距比的点值稳定和误差，并由非均匀基函数导数递推给出准均匀网格中各阶导数误差证书。

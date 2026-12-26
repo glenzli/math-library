@@ -41,6 +41,9 @@
 30. [第三十章　矩阵的负对数在压缩后为何变小，两个输入怎样保持联合凸性](30_operator_logarithm_compression_and_convex_perspective.md)
 31. [第三十一章　从矩阵透视到相对熵：联合凸性、偏迹与强次可加性](31_matrix_relative_entropy_joint_convexity_and_partial_trace.md)
 
+32. [第三十二章　矩阵相对熵的奇异边界与一般有限 Kraus 映射下的单调性](32_singular_matrix_relative_entropy_and_channel_pinsker.md)
+33. [第三十三章　迹距离很小时矩阵熵能差多少：有序谱的比较与最大耦合界](33_ordered_spectrum_distance_and_entropy_continuity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -60,3 +63,5 @@
 第二十八章以正定 Riccati 方程与分块半正定最大交叉块构造矩阵几何平均，证明单调、联合凹及算术–几何–调和夹逼；第二十九章用加权调和变分和正权积分建立幂平均、对数平均及 Hilbert–Schmidt 空间中 Kubo–Mori 与 SLD 配对的次序。
 
 第三十章从分块逆压缩及其等号条件建立负对数的算子 Jensen 不等式、矩阵透视联合凸性和变分表达；第三十一章使用 Hilbert–Schmidt 左右乘算子把非交换相对熵表示为透视的二次型，从有限酉平均得到偏迹单调性和熵的强次可加性，并严格区分正定证明与半正定连续延拓。
+
+第三十二章建立半正定奇异参考下相对熵精确支撑与正定化极限，推广联合凸性、偏迹及有限 Kraus 映射单调性并证明尖锐矩阵 Pinsker 不等式；第三十三章从有序谱的迹距离比较和最大公共质量耦合证明有限维矩阵熵连续性证书、小距离等号及零特征值和维数导致的非 Lipschitz 障碍。

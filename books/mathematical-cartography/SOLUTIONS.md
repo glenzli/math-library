@@ -2160,3 +2160,79 @@ $$
 因为 $\mathcal P_1$ 维数为四，而两个空间函数乘积次数至多二，所以六点的正八面体规则满足 (43.3)。但此时取值阵有六行、四列，$F^{\mathsf T}F=I_4$ 不意味着 $FF^{\mathsf T}=I_6$，事实上后者的秩最多四。故不能推断不同行彼此正交。具体对 $u_i=e_1,u_j=e_2$，$z=e_1\cdot e_2=0$，所以 $K_{\mathcal P_1}(e_1,e_2)=1+3z=1\ne0$。这说明两个核值为零是紧节点数情形的约束，不是所有精确规则的普遍性质。
 
 </div>
+
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+由权重和一，$G=\Phi(u)\Phi(u)^{\mathsf T}$，其秩一非零特征值为 $\|\Phi(u)\|^2=d$，其他 $d-1$ 个为零。因此 $\mathcal E=\operatorname{tr}G^2=d^2$，缺口 $D=d^2-d$。单纯重复同一方向不会增加观测函数空间的秩。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+$d=4$、$N=3$，由 (44.10) 得 $D\ge16/3-4=4/3$。若 $N=2$，同一式给 $D\ge16/2-4=4$。这些界不要求节点的方向分布或权重相等，只依赖秩及总迹。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+取 $\varepsilon=\sqrt D\le1/10$。由 (44.7)，$w_i\le(1+1/10)/4=11/40$。若 $N=d=4$，由 (44.9) 得 $w_i\ge(1-1/10)/4=9/40$，且
+$$
+ |K(u_i,u_j)|\le\frac{4/10}{9/10}=\frac49,\qquad i\ne j .
+$$
+这是对所有不同节点对的统一界。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+$d=4$，等权时由 (44.12)，$\mathbb E D=4(4-1)/N=12/N$。$N=16$ 时为 $3/4$，$N=32$ 时为 $3/8$，因此节点数倍增使平均平方核缺口减半。并不能据此断言每次具体样本的缺口一定减半。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+取基 $\phi_j(u)=\sqrt3 u_j$，等权 $1/3$，三个节点的 $\Phi$ 分别为 $\sqrt3 e_i$，所以 $G=(1/3)\sum_i3 e_i e_i^{\mathsf T}=I_3$，得 $\mathcal E=3,D=0$。它准确积分所有线性乘线性的二次齐次函数，但是单独线性函数 $u_1$ 的离散均值为 $1/3$，球面均值为零，因此不具备含常数空间 $\mathcal P_1$ 所要求的全部配对精确性。原因是常数不属于 $\mathcal V_1$。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+$N=d+1=4$，每权 $1/4$，由 (45.2) 有 $v_i^2=1-3/4=1/4$，故 $v_i=\epsilon_i/2$。对不同节点，
+$K(u_i,u_j)=-v_iv_j/\sqrt{(1/4)(1/4)}=-\epsilon_i\epsilon_j$，其绝对值为一。若空间含常数，(45.7) 给 $\sum_i\epsilon_i=0$，所以两正两负。若不含常数，不能直接推断这种符号数量平衡。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$\mathcal P_s$ 含常数，且 $2s$ 次精确规则对 $\mathcal P_s$ 的任意两函数乘积精确。若 $s$ 为奇数，则 $s+1$ 为偶数，$d=(s+1)^2$ 为偶数，$d+1$ 为奇数。命题45.2在等权且一额外节点的情况下要求 $d+1$ 为偶数，矛盾，所以此节点数的等权规则不可能。这并不排除不等权或更多节点的规则。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+三个权重都严格小于 $1/d$，故 (45.2) 给三个补空间坐标均非零。将
+$K(u_i,u_j)=-v_iv_j/\sqrt{w_iw_j}$ 及另外两对对应式相乘，得
+$$
+ K(u_i,u_j)K(u_j,u_k)K(u_k,u_i)
+       =-\frac{v_i^2v_j^2v_k^2}{w_iw_jw_k}<0.
+$$
+若例如 $w_i=1/d$，则 $v_i=0$，与该节点相连的两个核都为零，因此乘积为零。这严格区分两类情况。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+赤道三点的外积和为 $\operatorname{diag}(3/2,3/2,0)$，极点的外积和为 $\operatorname{diag}(0,0,2)$。等权 $1/5$ 的离散二次矩为 $\operatorname{diag}(3/10,3/10,2/5)$，不等于 $I_3/3$。若极点权 $a$、赤道权 $b$，则需 $2a=1/3,(3/2)b=1/3$，解为 $a=1/6,b=2/9$，二者正且 $2a+3b=1$。这些点的一次矩自动为零，因此所有二次以下多项式均精确。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+题给权重有三个 $1/4$、两个 $1/8$，次序不重要。前三个重权点根号因子 $\sqrt{w_i(1-4w_i)}=0$，两个轻权点根号相等，可选择相反符号抵消，故 (45.9) 成立。三个重权点的补坐标为零，故重权点与一切不同节点（包括另两个重权点）的核为零。由于 $K(u,v)=1+3u\cdot v$，三个重权点 Gram 矩阵对角一、非对角 $-1/3$，为正定，故这三个向量构成 $\mathbb R^3$ 的基。每一个轻权点都必须与三者的内积等于 $-1/3$；这个可逆线性系统的解至多一个，两个轻权点必重合。不可能有五个互异节点的精确规则。
+
+</div>

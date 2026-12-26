@@ -1511,3 +1511,88 @@ $$
 对迹一输入 $C,E$，张量积对数公式给 $S(C\otimes E)=S(C)+S(E)$，因为迹分解且两个迹均一。于是所给完全独立状态的 (31.7) 两侧都为 $S(\rho_U)+2S(\rho_V)+S(\rho_W)$，恰取等。如因子 $V$ 一维，其唯一归一矩阵为 $(1)$，熵为零；$\rho_{UVW}$ 可认同为两因子 $\rho_{UW}$，$\rho_{UV},\rho_{VW}$ 则分别对应 $\rho_U,\rho_W$。代入 (31.7) 得 $S(\rho_U)+S(\rho_W)\ge S(\rho_{UW})$，即普通次可加性。
 
 </div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$A_1=B$，其支撑为第一坐标直线，故相容且 $D(A_1\Vert B)=0$；对每个 $\varepsilon$ 两个正定化矩阵相同，相对熵始终为零。$A_2$ 的支撑为整个二维空间，不包含于 $B$ 的支撑，故 $D(A_2\Vert B)=+\infty$。其正定化相对熵为
+$$
+ (1/2+\varepsilon)\log\frac{1/2+\varepsilon}{1+\varepsilon}
+ +(1/2+\varepsilon)\log\frac{1/2+\varepsilon}{\varepsilon}.
+$$
+第一项有有限极限，第二项趋正无穷，核对 (32.1)。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+嵌入后得到 $\rho\oplus0,\sigma\oplus0$，在三维第三坐标都含零特征值，因而不再严格正定；但两者支撑均为前两个坐标的二维空间。在广义相对熵定义中，零块对 $\operatorname{tr}(A\log A)$ 和 $\operatorname{tr}(A\log B)$ 都无贡献，原二维块保持不变。因此 $D(\rho\oplus0\Vert\sigma\oplus0)=D(\rho\Vert\sigma)$，亦直接由等距不变性 (32.4) 得到。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$\rho-\sigma=\operatorname{diag}(1/4,-1/4)$，故 $P=\operatorname{diag}(1,0)$，$p=3/4,q=1/2$，迹距离为 $1/4$。Pinsker 给 $D\ge2(1/4)^2=1/8$。实际相对熵等于 $(3/4)\log(3/2)+(1/4)\log(1/2)$，约为 $0.1308$，确大于 $1/8=0.125$。两者本就同一基下对角，故投影读数没有进一步损失相对熵。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+线性映射 $V:x\mapsto x\otimes e_1$ 满足 $V^*V=I$，并且 $V\rho V^*=\rho\otimes\tau$、$V\sigma V^*=\sigma\otimes\tau$。由引理32.3，相对熵保持。偏迹另一因子返回 $\rho,\sigma$（因 $\operatorname{tr}\tau=1$），故偏迹前后相对熵相同，(32.3) 取等。这里无需对秩一 $\tau$ 的零特征值非法地计算普通矩阵对数。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$X$ 的特征值为 $\pm |c|$，因此 $\|X\|_1=2|c|$。对角部分全为零，故输出迹范数为零。当 $c\ne0$，确有严格收缩。该映射可写成 $X\mapsto P_1XP_1+P_2XP_2$（两个坐标投影），是 (32.5) 的具体情形。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+公共质量 $c=(1/3,1/3,1/6)$，总和 $5/6$，所以 $\varepsilon=1/6$。输入剩余质量仅在第一点为 $1/6$，输出剩余仅在第三点为 $1/6$，构造
+$$
+ \Gamma=\begin{pmatrix}1/3&0&1/6\\0&1/3&0\\0&0&1/6\end{pmatrix}.
+$$
+其行和为 $(1/2,1/3,1/6)$、列和为 $(1/3,1/3,1/3)$，非对角仅 $(1,3)$ 的质量 $1/6$，恰为不相等概率。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+两矩阵的有序谱都为 $(1,0)$，故 $\delta_{\rm spec}=0$ 且熵差零。另一方面 $\rho-\sigma=\operatorname{diag}(1,-1)$，迹范数二，$\delta=1$。所以 (33.1) 严格。它说明矩阵的迹距离不仅来自谱值不同，也可完全来自本征方向的不同。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+两矩阵差对角为 $1/10,-1/10$，故 $\delta=1/10$。熵差为
+$$
+ -\frac9{10}\log\frac9{10}-\frac1{10}\log\frac1{10}
+       =h(1/10).
+$$
+因为 $d=2$，第一段上界为 $h(\delta)+\delta\log1=h(\delta)$，且 $\delta=0.1<1/2$，正好取等。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$\rho-\sigma=\operatorname{diag}(2/3,-1/3,-1/3)$，所以迹距离 $\delta=2/3=1-1/3$。熵差 $\log3$（纯态熵零、均匀态熵 $\log3$）。第一段值为 $h(2/3)+(2/3)\log2=\log3$，第二段为 $\log3$，两段在这一点相接。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+谱差绝对值和不超过 $1/5$，故 $\delta_{\rm spec}\le1/10$。因为 $d=4$ 的递增区间为 $[0,3/4]$，(33.4) 给
+$$
+ |S(\rho)-S(\sigma)|\le h(1/10)+\frac1{10}\log3.
+$$
+仅用迹距离界 $\delta\le1/3$，由 (33.6) 得
+$|S(\rho)-S(\sigma)|\le h(1/3)+(1/3)\log3$。
+由于 $1/10<1/3<3/4$ 而该区间内函数严格递增，前者更紧。两者都是严格有效的上界，只是所依据的独立输入信息不同。
+
+</div>

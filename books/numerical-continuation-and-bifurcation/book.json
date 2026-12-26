@@ -159,6 +159,16 @@
       "title": "第二十九章　多个特征值在参数起点重合时，如何先看重空间内的分裂再计算二阶耦合"
     },
     {
+      "id": "two-parameter-symmetric-conical-crossing",
+      "file": "30_two_parameter_symmetric_conical_crossing.md",
+      "title": "第三十章　两个独立参数怎样让对称矩阵的二重谱交叉形成圆锥"
+    },
+    {
+      "id": "real-eigenline-loop-sign-and-overlap-certificate",
+      "file": "31_real_eigenline_loop_sign_and_overlap_certificate.md",
+      "title": "第三十一章　绕重谱点走一圈时，实特征向量为何可能变号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

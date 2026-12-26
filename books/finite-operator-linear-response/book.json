@@ -169,6 +169,16 @@
       "title": "第三十一章　从矩阵透视到相对熵：联合凸性、偏迹与强次可加性"
     },
     {
+      "id": "singular-matrix-relative-entropy-and-channel-pinsker",
+      "file": "32_singular_matrix_relative_entropy_and_channel_pinsker.md",
+      "title": "第三十二章　矩阵相对熵的奇异边界与一般有限 Kraus 映射下的单调性"
+    },
+    {
+      "id": "ordered-spectrum-distance-and-entropy-continuity",
+      "file": "33_ordered_spectrum_distance_and_entropy_continuity.md",
+      "title": "第三十三章　迹距离很小时矩阵熵能差多少：有序谱的比较与最大耦合界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

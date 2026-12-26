@@ -194,6 +194,16 @@
       "title": "第三十六章　二进折线何时逼近 Brownian 路径，最大误差为什么多一个对数"
     },
     {
+      "id": "dyadic-haar-bmo-carleson-and-vanishing-oscillation",
+      "file": "37_dyadic_haar_bmo_carleson_and_vanishing_oscillation.md",
+      "title": "第三十七章　Haar 系数怎样精确测量局部平均振荡：二进 BMO 和消失振荡"
+    },
+    {
+      "id": "dyadic-john-nirenberg-carleson-embedding-and-paraproducts",
+      "file": "38_dyadic_john_nirenberg_carleson_embedding_and_paraproducts.md",
+      "title": "第三十八章　一次平均振荡为什么已有指数尾界，Carleson 树能量又怎样控制副乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

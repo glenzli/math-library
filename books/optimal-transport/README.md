@@ -40,6 +40,9 @@
 30. [第三十章　几份有限支撑的分布怎样在高维取 Wasserstein 重心](30_finite_quadratic_barycenters_and_multimarginal_couplings.md)
 31. [第三十一章　有限重心如何给出精确对偶证书，并从最优标签组读出不分裂与距离约束](31_barycenter_dual_certificates_and_support_exchange.md)
 
+32. [第三十二章　连续源要送到有限个点，为什么只需调整一组 Laguerre 权重](32_semidiscrete_quadratic_transport_laguerre_dual_weights.md)
+33. [第三十三章　质量没配齐时怎样认证代价缺口，一维 Laguerre 权重又怎样精确求出](33_semidiscrete_mass_residual_certificates_and_interval_hessian.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -68,3 +71,5 @@
 第二十八章由概率似然比和严格正核交叉比证明 Hilbert 射影收缩、Sinkhorn 唯一射影固定点及几何速度；第二十九章把相邻校准权的后验残差转成端点耦合、路径律、全部中间边际和条件转移的 TV 与相对熵误差证书。
 
 第三十章以加权方差分解和公共位置条件拼接精确化有限输入的高维二次 Wasserstein 重心为多边缘耦合，证明所有重心的有限候选支撑及稀疏最优解界；第三十一章给全表多势对偶证书、最优支撑的强部分坐标交换条件、重心至各输入的不分裂 Lipschitz 最优映射及非紧组质量后验界。
+
+第三十二章由有限权重弱对偶、严格比较超平面、梯度质量残差和零和权重强制有界证明半离散二次传输 Laguerre 最优分配、耦合及连通支撑上的权重唯一性；第三十三章构造精确边缘质量修补、独立代价缺口上界及一维分位数权重差分和带权路径 Hessian，证明局部权重误差证书。
