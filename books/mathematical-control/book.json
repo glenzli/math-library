@@ -164,6 +164,11 @@
       "title": "第三十章　怎样让扰动始终留在输出看不见的方向"
     },
     {
+      "id": "unknown-input-state-observers",
+      "file": "31_unknown_input_state_observers.md",
+      "title": "第三十一章　不知道外部输入，怎样仍让状态估计追上来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1550,3 +1550,49 @@ $$
 反过来，加上该等式后，若 $z_i>0$，令模式 $i$ 取 $x^{(i)}=w_i/z_i\in[0,1]$、激活 $z_i=1$ 且关闭另一模式，并令该模式的乘积为 $x^{(i)}$、另一乘积为零。这是原可行点。若 $z_i=0$，则 $w_i=0$，无需用该模式。按原放宽点的 $z_i$ 作权重混合这些模式，得到同样的 $z_1,z_2,w_1,w_2$，混合后的 $x$ 是 $\sum_i w_i=x$。所以所有放宽点都属于联合凸包。
 
 </div>
+
+## 第三十六章　同样的产出，投入能按同一比例减到多少
+
+<div data-mb-solution="ch36-sol01" data-mb-for="ch36-ex01">
+
+**解答 36.1。** 等权混合 $A,B$，得到投入 $2$、产出 $3/2$，故 $\theta=2/6=1/3$ 可行。取 $v=1/6,\ u=1/3,\ \alpha=-1/6$。归一化为 $6v=1$；在 $A,B$ 上有 $v x^j=u y^j+\alpha$，在 $o$ 上有 $v x^o=1\ge1/3$。乘子目标 $u(3/2)+\alpha=1/3$，认证最优。
+
+若要求 $\alpha\ge0$，由记录 $A$ 得 $u+\alpha\le1/6$，从而 $u\le1/6$。乘子目标至多为 $(3/2)u+(1/6-u)=1/6+u/2\le1/4$。取 $\alpha=0,\ u=1/6,\ v=1/6$，逐项满足 $A,B,o$ 的乘子约束，目标达到 $1/4$。误加截距符号会漏掉真实的同值证书。
+
+</div>
+
+<div data-mb-solution="ch36-sol02" data-mb-for="ch36-ex02">
+
+**解答 36.2。** $D_x,D_y$ 的对角元为正，所以逐分量不等式经缩放后等价。具体地，$D_xX\lambda\le\theta D_xx^o$ 等价于 $X\lambda\le\theta x^o$，$D_yY\lambda\ge D_yy^o$ 等价于 $Y\lambda\ge y^o$。权重约束一致，故最优比例不变。取 $\widetilde v=D_x^{-1}v$、$\widetilde u=D_y^{-1}u$、$\widetilde\alpha=\alpha$，则 $\widetilde v,\widetilde u$ 非负，且 $\widetilde v^{\mathsf T}D_xx^j=v^{\mathsf T}x^j$、$\widetilde u^{\mathsf T}D_yy^j=u^{\mathsf T}y^j$。故归一化、证书不等式与目标值均保持。
+
+</div>
+
+<div data-mb-solution="ch36-sol03" data-mb-for="ch36-ex03">
+
+**解答 36.3。** 评价 $o$ 已得 $\theta_o=1$。任意权重的投入一是 $2+\lambda_B$，所以最优解必须 $\lambda_B=0$。其余权重可取 $\lambda_A=\tau,\lambda_o=1-\tau$，$0\le\tau\le1$。此时投入组合为 $(2,2-\tau)^{\mathsf T}$，产出为 $1+\tau$，所以全部可行，松弛是 $s^-=(0,\tau)^{\mathsf T}$、$s^+=\tau$。
+
+若一个包络点支配 $A$，它必须有投入一至多为 $2$，其实现权重同样满足 $\lambda_B=0$。同时投入二至多为 $1$，由 $2-\tau\le1$ 知 $\tau=1$。该组合恰好是 $A$，自由处置只允许增加投入或减少产出，因此没有严格支配点，$A$ 为 Pareto 有效。
+
+</div>
+
+<div data-mb-solution="ch36-sol04" data-mb-for="ch36-ex04">
+
+**解答 36.4。** 若 $\theta_o=0$，最优权重达到，且 $0\le X\lambda\le0$，故 $X\lambda=0$。由于每个投入数据非负，任何获得正权重的记录都不能有正投入分量。因此这些权重只支撑在零投入记录上，又满足所需产出。反过来，若零投入记录能混合到 $Y\lambda\ge y^o$，直接选 $\theta=0$ 即可行。
+
+若每份记录至少有一种投入为正，则 $d=\min_j\sum_i x_i^j>0$。对任一可行权重，按投入项求和得
+
+$$
+\theta\sum_i x_i^o\ge\sum_j\lambda_j\sum_i x_i^j\ge d.
+$$
+
+故 $\theta_o\ge d/\sum_i x_i^o>0$。
+
+</div>
+
+<div data-mb-solution="ch36-sol05" data-mb-for="ch36-ex05">
+
+**解答 36.5。** 等权混合 $A,B$ 得投入 $(2,2)^{\mathsf T}$、产出 $(2,2)^{\mathsf T}$，给 $\theta=1/2$。取 $v=u=(1/8,1/8)^{\mathsf T}$、$\alpha=0$，归一化 $v^{\mathsf T}x^o=1$。两条其他记录的带权投入与产出都等于 $1/2$；$o$ 的带权投入为 $1$，带权产出为 $1/2$。所以乘子可行，目标为 $1/2$，认证最优。
+
+在 $\theta=1/2$ 时，投入之和至多为 $4$。三条记录的投入总量依次为 $8,4,4$，故 $4+4\lambda_o\le4$ 迫使 $\lambda_o=0$。第一产出为 $1+2\lambda_A$，须有 $\lambda_A\ge1/2$；第二产出为 $3-2\lambda_A$，须有 $\lambda_A\le1/2$。因此 $\lambda_A=\lambda_B=1/2$ 是唯一最优比较权重。只用 $A$ 会缺少第二产出，只用 $B$ 会缺少第一产出，单独任一其他记录都不能达标。
+
+</div>

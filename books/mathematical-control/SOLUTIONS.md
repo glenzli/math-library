@@ -1403,3 +1403,35 @@ $$
 **解答 30.5。** 写 $F=(f_1,f_2)$。对单位扰动方向有 $C(A+BF)E=f_1$，故解耦迫使 $f_1=0$。于是在 $e_1$ 方向有 $(A+BF)e_1=3e_1$，留下特征值 $3$。若只要求内部稳定，闭环的迹与行列式分别是 $7/2+f_1+f_2$ 和 $3/2+f_1/2+3f_2$。取 $f_1=-18/5,f_2=1/10$ 使两者同为零，特征多项式为 $\lambda^2$，因此两特征值均为零，闭环 Schur 稳定。
 
 </div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解答 31.1。** 原情形的 $CE=\operatorname{diag}(1,2)$，它与 $E$ 的秩都为二。$HCE=E$ 要求 $H$ 的第一列为 $e_1+e_3$，第二列乘二后为 $2e_2+e_3$，所以取 $H=[\,e_1+e_3\ \ e_2+\tfrac12 e_3\,]$。换成 $E=e_3$ 后，$CE=0$，但 $E$ 的秩仍为一，两个秩不同，故不存在这样的 $H$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解答 31.2。** $T=\operatorname{diag}(0,1)$，故 $TA=\begin{pmatrix}0&0\\1&-1/3\end{pmatrix}$。减去 $KC$ 得 $F=\operatorname{diag}(-1/5,-1/3)$。$FH=(-1/5,0)^{\mathsf T}$，因此 $L=(0,1)^{\mathsf T}$，且 $TB=(0,-1)^{\mathsf T}$。由 $TE=0$ 和构造式，$\dot e=Fe$，所以 $e(t)=(2e^{-t/5},-3e^{-t/3})^{\mathsf T}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解答 31.3。** $C=(1,0)$ 和 $CA=(0,1)$ 相互独立。由 $CE=1$ 得 $H=e_1$、$T=\operatorname{diag}(0,1)$，故 $TA=\operatorname{diag}(0,2)$。第二坐标方向不可见，且特征值为 $2$，所以 $(C,TA)$ 不可检测。取第一条轨迹恒为零、未知输入恒为零。第二条取 $x(0)=e_2$、$d(t)=-e^{2t}$，于是 $x_2=e^{2t}$，而 $\dot x_1=x_2+d=0$，所以 $x_1$ 始终为零。两条读数相同，差态长度是 $e^{2t}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解答 31.4。** $CE=(1,0)^{\mathsf T}$，乘两个 $H$ 都等于 $e_1$。在 $H_1$ 下，$T=\operatorname{diag}(0,1,1)$，唯一需要进一步辨认的方向 $e_3$ 满足 $C T A e_3=(0,1)^{\mathsf T}$，所以 $(C,TA)$ 可观测。取 $K=[\,e_1\ \ (0,5,12)^{\mathsf T}\,]$，则 $F$ 在第一坐标上为 $-1$，其余两坐标的子矩阵为 $\begin{pmatrix}-5&1\\-12&2\end{pmatrix}$，迹为 $-3$、行列式为 $2$，特征值为 $-1,-2$，故 $F$ 为 Hurwitz。在 $H_2$ 下，$T=\operatorname{diag}(0,0,1)$，$TAe_3=2e_3$，所以不可见方向具有不稳定的特征值。这时不能用同一结构获得指数衰减的自治误差。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解答 31.5。** $CE=0$ 而 $E\ne0$，故秩条件不成立。从同一个零初态出发，取 $d=0$ 得零轨迹，取 $d=1$ 则得 $x(t)=(0,1-e^{-t})^{\mathsf T}$。两组读数恒为零，第二坐标的极限分别为零与一。仅从这些相同的读数无法同时判明两种状态极限。
+
+</div>

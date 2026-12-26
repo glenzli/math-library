@@ -74,3 +74,7 @@
 [第二十九章　怎样用反馈把状态留在线性子空间](29_controlled_invariant_subspaces.md)
 
 [第三十章　怎样让扰动始终留在输出看不见的方向](30_disturbance_decoupling_and_internal_stability.md)
+
+## 未知输入与状态估计
+
+[第三十一章　不知道外部输入，怎样仍让状态估计追上来](31_unknown_input_state_observers.md)从误差方程求消项秩条件，再用改造后的状态矩阵判定固定结构的观测器能否收敛。
