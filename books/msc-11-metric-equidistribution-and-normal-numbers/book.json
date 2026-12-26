@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-metric-equidistribution-and-normal-numbers",
+  "title": "度量等分布与正规数",
+  "description": "从字符正交性证明 Weyl 度量定理，再由数字柱区间读出正规性，并完整分析 Champernowne 拼接的任意前缀。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "orthogonality-and-metric-weyl-theorem",
+      "file": "01_orthogonality_and_metric_weyl_theorem.md",
+      "title": "第一章　把参数平均以后，怎样得到几乎处处等分布"
+    },
+    {
+      "id": "digit-blocks-and-normal-numbers",
+      "file": "02_digit_blocks_and_normal_numbers.md",
+      "title": "第二章　数字块的次数怎样从放缩轨道读出"
+    },
+    {
+      "id": "champernowne-concatenation-and-prefix-counts",
+      "file": "03_champernowne_concatenation_and_prefix_counts.md",
+      "title": "第三章　把正整数接起来，怎样证明指定的数正规"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
