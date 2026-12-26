@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-49-elliptic-pde-constrained-optimization",
+  "title": "椭圆方程约束优化",
+  "description": "从 Dirichlet 弱状态与强凸跟踪代价，进入伴随梯度、盒约束投影和可算的分布控制模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "weak-elliptic-state-and-optimal-control",
+      "file": "01_weak_elliptic_state_and_optimal_control.md",
+      "title": "第一章　先解出状态，再寻找最便宜的分布力"
+    },
+    {
+      "id": "adjoint-derivative-and-box-constraints",
+      "file": "02_adjoint_derivative_and_box_constraints.md",
+      "title": "第二章　一条伴随方程怎样给出每处的用力上限"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
