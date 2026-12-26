@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-synchronization-of-coupled-equations",
+  "title": "扩散耦合方程的同步",
+  "description": "连接图上的线性共识、单侧 Lipschitz 节点同步和短初始弧内的齐频相位同步。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "graph-laplacians-and-consensus-rates",
+      "file": "01_graph_laplacians_and_consensus_rates.md"
+    },
+    {
+      "id": "nonlinear-and-phase-synchronization",
+      "file": "02_nonlinear_and_phase_synchronization.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
