@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 474 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 483 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -18,6 +18,9 @@ This catalog lists 474 textbooks in 16 subject groups. Volumes within a series a
 
 - [Teaching, Learning, and Proof in Mathematics](mathematics-teaching-and-proof/README.md)
 - [Rater Agreement](msc-97-rater-agreement/README.md)
+- [Learning Common Units with Fraction Strips and Number Lines](msc-97-fraction-strips-and-number-lines/README.md)
+- [Rational Bounds in Archimedes’ Measurement of a Circle](msc-01-archimedes-measurement-of-circle/README.md)
+- [Grid-Based Area and Mathematical Modeling](msc-97-grid-area-and-modeling/README.md)
 
 <a name="logic"></a>
 
@@ -239,6 +242,9 @@ This catalog lists 474 textbooks in 16 subject groups. Volumes within a series a
 - [Projective-Limit Topological Algebras](msc-46-projective-limit-algebras/README.md)
 - [Distribution Convolution and Causal Solution Operators](msc-46-convolutions-of-distributions/README.md)
 - [Superposition Operators in Lp Spaces](msc-46-superposition-operators-in-lp/README.md)
+- [Banach-Space Holomorphic Mappings and Slice Tests](msc-32-banach-holomorphic-slice-tests/README.md)
+- [Complete Triangular Holomorphic Flows and Resonance](msc-32-complete-triangular-holomorphic-flows/README.md)
+- [Siegel Upper Half-Space and Positive Semidefinite Fourier Support](msc-32-siegel-fourier-cone/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -528,6 +534,9 @@ This catalog lists 474 textbooks in 16 subject groups. Volumes within a series a
 - [Momentum and Energy in Passive Mass Collection](msc-70-passive-mass-collection/README.md)
 - [Nonlinear Normal Modes of Coupled Oscillators](msc-70-nonlinear-normal-modes/README.md)
 - [Reactive Tracers in Circulating Water](msc-76-reactive-water-tracers/README.md)
+- [Low-Speed Air Potential Flow Mathematics](msc-76-low-speed-air-potential/README.md)
+- [Static Inverse Problems for Elastic Rods](msc-74-static-rod-inverse-problems/README.md)
+- [Damped Evolution of Kelvin–Voigt Solids](msc-74-kelvin-voigt-evolution/README.md)
 
 <a name="applied-modeling"></a>
 

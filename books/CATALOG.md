@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 474 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 483 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -18,6 +18,9 @@
 
 - [数学教学、学习与证明](mathematics-teaching-and-proof/README.md)
 - [评分一致性的数学](msc-97-rater-agreement/README.md)
+- [用分数纸条理解同一个单位](msc-97-fraction-strips-and-number-lines/README.md)
+- [阿基米德《圆的度量》中的有理界](msc-01-archimedes-measurement-of-circle/README.md)
+- [数方格与估计面积](msc-97-grid-area-and-modeling/README.md)
 
 <a name="logic"></a>
 
@@ -239,6 +242,9 @@
 - [拓扑代数的逆极限、可逆元与谱](msc-46-projective-limit-algebras/README.md)
 - [分布卷积与因果解算子](msc-46-convolutions-of-distributions/README.md)
 - [逐点非线性在 Lᵖ 空间中的微分](msc-46-superposition-operators-in-lp/README.md)
+- [Banach 空间上的全纯映射与切片检验](msc-32-banach-holomorphic-slice-tests/README.md)
+- [三角全纯流的完备性与共振](msc-32-complete-triangular-holomorphic-flows/README.md)
+- [Siegel 上半空间与 Fourier 正半定支撑](msc-32-siegel-fourier-cone/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -528,6 +534,9 @@
 - [收集质量时的动量与能量](msc-70-passive-mass-collection/README.md)
 - [耦合振子的非线性模态](msc-70-nonlinear-normal-modes/README.md)
 - [循环水中的反应性示踪物](msc-76-reactive-water-tracers/README.md)
+- [低速空气势流的数学](msc-76-low-speed-air-potential/README.md)
+- [一维弹性杆的静力反问题](msc-74-static-rod-inverse-problems/README.md)
+- [Kelvin–Voigt 固体的阻尼演化](msc-74-kelvin-voigt-evolution/README.md)
 
 <a name="applied-modeling"></a>
 
