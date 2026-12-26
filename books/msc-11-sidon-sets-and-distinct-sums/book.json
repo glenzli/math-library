@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-sidon-sets-and-distinct-sums",
+  "title": "Sidon 集与不同和",
+  "description": "用互异短差估计 Sidon 集大小，并用二次有限域证明 Bose–Chowla 循环构造。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "unique-sums-and-short-differences",
+      "file": "01_unique_sums_and_short_differences.md",
+      "title": "第一章　用不同的短差限制 Sidon 集的大小"
+    },
+    {
+      "id": "bose-chowla-and-cyclic-sidon-sets",
+      "file": "02_bose_chowla_and_cyclic_sidon_sets.md",
+      "title": "第二章　在有限循环群中构造接近上界的 Sidon 集"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
