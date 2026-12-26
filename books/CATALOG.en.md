@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 260 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 279 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -29,6 +29,7 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Intuitionistic Logic](intuitionistic-logic/README.md)
 - [Model Theory](model-theory/README.md)
 - [Proof Theory](proof-theory/README.md)
+- [Computability and Turing Degrees](msc-03-computability-and-turing-degrees/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -61,6 +62,9 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Groups Acting on Trees](msc-20-groups-acting-on-trees/README.md)
 - [Ordered Fields and Real Closures](msc-12-ordered-fields-and-real-closures/README.md)
 - [Totally Disconnected Locally Compact Groups](msc-22-totally-disconnected-locally-compact-groups/README.md)
+- [Ordered Abelian and Lattice-Ordered Groups](msc-06-ordered-abelian-and-lattice-ordered-groups/README.md)
+- [Alternative Algebras and Octonions](msc-17-alternative-algebras-and-octonions/README.md)
+- [Finite Semigroups and Green Relations](msc-20-finite-semigroups-and-green-relations/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -90,6 +94,8 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Classical Number Theory](classical-number-theory/README.md)
 - [Introduction to the Langlands Program](langlands-program/README.md)
 - [Metric Equidistribution and Normal Numbers](msc-11-metric-equidistribution-and-normal-numbers/README.md)
+- [Irrationality and Rational Approximation](msc-11-irrationality-and-rational-approximation/README.md)
+- [Quadratic Forms and Witt Theory](msc-11-quadratic-forms-and-witt-theory/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -130,6 +136,8 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Summability Methods and Tauberian Theorems](msc-40-summability-and-tauberian-theorems/README.md)
 - [Loeb Measure and Hyperfinite Grids](msc-28-loeb-measure/README.md)
 - [Quaternionic Slice-Regular Functions](msc-30-quaternionic-slice-regular-functions/README.md)
+- [Calculus on Time Scales](msc-26-time-scale-calculus/README.md)
+- [Universal Holomorphic Functions and Taylor Series](msc-30-universal-holomorphic-functions/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -146,6 +154,7 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Operator Algebras](operator-algebras/README.md)
 - [Wavelet Analysis](wavelet-analysis/README.md)
 - [Harmonic Analysis on Locally Compact Abelian Groups](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
+- [Non-Archimedean Banach Spaces and Operators](msc-46-non-archimedean-banach-spaces/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -160,6 +169,8 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Delay Differential Equations](msc-34-delay-differential-equations/README.md)
 - [Subelliptic Equations](msc-35-subelliptic-equations/README.md)
 - [Random Dynamical Systems](msc-37-random-dynamical-systems/README.md)
+- [Infinite-Dimensional Dissipative Dynamics](msc-37-infinite-dimensional-dissipative-dynamics/README.md)
+- [Stochastic Volterra Equations](msc-45-stochastic-volterra-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -253,6 +264,10 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Random Walks in Random Environments](msc-60-random-walks-in-random-environments/README.md)
 - [Mathematical Psychometrics](msc-62-statistical-psychometrics/README.md)
 - [Statistics in Metric Spaces](msc-62-statistics-in-metric-spaces/README.md)
+- [Chordal Loewner Evolution](msc-60-loewner-evolution/README.md)
+- [Foundations of Paracontrolled Distributions](msc-60-paracontrolled-distributions-foundations/README.md)
+- [Directional Statistics](msc-62-directional-statistics/README.md)
+- [Statistical Meta-Analysis](msc-62-statistical-meta-analysis/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -330,6 +345,9 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Two-Point Energy Balance in Homogeneous Turbulence](msc-76-homogeneous-turbulence/README.md)
 - [Mathematics of Electrostatic Plasma](msc-82-electrostatic-plasma-models/README.md)
 - [Mathematics of Astronomical Radiative Transfer](msc-85-astronomical-radiative-transfer/README.md)
+- [Incompressible Magnetohydrodynamics](msc-76-incompressible-magnetohydrodynamics/README.md)
+- [Mathematics of Superconducting Gauge Models](msc-82-superconducting-gauge-models/README.md)
+- [Mathematics of Scalar–Tensor Gravity](msc-83-scalar-tensor-gravity/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -351,3 +369,4 @@ This catalog lists 260 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Partition and Group Segregation](msc-91-mathematical-segregation/README.md)
 - [Mathematics of Chemical Reaction Networks](msc-92-chemical-reaction-networks/README.md)
 - [Mathematics of Passive Linear Circuits](msc-94-passive-linear-circuits/README.md)
+- [Mathematics of Psychophysical Discrimination](msc-91-psychophysical-discrimination/README.md)

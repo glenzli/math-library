@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 260 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 279 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -29,6 +29,7 @@
 - [直觉主义逻辑](intuitionistic-logic/README.md)
 - [模型论](model-theory/README.md)
 - [证明论](proof-theory/README.md)
+- [可计算性与图灵度](msc-03-computability-and-turing-degrees/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -61,6 +62,9 @@
 - [树上的群作用](msc-20-groups-acting-on-trees/README.md)
 - [有序域与实闭包](msc-12-ordered-fields-and-real-closures/README.md)
 - [全不连通局部紧群](msc-22-totally-disconnected-locally-compact-groups/README.md)
+- [有序阿贝尔群与格序群](msc-06-ordered-abelian-and-lattice-ordered-groups/README.md)
+- [交替代数与八元数](msc-17-alternative-algebras-and-octonions/README.md)
+- [有限半群与 Green 关系](msc-20-finite-semigroups-and-green-relations/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -90,6 +94,8 @@
 - [经典数论](classical-number-theory/README.md)
 - [Langlands 纲领入门](langlands-program/README.md)
 - [度量等分布与正规数](msc-11-metric-equidistribution-and-normal-numbers/README.md)
+- [无理数与有理逼近](msc-11-irrationality-and-rational-approximation/README.md)
+- [二次型与 Witt 理论](msc-11-quadratic-forms-and-witt-theory/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -130,6 +136,8 @@
 - [求和方法与 Tauber 定理](msc-40-summability-and-tauberian-theorems/README.md)
 - [Loeb 测度与超有限网格](msc-28-loeb-measure/README.md)
 - [四元数切片正则函数](msc-30-quaternionic-slice-regular-functions/README.md)
+- [时间尺度上的微积分](msc-26-time-scale-calculus/README.md)
+- [万有全纯函数与 Taylor 级数](msc-30-universal-holomorphic-functions/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -146,6 +154,7 @@
 - [算子代数](operator-algebras/README.md)
 - [小波分析](wavelet-analysis/README.md)
 - [局部紧阿贝尔群上的调和分析](msc-43-harmonic-analysis-on-locally-compact-abelian-groups/README.md)
+- [非阿基米德 Banach 空间与算子](msc-46-non-archimedean-banach-spaces/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -160,6 +169,8 @@
 - [延迟微分方程](msc-34-delay-differential-equations/README.md)
 - [次椭圆方程](msc-35-subelliptic-equations/README.md)
 - [随机动力系统](msc-37-random-dynamical-systems/README.md)
+- [无限维耗散动力系统](msc-37-infinite-dimensional-dissipative-dynamics/README.md)
+- [随机 Volterra 方程](msc-45-stochastic-volterra-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -253,6 +264,10 @@
 - [随机环境中的随机游走](msc-60-random-walks-in-random-environments/README.md)
 - [数理心理测量](msc-62-statistical-psychometrics/README.md)
 - [度量空间中的统计](msc-62-statistics-in-metric-spaces/README.md)
+- [弦 Loewner 演化](msc-60-loewner-evolution/README.md)
+- [副受控分布基础](msc-60-paracontrolled-distributions-foundations/README.md)
+- [方向数据的统计](msc-62-directional-statistics/README.md)
+- [统计荟萃分析](msc-62-statistical-meta-analysis/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -330,6 +345,9 @@
 - [均匀湍流的两点能量平衡](msc-76-homogeneous-turbulence/README.md)
 - [静电等离子体的数学](msc-82-electrostatic-plasma-models/README.md)
 - [天体辐射输运的数学](msc-85-astronomical-radiative-transfer/README.md)
+- [不可压缩磁流体力学的数学](msc-76-incompressible-magnetohydrodynamics/README.md)
+- [超导规范模型的数学](msc-82-superconducting-gauge-models/README.md)
+- [标量–张量引力的数学](msc-83-scalar-tensor-gravity/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -351,3 +369,4 @@
 - [分区与群组分离的数学](msc-91-mathematical-segregation/README.md)
 - [化学反应网络的数学](msc-92-chemical-reaction-networks/README.md)
 - [无源线性电路的数学](msc-94-passive-linear-circuits/README.md)
+- [知觉分辨的数学](msc-91-psychophysical-discrimination/README.md)
