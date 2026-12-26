@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-12-ordered-fields-and-real-closures",
+  "title": "有序域与实闭包",
+  "description": "从正锥和平方和出发，证明次序延拓、实闭域的代数判据及实闭包的存在。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "positive-cones-and-rational-function-orderings", "file": "01_positive_cones_and_rational_function_orderings.md" },
+    { "id": "sums-of-squares-and-extension-of-orderings", "file": "02_sums_of_squares_and_extension_of_orderings.md" },
+    { "id": "real-closed-fields-and-real-closures", "file": "03_real_closed_fields_and_real_closures.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}
