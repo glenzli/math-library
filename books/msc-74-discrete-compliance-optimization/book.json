@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-discrete-compliance-optimization",
+  "title": "有限杆系的柔度优化",
+  "description": "从奇异刚度、互补能与闭透视出发，求解预算约束下的单载荷和多载荷柔度问题。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "generalized-compliance",
+      "file": "01_generalized_compliance.md",
+      "title": "第一章　刚度矩阵奇异时，哪些载荷还能承受"
+    },
+    {
+      "id": "complementary-energy-and-budget",
+      "file": "02_complementary_energy_and_budget.md",
+      "title": "第二章　把材料预算化成杆力的绝对值和"
+    },
+    {
+      "id": "multiple-loads-and-group-norms",
+      "file": "03_multiple_loads_and_group_norms.md",
+      "title": "第三章　同一组杆怎样分摊不同的载荷"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

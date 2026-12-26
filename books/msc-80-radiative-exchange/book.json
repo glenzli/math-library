@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-80-radiative-exchange",
+  "title": "表面辐射换热的数学",
+  "description": "从 Lambert 角系数的面积互易出发，求解灰漫表面的多次反射与面积加权热流。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lambert-kernel-and-view-factors",
+      "file": "01_lambert_kernel_and_view_factors.md",
+      "title": "第一章　Lambert 核与角系数"
+    },
+    {
+      "id": "radiosity-and-multiple-reflections",
+      "file": "02_radiosity_and_multiple_reflections.md",
+      "title": "第二章　有效辐射与多次反射"
+    },
+    {
+      "id": "net-radiative-flow-and-passive-nodes",
+      "file": "03_net_radiative_flow_and_passive_nodes.md",
+      "title": "第三章　净辐射热流与被动结点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

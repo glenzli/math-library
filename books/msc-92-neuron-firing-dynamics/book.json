@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-92-neuron-firing-dynamics",
+  "title": "神经元放电的动力系统",
+  "description": "用阈值初达、圆周流与守恒输运分析积分放电模型及其群体读数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "leaky-model-first-passage", "file": "01_leaky_model_and_first_passage.md", "title": "第一章　输入怎样决定下一次放电时刻"},
+    {"id": "quadratic-model-circle-flow", "file": "02_quadratic_model_and_circle_flow.md", "title": "第二章　从二次方程到圆周上的放电"},
+    {"id": "phase-density-and-population-flux", "file": "03_phase_density_and_population_flux.md", "title": "第三章　同一周期怎样产生不同的群体读数"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

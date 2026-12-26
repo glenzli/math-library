@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-92-diffusion-driven-patterns",
+  "title": "扩散驱动斑图的线性数学",
+  "description": "推导双组分扩散失稳的充要条件，并在有限区间和矩形上计算实际增长的 Neumann 模态。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "two-component-diffusion-instability",
+      "file": "01_two_component_diffusion_instability.md",
+      "title": "第一章　双组分扩散失稳的模态判据"
+    },
+    {
+      "id": "neumann-interval-and-mode-counting",
+      "file": "02_neumann_interval_and_mode_counting.md",
+      "title": "第二章　有限区间的 Neumann 谱与模态选择"
+    },
+    {
+      "id": "rectangle-multiplicity-and-energy-exclusion",
+      "file": "03_rectangle_multiplicity_and_energy_exclusion.md",
+      "title": "第三章　矩形的谱重数与耗散排除条件"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

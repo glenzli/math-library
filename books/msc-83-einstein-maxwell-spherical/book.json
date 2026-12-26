@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-83-einstein-maxwell-spherical",
+  "title": "球对称 Einstein–Maxwell 电真空",
+  "description": "从球对称电磁通量推导精确度量，并研究其视界、表面引力和中性零测地线。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "spherical-electrovac-and-charge",
+      "file": "01_spherical_electrovac_and_charge.md",
+      "title": "第一章　球面上的电通量怎样决定外部度量"
+    },
+    {
+      "id": "ingoing-null-coordinates-and-horizons",
+      "file": "02_ingoing_null_coordinates_and_horizons.md",
+      "title": "第二章　内外两个根怎样在同一张入射坐标图内通过"
+    },
+    {
+      "id": "neutral-null-orbits-and-critical-impact",
+      "file": "03_neutral_null_orbits_and_critical_impact.md",
+      "title": "第三章　两个圆轨候选中，哪一个决定外侧临界光线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
