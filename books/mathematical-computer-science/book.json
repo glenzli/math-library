@@ -234,6 +234,11 @@
       "title": "第四十四章　有类型的布尔函数为什么每条归约路都走得完"
     },
     {
+      "id": "backward-variable-liveness",
+      "file": "45_backward_variable_liveness.md",
+      "title": "第四十五章　从下一次读取倒推哪些旧值还要保留"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
