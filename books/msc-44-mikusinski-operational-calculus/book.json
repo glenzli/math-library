@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-44-mikusinski-operational-calculus",
+  "title": "Mikusiński 运算微积分",
+  "description": "指数阶卷积的消去律、卷积分式域与常系数初值问题。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "convolution-domain-and-quotients",
+      "title": "第一章　卷积什么时候允许作分母",
+      "file": "01_convolution_domain_and_quotients.md"
+    },
+    {
+      "id": "initial-values-and-operational-solutions",
+      "title": "第二章　积分的逆怎样带出微分初值",
+      "file": "02_initial_values_and_operational_solutions.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
