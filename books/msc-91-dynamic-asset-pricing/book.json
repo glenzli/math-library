@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-dynamic-asset-pricing",
+  "title": "有限树上的动态资产定价",
+  "description": "有限过滤树上的逐节点自融资、鞅定价、动态复制与美式卖方超复制。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "filtration-self-financing-and-binary-nodes",
+      "file": "01_filtration_self_financing_and_binary_nodes.md",
+      "title": "第一章　有限信息树、自融资与二叉节点定价"
+    },
+    {
+      "id": "dynamic-replication-and-incomplete-nodes",
+      "file": "02_dynamic_replication_and_incomplete_nodes.md",
+      "title": "第二章　多期复制、路径依赖与不完备节点"
+    },
+    {
+      "id": "american-claims-and-seller-superhedging",
+      "file": "03_american_claims_and_seller_superhedging.md",
+      "title": "第三章　美式票据、最优行权与卖方超复制"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

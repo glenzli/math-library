@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-suspension-sedimentation",
+  "title": "悬浮液沉降的数学",
+  "description": "从固液两相的体积守恒推导浓度方程，解出熵波并计算封闭沉降柱内的两条界面。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"phase-balance-and-flux","file":"01_phase_balance_and_flux.md","title":"第一章　颗粒往下走，浓度变化为何可能往上走"},
+    {"id":"entropy-waves-for-settling","file":"02_entropy_waves_for_settling.md","title":"第二章　一条浓度分界线会变陡还是展开"},
+    {"id":"two-front-batch-column","file":"03_two_front_batch_column.md","title":"第三章　沉降柱的两条界面何时相遇"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

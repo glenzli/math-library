@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-elastic-contact-and-friction",
+  "title": "弹性接触与干摩擦的数学",
+  "description": "从离散弹性支承、Winkler 地基压入和弹簧滑块三个模型学习固体接触与摩擦。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "normal-gap-and-reaction",
+      "file": "01_normal_gap_and_reaction.md",
+      "title": "第一章　间隙闭合时，哪个支点会开始承载"
+    },
+    {
+      "id": "winkler-axisymmetric-indentation",
+      "file": "02_winkler_axisymmetric_indentation.md",
+      "title": "第二章　压头下降时，接触区怎样扩大"
+    },
+    {
+      "id": "dry-friction-and-hysteresis",
+      "file": "03_dry_friction_and_hysteresis.md",
+      "title": "第三章　驱动端往返时，滑块为何走出两条路径"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

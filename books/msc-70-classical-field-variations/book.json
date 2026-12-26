@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-classical-field-variations",
+  "title": "经典场的变分与守恒",
+  "description": "由实标量场的局部作用量推导场方程、Noether 流和带有边界通量的积分守恒律。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "local-actions-and-compactly-supported-variations",
+      "file": "01_local_actions_and_compactly_supported_variations.md",
+      "title": "第一章　只在内部拨动一下，怎样得到场方程"
+    },
+    {
+      "id": "noether-identity-and-classical-currents",
+      "file": "02_noether_identity_and_classical_currents.md",
+      "title": "第二章　把连续对称变成一条局部守恒律"
+    },
+    {
+      "id": "energy-balance-and-boundary-flux",
+      "file": "03_energy_balance_and_boundary_flux.md",
+      "title": "第三章　局部守恒时，区域内的能量还会改变吗"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
