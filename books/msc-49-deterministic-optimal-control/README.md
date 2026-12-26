@@ -8,5 +8,7 @@
 
 1. [把一段最优行程从中间剪开](01_controlled_trajectories_and_dynamic_programming.md)
 2. [用一条微分不等式核验整段行程](02_hjb_equation_and_feedback_verification.md)
+3. [在值函数的折角上怎样检验方程](03_viscosity_solution_and_comparison.md)
+4. [只改一小段动作，终点的变化从哪里来](04_adjoint_and_pontryagin_minimum_principle.md)
 
 [习题解答](SOLUTIONS.md)

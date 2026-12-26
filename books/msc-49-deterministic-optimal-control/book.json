@@ -24,6 +24,16 @@
       "title": "第二章　用一条微分不等式核验整段行程"
     },
     {
+      "id": "viscosity-solution-and-comparison",
+      "file": "03_viscosity_solution_and_comparison.md",
+      "title": "第三章　在值函数的折角上怎样检验方程"
+    },
+    {
+      "id": "adjoint-and-pontryagin-minimum-principle",
+      "file": "04_adjoint_and_pontryagin_minimum_principle.md",
+      "title": "第四章　只改一小段动作，终点的变化从哪里来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }
