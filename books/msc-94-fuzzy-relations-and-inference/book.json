@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-94-fuzzy-relations-and-inference",
+  "title": "模糊关系与分级推断",
+  "description": "有限模糊集、阈值截集、关系合成与剩余蕴含的中文教材。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "graded-sets-and-cuts",
+      "file": "01_graded_sets_and_cuts.md",
+      "title": "第一章　同一张程度表怎样应对不同门槛"
+    },
+    {
+      "id": "max-min-relations-and-paths",
+      "file": "02_max_min_relations_and_paths.md",
+      "title": "第二章　中继路径能保住多少等级"
+    },
+    {
+      "id": "residuation-and-constraints",
+      "file": "03_residuation_and_constraints.md",
+      "title": "第三章　从合成结果的上限反推允许的输入"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
