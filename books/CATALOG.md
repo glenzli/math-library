@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 322 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 343 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -71,6 +71,8 @@
 - [拓扑群的度量化与完备化](msc-22-topological-groups-metrization-and-completion/README.md)
 - [微分代数与一阶 Picard–Vessiot 扩张](msc-12-differential-algebra-and-picard-vessiot/README.md)
 - [置换群与本原性](msc-20-permutation-groups-and-primitivity/README.md)
+- [近域、有限半域与平移平面](msc-12-nearfields-semifields-and-translation-planes/README.md)
+- [线性代数群与 Bruhat 分解](msc-20-linear-algebraic-groups-and-bruhat-decomposition/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -93,6 +95,7 @@
 - [实代数几何](msc-14-real-algebraic-geometry/README.md)
 - [Steinberg 群与代数 K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
 - [正合范畴与 Quillen K 理论](msc-19-exact-categories-and-quillen-k-theory/README.md)
+- [正特征多项式环的微分算子](msc-13-differential-operators-in-positive-characteristic/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -104,6 +107,8 @@
 - [无理数与有理逼近](msc-11-irrationality-and-rational-approximation/README.md)
 - [二次型与 Witt 理论](msc-11-quadratic-forms-and-witt-theory/README.md)
 - [二次数域与理想类群](msc-11-quadratic-number-fields-and-ideal-classes/README.md)
+- [整值多项式与固定除数](msc-11-integer-valued-polynomials-and-fixed-divisors/README.md)
+- [平面格点计数](msc-11-planar-lattice-point-counting/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -128,6 +133,7 @@
 - [可认证数表的生成与查用](msc-65-certified-numerical-tables/README.md)
 - [怎样给等值线作图附上误差保证](msc-65-certified-contour-plotting/README.md)
 - [数值计算的成本模型](msc-65-numerical-computation-cost-models/README.md)
+- [全正矩阵与变号递减](msc-15-totally-positive-matrices/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -152,6 +158,8 @@
 - [调和层与公理势论](msc-31-harmonic-sheaves-and-measures/README.md)
 - [不完全 Gamma 函数的数值求值](msc-33-incomplete-gamma-evaluation/README.md)
 - [Stieltjes–Wigert 多项式与对数正态矩](msc-33-stieltjes-wigert-polynomials/README.md)
+- [可测选择与 Aumann 积分](msc-28-aumann-integration/README.md)
+- [Mikusiński 运算微积分](msc-44-mikusinski-operational-calculus/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -191,6 +199,9 @@
 - [混合型偏微分方程](msc-35-mixed-type-partial-differential-equations/README.md)
 - [随机系数常微分方程](msc-34-random-ordinary-differential-equations/README.md)
 - [算术动力系统](msc-37-arithmetic-dynamics/README.md)
+- [脉冲常微分方程](msc-34-impulsive-ordinary-differential-equations/README.md)
+- [计算遍历论入门：从分箱矩阵到不变密度](msc-37-computational-ergodic-theory/README.md)
+- [线性积分方程组](msc-45-systems-of-linear-integral-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -300,6 +311,10 @@
 - [线性回归的影响诊断](msc-62-regression-influence-diagnostics/README.md)
 - [高斯均值的同时比较](msc-62-simultaneous-comparisons/README.md)
 - [流式分位数摘要](msc-62-streaming-quantile-summaries/README.md)
+- [完全收敛与样本均值](msc-60-complete-convergence-of-sample-means/README.md)
+- [名单实验的统计推断](msc-62-item-count-survey-experiments/README.md)
+- [随机效应与方差分量](msc-62-variance-components-and-mixed-models/README.md)
+- [零调整计数模型](msc-62-zero-altered-count-models/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -340,6 +355,7 @@
 - [有限树上的动态资产定价](msc-91-dynamic-asset-pricing/README.md)
 - [连续时间确定性最优控制](msc-49-deterministic-optimal-control/README.md)
 - [精算风险过程的数学](msc-91-actuarial-risk-processes/README.md)
+- [椭圆方程约束优化](msc-49-elliptic-pde-constrained-optimization/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -388,6 +404,10 @@
 - [非线性光学频率转换的数学](msc-78-nonlinear-optical-frequency-conversion/README.md)
 - [两模量子光学干涉](msc-81-quantum-optical-interference/README.md)
 - [有限自旋系统的蒙特卡洛方法](msc-82-monte-carlo-for-spin-systems/README.md)
+- [低雷诺数游动的数学](msc-76-low-reynolds-swimming/README.md)
+- [超流体流动的数学](msc-82-superfluid-hydrodynamics/README.md)
+- [三维 Regge 演算](msc-83-regge-calculus/README.md)
+- [行星大气的数学](msc-85-planetary-atmospheres/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -413,3 +433,4 @@
 - [相变传热的焓离散](msc-80-enthalpy-discretization-for-phase-change/README.md)
 - [统计天文学的选择效应](msc-85-statistical-astronomy-selection/README.md)
 - [球壳地磁势的数学](msc-86-geomagnetic-potential-fields/README.md)
+- [自然资源经济学的数学](msc-91-natural-resource-economics/README.md)

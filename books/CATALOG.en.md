@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 322 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 343 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -71,6 +71,8 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Metrization and Completion of Topological Groups](msc-22-topological-groups-metrization-and-completion/README.md)
 - [Differential Algebra and First-Order Picard–Vessiot Extensions](msc-12-differential-algebra-and-picard-vessiot/README.md)
 - [Permutation Groups and Primitivity](msc-20-permutation-groups-and-primitivity/README.md)
+- [Nearfields, Semifields and Translation Planes](msc-12-nearfields-semifields-and-translation-planes/README.md)
+- [Linear Algebraic Groups and Bruhat Decomposition](msc-20-linear-algebraic-groups-and-bruhat-decomposition/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -93,6 +95,7 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Real Algebraic Geometry](msc-14-real-algebraic-geometry/README.md)
 - [Steinberg Groups and Algebraic K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
 - [Exact Categories and Quillen K-Theory](msc-19-exact-categories-and-quillen-k-theory/README.md)
+- [Differential Operators in Positive Characteristic](msc-13-differential-operators-in-positive-characteristic/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -104,6 +107,8 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Irrationality and Rational Approximation](msc-11-irrationality-and-rational-approximation/README.md)
 - [Quadratic Forms and Witt Theory](msc-11-quadratic-forms-and-witt-theory/README.md)
 - [Quadratic Number Fields and Ideal Classes](msc-11-quadratic-number-fields-and-ideal-classes/README.md)
+- [Integer-Valued Polynomials and Fixed Divisors](msc-11-integer-valued-polynomials-and-fixed-divisors/README.md)
+- [Planar Lattice Point Counting](msc-11-planar-lattice-point-counting/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -128,6 +133,7 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Certified Numerical Tables](msc-65-certified-numerical-tables/README.md)
 - [Certified Contour Plotting](msc-65-certified-contour-plotting/README.md)
 - [Numerical Computation Cost Models](msc-65-numerical-computation-cost-models/README.md)
+- [Totally Positive Matrices](msc-15-totally-positive-matrices/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -152,6 +158,8 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Harmonic Sheaves and Axiomatic Potential Theory](msc-31-harmonic-sheaves-and-measures/README.md)
 - [Numerical Evaluation of the Incomplete Gamma Function](msc-33-incomplete-gamma-evaluation/README.md)
 - [Stieltjes–Wigert Polynomials and Lognormal Moments](msc-33-stieltjes-wigert-polynomials/README.md)
+- [Measurable Selection and Aumann Integrals](msc-28-aumann-integration/README.md)
+- [Mikusiński Operational Calculus](msc-44-mikusinski-operational-calculus/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -191,6 +199,9 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Mixed-Type Partial Differential Equations](msc-35-mixed-type-partial-differential-equations/README.md)
 - [Random-Coefficient Ordinary Differential Equations](msc-34-random-ordinary-differential-equations/README.md)
 - [Arithmetic Dynamics](msc-37-arithmetic-dynamics/README.md)
+- [Impulsive Ordinary Differential Equations](msc-34-impulsive-ordinary-differential-equations/README.md)
+- [Computational Ergodic Theory](msc-37-computational-ergodic-theory/README.md)
+- [Systems of Linear Integral Equations](msc-45-systems-of-linear-integral-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -300,6 +311,10 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Regression Influence Diagnostics](msc-62-regression-influence-diagnostics/README.md)
 - [Simultaneous Comparisons of Gaussian Means](msc-62-simultaneous-comparisons/README.md)
 - [Streaming Quantile Summaries](msc-62-streaming-quantile-summaries/README.md)
+- [Complete Convergence of Sample Means](msc-60-complete-convergence-of-sample-means/README.md)
+- [Item Count Survey Experiments](msc-62-item-count-survey-experiments/README.md)
+- [Variance Components and Mixed Models](msc-62-variance-components-and-mixed-models/README.md)
+- [Zero-Altered Count Models](msc-62-zero-altered-count-models/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -340,6 +355,7 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Dynamic Asset Pricing on Finite Trees](msc-91-dynamic-asset-pricing/README.md)
 - [Continuous-Time Deterministic Optimal Control](msc-49-deterministic-optimal-control/README.md)
 - [Mathematics of Actuarial Risk Processes](msc-91-actuarial-risk-processes/README.md)
+- [Elliptic PDE-Constrained Optimization](msc-49-elliptic-pde-constrained-optimization/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -388,6 +404,10 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Nonlinear Optical Frequency Conversion](msc-78-nonlinear-optical-frequency-conversion/README.md)
 - [Two-Mode Quantum Optical Interference](msc-81-quantum-optical-interference/README.md)
 - [Monte Carlo Methods for Finite Spin Systems](msc-82-monte-carlo-for-spin-systems/README.md)
+- [Low-Reynolds-Number Swimming](msc-76-low-reynolds-swimming/README.md)
+- [Superfluid Hydrodynamics](msc-82-superfluid-hydrodynamics/README.md)
+- [Three-Dimensional Regge Calculus](msc-83-regge-calculus/README.md)
+- [Mathematics of Planetary Atmospheres](msc-85-planetary-atmospheres/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -413,3 +433,4 @@ This catalog lists 322 textbooks in 16 subject groups. Volumes within a series a
 - [Enthalpy Discretization for Phase Change](msc-80-enthalpy-discretization-for-phase-change/README.md)
 - [Selection Effects in Statistical Astronomy](msc-85-statistical-astronomy-selection/README.md)
 - [Mathematics of Spherical-Shell Geomagnetic Potential](msc-86-geomagnetic-potential-fields/README.md)
+- [Mathematics of Natural Resource Economics](msc-91-natural-resource-economics/README.md)
