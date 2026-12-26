@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-group-transfer-and-normal-complements",
+  "title": "有限群转移与正规补",
+  "description": "用右陪集循环定义群转移，计算阿贝尔 Sylow 子群与交换子群的交并证明 Burnside 正规补定理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "transfer-from-right-cosets", "file": "01_transfer_from_right_cosets.md", "title": "第一章　从右陪集的循环提取群同态" },
+    { "id": "abelian-sylow-and-normal-complements", "file": "02_abelian_sylow_and_normal_complements.md", "title": "第二章　什么时候转移的核是正规补" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
