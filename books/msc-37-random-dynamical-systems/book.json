@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-37-random-dynamical-systems",
+  "title": "随机动力系统",
+  "description": "从有限噪声的随机迭代进入余循环、拉回随机不动点、平均收缩和平稳律。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "random-iteration-and-cocycles",
+      "file": "01_random_iteration_and_cocycles.md"
+    },
+    {
+      "id": "affine-pullback-and-stationary-laws",
+      "file": "02_affine_pullback_and_stationary_laws.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
