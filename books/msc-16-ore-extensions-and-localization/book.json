@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-ore-extensions-and-localization",
+  "title": "Ore 扩张与非交换局部化",
+  "description": "从偏多项式的左正形到两侧除法、共同倍式及 Ore 分式除环。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "ore-extensions-and-left-normal-form",
+      "file": "01_ore_extensions_and_left_normal_form.md",
+      "title": "第一章　从算子关系构造 Ore 扩张"
+    },
+    {
+      "id": "division-algorithms-and-ore-conditions",
+      "file": "02_division_algorithms_and_ore_conditions.md",
+      "title": "第二章　两侧除法与 Ore 条件"
+    },
+    {
+      "id": "ore-fraction-division-rings",
+      "file": "03_ore_fraction_division_rings.md",
+      "title": "第三章　从共同倍式构造分式除环"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
