@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 399 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 417 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -34,6 +34,7 @@
 - [柱状集合代数与一阶关系演算](msc-03-cylindric-set-algebras/README.md)
 - [超实数与一元微积分](msc-03-hyperreal-calculus/README.md)
 - [直觉主义线性逻辑的乘法片段](msc-03-multiplicative-linear-logic/README.md)
+- [认识逻辑与公共知识](msc-03-epistemic-logic-and-common-knowledge/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -84,6 +85,8 @@
 - [离散赋值环上的矩阵整阶](msc-16-matrix-orders-over-discrete-valuation-rings/README.md)
 - [紧群与李商](msc-22-compact-groups-and-lie-quotients/README.md)
 - [真作用与轨道空间](msc-22-proper-group-actions-and-quotients/README.md)
+- [Leibniz 代数与李商](msc-17-leibniz-algebras-and-lie-quotients/README.md)
+- [离散群胚与作用](msc-20-discrete-groupoids-and-actions/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -108,6 +111,7 @@
 - [正合范畴与 Quillen K 理论](msc-19-exact-categories-and-quillen-k-theory/README.md)
 - [正特征多项式环的微分算子](msc-13-differential-operators-in-positive-characteristic/README.md)
 - [截断多项式环的超积与进完备化](msc-13-ultraproducts-and-adic-quotients/README.md)
+- [有限交换环与局部分解](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -123,6 +127,7 @@
 - [平面格点计数](msc-11-planar-lattice-point-counting/README.md)
 - [Sidon 集与不同和](msc-11-sidon-sets-and-distinct-sums/README.md)
 - [Dirichlet 级数与 Riemann ζ 函数](msc-11-dirichlet-series-and-the-riemann-zeta-function/README.md)
+- [勾股三元组与平方数面积](msc-11-pythagorean-triples-and-square-areas/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -180,6 +185,7 @@
 - [半解析集与次解析投影](msc-32-semianalytic-and-subanalytic-sets/README.md)
 - [Kolmogorov–Arnold 连续叠加定理](msc-26-kolmogorov-superposition/README.md)
 - [度量空间的曲线族模与弱上梯度](msc-30-metric-modulus-and-upper-gradients/README.md)
+- [无穷测度与 Hopf 比值遍历定理](msc-28-infinite-measure-ergodic-theory/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -202,6 +208,9 @@
 - [Kreĭn 空间与不定度量上的算子](msc-46-krein-spaces-and-indefinite-operators/README.md)
 - [线性算子的稠密轨道](msc-47-hypercyclic-operators/README.md)
 - [超群调和分析](msc-43-hypergroup-harmonic-analysis/README.md)
+- [圆周上的谱综合](msc-43-circle-spectral-synthesis/README.md)
+- [Hardy 空间上的复合算子](msc-47-hardy-composition-operators/README.md)
+- [严格正积分算子的主特征值与谱隙](msc-47-positive-integral-operators/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -230,6 +239,7 @@
 - [双调和边值问题](msc-35-biharmonic-boundary-problems/README.md)
 - [调和圆环的外圈 Cauchy 问题](msc-35-overdetermined-harmonic-boundary-data/README.md)
 - [弱奇异非线性 Volterra 方程](msc-45-nonlinear-weakly-singular-volterra-equations/README.md)
+- [非自治线性演化方程](msc-34-nonautonomous-linear-evolution-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -355,6 +365,14 @@
 - [概率依赖树](msc-62-probabilistic-dependence-trees/README.md)
 - [标志点形状的 Procrustes 统计](msc-62-procrustes-shape-statistics/README.md)
 - [排序与选择](msc-62-ranking-and-selection/README.md)
+- [布朗面与矩形增量](msc-60-brownian-sheets-and-rectangle-increments/README.md)
+- [列联表的对应分析](msc-62-correspondence-analysis-of-contingency-tables/README.md)
+- [稀疏线性回归的去偏推断](msc-62-debiased-sparse-linear-inference/README.md)
+- [组序贯检验的错误率花费](msc-62-group-sequential-error-spending/README.md)
+- [由独立性刻画正态与 Gamma 分布](msc-62-independence-characterizations-of-distributions/README.md)
+- [格点样本和的鞍点近似](msc-62-lattice-saddlepoint-probabilities/README.md)
+- [局部平稳时间序列](msc-62-locally-stationary-time-series/README.md)
+- [正态总体的容限区间](msc-62-normal-tolerance-intervals/README.md)
 
 <a name="mathematical-computing"></a>
 
