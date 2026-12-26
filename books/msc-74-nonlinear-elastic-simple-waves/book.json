@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-nonlinear-elastic-simple-waves",
+  "title": "非线性弹性方程的经典简单波",
+  "description": "抽象一维双变量本构方程的守恒量、Riemann 不变量与周期简单波的经典解。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "elastic-characteristics",
+      "file": "01_elastic_p_system_and_riemann_invariants.md",
+      "title": "第一章　两个场耦合在一起时，怎样分出两族特征"
+    },
+    {
+      "id": "periodic-simple-waves",
+      "file": "02_periodic_simple_waves_and_classical_lifespan.md",
+      "title": "第二章　周期简单波如何由一族曲线重建"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

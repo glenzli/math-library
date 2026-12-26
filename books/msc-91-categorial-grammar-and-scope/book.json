@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-categorial-grammar-and-scope",
+  "title": "词序、范畴语法与量词作用域",
+  "description": "非交换斜线类型的应用归约、自由群不变量和有限语言组合语义。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "directional-word-types-and-order", "file": "01_directional_word_types_and_order.md" },
+    { "id": "composition-and-quantifier-scope", "file": "02_composition_and_quantifier_scope.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

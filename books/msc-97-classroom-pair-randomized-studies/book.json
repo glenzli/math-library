@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-classroom-pair-randomized-studies",
+  "title": "数学课堂研究中的配对班级随机试验",
+  "description": "以虚构班级汇总值研究配对随机化、估计目标和精确推断。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "paired-classroom-effects",
+      "file": "01_paired_classroom_effects_and_estimation_targets.md",
+      "title": "第一章　比较两个班，究竟在估计哪一种平均改进"
+    },
+    {
+      "id": "exact-sign-randomization",
+      "file": "02_exact_sign_randomization_and_sharp_null.md",
+      "title": "第二章　重新掷每一对硬币，怎样得到精确的显著性"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

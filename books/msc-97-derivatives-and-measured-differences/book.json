@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-derivatives-and-measured-differences",
+  "title": "从割线斜率到带误差的变化率",
+  "description": "面向微分学教育的双侧差商与导数，以及舍入读数误差和步长选择的精确数学实验。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "secants-and-derivative", "file": "01_secants_one_sided_limits_and_derivative.md", "title": "第一章　两点决定割线，一点的变化率从哪里来"},
+    {"id": "rounding-and-step", "file": "02_rounding_error_and_step_size_choice.md", "title": "第二章　步长为什么不能盲目缩小：读数误差与差商"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

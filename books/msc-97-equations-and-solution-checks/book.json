@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-equations-and-solution-checks",
+  "title": "解方程时，哪些步骤能保留原来的答案",
+  "description": "初中方程教学中的天平操作、一次方程同解变换、定义域和候选根检查。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "balance-and-linear-equations", "file": "01_balance_and_equivalent_linear_equations.md", "title": "第一章　天平怎样变，等式的答案就怎样留下"},
+    {"id": "domain-limits-and-candidate-roots", "file": "02_domain_limits_and_candidate_roots.md", "title": "第二章　消去、平方以后，为什么要核对候选根"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
