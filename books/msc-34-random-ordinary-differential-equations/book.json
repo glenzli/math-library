@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-random-ordinary-differential-equations",
+  "title": "随机系数常微分方程",
+  "description": "两态随机切换的路径积分、停留比例、加权矩方程和路径与矩稳定性的差别。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "switching-paths-and-occupation-times",
+      "file": "01_switching_paths_and_occupation_times.md"
+    },
+    {
+      "id": "moment-systems-and-stability",
+      "file": "02_moment_systems_and_stability.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
