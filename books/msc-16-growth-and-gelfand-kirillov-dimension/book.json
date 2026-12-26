@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-growth-and-gelfand-kirillov-dimension",
+  "title": "代数增长与 Gelfand–Kirillov 维数",
+  "description": "比较生成子空间的累积增长，计算单项式代数和 Weyl 代数的 Gelfand–Kirillov 维数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "generating-filtrations",
+      "file": "01_generating_subspaces_and_growth.md",
+      "title": "第一章　从生成元的乘积长度定义增长"
+    },
+    {
+      "id": "normal-form-growth",
+      "file": "02_monomial_normal_forms_and_weyl_algebra.md",
+      "title": "第二章　用单项式正规形计算增长"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
