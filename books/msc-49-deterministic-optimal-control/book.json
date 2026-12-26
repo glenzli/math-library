@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-49-deterministic-optimal-control",
+  "title": "连续时间确定性最优控制",
+  "description": "从有限时域受控常微分方程和代价拼接，推导动态规划与 Hamilton–Jacobi–Bellman 方程并核验反馈控制。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "controlled-trajectories-and-dynamic-programming",
+      "file": "01_controlled_trajectories_and_dynamic_programming.md",
+      "title": "第一章　把一段最优行程从中间剪开"
+    },
+    {
+      "id": "hjb-equation-and-feedback-verification",
+      "file": "02_hjb_equation_and_feedback_verification.md",
+      "title": "第二章　用一条微分不等式核验整段行程"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
