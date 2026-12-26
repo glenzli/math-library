@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-37-computational-ergodic-theory",
+  "title": "计算遍历论入门：从分箱矩阵到不变密度",
+  "description": "实区间上的密度转移算子、Ulam 矩阵、固定步数收敛，以及一个可精确求解的非均匀平稳密度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "transfer-operators-and-ulam-matrices",
+      "file": "01_transfer_operators_and_ulam_matrices.md"
+    },
+    {
+      "id": "invariant-densities-and-grid-limits",
+      "file": "02_invariant_densities_and_grid_limits.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
