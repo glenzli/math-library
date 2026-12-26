@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-90-polynomial-optimization-and-moments",
+  "title": "多项式优化与矩松弛",
+  "description": "以有限阶 Gram 证书和局部化矩矩阵连接多项式下界、固定阶对偶与松弛间隙。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "gram-coefficients-and-moment-dual",
+      "file": "01_gram_coefficients_and_moment_dual.md",
+      "title": "第一章　把猜到的多项式下界交给矩阵核对"
+    },
+    {
+      "id": "localizing-matrices-and-box-relaxation",
+      "file": "02_localizing_matrices_and_box_relaxation.md",
+      "title": "第二章　在可行域内使用约束给出的非负性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
