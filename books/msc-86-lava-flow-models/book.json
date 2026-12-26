@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-86-lava-flow-models",
+  "title": "熔岩薄层流动的数学",
+  "description": "用无量纲薄层模型推导斜面通量、水平有限支撑弱解与 Bingham 屈服阈值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "thin-layer-stress-and-flux",
+      "file": "01_thin_layer_stress_and_flux.md",
+      "title": "第一章　薄层受到什么力，截面就通过多少物质"
+    },
+    {
+      "id": "degenerate-spreading-and-weak-solution",
+      "file": "02_degenerate_spreading_and_weak_solution.md",
+      "title": "第二章　水平薄层如何保持质量并推进前沿"
+    },
+    {
+      "id": "yield-threshold-and-bingham-flux",
+      "file": "03_yield_threshold_and_bingham_flux.md",
+      "title": "第三章　有驱动力时，薄层为什么还可能静止"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

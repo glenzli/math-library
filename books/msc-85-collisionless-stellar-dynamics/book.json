@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-85-collisionless-stellar-dynamics",
+  "title": "无碰撞恒星动力学的数学",
+  "description": "用哈密顿特征构造恒星平衡，从速度矩推导球对称 Jeans 方程，并完整核对 Plummer 球的自洽性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "hamiltonian-characteristics-and-steady-distributions",
+      "file": "01_hamiltonian_characteristics_and_steady_distributions.md",
+      "title": "第一章　哈密顿特征与平稳分布"
+    },
+    {
+      "id": "spherical-jeans-and-anisotropy",
+      "file": "02_spherical_jeans_and_anisotropy.md",
+      "title": "第二章　球对称 Jeans 方程与速度各向异性"
+    },
+    {
+      "id": "self-consistent-plummer-sphere",
+      "file": "03_self_consistent_plummer_sphere.md",
+      "title": "第三章　Plummer 球的分布、引力与速度色散"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

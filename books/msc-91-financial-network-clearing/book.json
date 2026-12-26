@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-financial-network-clearing",
+  "title": "金融网络清算的数学",
+  "description": "用按比例偿付的有限债务网络学习清算固定点、唯一性与违约敏感度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "proportional-clearing-fixed-points",
+      "file": "01_proportional_clearing_fixed_points.md",
+      "title": "第一章　每个节点能付多少，要和它收到的款一起算"
+    },
+    {
+      "id": "leakage-and-uniqueness",
+      "file": "02_leakage_and_uniqueness.md",
+      "title": "第二章　沿债务路径走出去，为什么能保证清算唯一"
+    },
+    {
+      "id": "default-regimes-and-sensitivity",
+      "file": "03_default_regimes_and_sensitivity.md",
+      "title": "第三章　一家公司转为足额偿付，传播路径怎样改变"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

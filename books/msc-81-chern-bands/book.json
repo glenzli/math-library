@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-81-chern-bands",
+  "title": "两能带模型的 Chern 数与霍尔响应",
+  "description": "从谱投影推导 Berry 曲率，用映射度计算两能带相图，再连接完全占据能带的横向响应。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "band-projectors-and-curvature", "file": "01_band_projectors_and_berry_curvature.md", "title": "第一章　怎样用谱投影计算 Berry 曲率"},
+    {"id": "chern-number-and-gap", "file": "02_chern_number_degree_and_gap.md", "title": "第二章　一个整数怎样区分能带"},
+    {"id": "filled-band-hall-response", "file": "03_filled_band_hall_response.md", "title": "第三章　完全占据时的横向响应"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
