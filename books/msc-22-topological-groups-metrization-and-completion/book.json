@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-22-topological-groups-metrization-and-completion",
+  "title": "拓扑群的度量化与完备化",
+  "description": "从左右一致结构证明 Birkhoff–Kakutani 度量化与可度量拓扑群的 Raĭkov 完备化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "identity-neighbourhoods-and-group-uniformities",
+      "file": "01_identity_neighbourhoods_and_group_uniformities.md",
+      "title": "第一章　从单位邻域得到左右一致结构"
+    },
+    {
+      "id": "birkhoff-kakutani-invariant-metrics",
+      "file": "02_birkhoff_kakutani_invariant_metrics.md",
+      "title": "第二章　Birkhoff–Kakutani 定理与不变度量"
+    },
+    {
+      "id": "two-sided-cauchy-and-raikov-completion",
+      "file": "03_two_sided_cauchy_and_raikov_completion.md",
+      "title": "第三章　双侧 Cauchy 序列与 Raĭkov 完备化"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
