@@ -8,3 +8,5 @@
 2. [用圆弧常数求边界密度和内部误差](02_panel_galerkin_and_interior_error.md)
 
 [习题解答](SOLUTIONS.md)
+
+3. [圆弧加密以后哪些误差会被放大](03_circulant_spectrum_and_conditioning.md)

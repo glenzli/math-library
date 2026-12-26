@@ -96,3 +96,65 @@ $$
 把粗网格误差拆成这两个量的和，再取能量平方，就得到题给恒等式。可计算的 $\|\sigma_{h/2}-\sigma_h\|_E$ 给出粗网格误差的下界，因为还要加上一个非负的细网格误差平方。
 
 </div>
+
+## 第三章　圆弧加密以后哪些误差会被放大
+
+<div data-mb-solution="bem-03-sol01" data-mb-for="bem-03-ex01">
+
+**解答 3.1。** $N=2$ 时，$\ell=1$ 的同余类为全体奇数，正负项对称，所以
+
+$$
+\lambda_1=\frac{1}{\pi^2}
+\left(2\sum_{\substack{k\ge1\\k\ {\rm odd}}}\frac1{k^3}\right)
+=\frac{7\zeta(3)}{4\pi^2}.
+$$
+
+对称的两阶矩阵满足 $A_{00}=A_{11}$、$A_{01}=A_{10}$，又由行和为零得 $A_{01}=-A_{00}$。向量 $(1,-1)^{\mathsf T}$ 的特征值是 $2A_{00}$，所以 $A_{00}=7\zeta(3)/(8\pi^2)$、$A_{01}=-7\zeta(3)/(8\pi^2)$。该向量的平方范数为二，对应的密度是 $\chi$，故 $a(\chi,\chi)=2\lambda_1=7\zeta(3)/(2\pi^2)$。
+
+</div>
+
+<div data-mb-solution="bem-03-sol02" data-mb-for="bem-03-ex02">
+
+**解答 3.2。** $\ell=1$ 的同余类为 $\ldots,-7,-3,1,5,\ldots$，每个正奇数按绝对值各出现一次，故频率和为 $7\zeta(3)/8$。正弦的平方为 $1/2$，所以 $\lambda_1=7\zeta(3)/(8\pi^2)$。$\ell=3$ 与 $\ell=1$ 的频率和由正负互换得到相同的值，正弦平方也相同，因此 $\lambda_3=\lambda_1$。$\ell=2$ 的同余类中的绝对值是 $2,6,10,\ldots$，每个出现两次。频率和为 $2\cdot2^{-3}(7\zeta(3)/8)=7\zeta(3)/32$，正弦平方为一，故 $\lambda_2=7\zeta(3)/(16\pi^2)$。在零和子空间上，最大与最小特征值之比为二。
+
+</div>
+
+<div data-mb-solution="bem-03-sol03" data-mb-for="bem-03-ex03">
+
+**解答 3.3。** 被去掉的每项都严格为正，且非零模式的前因子为正，所以近似值从下方逼近。对 $j\ge J+1$，有 $\ell+jN\ge jN$。对 $j\le-J-1$，有 $|\ell+jN|\ge(|j|-1)N$。两个方向的尾部都可用 $N^{-3}\sum_{u\ge J}u^{-3}$ 控制。因此特征值误差至多为
+
+$$
+\frac{\sin^2(\pi\ell/N)}{\pi^2 N^2}
+\left(J^{-3}+\frac{1}{2J^2}\right).
+$$
+
+括号来自保留第一项 $J^{-3}$，再对其余项用 $\int_J^\infty x^{-3}\,\mathrm dx=1/(2J^2)$ 控制。代入 $N=4,\ell=2,J=4$ 得 $3/(1024\pi^2)$。由 $\pi>3$，这小于 $1/3072$，因此也小于 $1/3000$。
+
+</div>
+
+<div data-mb-solution="bem-03-sol04" data-mb-for="bem-03-ex04">
+
+**解答 3.4。** 当 $N=4$，三个 $s_\ell$ 分别为 $1,2,1$，所以 $D_N$ 的非零模式乘数依次为 $4,8,4$。由 3.2 题的值，$D_NA$ 对这三个模式都取特征值 $7\zeta(3)/(2\pi^2)$，其条件数为一。
+
+若改为 $Ns_\ell^2$，每个经缩放的特征值位于 $[c_0s_\ell,C_0s_\ell]$。取最高的尺度 $s_\ell=\lfloor N/2\rfloor$，可知最大特征值至少为 $c_0\lfloor N/2\rfloor$。取 $\ell=1$，可知最小特征值至多为 $C_0$。所以条件数至少为 $(c_0/C_0)\lfloor N/2\rfloor$，随网格加密而无界。
+
+</div>
+
+<div data-mb-solution="bem-03-sol05" data-mb-for="bem-03-ex05">
+
+**解答 3.5。** 因为 $A$ 对称且 $A{\bf1}=0$，任意 $Ac$ 都满足 $\mathbf 1^{\mathsf T}Ac=0$。故 $\widetilde b$ 的总和不为零时无法成为某个 $Ac$。令
+
+$$
+\widehat b=\widetilde b-\frac{\mathbf1^{\mathsf T}\widetilde b}{N}\mathbf1 .
+$$
+
+它是零和向量，且 $\widetilde b-\widehat b$ 为常数向量，与一切零和向量正交。因此对任意 $c$，
+
+$$
+\|Ac-\widetilde b\|_2^2
+=\|Ac-\widehat b\|_2^2+\|\widehat b-\widetilde b\|_2^2.
+$$
+
+第二项独立于 $c$，第一项在 $Ac=\widehat b$ 时为零。上章已证明在零和子空间上 $A$ 可逆，故该约束下恰有一个解，使原残差取最小。
+
+</div>

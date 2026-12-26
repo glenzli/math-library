@@ -25,6 +25,11 @@
       "title": "第二章　用圆弧常数求边界密度和内部误差"
     },
     {
+      "id": "circulant-spectrum-and-conditioning",
+      "file": "03_circulant_spectrum_and_conditioning.md",
+      "title": "第三章　圆弧加密以后哪些误差会被放大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
