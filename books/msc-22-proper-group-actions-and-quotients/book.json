@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-22-proper-group-actions-and-quotients",
+  "title": "真作用与轨道空间",
+  "description": "证明紧群的轨道商、局部紧群的紧输运子判据与自由离散真作用的覆盖结论，并分析典型反例。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "compact-actions-and-orbit-spaces", "file": "01_compact_actions_and_orbit_spaces.md", "title": "第一章　从紧群的轨道得到 Hausdorff 商" },
+    { "id": "proper-actions-and-discrete-coverings", "file": "02_proper_actions_and_discrete_coverings.md", "title": "第二章　用紧输运子找到覆盖的片" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
