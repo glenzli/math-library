@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-certified-contour-plotting",
+  "title": "怎样给等值线作图附上误差保证",
+  "description": "从折线图的误差围栏到双线性单元的精确配对，再到网格拼接与真实曲线的定位。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "导读" },
+    { "id": "linear-interpolation-and-root-location", "file": "01_linear_interpolation_and_root_location.md", "title": "第一章　两次采样之间，图线可能偏离多远" },
+    { "id": "bilinear-contour-pairing", "file": "02_bilinear_contour_pairing.md", "title": "第二章　方格四边都遇到等值线，该怎样配对" },
+    { "id": "grid-stitching-and-curve-location", "file": "03_grid_stitching_and_curve_location.md", "title": "第三章　把单元曲线拼起来，再定位真实曲线" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

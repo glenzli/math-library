@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-numerical-computation-cost-models",
+  "title": "数值计算的成本模型",
+  "description": "用工作量、并行深度和双层存储搬运量比较归约、密集块乘和稀疏矩阵向量乘。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录与阅读准备"
+    },
+    {
+      "id": "work-depth-and-tree-reduction",
+      "file": "01_work_depth_and_tree_reduction.md",
+      "title": "第一章　十三个数相加需要多少步"
+    },
+    {
+      "id": "blocked-multiplication-and-word-transfers",
+      "file": "02_blocked_multiplication_and_word_transfers.md",
+      "title": "第二章　数据留多久决定了矩阵乘法的搬运量"
+    },
+    {
+      "id": "sparse-matrix-vector-and-row-scheduling",
+      "file": "03_sparse_matrix_vector_and_row_scheduling.md",
+      "title": "第三章　稀疏矩阵的行怎样分工并共享向量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

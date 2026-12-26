@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-certified-numerical-tables",
+  "title": "可认证数表的生成与查用",
+  "description": "用同一张指数函数小表讲解显式余项、有证书的十进位舍入、区间查表与反查。",
+  "language": "zh-CN",
+  "license": {
+    "name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md", "title": "可认证数表的生成与查用"},
+    {"id": "rational-series", "file": "01_rational_series_and_table_generation.md", "title": "第一章　用有限个有理数确定表值的范围"},
+    {"id": "decimal-rounding", "file": "02_decimal_rounding_and_certified_digits.md", "title": "第二章　表上最后一位怎样确定"},
+    {"id": "lookup-and-inversion", "file": "03_certified_lookup_and_inverse_lookup.md", "title": "第三章　怎样查表中间的数和反查自变量"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
