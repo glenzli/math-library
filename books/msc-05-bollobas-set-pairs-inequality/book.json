@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "msc-05-bollobas-set-pairs-inequality",
+  "title": "Bollobás 集合对不等式",
+  "description": "由随机排列事件的互斥性推导带权集合对不等式，证明大小受限时的锐界与 LYM 推论。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "random-permutations-and-set-pairs",
+      "file": "01_random_permutations_and_set_pairs.md",
+      "title": "第一章　在一条随机排列中数集合对"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
