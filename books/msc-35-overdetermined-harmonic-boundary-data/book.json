@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-35-overdetermined-harmonic-boundary-data",
+  "title": "调和圆环的外圈 Cauchy 问题",
+  "description": "调和圆环内向延拓的准确可解条件、最优条件稳定指数和 Fourier 截断。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "outer-cauchy-data-and-exact-compatibility",
+      "file": "01_outer_cauchy_data_and_exact_compatibility.md"
+    },
+    {
+      "id": "conditional-stability-and-spectral-cutoff",
+      "file": "02_conditional_stability_and_spectral_cutoff.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
