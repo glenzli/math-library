@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-43-hypergroup-harmonic-analysis",
+  "title": "超群调和分析",
+  "description": "有限共轭类卷积、平面径向轨道、Haar 测度和 Bessel 特征函数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "conjugacy-classes-and-finite-characters",
+      "title": "第一章　共轭类上怎样保留乘法的概率",
+      "file": "01_conjugacy_classes_and_finite_characters.md"
+    },
+    {
+      "id": "radial-convolution-and-bessel-characters",
+      "title": "第二章　平面上相加以后只看半径",
+      "file": "02_radial_convolution_and_bessel_characters.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
