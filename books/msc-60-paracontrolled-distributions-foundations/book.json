@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-paracontrolled-distributions-foundations",
+  "title": "副受控分布基础",
+  "description": "从频率对的副乘积拆分与共振反例出发，构造有限频带控制系数下的增强分布乘积。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "frequency-pairs-and-resonance",
+      "file": "01_frequency_pairs_and_resonance.md",
+      "title": "第一章　低频怎样调制高频，共振怎样落回常数"
+    },
+    {
+      "id": "enhanced-resonance-and-controlled-products",
+      "file": "02_enhanced_resonance_and_controlled_products.md",
+      "title": "第二章　带增强数据的受控乘积"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

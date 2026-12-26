@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-loewner-evolution",
+  "title": "弦 Loewner 演化",
+  "description": "上半平面的弦 Loewner 方程、布朗驱动的缩放与固定实标记的碰撞阈值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "chordal-loewner-ode",
+      "file": "01_chordal_loewner_ode.md",
+      "title": "第一章　在上半平面解由实函数驱动的方程"
+    },
+    {
+      "id": "brownian-driving-and-boundary-collision",
+      "file": "02_brownian_driving_and_boundary_collision.md",
+      "title": "第二章　布朗驱动怎样改变边界点的命运"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

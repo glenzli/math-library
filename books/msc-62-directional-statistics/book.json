@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-directional-statistics",
+  "title": "方向数据的统计",
+  "description": "用合成向量、轴向投影和圆周似然研究方位与集中程度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "resultant-vectors-and-axes", "file": "01_resultant_vectors_and_axes.md"},
+    {"id": "von-mises-likelihood-and-first-harmonic", "file": "02_von_mises_likelihood_and_first_harmonic.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

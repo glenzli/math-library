@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-statistical-meta-analysis",
+  "title": "统计荟萃分析",
+  "description": "以独立研究的效应合并、加权平方和与新研究预测建立随机效应的频率学推断。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "common-effect-and-exact-q",
+      "file": "01_common_effect_and_exact_q.md",
+      "title": "第一章　给精度不同的研究分配权重"
+    },
+    {
+      "id": "random-effects-and-prediction",
+      "file": "02_random_effects_and_prediction.md",
+      "title": "第二章　研究间异质性怎样进入预测"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
