@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-valuation-domains-and-pruefer-rings",
+  "title": "赋值环与 Prüfer 整环",
+  "description": "用整除关系、离散赋值和局部化研究理想，从赋值环走到 Prüfer 整环。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "divisibility-and-valuation-rings", "file": "01_divisibility_and_valuation_rings.md" },
+    { "id": "discrete-valuations-and-ideal-chains", "file": "02_discrete_valuations_and_ideal_chains.md" },
+    { "id": "locally-principal-ideals-and-pruefer-domains", "file": "03_locally_principal_ideals_and_pruefer_domains.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}
