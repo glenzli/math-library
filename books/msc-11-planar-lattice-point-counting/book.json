@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-planar-lattice-point-counting",
+  "title": "平面格点计数",
+  "description": "用单位方格控制圆盘和扇形的边界误差，再用 Möbius 反演数本原格点。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "unit-cells-and-boundary-errors",
+      "file": "01_unit_cells_and_boundary_errors.md",
+      "title": "第一章　用单位方格估计圆盘和扇形中的格点"
+    },
+    {
+      "id": "primitive-lattice-points-and-mobius-inversion",
+      "file": "02_primitive_lattice_points_and_mobius_inversion.md",
+      "title": "第二章　从所有格点中数出本原格点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
