@@ -128,3 +128,122 @@ $$
 此时必要条件失效，故零控制不再最优。
 
 </div>
+
+## 第三章　用同一张网格传递载荷时，误差怎样进入代价
+
+<div data-mb-solution="sol-elliptic-control-03-01" data-mb-for="elliptic-control-03-01">
+
+**3.1** $V_h$ 由帽函数 $\varphi$ 张成，且其导数在两个半区间上分别为 $2,-2$，故 $\mathfrak a(\varphi,\varphi)=4$。记 $S_hw=b\varphi$，用 $v_h=\varphi$ 测试得 $b=(w,\varphi)_H/4$。当 $w=1$，帽函数下方的面积为 $1/2$，故 $S_h1=\varphi/8$。由于 $\int_0^1\varphi^2\,dx=1/3$，有 $S_h\varphi=\varphi/12$。算子的值域是一维，任何非零特征值的特征向量都落在值域内，因此 $1/12$ 是唯一非零特征值。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-03-02" data-mb-for="elliptic-control-03-02">
+
+**3.2** 粗网格空间包含在细网格空间中，因为细分单元保留原来在该单元仿射的性质。令 $y_f=S_{\mathrm{fine}}w$、$y_c=S_{\mathrm{coarse}}w$。两方程在粗空间的任一测试函数上右端相同，故 $\mathfrak a(y_f-y_c,y_c)=0$。取各自的解作为各自方程的测试函数得 $(w,y_f-y_c)_H=\|y_f\|_{\mathfrak a}^2-\|y_c\|_{\mathfrak a}^2$，再用正交平方和便是所求。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-03-03" data-mb-for="elliptic-control-03-03">
+
+**3.3** 当 $c=0$，第 3.3 节给出 $S_h1=I_h S1$。设 $s=x-x_j$，则这一单元上的误差二阶导数为 $-1$，两个端点为零，所以误差为 $s(h_j-s)/2$，导数为 $h_j/2-s$。在 $[0,h_j]$ 上积分得到
+
+$$
+\int_0^{h_j}(h_j/2-s)^2\,ds=\frac{h_j^3}{12},\qquad
+\frac14\int_0^{h_j}s^2(h_j-s)^2\,ds=\frac{h_j^5}{120} .
+$$
+
+后一式可令 $s=h_jt$，再积 $t^2-2t^3+t^4$。对单元求和即得两条平方误差恒等式。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-03-04" data-mb-for="elliptic-control-03-04">
+
+**3.4** 设 $y_i=S_{h,i}w$，$e=y_1-y_2$，并记由 $c_1$ 定义的能量内积为 $\mathfrak a_1$。两式相减后，用 $e$ 测试得到 $\mathfrak a_1(e,e)=((c_2-c_1)y_2,e)_H$。于是
+
+$$
+\|e\|_{\mathfrak a_1}^2\leq\|c_1-c_2\|_\infty\|y_2\|_H\|e\|_H
+\leq\|c_1-c_2\|_\infty\|w\|_H\|e\|_{\mathfrak a_1} .
+$$
+
+若 $e=0$，所需估计直接成立。否则约去 $\|e\|_{\mathfrak a_1}$，由 $\|e\|_H\leq\|e\|_{\mathfrak a_1}$ 得结论，对单位载荷取上确界即可。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-03-05" data-mb-for="elliptic-control-03-05">
+
+**3.5** 记 $E_j=(x_j,x_{j+1})$、$e=Sw-S_hw$。第 3.3 节的节点插值公式说明 $e$ 在两个单元端点都为零，且 $S_hw$ 在该单元内仿射。由 $-(Sw)''=w$，得 $-e''=w$ 几乎处处。由一端的零值和 Cauchy–Schwarz，$\|e\|_{L^2(E_j)}\leq h_j\|e'\|_{L^2(E_j)}$。积分分部的端点项为零，因而
+
+$$
+\|e'\|_{L^2(E_j)}^2=(w,e)_{L^2(E_j)}\leq h_j\|w\|_{L^2(E_j)}\|e'\|_{L^2(E_j)} .
+$$
+
+若导数范数为零，$e$ 已等于零。若导数范数为正，约掉它再用一遍前面的零端点估计，便得 $\|e\|_{L^2(E_j)}\leq h_j^2\|w\|_{L^2(E_j)}$。当该处载荷为零，这个界和连续性一起给出单元上的零误差。
+
+</div>
+
+## 第四章　状态用网格表示，控制在哪些点达到上限
+
+<div data-mb-solution="sol-elliptic-control-04-01" data-mb-for="elliptic-control-04-01">
+
+**4.1** 写 $u=b\varphi+z$，其中 $(z,\varphi)_H=0$。习题 3.1 给 $S_hz=0$、$S_h\varphi=\varphi/12$。$z$ 只给代价增加了 $\alpha\|z\|_H^2/2$，所以最优控制必须有 $z=0$。对 $b$ 最小化 $(b/12-d)^2+\alpha b^2$，求导得 $(1/144+\alpha)b=d/12$。故唯一极小者为
+
+$$
+u_h=\frac{12d}{1+144\alpha}\varphi .
+$$
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-04-02" data-mb-for="elliptic-control-04-02">
+
+**4.2** 额外约束把 $u$ 限为 $b\varphi$，逐点的盒约束等价于 $0\leq b\leq1$。给定 $d=24+11/96$ 与 $\alpha=1$，习题 4.1 中的一元二次函数的无约束极小系数为 $12d/145>1$。故可行区间最优系数为 $b=1$。变分离散下的最优控制为 $\min\{1,2\varphi\}$。再次利用帽函数两支的换元，有
+
+$$
+\|\min\{1,2\varphi\}-\varphi\|_H^2
+=\int_0^{1/2}t^2\,dt+\int_{1/2}^1(1-t)^2\,dt=\frac1{12} .
+$$
+
+所求距离为 $1/\sqrt{12}$。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-04-03" data-mb-for="elliptic-control-04-03">
+
+**4.3** 令两份数据的梯度分别为 $G_h,\widetilde G_h$，并写 $e=u_h-\widetilde u_h$。在两次变分不等式中互换测试控制，得 $(G_h(u_h),e)_H\leq0$ 与 $(\widetilde G_h(\widetilde u_h),e)_H\geq0$。又有
+
+$$
+\alpha\|e\|_H^2\leq(G_h(u_h)-G_h(\widetilde u_h),e)_H
+\leq(\widetilde G_h(\widetilde u_h)-G_h(\widetilde u_h),e)_H .
+$$
+
+第一条不等式用到了 $S_h$ 自伴，额外的平方项是 $\|S_he\|_H^2$。右端的梯度差等于 $S_h^2(\widetilde f-f)-S_h(\widetilde y_d-y_d)$。Cauchy–Schwarz 与算子范数给出所需上界，$e\ne0$ 时约去 $\alpha\|e\|_H$，而 $e=0$ 时结论直接成立。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-04-04" data-mb-for="elliptic-control-04-04">
+
+**4.4** 第 3.1 节有 $\|S_hz\|_{\mathfrak a}\leq\|z\|_H$。对状态分解
+
+$$
+y_h(u_h)-y_*=S_h(u_h-u_*)+(S_h-S)(f+u_*) .
+$$
+
+第一项用能量稳定性，第二项用定理 3.2 的一阶能量误差。伴随差写成 $S_h(y_h(u_h)-y_*)+(S_h-S)(y_*-y_d)$，同样分别用能量稳定性和一阶误差。两式便得到所需界，其中伴随的第一项可用定理 4.2 的二阶 $H$ 误差估计。
+
+</div>
+
+<div data-mb-solution="sol-elliptic-control-04-05" data-mb-for="elliptic-control-04-05">
+
+**4.5** 梯度差由自伴算子 $A_h=\alpha I+S_h^2$ 作用在控制差上。它满足 $(A_hw,w)_H\geq\alpha\|w\|_H^2$ 和 $\|A_h\|_{H\to H}\leq\alpha+1$。展开 $\|w-\gamma A_hw\|_H^2$，得到其至多为 $[1-2\gamma\alpha+\gamma^2(\alpha+1)^2]\|w\|_H^2=q^2\|w\|_H^2$。再用盒投影的 $1$-Lipschitz 性，得 $T_h$ 的收缩界。由命题 4.1 的变分不等式和投影判据，$u_h=T_hu_h$，所以
+
+$$
+\|v-u_h\|_H\leq\|v-T_hv\|_H+q\|v-u_h\|_H .
+$$
+
+由 $q<1$，移项并加上定理 4.2 的控制误差，即得
+
+$$
+\|v-u_*\|_H\leq\frac{\|v-T_hv\|_H}{1-q}+\frac{B^2Dh^2}{\alpha},
+\qquad D=\|y_*-y_d\|_H+\|f+u_*\|_H .
+$$
+
+</div>

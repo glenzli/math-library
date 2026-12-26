@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "msc-49-elliptic-pde-constrained-optimization",
   "title": "椭圆方程约束优化",
-  "description": "从 Dirichlet 弱状态与强凸跟踪代价，进入伴随梯度、盒约束投影和可算的分布控制模型。",
+  "description": "从 Dirichlet 弱状态与盒约束，进入有限元状态算子、变分离散与最优控制的二阶误差。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -22,6 +22,16 @@
       "id": "adjoint-derivative-and-box-constraints",
       "file": "02_adjoint_derivative_and_box_constraints.md",
       "title": "第二章　一条伴随方程怎样给出每处的用力上限"
+    },
+    {
+      "id": "galerkin-state-operator-and-quadratic-error",
+      "file": "03_galerkin_state_operator_and_quadratic_error.md",
+      "title": "第三章　用同一张网格传递载荷时，误差怎样进入代价"
+    },
+    {
+      "id": "variational-discretization-of-box-controls",
+      "file": "04_variational_discretization_of_box_controls.md",
+      "title": "第四章　状态用网格表示，控制在哪些点达到上限"
     },
     {
       "id": "solutions",
