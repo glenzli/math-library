@@ -29,6 +29,16 @@
       "title": "第三章　用多项式在不同点的取值保存一条记录"
     },
     {
+      "id": "sparse-checks-and-stopping-sets",
+      "file": "04_sparse_checks_and_stopping_sets.md",
+      "title": "第四章　顺着只有一个空缺的校验逐项补齐"
+    },
+    {
+      "id": "erasure-probabilities-and-failure-events",
+      "file": "05_erasure_probabilities_and_failure_events.md",
+      "title": "第五章　随机空缺有多大概率使恢复失败"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

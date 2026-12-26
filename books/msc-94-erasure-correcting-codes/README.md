@@ -11,3 +11,8 @@
 3. [用多项式在不同点的取值保存一条记录](03_polynomial_evaluation_codes.md)
 
 [习题解答](SOLUTIONS.md)
+
+第四章把恢复过程限制为一次使用一条校验。校验只碰到一个空缺时可以先填这一个，填上的值又可能使另一条校验可用。第五章把确定的擦除集合换成随机擦除，用最小距离、停止集和各坐标的擦除概率分别计算两种恢复方法的失败事件。
+
+4. [顺着只有一个空缺的校验逐项补齐](04_sparse_checks_and_stopping_sets.md)
+5. [随机空缺有多大概率使恢复失败](05_erasure_probabilities_and_failure_events.md)
