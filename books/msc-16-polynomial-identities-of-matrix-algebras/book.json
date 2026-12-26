@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-polynomial-identities-of-matrix-algebras",
+  "title": "矩阵代数的多项式恒等式",
+  "description": "用自由结合多项式、外代数和矩阵单位证明 Amitsur–Levitzki 恒等式与精确次数下界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "free-associative-polynomials",
+      "file": "01_free_associative_polynomials_and_polarization.md",
+      "title": "第一章　把矩阵恒等式写成自由代数里的多项式"
+    },
+    {
+      "id": "exterior-proof",
+      "file": "02_exterior_algebra_and_amitsur_levitzki.md",
+      "title": "第二章　用外代数证明 Amitsur–Levitzki 恒等式"
+    },
+    {
+      "id": "minimal-degree",
+      "file": "03_matrix_unit_paths_and_minimal_degree.md",
+      "title": "第三章　用矩阵单位证明次数下界"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
