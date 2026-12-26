@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-debiased-sparse-linear-inference",
+  "title": "稀疏线性回归的去偏推断",
+  "description": "从固定设计 Lasso 的兼容条件推导一步修正与带余量的有限样本坐标置信区间。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lasso-error-and-one-step-correction",
+      "file": "01_lasso_error_and_one_step_correction.md",
+      "title": "第一章　先收缩的系数怎样校正一次"
+    },
+    {
+      "id": "finite-gaussian-intervals-and-direction-constraints",
+      "file": "02_finite_gaussian_intervals_and_direction_constraints.md",
+      "title": "第二章　给高斯波动和剩余偏差各留多少余量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

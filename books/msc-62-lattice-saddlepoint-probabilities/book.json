@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-lattice-saddlepoint-probabilities",
+  "title": "格点样本和的鞍点近似",
+  "description": "用指数倾斜和 Fourier 反演给出有限格点样本和的均匀局部误差、精确尾前因子与阈值取整。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "tilted-lattice-local-normal-bound",
+      "file": "01_tilted_lattice_local_normal_bound.md",
+      "title": "第一章　把罕见的格点搬到新分布的中心"
+    },
+    {
+      "id": "exact-lattice-tails-and-threshold-rounding",
+      "file": "02_exact_lattice_tails_and_threshold_rounding.md",
+      "title": "第二章　右尾是一串带几何权重的格点"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

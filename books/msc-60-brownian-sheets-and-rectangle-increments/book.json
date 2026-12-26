@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-brownian-sheets-and-rectangle-increments",
+  "title": "布朗面与矩形增量",
+  "description": "用二维白噪声构造布朗面并证明矩形独立、切片分布、样本连续性与平方变差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "gaussian-area-and-rectangle-increments", "file": "01_gaussian_area_and_rectangle_increments.md"},
+    {"id": "dyadic-continuity-and-rectangle-variation", "file": "02_dyadic_continuity_and_rectangle_variation.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

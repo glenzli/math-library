@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-normal-tolerance-intervals",
+  "title": "正态总体的容限区间",
+  "description": "正态总体内容的一侧非中心 Student 校准、双侧精确积分反演及预测与容限的区别。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "one-sided-normal-content",
+      "file": "01_one_sided_normal_content.md",
+      "title": "第一章　怎样保证总体的一定比例低于一个上限"
+    },
+    {
+      "id": "two-sided-normal-content",
+      "file": "02_two_sided_normal_content.md",
+      "title": "第二章　怎样校准以样本均值为中心的双侧容限"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
