@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-non-archimedean-banach-spaces",
+  "title": "非阿基米德 Banach 空间与算子",
+  "description": "用形式 Laurent 级数构造超度量完备域，证明零收敛序列空间的对偶与有界矩阵算子判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "ultrametric-fields-series-and-c0",
+      "file": "01_ultrametric_fields_series_and_c0.md",
+      "title": "第一章　只用最大一项控制级数的尾部"
+    },
+    {
+      "id": "duals-and-matrix-operators-on-c0",
+      "file": "02_duals_and_matrix_operators_on_c0.md",
+      "title": "第二章　用一列测量或一张矩阵处理无穷坐标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
