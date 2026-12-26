@@ -12,5 +12,7 @@
 4. [只改一小段动作，终点的变化从哪里来](04_adjoint_and_pontryagin_minimum_principle.md)
 5. [多少次换挡足以逼近连续控制](05_time_discretization_and_euler_bellman.md)
 6. [车停在两个格点之间，下一步怎样计价](06_state_grids_and_monotone_interpolation.md)
+7. [什么时候最低成本确实能取到](07_existence_by_weak_compactness_and_convexity.md)
+8. [按时间混合的动作能逼近什么](08_finite_action_relaxation_and_chattering.md)
 
 [习题解答](SOLUTIONS.md)

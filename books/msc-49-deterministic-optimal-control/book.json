@@ -44,6 +44,16 @@
       "title": "第六章　车停在两个格点之间，下一步怎样计价"
     },
     {
+      "id": "existence-by-weak-compactness-and-convexity",
+      "file": "07_existence_by_weak_compactness_and_convexity.md",
+      "title": "第七章　什么时候最低成本确实能取到"
+    },
+    {
+      "id": "finite-action-relaxation-and-chattering",
+      "file": "08_finite_action_relaxation_and_chattering.md",
+      "title": "第八章　按时间混合的动作能逼近什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }
