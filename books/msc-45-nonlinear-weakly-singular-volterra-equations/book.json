@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-45-nonlinear-weakly-singular-volterra-equations",
+  "title": "弱奇异非线性 Volterra 方程",
+  "description": "幂型因果积分的 Picard 收敛、最大解、爆破与延迟启动。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fractional-kernel-and-picard-convergence",
+      "title": "第一章　弱奇异核怎样累积 Picard 迭代",
+      "file": "01_fractional_kernel_and_picard_convergence.md"
+    },
+    {
+      "id": "continuation-blowup-and-waiting-time-solutions",
+      "title": "第二章　局部轨道何时延续，何时会分叉",
+      "file": "02_continuation_blowup_and_waiting_time_solutions.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
