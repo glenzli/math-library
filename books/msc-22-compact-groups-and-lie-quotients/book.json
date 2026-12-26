@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-22-compact-groups-and-lie-quotients",
+  "title": "紧群与李商",
+  "description": "用有限酉表示重建紧 Hausdorff 群，证明无小子群判据与到李群的同态因子化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "finite-unitary-quotients-and-inverse-limits", "file": "01_finite_unitary_quotients_and_inverse_limits.md", "title": "第一章　怎样从有限维矩阵商重建紧群" },
+    { "id": "no-small-subgroups-and-factorization", "file": "02_no_small_subgroups_and_factorization.md", "title": "第二章　什么时候只剩一层李商" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
