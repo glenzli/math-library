@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-93-switched-dynamical-systems",
+  "title": "离散切换动力系统",
+  "description": "从矩阵乘积、公共 Lyapunov 函数到平均停留时间的离散切换稳定性教材。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "导读" },
+    { "id": "discrete-switching-and-product-growth", "file": "01_discrete_switching_and_product_growth.md", "title": "第一章　两个会衰减的模式交替时为何增长" },
+    { "id": "common-norms-and-quadratic-lyapunov-functions", "file": "02_common_norms_and_quadratic_lyapunov_functions.md", "title": "第二章　一把公共范数怎样度量所有模式" },
+    { "id": "multiple-lyapunov-functions-and-average-dwell-time", "file": "03_multiple_lyapunov_functions_and_average_dwell_time.md", "title": "第三章　切换有代价时如何计入停留时间" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-extrapolation-and-convergence-acceleration",
+  "title": "外推与收敛加速",
+  "description": "从离散计算的误差展开出发，学习 Richardson 外推、Romberg 表和 Aitken 序列变换。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录与阅读准备"
+    },
+    {
+      "id": "richardson-and-error-expansions",
+      "file": "01_richardson_and_error_expansions.md",
+      "title": "第一章　用两个步长消去主误差"
+    },
+    {
+      "id": "extrapolation-tables-and-romberg",
+      "file": "02_extrapolation_tables_and_romberg.md",
+      "title": "第二章　从节点权重到 Romberg 表"
+    },
+    {
+      "id": "aitken-delta-squared-and-degeneracy",
+      "file": "03_aitken_delta_squared_and_degeneracy.md",
+      "title": "第三章　用三个序列项估计误差比率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

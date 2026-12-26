@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-68-relational-data-theory",
+  "title": "关系数据的数学基础",
+  "description": "从有限关系查询到函数依赖和无损分解，以课程登记为贯穿例，并证明闭包判据与 BCNF 分解。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "阅读入口" },
+    { "id": "finite-relations-and-queries", "file": "01_finite_relations_and_queries.md", "title": "第一章　把两张表接起来" },
+    { "id": "functional-dependencies-and-closure", "file": "02_functional_dependencies_and_closure.md", "title": "第二章　一组属性可以确定什么" },
+    { "id": "lossless-decomposition-and-preservation", "file": "03_lossless_decomposition_and_preservation.md", "title": "第三章　拆表后怎样恢复记录与约束" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
