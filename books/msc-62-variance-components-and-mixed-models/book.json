@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-variance-components-and-mixed-models",
+  "title": "随机效应与方差分量",
+  "description": "以平衡高斯随机截距为例，推导方差分解、组内相关的精确推断及边界上的受限最大似然。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "gaussian-random-intercepts-and-mean-squares", "file": "01_gaussian_random_intercepts_and_mean_squares.md"},
+    {"id": "exact-icc-and-restricted-likelihood", "file": "02_exact_icc_and_restricted_likelihood.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-item-count-survey-experiments",
+  "title": "名单实验的统计推断",
+  "description": "完全随机分配下的计数差与抽签方差、累计分布的兼容性，以及敏感项比例的识别界限。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "randomization-and-prevalence",
+      "file": "01_randomization_and_prevalence.md",
+      "title": "第一章　多加一项以后，两组平均计数相差多少"
+    },
+    {
+      "id": "cdf-compatibility-and-identification",
+      "file": "02_cdf_compatibility_and_identification.md",
+      "title": "第二章　两组计数分布能相差多少"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

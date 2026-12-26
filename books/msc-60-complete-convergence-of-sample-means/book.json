@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-complete-convergence-of-sample-means",
+  "title": "完全收敛与样本均值",
+  "description": "通过截断四阶矩、对称化与最大值不等式证明偏差概率可和的二阶矩刻画，并比较嵌套样本和独立重抽。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "complete-convergence-and-sufficiency",
+      "file": "01_complete_convergence_and_sufficiency.md",
+      "title": "第一章　给所有样本量的偏差概率求和"
+    },
+    {
+      "id": "second-moment-necessity-and-row-couplings",
+      "file": "02_second_moment_necessity_and_row_couplings.md",
+      "title": "第二章　从偏差次数反推二阶矩"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

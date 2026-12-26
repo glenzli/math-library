@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-zero-altered-count-models",
+  "title": "零调整计数模型",
+  "description": "从零截断 Poisson 推导门槛与零膨胀模型的识别、嵌套和精确样本似然。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "zero-truncation-and-identification",
+      "file": "01_zero_truncation_and_identification.md",
+      "title": "第一章　零次数由哪些过程产生"
+    },
+    {
+      "id": "likelihood-and-boundary-fits",
+      "file": "02_likelihood_and_boundary_fits.md",
+      "title": "第二章　样本里的零怎样决定拟合"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
