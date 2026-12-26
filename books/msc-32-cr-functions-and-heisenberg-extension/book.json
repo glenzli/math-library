@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-cr-functions-and-heisenberg-extension",
+  "title": "Heisenberg 边界上的 CR 函数与全纯延拓",
+  "description": "从复切空间推导切向 Cauchy–Riemann 算子，并用竖直 Fourier 变换延拓 Schwartz CR 数据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "complex-tangency-and-heisenberg-fields",
+      "file": "01_complex_tangency_and_heisenberg_fields.md",
+      "title": "第一章　在实超曲面上找出复切方向"
+    },
+    {
+      "id": "vertical-fourier-and-holomorphic-extension",
+      "file": "02_vertical_fourier_and_holomorphic_extension.md",
+      "title": "第二章　把竖直频率送入全纯的上侧延拓"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
