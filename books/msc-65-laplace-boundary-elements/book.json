@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-65-laplace-boundary-elements",
+  "title": "Laplace 方程的圆弧边界元",
+  "description": "从圆盘上的对数单层势与常数核空间出发，构造圆弧 Galerkin 方程并估计内部误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录与阅读准备"
+    },
+    {
+      "id": "circular-logarithmic-single-layer",
+      "file": "01_circular_logarithmic_single_layer.md",
+      "title": "第一章　圆盘内的温度怎样由边缘上的分布给出"
+    },
+    {
+      "id": "panel-galerkin-and-interior-error",
+      "file": "02_panel_galerkin_and_interior_error.md",
+      "title": "第二章　用圆弧常数求边界密度和内部误差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
