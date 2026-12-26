@@ -14,3 +14,5 @@
 
 4. [在小圆盘里认证复 Newton 迭代](04_certified_complex_newton_disks.md)
 5. [从圆周样本认证圆盘内的调和值](05_certified_poisson_disk_sampling.md)
+
+6. [用圆周样本计算导数时，采样半径该取多大](06_cauchy_differentiation_and_sample_radius.md)
