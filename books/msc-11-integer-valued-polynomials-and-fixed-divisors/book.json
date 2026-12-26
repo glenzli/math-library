@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-integer-valued-polynomials-and-fixed-divisors",
+  "title": "整值多项式与固定除数",
+  "description": "用前向差分构造 Newton 二项式基，由有限样值判定整性、计算固定除数并证明阶乘锐界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "newton-basis-and-integer-values",
+      "file": "01_newton_basis_and_integer_values.md",
+      "title": "第一章　用相邻的样值判定多项式是否整值"
+    },
+    {
+      "id": "fixed-divisors-and-factorial-bounds",
+      "file": "02_fixed_divisors_and_factorial_bounds.md",
+      "title": "第二章　从有限样值算出所有取值的最大公因数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
