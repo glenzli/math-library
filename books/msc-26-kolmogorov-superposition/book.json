@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-26-kolmogorov-superposition",
+  "title": "Kolmogorov–Arnold 连续叠加定理",
+  "description": "用错位盒覆盖和 Baire 方法固定一元内函数，再通过误差收缩把连续多变量函数精确表示为一元函数的叠加。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "shifted-box-covers-and-fixed-inner-functions",
+      "file": "01_shifted_box_covers_and_fixed_inner_functions.md",
+      "title": "第一章　怎样让固定的一元内函数分开细盒"
+    },
+    {
+      "id": "residual-contraction-and-exact-superposition",
+      "file": "02_residual_contraction_and_exact_superposition.md",
+      "title": "第二章　用一元外函数逐次消去余差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
