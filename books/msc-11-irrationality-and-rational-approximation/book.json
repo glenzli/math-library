@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-11-irrationality-and-rational-approximation",
+  "title": "无理数与有理逼近",
+  "description": "用阶乘和整数端点积分证明经典无理性，并以 Dirichlet 和 Liouville 两种界理解无理性指数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "integer-witnesses-for-irrationality",
+      "file": "01_integer_witnesses_for_irrationality.md",
+      "title": "第一章　怎样用一个小于一的正整数证明无理性"
+    },
+    {
+      "id": "dirichlet-liouville-and-irrationality-exponents",
+      "file": "02_dirichlet_liouville_and_irrationality_exponents.md",
+      "title": "第二章　有理逼近能有多准，代数次数又限制了什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
