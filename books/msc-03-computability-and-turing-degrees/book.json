@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-03-computability-and-turing-degrees",
+  "title": "可计算性与图灵度",
+  "description": "从预言机的有限查询与图灵归约，到相对停机跳跃和有限损伤解决 Post 问题。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "oracle-computation-and-turing-reducibility",
+      "file": "01_oracle_computation_and_turing_reducibility.md",
+      "title": "第一章　预言机计算与图灵归约"
+    },
+    {
+      "id": "computable-enumerability-and-the-turing-jump",
+      "file": "02_computable_enumerability_and_the_turing_jump.md",
+      "title": "第二章　相对可枚举性与图灵跳跃"
+    },
+    {
+      "id": "finite-injury-and-posts-problem",
+      "file": "03_finite_injury_and_posts_problem.md",
+      "title": "第三章　有限损伤与 Post 问题"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
