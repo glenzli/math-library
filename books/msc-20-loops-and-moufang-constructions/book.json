@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-loops-and-moufang-constructions",
+  "title": "幺拟群与 Moufang 构造",
+  "description": "从左右除法和结合核研究幺拟群，推导中心扩张的结合缺陷与 Moufang 逆性质，并完整验证 Chein 的两份群拷贝构造。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "quasigroups-loops-and-nuclei", "file": "01_quasigroups_loops_and_nuclei.md", "title": "第一章　可以消元的乘法怎样得到单位元" },
+    { "id": "central-extensions-and-associators", "file": "02_central_extensions_and_associators.md", "title": "第二章　用中心坐标量出括号的差" },
+    { "id": "moufang-identity-and-chein-loops", "file": "03_moufang_identity_and_chein_loops.md", "title": "第三章　哪一种部分结合律能控制逆元" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
