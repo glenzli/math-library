@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 456 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 474 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -94,6 +94,9 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [Compact Semilattices and Order Limits](msc-22-compact-semilattices-and-order-limits/README.md)
 - [Natural Duality for Join-Semilattices with Zero](msc-08-semilattice-natural-duality/README.md)
 - [Finite MV Chains and Diagonal Blocks](msc-06-finite-mv-chains/README.md)
+- [Critical Pairs and Gröbner–Shirshov Normal Forms](msc-16-grobner-shirshov-normal-forms/README.md)
+- [Ultraproducts of Matrix Rings and Rank Ideals](msc-16-matrix-ring-ultraproducts/README.md)
+- [Procyclic Galois Cohomology of Finite Fields](msc-12-procyclic-galois-cohomology/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -121,6 +124,9 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [Finite Commutative Rings and Local Decomposition](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
 - [Hensel Lifting over Complete Valuation Rings](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
 - [Residue Pullback Integral Domains](msc-13-residue-pullback-integral-domains/README.md)
+- [Grothendieck Groups for Persistence](msc-19-grothendieck-groups-for-persistence/README.md)
+- [Border Bases and Finite Free Quotient Families](msc-13-border-bases-and-quotient-families/README.md)
+- [Newton Polyhedra and Integral Closure of Monomial Ideals](msc-13-newton-polyhedra-and-monomial-ideal-closure/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -200,6 +206,8 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [CR Functions and Heisenberg Extension](msc-32-cr-functions-and-heisenberg-extension/README.md)
 - [Operator-Valued Summability](msc-40-operator-valued-summability/README.md)
 - [Matrix Summability Fields and Values](msc-40-matrix-summability-fields/README.md)
+- [Double Matrix Summability](msc-40-double-matrix-summability/README.md)
+- [Absolute Weighted Mean Summability](msc-40-absolute-weighted-means/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -229,6 +237,8 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [Uniform Algebras and Boundaries](msc-46-uniform-algebras-and-boundaries/README.md)
 - [Semivariation and Integration of Vector Measures](msc-46-vector-measure-integration/README.md)
 - [Projective-Limit Topological Algebras](msc-46-projective-limit-algebras/README.md)
+- [Distribution Convolution and Causal Solution Operators](msc-46-convolutions-of-distributions/README.md)
+- [Superposition Operators in Lp Spaces](msc-46-superposition-operators-in-lp/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -442,6 +452,7 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [Semidefinite Optimization](msc-90-semidefinite-optimization/README.md)
 - [Polynomial Optimization and Moments](msc-90-polynomial-optimization-and-moments/README.md)
 - [Semi-Infinite Linear Optimization](msc-90-semi-infinite-linear-optimization/README.md)
+- [Measure-Model Impulse Controls and Time Grids](msc-49-impulse-controls-as-measures/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -510,6 +521,13 @@ This catalog lists 456 textbooks in 16 subject groups. Volumes within a series a
 - [Qubit State Tomography](msc-81-qubit-state-tomography/README.md)
 - [Planar Rigid-Body Statics](msc-70-planar-rigid-body-statics/README.md)
 - [Frictionless Rigid-Body Impacts](msc-70-frictionless-impacts/README.md)
+- [Incompressible Finite-Strain Elasticity and Tangent Stiffness](msc-74-incompressible-finite-strain/README.md)
+- [Relaxation and Creep in Nonlinear Viscoelastic Solids](msc-74-nonlinear-viscoelastic-solids/README.md)
+- [Orientation Moments of Planar Material Textures](msc-74-planar-texture-moments/README.md)
+- [Inertial and Moving Reference Frames](msc-70-inertial-and-moving-frames/README.md)
+- [Momentum and Energy in Passive Mass Collection](msc-70-passive-mass-collection/README.md)
+- [Nonlinear Normal Modes of Coupled Oscillators](msc-70-nonlinear-normal-modes/README.md)
+- [Reactive Tracers in Circulating Water](msc-76-reactive-water-tracers/README.md)
 
 <a name="applied-modeling"></a>
 

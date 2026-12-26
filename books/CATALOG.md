@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 456 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 474 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -94,6 +94,9 @@
 - [紧拓扑半格与序极限](msc-22-compact-semilattices-and-order-limits/README.md)
 - [带零并半格的自然对偶](msc-08-semilattice-natural-duality/README.md)
 - [有限 MV 链与直积中的对角块](msc-06-finite-mv-chains/README.md)
+- [非交换多项式的临界对与正规形](msc-16-grobner-shirshov-normal-forms/README.md)
+- [矩阵环的超积与秩理想](msc-16-matrix-ring-ultraproducts/README.md)
+- [有限域的 Galois 上同调维数](msc-12-procyclic-galois-cohomology/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -121,6 +124,9 @@
 - [有限交换环与局部分解](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
 - [完备离散赋值环上的 Hensel 提升](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
 - [由剩余域构造的局部整环](msc-13-residue-pullback-integral-domains/README.md)
+- [用 Grothendieck 群给持久同调记账](msc-19-grothendieck-groups-for-persistence/README.md)
+- [边界基与有限自由商的族](msc-13-border-bases-and-quotient-families/README.md)
+- [Newton 多面体与单项式理想的整闭包](msc-13-newton-polyhedra-and-monomial-ideal-closure/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -200,6 +206,8 @@
 - [Heisenberg 边界上的 CR 函数与全纯延拓](msc-32-cr-functions-and-heisenberg-extension/README.md)
 - [算子值矩阵求和](msc-40-operator-valued-summability/README.md)
 - [矩阵求和法的比较与收敛域](msc-40-matrix-summability-fields/README.md)
+- [双指标矩阵的正则求和](msc-40-double-matrix-summability/README.md)
+- [带权平均的绝对可和性](msc-40-absolute-weighted-means/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -229,6 +237,8 @@
 - [一致函数代数的字符与边界](msc-46-uniform-algebras-and-boundaries/README.md)
 - [向量测度的半变差与积分](msc-46-vector-measure-integration/README.md)
 - [拓扑代数的逆极限、可逆元与谱](msc-46-projective-limit-algebras/README.md)
+- [分布卷积与因果解算子](msc-46-convolutions-of-distributions/README.md)
+- [逐点非线性在 Lᵖ 空间中的微分](msc-46-superposition-operators-in-lp/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -442,6 +452,7 @@
 - [半定优化：从矩阵约束到最优值证书](msc-90-semidefinite-optimization/README.md)
 - [多项式优化与矩松弛](msc-90-polynomial-optimization-and-moments/README.md)
 - [半无限线性规划：连续约束与有限证书](msc-90-semi-infinite-linear-optimization/README.md)
+- [脉冲控制的测度模型与时间网格](msc-49-impulse-controls-as-measures/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -510,6 +521,13 @@
 - [单量子位态层析的数学](msc-81-qubit-state-tomography/README.md)
 - [平面刚体静力学](msc-70-planar-rigid-body-statics/README.md)
 - [无摩擦刚体碰撞的数学](msc-70-frictionless-impacts/README.md)
+- [不可压弹性的有限变形与切线刚度](msc-74-incompressible-finite-strain/README.md)
+- [非线性黏弹性材料中的松弛与蠕变](msc-74-nonlinear-viscoelastic-solids/README.md)
+- [平面材料织构的取向矩](msc-74-planar-texture-moments/README.md)
+- [惯性参考系与运动坐标](msc-70-inertial-and-moving-frames/README.md)
+- [收集质量时的动量与能量](msc-70-passive-mass-collection/README.md)
+- [耦合振子的非线性模态](msc-70-nonlinear-normal-modes/README.md)
+- [循环水中的反应性示踪物](msc-76-reactive-water-tracers/README.md)
 
 <a name="applied-modeling"></a>
 
