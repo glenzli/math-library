@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-31-martin-boundary-of-random-walks",
+  "title": "随机游走的 Martin 边界",
+  "description": "以 Green 核的比值辨认无穷远的方向，并在规则树上用端空间的测度表示非负调和函数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "green-kernels-and-normalized-limits",
+      "file": "01_green_kernels_and_normalized_limits.md",
+      "title": "第一章　把同一目标的到达机会相除"
+    },
+    {
+      "id": "regular-tree-ends-and-harmonic-representation",
+      "file": "02_regular_tree_ends_and_harmonic_representation.md",
+      "title": "第二章　树上的每一条射线怎样决定调和核"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
