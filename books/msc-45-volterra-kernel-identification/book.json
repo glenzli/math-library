@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-45-volterra-kernel-identification",
+  "title": "Volterra 卷积核的辨识与稳定性",
+  "description": "因果卷积核的精确辨识、有限区间差分及确定性误差界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "exact-identification-from-a-known-input",
+      "title": "第一章　怎样从一条响应中确定卷积核",
+      "file": "01_exact_identification_from_a_known_input.md"
+    },
+    {
+      "id": "noisy-response-and-sharp-stability",
+      "title": "第二章　有误差的响应能恢复到什么精度",
+      "file": "02_noisy_response_and_sharp_stability.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
