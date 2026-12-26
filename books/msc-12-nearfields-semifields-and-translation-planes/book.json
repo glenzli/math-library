@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-12-nearfields-semifields-and-translation-planes",
+  "title": "近域、有限半域与平移平面",
+  "description": "从右近域和有限半域的 Dickson 构造出发，经同位与单位正规化建立平移平面及其算子铺展。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "right-nearfields-and-dickson-construction",
+      "file": "01_right_nearfields_and_dickson_construction.md",
+      "title": "第一章　右近域与 Dickson 的二次构造"
+    },
+    {
+      "id": "finite-semifields-and-unit-normalization",
+      "file": "02_finite_semifields_and_unit_normalization.md",
+      "title": "第二章　有限半域与乘法单位的正规化"
+    },
+    {
+      "id": "affine-planes-and-semifield-spreads",
+      "file": "03_affine_planes_and_semifield_spreads.md",
+      "title": "第三章　从有限乘法到平移平面与铺展"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
