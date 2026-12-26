@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 446 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 456 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -92,6 +92,8 @@
 - [有限群的交换概率与生成概率](msc-20-commuting-and-generating-probabilities/README.md)
 - [有限群转移与正规补](msc-20-group-transfer-and-normal-complements/README.md)
 - [紧拓扑半格与序极限](msc-22-compact-semilattices-and-order-limits/README.md)
+- [带零并半格的自然对偶](msc-08-semilattice-natural-duality/README.md)
+- [有限 MV 链与直积中的对角块](msc-06-finite-mv-chains/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -118,6 +120,7 @@
 - [截断多项式环的超积与进完备化](msc-13-ultraproducts-and-adic-quotients/README.md)
 - [有限交换环与局部分解](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
 - [完备离散赋值环上的 Hensel 提升](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
+- [由剩余域构造的局部整环](msc-13-residue-pullback-integral-domains/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -196,6 +199,7 @@
 - [Sobolev 容量与准连续代表](msc-31-sobolev-capacity-and-quasicontinuity/README.md)
 - [Heisenberg 边界上的 CR 函数与全纯延拓](msc-32-cr-functions-and-heisenberg-extension/README.md)
 - [算子值矩阵求和](msc-40-operator-valued-summability/README.md)
+- [矩阵求和法的比较与收敛域](msc-40-matrix-summability-fields/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -223,6 +227,8 @@
 - [严格正积分算子的主特征值与谱隙](msc-47-positive-integral-operators/README.md)
 - [测试函数空间的严格 LF 拓扑](msc-46-strict-lf-test-function-spaces/README.md)
 - [一致函数代数的字符与边界](msc-46-uniform-algebras-and-boundaries/README.md)
+- [向量测度的半变差与积分](msc-46-vector-measure-integration/README.md)
+- [拓扑代数的逆极限、可逆元与谱](msc-46-projective-limit-algebras/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -502,6 +508,8 @@
 - [干颗粒应力模型的数学](msc-76-granular-stress-models/README.md)
 - [双边界圆环的静电矩量](msc-78-electrostatic-boundary-moments/README.md)
 - [单量子位态层析的数学](msc-81-qubit-state-tomography/README.md)
+- [平面刚体静力学](msc-70-planar-rigid-body-statics/README.md)
+- [无摩擦刚体碰撞的数学](msc-70-frictionless-impacts/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -537,3 +545,5 @@
 - [联结学习的预测误差动力学](msc-91-associative-learning-dynamics/README.md)
 - [等待退出博弈的数学](msc-91-timing-games/README.md)
 - [怎样从有限数据辨识线性系统](msc-93-linear-system-identification/README.md)
+- [形态性状的树上简约法](msc-92-morphological-character-parsimony/README.md)
+- [湖盆混合与停留时间](msc-92-lake-mixing-and-residence-time/README.md)

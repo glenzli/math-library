@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 446 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 456 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -92,6 +92,8 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Commuting and Generating Probabilities](msc-20-commuting-and-generating-probabilities/README.md)
 - [Group Transfer and Normal Complements](msc-20-group-transfer-and-normal-complements/README.md)
 - [Compact Semilattices and Order Limits](msc-22-compact-semilattices-and-order-limits/README.md)
+- [Natural Duality for Join-Semilattices with Zero](msc-08-semilattice-natural-duality/README.md)
+- [Finite MV Chains and Diagonal Blocks](msc-06-finite-mv-chains/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -118,6 +120,7 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Ultraproducts and Adic Quotients](msc-13-ultraproducts-and-adic-quotients/README.md)
 - [Finite Commutative Rings and Local Decomposition](msc-13-finite-commutative-rings-and-local-decomposition/README.md)
 - [Hensel Lifting over Complete Valuation Rings](msc-13-hensel-lifting-over-complete-valuation-rings/README.md)
+- [Residue Pullback Integral Domains](msc-13-residue-pullback-integral-domains/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -196,6 +199,7 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Sobolev Capacity and Quasicontinuity](msc-31-sobolev-capacity-and-quasicontinuity/README.md)
 - [CR Functions and Heisenberg Extension](msc-32-cr-functions-and-heisenberg-extension/README.md)
 - [Operator-Valued Summability](msc-40-operator-valued-summability/README.md)
+- [Matrix Summability Fields and Values](msc-40-matrix-summability-fields/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -223,6 +227,8 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Positive Integral Operators](msc-47-positive-integral-operators/README.md)
 - [Strict LF Test Function Spaces](msc-46-strict-lf-test-function-spaces/README.md)
 - [Uniform Algebras and Boundaries](msc-46-uniform-algebras-and-boundaries/README.md)
+- [Semivariation and Integration of Vector Measures](msc-46-vector-measure-integration/README.md)
+- [Projective-Limit Topological Algebras](msc-46-projective-limit-algebras/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -502,6 +508,8 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Granular Stress Models](msc-76-granular-stress-models/README.md)
 - [Electrostatic Boundary Moments](msc-78-electrostatic-boundary-moments/README.md)
 - [Qubit State Tomography](msc-81-qubit-state-tomography/README.md)
+- [Planar Rigid-Body Statics](msc-70-planar-rigid-body-statics/README.md)
+- [Frictionless Rigid-Body Impacts](msc-70-frictionless-impacts/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -537,3 +545,5 @@ This catalog lists 446 textbooks in 16 subject groups. Volumes within a series a
 - [Associative Learning Dynamics](msc-91-associative-learning-dynamics/README.md)
 - [Timing Games](msc-91-timing-games/README.md)
 - [Linear System Identification](msc-93-linear-system-identification/README.md)
+- [Parsimony of Morphological Characters on Trees](msc-92-morphological-character-parsimony/README.md)
+- [Lake Mixing and Residence Times](msc-92-lake-mixing-and-residence-time/README.md)
