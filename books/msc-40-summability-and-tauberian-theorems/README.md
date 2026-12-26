@@ -7,7 +7,11 @@
 1. [第一章　什么时候带权读数保留极限](01_regular_matrix_methods.md)
 2. [第二章　等权平均与几何折扣](02_cesaro_and_abel_summability.md)
 3. [第三章　怎样从平均值恢复部分和](03_tauberian_recovery.md)
+4. [第四章　当两个求和上限各自变大](04_multiple_series_and_regular_convergence.md)
+5. [第五章　平均值稳定以后还可以测量什么](05_absolute_and_strong_summability.md)
 
 [查看全部题解](SOLUTIONS.md)
 
 第一章从收敛数列出发证明矩阵方法的正则性判据。第二章把等权平均、折扣平均及普通收敛接成一条包含链，用明确的发散例说明反向蕴涵怎样失败。第三章分别给出 Abel 求和和 Cesàro 求和的 Tauber 型恢复，所需条件直接写在级数项上。
+
+第四章用正则收敛条件统一双级数的矩形极限与两种迭代和。第五章从绝对 Cesàro 可和证明一阶强收敛，并用有界和无界部分和的例子核对不同强阶的含义。这两章补入多指标级数与绝对、强求和，分别对应 MSC2020 的 40B05 和 40F05。[MSC2020 分类表](https://msc2020.org/MSC_2020.pdf#page=109)

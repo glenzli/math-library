@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "msc-40-summability-and-tauberian-theorems",
   "title": "求和方法与 Tauber 定理",
-  "description": "正则矩阵、Cesàro 与 Abel 求和及其 Tauber 型逆定理。",
+  "description": "正则矩阵、Cesàro 与 Abel 求和、Tauber 型恢复、二重级数与强可和性。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -27,6 +27,16 @@
       "id": "tauberian-recovery",
       "file": "03_tauberian_recovery.md",
       "title": "第三章　怎样从平均值恢复部分和"
+    },
+    {
+      "id": "multiple-series-and-regular-convergence",
+      "file": "04_multiple_series_and_regular_convergence.md",
+      "title": "第四章　当两个求和上限各自变大"
+    },
+    {
+      "id": "absolute-and-strong-summability",
+      "file": "05_absolute_and_strong_summability.md",
+      "title": "第五章　平均值稳定以后还可以测量什么"
     },
     {
       "id": "solutions",
