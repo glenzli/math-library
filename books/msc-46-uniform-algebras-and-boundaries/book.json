@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-uniform-algebras-and-boundaries",
+  "title": "一致函数代数的字符与边界",
+  "description": "从多项式凸包进入字符、圆盘和闭环域代数，并用峰函数确定最小闭范数边界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "polynomial-hulls-and-characters",
+      "file": "01_polynomial_hulls_and_characters.md",
+      "title": "第一章　边界上的函数为什么还能在孔里取值"
+    },
+    {
+      "id": "peak-points-and-annulus-boundaries",
+      "file": "02_peak_points_and_annulus_boundaries.md",
+      "title": "第二章　一个环域为什么有时需要保留两圈边界"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
