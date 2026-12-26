@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-semianalytic-and-subanalytic-sets",
+  "title": "半解析集与次解析投影",
+  "description": "从局部解析符号条件出发，研究相对紧投影，并证明 Osgood 型像为何没有半解析的局部描述。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "local-signs-and-vanishing-germs",
+      "file": "01_local_signs_and_vanishing_germs.md",
+      "title": "第一章　有限个解析符号能描述哪些集合"
+    },
+    {
+      "id": "relatively-compact-projections-and-osgood",
+      "file": "02_relatively_compact_projections_and_osgood.md",
+      "title": "第二章　消去一个参数以后还剩下什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
