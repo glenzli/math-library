@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-28-aumann-integration",
+  "title": "可测选择与 Aumann 积分",
+  "description": "从紧值映射的命中可测性得到方向极大选择，再研究集值积分的支撑、凸性与紧性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "compact-valued-measurable-maximizers",
+      "file": "01_compact_valued_measurable_maximizers.md",
+      "title": "第一章　逐点的最优选择何时可测"
+    },
+    {
+      "id": "aumann-integrals-and-support-functions",
+      "file": "02_aumann_integrals_and_support_functions.md",
+      "title": "第二章　积分后所有可能的值组成什么集合"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
