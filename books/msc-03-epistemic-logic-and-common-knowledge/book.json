@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "msc-03-epistemic-logic-and-common-knowledge",
+  "title": "认识逻辑与公共知识",
+  "description": "从 S5 信息划分进入多主体知识、公共知识的有限路径与最大不动点，以及模态深度和公开宣告。",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "information-partitions-and-multiagent-knowledge",
+      "file": "01_information_partitions_and_multiagent_knowledge.md",
+      "title": "第一章　信息划分与多主体知识"
+    },
+    {
+      "id": "common-knowledge-paths-and-fixed-points",
+      "file": "02_common_knowledge_paths_and_fixed_points.md",
+      "title": "第二章　公共知识的有限路径与最大不动点"
+    },
+    {
+      "id": "modal-depth-and-public-announcements",
+      "file": "03_modal_depth_and_public_announcements.md",
+      "title": "第三章　有限深度的边界与公开宣告"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
