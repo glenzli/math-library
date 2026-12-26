@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-30-quaternionic-slice-regular-functions",
+  "title": "四元数切片正则函数",
+  "description": "用复平面的全纯性构造四元数幂级数，再从系数乘积解释非交换乘法和球面零点。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "quaternionic-slices-and-power-series",
+      "file": "01_quaternionic_slices_and_power_series.md",
+      "title": "第一章　复平面怎样在四元数球内拼起来"
+    },
+    {
+      "id": "regular-product-and-spherical-zeros",
+      "file": "02_regular_product_and_spherical_zeros.md",
+      "title": "第二章　乘法换一种顺序，零点会走到哪里"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
