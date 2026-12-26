@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-26-gevrey-and-quasianalytic-classes",
+  "title": "Gevrey 光滑性与准解析类",
+  "description": "用平坦函数读出精确 Gevrey 阶，再用紧支撑构造和 Bang 估计证明对数凸权重的准解析判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "exact-gevrey-order-of-flat-functions",
+      "file": "01_exact_gevrey_order_of_flat_functions.md",
+      "title": "第一章　一个平坦接缝有多光滑"
+    },
+    {
+      "id": "denjoy-carleman-criterion",
+      "file": "02_denjoy_carleman_criterion.md",
+      "title": "第二章　导数界何时允许一个紧支撑函数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
