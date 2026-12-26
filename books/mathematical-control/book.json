@@ -134,6 +134,16 @@
       "title": "第二十四章　为什么右半平面的零点不让放大随便挪到高频"
     },
     {
+      "id": "input-to-state-stability-and-lyapunov-estimates",
+      "file": "25_input_to_state_stability_and_lyapunov_estimates.md",
+      "title": "第二十五章　非线性状态怎样随扰动的幅度收缩"
+    },
+    {
+      "id": "cascades-and-fading-inputs",
+      "file": "26_cascades_and_fading_inputs.md",
+      "title": "第二十六章　上游的扰动怎样传到后一级状态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

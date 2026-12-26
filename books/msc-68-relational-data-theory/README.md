@@ -14,3 +14,8 @@
 
 4. [把函数依赖压缩成可逐条检查的覆盖](04_minimal_covers_for_dependencies.md)区分删掉整条规则与缩短左侧，证明极小覆盖的存在，并计算一套供拆表使用的规则。
 5. [把约束留在子表，并把原来的行接回来](05_third_normal_form_and_synthesis.md)定义局部的主属性，证明第三范式合成兼具无损性与依赖保持。
+
+## 从查询到连接计算
+
+6. [怎样证明一个查询的答案永远包含在另一个里面](06_conjunctive_queries_and_containment.md)用规范数据库刻画带输出与常量的查询包含性，并讨论哪些原子可从查询体删去。
+7. [连接树上的局部见证怎样合成完整记录](07_acyclic_joins_and_semijoin_reduction.md)用双向半连接删去无法参与无环全局连接的行。

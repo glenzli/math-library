@@ -159,6 +159,21 @@
       "title": "第二十九章　每站都有来路和去路，为什么巡回还会断开"
     },
     {
+      "id": "finite-capacity-booking-thresholds",
+      "file": "30_finite_capacity_booking_thresholds.md",
+      "title": "第三十章　今天卖出一席，会放弃哪一种明天"
+    },
+    {
+      "id": "finite-horizon-posted-pricing",
+      "file": "31_finite_horizon_posted_pricing.md",
+      "title": "第三十一章　先报一个价，再看还有没有人买"
+    },
+    {
+      "id": "network-revenue-linear-bounds",
+      "file": "32_network_revenue_linear_bounds.md",
+      "title": "第三十二章　按预测容量定价，实际可以赚到多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

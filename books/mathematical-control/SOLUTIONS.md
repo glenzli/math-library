@@ -1163,3 +1163,103 @@ $$
 它关于 $y$ 偶对称。在 $y>0$，对第一项求导为 $-x/[x^2+(W-y)^2]$，第二项为 $x/[x^2+(W+y)^2]$；前者绝对值更大，所以和严格下降。该权重在 $y=0$ 最大。若插值点不在实轴，移除核中的 $y$ 就会把权重错放到以零为中心的频带，进而把其他频段的抑制误算为与该插值条件最相关。
 
 </div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解答 25.1。** 把方程在几乎处处乘 $e^{2(t-s)}$，积分得到
+
+$$
+x(t)=e^{-2(t-s)}x(s)+\int_s^t e^{-2(t-\tau)}u(\tau)\,\mathrm d\tau.
+$$
+
+若输入本质幅度至多为 $M$，由指数核非负，有
+
+$$
+|x(t)|\le e^{-2(t-s)}|x(s)|+\frac M2(1-e^{-2(t-s)}).
+$$
+
+取 $x(s)\ge0$ 与几乎处处为 $M$ 的常值输入，初态和积分项都非负，而且核乘的输入等于其幅度界，所以取等。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解答 25.2。** 围栏中的输入项至多为 $(2\cdot\tfrac12)^{1/3}=1$。初态项为 $2/\sqrt{1+4(t-s)}$，当 $1+4(t-s)\ge4$、即 $t-s\ge3/4$ 时至多为 $1$。因此从 $s+3/4$ 开始保证 $|x(t)|\le1$。以后任何时刻的初态项更小，而区间输入幅度仍受 $1/2$ 约束，所以每个较晚时刻都满足该界。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解答 25.3。** $x(t)=x(s)\exp(-(t-s)+\int_s^t u(\tau)\,\mathrm d\tau)$。在所给区间内有 $\int_s^t u(\tau)\,\mathrm d\tau\le d(t-s)$，所以 $|x(t)|\le e^{-(1-d)(t-s)}|x(s)|$。当 $d<1$ 时这是统一的正速率。允许 $d=1$ 时可取 $u=1$ 与任一非零初态，此时 $\dot x=0$，状态始终不衰减。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解答 25.4。** 沿解求导得 $\dot V=2(-1+u)x^4/(1+x^2)^2=2(-1+u)V^2$。有限的 $x$ 总有 $V(x)<1$，所以 $V(x)>2|u|$ 迫使 $|u|<1/2$，进而 $\dot V\le-V^2$。当 $u=2$ 时，$\dot x=x^3$，从 $x(0)=1$ 得 $x(t)=(1-2t)^{-1/2}$，在 $t$ 从下方趋于 $1/2$ 时发散。这个 $V$ 有界，无法从下方控制任何无界的 $\mathcal K_\infty$ 类径向函数，故其有界性不能防止状态爆破。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解答 25.5。** 沿解有 $\dot V=-x^2-x^4+xu\le-x^2/2+u^2/2=-V+u^2/2$。在指数历史项中，$e^{-(t-\tau)}u(\tau)^2=e^{-(t-\tau)}e^{-(\tau-s)}=e^{-(t-s)}$，与积分变量无关。于是
+
+$$
+V(x(t))\le e^{-(t-s)}\left(V(x(s))+\frac{t-s}{2}\right).
+$$
+
+右端趋零，由 $V(x(t))=x(t)^2/2$ 可知状态趋零。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解答 26.1。** 取 $W=4V_1+V_2$，直接相加得到 $\dot W\le-(8-4)V_1-3V_2+4\sigma(|u|)=-4V_1-3V_2+4\sigma(|u|)$，从而 $\dot W\le-W+4\sigma(|u|)$。对应的最小比较速率为 $\min\{2-4/4,3\}=1$。若 $p=2$，$V_1$ 的系数变为零，所得最小速率为零，因此这条加权不等式本身无法给出正衰减率。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解答 26.2。** 用积分因子得到 $y(t)=\int_0^t e^{-(t-s)}e^{-s}\,\mathrm ds=t e^{-t}$。直接估计用到 $\|x\|_{[0,t],\infty}=1$，得到 $|y(t)|\le1-e^{-t}$，它不趋零。对于正的 $t$，从 $t/2$ 重新估计时，输入幅度至多 $e^{-t/2}$，而 $|y(t/2)|\le1$。故
+
+$$
+|y(t)|\le e^{-t/2}|y(t/2)|+(1-e^{-t/2})e^{-t/2}\le2e^{-t/2},
+$$
+
+从这条重新启动的估计也能读出趋零。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解答 26.3。** 正整数形成零测集，故 $U_\infty=1/4$，这些点的读数也不影响积分解。第一段的幅度增益为 $\gamma_1(d)=d/2$，第二段以 $x$ 为输入时的增益为 $\gamma_2(d)=2d/3$。因此 $\limsup|x(t)|\le1/8$、$\limsup|y(t)|\le1/12$。对 $t\ge1$，第一段实际上满足常值输入方程，故 $x(t)-1/8=(x(1)-1/8)e^{-2(t-1)}$。以 $Y=y-1/12$ 写第二方程，得到
+
+$$
+Y(t)=e^{-3(t-1)}Y(1)+
+2(x(1)-1/8)(e^{-2(t-1)}-e^{-3(t-1)}).
+$$
+
+所以两状态确实分别趋于 $1/8$ 和 $1/12$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解答 26.4。** $(1,2)$ 给 $W(s)=1+2^2/2=3$，且零输入时 $\dot W\le-W/2$，因此 $W(t)\le3e^{-(t-s)/2}$。由 $x^2\le W$ 和 $y^2\le2W$，开平方给
+
+$$
+|x(t)|\le\sqrt3\,e^{-(t-s)/4},\qquad
+|y(t)|\le\sqrt6\,e^{-(t-s)/4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解答 26.5。** 若 $x(s)=y(s)=a\ne0$，则 $x(t)=y(t)=a e^{(k-1)(t-s)}$ 同时满足两个方程。当 $k=1$ 它保持非零；$k>1$ 时绝对值增长。若 $0\le k<1$，有 $\dot V=-x^2-y^2+2kxy\le-(1-k)(x^2+y^2)=-2(1-k)V$。积分并开平方，得到联合欧氏长度以统一速率 $1-k$ 衰减。
+
+</div>

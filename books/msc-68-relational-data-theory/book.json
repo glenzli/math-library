@@ -15,6 +15,8 @@
     { "id": "lossless-decomposition-and-preservation", "file": "03_lossless_decomposition_and_preservation.md", "title": "第三章　拆表后怎样恢复记录与约束" },
     { "id": "minimal-covers-for-dependencies", "file": "04_minimal_covers_for_dependencies.md", "title": "第四章　把函数依赖压缩成可逐条检查的覆盖" },
     { "id": "third-normal-form-and-synthesis", "file": "05_third_normal_form_and_synthesis.md", "title": "第五章　把约束留在子表，并把原来的行接回来" },
+    { "id": "conjunctive-query-containment", "file": "06_conjunctive_queries_and_containment.md", "title": "第六章　怎样证明一个查询的答案永远包含在另一个里面" },
+    { "id": "acyclic-joins-and-semijoin-reduction", "file": "07_acyclic_joins_and_semijoin_reduction.md", "title": "第七章　连接树上的局部见证怎样合成完整记录" },
     { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
   ]
 }

@@ -48,3 +48,13 @@
 第二十一章用正实零点的指数加权面积约束证明阶跃必有反向段，并估计稳定时间；第二十二章求有界逆、有限预见的最坏输入误差及准确输出误差。
 
 第二十三章从有理根因子的对数面积推导 Bode 灵敏度积分及高频改正；第二十四章用半平面 Poisson 权重把正实环路零点翻译成指定频带的必要峰值下界。
+
+## 非线性系统的受扰状态
+
+这一段从单系统的 Lyapunov 门槛进入有向级联。第一段状态自身的稳定性以受到的信号为条件，进入下一段后，就需要在任意初始时刻重估这种条件。
+
+[第二十五章　非线性状态怎样随扰动的幅度收缩](25_input_to_state_stability_and_lyapunov_estimates.md)
+
+[第二十六章　上游的扰动怎样传到后一级状态](26_cascades_and_fading_inputs.md)
+
+自治系统的双曲线性化与 LaSalle 不变原理可接续《动力系统》的[双曲汇章](https://github.com/glenzli/math-library/blob/59972a2bc8eac2c8529e1654437aa800f1eb49d0/books/dynamical-systems/05_linearization_at_hyperbolic_sinks.md)和[耗散与不变原理章](https://github.com/glenzli/math-library/blob/59972a2bc8eac2c8529e1654437aa800f1eb49d0/books/dynamical-systems/06_energy_dissipation_and_lasalle.md)。
