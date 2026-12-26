@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-planar-texture-moments",
+  "title": "平面材料织构的取向矩",
+  "description": "用取向分布的二阶和四阶矩描述仿射弹性能，并求已知低阶矩时的精确可行范围。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"orientation-energy","file":"01_planar_orientation_and_affine_energy.md","title":"第一章　相同的平均方向，为什么没有相同的弹性"},
+    {"id":"sharp-moment-feasibility","file":"02_sharp_orientation_moment_feasibility.md","title":"第二章　有限的方向信息究竟约束了多少响应"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

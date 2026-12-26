@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-nonlinear-viscoelastic-solids",
+  "title": "非线性黏弹性材料中的松弛与蠕变",
+  "description": "从单支路幂次黏性律出发，理解非线性应力记忆、有限时间松弛、蠕变与周期加载。",
+  "language": "zh-CN",
+  "license": {"name":"CC BY-NC-ND 4.0","url":"https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"nonlinear-relaxation","file":"01_power_law_dissipation_and_relaxation.md","title":"第一章　保持变形不变，剩余应力怎样消失"},
+    {"id":"creep-and-periodic-loading","file":"02_creep_and_periodic_internal_state.md","title":"第二章　控制载荷或周期重复时，材料如何变化"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-inertial-and-moving-frames",
+  "title": "惯性参考系与运动坐标",
+  "description": "从自由运动的保形条件推导伽利略参考系，再计算旋转坐标、惯性项与有效能量。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "free-motion-and-galilean-frames", "file": "01_free_motion_and_galilean_frames.md", "title": "第一章　自由轨迹怎样判定惯性参考系"},
+    {"id": "moving-coordinates-and-effective-energy", "file": "02_moving_coordinates_and_effective_energy.md", "title": "第二章　坐标在转动，什么能量保持不变"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

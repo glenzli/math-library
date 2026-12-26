@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-newton-polyhedra-and-monomial-ideal-closure",
+  "title": "Newton 多面体与单项式理想的整闭包",
+  "language": "zh",
+  "description": "用指数凸包、首一方程与最低权重计算单项式理想的整闭包。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "monomial-equations-and-newton-polyhedra", "file": "01_monomial_equations_and_newton_polyhedra.md", "title": "第一章　取幂能补足哪些指数缺口" },
+    { "id": "weighted-initial-terms-and-ideal-closure", "file": "02_weighted_initial_terms_and_ideal_closure.md", "title": "第二章　怎样用最低权重识别整多项式" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

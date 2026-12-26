@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-12-procyclic-galois-cohomology",
+  "title": "有限域的 Galois 上同调维数",
+  "language": "zh",
+  "description": "循环群的周期自由分解、有限层膨胀与有限域绝对 Galois 群的挠上同调。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "cyclic-resolutions-and-norm-maps", "file": "01_cyclic_resolutions_and_norm_maps.md", "title": "第一章　移位差与求和为何交替出现" },
+    { "id": "inflation-and-cohomological-dimension", "file": "02_inflation_and_cohomological_dimension.md", "title": "第二章　有限层的高次上同调为什么在极限中消失" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

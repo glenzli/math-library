@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-passive-mass-collection",
+  "title": "收集质量时的动量与能量",
+  "description": "实验室集料小车的有限次完全结合、连续正入流、动量收支和相对水平动能损失。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "finite-collection", "file": "01_finite_collection_and_weighted_variance.md", "title": "第一章　先守恒动量，还是先计算速度"},
+    {"id": "continuous-collection", "file": "02_continuous_collection_and_energy_balance.md", "title": "第二章　质量不断增加时，方程怎样闭合"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

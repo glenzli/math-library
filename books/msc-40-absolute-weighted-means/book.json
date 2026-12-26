@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-40-absolute-weighted-means",
+  "title": "带权平均的绝对可和性",
+  "description": "有限总变化、强带权平均、绝对求和域的锋利比较判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "absolute-and-strong-weighted-means", "file": "01_variation_and_strong_weighted_means.md" },
+    { "id": "comparison-of-absolute-weighted-methods", "file": "02_sharp_comparison_of_absolute_methods.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

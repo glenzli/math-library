@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-nonlinear-normal-modes",
+  "title": "耦合振子的非线性模态",
+  "description": "有交换对称的耦合守恒振子、精确不变模态、周期积分和横向线性化。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "invariant-symmetric-modes", "file": "01_invariant_symmetric_modes.md", "title": "第一章　非线性系统为何还保留同向振动"},
+    {"id": "period-quadrature-and-transverse-equation", "file": "02_period_quadrature_and_transverse_equation.md", "title": "第二章　振幅改变周期，怎样检验横向偏离"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

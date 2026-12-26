@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-grobner-shirshov-normal-forms",
+  "title": "非交换多项式的临界对与正规形",
+  "language": "zh",
+  "description": "证明重叠与包含合成判据，补全一个例子的有限规则并读出商代数结构。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "critical-pairs-and-confluence", "file": "01_critical_pairs_and_confluence.md", "title": "第一章　正规形为什么由小小的相交处决定" },
+    { "id": "completion-and-square-zero-extensions", "file": "02_completion_and_square_zero_extensions.md", "title": "第二章　添加一条旧理想里已有的关系之后" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

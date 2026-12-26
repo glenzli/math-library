@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-16-matrix-ring-ultraproducts",
+  "title": "矩阵环的超积与秩理想",
+  "language": "zh",
+  "description": "用有限和的统一项数解释单性失效，再从矩阵秩比较得到主双边理想和唯一极大双边理想。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "ultraproducts-of-matrix-rings", "file": "01_ultraproducts_of_matrix_rings.md", "title": "第一章　每层都是单环，超积为何不是" },
+    { "id": "rank-comparison-and-simple-quotient", "file": "02_rank_comparison_and_simple_quotient.md", "title": "第二章　用秩比较辨认主双边理想与单商" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

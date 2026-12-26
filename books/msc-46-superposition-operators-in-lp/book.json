@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-superposition-operators-in-lp",
+  "title": "逐点非线性在 Lᵖ 空间中的微分",
+  "description": "比较降指数微分、同指数集中障碍和原子空间上的逐点算子。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "differentiability-with-integrability-loss",
+      "file": "01_differentiability_with_integrability_loss.md",
+      "title": "第一章　降低输出指数，逐点线性化才有统一的余项"
+    },
+    {
+      "id": "same-exponent-rigidity-and-atoms",
+      "file": "02_same_exponent_rigidity_and_atoms.md",
+      "title": "第二章　扰动变窄而不变矮时，同指数导数会怎样"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

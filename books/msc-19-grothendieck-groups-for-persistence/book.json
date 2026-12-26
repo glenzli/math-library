@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-19-grothendieck-groups-for-persistence",
+  "title": "用 Grothendieck 群给持久同调记账",
+  "description": "两种加法保留不同的条形码信息；连接映射量出持久秩的不加性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "exact-and-split-grothendieck-groups", "file": "01_exact_and_split_grothendieck_groups.md" },
+    { "id": "extension-defects-and-persistent-euler", "file": "02_extension_defects_and_persistent_euler.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

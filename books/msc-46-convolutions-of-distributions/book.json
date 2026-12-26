@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-convolutions-of-distributions",
+  "title": "分布卷积与因果解算子",
+  "description": "由张量测试和支撑上的真映射定义卷积，推导右支撑方程的冲激响应与唯一性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "tensor-testing-and-proper-sums",
+      "file": "01_tensor_testing_and_proper_sums.md",
+      "title": "第一章　两个分布如何共享同一个有限测试窗口"
+    },
+    {
+      "id": "causal-convolution-and-impulse-response",
+      "file": "02_causal_convolution_and_impulse_response.md",
+      "title": "第二章　把一次冲激变成整个方程的响应算子"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

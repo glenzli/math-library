@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-reactive-water-tracers",
+  "title": "循环水中的反应性示踪物",
+  "description": "常速循环水槽中的可逆反应输运、正浓度、守恒总量与不同扩散速率下的耗散。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "reaction-along-characteristics", "file": "01_reversible_reaction_along_characteristics.md", "title": "第一章　水流搬运时，两种示踪状态如何交换"},
+    {"id": "unequal-diffusion-energy", "file": "02_unequal_diffusion_energy_and_positivity.md", "title": "第二章　扩散速率不同时，怎样得到共同的平衡"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

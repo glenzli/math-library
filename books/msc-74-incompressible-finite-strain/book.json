@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-incompressible-finite-strain",
+  "title": "不可压弹性的有限变形与切线刚度",
+  "description": "以均匀变形的保体积约束为起点，求非线性弹性材料的应力与叠加小变形的二阶能量。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "constrained-stress", "file": "01_incompressible_stretch_and_constrained_stress.md", "title": "第一章　橡胶被拉长时，压力从哪里来"},
+    {"id": "incremental-curvature", "file": "02_incremental_curvature_about_a_finite_deformation.md", "title": "第二章　在已经变形的材料上再加一点变形"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

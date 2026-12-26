@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-49-impulse-controls-as-measures",
+  "title": "脉冲控制的测度模型与时间网格",
+  "description": "有符号脉冲控制、累积路径紧性、精确终点与网格误差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "measure-controls-and-existence",
+      "file": "01_measure_controls_cumulative_paths_and_existence.md",
+      "title": "第一章　允许瞬时调拨后，为什么最小值可取到"
+    },
+    {
+      "id": "endpoint-preserving-grid",
+      "file": "02_endpoint_preserving_grid_and_sharp_value_error.md",
+      "title": "第二章　把脉冲挪到网格，终点不变而代价怎样变"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

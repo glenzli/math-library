@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-40-double-matrix-summability",
+  "title": "双指标矩阵的正则求和",
+  "description": "固定行列的质量、双指标核正则性及无界边条的精确约束。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "bounded-rectangular-regularity", "file": "01_bounded_rectangular_regularity.md" },
+    { "id": "unrestricted-strips-and-tensor-means", "file": "02_unrestricted_strips_and_tensor_means.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

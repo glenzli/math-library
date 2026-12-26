@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-border-bases-and-quotient-families",
+  "title": "边界基与有限自由商的族",
+  "language": "zh",
+  "description": "从边界系数表反向恢复商环，并用交换乘法矩阵控制参数特殊化。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "border-tables-and-commutation", "file": "01_border_tables_and_commutation.md", "title": "第一章　怎样从边界表反向恢复商环" },
+    { "id": "base-change-and-length-three-families", "file": "02_base_change_and_length_three_families.md", "title": "第二章　特殊化后维数不变，乘法可以变多少" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
