@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-19-exact-categories-and-quillen-k-theory",
+  "title": "正合范畴与 Quillen K 理论",
+  "description": "由正合结构和子商跨度构造 Quillen 的 Q 范畴，并直接证明分类空间基本群与 Grothendieck 群的比较。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "exact-structures-and-grothendieck-groups",
+      "file": "01_exact_structures_and_grothendieck_groups.md",
+      "title": "第一章　把选定的短正合列变成加法关系"
+    },
+    {
+      "id": "quillen-spans-and-pullback-composition",
+      "file": "02_quillen_spans_and_pullback_composition.md",
+      "title": "第二章　用拉回复合 Quillen 的跨度"
+    },
+    {
+      "id": "classifying-space-and-the-k-zero-comparison",
+      "file": "03_classifying_space_and_the_k_zero_comparison.md",
+      "title": "第三章　从分类空间的闭路读出 Grothendieck 群"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
