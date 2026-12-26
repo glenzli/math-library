@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "msc-34-impulsive-ordinary-differential-equations",
+  "title": "脉冲常微分方程",
+  "description": "固定跳时的连续演化、复位规则、解的连续依赖和周期线性系统的稳定性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "event-times-and-well-posedness",
+      "file": "01_event_times_and_well_posedness.md"
+    },
+    {
+      "id": "periodic-reset-products-and-stability",
+      "file": "02_periodic_reset_products_and_stability.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
