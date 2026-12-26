@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-grid-area-and-modeling",
+  "title": "数方格与估计面积",
+  "description": "面向面积教育与建模的剪拼、周长反例、有限多边形网格估计及确定性误差。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "area-conservation-and-perimeter-contrast", "file": "01_area_conservation_and_perimeter_contrast.md", "title": "第一章　剪拼改变形状，哪些量不会改变"},
+    {"id": "polygon-grid-estimation-with-bounds", "file": "02_polygon_grid_estimation_with_bounds.md", "title": "第二章　斜边不能整齐数格时，如何估计花坛面积"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

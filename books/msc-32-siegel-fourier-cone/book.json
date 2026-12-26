@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-siegel-fourier-cone",
+  "title": "Siegel 上半空间与 Fourier 正半定支撑",
+  "description": "辛群作用、对称矩阵的 Fourier 指标与 Koecher 支撑原理。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "symplectic-action-and-fourier",
+      "file": "01_symplectic_action_and_fourier_coefficients.md",
+      "title": "第一章　辛群怎样变换上半空间，周期怎样标记频率"
+    },
+    {
+      "id": "koecher-support-and-cusp",
+      "file": "02_koecher_support_and_uniform_cusp_limit.md",
+      "title": "第二章　一条整数剪切怎样排除所有非正半定频率"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

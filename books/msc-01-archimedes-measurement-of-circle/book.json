@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-01-archimedes-measurement-of-circle",
+  "title": "阿基米德《圆的度量》中的有理界",
+  "description": "以1897年Heath古版为史料，重构六边形到九十六边形的有理区间证明。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "geometric-doubling-and-exhaustion", "file": "01_geometric_doubling_and_exhaustion.md" },
+    { "id": "archimedes-rational-bounds-reconstruction", "file": "02_archimedes_rational_bounds_reconstruction.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}
