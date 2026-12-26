@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-groups-acting-on-trees",
+  "title": "树上的群作用",
+  "description": "从无倒置的商图与路径提升，建立合并自由积的交错标准形、Bass–Serre 树及单边基本域的群重构。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "tree-actions-and-free-quotients",
+      "file": "01_tree_actions_and_free_quotients.md",
+      "title": "第一章　从树上的自由作用读出商图的回路"
+    },
+    {
+      "id": "amalgamated-free-products-and-coset-trees",
+      "file": "02_amalgamated_free_products_and_coset_trees.md",
+      "title": "第二章　交错标准形如何长成一棵陪集树"
+    },
+    {
+      "id": "recovering-the-group-from-a-fundamental-edge",
+      "file": "03_recovering_the_group_from_a_fundamental_edge.md",
+      "title": "第三章　只看一条基本边，怎样恢复作用群"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
