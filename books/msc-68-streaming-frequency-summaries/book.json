@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "msc-68-streaming-frequency-summaries",
+  "title": "数据流的频数摘要",
+  "description": "固定容量的频数计数器、带权更新和可合并的确定性误差证书。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "bounded-counters-and-frequency-error",
+      "file": "01_bounded_counters_and_frequency_error.md",
+      "title": "第一章　固定几个计数器，哪些高频项一定留下"
+    },
+    {
+      "id": "weighted-updates-and-merge",
+      "file": "02_weighted_updates_and_merge.md",
+      "title": "第二章　各段只留下摘要，合在一起能保住多少精度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
