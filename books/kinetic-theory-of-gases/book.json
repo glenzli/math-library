@@ -219,6 +219,16 @@
       "title": "第四十一章　多维 Gaussian 的运输—熵不等式如何从一维拼接：条件分位数耦合与 Lipschitz 集中"
     },
     {
+      "id": "gaussian-quantile-transport-singular-derivative-exact-deficit",
+      "file": "42_gaussian_quantile_transport_singular_derivative_exact_deficit.md",
+      "title": "第四十二章　没有平滑密度的 Gaussian 运输—熵精确余项：单调映射的奇异导数"
+    },
+    {
+      "id": "gaussian-transport-entropy-full-equality-tensorization",
+      "file": "43_gaussian_transport_entropy_full_equality_tensorization.md",
+      "title": "第四十三章　多维 Gaussian 运输—熵不等式的全部等号情形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -57,6 +57,9 @@
 44. [第四十四章　无限个区间矩何时来自唯一概率测度：由完全单调差分构造 Bernstein 离散近似](44_infinite_hausdorff_moments_bernstein_positivity_and_determinacy.md)
 45. [第四十五章　二值可交换序列为什么必是独立 Bernoulli 的混合：无限矩表示与有限前缀误差](45_binary_exchangeability_moment_mixtures_and_finite_approximation.md)
 
+46. [第四十六章　有限字母表的可交换性：从二值矩问题到单纯形上的唯一混合律](46_finite_alphabet_exchangeability_simplex_mixture_and_empirical_limit.md)
+47. [第四十七章　可交换类别序列的条件参数、Dirichlet 例子及经验涨落](47_simplex_mixture_posterior_dirichlet_and_conditional_fluctuation.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -90,3 +93,5 @@
 第四十二章由严格内部矩前缀和两半正定块 Schur 补给任意下一阶 Hausdorff 矩的精确区间及唯一端点支持数；第四十三章用矩消去与 Vandermonde/Lagrange 证明两端支持严格交错和差权重公式，再构造内部规范矩的开立方体光滑坐标及 Jacobian。
 
 第四十四章由完全单调差分、Bernstein 离散测度及下降阶乘误差构造唯一无限 Hausdorff 矩表示；第四十五章以该矩定理证明无限二值可交换性等价唯一 Bernoulli 混合，再给有限交换的无放回前缀全变差界与经验参数弱收敛。
+
+第四十六章将无限交换二值表示推广到有限字母表的单纯形混合、有限计数耦合及经验频率几乎必然极限；第四十七章建立条件参数更新和 Dirichlet 精确积分、参数/抽样协方差分离及联合 Gaussian 混合中心极限。

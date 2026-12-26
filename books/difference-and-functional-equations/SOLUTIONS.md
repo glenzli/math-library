@@ -2327,3 +2327,74 @@ $$
 证明引理43.1 时的 $\mathbb EK(T_n)$ 趋于 $K(t_0)<0$，因此从某个有限 $n_0$ 起，此期望均严格负；其值等于 $(-1)^n u^{(n)}((n+1)/t_0)$ 乘一个正因子，故该导数符号也严格负。论证使用 $n\to\infty$ 的集中机制，没有把 $n_0$ 控制为零或一；低阶积分可能将负核区间与其他正核区间平均后仍为非负。
 
 </div>
+
+## 第四十四章习题解答
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$D(t)=1-e^{-t}$，所以 $K(t)=1$。归一化比值 $F(s)=x_0/(x_0+s)$，正是参数（速率）$x_0$ 的指数分布的 Laplace 变换，由唯一性知 $T_1$ 为该分布。由 (44.7) 或指数积分，其均值为 $1/x_0$，方差为 $1/x_0^2$。这里移位总和严格不等且原点没有原子。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+递推给 $R(x)=\Gamma(x)\Gamma(x+2)/\Gamma(x+1)^2=(x+1)/x$。$D(t)=1+e^{-2t}-2e^{-t}=(1-e^{-t})^2$，故 $K(t)=1-e^{-t}$，$\nu(dt)=e^{-x_0t}(1-e^{-t})dt/t$。总和相等且核非负，(44.6) 给 $\Pr(T_2=0)=R(1)^{-2}=2^{-2}=1/4$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+$L(x)=\log(x+1)-\log x$，故 $-L'(x)=1/x-1/(x+1)$，$L''(x)=1/x^2-1/(x+1)^2$。由 (44.7)，$x_0=1,c=2$ 时均值为 $2(1-1/2)=1$，方差为 $2(1-1/4)=3/2$；两者与直接积分非负核一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+记 $\theta=\nu((0,\infty))\in(0,\infty)$，取 $N$ 参数 $c\theta$ 的 Poisson 分布；独立跳跃 $Y_i$ 取分布 $\nu/\theta$。条件于 $N$，随机和的 Laplace 变换为 $(\mathbb E e^{-sY_1})^N$，再对 Poisson 概率求和为 $\exp[c\theta(\mathbb E e^{-sY_1}-1)]$，即 (44.4)。每个跳跃 $Y_i>0$ 几乎必然，故和为零当且仅当 $N=0$ 几乎必然，质量为 $e^{-c\theta}$。这与式 (44.5) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+列表相同使 $R=1,D=K=0$，故所有 $T_c$ 恒等零。若 $K$ 非零且非负，由连续性在某个开区间严格正；对此区间和每个 $s>0$，$1-e^{-st}$ 严格正。因此 (44.1) 的非负积分严格正，推出 $F(s)<1$。
+
+</div>
+
+## 第四十五章习题解答
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+递推给 $m_{n+1}/m_n=(2+n)/(3+n)$，从 $m_0=1$ 连乘消去中间项得到 $m_n=2/(n+2)$。因此 $\Delta^2m_0=m_2-2m_1+m_0=1/2-4/3+1=1/6$，符合 (45.2) 的非负符号。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$R(x)=1+1/x$，故 (45.6) 仅有 $A_{0,1}=1$。由 (45.10)，连续密度为 $q(v)=v^{x_0-1}/R(x_0)=x_0 v^{x_0-1}/(x_0+1)$，$v=1$ 原子质量 $1/R(x_0)=x_0/(x_0+1)$。密度积分 $1/(x_0+1)$，与原子质量相加为一。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$R(1)=16/9,R(2)=45/32,R(3)=96/75=32/25$。因此 $m_0=1,m_1=(45/32)(9/16)=405/512,m_2=(32/25)(9/16)=18/25$。平方得 $m_1^2=164025/262144$，严格小于 $18/25$，因为 $25\cdot164025=4100625<4718592=18\cdot262144$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+由第四十四章的方差式，$\operatorname{Var}(T_c)=c\int t e^{-x_0t}K(t)dt>0$（$K$ 连续、非负且在某个正长度区间严格正），故 $T_c$ 非恒定。映射 $t\mapsto e^{-t}$ 在有限非负半轴严格单调且一一对应 $(0,1]$，所以 $V_c$ 非恒定，同时因为 $T_c$ 几乎必然有限，不可能有 $V_c=0$ 的原子。由 Cauchy–Schwarz 的等号条件，$m_{n+1}^2<m_nm_{n+2}$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+从 (45.11) 得连续部分第一阶矩
+$$
+ \frac9{16}\left(\frac34\int_0^1 vdv+\frac14\int_0^1 v^3dv
+                       +\frac12\int_0^1v^3\log v\,dv\right)
+ =\frac9{16}\left(\frac38+\frac1{16}-\frac1{32}\right)
+ =\frac{117}{512}.
+$$
+这里最后一项由 $\int_0^1 v^a\log v\,dv=-1/(a+1)^2$ 得到。位于一的原子对第一阶矩贡献 $9/16=288/512$，相加为 $405/512$，与练习45.3 完全相同。
+
+</div>

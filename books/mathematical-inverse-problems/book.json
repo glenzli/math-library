@@ -179,6 +179,16 @@
       "title": "第三十三章　有限矩代数上可以反解，为何 Hilbert 矩阵的误差却按指数放大"
     },
     {
+      "id": "truncated-hausdorff-moments-and-interval-polynomial-positivity",
+      "file": "34_truncated_hausdorff_moments_and_interval_polynomial_positivity.md",
+      "title": "第三十四章　截断 Hausdorff 矩问题的半正定充要条件"
+    },
+    {
+      "id": "gauss-quadrature-positive-moment-extremum",
+      "file": "35_gauss_quadrature_positive_moment_extremum.md",
+      "title": "第三十五章　正交多项式给出的 Gauss 求积与下一阶矩极小值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

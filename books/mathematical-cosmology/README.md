@@ -56,6 +56,9 @@
 44. [第四十四章　球面信号怎样向球体内部调和延拓：Poisson 核、球谐衰减与半群](44_spherical_poisson_kernel_harmonic_extension_and_semigroup.md)
 45. [第四十五章　调和延拓的体积能量怎样变成球面的一阶谱能量：Steklov 谱与 Poisson 热迹](45_ball_dirichlet_energy_stecklov_spectrum_and_poisson_trace.md)
 
+46. [第四十六章　单位球的完整 Sobolev 迹定理与有限能量最小性](46_ball_sobolev_trace_and_harmonic_minimization.md)
+47. [第四十七章　Robin 边界变分与调和半群的预解算子](47_ball_robin_variational_boundary_resolvent_and_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -95,3 +98,5 @@
 第四十二章以球谐轴平均和加法核证明 Funk–Hecke Legendre 乘子、核矩阵半正定与逐点非负的区别；第四十三章由球谐指数谱构造球面热核，最大原理给非负及 Markov 性质，再求精确谱隙、半群合成与直接热迹渐近。
 
 第四十四章从 Legendre 生成函数求和得到球面 Poisson 核、正性与一致调和延拓及乘法半群；第四十五章由 Green 恒等式计算球体精确 Dirichlet 能量及光滑竞争类最小性，识别 Steklov 边界谱、Poisson 生成算子和精确热迹。
+
+第四十六章用径向平方分解及球域光滑稠密性完成 H¹ 至 H¹/² 迹定理、紧性和全部有限能量竞争者的调和最小性；第四十七章给出 Robin 边界罚变分、Steklov 预解与正半群平均、定量误差和两个罚强度极限。

@@ -60,6 +60,9 @@
 44. [第四十四章　无限等距节点上的样条插值为何可逆：中心基数 B 样条的采样符号与基本插值函数](44_centered_cardinal_spline_sampling_and_fundamental_interpolants.md)
 45. [第四十五章　基本插值函数为何不只是通过整数点：周期矩、全阶多项式再现与一致误差](45_cardinal_interpolation_moments_polynomial_reproduction_and_error.md)
 
+46. [第四十六章　均匀 B 样条的二尺度恒等式与嵌套闭空间](46_cardinal_bspline_dyadic_refinement_and_nested_spaces.md)
+47. [第四十七章　怎样从样条细网格中提取正交细节：有限掩模与消失矩](47_cardinal_bspline_orthogonal_detail_mask_and_moments.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -97,3 +100,5 @@
 第四十二章以 cardinal B 样条卷积 Fourier 变换及周期 Gram 符号给实直线整移位的正 Riesz 界和有限重叠系数；第四十三章通过有限带宽 Neumann 级数证明逆 Gram 指数衰减，构造双正交 Riesz 基和精确 L² 投影，并计算一次样条逆系数。
 
 第四十四章证明偶阶中心基数 B 样条采样符号的严格正性及 Laurent 倒数指数衰减，构造无限网格稳定基本插值函数与三次闭式反卷积；第四十五章由低阶 Fourier 零点和周期矩证明全阶多项式再现、任意均匀网格的 Taylor 一致误差和节点噪声界。
+
+第四十六章由方盒卷积建立二尺度精确细化、Gram 恒等式及嵌套空间的稠密/零交集端点；第四十七章由两个频率分支的加权正交性构造紧支撑细节掩模、Riesz 分解及精确消失矩。

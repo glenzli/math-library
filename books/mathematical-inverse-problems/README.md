@@ -41,6 +41,9 @@
 32. [第三十二章　给出区间上所有的矩，怎样知道它们确实属于一个非负测度](32_hausdorff_moment_sequences_and_bernstein_reconstruction.md)
 33. [第三十三章　有限矩代数上可以反解，为何 Hilbert 矩阵的误差却按指数放大](33_shifted_legendre_moment_inversion_and_hilbert_conditioning.md)
 
+34. [第三十四章　截断 Hausdorff 矩问题的半正定充要条件](34_truncated_hausdorff_moments_and_interval_polynomial_positivity.md)
+35. [第三十五章　正交多项式给出的 Gauss 求积与下一阶矩极小值](35_gauss_quadrature_positive_moment_extremum.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -58,3 +61,5 @@
 第三十章从径向弦投影推导 Abel 半阶积分、精确反演和值域判据与不稳定性；第三十一章利用相邻积分核抵消得到确定性均匀噪声下的差分正则化，并以局部 Hölder 凸起证明匹配的最坏误差率。
 
 第三十二章证明 Hausdorff 全矩非负差分判别及 Bernstein 格点测度逼近；第三十三章以移位 Legendre 多项式精确反演低阶矩、求 Hilbert 条件数指数率及先验约束下的截断误差。
+
+第三十四章从实轴平方分解推导区间非负多项式的次数精确表示、有限矩分离与奇偶截断 Hausdorff 半正定充要条件；第三十五章证明 Gauss 求积节点与正权、最大统一精确次数以及下一阶矩最小值和唯一实现。

@@ -229,6 +229,16 @@
       "title": "第四十三章　对数完全单调性是否真的等价于核非负"
     },
     {
+      "id": "gamma-ratio-levy-density-and-infinite-divisibility",
+      "file": "44_gamma_ratio_levy_density_and_infinite_divisibility.md",
+      "title": "第四十四章　从 Gamma 比值的核非负性构造无穷可分概率分布"
+    },
+    {
+      "id": "gamma-ratio-hausdorff-moments-and-rational-laws",
+      "file": "45_gamma_ratio_hausdorff_moments_and_rational_laws.md",
+      "title": "第四十五章　Gamma 乘积比的 Hausdorff 矩与整数移位的显式分布"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

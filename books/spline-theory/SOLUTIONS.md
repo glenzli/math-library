@@ -2292,3 +2292,73 @@ $$
 原误差上界为 $C_4h^4M+\Lambda_4\varepsilon$。将 $h$ 改为 $h/2$ 后变为 $C_4h^4M/16+\Lambda_4\varepsilon$，第一项缩小为原来的 $1/16$，第二项不变。若一致噪声占主导，继续加密网格只能进一步减小近似误差上界，却不能依靠网格本身减小给定最坏噪声影响。
 
 </div>
+
+
+## 第四十六章习题解答
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$p=1$，$m=2$，故
+$$
+ B_1(x)=\frac12B_1(2x)+B_1(2x-1)+\frac12B_1(2x-2).
+$$
+归一化掩模由 (46.3) 为 $(h_0,h_1,h_2)=(1,2,1)/(2\sqrt2)$，多出的因子 $1/\sqrt2$ 来自细尺度的 $L^2$ 归一化。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+$p=0$ 时 $(h_0,h_1)=(1/\sqrt2,1/\sqrt2)$。由 (46.4)，非零细尺度系数在 $l=2\cdot2=4$ 和 $l=5$，均为 $3/\sqrt2$。方盒移位是正交归一系，两尺度平方范数分别为 $3^2=9$、$(3/\sqrt2)^2+(3/\sqrt2)^2=9$，确实保持。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+$m=p+1\ge1$，由 (46.5) 得 $H(0)=2^{-p-1/2}2^{p+1}=\sqrt2$，$H(\pi)=0$。因此 (46.6) 在 $\theta=0$ 处右边为 $\tfrac12(2G_p(0)+0)=G_p(0)$，与左侧一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+若 $B_p(2^jx-k)>0$，则 $|x-2^{-j}k|\le m2^{-j}$。由 Lipschitz 性，$|f(x)-f(2^{-j}k)|\le Lm2^{-j}$。用非负单位分割加权得 $\|Q_jf-f\|_\infty\le Lm2^{-j}$，对 $j$ 增加一时这个上界减半。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+前文给 $\operatorname{supp}\phi_{j,k}$ 与 $[a,b]$ 相交时 $k\in[2^ja-m,2^jb]$。当 $j\le0$，这一区间长度不超过 $m+b-a$，整数点数至多 $\lceil m+b-a\rceil+1=:N_0$。对每个 $k$，$|d_k|\le 2^{j/2}\|B_p\|_\infty\|f\|_1$。因此 (46.9) 给
+$\|P_jf\|_2\le A_p^{-1/2}\sqrt{N_0}2^{j/2}\|B_p\|_\infty\|f\|_1$。除 $2^{j/2}$ 外其余常数不随 $j$ 改变，所以趋零。
+
+</div>
+
+## 第四十七章习题解答
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+此时 $H=(1+e^{-i\theta})/\sqrt2$、$G=1$，故 $D=(e^{-i\theta}-1)/\sqrt2$。细尺度 $\phi_{1,k}=\sqrt2B_0(2x-k)$，因此 $\psi(x)=-B_0(2x)+B_0(2x-1)$。两个半区间各长 $1/2$、无交重叠，故平方范数为一，积分为 $-1/2+1/2=0$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+由 (47.3)，$\overline{D(\theta)}=e^{i\theta}H(\theta+\pi)G(\theta+\pi)$，而 $\overline{D(\theta+\pi)}=-e^{i\theta}H(\theta)G(\theta)$。代入 (47.2) 后两项分别为 $e^{i\theta}G(\theta)G(\theta+\pi)H(\theta)H(\theta+\pi)$ 及其负数，故恒为零。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$p=1$ 时 $m=2$，由 (47.3) 中的 $(1-e^{-i\theta})^2$ 共出现二重零点，而其他因子在零处不为零，结合 (47.7) 知 $\widehat\psi$ 在零处恰二重零点。故 $\int\psi=0$、$\int x\psi(x)\,dx=0$，首个非零矩为 $\int x^2\psi(x)\,dx$。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+对相差 $\pi$ 的两个分支，平方长度和如 (47.4) 为 $2g_0g_1G(2\theta)$。把两分支积分合并并换变量 $\varphi=2\theta$ 时，Jacobian 给因子 $1/2$，故最终的 Gram 权重为 $G(\varphi/2)G(\varphi/2+\pi)G(\varphi)$，额外的二被抵消。三个因子都至少 $A_p$，故由 Parseval 得平方范数至少 $A_p^3\sum_k|c_k|^2$，如 (47.6)。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+由 (47.9) 求和，$P_bf=P_af+\sum_{j=a}^{b-1}Q_jf$。其中 $P_af\in V_a$ 而 $Q_jf\perp V_j\supset V_a$，并且各不同的细节层两两正交。对这一有限正交和应用 Pythagoras 恒等式，得到题述范数平方之和。
+
+</div>

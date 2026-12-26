@@ -289,6 +289,16 @@
       "title": "第五十五章　改变每个状态的相对权重以后行列式点过程是否仍封闭：外场核变换与固定点数条件律"
     },
     {
+      "id": "projection-determinantal-ordered-volume-and-rank-reduction",
+      "file": "56_projection_determinantal_ordered_volume_and_rank_reduction.md",
+      "title": "第五十六章　投影行列式律的有序体积概率与逐次降秩"
+    },
+    {
+      "id": "fixed-cardinality-determinantal-spectral-mixture-marginals",
+      "file": "57_fixed_cardinality_determinantal_spectral_mixture_marginals.md",
+      "title": "第五十七章　固定大小行列式律的谱混合与边缘概率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

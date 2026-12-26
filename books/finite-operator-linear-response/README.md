@@ -50,6 +50,9 @@
 36. [第三十六章　正矩阵幂在子空间压缩下向哪一侧变化：预解式积分、等号和迹幂透视](36_operator_power_resolvent_compression_and_trace_perspectives.md)
 37. [第三十七章　Petz 型 Rényi 散度的参数顺序与偏迹单调性：从谱概率到非交换迹幂](37_finite_petz_renyi_order_monotonicity_and_partial_trace.md)
 
+38. [第三十八章　两组正交基的概率熵为何存在联合下界](38_basis_dephasing_entropy_uncertainty_and_overlap.md)
+39. [第三十九章　有限双部态的条件熵：基重叠不等式怎样保留附加系统](39_bipartite_conditional_entropy_and_memory_uncertainty.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +78,5 @@
 第三十四章建立秩亏有限状态混合的熵缺口恒等式与上下界，通过正序 resolvent 等号严格刻画相同分量及两两正交支撑；第三十五章以标签块的联合相对熵和有限测量单调性证明 Holevo 界、完美标签区分条件、共同参考中心分解及迹距离与熵连续性证书。
 
 第三十六章由正预解式积分证明矩阵幂压缩 Jensen 及等号、矩阵透视与联合迹幂凸凹性；第三十七章通过辅助谱概率和矩阵联合凸凹性，建立正定 Petz 型 Rényi 散度的参数顺序、阶数一及无穷阶极限和适用阶数内的偏迹单调性。
+
+第三十八章由有限酉平均和相对熵建立两正交基的重叠熵下界；第三十九章证明双部条件熵版本、奇异矩阵的支撑处理及纯相关与经典块相关的等号例。

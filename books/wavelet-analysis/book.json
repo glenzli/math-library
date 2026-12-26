@@ -234,6 +234,16 @@
       "title": "第四十四章　二分谱的指数演化为何保持非负：热半群的层均值表示与热迹增长"
     },
     {
+      "id": "dyadic-fractional-potential-hls-and-weak-endpoint",
+      "file": "45_dyadic_fractional_potential_hls_and_weak_endpoint.md",
+      "title": "第四十五章　二分分数势算子的范数提升与 Hardy–Littlewood–Sobolev 型界"
+    },
+    {
+      "id": "dyadic-fractional-sobolev-embedding-and-sharp-thresholds",
+      "file": "46_dyadic_fractional_sobolev_embedding_and_sharp_thresholds.md",
+      "title": "第四十六章　二分分数 Sobolev 空间的临界嵌入与 Hölder 正则性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

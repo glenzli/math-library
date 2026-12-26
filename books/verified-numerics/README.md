@@ -50,6 +50,9 @@
 35. [第三十五章　严格正的多项式能否最终取得全正 Bernstein 系数：升阶恒等式与显式证书预算](35_bernstein_degree_elevation_and_strict_positivity_certificates.md)
 36. [第三十六章　区间上非负的多项式能否总写成平方证书：三角因式分解与 Markov–Lukács 表示](36_interval_nonnegative_polynomial_square_factorization.md)
 
+37. [第三十七章　多变量盒域的 Bernstein 系数：用有限总体碰撞控制升阶误差](37_tensor_bernstein_coefficients_and_box_positivity.md)
+38. [第三十八章　单纯形上的 Bernstein 系数与齐次多项式的 Pólya 正性](38_simplex_bernstein_and_homogeneous_polya_positivity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -79,3 +82,5 @@
 第三十三章分别以严格三角比较的零点计数和 Chebyshev 极值节点 Lagrange 导数符号证明锐 Bernstein–Markov 导数界；第三十四章由反余弦 Lipschitz 性建立 Chebyshev 角网格余弦范数证书，明确节点误差、全区间符号及非多项式残差控制。
 
 第三十五章证明 Bernstein 升阶围栏的统一网格误差、严格正性有限证书预算及内部零的本质障碍；第三十六章由实偶非负三角多项式的共轭倒数根配对证明 Fejér–Riesz 因子及 Markov–Lukács 区间非负的带权平方精确表示。
+
+第三十七章以有限总体碰撞耦合建立纯多元盒域 Bernstein 系数与网格值的统一误差、极值围栏和严格正性；第三十八章在单纯形齐次 Bernstein 基中推广近似并证明 Pólya 严格正系数结果及预算。

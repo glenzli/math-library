@@ -239,6 +239,16 @@
       "title": "第四十五章　二值可交换序列为什么必是独立 Bernoulli 的混合：无限矩表示与有限前缀误差"
     },
     {
+      "id": "finite-alphabet-exchangeability-simplex-mixture-and-empirical-limit",
+      "file": "46_finite_alphabet_exchangeability_simplex_mixture_and_empirical_limit.md",
+      "title": "第四十六章　有限字母表的可交换性：从二值矩问题到单纯形上的唯一混合律"
+    },
+    {
+      "id": "simplex-mixture-posterior-dirichlet-and-conditional-fluctuation",
+      "file": "47_simplex_mixture_posterior_dirichlet_and_conditional_fluctuation.md",
+      "title": "第四十七章　可交换类别序列的条件参数、Dirichlet 例子及经验涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2476,3 +2476,77 @@ $O(0)=2>0$，三个一次因子的逆零点均不在开圆盘内，所以 $O$ �
 若 $I(a)=0$，则所有 $pI$ 在 $a$ 处为零；由内部取值泛函连续性，它们的闭包也在 $a$ 为零，因而不包含常数一，非外因子。没有内部零点时，一个容易误以为正确的猜想是“无零点的 $H^2$ 函数必为外因子”；本章的 $S(z)=\exp(-(1+z)/(1-z))$ 无内部零点但 $SH^2$ 是不包含一的闭空间，故反驳了这一猜想。
 
 </div>
+
+## 第四十八章习题解答
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+$\mathcal M$ 的规范基为 $z^3,z^4,z^5,\ldots$；$z\mathcal M$ 的规范基为 $z^4,z^5,\ldots$，故 $W=\mathbb Cz^3$。它是一维，因为这里从 $\mathcal M$ 中减去的是 $z\mathcal M$，而不是从整个 $H^2$ 中减去 $\mathcal M$；后者才产生三维空间 $\operatorname{span}(1,z,z^2)$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+包含非零常数等价于包含一，再用移位不变性得包含所有单项式，闭性和稠密性给出整个空间。仅包含在原点非零的函数并不足够。取 $0<a<1$ 和 $b_a(z)=(z-a)/(1-az)$，$b_aH^2$ 非零闭且移位不变，含 $b_a$（$b_a(0)=-a\ne0$），但其中所有函数在 $a$ 取零，故不含一。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+由有限零点子空间等式，$IH^2=\{f:f(a)=0\}$。连续取值的再生核 $k_a(z)=1/(1-az)$ 给出 $f(a)=\langle f,k_a\rangle$，故正交补为 $\operatorname{span}(k_a)$，维数一。另一方面，乘 $I$ 等距，将 $H^2\ominus zH^2=\mathbb C$ 映为 $IH^2\ominus zIH^2=\mathbb CI$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+$I=z^2,O=1-z$ 满足要求。由前章 (47.5) 证明 $1-z$ 是外函数，且 $O(0)=1$，故唯一性给出这个分解。闭包为 $z^2H^2$，从系数描述可知正交补为 $\operatorname{span}(1,z)$。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+取 $t\in[-\pi,\pi]$，对 $1/2\le\rho<1$，
+$$
+ |1-\rho e^{it}|^2=(1-\rho)^2+2\rho(1-\cos t)\ge c t^2
+$$
+（某绝对 $c>0$）。故 $|f(\rho e^{it})|^2=|1-\rho e^{it}|^{-1/2}\le c^{-1/4}|t|^{-1/2}$，右侧可积。对 $\rho<1/2$ 则分母模至少 $1/2$，也有统一积分界；第四十四章的径向积分判据给 $f\in H^2$。径向几乎处处边界值为 $(1-e^{it})^{-1/4}$，与 $H^2$ 边界相同（由径向 $L^2$ 子列确认）。
+
+对固定 $r<1$，$u_r(z)=(1-rz)^{1/4}$ 在半径大于一的圆盘全纯，其 Taylor 多项式在闭单位圆盘一致收敛；故乘 $f$ 后在 $H^2$ 中收敛到 $fu_r$。所有 $fu_r$ 属于 $f$ 的循环子空间。边界上 $fu_r\to1$ 几乎处处，且 $|f^*u_r^*|^2\le\sqrt{2}|1-e^{it}|^{-1/2}$，右侧可积。于是支配收敛给 $\|(fu_r)^*-1\|_{L^2}\to0$，亦即 $H^2$ 收敛。循环子空间包含一，从而 $f$ 外性成立。这里没有用 $1/f$ 的有界性单独声称循环性，而实际构造了可逼近的乘积。
+
+</div>
+
+## 第四十九章习题解答
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+两点零重数的共同最小值分别是 $2,2$，最大值分别是 $4,5$，故可取 $D=z^2b_a^2,L=z^4b_a^5$。有限 Blaschke 零约束子空间等式给 $LH^2=IH^2\cap JH^2$。$D$ 内整除两者，故 $IH^2,JH^2\subset DH^2$；由定理49.2 与最大公因子的重数刻画，闭和等于 $DH^2$。注意 $LH^2$ 比两者都小，而 $DH^2$ 比两者都大。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+$c\ge d$ 时 $E_c/E_d=E_{c-d}$ 为内函数，反向若参数严格不等则商无界，故两个整除类全序。最大公内因子取 $E_{\min(c,d)}$，最小公内倍数取 $E_{\max(c,d)}$。较小的参数对应较大的子空间，由 (49.1) 的反序性；相等时两子空间相同。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+在指定基下矩阵各列分别为 $z,z^2,z^3,0$ 的坐标，所以
+$$
+ [T_I]=\begin{pmatrix}0&0&0&0\\1&0&0&0\\0&1&0&0\\0&0&1&0\end{pmatrix}.
+$$
+由 (49.5) 以及 $z^4$ 的因子刻画，全部不变子空间为 $\operatorname{span}(z^j,\ldots,z^3)$，维数为 $4-j$，故仅有 $j=2$ 给二维，即 $\mathcal N=\operatorname{span}(z^2,z^3)$。其限制矩阵为 $\begin{pmatrix}0&0\\1&0\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+内因子 $J$ 的零点只能在 $a,b$ 且重数至多一。按其中的零点集合把相应有限 Blaschke 因子从 $J$ 中剥离，余下内函数（第四十五章的零约束分解和边界内性）。对另一因子 $K$ 同样操作，两余下内函数乘积是模一常数，故各为模一常数。于是 $J$ 只可能是 $1,b_a,b_b,b_ab_b$ 至相位。由 (49.4) 及单 Blaschke 因子的模型空间维数一，得到 $\dim K_I=2$。分类 (49.5) 给两个一维候选 $b_a K_{b_b}$ 和 $b_b K_{b_a}$。它们不同，因为若相等，分别加上 $IH^2$ 得同一 $b_aH^2=b_bH^2$，与 $a\ne b$ 的零条件矛盾。其他两个因子对应整空间和零空间，故不存在第三个一维不变子空间。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+由正交直和 (49.4) 以及乘 $J$ 等距，第二项与 $K_K$ 同维，从而维数相加。对 $c>0$，任意正整数 $n$ 都有 $E_c=(E_{c/n})^n$。$E_{c/n}$ 非恒定内函数，$K_{E_{c/n}}$ 非零；否则 $E_{c/n}H^2=H^2=1H^2$，定理48.1 的唯一性迫使 $E_{c/n}$ 为模一常数。将 (49.4) 迭代 $n-1$ 次，$K_{E_c}$ 含 $n$ 个互相正交的非零子空间 $E_{jc/n}K_{E_{c/n}}$（$0\le j<n$），故维数至少 $n$。因 $n$ 任意，它不能有限维。
+
+</div>

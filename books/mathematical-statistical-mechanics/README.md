@@ -67,6 +67,9 @@
 54. [第五十四章　行列式概率律的多元生成多项式为什么没有上半平面零点：实稳定性与点数对数凹性](54_determinantal_generating_polynomial_real_stability_and_count_logconcavity.md)
 55. [第五十五章　改变每个状态的相对权重以后行列式点过程是否仍封闭：外场核变换与固定点数条件律](55_determinantal_external_field_kernel_and_fixed_count_conditioning.md)
 
+56. [第五十六章　投影行列式律的有序体积概率与逐次降秩](56_projection_determinantal_ordered_volume_and_rank_reduction.md)
+57. [第五十七章　固定大小行列式律的谱混合与边缘概率](57_fixed_cardinality_determinantal_spectral_mixture_marginals.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -112,3 +115,5 @@
 第五十二章由投影行列式平方、独立谱 Bernoulli 混合证明任意有限半正定收缩核的行列式点过程存在唯一及严格收缩的 L-ensemble 公式；第五十三章由主子式与 Schur 补推导边缘、补集、条件包含排除及混合条件核，明确多点包含事件负相关范围。
 
 第五十四章由有限 DPP 多元生成多项式的半正定矩阵表示直接证明实稳定性，给任意子区计数的谱 Bernoulli 和、对数凹性及区域协方差；第五十五章证明逐位置正外场封闭及新核公式，讨论固定大小条件律并给不存在普通包含核的五点反例。
+
+第五十六章证明投影行列式律的有序 Gram 体积分解、剩余秩与包含 Schur 补；第五十七章由 Cauchy–Binet 构造固定大小行列式律的谱投影混合、谱指标非正协方差及原坐标一点边缘，区分平均核与高阶包含概率。

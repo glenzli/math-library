@@ -59,6 +59,9 @@
 44. [第四十四章　加入第二个参数后，可交换分块的预测律为何仍然自洽](44_two_parameter_exchangeable_partitions_and_deletion.md)
 45. [第四十五章　不同大小的块各有多少：精确期望谱与发现数的随机极限](45_partition_block_size_spectrum_and_martingale.md)
 
+46. [第四十六章　可交换划分的归一化块数极限为何几乎必然严格为正](46_partition_count_positive_limit_and_conditional_moments.md)
+47. [第四十七章　各大小块的随机频率何时收敛到同一个确定谱](47_partition_occupancy_almost_sure_frequencies.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -94,3 +97,5 @@
 第四十二章以Poisson有序多点积分求归一稳定热阻原子的可交换分块概率、条件预测及发现数矩；第四十三章从多点删除和三角Jacobian证明按质量选出权重的独立Beta断棒表示、余量衰减和独立位置标记。
 
 第四十四章以逐次条件律建立二参数可交换划分、首块的 Beta–二项边缘和删除移参；第四十五章求精确平均块大小谱、发现数的平方可积鞅及随机极限矩，并结合计数守恒核对。
+
+第四十六章由条件上升阶乘矩确立可交换划分总块数极限几乎必然严格正、全部矩及矩决定性；第四十七章以二阶鞅噪声控制和确定性递推证明各固定大小块共享随机极限因子，真实块频率在总变差意义下几乎必然收敛。

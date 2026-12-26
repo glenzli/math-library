@@ -51,6 +51,9 @@
 40. [第四十章　相对熵为何能控制到 Gaussian 的二阶距离：一维单调运输的精确余项](40_gaussian_one_dimensional_transport_entropy_quantile_proof.md)
 41. [第四十一章　多维 Gaussian 的运输—熵不等式如何从一维拼接：条件分位数耦合与 Lipschitz 集中](41_gaussian_transport_entropy_tensorization_and_lipschitz_concentration.md)
 
+42. [第四十二章　没有平滑密度的 Gaussian 运输—熵精确余项：单调映射的奇异导数](42_gaussian_quantile_transport_singular_derivative_exact_deficit.md)
+43. [第四十三章　多维 Gaussian 运输—熵不等式的全部等号情形](43_gaussian_transport_entropy_full_equality_tensorization.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -78,3 +81,5 @@
 第三十八章由白化交叉协方差的奇异值迹证明 Gaussian 二阶概率运输公式、唯一最优仿射映射及等速路径；第三十九章证明共同噪声的精确运输倍率、OU不变协方差白化及Lyapunov加权收缩，并在Gaussian族内证明熵—运输尖锐比较。
 
 第四十章从一维 Gaussian 分位数运输及分部积分证明相对熵的精确非负余项和任意有限熵目标的锐二阶运输界；第四十一章借助条件熵链式分解与逐坐标分位数耦合完成无维数损失张量化，并导出 Lipschitz 指数矩、尾概率和方差保证。
+
+第四十二章在一般有限熵条件下证明单调分位耦合最优、分布导数分部积分与含奇异项的精确运输—熵余项；第四十三章用条件熵链式法则、坐标排列与全方差完整刻画多维及一般协方差 Gaussian 的全部等号方向。

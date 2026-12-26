@@ -223,6 +223,30 @@
 167. [Dyson 谱流的经验矩闭合层级与动态半圆律](167_dyson_empirical_moment_hierarchy_semicircle_flow.md)
 168. [Dyson 谱流的复特征线：不要求初始高阶矩的极限](168_dyson_resolvent_characteristics_weak_initial_data.md)
 169. [Dyson 宏观谱半群、Wasserstein 收缩及半圆平衡](169_dyson_hydrodynamic_semigroup_wasserstein_equilibrium.md)
+170. [平衡 Dyson OU 半群的 Hermite 行列式基与精确谱隙](170_dyson_ou_hermite_slater_spectral_gap.md)
+171. [平衡 Dyson OU 的两时刻线性谱统计：占据模式与跃迁协方差](171_stationary_dyson_ou_two_time_hermite_covariance.md)
+172. [平衡 Dyson 谱统计的 Chebyshev 协方差模与极限](172_stationary_dyson_chebyshev_covariance_modes.md)
+173. [平衡 Dyson 多项式波动的联合 Gaussian 过程极限](173_stationary_dyson_polynomial_fluctuation_gaussian_process.md)
+174. [一般 β 平衡谱的 Poincaré 界与首阶均值偏差](174_general_beta_dyson_poincare_stationary_mean_bias.md)
+175. [一般 β Dyson 平衡动态波动：Chebyshev 模式与非零中心修正](175_general_beta_dyson_dynamic_chebyshev_gaussian_limit.md)
+176. [可逆 Dyson 谱流的正反时间鞅与整段路径最大界](176_reversible_dyson_forward_backward_martingale_maximal_bound.md)
+177. [平衡 Dyson 光滑谱统计的动态 Gaussian 极限](177_smooth_dyson_dynamic_gaussian_limit_derivative_approximation.md)
+178. [平衡 Dyson 的复 resolvent 波动：Gaussian 解析场与时间协方差](178_dyson_dynamic_resolvent_gaussian_analytic_field.md)
+179. [平衡 Dyson 对数行列式的动态对数相关场](179_dyson_dynamic_log_determinant_log_correlated_field.md)
+180. [无限正则树的邻接谱：Kesten–McKay 律及局部树极限](180_regular_tree_kesten_mckay_adjacency_resolvent.md)
+181. [随机正则图的半边配对、简单性与谱律](181_random_regular_configuration_simplicity_spectral_limit.md)
+182. [固定平均度 Erdős–Rényi 邻接谱：Poisson 树与确定矩](182_sparse_erdos_renyi_poisson_tree_spectral_moments.md)
+183. [Poisson 树的灭绝概率、有限分量谱混合与原子](183_poisson_tree_extinction_component_spectral_atoms.md)
+184. [Poisson 树的几乎必然根谱测度与随机腔方程](184_poisson_tree_almost_sure_spectral_measure_cavity_law.md)
+185. [Poisson 树大平均度的根 resolvent 波动与首阶偏差](185_poisson_tree_high_degree_resolvent_fluctuations_bias.md)
+186. [稀疏图最大度与谱范数发散：稠密子图排除和边定向](186_sparse_erdos_renyi_max_degree_spectral_norm_orientation.md)
+187. [稀疏随机图的局部弱收敛与高连接顶点剪除](187_sparse_erdos_renyi_local_weak_degree_pruning_spectral_approximation.md)
+188. [Erdős–Rényi 邻接矩阵的稀密统一半圆律：发散方差尺度](188_erdos_renyi_diverging_variance_semicircle_triangular_array.md)
+189. [平均度缓慢增长时半圆支撑的失效与匹配分组 Bernstein 界](189_erdos_renyi_slow_degree_growth_spectral_edge_failure.md)
+190. [非回溯矩阵与有限图的 Ihara–Bass 行列式公式](190_nonbacktracking_matrix_ihara_bass_determinant.md)
+191. [正则图非回溯谱的二次对应与复圆周结构](191_regular_graph_nonbacktracking_spectral_correspondence.md)
+192. [随机正则图有限长度环计数的联合 Poisson 极限](192_random_regular_short_cycles_joint_poisson.md)
+193. [固定度随机正则图的非回溯迹与非 Gaussian 谱涨落](193_random_regular_nonbacktracking_trace_poisson_fluctuations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -391,3 +415,27 @@
 第一百六十六章严格用杀死区域内的局部 Girsanov 路径权重及布朗桥反转，证明一般 Gaussian β 平衡可逆，再用同步耦合逐对消去建立指数收缩与唯一平衡。第一百六十七章推导有限谱经验矩精确层级和协变差，用一致高阶矩界及鞅消失证明确定性矩流及近零初值的动态半圆律。
 
 第一百六十八章从有限粒子的精确复 resolvent 随机式、上半平面不动点唯一性和确定性特征线估计得到任意弱初值的概率谱极限与复 Burgers 方程。第一百六十九章证明宏观谱半群和缩放规律，将同步粒子耦合经分位函数逼近及弱极限传为 Wasserstein 收缩，得到半圆律唯一平衡及最优指数速度。
+
+第一百七十章从一维 Hermite 生成函数和反对称张量投影构造完整行列式正交基，精确对角化复 Hermitian 束缚 Dyson 半群并得谱隙及 Poincaré 不等式。第一百七十一章用线性统计的单列跃迁展开精确求任意时间差协方差、迹与平方迹、多项式有限指数衰减及三次模式的低阶抵消。
+
+第一百七十二章从固定宽度 Hermite 截断边界的递推路径精确得到 Laurent 系数时间协方差、Chebyshev 模式及固定多项式一致矩界。第一百七十三章以平衡中心迹随机方程、非线性余项消失及含初值过滤的鞅极限构造联合 Gaussian 线性扩散，由唯一平衡和四阶矩控制严格传递全部两时刻协方差。
+
+第一百七十四章从同步谱流的梯度收缩及平衡鞅能量建立一般 Gaussian β 的最优归一 Poincaré 界、中心四阶矩，并精确推导首阶半圆均值偏差系数及反正弦表达。第一百七十五章利用一般 β 精确中心随机方程的有限尺寸修正、初值相关鞅极限和稳定 Gaussian 平衡，给出独立 Chebyshev OU 模式、β 协方差缩放及半圆中心的非零平移。
+
+第一百七十六章用平衡路径的时间反转及正反鞅严格消去生成元，建立只依赖测试函数一阶导数的整段时间最大界和逼近稳定性。第一百七十七章以精确 Chebyshev 能量 Parseval 恒等式构造连续 Gaussian 模式级数，再用导数多项式逼近证明固定光滑函数的联合动态中心极限及协方差公式。
+
+第一百七十八章以半圆复坐标的 Laurent resolvent 系数严格求动态复协方差及共轭协方差，并用 Cauchy 导数界与网格紧性取得时空解析Gaussian场。第一百七十九章由逐根分支对数的 Laurent 系数求动态对数相关场、与 resolvent 的微分关系及先取维数极限后谱内边界对角发散和不同内点的对数协方差。
+
+第一百八十章用无限正则树根谱测度、前向分支Schur补及反演严格求 Kesten–McKay 密度，并证明局部树条件的确定性谱矩极限。第一百八十一章用均匀半边配对局部探索、环和双边见证下降阶乘矩与Bonferroni容斥计算简单性概率，将谱律严格传递给均匀简单正则图及固定度再大度的半圆极限。
+
+第一百八十二章经规范闭路树支撑计数及共享边方差界得到固定平均度随机邻接矩阵矩极限，通过Poisson分枝树嵌入、指数绝对矩和截断根谱构造严格确定谱律及随后大平均度半圆极限。第一百八十三章由Borel大小分布、有限树自同构轨道计数求有限分量谱混合，在亚临界和临界证明纯点律、超临界给条件灭绝纯点子测度与显式原子下界。
+
+第一百八十四章由闭路矩概率尾与Borel–Cantelli证明逐树截断谱测度几乎必然唯一收敛，取有限Schur补极限得随机腔方程及高虚部Wasserstein压缩唯一性。第一百八十五章以Poisson随机和分解证明大平均度根resolvent集中、各复参数共享的首阶度波动及平均变换显式1/c偏差。
+
+第一百八十六章证明固定平均度最大度尺度、诱导稠密子图并集界和有界出度定向，从而严格确定原始及中心邻接谱范数发散量级。第一百八十七章以一个根及双根分枝探索耦合证明局部弱收敛，剪除原度过大顶点后用有限矩和秩界取得有界度谱律及显式Poisson尾分布函数误差。
+
+第一百八十八章从中心Bernoulli三角阵的尺度敏感高阶矩及共享边协方差严格得总方差发散条件下稀密统一半圆律，并区分均值秩一与补图反射。第一百八十九章以独立跨组度尾证明缓慢增度下中心谱范数发散的边缘机制，再用完全图匹配分组保持独立和的标量方差预算，导出谱范数 Bernstein 界及精确适用限制。
+
+第一百九十章从有向边端点关联和反转逆精确推导任意简单图 Ihara–Bass 行列式，处理森林及环图、对数迹与叶剪除不变量。第一百九十一章从正则度矩阵标量化推出完整二次谱对应及额外正负一根，建立平凡谱、Chebyshev 非回溯迹和短环计数，并将 Kesten–McKay 宏观邻接极限传递到复圆周谱。
+
+第一百九十二章以半边固定配对公式和重叠环圈秩亏损证明所有固定短环混合下降阶乘矩、严格联合 Poisson 极限及简单性条件化和围长分布。第一百九十三章以非回溯闭路支撑最小度、并图正亏损分别控制非纯环余项的一二阶矩，经精确 Chebyshev 迹关系得到非 Gaussian 中心谱涨落、共同约数协方差与固定度后大度两重 Gaussian 极限。

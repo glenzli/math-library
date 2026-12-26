@@ -239,6 +239,16 @@
       "title": "第四十五章　调和延拓的体积能量怎样变成球面的一阶谱能量：Steklov 谱与 Poisson 热迹"
     },
     {
+      "id": "ball-sobolev-trace-and-harmonic-minimization",
+      "file": "46_ball_sobolev_trace_and_harmonic_minimization.md",
+      "title": "第四十六章　单位球的完整 Sobolev 迹定理与有限能量最小性"
+    },
+    {
+      "id": "ball-robin-variational-boundary-resolvent-and-limits",
+      "file": "47_ball_robin_variational_boundary_resolvent_and_limits.md",
+      "title": "第四十七章　Robin 边界变分与调和半群的预解算子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

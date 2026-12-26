@@ -1756,3 +1756,68 @@ $D_1=(2/3)\log(4/3)+(1/3)\log(2/3)$。由严格参数单调性（两输入不相
 第一状态特征向量为坐标基，第二状态特征向量为 Hadamard 矩阵的两列，所以全部 $w_{ij}=1/2>0$。允许的最大特征值比为 $a_{\max}/b_{\min}=(3/4)/(1/3)=9/4$。由 (37.10)，无穷阶 Petz 型散度极限为 $\log(9/4)$。因为所有重叠非零，任何谱值配对都出现在辅助概率矩中，包括上述取最大比的配对。
 
 </div>
+
+
+## 第三十八章习题解答
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+基 $F$ 的第 $(i,j)$ 个矩阵元经 $U_k$ 共轭后乘 $\omega^{(i-j)k}$，故平均系数 $d^{-1}\sum_{k=0}^{d-1}\omega^{(i-j)k}$ 对 $i=j$ 为一，对 $i\ne j$ 由有限几何和公式为零（这些差值的模小于 $d$）。因此平均后仅保留对角，与去相干映射一致。这个逐元素线性恒等式适用于任意复矩阵，不要求矩阵元彼此共轭。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+基相同则某重叠平方为一、其余不超过一，故 $c=1$，两组概率相同，(38.6) 变为 $2H(p)\ge S(\rho)$。若 $\rho$ 是该基一个向量的纯态，$H(p)=H(q)=S(\rho)=0$，所以恰取等；一般状态则不必等号。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+对任意固定 $j$，$\sum_i|\langle e_i,f_j\rangle|^2=1$，其中各项不超过 $c$，所以 $dc\ge1$。若 $c=1/d$，每列 $d$ 项各不超过 $1/d$ 且和为一，迫使每项为 $1/d$；反之若所有重叠平方为 $1/d$，则最大值就是该值。此时在 $E$ 基下对角的任意 $\rho$ 满足 $H(p)=S(\rho)$、$H(q)=\log d$，故 (38.6) 取等。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+在基 $E$ 下 $p=(1/2,1/3,1/6)$，所以 $H(p)=\tfrac12\log2+\tfrac13\log3+\tfrac16\log6=\tfrac23\log2+\tfrac12\log3$，也等于 $S(\rho)$。互无偏给 $q=(1/3,1/3,1/3)$，$H(q)=\log3$。熵和为 $\tfrac23\log2+\tfrac32\log3$，正等于 $\log3+S(\rho)$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+重叠平方为 $\cos^2\theta,\sin^2\theta$ 两种，其中 $\cos^2\theta\ge\sin^2\theta$ 在指定区间内成立，故 $c=\cos^2\theta$。对于任何纯态，$S(\rho)=0$，(38.6) 给 $H(p)+H(q)\ge-\log(\cos^2\theta)=-2\log(\cos\theta)$；在 $\theta=\pi/4$ 得 $\log2$，在 $\theta=0$ 得零。
+
+</div>
+
+## 第三十九章习题解答
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+若 $\widehat\rho_i$ 的特征值是 $\lambda_{ij}$，则 $\sigma_{EB}$ 的对应块特征值是 $p_i\lambda_{ij}$。展开 $-\sum_{ij}p_i\lambda_{ij}\log(p_i\lambda_{ij})$，对正概率及正特征值项拆分对数，再用 $\sum_j\lambda_{ij}=1$，得 $H(p)+\sum_i p_i S(\widehat\rho_i)$。零特征值和零块都根据 $0\log0=0$ 不贡献，因此公式在奇异状态上保持成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+一维系统的唯一密度矩阵谱只有一个一，因此 $S(\rho_B)=0$；联合态识别为 $\rho_A$，$S(A|B)=S(\rho_A)$。两个基的条件熵分别为其对角概率的 Shannon 熵 $H(p),H(q)$，故 (39.7) 恰变为 $H(p)+H(q)\ge-\log c+S(\rho_A)$，即 (38.6)。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+第一因子投影到 $(e_1+e_2)/\sqrt2$ 后，第二因子的归一化条件向量为 $(g_1+g_2)/\sqrt2$；投影到 $(e_1-e_2)/\sqrt2$ 后为 $(g_1-g_2)/\sqrt2$。两者正交、各标签概率 $1/2$。因此块态熵为 $\log2$，$\rho_B=I/2$ 的熵也为 $\log2$，给 $H(F|B)=0$。原联合为纯态，故 $S(A|B)=0-\log2=-\log2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+经典相关态本来已在 $E$ 基下块对角，故 $\mathcal D_E\rho_{AB}=\rho_{AB}$。每个 $F$ 基标签对应块 $\sum_i(1/d)p_i|g_i\rangle\langle g_i|=\rho_B/d$，故 $\sigma_{FB}=(I_A/d)\otimes\rho_B$。张量积熵可加性给 $H(F|B)=\log d$；而 $E$ 去相干不改状态，原联合熵与边缘熵均为 $H(p)$，所以 $H(E|B)=S(A|B)=0$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+若已经知道 $S(A|B)\ge0$，(39.7) 可丢弃这个非负项，得 $H(E|B)+H(F|B)\ge-\log c$。一般双部纯态的联合熵为零，所以 $S(A|B)=-S(\rho_B)$；只要边缘混合便严格负。例如第三题的纯态具有边缘熵 $\log2$，两个互无偏基的条件熵都可为零，所以不加假设的更强下界并不成立。
+
+</div>

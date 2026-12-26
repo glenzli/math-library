@@ -239,6 +239,16 @@
       "title": "第四十五章　不同大小的块各有多少：精确期望谱与发现数的随机极限"
     },
     {
+      "id": "partition-count-positive-limit-and-conditional-moments",
+      "file": "46_partition_count_positive_limit_and_conditional_moments.md",
+      "title": "第四十六章　可交换划分的归一化块数极限为何几乎必然严格为正"
+    },
+    {
+      "id": "partition-occupancy-almost-sure-frequencies",
+      "file": "47_partition_occupancy_almost_sure_frequencies.md",
+      "title": "第四十七章　各大小块的随机频率何时收敛到同一个确定谱"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

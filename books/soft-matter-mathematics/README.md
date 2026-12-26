@@ -46,6 +46,9 @@
 34. [第三十四章　固定 Gaussian 开链两个端点的距离，整个回转半径会怎样分布](34_gaussian_chain_fixed_endpoint_conditional_gyration.md)
 35. [第三十五章　指数加权压缩 Gaussian 开链时，端点统计和协方差怎样一起改变](35_gaussian_chain_tilted_neumann_kernel_and_joint_transform.md)
 
+36. [第三十六章　Hilbert 空间 Gaussian 测度的正二次型重加权与行列式](36_hilbert_gaussian_positive_quadratic_tilting_and_determinant.md)
+37. [第三十七章　有限秩 Gaussian 重加权、协方差更新和精确线性条件](37_finite_rank_gaussian_penalty_and_conditioning.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -73,3 +76,5 @@
 第三十二章从理想 Gaussian 开链与环链平方回转半径的 Laplace 变换建立相同的精确对数小偏差率，并说明固定模式截断为何失效；第三十三章用 Gamma 尾的卷积定理给出两种大值尾各自的指数率、幂次和完整首常数，区分最大特征值与高模式校正。
 
 第三十四章借助固定端点的 Brownian bridge 与中心化直线的周期 Fourier 模式，证明非中心 Gaussian 平方半径条件变换、条件前两矩及端距协方差；第三十五章在同一开链模型上证明平方半径倾斜后的 Gaussian 模式与 Neumann Green 核，给出联合端点 Fourier–Laplace 变换并独立检验条件配分公式。
+
+第三十六章将非交换的 Hilbert 空间 Gaussian 正二次型白化到迹类正算子，完整证明行列式归一化、加权协方差与矩公式；第三十七章以有限秩逆式和独立 Gaussian 残差推导线性软加权与硬条件极限，辨明退化支集内外的差异。

@@ -239,6 +239,16 @@
       "title": "第四十五章　基本插值函数为何不只是通过整数点：周期矩、全阶多项式再现与一致误差"
     },
     {
+      "id": "cardinal-bspline-dyadic-refinement-and-nested-spaces",
+      "file": "46_cardinal_bspline_dyadic_refinement_and_nested_spaces.md",
+      "title": "第四十六章　均匀 B 样条的二尺度恒等式与嵌套闭空间"
+    },
+    {
+      "id": "cardinal-bspline-orthogonal-detail-mask-and-moments",
+      "file": "47_cardinal_bspline_orthogonal_detail_mask_and_moments.md",
+      "title": "第四十七章　怎样从样条细网格中提取正交细节：有限掩模与消失矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

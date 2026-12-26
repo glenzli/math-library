@@ -1952,3 +1952,68 @@ $D(\mu\Vert\gamma_2)=D(\mu_1\Vert\gamma)+D(\mu_2\Vert\gamma)$。选两个独立�
 反三角不等式给 $|\|x\|-\|y\||\le\|x-y\|$，故 $L=1$。由第41.5节方差界得 $\operatorname{Var}(\|X\|)\le1$；取 $t=2$ 的一侧尾界为 $e^{-2}$。这些都是统一上界，不依赖 $d$，因为乘积 Gaussian 运输—熵定理的常数二无维数损失，而范数函数的 Lipschitz 常数也不随 $d$ 改变。这不意味着 $\mathbb E\|X\|$ 与维数无关。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+共同分位数是均匀变量 $U$ 的非减函数，因此超过指定阈值的事件为 $U$ 的一个上区间（端点是否包含不影响均匀概率）。任何两个这种上区间按包含关系嵌套，其交集就是长度较短的那个，概率等于各自概率的最小值。对任意其他耦合，交集概率都不超过任一边缘概率；故这达到了共同乘积积分的逐项上界。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+标准 Gaussian 分位数经正仿射映射后仍保持顺序，故 $T(x)=c+\sigma x$。普通导数 $t=\sigma>0$，奇异导数为零。因此 (42.8) 给缺口 $D-W_2^2/2=\sigma-1-\log\sigma$，非负且当 $\sigma=1$ 恰为零。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+目标密度在两个区间各为 $1/2$，各有质量 $1/2$。若 $u=\Phi(x)<1/2$，分位数为 $-2+2u$，位于第一段；若 $u>1/2$，分位数为 $1+2(u-1/2)=2u$，位于第二段。左极限 $-1$，右极限 $1$，跳跃量二；普通导数在两端开半轴上均为 $2\varphi$，其余奇异贡献仅为 $2\delta_0$，故 (42.8) 的奇异项为 $2\varphi(0)=2/\sqrt{2\pi}$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+对每个整数 $R\ge1$，$\varphi$ 在 $[-R,R]$ 上严格正且连续，最小值 $c_R>0$。于是 $0=\int\varphi\,d\eta\ge c_R\eta([-R,R])$，故每个紧区间的 $\eta$ 质量为零。由测度从下连续性得全实轴质量为零，从而 $\eta=0$。等号时仅知 $\int\varphi\,dD^sT=0$，用此事实才能排除奇异导数，并由 $DT=dx$ 得平移结构。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+密度比为 $e^{cy-c^2/2}$，目标均值为 $c$，所以 $D=\int(cy-c^2/2)\,d\mu=c^2/2$。耦合 $Y=X+c$ 给 $W_2^2\le c^2$；任意耦合均满足 $\mathbb E(Y-X)=c$，Jensen 给 $\mathbb E(Y-X)^2\ge c^2$，故 $W_2^2=c^2=2D$。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$C_{\rm tri}$ 是某份合法全维耦合的平方代价，$W_2^2$ 为所有耦合代价的下确界，故 $C_{\rm tri}-W_2^2\ge0$。各条件亏损积分由一维不等式非负，若其与最后非负项之和为零，每个条件亏损积分必须零；非负可测函数积分零迫使该函数对相应历史分布几乎处处为零。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$Y_1=X_1$ 为标准 Gaussian，给定 $Y_1=y$，有 $Y_2\sim N(ay,1)$，均属于一维平移族。然而 $Y_2$ 的边缘方差为 $1+a^2>1$，双部态不可能是 $N(c,I_2)$。根据定理43.1，全维不等式因此严格。这个例子也显示固定顺序的条件平移条件不能单独保证全维等号。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+将坐标 $i$ 放在首位时，第一项的条件律就是其无条件边缘，标准参考与距离对排列不变，等号迫使这一边缘为方差一的 Gaussian。对所有 $i$ 重复便得到每个边缘方差一。再固定一个次序，条件方差也为一，全方差公式即 $1=1+\operatorname{Var}(\mathbb E[Y_j\mid Y_{<j}])$，迫使条件均值为常数。而条件律已是 Gaussian 平移，所以它不再依赖历史，得到乘积平移族。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+相对熵为 $D=\tfrac12(a^2/4+b^2)$（由平移密度比）。普通距离平方为 $a^2+b^2$，由恒定平移耦合与 Jensen 不等式得到。最大特征值 $\lambda_{\max}=4$，普通不等式的右端 $2\lambda_{\max}D=a^2+4b^2$，故等号恰当 $b=0$，即平移沿 $\Sigma$ 的最大本征空间。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+加权距离的平方代价使用 $\Sigma^{-1}=I_d/3$，所以 $W_{2,\Sigma^{-1}}^2=W_2^2/3$。加权不等式常数为二，而普通距离为 $W_2^2\le6D$，锐常数六。此时最大本征空间为全空间，任意平移 $c$ 的普通距离平方 $\|c\|^2$ 等于 $6D$；加权距离平方 $\|c\|^2/3$ 同时等于 $2D$，两者均取等。
+
+</div>

@@ -7665,3 +7665,1050 @@ $$
 **169.5 解。** 模自同构在局部 $E_{12}$ 上乘以 $r^{is}$，在 $E_{21}$ 上乘以其逆，在对角矩阵上恒等。如果群作用整体恒等，则 $E_{12}$ 的系数必须等于一，即 $s\log r\in2\pi\mathbb Z$。反向该条件保证所有局部矩阵单位都逐点固定，而局部代数强生成 $M$，所以整体恒等。若时间不满足条件，自同构非恒等；但非恒等的自同构仍可能由代数内某酉元共轭实现，因此这个计算不能直接推出其他时刻必为外部，还需要另外证明无法由内酉实现。
 
 </div>
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+**170.1 解。** 因 $h\ge n^{-1}p_n$，由迹单调性 $\mathrm{Tr}(h)\ge n^{-1}\mathrm{Tr}(p_n)$。而 $\mathrm{Tr}(h)=1$，故 $\mathrm{Tr}(p_n)\le n$。当 $n\to\infty$ 时上界本身发散，因此由正规性 $\mathrm{Tr}(1)=\lim_n\mathrm{Tr}(p_n)$ 可以是无穷，没有统一有限上界。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+**170.2 解。** $h$ 为严格正支撑为一的迹类对角算子，$\mathrm{Tr}(h)=\sum_{j\ge1}2^{-j}=1$，故 $\psi(a)=\mathrm{Tr}(h^{1/2}a h^{1/2})$ 是正规归一态。若 $a\ge0$ 且其值为零，则所有 $\langle e_j,a e_j\rangle$ 均零，因为权重 $2^{-j}>0$；于是 $a^{1/2}e_j=0$ 对每个 $j$ 成立，故 $a=0$，忠实。由定理 170.5，
+$$
+\sigma_s^\psi(E_{ab})=(2^{-a}/2^{-b})^{is}E_{ab}=2^{is(b-a)}E_{ab}.
+$$
+实施者 $h^{is}$ 的各对角值均为模长一的复数，因而是 $B(\ell^2(\mathbb N))$ 中有界酉元，即使 $h^{-1}$ 是无界算子。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+**170.3 解。** 在联合谱截断 $[1/n,n]^2$ 中，$D^{1/2}$ 的乘子为 $\sqrt{\lambda/\mu}$，最大值不超过 $n$、最小值不小于 $1/n$。因此在 $Q_n K$ 上它是有界正可逆算子，范数以及逆范数都不超过 $n$；这正是图范数核证明中的统一截断控制。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+**170.4 解。** 密度为 $h=\mathrm{Tr}(1)^{-1}1$。左、右关于它的联合谱坐标都等于同一个正常数，故比值恒一，$\Delta_\psi=I$。$h^{is}$ 是标量酉元，所以 (170.3) 给每个模时间的模自同构都为恒等。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+**170.5 解。** 局部公式给 $\sigma_s(E_{12})=(p/(1-p))^{is}E_{12}$。因为比值不等于一，可取 $s=\pi/\log(p/(1-p))$，此时矩阵单位被乘以 $-1$，故模自同构非恒等。但是每个时刻均由矩阵酉元 $h^{is}$ 共轭实现，因而内部。该代数甚至有普通有限矩阵迹，这表明模群非恒等只是状态可能非迹的表现，排除半有限迹需要更强的外部模自同构条件。
+
+</div>
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+**171.1 解。** $D^{-1/2}E_{12}D^{1/2}=\sqrt{q/p}\,E_{12}$，而 $D^{-1/2}E_{21}D^{1/2}=\sqrt{p/q}\,E_{21}$。分别利用参考向量的右乘表达和右作用与 $M$ 交换，得
+$$
+\|a b_n\Omega\|\le\sqrt{q/p}\,\|a\Omega\|,\qquad
+\|a c_n\Omega\|\le\sqrt{p/q}\,\|a\Omega\|.
+$$
+两者都独立于位置 $n$，但界并不相同。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+**171.2 解。** 对每个局部右乘算子 $R$，因其与 $a,b_n$ 都交换，有
+$$
+[a,b_n]R\Omega=R[a,b_n]\Omega\to0.
+$$
+这些向量线性张成稠密，而所有交换子的算子范数统一不超过 $2\|a\|$，故强收敛到零。这里唯一用到的状态平方范数估计是已经严格建立的 (171.2) 以及左乘有界性；它们来自具体参考向量和右作用交换，而不要求 $\varphi$ 具有迹性质。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+**171.3 解。** 记 $u_m=E_m(u)$，则 $\|(u-u_m)\Omega\|\to0$。当 $n>m$，张量因子独立给
+$$
+\|P_n u_m\Omega\|=\|u_m\Omega\|\|P_n\Omega\|
+=\sqrt p\,\|u_m\Omega\|.
+$$
+因 $\|P_n\|\le1$，有 $\big|\|P_nu\Omega\|-\|P_nu_m\Omega\|\big|\le\|(u-u_m)\Omega\|$。再让 $m\to\infty$ 且 $n>m$，利用 $\|u_m\Omega\|\to1$，得到所述极限。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+**171.4 解。** 比值 $r=4$，由定理 171.4，内部时间为 $\{2\pi k/\log4:k\in\mathbb Z\}$，其实都是恒等时间。给定 $s=\pi/\log4$ 时 $r^{is}=-1$，并非一，故模自同构外部。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+**171.5 解。** 当 $p=q=1/2$ 时，$r=1$，因此每个模时间都有 $r^{is}=1$，尾部矩阵单位不会被施加非平凡相位，外部性反证中的右侧极限 $|r^{is}-1|\sqrt q$ 始终等于零，不与渐近交换矛盾。此时乘积态为忠实正规归一迹，且无穷个全矩阵局部代数使有限因子无限维，得到超有限 II$_1$ 因子。相比之下非均匀二阶乘积有外部模时间，不能具有忠实正规半有限迹，故为 III 型。
+
+</div>
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+**172.1 解。** 由于 $\binom30,\binom31,\binom32,\binom33$ 分别为 $1,3,3,1$，有
+$$
+A_3\cong\mathbb C\oplus M_3(\mathbb C)\oplus M_3(\mathbb C)\oplus\mathbb C.
+$$
+各块权重依次为 $q^3,3pq^2,3p^2q,p^3$，和为 $(p+q)^3=1$。复维数为 $1^2+3^2+3^2+1^2=20$。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+**172.2 解。** 第 169 章的局部模公式给 $\sigma_s(L(E_{12}))=r^{is}L(E_{12})$。因 $r>1$，存在非单位相位，故该非零单位不为模固定点。另一方面两位置的 $E_{12}$ 和 $E_{21}$ 分别乘以 $r^{is}$、$r^{-is}$，张量乘积的相位为一，故属于中心化子。它是有限张量矩阵代数中的非零矩阵单位，其初投影为 $E_{22}\otimes E_{11}$、终投影为 $E_{11}\otimes E_{22}$，确实非零。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+**172.3 解。** 原次数 $k$ 子空间维数 $\binom nk$。张量第二种向量时进入 $n+1$ 头的次数 $k$ 分块，张量第一种向量时进入次数 $k+1$ 分块，两部分秩均为 $\binom nk$。第一部分态权重为 $\binom nk p^k q^{n+1-k}=q\varphi(z_{n,k})$，第二部分为 $\binom nk p^{k+1}q^{n-k}=p\varphi(z_{n,k})$；其和为 $\varphi(z_{n,k})$，等价于乘积态与头部嵌入相容。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+**172.4 解。** 令 $a'=w_naw_n^*$。由置换保态，$\varphi((a')^*a')=\varphi(a^*a)$ 且 $\varphi(a')=\varphi(a)$。由于 $a,a'$ 位于互不相交的有限张量位置，$\varphi(a^*a')=\varphi(a^*)\varphi(a')=|\varphi(a)|^2$，并且反向交叉项为其共轭。因此
+$$
+\varphi((a-a')^*(a-a'))=2\varphi(a^*a)-2|\varphi(a)|^2.
+$$
+定义始终用 $a^*a$ 的平方范数且保留伴随，并不需要 $a=a^*$。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+**172.5 解。** 在任一局部位置，$\varphi(E_{12}E_{21})=\varphi(E_{11})=p$，而 $\varphi(E_{21}E_{12})=\varphi(E_{22})=q\ne p$，故全代数上的 $\varphi$ 不是迹。若 $a,b\in M_\varphi$，按中心化子定义 $\varphi(ab)=\varphi(ba)$；结合忠实、正规、归一性，$\varphi|_{M_\varphi}$ 确为忠实正规归一迹。
+
+</div>
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+**173.1 解。** $E_{12}$ 次数一、$E_{21}$ 次数负一、对角矩阵单位次数零，因此三者分别为 $2,0,-1$。由 (173.2) 取伴随改变次数符号，对偶伴随的次数分别为 $-2,0,1$。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+**173.2 解。** $b_1$ 次数一、$b_1^*$ 次数负一、$P_2$ 次数零，故 $\mathcal E_1(a)=b_1,\mathcal E_{-1}(a)=b_1^*,\mathcal E_0(a)=P_2$，其他次数均零。对 $N\ge1$，由权重公式，
+$$
+F_N(a)=P_2+\frac{N}{N+1}(b_1+b_1^*).
+$$
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+**173.3 解。** 不同次数的三个向量正交，平方范数之和为
+$$
+\|b_1\Omega\|^2+\|b_1^*\Omega\|^2+\|P_2\Omega\|^2
+=q+p+p=1+p.
+$$
+有限矩阵直接计算：$a$ 自伴，$b_1^2=(b_1^*)^2=0$ 且 $b_1b_1^*+b_1^*b_1=1$，$P_2^2=P_2$。交叉项因两位置独立及 $\varphi(b_1+b_1^*)=0$ 全部为零，故 $\varphi(a^2)=1+p$，一致。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+**173.4 解。** 由迹缩放 $\varphi(vv^*)=r^k\varphi(v^*v)$，而投影 $vv^*\le1$，故 $\varphi(v^*v)\le r^{-k}$. 若 $v^*v=1$，其迹为一，但 $k>0$ 时 $r^{-k}<1$，矛盾。所以正次数非零部分等距不能为等距算子。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+**173.5 解。** 由命题 172.1，$E_n$ 与模群逐个时刻交换。故若 $a\in M_k$，$\sigma_s(E_n(a))=E_n(\sigma_s(a))=r^{iks}E_n(a)$，得到 $E_n(a)\in M_n\cap M_k$。另外 $E_n$ 正规，可交换超弱积分；由于 (173.3) 的强星积分也具有同一超弱积分值，所以
+$$
+E_n(\mathcal E_k(a))=\frac1T\int_0^T r^{-iks} E_n(\sigma_s(a))\,ds
+=\mathcal E_k(E_n(a)).
+$$
+最后第 168 章的 $E_n(a)\to a$ 强星逼近中各项已经具有相同次数，从而得所求稠密性。
+
+</div>
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+**174.1 解。** $w$ 的初投影为 $f'$、终投影为 $g'$。利用 $s_i$ 的终投影为 $f'$、$t_i$ 的初投影为 $g'$，
+$$
+w_i^*w_i=s_i^*w^*t_i^*t_i w s_i
+=s_i^*w^*g'w s_i=s_i^*f's_i=f_i,
+$$
+而
+$$
+w_iw_i^*=t_i w f' w^* t_i^*=t_i g't_i^*=g_i.
+$$
+对 $i\ne j$，因终投影正交，$w_i^*w_j=w_i^*g_i g_jw_j=0$；初投影正交同样给 $w_iw_j^*=0$，所以有限和是所需等距。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+**174.2 解。** $e_{k+1}=v^k e v^{*k}\le v^k1v^{*k}=e_k$。迭代缩迹式给 $\tau(e_k)=\tau(\beta^k(1))=\lambda^k$。由 $\lambda<1$，正规迹在递减投影列上连续，得 $\tau(\bigwedge_k e_k)=0$，而归一迹忠实，故交投影为零。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+**174.3 解。** 不妨 $m\ge n$，由单射直极限识别可知 $y=\beta^{m-n}(x)$。因此
+$$
+\lambda^{-m}\tau(y)=\lambda^{-m}\lambda^{m-n}\tau(x)=\lambda^{-n}\tau(x),
+$$
+得相容性。$\mathrm{Tr}(p_n)=\lambda^{-n}$，而 $p_{n+1}\ge p_n$，故差投影迹为 $\lambda^{-(n+1)}-\lambda^{-n}=(1-\lambda)\lambda^{-(n+1)}$。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+**174.4 解。** 对 $j_n(x)$，使用直极限恒等式，
+$$
+W(\sqrt\lambda\,j_{n+1}(x))
+=j_{n+1}(\beta(x))=j_n(x).
+$$
+反方向，将候选逆应用于 $\lambda^{-1/2}j_n(\beta(x))$，得到 $j_{n+1}(\beta(x))=j_n(x)$。因此在稠密代数并上二者互逆，并由酉延拓为全 Hilbert 空间互逆。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+**174.5 解。** $p_n,p_{n+1}$ 均有限迹，值分别为 $\lambda^{-n},\lambda^{-(n+1)}$，严格不同。Murray–von Neumann 等价保持任一迹（若 $u^*u=p_n,uu^*=p_{n+1}$ 则迹性给相等），故它们不等价。另一方面由直极限嵌入恒等式，$\alpha(p_{n+1})=j_{n+1}(\beta(1))=j_n(1)=p_n$。这并不矛盾，因为自同构可以缩放半有限迹，而不是保持其选定归一化，当前 $\mathrm{Tr}\circ\alpha=\lambda\mathrm{Tr}$。
+
+</div>
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+**175.1 解。** 对仅第 $n$ 坐标非零的向量，$U^j$ 把该向量移至第 $n+j$ 坐标，而 $\pi(b_j)$ 在该坐标乘以 $\alpha^{-(n+j)}(b_j)$。故
+$$
+i_m^*(b_jU^j)i_n=
+\begin{cases}
+\alpha^{-m}(b_j),&m=n+j,\\
+0,&m\ne n+j.
+\end{cases}
+$$
+特别在 $m=n=0$，只有 $j=0$ 才可能非零，故非零 Fourier 次数的规范期望为零。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+**175.2 解。** 由 $Up=\alpha(p)U$ 及 $\alpha(p)\le p$，归纳得 $v_0^j=U^jp$。于是
+$$
+v_0^j(v_0^*)^j=U^jp U^{-j}=\alpha^j(p),\qquad
+(v_0^*)^jv_0^j=p U^{-j}U^jp=p.
+$$
+迹缩放给 $\mathrm{Tr}(\alpha^j(p))=\lambda^j\mathrm{Tr}(p)=\lambda^j$。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+**175.3 解。** $v^*av=\beta^{-1}(eae)$，所以 $v^*avb=\beta^{-1}(eae)b\in N$；而 $avbv^*=a\beta(b)$ 也属于 $N$。在角模型中，$v_0v_0^*=\alpha(p)=j_0(e)$ 且 $v_0xv_0^*=\alpha(x)=j_0\beta(j_0^{-1}(x))$ 对 $x\in N_0$ 成立。将上述等式中 $a,b,e$ 分别换成其 $j_0$ 像，就得到完全相同的转换公式。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+**175.4 解。** $v_0^*v_0=p$、$v_0v_0^*=\alpha(p)$ 都属于 $N_0$，因此规范期望保持它们。故 $\psi(v_0^*v_0)=\mathrm{Tr}(p)=1$，$\psi(v_0v_0^*)=\mathrm{Tr}(\alpha(p))=\lambda<1$。两者不同说明 $\psi$ 非迹。迹 $\mathrm{Tr}$ 只定义在 $B$ 上，交叉积自同构按 $\lambda$ 缩放它而非保持它，故不能把规范期望后的迹状态自动当成整个角上的迹。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+**175.5 解。** 记 $e_j=v^jv^{*j}=\beta^j(1)$，有 $a_jv^j=a_j e_j v^j$，所以系数在补投影上的部分可以任意改变而不影响该项。若 $a_jv^j=b_jv^j$，右乘 $v^{*j}$ 得 $a_j e_j=b_j e_j$。反向若这些压缩行相同，乘 $v^j$ 即还原原项，故压缩系数唯一。角模型中只需将 $v,e_j$ 换成 $v_0,\alpha^j(p)=j_0(e_j)$，逐项完全相同。这也解释了代数同构时只需匹配各次数的压缩系数，而非任意未压缩系数。
+
+</div>
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+**176.1 解。** $h^{-1}=b^{-5}a^{-1}$。依次共轭得到
+$$
+a b^5 a b^{-5}a^{-1},\qquad
+a b^{-2} a^{-1},\qquad
+a b^5 a^{-1} b a b^{-5}a^{-1}.
+$$
+由于 $a,b$ 是不同自由生成元，这些字在各连接处已经约化，且每个的首字母 $a$、末字母 $a^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+**176.2 解。** $D'$ 中的非空字首字母既不是 $b$ 也不是 $b^{-1}$，所以左乘 $b^2$ 或 $b^4$ 不发生消去，并且开头连续的正 $b$ 字母段长度分别恰为二、四，因此不可能为同一约化字。对空字，左乘结果分别是纯幂 $b^2,b^4$，开头连续段长度仍各为二、四，结论保持。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+**176.3 解。** 要使上界严格小于 $1/10$，需 $6/\sqrt n<1/10$，即 $\sqrt n>60$ 或 $n>3600$。所以例如取 $n=3601$ 即充分；这只是由该统一估计给出的充足次数，并不说明实际最优平均次数。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+**176.4 解。** 因非单位群元的规范迹均为零，$\tau(x)=3$。正则表示的向量 $\lambda_a\delta_e,\lambda_b\delta_e,\delta_e$ 两两正交，故
+$$
+\tau(x^*x)=\|x\delta_e\|^2=|2|^2+|-1|^2+|3|^2=14.
+$$
+Powers 标量平均定理保证可用群酉元共轭的有限等权平均任意接近 $3\,1$。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+**176.5 解。** 若存在非零星同态 $\pi:C_r^*(F_2)\to\mathbb C$，其核是闭双边理想。由单纯性且 $\pi$ 非零，核只能为零，于是原代数单射到一维代数，矛盾，因为例如 $1,\lambda_a$ 作用于 $\delta_e$ 给不同规范基向量，线性独立。全群代数定义允许任意酉表示，特别是平凡表示，因而确有到 $\mathbb C$ 的星同态；约化代数是特定左正则表示下的范数完成，不能预设所有群表示都在该范数下连续。
+
+</div>
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+**177.1 解。** 任意两个单点集合由左平移互相得到，故有相同均值 $c\ge0$。无限群可选任意多个不同点，其有限并质量为 $nc\le1$，让 $n$ 任意大即得 $c=0$。但 $m$ 只假设有限可加，不保证可数可加（甚至群可不可数），故不能把全群的均值写成全部单点质量之和。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+**177.2 解。** 若 $w$ 不以 $a^{-1}$ 开头（含空字），则 $aw$ 约化时首字母 $a$ 保留，所以属于 $C_a$，其中 $w=e$ 时得到单字母 $a$。反向，若 $v\in C_a$，删去首字母 $a$ 后得到的尾字 $w$ 必不以 $a^{-1}$ 起始，否则原字不约化；若 $v=a$，得到 $w=e$ 也在补集内。于是 $v=aw$，两向包含成立。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+**177.3 解。** 有限均值使定义变成
+$$
+E(T)=\frac1{|G|}\sum_{g\in G}\rho_g T\rho_g^*.
+$$
+每项为含幺星自同构，平均完全正含幺；再对其作任意 $\rho_h$ 共轭，相当于令 $g\mapsto hg$ 置换求和指标，故像属于 $\rho(G)'=L(G)$。若 $T$ 已在 $L(G)$，每个共轭都保持 $T$，所以 $E(T)=T$。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+**177.4 解。** 反向构造 $m=\tau\circ E\circ(f\mapsto M_f)$ 为状态；状态对有限不交指标函数之和的线性已经给有限可加性。不变性由群酉元乘法域推出，均不涉及正规性或可数可加性。若无限群上的这样的 $m$ 为正规状态，则由练习 177.1，任意有限点集的均值均为零；有限点集指标函数的递增网超弱上确界为单位，正规性推出 $m(1)=0$，与状态归一性矛盾。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+**177.5 解。** 单纯性和唯一迹由定理 176.1 的 Powers 分割、176.2 的正交平均、176.4 的任意元素平均及 176.5 的两个代数后果得到。非核性则由定理 177.2 的不变均值反证和定理 177.6 的完全正矩阵逼近必给不变均值得到不存在此逼近，再使用第 177.4 节的标准外部输入“核性推出完全正矩阵逼近”。$L(F_2)$ 非超有限性由定理 177.2、177.3/推论 177.4 给非可注入，并由定理 177.5 证明超有限有限代数可注入取逆否。四项中使用所问外部逆向定理的是非核性；其余所述证明链并不需要这个逆向定理。
+
+</div>
+
+## 第一百七十八章
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+**178.1 解。** $b^i a^{-1}b^{3-i}$ 的整数幂约化依次为
+$$
+b a^{-1}b^2,\quad b^2 a^{-1}b,\quad b^3a^{-1},\quad b^4 a^{-1}b^{-1}.
+$$
+右侧消去只影响末尾的 $b$ 幂，不能消去中间 $a^{-1}$，故初始正 $b$ 段的长度分别为一、二、三、四，类别不同。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+**178.2 解。** 十个 $b^i A b^{-i}$ 不交且各质量 $m(A)$，故 $10m(A)\le1$，即 $m(A)\le1/10$。同理 $m(B)\le1/10$。但 $A\sqcup B=G^\times$，故 $1=m(A)+m(B)\le1/5$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+**178.3 解。** $n=4$ 时有 $(1-1/\sqrt2)\|\xi\|_2\le4(\delta_a^2+\delta_b^2)^{1/2}$，所以常数为 $4/(1-1/\sqrt2)=8+4\sqrt2\approx13.66$，小于十六。这仅优化了同一粗略估计的一个参数选择，并不是对实际谱隙最优常数的证明。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+**178.4 解。** $a,b$ 非单位且不同，故 $\tau(x)=0$、$\|x\|_2^2=2$。$[\lambda_a,x]=\lambda_{ab}-\lambda_{ba}$，$[\lambda_b,x]$ 为其负值。因 $ab,ba$ 是不同群字，每个交换子的平方范数为二，总和为四。不等式在本例为 $\sqrt2\le32$，成立但并不尖锐。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+**178.5 解。** 推论 178.5 给 $\|u_n-\tau(u_n)1\|_2\to0$。又
+$$
+\|u_n-\tau(u_n)1\|_2^2=1-|\tau(u_n)|^2
+$$
+因为 $u_n$ 为酉元且迹归一，故 $|\tau(u_n)|\to1$，不能所有迹均为零，甚至不能沿该序列迹模趋零。
+
+</div>
+
+## 第一百七十九章
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+**179.1 解。** 对任意 $\varepsilon>0$，取 $m$ 使 $\sup_n\|x_n^{(m)}-x_n\|<\varepsilon$，所以 $\|x_n\|_2\le\|x_n^{(m)}\|_2+\varepsilon$。沿超滤取极限，第一项趋零，左侧不超过 $\varepsilon$。令 $\varepsilon\to0$ 得所述极限零。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+**179.2 解。** 常数序列逐坐标乘法与伴随，故为星同态。其超滤平方范数恒为 $\|a\|_2$，由忠实迹知在理想中仅当 $a=0$，故单射。其超滤迹正是 $\tau(a)$。对有界标量序列 $(c_n)$，取 $c=\lim_\omega c_n$，则 $\|c_n1-c1\|_2=|c_n-c|\to_\omega0$，所以商类等于 $c1$。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+**179.3 解。** 两个 Pauli 酉元分别是固定位置矩阵单位的线性组合，命题 179.4 给它们中心化任意固定元素。又每个位置 $u_nv_n=-v_nu_n$，所以 $[u_n,v_n]=2u_nv_n$，而 $u_nv_n$ 为酉元，故 $\|[u_n,v_n]\|_2=2$。交换子沿超滤范数恒二，故不属于理想，两超积类不交换。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+**179.4 解。** 用 (178.2) 及假设得 $\|x_n-\tau(x_n)1\|_2\to_\omega0$，其平方恰为 $\tau(x_n^*x_n)-|\tau(x_n)|^2$。所以超滤极限为零，商类等于有界标量序列 $(\tau(x_n)1)$ 的类；由练习 179.2 得其为常数标量。这里无需再测试其他元素。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+**179.5 解。** 取 $u_n=1_P\otimes(f_{11}^{(n)}-f_{22}^{(n)})$。它为酉元、乘积迹零，且由定理 179.6 的同一尾部近似论证，任意固定 $x\in P\bar\otimes R$ 均有 $\|[x,u_n]\|_2\to0$。给任意有限集，可同时取足够大的 $n$ 使每项小于给定 $\varepsilon$，故有 Gamma 性质。这只是张量结构产生 Gamma 的正向构造，不能反过来推出所有 Gamma 因子均吸收 $R$；那需要额外结构定理。
+
+</div>
+
+## 第一百八十章
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+**180.1 解。** $g,h$ 都以 $a$ 起始，但下一个字母分别为 $b,b^{-1}$，公共初始路径长度为一。两条路径长度各三，故平方距离 $3+3-2=4$。展开 $g^{-1}h=b^{-2}a^{-1}ab^{-1}a=b^{-3}a$，约化长度确为四。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+**180.2 解。** 矩阵为
+$$
+\begin{pmatrix}1&s&s^2\\s&1&s\\s^2&s&1\end{pmatrix}.
+$$
+首阶顺序主子式为一，二阶为 $1-s^2$，三阶行列式展开得 $(1-s^2)^2$。当 $0<s<1$ 时三个都为正，Sylvester 判据给严格正定。$t=0$ 时 $s=1$，矩阵为秩一全一矩阵，仅半正定。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+**180.3 解。** 词长依次为 $0,1,3$，所以 $T_t(x)=2\lambda_e-e^{-t}\lambda_a+3e^{-3t}\lambda_{ab^2}$。只有单位群字有非零迹，因此 $\tau(T_t(x))=2$。正交性给 $\|T_t(x)\|_2^2=4+e^{-2t}+9e^{-6t}$。当 $t\to\infty$ 时 $T_t(x)$ 甚至算子范数收敛到 $2\lambda_e$，平方范数趋四，符合到标量的投影。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+**180.4 解。** 首字母有 $2r$ 种选择，随后每个字母只排除前一字母的逆，故长度 $n\ge1$ 的群字数为 $2r(2r-1)^{n-1}$。包含单位元，
+$$
+\operatorname{rank}Q_N=1+2r\frac{(2r-1)^N-1}{2r-2}.
+$$
+此式也适用于 $N=0$。由定理 180.4，误差为 $e^{-t(N+1)}$。只需整数 $N\ge0$ 且 $N+1\ge t^{-1}\log(1/\varepsilon)$，例如 $N=\lceil t^{-1}\log(1/\varepsilon)\rceil$。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+**180.5 解。** 取 $\xi_n=\lambda_{a_1^n}$，每个为迹平方空间单位向量，且 $\|S_t\xi_n\|_2=e^{-tn}\to0$。若有有界逆 $B$，便有 $1=\|\xi_n\|_2\le\|B\|\|S_t\xi_n\|_2\to0$，矛盾。所以无有界逆。强收敛只保证每个固定向量的逼近，不均匀控制随参数改变的向量；定理 180.4 事实上表明 $\|S_t-I\|=1$，故不能使用恒等附近的小算子范数扰动可逆原理。
+
+</div>
+
+## 第一百八十一章
+
+<div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
+
+**181.1 解。** 正定矩阵为 $\begin{pmatrix}1&\varphi(g)\\\varphi(g^{-1})&1\end{pmatrix}$。由任意复向量的二次型为非负实数得矩阵 Hermite，故非对角项互为共轭。半正定矩阵行列式满足 $1-|\varphi(g)|^2\ge0$，即所求模长界。
+
+</div>
+
+<div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
+
+**181.2 解。** 由 (181.2) 位移平方为 $2(1-e^{-t\ell})$。对 $x\ge0$，由积分 $1-e^{-x}=\int_0^x e^{-s}ds\le x$，得到长度 $\ell\le L$ 时位移平方至多 $2tL$。若 $0<t<\varepsilon^2/(2L)$，则此上界小于 $\varepsilon^2$，取平方根即可。若 $L=0$，测试中仅可能有单位元素，位移本来就是零。
+
+</div>
+
+<div data-mb-solution="ch181-ex03-answer" data-mb-for="ch181-ex03">
+
+**181.3 解。** 按定理 181.3 的轨道系数公式，所求为
+$$
+e^{-t|a^{-1}gb|}+e^{-t|gb|}.
+$$
+词长三角不等式给 $|g|\le |a|+|a^{-1}gb|+|b^{-1}|=2+|a^{-1}gb|$，也给 $|g|\le|gb|+1$，故绝对值至多 $(e^{2t}+e^t)e^{-t|g|}$。词长球有限，因而系数确实在 $c_0(F_2)$ 中。
+
+</div>
+
+<div data-mb-solution="ch181-ex04-answer" data-mb-for="ch181-ex04">
+
+**181.4 解。** 向量 $\eta=(\eta_n)_n$ 属于 Hilbert 直和时要求 $\sum_n\|\eta_n\|^2<\infty$。对任意 $g$，$\pi(g)\eta=\eta$ 当且仅当逐个分量 $\pi_n(g)\eta_n=\eta_n$，由直和相等的坐标定义得。对所有 $g$ 取交集，所以 $\eta$ 不变当且仅当每个 $\eta_n$ 属于对应不变子空间；平方可和条件不变，得所述直和。并不涉及近似不变或位移常数。
+
+</div>
+
+<div data-mb-solution="ch181-ex05-answer" data-mb-for="ch181-ex05">
+
+**181.5 解。** 群平均算子 $P=|G|^{-1}\sum_g\pi(g)$ 的像不变，因假设无非零不变向量，所以 $P=0$。将每项位移平方展开后平均，
+$$
+\frac1{|G|}\sum_g(2-2\operatorname{Re}\langle\eta,\pi(g)\eta\rangle)
+=2-2\operatorname{Re}\langle\eta,P\eta\rangle=2.
+$$
+有限个非负数的最大值至少为平均值，故最大位移范数至少为 $\sqrt2$。取测试集 $G$、阈值 $\sqrt2$ 可用于 (181.3)；若群为平凡群，无无不变向量的非零表示，单位向量条件为空，结论也成立。
+
+</div>
+
+## 第一百八十二章
+
+<div data-mb-solution="ch182-ex01-answer" data-mb-for="ch182-ex01">
+
+**182.1 解。** 仅单位群字、$a$ 与 $a^{-2}$ 属于 $H$。特别地 $aba^{-1}$ 的约化字含 $b$，不在 $H$。因此 $E_A(x)=1+2\lambda_a+4\lambda_{a^{-2}}$。误差是 $-3\lambda_{b^2}+\lambda_{aba^{-1}}$，两项基向量不同且正交，所以平方范数的平方为 $9+1=10$。
+
+</div>
+
+<div data-mb-solution="ch182-ex02-answer" data-mb-for="ch182-ex02">
+
+**182.2 解。** 共轭得到 $a^2 b^{-1}a^m b a^{-2}$，因为内部 $a^{-3}a^ma^3=a^m$。当 $m\ne0$ 时，各连接处均无消去，所以两处 $b^{\pm1}$ 保留，不是纯 $a$ 幂，故不属于 $H$。
+
+</div>
+
+<div data-mb-solution="ch182-ex03-answer" data-mb-for="ch182-ex03">
+
+**182.3 解。** 与 $\lambda_a$ 交换意味着 Fourier 系数沿 $a$ 的共轭轨道恒定。对 $H$ 外群字，其轨道无限；若系数非零，就有无限多个非零系数，与有限支撑矛盾。所以支撑包含于 $H$，因而是有限个正负整数幂 $\lambda_a^n$ 的线性组合。一般有界元素的支撑可以无限，不能仅用这一反证；但系数平方可和，沿无限轨道的同一非零系数仍会造成平方和发散，故结论推广。
+
+</div>
+
+<div data-mb-solution="ch182-ex04-answer" data-mb-for="ch182-ex04">
+
+**182.4 解。** $G$ 交换，故任意外部 $g$ 都有 $gHg^{-1}=H$，其与 $H$ 的交即非平凡的 $H$，不 malnormal。群 von Neumann 代数 $L(G)$ 本身为交换代数，所以 $A'\cap L(G)=L(G)$。其中 $\lambda_{(0,1)}$ 与 $A$ 全部元素交换，却因其唯一非零 Fourier 系数的指标不属于 $H$ 而不在 $A$，所以 $A$ 不是 MASA。
+
+</div>
+
+<div data-mb-solution="ch182-ex05-answer" data-mb-for="ch182-ex05">
+
+**182.5 解。** $u_n$ 为酉元，$u_n\delta_e=\delta_{a^n}$，向量范数为一；迹归一给 $\|u_n\|_2^2=\tau(u_n^*u_n)=1$。若强收敛到零，则作用在固定向量 $\delta_e$ 的范数须趋零，已矛盾。若平方范数收敛到零，也应有 $\|u_n\|_2\to0$，同样不成立。命题 182.7 说明较弱的弱算子收敛却成立。
+
+</div>
+
+## 第一百八十三章
+
+<div data-mb-solution="ch183-ex01-answer" data-mb-for="ch183-ex01">
+
+**183.1 解。** $b a^m a^{-2}b^{-1}=b a^{m-2}b^{-1}$。仅 $m=2$ 时中间幂消去，结果为 $e\in H$；任何其他 $m$ 都有两个不可消去的 $b^{\pm1}$，不属于 $H$。因此期望为 $\mathbf1_{\{m=2\}}1$。
+
+</div>
+
+<div data-mb-solution="ch183-ex02-answer" data-mb-for="ch183-ex02">
+
+**183.2 解。** 展开四项：$b a^m b,\ b a^m b^{-1},\ b^{-1}a^m b,\ b^{-1}a^m b^{-1}$。当 $m\ne0$ 都为含 $b^{\pm1}$ 的约化字；当 $m=0$ 时中间两项为单位，外侧两项分别为 $b^2,b^{-2}$。所以按 (182.1)，只有中间两项各给 $c_0 1$，得到 $E_A(xvy)=2c_0 1$。当 $v_n$ 弱算子趋零时 $c_{n,0}=\langle\delta_e,v_n\delta_e\rangle\to0$，故所求平方范数 $2|c_{n,0}|$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch183-ex03-answer" data-mb-for="ch183-ex03">
+
+**183.3 解。** $E_A$ 在迹平方空间中是正交投影，因此 $\|w\|_2^2=\|E_A(w)\|_2^2+\|w-E_A(w)\|_2^2$。等号条件正是最后平方范数为零，忠实迹使 $w=E_A(w)\in A$。反向，$A$ 中元素由期望固定，显然是等号。定理 183.4 利用酉正规化元使条件期望后的乘积仍有单位平方范数，迫使 $\|E_A(w)\|_2=1=\|w\|_2$，这便判定 $w$ 实际位于 $A$。
+
+</div>
+
+<div data-mb-solution="ch183-ex04-answer" data-mb-for="ch183-ex04">
+
+**183.4 解。** 取 $w=e_{21}+e_{32}+e_{13}$，它循环送基向量 $e_1\to e_2\to e_3\to e_1$，因而为酉矩阵。共轭将三个坐标投影按同一循环置换，故正规化对角代数，但其非零项均在非对角位置。对角期望删除非对角项，得到 $E_D(w)=0$。
+
+</div>
+
+<div data-mb-solution="ch183-ex05-answer" data-mb-for="ch183-ex05">
+
+**183.5 解。** 取 $x=\lambda_{(0,1)}$、$y=\lambda_{(0,-1)}$，其指标都不在 $H$，故 $E_A(x)=E_A(y)=0$。群交换性给 $xu_ny=u_n$，期望固定它，所以平方范数为一。对于基向量 $\delta_p,\delta_q$，$u_n$ 的矩阵系数只在 $p-q=(n,0)$ 时为一，因而至多一个 $n$ 非零；有限支撑逼近和酉范数界推广到所有向量，故弱算子趋零。这精确违反混合条件 (183.1)。
+
+</div>
+
+## 第一百八十四章
+
+<div data-mb-solution="ch184-ex01-answer" data-mb-for="ch184-ex01">
+
+**184.1 解。** 拼接 $aba^{-1}ab^{-1}a$，先消去 $a^{-1}a$，再消去 $bb^{-1}$，剩余 $aa$ 已约化，故 $k=2$。$v=ab^{-1}$ 为 $h$ 的长度二前缀；于是 $u=a$、$w=a$，而 $v^{-1}=ba^{-1}$，确有 $g=uv^{-1}$、$h=vw$、$gh=uw=a^2$。
+
+</div>
+
+<div data-mb-solution="ch184-ex02-answer" data-mb-for="ch184-ex02">
+
+**184.2 解。** $\lambda(f)=c\lambda_g$，群酉元的算子范数为一，故 $\|\lambda(f)\|=|c|=\|f\|_2$。所以 (184.3) 的下界始终取等；上界在 $n=0$ 或 $c=0$ 时取等，而 $n>0,c\ne0$ 时严格更大，显示统一上界对单点支撑并不尖锐。
+
+</div>
+
+<div data-mb-solution="ch184-ex03-answer" data-mb-for="ch184-ex03">
+
+**184.3 解。** 第一组仅有群字 $a$ 左乘，$a\cdot e=a$ 没有消去，$a\cdot a^{-1}=e$ 有一对消去，故 $C_0=\delta_a$、$C_1=\delta_e$，此时确实正交。第二组的四个乘积为 $a\cdot e=a$、$a^{-1}\cdot e=a^{-1}$、$a\cdot a^2=a^3$，三项无消去；$a^{-1}\cdot a^2=a$ 有一对消去。于是
+$$
+C_0=\delta_a+\delta_{a^{-1}}+\delta_{a^3},\qquad C_1=\delta_a .
+$$
+它们的内积为一，不正交。
+
+</div>
+
+<div data-mb-solution="ch184-ex04-answer" data-mb-for="ch184-ex04">
+
+**184.4 解。** 球壳基数 $|S_4|=6\cdot5^3=750$。粗略 $\ell^1$ 界给因子 $\sqrt{750}=5\sqrt{30}$，约 $27.39$；Haagerup 给 $4+1=5$，显著更小。随长度继续增加，前一因子指数增大，后一仅线性增大。
+
+</div>
+
+<div data-mb-solution="ch184-ex05-answer" data-mb-for="ch184-ex05">
+
+**184.5 解。** 平方系数为 $1^2+2^2+3^2+4^2=30$，与 $4\cdot5\cdot9/6=30$ 一致。直接球壳和为 $1\cdot1+2\cdot2+3\cdot0+4\cdot3=17$；总平方范数为 $\sqrt{1^2+2^2+0^2+3^2}=\sqrt{14}$，故球上界为 $\sqrt{30}\sqrt{14}=\sqrt{420}>17$，由 Cauchy–Schwarz 放宽，仍正确。
+
+</div>
+
+## 第一百八十五章
+
+<div data-mb-solution="ch185-ex01-answer" data-mb-for="ch185-ex01">
+
+**185.1 解。** $C_2^2=\sum_{k=1}^\infty k^{-2}$。对递减函数 $x^{-2}$，$\sum_{k=2}^\infty k^{-2}\le\int_1^\infty x^{-2}dx=1$，加首项得 $C_2^2\le2$。而 $s=3/2$ 时级数变为 $\sum_{k=1}^\infty 1/k$，发散，因此该论证无法得到有限统一常数；不能仅凭此断定临界估计本身的真假。
+
+</div>
+
+<div data-mb-solution="ch185-ex02-answer" data-mb-for="ch185-ex02">
+
+**185.2 解。** 词长 $|a^n|=n$，故 $\|f\|_{2,2}^2=\sum_{n=0}^\infty (n+1)^4(n+1)^{-6}=\sum_{k=1}^\infty k^{-2}<\infty$，即 $f\in H^2$。截断尾平方范数为 $\sum_{k=N+2}^\infty k^{-2}\le\int_{N+1}^\infty x^{-2}dx=1/(N+1)$。结合 (185.2) 和 $C_2\le\sqrt2$，
+$$
+\|\lambda(f)-\lambda(f_{\le N})\|\le\sqrt{\frac2{N+1}}.
+$$
+
+</div>
+
+<div data-mb-solution="ch185-ex03-answer" data-mb-for="ch185-ex03">
+
+**185.3 解。** $J(f*h)(x)=\sum_g f(g)h(g^{-1}x^{-1})$。在 $(Jh)*(Jf)(x)$ 的公式中，逐项为 $h(k^{-1})f(x^{-1}k)$。令 $k=xg$，得到 $h(g^{-1}x^{-1})f(g)$，与前式相同（标量乘法交换）。$J$ 只是对群指标取逆的线性坐标置换，没有复共轭；只有卷积代数的星对合才额外共轭系数。
+
+</div>
+
+<div data-mb-solution="ch185-ex04-answer" data-mb-for="ch185-ex04">
+
+**185.4 解。** $f*h=cd\delta_{gk}$，故 $\|f*h\|_{2,s}=|cd|(1+|gk|)^s$。由 $1+|gk|\le1+|g|+|k|\le(1+|g|)(1+|k|)$，当 $s\ge0$ 有
+$$
+\|f*h\|_{2,s}\le |c|(1+|g|)^s\,|d|(1+|k|)^s=\|f\|_{2,s}\|h\|_{2,s}.
+$$
+对于单点支撑，可以直接取常数一；一般 (185.4) 则必须控制所有卷积项相加。
+
+</div>
+
+<div data-mb-solution="ch185-ex05-answer" data-mb-for="ch185-ex05">
+
+**185.5 解。** 对任意整数 $m\ge2$，
+$$
+\|f\|_{2,m}^2=1+2\sum_{n=1}^\infty e^{-2n}(n+1)^{2m}.
+$$
+后项相邻项比值趋 $e^{-2}<1$，由比值判别级数收敛。所以 $f$ 属全部 $H^m$，即 $\mathcal S(G)$。截断误差在第 $m$ 个平方范数中的平方恰是该级数的尾，随 $N$ 趋零；对所有固定 $m$ 使用同一词长截断序列即可得到共同拓扑收敛。取 $m=2$ 再由 (185.2)，得群代数中的算子范数误差也趋零。
+
+</div>
+
+## 第一百八十六章
+
+<div data-mb-solution="ch186-ex01-answer" data-mb-for="ch186-ex01">
+
+**186.1 解。** 当 $r=2$，$d=4,q=3$，$\|T\|=2\sqrt3$、$\|P\|=\sqrt3/2$；当 $r=3$，$d=6,q=5$，$\|T\|=2\sqrt5$、$\|P\|=\sqrt5/3$。比较平方 $3/4>5/9$，前者的归一化平方空间算子范数较大，后者的未归一化邻接范数较大。归一化因子区别不能忽略。
+
+</div>
+
+<div data-mb-solution="ch186-ex02-answer" data-mb-for="ch186-ex02">
+
+**186.2 解。** 对 $d=4,q=3,N=3$，
+$$
+\|\xi_N\|_2^2=1+3\cdot4/3=5,\qquad
+\langle\xi_N,T\xi_N\rangle=2\cdot3\cdot4/\sqrt3=8\sqrt3.
+$$
+故二次型商 $8\sqrt3/5$，严格小于极限 $2\sqrt3$，是其五分之四。
+
+</div>
+
+<div data-mb-solution="ch186-ex03-answer" data-mb-for="ch186-ex03">
+
+**186.3 解。** 由 $Te_0=\sqrt d e_1$ 和 $Te_1=\sqrt d e_0+\sqrt q e_2$，得
+$$
+T^2e_0=d e_0+\sqrt{dq}\,e_2,\qquad
+T^3e_0=(d+q)\sqrt d\,e_1+q\sqrt d\,e_3 .
+$$
+因此二阶矩为 $d$。又 $T$ 自伴，四阶矩等于 $\|T^2e_0\|_2^2=d^2+dq=d(2d-1)$。
+
+</div>
+
+<div data-mb-solution="ch186-ex04-answer" data-mb-for="ch186-ex04">
+
+**186.4 解。** $U$ 在规范基上取实符号 $\pm1$，故 $U^*=U=U^{-1}$。每步邻接改变词长奇偶性，所以 $UTU\delta_g=(-1)^{|g|}\sum_s(-1)^{|sg|}\delta_{sg}=-T\delta_g$。两自伴算子酉等价，故 $\sigma(T)=\sigma(-T)=-\sigma(T)$。又 $Ue_0=e_0$，所以任意 $n$ 有 $\langle e_0,T^ne_0\rangle=(-1)^n\langle e_0,T^ne_0\rangle$；奇数时等于零。
+
+</div>
+
+<div data-mb-solution="ch186-ex05-answer" data-mb-for="ch186-ex05">
+
+**186.5 解。** 两步返回路径只能先到某个邻居再回根，故数量为 $d$，概率 $p_2=d/d^2=1/d$。四步返回的词长序列为 $0,1,0,1,0$ 或 $0,1,2,1,0$。前者各次离根有 $d$ 种选择、回根唯一，得 $d^2$ 条；后者先出根有 $d$ 种，再向外有 $q$ 种，后两步逐次向父唯一，得 $dq$ 条。所以 $p_4=(d^2+dq)/d^4=(2d-1)/d^3$，与练习 186.3 的四阶矩除以 $d^4$ 一致。
+
+</div>
+
+## 第一百八十七章
+
+<div data-mb-solution="ch187-ex01-answer" data-mb-for="ch187-ex01">
+
+**187.1 解。** 在虚轴上由正确分支得
+$$
+h(iy)=\frac{i(y-\sqrt{y^2+4q})}{2q}
+=\frac{-2i}{y+\sqrt{y^2+4q}} .
+$$
+分母严格正，故虚部为负。乘以 $y$ 后可写 $-2i/(1+\sqrt{1+4q/y^2})$，当 $y\to\infty$ 趋 $-i$，符合单位根向量 resolvent 的渐近。
+
+</div>
+
+<div data-mb-solution="ch187-ex02-answer" data-mb-for="ch187-ex02">
+
+**187.2 解。** 当 $d=4,q=3$，支撑为 $[-2\sqrt3,2\sqrt3]$，内部密度
+$$
+\rho(x)=\frac2\pi\frac{\sqrt{12-x^2}}{16-x^2}.
+$$
+代入 $x=0$ 得 $\rho(0)=\sqrt3/(4\pi)$；两个端点根号为零而分母为 $16-12=4>0$，故端点密度零。在整个闭支撑上分母至少四，不会为零。
+
+</div>
+
+<div data-mb-solution="ch187-ex03-answer" data-mb-for="ch187-ex03">
+
+**187.3 解。** $\nu$ 是 $\mu$ 沿 $x\mapsto t=x/d$ 的推前，所以密度为 $d\rho(dt)$。代入
+$$
+d\rho(dt)=\frac{1}{2\pi}\,\frac{\sqrt{4q-d^2t^2}}{1-t^2}
+$$
+在 $|t|\le2\sqrt q/d$ 上成立，区间外为零。该支撑严格包含在 $(-1,1)$，故分母不消失。
+
+</div>
+
+<div data-mb-solution="ch187-ex04-answer" data-mb-for="ch187-ex04">
+
+**187.4 解。** 直接取虚部得
+$$
+-y\operatorname{Im}F(x+iy)=\int\frac{y^2}{(x-u)^2+y^2}\,d\sigma(u).
+$$
+被积函数在 $u=x$ 处恒一，在其他点趋零，且介于零和一之间。由有限测度下控制收敛得极限 $\sigma(\{x\})$。对 Kesten 情形，$F=G$ 且每个实轴点均有有限边界值，因此 $-y\operatorname{Im}G(x+iy)\to0$，故每个单点质量零；定理 187.4 的 Poisson 恢复还进一步排除了奇异连续部分。
+
+</div>
+
+<div data-mb-solution="ch187-ex05-answer" data-mb-for="ch187-ex05">
+
+**187.5 解。** 对 $F_2$，$d=4,q=3$，前两项偶数矩为 $d=4$ 及 $d^2+dq=28$。所以 $p_2=4/4^2=1/4$、$p_4=28/4^4=7/64$。指数率 (187.6) 得
+$$
+\lim_{m\to\infty} p_{2m}^{1/m}=(2\sqrt3/4)^2=3/4.
+$$
+这一极限只给每两步计数的指数尺度，不意味着 $p_{2m}=(3/4)^m$；例如 $m=1$ 的实际值 $1/4$ 已不等于 $3/4$。
+
+</div>
+
+## 第一百八十八章
+
+<div data-mb-solution="ch188-ex01-answer" data-mb-for="ch188-ex01">
+
+**188.1 解。** 由 $d=q+1$，
+$$
+\begin{aligned}
+p_2(x)&=x^2-q-1,\\
+p_3(x)&=xp_2(x)-qp_1(x)=x^3-(2q+1)x,\\
+p_4(x)&=xp_3(x)-qp_2(x)=x^4-(3q+1)x^2+q(q+1).
+\end{aligned}
+$$
+$p_3$ 的最高次项 $x^3$ 的系数确为一。
+
+</div>
+
+<div data-mb-solution="ch188-ex02-answer" data-mb-for="ch188-ex02">
+
+**188.2 解。** $q=3,d=4$。由 (188.3)，依次为 $2\sqrt3$、$3(3-1/3)=8$、$3\sqrt3(4-2/3)=10\sqrt3$。迹平方范数依次为 $\sqrt4=2,\sqrt{12}=2\sqrt3,\sqrt{36}=6$；故 Haagerup 上界依次为 $4,6\sqrt3,24$。三者均大于对应迹平方范数，而精确算子范数均严格小于对应 Haagerup 上界。
+
+</div>
+
+<div data-mb-solution="ch188-ex03-answer" data-mb-for="ch188-ex03">
+
+**188.3 解。** $\int (x^2-d)\,d\mu=0$，归一化给 $\int x^2\,d\mu=d$。又 $|S_2|=dq$，故
+$$
+dq=\int(x^4-2d x^2+d^2)\,d\mu=\int x^4\,d\mu-d^2 ,
+$$
+得 $\int x^4\,d\mu=d^2+dq$，恰与第 186 章的径向递推一致。
+
+</div>
+
+<div data-mb-solution="ch188-ex04-answer" data-mb-for="ch188-ex04">
+
+**188.4 解。** 第零层系数为二。第一层总系数 $1+3=4$，平均为 $4/|S_1|=1$；第二层总系数 $-1$，平均 $-1/12$。所以 $E_{\rm rad}(x)=2R_0+R_1-R_2/12$。群基正交给 $\|x\|_2^2=4+1+9+1=15$，而期望的平方范数为 $4+4+12/144=97/12$。正交投影的勾股关系得到误差平方 $15-97/12=83/12$。
+
+</div>
+
+<div data-mb-solution="ch188-ex05-answer" data-mb-for="ch188-ex05">
+
+**188.5 解。** 由定理 188.3 的比值式，
+$$
+\frac1n\frac{\|R_n\|}{\|R_n\|_2}
+=\sqrt{\frac qd}\left(1+\frac1n-\frac{1-1/n}q\right)
+\longrightarrow \sqrt{\frac qd}(1-1/q)=\frac{q-1}{\sqrt{qd}}.
+$$
+对固定 $q>1$ 此极限严格正。若存在所述统一因子 $a_n=o(n)$，应用于 $f=\mathbf1_{S_n}$ 便得 $\|R_n\|/(n\|R_n\|_2)\le a_n/n\to0$，与正极限矛盾。
+
+</div>
+
+## 第一百八十九章
+
+<div data-mb-solution="ch189-ex01-answer" data-mb-for="ch189-ex01">
+
+**189.1 解。** 对 $F_2$，$d=4,q=3$，常数 $dq/(\sqrt\pi(q-1)^2)=3/\sqrt\pi$，且 $\rho^2=4q/d^2=3/4$，故 $p_{2m}\sim(3/\sqrt\pi)m^{-3/2}(3/4)^m$。对 $F_3$，$d=6,q=5$，常数 $30/(16\sqrt\pi)=15/(8\sqrt\pi)$，且 $\rho^2=20/36=5/9$，故 $p_{2m}\sim(15/(8\sqrt\pi))m^{-3/2}(5/9)^m$。
+
+</div>
+
+<div data-mb-solution="ch189-ex02-answer" data-mb-for="ch189-ex02">
+
+**189.2 解。** 积分 $\int_0^1(1-y)^m\,dy=1/(m+1)$，乘 $m^{\alpha+1}=m$ 后趋于一。右边 $a(0)\Gamma(1)=\int_0^\infty e^{-u}du=1$，与引理一致。
+
+</div>
+
+<div data-mb-solution="ch189-ex03-answer" data-mb-for="ch189-ex03">
+
+**189.3 解。** 长度六的非负词长回零路径共有五种起伏：用 $U$ 表向外、$D$ 表向内，分别为 $UDUDUD$、$UDUUDD$、$UUDDUD$、$UUDUDD$、$UUUDDD$。每个向内步唯一，从根向外有 $d$ 种、正层向外有 $q$ 种。因此五项计数分别为 $d^3,d^2q,d^2q,dq^2,dq^2$，总和 $c_6=d^3+2d^2q+2dq^2$。在 $F_2$ 为 $64+96+72=232$，故 $p_6=232/4^6=29/512$。
+
+</div>
+
+<div data-mb-solution="ch189-ex04-answer" data-mb-for="ch189-ex04">
+
+**189.4 解。** 写 $p_{2m}=C m^{-3/2}\rho^{2m}(1+\varepsilon_m)$，其中 $C>0$、$\varepsilon_m\to0$。则
+$$
+\frac{p_{2m+2}}{p_{2m}}
+=\rho^2\left(\frac{m}{m+1}\right)^{3/2}\frac{1+\varepsilon_{m+1}}{1+\varepsilon_m}\to\rho^2.
+$$
+具体数值 $C$ 相消，只须存在同一个有限正的首项系数；该推理使用首项等价，而不是仅从指数根极限直接推出相邻比值。
+
+</div>
+
+<div data-mb-solution="ch189-ex05-answer" data-mb-for="ch189-ex05">
+
+**189.5 解。** 对 $|x|<2$，方程 $x=2\cos\theta$ 在 $[0,2\pi)$ 有两个逆像，每处 $|dx/d\theta|=2|\sin\theta|=\sqrt{4-x^2}$。由变量替换，两支叠加密度为 $1/(\pi\sqrt{4-x^2})$，区间外零。靠端点 $x=2$ 时 $4-x^2=(2-x)(2+x)$，密度正比于 $(2-x)^{-1/2}$；折叠偶数矩并置 $y=1-(x/2)^2$ 后，端点指数为 $\alpha=-1/2$，引理给 $m^{-(\alpha+1)}=m^{-1/2}$。两步返回靠两种序列 $(+,-),(-,+)$，概率 $2/4=1/2$；亦由对角度积分 $P$ 的二阶矩 $\int_0^{2\pi}\cos^2\theta\,d\theta/(2\pi)=1/2$ 验证。
+
+</div>
+
+## 第一百九十章
+
+<div data-mb-solution="ch190-ex01-answer" data-mb-for="ch190-ex01">
+
+**190.1 解。** 在 $H=\ell^2(X)$ 内取 $\eta_p=\delta_p,\xi_q=\delta_q$，则 $\langle\eta_p,\xi_q\rangle=\mathbf1_{\{p=q\}}$，各为单位向量。命题 190.1 中 $W=V$ 是等距映射，Schur 乘子为 $V^*(T\otimes I)V$，故完全正含幺、完全有界范数至多一。因单位固定，第一阶算子范数至少为一，所以完全有界范数恰一。
+
+</div>
+
+<div data-mb-solution="ch190-ex02-answer" data-mb-for="ch190-ex02">
+
+**190.2 解。** 根深度零，$K_{11}(p,q)=0$，因向上走一步未定义；$K_{00}(p,q)=1$，因为两个根相等。加深度限制后 $L_{11}(p,q)=0$，故 $D_{11}=0-0=0$，正确反映最近共同祖先离两顶点皆零步。若直接减去 $K_{00}$，则结果为 $-1$，已不是事件指示核。
+
+</div>
+
+<div data-mb-solution="ch190-ex03-answer" data-mb-for="ch190-ex03">
+
+**190.3 解。** 右 Cayley 树路径按字母从左到右展开，两个字 $abb$ 与 $abA$ 公共最长前缀为 $ab$，故最近共同祖先是 $ab$。两者与该祖先各距一步，所以 $i=j=1$、树距离 $n=2$。由唯一最近共同祖先的分片，只有 $D_{11}(p,q)=1$，而 $D_{02},D_{20}$ 在这一顶点对上为零。
+
+</div>
+
+<div data-mb-solution="ch190-ex04-answer" data-mb-for="ch190-ex04">
+
+**190.4 解。** 各词长分别 $0,1,2,3$，故对应投影值为 $2\lambda_e,\lambda_a,-3\lambda_{ab},4\lambda_{a^{-1}b^2}$，迹平方范数依次为 $2,1,3,4$。每个球壳的平方空间正交投影范数均为一，而 (190.3) 给出的完全有界范数上界依次为 $1,2,4,6$。上界并不表示这些具体向量的平方范数或算子范数必然被放大相应倍数。
+
+</div>
+
+<div data-mb-solution="ch190-ex05-answer" data-mb-for="ch190-ex05">
+
+**190.5 解。** 距离二有祖先距离组合 $(0,2),(1,1),(2,0)$。故
+$$
+F_2=D_{02}+D_{11}+D_{20}=K_{02}+K_{11}-L_{11}+K_{20}.
+$$
+每个 Schur 乘子的完全有界范数至多一，三角不等式给总上界四，正好等于 $2n$ 在 $n=2$ 时的值。
+
+</div>
+
+## 第一百九十一章
+
+<div data-mb-solution="ch191-ex01-answer" data-mb-for="ch191-ex01">
+
+**191.1 解。** 此时 $r_t=1/2$，故
+$$
+2(1/2)^7\frac{7-6/2}{(1-1/2)^2}
+=\frac1{64}\frac4{1/4}=\frac14 .
+$$
+这给误差完全有界范数至多 $1/4$，因此 $\|\widehat S_{t,6}\|_{\rm cb}\le1+1/4=5/4$。
+
+</div>
+
+<div data-mb-solution="ch191-ex02-answer" data-mb-for="ch191-ex02">
+
+**191.2 解。** 由于 $N_j\ge j\ge1$，单位和生成元都在球内，所以 $\varphi_j(e)=1/(1+1/j)$、$\varphi_j(a)=e^{-1/j}/(1+1/j)$，两者均趋一。若 $|g|>N_j$，则系数为零，$\Phi_j(\lambda_g)=0$；误差为 $-\lambda_g$，算子范数恰为一。
+
+</div>
+
+<div data-mb-solution="ch191-ex03-answer" data-mb-for="ch191-ex03">
+
+**191.3 解。** 词长零有一个群字；词长 $n\ge1$ 有 $2r(2r-1)^{n-1}$ 个，故球中的数量为
+$$
+1+\frac{2r((2r-1)^N-1)}{2r-2}.
+$$
+群酉元在线性上独立（迹平方正交），所以线性张成维数即此数量。$\Phi_j$ 的输出始终在相应球内张成，而且每个 $|g|\le N_j$ 的系数 $\varphi_j(g)>0$，故相应 $\lambda_g$ 可由乘以倒数倍的输入 $\lambda_g$ 得到。像恰为整个球内张成，秩等于上述维数。
+
+</div>
+
+<div data-mb-solution="ch191-ex04-answer" data-mb-for="ch191-ex04">
+
+**191.4 解。** 三顶点的核矩阵为
+$$
+K=\begin{pmatrix}1&s&0\\s&1&s\\0&s&1\end{pmatrix}.
+$$
+其特征值为 $1,1+\sqrt2s,1-\sqrt2s$，由直接特征多项式或对称三对角矩阵计算可得；假设最后一项为负，故非半正定。全一矩阵为半正定，视为三顶点坐标上支撑的有限秩正算子，Schur 乘以该核恰得到 $K$，非正，故该 Schur 乘子不正。
+
+再设 $g_1=e,g_2=a,g_3=a^2$。矩阵 $[\lambda_{g_i^{-1}g_j}]_{i,j}$ 是行向量 $(\lambda_{g_1},\lambda_{g_2},\lambda_{g_3})$ 的 Gram 矩阵，为正。若相应 Fourier 乘子完全正，其逐项像 $[\psi_{t,1}(g_i^{-1}g_j)\lambda_{g_i^{-1}g_j}]$ 也应为正。以对角酉矩阵 $\operatorname{diag}(\lambda_{g_1},\lambda_{g_2},\lambda_{g_3})$ 作共轭，便得到标量核矩阵 $[\psi_{t,1}(g_i^{-1}g_j)]$ 张量单位。因选取的群字是同一循环子群中的幂，该标量矩阵正是上面的 $K$，不为正，矛盾。故 Fourier 乘子不是完全正映射。
+
+</div>
+
+<div data-mb-solution="ch191-ex05-answer" data-mb-for="ch191-ex05">
+
+**191.5 解。** 取 $g_j=a^{N_j+1}$，其长度严格超出截断球，$\|\lambda_{g_j}\|=1$ 且 $\Phi_j(\lambda_{g_j})=0$。所以定义中的映射范数满足
+$$
+\|\Phi_j-\operatorname{id}\|
+\ge\|(\Phi_j-\operatorname{id})(\lambda_{g_j})\|=1.
+$$
+CMAP 要求对每个固定元素 $x$ 的像趋近 $x$，而这里用来测量映射范数的单位元 $\lambda_{g_j}$ 随 $j$ 改变，不能由逐点收敛得到统一控制。两结论不冲突。
+
+</div>
+
+## 第一百九十二章
+
+<div data-mb-solution="ch192-ex01-answer" data-mb-for="ch192-ex01">
+
+**192.1 解。** 两个长度 $N$ 的整数区间的交集大小为 $\max(N-|x-y|,0)$，所以
+$$
+K_N(x,y)=\max(1-|x-y|/N,0).
+$$
+若交集非空，必有 $|x-y|\le N-1$，甚至比一般界 $2(N-1)$ 更小。又 $1-K_N(x,y)=\min(|x-y|/N,1)\le|x-y|/N$，与 (192.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch192-ex02-answer" data-mb-for="ch192-ex02">
+
+**192.2 解。** 由 (192.2)，距离不超过五时平方距离至多 $10/N$。要严格小于 $(1/4)^2=1/16$，取 $N>160$，例如 $N=161$。支撑半径为 $N-1=160$，此时平方范数变化界 $10/161<1/16$，满足严格阈值。
+
+</div>
+
+<div data-mb-solution="ch192-ex03-answer" data-mb-for="ch192-ex03">
+
+**192.3 解。** $F_2$ 的第 $n\ge1$ 层顶点数为 $4\cdot3^{n-1}$，且任意中心的球同样大。因此 $D_0=1,D_1=5,D_2=17,D_3=53$。定理 192.6 的界为 $D_R R\|A\|/N=53\cdot3\cdot2/300=53/50=1.06$。此上界不是精确误差，只是统一稀疏矩阵控制。
+
+</div>
+
+<div data-mb-solution="ch192-ex04-answer" data-mb-for="ch192-ex04">
+
+**192.4 解。** $D_f$ 的矩阵项为 $f(x)$ 当 $x=y$，其他为零。逐项乘核后，对角项乘以 $K(x,x)=1$，非对角仍为零，故 $M_K(D_f)=D_f$。无限 $X$ 的对角代数包含无限个线性独立的单点坐标投影，因而无限维；乘子的像含整个对角代数，不可能为有限秩。
+
+</div>
+
+<div data-mb-solution="ch192-ex05-answer" data-mb-for="ch192-ex05">
+
+**192.5 解。** 若 $d(x,z)>R+S$，由三角不等式不存在 $y$ 同时满足 $d(x,y)\le R$ 和 $d(y,z)\le S$。所以 $(AB)_{x,z}=\sum_y A_{x,y}B_{y,z}$ 的每个乘积项都为零，矩阵项为零。这里矩阵行列有限支撑由有界几何保证，也可用通常有界算子乘积的矩阵公式。得传播至多 $R+S$；实际传播更小完全允许，不破坏上界。
+
+</div>
+
+## 第一百九十三章
+
+<div data-mb-solution="ch193-ex01-answer" data-mb-for="ch193-ex01">
+
+**193.1 解。** $B(z,0)=\{z\}$，所以 $H_z=\mathbb C\delta_z$，局部块代数为 $\mathbb C$，$\mathcal B_0=\ell^\infty(X)$。压缩 $\alpha(A)=(A_{z,z})_{z\in X}$。由于 $\xi_x(z)=\mathbf1_{\{x=z\}}$，重建 $\beta((b_z))$ 为对角乘法算子 $D_b$。故 $\beta\alpha(A)$ 恰为保留对角项、删除非对角项的期望，与对应 Gram 核 $\mathbf1_{\{x=y\}}$ 的 Schur 乘子一致。
+
+</div>
+
+<div data-mb-solution="ch193-ex02-answer" data-mb-for="ch193-ex02">
+
+**193.2 解。** 半径二的球大小为 $1+4+12=17$，故局部矩阵统一阶数上界为十七。定理 193.1 给输出传播至多 $2S=4$。如果 $d(x,y)=5$，不存在任何 $z$ 同时距两者不超过二，否则三角不等式给 $5\le4$ 矛盾。重建矩阵公式的和因而为空，矩阵项为零。
+
+</div>
+
+<div data-mb-solution="ch193-ex03-answer" data-mb-for="ch193-ex03">
+
+**193.3 解。** 取代表坐标 $1,2,\ldots,20$。对 $n\le20$ 保留原坐标作为自己的代表；对 $n>20$，若 $n$ 偶数用代表 $20$，若 $n$ 奇数用代表 $19$。令 $u$ 取这二十个坐标，值域为 $E=M_2^{\oplus20}$；$v$ 按上述规则复制代表块。它们逐块进行且保持乘法、对合及单位，因此为含幺星同态。首二十项重建精确，之后第二个对角项的符号完全一致，而第一个对角项误差至多 $1/19<1/10$，所以整体上确界范数误差小于 $1/10$。$E$ 为有限维（矩阵总阶数可通过 $40\times40$ 的分块对角嵌入实现）。
+
+</div>
+
+<div data-mb-solution="ch193-ex04-answer" data-mb-for="ch193-ex04">
+
+**193.4 解。** 右边显然包含于左侧。对左侧任意元素 $x$，取 $I$ 的收缩逼近单位 $(e_\lambda)$。因 $x\in B\otimes_{\min}I$，有限张量逼近给 $x(1_B\otimes e_\lambda)\to x$。又 $x\in A\otimes_{\min}D$ 且 $A,B$ 单位相同，因而每个乘积属于 $A\otimes_{\min}I$。其在最小张量积内等距嵌入且闭，故极限 $x$ 也属于该子空间。证明仅使用最小张量积包含性和理想逼近单位，不用 $B$ 的正合性；后者只在从商映射核推出 $x\in B\otimes_{\min}I$ 的一步需要。
+
+</div>
+
+<div data-mb-solution="ch193-ex05-answer" data-mb-for="ch193-ex05">
+
+**193.5 解。** 左 Cayley 度量的非零矩阵位置 $p=gq$ 均满足 $|p q^{-1}|=|g|$，且至少存在这样的非零矩阵项（如 $q=e$）。因此传播恰为 $|g|$。右 Cayley 度量在这些位置却给 $|p^{-1}q|=|q^{-1}g^{-1}q|$，即共轭字的长度，未必有界。在 $F_2$ 中取 $g=a,q=b^n$，则 $q^{-1}g^{-1}q=b^{-n}a^{-1}b^n$ 为长度 $2n+1$ 的约化字，趋于无穷。故同一个 $\lambda_a$ 在右 Cayley 度量下传播无界；正确的左、右作用约定不能混淆。
+
+</div>
+
+## 第一百九十四章
+
+<div data-mb-solution="ch194-ex01-answer" data-mb-for="ch194-ex01">
+
+**194.1 解。** 前缀 $ab$ 的下一个字母只排除 $b^{-1}$，所以允许 $a,a^{-1},b$。三个对应长度三前缀的柱集合不交，且每个都能用不断重复第三字母的方式无限延续，故均非空。每个柱由有限个坐标限制确定，为开闭集合；原柱正是它们的并。
+
+</div>
+
+<div data-mb-solution="ch194-ex02-answer" data-mb-for="ch194-ex02">
+
+**194.2 解。** 拼接 $aab^{-1}\,ba^{-1}bbb\cdots$，先消去 $b^{-1}b$，再消去一个 $aa^{-1}$，剩下 $abbb\cdots$，连接处不再消去。所以 $c=2$、$g\omega=(a,b,b,b,\ldots)$。取 $v=ba^{-1}$ 为原边界前两字母，$u=a$，满足 $g=uv^{-1}$。于是移动的第 $2$ 个前缀 $g w_2(\omega)=a$，等于新边界的第 $1$ 个前缀 $w_1(g\omega)$，从此共同尾部一致。
+
+</div>
+
+<div data-mb-solution="ch194-ex03-answer" data-mb-for="ch194-ex03">
+
+**194.3 解。** $g\omega=\omega$，故 $m_N(g\omega)$ 支撑为 $\{e,a,\ldots,a^{N-1}\}$。移动分布的支撑为 $\{a^k,a^{k+1},\ldots,a^{k+N-1}\}$。这些是两个长度 $N$ 的整数指数区间，交集大小 $\max(0,N-k)$，因此 $\ell^1$ 差为 $2\min(k,N)/N$，不超过 $2k/N$，且 $k\le N$ 时达到这个上界。
+
+</div>
+
+<div data-mb-solution="ch194-ex04-answer" data-mb-for="ch194-ex04">
+
+**194.4 解。** 由 (194.2)，误差统一不超过 $2L/N$，取正整数 $N>2L/\varepsilon$ 即得严格小于 $\varepsilon$ 的界；若 $L=0$，所有测试元素均为单位，误差恒零，任意 $N\ge1$ 皆可。
+
+</div>
+
+<div data-mb-solution="ch194-ex05-answer" data-mb-for="ch194-ex05">
+
+**194.5 解。** 单点空间具有唯一概率测度，且被任意群作用保持；所以若该作用拓扑可和，命题 194.5 便推出群可和。等价地，概率映射在单点只是一族群概率向量，近似等变就是近似左不变，按弱星极限得不变均值。自由群边界虽拓扑可和，但推论 194.6 说明不存在群不变概率测度，因此单点推论的关键假设不满足，绝无矛盾。
+
+</div>
+
+## 第一百九十五章
+
+<div data-mb-solution="ch195-ex01-answer" data-mb-for="ch195-ex01">
+
+**195.1 解。** 对 $g=a$，只有列 $j=e$ 时 $i=aj=a$ 落在 $F$ 内，此项为 $\gamma_{a^{-1}}(f)$；另一列 $j=a$ 给 $i=a^2$ 不在 $F$。所以
+$$
+\alpha_F(fu_a)=\begin{pmatrix}0&0\\\gamma_{a^{-1}}(f)&0\end{pmatrix}.
+$$
+对 $g=e$，非零项只在 $i=j$，故 $\alpha_F(f)=\operatorname{diag}(f,\gamma_{a^{-1}}(f))$。
+
+</div>
+
+<div data-mb-solution="ch195-ex02-answer" data-mb-for="ch195-ex02">
+
+**195.2 解。** $b_e=b_a=1/\sqrt2$，其余为零，常数函数在所有 $\gamma_g$ 下不变。$k_g$ 每个非零求和项为 $1/2$，出现当且仅当 $i\in F\cap gF$，所以 $k_e=1$，$k_a=k_{a^{-1}}=1/2$，$k_b=0$（$\{b,ba\}$ 与 $F$ 不交）。由 (195.4)，$\beta_F\alpha_F(fu_b)=f k_bu_b=0$。
+
+</div>
+
+<div data-mb-solution="ch195-ex03-answer" data-mb-for="ch195-ex03">
+
+**195.3 解。** 在 (194.2) 中将边界点取作 $g^{-1}x$，就得 $\sup_x\|m_N(x)-g\cdot m_N(g^{-1}x)\|_1\le2|g|/N$。由 (195.5)，$\|1-k_g\|\le |g|/N$。对有限 Fourier 和按三角不等式，
+$$
+\|\beta_F\alpha_F(x_0)-x_0\|
+\le \frac1N\sum_{g\in E}|g|\,\|a_g\|.
+$$
+此界随 $N$ 趋零，且同一个 $N$ 可对有限个这样的和统一选取。
+
+</div>
+
+<div data-mb-solution="ch195-ex04-answer" data-mb-for="ch195-ex04">
+
+**195.4 解。** 按 $L$ 个点分别评价，$M_n(C(X))$ 星同构于 $\bigoplus_{j=1}^LM_n$。令 $u$ 把这些矩阵作为对角块嵌入 $M_{nL}$，是含幺星同态；令 $v$ 对一个大矩阵取 $L$ 个相应的主对角块（每一坐标是压缩），为含幺完全正映射。显然 $vu$ 精确为恒等，因此该有限矩阵分解无需近似误差。
+
+</div>
+
+<div data-mb-solution="ch195-ex05-answer" data-mb-for="ch195-ex05">
+
+**195.5 解。** $F_r$ 在紧可度量边界 $\partial F_r$ 上的作用由定理 194.4 确认拓扑可和，故定理 195.7 给 $C(\partial F_r)\rtimes_rF_r$ 为核代数。正规协变表示在 $\ell^2(F_r)\otimes H$ 上，而群酉元 $u_g=\lambda_g\otimes I_H$，所以任意群多项式的范数恰为 $\|\sum_g c_g\lambda_g\|$（$H$ 非零）。这正是缩减群 $C^*$ 范数，由闭包识别子代数为 $C_r^*(F_r)$，而不是对所有酉表示取上确界的最大群代数。第 177 章已证明该缩减群代数非核，故所需核代数包含非核子代数的例子成立。
+
+</div>

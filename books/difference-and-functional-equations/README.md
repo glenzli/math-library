@@ -57,6 +57,9 @@
 42. [第四十二章　多个 Gamma 因子的比值怎样由移位的前缀和比较](42_gamma_product_ratios_weak_majorization_and_hinge.md)
 43. [第四十三章　对数完全单调性是否真的等价于核非负](43_gamma_ratio_kernel_necessity_and_integer_shift_examples.md)
 
+44. [第四十四章　从 Gamma 比值的核非负性构造无穷可分概率分布](44_gamma_ratio_levy_density_and_infinite_divisibility.md)
+45. [第四十五章　Gamma 乘积比的 Hausdorff 矩与整数移位的显式分布](45_gamma_ratio_hausdorff_moments_and_rational_laws.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -90,3 +93,5 @@
 第四十章建立高阶 Gamma 对数导数的 Hurwitz 级数、严格截断尾及非负 Laplace 核，推出完全单调性与乘法恒等式；第四十一章从 Beta 积分及对数导数差严格证明 Gamma 比值和归一化比值的完全单调性，给步长一两侧的分界及首阶修正。
 
 第四十二章把多 Gamma 比值对数导数改写为 Laplace 核，并由升序前缀和及折线函数比较证明强单调性；第四十三章以高阶 Gamma 密度局部化证明核非负为必要且充分条件，再给严格超出前缀条件的整数移位例子与失败机制。
+
+第四十四章由 Gamma 比值非负核构造独立 Poisson 随机和、无穷可分 Laplace 变换、有限活动与原子质量及导数矩；第四十五章得到连续参数的 Hausdorff 矩递推与严格对数凸性，并证明等总和整数移位的显式有理部分分式概率密度及单位区间变换。

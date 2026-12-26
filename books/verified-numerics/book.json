@@ -194,6 +194,16 @@
       "title": "第三十六章　区间上非负的多项式能否总写成平方证书：三角因式分解与 Markov–Lukács 表示"
     },
     {
+      "id": "tensor-bernstein-coefficients-and-box-positivity",
+      "file": "37_tensor_bernstein_coefficients_and_box_positivity.md",
+      "title": "第三十七章　多变量盒域的 Bernstein 系数：用有限总体碰撞控制升阶误差"
+    },
+    {
+      "id": "simplex-bernstein-and-homogeneous-polya-positivity",
+      "file": "38_simplex_bernstein_and_homogeneous_polya_positivity.md",
+      "title": "第三十八章　单纯形上的 Bernstein 系数与齐次多项式的 Pólya 正性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

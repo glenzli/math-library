@@ -1547,3 +1547,75 @@ $$
 右端随频率 $m$ 二次增长，与 (35.6) 所揭示的二阶反演损失一致。这里利用了这个特定实测试函数绝对值积分的准确常数；对一般复 Fourier 指数测试，则得到 (35.6) 的另一充分界。
 
 </div>
+
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+对固定 $x$，$x\cdot y$ 在 $[-1,1]$ 下具有密度 $1/2$，故 $\mathcal C1=\tfrac12\int_{-1}^1|s|\,ds=1/2$。对于正测度，由 Fubini 先对 $x$ 积分，同样的归一化平均为 $1/2$，故 $\int h_\nu\,d\sigma=M/2$，与方向分布无关。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+在 $j=4$ 时，中心二项式系数 $\binom84=70$，$(-1)^{j+1}=-1$，故 $\lambda_8=-70/(256\cdot7\cdot10)=-1/256$。奇次 $P_l$ 为奇函数（由 Rodrigues 公式的奇偶性得出），$|s|$ 为偶函数，故奇次积分在对称区间上为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+齐次二次多项式 $(3(u\cdot y)^2-|y|^2)/2$ 的 Laplace 为 $(6|u|^2-6)/2=0$，因 $|u|=1$，所以限制 $f=P_2(u\cdot y)$ 属于 $\mathcal H_2$。由定理36.1、36.2，$\mathcal Cf(x)=\lambda_2P_2(u\cdot x)=P_2(u\cdot x)/8$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+只能推出偶化测度 $\mu_{\rm ev},\nu_{\rm ev}$ 相等：绝对值核对第二变量反演不变，故两偶化后的支撑变换相等，再应用定理36.3。反例为 $\mu=\delta_u,\nu=\delta_{-u}$，对任意单位 $u$ 它们互不相同，却都有支撑函数 $|x\cdot u|$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$l=2$ 时积分分部给 $(2\cdot3-2)I_2=-P_2(0)=1/2$，故 $I_2=1/8$。直接积分
+$\int_0^1s(3s^2-1)/2\,ds=(3/4-1/2)/2=1/8$，一致。
+
+</div>
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+单一球谐层的全部系数均乘 $\lambda_l$，权指数相差 $5/2$。故比值为 $(1+l(l+1))^{5/4}|\lambda_l|$。由 (37.4) 它统一至少为 $c>0$，且由中心二项式渐近它趋于非零有限常数，故不趋零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+取偶次数 $l$ 的单位 $L^2$ 球谐。两边范数比 $(1+l(l+1))^{3/2}|\lambda_l|$ 至少为 $c(1+l(l+1))^{1/4}$，因为 (37.4) 有下界。这随 $l$ 趋无穷，故不存在一致正向上界。这里提高的半阶正则性已经超出乘子所能提供的平滑量。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+由 (37.5)，
+$$
+ |\nu_n(S^2)-\nu(S^2)|
+ =2\left|\int(h_{\nu_n}-h_\nu)\,d\sigma\right|
+ \le2\delta_n
+$$
+因为 $\sigma$ 的总量为一。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+相同正核给 $\|g-f\|_\infty\le L_fD/m$，$\|g\|_\infty\le M_f$。旋转差估计改为 $|g(Qx)-g(x)|\le L_f|\theta_Q|$，故在所有单位切向方向的导数至多 $L_f$，$|\nabla_{S^2}g|\le L_f$。由 (37.2) 得 $\|g\|_{H^1}\le\sqrt{M_f^2+L_f^2}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对正实 $m$ 求导得 $-A/m^2+(3/2)B\delta m^{1/2}$，令零得到 $m^{5/2}=2A/(3B\delta)$，即 $m=(2A/(3B\delta))^{2/5}$。导数从负变正，且目标在 $m\to0,\infty$ 都趋无穷，故唯一最小。代回第一项 $A/m$ 及第二项 $B\delta m^{3/2}$ 都为常数乘 $\delta^{2/5}$，与定理37.4 选取整数尺度的幂次一致。
+
+</div>

@@ -857,6 +857,126 @@
       "title": "第一百六十九章　Dyson 宏观谱半群、Wasserstein 收缩及半圆平衡"
     },
     {
+      "id": "dyson-ou-hermite-slater-spectral-gap",
+      "file": "170_dyson_ou_hermite_slater_spectral_gap.md",
+      "title": "第一百七十章　平衡 Dyson OU 半群的 Hermite 行列式基与精确谱隙"
+    },
+    {
+      "id": "stationary-dyson-ou-two-time-hermite-covariance",
+      "file": "171_stationary_dyson_ou_two_time_hermite_covariance.md",
+      "title": "第一百七十一章　平衡 Dyson OU 的两时刻线性谱统计：占据模式与跃迁协方差"
+    },
+    {
+      "id": "stationary-dyson-chebyshev-covariance-modes",
+      "file": "172_stationary_dyson_chebyshev_covariance_modes.md",
+      "title": "第一百七十二章　平衡 Dyson 谱统计的 Chebyshev 协方差模与极限"
+    },
+    {
+      "id": "stationary-dyson-polynomial-fluctuation-gaussian-process",
+      "file": "173_stationary_dyson_polynomial_fluctuation_gaussian_process.md",
+      "title": "第一百七十三章　平衡 Dyson 多项式波动的联合 Gaussian 过程极限"
+    },
+    {
+      "id": "general-beta-dyson-poincare-stationary-mean-bias",
+      "file": "174_general_beta_dyson_poincare_stationary_mean_bias.md",
+      "title": "第一百七十四章　一般 β 平衡谱的 Poincaré 界与首阶均值偏差"
+    },
+    {
+      "id": "general-beta-dyson-dynamic-chebyshev-gaussian-limit",
+      "file": "175_general_beta_dyson_dynamic_chebyshev_gaussian_limit.md",
+      "title": "第一百七十五章　一般 β Dyson 平衡动态波动：Chebyshev 模式与非零中心修正"
+    },
+    {
+      "id": "reversible-dyson-forward-backward-martingale-maximal-bound",
+      "file": "176_reversible_dyson_forward_backward_martingale_maximal_bound.md",
+      "title": "第一百七十六章　可逆 Dyson 谱流的正反时间鞅与整段路径最大界"
+    },
+    {
+      "id": "smooth-dyson-dynamic-gaussian-limit-derivative-approximation",
+      "file": "177_smooth_dyson_dynamic_gaussian_limit_derivative_approximation.md",
+      "title": "第一百七十七章　平衡 Dyson 光滑谱统计的动态 Gaussian 极限"
+    },
+    {
+      "id": "dyson-dynamic-resolvent-gaussian-analytic-field",
+      "file": "178_dyson_dynamic_resolvent_gaussian_analytic_field.md",
+      "title": "第一百七十八章　平衡 Dyson 的复 resolvent 波动：Gaussian 解析场与时间协方差"
+    },
+    {
+      "id": "dyson-dynamic-log-determinant-log-correlated-field",
+      "file": "179_dyson_dynamic_log_determinant_log_correlated_field.md",
+      "title": "第一百七十九章　平衡 Dyson 对数行列式的动态对数相关场"
+    },
+    {
+      "id": "regular-tree-kesten-mckay-adjacency-resolvent",
+      "file": "180_regular_tree_kesten_mckay_adjacency_resolvent.md",
+      "title": "第一百八十章　无限正则树的邻接谱：Kesten–McKay 律及局部树极限"
+    },
+    {
+      "id": "random-regular-configuration-simplicity-spectral-limit",
+      "file": "181_random_regular_configuration_simplicity_spectral_limit.md",
+      "title": "第一百八十一章　随机正则图的半边配对、简单性与谱律"
+    },
+    {
+      "id": "sparse-erdos-renyi-poisson-tree-spectral-moments",
+      "file": "182_sparse_erdos_renyi_poisson_tree_spectral_moments.md",
+      "title": "第一百八十二章　固定平均度 Erdős–Rényi 邻接谱：Poisson 树与确定矩"
+    },
+    {
+      "id": "poisson-tree-extinction-component-spectral-atoms",
+      "file": "183_poisson_tree_extinction_component_spectral_atoms.md",
+      "title": "第一百八十三章　Poisson 树的灭绝概率、有限分量谱混合与原子"
+    },
+    {
+      "id": "poisson-tree-almost-sure-spectral-measure-cavity-law",
+      "file": "184_poisson_tree_almost_sure_spectral_measure_cavity_law.md",
+      "title": "第一百八十四章　Poisson 树的几乎必然根谱测度与随机腔方程"
+    },
+    {
+      "id": "poisson-tree-high-degree-resolvent-fluctuations-bias",
+      "file": "185_poisson_tree_high_degree_resolvent_fluctuations_bias.md",
+      "title": "第一百八十五章　Poisson 树大平均度的根 resolvent 波动与首阶偏差"
+    },
+    {
+      "id": "sparse-erdos-renyi-max-degree-spectral-norm-orientation",
+      "file": "186_sparse_erdos_renyi_max_degree_spectral_norm_orientation.md",
+      "title": "第一百八十六章　稀疏图最大度与谱范数发散：稠密子图排除和边定向"
+    },
+    {
+      "id": "sparse-erdos-renyi-local-weak-degree-pruning-spectral-approximation",
+      "file": "187_sparse_erdos_renyi_local_weak_degree_pruning_spectral_approximation.md",
+      "title": "第一百八十七章　稀疏随机图的局部弱收敛与高连接顶点剪除"
+    },
+    {
+      "id": "erdos-renyi-diverging-variance-semicircle-triangular-array",
+      "file": "188_erdos_renyi_diverging_variance_semicircle_triangular_array.md",
+      "title": "第一百八十八章　Erdős–Rényi 邻接矩阵的稀密统一半圆律：发散方差尺度"
+    },
+    {
+      "id": "erdos-renyi-slow-degree-growth-spectral-edge-failure",
+      "file": "189_erdos_renyi_slow_degree_growth_spectral_edge_failure.md",
+      "title": "第一百八十九章　平均度缓慢增长时半圆支撑的失效与匹配分组 Bernstein 界"
+    },
+    {
+      "id": "nonbacktracking-matrix-ihara-bass-determinant",
+      "file": "190_nonbacktracking_matrix_ihara_bass_determinant.md",
+      "title": "第一百九十章　非回溯矩阵与有限图的 Ihara–Bass 行列式公式"
+    },
+    {
+      "id": "regular-graph-nonbacktracking-spectral-correspondence",
+      "file": "191_regular_graph_nonbacktracking_spectral_correspondence.md",
+      "title": "第一百九十一章　正则图非回溯谱的二次对应与复圆周结构"
+    },
+    {
+      "id": "random-regular-short-cycles-joint-poisson",
+      "file": "192_random_regular_short_cycles_joint_poisson.md",
+      "title": "第一百九十二章　随机正则图有限长度环计数的联合 Poisson 极限"
+    },
+    {
+      "id": "random-regular-nonbacktracking-trace-poisson-fluctuations",
+      "file": "193_random_regular_nonbacktracking_trace_poisson_fluctuations.md",
+      "title": "第一百九十三章　固定度随机正则图的非回溯迹与非 Gaussian 谱涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

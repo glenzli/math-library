@@ -47,6 +47,9 @@
 34. [第三十四章　次模基多面体的和、最优面与边方向：从集合函数恢复凸几何](34_submodular_base_minkowski_sums_and_exposed_edge_directions.md)
 35. [第三十五章　图割基多面体为何是线段和：无环定向与最优面的精确维数](35_graph_cut_zonotope_acyclic_orientation_and_face_dimension.md)
 
+36. [第三十六章　拟阵的秩函数、基多面体与线性贪心最优性](36_matroid_rank_base_polytope_and_greedy_optimization.md)
+37. [第三十七章　拟阵基多面体的权重旗标、子式分解与最优面维数](37_matroid_flag_faces_minor_decomposition_and_dimension.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -76,3 +79,5 @@
 第三十二章从贪心支撑与紧集合交并闭包推出整数基凸包、单位交换精确判据、最短交换图距离及拟阵秩的二值特例；第三十三章以紧集合证容量匹配，建立分离离散凸目标的单位交换充要证书，并证明平方范数最小的整数基具有普遍凸目标与 majorization 最小性质。
 
 第三十四章证明一般次模基的 Minkowski 加法、最优面的收缩限制直积分解及坐标交换边方向；第三十五章将图割基表示成对称边线段的和，证明顶点与无环定向一一对应，并用平局图的连通分量精确计算面维数。
+
+第三十六章从拟阵独立集公理证明秩次模性、基及独立集多面体的完整凸包描述与带权贪心；第三十七章建立收缩秩、权重旗标最优面的限制收缩直积分解及元素交换图仿射维数。

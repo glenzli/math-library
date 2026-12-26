@@ -199,6 +199,16 @@
       "title": "第三十七章　Petz 型 Rényi 散度的参数顺序与偏迹单调性：从谱概率到非交换迹幂"
     },
     {
+      "id": "basis-dephasing-entropy-uncertainty-and-overlap",
+      "file": "38_basis_dephasing_entropy_uncertainty_and_overlap.md",
+      "title": "第三十八章　两组正交基的概率熵为何存在联合下界"
+    },
+    {
+      "id": "bipartite-conditional-entropy-and-memory-uncertainty",
+      "file": "39_bipartite_conditional_entropy_and_memory_uncertainty.md",
+      "title": "第三十九章　有限双部态的条件熵：基重叠不等式怎样保留附加系统"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

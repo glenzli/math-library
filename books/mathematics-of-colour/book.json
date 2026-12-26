@@ -189,6 +189,16 @@
       "title": "第三十五章　支撑函数几乎相同，生成方向测度能差多大：余弦变换的弱反演稳定性与二阶频率损失"
     },
     {
+      "id": "spherical-cosine-transform-legendre-eigenvalues",
+      "file": "36_spherical_cosine_transform_legendre_eigenvalues.md",
+      "title": "第三十六章　三维余弦支撑变换的球面谐波谱"
+    },
+    {
+      "id": "spherical-cosine-transform-sobolev-and-weak-stability",
+      "file": "37_spherical_cosine_transform_sobolev_and_weak_stability.md",
+      "title": "第三十七章　三维余弦反演的五半阶损失与弱稳定性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -189,6 +189,16 @@
       "title": "第三十五章　指数加权压缩 Gaussian 开链时，端点统计和协方差怎样一起改变"
     },
     {
+      "id": "hilbert-gaussian-positive-quadratic-tilting-and-determinant",
+      "file": "36_hilbert_gaussian_positive_quadratic_tilting_and_determinant.md",
+      "title": "第三十六章　Hilbert 空间 Gaussian 测度的正二次型重加权与行列式"
+    },
+    {
+      "id": "finite-rank-gaussian-penalty-and-conditioning",
+      "file": "37_finite_rank_gaussian_penalty_and_conditioning.md",
+      "title": "第三十七章　有限秩 Gaussian 重加权、协方差更新和精确线性条件"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

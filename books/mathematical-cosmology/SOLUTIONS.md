@@ -2401,3 +2401,75 @@ $T_\tau f=e^{-\tau}f_1+e^{-2\tau}f_2$，故正交性给
 $\|T_\tau f\|_2^2=e^{-2\tau}+e^{-4\tau}$。对这一边界值作调和延拓，其能量为 $e^{-2\tau}+2e^{-4\tau}$。范数平方时间导数为 $-2e^{-2\tau}-4e^{-4\tau}$，恰为负两倍该能量。这说明边界 Poisson 半群的 $L^2$ 耗散与球体内 Dirichlet 能量的对应。
 
 </div>
+
+
+## 第四十六章习题解答
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+对 $s\in[1/2,1]$，写 $v(1)=v(s)+\int_s^1v'(r)dr$。平方后用 $|a+b|^2\le2|a|^2+2|b|^2$ 及 Cauchy–Schwarz，得 $|v(1)|^2\le2|v(s)|^2+\int_{1/2}^1|v'(r)|^2dr$。将其在 $s$ 的区间取平均，给 $4\int_{1/2}^1|v|^2dr+\int_{1/2}^1|v'|^2dr$。在该区间 $r^2\ge1/4$，所以不超过 $16\int_0^1r^2|v|^2dr+4\int_0^1r^2|v'|^2dr$，即径向特殊情形。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+延拓为 $U(rx)=r^\ell f(x)$。体积平方范数为 $\int_0^1r^{2\ell+2}dr\,\|f\|^2=1/(2\ell+3)$；第四十五章的 Green 能量公式给梯度能量为 $\ell\|f\|^2=\ell$，故总 $H^1$ 范数平方为 $\ell+1/(2\ell+3)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+常数边界只有零次分量；其调和延拓就是体积常数一，梯度为零，所以能量零且非负性保证最小。由定理46.3 的唯一性，其他合法有限能量竞争者若也取零能量，必须几乎处处等于该常数。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+(46.5) 给迹的加权谱和至多 $16\cdot2^2=64$。若 $\ell>L$，则 $(1+\ell)\ge L+2$，所以
+$\sum_{\ell>L}\|\Pi_\ell\operatorname{Tr}v_n\|_2^2\le64/(L+2)$。该界随截断次数增大统一趋零，而有限次数分量落在有限维有界集合，存在收敛子列。逐级提取及尾部控制得到在整个 $L^2$ 中收敛的子列。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+将 $U$ 取有限谐波调和延拓的序列逼近，按 (46.7) 在体积 $H^1$ 内收敛；对 $w$ 取闭球邻域光滑函数 $w_n$ 在 $H^1$ 内逼近。对固定有限谐波延拓，Green 恒等式把梯度内积变为其法向导数与 $w_n$ 的边界限制的内积。迹算子连续且 $\operatorname{Tr}w=0$，故令 $n\to\infty$ 后该值为零。再令有限谐波截断次数增大，延拓梯度在 $L^2$ 内收敛，给 $\nabla U$ 与 $\nabla w$ 的内积零。
+
+</div>
+
+## 第四十七章习题解答
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+由 (47.3)，$f_a=(2/(2+3))g=(2/5)g$。最小能量为 $a\ell/(a+\ell)=6/5$；梯度能量由调和延拓公式为 $\ell\|f_a\|^2=3\cdot4/25=12/25$。边界罚为 $2\|(2/5-1)g\|^2=18/25$，两项合为 $30/25=6/5$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+$g$ 仅有零次分量，(47.3) 的零次乘子为一，故 $f_a=g=c$，调和延拓恒为 $c$。梯度为零、迹与 $g$ 恰等，故 $\mathcal E_a(c)=0$；两项皆非负，且定理47.1 已证唯一最小解，所以结论成立。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+零次分量被 $R_a$ 保持，而任意 $\ell\ge1$，乘子 $a/(a+\ell)\le a/(a+1)$。正交求和得
+$$
+ \|R_ag-\Pi_0g\|_2^2
+   =\sum_{\ell\ge1}\left(\frac a{a+\ell}\right)^2\|g_\ell\|_2^2
+   \le\left(\frac a{a+1}\right)^2\|g-\Pi_0g\|_2^2.
+$$
+开方即得。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+若 $g\in H^1$，则 $\sum_\ell\ell^2\|g_\ell\|_2^2$ 有限，取 $s=1$ 给误差不超过 $a^{-1}(\sum_\ell\ell^2\|g_\ell\|^2)^{1/2}$；若 $g\in H^{1/2}$，则取 $s=1/2$ 给 $a^{-1/2}(\sum_\ell\ell\|g_\ell\|^2)^{1/2}$。这两个谱和分别是对应的 $\Lambda$ 与 $\Lambda^{1/2}$ 作用后平方范数。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+对每个有限 $a>0$，式 (47.3) 中的乘子衰减如 $1/\ell$，故 $g\in L^2$ 即保证解的迹属于 $H^1$，调和延拓具有有限能量；(47.4) 的最小能量也不超过 $a\|g\|_2^2$。然而随 $a\to\infty$，该最小能量单调增至 $\sum_\ell\ell\|g_\ell\|^2=\infty$。由上一章迹定理，该 $g$ 不是任何 $H^1$ 函数的合法精确迹，因而不可能用统一有限能量实现精确边界限制。
+
+</div>

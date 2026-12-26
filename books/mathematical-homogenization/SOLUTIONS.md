@@ -2288,3 +2288,74 @@ $$
 Gamma 比值给 $\Gamma(r-\alpha)/\Gamma(r+1)\sim r^{-1-\alpha}$。所以 $r q_r\sim[\alpha/\Gamma(1-\alpha)] r^{-\alpha}$，当 $0<\alpha<1$ 时级数发散（与发散的正项幂级数比较）；但 $q_r$ 本身类似 $r^{-1-\alpha}$，其级数收敛且已证和为一。一个概率分布有无穷均值并不矛盾，因为概率总质量有限只控制零阶矩。
 
 </div>
+
+
+## 第四十六章习题解答
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$u^{\overline3}=u(u+1)(u+2)$。增一后 $(u+1)(u+2)(u+3)$，两者相减提取共同因子得到 $3(u+1)(u+2)$，即 $3u^{\overline3}/u$，与通式一致。再乘条件增一概率 $\alpha u/(n+\theta)$，得到三阶矩的单步乘数 $1+3\alpha/(n+\theta)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+此时 $c=1$，所以 $m_j=j!/\Gamma(1+j/2)$。利用 $\Gamma(5/2)=3\sqrt\pi/4$、$\Gamma(3)=2$，得
+$\mathbb E S^3=6/\Gamma(5/2)=8/\sqrt\pi$，$\mathbb E S^4=24/\Gamma(3)=12$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+把 $\Gamma(t+\alpha)$ 写成两个函数 $x^{(t-1)/2}e^{-x/2}$ 和 $x^{(t+2\alpha-1)/2}e^{-x/2}$ 的内积，在 $(0,\infty)$ 上应用 Cauchy–Schwarz，即平方不超过它们各自的范数平方乘积 $\Gamma(t)\Gamma(t+2\alpha)$。当 $\alpha>0$，两个函数之比为 $x^\alpha$（或其倒数），并非几乎处处常数，故严格不等式成立。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+因为 $\theta=0$，$C_n=K_n=10$，故 (46.4) 给条件方差不超过条件均值平方的 $1/10$。Chebyshev 不等式给 $\Pr(S=0\mid\mathcal F_n)\le1/10$。但该上界不是零；关键还要证明 $C_n\to\infty$ 几乎必然，再对所有越来越晚的 $\mathcal F_n$ 使用有界收敛，以使无条件零概率上界趋零。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+$G$ 密度为 $(2\sqrt\pi)^{-1}e^{-x^2/4}$，所以
+$$
+ \mathbb E|G|^j=\frac1{\sqrt\pi}\int_0^\infty x^j e^{-x^2/4}\,dx
+ =\frac{2^j}{\sqrt\pi}\Gamma((j+1)/2)
+$$
+（换元 $u=x^2/4$）。Gamma 倍增公式给 $\Gamma((j+1)/2)\Gamma((j+2)/2)=2^{-j}\sqrt\pi\,\Gamma(j+1)$，故该矩为 $j!/\Gamma(1+j/2)$，与 (46.2) 对 $\alpha=1/2,\theta=0$ 的表达式相同。由本章矩生成函数唯一性结论，两分布一致。
+
+</div>
+
+## 第四十七章习题解答
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+$r=1$ 时，新增块使 $M_{n,1}$ 增一，概率为 $(\theta+\alpha K_n)/(n+\theta)$；某个原单元素块长大使它减一，概率为 $(1-\alpha)M_{n,1}/(n+\theta)$，其他事件使其不变。$r=2$ 时，原单元素块长大使计数增一，概率同上；某二元素块长大使计数减一，概率为 $(2-\alpha)M_{n,2}/(n+\theta)$。两种情形的方差均不超过条件平方增量的期望，即这两个非零事件概率之和；利用 $M_{n,j}\le K_n$ 得 (47.2) 形式的界。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+因为 $\alpha>0$，$1+\alpha>1$，比较正项级数与积分 $\int_1^\infty x^{-1-\alpha}dx=1/\alpha$ 知收敛。条件鞅差在 $L^2$ 中互相正交，归一化后的累积和二阶矩等于各归一化增量二阶矩之和；由 (47.3) 这和统一有限，因此该鞅二阶矩一致有界。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+由 $q_r=(r-1-\alpha)q_{r-1}/r$，有 $q_2=\alpha(1-\alpha)/2$、$q_3=\alpha(1-\alpha)(2-\alpha)/6$。在 $\alpha=1/2$ 时依次 $q_1=1/2,q_2=1/8,q_3=1/16$。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+对应引理47.2 的 $b=2,\theta=0,\alpha=1/2,F=5$，没有噪声意味着累积噪声为零，且 $n\ge3$ 保证乘法因子非负。因此 $m_n/n^{1/2}\to5/(2+1/2)=2$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+由三角不等式，$\left|\sum_r g(r)(p_{n,r}-q_r)\right|\le\|g\|_\infty\sum_r|p_{n,r}-q_r|$，右端由 (47.7) 几乎必然趋零，故得结论。若 $g(r)=r$，它不再有界，不能用该估计；事实上第四十五章已证明 $\sum_r r q_r=\infty$，而 $\sum_r r p_{n,r}=n/K_n\sim n^{1-\alpha}/S$ 也几乎必然发散。总变差收敛本身并不能保证无界测试函数的有限积分极限。
+
+</div>

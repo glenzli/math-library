@@ -1951,3 +1951,92 @@ $$
 若路径整体乘确定性常数 $c$，每个正交模式系数也乘 $c$，所有方差比例都必须为 $c^2$。然而由 (35.2)，前两个模式的比例分别为 $\pi^2/(\pi^2+z^2)$ 和 $4\pi^2/(4\pi^2+z^2)$；因 $z^2>0$，后者严格大于前者，无法同时等于同一常数。因此指数加权的路径分布不能用单一整体缩放得到。
 
 </div>
+
+## 第三十六章习题解答
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+由 $\mathbb E g_j^2=1$ 与非负和 Tonelli，
+$$
+ \mathbb E\|X\|^2=\sum_{j=1}^\infty 2^{-j}=1.
+$$
+故随机平方和几乎必然有限，规范基级数几乎必然在 $\ell^2$ 收敛，而期望尾平方和趋零给均方收敛。注意未加权的 $\sum g_j e_j$ 没有此平方可和保证。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$Ke_j=c_ja_je_j$，故 $\kappa_j=c_ja_j$（含零项），而 (36.6) 给 $C_te_j=c_j(1+2tc_ja_j)^{-1}e_j$。归一化常数是 $Z(t)=\prod_j(1+2tc_ja_j)^{-1/2}$。乘积收敛且严格正因为 $\sum_j c_ja_j\le M\operatorname{tr}C$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$K$ 的唯一正特征值为三，$t=1/2$ 时 $1+2t\kappa=4$，所以 $Z=4^{-1/2}=1/2$，由 (36.7)–(36.8) 得新均值 $3/4$，方差 $2\cdot9/16=9/8$。也可直接记 $Q_A=\langle X,v\rangle^2$，该线性泛函重加权后为方差 $3/4$ 的中心 Gaussian，平方方差即为 $2(3/4)^2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$K$ 的特征基上 $(1+2t\kappa_j)^{-1}$ 随 $t$ 非增，因此逆算子的二次型随 $t$ 非增；在两侧乘 $C^{1/2}$ 保持二次型序，得到所需结论。严格下降不一定：例如 $H=\mathbb R^2,C=I,A=\operatorname{diag}(1,0)$，则 $C_t=\operatorname{diag}((1+2t)^{-1},1)$；第二方向方差始终是一。一般只有 $C^{1/2}u$ 在 $K$ 的正特征空间上的投影非零时，方向 $u$ 的方差才严格下降。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+由 $0\le\log(1+2t/(j\pi)^2)\le2t/(j\pi)^2$ 且平方倒数和有限，$\log Z(t)$ 的绝对收敛成立。$t=0$ 时，(36.7) 给 $\sum_j(j\pi)^{-2}=1/6$；(36.8) 给 $2\sum_j(j\pi)^{-4}=2/90=1/45$。这些是原二次型的均值与方差。
+
+</div>
+
+## 第三十七章习题解答
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\Sigma=1+4=5$，$CU^*=(1,4)^T$。当 $2t=1$，$Z=(1+5)^{-1/2}=1/\sqrt6$，新协方差
+$$
+ \begin{pmatrix}1&0\\0&4\end{pmatrix}
+ -\frac16\begin{pmatrix}1&4\\4&16\end{pmatrix}
+ =\begin{pmatrix}5/6&-2/3\\-2/3&4/3\end{pmatrix}.
+$$
+首主子式为 $5/6>0$，全行列式为 $20/18-4/9=2/3>0$，故矩阵正定。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$\Sigma=2,D=2+3=5$，故 $Z=\sqrt{3/5}\exp[-25/(2\cdot5)]=\sqrt{3/5}e^{-5/2}$。均值为 $2\cdot5/5=2$，方差为 $2-4/5=6/5$。该方差低于原方差二但仍严格正。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+均值为 $\Sigma(\Sigma+\epsilon I_m)^{-1}y$；协方差为
+$$
+ \Sigma-\Sigma(\Sigma+\epsilon I_m)^{-1}\Sigma
+      =\epsilon\Sigma(\Sigma+\epsilon I_m)^{-1}.
+$$
+在正特征值 $\lambda$ 方向，均值乘子 $\lambda/(\lambda+\epsilon)\to1$，协方差特征值 $\epsilon\lambda/(\lambda+\epsilon)\to0$；零特征值方向两个乘子对所有 $\epsilon$ 都为零。因此均值趋于 $Py$、协方差趋于零，即观察量极限集中在支集上的正交投影目标。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$C=I,\Sigma=2,L_0=(1/2,1/2)^T$。均值为 $(a/2,a/2)^T$，协方差
+$$
+ I-\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix}
+ =\tfrac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+沿 $(1,1)^T$ 方向方差为零（两者之和确定），沿单位向量 $(1,-1)^T/\sqrt2$ 方差仍是一。直接代入 (37.9) 亦得 $X_0=(a/2,a/2)^T+(X_1-X_2)(1,-1)^T/2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+支集为 $\mathbb R(1,2)^T$，对 $y=(2,1)$ 的正交投影为 $Py=(4/5,8/5)^T$，故唯一可能的极限 $X=4/5$，其分布为该点的点质量。直接核对，
+$$
+ (X-2)^2+(2X-1)^2=5X^2-8X+5
+                        =5(X-4/5)^2+9/5 .
+$$
+乘原标准 Gaussian 密度及权 $\exp(-[5(X-4/5)^2+9/5]/(2\epsilon))$，完成平方得均值 $4/(5+\epsilon)$、方差 $\epsilon/(5+\epsilon)$，分别趋于 $4/5$ 和零。因 $(2,1)$ 不属于支集，该极限实际满足 $UX=Py$ 而非 $UX=y$。
+
+</div>

@@ -175,6 +175,32 @@
 167. [不可约包含、外部有限群作用与相对交换子](167_irreducible_inclusions_and_outer_group_actions.md)
 168. [无限矩阵乘积态的表示、条件期望与因子性](168_infinite_tensor_product_states_and_factoriality.md)
 169. [无穷矩阵乘积的模特征基与正常迹障碍](169_itpfi_modular_eigenbasis_and_trace_obstruction.md)
+170. [半有限迹的状态密度与模群的内实现](170_semifinite_trace_density_and_inner_modular_groups.md)
+171. [非均匀矩阵乘积的模群外部性与 III 型障碍](171_outer_product_modular_groups_and_type_iii_obstruction.md)
+172. [非均匀乘积态的中心化子与超有限 II$_1$ 因子](172_product_state_centralizer_hyperfinite_ii1_factor.md)
+173. [周期模群的 Fourier 分次与部分等距的迹缩放](173_periodic_modular_fourier_spaces_and_trace_scaling.md)
+174. [周期模因子的角自同构与半有限迹缩放扩张](174_periodic_factor_corner_endomorphism_and_semifinite_dilation.md)
+175. [迹缩放离散交叉积与周期 III 型因子的角重建](175_discrete_crossed_product_corner_reconstruction.md)
+176. [Powers 分割平均与自由群约化代数的单纯性](176_powers_partition_averaging_and_free_group_simplicity.md)
+177. [不变均值、群 von Neumann 可注入性与自由群的非可和性](177_invariant_means_injectivity_and_free_group_nonamenability.md)
+178. [自由群共轭谱隙与 Gamma 性质的失败](178_free_group_conjugation_spectral_gap_and_gamma_failure.md)
+179. [迹超积的中心序列与超有限张量吸收的障碍](179_tracial_ultrapowers_central_sequences_and_tensor_absorption.md)
+180. [自由群的树正定核与 Haagerup 完全正逼近](180_free_group_tree_positive_definite_haagerup_approximation.md)
+181. [Haagerup 衰减表示与 Kazhdan 性质 T 的不相容性](181_haagerup_representation_decay_and_kazhdan_property_t.md)
+182. [自由群生成元的极大交换代数与自由因子的 malnormal 性质](182_generator_masa_free_factor_malnormality.md)
+183. [混合 MASA 与正规化子的奇异性](183_mixing_masa_normalizer_singularity.md)
+184. [Haagerup 不等式与自由群约化字卷积的消去分解](184_haagerup_inequality_free_reduced_word_convolution.md)
+185. [快速衰减性质与加权 Sobolev 卷积星代数](185_rapid_decay_weighted_sobolev_convolution_algebras.md)
+186. [自由群正则树的邻接谱与径向 Jacobi 递推](186_free_group_tree_adjacency_spectrum_radial_recurrence.md)
+187. [Kesten 谱测度的树递推与返回概率矩](187_kesten_spectral_measure_tree_resolvent.md)
+188. [球壳 Chebyshev 多项式、精确范数与径向条件期望](188_free_group_radial_algebra_chebyshev_sphere_polynomials.md)
+189. [Kesten 密度边缘与返回概率的精确次指数渐近](189_kesten_return_probability_local_asymptotic.md)
+190. [根树祖先核与球壳 Fourier 乘子的完全有界估计](190_tree_ancestor_schur_sphere_multiplier_cb_bounds.md)
+191. [自由群的弱可和性与完全度量逼近性质](191_free_group_weak_amenability_complete_metric_approximation.md)
+192. [树的性质 A 与有限传播 Schur 逼近](192_tree_property_a_finite_propagation_schur_approximation.md)
+193. [uniform Roe 代数的核性与自由群缩减代数的正合性](193_uniform_roe_nuclearity_free_group_exactness.md)
+194. [自由群的无穷约化字边界与拓扑可和作用](194_free_group_boundary_action_topological_amenability.md)
+195. [拓扑可和作用的缩减交叉积及完全正矩阵逼近](195_topologically_amenable_action_nuclear_crossed_product.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -335,3 +361,29 @@ Fock 创建消去与保持算子累积量模型，紧支撑自由无限可分的
 第一百六十六至一百六十七章有限拟基指数乘法、相对交换子完全正线性维数界及基本构造对偶反同构，ICC有限指标和外部群作用不可约、内部群作用锐性。
 
 第一百六十八至一百六十九章构造无限带态矩阵乘积及忠实正规因子、有限头强星期望，计算模张量特征基/模组谱并用频率集中证明非均匀乘积因子不存在正规归一迹。
+
+第一百七十至一百七十一章在半有限Radon–Nikodym输入下以双侧谱切割严格建立模群内实现；通过尾部渐近交换及非消失质量证明非均匀二阶乘积模群外部时间并判定III型。
+
+第一百七十二至一百七十三章建立非均匀乘积中心化子有限头Pascal分块/置换方差及超有限II1因子性，周期模Fourier分次、正规中心化期望/Fejer强星逼近与部分等距迹缩放。
+
+第一百七十四至一百七十五章构造负模次数等距与中心化角缩迹同构、半有限II∞直极限及迹缩放正规自同构，由离散交叉积角及规范状态GNS正规重建周期III型因子。
+
+第一百七十六至一百七十七章严证自由群Powers分割正交共轭平均/约化代数单纯唯一迹，首字母不变均值反证、群代数可注入判据及非超有限/非核性（矩阵逼近逆向明确作为输入）。
+
+第一百七十八至一百七十九章以自由字共轭不交证明非内可和、明确L²交换子谱隙与无Gamma，构造迹超积中心序列、超有限尾矩阵及非McDuff吸收。
+
+第一百八十至一百八十一章从自由群树的路径嵌入证明指数词长正定、构造保迹完全正紧逼近半群，并由衰减循环酉表示及直和解释 Haagerup 性质与 Kazhdan 性质 T 之刚性差别。
+
+第一百八十二至一百八十三章通过自由生成元循环子群的 malnormal 性质、Fourier 期望及共轭轨道证明生成元 MASA，再建立混合包含、弱零酉元与正规化子奇异性，比较有限矩阵及交换群边界。
+
+第一百八十四至一百八十五章以精确消去分片证明自由群 Haagerup 球壳不等式及多项式球界，再构造 RD 加权平方空间、连续卷积 Banach 星代数及共同快速衰减代数。
+
+第一百八十六至一百八十七章推导自由群树邻接算子精确范数及全谱、径向 Jacobi 递推，再由半树 resolvent 消元、平方根分支及 Poisson 核计算 Kesten 密度与返回概率精确指数率。
+
+第一百八十八至一百八十九章建立球壳 Chebyshev 正交多项式与精确算子范数、径向条件期望的 Fourier 平均；经 Beta 端点渐近给返回概率 m^{-3/2} 首项常数及闭游走计数，比较循环群边界。
+
+第一百九十至一百九十一章利用根树祖先内积核及有限差分给球壳 Schur/Fourier 乘子线性完全有界控制，再截断指数词长核构造弱可和常数一、缩减群 CMAP 与正常超弱逼近。
+
+第一百九十二至一百九十三章构造树向无穷远射线的性质 A 与有限传播 Schur 逼近，再由局部统一矩阵块乘积的完全正矩阵逼近给 uniform Roe 核性、最小张量理想交及自由群缩减代数正合非核。
+
+第一百九十四至一百九十五章从无穷约化字边界与前缀概率均值证明自由群拓扑可和作用，说明其不具不变概率；再由正规表示有限坐标压缩、平方根回程和连续函数矩阵逼近证明紧空间缩减交叉积核性。

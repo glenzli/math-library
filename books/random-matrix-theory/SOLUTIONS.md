@@ -7089,3 +7089,1057 @@ $$
 设 $Q_{t_0}\mu=\mu$ 且 $t_0>0$。由有限二阶矩，$d=W_2(\mu,\sigma_1)$ 有限。应用 (169.6) 得 $d\le e^{-t_0/2}d$，由于指数严格小于 1，只能 $d=0$，所以 $\mu=\sigma_1$。半圆律本身是每个时间的固定点，因此没有有限二阶矩类中的其他周期轨道。这一论证不依赖周期 $t_0$ 属于整数时间网格。
 
 </div>
+
+## 第一百七十章
+
+[返回本章习题](170_dyson_ou_hermite_slater_spectral_gap.md#习题)
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+读出生成函数系数有 $\varphi_0=1,\varphi_1=x,\varphi_2=(x^2-1)/\sqrt2,\varphi_3=(x^3-3x)/\sqrt6$。若 $Y_t=e^{-t/2}x+\sqrt{1-e^{-t}}Z$，则 $E_xY_t^2=e^{-t}x^2+1-e^{-t}$。故 $T_t\varphi_2=(E_xY_t^2-1)/\sqrt2=e^{-t}(x^2-1)/\sqrt2=e^{-t}\varphi_2$，特征值正与 (170.2) 取 $k=2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+$D_0=\det[1,x_i]=x_2-x_1$，$D_{(0,2)}=(x_2^2-x_1^2)/\sqrt2=(x_2-x_1)(x_1+x_2)/\sqrt2$。故 $F_{(0,2)}=(x_1+x_2)/\sqrt2$，由命题 170.2 和 (170.4)，它与常数正交且范数为一。其特征值 $E=0+2-1=1$ 对应 $P_tF=e^{-t/2}F$。从矩阵的 Brownian OU 迹为两个独立标量 OU 的和，也可独立核对平衡均值零、归一化方差一及同一衰减因子。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+将 $D_0(x)$ 的行列式展开为各置换乘积，每个乘积恰使用各个坐标一次，所以 $(\sum_i x_i)D_0(x)$ 等于逐列把 $\varphi_a$ 替换为 $x\varphi_a$ 所得行列式之和。由 (170.1)，替换为 $\varphi_{a+1}$ 或 $\varphi_{a-1}$ 若指标仍在 $0,\ldots,n-1$ 且不等于 $a$，则出现重复列，行列式为零。低于零的项系数为零；唯一越界的是 $a=n-1$ 替换为 $n$，系数 $\sqrt n$，且已经在末列。故 $(\sum_i x_i)D_0=\sqrt n D_{(0,\ldots,n-2,n)}$，除以 $\sqrt nD_0$ 即得结论。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+记增量 $l_j=k_j-(j-1)$，它们是非负且非减的整数，$E_K=\sum_j l_j$。当总和为 2、$n\ge2$ 时，只有从末尾增加两格 $(l_{n-1},l_n)=(0,2)$ 或末两位各增一格 $(1,1)$ 两种。对应指标列为 $(0,1,\ldots,n-2,n+1)$ 和 $(0,1,\ldots,n-3,n-1,n)$（$n=2$ 时后一列为 $(1,2)$，前缀为空）。它们的特征衰减因子均为 $e^{-t}$。当 $n=1$ 只有 $k_1=2$，所以该能级只有一个模式。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+常数恰为 $E_K=0$ 的基函数，归一化迹由习题 170.3 是唯一的 $E_K=1$ 模式。因此假设意味着 $f$ 的基展开只包含 $E_K\ge2$。由 Parseval 和 (170.5)，
+$$
+\|P_t f\|^2=\sum_{E_K\ge2} e^{-E_Kt}|\langle f,F_K\rangle|^2\le e^{-2t}\|f\|^2.
+$$
+即 $\|P_t f\|\le e^{-t}\|f\|$。因为已排除了最慢的非平凡模式，该式的衰减比一般中心函数在 (170.6) 的 $e^{-t/2}$ 严格更快；若仅知均值为零则不能保证排除这一迹模式。
+
+</div>
+
+## 第一百七十一章
+
+[返回本章习题](171_stationary_dyson_ou_two_time_hermite_covariance.md#习题)
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+$n=1$ 时 $a=0$，且 $f\varphi_0=H_3=\sqrt6\varphi_3$，故唯一非零跨边界系数 $c_{30}=\sqrt6$，(171.2) 给协方差 $6e^{-3t/2}$。也可由一维 $T_t H_3=e^{-3t/2}H_3$ 与 Gaussian 平衡范数平方 $\|H_3\|^2=3!=6$ 直接核对。此时没有成对粒子排斥，但相同的 Hermite 模式机制仍成立。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+迹 $f=x$ 的非零跨边界系数只在 $b-a=1$，平方迹 $g=x^2$ 的非零系数只在 $b-a=2$。因此 (171.2) 的每个乘积 $c_{ba}(f)c_{ba}(g)$ 都是零，协方差对所有 $t\ge0$ 都为零。但零协方差只说明这两种线性读数不线性相关，并不意味着联合概率律因子化；例如在 $n=1,t=0$，两个读数分别是标准正态 $X$ 和 $X^2$，显然存在确定性函数关系而不独立。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+由第 171.3 节的二次递推再左乘 $x$，$\varphi_{a+3}$ 系数为 $\sqrt{(a+1)(a+2)(a+3)}$；$\varphi_{a+1}$ 系数由原 $\varphi_{a+2}$ 的降阶项和原 $\varphi_a$ 的升阶项相加，得到 $(a+2)\sqrt{a+1}+(2a+1)\sqrt{a+1}=3(a+1)\sqrt{a+1}$。其他项仅含 $\varphi_{a-1}$ 与 $\varphi_{a-3}$，不能跨到 $b\ge n$。升一级仅 $a=n-1$ 可行，系数平方为 $9n^3$；升三级可行的 $a$ 为 $\max(0,n-3),\ldots,n-1$。故二时刻协方差为
+$$
+9n^3e^{-t/2}+
+e^{-3t/2}\sum_{a=\max(0,n-3)}^{n-1}(a+1)(a+2)(a+3).
+$$
+求和对 $n\ge3$ 为 $3n^3+3n$，且 $n=1,2$ 的和分别为 $6,30$，亦满足同一表达式。平方系数之和来自各不相同的正交模式，不应在求和前相加系数。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+用未缩放的 $x$ 表示该测试函数是 $x^3/n^{3/2}-3x/\sqrt n$。在 $a=n-1,b=n$ 的升一级跃迁，两个系数分别为 $3n^{3/2}/n^{3/2}=3$ 和 $-3\sqrt n/\sqrt n=-3$，故精确相消。余下的只有升三级的跨边界项，按上一题其系数平方和是 $(3n^3+3n)/n^3=3+3/n^2$。因此任意有限 $n$ 的协方差为 $(3+3/n^2)e^{-3t/2}$，极限为 $3e^{-3t/2}$。取这个多项式组合的意义是去掉最慢的迹模式，只保留更高的特征位移，而不是让整个三次统计变为零。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+唯一的 $b-a=1$ 项是 $a=n-1,b=n$，由假设为零。其余指数均满足 $e^{-(b-a)t/2}\le e^{-t}$，所以 (171.2) 取 $f=g$ 后逐项放大给 $\operatorname{Cov}\le e^{-t}\sum_{a<n,b\ge n}c_{ba}(f)^2=e^{-t}\operatorname{Var}_\pi A_f$。当 $t>0$ 且方差正时，所有满足 $b-a>2$ 的指数严格小于 $e^{-t}$，其权重为非负平方。因此等号当且仅当所有非零跨边界系数都满足 $b-a=2$；平方迹就是例子。$t=0$ 时则总是等号。
+
+</div>
+
+## 第一百七十二章
+
+[返回本章习题](172_stationary_dyson_chebyshev_covariance_modes.md#习题)
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+由二项式展开，$(u+u^{-1})^k=\sum_{r=0}^k\binom kr u^{2r-k}$。故若 $|j|\le k$ 且 $j\equiv k\pmod 2$，则 $f_j=\binom k{(k+j)/2}$，其余为零。递推路径要从 $a$ 走 $k$ 步到 $a+j$，须有 $(k+j)/2$ 步向上、$(k-j)/2$ 步向下，这与二项式计数完全相同。当起点在 $n$ 附近且 $k$ 固定，所有路径合法且乘积权重趋一，故该条数恰为跃迁系数极限。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+$(u+u^{-1})^4=u^4+4u^2+6+4u^{-2}+u^{-4}$，所以正指标系数为 $f_2=4,f_4=1$。由 (172.4)，四次迹的极限自协方差为 $2\cdot4^2 e^{-t}+4e^{-2t}=32e^{-t}+4e^{-2t}$。而 $P_4(y)=y^4-4y^2+2$ 恰消去二阶及常数模式，其协方差极限为 $4e^{-2t}$。因此四次迹不是单一四阶模式，必须先消去较慢的二阶模式。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+$y^2$ 的正指标 Fourier 系数只有 2 处为 1；$y^4$ 的 2 处系数为 4、4 处系数为 1。代入 (172.4)，唯一共同正指标为 2，得到极限协方差 $2\cdot1\cdot4e^{-t}=8e^{-t}$。$P_4=y^4-4y^2+2$ 的 2 处系数牵制为零，只保留 4 阶，所以与 $y^2$ 的所有时间差极限协方差都为零。这种模式正交性在此只说明协方差，不单独构成独立性的证明。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+$y$ 的正指标 1 处系数为 1，$y^2$ 的 2 处为 1，而 $y^3$ 的 1 处为 3、3 处为 1。因此总系数 $f_1=4,f_2=1,f_3=1$，其他正指标皆零。由 (172.4)，极限时间协方差为
+$$
+16e^{-t/2}+2e^{-t}+3e^{-3t/2}.
+$$
+常数项由 $y^2$ 提供但不影响中心统计。慢模来自所有多项式项共同贡献，不能把各幂的方差分别估计后直接相加而忽略交叉系数。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+令 $C(t)=\sum_{j\ge1}j e^{-jt/2}f_j^2$。由于 $j<k$ 的项为零且 $t\ge0$，有 $0\le C(t)\le e^{-kt/2}C(0)$。若 $f_k\ne0$，将其首项单列得到
+$$
+e^{kt/2}C(t)=k f_k^2+\sum_{j>k}j e^{-(j-k)t/2}f_j^2\longrightarrow k f_k^2
+$$
+因为和是有限的。因此长期首项为 $k f_k^2 e^{-kt/2}$，若没有低阶模式则衰减恰由第一个出现的正指标决定。这里的长期是已经取完大维数协方差极限之后的时间极限。
+
+</div>
+
+## 第一百七十三章
+
+[返回本章习题](173_stationary_dyson_polynomial_fluctuation_gaussian_process.md#习题)
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+用 $a_0=1,a_1=0,a_2=1,a_3=0,a_4=2$，
+$$
+L=\begin{pmatrix}-1/2&0&0\\0&-1&0\\3&0&-3/2\end{pmatrix},\qquad
+\Gamma=\begin{pmatrix}1&0&3\\0&4&0\\3&0&18\end{pmatrix}.
+$$
+记 $U=Z_3-3Z_1$，其漂移为 $3Z_1-3Z_3/2+3Z_1/2=-(3/2)U$。$U$ 的噪声为 $W_3-3W_1$，与 $W_1$ 的协变差率 $3-3=0$，本身的二次变差率 $18-6\cdot3+9=9$。这正对应 $P_3=y^3-3y$ 的独立平稳 OU 模式，方差 $9/3=3$。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+$P_2$ 的极限为 $dU=-Udt+2dB$。在平衡，Itô 对 $U^2$ 给方差满足 $0=-2E U^2+4$，所以 $E U^2=2$。显式解 $U_t=e^{-t}U_0+2\int_0^t e^{-(t-s)}dB_s$ 中随机积分独立于 $U_0$，故协方差 $E U_0U_t=2e^{-t}$。与定理 172.2 或 (172.5) 在 $j=k=2$ 的公式完全一致。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+微分被积函数 $e^{Ls}\Gamma e^{L^Ts}$ 可得 $L e^{Ls}\Gamma e^{L^Ts}+e^{Ls}\Gamma e^{L^Ts}L^T$。由于 $L$ 稳定，积分及导数积分均收敛，故
+$$
+LS+SL^T=[e^{Ls}\Gamma e^{L^Ts}]_0^\infty=-\Gamma.
+$$
+若有两个矩阵解，其差 $D$ 满足 $LD+DL^T=0$。因此 $e^{Ls}D e^{L^Ts}$ 对 $s$ 的导数为零，始终等于 $D$；又 $e^{Ls}\to0$，左侧趋零，故 $D=0$。这也给稳定线性系统的平衡协方差唯一性，不需事先假设解正定。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+$f=P_2+P_3+2$，常数在中心化中消失。由定理 173.3，它的极限为两个独立的平稳 OU 模式之和，方差分别为 2 和 3，速率为 1 与 $3/2$。所以 $\operatorname{Cov}(U(s),U(t))=2e^{-|t-s|}+3e^{-3|t-s|/2}$。这不是一个非退化平稳一维 OU 的单指数协方差：例如在正时间处其对数导数随时间变化，且长期衰减率为 1、零处右导数比值为 $-(2+9/2)/5=-13/10$，不相同。它虽是 Gaussian 过程，但不能因此视为单一标量 OU。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+在迹内积正交 Gaussian 坐标 $g_\alpha$ 中，$\partial_{g_\alpha} B=3n^{-1/2}\operatorname{Tr}(H^2E_\alpha)$，所以 $|\nabla B|^2=9m_4$，其平方 $81m_4^2\le81m_8$。第 172.4 节给 $E m_8$ 一致有界，而时刻方差公式亦给 $EB^2\le C$。对多项式 $B^2$ 使用 Gaussian Poincaré，得到 $E B^4-(EB^2)^2\le4 E B^2|\nabla B|^2\le4(E B^4)^{1/2}(E|\nabla B|^4)^{1/2}$。令 $r=(EB^4)^{1/2}$，便有 $r^2\le C^2+C'r$，从二次不等式得 $r$ 一致有界。因此在两个固定时间 $s,t$，中心统计的乘积平方期望由 Cauchy–Schwarz 控制：$E|B(s)B(t)|^2\le(E B(s)^4 E B(t)^4)^{1/2}$ 一致有界。故乘积一致可积，在联合分布收敛时其期望也收敛，正是协方差传递需要的步骤。
+
+</div>
+
+## 第一百七十四章
+
+[返回本章习题](174_general_beta_dyson_poincare_stationary_mean_bias.md#习题)
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+令 $S=\sum_i x_i$，所有成对排斥漂移在求和时相消，且布朗项为 $\sqrt{2/\beta}\,dB$（$B=n^{-1/2}\sum_i B_i$ 标准布朗），故 $dS=\sqrt{2/\beta}dB-Sdt/2$。其平衡方差为 $2/\beta$。另一方面 $\nabla S=(1,\ldots,1)$，梯度平方恒为 $n$，所以 (174.3) 的右端是 $(2/(\beta n))n=2/\beta$。该线性函数已经达到等号，证明归一尺度上的 Poincaré 常数 $2/(\beta n)$ 不能再缩小。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+取 $k=2$，(174.4) 给 $a_{2,n}=1+\alpha/n$。取 $k=4$ 则
+$$
+a_{4,n}=2a_{2,n}+E m_1^2+(3\alpha/n)a_{2,n}.
+$$
+由习题 174.1，$Em_1^2=2/(\beta n^2)$（因为 $m_1=S/n$ 且平衡均值为零），代入得精确式 $a_{4,n}=2+5\alpha/n+(3\alpha^2+2/\beta)/n^2$。所以首阶偏差为 $5\alpha/n$，与 (174.7) 的 $\frac\alpha{2n}(16-6)$ 一致。这一计算还展示了经验矩之间的协方差在二阶余项中可产生实际贡献。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+六阶半圆矩 $C_3=5$，由 (174.7) 有 $n(a_{6,n}-5)\to(\alpha/2)(64-20)=22\alpha$。β=1 时 $\alpha=1$，所以偏差极限为 $22$；β=4 时 $\alpha=-1/2$，所以偏差极限为 $-11$。符号由 (167.1) 的 $1/\beta-1/2$ 有限维修正决定，因此尽管经验谱的主阶均为标准半圆律，未除以 $n$ 的迹均值可能在半圆预测之上或之下。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+标准半圆矩给 $\int P_4d\sigma_1=2-4+2=0$。由 (174.7)，$n a_{4,n}=2n+5\alpha+O(n^{-1})$，$n a_{2,n}=n+\alpha$，所以
+$$
+E F_{P_4}=n(a_{4,n}-4a_{2,n}+2)=\alpha+O(n^{-1})\to\alpha .
+$$
+另一方面 $P_4(2)=P_4(-2)=2$，反正弦平均 $\int P_4d\omega=0$（由 Chebyshev 三角表示）。故 (174.8) 同样给 $\alpha(4/4-0)=\alpha$，二者相符。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+$\nabla B=(4x_i^3)_i$，故 $|\nabla B|^2=16n m_6$，而 $|\nabla B|^4\le256n^2m_{12}$（经验 Cauchy–Schwarz）。应用 (174.3) 到 $B^2$：
+$$
+E B^4\le(EB^2)^2+\frac{128}{\beta}(EB^4)^{1/2}(E m_{12})^{1/2}.
+$$
+第 174.3 节给 $EB^2$ 及 $Em_{12}$ 的统一上界，所以解关于 $(EB^4)^{1/2}$ 的二次不等式，得到四阶矩统一有界。所需的最高经验偶数矩界为十二阶，二阶中心迹方差由六阶矩控制即已足够。
+
+</div>
+
+## 第一百七十五章
+
+[返回本章习题](175_general_beta_dyson_dynamic_chebyshev_gaussian_limit.md#习题)
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+令 $S=\sum_i x_i$，由求和时成对排斥相消，
+$$
+dS=-\tfrac12Sdt+\sqrt{2/\beta}dB.
+$$
+平衡下 $S$ 本身就是中心统计，方差 $2/\beta$，而 $S_t=e^{-t/2}S_0+\sqrt{2/\beta}\int_0^t e^{-(t-s)/2}dB_s$，因此时间差 $t$ 的协方差为 $(2/\beta)e^{-t/2}$。这对每个有限 $n$ 均成立，正好与 (175.5) 的 $k=1$ 极限模式相同；并非只在 $n\to\infty$ 后成立。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+β=1 给 $\alpha=1$。由 (175.6)，$P_2,P_3,P_4$ 三个半圆中心的极限均值分别为 $1,0,1$；由 (175.5)，方差分别为 $4,6,8$，对任意 $s,t$ 的自协方差依次为
+$$
+4e^{-|t-s|},\quad6e^{-3|t-s|/2},\quad8e^{-2|t-s|}.
+$$
+作为联合 Gaussian 过程，不同模式在全部交叉时刻的协方差均为零，所以任意有限组不同模式的过程彼此独立（各自的路径内部仍有非零时间相关）。均值平移不会改变独立性。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+$x^4=P_4+4P_2+6$，减去半圆中心后，其极限为 $\widehat C_4+4\widehat C_2$。两模式独立，且均值皆为 $\alpha$，故总均值为 $5\alpha$，符合 (174.7) 的四阶偏差。由各 OU 协方差，时间差 $t\ge0$ 的协方差为
+$$
+(8/\beta)e^{-2t}+16(4/\beta)e^{-t}=\frac2\beta(4e^{-2t}+32e^{-t}).
+$$
+$t=0$ 给方差 $72/\beta$。这与 Laurent 系数法对 $x^4$ 取 $f_2=4,f_4=1$ 的计算相同。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+$k=3$ 时无均值偏差。β=1 的平衡方差为 $6$，β=4 的为 $3/2$，所以方差比为 4。由 (175.5) 两者都具有回归率 $3/2$，故将 β=1 的中心极限过程乘 $1/2$ 即与 β=4 的过程同律（反向乘 2）。缩放改变噪声和方差，但不会改变时间指数中的 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+从 (167.1) 减去实际平衡均值后，β 相关的额外项严格是
+$$
+\frac{k(k-1)}n(1/\beta-1/2)Z_{k-2,n}dt .
+$$
+尽管该中心方程修正在固定阶极限中消失，它原先对未中心经验矩的作用已产生首阶均值偏差。最低非零的是二阶：由 (174.4)，$a_{2,n}=1+\alpha/n$ 精确成立，所以相对于半圆均值 $n$，平方迹的期望偏差恰为 $\alpha=2/\beta-1$。当 β 不等于 2 时若不减去这一实际均值，所得波动极限就有非零均值；β=2 时此项当然为零。迹的一阶均值由对称性精确为零。
+
+</div>
+
+## 第一百七十六章
+
+[返回本章习题](176_reversible_dyson_forward_backward_martingale_maximal_bound.md#习题)
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+取 $f'=2u,f''=2$，第一项 $(\beta n)^{-1}\sum_i2=2/\beta$，每个无序对的差商恰为 2，共 $n(n-1)/2$ 对，故第二项为 $n-1$，最后一项为 $-F_f$。所以 $\mathcal L F_f=n+2/\beta-1-F_f$。除以 $n$，就是归一经验二阶矩的漂移 $1+(2/\beta-1)/n-m_2$，与 (167.1) 一致。这一核对也体现差商消去谱间隔的精确作用。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+此时 $f'=1$，由 (176.4) 得
+$E\sup_{0\le t\le T}|C_{f,n}(t)-C_{f,n}(0)|^2\le20T/\beta$。另一方面，迹的精确平衡 SDE 为 $dS=-Sdt/2+\sqrt{2/\beta}dB$，平衡方差 $2/\beta$、时间协方差 $(2/\beta)e^{-T/2}$，故
+$$
+E|S(T)-S(0)|^2=\frac4\beta(1-e^{-T/2})\le\frac{2T}{\beta}.
+$$
+最大界没有声称常数最佳，因为它控制的是整段随机最大值而非预先固定的末端。两式都不依赖维数，且小时间的二阶量级均至多线性。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+平衡过程的两点联合律为 $\pi(dx)P_t(x,dy)$，详细平衡正是 $\pi(dx)P_t(x,dy)=\pi(dy)P_t(y,dx)$。因此 $X(0),X(t)$ 与 $X(t),X(0)$ 具有同样的有序二元联合分布。仅知道单时刻边际均为 $\pi$，只是从该二元测度积分掉任意一个坐标都得到相同测度，并不强制二元测度在交换下相等；例如一个均匀三状态的确定性循环过程可有平衡边际，但一步转移的方向性破坏详细平衡。因此正反时间漂移抵消需要的是后者而非单纯稳态性。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+令 $h=f-g$，则 $h'=0$ 在整个 $[-2,2]$ 上，且函数及一、二阶导数仍为多项式增长。由 (176.6)，
+$$
+\limsup_n E\sup_{t\le T}|C_{f,n}(t)-C_{g,n}(t)|^2\le(4+40T)\beta^{-1}\int |h'|^2d\sigma_1=0.
+$$
+左侧非负，故期望确趋于零。这不同于原函数值必须在支撑上一致：即使相差常数，线性统计的中心化恰好消去该常数。支撑之外的区别对这个固定时间、实际均值中心的过程极限没有影响。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+$\frac1n\sum_i f'(x_i)^2\le K^2$ 逐路径成立。因此
+$$
+E\sup_{t\le T}|C_{f,n}(t)|^2\le (4+40T)K^2/\beta.
+$$
+由平衡性，$[s,s+\delta]$ 上的相对初值路径与 $[0,\delta]$ 上同分布。使用 (176.4) 得 $E\sup_{0\le u\le\delta}|C_{f,n}(s+u)-C_{f,n}(s)|^2\le20\delta K^2/\beta$。这些二阶最大界随单个短区间长度趋零，但若要对随长度增长的所有区间取并集，还需进一步的紧性或逼近论证，不能直接用一次并集界得固定时间段内的模连续性。
+
+</div>
+
+## 第一百七十七章
+
+[返回本章习题](177_smooth_dyson_dynamic_gaussian_limit_derivative_approximation.md#习题)
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+$(u+u^{-1})^2=u^2+2+u^{-2}$，正指标 Fourier 系数只有 $f_2=1$。故 (177.1) 左侧为 4；右侧 $\int |2x|^2d\sigma_1=4$，两者相符。由 (177.2)，方差为 $(2/\beta)2=4/\beta$，任意时间差协方差为 $(4/\beta)e^{-|t-s|}$。由于 $x^2=P_2(x)+2$ 且常数在中心化中消失，这正是 (175.5) 的二次 Chebyshev OU 模式。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+该函数及其前两阶导数都光滑有界，因此满足所有增长条件。因 $f$ 是偶函数，$g(\theta+\pi)=g(\theta)$，改变 Fourier 积分变量 $\theta\mapsto\theta+\pi$ 得 $f_k=(-1)^k f_k$，即所有奇指标系数都为零。故 (177.2) 的自协方差只含 $k=2,4,\ldots$ 的非负项，对 $t\ge0$ 至多 $e^{-t}\operatorname{Var}(V_f(0))$，且由 (177.1) 方差至多 $(2/\beta)\int |f'|^2d\sigma_1$。这是无需显式求 Fourier 系数即可得到的指数上界。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+因为每个正指标 $k\ge1$，有 $e^{-k|t-s|/2}\le e^{-|t-s|/2}$，所以
+$$
+|E[V_f(s)V_h(t)]|
+\le\frac2\beta e^{-|t-s|/2}\sum_{k\ge1}k |f_k h_k|
+\le\frac2\beta e^{-|t-s|/2}
+  \left(\sum k^2f_k^2\right)^{1/2}\left(\sum k^2h_k^2\right)^{1/2}.
+$$
+最后一步使用 Cauchy–Schwarz 和 $k\le k^2$（可先用 $\sum k f_k^2$ 再上界）。由 (177.1) 即得题中所述。该证明同时保证无穷协方差级数绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+由于谱支撑上的限制相同，函数 $f(2\cos\theta)$ 恰为 $2\cos(3\theta)+c$，故唯一非零正指标系数为 $f_3=1$，$V_f=U_3$，其平衡方差为 $6/\beta$、回归率 $3/2$，协方差为 $(6/\beta)e^{-3|t-s|/2}$。还可直接用习题 176.4：在 $[-2,2]$ 上 $f'$ 与 $P_3'$ 相等，二者中心化谱过程的紧时间最大范数平方期望之差趋零。所以无论在支撑外怎样固定地光滑延拓，只要符合增长假设，都得到这一相同的过程极限。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+对奇函数限制，$f(2\cos(\theta+\pi))=-f(2\cos\theta)$，这给 $f_k=-(-1)^k f_k$，偶数 $k$ 的系数全部为零；偶函数限制则相反，奇数指标全部为零。因此 (177.2) 中两函数的正指标系数乘积恒零，所有交叉时间的协方差都为零。定理 177.2 已经证明联合 Gaussian 性，故任意有限组时刻的两过程联合向量独立；利用连续路径的 Borel σ-域由稠密可数时刻的坐标生成，整条过程也独立。若没有联合 Gaussian 性，零协方差只是线性正交，并不排斥其他非线性依赖，故有限维原统计的协方差为零不能直接推出该结论。
+
+</div>
+
+## 第一百七十八章
+
+[返回本章习题](178_dyson_dynamic_resolvent_gaussian_analytic_field.md#习题)
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+当 $z=iy$ 时，满足负虚部且模小于一的根为
+$$
+r(iy)=\frac{i}{2}(y-\sqrt{y^2+4})=-\frac{2i}{y+\sqrt{y^2+4}},
+\qquad \Delta(iy)=i\sqrt{y^2+4}.
+$$
+确实 $0<2/(y+\sqrt{y^2+4})<1$，且对应根负虚部。随着 $y\to\infty$，$\sqrt{y^2+4}/y\to1$，所以 $r(iy)\sim-i/y=1/(iy)$，$\Delta(iy)\sim iy$，与上一章的概率变换质量归一及本章的解析分支一致。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+在 (178.5) 取 $s=t,w=z$，得 $q'=|r(z)|^2$，所以
+$$
+E|R(t,z)|^2=\frac2\beta\frac{|r(z)|^2}{|\Delta(z)|^2(1-|r(z)|^2)^2}.
+$$
+因为 $0<|r(z)|<1$（$r+r^{-1}=z$ 排除 $r=0$）且 $\Delta(z)\ne0$，此式严格正实。这也直接等于独立实 OU 模式的各系数绝对值平方乘方差后求和，不可把 $|r|^2$ 误换为 $r^2$，后者对应的是复双线性矩而可能不是正实数。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+在无穷虚轴，$r(z)\sim1/z$、$\Delta(z)\sim z$，类似地对 $w$ 成立，故 $q=e^{-t/2}r(z)r(w)\sim e^{-t/2}/(zw)$ 且趋零。由 (178.4)，$z^2w^2E[R(0,z)R(t,w)]\to(2/\beta)e^{-t/2}$。从 (178.3) 看，$z^2r(z)/\Delta(z)\to1$，而高阶模式系数更快衰减；因此首项为 $U_1$ 的协方差。有限矩阵的大虚参数展开也以 $n/z$ 的确定性项开始，中心化后首项为 $z^{-2}$ 乘迹波动。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+令 $q=e^{-t/2}r(z)r(w)$，固定 $z,w$ 时 $q$ 随 $t\to\infty$ 趋零。用 $q/(1-q)^2=q+O(q^2)$，得
+$$
+E[R(0,z)R(t,w)]=\frac{2r(z)r(w)}{\beta\Delta(z)\Delta(w)}e^{-t/2}+O_{z,w,\beta}(e^{-t}).
+$$
+这里首系数正是第一模式的两系数乘积乘其平衡方差 $2/\beta$。其余模式速率至少为 1，因此进入指数 $e^{-t}$ 及更小项。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+记 $a=\sup_K|r|<1$、$b=\sup_K|\Delta^{-1}|<\infty$。则尾级数的均值最大模不超过
+$$
+E\sup_{t\le T,z\in K}\left|\sum_{k>m}\frac{r(z)^k}{\Delta(z)}U_k(t)\right|
+\le b\sqrt C\sum_{k>m}k a^k
+=b\sqrt C,a^{m+1}\left(\frac{m+1}{1-a}+\frac a{(1-a)^2}\right).
+$$
+第一步由三角不等式和 Cauchy–Schwarz，第二步由几何级数的微分或移指标得到。因 $a<1$ 固定，这是几何衰减乘至多线性因子。其常数会依赖紧集，不能同时把该紧集扩至贴近整个实谱而保留相同几何比。
+
+</div>
+
+## 第一百七十九章
+
+[返回本章习题](179_dyson_dynamic_log_determinant_log_correlated_field.md#习题)
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+因为 $U_k$ 实值，从 (179.2) 取实部即得系数 $-\operatorname{Re}(r^k)/k$。独立模式平衡方差为 $2k/\beta$，所以
+$$
+\operatorname{Var}V=\frac2\beta\sum_{k\ge1}\frac{(\operatorname{Re}r^k)^2}{k}
+=\frac1\beta\sum_{k\ge1}\frac{|r|^{2k}+\operatorname{Re}(r^{2k})}{k}
+=-\frac1\beta[\log(1-|r|^2)+\log|1-r^2|].
+$$
+最后一步用 $|r|<1$ 及对数幂级数。这恰为 (179.5)，也直接说明其非负性来自一系列实方差之和。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+由习题 178.1，$r(iy)=-ia$，其中 $a=2/(y+\sqrt{y^2+4})\in(0,1)$。故 $|1-r^2|=1+a^2$、$1-|r|^2=1-a^2$，所以 $\operatorname{Var}V=-(1/\beta)\log(1-a^4)$。根方程给 $a^{-1}-a=y$，即 $1-a^2=ya$，当 $y\downarrow0$ 有 $a\to1$，于是 $(1-a^4)/y=a(1+a^2)\to2$。取对数得到 $\operatorname{Var}V=(1/\beta)\log(1/y)-(1/\beta)\log2+o(1)$，和 (179.6) 的内部发散常数相同。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+同一内点处 $r(E+i\eta)\to e^{-i\theta}$，时间差为正使 $\rho=e^{-t/2}\in(0,1)$。代入 (179.4) 两项中，第一项 $\rho r(z)r(w)\to\rho e^{-2i\theta}$，第二项 $\rho r(z)\overline{r(w)}\to\rho$，得有限值
+$$
+-\frac1\beta\big[\log|1-\rho e^{-2i\theta}|+\log(1-\rho)\big].
+$$
+因 $\rho<1$，两个对数参数均严格远离零。时间差消除了同地点的对角奇点；若再让 $t\downarrow0$，则第二项按对数发散，属于另一层极限。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+$E=-1,F=1$ 都在谱内且不同，(179.7) 直接给 $-(1/\beta)\log 2<0$。协方差矩阵半正定并不要求每个非对角元素非负，只要求任意线性组合的方差非负（双坐标时交叉项绝对值至多方差几何均值）。有限虚部处，(177.2) 给中心实过程的 Gram 型协方差，原本就半正定；在本题边界对角方差还依 (179.6) 发散，所以有限的负交叉协方差不与任何这些约束矛盾。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+写 $q=\rho r(z)r(w)$，对 $-(2/\beta)\log(1-q)$ 先求 $z$ 导数得到 $(2/\beta)\rho r'(z)r(w)/(1-q)$，再求 $w$ 导数得
+$$
+\frac2\beta\frac{\rho r'(z)r'(w)}{(1-q)^2}
+=\frac2\beta\frac{q}{\Delta(z)\Delta(w)(1-q)^2},
+$$
+其中使用 (178.1) 的两个负号抵消。正是 (178.4)。在非实复参数紧区域，$|r(z)|,|r(w)|$ 都有固定严格小于一的上界，对数级数及所需的导数级数均一致绝对收敛，因此这些解析运算合法。靠近实轴的谱支撑时该统一保证消失，不能从此微分公式直接断言实轴或任意随维数变化虚部上的 resolvent 极限。
+
+</div>
+
+## 第一百八十章
+
+[返回本章习题](180_regular_tree_kesten_mckay_adjacency_resolvent.md#习题)
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+长度 2 的距离变化只能为 $0\to1\to0$：第一步有 $d$ 种，第二步唯一，所以二阶矩 $m_2=d$。长度 4 的距离 Dyck 路径有 $UDUD$、$UUDD$ 两种，其中 $U$ 表示远离根，$D$ 表示向根。前者两个从根出发的步各有 $d$ 种，贡献 $d^2$；后者从根出发有 $d$ 种、再远离一步有 $d-1$ 种，贡献 $d(d-1)$。总得 $m_4=d(2d-1)$。方差 $d$ 的半圆律具有二阶矩 $d$、四阶矩 $2d^2$，所以虽然二阶矩相同，四阶矩相差 $d$，固定度下不是半圆律。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+$d=2$ 时 $q=1$，由 (180.3)，$g=(z-\sqrt{z^2-4})/2$，故 $G_2=1/(z-2g)=1/\sqrt{z^2-4}$。在 $|x|<2$，平方根上侧极限为 $i\sqrt{4-x^2}$，所以密度为 $1/(\pi\sqrt{4-x^2})$。端点 $x=\pm2$ 处 $|G_2(x+i\eta)|$ 为 $O(\eta^{-1/2})$。概率测度在固定 $x$ 的原子质量为 $\lim_{\eta\downarrow0}[-\eta\operatorname{Im}G_2(x+i\eta)]$，由 Poisson 积分核的支配收敛得到，因此这里为零。平方根奇异性只给可积密度发散而非原子。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+$d=3$ 给支撑 $[-2\sqrt2,2\sqrt2]$，密度
+$$
+\rho_3(x)=\frac{3\sqrt{8-x^2}}{2\pi(9-x^2)}\mathbf1_{\{|x|<2\sqrt2\}}.
+$$
+任何有限三正则图的每行邻接矩阵和都是 3，所以全一向量是特征值 3 的特征向量，且 $3>2\sqrt2$。连通时该平凡特征值为简单根，但仅这个根的经验权重 $1/n$ 趋零。这解释了有限图可以有支撑外特征值而仍满足弱谱极限，不能把宏观密度支撑理解为有限图所有特征值的硬边界。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+长度 6 的非负 Dyck 路径共有五种：$UUUDDD,UUDUDD,UUDDUD,UDUUDD,UDUDUD$。每个向根的步唯一，每个从根出发的 $U$ 有 $d$ 种，其他向外的 $U$ 有 $d-1$ 种。前两条只有一次从根出发，共 $2d(d-1)^2$；中间两条各两次从根出发，共 $2d^2(d-1)$；最后一条三次从根出发，贡献 $d^3$。所以 $m_6=2d(d-1)^2+2d^2(d-1)+d^3=d(5d^2-6d+2)$。对 $d=2$ 得 20，等于无限整数线长度 6 的返回步行数 $\binom63$。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+无限二正则树是双向整数线。固定半径 $R$，当 $L_n>2R+1$ 时每个环图的任意顶点半径 $R$ 诱导邻域都是长 $2R$ 边的路径，恰与整数线根邻域同构。因此坏顶点比例最终为零，定理 180.3 立即给经验谱弱收敛到密度 $\mathbf1_{|x|<2}/(\pi\sqrt{4-x^2})$ 的反正弦律。这个论证对每个环图的顶点数不必相同，也不需计算特征值的三角公式，因为固定闭路矩已经由局部邻域决定。
+
+</div>
+
+## 第一百八十一章
+
+[返回本章习题](181_random_regular_configuration_simplicity_spectral_limit.md#习题)
+
+<div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
+
+$d=3$ 时 $N_L=n\binom32=3n$；$N_D=2\binom n2\binom32^2=9n(n-1)$。由 (181.1)，$E L_n=3n/(3n-1)\to1$，$ED_n=9n(n-1)/[(3n-1)(3n-3)]\to1$（$n$ 按偶数可行维数增长）。定理 181.2 给简单性概率极限 $e^{-(1+1)}=e^{-2}$。这里两个期望之和不直接等于“不简单”的概率，后者来自全部下降阶乘矩及容斥的零计数极限。
+
+</div>
+
+<div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
+
+三条平行边中任取两条，恰形成一个指定双边见证，共 $\binom32=3$ 个。若两见证不同且共享一条边，它们的并图为两顶点之间三条边，故 $v=2,e=3$，连通分量圈秩 $e-v+1=2$。因此两互异见证即使共享一条实际边，也仍满足并图 $e\ge v+1$ 的稀有贡献条件；但并不相互排斥，因为在一组三重边中它们完全可以同时出现。
+
+</div>
+
+<div data-mb-solution="ch181-ex03-answer" data-mb-for="ch181-ex03">
+
+令 $\epsilon_{n,R}$ 为坏顶点比例。引理 181.1 对每个顶点给概率上界 $C_{d,R}/n$，故 $E\epsilon_{n,R}\le C_{d,R}/n$。Markov 不等式给 $\Pr(\epsilon_{n,R}>n^{-1/2})\le n^{1/2}E\epsilon_{n,R}\le C_{d,R}n^{-1/2}$。条件在简单性上时同一事件的条件概率不超过该上界除以 $\Pr(X_n=0)$。由于定理 181.2 证明此分母收敛至严格正数，故大 $n$ 时其倒数有常数上界，渐近阶仍为 $O_{d,R}(n^{-1/2})$。这里不要求不同顶点的坏事件独立。
+
+</div>
+
+<div data-mb-solution="ch181-ex04-answer" data-mb-for="ch181-ex04">
+
+根据 (181.2)，$d=2$ 的简单性概率极限为 $e^{-3/4}$，$d=4$ 的为 $e^{-15/4}$，后者更小，二者比值（4 正则除以 2 正则）为 $e^{-3}$。固定度论证中的阶乘矩渐近误差常数依赖 $d$，而简单性极限本身随 $d$ 增大快速趋零；条件化所使用的分母正下界也不能统一于无界 $d$。因此这两个确定度数的计算不能证明任意 $d_n$ 增长时仍有同一近似，必须另证随 $d_n$ 的统一配对计数和误差界。
+
+</div>
+
+<div data-mb-solution="ch181-ex05-answer" data-mb-for="ch181-ex05">
+
+缩放是 $y=x/\sqrt{d-1}$，故新二阶矩为 $d/(d-1)$，四阶矩为 $d(2d-1)/(d-1)^2$。令 $d\to\infty$，分别趋于 1 和 2（标准半圆律的 $C_1$、$C_2$）。该计算与 (181.3) 的密度极限一致，但只用两个矩本身并不足以唯一确定分布；本章通过共同支撑内的显式密度与支配收敛完成了完整弱极限证明。
+
+</div>
+
+## 第一百八十二章
+
+[返回本章习题](182_sparse_erdos_renyi_poisson_tree_spectral_moments.md#习题)
+
+<div data-mb-solution="ch182-ex01-answer" data-mb-for="ch182-ex01">
+
+记图的边数为 $E_n\sim\operatorname{Bin}(\binom n2,c/n)$。由于每条普通边在平方迹中按两个方向各计一次，$n^{-1}\operatorname{Tr}A_n^2=2E_n/n$，故
+$$
+E[n^{-1}\operatorname{Tr}A_n^2]=c(n-1)/n,\qquad
+\operatorname{Var}(n^{-1}\operatorname{Tr}A_n^2)=\frac{2c(n-1)}{n^2}(1-c/n).
+$$
+期望趋于 $c$，方差趋于零且为 $O(n^{-1})$，恰给定理 182.1 的二阶 $L^2$ 收敛。这里使用独立具体边而不需要枚举其他词。
+
+</div>
+
+<div data-mb-solution="ch182-ex02-answer" data-mb-for="ch182-ex02">
+
+五条距离路径为 $UUUDDD,UUDUDD,UUDDUD,UDUUDD,UDUDUD$。第一条沿三个逐代新子点后返回，期望 $c^3$。第二条根先选一个子点，在该子点连续做两次往返，允许两次选同一个孙点，故期望 $c E D^2=c^3+c^2$。第三条先两步远离再回根、再做一次根往返：给定根度 $D$，根的 $D$ 个子点的子点数之和的期望为 $Dc$，并有最后一次根选择数 $D$，得到 $c E D^2=c^3+c^2$。第四条按相反的次序也相同。最后一条是三次根往返，计数 $D^3$，期望 $c^3+3c^2+c$。相加得 $m_6(c)=5c^3+6c^2+c$。
+
+</div>
+
+<div data-mb-solution="ch182-ex03-answer" data-mb-for="ch182-ex03">
+
+简单图的长度三闭路必须经过三个不同顶点并使用三条不同边，形成三角形。带起点和方向的排列数为 $(n)_3$，故
+$$
+\frac1n E\operatorname{Tr}A_n^3=\frac{(n)_3}{n}(c/n)^3=\frac{c^3(n-1)(n-2)}{n^3}\to0.
+$$
+每个三角形支撑为 $v=e=3$ 的有环图，归一化计数是 $n^{v-1-e}=n^{-1}$ 阶。树不可能具有奇数长度闭路，故不存在保留下来的三阶树词贡献。
+
+</div>
+
+<div data-mb-solution="ch182-ex04-answer" data-mb-for="ch182-ex04">
+
+取 $M=\max(1,c)$，有 $m_{2k}\le (2k)^{2k}M^k$。因 $(2k)!\ge(2k/e)^{2k}$，当 $0<a<1/(e\sqrt M)$ 时，
+$$
+\int \cosh(ax)\mu_c(dx)=\sum_{k\ge0}\frac{a^{2k}m_{2k}}{(2k)!}\le\sum_{k\ge0}(e^2a^2M)^k<\infty .
+$$
+由 $e^{a|x|}\le2\cosh(ax)$，指数绝对矩存在。任何具有同样矩的概率测度也有这一界，故其指数变换在 $|\operatorname{Re}z|<a$ 的复带全纯，零点 Taylor 系数一致。解析唯一性给其在全带（包括虚轴）一致，再由 Fourier 变换唯一性得到原测度一致。因此无需假设固定度模型的紧支撑也可保证矩法的唯一性。
+
+</div>
+
+<div data-mb-solution="ch182-ex05-answer" data-mb-for="ch182-ex05">
+
+缩放 $x/\sqrt c$ 后，二阶矩为 $c/c=1$；四阶矩 $(c+2c^2)/c^2=2+1/c$；六阶矩 $(c+6c^2+5c^3)/c^3=5+6/c+1/c^2$。随 $c\to\infty$ 分别趋于 $1,2,5$，恰为标准半圆律的 $C_1,C_2,C_3$。超出的低阶 $c$ 幂项对应某些边经过四次或更多次的闭路；在固定 $c$ 时不能忽略，而在归一的大平均度极限中被衰减。完整的弱收敛还使用所有阶矩及唯一性，而非仅比较三个矩。
+
+</div>
+
+## 第一百八十三章
+
+[返回本章习题](183_poisson_tree_extinction_component_spectral_atoms.md#习题)
+
+<div data-mb-solution="ch183-ex01-answer" data-mb-for="ch183-ex01">
+
+由 (183.2)，$\Pr(K=1)=e^{-c}$，$\Pr(K=2)=ce^{-2c}$，$\Pr(K=3)=\frac32 c^2e^{-3c}$。因此 $c\downarrow0$ 时三个概率分别为 $1-c+O(c^2)$、$c+O(c^2)$、$\frac32c^2+O(c^3)$，主阶与生成所需的零条、一条、两条边一致。注意总点数为 3 的树有不同的有根形状（根在中间或末端），故不能只把某个有根形状的概率当作总大小概率。
+
+</div>
+
+<div data-mb-solution="ch183-ex02-answer" data-mb-for="ch183-ex02">
+
+三顶点路径的无根自同构群由恒等和两端交换组成，大小 2，因此 (183.4) 权重 $w_T=(3/2)c^2e^{-3c}$。三阶路径邻接矩阵的特征多项式是 $\lambda(\lambda^2-2)$，所以经验谱三个原子 $0,\pm\sqrt2$ 均重 $1/3$。其在有限树谱混合中对每个原子的贡献为 $w_T/3=\frac12 c^2e^{-3c}$。该权重已经通过公式合并了根在中心和根在两端的两种有根法则。
+
+</div>
+
+<div data-mb-solution="ch183-ex03-answer" data-mb-for="ch183-ex03">
+
+单点树产生权重 $e^{-c}$ 全部在零；三点路径由上一题对零点贡献 $\frac12c^2e^{-3c}$。由于 (183.4) 的权重全非负且在 $c\le1$ 是完整概率测度，所以
+$$
+\mu_c(\{0\})\ge e^{-c}+\tfrac12c^2e^{-3c}.
+$$
+例如四点星图的邻接矩阵具有两维零特征空间，也会额外增加零点原子。故只保留这些大小的树仍仅得到下界，而非将所有产生零特征值的树形状均计入后的完整质量。
+
+</div>
+
+<div data-mb-solution="ch183-ex04-answer" data-mb-for="ch183-ex04">
+
+由根的子点数条件概率 $\Pr(D=j\mid K<\infty)=e^{-c}c^j q_c^j/(j!q_c)$，再利用 $q_c=e^{c(q_c-1)}$，其条件律正是 Poisson$(cq_c)$，均值 $cq_c$。超临界中最小根处严格凸的 $F(x)=e^{c(x-1)}-x$ 的导数为负，所以 $cq_c-1<0$。而利用 Borel 概率有
+$$
+q_c\Pr_{cq_c}(K=k)=q_c\frac{e^{-cq_c k}(cq_c k)^{k-1}}{k!}
+=\frac{q_c^k e^{-cq_c k}(ck)^{k-1}}{k!}
+=\frac{e^{-ck}(ck)^{k-1}}{k!},
+$$
+最后使用 $q_c e^{-cq_c}=e^{-c}$，即为参数 $c$ 的有限大小概率。
+
+</div>
+
+<div data-mb-solution="ch183-ex05-answer" data-mb-for="ch183-ex05">
+
+星图的中心是唯一度数为 3 的顶点，必须被自同构固定，三个叶子可任意置换，所以自同构群大小 $3!=6$。邻接算子在中心向量和三个叶子均匀归一向量张成的子空间上是 $\bigl(\begin{smallmatrix}0&\sqrt3\\\sqrt3&0\end{smallmatrix}\bigr)$，正交的叶子差方向二维为零。因此经验谱为 $\frac14\delta_{\sqrt3}+\frac14\delta_{-\sqrt3}+\frac12\delta_0$。在 (183.4) 中权重 $(4/6)c^3e^{-4c}=(2/3)c^3e^{-4c}$，零点贡献为 $c^3e^{-4c}/3$。该贡献对所有 $c>0$ 都存在（超临界时仍在有限树子测度内）。
+
+</div>
+
+## 第一百八十四章
+
+[返回本章习题](184_poisson_tree_almost_sure_spectral_measure_cavity_law.md#习题)
+
+<div data-mb-solution="ch184-ex01-answer" data-mb-for="ch184-ex01">
+
+有限截断的闭路集合包含于原树的闭路集合，故 $\int x^{2k}\nu_R(dx)\le W_{2k}\le(Ck)^{2k}$，对所有 $R$ 成立。特别取 $k=1$ 得统一二阶矩上界。若需要传递固定的 $j$ 阶矩，选 $2k>j$，则
+$$
+\int_{|x|>L}|x|^j\nu_R(dx)\le L^{j-2k}(Ck)^{2k},
+$$
+令 $L\to\infty$ 时上界一致趋零。于是对任意弱收敛子序列，先乘一个有界连续截断函数通过弱收敛，再利用此尾界和极限的高阶矩界（Fatou 或截断积分）去掉截断，得到 $j$ 阶矩收敛。仅用二阶矩作紧性而不检查更高矩，不能自动传递全部阶数。
+
+</div>
+
+<div data-mb-solution="ch184-ex02-answer" data-mb-for="ch184-ex02">
+
+深度一的树是具有 $D$ 个叶子的星形，叶子截断的根 resolvent 都是 $1/z$。由 (184.2) 的有限深度 Schur 公式，$G_1(z)=1/(z-D/z)=z/(z^2-D)$。对固定有限 $D$，当 $|z|>\sqrt D$，有几何级数
+$$
+G_1(z)=z^{-1}+Dz^{-3}+D^2z^{-5}+O_D(|z|^{-7}).
+$$
+从概率谱测度角度，二阶闭路数 $D$ 对应一次离根返回，四阶闭路数 $D^2$ 对应连续两次从根往返。由于没有孙点，不能出现进一步深入的闭路。
+
+</div>
+
+<div data-mb-solution="ch184-ex03-answer" data-mb-for="ch184-ex03">
+
+取 $z=iy$。由 (184.2) 的有限深度递推，深度 $R$ 变换律为 $\mathcal F_z^R(\delta_{1/z})$，而无限树的变换律 $\mathsf P_*$ 是 $\mathcal F_z$ 的不动点。二者初始 $W_1$ 距离至多 $2/y$（全部值模至多 $1/y$），而每步压缩系数 $c/y^2<1$，所以
+$$
+W_1(\mathcal F_z^R(\delta_{1/z}),\mathsf P_*)\le (2/y)(c/y^2)^R.
+$$
+这个界要求高虚部，正是单坐标分布映射的严格收缩条件，不能由该式对 $y\le\sqrt c$ 的区域断言几何收敛。
+
+</div>
+
+<div data-mb-solution="ch184-ex04-answer" data-mb-for="ch184-ex04">
+
+在根度 $D=0$ 事件上，腔方程中的和为空，故 $G_{\mathcal T}(z)=1/z$，概率 $\Pr(D=0)=e^{-c}$。事实上若 $D>0$，所有 $G_i(z)$ 虚部严格负，和不可能为零，于是根变换不能等于 $1/z$。树根度零时整树仅单点，其根谱测度为 $\delta_0$，所以它给平均谱测度的零原子贡献 $e^{-c}$，正是 (183.5) 中孤立顶点下界。其他树也可能有根处非零零特征投影，故完整零原子质量不必等于这一定义的变换事件概率。
+
+</div>
+
+<div data-mb-solution="ch184-ex05-answer" data-mb-for="ch184-ex05">
+
+令 $\eta=\min(\operatorname{Im}z,\operatorname{Im}w)>\sqrt c$。取两个二维复输入律的任意耦合，抽取独立输入对 $(U_i,V_i)$，其中每个 $U_i,V_i$ 均含两个合法半平面值，并共用一个独立 $D\sim\operatorname{Poisson}(c)$。对两个输出向量的每个坐标，通分给该坐标差的模至多相应的输入差和除以 $\eta^2$，所以最大范数差至多 $\eta^{-2}\sum_{i\le D}\|U_i-V_i\|_\infty$。取期望再取耦合下确界得到收缩比例 $c/\eta^2<1$。二维状态所在的闭有界乘积空间紧，从而其概率律上的 $W_1$ 完备，Banach 定理给相应高虚部联合分布的唯一性。这里同一个 $D$ 和输入向量耦合保留了两个参数间的相关性。
+
+</div>
+
+## 第一百八十五章
+
+[返回本章习题](185_poisson_tree_high_degree_resolvent_fluctuations_bias.md#习题)
+
+<div data-mb-solution="ch185-ex01-answer" data-mb-for="ch185-ex01">
+
+令 $m=EH_c$。给定 $D_c$, 中心子树项 $\sum_{i=1}^{D_c}(H_{c,i}-m)$ 的复双线性平方期望为 $D_c(EH_c^2-m^2)$，交叉项为零，且与条件均值修正 $m(D_c-c)$ 的双线性交叉期望也为零。除以 $c^2$ 再对 Poisson 变量取期望，利用 $ED_c=\operatorname{Var}D_c=c$，得
+$$
+E(S_c-m)^2=c^{-1}(EH_c^2-m^2)+c^{-1}m^2=c^{-1}EH_c^2 .
+$$
+它没有取复共轭，故必须是 $EH_c^2$。若改用绝对值平方，才对应 $c^{-1}E|H_c|^2$，而不是单独的 $|m|^2$。
+
+</div>
+
+<div data-mb-solution="ch185-ex02-answer" data-mb-for="ch185-ex02">
+
+由习题 178.1，$g(iy)=-ia$，其中 $a=2/(y+\sqrt{y^2+4})>0$。定理 185.2 的极限为 $i a^3 Z$，所以其复模平方期望为 $a^6$，非共轭平方期望为 $-a^6$。这个复变量的实部恒为零，虚部是实 Gaussian 的比例缩放，因而不是旋转不变的各向同性复 Gaussian（非退化的各向同性复 Gaussian 的非共轭二阶矩为零）。沿虚轴的根谱变换本来就为纯虚数，因树的谱测度对反射 $x\mapsto-x$ 对称。
+
+</div>
+
+<div data-mb-solution="ch185-ex03-answer" data-mb-for="ch185-ex03">
+
+由证明定理 185.4 时的恒等式 $m_c-h_c=(1-h_cg)(m_c-g)$，以及 $|h_cg|\le\eta^{-2}<1$，得
+$$
+|m_c-g|\le\frac{|m_c-h_c|}{1-|h_cg|}
+\le\frac1{c\eta^5(1-\eta^{-2})}.
+$$
+这在任意固定 $\eta>1$ 时给显式 $O(c^{-1})$ 上界。若 $\eta\le1$，这个简单的统一分母界不能用，但 $h_c\to g$ 且 $|g(z)|<1$ 仍能在固定参数下保证实际分母不消失，故定理 185.4 的点态偏差依然成立。
+
+</div>
+
+<div data-mb-solution="ch185-ex04-answer" data-mb-for="ch185-ex04">
+
+两参数的联合极限为 $(g(z)^3 Z,g(w)^3 Z)$，共享同一个根子点数的标准化实高斯极限 $Z$。双线性二阶矩为 $g(z)^3g(w)^3$，共轭二阶矩为 $g(z)^3\overline{g(w)^3}$，均来自 $E Z^2=1$。要传递有限 $c$ 的协方差，除了联合弱收敛，还需两中心变量乘积的一致可积性。这里可以验证：由 $H-h_c=h_cH\delta$ 及引理 185.3，$E|\sqrt c(H-h_c)|^4\le c^2\eta^{-8} E|\delta|^4=O_z(1)$，而 $\sqrt c|m_c-h_c|=O(c^{-1/2})$；故每个实际中心变量的四阶矩一致有界。Cauchy–Schwarz 于是给两参数乘积平方的一致界，足以把二阶矩传递给极限，而不仅是形式上写出极限 Gaussian 的矩。
+
+</div>
+
+<div data-mb-solution="ch185-ex05-answer" data-mb-for="ch185-ex05">
+
+标准半圆 Stieltjes 变换的大参数展开为 $g=z^{-1}+z^{-3}+2z^{-5}+5z^{-7}+\cdots$。因此 $g^5=z^{-5}+5z^{-7}+O(z^{-9})$，$(1-g^2)^{-1}=1+z^{-2}+O(z^{-4})$，相乘得
+$$
+\frac{g^5}{1-g^2}=z^{-5}+6z^{-7}+O(z^{-9}).
+$$
+第 182 章的归一二阶矩为 $1$、四阶矩为 $2+1/c$、六阶矩为 $5+6/c+1/c^2$，各自相对半圆矩的一阶偏差乘 $c$ 后为 $0,1,6$。正与上述函数在 $z^{-3},z^{-5},z^{-7}$ 的系数吻合。这是两个独立计算的一致性核对，不是仅用点态 Stieltjes 收敛直接传递不受控制的高阶矩差商。
+
+</div>
+
+## 第一百八十六章
+
+[返回本章习题](186_sparse_erdos_renyi_max_degree_spectral_norm_orientation.md#习题)
+
+<div data-mb-solution="ch186-ex01-answer" data-mb-for="ch186-ex01">
+
+由定理 186.1 证明中的组合尾界，$\Pr(D_{\max}\ge k)\le n(ec/k)^k$。对 $k=\lceil2\log n/\log\log n\rceil$，有 $k\log k=(2+o(1))\log n$ 且 $k\log(ec)=o(\log n)$，所以对数上界为 $\log n+k\log(ec)-k\log k=(-1+o(1))\log n$。故事件概率至多 $n^{-1+o(1)}$。这只用并集界，不要求顶点度之间独立。
+
+</div>
+
+<div data-mb-solution="ch186-ex02-answer" data-mb-for="ch186-ex02">
+
+将顶点分为不交的 $U,V$，每个 $u\in U$ 的跨组边数使用的随机边集合为 $\{\{u,v\}:v\in V\}$。对两个不同的 $u$，这两个集合完全不交，因 Erdős–Rényi 模型不同无向边独立，所以这些边数独立且都服从 $\operatorname{Bin}(|V|,c/n)$。但若计全度数，两个顶点 $u,u'$ 的度都包含同一条随机边 $\{u,u'\}$，因而共有一个非退化 Bernoulli 项，不是独立。跨组边数虽只计了部分度，却已足以建立相同的首阶最大度下界。
+
+</div>
+
+<div data-mb-solution="ch186-ex03-answer" data-mb-for="ch186-ex03">
+
+$c=1,k=3$ 时 $a=e(e/6)^3=e^4/216\approx0.253<1$。因而由引理 186.2，每个非空诱导子图以趋于一概率有度数至多 $2k-1=5$ 的顶点。依次删除这种顶点并把边从先删向后删定向，即得出度上界 5。这个上界来自足够方便的稠密子图并集估计，只保证存在一个固定度数的上界，并未优化选取 $k$ 或精确计算该模型的退化度。
+
+</div>
+
+<div data-mb-solution="ch186-ex04-answer" data-mb-for="ch186-ex04">
+
+把每条星图边从叶子指向中心，则所有叶子出度为 1，中心出度为零。邻接矩阵在中心向量及所有叶子等权单位向量的张成空间中为
+$\begin{pmatrix}0&\sqrt\Delta\\\sqrt\Delta&0\end{pmatrix}$，在叶子差向量所张空间为零，因此谱范数精确为 $\sqrt\Delta$。命题 186.3 给它 $\sqrt\Delta\le\|A\|\le2\sqrt\Delta$。实际取下界说明利用 $\|B+B^T\|\le2\|B\|$ 得到的常数只作普适控制，未利用星图的块反对称结构来改善上界。
+
+</div>
+
+<div data-mb-solution="ch186-ex05-answer" data-mb-for="ch186-ex05">
+
+由 Markov 矩估计，对任意 $R>0$，
+$$
+\mu_n(\{|x|>R\})\le R^{-2}n^{-1}\operatorname{Tr}A_n^2 .
+$$
+第 182.1 题给右侧期望 $R^{-2}c(n-1)/n\le c/R^2$。所以令 $R$ 大时，经验谱落在该区间外的相对质量在期望意义下很小；但定理 (186.4) 同时表明任意固定 $R$ 内最终都不可能包含全部谱。这不矛盾，因为谱范数只由一个极端点决定，经验谱质量以 $1/n$ 为单点权重。
+
+</div>
+
+## 第一百八十七章
+
+[返回本章习题](187_sparse_erdos_renyi_local_weak_degree_pruning_spectral_approximation.md#习题)
+
+<div data-mb-solution="ch187-ex01-answer" data-mb-for="ch187-ex01">
+
+取有根半径一图函数 $f$ 为“根无邻点”的示性函数，它有界，Poisson 树根度服从 Poisson$(c)$，故极限函数期望为 $e^{-c}$。由 (187.1)，孤立顶点比例依 $L^2$ 收敛至该值。每个孤立顶点对应一个邻接矩阵零特征向量，因此经验零特征值质量至少为孤立比例。极限谱在零点的下界 $e^{-c}$ 则由第 183 章的单点有限树贡献确认；由于零是一个原子，不能直接只用弱收敛就主张该点的质量精确收敛。
+
+</div>
+
+<div data-mb-solution="ch187-ex02-answer" data-mb-for="ch187-ex02">
+
+设坏顶点为 $v$，令 $e_v$ 是其坐标单位向量，$a=Ae_v$ 是其邻接列。由于简单图无自环，$e_v^Ta=0$。剪除后矩阵 $A'=A-e_va^T-ae_v^T$，两个减项分别消去坏点行和列，其他元不变。故 $\operatorname{rank}(A-A')\le\operatorname{rank}(e_va^T)+\operatorname{rank}(ae_v^T)\le2$。多个坏点可使用投影分解一次得到至多两倍坏点数，不需要知道坏点之间是否相邻。对单个坏点秩不等式正给最大分布函数差 $2/n$ 的上界。
+
+</div>
+
+<div data-mb-solution="ch187-ex03-answer" data-mb-for="ch187-ex03">
+
+$D=1$ 时一条保留边的两端原始度均不超过 1，而它们已有这一条边，所以两端原始度恰为 1，原始分量只有这两个顶点。对 Poisson 根树，根子点数恰为 1 的概率是 $ce^{-c}$，且其唯一子点没有后代的概率为 $e^{-c}$，独立，故根在保留两点边中的概率 $p=ce^{-2c}$。在该事件上根谱为 $\frac12(\delta_{-1}+\delta_1)$，否则根经剪除后为孤立点，根谱为 $\delta_0$。因此
+$$
+\mu_{c,1}=(1-ce^{-2c})\delta_0+\tfrac12ce^{-2c}(\delta_{-1}+\delta_1)
+$$
+支撑正是 $\{-1,0,1\}$，确实包含于 $[-1,1]$。
+
+</div>
+
+<div data-mb-solution="ch187-ex04-answer" data-mb-for="ch187-ex04">
+
+取 $D=10$、$c=2$，Poisson 尾估计给 $p_D\le2^{11}/11!$。故 (187.3) 的误差上界为 $2p_D\le4096/39916800\approx1.026\times10^{-4}$。这里剪除规则允许原图有任意高连接点，误差只由坏点比例（其极限为 Poisson 尾）控制，并没有假设最大度小于 10。事实上定理 186.1 表明固定 $c$ 时最大度趋于无穷，仍完全可以在谱质量意义下使用这个固定阈值的近似。
+
+</div>
+
+<div data-mb-solution="ch187-ex05-answer" data-mb-for="ch187-ex05">
+
+设随机最大差为 $d_n$，上界依概率为 $b$ 意味对任意 $\epsilon>0$ 有 $\Pr(d_n>b+\epsilon)\to0$。取 $t$ 为两个极限分布函数的共同连续点，则两列随机分布函数在该点依概率收敛到确定值。若确定差大于 $b$，取足够小的 $\epsilon$，概率趋于一时两随机值的差必大于 $b+\epsilon$，与最大差上界矛盾。所以共同连续点处差不超过 $b$。对任意其他点 $t$，两函数各至多有可数个不连续点，可选共同连续点序列从右侧递减至 $t$。利用分布函数右连续性传递上界到 $t$，故对所有点取上确界仍不超过 $b$。这规避了在原子位置直接用弱收敛的错误推论。
+
+</div>
+
+## 第一百八十八章
+
+[返回本章习题](188_erdos_renyi_diverging_variance_semicircle_triangular_array.md#习题)
+
+<div data-mb-solution="ch188-ex01-answer" data-mb-for="ch188-ex01">
+
+记 $p=p_n,q=1-p,v_n=npq$。中心 Bernoulli 在成功时为 $q$、失败时为 $-p$，故三阶矩为 $p q^3-q p^3=pq(q-p)$，四阶矩为 $p q^4+q p^4=pq(q^3+p^3)$。归一后得
+$$
+E H_{ij}^3=\frac{1-2p}{n\sqrt{v_n}},\qquad
+E H_{ij}^4=\frac{1-3pq}{n v_n}.
+$$
+绝对三阶矩则为 $(p^2+q^2)/(n\sqrt{v_n})\le1/(n\sqrt{v_n})$；四阶矩因 $1-3pq\le1$，也不超过 $1/(n v_n)$。恰好验证 (188.2) 的两个对应上界。
+
+</div>
+
+<div data-mb-solution="ch188-ex02-answer" data-mb-for="ch188-ex02">
+
+长度 4 的非零词只有一边经过四次，或者两边各经过两次且组成三顶点树。前者恰有一个规范词 $1,2,1,2,1$，贡献 $(n-1)E H_{12}^4$；后者有两个规范词（距离路径 $UUDD$、$UDUD$），每个贡献 $(n-1)(n-2)/n^2$，因为不同边方差均为 $1/n$。故
+$$
+E M_{4,n}=\frac{(n-1)(1-3p_n(1-p_n))}{n v_n}+\frac{2(n-1)(n-2)}{n^2}.
+$$
+第一项在 $v_n\to\infty$ 时趋零，第二项趋于 2，即半圆四阶矩。若 $v_n$ 不发散，一边经过四次的贡献未必消失，这正是稀疏固定度与半圆律的差别。
+
+</div>
+
+<div data-mb-solution="ch188-ex03-answer" data-mb-for="ch188-ex03">
+
+两种参数都有 $v_n=n^{1-\alpha}(1-n^{-\alpha})\to\infty$，因此都适用定理 188.3。第一种平均度趋于无穷但边概率趋零，第二种边概率趋一而补图的平均度趋于无穷。由于互为补图，中心化归一矩阵的概率律互为整体相反数，而标准半圆律对原点对称，所以极限宏观谱一致。这里既不需固定正边概率下界，也不要求原图本身的非边数比例是固定常数。
+
+</div>
+
+<div data-mb-solution="ch188-ex04-answer" data-mb-for="ch188-ex04">
+
+简单图中心矩阵仍有零对角，所以一个长度三闭路的非零矩阵乘积必须使用三个不同顶点，支撑为三角形，每个无向边恰经过一次。三个独立中心化条目的乘积期望为零，因此 $E M_{3,n}=0$ 精确成立，即使 $p_n\ne1/2$ 导致单个条目的三阶矩不为零。相比之下，未中心的邻接三角形因边指示变量均值 $p_n>0$，期望为 $p_n^3$；中心化使这个单边出现型图的贡献在任何有限维都消失。
+
+</div>
+
+<div data-mb-solution="ch188-ex05-answer" data-mb-for="ch188-ex05">
+
+$k=2r$ 固定，含环的词贡献由 (188.3) 至多为 $O_k(n^{-1})$（充分大 $n$ 时 $v_n\ge1$）；树而重复经过某边多于两次的词有 $e\le r-1$，故 $k-2e\ge2$，贡献为 $O_k(v_n^{-1})$。其余为 $C_r$ 个 Catalan 词，每个贡献 $(n)_{r+1}/n^{r+1}=1+O_k(n^{-1})$。固定有限词求和即得 $E M_{2r,n}=C_r+O_k(n^{-1}+v_n^{-1})$。然而规范词数及各常数都可能随 $k$ 快速增长，因而不能只凭固定阶估计令 $k$ 随 $n$ 任意增长；那是证明极端特征值上界时需要另外处理的技术问题。
+
+</div>
+
+## 第一百八十九章
+
+[返回本章习题](189_erdos_renyi_slow_degree_growth_spectral_edge_failure.md#习题)
+
+<div data-mb-solution="ch189-ex01-answer" data-mb-for="ch189-ex01">
+
+此时 $p_n=(\log\log n)/n\to0$，$v_n=(\log\log n)(1-p_n)\to\infty$，故定理 188.3 给中心归一邻接矩阵的经验谱依概率趋于标准半圆律。又 $c_n=\log\log n\to\infty$ 且 $c_n=o(\log n)$，所以定理 189.2 同时给 $\|H_n\|\xrightarrow{P}+\infty$。这表明即使在同一个模型内、同一归一尺度上，宏观谱律也不意味着极端谱受其支撑控制。
+
+</div>
+
+<div data-mb-solution="ch189-ex02-answer" data-mb-for="ch189-ex02">
+
+在顶点 $0,1,2,3,4$ 上，颜色边集合为
+$$
+\begin{array}{c|c}
+0&\{1,4\},\{2,3\}\\
+1&\{0,1\},\{2,4\}\\
+2&\{0,2\},\{3,4\}\\
+3&\{0,3\},\{1,2\}\\
+4&\{0,4\},\{1,3\}
+\end{array}
+$$
+每类两边互不相交，剩下一个顶点不在该匹配中；十条普通无向边均恰出现一次。一般 $n$ 时同样由固定 $i$ 和颜色唯一确定其潜在伙伴证明匹配性质，不要求颜色类含同样数目的边，或不存在未匹配顶点。
+
+</div>
+
+<div data-mb-solution="ch189-ex03-answer" data-mb-for="ch189-ex03">
+
+在适当重排后的基中，每个匹配块为 $\left(\begin{smallmatrix}0&H_{ij}\\ H_{ij}&0\end{smallmatrix}\right)$，其平方为 $H_{ij}^2 I_2$，期望为 $I_2/n$。所以 $E X_a^2$ 是一个对角矩阵，匹配顶点上为 $1/n$、未匹配顶点上为 0。其范数至多 $1/n$，所有 $n$ 类的标量预算相加至多 1。若逐边拆为 $\binom n2$ 个同样范数 $1/n$ 的方差矩阵，则标量预算是 $\binom n2/n=(n-1)/2$，大于实际总方差矩阵范数 $(n-1)/n$。匹配分组减少了标量预算而不破坏独立性与幅度控制。
+
+</div>
+
+<div data-mb-solution="ch189-ex04-answer" data-mb-for="ch189-ex04">
+
+取 $u=3\log n$，(189.6) 给
+$$
+\|H_n\|\le\sqrt{6\log n}+\frac{2\log n}{\sqrt{v_n}}
+$$
+以至少 $1-2/n^2$ 的概率成立。若 $v_n\asymp\log n$，两项都为 $O(\sqrt{\log n})$，因此得到的范数上界为该量级。它远大于固定常数 2，不能证明极端特征值趋近半圆边缘。矩阵 Bernstein 界在这里提供可计算的整体浓缩控制，但若要得到最优边缘还需细致的高阶矩或其他专门方法。
+
+</div>
+
+<div data-mb-solution="ch189-ex05-answer" data-mb-for="ch189-ex05">
+
+补图的边概率为 $(\log\log n)/n$，补图满足习题 189.1 中缓慢增长平均度的全部条件。归一方差尺度对原图与补图相同，中心化矩阵又互为相反数，所以原稠密图的经验谱也趋于标准半圆律（反射保持半圆律），范数则和补图的范数相同而趋无穷。原图的度数本来便约为 $n$，不能拿其直接与稀疏图的平均度比较来证明中心归一谱异常；真正造成异常的是中心化后缺边对应的稀疏补图度波动。
+
+</div>
+
+## 第一百九十章
+
+[返回本章习题](190_nonbacktracking_matrix_ihara_bass_determinant.md#习题)
+
+<div data-mb-solution="ch190-ex01-answer" data-mb-for="ch190-ex01">
+
+按题设顺序，允许的转移只有 $(1,2)\to(2,3)$ 和 $(3,2)\to(2,1)$，故
+$$
+B=\begin{pmatrix}
+0&0&1&0\\
+0&0&0&0\\
+0&0&0&0\\
+0&1&0&0
+\end{pmatrix}.
+$$
+两条非零转移所到达的边均无后继，因此 $B^2=0$，四个特征值都为零，$\det(I-uB)=1$。对顶点三阶多项式，$D=\operatorname{diag}(1,2,1)$，故行列式为 $(1+u^2)-2u^2=1-u^2$。因为 $m-n=-1$，(190.3) 同样得到 1。
+
+</div>
+
+<div data-mb-solution="ch190-ex02-answer" data-mb-for="ch190-ex02">
+
+设孤立点在第三坐标，则 $A=\left(\begin{smallmatrix}0&1&0\\1&0&0\\0&0&0\end{smallmatrix}\right)$、$D=\operatorname{diag}(1,1,0)$。于是 Bass 多项式为
+$$
+\begin{pmatrix}1&-u&0\\-u&1&0\\0&0&1-u^2\end{pmatrix},
+$$
+行列式为 $(1-u^2)^2$。图有 $n=3,m=1$，右侧的额外幂 $(1-u^2)^{-2}$ 恰与之相消，延拓到全部复 $u$ 后恒等为 1。原图唯一的边两个方向均无允许后继，$B$ 是零矩阵，确实符合行列式公式。
+
+</div>
+
+<div data-mb-solution="ch190-ex03-answer" data-mb-for="ch190-ex03">
+
+三角形的非回溯转移在顺向、逆向分别构成三循环，所以 $\det(I-uB)=(1-u^3)^2$。另一方面 $n=m=3,D=2I$，Bass 顶点多项式行列式为
+$$
+(1-2u+u^2)(1+u+u^2)^2
+=[(1-u)(1+u+u^2)]^2=(1-u^3)^2.
+$$
+两个计算吻合且都包含 $u=1$ 的根重数。这同时说明有向边空间的两个环方向在行列式中各贡献一份，而不是把无向简单环仅计一次。
+
+</div>
+
+<div data-mb-solution="ch190-ex04-answer" data-mb-for="ch190-ex04">
+
+一阶迹要求有向边直接成为自身后继，这需要它的头尾为同一点，简单图没有自环故不可能。二阶迹要求 $e=(i,j)$ 到 $f=(j,i)$ 再回 $e$，是禁止的反转。因此两迹均为零。三阶循环非回溯闭路必须沿三个不同顶点形成三角形，且任何三角形顺向及逆向都允许这种游走。每方向有三个起始有向边，故 $\operatorname{Tr}B^3=6C_3$，其中 $C_3$ 是无向三角形数。
+
+</div>
+
+<div data-mb-solution="ch190-ex05-answer" data-mb-for="ch190-ex05">
+
+设叶子为 $v$、邻点为 $w$。有向边 $(w,v)$ 无允许后继，而 $(v,w)$ 无允许前驱：到达 $v$ 仅可能来自 $w$，随后返回 $w$ 被禁止。因此任何循环非回溯闭路均不可能经过这两个状态。删除叶子边并删该顶点后，所有剩余有向边之间的转移完全不变，故每个正整数阶的 $\operatorname{Tr}B^k$ 都不变。由 (190.6)，两图的 $-\log\det(I-uB)$ 在零点邻域相同，从而其行列式多项式恒等。删除状态可以减少零特征值的代数重数；因零特征值对 $\det(I-uB)$ 贡献常数 1，维数变化与该行列式不变不矛盾。
+
+</div>
+
+## 第一百九十一章
+
+[返回本章习题](191_regular_graph_nonbacktracking_spectral_correspondence.md#习题)
+
+<div data-mb-solution="ch191-ex01-answer" data-mb-for="ch191-ex01">
+
+$K_4$ 的邻接矩阵是 $J-I$，邻接特征值为 $3$（一次）、$-1$（三次）。取 $d=3,q=2,m=6,n=4$，由 (191.1)，$3$ 对应根 $2,1$，每个 $-1$ 对应 $(-1+i\sqrt7)/2$ 和 $(-1-i\sqrt7)/2$。额外因子给 $1,-1$ 各两次。故全部特征值是 $2$ 一次、$1$ 三次、$-1$ 两次、两个共轭非实根各三次。总数 $1+3+2+3+3=12=2m$，总和 $2+3-2-3=0$，符合简单图非回溯矩阵的零迹。
+
+</div>
+
+<div data-mb-solution="ch191-ex02-answer" data-mb-for="ch191-ex02">
+
+$q=2$，因此 $\lambda=0$ 时二次方程 $z^2+2=0$ 给 $\pm i\sqrt2$，$\lambda=2\sqrt2$ 时为 $(z-\sqrt2)^2$，两根重合于圆周实轴交点。在 $\lambda=3$ 时为 $(z-2)(z-1)$，两根是 $2,1$。后者来自正则图的顶点常值向量；其中 $2=q$ 是非回溯矩阵的平凡最大模特征值（边常值向量），而 $1$ 与额外因子的根重合，其代数重数仍需相加。
+
+</div>
+
+<div data-mb-solution="ch191-ex03-answer" data-mb-for="ch191-ex03">
+
+由 $T_2(x)=2x^2-1$，得 $2q T_2(A/(2\sqrt q))=A^2-2qI_n$。因此 (191.3) 给
+$$
+\operatorname{Tr}B^2=2(m-n)+nd-2qn
+=nd-2n+nd-2(d-1)n=0,
+$$
+其中使用 $2m=nd$。若只计二次根而忘掉额外的 $1,-1$，一般会漏掉 $2(m-n)$，不能与禁止立即反转的直接计数相符。$d=2$ 时这一额外项才恰好为零。
+
+</div>
+
+<div data-mb-solution="ch191-ex04-answer" data-mb-for="ch191-ex04">
+
+由 $s_3(\lambda)=\lambda^3-3q\lambda$ 及 $1+(-1)^3=0$，
+$$
+\operatorname{Tr}B^3=\operatorname{Tr}(A^3-3qA)=\operatorname{Tr}A^3
+$$
+因为简单图零对角给 $\operatorname{Tr}A=0$。直接计数时，所有长度三的普通闭路已经必须访问三个不同顶点：立即折返之后若还有一步回到出发点，就需自环。因此长度三闭路只能是带起点方向的三角形，普通邻接与循环非回溯迹恰好一致，而偶数阶通常不是如此。
+
+</div>
+
+<div data-mb-solution="ch191-ex05-answer" data-mb-for="ch191-ex05">
+
+$d=4,q=3$。Kesten–McKay 律支撑在 $[-2\sqrt3,2\sqrt3]$ 上；由 (191.2)，全部映射根均在半径 $\sqrt3$ 的圆周上。式 (191.5) 给这两份映射的总质量 $2/d=1/2$，额外原子 $+1,-1$ 各占 $(d-2)/(2d)=1/4$，因此总质量为 1。宏观弱收敛仅控制归一经验测度；有限个甚至 $o(n)$ 个异常邻接特征值不会影响这个极限，它们对应的非回溯实根仍可能出现在圆周之外。排除非平凡异常值需要单独的谱边缘论证。
+
+</div>
+
+## 第一百九十二章
+
+[返回本章习题](192_random_regular_short_cycles_joint_poisson.md#习题)
+
+<div data-mb-solution="ch192-ex01-answer" data-mb-for="ch192-ex01">
+
+$d=3$ 时 $q=2$，由 (192.2) 依次有 $\mu_1=1,\mu_2=1,\mu_3=8/6=4/3,\mu_4=16/8=2$。配置图简单当且仅当前两种见证均为零。由定理 192.3，它们联合趋于独立的 Poisson$(1)$，所以简单性概率极限是 $e^{-1}e^{-1}=e^{-2}$，与第 181 章公式一致。三、四环不影响图的简单性，它们在条件于简单性的极限中保留相同均值。
+
+</div>
+
+<div data-mb-solution="ch192-ex02-answer" data-mb-for="ch192-ex02">
+
+先从 $n$ 顶点选两个无序顶点，共 $\binom n2$ 种；再分别从各自 $d$ 半边选两根无序半边，各 $\binom d2$ 种；这两对半边之间有两种一一对应的跨顶点配对方式。因此潜在双边见证数为
+$$
+2\binom n2\binom d2^2
+=\frac{n(n-1)[d(d-1)]^2}{4}.
+$$
+正是 (192.1) 在 $\ell=2$ 的值。若实际出现三条平行边，会产生三种双边见证，因为每次取其中两条具体配对边，并非将整个多重边组仅计一次。
+
+</div>
+
+<div data-mb-solution="ch192-ex03-answer" data-mb-for="ch192-ex03">
+
+共享一条实际边且其他顶点、边均彼此不同的两个三角形，共含 $v=4$ 点、$e=3+3-1=5$ 边，连通圈秩为 $e-v+1=2$。固定 $d$ 下，若相容，标号选择数至多 $O(n^4)$，五个强制配对共同出现概率为 $O(n^{-5})$，乘积是 $O(n^{-1})$。如果 $d$ 不足以提供模式所需半边，则相容选择不存在，贡献为零，仍符合上界。故该类型不会进入混合下降阶乘矩的非零主项。
+
+</div>
+
+<div data-mb-solution="ch192-ex04-answer" data-mb-for="ch192-ex04">
+
+由推论 192.4，均匀简单 $3$ 正则图的三、四边形数联合趋于独立 Poisson 变量，均值分别 $4/3$ 和 $2$。所以同时没有三角形和四环的概率趋于 $e^{-4/3-2}=e^{-10/3}$。条件于存在三角形时，
+$$
+\frac{\Pr(C_{3,n}\ge1,C_{4,n}=0)}{\Pr(C_{3,n}\ge1)}
+\longrightarrow
+\frac{(1-e^{-4/3})e^{-2}}{1-e^{-4/3}}=e^{-2}.
+$$
+分母极限严格正，故条件化合法。这里是在固定 $d$ 和固定环长的极限下取得独立性，不是说有限随机图中的两个计数精确独立。
+
+</div>
+
+<div data-mb-solution="ch192-ex05-answer" data-mb-for="ch192-ex05">
+
+推论 192.4 保证简单图混合矩收敛。对 $\ell\ne j$，$E C_{\ell,n} C_{j,n}\to\mu_\ell\mu_j$、分别的一阶矩趋于相应均值，故协方差趋零。对单个长度，用 $C^2=(C)_2+C$，即 $E C_{\ell,n}^2\to\mu_\ell^2+\mu_\ell$，因此方差趋于 $\mu_\ell$。不过只知道均值、方差及不同分量不相关并不能确定整个分布：例如均值和方差同为 1 的变量可在 0、2 上各取概率 $1/2$，却不是 Poisson$(1)$。联合极限还必须控制高阶混合矩并证明它们决定概率律，正如定理 192.3 的论证。
+
+</div>
+
+## 第一百九十三章
+
+[返回本章习题](193_random_regular_nonbacktracking_trace_poisson_fluctuations.md#习题)
+
+<div data-mb-solution="ch193-ex01-answer" data-mb-for="ch193-ex01">
+
+在三环中每个有向边后继唯一，故 $B$ 分成两个 3 循环置换矩阵。对 $k=3,6,9$，每个块的 $k$ 次幂均为三阶单位矩阵，因此 $\operatorname{Tr}B^k=6$。只需选初始有向边（六种），后续绕行完全确定。若对每次绕行都再任选起点，便会把同一条长度 $k$ 的循环游走按多种人为分段重复计数，不符合 (190.1) 的矩阵乘法定义。
+
+</div>
+
+<div data-mb-solution="ch193-ex02-answer" data-mb-for="ch193-ex02">
+
+两三角形共一点，设分别为 $(a,b,c)$ 与 $(a,d,e)$。支撑图有五点、六边，因此 $e-v=1$，其唯一度四点为 $a$。循环游走 $a,b,c,a,d,e,a$ 沿第一三角形后进入第二个，六条边各走一次，所有相邻边（包括末边 $e\to a$ 和首边 $a\to b$）均不相互反向。故这条闭路为长度六的非纯环模式，确实进入 $R_{6,n}$。在 $d\ge4$ 的配置模型下，其标号数和配对概率乘积至多为 $O(n^5)n^{-6}=O(n^{-1})$；$d<4$ 时该支撑不能出现。
+
+</div>
+
+<div data-mb-solution="ch193-ex03-answer" data-mb-for="ch193-ex03">
+
+(193.3) 给 $W_3=6P_3$、$W_6=6P_3+12P_6$，其中 $P_3,P_6$ 独立、均值为 $q^3/6$ 和 $q^6/12$。于是 $E W_3=q^3$，$E W_6=q^3+q^6$。两者协方差为
+$$
+36\operatorname{Var}(P_3)=6q^3>0.
+$$
+所以 $W_3,W_6$ 不独立：它们共享三角形变量。此处第二个迹并不是只由六环计数决定，重复两次绕三角形也被计算。
+
+</div>
+
+<div data-mb-solution="ch193-ex04-answer" data-mb-for="ch193-ex04">
+
+由 (193.5)，$Z_3=3q^{-3/2}(P_3-\mu_3)$、$Z_4=4q^{-2}(P_4-\mu_4)$。各自方差为 $9q^{-3}q^3/6=3/2$ 和 $16q^{-4}q^4/8=2$；协方差为零，且因为变量由两个独立 Poisson 变量分别生成，实际有联合独立性。对固定 $q\ge1$，方差均严格正而分布集中于可数离散点，并对其中许多点赋予正概率，故不可能是非退化连续 Gaussian 律。只看方差 $3/2,2$ 无法区分此处 Poisson 涨落和 Gaussian 涨落。
+
+</div>
+
+<div data-mb-solution="ch193-ex05-answer" data-mb-for="ch193-ex05">
+
+六的约数中至少为三的只有 $3,6$，故
+$$
+Z_6=3q^{-3}(P_3-\mu_3)+6q^{-3}(P_6-\mu_6).
+$$
+独立性给方差为 $3q^{-3}/2+3$，而与 $Z_3$ 的协方差仅来自共享的 $P_3$，等于 $(3/2)q^{-3/2}$。令 $q\to\infty$，方差趋于 $3$，协方差趋于零；三环在 $Z_6$ 中的贡献依 $L^2$ 消失。$P_3,P_6$ 的均值分别随 $q$ 发散，标准化中心 Poisson 变量分别趋于标准正态，独立性使其极限联合独立，得到 $Z_3,Z_6$ 的极限分别为独立 $N(0,3/2)$ 和 $N(0,3)$。此计算先在固定度的图极限上进行，不是同步大度极限。
+
+</div>

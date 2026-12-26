@@ -60,6 +60,9 @@
 43. [第四十三章　如果距离改由二分树决定，分数差分能量如何在 Haar 基上精确对角化](43_dyadic_ultrametric_fractional_energy_haar_eigenvalues.md)
 44. [第四十四章　二分谱的指数演化为何保持非负：热半群的层均值表示与热迹增长](44_dyadic_fractional_heat_semigroup_positive_kernels_and_trace.md)
 
+45. [第四十五章　二分分数势算子的范数提升与 Hardy–Littlewood–Sobolev 型界](45_dyadic_fractional_potential_hls_and_weak_endpoint.md)
+46. [第四十六章　二分分数 Sobolev 空间的临界嵌入与 Hölder 正则性](46_dyadic_fractional_sobolev_embedding_and_sharp_thresholds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -95,3 +98,5 @@
 第四十一章通过大平均区间停止的 Calderón–Zygmund 分解、层蛋糕积分和对偶性证明任意实 Haar 对角变换的弱一型及中间 Lp 强界；第四十二章由独立符号矩估计与随机变换推出完整二进平方函数的 Lp 等价及任意顺序的无条件 Haar 展开。
 
 第四十三章以最小共同二分祖先定义超度量分数能量，精确对角化 Haar 谱、构造闭二次型及谱隙；第四十四章指数化该谱，证明热半群的正权层均值表示、共同祖先热核及热迹双侧尺度界。
+
+第四十五章以正几何权均值表示二分分数势，证明极大函数估计、分层点态界、HLS 型强弱端点及尖锐性；第四十六章利用势空间 Hilbert 等距表示，建立亚临界尖锐可积性、临界无界反例与超临界最优二分 Hölder 正则性。

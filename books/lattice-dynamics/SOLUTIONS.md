@@ -1991,3 +1991,68 @@ $$
 所以 $2G_d^\infty\ge1/d$。而单位格点距离为 $R_d(\mathbf e_1)=1/d$，即大距离平台不小于这一局部距离。实际上 $\lambda$ 非常数，Cauchy–Schwarz 严格，平台严格大于单位距离。这里使用逆谱可积性，故只在 $d\ge3$ 使用有限常数 $G_d^\infty$ 的定义。
 
 </div>
+
+
+## 第四十二章习题解答
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+利用 $\cos(\alpha+\beta)+\cos(\alpha-\beta)=2\cos\alpha\cos\beta$，对 $x\pm e_1$ 与 $x\pm e_2$ 两对邻点分别求和，得到 $2\cos(k\cdot x)\cos k_1+2\cos(k\cdot x)\cos k_2$。除以四即为 $\psi(k)\cos(k\cdot x)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+由 $a(0)=0$，(42.3) 在原点成为 $\tfrac14\sum_{|e|=1}a(e)=1$。积分 (42.1) 关于坐标交换及翻号不变，所以四个邻点势核均相同，必都为一。非原点处 $(P-I)a=0$，但原点值为一而非零，故只在非原点处调和。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+对固定 $x$，$a(x)$ 为有限正数，而 (42.4) 的右边分母趋无穷，所以退出先于命中的概率趋零；两侧同乘 $\log R$ 并取极限得 $\pi a(x)/2$。对于起点可在小域内沿某条不经原点的有限路径先退出的情形，其有限 $R$ 时概率正，故并非恒零。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$|x_R|=\lfloor\sqrt R\rfloor$，故 $\log|x_R|/\log R\to1/2$。由 (42.2)，$a(x_R)=(2/\pi)\log|x_R|+O(1)$，代入 (42.4) 两侧都趋于 $1/2$，夹逼给退出概率极限为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+从原点出发第一步必到非零邻点，由已知命中结论下一次原点返回几乎必然有限。定义第 $j$ 次正时间返回时刻；若第 $j$ 次返回已几乎必然有限，则在这一停止时刻由强 Markov 性，之后的游走法重新是从原点开始，下一次正时间返回条件概率为一。从 $j=1$ 归纳，任意固定第 $j$ 次返回几乎必然有限，再取所有正整数 $j$ 的可数事件交，得到无限返回几乎必然。
+
+</div>
+
+## 第四十三章习题解答
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由 $a(0)=0,a(-y)=a(y)$，$g_y(0)=0$，而 $g_y(y)=a(y)+a(y)-a(0)=2a(y)$。又 $(I-P)a(x)=-\mathbf1_{\{x=0\}}$、$(I-P)a(x-y)=-\mathbf1_{\{x=y\}}$，常数项 $a(y)$ 被 $I-P$ 消去，所以在 $x\ne0$ 时 $(I-P)g_y(x)=\mathbf1_{\{x=y\}}$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+固定 $y$ 给 $|e^{-ik\cdot y}-1|\le|k\cdot y|\le|k||y|$。分母与 $|k|^2$ 同阶，所以商近零点至多为常数乘 $|k|^{-1}$；极坐标二维积分为 $\int_0^\varepsilon r^{-1}r\,dr=\varepsilon$，有限。若只把分子界为二，则得到 $|k|^{-2}$ 的上界，该上界的二维径向积分 $\int_0^\varepsilon dr/r$ 发散，故这种粗界不能完成所需的可积性证明。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+由 (42.3) 的邻点值，$a(y)=1$，于是 (43.6) 给 $G_0(y,y)=2$。由 (43.4)，固定 $y$ 时 $G_0(x,y)=a(y)+[a(x)-a(x-y)]\to1$。二点先到概率利用强 Markov 性为 $G_0(x,y)/G_0(y,y)$，故趋于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+此时 $x-y=-x$，由偶性 $a(x-y)=a(x)$。代入 (43.7) 分子为 $a(y)$，分母为 $2a(y)$，因此概率恰为 $1/2$；$a(y)>0$ 由 $y\ne0$ 确保。这一抵消仅使用了偶性和非零值，无需知道具体势核数值。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+随机有限的整数和仍可能具有无限期望，因此 $\tau_0<\infty$ 几乎必然只说明占用次数逐轨迹有限，不能单独给出期望上界。先在 $\tau_0\wedge\tau_R$ 应用 (43.5)，候选函数 $g_y$ 有界使停止端点项可积；再令 $R\to\infty$，在命中原点时端点项零，在退出时绝对值期望不超过 $\|g_y\|_\infty\Pr_x(\tau_R<\tau_0)\to0$。占用次数按停止时间单调递增，故其期望极限恰等于有限的 $g_y(x)$，从而得到真正的期望有限结论。
+
+</div>

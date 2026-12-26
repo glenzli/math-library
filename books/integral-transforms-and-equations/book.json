@@ -249,6 +249,16 @@
       "title": "第四十七章　从边界模量重建解析因子，以及多项式内外分解"
     },
     {
+      "id": "beurling-invariant-subspaces-and-inner-outer-factorization",
+      "file": "48_beurling_invariant_subspaces_and_inner_outer_factorization.md",
+      "title": "第四十八章　Beurling 不变子空间定理与一般内外分解"
+    },
+    {
+      "id": "inner-divisibility-lattices-and-compressed-shift",
+      "file": "49_inner_divisibility_lattices_and_compressed_shift.md",
+      "title": "第四十九章　内函数的整除格与压缩移位的不变子空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

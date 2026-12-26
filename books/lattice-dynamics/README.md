@@ -53,6 +53,9 @@
 40. [第四十章　平均电阻可能发散时，固定两个格点之间的电阻为什么仍有无限格极限](40_periodic_point_resistance_and_infinite_lattice_potential_kernel.md)
 41. [第四十一章　无限周期格中的两个点越离越远时，为什么二维距离按对数增长而三维以上趋于常数](41_lattice_potential_kernel_long_distance_dimension_law.md)
 
+42. [第四十二章　平面格点势核的调和性质与二维随机游走常返性](42_planar_lattice_walk_potential_kernel_harmonic_and_recurrence.md)
+43. [第四十三章　杀在原点的平面随机游走：Green 函数与二点先到概率](43_planar_origin_killed_green_and_two_point_hitting.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -82,3 +85,5 @@
 第三十八章从有限图 Laplace 的常数正交补逆推导 Kirchhoff 指数、Foster 恒等式、周期环精确倒谱和与去零模正质量修正；第三十九章以统一小频率比较和格点胞积分证明二维逆迹的精确对数首项、高维统一可积收敛，并区分全点对平均与局部边电阻。
 
 第四十章从周期格逐点 Fourier 电阻公式消去固定点差的谱奇性，严格取无限周期势核并推导离散 Poisson 方程、单位步及距离性质；第四十一章以径向低频分解与角振荡估计证明一维线性、二维对数首项和三维以上有限平台的逐次极限。
+
+第四十二章由二维 Fourier 势核的离散调和关系及停止鞅证明退出尺度与游走常返性；第四十三章以固定平移势核差的可积 Fourier 表示及停止恒等式给出原点杀死 Green 函数、二点先到概率与远处均衡极限。
