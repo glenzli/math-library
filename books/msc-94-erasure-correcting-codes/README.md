@@ -16,3 +16,8 @@
 
 4. [顺着只有一个空缺的校验逐项补齐](04_sparse_checks_and_stopping_sets.md)
 5. [随机空缺有多大概率使恢复失败](05_erasure_probabilities_and_failure_events.md)
+
+若记录本来就是一个阵列，可以同时使用行与列的校验。下面两章从两个小码构造乘积码，求出维数和最小距离，再用图精确判定单校验乘积码中哪些空缺能补齐。
+
+6. [给阵列的行和列同时加上检查](06_product_codes_and_local_erasure_recovery.md)
+7. [从空格连成的图读出阵列的恢复能力](07_erasure_graphs_for_parity_product_codes.md)

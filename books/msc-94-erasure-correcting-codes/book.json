@@ -39,6 +39,16 @@
       "title": "第五章　随机空缺有多大概率使恢复失败"
     },
     {
+      "id": "product-codes-and-local-erasure-recovery",
+      "file": "06_product_codes_and_local_erasure_recovery.md",
+      "title": "第六章　给阵列的行和列同时加上检查"
+    },
+    {
+      "id": "erasure-graphs-for-parity-product-codes",
+      "file": "07_erasure_graphs_for_parity_product_codes.md",
+      "title": "第七章　从空格连成的图读出阵列的恢复能力"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
