@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-homogeneous-turbulence",
+  "title": "均匀湍流的两点能量平衡",
+  "description": "从速度增量和统计对称性出发，推导两点能量等式，并识别四分之三律成立的尺度条件。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"increments-and-structure-functions","file":"01_increments_and_structure_functions.md","title":"第一章　两支探针比较的是速度还是速度差"},
+    {"id":"karman-howarth-monin-identity","file":"02_karman_howarth_monin_identity.md","title":"第二章　两点的能量账怎样变成尺度通量"},
+    {"id":"radial-balance-and-four-thirds-law","file":"03_radial_balance_and_four_thirds_law.md","title":"第三章　四分之三律在什么尺度下出现"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

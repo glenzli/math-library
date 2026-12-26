@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-74-small-strain-plasticity",
+  "title": "小应变塑性的数学",
+  "description": "从应变分解、卸载和耗散出发，推导理想弹塑性、各向同性硬化及 von Mises 径向返回。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "ideal-uniaxial-plasticity",
+      "file": "01_ideal_uniaxial_plasticity.md",
+      "title": "第一章　卸去载荷后，为什么试件还会伸长"
+    },
+    {
+      "id": "linear-isotropic-hardening",
+      "file": "02_linear_isotropic_hardening.md",
+      "title": "第二章　反向塑性变形怎样改变下一次屈服"
+    },
+    {
+      "id": "deviatoric-stress-and-radial-return",
+      "file": "03_deviatoric_stress_and_radial_return.md",
+      "title": "第三章　多轴加载时，应力怎样返回屈服面"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

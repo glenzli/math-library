@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-85-astronomical-radiative-transfer",
+  "title": "天体辐射输运的数学",
+  "description": "从有限板层的方向强度出发，推导角矩与两流闭合，并求解灰层的辐射平衡与边界常数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "optical-depth-and-finite-slab-transfer",
+      "file": "01_optical_depth_and_finite_slab_transfer.md",
+      "title": "第一章　同一层气体，为什么斜着看更厚"
+    },
+    {
+      "id": "angular-moments-and-two-stream-closure",
+      "file": "02_angular_moments_and_two_stream_closure.md",
+      "title": "第二章　平均强度和通量还缺哪一项角度信息"
+    },
+    {
+      "id": "grey-radiative-equilibrium-in-a-finite-slab",
+      "file": "03_grey_radiative_equilibrium_in_a_finite_slab.md",
+      "title": "第三章　灰层平衡的温度曲线怎样从边界确定"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

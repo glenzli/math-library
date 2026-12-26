@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-electrostatic-plasma-models",
+  "title": "静电等离子体的数学",
+  "description": "无量纲静电等离子体中的 Poisson 约束、Debye 屏蔽、Langmuir 振荡与 Vlasov–Poisson 守恒。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "poisson-constraint-and-debye-screening",
+      "file": "01_poisson_constraint_and_debye_screening.md",
+      "title": "第一章　Poisson 约束、场能与 Debye 屏蔽"
+    },
+    {
+      "id": "cold-fluid-oscillations-and-linear-energy",
+      "file": "02_cold_fluid_oscillations_and_linear_energy.md",
+      "title": "第二章　冷流体振荡与线性能量"
+    },
+    {
+      "id": "vlasov-characteristics-and-self-consistent-energy",
+      "file": "03_vlasov_characteristics_and_self_consistent_energy.md",
+      "title": "第三章　Vlasov 特征流与自洽场能"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
