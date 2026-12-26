@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-30-discrete-analytic-functions",
+  "title": "方格上的离散解析函数",
+  "description": "从方格面对角 Cauchy–Riemann 方程进入边积分、离散原函数和棋盘网格上的调和共轭。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "diagonal-cr-and-discrete-primitives",
+      "file": "01_diagonal_cr_and_discrete_primitives.md",
+      "title": "第一章　同一个方格的两条对角线怎样共享差商"
+    },
+    {
+      "id": "checkerboard-harmonic-conjugates",
+      "file": "02_checkerboard_harmonic_conjugates.md",
+      "title": "第二章　黑格上的调和数据怎样在白格上找到共轭"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
