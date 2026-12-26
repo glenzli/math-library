@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-definitions-as-symbol-extensions",
+  "title": "数学课上的新符号：定义、选择与额外条件",
+  "description": "课堂数学语言中的定义性扩张、唯一性与语义保守性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "predicate-abbreviations",
+      "file": "01_predicate_abbreviations_and_conservative_meaning.md",
+      "title": "第一章　给旧性质一个新名字时，旧命题会不会改变"
+    },
+    {
+      "id": "function-definitions-and-choice",
+      "file": "02_function_definitions_uniqueness_and_choice.md",
+      "title": "第二章　用新符号表示一个值之前，先知道它确实唯一"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

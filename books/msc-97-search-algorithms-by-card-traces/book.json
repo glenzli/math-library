@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-search-algorithms-by-card-traces",
+  "title": "在卡片上跟踪搜索程序",
+  "description": "初学编程教育中的顺序查找、索引边界、循环跟踪与有序数组的双游标多重交集。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "first-match", "file": "01_first_match_and_loop_trace.md", "title": "第一章　一张张翻卡片，怎样找到第一个目标"},
+    {"id": "sorted-multiset-intersection", "file": "02_sorted_multiset_intersection.md", "title": "第二章　两个排好序的卡片表，怎样用两枚游标匹配"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

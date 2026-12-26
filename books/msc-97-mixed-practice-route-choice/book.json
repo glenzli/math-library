@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-mixed-practice-route-choice",
+  "title": "交错练习中的方法选择与执行",
+  "description": "数学学习中的可观察方法判断、联合正确率和练习排列切换描述。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "choice-execution-and-scores",
+      "file": "01_method_choice_execution_and_observed_scores.md",
+      "title": "第一章　知道答案对不对，够不够区分选法和计算"
+    },
+    {
+      "id": "interleaving-exposure-counts",
+      "file": "02_interleaving_counts_and_exposure_descriptors.md",
+      "title": "第二章　题目总数不变，题型交错程度可以差多少"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-rhind-fraction-table-as-historical-evidence",
+  "title": "把 Rhind 纸草的分数表带进数学课堂",
+  "description": "从原始史料条目到现代分拆定理与有证据边界的历史推论。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "historical-table-and-checks",
+      "file": "01_reading_a_historical_table_and_checking_records.md",
+      "title": "第一章　从历史数表中读到怎样的数学等式"
+    },
+    {
+      "id": "fraction-classification-and-hypotheses",
+      "file": "02_two_fraction_classification_and_historical_hypotheses.md",
+      "title": "第二章　现代证明能列出所有两项分拆，却不能代替史料"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

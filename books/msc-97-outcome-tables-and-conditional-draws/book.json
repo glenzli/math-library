@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-97-outcome-tables-and-conditional-draws",
+  "title": "用结果表理解概率",
+  "description": "面向概率教育的编号卡片、等可能结果表、条件概率、放回抽取与独立性。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "equal-outcomes-and-sums", "file": "01_equal_outcomes_and_sum_table.md", "title": "第一章　先数具体结果，再数我们关心的事件"},
+    {"id": "replacement-and-conditional", "file": "02_replacement_conditioning_and_independence.md", "title": "第二章　知道了第一次结果，第二次概率怎样改变"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
