@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-multivariate-normality-diagnostics",
+  "title": "多元正态性诊断",
+  "description": "用 Mardia 总体矩、仿射不变的白化样本指标和有限模拟秩检验多元正态性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "mardia-population-moments",
+      "file": "01_mardia_population_moments.md",
+      "title": "第一章　协方差标准化后还剩什么"
+    },
+    {
+      "id": "affine-sample-scores-and-simulated-ranks",
+      "file": "02_affine_sample_scores_and_simulated_ranks.md",
+      "title": "第二章　拟合白化后怎样给一次检验排名"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

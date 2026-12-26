@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-procrustes-shape-statistics",
+  "title": "标志点形状的 Procrustes 统计",
+  "description": "从中心化、保向旋转与奇异值分解构造标志点形状距离和形状均值。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "centering-and-proper-procrustes-alignment", "file": "01_centering_and_proper_procrustes_alignment.md"},
+    {"id": "aligned-shape-means-and-descent", "file": "02_aligned_shape_means_and_descent.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-ranking-and-selection",
+  "title": "排序与选择",
+  "description": "固定样本的正态选优、正确选择概率的条件积分、无差别区最不利配置与定量样本量反演。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "normal-probability-of-correct-selection",
+      "file": "01_normal_probability_of_correct_selection.md",
+      "title": "第一章　在采样前计算选对最优总体的概率"
+    },
+    {
+      "id": "indifference-zone-and-sample-size",
+      "file": "02_indifference_zone_and_sample_size.md",
+      "title": "第二章　把选对的把握换成样本量"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

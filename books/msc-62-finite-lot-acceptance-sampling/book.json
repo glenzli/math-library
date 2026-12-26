@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-finite-lot-acceptance-sampling",
+  "title": "有限批次的验收抽样",
+  "description": "超几何接收概率、两端风险和精确整数抽样方案，以及纠正检查后的有限批出厂质量与检查件数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "exact-operating-characteristic",
+      "file": "01_exact_operating_characteristic.md",
+      "title": "第一章　怎样用有限样本控制接收与拒收风险"
+    },
+    {
+      "id": "rectification-and-outgoing-quality",
+      "file": "02_rectification_and_outgoing_quality.md",
+      "title": "第二章　检出并更换以后，交付批还剩多少不合格件"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
