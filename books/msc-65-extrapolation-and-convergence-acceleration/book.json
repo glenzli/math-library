@@ -30,6 +30,16 @@
       "title": "第三章　用三个序列项估计误差比率"
     },
     {
+      "id": "positive-and-alternating-series-tails",
+      "file": "04_positive_and_alternating_series_tails.md",
+      "title": "第四章　正项和交错项的尾巴怎样估计"
+    },
+    {
+      "id": "euler-maclaurin-tail-certificates",
+      "file": "05_euler_maclaurin_tail_certificates.md",
+      "title": "第五章　用端点导数与积分认证反幂尾和"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

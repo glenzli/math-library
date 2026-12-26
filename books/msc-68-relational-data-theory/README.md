@@ -9,3 +9,8 @@
 3. [拆表后怎样恢复记录与约束](03_lossless_decomposition_and_preservation.md)证明二分解无损的充要条件，给出局部依赖保持的闭包算法，并检验逐步 BCNF 分解的保证。
 
 [习题解答](SOLUTIONS.md)
+
+## 从依赖到设计
+
+4. [把函数依赖压缩成可逐条检查的覆盖](04_minimal_covers_for_dependencies.md)区分删掉整条规则与缩短左侧，证明极小覆盖的存在，并计算一套供拆表使用的规则。
+5. [把约束留在子表，并把原来的行接回来](05_third_normal_form_and_synthesis.md)定义局部的主属性，证明第三范式合成兼具无损性与依赖保持。

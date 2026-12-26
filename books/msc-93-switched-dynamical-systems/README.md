@@ -9,3 +9,10 @@
 3. [切换有代价时如何计入停留时间](03_multiple_lyapunov_functions_and_average_dwell_time.md) 逐模式选 Lyapunov 函数，用区间内的切换次数控制比较代价。
 
 每章有五道习题，完整推导见[习题解答](SOLUTIONS.md)。
+
+## 连续时间续读
+
+当模式的更新发生在实时间上，还需要跟踪两次切换之间的流，以及使用不同 Lyapunov 函数给同一个状态计量时产生的代价。
+
+4. [连续变化的状态怎样跨过切换时刻](04_continuous_switching_and_decay.md) 从分段指数流出发，分别累计连续衰减和端点换尺。
+5. [沿允许的模式边分摊切换代价](05_mode_graphs_and_dwell_costs.md) 把完整停留对应到有向边，用环代价推出任意初始时刻的统一衰减。

@@ -13,6 +13,8 @@
     { "id": "finite-relations-and-queries", "file": "01_finite_relations_and_queries.md", "title": "第一章　把两张表接起来" },
     { "id": "functional-dependencies-and-closure", "file": "02_functional_dependencies_and_closure.md", "title": "第二章　一组属性可以确定什么" },
     { "id": "lossless-decomposition-and-preservation", "file": "03_lossless_decomposition_and_preservation.md", "title": "第三章　拆表后怎样恢复记录与约束" },
+    { "id": "minimal-covers-for-dependencies", "file": "04_minimal_covers_for_dependencies.md", "title": "第四章　把函数依赖压缩成可逐条检查的覆盖" },
+    { "id": "third-normal-form-and-synthesis", "file": "05_third_normal_form_and_synthesis.md", "title": "第五章　把约束留在子表，并把原来的行接回来" },
     { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
   ]
 }

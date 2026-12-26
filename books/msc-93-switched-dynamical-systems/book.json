@@ -13,6 +13,8 @@
     { "id": "discrete-switching-and-product-growth", "file": "01_discrete_switching_and_product_growth.md", "title": "第一章　两个会衰减的模式交替时为何增长" },
     { "id": "common-norms-and-quadratic-lyapunov-functions", "file": "02_common_norms_and_quadratic_lyapunov_functions.md", "title": "第二章　一把公共范数怎样度量所有模式" },
     { "id": "multiple-lyapunov-functions-and-average-dwell-time", "file": "03_multiple_lyapunov_functions_and_average_dwell_time.md", "title": "第三章　切换有代价时如何计入停留时间" },
+    { "id": "continuous-switching-and-decay", "file": "04_continuous_switching_and_decay.md", "title": "第四章　连续变化的状态怎样跨过切换时刻" },
+    { "id": "mode-graphs-and-dwell-costs", "file": "05_mode_graphs_and_dwell_costs.md", "title": "第五章　沿允许的模式边分摊切换代价" },
     { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
   ]
 }

@@ -9,3 +9,8 @@
 3. [用三个序列项估计误差比率](03_aitken_delta_squared_and_degeneracy.md)
 
 [习题解答](SOLUTIONS.md)
+
+## 级数尾和
+
+4. [正项和交错项的尾巴怎样估计](04_positive_and_alternating_series_tails.md)
+5. [用端点导数与积分认证反幂尾和](05_euler_maclaurin_tail_certificates.md)
