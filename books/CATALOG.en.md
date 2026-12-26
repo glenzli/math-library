@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 363 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 399 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -17,6 +17,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 ## Guides, History, and Education
 
 - [Teaching, Learning, and Proof in Mathematics](mathematics-teaching-and-proof/README.md)
+- [Rater Agreement](msc-97-rater-agreement/README.md)
 
 <a name="logic"></a>
 
@@ -31,6 +32,8 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Proof Theory](proof-theory/README.md)
 - [Computability and Turing Degrees](msc-03-computability-and-turing-degrees/README.md)
 - [Cylindric Set Algebras and First-Order Logic](msc-03-cylindric-set-algebras/README.md)
+- [Hyperreal Calculus](msc-03-hyperreal-calculus/README.md)
+- [Multiplicative Linear Logic](msc-03-multiplicative-linear-logic/README.md)
 
 <a name="discrete-mathematics"></a>
 
@@ -46,6 +49,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Topological Graph Theory](topological-graph-theory/README.md)
 - [Latin Squares and Orthogonal Arrays](msc-05-latin-squares-and-orthogonal-arrays/README.md)
 - [Cyclic Difference Sets and Symmetric Designs](msc-05-cyclic-difference-sets-and-symmetric-designs/README.md)
+- [Intersecting Families and Shifting](msc-05-intersecting-families-and-shifting/README.md)
 
 <a name="algebra-and-representation"></a>
 
@@ -76,6 +80,10 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Linear Algebraic Groups and Bruhat Decomposition](msc-20-linear-algebraic-groups-and-bruhat-decomposition/README.md)
 - [Polynomial Identities of Matrix Algebras](msc-16-polynomial-identities-of-matrix-algebras/README.md)
 - [Loops and Moufang Constructions](msc-20-loops-and-moufang-constructions/README.md)
+- [Algebra Growth and Gelfand–Kirillov Dimension](msc-16-growth-and-gelfand-kirillov-dimension/README.md)
+- [Matrix Orders over Discrete Valuation Rings](msc-16-matrix-orders-over-discrete-valuation-rings/README.md)
+- [Compact Groups and Lie Quotients](msc-22-compact-groups-and-lie-quotients/README.md)
+- [Proper Group Actions and Quotients](msc-22-proper-group-actions-and-quotients/README.md)
 
 <a name="modern-algebra-and-geometry"></a>
 
@@ -99,6 +107,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Steinberg Groups and Algebraic K₂](msc-19-steinberg-groups-and-algebraic-k2/README.md)
 - [Exact Categories and Quillen K-Theory](msc-19-exact-categories-and-quillen-k-theory/README.md)
 - [Differential Operators in Positive Characteristic](msc-13-differential-operators-in-positive-characteristic/README.md)
+- [Ultraproducts and Adic Quotients](msc-13-ultraproducts-and-adic-quotients/README.md)
 
 <a name="number-theory-and-langlands"></a>
 
@@ -113,6 +122,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Integer-Valued Polynomials and Fixed Divisors](msc-11-integer-valued-polynomials-and-fixed-divisors/README.md)
 - [Planar Lattice Point Counting](msc-11-planar-lattice-point-counting/README.md)
 - [Sidon Sets and Distinct Sums](msc-11-sidon-sets-and-distinct-sums/README.md)
+- [Dirichlet Series and the Riemann Zeta Function](msc-11-dirichlet-series-and-the-riemann-zeta-function/README.md)
 
 <a name="linear-and-numerical-mathematics"></a>
 
@@ -139,6 +149,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Numerical Computation Cost Models](msc-65-numerical-computation-cost-models/README.md)
 - [Totally Positive Matrices](msc-15-totally-positive-matrices/README.md)
 - [Binary Rounding and Certified Arithmetic](msc-65-binary-rounding-and-certified-arithmetic/README.md)
+- [Laplace Boundary Elements](msc-65-laplace-boundary-elements/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -167,6 +178,8 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Mikusiński Operational Calculus](msc-44-mikusinski-operational-calculus/README.md)
 - [Martin Boundary of Random Walks](msc-31-martin-boundary-of-random-walks/README.md)
 - [Semianalytic and Subanalytic Sets](msc-32-semianalytic-and-subanalytic-sets/README.md)
+- [Kolmogorov–Arnold Superposition](msc-26-kolmogorov-superposition/README.md)
+- [Metric Modulus and Weak Upper Gradients](msc-30-metric-modulus-and-upper-gradients/README.md)
 
 <a name="analysis-and-operators"></a>
 
@@ -188,6 +201,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Banach Algebras with Involution](msc-46-involutive-banach-algebras/README.md)
 - [Kreĭn Spaces and Indefinite Operators](msc-46-krein-spaces-and-indefinite-operators/README.md)
 - [Hypercyclic Operators](msc-47-hypercyclic-operators/README.md)
+- [Hypergroup Harmonic Analysis](msc-43-hypergroup-harmonic-analysis/README.md)
 
 <a name="equations-and-evolution"></a>
 
@@ -213,6 +227,9 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Systems of Linear Integral Equations](msc-45-systems-of-linear-integral-equations/README.md)
 - [Integrable Recurrences: Lyness Dynamics](msc-39-integrable-recurrences/README.md)
 - [Periodic Integral Equations](msc-45-periodic-integral-equations/README.md)
+- [Biharmonic Boundary Problems](msc-35-biharmonic-boundary-problems/README.md)
+- [Overdetermined Harmonic Boundary Data](msc-35-overdetermined-harmonic-boundary-data/README.md)
+- [Weakly Singular Nonlinear Volterra Equations](msc-45-nonlinear-weakly-singular-volterra-equations/README.md)
 
 <a name="geometry-and-topology"></a>
 
@@ -330,6 +347,14 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Logistic Separation and Bias Reduction](msc-62-logistic-separation-and-bias-reduction/README.md)
 - [Statistical Image Segmentation](msc-62-statistical-image-segmentation/README.md)
 - [Structure and System Reliability](msc-62-structure-and-system-reliability/README.md)
+- [Tail and Permutation Zero–One Laws](msc-60-tail-and-permutation-zero-one-laws/README.md)
+- [Chain-Ladder Reserving](msc-62-chain-ladder-reserving/README.md)
+- [Distribution-Free Tolerance Intervals](msc-62-distribution-free-tolerance-intervals/README.md)
+- [Finite-Lot Acceptance Sampling](msc-62-finite-lot-acceptance-sampling/README.md)
+- [Multivariate Normality Diagnostics](msc-62-multivariate-normality-diagnostics/README.md)
+- [Probabilistic Dependence Trees](msc-62-probabilistic-dependence-trees/README.md)
+- [Procrustes Shape Statistics](msc-62-procrustes-shape-statistics/README.md)
+- [Ranking and Selection](msc-62-ranking-and-selection/README.md)
 
 <a name="mathematical-computing"></a>
 
@@ -342,6 +367,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematical Foundations of Relational Data](msc-68-relational-data-theory/README.md)
 - [Finite-State Search and Heuristic Planning](msc-68-heuristic-search-and-planning/README.md)
 - [Fuzzy Relations and Graded Inference](msc-94-fuzzy-relations-and-inference/README.md)
+- [External-Memory Search Trees](msc-68-external-memory-search-trees/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -372,6 +398,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Actuarial Risk Processes](msc-91-actuarial-risk-processes/README.md)
 - [Elliptic PDE-Constrained Optimization](msc-49-elliptic-pde-constrained-optimization/README.md)
 - [Semidefinite Optimization](msc-90-semidefinite-optimization/README.md)
+- [Polynomial Optimization and Moments](msc-90-polynomial-optimization-and-moments/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -427,6 +454,11 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Chern Bands and Hall Response](msc-81-chern-bands/README.md)
 - [Collisionless Stellar Dynamics](msc-85-collisionless-stellar-dynamics/README.md)
 - [Lava Flow Models](msc-86-lava-flow-models/README.md)
+- [Discrete Compliance Optimization](msc-74-discrete-compliance-optimization/README.md)
+- [Radiative Exchange](msc-80-radiative-exchange/README.md)
+- [Exact Ising Renormalization](msc-82-exact-ising-renormalization/README.md)
+- [Planar Dimer Models](msc-82-planar-dimer-models/README.md)
+- [Spherical Einstein–Maxwell Electrovacuum](msc-83-einstein-maxwell-spherical/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -454,3 +486,7 @@ This catalog lists 363 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Spherical-Shell Geomagnetic Potential](msc-86-geomagnetic-potential-fields/README.md)
 - [Mathematics of Natural Resource Economics](msc-91-natural-resource-economics/README.md)
 - [Financial Network Clearing](msc-91-financial-network-clearing/README.md)
+- [Seismic Travel Times](msc-86-seismic-travel-times/README.md)
+- [Shallow Ice Flow](msc-86-shallow-ice-flow/README.md)
+- [Diffusion-Driven Patterns](msc-92-diffusion-driven-patterns/README.md)
+- [Neuron Firing Dynamics](msc-92-neuron-firing-dynamics/README.md)
