@@ -16,3 +16,8 @@
 
 4. [一个内点的载荷传到哪些位置](04_discrete_green_response.md)
 5. [无穷远的边界怎样放到有限位置](05_bounded_forcing_and_computational_boundary.md)
+
+若内点系数随位置变化，尾部的衰减比也会变化。第六章证明如何按位置反推这些比值并认证端点误差，第七章在此基础上计算远处载荷对有限计算边界的附加贡献。
+
+6. [系数不同的时候怎样核验反向递推](06_variable_coefficients_and_backward_tail_ratios.md)
+7. [怎样把边界之外的载荷算进端点](07_affine_boundary_for_bounded_variable_forcing.md)

@@ -39,6 +39,16 @@
       "title": "第五章　无穷远的边界怎样放到有限位置"
     },
     {
+      "id": "variable-coefficients-and-backward-tail-ratios",
+      "file": "06_variable_coefficients_and_backward_tail_ratios.md",
+      "title": "第六章　系数不同的时候怎样核验反向递推"
+    },
+    {
+      "id": "affine-boundary-for-bounded-variable-forcing",
+      "file": "07_affine_boundary_for_bounded_variable_forcing.md",
+      "title": "第七章　怎样把边界之外的载荷算进端点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
