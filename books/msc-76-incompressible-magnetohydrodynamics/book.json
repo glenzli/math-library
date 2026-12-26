@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-76-incompressible-magnetohydrodynamics",
+  "title": "不可压缩磁流体力学的数学",
+  "description": "周期无量纲 MHD 中的无散感应、动磁能交换、Elsässer 变量、Alfvén 波和冻结磁通。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "induction-stress-and-energy-exchange",
+      "file": "01_induction_stress_and_energy_exchange.md",
+      "title": "第一章　无散感应、磁应力与能量收支"
+    },
+    {
+      "id": "elsasser-variables-and-alfven-modes",
+      "file": "02_elsasser_variables_and_alfven_modes.md",
+      "title": "第二章　Elsässer 变量与 Alfvén 模"
+    },
+    {
+      "id": "unidirectional-waves-and-frozen-flux",
+      "file": "03_unidirectional_waves_and_frozen_flux.md",
+      "title": "第三章　非线性单向波与冻结磁通"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

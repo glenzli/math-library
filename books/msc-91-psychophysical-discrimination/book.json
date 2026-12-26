@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-91-psychophysical-discrimination",
+  "title": "知觉分辨的数学",
+  "description": "用合成正态读数学习信号分辨、二选一强迫选择、zROC 与失误模型的可辨识性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "gaussian-discrimination-and-criterion",
+      "file": "01_gaussian_discrimination_and_criterion.md",
+      "title": "第一章　命中与虚报怎样一起读"
+    },
+    {
+      "id": "two-alternative-forced-choice",
+      "file": "02_two_alternative_forced_choice.md",
+      "title": "第二章　每轮给两份读数时，怎样做比较"
+    },
+    {
+      "id": "unequal-variance-zroc-and-identifiability",
+      "file": "03_unequal_variance_zroc_and_identifiability.md",
+      "title": "第三章　一张反应率表能识别哪些模型参数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-82-superconducting-gauge-models",
+  "title": "超导规范模型的数学",
+  "description": "从复序参量、规范不变能量和局部变分，推到伦敦屏蔽与环形区域的整数绕行。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"gauge-energy-and-variation","file":"01_gauge_energy_and_variation.md","title":"第一章　改变相位后，怎样得到同一能量"},
+    {"id":"london-screening","file":"02_london_screening.md","title":"第二章　为什么磁场只在边缘附近显著"},
+    {"id":"fluxoid-and-annular-sectors","file":"03_fluxoid_and_annular_sectors.md","title":"第三章　沿圆环走完一圈，为什么留下一个整数"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

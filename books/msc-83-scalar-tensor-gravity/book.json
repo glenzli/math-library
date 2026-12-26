@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "msc-83-scalar-tensor-gravity",
+  "title": "标量–张量引力的数学",
+  "description": "从非最小耦合作用量出发，推导场方程、Einstein 形式、常标量判据与 Brans–Dicke 动能退化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "nonminimal-action-and-field-variations",
+      "file": "01_nonminimal_action_and_field_variations.md",
+      "title": "第一章　曲率前的标量怎样进入两条场方程"
+    },
+    {
+      "id": "conformal-transformation-and-einstein-action",
+      "file": "02_conformal_transformation_and_einstein_action.md",
+      "title": "第二章　移走曲率系数后，标量动能从哪里来"
+    },
+    {
+      "id": "constant-scalars-and-brans-dicke-degeneracy",
+      "file": "03_constant_scalars_and_brans_dicke_degeneracy.md",
+      "title": "第三章　常标量何时成立，动能何时退化"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
