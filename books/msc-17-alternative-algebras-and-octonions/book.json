@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-17-alternative-algebras-and-octonions",
+  "title": "交替代数与八元数",
+  "description": "从 Cayley–Dickson 倍增证明八元数的交替性和乘法范数，再算出两生成元子代数与十六元数零因子。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "associators-and-cayley-dickson-doubling",
+      "file": "01_associators_and_cayley_dickson_doubling.md",
+      "title": "第一章　结合子与 Cayley–Dickson 倍增"
+    },
+    {
+      "id": "octonion-norm-and-alternativity",
+      "file": "02_octonion_norm_and_alternativity.md",
+      "title": "第二章　八元数的乘法范数与交替性"
+    },
+    {
+      "id": "two-generated-subalgebras-and-sedenions",
+      "file": "03_two_generated_subalgebras_and_sedenions.md",
+      "title": "第三章　两个八元数的子代数与第四次倍增"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
