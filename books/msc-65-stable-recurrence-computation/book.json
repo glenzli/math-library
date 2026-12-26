@@ -29,6 +29,16 @@
       "title": "第三章　用两端条件和残差核对整条序列"
     },
     {
+      "id": "discrete-green-response",
+      "file": "04_discrete_green_response.md",
+      "title": "第四章　一个内点的载荷传到哪些位置"
+    },
+    {
+      "id": "bounded-forcing-computational-boundary",
+      "file": "05_bounded_forcing_and_computational_boundary.md",
+      "title": "第五章　无穷远的边界怎样放到有限位置"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -11,3 +11,8 @@
 3. [用两端条件和残差核对整条序列](03_discrete_boundary_residuals.md)
 
 [习题解答](SOLUTIONS.md)
+
+边值问题里有时只关心少数内点。第四章从单点载荷出发，把每一处残差的贡献分别传到所关心的点。第五章把同样的构造移到无穷序列上，给出截断误差的逐点公式，以及载荷只分布在有限位置时可直接使用的精确边界条件。
+
+4. [一个内点的载荷传到哪些位置](04_discrete_green_response.md)
+5. [无穷远的边界怎样放到有限位置](05_bounded_forcing_and_computational_boundary.md)
