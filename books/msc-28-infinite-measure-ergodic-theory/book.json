@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-28-infinite-measure-ergodic-theory",
+  "title": "无穷测度与 Hopf 比值遍历定理",
+  "description": "从最大遍历引理和保守回返推导轨道和的比值，再用无穷体积的返回塔计算访问统计。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "maximal-lemma-and-ratio-ergodic-theorem",
+      "file": "01_maximal_lemma_and_ratio_ergodic_theorem.md",
+      "title": "第一章　用一条参照轨道和作分母"
+    },
+    {
+      "id": "infinite-towers-and-return-statistics",
+      "file": "02_infinite_towers_and_return_statistics.md",
+      "title": "第二章　返回无限次仍可能有零时间密度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
