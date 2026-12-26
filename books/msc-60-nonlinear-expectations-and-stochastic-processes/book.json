@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-nonlinear-expectations-and-stochastic-processes",
+  "title": "非线性期望与随机过程",
+  "description": "有限状态次线性期望的概率凸集表示、有序独立及有限步随机和的不确定方差。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "finite-sublinear-expectations",
+      "file": "01_finite_sublinear_expectations.md",
+      "title": "第一章　哪些概率律能共同给出一个上期望"
+    },
+    {
+      "id": "ordered-independence-and-variance",
+      "file": "02_ordered_independence_and_variance.md",
+      "title": "第二章　有序独立怎样累积不确定方差"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

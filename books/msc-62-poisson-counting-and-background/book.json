@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-poisson-counting-and-background",
+  "title": "Poisson 计数与背景扣除",
+  "description": "用虚构物理计数实验讲解异曝光 on/off 模型、精确条件检验、分层合并和速率比反演。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "on-off-poisson-counts",
+      "file": "01_on_off_poisson_counts.md",
+      "title": "第一章　两次计数，怎样把背景从信号里分开"
+    },
+    {
+      "id": "stratified-poisson-inference",
+      "file": "02_stratified_poisson_inference.md",
+      "title": "第二章　曝光不同的多组计数怎样合并"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

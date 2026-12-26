@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-stochastic-resetting",
+  "title": "随机重置与扩散",
+  "description": "由 Poisson 年龄混合建立重置扩散的稳态，再求布朗首达的完整更新变换和最优常数速率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "poisson-ages-and-stationary-diffusion", "file": "01_poisson_ages_and_stationary_diffusion.md"},
+    {"id": "brownian-first-passage-under-resetting", "file": "02_brownian_first_passage_under_resetting.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

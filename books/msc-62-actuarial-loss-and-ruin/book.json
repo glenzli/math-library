@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-actuarial-loss-and-ruin",
+  "title": "精算损失与破产概率",
+  "description": "由复合 Poisson 的整数总损失与 Panjer 递推进入离散准备金模型和破产概率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "aggregate-losses-and-panjer-recursion",
+      "file": "01_aggregate_losses_and_panjer_recursion.md",
+      "title": "第一章　从当期笔数算到总损失"
+    },
+    {
+      "id": "discrete-reserve-and-ruin",
+      "file": "02_discrete_reserve_and_ruin.md",
+      "title": "第二章　准备金第一次跌破零"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
