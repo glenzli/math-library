@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-45-periodic-integral-equations",
+  "title": "周期积分方程",
+  "description": "周期卷积的 Fourier 相容条件、反馈迭代与非线性多解。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "fourier-modes-and-periodic-compatibility",
+      "title": "第一章　哪些频率决定周期方程能否求解",
+      "file": "01_fourier_modes_and_periodic_compatibility.md"
+    },
+    {
+      "id": "nonlinear-periodic-feedback-and-multiplicity",
+      "title": "第二章　周期非线性反馈何时给出多条解",
+      "file": "02_nonlinear_periodic_feedback_and_multiplicity.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
