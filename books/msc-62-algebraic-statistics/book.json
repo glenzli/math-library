@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-algebraic-statistics",
+  "title": "代数统计",
+  "description": "从固定边际的整数列联表与条件检验进入 Markov 动作和可逆抽样。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "contingency-fibers-and-exact-conditioning",
+      "file": "01_contingency_fibers_and_exact_conditioning.md",
+      "title": "第一章　固定行列总数以后，还有哪些表"
+    },
+    {
+      "id": "two-row-moves-and-reversible-sampling",
+      "file": "02_two_row_moves_and_reversible_sampling.md",
+      "title": "第二章　在同一个边际纤维里交换"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

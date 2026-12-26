@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-comparison-of-statistical-experiments",
+  "title": "统计试验的比较",
+  "description": "从有限试验和随机核出发，证明 Blackwell 比较判据及总变差缺陷的基本性质。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "blackwell-comparison",
+      "file": "01_blackwell_comparison.md",
+      "title": "第一章　从一种读数能否重现另一种"
+    },
+    {
+      "id": "total-variation-deficiency",
+      "file": "02_total_variation_deficiency.md",
+      "title": "第二章　重现有误差时会损失多少决策能力"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

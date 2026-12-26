@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-60-weak-convergence-in-metric-spaces",
+  "title": "度量空间中的弱收敛",
+  "description": "从连续性集和 Portmanteau 等价出发，经有限网、紧性与可数分割构造弱收敛子列。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "portmanteau-and-continuity-sets",
+      "file": "01_portmanteau_and_continuity_sets.md",
+      "title": "第一章　连续观测怎样控制事件概率"
+    },
+    {
+      "id": "tightness-and-sequential-prokhorov",
+      "file": "02_tightness_and_sequential_prokhorov.md",
+      "title": "第二章　共同的紧集怎样给出收敛子列"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

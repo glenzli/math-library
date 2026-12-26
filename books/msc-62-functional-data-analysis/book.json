@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-functional-data-analysis",
+  "title": "曲线观测与函数数据分析",
+  "description": "在平方可积函数空间中建立曲线样本的主成分、总体协方差和观测边界。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "curves-and-sample-components", "file": "01_curves_and_sample_components.md"},
+    {"id": "random-curves-and-covariance", "file": "02_random_curves_and_covariance.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
