@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-28-loeb-measure",
+  "title": "Loeb 测度与超有限网格",
+  "description": "从有限网格的计数概率构造 Loeb 测度，恢复 Lebesgue 测度并比较网格平均与积分。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "internal-sets-and-counting-premeasure",
+      "file": "01_internal_sets_and_counting_premeasure.md",
+      "title": "第一章　有限网格的计数怎样跨过可数分割"
+    },
+    {
+      "id": "loeb-extension-and-lebesgue-pushforward",
+      "file": "02_loeb_extension_and_lebesgue_pushforward.md",
+      "title": "第二章　一张超有限网格怎样恢复 Lebesgue 测度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
