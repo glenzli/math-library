@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-33-incomplete-gamma-evaluation",
+  "title": "不完全 Gamma 函数的数值求值",
+  "description": "正项级数、带符号渐近余项以及上下不完全 Gamma 积分的包含区间。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "positive-series-for-the-lower-integral",
+      "title": "第一章　用正项级数计算靠近原点的一段积分",
+      "file": "01_positive_series_for_the_lower_integral.md"
+    },
+    {
+      "id": "certified-bounds-for-the-upper-integral",
+      "title": "第二章　上端尾积分怎样给出可核对的误差",
+      "file": "02_certified_bounds_for_the_upper_integral.md"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}
