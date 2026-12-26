@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-40-matrix-summability-fields",
+  "title": "矩阵求和法的比较与收敛域",
+  "description": "Nörlund 方法的包含关系、收敛域的 Banach 结构和有界输入的精确判据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "norlund-comparison", "file": "01_norlund_comparison_and_inclusion.md" },
+    { "id": "banach-summability-fields", "file": "02_banach_summability_fields_and_values.md" },
+    { "id": "bounded-inputs-and-row-convergence", "file": "03_bounded_inputs_and_row_convergence.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

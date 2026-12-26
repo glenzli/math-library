@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-frictionless-impacts",
+  "title": "无摩擦刚体碰撞的数学",
+  "description": "接触冲量、法向恢复和动能变化；零恢复同时接触的凸投影与互补性。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "normal-impulse-and-effective-mass", "file": "01_normal_impulse_and_effective_mass.md", "title": "第一章　碰撞点离开质心以后"},
+    {"id": "simultaneous-contacts-and-projection", "file": "02_simultaneous_contacts_and_projection.md", "title": "第二章　同时接触何时需要同时求解"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

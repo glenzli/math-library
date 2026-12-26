@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-projective-limit-algebras",
+  "title": "拓扑代数的逆极限、可逆元与谱",
+  "description": "用 Banach 代数的逆极限比较局部与全局求逆，计算坐标谱并理解形式幂级数代数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "projective-limits-and-open-units",
+      "file": "01_projective_limits_and_open_units.md",
+      "title": "第一章　每个窗口各自能求逆，整体就能求逆吗"
+    },
+    {
+      "id": "spectra-and-formal-power-series",
+      "file": "02_spectra_and_formal_power_series.md",
+      "title": "第二章　为什么谱有时缺少极限点，级数却仍然能求逆"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

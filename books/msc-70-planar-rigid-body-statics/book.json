@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "msc-70-planar-rigid-body-statics",
+  "title": "平面刚体静力学",
+  "description": "以合力和力矩刻画等效，用虚功和反力方向检验刚体支承与铰接杆系的平衡。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "force-systems-and-moment-equivalence", "file": "01_force_systems_and_moment_equivalence.md", "title": "第一章　合力为何不能替代力矩"},
+    {"id": "bilateral-and-unilateral-supports", "file": "02_bilateral_and_unilateral_supports.md", "title": "第二章　反力可以解出来，却未必存在"},
+    {"id": "pin-jointed-equilibrium-and-virtual-work", "file": "03_pin_jointed_equilibrium_and_virtual_work.md", "title": "第三章　铰接杆系怎样分担一个节点上的力"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

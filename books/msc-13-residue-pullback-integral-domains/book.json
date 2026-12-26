@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "msc-13-residue-pullback-integral-domains",
+  "title": "由剩余域构造的局部整环",
+  "language": "zh",
+  "description": "形式幂级数的常数项拉回、理想分类、Noether 性和整闭包。",
+  "chapters": [
+    { "id": "introduction", "file": "README.md", "title": "导读" },
+    { "id": "pullback-domains-and-their-ideals", "file": "01_pullback_domains_and_their_ideals.md", "title": "第一章　常数项受限以后，理想还只由阶数决定吗" },
+    { "id": "normalization-and-algebraic-constants", "file": "02_normalization_and_algebraic_constants.md", "title": "第二章　整元素能把常数项补回多少" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

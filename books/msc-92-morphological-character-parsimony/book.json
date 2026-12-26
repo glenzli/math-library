@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-92-morphological-character-parsimony",
+  "title": "形态性状的树上简约法",
+  "description": "从合成植物形态数据出发，证明固定树的 Fitch 与带权简约递推，恢复并计数最优标注。",
+  "language": "zh-CN",
+  "license": {"name":"CC BY-NC-ND 4.0","url":"https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"fitch-parsimony","file":"01_fitch_parsimony_on_fixed_trees.md","title":"第一章　固定树上的最少形态改变"},
+    {"id":"weighted-parsimony","file":"02_weighted_parsimony_and_optimal_assignments.md","title":"第二章　不同改变带不同代价时，怎样在树上比较"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

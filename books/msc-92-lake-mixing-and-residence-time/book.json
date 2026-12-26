@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-92-lake-mixing-and-residence-time",
+  "title": "湖盆混合与停留时间",
+  "description": "从水量平衡与保守标记物推出单盆、串联和交换网络的离开时间分布与均值。",
+  "language": "zh-CN",
+  "license": {"name":"CC BY-NC-ND 4.0","url":"https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id":"contents","file":"README.md"},
+    {"id":"series-and-exit-times","file":"01_lakes_in_series_and_exit_times.md","title":"第一章　同样的容积，离开时刻为何不同"},
+    {"id":"exchange-networks","file":"02_exchange_networks_and_turnover.md","title":"第二章　湖区之间可以回流时，何时仍能全部流出"},
+    {"id":"solutions","file":"SOLUTIONS.md","title":"习题解答"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-06-finite-mv-chains",
+  "title": "有限 MV 链与直积中的对角块",
+  "description": "从截断和、补值与最小正元素重建有限 MV 链，再用二值掩码分类其有限直积中的子代数。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md", "title": "目录"},
+    {"id": "truncated-arithmetic-and-finite-chains", "file": "01_truncated_arithmetic_and_finite_chains.md", "title": "第一章　最小正值怎样决定整条运算链"},
+    {"id": "diagonal-blocks-of-finite-products", "file": "02_diagonal_blocks_of_finite_products.md", "title": "第二章　从二值掩码读出直积子代数的独立坐标"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-46-vector-measure-integration",
+  "title": "向量测度的半变差与积分",
+  "description": "从方向变差出发构造有界积分，再在原子模型中区分标量可积与向量可积。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "semivariation-and-bounded-integration",
+      "file": "01_semivariation_and_bounded_integration.md",
+      "title": "第一章　没有有限总变差，为什么仍能积有界函数"
+    },
+    {
+      "id": "unbounded-atomic-integrals",
+      "file": "02_unbounded_atomic_integrals.md",
+      "title": "第二章　每个方向都能积分，为什么未必有一个积出来的向量"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

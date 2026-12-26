@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "msc-08-semilattice-natural-duality",
+  "title": "带零并半格的自然对偶",
+  "description": "由二值同态与主理想建立有限反演，再用紧性证明带零并半格的拓扑自然对偶。",
+  "language": "zh-CN",
+  "license": {"name": "CC BY-NC-ND 4.0", "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"},
+  "chapters": [
+    {"id": "contents", "file": "README.md", "title": "目录"},
+    {"id": "finite-semilattice-duality", "file": "01_finite_semilattice_duality.md", "title": "第一章　把「读出零」的集合换成一个元素"},
+    {"id": "compact-semilattice-duality", "file": "02_compact_semilattice_duality.md", "title": "第二章　无限个二值读数中，哪些读数仍然可用"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
