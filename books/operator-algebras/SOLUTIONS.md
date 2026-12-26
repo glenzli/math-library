@@ -8712,3 +8712,560 @@ $$
 **195.5 解。** $F_r$ 在紧可度量边界 $\partial F_r$ 上的作用由定理 194.4 确认拓扑可和，故定理 195.7 给 $C(\partial F_r)\rtimes_rF_r$ 为核代数。正规协变表示在 $\ell^2(F_r)\otimes H$ 上，而群酉元 $u_g=\lambda_g\otimes I_H$，所以任意群多项式的范数恰为 $\|\sum_g c_g\lambda_g\|$（$H$ 非零）。这正是缩减群 $C^*$ 范数，由闭包识别子代数为 $C_r^*(F_r)$，而不是对所有酉表示取上确界的最大群代数。第 177 章已证明该缩减群代数非核，故所需核代数包含非核子代数的例子成立。
 
 </div>
+
+## 第一百九十六章
+
+<div data-mb-solution="ch196-ex01-answer" data-mb-for="ch196-ex01">
+
+**196.1 解。** 顶点 $a$ 可指向除了 $a^{-1}$ 之外的三个顶点，即 $a,b,b^{-1}$。图有四个顶点、每个顶点三条出边，故总边数十二。从 $a$ 到 $a^{-1}$ 的直接边禁止，但可沿 $a\to b\to a^{-1}$ 两步到达，因 $b\ne a^{-1}$ 且 $a^{-1}\ne b^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch196-ex02-answer" data-mb-for="ch196-ex02">
+
+**196.2 解。** 由 (196.2)，$V_a=p_a u_a$、$V_{a^{-1}}^*=(1-p_a)u_a$，两者和恰为 $u_a$，是酉元。又 $V_a=u_a(1-p_{a^{-1}})$，而 $V_{a^{-1}}$ 的值域投影为 $p_{a^{-1}}$，所以 $(1-p_{a^{-1}})V_{a^{-1}}=0$，得 $V_aV_{a^{-1}}=0$；这对应禁止添加与后续首字母相消的字母。
+
+</div>
+
+<div data-mb-solution="ch196-ex03-answer" data-mb-for="ch196-ex03">
+
+**196.3 解。** $w$ 为约化字，最后字母为 $a$。由 (196.3)，$V_w=u_{ab^{-1}a}(1-p_{a^{-1}})$，所以 $V_w^*V_w=1-p_{a^{-1}}$、$V_wV_w^*=p_{ab^{-1}a}$。前者是允许无消去添加整个 $w$ 的输入集合投影，后者为输出柱投影。
+
+</div>
+
+<div data-mb-solution="ch196-ex04-answer" data-mb-for="ch196-ex04">
+
+**196.4 解。** 因 $b\ne a^{-1}$，由边算子定义 $U_{a,b}^*U_{a,b}=p_b$、$U_{a,b}U_{a,b}^*=p_{ab}$。同理另一边的值域为 $p_{aa}$。$[ab]$ 与 $[aa]$ 为不同的长度二柱，故两投影正交。计算 $U_{a,b}^*U_{a,a}=p_b V_a^*V_a p_a=p_b(1-p_{a^{-1}})p_a=0$，与值域正交一致。
+
+</div>
+
+<div data-mb-solution="ch196-ex05-answer" data-mb-for="ch196-ex05">
+
+**196.5 解。** 取闭路 $c=(a,a)$ 为自环，取闭路 $d=(a,b)(b,a)$。两者都从 $a$ 出发回 $a$，第一边分别为 $(a,a)$、$(a,b)$，不同。沿闭路乘积的部分等距元均有初始投影 $p_a$、值域投影不超过 $p_a$，且两个值域分别不超过首边的 $p_{aa}$ 与 $p_{ab}$，因而正交。由部分等距元，两者各自与 $p_a$ Murray–von Neumann 等价。因此 $p_a$ 包含两个正交的与自身等价子投影，正是真无限定义。
+
+</div>
+
+## 第一百九十七章
+
+<div data-mb-solution="ch197-ex01-answer" data-mb-for="ch197-ex01">
+
+**197.1 解。** 在指定顺序中
+$$
+C=\begin{pmatrix}
+1&0&1&1\\
+0&1&1&1\\
+1&1&1&0\\
+1&1&0&1
+\end{pmatrix},\quad
+M=\begin{pmatrix}
+0&0&-1&-1\\
+0&0&-1&-1\\
+-1&-1&0&0\\
+-1&-1&0&0
+\end{pmatrix}.
+$$
+核要求前两坐标和、后两坐标和各为零，所以基为 $(1,-1,0,0)$、$(0,0,1,-1)$。余核关系恰是 $e_a+e_{a^{-1}}=0$、$e_b+e_{b^{-1}}=0$，故自由基为 $e_a,e_b$ 的类，没有挠子。
+
+</div>
+
+<div data-mb-solution="ch197-ex02-answer" data-mb-for="ch197-ex02">
+
+**197.2 解。** 当 $r=3$，有 $K_0=\mathbb Z^3\oplus\mathbb Z/2\mathbb Z$，$K_1=\mathbb Z^3$，单位类为 $(0,\overline1)$，阶二。第三对互逆投影类为 $[p_{a_3}]=(\epsilon_3,\overline0)$、$[p_{a_3^{-1}}]=(-\epsilon_3,\overline1)$；两者之和与单位类一致。
+
+</div>
+
+<div data-mb-solution="ch197-ex03-answer" data-mb-for="ch197-ex03">
+
+**197.3 解。** $V_s$ 给 $p_s\sim1-p_{s^{-1}}$，故 $[p_s]+[p_{s^{-1}}]=[1_B]$。只对每对互逆字母取一次关系，求和得 $\sum_{s\in\mathcal D}[p_s]=r[1_B]$；左侧因首柱投影正交和为单位而等于 $[1_B]$。移项得 $(r-1)[1_B]=0$。这只说明单位类的阶整除 $r-1$（或为零类），不排除更小的整数杀掉它；要证明精确阶，需要如定理 197.3 构造到 $\mathbb Z/(r-1)\mathbb Z$ 的检测同态。
+
+</div>
+
+<div data-mb-solution="ch197-ex04-answer" data-mb-for="ch197-ex04">
+
+**197.4 解。** 由核秩为 $r$ 而矩阵为 $2r$ 阶可知有理秩为 $r$，故 Smith 型恰有 $r$ 个非零正对角项及 $r$ 个零项。余核自由部分秩为 $r$，挠子部分仅一个循环因子 $\mathbb Z/(r-1)\mathbb Z$，故由不变量因子的唯一性，$r$ 个非零项依次为 $r-1$ 个一和最后一个 $r-1$（当 $r=2$ 时全为一）。具体 $r=2$ 的非零项是 $1,1$，后面两个零；$r=4$ 为 $1,1,1,3$，后面四个零。
+
+</div>
+
+<div data-mb-solution="ch197-ex05-answer" data-mb-for="ch197-ex05">
+
+**197.5 解。** 当 $r=4$，$K_0=\mathbb Z^4\oplus\mathbb Z/3\mathbb Z$。由 (197.5)，第一和为 $((1,1,1,1),\overline0)$，第二和为 $((-1,-1,-1,-1),\overline4)=((-1,-1,-1,-1),\overline1)$。相加得 $((0,0,0,0),\overline1)$，与单位类一致。注意两个投影之和的 K 类在自由部分互为负向，并不涉及代数中投影的负值解释。
+
+</div>
+
+## 第一百九十八章
+
+<div data-mb-solution="ch198-ex01-answer" data-mb-for="ch198-ex01">
+
+**198.1 解。** $d=4,q=3$，故三个柱的质量分别为 $1/4,1/12,1/36$。$ab^{-1}$ 的下一字母不能为 $b$，允许 $a,a^{-1},b^{-1}$，各延续柱均为长度三，质量 $1/36$。总和 $3/36=1/12$，恰等于原长度二柱的质量。
+
+</div>
+
+<div data-mb-solution="ch198-ex02-answer" data-mb-for="ch198-ex02">
+
+**198.2 解。** $g$ 长度三。与 $\omega_1$ 共享整个 $g$，所以 $c_1=3,b_1=3-6=-3$；与 $\omega_2$ 仅共享首字母 $a$，所以 $c_2=1,b_2=1$；与 $\omega_3$ 首字母不同，故 $c_3=0,b_3=3$。
+
+</div>
+
+<div data-mb-solution="ch198-ex03-answer" data-mb-for="ch198-ex03">
+
+**198.3 解。** $ab$ 为 $\omega$ 的前缀，故 $b(ab,\omega)=2-4=-2$。$a$ 同样为前缀，故 $b(a,\omega)=-1$。$a^{-1}\omega=(b,b,\ldots)$，所以 $b(b,a^{-1}\omega)=-1$。相加 $-1-1=-2$ 与左边相等。
+
+</div>
+
+<div data-mb-solution="ch198-ex04-answer" data-mb-for="ch198-ex04">
+
+**198.4 解。** 当 $c=0$ 时边界不以 $a$ 开始，质量 $3/4$，$b=2$、密度 $1/9$。当 $c=1$ 时属于 $[a]\setminus[ab]$，质量 $1/4-1/12=1/6$，$b=0$、密度一。当 $c=2$ 时属于 $[ab]$，质量 $1/12$，$b=-2$、密度九。三项积分和为 $(3/4)/9+1/6+9/12=1/12+2/12+9/12=1$。
+
+</div>
+
+<div data-mb-solution="ch198-ex05-answer" data-mb-for="ch198-ex05">
+
+**198.5 解。** 取 $h=g^{-1}$，余循环给 $b(g,\omega)+b(g^{-1},g^{-1}\omega)=0$，故 $D_{g^{-1}}(g^{-1}\omega)=q^{-b(g^{-1},g^{-1}\omega)}=D_g(\omega)^{-1}$。但一般边界点必须作相应变换。例如 $g=a$、$\omega=(b,b,\ldots)$，不以 $a$ 或 $a^{-1}$ 起始，于是 $D_a(\omega)=1/3$、$D_{a^{-1}}(\omega)=1/3$，这不等于 $D_a(\omega)^{-1}=3$。故不能删去边界点的变换。
+
+</div>
+
+## 第一百九十九章
+
+<div data-mb-solution="ch199-ex01-answer" data-mb-for="ch199-ex01">
+
+**199.1 解。** $a$ 对应 $b(a,\omega)=-1$ 在 $[a]$ 上，其他位置为 $1$。所以 $\alpha_{\pi/2}(u_a)=(i p_a-i(1-p_a))u_a=i(2p_a-1)u_a$。复参数代入 (199.2) 时得到 $\alpha_{i\log3}(u_a)=(p_a/3+3(1-p_a))u_a$。
+
+</div>
+
+<div data-mb-solution="ch199-ex02-answer" data-mb-for="ch199-ex02">
+
+**199.2 解。** $F_2$ 对应 $d=4,q=3$，临界逆温 $\log3$、首字母权重 $1/4$、长度三柱权重 $1/(4\cdot3^2)=1/36$。$F_4$ 对应 $d=8,q=7$，临界逆温 $\log7$、首字母权重 $1/8$、长度三柱权重 $1/(8\cdot7^2)=1/392$。
+
+</div>
+
+<div data-mb-solution="ch199-ex03-answer" data-mb-for="ch199-ex03">
+
+**199.3 解。** 两路径均长二，终点为 $a$，故图 KMS 公式给 $\phi(S_\lambda S_\lambda^*)=q^{-2}/d=1/36$。路径不同，非对角值为零。具体 $S_\lambda=u_{ab}p_a$、$S_\kappa=u_{bb}p_a$，故其配对的群 Fourier 指标是 $(ab)(bb)^{-1}=ab^{-1}\ne e$，由 (199.5) 得 $\phi(S_\lambda S_\kappa^*)=0$。
+
+</div>
+
+<div data-mb-solution="ch199-ex04-answer" data-mb-for="ch199-ex04">
+
+**199.4 解。** $xy=u_a u_a^*p_a=p_a$，所以左边为 $1/4$。根据练习 199.1，
+$$
+y\alpha_{i\log3}(x)=u_a^*p_a\big(p_a/3+3(1-p_a)\big)u_a
+=\tfrac13 u_a^*p_a u_a=\tfrac13(1-p_{a^{-1}}).
+$$
+其态值为 $\tfrac13(1-1/4)=1/4$，核对一致。
+
+</div>
+
+<div data-mb-solution="ch199-ex05-answer" data-mb-for="ch199-ex05">
+
+**199.5 解。** $V_aV_a^*=p_a$、$V_a^*V_a=1-p_{a^{-1}}$，故两态值依次为 $1/4$、$3/4$，不相等，因此态不是迹。另一方面它对所有群酉元的值为单位字处一、其他字零，由群多项式稠密性推出限制为规范迹。一个态在子代数上是迹并不要求它对整个代数的任意两个元素也满足迹交换律。
+
+</div>
+
+## 第二百章
+
+<div data-mb-solution="ch200-ex01-answer" data-mb-for="ch200-ex01">
+
+**200.1 解。** 首尾字母 $a,a^{-1}$ 互逆，剥去后剩 $b^2$，为循环约化字，故取 $u=a,v=b^2$。两个方向 $v^+=bbb\cdots$、$v^-=b^{-1}b^{-1}b^{-1}\cdots$；左乘 $a$ 无消去，因此 $g^+=abbb\cdots$、$g^-=ab^{-1}b^{-1}b^{-1}\cdots$。
+
+</div>
+
+<div data-mb-solution="ch200-ex02-answer" data-mb-for="ch200-ex02">
+
+**200.2 解。** 证明中可取 $L=5,K=4$，而 $|v|=2$。只要 $2n\ge L+K=9$，则外部方向至多消去三对字母，输出保留至少五个吸引方向的首字母。因此取 $n\ge5$ 是可行的统一保证。这不是主张最小迭代次数必为五。
+
+</div>
+
+<div data-mb-solution="ch200-ex03-answer" data-mb-for="ch200-ex03">
+
+**200.3 解。** $v^{-1}=b^{-1}a^{-1}$，其首字母与 $\omega$ 的首字母 $b$ 不同，因此左乘 $v^n$ 不发生消去，得到 $(ab)^n bbb\cdots$。它含有 $v^+=(ab)(ab)\cdots$ 的长度 $2n$ 前缀，所以在前缀拓扑下趋于 $v^+$。
+
+</div>
+
+<div data-mb-solution="ch200-ex04-answer" data-mb-for="ch200-ex04">
+
+**200.4 解。** 目标有限字为 $w=ab^{-1}$，禁止桥接字母 $b$（是末尾的逆）和 $a$（是 $\omega$ 首字母的逆）。任选 $s=b^{-1}$，取 $g=ab^{-1}b^{-1}$。拼接 $g\omega$ 不发生消去，结果 $ab^{-1}b^{-1}a^{-1}a^{-1}\cdots$ 以 $ab^{-1}$ 起始，故命中目标柱。
+
+</div>
+
+<div data-mb-solution="ch200-ex05-answer" data-mb-for="ch200-ex05">
+
+**200.5 解。** $\operatorname{Fix}(a)=\{a^\infty,(a^{-1})^\infty\}$，$\operatorname{Fix}(b)=\{b^\infty,(b^{-1})^\infty\}$。四点有限集合闭且无内点，因为边界无孤立点；其补集即公共非固定点，故稠密开。虽然这符合有限测试的拓扑自由性，各生成元仍有非空固定点，因而作用不自由。
+
+</div>
+
+## 第二百零一章
+
+<div data-mb-solution="ch201-ex01-answer" data-mb-for="ch201-ex01">
+
+**201.1 解。** 由 Fourier 系数定义，四项分别为 $f_e,f_a,f_b,0$。位置 $(a,e)$ 的群指标为 $a e^{-1}=a$，故块为 $\pi_0(\gamma_{a^{-1}}(f_a))$；位置 $(e,b^{-1})$ 的群指标为 $e(b^{-1})^{-1}=b$，故块为 $\pi_0(\gamma_e(f_b))=\pi_0(f_b)$。
+
+</div>
+
+<div data-mb-solution="ch201-ex02-answer" data-mb-for="ch201-ex02">
+
+**201.2 解。** 平凡作用使每个 $\gamma_g=\operatorname{id}_A$，由协变关系 $u_g a u_g^*=a$，即与 $A$ 全部元素交换。若 $g\ne e$，$E(u_g)=0$；若它位于 $A$，则应被 $E$ 固定，故会有 $u_g=0$，与酉性矛盾。所以 $u_g\notin A$，此情形对角不极大交换。
+
+</div>
+
+<div data-mb-solution="ch201-ex03-answer" data-mb-for="ch201-ex03">
+
+**201.3 解。** $a$ 将柱 $[b]$ 无消去地送进柱 $[ab]$，故 $\gamma_a(p_b)=p_{ab}$。两柱 $[b],[ab]$ 不交，于是 $p_b u_a p_b=p_b\gamma_a(p_b)u_a=0$。反之 $b[b]=[bb]\subseteq[b]$，所以 $p_bu_b p_b=p_b p_{bb} u_b=p_{bb}u_b$，为非零投影与酉元的乘积，故非零。
+
+</div>
+
+<div data-mb-solution="ch201-ex04-answer" data-mb-for="ch201-ex04">
+
+**201.4 解。** 证明中的误差界变为 $\|a x a-a E(x)a\|<2\delta$。若 $J\cap A=0$，由商映射在 $A$ 上等距就有 $\|aE(x)a\|<2\delta$，但该范数又大于 $3c/4$。因此任取 $2\delta\le3c/4$ 即矛盾，特别取严格条件 $\delta<3c/8$ 即可；证明中的 $c/8$ 是更保守的有效选择。
+
+</div>
+
+<div data-mb-solution="ch201-ex05-answer" data-mb-for="ch201-ex05">
+
+**201.5 解。** 令 $O=\{x:f(x)>0\}$，非空开。极小性给每个点的轨道命中 $O$，所以 $\{gO:g\in G\}$ 覆盖 $X$。紧性第一次用于取有限子覆盖，记为 $g_1O,\ldots,g_mO$。于是 $h=\sum_k\gamma_{g_k}(f)$ 连续非负，且每点至少有一项严格正，故 $h(x)>0$。紧性第二次用于使连续函数 $h$ 取得严格正的最小值，所以 $1/h$ 有界连续，$h$ 在 $C(X)$ 中可逆。
+
+</div>
+
+## 第二百零二章
+
+<div data-mb-solution="ch202-ex01-answer" data-mb-for="ch202-ex01">
+
+**202.1 解。** $d=4,q=3$，故四层分别为 $\mathbb C^4,\bigoplus_1^4 M_3,\bigoplus_1^4 M_9,\bigoplus_1^4 M_{27}$。第二层共有四块 $9\times9$ 矩阵，其复向量空间维数为 $4\cdot9^2=324$。
+
+</div>
+
+<div data-mb-solution="ch202-ex02-answer" data-mb-for="ch202-ex02">
+
+**202.2 解。** $Jz=(3,3,3,3)^{\mathsf T}$、$Pz=(0,1,0,2)^{\mathsf T}$，故 $Cz=Jz-Pz=(3,2,3,1)^{\mathsf T}$。其坐标和为九，即原秩和三的 $q=3$ 倍，符合每个旧秩一投影被复制到三个新块。
+
+</div>
+
+<div data-mb-solution="ch202-ex03-answer" data-mb-for="ch202-ex03">
+
+**202.3 解。** 由 (202.4)，$C^{-1}e_a=-e_{a^{-1}}+\mathbf1/3$，$C^{-1}\mathbf1=-\mathbf1+4\mathbf1/3=\mathbf1/3$。又 $Ce_{a^{-1}}=\mathbf1-e_a$、$C\mathbf1=3\mathbf1$，故第一式乘 $C$ 得 $-(\mathbf1-e_a)+\mathbf1=e_a$，第二式乘 $C$ 得 $\mathbf1$，核对无误。
+
+</div>
+
+<div data-mb-solution="ch202-ex04-answer" data-mb-for="ch202-ex04">
+
+**202.4 解。** $d=6,q=5$，第两层每个块为 $M_{25}$，故单位秩向量是 $25\mathbf1\in\mathbb Z^6$。由 $C^{-2}(25\mathbf1)=\mathbf1$，其在 $\mathbb Z^5\oplus\mathbb Z[1/5]$ 分解中的标记为 $(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch202-ex05-answer" data-mb-for="ch202-ex05">
+
+**202.5 解。** $e_4=\mathbf1-e_1-e_2-e_3$，所以
+$$
+y=2e_1-e_2+3e_4+\tfrac19\mathbf1
+=-e_1-4e_2-3e_3+\tfrac{28}{9}\mathbf1 .
+$$
+直和坐标为 $((-1,-4,-3),28/9)$。它的有理分母部分是 $3$ 的幂作分母，确在要求的子群内。
+
+</div>
+
+## 第二百零三章
+
+<div data-mb-solution="ch203-ex01-answer" data-mb-for="ch203-ex01">
+
+**203.1 解。** 三者坐标和分别为 $1,0,-1$，除以 $d=4$ 得迹值 $1/4,0,-1/4$。由 (203.3)，只有 $y$ 属于正锥；$z$ 是非零零和元素，不属于正锥（其负亦不为正）；$w$ 坐标和负，不属于正锥。
+
+</div>
+
+<div data-mb-solution="ch203-ex02-answer" data-mb-for="ch203-ex02">
+
+**203.2 解。** $Jy=\mathbf1$、$Py=(-1,2,0,0)^{\mathsf T}$，故 $Cy=(2,-1,1,1)^{\mathsf T}$，尚有负坐标。再乘 $C$，坐标和为三，$P(Cy)=(-1,2,1,1)^{\mathsf T}$，得 $C^2y=(4,1,2,2)^{\mathsf T}$，全部非负。故 $y$ 可在阶段二由该秩向量表示，且各秩均不超过阶段二的块阶数九。
+
+</div>
+
+<div data-mb-solution="ch203-ex03-answer" data-mb-for="ch203-ex03">
+
+**203.3 解。** $F_3$ 有 $d=6,q=5$。第两层各秩一迹值为 $1/(6\cdot5^2)=1/150$，所以单块秩三的投影迹为 $3/150=1/50$。亦可写为 $(1/6)(3/25)$，而 $3/25\in\mathbb Z[1/5]$，确在 $(1/6)\mathbb Z[1/5]$ 中。
+
+</div>
+
+<div data-mb-solution="ch203-ex04-answer" data-mb-for="ch203-ex04">
+
+**203.4 解。** 两者迹均为 $1/4$，迹差零；K 类差为 $e_a-e_b$，是非零零和整数向量。因此不等价。若一个次等价于另一个，则部分等距元的值域投影不超过另一投影且两者迹相同，故差投影迹为零。此 AF 核上的归一迹忠实：它是第 199 章忠实 KMS 态的限制。故差投影必须为零，次等价升级为等价，矛盾。因此两者均不能次等价于对方，更不能严格次等价。
+
+</div>
+
+<div data-mb-solution="ch203-ex05-answer" data-mb-for="ch203-ex05">
+
+**203.5 解。** $F_3$ 的图代数 $K_0=\mathbb Z^3\oplus\mathbb Z/2$，整数向量 $\mathbf1$ 在余核中为单位类 $(0,\overline1)$。由 (203.5)，不论 $\mathbf1$ 来自阶段零还是 $C^{-1}\mathbf1$ 来自阶段一，所对应的秩向量均是 $\mathbf1$，因此两者在整个图代数中的像相同，均为 $(0,\overline1)$。然而在 AF 核中两者是不同有理坐标，迹值分别为一和 $1/5$，体现包含映射可识别原来不同的 K 类。
+
+</div>
+
+## 第二百零四章
+
+<div data-mb-solution="ch204-ex01-answer" data-mb-for="ch204-ex01">
+
+**204.1 解。** $d=4,q=3$。图路径初始投影为终点 $p_s$，迹态值（KMS 态值）为 $1/4$，故 $\|S_\lambda\Omega\|^2=\phi(S_\lambda^*S_\lambda)=1/4$。而值域投影权为 $1/(d q^2)=1/36$，故 $\|S_\lambda^*\Omega\|^2=1/36=3^{-2}/4$，恰为 (204.2) 在度数二时的值。
+
+</div>
+
+<div data-mb-solution="ch204-ex02-answer" data-mb-for="ch204-ex02">
+
+**204.2 解。** $F_3$ 的 $q=5$，所以 $J(x\Omega)=5^{3/2} x^*\Omega$。由 (204.2) $\|x^*\Omega\|^2=5^{-3}\|x\Omega\|^2$，故 $J$ 不改变向量范数。再应用 $J$ 时内向量 $x^*\Omega$ 度数为 $-3$，乘因子 $5^{-3/2}$ 并取伴随，与前因子相消且双重伴随恢复 $x$，得到 $x\Omega$。
+
+</div>
+
+<div data-mb-solution="ch204-ex03-answer" data-mb-for="ch204-ex03">
+
+**204.3 解。** 由定理 204.4 的计算，$R(a)(x\Omega)=q^{-(-2)/2}x a\Omega=qxa\Omega$。其 Hilbert 度数为 $1-2=-1$，所以在 $H_{-1}$；再左乘度数四的 $b$，得到 $q b x a\Omega\in H_3$（若乘积为零，仍属于该子空间）。
+
+</div>
+
+<div data-mb-solution="ch204-ex04-answer" data-mb-for="ch204-ex04">
+
+**204.4 解。** 各 $\eta_n$ 两两正交，因此 $\|\xi\|^2=\sum_{n\ge1}3^{-2n}<\infty$，确为 Hilbert 向量。$\Delta$ 在 $H_{-n}$ 上的特征值为 $3^n$，故定义域检验的和为 $\sum_{n\ge1}(3^n)^2 3^{-2n}=\sum_{n\ge1}1=\infty$，不在 $\operatorname{Dom}(\Delta)$。平方根的检验和为 $\sum_{n\ge1}3^n 3^{-2n}=\sum_{n\ge1}3^{-n}<\infty$，故在 $\operatorname{Dom}(\Delta^{1/2})$。
+
+</div>
+
+<div data-mb-solution="ch204-ex05-answer" data-mb-for="ch204-ex05">
+
+**204.5 解。** 当 $r=4$，$q=7$，模谱为 $\{7^k:k\in\mathbb Z\}\cup\{0\}$，最小正周期为 $2\pi/\log7$。在每个 $H_n$ 取单位向量 $\xi_n$（$n\to+\infty$），则 $\|\Delta\xi_n\|=7^{-n}\to0$。若存在有界逆，则 $1=\|\xi_n\|\le\|\Delta^{-1}\|\|\Delta\xi_n\|\to0$，矛盾。零不是特征值只说明核为零，不给出谱距零的正下界。
+
+</div>
+
+## 第二百零五章
+
+<div data-mb-solution="ch205-ex01-answer" data-mb-for="ch205-ex01">
+
+**205.1 解。** 对 $F_2$，$d=4,q=3$，边 $S_e$ 的初始投影为终点投影，态值 $1/4$；值域投影为长度一图路径投影，态值 $1/(d q)=1/12$。两者不同，故取中心化条件中的测试元 $y=S_e^*$ 即发现失败，所以 $S_e\notin M_{\widetilde\phi}$。
+
+</div>
+
+<div data-mb-solution="ch205-ex02-answer" data-mb-for="ch205-ex02">
+
+**205.2 解。** 周期作用为星自同态，所以 $\overline\alpha_t(xy)=e^{ikt}e^{-ikt}xy=xy$，同样 $\overline\alpha_t(yx)=yx$，二者属于固定代数 $N$。若 $k\ne0$，非零 $x,y$ 各自并非固定：可取 $t$ 使相位 $e^{ikt}\ne1$。因此两个乘积固定不推出两个因子固定；如果某因子本来为零，它当然固定，也不改变上述一般判据。
+
+</div>
+
+<div data-mb-solution="ch205-ex03-answer" data-mb-for="ch205-ex03">
+
+**205.3 解。** $F_3$ 给 $d=6,q=5$。第 3 层为六块 $M_{5^3}=M_{125}$，任一秩一投影迹为 $1/(d q^3)=1/(6\cdot125)=1/750$。六块全体秩一单位的权和为 $6\cdot125/750=1$，符合迹归一化。
+
+</div>
+
+<div data-mb-solution="ch205-ex04-answer" data-mb-for="ch205-ex04">
+
+**205.4 解。** 定义 $\tau_z(x)=\tau(zx)/\tau(z)$。中央性及忠实正规归一迹保证它是归一化正规迹。它在 AF 核 $\mathcal F$ 上的限制为归一化迹；定理 203.3 的唯一性在这里使用，给 $\tau_z|_{\mathcal F}=\tau|_{\mathcal F}$。再因两者正规且 $\mathcal F$ 在 $N$ 超弱稠密，故两者在 $N$ 全体一致。但 $\tau_z(z)=\tau(z^2)/\tau(z)=1$，而非平凡投影由迹忠实得 $0<\tau(z)<1$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch205-ex05-answer" data-mb-for="ch205-ex05">
+
+**205.5 解。** $h$ 的虚幂相互交换，故 $\sigma_s(h^{it})=h^{is}h^{it}h^{-is}=h^{it}$ 对所有 $s$，即 $h^{it}\in N$。若 $x\in N$，有 $\sigma_t(x)=x=h^{it}x h^{-it}$，故 $h^{it}x=xh^{it}$，所以 $h^{it}\in N'$。由 $N$ 因子，$N\cap N'=\mathbb C1$（在 $N'$ 取作用空间中的交换子），故 $h^{it}$ 只能为标量；标量不能产生非平凡共轭，因此模群恒等。这与已得的非零整数规范度数的模动态矛盾。
+
+</div>
+
+## 第二百零六章
+
+<div data-mb-solution="ch206-ex01-answer" data-mb-for="ch206-ex01">
+
+**206.1 解。** $v=S_{a,a}+S_{a^{-1},a^{-1}}+S_{b,b}+S_{b^{-1},b^{-1}}$，$p=p_{aa}+p_{a^{-1}a^{-1}}+p_{bb}+p_{b^{-1}b^{-1}}$。每个长度二柱权为 $1/(4\cdot3)=1/12$，所以 $\tau_\mathcal F(p)=4/12=1/3$，而 $\tau_\mathcal F(1-p)=2/3$，与 $v$ 的值域真小于单位一致。
+
+</div>
+
+<div data-mb-solution="ch206-ex02-answer" data-mb-for="ch206-ex02">
+
+**206.2 解。** $F_3$ 中 $q=5$，由 $\tau_\mathcal F(p_n)=q^{-n}$，三项迹为 $1/5,1/25,1/125$。因 $p_3\le p_1$，其差为投影，迹为 $1/5-1/125=24/125$。
+
+</div>
+
+<div data-mb-solution="ch206-ex03-answer" data-mb-for="ch206-ex03">
+
+**206.3 解。** 取 $a=xv^{*3}$，度数为零，属于 $\mathcal F$；有 $a v^3=x$，且 $a p_3=xv^{*3}v^3v^{*3}=a$。若另有 $b p_3=b$ 且 $b v^3=x$，右乘 $v^{*3}$ 得 $b=b p_3=xv^{*3}=a$，故在这条支撑限制下唯一。
+
+</div>
+
+<div data-mb-solution="ch206-ex04-answer" data-mb-for="ch206-ex04">
+
+**206.4 解。** 在 $\lambda$ 起点 $a$ 添加自环 $(a,a)$，新路径为 $(a,a)(a,b)$；在 $\kappa$ 起点 $b$ 添加自环 $(b,b)$，新路径为 $(b,b)(b,b)$。由 (206.4)，$\theta(S_\lambda S_\kappa^*)$ 为这两新路径部分等距元的第一个乘第二个伴随。两新路径终点均为 $b$，长度均为二，所以矩阵单位在规范度数零、$\mathcal F_2$ 的终点 $b$ 块内。
+
+</div>
+
+<div data-mb-solution="ch206-ex05-answer" data-mb-for="ch206-ex05">
+
+**206.5 解。** $F_2$ 中 $C^{-1}e_a=-e_{a^{-1}}+\mathbf1/3$，故其坐标和为 $-1+4/3=1/3$，迹为 $(1/3)/4=1/12$，等于原 $e_a$ 迹 $1/4$ 的三分之一。又 $C^{-1}\mathbf1=\mathbf1/3$，其迹为 $1/3$，恰是原单位迹一的三分之一。
+
+</div>
+
+## 第二百零七章
+
+<div data-mb-solution="ch207-ex01-answer" data-mb-for="ch207-ex01">
+
+**207.1 解。** $q=3$，根据迹定义，三个阶段单位迹分别为 $1,3,9$。因 $e_0\le e_2$，差投影的迹为 $9-1=8$。又 $\beta(e_2)=e_1$，其迹为三，等于 $e_2$ 迹九乘 $1/3$，核对了尺度关系。
+
+</div>
+
+<div data-mb-solution="ch207-ex02-answer" data-mb-for="ch207-ex02">
+
+**207.2 解。** 由 (207.2)，$\beta\beta^{-1}(\iota_n(a))=\beta(\iota_{n+1}(a))=\iota_{n+1}(\theta(a))=\iota_n(a)$；反向 $\beta^{-1}\beta(\iota_n(a))=\beta^{-1}(\iota_n(\theta(a)))=\iota_{n+1}(\theta(a))=\iota_n(a)$。原角同态缺少含幺逆，而在扩张中可进入较后阶段恢复原像，通过归纳极限关系得到真正的双向移位。
+
+</div>
+
+<div data-mb-solution="ch207-ex03-answer" data-mb-for="ch207-ex03">
+
+**207.3 解。** $w$ 在角中为初始投影 $e$ 的等距元，故 $w^{*n}w^n=e$；又 $w^n=U^n e$，所以 $w^n w^{*n}=\beta^n(e)=\iota_0(v^n v^{*n})=\iota_0(p_n)$。在 $eDe=\iota_0(\mathcal F)$ 的归一迹 $t_0$ 下，该投影迹为 $q^{-n}$，与原 AF 核的序列一致。
+
+</div>
+
+<div data-mb-solution="ch207-ex04-answer" data-mb-for="ch207-ex04">
+
+**207.4 解。** 四自环之和对应原 $v=\sum_s S_{s,s}$，故
+$$
+\sum_s T_{s,s}=\iota_0(vv^*)w=\iota_0(p)w=w.
+$$
+而由定理 207.6 的关系计算，$T_{s,s}^*T_{t,t}=\iota_0(S_{s,s}^*S_{t,t})$。若 $s\ne t$，不同边的部分等距元给零；若 $s=t$，初始投影为 $p_s$，故值为 $\iota_0(p_s)$。
+
+</div>
+
+<div data-mb-solution="ch207-ex05-answer" data-mb-for="ch207-ex05">
+
+**207.5 解。** 群酉元 $U$ 为 $L$ 的乘子，闭双边理想在乘子左右乘下保持，所以 $U^{-n}e_0 U^n=e_n\in J$。每个 $\iota_n(a)=e_n\iota_n(a)e_n$ 属于 $J$，故所有阶段像在 $J$ 中；取范数闭包得 $D\subseteq J$。于是任意 $aU^k$（$a\in D$）由乘子保持仍属 $J$。有限和范数稠密于 $L$，故 $J$ 包含 $L$ 全部，得满角投影条件。
+
+</div>
+
+## 第二百零八章
+
+<div data-mb-solution="ch208-ex01-answer" data-mb-for="ch208-ex01">
+
+**208.1 解。** $(fu_g)(h u_{g^{-1}})=f\gamma_g(h)$ 属系数代数，所以迹为 $\int f(x)h(g^{-1}x)\,d\mu(x)$。由 $x=gy$ 的保测换元，这等于 $\int f(gy)h(y)\,d\mu(y)=\int h\,\gamma_{g^{-1}}(f)\,d\mu$。而交换后乘积正是 $h\gamma_{g^{-1}}(f)$，故迹值相等。
+
+</div>
+
+<div data-mb-solution="ch208-ex02-answer" data-mb-for="ch208-ex02">
+
+**208.2 解。** $\widehat x(0)=f_0$、$\widehat x(1)=0$、$\widehat x(2)=f_2$。在加法群中 (208.1) 使用群指标 $i-j$，所以 $(3,1)$ 块为 $\pi_0(\gamma_{-3}(f_2))$。$(0,1)$ 的指标为 $-1$，该系数零，故块为零。
+
+</div>
+
+<div data-mb-solution="ch208-ex03-answer" data-mb-for="ch208-ex03">
+
+**208.3 解。** 平凡作用即 $\gamma_g(a)=a$ 对所有 $a\in A$，协变关系于是给 $u_g a=a u_g$。然而非单位 $g$ 的单位 Fourier 系数为零，即 $E_A(u_g)=0$；若 $u_g\in A$ 应由期望固定，推出 $u_g=0$，与它是酉元矛盾。所以不在 $A$，这也反映作用非本质自由时对角不极大交换。
+
+</div>
+
+<div data-mb-solution="ch208-ex04-answer" data-mb-for="ch208-ex04">
+
+**208.4 解。** $p=\mathbf1_Y\in A$ 为投影，群不变性给 $\gamma_g(p)=p$，因此它与所有 $u_g$ 交换，也与 $A$ 交换。两类生成元弱闭生成 $M$，故 $p\in Z(M)$。因 $0<\mu(Y)<1$，它既不是零也不是单位，所以中心非标量，$M$ 不为因子。定理 208.4 进一步表明本质自由时全部中心就是这种不变函数代数。
+
+</div>
+
+<div data-mb-solution="ch208-ex05-answer" data-mb-for="ch208-ex05">
+
+**208.5 解。** 左乘若固定任一点 $h$，即 $gh=h$ 则 $g=e$，故自由；作用传递，均匀测度下不变集只能为空或全体，故遍历。记 $p_s=\mathbf1_{\{s\}}$，令
+$$
+E_{s,t}=p_s u_{s t^{-1}}p_t .
+$$
+因 $u_{s t^{-1}}p_tu_{s t^{-1}}^*=p_s$，这为部分等距元，$E_{s,t}^*=E_{t,s}$。正交单点投影与协变式给 $E_{s,t}E_{v,w}=0$ 若 $t\ne v$，而 $t=v$ 时恰为 $E_{s,w}$。这些非零矩阵单位的和 $\sum_s E_{s,s}=1$，且 $p_s=E_{s,s}$、$u_g=\sum_t E_{gt,t}$，所以生成整个交叉积，得 $M_{|G|}(\mathbb C)$。这是有限原子空间，未满足定理 208.4 的无原子假设，因此不矛盾。
+
+</div>
+
+## 第二百零九章
+
+<div data-mb-solution="ch209-ex01-answer" data-mb-for="ch209-ex01">
+
+**209.1 解。** 三个坐标不同且独立，概率 $p(1-p)p=p^2(1-p)$。移位 $g=3$ 的原像事件要求 $(3x)_0=x_{-3}=1$、$(3x)_2=x_{-1}=0$、$(3x)_5=x_2=1$，仍是三个不同坐标且分布相同，故概率不变。
+
+</div>
+
+<div data-mb-solution="ch209-ex02-answer" data-mb-for="ch209-ex02">
+
+**209.2 解。** 每对坐标指标相等的概率为 $(1/2)^2+(1/2)^2=1/2$。十个不交坐标对的事件独立，故全部相等的概率为 $2^{-10}=1/1024$。固定点事件必须满足这些相等条件，故概率至多 $1/1024$；可选择任意更多不交对，极限给零。
+
+</div>
+
+<div data-mb-solution="ch209-ex03-answer" data-mb-for="ch209-ex03">
+
+**209.3 解。** 加法群中例外集合是 $F-E=\{s-t:s\in F,t\in E\}$。计算得 $\{0,-2,1,-1,4,2\}=\{-2,-1,0,1,2,4\}$。当 $g$ 不在其中，$F\cap(g+E)=\varnothing$，两个函数各自依赖的坐标独立，故 $\langle f,\gamma_g(h)\rangle=\overline{\int f}\int h$ 精确成立，而不仅近似成立。
+
+</div>
+
+<div data-mb-solution="ch209-ex04-answer" data-mb-for="ch209-ex04">
+
+**209.4 解。** 设 $\chi=\mathbf1_{\{x_e=1\}}$，则 $\tau(f)=p-p=0$，$\tau(f^2)=\mathbb E[(\chi-p)^2]=p-p^2=p(1-p)$。对 $g\ne e$，协变关系给 $u_gfu_g^*=\mathbf1_{\{x_g=1\}}-p$，它与原 $f$ 依赖两个不同坐标，因而独立，且均值都为零。故 $\tau(fu_gfu_g^*)=0$。
+
+</div>
+
+<div data-mb-solution="ch209-ex05-answer" data-mb-for="ch209-ex05">
+
+**209.5 解。** $F_2$ 可数无限，二值均匀概率底空间非平凡，由定理 209.7，
+$$
+L^\infty(\{0,1\}^{F_2},(\tfrac12,\tfrac12)^{\otimes F_2})\rtimes F_2
+$$
+为 II$_1$ 因子，正规归一迹在有限 Fourier 和上取单位群系数的乘积概率积分，函数代数 $L^\infty(\{0,1\}^{F_2})$（使用该测度）是其 Cartan 对角。这里使用的是另一个概率保测作用（坐标置换保持乘积概率），而非自由群边界动作；普通群可和性也不是定理 208.4 或 209.7 的前提。因此自由群本身不可和、边界没有不变概率，与这个 Bernoulli 构造完全不冲突。
+
+</div>
+
+## 第二百一十章
+
+<div data-mb-solution="ch210-ex01-answer" data-mb-for="ch210-ex01">
+
+**210.1 解。** $A_1,A_3,A_6$ 分别要求 $(x_0,x_1)=(1,0)$、$(x_0,\ldots,x_3)=(1,0,0,0)$、$(x_0,\ldots,x_6)=(1,0,0,0,0,0,0)$。均匀独立坐标给概率 $1/4,1/16,1/128$。因 $A_6\subset A_3$，差集质量 $1/16-1/128=7/128$。
+
+</div>
+
+<div data-mb-solution="ch210-ex02-answer" data-mb-for="ch210-ex02">
+
+**210.2 解。** 三次分别检查坐标 $\{0,1,2\}$、$\{-3,-2,-1\}$、$\{-6,-5,-4\}$。这些集合互不交，所以事件独立。各标记出现概率 $2^{-3}=1/8$，故三次均不发生的概率为 $(7/8)^3=343/512$。
+
+</div>
+
+<div data-mb-solution="ch210-ex03-answer" data-mb-for="ch210-ex03">
+
+**210.3 解。** 时间零位于半开段 $[-2,3)$，包含 $-2,-1,0,1,2$ 五个点。时间三恰为右边下一段起点，属 $[3,9)$，包含 $3,4,5,6,7,8$ 六个点。边 $(2,3)$ 跨越标记，故不在同一关系类；$(3,4)$ 保留在后一段中，故在 $R_l$ 内。
+
+</div>
+
+<div data-mb-solution="ch210-ex04-answer" data-mb-for="ch210-ex04">
+
+**210.4 解。** 当前完整段大小 $2+3+2=7$。若 $N_l=5$，它是过长段，保留原有 $2,3,2$ 三个连续细段；若 $N_l=8$，大小七不超过阈值，将三段合并成一个大小七的新段。两种情况下每一旧段完整地包含在某个新段，故均不拆开旧类。
+
+</div>
+
+<div data-mb-solution="ch210-ex05-answer" data-mb-for="ch210-ex05">
+
+**210.5 解。** 取 $l=4$，遗漏上界为 $2^{-5}+2^{-4}=3/32$。塔质量公式给 $\mu(B_{l,1})+2\mu(B_{l,2})=1$，所以长度一的塔底质量为 $1-2/3=1/3$。
+
+</div>
+
+## 第二百一十一章
+
+<div data-mb-solution="ch211-ex01-answer" data-mb-for="ch211-ex01">
+
+**211.1 解。** 省略层级与塔长标号，按 (211.2)，$E_{20}E_{01}=E_{21}$（系数都为底点单位指标）。伴随 $E_{20}^*=E_{02}$，再乘 $E_{02}E_{20}=E_{00}$，即第零层投影 $1_B$。这些正是三阶矩阵单位的标准关系。
+
+</div>
+
+<div data-mb-solution="ch211-ex02-answer" data-mb-for="ch211-ex02">
+
+**211.2 解。** 保测性使每层 $T^iB$ 测度都为 $1/10$，故各层投影迹值为 $1/10$；四层不交，整塔单位迹为 $4/10=2/5$。若底划分两个正测度部分 $D_1,D_2$，则两组 $E_{ij}(1_{D_1})$、$E_{ij}(1_{D_2})$ 各构成四阶矩阵单位，且不同底部分的矩阵乘积为零，所以生成两个正交的 $M_4$ 块。
+
+</div>
+
+<div data-mb-solution="ch211-ex03-answer" data-mb-for="ch211-ex03">
+
+**211.3 解。** 采用层号从零开始的矩阵顺序：长度一塔上局部移位为零；长度二塔上为
+$$
+\begin{pmatrix}0&0\\1&0\end{pmatrix};
+$$
+长度三塔上为
+$$
+\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix}.
+$$
+每塔的最后一层均被送零，且每个非空塔都有最后一层，因此 $u_l$ 在这些块不是酉元。它只是初始投影为非最后层并集、值域投影为非第一层并集的部分等距元。
+
+</div>
+
+<div data-mb-solution="ch211-ex04-answer" data-mb-for="ch211-ex04">
+
+**211.4 解。** 当 $l=6$，遗漏测度上界为 $2^{-7}+2^{-6}=3/128$，所以 $\|u-u_l\|_2\le\sqrt{3/128}$。但 $u-u_l=u(1-1_{C_l})$ 为酉元与投影的乘积，若补集非零，其算子范数仍为一（若补集为零，范数为零）。因此平方范数趋零并不意味着算子范数也由这个界控制。
+
+</div>
+
+<div data-mb-solution="ch211-ex05-answer" data-mb-for="ch211-ex05">
+
+**211.5 解。** 全部有限坐标柱指标生成函数 $\sigma$ 代数，作为乘法算子它们的 von Neumann 闭生成即整个 $A$。局部移位 $u_l$ 否则只在截断段内移动，但有界且强趋向群酉元 $u$，所以弱闭生成代数还含有 $u$ 和它的所有整数幂。按群测度空间定义，$A$ 与 $u$ 共同弱闭生成 $M$，故这些有限维代数的并强稠密。若只得到对角柱指标，闭生成只有交换的 $A$，而 $u$ 不在其中（其非单位 Fourier 指标导致 $E_A(u)=0$），故不足以恢复非交换的 $M$。
+
+</div>

@@ -201,6 +201,22 @@
 193. [uniform Roe 代数的核性与自由群缩减代数的正合性](193_uniform_roe_nuclearity_free_group_exactness.md)
 194. [自由群的无穷约化字边界与拓扑可和作用](194_free_group_boundary_action_topological_amenability.md)
 195. [拓扑可和作用的缩减交叉积及完全正矩阵逼近](195_topologically_amenable_action_nuclear_crossed_product.md)
+196. [自由群边界交叉积与不回溯字图的 Cuntz–Krieger 关系](196_free_boundary_crossed_product_graph_ck_relations.md)
+197. [自由群边界图代数的 K 群与单位元标记](197_free_boundary_graph_k_theory_unit_class.md)
+198. [自由群边界的均匀柱测度与 Busemann 余循环](198_free_boundary_uniform_measure_busemann_cocycle.md)
+199. [边界交叉积的规范动力学、唯一 KMS 态与群迹](199_free_boundary_gauge_dynamics_unique_kms_state.md)
+200. [自由群边界的南北动力学、极小性与拓扑自由性](200_free_group_boundary_north_south_minimal_topologically_free.md)
+201. [变换缩减交叉积中的 Cartan 对角与理想相交](201_transformation_crossed_product_cartan_diagonal_ideal_intersection.md)
+202. [自由群边界图的规范 AF 核与显式维数群](202_boundary_graph_gauge_af_core_bratteli_dimension_group.md)
+203. [AF 核的正锥、唯一迹与投影比较](203_boundary_af_core_order_trace_projection_comparison.md)
+204. [边界 KMS 态的 GNS 分次与离散模算子](204_boundary_kms_gns_modular_operator_spectral_grading.md)
+205. [边界 KMS 弱闭代数的超有限中心化子与 III 型障碍](205_boundary_kms_von_neumann_centralizer_factor_type_iii.md)
+206. [边界图的度数一等距元与 AF 角自同态](206_boundary_degree_one_isometry_af_corner_endomorphism.md)
+207. [边界 AF 核的尺度扩张与离散交叉积满角](207_boundary_af_dilation_trace_scaling_crossed_product_corner.md)
+208. [概率保测作用的群测度空间与 II 型因子构造](208_pmp_group_measure_space_cartan_ii1_factors.md)
+209. [Bernoulli 移位的本质自由、混合与群测度空间例子](209_bernoulli_shift_free_mixing_group_measure_space_examples.md)
+210. [整数 Bernoulli 移位的稀有标记与嵌套有限轨道切分](210_bernoulli_z_marker_finite_orbit_segments.md)
+211. [整数 Bernoulli 群测度空间的递增有限矩阵逼近](211_bernoulli_z_hyperfinite_factor_nested_matrix_approximations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -387,3 +403,19 @@ Fock 创建消去与保持算子累积量模型，紧支撑自由无限可分的
 第一百九十二至一百九十三章构造树向无穷远射线的性质 A 与有限传播 Schur 逼近，再由局部统一矩阵块乘积的完全正矩阵逼近给 uniform Roe 核性、最小张量理想交及自由群缩减代数正合非核。
 
 第一百九十四至一百九十五章从无穷约化字边界与前缀概率均值证明自由群拓扑可和作用，说明其不具不变概率；再由正规表示有限坐标压缩、平方根回程和连续函数矩阵逼近证明紧空间缩减交叉积核性。
+
+第一百九十六至一百九十七章由边界首字母部分等距元及长度二柱图关系识别不回溯图 Cuntz–Krieger 代数，证明简单纯无限性并计算其整数核余核、K 群挠子与单位元类。
+
+第一百九十八至一百九十九章构造自由群均匀柱概率、Busemann 余循环与拟不变密度，推导交叉积规范动力学 Fourier 公式及唯一临界 KMS 态，并以 Radon–Nikodym 相消直接核对 KMS 和群迹。
+
+第二百至二百零一章证明自由群边界南北动力学、两个固定点及极小拓扑自由性，再由缩减交叉积 Fourier 系数与忠实期望建立 Cartan 对角及局部压缩理想交/简单性。
+
+第二百零二至二百零三章计算不回溯图规范 AF 核的等阶Bratteli矩阵及显式维数群，刻画正锥、唯一迹、迹值群、投影比较与整体图代数K群映射。
+
+第二百零四至二百零五章由整数规范分次及KMS伴随伸缩构造GNS反酉、离散模算子与周期，证明AF强闭模中心化子为超有限II1因子并以密度内实现反证整体III型。
+
+第二百零六至二百零七章构造规范度数一等距元、AF真角同态与维数群逆连接作用，继而作非含幺AF归纳扩张、迹尺度自同构及其离散交叉积的显式满角图代数实现。
+
+第二百零八至二百零九章建立概率保测群测度空间的忠实正规规范迹、可测Cartan与II1因子判据，再构造任意无限群Bernoulli移位的无原子、本质自由、混合遍历和交叉矩。
+
+第二百一十至二百一十一章从整数Bernoulli稀有标记构造嵌套有界轨道段及可测塔，建立塔矩阵单位、相容底分区精修与递增有限维强逼近，构造证明超有限II1。
