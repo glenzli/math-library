@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 191 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 199 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -98,6 +98,7 @@
 - [谱数值方法](spectral-numerical-methods/)
 - [不确定性量化](uncertainty-quantification/README.md)
 - [验证数值计算](verified-numerics/README.md)
+- [外推与收敛加速](msc-65-extrapolation-and-convergence-acceleration/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -215,6 +216,8 @@
 - [计算机科学的数学基础](mathematical-computer-science/README.md)
 - [图上扩散的数学](graph-diffusion-mathematics/README.md)
 - [项重写理论](term-rewriting-theory/README.md)
+- [擦除纠正码](msc-94-erasure-correcting-codes/README.md)
+- [关系数据的数学基础](msc-68-relational-data-theory/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -238,6 +241,8 @@
 - [形状优化](shape-optimization/README.md)
 - [随机控制](stochastic-control/README.md)
 - [变分不等式](variational-inequalities/README.md)
+- [社会选择与投票的数学](msc-91-social-choice-and-voting/README.md)
+- [离散切换动力系统](msc-93-switched-dynamical-systems/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -266,6 +271,8 @@
 - [偏振光学](polarization-optics/README.md)
 - [散射理论](scattering-theory/README.md)
 - [软物质数学](soft-matter-mathematics/README.md)
+- [反平面断裂力学的数学](msc-74-mathematical-fracture-mechanics/README.md)
+- [恒星结构的数学](msc-85-stellar-structure/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -282,3 +289,4 @@
 - [晶体对称性的数学](mathematics-of-crystal-symmetry/README.md)
 - [音乐的数学](mathematics-of-music/README.md)
 - [潮汐的数学](mathematics-of-tides/README.md)
+- [地下水流动的数学](msc-86-groundwater-flow/README.md)

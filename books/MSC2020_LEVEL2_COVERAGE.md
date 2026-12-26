@@ -55,26 +55,26 @@
 | 58 | — | 58A | — | 58B, 58C, 58D, 58E, 58H, 58J, 58K, 58Z |
 | 60 | 60B, 60C, 60D, 60G, 60H, 60J, 60K | 60A, 60B, 60E, 60F, 60L | 60F | — |
 | 62 | 62B, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62R | 62C, 62E, 62F, 62J | — | 62A, 62P, 62Q |
-| 65 | — | 65D, 65F, 65G, 65L | 65F | 65A, 65B, 65C, 65E, 65H, 65J, 65K, 65M, 65N, 65P, 65Q, 65R, 65S, 65T, 65Y, 65Z |
-| 68 | — | 68Q | — | 68M, 68N, 68P, 68R, 68T, 68U, 68V, 68W |
-| 70 | — | 70B, 70H, 70J | — | 70A, 70C, 70E, 70F, 70G, 70K, 70L, 70M, 70P, 70Q, 70S |
-| 74 | — | 74A | — | 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74K, 74L, 74M, 74N, 74P, 74Q, 74R, 74S |
+| 65 | — | 65B, 65D, 65F, 65G, 65L | 65F | 65A, 65C, 65E, 65H, 65J, 65K, 65M, 65N, 65P, 65Q, 65R, 65S, 65T, 65Y, 65Z |
+| 68 | — | 68P, 68Q | — | 68M, 68N, 68R, 68T, 68U, 68V, 68W |
+| 70 | 70E | 70B, 70H, 70J | — | 70A, 70C, 70F, 70G, 70K, 70L, 70M, 70P, 70Q, 70S |
+| 74 | 74K | 74A, 74R | — | 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74L, 74M, 74N, 74P, 74Q, 74S |
 | 76 | — | 76A, 76B | — | 76D, 76E, 76F, 76G, 76H, 76J, 76K, 76L, 76M, 76N, 76P, 76Q, 76R, 76S, 76T, 76U, 76V, 76W, 76X, 76Y, 76Z |
 | 78 | — | 78A | — | 78M |
-| 80 | — | — | — | 80A, 80M |
+| 80 | 80A | — | — | 80M |
 | 81 | — | 81P | — | 81Q, 81R, 81S, 81T, 81U, 81V |
 | 82 | — | 82B | — | 82C, 82D, 82M |
 | 83 | — | — | — | 83A, 83B, 83C, 83D, 83E, 83F |
-| 85 | — | — | — | 85A |
-| 86 | — | — | — | 86A |
+| 85 | — | 85A | — | — |
+| 86 | — | 86A | — | — |
 | 90 | — | 90C | 90C | 90B |
-| 91 | — | 91A | — | 91B, 91C, 91D, 91E, 91F, 91G |
-| 92 | — | — | — | 92B, 92C, 92D, 92E, 92F |
-| 93 | — | 93B | — | 93A, 93C, 93D, 93E |
-| 94 | — | 94A | — | 94B, 94C, 94D |
+| 91 | — | 91A, 91B | — | 91C, 91D, 91E, 91F, 91G |
+| 92 | 92D | — | — | 92B, 92C, 92E, 92F |
+| 93 | — | 93B, 93C, 93D | — | 93A, 93E |
+| 94 | — | 94A, 94B | — | 94C, 94D |
 | 97 | — | — | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
 
-全表唯一代码 534；已有入口 76，新正文章入口 78，新研究导读入口 12（可能交叉）。尚未定位入口 386。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。本日14:45 概率与统计池核实16项原有正文入口，并新增4册首批入口（其中62J原有入口，60B同时有既有与新增材料），仍不代表整类全部完成。未定位须继续查书或安排新章。
+全表唯一代码 534；已有入口 80，新正文章入口 87，新研究导读入口 12（可能交叉）。尚未定位入口 373。2026-12-26 定点复核确认 05B、05E、46L 已有正文，仅补登记入口；未完成全表重审，统计不代表整类完成或 Lean 形式化。本日14:45 概率与统计池核实16项原有正文入口，并新增4册首批入口（其中62J原有入口，60B同时有既有与新增材料），仍不代表整类全部完成。14:55 再核实4项既有正文入口、8册新教材首批9个分类入口，均不代表整类完成。未定位须继续查书或安排新章。
 
 ## 具体章证据
 
@@ -210,24 +210,37 @@
 | 62M | [时间序列基础](time-series-analysis/01_introduction_to_time_series_analysis.md) | — | — |
 | 62N | [右删失与乘积极限](survival-analysis/01_introduction_to_survival_analysis.md) | — | — |
 | 62R | [有限点云连通分支条形码](statistical-topology/01_statistical_topology_foundations.md) | — | — |
+| 65B | — | [Richardson 外推和误差展开](msc-65-extrapolation-and-convergence-acceleration/01_richardson_and_error_expansions.md) | — |
 | 65D | — | [Lagrange 插值和余项估计](numerical-analysis/03_interpolation_and_error.md) | — |
 | 65F | — | [三角分解与残差误差界](numerical-analysis/05_linear_systems_factorization_and_residuals.md) | [数值秩的随机估计](linear-algebra/FRONTIER.md) |
 | 65G | — | [相对误差与条件数](numerical-analysis/01_errors_and_conditioning.md) | — |
 | 65L | — | [显式中点法全局误差](differential-equations-and-computation/07_midpoint_time_stepping_and_error.md) | — |
+| 68P | — | [有限关系与查询](msc-68-relational-data-theory/01_finite_relations_and_queries.md) | — |
 | 68Q | — | [有限字和确定自动机的形式语言](mathematical-computer-science/01_finite_words_and_automata.md) | — |
 | 70B | — | [一维位置、速度、加速度](classical-mechanics/01_motion_and_energy.md) | — |
+| 70E | [自由刚体与主轴稳定性](classical-mechanics/13_euler_top_and_principal_axis_stability.md) | — | — |
 | 70H | — | [驻轨和 Lagrange 方程](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) | — |
 | 70J | — | [理想谐振子初值解](classical-mechanics/01_motion_and_energy.md) | — |
 | 74A | — | [小应变、形变梯度和刚体运动](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) | — |
+| 74K | [Kirchhoff–Love 薄板能量与边界](mathematical-elasticity/32_kirchhoff_love_plate_energy_and_natural_boundaries.md) | — | — |
+| 74R | — | [反平面裂纹尖端场](msc-74-mathematical-fracture-mechanics/01_antiplane_crack_tip_fields.md) | — |
 | 76A | — | [固定矩形守恒、连续性方程与速度散度](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
 | 76B | — | [常正密度的不可压缩质量守恒先修](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
 | 78A | — | [光程极小与平面界面折射](mathematical-optics/01_optical_paths_and_refraction.md) | — |
+| 80A | [一相 Stefan 熔化和潜热平衡](mathematical-thermodynamics/27_one_phase_stefan_melting_and_latent_heat_balance.md) | — | — |
 | 81P | — | [有限维状态及正交测量的数学基础](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md) | — |
 | 82B | — | [有限 Gibbs 分布与配分函数](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md) | — |
+| 85A | — | [球对称质量与静水平衡](msc-85-stellar-structure/01_spherical_mass_and_hydrostatic_equilibrium.md) | — |
+| 86A | — | [水头与 Darcy 流动](msc-86-groundwater-flow/01_hydraulic_head_and_darcy_flow.md) | — |
 | 90C | — | [凸次梯度、最优性与求和条件](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md) | [光滑凸优化步长研究](optimization-and-variational-methods/FRONTIER.md) |
 | 91A | — | [有限零和博弈及 minimax 定理](mathematical-game-theory/01_finite_zero_sum_games.md) | — |
+| 91B | — | [位置计分规则](msc-91-social-choice-and-voting/01_positional_scoring.md) | — |
+| 92D | [中性 Wright–Fisher 漂变和固定](mathematical-biology/19_neutral_wright_fisher_drift_and_fixation.md) | — | — |
 | 93B | — | [离散线性状态可达性](mathematical-control/01_linear_state_models_and_reachability.md) | — |
+| 93C | — | [离散切换与乘积增长](msc-93-switched-dynamical-systems/01_discrete_switching_and_product_growth.md) | — |
+| 93D | — | [公共范数与二次 Lyapunov 函数](msc-93-switched-dynamical-systems/02_common_norms_and_quadratic_lyapunov_functions.md) | — |
 | 94A | — | [熵的链式法则与有限条件独立](information-theory/03_chain_rules_and_finite_markov_relations.md) | — |
+| 94B | — | [坐标投影与码距](msc-94-erasure-correcting-codes/01_coordinate_projections_and_distance.md) | — |
 
 ## 已细化的首轮写作单位
 

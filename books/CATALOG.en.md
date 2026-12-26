@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 191 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 199 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -98,6 +98,7 @@ This catalog lists 191 textbooks in 16 subject groups. Volumes within a series a
 - [Spectral Numerical Methods](spectral-numerical-methods/)
 - [Uncertainty Quantification](uncertainty-quantification/README.md)
 - [Verified Numerical Computation](verified-numerics/README.md)
+- [Extrapolation and Convergence Acceleration](msc-65-extrapolation-and-convergence-acceleration/README.md)
 
 <a name="analysis-foundations"></a>
 
@@ -215,6 +216,8 @@ This catalog lists 191 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematical Foundations of Computer Science](mathematical-computer-science/README.md)
 - [Mathematics of Diffusion on Graphs](graph-diffusion-mathematics/README.md)
 - [Term Rewriting Theory](term-rewriting-theory/README.md)
+- [Erasure-Correcting Codes](msc-94-erasure-correcting-codes/README.md)
+- [Mathematical Foundations of Relational Data](msc-68-relational-data-theory/README.md)
 
 <a name="optimization-and-decisions"></a>
 
@@ -238,6 +241,8 @@ This catalog lists 191 textbooks in 16 subject groups. Volumes within a series a
 - [Shape Optimization](shape-optimization/README.md)
 - [Stochastic Control](stochastic-control/README.md)
 - [Variational Inequalities](variational-inequalities/README.md)
+- [Mathematics of Social Choice and Voting](msc-91-social-choice-and-voting/README.md)
+- [Discrete Switched Dynamical Systems](msc-93-switched-dynamical-systems/README.md)
 
 <a name="mathematical-physics"></a>
 
@@ -266,6 +271,8 @@ This catalog lists 191 textbooks in 16 subject groups. Volumes within a series a
 - [Polarization Optics](polarization-optics/README.md)
 - [Scattering Theory](scattering-theory/README.md)
 - [Mathematics of Soft Matter](soft-matter-mathematics/README.md)
+- [Mathematics of Antiplane Fracture Mechanics](msc-74-mathematical-fracture-mechanics/README.md)
+- [Mathematics of Stellar Structure](msc-85-stellar-structure/README.md)
 
 <a name="applied-modeling"></a>
 
@@ -282,3 +289,4 @@ This catalog lists 191 textbooks in 16 subject groups. Volumes within a series a
 - [Mathematics of Crystal Symmetry](mathematics-of-crystal-symmetry/README.md)
 - [Mathematics of Music](mathematics-of-music/README.md)
 - [Mathematics of Tides](mathematics-of-tides/README.md)
+- [Mathematics of Groundwater Flow](msc-86-groundwater-flow/README.md)
