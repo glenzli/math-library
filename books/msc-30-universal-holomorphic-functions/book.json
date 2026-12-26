@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-30-universal-holomorphic-functions",
+  "title": "万有全纯函数与 Taylor 级数",
+  "description": "用圆盘上的多项式逼近和 Baire 定理建立整函数平移的万有性与圆盘外的万有 Taylor 逼近。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "universal-entire-translations",
+      "file": "01_universal_entire_translations.md",
+      "title": "第一章　沿固定方向平移，能看见多少整函数"
+    },
+    {
+      "id": "universal-taylor-series",
+      "file": "02_universal_taylor_series.md",
+      "title": "第二章　Taylor 部分和到了圆盘外还能做什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
