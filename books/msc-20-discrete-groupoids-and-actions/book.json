@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-discrete-groupoids-and-actions",
+  "title": "离散群胚与作用",
+  "description": "从作用箭头读出轨道与对象群，构造连通群胚的骨架和集合值作用的重建及选择比较。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "discrete-groupoids-and-action-arrows", "file": "01_discrete_groupoids_and_action_arrows.md", "title": "第一章　从一个对象到另一个对象有几条箭头" },
+    { "id": "components-skeletons-and-set-actions", "file": "02_components_skeletons_and_set_actions.md", "title": "第二章　每个分支怎样由一个代表对象恢复" },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}
