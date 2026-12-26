@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "id": "msc-20-finite-semigroups-and-green-relations",
+  "title": "有限半群与 Green 关系",
+  "description": "由有限稳定性和全变换幺半群的像与核划分出发，构造最大子群及固定秩主因子的 Rees 坐标。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "目录"
+    },
+    {
+      "id": "principal-ideals-and-green-relations",
+      "file": "01_principal_ideals_and_green_relations.md",
+      "title": "第一章　从主理想读出半群的层次"
+    },
+    {
+      "id": "finite-transformations-and-rank",
+      "file": "02_finite_transformations_and_rank.md",
+      "title": "第二章　像、核划分与秩怎样决定变换的主理想"
+    },
+    {
+      "id": "maximal-subgroups-and-rees-coordinates",
+      "file": "03_maximal_subgroups_and_rees_coordinates.md",
+      "title": "第三章　局部置换群与固定秩的 Rees 坐标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
