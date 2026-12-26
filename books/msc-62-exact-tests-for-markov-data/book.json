@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-exact-tests-for-markov-data",
+  "title": "Markov 数据的精确检验",
+  "description": "固定二状态 Markov 轨迹的转移计数，以游程和递推建立精确条件检验。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "binary-markov-fibers",
+      "file": "01_binary_markov_fibers.md",
+      "title": "第一章　固定转移次数后，哪些路径还能出现"
+    },
+    {
+      "id": "exact-order-sensitive-tests",
+      "file": "02_exact_order_sensitive_tests.md",
+      "title": "第二章　怎样检验路径中的时间顺序"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-robust-parameter-design",
+  "title": "稳健参数设计",
+  "description": "从控制因子与噪声因子的交叉设计，推导条件均值、离散、目标损失和稳健设置的可辨识条件。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    {
+      "id": "crossed-control-noise-designs",
+      "file": "01_crossed_control_noise_designs.md",
+      "title": "第一章　把控制设置和噪声水平交叉起来"
+    },
+    {
+      "id": "moment-risk-and-robust-settings",
+      "file": "02_moment_risk_and_robust_settings.md",
+      "title": "第二章　噪声的协方差怎样改变最优设置"
+    },
+    { "id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答" }
+  ]
+}

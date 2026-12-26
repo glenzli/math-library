@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-environmental-detection-limits",
+  "title": "环境浓度的检出限",
+  "description": "从已知检出限的观测律进入左删失似然、尖锐均值识别和截断比较。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "detection-record-and-censored-likelihood",
+      "file": "01_detection_record_and_censored_likelihood.md",
+      "title": "第一章　低于检出限的样本留下了什么"
+    },
+    {
+      "id": "sharp-mean-bounds-and-truncation",
+      "file": "02_sharp_mean_bounds_and_truncation.md",
+      "title": "第二章　从不同检出限读出总体均值的边界"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

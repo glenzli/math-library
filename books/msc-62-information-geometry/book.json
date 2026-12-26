@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "msc-62-information-geometry",
+  "title": "有限统计模型的信息几何",
+  "description": "在有限正概率单纯形上证明 Fisher 距离，并以对数配分函数建立指数族的矩投影。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {"id": "contents", "file": "README.md"},
+    {"id": "fisher-metric-and-square-root-sphere", "file": "01_fisher_metric_and_square_root_sphere.md"},
+    {"id": "exponential-family-and-moment-projection", "file": "02_exponential_family_and_moment_projection.md"},
+    {"id": "solutions", "file": "SOLUTIONS.md", "title": "习题解答"}
+  ]
+}
