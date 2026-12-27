@@ -16,7 +16,7 @@
 | 05 | 05B, 05E | 05A, 05B, 05C, 05D | 05D | — |
 | 06 | 06C, 06D, 06E | 06A, 06B, 06D, 06F | — | — |
 | 08 | 08B, 08C | 08A, 08C | — | — |
-| 11 | 11G, 11H, 11L, 11T, 11U, 11Y, 11Z | 11A, 11B, 11C, 11D, 11E, 11F, 11J, 11K, 11M, 11N, 11P, 11R | — | 11S |
+| 11 | 11G, 11H, 11L, 11S, 11T, 11U, 11Y, 11Z | 11A, 11B, 11C, 11D, 11E, 11F, 11J, 11K, 11M, 11N, 11P, 11R | — | — |
 | 12 | 12E, 12F, 12G, 12L | 12D, 12G, 12H, 12J, 12K | — | — |
 | 13 | 13A, 13B, 13C, 13D, 13E, 13H, 13J, 13P | 13A, 13B, 13F, 13G, 13H, 13J, 13L, 13M, 13N, 13P | — | — |
 | 14 | 14A, 14B, 14C, 14D, 14E, 14F, 14G, 14H, 14J, 14K, 14L, 14M, 14N, 14Q, 14T | 14A, 14F, 14L, 14M, 14P, 14R | 14F | — |
@@ -27,11 +27,11 @@
 | 19 | 19B, 19E, 19F, 19G, 19J, 19K, 19L | 19A, 19C, 19D, 19M | — | — |
 | 20 | 20A, 20C, 20D, 20F, 20H, 20J, 20K | 20B, 20C, 20D, 20E, 20G, 20L, 20M, 20N, 20P | — | — |
 | 22 | 22A, 22B | 22A, 22C, 22D, 22E, 22F | — | — |
-| 26 | 26A, 26D | 26A, 26B, 26E | — | 26C |
+| 26 | 26A, 26C, 26D | 26A, 26B, 26E | — | — |
 | 28 | 28B, 28C | 28A, 28B, 28D, 28E | 28A | — |
 | 30 | 30B, 30C, 30D, 30E, 30F, 30H, 30J | 30A, 30G, 30K, 30L | — | — |
 | 31 | 31A, 31E | 31B, 31C, 31D, 31E | — | — |
-| 32 | 32C, 32G, 32J, 32L, 32Q, 32S, 32W | 32A, 32B, 32K, 32M, 32N, 32V | — | 32D, 32E, 32F, 32H, 32P, 32T, 32U |
+| 32 | 32C, 32D, 32E, 32F, 32G, 32H, 32J, 32L, 32Q, 32S, 32T, 32U, 32W | 32A, 32B, 32K, 32M, 32N, 32V | — | 32P |
 | 33 | 33C, 33E | 33B, 33D, 33F | — | — |
 | 34 | 34B, 34C, 34D, 34E, 34H, 34M | 34A, 34B, 34D, 34F, 34G, 34K, 34L, 34N | — | — |
 | 35 | 35A, 35B, 35C, 35D, 35E, 35F, 35J, 35P, 35R, 35S | 35G, 35H, 35K, 35L, 35M, 35N | 35Q | — |
@@ -74,7 +74,9 @@
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U | — | — |
 
-全表唯一代码 534；已有入口 273，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 13。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。另复核既有《数学相对论》第一章的 Minkowski 二次型、零线与 Lorentz 等距变换及五题解，按 51P05 和 83A 交叉标引已有章入口；仍须逐项补全。
+全表唯一代码 534；已有入口 281，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 5。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。另复核既有《数学相对论》第一章的 Minkowski 二次型、零线与 Lorentz 等距变换及五题解，按 51P05 和 83A 交叉标引已有章入口；仍须逐项补全。
+
+2026-12-27 补登记八个已存在且有明确章节证据的二级入口（11S、26C、32D/E/F/H/T/U），不新增正文，不代表整类完成；当前三个入口列的并集为 529/534。00B 属于会议论文集及文集分类，保留为未定位的资料类型而非强制新开数学学科教材；32P 仍缺直接已验收入口，76H/J/K 仍待范围判定。
 
 ## 具体章证据
 
@@ -119,6 +121,7 @@
 | 11N | — | [除数和的平均与基本渐近界](classical-number-theory/03_harmonic_sums_and_arithmetic_means.md) | — |
 | 11P | — | [第一章　用单位方格估计圆盘和扇形中的格点](msc-11-planar-lattice-point-counting/01_unit_cells_and_boundary_errors.md) | — |
 | 11R | — | [第一章　在二次数域中找出所有代数整数](msc-11-quadratic-number-fields-and-ideal-classes/01_quadratic_integers_and_integral_bases.md) | — |
+| 11S | [局部域的不同理想与低编号分歧群（11S15）](classical-number-theory/68_local_hilbert_different_cyclotomic_ramification_groups.md) | — | — |
 | 11T | [第一章　用极大理想分离有限交换环的局部因子](msc-13-finite-commutative-rings-and-local-decomposition/01_finite_rings_and_local_factors.md)；[第二章　用一个生成元读出局部环的理想层](msc-13-finite-commutative-rings-and-local-decomposition/02_finite_chain_rings_and_ideal_layers.md) | — | — |
 | 11U | [第六十三章　只剩加法时，怎样把一个整数存在量词化成有限余数测试](model-theory/63_presburger_quantifier_elimination_and_residue_tests.md) | — | — |
 | 11Y | [第三十九章　无理旋转的区间访问频率，怎样通过连分数分母得到有限时间误差](dynamical-systems/39_continued_fraction_blocks_and_uniform_rotation_discrepancy.md)；[第十四章　三重积怎样把分拆计数化为极稀疏的递推](generating-functions/14_jacobi_triple_product_and_pentagonal_recurrence.md) | — | — |
@@ -225,6 +228,7 @@
 | 22F | — | [第一章　从紧群的轨道得到 Hausdorff 商](msc-22-proper-group-actions-and-quotients/01_compact_actions_and_orbit_spaces.md) | — |
 | 26A | [53.1 网径与带标签的细分](measure-and-integration/53_henstock_kurzweil_gauges_and_tagged_partitions.md)；[54.1 用导数的定义选网径](measure-and-integration/54_gauge_fundamental_theorem_and_lebesgue_comparison.md) | [微积分基本定理及换元、分部积分](mathematical-analysis/06_fundamental_theorem_of_calculus.md) | — |
 | 26B | — | [第一章　怎样让固定的一元内函数分开细盒](msc-26-kolmogorov-superposition/01_shifted_box_covers_and_fixed_inner_functions.md) | — |
+| 26C | [实正交多项式的零点交错与端点权重（26C10）](approximation-theory/28_christoffel_linear_weight_and_interlacing.md) | — | — |
 | 26D | [定理 11.3（Hölder 不等式](measure-and-integration/11_lp_norm_inequalities_and_completeness.md) | — | — |
 | 26E | — | [第一章　读数有空档时怎样定义导数与积分](msc-26-time-scale-calculus/01_delta_differentiation_and_integration.md)；[第一章　一个平坦接缝有多光滑](msc-26-gevrey-and-quasianalytic-classes/01_exact_gevrey_order_of_flat_functions.md) | — |
 | 28A | — | [单调收敛及 Riemann–Lebesgue 积分一致性](measure-and-integration/05_monotone_convergence_and_additivity.md) | [Kakeya 的覆盖维数入口](mathematical-analysis/FRONTIER.md) |
@@ -251,7 +255,11 @@
 | 32A | — | [圆盘积上的柯西公式和局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) | — |
 | 32B | — | [第一章　有限个解析符号能描述哪些集合](msc-32-semianalytic-and-subanalytic-sets/01_local_signs_and_vanishing_germs.md) | — |
 | 32C | [第三卷复几何专题目录，正文待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
+| 32D | [Hartogs 延拓](several-complex-variables/05_hartogs_figure_extension.md)；[解析集外的有界全纯函数延拓](several-complex-variables/34_bounded_extension_across_analytic_sets.md) | — | — |
+| 32E | [Levi 问题](several-complex-variables/43_localized_dbar_and_the_levi_problem.md)；[Oka–Weil 逼近](several-complex-variables/44_oka_weil_approximation_by_weighted_dbar.md)；[Runge 对与全纯凸包](several-complex-variables/45_runge_pairs_and_holomorphic_hulls.md) | — | — |
+| 32F | [Carathéodory 与 Kobayashi 距离（单位球）](several-complex-variables/18_caratheodory_kobayashi_ball_distances_and_discs.md)；[多圆盘距离](several-complex-variables/19_polydisk_metrics_and_origin_fixing_automorphisms.md) | — | — |
 | 32G | [第十九章　穿过长颈，周期和能量为什么一起出现对数](riemann-surfaces/19_plumbing_period_logs_and_neck_energy.md) | — | — |
+| 32H | [多圆盘全纯映射与自同构](several-complex-variables/19_polydisk_metrics_and_origin_fixing_automorphisms.md) | — | — |
 | 32J | [第三十章　重合的点仍有独立方向：对称积和 Abel–Jacobi 的高阶取值](riemann-surfaces/30_symmetric_products_and_abel_jacobi_jet_differential.md) | — | — |
 | 32K | — | [第一章　标量读数何时决定范数意义的 Cauchy 展开](msc-32-banach-holomorphic-slice-tests/01_scalar_probes_and_banach_valued_cauchy.md) | — |
 | 32L | [第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛](riemann-surfaces/54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md) | — | — |
@@ -259,6 +267,8 @@
 | 32N | — | [第二章　一条整数剪切怎样排除所有非正半定频率](msc-32-siegel-fourier-cone/02_koecher_support_and_uniform_cusp_limit.md) | — |
 | 32Q | [复几何专题目录，待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
 | 32S | [第三十六章　从 Milnor 管到球面开书：局部纤维与消失球](singularity-theory/36_milnor_tube_sphere_fibration_and_vanishing_spheres.md) | — | — |
+| 32T | [多重次调和与 Levi 边界形式](several-complex-variables/07_plurisubharmonicity_and_boundary_levi_forms.md)；[边界 Levi 判据与严格多重次调和邻域](several-complex-variables/41_levi_boundary_tests_and_strict_psh_collars.md) | — | — |
+| 32U | [多重次调和判据与 Levi 形式](several-complex-variables/07_plurisubharmonicity_and_boundary_levi_forms.md)；[严格多重次调和边界构造](several-complex-variables/41_levi_boundary_tests_and_strict_psh_collars.md) | — | — |
 | 32V | — | [第一章　在实超曲面上找出复切方向](msc-32-cr-functions-and-heisenberg-extension/01_complex_tangency_and_heisenberg_fields.md) | — |
 | 32W | [第二章　把竖直频率送入全纯的上侧延拓](msc-32-cr-functions-and-heisenberg-extension/02_vertical_fourier_and_holomorphic_extension.md) | — | — |
 | 33B | — | [Gamma 积分及递推](special-functions/01_gamma_function_and_factorials.md) | — |
@@ -618,7 +628,7 @@
 | 11F | Langlands | 角色和表示的基础接口，模形式先修随后 | 群、线代、复分析 | [有对应正文入口](langlands-program/02_representations_and_characters.md) |
 | 11M | 解析数论 | Dirichlet 级数的收敛与 Euler 乘积的经典证明 | 级数、复分析、算术 | 待正文或具体复核 |
 | 11R | 代数数论 | 代数整数及二次数域的结构性小例子 | 域扩张、理想 | 待正文或具体复核 |
-| 11S | 代数数论 | 赋值和完备域作为局部对象的概念入口 | 度量完备、域 | 待正文或具体复核 |
+| 11S | 代数数论 | 局部域的不同理想和分歧群 | 度量完备、域 | [有对应正文入口](classical-number-theory/68_local_hilbert_different_cyclotomic_ramification_groups.md) |
 | 12J | 赋值理论 | 赋值、相应拓扑及完备性 | 域论、拓扑 | [有对应正文入口](langlands-program/06_valuations_and_formal_local_fields.md) |
 | 13H | 交换代数 | 局部化、局部环及局部截面 | 素谱、环 | [有对应正文入口](commutative-algebra-and-algebraic-geometry/03_local_rings_and_localization.md) |
 | 14A | 代数几何 | 仿射概形与环同态、基本例子 | 素谱、结构层 | [有对应正文入口](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md) |
