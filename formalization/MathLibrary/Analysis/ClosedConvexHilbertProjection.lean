@@ -62,7 +62,10 @@ theorem IsNearestPointIn.dist_le
 
 variable [CompleteSpace E]
 
-/-- Every point has exactly one nearest point in a nonempty closed convex subset. -/
+/-- Every point has exactly one nearest point in a nonempty closed convex subset.
+
+Math Workspace anchor: h-2a1e93bafe37135f 最近点投影与闭凸值域
+-/
 theorem existsUnique_closedConvex_nearestPoint (hne : C.Nonempty)
     (hClosed : IsClosed C) (hC : Convex ℝ C) (u : E) :
     ∃! p, IsNearestPointIn C u p := by
@@ -95,6 +98,9 @@ theorem closedConvexProjection_eq_self (hne : C.Nonempty)
   closedConvexProjection_eq_of_isNearestPoint hne hClosed hC
     ⟨hu, (dist_self u).trans (Metric.infDist_zero_of_mem hu).symm⟩
 
+/--
+Math Workspace anchor: h-2a1e93bafe37135f 最近点投影与闭凸值域
+-/
 theorem closedConvexProjection_lipschitz (hne : C.Nonempty)
     (hClosed : IsClosed C) (hC : Convex ℝ C) :
     LipschitzWith 1 (closedConvexProjection hne hClosed hC) := by

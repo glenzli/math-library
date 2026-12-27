@@ -32,7 +32,7 @@
 | 26 McShane–Whitney 极值 Lipschitz 延拓 | 1 | 7 | 0 | 0 |
 | 合计 | 73 | 248 | 0 | 0 |
 
-前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。累计 321 项中有 321 项完整匹配。129 份配对题解中有 129 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
+前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。截至第 26 章的索引有 321 项完整匹配，129 份配对题解的结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
 
 ## 后续章节的核验范围
 
@@ -47,6 +47,27 @@
 - 第 24 章已核验真实线导数的可测性、存在性、线性相容与弱积分恒等式，以及有限维开集上局部 Lipschitz 映射的 Rademacher 定理。相应标量弱导数以实际 Fréchet 导数表示。全方向可导却不全微分的连续函数反例与有限方向网升级也有精确核验。已核验练习 24.1、24.2、24.3、24.4、24.5 与配对解答。
 - 第 25 章已核验紧集上的高维 Whitney 一阶延拓。用真实最大二进制块、固定坐标乘积截断和最近点切平面，验证了局部有限拼接、外部光滑性、全局 C¹ 和原指定值与梯度。已核验 Lipschitz 函数在任意小测度损失的大紧集上同时保留值与梯度的推论。原 dyadic 延拓的 Hölder 速率与练习 25.1、25.2、25.3、25.4、25.5 的配对解答均通过核验。
 - 第 26 章已核验真实上下包络的极值、全区间可达及稳定性。任意指标集上 ℓ∞ 的延拓直接对应 Mathlib。练习 26.1、26.2、26.3、26.4、26.5 已与配答核对，包含裁剪、同常数 Hölder 延拓和逐坐标欧氏上包络的尖锐常数。
+
+## 第 27 至 29 章的对象核对
+
+| 范围 | 完整对应对象 | 配对题解 | 其中本次新证对象 |
+| --- | ---: | ---: | ---: |
+| 第 27 章 Hilbert 延拓、反例与练习 | 9 | 5 | 0 |
+| 第 28 章细网格极限、练习 28.1 和 28.5 | 3 | 2 | 3 |
+| 第 29 章有限穿越积分式和练习 29.3 | 2 | 1 | 2 |
+
+第 27 章的有限球交、实复 Hilbert 延拓、闭凸值域、四面体反例及五道练习复用 `cfa32e0` 已有 Lean 证明。这九项是本轮新增的语义对应记录。第 28 章的细网格极限包含无穷长度，雪花度量练习包含无可积控制和双侧差商发散，最大范数抛物线练习给出精确速度、长度及与欧氏弧长的严格比较。度量导数、一般弧长重参数和 Banach 层数主公式仍有未覆盖分项。
+
+索引现有 335 个完整对象，其中 73 个直接复用 Mathlib，262 个含本库声明。137 份配对题解的结论已核对。表中的对象来自固定版原书，新增锚点通过 [Math Workspace 来源投影](SourceAnchors/) 保存。投影把原断言及对应证明、题解接入正式标记，保留原文件、行区间及原始字节哈希的对应。投影中的引用按所指原对象改用稳定标识。题目与题解的 `data-mb` 标识保留在来源索引。 [本轮 14 项契约](SourceAnchors/lean-contracts.json)
+
+Lean 4.29.1 与固定 Mathlib 上，本轮 11 个变更模块通过严格检查。专项索引重放核验了 14 个原文区间、8 个配答区间和 53 个不同的 Lean 声明。公理仅为 `propext`、`Classical.choice`、`Quot.sound`。Math Workspace 验证和捕获了这 14 个已复核的锚点。依赖重放确认了有限球交到延拓、延拓到闭凸值域及投影习题的直接对应。饱和线段题在 Lean 中直接构造达到值，三角形题通过 `triangle_mean_sq_dist` 间接使用平方重心恒等式。
+
+可从 `formalization/` 运行以下模块目标及来源索引重放。在配置了 `MathLibrary/Analysis` 源根的隔离 Math Workspace 中使用 `SourceAnchors` 的 Markdown 页与契约复查锚点。公共入口的导入由共享工程维护者集成。
+
+```sh
+lake build MathLibrary.Analysis.KirszbraunExtension MathLibrary.Analysis.KirszbraunSaturatedSegment MathLibrary.Analysis.SupNormTriangleExtension MathLibrary.Analysis.TetrahedronLipschitzCounterexample MathLibrary.Analysis.MetricCurveSampling MathLibrary.Analysis.SupNormParabolaLength MathLibrary.Analysis.SnowflakeCurveLength MathLibrary.Analysis.CrossingCountIntegrals
+python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
+```
 
 ## 来源身份
 

@@ -93,7 +93,10 @@ noncomputable def tetrahedronZeroFill : E₃ → L₁₃ :=
 @[simp] theorem tetrahedronZeroFill_zero : tetrahedronZeroFill 0 = 0 :=
   Function.extend_apply' _ _ _ tetrahedron_zero_not_mem_inputs
 
-/-- On the four vertices, the minimum Lipschitz constant is exactly one. -/
+/-- On the four vertices, the minimum Lipschitz constant is exactly one.
+
+Math Workspace anchor: h-eeaf0c5e99c1c9e8 ℓ¹ 目标空间的四点反例
+-/
 theorem tetrahedron_data_lipschitz_iff (L : ℝ≥0) :
     LipschitzOnWith L tetrahedronZeroFill (range tetrahedronInput) ↔ 1 ≤ L := by
   constructor
@@ -274,7 +277,10 @@ theorem tetrahedron_origin_constant_le {L : ℝ≥0} {F : E₃ → L₁₃}
   exact (div_le_iff₀ (by positivity)).mpr ((tetrahedron_three_le_max (F 0)).trans hMax)
 
 /-- At the original constant one, even a filling at the origin alone is
-impossible. -/
+impossible.
+
+Math Workspace anchor: h-eeaf0c5e99c1c9e8 ℓ¹ 目标空间的四点反例
+-/
 theorem tetrahedron_no_constant_one_origin :
     ¬ ∃ F : E₃ → L₁₃, LipschitzOnWith 1 F (insert 0 (range tetrahedronInput)) ∧
       ∀ i, F (tetrahedronInput i) = tetrahedronOutput i := by
@@ -282,7 +288,10 @@ theorem tetrahedron_no_constant_one_origin :
   exact tetrahedron_origin_constant_gt_one.not_ge (tetrahedron_origin_constant_le hF hData)
 
 /-- Precisely the constants at least `3 / √6` occur on the five-point
-domain. -/
+domain.
+
+Math Workspace anchor: h-59657b990ce9182e 四面体的最优补点
+-/
 theorem tetrahedron_origin_extension_iff (L : ℝ≥0) :
     (∃ F : E₃ → L₁₃, LipschitzOnWith L F (insert 0 (range tetrahedronInput)) ∧
       ∀ i, F (tetrahedronInput i) = tetrahedronOutput i) ↔ tetrahedronOriginConstant ≤ L := by
@@ -293,7 +302,10 @@ theorem tetrahedron_origin_extension_iff (L : ℝ≥0) :
     exact ⟨tetrahedronZeroFill, tetrahedron_zero_fill_lipschitz.weaken hL, tetrahedronZeroFill_input⟩
 
 /-- The complete set of origin values at the optimal constant is the
-singleton containing zero. -/
+singleton containing zero.
+
+Math Workspace anchor: h-59657b990ce9182e 四面体的最优补点
+-/
 theorem tetrahedron_optimal_origin_value_iff (y : L₁₃) :
     (∃ F : E₃ → L₁₃, LipschitzOnWith tetrahedronOriginConstant F (insert 0 (range tetrahedronInput)) ∧
       (∀ i, F (tetrahedronInput i) = tetrahedronOutput i) ∧ F 0 = y) ↔ y = 0 := by
@@ -314,7 +326,10 @@ private theorem tetrahedron_output_sum_zero : (∑ i : Fin 4, tetrahedronOutput 
     Matrix.cons_val_three, Matrix.vecHead, Matrix.vecTail]
 
 /-- At the origin, the uniform-weight squared barycenter identity from the
-Hilbert case fails for these actual ℓ¹ distances. -/
+Hilbert case fails for these actual ℓ¹ distances.
+
+Math Workspace anchor: h-eeaf0c5e99c1c9e8 ℓ¹ 目标空间的四点反例
+-/
 theorem tetrahedron_l1_squared_barycenter_fails :
     (∑ i : Fin 4, (1 / 4 : ℝ) * ‖tetrahedronOutput i‖ ^ 2) ≠
       ‖∑ i : Fin 4, (1 / 4 : ℝ) • tetrahedronOutput i‖ ^ 2 +

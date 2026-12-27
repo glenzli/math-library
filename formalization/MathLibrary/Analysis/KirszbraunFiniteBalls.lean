@@ -274,8 +274,11 @@ theorem maxBallViolation_le_neg_barycenter_sq {s : Finset ι} (hs : s.Nonempty)
       sub_le_sub_right (mul_le_mul_of_nonneg_left hPair (by norm_num)) _
     _ = _ := by rw [hX]; ring
 
-/-- Lemma 27.1 with the actual radii `L ‖xᵢ - x₀‖`. The empty family and zero
-Lipschitz constant are included. -/
+/-- The finite ball intersection with the actual radii `L ‖xᵢ - x₀‖`. The empty family and zero
+Lipschitz constant are included.
+
+Math Workspace anchor: h-6d5b6d0e259d7deb 有限球交
+-/
 theorem finite_hilbert_ball_intersection (s : Finset ι) (x : ι → H) (x₀ : H) (y : ι → K)
     {L : ℝ} (hL : 0 ≤ L) (hLip : ∀ i ∈ s, ∀ j ∈ s, ‖y i - y j‖ ≤ L * ‖x i - x j‖) :
     (⋂ i ∈ s, closedBall (y i) (L * ‖x i - x₀‖)).Nonempty := by

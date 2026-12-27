@@ -101,8 +101,11 @@ theorem saturatedRankOneExtension_lipschitz {x₁ x₂ : H} {y₁ y₂ : K} {L :
         (mul_nonneg hL hNorm.le)
     _ = _ := by field_simp [hNorm.ne']
 
-/-- Exercise 27.2: the affine value is the only attainable value, and it is
-attained by a global extension preserving the prescribed Lipschitz constant. -/
+/-- The affine value is the only attainable value, and it is
+attained by a global extension preserving the prescribed Lipschitz constant.
+
+Math Workspace anchor: h-c0d6061f6457fb5c 饱和线段上的唯一延拓值
+-/
 theorem saturated_segment_extension_values {x₁ x₂ : H} {y₁ y₂ : K} {L t : ℝ}
     (hL : 0 < L) (hx : x₁ ≠ x₂) (hSat : ‖y₁ - y₂‖ = L * ‖x₁ - x₂‖) (ht : t ∈ Ioo 0 1) :
     {z : K | ∃ F : H → K, LipschitzWith (⟨L, hL.le⟩ : ℝ≥0) F ∧

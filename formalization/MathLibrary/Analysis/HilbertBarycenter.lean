@@ -16,7 +16,10 @@ namespace MathLibrary.Analysis.HilbertBarycenter
 open scoped BigOperators InnerProductSpace
 
 /-- The weighted squared distances from a reference point split into
-its squared distance from the barycenter and half the pairwise sum. -/
+its squared distance from the barycenter and half the pairwise sum.
+
+Math Workspace anchor: h-3b4d17f0171f83cf 平方重心恒等式
+-/
 theorem weighted_norm_sub_sq_eq_barycenter_pairwise
     {E ι : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
     (s : Finset ι) (w : ι → ℝ) (y : ι → E) (hw : ∑ i ∈ s, w i = 1) (p : E) :
@@ -53,7 +56,10 @@ theorem weighted_norm_sub_sq_eq_barycenter_pairwise
   simp_rw [hSome, Finset.sum_add_distrib, Finset.sum_neg_distrib] at h
   linarith only [h]
 
-/-- The same identity in a complex space uses the real part of its inner product. -/
+/-- The same identity in a complex space uses the real part of its inner product.
+
+Math Workspace anchor: h-3b4d17f0171f83cf 平方重心恒等式
+-/
 theorem weighted_norm_sub_sq_eq_barycenter_pairwise_complex
     {E ι : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
     (s : Finset ι) (w : ι → ℝ) (y : ι → E) (hw : ∑ i ∈ s, w i = 1) (p : E) :
@@ -81,7 +87,10 @@ theorem weighted_norm_sub_sq_eq_barycenter_variance
   exact weighted_norm_sub_sq_eq_barycenter_pairwise s w y hw p
 
 /-- At the two equally weighted points 1 and -1 with reference point 0,
-the two sides of the unsquared version are respectively 1 and 1/2. -/
+the two sides of the unsquared version are respectively 1 and 1/2.
+
+Math Workspace anchor: h-3b4d17f0171f83cf 平方重心恒等式
+-/
 theorem ordinary_distance_barycenter_counterexample :
     let w : Fin 2 → ℝ := fun _ => 1 / 2
     let y : Fin 2 → ℝ := fun i => if i = 0 then 1 else -1

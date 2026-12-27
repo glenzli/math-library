@@ -19,7 +19,10 @@ open scoped NNReal Topology
 variable {X Y : Type*} [NormedAddCommGroup X] [NormedAddCommGroup Y]
 
 /-- A Lipschitz map on any subset of a real inner product space extends to
-the full space with the same constant, with complete inner product codomain. -/
+the full space with the same constant, with complete inner product codomain.
+
+Math Workspace anchor: h-536d7afc09bf6cc2 Kirszbraun 保常数延拓
+-/
 theorem exists_lipschitz_extension [InnerProductSpace ℝ X] [InnerProductSpace ℝ Y]
     [CompleteSpace Y] {L : ℝ≥0} {A : Set X} (f : A → Y) (hf : LipschitzWith L f) :
     ∃ F : X → Y, LipschitzWith L F ∧ ∀ a : A, F a = f a := by
@@ -77,7 +80,10 @@ theorem exists_lipschitz_extension [InnerProductSpace ℝ X] [InnerProductSpace 
   exact dist_eq_zero.mp (le_antisymm (by simpa using h) dist_nonneg)
 
 /-- The complex version uses the same norm and the real part of the inner
-product to preserve the Lipschitz constant unchanged. -/
+product to preserve the Lipschitz constant unchanged.
+
+Math Workspace anchor: h-536d7afc09bf6cc2 Kirszbraun 保常数延拓
+-/
 theorem exists_lipschitz_extension_complex [InnerProductSpace ℂ X] [InnerProductSpace ℂ Y]
     [CompleteSpace Y] {L : ℝ≥0} {A : Set X} (f : A → Y) (hf : LipschitzWith L f) :
     ∃ F : X → Y, LipschitzWith L F ∧ ∀ a : A, F a = f a := by
@@ -87,7 +93,11 @@ theorem exists_lipschitz_extension_complex [InnerProductSpace ℂ X] [InnerProdu
 
 
 /-- The extension can take values in the same nonempty closed convex set
-as the original data. -/
+as the original data.
+
+Math Workspace anchor: h-9b50ecf14f859483 闭凸值域的保常数延拓
+Math Workspace anchor: h-2a1e93bafe37135f 最近点投影与闭凸值域
+-/
 theorem exists_lipschitz_extension_closed_convex [InnerProductSpace ℝ X] [InnerProductSpace ℝ Y]
     [CompleteSpace Y] {L : ℝ≥0} {A : Set X} {C : Set Y}
     (hC : C.Nonempty) (hClosed : IsClosed C) (hConvex : Convex ℝ C)

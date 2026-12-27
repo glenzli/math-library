@@ -191,7 +191,10 @@ variable [NormedAddCommGroup E] [InnerProductSpace ℝ E]
 variable {y : Fin 3 → E} {F : (Fin 2 → ℝ) → E} {L : ℝ≥0}
 
 /-- There is an extension on the four-point domain exactly at or above
-the optimal constant. At the optimum the centroid gives a witness. -/
+the optimal constant. At the optimum the centroid gives a witness.
+
+Math Workspace anchor: h-98e29aca3860ad97 等边三角形的最小补点常数
+-/
 theorem triangle_origin_extension_iff (hy : ∀ i j, i ≠ j → dist (y i) (y j) = 2) :
     (∃ G : (Fin 2 → ℝ) → E, LipschitzOnWith L G (insert 0 (range squareCorner)) ∧
       ∀ i, G (squareCorner i) = y i) ↔ (2 / Real.sqrt 3 : ℝ) ≤ L := by
