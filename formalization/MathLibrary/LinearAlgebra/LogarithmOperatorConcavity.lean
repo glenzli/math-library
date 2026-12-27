@@ -23,11 +23,11 @@ open scoped ComplexOrder MatrixOrder Matrix.Norms.L2Operator Topology
 variable {n k : ℕ}
 
 -- The operator norm with real scalars is used for Bochner integration.
-local instance complex_matrix_real_normedSpace (m n : ℕ) :
+local instance logarithmMatrixRealNormedSpace (m n : ℕ) :
     NormedSpace ℝ (Matrix (Fin m) (Fin n) ℂ) :=
   NormedSpace.restrictScalars ℝ ℂ (Matrix (Fin m) (Fin n) ℂ)
 
-local instance complex_matrix_cstarAlgebra (n : ℕ) :
+local instance logarithmMatrixCStarAlgebra (n : ℕ) :
     CStarAlgebra (Matrix (Fin n) (Fin n) ℂ) where
 
 private def scalar_log_kernel (s a : ℝ) : ℝ :=
