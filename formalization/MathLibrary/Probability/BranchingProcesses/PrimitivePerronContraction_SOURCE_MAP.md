@@ -1,0 +1,8 @@
+# 第11章：原始均值矩阵的几何收拢（引理11.1）
+
+- 固定教材 revision `60824fdc9169614e9c27d38686b90b4f7387a47f`；严格独立审核树 `083c09d9b60ecfa0da121702cf13f266519eb53b` 与当前源一致。
+- [第11章原文](/books/branching-processes/11_multitype_population_composition.md) 第13–20行，manifest slug `multitype-population-composition`，完整原文 SHA-256 `3f97a175301ef3548e2e94e4a5a7b7d7e0de59b0b78b925d8d9e53154d2c7353`，对象 SHA-256 `9d023bd187cd67cb6df88af42221ba4de1dd107a71177a5baad73d54df0f9378`。
+- [精确源索引](./PrimitivePerronContraction_SOURCE_INDEX.jsonl)；[独立 Lean 模块](./PrimitivePerronContraction.lean)，3 个实际公开 Lean 定理。
+- **完整：** 完整引理11.1：原始正幂的谱间隙推出原矩阵归一化幂至 Perron 秩一投影，在任意固定实矩阵半范数下所有代数n的统一几何界，且全条目统一几何控制。
+- **证明与范围核对：** 完整原始（存在任意正整数幂严格逐项为正）均值矩阵几何收拢，而非只处理 M 自身严格正；维度有限非空、ρ>0、正右特征向量、左特征关系、双向配对1，与源第11章前置条件对齐（源另有ρ>1、左向量正及M非负等限制，此纯矩阵结论在更弱条件下也成立，未将需要的任何混合/谱收敛作为前提）。记 B=ρ⁻¹M、J=vwᵀ、Q=B−J；实际正幂 B^r 保留左右特征值1。直接复用已发布 PerronFrobenius.perron_residual_spectral_radius 严格正矩阵谱间隙、perron_power_decomposition 的正整数幂 Perron 投影+余矩阵公式：B^r−J=Q^r。对真实复矩阵使用 Mathlib spectrum.spectralRadius_pow_le，严格得原始残余谱半径<1；不复制现有严格正矩阵数学。用 Mathlib 实际 Gelfand 谱半径极限，取谱半径与1之间实η，最终真实矩阵算子范数 ||Q^n||≤η^n；由逐项范数界及正整数幂分解，得到所有矩阵误差条目的统一最终几何界。对任意固定矩阵实半范数S（包含任何固定矩阵范数），使用真实有限单元基底展开与半范数三角、绝对齐次性严格得到最终S误差几何上界，并以有限首项比值之和统一控制所有n≥0，包括 n=0；另有单个C,η对所有条目的全代数统一界。与源式11.1完全同结论，证明走严格正幂的 Perron 谱隙而非源 Doeblin 分解。实际Mathlib 谱半径、矩阵代数、有限和复用，无现成原始矩阵任意范数全n几何收拢的直接同名同义结果；原库严格正与周期定性极限不等同此完整结论。仅对引理11.1，不把实际随机类型比例定理11.2算入。固定源60824/严格审核083c/当前全文字节一致。
+- 独立真实 Lean 4.29.1 / Mathlib 5e932f97 编译退出0；逐个公开 `#check` / `#print axioms` 退出0，只有允许标准公理 `Classical.choice`、`Quot.sound`、`propext`；`verify_index` 1精确对象 / 3声明，固定源哈希与真实 manifest locator 核对。无占位、无自定义公理、未修改共享聚合。
