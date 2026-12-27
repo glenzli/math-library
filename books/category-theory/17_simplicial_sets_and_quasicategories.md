@@ -38,6 +38,8 @@ $$
 
 ## 17.2 单纯集
 
+沿用[附录 A](A_universes_and_size.md)的 Grothendieck universe $\omega\in\mathcal U\in\mathcal V$。$\Delta$ 的对象由 $\omega$ 索引；每对对象之间只有有限多个保序映射，故总态射集也为 $\mathcal U$-小。本章省略下标时，$\mathbf{sSet}$ 指 $\mathbf{sSet}_{\mathcal U}$，$\mathbf{Cat}$ 指 $\mathbf{Cat}_{\mathcal U}$。
+
 **定义 17.4.** 一个单纯集（simplicial set）是函子
 
 $$
@@ -140,10 +142,12 @@ $$
 
 ## 17.5 普通范畴的 nerve
 
-**定义 17.13.** 设 $\mathcal C$ 是普通范畴。其 nerve 是单纯集
+本章谈及 $N(\mathcal C)$ 时，普通范畴 $\mathcal C$ 取为 $\mathcal U$-小。仅有局部 $\mathcal U$-小性不够：若 $\mathcal C$ 是对象集为 $\mathcal U$ 的离散范畴，则 $N(\mathcal C)_0$ 已经超出 $\mathcal U$ 层（附录 A 的命题 A.5）。对于 $\mathcal V$-小的普通范畴，可以在相应的 $\mathbf{sSet}_{\mathcal V}$ 中作同样的构造。
+
+**定义 17.13.** 设 $\mathcal C$ 是 $\mathcal U$-小的普通范畴。其 nerve 是单纯集
 
 $$
-N(\mathcal C):\Delta^{\operatorname{op}}\to\mathbf{Set},
+N(\mathcal C):\Delta^{\operatorname{op}}\to\mathbf{Set}_{\mathcal U},
 $$
 
 定义为
@@ -152,7 +156,7 @@ $$
 N(\mathcal C)_n=\operatorname{Fun}([n],\mathcal C),
 $$
 
-其中 $[n]$ 被视为由全序集给出的薄范畴。若 $\alpha:[m]\to[n]$ 是 $\Delta$ 中态射，则
+其中 $[n]$ 被视为由全序集给出的薄范畴。函子由对有限多个对象和态射的赋值确定，函子性等式从这些赋值的有限积中切出一个子集，所以 $N(\mathcal C)_n$ 为 $\mathcal U$-小。若 $\alpha:[m]\to[n]$ 是 $\Delta$ 中态射，则
 
 $$
 N(\mathcal C)(\alpha):N(\mathcal C)_n\to N(\mathcal C)_m
@@ -174,7 +178,7 @@ $$
 
 连同复合边 $g\circ f:X_0\to X_2$；在 nerve 中，这条复合边不是额外选择，而由函子 $[2]\to\mathcal C$ 的函子性决定。
 
-**定理 17.15.** 对任意普通范畴 $\mathcal C$，$N(\mathcal C)$ 是 quasi-category。更强地，$N(\mathcal C)$ 对所有内角都有唯一填充。
+**定理 17.15.** 对任意 $\mathcal U$-小的普通范畴 $\mathcal C$，$N(\mathcal C)$ 是 quasi-category。更强地，$N(\mathcal C)$ 对所有内角都有唯一填充。
 
 **证明.** 一个 $\Delta^n\to N(\mathcal C)$ 由相邻边组成的可复合串唯一决定。给定内角后，按通常复合补齐长边。必须再核对这样得到的长边与内角中已经给出的长边一致。附录 B 的定理 B.4 分别用二维复合、三维结合律以及四维以上各三角面已经给出，证明了这一点。因此每个内角都有唯一填充。$\square$ [附录 B](B_simplex_category_and_nerve_details.md)
 
@@ -293,7 +297,7 @@ $$
 **命题 17.21.** Nerve 函子
 
 $$
-N:\mathbf{Cat}\to\mathbf{sSet}
+N:\mathbf{Cat}_{\mathcal U}\to\mathbf{sSet}_{\mathcal U}
 $$
 
 是全忠实的。
@@ -304,9 +308,9 @@ $$
 \Phi(gf)=\Phi(g)\Phi(f).
 $$
 
-退化 $1$-单纯形给出恒等态射，因此 $\Phi$ 保持恒等态射。于是 $\Phi$ 唯一来自函子 $\mathcal C\to\mathcal D$。反过来，任意函子逐维预复合给出 nerve 映射。两构造互逆，故全忠实。$\square$
+退化 $1$-单纯形给出恒等态射，因此 $\Phi$ 保持恒等态射。于是这些对象和态射函数组成函子 $F:\mathcal C\to\mathcal D$。每个高维单纯形由相邻边唯一确定，故 $\Phi$ 在每一维都把 $G:[n]\to\mathcal C$ 送到 $F\circ G$。反过来，对任意这样的 $F$，逐维后复合与沿 $\Delta$ 的预复合交换，因而给出 nerve 映射。两构造互逆，故全忠实。$\square$
 
-**命题 17.22.** 对普通范畴 $\mathcal C$，$N(\mathcal C)$ 是 Kan 复形，当且仅当 $\mathcal C$ 是群胚。
+**命题 17.22.** 对 $\mathcal U$-小的普通范畴 $\mathcal C$，$N(\mathcal C)$ 是 Kan 复形，当且仅当 $\mathcal C$ 是群胚。
 
 **证明.** 若 $N(\mathcal C)$ 是 Kan 复形，取任意态射 $f:x\to y$。外角
 

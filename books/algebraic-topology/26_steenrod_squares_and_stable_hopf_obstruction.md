@@ -21,12 +21,12 @@
 
 ## 26.2　Cartan 公式把一个生成元的读数传播到全环
 
-**命题 26.1（射影空间的公式）。** 对上一章 $\mathbb{RP}^n$ 的一次生成元 $x$，有
+**命题 26.1（射影空间的公式）。** 取整数 $n\ge1$ 及 $i,j\ge0$。对上一章 $\mathbb{RP}^n$ 的一次生成元 $x$，有
 $$
 \operatorname{Sq}^i(x^j)=\binom ji x^{j+i},
 \tag{26.2}
 $$
-系数模二约化，超过顶维的幂取零。对 $\mathbb{CP}^n$ 的二次生成元 $u$，则
+二项系数在 $i>j$ 时取零，随后模二约化；超过顶维的幂取零。对 $\mathbb{CP}^n$ 的二次生成元 $u$，则
 $$
 \operatorname{Sq}^{2i}(u^j)=\binom ji u^{j+i},
 \qquad \operatorname{Sq}^{2i+1}(u^j)=0 .
@@ -36,6 +36,8 @@ $$
 **证明。** 把所有次数的输出形式相加，记总平方为 $\operatorname{Sq}=\sum_{i\ge0}\operatorname{Sq}^i$；对固定输入截断条件使和有限。Cartan 公式说它把乘积送到乘积。对 $x$ 仅有 $\operatorname{Sq}(x)=x+x^2$，因此 $\operatorname{Sq}(x^j)=(x+x^2)^j$；取规定的输出次数得到（26.2）。
 
 复射影空间每个偶次至多一个胞腔，各奇次没有胞腔。以一张复超平面的模二对偶为 $u$，横截 $j$ 张复超平面并用复射影 $j$ 平面在一点配对，与上一章的实射影计算平行，得到 $H^*(\mathbb{CP}^n;\mathbb F_2)=\mathbb F_2[u]/(u^{n+1})$。奇次为零，故 $\operatorname{Sq}^1u=0$，最高平方 $\operatorname{Sq}^2u=u^2$，其余正次数为零。于是总平方是 $u+u^2$，展开并按输出次数归类即得（26.3）。$\square$
+
+维数参数 $n=0$ 时，两种射影空间都只是一个点；其上同调只有零次的 $\mathbb F_2$，没有正次生成元。此时 $\operatorname{Sq}^0$ 是恒等，所有正次平方运算均为零。
 
 例如 $\operatorname{Sq}^1(x^3)=x^4$，也与（25.4）的模四计算一致；而在复射影空间，$\operatorname{Sq}^2(u^2)=0$，并不是把 $u^2$ 右乘一个 $u$ 就结束，因为 Cartan 中的两个同度贡献模二抵消了。
 

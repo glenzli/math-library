@@ -38,6 +38,8 @@ These maps generate all morphisms in $\Delta$ and satisfy the simplicial identit
 
 ## 17.2 Simplicial Sets
 
+Use the Grothendieck universes $\omega\in\mathcal U\in\mathcal V$ from [Appendix A](A_universes_and_size.md). The objects of $\Delta$ are indexed by $\omega$, and each pair of objects admits only finitely many order-preserving maps, so its total morphism set is $\mathcal U$-small as well. In this chapter, the unsubscripted $\mathbf{sSet}$ means $\mathbf{sSet}_{\mathcal U}$, and $\mathbf{Cat}$ means $\mathbf{Cat}_{\mathcal U}$.
+
 **Definition 17.4.** A simplicial set is a functor
 
 $$
@@ -140,10 +142,12 @@ Equivalently, the projection $X\to\Delta^0$ has the right lifting property with 
 
 ## 17.5 The Nerve of an Ordinary Category
 
-**Definition 17.13.** Let $\mathcal C$ be an ordinary category. Its nerve is the simplicial set
+In this chapter, when we write $N(\mathcal C)$, we take the ordinary category $\mathcal C$ to be $\mathcal U$-small. Local $\mathcal U$-smallness alone does not suffice: if $\mathcal C$ is the discrete category with object set $\mathcal U$, then already $N(\mathcal C)_0$ exceeds the size bound of $\mathcal U$ (Appendix A, Proposition A.5). For a $\mathcal V$-small ordinary category, the same construction takes place in $\mathbf{sSet}_{\mathcal V}$.
+
+**Definition 17.13.** Let $\mathcal C$ be a $\mathcal U$-small ordinary category. Its nerve is the simplicial set
 
 $$
-N(\mathcal C):\Delta^{\operatorname{op}}\to\mathbf{Set},
+N(\mathcal C):\Delta^{\operatorname{op}}\to\mathbf{Set}_{\mathcal U},
 $$
 
 given in degreewise terms by
@@ -152,7 +156,7 @@ $$
 N(\mathcal C)_n=\operatorname{Fun}([n],\mathcal C),
 $$
 
-Here $[n]$ is the thin category associated to the total order. For a morphism $\alpha:[m]\to[n]$ in $\Delta$, the map
+Here $[n]$ is the thin category associated to the total order. A functor is determined by its assignments on the finitely many objects and morphisms. The functoriality equations cut out a subset of the finite product of possible assignments, so $N(\mathcal C)_n$ is $\mathcal U$-small. For a morphism $\alpha:[m]\to[n]$ in $\Delta$, the map
 
 $$
 N(\mathcal C)(\alpha):N(\mathcal C)_n\to N(\mathcal C)_m
@@ -174,7 +178,7 @@ $$
 
 together with the composite edge $g\circ f:X_0\to X_2$. Functoriality of $[2]\to\mathcal C$ determines the composite edge in the nerve.
 
-**Theorem 17.15.** For every ordinary category $\mathcal C$, the nerve $N(\mathcal C)$ is a quasi-category. In fact, $N(\mathcal C)$ has a unique filler for each inner horn.
+**Theorem 17.15.** For every $\mathcal U$-small ordinary category $\mathcal C$, the nerve $N(\mathcal C)$ is a quasi-category. In fact, $N(\mathcal C)$ has a unique filler for each inner horn.
 
 **Proof.** A map $\Delta^n\to N(\mathcal C)$ is uniquely determined by the composable string of consecutive edges. Given an inner horn, use ordinary composition to supply the long edges. These edges must agree with the long edges already specified by the horn. Theorem B.4 proves this agreement using composition in dimension two, associativity in dimension three, and the presence of every triangular face in dimensions four and above. Thus every inner horn has a unique filler. $\square$ [Appendix B](B_simplex_category_and_nerve_details.md)
 
@@ -293,7 +297,7 @@ $$
 **Proposition 17.21.** The nerve functor
 
 $$
-N:\mathbf{Cat}\to\mathbf{sSet}
+N:\mathbf{Cat}_{\mathcal U}\to\mathbf{sSet}_{\mathcal U}
 $$
 
 is fully faithful.
@@ -304,9 +308,9 @@ $$
 \Phi(gf)=\Phi(g)\Phi(f).
 $$
 
-Degenerate $1$-simplices give the identity morphisms, hence $\Phi$ preserves identities. Thus $\Phi$ comes from a unique functor $\mathcal C\to\mathcal D$. Conversely, a functor induces a nerve map by composition in each degree. The two constructions are inverse, so the nerve is fully faithful. $\square$
+Degenerate $1$-simplices give the identity morphisms, hence $\Phi$ preserves identities. These object and morphism functions therefore define a functor $F:\mathcal C\to\mathcal D$. Since each higher simplex is determined by its consecutive edges, $\Phi$ sends $G:[n]\to\mathcal C$ to $F\circ G$ in every degree. Conversely, for any such $F$, degreewise postcomposition commutes with precomposition along the maps of $\Delta$, so it defines a map of nerves. The two constructions are inverse, so the nerve is fully faithful. $\square$
 
-**Proposition 17.22.** For an ordinary category $\mathcal C$, the nerve $N(\mathcal C)$ is a Kan complex if and only if $\mathcal C$ is a groupoid.
+**Proposition 17.22.** For a $\mathcal U$-small ordinary category $\mathcal C$, the nerve $N(\mathcal C)$ is a Kan complex if and only if $\mathcal C$ is a groupoid.
 
 **Proof.** If $N(\mathcal C)$ is a Kan complex, take an arbitrary morphism $f:x\to y$. In the outer horn
 
