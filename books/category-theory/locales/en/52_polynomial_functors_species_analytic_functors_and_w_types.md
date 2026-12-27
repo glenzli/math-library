@@ -30,7 +30,7 @@ $$
 
 where $E_b=p^{-1}(b)$.
 
-**Proof.** Over the terminal slice, $s^*$ leaves the set $X$ unchanged. The dependent product $\Pi_p$ over the fiber $E_b$ gives $X^{E_b}$. The dependent sum $\Sigma_t$ along $B\to1$ is the disjoint union over all $b\in B$, giving the formula. $\square$
+**Proof.** Pullback $s^*$ takes $X\to 1$ in the terminal slice to the projection $E\times X\to E$, whose fiber at each $e\in E$ is $X$. The dependent product $\Pi_p$ over the fiber $E_b$ gives $X^{E_b}$. The dependent sum $\Sigma_t$ along $B\to1$ is the disjoint union over all $b\in B$, giving the formula. $\square$
 
 ## 52.2 Containers
 

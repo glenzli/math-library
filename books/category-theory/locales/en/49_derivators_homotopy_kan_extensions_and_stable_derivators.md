@@ -81,8 +81,8 @@ $$
 **Proof.** Let $v:J\to I$ be a quasi-inverse, with natural isomorphisms $vu\cong\operatorname{id}_I$ and $uv\cong\operatorname{id}_J$. A prederivator is a 2-functor, so it preserves natural isomorphisms. Thus
 
 $$
-u^*v^*\cong(uv)^*\cong\operatorname{id},\qquad
-v^*u^*\cong(vu)^*\cong\operatorname{id}.
+u^*v^*\cong(vu)^*\cong\operatorname{id}_{\mathbb D(I)},\qquad
+v^*u^*\cong(uv)^*\cong\operatorname{id}_{\mathbb D(J)}.
 $$
 
 and $u^*$ is an equivalence. $\square$
@@ -105,7 +105,7 @@ be full and essentially surjective. In particular, each underlying morphism can 
 
 ## 49.6 Comparison with $\infty$-categories
 
-**Definition 49.13.** The homotopy derivator of an $\infty$-category $C$ is
+**Definition 49.13.** The homotopy prederivator of an $\infty$-category $C$ is
 
 $$
 \mathbb D_C(I)=h\operatorname{Fun}(N(I),C)

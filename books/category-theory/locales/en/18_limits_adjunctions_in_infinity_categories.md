@@ -212,17 +212,17 @@ $$
 
 Both steps are natural on $C^{op}\times D$ and therefore satisfy Definition 18.13. $\square$
 
-**Example 18.E.** Suppose $C=N(\mathcal C)$ and $D=N(\mathcal D)$ come from ordinary categories. The correspondence $H$ is the discretization of a set-valued bifunctor
+**Example 18.E.** Suppose $C=N(\mathcal C)$ and $D=N(\mathcal D)$ come from ordinary categories. The correspondence $H$ can still take values in nondiscrete spaces. For example, take $\mathcal C=\mathcal D=*$ and put $H(*,*)=S^1$. If the values of $H$ are pointwise $0$-truncated spaces, then $H$ is naturally equivalent to the discretization of the set-valued bifunctor
 
 $$
-\mathcal C^{op}\times\mathcal D\to\mathbf{Set}
+\pi_0 H:\mathcal C^{op}\times\mathcal D\to\mathbf{Set}
 $$
 
-Left and right representability say, respectively, that
+By Proposition 18.6, every left- or right-representable correspondence automatically satisfies this condition. In set-valued terms, left and right representability say, respectively, that
 
 $$
-H(x,y)\cong\mathcal D(Fx,y),\qquad
-H(x,y)\cong\mathcal C(x,Gy).
+(\pi_0 H)(x,y)\cong\mathcal D(Fx,y),\qquad
+(\pi_0 H)(x,y)\cong\mathcal C(x,Gy).
 $$
 
 Proposition 18.D then recovers the definition from Chapter 4 using natural isomorphisms of Hom sets.
@@ -456,7 +456,7 @@ carrying $+$ to $\mathcal C$, $-$ to $\mathcal D$, the generating $1$-morphisms 
 
 <div data-mb-exercise="ct-18-13">
 
-**Exercise 18.13.** For ordinary categories, express Definition 18.C as a set-valued bifunctor and explain the meaning of left representability.
+**Exercise 18.13.** Suppose $C=N(\mathcal C)$ and $D=N(\mathcal D)$ come from ordinary categories and $H$ takes pointwise $0$-truncated values. Express $H$ in Definition 18.C as a set-valued bifunctor and explain the meaning of left representability.
 
 </div>
 

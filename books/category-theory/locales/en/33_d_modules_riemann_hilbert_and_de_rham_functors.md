@@ -169,7 +169,7 @@ $$
 For any $X\in\mathcal C$, take the truncation triangle of $\Phi X$ in $\mathcal D$
 
 $$
-\tau_{\le0}\Phi X\to \Phi X\to \tau_{\ge1}\Phi X.
+\tau_{\ge0}\Phi X\to \Phi X\to \tau_{\le-1}\Phi X.
 $$
 
 and apply the quasi-inverse $\Psi$ to obtain a truncation triangle in $\mathcal C$. This gives a t-structure on $\mathcal C$. Its heart is the intersection of the two halves, which $\Phi$ sends to $\mathcal D^\heartsuit$ by definition. The quasi-inverse yields the reverse equivalence. $\square$
