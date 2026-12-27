@@ -1,0 +1,7 @@
+# 构造层的外部基数：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-constructible-cardinality/01-constructible-cardinality.md) 与 [独立来源索引](../../source-anchors/book-constructible-cardinality/constructible-cardinality.jsonl)。
+- `MathLibrary.Logic.ConstructibleCardinality.constructible_card_eq` 证明第十八章定理 18.3 的外部基数等式，采用此前第十七章定义的真实超限递归 `constructible`；假设仅为无限序数（`Ordinal.omega0 ≤ α`）。等式是 Mathlib 外部经典基础中真实 `ZFSet.card` 与 `Ordinal.card` 的相等，没有输入定义树注入、良序或结论。Mathlib 已有 ZFSet 外部基数、基数运算及超限递归，但未找到实际 L 层基数等式。不声明内部双射存在、18.1/18.2 的良序和定义树结果，也不声明已机械化原文在 ZF 中不使用选择公理的论证。
+- 以第十批真实 `Def M` 作为后继算子：每个 `DefCode M` 按真实相对语义定义一个子集，代码到实际 Def 的满射由 Def 的定义给出。通用 Countable 派生器给出各有限上下文中真实公式类型可数；若 `M.card ≤ κ` 且 κ 无限，则每个长度的参数函数基数 ≤ κ，有限公式与参数之积、可数长度之和也 ≤ κ。再按序数超限归纳证明统一上界：零层直接；后继用上述满射；极限对实际层并应用 Mathlib 基数和上界，指标基数 ≤ κ、每一项基数 ≤ κ。最后把 κ 取作 α.card，用第十七章真实序数刻度证明 α.toZFSet ⊆ Lα，得到反向不等式。这是外部等式的另一完整数学证明，未复写原文有限树编码，亦未重计该命题。
+- 依赖此前已验证的 `ConstructibleHierarchy`（结果 math1228-lean-constructible-hierarchy-validated，tree 60361a81b1be76b3fb220e8f6b2d471c9b3838da，Lean 文件 SHA-256 4f91ed90bf8840b5ee9a06d147b1098a18fdce686139d3c120884f3cb7013c42）和 `ConstructibleInitialStages` / `FiniteLevyReflection`。本批不修改这些模块。固定源修订 4f25fe002178b966890f268fec35143b02227e3d，源章 SHA-256 精确匹配历史独立审核。
+- 定向复现：`lake build MathLibrary.Logic.ConstructibleCardinality` 和 `python3 verify_sources.py --index source-anchors/book-constructible-cardinality/constructible-cardinality.jsonl`（在 formalization 目录）。实际核公理报告为 propext、Classical.choice、Quot.sound；不能将该报告解读为选择公理不必要性的机械证明。
