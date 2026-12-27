@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-27T18:25:33.431Z",
+  "anchors": {
+    "h-3cb8b87b95233496": {
+      "formalFingerprint": "c4082f189cdbeb4889857ed77b8a419fd27c142bcc2b6b101c8ea08824947ed6",
+      "proofFingerprint": "d16061800308ead5600f86a8d14fc1c7b4477ee7bb7eac27b8c9855d57bf5c38",
+      "declarationFingerprint": "bbdc3837e8e3f2f1bc201f6ca84c031538a96b84fa27247dc48e4b4256e46c1e"
+    },
+    "h-45d7c76dc6684836": {
+      "formalFingerprint": "861620f88fdbb8b3c4ea9dc65549221a92335916484e7e158d5b405c94811105",
+      "proofFingerprint": "6364da5c8ee5f77f413413e993b108aa0bf1c95b916a25120e9d6980a8ab1602",
+      "declarationFingerprint": "eacb1bbc3ae05382c524b7dfbc4e7d7dee3b52d58fc0295a2ed5432220f591bf"
+    },
+    "h-8a1371d4de03ee0a": {
+      "formalFingerprint": "649cad616757370e169caa58fdb2c04a72a4ddc88b0057cc3b97e2cd1c1dfb9d",
+      "proofFingerprint": "9eab27298de8e305256f6e218748a06161a54b39d8802fa1b8427b3fb8a6b7b2",
+      "declarationFingerprint": "0839f97f54c42a017188158be85b137e2de8dc0c56feb83430a56678c91ce106"
+    },
+    "h-ddfbf26a88494963": {
+      "formalFingerprint": "e6aea4ef2de208dac10ed46523eb20890764709b2e7e4610ec6dff819ef2ff59",
+      "proofFingerprint": "64e67acd4169bb78c5eea3db32534b9501d87f826cc669a56fcecc6bfcaa7154",
+      "declarationFingerprint": "be4d277c8f879696801c4463294a2de62c8046e1e997a2a12832078514222568"
+    }
+  }
+}

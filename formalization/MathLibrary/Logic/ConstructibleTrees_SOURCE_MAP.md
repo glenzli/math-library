@@ -1,0 +1,8 @@
+# 构造层的真实有限有序定义树注入：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-constructible-trees/01-constructible-trees.md) 与 [独立来源索引](../../source-anchors/book-constructible-trees/constructible-trees.jsonl)。
+- `MathLibrary.Logic.ConstructibleTrees.constructible_definition_trees` 对应第十八章命题18.2：从实际 Lα 到节点标签 α×ω 的有限有序定义树的注入。固定源修订 a5100d5f45bcba3bda315999df2313a17dbf04b6，源章 SHA 与此前独立审核冻结记录精确匹配。没有发现 Mathlib 对实际 L 的定义树注入现成定理。这里不是仅证明外部基数上界（前批18.3）；未重复18.3。使用前批实际超限 L、Def 与公式可数性，依赖 ConstructibleHierarchy 冻结树 60361a81b1be76b3fb220e8f6b2d471c9b3838da、ConstructibleInitialStages 冻结树 6b08edaa632ef245dd1a629c63e8ca667fc9b4e8、FiniteLevyReflection 冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a、ConstructibleCardinality 冻结树 4e189bdc0ec5e98a7d506171c3b3b6076a3766d5。均已发布，本批未改依赖。
+- 对实际 L 递归超限归纳证明每个 x∈Lα 存在首次出现前驱层号 β<α 且 x∈Lβ+1、x∉Lβ；由先前层包含的定理证其唯一性。定义的 `birth` 确实满足此性质，未把首次层号大小当公理。实际后继 Lβ+1=Def(Lβ) 和 Def 的成员定义提供真正的 `BirthCode`，其中实际一阶公式和真实有限参数定义 x；逐个证明每个参数属于 Lβ 且其首次层号严格更小。所有公式连同参数元数的 Σ 类型有真实可数性，取一个实际注入 ℕ 的统一编号。
+- `DefinitionTree α` 是普通归纳树：每节点真实较小序数标签、自然数公式编号、有限有序子树 List。用实际参数首次层号严格下降作为终止度量递归构造 `definitionTree`，对每个参数位置确切递归，不仅论证存在抽象注入。主定理证明对任意合法确定性 code 选择均注入：由两树相等比较根的层号和编号、用编号注入还原实际公式与元数；通过 List 各位置相等，对较小 birth 归纳证明各实际参数值相等；同一层、同公式、同真实参数的 `definedSubset` 等同，进而原对象相同。源码解码法的等价正向注入论证，未声称任意标签树有效或将注入作为前提。实际选择族由 Def 成员性质证明存在，故还给出存在一个注入。
+- 源文用18.1的相容良序取最小定义代码。本结果对任意合法选择证明，故特别适用于该最小选择若给定；没有把18.1的相容良序与最小规则本身计为 Lean 已证明，也不声明不同 α 的任意选择自动相容。标准公理报告是外部 Lean 经典基础，不是原文 ZF 无选择独立性元证明。
+- 复现：`lake build MathLibrary.Logic.ConstructibleTrees`、`python3 verify_sources.py --index source-anchors/book-constructible-trees/constructible-trees.jsonl`（formalization 目录）。此批不修改共享入口或旧批。
