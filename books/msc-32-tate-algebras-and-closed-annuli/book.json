@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "msc-32-tate-algebras-and-closed-annuli",
+  "title": "非阿基米德闭圆盘与闭环域",
+  "description": "从完备超度量域上的受限幂级数构造 Tate 代数与 Berkovich 闭圆盘，再用 Banach 商和受限 Laurent 级数描述一个闭环域。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "tate-algebra-and-closed-disc",
+      "file": "01_tate_algebra_and_the_closed_disc.md",
+      "title": "第一章　从受限幂级数到闭圆盘"
+    },
+    {
+      "id": "closed-annuli-and-laurent-series",
+      "file": "02_closed_annuli_and_laurent_series.md",
+      "title": "第二章　用受限 Laurent 级数表示闭环域"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

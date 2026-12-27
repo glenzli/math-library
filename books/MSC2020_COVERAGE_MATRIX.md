@@ -47,7 +47,7 @@
 | 28 | 测度与积分 | 凝聚数学卷四测度例子 | [非负 Lebesgue 积分](measure-and-integration/04_nonnegative_lebesgue_integrals.md)、[单调收敛](measure-and-integration/05_monotone_convergence_and_additivity.md) | Fatou、支配收敛、积测度；非负积分 | A |
 | 30 | 单复变 | 待专门核查 | [全纯幂级数](complex-analysis/04_holomorphic_power_series_and_liouville.md)、[零点与恒等定理](complex-analysis/05_zeros_and_identity_theorem.md) | Laurent 级数、留数与共形映射；解析性 | A |
 | 31 | 位势 | 空缺 | — | Laplace 方程与调和函数的平均值；多元微分与 PDE | B |
-| 32 | 多复变与解析空间 | 凝聚数学[第三卷](condensed-mathematics/volume-3/README.md) 有专题 | [圆盘积与局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) | 多重导数、全纯映射与 Hartogs 现象；一元及多复变幂级数 | B |
+| 32 | 多复变与解析空间 | 凝聚数学[第三卷](condensed-mathematics/volume-3/README.md) 有专题 | [圆盘积与局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md)；[非阿基米德闭圆盘与闭环域](msc-32-tate-algebras-and-closed-annuli/README.md) | 多重导数、全纯映射与 Hartogs 现象；一元及多复变幂级数；Tate 代数及局部非阿基米德解析模型 | B |
 | 33 | 特殊函数 | 待专门核查 | [Gamma 函数的积分定义](special-functions/01_gamma_function_and_factorials.md) | Beta 积分、正交与 Bessel 函数；反常积分与 ODE | B |
 | 34 | 常微分方程 | 空缺 | [初值与 Picard](differential-equations-and-computation/02_local_existence_and_uniqueness.md)、[线性系统](differential-equations-and-computation/03_linear_ode_systems.md)、[Euler 误差](differential-equations-and-computation/05_forward_euler_error.md)、[显式中点法](differential-equations-and-computation/07_midpoint_time_stepping_and_error.md) | 刚性、隐式方法及稳定性；微分方程与线代 | A |
 | 35 | 偏微分方程 | 空缺 | [热方程与初边值](partial-differential-equations/01_heat_equation_and_boundaries.md)、[最大值原理](partial-differential-equations/02_heat_maximum_principle.md)、[波方程及能量](partial-differential-equations/03_wave_equation_and_energy.md) | Laplace、Poisson 方程与弱解；多元微分、ODE | A |

@@ -2,7 +2,7 @@
 
 [项目介绍](../README.md) · [English catalog](CATALOG.en.md)
 
-当前目录列出 533 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+当前目录列出 534 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
 
 [导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
 
@@ -216,6 +216,7 @@
 - [Mikusiński 运算微积分](msc-44-mikusinski-operational-calculus/README.md)
 - [随机游走的 Martin 边界](msc-31-martin-boundary-of-random-walks/README.md)
 - [半解析集与次解析投影](msc-32-semianalytic-and-subanalytic-sets/README.md)
+- [非阿基米德闭圆盘与闭环域](msc-32-tate-algebras-and-closed-annuli/README.md)
 - [Kolmogorov–Arnold 连续叠加定理](msc-26-kolmogorov-superposition/README.md)
 - [度量空间的曲线族模与弱上梯度](msc-30-metric-modulus-and-upper-gradients/README.md)
 - [无穷测度与 Hopf 比值遍历定理](msc-28-infinite-measure-ergodic-theory/README.md)

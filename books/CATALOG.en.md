@@ -2,7 +2,7 @@
 
 [Project overview](../README.en.md) · [中文书目](CATALOG.md)
 
-This catalog lists 533 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+This catalog lists 534 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
 
 [Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
 
@@ -216,6 +216,7 @@ This catalog lists 533 textbooks in 16 subject groups. Volumes within a series a
 - [Mikusiński Operational Calculus](msc-44-mikusinski-operational-calculus/README.md)
 - [Martin Boundary of Random Walks](msc-31-martin-boundary-of-random-walks/README.md)
 - [Semianalytic and Subanalytic Sets](msc-32-semianalytic-and-subanalytic-sets/README.md)
+- [Non-Archimedean Closed Discs and Annuli](msc-32-tate-algebras-and-closed-annuli/README.md)
 - [Kolmogorov–Arnold Superposition](msc-26-kolmogorov-superposition/README.md)
 - [Metric Modulus and Weak Upper Gradients](msc-30-metric-modulus-and-upper-gradients/README.md)
 - [Infinite-Measure Ergodic Theory](msc-28-infinite-measure-ergodic-theory/README.md)

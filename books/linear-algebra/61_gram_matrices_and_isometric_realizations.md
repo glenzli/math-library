@@ -83,7 +83,14 @@ $$
 
 ## 61.4 Gram 行列式、正交体积与 Hadamard 界
 
-给一组 $m$ 个向量 $v_i\in\mathbb F^d$。若它们线性无关，Gram–Schmidt 正交化得到 $q_1,\ldots,q_m$ 与上三角矩阵 $R$，满足
+给一组 $m$ 个向量 $v_i\in\mathbb F^d$。若它们线性无关，由前 $j-1$ 列的标准正交基 $q_1,\ldots,q_{j-1}$ 构造 Gram–Schmidt 残差
+$$
+r_j=v_j-\sum_{i<j}q_i(q_i^*v_j),
+\qquad q_j=\frac{r_j}{\|r_j\|_2}.
+$$
+空和取零。按本章的复内积约定，投影系数是 $q_i^*v_j$。由 $q_k^*q_i=\delta_{ki}$，对每个 $k<j$ 有 $q_k^*r_j=0$。列向量线性无关，故 $v_j$ 不在前序张成空间中，$r_j\ne0$。加入 $q_j$ 后，两组前 $j$ 个向量仍张成同一空间，递推便可继续。
+
+将 $v_j$ 展开为 $\sum_{i<j}q_i(q_i^*v_j)+\|r_j\|_2q_j$，得到 $Q=(q_1\ \cdots\ q_m)$ 与上三角矩阵 $R$，满足
 $$
 V=QR,\qquad Q^*Q=I_m,\qquad
 R_{jj}=\operatorname{dist}(v_j,\operatorname{span}(v_1,\ldots,v_{j-1}))>0,

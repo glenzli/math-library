@@ -101,7 +101,17 @@ $$
 
 这里张量中的第二因子是固定向量空间，等价于由选择一份三角基得到的直和。其具体识别把 $v\otimes f$ 送成沿 $\gamma$ 的向量场 $t\mapsto f(t)v$。它在参数上连续光滑，且恰枚举全部负模态，故确为负向量丛；由 $W$ 定向与固定三角基排序，它也有定向。
 
-在 $n=2$ 的特殊情形，$W$ 为一维，单位向量 $p\times u$ 给出全局非零连续截面，故 $W$ 平凡，$m$ 圈临界族的负丛是平凡的秩 $2m-1$ 丛。对更高维，我们这里只证明负丛的上述具体结构及定向性，不从定向性直接推出它平凡。
+在 $n=2$ 时，$W$ 为一维，单位向量 $p\times u$ 给出全局标架，所以每个 $m$ 的负丛都平凡。若 $n\ge3$ 为奇数且 $m=1$，固定 $p$ 后，$u$ 取遍 $p^\perp$ 中的单位球面 $S^{n-1}$。此时 $W_{(p,u)}=p^\perp\cap u^\perp$ 正是这个球面在 $u$ 处的切空间，故 $\mathcal N_1^-$ 限制到该球面就是 $TS^{n-1}$。偶维球面的欧拉示性数为二，由 Poincaré–Hopf 定理，其切丛没有处处非零的光滑截面。这给出一圈临界族上已定向而非平凡的负丛。
+
+对于 $m\ge2$，有序标架 $(p,u)$ 使 $W\oplus\varepsilon^2$ 成为平凡丛，其中 $\varepsilon^j$ 表示底空间上的秩 $j$ 平凡实丛。由 (45.5) 得
+
+$$
+\mathcal N_m^-\oplus\varepsilon^{2(2m-1)}\simeq\varepsilon^{(n+1)(2m-1)}.
+$$
+
+下面说明怎样逐个消去添上的平凡线。设 $A$ 是光滑流形 $B$ 上秩为 $s$ 的实向量丛，$s>\dim B$，并且 $A\oplus\varepsilon^1$ 光滑平凡。取使两个直和因子正交的度量，在平凡丛中用 Gram–Schmidt 得到光滑正交标架。单位平凡线在该标架下给出 $v\colon B\to S^s$，而 $A_b$ 对应于 $v(b)^\perp=T_{v(b)}S^s$。由于 $\dim B<s$，Sard 定理保证 $v(B)$ 漏掉球面上一点。球面去掉这一点后的立体投影坐标给出切丛标架，拉回便得到 $A$ 的全局标架。所用的 Sard 与 Poincaré–Hopf 定理见 [Milnor《Topology from the Differentiable Viewpoint》，第 3、6 节](https://press.princeton.edu/books/paperback/9780691048338/topology-from-the-differentiable-viewpoint)。
+
+当 $n\ge3$ 且 $m\ge2$ 时，负丛的秩 $(2m-1)(n-1)$ 至少为 $3(n-1)>2n-1=\dim\mathcal C_m$。上述消去每次留下的秩仍大于底空间维数，因而最终得到 $\mathcal N_m^-$ 本身平凡。例如 $S^4$ 上二圈临界族的负丛秩为九，底空间维数为七，这里的平凡标架来自消去论证。
 
 ## 45.5 迭代指标和固定端比较
 

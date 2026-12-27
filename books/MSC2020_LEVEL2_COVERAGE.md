@@ -31,7 +31,7 @@
 | 28 | 28B, 28C | 28A, 28B, 28D, 28E | 28A | — |
 | 30 | 30B, 30C, 30D, 30E, 30F, 30H, 30J | 30A, 30G, 30K, 30L | — | — |
 | 31 | 31A, 31E | 31B, 31C, 31D, 31E | — | — |
-| 32 | 32C, 32D, 32E, 32F, 32G, 32H, 32J, 32L, 32Q, 32S, 32T, 32U, 32W | 32A, 32B, 32K, 32M, 32N, 32V | — | 32P |
+| 32 | 32C, 32D, 32E, 32F, 32G, 32H, 32J, 32L, 32Q, 32S, 32T, 32U, 32W | 32A, 32B, 32K, 32M, 32N, 32P, 32V | — | — |
 | 33 | 33C, 33E | 33B, 33D, 33F | — | — |
 | 34 | 34B, 34C, 34D, 34E, 34H, 34M | 34A, 34B, 34D, 34F, 34G, 34K, 34L, 34N | — | — |
 | 35 | 35A, 35B, 35C, 35D, 35E, 35F, 35J, 35P, 35R, 35S | 35G, 35H, 35K, 35L, 35M, 35N | 35Q | — |
@@ -74,9 +74,11 @@
 | 94 | — | 94A, 94B, 94C, 94D | — | — |
 | 97 | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U | — | — |
 
-全表唯一代码 534；已有入口 281，新正文章入口 323，新研究导读入口 12（可能交叉）。尚未定位入口 5。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。另复核既有《数学相对论》第一章的 Minkowski 二次型、零线与 Lorentz 等距变换及五题解，按 51P05 和 83A 交叉标引已有章入口；仍须逐项补全。
+全表唯一代码 534；已有入口 281，新正文章入口 324，新研究导读入口 12（可能交叉）。尚未定位入口 4。2026-12-26 19:54 经用户明确批准，核验并提交40册、29个二级码新正文入口，本批只登记有明确正文证据的分类，其中6个此前未定位；目录列入首批教材，不表示整类、整册已验收完成或已经形式化。另复核既有《数学相对论》第一章的 Minkowski 二次型、零线与 Lorentz 等距变换及五题解，按 51P05 和 83A 交叉标引已有章入口；仍须逐项补全。
 
-2026-12-27 补登记八个已存在且有明确章节证据的二级入口（11S、26C、32D/E/F/H/T/U），不新增正文，不代表整类完成；当前三个入口列的并集为 529/534。00B 属于会议论文集及文集分类，保留为未定位的资料类型而非强制新开数学学科教材；32P 仍缺直接已验收入口，76H/J/K 仍待范围判定。
+2026-12-27 补登记八个已存在且有明确章节证据的二级入口（11S、26C、32D/E/F/H/T/U），不新增正文，不代表整类完成；当前三个入口列的并集为 529/534。00B 属于会议论文集及文集分类，保留为未定位的资料类型而非强制新开数学学科教材；32P 当时尚缺直接已验收入口，76H/J/K 仍待范围判定。
+
+2026-12-28 已核验《非阿基米德闭圆盘与闭环域》两章及十道配对题解，登记 32P 新正文入口。该专题从 Tate 代数、Gauss 范数和 Berkovich 闭圆盘构造到闭环域的 Laurent 展开及商范数，并非整个非阿基米德解析几何类的完备覆盖。当前三个入口列的并集为 530/534；仍未定位 00B、76H、76J、76K。
 
 ## 具体章证据
 
@@ -265,6 +267,7 @@
 | 32L | [第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛](riemann-surfaces/54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md) | — | — |
 | 32M | — | [第一章　整个复时间都能走，向量场必须长什么样](msc-32-complete-triangular-holomorphic-flows/01_complete_triangular_flows_and_entire_automorphisms.md) | — |
 | 32N | — | [第二章　一条整数剪切怎样排除所有非正半定频率](msc-32-siegel-fourier-cone/02_koecher_support_and_uniform_cusp_limit.md) | — |
+| 32P | — | [从受限幂级数到闭圆盘](msc-32-tate-algebras-and-closed-annuli/01_tate_algebra_and_the_closed_disc.md)；[用受限 Laurent 级数表示闭环域](msc-32-tate-algebras-and-closed-annuli/02_closed_annuli_and_laurent_series.md) | — |
 | 32Q | [复几何专题目录，待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
 | 32S | [第三十六章　从 Milnor 管到球面开书：局部纤维与消失球](singularity-theory/36_milnor_tube_sphere_fibration_and_vanishing_spheres.md) | — | — |
 | 32T | [多重次调和与 Levi 边界形式](several-complex-variables/07_plurisubharmonicity_and_boundary_levi_forms.md)；[边界 Levi 判据与严格多重次调和邻域](several-complex-variables/41_levi_boundary_tests_and_strict_psh_collars.md) | — | — |
