@@ -1,0 +1,10 @@
+# 可构造层定义码良序、真实后继与极限并：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-logic-and-set-theory/18-constructible-code-wellorder.md) 与 [独立来源索引](../../source-anchors/book-logic-and-set-theory/constructible-code-wellorder.jsonl)。
+- 第18.1定理证明11–13行的两个独立外部子对象。固定源修订 dea445f3a2bc0b0ee7af880891724509c0231dc1，章源 SHA256 35481331808e4119d1668040aa7674f18c316224ab4648cce3f98e2fea867b3a 与独立严格审核冻结记录相同。
+- 直接复用 ConstructibleCardinality（冻结树 4e189bdc0ec5e98a7d506171c3b3b6076a3766d5）的实际有限上下文公式 Countable 实例、ConstructibleHierarchy（冻结树 60361a81b1be76b3fb220e8f6b2d471c9b3838da）的真实 L 层递推及单调性、ConstructibleInitialStages（冻结树 6b08edaa632ef245dd1a629c63e8ca667fc9b4e8）的实际 Def/DefCode/definedSubset 和 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）的实际 Formula/Relative。未重做18.2任取码的有限定义树或18.3基数。直接使用 Mathlib 的 List.Shortlex.wf、shortlex_iff_lex、ofFn_inj、WellFounded.prod_lex、Sum.lex_wf、InvImage.wf、InvImage.trichotomous、WellFounded.min 和 wellFounded_iff_has_min；未发现指定真实 DefCode 和真实 L 的这两步直接已形式化。
+- `codeRel_iff` 和 `code_wellorder`：固定一次从完整实际公式及其参数长度到自然数的单射编号；码键包含此编号及实际成员有序元组（List.ofFn）。单射证明由公式长度、公式、参数函数逐项相等恢复原码；相同编号精确同长度，故短字典序准确等于普通参数字典序。其积关系经真正单射拉回，良基、全比较。此特定合法编号方案不是假定最小码存在。
+- `constructible_successor_local`：给真正 Lα 上一个外部良序；对 Def 内任何成员，实际定义纤维由 ZFSet.sep 的真实定义得到非空，取其最小码并据全比较证唯一性、实际解释函数证最小码单射。旧层成员映入有序和左侧、新层成员之实际最小码映入右侧，实际注入和关系拉回构造新良序；旧序不变、旧在新前、新按最小码三项均证明。直接用真实 L 层递推和单调性证明定义域等于实际 L(α+1) 且旧层包含。不是假定新层顺序或最小码。
+- `constructible_limit_local`：给真正非零极限及各前层外部良序，明确输入两种相容性（比较不变和旧在新前），定义实际关系并为“存在含二者的前层且比较成立”。真实 L 极限并及单调性保证共同层；通过两前层序数可比较证明限制一致，任意非空实际候选集合选有交的前层并取交集最小值，层外元素不可能在最小值前，得到 WellFounded；共同层内的全比较给全层全比较，且真实极限前层初段性质证明。未额外假定 union relation 良基或结论。
+- 仅计两个条件准确且已经完成的外部数学步骤（共四个锚定声明），未编码15行整个超限递归族及任意可构造集合的层号替代；不计完整18.1，不声称内部 L 选择或内部无选择 ZF；外部 Lean 标准公理含 Classical.choice。
+- 实际书域 book-logic-and-set-theory 的唯一编号18页；不修改任何旧锚、旧 Lean 或共享聚合配置。复现：formalization 内 `lake build MathLibrary.Logic.ConstructibleCodeWellorder`、`python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/constructible-code-wellorder.jsonl`。
