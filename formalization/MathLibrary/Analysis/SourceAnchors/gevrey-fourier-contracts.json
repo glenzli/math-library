@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-27T19:35:38.617Z",
+  "anchors": {
+    "h-051176febeea237e": {
+      "formalFingerprint": "18e3c1fd1d55a4a6e73b133f3b8a727050bf18b423e72449af2e27f4c311643f",
+      "proofFingerprint": "c40b2d4c749b886bddb384c1345d7dbf4e5e0a9b701da3e75dcbbfb6c8e543fa",
+      "declarationFingerprint": "bc1aa47e8fd3089f63fe8cab6aa962fba3b4c3e8861624f6de689d255581e6ef"
+    },
+    "h-362dbee8d10baded": {
+      "formalFingerprint": "1319d32068599d24d8f539a49d540784a51d5ea54544f9a1361c00fca05235ab",
+      "proofFingerprint": "74d053c5a61af929de9ef3d7b09462c2f7febc8ed3b3291f6ec6480e01ba7c06",
+      "declarationFingerprint": "da1c32b5c77e514fab6ef82e6d8797df4307bc308209d7f8d04c4e4fec6efe4b"
+    },
+    "h-539f41a714dfd96a": {
+      "formalFingerprint": "862f8f117b94f45ce58cf76b7f7bf46426923866b80c9691ca13a958ed52c392",
+      "proofFingerprint": "63949c27bd856cea4c3e5dfd6966a701576b6c62f2af92feb484b0648e5a6796",
+      "declarationFingerprint": "d164c4e6990c59e5c61270a06343454b3ff0628294f0580b8a576baca295360d"
+    },
+    "h-618de6d6a068ee4b": {
+      "formalFingerprint": "5409bbbd3734097d79dc42bc6c620b43dbb4e05f703f26e3c4fe0d44aba8ac6a",
+      "proofFingerprint": "8645fb7f28ca5bfb0860a099955c50db0e55226ccc58833b8e30ee70d91f66c4",
+      "declarationFingerprint": "4b9256755d4ba3ba701e73dacdb6e47f1eb9ba784a1a38a3fccd0dca190bddd9"
+    },
+    "h-655ed671d66ea3a8": {
+      "formalFingerprint": "2b7b0210e0ef8bff89078c97049e0999a4becf74b8c9e0a7bd23ca8ffb244b1d",
+      "proofFingerprint": "2c7b7bc2c0966f9d7905136828637ba72c87b3994a3962924abdf970f0c02fbd",
+      "declarationFingerprint": "5c196008d2c578435341a520f26360af497ef5b9df464a68f82b912243ea4311"
+    },
+    "h-80de1e1d3e90f635": {
+      "formalFingerprint": "7ca50620cce4a1041e221a658960fccbe9d5471d08d3c6d8c0f8a3675a598bfe",
+      "proofFingerprint": "db9fc3f63287bfb431e76ba266786a18ab1ed7b9ab7d93483fa0a98d7606140d",
+      "declarationFingerprint": "a31e7c471eb1be16d2ec75f8566533161d7cf43f14499c31ccb550efb5126ca7"
+    },
+    "h-96eaff0a01ab03bb": {
+      "formalFingerprint": "a48bfc245a8ecab0a13e2ed24ce5aad020d967390500f5f0b7a28f1cbf1c57d9",
+      "proofFingerprint": "9761cdaced0346f7719c7744ae4e4f2b85b392753ff5861b0212732b61f85de3",
+      "declarationFingerprint": "6c4fbe4bd686394b1df9a1eed637ce14078c7ae8d16f423bff6d8ff6e22bec88"
+    },
+    "h-99d253ef3e9bb68f": {
+      "formalFingerprint": "89d0844a1c2a54ad892cb09fc199ebfbdd48b1efa70f2218644eb983ccf22a7d",
+      "proofFingerprint": "3f36ad3b7515ab989d93d99aee90069d3469d9cc2a945fe50a406592c8b21ba9",
+      "declarationFingerprint": "d15789379ef6c833583fb5112095a362ee4f26c02dd2d70fa90329361e1f9f20"
+    },
+    "h-c6a2fa692a077073": {
+      "formalFingerprint": "45d119e88f603f97c1db0c1a2f336b28a59274895de85ed565f614a53e0cb2cb",
+      "proofFingerprint": "1ca4285061f2974136015aebf9c0693cc901574988047de919c375cc766376f6",
+      "declarationFingerprint": "f67b8d49836d3829bed9935cf68e088a58f2f4b3093ba1d377d1c27b569ded99"
+    },
+    "h-d5e33d9b2afb7102": {
+      "formalFingerprint": "01c8311e79335b5f79578aa13d852b08029d656725890525684133b4b9236e31",
+      "proofFingerprint": "0a0d73a2424cd0bb6b9149ea4505fbd00492162975f568612ddc39bd113670f3",
+      "declarationFingerprint": "e99422e62c90ec570530e4c0a897748465f3676bc6925e3026f2ec4e1bfada0b"
+    },
+    "h-daa85f2065cb71d7": {
+      "formalFingerprint": "2da9cd141916300366a022f0e9eb21f0263cddfb192d565de5a98a747fe0a504",
+      "proofFingerprint": "6988dff63737ff4a2955e187b550cf32ab60aabfc4ed13c5857224dc2de230c2",
+      "declarationFingerprint": "3d43c5d41ea776281082c1e1a86ecf9231cff1777143977c5a610f3bf14baa34"
+    },
+    "h-ff606e5532b91592": {
+      "formalFingerprint": "95d1b104cd7398605cda48abf468af2cf31ba7d461fb50807fdf865e67e542dd",
+      "proofFingerprint": "1ed388177586defb37b62ad245d3223e6921e1fc8aa3be60b5baab434a78c009",
+      "declarationFingerprint": "cb64cd428edf24c4d966b79372fc695da91a263203cff72d7104111ff959c8ee"
+    }
+  }
+}
