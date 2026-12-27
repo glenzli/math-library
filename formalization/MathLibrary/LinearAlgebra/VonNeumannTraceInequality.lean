@@ -29,7 +29,7 @@ private theorem overlap_sum_le_one {r : ℕ} {left : Fin r → F} {right : Fin r
   rw [hy, one_pow] at hright
   linarith only [hs, hleft, hright]
 
-private theorem overlap_doubly_substochastic {r : ℕ}
+theorem overlap_doubly_substochastic {r : ℕ}
     {u p : Fin r → F} {v q : Fin r → E}
     (hu : Orthonormal 𝕜 u) (hp : Orthonormal 𝕜 p)
     (hv : Orthonormal 𝕜 v) (hq : Orthonormal 𝕜 q) :
@@ -100,7 +100,7 @@ private theorem extend_initial_orthonormal {k r : ℕ} (hkr : k ≤ r)
   rw [hw _ (show i.val < k from i.isLt)]
   exact dif_pos i.isLt
 
-private theorem exists_thin_singular_expansion (T : E →ₗ[𝕜] F) :
+theorem exists_thin_singular_expansion (T : E →ₗ[𝕜] F) :
     let r := min (finrank 𝕜 F) (finrank 𝕜 E)
     ∃ (left : Fin r → F) (right : Fin r → E),
       Orthonormal 𝕜 left ∧ Orthonormal 𝕜 right ∧
@@ -135,7 +135,7 @@ private theorem exists_thin_singular_expansion (T : E →ₗ[𝕜] F) :
     have hzero := T.singularValues_eq_zero_iff_le_finrank_range.mpr hik
     simp [term, hzero]
 
-private theorem trace_adjoint_comp_of_expansions {r : ℕ} {S T : E →ₗ[𝕜] F}
+theorem trace_adjoint_comp_of_expansions {r : ℕ} {S T : E →ₗ[𝕜] F}
     {u p : Fin r → F} {v q : Fin r → E} {a b : Fin r → ℝ}
     (hS : S = ∑ i, (a i : 𝕜) • (rankOne 𝕜 (u i) (v i)).toLinearMap)
     (hT : T = ∑ j, (b j : 𝕜) • (rankOne 𝕜 (p j) (q j)).toLinearMap) :
