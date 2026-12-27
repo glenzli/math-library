@@ -18,6 +18,7 @@ SOLUTION_STATUSES = {"conclusions_matched", "partial", "pending"}
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 STANDARD_MODULE_PREFIXES = ("Mathlib.", "Init.")
 LEAN_NAME = re.compile(r"[^\W\d][\w']*(?:\.[^\W\d][\w']*)*")
+ANCHOR_ID = re.compile(r"h-[0-9a-f]+")
 AXIOM_REPORT = re.compile(
     r"^'(.+?)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",
     re.MULTILINE,
@@ -46,6 +47,21 @@ def verify_location(revision, location, blobs):
     return excerpt
 
 
+def verify_anchor(anchor):
+    path = PurePosixPath(anchor["path"])
+    identifier = anchor["id"]
+    if (path.parts[:1] != ("source-anchors",) or ".." in path.parts
+        or path.suffix != ".md" or not ANCHOR_ID.fullmatch(identifier)):
+        raise ValueError(f"Invalid Math Workspace anchor: {path} {identifier}")
+    resolved = (PROJECT / path).resolve()
+    if not resolved.is_relative_to(PROJECT / "source-anchors"):
+        raise ValueError(f"Math Workspace anchor resolves outside its source root: {path}")
+    raw = resolved.read_bytes()
+    if (hashlib.sha256(raw).hexdigest() != anchor["sha256"]
+        or not re.search(rb"#" + identifier.encode() + rb"(?![\w-])", raw)):
+        raise ValueError(f"Math Workspace anchor or hash mismatch: {path} {identifier}")
+
+
 def verify_index(index_paths=None):
     blobs, objects, declarations, modules = {}, set(), {}, set()
     indexed_lines = []
@@ -65,6 +81,11 @@ def verify_index(index_paths=None):
             raise ValueError(f"Missing status or semantic review at {location}")
         objects.add(locator)
         excerpt = verify_location(revision, source, blobs)
+        anchor = record.get("anchor")
+        if isinstance(anchor, dict):
+            verify_anchor(anchor)
+        elif anchor is not None and (not isinstance(anchor, str) or not ANCHOR_ID.fullmatch(anchor)):
+            raise ValueError(f"Invalid Math Workspace anchor at {location}")
 
         solution = record.get("solution")
         if record["kind"] == "exercise":

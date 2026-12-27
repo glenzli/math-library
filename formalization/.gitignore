@@ -1,1 +1,3 @@
 /.lake/
+/.math-workspace/*
+!/.math-workspace/config.json

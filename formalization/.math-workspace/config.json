@@ -1,0 +1,149 @@
+{
+  "language": "zh",
+  "scan": {
+    "exclude": [
+      ".git/**",
+      ".math-workspace/**",
+      "node_modules/**",
+      "out/**",
+      "dist/**",
+      ".lake/**",
+      "README.md"
+    ]
+  },
+  "lean": {
+    "projects": [
+      {
+        "key": "math-library",
+        "root": ".",
+        "sourceRoots": [
+          "MathLibrary"
+        ],
+        "target": "MathLibrary",
+        "module": "MathLibrary",
+        "anchorPrefix": "Math Workspace anchor:"
+      }
+    ],
+    "coverageTypes": [
+      "prop",
+      "lemma",
+      "theorem",
+      "cor",
+      "remark",
+      "exercise"
+    ]
+  },
+  "dictionary": {
+    "zh": {
+      "prop": "命题",
+      "lemma": "引理",
+      "theorem": "定理",
+      "cor": "推论",
+      "def": "定义",
+      "remark": "注",
+      "example": "例",
+      "counterexample": "反例",
+      "exercise": "习题",
+      "solution": "解答",
+      "section": "§",
+      "equation": "公式",
+      "figure": "图",
+      "table": "表"
+    },
+    "en": {
+      "prop": "Proposition",
+      "lemma": "Lemma",
+      "theorem": "Theorem",
+      "cor": "Corollary",
+      "def": "Definition",
+      "remark": "Remark",
+      "example": "Example",
+      "counterexample": "Counterexample",
+      "exercise": "Exercise",
+      "solution": "Solution",
+      "section": "§",
+      "equation": "Equation",
+      "figure": "Figure",
+      "table": "Table"
+    }
+  },
+  "ui": {
+    "zh": {
+      "back": "返回",
+      "toc": "目录",
+      "emptyToc": "暂无目录数据",
+      "units": "章节",
+      "chapter": "第 {number} 章",
+      "appendix": "附录 {label}",
+      "intro": "导读",
+      "summary": "小结",
+      "introBadge": "导",
+      "summaryBadge": "结",
+      "unvolumed": "未分卷",
+      "volume": "第 {number} 卷",
+      "book": "第 {number} 本",
+      "workspace": "工作区"
+    },
+    "en": {
+      "back": "Back",
+      "toc": "Contents",
+      "emptyToc": "No outline",
+      "units": "Sections",
+      "chapter": "Chapter {number}",
+      "appendix": "Appendix {label}",
+      "intro": "Intro",
+      "summary": "Summary",
+      "introBadge": "I",
+      "summaryBadge": "S",
+      "unvolumed": "Unvolumed",
+      "volume": "Volume {number}",
+      "book": "Book {number}",
+      "workspace": "Workspace"
+    }
+  },
+  "lookup": {
+    "bookDependencies": {}
+  },
+  "render": {
+    "pageHeadingStyle": "label-title"
+  },
+  "pdf": {
+    "pdfEngine": "xelatex",
+    "paper": "a4",
+    "margin": "2.5cm",
+    "toc": true,
+    "tocDepth": 2,
+    "lang": "",
+    "tocTitle": "",
+    "title": "",
+    "subtitle": "",
+    "author": "",
+    "authorNative": "",
+    "authorAliases": [],
+    "orcid": "",
+    "repository": "",
+    "license": "",
+    "licenseUrl": "",
+    "preferredCitation": "",
+    "date": "",
+    "releaseVersion": "",
+    "releaseTag": "",
+    "releaseCommit": "",
+    "doi": "",
+    "showVersionOnCover": false,
+    "metadataPage": false,
+    "documentClass": "",
+    "titlePage": false,
+    "coverStyle": "simple",
+    "titleSize": "32pt",
+    "subtitleSize": "18pt",
+    "authorSize": "12pt",
+    "dateSize": "12pt",
+    "tocPageBreak": true,
+    "frontMatter": [],
+    "variables": []
+  },
+  "debug": {
+    "markerTraceIds": []
+  }
+}

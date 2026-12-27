@@ -33,3 +33,20 @@ python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
 ```
 
 首批以 `3d168f1f9c5c91646fef8acdae71728fced63090` 为来源。Math Workspace 0.16.0 对隔离的原样教材快照运行 `prepare`，稳定 `h-*` 对象计数为零。正文条目以原文标题与语义说明关联，习题保留教材已有标识。题解哈希直接从该修订的 `SOLUTIONS.md` 计算。
+
+## 稳定来源锚
+
+`source-anchors/` 保存经过复核的教材对象及相应的局部来源索引。索引保留教材原修订、原文区间和 SHA-256。带锚文稿路径的条目还记录 Math Workspace 生成的 `h-*` 标识和锚文稿本身的 SHA-256。新增 Lean 声明将这个标识写入紧邻声明的文档字符串。已有标准声明直接通过索引列出。
+
+锚文稿采用带编号的页名，如 `01-coordinate-flags.md`，也可采用附录页名。在同一工程中独立编号的来源可放入 `book-<slug>/`，让 Math Workspace 分别识别各册页序。`h-*` 标识独立于卷册和页码。
+
+在 `formalization/` 下用已安装的 Math Workspace 运行以下检查。
+
+```sh
+math-workspace prepare
+math-workspace lean verify
+math-workspace lean coverage
+python3 verify_sources.py --index source-anchors/linear-algebra/coordinate-flags.jsonl
+```
+
+覆盖报告统计稳定源文稿中的锚点。局部索引中的 `partial` 条目记录已经对应的分项与仍待证明的分项。新增的语义契约在已审对象的隔离快照中记录。
