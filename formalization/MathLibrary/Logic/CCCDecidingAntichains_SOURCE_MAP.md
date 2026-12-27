@@ -1,0 +1,10 @@
+# 逐坐标决定与真实可数候选集：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-ccc-deciding-antichains/01-ccc-deciding-antichains.md) 与 [独立来源索引](../../source-anchors/book-ccc-deciding-antichains/ccc-deciding-antichains.jsonl)。
+- `MathLibrary.Logic.CCCDecidingAntichains.coordinate_countable_bounds` 对应固定源25.1证明第16–25行的外部实际组合与真值子对象（第9–15行为函数性和候选界的语义背景），不计完整内旧模型25.1或25.2。依赖 ForcingMaximum（冻结树 b066a7ecaa368868f569a9572c1228add055ceba）真实相容、反链、预稠密、Zorn 选极大反链、命中唯一成员，以及 ForcingOrdinalPreservation（冻结树 096124c05b71f78418961ae2a192d9f738fe9b5e）真实 check 取值、FullForcingTruth（冻结树 103b0a9302afcff86385efc0b0f1a20c5faf361a）实际 generic_through、AtomicForcingTruth（冻结树 1c89c50aeb5beec01bfac7dbd01c41fd2628e2bc）递归原子成员迫使、真值、加强，前置真实语法 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）。直接复用 Mathlib 实际 ZFSet.IsFunc、pair_mem_prod、sep、countable_range 及前述实际 Zorn/Rasiowa–Sikorski 结论；未发现源文真正迫使逐坐标候选界的现成 Mathlib 定理。
+- `OldCoordinates` 明确真实旧序数、旧传递性、最弱条件、旧 Kuratowski 对和 check 子图代码。实际 `Decides` 不是任意谓词，而是已验证的真实递归原子成员迫使作用于旧 check(⟨α,β⟩) 与真实函数名。 `GraphFunctionBelow` 为 p 迫使函数性的实际外部语义后果（每个含 p 泛型下真实 IsFunc），非假定决定见证/已经存在候选界。`decides_truth` 由实际旧 check 及原子真值精确得真实函数图成员。
+- `DecidingSet` 精确 D_α 限 q≤p。对任意 r≤p，用真正 generic_through（实际旧稠密族可数）取泛型 H，实际函数图给 λ 中一值，由真值取决定条件与 r 共同加强，得真稠密。对任意 q≤p 决定两值的情况，取含 q 泛型，真值给同一实际函数图中的两组同坐标真成员，函数唯一性得两值相同。
+- `MaximalIn` 表达实际反链在 D_α 中与每个 D_α 条目相容覆盖，证明等价于没有可添的不相容新成员；不是直接假定在整个 p 下锥预稠密。由 D_α 真稠密及相容覆盖证 `predense_of_maximal`。调用已经证明的真实 Zorn 构造得外部极大决定反链存在；旧给定反链必须显式具有同一真实极大性、实际局部外部可数、向下闭包在指定旧稠密族等事实。使用已有局部转全稠密及唯一命中证明，得到任一含 p 泛型恰入选该反链一个成员。
+- `Candidate` 真正 ZFSet.sep 限于旧 λ，按真实迫使值定义；证明其与“某反链成员决定该值”逐项等价。用真实决定唯一性及逐反链成员选择给外部 Countable 对应，候选值集包含于可数反链决定映射的像，故实际候选外部可数。入选反链成员由真实真值给真实图值，再用真实函数唯一性证明所有该坐标实际函数值都在 Candidate。对每一旧序数索引统一量化，旧反链族提供可用条件；未假设候选值界。
+- 边界：外部 Zorn、外部 Countable 不能证明旧 M 内 ccc 或旧集合族的存在。源文内部旧选择、旧可数证明及替代统一成旧 B 族还未编码；这里只证明外部语义及组合数学部分，明确要求局部旧反链、闭包和其外部可数信息，不把外部可数当内部 ccc。固定源修订 dea445f3a2bc0b0ee7af880891724509c0231dc1，章 SHA 同严格独立审核冻结记录。仅计一个外部证明子对象，不计完整内25.1、25.2基数/共尾性保持或相对一致性。
+- 复现：formalization 目录 `lake build MathLibrary.Logic.CCCDecidingAntichains` 和 `python3 verify_sources.py --index source-anchors/book-ccc-deciding-antichains/ccc-deciding-antichains.jsonl`。
