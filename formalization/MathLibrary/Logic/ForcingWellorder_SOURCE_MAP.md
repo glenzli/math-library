@@ -1,0 +1,9 @@
+# 旧名称良序与真实取值的外部良序：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-forcing-wellorder/01-forcing-wellorder.md) 与 [独立来源索引](../../source-anchors/book-forcing-wellorder/forcing-wellorder.jsonl)。
+- `MathLibrary.Logic.ForcingWellorder.enumerated_name_wellorder` 对应固定来源24.4第49–53行的独立实际名称图、唯一最早索引及外部良序证明子对象。旧序数与旧枚举及代码闭包局部明确；最早索引及良序关系属于内部模型的公理推导尚未编码，非整个24.1、完整内部选择公理。依赖已经核验的 ForcingOrdinalPreservation 中真实 CheckCodes/check_value（冻结树 096124c05b71f78418961ae2a192d9f738fe9b5e）、FullForcingTruth 真实 Extension（冻结树 103b0a9302afcff86385efc0b0f1a20c5faf361a）、AtomicForcingTruth 名称实际取值（冻结树 1c89c50aeb5beec01bfac7dbd01c41fd2628e2bc）与前置 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）。复用 Mathlib ZFSet.pair、pair_inj、pairSep、IsFunc、真实集合成员良基性及序数三歧性；未发现源证明中实际名称子图取值的现成对应。
+- `PairChildren` 是源文最弱条件的无序对真实图。`pair_value` 由名称取值成员等价逐向证明真正无序对值；`OrderedCode` 使用三个实际无序对子图，`ordered_value` 由三次取值与真实 Kuratowski 定义证明有序对。没有假定 pair name 的预定取值。旧传递集合与实际序数在旧集合内，check 代码按上一批定理确取值旧序数成员。
+- 源枚举 `Enumerates` 明确为在真实旧序数成员类型上给原实际子图的索引；不要求索引对应不同子条目（允许重复不影响数学结论），但覆盖必须完全。实际 `GraphChildren` 为同一索引的有序对代码及原条件。证明其真实值逐项等于全部选中索引及对应原名称值的真实 Kuratowski 对。两图成员关系证明从某个索引得唯一值、原实际名称值所有元素都被覆盖。 `Domain` 为真实序数分离的正确定义域；证明实际 ZFSet.IsFunc 且其 range 是原名称值。
+- `Minimum` 直接表达给定实际图中某索引对应值且其任何较小序数成员都不对应此值。用实际 ZFSet.mem_wf.has_min 取非空纤维极小元；实际序数传递性及三歧性保证在整个真实 ordinal membership 意义下唯一。外部选择只是得到函数形式，非证明内部选择公理。单射由原实际图单值性得出。`EarliestGraph` 为真实 pairSep 构造的函数集合图，与唯一最早索引定义逐项一致；`OrderGraph` 真集合关系与拉回实际最早序数关系逐项等价。由 InvImage.wf 与序数三歧性、单射得 IsWellOrder，真实严格良序。
+- 真正 f 图名存在并证明其取值属于实际 Extension；最早索引图与良序关系是**真实外部集合**，未声称已机械证明其属于 Extension，缺少旧 M 提供的旧枚举/代码以及依靠内部替代或分离构造内部最早索引和良序的公理推导。此外部组合结论对于包含最弱条件的任意选取集合成立，故不需要额外泛型性，实际泛型例自然包含在其中。仅计一个24.4外部证明子对象；不计全 ZFC 保持、内部选择或相对一致性。固定来源修订 dea445f3a2bc0b0ee7af880891724509c0231dc1，独立严格审阅章 SHA 相同。
+- 复现：在 formalization 目录 `lake build MathLibrary.Logic.ForcingWellorder` 及 `python3 verify_sources.py --index source-anchors/book-forcing-wellorder/forcing-wellorder.jsonl`。

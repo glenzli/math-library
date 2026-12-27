@@ -27,7 +27,9 @@ def FinitelyRealizable {L : Language.{u, v}} (M : Type w) [L.Structure M]
     (p : Set (L.BoundedFormula Empty 1)) : Prop :=
   ∀ Γ : Finset p, ∃ x : M, ∀ φ ∈ Γ, φ.val.Realize default (fun _ => x)
 
-private def diagonalElementary {L : Language.{u, v}} {M : Type w}
+/-- Math Workspace anchor: h-60efc5617171fc61 (The diagonal embedding).
+Constant sequences define an elementary embedding into the ultrapower. -/
+def ultrapowerDiagonal {L : Language.{u, v}} {M : Type w}
     [L.Structure M] [Nonempty M] {ι : Type z} (U : Ultrafilter ι) :
     M ↪ₑ[L] ((U : Filter ι).Product (fun _ => M)) where
   toFun x := ((fun _ : ι => x) : (U : Filter ι).Product (fun _ => M))
@@ -67,7 +69,7 @@ theorem finitelyRealizable_iff_exists_elementary_extension
     let U := Ultrafilter.of (atTop : Filter ι)
     let N := (U : Filter ι).Product (fun _ => M)
     choose witnesses realizes using finite
-    refine ⟨Bundled.of N, diagonalElementary U, (witnesses : N), ?_⟩
+    refine ⟨Bundled.of N, ultrapowerDiagonal U, (witnesses : N), ?_⟩
     intro φ hφ
     change φ.Realize default (fun _ => (witnesses : N))
     have los := Ultraproduct.boundedFormula_realize_cast (M := fun _ : ι => M) (u := U) φ
