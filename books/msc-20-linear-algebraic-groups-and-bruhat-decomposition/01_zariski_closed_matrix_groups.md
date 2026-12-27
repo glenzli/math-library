@@ -94,7 +94,7 @@ $$
 
 <div data-mb-exercise="lag-01-roots-of-unity">
 
-**1.2　数单位根。** 设 $k$ 的特征为 $p>0$，写 $m=p^a m_0$，其中 $p\nmid m_0$。证明 $\mu_m(k)=\{t\in k^\times:t^m=1\}$ 有 $m_0$ 个点，说明什么时候它连通。分别算出 $m=6$ 时特征 $2$ 和特征 $3$ 的结果。
+**1.2　数单位根。** 设 $k$ 的特征为 $p>0$。取 $m\in\mathbb Z_{\ge 1}$，写 $m=p^a m_0$，其中 $a\in\mathbb Z_{\ge 0}$ 且 $p\nmid m_0$。证明 $\mu_m(k)=\{t\in k^\times:t^m=1\}$ 有 $m_0$ 个点，说明什么时候它连通。分别算出 $m=6$ 时特征 $2$ 和特征 $3$ 的结果。
 
 </div>
 

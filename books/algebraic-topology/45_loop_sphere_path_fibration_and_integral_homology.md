@@ -41,7 +41,18 @@ H_q(\Omega S^n;\mathbb Z)=
 \end{cases} \tag{45.2}
 $$
 
-此处不需要在多份自由与挠的过滤商之间猜扩张，因为结果直接是谱序列**输入列**的逐行同构。整同调无挠，故普遍系数公式给相同次数的整上同调群；它还没有确定哪两个类相乘。
+这些群来自谱序列**输入列**之间的逐行同构，因此无需从稳定项的过滤商重建它们。
+
+由 (45.2)，每个 $A_j$ 都是自由阿贝尔群。整数上同调的普遍系数短正合列为
+
+$$
+0\longrightarrow \operatorname{Ext}^1_{\mathbb Z}(A_{j-1},\mathbb Z)
+\longrightarrow H^j(\Omega S^n;\mathbb Z)
+\longrightarrow \operatorname{Hom}_{\mathbb Z}(A_j,\mathbb Z)
+\longrightarrow 0\qquad(j\ge0).
+$$
+
+左端因 $A_{j-1}$ 自由而为零，其中 $j=0$ 使用 $A_{-1}=0$。所以在同调类上求值给出 $H^j(\Omega S^n;\mathbb Z)\cong\operatorname{Hom}_{\mathbb Z}(A_j,\mathbb Z)$。这给出与 (45.2) 相同的次数和群，杯积结构仍需另行计算。
 
 ## 45.3　底球的次数如何逐次传给生成元
 

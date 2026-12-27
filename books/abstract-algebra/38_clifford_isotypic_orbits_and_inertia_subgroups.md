@@ -18,7 +18,7 @@ V_W\cong W^{\oplus e_W},\quad e_W=\dim_{\mathbb C}\operatorname{Hom}_H(W,V).
 \tag{38.1}
 $$
 
-**定理 38.1（Clifford 轨道和等重性）。** 若 $V$ 是不可约 $G$-表示，其非零同型块组成一个 $G$-轨道，且其中的 $e_W$ 相等。令
+**定理 38.1（Clifford 轨道和等重性）。** 若 $V$ 是不可约 $G$-表示，其非零同型块组成一个 $G$-轨道，且其中的 $e_W$ 相等。任取满足 $V_W\ne 0$ 的不可约 $H$-表示 $W$，令
 $$
 I=I_G(W)=\{g\in G:{}^{g}{W}\cong W\},
 $$

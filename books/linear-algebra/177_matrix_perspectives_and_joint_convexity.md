@@ -29,7 +29,7 @@ $$
 f(V^*TV)\preceq V^*f(T)V.
 \tag{177.2}
 $$
-上一章已经对平方和逆证明了这种压缩 Jensen 不等式；对分数幂和对数则给出了反向不等式。
+[第175章](175_operator_convexity_inverse_and_square.md)的命题175.2证明了 Hermitian 矩阵的平方满足 (177.2)，定理175.3证明了正定矩阵的逆也满足 (177.2)。[第176章](176_operator_concavity_logarithms_and_fractional_powers.md)的定理176.2和176.3分别证明半正定矩阵的分数幂（$0<p<1$）与正定矩阵的对数满足反向不等式。
 
 **定理177.1。** 若 $f$ 满足 (177.2)，则 $\mathcal P_f$ 在定义域上联合凸：对两对合法输入 $(A_1,B_1),(A_2,B_2)$ 及 $0\le t\le1$，
 $$
