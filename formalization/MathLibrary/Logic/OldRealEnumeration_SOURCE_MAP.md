@@ -1,0 +1,11 @@
+# 旧二值实数名单真实图与首次出现索引：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-logic-and-set-theory/26-old-real-enumeration.md) 与 [独立来源索引](../../source-anchors/book-logic-and-set-theory/old-real-enumeration.jsonl)。
+- `MathLibrary.Logic.OldRealEnumeration.old_real_enumeration` 对应固定源26.2证明38–43行的实际名单名称与外部最先索引子对象。直接复用此前独立完成的 CountablePartialFunctions（冻结树 557ca7c9aa3fa8a45bb4e0f6dc9f54f9dfd3d061）的真实 Condition/Stronger/GenericOn/IsUnion/countable_partial_function_construction，本轮不重证34–38行实际可数闭性、坐标/值稠密及联合满射构造。
+- 复用 ForcingWellorder（冻结树 e7da1fb85d315ed6016441b29d49e43b2df03a85）真实 PartialSurjection/Minimum/EarliestGraph/真实唯一最小索引及图的函数性，ForcingOrdinalPreservation（冻结树 096124c05b71f78418961ae2a192d9f738fe9b5e）真实 CheckCodes/check_value，FullForcingTruth（冻结树 103b0a9302afcff86385efc0b0f1a20c5faf361a）真实 Extension，AtomicForcingTruth（冻结树 1c89c50aeb5beec01bfac7dbd01c41fd2628e2bc）真实名称递归取值，以及 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）。Mathlib 实际 ZFSet.IsFunc、pair_inj、实际两元素 von Neumann 集合及旧 set 语义复用，未发现真实名单名称等指定 forcing 证明的直接现成项。
+- `Two` 精确 {0,1}，`OldBinaryReal M x` 为真实旧集合且是真正从ω到Two的单值函数图。R 是输入的旧真实集合，且假定其成员恰为全部真实旧二值实数，旧 δ 是真实序数；索引和值类型分别与整个实际旧δ、R成员类型双射。允许条件族使用原 CountablePartialFunctions.Condition，值允许重复。假定旧族空最弱条件、局部旧单点插入和空闲指标、指定旧稠密族含坐标和值域要求；直接调用已证真实泛型图并总满函数唯一性，非输入所需满射。
+- `GraphChildren` 精确源文所有 p∈P 的实际赋值条目(i,x)∈p.graph 的旧 Kuratowski 对check 名配原条件。要求实际旧对 membership、真实旧 check 代码与精确名称图可用，并非假定图值。真实 GenericOn 的允许/向弱闭性使空最弱条件被选，真实旧 check 取值等式成立。被选名称条目对应某实际 p∈G 图的配对旧值；反向实际联合图任一点来自 p∈G，而 G⊆P，故确切源图中条目被选。逐个实际集合成员等价得真图与已证联合满函数图一致。真实 pair_inj、双射及实际总满函数，证 Set Theory 的真实 ZFSet.IsFunc δ R 及到 R 的满射 / PartialSurjection；对所有真实旧二值函数都有 δ 中前像。真实图、δ、R、ω的 Extension membership 由实际名称检查得到。
+- 直接复用真实 ordinal fiber minimum_unique、earliest_graph，为每个旧实数唯一最早索引，实际外部 EarliestGraph 从R到δ单值，由原图单值性得真实注入（两不同旧实数不能对应同一最早索引）。该真外部集合图未声称属于真实 Extension，原文内部替代/分离仍是未整体编码步骤。
+- 明确边界：未证明 R 等于新模型全部二值实数或 δ 是新 ω₁，不把旧序数内部不等式当外部不等式，不证明实际外部最早索引图属于实际Extension、不从外部 choice 直接推内部 choice，不计完整内部26.2或CH、相对一致性。固定源修订 dea445f3a2bc0b0ee7af880891724509c0231dc1，章源SHA与独立严格审核冻结记录一致。只计第38–43行一个明确外部证明子对象。
+- 新锚实际书域 book-logic-and-set-theory 的唯一编号26页，在隔离投影与冻结27、28两页联合检查0错误/0警告，不改任何旧锚及共享配置。
+- 复现：formalization 目录 `lake build MathLibrary.Logic.OldRealEnumeration` 和 `python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/old-real-enumeration.jsonl`。

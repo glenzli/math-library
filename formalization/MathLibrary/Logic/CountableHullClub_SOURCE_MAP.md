@@ -1,0 +1,11 @@
+# 真实可数初等壳及其截断点 club：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-logic-and-set-theory/27-countable-hull-club.md) 与 [独立来源索引](../../source-anchors/book-logic-and-set-theory/countable-hull-club.jsonl)。
+- `MathLibrary.Logic.CountableHullClub.countable_hull_club` 对应固定源27.1证明11–13行的外部实际 Skolem 壳、初段与固定点 club 证明子对象。直接复用 Mathlib `Language.skolem₁`、`card_functions_sum_skolem₁_le`、`Set.Countable.substructure_closure`、实际 `Term.realize_mem`、`Substructure.elementarySkolem₁Reduct`（标准真正初等子结构，未重建标准 Tarski–Vaught/Skolem 定理）、`closure_iUnion` 与有向 `mem_iSup_of_directed`，真实序数正则性及 `iSup_sequence_lt_omega_one` 等。复用此前已验证 `ClubStationary.Club`（冻结树 1485bb96f1e9512171424edef1941b5f709736d2）。Mathlib Ordinal.FixedPoint 的严格 normal function 结果不是此处单调增广但未必严格的实际壳截断函数，也未找到真实壳截断固定点 club 总定理现成实现。
+- 真实外部 κ=ℵ₁。`HullContext` 为实际非空语言结构、可数语言实际基数界及可数参数集 B，真实 <κ 序数成员类型单射编码到 X；局部数据为实际所固定 Skolem 扩语言中的一元项，能从编码的任意序数实际取任意较小序数和实际后继。对应源文旧结构中存在可数枚举且其值唯一、可用参数及后继的局部操作事实；非输入壳截断初段/连续性或 club。
+- `seed` 精确 B 加所有 β<α 的编码，非单个 α。用实际 Ordinal.card 与 Iio 基数、Mathlib `countable_iff_lt_aleph_one` 证明小序数初段可数，通过单射及可数并得 seed 可数；实际 hull 为固定真实 Skolem 扩语言的 Substructure.closure，证明实际函数符号族 countable，调用标准可数闭包得其可数。实际原语言初等还原由 Mathlib 标准实际构造得，不假定任意集合初等。
+- `Seen` 为真正 e 的壳载体原像；真项保持壳成员，局部编码给见任一序数即见所有较小序数及后继，因此真实初段且任一已见点有更大已见点。计数由单射和真可数闭包给所见点可数。 `cut` 是所见 Ordinal 真上确界：如果空则0，否则由真实可数枚举及正则性引理得严格低于外部 κ。逐向证明见 i iff i<cut：前向用后继仍见的真上确界，反向由上确界存在更大已见点及较小点项取值。seed 真覆盖初段给 α≤cut。
+- 真 seed 单调、真 closure 单调得 hull 与 Seen 单调。非零极限种子恰是所有较小种子的真并；实际 finitary directed iSup closure 的成员等价给 Seen 在极限恰为并，不假定 cut 连续。迭代真 cut 从原界的后继开始，若某步固定得更高点；否则全列真正严格增，正则性使实际可数上确界 δ<κ 且非零极限。实际 Seen 的连续性与单调性使每个该点所见序数属于某较小迭代壳，故严格低于下一迭代值而在δ下；由增广性得到真固定点。闭性同理：真固定点集合在非零极限下的上确界为极限时，每个较小壳可被某更高的固定点壳覆盖，所见点严格低于极限，从而极限固定。构造实际 `Club`，每个固定点取前述真实标准 Skolem 初等还原，证明 Countable、包含全部原参数与精确的序数初段。
+- 边界：明确外部真实 ℵ₁，非把旧模型内部 ω₁^M 当外部不可数；给真实结构及项局部表示，尚未从原文旧 ZFC 内 HΘ 的集合构造、内部良序、旧初等性和枚举/后继唯一定义推出这些真实对应项。无完整内部27.1或依靠驻性交选出实际旧模型子壳之断言，不计27.3/28.3或任何 forcing 保持结论。固定来源 dea445f3a2bc0b0ee7af880891724509c0231dc1，章 SHA 和独立严格审核冻结记录完全一致；仅一个确定外部实际结构与组合证明子对象。
+- 新锚实际书域 book-logic-and-set-theory 的唯一编号27页面；与前批同书编号28的冻结锚在隔离投影同时检查0错误/0警告，未修改前批页或共享配置。
+- 复现：formalization 目录 `lake build MathLibrary.Logic.CountableHullClub` 和 `python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/countable-hull-club.jsonl`。

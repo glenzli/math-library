@@ -38,7 +38,8 @@ private theorem realize_orderCutFormula {M : Type u} [LinearOrder M] (boundary :
     change ¬ b ≤ x 0 ↔ x 0 < b
     exact not_le
 
-private theorem exists_between_finsets {M : Type u} [LinearOrder M] [DenselyOrdered M]
+/-- Finite compatible bounds in a dense linear order without endpoints have a common interior point. -/
+theorem exists_between_finsets {M : Type u} [LinearOrder M] [DenselyOrdered M]
     [NoBotOrder M] [NoTopOrder M] [Nonempty M] (lo hi : Finset M)
     (cross : ∀ a ∈ lo, ∀ b ∈ hi, a < b) :
     ∃ c : M, (∀ a ∈ lo, a < c) ∧ (∀ b ∈ hi, c < b) := by
