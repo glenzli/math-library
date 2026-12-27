@@ -262,7 +262,8 @@ theorem SmithForm.factors_unique {n : ℕ} {P : Matrix (Fin n) (Fin n) F[X]}
     (S T : SmithForm P) : S.factors = T.factors :=
   S.factors_eq_of_minorIdeals T (fun _ => rfl)
 
-/-- The determinant of the monic characteristic matrix equals the product of
+/-- Math Workspace anchor: h-310c0bab93d9232a
+The determinant of the monic characteristic matrix equals the product of
 its Smith factors, including the factors equal to one. -/
 theorem SmithForm.charpoly_eq_product {n : ℕ} {M : Matrix (Fin n) (Fin n) F}
     (S : SmithForm M.charmatrix) : M.charpoly = ∏ i, S.factors i := by
@@ -755,13 +756,16 @@ theorem SmithForm.companionCoordinates_apply {n : ℕ}
   rw [h, companionMatrix_eq_toMatrix _ (S.monic i)]
   exact (LinearMap.toMatrix_mulVec_repr b b _ _).symm
 
+/-- Math Workspace anchor: h-310c0bab93d9232a
+The last Smith factor is the minimal polynomial in positive dimension. -/
 theorem SmithForm.matrix_minpoly_eq_last {n : ℕ}
     {M : Matrix (Fin (n + 1)) (Fin (n + 1)) F} (S : SmithForm M.charmatrix) :
     minpoly F M = S.factors (Fin.last n) := by
   rw [← minpoly.algEquiv_eq (Matrix.toLinAlgEquiv' (R := F)) M]
   exact S.minpoly_eq_last
 
-/-- The empty-dimensional convention: the factor list is empty and both
+/-- Math Workspace anchor: h-310c0bab93d9232a
+The empty-dimensional convention: the factor list is empty and both
 polynomials are one. -/
 theorem empty_matrix_polynomials (M : Matrix (Fin 0) (Fin 0) F) :
     minpoly F M = 1 ∧ M.charpoly = 1 := by
@@ -1538,7 +1542,8 @@ theorem SmithForm.factors_eq_of_matrix_conjugacy {n : ℕ}
     _ = minorIdeal (N.charmatrix * (Uₓ : Matrix _ _ F[X])) k := by rw [hU]
     _ = minorIdeal N.charmatrix k := minorIdeal_mul_unit N.charmatrix Uₓ k
 
-/-- Positive and zero matrix sizes are both allowed in the canonical
+/-- Math Workspace anchor: h-310c0bab93d9232a
+Positive and zero matrix sizes are both allowed in the canonical
 similarity criterion. -/
 theorem SmithForm.matrix_conjugate_iff_nonunitFactors_eq {n : ℕ}
     {M N : Matrix (Fin n) (Fin n) F} (S : SmithForm M.charmatrix) (T : SmithForm N.charmatrix) :

@@ -720,7 +720,8 @@ private theorem polar_real_diagonalization (A : Matrix n n ℝ) :
   let H := (positivePart_posSemidef A).isHermitian
   exact ⟨H.eigenvectorUnitary, by simpa only [Unitary.conjStarAlgAut_apply] using H.spectral_theorem⟩
 
-/-- 「最近的保取向正交矩阵」, including singular inputs and dimension zero. -/
+/-- Math Workspace anchor: h-94a5578e64a5592e
+「最近的保取向正交矩阵」, including singular inputs and dimension zero. -/
 theorem nearest_specialOrthogonal_nonneg (A : Matrix n n ℝ) (ha : 0 ≤ A.det) :
     IsLeast (Set.range fun W : Matrix.specialOrthogonalGroup n ℝ => frobeniusSq (A - W.val))
       (∑ i, (polarSingularValue A i - 1)^2) := by
