@@ -1,0 +1,8 @@
+# 可数支撑反链与逐旧实数排除：来源
+
+- [真实源书域稳定锚](../../source-anchors/book-logic-and-set-theory/25-ccc-examples.md) 和 [独立固定来源索引](../../source-anchors/book-logic-and-set-theory/ccc-examples.jsonl)。
+- 固定修订 dea445f3a2bc0b0ee7af880891724509c0231dc1；第25章 SHA256 1ea6257164cf74ae4be6926ab41f54a9521d5c716437d6533ee6b8fef283ee12，五题完整答案聚合 SHA256 c7069a39bb5853c4e42638899436a4a2c9050495984541b72ce8c1729c1b999a，真实匹配已独立严格审核记录。只读固定 Git 的两真实题源及配对解答，不读取或改变活动共享答案。
+- 直接复用 CountablePartialFunctions (tree 557ca7c9aa3fa8a45bb4e0f6dc9f54f9dfd3d061) 的实际可数部分函数单值图及包含加强；ManyCohenProfiles (c20bccb37fcca2048f21e3527bec5d8870ad936e) 的实际有限位图插入、ProfileSet 和成员等价、BitSet 单射和实际联合定义；真实有限支撑由 DeltaSystems (411f39b05b348452cb423fb92040d4960445848d) 给出。依赖实际冻结 FiniteFunctionCollapse、ForcingOrdinalPreservation、FullForcingTruth、FiniteLevyReflection、AtomicForcingTruth。直接使用 Mathlib 实际有限集、可数集和自然数、ZFSet 配对、范围及幂集相关定义；未发现 Mathlib 现成的这一具体旧模型条件化反链及逐坐标泛型旧实数排除结果，不重计一般已有 CCC 或旧单 Cohen 实数结果。
+- 练习25.2两个数学成分：在实际可数部分函数类型中构造固定支撑图，单值与实际可数域均直接证明；不同实数给不相容图，故固定可数支撑已经破坏有限赋值分组。实际老实数由1位真 ω 子集属于 M 定义，真 Kuratowski 支撑图码在实数索引上单射。真实图码像族可用是明确局部旧集合形成条件。任何许可旧实数列表的真实对角实数由明确局部旧对角闭包进入旧集合，逐位与每列不同，真实条件和实际图码均未列出。任一实际旧图码列表若全值属于这个实际像族，取唯一反解的真实实数列表，给局部旧解码闭包，便应用前述对角证明得到遗漏的真实图码，非外部不可数。未从外部可数性推内部可数性，未声称整个内部ZFC已形式化。
+- 练习25.5：对任意固定索引和任意 M 的真实旧 ω 子集 a，真实要求是某个自然位置已写 a 特征位的反。取实际有限条件自然数投影之外的位置，利用实际有限图插入写反位，证明稠密。显式输入每个旧 a 对应的局部旧稠密要求可用；实际泛型相交给实际联合的反位，并利用真 ProfileSet 成员等价与 a 在这个位置的成员关系矛盾。结论逐每个旧 a 分别成立，不输入旧实数的外部或内部名单。
+- 两个实际配对题的上述精确外部数学成分，三个锚定内核声明。只计该范围；25.1、25.3、25.4 的一般旧内部基数、共尾性及旧可数并集命题尚不在本批。实际书域 unique chapter25，不改旧页/共享聚合。复现：formalization 下 lake build MathLibrary.Logic.CCCExamples；python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/ccc-examples.jsonl。
