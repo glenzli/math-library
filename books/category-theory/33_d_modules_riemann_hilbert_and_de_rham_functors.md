@@ -169,7 +169,7 @@ $$
 对任意 $X\in\mathcal C$，取 $\Phi X$ 在 $\mathcal D$ 中的截断三角
 
 $$
-\tau_{\le0}\Phi X\to \Phi X\to \tau_{\ge1}\Phi X.
+\tau_{\ge0}\Phi X\to \Phi X\to \tau_{\le-1}\Phi X.
 $$
 
 用准逆 $\Psi$ 拉回得到 $\mathcal C$ 中的截断三角。故 $\mathcal C$ 上确有 t-结构。Heart 是两半的交，按定义被 $\Phi$ 送到 $\mathcal D^\heartsuit$，且准逆给出反向等价。$\square$

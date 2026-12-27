@@ -127,7 +127,7 @@ $$
 
 <div data-mb-exercise="ch42-ex05" data-mb-answer="ch42-ex05-answer">
 
-**习题 42.5。** 利用命题 42.5，证明等变同伦 $K:X\times I\to Y$ 若在 $A\times I$ 上的变形可相对两个端点收短，则这一收短可延拓到整个柱体，同时保持 $X\times\partial I$ 上的值不变。
+**习题 42.5。** 利用命题 42.5，证明等变同伦 $K:X\times I\to Y$ 若在 $A\times I$ 上的变形可通过等变同伦相对两个端点收短，则这一收短可延拓到整个柱体，同时保持 $X\times\partial I$ 上的值不变。
 
 </div>
 

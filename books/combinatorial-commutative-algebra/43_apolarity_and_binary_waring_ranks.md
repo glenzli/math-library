@@ -4,7 +4,7 @@
 
 ## 43.1 从幂和读出催化矩阵下界
 
-本章取代数闭的特征零域。沿用[第四十二章](42_macaulay_inverse_systems_and_artinian_gorenstein_duality.md)的微分作用。对 $v=(v_1,\ldots,v_n)\ne0$，令 $\ell_v=\sum_i v_i y_i$，$\ell_v^{[s]}=\ell_v^s/s!$。对齐次 $f\in S_d$、$d\le s$，有
+本章取代数闭的特征零域，并研究正次数 $s\ge1$ 的齐次多项式。零次非零常数若允许带系数的幂和，秩为一，但一般不能把系数吸收到零次幂中，故不采用该等价写法。沿用[第四十二章](42_macaulay_inverse_systems_and_artinian_gorenstein_duality.md)的微分作用。对 $v=(v_1,\ldots,v_n)\ne0$，令 $\ell_v=\sum_i v_i y_i$，$\ell_v^{[s]}=\ell_v^s/s!$。对齐次 $f\in S_d$、$d\le s$，有
 
 $$
  f\cdot\ell_v^{[s]}=f(v)\ell_v^{[s-d]}.

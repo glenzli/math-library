@@ -4,7 +4,7 @@
 
 ## 19.1 扩展 Rees 代数把过滤记成负幂
 
-设 $A$ 为非零的交换 $k$ 代数，$I\subseteq A$ 为理想，约定 $I^j=A$ 当 $j\le0$。在 Laurent 多项式环中定义
+固定域 $k$。设 $A$ 为非零的交换含幺 $k$-代数，$I\subseteq A$ 为理想，约定 $I^j=A$ 当 $j\le0$。在 Laurent 多项式环中定义
 $$
 \mathcal R_{\rm ext}(A,I)
  =\bigoplus_{j\in\mathbb Z} I^j t^{-j}

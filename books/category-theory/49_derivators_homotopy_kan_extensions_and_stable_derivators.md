@@ -81,8 +81,8 @@ $$
 **证明.** 设 $v:J\to I$ 为拟逆，并有自然同构 $vu\cong\operatorname{id}_I$、$uv\cong\operatorname{id}_J$。预 derivator 是 2-函子，故自然同构被送为自然同构。因此
 
 $$
-u^*v^*\cong(uv)^*\cong\operatorname{id},\qquad
-v^*u^*\cong(vu)^*\cong\operatorname{id}.
+u^*v^*\cong(vu)^*\cong\operatorname{id}_{\mathbb D(I)},\qquad
+v^*u^*\cong(uv)^*\cong\operatorname{id}_{\mathbb D(J)}.
 $$
 
 故 $u^*$ 为等价。$\square$
@@ -105,7 +105,7 @@ $$
 
 ## 49.6 与 $\infty$-范畴的比较
 
-**定义 49.13.** 给定 $\infty$-category $C$，其同伦 derivator 定义为
+**定义 49.13.** 给定 $\infty$-category $C$，其同伦预 derivator 定义为
 
 $$
 \mathbb D_C(I)=h\operatorname{Fun}(N(I),C)

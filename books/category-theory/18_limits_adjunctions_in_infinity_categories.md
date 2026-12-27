@@ -212,17 +212,17 @@ $$
 
 两步都在 $C^{op}\times D$ 上自然，因此满足定义 18.13。$\square$
 
-**例子 18.E.** 若 $C=N(\mathcal C)$、$D=N(\mathcal D)$ 来自普通范畴，则 correspondence $H$ 为集合值双函子
+**例子 18.E.** 若 $C=N(\mathcal C)$、$D=N(\mathcal D)$ 来自普通范畴，correspondence $H$ 仍可以取非离散空间值。例如取 $\mathcal C=\mathcal D=*$，可令 $H(*,*)=S^1$。若 $H$ 逐点取 $0$-截断空间，则 $H$ 自然等价于集合值双函子
 
 $$
-\mathcal C^{op}\times\mathcal D\to\mathbf{Set}
+\pi_0 H:\mathcal C^{op}\times\mathcal D\to\mathbf{Set}
 $$
 
-的离散化。左可表示和右可表示分别说
+的离散化。由命题 18.6，左可表示或右可表示的 correspondence 自动符合这个条件。在集合值的表述中，左可表示和右可表示分别说
 
 $$
-H(x,y)\cong\mathcal D(Fx,y),\qquad
-H(x,y)\cong\mathcal C(x,Gy).
+(\pi_0 H)(x,y)\cong\mathcal D(Fx,y),\qquad
+(\pi_0 H)(x,y)\cong\mathcal C(x,Gy).
 $$
 
 于是命题 18.D 正好恢复第四章的 Hom 自然同构定义。
@@ -456,7 +456,7 @@ $$
 
 <div data-mb-exercise="ct-18-13">
 
-**练习 18.13.** 在普通范畴情形下，把定义 18.C 展开为集合值双函子，并说明左可表示性意味着什么。
+**练习 18.13.** 设 $C=N(\mathcal C)$、$D=N(\mathcal D)$ 来自普通范畴，且 $H$ 逐点取 $0$-截断空间。把定义 18.C 中的 $H$ 展开为集合值双函子，并说明左可表示性意味着什么。
 
 </div>
 
