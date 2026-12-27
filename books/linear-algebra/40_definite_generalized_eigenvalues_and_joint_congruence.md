@@ -66,7 +66,7 @@ $$
 $$
 R_{A,B}(x)=\frac{z^*Hz}{z^*z}.
 $$
-所以第三十五章的 Hermitian 极小极大原理可搬到新内积中。
+因此可以沿用[第三十五章](35_courant_fischer_weyl_and_hermitian_interlacing.md)按子空间维数比较 Rayleigh 商的办法。
 
 **命题 40.3（广义 Courant–Fischer 公式）。** 将广义特征值按非降顺序列为 $\lambda_1\le\cdots\le\lambda_n$。对每个固定指标 $j$（$1\le j\le n$），有
 $$
@@ -76,7 +76,11 @@ $$
 \max_{\substack{L\le\mathbb F^n\\\dim L=n-j+1}}\min_{x\in L\setminus\{0\}}R_{A,B}(x).
 $$
 
-**证明。** 可逆线性映射 $x\mapsto B^{1/2}x$ 将所有 $j$ 维子空间与所有 $j$ 维子空间建立双射，同样也保持 $n-j+1$ 维的子空间集合。上面的 Rayleigh 商等式使每个固定子空间内的最小最大值恰等于 $H$ 在相应子空间上的普通 Rayleigh 商极值。因此对这些子空间取外层极值，就是第三十五章中已经证明的 $H$ 的 Courant–Fischer 公式。$\square$
+**证明。** 可逆线性映射 $x\mapsto B^{1/2}x$ 在每个固定维数的子空间之间给出双射。由 Rayleigh 商等式，只需在变换后的子空间上证明 $H$ 的两个极值公式。
+
+取 $H$ 的一组正交单位特征基 $u_1,\ldots,u_n$，对应非降特征值 $\lambda_1,\ldots,\lambda_n$。对任意非零 $z=\sum_i c_i u_i$，普通 Rayleigh 商是 $\sum_i\lambda_i|c_i|^2/\sum_i|c_i|^2$，在实、复两种情形中都是特征值的加权平均。各子空间的单位球面紧且非空，内层极值均能取到。
+
+记 $L_- = \operatorname{span}(u_1,\ldots,u_j)$、$L_+ = \operatorname{span}(u_j,\ldots,u_n)$。任意 $j$ 维子空间都与 $L_+$ 有非零交，因为维数之和为 $n+1$。取交中一个非零向量，其商至少为 $\lambda_j$，所以该子空间上的最大值至少为 $\lambda_j$。取 $L_-$ 时，每个非零向量的商至多为 $\lambda_j$，且在 $u_j$ 处取等，得到第一个公式。任意 $n-j+1$ 维子空间都与 $L_-$ 有非零交，故其最小值至多为 $\lambda_j$。取 $L_+$ 时，每个非零向量的商至少为 $\lambda_j$，且在 $u_j$ 处取等，得到第二个公式。$\square$
 
 例如若 $A\succeq0$，则广义 Rayleigh 商处处非负，故全部广义特征值非负。若 $B_1,B_2$ 均正定且 $B_1\preceq B_2$，在 $A\succeq0$ 的附加条件下，$R_{A,B_2}(x)\le R_{A,B_1}(x)$ 对每个非零 $x$ 成立，再用极小极大原理可见相应同序特征值不增。若 $A$ 不定，分子可能为负，不能直接用同一个不等式方向比较所有商。
 
