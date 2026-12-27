@@ -1,0 +1,9 @@
+# 名称秩、真实 check 解释及外部序数保持：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-forcing-ordinal-preservation/01-forcing-ordinal-preservation.md) 与 [独立来源索引](../../source-anchors/book-forcing-ordinal-preservation/forcing-ordinal-preservation.jsonl)。
+- `MathLibrary.Logic.ForcingOrdinalPreservation.name_rank_check_ordinal_preservation` 对应22.1第19行的独立未编号数学结果。实际证明名称取值集合秩上界、外部真实 check 名称呈现、给定原呈现确切 check 代码时旧集取值与旧集包含；给定真实名称秩对应序数均属于传递旧集时，实际名称值集合不添真实序数。复用已证明的名称值集合传递性作为连接，不重计它或22.1编号原子真值引理，更不声称整章形式化。Mathlib 已有真实 ZFSet.rank、序数成员关系和秩与实际序数之间的准确对应；直接复用未重复。无现成 forcing 名称值秩保持和 check 代码解释定理。
+- 依赖 AtomicForcingTruth 的真实良基名称取值（冻结树 1c89c50aeb5beec01bfac7dbd01c41fd2628e2bc），FullForcingTruth 的 Extension 实际取值范围与传递性（冻结树 103b0a9302afcff86385efc0b0f1a20c5faf361a），其前置 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）。需要按依赖先或同批发布；本批未改任何依赖。
+- `value_rank_le` 沿给定实际名称严格下降序数秩良基归纳；实际取值的每个成员都有被滤子选择的直接子名称，归纳给子值秩上界，由真实严格下降得到该成员集合秩严格低于母名称秩，使用 Mathlib 的 `ZFSet.rank_le_iff` 推出真实秩上界。并非给一个形式秩或取值秩上界作为前提。
+- `CheckCodes` 精确规定每个旧集合 a 的代码子图是所有真实旧成员 b 的 check 码与最弱条件 top 的二元对集合；不要求任何取值等式。用真实 ZFSet.mem_wf 沿成员作良基归纳，两个实际成员关系方向均证明，利用旧集传递性取得实际成员 b∈M、最弱条件属于滤子，集合外延性得真正的 value(check a)=a。额外构造 `externalChecks`：ZFSet 的实际成员承载类型可缩至同宇宙小类型，名称节点即实际旧成员，直系子图为旧成员关系和 top，名称秩直接用实际集合秩，逐项证明严格下降并验证确切 CheckCodes、实际 check 取值。这只是外部呈现构造，不自动认作 M 内代码。原名称呈现若给出这样的确切代码，实际 Extension 的 range 包含 M。
+- 真实序数 x∈Extension 有实际名称值见证，秩上界给 x.rank≤name.rank；真实序数 x 等于 x.rank.toZFSet。若等号则 x 已是旧秩对应序数；若严格小于，则由 Mathlib 真实序数秩比较与实际成员关系等价，x 属于旧秩对应序数，该序数属于传递 M，故 x∈M。反方向由旧代码值恢复得到 M⊆Extension。主定理以实际 IsOrdinal 量化所有真实序数，不仅某个子族。没有假设待证序数保持。
+- 语义边界：给定原外部良基名称呈现的真实秩，准确旧条件为 check 子图代码可用、名称秩转为真实序数后属于传递旧集 M。未机械证明旧 M⊨ZFC、内部 check 代码/秩绝对性与集合闭包、最弱条件属于滤子以外的泛型存在、扩张满足 ZFC 或保持基数。固定修订 c054a935b1d31b3c45e97503351592a1e770677e，章 SHA 与独立审核冻结完全匹配。复现：`lake build MathLibrary.Logic.ForcingOrdinalPreservation` 及 `python3 verify_sources.py --index source-anchors/book-forcing-ordinal-preservation/forcing-ordinal-preservation.jsonl`（formalization 目录），无旧或共享聚合修改。

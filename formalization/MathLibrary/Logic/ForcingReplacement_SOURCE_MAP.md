@@ -1,0 +1,9 @@
+# 替代名称与收集：形式化来源
+
+- [稳定锚文稿](../../source-anchors/book-forcing-replacement/01-forcing-replacement.md) 与 [独立来源索引](../../source-anchors/book-forcing-replacement/forcing-replacement.jsonl)。
+- `MathLibrary.Logic.ForcingReplacement.replacement_and_collection` 对应固定来源24.3第36–45行的独立外部组合、语义证明子对象；不计整项24.1。依赖实际最大原则 ForcingMaximum（冻结树 b066a7ecaa368868f569a9572c1228add055ceba）、全真值 FullForcingTruth（冻结树 103b0a9302afcff86385efc0b0f1a20c5faf361a）、实际名称与原子真值 AtomicForcingTruth（冻结树 1c89c50aeb5beec01bfac7dbd01c41fd2628e2bc）、真实集合论公式 FiniteLevyReflection（冻结树 2978ffe99a05a139464eec10d8da85c76dcfe81a）。复用 Mathlib 的 ZFSet、外延性、集合分离及标准 Classical.choice；未发现源证明的实际名称、条件、相对语义的现成 Mathlib 对应。
+- `Property` 量化真实 Extension 中的公式语义，变量0为 y、1为 x、后续旧名称参数取真实值。`Total` 和 `Functional` 分开。p₀ 迫使总性的外部语义后果显式为任一包含 p₀ 的真实泛型使 Total 成立。真实 `Index` 为原条目(ρ,r)及 q≤p₀,r。在任何包含 q 的真实泛型，原条目被选，且有总性给见证。用已验证的全真值外部刻画证明 q 真迫使存在，而非将此当输入。
+- `OldBranchClosure` 逐实际索引要求在确有存在迫使时，局部旧极大原则所需分支的向下稠密集与确切混合图名称可用。不假定见证已经存在或已迫使结论。`witness_exists` 实际调用上一批最大原则得到具体旧呈现见证名称，继而外部选择得到整族 `ValidFamily`。这里不能从外部选择推出整族属于 M。
+- `ReplacementChildren` 与原(24.2)子图逐项一致。对任一真实有效族和具有确切图的名称，`replacement_collection` 前向原元素见证条目的条件与 p₀ 共同加强，在真实子图中找到入选的见证名称，由全真值得真实公式；反向真实图名中的任何入选值也有原真条目，使用滤子的上闭性和全真值给公式。证明两个方向的真实收集语义。`Image` 为真实 Extension 中所有满足原关系的像值分离；`collection_image` 不预设像是旧/新模型元素，使用实际 Extension 传递性与见证唯一性证明恰等于收集名称值；没有唯一性则仅有收集，不声称枚举全部见证。若旧族及其确切图代码存在，则由真实 Extension 的名称值域定义得真实收集 membership，以及唯一时函数像 membership。
+- 边界：旧 M 内部由最小可能秩、替代统一秩界和旧选择形成全见证族及确切图代码的公理推导仍显式留为局部旧呈现存在要求。形式化既不假定图值正确，也不假定 ZFC 保持、完整内部可定义性、选择或相对一致性。不夸大为完整内部替代模式证明。固定来源修订 dea445f3a2bc0b0ee7af880891724509c0231dc1，章 SHA 与独立严审冻结记录相同。本批为一个确定的外部证明子对象。
+- 复现：在 formalization 目录 `lake build MathLibrary.Logic.ForcingReplacement` 和 `python3 verify_sources.py --index source-anchors/book-forcing-replacement/forcing-replacement.jsonl`。
