@@ -44,7 +44,7 @@ $$
 
 **证明。** 给定某点及非零初速度 $v$，光滑常微分方程局部初值定理给出一条相应的正则 $\nabla$ 测地线。若同一弧也有 $\widehat\nabla$ 仿射参数，换参公式说明 $\widehat\nabla$ 的原参数加速度与速度共线。在初始点它就是 $A(v,v)$，所以引理 1.1 给出所需表达式。对张量取迹是光滑的，故逐点得到的一形式光滑。
 
-反过来，沿任一 $\nabla$ 测地线，有 $\widehat\nabla_{\dot\gamma}\dot\gamma=2\alpha(\dot\gamma)\dot\gamma$。用第一节的换参公式，所需条件是 $r'/r=2\alpha(\dot\gamma)$，积分即为所写解，因 $r>0$ 有光滑逆参数。交换两联络只需把 $\alpha$ 换成 $-\alpha$，故两个方向都成立。更改初始的 $r_0$ 只会给 $s$ 加一个正比例因子，更改初始的 $s(t_0)$ 只会添常数。
+反过来，沿任一 $\nabla$ 测地线，有 $\widehat\nabla_{\dot\gamma}\dot\gamma=2\alpha(\dot\gamma)\dot\gamma$。用第一节的换参公式，所需条件是 $r'/r=2\alpha(\dot\gamma)$，积分即为所写解，因 $r>0$ 有光滑逆参数。交换两联络只需把 $\alpha$ 换成 $-\alpha$，故两个方向都成立。若另一组初值为 $\widetilde s(t_0)$ 与 $\widetilde r_0>0$，则积分同一换参率公式得到 $\widetilde s(t)=\widetilde s(t_0)+(\widetilde r_0/r_0)(s(t)-s(t_0))$。因此改变初始速率时缩放的是相对于初始读数的参数差；任意两种这样的仿射参数相差一个斜率为正的仿射变换。
 
 **例 1.3（把轨迹推向侧面）。** 在 $\mathbb R^2$ 的平直联络 $D$ 上，取常对称张量 $A(\partial_x,\partial_x)=\partial_y$，其余基项为零。水平直线用平直参数行进时，在 $D+A$ 下加速度指向 $\partial_y$，无法由换参抵消，所以这两个无挠联络不射影等价。若撤去无挠条件，测地线只能读到差张量的对称部分，因为斜对称部分在 $(\dot\gamma,\dot\gamma)$ 上总为零。
 

@@ -771,7 +771,15 @@ $$
 
 <div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
 
-**练习 12.5 解。** 写 $\Delta=1-\|k\|^2$。沿 $\xi$ 求导，
+**练习 12.5 解。** 先核对提升上的内积确实给出距离的无穷小长度。记 $P_h=P(k+h\xi)$、$P=P(k)$、$d_h=d(k,k+h\xi)$。二者都满足 $L(P_h,P_h)=L(P,P)=1$，而 $L(P_h,P)=\cosh d_h$，所以
+$$
+-L(P_h-P,P_h-P)=2(\cosh d_h-1)=4\sinh^2(d_h/2).
+$$
+当 $h\to0$ 时，$d_h\to0$，将等式除以 $h^2$，利用 $\sinh(d_h/2)/(d_h/2)\to1$（$d_h=0$ 时按连续值理解）便得
+$$
+\lim_{h\to0}\frac{d_h^2}{h^2}=-L(DP(k)\xi,DP(k)\xi).
+$$
+右侧就是双曲切向量长度的平方。写 $\Delta=1-\|k\|^2$。沿 $\xi$ 求导，
 $$
 DP(k)\xi=\frac{(\xi,0)}{\sqrt{\Delta}}+
  \frac{(k,1)(k\cdot\xi)}{\Delta^{3/2}}.
