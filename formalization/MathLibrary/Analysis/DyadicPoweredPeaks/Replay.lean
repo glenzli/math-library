@@ -1,0 +1,6 @@
+import MathLibrary.Analysis.DyadicPoweredPeaks.AbsolutelyContinuousDerivativeSeries
+import MathLibrary.Analysis.DyadicPoweredPeaks.AdjacentPeakVariation
+import MathLibrary.Analysis.DyadicPoweredPeaks.DyadicPeakComposition
+import MathLibrary.Analysis.DyadicPoweredPeaks.DyadicPeakGeometry
+import MathLibrary.Analysis.DyadicPoweredPeaks.RpowTrianglePeak
+import MathLibrary.Analysis.DyadicPoweredPeaks.TrianglePeakShape

@@ -1,0 +1,7 @@
+# 偶数有限序数的实际 Def 公式及划分见证
+
+- [同书域独立补充锚页（非原教材新增章）](../../source-anchors/book-logic-and-set-theory/appendix-f-constructible-even-ordinals.md) 和[独立来源索引](../../source-anchors/book-logic-and-set-theory/constructible-even-ordinals.jsonl)；真实原题为第17章练习17.4。固定 dea445f3a2bc0b0ee7af880891724509c0231dc1，章源 SHA256 0e7b89f4c42f994575c1fdc8ed7fd89aef49b5a0df4a73d7e14630594b9acc82；五题独立审核冻结答案聚合 SHA256 74b8f08479e7888def7af39b6ff8a617f7e4789329c8aeea1ef79cf455207267，精确相符。源题75–79行、固定配对答案961–974行。未读取或改动活动共享答案、未改前批任何路径。
+- 直接复用已发布 ConstructibleExamples 的实际 code_mem_Def、真实构造层递归/序数部，ReflectionExamples 的实际有界序数公式与有限语法，RankExamples 的真实 HF 成员有限性（与固定 HEAD bda8991d8c2259f6c57c27e07300d730ae1b01b6 逐字节相符）。Mathlib 真实 ZFSet/Ordinal/Fin/有限依赖和及 rank 直接复用；未发现该构造层中实际源公式与真实偶数划分对应的同一配对定理。
+- `partitionFormula` 是真实有限公式，原语 ∈、=、¬、∧、∃，宏全称/蕴含/等价/析取归为原语。逐量词证明 `partition_formula_exact` 在传递解释域、z 和 P 均在域时准确表示互异二元组且唯一覆盖；`evenFormula` 同时要求真实有界序数性质。显式偶数见证是 Fin(k) 编号的实际 ZFSet.range 相邻二元组，rank≤2k+1<ω 保证 P 本身可用为 Lω 内的见证。零情形自然给出空划分。反向用实际块成员 Sigma 类型与有限序数成员的真双射及两元素基数，有 n=2·card(P)。实际无参数 Def code 恰定义真实偶数有限序数值域，故属于 Lω+1；若在 Lω 则 rank=m，而真实成员2m的 rank=2m<m，矛盾。
+- 一个完整配对练习、一个独立锚定主声明，辅助真实证明不额外计数。实际外部 Lean ZFSet/Ordinal 语义，标准公理含 Classical.choice；不声称内置 ZF 无选择体系。既有17.1、17.2、17.3、17.5不重计。
+- 复现：formalization 内 `lake build MathLibrary.Logic.ConstructibleEvenOrdinals` 与 `python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/constructible-even-ordinals.jsonl`。未修改共享入口或旧源索引。
