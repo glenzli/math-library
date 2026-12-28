@@ -41,6 +41,12 @@
 
 [Family 387 的 Lean 指南](https://github.com/openai/math/blob/5fb5af03/lean/docs/387.md) 列十一项 Comparator 陈述，包括数域阿贝尔簇的强 BSD 与右半平面无零、有理椭圆曲线强 BSD 两种表述、椭圆曲线 RH、共轭特征形式解析秩、Artin 扭曲秩、Sato–Tate、单值群的相容性质、指定 Sha 主部、特定 Kato 长度公式。扭曲 Comparator 只给消失阶，Kato 的 zeta 类比较仍用 Lean 外的结论。它是作者给出的形式化范围，不等同于本库重新运行、核对形式命题语义、或独立审完全部论文。
 
+### 独立形式化核验快照（截至 2026 年 12 月 28 日）
+
+- [Andrew V. Sutherland（MIT）的独立核验记录](https://math.mit.edu/~drew/full-bsd/) 针对修订 `0364b3e06d1c` 的 family 387；页面标注 2026-12-27 17:27 UTC，11 项均已有导出，88 项检查中 70 项通过。数域强 BSD（NumberFieldBSD）的 Comparator 和 paranoid kernel 仍在运行，另六项检查已通过。这里的 88 是 11 项声明各八项核验的总数，和本书的 88 道练习无关，也不是此前 family 386 的 48 项检查。
+- [Michael Rubinstein（Waterloo）的核验记录](https://mrubinst.github.io/openai-bsd-lean-check/)，[本次读取的状态源码快照](https://github.com/mrubinst/openai-bsd-lean-check/blob/88f5b6e8146d20a392dc6f8877f8b74cc9ab78d5/state.json)（2026-12-28 15:27 UTC 核对），报告同一作者修订的 18,108 个模块全部编译成功，已回放 18,085 个模块、余 23 个等待单独重测，Comparator 2/11、独立导出内核 3/6 通过。尚未完成的高内存检查不等于核验拒绝。两团队的模块计数口径不同，不宜直接加总。
+- [同一修订的 NumberFieldBSD 挑战原文](https://github.com/openai/math/blob/0364b3e06d1c/lean/ComparatorChallenges/NumberFieldBSD.lean) 将 Hasse–Weil L 函数定义为在右半平面及中心点附近解析，并在绝对收敛区符合 Euler 乘积的函数；主定理包括有理点有限生成、局部平凡上同调类构成的 Sha 有限性、算术数据存在性以及中心消失阶与正首项公式。因此其声明不凭空推出全复平面亚纯延拓或函数方程；具体辅助定义与经典数学对象的语义对齐仍须另行核查。这里记录第三方实际核验的范围，不声称本书已复现其构造或证明。
+
 本书的 88 道练习及书内有限模型推导尚未登记为本库已形式化对象。后续校验应逐条检查源陈述、假设、实际声明与公理边界，尤其是同时实现、无限核型行列式、绝对 Lie 坐标及零点全局分析的依赖。不能仅因原稿给出 Lean 入口就将整套理论计入本库的形式化覆盖。
 
 [OpenAI/math 原始说明](https://github.com/openai/math/blob/5fb5af03/README.md) · [更新历史](https://github.com/openai/math/blob/5fb5af03/history.md)。官方称这些材料由未公开的内部模型产生，各项验证程度不同，未确认具体商品模型身份。
