@@ -1,0 +1,15 @@
+# The concrete local quadric: ideal cokernel and genuine residue Tor
+
+- Exact source: [books/homological-algebra/18_hypersurface_matrix_factorizations_and_periodicity.md:63–67](../../../books/homological-algebra/18_hypersurface_matrix_factorizations_and_periodicity.md#L63-L67), SHA256 `1a88846ced084cd17ed028f28f48840d94672f7a7ba0ac50e927715c7c075ec1`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:585–589](../../../books/homological-algebra/SOLUTIONS.md#L585-L589), SHA256 `3402139dfe27de72b0cda1db71f929a764c37512292c05958a60089c6902dba9`.
+- Fixed Git revision: `27dede6623b7fd5618f2d77708af57d8dab4a83d`; independently audited source tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; exact marked source and answer plus relevant context byte-identical.
+- Exact definition-context hashes: books/homological-algebra/18_hypersurface_matrix_factorizations_and_periodicity.md:7–15: `968a3b1fe4ef132da42c6951daaad4e84bf11494d607e47f77b92447547200f2`. No held general theorem or changed example is used as a premise.
+- Verified project dependency source exact at base/current/worktree: `formalization/MathLibrary/HomologicalAlgebra/PolynomialNodeTor.lean` SHA256 `f174d5e67559ce05184192e740709cd963af1d674bad98fbc6c618cda98d7f1f`.
+
+## Mathematical scope
+
+原题63–67、配对答案585–589和实际矩阵分解乘积定义7–15在固定Git base、独审R02树 a8eb2c963e9919fe82d1f8d7f753b37198a88932、当前Git与工作树逐字一致；只使用自足具体例，不调用/重证 held 一般18.1周期定理或差异例18.3。threeVariableEquiv 复用已核验 PolynomialNodeTor 的二变量等价，结合标准 Mathlib finSuccEquiv 构造真正三变量多项式代数与三重多项式代数等价并逐个验证变量。F0=z²−xy，f0=−F0；constant_not_square 明证x乘y只有一个x因子，F0_monic/F0_degree/F0_irreducible 实际调用 Mathlib Eisenstein 判别于素理想(x)，f0_prime 由多项式UFD及取负得真素元素，进而 relation_prime；这是对教材单项式嵌入证明的另一严格证明，不冒认其具体正规形算法已形式化。originEval_surj/originMaximal、split_constant/origin_span 逐次剥离三重多项式常数项，证明真实局部化所用的origin恰为(x,y,z)，非任意假设。S是真正该素理想的 Localization.AtPrime，relation_disjoint/localRelation_map/localRelationPrime 从实际素理想局部化证明f生成的局部理想仍素；R为实际S/(f)，domainR给真实整环。f_ne_zero 与 x0_not_relation/x_ne_zero 分别由局部化单射、真多项式次数及素理想局部化的comap证明具体非零因子及商中非零x。residualS/residualR 由原点求值及所有分母在k非零得到实际局部剩余映射，localR/residualR_maximal/residueEquiv 识别实际剩余域为k。Af,Bf 精确实现原题两张2×2矩阵，Af_Bf/Bf_Af逐项证明原两侧乘积，Af_inj/Bf_inj用实际f非零整环消去。A_red/B_red/AB_zero/BA_zero、pairRed_kernel、A_exact/B_exact 直接对本题具体矩阵的实际商代表做消去并证全周期核像相等。psi 是原题指定的第二行 -zu+xv，psi_range 给真实像 ideal(x,z)，psi_zero_iff_B_zero 利用xy=z²与x非零消去，idealMap_ker 与idealMap_surj 得真正原余核Coker A到实际理想(x,z)的R线性等价 cokernelIdealEquiv。complex和resolution 构造真正次数非负增广秩二自由投射分解及拟同构。tensorPairEquiv 使用实际TensorProduct.prodLeft和lid、tensor_diff_zero 验证实际tensorRight剩余域上的差分全零；torEquiv 使用真正ProjectiveResolution.isoLeftDerivedObj及实际同调与对偶循环/余循环同构，得到所有非负次数包括零次Tor实际R线性同构至k×k。scalarHom/residual_scalar/pairScalarEquiv 明确实际地限制到k标量，actual_tor_dimension 得真正k维数2。完整覆盖原题之两侧矩阵等式、余核理想和所有Tor结论；未主张一般周期分解定理。
+
+## Verification
+
+128 actual named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports contain only allowed propext, Classical.choice, Quot.sound. No placeholders, no shared edits, commit, or push.
