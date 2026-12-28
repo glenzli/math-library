@@ -1,0 +1,32 @@
+# Constructive integration of Theorem 30.1 with Exercises 30.2 and 30.5
+
+Integration/replay only; **no new source object and no duplicate SOURCE_INDEX record.**
+Exact published dependency HEAD at verification: 83557766cc91383beb8d514e1de88083b5494b33; independent mathematics audit tree a8eb2c963e9919fe82d1f8d7f753b37198a88932.
+
+## Exact dependencies and source replay
+
+- **CartanEilenbergConstruction.lean** SHA256 454a922dc3056dbf8b25204646dae2c0ac11502459ea02308d64a2328d8bef27 (published and worktree bytes exactly equal); source id cartan-eilenberg-injective-resolution-construction.
+  - source: books/homological-algebra/30_cartan_eilenberg_resolutions_and_composite_derived_functors.md:5–23; SHA256 3810a68c8fb36a174c9f111f614e761a2e6d0dd2852f0873098e71c3abe4d785; exact fixed record revision, HEAD, R02, worktree.
+- **GrothendieckSpectralConstruction.lean** SHA256 09b46b1b8bd3a2099d236482208da0d774552fcaf579b599dea54cef0922b45c (published and worktree bytes exactly equal); source id grothendieck-spectral-sequence-construction.
+  - source: books/homological-algebra/30_cartan_eilenberg_resolutions_and_composite_derived_functors.md:27–37; SHA256 5fef6ac56b9eb4e81a175b3380b59d4d4fa68f70ad0d61007904abda1616d74d; exact fixed record revision, HEAD, R02, worktree.
+- **GrothendieckDegenerateAxes.lean** SHA256 5684ee7e414ec25491f3a1c26f596ff681c924f9c5f6edee95e527706e10588a (published and worktree bytes exactly equal); source id ch30-ex02.
+  - source: books/homological-algebra/30_cartan_eilenberg_resolutions_and_composite_derived_functors.md:53–57; SHA256 6e2d9fd529ed3d7486eb7c30ca6871e01205f629c9747367d1c252f36b2fb107; exact fixed record revision, HEAD, R02, worktree.
+  - solution: books/homological-algebra/SOLUTIONS.md:1053–1057; SHA256 754955e8bf595d06f7373143350babc8951ecc62dce0d7249acc210ab3e0e2df; exact fixed record revision, HEAD, R02, worktree.
+- **GrothendieckEdgeMap.lean** SHA256 c7831b5c4bc741d271036b4bdf765f896c08cc544e8bfa5607e7c063376083ed (published and worktree bytes exactly equal); source id ch30-ex05.
+  - source: books/homological-algebra/30_cartan_eilenberg_resolutions_and_composite_derived_functors.md:71–75; SHA256 8f34978fbb94d32e71de2cee9483042d47d6d68998344c378855804e919f4f2b; exact fixed record revision, HEAD, R02, worktree.
+  - solution: books/homological-algebra/SOLUTIONS.md:1075–1079; SHA256 a8e54b749c19f10ea5ec0f89b2248053706ea23fb52d3f677153afc8e5e2de23; exact fixed record revision, HEAD, R02, worktree.
+
+## Complete constructive integration of HA30.2
+
+The formerly theorem-conditional GrothendieckDegenerateAxes.GrothendieckData is instantiated by constructiveData. No desired equality, page, collapse, convergence or derived comparison is assumed. quadrantEmbedding embeds the exact Mathlib first-quadrant differential shape into the integer-pair shape of the constructed spectral sequence; pageRestrictionIso uses the already proved **actual first-quadrant support** to show extension by zero of the restriction is isomorphic to the original chain complex. natPageSequence transports real next-page homology through this chain isomorphism and the actual extension homology isomorphism, so it is the required actual Mathlib E₂CohomologicalSpectralSequenceNat, not fabricated page data. The E₂ condition is literally CESecondPageIso.
+For each total degree n, filtrationObjNat is the actual image filtration from Theorem 30.1; filtrationInclNat is its actual inclusion, filtrationGradeIso identifies the actual cokernel with the stable (n+2)-page, and filtrationProjNat is the actual cokernel projection followed by that isomorphism. filtrationShortExactNat proves short exactness by the genuine cokernel exact sequence and an actual short-complex isomorphism. CEFiltrationTopIso and filtrationZero supply the top and bottom. constructiveData thus fills every old field; exactInnerComparison and exactOuterComparison invoke the prior exact-axis proofs on precisely this constructed data under their actual exactness conditions.
+
+## Partial constructive integration of HA30.5: actual CE augmentation kernel, remaining specific map
+
+actualAugVerticalZero verifies that the actual augmentation K→row₀ of the constructed CE resolution is annihilated by its actual vertical map. actualAugHomology identifies the actual horizontal homology augmentation with the actual W-resolution augmentation, using the mapped-row homology/cycles isomorphisms with identity functor and the already verified Z→J and Z→W augmentation squares. actualAugRowVerticalHomology gives the genuine compatibility with the actual vertical W differential. actualAugKernel constructs the actual universal kernel limit by transporting through these isomorphisms and the actual injective W-resolution kernel; its lift and uniqueness are verified. edgeKernelInput then instantiates the exact kernel hypothesis of the prior module GrothendieckEdgeMap in module categories.
+The remaining hypothesis of the old edge-map verification is [IsIso (homologyMap (augTotalG G (augmentation K T) (actualAugVerticalZero K T)) n)]. The new Theorem 30.1 supplies a true isomorphism of total homology with the derived target by the flipped filtration collapse, but its proof does **not identify that specific augmentation-induced morphism** with the isomorphism. An arbitrary isomorphism between the same objects does not prove the specific augmentation is an isomorphism. edgeWithActualKernel retains that precise hypothesis; no claim of full constructive edge-map integration or of a new source object is made. One suitable future proof would establish naturality of the flipped finite-band filtration under the actual augmented comparison (or a genuine filtered quasi-isomorphism theorem), then prove the comparison on the single-layer columns via the actual degree-zero augmentation and positive cohomology vanishing. That is distinct from the already verified object-level convergence and not silently assumed here.
+
+## Validation
+
+Pinned Lean 4.29.1 / Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6: actual independent module lake env lean -o passed; 29 explicitly named declarations replayed axiom reports, standard only propext, Classical.choice, Quot.sound (or none); exact dependency and source/answer hash replay passed. No new axioms, sorry, shared edits, commit/push; no SOURCE_INDEX record added.
+Integration module SHA256 702e7d3a5a06d2955d6c0f861c177d2cd0273024f568f1d459e132231885854c.

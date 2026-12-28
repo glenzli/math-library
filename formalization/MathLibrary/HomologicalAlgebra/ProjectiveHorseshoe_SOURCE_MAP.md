@@ -1,0 +1,19 @@
+# HA Theorem 4.5: actual projective/injective horseshoe and coherent comparison
+
+Exact source: books/homological-algebra/04_projective_and_injective_resolutions.md lines 57–88. SHA256 `c7e1d2bd342e96beab1d2e0df28cabd5903be0fe5a40f2acc769ab6691b2356b`. Entire chapter SHA256 `33193a2ee9d4ef523e18ab09253956f30e56621b98b6e945a466dd4f9bfbfa58`. Fixed Git revision `83557766cc91383beb8d514e1de88083b5494b33`; independent R02 `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; exact HEAD/R02/worktree. Published prior CE dependency SHA256 `454a922dc3056dbf8b25204646dae2c0ac11502459ea02308d64a2328d8bef27`, exact section 30.1 chapter context.
+
+定理4.5完整：任意短正合列及两份预给定端投射分解的真实中间投射分解、逐次双积分裂的短正合复形列与实际增广、任意原交换图的三个同时相容比较链映射及同伦唯一性；同样完整对偶内射分解、比较与各分量同伦。
+
+整个第四章固定 Git base 83557766cc91383beb8d514e1de88083b5494b33、独立审校 R02 a8eb2c963e9919fe82d1f8d7f753b37198a88932、当前 HEAD、工作树逐字完全一致；同一独审和 Git 核验第30章 §30.1 精确上下文以及发布 CartanEilenbergConstruction.lean SHA256 454a922dc3056dbf8b25204646dae2c0ac11502459ea02308d64a2328d8bef27。本条只处理第四章第57–88行定理4.5，不重写、重复计第30章§30.1的注入马蹄构造。
+
+构造部分：opSingleIso 和 unopSingleIso 为真实集中0次复形的逐次对偶链同构；dualInjective 把任意实际 ProjectiveResolution P 取 op 得真实 InjectiveResolution，使用 Projective→op Injective、实际 opFunctor 保持准同构和 single 同构；dualProjective 反向取 unop，实际增广0分量通过两条 aug_zero 精确比较。给原短正合 S 和预指定 P,Q，dualMiddle 直接用此前已核验的 Cartan–Eilenberg 注入马蹄对 S.op、Q.op、P.op 构造中间项；middle 再取 unop 得 actual ProjectiveResolution，incl/proj 是真实反向复形链映射、rowExact 真正短正合、degreeSplit 的每个次数真实 Splitting，termBiprod 给中间项保留原两端的真双积同构，incl_aug/proj_aug 精确证增广0分量的两个原交换方块。未更换任意预给定两端分解，未假设期望的中间分解存在，也未把逐项分裂误作整个链的分裂。
+
+新增同时比较证明：splitRowProjective 对真实 Split 短复形 S 且两个端对象投射，证明 S 是阿贝尔范畴 ShortComplex A 的真实投射对象。任意 S→U 与满 e:T→U 先沿 e.τ₁ 提升左端 f.τ₁ 为 l，再沿 e.τ₂ 提升截面 s.s≫f.τ₂ 为 r；中间映射 s.r≫l≫T.f+S.g≫r、右端 r≫T.g 通过真 S 分裂恒等式和短复形交换性，证明是实际短复形态射且其复合 e 恰回 f。rowComplex 将每一实际分裂行当一个 ShortComplex A 对象，三个真实微分组成同一个下链差分，平方零逐分量验证；rowTermProjective 用刚证投射性。rowAugZero 是三条实际增广组成的短复形态射，rowAugClosed 验证前驱差分复合为零，rowAug 由真实 toSingle₀Equiv 给出整个增广链图。三个投影 functor 的真实映射借 singleMapHomologicalComplex 同构，与预给 P.π、真实中项 M.π、预给 Q.π 分别严格相等（to_single_hom_ext，degree0），所以三个投影链映射均为真准同构。projectionHomologyMapIso 通过每个投影 functor 保持同调的真实 mapHomologyIso 自然方块，得到整条 rowAug 同调箭头的三个实际分量均同构。ShortComplex.isIso_of_isIso 保证该箭头本身同构（wholeRowQuasiIso），故 wholeRowResolution 是原短正合 S 作为 ShortComplex A 对象的真正投射分解，而不是独立存在的三个投射分解。
+
+任意原交换图 f:S→T，用标准 ProjectiveResolution.lift 在 ShortComplex A 中构造 comparison 整条实际提升，三个投影链映射 comparison₁/₂/₃ 自动实际相容，由 comparisonRespectIncl/Proj 精确证明原包含投影两方块，comparisonAug 及三个 comparisonAugᵢ 给出实际增强交换条件。它们在每次 termBiprod 下正是原文允许的上三角兼容矩阵；此证不要求预先任选五个箭头的完整一族全局链映射仍必能匹配，而原文定理只要求存在兼容提升（逐次选择），故没有把较强且未证条件强加给源。comparisonHomotopy 使用 ShortComplex A 的实际 ProjectiveResolution.liftHomotopy，任意两次相容增强提升均给真行同伦；projectiveDegreeZeroHomotopy 直接对应原文每个竖直分解的同伦唯一性，利用真实 to_single_hom_ext 将实际 degree0 增广条件扩充成整个链增强条件。
+
+内射对偶完整：opProjective 把预指定 I,J 经相反范畴实际准同构送到相应投射分解，unopInjective 反向真实保持准同构；injectiveMiddle 使用对偶后的真正 projective middle；injectiveIncl/Proj、injectiveDegreeSplit、injectiveRowExact、injectiveTermBiprod、两条 injectiveInclAug/ProjAug 给原内射版实际分裂行与增广。对任意原交换图 f:S→T，取 f.opMap 的反向 projective comparison 再通过 unopFunctor 反转，得到实际 cochain maps injectiveComparison₁/₂/₃，与包含和投影的两个相容方块及三条真增强公式由前面 projective 结果精确对偶获得。injectiveDegreeZeroHomotopy 真实使用标准 InjectiveResolution.descHomotopy 和 from_single_hom_ext，处理任意两个提升同一原态射的竖直链映射。原文主命题和证明附带的同时比较、逐分量同伦与对偶版本均满足。此为已有 CE 注入存在的真正复用和新增数学结构（行范畴投射分解、同时比较），不是重复第30章源或标准 Mathlib 比较定理。
+
+## Validation
+
+Actual pinned Lean 4.29.1, Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6 independent module -o passed; 83 unique named declaration axiom reports (75 new plus 8 existing dependency/Mathlib declarations) standard-only propext, Classical.choice, Quot.sound. Source verifier exact one new theorem record and all 83 reports. No new axioms, admitted proofs, repeated prior source, shared textbook edits, Git refs/index, commit or push.
