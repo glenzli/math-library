@@ -1,0 +1,15 @@
+# Simultaneously minimal integral representative
+
+- Exact source: [books/homological-algebra/34_pid_chain_smith_blocks_and_homotopy_classification.md:68–72](../../../books/homological-algebra/34_pid_chain_smith_blocks_and_homotopy_classification.md#L68-L72), SHA256 `7377773fae16cae82da4350ab39a117ea22c78f15452fc7f0e83e2229d1dc7e3`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:1225–1229](../../../books/homological-algebra/SOLUTIONS.md#L1225-L1229), SHA256 `896197b1820a4837595a13dfb1129d2a4feb282c968b3d8a45ce1678aaf8fb1c`.
+- Fixed Git revision: `b4a776774395a18223b6cbed2f192636fe9f90c9`; independently audited R02 tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; all source, paired answer and mathematical context blocks byte-identical to current Git and worktree.
+- Definition context chapter 34:5–41 SHA256 `6b28407eb5a5844b31d822544a1193c40a9412f43daf84a3b14ca0a8940f2d82`.
+- Reused released dependency hashes: formalization/MathLibrary/HomologicalAlgebra/IntegerResolutions.lean: `5fb012b9cc4c8106f1dacf6b9d9769a3e32d7e8a7ca3a8e7d9808632e416f898`, formalization/MathLibrary/HomologicalAlgebra/PIDChainSplitting.lean: `be9ee3abe532bb12ebd7a12dcb4855484b27eb6f4469e422e28d6576984fcaf7`, formalization/MathLibrary/HomologicalAlgebra/PIDChainDiagonal.lean: `c880066485fbce219c9c33c4eb2402a38c540393524d3151cc5f23f2f1a462cd`.
+
+## Mathematical scope
+
+原题68–72、解答1225–1229、章34引理/定理/推论定义上下文5–41在固定Git base、独审R02树 a8eb2c963e9919fe82d1f8d7f753b37198a88932、当前Git与工作树逐字一致（整章也一致）。本题的两个周期块是 Mathlib 实际 HomologicalComplex.double，P 的真差分在真实上下项识别下就是 cyclicIntegerSequence m 的乘 m 箭头，其他项为零。F0 是 Mathlib 的 single 真复形；representative 是实际类别双积 (F0 ⊞ P 0 6) ⊞ P 1 4，并非仅给矩阵和秩标记。pSequenceIso 把真上下项和积分余核短正合列精确比较；pLowerHomology 利用真正 opcycles 余核泛性质与下端零差分识别来证明 H_n(P_n(m))≅ZMod m，pUpperHomology 由乘非零整数单性给上端同调为零，pOtherHomology 证明其余为零。homologyComparison 是实际加性 homologyFunctor 所保持的双积，故 representativeH0 与 representativeH1 是真实同调同构 H0≅Z×ZMod6、H1≅ZMod4，其他任意整数次为零。相同评估函子双积比较、自由/有限模及 rank 的积公式证真有限自由性、所有次数 rank=(2,2,1,余零)，representativeZeroOutside 核验真有界。degreeRank 复用已发布的真实周期分裂 splitCoordinates 与实际同调商 homologyCycleQuotient，加上整数域上 rank-nullity，给出每次秩=同调自由秩+本次边界秩+前次边界秩。positiveBoundaryOfTorsion 严格证明真非零挠同调类的循环提升非零，乘杀它的非零标量进入实际边界且不为零（循环子模无挠），所以该边界秩至少1。boundary0Positive/boundary1Positive 在真给定同调中分别以 (0,1)∈Z×Z/6 和 1∈Z/4 为证，homology0RankAtLeastOne 用自由坐标的真实线性注入 Z→H0 给出自由秩≥1。lowerBounds/allDegreeMinimum 对任意满足题设的真有限自由链复形逐次推出 (2,2,1)，并对所有其余整数次给零下界，不依赖假定的 Smith 不变量排序或一般唯一性。givenHomologyIso 在所有整数次给实际同调同构，homotopyRepresentative 复用已发布 PIDChainDiagonal.homotopyEquiv_of_homologyIso 的真正链同伦等价，故确实是原复形同伦代表；minimalAmongHomotopyEquivalent 再由实际同伦诱导的同调同构证明在整个同伦类的逐次下界。unitBlockRankIncrease 证明附加实际 P_n(1) 恰在相邻二次各增加一秩，unitBlockAcyclic 和已验证 PIDChainSplitting.acyclicContraction 给实际单位块收缩同伦。完整 HA34.3，不新增或认领定理34.2的有序 Smith 形一般存在/唯一性，未复查或改动保留范围。
+
+## Validation
+
+55 named declarations compiled with actual Lean 4.29.1 / pinned Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual declaration axiom replay allows only propext, Classical.choice, Quot.sound. No placeholders, shared edits, commit or push.
