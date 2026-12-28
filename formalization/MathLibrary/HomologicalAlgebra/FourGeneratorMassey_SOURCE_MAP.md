@@ -1,0 +1,14 @@
+# Four-generator exterior algebra Massey coset
+
+- Exact source: [books/homological-algebra/38_triple_massey_cosets_and_formality.md:96–100](../../../books/homological-algebra/38_triple_massey_cosets_and_formality.md#L96-L100), SHA256 `a2bab7df3b1fae1de02a5bb16f961e6cc1e3e20eb1bd1d56b8b9bba79c19b7e7`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:1363–1371](../../../books/homological-algebra/SOLUTIONS.md#L1363-L1371), SHA256 `12452a90f58661c560a54fb4d5c3b85ed58ae2884a214de1cf23019d1b01504c`.
+- Fixed Git revision: `027ece15f373d1880351d507f45cd059f1606354`; independently audited source tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; exact marked source and answer plus relevant context byte-identical.
+- Context hashes: books/homological-algebra/38_triple_massey_cosets_and_formality.md:5–38: `7f384da7d49dd4e30895a5cb577c7cee1bcb89cb0e545ffd6f5fae6342e576bb`, books/homological-algebra/38_triple_massey_cosets_and_formality.md:59–78: `9fe7cde8609d47f8ba109b4991bc7d41665142903f9c57bd21e167fd27a6443e`.
+
+## Mathematical scope
+
+原题96–100、配对答案1363–1371、定义/符号及外代数计算上下文5–38、59–78在固定 Git base、独立数学审核 R02 树 a8eb2c963e9919fe82d1f8d7f753b37198a88932、当前 Git 与工作树逐字一致。V=Fin4→ℚ，A 是真实 Mathlib ExteriorAlgebra ℚ V，Grade 是真实各外幂齐次子模，a,b,t,e 为标准独立四个生成元，B 是真实有限子集索引外代数基。cT 使用 Mathlib CliffordAlgebra.contractLeft 的真实 t 坐标收缩（外代数即零二次型 Clifford 代数），parity 使用真实 grade involution；contraction_product 经真实左乘生成元归纳证任意元素的扭曲乘法律，ab_central 经真实外代数反交换及生成元归纳证 ab 中心。d 为中心偶元素 ab 的左乘与 cT 复合，product_rule 证全体带符号乘法式，d_gen/d_a/d_b/d_t/d_e 确证 da=db=de=0、dt=ab；contract_ab_zero 和 Mathlib 收缩平方零给出 d_square。basis_single/pair/ab/at/ae 核实真实外积基与实际乘积一致；grade_span、parity_ιMulti、d_ιMulti_grade 通过任意外积词递归与张成证明 d 全体齐次元增度1、parity 逐次数精确为 (−1)^n，故 graded_leibniz 是真正 DGA 法则。degree1_ι 与 generator_expansion 给出所有一次元的真实四基坐标；degree1_cycle_expansion 使用 ab 非零及微分精确证一次闭元由 a,b,e 张成；d_at,d_ae 由实际 Leibniz 证闭合。Cycles/Boundaries/BoundaryInCycle/H 是真实次数核、前一次微分像和核除像的同调商，boundary_is_cycle 证合法性；d_grade_zero/boundary1_zero 给出一次边界零，boundaries2 从实际一次微分证二次边界恰 ℚ·ab；class_ab_zero 给出 [ab]=0。class_at_ae_independent 以真实基坐标 {0,2} 和 {0,3} 确证在同调中任意组合 r[at]+s[ae]=0 则 r=s=0。DefiningSystem 量化了全部合法一次原像 du=ab,dv=ba，masseyValue 为 p=1 的实际二次闭元，baseSystem 取 u=t,v=−t，base_value/base_class 证 −2[at]。ambiguity_two_coordinates 从真实一次闭元表示和外代数乘法，证明任意左右乘 a 的变化仅有 ab、ae 方向；every_massey_value 通过 u−t,v+t 闭合及 [ab]=0 证明任意实际取值均在 −2[at]+ℚ[ae] 中；realize/realized_class 用 u=t,v=−t+c e 实现每个有理系数点；full_massey_coset 证整个真实集合恰好该陪集，massey_excludes_zero 由 [at],[ae] 独立证不含零。一次边界为零保证一次类代表唯一。这完整覆盖具体题答；未将一般 Massey 代表独立性、自然性或形式性定理计作已证明。
+
+## Verification
+
+97 actual named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports contain only allowed propext, Classical.choice, Quot.sound. No placeholders, no shared edits, commit, or push.
