@@ -1,0 +1,15 @@
+# Filtered extension: stable pages do not determine total homology
+
+- Exact source: [books/homological-algebra/08_double_complexes_and_spectral_sequences.md:135–139](../../../books/homological-algebra/08_double_complexes_and_spectral_sequences.md#L135-L139), SHA256 `e872512c5d99a086539ab3ddb72f3cc365b55646aafbb946813fe57fbd87925d`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:243–247](../../../books/homological-algebra/SOLUTIONS.md#L243-L247), SHA256 `36c82402339e713ea42ff3cce2bc3aed0ce60c9afb5e85f1d15ce435d12108ca`.
+- Fixed Git revision: `ce0a2a75af253d9b67d00c21b189d06d8cb486e7`; independently audited source tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; complete marked blocks and specifically relevant context byte-identical.
+- Context SHA256: 26–30 `d65fd37b8853240a20904826dccfe81a008d6f0cc090b397708b54969968e572`, 34–37 `ed4c93e6f972566fafd3ac671dcfe65c37ff4b5258e9c4af9d68a8cd5a64e998`, 41–47 `06f0818ab86f77bb73d4ba9274b4d9c810c0b4b0ce60de9abdd53201470ed764`, 61–66 `88cfe2b323a757b4e21e02dcfd006371f10b3d709fbefe086eff5cfb8807e2a6`.
+- Published direct/transitive project dependencies, verified byte-identical in fixed revision, current revision and working tree: IntegerResolutions `5fb012b9cc4c8106f1dacf6b9d9769a3e32d7e8a7ca3a8e7d9808632e416f898`, CyclicModules `d34baf1711deb5471c56b60011672febd11339b9549bfbafc68fd30f69f2ad6a`.
+
+## Mathematical scope
+
+原题135–139与题解243–247，以及本题真正所需的 Z_r/B_r 定义26–30、页商34–37、微分及翻页41–47、稳定页表达61–66，在固定 HEAD、独立数学审核 R02树 a8eb2c963e9919fe82d1f8d7f753b37198a88932 与当前工作树逐字一致。未采用或修改周边修订差异行32、72及原8.1题答。M4、M22 是真正 ModuleCat ℤ 中 ZMod4 与 ZMod2×ZMod2。C 是 Mathlib 实际 single chain complex（链降次），F 是每次实际子模：负层为零，0层为给定 U，在正层为全模（其余各次数本身为零）；F_mono、F_bounded_below、F_exhaustive、F_closed 逐项证明真正滤过、有限和微分保持。Zr、Br 按固定原文公式用真正线性映射 comap/map 和交构造：由于 C 真正微分为零，Zr_eq、Br_eq 得分子恰 F_p、边界零；numerator/denominator 逐一建模 E_0 和 E_r 公式，证明包含关系，pageTerm 是实际子模商，在全部 r,p,q 证明等于 grade 关联分次。differential_representative_zero 证明代表元真实 dx=0，故原文诱导页微分为零。page 是实际带正确同调双指标方向 (−r,r−1) 的 Mathlib HomologicalComplex；spectral 为 Mathlib 实际 SpectralSequence 结构，逐页同调到下一页的同构由真实 ShortComplex.HomologyData.ofZeros 给出；这些页不是仅凭空指定维数，而由 pageTerm_eq_grade 严格匹配实际滤过商。F_zero、gradeAtZero、subQuotBot/Top、lowerGrade/upperGrade、gradeOutside 证明仅(0,0)、(1,−1)有非零对象，两个格分别实际同构到 U 和 M/U。even 是 ZMod4 的乘2核，even_is_even_classes 逐有限元素核证它也是真正乘2像（偶数类），even_eq_ker 证明它恰为实际 mod2 约化的核；evenLower 复用经过验证的循环模乘法核 gcd 坐标，evenUpper 用真实商核同构；firstFactor 为实际第二投影核并证明成员恰第二坐标0，firstLower/Upper 给实际第一因子和商的同构。cyclicLower/UpperPage、splitLower/UpperPage 得四份 ZMod2；stablePageIso 和 stableComplexIso 对每个 r≥0、每个双指标给实际两个页复形同构。totalHomology 与 totalOutside 通过实际 single complex homology API 获得真实总同调；cyclic_order_four 及 split_exponent_two 分别证明一阶四元素及后一模二倍为零；modules_not_iso、total_not_iso 严格证明两个零次总同调不可能同构。原题和题解结论完整核验；不计一般滤过谱序列翻页/收敛构造或一般 SpectralObject 比较。
+
+## Verification
+
+All 60 named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports: no axioms outside propext, Classical.choice, Quot.sound. No placeholders. Only this module and two source records are owned. No shared files, commit, or push.
