@@ -1,0 +1,2 @@
+import MathLibrary.Analysis.QuantilePowerExamples.MovingTriangularPeak
+import MathLibrary.Analysis.QuantilePowerExamples.ShiftedPowerQuantile
