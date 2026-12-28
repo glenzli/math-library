@@ -1,0 +1,15 @@
+# Four actual C4-by-C8 extension classes
+
+- Exact source: [books/homological-algebra/16_group_extensions_and_second_cohomology.md:77–81](../../../books/homological-algebra/16_group_extensions_and_second_cohomology.md#L77-L81), SHA256 `40e137cfbf9d0f86fd26b9e258e6cb9b8c5a60c83e77677cd7b1c4e716a5b308`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:484–492](../../../books/homological-algebra/SOLUTIONS.md#L484-L492), SHA256 `5f33b2beb083a432de3456636071288b5f7775a908f5f4610ecebde328779eae`.
+- Fixed Git revision: `8f6a8a495dbfa827159ac6f4fecba68ff4f6cfc3`; independently audited source tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; exact marked source and answer plus relevant context byte-identical.
+- Context hashes: 5–32: `d84b3c5f941c471364a439407b465b60bd12667b9644d24ab4e1eb17af33e171`, 34–47: `dd23484ab79b64b6a8011afdb173337e40dd9df7c4195407f0ea83e7a4118c6a`, 49–67: `9a774fa1958ba701d996facd9652f984813bb0d8b118f038b209ff3aa785d2c0`.
+- Published direct/transitive dependencies exact SHA: GroupExtensionH2 `4d720a9994829b4e56959759bf2f6dd8a48fb3ab32aa494dd900c22c3a125aef`, CyclicExtensionPowers `7dbfab2a475af0470a86ca672ff856ee89ac72ff8c23e1d53fd4d09d82fa2d90`, CyclicExtensionPullback `6e380b9c817d9cfc81c8b2ec6f6c6c7c21651f362667faaa05953edbf2e281ef`.
+
+## Mathematical scope
+
+原题77–81、题解484–492及相关5–32真实固定作用群扩张及闭链、34–47真实分类和49–67循环群范数类及进位因子集，在固定 Git base、独立数学审核 R02 树 a8eb2c963e9919fe82d1f8d7f753b37198a88932 与当前工作树逐字一致。本题取真实 C₄=Multiplicative(ZMod 4)，系数 N=Multiplicative(ZMod 8)，复用实际平凡 MulDistribMulAction 及真实 H²分类和循环范数余陪集比较。norm_range_exact 以真实四次幂核验范数像恰为加法坐标0,4；representative_cover 与 representative_distinct_mod_norm 各用真实有限 ZMod 运算逐一核验四个代表0,1,2,3覆盖所有范数陪集且互不相同。classOf 通过既有 trivialCarry 同态取得实际 Mathlib H² 元素，而非另造形式商；classOf_injective/surjective 通过已有真实核=范数像以及满射定理，把有限范数陪集计算传至真正 H²；fourClasses 是实际 Fin 4 与真实 H² 的双射。invariant/factor/extension 是既有证明的真实循环进位 cocycle 与 Twisted GroupExtension。extension_class 把每条实际扩张与实际 H² 类精确对应，extension_inequivalent 从真实分类证明不同代表确给不等价扩张；allExtensionsCovered 对任意真实中间群和固定作用的 GroupExtension 证明其与四条中之一等价。kernelGenerator、liftGenerator 是实际核生成元 r 与商生成元提升 T，kernel_power_eight、lift_power_four、commute_generators 完整证明题解的 r^8=1、T^4=r^a、Tr=rT 关系。题解以整数矩阵 Smith 标准形给同构型，这里直接构造更具体的真正群同构，不假设矩阵商或未证的呈示定理：mapZero(m,j)=(j,m)；mapOne(m,j)=4m+j mod32；mapTwo(m,j)=(m mod2,2m+j mod16)；mapThree(m,j)=12m+j mod32。实际 m,j 是 Twisted.kernel/base 的真实 ZMod 代表，ofCoords/coords 仅给底集的双射，不改变原真实 Group 实例。对每个映射，map*_mul_coords 在全部8×4底集元素的有序对上用 Lean decide 逐一核验真实进位乘法相容性；map*_inj_coords / map*_surj_coords 对全部可能底集坐标和目标元素核验真正单射、满射。isoFromCoords 将这些具体严格内核检验的有限数学等式与单位式转为真正 MonoidHom 和 MulEquiv，middleZero/One/Two/Three 分别为真实中间群到 C₄×C₈、C₃₂、C₂×C₁₆、C₃₂ 的实际乘法同构。oneThreeMiddleIso 构造两实际中间群的明确同构，oneThreeInequivalent 保留核和商的真实 GroupExtension 等价不可能，完整验证原题最后强调的区别。完整题答，并未声称另证明一般 Smith 正规形或抽象有限群分类。
+
+## Verification
+
+48 actual named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports contain only allowed propext, Classical.choice, Quot.sound. Finite certificates use Lean decide and are independently kernel checked. No placeholders, no shared edits, commit, or push.
