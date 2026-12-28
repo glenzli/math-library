@@ -1,0 +1,14 @@
+# The concentrated-degree minimal-arity reduction
+
+- Exact source: [books/homological-algebra/33_a_infinity_arity_extensions_and_hochschild_obstructions.md:60–64](../../../books/homological-algebra/33_a_infinity_arity_extensions_and_hochschild_obstructions.md#L60-L64), SHA256 `1508c5903a51884a9f3adf1f9ab9ad038d5e999de8b959fb20af812e27dcf82e`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:1189–1193](../../../books/homological-algebra/SOLUTIONS.md#L1189-L1193), SHA256 `d884576662c520942ed6a030081c1c505854fda5cdb2371adec06545bc11f289`.
+- Fixed Git revision: `f750d413e6073feac862ba1947b020a5822db275`; independently audited source tree `a8eb2c963e9919fe82d1f8d7f753b37198a88932`; exact marked source and answer plus relevant context byte-identical.
+- Context hashes: books/homological-algebra/33_a_infinity_arity_extensions_and_hochschild_obstructions.md:29–36: `108c8a7dbbce4698af1c6774c452f5ba096f9200c5dc47f6c4af347a57e9cdbf`, books/homological-algebra/32_hochschild_insertions_and_minimal_a_infinity_coordinates.md:5–31: `6c7900f14c982d1ca65618fb93db46c632702ccdab33767276fa2ae4cfaa1235`, books/homological-algebra/32_hochschild_insertions_and_minimal_a_infinity_coordinates.md:33–53: `6741c2062a0122823101980614c497ad791bac58991a446bc1bf922a18f29019`.
+
+## Mathematical scope
+
+原题60–64、配对解答1189–1193、Ch33平方分量语境29–36以及 Ch32 悬移、逐元数带符号插入、Taylor 分量及余代数态射公式5–31、33–53，在固定 Git base、独立数学审核 R02 树 a8eb2c963e9919fe82d1f8d7f753b37198a88932、当前 Git 与工作树逐字一致。W、U 为任意域上的真正向量空间，concentrated 给出真实分次子模 W^d 仅 d=−1 时是全空间，其余为零；Arity 是实际 k-多线性映射（等价于张量幂线性映射）。HasDegree 以任意同次输入的实际总次数 d−n 表示次数约束，从而 degree_outside_zero 对每个输入证明输出为零并用多线性映射外延得到真零映射。only_binary/only_linear 对任意元数严格排除次数一的 b_n 除 n=2、次数零的 F_n 除 n=1。mulOf/binaryOf 使用实际 Mathlib 多线性 curry 与一元线性同构，将二元 Taylor 分量与实际双线性映射互构，逐项证明两侧逆与取值等于对应二元运算；unaryOf 把一元 Taylor 分量变成真正线性映射。insertTerm 在真实多线性映射上取连续输入块、其左右输入与前段跨过次数−1元素所得符号 (−1)^i；squareProjection 以有限求和定义每条词上真实平方长度一投影公式。insertTerm_zero_left/right 不把局部零当假设，证明零外/内元数项由真实多线性和零坐标消失。square_projection_reduce 由次数定理逐项证明任意长度的平方投影只有长度3的 b₂ 两个插入可能非零；insertion_triple 精确计算两个符号相反的括号项；all_square_projections_iff_assoc 证明所有元数平方长度一投影恒零充要实际双线性结合律。binaryFamily 构造整个 Taylor 分量族并核验次数与唯一重建性；associative_family 从任意满足结合律的双线性乘法得到所有实际投影为零。linearFamily 构造、识别所有次数零分量，binary_coordinate_iff 证明真正二元交织公式等价于 unaryOf 的保乘法条件；left/rightCoordinateProjection 分别是度数已排除所有非线性 F_j 之后由唯一 F₁ 留下的真实投影公式，all_coordinate_projections_iff 对所有元数证明它们相等充要同一保乘法条件。inverse_linear_multiplicative 验证可逆线性保乘法映射的真正线性逆也保乘法，完全不要求单位。原解答明确要求的度数判别、悬移符号的长度一投影/结合律及线性代数同构归约均完整核验；未声称证明任意分次张量余代数的一般延拓唯一性、一般 A∞ 结构或任意余导子模型比较，这些不属于本习题的具体度数归约。
+
+## Verification
+
+43 actual named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports contain only allowed propext, Classical.choice, Quot.sound. No placeholders, no shared edits, commit, or push.
