@@ -1,0 +1,154 @@
+{
+  "formatVersion": 1,
+  "id": "synthetic-arithmetic-cohomology",
+  "title": "综合算术交理论与上同调",
+  "description": "从 Frobenius 图的交理论和实值长度范畴，经过 Artin 谱能量、算术 Riemann–Roch 与 Galois 比较，走向 BSD 首项公式及其等变推广。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "volumes": [
+    {
+      "id": "intersection",
+      "title": "第一部分　综合算术交理论"
+    },
+    {
+      "id": "construction",
+      "title": "第二部分　算术截面、接缝与 Riemann–Roch"
+    },
+    {
+      "id": "comparison",
+      "title": "第三部分　系数比较、Selmer 复形与局部体积"
+    },
+    {
+      "id": "leading",
+      "title": "第四部分　周期、L 函数与 BSD"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md",
+      "title": "序与目录"
+    },
+    {
+      "id": "projection-and-intersection",
+      "file": "01_projection_and_intersection.md",
+      "volume": "intersection"
+    },
+    {
+      "id": "frobenius-graphs",
+      "file": "02_frobenius_graphs.md",
+      "volume": "intersection"
+    },
+    {
+      "id": "smoothed-trace-laplace",
+      "file": "03_smoothed_trace_laplace.md",
+      "volume": "intersection"
+    },
+    {
+      "id": "arithmetic-axes",
+      "file": "04_arithmetic_axes.md",
+      "volume": "construction"
+    },
+    {
+      "id": "length-categories",
+      "file": "05_length_categories.md",
+      "volume": "construction"
+    },
+    {
+      "id": "seams-joint-kernels",
+      "file": "06_seams_joint_kernels.md",
+      "volume": "construction"
+    },
+    {
+      "id": "spectral-energy",
+      "file": "07_spectral_energy.md",
+      "volume": "construction"
+    },
+    {
+      "id": "positive-interpolation",
+      "file": "08_positive_interpolation.md",
+      "volume": "construction"
+    },
+    {
+      "id": "cech-and-euler",
+      "file": "09_cech_and_euler.md",
+      "volume": "construction"
+    },
+    {
+      "id": "two-axis-riemann-roch",
+      "file": "10_two_axis_riemann_roch.md",
+      "volume": "construction"
+    },
+    {
+      "id": "forest-determinants",
+      "file": "11_forest_determinants.md",
+      "volume": "construction"
+    },
+    {
+      "id": "zero-recovery",
+      "file": "12_zero_recovery.md",
+      "volume": "construction"
+    },
+    {
+      "id": "loss-capacity-topology",
+      "file": "13_loss_capacity_topology.md",
+      "volume": "comparison"
+    },
+    {
+      "id": "finite-coefficients",
+      "file": "14_finite_coefficients.md",
+      "volume": "comparison"
+    },
+    {
+      "id": "galois-localization-fiber",
+      "file": "15_galois_localization_fiber.md",
+      "volume": "comparison"
+    },
+    {
+      "id": "kummer-selmer-certificates",
+      "file": "16_kummer_selmer_certificates.md",
+      "volume": "comparison"
+    },
+    {
+      "id": "integral-recovery-and-determinants",
+      "file": "17_integral_recovery_and_determinants.md",
+      "volume": "comparison"
+    },
+    {
+      "id": "period-height-regulator",
+      "file": "18_period_height_regulator.md",
+      "volume": "leading"
+    },
+    {
+      "id": "local-euler-and-section-potentials",
+      "file": "19_local_euler_and_section_potentials.md",
+      "volume": "leading"
+    },
+    {
+      "id": "relative-and-absolute-volumes",
+      "file": "20_relative_and_absolute_volumes.md",
+      "volume": "leading"
+    },
+    {
+      "id": "strong-bsd",
+      "file": "21_strong_bsd.md",
+      "volume": "leading"
+    },
+    {
+      "id": "artin-twists",
+      "file": "22_artin_twists.md",
+      "volume": "leading"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md"
+    }
+  ]
+}

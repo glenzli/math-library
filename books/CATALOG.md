@@ -120,6 +120,7 @@
 - [代数形变理论](algebraic-deformation-theory/README.md)
 - [代数交叉理论](algebraic-intersection-theory/README.md)
 - [算术张量几何](arithmetic-tensor-geometry/README.md)
+- [综合算术交理论与上同调](synthetic-arithmetic-cohomology/README.md)
 - [双有理几何](birational-geometry/README.md)
 - [凝聚数学讲义](condensed-mathematics/README.md) · [英文版](condensed-mathematics/locales/en/README.md)
 - [K 理论](k-theory/README.md)

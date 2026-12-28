@@ -114,7 +114,7 @@
 | 11D | — | [第一章　从两段互素的半长恢复勾股三元组](msc-11-pythagorean-triples-and-square-areas/01_primitive_pythagorean_triples.md) | — |
 | 11E | — | [第一章　怎样从一个零值向量拆出双曲平面](msc-11-quadratic-forms-and-witt-theory/01_hyperbolic_splitting_and_witt_cancellation.md) | — |
 | 11F | — | [有限群表示作为先修](langlands-program/03_finite_representations_and_invariant_subspaces.md) | — |
-| 11G | [算术张量几何专题入口](arithmetic-tensor-geometry/13_applications.md) | — | — |
+| 11G | [算术张量几何专题入口](arithmetic-tensor-geometry/13_applications.md)；[综合算术上同调与 BSD](synthetic-arithmetic-cohomology/21_strong_bsd.md) | — | — |
 | 11H | [第二十五章　同样的格点密度，谁装球更满、谁离格点更近](mathematics-of-crystal-symmetry/25_cubic_lattice_packing_covering_and_second_moments.md) | — | — |
 | 11J | — | [第一章　怎样用一个小于一的正整数证明无理性](msc-11-irrationality-and-rational-approximation/01_integer_witnesses_for_irrationality.md)；[第一章　把整数指数的端点值分成两种整除情形](msc-11-hermite-proof-of-transcendence/01_endpoint_divisibility_and_integral_identity.md) | — |
 | 11K | — | [第一章　把参数平均以后，怎样得到几乎处处等分布](msc-11-metric-equidistribution-and-normal-numbers/01_orthogonality_and_metric_weyl_theorem.md) | — |
@@ -155,7 +155,7 @@
 | 14D | [第三十章　两个点碰到一起，为什么还留下一个方向](algebraic-deformation-theory/30_length_two_hilbert_charts_and_tangent_directions.md) | — | — |
 | 14E | [第六章　理想的爆破与唯一提升](birational-geometry/06_ideal_blowups_and_universal_property.md) | — | — |
 | 14F | [Čech 比较与上同调接口](sheaf-theory/08_cech_complexes_and_comparison.md) | [第一章　从万有导子到穿孔直线的留数](msc-14-algebraic-de-rham-cohomology/01_kahler_differentials_and_affine_residues.md)；[第一章　首一方程何时给出有限 étale 态射](msc-14-finite-etale-covers/01_monic_algebras_and_etale_criterion.md) | [几何 Langlands 范畴等价](commutative-algebra-and-algebraic-geometry/FRONTIER.md) |
-| 14G | [既有算术比较专题](arithmetic-tensor-geometry/13_applications.md) | — | — |
+| 14G | [既有算术比较专题](arithmetic-tensor-geometry/13_applications.md)；[综合算术交与上同调](synthetic-arithmetic-cohomology/10_two_axis_riemann_roch.md) | — | — |
 | 14H | [第十四章　把平方根的两张纸接成紧黎曼曲面](riemann-surfaces/14_hyperelliptic_models_and_infinity_charts.md) | — | — |
 | 14J | [第三十四章　把平面爆破六次以后，为什么恰有二十七条负一曲线](birational-geometry/34_six_point_blowup_and_twenty_seven_exceptional_curves.md) | — | — |
 | 14K | [第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛](riemann-surfaces/54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md) | — | — |
