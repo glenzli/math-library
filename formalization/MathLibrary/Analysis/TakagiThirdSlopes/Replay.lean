@@ -1,0 +1,3 @@
+import MathLibrary.Analysis.TakagiThirdSlopes.TakagiDyadicSlopes
+import MathLibrary.Analysis.TakagiThirdSlopes.TakagiThirdNondifferentiability
+import MathLibrary.Analysis.TakagiThirdSlopes.TakagiThirdSlope

@@ -1,0 +1,4 @@
+import MathLibrary.Analysis.RationalDerivativeOscillations.DenseDerivativeOscillation
+import MathLibrary.Analysis.RationalDerivativeOscillations.OscillatorySeries
+import MathLibrary.Analysis.RationalDerivativeOscillations.RationalOscillationFunction
+import MathLibrary.Analysis.RationalDerivativeOscillations.RationalUnitEnumeration
