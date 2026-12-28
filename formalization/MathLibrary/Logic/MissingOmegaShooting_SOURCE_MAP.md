@@ -1,0 +1,9 @@
+# 遗漏 ω 的真实末端条件、稠密闭子偏序与局部主条件边界
+
+- [实际同书补充锚页（不是新增原教材章）](../../source-anchors/book-logic-and-set-theory/appendix-k-missing-omega-shooting.md)、[独立配对源索引](../../source-anchors/book-logic-and-set-theory/missing-omega-shooting.jsonl)。真正第28章练习28.3，固定 dea445f3a2bc0b0ee7af880891724509c0231dc1。独审冻结章 SHA256 6d795c801056ecdb01f6fb5dce693ad2c896a9b821ded929bd28895ea8beac95 与五实际配对答案聚合 SHA256 bad5e369386bd91b5cf17296e7f35aefa8f9598c05a16934342338e7c7ab6bb4 精确一致；题面53–57、答案1341–1345，未读取活跃共享 SOL。
+- 直接复用已发布真 ClubShootingUnion/Cap/Master 及 ClubStationary，和已完成本地冻结依赖 ClubShootingExamples（树 7c5f8b00c31568270743bce9a26d08fb1fef73c8，真实外部全域 ω1 可数闭）与 PreorderMasterExamples（树 0a3128b499ba30876122f0f52a4d3f59b234154d，实际 LocalEnumeration/ClosedOver/真实递归）。依赖真实字节匹配各自冻结版本；不重复旧结论。Mathlib 真序数、有限自然初段、Club 的序数上确界定义直接复用。
+- 真实 S=Iio(ω1)∖{ω} 与实际尾段 [ω+1,ω1) 为 club 且包含于 S（尾段⊆S）。真实有限自然初段 {0,...,n} 形成真实合法条件，逐比较证明下降 EndExt；任何共同加强含所有实际自然数，由在 ω 的真实闭性必须含ω∉S，证明全条件族不闭而非仅举抽象序列。
+- High 定义实际条件中含 a>ω，等价非空且最大元>ω。真 S 无界及 tail_dense 证明全实际条件族中 High 稠密，真末端加强保持High。对High的任意实际外部下降链，先遗忘S限制而不改载体/可数/闭性/最大元，复用真实外部全域 ω1 的可数闭性得真正共同下界r；第一项已有高点a>ω，因此 r 的末端延长初段保持迫使若ω∈r，则ω已在第一项，矛盾。恢复同一载体S限制得到真允许下界，仍在High且真加强全链。无假设所需局部闭性。
+- 局部主条件：真实外部 MissingCondition 上以实际 EndExt 构造局部 Preorder 实例（不改全局接口），给真实可数要求、H内每稠密集合一步加强及H内可进入High的明确局部条件。取真实初始高条件，复用一般预序的真正递归在 H∩High 得实际逐条件见证。High闭性证明真实高序列集合满足 ClosedOver，递归的所有项在该族内。实际共同下界真加强第一高条件，因此在High，且逐个实际H见证由真实相容性 MasterOn 证明原始p下主条件。
+- **原28.3整体保留 partial。** 以上实际外部组合结论及局部条件主条件完整，不把旧模型 κ=ω1^M 当作外部ω1，不宣称外部可数性蕴含 M 内计数/递归/elementarity/集合形成，也未机械推导完整旧模型内部properness。源索引及solution status均partial。计一个明确原partial / 两真锚声明共享同一源锚；不虚计内部完整，不重复先前主条件特化。
+- 仅四个独立新增工件；无共享聚合、旧锚或任何受限章节修改。复现：formalization 内 `lake build MathLibrary.Logic.MissingOmegaShooting` 与 `python3 verify_sources.py --index source-anchors/book-logic-and-set-theory/missing-omega-shooting.jsonl`。
