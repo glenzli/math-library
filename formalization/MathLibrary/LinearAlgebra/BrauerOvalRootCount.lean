@@ -36,7 +36,9 @@ private theorem exists_root_tuple {n : ℕ} {m : Multiset ℂ} {K : Set ℂ}
   change (↑(List.ofFn l.get) : Multiset ℂ) = m
   rw [List.ofFn_get, hRepr]
 
-private theorem continuous_root_count_of_disjoint_compacts {T : Type*} [TopologicalSpace T]
+/-- In a continuous monic polynomial family of fixed degree, the root multiplicity
+count in an isolated compact part is continuous. -/
+theorem continuous_root_count_of_disjoint_compacts {T : Type*} [TopologicalSpace T]
     {n : ℕ} {U V : Set ℂ} (hU : IsCompact U) (hV : IsCompact V) (hDis : Disjoint U V)
     (p : T → ℂ[X]) (hMonic : ∀ t, (p t).Monic) (hDegree : ∀ t, (p t).natDegree = n)
     (hEval : Continuous fun t => fun z => (p t).eval z)
