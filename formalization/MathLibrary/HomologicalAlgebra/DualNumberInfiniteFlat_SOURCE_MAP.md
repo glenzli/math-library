@@ -1,0 +1,14 @@
+# Dual number infinite flat dimension
+
+- Exact source: [books/homological-algebra/07_tor_and_flat_resolutions.md:242–246](../../../books/homological-algebra/07_tor_and_flat_resolutions.md#L242-L246), SHA256 `1ed91edac9faad0405c17799b946321509c4baec869b9eb49dd58420bb254dd5`.
+- Exact answer: [books/homological-algebra/SOLUTIONS.md:223–227](../../../books/homological-algebra/SOLUTIONS.md#L223-L227), SHA256 `5d9717aa1fb53356d73a2f00950558428315f43bde8c2455bb5222404bb7fa05`.
+- Fixed Git revision: `bda8991d8c2259f6c57c27e07300d730ae1b01b6`; independently audited source tree `29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6`; complete marked blocks and context 185–193 byte-identical in current source.
+- Context SHA256 `4810984347c4f6c118f285c0f08a4605674aa72c8c3a8a3f1f6d899775dd84d1`.
+
+## Mathematical scope
+
+精确原题HEAD242–246（独审/live244–248）、题解223–227，平坦分解长度定义/判据上下文HEAD185–193（独审/live187–195）逐字一致；固定HEAD和独立数学审核 R01树 29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6。R=真实 Mathlib DualNumber k，k 为域。residue_ker 核证常数项环态射的核恰为 ε 生成的实际理想，residueQuotient/ residueQuotient_mk 给出字面商环 R/(ε) 到 k 的真环同构和代表元公式，residueModuleLinearEquiv 真 R-线性同构表明已发布 residue module 正是源中商模。P 直接复用已发布 DualNumberExt 的真实无限逐项自由 ProjectiveResolution，具实际增广及拟同构；dualNumber_periodic_d 与 dualNumber_epsilon_kernel_eq_image 是已证真正 ε 微分及核像重合结果，不重复。epsilon_acts_zero 证明实际残差模作用；right_epsilon_zero / left_epsilon_zero 在实际张量积上用生成元归纳及张量平衡关系核证张量后每支真微分为零。firstModel 和 secondModel 是真正 tensorRight / tensorLeft 施加于完整实际 P，firstTerm/secondTerm 为真实单位同构，将每项识别为 B；firstDifferential/secondDifferential 核证所有下标微分实际为零，firstHomology/secondHomology 由实际 cycles/边界同调 API 构造每个次数（含0）真同调同构。residueTorFirst/Second 经真正投射分解与实际导出函子比较，得到全部非负次数真实 Mathlib Tor′ 和 Tor 同构于 B≅k，非零由实际 k 的 1≠0。FlatResolutionLE 用递归 syzygy 短正合列精确表达通常有限长度平坦分解：长度0是平坦 N，d+1 是真实 0→K→F→N→0，F 平坦、K 有长度至多 d 的同类分解；无目标当假设。tensorChains 真实固定 P 并变化系数，逐项投射从而平坦，tensorChains_shortExact 证明任意短正合系数列逐项实际保持正合。torComparison 将每项实际链同调与真实 Tor′ 对应，flatCoefficientHigher 直接复用已发布平坦消失定理。flatResolution_vanishing 对长度和正合移维做真归纳，利用实际 hT.δIso 在中间项两邻次消失时给出真实连接同构，对任意 i>d 证明实际 Tor′ 消失。residue_flat_dimension_infinite 用每个非负 d 的真实第 d+1 次非零与该定理矛盾，严格排除任何有限长度，而非仅证非平坦或投射维数无穷大。完整原题及配对答案，未假设一般 Tor 平衡性，未冒认当前 Mathlib 无独立数值 fd 定义时的数值函数；数学结论是任何有限平坦分解均不存在。已发布依赖 HEAD/live SHA256一致：{'DualNumberExt': '9d2fcfeaebd7e2ddab42086d41d52aa264984c9485a826d8ca01664d3a87b984', 'DualNumberYoneda': '42437a12e228d624a0cb12fc009bb50cd707abca339b4e9d4941e8a11aeb6bf2', 'IntegerResolutions': '5fb012b9cc4c8106f1dacf6b9d9769a3e32d7e8a7ca3a8e7d9808632e416f898', 'FlatModules': 'a837af486c9ac5dfe572754df61c5762ae30d77b76b7017d1774933bf52d9e0b'}。
+
+## Verification
+
+All 30 named Lean declarations compiled with pinned Lean 4.29.1 and Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6. Actual axiom reports: no axioms outside propext, Classical.choice, Quot.sound. No placeholders. Only this module and two source records are owned. No shared files, commit, or push.

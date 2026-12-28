@@ -1,0 +1,10 @@
+# 群 Bar 低阶边界与 S₃ 平凡系数 H¹（练习15.1）
+
+来源：[同调代数第15章练习15.1](../../../books/homological-algebra/15_bar_resolution_and_shapiro.md)，固定修订 `bda8991d8c2259f6c57c27e07300d730ae1b01b6`，142–146行，`ha-bar-first-degrees`，区间 SHA256 `75679c94a8033eba9c395bfa88070c1d00aa4ed41ef0164a3d76b4a6c00840d9`，固定整章 SHA256 `f9c53d82c81421bb08588384f1072dd6d715387dd04644045427a7e00846b675`。
+
+配对 [解答15.1](../../../books/homological-algebra/SOLUTIONS.md#第十五章)，406–415行，`ha-bar-first-degrees-solution`，区间 SHA256 `fd90cb27f96cc914eaf92165cd45ff165946e2e5ba55f56fd3d3845c837698d4`，固定整册 SHA256 `36f6f217746918694680dcf932730f3472c447953dcef696737e43a8d27fbbd9`。核验上下文：9–14行 SHA256 `3fd2ec5af9d67cfa3252647fe3a5736d76a21e5940932989f79832bd703aa41b`；18–18行 SHA256 `53443e41126b320dfbe59cfedbbcea4c6f6a79991e7a7fe4b5fb930840a1c251`；36–44行 SHA256 `65f8c9995ce5a65a1c2bbacf25cf000f1780c03df730d6e7ebce324922a3bfa8`；59–65行 SHA256 `82e34ef68f898c51104a17e3e657bdd0a567d083a79382bd7224888e89209467`。以上各精确区间在 HEAD、独立数学审校冻结树 `a8eb2c963e9919fe82d1f8d7f753b37198a88932` 和当前逐字一致。
+
+[Lean 源码](SymmetricThreeBarFirst.lean) · [局部来源索引](SymmetricThreeBarFirst_SOURCE_INDEX.jsonl)
+
+- 精确原题142–146行、题解406–415行、定义9–14行、直接边界相消18行、齐次坐标36–44行和低次识别59–65行在固定HEAD、独立数学审校冻结树 a8eb2c963e9919fe82d1f8d7f753b37198a88932 与当前逐字一致。实际Mathlib Rep.standardComplex（真正自由分解标准库）底层有限支撑自由整数模；d1_actual/d2_actual 对齐真实复形微分，d1_edge/d2_triangle 按实际交错删除逐项核证，vertex_action/edge_action 证明真实群作用，d1_generator_action/d2_generator_action 核验题中的(g−1)[]、g[h]−[gh]+[g]，direct_boundary_cancel 显式展开并相消，boundary_cancel_all 由自由基扩到实际整个模。实际 S₃=Equiv.Perm (Fin 3)；字符 Additive S3→+ZMod 6。所有非平凡对换共轭用真实置换与核证的有限存在性及乘法恒等式推得；char_determined 用标准对换生成归纳；char_eval_two_torsion 利用真实平方=1，枚举 ZMod 6 中真实二阶挠元0和3（核decide，无native）。显式符号群同态复合 signModSix 得真字符 signChar，核证非零和两倍为零，任一字符恰为零或signChar，fromTwo 是实际双射群同态，characterCoordinates 是整数线性等价。直接复用标准 H1IsoOfIsTrivial 与这个等价给真实 groupCohomology H¹≅ModuleCat.of ℤ (ZMod 2)。完整具体题答，不重写一般 Bar 分解或 H¹ 标准识别。
+- 35 个真实 Lean 声明，pinned Lean 4.29.1 / Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6，标准公理及精确源核验。仅本地冻结，不提交或推送。

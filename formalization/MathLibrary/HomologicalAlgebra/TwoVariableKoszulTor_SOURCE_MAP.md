@@ -1,0 +1,10 @@
+# 二元多项式环的 Koszul 分解与真实 Tor（练习12.2）
+
+来源：[同调代数第12章练习12.2](../../../books/homological-algebra/12_cyclic_groups_and_koszul_complexes.md)，固定修订 `bda8991d8c2259f6c57c27e07300d730ae1b01b6`，HEAD163–167行（审校及当前165–169行），`ha-worked-2`，区间 SHA256 `f7d90cd2af2703a656367bd088627056a92d812004fcf06aacdaf27aece2f467`，固定整章 SHA256 `e80f6165467e5a19e4c00c772aaac507ece9bd31f9fad54de1afcab2e5bdf62d`。
+
+配对 [解答12.2](../../../books/homological-algebra/SOLUTIONS.md#第十二章)，322–326行，`ha-worked-2-solution`，区间 SHA256 `24f80532d84f204d510071f70c23ce6903134e82951c5540c866c15d3ab56f8e`，固定整册 SHA256 `36f6f217746918694680dcf932730f3472c447953dcef696737e43a8d27fbbd9`。核验上下文54–71行 SHA256 `c443dace3e4b3bc3825822896fad96770fa6e2569fe2e71a04cd0f7fc8c42b2c`。以上各精确区间在 HEAD、独立数学审校冻结树 `29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6` 和当前逐字一致。
+
+[Lean 源码](TwoVariableKoszulTor.lean) · [局部来源索引](TwoVariableKoszulTor_SOURCE_INDEX.jsonl)
+
+- 精确原题固定HEAD163–167行（独立审校及当前165–169行，完整标记字节一致）、题解322–326行、Koszul 定义及正则列自由分解54–71行在固定HEAD、独立数学审校冻结树 29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6 与当前逐字一致。R 是实际迭代多项式环 k[y][x]，真实外层变量 x=X、内层 y=C(X)；S=R/(x)，使用标准 Mathlib quotientSpanXSubCAlgEquiv 给真实 k[y] 坐标。构造教材的二变量 Koszul 自由基坐标微分 d₁(a,b)=xa+yb、d₂(c)=(−yc,xc)；实际链复合零，d₂ 单射；exact_middle 通过外层常数项和 X_dvd_iff 证明方程 xa+yb=0 的全体解恰为(−yc,xc)；exact_aug 证明实际求值到 k 的核正是 d₁ 的像、aug 满射。构造实际 ChainComplex、实际增广、每次投射及每次拟同构，得到真正 ProjectiveResolution of residue k。S≅k[y]、x 在 S 为零、sy=y的剩余类乘法单射；evalS 是实际剩余模到 k 的 R-线性满射，核恰为 sy S。题中 S→S²→S 的实际基变换微分 b₂(a)=(−sy a,0)、b₁(p)=sy p.2；tensorKoszul 为标准 tensorLeft(S) 施加于实际 Koszul 分解，tensorDegreeIso 用真正 TensorProduct.rid 与 prodRight 给逐次坐标，base_comm1/2 核证两条实际微分与题解严格相同，tensorIso 是完整链同构。actualTor 为标准 Mathlib Tor（派生第二因子），resolution.isoLeftDerivedObj 给真实 Tor↔张量复形同调；b₂ 单射给 H₂=0，更高项为零；任何一次循环第二坐标零，firstDetection 通过 evalS 第一坐标计算真实同调余核、核恰为真实边界 firstBoundary_actual，得实际 Tor₁≅k；evalS_ker 证明零次余核同构 k，torZero 为真正 Tor₀ 同构，torHigher 核证全部高次零。完整具体原题与题解，不声称一般 Koszul 正则序列分解或一般 Tor 平衡性。
+- 68 个真实 Lean 声明，pinned Lean 4.29.1 / Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6，标准公理及精确源核验。仅本地冻结，不提交或推送。

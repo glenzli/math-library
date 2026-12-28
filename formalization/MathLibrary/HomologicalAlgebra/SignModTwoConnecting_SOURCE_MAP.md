@@ -1,0 +1,10 @@
+# 二阶群符号整数系数模二连接同态（练习12.1）
+
+来源：[同调代数第12章练习12.1](../../../books/homological-algebra/12_cyclic_groups_and_koszul_complexes.md)，固定修订 `bda8991d8c2259f6c57c27e07300d730ae1b01b6`，HEAD157–161行（审校及当前159–163行），`ha-worked-1`，区间 SHA256 `fbf0cc880312e67e287bd791d002b5379e726e9d15f4dfdf46bd0632b93616f4`，固定整章 SHA256 `e80f6165467e5a19e4c00c772aaac507ece9bd31f9fad54de1afcab2e5bdf62d`。
+
+配对 [解答12.1](../../../books/homological-algebra/SOLUTIONS.md#第十二章)，316–320行，`ha-worked-1-solution`，区间 SHA256 `d49d1162652bf8670405f5ff1cb57cb7a87a9c8dd5ee41f64e2cf722bf59ed03`，固定整册 SHA256 `36f6f217746918694680dcf932730f3472c447953dcef696737e43a8d27fbbd9`。核验上下文：7–34行 SHA256 `5445779c61e494f1d77087a3db15aef61ad52adc83c99f68b8b31914b5843f7b`；122–122行 SHA256 `77ca4d39b4f01ee3f1da39ad3563d1438b7c4936ebf1a3ffc82cbdf025917517`。以上各精确区间在 HEAD、独立数学审校冻结树 `29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6` 和当前逐字一致。
+
+[Lean 源码](SignModTwoConnecting.lean) · [局部来源索引](SignModTwoConnecting_SOURCE_INDEX.jsonl)
+
+- 精确原题HEAD157–161行（审校及当前159–163行）、题解316–320行、周期分解7–34行与符号系数122行在固定HEAD、独立数学审校冻结树 29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6 与当前逐字一致。实际 C₂=ℤˣ、真 sign representation 与平凡 ℤ/2；构造真等变乘2与模2约化并核证短正合（整数2整除判别），实际 Mathlib groupCohomology.δ；源每度群上同调用已固定的 CyclicGroupTrivialCoefficients 真实周期分解，偶次整数 sign 是零，故连接单射；源与目标实际均与 ZMod 2 同构，有限单射推出同构。复用本地已冻结 NormalizedSignCochains 的真正正规化子复形和周期模型等价，在偶次代表 allT=1 的实际正规化上链提升到全非齐次上链，借真实偶次微分及线性坐标核证上边界为2乘下一次 allT=−1 的正规化上链，即题解 −2/2=−1；lift_cochain/lift_preimage/modOne_closed 给实际 Mathlib δ_apply 的全部假设，connecting_lift 核证真正连接映射到上述真实奇次类。并非仅声称此代表非零：构造无固定点的实际 tuple 翻转，在头面翻一个坐标、内面翻相邻两个、末面翻末坐标；真收缩值不变，特征2使每对和为0。因此实际模二上边界的全 tuple 求和为零，sumFunctional 经真同调余核下降到 detect，所选 modOne 类求和为1，故非零；由真连接单射目标 −1 类也非零。modOne_coordinate/liftedMinus_coordinate 证明两者在实际 ZMod2 坐标都为1。已固定依赖 CyclicGroupTrivialCoefficients HEAD/live SHA eb95d20c29056cde30ebac925ed837ba077666cb46ad63e3aa5d2105942043fa；NormalizedSignCochains 冻结树 afdc4e687ba6783d9803e5e8d51f87eebb0427a0/live SHA e1e9bed625740ae183d28faab94de5fdeff5063d6e31550d8348ba79030d2344。完整具体题答，不重新证明标准连接定理或一般正规化比较。
+- 42 个真实 Lean 声明，pinned Lean 4.29.1 / Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6，标准公理及精确源核验。仅本地冻结，不提交或推送。

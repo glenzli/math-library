@@ -1,0 +1,10 @@
+# 三元多项式环的 Koszul 残域张量同调（练习12.3）
+
+来源：[同调代数第12章练习12.3](../../../books/homological-algebra/12_cyclic_groups_and_koszul_complexes.md)，固定修订 `bda8991d8c2259f6c57c27e07300d730ae1b01b6`，HEAD169–173行（审校及当前171–175行），`ha-worked-3`，区间 SHA256 `0a67e22e6b11dc5adf3323c77115dbe1e33352d6aaf0ebca9f7cccd27681f1e6`，固定整章 SHA256 `e80f6165467e5a19e4c00c772aaac507ece9bd31f9fad54de1afcab2e5bdf62d`。
+
+配对 [解答12.3](../../../books/homological-algebra/SOLUTIONS.md#第十二章)，328–332行，`ha-worked-3-solution`，区间 SHA256 `e9463d4dc67627d3e6155d4180c26e69692e010dc4e63f704e1e7e2a06cba111`，固定整册 SHA256 `36f6f217746918694680dcf932730f3472c447953dcef696737e43a8d27fbbd9`。核验上下文54–69行 SHA256 `d1d6c40bd0923abea2d193c0ac39af98d58257aa7e27fd35f827c7e43e37f790`。以上各精确区间在 HEAD、独立数学审校冻结树 `29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6` 和当前逐字一致。
+
+[Lean 源码](ThreeVariableKoszulResidue.lean) · [局部来源索引](ThreeVariableKoszulResidue_SOURCE_INDEX.jsonl)
+
+- 精确原题固定HEAD169–173行（独立审校及当前171–175行，完整标记字节一致）、题解328–332行、Koszul 外幂定义/微分及正则序列定义54–69行在固定HEAD、独立数学审校冻结树 29e2eae6b0cc2bc1bd6b5ce346b5296e054f88d6 与当前逐字一致。实际 R=MvPolynomial (Fin 3) k，ideal 为变量真实生成理想；kill 用真实多项式 aeval 消除指定变量、includeVars 用真实 rename，两个商环映射在生成元上核证互逆，得到任意变量子集的实际 k-代数同构到剩余变量多项式环；variable_regular 利用该同构及实际多项式域上的非零因子乘法单射，regular_triple 精确包含 x₀ 在 R、x₁ 在 R/(x₀)、x₂ 在 R/(x₀,x₁) 上单射且全变量理想真，符合教材正则序列定义。residue/residue_compat 证明真实 R/(x₀,x₁,x₂)≅k 且标量作用确为变量全置0。使用 Mathlib 真实 exteriorPower 及标准 exteriorPower basis（递增子集外积），d 为教材的交错删除公式（position 精确计该指标以前的基因子数），d_basis 核证各基元，d_sq 对非空的两种源次数及各真实子集逐项化简证明复合零，高次基集为空；构造真实 koszul 链复形。baseBasis/baseCoordinates 为真实 TensorProduct 在 k 上拉回外幂基，baseD 是真实张量映射 id⊗d 并用张量平衡和变量在残域作用为零核证为零。tensorKoszul 为实际 tensorLeft functor 施加于 koszul，tensorKoszulIso 用逐项等同及微分核验真正链同构到 baseComplex；baseComplex_d_zero 证明所有箭头零，使用标准同调零微分数据得到真实同调对象；baseRankCoordinates 是真实 k 线性坐标，tensorHomologyCoordinates 是实际张量链复形同调与 k^choose(3,n) 的 R-线性 ModuleCat 同构（R 作用经 k），rank_values 给1,3,3,1，高次为零。完整练习题答，不另外声称已经证明未张量化 Koszul 复形的一般正则序列分解精确性或实际 Tor 比较。
+- 57 个真实 Lean 声明，pinned Lean 4.29.1 / Mathlib 5e932f97dd25535344f80f9dd8da3aab83df0fe6，标准公理及精确源核验。仅本地冻结，不提交或推送。
