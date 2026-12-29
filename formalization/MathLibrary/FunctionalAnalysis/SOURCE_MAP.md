@@ -16,6 +16,7 @@
 - [差商泛函与评价泛函列的极限](../../source-anchors/book-functional-analysis/12-pointwise-dual-limits.md)
 - [坐标泛函与评价泛函级数](../../source-anchors/book-functional-analysis/13-coordinate-and-atomic-duals.md)
 - [单步延拓与平面上的参数范围](../../source-anchors/book-functional-analysis/14-one-step-extension.md)
+- [延拓反例与范数保持](../../source-anchors/book-functional-analysis/15-extension-boundaries.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -63,9 +64,21 @@
 
 | 对象 | Lean 对应 |
 | --- | --- |
+| 定义 4.1 | 精确复用 `RealSublinear`，其两个字段为有限实值函数的次可加性及非负齐次性。 |
 | 引理 4.2 | 复用 Mathlib 的部分线性映射来添加一个方向。证明两组界非空且有有限界，所求闭区间的每个值唯一确定一个受控延拓。 |
 | 例题 4.3 | 绝对值形式的非对称控制给出精确参数区间 `[0,2]`。单独检验竖直方向的两个单位向量给出 `[0,4]`。控制函数在 `(-1,-1)` 取负值。 |
+| 反例 4.4 | 两坐标绝对值的最小值满足非负齐次性。四个正负坐标向量的控制要求迫使泛函在对角线上也为零，排除延拓。 |
+| 外部输入 4.5 | 直接复用 Mathlib 的 `zorn_le_nonempty`。 |
+| 定理 4.6 | 直接复用 `exists_extension_of_le_sublinear`，用部分线性映射携带原定义域。 |
+| 推论 4.7 | 直接复用 `Real.exists_extension_norm_eq`，对任意实线性子空间保持算子范数。 |
+| 例题 4.8 | 和范数下的对角线读数范数为 `1/2`，唯一等范延拓为坐标平均。最大值范数下读数范数为 `1`，等范延拓恰为坐标的凸组合。 |
+| 推论 4.9 | 将 `exists_extension_norm_eq` 特化到复数。 |
+| 推论 4.10 | 复用 Mathlib 的范数一见证。任意向量的范数由对偶闭单位球上的最大读数模达到。 |
 | 练习 4.1 | 三个线性函数的最大值是次线性的。横轴斜率满足 `−1≤a≤1`，新方向的值满足 `−(1+a)/2≤c≤(1+a)/2`。上界间隙在横坐标 `−1/2` 处达到最小值，恰在 `a=−1` 时延拓唯一。 |
+| 练习 4.2 | 扩展实值控制满足两条代数关系，横轴读数仍无受控延拓。题解给出的上端点为负无穷，下端点按同一公式也为负无穷。上端点排除所有实参数。 |
+| 练习 4.3 | 实对偶球给出最大读数模。实平面最大值范数下，`(1,1)` 的全部正取等泛函为坐标的凸组合，`(1,0)` 的唯一正取等泛函为第一坐标。 |
+| 练习 4.4 | 到任意实线性子空间的距离等于对偶闭单位球中零化该子空间的泛函的最大读数。正距离由范数一的泛函达到，零距离时所有零化泛函的读数均为零。 |
+| 练习 4.5 | 限制 Mathlib 的复化等距同构，得到实部和复化在等范延拓之间的双射。复平面最大值范数下的对角线等范延拓也由实区间 `[0,1]` 参数化。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -89,7 +102,8 @@ lake build +MathLibrary.FunctionalAnalysis.PolynomialEndpointSlope
 lake build +MathLibrary.FunctionalAnalysis.PointwiseDualLimits
 lake build +MathLibrary.FunctionalAnalysis.CoordinateAtomicDuals
 lake build +MathLibrary.FunctionalAnalysis.ControlledExtensions
+lake build +MathLibrary.FunctionalAnalysis.NormPreservingExtensions
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖三十个原对象，其中十六题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖四十二个原对象，其中二十题核对了配套题解。

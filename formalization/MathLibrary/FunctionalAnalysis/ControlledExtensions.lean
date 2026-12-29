@@ -34,7 +34,8 @@ def oneStepVector (M : Submodule ℝ E) (z : E) (m : M) (t : ℝ) : oneStepSubsp
   ⟨(m : E) + t • z, Submodule.add_mem_sup m.property
     (Submodule.mem_span_singleton.mpr ⟨t, rfl⟩)⟩
 
-private theorem exists_oneStepVector {M : Submodule ℝ E} {z : E} (x : oneStepSubspace M z) :
+/-- Every vector in the enlarged domain has coordinates in the original domain and the new line. -/
+theorem exists_oneStepVector {M : Submodule ℝ E} {z : E} (x : oneStepSubspace M z) :
     ∃ (m : M) (t : ℝ), oneStepVector M z m t = x := by
   obtain ⟨m, hm, w, hw, hsum⟩ := Submodule.mem_sup.mp x.property
   obtain ⟨t, rfl⟩ := Submodule.mem_span_singleton.mp hw
