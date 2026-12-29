@@ -91,6 +91,16 @@
 
 两个模块登记二十四个新声明，来源索引引用十二个 Mathlib 声明。两个模块的四十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 冗余约束与顶点存在性
+
+第十一批登记第三章定义 3.12、命题 3.13、例题 3.14 及练习 3.2、3.3、3.5。六项均为 `proved`，三道练习的配对题解均为 `conclusions_matched`。至此，第三章的十四个正文编号条目和五道练习均已登记。[第十一批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/11-redundant-polyhedral-constraints.md)
+
+- [`RedundantConstraints.lean`](RedundantConstraints.lean) 将删行判据写成扩展实数上确界的比较，验证空可行域、非负组合证书和违反待删行的见证。
+- [`PolyhedralRedundancyExamples.lean`](PolyhedralRedundancyExamples.lean) 验证三角形删行前后的顶点、六行系统的两张最简等价子表，以及参数化约束的冗余范围、等号集和暴露面。
+- [`PolyhedralVertexExistence.lean`](PolyhedralVertexExistence.lean) 从活跃行数最多的可行点出发，证明沿共同核方向走到第一条新等号会增加活跃行数。由此得到非空多面体有顶点与不含整条直线的等价性。
+
+三个模块登记三十六个新声明，来源索引引用十一个 Mathlib 声明。三个模块的八十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -119,6 +129,9 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportingFaces:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralPlaneExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralDirections:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralObjectives:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralObjectives:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RedundantConstraints:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralRedundancyExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralVertexExistence:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
