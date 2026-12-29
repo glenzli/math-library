@@ -126,6 +126,13 @@
 | 练习 6.6 | 上三角复矩阵的最佳强制性常数 `2−1/√2` 在题解给定向量处达到。指定右端的唯一解为 `(1,1)`，范数估计为 `√2≤√14/(2−1/√2)`。 |
 | 练习 6.7 | 扰动后的型仍有界并满足强制下界 `α−δ`。两解之差满足原题的残差方程和范数估计；在 `δ=α` 时构造复标量无解例。 |
 
+## 第七章　Baire 定理与一致有界原理
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 例 7.7 | 在赋予上确界范数的实有限支撑序列空间上，加权坐标读数的算子范数为 `n`，每个固定输入的读数最终为零。调和截断证明空间不完备，单坐标扰动证明闭水平集的内部为空。 |
+| 练习 7.1 | 对可数个非孤立点分别取稠密开补集。应用 Baire 定理得到删除这些点后的稠密性，并推出可数完备度量空间的孤立点稠密。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -152,7 +159,8 @@ lake build +MathLibrary.FunctionalAnalysis.NormPreservingExtensions
 lake build +MathLibrary.FunctionalAnalysis.HilbertProjectionExamples
 lake build +MathLibrary.FunctionalAnalysis.RieszRepresentationExamples
 lake build +MathLibrary.FunctionalAnalysis.CoerciveVariationalEquations
+lake build +MathLibrary.FunctionalAnalysis.BaireFiniteSupportReadouts
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十四个原对象，其中三十二题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十六个原对象，其中三十三题核对了配套题解。
