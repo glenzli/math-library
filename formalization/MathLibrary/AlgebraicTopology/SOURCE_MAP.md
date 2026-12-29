@@ -240,6 +240,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CellularApproximationTheorem:olean
 ```
 
+## 第四章球面的保基点可缩性
+
+`sphereCW` 在实际的欧氏单位球面上构造一个顶点和一个最高维胞腔。特征圆盘沿用练习 4.2 的立体投影公式，整个边界送到北极，内部同胚到去北极的球面。`skeleton_eq_pole` 核验低维骨架只有这个顶点。 [章节原文](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近) [练习 4.2 配答](../../../books/algebraic-topology/SOLUTIONS.md#第四章) [稳定锚稿](../../source-anchors/book-algebraic-topology/21-sphere-cellular-connectivity.md)
+
+`based_nullhomotopic` 对 $1\le n<k$ 使用定理 4.4 保持北极并胞腔化给定映射。末端映射的像落在 $S^k$ 的 $n$ 骨架，因此为常值。`based_nullhomotopic_at` 用欧氏反射搬运此同伦，得到任意指定基点处的保基点零同伦。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.SphereCellularConnectivity:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh

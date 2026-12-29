@@ -75,12 +75,14 @@ def roundDiskEquiv (n : ℕ) : Disk (EuclideanSpace ℝ (Fin n)) ≃ₜ Disk (Fi
   (roundToMax n).subtype fun x => by
     simp only [Metric.mem_closedBall, dist_zero_right, norm_roundToMax]
 
-private def roundInteriorEquiv (n : ℕ) :
+/-- The norm-preserving identification restricted to the open disks. -/
+def roundInteriorEquiv (n : ℕ) :
     Interior (EuclideanSpace ℝ (Fin n)) ≃ₜ Interior (Fin n → ℝ) :=
   (roundToMax n).subtype fun x => by
     simp only [Metric.mem_ball, dist_zero_right, norm_roundToMax]
 
-private theorem roundDiskEquiv_mem_interior (n : ℕ) (d : Disk (EuclideanSpace ℝ (Fin n))) :
+/-- The closed-disk identification carries exactly the interior to the interior. -/
+theorem roundDiskEquiv_mem_interior (n : ℕ) (d : Disk (EuclideanSpace ℝ (Fin n))) :
     ((roundDiskEquiv n d : Disk (Fin n → ℝ)) : Fin n → ℝ) ∈ Metric.ball 0 1 ↔
       (d : EuclideanSpace ℝ (Fin n)) ∈ Metric.ball 0 1 := by
   change roundToMax n (d : EuclideanSpace ℝ (Fin n)) ∈ Metric.ball 0 1 ↔ _
