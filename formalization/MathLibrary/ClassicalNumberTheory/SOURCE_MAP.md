@@ -137,3 +137,24 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.MobiusSquarefree
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/mobius-squarefree.jsonl
 ```
+
+## 第七章　互素格点、欧拉函数与 Farey 分数
+
+本批对应八个正文对象与五道习题及配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。本章和题解文件与审阅的主分支 `2b8992f0d18ed45997adffbe8c82a0709107922e` 字节一致。 [第七章](../../../books/classical-number-theory/07_coprime_lattice_points_and_farey_fractions.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第七章)
+
+| 状态 | 对象数 | 第七章原文编号 |
+| --- | ---: | --- |
+| `proved` | 12 | 正文 7.2–7.8，习题 7.1–7.5 |
+| `mathlib` | 1 | 定义 7.1 |
+| `partial` | 0 | |
+| `correction` | 0 | |
+
+以实际有限矩形证明莫比乌斯精确计数和短边控制的相对误差，再由三角形反射得到欧拉函数平均量级。Farey 序列使用既约有理数，验证相邻判据、唯一中项插入及区间分布的一致误差。配答涵盖欧拉函数的两种计数、指定矩形、归一化前缀和、相邻间距求和及半区间反射。 [互素格点](CoprimeLattice.lean) · [Farey 序列](FareyFractions.lean) · [来源索引](../../source-anchors/book-classical-number-theory/farey-fractions.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/07-farey-fractions.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第七章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.FareyFractions
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/farey-fractions.jsonl
+```
