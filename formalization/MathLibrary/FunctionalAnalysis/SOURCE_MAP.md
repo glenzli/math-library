@@ -15,6 +15,7 @@
 - [多项式的端点斜率与图范数](../../source-anchors/book-functional-analysis/11-polynomial-endpoint-slope.md)
 - [差商泛函与评价泛函列的极限](../../source-anchors/book-functional-analysis/12-pointwise-dual-limits.md)
 - [坐标泛函与评价泛函级数](../../source-anchors/book-functional-analysis/13-coordinate-and-atomic-duals.md)
+- [单步延拓与平面上的参数范围](../../source-anchors/book-functional-analysis/14-one-step-extension.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -58,6 +59,14 @@
 | 练习 3.4 | 取函数与导数最大模之和作为图范数，零点右导数的对偶范数恰为 `1`。原例幂函数的图范数随次数增大而无界，原范数恒为一。 |
 | 练习 3.5 | 绝对可和的带权评价泛函在对偶范数下求和，逐点值为同系数的读数级数。有限节点的分段线性插值给出精确范数，极限范数为系数模之和。 |
 
+## 第四章　实 Hahn–Banach 延拓定理
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 引理 4.2 | 复用 Mathlib 的部分线性映射来添加一个方向。证明两组界非空且有有限界，所求闭区间的每个值唯一确定一个受控延拓。 |
+| 例题 4.3 | 绝对值形式的非对称控制给出精确参数区间 `[0,2]`。单独检验竖直方向的两个单位向量给出 `[0,4]`。控制函数在 `(-1,-1)` 取负值。 |
+| 练习 4.1 | 三个线性函数的最大值是次线性的。横轴斜率满足 `−1≤a≤1`，新方向的值满足 `−(1+a)/2≤c≤(1+a)/2`。上界间隙在横坐标 `−1/2` 处达到最小值，恰在 `a=−1` 时延拓唯一。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -79,7 +88,8 @@ lake build +MathLibrary.FunctionalAnalysis.WeightedDualFunctional
 lake build +MathLibrary.FunctionalAnalysis.PolynomialEndpointSlope
 lake build +MathLibrary.FunctionalAnalysis.PointwiseDualLimits
 lake build +MathLibrary.FunctionalAnalysis.CoordinateAtomicDuals
+lake build +MathLibrary.FunctionalAnalysis.ControlledExtensions
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖二十七个原对象，其中十五题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖三十个原对象，其中十六题核对了配套题解。
