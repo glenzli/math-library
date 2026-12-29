@@ -1,0 +1,7 @@
+# Levi-Civita theorem for actual Riemannian metrics on coordinate domains
+
+- Fixed source: `37c3c1b29ead8fc126872ee508b73188422f7a03:books/differential-geometry/08_metric_connection_on_coordinate_domains.md`, theorem 8.5 lines 91–120, context 9–20, 24–38, 62–85.
+- Genuine Chapter 7 Riemannian metric and Chapter 8 actual smooth-field connection; determinant nonvanishing comes from the actual pointwise positive definite matrix, not any extra assumption. Its reciprocal is genuinely C∞, so the smooth matrix built from adjugate and reciprocal determinant is a true two-sided inverse and evaluates to the pointwise ordinary inverse.
+- Koszul lowering from true compatibility equations and torsion symmetry, explicit smooth Christoffel symbols in equation (8.3), recovery by multiplying the actual inverse, genuine construction of the connection with the two source constraints on all smooth fields. Any other such connection must have these same coefficients, hence equals it.
+- Mathematics directly reused: actual smooth functions, derivative and tensor/connection laws from preceding source-aligned modules; standard Mathlib matrix adjugate, determinant, positivity/invertibility and smooth reciprocal rules. No duplicate claim for those standard results.
+- One complete source object; this source block is not a paired exercise. Original source/context hashes and all public declarations' exact standard axiom reports in the adjacent source index. No original source/global index or Git write.

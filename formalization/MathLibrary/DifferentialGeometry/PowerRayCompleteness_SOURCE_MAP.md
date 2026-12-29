@@ -1,0 +1,10 @@
+# Real power-metric ray completeness
+
+Exercise 13.1 at fixed source revision `37c3c1b29ead8fc126872ee508b73188422f7a03`.
+
+- Genuine positive open real ray, actual chart with explicit inverse and open convex image for all real α. The derivative and normalized primitive are proved using real power/logarithm calculus. Native tangent metric is symmetric positive definite and chart-smooth, exactly the pullback of ds².
+- All arbitrary finite closed C¹ pieces have true native metric speed equal to the absolute within derivative of the arclength coordinate. Their total length is independent of partition; endpoint null sets account for one-sided derivatives. True length-set infimum equals endpoint arclength difference: all competitor bounds and a genuine inverse-chart straight segment attaining them.
+- The induced metric is proved equal to the true distance. An actual isometry identifies its complete-space condition with closedness of the real coordinate image. Its range and all two-sided boundary behaviors for each α<1, α=1, and α>1 are exactly proved. The finite endpoints are missing, so incompleteness is not inferred from coordinate boundedness alone.
+- The original curve-quotient tangent geometry, actual Levi–Civita metric and actual geodesic ODE have the precise metric coefficient x⁻²α and Christoffel coefficient −α/x. Geodesic equation is equivalent to affine ODE in the true arclength coordinate. For every initial x>0 and coordinate tangent b, construct the maximal open connected solution interval, actual smooth solution and exact initial data. Every other actual solution on a connected open interval containing zero is proved a restriction. Thus all arbitrary maximal domains are ℝ iff α=1. For α<1 and α>1 explicit unit-speed maximal geodesics starting at x=1 have finite future time at the missing endpoint, verified using actual metric speed. No general Hopf–Rinow or unproved local exponential theorem is assumed.
+
+Pinned Lean v4.29.1 / Mathlib 5e932f97; exact source, paired solution and context; complete independent strict build and standard axiom replay.
