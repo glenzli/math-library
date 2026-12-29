@@ -7,6 +7,7 @@
 | 第一章的 10 个编号对象 | 10 | 0 | 0 |
 | 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
 | 第三章的期望账本及全部 10 个编号对象 | 11 | 0 | 0 |
+| 第四章的平均成本定义、命题 4.1、引理 4.2、定理 4.3、命题 4.5 与 2 道练习 | 7 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -56,6 +57,16 @@
 
 练习 3.5 在实际路径测度下验证任意有限组正时刻状态的乘积分布。核对平均的精确期望和 Mathlib 方差，独立用相对值的端点公式复核期望，并证明标准差乘以轮数的平方根趋于二。 [FairChainVariance.lean](FairChainVariance.lean)
 
+## 第四章　平均 Bellman 方程和跨度收缩
+
+已核对平均期望成本及 Bellman 方程、命题 4.1、引理 4.2、定理 4.3、命题 4.5，以及练习 4.2、4.4 和配对题解。 [正文](../../../books/stochastic-control/04_average_bellman_span_contraction.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第四章) · [来源锚](../../source-anchors/book-stochastic-control/04-relative-value-iteration.md)
+
+令折扣因子为一的有限历史期望与实际无折扣总成本相等。任意随机历史策略满足下端点证书，支持在最小动作上的策略还满足上端点证书。平均 Bellman 方程给出每个起点的最优值，以及贪心表的实际期望平均极限。 [AverageBellman.lean](AverageBellman.lean)
+
+共同小化给出非负余行和统一的期望区间，取有限最小值后保留该区间，从而控制 Bellman 差的跨度。参考状态归零后，跨度与最大范数相互控制。对某个有限次迭代应用最大范数下的收缩映射定理，得到原相对 Bellman 算子的唯一归零不动点。精确迭代误差、试算余差界、贪心损失以及式（4.5）的折扣偏差均逐项验证。 [SpanBellman.lean](SpanBellman.lean) · [RelativeValueIteration.lean](RelativeValueIteration.lean)
+
+相同转移行的算例从任意初值一步达到精确解，并核对偏差 $(0,-3)$ 与平均值 $-1/4$。确定性交换的两态算例验证公共小化不成立、归零解为 $(0,1)$，以及零初值迭代在两个向量之间交替。 [RelativeValueExamples.lean](RelativeValueExamples.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -68,5 +79,6 @@ lake --wfail build MathLibrary/StochasticControl/DiscountedGreedyExample.lean
 lake --wfail build MathLibrary/StochasticControl/PoissonExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/MarkovAverageExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/FairChainVariance.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
