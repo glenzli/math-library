@@ -1,6 +1,15 @@
-# 《复分析》第一章习题的 Lean 来源
+# 《复分析》第一章的 Lean 来源
 
-本索引对应教材 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33` 的 [第一章](../../../books/complex-analysis/01_complex_plane_and_holomorphic_derivative.md)和[配对题解](../../../books/complex-analysis/SOLUTIONS.md#第一章)。原文与答案的文件及条目 SHA-256 见[来源索引](../../source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl)。五道题的稳定标识和答案配对见[锚文稿](../../source-anchors/book-complex-analysis/01-plane-and-derivative-exercises.md)。
+本索引对应教材 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33` 的 [第一章](../../../books/complex-analysis/01_complex_plane_and_holomorphic_derivative.md)和[配对题解](../../../books/complex-analysis/SOLUTIONS.md#第一章)。原文、随文证明和题解区间的 SHA-256 见[来源索引](../../source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl)。稳定标识及习题配对见[锚文稿](../../source-anchors/book-complex-analysis/01-plane-and-derivative-exercises.md)。
+
+| 正文条目 | 原文与证明行 | 对应数学内容 |
+| --- | --- | --- |
+| 例 1　平方与共轭 | 45–57 | 平方的差商为 $2z+h$，误差的模恰为 $\lVert h\rVert$，故处处复可微且导数为 $2z$。共轭保持增量的模且连续。沿实轴与虚轴，其差商分别恒为 $1$ 和 $-1$，故处处不复可微。 |
+| 命题 1.2　复可微必连续 | 58–72 | 将标准复导数转为穿孔差商极限，证明余项比值等于差商误差的模并趋于零。核对邻域内的估计 $\lVert f(z+h)-f(z)\rVert\le(\lVert L\rVert+1)\lVert h\rVert$ 和连续性，也适用于 $L=0$。 |
+| 例 2　一个三次多项式 | 73–86 | 对实际三次多项式展开差商，核对含增量的各项。通过差商极限得到每点的复导数 $3(1-i)z^2-4iz+3+i$。 |
+| 命题 1.3　Cauchy–Riemann 条件的必要性 | 97–118 | 取水平和竖直实切片，将复导数 $L$ 分别转为切片导数 $L$ 与 $iL$。核对四项实偏导、两条方程及导数的两种坐标公式，并核对共轭函数的符号冲突。 |
+
+考察点属于给定开集时，该开集是考察点的邻域。用 Mathlib 的 `HasDerivWithinAt.hasDerivAt` 可将相对导数转成任意全平面延拓在该点的导数。
 
 | 习题 | 题面行 | 题解行 | 状态 | 对应数学内容 |
 | --- | --- | --- | --- | --- |
@@ -10,11 +19,12 @@
 | `ch01-ex04` | 187–191 | 69–84 | 完成 | 模平方界给出实部和虚部在原点的实 Fréchet 导数，以及复导数 $1$。复用仓库的振荡核及其偶振荡点，在正实轴求出横向偏导，并用 $1/(2\pi n)$ 序列证明偏导在原点不连续。 |
 | `ch01-ex05` | 193–205 | 86–108 | 完成 | 范数界 $\lVert G(h)\rVert\le\lVert h\rVert/2$ 给出原点连续性。证明每条过原点直线的差商极限为零，并在抛物线 $h=t+it^2$ 上得到精确差商 $1/2$，从而排除原点复可微性。 |
 
-本索引覆盖第一章末的全部五道习题。正文对象另行复核。
+本索引覆盖第一章末的全部五道习题和四个正文对象。其余已登记的正文对象为定义 1.1、定义 1.4、命题 1.5 和例 3。
 
 在 `formalization/` 使用 `lean-toolchain` 和 `lake-manifest.json` 锁定的版本复核。
 
 ```sh
+lake --wfail build MathLibrary.ComplexAnalysis.ComplexDerivativeBasics
 lake --wfail build MathLibrary.ComplexAnalysis.PlaneAndDerivativeExercises \
   MathLibrary.ComplexAnalysis.QuadraticRealParts \
   MathLibrary.ComplexAnalysis.OscillatoryPartialDerivative \
