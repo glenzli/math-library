@@ -1,0 +1,8 @@
+# Connection constraints — genuine bracket, torsion and metric compatibility
+
+- Fixed original source: `37c3c1b29ead8fc126872ee508b73188422f7a03:books/differential-geometry/08_metric_connection_on_coordinate_domains.md`.
+- Definition 8.3 (50–60, context 42–48): actual smooth scalar-field mixed derivatives, genuine commutator identity and coordinate fields commuting; genuine smooth bilinear metric pairings, torsion-free and compatibility laws, length-square derivative.
+- Proposition 8.4 (62–85, context 42–60): true coefficient contraction and full torsion double sum; metric defect separately C∞-linear in all three fields and exact triple-sum expansion; both iff criteria for every actual Chapter 7 Riemannian metric and genuine Chapter 8 connection.
+- Mathlib directly reused for Schwarz symmetry of actual second Fréchet derivatives, continuous-linear-map differentiation, smooth function-space algebra, and linear map operations. Prior true curve-quotient tangent, differential, coordinate metric and connection proofs are reused unchanged. The Mathlib general vector-bundle connection API has a different signature, so this records the new exact source correspondence, not a duplicate Mathlib assertion.
+- No positivity needed for general symmetric tensor computations; the final metric_constraints theorem ranges over all genuine Chapter 7 Riemannian metrics, with their actual positive definite matrix. This broader intermediate compatibility law is needed for the actual degenerate counterexample in 8.6.
+- Both source objects fully proved; no paired exercises in these blocks. Exact source/context hashes and axiom reports in adjacent SOURCE_INDEX. No original source/global entry/index edit or Git write.

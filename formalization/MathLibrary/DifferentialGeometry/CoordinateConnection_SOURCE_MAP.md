@@ -1,0 +1,8 @@
+# Coordinate connections — actual smooth fields and coefficient laws
+
+- Fixed original source: `37c3c1b29ead8fc126872ee508b73188422f7a03:books/differential-geometry/08_metric_connection_on_coordinate_domains.md`.
+- Definition 8.1 (11–20, context 9): arbitrary genuine nonempty open Euclidean domain, real smooth scalar functions, all smooth fields as actual curve-quotient tangent sections, function multiplication, the genuine differential and directional derivative; bundled real-bilinear connection with both source scalar laws.
+- Proposition 8.2 (24–38, context 9–20): exact actual coordinate coefficients and equation (8.1), explicit construction from any smooth coefficient functions with all laws checked, coefficient recovery and existence/uniqueness.
+- Reuse: Mathlib actual inherited manifold atlas and `ContMDiffMap` algebra, Fréchet derivative rules, genuine finite-dimensional module/basis and linear-map machinery. The local source connection has a different signature from Mathlib's globally unrestricted sections-to-Hom-bundle covariant derivative; no duplicate of that theorem is claimed. The actual curve-quotient tangents and differential reuse prior audited TangentCurves, CotangentOneForms, OneFormPullback.
+- No global smooth extension beyond U, connectedness, flatness, metric positivity, or claimed coordinate formula is assumed. All theorem variables may range over arbitrary finite dimension (including the source's n≥1) and the source open nonempty domain; all smooth fields and coefficients are included.
+- Both source blocks fully proved; these are not paired exercises. Context and local source hashes, declarations and exact axioms in adjacent SOURCE_INDEX. No global entry/index edit, source modification, Git mutation.
