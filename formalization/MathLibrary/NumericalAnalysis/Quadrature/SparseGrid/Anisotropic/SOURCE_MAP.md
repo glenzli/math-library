@@ -1,0 +1,5 @@
+# Anisotropic weighted index sets and mixed differences
+
+[Chapter 18](../../../../../../books/numerical-analysis/18_anisotropic_sparse_grids_and_budget_rates.md), the weighted truncation in (18.2), Example 18.1, and Exercises 18.1 and 18.3 with their paired answers.
+
+The weighted rule sums the existing signed tensor blocks over real positive-weight indices. The finite coordinate cutoffs are shown equivalent to the source inequality. In the candidate count, real weights preserve downward closure, so the actual rational tensor grids can be replaced by disjoint products of coordinate birth grids. The nominal work scale gives the extra unit in each weighted exponent. For the mixed example, the true midpoint difference and the actual slice second derivatives give the stated horizontal Lipschitz constant of positive vertical differences. Both zero levels are included in the resulting tensor bound. The exercises compute the exact weighted index set and original node comparison, and bound the original separable cusp times square with coefficient one quarter at every pair of levels.
