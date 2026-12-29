@@ -163,6 +163,15 @@
 
 四个新模块登记二十个公开声明。五十九个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 带权半空间深度与凸包交
+
+第十八批登记第七章定义 7.1 与命题 7.2，两项均为 `proved`。[教材第七章](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [第十八批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/18-weighted-halfspace-depth.md)
+
+- 用有限下标记录重合点的权重。闭半空间计入边界，有限种质量保证深度取到，提高阈值可使边界经过待测点。[`HalfspaceDepth.lean`](HalfspaceDepth.lean)
+- 当 $0<r\le 1$ 时，用投影严格分离与开半空间的凸性，将深度至少为 $r$ 的区域写成权重大于 $1-r$ 的下标集的凸包之交。该区域紧且凸，等权且 $r=k/n$ 时只需使用恰有 $n-k+1$ 个下标的集合。[`HalfspaceDepthRegion.lean`](HalfspaceDepthRegion.lean)
+
+两个新模块登记二十个公开声明。四十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -214,6 +223,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FiniteCones:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasCertificates:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonQuadrilateral:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasPlaneExamples:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasPlaneExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepth:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
