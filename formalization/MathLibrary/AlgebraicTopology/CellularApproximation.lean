@@ -149,7 +149,7 @@ private theorem push_within_punctured_cell (ψ : C(Disk E, B)) {e : Set B}
     exact not_interior_of_boundary (radialEndpoint q (before x)).property
       ((hmap _).mp he)
 
-/-- Math Workspace anchor: h-0de09fa1d3038cb0. Push across a round characteristic disk
+/-- Push across a round characteristic disk
 whose open cell is open in the target. The homotopy on the punctured target fixes the
 complement of the open cell and ends with its entire image in that complement. -/
 theorem push_off_open_cell (ψ : C(Disk E, B)) {e : Set B} (he : IsOpen e) (hcover : e ⊆ range ψ)

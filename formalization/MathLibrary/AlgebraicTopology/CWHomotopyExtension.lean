@@ -121,7 +121,8 @@ section CharacteristicMaps
 variable {X : Type*} [TopologicalSpace X]
 variable (C : Set X) [CWComplex C]
 
-private def characteristic (n : ℕ) (i : cell C n) : C(Disk (Fin n → ℝ), C) :=
+/-- A characteristic map with codomain the underlying CW subspace. -/
+def characteristic (n : ℕ) (i : cell C n) : C(Disk (Fin n → ℝ), C) :=
   ⟨fun d => ⟨map n i d, RelCWComplex.closedCell_subset_complex n i ⟨d, d.property, rfl⟩⟩,
     ((RelCWComplex.continuousOn n i).restrict).subtype_mk _⟩
 
@@ -168,7 +169,8 @@ theorem characteristicSum_isQuotientMap : IsQuotientMap (characteristicSum C) :=
     have hpre := hclosed.preimage (continuous_subtype_val : Continuous (Subtype.val : C → X))
     rwa [preimage_image_eq _ Subtype.val_injective] at hpre
 
-private theorem continuous_of_characteristic_prod {Y : Type*} [TopologicalSpace Y]
+/-- Continuity on a CW cylinder can be checked on the characteristic cylinders. -/
+theorem continuous_of_characteristic_prod {Y : Type*} [TopologicalSpace Y]
     {f : C × I → Y}
     (h : ∀ n i, Continuous fun p : Disk (Fin n → ℝ) × I =>
       f (characteristic C n i p.1, p.2)) : Continuous f := by
@@ -186,7 +188,8 @@ section Skeleta
 
 variable {X : Type*} [TopologicalSpace X] [T2Space X] {C : Set X} [CWComplex C]
 
-private def stage (A : Subcomplex C) (n : ℕ) : Subcomplex C where
+/-- The subcomplex consisting of `A` and the cells of dimension strictly below `n`. -/
+def stage (A : Subcomplex C) (n : ℕ) : Subcomplex C where
   carrier := (A : Set X) ∪ (skeletonLT C (n : ℕ∞) : Set X)
   «I» m := A.I m ∪ (skeletonLT C (n : ℕ∞)).I m
   closed' := A.closed.union (skeletonLT C (n : ℕ∞)).closed
@@ -199,7 +202,8 @@ private def stage (A : Subcomplex C) (n : ℕ) : Subcomplex C where
 
 private abbrev Stage (A : Subcomplex C) (n : ℕ) := ↥(stage A n : Set X)
 
-private abbrev NewCell (A : Subcomplex C) (n : ℕ) := {i : cell C n // i ∉ A.I n}
+/-- The indices of the `n`-cells outside the given subcomplex. -/
+abbrev NewCell (A : Subcomplex C) (n : ℕ) := {i : cell C n // i ∉ A.I n}
 
 private theorem stage_mono (A : Subcomplex C) {m n : ℕ} (h : m ≤ n) :
     (stage A m : Set X) ⊆ stage A n :=
@@ -467,6 +471,43 @@ theorem skeleton_hasHomotopyExtension {X : Type u} [TopologicalSpace X] [T2Space
     [CWComplex (univ : Set X)] (n : ℕ∞) :
     HasHomotopyExtension.{u, v} (RelCWComplex.skeleton (univ : Set X) n : Set X) :=
   subcomplex_hasHomotopyExtension (RelCWComplex.skeleton (univ : Set X) n)
+
+/-- Homotopies on the new disks of one skeleton, fixed on their boundaries, extend
+together to the CW space while fixing the preceding stage. -/
+theorem extend_stage_cell_homotopies {X Y : Type*} [TopologicalSpace X] [T2Space X]
+    [CWComplex (univ : Set X)] [TopologicalSpace Y] (A : Subcomplex (univ : Set X))
+    (n : ℕ) (f : C(X, Y)) (w : NewCell A n → C(Disk (Fin n → ℝ) × I, Y))
+    (hzero : ∀ (i : NewCell A n) (d : Disk (Fin n → ℝ)),
+      w i (d, 0) = f (map n (i : cell (univ : Set X) n) d))
+    (hboundary : ∀ (i : NewCell A n) (b : Boundary (Fin n → ℝ)) (t : I),
+      w i (inclusion Metric.sphere_subset_closedBall b, t) = f (map n (i : cell (univ : Set X) n) b)) :
+    ∃ H : C(X × I, Y), (∀ x, H (x, 0) = f x) ∧
+      (∀ x ∈ (stage A n : Set X), ∀ t : I, H (x, t) = f x) ∧
+      ∀ (i : NewCell A n) (d : Disk (Fin n → ℝ)) (t : I),
+        H (map n (i : cell (univ : Set X) n) d, t) = w i (d, t) := by
+  let base : C(Stage A n × I, Y) :=
+    f.comp ⟨fun p => (p.1 : X), continuous_subtype_val.comp continuous_fst⟩
+  have agree (i : NewCell A n) (b : Boundary (Fin n → ℝ)) (t : I) :
+      w i (inclusion Metric.sphere_subset_closedBall b, t) = base (boundaryInto A n i b, t) :=
+    hboundary i b t
+  let glued : C(Stage A (n + 1) × I, Y) :=
+    ⟨glueValue A n base w, continuous_glueValue A n base w agree⟩
+  have hglued0 (x : Stage A (n + 1)) : glued (x, 0) = f (x : X) := by
+    by_cases hx : (x : X) ∈ stage A n
+    · exact glueValue_old A n base w x hx 0
+    · obtain ⟨i, d, hd⟩ := exists_new_cell A n x hx
+      let z := inclusion Metric.ball_subset_closedBall d
+      have hz : characteristicNext A n i z = x := Subtype.ext hd
+      rw [← hz]
+      exact (glueValue_new A n base w agree i z 0).trans (hzero i z)
+  obtain ⟨H, H0, Hstage⟩ :=
+    subcomplex_hasHomotopyExtension (stage A (n + 1)) Y f glued hglued0
+  refine ⟨H, H0, ?_, ?_⟩
+  · intro x hx t
+    let p : Stage A (n + 1) := ⟨x, stage_mono A (Nat.le_succ n) hx⟩
+    exact (Hstage p t).trans (glueValue_old A n base w p hx t)
+  · intro i d t
+    exact (Hstage (characteristicNext A n i d) t).trans (glueValue_new A n base w agree i d t)
 
 end
 
