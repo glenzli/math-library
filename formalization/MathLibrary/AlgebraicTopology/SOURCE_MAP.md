@@ -229,13 +229,13 @@ lake --no-cache build +MathLibrary.AlgebraicTopology.FiniteCWSubcomplex:olean
 
 ## 第四章胞腔映射与径向推出
 
-`IsCellular` 要求连续映射把每个骨架送入同维骨架。定理 4.4 的部分形式化覆盖了已避开内点后的径向推出。`PuncturedDiskDeformation.radialRoot` 核验教材中的正根公式及唯一性，`radialDeformation` 给出全程避开去点且固定整个边界的直线同伦。 [原文第 4.3 节](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近) [稳定锚稿](../../source-anchors/book-algebraic-topology/20-cellular-approximation-radial-push.md)
+`IsCellular` 要求连续映射把每个骨架送入同维骨架。定理 4.4 的部分形式化覆盖了避点构造及单个胞腔的径向推出。`PuncturedDiskDeformation.radialRoot` 核验教材中的正根公式及唯一性，`radialDeformation` 给出全程避开去点且固定整个边界的直线同伦。 [原文第 4.3 节](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近) [稳定锚稿](../../source-anchors/book-algebraic-topology/20-cellular-approximation-radial-push.md)
 
-`push_off_open_cell` 将特征圆盘到闭胞腔的商映射限制到去点后的开子空间，并使用它与单位区间的乘积商映射降下径向同伦。随后沿胞腔外部的闭覆盖粘贴恒等同伦。`push_map_off_open_cell` 核验推出与给定映射的复合及固定子空间的条件。定理的避点构造、降维迭代及逐层拼接尚待形式化。 [原文定理 4.4](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近)
+`avoid_point_in_open_cell` 用 Tietze 延拓、光滑逼近和低维光滑像的稠密补集选择避开的内点，再沿用教材半径 $1/4$ 与 $1/2$ 之间的截断同伦。`push_off_open_cell` 通过特征圆盘的限制商映射和乘区间商映射降下径向同伦。`remove_open_cell` 拼接避点和径向推出，给出移去一个高维开放胞腔的相对同伦。定理仍余有限降维迭代和逐层拼接。 [原文定理 4.4](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近)
 
 ```sh
 cd formalization
-lake --no-cache build +MathLibrary.AlgebraicTopology.CellularApproximation:olean
+lake --no-cache build +MathLibrary.AlgebraicTopology.CellularAvoidance:olean
 ```
 
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
