@@ -1,0 +1,188 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "partial",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/DINITZ_PHASE_COUNT_SOURCE_INDEX.jsonl",
+    "id": "dinitz-blocking-flow-algorithm",
+    "status": "partial",
+    "index_sha256": "79948342c3d5ef50e6ebac66bfa0a016ec82edf418de7342b397edaa5a09546d",
+    "source": {
+      "id": "dinitz-blocking-flow-algorithm",
+      "title": "定理 5.6（分层阻塞流算法）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 51,
+      "end_line": 57,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "49c295e5055dc722fa5cc5160c23aa48c79bcd147bccfe0824394d8f449b0e23"
+    },
+    "relevant_lines": [
+      {
+        "line": 51,
+        "sha256": "2e508147185c2f59a14e0bfe7960cb40e88f0a0f040d9f50b95df9b9bdb31f8a"
+      },
+      {
+        "line": 57,
+        "sha256": "fc0a54a4048ea6b0ce9e0f22ce4c5f272b2249a0cae9c9af837468e18f0e5168"
+      }
+    ]
+  },
+  "summary": "已把真实旧分层图标签、当前弧栈、分标记数组、瓶颈推送与费用计数连成一次完整阻塞流阶段。",
+  "review": "每次实际取出的有标签栈在原来旧层图中具有正向余量。扫描最小余量，然后在两组标记数组按原弧索引增加对应的阶段用量。规范以原教材顺层图和旧流为基准；每次真推送使正余量标签数下降，且后续搜索保留先前的当前弧与死点。最多 m 次推送以及最后一次失败搜索，输出真实阻塞流。阶段准备及全过程操作至多 3n+136m+9+(39L+34)(m+1)。",
+  "remaining": "需用实际广搜更新每轮层号缓存，把阻塞流推入原流，再完成整个算法与总费用的证明。",
+  "anchor": {
+    "id": "h-2375ae9189aec749",
+    "path": "source-anchors/book-network-flow-optimization/22-dinitz-blocking-execution.md",
+    "line": 3,
+    "sha256": "9d0579e0216a64c9152ac36fa0366b0e15e93263fcf189636a581bc95013c7d9"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.PhaseFlow",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.addUsage",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.updateUsage",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.updateUsage_work",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.currentSlack",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.State",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.Trial",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.advanceOnStack",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.trial",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.Execution",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.run",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.initial",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.block",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.updateUsage_matches",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.TrialCorrect",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.trial_real",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.RunCorrect",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.run_real",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.initial_flow",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzBlockingExecution.block_correct",
+      "module": "MathLibrary.NetworkFlow.DinitzBlockingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

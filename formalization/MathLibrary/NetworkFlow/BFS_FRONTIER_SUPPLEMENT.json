@@ -1,0 +1,212 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "partial",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/EDMONDS_KARP_COUNT_SOURCE_INDEX.jsonl",
+    "id": "edmonds-karp-complexity",
+    "status": "partial",
+    "index_sha256": "fbf47f31f69e1bf3fdc47e116fcc0ea432a575e346a45d648010d8d497c5c33b",
+    "source": {
+      "id": "edmonds-karp-complexity",
+      "title": "定理 5.2（Edmonds–Karp）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 19,
+      "end_line": 29,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "990604b629481b5f2b484c9c8e4e39d0cac9f678498c4103bb05e465c0e72b40"
+    },
+    "relevant_lines": [
+      {
+        "line": 19,
+        "sha256": "adb34fd0bf06cb20957f69c8cd3a01ae5f5451c667f733be631a941848667c62"
+      },
+      {
+        "line": 29,
+        "sha256": "452b7e91572673a1f7bca14b164010c9e0cbdee7bd80d287b6676f6d98b91bb7"
+      }
+    ]
+  },
+  "summary": "按层执行实际残量广搜，访问一次每个可达顶点并从存储的标签恢复最短残量路；核验查找和恢复的单位费用。",
+  "review": "邻接表作为可复用的输入，搜索用两层队列及旧批次的轮标记；每个实际访问点的表读一次，至多扫描 2m 项，源点以外每次新发现消耗一项。每次搜索费用至多 11+32m，加上真正沿前驱标签恢复，单轮查找费用至多 15+37m。实际实容量残量弧与原网络采用同一标记、端点和正余量。连接其最短真实残量路的定义。",
+  "remaining": "还需把复用的邻接表、轮标记、实际瓶颈与流量更新拼接为统一增广运行契约，再核验包含预处理和最后失败搜索的总费用。",
+  "anchor": {
+    "id": "h-ead0f2169efc22d1",
+    "path": "source-anchors/book-network-flow-optimization/18-bfs-frontier.md",
+    "line": 3,
+    "sha256": "3b62dd1902dfc4ca9ee84ddad272efd6531b592620d41e8a67c699f51ba0aede"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.entries",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.entries_nil",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.entries_cons",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.entries_append",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.gather",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.gather_spec",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.gather_length",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.Pass",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.run",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.run_step",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.Trace",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.run_trace",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.run_work",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.search",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.search_trace",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.search_work",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFS",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.LivePath",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.Parents",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.search_shortest",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.recover",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.recover_shortest",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.AdjacencyBFS.search_and_recover_work",
+      "module": "MathLibrary.NetworkFlow.AdjacencyBFSSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

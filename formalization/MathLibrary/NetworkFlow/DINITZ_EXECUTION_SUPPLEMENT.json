@@ -1,0 +1,169 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "proved",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/DINITZ_PHASE_COUNT_SOURCE_INDEX.jsonl",
+    "id": "dinitz-blocking-flow-algorithm",
+    "status": "partial",
+    "index_sha256": "79948342c3d5ef50e6ebac66bfa0a016ec82edf418de7342b397edaa5a09546d",
+    "source": {
+      "id": "dinitz-blocking-flow-algorithm",
+      "title": "定理 5.6（分层阻塞流算法）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 51,
+      "end_line": 57,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "49c295e5055dc722fa5cc5160c23aa48c79bcd147bccfe0824394d8f449b0e23"
+    },
+    "relevant_lines": [
+      {
+        "line": 51,
+        "sha256": "2e508147185c2f59a14e0bfe7960cb40e88f0a0f040d9f50b95df9b9bdb31f8a"
+      },
+      {
+        "line": 57,
+        "sha256": "fc0a54a4048ea6b0ce9e0f22ce4c5f272b2249a0cae9c9af837468e18f0e5168"
+      }
+    ]
+  },
+  "summary": "完整可执行 Dinitz 运行。从真实广搜建立每一轮旧层，执行真实阻塞流和原弧更新；成功阶段至多 n−1，最终于失败广搜返回最大流，总费用至多 500(n²m+n)。",
+  "review": "一次建立原弧邻接表与可重用轮标记。由实际广搜产生的层数恢复每点的真实残量距离秩，不可达用 n。仅当汇可达才建实际分层图，固定旧层以当前弧指针及栈逐次瓶颈推送到阻塞。分标记阶段流按正向增加、反向减少写回实际原弧。每次实际成功迭代满足已有 DinitzPhase 关系，同一运行的阶段数、终止、割证书和实流最优性均验证。计数包含广搜和分层准备、持久指针、真实瓶颈更新、阶段应用、初始化及失败搜索。",
+  "remaining": "定理 5.6 在有限带标记有向图、非负实容量和源汇互异的原文范围内已完整核验；算术采用精确比较、加减、单位索引读写和遍历。",
+  "anchor": {
+    "id": "h-e7991b9c6c2e472d",
+    "path": "source-anchors/book-network-flow-optimization/23-dinitz-execution.md",
+    "line": 3,
+    "sha256": "270a605d7a0f7889c56c793734519eb72a339bbd6982ce203e65d7073541d5bc"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.cacheRanks",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.applyUsage",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.PhaseTrial",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.completePhase",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.advanceAfterSearch",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.phase",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.Execution",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.run",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.solve",
+      "module": "MathLibrary.NetworkFlow.DinitzExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.cacheRanks_exact",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.applyUsage_exact",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.PhaseCorrect",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.phase_real",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.RunCorrect",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.run_real",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzExecution.solve_complete",
+      "module": "MathLibrary.NetworkFlow.DinitzExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

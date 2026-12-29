@@ -1,0 +1,323 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "partial",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/DINITZ_PHASE_COUNT_SOURCE_INDEX.jsonl",
+    "id": "dinitz-blocking-flow-algorithm",
+    "status": "partial",
+    "index_sha256": "79948342c3d5ef50e6ebac66bfa0a016ec82edf418de7342b397edaa5a09546d",
+    "source": {
+      "id": "dinitz-blocking-flow-algorithm",
+      "title": "定理 5.6（分层阻塞流算法）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 51,
+      "end_line": 57,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "49c295e5055dc722fa5cc5160c23aa48c79bcd147bccfe0824394d8f449b0e23"
+    },
+    "relevant_lines": [
+      {
+        "line": 55,
+        "sha256": "873d9af3494d6c22e5b3a5171628637e81f78cde328dbd82e5fa1eb66a05d674"
+      },
+      {
+        "line": 57,
+        "sha256": "fc0a54a4048ea6b0ce9e0f22ce4c5f272b2249a0cae9c9af837468e18f0e5168"
+      }
+    ]
+  },
+  "summary": "实现并核验旧分层图的持久当前弧、真实路线栈、死点及跨搜索摊还。",
+  "review": "每个当前弧由邻接表余下的后缀表示。顺层栈选择的是真实可用标签，假路回退时消耗返回的父弧；正向余量下降时死点和跳过记录仍有效。旧残量标签由正确的缓存层数组按原文条件选取，余量直接比较分标记阶段流。搜索要么到达汇点，要么证明旧层余量图没有源汇路。实际循环的原始操作按每步至多 24 个单位计；对连续 k 次保留指针的搜索，若起始表项有 E 项，栈费用不超过 48E+24(L+1)k。",
+  "remaining": "未把缓存层构建、实际瓶颈和原流推送同一指针程序连接成全算法算术账本；定理 5.6 完整复杂度仍为 partial。",
+  "anchor": {
+    "id": "h-00ee04de348feb6c",
+    "path": "source-anchors/book-network-flow-optimization/19-dinitz-cursor.md",
+    "line": 3,
+    "sha256": "74ad902bf0fb5512a5bc69ca21b3f3302f739ece8e23fa47136692688c1f8fb3"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.layerRows",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.mem_layerRows",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Cursor",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.initial",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.restart",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.current",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.replaceRow",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.replaceRow_get",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.setDead",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.setDead_get",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Stop",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Move",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.step",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Event",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.step_event",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.entries",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.step_budget",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Run",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.run",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.run_budget",
+      "module": "MathLibrary.NetworkFlow.DinitzCursor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Trail",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.RowsValid",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Valid",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.initial_valid",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.restart_valid",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.Verified",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.run_verified",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.OpenStep",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.search",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.search_verified",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.initial_entries",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.CountedSearch",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.phase_search_work",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.layerMask",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.layerMask_exact",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.phaseValue",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.slackOpen",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.DinitzCursor.search_old_layer",
+      "module": "MathLibrary.NetworkFlow.DinitzCursorSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

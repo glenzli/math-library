@@ -1,0 +1,198 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "proved",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/CAPACITY_SCALING_AUGMENTATION_SOURCE_INDEX.jsonl",
+    "id": "capacity-scaling-augmentation-complexity",
+    "status": "partial",
+    "index_sha256": "10ce55969c56bdff3fcb13725a551f5d5c7bd33ad16e6cf16705bf3c6227386b",
+    "source": {
+      "id": "capacity-scaling-augmentation-complexity",
+      "title": "定理 7.2（容量缩放的步数）",
+      "path": "books/network-flow-optimization/07_capacity_scaling_and_residual_cuts.md",
+      "start_line": 25,
+      "end_line": 33,
+      "blob": "c3bb9612a92ad7288d4caea8978ba8a8bc083564",
+      "file_sha256": "d2ff3b2abb4f220a4ceb9178183e0ea2203cfc9bf84295e36a46e065c9a03591",
+      "sha256": "f73772616c784aa8a4f1b7cbbf8976fe5527f300d18cb0a5e4639e57b2668dd4"
+    },
+    "relevant_lines": [
+      {
+        "line": 25,
+        "sha256": "7c3f251cd2ff4524dd4a728152a951685a62ff6059daba3c37ab8d7f99764ecf"
+      },
+      {
+        "line": 33,
+        "sha256": "83f4a9beecb63740297c829cba52f694cd8458a199986798dcffb17ca2cf8a7d"
+      }
+    ]
+  },
+  "summary": "二进制容量缩放从最大二次幂开始，真实整数数组在每阶段阈值广搜并作瓶颈更新。每阶段少于 2m 步，总阶段数精确为 1+log₂ U，阈值 1 时终止于可与实流竞争的整数最大流，并证明计入准备和最后失败搜索的总操作量。",
+  "review": "运行时用整数除法与乘法构造最大幂，逐阶段实际移除阈值，不求辅助实流。每次实际路线和瓶颈保存在已验证的步关系。第一阶段用 mU 控制差额，后续从上一阶段的实际可达割获得严格小于 2mΔ 的差额界；预留失败搜索，不能卡在燃料边界。最后阶段以无正整数残量路的割给出最大性。完整计数包含容量最大值、原弧邻接、轮标记、各次找路和更新、阈值转换以及每阶段失败搜索。算法另给整数基数 b≥2 的实际版本。",
+  "remaining": "定理 7.2 本身全覆盖。相邻练习仍按各自独立来源定位计数。",
+  "anchor": {
+    "id": "h-cc4557c83ac34bab",
+    "path": "source-anchors/book-network-flow-optimization/26-capacity-scaling-execution.md",
+    "line": 3,
+    "sha256": "2c2885b96f4900292b9f68662dfb45b1c220034542c03de6c6f675cc9241f42e"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.Stage",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.runThreshold",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.Seed",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.leadingPower",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.capacityMaximum",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.upperCapacity",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.integralCapacity",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.Execution",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.runStages",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.solveBase",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.solve",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.leadingPower_spec",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.leadingPower_log",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.upperCapacity_bound",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.StageCorrect",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.runThreshold_correct",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.threshold_stage_count",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.runStages_correct",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.solveBase_correct",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.CapacityScaling.solve_complete",
+      "module": "MathLibrary.NetworkFlow.CapacityScalingExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

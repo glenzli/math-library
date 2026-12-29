@@ -1,0 +1,177 @@
+{
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "chapter": "13_residual_languages_and_myhill_nerode.md",
+  "lean": "4.29.1",
+  "mathlib": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "baseline": {
+    "index": "source-anchors/book-mathematical-computer-science/residual-languages.jsonl",
+    "sha256": "533705178f345e7919e909978d0b02ad04bc1aee09dc3c917e48418b8154abde",
+    "result": "mcs-lean-residual-languages-20261229-result",
+    "replayed_objects": 9,
+    "replayed_declarations": 56,
+    "exact_pairs": [
+      "ch13-ex01",
+      "ch13-ex02",
+      "ch13-ex03",
+      "ch13-ex04",
+      "ch13-ex05"
+    ],
+    "partial_pairs": [],
+    "matching_live_excerpts": 14
+  },
+  "supplements_to_existing_objects": [
+    {
+      "anchor": {
+        "path": "source-anchors/book-mathematical-computer-science/05-residual-languages-from-chapter-13.md",
+        "id": "h-8eebca917c9489f4",
+        "sha256": "c9305076b0a37896058f82954f7f06f751ea5dd52aa0a246bfac8b63be4e3aa6"
+      },
+      "source": {
+        "path": "books/mathematical-computer-science/13_residual_languages_and_myhill_nerode.md",
+        "start_line": 9,
+        "end_line": 18,
+        "title": "剩余语言",
+        "file_sha256": "9f2beb76849f80c417fc1eb4035b2b73999db83374e6ac9b7ff780d648e1a1dd",
+        "sha256": "677761e070e90a7178672d62cd55ae000ef97ba2f073dea3f6845754e3542e4c"
+      },
+      "semantic_review": "用标准 Setoid.ker 把原文的剩余语言等价定义为真正的字商。把不等价精确等价到存在后缀使两条成员性恰有一条成立，并验证右接任意同字保持关系。",
+      "supplemental_declarations": [
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerodeSetoid",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": []
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.NerodeClass",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": []
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerodeClassOf",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": []
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_classes_eq_iff",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_class_distinct_iff_suffix",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_right_append",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "path": "source-anchors/book-mathematical-computer-science/05-residual-languages-from-chapter-13.md",
+        "id": "h-d79c8bfc6b757c3c",
+        "sha256": "c9305076b0a37896058f82954f7f06f751ea5dd52aa0a246bfac8b63be4e3aa6"
+      },
+      "source": {
+        "path": "books/mathematical-computer-science/13_residual_languages_and_myhill_nerode.md",
+        "start_line": 26,
+        "end_line": 32,
+        "title": "定理 13.2",
+        "file_sha256": "9f2beb76849f80c417fc1eb4035b2b73999db83374e6ac9b7ff780d648e1a1dd",
+        "sha256": "53c7389395b86adf16647bc8a95cab4eaf42372a6ae3f23dbbf9caafc05cbbfc"
+      },
+      "semantic_review": "直接按书中公式构造前缀商上的完全 DFA。核对初态、转移、接受条件及读完整字到其类，把该机器沿标准商到像的等价重命名后逐字段等于 Mathlib 剩余语言机。有限性与状态下界由原已核验的判据和此等价传递。",
+      "supplemental_declarations": [
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerodeClassDFA",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_class_dfa_eval",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerodeClassesEquivResiduals",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_classes_equiv_mk",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_class_dfa_is_residual",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_class_dfa_recognizes",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.regular_iff_finite_nerode_classes",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.nerode_class_card_lower_bound",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeQuotient",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    }
+  ],
+  "strict_lake_modules": [
+    "MathLibrary.MathematicalComputerScience.NerodeQuotient"
+  ],
+  "boundary_tests": 5,
+  "audited_declarations_in_new_modules": 17,
+  "native_build_passed_anchors": 209,
+  "added_source_objects": 0
+}

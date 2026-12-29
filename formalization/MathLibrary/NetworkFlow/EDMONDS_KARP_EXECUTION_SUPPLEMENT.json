@@ -1,0 +1,270 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "proved",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/EDMONDS_KARP_COUNT_SOURCE_INDEX.jsonl",
+    "id": "edmonds-karp-complexity",
+    "status": "partial",
+    "index_sha256": "fbf47f31f69e1bf3fdc47e116fcc0ea432a575e346a45d648010d8d497c5c33b",
+    "source": {
+      "id": "edmonds-karp-complexity",
+      "title": "定理 5.2（Edmonds–Karp）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 19,
+      "end_line": 29,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "990604b629481b5f2b484c9c8e4e39d0cac9f678498c4103bb05e465c0e72b40"
+    },
+    "relevant_lines": [
+      {
+        "line": 19,
+        "sha256": "adb34fd0bf06cb20957f69c8cd3a01ae5f5451c667f733be631a941848667c62"
+      },
+      {
+        "line": 29,
+        "sha256": "452b7e91572673a1f7bca14b164010c9e0cbdee7bd80d287b6676f6d98b91bb7"
+      }
+    ]
+  },
+  "summary": "同一个可执行程序从零流开始，反复执行真实邻接表广搜、按实际路径最小余量更新，并在一次失败搜索后返回最大流。成功步至多 10nm，完整计数至多 1000(n+m+nm²)。",
+  "review": "初次分配邻接表、零流数组和访问表。每一轮复用邻接表和轮标记，沿实际带标签的前驱路径恢复最短路，逐项索引求最小余量和更新同一原弧。每个成功步核证为已有最短瓶颈关系，实际有限运行轨迹受既有势函数限制。燃料额外允许最后一次失败搜索，且从零流可行性、真实无路割证书和最大性都在同一运行核验。完整工作界包括初始化、每次查找恢复、逐弧比较加减、循环和终止测试。实容量精确比较与加减按原文的单位操作模型。",
+  "remaining": "定理 5.2 原陈述全覆盖；域为有限有向带标记网络、非负实容量与互异源汇。定理 5.6 的独立状态沿用其专属索引。",
+  "anchor": {
+    "id": "h-5bd29d0fa2b1eb43",
+    "path": "source-anchors/book-network-flow-optimization/21-edmonds-karp-execution.md",
+    "line": 3,
+    "sha256": "bd50af6817c06f4ee2d5d00cb0d0460b6755f576cd1fed066a6d4592dda99686"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.slack",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.real_slack",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.leastSlack",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.leastSlack_work",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.leastSlack_none",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.leastSlack_real",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.set_get",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.updateFlow",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.updateFlow_work",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedPathAugmentation.updateFlow_matches",
+      "module": "MathLibrary.NetworkFlow.IndexedPathAugmentation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.State",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.Trial",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.advanceOnRoute",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.trial",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.Execution",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.run",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.augmentationLimit",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": []
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.zeroState",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.solve",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecution",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.shortest_of_distance",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.TrialCorrect",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.trial_real",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.RunCorrect",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.run_real",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.zeroState_flow",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.zeroState_feasible",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.solve_correct",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.solve_work",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.EdmondsKarpExecution.solve_complete",
+      "module": "MathLibrary.NetworkFlow.EdmondsKarpExecutionSpec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schema": "math-library-source-supplement-v1",
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "status": "partial",
+  "primary": {
+    "index": "MathLibrary/NetworkFlow/EDMONDS_KARP_COUNT_SOURCE_INDEX.jsonl",
+    "id": "edmonds-karp-complexity",
+    "status": "partial",
+    "index_sha256": "fbf47f31f69e1bf3fdc47e116fcc0ea432a575e346a45d648010d8d497c5c33b",
+    "source": {
+      "id": "edmonds-karp-complexity",
+      "title": "定理 5.2（Edmonds–Karp）",
+      "path": "books/network-flow-optimization/05_shortest_augmentations_and_blocking_flows.md",
+      "start_line": 19,
+      "end_line": 29,
+      "blob": "2b46eda7a7b3718383695e14ec16246bc164e687",
+      "file_sha256": "3bcc7a3bf431c5befa396f9256205040f35149887d5810a2fc8693eb5d723533",
+      "sha256": "990604b629481b5f2b484c9c8e4e39d0cac9f678498c4103bb05e465c0e72b40"
+    },
+    "relevant_lines": [
+      {
+        "line": 19,
+        "sha256": "adb34fd0bf06cb20957f69c8cd3a01ae5f5451c667f733be631a941848667c62"
+      },
+      {
+        "line": 29,
+        "sha256": "452b7e91572673a1f7bca14b164010c9e0cbdee7bd80d287b6676f6d98b91bb7"
+      }
+    ]
+  },
+  "summary": "已实现并核验有限编号网络的双向残量邻接表、可重用广搜轮标记及单次邻接列表扫描。",
+  "review": "按原文节点/原弧规模，数组邻接表含 2m 项，建表单位费用 n+11m。一轮搜索只覆盖源点的旧访问记录。实际扫描保留已访问点、不重复发现头点，写入真实前驱标签与新层数，单位费用至多为输入表长的九倍。分别计算原弧正反向的真实剩余容量测试。计数采用原文精确算术和单位数组访问模型。",
+  "remaining": "全轮广搜的队列、最短路径恢复、路径算术与全部搜索总计尚需独立连通。",
+  "anchor": {
+    "id": "h-2e230641f7fe387a",
+    "path": "source-anchors/book-network-flow-optimization/17-bfs-adjacency-and-stamps.md",
+    "line": 3,
+    "sha256": "80b2cee94eb7f2a6f66a122610e9628cbb2f6fefdb720750e89febfb8fc9a10d"
+  },
+  "lean": [
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.network",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.prepend",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.get_prepend",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.insertArc",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.buildRows",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.preprocess",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.mem_preprocess_row",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.preprocess_entries",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.preprocess_work",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.residualOpen",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.IndexedNetwork.residualOpen_eq_true_iff",
+      "module": "MathLibrary.NetworkFlow.ResidualAdjacencyStorage",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.empty",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.cell",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.start",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.start_cell",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.start_seen",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.mark",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.mark_cell",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.mark_seen",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.Scan",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_work",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_discovered_length",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_epoch",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_preserves",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_discovered",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "MathLibrary.NetworkFlow.BFSVisitTable.scanRow_parent",
+      "module": "MathLibrary.NetworkFlow.BFSVisitStamp",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

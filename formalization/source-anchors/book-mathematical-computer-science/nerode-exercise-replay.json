@@ -1,0 +1,133 @@
+{
+  "revision": "37c3c1b29ead8fc126872ee508b73188422f7a03",
+  "chapter": "13_residual_languages_and_myhill_nerode.md",
+  "lean": "4.29.1",
+  "mathlib": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "baseline": {
+    "index": "source-anchors/book-mathematical-computer-science/residual-languages.jsonl",
+    "sha256": "533705178f345e7919e909978d0b02ad04bc1aee09dc3c917e48418b8154abde",
+    "result": "mcs-lean-residual-languages-20261229-result",
+    "replayed_objects": 9,
+    "replayed_declarations": 56,
+    "exact_pairs": [
+      "ch13-ex01",
+      "ch13-ex02",
+      "ch13-ex03",
+      "ch13-ex04",
+      "ch13-ex05"
+    ],
+    "partial_pairs": [],
+    "matching_live_excerpts": 14
+  },
+  "supplements_to_existing_objects": [
+    {
+      "anchor": {
+        "path": "source-anchors/book-mathematical-computer-science/05-residual-languages-from-chapter-13.md",
+        "id": "h-24bc1df735141e3f",
+        "sha256": "c9305076b0a37896058f82954f7f06f751ea5dd52aa0a246bfac8b63be4e3aa6"
+      },
+      "source": {
+        "path": "books/mathematical-computer-science/13_residual_languages_and_myhill_nerode.md",
+        "start_line": 52,
+        "end_line": 56,
+        "title": "练习 13.2",
+        "file_sha256": "9f2beb76849f80c417fc1eb4035b2b73999db83374e6ac9b7ff780d648e1a1dd",
+        "sha256": "daf56fd25b3ad029011382cd02529063439692198c66d7ab61b71d2d79c03c93",
+        "id": "ch13-ex02"
+      },
+      "semantic_review": "以实际三态机对每个前缀求得完整后缀语言：整块结束为 (ab)*，等 b 为 b(ab)*，汇态为空。已有转移表与空字、b 的区分证据均保留原绑定。",
+      "supplemental_declarations": [
+        {
+          "name": "MathLibrary.MathematicalComputerScience.waitingForB",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.alternating_residual_for_prefix",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.alternating_residual_forms",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "solution": {
+        "path": "books/mathematical-computer-science/SOLUTIONS.md",
+        "start_line": 762,
+        "end_line": 774,
+        "title": "练习 13.2",
+        "file_sha256": "3d93f9205036b1f3fa41636e36a04acfc35d529a8d96b2d1fca8f03727a24d22",
+        "sha256": "57d1924ff88c704ca4063d9240f2b456e7903b441a894b1204e974c5539c9e57",
+        "id": "ch13-ex02-answer",
+        "for": "ch13-ex02",
+        "status": "conclusions_matched",
+        "review": "空字区分完成态和另外两态，b 区分待 b 态和汇态。空字、a、b 恰到达三态；剩余类基数恰好三。"
+      }
+    },
+    {
+      "anchor": {
+        "path": "source-anchors/book-mathematical-computer-science/05-residual-languages-from-chapter-13.md",
+        "id": "h-c74d3eedc127d577",
+        "sha256": "c9305076b0a37896058f82954f7f06f751ea5dd52aa0a246bfac8b63be4e3aa6"
+      },
+      "source": {
+        "path": "books/mathematical-computer-science/13_residual_languages_and_myhill_nerode.md",
+        "start_line": 70,
+        "end_line": 74,
+        "title": "练习 13.5",
+        "file_sha256": "9f2beb76849f80c417fc1eb4035b2b73999db83374e6ac9b7ff780d648e1a1dd",
+        "sha256": "5fbff4a741fd506b5ea9f25e6dbf11f8fada634747f73f5c540a7e4819eca47d",
+        "id": "ch13-ex05"
+      },
+      "semantic_review": "原题加的接受自环态接受每个后缀。对任何从旧机初态读到的状态，若空后缀接受，则单个 1 的后缀拒绝。因此这个附加状态的后续行为本身也无法对应任何剩余语言。另以原有真实受限自动机复验相同语言和两态。",
+      "supplemental_declarations": [
+        {
+          "name": "MathLibrary.MathematicalComputerScience.parity_extra_future_is_no_residual",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "MathLibrary.MathematicalComputerScience.parity_extra_accepts_from_no_initial_history",
+          "module": "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "solution": {
+        "path": "books/mathematical-computer-science/SOLUTIONS.md",
+        "start_line": 788,
+        "end_line": 792,
+        "title": "练习 13.5",
+        "file_sha256": "3d93f9205036b1f3fa41636e36a04acfc35d529a8d96b2d1fca8f03727a24d22",
+        "sha256": "37126f99297a0b1d06f758fdcb8cb7622ed9c14e5aa602aad45c9acd6e1235b3",
+        "id": "ch13-ex05-answer",
+        "for": "ch13-ex05",
+        "status": "conclusions_matched",
+        "review": "验证逐字终态及接受不变、可达部分对转移封闭，以及其状态基数仍恰好二。无到达词意味着教材构造无法用新态挑选代表。"
+      }
+    }
+  ],
+  "strict_lake_modules": [
+    "MathLibrary.MathematicalComputerScience.NerodeExerciseResiduals"
+  ],
+  "boundary_tests": 5,
+  "audited_declarations_in_new_modules": 7,
+  "native_build_passed_anchors": 209,
+  "added_source_objects": 0
+}
