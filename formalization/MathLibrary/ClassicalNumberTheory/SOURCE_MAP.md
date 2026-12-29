@@ -223,3 +223,26 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.ErdosKac
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/erdos-kac.jsonl
 ```
+
+## 第十一章　小数部分是不是真的把区间走匀了
+
+本批核对定理 11.1–11.2、固定频率的几何和估计，以及练习 11.4–11.5。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。第十一章与配答文件同审阅的主分支 `f461f34da5135e93d7f88769dc1d73526463aabc` 字节一致。 [第十一章](../../../books/classical-number-theory/11_weyl_criterion_and_torus_rotations.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第十一章)
+
+| 类别 | 对象数 | 原文对象 |
+| --- | ---: | --- |
+| 新证 | 5 | 定理 11.1，定理 11.2，固定频率的几何和与上界，习题 11.4–11.5 |
+| 定义 | 3 | 半开盒与均匀分布，单位周期的指数，线性环面绕行 |
+| Mathlib 精确复用 | 1 | 环面三角多项式在连续函数空间的一致稠密性 |
+| 本册精确复用 | 0 | |
+| 部分完成 | 0 | |
+| 勘误 | 0 | |
+
+用实际的半开盒网格逼近连续函数，并用盒边界的零 Haar 测度处理反向推导。线性绕行的共振由整值相位刻画，换标量后得到有理线性无关的等价条件。练习 11.4 核对有限样本的余弦下界和无理步长的长期抵消。练习 11.5 核对等差取样的均匀分布和显式几何和上界。练习 11.1–11.3 留待后续批次。 [Weyl 判据](TorusWeyl.lean) · [线性绕行](TorusRotations.lean) · [来源索引](../../source-anchors/book-classical-number-theory/weyl-torus-rotations.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/11-weyl-torus-rotations.md)
+
+在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上，从仓库根目录执行以下单目标复核。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.TorusRotations
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/weyl-torus-rotations.jsonl
+```
