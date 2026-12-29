@@ -1,5 +1,7 @@
 # 《经典数论》来源对应
 
+## 第一章　整除、素数与无穷性
+
 第一批对应第一章《整除、素数与无穷性》及本章的五道配对题解。教材修订为 `83557766cc91383beb8d514e1de88083b5494b33`，核对使用 Lean 4.29.1 与清单中的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。 [第一章](../../../books/classical-number-theory/01_divisibility_and_primes.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第一章)
 
 | 状态 | 对象数 | 第一章原文编号 |
@@ -21,3 +23,23 @@ python3 verify_sources.py --index source-anchors/book-classical-number-theory/SO
 ```
 
 来源索引的公理清单以 `#print axioms` 为准，允许的公理为 `propext`、`Classical.choice` 和 `Quot.sound`。
+
+## 第二章　算术函数与有限除数和
+
+第二批对应十二个正文对象及五道习题和题解。来源固定于教材修订 `83557766cc91383beb8d514e1de88083b5494b33`。第二章与配答的文件内容在审阅时的主分支 `47fad0d66f6ae42180ace1af156e2242e43e3707` 上相同。 [第二章](../../../books/classical-number-theory/02_arithmetic_functions_and_divisor_sums.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第二章)
+
+| 状态 | 对象数 | 第二章原文编号 |
+| --- | ---: | --- |
+| `proved` | 11 | 正文 2.1、2.2、2.5、2.9、2.10、2.12，习题 2.1–2.5 |
+| `mathlib` | 6 | 正文 2.3、2.4、2.6–2.8、2.11 |
+| `partial` | 0 | |
+
+Lean 模块证明限制与零延拓互逆，以 `ArithmeticFunction ℝ` 表示任意正整数上的实值函数。有限卷积沿用 Mathlib，作前缀求和时用自然数商表示非负实数商的下取整。习题 2.3 将正约数按互补映射成对，固定点恰为整平方根。五道题解的答案均逐项核对。 [Lean 模块](ArithmeticFunctions.lean) · [来源索引](../../source-anchors/book-classical-number-theory/arithmetic-functions.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/02-arithmetic-functions.md)
+
+从仓库根目录执行以下命令，在固定 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上复核第二章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ArithmeticFunctions +Mathlib.Algebra.Order.Floor.Semifield
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/arithmetic-functions.jsonl
+```
