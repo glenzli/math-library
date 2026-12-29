@@ -63,3 +63,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.HarmonicDivisorAverages
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/harmonic-divisor-averages.jsonl
 ```
+
+### 第三章习题补充
+
+本批新证习题 3.1、3.2、3.5 及配答。第三章的十个正文对象和五道习题现均有来源记录。习题 3.1 保留单位区间上的倒数积分比较。习题 3.2 核对倒数平均的严格递减与平方根上界。习题 3.5 核对截断双计数、固定与变化上界的极限，以及全截断时的误差上界。 [补充来源索引](../../source-anchors/book-classical-number-theory/harmonic-average-exercises.jsonl) · [配答锚文稿](../../source-anchors/book-classical-number-theory/appendix-a-harmonic-average-exercises.md)
+
+构建同一个 Lean 模块后，在 `formalization/` 目录一并复核第三章的两份索引。
+
+```sh
+python3 verify_sources.py \
+  --index source-anchors/book-classical-number-theory/harmonic-divisor-averages.jsonl \
+  --index source-anchors/book-classical-number-theory/harmonic-average-exercises.jsonl
+```

@@ -8,8 +8,8 @@ import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 namespace MathLibrary.ClassicalNumberTheory
 
-open ArithmeticFunction Filter Finset
-open scoped Asymptotics BigOperators
+open ArithmeticFunction Filter Finset MeasureTheory
+open scoped ArithmeticFunction.zeta Asymptotics BigOperators Topology
 
 /-- An arithmetic mean over the initial segment with a positive cutoff.
 Math Workspace anchor: h-035f27a368a70651 -/
@@ -303,5 +303,293 @@ theorem interval_divisor_errors_opposite_signs :
   have hh2 : (harmonic 2 : ℝ) = 3 / 2 := by norm_num [harmonic, sum_range_succ, Rat.cast_inv]
   have hh3 : (harmonic 3 : ℝ) = 11 / 6 := by norm_num [harmonic, sum_range_succ, Rat.cast_inv]
   norm_num [hb12, hb03, hh2, hh3]
+
+private theorem reciprocal_integral_unit_bounds {a : ℝ} (ha : 0 < a) :
+    (a + 1)⁻¹ < (∫ x in a..a + 1, x⁻¹) ∧ (∫ x in a..a + 1, x⁻¹) < a⁻¹ := by
+  have hab : a < a + 1 := by linarith
+  have hb : 0 < a + 1 := ha.trans hab
+  have hcont : ContinuousOn (fun x : ℝ => x⁻¹) (Set.Icc a (a + 1)) :=
+    continuousOn_id.inv₀ fun _ hx => (ha.trans_le hx.1).ne'
+  have hmid₁ : a < a + 1 / 2 := by linarith
+  have hmid₂ : a + 1 / 2 < a + 1 := by linarith
+  have hmid₀ := ha.trans hmid₁
+  constructor
+  · have h := intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt hab
+      (continuousOn_const (c := (a + 1)⁻¹)) hcont
+      (fun _ hx => (inv_le_inv₀ hb (ha.trans hx.1)).mpr hx.2)
+      ⟨a + 1 / 2, ⟨hmid₁.le, hmid₂.le⟩, (inv_lt_inv₀ hb hmid₀).mpr hmid₂⟩
+    simpa only [integral_const_on_unit_interval] using h
+  · have h := intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt hab
+      hcont (continuousOn_const (c := a⁻¹))
+      (fun _ hx => (inv_le_inv₀ (ha.trans hx.1) ha).mpr hx.1.le)
+      ⟨a + 1 / 2, ⟨hmid₁.le, hmid₂.le⟩, (inv_lt_inv₀ hmid₀ ha).mpr hmid₁⟩
+    simpa only [integral_const_on_unit_interval] using h
+
+private theorem reciprocal_log_step_bounds {a : ℝ} (ha : 0 < a) :
+    (a + 1)⁻¹ < Real.log (a + 1) - Real.log a ∧
+      Real.log (a + 1) - Real.log a < a⁻¹ := by
+  have hb : 0 < a + 1 := by positivity
+  have h := reciprocal_integral_unit_bounds ha
+  rwa [integral_inv_of_pos ha hb, Real.log_div hb.ne' ha.ne'] at h
+
+/-- Strict bounds for a harmonic tail obtained by comparing reciprocal integrals.
+Math Workspace anchor: h-545853481d2c8a78 -/
+theorem harmonic_interval_log_bounds {m n : ℕ} (hm : 0 < m) (hmn : m < n) :
+    Real.log (((n + 1 : ℕ) : ℝ) / ((m + 1 : ℕ) : ℝ)) <
+      (harmonic n : ℝ) - (harmonic m : ℝ) ∧
+    (harmonic n : ℝ) - (harmonic m : ℝ) < Real.log ((n : ℝ) / (m : ℝ)) := by
+  have hmono : StrictMono (fun k : ℕ => (harmonic k : ℝ) - Real.log ((k : ℝ) + 1)) := by
+    apply strictMono_nat_of_lt_succ
+    intro k
+    have h := (reciprocal_log_step_bounds (a := (k : ℝ) + 1) (by positivity)).2
+    simp only [harmonic_succ k, Rat.cast_add, Rat.cast_inv, Rat.cast_natCast,
+      Nat.cast_add, Nat.cast_one]
+    linarith
+  have hanti : StrictAnti (fun k : ℕ => (harmonic (k + 1) : ℝ) - Real.log ((k : ℝ) + 1)) := by
+    apply strictAnti_nat_of_succ_lt
+    intro k
+    have h := (reciprocal_log_step_bounds (a := (k : ℝ) + 1) (by positivity)).1
+    simp only [harmonic_succ (k + 1), Rat.cast_add, Rat.cast_inv, Rat.cast_natCast,
+      Nat.cast_add, Nat.cast_one]
+    linarith
+  have hlower := hmono hmn
+  obtain ⟨i, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hm.ne'
+  obtain ⟨j, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (by omega : n ≠ 0)
+  have hupper := hanti (by omega : i < j)
+  rw [Real.log_div (by positivity) (by positivity), Real.log_div (by positivity) (by positivity)]
+  simp only [Nat.cast_succ] at hlower ⊢
+  exact ⟨by linarith, by linarith⟩
+
+/-- The harmonic-tail inequalities become equalities precisely when the endpoints coincide.
+Math Workspace anchor: h-545853481d2c8a78 -/
+theorem harmonic_interval_log_bounds_with_equality {m n : ℕ} (hm : 0 < m) (hmn : m ≤ n) :
+    Real.log (((n + 1 : ℕ) : ℝ) / ((m + 1 : ℕ) : ℝ)) ≤
+        (harmonic n : ℝ) - (harmonic m : ℝ) ∧
+      (harmonic n : ℝ) - (harmonic m : ℝ) ≤ Real.log ((n : ℝ) / (m : ℝ)) ∧
+      (Real.log (((n + 1 : ℕ) : ℝ) / ((m + 1 : ℕ) : ℝ)) =
+        (harmonic n : ℝ) - (harmonic m : ℝ) ↔ m = n) ∧
+      ((harmonic n : ℝ) - (harmonic m : ℝ) = Real.log ((n : ℝ) / (m : ℝ)) ↔ m = n) := by
+  rcases hmn.lt_or_eq with hlt | rfl
+  · obtain ⟨hl, hu⟩ := harmonic_interval_log_bounds hm hlt
+    exact ⟨hl.le, hu.le, ⟨fun h => (hl.ne h).elim, fun h => (hlt.ne h).elim⟩,
+      ⟨fun h => (hu.ne h).elim, fun h => (hlt.ne h).elim⟩⟩
+  · have hm₀ : (m : ℝ) ≠ 0 := by exact_mod_cast hm.ne'
+    simp [div_self hm₀]
+
+/-- On the interval from two minus the width to two, the integral is at most the width.
+Math Workspace anchor: h-545853481d2c8a78 -/
+theorem log_two_interval_gap {width : ℝ} (hwidth₀ : 0 ≤ width) (hwidth₁ : width ≤ 1) :
+    0 ≤ Real.log 2 - Real.log (2 - width) ∧ Real.log 2 - Real.log (2 - width) ≤ width := by
+  have ha : 0 < 2 - width := by linarith
+  have hab : 2 - width ≤ 2 := by linarith
+  refine ⟨sub_nonneg.mpr (Real.log_le_log ha hab), ?_⟩
+  have hcont : ContinuousOn (fun x : ℝ => x⁻¹) (Set.Icc (2 - width) 2) :=
+    continuousOn_id.inv₀ fun _ hx => (ha.trans_le hx.1).ne'
+  have hconst : IntervalIntegrable (fun _ : ℝ => (1 : ℝ)) volume (2 - width) 2 :=
+    intervalIntegrable_const
+  have h := intervalIntegral.integral_mono_on hab (hcont.intervalIntegrable_of_Icc hab) hconst
+    fun x hx => (inv_le_one₀ (ha.trans_le hx.1)).mpr (by linarith [hx.1])
+  rw [integral_inv_of_pos ha (by norm_num), Real.log_div (by norm_num) ha.ne', integral_one] at h
+  linarith
+
+/-- The difference between harmonic numbers at twice the cutoff and at the cutoff tends to log two.
+Math Workspace anchor: h-545853481d2c8a78 -/
+theorem harmonic_double_sub_tendsto_log_two :
+    Tendsto (fun m : ℕ => (harmonic (2 * m) : ℝ) - (harmonic m : ℝ)) atTop (𝓝 (Real.log 2)) := by
+  have htop : Tendsto (fun m : ℕ => ((m + 1 : ℕ) : ℝ)) atTop atTop :=
+    tendsto_natCast_atTop_atTop.comp (tendsto_add_atTop_nat 1)
+  have hinv : Tendsto (fun m : ℕ => ((m + 1 : ℕ) : ℝ)⁻¹) atTop (𝓝 0) :=
+    tendsto_inv_atTop_zero.comp htop
+  have hlim : Tendsto (fun m : ℕ => Real.log 2 - ((m + 1 : ℕ) : ℝ)⁻¹) atTop (𝓝 (Real.log 2)) := by
+    simpa only [sub_zero] using tendsto_const_nhds.sub hinv
+  refine hlim.squeeze' tendsto_const_nhds ?_ ?_
+  · filter_upwards [eventually_ge_atTop (1 : ℕ)] with m hm
+    have hden : (0 : ℝ) < ((m + 1 : ℕ) : ℝ) := by positivity
+    have he₀ := inv_nonneg.mpr hden.le
+    have he₁ := (inv_le_one₀ hden).mpr (by exact_mod_cast (show 1 ≤ m + 1 by omega))
+    have hratio : (((2 * m + 1 : ℕ) : ℝ) / ((m + 1 : ℕ) : ℝ)) = 2 - ((m + 1 : ℕ) : ℝ)⁻¹ := by
+      push_cast
+      field_simp
+      ring
+    have hbound := (harmonic_interval_log_bounds (by omega) (show m < 2 * m by omega)).1
+    rw [hratio] at hbound
+    linarith [(log_two_interval_gap he₀ he₁).2]
+  · filter_upwards [eventually_ge_atTop (1 : ℕ)] with m hm
+    have hm₀ : (m : ℝ) ≠ 0 := by exact_mod_cast (show m ≠ 0 by omega)
+    have hratio : ((2 * m : ℕ) : ℝ) / (m : ℝ) = 2 := by
+      rw [Nat.cast_mul, Nat.cast_ofNat, mul_div_cancel_right₀ _ hm₀]
+    have hbound := (harmonic_interval_log_bounds (by omega) (show m < 2 * m by omega)).2
+    rw [hratio] at hbound
+    exact hbound.le
+
+/-- Appending a value changes the mean by its difference from the old mean, divided by the new size.
+Math Workspace anchor: h-007b34c1edd499dc -/
+theorem finiteArithmeticAverage_succ_diff (f : ArithmeticFunction ℝ) {N : ℕ} (hN : 0 < N) :
+    finiteArithmeticAverage f ⟨N + 1, by omega⟩ - finiteArithmeticAverage f ⟨N, hN⟩ =
+      (f (N + 1) - finiteArithmeticAverage f ⟨N, hN⟩) / ((N : ℝ) + 1) := by
+  have hlast : Ioc N (N + 1) = {N + 1} := by
+    ext n
+    simp only [mem_Ioc, mem_singleton]
+    omega
+  have hsum := sum_Ioc_consecutive (fun n => f n) (Nat.zero_le N) (Nat.le_succ N)
+  rw [hlast, sum_singleton] at hsum
+  simp only [finiteArithmeticAverage, Nat.cast_add, Nat.cast_one]
+  rw [← hsum]
+  field_simp
+  ring
+
+/-- The harmonic averages at successive positive cutoffs strictly decrease.
+Math Workspace anchor: h-007b34c1edd499dc -/
+theorem harmonic_average_strictAnti :
+    StrictAnti (fun n : ℕ => (harmonic (n + 1) : ℝ) / ((n : ℝ) + 1)) := by
+  apply strictAnti_nat_of_succ_lt
+  intro n
+  let f : ArithmeticFunction ℝ := ⟨fun k => (k : ℝ)⁻¹, by simp⟩
+  have havg (k : ℕ) (hk : 0 < k) :
+      finiteArithmeticAverage f ⟨k, hk⟩ = (harmonic k : ℝ) / (k : ℝ) := by
+    simp only [finiteArithmeticAverage, f, coe_mk, harmonic_eq_sum_reciprocals, one_div]
+  have hn : 0 < n + 1 := by omega
+  have hn₀ : (0 : ℝ) < ((n + 1 : ℕ) : ℝ) := by positivity
+  have hp : (0 : ℝ) < ((n + 1 + 1 : ℕ) : ℝ) := by positivity
+  have hinv : (((n + 1 + 1 : ℕ) : ℝ))⁻¹ < (harmonic (n + 1) : ℝ) / ((n + 1 : ℕ) : ℝ) := by
+    rw [lt_div_iff₀ hn₀, harmonic_eq_sum_reciprocals]
+    calc
+      _ = ∑ _k ∈ Ioc 0 (n + 1), (((n + 1 + 1 : ℕ) : ℝ))⁻¹ := by simp [mul_comm]
+      _ < _ := by
+        refine sum_lt_sum_of_nonempty ⟨n + 1, mem_Ioc.mpr ⟨hn, le_rfl⟩⟩ fun k hk => ?_
+        have hk₀ : (0 : ℝ) < k := by exact_mod_cast (mem_Ioc.mp hk).1
+        have hklt : (k : ℝ) < ((n + 1 + 1 : ℕ) : ℝ) := by
+          exact_mod_cast (Nat.lt_succ_of_le (mem_Ioc.mp hk).2)
+        simpa only [one_div] using (inv_lt_inv₀ hp hk₀).mpr hklt
+  have hstep := finiteArithmeticAverage_succ_diff f hn
+  rw [havg, havg] at hstep
+  simp only [f, coe_mk] at hstep
+  have hnegative := div_neg_of_neg_of_pos (sub_neg.mpr hinv)
+    (show (0 : ℝ) < ((n + 1 : ℕ) : ℝ) + 1 by positivity)
+  simp only [Nat.cast_add, Nat.cast_one] at hstep hnegative ⊢
+  linarith
+
+/-- The average of the first reciprocals is positive and bounded by the reciprocal square root.
+Math Workspace anchor: h-007b34c1edd499dc -/
+theorem harmonic_average_sqrt_bound {N : ℕ} (hN : 0 < N) :
+    0 < (harmonic N : ℝ) / (N : ℝ) ∧
+      (harmonic N : ℝ) / (N : ℝ) ≤ 2 / Real.sqrt (N : ℝ) := by
+  have hN₀ : (0 : ℝ) < N := by exact_mod_cast hN
+  have hs := Real.sqrt_pos.2 hN₀
+  have hlog := Real.log_le_sub_one_of_pos hs
+  rw [Real.log_sqrt hN₀.le] at hlog
+  obtain ⟨hlo, hup, -⟩ := harmonic_log_bounds hN
+  have hpos : 0 < (harmonic N : ℝ) := (Real.log_pos (by linarith)).trans hlo
+  refine ⟨div_pos hpos hN₀, (div_le_div_iff₀ hN₀ hs).mpr ?_⟩
+  calc
+    _ ≤ (2 * Real.sqrt (N : ℝ)) * Real.sqrt (N : ℝ) :=
+      mul_le_mul_of_nonneg_right (by linarith) hs.le
+    _ = _ := by rw [mul_assoc, ← pow_two, Real.sq_sqrt hN₀.le]
+
+/-- The average of the first `N` reciprocals tends to zero.
+Math Workspace anchor: h-007b34c1edd499dc -/
+theorem harmonic_average_tendsto_zero :
+    Tendsto (fun N : ℕ => (harmonic N : ℝ) / (N : ℝ)) atTop (𝓝 0) := by
+  have hsqrt : Tendsto (fun N : ℕ => Real.sqrt (N : ℝ)) atTop atTop :=
+    Real.tendsto_sqrt_atTop.comp tendsto_natCast_atTop_atTop
+  have hlim : Tendsto (fun N : ℕ => 2 / Real.sqrt (N : ℝ)) atTop (𝓝 0) :=
+    tendsto_const_nhds.div_atTop hsqrt
+  refine tendsto_const_nhds.squeeze' hlim ?_ ?_
+  · filter_upwards [eventually_ge_atTop (1 : ℕ)] with N hN
+    exact (harmonic_average_sqrt_bound (by omega : 0 < N)).1.le
+  · filter_upwards [eventually_ge_atTop (1 : ℕ)] with N hN
+    exact (harmonic_average_sqrt_bound (by omega : 0 < N)).2
+
+/-- Count the divisors at most `M` over the inputs from one to `N`.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+def truncatedDivisorTotal (M N : ℕ) : ℕ :=
+  ∑ n ∈ Ioc 0 N, (n.divisors.filter fun d => d ≤ M).card
+
+private def divisorCutoffWeight (M : ℕ) : ArithmeticFunction ℕ :=
+  ⟨fun d => if d ≠ 0 ∧ d ≤ M then 1 else 0, by simp⟩
+
+/-- Group the selected divisor incidences by divisor to obtain the truncated floor sum.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncatedDivisorTotal_eq_floor_sum {M N : ℕ} (hMN : M ≤ N) :
+    truncatedDivisorTotal M N = ∑ d ∈ Ioc 0 M, N / d := by
+  have hfilter : ((Ioc 0 N).filter fun d : ℕ => d ≠ 0 ∧ d ≤ M) = Ioc 0 M := by
+    ext d
+    simp only [mem_filter, mem_Ioc]
+    omega
+  calc
+    _ = ∑ n ∈ Ioc 0 N, (divisorCutoffWeight M * ζ) n := by
+      apply sum_congr rfl
+      intro n _
+      rw [mul_zeta_apply, card_eq_sum_ones, sum_filter]
+      refine sum_congr rfl fun d hd => ?_
+      simp [divisorCutoffWeight, (Nat.pos_of_mem_divisors hd).ne']
+    _ = ∑ d ∈ Ioc 0 N, divisorCutoffWeight M d * (N / d) :=
+      sum_Ioc_mul_zeta_eq_sum (divisorCutoffWeight M) N
+    _ = _ := by
+      rw [← hfilter, sum_filter]
+      refine sum_congr rfl fun d _ => ?_
+      simp [divisorCutoffWeight, ite_mul]
+
+/-- The truncated total error is the sum of the corresponding floor errors.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncatedDivisorTotal_error_eq_sum {M N : ℕ} (hMN : M ≤ N) :
+    (N : ℝ) * (harmonic M : ℝ) - (truncatedDivisorTotal M N : ℝ) =
+      ∑ d ∈ Ioc 0 M, ((N : ℝ) / (d : ℝ) - (N / d : ℕ)) := by
+  rw [harmonic_eq_sum_reciprocals, truncatedDivisorTotal_eq_floor_sum hMN,
+    Nat.cast_sum, mul_sum, ← sum_sub_distrib]
+  simp only [div_eq_mul_inv, one_mul]
+
+/-- The normalized truncation error is nonnegative and strictly less than the cutoff ratio.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncated_divisor_average_error {M N : ℕ} (hM : 0 < M) (hMN : M ≤ N) :
+    0 ≤ (harmonic M : ℝ) - (truncatedDivisorTotal M N : ℝ) / (N : ℝ) ∧
+      (harmonic M : ℝ) - (truncatedDivisorTotal M N : ℝ) / (N : ℝ) < (M : ℝ) / (N : ℝ) := by
+  have hN : (0 : ℝ) < N := by exact_mod_cast hM.trans_le hMN
+  have hne : (Ioc 0 M).Nonempty := ⟨M, mem_Ioc.mpr ⟨hM, le_rfl⟩⟩
+  have htotal : 0 ≤ (∑ d ∈ Ioc 0 M, ((N : ℝ) / (d : ℝ) - (N / d : ℕ))) ∧
+      (∑ d ∈ Ioc 0 M, ((N : ℝ) / (d : ℝ) - (N / d : ℕ))) < M := by
+    refine ⟨sum_nonneg fun d _ => (quotient_gap_bounds N d).1, ?_⟩
+    calc
+      _ < ∑ _d ∈ Ioc 0 M, (1 : ℝ) :=
+        sum_lt_sum_of_nonempty hne fun d _ => (quotient_gap_bounds N d).2
+      _ = M := by simp
+  rw [← truncatedDivisorTotal_error_eq_sum hMN] at htotal
+  have hscale : (harmonic M : ℝ) - (truncatedDivisorTotal M N : ℝ) / (N : ℝ) =
+      ((N : ℝ) * (harmonic M : ℝ) - (truncatedDivisorTotal M N : ℝ)) / (N : ℝ) := by
+    field_simp
+  rw [hscale]
+  exact ⟨div_nonneg htotal.1 hN.le, div_lt_div_of_pos_right htotal.2 hN⟩
+
+/-- A vanishing cutoff ratio forces the difference from the corresponding harmonic sum to vanish.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncated_divisor_average_varying_cutoff {M : ℕ → ℕ}
+    (hM : ∀ᶠ N in atTop, 0 < M N ∧ M N ≤ N)
+    (hratio : Tendsto (fun N => (M N : ℝ) / (N : ℝ)) atTop (𝓝 0)) :
+    Tendsto (fun N => (harmonic (M N) : ℝ) - (truncatedDivisorTotal (M N) N : ℝ) / (N : ℝ))
+      atTop (𝓝 0) := by
+  refine tendsto_const_nhds.squeeze' hratio ?_ ?_
+  · filter_upwards [hM] with N hN
+    exact (truncated_divisor_average_error hN.1 hN.2).1
+  · filter_upwards [hM] with N hN
+    exact (truncated_divisor_average_error hN.1 hN.2).2.le
+
+/-- A fixed positive cutoff gives the corresponding harmonic sum as the limiting average.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncated_divisor_average_fixed_cutoff {M : ℕ} (hM : 0 < M) :
+    Tendsto (fun N : ℕ => (truncatedDivisorTotal M N : ℝ) / (N : ℝ)) atTop (𝓝 (harmonic M : ℝ)) := by
+  have hratio : Tendsto (fun N : ℕ => (M : ℝ) / (N : ℝ)) atTop (𝓝 0) :=
+    tendsto_const_nhds.div_atTop tendsto_natCast_atTop_atTop
+  have hdiff := truncated_divisor_average_varying_cutoff
+    (M := fun _ => M) (eventually_atTop.mpr ⟨M, fun _ hN => ⟨hM, hN⟩⟩) hratio
+  have hconst : Tendsto (fun _ : ℕ => (harmonic M : ℝ)) atTop (𝓝 (harmonic M : ℝ)) :=
+    tendsto_const_nhds
+  simpa only [sub_sub_cancel, sub_zero] using hconst.sub hdiff
+
+/-- At full cutoff, no divisor is omitted and the error bound has upper endpoint one.
+Math Workspace anchor: h-03fb5b667e89d010 -/
+theorem truncated_divisor_average_full_cutoff {N : ℕ} (hN : 0 < N) :
+    truncatedDivisorTotal N N = divisorPrefixTotal N ∧ (N : ℝ) / (N : ℝ) = 1 := by
+  refine ⟨?_, div_self (by exact_mod_cast hN.ne')⟩
+  rw [truncatedDivisorTotal_eq_floor_sum le_rfl, divisorPrefixTotal, sum_Ioc_sigma0_eq_sum_div]
 
 end MathLibrary.ClassicalNumberTheory
