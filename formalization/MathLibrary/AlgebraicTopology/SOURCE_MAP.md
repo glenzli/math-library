@@ -72,6 +72,19 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.ClosedCoverHomotopy:olean
 ```
 
+## 第二章命题 2.3 与练习 2.1
+
+`change_basepoint` 在 `FundamentalGroup` 的乘法反群上给出基点变换，使命题与配答中的乘积按教材的顺序先走左边的路径。`based_loop_class_mul` 核对乘积与路径拼接，`change_basepoint_path` 给出 $[\bar u*\alpha*u]$ 的公式。同伦的路径方形等式使用 Mathlib 的 `Path.Homotopic.map_trans_evalAt`，在路径类上用 `mk_trans` 与 `eq` 核对等式。 [原文](../../../books/algebraic-topology/02_fundamental_group_and_van_kampen.md#22-改变空间与移动基点) [稳定锚稿](../../source-anchors/book-algebraic-topology/07-basepoint-change.md)
+
+`basepoint_conjugator` 是以 $y$ 为基点的 $[\bar v*u]$，其逆为 $[\bar u*v]$。`change_basepoint_conj` 在路径类上约去两处 $u*\bar u$，得到配答中的 $c\,\Phi_u(a)\,c^{-1}=\Phi_v(a)$。 [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第二章)
+
+```sh
+cd formalization
+env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 \
+  lake exe cache get Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
+lake --no-cache build +MathLibrary.AlgebraicTopology.BasepointChange:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
