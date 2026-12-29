@@ -158,3 +158,24 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.FareyFractions
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/farey-fractions.jsonl
 ```
+
+## 第八章　从中央二项式系数估计素数个数
+
+本批对应七个正文对象与五道习题及配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。本章和题解文件与审阅的主分支 `e1b78301f8f27ec21e97dc2f49f0af0c3f215476` 字节一致。 [第八章](../../../books/classical-number-theory/08_elementary_chebyshev_prime_bounds.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第八章)
+
+| 状态 | 对象数 | 第八章原文编号 |
+| --- | ---: | --- |
+| `proved` | 10 | 正文 8.1–8.5，习题 8.1–8.5 |
+| `mathlib` | 2 | 三种计数的定义、阶乘的素因子指数公式 |
+| `partial` | 0 | |
+| `correction` | 0 | |
+
+用中央二项式系数证明原文的切比雪夫上下界，并核对三种计数归一化后趋于一的等价性。五道配答涵盖整数取整差、倍增区间、按指数分组的素幂余项、Mangoldt 前缀和以及素数倒数和。素数倒数和的常数由绝对收敛的误差积分给出。 [切比雪夫界](ChebyshevPrimeBounds.lean) · [Mertens 估计](PrimeMertensEstimates.lean) · [来源索引](../../source-anchors/book-classical-number-theory/chebyshev-prime-bounds.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/08-chebyshev-prime-bounds.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第八章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PrimeMertensEstimates
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/chebyshev-prime-bounds.jsonl
+```
