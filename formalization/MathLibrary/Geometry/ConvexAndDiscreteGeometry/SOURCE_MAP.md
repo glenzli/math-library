@@ -25,6 +25,16 @@
 
 两个新模块登记二十三个声明，并引用两个标准库声明核对扩展实数的有限值表示和有限坐标泛函的连续性。三十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 三角形支撑面、单纯形重心与紧凸包
+
+第四批沿用同一教材修订，登记例 1.12、练习 1.3 和练习 1.5。三个对象均为 `proved`，两道练习的配对解答均为 `conclusions_matched`。[第四批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/04-simplex-and-triangle-support.md)
+
+- [`TriangleSupport.lean`](TriangleSupport.lean) 计算三角形在任意方向的支撑值 $\max\{0,2a,3b\}$。验证唯一最大值对应的顶点、两项并列时的整条边，以及零方向时的整个三角形。分别核对方向 $(1,1)$ 和 $(3,2)$ 的取等集，并验证后者的支撑半空间等价于斜边不等式。
+- [`SimplexBarycenter.lean`](SimplexBarycenter.lean) 验证零向量和实坐标标准基的重心属于其凸包。在任意有限凸表示中，合并重复顶点后的总权重均为 $1/(d+1)$，所以每个顶点都出现于正权重项，项数至少为 $d+1$。
+- [`CompactConvexHull.lean`](CompactConvexHull.lean) 用 Carathéodory 定理为非空紧集的凸包点取得表示，并以零权重补足 $d+1$ 项。证明系数单纯形与 $K^{d+1}$ 的乘积紧，且联合连续的凸组合映射的像恰好是凸包。
+
+三个新模块登记二十五个声明。题 1.5 另逐项引用 Mathlib 的 Carathéodory 表示与系数单纯形紧性。五十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -36,6 +46,9 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ReciprocalHull:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.AffineElimination:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportFunctions:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfstripSupport:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfstripSupport:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.TriangleSupport:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexBarycenter:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactConvexHull:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
