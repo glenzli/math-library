@@ -35,6 +35,15 @@
 
 三个新模块登记二十五个声明。题 1.5 另逐项引用 Mathlib 的 Carathéodory 表示与系数单纯形紧性。五十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 最近点与投影射线
+
+第五批登记第二章定义 2.1、命题 2.2、例 2.3、命题 2.4 和练习 2.3。五个对象均为 `proved`，练习 2.3 的配对解答为 `conclusions_matched`。[教材第二章](../../../../books/convex-and-discrete-geometry/02_nearest_points_and_separation.md) · [题解](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md#第二章) · [第五批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/05-nearest-points-and-projection-rays.md)
+
+- [`NearestPoint.lean`](NearestPoint.lean) 以 Mathlib 的实值集合距离定义最近点，并在唯一存在时取投影。沿凸组合的平方距离恒等式给出严格凸性，并验证距离与平方距离的最小点一致。有限维实空间的闭球紧性给出最近点存在，严格凸性给出唯一性。模块也验证最近点的内积判据与平方距离下界。
+- [`ProjectionExamples.lean`](ProjectionExamples.lean) 核验半开区间缺少最近点及实直线两点集有两个最近点的例子。对闭凸集，非负步长保持投影。负步长保持投影当且仅当法向与每个可行位移正交，并核验半直线的负步长反例。
+
+两个新模块登记二十个声明。六个 Mathlib 声明对应距离的基本性质、有限维空间及闭集的距离取到性质和内积判据。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -49,6 +58,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfstripSupport:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.TriangleSupport:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexBarycenter:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactConvexHull:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactConvexHull:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.NearestPoint:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionExamples:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
