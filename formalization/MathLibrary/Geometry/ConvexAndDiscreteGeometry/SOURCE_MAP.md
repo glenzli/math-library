@@ -101,6 +101,15 @@
 
 三个模块登记三十六个新声明，来源索引引用十一个 Mathlib 声明。三个模块的八十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## Minkowski 和与紧集支撑函数
+
+第十二批登记第四章定义 4.1、命题 4.2、定义 4.3、命题 4.4、反例 4.5、命题 4.6、反例 4.7 及练习 4.2。定义 4.1 和命题 4.2 直接引用 Mathlib。其余六项为 `proved`，练习 4.2 的配对题解为 `conclusions_matched`。[第十二批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/12-minkowski-and-compact-support.md)
+
+- [`CompactSupport.lean`](CompactSupport.lean) 将扩展实数支撑值接到非空紧集上的实数最大值，验证 Minkowski 和及非负数乘的运算规则。归一化分离方向给出单位支撑半空间的交表示和包含判据。
+- [`MinkowskiSupportExamples.lean`](MinkowskiSupportExamples.lean) 验证负倍数的区间反例、端点集与线段的支撑函数都为横向投影的绝对值，以及两点集的两次缩放反例。
+
+两个模块登记十五个新声明，来源索引引用十八个 Mathlib 声明。两个模块的三十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -132,6 +141,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralObjectives:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RedundantConstraints:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralRedundancyExamples:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralVertexExistence:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralVertexExistence:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactSupport:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.MinkowskiSupportExamples:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
