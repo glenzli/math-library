@@ -200,3 +200,26 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PrimeDivisorNormalOrder
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/prime-divisor-normal-order.jsonl
 ```
+
+## 第十章　素因子数的起伏为什么趋向高斯曲线
+
+教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。第十章和配答与审阅的主分支 `edf4054dd4b035b92d253ab2325e6ebab87ef8f1` 字节一致。 [第十章](../../../books/classical-number-theory/10_erdos_kac_by_truncated_moments.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第十章)
+
+| 类别 | 对象数 | 原文对象 |
+| --- | ---: | --- |
+| 新证 | 10 | 截断中心和方差估计，式 (10.1)，中心化坐标矩，命题 10.1，定理 10.2，练习 10.1–10.5 |
+| 定义 | 4 | 截断统计量，独立比较模型，截断标准化计数，两种未截断标准化计数 |
+| Mathlib 精确复用 | 2 | 标准正态的分布函数及特征函数 |
+| 本册精确复用 | 3 | 均匀样本与中心和倒数前缀，倍数频率与取整界，重复计数的二阶矩界 |
+| 部分完成 | 0 | |
+| 勘误 | 0 | |
+
+有限 Bernoulli 积模型给出固定阶矩比较。独立中心和用单坐标有限差分建立矩递推，并用正态矩母函数核对极限矩。由特征函数的 Taylor 估计和 Mathlib 的 Lévy 收敛定理得到截断统计量的分布极限。控制遗漏计数、中心及尺度修正和重复计数后，得到两种素因子计数的 Erdős–Kac 定理。五道练习均按原文与配答逐项核对。 [Lean 入口](ErdosKac.lean) · [来源索引](../../source-anchors/book-classical-number-theory/erdos-kac.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/10-erdos-kac.md)
+
+在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上，从仓库根目录执行以下单目标复核。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ErdosKac
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/erdos-kac.jsonl
+```
