@@ -216,6 +216,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CWHomotopyExtension:olean
 ```
 
+## 第四章胞腔并与紧子集
+
+`subcomplexOfCellUnion` 将包含每个所选闭胞腔的开胞腔并构造成子复形。`cellUnion_isClosed_iff` 证明可以只在所选特征圆盘上检查闭性，`union_subcomplexes` 证明任意族子复形的并仍为子复形。 [原文第 4.1 节](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#41-逐层附着圆盘) [稳定锚稿](../../source-anchors/book-algebraic-topology/19-finite-cw-subcomplex.md)
+
+`finite_cellsMeeting_of_isCompact` 从紧子集遇到的每个开胞腔中各选一点，证明这些点构成紧的离散子空间。`finite_closed_cell_family` 按维数递降补足边界。`compact_subset_finite_subcomplex` 将这些有限胞腔族合并，得到包含原紧子集的有限 CW 子复形。 [原文第 4.1 节](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#41-逐层附着圆盘)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.FiniteCWSubcomplex:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
