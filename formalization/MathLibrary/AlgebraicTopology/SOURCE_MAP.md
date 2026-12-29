@@ -96,6 +96,25 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.MappingCylinderFundamentalGroup:olean
 ```
 
+## 第二章练习 2.2
+
+`fundamental_group_product` 由连续投影在基本群上诱导的两张同态组成。逆映射用 `Path.Homotopic.prod` 将两个路径类的代表逐点配对。Mathlib 的积路径同伦保证代表的选择无关，两条投影等式和坐标重组等式给出互逆性。群乘法沿用教材先走左边路径的约定。 [原题](../../../books/algebraic-topology/02_fundamental_group_and_van_kampen.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第二章) [稳定锚稿](../../source-anchors/book-algebraic-topology/09-torus-fundamental-group.md)
+
+`circle_fundamental_group` 用实直线到复数单位圆的覆叠 `Circle.exp` 计算单个坐标。基点为 $1$ 的环路从 $0$ 提升，终点是 $-2\pi$ 的整数倍。实直线的单连通性保证终点唯一确定环路类，提升的平移公式给出拼接时整数相加。角度从 $0$ 到 $-2\pi$ 的生成环路先经过下半圆，再经上半圆返回，对应整数 $1$。 [圆周生成元的原文](../../../books/algebraic-topology/02_fundamental_group_and_van_kampen.md#25-圆和-θ-图)
+
+`torus_fundamental_group` 将积同构与两个绕数同构复合。`torus_fundamental_group_apply` 给出先投影后取绕数的坐标公式，`torus_fundamental_group_symm_zpow` 将整数对送到两个圆周生成环路的相应整数次幂所代表的积路径类。
+
+```sh
+cd formalization
+env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 \
+  lake exe cache --skip-proofwidgets get \
+  Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps \
+  Mathlib.Analysis.Convex.Contractible Mathlib.Analysis.Convex.PathConnected \
+  Mathlib.Analysis.SpecialFunctions.Complex.Circle \
+  Mathlib.Topology.Homotopy.Lifting Mathlib.Topology.Homotopy.Product
+lake --no-cache build +MathLibrary.AlgebraicTopology.TorusFundamentalGroup:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
