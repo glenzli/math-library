@@ -63,6 +63,15 @@
 
 三个模块登记二十个新声明，来源索引另引用三个 Mathlib 声明。三个模块的三十个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 圆盘与线段的投影
+
+第八批登记第二章例 2.8 和练习 2.2。两项均为 `proved`，练习的配对题解为 `conclusions_matched`。[第八批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/08-disc-and-segment-projections.md)
+
+- [`BallProjection.lean`](BallProjection.lean) 使用 Mathlib 的闭球。内点保持原位，外点沿圆心方向投影到边界。圆盘例题的投影为 $(11/5,3/5)$，距离为 $3$，零半径情形也已证明。
+- [`SegmentProjection.lean`](SegmentProjection.lean) 展开距离平方并配方，将最优线参数截断到 $[0,1]$。三个双向判据分别刻画两个端点和开线段，重合端点时投影为公共端点。
+
+两个模块登记十一个新声明，来源索引另引用七个 Mathlib 声明。两个模块的二十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -84,6 +93,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportGap:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceProjection:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlaneProjectionExamples:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionNonexpansive:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionNonexpansive:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.BallProjection:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SegmentProjection:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
