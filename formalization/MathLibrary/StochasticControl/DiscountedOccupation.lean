@@ -115,6 +115,34 @@ private theorem summable_weight {A : Type*} [Fintype A] (p : ℕ → Distributio
 def discountedTable {A : Type*} [Fintype A] (β : ℝ) (p : ℕ → Distribution A) (a : A) : ℝ :=
   (1 - β) * ∑' n : ℕ, β ^ n * (p n).weight a
 
+theorem discountedTable_step {A : Type*} [Fintype A] (p : ℕ → Distribution A)
+    {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (a : A) :
+    discountedTable β p a = (1 - β) * (p 0).weight a +
+      β * discountedTable β (fun n => p (n + 1)) a := by
+  simp only [discountedTable]
+  rw [(summable_weight p a hβ hβ').tsum_eq_zero_add]
+  simp only [pow_zero, one_mul, pow_succ', mul_assoc, tsum_mul_left]
+  ring
+
+theorem discountedTable_const {A : Type*} [Fintype A] (p : Distribution A)
+    {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (a : A) :
+    discountedTable β (fun _ => p) a = p.weight a := by
+  simp only [discountedTable, tsum_mul_right, tsum_geometric_of_lt_one hβ hβ', ← mul_assoc,
+    mul_inv_cancel₀ (sub_ne_zero.mpr hβ'.ne'), one_mul]
+
+/-- A probability mixture drawn before the process may be integrated after discounting. -/
+theorem discountedTable_mix {A B : Type*} [Fintype A] [Fintype B]
+    (p : Distribution B) (laws : B → ℕ → Distribution A) {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1)
+    (a : A) :
+    discountedTable β (fun n => mix p (fun b => laws b n)) a =
+      p.mean (fun b => discountedTable β (laws b) a) := by
+  simp only [discountedTable, mean_scale]
+  congr 1
+  change (∑' n : ℕ, β ^ n * ∑ b, p.weight b * (laws b n).weight a) =
+    ∑ b, p.weight b * ∑' n : ℕ, β ^ n * (laws b n).weight a
+  simp only [Finset.mul_sum, mul_left_comm (β ^ _) _, ← tsum_mul_left]
+  exact Summable.tsum_finsetSum fun b _ => (summable_weight (laws b) a hβ hβ').mul_left (p.weight b)
+
 private theorem weighted_sum_summable {A : Type*} [Fintype A] (p : ℕ → Distribution A)
     (f : A → ℝ) {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) :
     Summable (fun n => β ^ n * (p n).mean f) := by
@@ -174,7 +202,7 @@ The nonnegative flow-balanced tables. -/
 def Feasible (β : ℝ) (ν : Distribution S) (d : Table m) : Prop :=
   (∀ i, 0 ≤ d i) ∧ ∀ x, rowMass d x = (1 - β) * ν.weight x + β * incoming d x
 
-private theorem discountedTable_state (p : ℕ → Distribution (Cell m))
+theorem discountedTable_rowMass (p : ℕ → Distribution (Cell m))
     {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (x : S) :
     rowMass (discountedTable β p) x =
       (1 - β) * ∑' n : ℕ, β ^ n * rowMass (p n).weight x := by
@@ -185,7 +213,7 @@ private theorem discountedTable_state (p : ℕ → Distribution (Cell m))
 theorem occupation_feasible {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (ν : Distribution S)
     (π : (x : S) → Strategy m x) : Feasible β ν (occupation β ν π) := by
   refine ⟨fun i => discountedTable_nonneg (jointLaw ν π) i hβ hβ', fun x => ?_⟩
-  rw [occupation, discountedTable_state _ hβ hβ']
+  rw [occupation, discountedTable_rowMass _ hβ hβ']
   have hs : Summable (fun n : ℕ => β ^ n * rowMass (jointLaw ν π n).weight x) := by
     simpa only [mean_state] using
       weighted_sum_summable (jointLaw ν π) (fun i => atom x i.1) hβ hβ'
@@ -347,7 +375,7 @@ theorem occupation_stationary_factor {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1)
     (μ : (y : S) → Distribution (m.Action y)) (x : S) (a : m.Action x) :
     occupation β ν (fun _ => induced_strategy μ) ⟨x, a⟩ =
       rowMass (occupation β ν (fun _ => induced_strategy μ)) x * (μ x).weight a := by
-  simp only [occupation, discountedTable_state _ hβ hβ', discountedTable,
+  simp only [occupation, discountedTable_rowMass _ hβ hβ', discountedTable,
     jointLaw_stationary_factor, ← mul_assoc]
   rw [mul_assoc, ← tsum_mul_right]
 

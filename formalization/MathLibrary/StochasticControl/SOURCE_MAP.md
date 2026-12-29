@@ -12,7 +12,7 @@
 | 第五章的有限后验模型和有限步条件成本定义 | 2 | 0 | 0 |
 | 第六章的全部 9 个编号对象与正文式（6.5） | 10 | 0 | 0 |
 | 第六章的确定性策略树与折扣成本区间宽度定义 | 2 | 0 | 0 |
-| 第七章的定理 7.1、7.2，例题 7.3 及练习 7.2、7.4 | 5 | 0 | 0 |
+| 第七章的定理 7.1、7.2，例题 7.3 及练习 7.1、7.2、7.4、7.5 | 7 | 0 | 0 |
 | 第七章的折扣占用量与原对偶可行性、目标定义 | 2 | 0 | 0 |
 
 ## 第一章　有限期模型
@@ -105,13 +105,15 @@
 
 ## 第七章　折扣占用与流平衡
 
-核对定理 7.1、7.2，例题 7.3，练习 7.2、7.4 与两份配对题解。另索引几何观测给出的占用量定义，以及原问题和对偶的可行性与目标定义。 [正文](../../../books/stochastic-control/07_discounted_occupations_and_linear_programming.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第七章) · [来源锚](../../source-anchors/book-stochastic-control/07-discounted-occupations.md)
+核对定理 7.1、7.2，例题 7.3，练习 7.1、7.2、7.4、7.5 与四份配对题解。另索引几何观测给出的占用量定义，以及原问题和对偶的可行性与目标定义。 [正文](../../../books/stochastic-control/07_discounted_occupations_and_linear_programming.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第七章) · [来源锚](../../source-anchors/book-stochastic-control/07-discounted-occupations.md)
 
 用完整历史策略的实际逐时状态—动作联合律定义占用量。对转移流递推作归一化几何加权，分离时刻零得到前向流平衡，再用随机核转置的 ℓ¹ 非扩张性证明逆构造。平稳随机规则逐格复现原表；成本与真实无限折扣期望按 $1-\beta$ 归一。 [DiscountedOccupation.lean](DiscountedOccupation.lean)
 
 流方程与价值向量配对，得到原成本减对偶值等于占用加权的 Bellman 松弛。实际确定贪心策略和 Bellman 不动点取得相同的最优目标，任意可行搭配的差额上界该表的成本损失。按统一残差下移价值后得到可行向量和精确下界。 [DiscountedOccupationDual.lean](DiscountedOccupationDual.lean)
 
 对于书中的两态过程，形式化求出两条真实策略的占用表、成本及对偶差额。把吸收状态成本从三改成二，逐格验证零松弛，由此核对任意平稳混合的最优性。 [DiscountedOccupationExamples.lean](DiscountedOccupationExamples.lean)
+
+先留一轮再移动的真实逐时联合律在时刻零、时刻一和之后分别集中于三个可行格。用折扣尾和及平稳规则的流平衡独立算出同表，两条规则的归一化成本均为 $5/4$。整段混合按同一个初始选择器混合两条真实逐时联合律，折扣占用与该有限混合交换。在几何时间观测到首状态时，两条规则的条件权重均为 $1/2$，相同概率的平稳规则复现该表。用初始选择概率逐轮重抽会产生不同的占用量。 [DiscountedOccupationExamples.lean](DiscountedOccupationExamples.lean)
 
 ## 复核
 
