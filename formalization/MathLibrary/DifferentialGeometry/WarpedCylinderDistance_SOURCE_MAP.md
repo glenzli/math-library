@@ -1,0 +1,11 @@
+# Differential geometry — warped cylinder radial distance
+
+Exercise 12.2, exact paired solution and context at fixed source revision `37c3c1b29ead8fc126872ee508b73188422f7a03` in JSONL.
+
+- Genuine open positive radial ray times the actual circle with its prior verified angular atlas, periodic parametrization covering the circle and identifying exactly classes modulo 2π. Every radial value remains strictly positive; no extension of f to r=0 is assumed.
+- True smooth positive f on the open ray. Actual native tangent bilinear form, obtained from the true differentials of the radial and ambient circle projections. Positive-definiteness and symmetry follow from the actual radial and unit angular tangent components. On every genuine product chart inverse, the actual bilinear coefficients are precisely dr²+f(r)²dθ² and smooth; this supplies the genuine metric rather than a substitute constant model.
+- The real speed agrees with the square root of this actual metric on every arbitrary closed C¹ piece, including one-sided endpoints, via the manifold chain rule. Radius and ambient angular derivative continuously extend to the closed piece. The real integral bounds radial displacement (indeed pointwise speed bounds absolute radial velocity). Equality forces speed-r' identically zero by continuity and the nonnegative integral-zero theorem; angular derivative vanishes and radius derivative is nonnegative, so precisely radial monotone paths with constant true circle point qualify. The converse is proved.
+- FinitePieces uses arbitrary positive closed C¹ pieces with shared endpoints and no matching derivative assumptions. Length is the true sum of piece integrals; endpoints are null so the same integral of ordinary derivatives computes it on the entire interval independent of partition. Lower bounds telescope, equality glues monotonicity and constancy through all joins.
+- Actual positive radial line (with fixed circle point) exists, has the right endpoints and realizes the exact length r₁−r₀. The true length set and real sInf are defined independently, giving distance formula and full characterization of all minimizing paths, including stops. No general exponential map or Jacobi flow result assumed.
+
+Pinned Lean 4.29.1/Mathlib 5e932f97; isolated build, exact source/answer/context, local anchor and standard axiom replay.

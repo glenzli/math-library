@@ -1,0 +1,8 @@
+# Definition 10.3 — actual sectional curvature independent of basis
+
+- Fixed original revision `37c3c1b29ead8fc126872ee508b73188422f7a03`, chapter 10 Definition 10.3 lines 40–48 and exact context definition 10.1/proposition 10.2.
+- A section plane is a genuine two-dimensional real linear subspace of the actual curve-quotient tangent space, with a true basis constructed from the genuine finite-dimensional tangent space. Gram matrix is actual metric evaluation on the two actual tangent vectors; its determinant is exactly the source denominator.
+- Arbitrary actual basis of a true two-plane: nonzero first vector and nonzero Gram-Schmidt residual for the second proved by genuine basis coordinates; genuine metric positivity yields the strictly positive denominator. Actual change of basis congruence AGAᵀ proved for the actual Gram matrix, and determinant changes by (ad−bc)², by exact bilinear computation.
+- True pointwise curvature's four-linearity and alternation from Proposition 10.2 give the exact determinant factor in the first and the reversed last pair, hence squared determinant factor for the source numerator. Genuine basis representation of every two-plane basis in any other and positive Gram determinants prove true change-of-basis determinant nonzero. The ratio is thus independent of any true basis.
+- Actual sectional curvature defined on the true subspace and the equality with any true basis proved. Unit orthogonal basis simplifies denominator to one. Actual finite-dimensional tangent basis gives dimension n; below two no actual two-plane; in dimension two the entire tangent space is the unique actual section plane.
+- Exact source/context hashes, pinned strict isolated build and standard axiom replay. No shared index or earlier file changes.
