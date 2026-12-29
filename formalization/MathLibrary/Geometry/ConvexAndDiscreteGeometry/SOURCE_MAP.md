@@ -132,6 +132,15 @@
 
 四个新模块登记三十二个公开声明，原平面例题模块提供两个可复用的坐标接口。五个模块的七十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## Radon 分拆与平面四点
+
+第十五批登记第六章引理 6.1 与练习 6.1。练习的配对题解为 `conclusions_matched`。[教材第六章](../../../../books/convex-and-discrete-geometry/06_radon_helly_and_infeasibility_certificates.md) · [题解](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md#第六章) · [第十五批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/15-radon-partitions-and-plane-example.md)
+
+- 用 Mathlib 的仿射依赖版 Radon 定理，验证欧氏空间的维数界与仿射子空间的方向维数界。分拆覆盖全体下标，两组均非空，允许同一坐标的多个下标。[`RadonPartitions.lean`](RadonPartitions.lean)
+- 核验平面四点的重心等式与唯一仿射依赖方向，证明两组凸包的交恰为 $P$，且只有这组分拆及其交换。[`RadonPlaneExample.lean`](RadonPlaneExample.lean)
+
+两个新模块登记八个公开声明。十六个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -173,6 +182,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.StrongSeparation:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.NoncompactSeparation:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionEquality:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlanarSupportingLines:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlanarSupportingLines:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonPartitions:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonPlaneExample:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
