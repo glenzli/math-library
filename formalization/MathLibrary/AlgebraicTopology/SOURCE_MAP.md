@@ -85,6 +85,17 @@ env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.
 lake --no-cache build +MathLibrary.AlgebraicTopology.BasepointChange:olean
 ```
 
+## 第二章命题 2.1 与练习 2.4
+
+命题 2.1 直接对应 Mathlib 的 `FundamentalGroupoid`。箭头是固定端点同伦的路径类，复合是 `Path.Homotopic.Quotient.trans`。常值路径、反向路径与路径拼接的公式，以及结合律和逆律，已在该群胚和路径商上核验。 [原文](../../../books/algebraic-topology/02_fundamental_group_and_van_kampen.md#21-路径怎样组成群) [稳定锚稿](../../source-anchors/book-algebraic-topology/08-fundamental-groupoid-cylinder.md)
+
+练习 2.4 沿用第一章的映射柱包含 `base`、回缩 `retraction` 和相对同伦 `deformation`。`fundamentalGroup_mapOfEq_eq_of_relative_homotopy` 将相对同伦限制到环路，并利用两个参数端点仍在固定集合中得到端点固定的路径同伦。`retraction_induced_comp_base` 与 `base_induced_comp_retraction` 给出两条复合的恒等式，据此构造教材乘法顺序下的基本群同构。 [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第二章)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.MappingCylinderFundamentalGroup:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
