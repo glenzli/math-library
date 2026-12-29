@@ -1,11 +1,14 @@
-# 泛函分析第一章来源说明
+# 泛函分析来源说明
 
-来源为《泛函分析》第一章和配套题解，修订为 `83557766cc91383beb8d514e1de88083b5494b33`。[来源索引](SOURCE_INDEX.jsonl)记录原文和题解的行区间、SHA-256、题目配对和 Lean 声明。稳定标识见以下锚页。
+来源为《泛函分析》及配套题解，修订为 `83557766cc91383beb8d514e1de88083b5494b33`。[来源索引](SOURCE_INDEX.jsonl)记录原文和题解的行区间、SHA-256、题目配对和 Lean 声明。稳定标识见以下锚页。
 
 - [范数与完备性](../../source-anchors/book-functional-analysis/01-norms-and-banach-spaces.md)
 - [多项式与幂函数](../../source-anchors/book-functional-analysis/02-polynomial-limits-and-interval-powers.md)
 - [端点消失的子空间与绝对收敛级数](../../source-anchors/book-functional-analysis/03-vanishing-subspaces-and-absolute-series.md)
 - [积分范数及其不完备性](../../source-anchors/book-functional-analysis/04-integral-norm-and-incompleteness.md)
+- [算子空间的完备性及有限支撑反例](../../source-anchors/book-functional-analysis/05-operator-space-completeness.md)
+
+## 第一章　赋范空间与 Banach 空间
 
 | 对象 | Lean 对应 |
 | --- | --- |
@@ -18,6 +21,14 @@
 | 练习 1.4 | 绝对可和推出 Banach 空间中的收敛及尾项范数估计。原题解的几何多项式项的范数可和，部分和在多项式限制子空间中没有极限。 |
 | 练习 1.5 | 分段线性函数在积分范数下构成 Cauchy 列。任何极限都必须在中点左侧取零、在右侧取一，与连续性矛盾。 |
 
+## 第二章　有界线性算子与算子范数
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 定理 2.11 | 复用 Mathlib 的连续线性算子完备性实例，结论只要求陪域完备。 |
+| 反例 2.12 | 在有限支撑序列空间中构造调和截断。由标量乘法定义的算子列中，第 `m` 项与第 `n` 项的算子范数距离在 `m > n` 时为 `1/(n+1)`。逐坐标极限具有无限支撑，推出算子空间不完备。 |
+| 练习 2.5 | 在完备陪域中逐点取极限，证明极限算子线性，并用适用于所有输入的尾项界证明有界性与算子范数收敛。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -29,7 +40,9 @@ lake build +MathLibrary.FunctionalAnalysis.VanishingSubspaces
 lake build +MathLibrary.FunctionalAnalysis.AbsoluteSeries
 lake build +MathLibrary.FunctionalAnalysis.IntegralNorm
 lake build +MathLibrary.FunctionalAnalysis.IntegralNormIncompleteness
+lake build +MathLibrary.FunctionalAnalysis.OperatorCompleteness
+lake build +MathLibrary.FunctionalAnalysis.FiniteSupportOperators
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八个原对象，其中五题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖十一个原对象，其中六题核对了配套题解。
