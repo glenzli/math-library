@@ -237,7 +237,7 @@ python3 verify_sources.py --index source-anchors/book-classical-number-theory/er
 | 部分完成 | 0 | |
 | 勘误 | 0 | |
 
-用实际的半开盒网格逼近连续函数，并用盒边界的零 Haar 测度处理反向推导。线性绕行的共振由整值相位刻画，换标量后得到有理线性无关的等价条件。练习 11.4 核对有限样本的余弦下界和无理步长的长期抵消。练习 11.5 核对等差取样的均匀分布和显式几何和上界。练习 11.1–11.3 留待后续批次。 [Weyl 判据](TorusWeyl.lean) · [线性绕行](TorusRotations.lean) · [来源索引](../../source-anchors/book-classical-number-theory/weyl-torus-rotations.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/11-weyl-torus-rotations.md)
+用实际的半开盒网格逼近连续函数，并用盒边界的零 Haar 测度处理反向推导。线性绕行的共振由整值相位刻画，换标量后得到有理线性无关的等价条件。练习 11.4 核对有限样本的余弦下界和无理步长的长期抵消。练习 11.5 核对等差取样的均匀分布和显式几何和上界。练习 11.2–11.3 的验证见本节补充记录。 [Weyl 判据](TorusWeyl.lean) · [线性绕行](TorusRotations.lean) · [来源索引](../../source-anchors/book-classical-number-theory/weyl-torus-rotations.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/11-weyl-torus-rotations.md)
 
 在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上，从仓库根目录执行以下单目标复核。
 
@@ -245,4 +245,16 @@ python3 verify_sources.py --index source-anchors/book-classical-number-theory/er
 cd formalization
 lake build MathLibrary.ClassicalNumberTheory.TorusRotations
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/weyl-torus-rotations.jsonl
+```
+
+### 第十一章补充习题 11.2–11.3
+
+这一批验证二维平方根绕行的均匀分布，以及两个无理边缘均匀而联合分布失效的例子。练习 11.2 通过平方排除整值频率关系，再应用线性绕行定理。练习 11.3 验证原频率的相位、任意连续三项抵消及均值极限，三倍频率在任何正样本量下的均值均为一。两题均已核对原文和配答。练习 11.1 留待后续。 [Lean 模块](TorusRotationExamples.lean) · [来源索引](../../source-anchors/book-classical-number-theory/torus-rotation-examples.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-b-torus-rotation-examples.md)
+
+原文和配答固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与审阅的主分支 `ae3738f9031b33a8a8db5289783037b5bcdb8b55` 字节一致。本批新证两道配题，部分完成零项。沿用定理 11.1–11.2 与一维无理绕行结论。工具链沿用本章的 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.TorusRotationExamples
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/torus-rotation-examples.jsonl
 ```
