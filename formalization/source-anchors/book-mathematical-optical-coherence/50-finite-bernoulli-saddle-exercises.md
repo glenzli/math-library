@@ -1,0 +1,5 @@
+# 有限同参数 Bernoulli 格点倾斜与 Stirling 首项配对练习
+
+习题 #h-52261f001fdb1fd9（原36.1及完整题解）：构造真实独立同参数 Bernoulli 乘积律，前 $n$ 个参数为 $p\in(0,1)$，其余参数为0，其实际总计数律等于 Mathlib 的 $\mathrm{Bin}(n,p)$。对 $0<m<n$，令 $r=m/n$，严格 $0<r<1$、$s=\log[r(1-p)/(p(1-r))]$，$e^s=r(1-p)/(p(1-r))$，$q=pe^s/(1-p+pe^s)=r$，真实中心累积量导数匹配整数点且参数唯一，真实计数指数倾斜律等于 $\mathrm{Bin}(n,r)$，实际倾斜后均值等于 $m$、实际方差与导数级数 $D_s$ 等于 $nr(1-r)$。若 $r=p$ 则 $s=0$，若 $p<r$ 则 $s>0$，完整涵盖原解。
+
+习题 #h-ed09dab65f8c18be（原36.2及完整题解）：对真实有限同参数 Bernoulli 计数，$G(t)=n[\log(1-p+pe^t)-tp]$，真正 Legendre 上确界在匹配点 $s$ 达到且等于 $I(m-np)=n[r\log(r/p)+(1-r)\log((1-r)/(1-p))]$。真实 Mathlib 二项律的质量由实际生成函数 $(1-p+pz)^n$ 与有限二项展开和解析唯一性严格得到 $\binom nm p^m(1-p)^{n-m}$（包括 $m>n$ 零质量）。以 $n=m+k$ 正整数 $m,k$、$r=m/n$，真实归一化质量 $\Pr(N=m)/(e^{-I}/\sqrt{2\pi nr(1-r)})$ 精确等于 $\sqrt\pi a_n/(a_m a_k)$，其中 $a_j$ 为 Mathlib 的真实 Stirling 序列 $j!/[\sqrt{2j}(j/e)^j]$。由 $a_j\to\sqrt\pi$、$m,k\to\infty$ 得相对比趋1，无需对原始参数 $p$ 施加一致远离端点条件；仅要求每个实际 $p\in(0,1)$。在原定理有界倾斜、$D\to\infty$ 正常匹配的场合实际 $D_s\to\infty$ 且 $m,k$ 均趋无穷，故严格核对36.5首项（不额外宣称此 Stirling 首项证出统一 $O_B(D^{-1})$ 余项）。
