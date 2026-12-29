@@ -12,6 +12,8 @@
 | 第五章的有限后验模型和有限步条件成本定义 | 2 | 0 | 0 |
 | 第六章的全部 9 个编号对象与正文式（6.5） | 10 | 0 | 0 |
 | 第六章的确定性策略树与折扣成本区间宽度定义 | 2 | 0 | 0 |
+| 第七章的定理 7.1、7.2，例题 7.3 及练习 7.2、7.4 | 5 | 0 | 0 |
+| 第七章的折扣占用量与原对偶可行性、目标定义 | 2 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -101,6 +103,16 @@
 
 网格投影保持网格点；Bellman 算子对统一误差的放大因子至多为折扣。逐层比较投影前后的精确值和前一轮的近似表，得到全单纯形上的误差递推与式（6.6）。双态六点网格按最近点舍入，等距时取较大网格点。前两步值表误差分别至多为 $2/5$ 和 $7/10$。另一个满足相同区间的抽象双态模型中，按投影后的值选动作会反转排序，实际执行损失严格超过 $7/10$。 [BeliefGrid.lean](BeliefGrid.lean) · [BeliefGridExamples.lean](BeliefGridExamples.lean)
 
+## 第七章　折扣占用与流平衡
+
+核对定理 7.1、7.2，例题 7.3，练习 7.2、7.4 与两份配对题解。另索引几何观测给出的占用量定义，以及原问题和对偶的可行性与目标定义。 [正文](../../../books/stochastic-control/07_discounted_occupations_and_linear_programming.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第七章) · [来源锚](../../source-anchors/book-stochastic-control/07-discounted-occupations.md)
+
+用完整历史策略的实际逐时状态—动作联合律定义占用量。对转移流递推作归一化几何加权，分离时刻零得到前向流平衡，再用随机核转置的 ℓ¹ 非扩张性证明逆构造。平稳随机规则逐格复现原表；成本与真实无限折扣期望按 $1-\beta$ 归一。 [DiscountedOccupation.lean](DiscountedOccupation.lean)
+
+流方程与价值向量配对，得到原成本减对偶值等于占用加权的 Bellman 松弛。实际确定贪心策略和 Bellman 不动点取得相同的最优目标，任意可行搭配的差额上界该表的成本损失。按统一残差下移价值后得到可行向量和精确下界。 [DiscountedOccupationDual.lean](DiscountedOccupationDual.lean)
+
+对于书中的两态过程，形式化求出两条真实策略的占用表、成本及对偶差额。把吸收状态成本从三改成二，逐格验证零松弛，由此核对任意平稳混合的最优性。 [DiscountedOccupationExamples.lean](DiscountedOccupationExamples.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -117,5 +129,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExample
 lake --no-cache --wfail build MathLibrary/StochasticControl/FiniteAverageNumerical.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefObservationValue.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefGridExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
