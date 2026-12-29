@@ -1,0 +1,3 @@
+# #h-07ec600f4058551c 无旋 Jacobi 光束的面积方程
+
+命题 #h-88ec90c18ce4263a（无旋光束的面积方程，课文命题 18.2）。在 Jacobi 区间内，设实光屏矩阵 $A$ 满足 $A''=-\mathcal R A$、$\mathcal R^{\mathsf T}=\mathcal R$，在正则点令 $B=A'A^{-1}$，$\theta=\operatorname{tr}B$，$D=\sqrt{|\det A|}$。则 $B'+B^2+\mathcal R=0$，$W=A^{\mathsf T}A'-(A')^{\mathsf T}A$ 在整个区间恒定。有共同顶点时 $W=0$，且只要 $W=0$，正则点处的 $B$ 就对称。设 $S=B-\tfrac12\theta I$，则 $\theta'=-\tfrac12\theta^2-\|S\|_{\mathrm F}^2-\operatorname{tr}\mathcal R$，而 $D''=-\tfrac12(\|S\|_{\mathrm F}^2+\operatorname{tr}\mathcal R)D$；这里 $\operatorname{tr}\mathcal R$ 是书中沿零切向的 Ricci 读数。行列式的两个非零符号都满足 $D'=\theta D/2$ 和 $(\log|\det A|)'=\theta$。
