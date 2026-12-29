@@ -115,11 +115,16 @@
 | 例题 6.4 | 指数从原书第一项开始。几何系数 `(i/2)^n` 的读数绝对收敛，表示向量为逐项共轭的系数，范数 `1/√3` 在给定单位向量处取得。 |
 | 反例 6.5 | 复有限支撑子空间中的几何截断形成无极限的 Cauchy 列。几何读数在该空间上有界且无表示向量。 |
 | 反例 6.6 | 实绝对可和空间上，读数系数 `n/(n+1)` 给出范数一的泛函，但闭单位球上全部读数的模都严格小于一。 |
+| 定理 6.7 | 实或复 Hilbert 空间中，强制下界使表示算子具有闭值域和零正交补。共轭线性右端给出唯一解，范数估计为 `‖ℓ‖/α`。 |
+| 例题 6.8 | 复平方可和空间上的对角型绝对收敛。系数 `1+i/n` 的实部为一，逐项相除给出唯一解。单位坐标右端的范数比趋于一。 |
+| §6.5 逐点正性反例 | 权重 `4⁻ⁿ` 使型在非零向量上取正实数。单位坐标排除统一的正下界，右端 `2⁻ⁿ` 强迫解的坐标为 `2ⁿ`，从而无解。 |
 | 练习 6.1 | 交换内积变量所得读数不满足复线性。`(1,i)` 所表示的线性读数的范数为 `√2`，取等单位向量是归一化表示向量乘以任意单位相位。 |
 | 练习 6.2 | 核投影从输入中减去表示方向的分量。核距离为读数模除以表示向量的范数，读数为一的唯一最小范数输入为表示向量除以其范数平方。 |
 | 练习 6.3 | 有限支撑读数有有界延拓当且仅当系数平方可和。逐项共轭的系数给出唯一延拓，其范数是系数平方和的平方根。 |
 | 练习 6.4 | 闭子空间读数的延拓表示向量是子空间内的表示向量加任意正交补向量。唯一等范延拓为投影后的读数。 |
 | 练习 6.5 | 复有限支撑空间中，几何读数的核闭且真，正交补为零。核外每个点在核中都没有最近点。 |
+| 练习 6.6 | 上三角复矩阵的最佳强制性常数 `2−1/√2` 在题解给定向量处达到。指定右端的唯一解为 `(1,1)`，范数估计为 `√2≤√14/(2−1/√2)`。 |
+| 练习 6.7 | 扰动后的型仍有界并满足强制下界 `α−δ`。两解之差满足原题的残差方程和范数估计；在 `δ=α` 时构造复标量无解例。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -146,7 +151,8 @@ lake build +MathLibrary.FunctionalAnalysis.ControlledExtensions
 lake build +MathLibrary.FunctionalAnalysis.NormPreservingExtensions
 lake build +MathLibrary.FunctionalAnalysis.HilbertProjectionExamples
 lake build +MathLibrary.FunctionalAnalysis.RieszRepresentationExamples
+lake build +MathLibrary.FunctionalAnalysis.CoerciveVariationalEquations
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖六十九个原对象，其中三十题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十四个原对象，其中三十二题核对了配套题解。
