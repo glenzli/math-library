@@ -53,6 +53,16 @@
 
 两个新模块登记十一个声明。三个 Mathlib 声明对应内积泛函、仿射子空间的原像和柯西–施瓦茨不等式。十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 半平面投影与非扩张性
+
+第七批登记第二章例 2.7、练习 2.1 和练习 2.4。三个对象均为 `proved`，两道练习的配对题解均为 `conclusions_matched`。[第七批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/07-halfplane-projections-and-nonexpansiveness.md)
+
+- [`HalfspaceProjection.lean`](HalfspaceProjection.lean) 验证半空间的闭性、凸性、边界点和零法向退化情形。用最近点判据分别处理半空间内外的点，证得投影公式和距离公式。
+- [`PlaneProjectionExamples.lean`](PlaneProjectionExamples.lean) 在 Mathlib 欧氏平面中计算开头例子的投影与距离，核对练习 2.1 的三个投影和距离，并验证通过中点的分离直线确为 $2u-v=3$。
+- [`ProjectionNonexpansive.lean`](ProjectionNonexpansive.lean) 由投影判据和柯西–施瓦茨不等式证明非扩张性。题解中两外点之间的距离与对应投影之间的距离均为 $1$，验证常数 $1$ 的锐性。
+
+三个模块登记二十个新声明，来源索引另引用三个 Mathlib 声明。三个模块的三十个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -71,6 +81,9 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.NearestPoint:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionSeparation:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportGap:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportGap:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceProjection:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlaneProjectionExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionNonexpansive:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
