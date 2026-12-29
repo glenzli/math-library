@@ -172,6 +172,14 @@
 
 两个新模块登记二十个公开声明。四十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 中心对称与正方形的半空间深度
+
+第十九批登记第七章练习 7.2，配对题解为 `conclusions_matched`。[教材第七章](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [题解](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md#第七章) · [第十九批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/19-centrally-symmetric-depth.md)
+
+按位置汇总重合点的权重，证明反射保持任意集合的质量。每个包含中心的闭半空间与它的反射覆盖全空间，故中心深度至少为 $1/2$。对等权正方形，四个三点凸包的对角线约束把深度至少为 $1/2$ 的区域缩到中心。右侧闭半平面恰含两个角点，给出 $1/2$ 的上界，与对称性下界相合。[`SymmetricDepth.lean`](SymmetricDepth.lean)
+
+新模块登记八个公开声明。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -225,6 +233,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonQuadrilateral:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasPlaneExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepth:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
