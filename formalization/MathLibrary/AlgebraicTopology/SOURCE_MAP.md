@@ -139,6 +139,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.TorusDiagonalCovering:olean
 ```
 
+## 第三章覆盖提升判据与可用邻域
+
+`covering_lift_subgroup_le` 将一条基点环路送入给定提升，再投影回原环路，得到基本群像包含。`covering_lift_criterion` 复用 Mathlib 的 `IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le` 证明充分性及唯一性。两处都保留了原文指定的基点。 [提升判据](../../../books/algebraic-topology/03_covering_spaces.md#31-局部平凡与路径提升) [稳定锚稿](../../source-anchors/book-algebraic-topology/12-covering-lifts-admissible-opens.md)
+
+`SemilocallySimplyConnected` 要求每一点有开邻域，使其中以该点为基点的环路在全空间可缩。`loops_nullhomotopic_of_basepoint` 利用邻域内部的路径把这一条件传到任意基点。`admissible_covering_open_basis` 对任一给定开邻域，取它与半局部单连通邻域交集中含指定点的道路连通分支，得到所需的可用开集。 [可用邻域](../../../books/algebraic-topology/03_covering_spaces.md#32-从子群构造覆盖)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringPrerequisites:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
