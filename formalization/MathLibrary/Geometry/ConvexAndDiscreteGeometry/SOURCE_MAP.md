@@ -141,6 +141,17 @@
 
 两个新模块登记八个公开声明。十六个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## Helly 界、单纯形刻面与紧性
+
+第十六批登记第六章定理 6.3、例 6.4、推论 6.5、练习 6.2 和练习 6.3。两道练习的配对题解为 `conclusions_matched`。[第十六批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/16-helly-bounds-and-compactness.md)
+
+- 用 Mathlib 的有限 Helly 定理得到欧氏空间的空交子族证书。将仿射子空间中的集合拉回方向子模，得到以方向维数计的界。有限子族的紧交集给出全族公共点。[`FiniteHelly.lean`](FiniteHelly.lean)
+- 证明单纯形的每个对面刻面紧且凸，任何真子族都有共同顶点，而所有刻面的交为空。练习 6.2 采用前 $r$ 个坐标方向上的标准单纯形，并核对该子空间的维数。[`SimplexFacets.lean`](SimplexFacets.lean)
+- 核验 $d$ 条坐标非负约束和坐标和至多为 $-1$ 的闭半空间。删去和约束取原点，删去某个坐标约束取相应的负标准基向量。[`SharpHellyHalfspaces.lean`](SharpHellyHalfspaces.lean)
+- 验证闭射线族的有限交及其最大左端点，以及半开区间和闭收缩区间组成的族。两族的总交都为空，分别缺少紧锚点和一个成员的闭性。[`HellyCounterexamples.lean`](HellyCounterexamples.lean)
+
+四个新模块登记三十个公开声明。四十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -184,6 +195,10 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionEquality:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlanarSupportingLines:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonPartitions:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonPlaneExample:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonPlaneExample:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FiniteHelly:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexFacets:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SharpHellyHalfspaces:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HellyCounterexamples:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
