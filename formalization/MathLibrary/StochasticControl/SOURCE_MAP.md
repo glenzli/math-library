@@ -5,7 +5,7 @@
 | 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
 | --- | ---: | ---: | ---: |
 | 第一章的 10 个编号对象 | 10 | 0 | 0 |
-| 第二章的折扣算子、4 项一般结论及 2 道练习 | 7 | 0 | 0 |
+| 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -23,13 +23,19 @@
 
 ## 第二章　折扣模型
 
-核对折扣 Bellman 算子、引理 2.1、命题 2.2、定理 2.3、推论 2.4 及练习 2.1、2.5 的配对题解。例题 2.5 和练习 2.2–2.4 留待后续核对。 [正文](../../../books/stochastic-control/02_discounted_infinite_horizon_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第二章) · [来源锚](../../source-anchors/book-stochastic-control/02-discounted-control.md)
+核对本章全部编号对象、五份配对题解及截断尾界与折扣 Bellman 算子。 [正文](../../../books/stochastic-control/02_discounted_infinite_horizon_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第二章) · [来源锚](../../source-anchors/book-stochastic-control/02-discounted-control.md)
 
 使用有限最大范数验证两个算子的收缩界。存在性由保序算子在有界盒内的次解取逐坐标上确界得到，收缩给出唯一性、迭代收敛和余差证书。 [DiscountedBellman.lean](DiscountedBellman.lean)
 
-任意历史策略由每段已观察历史上的动作分布给出，折扣截断用第一章的有限记录期望实现。对实际截断序列证明一致尾界，再由终端试算值和尾界消去剩余项，验证所有历史策略的下界、平稳表的同时最优性和近似贪心损失。 [DiscountedPolicies.lean](DiscountedPolicies.lean)
+任意历史策略由每段已观察历史上的动作分布给出，折扣截断用第一章的有限记录期望实现。较长记录投影到前缀后的分布与短记录相同。对实际截断序列证明一致尾界，再由终端试算值和尾界消去剩余项，验证所有历史策略的下界、平稳表的同时最优性和近似贪心损失。 [DiscountedPolicies.lean](DiscountedPolicies.lean)
 
 两个一状态模型分别核对余差证书的精确性，以及折扣为一时不动点存在性和唯一性的失效。 [DiscountedExamples.lean](DiscountedExamples.lean)
+
+抬高运行费用时，用可逆的历史映射对应所有策略。核对逐策略的无限成本平移、最优策略集合、Bellman 不动点及各状态的最小动作。 [DiscountedCostShift.lean](DiscountedCostShift.lean)
+
+无限期维护模型中，好设备唯一的动作免费运行，坏设备可以等待或维修。一般故障率和折扣下的维修阈值、两支价值与边界情形均由实际 Bellman 方程验证，并专门核对算例给出的阈值三。 [DiscountedMaintenance.lean](DiscountedMaintenance.lean)
+
+三状态模型核对零续值贪心规则的实际成本十、真正的最优成本二，以及任意起始混合的成本公式。 [DiscountedGreedyExample.lean](DiscountedGreedyExample.lean)
 
 ## 复核
 
@@ -39,6 +45,6 @@
 lake build MathLibrary/StochasticControl/FiniteHorizon.lean \
   MathLibrary/StochasticControl/Maintenance.lean MathLibrary/StochasticControl/Information.lean \
   MathLibrary/StochasticControl/CountableActions.lean
-lake build MathLibrary/StochasticControl/DiscountedExamples.lean
+lake --wfail build MathLibrary/StochasticControl/DiscountedGreedyExample.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```

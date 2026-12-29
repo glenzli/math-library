@@ -52,7 +52,7 @@ private theorem mean_scale {α : Type*} [Fintype α] (p : Distribution α) (r : 
   rw [Distribution.mean, Distribution.mean, Finset.mul_sum]
   exact Finset.sum_congr rfl fun a _ => by ring
 
-private theorem mean_add_const {α : Type*} [Fintype α] (p : Distribution α) (r : ℝ) (f : α → ℝ) :
+theorem mean_add_const {α : Type*} [Fintype α] (p : Distribution α) (r : ℝ) (f : α → ℝ) :
     p.mean (fun a => f a + r) = p.mean f + r := by
   simp_rw [add_comm _ r]
   exact p.mean_const_add r f
@@ -78,6 +78,34 @@ theorem prefix_eq_trajectory_expect (β : ℝ) (π : Strategy m x) (g : HistoryV
             m.cost y a + β * discounted_path_cost β g N (h.step a z) path))
       simp only [ih, PolicyTree.expect_const_add, expect_scale, Distribution.mean_const_add,
         mean_scale]
+
+/-- Keep the first `N` decisions of a record with `N + K` decisions. -/
+def take_record (m : Stage.{u, v} State) : (N K : ℕ) → {y : State} →
+    Trajectory (List.replicate (K + N) m) y → Trajectory (List.replicate N m) y
+  | 0, _, _, _ => PUnit.unit
+  | N + 1, K, _, path => ⟨path.1, path.2.1, take_record m N K path.2.2⟩
+
+/-- Math Workspace anchor: h-ba06d2c046b386e0
+
+The longer history law has the shorter law as its marginal. This holds for every test
+function of the retained record. -/
+theorem prefix_marginal (π : Strategy m x) (N K : ℕ) {t : ℕ} {y : State}
+    (h : History m x t y) (f : Trajectory (List.replicate N m) y → ℝ) :
+    (π.tree (K + N) h).expect (fun path => f (take_record m N K path)) = (π.tree N h).expect f := by
+  induction N generalizing t y with
+  | zero =>
+      change (π.tree K h).expect (fun _ => f PUnit.unit) = f PUnit.unit
+      exact (π.tree K h).expect_const _
+  | succ N ih =>
+      change (π h).mean (fun a => (m.transition y a).mean fun z =>
+        (π.tree (K + N) (h.step a z)).expect (fun path => f ⟨a, z, take_record m N K path⟩)) =
+        (π h).mean (fun a => (m.transition y a).mean fun z =>
+          (π.tree N (h.step a z)).expect (fun path => f ⟨a, z, path⟩))
+      apply congrArg (π h).mean
+      funext a
+      apply congrArg ((m.transition y a).mean)
+      funext z
+      exact ih (h.step a z) (fun path => f ⟨a, z, path⟩)
 
 theorem prefix_compose (β : ℝ) (π : Strategy m x) (g : HistoryValue m x) (N K : ℕ)
     {t : ℕ} {y : State} (h : History m x t y) :
@@ -180,7 +208,9 @@ private theorem prefix_bounded {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (π :
 def truncated_cost (β : ℝ) (π : Strategy m x) (N : ℕ) : ℝ :=
   prefix_value β π (fun _ => 0) N History.start
 
-/-- The finite-prefix tail bound applies to any two truncation lengths. -/
+/-- Math Workspace anchor: h-ba06d2c046b386e0
+
+The finite-prefix tail bound applies to any two truncation lengths. -/
 theorem truncated_cost_tail {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (π : Strategy m x)
     (N K : ℕ) : |truncated_cost β π (N + K) - truncated_cost β π N| ≤ β ^ N * tail_radius m β := by
   unfold truncated_cost
@@ -192,6 +222,9 @@ theorem truncated_cost_tail {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (π : St
 def infinite_cost (β : ℝ) (π : Strategy m x) : ℝ :=
   sSup (Set.range fun N => truncated_cost β π N - β ^ N * tail_radius m β)
 
+/-- Math Workspace anchor: h-ba06d2c046b386e0
+
+The infinite expected cost has the same uniform bound against every finite truncation. -/
 theorem infinite_cost_tail {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (π : Strategy m x)
     (N : ℕ) : |infinite_cost β π - truncated_cost β π N| ≤ β ^ N * tail_radius m β := by
   let endpoints := Set.range fun k => truncated_cost β π k - β ^ k * tail_radius m β
@@ -230,7 +263,7 @@ theorem truncated_cost_converges {β : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (π
   obtain ⟨N, hN⟩ := geometric_small hβ hβ' (tail_radius_nonneg (m := m) hβ') hε
   exact ⟨N, fun n hn => (infinite_cost_tail hβ hβ' π n).trans_lt (hN n hn)⟩
 
-private theorem le_of_geometric_error {a b β r : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (hr : 0 ≤ r)
+theorem le_of_geometric_error {a b β r : ℝ} (hβ : 0 ≤ β) (hβ' : β < 1) (hr : 0 ≤ r)
     (h : ∀ n : ℕ, a ≤ b + β ^ n * r) : a ≤ b := by
   by_contra! hb
   obtain ⟨N, hN⟩ := geometric_small hβ hβ' hr (sub_pos.mpr hb)
