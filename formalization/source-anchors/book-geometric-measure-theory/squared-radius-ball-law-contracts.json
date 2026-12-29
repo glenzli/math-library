@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-29T06:54:44.509Z",
+  "anchors": {
+    "h-09d8575ed450bfc4": {
+      "formalFingerprint": "476a5073144cb5b6ab88c6bf2f10ac049278881050f718bf1b0b0f727cae005c",
+      "proofFingerprint": "8328c979669eb3cefe5de42cd8545d0bcb3cd59e10c3111cb34a9deefc9a0a1d",
+      "declarationFingerprint": "10f23221ab0ac356d7f0dd2d60f0f99ca9823fe54d9d64e3ecb01ede5df7427a"
+    },
+    "h-d6835dec9df097f3": {
+      "formalFingerprint": "efc19196df8f7a1c22b40fe63d62d1a16a8fc97dd09e4a9fe63206abb5f178cb",
+      "proofFingerprint": "5f9d3805d8455eb1906a5cf486a910576e4b006f45892994a5ea8ec5d8c178ec",
+      "declarationFingerprint": "fb1ddab4c4915482aa9d8a2ceccdf93ea8d019928843cbb18a5a52c5a2f15a1e"
+    }
+  }
+}
