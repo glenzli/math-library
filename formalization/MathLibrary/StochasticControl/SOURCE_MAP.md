@@ -8,7 +8,8 @@
 | 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
 | 第三章的期望账本及全部 10 个编号对象 | 11 | 0 | 0 |
 | 第四章的平均成本定义及全部 10 个编号对象 | 11 | 0 | 0 |
-| 第五章的有限后验模型、命题 5.1 与练习 5.1、5.2、5.5 | 5 | 0 | 0 |
+| 第五章的全部 8 个编号对象 | 8 | 0 | 0 |
+| 第五章的有限后验模型和有限步条件成本定义 | 2 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -72,13 +73,17 @@
 
 ## 第五章　有限隐藏状态的后验更新
 
-已核对有限联合核与信念状态的定义、命题 5.1，以及练习 5.1、5.2、5.5 和配对题解。 [正文](../../../books/stochastic-control/05_partial_observation_and_belief_state.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第五章) · [来源锚](../../source-anchors/book-stochastic-control/05-posterior-belief.md)
+已核对两个定义、命题 5.1、定理 5.2、例 5.3，以及五道练习和配对题解。 [正文](../../../books/stochastic-control/05_partial_observation_and_belief_state.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第五章) · [来源锚](../../source-anchors/book-stochastic-control/05-posterior-belief.md)
 
 随机动作律以公开历史为输入。乘上实际联合转移行并对先前隐藏状态求和，得到下一隐藏状态和扩展公开历史的联合质量；对整个历史空间求和得到一。给定正概率的历史和动作，动作质量因子约去，得到真实观测条件概率。支持上的正概率扩展历史由 Bayes 更新给出，而按观测概率平均的后验还原预测边缘。 [BeliefKernel.lean](BeliefKernel.lean)
 
 有限策略树根据已发生的动作和观测继续分支。用同一联合转移行计算完整路径质量及有限折扣期望，核对期望续接项中的观测权重。两态完美观测例中，只改变零概率分支下的规则时，完整路径分布和期望成本均相同。 [BeliefPolicyCost.lean](BeliefPolicyCost.lean) · [BeliefExamples.lean](BeliefExamples.lean)
 
 在三态例中，两条从正侧逼近的先验路径给出不同的后验极限。概率向量与标准紧单纯形同胚。用连续续接值的统一界控制加权项，并证明它在观测概率为零处连续取零。两态预测例中的观测概率、后验和边缘还原均由实际联合概率行算出。 [BeliefContinuity.lean](BeliefContinuity.lean) · [BeliefExamples.lean](BeliefExamples.lean)
+
+路径账本逐项计入当前状态的实际成本与末端折扣。对实际路径分布取均值，得到策略树的期望递推。Bellman 值是所有随机观察历史策略中的最小值，并由按先验选择有限序列中第一个最小动作的确定规则达到。给定正概率历史的实际最优条件成本只取决于信念和剩余时域。续接项在零质量分支连续取零，逐层最小值连续，按固定顺序选动作是可测的。 [BeliefTraceLedger.lean](BeliefTraceLedger.lean) · [BeliefBellman.lean](BeliefBellman.lean)
+
+粗核对映到同一粗观测的联合质量求和。细策略逐层套用观测映射并执行给定粗策略，完整的状态、动作和粗观测路径分布保持一致，因此期望成本相等。常数粗化的两态例中，细模型和粗模型的最优值分别是 $1/3$ 和 $1$。噪声观测、零费用精确观测和收费比较均在实际联合概率行与两步最优值上核对。 [BeliefCoarsening.lean](BeliefCoarsening.lean) · [BeliefObservationValue.lean](BeliefObservationValue.lean)
 
 ## 复核
 
@@ -94,6 +99,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/MarkovAverageExample
 lake --no-cache --wfail build MathLibrary/StochasticControl/FairChainVariance.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/FiniteAverageNumerical.lean
-lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefObservationValue.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```

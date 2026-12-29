@@ -89,22 +89,45 @@ theorem weighted_posterior_mean (K : Kernel S A O) (fallback b : Distribution S)
     observationMass K b a o * (posterior K fallback b a o).mean f = ∑ y, nextMass K b a y o * f y := by
   simp only [Distribution.mean, Finset.mul_sum, ← mul_assoc, mass_mul_posterior]
 
+omit [Fintype A] in
+theorem mean_over_posteriors (K : Kernel S A O) (fallback b : Distribution S) (a : A) (f : S → ℝ) :
+    (∑ o, observationMass K b a o * (posterior K fallback b a o).mean f) = (prediction K b a).mean f := by
+  have h (y : S) : (∑ o, nextMass K b a y o) = (prediction K b a).weight y := by
+    simpa only [mass_mul_posterior] using average_posterior K fallback b a y
+  calc
+    _ = ∑ o, ∑ y, nextMass K b a y o * f y :=
+      Finset.sum_congr rfl fun o _ => weighted_posterior_mean K fallback b a o f
+    _ = _ := by
+      unfold Distribution.mean
+      rw [Finset.sum_comm]
+      simp only [← Finset.sum_mul, h]
+
+def stageExpectedCost (K : Kernel S A O) (c : S → A → ℝ) (γ : ℝ) (b : Distribution S)
+    (μ : Distribution A) (tail : A → O → S → ℝ) : ℝ :=
+  b.mean fun x => μ.mean fun a => c x a + γ * (K x a).mean fun z => tail a z.2 z.1
+
+/-- Condition any hidden-state continuation cost on the actual action and observation. -/
+theorem stageExpectedCost_eq (K : Kernel S A O) (c : S → A → ℝ) (γ : ℝ)
+    (b fallback : Distribution S) (μ : Distribution A) (tail : A → O → S → ℝ) :
+    stageExpectedCost K c γ b μ tail = μ.mean fun a =>
+      b.mean (fun x => c x a) + γ * ∑ o,
+        weightedContinuation K fallback (fun q => q.mean (tail a o)) b a o := by
+  rw [stageExpectedCost, mean_comm]
+  apply congrArg μ.mean
+  funext a
+  rw [mean_add, mean_scale, ← mean_mix]
+  simp only [weightedContinuation, weighted_posterior_mean]
+  congr 2
+  change (∑ z : S × O, nextMass K b a z.1 z.2 * tail a z.2 z.1) = _
+  exact Fintype.sum_prod_type_right _
+
 /-- The expected policy cost conditions on actual observations, weighted by their probabilities. -/
 theorem expectedCost_step (K : Kernel S A O) (c : S → A → ℝ) (terminal : S → ℝ) (γ : ℝ)
     (b fallback : Distribution S) {n : ℕ} (μ : Distribution A) (next : A → O → Policy A O n) :
     expectedCost K c terminal γ b (.step μ next) = μ.mean fun a =>
       b.mean (fun x => c x a) + γ * ∑ o,
-        weightedContinuation K fallback (fun q => expectedCost K c terminal γ q (next a o)) b a o := by
-  change (b.mean fun x => μ.mean fun a => c x a + γ * (K x a).mean
-    (fun z => stateCost K c terminal γ (next a z.2) z.1)) = _
-  rw [mean_comm]
-  apply congrArg μ.mean
-  funext a
-  rw [mean_add, mean_scale, ← mean_mix]
-  simp only [weightedContinuation, expectedCost, weighted_posterior_mean]
-  congr 2
-  change (∑ z : S × O, nextMass K b a z.1 z.2 * stateCost K c terminal γ (next a z.2) z.1) = _
-  exact Fintype.sum_prod_type_right _
+        weightedContinuation K fallback (fun q => expectedCost K c terminal γ q (next a o)) b a o :=
+  stageExpectedCost_eq K c γ b fallback μ fun a o => stateCost K c terminal γ (next a o)
 
 def actionCost (K : Kernel S A O) (c : S → A → ℝ) (γ : ℝ)
     (fallback : Distribution S) (V : Distribution S → ℝ) (b : Distribution S) (a : A) : ℝ :=
