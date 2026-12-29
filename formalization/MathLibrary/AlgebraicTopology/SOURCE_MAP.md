@@ -126,6 +126,19 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CirclePowerCovering:olean
 ```
 
+## 第三章覆盖的基本群像与练习 3.2
+
+`covering_fundamental_group_injective` 将 Mathlib 路径同伦商上的单射应用到基本群。`covering_fundamental_group_range_iff` 刻画同态的像。投影环路的提升回到起点，反过来，闭提升可直接作为覆盖空间里的基点环路，且它投影到原环路。 [正文](../../../books/algebraic-topology/03_covering_spaces.md#31-局部平凡与路径提升) [稳定锚稿](../../source-anchors/book-algebraic-topology/11-covering-fundamental-group-torus.md)
+
+`torus_diagonal_cover` 给出 $P(z,w)=(z^2,zw)$。将平方覆盖的局部平凡化与圆周恒等取积，再用同胚 $(z,w)\mapsto(z,zw)$ 拉回，得到 $P$ 的局部片。沿一张平方根片取逆时，第二坐标为 $v/z$。`torus_diagonal_fibre_card` 核验每个纤维恰有两点。 [原题](../../../books/algebraic-topology/03_covering_spaces.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第三章)
+
+`torus_diagonal_induced_standard` 对标准积环路核验实际投影。按本章逆时针为正的次数约定，`torus_diagonal_integer_map_apply` 给出 $(a,b)\mapsto(2a,a+b)$。像子群由 $(2,1)$ 和 $(0,1)$ 生成，等于 $2\mathbb Z\times\mathbb Z$。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.TorusDiagonalCovering:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
