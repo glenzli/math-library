@@ -161,6 +161,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CircleCoveringSheets:olean
 ```
 
+## 第三章覆盖变换与命题 3.5
+
+`DeckTransformations` 是与投影交换的自同胚群，乘法为复合。`deck_eval_injective` 以覆盖提升的唯一性证明，覆盖空间道路连通时，同一个点的像唯一确定覆盖变换。 [原文](../../../books/algebraic-topology/03_covering_spaces.md#33-覆盖变换) [稳定锚稿](../../source-anchors/book-algebraic-topology/14-deck-transformations-normalizer.md)
+
+`covering_subgroup` 取实际覆盖诱导同态的像。按教材先走左边路径的约定，`covering_subgroup_at_monodromy_mem_iff` 证明沿环路 $g$ 到达的新点处的子群为 $g^{-1}Hg$。两个纤维点的子群相同时，提升判据给出两个互逆的覆盖变换。`normalizer_deckHom_monodromy` 核验该变换在提升终点上的路径拼接公式。`normalizer_deckHom_ker` 计算核为 $H$，`normalizerQuotientDeckEquiv` 由满射和核得到群同构 $N(H)/H$。 [命题与证明](../../../books/algebraic-topology/03_covering_spaces.md#33-覆盖变换)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringDeckGroup:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
