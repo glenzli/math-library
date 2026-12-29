@@ -13,7 +13,6 @@ cd formalization
 env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 \
   lake exe cache get Mathlib.Topology.MetricSpace.Pseudo.Lemmas Mathlib.Topology.Order.IntermediateValue
 lake --no-cache build +MathLibrary.AlgebraicTopology.IntervalEndpoints:olean
-python3 verify_sources.py --index MathLibrary/AlgebraicTopology/SOURCE_INDEX.jsonl
 ```
 
 ## 第一章练习 1.1
@@ -27,5 +26,21 @@ cd formalization
 env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 \
   lake exe cache get Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Topology.Homotopy.Basic
 lake --no-cache build +MathLibrary.AlgebraicTopology.AnnulusDeformation:olean
+```
+
+## 第一章命题 1.4 与练习 1.3
+
+`MappingCylinder` 是以 $(x,0)\sim f(x)$ 为生成关系的不交并商。`top_embedding` 和 `base_embedding` 对应柱顶和目标端的实际拓扑嵌入。回缩在每条柱线上取附着点，在目标端取恒等。两个复合等式分别给出到目标端的回缩和原映射 $f$。 [第一章](../../../books/algebraic-topology/01_homotopy_and_deformation_retracts.md#14-映射柱) [稳定锚稿](../../source-anchors/book-algebraic-topology/03-mapping-cylinder.md)
+
+`deformation` 在柱线上按 $(1-s)t$ 改变柱坐标，通过 Mathlib 的商映射乘积连续下降定理证明联合连续，并逐时刻固定目标端。`id_homeomorph` 对应练习 1.3 的两张互逆连续映射，`id_homeomorph_base_range` 将目标端的像识别为 $X\times\{0\}$。 [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第一章)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.MappingCylinder:olean
+```
+
+各节的单目标构建完成后，在 `formalization/` 复核本册索引。
+
+```sh
 python3 verify_sources.py --index MathLibrary/AlgebraicTopology/SOURCE_INDEX.jsonl
 ```
