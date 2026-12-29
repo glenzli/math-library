@@ -39,6 +39,19 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.MappingCylinder:olean
 ```
 
+## 第一章映射锥的泛性质与练习 1.4
+
+`MappingCone` 是三分支不交并在两端粘合后的商空间。`induced_homotopy` 从锥上的连续映射取回柱线同伦，`existsUnique_lift` 由底部映射、锥顶值与相容同伦给出唯一的连续下降。`empty_source_homeomorph` 给出空源时与目标和单点的不交并的同胚。 [第一章](../../../books/algebraic-topology/01_homotopy_and_deformation_retracts.md#15-锥与映射锥) [稳定锚稿](../../source-anchors/book-algebraic-topology/04-mapping-cone-circle.md)
+
+练习 1.4 用离散 `Bool` 表示两点、`PUnit` 表示单点，值域是 Mathlib 的复数单位圆。`half_circle_re` 和 `half_circle_im` 核对上下半圆的两套坐标公式。`circle_map` 将附着点送到 $1$，将锥顶送到 $-1$。余弦严格单调和正弦在内部的符号给出单射，主值辐角给出满射。`cone_homeomorph` 由紧空间到 Hausdorff 空间的连续双射得到。 [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第一章)
+
+```sh
+cd formalization
+env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 \
+  lake exe cache get Mathlib.Analysis.SpecialFunctions.Complex.Circle Mathlib.Topology.Homotopy.Basic
+lake --no-cache build +MathLibrary.AlgebraicTopology.MappingConeCircle:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
