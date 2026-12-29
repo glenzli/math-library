@@ -194,6 +194,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.DiskCylinderRetraction:olean
 ```
 
+## 第四章圆盘附着与练习 4.2
+
+`DiskCellAttachment.Attachment` 取底空间与一族闭单位圆盘的不交并，再对边界点及其附着像生成的等价关系取商。特征映射满足边界识别条件。旧空间的包含是闭嵌入，每个特征映射限制在圆盘内部给出到开放胞腔的同胚。零维圆盘为单点，边界为空。 [圆盘附着原文](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#41-逐层附着圆盘) [稳定锚稿](../../source-anchors/book-algebraic-topology/17-disk-attachments-boundary-quotient.md)
+
+`DiskBoundarySphere.radialHomeomorph` 核验配答中 $u=x/(1-\|x\|)$ 及其逆，也证明半径趋于 $1$ 时 $\|u\|$ 趋于无穷。设 $r=\|x\|$、$s=1-r$，清除立体投影中的分母得到整个闭圆盘上的公式 $(2sx,r^2-s^2)/(r^2+s^2)$。它连续，且在所有边界点取北极。`diskBoundarySphere` 对 $n\ge1$ 给出实际边界商到 $\mathbb R^{n+1}$ 单位球面的同胚，证明使用连续双射、商空间的紧性和球面的 Hausdorff 性。 [原题](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第四章)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.DiskBoundarySphere:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
