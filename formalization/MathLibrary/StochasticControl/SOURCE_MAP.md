@@ -8,6 +8,7 @@
 | 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
 | 第三章的期望账本及全部 10 个编号对象 | 11 | 0 | 0 |
 | 第四章的平均成本定义及全部 10 个编号对象 | 11 | 0 | 0 |
+| 第五章的有限后验模型、命题 5.1 与练习 5.1、5.2、5.5 | 5 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -69,6 +70,16 @@
 
 对两态参数模型验证逐行小化、平均成本阈值 $10/3$、各固定动作表的实际期望平均以及全历史策略中的最优值。取 $k=3$，核对首轮试算的余差区间、跨度证书与精确误差，并由最优折扣方程得出阈值 $4/5$、半折扣价值向量与归一化极限。对三态模型逐行核对原转移概率，验证候选表的归零偏差、最小动作及从每个起点的最优值。 [FiniteAverageNumerical.lean](FiniteAverageNumerical.lean)
 
+## 第五章　有限隐藏状态的后验更新
+
+已核对有限联合核与信念状态的定义、命题 5.1，以及练习 5.1、5.2、5.5 和配对题解。 [正文](../../../books/stochastic-control/05_partial_observation_and_belief_state.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第五章) · [来源锚](../../source-anchors/book-stochastic-control/05-posterior-belief.md)
+
+随机动作律以公开历史为输入。乘上实际联合转移行并对先前隐藏状态求和，得到下一隐藏状态和扩展公开历史的联合质量；对整个历史空间求和得到一。给定正概率的历史和动作，动作质量因子约去，得到真实观测条件概率。支持上的正概率扩展历史由 Bayes 更新给出，而按观测概率平均的后验还原预测边缘。 [BeliefKernel.lean](BeliefKernel.lean)
+
+有限策略树根据已发生的动作和观测继续分支。用同一联合转移行计算完整路径质量及有限折扣期望，核对期望续接项中的观测权重。两态完美观测例中，只改变零概率分支下的规则时，完整路径分布和期望成本均相同。 [BeliefPolicyCost.lean](BeliefPolicyCost.lean) · [BeliefExamples.lean](BeliefExamples.lean)
+
+在三态例中，两条从正侧逼近的先验路径给出不同的后验极限。概率向量与标准紧单纯形同胚。用连续续接值的统一界控制加权项，并证明它在观测概率为零处连续取零。两态预测例中的观测概率、后验和边缘还原均由实际联合概率行算出。 [BeliefContinuity.lean](BeliefContinuity.lean) · [BeliefExamples.lean](BeliefExamples.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -83,5 +94,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/MarkovAverageExample
 lake --no-cache --wfail build MathLibrary/StochasticControl/FairChainVariance.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/FiniteAverageNumerical.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
