@@ -61,6 +61,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.QuotientInterval:olean
 ```
 
+## 第一章引理 1.1 与命题 1.2
+
+`existsUnique_continuousMap_finite_closed_cover` 用 Mathlib 的集合粘贴构造全空间函数。目标空间中每个闭集的原像是各闭分支原像在全空间中的有限并，由此得到连续性。覆盖条件也给出粘贴映射的唯一性。 [原文](../../../books/algebraic-topology/01_homotopy_and_deformation_retracts.md#11-随参数连续变化的映射) [稳定锚稿](../../source-anchors/book-algebraic-topology/06-closed-cover-relative-homotopy.md)
+
+命题 1.2 的等价关系、拼接公式与后复合直接引用 Mathlib 的相对同伦结果。`homotopyRel_precomp` 将连续映射前复合到同伦的空间变量上，`homotopyRel_precomp_apply` 给出逐点公式。由此前复合后的固定集取原固定集的原像。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.ClosedCoverHomotopy:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
