@@ -116,3 +116,24 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.DirichletHyperbola
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/dirichlet-hyperbola.jsonl
 ```
+
+## 第六章　莫比乌斯反演与无平方因子整数
+
+本批对应十一个正文对象与五道习题及配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。本章和题解文件与审阅的主分支 `d2d2266313a385c0a723f9c919bd010ca8bc15e5` 字节一致。 [第六章](../../../books/classical-number-theory/06_mobius_inversion_and_squarefree_count.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第六章)
+
+| 状态 | 对象数 | 第六章原文编号 |
+| --- | ---: | --- |
+| `proved` | 12 | 例题 6.1、6.2，反例 6.1、6.2，定义 6.3，命题 6.2，定理 6.2，习题 6.1–6.5 |
+| `mathlib` | 4 | 定义 6.1、6.2，命题 6.1，定理 6.1 |
+| `partial` | 0 | |
+| `correction` | 0 | |
+
+无平方因子检验、莫比乌斯函数及反演直接复用 Mathlib。证明实数截止点的精确计数与平方根误差，系数由标准 Dirichlet 级数反演和巴塞尔求和给出。五道配题涵盖平方函数的反演、100 处的取整增量、唯一平方分解、有限素数乘积及正奇无平方因子数的误差。 [Lean 模块](MobiusSquarefree.lean) · [来源索引](../../source-anchors/book-classical-number-theory/mobius-squarefree.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/06-mobius-squarefree.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第六章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.MobiusSquarefree
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/mobius-squarefree.jsonl
+```
