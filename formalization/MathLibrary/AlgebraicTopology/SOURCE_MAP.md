@@ -183,6 +183,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringPathQuotient:olean
 ```
 
+## 第四章引理 4.2 与练习 4.1
+
+`DiskCylinderRetraction.lowerBoundary` 是欧氏闭单位圆盘乘区间的底面与球面侧面的并。`rayScale` 用 $1/\max((2-t)/2,\|x\|)$ 表示教材的伸长倍率。分母至少为 $1/2$，因此该公式在中心射线上也连续。`rayScale_eq_min` 和 `rayScale_near_center` 核验了它与原公式的一致性。`retraction_comp_inclusion` 给出回缩等式，`deformation` 还核验整个同伦固定底面与侧面。 [引理与证明](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#42-圆盘上的同伦延拓) [稳定锚稿](../../source-anchors/book-algebraic-topology/16-disk-cylinder-retraction.md)
+
+在一维，闭单位圆盘识别为 $[-1,1]$。两个指定点的倍率分别为 $2$ 和 $4/3$，像分别为 $(0,0)$ 和 $(1,2/3)$。`real_retraction_contacts` 核验接触底面与侧面的两个阈值，`real_retraction_hits_corner_iff` 核验等号意味着同时接触。 [原题](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第四章)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.DiskCylinderRetraction:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
