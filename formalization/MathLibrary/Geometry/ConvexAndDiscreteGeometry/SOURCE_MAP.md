@@ -152,6 +152,17 @@
 
 四个新模块登记三十个公开声明。四十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 四边形分拆、有限生成锥与 Farkas 证书
+
+第十七批登记第六章例 6.2、引理 6.6、定理 6.7、例 6.8，以及练习 6.4、6.5。两道练习的配对题解为 `conclusions_matched`。至此，第六章八个正文编号条目与五道练习均已登记。[第十七批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/17-finite-cones-and-farkas-certificates.md)
+
+- 用有向面积验证凸四边形两条对角线在各自内部相交，并核验单点落在其他三点凸包内时的分拆。[`RadonQuadrilateral.lean`](RadonQuadrilateral.lean)
+- 在非负表示中选取最小正支撑，用最小正比值消去线性相关项。线性无关支撑给出维数界和闭嵌入，由有限并得到锥的闭性。[`FiniteCones.lean`](FiniteCones.lean)
+- 用投影分离增广锥，验证 Farkas 证书的归一化、稀疏性和互斥性。有效不等式的配答分别处理分离向量末坐标为正和为零的情况。[`FarkasCertificates.lean`](FarkasCertificates.lean)
+- 验证三条约束的两个具体证书、每个删一条后的可行见证，以及空可行域无法生成新法向的反例。[`FarkasPlaneExamples.lean`](FarkasPlaneExamples.lean)
+
+四个新模块登记二十个公开声明。五十九个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -199,6 +210,10 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FiniteHelly:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexFacets:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SharpHellyHalfspaces:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HellyCounterexamples:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HellyCounterexamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FiniteCones:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasCertificates:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RadonQuadrilateral:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasPlaneExamples:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
