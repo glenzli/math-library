@@ -16,6 +16,15 @@
 
 三个新模块共登记二十个声明。三十三个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 支撑函数与开条带
+
+第三批沿用同一教材修订，登记定义 1.10、命题 1.11 和练习 1.4。三个对象均为 `proved`，练习 1.4 的配对解答为 `conclusions_matched`。[第三批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/03-support-functions.md)
+
+- [`SupportFunctions.lean`](SupportFunctions.lean) 用扩展实数的上确界定义支撑值，并证明非空集合的支撑值为实数或正无穷。坐标泛函给出教材点积，非零方向的取等超平面与集合相交，并使集合位于对应半空间内。取凸包保持支撑值。连续线性泛函在非空紧集上取到有限最大值。有限生成族的取等点组成取等生成点的凸包。
+- [`HalfstripSupport.lean`](HalfstripSupport.lean) 验证 $x>0$、$0<y\le 1$ 的条带在 $a>0$ 时支撑值为正无穷，在 $a\le 0$ 时为 $\max(0,b)$。题解中的两个倒数点列给出有限分支的下界。在 $a=0$、$b>0$ 时恰于 $y=1$ 取等，零方向上各点均取等。
+
+两个新模块登记二十三个声明，并引用两个标准库声明核对扩展实数的有限值表示和有限坐标泛函的连续性。三十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -25,6 +34,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RectangleHull:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.TriangleHull:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ReciprocalHull:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.AffineElimination:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.AffineElimination:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportFunctions:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfstripSupport:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
