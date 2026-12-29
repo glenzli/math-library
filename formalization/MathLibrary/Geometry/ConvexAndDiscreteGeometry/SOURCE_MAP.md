@@ -44,6 +44,15 @@
 
 两个新模块登记二十个声明。六个 Mathlib 声明对应距离的基本性质、有限维空间及闭集的距离取到性质和内积判据。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 严格分离与最大支撑差
+
+第六批登记第二章定义 2.5、定理 2.6 和练习 2.5。三个对象均为 `proved`，练习 2.5 的配对题解为 `conclusions_matched`。[第六批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/06-projection-separation-and-support-gap.md)
+
+- [`ProjectionSeparation.lean`](ProjectionSeparation.lean) 把内积的等值集定义为 Mathlib 仿射子空间，验证严格分离时的双侧正余量。对于闭凸集的外点，最近点给出取到支撑值的方向。经过中点的分离面在两侧留下至少半个法向平方范数的读数余量。
+- [`SupportGap.lean`](SupportGap.lean) 在支撑值有限的单位方向中，验证最大支撑差等于点到集合的距离。达到该值的方向唯一，等于投影点指向外点的归一化位移。
+
+两个新模块登记十一个声明。三个 Mathlib 声明对应内积泛函、仿射子空间的原像和柯西–施瓦茨不等式。十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -60,6 +69,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexBarycenter:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactConvexHull:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.NearestPoint:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionExamples:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionSeparation:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportGap:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
