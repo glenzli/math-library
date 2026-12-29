@@ -13,24 +13,11 @@ def failure_probability : Bool → Bool → ℝ
   | true, false => 1
   | true, true => 1 / 4
 
-private def binary_law (q : ℝ) (hq : 0 ≤ q) (hq' : q ≤ 1) : Distribution Bool where
-  weight x := if x then q else 1 - q
-  nonneg x := by cases x <;> simp [hq, sub_nonneg.mpr hq']
-  sum_eq_one := by
-    rw [Fintype.sum_bool]
-    change q + (1 - q) = 1
-    ring
-
-private theorem mean_binary_law (q : ℝ) (hq : 0 ≤ q) (hq' : q ≤ 1) (f : Bool → ℝ) :
-    (binary_law q hq hq').mean f = (1 - q) * f false + q * f true := by
-  rw [Distribution.mean, Fintype.sum_bool]
-  exact add_comm _ _
-
 def stage (repairCost : ℝ) : Stage Bool where
   Action _ := Bool
   actionFintype _ := inferInstance
   actionNonempty _ := inferInstance
-  transition x a := binary_law (failure_probability x a)
+  transition x a := Distribution.bernoulli (failure_probability x a)
     (by cases x <;> cases a <;> norm_num [failure_probability])
     (by cases x <;> cases a <;> norm_num [failure_probability])
   cost _ a := if a then repairCost else 0
@@ -41,7 +28,7 @@ def stage (repairCost : ℝ) : Stage Bool where
 @[simp] private theorem stage_mean (k : ℝ) (x a : Bool) (f : Bool → ℝ) :
     ((stage k).transition x a).mean f =
       (1 - failure_probability x a) * f false + failure_probability x a * f true := by
-  simp only [stage, mean_binary_law]
+  simp only [stage, Distribution.mean_bernoulli]
 
 def terminal (x : Bool) : ℝ := if x then 12 else 0
 

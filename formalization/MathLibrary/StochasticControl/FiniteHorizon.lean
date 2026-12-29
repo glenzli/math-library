@@ -67,6 +67,20 @@ def dirac (a : α) : Distribution α where
   classical
   simp [mean, dirac, ite_mul]
 
+/-- A binary law with mass `q` at `true`. -/
+def bernoulli (q : ℝ) (hq : 0 ≤ q) (hq' : q ≤ 1) : Distribution Bool where
+  weight x := if x then q else 1 - q
+  nonneg x := by cases x <;> simp [hq, sub_nonneg.mpr hq']
+  sum_eq_one := by
+    rw [Fintype.sum_bool]
+    change q + (1 - q) = 1
+    ring
+
+theorem mean_bernoulli (q : ℝ) (hq : 0 ≤ q) (hq' : q ≤ 1) (f : Bool → ℝ) :
+    (bernoulli q hq hq').mean f = (1 - q) * f false + q * f true := by
+  rw [mean, Fintype.sum_bool]
+  exact add_comm _ _
+
 end Distribution
 
 variable {State : Type u} [Fintype State]

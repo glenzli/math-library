@@ -1,12 +1,12 @@
 # 《随机控制》第一章 Lean 核对
 
-教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。范围是有限期决策、Bellman 递推、两轮维护算例及三道配对习题。 [第一章正文](../../../books/stochastic-control/01_introduction_to_stochastic_control.md) · [第一章题解](../../../books/stochastic-control/SOLUTIONS.md#第一章)
+教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。核对第一章的两个定义、Bellman 命题、维护算例、观察顺序反例及五道配对习题。 [第一章正文](../../../books/stochastic-control/01_introduction_to_stochastic_control.md) · [第一章题解](../../../books/stochastic-control/SOLUTIONS.md#第一章)
 
 | 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
 | --- | ---: | ---: | ---: |
-| 定义 1.1、定义 1.2、命题 1.3、例题 1.4、练习 1.1、1.2、1.5 | 7 | 0 | 0 |
+| 第一章的 10 个编号对象 | 10 | 0 | 0 |
 
-反例 1.5、练习 1.3 和 1.4 待后续批次核对。索引保留正文及三份题解的原始闭行区间、文件和区间的 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl) · [稳定来源锚](../../source-anchors/book-stochastic-control/01-finite-horizon.md)
+索引保留正文及五份题解的原始闭行区间、文件和区间的 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl) · [稳定来源锚](../../source-anchors/book-stochastic-control/01-finite-horizon.md)
 
 ## 有限期模型
 
@@ -16,11 +16,17 @@
 
 维护模型核对迟修规则、各轮价值、直接期望账本、首轮费用阈值、事先混合与反馈的比较，以及改动不可达历史的后果。 [Maintenance.lean](Maintenance.lean)
 
+公平位例子通过动作与随机位的联合质量核对观察顺序改变后的条件概率，并分别求出两个信息条件下的最优成本。读数练习构造保留初始位的两坐标状态，核对重置与末轮的点质量转移，并用两段正概率历史排除仅依赖当前读数的转移行。对每个记忆策略都计算实际期望，对仅用当前读数的策略给出任意混合概率的实现和统一的最优值。 [Information.lean](Information.lean)
+
+可数动作练习用自然数从零起计，动作费用为相应的正整数倒数。概率总和与费用期望用非负部分和的最小上界表示，有限部分的期望均以一为上界。正质量原子给出严格正的期望费用，指定分母则给出任意精度的确定性近似。 [CountableActions.lean](CountableActions.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
 
 ```sh
-lake build MathLibrary/StochasticControl/FiniteHorizon.lean MathLibrary/StochasticControl/Maintenance.lean
+lake build MathLibrary/StochasticControl/FiniteHorizon.lean \
+  MathLibrary/StochasticControl/Maintenance.lean MathLibrary/StochasticControl/Information.lean \
+  MathLibrary/StochasticControl/CountableActions.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
