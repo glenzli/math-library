@@ -1,0 +1,2 @@
+import MathLibrary.GeometricMeasureTheory.FiniteTransportDuality.CompactTransportFiniteStrongDuality
+import MathLibrary.GeometricMeasureTheory.FiniteTransportDuality.CompactTransportDualPotential
