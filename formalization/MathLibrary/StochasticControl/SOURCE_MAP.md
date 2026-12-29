@@ -10,8 +10,8 @@
 | 第四章的平均成本定义及全部 10 个编号对象 | 11 | 0 | 0 |
 | 第五章的全部 8 个编号对象 | 8 | 0 | 0 |
 | 第五章的有限后验模型和有限步条件成本定义 | 2 | 0 | 0 |
-| 第六章的定理 6.1、命题 6.2、例 6.3 与练习 6.1、6.2 | 5 | 0 | 0 |
-| 第六章的确定性策略树与成本向量定义 | 1 | 0 | 0 |
+| 第六章的全部 9 个编号对象与正文式（6.5） | 10 | 0 | 0 |
+| 第六章的确定性策略树与折扣成本区间宽度定义 | 2 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -87,15 +87,19 @@
 
 粗核对映到同一粗观测的联合质量求和。细策略逐层套用观测映射并执行给定粗策略，完整的状态、动作和粗观测路径分布保持一致，因此期望成本相等。常数粗化的两态例中，细模型和粗模型的最优值分别是 $1/3$ 和 $1$。噪声观测、零费用精确观测和收费比较均在实际联合概率行与两步最优值上核对。 [BeliefCoarsening.lean](BeliefCoarsening.lean) · [BeliefObservationValue.lean](BeliefObservationValue.lean)
 
-## 第六章　策略树与成本下包络
+## 第六章　策略树、成本下包络与网格误差
 
-已核对确定性策略树与成本向量、定理 6.1、命题 6.2、例 6.3，以及练习 6.1、6.2 的两份配对题解。 [正文](../../../books/stochastic-control/06_policy_trees_alpha_vectors_and_belief_error.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第六章) · [来源锚](../../source-anchors/book-stochastic-control/06-alpha-vectors.md)
+已核对本章全部 9 个编号对象、五份配对题解、三个定义和正文式（6.5）。其中有限总变差定义为本地精确复用。 [正文](../../../books/stochastic-control/06_policy_trees_alpha_vectors_and_belief_error.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第六章) · [来源锚](../../source-anchors/book-stochastic-control/06-alpha-vectors.md)
 
 每个确定树通过其实际期望得到状态成本向量。按根动作和逐观测子向量生成下一层的有限向量集，并核对基数上界。逐状态期望与贝叶斯加权一致，有限下包络等于所有随机观察历史策略的最优值。各最小区域是单纯形与有限个线性半空间的交，值在其中等于同一条线性函数。最大化约定对应上包络。 [BeliefAlpha.lean](BeliefAlpha.lean)
 
 剪去单个向量的条件由紧单纯形上达到的最大间隔给出。负或零间隔时，移除该项保持每个先验的原值。正间隔给出该项严格优于所有剩余向量的先验。练习 6.2 的两个常数候选分别给出 $-1/5$ 和 $1/5$ 的精确间隔。 [BeliefPruning.lean](BeliefPruning.lean)
 
 不改变隐藏状态的观测在期望上保持先验，有限下包络给出 Jensen 比较。所有支持上的后验共享最小区域时，两边取等。两态算例直接计算实际两步树的四个有观测向量与两个无观测向量，核对费用 $1/8$ 时的严格区间 $(3/20,5/12)$ 和两端平局。 [BeliefAlphaExamples.lean](BeliefAlphaExamples.lean)
+
+所有树的真实折扣期望落在统一成本区间内。复用有限信念差的正、负质量公式，将区间宽度乘总变差得到值函数的统一界。两态状态保持模型在任意两张不同先验上取等。对保持状态的读数，将这一界按观测概率取期望，得到信息节省的上界及确定收费的排除判据。 [TotalVariation.lean](../StochasticProcesses/TotalVariation.lean) · [BeliefVariation.lean](BeliefVariation.lean)
+
+网格投影保持网格点；Bellman 算子对统一误差的放大因子至多为折扣。逐层比较投影前后的精确值和前一轮的近似表，得到全单纯形上的误差递推与式（6.6）。双态六点网格按最近点舍入，等距时取较大网格点。前两步值表误差分别至多为 $2/5$ 和 $7/10$。另一个满足相同区间的抽象双态模型中，按投影后的值选动作会反转排序，实际执行损失严格超过 $7/10$。 [BeliefGrid.lean](BeliefGrid.lean) · [BeliefGridExamples.lean](BeliefGridExamples.lean)
 
 ## 复核
 
@@ -112,6 +116,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/FairChainVariance.le
 lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/FiniteAverageNumerical.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefObservationValue.lean
-lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefAlphaExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefGridExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
