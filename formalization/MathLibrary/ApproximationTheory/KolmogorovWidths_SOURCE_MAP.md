@@ -1,0 +1,16 @@
+# Approximation theory — Ch.31 exact source map
+
+Fixed revision `37c3c1b29ead8fc126872ee508b73188422f7a03`. Lean 4.29.1, Mathlib 5e932f97. Ten source objects, all five paired exercise answers. Genuine finite-dimensional subspaces and orthogonal projections, arbitrary compact Hilbert operators with Gram spectrum counting and closed unit-ball image, concrete real Fourier basis on normalized Haar L², exact weighted Sobolev widths, actual Schur–Horn projection diagonals, explicit optimal spaces and Minkowski subadditivity. Exact source/answer spans and declarations in JSONL.
+
+- 7–13 definition h-bb3058bf79ac892a: 任意实 Hilbert 空间非空紧集真实 Kolmogorov 宽度：对维数至多 n 的真实有限维线性子空间，取实际 infDist 的最坏上确界再取下确界，等于正交投影余量公式。零阶等于向量范数上确界，随阶数不增，紧性保证趋零。 使用 actual Submodule、finrank、starProjection 与 Metric.infDist；有限维子空间闭且有正交投影。实际紧集有限 δ 网的点张成空间，估计真实距离和维数；不为每一个输入选择不同空间。
+- 15–26 theorem h-00ff15ffee67cafe: 任意实 Hilbert 空间之间的真实紧连续线性算子 T，闭单位球像确实紧。真实宽度恰第 n+1 个奇异值，有限秩尾部为零，奇异值不增并趋零。 奇异值按 T†T 的实谱重数定义：谱阈值 t>0 下存在 n+1 个实际正交归一 Gram 特征向量，其特征值全严格超过 t²；取阈值集合上确界并证明严格阈值计数等价、有限秩补零。下界在真实 n+1 维特征空间上应用 P_V T 秩零化；上界选极大正交特征族，限制到其不变正交补的紧自伴 Gram 算子，谱半径等于范数且非零谱皆为特征值，故补空间范数≤t²。闭球像的闭性用实际伴随、核商、Hahn–Banach 延拓与 Riesz 表示构造单位球原像，与紧算子像相对紧性结合。Lean 零基索引 n 对应原文 s_{n+1}，不是定义宽度为奇异值。
+- 30–39 theorem h-53abb8b1eb5886b9: 真实圆周 AddCircle(2π) 上归一化 Haar 实 L² 的周期 Sobolev 球；真实常数和成对正弦余弦完备正交基（a.e.），成对加权能量与系数 ℓ² 单位球的紧对角算子像严格等价；宽度及奇异值精确等于 (1+ceil(n/2)^2)^(-s/2)，最低频 n 方向达到宽度，且对 n≥1 为 n^{-s} 的双边常数界。 从 Mathlib 真实 complex Fourier HilbertBasis 的正负整数频率构造共轭配对的实函数，证明实 L² 嵌入保持内积、成对模式正交且正交补为零，严格建成实际 HilbertBasis；借 Euler 公式识别实 cos、sin 及归一化 √2。定义真实加权能量的可和性，用偶奇子列实际分组；真实 ℓ² 连续线性乘法算子，坐标按频率伸缩，有限前缀算子范数收敛证明紧性。真实 Gram 特征向量和正交补估计证明宽度，双边估计以 n/2≤ceil(n/2)≤n 得到。
+- 43–55 theorem h-520ce4998f467807: 真实欧氏空间中加权坐标凸包，0≤n≤M、M≥1、每个 a_i>0；宽度恰所有 t≥0 且 ∑max(1−t²/a_i²,0)≤n 的下确界。 实际有限维正交投影矩阵，自伴幂等、迹为秩及坐标距离平方；真实 convexHull 上最大误差等于顶点最大误差。必要性来自投影对角线各项下界及秩预算，充分性将各项加至精确 n，调用既有已验收 SchurHorn.projection_diagonal_iff 投影对角线判据，构造真实子空间并验证全部顶点。该冻结判据只复用而不重复计数。
+- 57–57 remark h-960bf3f94632453e: M>0 无权坐标凸包的真实宽度 √(1−n/M)；若 n<M，任何仅保留不超过 n 个坐标的子空间误差仍等于 1，而混合坐标可以严格减小（正维时）。 将一般阈值精确化简；任意实际坐标集合若漏掉坐标，那个单位顶点与所选空间正交，距离正好 1。实际全凸包范数≤1。n=0 时两者同为1，避免宣称零维严格减小。
+- 61–65 exercise h-cce3c4097c2c1b2c: 实际欧氏三维算子 diag(5,3,1) 的单位球像四个宽度 5,3,1,0；任意一维子空间的真实最坏距离≥3，第一坐标达到。 在真正 EuclideanSpace 的标准 HilbertBasis 实施对角乘子，证明其在各坐标轴的值、单调权重、真实前 n 与前 n+1 局部估计；下界来自任意候选投影的非零核，非坐标线同样不可能改进。有限秩尾部为零。
+- 67–71 exercise h-bafd0f09a4d677f6: 真实圆周实周期 Sobolev 球 s=2 的 d₂,d₃,d₄,d₅ 分别 1/2,1/5,1/5,1/10。每个正频的正余弦对引起 d_{2k−1}=d_{2k}，下一频率严格降低。 在实际 Fourier 完备基而非抽象替代空间上实例化精确对角伸缩；频率 n↦(n+1)/2 的等值及相邻不同频次严格单调用实 rpow 证明，四项实际宽度精确化简。
+- 73–77 exercise h-cca69cf46c02ad3f: 对 M≥1 无权坐标凸包，真实 d_{M−1}=1/√M；法向量 (1,…,1)/√M 的正交补确为 ∑x_i=0 的超平面，维数为 M−1。每个正负顶点距离恰1/√M，真实最坏误差达到。 构造真实欧氏单位法向量与实际正交补，求维数、内积、投影余量平方及绝对距离；真实凸包的顶点最大性和一般宽度公式证明最优。
+- 79–83 exercise h-124aa38b576aed7f: 实际 a=(3,2,1) 的加权坐标凸包宽度 d₁=6/√13，严格位于 (1,2)；单位向量 (3,2,0)/√13 所张直线达到，三正顶点距离平方36/13、36/13、1。 用真实 Fin3 权重和实际单位法向／直线投影，逐点算平方距离；严格证明所有更小 t 不可行，t 本身可行，故为实际最小阈值；全体凸包的最坏距离由顶点控制。
+- 85–89 exercise h-54c1f6d2ec2d0338: 同一实 Hilbert 空间中任意两个非空紧集的真实 Minkowski 和满足 d_{n+m}(K+L)≤d_n(K)+d_m(L)，不要求候选空间相互正交。 实际任意有限维候选 V,W 的和空间维数≤n+m，任意两输入的正交投影和落在和空间，真实距离三角不等式给最坏误差相加，再用实际下确界的任意正误差近似令 η→0。空集不在原定义的非空紧集范围内。
+
+Independent module importing existing committed SchurHorn (and its frozen Majorization dependency). No shared-entry change.
