@@ -18,6 +18,7 @@
 - [单步延拓与平面上的参数范围](../../source-anchors/book-functional-analysis/14-one-step-extension.md)
 - [延拓反例与范数保持](../../source-anchors/book-functional-analysis/15-extension-boundaries.md)
 - [最近点与正交投影](../../source-anchors/book-functional-analysis/16-hilbert-projection-examples.md)
+- [Riesz 表示与数列反例](../../source-anchors/book-functional-analysis/17-riesz-representation-examples.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -102,6 +103,24 @@
 | 练习 5.4 | 两种嵌套投影复合都等于较小子空间的投影。两项残差的正交性给出距离平方分解。 |
 | 练习 5.5 | 有限支撑空间有 Cauchy 列在该空间内无极限。与几何列正交的核是闭子空间，核在有限支撑空间中的正交补为零，且首坐标向量在核中没有最近点。 |
 
+## 第六章　Hilbert 空间中的 Riesz 表示
+
+原书内积对第一变量线性。在 Lean 中，表示向量 `y` 的读数写为 `innerSL 𝕜 y x`，即 `⟪y, x⟫_𝕜`。
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 命题 6.1 | 非零对偶泛函的闭核有一维正交补。由实际投影找到单位方向，并证明分解系数及唯一性。 |
+| 定理 6.2 | 直接复用 Mathlib 的 `InnerProductSpace.toDual` 等距共轭线性等价、求值公式和逆映射。 |
+| 例题 6.3 | 系数 `(1+i,−2i)` 的读数由 `(1−i,2i)` 表示，其范数 `√6` 在归一化表示向量处取得。 |
+| 例题 6.4 | 指数从原书第一项开始。几何系数 `(i/2)^n` 的读数绝对收敛，表示向量为逐项共轭的系数，范数 `1/√3` 在给定单位向量处取得。 |
+| 反例 6.5 | 复有限支撑子空间中的几何截断形成无极限的 Cauchy 列。几何读数在该空间上有界且无表示向量。 |
+| 反例 6.6 | 实绝对可和空间上，读数系数 `n/(n+1)` 给出范数一的泛函，但闭单位球上全部读数的模都严格小于一。 |
+| 练习 6.1 | 交换内积变量所得读数不满足复线性。`(1,i)` 所表示的线性读数的范数为 `√2`，取等单位向量是归一化表示向量乘以任意单位相位。 |
+| 练习 6.2 | 核投影从输入中减去表示方向的分量。核距离为读数模除以表示向量的范数，读数为一的唯一最小范数输入为表示向量除以其范数平方。 |
+| 练习 6.3 | 有限支撑读数有有界延拓当且仅当系数平方可和。逐项共轭的系数给出唯一延拓，其范数是系数平方和的平方根。 |
+| 练习 6.4 | 闭子空间读数的延拓表示向量是子空间内的表示向量加任意正交补向量。唯一等范延拓为投影后的读数。 |
+| 练习 6.5 | 复有限支撑空间中，几何读数的核闭且真，正交补为零。核外每个点在核中都没有最近点。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -126,7 +145,8 @@ lake build +MathLibrary.FunctionalAnalysis.CoordinateAtomicDuals
 lake build +MathLibrary.FunctionalAnalysis.ControlledExtensions
 lake build +MathLibrary.FunctionalAnalysis.NormPreservingExtensions
 lake build +MathLibrary.FunctionalAnalysis.HilbertProjectionExamples
+lake build +MathLibrary.FunctionalAnalysis.RieszRepresentationExamples
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖五十八个原对象，其中二十五题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖六十九个原对象，其中三十题核对了配套题解。
