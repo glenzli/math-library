@@ -43,3 +43,23 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.ArithmeticFunctions +Mathlib.Algebra.Order.Floor.Semifield
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/arithmetic-functions.jsonl
 ```
+
+## 第三章　调和和与算术函数的平均
+
+第三批对应本章十个正文对象、习题 3.3 和 3.4 及其配答。原文取自 `83557766cc91383beb8d514e1de88083b5494b33`。 [第三章](../../../books/classical-number-theory/03_harmonic_sums_and_arithmetic_means.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第三章)
+
+| 状态 | 对象数 | 第三章原文编号 |
+| --- | ---: | --- |
+| `proved` | 9 | 正文 3.1、3.3、3.4、3.6、3.7、3.9、3.10，习题 3.3、3.4 |
+| `mathlib` | 3 | 正文 3.2、3.5、3.8 |
+| `partial` | 0 | |
+
+平均的截止点类型要求其严格为正。调和和的严格界依靠 Mathlib 中对数差序列的单调性，再与取整误差结合，得到原书的对数尺度与大 O 界。两个配答核对全部等号情形、区间计数公式和误差界，并验证正负两个实例。 [Lean 模块](HarmonicDivisorAverages.lean) · [来源索引](../../source-anchors/book-classical-number-theory/harmonic-divisor-averages.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/03-harmonic-divisor-averages.md)
+
+从仓库根目录执行以下命令，在固定 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上复核本批。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.HarmonicDivisorAverages
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/harmonic-divisor-averages.jsonl
+```
