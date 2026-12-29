@@ -17,6 +17,7 @@
 - [坐标泛函与评价泛函级数](../../source-anchors/book-functional-analysis/13-coordinate-and-atomic-duals.md)
 - [单步延拓与平面上的参数范围](../../source-anchors/book-functional-analysis/14-one-step-extension.md)
 - [延拓反例与范数保持](../../source-anchors/book-functional-analysis/15-extension-boundaries.md)
+- [最近点与正交投影](../../source-anchors/book-functional-analysis/16-hilbert-projection-examples.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -80,6 +81,27 @@
 | 练习 4.4 | 到任意实线性子空间的距离等于对偶闭单位球中零化该子空间的泛函的最大读数。正距离由范数一的泛函达到，零距离时所有零化泛函的读数均为零。 |
 | 练习 4.5 | 限制 Mathlib 的复化等距同构，得到实部和复化在等范延拓之间的双射。复平面最大值范数下的对角线等范延拓也由实区间 `[0,1]` 参数化。 |
 
+## 第五章　Hilbert 空间与闭子空间投影
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 定义 5.1 | 直接复用实标量上的 `InnerProductSpace.Core` 及零内积的正交关系。 |
+| 命题 5.2 | 直接复用由内积构造的范数，以及 Cauchy–Schwarz、平行四边形恒等式和勾股等式。 |
+| 定义 5.3 | 直接复用实内积结构和内积范数下的 `CompleteSpace`。 |
+| 定义 5.4 | 复用 `Metric.infDist`，并定义达到下确界的集合成员为 `NormNearestPoint`。 |
+| 定理 5.5 | 直接复用完备子空间的最近点存在定理、正交判据和正交投影的唯一性。 |
+| 定义 5.6 | 直接复用 `Submodule.orthogonal`，以内积为零描述其成员。 |
+| 命题 5.7 | 直接复用 `Submodule.isClosed_orthogonal`。 |
+| 定理 5.8 | 直接复用 Mathlib 的正交分解与 `starProjection`，核对原空间上的投影算子及其幂等性、值域、核和范数。 |
+| 命题 5.9 | 直接复用实标量上的 `lp` 指数二、逐项乘积内积、平方根范数及完备性。 |
+| 例题 5.10 | 到首坐标线的投影只保留首项，距离为其余项平方和的平方根。该投影范数为一。 |
+| 例题 5.11 | 几何序列的截断误差平方为 `(1/4)^n/3`。极限位于有限支撑子空间的闭包，因自身有无穷多个非零坐标而不属于该子空间。 |
+| 练习 5.1 | 在欧氏三维空间中，从向量的每个坐标减去坐标平均值，得到到坐标和为零的平面的投影。给定点的距离为 `√3`。 |
+| 练习 5.2 | 最大值范数违反平行四边形恒等式。`(0,1)` 到横轴的距离为一，全部最近点为 `(t,0)` 且 `−1≤t≤1`。 |
+| 练习 5.3 | 直接复用正交补的投影等式和闭子空间的双重正交补公式。 |
+| 练习 5.4 | 两种嵌套投影复合都等于较小子空间的投影。两项残差的正交性给出距离平方分解。 |
+| 练习 5.5 | 有限支撑空间有 Cauchy 列在该空间内无极限。与几何列正交的核是闭子空间，核在有限支撑空间中的正交补为零，且首坐标向量在核中没有最近点。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -103,7 +125,8 @@ lake build +MathLibrary.FunctionalAnalysis.PointwiseDualLimits
 lake build +MathLibrary.FunctionalAnalysis.CoordinateAtomicDuals
 lake build +MathLibrary.FunctionalAnalysis.ControlledExtensions
 lake build +MathLibrary.FunctionalAnalysis.NormPreservingExtensions
+lake build +MathLibrary.FunctionalAnalysis.HilbertProjectionExamples
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖四十二个原对象，其中二十题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖五十八个原对象，其中二十五题核对了配套题解。
