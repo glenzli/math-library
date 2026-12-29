@@ -150,6 +150,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringPrerequisites:olean
 ```
 
+## 第三章定义 3.1 与圆周覆盖的开片
+
+`CoveringSheets` 将教材的局部开片表示为一族两两不交的开集。它们的并是均匀覆盖邻域的逆像，每张片的同胚都由原投影给出。`isCoveringBySheets_iff` 证明这一全局定义等价于 Mathlib 的 `IsCoveringMap` 加上满射条件。`CoveringSheets.existsUnique_point` 核验每张片在给定纤维中恰有一点，`IsCoveringBySheets.discrete_fibre` 给出离散子空间拓扑。 [原文](../../../books/algebraic-topology/03_covering_spaces.md#31-局部平凡与路径提升) [稳定锚稿](../../source-anchors/book-algebraic-topology/13-covering-sheets-circle-arcs.md)
+
+`short_circle_arc_chart` 用长度小于一周的开区间给出角坐标。`normalized_circle_sheets` 把 $t\mapsto\exp(2\pi i t)$ 在相应弧上的开片逐一识别为该开区间的整数平移。`circle_power_arc_sheets` 先用角坐标除以 $m$ 选取连续根，再乘以单位元上方的各个纤维点，得到 $m$ 张开片。`circle_power_arc_sheet_inverse` 的逆角坐标为 $(t+j)/m$，其中 $j\in\operatorname{Fin}(m)$。 [圆周覆盖原例](../../../books/algebraic-topology/03_covering_spaces.md#31-局部平凡与路径提升)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CircleCoveringSheets:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
