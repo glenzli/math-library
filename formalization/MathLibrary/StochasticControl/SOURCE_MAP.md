@@ -6,6 +6,7 @@
 | --- | ---: | ---: | ---: |
 | 第一章的 10 个编号对象 | 10 | 0 | 0 |
 | 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
+| 第三章的期望账本、引理 3.1、定理 3.2、例 3.3 及 2 道练习 | 6 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -37,6 +38,16 @@
 
 三状态模型核对零续值贪心规则的实际成本十、真正的最优成本二，以及任意起始混合的成本公式。 [DiscountedGreedyExample.lean](DiscountedGreedyExample.lean)
 
+## 第三章　平均成本和 Poisson 方程
+
+本批核对固定规则的期望账本、引理 3.1、定理 3.2、例 3.3，以及练习 3.1、3.3 的配对题解。推论 3.4、命题 3.5 和本章另外三道练习留待后续。 [正文](../../../books/stochastic-control/03_average_cost_poisson_equation.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第三章) · [来源锚](../../source-anchors/book-stochastic-control/03-poisson-equation.md)
+
+真实有限转移核用非负、归一化的概率行表示。转移幂为实际有限步分布，固定平稳随机规则混合动作行后得到链，状态成本账本与原动作成本的期望一致。 [FiniteChain.lean](FiniteChain.lean)
+
+最大值沿正概率转移幂传播，给出常数的调和核。在指定参考状态的值上加上常数校正后，Poisson 映射成为有限维线性等价。由其逆构造正的平均成本泛函，核对平稳概率的存在、唯一及逐态正性。相对值的两种规范化、有限期账本恒等式、跨度误差界与期望平均收敛均有独立声明。 [PoissonEquation.lean](PoissonEquation.lean)
+
+周期算例核对余账振荡与期望平均收敛可同时发生。练习 3.1 核对两步转移概率、端点余账和直接期望，练习 3.3 核对仿射费用和势差项的实际作用。 [PoissonExamples.lean](PoissonExamples.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -46,5 +57,6 @@ lake build MathLibrary/StochasticControl/FiniteHorizon.lean \
   MathLibrary/StochasticControl/Maintenance.lean MathLibrary/StochasticControl/Information.lean \
   MathLibrary/StochasticControl/CountableActions.lean
 lake --wfail build MathLibrary/StochasticControl/DiscountedGreedyExample.lean
+lake --wfail build MathLibrary/StochasticControl/PoissonExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
