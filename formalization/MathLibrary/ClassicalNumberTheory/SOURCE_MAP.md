@@ -179,3 +179,24 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PrimeMertensEstimates
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/chebyshev-prime-bounds.jsonl
 ```
+
+## 第九章　通常一个整数含有多少个不同的素因子
+
+本批对应五个正文对象与五道习题及配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。本章和题解文件与审阅的主分支 `a8acd6335741b387e369868da5ca6eb53886787b` 字节一致。 [第九章](../../../books/classical-number-theory/09_normal_order_of_prime_divisor_counts.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第九章)
+
+| 状态 | 对象数 | 第九章原文编号 |
+| --- | ---: | --- |
+| `proved` | 10 | 两种计数及七十二的例子，式 (9.1)，定理 9.1，逐点中心的推论，命题 9.2，习题 9.1–9.5 |
+| `mathlib` | 0 | |
+| `partial` | 0 | |
+| `correction` | 0 | |
+
+沿用 Mathlib 的两种素因子计数和有限均值。由倍数表得到式 (9.1)、协方差和大小素因子的截断界，再用有限 Cauchy–Schwarz 证明均方与偏差比例。重复计数的两个矩界分别是一和七。固定素数的二阶矩用奇数权重的几何级数及支配收敛求极限。 [均匀采样](PrimeDivisorSampling.lean) · [重数估计](PrimeDivisorMultiplicity.lean) · [正常量级](PrimeDivisorNormalOrder.lean) · [来源索引](../../source-anchors/book-classical-number-theory/prime-divisor-normal-order.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/09-prime-divisor-normal-order.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第九章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PrimeDivisorNormalOrder
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/prime-divisor-normal-order.jsonl
+```
