@@ -82,6 +82,15 @@
 
 三个模块登记三十二个新声明，来源索引引用十二个 Mathlib 声明。三个模块的五十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 可行方向、极点与线性目标
+
+第十批登记第三章引理 3.8、命题 3.9、推论 3.10、例题 3.11 和练习 3.4。五项均为 `proved`，练习 3.4 的配对题解为 `conclusions_matched`。[第十批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/10-polyhedral-directions-and-extreme-points.md)
+
+- [`PolyhedralDirections.lean`](PolyhedralDirections.lean) 由有限约束的共同正步长刻画局部可行性。双向可行性等价于属于共同核，极点等价于共同核为零。有限维时，活跃法向张成全空间当且仅当能从中选出一组基。若一条整直线可行，经过任一可行点的平行直线也可行，因而极点集合为空。
+- [`PolyhedralObjectives.lean`](PolyhedralObjectives.lean) 验证带状区域的最优线和无界射线的顶点。练习 3.4 中，非单点多面体的极点是活跃法向之和所定义目标的唯一最大点。单点情形中，任意线性目标均在该点唯一取到最大值，并给出活跃法向相互抵消的具体约束表。
+
+两个模块登记二十四个新声明，来源索引引用十二个 Mathlib 声明。两个模块的四十一个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -108,6 +117,8 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SegmentProjection:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.Polyhedra:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportingFaces:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralPlaneExamples:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralPlaneExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralDirections:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralObjectives:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
