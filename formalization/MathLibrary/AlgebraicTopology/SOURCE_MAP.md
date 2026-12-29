@@ -52,6 +52,15 @@ env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.
 lake --no-cache build +MathLibrary.AlgebraicTopology.MappingConeCircle:olean
 ```
 
+## 第一章引理 1.3
+
+`isQuotientMap_prod_unitInterval` 证明任意商映射与闭单位区间上的恒等映射取积后仍为商映射。证明使用区间内的紧邻域和管状引理得到开条带，再利用它对商映射纤维的饱和性，将条带下降为商空间中的开集。 [原文](../../../books/algebraic-topology/01_homotopy_and_deformation_retracts.md#13-商拓扑中的时间参数) [稳定锚稿](../../source-anchors/book-algebraic-topology/05-quotient-interval.md)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.QuotientInterval:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
