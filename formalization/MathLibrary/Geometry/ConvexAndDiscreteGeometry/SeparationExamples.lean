@@ -50,15 +50,23 @@ Math Workspace anchor: h-d61aebf830b29d7b
 def planeWedge : Set (EuclideanSpace ℝ (Fin 2)) :=
   innerHalfspace (planePoint 1 (-1)) 0 ∩ innerHalfspace (planePoint (-1) (-1)) 0
 
-private theorem inner_plane_coordinates (a b : ℝ) (x : EuclideanSpace ℝ (Fin 2)) :
-    ⟪planePoint a b, x⟫ = a * x 0 + b * x 1 := by
-  have hx : planePoint (x 0) (x 1) = x := by
-    apply PiLp.ext
-    intro i
-    fin_cases i <;> rfl
-  calc
-    ⟪planePoint a b, x⟫ = ⟪planePoint a b, planePoint (x 0) (x 1)⟫ := by rw [hx]
-    _ = _ := inner_planePoint a b (x 0) (x 1)
+/--
+Every plane point is recovered from its two coordinates.
+Math Workspace anchor: h-d61aebf830b29d7b
+-/
+theorem planePoint_eta (x : EuclideanSpace ℝ (Fin 2)) : planePoint (x 0) (x 1) = x := by
+  apply PiLp.ext
+  intro i
+  fin_cases i <;> rfl
+
+/--
+The inner product with a coordinate vector is the corresponding linear combination.
+Math Workspace anchor: h-d61aebf830b29d7b
+-/
+theorem inner_plane_coordinates (a b : ℝ) (x : EuclideanSpace ℝ (Fin 2)) :
+    ⟪planePoint a b, x⟫ = a * x 0 + b * x 1 := calc
+  ⟪planePoint a b, x⟫ = ⟪planePoint a b, planePoint (x 0) (x 1)⟫ := by rw [planePoint_eta]
+  _ = _ := inner_planePoint a b (x 0) (x 1)
 
 /--
 Membership in the wedge means that the second coordinate bounds the absolute first coordinate.

@@ -121,6 +121,17 @@
 
 四个新模块登记二十五个公开声明。三十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 强分离、接触与投影等号
+
+第十四批登记第五章定义 5.11、反例 5.12，以及练习 5.1、5.2、5.3、5.5。四道练习的配对题解均为 `conclusions_matched`。至此，第五章十二个正文编号条目与五道练习均已登记。[第十四批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/14-strong-separation-and-projection-equality.md)
+
+- 强分离的两个水平给出统一的正距离下界。紧集使最近点对取到距离，由两个投影判据得出配答中的单位法向及分离水平。[`StrongSeparation.lean`](StrongSeparation.lean)
+- 验证两个双曲闭凸区域分别处于横轴两侧，均非紧，且互相逼近的点对距离趋于零。上方区域向下的支撑值为零且没有接触点。[`NoncompactSeparation.lean`](NoncompactSeparation.lean)
+- 验证投影差与残差差的平方和估计、取等条件和单接触假设下的严格缩短。[`ProjectionEquality.lean`](ProjectionEquality.lean)
+- 计算单位三角形上两个投影、两个分离水平和对应的接触集。验证抛物线上图集在每个指定边界点的支撑直线及唯一性。[`PlanarSupportingLines.lean`](PlanarSupportingLines.lean)
+
+四个新模块登记三十二个公开声明，原平面例题模块提供两个可复用的坐标接口。五个模块的七十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -158,6 +169,10 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportingSeparation:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.BoundarySupport:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SeparationExamples:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ClosedConvexSupportGap:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ClosedConvexSupportGap:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.StrongSeparation:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.NoncompactSeparation:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionEquality:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlanarSupportingLines:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
