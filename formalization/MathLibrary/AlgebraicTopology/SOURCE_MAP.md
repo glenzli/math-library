@@ -227,6 +227,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.FiniteCWSubcomplex:olean
 ```
 
+## 第四章胞腔映射与径向推出
+
+`IsCellular` 要求连续映射把每个骨架送入同维骨架。定理 4.4 的部分形式化覆盖了已避开内点后的径向推出。`PuncturedDiskDeformation.radialRoot` 核验教材中的正根公式及唯一性，`radialDeformation` 给出全程避开去点且固定整个边界的直线同伦。 [原文第 4.3 节](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近) [稳定锚稿](../../source-anchors/book-algebraic-topology/20-cellular-approximation-radial-push.md)
+
+`push_off_open_cell` 将特征圆盘到闭胞腔的商映射限制到去点后的开子空间，并使用它与单位区间的乘积商映射降下径向同伦。随后沿胞腔外部的闭覆盖粘贴恒等同伦。`push_map_off_open_cell` 核验推出与给定映射的复合及固定子空间的条件。定理的避点构造、降维迭代及逐层拼接尚待形式化。 [原文定理 4.4](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CellularApproximation:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
