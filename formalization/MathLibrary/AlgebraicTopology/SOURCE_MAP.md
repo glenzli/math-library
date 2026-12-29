@@ -205,6 +205,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.DiskBoundarySphere:olean
 ```
 
+## 第四章命题 4.3 与同伦延拓性质
+
+`HasHomotopyExtension` 对任意拓扑目标量化，要求延拓在时间零处等于给定映射，并在整个子空间柱体上等于给定同伦。`extend_cell` 保留零维胞腔上的常值同伦。对其余胞腔，先粘贴底面与侧面的相容数据，再复合引理 4.2 的回缩。 [定义与命题](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#42-圆盘上的同伦延拓) [稳定锚稿](../../source-anchors/book-algebraic-topology/18-cw-homotopy-extension.md)
+
+`extend_cw_subcomplex` 逐层在 $A\cup X^n$ 上延拓。弱拓扑给出特征圆盘不交并到复形的商映射，乘 $I$ 后仍为商映射，因此各圆盘上的连续性给出全空间上的连续性。`subcomplex_hasHomotopyExtension` 和 `skeleton_hasHomotopyExtension` 分别给出子复形包含和骨架包含的结论。特征映射采用 Mathlib 的 CW 结构，其有限维特征圆盘使用最大范数的单位闭球。 [原文证明](../../../books/algebraic-topology/04_cw_complexes_and_cofibrations.md#42-圆盘上的同伦延拓)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CWHomotopyExtension:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
