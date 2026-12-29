@@ -11,6 +11,7 @@
 - [矩阵的最大行和与最大列和范数](../../source-anchors/book-functional-analysis/07-matrix-operator-norms.md)
 - [微分算子与图范数](../../source-anchors/book-functional-analysis/08-differentiation-graph-norm.md)
 - [点值与加权积分泛函](../../source-anchors/book-functional-analysis/09-evaluation-weighted-integral.md)
+- [任意连续权重的积分泛函](../../source-anchors/book-functional-analysis/10-weighted-dual-functional.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -41,6 +42,13 @@
 | 练习 2.4 | 用原题解的三段折线逼近权重 `2t−1` 的符号。误差不超过 `4δ²`，故加权积分泛函的范数为 `1/2`。连续性排除任何单位函数取等。 |
 | 练习 2.5 | 在完备陪域中逐点取极限，证明极限算子线性，并用适用于所有输入的尾项界证明有界性与算子范数收敛。 |
 
+## 第三章　线性泛函与对偶空间
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 例题 3.6 | 任意实或复连续权重的积分泛函，其范数等于权重模的积分。原例的正则化共轭相位给出精确的误差积分和上界 `ε`。 |
+| 练习 3.3 | 权重 `2t−1` 给出范数为 `1/2` 的泛函。相位归一后取实部，利用实值情形排除闭单位球上的取等函数。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -58,7 +66,8 @@ lake build +MathLibrary.FunctionalAnalysis.Volterra
 lake build +MathLibrary.FunctionalAnalysis.MatrixOperatorNorms
 lake build +MathLibrary.FunctionalAnalysis.Differentiation
 lake build +MathLibrary.FunctionalAnalysis.IntegralFunctionals
+lake build +MathLibrary.FunctionalAnalysis.WeightedDualFunctional
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖十九个原对象，其中十题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖二十一个原对象，其中十一题核对了配套题解。
