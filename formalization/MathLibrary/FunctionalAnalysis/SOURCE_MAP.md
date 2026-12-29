@@ -13,6 +13,7 @@
 - [点值与加权积分泛函](../../source-anchors/book-functional-analysis/09-evaluation-weighted-integral.md)
 - [任意连续权重的积分泛函](../../source-anchors/book-functional-analysis/10-weighted-dual-functional.md)
 - [多项式的端点斜率与图范数](../../source-anchors/book-functional-analysis/11-polynomial-endpoint-slope.md)
+- [差商泛函与评价泛函列的极限](../../source-anchors/book-functional-analysis/12-pointwise-dual-limits.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -49,6 +50,8 @@
 | --- | --- |
 | 例题 3.6 | 任意实或复连续权重的积分泛函，其范数等于权重模的积分。原例的正则化共轭相位给出精确的误差积分和上界 `ε`。 |
 | 例题 3.7 | 多项式限制上的零点右导数线性但不连续。几何部分和趋于 `1/(1-t/2)`，该极限不在多项式限制空间中。 |
+| 例题 3.9 | 原书的右差商泛函逐点趋于同一多项式限制空间上的端点斜率。该斜率不连续，故右差商列在对偶范数下不是 Cauchy 列。 |
+| 练习 3.2 | 不同点的评价泛函距离为 `2`，原题解的折线给出取等。同点距离为零。倒数点的评价逐点趋于零点评价，但没有范数极限。 |
 | 练习 3.3 | 权重 `2t−1` 给出范数为 `1/2` 的泛函。相位归一后取实部，利用实值情形排除闭单位球上的取等函数。 |
 | 练习 3.4 | 取函数与导数最大模之和作为图范数，零点右导数的对偶范数恰为 `1`。原例幂函数的图范数随次数增大而无界，原范数恒为一。 |
 
@@ -71,7 +74,8 @@ lake build +MathLibrary.FunctionalAnalysis.Differentiation
 lake build +MathLibrary.FunctionalAnalysis.IntegralFunctionals
 lake build +MathLibrary.FunctionalAnalysis.WeightedDualFunctional
 lake build +MathLibrary.FunctionalAnalysis.PolynomialEndpointSlope
+lake build +MathLibrary.FunctionalAnalysis.PointwiseDualLimits
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖二十三个原对象，其中十二题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖二十五个原对象，其中十三题核对了配套题解。
