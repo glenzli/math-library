@@ -110,6 +110,17 @@
 
 两个模块登记十五个新声明，来源索引引用十八个 Mathlib 声明。两个模块的三十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 凸集分离、边界支撑与距离
+
+第十三批登记第五章定义 5.1 至推论 5.10，以及练习 5.4。定义 5.1 和命题 5.2 精确复用本书第二章的声明，其余九项有新完整证明。练习 5.4 的配对题解为 `conclusions_matched`。[教材第五章](../../../../books/convex-and-discrete-geometry/05_supporting_hyperplane_separation.md) · [题解](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md#第五章) · [第十三批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/13-convex-separation-boundary-and-distance.md)
+
+- [`SupportingSeparation.lean`](SupportingSeparation.lean) 按第五章的逐点不等式定义固定水平的严格分离。连接接触点、支撑面与达到的支撑值，由归一化投影位移得到全部中间水平的严格分离，并用有实际接触点的支撑半空间之交恢复闭凸集。
+- [`BoundarySupport.lean`](BoundarySupport.lean) 用外点的投影、单位球面上的收敛子列和内积极限构造环境边界处的支撑超平面，并证明每个接触点都在边界上。
+- [`SeparationExamples.lean`](SeparationExamples.lean) 验证开区间到外点的距离取不到，计算欧氏楔形的投影、距离与分离线，并核对两列外点的极限法向和对应的两条不同支撑线。
+- [`ClosedConvexSupportGap.lean`](ClosedConvexSupportGap.lean) 验证闭单位球中有限支撑方向上的最大支撑差，给出内点和外点各自的取等见证，并计算单位圆盘圆心处的单位方向反例。
+
+四个新模块登记二十五个公开声明。三十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -143,6 +154,10 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralRedundancyExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralVertexExistence:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.CompactSupport:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.MinkowskiSupportExamples:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.MinkowskiSupportExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportingSeparation:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.BoundarySupport:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SeparationExamples:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ClosedConvexSupportGap:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
