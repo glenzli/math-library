@@ -95,3 +95,24 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PowerSums
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/power-sums.jsonl
 ```
+
+## 第五章　双曲线分拆与约数和
+
+本批对应七个正文对象与五道习题及配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。本章和题解文件与审阅的主分支 `f8e58109240f54b264212145ebe8cd531537be27` 字节一致。 [第五章](../../../books/classical-number-theory/05_dirichlet_hyperbola_method.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第五章)
+
+| 状态 | 对象数 | 第五章原文编号 |
+| --- | ---: | --- |
+| `proved` | 11 | 正文 5.1–5.6，习题 5.1–5.5 |
+| `correction` | 1 | 例题 5.7 |
+| `mathlib` | 0 | |
+| `partial` | 0 | |
+
+实数截止点下的约数总数用实际有序整点计数。证明平方根分拆、两个分界误差来源以及正整平方点处的精确边界。配题保留积分方法，得到 \(5\sqrt{x}\) 的一致误差界，并验证短区间的显式估计与极限。例题 5.7 的差式把前缀误写成未定义的 `D(N)`。来源索引记录此处勘误，并核对以 \(S(N)\) 表示前缀后的恒等式与 \(2\log 2\) 极限。 [Lean 模块](DirichletHyperbola.lean) · [来源索引](../../source-anchors/book-classical-number-theory/dirichlet-hyperbola.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/05-dirichlet-hyperbola.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第五章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.DirichletHyperbola
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/dirichlet-hyperbola.jsonl
+```
