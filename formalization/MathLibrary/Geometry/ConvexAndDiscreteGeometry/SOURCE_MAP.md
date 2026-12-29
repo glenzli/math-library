@@ -4,11 +4,27 @@
 
 [`RectangleHull.lean`](RectangleHull.lean) 按题设顺序在实坐标平面中定义四个顶点。`rectangle_hull` 证明它们的凸包恰为闭矩形 $[0,2]\times[0,1]$。`rectangle_weights_spec` 验证题解给出的四个权重，对闭矩形内任意点均非负、相加为 $1$，且加权和等于该点。凸包向矩形的包含使用矩形的凸性。
 
-教材对象登记为 `proved`，配对解答登记为 `conclusions_matched`。从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 可单独复核本批。
+教材对象登记为 `proved`，配对解答登记为 `conclusions_matched`。索引重放核对题面、题解的原文哈希和四个声明。模块的七个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
+## 三角形、倒数点集与一次消元
+
+第二批沿用同一教材修订，登记例 1.4、例 1.7 和练习 1.2。三个对象均为 `proved`，练习 1.2 的配对解答为 `conclusions_matched`。[第二批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/02-first-chapter-examples.md)
+
+- [`TriangleHull.lean`](TriangleHull.lean) 由坐标确定归一化重心权重，验证三角形的三个不等式和三条边的并的零权重判据。$AB$ 的中点与 $C$ 的组合给出三个权重都为 $1/3$ 的点，验证三条边的并不凸。
+- [`ReciprocalHull.lean`](ReciprocalHull.lean) 用足够小的倒数与端点 $1$ 的两点组合证明凸包恰为横轴上的 $(0,1]$。生成点集有界，但其凸包缺少生成点列的极限，因而不闭且不紧。
+- [`AffineElimination.lean`](AffineElimination.lean) 验证练习 1.2 中首项为 $1$ 的仿射依赖唯一。最小比值确为 $1/6$，并且恰在第一、第三项取得。按此步长更新权重，两项同时消失，余下的两项凸组合与原式均给出 $(0,1/3)$。
+
+三个新模块共登记二十个声明。三十三个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
+## 独立复核
+
+从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
 
 ```sh
-lake build +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RectangleHull:olean
+lake build \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RectangleHull:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.TriangleHull:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ReciprocalHull:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.AffineElimination:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
-
-索引重放核对题面、题解的原文哈希和四个声明。模块的七个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
