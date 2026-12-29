@@ -1,14 +1,15 @@
-# 《随机控制》第一章 Lean 核对
+# 《随机控制》Lean 核对
 
-教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。核对第一章的两个定义、Bellman 命题、维护算例、观察顺序反例及五道配对习题。 [第一章正文](../../../books/stochastic-control/01_introduction_to_stochastic_control.md) · [第一章题解](../../../books/stochastic-control/SOLUTIONS.md#第一章)
+教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
 
 | 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
 | --- | ---: | ---: | ---: |
 | 第一章的 10 个编号对象 | 10 | 0 | 0 |
+| 第二章的折扣算子、4 项一般结论及 2 道练习 | 7 | 0 | 0 |
 
-索引保留正文及五份题解的原始闭行区间、文件和区间的 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl) · [稳定来源锚](../../source-anchors/book-stochastic-control/01-finite-horizon.md)
+## 第一章　有限期模型
 
-## 有限期模型
+核对本章全部编号对象与五份题解。 [正文](../../../books/stochastic-control/01_introduction_to_stochastic_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第一章) · [来源锚](../../source-anchors/book-stochastic-control/01-finite-horizon.md)
 
 用阶段列表表示时变转移和动作集，列表的任意后缀表示从对应时刻出发。策略树为每个可行动作与下一状态保留各自的后续策略。对记录概率展开动作和转移的乘积，核对总质量、动作边缘、给定正质量历史和动作的条件转移，以及累计成本的期望。空阶段列表对应终端，策略仍可在零概率历史上指定规则。 [FiniteHorizon.lean](FiniteHorizon.lean)
 
@@ -20,6 +21,16 @@
 
 可数动作练习用自然数从零起计，动作费用为相应的正整数倒数。概率总和与费用期望用非负部分和的最小上界表示，有限部分的期望均以一为上界。正质量原子给出严格正的期望费用，指定分母则给出任意精度的确定性近似。 [CountableActions.lean](CountableActions.lean)
 
+## 第二章　折扣模型
+
+核对折扣 Bellman 算子、引理 2.1、命题 2.2、定理 2.3、推论 2.4 及练习 2.1、2.5 的配对题解。例题 2.5 和练习 2.2–2.4 留待后续核对。 [正文](../../../books/stochastic-control/02_discounted_infinite_horizon_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第二章) · [来源锚](../../source-anchors/book-stochastic-control/02-discounted-control.md)
+
+使用有限最大范数验证两个算子的收缩界。存在性由保序算子在有界盒内的次解取逐坐标上确界得到，收缩给出唯一性、迭代收敛和余差证书。 [DiscountedBellman.lean](DiscountedBellman.lean)
+
+任意历史策略由每段已观察历史上的动作分布给出，折扣截断用第一章的有限记录期望实现。对实际截断序列证明一致尾界，再由终端试算值和尾界消去剩余项，验证所有历史策略的下界、平稳表的同时最优性和近似贪心损失。 [DiscountedPolicies.lean](DiscountedPolicies.lean)
+
+两个一状态模型分别核对余差证书的精确性，以及折扣为一时不动点存在性和唯一性的失效。 [DiscountedExamples.lean](DiscountedExamples.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -28,5 +39,6 @@
 lake build MathLibrary/StochasticControl/FiniteHorizon.lean \
   MathLibrary/StochasticControl/Maintenance.lean MathLibrary/StochasticControl/Information.lean \
   MathLibrary/StochasticControl/CountableActions.lean
+lake build MathLibrary/StochasticControl/DiscountedExamples.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
