@@ -10,6 +10,7 @@
 - [变上限积分算子及其幂](../../source-anchors/book-functional-analysis/06-volterra-operator.md)
 - [矩阵的最大行和与最大列和范数](../../source-anchors/book-functional-analysis/07-matrix-operator-norms.md)
 - [微分算子与图范数](../../source-anchors/book-functional-analysis/08-differentiation-graph-norm.md)
+- [点值与加权积分泛函](../../source-anchors/book-functional-analysis/09-evaluation-weighted-integral.md)
 
 ## 第一章　赋范空间与 Banach 空间
 
@@ -28,6 +29,7 @@
 
 | 对象 | Lean 对应 |
 | --- | --- |
+| 例题 2.7 | 闭单位区间上任一点的取值泛函范数为 `1`，由常值函数一取得。 |
 | 例题 2.8 | 构造实或复连续函数上的变上限积分算子，并核对实部及虚部的 Darboux 积分。算子与二次复合的范数分别为 `1` 和 `1/2`。 |
 | 例题 2.9 | 复用 Mathlib 的最大绝对值行和公式，并核对原例矩阵的算子范数为 `7`，单位向量 `(-1,1)` 的像为 `(-3,7)`。 |
 | 例题 2.10 | 用开区间导数及其唯一的连续延拓构造微分。原例幂函数趋于零，导数最大模恒为一，故在最大模范数下微分在零点不连续。 |
@@ -36,6 +38,7 @@
 | 练习 2.1 | 定义域和陪域都取坐标绝对值和范数时，算子范数等于最大绝对值列和。原例矩阵的范数为 `6`，由第二个标准基向量达到。 |
 | 练习 2.2 | 对积分算子的每次复合保留逐点因子 `t^n/n!`。常值函数一在右端点给出最优下界，故算子范数为 `1/n!`。 |
 | 练习 2.3 | 图范数是函数与导数最大模之和。原例序列的导数范数与图范数之比趋于一，给出算子范数 `1`。图范数没有函数最大模的统一倍数上界。 |
+| 练习 2.4 | 用原题解的三段折线逼近权重 `2t−1` 的符号。误差不超过 `4δ²`，故加权积分泛函的范数为 `1/2`。连续性排除任何单位函数取等。 |
 | 练习 2.5 | 在完备陪域中逐点取极限，证明极限算子线性，并用适用于所有输入的尾项界证明有界性与算子范数收敛。 |
 
 在 `formalization/` 下运行以下命令。
@@ -54,7 +57,8 @@ lake build +MathLibrary.FunctionalAnalysis.FiniteSupportOperators
 lake build +MathLibrary.FunctionalAnalysis.Volterra
 lake build +MathLibrary.FunctionalAnalysis.MatrixOperatorNorms
 lake build +MathLibrary.FunctionalAnalysis.Differentiation
+lake build +MathLibrary.FunctionalAnalysis.IntegralFunctionals
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖十七个原对象，其中九题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖十九个原对象，其中十题核对了配套题解。
