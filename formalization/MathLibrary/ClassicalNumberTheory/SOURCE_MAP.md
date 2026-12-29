@@ -75,3 +75,23 @@ python3 verify_sources.py \
   --index source-anchors/book-classical-number-theory/harmonic-divisor-averages.jsonl \
   --index source-anchors/book-classical-number-theory/harmonic-average-exercises.jsonl
 ```
+
+## 第四章　整数幂和与有限差分
+
+本批对应十个正文对象及五道习题和配答。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。在审阅的主分支 `761a630e5b7720f2ccf71a910c3e1c7e63c33f61`，第四章和题解文件的内容相同。 [第四章](../../../books/classical-number-theory/04_power_sums_and_finite_differences.md) · [配对题解](../../../books/classical-number-theory/SOLUTIONS.md#第四章)
+
+| 状态 | 对象数 | 第四章原文编号 |
+| --- | ---: | --- |
+| `proved` | 14 | 正文 4.1–4.6、4.8–4.10，习题 4.1–4.5 |
+| `mathlib` | 1 | 正文 4.7 |
+| `partial` | 0 | |
+
+幂和以从一开始的底数表示，空和与零指数均有验证。幂和多项式按书中递推对指数归纳。序列差分和有限点评价复用 Mathlib。练习 4.2 从五次幂差得到四次幂和，练习 4.3 用第三次差分推到下一值，练习 4.5 用差分核对反射恒等式及零指数例外。 [Lean 模块](PowerSums.lean) · [来源索引](../../source-anchors/book-classical-number-theory/power-sums.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/04-power-sums.md)
+
+从仓库根目录执行以下命令，在 Lean 4.29.1 与 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 上单独构建并复核第四章。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PowerSums
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/power-sums.jsonl
+```
