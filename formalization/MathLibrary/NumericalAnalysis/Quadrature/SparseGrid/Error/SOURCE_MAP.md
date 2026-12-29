@@ -1,0 +1,5 @@
+# The total-level Smolyak error theorem
+
+[Chapter 17](../../../../../../books/numerical-analysis/17_smolyak_sparse_grids_and_mixed_error.md), Theorem 17.1.
+
+Each one-dimensional stencil is proved equal to the existing dyadic trapezoid or its signed difference. The finite tensor rule therefore telescopes on rectangles and uses the original total-level cut. Point evaluation commutes with coordinate differentiation, giving the mixed bound for each block. Product integration on the closed cube is identified with its Lebesgue set integral. The full tensor grid converges by one-dimensional trapezoid error and Fubini, and the absolutely summed signed blocks have this same integral. The shell count gives the displayed binomial remainder. A shifted polynomial-geometric series supplies a dimension-only constant. The source's maximum is the maximum, over subsets of the axes, of the absolute sup norm on the cube. The regularity data checks the actual second coordinate derivative on each slice in the selected coordinate order.
