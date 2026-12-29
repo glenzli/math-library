@@ -59,14 +59,23 @@ private theorem covering_monodromy_map_cast (cover : IsCoveringMap p) {a b : E} 
   subst y
   exact cover.monodromy_map (.mk γ)
 
+/-- In a path-connected covering, every point in a target fibre is the endpoint of the lift of
+a path from the chosen starting fibre point. -/
+theorem covering_path_monodromy_surjective [PathConnectedSpace E] (cover : IsCoveringMap p)
+    {x y : X} (a : ↥(p ⁻¹' {x})) :
+    Function.Surjective (fun α : Path.Homotopic.Quotient x y => cover.monodromy α a) := by
+  intro b
+  let γ := PathConnectedSpace.somePath (a : E) (b : E)
+  let α := (γ.map cover.continuous).cast a.2.symm b.2.symm
+  exact ⟨.mk α, covering_monodromy_map_cast cover a.2 b.2 γ⟩
+
 /-- In a path-connected covering, the monodromy orbit of a fibre point is the whole fibre. -/
 theorem covering_loop_monodromy_surjective [PathConnectedSpace E] (cover : IsCoveringMap p)
     {x : X} (a : ↥(p ⁻¹' {x})) :
     Function.Surjective (fun g : (FundamentalGroup X x)ᵐᵒᵖ => covering_loop_monodromy cover g a) := by
   intro b
-  let γ := PathConnectedSpace.somePath (a : E) (b : E)
-  let α := (γ.map cover.continuous).cast a.2.symm b.2.symm
-  exact ⟨based_loop_class α, covering_monodromy_map_cast cover a.2 b.2 γ⟩
+  obtain ⟨α, h⟩ := covering_path_monodromy_surjective cover a b
+  exact ⟨MulOpposite.op (FundamentalGroup.fromPath α), h⟩
 
 /-- Changing a point in the fibre by lifting `g` conjugates the covering subgroup by `g`. -/
 theorem covering_subgroup_at_monodromy_mem_iff (cover : IsCoveringMap p) {x : X}

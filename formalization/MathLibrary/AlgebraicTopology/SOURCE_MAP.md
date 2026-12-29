@@ -172,6 +172,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringDeckGroup:olean
 ```
 
+## 第三章路径类的提升终点与右陪集
+
+`subgroupPathSetoid` 用教材的条件 $[\alpha*\bar\beta]\in H$ 构造同终点路径的等价关系。取实际覆盖诱导的像子群为 $H$ 时，`covering_path_endpoint_eq_iff` 将这个条件识别为两条路径从指定点起升后终点相同。`covering_path_space_equiv` 将各终点的路径商合在一起，得到与覆盖空间点集的双射，并核验投影为路径终点。 [提升终点双射原文](../../../books/algebraic-topology/03_covering_spaces.md#32-从子群构造覆盖) [稳定锚稿](../../source-anchors/book-algebraic-topology/15-covering-path-endpoints-cosets.md)
+
+当路径的终点是基点时，`subgroup_path_quotient_right_coset_equiv` 将路径商识别为右陪集的集合。`covering_fibre_right_coset_monodromy` 证明纤维点 $Hg$ 沿环路类 $\ell$ 提升后标记为 $Hg\ell$，使用教材先走左边路径的乘法。 [右陪集作用原文](../../../books/algebraic-topology/03_covering_spaces.md#34-圆与环面的覆盖)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CoveringPathQuotient:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
