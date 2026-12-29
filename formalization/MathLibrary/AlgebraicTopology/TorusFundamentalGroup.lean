@@ -175,6 +175,12 @@ def circle_fundamental_group : (FundamentalGroup Circle (1 : Circle))ᵐᵒᵖ �
       ((monodromy_from_basepoint_bijective Circle.isCoveringMap_exp Circle.exp_zero).comp
         MulOpposite.unop_bijective)))
 
+/-- The endpoint of the real lift is the winding number times the clockwise period. -/
+theorem circle_fundamental_group_lift_endpoint (p : Path (1 : Circle) 1) :
+    Circle.isCoveringMap_exp.liftPath p.toContinuousMap 0 (p.source.trans Circle.exp_zero.symm) 1 =
+      ((circle_fundamental_group (based_loop_class p)).toAdd : ℝ) * (-(2 * Real.pi)) :=
+  period_index_spec (circle_endpoint (.mk p))
+
 /-- The clockwise generating loop goes from angle zero to angle `-2π`. -/
 def clockwise_generator : Path (1 : Circle) 1 :=
   ((Path.segment 0 (period_point 1 : ℝ)).map Circle.exp.continuous).cast

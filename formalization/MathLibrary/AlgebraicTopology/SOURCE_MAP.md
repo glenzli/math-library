@@ -115,6 +115,17 @@ env -u MATHLIB_CACHE_USE_CLOUDFLARE MATHLIB_CACHE_GET_URL=https://cache.mathlib.
 lake --no-cache build +MathLibrary.AlgebraicTopology.TorusFundamentalGroup:olean
 ```
 
+## 第三章命题 3.2、3.3 与练习 3.1
+
+命题 3.2 对应 Mathlib 的 `IsCoveringMap.liftPath`、投影和起点公式，以及 `eq_liftPath_iff'` 的唯一性。命题 3.3 用 `liftHomotopy` 延拓底边，用 `eq_liftHomotopy_iff'` 判定唯一性。把固定集取为区间的两个端点，`liftHomotopyRel` 固定两侧，并给出两条从同一点起升的路径之间的相对同伦与终点等式。 [原文](../../../books/algebraic-topology/03_covering_spaces.md#31-局部平凡与路径提升) [稳定锚稿](../../source-anchors/book-algebraic-topology/10-covering-lifts-circle-power.md)
+
+`circle_power_fibre_equiv` 把 `ZMod m` 识别为幂覆叠单位元上方的纤维。整数代表 $j$ 对应 $\exp(2\pi i j/m)$。本章取逆时针为正，`circle_counterclockwise_degree` 因此取第二章的顺时针绕数的相反数。`circle_power_lift_standard` 逐点给出标准环路的提升 $t\mapsto\exp(2\pi i(j+kt)/m)$。`circle_power_monodromy` 在路径同伦商上核验，同次数的任意环路的提升终点都标记为 $j+k\pmod m$。 [原题](../../../books/algebraic-topology/03_covering_spaces.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第三章)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.CirclePowerCovering:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
