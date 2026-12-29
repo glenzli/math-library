@@ -72,6 +72,16 @@
 
 两个模块登记十一个新声明，来源索引另引用七个 Mathlib 声明。两个模块的二十五个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 多面体、支撑面与活跃约束
+
+第九批登记第三章定义 3.1、3.2、3.6、3.7，命题 3.3、推论 3.4、例题 3.5 和练习 3.1。定义 3.6 直接复用 Mathlib 的极点集合，其余七项为 `proved`。练习 3.1 的配对题解为 `conclusions_matched`。[第九批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/09-polyhedra-and-supporting-faces.md)
+
+- [`Polyhedra.lean`](Polyhedra.lean) 用有限约束表定义闭凸可行域，验证空表和零法向行，并给出活跃行与局部可行方向的定义。
+- [`SupportingFaces.lean`](SupportingFaces.lean) 将支撑平面的有效上界和接触条件接到 Mathlib 的暴露集与极端子集接口。正权重合成行取等，当且仅当每个参与行均取等。
+- [`PolyhedralPlaneExamples.lean`](PolyhedralPlaneExamples.lean) 验证三角形的两条支撑直线截出同一顶点，以及中间截线的反例。退化线段练习逐点给出活跃行，验证活跃法向的张成空间、全部顶点和 $y=0$ 的支撑面。
+
+三个模块登记三十二个新声明，来源索引引用十二个 Mathlib 声明。三个模块的五十八个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -95,6 +105,9 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PlaneProjectionExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ProjectionNonexpansive:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.BallProjection:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SegmentProjection:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SegmentProjection:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.Polyhedra:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SupportingFaces:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.PolyhedralPlaneExamples:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
