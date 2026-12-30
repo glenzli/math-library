@@ -144,6 +144,8 @@
 | 定义 8.1 | 直接复用 `IsOpenMap`，即每个开集的像在目标空间中开放。 |
 | 引理 8.2 | 对线性满射的整数半径球像取闭包，由目标空间的 Baire 性得到其中一个闭包含球。取差并缩放，使单位开球像的闭包包含目标空间中以零为中心的开球。 |
 | 引理 8.3 | 用几何递减的半径在定义域逐步选择修正。误差趋于零，修正级数收敛，第一项的严格界保证实际原像的范数小于一。 |
+| 定理 8.4 | 复用 Mathlib 的开映射定理。由原文两条球估计得到原点处的包含式，并把同一常数经缩放和平移带到任意球心和半径。 |
+| 定理 8.5 | 复用 Mathlib 的连续线性等价构造逆算子。用开球包含式中同一个常数 `c` 证明逆算子范数和解的扰动界均由 `1/c` 控制。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -177,7 +179,8 @@ lake build +MathLibrary.FunctionalAnalysis.PointwiseOperatorLimitsOnCompactSets
 lake build +MathLibrary.FunctionalAnalysis.NullSequenceReadouts
 lake build +MathLibrary.FunctionalAnalysis.IntervalAveragesAndEndpointEvaluation
 lake build +MathLibrary.FunctionalAnalysis.OpenMappingBallEstimates
+lake build +MathLibrary.FunctionalAnalysis.QuantitativeOpenMappingAndInverses
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十三个原对象，其中三十七题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十五个原对象，其中三十七题核对了配套题解。
