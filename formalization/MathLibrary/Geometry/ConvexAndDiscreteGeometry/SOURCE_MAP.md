@@ -204,6 +204,14 @@
 
 新模块登记四个公开声明。六个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 有限彩色 Helly 定理
+
+第二十三批登记第七章定理 7.6。[教材第七章](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [第二十三批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/23-colorful-helly.md)
+
+对每个成员收集所有包含该成员的彩虹选择所取的公共点，再取凸包，得到保留相交条件的紧凸子族。选择最近点范数最大的彩虹交集。若范数为零，所有成员都含原点。若范数为正，使用开球和有限 Helly 找到固定子族，其交集与开球相离。替换遗漏颜色的任一成员时，最近距离的最大性与固定子族的投影唯一性使该颜色共享原最近点。[`ColorfulHelly.lean`](ColorfulHelly.lean)
+
+新模块登记三个公开声明。九个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -261,6 +269,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexHalfspaceDepth:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexHalfspaceDepth:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ColorfulHelly:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
