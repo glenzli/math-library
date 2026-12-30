@@ -1,16 +1,19 @@
-# 《复分析》第八章的留数与小圆积分
+# 《复分析》第八章的留数与圆周积分
 
-本批据教材修订 `83557766cc91383beb8d514e1de88083b5494b33` 的[第八章原文](../../../books/complex-analysis/08_residue_theorem_and_contour_examples.md)的原始字节定位。整章 SHA-256 为 `ff8ac8681f9bb9179887486ea870e4d8224ea9a58fc8e702ca8e190c2babff09`。逐对象散列、公理和声明见[来源索引](../../source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl)，稳定标识见[锚文稿](../../source-anchors/book-complex-analysis/08-residue-theorem-and-contour-examples.md)。
+本章据教材修订 `83557766cc91383beb8d514e1de88083b5494b33` 的[第八章原文](../../../books/complex-analysis/08_residue_theorem_and_contour_examples.md)的原始字节定位。整章 SHA-256 为 `ff8ac8681f9bb9179887486ea870e4d8224ea9a58fc8e702ca8e190c2babff09`。逐对象散列、公理和声明见[来源索引](../../source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl)，稳定标识见[锚文稿](../../source-anchors/book-complex-analysis/08-residue-theorem-and-contour-examples.md)。
 
 | 正文 | 原文行 | Lean 核对 |
 | --- | --- | --- |
 | 定义 8.1　留数 | 9–13 | 从任意正半径去心圆盘的 Laurent 表示取 $c_{-1}$。在公共小圆比较系数，核对半径选择无关，且只需在去心圆盘上比较函数值。 |
 | 命题 8.2　小圆积分 | 15–22 | 对第七章系数公式取指数 $-1$，得到每个容许正向小圆的积分为 $2\pi i$ 乘留数。复用圆周矩，并核对可去奇点的零留数及二阶极点 $(z-a)^{-2}$ 的零留数。 |
 | 命题 8.6　从全纯因子读出留数 | 66–72 | 将实际商的小圆积分识别为全纯因子的 $m-1$ 次 Taylor 系数。核对因子中心值非零时的精确极点阶，以及 $m=1$ 时给出留数的去心极限。 |
+| 例题 8.7　两个内点和一个外点 | 76–86 | 核对实际有理式的三个简单极点与留数。对三项部分分式应用圆内、圆外的 Cauchy 公式，半径为 2 的整圆积分为 $-\pi i/3$。 |
 
-本批包括一个定义和两个正文命题。正文对象没有配对题解。固定 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 可复核。
+练习 8.2 的题面为第 123–131 行，配答为[题解第 629–650 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。题解整文件 SHA-256 为 `3b19e75893d7a727b123d6b7de015635799995003cffcdcdea41faef392ce130`。核对约分后的实际函数、$1$ 处全纯补值 $-2$、其余两个简单极点及留数 $-1/2,3/2$、分半径积分及 $r=1$ 的结果。积分证明对两项部分分式使用圆内、圆外的 Cauchy 公式。
+
+固定 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 可复核。
 
 ```sh
-lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Residue
+lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Rational
 python3 verify_sources.py --index source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl
 ```
