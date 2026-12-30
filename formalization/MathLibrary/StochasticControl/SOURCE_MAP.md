@@ -16,6 +16,7 @@
 | 第七章的折扣占用量与原对偶可行性、目标定义 | 2 | 0 | 0 |
 | 第八章的有限相对熵与 Gibbs 分布、正则 Bellman 更新定义 | 2 | 0 | 0 |
 | 第八章的变分恒等式（8.1）及唯一极小分布 | 1 | 0 | 0 |
+| 第八章的收缩与最优性命题 8.1、价值界（8.3） | 2 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -121,9 +122,11 @@
 
 ## 第八章　相对熵正则 Bellman 更新
 
-核对全支撑基准下的有限相对熵、指数倾斜的归一化分布、式（8.1）的变分恒等式及式（8.2）的正则 Bellman 更新。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
+核对全支撑基准下的有限相对熵、指数倾斜的归一化分布、式（8.1）的变分恒等式、式（8.2）的正则 Bellman 更新、命题 8.1 的收缩与最优性，以及式（8.3）的温度误差界。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
 
 逐项严格对数界复用 Mathlib。结合有限概率归一化，得到相对熵非负且仅在两分布相同时为零，涵盖动作分布的零质量项。对数展开得到 Gibbs 变分恒等式和唯一取小规则。将真实阶段成本和折扣后的转移期望代入候选向量，得到正则 Bellman 更新的对数配分式和逐状态取小分布。 [EntropyRegularizedBellman.lean](EntropyRegularizedBellman.lean)
+
+任意动作分布保留同一相对熵代价，比较两次 Bellman 更新便得到折扣收缩和唯一不动点。以真实有限历史路径律求每轮条件成本和正则代价的期望，借助有限基准最小正权证明折扣级数收敛。有限期末项抵消后的值给出全部历史策略的成本下界，Gibbs 平稳策略从每个起点取等。比较软、硬一步更新并取有限状态上的最大有符号差，得到线性的值函数温度界及正侧的零温极限。 [EntropyRegularizedControl.lean](EntropyRegularizedControl.lean)
 
 ## 复核
 
@@ -144,5 +147,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefGridExamples.l
 lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationSupport.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedBellman.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedControl.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
