@@ -220,6 +220,14 @@
 
 新模块登记五个公开声明。二十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 重复下标与中心点取整界
+
+第二十五批登记第七章练习 7.3，并核对原配答。[题目](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [配答](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md) · [第二十五批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/25-repeated-simplex-sharpness.md)
+
+将 $n$ 个下标与单纯形各顶点的副本编号建立双射。整除后的商给出每个顶点的基础副本数，余数给出各得一个额外副本的前若干顶点。实际支撑凸包之外可分离出一个计数为零的闭半空间。凸包之内，未分配顶点的重心坐标为零，正坐标可隔出一个有副本的顶点。结合加权中心点定理，所构造点族的中心点达到取整后的计数界。[`RepeatedSimplexSharpness.lean`](RepeatedSimplexSharpness.lean)
+
+新模块登记九个公开声明。二十六个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -279,6 +287,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexHalfspaceDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ColorfulHelly:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedSimplexDepth:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedSimplexDepth:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.RepeatedSimplexSharpness:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
