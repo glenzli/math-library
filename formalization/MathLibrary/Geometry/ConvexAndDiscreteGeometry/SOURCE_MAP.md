@@ -196,6 +196,14 @@
 
 新模块登记六个公开声明。十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 单纯形的深度与最坏界
+
+第二十二批登记第七章例 7.5。[教材第七章](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [第二十二批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/22-simplex-depth-sharpness.md)
+
+用严格分离给出经过外点、与整个单纯形不交的闭半空间，得到外点深度为零。在单纯形内，用正重心坐标的线性部分构造法向，验证对应闭半空间恰含一个顶点。等权深度区域的凸包交公式说明单纯形内及其边界上的每一点都达到单个顶点的权重。因此在 $d$ 维中，最大深度恰为 $1/(d+1)$。[`SimplexHalfspaceDepth.lean`](SimplexHalfspaceDepth.lean)
+
+新模块登记四个公开声明。六个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -252,6 +260,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexHalfspaceDepth:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
