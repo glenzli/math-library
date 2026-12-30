@@ -304,6 +304,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.SingularHomologyExamples:olean
 ```
 
+## 第六章相对奇异链与命题 6.1
+
+`simplex_from_subspace_iff` 核验子空间的奇异单纯形恰好对应像落在子空间内的单纯形。`subspaceChains_mono` 证明包含诱导链复形的单态，`degreeQuotient` 和 `projection_degreeQuotient` 将逐次余核辨认为教材的整数链群商及商映射。`relativeCycle_iff` 在正次核验相对闭链的边界判据，`map` 将保持子空间的连续映射下降为相对链映射。 [正文](../../../books/algebraic-topology/06_relative_homology_and_excision.md#61-相对链与连接同态) [稳定锚稿](../../source-anchors/book-algebraic-topology/27-relative-singular-chains.md)
+
+`pairSequence_shortExact` 验证子空间的链复形、整体链复形及相对链复形构成短正合列。命题 6.1 直接采用 Mathlib 的 `ShortComplex.ShortExact.δ` 和 `δ_apply`。后一条对教材的提升 $b$ 与满足 $i(a)=db$ 的 $a$ 给出 $\delta[z]=[a]$。`homology_exact₁`、`homology_exact₂`、`homology_exact₃` 检查三类相邻位置的正合性，`HomologicalComplex.HomologySequence.δ_naturality` 给出短正合列之间的自然性。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.RelativeSingularChains:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
