@@ -270,3 +270,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.SevenResidueRotation
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/seven-residue-rotation.jsonl
 ```
+
+### 第十二章引理 12.1 与习题 12.2
+
+引理 12.1 证明，若所有固定正移位的截断相关均值趋于零，则模至多为一的复数列的均值趋于零。相关和从 \(1\) 到 \(N-h\)，并以 \(N\) 归一化。形式化证明比较固定移位均值，以边界误差连接截断相关与完整相关，再用 Cauchy–Schwarz 控制固定窗口的平均。习题 12.2 证明二次相位模一后以十二为一个周期，且第十二 Fourier 频率在任意非空样本上的平均恒为 \(e(12\sqrt2)\)，模为一。 [Lean 模块](WeylDifferencing.lean) · [原文与习题](../../../books/classical-number-theory/12_polynomial_equidistribution_and_leading_digits.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十二章) · [来源索引](../../source-anchors/book-classical-number-theory/weyl-differencing.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/12-weyl-differencing.md)
+
+本批新证引理与配题各一项。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的原文与配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.WeylDifferencing
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/weyl-differencing.jsonl
+```
