@@ -249,7 +249,7 @@ python3 verify_sources.py --index source-anchors/book-classical-number-theory/we
 
 ### 第十一章补充习题 11.2–11.3
 
-这一批验证二维平方根绕行的均匀分布，以及两个无理边缘均匀而联合分布失效的例子。练习 11.2 通过平方排除整值频率关系，再应用线性绕行定理。练习 11.3 验证原频率的相位、任意连续三项抵消及均值极限，三倍频率在任何正样本量下的均值均为一。两题均已核对原文和配答。练习 11.1 留待后续。 [Lean 模块](TorusRotationExamples.lean) · [来源索引](../../source-anchors/book-classical-number-theory/torus-rotation-examples.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-b-torus-rotation-examples.md)
+这一批验证二维平方根绕行的均匀分布，以及两个无理边缘均匀而联合分布失效的例子。练习 11.2 通过平方排除整值频率关系，再应用线性绕行定理。练习 11.3 验证原频率的相位、任意连续三项抵消及均值极限，三倍频率在任何正样本量下的均值均为一。两题均已核对原文和配答。练习 11.1 的验证见下节。 [Lean 模块](TorusRotationExamples.lean) · [来源索引](../../source-anchors/book-classical-number-theory/torus-rotation-examples.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-b-torus-rotation-examples.md)
 
 原文和配答固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与审阅的主分支 `ae3738f9031b33a8a8db5289783037b5bcdb8b55` 字节一致。本批新证两道配题，部分完成零项。沿用定理 11.1–11.2 与一维无理绕行结论。工具链沿用本章的 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
 
@@ -257,4 +257,16 @@ python3 verify_sources.py --index source-anchors/book-classical-number-theory/we
 cd formalization
 lake build MathLibrary.ClassicalNumberTheory.TorusRotationExamples
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/torus-rotation-examples.jsonl
+```
+
+### 第十一章补充习题 11.1
+
+对步长 \(2/7\)、初相位 \(1/14\) 的圆周绕行，证明任意连续七项的代表恰为七个奇数分子除以十四。半开区间 \([0,1/2)\) 每七项含三项。有限前缀的频率与 \(3/7\) 的偏差至多为 \(6/N\)，因而频率趋于 \(3/7\)。频率七的单项与任意非空样本的均值均为 \(-1\)。 [Lean 模块](SevenResidueRotation.lean) · [原题](../../../books/classical-number-theory/11_weyl_criterion_and_torus_rotations.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十一章) · [来源索引](../../source-anchors/book-classical-number-theory/seven-residue-rotation.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-c-seven-residue-rotation.md)
+
+本批新证一道配题，部分完成零项。沿用已验证的线性绕行、盒频率和 Fourier 均值。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`。原文和配答与审阅的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.SevenResidueRotation
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/seven-residue-rotation.jsonl
 ```
