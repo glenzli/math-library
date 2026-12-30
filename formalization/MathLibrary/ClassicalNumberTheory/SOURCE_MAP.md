@@ -330,3 +330,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionExamples
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-examples.jsonl
 ```
+
+### 第十三章习题 13.3 和 13.4
+
+习题 13.3 验证前缀 \([0;2,1]\) 的三个渐近分数 \(0,1/2,1/3\) 与两个端点。通过取整与倒数条件，证明无理数具有这个前缀当且仅当其落在 \((1/3,2/5)\) 中。区间长度为 \(1/15\)，\(\sqrt2/4\) 确实属于这个区间。习题 13.4 直接沿用 Mathlib 的 Fibonacci 分母下界。误差的无理性排除了有理上界处的等号，得到严格的 \(1/(F_{j+1}F_{j+2})\) 误差界。另验证首步相等的充要条件与后续分母严格增长。 [Lean 模块](ContinuedFractionBounds.lean) · [原题](../../../books/classical-number-theory/13_continued_fractions_convergents_and_cylinder_intervals.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十三章) · [来源索引](../../source-anchors/book-classical-number-theory/continued-fraction-bounds.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-h-continued-fraction-bounds.md)
+
+本批新证两道配题。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的题面与配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionBounds
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-bounds.jsonl
+```
