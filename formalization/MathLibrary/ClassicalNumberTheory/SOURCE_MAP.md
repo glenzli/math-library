@@ -282,3 +282,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.WeylDifferencing
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/weyl-differencing.jsonl
 ```
+
+### 第十二章习题 12.1 和 12.3
+
+习题 12.1 沿 \(n=6m+r\) 展开三次项，消去三个整数项。剩余二次项的首项系数为 \(36\sqrt2\)。各剩余类都均匀分布，完整块分解与有界余项给出原序列的均匀分布。习题 12.3 的线性和平方相位联合均匀。相差常数的两个线性相位各自均匀，频率 \((1,-1)\) 的平均恒为 \(e(-\sqrt2)\)，由此证明联合分布不均匀。两题共用无理二次相位的指数平均引理，该引理由移位相关引理和线性相位平均推出。 [Lean 模块](PolynomialTorusOrbits.lean) · [原题](../../../books/classical-number-theory/12_polynomial_equidistribution_and_leading_digits.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十二章) · [来源索引](../../source-anchors/book-classical-number-theory/polynomial-torus-orbits.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-d-polynomial-torus-orbits.md)
+
+本批新证两道配题。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的题面和配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PolynomialTorusOrbits
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/polynomial-torus-orbits.jsonl
+```
