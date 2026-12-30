@@ -139,6 +139,7 @@ theorem powersTwoLogOrbit_uniform : TorusUniformlyDistributed powersTwoLogOrbit 
     push_cast
     rw [logb_pow]
     push_cast
+    congr 1
     ring
   change Tendsto (fun N => torusFourierMean powersTwoLogOrbit k N) atTop (𝓝 0)
   simpa only [torusFourierMean, hmode, zero_mul, add_zero] using
@@ -255,6 +256,122 @@ Math Workspace anchor: h-8576194e289e3b76 -/
 theorem powersTwoPrefixFrequency_comparison :
     logb 10 (91 / 90 : ℝ) < logb 10 (13 / 12 : ℝ) :=
   logb_lt_logb ten_gt_one (by norm_num) (by norm_num)
+
+/-! ## First significant decimal digits -/
+
+/-- A number's first significant decimal digit is specified by an integer power of ten.
+Math Workspace anchor: h-39749bc2051745f5 -/
+def leadingDecimalDigit (d : ℕ) (x : ℝ) : Prop :=
+  ∃ k : ℤ, (d : ℝ) * (10 : ℝ) ^ k ≤ x ∧ x < ((d : ℝ) + 1) * (10 : ℝ) ^ k
+
+/-- Separating the floor and fractional part of the decimal logarithm gives the decimal scale
+and the significand.
+Math Workspace anchor: h-39749bc2051745f5 -/
+theorem decimalLog_decomposition {x : ℝ} (hx : 0 < x) :
+    x = (10 : ℝ) ^ ⌊logb 10 x⌋ * (10 : ℝ) ^ Int.fract (logb 10 x) := by
+  have h₁ : (10 : ℝ) ≠ 1 := by norm_num
+  calc
+    x = (10 : ℝ) ^ logb 10 x := (rpow_logb (by norm_num) h₁ hx).symm
+    _ = _ := by
+      rw [← rpow_intCast, ← rpow_add (by norm_num : (0 : ℝ) < 10), add_comm,
+        Int.fract_add_floor]
+
+private theorem first_digit_logb_bounds {d : ℕ} (hd : 1 ≤ d) (hd' : d ≤ 9) :
+    0 ≤ logb 10 (d : ℝ) ∧ logb 10 (d : ℝ) ≤ logb 10 ((d : ℝ) + 1) ∧
+      logb 10 ((d : ℝ) + 1) ≤ 1 := by
+  have hdR : (1 : ℝ) ≤ (d : ℝ) := by exact_mod_cast hd
+  have hdR' : (d : ℝ) + 1 ≤ 10 := by exact_mod_cast (show d + 1 ≤ 10 by omega)
+  refine ⟨logb_nonneg ten_gt_one hdR,
+    logb_le_logb_of_le ten_gt_one (by linarith) (by linarith), ?_⟩
+  calc
+    _ ≤ logb 10 (10 : ℝ) := logb_le_logb_of_le ten_gt_one (by linarith) hdR'
+    _ = 1 := logb_self_eq_one ten_gt_one
+
+/-- A first significant decimal digit is specified by a half-open interval of the
+fractional decimal logarithm.
+Math Workspace anchor: h-39749bc2051745f5 -/
+theorem leadingDecimalDigit_iff_fract_logb {d : ℕ} {x : ℝ}
+    (hx : 0 < x) (hd : 1 ≤ d) (hd' : d ≤ 9) :
+    leadingDecimalDigit d x ↔
+      Int.fract (logb 10 x) ∈ Set.Ico (logb 10 (d : ℝ)) (logb 10 ((d : ℝ) + 1)) := by
+  let t := logb 10 x
+  have hten : (0 : ℝ) < 10 := by norm_num
+  have hten₁ : (10 : ℝ) ≠ 1 := by norm_num
+  have hd₀ : (0 : ℝ) < (d : ℝ) := by exact_mod_cast (show 0 < d by omega)
+  have hnext : 0 < (d : ℝ) + 1 := by positivity
+  have hscale (k : ℤ) :
+      ((d : ℝ) * (10 : ℝ) ^ k ≤ x ∧ x < ((d : ℝ) + 1) * (10 : ℝ) ^ k) ↔
+        t - (k : ℝ) ∈ Set.Ico (logb 10 (d : ℝ)) (logb 10 ((d : ℝ) + 1)) := by
+    have hpow : (0 : ℝ) < (10 : ℝ) ^ k := zpow_pos hten _
+    have hlogpow : logb 10 ((10 : ℝ) ^ k) = (k : ℝ) := by
+      rw [← rpow_intCast, logb_rpow hten hten₁]
+    rw [Set.mem_Ico, le_sub_iff_add_le, sub_lt_iff_lt_add, ← hlogpow,
+      ← logb_mul hd₀.ne' hpow.ne', ← logb_mul hnext.ne' hpow.ne']
+    change _ ↔ logb 10 ((d : ℝ) * (10 : ℝ) ^ k) ≤ logb 10 x ∧
+      logb 10 x < logb 10 (((d : ℝ) + 1) * (10 : ℝ) ^ k)
+    rw [logb_le_logb ten_gt_one (mul_pos hd₀ hpow) hx,
+      logb_lt_logb_iff ten_gt_one hx (mul_pos hnext hpow)]
+  constructor
+  · rintro ⟨k, hk⟩
+    have hmem := (hscale k).mp hk
+    obtain ⟨ha, _, hb⟩ := first_digit_logb_bounds hd hd'
+    have hunit : t - (k : ℝ) ∈ Set.Ico (0 : ℝ) 1 := ⟨ha.trans hmem.1, hmem.2.trans_le hb⟩
+    have hfrac : Int.fract t = t - (k : ℝ) := by
+      simpa only [Int.fract_sub_intCast] using Int.fract_eq_self.mpr hunit
+    change Int.fract t ∈ _
+    rw [hfrac]
+    exact hmem
+  · intro h
+    exact ⟨⌊t⌋, (hscale ⌊t⌋).mpr h⟩
+
+/-- The decimal logarithms of a real sequence, projected to the circle.
+Math Workspace anchor: h-b674f97e04147e0c -/
+def decimalLogOrbit (x : ℕ → ℝ) (n : ℕ) : UnitAddTorus Unit :=
+  fun _ => (logb 10 (x n) : UnitAddCircle)
+
+/-- The proportion of the first `N` positive indices with the given first digit.
+Math Workspace anchor: h-b674f97e04147e0c -/
+def leadingDecimalDigitFrequency (x : ℕ → ℝ) (d N : ℕ) : ℝ := by
+  classical
+  exact (((range N).filter (fun n => leadingDecimalDigit d (x (n + 1)))).card : ℝ) / (N : ℝ)
+
+/-- Uniform fractional decimal logarithms give the logarithmic first-digit law.
+Math Workspace anchor: h-b674f97e04147e0c -/
+theorem leadingDecimalDigitFrequency_of_log_uniform {x : ℕ → ℝ} (hx : ∀ n, 0 < x n)
+    (h : TorusUniformlyDistributed (decimalLogOrbit x)) {d : ℕ} (hd : 1 ≤ d) (hd' : d ≤ 9) :
+    Tendsto (leadingDecimalDigitFrequency x d) atTop (𝓝 (logb 10 (1 + 1 / (d : ℝ)))) := by
+  classical
+  let a : Unit → ℝ := fun _ => logb 10 (d : ℝ)
+  let b : Unit → ℝ := fun _ => logb 10 ((d : ℝ) + 1)
+  obtain ⟨ha, hab, hb⟩ := first_digit_logb_bounds hd hd'
+  have ht := h a b (fun _ => ha) (fun _ => hab) (fun _ => hb)
+  have hmem (n : ℕ) :
+      decimalLogOrbit x n ∈ torusHalfOpenBox a b ↔ leadingDecimalDigit d (x n) := by
+    rw [torusHalfOpenBox, Set.mem_pi, leadingDecimalDigit_iff_fract_logb (hx n) hd hd']
+    simp only [Set.mem_univ, true_implies]
+    change (∀ _ : Unit, unitCircleRepresentative (logb 10 (x n) : UnitAddCircle) ∈
+      Set.Ico (a ()) (b ())) ↔ _
+    simp only [a, b, unitCircleRepresentative_fract]
+    exact ⟨fun h => h (), fun h _ => h⟩
+  have heq (N : ℕ) :
+      torusBoxFrequency (decimalLogOrbit x) a b N = leadingDecimalDigitFrequency x d N := by
+    unfold torusBoxFrequency leadingDecimalDigitFrequency
+    simp only [hmem]
+  have hd₀ : (0 : ℝ) < (d : ℝ) := by exact_mod_cast (show 0 < d by omega)
+  have hlength : b () - a () = logb 10 (1 + 1 / (d : ℝ)) := by
+    dsimp [a, b]
+    rw [← logb_div (by positivity) hd₀.ne']
+    congr 1
+    field_simp
+  simpa only [Fintype.prod_unique, hlength] using ht.congr heq
+
+/-- The powers `2^(n^2)` follow the logarithmic first-digit law for every digit from one to nine.
+Math Workspace anchor: h-b674f97e04147e0c -/
+theorem powersTwo_firstDigitFrequency {d : ℕ} (hd : 1 ≤ d) (hd' : d ≤ 9) :
+    Tendsto (leadingDecimalDigitFrequency (fun n => ((2 ^ (n ^ 2) : ℕ) : ℝ)) d)
+      atTop (𝓝 (logb 10 (1 + 1 / (d : ℝ)))) :=
+  leadingDecimalDigitFrequency_of_log_uniform (fun n => by positivity)
+    powersTwoLogOrbit_uniform hd hd'
 
 end
 

@@ -306,3 +306,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PolynomialLeadingDigits
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/cubic-weyl-and-leading-digits.jsonl
 ```
+
+### 第十二章第 12.3 节首位数字判据与频率
+
+对任意正实数 \(x\)，将 \(\log_{10}x\) 分成整数部和小数部，得到十进制尺度与尾数。首位数字 \(d\) 等价于对数小数部分落入 \([\log_{10}d,\log_{10}(d+1))\)。对任意十进制对数小数部分均匀的正数列，该区间的长度便是首位数字的渐近频率 \(\log_{10}(1+1/d)\)。复用 \(2^{n^2}\) 的对数相位均匀分布，得到它的全部九个首位数字的频率。 [Lean 模块](PolynomialLeadingDigits.lean) · [原文](../../../books/classical-number-theory/12_polynomial_equidistribution_and_leading_digits.md) · [来源索引](../../source-anchors/book-classical-number-theory/first-significant-decimal-digits.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-f-first-significant-decimal-digits.md)
+
+本批新证首位数字判据与频率结论两项。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 的第十二章原文一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PolynomialLeadingDigits
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/first-significant-decimal-digits.jsonl
+```
