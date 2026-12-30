@@ -260,6 +260,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.SingularConstantEdge:olean
 ```
 
+## 第五章练习 5.2
+
+`TwoIntervals` 是两个闭单位区间的拓扑不交并。`joined_iff_componentLabel` 识别两个道路连通分支，`simplex_componentLabel` 核验每张奇异单纯形的像落在一个分支。分别把两个区间缩到端点后，Mathlib 的同伦不变性和离散空间计算给出 `firstHomology_isZero` 及零次同调的两个整数坐标。 [原题](../../../books/algebraic-topology/05_singular_homology.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第五章) [稳定锚稿](../../source-anchors/book-algebraic-topology/23-two-intervals-homology.md)
+
+`zeroHomologyEquiv_point` 将每个点类送到所属分支的单位向量。增广是两坐标之和，`reducedZeroHomologyEquiv` 用 $a\mapsto(a,-a)$ 识别其核与 $\mathbb Z$。`reducedZeroHomologyEquiv_one` 核验任意左区间点 $x$ 与右区间点 $y$ 的差 $[x]-[y]$ 对应于 $1$。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.TwoIntervalsHomology:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
