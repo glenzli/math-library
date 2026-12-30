@@ -318,3 +318,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PolynomialLeadingDigits
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/first-significant-decimal-digits.jsonl
 ```
+
+### 第十三章习题 13.1 和 13.2
+
+习题 13.1 验证 \(\sqrt2\) 在第一次取整与倒数之后达到固定全商 \(1+\sqrt2\)，由此得到无限连分数 \([1;2,2,\ldots]\)。前四个渐近分数为 \(1,3/2,7/5,17/12\)，平方比较给出下、上、下、上的方向。习题 13.2 验证 \(17/12\) 的全商依次为 \(17/12,12/5,5/2,2\)。标准展开 \([1;2,2,2]\) 和另一展开 \([1;2,2,1,1]\) 的末项渐近分数同为 \(17/12\)。两题沿用 Mathlib 的连分数计算与渐近分数递推。 [Lean 模块](ContinuedFractionExamples.lean) · [原题](../../../books/classical-number-theory/13_continued_fractions_convergents_and_cylinder_intervals.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十三章) · [来源索引](../../source-anchors/book-classical-number-theory/continued-fraction-examples.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-g-continued-fraction-examples.md)
+
+本批新证两道配题。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的题面和配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionExamples
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-examples.jsonl
+```
