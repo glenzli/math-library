@@ -150,6 +150,8 @@
 | 反例 8.7 | 用几何截断的范数差和无限支撑极限证明两种有限支撑序列空间都不完备。前 `n` 项均为 `1/n` 的截断证明有界线性恒等双射的逆无界，且单位开球的像不含任何原点开球。 |
 | 练习 8.1 | 复用零点消失子空间的完备性。减去端点值的算子是有界线性满射，开球像由极差小于两倍半径刻画。减去目标函数的极值中点可构造范数最小的原像，一个周期的正弦给出最大同心开球的半径。 |
 | 练习 8.2 | 把原像范数的下确界识别为定义域模核后的商范数。开球像等于该范数的严格次水平集，算子范数与开映射的球常数给出配答中的两条范数比较。 |
+| 练习 8.3 | 将给定的范数下界转换为反 Lipschitz 估计并复用 Mathlib 的闭值域结论。逆向使用闭值域的连续线性等价，取配答给定的下界常数 `1 / (1 + ‖S‖)`。 |
+| 练习 8.4 | 第一项占用半径 `a`，再按剩余级数预算 `(1-a)/2` 缩放引理 8.3 的构造，从而保留原来半径。实数恒等算子的像在边界点一处排除闭球版本。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -188,7 +190,8 @@ lake build +MathLibrary.FunctionalAnalysis.DerivativeWithZeroInitialValue
 lake build +MathLibrary.FunctionalAnalysis.FiniteSupportNormComparison
 lake build +MathLibrary.FunctionalAnalysis.EndpointSubtraction
 lake build +MathLibrary.FunctionalAnalysis.PreimageNorm
+lake build +MathLibrary.FunctionalAnalysis.OpenMappingExercises
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十九个原对象，其中三十九题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖九十一个原对象，其中四十一题核对了配套题解。
