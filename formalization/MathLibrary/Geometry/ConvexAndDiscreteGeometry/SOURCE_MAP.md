@@ -188,6 +188,14 @@
 
 新模块登记八个公开声明。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 加权中心点定理
+
+第二十一批登记第七章定理 7.4。[教材第七章](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [第二十一批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/21-weighted-centerpoint.md)
+
+对每组至多维数加一的凸包，补下标集的权重总和小于一，因而存在一个共有的正权下标。用仿射子空间内的有限 Helly 定理取到公共点，再由凸包交表示读出它在环境空间中的深度。等权情形把质量乘以总下标数并向上取整。零维仿射张成时，全部下标集中在深度为一的同一位置。[`WeightedCenterpoint.lean`](WeightedCenterpoint.lean)
+
+新模块登记六个公开声明。十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -243,6 +251,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
