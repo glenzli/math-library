@@ -342,3 +342,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionBounds
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-bounds.jsonl
 ```
+
+### 第十三章定理 13.2 和习题 13.5
+
+定理 13.2 将教材中的全商递推与 Mathlib 的取整流逐项对应，从而验证全商表示和带符号的精确误差式。分母递推给出两个严格误差界，误差符号给出偶下奇上的夹逼，Mathlib 的收敛定理给出两侧各自的极限。习题 13.5 验证 \(-\sqrt2\) 的首四个部分商 \(-2,1,1,2\) 与相应渐近分数 \(-2,-1,-3/2,-7/5\)，并应用一般定理得到负输入的奇偶夹逼。 [Lean 模块](ContinuedFractionError.lean) · [原文与原题](../../../books/classical-number-theory/13_continued_fractions_convergents_and_cylinder_intervals.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十三章) · [来源索引](../../source-anchors/book-classical-number-theory/continued-fraction-error.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-i-continued-fraction-error.md)
+
+本批新证正文定理与配题各一项。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的原文与配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionError
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-error.jsonl
+```
