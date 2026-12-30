@@ -15,6 +15,8 @@
 
 练习 8.2 的题面为第 123–131 行，配答为[题解第 629–650 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。题解整文件 SHA-256 为 `3b19e75893d7a727b123d6b7de015635799995003cffcdcdea41faef392ce130`。核对约分后的实际函数、$1$ 处全纯补值 $-2$、其余两个简单极点及留数 $-1/2,3/2$、分半径积分及 $r=1$ 的结果。积分证明对两项部分分式使用圆内、圆外的 Cauchy 公式。
 
+练习 8.3 的题面为第 133–141 行，配答为[题解第 652–664 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。核对实际三角形、内点 $1$、外点 $-2$，以及全纯因子的二阶导数和 $1$ 处的留数 $(b-2)/27$。在三条实际边上使用相应的对数分支，得到积分 $2\pi i(b-2)/27$。积分恰在 $b=2$ 时为零，此时被积函数在 $1$ 附近等于 $(z-1)^{-3}$，极点仍为三阶。另核对 $b=-1$ 时分子约去一阶的情形。
+
 练习 8.5 的题面为第 149–153 行，配答为[题解第 681–694 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。核对实际二阶极点的半角参数公式、偶性及两侧截断，对称截断恰为 $-i\cot(\varepsilon/2)$。其虚部趋于负无穷，因此普通和对称反常积分均无有限极限。
 
 固定 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 可复核。
@@ -24,5 +26,6 @@ lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Rati
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Boundary
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Exponential
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Square
+lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Triangle
 python3 verify_sources.py --index source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl
 ```
