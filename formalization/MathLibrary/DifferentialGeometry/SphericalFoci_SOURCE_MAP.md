@@ -1,0 +1,9 @@
+# Exercise 39.1 — actual spherical product focal parameters
+
+Fixed revision 37c3c1b29ead8fc126872ee508b73188422f7a03; chapter39 lines134–138, answer2087–2091, context5–23,25–56. Actual normal exponential, tangent differential and focal images; actual principal trace.
+
+完整原题和配答采用真实Euclidean WithLp2两因子。真实单位位置/法向、正交性；法向指数实际三角组合和差角公式。正半径原曲面的全部实际导数切向量通过真实球面路径与范数导数双向刻画；平行映射的连续线性延拓与原位置一致，实际Fréchet及沿曲线导数，两端前真实核为零。两端映像用真实单位球集合的range证明分别且恰为完整球因子；实际导数限制到全部真实切向量的核分别为塌缩因子的整个正交空间，真实正交基normalBasis验证球切空间维数及核空间维数。以实际非零法向域的切向量证明两端确为奇异焦点，且整个开区间不存在焦点，故确是最近正负焦参数。真实法向场的Fréchet负微分给出首尾主值及实际角空间维数，主曲率和零判据用真实tan²等价和π/6的三角常数精确证非极小。计原习题及配答，不声称后续完整谱或一般法Jacobi理论形式化。
+
+Exact source SHA256: a0ce00a221e280b708636ee66d81f21c54da515510fd0e15f38508593a807341
+
+Exact paired answer SHA256: 19c79ba2dcdcd32513bc2c4e9ddafc1b5e22f834c3b72371828be509f241a8cf

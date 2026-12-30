@@ -1,0 +1,9 @@
+# Exercise 41.1 — genuine higher-codimension Gauss formula and shape determinant sum
+
+Fixed revision 37c3c1b29ead8fc126872ee508b73188422f7a03; chapter41 lines154–158, answer2151–2155, context5–19,31–63.
+
+完整原题与配答：真实任意二维光滑坐标开集内真实曲线商切空间、实际Levi-Civita曲率和真实度量；任意实内积法空间，任意有限秩实际正交法基，并在实际切纤维选任意正交基。将原对称第二形式建模为真正向量值双线性映射，由原法向内积构造实际双线性型，再复用已核验真实切空间对偶升指标构造形算子，证明原形算子配对恒等式、自伴及由正定性得到的唯一性，不假设行列式或曲率结论。真实线性算子行列式用Mathlib与真实切基矩阵行列式对应，逐项核对矩阵元素，证明原h11h22−h12²。精确复用Mathlib正交Parseval真内积及平方范数，证明任意法基的实际形算子行列式和等于原正常向配对减平方范数，因此换法基严格不变。原完整四输入Gauss必要条件以已经核验的真实曲率四槽定义，实际整个二维切平面的截面曲率在真实正交基下与四槽值一致，代入原切向四输入即得真实K=Σdet Aξ。原文局部逐点计算完整；未假定或证明一般高余维全局重建。
+
+Exact source SHA256: 2dfe1307a99dbef0f475f96e018b33347af22174bb906d1f50078cb8601a43d6
+
+Exact paired answer SHA256: b11394d49863c767f252a932071a05cb0d09f077e66459bb1c6c9967ae6ffec0
