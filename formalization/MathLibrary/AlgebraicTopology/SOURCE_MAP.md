@@ -251,6 +251,15 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.SphereCellularConnectivity:olean
 ```
 
+## 第五章练习 5.1
+
+`constantSimplex` 将以 $x$ 为值的连续映射放入 Mathlib 的奇异单纯形集。`constantChain` 取对应自由整数链的系数一。常值三角形限制到任一面都给同一常值边，因此 `constantTriangle_boundary` 在实际奇异链复形中验证 $\partial\sigma=c_x-c_x+c_x=c_x$。`constantEdgeClass_eq_zero` 将该闭链送入奇异 $H_1$，由它是边界得出零类。 [原题](../../../books/algebraic-topology/05_singular_homology.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第五章) [稳定锚稿](../../source-anchors/book-algebraic-topology/22-singular-constant-edge.md)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.SingularConstantEdge:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
