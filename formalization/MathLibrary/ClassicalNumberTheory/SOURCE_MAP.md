@@ -294,3 +294,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.PolynomialTorusOrbits
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/polynomial-torus-orbits.jsonl
 ```
+
+### 第十二章习题 12.4 和 12.5
+
+习题 12.4 用十进制整数区间定义实际前缀，并验证它与尾数半开区间的对应。由 \(\log_{10}2\) 的无理性和二次相位均匀分布，证明 \(2^{n^2}\) 的前缀 \(12\) 与 \(90\) 的渐近频率分别为 \(\log_{10}(13/12)\) 和 \(\log_{10}(91/90)\)，前者较大。习题 12.5 精确展开固定移位差。三次系数无理时，应用无理二次相位的平均与移位相关引理；三次系数有理且二次系数无理时，按三次系数的分母分组，消去整数项并合并各剩余类。两种情形的每个非零 Weyl 平均均趋零。 [首两位数字 Lean 模块](PolynomialLeadingDigits.lean) · [三次相位 Lean 证明](PolynomialTorusOrbits.lean) · [原题](../../../books/classical-number-theory/12_polynomial_equidistribution_and_leading_digits.md) · [配答](../../../books/classical-number-theory/SOLUTIONS.md#第十二章) · [来源索引](../../source-anchors/book-classical-number-theory/cubic-weyl-and-leading-digits.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-e-cubic-weyl-and-leading-digits.md)
+
+本批新证两道配题。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的题面和配答字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.PolynomialLeadingDigits
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/cubic-weyl-and-leading-digits.jsonl
+```

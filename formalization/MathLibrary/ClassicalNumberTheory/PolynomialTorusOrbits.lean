@@ -305,6 +305,113 @@ theorem sqrtTwoShiftedOrbit_not_uniform : ¬ TorusUniformlyDistributed sqrtTwoSh
   have hz := tendsto_nhds_unique h₁ h₀
   simpa [hz] using weylExp_norm (-√2)
 
+/-! ## Cubic Weyl means -/
+
+/-- The cubic phase in Exercise 12.5.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+def cubicWeylPhase (θ γ δ x : ℝ) : ℝ := θ * x ^ 3 + γ * x ^ 2 + δ * x
+
+/-- The coefficients of the fixed-shift difference of the cubic phase.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+theorem cubicWeylPhase_difference (θ γ δ x h : ℝ) :
+    cubicWeylPhase θ γ δ (x + h) - cubicWeylPhase θ γ δ x =
+      (3 * h * θ) * x ^ 2 + (3 * h ^ 2 * θ + 2 * h * γ) * x +
+        (θ * h ^ 3 + γ * h ^ 2 + δ * h) := by
+  unfold cubicWeylPhase
+  ring
+
+/-- An irrational cubic coefficient makes every nonzero Weyl mean tend to zero.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+theorem irrational_cubic_weyl_mean {θ : ℝ} (hθ : Irrational θ) (γ δ : ℝ) {k : ℤ}
+    (hk : k ≠ 0) :
+    Tendsto (fun N : ℕ => (N : ℂ)⁻¹ * ∑ n ∈ range N,
+      weylExp ((k : ℝ) * cubicWeylPhase θ γ δ ((n + 1 : ℕ) : ℝ))) atTop (𝓝 0) := by
+  let z (n : ℕ) := weylExp ((k : ℝ) * cubicWeylPhase θ γ δ (n : ℝ))
+  change Tendsto (fun N : ℕ => (N : ℂ)⁻¹ * ∑ n ∈ range N, z (n + 1)) atTop (𝓝 0)
+  apply van_der_corput_tendsto_zero z (fun n _ => le_of_eq (weylExp_norm _))
+  intro h hh
+  let a := (k : ℝ) * (3 * (h : ℝ) * θ)
+  let b := (k : ℝ) * (3 * (h : ℝ) ^ 2 * θ + 2 * (h : ℝ) * γ)
+  let c := (k : ℝ) * (θ * (h : ℝ) ^ 3 + γ * (h : ℝ) ^ 2 + δ * (h : ℝ))
+  have hθh : Irrational (3 * (h : ℝ) * θ) := by
+    simpa only [Nat.cast_mul, Nat.cast_ofNat] using hθ.natCast_mul (m := 3 * h) (by omega)
+  have ha : Irrational a := hθh.intCast_mul hk
+  have hphase (n : ℕ) :
+      (k : ℝ) * cubicWeylPhase θ γ δ ((n + 1 + h : ℕ) : ℝ) +
+        -((k : ℝ) * cubicWeylPhase θ γ δ ((n + 1 : ℕ) : ℝ)) =
+        a * ((n + 1 : ℕ) : ℝ) ^ 2 + b * ((n + 1 : ℕ) : ℝ) + c := by
+    calc
+      _ = (k : ℝ) * (cubicWeylPhase θ γ δ (((n + 1 : ℕ) : ℝ) + (h : ℝ)) -
+          cubicWeylPhase θ γ δ ((n + 1 : ℕ) : ℝ)) := by
+        rw [Nat.cast_add]
+        ring
+      _ = _ := by
+        rw [cubicWeylPhase_difference]
+        dsimp [a, b, c]
+        ring
+  simp_rw [z, weylExp_conj, ← weylExp_add, hphase]
+  apply normalized_prefix_tendsto_zero _ (fun N => N - h) ?_ (fun N => Nat.sub_le N h)
+    (irrational_quadratic_weyl_mean ha b c)
+  exact tendsto_atTop_atTop.2 fun m => ⟨m + h, fun N hN => by omega⟩
+
+/-- With a rational cubic coefficient, the quadratic coefficient of every difference is rational.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+theorem rational_cubic_difference_not_irrational (θ : ℚ) (h : ℕ) (k : ℤ) :
+    ¬ Irrational ((k : ℝ) * (3 * (h : ℝ) * (θ : ℝ))) := by
+  intro hi
+  apply hi.ne_rat ((k : ℚ) * (3 * (h : ℚ) * θ))
+  push_cast
+  rfl
+
+/-- On a denominator residue class, the terms from the cubic coefficient are integral
+except for the constant part.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+theorem cubicWeylPhase_rational_residue {θ : ℝ} {q : ℕ} {p : ℤ}
+    (hp : θ * (q : ℝ) = (p : ℝ)) (γ δ : ℝ) (m r : ℕ) :
+    cubicWeylPhase θ γ δ ((q * m + r : ℕ) : ℝ) =
+      ((p * (q : ℤ) ^ 2 * (m : ℤ) ^ 3 + 3 * p * (q : ℤ) * (r : ℤ) * (m : ℤ) ^ 2 +
+        3 * p * (r : ℤ) ^ 2 * (m : ℤ) : ℤ) : ℝ) +
+      (γ * (q : ℝ) ^ 2 * (m : ℝ) ^ 2 +
+        (2 * γ * (q : ℝ) * (r : ℝ) + δ * (q : ℝ)) * (m : ℝ) +
+        cubicWeylPhase θ γ δ (r : ℝ)) := by
+  unfold cubicWeylPhase
+  push_cast
+  rw [← hp]
+  ring
+
+/-- If the cubic coefficient is rational and the quadratic one is irrational,
+every nonzero Weyl mean still tends to zero.
+Math Workspace anchor: h-fb9ea34981d0bde2 -/
+theorem rational_cubic_weyl_mean (θ : ℚ) {γ : ℝ} (hγ : Irrational γ) (δ : ℝ)
+    {k : ℤ} (hk : k ≠ 0) :
+    Tendsto (fun N : ℕ => (N : ℂ)⁻¹ * ∑ n ∈ range N,
+      weylExp ((k : ℝ) * cubicWeylPhase (θ : ℝ) γ δ ((n + 1 : ℕ) : ℝ))) atTop (𝓝 0) := by
+  let q := θ.den
+  have hq : 0 < q := θ.den_pos
+  have hp : (θ : ℝ) * (q : ℝ) = (θ.num : ℝ) := by
+    change (θ : ℝ) * (θ.den : ℝ) = (θ.num : ℝ)
+    exact_mod_cast θ.mul_den_eq_num
+  let a := (k : ℝ) * (γ * (q : ℝ) ^ 2)
+  let b (r : ℕ) := (k : ℝ) * (2 * γ * (q : ℝ) * (r : ℝ) + δ * (q : ℝ))
+  let c (r : ℕ) := (k : ℝ) * cubicWeylPhase (θ : ℝ) γ δ (r : ℝ)
+  have hγq : Irrational (γ * (q : ℝ) ^ 2) := by
+    simpa only [Nat.cast_pow] using hγ.mul_natCast (m := q ^ 2) (pow_ne_zero _ hq.ne')
+  have ha : Irrational a := hγq.intCast_mul hk
+  have hmode (m r : ℕ) :
+      weylExp ((k : ℝ) * cubicWeylPhase (θ : ℝ) γ δ ((q * m + r : ℕ) : ℝ)) =
+        weylExp (a * (m : ℝ) ^ 2 + b r * (m : ℝ) + c r) := by
+    rw [cubicWeylPhase_rational_residue hp, mul_add, weylExp_add, ← Int.cast_mul, weylExp_intCast,
+      one_mul]
+    congr 1
+    dsimp [a, b, c]
+    ring
+  let z (n : ℕ) := weylExp ((k : ℝ) * cubicWeylPhase (θ : ℝ) γ δ ((n + 1 : ℕ) : ℝ))
+  change Tendsto (fun N : ℕ => (N : ℂ)⁻¹ * ∑ n ∈ range N, z n) atTop (𝓝 0)
+  apply interleaved_mean_tendsto_zero hq z (fun n => le_of_eq (weylExp_norm _))
+  intro r _
+  simp_rw [z, Nat.add_assoc, hmode]
+  exact irrational_quadratic_weyl_mean_from_zero ha _ _
+
 end
 
 end MathLibrary.ClassicalNumberTheory
