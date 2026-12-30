@@ -8,6 +8,7 @@
 | 命题 8.2　小圆积分 | 15–22 | 对第七章系数公式取指数 $-1$，得到每个容许正向小圆的积分为 $2\pi i$ 乘留数。复用圆周矩，并核对可去奇点的零留数及二阶极点 $(z-a)^{-2}$ 的零留数。 |
 | 命题 8.6　从全纯因子读出留数 | 66–72 | 将实际商的小圆积分识别为全纯因子的 $m-1$ 次 Taylor 系数。核对因子中心值非零时的精确极点阶，以及 $m=1$ 时给出留数的去心极限。 |
 | 例题 8.7　两个内点和一个外点 | 76–86 | 核对实际有理式的三个简单极点与留数。对三项部分分式应用圆内、圆外的 Cauchy 公式，半径为 2 的整圆积分为 $-\pi i/3$。 |
+| 例题 8.8　正方形内的二阶极点 | 88–93 | 核对 $0$ 在正方形内、$2$ 在外，$0$ 处是二阶极点且留数为 $-1/4$。沿实际四条正向边，原函数的端点差相消，余下 $-1/4$ 倍的倒数积分，得到 $-\pi i/2$。第 93 行含章内解答。 |
 | 例题 8.9　边界极点反例 | 99–111 | 在正向单位圆的实际参数下给出一阶极点两侧的截断积分。右侧实部为 $-\log\sin(\varepsilon/2)$ 并趋于正无穷，左侧实部趋于负无穷。对称截断趋于 $i\pi$，普通单位圆积分不满足可积性。 |
 
 练习 8.1 的题面为第 117–121 行，配答为[题解第 612–627 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。核对 $e^{1/z}$ 和 $(e^{1/z}-1)/z$ 的 Laurent 级数、闭子环域上的一致收敛和无穷多个非零负幂系数。两者在 $0$ 处都为本性奇点，留数分别为 $1$ 和 $0$，任意正半径的正向圆周积分分别为 $2\pi i$ 和 $0$。前者的本性奇点分类复用第六章的 `expReciprocal_essential`，后者由 Laurent 系数排除可去性和有限阶极点。
@@ -22,5 +23,6 @@
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Rational
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Boundary
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Exponential
+lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Square
 python3 verify_sources.py --index source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl
 ```
