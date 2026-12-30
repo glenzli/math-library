@@ -132,6 +132,7 @@
 | --- | --- |
 | 例 7.7 | 在赋予上确界范数的实有限支撑序列空间上，加权坐标读数的算子范数为 `n`，每个固定输入的读数最终为零。调和截断证明空间不完备，单坐标扰动证明闭水平集的内部为空。 |
 | 练习 7.1 | 对可数个非孤立点分别取稠密开补集。应用 Baire 定理得到删除这些点后的稠密性，并推出可数完备度量空间的孤立点稠密。 |
+| 练习 7.2 | 区间平均读数逐点收敛到零点取值，两类泛函的范数均为一。分段仿射试验函数给出差的范数二，而闭单位球上每个输入的误差模严格小于二。 |
 | 练习 7.3 | 复用无穷远处趋零的连续函数空间的完备性。截断误差等于尾部坐标模的上确界，故有限支撑序列稠密。加权读数的算子范数为 `n`，在输入 `xₙ=1/√n` 上读数为 `√n`。 |
 | 练习 7.4 | 逐点收敛和一致有界原理给出共同的算子范数界，极限具有同一界。在非空紧集上用配答给定半径的有限球覆盖控制误差，误差范数的上确界趋于零。 |
 | 练习 7.5 | 算子范数无界时，各整数水平集均闭且内部为空。逐点范数的上确界为正无穷的输入恰好组成这些水平集的补集之交，由 Baire 定理得到稠密性。 |
@@ -166,7 +167,8 @@ lake build +MathLibrary.FunctionalAnalysis.BaireFiniteSupportReadouts
 lake build +MathLibrary.FunctionalAnalysis.PointwiseUnboundedOperatorFamilies
 lake build +MathLibrary.FunctionalAnalysis.PointwiseOperatorLimitsOnCompactSets
 lake build +MathLibrary.FunctionalAnalysis.NullSequenceReadouts
+lake build +MathLibrary.FunctionalAnalysis.IntervalAveragesAndEndpointEvaluation
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十九个原对象，其中三十六题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十个原对象，其中三十七题核对了配套题解。
