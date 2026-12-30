@@ -180,6 +180,14 @@
 
 新模块登记八个公开声明。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 一维半空间深度与中位数区间
+
+第二十批登记第七章例 7.3。[教材例 7.3](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md#71-半空间深度等于一族凸包的交) · [第二十批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/20-line-depth-and-medians.md)
+
+由法向的正负把经过待测点的半空间化为两条闭射线。等权时按下标计数，两侧都计入等于待测点的下标。非降序数据用 `Fin n` 从零开始编号，`k` 和 `k.rev` 对应两个端点的顺序统计量。端点倒置时区域为空，两个不同实数的最大深度为 $1/2$，恰在两点间的闭区间取到。[`LineHalfspaceDepth.lean`](LineHalfspaceDepth.lean)
+
+新模块登记八个公开声明。二十四个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -234,6 +242,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.FarkasPlaneExamples:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.HalfspaceDepthRegion:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SymmetricDepth:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
