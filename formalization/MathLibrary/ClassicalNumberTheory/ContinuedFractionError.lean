@@ -1,6 +1,7 @@
 import MathLibrary.ClassicalNumberTheory.ContinuedFractionBounds
 import MathLibrary.ClassicalNumberTheory.ContinuedFractionExamples
 import Mathlib.Algebra.ContinuedFractions.Computation.ApproximationCorollaries
+import Mathlib.RingTheory.Coprime.Basic
 
 /-! # Signed convergent errors and the continued fraction of negative square root of two -/
 
@@ -243,6 +244,131 @@ theorem negSqrtTwo_convergents_alternate (n : ℕ) :
     let g := GenContFract.of (-√(2 : ℝ))
     g.convs (2 * n) < -√2 ∧ -√2 < g.convs (2 * n + 1) :=
   cf_convergents_alternate irrational_sqrt_two.neg n
+
+/-! ## Continuant recurrence and determinants -/
+
+private theorem cf_not_terminatedAt {x : ℝ} (hx : Irrational x) (n : ℕ) :
+    ¬ (GenContFract.of x).TerminatedAt n := by
+  rw [GenContFract.terminatedAt_iff_s_none, cf_part_quotient hx n]
+  exact Option.some_ne_none _
+
+/-- The initial previous pair and the zeroth numerator and denominator in (13.1).
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_continuants_initial (x : ℝ) :
+    let g := GenContFract.of x
+    g.contsAux 0 = ⟨1, 0⟩ ∧ g.nums 0 = (⌊x⌋ : ℝ) * 1 + 0 ∧
+      g.dens 0 = (⌊x⌋ : ℝ) * 0 + 1 := by
+  simp [zeroth_contAux_eq_one_zero, zeroth_num_eq_h, of_h_eq_floor, zeroth_den_eq_one]
+
+/-- The regular continued fraction recurrence (13.1) for the next numerator and denominator.
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_continuants_step {x : ℝ} (hx : Irrational x) (n : ℕ) :
+    let g := GenContFract.of x
+    let a := (⌊cfCompleteQuotient x (n + 1)⌋ : ℝ)
+    g.nums (n + 1) = a * g.nums n + (g.contsAux n).a ∧
+      g.dens (n + 1) = a * g.dens n + (g.contsAux n).b := by
+  have h := contsAux_recurrence (cf_part_quotient hx n) rfl rfl
+  constructor
+  · simpa only [num_eq_conts_a, nth_cont_eq_succ_nth_contAux, one_mul] using congrArg Pair.a h
+  · simpa only [den_eq_conts_b, nth_cont_eq_succ_nth_contAux, one_mul] using congrArg Pair.b h
+
+/-- The determinant of the current and previous continuants, including index zero.
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_current_previous_determinant {x : ℝ} (hx : Irrational x) (n : ℕ) :
+    let g := GenContFract.of x
+    g.nums n * (g.contsAux n).b - (g.contsAux n).a * g.dens n = (-1 : ℝ) ^ (n + 1) := by
+  let g := GenContFract.of x
+  have hd : (g.contsAux n).a * (g.contsAux (n + 1)).b -
+      (g.contsAux n).b * (g.contsAux (n + 1)).a = (-1 : ℝ) ^ n :=
+    (SimpContFract.of x).determinant_aux (Or.inr (cf_not_terminatedAt hx (n - 1)))
+  change g.nums n * (g.contsAux n).b - (g.contsAux n).a * g.dens n = _
+  rw [num_eq_conts_a, den_eq_conts_b, nth_cont_eq_succ_nth_contAux]
+  calc
+    _ = -((g.contsAux n).a * (g.contsAux (n + 1)).b -
+          (g.contsAux n).b * (g.contsAux (n + 1)).a) := by ring
+    _ = _ := by rw [hd, pow_succ]; ring
+
+private theorem cf_contsAux_integral {x : ℝ} (hx : Irrational x) :
+    ∀ n : ℕ, ∃ p q : ℤ, (GenContFract.of x).contsAux n = ⟨(p : ℝ), (q : ℝ)⟩
+  | 0 => by exact ⟨1, 0, by simpa only [Int.cast_one, Int.cast_zero] using zeroth_contAux_eq_one_zero⟩
+  | 1 => by
+    refine ⟨⌊x⌋, 1, ?_⟩
+    rw [first_contAux_eq_h_one, of_h_eq_floor, Int.cast_one]
+  | n + 2 => by
+    obtain ⟨p₀, q₀, h₀⟩ := cf_contsAux_integral hx n
+    obtain ⟨p₁, q₁, h₁⟩ := cf_contsAux_integral hx (n + 1)
+    let a := ⌊cfCompleteQuotient x (n + 1)⌋
+    refine ⟨a * p₁ + p₀, a * q₁ + q₀, ?_⟩
+    simpa only [a, Int.cast_mul, Int.cast_add, one_mul] using
+      contsAux_recurrence (cf_part_quotient hx n) h₀ h₁
+
+/-- Proposition 13.1. The integer continuants of an irrational input have no common factor
+and their denominator is positive.
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_convergent_in_lowest_terms {x : ℝ} (hx : Irrational x) (n : ℕ) :
+    let g := GenContFract.of x
+    ∃ p q : ℤ, g.nums n = (p : ℝ) ∧ g.dens n = (q : ℝ) ∧
+      IsCoprime p q ∧ 0 < q ∧ g.convs n = (p : ℝ) / (q : ℝ) := by
+  let g := GenContFract.of x
+  obtain ⟨p₀, q₀, h₀⟩ := cf_contsAux_integral hx n
+  obtain ⟨p, q, h⟩ := cf_contsAux_integral hx (n + 1)
+  have hp : g.nums n = (p : ℝ) := by rw [num_eq_conts_a, nth_cont_eq_succ_nth_contAux, h]
+  have hq : g.dens n = (q : ℝ) := by rw [den_eq_conts_b, nth_cont_eq_succ_nth_contAux, h]
+  have hqpos : 0 < q := by
+    exact_mod_cast (show (0 : ℝ) < (q : ℝ) from hq ▸ cf_den_pos hx n)
+  refine ⟨p, q, hp, hq, ?_, hqpos, ?_⟩
+  · have hd := cf_current_previous_determinant hx n
+    dsimp only at hd
+    rw [hp, hq, h₀] at hd
+    have hd_int : p * q₀ - p₀ * q = (-1 : ℤ) ^ (n + 1) := by
+      change (p : ℝ) * (q₀ : ℝ) - (p₀ : ℝ) * (q : ℝ) = (-1 : ℝ) ^ (n + 1) at hd
+      exact_mod_cast hd
+    let s : ℤ := (-1 : ℤ) ^ (n + 1)
+    refine ⟨s * q₀, -(s * p₀), ?_⟩
+    calc
+      _ = s * (p * q₀ - p₀ * q) := by ring
+      _ = s * s := by rw [hd_int]
+      _ = 1 := by
+        dsimp only [s]
+        rw [← pow_add, show n + 1 + (n + 1) = 2 * (n + 1) by omega, pow_mul]
+        norm_num
+  · change g.nums n / g.dens n = (p : ℝ) / (q : ℝ)
+    rw [hp, hq]
+
+/-- The first denominator is one and the next is at least one.
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_initial_denominators {x : ℝ} (hx : Irrational x) :
+    (GenContFract.of x).dens 0 = 1 ∧ 1 ≤ (GenContFract.of x).dens 1 := by
+  refine ⟨zeroth_den_eq_one, ?_⟩
+  simpa using irrational_cf_fib_le_den hx 1
+
+/-- The denominators of the convergents to an irrational real tend to infinity.
+Math Workspace anchor: h-0ba31924371b8c2b -/
+theorem cf_denominators_tendsto_atTop {x : ℝ} (hx : Irrational x) :
+    Tendsto (GenContFract.of x).dens atTop atTop := by
+  refine tendsto_atTop_atTop.mpr fun r => ?_
+  obtain ⟨N, hN⟩ := exists_nat_gt r
+  refine ⟨max N 5, fun n hn => ?_⟩
+  have h₅ : 5 ≤ n + 1 := by
+    have h : 5 ≤ n := (le_max_right N 5).trans hn
+    omega
+  have hnf : N ≤ Nat.fib (n + 1) :=
+    ((le_max_left N 5).trans hn).trans ((Nat.le_succ _).trans (Nat.le_fib_self h₅))
+  exact hN.le.trans ((by exact_mod_cast hnf : (N : ℝ) ≤ (Nat.fib (n + 1) : ℝ)).trans
+    (irrational_cf_fib_le_den hx n))
+
+/-- The distance between adjacent convergents is the reciprocal of their denominator product.
+Math Workspace anchor: h-34719042fc1e1968 -/
+theorem cf_adjacent_convergent_distance {x : ℝ} (hx : Irrational x) (n : ℕ) :
+    let g := GenContFract.of x
+    |g.convs n - g.convs (n + 1)| = 1 / (g.dens n * g.dens (n + 1)) := by
+  let g := GenContFract.of x
+  have hd : g.nums n * g.dens (n + 1) - g.dens n * g.nums (n + 1) = (-1 : ℝ) ^ (n + 1) :=
+    (SimpContFract.of x).determinant (cf_not_terminatedAt hx n)
+  change |g.convs n - g.convs (n + 1)| = 1 / (g.dens n * g.dens (n + 1))
+  rw [GenContFract.convs, GenContFract.convs,
+    div_sub_div _ _ (cf_den_pos hx n).ne' (cf_den_pos hx (n + 1)).ne', hd,
+    abs_div, abs_neg_one_pow, abs_of_pos (mul_pos (cf_den_pos hx n) (cf_den_pos hx (n + 1)))]
 
 end
 

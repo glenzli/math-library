@@ -354,3 +354,15 @@ cd formalization
 lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionError
 python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-error.jsonl
 ```
+
+### 第十三章命题 13.1 与相邻渐近分数的间距
+
+命题 13.1 沿用 Mathlib 的直接有限求值与渐近分数递推的等价，并核对教材下标下的初值、递推与行列式符号。递推所得的分子和分母是整数。行列式给出整数 Bézout 系数，故正分母的表示已约成最简。分母首项为一，第二项至少为一，随后严格增长并趋于无限。第 13.2 节的相邻间距公式由同一个行列式得到，距离恰为 \(1/(q_jq_{j+1})\)。 [Lean 模块](ContinuedFractionError.lean) · [原文](../../../books/classical-number-theory/13_continued_fractions_convergents_and_cylinder_intervals.md) · [来源索引](../../source-anchors/book-classical-number-theory/continued-fraction-recurrence.jsonl) · [锚文稿](../../source-anchors/book-classical-number-theory/appendix-j-continued-fraction-recurrence.md)
+
+本批新证两个正文对象。教材固定于 `83557766cc91383beb8d514e1de88083b5494b33`，与核对的主分支 `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a` 中的原文字节一致。工具链为 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。
+
+```sh
+cd formalization
+lake build MathLibrary.ClassicalNumberTheory.ContinuedFractionError
+python3 verify_sources.py --index source-anchors/book-classical-number-theory/continued-fraction-recurrence.jsonl
+```
