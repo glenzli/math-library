@@ -14,6 +14,8 @@
 | 第六章的确定性策略树与折扣成本区间宽度定义 | 2 | 0 | 0 |
 | 第七章的全部 8 个编号对象 | 8 | 0 | 0 |
 | 第七章的折扣占用量与原对偶可行性、目标定义 | 2 | 0 | 0 |
+| 第八章的有限相对熵与 Gibbs 分布、正则 Bellman 更新定义 | 2 | 0 | 0 |
+| 第八章的变分恒等式（8.1）及唯一极小分布 | 1 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -117,6 +119,12 @@
 
 全支撑的初始分布使可行占用的每一行都有正总量。零对偶差额使最优表的正占用格只落在 Bellman 取小动作上，按行恢复的平稳随机规则因而在所有起点达到最优值。对于两个互不转移的状态，始终在第二态选成本一的自循环，从第一态出发仍达到最优成本零，从第二态出发则严格劣于零成本自循环。 [DiscountedOccupationSupport.lean](DiscountedOccupationSupport.lean)
 
+## 第八章　相对熵正则 Bellman 更新
+
+核对全支撑基准下的有限相对熵、指数倾斜的归一化分布、式（8.1）的变分恒等式及式（8.2）的正则 Bellman 更新。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
+
+逐项严格对数界复用 Mathlib。结合有限概率归一化，得到相对熵非负且仅在两分布相同时为零，涵盖动作分布的零质量项。对数展开得到 Gibbs 变分恒等式和唯一取小规则。将真实阶段成本和折扣后的转移期望代入候选向量，得到正则 Bellman 更新的对数配分式和逐状态取小分布。 [EntropyRegularizedBellman.lean](EntropyRegularizedBellman.lean)
+
 ## 复核
 
 在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
@@ -135,5 +143,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefObservationVal
 lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefGridExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationExamples.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationSupport.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedBellman.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
