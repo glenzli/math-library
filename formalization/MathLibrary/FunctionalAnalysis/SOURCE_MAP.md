@@ -132,6 +132,7 @@
 | --- | --- |
 | 例 7.7 | 在赋予上确界范数的实有限支撑序列空间上，加权坐标读数的算子范数为 `n`，每个固定输入的读数最终为零。调和截断证明空间不完备，单坐标扰动证明闭水平集的内部为空。 |
 | 练习 7.1 | 对可数个非孤立点分别取稠密开补集。应用 Baire 定理得到删除这些点后的稠密性，并推出可数完备度量空间的孤立点稠密。 |
+| 练习 7.5 | 算子范数无界时，各整数水平集均闭且内部为空。逐点范数的上确界为正无穷的输入恰好组成这些水平集的补集之交，由 Baire 定理得到稠密性。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -160,7 +161,8 @@ lake build +MathLibrary.FunctionalAnalysis.HilbertProjectionExamples
 lake build +MathLibrary.FunctionalAnalysis.RieszRepresentationExamples
 lake build +MathLibrary.FunctionalAnalysis.CoerciveVariationalEquations
 lake build +MathLibrary.FunctionalAnalysis.BaireFiniteSupportReadouts
+lake build +MathLibrary.FunctionalAnalysis.PointwiseUnboundedOperatorFamilies
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十六个原对象，其中三十三题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖七十七个原对象，其中三十四题核对了配套题解。
