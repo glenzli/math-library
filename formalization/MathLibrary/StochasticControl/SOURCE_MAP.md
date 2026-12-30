@@ -1,0 +1,166 @@
+# 《随机控制》Lean 核对
+
+教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
+
+| 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
+| --- | ---: | ---: | ---: |
+| 第一章的 10 个编号对象 | 10 | 0 | 0 |
+| 第二章的 10 个编号对象及截断尾界、折扣算子 | 12 | 0 | 0 |
+| 第三章的期望账本及全部 10 个编号对象 | 11 | 0 | 0 |
+| 第四章的平均成本定义及全部 10 个编号对象 | 11 | 0 | 0 |
+| 第五章的全部 8 个编号对象 | 8 | 0 | 0 |
+| 第五章的有限后验模型和有限步条件成本定义 | 2 | 0 | 0 |
+| 第六章的全部 9 个编号对象与正文式（6.5） | 10 | 0 | 0 |
+| 第六章的确定性策略树与折扣成本区间宽度定义 | 2 | 0 | 0 |
+| 第七章的全部 8 个编号对象 | 8 | 0 | 0 |
+| 第七章的折扣占用量与原对偶可行性、目标定义 | 2 | 0 | 0 |
+| 第八章的有限相对熵与 Gibbs 分布、正则 Bellman 更新定义 | 2 | 0 | 0 |
+| 第八章的变分恒等式（8.1）及唯一极小分布 | 1 | 0 | 0 |
+| 第八章的收缩与最优性命题 8.1、价值界（8.3） | 2 | 0 | 0 |
+| 第八章的平稳归一化正则成本定义 | 1 | 0 | 0 |
+| 第八章的加权相对熵差额（8.4）与一状态例 | 2 | 0 | 0 |
+| 第八章的练习 8.1 至 8.5 | 5 | 0 | 0 |
+
+## 第一章　有限期模型
+
+核对本章全部编号对象与五份题解。 [正文](../../../books/stochastic-control/01_introduction_to_stochastic_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第一章) · [来源锚](../../source-anchors/book-stochastic-control/01-finite-horizon.md)
+
+用阶段列表表示时变转移和动作集，列表的任意后缀表示从对应时刻出发。策略树为每个可行动作与下一状态保留各自的后续策略。对记录概率展开动作和转移的乘积，核对总质量、动作边缘、给定正质量历史和动作的条件转移，以及累计成本的期望。空阶段列表对应终端，策略仍可在零概率历史上指定规则。 [FiniteHorizon.lean](FiniteHorizon.lean)
+
+每一步的最小值由有限非空动作集取得。任意逐步取到最小值的确定性 Markov 表，在所有状态和阶段的起点都达到最优价值。累积 Bellman 差的期望给出任意历史策略的最优性差值，只在可达历史的正概率动作上要求差值为零。 [FiniteHorizon.lean](FiniteHorizon.lean)
+
+维护模型核对迟修规则、各轮价值、直接期望账本、首轮费用阈值、事先混合与反馈的比较，以及改动不可达历史的后果。 [Maintenance.lean](Maintenance.lean)
+
+公平位例子通过动作与随机位的联合质量核对观察顺序改变后的条件概率，并分别求出两个信息条件下的最优成本。读数练习构造保留初始位的两坐标状态，核对重置与末轮的点质量转移，并用两段正概率历史排除仅依赖当前读数的转移行。对每个记忆策略都计算实际期望，对仅用当前读数的策略给出任意混合概率的实现和统一的最优值。 [Information.lean](Information.lean)
+
+可数动作练习用自然数从零起计，动作费用为相应的正整数倒数。概率总和与费用期望用非负部分和的最小上界表示，有限部分的期望均以一为上界。正质量原子给出严格正的期望费用，指定分母则给出任意精度的确定性近似。 [CountableActions.lean](CountableActions.lean)
+
+## 第二章　折扣模型
+
+核对本章全部编号对象、五份配对题解及截断尾界与折扣 Bellman 算子。 [正文](../../../books/stochastic-control/02_discounted_infinite_horizon_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第二章) · [来源锚](../../source-anchors/book-stochastic-control/02-discounted-control.md)
+
+使用有限最大范数验证两个算子的收缩界。存在性由保序算子在有界盒内的次解取逐坐标上确界得到，收缩给出唯一性、迭代收敛和余差证书。 [DiscountedBellman.lean](DiscountedBellman.lean)
+
+任意历史策略由每段已观察历史上的动作分布给出，折扣截断用第一章的有限记录期望实现。较长记录投影到前缀后的分布与短记录相同。对实际截断序列证明一致尾界，再由终端试算值和尾界消去剩余项，验证所有历史策略的下界、平稳表的同时最优性和近似贪心损失。 [DiscountedPolicies.lean](DiscountedPolicies.lean)
+
+两个一状态模型分别核对余差证书的精确性，以及折扣为一时不动点存在性和唯一性的失效。 [DiscountedExamples.lean](DiscountedExamples.lean)
+
+抬高运行费用时，用可逆的历史映射对应所有策略。核对逐策略的无限成本平移、最优策略集合、Bellman 不动点及各状态的最小动作。 [DiscountedCostShift.lean](DiscountedCostShift.lean)
+
+无限期维护模型中，好设备唯一的动作免费运行，坏设备可以等待或维修。一般故障率和折扣下的维修阈值、两支价值与边界情形均由实际 Bellman 方程验证，并专门核对算例给出的阈值三。 [DiscountedMaintenance.lean](DiscountedMaintenance.lean)
+
+三状态模型核对零续值贪心规则的实际成本十、真正的最优成本二，以及任意起始混合的成本公式。 [DiscountedGreedyExample.lean](DiscountedGreedyExample.lean)
+
+## 第三章　平均成本和 Poisson 方程
+
+本章已核对固定规则的期望账本、引理 3.1、定理 3.2、例 3.3、推论 3.4、命题 3.5，以及练习 3.1 至 3.5 与配对题解。 [正文](../../../books/stochastic-control/03_average_cost_poisson_equation.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第三章) · [来源锚](../../source-anchors/book-stochastic-control/03-poisson-equation.md)
+
+真实有限转移核用非负、归一化的概率行表示。转移幂为实际有限步分布，固定平稳随机规则混合动作行后得到链，状态成本账本与原动作成本的期望一致。 [FiniteChain.lean](FiniteChain.lean)
+
+最大值沿正概率转移幂传播，给出常数的调和核。在指定参考状态的值上加上常数校正后，Poisson 映射成为有限维线性等价。由其逆构造正的平均成本泛函，核对平稳概率的存在、唯一及逐态正性。相对值的两种规范化、有限期账本恒等式、跨度误差界与期望平均收敛均有独立声明。 [PoissonEquation.lean](PoissonEquation.lean)
+
+周期算例核对余账振荡与期望平均收敛可同时发生。练习 3.1 核对两步转移概率、端点余账和直接期望，练习 3.3 核对仿射费用和势差项的实际作用。 [PoissonExamples.lean](PoissonExamples.lean)
+
+把有限转移行转换为概率测度，用 Ionescu–Tulcea 构造从任意初态开始的无限路径律。给定完整历史的条件期望和路径端点式给出 Poisson 鞅。用增量正交得到二阶矩界，经平方子列上的 Chebyshev 与 Borel–Cantelli，再以有界增量补齐整个序列，核对推论 3.4 的逐起点几乎必然收敛。 [MarkovPath.lean](MarkovPath.lean) · [MarkovPathAverage.lean](MarkovPathAverage.lean)
+
+用唯一动作的策略实现固定链的折扣期望，并逐项核对有限折扣和。命题 3.5 对中心化相对值再求一次 Poisson 解，由精确折扣恒等式得到随 $1-\beta$ 线性衰减的统一误差界。三个极限同时对所有状态及参考状态成立。 [MarkovDiscountLimit.lean](MarkovDiscountLimit.lean)
+
+练习 3.2 从实际三状态循环核计算三个余类的期望余账，按三个阶段一组求出折扣级数的闭式。练习 3.4 验证从三个起点出发的期望平均。以第一次转移的两点概率空间表示从瞬态起点出发的整条路径，逐路径求极限并计算其分布。分别在两个吸收态处使用 Poisson 方程排除共同常数。 [MarkovAverageExamples.lean](MarkovAverageExamples.lean)
+
+练习 3.5 在实际路径测度下验证任意有限组正时刻状态的乘积分布。核对平均的精确期望和 Mathlib 方差，独立用相对值的端点公式复核期望，并证明标准差乘以轮数的平方根趋于二。 [FairChainVariance.lean](FairChainVariance.lean)
+
+## 第四章　平均 Bellman 方程和跨度收缩
+
+已核对平均期望成本及 Bellman 方程、命题 4.1、引理 4.2、定理 4.3、例 4.4、命题 4.5，以及五道练习和配对题解。 [正文](../../../books/stochastic-control/04_average_bellman_span_contraction.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第四章) · [来源锚](../../source-anchors/book-stochastic-control/04-relative-value-iteration.md)
+
+令折扣因子为一的有限历史期望与实际无折扣总成本相等。任意随机历史策略满足下端点证书，支持在最小动作上的策略还满足上端点证书。平均 Bellman 方程给出每个起点的最优值，以及贪心表的实际期望平均极限。 [AverageBellman.lean](AverageBellman.lean)
+
+共同小化给出非负余行和统一的期望区间，取有限最小值后保留该区间，从而控制 Bellman 差的跨度。参考状态归零后，跨度与最大范数相互控制。对某个有限次迭代应用最大范数下的收缩映射定理，得到原相对 Bellman 算子的唯一归零不动点。精确迭代误差、试算余差界、贪心损失以及式（4.5）的折扣偏差均逐项验证。 [SpanBellman.lean](SpanBellman.lean) · [RelativeValueIteration.lean](RelativeValueIteration.lean)
+
+相同转移行的算例从任意初值一步达到精确解，并核对偏差 $(0,-3)$ 与平均值 $-1/4$。确定性交换的两态算例验证公共小化不成立、归零解为 $(0,1)$，以及零初值迭代在两个向量之间交替。 [RelativeValueExamples.lean](RelativeValueExamples.lean)
+
+对两态参数模型验证逐行小化、平均成本阈值 $10/3$、各固定动作表的实际期望平均以及全历史策略中的最优值。取 $k=3$，核对首轮试算的余差区间、跨度证书与精确误差，并由最优折扣方程得出阈值 $4/5$、半折扣价值向量与归一化极限。对三态模型逐行核对原转移概率，验证候选表的归零偏差、最小动作及从每个起点的最优值。 [FiniteAverageNumerical.lean](FiniteAverageNumerical.lean)
+
+## 第五章　有限隐藏状态的后验更新
+
+已核对两个定义、命题 5.1、定理 5.2、例 5.3，以及五道练习和配对题解。 [正文](../../../books/stochastic-control/05_partial_observation_and_belief_state.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第五章) · [来源锚](../../source-anchors/book-stochastic-control/05-posterior-belief.md)
+
+随机动作律以公开历史为输入。乘上实际联合转移行并对先前隐藏状态求和，得到下一隐藏状态和扩展公开历史的联合质量；对整个历史空间求和得到一。给定正概率的历史和动作，动作质量因子约去，得到真实观测条件概率。支持上的正概率扩展历史由 Bayes 更新给出，而按观测概率平均的后验还原预测边缘。 [BeliefKernel.lean](BeliefKernel.lean)
+
+有限策略树根据已发生的动作和观测继续分支。用同一联合转移行计算完整路径质量及有限折扣期望，核对期望续接项中的观测权重。两态完美观测例中，只改变零概率分支下的规则时，完整路径分布和期望成本均相同。 [BeliefPolicyCost.lean](BeliefPolicyCost.lean) · [BeliefExamples.lean](BeliefExamples.lean)
+
+在三态例中，两条从正侧逼近的先验路径给出不同的后验极限。概率向量与标准紧单纯形同胚。用连续续接值的统一界控制加权项，并证明它在观测概率为零处连续取零。两态预测例中的观测概率、后验和边缘还原均由实际联合概率行算出。 [BeliefContinuity.lean](BeliefContinuity.lean) · [BeliefExamples.lean](BeliefExamples.lean)
+
+路径账本逐项计入当前状态的实际成本与末端折扣。对实际路径分布取均值，得到策略树的期望递推。Bellman 值是所有随机观察历史策略中的最小值，并由按先验选择有限序列中第一个最小动作的确定规则达到。给定正概率历史的实际最优条件成本只取决于信念和剩余时域。续接项在零质量分支连续取零，逐层最小值连续，按固定顺序选动作是可测的。 [BeliefTraceLedger.lean](BeliefTraceLedger.lean) · [BeliefBellman.lean](BeliefBellman.lean)
+
+粗核对映到同一粗观测的联合质量求和。细策略逐层套用观测映射并执行给定粗策略，完整的状态、动作和粗观测路径分布保持一致，因此期望成本相等。常数粗化的两态例中，细模型和粗模型的最优值分别是 $1/3$ 和 $1$。噪声观测、零费用精确观测和收费比较均在实际联合概率行与两步最优值上核对。 [BeliefCoarsening.lean](BeliefCoarsening.lean) · [BeliefObservationValue.lean](BeliefObservationValue.lean)
+
+## 第六章　策略树、成本下包络与网格误差
+
+已核对本章全部 9 个编号对象、五份配对题解、三个定义和正文式（6.5）。其中有限总变差定义为本地精确复用。 [正文](../../../books/stochastic-control/06_policy_trees_alpha_vectors_and_belief_error.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第六章) · [来源锚](../../source-anchors/book-stochastic-control/06-alpha-vectors.md)
+
+每个确定树通过其实际期望得到状态成本向量。按根动作和逐观测子向量生成下一层的有限向量集，并核对基数上界。逐状态期望与贝叶斯加权一致，有限下包络等于所有随机观察历史策略的最优值。各最小区域是单纯形与有限个线性半空间的交，值在其中等于同一条线性函数。最大化约定对应上包络。 [BeliefAlpha.lean](BeliefAlpha.lean)
+
+剪去单个向量的条件由紧单纯形上达到的最大间隔给出。负或零间隔时，移除该项保持每个先验的原值。正间隔给出该项严格优于所有剩余向量的先验。练习 6.2 的两个常数候选分别给出 $-1/5$ 和 $1/5$ 的精确间隔。 [BeliefPruning.lean](BeliefPruning.lean)
+
+不改变隐藏状态的观测在期望上保持先验，有限下包络给出 Jensen 比较。所有支持上的后验共享最小区域时，两边取等。两态算例直接计算实际两步树的四个有观测向量与两个无观测向量，核对费用 $1/8$ 时的严格区间 $(3/20,5/12)$ 和两端平局。 [BeliefAlphaExamples.lean](BeliefAlphaExamples.lean)
+
+所有树的真实折扣期望落在统一成本区间内。复用有限信念差的正、负质量公式，将区间宽度乘总变差得到值函数的统一界。两态状态保持模型在任意两张不同先验上取等。对保持状态的读数，将这一界按观测概率取期望，得到信息节省的上界及确定收费的排除判据。 [TotalVariation.lean](../StochasticProcesses/TotalVariation.lean) · [BeliefVariation.lean](BeliefVariation.lean)
+
+网格投影保持网格点；Bellman 算子对统一误差的放大因子至多为折扣。逐层比较投影前后的精确值和前一轮的近似表，得到全单纯形上的误差递推与式（6.6）。双态六点网格按最近点舍入，等距时取较大网格点。前两步值表误差分别至多为 $2/5$ 和 $7/10$。另一个满足相同区间的抽象双态模型中，按投影后的值选动作会反转排序，实际执行损失严格超过 $7/10$。 [BeliefGrid.lean](BeliefGrid.lean) · [BeliefGridExamples.lean](BeliefGridExamples.lean)
+
+## 第七章　折扣占用与流平衡
+
+核对定理 7.1、7.2，例题 7.3，练习 7.1 至 7.5 与五份配对题解。另索引几何观测给出的占用量定义，以及原问题和对偶的可行性与目标定义。 [正文](../../../books/stochastic-control/07_discounted_occupations_and_linear_programming.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第七章) · [来源锚](../../source-anchors/book-stochastic-control/07-discounted-occupations.md)
+
+用完整历史策略的实际逐时状态—动作联合律定义占用量。对转移流递推作归一化几何加权，分离时刻零得到前向流平衡，再用随机核转置的 ℓ¹ 非扩张性证明逆构造。平稳随机规则逐格复现原表；成本与真实无限折扣期望按 $1-\beta$ 归一。 [DiscountedOccupation.lean](DiscountedOccupation.lean)
+
+流方程与价值向量配对，得到原成本减对偶值等于占用加权的 Bellman 松弛。实际确定贪心策略和 Bellman 不动点取得相同的最优目标，任意可行搭配的差额上界该表的成本损失。按统一残差下移价值后得到可行向量和精确下界。 [DiscountedOccupationDual.lean](DiscountedOccupationDual.lean)
+
+对于书中的两态过程，形式化求出两条真实策略的占用表、成本及对偶差额。把吸收状态成本从三改成二，逐格验证零松弛，由此核对任意平稳混合的最优性。 [DiscountedOccupationExamples.lean](DiscountedOccupationExamples.lean)
+
+先留一轮再移动的真实逐时联合律在时刻零、时刻一和之后分别集中于三个可行格。用折扣尾和及平稳规则的流平衡独立算出同表，两条规则的归一化成本均为 $5/4$。整段混合按同一个初始选择器混合两条真实逐时联合律，折扣占用与该有限混合交换。在几何时间观测到首状态时，两条规则的条件权重均为 $1/2$，相同概率的平稳规则复现该表。用初始选择概率逐轮重抽会产生不同的占用量。 [DiscountedOccupationExamples.lean](DiscountedOccupationExamples.lean)
+
+全支撑的初始分布使可行占用的每一行都有正总量。零对偶差额使最优表的正占用格只落在 Bellman 取小动作上，按行恢复的平稳随机规则因而在所有起点达到最优值。对于两个互不转移的状态，始终在第二态选成本一的自循环，从第一态出发仍达到最优成本零，从第二态出发则严格劣于零成本自循环。 [DiscountedOccupationSupport.lean](DiscountedOccupationSupport.lean)
+
+## 第八章　相对熵正则 Bellman 更新
+
+核对全支撑基准下的有限相对熵与 Gibbs 分布、式（8.1）和（8.2）、命题 8.1、温度界（8.3）、平稳策略的归一化正则成本、差额（8.4）、一状态例，以及练习 8.1 至 8.5 和五份配对题解。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第八章) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
+
+逐项严格对数界复用 Mathlib。结合有限概率归一化，得到相对熵非负且仅在两分布相同时为零，涵盖动作分布的零质量项。对数展开得到 Gibbs 变分恒等式和唯一取小规则。将真实阶段成本和折扣后的转移期望代入候选向量，得到正则 Bellman 更新的对数配分式和逐状态取小分布。 [EntropyRegularizedBellman.lean](EntropyRegularizedBellman.lean)
+
+任意动作分布保留同一相对熵代价，比较两次 Bellman 更新便得到折扣收缩和唯一不动点。以真实有限历史路径律求每轮条件成本和正则代价的期望，借助有限基准最小正权证明折扣级数收敛。有限期末项抵消后的值给出全部历史策略的成本下界，Gibbs 平稳策略从每个起点取等。比较软、硬一步更新并取有限状态上的最大有符号差，得到线性的值函数温度界及正侧的零温极限。 [EntropyRegularizedControl.lean](EntropyRegularizedControl.lean)
+
+平稳归一化成本使用实际折扣占用加权动作成本与状态相对熵，等于从给定先验出发的真实正则折扣期望乘以 $1-\beta$。将流平衡差额按被核验策略的状态占用整理，得到其动作分布相对 Gibbs 规则的加权相对熵。正占用的状态达到最优恰在动作分布一致时，先验全支撑时逐状态一致。 [EntropyRegularizedOccupation.lean](EntropyRegularizedOccupation.lean)
+
+在均匀基准的一状态两动作例中，以共同的折扣延续因子化简配分函数，得到真实不动点和高成本动作概率。该概率在温度从正侧趋零时趋零。正则最优值严格为正，硬最优值为零。始终选择免费动作仍有正的相对熵费用。 [EntropyRegularizedExamples.lean](EntropyRegularizedExamples.lean)
+
+对非均匀基准的一状态问题，验证两项最优权重、真实正则价值以及 $v_\tau/\tau$ 的零温正侧极限。高温时用 Mathlib 的指数二次余差和对数夹逼核对概率、价值以及基准策略的实际折扣账。确定只选免费动作时，用式（8.4）和两项归一化成本直接相减得到同一非负差额。 [EntropyTemperatureExercises.lean](EntropyTemperatureExercises.lean)
+
+零基准权重的反例采用扩展非负代价。沿支持路径首次给免费动作正概率的规则付出无穷折扣成本，沿该路径始终选成本一的动作才有有限成本，其正则最优值为 $1/(1-\beta)$。三态模型核对初始两动作的硬并列，通过实际正则不动点证明从正温侧趋零时，到 $B$ 的 Gibbs 概率趋于 $1/3$，而除以温度的延续成本差趋于 $\log 2$。 [EntropySupportExercises.lean](EntropySupportExercises.lean)
+
+## 复核
+
+在 `formalization/` 中使用 Lean `4.29.1` 与清单固定的 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`，只构建本批模块并重放来源和传递公理检查。
+
+```sh
+lake build MathLibrary/StochasticControl/FiniteHorizon.lean \
+  MathLibrary/StochasticControl/Maintenance.lean MathLibrary/StochasticControl/Information.lean \
+  MathLibrary/StochasticControl/CountableActions.lean
+lake --wfail build MathLibrary/StochasticControl/DiscountedGreedyExample.lean
+lake --wfail build MathLibrary/StochasticControl/PoissonExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/MarkovAverageExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/FairChainVariance.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/RelativeValueExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/FiniteAverageNumerical.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefObservationValue.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/BeliefGridExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupationSupport.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedBellman.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedControl.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyTemperatureExercises.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropySupportExercises.lean
+python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
+```
