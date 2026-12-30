@@ -1,0 +1,3 @@
+# #h-6bfac7db316dd84d 高斯整数Bézout和唯一因子分解
+
+定理 #h-673438aae095ff52。固定Mathlib的GaussianInt具备实际EuclideanDomain、WfDvdMonoid、UniqueFactorizationMonoid结构。标准 gcd_dvd_left/right、dvd_gcd、gcd_eq_zero_iff、gcd_eq_gcd_ab及相互整除蕴含Associated精确对应非零gcd、Bézout与唯一性。标准WfDvdMonoid.not_unit_iff_exists_factors_eq给非零非单位的真实不可约非空多重集（乘积恰等于原元素）；UniqueFactorizationMonoid.factors_unique给Multiset.Rel Associated，即含重数、忽略次序、允许逐个相伴的唯一性，另由irreducible_iff_prime得到不可约即素。无需重复正式证明。
