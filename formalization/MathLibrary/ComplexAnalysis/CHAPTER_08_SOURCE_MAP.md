@@ -1,0 +1,16 @@
+# 《复分析》第八章的留数与小圆积分
+
+本批据教材修订 `83557766cc91383beb8d514e1de88083b5494b33` 的[第八章原文](../../../books/complex-analysis/08_residue_theorem_and_contour_examples.md)的原始字节定位。整章 SHA-256 为 `ff8ac8681f9bb9179887486ea870e4d8224ea9a58fc8e702ca8e190c2babff09`。逐对象散列、公理和声明见[来源索引](../../source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl)，稳定标识见[锚文稿](../../source-anchors/book-complex-analysis/08-residue-theorem-and-contour-examples.md)。
+
+| 正文 | 原文行 | Lean 核对 |
+| --- | --- | --- |
+| 定义 8.1　留数 | 9–13 | 从任意正半径去心圆盘的 Laurent 表示取 $c_{-1}$。在公共小圆比较系数，核对半径选择无关，且只需在去心圆盘上比较函数值。 |
+| 命题 8.2　小圆积分 | 15–22 | 对第七章系数公式取指数 $-1$，得到每个容许正向小圆的积分为 $2\pi i$ 乘留数。复用圆周矩，并核对可去奇点的零留数及二阶极点 $(z-a)^{-2}$ 的零留数。 |
+| 命题 8.6　从全纯因子读出留数 | 66–72 | 将实际商的小圆积分识别为全纯因子的 $m-1$ 次 Taylor 系数。核对因子中心值非零时的精确极点阶，以及 $m=1$ 时给出留数的去心极限。 |
+
+本批包括一个定义和两个正文命题。正文对象没有配对题解。固定 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 可复核。
+
+```sh
+lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Residue
+python3 verify_sources.py --index source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl
+```
