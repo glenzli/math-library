@@ -293,6 +293,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.SingularPrism:olean
 ```
 
+## 第五章单点、可缩空间与穿孔平面
+
+`pointSimplex_unique` 核验每阶奇异单纯形的唯一性。`pointChainIso` 将单点的实际奇异链复形同构到每阶都是 $\mathbb Z$ 的链复形，`pointModel_differential` 计算正偶数阶的微分为恒等、奇数阶的微分为零。`pointZeroHomology` 与 `pointPositiveHomology` 给出同调计算。`homologyIsoOfEquivalence` 使用棱柱同伦不变性传递此计算，得到可缩空间的 $H_0\cong\mathbb Z$ 和 $H_n=0$（$n>0$）。 [章节原文](../../../books/algebraic-topology/05_singular_homology.md#53-棱柱把同伦变成链等式) [稳定锚稿](../../source-anchors/book-algebraic-topology/26-singular-homology-examples.md)
+
+`circleProjection` 使用径向投影 $x\mapsto x/\lVert x\rVert$。`circleDeformation` 对 $t\in[0,1]$ 使用正系数 $1-t+t/\lVert x\rVert$，沿途避开原点并固定单位圆。`planeCircleHomologyIso` 给出两空间每一阶的整数奇异同调同构。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.SingularHomologyExamples:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
