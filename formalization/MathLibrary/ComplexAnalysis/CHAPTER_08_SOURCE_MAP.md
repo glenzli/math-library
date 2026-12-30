@@ -10,6 +10,8 @@
 | 例题 8.7　两个内点和一个外点 | 76–86 | 核对实际有理式的三个简单极点与留数。对三项部分分式应用圆内、圆外的 Cauchy 公式，半径为 2 的整圆积分为 $-\pi i/3$。 |
 | 例题 8.9　边界极点反例 | 99–111 | 在正向单位圆的实际参数下给出一阶极点两侧的截断积分。右侧实部为 $-\log\sin(\varepsilon/2)$ 并趋于正无穷，左侧实部趋于负无穷。对称截断趋于 $i\pi$，普通单位圆积分不满足可积性。 |
 
+练习 8.1 的题面为第 117–121 行，配答为[题解第 612–627 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。核对 $e^{1/z}$ 和 $(e^{1/z}-1)/z$ 的 Laurent 级数、闭子环域上的一致收敛和无穷多个非零负幂系数。两者在 $0$ 处都为本性奇点，留数分别为 $1$ 和 $0$，任意正半径的正向圆周积分分别为 $2\pi i$ 和 $0$。前者的本性奇点分类复用第六章的 `expReciprocal_essential`，后者由 Laurent 系数排除可去性和有限阶极点。
+
 练习 8.2 的题面为第 123–131 行，配答为[题解第 629–650 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。题解整文件 SHA-256 为 `3b19e75893d7a727b123d6b7de015635799995003cffcdcdea41faef392ce130`。核对约分后的实际函数、$1$ 处全纯补值 $-2$、其余两个简单极点及留数 $-1/2,3/2$、分半径积分及 $r=1$ 的结果。积分证明对两项部分分式使用圆内、圆外的 Cauchy 公式。
 
 练习 8.5 的题面为第 149–153 行，配答为[题解第 681–694 行](../../../books/complex-analysis/SOLUTIONS.md#第八章)。核对实际二阶极点的半角参数公式、偶性及两侧截断，对称截断恰为 $-i\cot(\varepsilon/2)$。其虚部趋于负无穷，因此普通和对称反常积分均无有限极限。
@@ -19,5 +21,6 @@
 ```sh
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Rational
 lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Boundary
+lake --no-cache --no-ansi --wfail build MathLibrary.ComplexAnalysis.Chapter8Exponential
 python3 verify_sources.py --index source-anchors/book-complex-analysis/SOURCE_INDEX.jsonl
 ```
