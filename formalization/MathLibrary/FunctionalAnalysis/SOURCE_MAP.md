@@ -137,6 +137,14 @@
 | 练习 7.4 | 逐点收敛和一致有界原理给出共同的算子范数界，极限具有同一界。在非空紧集上用配答给定半径的有限球覆盖控制误差，误差范数的上确界趋于零。 |
 | 练习 7.5 | 算子范数无界时，各整数水平集均闭且内部为空。逐点范数的上确界为正无穷的输入恰好组成这些水平集的补集之交，由 Baire 定理得到稠密性。 |
 
+## 第八章　开映射定理与有界逆
+
+| 对象 | Lean 对应 |
+| --- | --- |
+| 定义 8.1 | 直接复用 `IsOpenMap`，即每个开集的像在目标空间中开放。 |
+| 引理 8.2 | 对线性满射的整数半径球像取闭包，由目标空间的 Baire 性得到其中一个闭包含球。取差并缩放，使单位开球像的闭包包含目标空间中以零为中心的开球。 |
+| 引理 8.3 | 用几何递减的半径在定义域逐步选择修正。误差趋于零，修正级数收敛，第一项的严格界保证实际原像的范数小于一。 |
+
 在 `formalization/` 下运行以下命令。
 
 ```sh
@@ -168,7 +176,8 @@ lake build +MathLibrary.FunctionalAnalysis.PointwiseUnboundedOperatorFamilies
 lake build +MathLibrary.FunctionalAnalysis.PointwiseOperatorLimitsOnCompactSets
 lake build +MathLibrary.FunctionalAnalysis.NullSequenceReadouts
 lake build +MathLibrary.FunctionalAnalysis.IntervalAveragesAndEndpointEvaluation
+lake build +MathLibrary.FunctionalAnalysis.OpenMappingBallEstimates
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十个原对象，其中三十七题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十三个原对象，其中三十七题核对了配套题解。
