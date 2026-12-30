@@ -147,6 +147,7 @@
 | 定理 8.4 | 复用 Mathlib 的开映射定理。由原文两条球估计得到原点处的包含式，并把同一常数经缩放和平移带到任意球心和半径。 |
 | 定理 8.5 | 复用 Mathlib 的连续线性等价构造逆算子。用开球包含式中同一个常数 `c` 证明逆算子范数和解的扰动界均由 `1/c` 控制。 |
 | 例题 8.6 | 用积分原函数的闭图刻画初值为零的求导定义域。求导与从零起积分互逆，常值一给出逆算子范数二，常值二分之一给出最大开球半径二分之一。 |
+| 反例 8.7 | 用几何截断的范数差和无限支撑极限证明两种有限支撑序列空间都不完备。前 `n` 项均为 `1/n` 的截断证明有界线性恒等双射的逆无界，且单位开球的像不含任何原点开球。 |
 
 在 `formalization/` 下运行以下命令。
 
@@ -182,7 +183,8 @@ lake build +MathLibrary.FunctionalAnalysis.IntervalAveragesAndEndpointEvaluation
 lake build +MathLibrary.FunctionalAnalysis.OpenMappingBallEstimates
 lake build +MathLibrary.FunctionalAnalysis.QuantitativeOpenMappingAndInverses
 lake build +MathLibrary.FunctionalAnalysis.DerivativeWithZeroInitialValue
+lake build +MathLibrary.FunctionalAnalysis.FiniteSupportNormComparison
 python3 verify_sources.py --index MathLibrary/FunctionalAnalysis/SOURCE_INDEX.jsonl
 ```
 
-复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十六个原对象，其中三十七题核对了配套题解。
+复核使用 Lean 4.29.1 和清单固定的 Mathlib 修订 `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。每题按一个原对象计数，题解使用独立的来源和锚点。当前索引覆盖八十七个原对象，其中三十七题核对了配套题解。
