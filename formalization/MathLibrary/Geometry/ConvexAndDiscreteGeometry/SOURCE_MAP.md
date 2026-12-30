@@ -212,6 +212,14 @@
 
 新模块登记三个公开声明。九个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 加权单纯形的深度与三角形实例
+
+第二十四批登记第七章练习 7.1，并核对原配答。[题目](../../../../books/convex-and-discrete-geometry/07_halfspace_depth_and_colorful_helly.md) · [配答](../../../../books/convex-and-discrete-geometry/SOLUTIONS.md) · [第二十四批来源锚](../../../source-anchors/book-convex-and-discrete-geometry/24-weighted-simplex-depth.md)
+
+深度区域包含于每个参与求交的凸包。若某顶点的权重低于阈值，删去它所得的凸包仍参与求交，仿射独立性使该顶点的重心坐标为零。权重达到阈值的顶点则属于每个参与的下标集。由此得到正阈值区域及正重心坐标上的最小权重公式，涵盖低维单纯形。单顶点深度为一，原题三角形外深度为零，四个指定阈值依次得到全三角形、闭线段、单点及空集。[`WeightedSimplexDepth.lean`](WeightedSimplexDepth.lean)
+
+新模块登记五个公开声明。二十二个内核声明所依赖的公理限于 `propext`、`Classical.choice` 和 `Quot.sound`。
+
 ## 独立复核
 
 从 `formalization/` 使用 Lean 4.29.1 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6` 构建本书模块并重放来源索引。
@@ -270,6 +278,7 @@ lake build \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.LineHalfspaceDepth:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedCenterpoint:olean \
   +MathLibrary.Geometry.ConvexAndDiscreteGeometry.SimplexHalfspaceDepth:olean \
-  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ColorfulHelly:olean
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.ColorfulHelly:olean \
+  +MathLibrary.Geometry.ConvexAndDiscreteGeometry.WeightedSimplexDepth:olean
 python3 verify_sources.py --index MathLibrary/Geometry/ConvexAndDiscreteGeometry/SOURCE_INDEX.jsonl
 ```
