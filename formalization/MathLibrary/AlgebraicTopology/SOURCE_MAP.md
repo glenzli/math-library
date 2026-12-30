@@ -282,6 +282,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.TwoIntervalsHomology:olean
 ```
 
+## 第五章定理 5.3
+
+`prismSimplex` 把教材的仿射棱柱参数化表示为标准单纯形的空间退化映射与时间坐标。`prismSimplex_vertex` 核验第 $i$ 个空间顶点出现两次，时间在这两份之间从 $0$ 切换到 $1$。`prismSummand_eval` 将 Mathlib 的单纯同伦逐点识别为该参数化后复合给定同伦。 [正文](../../../books/algebraic-topology/05_singular_homology.md#53-棱柱把同伦变成链等式) [稳定锚稿](../../source-anchors/book-algebraic-topology/25-singular-prism-identity.md)
+
+`prismOperator_on_simplex` 核验每张单纯形上的带符号棱柱和。`prismIdentity_succ` 和 `prismIdentity_zero` 使用教材的 $g_\#-f_\#$ 符号，零次等式只含 $\partial P_0$。同伦诱导相同奇异同调同态的结论复用 Mathlib 的 `TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor`。
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.SingularPrism:olean
+```
+
 各节的单目标构建完成后，在 `formalization/` 复核本册索引。
 
 ```sh
