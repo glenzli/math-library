@@ -251,6 +251,17 @@ cd formalization
 lake --no-cache build +MathLibrary.AlgebraicTopology.SphereCellularConnectivity:olean
 ```
 
+## 第五章命题 5.1 与命题 5.2
+
+命题 5.1 直接采用 Mathlib 的交错面微分。`AlternatingFaceMapComplex.d_squared` 给出边界平方为零，`HomologicalComplex.Hom.comm` 给出链映射与微分交换，`Functor.map_comp` 给出复合律。奇异单纯形在连续映射下的像由 `TopCat.toSSet` 的后复合给出。 [正文](../../../books/algebraic-topology/05_singular_homology.md#51-单纯形链与边界) [稳定锚稿](../../source-anchors/book-algebraic-topology/24-singular-boundary-zeroth-homology.md)
+
+命题 5.2 中，`pathBoundary` 核验奇异路径的边界是终点减起点。给每个零单纯形标记其道路连通分支后，每条边的端点标签相同，分支系数和便下降到 $H_0$。反向用每个分支内的点类得到逆映射，路径边界保证选择无关。`zeroHomologyEquiv` 得到以分支为指标的有限支撑整数函数，`zeroHomologyEquiv_point` 核验每个点对应其分支的单位向量。 [正文](../../../books/algebraic-topology/05_singular_homology.md#52-零次同调)
+
+```sh
+cd formalization
+lake --no-cache build +MathLibrary.AlgebraicTopology.SingularZeroHomology:olean
+```
+
 ## 第五章练习 5.1
 
 `constantSimplex` 将以 $x$ 为值的连续映射放入 Mathlib 的奇异单纯形集。`constantChain` 取对应自由整数链的系数一。常值三角形限制到任一面都给同一常值边，因此 `constantTriangle_boundary` 在实际奇异链复形中验证 $\partial\sigma=c_x-c_x+c_x=c_x$。`constantEdgeClass_eq_zero` 将该闭链送入奇异 $H_1$，由它是边界得出零类。 [原题](../../../books/algebraic-topology/05_singular_homology.md#练习) [配对题解](../../../books/algebraic-topology/SOLUTIONS.md#第五章) [稳定锚稿](../../source-anchors/book-algebraic-topology/22-singular-constant-edge.md)
