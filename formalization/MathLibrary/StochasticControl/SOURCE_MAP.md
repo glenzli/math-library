@@ -19,6 +19,7 @@
 | 第八章的收缩与最优性命题 8.1、价值界（8.3） | 2 | 0 | 0 |
 | 第八章的平稳归一化正则成本定义 | 1 | 0 | 0 |
 | 第八章的加权相对熵差额（8.4）与一状态例 | 2 | 0 | 0 |
+| 第八章的练习 8.1、8.2、8.3 | 3 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -124,7 +125,7 @@
 
 ## 第八章　相对熵正则 Bellman 更新
 
-核对全支撑基准下的有限相对熵与 Gibbs 分布、式（8.1）和（8.2）、命题 8.1、温度界（8.3）、平稳策略的归一化正则成本、差额（8.4）及一状态例。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
+核对全支撑基准下的有限相对熵与 Gibbs 分布、式（8.1）和（8.2）、命题 8.1、温度界（8.3）、平稳策略的归一化正则成本、差额（8.4）、一状态例，以及练习 8.1 至 8.3 和三份配对题解。 [正文](../../../books/stochastic-control/08_relative_entropy_regularized_bellman.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第八章) · [来源锚](../../source-anchors/book-stochastic-control/08-entropy-regularized-bellman.md)
 
 逐项严格对数界复用 Mathlib。结合有限概率归一化，得到相对熵非负且仅在两分布相同时为零，涵盖动作分布的零质量项。对数展开得到 Gibbs 变分恒等式和唯一取小规则。将真实阶段成本和折扣后的转移期望代入候选向量，得到正则 Bellman 更新的对数配分式和逐状态取小分布。 [EntropyRegularizedBellman.lean](EntropyRegularizedBellman.lean)
 
@@ -133,6 +134,8 @@
 平稳归一化成本使用实际折扣占用加权动作成本与状态相对熵，等于从给定先验出发的真实正则折扣期望乘以 $1-\beta$。将流平衡差额按被核验策略的状态占用整理，得到其动作分布相对 Gibbs 规则的加权相对熵。正占用的状态达到最优恰在动作分布一致时，先验全支撑时逐状态一致。 [EntropyRegularizedOccupation.lean](EntropyRegularizedOccupation.lean)
 
 在均匀基准的一状态两动作例中，以共同的折扣延续因子化简配分函数，得到真实不动点和高成本动作概率。该概率在温度从正侧趋零时趋零。正则最优值严格为正，硬最优值为零。始终选择免费动作仍有正的相对熵费用。 [EntropyRegularizedExamples.lean](EntropyRegularizedExamples.lean)
+
+对非均匀基准的一状态问题，验证两项最优权重、真实正则价值以及 $v_\tau/\tau$ 的零温正侧极限。高温时用 Mathlib 的指数二次余差和对数夹逼核对概率、价值以及基准策略的实际折扣账。确定只选免费动作时，用式（8.4）和两项归一化成本直接相减得到同一非负差额。 [EntropyTemperatureExercises.lean](EntropyTemperatureExercises.lean)
 
 ## 复核
 
@@ -155,5 +158,6 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/DiscountedOccupation
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedBellman.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedControl.lean
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyRegularizedExamples.lean
+lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyTemperatureExercises.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
