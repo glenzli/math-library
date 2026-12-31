@@ -237,3 +237,7 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 练习 14.1 至 14.3 核对原两态观测模型的严格收缩证书、同行转移模型中末尾动作读数对对实际后验的确定性，以及区分两个直径后的两步窗口数值界。 [BeliefAverageExamples.lean](BeliefAverageExamples.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十四章)
 
 练习 14.4 将每步误差沿真实历史策略的期望成本望远镜求和，得到有限期误差及长期上下极限。练习 14.5 核对单位转移下不变的后验、依赖先验的实际平均成本和共同平均方程无解。 [BeliefAverageResidual.lean](BeliefAverageResidual.lean) · [BeliefAverageNoMixing.lean](BeliefAverageNoMixing.lean)
+
+## 第十五章　有限状态生成元的折扣统一化
+
+有限状态的合法动作集可随状态变化。原非对角速率确定退出率、生成元对角项和统一化的有限概率行。共同速率与条件期望增量相乘得到生成元作用。原折扣 Bellman 算子收缩，迭代趋于唯一固定点；同一个解也由原生成元最小方程刻画。 [正文](../../../books/stochastic-control/15_finite_ctmdp_discounted_uniformization.md) · [来源锚](../../source-anchors/book-stochastic-control/15-continuous-time-uniformization.md) · [ContinuousTimeUniformization.lean](ContinuousTimeUniformization.lean)
