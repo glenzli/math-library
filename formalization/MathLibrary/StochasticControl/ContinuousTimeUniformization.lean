@@ -182,20 +182,20 @@ This is the minimum of the original running cost plus generator terms. -/
 def generatorMinimum (w : S → ℝ) (i : S) : ℝ :=
   Finset.univ.inf' Finset.univ_nonempty (fun a => m.cost i a + m.generatorAction w i a)
 
-private theorem uniformized_action_identity {ρ Λ : ℝ} (hρ : 0 < ρ) (hΛ : 0 < Λ)
+private theorem uniformized_action_identity {ρ Λ : ℝ} (hsum : 0 < ρ + Λ) (hΛ : 0 < Λ)
     (bound : ∀ i a, m.exitRate i a ≤ Λ) (w : S → ℝ) (i : S) (a : m.Action i) :
     (ρ + Λ) * Discounted.action_value (m.uniformizedStage ρ hΛ bound) (uniformizedDiscount ρ Λ) w i a -
       Λ * w i = m.cost i a + m.generatorAction w i a := by
   rw [Discounted.action_value_eq, ← m.uniformized_generator hΛ i a (bound i a) w]
   change (ρ + Λ) * (m.cost i a / (ρ + Λ) + Λ / (ρ + Λ) * (m.uniformizedRow hΛ i a (bound i a)).mean w)
     - Λ * w i = m.cost i a + Λ * ((m.uniformizedRow hΛ i a (bound i a)).mean w - w i)
-  field_simp [(add_pos hρ hΛ).ne']
+  field_simp [hsum.ne']
   ring
 
-/-- Math Workspace anchor: h-24181ecda7e61cfe
+/-- Math Workspace anchor: h-c994b3199dfd6a0f
 
-Rescaling the Bellman action minimum yields the generator action minimum. -/
-theorem uniformized_bellman_identity {ρ Λ : ℝ} (hρ : 0 < ρ) (hΛ : 0 < Λ)
+The common positive denominator identity also covers zero real discount. -/
+theorem uniformized_bellman_identity_of_pos_sum {ρ Λ : ℝ} (hsum : 0 < ρ + Λ) (hΛ : 0 < Λ)
     (bound : ∀ i a, m.exitRate i a ≤ Λ) (w : S → ℝ) (i : S) :
     (ρ + Λ) * Discounted.bellman (m.uniformizedStage ρ hΛ bound) (uniformizedDiscount ρ Λ) w i -
       Λ * w i = m.generatorMinimum w i := by
@@ -209,11 +209,20 @@ theorem uniformized_bellman_identity {ρ Λ : ℝ} (hρ : 0 < ρ) (hΛ : 0 < Λ)
   · rw [ha]
     calc
       _ ≤ (ρ + Λ) * Discounted.action_value K β w i a - Λ * w i :=
-        sub_le_sub_right (mul_le_mul_of_nonneg_left (Discounted.bellman_le K β w i a) (add_pos hρ hΛ).le) _
-      _ = f a := m.uniformized_action_identity hρ hΛ bound w i a
+        sub_le_sub_right (mul_le_mul_of_nonneg_left (Discounted.bellman_le K β w i a) hsum.le) _
+      _ = f a := m.uniformized_action_identity hsum hΛ bound w i a
   · change Finset.univ.inf' Finset.univ_nonempty f ≤ (ρ + Λ) * Discounted.bellman K β w i - Λ * w i
-    rw [← hb, m.uniformized_action_identity hρ hΛ bound]
+    rw [← hb, m.uniformized_action_identity hsum hΛ bound]
     exact Finset.inf'_le f (Finset.mem_univ b)
+
+/-- Math Workspace anchor: h-24181ecda7e61cfe
+
+Rescaling the Bellman action minimum yields the generator action minimum. -/
+theorem uniformized_bellman_identity {ρ Λ : ℝ} (hρ : 0 < ρ) (hΛ : 0 < Λ)
+    (bound : ∀ i a, m.exitRate i a ≤ Λ) (w : S → ℝ) (i : S) :
+    (ρ + Λ) * Discounted.bellman (m.uniformizedStage ρ hΛ bound) (uniformizedDiscount ρ Λ) w i -
+      Λ * w i = m.generatorMinimum w i :=
+  m.uniformized_bellman_identity_of_pos_sum (add_pos hρ hΛ) hΛ bound w i
 
 /-- Math Workspace anchor: h-24181ecda7e61cfe
 
