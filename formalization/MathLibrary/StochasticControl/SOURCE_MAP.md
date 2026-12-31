@@ -1,6 +1,6 @@
 # 《随机控制》Lean 核对
 
-教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
+前八章使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，第九章起使用 `6f4b415d6c45dd7d20e41ce8e4eee7ab393280f4`。两处书册树均为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
 
 | 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
 | --- | ---: | ---: | ---: |
@@ -20,6 +20,9 @@
 | 第八章的平稳归一化正则成本定义 | 1 | 0 | 0 |
 | 第八章的加权相对熵差额（8.4）与一状态例 | 2 | 0 | 0 |
 | 第八章的练习 8.1 至 8.5 | 5 | 0 | 0 |
+| 第九章的 8 个编号对象、闭类进入尾界、周期反例和吸收投影定义 | 11 | 0 | 0 |
+| 第十章的 7 个编号对象及 5 项正文结果 | 12 | 0 | 0 |
+| 第十一章的指数确定等价、例 11.1、定理 11.2 及习题 11.1 | 4 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -164,3 +167,29 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyTemperatureEx
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropySupportExercises.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
+
+## 第九章　多闭类平均成本与向量 Poisson 方程
+
+核对定理 9.1、9.2、例 9.3、练习 9.1 至 9.5 及五份配对题解。正文另索引闭类分解和统一进入尾界、吸收投影定义与周期反例。 [正文](../../../books/stochastic-control/09_multichain_gain_and_poisson_equation.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第九章) · [来源锚](../../source-anchors/book-stochastic-control/09-multichain-gain.md)
+
+对每个起点，从可达集势最小的可达状态构造闭不可约类。按闭类首次进入概率混合各类平稳均值，得到固定所有调和向量的投影。有限维算子 $I-P+\Pi$ 给出唯一归一化偏差。实际路径的期望账与转移幂账一致，由有界端点修正得到所有起点的平均成本极限。 [ClosedCommunicatingClasses.lean](ClosedCommunicatingClasses.lean) · [MultichainAbsorption.lean](MultichainAbsorption.lean) · [MultichainPoisson.lean](MultichainPoisson.lean) · [MultichainPath.lean](MultichainPath.lean)
+
+实际首次进入时刻的尾和给出统一期望界。三态模型核对每步留存及两处吸收概率、路径期望账及精确等待均值。确定性交替模型使用本章成本 $1,3$，核对两态归一化偏差及奇偶余账。 [MultichainHittingTime.lean](MultichainHittingTime.lean) · [MultichainExamples.lean](MultichainExamples.lean) · [MultichainPeriodic.lean](MultichainPeriodic.lean)
+
+## 第十章　Blackwell 最优性与折扣展开
+
+核对定理 10.1、推论 10.2、练习 10.1 至 10.5 及五份配对题解。正文另索引固定策略的有理式、折扣展开与比较、Abel–Cesàro 比较及平均最优不能推出 Blackwell 最优的反例。 [正文](../../../books/stochastic-control/10_blackwell_optimality_in_finite_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十章) · [来源锚](../../source-anchors/book-stochastic-control/10-blackwell-optimality.md)
+
+有限策略表的实际无限折扣值由非奇异矩阵求解。Cramer 法则和多项式介值定理给出共同折扣阈值，再复用第二章的 Bellman 最优性涵盖任意历史策略。向量 Poisson 方程给出折扣展开，第二个 Poisson 解给出一致余项界。 [BlackwellRational.lean](BlackwellRational.lean) · [BlackwellOptimality.lean](BlackwellOptimality.lean) · [MultichainDiscount.lean](MultichainDiscount.lean)
+
+有界序列的绝对可和 Cauchy 乘积给出 Abel–Cesàro 恒等式、权重前缀消失和上下极限比较。把阶段成本序列对齐实际状态动作联合律后，Blackwell 表在所有起点达到最优期望上平均。 [AbelCesaro.lean](AbelCesaro.lean) · [BlackwellAverage.lean](BlackwellAverage.lean)
+
+原三态和交替模型的折扣值均由实际核逐态核对。初始付款模型验证相同增益偏差仍可有严格折扣差、永久流量的切换值及平均最优的反例。一状态模型采用题解的双指数块长，在实际非平稳策略上验证上下平均分别为零、一，以及全零策略的双重最优性。 [BlackwellDiscountExamples.lean](BlackwellDiscountExamples.lean) · [BlackwellOpeningExamples.lean](BlackwellOpeningExamples.lean) · [BlackwellOscillatingAverage.lean](BlackwellOscillatingAverage.lean)
+
+## 第十一章　有限期指数风险
+
+本批核对指数确定等价的定义及界、例 11.1、定理 11.2，以及习题 11.1 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
+
+有限分布的正指数矩定义确定等价。核对常数、平移、期望下界及严格性，并把上界限于正概率支持。两个指定 Bernoulli 例子核对期望、指数矩和实际排序。 [ExponentialCertaintyEquivalent.lean](ExponentialCertaintyEquivalent.lean) · [ExponentialRiskExamples.lean](ExponentialRiskExamples.lean)
+
+用原有政策树的真实路径期望建立乘法倒推。每阶段取最小的确定性 Markov 表达到所有起点的下界，原成本尺度给出终端值与逐态最小 Bellman 式。 [ExponentialRiskBellman.lean](ExponentialRiskBellman.lean)
