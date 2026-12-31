@@ -1,0 +1,137 @@
+import MathLibrary.AbstractAlgebra.BurnsideIdempotents
+import Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour
+
+/-!
+# Integral idempotents for the symmetric group S₄
+
+We use the normal tower inside the actual permutation group of four letters.
+The cyclic subgroup of order four has trivial perfect residual, so its mark
+on any integral idempotent is tied to the trivial-subgroup mark.
+-/
+
+open MathLibrary.AbstractAlgebra.BurnsideIdempotents
+open MathLibrary.AbstractAlgebra.BurnsideMarkCriterion
+open MathLibrary.AbstractAlgebra.PerfectResidual
+
+namespace MathLibrary.AbstractAlgebra.SymmetricFourBurnsideIdempotents
+
+abbrev S4 := Equiv.Perm (Fin 4)
+abbrev A4 : Subgroup S4 := alternatingGroup (Fin 4)
+abbrev V4 : Subgroup A4 := alternatingGroup.kleinFour (Fin 4)
+
+private theorem card_fin_four : Nat.card (Fin 4) = 4 := by simp
+
+local instance : IsKleinFour V4 := alternatingGroup.kleinFour_isKleinFour card_fin_four
+local instance : IsMulCommutative V4 := IsKleinFour.isMulCommutative
+local instance : V4.Normal := alternatingGroup.normal_kleinFour card_fin_four
+
+theorem exists_order_two_step : ∃ C : Subgroup V4, Nat.card C = 2 := by
+  letI : Nontrivial V4 := Finite.one_lt_card_iff_nontrivial.mp (by
+    rw [alternatingGroup.kleinFour_card_of_card_eq_four card_fin_four]
+    decide)
+  obtain ⟨x, hx⟩ := exists_ne (1 : V4)
+  letI : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩
+  refine ⟨Subgroup.zpowers x, ?_⟩
+  rw [Nat.card_zpowers]
+  exact orderOf_eq_prime (by rw [pow_two]; exact IsKleinFour.mul_self x) hx
+
+theorem subgroup_chain_normal (C : Subgroup V4) :
+    (⊥ : Subgroup C).Normal ∧ C.Normal ∧ V4.Normal ∧ A4.Normal :=
+  ⟨inferInstance, inferInstance, inferInstance, inferInstance⟩
+
+/-- Math Workspace anchor: h-70d174f882d6eb19
+
+The actual four successive quotients are cyclic of orders 2, 2, 3 and 2. -/
+theorem subgroup_chain_quotients (C : Subgroup V4) (hC : Nat.card C = 2) :
+    (Nat.card (C ⧸ (⊥ : Subgroup C)) = 2 ∧ IsCyclic (C ⧸ (⊥ : Subgroup C))) ∧
+    (Nat.card (V4 ⧸ C) = 2 ∧ IsCyclic (V4 ⧸ C)) ∧
+    (Nat.card (A4 ⧸ V4) = 3 ∧ IsCyclic (A4 ⧸ V4)) ∧
+    (Nat.card (S4 ⧸ A4) = 2 ∧ IsCyclic (S4 ⧸ A4)) := by
+  have h1 : Nat.card (C ⧸ (⊥ : Subgroup C)) = 2 :=
+    (Nat.card_congr (QuotientGroup.quotientBot (G := C)).toEquiv).trans hC
+  have h2 : Nat.card (V4 ⧸ C) = 2 := by
+    have h := Subgroup.card_eq_card_quotient_mul_card_subgroup C
+    rw [alternatingGroup.kleinFour_card_of_card_eq_four card_fin_four, hC] at h
+    omega
+  have h3 : Nat.card (A4 ⧸ V4) = 3 := by
+    have h := Subgroup.card_eq_card_quotient_mul_card_subgroup V4
+    rw [alternatingGroup.card_of_card_eq_four card_fin_four,
+      alternatingGroup.kleinFour_card_of_card_eq_four card_fin_four] at h
+    omega
+  have h4 : Nat.card (S4 ⧸ A4) = 2 := by
+    rw [← Subgroup.index_eq_card]
+    exact alternatingGroup.index_eq_two
+  letI : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩
+  letI : Fact (Nat.Prime 3) := ⟨Nat.prime_three⟩
+  exact ⟨⟨h1, isCyclic_of_prime_card h1⟩, ⟨h2, isCyclic_of_prime_card h2⟩,
+    ⟨h3, isCyclic_of_prime_card h3⟩, ⟨h4, isCyclic_of_prime_card h4⟩⟩
+
+private theorem solvable_of_cyclic_quotient {G : Type*} [Group G] (H : Subgroup G)
+    [H.Normal] [IsSolvable H] [IsCyclic (G ⧸ H)] : IsSolvable G := by
+  letI : IsSolvable (G ⧸ H) := isSolvable_of_comm Std.Commutative.comm
+  apply solvable_of_ker_le_range H.subtype (QuotientGroup.mk' H)
+  rw [QuotientGroup.ker_mk', Subgroup.range_subtype]
+
+/-- Math Workspace anchor: h-70d174f882d6eb19
+
+Solvability of the actual symmetric group follows up the four-step tower. -/
+theorem symmetric_four_solvable : IsSolvable S4 := by
+  obtain ⟨C, hC⟩ := exists_order_two_step
+  obtain ⟨h1, h2, h3, h4⟩ := subgroup_chain_quotients C hC
+  letI : IsCyclic (C ⧸ (⊥ : Subgroup C)) := h1.2
+  letI : IsCyclic (V4 ⧸ C) := h2.2
+  letI : IsCyclic (A4 ⧸ V4) := h3.2
+  letI : IsCyclic (S4 ⧸ A4) := h4.2
+  letI : IsSolvable C := solvable_of_cyclic_quotient (⊥ : Subgroup C)
+  letI : IsSolvable V4 := solvable_of_cyclic_quotient C
+  letI : IsSolvable A4 := solvable_of_cyclic_quotient V4
+  exact solvable_of_cyclic_quotient A4
+
+theorem symmetric_four_subgroup_residual (H : Subgroup S4) : residual H = ⊥ := by
+  letI : IsSolvable S4 := symmetric_four_solvable
+  exact residual_eq_bot_of_solvable
+
+theorem symmetric_four_perfect_subgroup (H : Subgroup S4) [Group.IsPerfect H] : H = ⊥ := by
+  by_contra hn
+  letI : Nontrivial H := (Subgroup.nontrivial_iff_ne_bot H).mpr hn
+  letI : IsSolvable S4 := symmetric_four_solvable
+  exact Group.IsPerfect.not_isSolvable H inferInstance
+
+/-- Math Workspace anchor: h-70d174f882d6eb19
+
+The only integral idempotents are the two distinct elements zero and one. -/
+theorem symmetric_four_idempotents :
+    (0 : BurnsideRing S4) ≠ 1 ∧
+      ∀ e : BurnsideRing S4, IsIdempotentElem e ↔ e = 0 ∨ e = 1 := by
+  letI : IsSolvable S4 := symmetric_four_solvable
+  exact ⟨burnside_zero_ne_one, idempotent_iff_zero_or_one_of_solvable⟩
+
+/-- The subgroup generated by the cycle of all four letters. -/
+def cyclicFour : Subgroup S4 := Subgroup.zpowers (finRotate 4)
+
+theorem cyclic_four_card : Nat.card cyclicFour = 4 := by
+  have h := isCycle_finRotate_of_le (n := 4) (by decide)
+  rw [cyclicFour, Nat.card_zpowers, h.orderOf, support_finRotate_of_le (n := 4) (by decide),
+    Finset.card_univ, Fintype.card_fin]
+
+/-- Math Workspace anchor: h-70d174f882d6eb19
+
+The order-four cyclic subgroup gives a distinct mark coordinate with trivial perfect residual. -/
+theorem cyclic_four_class_and_residual :
+    classOf cyclicFour ≠ classOf (⊥ : Subgroup S4) ∧ ambientResidual cyclicFour = ⊥ := by
+  constructor
+  · intro h
+    have hc := congrArg subgroupOrder h
+    have impossible : (4 : ℕ) = 1 := by
+      simpa only [subgroup_order_of, cyclic_four_card, Subgroup.card_bot] using hc
+    exact (by decide : (4 : ℕ) ≠ 1) impossible
+  · rw [ambientResidual, symmetric_four_subgroup_residual, Subgroup.map_bot]
+
+/-- Math Workspace anchor: h-70d174f882d6eb19
+
+The cyclic-four mark of any integral idempotent is fixed by the trivial-subgroup mark. -/
+theorem cyclic_four_idempotent_mark (e : BurnsideRing S4) (he : IsIdempotentElem e) :
+    mark e cyclicFour = mark e ⊥ := by
+  rw [mark_ambient_residual e he cyclicFour, cyclic_four_class_and_residual.2]
+
+end MathLibrary.AbstractAlgebra.SymmetricFourBurnsideIdempotents
