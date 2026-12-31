@@ -38,10 +38,22 @@ private theorem coefficientIdentityLocallySurjective :
       (𝟙 (coefficientPresheaf R)) :=
   CategoryTheory.Presheaf.isLocallySurjective_of_surjective _ _ (fun _ => Function.surjective_id)
 
-private def moduleSheafify :
+/-- Sheafification of module presheaves over a fixed coefficient sheaf.
+
+Math Workspace anchor: h-f6ec076b7b7c3c8e -/
+def moduleSheafify :
     PresheafOfModules.{u} (coefficientPresheaf R) ⥤
       SheafOfModules.{u} (moduleCoefficientRingSheaf R) :=
   @PresheafOfModules.sheafification.{u} (Opens X) _ (Opens.grothendieckTopology X)
+    (coefficientPresheaf R) (moduleCoefficientRingSheaf R) (𝟙 (coefficientPresheaf R))
+    (coefficientIdentityLocallyInjective R) (coefficientIdentityLocallySurjective R)
+    inferInstance inferInstance
+
+/-- Module sheafification is left adjoint to forgetting the sheaf condition.
+
+Math Workspace anchor: h-f6ec076b7b7c3c8e -/
+def moduleSheafifyAdjunction : moduleSheafify R ⊣ SheafOfModules.forget (moduleCoefficientRingSheaf R) :=
+  @PresheafOfModules.sheafificationAdjunction.{u} (Opens X) _ (Opens.grothendieckTopology X)
     (coefficientPresheaf R) (moduleCoefficientRingSheaf R) (𝟙 (coefficientPresheaf R))
     (coefficientIdentityLocallyInjective R) (coefficientIdentityLocallySurjective R)
     inferInstance inferInstance
@@ -99,10 +111,7 @@ Math Workspace anchor: h-cd1dcf830f60e279 -/
 def moduleSheafTensorLeftUnitIso (M : SheafOfModules.{u} (moduleCoefficientRingSheaf R)) :
     moduleSheafTensor R (SheafOfModules.unit (moduleCoefficientRingSheaf R)) M ≅ M := by
   let J := Opens.grothendieckTopology X
-  let adj := @PresheafOfModules.sheafificationAdjunction.{u} (Opens X) _
-    J (coefficientPresheaf R) (moduleCoefficientRingSheaf R) (𝟙 (coefficientPresheaf R))
-    (coefficientIdentityLocallyInjective R) (coefficientIdentityLocallySurjective R)
-    inferInstance inferInstance
+  let adj := moduleSheafifyAdjunction R
   let F := SheafOfModules.toSheaf.{u} (moduleCoefficientRingSheaf R)
   let c := adj.counit.app M
   have hc : F.map c =

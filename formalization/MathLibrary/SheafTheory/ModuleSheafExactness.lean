@@ -95,7 +95,10 @@ theorem moduleSheafUnderlying_exact_iff (S : ShortComplex (SheafOfModules.{u} A)
 
 variable (R : X.Sheaf CommRingCat.{u})
 
-local instance moduleSheafStalk_additive (x : X) : (moduleSheafStalkFunctor R x).Additive := by
+/-- The module stalk functor preserves the addition of sheaf morphisms.
+
+Math Workspace anchor: h-62b443405f536049 -/
+instance moduleSheafStalk_additive (x : X) : (moduleSheafStalkFunctor R x).Additive := by
   constructor
   intro M N f g
   let B := forget₂ (ModuleCat (R.presheaf.stalk x)) AddCommGrpCat.{u}
