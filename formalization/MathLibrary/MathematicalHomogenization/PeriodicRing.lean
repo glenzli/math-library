@@ -48,7 +48,8 @@ def IsRingCorrector (a : Fin (n + 1) → ℝ) (ξ : ℝ) (φ : Fin (n + 1) → �
   (∑ i, φ i) = 0 ∧
     ∀ ψ : Fin (n + 1) → ℝ, (∑ i, ψ i) = 0 → ringEnergy a ξ φ ≤ ringEnergy a ξ ψ
 
-private theorem sum_ringDrop (ξ : ℝ) (φ : Fin (n + 1) → ℝ) :
+/-- Over a full cycle, the telescoping correction leaves the imposed total drop. -/
+theorem sum_ringDrop (ξ : ℝ) (φ : Fin (n + 1) → ℝ) :
     ∑ i, ringDrop ξ φ i = (n + 1 : ℝ) * ξ := by
   simp only [ringDrop, Finset.sum_sub_distrib, Finset.sum_add_distrib, Finset.sum_const,
     Finset.card_univ, Fintype.card_fin, nsmul_eq_mul, Nat.cast_add, Nat.cast_one]
@@ -67,7 +68,8 @@ private theorem constant_of_rotate {f : Fin (n + 1) → ℝ}
     f i = f (finCycle i 0) := by simp
     _ = f 0 := by rw [finCycle_eq_finRotate_iterate]; exact hiterate i.val 0
 
-private theorem eq_of_ringDrop_eq (ξ : ℝ) {φ ψ : Fin (n + 1) → ℝ}
+/-- The edge drops uniquely determine a zero-mean potential correction. -/
+theorem eq_of_ringDrop_eq (ξ : ℝ) {φ ψ : Fin (n + 1) → ℝ}
     (hφ : (∑ i, φ i) = 0) (hψ : (∑ i, ψ i) = 0)
     (h : ∀ i, ringDrop ξ φ i = ringDrop ξ ψ i) : φ = ψ := by
   let offset := fun i => φ i - ψ i
@@ -85,7 +87,8 @@ private theorem eq_of_ringDrop_eq (ξ : ℝ) {φ ψ : Fin (n + 1) → ℝ}
   funext i
   exact sub_eq_zero.mp ((hconst i).trans hzero)
 
-private theorem exists_ringDrop (ξ : ℝ) (d : Fin (n + 1) → ℝ)
+/-- Every array with the prescribed total edge drop has a zero-mean potential correction. -/
+theorem exists_ringDrop (ξ : ℝ) (d : Fin (n + 1) → ℝ)
     (hd : ∑ i, d i = (n + 1 : ℝ) * ξ) :
     ∃ φ : Fin (n + 1) → ℝ, (∑ i, φ i) = 0 ∧ ∀ i, ringDrop ξ φ i = d i := by
   let step : ℕ → ℝ := fun j => if hj : j < n + 1 then ξ - d ⟨j, hj⟩ else 0
@@ -134,7 +137,8 @@ private theorem ring_energy_gap {a : Fin (n + 1) → ℝ} {ξ J : ℝ}
   simp_rw [hexpand]
   rw [Finset.sum_add_distrib, ← Finset.mul_sum, hsum, mul_zero, add_zero]
 
-private theorem min_of_constant_current {a : Fin (n + 1) → ℝ} {ξ J : ℝ}
+/-- Constant current is sufficient for a minimum with nonnegative conductances. -/
+theorem min_of_constant_current {a : Fin (n + 1) → ℝ} {ξ J : ℝ}
     {φ : Fin (n + 1) → ℝ} (ha : ∀ i, 0 ≤ a i) (hφ : ∑ i, φ i = 0)
     (hJ : ∀ i, ringCurrent a ξ φ i = J) : IsRingCorrector a ξ φ := by
   refine ⟨hφ, fun ψ _ => sub_nonneg.mp ?_⟩
