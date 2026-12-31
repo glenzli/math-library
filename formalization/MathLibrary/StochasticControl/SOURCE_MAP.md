@@ -229,3 +229,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 引理 14.1 构造真实有限读数律的耦合，核对观测不同时的概率恰为总变差。后验进入具有统一坐标下界的集合，同读数由第十三章的收缩界控制，其他情形使用集合的 Hilbert 直径，因此得到原条件期望算子的 Lipschitz 界。 [正文](../../../books/stochastic-control/14_belief_average_cost_under_contraction.md) · [来源锚](../../source-anchors/book-stochastic-control/14-belief-average-cost.md) · [BeliefObservationCoupling.lean](BeliefObservationCoupling.lean) · [BeliefStepLipschitz.lean](BeliefStepLipschitz.lean)
 
 练习 14.1 至 14.3 核对原两态观测模型的严格收缩证书、同行转移模型中末尾动作读数对对实际后验的确定性，以及区分两个直径后的两步窗口数值界。 [BeliefAverageExamples.lean](BeliefAverageExamples.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十四章)
+
+练习 14.4 将每步误差沿真实历史策略的期望成本望远镜求和，得到有限期误差及长期上下极限。练习 14.5 核对单位转移下不变的后验、依赖先验的实际平均成本和共同平均方程无解。 [BeliefAverageResidual.lean](BeliefAverageResidual.lean) · [BeliefAverageNoMixing.lean](BeliefAverageNoMixing.lean)
