@@ -257,3 +257,7 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 练习 16.1 求得原单动作模型的单位时间平均收益 $2/3$ 和归一状态一偏差 $1/3$，并核对不变分布的平衡流。练习 16.4 验证任意正折现率的显式唯一解，得到原收益与相对偏差极限，以及状态零在减去 $g/\rho$ 后的非零极限 $-2/9$。 [ContinuousTimeTwoStateLimits.lean](ContinuousTimeTwoStateLimits.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
 
 练习 16.2 核对快动作的平均收益 $8/15$、归一偏差 $4/15$ 和实际动作值比较。练习 16.3 核对保留快动作或只留慢动作时的最大公共质量 $1/3$ 与 $1$，以及原跨度收缩界。练习 16.5 则计算两个吸收起点各自的时间平均与折现极限，并验证公共质量为零和共同收益方程无解。 [ContinuousTimeRepairAverage.lean](ContinuousTimeRepairAverage.lean) · [ContinuousTimeAbsorbingExample.lean](ContinuousTimeAbsorbingExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
+
+## 第十七章　未归一风险信息状态
+
+有限隐藏路径与可见历史的真实联合概率律允许核和成本随时间变化。风险状态的每个分量是过去指数成本乘实际状态与历史事件的期望，空历史处等于原先验。命题 17.1 核对确定性动作分支的源矩阵更新，并将各实际终端历史的贡献汇总成完整指数期望。 [正文](../../../books/stochastic-control/17_partial_observation_and_risk_weighted_information_states.md) · [来源锚](../../source-anchors/book-stochastic-control/17-risk-belief-history.md) · [RiskBeliefHistory.lean](RiskBeliefHistory.lean)
