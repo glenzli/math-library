@@ -219,3 +219,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 用原转移概率与读数似然构造联合核，核对预测、一步严格正后验及原归一化公式。Hilbert 距离是逐坐标对数比例的跨度。同读数下，真实后验的距离等于两个预测之间的距离。 [正文](../../../books/stochastic-control/13_positive_belief_filter_and_memory_loss.md) · [来源锚](../../source-anchors/book-stochastic-control/13-positive-belief-filter.md) · [PositiveBeliefDistance.lean](PositiveBeliefDistance.lean)
 
 引理 13.1 对实际预测列作对数插值，用同一公共质量比例比较倾斜导数。预测及共同观测更新的距离均至多为原距离的 $1-\varepsilon/M$ 倍。 [PositiveBeliefContraction.lean](PositiveBeliefContraction.lean)
+
+定理 13.2 允许初始表含零坐标。首步使后验严格正并提供共同距离界，其余步按原收缩因子缩小误差；概率公共质量公式给出总变差界。练习 13.4 核对原转移矩阵，证明窗口上界恰从五步开始通过阈值。 [PositiveBeliefWindow.lean](PositiveBeliefWindow.lean) · [PositiveBeliefWindowExample.lean](PositiveBeliefWindowExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十三章)
