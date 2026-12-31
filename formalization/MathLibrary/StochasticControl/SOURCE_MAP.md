@@ -1,6 +1,6 @@
 # 《随机控制》Lean 核对
 
-教材使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，书册树为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
+前八章使用 Git 修订 `83557766cc91383beb8d514e1de88083b5494b33`，第九章起使用 `6f4b415d6c45dd7d20e41ce8e4eee7ab393280f4`。两处书册树均为 `0f37e2ce272456dfd526ce9be38163de4c189465`。索引保留原文及配对题解的闭行区间、文件和区间 SHA-256、原题答标识及 Lean 声明的传递公理。 [逐对象索引](SOURCE_INDEX.jsonl)
 
 | 原对象 | 新证明或构造 | 全部复用 Mathlib | 部分匹配 |
 | --- | ---: | ---: | ---: |
@@ -20,6 +20,9 @@
 | 第八章的平稳归一化正则成本定义 | 1 | 0 | 0 |
 | 第八章的加权相对熵差额（8.4）与一状态例 | 2 | 0 | 0 |
 | 第八章的练习 8.1 至 8.5 | 5 | 0 | 0 |
+| 第九章的 8 个编号对象、闭类进入尾界、周期反例和吸收投影定义 | 11 | 0 | 0 |
+| 第十章的 7 个编号对象及 5 项正文结果 | 12 | 0 | 0 |
+| 第十一章的指数确定等价、例 11.1、定理 11.2、命题 11.3 及习题 11.1、11.3 至 11.5 | 8 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -164,3 +167,97 @@ lake --no-cache --wfail build MathLibrary/StochasticControl/EntropyTemperatureEx
 lake --no-cache --wfail build MathLibrary/StochasticControl/EntropySupportExercises.lean
 python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jsonl
 ```
+
+## 第九章　多闭类平均成本与向量 Poisson 方程
+
+核对定理 9.1、9.2、例 9.3、练习 9.1 至 9.5 及五份配对题解。正文另索引闭类分解和统一进入尾界、吸收投影定义与周期反例。 [正文](../../../books/stochastic-control/09_multichain_gain_and_poisson_equation.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第九章) · [来源锚](../../source-anchors/book-stochastic-control/09-multichain-gain.md)
+
+对每个起点，从可达集势最小的可达状态构造闭不可约类。按闭类首次进入概率混合各类平稳均值，得到固定所有调和向量的投影。有限维算子 $I-P+\Pi$ 给出唯一归一化偏差。实际路径的期望账与转移幂账一致，由有界端点修正得到所有起点的平均成本极限。 [ClosedCommunicatingClasses.lean](ClosedCommunicatingClasses.lean) · [MultichainAbsorption.lean](MultichainAbsorption.lean) · [MultichainPoisson.lean](MultichainPoisson.lean) · [MultichainPath.lean](MultichainPath.lean)
+
+实际首次进入时刻的尾和给出统一期望界。三态模型核对每步留存及两处吸收概率、路径期望账及精确等待均值。确定性交替模型使用本章成本 $1,3$，核对两态归一化偏差及奇偶余账。 [MultichainHittingTime.lean](MultichainHittingTime.lean) · [MultichainExamples.lean](MultichainExamples.lean) · [MultichainPeriodic.lean](MultichainPeriodic.lean)
+
+## 第十章　Blackwell 最优性与折扣展开
+
+核对定理 10.1、推论 10.2、练习 10.1 至 10.5 及五份配对题解。正文另索引固定策略的有理式、折扣展开与比较、Abel–Cesàro 比较及平均最优不能推出 Blackwell 最优的反例。 [正文](../../../books/stochastic-control/10_blackwell_optimality_in_finite_control.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十章) · [来源锚](../../source-anchors/book-stochastic-control/10-blackwell-optimality.md)
+
+有限策略表的实际无限折扣值由非奇异矩阵求解。Cramer 法则和多项式介值定理给出共同折扣阈值，再复用第二章的 Bellman 最优性涵盖任意历史策略。向量 Poisson 方程给出折扣展开，第二个 Poisson 解给出一致余项界。 [BlackwellRational.lean](BlackwellRational.lean) · [BlackwellOptimality.lean](BlackwellOptimality.lean) · [MultichainDiscount.lean](MultichainDiscount.lean)
+
+有界序列的绝对可和 Cauchy 乘积给出 Abel–Cesàro 恒等式、权重前缀消失和上下极限比较。把阶段成本序列对齐实际状态动作联合律后，Blackwell 表在所有起点达到最优期望上平均。 [AbelCesaro.lean](AbelCesaro.lean) · [BlackwellAverage.lean](BlackwellAverage.lean)
+
+原三态和交替模型的折扣值均由实际核逐态核对。初始付款模型验证相同增益偏差仍可有严格折扣差、永久流量的切换值及平均最优的反例。一状态模型采用题解的双指数块长，在实际非平稳策略上验证上下平均分别为零、一，以及全零策略的双重最优性。 [BlackwellDiscountExamples.lean](BlackwellDiscountExamples.lean) · [BlackwellOpeningExamples.lean](BlackwellOpeningExamples.lean) · [BlackwellOscillatingAverage.lean](BlackwellOscillatingAverage.lean)
+
+## 第十一章　有限期指数风险
+
+核对指数确定等价的定义及界、例 11.1、定理 11.2、命题 11.3 和 11.4，以及习题 11.1 至 11.5 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
+
+有限分布的正指数矩定义确定等价。核对常数、平移、期望下界及严格性，并把上界限于正概率支持。两个指定 Bernoulli 例子核对期望、指数矩和实际排序。 [ExponentialCertaintyEquivalent.lean](ExponentialCertaintyEquivalent.lean) · [ExponentialRiskExamples.lean](ExponentialRiskExamples.lean)
+
+用原有政策树的真实路径期望建立乘法倒推。每阶段取最小的确定性 Markov 表达到所有起点的下界，原成本尺度给出终端值与逐态最小 Bellman 式。 [ExponentialRiskBellman.lean](ExponentialRiskBellman.lean)
+
+把参考转移律限制到正概率支持，在该子类型复用相对熵和 Gibbs 最优性，再把唯一最优律延拓至全状态。两点习题逐项核对倾斜后的质量、相对熵及其化简和变分最大值。 [ExponentialRiskEntropy.lean](ExponentialRiskEntropy.lean) · [ExponentialRiskEntropyExamples.lean](ExponentialRiskEntropyExamples.lean)
+
+任意概率空间上的有界实成本具有统一的二阶余项。用实际历史树的路径概率比较期望和风险最优值，共享误差界涵盖所有起点和时刻。大风险极限按正转移支持倒推，每个剩余阶段的误差至多为一次对数概率代价。原两点成本的闭式、一阶修正和大参数极限也逐项核对。 [ExponentialRiskSmallParameter.lean](ExponentialRiskSmallParameter.lean) · [ExponentialRiskSmallValue.lean](ExponentialRiskSmallValue.lean) · [ExponentialRiskWorstCase.lean](ExponentialRiskWorstCase.lean)
+
+逐阶段可变的确定收费使最优值平移相应的后缀总费用，包含并列在内的最小动作集合保持一致。两轮预防模型核对两种价值的全部候选和原题指定的相反最优选择。 [ExponentialRiskCostShift.lean](ExponentialRiskCostShift.lean) · [ExponentialRiskPrevention.lean](ExponentialRiskPrevention.lean)
+
+## 第十二章　长期风险与正转移 Bellman 算子
+
+定常对数 Bellman 算子采用一阶段真实风险价值。沿插值线的导数等于倾斜行下的增量期望。全正转移的全模型极值给出公共质量比例，逐动作取最小后得到引理 12.1 的严格跨度收缩。 [正文](../../../books/stochastic-control/12_risk_sensitive_average_and_positive_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/12-positive-risk-bellman.md) · [RiskSensitiveSpan.lean](RiskSensitiveSpan.lean)
+
+定理 12.2 给出唯一归一化偏差和唯一增长率。偏差随 Bellman 迭代几何收敛，定常最小动作表的真实路径风险达到最优增长率，任意历史策略的下极限受同一最优值约束。 [RiskSensitiveGrowth.lean](RiskSensitiveGrowth.lean) · [RiskSensitivePolicyGrowth.lean](RiskSensitivePolicyGrowth.lean)
+
+例 12.3 和习题 12.1、12.2 及两份题解均采用原转移行与成本。吸收模型逐态核对迭代和增长率，相同转移行的模型给出精确本征对、残差两端与实际零跨度。 [RiskSensitiveTwoState.lean](RiskSensitiveTwoState.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十二章)
+
+定理 12.4 用残差端点限制最优增长率、偏差跨度和真实贪心策略的增长差。习题 12.3 和 12.5 分别核对平移与零宽区间、原数值证书及归一化后的逐坐标绝对界。 [RiskSensitiveResidual.lean](RiskSensitiveResidual.lean) · [RiskSensitiveResidualExercises.lean](RiskSensitiveResidualExercises.lean)
+
+固定动作表的费用加权矩阵经对角相似变换后有共同正行和。实际无穷算子范数与常向量给出复谱半径，原定常策略的每步风险增长率与对数谱半径公式一致。 [RiskSensitiveSpectralRadius.lean](RiskSensitiveSpectralRadius.lean)
+
+习题 12.4 核对原甲乙动作的转移与费用、两个指数风险候选值及严格排序。实际定常策略的风险评价唯一选择乙，两个固定动作在普通平均成本下均为一。至此，第十二章的编号正文对象与五题及其配答均已核对。 [RiskSensitiveActionChoice.lean](RiskSensitiveActionChoice.lean)
+
+## 第十三章　正转移滤波与记忆衰减
+
+用原转移概率与读数似然构造联合核，核对预测、一步严格正后验及原归一化公式。Hilbert 距离是逐坐标对数比例的跨度。同读数下，真实后验的距离等于两个预测之间的距离。 [正文](../../../books/stochastic-control/13_positive_belief_filter_and_memory_loss.md) · [来源锚](../../source-anchors/book-stochastic-control/13-positive-belief-filter.md) · [PositiveBeliefDistance.lean](PositiveBeliefDistance.lean)
+
+引理 13.1 对实际预测列作对数插值，用同一公共质量比例比较倾斜导数。预测及共同观测更新的距离均至多为原距离的 $1-\varepsilon/M$ 倍。 [PositiveBeliefContraction.lean](PositiveBeliefContraction.lean)
+
+定理 13.2 允许初始表含零坐标。首步使后验严格正并提供共同距离界，其余步按原收缩因子缩小误差；概率公共质量公式给出总变差界。练习 13.4 核对原转移矩阵，证明窗口上界恰从五步开始通过阈值。 [PositiveBeliefWindow.lean](PositiveBeliefWindow.lean) · [PositiveBeliefWindowExample.lean](PositiveBeliefWindowExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十三章)
+
+练习 13.1 至 13.3 核对原数值后验、相反读数造成的距离和单位转移下保持不变的真实滤波过程。练习 13.5 直接复用第五章的后验平均等式。 [PositiveBeliefFilterExamples.lean](PositiveBeliefFilterExamples.lean) · [BeliefKernel.lean](BeliefKernel.lean)
+
+## 第十四章　后验收缩与长期平均成本
+
+原后验核在 Hilbert 度量下紧致，其与概率单纯形中的闭核同胚。有限最小似然和全动作的最大行间总变差均取到，原混合系数控制实际预测律和读数律的总变差。 [BeliefCoreCompact.lean](BeliefCoreCompact.lean)
+
+引理 14.1 构造真实有限读数律的耦合，核对观测不同时的概率恰为总变差。后验进入具有统一坐标下界的集合，同读数由第十三章的收缩界控制，其他情形使用集合的 Hilbert 直径，因此得到原条件期望算子的 Lipschitz 界。 [正文](../../../books/stochastic-control/14_belief_average_cost_under_contraction.md) · [来源锚](../../source-anchors/book-stochastic-control/14-belief-average-cost.md) · [BeliefObservationCoupling.lean](BeliefObservationCoupling.lean) · [BeliefStepLipschitz.lean](BeliefStepLipschitz.lean)
+
+定理 14.2 在紧 Hilbert 核上以折扣固定点的相对值取得原平均成本方程和统一的 Lipschitz 界。偏差连续延拓至整个概率单纯形，固定可测选择达到共同的期望平均成本，任意历史策略的下极限受该共同值所限。首步任选动作后再使用固定规则，仍得到相同极限。 [BeliefVanishingDiscount.lean](BeliefVanishingDiscount.lean) · [BeliefAverageOptimality.lean](BeliefAverageOptimality.lean)
+
+推论 14.3 用实际已发生的动作读数对更新有限窗口，从任意启动表重放该窗口后选择动作。原论证的两次动作值比较和共同记录距离界控制每步残差。窗口未满时可任选动作，有限起步误差不影响长期期望平均上界。 [BeliefWindowAverage.lean](BeliefWindowAverage.lean)
+
+练习 14.1 至 14.3 核对原两态观测模型的严格收缩证书、同行转移模型中末尾动作读数对对实际后验的确定性，以及区分两个直径后的两步窗口数值界。 [BeliefAverageExamples.lean](BeliefAverageExamples.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十四章)
+
+练习 14.4 将每步误差沿真实历史策略的期望成本望远镜求和，得到有限期误差及长期上下极限。练习 14.5 核对单位转移下不变的后验、依赖先验的实际平均成本和共同平均方程无解。 [BeliefAverageResidual.lean](BeliefAverageResidual.lean) · [BeliefAverageNoMixing.lean](BeliefAverageNoMixing.lean)
+
+## 第十五章　有限状态生成元的折扣统一化
+
+有限状态的合法动作集可随状态变化。原非对角速率确定退出率、生成元对角项和统一化的有限概率行。共同速率与条件期望增量相乘得到生成元作用。原折扣 Bellman 算子收缩，迭代趋于唯一固定点；同一个解也由原生成元最小方程刻画。 [正文](../../../books/stochastic-control/15_finite_ctmdp_discounted_uniformization.md) · [来源锚](../../source-anchors/book-stochastic-control/15-continuous-time-uniformization.md) · [ContinuousTimeUniformization.lean](ContinuousTimeUniformization.lean)
+
+对实际指数等待时间计算折扣因子期望和等待段的折现成本，核对原生存权重积分。练习 15.3 核对三张概率行、折扣 $3/4$、慢动作成本 $1/4$ 与快动作成本 $1/3$，以及慢动作钟响时进入状态零的概率 $1/3$。 [ContinuousTimeClockDiscount.lean](ContinuousTimeClockDiscount.lean) · [ContinuousTimeClockExample.lean](ContinuousTimeClockExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
+
+原生成元残差范数除以折现率给出 Bellman 值的最大范数误差上界。练习 15.1 的原两态方程给出值表 $(1/2,3/4)$；练习 15.4 的常值试算表得到残差 $(−1/2,1/2)$、证书 $1/2$ 和精确表误差 $1/4$。 [ContinuousTimeGeneratorResidual.lean](ContinuousTimeGeneratorResidual.lean) · [ContinuousTimeResidualExample.lean](ContinuousTimeResidualExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
+
+实际路径的期望折现积分及其策略下确界都满足 $C/\rho$ 的统一绝对值界。练习 15.5 在每个策略的概率测度下计算共同成本平移 $k/\rho$，得到最优值的相同改变量，且每个最优策略保持最优。 [ContinuousTimeCostShift.lean](ContinuousTimeCostShift.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
+
+## 第十六章　单位时间平均成本与归一偏差
+
+对统一化的实际合法转移行逐列取最小值，列和给出最大公用概率质量，正列和时可取到。原零折现算子精确复用第四章的离散跨度收缩定理。把每环收益乘时钟速率得到原单位时间生成元最小方程，参考态归一解唯一；更换参考态只平移偏差的公共常数。 [正文](../../../books/stochastic-control/16_finite_ctmdp_average_bias_and_abel_limit.md) · [来源锚](../../source-anchors/book-stochastic-control/16-continuous-time-average-bias.md) · [ContinuousTimeAverageBias.lean](ContinuousTimeAverageBias.lean) · [SpanBellman.lean](SpanBellman.lean)
+
+试算表由单位时间收益除以折现率再加上偏差组成，其生成元残差给出原两条均匀误差界与收益极限。真实折扣算子的时钟缩放产生归一偏差方程，共同概率收缩给出原跨度误差界与同参考态的最大范数收敛。 [ContinuousTimeAbelLimit.lean](ContinuousTimeAbelLimit.lean)
+
+练习 16.1 求得原单动作模型的单位时间平均收益 $2/3$ 和归一状态一偏差 $1/3$，并核对不变分布的平衡流。练习 16.4 验证任意正折现率的显式唯一解，得到原收益与相对偏差极限，以及状态零在减去 $g/\rho$ 后的非零极限 $-2/9$。 [ContinuousTimeTwoStateLimits.lean](ContinuousTimeTwoStateLimits.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
+
+练习 16.2 核对快动作的平均收益 $8/15$、归一偏差 $4/15$ 和实际动作值比较。练习 16.3 核对保留快动作或只留慢动作时的最大公共质量 $1/3$ 与 $1$，以及原跨度收缩界。练习 16.5 则计算两个吸收起点各自的时间平均与折现极限，并验证公共质量为零和共同收益方程无解。 [ContinuousTimeRepairAverage.lean](ContinuousTimeRepairAverage.lean) · [ContinuousTimeAbsorbingExample.lean](ContinuousTimeAbsorbingExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
+
+## 第十七章　未归一风险信息状态
+
+有限隐藏路径与可见历史的真实联合概率律允许核和成本随时间变化。风险状态的每个分量是过去指数成本乘实际状态与历史事件的期望，空历史处等于原先验。命题 17.1 核对确定性动作分支的源矩阵更新，并将各实际终端历史的贡献汇总成完整指数期望。 [正文](../../../books/stochastic-control/17_partial_observation_and_risk_weighted_information_states.md) · [来源锚](../../source-anchors/book-stochastic-control/17-risk-belief-history.md) · [RiskBeliefHistory.lean](RiskBeliefHistory.lean)
