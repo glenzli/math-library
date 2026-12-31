@@ -203,3 +203,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 ## 第十二章　长期风险与正转移 Bellman 算子
 
 定常对数 Bellman 算子采用一阶段真实风险价值。沿插值线的导数等于倾斜行下的增量期望。全正转移的全模型极值给出公共质量比例，逐动作取最小后得到引理 12.1 的严格跨度收缩。 [正文](../../../books/stochastic-control/12_risk_sensitive_average_and_positive_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/12-positive-risk-bellman.md) · [RiskSensitiveSpan.lean](RiskSensitiveSpan.lean)
+
+定理 12.2 给出唯一归一化偏差和唯一增长率。偏差随 Bellman 迭代几何收敛，定常最小动作表的真实路径风险达到最优增长率，任意历史策略的下极限受同一最优值约束。 [RiskSensitiveGrowth.lean](RiskSensitiveGrowth.lean) · [RiskSensitivePolicyGrowth.lean](RiskSensitivePolicyGrowth.lean)
