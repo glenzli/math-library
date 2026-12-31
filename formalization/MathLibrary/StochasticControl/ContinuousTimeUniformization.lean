@@ -46,6 +46,13 @@ The total exit rate sums the genuine off-diagonal rates. -/
 def exitRate (i : S) (a : m.Action i) : ℝ :=
   ∑ j, m.offRate i a j
 
+open Classical in
+/-- Math Workspace anchor: h-07636e2ad6c1742f
+
+The exit rate is exactly the off-diagonal sum. -/
+theorem exitRate_eq_sum (i : S) (a : m.Action i) :
+    m.exitRate i a = ∑ j, (if j = i then 0 else m.rate i a j) := rfl
+
 theorem exitRate_nonneg (i : S) (a : m.Action i) : 0 ≤ m.exitRate i a :=
   Finset.sum_nonneg (fun j _ => m.offRate_nonneg i a j)
 

@@ -241,3 +241,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 ## 第十五章　有限状态生成元的折扣统一化
 
 有限状态的合法动作集可随状态变化。原非对角速率确定退出率、生成元对角项和统一化的有限概率行。共同速率与条件期望增量相乘得到生成元作用。原折扣 Bellman 算子收缩，迭代趋于唯一固定点；同一个解也由原生成元最小方程刻画。 [正文](../../../books/stochastic-control/15_finite_ctmdp_discounted_uniformization.md) · [来源锚](../../source-anchors/book-stochastic-control/15-continuous-time-uniformization.md) · [ContinuousTimeUniformization.lean](ContinuousTimeUniformization.lean)
+
+对实际指数等待时间计算折扣因子期望和等待段的折现成本，核对原生存权重积分。练习 15.3 核对三张概率行、折扣 $3/4$、慢动作成本 $1/4$ 与快动作成本 $1/3$，以及慢动作钟响时进入状态零的概率 $1/3$。 [ContinuousTimeClockDiscount.lean](ContinuousTimeClockDiscount.lean) · [ContinuousTimeClockExample.lean](ContinuousTimeClockExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
