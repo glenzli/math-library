@@ -1,0 +1,11 @@
+# Fixed elementary-factor genus on square-root zeros (Exercise 16.3)
+
+Original `books/complex-analysis/16_infinite_products_and_weierstrass_factorization.md` lines 122–126; paired answer `books/complex-analysis/SOLUTIONS.md` lines 1214–1225; pinned revision `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a`, current excerpts byte-identical.
+
+- `sqrtGenusZero`, `sqrtGenusTwoDeviation`, `sqrtGenusTwoProduct`, `sqrtGenusOnePartial`: actual elementary factors E₂ and E₁ on positive square-root zeros, indexed from n=0 to match source n≥1.
+- `sqrtGenusTwo_converges`: real square-root norm tends to infinity. For any nonempty compact set, sufficiently late scaled arguments have norm ≤1/2, so the verified remainder theorem bounds deviation by a constant times squared-root denominator to the third power. This is exactly the summable p-series (n+1)^−3/2. Verified normal-product theorem then gives local uniform convergence on ℂ and an entire limit. No varying-index elementary factor replaces the actual fixed genus.
+- `sqrtGenusTwo_order`, `sqrtGenusTwo_zero_iff`: exact zeros sqrt(n+1); factor zeros simple by nonzero scaling derivative and standard analytic order. The sqrt sequence is injective; verified normal-product zero-order identity gives precisely order 1 at every such zero and 0 elsewhere.
+- `sqrtGenusOne_real_bound`, `sqrtGenusOne_real_tendsto_zero`: for actual positive x<1, real logarithm's nonnegative Taylor coefficients and first two terms give log(1−u)+u≤−u²/2. Apply to u=x/sqrt(n+1) to bound actual complex factors' norms, multiply, and use genuine harmonic divergence; pointwise partial products tend to 0.
+- `sqrtGenusOne_partial_origin`, `sqrtGenusOne_no_locally_uniform`: actual partial products at 0 equal 1. A hypothetical locally uniform limit is entire and continuous; uniqueness of pointwise limits forces value 1 at 0 and 0 at every real x in (0,1). The sequence 1/(n+2) tends to 0, contradicting continuity. This is an alternative complete conclusion to the source's identity-theorem contradiction.
+
+Selected target 2718/2718 compiled; 21 public and directly reused declarations independently audited, strictly only propext, Classical.choice, Quot.sound. Exact source and answer replay.
