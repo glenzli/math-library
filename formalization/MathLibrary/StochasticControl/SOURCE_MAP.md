@@ -232,6 +232,8 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 
 定理 14.2 在紧 Hilbert 核上以折扣固定点的相对值取得原平均成本方程和统一的 Lipschitz 界。偏差连续延拓至整个概率单纯形，固定可测选择达到共同的期望平均成本，任意历史策略的下极限受该共同值所限。首步任选动作后再使用固定规则，仍得到相同极限。 [BeliefVanishingDiscount.lean](BeliefVanishingDiscount.lean) · [BeliefAverageOptimality.lean](BeliefAverageOptimality.lean)
 
+推论 14.3 用实际已发生的动作读数对更新有限窗口，从任意启动表重放该窗口后选择动作。原论证的两次动作值比较和共同记录距离界控制每步残差。窗口未满时可任选动作，有限起步误差不影响长期期望平均上界。 [BeliefWindowAverage.lean](BeliefWindowAverage.lean)
+
 练习 14.1 至 14.3 核对原两态观测模型的严格收缩证书、同行转移模型中末尾动作读数对对实际后验的确定性，以及区分两个直径后的两步窗口数值界。 [BeliefAverageExamples.lean](BeliefAverageExamples.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十四章)
 
 练习 14.4 将每步误差沿真实历史策略的期望成本望远镜求和，得到有限期误差及长期上下极限。练习 14.5 核对单位转移下不变的后验、依赖先验的实际平均成本和共同平均方程无解。 [BeliefAverageResidual.lean](BeliefAverageResidual.lean) · [BeliefAverageNoMixing.lean](BeliefAverageNoMixing.lean)
