@@ -207,3 +207,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 定理 12.2 给出唯一归一化偏差和唯一增长率。偏差随 Bellman 迭代几何收敛，定常最小动作表的真实路径风险达到最优增长率，任意历史策略的下极限受同一最优值约束。 [RiskSensitiveGrowth.lean](RiskSensitiveGrowth.lean) · [RiskSensitivePolicyGrowth.lean](RiskSensitivePolicyGrowth.lean)
 
 例 12.3 和习题 12.1、12.2 及两份题解均采用原转移行与成本。吸收模型逐态核对迭代和增长率，相同转移行的模型给出精确本征对、残差两端与实际零跨度。 [RiskSensitiveTwoState.lean](RiskSensitiveTwoState.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十二章)
+
+定理 12.4 用残差端点限制最优增长率、偏差跨度和真实贪心策略的增长差。习题 12.3 和 12.5 分别核对平移与零宽区间、原数值证书及归一化后的逐坐标绝对界。 [RiskSensitiveResidual.lean](RiskSensitiveResidual.lean) · [RiskSensitiveResidualExercises.lean](RiskSensitiveResidualExercises.lean)
