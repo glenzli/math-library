@@ -217,3 +217,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 ## 第十三章　正转移滤波与记忆衰减
 
 用原转移概率与读数似然构造联合核，核对预测、一步严格正后验及原归一化公式。Hilbert 距离是逐坐标对数比例的跨度。同读数下，真实后验的距离等于两个预测之间的距离。 [正文](../../../books/stochastic-control/13_positive_belief_filter_and_memory_loss.md) · [来源锚](../../source-anchors/book-stochastic-control/13-positive-belief-filter.md) · [PositiveBeliefDistance.lean](PositiveBeliefDistance.lean)
+
+引理 13.1 对实际预测列作对数插值，用同一公共质量比例比较倾斜导数。预测及共同观测更新的距离均至多为原距离的 $1-\varepsilon/M$ 倍。 [PositiveBeliefContraction.lean](PositiveBeliefContraction.lean)
