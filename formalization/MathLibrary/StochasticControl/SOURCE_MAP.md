@@ -245,3 +245,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 对实际指数等待时间计算折扣因子期望和等待段的折现成本，核对原生存权重积分。练习 15.3 核对三张概率行、折扣 $3/4$、慢动作成本 $1/4$ 与快动作成本 $1/3$，以及慢动作钟响时进入状态零的概率 $1/3$。 [ContinuousTimeClockDiscount.lean](ContinuousTimeClockDiscount.lean) · [ContinuousTimeClockExample.lean](ContinuousTimeClockExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
 
 原生成元残差范数除以折现率给出 Bellman 值的最大范数误差上界。练习 15.1 的原两态方程给出值表 $(1/2,3/4)$；练习 15.4 的常值试算表得到残差 $(−1/2,1/2)$、证书 $1/2$ 和精确表误差 $1/4$。 [ContinuousTimeGeneratorResidual.lean](ContinuousTimeGeneratorResidual.lean) · [ContinuousTimeResidualExample.lean](ContinuousTimeResidualExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
+
+实际路径的期望折现积分及其策略下确界都满足 $C/\rho$ 的统一绝对值界。练习 15.5 在每个策略的概率测度下计算共同成本平移 $k/\rho$，得到最优值的相同改变量，且每个最优策略保持最优。 [ContinuousTimeCostShift.lean](ContinuousTimeCostShift.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十五章)
