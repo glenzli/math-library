@@ -1,0 +1,10 @@
+# Winding criteria for holomorphic logarithms and roots (Theorem 15.7)
+
+Original source lines 57–73 at revision `62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a`, exact current bytes; no separate exercise answer applies.
+
+- `HasWindingMultiples` quantifies over all actual piecewise-C¹ closed curves contained in the domain, using the verified image winding.
+- `winding_zero_logarithm_exists`, `winding_multiple_root_exists`: genuine sufficiency. In a connected open domain, actual piecewise-C¹ route reachability and its relative complement are open using extension by actual segments in a disk. Thus every point is reachable. The earlier actual change of parameter and concatenation theorems give integral additivity and reversal, so two actual routes yield a difference equal to a genuine closed-curve integral. The winding formula turns this difference into 2πimn. Choose a route integral to define L (m=0) or the divided exponential (m≥2), with the prescribed initial value. Locally appended straight segments and the earlier convex-domain primitive theorem yield the actual derivative. The actual ratios exp(L)/g or h^m/g have zero derivative and equal one at the basepoint, hence are identically one on the connected domain.
+- `holomorphic_logarithm_winding_iff`, `holomorphic_root_winding_iff`: necessity follows from the actual chain rule for the logarithm or power identity and the earlier closed-curve integral of a primitive or integer winding. Uniqueness for prescribed allowed values comes from the standard exponential and power covering lift uniqueness on the connected domain. Uniqueness means equality on the stated domain, not arbitrary values outside it.
+- `holomorphic_log_and_root_unprescribed_iff`: both plain existential iff statements, without prespecified values. Nonzero logarithm and algebraically closed root existence supply allowed initial values.
+
+Complete source, no simply-connected or preassumed path-independence hypothesis. Strict pinned selected target 2869/2869; independent 27 standard-axiom declaration replays.
