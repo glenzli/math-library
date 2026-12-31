@@ -210,4 +210,6 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 
 定理 12.4 用残差端点限制最优增长率、偏差跨度和真实贪心策略的增长差。习题 12.3 和 12.5 分别核对平移与零宽区间、原数值证书及归一化后的逐坐标绝对界。 [RiskSensitiveResidual.lean](RiskSensitiveResidual.lean) · [RiskSensitiveResidualExercises.lean](RiskSensitiveResidualExercises.lean)
 
+固定动作表的费用加权矩阵经对角相似变换后有共同正行和。实际无穷算子范数与常向量给出复谱半径，原定常策略的每步风险增长率与对数谱半径公式一致。 [RiskSensitiveSpectralRadius.lean](RiskSensitiveSpectralRadius.lean)
+
 习题 12.4 核对原甲乙动作的转移与费用、两个指数风险候选值及严格排序。实际定常策略的风险评价唯一选择乙，两个固定动作在普通平均成本下均为一。至此，第十二章的编号正文对象与五题及其配答均已核对。 [RiskSensitiveActionChoice.lean](RiskSensitiveActionChoice.lean)
