@@ -13,27 +13,6 @@ private theorem vector_nonzero {x y : ℝ} (h : x ≠ 0 ∨ y ≠ 0) : (![x, y] 
   · exact h (congrFun he 0)
   · exact h (congrFun he 1)
 
-private theorem finite_eq_finite_iff (a b : ℝ) : finite a = finite b ↔ a = b := by
-  unfold finite
-  rw [Projectivization.mk_eq_mk_iff']
-  constructor
-  · rintro ⟨k, hk⟩
-    have hy := congrFun hk 1
-    change k * 1 = 1 at hy
-    rw [mul_one] at hy
-    have hx := congrFun hk 0
-    change k * b = a at hx
-    simpa [hy] using hx.symm
-  · rintro rfl
-    exact ⟨1, one_smul _ _⟩
-
-private theorem finite_ne_infinity (a : ℝ) : finite a ≠ infinity := by
-  unfold finite
-  rw [ne_eq, mk_eq_infinity_iff]
-  norm_num
-
-private theorem infinity_ne_finite (a : ℝ) : infinity ≠ finite a := (finite_ne_infinity a).symm
-
 /-- The fourth point of exercise 3.1 in the chosen homogeneous coordinates. -/
 def exerciseD : Point := Projectivization.mk ℝ ![3, 2] (vector_nonzero (Or.inl (by norm_num)))
 

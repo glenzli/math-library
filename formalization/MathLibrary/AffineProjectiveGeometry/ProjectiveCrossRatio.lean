@@ -45,12 +45,12 @@ theorem transform_inv_left (M : ProjectiveMatrix) (P : Point) : transform M⁻¹
 theorem transform_injective (M : ProjectiveMatrix) : Function.Injective (transform M) :=
   Function.LeftInverse.injective (f := transform M) (g := transform M⁻¹) (transform_inv_left M)
 
-private theorem finiteRep_ne_zero (x : ℝ) : (![x, 1] : Coordinates) ≠ 0 := by
+theorem finiteRep_ne_zero (x : ℝ) : (![x, 1] : Coordinates) ≠ 0 := by
   intro h
   have he := congrFun h 1
   norm_num at he
 
-private theorem infinityRep_ne_zero : (![1, 0] : Coordinates) ≠ 0 := by
+theorem infinityRep_ne_zero : (![1, 0] : Coordinates) ≠ 0 := by
   intro h
   have he := congrFun h 0
   norm_num at he
@@ -90,6 +90,28 @@ theorem mk_eq_infinity_iff {u : Coordinates} (hu : u ≠ 0) :
       simp
     · change u 0 * 0 = u 1
       simp [hz]
+
+/-- Two finite projective points agree exactly when their finite coordinates agree. -/
+theorem finite_eq_finite_iff (a b : ℝ) : finite a = finite b ↔ a = b := by
+  unfold finite
+  rw [Projectivization.mk_eq_mk_iff']
+  constructor
+  · rintro ⟨k, hk⟩
+    have hy := congrFun hk 1
+    change k * 1 = 1 at hy
+    rw [mul_one] at hy
+    have hx := congrFun hk 0
+    change k * b = a at hx
+    simpa [hy] using hx.symm
+  · rintro rfl
+    exact ⟨1, one_smul _ _⟩
+
+theorem finite_ne_infinity (a : ℝ) : finite a ≠ infinity := by
+  unfold finite
+  rw [ne_eq, mk_eq_infinity_iff]
+  norm_num
+
+theorem infinity_ne_finite (a : ℝ) : infinity ≠ finite a := (finite_ne_infinity a).symm
 
 end ProjectiveLine
 
