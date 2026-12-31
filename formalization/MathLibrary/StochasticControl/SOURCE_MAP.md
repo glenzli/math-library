@@ -213,3 +213,7 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 固定动作表的费用加权矩阵经对角相似变换后有共同正行和。实际无穷算子范数与常向量给出复谱半径，原定常策略的每步风险增长率与对数谱半径公式一致。 [RiskSensitiveSpectralRadius.lean](RiskSensitiveSpectralRadius.lean)
 
 习题 12.4 核对原甲乙动作的转移与费用、两个指数风险候选值及严格排序。实际定常策略的风险评价唯一选择乙，两个固定动作在普通平均成本下均为一。至此，第十二章的编号正文对象与五题及其配答均已核对。 [RiskSensitiveActionChoice.lean](RiskSensitiveActionChoice.lean)
+
+## 第十三章　正转移滤波与记忆衰减
+
+用原转移概率与读数似然构造联合核，核对预测、一步严格正后验及原归一化公式。Hilbert 距离是逐坐标对数比例的跨度。同读数下，真实后验的距离等于两个预测之间的距离。 [正文](../../../books/stochastic-control/13_positive_belief_filter_and_memory_loss.md) · [来源锚](../../source-anchors/book-stochastic-control/13-positive-belief-filter.md) · [PositiveBeliefDistance.lean](PositiveBeliefDistance.lean)
