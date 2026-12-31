@@ -1,0 +1,4 @@
+# 二元约化整数型的判别式与有限系数界
+对应[第二十六章公式26.4](../../../books/classical-number-theory/26_positive_binary_quadratic_form_reduction_and_ideal_classes.md)、[Lean模块](ReducedBinaryFormBound.lean)、[局部来源索引](../../source-anchors/book-classical-number-theory/reduced-binary-form-bound.jsonl)、[稳定锚文稿](../../source-anchors/book-classical-number-theory/appendix-bx-reduced-binary-form-bound.md)。
+
+复用已验26.3习题的真实quadraticReducedBoundary谓词。任意实际整数约化型的判别式D=b²−4ac满足D≤−3a²，因a>0故负；证明1≤a≤√(|D|/3)及−a≤b≤a，进一步验证固定正a,b,D时末系数c精确有理式(b²−D)/(4a)并且唯一。此为有限枚举的实际数学界，不冒认一般约化存在唯一性或理想类对应完成。固定源83557766cc91383beb8d514e1de88083b5494b33；固定Lean4.29.1/Mathlib5e932f97dd25535344f80f9dd8da3aab83df0fe6，单模块严格编译，两个公开声明独立公理复验仅标准公理。前置模块QuadraticBoundarySwapExample.lean SHA256 23c0b36c3c39b94d1d484d36946180c6fa0c147895d8f46c1c5cfaf0ccc3d592 未变。未修改公共入口、未全量构建。

@@ -1,0 +1,4 @@
+# 四维整数格的真实列基、基本域余体积及格点
+对应[第二十四章配题24.2](../../../books/classical-number-theory/24_four_square_theorem_via_a_four_dimensional_lattice.md)、[原配答](../../../books/classical-number-theory/SOLUTIONS.md#第二十四章)、[Lean模块](FourDimensionalLatticeExample.lean)、[局部来源索引](../../source-anchors/book-classical-number-theory/four-dimensional-lattice-example.jsonl)、[稳定锚文稿](../../source-anchors/book-classical-number-theory/appendix-bo-four-dimensional-lattice-example.md)。
+
+原配答实际四列整数向量组成可逆实矩阵，标准上三角行列式为49；由非零行列式构造真实实基。使用ZSpan.isAddFundamentalDomain对实际整数张成子模给出真正基本域，再以volume_real_fundamentalDomain求Lebesgue余体积49（非仅命名det）。整数同余等价两整数系数表示。实际矩阵乘法给(-2,1,1,1)，其属于该整数张成子模，两同余成立、平方和7。未宣称一般四维格/Minkowski定理完成。固定教材83557766cc91383beb8d514e1de88083b5494b33原文配答一致；固定Lean4.29.1/Mathlib5e932f97dd25535344f80f9dd8da3aab83df0fe6，单模块严格编译，五公开声明独立公理复验仅标准公理。未修改公共入口、未全量构建。

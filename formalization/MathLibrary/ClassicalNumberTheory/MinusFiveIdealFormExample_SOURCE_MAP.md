@@ -1,0 +1,4 @@
+# 虚二次整数坐标理想的真实归一化二次型
+对应[第二十六章配题26.4](../../../books/classical-number-theory/26_positive_binary_quadratic_form_reduction_and_ideal_classes.md)、[原配答](../../../books/classical-number-theory/SOLUTIONS.md#第二十六章)、[Lean模块](MinusFiveIdealFormExample.lean)、[局部来源索引](../../source-anchors/book-classical-number-theory/minus-five-ideal-form-example.jsonl)、[稳定锚文稿](../../source-anchors/book-classical-number-theory/appendix-bw-minus-five-ideal-form-example.md)。
+
+采用前章给定的整数坐标环Zsqrtd(-5)，不冒认一般RingOfIntegers识别。在此环实际Ideal.span{2,1+√−5}是模2映射核，实际两个整数系数存在且唯一、真实商集合基数2及矩阵det2。指定实际复向量2和1+i√5正向面积2√5>0，按理想指数2归一化真实模平方得到2x²+2xy+3y²；判别式−20、本原和约化边界均核对。另以任意生成元范数整除4和6后排除1及2严格证明此坐标环中真实理想非主，对应原配答最后说明。未宣称一般类群对应完成。固定教材83557766cc91383beb8d514e1de88083b5494b33原文配答一致；固定Lean4.29.1/Mathlib5e932f97dd25535344f80f9dd8da3aab83df0fe6，单模块严格编译，六公开声明独立公理复验仅标准公理。未修改公共入口、未全量构建。
