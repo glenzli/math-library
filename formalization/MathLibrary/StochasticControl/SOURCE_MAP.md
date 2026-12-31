@@ -253,3 +253,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 对统一化的实际合法转移行逐列取最小值，列和给出最大公用概率质量，正列和时可取到。原零折现算子精确复用第四章的离散跨度收缩定理。把每环收益乘时钟速率得到原单位时间生成元最小方程，参考态归一解唯一；更换参考态只平移偏差的公共常数。 [正文](../../../books/stochastic-control/16_finite_ctmdp_average_bias_and_abel_limit.md) · [来源锚](../../source-anchors/book-stochastic-control/16-continuous-time-average-bias.md) · [ContinuousTimeAverageBias.lean](ContinuousTimeAverageBias.lean) · [SpanBellman.lean](SpanBellman.lean)
 
 试算表由单位时间收益除以折现率再加上偏差组成，其生成元残差给出原两条均匀误差界与收益极限。真实折扣算子的时钟缩放产生归一偏差方程，共同概率收缩给出原跨度误差界与同参考态的最大范数收敛。 [ContinuousTimeAbelLimit.lean](ContinuousTimeAbelLimit.lean)
+
+练习 16.1 求得原单动作模型的单位时间平均收益 $2/3$ 和归一状态一偏差 $1/3$，并核对不变分布的平衡流。练习 16.4 验证任意正折现率的显式唯一解，得到原收益与相对偏差极限，以及状态零在减去 $g/\rho$ 后的非零极限 $-2/9$。 [ContinuousTimeTwoStateLimits.lean](ContinuousTimeTwoStateLimits.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
