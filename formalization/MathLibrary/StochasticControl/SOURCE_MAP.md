@@ -188,12 +188,14 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 
 ## 第十一章　有限期指数风险
 
-已核对指数确定等价的定义及界、例 11.1、定理 11.2、命题 11.3，以及习题 11.1、11.3 至 11.5 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
+核对指数确定等价的定义及界、例 11.1、定理 11.2、命题 11.3 和 11.4，以及习题 11.1 至 11.5 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
 
 有限分布的正指数矩定义确定等价。核对常数、平移、期望下界及严格性，并把上界限于正概率支持。两个指定 Bernoulli 例子核对期望、指数矩和实际排序。 [ExponentialCertaintyEquivalent.lean](ExponentialCertaintyEquivalent.lean) · [ExponentialRiskExamples.lean](ExponentialRiskExamples.lean)
 
 用原有政策树的真实路径期望建立乘法倒推。每阶段取最小的确定性 Markov 表达到所有起点的下界，原成本尺度给出终端值与逐态最小 Bellman 式。 [ExponentialRiskBellman.lean](ExponentialRiskBellman.lean)
 
 把参考转移律限制到正概率支持，在该子类型复用相对熵和 Gibbs 最优性，再把唯一最优律延拓至全状态。两点习题逐项核对倾斜后的质量、相对熵及其化简和变分最大值。 [ExponentialRiskEntropy.lean](ExponentialRiskEntropy.lean) · [ExponentialRiskEntropyExamples.lean](ExponentialRiskEntropyExamples.lean)
+
+任意概率空间上的有界实成本具有统一的二阶余项。用实际历史树的路径概率比较期望和风险最优值，共享误差界涵盖所有起点和时刻。大风险极限按正转移支持倒推，每个剩余阶段的误差至多为一次对数概率代价。原两点成本的闭式、一阶修正和大参数极限也逐项核对。 [ExponentialRiskSmallParameter.lean](ExponentialRiskSmallParameter.lean) · [ExponentialRiskSmallValue.lean](ExponentialRiskSmallValue.lean) · [ExponentialRiskWorstCase.lean](ExponentialRiskWorstCase.lean)
 
 逐阶段可变的确定收费使最优值平移相应的后缀总费用，包含并列在内的最小动作集合保持一致。两轮预防模型核对两种价值的全部候选和原题指定的相反最优选择。 [ExponentialRiskCostShift.lean](ExponentialRiskCostShift.lean) · [ExponentialRiskPrevention.lean](ExponentialRiskPrevention.lean)
