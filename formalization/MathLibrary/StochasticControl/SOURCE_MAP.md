@@ -199,3 +199,7 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 任意概率空间上的有界实成本具有统一的二阶余项。用实际历史树的路径概率比较期望和风险最优值，共享误差界涵盖所有起点和时刻。大风险极限按正转移支持倒推，每个剩余阶段的误差至多为一次对数概率代价。原两点成本的闭式、一阶修正和大参数极限也逐项核对。 [ExponentialRiskSmallParameter.lean](ExponentialRiskSmallParameter.lean) · [ExponentialRiskSmallValue.lean](ExponentialRiskSmallValue.lean) · [ExponentialRiskWorstCase.lean](ExponentialRiskWorstCase.lean)
 
 逐阶段可变的确定收费使最优值平移相应的后缀总费用，包含并列在内的最小动作集合保持一致。两轮预防模型核对两种价值的全部候选和原题指定的相反最优选择。 [ExponentialRiskCostShift.lean](ExponentialRiskCostShift.lean) · [ExponentialRiskPrevention.lean](ExponentialRiskPrevention.lean)
+
+## 第十二章　长期风险与正转移 Bellman 算子
+
+定常对数 Bellman 算子采用一阶段真实风险价值。沿插值线的导数等于倾斜行下的增量期望。全正转移的全模型极值给出公共质量比例，逐动作取最小后得到引理 12.1 的严格跨度收缩。 [正文](../../../books/stochastic-control/12_risk_sensitive_average_and_positive_bellman.md) · [来源锚](../../source-anchors/book-stochastic-control/12-positive-risk-bellman.md) · [RiskSensitiveSpan.lean](RiskSensitiveSpan.lean)
