@@ -255,3 +255,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 试算表由单位时间收益除以折现率再加上偏差组成，其生成元残差给出原两条均匀误差界与收益极限。真实折扣算子的时钟缩放产生归一偏差方程，共同概率收缩给出原跨度误差界与同参考态的最大范数收敛。 [ContinuousTimeAbelLimit.lean](ContinuousTimeAbelLimit.lean)
 
 练习 16.1 求得原单动作模型的单位时间平均收益 $2/3$ 和归一状态一偏差 $1/3$，并核对不变分布的平衡流。练习 16.4 验证任意正折现率的显式唯一解，得到原收益与相对偏差极限，以及状态零在减去 $g/\rho$ 后的非零极限 $-2/9$。 [ContinuousTimeTwoStateLimits.lean](ContinuousTimeTwoStateLimits.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
+
+练习 16.2 核对快动作的平均收益 $8/15$、归一偏差 $4/15$ 和实际动作值比较。练习 16.3 核对保留快动作或只留慢动作时的最大公共质量 $1/3$ 与 $1$，以及原跨度收缩界。练习 16.5 则计算两个吸收起点各自的时间平均与折现极限，并验证公共质量为零和共同收益方程无解。 [ContinuousTimeRepairAverage.lean](ContinuousTimeRepairAverage.lean) · [ContinuousTimeAbsorbingExample.lean](ContinuousTimeAbsorbingExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十六章)
