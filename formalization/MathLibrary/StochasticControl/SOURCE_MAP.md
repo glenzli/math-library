@@ -22,7 +22,7 @@
 | 第八章的练习 8.1 至 8.5 | 5 | 0 | 0 |
 | 第九章的 8 个编号对象、闭类进入尾界、周期反例和吸收投影定义 | 11 | 0 | 0 |
 | 第十章的 7 个编号对象及 5 项正文结果 | 12 | 0 | 0 |
-| 第十一章的指数确定等价、例 11.1、定理 11.2 及习题 11.1 | 4 | 0 | 0 |
+| 第十一章的指数确定等价、例 11.1、定理 11.2、命题 11.3 及习题 11.1、11.3 | 6 | 0 | 0 |
 
 ## 第一章　有限期模型
 
@@ -188,8 +188,10 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 
 ## 第十一章　有限期指数风险
 
-本批核对指数确定等价的定义及界、例 11.1、定理 11.2，以及习题 11.1 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
+已核对指数确定等价的定义及界、例 11.1、定理 11.2、命题 11.3，以及习题 11.1、11.3 与配对题解。 [正文](../../../books/stochastic-control/11_finite_horizon_exponential_risk.md) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十一章) · [来源锚](../../source-anchors/book-stochastic-control/11-exponential-risk.md)
 
 有限分布的正指数矩定义确定等价。核对常数、平移、期望下界及严格性，并把上界限于正概率支持。两个指定 Bernoulli 例子核对期望、指数矩和实际排序。 [ExponentialCertaintyEquivalent.lean](ExponentialCertaintyEquivalent.lean) · [ExponentialRiskExamples.lean](ExponentialRiskExamples.lean)
 
 用原有政策树的真实路径期望建立乘法倒推。每阶段取最小的确定性 Markov 表达到所有起点的下界，原成本尺度给出终端值与逐态最小 Bellman 式。 [ExponentialRiskBellman.lean](ExponentialRiskBellman.lean)
+
+把参考转移律限制到正概率支持，在该子类型复用相对熵和 Gibbs 最优性，再把唯一最优律延拓至全状态。两点习题逐项核对倾斜后的质量、相对熵及其化简和变分最大值。 [ExponentialRiskEntropy.lean](ExponentialRiskEntropy.lean) · [ExponentialRiskEntropyExamples.lean](ExponentialRiskEntropyExamples.lean)
