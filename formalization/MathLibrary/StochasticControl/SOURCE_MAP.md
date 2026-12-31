@@ -223,3 +223,7 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 定理 13.2 允许初始表含零坐标。首步使后验严格正并提供共同距离界，其余步按原收缩因子缩小误差；概率公共质量公式给出总变差界。练习 13.4 核对原转移矩阵，证明窗口上界恰从五步开始通过阈值。 [PositiveBeliefWindow.lean](PositiveBeliefWindow.lean) · [PositiveBeliefWindowExample.lean](PositiveBeliefWindowExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十三章)
 
 练习 13.1 至 13.3 核对原数值后验、相反读数造成的距离和单位转移下保持不变的真实滤波过程。练习 13.5 直接复用第五章的后验平均等式。 [PositiveBeliefFilterExamples.lean](PositiveBeliefFilterExamples.lean) · [BeliefKernel.lean](BeliefKernel.lean)
+
+## 第十四章　后验收缩与长期平均成本
+
+引理 14.1 构造真实有限读数律的耦合，核对观测不同时的概率恰为总变差。后验进入具有统一坐标下界的集合，同读数由第十三章的收缩界控制，其他情形使用集合的 Hilbert 直径，因此得到原条件期望算子的 Lipschitz 界。 [正文](../../../books/stochastic-control/14_belief_average_cost_under_contraction.md) · [来源锚](../../source-anchors/book-stochastic-control/14-belief-average-cost.md) · [BeliefObservationCoupling.lean](BeliefObservationCoupling.lean) · [BeliefStepLipschitz.lean](BeliefStepLipschitz.lean)
