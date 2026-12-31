@@ -221,3 +221,5 @@ python3 verify_sources.py --index MathLibrary/StochasticControl/SOURCE_INDEX.jso
 引理 13.1 对实际预测列作对数插值，用同一公共质量比例比较倾斜导数。预测及共同观测更新的距离均至多为原距离的 $1-\varepsilon/M$ 倍。 [PositiveBeliefContraction.lean](PositiveBeliefContraction.lean)
 
 定理 13.2 允许初始表含零坐标。首步使后验严格正并提供共同距离界，其余步按原收缩因子缩小误差；概率公共质量公式给出总变差界。练习 13.4 核对原转移矩阵，证明窗口上界恰从五步开始通过阈值。 [PositiveBeliefWindow.lean](PositiveBeliefWindow.lean) · [PositiveBeliefWindowExample.lean](PositiveBeliefWindowExample.lean) · [题解](../../../books/stochastic-control/SOLUTIONS.md#第十三章)
+
+练习 13.1 至 13.3 核对原数值后验、相反读数造成的距离和单位转移下保持不变的真实滤波过程。练习 13.5 直接复用第五章的后验平均等式。 [PositiveBeliefFilterExamples.lean](PositiveBeliefFilterExamples.lean) · [BeliefKernel.lean](BeliefKernel.lean)
