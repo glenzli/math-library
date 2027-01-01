@@ -518,6 +518,7 @@ import MathLibrary.Combinatorics.SymmetricChains.StrongSperner.CenterLayers
 import MathLibrary.Foundations.RootedTreeHeight
 import MathLibrary.Foundations.WellFoundedRecursion
 import MathLibrary.FunctionalAnalysis.LInfinityWeakStarCoordinates
+import MathLibrary.FunctionalAnalysis.LInfinityTailWeakStar
 import MathLibrary.Geometry.BoxMixedVolume
 import MathLibrary.Geometry.ClosedEquilateralExamples
 import MathLibrary.Geometry.ConicNucleus
