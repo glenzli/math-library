@@ -22,7 +22,7 @@ Math Library 是一套从本科基础延伸到研究生理论和现代专题的�
 
 - **教材正文**：按[写作规范](books/SKILL.md)说明假设、结论和证明责任，区分书内证明、外部输入和未解决问题。
 - **仓库检查**：`make check` 使用 Python 3 和 Git 检查 Markdown、公式标记、本地链接和部分书册结构。通过不等于数学证明已逐条复核。
-- **Lean 形式化**：先写审教材，再分批形式化。只有已与正文陈述对齐并通过相应检查的条目才计入形式化；状态见[形式化登记](books/FORMALIZATION_REGISTER.jsonl)。
+- **Lean 形式化**：先写审教材，再分批形式化。只有已与正文陈述对齐并通过相应检查的条目才计入形式化；[形式化登记](books/FORMALIZATION_REGISTER.jsonl)是教材对象清单；已复核的模块级证据见[形式化来源索引与复核说明](formalization/README.md#来源索引)。
 
 ## 许可
 

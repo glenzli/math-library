@@ -22,7 +22,7 @@ Read the Markdown directly or open a book's `book.json` in Markdown Book. The MS
 
 - **Mathematical text:** The [writing standards](books/SKILL.md) require precise assumptions and conclusions, and distinguish proofs given in the book, results taken from outside sources, and open problems.
 - **Repository checks:** `make check` uses Python 3 and Git to check Markdown, formula markup, local links, and selected book structure. A passing check is not a proof-by-proof mathematical review.
-- **Lean formalization:** Writing and review come first, followed by formalization in batches. Only statements matched to the text and checked in Lean count as formalized; see the [formalization register](books/FORMALIZATION_REGISTER.jsonl).
+- **Lean formalization:** Writing and review come first, followed by formalization in batches. Only statements matched to the text and checked in Lean count as formalized; the [formalization register](books/FORMALIZATION_REGISTER.jsonl) inventories textbook objects, while [module-level source indexes and verification notes](formalization/README.md#来源索引) record checked evidence.
 
 ## License
 
