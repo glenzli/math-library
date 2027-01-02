@@ -1,24 +1,24 @@
 # 第九十章　经验 Wasserstein-1 距离的紧性判据与矩收敛
 
-第89章已建立任意有限区间上的经验分布桥积分极限。若总体测度有无限支撑，则有限一阶矩只保证距离本身有限，并不保证平方根样本量尺度稳定。本章找出一项精确的尾积分条件，证明它等价于缩放 Wasserstein-1 距离族的紧性，并在该条件下求得期望和二阶矩的极限。
+本章在有限一阶矩假设下讨论无界支撑总体的经验 Wasserstein-1 距离。建立一个关于分布函数的可积性条件，并证明该条件等价于乘以样本量平方根的经验距离族紧。在该条件下，进一步证明期望和二阶矩收敛并计算若干具体分布的极限常数。
 
-## 90.1 关键可积尾量
+## 90.1 尾积分条件与分布收敛的充分性
 
-沿用第89章 $F,F_n,G_n,V_n=\sqrt n W_1(\mu_n,\mu)$，假设 $\mu$ 有有限一阶矩。定义（允许无穷）
+沿用第89章 $F,F_n,G_n,V_n=\sqrt n W_1(\mu_n,\mu)$，假设 $\mu$ 有有限一阶矩。定义下列可取无穷值的非负积分
 
 $$
 J(F)=\int_{\mathbb R}\sqrt{F(x)(1-F(x))}\,dx.
 $$
 
-对每个 $x$，经验中心和 $G_n(x)$ 的方差精确等于 $F(x)(1-F(x))$，同时桥 $B(F(x))$ 的方差也等于此值。因此对任意 Borel 集 $A\subset\mathbb R$，
+对每个 $x$，中心化经验过程 $G_n(x)$ 的方差精确等于 $F(x)(1-F(x))$，同时，布朗桥 $B(F(x))$ 的方差也等于此值。因此对任意 Borel 集 $A\subset\mathbb R$，
 
 $$
 \left\|\int_A|G_n(x)|dx\right\|_2\le\int_A\sqrt{F(x)(1-F(x))}\,dx.
 $$
 
-桥积分也有相同上界，这是 Minkowski 积分不等式（可通过先在有界区间截断，再应用单调收敛得到无界情形）。若 $J(F)<\infty$，尾区间 $A=\mathbb R\setminus[-R,R]$ 的上界随 $R\to\infty$ 趋零，且对 $n$ 一致。特别完整桥积分 $V=\int_{\mathbb R}|B(F(x))|dx$ 属于 $L^2$，$\|V_n\|_2,\|V\|_2\le J(F)$。
+依据同样的 Minkowski 积分不等式，布朗桥积分亦满足该上界（无界情形可先在有界区间截断，再应用单调收敛）。若 $J(F)<\infty$，尾部区域 $A=\mathbb R\setminus[-R,R]$ 的上界随 $R\to\infty$ 趋零，且对 $n$ 一致。特别地，全空间上的桥积分 $V=\int_{\mathbb R}|B(F(x))|dx$ 属于 $L^2$，$\|V_n\|_2,\|V\|_2\le J(F)$。
 
-用第89章有限区间分布收敛，配合上述尾部消失及任意有界 Lipschitz 测试函数（先截断、再令样本量趋无穷、最后令 $R\to\infty$），便得
+结合第89章有限区间的分布收敛、上述尾积分的一致趋零性质以及任意有界 Lipschitz 测试函数（先截断、再令样本量趋无穷、最后令 $R\to\infty$），可得
 
 $$
 \boxed{\sqrt n W_1(\mu_n,\mu)\ \Longrightarrow\ \int_{\mathbb R}|B(F(x))|dx}
@@ -27,7 +27,7 @@ $$
 
 这一充分条件与分布函数是否连续无关。
 
-## 90.2 期望的精确常数及必要性
+## 90.2 期望收敛与尾积分条件的必要性
 
 对于任意固定 $x$，一维中心极限定理给 $G_n(x)\Rightarrow N(0,F(x)(1-F(x)))$。其二阶矩有统一界，所以绝对值族均匀可积，进而
 
@@ -35,16 +35,16 @@ $$
 \mathbb E|G_n(x)|\longrightarrow \sqrt{\frac2\pi}\sqrt{F(x)(1-F(x))}.
 $$
 
-特别当 $F(x)$ 等于零或一时，两侧均为零。若 $J(F)<\infty$，借助 $\mathbb E|G_n(x)|\le\sqrt{F(x)(1-F(x))}$ 和支配收敛，Tonelli 得到
+特别地，当 $F(x)$ 等于零或一时，两侧均为零。若 $J(F)<\infty$，借助 $\mathbb E|G_n(x)|\le\sqrt{F(x)(1-F(x))}$，由 Tonelli 定理及支配收敛定理得到
 
 $$
 \lim_{n\to\infty}\sqrt n\,\mathbb E W_1(\mu_n,\mu)
 =\mathbb EV=\sqrt{\frac2\pi}J(F).
 $$
 
-若 $J(F)=\infty$，则对非负函数 $\mathbb E|G_n(x)|$ 使用 Fatou 引理，得 $\liminf_n \mathbb EV_n=\infty$，即期望发散。故 $\sup_n\sqrt n\,\mathbb EW_1<\infty$ 当且仅当 $J(F)<\infty$（这里每个 $\mathbb EW_1$ 因有限一阶矩仍有限）。但期望发散通常不自动蕴含分布族不紧，需要下一节的论证。
+若 $J(F)=\infty$，则对非负函数 $\mathbb E|G_n(x)|$ 使用 Fatou 引理，得 $\liminf_n \mathbb EV_n=\infty$，即期望趋于无穷。故 $\sup_n\sqrt n\,\mathbb EW_1<\infty$ 当且仅当 $J(F)<\infty$（这里每个 $\mathbb EW_1$ 因有限一阶矩仍有限）。期望趋于无穷本身不蕴含分布族不紧，后者还需下节证明。
 
-## 90.3 紧性的必要性
+## 90.3 紧性的必要条件
 
 假设 $J(F)=\infty$。令 $J_R=\int_{-R}^R\sqrt{F(1-F)}dx$，$V_R=\int_{-R}^R|B(F(x))|dx$。根据前述计算
 
@@ -53,7 +53,7 @@ $$
 \mathbb EV_R^2\le J_R^2.
 $$
 
-对于任意非负随机变量 $Y\in L^2$、$\mathbb EY>0$，Cauchy–Schwarz 给
+对于任意非负随机变量 $Y\in L^2$、$\mathbb EY>0$，应用 Cauchy–Schwarz 不等式可得
 
 $$
 \mathbb EY\le\tfrac12\mathbb EY+
@@ -74,27 +74,27 @@ $$
 \ge\mathbb P(V_R>K)\ge\frac1{2\pi}.
 $$
 
-由于这个正下界不依赖 $K$，$(V_n)$ 不可能紧。反向 $J(F)<\infty$ 时，统一二阶矩上界即给紧性。所以 $J(F)<\infty$ 与紧性等价。此处的必要性只给足以排除紧性的尾概率下界，并未声称 $V_n\to\infty$ 依概率成立。
+由于该正下界与 $K$ 无关，$(V_n)$ 不紧。反之，$J(F)<\infty$ 时，统一二阶矩上界蕴含紧性。所以 $J(F)<\infty$ 与紧性等价。此处的必要性只给足以排除紧性的尾概率下界，并未声称 $V_n\to\infty$ 依概率成立。
 
-## 90.4 二阶矩收敛及实例
+## 90.4 二阶矩收敛及例子
 
-在 $J(F)<\infty$ 情形，要得到二阶矩极限，还需避免仅从分布收敛与二阶矩有界推断矩收敛。固定区间 $[a,b]$。对固定 $x$，写 $G_n(x)=n^{-1/2}\sum_{i=1}^nY_i$，其中 $Y_i=\mathbf1_{\{X_i\le x\}}-F(x)$ 独立、零均值且绝对值至多一。展开四阶矩有
+在 $J(F)<\infty$ 情形，要得到二阶矩极限，不能仅依据分布收敛及二阶矩有界，还需控制尾部积分。固定区间 $[a,b]$。对固定 $x$，写 $G_n(x)=n^{-1/2}\sum_{i=1}^nY_i$，其中 $Y_i=\mathbf1_{\{X_i\le x\}}-F(x)$ 独立、零均值且绝对值至多一。展开四阶矩可得
 
 $$
 \mathbb E G_n(x)^4
 =n^{-1}\mathbb EY_1^4+3(1-1/n)(\mathbb EY_1^2)^2\le4 .
 $$
 
-由 Minkowski，$\|V_n[a,b]\|_4\le4^{1/4}(b-a)$。因此局部统计量的平方均匀可积，第89章的分布收敛给其二阶矩收敛到桥积分的二阶矩。再令 $[a,b]=[-R,R]$ 增大，利用第90.1节的统一 $L^2$ 尾界及 $|\|V_n\|_2-\|V_n[-R,R]\|_2|\le\|V_n-V_n[-R,R]\|_2$，得到
+由 Minkowski，$\|V_n[a,b]\|_4\le4^{1/4}(b-a)$。因此局部统计量的平方构成均匀可积族，结合第89章的分布收敛，其二阶矩收敛至桥积分的二阶矩。再取 $[a,b]=[-R,R]$ 并逐步扩大区间，利用第90.1节的统一 $L^2$ 尾界及 $|\|V_n\|_2-\|V_n[-R,R]\|_2|\le\|V_n-V_n[-R,R]\|_2$，得到
 
 $$
 \mathbb EV_n^2\longrightarrow\mathbb EV^2,\qquad
 \operatorname{Var}V_n\longrightarrow\operatorname{Var}V.
 $$
 
-举例，若 $\mu$ 为 $[0,1]$ 上均匀分布，$J(F)=\int_0^1\sqrt{x(1-x)}dx=\pi/8$，所以 $\sqrt n\,\mathbb E W_1\to\sqrt{2\pi}/8$。若总体为 Pareto 分布，$F(x)=0$ 当 $x<1$，$F(x)=1-x^{-\alpha}$ 当 $x\ge1$，有限一阶矩等价于 $\alpha>1$。但在 $x$ 大时 $\sqrt{F(x)(1-F(x))}\asymp x^{-\alpha/2}$，故平方根尺度紧性的条件恰为 $\alpha>2$；$1<\alpha\le2$ 时虽然 W1 有限，标准平方根尺度却不紧。更一般地，有限 $2+\epsilon$ 阶矩通过 Markov 尾界蕴含 $J(F)<\infty$，而有限二阶矩本身未必足够。
+例如，若 $\mu$ 为 $[0,1]$ 上均匀分布，$J(F)=\int_0^1\sqrt{x(1-x)}dx=\pi/8$，所以 $\sqrt n\,\mathbb E W_1\to\sqrt{2\pi}/8$。若总体为 Pareto 分布，$F(x)=0$ 当 $x<1$，$F(x)=1-x^{-\alpha}$ 当 $x\ge1$，有限一阶矩等价于 $\alpha>1$。当 $x$ 充分大时 $\sqrt{F(x)(1-F(x))}\asymp x^{-\alpha/2}$，故样本量平方根缩放后紧性的条件恰为 $\alpha>2$；$1<\alpha\le2$ 时虽然 Wasserstein-1 距离有限，按样本量平方根缩放后的距离族却不紧。更一般地，有限 $2+\epsilon$ 阶矩通过 Markov 尾界蕴含 $J(F)<\infty$，而有限二阶矩本身未必足够。
 
-## 习题
+## 90.5 习题
 
 <div data-mb-exercise="ch90-ex01">
 
@@ -113,12 +113,12 @@ $$
 </div>
 <div data-mb-exercise="ch90-ex04">
 
-构造一个非负总体分布，尾概率在充分大的 $x$ 上等于 $x^{-2}(\log x)^{-2}$，证明它有有限二阶矩而 $J(F)$ 发散。说明该反例的平方根尺度结论。
+构造一个集中于非负半轴的总体分布，尾概率在充分大的 $x$ 上等于 $x^{-2}(\log x)^{-2}$，证明它有有限二阶矩而 $J(F)$ 发散。说明该反例的样本量平方根缩放后的结论。
 
 </div>
 <div data-mb-exercise="ch90-ex05">
 
-不使用任何 Gaussian 集中定理，证明第90.3节的尾概率统一正下界，并解释为何它只能直接说明统计量族不紧，而非依概率趋于无穷。
+不使用任何高斯集中不等式，证明第90.3节的尾概率统一正下界，并解释为何它只能直接说明统计量分布族不紧，而非依概率趋于无穷。
 
 </div>
 
