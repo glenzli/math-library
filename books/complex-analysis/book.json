@@ -706,32 +706,32 @@
     {
       "id": "rational-composition-ramification-defects",
       "file": "139_rational_composition_ramification_defects.md",
-      "title": "第一百三十九章 有理复合中的亏值传递、分歧预算与指数锐族"
+      "title": "第一百三十九章 有理复合的亏值传递、总分歧数与指数函数等号情形"
     },
     {
       "id": "marty-zalcman-rescaling-normality",
       "file": "140_marty_zalcman_rescaling_normality.md",
-      "title": "第一百四十章 Marty 判据与 Zalcman 非正规族缩放引理"
+      "title": "第一百四十章 Marty 正规性判据与 Zalcman 引理"
     },
     {
       "id": "ramified-normality-spherical-derivative",
       "file": "141_ramified_normality_spherical_derivative.md",
-      "title": "第一百四十一章 有界球面导数的增长界与分歧正规性判据"
+      "title": "第一百四十一章 有界球面导数、增长估计与分歧型正规性判据"
     },
     {
       "id": "schottky-root-normality-landau-derivative",
       "file": "142_schottky_root_normality_landau_derivative.md",
-      "title": "第一百四十二章 Schottky 根归一化增长界与 Landau 型导数限制"
+      "title": "第一百四十二章 Schottky 增长定理与 Landau 型导数估计"
     },
     {
       "id": "ramified-big-picard-circular-oscillation",
       "file": "143_ramified_big_picard_circular_oscillation.md",
-      "title": "第一百四十三章 穿孔圆盘的球面振荡判据与分歧型大 Picard"
+      "title": "第一百四十三章 穿孔圆盘的球面振荡判据与分歧型大 Picard 定理"
     },
     {
       "id": "moving-rational-nevanlinna-characteristic-resultants",
       "file": "144_moving_rational_nevanlinna_characteristic_resultants.md",
-      "title": "第一百四十四章 变系数有理复合的特征增长与结式证书"
+      "title": "第一百四十四章 变系数有理复合的 Nevanlinna 特征与结式"
     },
     {
       "id": "finite-order-malmquist-riccati-differential-equations",
