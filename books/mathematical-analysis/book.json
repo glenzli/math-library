@@ -536,32 +536,32 @@
     {
       "id": "inverse-clock-time-changed-semigroups-and-volterra",
       "file": "103_inverse_clock_time_changed_semigroups_and_volterra.md",
-      "title": "第一百零三章 逆时钟时间变换算子半群与广义 Volterra 演化"
+      "title": "第一百零三章　逆时钟时间变换半群与 Volterra 演化方程"
     },
     {
       "id": "sharp-wirtinger-poincare-interval-boundary-conditions",
       "file": "104_sharp_wirtinger_poincare_interval_boundary_conditions.md",
-      "title": "第一百零四章 区间上的锐 Wirtinger 不等式与三类边界条件"
+      "title": "第一百零四章　区间上的最佳 Poincaré–Wirtinger 不等式"
     },
     {
       "id": "weighted-hardy-critical-logarithmic-inequalities",
       "file": "105_weighted_hardy_critical_logarithmic_inequalities.md",
-      "title": "第一百零五章 加权 Hardy 不等式与临界对数权"
+      "title": "第一百零五章　加权 Hardy 不等式与临界对数权"
     },
     {
       "id": "real-line-sharp-h1-embedding-gagliardo-nirenberg-nash",
       "file": "106_real_line_sharp_h1_embedding_gagliardo_nirenberg_nash.md",
-      "title": "第一百零六章 实线一阶能量的锐一致嵌入、插值与 Nash 界"
+      "title": "第一百零六章　实线的一阶 Sobolev 嵌入、插值与 Nash 不等式"
     },
     {
       "id": "multidimensional-sobolev-loomis-whitney-and-critical-failure",
       "file": "107_multidimensional_sobolev_loomis_whitney_and_critical_failure.md",
-      "title": "第一百零七章 多维 Sobolev 不等式的坐标积分证明与临界失败"
+      "title": "第一百零七章　多维 Sobolev 不等式及临界端点反例"
     },
     {
       "id": "fractional-sobolev-fourier-gagliardo",
       "file": "108_fractional_sobolev_fourier_gagliardo.md",
-      "title": "第一百零八章 分数阶 Sobolev 能量的 Fourier 表示、精确常数与端点极限"
+      "title": "第一百零八章　分数阶 Sobolev 能量的 Fourier 表示与端点极限"
     },
     {
       "id": "fractional-hyperplane-trace-minimal-extension",
