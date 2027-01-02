@@ -38,7 +38,7 @@ $$
 
 ## 200.2 余子式伴随阵的多项式表示
 
-记 $\operatorname{adj}(Q)$ 为矩阵 $Q$ 的余子式伴随阵，即代数余子式矩阵的转置；它满足 $Q\operatorname{adj}(Q)=\det(Q)I$。这与复共轭转置 $Q^*$ 是不同的矩阵运算。
+记 $\operatorname{adj}(Q)$ 为矩阵 $Q$ 的余子式伴随阵，即代数余子式矩阵的转置；它满足 $Q\operatorname{adj}(Q)=\operatorname{adj}(Q)Q=\det(Q)I$。约定零阶行列式为1，所以一阶矩阵 $Q=(q)$ 的伴随阵为 $(1)$，即使 $q=0$ 也成立。这与复共轭转置 $Q^*$ 是不同的矩阵运算。
 
 **定理200.2。** 对所有 $z\in\mathbb C$，
 $$
@@ -87,7 +87,7 @@ P_\lambda^2=P_\lambda,\quad AP_\lambda=P_\lambda A=\lambda P_\lambda,\qquad
 \operatorname{tr}P_\lambda=1.
 $$
 
-**证明。** 简单特征值的广义特征空间为一维，与特征空间相同。根据广义特征空间分解，将 $A$ 相似于 $\operatorname{diag}(\lambda,T)$，其中 $T$ 的谱不含 $\lambda$（若 $n=1$，第二块为空）。相似变换下由 (200.1) 可知 $R(z)$ 也作相同的相似变换。在此块坐标中，记 $q(z)=\det(zI-T)$，于是 $p_A(z)=(z-\lambda)q(z)$，$q(\lambda)=p_A'(\lambda)\ne0$。当 $p_A(z)\ne0$ 时，利用 (200.4)：
+**证明。** 简单特征值的广义特征空间为一维，与特征空间相同。根据广义特征空间分解，将 $A$ 相似于 $\operatorname{diag}(\lambda,T)$，其中 $T$ 的谱不含 $\lambda$（若 $n=1$，第二块为空，并依前述约定取 $\det(zI-T)=1$）。相似变换下由 (200.1) 可知 $R(z)$ 也作相同的相似变换。在此块坐标中，记 $q(z)=\det(zI-T)$，于是 $p_A(z)=(z-\lambda)q(z)$，$q(\lambda)=p_A'(\lambda)\ne0$。当 $p_A(z)\ne0$ 时，利用 (200.4)：
 $$
 R(z)=p_A(z)(zI-A)^{-1}
 =\begin{pmatrix}q(z)&0\\0&p_A(z)(zI-T)^{-1}\end{pmatrix}.
@@ -102,7 +102,7 @@ $$
 $$
 \lim_{\substack{z\to\lambda\\z\notin\sigma(A)}}(z-\lambda)(zI-A)^{-1}=P_\lambda.
 $$
-该投影公式不要求 $A$ 正规，所以 $P_\lambda$ 未必是正交投影。若 $\lambda$ 是重复根，则 $p_A'(\lambda)=0$，简单根公式不再适用。例如 $A=I_2$ 的唯一谱值是1，其完整谱投影为 $I_2$，但 $R(1)=0,p_A'(1)=0$，式 (200.6) 无法定义。重复特征值的完整谱投影可通过广义特征空间分解，也可通过预解式的 Laurent 展开确定。
+该投影公式不要求 $A$ 正规，所以 $P_\lambda$ 未必是正交投影。若 $\lambda$ 是重复根，则 $p_A'(\lambda)=0$，简单根公式不再适用。例如 $A=I_2$ 的唯一谱值是1，其完整谱投影为 $I_2$，但 $R(1)=0,p_A'(1)=0$，式 (200.6) 无法定义。对于重复特征值，完整谱投影仍是预解式在该点的 Laurent 展开中 $(z-\lambda)^{-1}$ 的系数。这可直接在广义特征空间分解下证明：在 $E_\lambda$ 上，令 $A|_{E_\lambda}=\lambda I+N$、$N^d=0$，则 $(zI-A|_{E_\lambda})^{-1}=\sum_{h=0}^{d-1}N^h/(z-\lambda)^{h+1}$（乘回 $zI-A|_{E_\lambda}$ 即得单位算子）。因此 $(z-\lambda)^{-1}$ 的系数在 $E_\lambda$ 上为 $I$；其余广义特征空间上的预解式在 $\lambda$ 处解析，没有负次幂项。将各块合并并变换回原坐标，所得系数即为沿其余广义特征空间投影至 $E_\lambda$ 的投影，其秩为 $\lambda$ 的代数重数。若 $N\ne0$，预解式还有更高阶极点项，不能一般地使用简单根处乘 $(z-\lambda)$ 后取极限的公式。
 
 ## 习题
 
