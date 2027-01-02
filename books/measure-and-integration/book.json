@@ -706,32 +706,32 @@
     {
       "id": "distinct-partitions-conditional-linear-statistics-clt",
       "file": "139_distinct_partitions_conditional_linear_statistics_clt.md",
-      "title": "第一百三十九章 不同部件分拆的条件线性统计中心极限：投影掉能量与部件数方向"
+      "title": "第一百三十九章　互异正整数分拆的条件线性统计中心极限定理与 Schur 补"
     },
     {
       "id": "distinct-partitions-limit-shape-height-covariance",
       "file": "140_distinct_partitions_limit_shape_height_covariance.md",
-      "title": "第一百四十章 不同部件分拆的极限形状与高度协方差核"
+      "title": "第一百四十章　互异正整数分拆的极限形状与高度波动协方差核"
     },
     {
       "id": "distinct-partitions-height-process-tightness",
       "file": "141_distinct_partitions_height_process_tightness.md",
-      "title": "第一百四十一章 不同部件分拆高度波动的条件块控制与路径紧性"
+      "title": "第一百四十一章　互异正整数分拆的条件高度过程与路径紧性"
     },
     {
       "id": "distinct-partitions-projected-gaussian-height-limit",
       "file": "142_distinct_partitions_projected_gaussian_height_limit.md",
-      "title": "第一百四十二章 固定大小及部件数分拆的 Gaussian 高度桥与面积约束"
+      "title": "第一百四十二章　固定能量与部件数条件下的高斯高度桥"
     },
     {
       "id": "distinct-partitions-joint-bulk-extreme-asymptotic-independence",
       "file": "143_distinct_partitions_joint_bulk_extreme_asymptotic_independence.md",
-      "title": "第一百四十三章 不同部件分拆的 Gaussian 主体与 Poisson 极值的渐近独立"
+      "title": "第一百四十三章　分拆主体高斯波动与 Poisson 极值的联合独立极限"
     },
     {
       "id": "distinct-partitions-extreme-uniform-tails-moments",
       "file": "144_distinct_partitions_extreme_uniform_tails_moments.md",
-      "title": "第一百四十四章 不同部件分拆极值的统一尾界、矩收敛及主体协方差"
+      "title": "第一百四十四章　互异正整数分拆极值的统一尾界及矩收敛"
     },
     {
       "id": "distinct-partitions-sparse-observation-ensemble-equivalence",
