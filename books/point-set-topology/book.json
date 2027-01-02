@@ -152,32 +152,32 @@
     {
       "id": "ordinal-intervals-uncountable-cofinality-and-eventual-constancy",
       "file": "31_ordinal_intervals_uncountable_cofinality_and_eventual_constancy.md",
-      "title": "第三十一章　不可数序数的最末端，为什么不能靠一串点走到"
+      "title": "第三十一章　序数区间的紧性、序列性质与连续函数"
     },
     {
       "id": "deleted-tychonoff-plank-and-pseudocompactness",
       "file": "32_deleted_tychonoff_plank_and_pseudocompactness.md",
-      "title": "第三十二章　从一个紧矩形删去一个角，分离性和可数紧性同时消失"
+      "title": "第三十二章　删点 Tychonoff 矩形的非正规性与伪紧性"
     },
     {
       "id": "sorgenfrey-line-hereditary-lindelof-and-normality",
       "file": "33_sorgenfrey_line_hereditary_lindelof_and_normality.md",
-      "title": "第三十三章　一条实数轴的开区间只向右伸展，还能留下哪些好性质"
+      "title": "第三十三章　Sorgenfrey 直线的遗传 Lindelöf 性与正规性"
     },
     {
       "id": "sorgenfrey-plane-closed-antidiagonal-and-jones-bound",
       "file": "34_sorgenfrey_plane_closed_antidiagonal_and_jones_bound.md",
-      "title": "第三十四章　两条都正规的直线相乘，为什么整个平面却不正规"
+      "title": "第三十四章　Sorgenfrey 平面的闭离散反对角线与非正规性"
     },
     {
       "id": "double-arrow-compactum-and-hereditary-countability",
       "file": "35_double_arrow_compactum_and_hereditary_countability.md",
-      "title": "第三十五章　把每个实数切成两个相邻点，紧性还在，度量化却走了"
+      "title": "第三十五章　双箭头区间的紧性与遗传可数性"
     },
     {
       "id": "split-interval-continuous-functions-and-countable-jumps",
       "file": "36_split_interval_continuous_functions_and_countable_jumps.md",
-      "title": "第三十六章　连续函数只能辨认可数多个分裂点"
+      "title": "第三十六章　分裂区间上的连续函数、跳跃集与商空间"
     },
     {
       "id": "cantor-bendixson-perfect-kernel-and-countable-stabilization",
