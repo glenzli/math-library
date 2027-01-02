@@ -736,32 +736,32 @@
     {
       "id": "distinct-partitions-sparse-observation-ensemble-equivalence",
       "file": "145_distinct_partitions_sparse_observation_ensemble_equivalence.md",
-      "title": "第一百四十五章 不同部件分拆的稀疏观测系综等价与局部格点统计"
+      "title": "第一百四十五章　互异正整数分拆的稀疏观测系综等价与局部占据统计"
     },
     {
       "id": "distinct-partitions-macroscopic-block-gaussian-density",
       "file": "146_distinct_partitions_macroscopic_block_gaussian_density.md",
-      "title": "第一百四十六章 不同部件分拆主体块的 Gaussian 密度校正与系综差异"
+      "title": "第一百四十六章　互异正整数分拆的宏观观测块及高斯密度校正"
     },
     {
       "id": "distinct-partition-block-entropy-renyi-equivalence",
       "file": "147_distinct_partition_block_entropy_renyi_equivalence.md",
-      "title": "第一百四十七章 不同部件分拆主体块的相对熵、Rényi 散度与逆向奇异性"
+      "title": "第一百四十七章　分拆宏观观测块的相对熵、Rényi 散度与反向绝对连续性"
     },
     {
       "id": "distinct-partition-conditioned-mutual-information",
       "file": "148_distinct_partition_conditioned_mutual_information.md",
-      "title": "第一百四十八章 不同部件分拆精确约束产生的块互信息与全局信息代价"
+      "title": "第一百四十八章　精确约束下分拆区域的互信息与总相关量"
     },
     {
       "id": "convex-f-divergence-singular-perspective-partition-processing",
       "file": "149_convex_f_divergence_singular_perspective_partition_processing.md",
-      "title": "第一百四十九章 凸函数散度的奇异部分、有限分割与数据处理不等式"
+      "title": "第一百四十九章　凸函数散度的奇异部分、有限分割与数据处理不等式"
     },
     {
       "id": "data-processing-equality-statistical-recovery-kl-deficit",
       "file": "150_data_processing_equality_statistical_recovery_kl_deficit.md",
-      "title": "第一百五十章 数据处理等号的统计充分性与相对熵定量恢复"
+      "title": "第一百五十章　数据处理不等式的取等条件、充分性与定量恢复"
     },
     {
       "id": "kolmogorov-extension-polish-coordinates",
