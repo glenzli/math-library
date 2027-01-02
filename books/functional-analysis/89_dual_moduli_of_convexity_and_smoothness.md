@@ -19,7 +19,7 @@ $$
 \rho_X(t)=\sup_{x,y\in B_X}\left(\frac{\|x+ty\|+\|x-ty\|}{2}-1\right),\qquad t\ge0.
 $$
 
-这里也可将两变量的取值范围均改为单位球面：单位闭球中每一点都是两个相反单位向量的凸组合，被取上确界的函数分别关于两个变量为凸函数，故上确界不变。取单位向量和零扰动方向知 $\rho_X(t)\ge0$，三角不等式得 $\rho_X(t)\le t$。若 $\rho_X(t)/t\to0$ 当 $t\downarrow0$，称 $X$ 一致光滑。
+闭单位球与单位球面给出同一上确界。事实上，对任意非零 $x\in B_X$，令 $u=x/\|x\|$，则 $x=\frac{1+\|x\|}{2}u+\frac{1-\|x\|}{2}(-u)$；当 $x=0$ 时任取单位向量 $u$ 并取等权平均即可。值域中被取上确界的实函数关于 $x,y$ 分别凸，因而依次应用这一分解可将上确界限制至两个单位球面；反向由包含关系得到。取 $\|x\|=1,y=0$ 可得 $0\le\rho_X(t)$，三角不等式给 $\rho_X(t)\le t$；在 $t=0$ 时两边均为零。若 $\lim_{t\downarrow0}\rho_X(t)/t=0$，称 $X$ 一致光滑。
 
 ## 89.2 交换两个独立上确界
 
@@ -40,14 +40,14 @@ $$
 \left(\left\|\frac{x+y}{2}\right\|+t\left\|\frac{x-y}{2}\right\|\right).
 $$
 
-对任意给定的 $x,y$，令 $\varepsilon=\|x-y\|$，则中点范数缺口不小于 $\delta_X(\varepsilon)$。反之，固定 $\varepsilon$，取一列距离不小于 $\varepsilon$ 且中点范数缺口趋于相应下确界的向量对，所取上确界因此不小于 $1-\delta_X(\varepsilon)+t\varepsilon/2$。故精确公式为
+对于式中的任意 $x,y\in B_X$，令 $\varepsilon=\|x-y\|$，则 $1-\|(x+y)/2\|\ge\delta_X(\varepsilon)$。因此取上确界得 $\rho_{X^*}(t)\le\sup_{0\le\varepsilon\le2}(t\varepsilon/2-\delta_X(\varepsilon))$。反之固定任意 $\varepsilon\in[0,2]$ 及 $\eta>0$，由非零空间中存在一对反向单位向量知凸模量定义中的集合非空。由下确界定义可选 $x,y\in B_X$ 使 $\|x-y\|\ge\varepsilon$、$1-\|(x+y)/2\|<\delta_X(\varepsilon)+\eta$。因 $t\ge0$，上述变分表达式中的相应取值大于 $1-\delta_X(\varepsilon)-\eta+t\varepsilon/2$。令 $\eta\downarrow0$ 并对 $\varepsilon$ 取上确界得反向不等式。因此
 
 $$
 \rho_{X^*}(t)=\sup_{0\le\varepsilon\le2}
 \left(\frac{t\varepsilon}{2}-\delta_X(\varepsilon)\right).
 $$
 
-类似地，从 $\|x\pm ty\|$ 的对偶范数表示出发，先对 $f,g\in B_{X^*}$ 取上确界，再交换取上确界的顺序，得到
+欲获得另一个对偶公式，从范数的对偶表示出发，写 $1+\rho_X(t)=\sup_{x,y\in B_X,\ f,g\in B_{X^*}}\operatorname{Re}[(f+g)(x)/2+t(f-g)(y)/2]$。固定 $f,g$ 后，关于 $x$ 和 $y$ 的上确界可独立取得，故得到 $\sup_{f,g\in B_{X^*}}(\|(f+g)/2\|+t\|(f-g)/2\|)$。再对泛函对应用与前述相同的固定距离上界及下确界逼近论证，得
 
 $$
 \rho_X(t)=\sup_{0\le\varepsilon\le2}
@@ -70,7 +70,7 @@ $$
 
 ## 89.4 幂次之间的转换
 
-假定 $\delta_X(\varepsilon)\ge c\varepsilon^p$，$p>1,c>0$，在整个区间 $[0,2]$ 上成立。将取上确界的范围扩大至 $\varepsilon\ge0$，由一元函数的极值计算得
+假定存在常数 $p>1,c>0$，使 $\delta_X(\varepsilon)\ge c\varepsilon^p$ 对 $0\le\varepsilon\le2$ 成立。若 $t>0$，由对偶公式可将 $\rho_{X^*}(t)$ 上界为 $\sup_{\varepsilon\ge0}(t\varepsilon/2-c\varepsilon^p)$。该一元函数在 $\varepsilon_*=(t/(2cp))^{1/(p-1)}$ 达到最大，因为导数在该点由正变负。扩大到非负实轴意味着不用要求 $\varepsilon_*\le2$，所得仍是上界。$t=0$ 时模量为零，因而对所有 $t\ge0$ 有
 
 $$
 \rho_{X^*}(t)\le
@@ -83,7 +83,7 @@ $$
 \delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^q.
 $$
 
-取 $t=(\varepsilon/(2Cq))^{1/(q-1)}$，故
+对固定 $0<\varepsilon\le2$，在 $t\ge0$ 上选择极大点 $t_*=(\varepsilon/(2Cq))^{1/(q-1)}$，由 $t_*\varepsilon/2=Cq t_*^q$，得到下式；对于 $\varepsilon=0$，两端为零，故结论亦成立：
 
 $$
 \delta_{X^*}(\varepsilon)\ge (q-1)C
@@ -114,7 +114,7 @@ $$
 
 <div data-mb-exercise="ch89-ex04">
 
-若 $\delta_X(\varepsilon)\ge c\varepsilon^2$，求 $\rho_{X^*}(t)$ 的显式二次上界。反之，若已知 $\rho_X(t)\le Ct^2$，推出 $\delta_{X^*}$ 的二次下界。
+若 $\delta_X(\varepsilon)\ge c\varepsilon^2$（$c>0$）对 $0\le\varepsilon\le2$ 成立，求 $\rho_{X^*}(t)$ 的显式二次上界。反之，若 $\rho_X(t)\le Ct^2$（$C>0$）对所有 $t\ge0$ 成立，推出 $\delta_{X^*}$ 的二次下界。
 
 </div>
 

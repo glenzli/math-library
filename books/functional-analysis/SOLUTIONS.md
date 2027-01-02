@@ -4575,7 +4575,7 @@ $$
 \le\sum_i a_i\|x_i-\tilde x_i\|<\varepsilon.
 $$
 
-有限维紧凸包 $\operatorname{conv}\{y_j\}$ 可进一步用有限个 $\varepsilon$ 球覆盖。于是原凸包具有有限 $2\varepsilon$ 网，其闭包也全有界（可取稍大的网半径）。闭包为 Banach 空间的闭子集，因而完备，故紧。若 $K$ 为空，结论平凡。
+有限维紧凸包 $\operatorname{conv}\{y_j\}$ 可用有限个半径 $\varepsilon$ 的球覆盖。任取原凸包中的点，先由以上不等式在该有限凸包中找到距离小于 $\varepsilon$ 的点，再找到相应网点，故原凸包具有有限 $2\varepsilon$ 网。其闭包具有同一组中心的有限 $3\varepsilon$ 网（由任一点可在原凸包中取距离小于 $\varepsilon$ 的点）；因 $\varepsilon>0$ 任意，闭包全有界。又该闭包为 Banach 空间的闭子集，因而完备，由全有界且完备空间紧的定理得结论。若 $K=\varnothing$，闭凸包为空集，亦紧。
 
 </div>
 
@@ -4613,7 +4613,7 @@ $$
 G_{a,b}(t,s)=\frac{(\min(t,s)-a)(b-\max(t,s))}{b-a}.
 $$
 
-该式可由 $[0,1]$ 上的 Green 核作变量伸缩得到；亦可直接验证关于 $t$ 连续、在 $t=s$ 处的一阶导数跳跃量为负一、在两端为零。核关于 $s$ 的积分是 $(t-a)(b-t)/2$，而核非负，故 $\|Bq\|_\infty\le L^2\|q\|_\infty/8$。在最大值证明中改用 $w_\varepsilon=(H+\varepsilon)(t-a)(b-t)/2$，二阶导数仍为 $-(H+\varepsilon)$，得到 $|u(t)|\le H(t-a)(b-t)/2$ 以及先验范数界 $HL^2/8$。
+该式由 $[0,1]$ 上的 Green 核经变量伸缩得到；也可直接验证它关于 $t$ 连续、在 $t=s$ 的两侧一阶导数之差为 $-1$ 且在两端为零。核的 $s$ 积分是 $(t-a)(b-t)/2$，且 $G_{a,b}\ge0$，故 $\|Bq\|_\infty\le L^2\|q\|_\infty/8$，对 $q\equiv1$ 等号成立，所以 $\|B\|=L^2/8$。对满足中间方程 $u=\lambda Tu$ 的解，仍有 $-u''+\lambda g(u)=\lambda h$ 及两端为零，记 $H=\|h\|_\infty$。将屏障函数改为 $w_\varepsilon=(H+\varepsilon)(t-a)(b-t)/2$，其二阶导数为 $-(H+\varepsilon)$，故逐字使用原比较论证及其对 $-u$ 的版本即得 $|u(t)|\le H(t-a)(b-t)/2$ 与先验范数界 $HL^2/8$。
 
 </div>
 
@@ -4659,7 +4659,7 @@ $$
 
 <div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
 
-初值若为 $x=a e_1$，则 $\langle x,v\rangle=a\cos\theta$，而 87.4 给 $(PQ)^n x=a\cos^{2n}\theta\,e_1$。范数缩小因子就是 $\cos^{2n}\theta$；一般最坏初值是 $v\in N$，它与 $M$ 不一定重合。限制初值属于 $M$ 是更小的搜索范围，所以最坏因子略小，与全空间算子范数不矛盾。
+初值若为 $x=a e_1$，则 $\langle x,v\rangle=a\cos\theta$，而 87.4 给 $(PQ)^n x=a\cos^{2n}\theta\,e_1$。范数缩小因子就是 $\cos^{2n}\theta$；一般最坏初值是 $v\in N$，它与 $M$ 不一定重合。限制初值属于 $M$ 是更小的搜索范围，所以最坏因子不超过全空间的最坏因子（当 $0<\theta<\pi/2$ 时严格更小，正交时两者都为零），与全空间算子范数不矛盾。
 
 </div>
 
@@ -4764,13 +4764,13 @@ $$
 
 <div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
 
-**解答。** 由对偶公式及扩大取值范围，
+**解答。** 设二次凸模量下界的常数 $c>0$。由对偶公式及扩大取值范围，
 
 $$
 \rho_{X^*}(t)\le\sup_{\varepsilon\ge0}(t\varepsilon/2-c\varepsilon^2)=\frac{t^2}{16c}.
 $$
 
-极大值点为 $\varepsilon=t/(4c)$，由于扩大了取上确界的范围，所得估计为有效上界。反之，若 $\rho_X(t)\le Ct^2$，根据另一条公式 $\delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^2$ 对每个 $t\ge0$ 成立。取 $t=\varepsilon/(4C)$ 得 $\delta_{X^*}(\varepsilon)\ge\varepsilon^2/(16C)$。
+当 $t\ge0$ 时，二次函数在 $\varepsilon=t/(4c)$ 取得最大值，扩大取值范围所得上界对所有 $t\ge0$ 有效。反向若 $\rho_X(t)\le Ct^2$ 对所有 $t\ge0$ 成立，其中 $C>0$，则根据另一个对偶公式，$\delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^2$ 对每个 $t\ge0$ 成立。取 $t=\varepsilon/(4C)$ 得 $\delta_{X^*}(\varepsilon)\ge\varepsilon^2/(16C)$（$0\le\varepsilon\le2$）。
 
 </div>
 
@@ -4828,7 +4828,7 @@ $d=0$ 时两个支持泛函相同。该式给出显式的一致连续性估计�
 
 <div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
 
-**解答。** 由上一章的对偶估计得 $\delta_{X^*}(e)\ge e^2/(16C)$，所以
+**解答。** 设二次光滑模量界中的常数 $C>0$，且该界对 $t\ge0$ 成立。由上一章的对偶估计得 $\delta_{X^*}(e)\ge e^2/(16C)$，其中 $e\in[0,2]$。结合题设配对估计，得到
 
 $$
 \frac{e^2}{4C}\le ed,\qquad e=\|j_x-j_y\|,\quad d=\|x-y\|.

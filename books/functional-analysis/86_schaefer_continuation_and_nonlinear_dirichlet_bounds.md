@@ -10,7 +10,7 @@ $$
 \mathcal S=\{x\in X:x=\lambda Tx,\quad 0\le\lambda\le1\}
 $$
 
-有界。选 $R>\sup_{x\in\mathcal S}\|x\|$，定义径向回缩
+有界，则 $0\in\mathcal S$（取 $\lambda=0$），故可取实数 $R>0$ 使 $R>\sup_{x\in\mathcal S}\|x\|$。定义整个空间上的径向回缩
 
 $$
 r_R(y)=
@@ -20,7 +20,7 @@ Ry/\|y\|,&\|y\|>R.
 \end{cases}
 $$
 
-在球面边界两种定义一致，因此该径向回缩连续，不要求范数可微。$r_R T$ 是闭球 $B_R$ 的连续自映射，且其像相对紧：$T(B_R)$ 的紧闭包在连续映射 $r_R$ 下的像仍紧。由 [Schauder 定理](85_schauder_fixed_points_via_compact_approximation.md)，得 $x=r_R(Tx)$。若 $\|Tx\|>R$，则 $x=\lambda Tx$，其中 $\lambda=R/\|Tx\|\in(0,1)$，且 $\|x\|=R$，与统一先验界矛盾。于是 $\|Tx\|\le R$，所以 $x=Tx$。
+由于 $R>0$，该回缩在开球内与闭球外部分连续，并在球面处两种定义一致，故处处连续。它在闭球 $B_R=\{y:\|y\|\le R\}$ 上恒等。$r_R\circ T$ 为 $B_R$ 的连续自映射，且其像相对紧，因为包含于紧集 $r_R(\overline{T(B_R)})$。由 [Schauder 定理](85_schauder_fixed_points_via_compact_approximation.md)，存在 $x\in B_R$ 满足 $x=r_R(Tx)$。若 $\|Tx\|>R$，则 $x=\lambda Tx$，其中 $\lambda=R/\|Tx\|\in(0,1)$，且 $\|x\|=R$。这与 $\mathcal S$ 的范数上界严格小于 $R$ 矛盾，故 $\|Tx\|\le R$，回缩恒等，从而 $x=Tx$。
 
 这就是 Schaefer 不动点定理的一种形式。该定理仅要求有界集的像相对紧；不以各个 $\lambda$ 对应的方程均有解为前提。所需条件仅为所有中间方程的解组成有界集。
 
@@ -32,7 +32,7 @@ $$
 -u''+g(u)=h(t),\qquad u(0)=u(1)=0,
 $$
 
-其中 $h$、$g$ 连续，且 $u g(u)\ge0$ 对每个实数 $u$ 成立。$g$ 可以增长得很快，不假定 Lipschitz。取 $X=\{u\in C([0,1]):u(0)=u(1)=0\}$ 和一致范数。定义对 $q\in C([0,1])$ 的线性算子
+其中 $h:[0,1]\to\mathbb R$、$g:\mathbb R\to\mathbb R$ 连续，且 $u g(u)\ge0$ 对每个实数 $u$ 成立。$g$ 可以增长得很快，不假定 Lipschitz。取实 Banach 空间 $X=\{u\in C([0,1];\mathbb R):u(0)=u(1)=0\}$ 和一致范数，它是连续实函数空间的闭子空间。定义对 $q\in C([0,1])$ 的线性算子
 
 $$
 (Bq)(t)=\int_0^1G(t,s)q(s)\,ds,\qquad
@@ -45,13 +45,13 @@ $$
 (Bq)(t)=(1-t)\int_0^t s q(s)\,ds+t\int_t^1(1-s)q(s)\,ds.
 $$
 
-两次求导得到 $(Bq)''=-q$，函数在两个端点处均为零。又因为 $G\ge0$ 以及 $\int_0^1G(t,s)\,ds=t(1-t)/2$，有 $\|Bq\|_\infty\le\|q\|_\infty/8$；其一阶导数的上确界范数不超过 $\|q\|_\infty/2$。因此有界函数族 $q$ 经该算子映射后得到一致有界且等度连续的函数族 $Bq$，由 Arzelà–Ascoli 定理知其相对紧。
+由微积分基本定理，$(Bq)'(t)=-\int_0^t sq(s)\,ds+\int_t^1(1-s)q(s)\,ds$，再求导有 $(Bq)''=-q$；端点公式表明 $Bq$ 两端为零，因此 $B:C([0,1];\mathbb R)\to X$ 确为有界线性算子。因 $G\ge0$ 且 $\int_0^1G(t,s)\,ds=t(1-t)/2$，有 $|Bq(t)|\le\|q\|_\infty t(1-t)/2$，故 $\|Bq\|_\infty\le\|q\|_\infty/8$。又 $|(Bq)'(t)|\le\|q\|_\infty[t^2+(1-t)^2]/2\le\|q\|_\infty/2$。因此有界函数族的像一致有界且等度连续，由 Arzelà–Ascoli 定理在连续函数空间中相对紧；因 $X$ 为闭子空间，该像亦在 $X$ 中相对紧。
 
-令 $Tu=B(h-g(u))$。$g$ 在每个有界区间内一致连续，所以Nemytskii 算子 $u\mapsto g(u)$ 对一致范数连续，且把有界集映为有界集。再与 $B$ 复合，知 $T$ 连续且将有界集映为相对紧集。其不动点必属于 $C^2$ 并满足边值方程，反之，由线性零边界问题解的唯一性知经典解亦满足相应不动点方程。
+定义 $Tu=B(h-g(u))$。若 $u_n\to u$ 于一致范数，则各 $u_n$ 与 $u$ 的值域包含于某个固定有界闭区间，因 $g$ 在该区间一致连续，得 $g(u_n)\to g(u)$ 于一致范数；由 $B$ 的连续性知 $T$ 连续。若 $\|u\|_\infty\le L$，则 $\|h-g(u)\|_\infty\le\|h\|_\infty+\max_{|s|\le L}|g(s)|$，故 $T$ 将有界集映为相对紧集。若 $Tu=u$，由 $B$ 的导数及边界性质，$u\in C^2([0,1])$ 且满足原方程与零边界。反之，原方程的经典解与 $B(h-g(u))$ 的差满足齐次线性方程 $w''=0$ 和零边界，故该差恒为零，亦为不动点。
 
 ## 86.3 先验界来自符号，而不是增长速度
 
-设 $u=\lambda Tu$，$0\le\lambda\le1$，则 $u$ 满足 $-u''+\lambda g(u)=\lambda h$。记 $H=\|h\|_\infty$。下面证明对任意中间方程的解均有
+设 $u=\lambda Tu$（$0\le\lambda\le1$）。由于 $Tu\in C^2([0,1])$ 且满足零边界条件，$u$ 亦有相应正则性和边界条件，并由 $B$ 的定义满足 $-u''+\lambda g(u)=\lambda h$。记 $H=\|h\|_\infty$。下面证明对所有这样的中间解均有
 
 $$
 |u(t)|\le \frac H2 t(1-t).
@@ -65,7 +65,7 @@ $$
 \ge H+\varepsilon-\lambda H>0,
 $$
 
-与内点最大值的二阶必要条件矛盾。对 $-u$ 同理：将中间方程的右端改为 $-h$，非线性函数改为 $\widetilde g(v)=-g(-v)$，仍满足 $v\widetilde g(v)\ge0$。令 $\varepsilon\downarrow0$，得所述界，特别是所有中间解的范数不超过 $H/8$。应用86.1的 Schaefer 定理即得原边值问题存在经典解。该先验估计利用的是非线性项的符号条件，而非其增长速度。
+这与内点最大值处二阶导数不大于零矛盾，故 $u(t)\le w_\varepsilon(t)$。对 $v=-u$，中间方程变为 $-v''+\lambda\widetilde g(v)=-\lambda h$，其中 $\widetilde g(s)=-g(-s)$ 满足 $s\widetilde g(s)\ge0$，且 $v$ 仍满足零边界。应用同一论证得 $-u(t)\le w_\varepsilon(t)$，令 $\varepsilon\downarrow0$ 得所述点态界。由于 $\max_{[0,1]}t(1-t)=1/4$，所有中间解均满足 $\|u\|_\infty\le H/8$。因此由86.1 Schaefer 定理存在不动点，按86.2的等价性即得原方程的经典解。估计只依赖源项界及非线性函数的符号，不依赖后者的增长速度。
 
 ## 86.4 单调性另行给唯一性
 
