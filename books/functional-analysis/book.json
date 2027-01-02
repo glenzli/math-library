@@ -406,32 +406,32 @@
     {
       "id": "continuous-homogeneous-sections-of-banach-quotients",
       "file": "79_continuous_homogeneous_sections_of_banach_quotients.md",
-      "title": "第七十九章　Banach 商映射的连续齐次提举"
+      "title": "第七十九章　Banach 空间满射的连续齐次右逆"
     },
     {
       "id": "linear-splitting-and-the-l1-to-l2-counterexample",
       "file": "80_linear_splitting_and_the_l1_to_l2_counterexample.md",
-      "title": "第八十章　线性分裂与从 $\\ell^1$ 到 $\\ell^2$ 的反例"
+      "title": "第八十章　Banach 空间的线性分裂与从 $\\ell^1$ 到 $\\ell^2$ 的反例"
     },
     {
       "id": "hilbert-closed-range-and-moore-penrose-inverse",
       "file": "81_hilbert_closed_range_and_moore_penrose_inverse.md",
-      "title": "第八十一章　Hilbert 空间的闭值域与 Moore–Penrose 逆"
+      "title": "第八十一章　Hilbert 空间算子的闭值域与 Moore–Penrose 广义逆"
     },
     {
       "id": "hilbert-infsup-and-mixed-constraint-systems",
       "file": "82_hilbert_infsup_and_mixed_constraint_systems.md",
-      "title": "第八十二章　Hilbert 空间的 inf–sup 条件与混合约束"
+      "title": "第八十二章　Hilbert 空间的 inf–sup 条件与混合方程"
     },
     {
       "id": "ekeland-variation-and-support-functionals",
       "file": "83_ekeland_variation_and_support_functionals.md",
-      "title": "第八十三章　Ekeland 变分原理与支撑泛函"
+      "title": "第八十三章　Ekeland 变分原理与 Bishop–Phelps 支撑泛函定理"
     },
     {
       "id": "quantitative-norm-attainment-and-sharp-square-bound",
       "file": "84_quantitative_norm_attainment_and_sharp_square_bound.md",
-      "title": "第八十四章　定量范数达到与平方根界"
+      "title": "第八十四章　Bishop–Phelps–Bollobás 定理与最优平方根界"
     },
     {
       "id": "schauder-fixed-points-via-compact-approximation",
