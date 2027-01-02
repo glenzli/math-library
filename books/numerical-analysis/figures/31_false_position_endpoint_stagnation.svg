@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 548" role="img" aria-labelledby="title desc">
+<title id="title">二次函数试位法中的右端点停滞</title>
+<desc id="desc">函数 x²−2 在区间 1 至 3 上严格凸；两次割线均与固定右端点相交，新试点为5/4和23/17，均在正根左侧。下方三条区间共用横轴，极限宽度为3−根号2。</desc>
+<rect x="1" y="1" width="766" height="546" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="28" text-anchor="middle" font-size="19" font-weight="600">试位法：移动端点收敛而夹逼宽度不趋于零</text>
+<path d="M76 304H680 M88 344V52" fill="none" stroke="#90a1b0"/>
+<text x="683" y="299">x</text><text x="75" y="48">f(x)</text>
+<path d="M88 338 Q368 270 648 66" fill="none" stroke="#26394a" stroke-width="2.7"/>
+<text x="510" y="138" font-size="16">f(x) = x² − 2</text>
+<path d="M88 338 L648 66" fill="none" stroke="#9a623e" stroke-width="2.2"/>
+<path d="M158 318.875 L648 66" fill="none" stroke="#267e85" stroke-width="2.2"/>
+<path d="M203.9798 294 V475" fill="none" stroke="#657d95" stroke-dasharray="5 5" stroke-width="1.3"/>
+<path d="M648 66V475" fill="none" stroke="#97a5af" stroke-dasharray="4 5"/>
+<circle cx="88" cy="338" r="4.8" fill="#9a623e" stroke="#fff" stroke-width="1.2"/><circle cx="158" cy="318.875" r="4.8" fill="#267e85" stroke="#fff" stroke-width="1.2"/><circle cx="648" cy="66" r="4.8" fill="#26394a" stroke="#fff" stroke-width="1.2"/>
+<circle cx="158" cy="304" r="4.8" fill="#9a623e" stroke="#fff" stroke-width="1.2"/><circle cx="186.8235" cy="304" r="4.8" fill="#267e85" stroke="#fff" stroke-width="1.2"/><circle cx="203.9798" cy="304" r="4.8" fill="#657d95" stroke="#fff" stroke-width="1.2"/>
+<text x="651" y="55" text-anchor="end">(3, 7)</text>
+<text x="79" y="355">1</text><text x="648" y="325" text-anchor="middle">3</text>
+<path d="M158 300 L113 260H100" fill="none" stroke="#9a623e"/><text x="99" y="254" fill="#9a623e">5/4</text>
+<path d="M186.8235 300 L204 276H218" fill="none" stroke="#267e85"/><text x="222" y="280" fill="#267e85">23/17</text>
+<text x="215.98" y="327" fill="#657d95">√2</text>
+<path d="M88 63H124" stroke="#9a623e" stroke-width="2.2"/><text x="132" y="67">第一次割线</text>
+<path d="M250 63H286" stroke="#267e85" stroke-width="2.2"/><text x="294" y="67">第二次割线</text>
+<path d="M88 390H648" stroke="#8495a4" stroke-width="5" stroke-linecap="round"/><circle cx="88" cy="390" r="4" fill="#8495a4"/><circle cx="648" cy="390" r="4" fill="#8495a4"/><text x="368" y="381" text-anchor="middle">初始区间 [1,3]</text><path d="M158 427H648" stroke="#9a623e" stroke-width="5" stroke-linecap="round"/><circle cx="158" cy="427" r="4" fill="#9a623e"/><circle cx="648" cy="427" r="4" fill="#9a623e"/><text x="403" y="418" text-anchor="middle">第一次 [5/4,3]</text><path d="M186.8235 464H648" stroke="#267e85" stroke-width="5" stroke-linecap="round"/><circle cx="186.8235" cy="464" r="4" fill="#267e85"/><circle cx="648" cy="464" r="4" fill="#267e85"/><text x="417.4118" y="455" text-anchor="middle">第二次 [23/17,3]</text>
+<path d="M203.9798 483V496H648V483" stroke="#657d95" fill="none" stroke-width="1.4"/>
+<text x="425.990" y="516" text-anchor="middle" fill="#657d95">极限区间宽度 3 − √2 &gt; 0</text>
+<text x="648" y="535" text-anchor="end" font-size="13">三条区间与上图共用横坐标</text>
+</g></svg>
