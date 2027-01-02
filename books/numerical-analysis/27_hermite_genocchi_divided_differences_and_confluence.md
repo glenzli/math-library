@@ -4,7 +4,7 @@
 
 ## 27.1 差商递推和 Newton 形式
 
-设 $f:[a,b]\to\mathbb R$，节点 $x_0,\ldots,x_n$ 两两不同。递推定义
+设 $a<b$、$n$ 为非负整数，$f:[a,b]\to\mathbb R$，节点 $x_0,\ldots,x_n$ 两两不同。递推定义
 $$
  f[x_i]=f(x_i),\quad
  f[x_0,\ldots,x_n]=\frac{f[x_1,\ldots,x_n]-f[x_0,\ldots,x_{n-1}]}{x_n-x_0}.
@@ -36,7 +36,7 @@ $$
  \lambda_1+\cdots+\lambda_n\le1\},\qquad
  \lambda_0=1-\sum_{i=1}^n\lambda_i .
 $$
-取普通实 $n$ 维 Lebesgue 测度。其体积为 $1/n!$，这是逐层积分或归纳缩放得到的。
+取普通实 $n$ 维 Lebesgue 测度。其体积为 $1/n!$，可由逐层积分或归纳缩放得到；当 $n=0$ 时约定零维积分为被积函数值。
 
 **定理 27.2（Hermite–Genocchi 积分公式）。** 若 $f\in C^n([a,b])$ 且节点两两不同，则
 $$
@@ -73,7 +73,7 @@ $$
 
 ## 27.3 重复节点的 Hermite 插值
 
-设节点按不同位置 $z_1,\ldots,z_k$ 分组，重数为 $m_i\ge1$，共 $N=\sum_i m_i$ 个节点。已知 $f$ 在 $z_i$ 的导数数据 $f^{(j)}(z_i)$，其中 $0\le j<m_i$。求次数不超过 $N-1$ 且满足上述全部值与导数条件的多项式。
+设节点按不同位置 $z_1,\ldots,z_k$ 分组，重数 $m_i$ 均为正整数，共 $N=\sum_i m_i$ 个节点。已知 $f$ 在 $z_i$ 的导数数据 $f^{(j)}(z_i)$，其中 $0\le j<m_i$。求次数不超过 $N-1$ 且满足上述全部值与导数条件的多项式。
 
 **定理 27.4（合流 Newton 插值）。** 对 $f\in C^{N-1}([a,b])$，Newton 公式使用含重数的合流差商，恰给出唯一 Hermite 插值多项式。若进一步 $f\in C^N([a,b])$，则对任意 $x\in[a,b]$，
 $$
