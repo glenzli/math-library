@@ -1,6 +1,6 @@
 # 第一百二十七章 Cantor Julia 的 Lyapunov 多重分形与 Legendre 维数谱
 
-上一章证明实逃逸二次 Cantor Julia 系统的压力严格凸且可微，每个内部 Lyapunov 指数都由唯一平衡概率实现。本章将这一热力学信息转成点集几何：对指定指数 $a$，由圆柱覆盖给出维数上界，再用几何 Gibbs 概率的精确局部维数证明下界。最终得到内部指数的 Legendre 维数谱，并进一步计算 Green 测度的局部维数水平集。
+上一章证明了实逃逸二次 Cantor Julia 系统的压力严格凸且可微，并建立内部 Lyapunov 指数与平衡概率参数的对应关系。本章由圆柱覆盖建立指定指数 $a$ 的水平集维数上界，再由相应 Gibbs 概率的精确维数得到下界，从而确定内部指数的 Legendre 维数谱及 Green 测度的局部维数水平集。
 
 ## 127.1 圆柱与小球的双向比较
 
@@ -25,7 +25,7 @@ $$
 \eta(J\cap I_{\omega|_{n+j}})\le \eta(B(x,r))\le\eta(J\cap I_{\omega|_n}).
 $$
 
-这里 $j$ 与 $x,n,r$ 无关：下界由 $2L_{n+j}\le\zeta\kappa L_n<r$，上界由 $r\le\zeta L_n$。这比仅知道某个球会碰到有限个停止圆柱更强，尤其适合研究不具有统一 Ahlfors 指数的 Gibbs 概率。
+其中 $j$ 与 $x,n,r$ 均无关：下界由 $2L_{n+j}\le\zeta\kappa L_n<r$ 得到，上界由 $r\le\zeta L_n$ 得到。上述估计将球质量限制在同一编码的两个固定层差的圆柱质量之间，适用于不具有统一 Ahlfors 指数的 Gibbs 概率。
 
 因此若在某点 $x$，
 
@@ -34,7 +34,7 @@ $$
 -\frac1n\log\eta(J\cap I_{\omega|_n})\to h,
 $$
 
-则由于 $-\log r=-\log L_n(x)+O(1)$，前述有限偏移的圆柱质量双边界给
+由 $-\log r=-\log L_n(x)+O(1)$，结合上述固定层差的圆柱质量双边估计，可得
 
 $$
 \lim_{r\downarrow0}\frac{\log\eta(B(x,r))}{\log r}=\frac{h}{a}.
@@ -51,9 +51,9 @@ J(a)=\left\{x=\pi_{\rm cod}(\omega)\in J:
 \lim_{n\to\infty}\frac1n\sum_{j=0}^{n-1}\phi(\sigma^j\omega)=a\right\}.
 $$
 
-由长度对数与 Lyapunov 和的统一差界，该条件等价于 $-n^{-1}\log L_n(x)\to a$。点集为 Borel 集，因为它由连续函数列的极限条件定义。
+由对数长度与 Lyapunov 部分和之间的一致误差界，上述条件等价于 $-n^{-1}\log L_n(x)\to a$。由于该点集由连续函数列的逐点极限条件定义，故为 Borel 集。
 
-若 $J(a)$ 非空，则 $a\in[a_-,a_+]$，其中两端是第126.5节所有不变概率的 Lyapunov 指数范围。确实，取任意在该水平集中的编码，经验轨道概率 $\eta_n=n^{-1}\sum_{j=0}^{n-1}\delta_{\sigma^j\omega}$ 有弱聚点 $\eta$（紧度量空间），且由首尾时间平均相消知其不变；连续性给 $\int\phi\,d\eta=a$，故属于此范围。
+若 $J(a)$ 非空，则 $a\in[a_-,a_+]$，其中两端为第126.5节定义的不变概率 Lyapunov 指数的极值。为此，任取该水平集内点的编码，轨道经验概率 $\eta_n=n^{-1}\sum_{j=0}^{n-1}\delta_{\sigma^j\omega}$ 在紧度量空间上具有弱聚点 $\eta$。时间平均的首尾差表明该测度不变；由连续性有 $\int\phi\,d\eta=a$，故指数属于上述区间。
 
 对于参数 $s\in\mathbb R$，记 $a_s=\chi_{\nu_s}$，并以 $\eta_s=(\pi_{\rm cod})_*\nu_s$ 表示 $J$ 上 Gibbs 概率。由于 $\nu_s$ 遍历，Birkhoff 定理给 $\eta_s(J(a_s))=1$。由 Gibbs 圆柱界及上述长度极限，在此满测集合上
 
@@ -70,13 +70,13 @@ $$
 =\frac{P(s)+s a_s}{a_s}.
 $$
 
-第121章的精确维数判据给 $\dim_H\eta_s=(P(s)+sa_s)/a_s$。因为 $\eta_s(J(a_s))=1$，故
+由第121章的精确维数判据，$\dim_H\eta_s=(P(s)+sa_s)/a_s$。又 $\eta_s(J(a_s))=1$，故
 
 $$
 \dim_H J(a_s)\ge \frac{P(s)+s a_s}{a_s}.
 $$
 
-这里只利用满测集的维数不小于测度的 Hausdorff 维数，并不假设所有 Gibbs 概率都具有一致的球质量幂指数；后者通常只在零压力时已由 Ahlfors 正则性得到。
+此处仅使用满测集的 Hausdorff 维数不小于测度维数的性质，并不假定一般 Gibbs 概率具有统一的球质量幂指数；零压力 Gibbs 概率的 Ahlfors 正则性已在第124章证明。
 
 ## 127.3 圆柱数目估计给维数上界
 
@@ -92,7 +92,7 @@ $$
 e^{-n(a+\epsilon)}\le l_w\le e^{-n(a-\epsilon)}
 $$
 
-的词。使用 $l_w$ 而非 $L_n=2\beta l_w$ 只影响对数除以 $n$ 后的消失常数。若 $x\in J(a)$，它的前缀对全部充分大的 $n$ 属于 $\mathcal W_n(a,\epsilon)$。因对每个满足层级条件的词，无论 $s$ 正负都有
+使用归一化长度 $l_w$ 而非 $L_n=2\beta l_w$ 仅使对数除以 $n$ 后增加一个趋零的项。若 $x\in J(a)$，则其前缀对全部充分大的 $n$ 均属于 $\mathcal W_n(a,\epsilon)$。对任一满足该条件的词，任意符号的实参数 $s$ 均满足
 
 $$
 l_w^s\ge e^{-n(sa+|s|\epsilon)},
@@ -107,7 +107,7 @@ $$
 
 令 $J_N(a,\epsilon)=\{x\in J:\ \omega|_n\in\mathcal W_n(a,\epsilon)\ \forall n\ge N\}$（$\omega$ 为其编码）。则 $J(a)\subset\bigcup_N J_N(a,\epsilon)$，并且对每个 $n\ge N$，该 $J_N$ 可由 $\mathcal W_n$ 的区间覆盖。
 
-取任意实 $t>(P(s)+sa)/a$ 且 $t>0$。由严格不等，选充分小的 $\epsilon>0$ 使 $P(s)+sa+|s|\epsilon-t(a-\epsilon)<0$。由上一计数及每个区间长度至多 $2\beta e^{-n(a-\epsilon)}$，其覆盖 $t$ 次代价至多
+任取实数 $t>(P(s)+sa)/a$ 且 $t>0$。由严格不等式，可取充分小的 $\epsilon>0$，使 $P(s)+sa+|s|\epsilon-t(a-\epsilon)<0$。结合上述计数和区间长度上界 $2\beta e^{-n(a-\epsilon)}$，得到覆盖的 $t$ 阶直径幂和上界
 
 $$
 (2\beta)^t C^{|s|} e^{n(P(s)+sa+|s|\epsilon-t(a-\epsilon))}\longrightarrow0 .
@@ -127,7 +127,7 @@ $$
 
 **证明。** 唯一参数存在性来自第126.5节，且 Gibbs 概率 $\eta_{s(a)}$ 对该水平集给满质量，故非空。第127.2节给下界 $(P(s(a))+s(a)a)/a$，第127.3节给相同量的上界。对于任意 $s$，它也给以 $s$ 为参数的上界，因此该值必等于全部参数的下确界。亦可用第126.4节 $\frac d{ds}(P(s)+sa)=a-\chi_{\nu_s}$，由严格凸性在唯一临界参数 $s(a)$ 取得全局最小值。
 
-这一定理只对内部指数给出完整的上下界匹配。端点 $a_\pm$ 在所有不变测度中可以达到，但不一定由本章有限 $s$ 的 Gibbs 参数达到，故不能用上述内部证明直接声称两端的精确维数公式。
+本定理在内部指数处建立了匹配的上下界。端点 $a_\pm$ 虽在不变概率中可取到，但不一定对应于本章的有限 Gibbs 参数 $s$，故上述证明不能直接确定端点维数。
 
 ## 127.5 Green 测度的局部维数水平集
 
@@ -144,7 +144,7 @@ $$
 \le\mu_J(B(x,2L_n)),
 $$
 
-两条球的半径对数与 $\log L_n$ 只差常数，且 $L_n\to0$。因此由局部维数极限夹逼 $n\log2/(-\log L_n)\to d_0$，进而该点 Lyapunov 指数存在且等于 $a=\log2/d_0$。所以内部局部维数的水平集就是对应的 Lyapunov 水平集。定义
+两个球半径的对数均与 $\log L_n$ 相差有界量，且 $L_n\to0$。因此局部维数极限与质量夹逼给出 $n\log2/(-\log L_n)\to d_0$，继而该点的 Lyapunov 指数存在且等于 $a=\log2/d_0$。于是内部局部维数水平集与相应的 Lyapunov 水平集相同。定义
 
 $$
 \mathcal E(d_0)=\{x\in J:\ \lim_{r\downarrow0}\log\mu_J(B(x,r))/\log r=d_0\},
@@ -156,7 +156,7 @@ $$
 \dim_H\mathcal E(d_0)=\frac{P(s(a))+s(a)a}{a}.
 $$
 
-公平概率对应 $s=0$ 的典型 Lyapunov 指数；其典型局部维数是 $d_G=\log2/\chi_{\nu_0}$。而零压力参数 $s_*$ 对应几何最大维数的水平集（因 $P(s_*)=0$，公式给 $\dim_H J(a_{s_*})=s_*$）。第125章的严格维数亏损表明两个典型尺度结构不同；严格单调的参数指数也给 $a_{s_*}<a_0^{\rm typ}:=\chi_{\nu_0}$，因为 $s_*>0$。即取得集合临界维数的这一水平集对应较小的平均膨胀指数。
+公平概率对应于参数 $s=0$，其典型局部维数为 $d_G=\log2/\chi_{\nu_0}$。零压力参数 $s_*$ 则对应于具有最大集合维数的水平集（由 $P(s_*)=0$，维数公式给出 $\dim_H J(a_{s_*})=s_*$）。第125章的严格维数不等式区分了这两种典型尺度结构；由指数关于参数的严格递减性还有 $a_{s_*}<a_0^{\rm typ}:=\chi_{\nu_0}$，因为 $s_*>0$。因此具有整个 Julia 集维数的这个水平集对应于较小的平均膨胀指数。
 
 ## 习题
 
@@ -172,7 +172,7 @@ $$
 </div>
 <div data-mb-exercise="ch127-ex03">
 
-从圆柱压力推出符合给定长度指数窗口的词数上界，尤其说明为何负参数 $s<0$ 时必须保留 $|s|\epsilon$，再推导水平集维数上界。
+由圆柱压力推导指定长度指数窗口中的词数上界，说明当负参数 $s<0$ 时误差项为何是 $|s|\epsilon$，再证明水平集的维数上界。
 
 </div>
 <div data-mb-exercise="ch127-ex04">
