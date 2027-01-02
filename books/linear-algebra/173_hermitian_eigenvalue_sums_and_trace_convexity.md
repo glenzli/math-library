@@ -1,6 +1,6 @@
 # 第一百七十三章　Hermitian 谱和变分与谱迹凸性
 
-在一般矩阵上，最大的若干奇异值之和可以通过左右两个正交标架的迹最大化来刻画；但对于 Hermitian 矩阵，特征值本身可能为负，不能直接用奇异值替代。例如寻找一个子空间上的最大平均二次型时，需要保留特征值的符号。本章建立 Hermitian 特征值和的变分公式，由此推导矩阵相加时的谱优序，并说明对特征值逐一应用一个标量凸函数后，取迹所得的整体函数也具有凸性。
+一般矩阵的奇异值部分和可由两个独立正交标架之间的迹变分表示。对 Hermitian 矩阵的正交压缩，特征值允许为负，因此不能以奇异值替代有序特征值。本章建立 Hermitian 特征值和的变分公式，由此推导矩阵相加时的谱优序，并证明由标量凸函数定义的谱迹函数具有凸性。
 
 ## 173.1 正交压缩的迹最大值
 
@@ -26,7 +26,7 @@ $$
 \qquad
 c_i=u_i^*\Pi u_i=\|P^*u_i\|^2.
 $$
-这里 $0\le c_i\le1$，且 $\sum_i c_i=\operatorname{tr}\Pi=k$。设 $\lambda_i=\lambda_i(A)$。利用 $\sum_i c_i-k=0$，得到
+由正交投影性质，$0\le c_i\le1$，且 $\sum_i c_i=\operatorname{tr}\Pi=k$。设 $\lambda_i=\lambda_i(A)$。利用 $\sum_i c_i-k=0$，得到
 $$
 \begin{aligned}
 \sum_i\lambda_i c_i-\sum_{i\le k}\lambda_i
@@ -35,9 +35,9 @@ $$
 &\le0.
 \end{aligned}
 $$
-因为第一项各因子分别非负与非正，第二项各因子分别非正与非负。故得到所求上界。令 $P$ 的列为前 $k$ 个特征向量，便有 $P^*AP=\operatorname{diag}(\lambda_1,\ldots,\lambda_k)$，所以达到上界。最小情形对 $-A$ 应用最大值公式即可，因为 $-A$ 的前 $k$ 大特征值为 $A$ 的后 $k$ 小特征值取负。$\square$
+第一项每个乘积的因子分别非负与非正，第二项每个乘积的因子分别非正与非负，因此各项均不大于零。令 $P$ 的列为前 $k$ 个特征向量，便有 $P^*AP=\operatorname{diag}(\lambda_1,\ldots,\lambda_k)$，从而达到上界。最小值对 $-A$ 应用最大值公式即可，因为 $-A$ 的前 $k$ 个最大特征值为 $A$ 的后 $k$ 个最小特征值取负。$\square$
 
-即使某些 $\lambda_i$ 为负，证明仍然成立。关键是比较相邻谱阈值 $\lambda_k$ 两侧的贡献，而不是要求所有特征值非负。因而这里得到的最大值可能为负数，不应与奇异值的 Ky Fan 范数混同。
+即使某些 $\lambda_i$ 为负，证明仍然成立。证明按谱阈值 $\lambda_k$ 划分求和项，无需特征值非负。因而变分最大值可能为负数，与奇异值的 Ky Fan 范数不同。
 
 ## 173.2 Hermitian 加法的谱优序
 
@@ -54,13 +54,13 @@ $$
 =\operatorname{tr}(P^*AP)+\operatorname{tr}(P^*BP)
 \le S_k(A)+S_k(B).
 $$
-取关于 $P$ 的最大值，得到 $S_k(A+B)\le S_k(A)+S_k(B)$，即每个前缀和不等式。对 $k=n$，$S_n(A)=\operatorname{tr}A$，迹的线性性给等号。因此满足第25章通常优序的全部条件。$\square$
+关于 $P$ 取最大值，得到 $S_k(A+B)\le S_k(A)+S_k(B)$，即每个前缀和不等式。对 $k=n$，$S_n(A)=\operatorname{tr}A$，由迹的线性性得等号。因此满足第25章通常优序的全部条件。$\square$
 
-另一个推论是 $S_k$ 作为 Hermitian 矩阵的实值函数为凸函数：对 $0\le t\le1$，用同一标架比较 $tA+(1-t)B$，
+此外，$S_k$ 是 Hermitian 矩阵空间上的实值凸函数：对 $0\le t\le1$，考察 $tA+(1-t)B$ 的任意压缩迹，
 $$
 S_k(tA+(1-t)B)\le tS_k(A)+(1-t)S_k(B).
 $$
-特别 $k=1$ 时得到最大特征值函数的凸性，而取最大特征值于 $-A$ 后变号，则可得最小特征值函数的凹性。
+特别地，$k=1$ 时得到最大特征值函数的凸性，对 $-A$ 应用最大特征值的凸性并取负号，则可得最小特征值函数的凹性。
 
 ## 173.3 凸标量函数所产生的谱迹函数
 
@@ -69,11 +69,11 @@ $$
 F_\varphi(A)=\operatorname{tr}(\varphi(A))
 =\sum_{i=1}^n\varphi(\lambda_i(A)),
 $$
-其中 $\varphi(A)$ 按谱函数定义。矩阵 $\varphi(A)$ 本身未必在矩阵的 Löwner 意义下对 $A$ 凸；这里讨论的是它的标量迹。
+其中 $\varphi(A)$ 由谱函数定义。矩阵 $\varphi(A)$ 本身未必在 Löwner 序意义下关于 $A$ 凸；本节只考察其标量迹。
 
 **定理173.3。** $F_\varphi$ 是 Hermitian 矩阵中谱包含于 $I$ 的凸域上的凸函数。若 $\varphi$ 严格凸，则 $F_\varphi$ 也严格凸。
 
-**证明。** 设 $A,B$ 的谱均包含于 $I$，$0<t<1$，令 $C=tA+(1-t)B$。由 Hermitian 谱定理，任一个单位向量的二次型 $x^*Ax$ 是 $A$ 的特征值的凸组合，故属于 $I$，$x^*Bx$ 类似；它们的凸组合 $x^*Cx$ 也在 $I$。取 $C$ 的单位特征向量可知 $C$ 的谱包含于 $I$，所以这个定义域确为凸域。
+**证明。** 设 $A,B$ 的谱均包含于 $I$，$0<t<1$，令 $C=tA+(1-t)B$。由 Hermitian 谱定理，任意单位向量的二次型 $x^*Ax$ 是 $A$ 的特征值的凸组合，故属于 $I$，$x^*Bx$ 亦然；它们的凸组合 $x^*Cx$ 也在 $I$。取 $C$ 的单位特征向量可知 $C$ 的谱包含于 $I$，所以该定义域为凸集。
 
 令 $C$ 的一组正交归一特征基为 $(w_i)$，$A$ 的为 $(u_j)$，$B$ 的为 $(v_j)$。记
 $$
@@ -83,7 +83,7 @@ $$
 $$
 \varphi(\lambda_i(C))\le t\varphi(a_i)+(1-t)\varphi(b_i).
 $$
-再由 $a_i=\sum_j|w_i^*u_j|^2\lambda_j(A)$，其中权重非负且和为1，Jensen 不等式给
+再由 $a_i=\sum_j|w_i^*u_j|^2\lambda_j(A)$，其中权重非负且和为1，Jensen 不等式给出
 $$
 \varphi(a_i)\le\sum_j|w_i^*u_j|^2\varphi(\lambda_j(A)).
 $$
@@ -97,15 +97,15 @@ F_\varphi(C)\le tF_\varphi(A)+(1-t)F_\varphi(B).
 $$
 端点 $t=0,1$ 显然取等，凸性成立。
 
-若 $\varphi$ 严格凸且 $0<t<1$ 处取等，上述所有按点的 Jensen 不等式必须分别取等，因为各自的差均非负，且相应的合并系数 $t,1-t$ 都严格正。第一步的等号要求每个 $i$ 有 $a_i=b_i$。第二步等号意味着 $w_i$ 在 $A$ 特征基中非零系数只可能对应同一特征值，故 $Aw_i=a_iw_i$（允许该特征值有重数）；同理 $Bw_i=b_iw_i$。于是 $Aw_i=Bw_i$ 对整组基成立，故 $A=B$。因此 $A\ne B$ 时为严格不等号。$\square$
+若 $\varphi$ 严格凸且 $0<t<1$ 处取等，上述各 Jensen 不等式均须取等，因为各自的差均非负，且相应的权重 $t,1-t$ 都严格正。第一步的等号要求每个 $i$ 有 $a_i=b_i$。第二步取等意味着 $w_i$ 在 $A$ 的特征基展开中，非零系数所对应的特征值均相同，故 $Aw_i=a_iw_i$（允许该特征值有重数）；同理 $Bw_i=b_iw_i$。于是 $Aw_i=Bw_i$ 在一组基上成立，故 $A=B$。因此 $A\ne B$ 时为严格不等号。$\square$
 
-若 $\varphi$ 凹或严格凹，对 $-\varphi$ 应用上面结论即可得到谱迹凹性或严格凹性。另一条凸性证明也可以从推论173.2 的优序关系及第25章 Karamata 不等式出发；这里的逐特征基 Jensen 论证进一步给出了严格取等的矩阵条件。
+若 $\varphi$ 凹或严格凹，对 $-\varphi$ 应用上面结论即可得到谱迹凹性或严格凹性。另一条凸性证明也可以从推论173.2 的优序关系及第25章 Karamata 不等式出发；上述特征基展开的 Jensen 证明还给出严格取等的矩阵条件。
 
 ## 173.4 正谱部分的迹表示
 
-对 Hermitian 矩阵 $A$，定义其正部 $A_+$ 的特征值为 $\max(\lambda_i(A),0)$，特征向量与 $A$ 相同。函数 $\varphi(s)=\max(s,0)$ 凸，所以定理173.3给 $A\mapsto\operatorname{tr}(A_+)$ 为凸函数。
+对 Hermitian 矩阵 $A$，定义其正部 $A_+$ 的特征值为 $\max(\lambda_i(A),0)$，特征向量与 $A$ 相同。函数 $\varphi(s)=\max(s,0)$ 凸，所以由定理173.3得 $A\mapsto\operatorname{tr}(A_+)$ 为凸函数。
 
-还有一个直接变分表示：
+亦有如下变分公式：
 $$
 \operatorname{tr}(A_+)
 =\max_{0\preceq Q\preceq I}\operatorname{tr}(QA).
@@ -116,9 +116,9 @@ $$
 \operatorname{tr}(QA)=\sum_i\lambda_i(A)q_i
 \le\sum_{\lambda_i(A)>0}\lambda_i(A).
 $$
-取 $Q$ 为 $A$ 的正特征值子空间上的正交投影，右端精确达到。这一最大值表示还显示此函数关于 Löwner 序单调：若 $A\preceq B$，对于任意半正定 $Q$，由 $\operatorname{tr}(Q^{1/2}(B-A)Q^{1/2})\ge0$，得 $\operatorname{tr}(QA)\le\operatorname{tr}(QB)$，再取最大值得两正部迹的大小关系。
+取 $Q$ 为 $A$ 的正特征值子空间上的正交投影，即达到上界。这一最大值表示还显示此函数关于 Löwner 序单调：若 $A\preceq B$，对于任意半正定 $Q$，由 $\operatorname{tr}(Q^{1/2}(B-A)Q^{1/2})\ge0$，得 $\operatorname{tr}(QA)\le\operatorname{tr}(QB)$，取最大值得正部迹的单调性。
 
-这种迹凸性与单调性不是说取正部这个矩阵值运算本身必然保持所有 Löwner 序关系。必须明确所讨论的是标量迹，而非任意单位方向上的矩阵值不等式。
+正部迹的凸性和单调性是标量函数的性质，不能由此推出取正部的矩阵值运算保持 Löwner 序。
 
 ## 习题
 
@@ -148,6 +148,6 @@ $$
 
 <div data-mb-exercise="ch173-ex05">
 
-**173.5** 若 $A,B$ 均 Hermitian 且 $A\preceq B$，证明每个前 $k$ 大特征值和均满足 $S_k(A)\le S_k(B)$，无需逐个引用特征值极小极大公式。
+**173.5** 若 $A,B$ 均 Hermitian 且 $A\preceq B$，证明任意允许的前 $k$ 项特征值和均满足 $S_k(A)\le S_k(B)$，无需逐个引用特征值极小极大公式。
 
 </div>
