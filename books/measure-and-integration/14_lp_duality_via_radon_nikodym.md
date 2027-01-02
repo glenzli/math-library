@@ -1,10 +1,10 @@
 # 第十四章　Lᵖ 空间的对偶与等距表示
 
-设 $f$ 是区间 $(0,1)$ 上的读数。有时只需要记一个加权平均 $\int_0^1 f(t)w(t)\,\mathrm dt$。权重 $w$ 可以靠近端点变得很大，是否还能把这个平均作为稳定读数，要看给 $f$ 选了哪一种范数。例如 $w(t)=t^{-1/4}$ 的平方可积，故这个读数在 $L^2$ 上有界；若只用 $L^{4/3}$ 控制输入，把读数集中到靠近 $0$ 的地方，就能得到不同答案。
+设 $f$ 为区间 $(0,1)$ 上的可测函数，考虑积分泛函 $\int_0^1 f(t)w(t)\,\mathrm dt$。权重 $w$ 可能在端点附近无界，泛函的有界性取决于给 $f$ 所选的范数。例如 $w(t)=t^{-1/4}$ 的平方可积，故相应泛函在 $L^2$ 上有界；若改用 $L^{4/3}$ 范数，则可构造集中于 $0$ 附近的测试函数，得到无界性。
 
-Hölder 不等式告诉我们什么权重足以保证有界。另一个问题更难：一个与加权积分看起来无关的有界线性泛函，是否一定由某个权重产生？关键是先让泛函读出集合的指示函数，再把所得的集合函数还原成密度。
+Hölder 不等式给出了积分泛函有界的充分条件。以下证明其逆命题：在 σ 有限测度空间上，每个有限指数 Lᵖ 空间的有界线性泛函均具有相应的积分表示。证明利用有限测度集的示性函数定义集合函数，再由 Radon–Nikodym 定理取得密度。
 
-## 14.1 三种指数与同一个积分
+## 14.1 共轭指数与积分配对
 
 设 $(X,\mathcal A,\mu)$ 为 $\sigma$ 有限测度空间，$\mathbb K$ 为 $\mathbb R$ 或 $\mathbb C$。沿用[第十一章](11_lp_norm_inequalities_and_completeness.md)的 $L^p(\mu;\mathbb K)$ 记号，函数按几乎处处相等取等价类。对 $1\le p<\infty$，令 $q$ 为共轭指数：$1<p<\infty$ 时 $q=p/(p-1)$，$p=1$ 时 $q=\infty$。$L^\infty$ 范数为本质上确界。
 
@@ -12,18 +12,18 @@ Hölder 不等式告诉我们什么权重足以保证有界。另一个问题更
 $$
 \Lambda_h(f)=\int_X fh\,\mathrm d\mu \qquad (f\in L^p(\mu;\mathbb K)).
 $$
-即使是复数情形，也使用 $fh$ 而不是 $f\overline h$，因而 $\Lambda_h$ 对 $f$ 线性，且 $h\mapsto\Lambda_h$ 也线性。若将权重写成 $\overline h$，只会改记号下的线性约定。按第十一章的 Hölder 不等式，$fh$ 可积，且 $|\Lambda_h(f)|\le\|f\|_p\|h\|_q$；换一个几乎处处相等的代表不影响积分。记 $\|\Lambda\|=\sup_{\|f\|_p\le1}|\Lambda(f)|$；若空间只含零向量，该上确界仍为零。
+即使是复数情形，也使用 $fh$ 而不是 $f\overline h$，因而 $\Lambda_h$ 对 $f$ 线性，且 $h\mapsto\Lambda_h$ 也线性。若将权重写成 $\overline h$，改变相应的线性约定。按第十一章的 Hölder 不等式，$fh$ 可积，且 $|\Lambda_h(f)|\le\|f\|_p\|h\|_q$；换一个几乎处处相等的代表不影响积分。记 $\|\Lambda\|=\sup_{\|f\|_p\le1}|\Lambda(f)|$；若空间只含零向量，该上确界仍为零。
 
-下面从局部的指示函数得到权重，再证明它有全空间所需的可积性。
+下文先在有限测度的可测子集上构造密度，再验证其全空间可积性。
 
-## 14.2 有限测度块上的读数
+## 14.2 局部有界泛函的测度与密度
 
 选 $X_n\in\mathcal A$ 递增覆盖 $X$，且 $\mu(X_n)<\infty$，例如把 $\sigma$ 有限覆盖的前 $n$ 项取并。固定 $n$，在 $X_n$ 的迹 $\sigma$ 代数上令 $\nu_n(A)=\Lambda(\mathbf1_A)$。这些指示函数属于 $L^p(\mu)$。若 $A$ 是不交并 $\bigsqcup_{j\ge1}A_j\subseteq X_n$，则
 $$
 \left\|\mathbf1_A-\sum_{j=1}^N\mathbf1_{A_j}\right\|_p
 =\mu\!\left(A\setminus\bigcup_{j=1}^N A_j\right)^{1/p}\longrightarrow0.
 $$
-这是因为余集递减到空集且首项测度有限。由 $\Lambda$ 的连续性，$\nu_n$ 可列可加，且对 $\mu$ 零集取零。但 $\nu_n$ 可以取负值或复值，不能直接把它放进[第十章的非负测度 Radon–Nikodym 定理](10_radon_nikodym_and_lebesgue_decomposition.md)。
+这是因为余集递减到空集且首项测度有限。由 $\Lambda$ 的连续性，$\nu_n$ 可列可加，且对 $\mu$ 零集取零。但 $\nu_n$ 可以取负值或复值，不能直接对其应用[第十章的非负测度 Radon–Nikodym 定理](10_radon_nikodym_and_lebesgue_decomposition.md)。
 
 **引理 14.1（有限块上的密度）。** 存在 $h_n\in L^1(\mu|_{X_n};\mathbb K)$，使 $\nu_n(A)=\int_A h_n\,\mathrm d\mu$ 对每个可测 $A\subseteq X_n$ 成立。该密度在 $X_n$ 上几乎处处唯一。
 
@@ -44,9 +44,9 @@ $$
 
 由唯一性，$h_{n+1}|_{X_n}=h_n$ 几乎处处。令 $X_0=\varnothing$，在 $X_n\setminus X_{n-1}$ 上取 $h=h_n$，得到全空间上的可测函数，且在每个 $X_n$ 上与 $h_n$ 几乎处处相同。可以在合并的可测零集上令 $h=0$，使它取有限值。对任意支撑在某个 $X_n$ 上的有界可测 $f$，先由指示函数推出简单函数的表示，再用在 $X_n$ 上一致逼近 $f$ 的简单函数列。误差在 $L^p$ 中趋零，因为 $\mu(X_n)<\infty$；加权积分的误差也趋零，因为 $\int_{X_n}|h|\,\mathrm d\mu<\infty$。所以此时已有 $\Lambda(f)=\int_X fh\,\mathrm d\mu$。
 
-## 14.3 用合适的试验函数量出权重的大小
+## 14.3 对偶空间的等距表示
 
-只知道每个有限块上有可积密度，还不足以在全空间上使用 Hölder。要控制 $h$ 的大小，就用一个与 $h$ 相位抵消的试验函数。
+有限测度块上的可积密度尚不足以直接在全空间应用 Hölder 不等式。为估计 $h$ 的整体范数，构造相位与 $h$ 的相位相反的测试函数。
 
 **定理 14.2（$L^p$ 对偶的等距表示）。** 在上述条件下，每个有界 $\mathbb K$ 线性泛函 $\Lambda:L^p(\mu;\mathbb K)\to\mathbb K$ 都有唯一的 $h\in L^q(\mu;\mathbb K)$，使 $\Lambda=\Lambda_h$，并且 $\|\Lambda\|=\|h\|_q$。
 
@@ -61,15 +61,15 @@ $$
 
 若 $1<p<\infty$，在 $A_n=X_n\cap\{|h|\le n\}$ 上取 $f_n=\mathbf1_{A_n}\vartheta\,|h|^{q-1}$。记 $M_n=\int_{A_n}|h|^q\,\mathrm d\mu$，它有限。由 $(q-1)p=q$，有 $\|f_n\|_p=M_n^{1/p}$，而 $\Lambda(f_n)=M_n$。因此若 $M_n>0$，可除得 $M_n^{1/q}\le\|\Lambda\|$；若 $M_n=0$ 也成立。$A_n$ 递增覆盖 $X$，按单调收敛定理得到 $\|h\|_q\le\|\Lambda\|$。
 
-最后，对任意 $f\in L^p$ 令 $g_n=f\mathbf1_{X_n\cap\{|f|\le n\}}$。由支配收敛应用于 $|f-g_n|^p$，$g_n\to f$ 于 $L^p$。两边分别用 $\Lambda$ 的连续性及 Hölder 不等式取极限，得到 $\Lambda(f)=\int_X fh\,\mathrm d\mu$。Hölder 给出的反向范数界完成等距性。若另一个密度也给出表示，它和 $h$ 在每个有限块上都可积（由 Hölder），且在块内所有指示函数上给出同一读数；引理 14.1 的局部唯一性再取可数并即可。定理得证。
+最后，对任意 $f\in L^p$ 令 $g_n=f\mathbf1_{X_n\cap\{|f|\le n\}}$。由支配收敛应用于 $|f-g_n|^p$，$g_n\to f$ 于 $L^p$。两边分别用 $\Lambda$ 的连续性及 Hölder 不等式取极限，得到 $\Lambda(f)=\int_X fh\,\mathrm d\mu$。Hölder 给出的反向范数界完成等距性。若另一个密度也给出表示，它和 $h$ 在每个有限块上都可积（由 Hölder），且在块内所有指示函数上给出相同的积分值；引理 14.1 的局部唯一性再取可数并即可。定理得证。
 
-**例题 14.3（同一个权重，两种不同结局）。** 在 $(0,1)$ 上取 $h(t)=t^{-1/4}$。对 $p=2$，$\|h\|_2=(\int_0^1t^{-1/2}\,\mathrm dt)^{1/2}=\sqrt2$，故该积分泛函的范数为 $\sqrt2$，由 $f=h/\sqrt2$ 实现。对 $p=4/3$，试取 $f_\varepsilon(t)=\mathbf1_{[\varepsilon,1)}(t)t^{-3/4}$，$0<\varepsilon<1$。有
+**例题 14.3（不同指数下积分泛函的有界性）。** 在 $(0,1)$ 上取 $h(t)=t^{-1/4}$。对 $p=2$，$\|h\|_2=(\int_0^1t^{-1/2}\,\mathrm dt)^{1/2}=\sqrt2$，故该积分泛函的范数为 $\sqrt2$，由 $f=h/\sqrt2$ 实现。对 $p=4/3$，试取 $f_\varepsilon(t)=\mathbf1_{[\varepsilon,1)}(t)t^{-3/4}$，$0<\varepsilon<1$。有
 $$
 \frac{\int_0^1 f_\varepsilon h\,\mathrm dt}{\|f_\varepsilon\|_{4/3}}
 =\frac{\log(1/\varepsilon)}{\bigl(\log(1/\varepsilon)\bigr)^{3/4}}
 =\bigl(\log(1/\varepsilon)\bigr)^{1/4}\longrightarrow\infty.
 $$
-所以即使只在单次积分都有限的这些测试函数上，这个读数也不满足统一的 $L^{4/3}$ 范数界。问题恰好出在共轭指数 $4$：$h^4=t^{-1}$ 不可积。
+所以即使只在单次积分都有限的这些测试函数上，该积分泛函也不满足统一的 $L^{4/3}$ 范数界。问题恰好出在共轭指数 $4$：$h^4=t^{-1}$ 不可积。
 
 ## 习题
 
@@ -83,13 +83,13 @@ $$
 
 <div data-mb-exercise="ch14-ex02">
 
-**练习 14.2（读到复权重的相位）。** 取 $h(t)=t\,e^{2\pi i t}$ 于 $(0,1)$，求 $\Lambda_h$ 在复 $L^2$ 上的范数。找出一个单位 $f$ 使 $\Lambda_h(f)=\|\Lambda_h\|$，并说明为何直接取 $h/\|h\|_2$ 不合适。
+**练习 14.2（复值积分泛函的范数与相位）。** 取 $h(t)=t\,e^{2\pi i t}$ 于 $(0,1)$，求 $\Lambda_h$ 在复 $L^2$ 上的范数。找出一个单位 $f$ 使 $\Lambda_h(f)=\|\Lambda_h\|$，并说明为何直接取 $h/\|h\|_2$ 不合适。
 
 </div>
 
 <div data-mb-exercise="ch14-ex03">
 
-**练习 14.3（从序列认出共轭指数）。** 在正整数的计数测度上，令 $s>0$。对于有限支撑序列 $x$，定义 $\Lambda(x)=\sum_{j\ge1}j^{-s}x_j$。当 $1<p<\infty$ 时，$\Lambda$ 在什么时候可以有界延拓至 $\ell^p$？$p=1$ 时呢？
+**练习 14.3（序列空间中积分泛函的有界性）。** 在正整数的计数测度上，令 $s>0$。对于有限支撑序列 $x$，定义 $\Lambda(x)=\sum_{j\ge1}j^{-s}x_j$。当 $1<p<\infty$ 时，$\Lambda$ 在什么时候可以有界延拓至 $\ell^p$？$p=1$ 时呢？
 
 </div>
 
@@ -101,6 +101,6 @@ $$
 
 <div data-mb-exercise="ch14-ex05">
 
-**练习 14.5（为什么不把结论直接写到 $p=\infty$）。** 在实 $\ell^\infty$ 中，设 $c_0$ 为所有趋于零的序列，$\boldsymbol1$ 为常值一序列。在子空间 $c_0+\mathbb R\boldsymbol1$ 上证明 $\Lambda_0(u+a\boldsymbol1)=a$ 良定义且有界。用实 Hahn–Banach 定理（实赋范空间中子空间上的有界线性泛函可保范数延拓到全空间）延拓它，并证明所得泛函不由任何 $\ell^1$ 权重给出。
+**练习 14.5（$p=\infty$ 时的非积分表示泛函）。** 在实 $\ell^\infty$ 中，设 $c_0$ 为所有趋于零的序列，$\boldsymbol1$ 为常值一序列。在子空间 $c_0+\mathbb R\boldsymbol1$ 上证明 $\Lambda_0(u+a\boldsymbol1)=a$ 良定义且有界。用实 Hahn–Banach 定理（实赋范空间中子空间上的有界线性泛函可保范数延拓到全空间）延拓它，并证明所得泛函不由任何 $\ell^1$ 权重给出。
 
 </div>
