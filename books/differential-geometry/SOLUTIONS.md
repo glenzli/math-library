@@ -2226,7 +2226,7 @@ $$
 
 <div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
 
-**43.2 解。** 切片 $k=0$，$f''=a^2f$，取 $C=-a^2$ 得 $f''+Cf=0$，且 $(f')^2+Cf^2=0$。由 Einstein 方程 $\lambda=-ma^2$。因为切片所有截面曲率都是零，即为常曲率 $k$，所以完整翘曲积的所有截面都是 $-a^2$。
+**43.2 解。** 平坦切片满足 $k=0$，且 $f''=a^2f$。取 $C=-a^2$，有 $f''+Cf=0$ 及 $(f')^2+Cf^2=0$，故由 Einstein 方程得 $\lambda=-ma^2$。由于切片具有常截面曲率 $k$（为零），由完整曲率张量公式知翘曲积的所有截面曲率均为 $-a^2$。
 
 </div>
 
@@ -2244,7 +2244,7 @@ $$
  u(r)=\frac{r^{1-m}-a^{1-m}}{b^{1-m}-a^{1-m}}.
 $$
 
-分母非零，因为 $0<a<b$ 且 $m\ge2$。它满足两个边界条件，并由 $r^m u'$ 恒定确认调和。
+因为 $0<a<b$ 且 $m\ge2$，分母非零。该函数满足两个给定的边界值，且 $r^m u'$ 为常数，因而满足径向调和方程。
 
 </div>
 
@@ -2264,7 +2264,7 @@ $$
 
 <div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
 
-**44.2 解。** 由 (44.3) 有 $\Delta u=n\lambda-R$，由 (44.4) 有 $|\nabla u|^2=C-R+2\lambda u$。所以 $\Delta_u u=\Delta u-|\nabla u|^2=n\lambda-C-2\lambda u$，是一条明确的漂移势方程。当 $\lambda\ne0$ 时给 $u$ 平移常数可以同步改变 $C$，但这个等式的两边仍一致。
+**44.2 解。** 由 (44.3) 得 $\Delta u=n\lambda-R$，由 (44.4) 得 $|\nabla u|^2=C-R+2\lambda u$。因此 $\Delta_u u=\Delta u-|\nabla u|^2=n\lambda-C-2\lambda u$。当 $\lambda\ne0$ 时，势函数 $u$ 的常数平移可相应改变 $C$，但上述恒等式保持成立。
 
 </div>
 
@@ -2288,7 +2288,7 @@ $$
 w(r)=A+B\int_{r_0}^r e^{u(s)}f(s)^{-m}\,ds .
 $$
 
-普通径向调和解的积分中没有 $e^u$ 因子（第 43 章），因为它使用原体积密度 $f^m$，不是漂移算子的加权密度 $e^{-u}f^m$。若 $u$ 常数，差别可吸收入积分常数 $B$。
+普通径向调和函数的积分式中不含 $e^u$ 因子（见第 43 章），因为普通算子使用体积密度 $f^m$，而漂移算子使用加权密度 $e^{-u}f^m$。若 $u$ 为常数，其差异可吸收到积分常数 $B$ 中。
 
 </div>
 
@@ -2314,7 +2314,7 @@ $$
 
 <div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
 
-**45.4 解。** 当 $L\to\infty$，$\log\cosh(aL)=aL-\log2+o(1)$，故原球面积 $V(L)\sim(2\pi/a)L$，而加权面积 $\pi\sinh^2(aL)/a^2\sim\pi e^{2aL}/(4a^2)$。闭流形上的加权积分可以对常值测试函数全局应用散度定理且没有边界项；在无限加权体积的雪茄上必须先控制积分边界与截断项，不能直接仿照该步骤令 $\int\Delta_u R\,e^{-u}$ 为零。因此没有与稳态闭流形刚性矛盾。
+**45.4 解。** 当 $L\to\infty$ 时，$\log\cosh(aL)=aL-\log2+o(1)$，故通常球面积 $V(L)\sim(2\pi/a)L$，而加权面积 $\pi\sinh^2(aL)/a^2\sim\pi e^{2aL}/(4a^2)$。闭流形的加权积分可对常值测试函数应用散度定理而不产生边界项。在雪茄孤子的非紧情形，须另行控制无穷远处的积分、边界或截断项，不能直接令 $\int\Delta_u R\,e^{-u}$ 为零。因此该模型不与闭流形的稳态刚性结论矛盾。
 
 </div>
 
@@ -2340,7 +2340,7 @@ $$
  \mathcal F'=-\int_M (R+2\Delta f-|\nabla f|^2)\phi\,dm .
 $$
 
-取 $\phi$ 为括号中函数减去其加权平均值；这是合法测试（可通过加一个依参数的归一化常数实现）。驻值迫使该函数的加权方差为零，故在整个 $M$ 上是常数。由 $\int\Delta f\,dm=\int|\nabla f|^2dm$、总质量一，将其积分得常数为 $\mathcal F(g,f)$。所以驻值必要方程为 $R+2\Delta f-|\nabla f|^2=\mathcal F(g,f)$，反向也保证针对这类变化的一阶驻值。
+令 $\phi$ 为括号内函数减去其加权均值，该测试满足一阶质量约束（可通过随参数变化的归一化常数实现）。驻值条件迫使该函数的加权方差为零，故其在 $M$ 上为常数。由 $\int\Delta f\,dm=\int|\nabla f|^2dm$ 及总质量为一，积分得到该常数为 $\mathcal F(g,f)$。因此一阶驻值的必要方程为 $R+2\Delta f-|\nabla f|^2=\mathcal F(g,f)$，反之该方程也保证在上述约束变化下的一阶驻值。
 
 </div>
 
@@ -2395,7 +2395,7 @@ $$
  \end{aligned}
 $$
 
-最后使用前文 $E=\int\operatorname{tr}A\,dm$。若 $E\ne n/(2\tau)$，此式直接给严格正的定量下界，强于仅非减。两级取等当且仅当 $B$ 逐点为度量标量倍数，且 $\operatorname{tr}B$ 空间常数（正密度与连续性排除只在零测集出错的情况）；合起来即 $B=cg$，$c$ 为空间常数。估计等号并不要求 $c=0$，只有 $\mathcal W'=0$ 才要求该张量为零。
+最后使用前文的 $E=\int\operatorname{tr}A\,dm$。若 $E\ne n/(2\tau)$，上述估计给出严格正的定量下界，因而强于非减性结论。两级估计同时取等当且仅当 $B$ 逐点为度量的标量倍数且 $\operatorname{tr}B$ 为空间常数（由正密度与连续性，积分等号可推出逐点等号），合起来即 $B=cg$，其中 $c$ 为空间常数。该估计取等并不要求 $c=0$；而 $\mathcal W'=0$ 才要求该张量为零。
 
 </div>
 
@@ -2420,7 +2420,7 @@ $$
  -4\tau\Delta w+\tau Rw-w\log w^2=Cw.
 $$
 
-乘以 $w$ 积分，利用单位质量及分部积分，得 $C=\mathcal W+\frac n2\log(4\pi\tau)+n$。这是正光滑归一函数驻值的必要方程；反向该方程也给一阶驻值，但没有证明该驻值为全局最小或在任意给定度量上必存在。
+乘以 $w$ 并积分，利用单位质量及分部积分，得 $C=\mathcal W+\frac n2\log(4\pi\tau)+n$。这是严格正的光滑归一化函数的一阶驻值方程；反之该方程也蕴含一阶驻值条件，但并不保证该驻值是全局最小值，亦未证明任意给定度量必有此类驻值。
 
 </div>
 
@@ -2446,13 +2446,13 @@ $$
 
 <div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
 
-**48.4 解。** 有限维条件给 $\lambda_1\ge NK/(N-1)=4$，所以 Poincaré 常数至多 $1/4$；对紧致且 $N>n$ 情形实际严格。只使用 $\operatorname{Ric}_f\ge3g$ 得 $\lambda_1\ge3$，Poincaré 常数至多 $1/3$，较弱。有限维条件并非由无穷维下界自动推出，因为它还控制 $df\otimes df$ 减项。
+**48.4 解。** 有限维条件给 $\lambda_1\ge NK/(N-1)=4$，故 Poincaré 常数至多为 $1/4$；由紧致性及 $N>n$ 知该界实际为严格不等式。仅假设 $\operatorname{Ric}_f\ge3g$ 时，得 $\lambda_1\ge3$，对应 Poincaré 常数至多 $1/3$，估计较弱。有限有效维数条件不能由无穷有效维数下界自动推出，因为其中还包含 $df\otimes df$ 的减项。
 
 </div>
 
 <div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
 
-**48.5 解。** $\nabla f=Kx,\ \nabla^2 f=Kg$，原 Ricci 为零，故 $\operatorname{Ric}_f=Kg$。$Lx_i=\Delta x_i-Kx\cdot e_i=-Kx_i$，且 $\nabla^2 x_i=0,\Gamma(x_i)=1$，由 (48.5) 得 $\Gamma_2(x_i)=K$。Gaussian 加权空间非紧致，特征函数无正最大值，且零 Hessian 与非常值不矛盾，所以不违背紧流形严格界。
+**48.5 解。** $\nabla f=Kx,\ \nabla^2 f=Kg$，原 Ricci 张量为零，故 $\operatorname{Ric}_f=Kg$。$Lx_i=\Delta x_i-Kx\cdot e_i=-Kx_i$，且 $\nabla^2 x_i=0,\Gamma(x_i)=1$，由 (48.5) 得 $\Gamma_2(x_i)=K$。Gaussian 加权空间非紧致，相应函数无正最大值，且零 Hessian 与函数非常值并不矛盾，故不违反紧流形中的严格谱界。
 
 </div>
 

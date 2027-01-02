@@ -1,6 +1,6 @@
 # 第四十四章　如果 Ricci 曲率可以被一个势函数的 Hessian 抵消，度量就会怎样随流演化
 
-上一章研究了 Ricci 张量是度量常数倍的 Einstein 方程，这是一种曲率分布与度量缩放相容的情形。更灵活的情形是允许度量在缩放时还发生坐标变换，使 Ricci 张量与一个势函数的 Hessian 之和成为度量常数倍。这个条件定义梯度 Ricci 孤子，并且与 Ricci 流的自相似解直接相连。本章从微分恒等式推导孤子的标量曲率方程、不变的势函数组合和加权积分恒等式，最后将这些方程代入前章的翘曲几何，为计算具体非 Einstein 的稳态模型做好准备。
+Einstein 度量的 Ricci 张量为度量的常数倍。若允许在度量缩放之外同时进行微分同胚变换，则相应的自相似 Ricci 流与梯度 Ricci 孤子方程相关。本章推导该方程的标量曲率及势函数恒等式，建立加权积分和闭流形刚性结论，并将其应用于一维底的翘曲度量。
 
 ## 44.1 梯度孤子与自相似 Ricci 流
 
@@ -11,7 +11,7 @@ $$
 \tag{44.1}
 $$
 
-这里 $\nabla^2u(X,Y)=g(\nabla_X\nabla u,Y)$ 是 Hessian。若 $\lambda>0$，称收缩型；$\lambda=0$ 称稳态型；$\lambda<0$ 称扩张型。常值势函数使孤子恰为 Einstein 度量；但非恒定势不一定产生非 Einstein 度量，例如 Euclidean Gaussian 孤子。
+其中 $\nabla^2u(X,Y)=g(\nabla_X\nabla u,Y)$ 是 Hessian。当 $\lambda>0$ 时，称为收缩型孤子；$\lambda=0$ 时称为稳态孤子；$\lambda<0$ 时称为扩张型孤子。势为常函数时，该孤子方程就是 Einstein 方程；反之，非恒定势并不排除 Einstein 度量，例如 Euclidean Gaussian 孤子。
 
 采用 Ricci 流 $\partial_t g(t)=-2\operatorname{Ric}_{g(t)}$ 的符号约定。
 
@@ -30,9 +30,9 @@ $$
 =-2\phi_t^*\operatorname{Ric}_g.
 $$
 
-Ricci 作为 $(0,2)$ 张量在常数正缩放度量时不变：Levi-Civita 联络不变，Ricci 由曲率算子的迹得到；同时它和拉回相容。因此右边等于 $-2\operatorname{Ric}_{g(t)}$，证明公式。证毕。
+Ricci 作为 $(0,2)$ 型张量在度量的正常数缩放下不变：Levi-Civita 联络保持不变，Ricci 为曲率算子的迹。此外，Ricci 张量与拉回相容。因此右侧等于 $-2\operatorname{Ric}_{g(t)}$，即得所述公式。证毕。
 
-如果 $M$ 不紧，须另外保证 $\nabla u$ 的流能存在到所声称的时间；局部孤子方程本身不能代替全局完备性分析。对平直 $\mathbb R^n$，取 $u(x)=\lambda |x|^2/2$，则 Hessian 为 $\lambda g$，Ricci 为零，给出 Gaussian 孤子。其自相似表达中坐标伸缩与度量伸缩相消，实际 Ricci 流度量保持平直且不变。由此也说明“收缩型”指的是自相似表示中的尺度符号，不等于每个流形点间距离都必随时间缩小。
+对于非紧流形 $M$，需另行验证 $\nabla u$ 的流在所述时间区间存在；局部孤子方程本身不保证相应流的全局存在性。在平直 $\mathbb R^n$ 上，取 $u(x)=\lambda |x|^2/2$，则 Hessian 为 $\lambda g$，Ricci 为零，得到 Gaussian 孤子。该自相似表达中的坐标伸缩和整体度量伸缩相消，所得 Ricci 流的度量恒定。因此收缩型的名称指自相似表示中尺度因子的演化符号，并不意味着固定点之间的距离均严格减小。
 
 ## 44.2 标量曲率梯度和 Hamilton 常数
 
@@ -43,7 +43,7 @@ R+\Delta u=n\lambda .
 \tag{44.3}
 $$
 
-下面使用两条标准黎曼几何恒等式：缩并 Bianchi 恒等式 $\nabla^i\operatorname{Ric}_{ij}=\frac12\nabla_j R$；由协向量联络交换给出的 Hessian 散度公式 $\nabla^i\nabla_i\nabla_j u=\nabla_j\Delta u+\operatorname{Ric}_{jk}\nabla^k u$（这里 Hessian 的散度与上述式对应）。它们采用此前 Ricci 曲率的约定。
+以下使用两条标准黎曼几何恒等式：缩并 Bianchi 恒等式 $\nabla^i\operatorname{Ric}_{ij}=\frac12\nabla_j R$，以及由协向量的协变导数交换得到的 Hessian 散度公式 $\nabla^i\nabla_i\nabla_j u=\nabla_j\Delta u+\operatorname{Ric}_{jk}\nabla^k u$。两式均采用前文的 Ricci 曲率符号约定。
 
 **定理 44.2（梯度与守恒恒等式）。** 梯度 Ricci 孤子满足
 
@@ -72,7 +72,7 @@ $$
 
 连通性给其常值。证毕。
 
-对 $\lambda\ne0$，可以通过给 $u$ 加常数来改变 $C$ 而不改变孤子方程；稳态 $\lambda=0$ 时该常数不受势平移影响。Gaussian 孤子的 $R=0$，$|\nabla u|^2=\lambda^2|x|^2=2\lambda u$，规范常数为零，核对了符号。
+当 $\lambda\ne0$ 时，给势函数 $u$ 加常数可以改变 $C$，而不改变孤子方程。稳态 $\lambda=0$ 时，该常数不随势函数的常数平移改变。Gaussian 孤子满足 $R=0$、$|\nabla u|^2=\lambda^2|x|^2=2\lambda u$，在该规范下相应常数为零，与上述符号一致。
 
 ## 44.3 加权 Laplace 方程及闭流形稳态和扩张刚性
 
@@ -91,7 +91,7 @@ $$
 =-\int \langle\nabla f,\nabla h\rangle_g e^{-u}dV_g .
 $$
 
-闭流形上无需紧支撑条件。这不是原始 Laplace 算子在体积测度上的重新命名，必须同时保留漂移项和所配的测度。
+在闭流形上，无须额外的紧支撑条件。漂移算子与加权测度共同构成上述对称积分结构，不能将普通 Laplace 算子直接代入加权积分公式。
 
 **定理 44.3（孤子标量曲率的漂移方程）。** 有
 
@@ -126,7 +126,7 @@ $$
 
 由于 (44.3) 取原始体积积分有 $\int R\,dV_g=n\lambda\operatorname{Vol}(M)<0$，最小值严格负。故除以它时反向不等式，得到 $R_{\min}\ge n\lambda$。而平均值恰为 $n\lambda$，所以 $R\equiv n\lambda$。再由 (44.3) 得 $\Delta u=0$，闭流形上 $u$ 常值，于是 $\operatorname{Ric}=\lambda g$。证毕。
 
-收缩型 $\lambda>0$ 时这个论证不能直接使用负的最小值推理，也不宣称所有闭收缩孤子均 Einstein。上述刚性同样不能自动推广到非紧区域，因为对无紧支撑函数作加权积分时可能产生边界项；下一章的稳态非紧例子将明确体现这种差别。
+对于收缩型 $\lambda>0$，不能应用上述关于标量曲率负最小值的论证；这里不主张所有闭收缩孤子都是 Einstein 度量。上述刚性也不能直接推广到非紧区域，因为无紧支撑函数的加权积分可能产生边界项。下一章将构造非紧稳态孤子。
 
 ## 44.4 一维翘曲积上的孤子方程
 
@@ -156,7 +156,7 @@ $$
 \tag{44.8}
 $$
 
-由此看见加权体积密度 $e^{-u}f^m$ 同时出现在漂移扩散算子和孤子势中。若 $u$ 常值，(44.7) 恢复前章 Einstein 方程。对 $m=1$ 的二维旋转曲面，两条 Ricci 项恰相同，这使稳态方程可以彻底积分，下一章将给出分类。
+加权体积密度 $e^{-u}f^m$ 是径向漂移 Laplace 算子散度表达式中的密度因子，它同时依赖翘曲函数与孤子势。若 $u$ 为常值，(44.7) 恢复前章 Einstein 方程。在 $m=1$ 的二维旋转曲面情形，两 Ricci 分量相同，稳态方程可进一步积分，下一章将进行相应分类。
 
 ## 习题
 
