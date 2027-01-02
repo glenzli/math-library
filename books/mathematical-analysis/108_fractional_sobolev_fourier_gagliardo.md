@@ -13,9 +13,9 @@ $$
 [u]_{s,2}^2=\int_{\mathbb R^d}\int_{\mathbb R^d}
 \frac{|u(x)-u(y)|^2}{|x-y|^{d+2s}}dx\,dy.
 $$
-令差向量 $h=y-x$，内层积分为 $\|u(\cdot+h)-u\|_2^2$。当 $|h|\le1$，由沿线积分 $u(x+h)-u(x)=\int_0^1 h\cdot\nabla u(x+\theta h)d\theta$ 和 Minkowski 得 $\|u(\cdot+h)-u\|_2\le |h|\|\nabla u\|_2$；当 $|h|\ge1$，三角不等式给界 $2\|u\|_2$。因此原点附近的径向积分由 $\int_0^1 r^{1-2s}dr$ 控制，无穷远处由 $\int_1^\infty r^{-1-2s}dr$ 控制。这两个积分的有限性对应于 $0<s<1$。
+令差向量 $h=y-x$，内层积分为 $\|u(\cdot+h)-u\|_2^2$。当 $|h|\le1$，由沿线积分 $u(x+h)-u(x)=\int_0^1 h\cdot\nabla u(x+\theta h)d\theta$ 和 Minkowski 得 $\|u(\cdot+h)-u\|_2\le |h|\|\nabla u\|_2$；当 $|h|\ge1$，三角不等式给界 $2\|u\|_2$。因此原点附近的径向积分由 $\int_0^1 r^{1-2s}dr$ 控制，无穷远处由 $\int_1^\infty r^{-1-2s}dr$ 控制。上述两个控制积分在 $0<s<1$ 时均有限。
 
-对于一般的 $u\in L^2(\mathbb R^d)$，同样定义双积分，允许值为 $+\infty$。平移变换公式及 Plancherel 定理给
+对于一般的 $u\in L^2(\mathbb R^d)$，同样以任一可测代表元定义双积分（对角线处置零），允许值为 $+\infty$；更换零测集上的代表元不影响积分。平移变换公式及 Plancherel 定理给
 $$
 \int|u(x+h)-u(x)|^2dx
 =\int |e^{ih\cdot\xi}-1|^2|\widehat u(\xi)|^2d\xi .
@@ -107,7 +107,7 @@ $$
 $$
 \lim_{s\downarrow0}s[u]_{s,2}^2=\frac{2\pi^{d/2}}{\Gamma(d/2)}\|u\|_2^2.
 $$
-两个归一化系数体现了未归一化分数能量在端点的发散。反向地，若 $u\in L^2$ 且 $\liminf_{s\uparrow1}(1-s)[u]_{s,2}^2<\infty$，选实现有限下极限的序列，应用 Fourier 恒等式和 Fatou 得 $\int|\xi|^2|\widehat u|^2<\infty$，于是 $u\in H^1$。这给出一阶弱导数存在性的能量判据，不仅是光滑函数的形式极限。
+对满足相应假设的非零函数，两个正的归一化极限说明未归一化的分数能量在对应端点发散（非零的 $L^2$ 函数不可能具有零弱梯度）。反向地，若 $u\in L^2$ 且 $\liminf_{s\uparrow1}(1-s)[u]_{s,2}^2<\infty$，选实现有限下极限的序列，应用 Fourier 恒等式和 Fatou 得 $\int|\xi|^2|\widehat u|^2<\infty$，于是 $u\in H^1$。这给出一阶弱导数存在性的能量判据，不仅是光滑函数的形式极限。
 
 ## 习题
 

@@ -4,7 +4,7 @@
 
 ## 107.1 多重 Hölder 的坐标乘积不等式
 
-对 $d\ge2$、$x=(x_1,\ldots,x_d)\in\mathbb R^d$，记 $\widehat x_j$ 为删去 $x_j$ 的 $d-1$ 维坐标。若 $g_j:\mathbb R^{d-1}\to[0,\infty)$ 可测且可积，则有
+对 $d\ge2$、$x=(x_1,\ldots,x_d)\in\mathbb R^d$，记 $\widehat x_j$ 为删去 $x_j$ 的 $d-1$ 维坐标。若各 $g_j:\mathbb R^{d-1}\to[0,\infty)$ 可测且可积，则有
 $$
 \boxed{
 \int_{\mathbb R^d}\prod_{j=1}^d g_j(\widehat x_j)^{1/(d-1)}dx
@@ -82,11 +82,11 @@ $$
 
 ## 107.4 尺度、闭包与局部版本
 
-对 $f_\lambda(x)=f(\lambda x)$，有 $\|f_\lambda\|_q=\lambda^{-d/q}\|f\|_q$，$\|\nabla f_\lambda\|_p=\lambda^{1-d/p}\|\nabla f\|_p$。若要全空间上的齐次梯度估计 $\|f\|_q\le C\|\nabla f\|_p$ 对所有非零紧支撑光滑函数及其缩放成立，则指数必须满足 $1/q=1/p-1/d$；这与上节推出的 $p^*$ 相同。若加入 $\|f\|_p$ 的非齐次型右侧，尺度必要性需要另行分析，不能直接照搬齐次论证。
+对 $f_\lambda(x)=f(\lambda x)$，有 $\|f_\lambda\|_q=\lambda^{-d/q}\|f\|_q$，$\|\nabla f_\lambda\|_p=\lambda^{1-d/p}\|\nabla f\|_p$。在本节 $1<p<d$ 的情形，若要全空间上的齐次梯度估计 $\|f\|_q\le C\|\nabla f\|_p$（$1\le q\le\infty$，约定 $1/\infty=0$） 对所有非零紧支撑光滑函数及其缩放成立，则指数必须满足 $1/q=1/p-1/d$；这与上节推出的 $p^*$ 相同。若加入 $\|f\|_p$ 的非齐次型右侧，尺度必要性需要另行分析，不能直接照搬齐次论证。
 
 对 $W^{1,p}(\mathbb R^d)$ 的闭包版本，可以把空间定义为 $C_c^\infty$ 在范数 $\|f\|_p+\|\nabla f\|_p$ 下的完备化。对于范数 Cauchy 序列 $f_n$，上节作用于差 $f_n-f_m$，保证它在 $L^{p^*}$ 中同样 Cauchy，得到极限嵌入。其 $L^{p^*}$ 极限与 $L^p$ 极限几乎处处相同：例如在有限测度球上两种收敛都蕴含依测度收敛，极限唯一，再取球的可数并。因此上界保持到完备化中的元素。若从任意弱导数定义的 Sobolev 空间出发，证明与这一完备化定义相同需要相应稠密性定理，此处不预先引用它来回避闭包论证。
 
-同理可得局部估计：若 $f$ 在开球 $B_{2R}$ 内光滑，取光滑截断 $\chi$ 支撑在 $B_{2R}$、于 $B_R$ 等于一并满足 $|\nabla\chi|\le C/R$。将全局式应用于 $\chi f$ 的零延拓，得到
+同理可得局部估计：若 $R>0$ 且 $f$ 在开球 $B_{2R}$ 内光滑，并且 $f,\nabla f\in L^p(B_{2R})$，取光滑截断 $\chi$ 支撑在 $B_{2R}$、于 $B_R$ 等于一并满足 $|\nabla\chi|\le C/R$。将全局式应用于 $\chi f$ 的零延拓，得到
 $$
 \|f\|_{L^{p^*}(B_R)}\le C_{d,p}\big(\|\nabla f\|_{L^p(B_{2R})}+R^{-1}\|f\|_{L^p(B_{2R})}\big).
 $$

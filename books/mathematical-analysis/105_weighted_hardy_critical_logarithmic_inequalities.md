@@ -39,7 +39,7 @@ $$
 =-L^{-\beta}|f(L)|^p+\epsilon^{-\beta}|f(\epsilon)|^p
 +p\int_\epsilon^L x^{-\beta}|f|^{p-2}f f'\,dx.
 $$
-当 $p>1$ 时，复合函数 $|f|^p$ 绝对连续（$f$ 有界、幂函数在有界区间上 $C^1$）。保留端点误差 $r_\epsilon=\epsilon^{-\beta}|f(\epsilon)|^p\to0$，丢弃非正右端点项，并由 Hölder 得
+当 $p>1$ 时，复合函数 $|f|^p$ 绝对连续（$f$ 有界、函数 $v\mapsto|v|^p$ 在有界区间上为 $C^1$）；以下将 $|f|^{p-2}f$ 在 $f=0$ 处定义为零。保留端点误差 $r_\epsilon=\epsilon^{-\beta}|f(\epsilon)|^p\to0$，丢弃非正右端点项，并由 Hölder 得
 $$
 \beta A_\epsilon\le r_\epsilon+pA_\epsilon^{(p-1)/p}E^{1/p}.
 $$
@@ -95,7 +95,7 @@ $$
 \le\left(\frac p{p-1}\right)^p\int_0^L x^{p-1}|f'(x)|^pdx .
 }
 $$
-注意左端的对数分母在固定端点 $x=L$ 趋零，在 $x\downarrow0$ 趋无穷；正是右端点条件对应于 $g(0)=0$。不能将这一条和 105.4 中固定左端点的失败结论混淆。
+注意因子 $\log(L/x)$ 在固定端点 $x=L$ 趋于零，在 $x\downarrow0$ 时趋于无穷；整个分母 $x[\log(L/x)]^p$ 在两个端点均趋于零。右端点条件通过换元对应于 $g(0)=0$。不能将这一条和 105.4 中固定左端点的失败结论混淆。
 
 为证明最佳常数，在半轴取 $g_\delta(y)=y^{a}$（$0\le y\le1$）、$g_\delta(y)=1$（$y\ge1$），其中 $a=1-1/p+\delta$、$\delta>0$，连续拼接且局部绝对连续。其能量 $a^p/(p\delta)$，Hardy 左侧积分 $1/(p\delta)+1/(p-1)$，比值随 $\delta\downarrow0$ 趋于 $(p/(p-1))^p$。经对数换元得到上述临界权类中的锐常数。以上最佳常数对应于本节固定右端点的函数类。
 

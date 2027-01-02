@@ -6430,7 +6430,7 @@ $$
 
 <div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
 
-由于 $T(s)$ 收缩，交换 Bochner 积分次序所需的绝对积分上界为 $\|x\|\int_0^\infty e^{-\lambda t}dt=\|x\|/\lambda$。因此第102章的双重测度变换给
+第102.1节的 Borel 概率核与连续可分轨道保证强可测性。由于 $T(s)$ 收缩，交换 Bochner 积分次序所需的绝对积分上界为 $\|x\|\int_0^\infty e^{-\lambda t}dt=\|x\|/\lambda$。因此第102章的双重测度变换给
 
 $$
 \widehat R_\psi(\lambda)x
@@ -6455,7 +6455,7 @@ $$
 
 <div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
 
-令 $V_j(t)=U^{*j}([0,t])$（$V_0=1$）。选 $\lambda$ 使 $\psi(\lambda)>\|A\|$，则对固定 $T$ 及 $j\ge1$，
+令 $V_j(t)=U^{*j}([0,t])$（$j\ge1$），并约定 $U^{*0}=\delta_0$、$V_0=1$。选 $\lambda$ 使 $\psi(\lambda)>\|A\|$，则对固定 $T$ 及 $j\ge1$，
 
 $$
 V_j(T)\le e^{\lambda T}\psi(\lambda)^{-j}.
@@ -6579,17 +6579,17 @@ $$
 
 <div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
 
-局部绝对连续得到 $f(x)-f(y)=\int_y^x f'(t)dt$。Cauchy–Schwarz 给 $|f(x)-f(y)|\le|x-y|^{1/2}(\int_{[x,y]}|f'|^2)^{1/2}\le|x-y|^{1/2}\|f'\|_2$，所以一致连续。若 $\|f'\|_2=0$，绝对连续性使 $f$ 恒定，平方可积意味着为零；否则若存在 $|x_j|\to\infty$ 与 $|f(x_j)|\ge\delta>0$，选固定半径 $(\delta/(2\|f'\|_2))^2$，则这些邻域内 $|f|\ge\delta/2$。抽出互不相交的邻域子列，平方积分发散，故两端都衰减至零。
+局部绝对连续得到 $f(x)-f(y)=\int_y^x f'(t)dt$。Cauchy–Schwarz 给 $|f(x)-f(y)|\le|x-y|^{1/2}(\int_{\min(x,y)}^{\max(x,y)}|f'|^2)^{1/2}\le|x-y|^{1/2}\|f'\|_2$，所以一致连续。若 $\|f'\|_2=0$，绝对连续性使 $f$ 恒定，平方可积意味着为零；否则若存在 $|x_j|\to\infty$ 与 $|f(x_j)|\ge\delta>0$，选固定半径 $(\delta/(2\|f'\|_2))^2$，则这些邻域内 $|f|\ge\delta/2$。抽出互不相交的邻域子列，平方积分发散，故两端都衰减至零。
 
 </div>
 <div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
 
-$ff'\in L^1$，且 $f^2$ 的局部导数为 $2ff'$，两端极限为零。因此 $f(x)^2=2\int_{-\infty}^x ff'=-2\int_x^\infty ff'$，两等式平均得到 $f(x)^2\le\int|ff'|\le\|f\|_2\|f'\|_2$。非零函数取等时最大点 $x_0$ 存在，积分中的符号估计要求左边 $ff'\ge0$、右边 $ff'\le0$；Cauchy–Schwarz 等号给 $|f'|=\lambda|f|$，$\lambda=\|f'\|_2/\|f\|_2>0$。所以左右分别 $f'=\lambda f$、$f'=-\lambda f$ 几乎处处，在零点也由绝对值等式成立。积分因子求解并用连续拼接，得 $f=C e^{-\lambda|x-x_0|}$。它的平方范数是 $C^2/\lambda$，导数平方范数 $C^2\lambda$，上确界范数的平方 $C^2$，确实取等。再以 $2\|f\|_2\|f'\|_2\le\|f\|_2^2+\|f'\|_2^2$ 得非齐次能量常数 $1/\sqrt2$，令 $\lambda=1$ 即非零函数取等，故最佳。
+$ff'\in L^1$，且 $f^2$ 的局部导数为 $2ff'$，两端极限为零。因此 $f(x)^2=2\int_{-\infty}^x ff'=-2\int_x^\infty ff'$，两等式平均得到 $f(x)^2\le\int|ff'|\le\|f\|_2\|f'\|_2$。非零函数取等时绝对值最大点 $x_0$ 存在，积分中的符号估计要求左边 $ff'\ge0$、右边 $ff'\le0$；Cauchy–Schwarz 等号给 $|f'|=\lambda|f|$，$\lambda=\|f'\|_2/\|f\|_2>0$。所以左右分别 $f'=\lambda f$、$f'=-\lambda f$ 几乎处处，在零点也由绝对值等式成立。积分因子求解并用连续拼接，得 $f=C e^{-\lambda|x-x_0|}$。它的平方范数是 $C^2/\lambda$，导数平方范数 $C^2\lambda$，上确界范数的平方 $C^2$，确实取等。再以 $2\|f\|_2\|f'\|_2\le\|f\|_2^2+\|f'\|_2^2$ 得非齐次能量常数 $1/\sqrt2$，令 $\lambda=1$ 即非零函数取等，故最佳。
 
 </div>
 <div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
 
-半轴上同样在正无穷远处趋于零，故 $f(x)^2=-2\int_x^\infty ff'\le2\|f\|_2\|f'\|_2$。取 $f=C e^{-\lambda x}$，平方范数分别为 $C^2/(2\lambda),C^2\lambda/2$，上确界范数的平方为 $C^2$，即常数 $2$ 取等。若额外 $f(0)=0$，延拓至负半轴为零后局部绝对连续、范数不变，从实线不等式得常数 $1$。非零等号不可能，因为实线指数极值函数整个负半轴并非零。令 $g=e^{-|x|}$、$f_R(x)=\chi(x)g(x-R)$，$R>1$，$\chi(0)=0,\chi=1$ 在 $[1,\infty)$、$\chi'$ 有界。其零延拓与全实线平移 $g(x-R)$ 只在 $x\le1$ 有差异，函数及导数的平方积分差由指数尾和截断导数界趋零；上确界范数皆一，故所求范数之比趋于一，证明最佳。
+半轴上同样在正无穷远处趋于零，故 $f(x)^2=-2\int_x^\infty ff'\le2\|f\|_2\|f'\|_2$。取 $f=C e^{-\lambda x}$，平方范数分别为 $C^2/(2\lambda),C^2\lambda/2$，上确界范数的平方为 $C^2$，即常数 $2$ 取等。若额外 $f(0)=0$，延拓至负半轴为零后局部绝对连续、范数不变，从实线不等式得常数 $1$。非零等号不可能，因为实线指数极值函数整个负半轴并非零。令 $g=e^{-|x|}$、$f_R(x)=\chi(x)g(x-R)$，$R>1$，$\chi(0)=0,\chi=1$ 在 $[1,\infty)$、$0\le\chi\le1$ 且 $\chi'$ 有界。其零延拓与全实线平移 $g(x-R)$ 只在 $x\le1$ 有差异，函数及导数的平方积分差由指数尾和截断导数界趋零；上确界范数皆一，故所求范数之比趋于一，证明最佳。
 
 </div>
 <div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
