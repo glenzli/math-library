@@ -3663,7 +3663,7 @@ $$
 =\frac{N}{N+1}\frac1N\sum_{k=0}^{N-1}f(k/N)+\frac{f(1)}{N+1}.
 $$
 
-第一个和是 Riemann 和的常数倍，最后一项趋于零，故整体趋于 $\int_0^1 f(x)\,dx$，正是均匀概率测度。
+第一项为收敛 Riemann 和乘以趋于一的系数，最后一项趋于零，故整体趋于 $\int_0^1 f(x)\,dx$，正是均匀概率测度。
 
 </div>
 
@@ -3682,20 +3682,20 @@ $$
 \int x^2\,d\mu_N=(1-1/N)a_2+a_1/N.
 $$
 
-二阶误差精确等于 $(a_1-a_2)/N$，因 $0\le a_2\le a_1\le a_0$，确实满足 67.3 的上界。
+二阶误差精确等于 $(a_1-a_2)/N$，因 $0\le a_2\le a_1\le a_0$，满足 67.3 的上界。
 
 </div>
 
 <div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
 
-**解答。** $c\delta_s$ 的各阶矩为 $cs^n$，由定理的唯一性，它就是表示测度。差分公式给 $w_{N,k}=c\binom Nk s^k(1-s)^{N-k}$，归一化后是随机变量 $K/N$ 的分布，其中 $K$ 为参数 $(N,s)$ 的二项分布。由前题对 $N\ge2$ 的计算，
+**解答。** $c\delta_s$ 的各阶矩为 $cs^n$，由定理的唯一性，它就是表示测度。差分公式给 $w_{N,k}=c\binom Nk s^k(1-s)^{N-k}$，归一化后是随机变量 $K/N$ 的分布，其中 $K$ 为参数 $(N,s)$ 的二项分布。由上一题对 $N\ge2$ 的计算，
 
 $$
 \mathbb E(K/N)=s,\qquad
 \operatorname{Var}(K/N)=s(1-s)/N.
 $$
 
-$N=1$ 时直接用 Bernoulli 分布同样得出此公式。Chebyshev 不等式给 $\mathbb P(|K/N-s|\ge\varepsilon)\le s(1-s)/(N\varepsilon^2)$，故归一化离散分布在概率意义下集中至常数 $s$。借助连续函数在紧区间上的一致连续性和这个概率界，也能直接推出 $\mu_N$ 弱收敛到 $c\delta_s$。
+$N=1$ 时直接用 Bernoulli 分布同样得出此公式。Chebyshev 不等式给 $\mathbb P(|K/N-s|\ge\varepsilon)\le s(1-s)/(N\varepsilon^2)$，故归一化离散分布关于常数的偏差概率趋于零，相应极限点为 $s$。借助连续函数在紧区间上的一致连续性和这个概率界，也能直接推出 $\mu_N$ 弱收敛到 $c\delta_s$。
 
 </div>
 
@@ -3719,7 +3719,7 @@ $$
 \nabla^k a_n=2^{-n}2^{-k}+3(3/4)^n(1/4)^k.
 $$
 
-取 $k=0$ 并令 $n\to\infty$ 得零，核对右端点质量；取 $n=0$ 并令 $k\to\infty$ 也得零，核对左端点质量。该序列的所有差分非负，符合表示定理的判据。
+取 $k=0$ 并令 $n\to\infty$ 得零，核对右端点质量；取 $n=0$ 并令 $k\to\infty$ 也得零，核对左端点质量。该序列的所有差分均非负，与表示判据一致。
 
 </div>
 
@@ -3727,13 +3727,13 @@ $$
 
 <div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
 
-**解答。** 对 $t>0$，$\nabla_h f(t)=-\int_0^h f'(t+u)\,du$，为一重表达式。假设 $k$ 重式成立，继续取 $t$ 与 $t+h$ 的差，在积分内把 $(-1)^k f^{(k)}$ 的差写为 $\int_0^h(-1)^{k+1}f^{(k+1)}(t+\sum_{j=1}^k u_j+v)\,dv$，变量范围正好为 $[0,h]^{k+1}$。由紧区间连续性及归纳即得各阶公式，且被积函数非负，所以差分非负。对 $t\downarrow0$，用有限差分式
+**解答。** 对 $t>0$，$\nabla_h f(t)=-\int_0^h f'(t+u)\,du$，即一阶表达式。假设 $k$ 重积分公式成立，再对 $t$ 作用一次差分算子，在积分内把 $(-1)^k f^{(k)}$ 的差写为 $\int_0^h(-1)^{k+1}f^{(k+1)}(t+\sum_{j=1}^k u_j+v)\,dv$，各积分变量的范围为 $[0,h]^{k+1}$。由紧区间连续性及归纳即得各阶公式，且被积函数非负，所以差分非负。对 $t\downarrow0$，用有限差分式
 
 $$
 \nabla_h^k f(t)=\sum_{j=0}^k(-1)^j\binom kj f(t+jh)
 $$
 
-并利用 $f$ 连续到零点，各项有有限极限，故 $\nabla_h^k f(0)\ge0$。这一步并未在 $t=0$ 对 $f$ 求导，所以不要求各阶导数有限。
+并利用 $f$ 连续到零点，各项有有限极限，故 $\nabla_h^k f(0)\ge0$。此步骤仅取函数值的极限，而不在 $t=0$ 求导，所以不要求各阶导数有限。
 
 </div>
 
@@ -3746,25 +3746,25 @@ $$
 \quad(j=0,1,\ldots).
 $$
 
-特别零阶相同，所以全部整数矩相同；由第67章 Hausdorff 表示的唯一性，$\rho_n=\rho_1=\rho$。再对 $t=k/n>0$，
+特别地，总质量相同，所以全部整数矩相同；由第67章 Hausdorff 表示的唯一性，$\rho_n=\rho_1=\rho$。再对 $t=k/n>0$，
 
 $$
 \int u^t\,d\rho=\int(v^n)^{k/n}\,d\mu_n(v)=\int v^k\,d\mu_n(v)=f(t).
 $$
 
-这里对零点 $v=0$ 及正指数也成立，故不存在分支选择问题。正有理网格全部由同一份测度表达，后续再以连续性及支配收敛扩展到所有正实数。
+对于 $v=0$ 与正指数，该幂函数恒等式亦成立。所有正有理网格均由同一测度表示，后续再以连续性及支配收敛扩展到所有正实数。
 
 </div>
 
 <div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
 
-**解答。** 取 $\nu=2\delta_0+3\delta_1+\delta_2$，则其 Laplace 变换恰为 $2+3e^{-t}+e^{-2t}$，由唯一性它就是表示测度。总质量为六，$f(0)=6$；原点原子质量二，与 $t\to\infty$ 时极限两项指数消失的结果一致。当 $k\ge1$，
+**解答。** 取 $\nu=2\delta_0+3\delta_1+\delta_2$，则其 Laplace 变换恰为 $2+3e^{-t}+e^{-2t}$，由唯一性它就是表示测度。总质量为六，$f(0)=6$；原点的原子质量为二，且 $t\to\infty$ 时两个非常数指数项均趋于零，故极限为二。当 $k\ge1$，
 
 $$
 (-1)^k f^{(k)}(t)=3e^{-t}+2^k e^{-2t},
 $$
 
-非负且与直接积分 $\int s^k e^{-ts}\,d\nu$ 相符。零阶例外在于原点常数项二不消失。
+非负且与直接积分 $\int s^k e^{-ts}\,d\nu$ 相符。零阶函数值还包含常数项二。
 
 </div>
 
@@ -3776,7 +3776,7 @@ $$
 (1+t)^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}e^{-s}\,ds.
 $$
 
-因此有限正测度的密度为 $s^{\gamma-1}e^{-s}/\Gamma(\gamma)$。在 $t=0$ 时积分等于一，所以总质量为一。测度无原点原子，而函数无穷远极限为零，与 68.3 一致。由表示可直接知完全单调；也可核对 $(-1)^k f^{(k)}(t)=(\gamma)(\gamma+1)\cdots(\gamma+k-1)(1+t)^{-\gamma-k}>0$ 对 $k\ge1$ 成立，零阶显然为正。
+因此有限正测度的密度为 $s^{\gamma-1}e^{-s}/\Gamma(\gamma)$。在 $t=0$ 时积分等于一，所以总质量为一。测度无原点原子，而函数无穷远极限为零，与 68.3 一致。由表示可直接知完全单调；也可验证 $(-1)^k f^{(k)}(t)=(\gamma)(\gamma+1)\cdots(\gamma+k-1)(1+t)^{-\gamma-k}>0$ 对 $k\ge1$ 成立，零阶显然为正。
 
 </div>
 
@@ -3789,7 +3789,7 @@ $$
 \int e^{-ts}\,d\nu\int s^2e^{-ts}\,d\nu,
 $$
 
-即 $(f')^2\le f f''$，所以 $(\log f)''\ge0$。若在某个正 $t$ 处等号成立，两向量线性相关，且第一个严格正，故存在实数 $c\ge0$ 使 $s=c$ 在 $\nu$ 意义下几乎处处。于是 $\nu=M\delta_c$，其中 $M=\nu([0,\infty))>0$；故 $f(t)=Me^{-ct}$。反过来此形式的对数为一次函数，二阶导数恒为零。
+即 $(f')^2\le f f''$，所以 $(\log f)''\ge0$。若在某个正 $t$ 处等号成立，两函数在相应的 $L^2$ 空间中线性相关，且第一个函数严格为正，故存在实数 $c\ge0$ 使 $s=c$ 在 $\nu$ 意义下几乎处处。于是 $\nu=M\delta_c$，其中 $M=\nu([0,\infty))>0$；故 $f(t)=Me^{-ct}$。反过来此形式的对数为一次函数，二阶导数恒为零。
 
 </div>
 
@@ -3803,7 +3803,7 @@ $$
 g(t+b)=\int e^{-ts}\,e^{-(b-a)s}\,d\nu_a(s).
 $$
 
-因附加因子不超过一，得到有限正测度 $e^{-(b-a)s}\nu_a(ds)$，它与 $\nu_b$ 的有限 Laplace 表示相同，故由唯一性相等。两边分别乘回 $e^{bs}$，得到 $e^{bs}\nu_b(ds)=e^{as}\nu_a(ds)$，说明所有平移在反加权后给出的正测度相同，尽管它可能无限。记为 $\sigma$；给定 $t>0$ 取 $a<t$，便有 $g(t)=\int e^{-ts}\,d\sigma$。若另一份 $\widetilde\sigma$ 也表示 $g$，固定 $a>0$ 后 $e^{-as}\sigma$、$e^{-as}\widetilde\sigma$ 均为质量 $g(a)$ 的有限测度，Laplace 变换均为 $g(t+a)$，于是相等。乘回正函数后得 $\sigma=\widetilde\sigma$。局部有限性由 $\sigma=e^{as}\nu_a$ 在紧区间上加权有界直接得到。
+因附加因子不超过一，得到有限正测度 $e^{-(b-a)s}\nu_a(ds)$，它与 $\nu_b$ 的有限 Laplace 表示相同，故由唯一性相等。两边分别乘以 $e^{bs}$，得到 $e^{bs}\nu_b(ds)=e^{as}\nu_a(ds)$，说明所有移位测度在上述反向加权后给出相同的正测度，其总质量可能无穷。记为 $\sigma$；给定 $t>0$ 取 $a<t$，便有 $g(t)=\int e^{-ts}\,d\sigma$。若另一 $\widetilde\sigma$ 也表示 $g$，固定 $a>0$ 后 $e^{-as}\sigma$、$e^{-as}\widetilde\sigma$ 均为质量 $g(a)$ 的有限测度，Laplace 变换均为 $g(t+a)$，于是相等。乘回正函数后得 $\sigma=\widetilde\sigma$。局部有限性由 $\sigma=e^{as}\nu_a$ 在紧区间上加权有界直接得到。
 
 </div>
 
@@ -3815,7 +3815,7 @@ $$
 t^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}\,ds.
 $$
 
-这里零附近 $\gamma>0$ 保证局部可积，无穷远在任一 $t>0$ 下有指数衰减。故由 69.1 完全单调，唯一表示测度的密度为 $s^{\gamma-1}/\Gamma(\gamma)$。其无穷远总质量 $\int_1^\infty s^{\gamma-1}ds$ 发散（$\gamma-1>-1$）。这也从 $t\downarrow0$ 时函数趋于无穷看出：有限正测度的 Laplace 变换在所有非负自变量都被其总质量控制，不能有这样的极限。
+这里零附近 $\gamma>0$ 保证局部可积，无穷远在任一 $t>0$ 下有指数衰减。故由 69.1 完全单调，唯一表示测度的密度为 $s^{\gamma-1}/\Gamma(\gamma)$。其无穷远总质量 $\int_1^\infty s^{\gamma-1}ds$ 发散（$\gamma-1>-1$）。亦可由 $t\downarrow0$ 时函数趋于无穷推出：有限正测度的 Laplace 变换在所有非负自变量都被其总质量控制，不能有这样的极限。
 
 </div>
 
@@ -3833,13 +3833,13 @@ $$
 0\le1-e^{-ts}\le\min\{ts,1\}\le\max\{t,1\}\min\{s,1\},
 $$
 
-所以加权可积性足以保证积分有限。此证明并未要求全测度有限。
+所以加权可积性足以保证积分有限。这不要求测度总质量有限。
 
 </div>
 
 <div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
 
-**解答。** 由显式式子，$a=2$、$b=3$、$\nu=5\delta_4$，其加权质量 $\int\min\{1,s\}d\nu=5<\infty$。直接求导 $f'(t)=3+20e^{-4t}$，为有限非负指数混合，所以完全单调；原函数各项非负，故是 Bernstein 函数。另有 $\lim_{t\downarrow0}f(t)=2$ 和 $\lim_{t\to\infty}f'(t)=3$，核对两个边界量。导数测度是 $3\delta_0+20\delta_4=b\delta_0+s\nu(ds)$，借助表示唯一性再次核实计算结果。
+**解答。** 由显式式子，$a=2$、$b=3$、$\nu=5\delta_4$，其加权质量 $\int\min\{1,s\}d\nu=5<\infty$。直接求导 $f'(t)=3+20e^{-4t}$，为有限非负指数混合，所以完全单调；原函数各项非负，故是 Bernstein 函数。另有 $\lim_{t\downarrow0}f(t)=2$ 和 $\lim_{t\to\infty}f'(t)=3$，核对两个端点系数。导数测度是 $3\delta_0+20\delta_4=b\delta_0+s\nu(ds)$，借助表示唯一性再次核实计算结果。
 
 </div>
 
@@ -3853,7 +3853,7 @@ $$
 +\frac{t}{\alpha}\int_\epsilon^R e^{-ts}s^{-\alpha}ds.
 $$
 
-当 $R\to\infty$，边界项趋零因 $\alpha>0$；当 $\epsilon\downarrow0$，$1-e^{-t\epsilon}\le t\epsilon$，于是对应项被常数倍 $\epsilon^{1-\alpha}$ 控制而趋零。用 Gamma 积分得
+当 $R\to\infty$，边界项趋于零，因为 $\alpha>0$；当 $\epsilon\downarrow0$，$1-e^{-t\epsilon}\le t\epsilon$，于是对应项被常数倍 $\epsilon^{1-\alpha}$ 控制而趋零。用 Gamma 积分得
 
 $$
 \int_0^\infty(1-e^{-ts})s^{-1-\alpha}ds
@@ -3861,7 +3861,7 @@ $$
 =\frac{\Gamma(1-\alpha)}{\alpha}t^\alpha.
 $$
 
-所以乘上 $\alpha/\Gamma(1-\alpha)$ 恢复 $t^\alpha$。原被积函数在零附近渐近于 $t s^{-\alpha}$，可积当且仅当 $\alpha<1$；无穷远渐近于 $s^{-1-\alpha}$，可积当且仅当 $\alpha>0$。因此对于该密度公式，两端的指数限制都是必要的，不只是计算中的方便假设。
+所以乘上 $\alpha/\Gamma(1-\alpha)$ 恢复 $t^\alpha$。原被积函数在零附近渐近于 $t s^{-\alpha}$，可积当且仅当 $\alpha<1$；无穷远渐近于 $s^{-1-\alpha}$，可积当且仅当 $\alpha>0$。因此对于该密度公式，两端的指数限制都是必要的，而非仅为计算方便所施加的条件。
 
 </div>
 
@@ -3882,7 +3882,7 @@ e^{-ta-tc}e^{-tb\lambda}\sum_{k=0}^{\infty}\frac{(tc e^{-r\lambda})^k}{k!}
 =e^{-t[a+b\lambda+c(1-e^{-r\lambda})]}.
 $$
 
-当 $c=0$，只剩第零项，仍然给 $e^{-ta}\delta_{bt}$，所以公式同时包括无跳跃项。
+当 $c=0$，仅保留零阶项，仍然给 $e^{-ta}\delta_{bt}$，故该公式亦适用于无 Lévy 跳跃的情形。
 
 </div>
 
@@ -3902,13 +3902,13 @@ $$
 =e^{-t\psi(\lambda)}e^{-u\psi(\lambda)}.
 $$
 
-它与 $\mu_{t+u}$ 的 Laplace 变换相同，且两者都是有限正测度，由唯一性相等。$\mu_0$ 的变换为一，这正是 $\delta_0$ 的变换。对 $\psi(\lambda)=b\lambda$（$b\ge0$），由唯一性 $\mu_t=\delta_{bt}$，卷积满足 $\delta_{bt}*\delta_{bu}=\delta_{b(t+u)}=\mu_{t+u}$，完全吻合半群构成。
+它与 $\mu_{t+u}$ 的 Laplace 变换相同，且两者都是有限正测度，由唯一性相等。$\mu_0$ 的变换为一，这正是 $\delta_0$ 的变换。对 $\psi(\lambda)=b\lambda$（$b\ge0$），由唯一性 $\mu_t=\delta_{bt}$，卷积满足 $\delta_{bt}*\delta_{bu}=\delta_{b(t+u)}=\mu_{t+u}$，与卷积半群关系一致。
 
 </div>
 
 <div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
 
-**解答。** 固定 $\lambda>0$ 与 $\varepsilon>0$，在 $s\ge\varepsilon$ 上 $1-e^{-\lambda s}\ge1-e^{-\lambda\varepsilon}>0$，因此
+**解答。** 固定 $\lambda>0$ 及 $\varepsilon>0$，在 $s\ge\varepsilon$ 上 $1-e^{-\lambda s}\ge1-e^{-\lambda\varepsilon}>0$，因此
 
 $$
 \mu_t([\varepsilon,\infty))
@@ -3981,9 +3981,9 @@ $$
 
 <div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
 
-**解答。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛给开集质量可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
+**解答。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛得开集质量函数可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
 
-定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛它可数可加且有限。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
+定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛定理可知其可数可加，且总质量有界。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
 
 $$
 \int e^{-\lambda v}\,d\rho_t(v)
@@ -3992,13 +3992,13 @@ $$
 =e^{-t\phi(\psi(\lambda))}.
 $$
 
-这里所有测度与被积函数均非负，单调收敛合法，且总质量有限保证结果为有限数。由唯一性 $\rho_t=\mu_t^{\phi\circ\psi}$，即从属关系。
+这里所有测度与被积函数均非负，单调收敛合法，且总质量有限保证结果为有限数。由唯一性 $\rho_t=\mu_t^{\phi\circ\psi}$，即积分从属公式。
 
 </div>
 
 <div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
 
-**解答。** 外层 $\phi$ 的时间测度是形状参数 $t>0$、单位速率的 Gamma 测度，其密度为 $s^{t-1}e^{-s}/\Gamma(t)$。内层 $\psi(\lambda)=b\lambda$ 的半群为 $\mu_s^\psi=\delta_{bs}$。因此从属测度是 Gamma 测度在映射 $s\mapsto v=bs$ 下的推前，因 $b>0$，变量代换得
+**解答。** 外层 $\phi$ 对应的时间参数测度为形状参数 $t>0$、单位速率的 Gamma 测度，其密度为 $s^{t-1}e^{-s}/\Gamma(t)$。内层 $\psi(\lambda)=b\lambda$ 的半群为 $\mu_s^\psi=\delta_{bs}$。因此从属测度是 Gamma 测度在映射 $s\mapsto v=bs$ 下的推前，因 $b>0$，变量代换得
 
 $$
 d\mu_t^{\phi\circ\psi}(v)
@@ -4039,7 +4039,7 @@ b+\int_0^\infty e^{-tu}h(u)\,du
 =3+\frac2t+\frac4{t+5}.
 $$
 
-因此两份表示完全吻合，端点系数分别二、三。
+两种表示一致，端点系数分别二、三。
 
 </div>
 
@@ -4051,9 +4051,9 @@ $$
 f(t)=b+\int_0^\infty e^{-tu}\left(a+\int e^{-su}\,d\sigma(s)\right)du.
 $$
 
-括号里的 $h$ 是正测度 $a\delta_0+\sigma$ 的 Laplace 变换，它对每个 $u>0$ 有限，因为 $(1+s)e^{-su}$ 在 $s\ge0$ 有界；于是 $h$ 完全单调。反过来，若 $h$ 完全单调且其 Laplace 积分在所有 $t>0$ 有限，由 Bernstein–Widder 定理可写 $h(u)=\int e^{-su}d\tau(s)$，其中 $\tau$ 为正测度。分离 $a=\tau(\{0\})$ 与 $\sigma=\tau|_{(0,\infty)}$，再用 Tonelli 即得原有理核表达式。$t=1$ 时积分有限，保证 $\int(1+s)^{-1}d\sigma(s)<\infty$。
+括号里的 $h$ 是正测度 $a\delta_0+\sigma$ 的 Laplace 变换，它对每个 $u>0$ 有限，因为 $(1+s)e^{-su}$ 在 $s\ge0$ 有界；于是 $h$ 完全单调。反过来，若 $h$ 完全单调且其 Laplace 积分在所有 $t>0$ 有限，由 Bernstein–Widder 定理可写 $h(u)=\int e^{-su}d\tau(s)$，其中 $\tau$ 为正测度。分离 $a=\tau(\{0\})$ 与 $\sigma=\tau|_{(0,\infty)}$，再用 Tonelli 即得Stieltjes 积分表示。$t=1$ 时积分有限，保证 $\int(1+s)^{-1}d\sigma(s)<\infty$。
 
-若两份表示给同一个 $f$，对应的 Laplace 测度为 $b_i\delta_0+h_i(u)du$，由正参数 Laplace 变换唯一性二者相等，故 $b_1=b_2$ 且 $h_1=h_2$ 几乎处处。由完全单调密度的连续性，二者处处相等。再对 $h_i$ 使用同一个唯一性定理，得到 $a_1\delta_0+\sigma_1=a_2\delta_0+\sigma_2$，因此 $a_1=a_2,\sigma_1=\sigma_2$。所有两层测度均满足所用唯一性定理要求的正参数可积条件。
+若两个积分表示给出相同的 $f$，对应的 Laplace 测度为 $b_i\delta_0+h_i(u)du$，由正参数 Laplace 变换唯一性二者相等，故 $b_1=b_2$ 且 $h_1=h_2$ 几乎处处。由完全单调密度的连续性，二者处处相等。再对 $h_i$ 使用同一个唯一性定理，得到 $a_1\delta_0+\sigma_1=a_2\delta_0+\sigma_2$，因此 $a_1=a_2,\sigma_1=\sigma_2$。所有两层测度均满足所用唯一性定理要求的正参数可积条件。
 
 </div>
 
@@ -4090,7 +4090,7 @@ $$
 (tf(t))'=4+\frac2{(t+1)^2}+\frac6{(t+2)^2}>0,
 $$
 
-核对了额外的非减性质。这里 $h$ 的 Laplace 测度为 $\delta_0+2\delta_1+3\delta_2$，正好与 Stieltjes 的 $a,\sigma$ 对应。
+核对了额外的非减性质。这里 $h$ 的 Laplace 表示测度为 $\delta_0+2\delta_1+3\delta_2$，正好与 Stieltjes 的 $a,\sigma$ 对应。
 
 </div>
 

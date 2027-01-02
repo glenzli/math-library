@@ -1,6 +1,6 @@
 # 第七十一章　完全单调函数的复合与 Bernstein 半群的积分从属
 
-完全单调函数与 Bernstein 函数在各自的积分表示中看起来是两类不同事物，但它们在复合运算下存在稳定关系：一个完全单调函数如果取一个 Bernstein 函数作为新自变量，通常仍然保持完全单调；两个 Bernstein 函数进行复合，也保持 Bernstein 性质。这些关系不需要逐阶手工计算复杂的复合导数。借助上一章的卷积半群，我们还可以把标量函数复合翻译为对一族正测度作混合，得到精确的 Laplace 表示，这就是从属（subordination）的基本机制。
+完全单调函数关于乘积及以严格正 Bernstein 函数为内层的复合具有闭性，Bernstein 函数自身也具有复合闭性。本章利用正测度表示及有限差分证明这些性质，并将标量复合对应到第70章的卷积半群，建立测度积分从属（subordination，又称从属化）公式。
 
 ## 71.1 完全单调函数的乘积及复合
 
@@ -12,7 +12,7 @@ $$
 \bigl((-1)^{k-j}g^{(k-j)}\bigr)\ge0.
 $$
 
-所以乘积仍完全单调。也可从正测度的 Laplace 表示及 Tonelli 理解此性质，即使两表示测度本身总质量可能无穷，只要每个正参数下的 Laplace 积分有限。
+所以乘积仍完全单调。正测度的 Laplace 表示与 Tonelli 定理亦可证明该性质，即使两表示测度本身总质量可能无穷，只要每个正参数下的 Laplace 积分有限。
 
 再设 $f$ 在 $(0,\infty)$ 完全单调，$\psi$ 为 Bernstein 函数且 $\psi(t)>0$ 对 $t>0$ 成立。由第69章表示，有正测度 $\sigma$ 使
 
@@ -20,20 +20,20 @@ $$
 f(\psi(t))=\int_{[0,\infty)}e^{-s\psi(t)}\,d\sigma(s).
 $$
 
-尽管 $\sigma$ 未必有限，右端对每个 $t>0$ 都有限，因为 $\psi(t)>0$。由第70章，当 $s\ge0$，$e^{-s\psi(t)}$ 作为 $t$ 的函数完全单调。于是对任意 $h>0,k\ge1$，
+即使 $\sigma$ 总质量未必有限，右端对每个 $t>0$ 都有限，因为 $\psi(t)>0$。由第70章，当 $s\ge0$，$e^{-s\psi(t)}$ 作为 $t$ 的函数完全单调。于是对任意 $h>0,k\ge1$，
 
 $$
 \nabla_h^k[f(\psi(t))]
 =\int\nabla_h^k[e^{-s\psi(t)}]\,d\sigma(s)\ge0.
 $$
 
-该交换只涉及有限项的积分，每一项在相应正参数有限，因此合法。又 $f\circ\psi$ 光滑，故除以 $h^k$ 后令 $h\downarrow0$ 得各阶交错导数非负，零阶亦非负。因此 $f\circ\psi$ 是完全单调函数。
+该交换只涉及有限项的积分，每一项在相应正参数有限，故有限差分与积分可以交换。又 $f\circ\psi$ 光滑，故除以 $h^k$ 后令 $h\downarrow0$ 得各阶交错导数非负，零阶亦非负。因此 $f\circ\psi$ 是完全单调函数。
 
-由 Bernstein 表示的非负性，非零 Bernstein 函数通常不需要额外检查严格正性：若在某个正点取零，则常数项、线性项和 $\int(1-e^{-ts})\,d\nu$ 全部为零，且被积核在 $s>0$ 严格正，因此其表示参数全为零，函数恒为零。所以当 $\psi$ 非零时自动有 $\psi(t)>0$。若 $\psi\equiv0$，须另外检验外层函数 $f$ 是否在零点有有限定义；不能将可能发散的 $f(0+)$ 当作普通实常数。
+由 Bernstein 表示的各项非负性，非零 Bernstein 函数在正轴上必严格为正：若在某个正点取零，则常数项、线性项和 $\int(1-e^{-ts})\,d\nu$ 全部为零，且被积核在 $s>0$ 时严格为正，因此其表示中的常数、线性系数及测度均为零，函数恒为零。所以当 $\psi$ 非零时自动有 $\psi(t)>0$。若 $\psi\equiv0$，须另行要求外层函数 $f$ 在零点具有有限取值；可能为无穷的 $f(0+)$ 不能用作有限常值函数。
 
 ## 71.2 Bernstein 函数的复合闭性
 
-设 $\phi,\psi$ 为 Bernstein 函数。若 $\psi$ 非零，由上节且 $\phi'$ 完全单调，$\phi'\circ\psi$ 仍完全单调；又 $\psi'$ 完全单调，利用乘积性质，得到
+设 $\phi,\psi$ 为 Bernstein 函数。若 $\psi$ 非零，由上节可知，因为 $\phi'$ 完全单调，$\phi'\circ\psi$ 仍完全单调；又 $\psi'$ 完全单调，由乘积闭性可知
 
 $$
 (\phi\circ\psi)'(t)=(\phi'\circ\psi)(t)\psi'(t)
@@ -41,7 +41,7 @@ $$
 
 完全单调。因 $\phi\circ\psi\ge0$，所以它也是 Bernstein 函数。若 $\psi\equiv0$，取 $\phi$ 在零点的连续延拓值 $\phi(0+)$，复合为非负常数，同样是 Bernstein 函数。
 
-从定义直接得到 Bernstein 函数的非负线性组合也保持此类性质。举例，$\log(1+t)$ 与 $t^\alpha$（$0<\alpha\le1$）均为 Bernstein 函数，所以若 $\psi$ 是 Bernstein 函数，则 $\log(1+\psi)$ 和 $\psi^\alpha$ 也是 Bernstein 函数（在恒零情形时相应值均为零）。而 $(1+t)^{-\beta}$（$\beta>0$）完全单调，故 $(1+\psi(t))^{-\beta}$ 也完全单调。这些闭性不是任意函数运算的代数性质：例如 $t$ 自己是 Bernstein 函数，但两者相乘所得 $t^2$ 的二阶导数为正，不是 Bernstein 函数。
+由定义直接可知 Bernstein 函数的非负线性组合也保持此类性质。例如，$\log(1+t)$ 与 $t^\alpha$（$0<\alpha\le1$）均为 Bernstein 函数，所以若 $\psi$ 是 Bernstein 函数，则 $\log(1+\psi)$ 和 $\psi^\alpha$ 也是 Bernstein 函数（在恒零情形时相应值均为零）。而 $(1+t)^{-\beta}$（$\beta>0$）完全单调，故 $(1+\psi(t))^{-\beta}$ 也完全单调。Bernstein 函数不具有任意代数运算下的闭性：例如恒等函数 $t\mapsto t$ 为 Bernstein 函数，但其自乘所得 $t^2$ 的二阶导数为正，不是 Bernstein 函数。
 
 ## 71.3 从属的测度形式
 
@@ -52,13 +52,13 @@ $$
 \int e^{-\lambda v}\,d\mu_s^\psi(v)=e^{-s\psi(\lambda)}.
 $$
 
-取时间 $t\ge0$，对任意 Borel 集 $A\subset[0,\infty)$，定义
+固定时间 $t\ge0$，对任意 Borel 集 $A\subset[0,\infty)$，定义
 
 $$
 \rho_t(A)=\int_{[0,\infty)}\mu_s^\psi(A)\,d\mu_t^\phi(s).
 $$
 
-先说明这个定义有意义：由时间弱连续性，$s\mapsto\int h\,d\mu_s^\psi$ 对每个有界连续 $h$ 连续。若 $A$ 为开集，其指标可由递增的有界连续函数逐点逼近，例如 $\min\{1,k\,\operatorname{dist}(x,A^c)\}$，全空间的情况取常数一。由单调收敛，$s\mapsto\mu_s^\psi(A)$ 可测。进一步，这个可测性条件在取补集及可数互不相交并时保持（总质量 $\mu_s^\psi([0,\infty))=e^{-s\psi(0+)}$ 连续），且开集形成生成 Borel 集的交稳定族，所以由单调类或 $\pi$-$\lambda$ 定理，对所有 Borel 集均成立。故 $\rho_t$ 有定义；由测度的可数可加性及单调收敛，$\rho_t$ 也是有限正测度，其质量至多 $\mu_t^\phi([0,\infty))$。
+首先验证被积函数的可测性：由时间弱连续性，$s\mapsto\int h\,d\mu_s^\psi$ 对每个有界连续 $h$ 连续。若 $A$ 为开集，其指标可由递增的有界连续函数逐点逼近，例如 $\min\{1,k\,\operatorname{dist}(x,A^c)\}$，全空间的情况取常数一。由单调收敛，$s\mapsto\mu_s^\psi(A)$ 可测。具有该可测性的集合类对取补集及可数不交并封闭（总质量 $\mu_s^\psi([0,\infty))=e^{-s\psi(0+)}$ 连续），且开集构成对有限交封闭且生成 Borel 集族的集合类，所以由单调类或 $\pi$-$\lambda$ 定理，对所有 Borel 集均成立。故 $\rho_t$ 有定义；由测度的可数可加性及单调收敛，$\rho_t$ 也是有限正测度，其质量至多 $\mu_t^\phi([0,\infty))$。
 
 Tonelli 型换序（先对非负简单函数，再单调逼近）给
 
@@ -78,17 +78,17 @@ $$
 =\int\mu_s^\psi(A)\,d\mu_t^\phi(s).
 $$
 
-这就是卷积测度半群的积分从属公式。它可以理解为先由外层函数给出时间尺度 $s$ 的分布，再用这个尺度混合内层半群；这个理解不需要事先构造两个独立随机过程。若任一函数在零点的常数项非零，测度可能不是概率测度，公式仍成立；复合半群的总质量由 $\exp(-t\phi(\psi(0+)))$ 给出（若 $\psi(0+)=0$ 则取外层的零点连续值）。
+这就是卷积测度半群的积分从属公式。该公式表示以外层函数对应的时间参数测度加权混合内层半群；该解释仅依赖测度半群，且无须预先构造随机过程。若任一函数在零点的常数项非零，测度可能不是概率测度，公式仍成立；复合半群的总质量由 $\exp(-t\phi(\psi(0+)))$ 给出（若 $\psi(0+)=0$ 则取外层的零点连续值）。
 
 ## 71.4 两个具体的复合
 
-令 $\phi(\lambda)=c(1-e^{-r\lambda})$、$\psi(\lambda)=b\lambda$，其中 $c,r>0$、$b\ge0$。外层的时间分布是 $\mu_t^\phi=e^{-tc}\sum_{k\ge0}(tc)^k\delta_{kr}/k!$，内层是 $\mu_s^\psi=\delta_{bs}$。从属公式将原来的离散跳跃位置 $kr$ 变为 $bkr$，即
+令 $\phi(\lambda)=c(1-e^{-r\lambda})$、$\psi(\lambda)=b\lambda$，其中 $c,r>0$、$b\ge0$。外层的时间分布是 $\mu_t^\phi=e^{-tc}\sum_{k\ge0}(tc)^k\delta_{kr}/k!$，内层是 $\mu_s^\psi=\delta_{bs}$。从属公式将原离散原子位置 $kr$ 变为 $bkr$，即
 
 $$
 \mu_t^{\phi\circ\psi}=e^{-tc}\sum_{k\ge0}\frac{(tc)^k}{k!}\delta_{bkr}.
 $$
 
-直接取 Laplace 变换可核对 $\phi(\psi(\lambda))=c(1-e^{-rb\lambda})$。当 $b=0$ 时所有原子重合于零，故得到 $\delta_0$。
+直接取 Laplace 变换可核对 $\phi(\psi(\lambda))=c(1-e^{-rb\lambda})$。当 $b=0$ 时全部原子均位于零点，故得到 $\delta_0$。
 
 另一例是 $\psi(\lambda)=\log(1+\lambda)$。对于 $t>0$，$\mu_t^\psi$ 具有 Gamma 密度
 
@@ -96,7 +96,7 @@ $$
 d\mu_t^\psi(s)=\frac1{\Gamma(t)}s^{t-1}e^{-s}\,ds\quad(s>0),
 $$
 
-因为由 Gamma 积分其 Laplace 变换等于 $(1+\lambda)^{-t}=e^{-t\psi(\lambda)}$。若时间为零，则以 $\delta_0$ 补足半群；卷积相加的 Gamma 形状参数由 Laplace 唯一性立即得到。于是如果把任意 Bernstein 指数 $\psi$ 再复合外层 $\phi(\lambda)=\log(1+\lambda)$，新的指数半群在正时间 $t$ 是原半群关于这一 Gamma 时间尺度分布的混合，而 Laplace 变换为 $(1+\psi(\lambda))^{-t}$。
+因为由 Gamma 积分其 Laplace 变换等于 $(1+\lambda)^{-t}=e^{-t\psi(\lambda)}$。若时间为零，则定义半群的零时间测度为 $\delta_0$；Gamma 测度的卷积关系对应形状参数相加，由 Laplace 变换唯一性得到。于是如果把任意 Bernstein 指数 $\psi$ 再复合外层 $\phi(\lambda)=\log(1+\lambda)$，复合指数在正时间 $t$ 对应的半群测度是原半群关于该 Gamma 时间测度的混合，而 Laplace 变换为 $(1+\psi(\lambda))^{-t}$。
 
 ## 71.5 习题
 
@@ -114,7 +114,7 @@ $$
 
 <div data-mb-exercise="ch71-ex03">
 
-对 $0<\alpha<1$、$\beta>0$，说明 $\log(1+t^\alpha)$ 和 $(1+t^\alpha)^{-\beta}$ 分别属于哪类函数，并直接计算其一阶导数及符号以作核对。
+对 $0<\alpha<1$、$\beta>0$，说明 $\log(1+t^\alpha)$ 和 $(1+t^\alpha)^{-\beta}$ 分别具有何种完全单调性或 Bernstein 性质，并直接计算其一阶导数及符号加以核对。
 
 </div>
 
