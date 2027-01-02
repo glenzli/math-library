@@ -125,9 +125,9 @@
 106. [实线的一阶 Sobolev 嵌入、插值与 Nash 不等式](106_real_line_sharp_h1_embedding_gagliardo_nirenberg_nash.md)
 107. [多维 Sobolev 不等式及临界端点反例](107_multidimensional_sobolev_loomis_whitney_and_critical_failure.md)
 108. [分数阶 Sobolev 能量的 Fourier 表示与端点极限](108_fractional_sobolev_fourier_gagliardo.md)
-109. [第一百零九章 超平面分数阶 Sobolev 迹、锐常数及最小能量延拓](109_fractional_hyperplane_trace_minimal_extension.md)
-110. [第一百一十章 分数 Laplace 算子的对称奇异积分与热半群表示](110_fractional_laplacian_symmetric_heat.md)
-111. [第一百一十一章 分数 Laplace 的加权局部延拓、边界通量与能量恒等式](111_fractional_weighted_extension_flux_energy.md)
+109. [超平面的分数阶 Sobolev 迹与最小能量延拓](109_fractional_hyperplane_trace_minimal_extension.md)
+110. [分数 Laplace 算子的奇异积分与热半群表示](110_fractional_laplacian_symmetric_heat.md)
+111. [分数 Laplace 算子的加权半空间延拓](111_fractional_weighted_extension_flux_energy.md)
 
 [习题解答](SOLUTIONS.md)
 

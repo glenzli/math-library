@@ -566,17 +566,17 @@
     {
       "id": "fractional-hyperplane-trace-minimal-extension",
       "file": "109_fractional_hyperplane_trace_minimal_extension.md",
-      "title": "第一百零九章 超平面分数阶 Sobolev 迹、锐常数及最小能量延拓"
+      "title": "第一百零九章　超平面的分数阶 Sobolev 迹与最小能量延拓"
     },
     {
       "id": "fractional-laplacian-symmetric-heat",
       "file": "110_fractional_laplacian_symmetric_heat.md",
-      "title": "第一百一十章 分数 Laplace 算子的对称奇异积分与热半群表示"
+      "title": "第一百一十章　分数 Laplace 算子的奇异积分与热半群表示"
     },
     {
       "id": "fractional-weighted-extension-flux-energy",
       "file": "111_fractional_weighted_extension_flux_energy.md",
-      "title": "第一百一十一章 分数 Laplace 的加权局部延拓、边界通量与能量恒等式"
+      "title": "第一百一十一章　分数 Laplace 算子的加权半空间延拓"
     },
     {
       "id": "solutions",
