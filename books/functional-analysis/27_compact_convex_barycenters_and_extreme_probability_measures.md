@@ -26,15 +26,15 @@ $$
 
 **证明。** 若 $x$ 不是极点，存在 $0<t<1$ 与不同点 $y,z\in K$ 使 $x=ty+(1-t)z$。则 $t\delta_y+(1-t)\delta_z$ 与 $\delta_x$ 不同，而重心同为 $x$。反过来，若某个 $\mu\in\mathcal R_x$ 不是 Dirac 概率，则它的闭支撑至少含两个点。此处利用紧度量空间的可数基：支撑补集是可数个零测开集的并，所以支撑有全质量。取连续仿射函数 $u$ 区分两个支撑点，由连续性及支撑定义，$u$ 在两个具有正测度的集合上取值范围互不相交，故不几乎处处为常数。令 $c=\int u\,d\mu$、$D=\{u>c\}$，则 $0<\mu(D)<1$。将 $\mu$ 在 $D$ 及其补集上的限制分别按测度质量归一化；所得两个概率测度关于 $u$ 的积分分别严格大于 $c$ 和严格小于 $c$，故重心不同。由重心的仿射性，它们以 $0<\mu(D)<1$ 的权重构成的凸组合为 $x$，从而 $x$ 不是极点。若代表概率本身为 Dirac，则其重心就是所在的点，因此在重心为 $x$ 时只能是 $\delta_x$。$\square$
 
-同一分割也说明严格凸函数的 Jensen 等式何时能成立：若 $g$ 严格凸且 $\mu$ 不是 Dirac，先把它分成两份重心不同的条件概率，在两个重心上用严格凸性，再对各部分用普通 Jensen，得到 $g(b(\mu))<\int g\,d\mu$。因此极点的判据与严格凸测试的「不能悄悄平均」现象相容。
+同一分割也给出连续严格凸函数的 Jensen 等式判据。若 $g:K\to\mathbb R$ 连续且严格凸，而 $\mu$ 不是 Dirac 测度，则将其分为重心不同的两个条件概率测度；先对两个重心应用严格凸性，再对两个条件测度应用通常的 Jensen 不等式，得 $g(b(\mu))<\int g\,d\mu$。反之，Dirac 测度显然满足 Jensen 等式。
 
 ## 27.3　一个能唯一代表的无限维例子
 
-取紧度量空间 $S$，令 $K=\mathcal P(S)\subset C(S)^*$ 采用弱星拓扑。这是紧凸集，而且可度量：$C(S)$ 可分，可用可数个范数稠密的连续测试在对偶单位球上给出同样的拓扑。[第二十四章](24_krein_milman_and_finite_moment_quadrature.md)证明这里的极点恰为 $\delta_s$（$s\in S$）。记 $\delta:S\to K$ 为这个嵌入，它连续单射，因此从紧空间到其像是同胚，其像闭。
+取非空紧度量空间 $S$，令 $K=\mathcal P(S)\subset C(S;\mathbb R)^*$ 采用弱星拓扑。这是非空紧凸集，而且可度量：$C(S;\mathbb R)$ 可分，可用可数个范数稠密的连续函数在对偶单位球上生成相同拓扑。[第二十四章](24_krein_milman_and_finite_moment_quadrature.md)证明这里的极点恰为 $\delta_s$（$s\in S$）。记 $\delta:S\to K$ 为该嵌入，它连续单射，因而从紧空间到其像为同胚，且其像闭。
 
 **命题 27.4（概率空间本身的极点表示）。** 给定 $\sigma\in\mathcal P(S)$，在 $K$ 上集中于极点集并以 $\sigma$ 为重心的概率恰为 $\delta_*\sigma$。
 
-**证明。** 对任意 $g\in C(S)$，函数 $u_g:K\to\mathbb R,\ u_g(\eta)=\int_S g\,d\eta$ 连续仿射，而且这些函数区分 $K$ 中各点。于是
+对任意 $g\in C(S;\mathbb R)$，函数 $u_g:K\to\mathbb R,\ u_g(\eta)=\int_S g\,d\eta$ 连续仿射，且这些函数分离 $K$ 中的点。于是
 $$
 \int_K u_g\,d(\delta_*\sigma)=\int_S u_g(\delta_s)\,d\sigma(s)=\int_S g\,d\sigma.
 $$

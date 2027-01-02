@@ -4,13 +4,14 @@
 
 ## 25.1　把无界谱先压到一个固定闭区间
 
-设 $\mathcal H$ 是 Hilbert 空间，$A_n,A$ 都是非负自伴算子，定义
+设 $\mathcal H$ 是实或复 Hilbert 空间，$A_n,A$ 都是非负自伴算子。由
+$\langle(I+A)x,x\rangle\ge\|x\|^2$ 得 $\|(I+A)x\|\ge\|x\|$（$x\in D(A)$）。此界和闭性保证 $I+A$ 的值域闭；其正交补又是 $\ker(I+A)^*=\ker(I+A)=\{0\}$，故 $I+A$ 双射。定义
 $$
  R_n=(I+A_n)^{-1},\qquad R=(I+A)^{-1}.
 $$
-它们是正压缩算子；由于 $R\mathcal H=D(A)$，$R$ 的值域稠密。这里的强收敛是对每个固定 $u$ 都有 $\|(R_n-R)u\|\to0$，并不要求对所有单位向量一致。
+上式的下界使逆为压缩。对 $f=(I+A)x$、$g=(I+A)y$，$I+A$ 的对称性给 $\langle Rf,g\rangle=\langle f,Rg\rangle$，非负性给 $\langle Rf,f\rangle\ge0$；对 $R_n$ 同理。因此它们都是正压缩算子。$R\mathcal H=D(A)$，所以 $R$ 的值域稠密。这里的强收敛是对每个固定 $u$ 都有 $\|(R_n-R)u\|\to0$，并不要求对所有单位向量一致。
 
-**引理 25.1（有界连续演算保持强收敛）。** 若 $R_n\to R$ 强收敛且各 $R_n,R$ 都是正压缩算子，那么对任意 $f\in C([0,1])$，$f(R_n)\to f(R)$ 强收敛。
+**引理 25.1（有界连续演算保持强收敛）。** 若 $R_n\to R$ 强收敛且各 $R_n,R$ 都是正压缩算子，那么对任意 $f\in C([0,1])$（在实空间上取实值函数），$f(R_n)\to f(R)$ 强收敛。
 
 **证明。** 对算子的整数次幂作如下分解：
 $$
@@ -20,7 +21,7 @@ $$
 
 ## 25.2　一处预解算子给出整个有界时窗上的演化
 
-记 $T_n(t)=e^{-tA_n},T(t)=e^{-tA}$，$t\ge0$。这些算子由[第十九章](19_spectral_measures_and_bounded_borel_calculus.md)及[第二十章](20_cyclic_spectral_representation_and_unbounded_multipliers.md)的谱演算定义，且都是压缩。
+还须说明怎样用有界算子的谱演算定义 $e^{-tA}$。在[第二十章](20_cyclic_spectral_representation_and_unbounded_multipliers.md)的循环表示中，$R$ 在各分量上乘以 $r\in[0,1]$。由于 $R$ 单射，$\{0\}$ 的谱投影为零。分量直和中的向量在 $\operatorname{ran}R$ 中，恰当且仅当把各分量除以 $r$ 后的总平方范数有限。因此 $A=R^{-1}-I$ 恰是非负乘子 $\lambda=r^{-1}-1$，带最大平方可积定义域；在 $r=0$ 处赋什么有限值都不影响算子。对 $t\ge0$，记 $T(t)=e^{-tA}$ 为在同一表示中乘以 $e^{-t\lambda}$ 的算子，对 $A_n$ 同样定义 $T_n(t)$。这些乘子有界且模不超过一，乘法给半群律，逐点趋近与支配收敛给强连续性。对 $u\in D(A)$，用 $|(e^{-t\lambda}-1)/t|\le\lambda$ 支配差商，得到极限 $-Au$。反过来，若差商在原空间中收敛，先投到任意频带 $\{\lambda\le M\}$，就能认出其在该带上的极限是 $-\lambda u$；令 $M\to\infty$，平方可积性迫使 $u\in D(A)$。所以它的生成元恰为 $-A$。在实空间上，可先对 $R$ 作复化；以下定义热算子的连续函数都实值，能用实系数多项式一致逼近，故得到的算子仍保持原实空间。
 
 **定理 25.2（静态强收敛与热半群）。** 下列两条等价：
 
@@ -31,7 +32,7 @@ $$
 $$
  F_t(r)=\exp[-t(r^{-1}-1)]\quad (0<r\le1),\qquad F_t(0)=0 .
 $$
-$F_t$ 在 $[0,1]$ 上连续；用谱映射 $r=(1+\lambda)^{-1}$，得 $F_t(R_n)=e^{-tA_n}$、$F_t(R)=e^{-tA}$。引理先给逐时刻收敛。若 $\delta\le t\le T_*$，$\lambda e^{-t\lambda}\le 1/(e\delta)$ 对 $\lambda\ge0$ 统一成立，故这一族函数对 $t$ 在一致范数中共同 Lipschitz。用有限时间网格先比各网格点，再把相邻时刻偏差用该 Lipschitz 常数补齐，就得到离开零时刻的一致强收敛。
+$F_t$ 在 $[0,1]$ 上连续；在刚建立的表示中代入 $\lambda=r^{-1}-1$，便得到 $F_t(R_n)=T_n(t)$、$F_t(R)=T(t)$。引理先给逐时刻收敛。若 $\delta\le t\le T_*$，$\lambda e^{-t\lambda}\le 1/(e\delta)$ 对 $\lambda\ge0$ 统一成立，故这一族函数对 $t$ 在一致范数中共同 Lipschitz。用有限时间网格先比各网格点，再把相邻时刻偏差用该 Lipschitz 常数补齐，就得到离开零时刻的一致强收敛。
 
 以下处理 $t\downarrow0$ 的情形。对预解算子值域中的向量，有下列谱估计：
 $$

@@ -1761,7 +1761,7 @@ $$
  a_n[u_n]=J_n(u_n)-\|u_n-f\|^2
  \longrightarrow J_\infty(u_\infty)-\|u_\infty-f\|^2=a_\infty[u_\infty].
 $$
-(26.2) 的右端是两个非负项之和且趋零，因而 $a_n[u_n-u_\infty]\to0$。但 $u_n$ 不一定在 $D_\infty$；例如例 26.3 若 $f_k=1/k$，则 $f\in\ell^2$ 而每个固定 $n$ 的解在 $k>n$ 时等于 $1/((n+1)k)$，其 $\sum_k k|u_{n,k}|^2$ 发散。因此不能用 $a_\infty[u_n]$ 代替这里的 $a_n[u_n]$。
+(26.2) 的右端是两个非负项之和且趋零，因而 $a_n[u_n-u_\infty]\to0$。但 $u_n$ 不一定在 $D_\infty$；例如例 26.3 若 $f_k=1/k$，则 $f\in\ell^2$ 而每个固定 $n$ 的解在 $k>n$ 时等于 $1/((n+1)k)$，其 $\sum_k k|u_{n,k}|^2$ 发散。因此 $u_n$ 不属于极限二次型的定义域，扩展值 $a_\infty[u_n]=+\infty$，不能代替这里的 $a_n[u_n]$。
 
 </div>
 
