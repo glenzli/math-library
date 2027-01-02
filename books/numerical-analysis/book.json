@@ -196,32 +196,32 @@
     {
       "id": "interval-newton-and-certified-scalar-roots",
       "file": "37_interval_newton_and_certified_scalar_roots.md",
-      "title": "第三十七章　区间 Newton：抓住所有根，再证明其中一定有根"
+      "title": "第三十七章　区间 Newton 法与标量根的认证"
     },
     {
       "id": "residual-contraction-certificates-for-nonlinear-systems",
       "file": "38_residual_contraction_certificates_for_nonlinear_systems.md",
-      "title": "第三十八章　残差小还不够：用收缩证明非线性方程组有解"
+      "title": "第三十八章　非线性方程组的残差与收缩证书"
     },
     {
       "id": "recessive-recurrences-and-miller-backward-normalization",
       "file": "39_recessive_recurrences_and_miller_backward_normalization.md",
-      "title": "第三十九章　当正向递推偏离目标，反着算为什么能找回小解"
+      "title": "第三十九章　最小解与 Miller 反向归一化"
     },
     {
       "id": "positive-bessel-ratios-and-certified-continued-fractions",
       "file": "40_positive_bessel_ratios_and_certified_continued_fractions.md",
-      "title": "第四十章　只递推 Bessel 函数的正比值：怎样给连分式加上证书"
+      "title": "第四十章　修正 Bessel 函数的正比值与连分式认证"
     },
     {
       "id": "horner-rounding-and-polynomial-conditioning",
       "file": "41_horner_rounding_and_polynomial_conditioning.md",
-      "title": "第四十一章　Horner 求值很稳定，为什么仍会丢掉相对精度"
+      "title": "第四十一章　Horner 法的舍入误差与条件数"
     },
     {
       "id": "interval-polynomial-evaluation-and-certified-signs",
       "file": "42_interval_polynomial_evaluation_and_certified_signs.md",
-      "title": "第四十二章　区间 Horner 为什么会变宽，又怎样认证多项式的符号"
+      "title": "第四十二章　区间 Horner 法的宽度界与符号认证"
     },
     {
       "id": "pade-coefficient-matching-and-residual-certificates",
