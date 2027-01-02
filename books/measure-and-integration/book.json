@@ -436,32 +436,32 @@
     {
       "id": "empirical-wasserstein-consistency-finite-quantization",
       "file": "85_empirical_wasserstein_consistency_finite_quantization.md",
-      "title": "第八十五章 经验测度的 Wasserstein 相合性与有限量化"
+      "title": "第八十五章　经验测度的 Wasserstein 相合性与有限量化"
     },
     {
       "id": "empirical-wasserstein-multiscale-matching-and-dimension-rates",
       "file": "86_empirical_wasserstein_multiscale_matching_and_dimension_rates.md",
-      "title": "第八十六章 经验 Wasserstein 距离的多尺度配对与维数速率"
+      "title": "第八十六章　经验 Wasserstein 距离的多尺度耦合与维数依赖速率"
     },
     {
       "id": "unbounded-empirical-wasserstein-annular-multiscale-moment-rates",
       "file": "87_unbounded_empirical_wasserstein_annular_multiscale_moment_rates.md",
-      "title": "第八十七章 无界空间经验 Wasserstein 距离的环带多尺度矩界"
+      "title": "第八十七章　无界欧氏空间上经验 Wasserstein 距离的多尺度矩界"
     },
     {
       "id": "empirical-wasserstein-cost-bounded-differences-and-tail-certificates",
       "file": "88_empirical_wasserstein_cost_bounded_differences_and_tail_certificates.md",
-      "title": "第八十八章 经验运输成本的有界差分与尾部截断证书"
+      "title": "第八十八章　经验运输成本的有界差分、集中不等式与截断界"
     },
     {
       "id": "real-empirical-wasserstein-one-bridge-limit-via-grid",
       "file": "89_real_empirical_wasserstein_one_bridge_limit_via_grid.md",
-      "title": "第八十九章 实线上经验 Wasserstein-1 距离的 Gaussian 桥极限"
+      "title": "第八十九章　实直线上经验 Wasserstein-1 距离的布朗桥积分极限"
     },
     {
       "id": "empirical-wasserstein-one-tail-tightness-and-moment-limits",
       "file": "90_empirical_wasserstein_one_tail_tightness_and_moment_limits.md",
-      "title": "第九十章 经验 Wasserstein-1 的尾部紧性判据与矩渐近"
+      "title": "第九十章　经验 Wasserstein-1 距离的紧性判据与矩收敛"
     },
     {
       "id": "empirical-w1-directional-limit-against-fixed-target",
