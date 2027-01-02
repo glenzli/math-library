@@ -7755,7 +7755,7 @@ $g=R\circ f$ 满足 $T(r,g)=dT(r,f)+O(1)$，且每个归一计数比值有界。
 $$
 1-\delta(b;g)\le \frac1d\sum_{a\in F_b}e_a(1-\delta(a;f)).
 $$
-由 $\sum e_a=d$，即得 $\delta(b;g)\ge d^{-1}\sum e_a\delta(a;f)$。截断计数的传递式不含重数因子 $e_a$，故 $1-\overline\delta(b;g)\le d^{-1}\sum_{a\in F_b}(1-\overline\delta(a;f))$，移项得到 $\overline\delta(b;g)\ge(d-|F_b|)/d+d^{-1}\sum_{a\in F_b}\overline\delta(a;f)$。若有限纤维内各相应归一化计数均存在通常极限，有限和的极限等于各项极限之和，故相应不等式成为等式。仅知各项上极限一般不足以推出等号。
+由 $\sum e_a=d$，即得 $\delta(b;g)\ge d^{-1}\sum e_a\delta(a;f)$。截断计数的传递式不含重数因子 $e_a$，故 $1-\overline\delta(b;g)\le d^{-1}\sum_{a\in F_b}(1-\overline\delta(a;f))$，移项得到 $\overline\delta(b;g)\ge(d-|F_b|)/d+d^{-1}\sum_{a\in F_b}\overline\delta(a;f)$。若有限纤维内各相应归一化计数均存在通常极限，有限和的极限等于各项极限之和，故相应不等式成为等式。仅知各项上极限一般不足以推出等号。由于 $f$ 超越，$T(r,f)\to\infty$，故复合特征中的有界误差在取归一化上极限时消失。
 
 </div>
 <div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
@@ -7824,7 +7824,7 @@ g_n^\#(\zeta)=\rho_nf_n^\#(z_n+\rho_n\zeta)\le
 \frac{\rho_nM_n}{r_n-|z_n+\rho_n\zeta-z_0|}
 \le (1-|\zeta|/M_n)^{-1}.
 $$
-而 $g_n^\#(0)=1$ 恰成立。
+而 $g_n^\#(0)=1$ 恰成立。由于 $d_n\le r_n$、$M_n>n$，还有 $\rho_n<r_n/n\to0$，且定义域半径 $M_n$ 趋于无穷。
 
 </div>
 
@@ -7871,7 +7871,7 @@ $$
 $$
 \overline N(r,a_j;g)\le N(r,a_j;g)/m_j\le(T(r,g)+O(1))/m_j .
 $$
-遗漏时取 $1/m_j=0$，对应截断计数为零。若给定 $q$ 个目标含 $\infty$，第135章第二基本定理直接给 $(q-2)T\le\sum_j\overline N_j+O(\log r)$；若不含 $\infty$，对 $q$ 个有限值应用同章公式得到 $(q-1)T\le\sum_j\overline N_j+\overline N(r,g)+O(\log r)$，利用 $\overline N(r,g)\le T$ 即得相同不等式。合并并除以 $T$；有限阶超越情形下 $O(\log r)/T\to0$，所以 $q-2\le\sum_j1/m_j$，即 $S\le2$。
+遗漏时取 $1/m_j=0$，对应普通及截断计数均为零。对有限重数下界，逐点比较能积分是由于 $r\ge1$ 时原点和非原点的积分计数权均非负。若给定 $q$ 个目标含 $\infty$，第135章第二基本定理直接给 $(q-2)T\le\sum_j\overline N_j+O(\log r)$；若不含 $\infty$，对 $q$ 个有限值应用同章公式得到 $(q-1)T\le\sum_j\overline N_j+\overline N(r,g)+O(\log r)$，利用 $\overline N(r,g)\le T$ 即得相同不等式。合并并除以 $T$；有限阶超越情形下 $O(\log r)/T\to0$，所以 $q-2\le\sum_j1/m_j$，即 $S\le2$。
 
 </div>
 
@@ -7905,7 +7905,7 @@ $$
 
 <div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
 
-单位盘单连通且 $f$ 不取零，故 $f'/f$ 有全纯原函数，与原点选定的对数相加可得 $g$ 使 $e^g=f$。定义 $F_n=e^{g/n}$，其 $n$ 次幂为 $f$，从不取零或一。选 $n=\max(1,\lceil\log^+|f(0)|\rceil)$，则 $|F_n(0)|\le e$ 且 $n\le1+\log^+|f(0)|$。由第1题
+单位盘单连通且 $f$ 不取零，故 $f'/f$ 有全纯原函数，与原点选定的对数相加可得 $g$ 使 $e^g=f$。定义 $F_n=e^{g/n}$，其 $n$ 次幂为 $f$，从不取零或一。选 $n=\max(1,\lceil\log^+|f(0)|\rceil)$，此时根函数的原点模若大于一，则其对数不超过一；无论何种情况，均有 $|F_n(0)|\le e$ 且 $n\le1+\log^+|f(0)|$。由第1题
 $$
 \sup_{|z|\le r}|F_n(z)|\le M(e,r).
 $$
@@ -7943,7 +7943,7 @@ f(z)=a_0+(a-a_0)e^{bz/(a-a_0)}
 $$
 满足 $f(0)=a,f'(0)=b$，且全平面不取 $a_0$，所以不存在单个遗漏值下同样的有限半径上限。
 
-若整函数同时漏去两个相异值，对输出归一为漏零、一，并在任一 $z_0$ 考察 $w\mapsto f(z_0+Rw)$。第3题在原点给 $R|f'(z_0)|\le C|f(z_0)|(1+|\log|f(z_0)||)$，右端不依赖 $R$，令 $R\to\infty$ 得 $f'(z_0)=0$。$z_0$ 任意，故 $f$ 常值。此论证通过统一漏值族根归一化导数界重新获得小 Picard 结论。
+若整函数同时漏去两个相异值，对输出作非退化仿射变换归一为漏零、一的整函数 $g$，并在任一 $z_0$ 考察 $w\mapsto g(z_0+Rw)$。第3题在原点给 $R|g'(z_0)|\le C|g(z_0)|(1+|\log|g(z_0)||)$，右端不依赖 $R$，令 $R\to\infty$ 得 $g'(z_0)=0$，所以原函数也满足 $f'(z_0)=0$。$z_0$ 任意，故 $f$ 常值。此论证通过统一漏值族根归一化导数界重新获得小 Picard 结论。
 
 </div>
 
@@ -7959,7 +7959,7 @@ $$
 
 任意 $r_n\downarrow0$，$f(r_n\zeta)$ 最终在每个固定环带上有定义且保持重数约束。由第141章在逐个相对紧环带上抽取再对角，得到 $\mathbb C^\times$ 上局部一致球面极限 $g$；若非常值，Rouché 重数保留证明给相同限制，第1题排除。所以存在常量极限子列。若 $\omega(r)\not\to0$，取 $r_n$ 使 $\omega(r_n)\ge\epsilon>0$。上述子列在单位圆上一致趋常量，其像直径趋零，矛盾。
 
-若 $|z|f^\#(z)$ 不趋零，存在 $z_n\to0$ 使该量下界 $\epsilon>0$，置 $r_n=|z_n|$，则缩放函数 $f_n$ 在 $\zeta=z_n/r_n$ 的球面导数为 $r_n f^\#(z_n)\ge\epsilon$。抽取常量极限子列后，由第140章球面导数局部一致收敛，在整个单位圆应趋零，矛盾。
+若 $|z|f^\#(z)$ 不趋零，存在 $z_n\to0$ 使该量下界 $\epsilon>0$，置 $r_n=|z_n|$，必要时抽取子列使它单调下降至零，则缩放函数 $f_n$ 在 $\zeta=z_n/r_n$ 的球面导数为 $r_n f^\#(z_n)\ge\epsilon$。抽取常量极限子列后，由第140章球面导数局部一致收敛，在整个单位圆应趋零，矛盾。
 
 </div>
 
@@ -7967,7 +7967,7 @@ $$
 
 取 $r_0$ 使所有 $r\le r_0$ 的球面圆周振荡 $\le1/16$。施保持球面线元的 Möbius 旋转 $M$ 将 $f(r_0)$ 送到零，令 $h=M\circ f$。由从零的球面距离为 $\arctan|w|$，外圆 $|h|\le\tan(1/16)<1/8$。
 
-若向内某圆有 $|h|\ge1/2$，在外圆与该圆形成的闭环上，连续函数 $\arctan|h|$ 的圆周最大值连续，取最大半径 $r_1$ 使该最大值为 $\arctan(1/2)$。则 $r_1\le|z|\le r_0$ 上 $|h|\le1/2$，无极点，故全纯。该闭环内圆平均 $c=(2\pi i)^{-1}\int_{|z|=r}h(z)\,dz/z$ 保持常数，由外圆知 $|c|<1/8$。内圆任意两像值模不超过 $1/2$，于是
+若向内某圆有 $|h|\ge1/2$，在外圆与该圆形成的闭环上，连续函数 $\arctan|h|$ 的圆周最大值连续，取最大半径 $r_1$ 使该最大值为 $\arctan(1/2)$。则 $r_1\le|z|\le r_0$ 上 $|h|\le1/2$，无极点，故全纯。因 $h$ 在该闭圆环的邻域全纯且圆环不含零点，$h(z)/z$ 在该邻域全纯，由 Cauchy 定理可知该闭环的圆周平均 $c=(2\pi i)^{-1}\int_{|z|=r}h(z)\,dz/z$ 保持常数，由外圆知 $|c|<1/8$。内圆任意两像值模不超过 $1/2$，于是
 $$
 |h(z)-h(w)|\le(5/4)\chi(h(z),h(w))
 \le(5/4)(1/16)=5/64 .
@@ -7992,7 +7992,7 @@ $f(z)=e^{1/z}$ 从不取零，且在穿孔盘处处有限，故漏掉零与无�
 
 <div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
 
-齐次形式 $F=Y^dP(X/Y),G=Y^dQ(X/Y)$ 互素：如果一个齐次公因子在 $Y=1$ 后不为常数，就违反 $P,Q$ 在 $K[w]$ 上的互素性；如果去齐次后为非零常数，该齐次形式只是某次 $Y$ 的常数倍，但 $F,G$ 不同时被 $Y$ 整除，因为其至少一个有 $X^d$ 项。$\dim_K\mathcal H_j=j+1$，故 Sylvester 线性映射 $(U,V)\mapsto UF+VG$ 的两边维数同为 $2d$。若像为零，则由互素性 $G\mid U$，而 $\deg U=d-1<d$，所以 $U=0$ 进而 $V=0$，映射是同构。设其矩阵 $M$ 的行列式 $\mathcal R\ne0$。用 $\operatorname{adj}M$ 作用于 $X^{2d-1}$、$Y^{2d-1}$ 的系数向量，得到相应系数对 $(U_1,V_1),(U_2,V_2)$，因 $M\operatorname{adj}M=\mathcal RI$，有
+由于非零齐次多项式的非零因子均可取为齐次多项式（其最低及最高齐次次数分别相加），故只需检验齐次公因子。齐次形式 $F=Y^dP(X/Y),G=Y^dQ(X/Y)$ 互素：如果一个齐次公因子在 $Y=1$ 后不为常数，就违反 $P,Q$ 在 $K[w]$ 上的互素性；如果去齐次后为非零常数，该齐次形式只是某次 $Y$ 的常数倍，但 $F,G$ 不同时被 $Y$ 整除，因为其至少一个有 $X^d$ 项。$\dim_K\mathcal H_j=j+1$，故 Sylvester 线性映射 $(U,V)\mapsto UF+VG$ 的两边维数同为 $2d$。若像为零，则由互素性 $G\mid U$，而 $\deg U=d-1<d$，所以 $U=0$ 进而 $V=0$，映射是同构。设其矩阵 $M$ 的行列式 $\mathcal R\ne0$。用 $\operatorname{adj}M$ 作用于 $X^{2d-1}$、$Y^{2d-1}$ 的系数向量，得到相应系数对 $(U_1,V_1),(U_2,V_2)$，因 $M\operatorname{adj}M=\mathcal RI$，有
 $$
 U_1F+V_1G=\mathcal RX^{2d-1},\quad
 U_2F+V_2G=\mathcal RY^{2d-1}.
@@ -8003,7 +8003,7 @@ $$
 
 <div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
 
-在普通基点，$W=\max(1,|f|)$、$M_c=\max(1,|c_1|,\ldots,|c_M|)$。由于每个 $P(f),Q(f)$ 至多 $d+1$ 项，绝对值 $\le(d+1)M_cW^d$。用上题的两恒等式代 $X=f,Y=1$，每个 $U_i,V_i$ 的绝对值 $\le C_d M_c^{2d-1}W^{d-1}$，选择 $X$ 或 $Y$ 中绝对值等于 $W$ 的恒等式，得
+在避开系数、结式及非恒零项的相应孤立奇点的普通基点（允许 $P(f)\equiv0$），$W=\max(1,|f|)$、$M_c=\max(1,|c_1|,\ldots,|c_M|)$。由于每个 $P(f),Q(f)$ 至多 $d+1$ 项，绝对值 $\le(d+1)M_cW^d$。用上题的两恒等式代 $X=f,Y=1$，每个 $U_i,V_i$ 的绝对值 $\le C_d M_c^{2d-1}W^{d-1}$，选择 $X$ 或 $Y$ 中绝对值等于 $W$ 的恒等式，得
 $$
 |\mathcal R|W^{2d-1}\le C_d M_c^{2d-1}W^{d-1}\max(|P(f)|,|Q(f)|).
 $$
@@ -8036,7 +8036,7 @@ $$
 $$
 T(r,P(f)/Q(f))=d(m(r,f)+N(r,f))+O(H_c(r)+1)=dT(r,f)+O(H_c(r)+1).
 $$
-若 $P(f)\equiv0,Q(f)\not\equiv0$，则 $h\equiv0$，$\ell=\operatorname{ord}Q(f)$、圆周项为 $\langle\log|Q(f)|\rangle_r$，故同一账本由 Jensen 精确给零；不需除以恒零函数。系数域互素性不可省去：取 $P(w)=w(w+1),Q(w)=w+1$，若误用形式次数二，会预测 $T(r,f)=2T(r,f)+O(1)$，而实际比值 $f$，对 $f=e^z$ 显然不成立。应先在系数域约分成 $w,1$ 再用次数一的公式。结式在未约分情况下也恒为零，不能提供下界。
+若 $P(f)\equiv0,Q(f)\not\equiv0$，则 $h\equiv0$，$\ell=\operatorname{ord}Q(f)$、圆周项为 $\langle\log|Q(f)|\rangle_r$，故同一账本由 Jensen 精确给零；不需除以恒零函数。系数域互素性不可省去：取 $P(w)=w(w+1),Q(w)=w+1$，若误用形式次数二，会预测 $T(r,f)=2T(r,f)+O(1)$，而实际比值 $f$，对 $f=e^z$ 显然不成立。应先在系数域约分成 $w,1$ 再用次数一的公式。结式在未约分情况下也恒为零，不能提供下界。这里对零函数按第132章取 $T(r,0)=0$ 及 $\log^+0=0$；因而前述等式适用于分子恒零而分母不恒零的情形。
 
 </div>
 
