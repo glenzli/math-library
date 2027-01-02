@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="title desc">
+<title id="title">移动半轴约束与追赶插值的可行性</title>
+<desc id="desc">可行域为 x≥a(t)，a(t)=min(2t,1)。粗网格 {0,1} 的节点精确，但连线 x=t 在内部违反约束；细网格 {0,1/2,1} 的插值与精确解重合。最大缺陷为 1/2。</desc>
+<rect width="800" height="400" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="42" y="32" font-weight="600" font-size="20">节点精确，线性插值未必可行</text>
+<path d="M86.000 282.000 L397.000 95.000 L708.000 95.000 L708.000 57.600 L86.000 57.600 L86.000 282.000" fill="#e3f2ee" stroke="none"/>
+<path d="M86.000 282.000 L397.000 95.000 L708.000 95.000 L86.000 282.000" fill="#f7e5d4" stroke="none"/>
+<path d="M86.000 282.000 L86.000 57.600" stroke="#dee7ea" stroke-width="1"/>
+<text x="86" y="301" text-anchor="middle" font-size="13">0</text>
+<path d="M241.500 282.000 L241.500 57.600" stroke="#dee7ea" stroke-width="1"/>
+<text x="241.5" y="301" text-anchor="middle" font-size="13">1/4</text>
+<path d="M397.000 282.000 L397.000 57.600" stroke="#dee7ea" stroke-width="1"/>
+<text x="397" y="301" text-anchor="middle" font-size="13">1/2</text>
+<path d="M552.500 282.000 L552.500 57.600" stroke="#dee7ea" stroke-width="1"/>
+<text x="552.5" y="301" text-anchor="middle" font-size="13">3/4</text>
+<path d="M708.000 282.000 L708.000 57.600" stroke="#dee7ea" stroke-width="1"/>
+<text x="708" y="301" text-anchor="middle" font-size="13">1</text>
+<path d="M86.000 282.000 L708.000 282.000" stroke="#dee7ea" stroke-width="1"/>
+<path d="M86.000 188.500 L708.000 188.500" stroke="#dee7ea" stroke-width="1"/>
+<text x="75" y="193.5" text-anchor="end" font-size="13">1/2</text>
+<path d="M86.000 95.000 L708.000 95.000" stroke="#dee7ea" stroke-width="1"/>
+<text x="75" y="100" text-anchor="end" font-size="13">1</text>
+<path d="M86.000 282.000 L714.220 282.000" stroke="#586573" stroke-width="1.5"/>
+<path d="M86.000 282.000 L86.000 57.600" stroke="#586573" stroke-width="1.5"/>
+<text x="729" y="287" font-style="italic">t</text>
+<text x="65" y="55" font-style="italic">x</text>
+<path d="M86.000 282.000 L397.000 95.000 L708.000 95.000" fill="none" stroke="#17667a" stroke-width="4"/>
+<path d="M86.000 282.000 L708.000 95.000" fill="none" stroke="#b35d22" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="86" cy="282" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="397" cy="95" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="708" cy="95" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<path d="M397.000 188.500 L397.000 95.000" stroke="#906238" stroke-width="1.6" stroke-dasharray="3 3"/>
+<path d="M392.000 188.500 L402.000 188.500" stroke="#906238" stroke-width="1.6"/>
+<path d="M392.000 95.000 L402.000 95.000" stroke="#906238" stroke-width="1.6"/>
+<text x="409" y="146.75" font-size="15" fill="#906238">最大缺陷 1/2</text>
+<text x="510" y="76" fill="#17667a" font-size="15">可行域 x ≥ a(t)</text>
+<text x="206" y="207" fill="#906238" font-size="14">不可行插值区间</text>
+<path d="M86.000 329.000 L118.000 329.000" stroke="#17667a" stroke-width="4"/>
+<text x="129" y="334" >u(t)=a(t)，细网格插值</text>
+<path d="M410.000 329.000 L442.000 329.000" stroke="#b35d22" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="454" y="334" >粗网格插值 uₕ(t)=t</text>
+<text x="86" y="371" font-size="14">节点 t=0、1 均精确；加入 t=1/2 后，线性插值在本例中完全精确。</text>
+</g></svg>
