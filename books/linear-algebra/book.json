@@ -596,32 +596,32 @@
     {
       "id": "repeated-root-recurrences-and-binomial-sequences",
       "file": "115_repeated_root_recurrences_and_binomial_sequences.md",
-      "title": "第一百一十五章　重复根递推与二项式序列基"
+      "title": "第一百一十五章　重根线性递推的二项式序列基"
     },
     {
       "id": "rational-generating-functions-and-minimal-recurrences",
       "file": "116_rational_generating_functions_and_minimal_recurrences.md",
-      "title": "第一百一十六章　有理生成函数与最小递推阶数"
+      "title": "第一百一十六章　有理生成函数及最小阶线性递推"
     },
     {
       "id": "defect-spaces-and-unitary-completions",
       "file": "117_defect_spaces_and_unitary_completions.md",
-      "title": "第一百一十七章　收缩矩阵的缺陷空间与酉补全"
+      "title": "第一百一十七章　有限维收缩算子的缺陷空间与酉补全"
     },
     {
       "id": "finite-horizon-unitary-dilations",
       "file": "118_finite_horizon_unitary_dilations.md",
-      "title": "第一百一十八章　有限步幂压缩与最小酉扩张维数"
+      "title": "第一百一十八章　有限步酉扩张及其最小维数"
     },
     {
       "id": "finite-frames-and-canonical-duals",
       "file": "119_finite_frames_and_canonical_duals.md",
-      "title": "第一百一十九章　有限框架与典范对偶"
+      "title": "第一百一十九章　有限维框架与典范对偶"
     },
     {
       "id": "parseval-frames-and-orthogonal-projections",
       "file": "120_parseval_frames_and_orthogonal_projections.md",
-      "title": "第一百二十章　Parseval 框架与正交投影"
+      "title": "第一百二十章　Parseval 框架的正交投影表示"
     },
     {
       "id": "frame-perturbation-and-stability-bounds",
