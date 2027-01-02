@@ -59,7 +59,7 @@ $$
 $$
 允许右侧为正无穷。若 $\nu$ 不绝对连续，则 $D_n\to+\infty$。
 
-**证明。** 因 $q_n=E_nq_{n+1}$，对每个格用有限求和的 Jensen 不等式，得
+**证明。** 因 $q_n=E_nq_{n+1}$，对每个 $\mu$ 正质量的格用有限求和的 Jensen 不等式，得以下 $\mu$ 几乎处处成立的不等式（零质量格不参与积分）：
 $$
  \Phi(q_n)\le E_n\Phi(q_{n+1}).
 $$
@@ -70,7 +70,7 @@ $$
 $$
 若熵一致有界，令 $M\to\infty$ 即得一致可积性，定理 40.1 给出绝对连续。若不绝对连续，熵不可能一致有界，加上单调性便发散到正无穷。
 
-对于 $\nu=f\mu$，$q_n=E_nf\to f$ 几乎处处且 $\Phi$ 连续。Fatou 引理给出 $D(\nu\Vert\mu)\le\liminf_n D_n$。若右侧的目标熵有限，对每个格用 Jensen 不等式得到 $\Phi(q_n)\le E_n\Phi(f)$，所以 $D_n\le D(\nu\Vert\mu)$。目标熵为无穷时 Fatou 已给出发散。两种情形均得到所述极限。证毕。
+对于 $\nu=f\mu$，$q_n=E_nf\to f$ 几乎处处且 $\Phi$ 连续。Fatou 引理给出 $D(\nu\Vert\mu)\le\liminf_n D_n$。若右侧的目标熵有限，对正质量格用 Jensen 不等式得到 $\Phi(q_n)\le E_n\Phi(f)$ 几乎处处，所以 $D_n\le D(\nu\Vert\mu)$。目标熵为无穷时 Fatou 已给出发散。两种情形均得到所述极限。证毕。
 
 熵的一致有界只是绝对连续的充分条件，而非必要条件。例如对长度测度在 $(0,e^{-1})$ 取密度 $f(x)=1/[x(\log(1/x))^2]$，在其余部分取零。令 $t=\log(1/x)$，可知总质量为 $\int_1^\infty t^{-2}\,dt=1$，但 $\log f=t-2\log t$，相对熵积分包含发散的 $\int_1^\infty t^{-1}\,dt$，而被减去的积分 $\int_1^\infty 2\log(t)t^{-2}\,dt$ 有限。故此 $\nu=f\mu$ 绝对连续，却有 $D_n\to+\infty$。
 
@@ -85,7 +85,7 @@ $$
 
 **命题 40.3（逐层链式恒等式）**
 $$
- D_{n+1}-D_n=\sum_{I:\nu(I)>0}
+ D_{n+1}-D_n=\sum_{\substack{I\text{ 为第 }n\text{ 层}\\\nu(I)>0}}
  \nu(I)\sum_{j=0}^1 p_{I,j}\log\frac{p_{I,j}}{r_{I,j}}.
 $$
 
