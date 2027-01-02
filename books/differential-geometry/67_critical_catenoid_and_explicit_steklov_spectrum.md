@@ -39,6 +39,10 @@ $$
 
 选择上端的外单位法向，已确定径向的正向条件。下端有 $\nu=-(c\cosh T)^{-1}\partial_s$；其像为 $(\tanh T\cos\theta,\tanh T\sin\theta,-1/\cosh T)$，所以同样满足 (66.1)，并非仅验证一处接触球壁。
 
+![临界悬链面子午截面中的球壁正交条件](figures/67_critical_catenoid_meridian_contact.svg)
+
+子午平面中的两支曲线为 $(\pm c\cosh s,cs)$，$-T_*\le s\le T_*$；绕垂直轴旋转得到临界悬链面。上端正径向分支交球壁于 $(\rho,z)=(1/T_*,\operatorname{sech}T_*)$，而同处沿增大 $s$ 方向的单位切向量为 $(\tanh T_*,\operatorname{sech}T_*)$。由 $T_*\tanh T_*=1$，二者恰相等，即子午外余法向为球壁的外法向。图中小数为唯一正根的数值近似，曲线按参数式绘制。
+
 特别地，临界参数下两端的边界线元均为 $(1/T_*)\,d\theta$。不同于第五十四章中的圆盘，此定义域具有两个边界连通分支，因而包含分支间的常值差模式。
 
 ## 67.3 第一正 Steklov 谱与截取族的极值
