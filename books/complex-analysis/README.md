@@ -93,14 +93,14 @@
 71. [Schwarz–Christoffel 积分与多边形的共形模](71_schwarz_christoffel_and_polygon_moduli.md)
 
 72. [Jordan 域的边界延拓与截弧面积估计](72_jordan_boundary_extension_and_crosscut_area_estimates.md)
-73. [调和测度怎样把边界值变成一个概率平均](73_harmonic_measure_boundary_density_and_corner_scaling.md)
+73. [调和测度的表示、边界密度与角点渐近](73_harmonic_measure_boundary_density_and_corner_scaling.md)
 
-74. [Bloch 圆盘：任意全纯函数也有可定量读取的单叶局部](74_elementary_bloch_disks_and_relatively_dense_omissions.md)
-75. [Bloch 空间的双曲尺度、小 Bloch 闭包与不可分性](75_bloch_metric_little_space_and_nonseparability.md)
+74. [Bloch 圆盘与相对稠密漏值的导数估计](74_elementary_bloch_disks_and_relatively_dense_omissions.md)
+75. [Bloch 空间的双曲距离刻画、多项式闭包与不可分性](75_bloch_metric_little_space_and_nonseparability.md)
 
-76. [径向 Loewner 演化：先做圆盘内的运动，再读出裂缝](76_radial_loewner_evolution_and_straight_slit_flows.md)
-77. [从演化到归一化映射链：二阶系数怎样记住整个驱动](77_loewner_chain_limits_and_sharp_second_coefficients.md)
-78. [Cauchy 积分从两侧靠近实轴时，哪一项会跳变](78_cauchy_boundary_values_and_plemelj_jumps.md)
+76. [径向 Loewner 演化与直裂缝映射](76_radial_loewner_evolution_and_straight_slit_flows.md)
+77. [归一化 Loewner 映射链与二阶系数估计](77_loewner_chain_limits_and_sharp_second_coefficients.md)
+78. [Cauchy 积分的边界值与 Sokhotski–Plemelj 跳跃公式](78_cauchy_boundary_values_and_plemelj_jumps.md)
 79. [Stieltjes 反演：复平面上的读数，怎样还原实轴上的质量](79_stieltjes_inversion_and_atomic_boundary_mass.md)
 80. [标量跳跃问题：从 Cauchy 积分到乘法因子](80_scalar_line_jump_problems_and_cauchy_factorization.md)
 81. [圆周的跳跃分解：绕数决定解和障碍](81_circle_jump_factorization_and_winding_index.md)
