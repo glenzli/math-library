@@ -6420,7 +6420,7 @@ $$
 
 由正性可得 $|P_tf|\le P_t|f|$。凸函数 $|u|^p$ 为可数仿射支撑线的逐点上确界，而正性和保持常数函数把每条仿射下界 $|f|^p\ge af+b$ 传递成 $P_t|f|^p\ge aP_tf+b$，故 $|P_tf|^p\le P_t|f|^p$。积分与质量守恒给 $L^p$ 收缩，再由有界函数稠密性延拓。
 
-对正有界 $f$，$u_t=P_tf$ 正有共同上下界。记 $p=p(t)$、$Z=\int u_t^p d\gamma$。求导后用 Neumann 分部积分，
+对具有 $0<c\le f\le C<\infty$ 的初值，$u_t=P_tf$ 有共同正上下界。记 $p=p(t)$、$Z=\int u_t^p d\gamma$。求导后用 Neumann 分部积分，
 $$
 Z'=p'\int u_t^p\log u_t d\gamma-p(p-1)\int u_t^{p-2}(u_t')^2d\gamma .
 $$
@@ -6442,7 +6442,7 @@ $$
 
 <div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
 
-假设 $\|P_tf\|_{1+e^{2\kappa t}}\le\|f\|_2$。若 $f$ 光滑、正且 Neumann，谱定义域给 $\partial_tP_tf|_{0}=Lf$ 于 $L^2$，有共同正上下界，使范数右导数可用前式在 $0$ 处计算。因 $p(0)=2,p'(0)=2\kappa$，右导数非正给
+给定 $\kappa>0$，假设 $\|P_tf\|_{1+e^{2\kappa t}}\le\|f\|_2$。若 $f$ 光滑、正且 Neumann，谱定义域给 $\partial_tP_tf|_{0}=Lf$ 于 $L^2$，有共同正上下界，使范数右导数可用前式在 $0$ 处计算。因 $p(0)=2,p'(0)=2\kappa$，右导数非正给
 $$
 0\ge\frac{\kappa\operatorname{Ent}_\gamma(f^2)}{2\int f^2d\gamma}
 -\frac{\int (f')^2d\gamma}{\int f^2d\gamma},
@@ -6536,7 +6536,7 @@ $$
 sH'-H=\operatorname{Ent}_\mu(e^{sY})/M
 \le C_{\max}K^2s^2/4.
 $$
-对 $s>0$ 积分 $(H/s)'\le C_{\max}K^2/4$，初值极限 $H'(0)=0$，故 $H(s)\le C_{\max}K^2s^2/4$。指数 Markov 取 $s=2b/(C_{\max}K^2)$，得单尾 $\le e^{-b^2/(C_{\max}K^2)}$；换 $-Y$ 并相加，双尾至多 $2e^{-b^2/(C_{\max}K^2)}$。$K=0$ 时中心化变量恒零，直接处理。
+对 $s>0$ 积分 $(H/s)'\le C_{\max}K^2/4$，初值极限 $H'(0)=0$，故 $H(s)\le C_{\max}K^2s^2/4$。对 $b>0$、$K>0$，指数 Markov 取 $s=2b/(C_{\max}K^2)$，得单尾 $\le e^{-b^2/(C_{\max}K^2)}$；换 $-Y$ 并相加，双尾至多 $2e^{-b^2/(C_{\max}K^2)}$。$K=0$ 时中心化变量恒零，直接处理。
 
 </div>
 
@@ -6547,7 +6547,7 @@ $$
 \pi(|F-\pi(F)|\ge b)\le
 2\exp\!\left(-\frac{b^2}{C_{\max}e^{\operatorname{osc}W}K^2}\right)
 $$
-（$K>0$）。必须使用 $\pi$ 下的均值做中心化；$K=0$ 时尾概率为零。若 $C_{\max}$ 与 $\operatorname{osc}W$ 均独立于 $d$，该证书才维数无关；若振荡随 $d$ 线性增长，损失因子呈指数增长，不能宣称相同的维数无关集中。
+（$K>0$、$b>0$）。必须使用 $\pi$ 下的均值做中心化；$K=0$ 时尾概率为零。若 $C_{\max}$ 与 $\operatorname{osc}W$ 均独立于 $d$，该证书才维数无关；若振荡随 $d$ 线性增长，损失因子呈指数增长，不能宣称相同的维数无关集中。
 
 </div>
 

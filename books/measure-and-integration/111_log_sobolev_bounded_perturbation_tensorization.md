@@ -20,11 +20,11 @@ $$
 
 ## 111.2 Holley–Stroock 型有界扰动
 
-在区间或欧氏紧立方体上，设概率 $\mu$ 已知满足
+在区间或欧氏紧立方体上，设相对于 Lebesgue 测度绝对连续的概率 $\mu$ 已知满足
 $$
 \operatorname{Ent}_\mu(f^2)\le C\int|\nabla f|^2d\mu
 $$
-（本节先在 Lipschitz 测试类中使用）。另给概率 $\nu=w\mu$，假设有 $0<m\le w\le M_1<\infty$ 几乎处处。利用上一节非负积分变分，
+（本节先在 Lipschitz 测试类中使用；绝对连续性使普通梯度在概率测度几乎处处有定义）。另给概率 $\nu=w\mu$，假设有 $0<m\le w\le M_1<\infty$ 几乎处处。利用上一节非负积分变分，
 $$
 \operatorname{Ent}_\nu(f^2)
 =\inf_{a>0}\int D_a(f^2)w\,d\mu
@@ -86,17 +86,17 @@ $$
 
 ## 111.4 有限乘积的张量化及维数无关集中
 
-若在 $[0,1]^d$ 上有独立坐标概率 $\mu_1,\ldots,\mu_d$，各一维概率有对数 Sobolev 常数 $C_i$，均有有界密度，则反复应用上节得
+若在 $[0,1]^d$ 上有独立坐标概率 $\mu_1,\ldots,\mu_d$，各一维概率有对数 Sobolev 常数 $0<C_i<\infty$，均有有界密度，则反复应用上节得
 $$
 \operatorname{Ent}_{\otimes_i\mu_i}(f^2)
 \le\sum_{i=1}^d C_i\int|\partial_i f|^2d(\otimes_i\mu_i)
 \le \max_i C_i\int|\nabla f|^2d(\otimes_i\mu_i).
 $$
-特别若每个势能均满足 $V_i''\ge\kappa>0$，则 $C_i\le2/\kappa$，乘积概率有相同的对数 Sobolev 证书常数 $2/\kappa$，不随坐标数增大。对积空间中具有 Euclidean Lipschitz 常数 $K$ 的实观测 $F$，因 $|\nabla F|\le K$ 几乎处处，沿第110章的 Herbst 论证直接得到
+特别若每个势能均满足 $V_i''\ge\kappa>0$，则 $C_i\le2/\kappa$，乘积概率有相同的对数 Sobolev 证书常数 $2/\kappa$，不随坐标数增大。对积空间中具有 Euclidean Lipschitz 常数 $K$ 的实观测 $F$，因 $|\nabla F|\le K$ 几乎处处，对 $K>0$、$b>0$，沿第110章的 Herbst 论证直接得到
 $$
 \mu(|F-\mu(F)|\ge b)\le2\exp(-b^2/(C_{\max}K^2)),\qquad C_{\max}=\max_i C_i .
 $$
-验证常数：对 $e^{s(F-\mu(F))/2}$，LSI 右端至多 $C_{\max}s^2K^2M(s)/4$，故 $\log M(s)\le C_{\max}K^2s^2/4$；指数 Markov 优化在 $s=2b/(C_{\max}K^2)$，得到所示双尾。关键是 Euclidean 总梯度通过一次积分控制，而非用每个坐标各自的最坏 Lipschitz 常数再直接相加。
+若 $K=0$，$F$ 恒定，正阈值的尾概率为零。验证常数：对 $e^{s(F-\mu(F))/2}$，LSI 右端至多 $C_{\max}s^2K^2M(s)/4$，故 $\log M(s)\le C_{\max}K^2s^2/4$；指数 Markov 优化在 $s=2b/(C_{\max}K^2)$，得到所示双尾。关键是 Euclidean 总梯度通过一次积分控制，而非用每个坐标各自的最坏 Lipschitz 常数再直接相加。
 
 若在乘积参考概率上加入一个有界振荡相互作用 $W(x_1,\dots,x_d)$，定义 $\pi\propto e^{-W}\otimes_i\mu_i$，一般不再为独立乘积，但由第111.2节仍有 LSI 常数 $e^{\operatorname{osc}W}C_{\max}$。当原常数及扰动势振荡均具有维数无关上界时，所得不等式常数也具有维数无关上界。对振荡可能随维数线性增长的相互作用，该比较常数可随维数指数增长，因而不能直接用于证明任意依赖体系的维数无关集中。
 
