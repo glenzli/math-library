@@ -4,13 +4,13 @@
 
 ## 96.1 强暴露的定义
 
-设 $X$ 为非零 Banach 空间、$\varphi\in S_{X^*}$。称 $\varphi$ 强暴露 $B_X$ 的点 $x\in B_X$，若 $\operatorname{Re}\varphi(x)=1$，并且每个满足 $y_n\in B_X$、$\operatorname{Re}\varphi(y_n)\to1$ 的序列都满足 $\|y_n-x\|\to0$。因为 $\|\varphi\|=1$，必有 $\|x\|=1$。这等价于切片
+设 $X$ 为非零实或复 Banach 空间、$\varphi\in S_{X^*}$。称 $\varphi$ 强暴露 $B_X$ 的点 $x\in B_X$，若 $\operatorname{Re}\varphi(x)=1$，并且任意满足 $y_n\in B_X$、$\operatorname{Re}\varphi(y_n)\to1$ 的序列均满足 $\|y_n-x\|\to0$。由 $\|\varphi\|=1$ 知 $\|x\|=1$。若某点可由一个这样的泛函强暴露，则称其为强暴露点。此性质等价于下述切片
 
 $$
 S(\varphi,\delta)=\{y\in B_X:\operatorname{Re}\varphi(y)>1-\delta\}
 $$
 
-满足 $\operatorname{diam}S(\varphi,\delta)\to0$，并且存在取到最大值的点 $x$。若已知切片的直径趋零，事实上还可自动得到这个点：选 $y_n$ 在厚度 $1/n$ 的切片中，则任意足够靠后的两个点同属于一个很薄的切片，故 $(y_n)$ 为 Cauchy 序列。由完备性得到单位球中的极限 $x$，泛函连续便有 $\operatorname{Re}\varphi(x)=1$；其它近似取等序列与同一切片内的 $x$ 距离趋零。
+满足 $\operatorname{diam}S(\varphi,\delta)\to0$，并且存在取到最大值的点 $x$。具体地，若 $\varphi$ 强暴露 $x$ 而切片直径不趋零，则可在越来越薄的切片中选相距至少某个正数的两点序列；两列都必须按范数趋于 $x$，矛盾。反方向则由 $x$ 属于每个切片及直径趋零直接得到。若已知切片的直径趋零，事实上还可自动得到这个点：选 $y_n$ 在厚度 $1/n$ 的切片中，则任意足够靠后的两个点同属于一个很薄的切片，故 $(y_n)$ 为 Cauchy 序列。由完备性得到单位球中的极限 $x$，泛函连续便有 $\operatorname{Re}\varphi(x)=1$；其它近似取等序列与同一切片内的 $x$ 距离趋零。
 
 一个强暴露点必是极点：若 $x=(y+z)/2$、$y,z\in B_X$，则 $\operatorname{Re}\varphi(y)=\operatorname{Re}\varphi(z)=1$，由强暴露性质对常值序列的应用可知 $y=z=x$。
 
@@ -32,7 +32,7 @@ $$
 \operatorname{Re}(\varphi+h)(y_h)>\|\varphi+h\|-\|h\|^2.
 $$
 
-该向量的存在性仅依赖对偶范数的定义及相位调整，而无需假设 $\varphi+h$ 达到范数。于是 $\operatorname{Re}\varphi(y_h)>1-2\|h\|-\|h\|^2$，所以 $y_h$ 属于厚度趋于零的切片，并有 $\|y_h-x\|\to0$（对各扰动方向一致）。结合 $\|\varphi+h\|\ge\operatorname{Re}(\varphi+h)(x)=1+\operatorname{Re}h(x)$，
+该向量的存在性由对偶范数的定义及相位调整保证，无需假设 $\varphi+h$ 达到范数。由于 $\|\varphi+h\|\ge1-\|h\|$ 及 $|\!h(y_h)\!|\le\|h\|$，可得 $\operatorname{Re}\varphi(y_h)>1-2\|h\|-\|h\|^2$。因此 $y_h,x\in S(\varphi,2\|h\|+\|h\|^2)$，由96.1的切片直径判据得 $\|y_h-x\|\to0$，且关于所有扰动方向一致。结合 $\|\varphi+h\|\ge\operatorname{Re}(\varphi+h)(x)=1+\operatorname{Re}h(x)$ 及 $\operatorname{Re}\varphi(y_h)\le1$，有
 
 $$
 0\le\|\varphi+h\|-1-\operatorname{Re}h(x)
@@ -49,7 +49,7 @@ $$
 \|x+y_n\|\to2\quad\Longrightarrow\quad\|x-y_n\|\to0.
 $$
 
-若在每个球面点均成立，称范数具有局部一致凸性。这是逐点性质；一致凸性给出关于球面点的一致估计，因而蕴涵 LUR。若范数在 $x$ 具有 LUR，任何支持泛函 $\varphi\in J(x)$ 都强暴露 $x$。事实上，令 $z_n\in B_X$ 且 $\operatorname{Re}\varphi(z_n)\to1$，则 $\|z_n\|\to1$。归一化为 $y_n=z_n/\|z_n\|$（充分大的 $n$），有 $\operatorname{Re}\varphi(y_n)\to1$，进而 $\|x+y_n\|\ge\operatorname{Re}\varphi(x+y_n)\to2$。由 LUR 得 $y_n\to x$，又 $\|z_n-y_n\|\to0$，所以 $z_n\to x$。
+若在每个球面点均成立，称范数具有局部一致凸性。由一致凸性的定义，对任意 $\epsilon>0$，若 $\|x-y_n\|\ge\epsilon$，则中点范数至多 $1-\delta_X(\epsilon)<1$，与 $\|x+y_n\|\to2$ 矛盾（当 $0<\epsilon\le2$）。因此一致凸性蕴涵 LUR。若范数在 $x$ 具有 LUR，任取支持泛函 $\varphi\in J(x)$ 及 $z_n\in B_X$ 满足 $\operatorname{Re}\varphi(z_n)\to1$，则 $\|z_n\|\to1$，故充分大的 $n$ 可令 $y_n=z_n/\|z_n\|$。有 $\operatorname{Re}\varphi(y_n)\to1$，从而 $\|x+y_n\|\to2$（下界为相应泛函实部，上界为二）。由 LUR 得 $y_n\to x$，又 $\|z_n-y_n\|=|1-\|z_n\||\to0$，所以 $z_n\to x$。这证明每一个支持泛函均强暴露 $x$。
 
 在有限维空间中，若范数严格凸，则所有单位球面点都具有 LUR：否则存在与 $x$ 的距离具有统一正下界的单位向量序列 $y_n$，且 $\|x+y_n\|\to2$。由有限维球面的紧性可取收敛至另一单位向量的子列，记极限为 $y\ne x$，连续性给 $\|(x+y)/2\|=1$，违反严格凸性。在无限维空间中，该紧性论证不再适用。
 
@@ -62,9 +62,9 @@ $$
 \le\sqrt{2\delta}+\delta.
 $$
 
-这是因为 $|y_j-\lambda|^2\le2(1-\operatorname{Re}(\overline\lambda y_j))$、其余坐标模之和至多 $1-|y_j|<\delta$。若单位向量 $x$ 有至少两个非零坐标，可在其中两坐标沿原相位分别增加和减少充分小的相同模长，保持一范数为一。交换增加与减少的位置，得到两个不同的单位球向量，它们的中点是 $x$，故 $x$ 不是极点。因此标准 $\ell^1$ 球的强暴露点正好是模为一的坐标向量。但该范数在 $e_1$ 处不具有 LUR：固定 $y_n=e_2$ 就有 $\|e_1+y_n\|_1=2$、$\|e_1-y_n\|_1=2$。故点的强暴露性与该点的局部一致凸性并不等价。
+上述不等式由 $|y_j-\lambda|^2\le2(1-\operatorname{Re}(\overline\lambda y_j))$ 及 $\sum_{k\ne j}|y_k|\le1-|y_j|<\delta$ 得出，故各模为一的坐标向量均为强暴露点。反之，若单位向量 $x$ 有两个非零坐标 $x_j,x_k$，取 $0<a<\min(|x_j|,|x_k|)$，令 $d=a(x_j/|x_j|)e_j-a(x_k/|x_k|)e_k$。这时 $\|x\pm d\|_1=1$，$x=\tfrac12[(x+d)+(x-d)]$ 且两向量互异，故 $x$ 不是极点。由于强暴露点必在单位球面且为极点，所得坐标向量恰为全部强暴露点。另一方面，取固定序列 $y_n=e_2$，有 $\|e_1+y_n\|_1=\|e_1-y_n\|_1=2$，因此范数在强暴露点 $e_1$ 处不具有 LUR。
 
-对 $c_0$，任意单位泛函 $\varphi\in(c_0)^*=\ell^1$ 的切片直径恰为二。给定 $y\in S(\varphi,\delta)$，记其泛函值实部超过切片下界的余量为 $h=\operatorname{Re}\varphi(y)-(1-\delta)>0$。选取充分大的下标 $j$ 使 $2|\varphi_j|<h$，分别将 $y_j$ 替换为 $1$ 和 $-1$ 得两向量 $y^+,y^-$。它们仍在 $c_0$ 单位球中，并且泛函实部最多降低 $2|\varphi_j|$，故仍在同一切片内，而 $\|y^+-y^-\|_\infty=2$。因此不存在强暴露点，由定理知其对偶 $\ell^1$ 的范数处处不具有 Fréchet 可微性。
+对 $c_0$，任意单位泛函 $\varphi\in(c_0)^*=\ell^1$ 的非空切片均有直径二。给定 $y\in S(\varphi,\delta)$，令 $h=\operatorname{Re}\varphi(y)-(1-\delta)>0$。因 $\varphi_j\to0$，选 $j$ 使 $2|\varphi_j|<h$。分别将 $y_j$ 替换为 $1$ 和 $-1$ 得 $y^+$、$y^-$；这两向量的其余坐标不变，仍属于 $B_{c_0}$，且 $\operatorname{Re}\varphi(y^\pm)\ge\operatorname{Re}\varphi(y)-2|\varphi_j|>1-\delta$。因此二者均属于原切片，且 $\|y^+-y^-\|_\infty=2$，从而该切片直径为二。故 $B_{c_0}$ 无强暴露点；由96.2及范数齐次性，$(c_0)^*=\ell^1$ 的标准范数在非零点均不 Fréchet 可微，原点同样不可微。
 
 ## 96.5 习题
 

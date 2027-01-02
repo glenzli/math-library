@@ -22,13 +22,13 @@ $$
 \|x+h\|=1+D(h)+o(\|h\|)\qquad(h\to0),
 $$
 
-即归一化余项关于扰动方向一致趋零，则称范数在该点 Fréchet 可微。复空间的范数以底层实空间上的导数理解；复线性支持泛函 $\varphi$ 对应实导数 $\operatorname{Re}\varphi$。
+即归一化余项关于扰动方向一致趋零，则称范数在该点 Fréchet 可微。复空间的范数应视为底层实 Banach 空间上的实值函数；复线性支持泛函 $\varphi$ 对应实线性泛函 $\operatorname{Re}\varphi$。对于非零 $z=rx$，其中 $r=\|z\|>0$、$x\in S_X$，由 $\|z+h\|=r\|x+h/r\|$ 知两类可微性及相应导数均可由单位球面点的结论确定。零点则不具有这两类可微性，因为沿任意非零方向 $v$ 的差商为 $|t|\|v\|/t$，不存在双侧极限。
 
 **Gâteaux 判据。** 范数在 $x$ 处 Gâteaux 可微，当且仅当 $J(x)$ 为单点集。
 
 若导数存在，由任一 $\varphi\in J(x)$ 有 $\|x+th\|\ge1+t\operatorname{Re}\varphi(h)$。分别取 $t>0$ 和 $t<0$ 得 $D(h)=\operatorname{Re}\varphi(h)$，故所有支持泛函的实部相同；在复情形再代入 $ih$ 可得虚部亦相同，故唯一。
 
-反过来假设 $J(x)=\{\varphi\}$。固定 $h$，对充分小的 $t>0$，选单位支持泛函 $\varphi_t$ 使 $\operatorname{Re}\varphi_t(x+th)=\|x+th\|$。于是
+反之设 $J(x)=\{\varphi\}$。固定 $h$，取充分小的 $t>0$ 使 $x+th\ne0$，再由 Hahn–Banach 选单位支持泛函 $\varphi_t$，满足 $\operatorname{Re}\varphi_t(x+th)=\|x+th\|$。由 $\|x+th\|\ge1-t\|h\|$，可得第一式；由 $\operatorname{Re}\varphi(x+th)\le\|x+th\|$ 及 $\operatorname{Re}\varphi_t(x)\le1$ 可得第二式。
 
 $$
 \operatorname{Re}\varphi_t(x)\ge1-2t\|h\|,\qquad
@@ -63,7 +63,7 @@ $$
 1-\delta+t\operatorname{Re}\psi(v)<\operatorname{Re}\psi(x+tv)\le\|x+tv\|.
 $$
 
-故 $\operatorname{Re}(\psi-\varphi)(v)\le\eta+\delta/t$。在实情形中可改变 $v$ 的符号，在复情形中可将其乘以适当的单位模标量以使泛函值为非负实数，在单位球面上取上确界得到 $\|\psi-\varphi\|\le\eta+\delta/t$。先取 $t$ 适合任意小的 $\eta$，再令 $\delta\downarrow0$，可得 $\operatorname{diam}U_\delta(x)\to0$。
+故 $\operatorname{Re}(\psi-\varphi)(v)\le\eta+\delta/t$ 对所有 $v\in S_X$ 成立。实情形调整符号、复情形调整相位，可使差泛函的值为非负实数，取上确界得 $\|\psi-\varphi\|\le\eta+\delta/t$。因此 $\operatorname{diam}U_\delta(x)\le2(\eta+\delta/t)$。任给 $\eta>0$，先选满足余项估计的共同步长 $t>0$，再取 $0<\delta<\eta t$，即得直径小于 $4\eta$。由 $\eta$ 任意，得切片直径趋零。
 
 **充分性。** 因 $J(x)\subset U_\delta(x)$，直径趋零首先推出 $J(x)=\{\varphi\}$。对 $h\ne0$ 足够小，选 $x+h$ 的单位支持泛函 $\psi_h$。有 $\operatorname{Re}\psi_h(x)\ge\|x+h\|-\|h\|\ge1-2\|h\|$，故 $\psi_h\in U_{3\|h\|}(x)$。由支持关系，
 
@@ -79,7 +79,7 @@ $$
 
 切片直径判据还等价于：任意两个对偶单位球序列 $(\varphi_n),(\psi_n)$，若 $\operatorname{Re}\varphi_n(x)\to1$ 且 $\operatorname{Re}\psi_n(x)\to1$，则 $\|\varphi_n-\psi_n\|\to0$。必要性由切片直径估计直接得出；证明充分性时，若直径不趋零，可在厚度趋于零的切片中选取距离具有统一正下界的两列点，即得矛盾。特别在 Fréchet 可微点，每个近似支持序列都范数收敛于唯一支持泛函。
 
-对 $c_0$ 的标准上确界范数：非零 $x$ 的最大坐标模一定达到，因为坐标趋于零。若取得最大模的坐标唯一，记为 $k$，则 $|x_k|$ 与其余坐标模的上确界之间有严格正的间隔；对充分小的 $\|h\|_\infty$，取最大模的坐标仍为 $k$，故局部范数就是 $|x_k+h_k|$，Fréchet 导数由相应坐标的模函数给出。若多个坐标同达最大值，在 $x/\|x\|$ 处就存在至少两个不同的支持坐标泛函，故范数不 Gâteaux 可微。
+对 $c_0$ 的标准上确界范数，给定非零 $x$，由于坐标趋于零，所有坐标模超过 $\|x\|_\infty/2$ 的下标仅有有限多个，故最大模达到。若达到最大模的下标唯一，记为 $k$，则 $g=|x_k|-\sup_{j\ne k}|x_j|>0$。当 $\|h\|_\infty<g/2$ 时，最大模的下标仍为 $k$，故 $\|x+h\|_\infty=|x_k+h_k|$。由非零标量处模函数的实 Fréchet 可微性，导数为 $h\mapsto\operatorname{Re}(\overline{x_k}h_k/|x_k|)$。若两个下标 $k,l$ 同达最大模，则泛函 $h\mapsto\overline{x_k}h_k/|x_k|$ 及 $h\mapsto\overline{x_l}h_l/|x_l|$ 均支持 $x/\|x\|$ 且彼此不同，故该点不具有 Gâteaux 可微性。
 
 对 $\ell^1$ 的标准范数，若单位 $x$ 的每个坐标均非零，则 $J(x)$ 中唯一泛函的坐标为 $\overline{x_j}/|x_j|$（按 $\varphi(h)=\sum_j\varphi_j h_j$ 的写法）；因为对偶单位球每个坐标模不超过一，要使 $\operatorname{Re}\varphi(x)=\sum_j|x_j|=1$，每个非零坐标的贡献必须达到相应上界。因此范数在该点 Gâteaux 可微。另一方面，取 $h^{(j)}=-2x_j e_j$，有 $\|h^{(j)}\|_1=2|x_j|\to0$，而 $\|x+h^{(j)}\|_1=1$、$\operatorname{Re}\varphi(h^{(j)})=-2|x_j|$，所以
 

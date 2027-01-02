@@ -4866,7 +4866,7 @@ $$
 
 <div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
 
-**解答。** 取 $0<\epsilon<\min(\|\varphi\|,\|y\|)$。由上一题，存在 $j$ 使 $|\varphi(d_j)|\le2\|\varphi\|/N$。因 $x_j(t_j)=y(t_j)/|y(t_j)|$，写出
+**解答。** 依题设取 $0<\epsilon<\min(\|\varphi\|,\|y\|)$，记 $x_j=x+d_j$。由上一题的求和界，存在 $j$ 使 $|\varphi(d_j)|\le2\|\varphi\|/N$。因 $x_j(t_j)=y(t_j)/|y(t_j)|$，且 $\|x_j\|_\infty\le1$，有
 
 $$
 \begin{aligned}
@@ -4878,7 +4878,7 @@ $$
 \end{aligned}
 $$
 
-其中 $\varphi(x)$ 已经是非负实数。先取充分大的 $N$ 以控制末项，再取 $\epsilon$ 充分小以控制第二项与 $\|\varphi\|\|y\|$ 的差，得到 $\|I+T\|\ge1+\|\varphi\|\|y\|$。结合范数三角不等式即得等式。
+其中 $\varphi(x)$ 为正实数。故所得下界相较 $1+\|\varphi\|\|y\|$ 的误差至多 $\epsilon(\|\varphi\|+\|y\|)-\epsilon^2+2\|\varphi\|\|y\|/N$。先令 $N\to\infty$，再令 $\epsilon\downarrow0$，得到 $\|I+T\|\ge1+\|\varphi\|\|y\|$，与三角不等式给出的上界合并即得等式。
 
 </div>
 
@@ -4905,7 +4905,7 @@ $$
 
 <div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
 
-**解答。** 给定单位 $x$、单位泛函 $\varphi$ 及切片厚度 $\delta>0$，取 $T(y)=\varphi(y)x$，它范数为一。对 $\eta<\min(\delta,\epsilon/2)$，等式 $\|I+T\|=2$ 使我们可选 $y\in B_X$ 满足 $\|y+\varphi(y)x\|>2-\eta$，从而 $|\varphi(y)|>1-\eta>0$。若在复空间中，令 $\lambda=\overline{\varphi(y)}/|\varphi(y)|$，以 $\lambda y$ 替换 $y$。线性性使 $\lambda(y+\varphi(y)x)$ 的范数不变，而新的 $\varphi(y)=|\varphi(y)|$ 为正实数。因此 $y$ 在指定切片里，并且 $\|y+x\|\ge\|y+\varphi(y)x\|-(1-\varphi(y))>2-2\eta>2-\epsilon$。实空间可用符号承担同一作用。
+**解答。** 给定单位 $x$、单位泛函 $\varphi$ 及切片厚度 $\delta>0$，取 $T(y)=\varphi(y)x$，它范数为一。对 $0<\eta<\min(1,\delta,\epsilon/2)$，等式 $\|I+T\|=2$ 使我们可选 $y\in B_X$ 满足 $\|y+\varphi(y)x\|>2-\eta$，从而 $|\varphi(y)|>1-\eta>0$。若在复空间中，令 $\lambda=\overline{\varphi(y)}/|\varphi(y)|$，以 $\lambda y$ 替换 $y$。线性性使 $\lambda(y+\varphi(y)x)$ 的范数不变，而新的 $\varphi(y)=|\varphi(y)|$ 为正实数。因此 $y$ 在指定切片里，并且 $\|y+x\|\ge\|y+\varphi(y)x\|-(1-\varphi(y))>2-2\eta>2-\epsilon$。实空间可用符号承担同一作用。
 
 </div>
 
@@ -4948,14 +4948,14 @@ $$
 
 <div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
 
-**解答。** 对给定 $\eta>0$，紧性保证 $T(B_X)$ 存在有限的 $\eta/2$ 网 $g_1,\ldots,g_k\in L^1$。由各 $g_j$ 的积分绝对连续性，可选 $\delta_j>0$ 使 $\mu(E)<\delta_j$ 时 $\int_E|g_j|<\eta/2$。取 $\delta_0=\min_j\delta_j>0$。对任意单位球中的 $f$，可取某个网点满足 $\|Tf-g_j\|_1<\eta/2$，从而 $\int_E|Tf|\le\|Tf-g_j\|_1+\int_E|g_j|<\eta$。若再选单位 $L^1$ 函数 $f$ 支撑于这样的 $E$ 且使 $\|Tf\|_1$ 接近 $\|T\|$，分别估计集合及其补集上的积分，得，
+**解答。** 对给定 $\eta>0$，因 $T$ 紧，$T(B_X)$ 存在有限的开球半径 $\eta/2$ 网 $g_1,\ldots,g_k\in L^1$。由各 $g_j$ 的积分绝对连续性，选 $\delta_j>0$ 使 $\mu(E)<\delta_j$ 时 $\int_E|g_j|<\eta/2$，令 $\delta_0=\min_j\delta_j>0$。则对 $\mu(E)<\delta_0$，有 $M(E)=\max_j\int_E|g_j|<\eta/2$。任取 $f\in B_X$，选择近似网点得 $\int_E|Tf|\le\|Tf-g_j\|_1+M(E)<\eta/2+M(E)$，从而取上确界仍有 $\sup_{f\in B_X}\int_E|Tf|\le\eta/2+M(E)<\eta$。若 $T=0$ 即得范数等式；若 $T\ne0$，再依92.4利用 $L^1$ 对偶表示及无原子性在此类高值小集 $E$ 上构造单位函数 $f$，使 $\|Tf\|_1$ 任意接近 $\|T\|$，分别在 $E$ 与其补集上估计得
 
 $$
 \|f+Tf\|_1\ge1+\|Tf\|_1-2\int_E|Tf|
 >1+\|Tf\|_1-2\eta.
 $$
 
-该估计控制支撑集 $E$ 上的范数损失。无原子性及对偶范数的表示保证所需 $f$ 的存在性。
+此不等式中的损失由 $\eta$ 统一控制；若 $\|Tf\|_1>\|T\|-\epsilon$，则有 $\|I+T\|>1+\|T\|-\epsilon-2\eta$。令两参数趋零并结合三角不等式，即得等式。
 
 </div>
 
@@ -5013,10 +5013,10 @@ $$
 
 <div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
 
-**解答。** 依次从原三切片再重复一次，共取六个向量。以三个权重和其相反数作为系数，系数绝对值的和为二，因此构造的组合点之差满足
+**解答。** 依次从原三切片再重复一次，共取六个向量。设两个组合点为 $x^+=\sum_{i=1}^3\beta_i v_i$ 与 $x^-=\sum_{i=1}^3\beta_i v_{3+i}$，其中 $\beta_i$ 即题给权重。以三个权重和其相反数作为系数，系数绝对值的和为二，因此构造的组合点之差满足
 
 $$
-\|\varphi-\psi\|\ge2(99/100)^5
+\|x^+-x^-\|\ge2(99/100)^5
 =\frac{2\cdot99^5}{100^5}=1.9019800998.
 $$
 

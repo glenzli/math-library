@@ -23,7 +23,7 @@ $$
 \operatorname{Re}\psi(u)>1-\gamma/4.
 $$
 
-取 $\theta=\varphi+\psi$，则 $\|\theta\|\ge\operatorname{Re}\theta(u)>2-\gamma/2$，而 $\|\theta\|\le2$。定义
+取 $\theta=\varphi+\psi$。由于 $u\in S(\varphi,\gamma/4)$，有 $\operatorname{Re}\varphi(u)>1-\gamma/4$；结合上述对 $\psi(u)$ 的估计得 $2-\gamma/2<\operatorname{Re}\theta(u)\le\|\theta\|\le2$。定义
 
 $$
 S'=\{y\in B_X:\operatorname{Re}\theta(y)>2-\gamma\}.
@@ -39,7 +39,7 @@ $$
 
 ## 93.2 从有限方向到有限维子空间
 
-依次对 $x_1,\ldots,x_m\in S_X$ 使用切片细化引理，由任意切片 $S$ 出发，得到非空切片 $S_m\subset\cdots\subset S_1\subset S$，使所有 $y\in S_m$ 同时满足 $\|x_j+y\|>2-\eta$。由于所得切片的厚度小于一，可在 $S_m$ 内取一个单位向量：任取 $v\in S_m$，其定义泛函值的实部为正，除以 $\|v\|\le1$ 后仍在 $S_m$。
+给定任意切片 $S$、容许误差 $\eta>0$ 及单位向量 $x_1,\ldots,x_m$。由切片细化引理逐次取非空切片 $S_m\subset\cdots\subset S_1\subset S$，使 $S_j$ 的所有点满足方向 $x_j$ 的估计 $\|x_j+y\|>2-\eta$。由于各切片递次包含，$S_m$ 中的每个点同时满足全部 $m$ 个方向的估计。又因规范化的切片厚度小于一，任取 $v\in S_m$，其定义泛函值的实部为正，故 $v\ne0$；归一化 $v/\|v\|$ 后仍属于 $S_m$。
 
 设 $E\subset X$ 是非零有限维子空间。给定 $0<\varepsilon<1$，取 $S_E$ 中的有限 $\varepsilon/4$ 网，以有限网中的向量作为 $x_j$，并令 $\eta=\varepsilon/4$。得到 $y\in S_X\cap S$ 使对所有 $u\in S_E$，
 
@@ -53,13 +53,13 @@ $$
 \|tu+y\|\ge\operatorname{Re}\xi(tu+y)\ge(1-\varepsilon)(t+1).
 $$
 
-对任意 $x\in E$、标量 $\lambda$，当 $x,\lambda$ 均非零时，将 $x/\lambda$ 表示成 $tu$（$t\ge0$、$u\in S_E$），再乘 $|\lambda|$ 即得
+对任意 $x\in E$、$\lambda\in\mathbb K$，当 $x,\lambda$ 非零时，令 $t=\|x\|/|\lambda|>0$、$u=x/(\lambda t)\in S_E$，则 $x+\lambda y=\lambda(tu+y)$，由范数齐次性和上述不等式得
 
 $$
 \|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|).
 $$
 
-任一项为零时，不等式直接成立。$E=\{0\}$ 的情形任取原切片内单位向量即可。上述有限维估计中的单位向量可取于任意指定的非空切片中。
+当 $x=0$ 或 $\lambda=0$ 时，由 $\|y\|=1$ 知不等式成立。若 $E=\{0\}$，在原切片内任取单位向量即可。对于 $\varepsilon\ge1$，该下界非正，任取原切片内单位向量亦可。故对任意有限维 $E$、任意 $\varepsilon>0$，可在任意指定的非空标准切片内找到满足此估计的同一个单位向量。
 
 ## 93.3 八面体范数与强直径二
 
@@ -81,7 +81,7 @@ $$
 \ge(1-\eta)^{2m-1}\sum_{j=1}^{2m}|c_j|.
 $$
 
-对包含 $j$ 项的线性组合逐次应用 93.2，并对项数归纳：每步引入因子 $1-\eta$，新增项亦满足对应的共同下界。选 $c_i=\beta_i$、$c_{m+i}=-\beta_i$，得到 $C$ 内两点的距离至少 $2(1-\eta)^{2m-1}$。令 $\eta\downarrow0$，由 $C\subset B_X$ 知直径恰为二。直径以距离的上确界定义，无需证明上确界达到。
+令 $q=1-\eta\in(0,1)$。对任意标量 $c_1,\ldots,c_{2m}$，从 $\|c_1v_1\|=|c_1|$ 出发归纳：若前 $j-1$ 项的和的范数至少为 $q^{j-2}\sum_{k<j}|c_k|$，则由第 $j$ 个向量的选取，前 $j$ 项的范数至少为 $q^{j-1}\sum_{k<j}|c_k|+q|c_j|\ge q^{j-1}\sum_{k\le j}|c_k|$。于是得到所述下界。选 $c_i=\beta_i$、$c_{m+i}=-\beta_i$，得到 $C$ 内两点的距离至少 $2(1-\eta)^{2m-1}$。令 $\eta\downarrow0$，由 $C\subset B_X$ 知其直径为二；无需上确界达到。
 
 ## 93.4 习题
 

@@ -4,7 +4,7 @@
 
 ## 91.1 秩一算子中的范数等式
 
-设 $X$ 为非零 Banach 空间，秩一算子可写成
+设 $X$ 为非零实或复 Banach 空间。任一秩一线性算子可写成下述形式，其中两因子均非零；允许零因子时也包含零算子。
 
 $$
 T(x)=\varphi(x)y,\qquad \varphi\in X^*,\quad y\in X.
@@ -20,9 +20,9 @@ $$
 
 ## 91.2 无孤立点的连续函数空间
 
-设 $K$ 为非空紧度量空间且没有孤立点，$X=C(K)$，取上确界范数。给定非零 $\varphi$、$y$，任取充分小的 $\epsilon>0$，可选 $\|x\|_\infty\le1$，经相位调整使 $\varphi(x)$ 为非负实数且 $\varphi(x)>\|\varphi\|-\epsilon$。
+设 $K$ 为非空紧度量空间且无孤立点，$X=C(K;\mathbb K)$（$\mathbb K=\mathbb R$ 或 $\mathbb C$），取上确界范数。若 $\varphi=0$ 或 $y=0$，则 $T=0$，范数等式直接成立。以下设二者均非零，取 $0<\epsilon<\min\{\|\varphi\|,\|y\|_\infty\}$，依据泛函范数的定义及相位调整可选 $\|x\|_\infty\le1$，使 $\varphi(x)$ 为正实数且 $\varphi(x)>\|\varphi\|-\epsilon$。
 
-取开集 $U=\{t:|y(t)|>\|y\|_\infty-\epsilon\}$，对 $\epsilon<\|y\|_\infty$ 它非空且 $y$ 在其中非零。因为没有孤立点，$U$ 包含任意多个互异点，记为 $t_1,\ldots,t_N$，可选两两不相交的开邻域与连续函数 $0\le\theta_j\le1$，$\theta_j(t_j)=1$，其支撑包含于相应邻域。令
+取开集 $U=\{t:|y(t)|>\|y\|_\infty-\epsilon\}$，由 $\epsilon<\|y\|_\infty$ 知 $U$ 非空且 $y$ 在其上非零。无孤立点的度量空间中非空开集不可能仅含有限点（否则其中的点可分离为孤立点）。故任给正整数 $N$，可在 $U$ 中选互异点 $t_1,\ldots,t_N$，并取半径 $r_j>0$ 使闭球 $\overline B(t_j,r_j)$ 两两不交且包含于 $U$。取连续函数 $\theta_j(t)=\max\{0,1-d(t,t_j)/r_j\}$，则 $0\le\theta_j\le1$、$\theta_j(t_j)=1$，支撑包含于相应闭球。令
 
 $$
 x_j=(1-\theta_j)x+\theta_j\frac{y(t_j)}{|y(t_j)|}.
@@ -46,13 +46,13 @@ $$
 \end{aligned}
 $$
 
-取 $N$ 充分大、$\epsilon$ 足够小，右端的下界可任意接近 $1+\|\varphi\|\|y\|_\infty$。于是得到 Daugavet 等式。
+由于 $\varphi(x)>\|\varphi\|-\epsilon>0$ 及 $|y(t_j)|>\|y\|_\infty-\epsilon$，上式给出 $\|I+T\|\ge1+(\|\varphi\|-\epsilon)(\|y\|_\infty-\epsilon)-2\|\varphi\|\|y\|_\infty/N$。先令 $N\to\infty$，再令 $\epsilon\downarrow0$，即得 Daugavet 等式的下界；上界由三角不等式成立。
 
 ## 91.3 无原子的 $L^1$ 空间
 
 设 $(\Omega,\mu)$ 是非零有限无原子测度空间，$X=L^1(\mu)$。由 $L^1$ 对偶表示，泛函可写成 $\varphi(f)=\int f h\,d\mu$，其中 $h\in L^\infty$，$\|\varphi\|=\|h\|_\infty$（复情形此处选取不带共轭的表示法）。
 
-给定 $\epsilon>0$，在集合 $U=\{|h|>\|h\|_\infty-\epsilon\}$ 中选取正测度子集 $E$，使 $\int_E|y|\,d\mu<\epsilon$。这是可行的：$U$ 有正测度，无原子性允许反复选取不超过原测度一半的正测度子集，直到测度充分小；$y$ 的绝对可积性再保证积分小。若泛函非零，可取 $\epsilon<\|h\|_\infty$。
+假设 $\varphi\ne0$（否则 Daugavet 等式立即成立）。给定 $0<\epsilon<\|h\|_\infty$，在集合 $U=\{|h|>\|h\|_\infty-\epsilon\}$ 中选取正测度子集 $E$，使 $\int_E|y|\,d\mu<\epsilon$。这是可行的：$U$ 有正测度，无原子性允许反复选取不超过原测度一半的正测度子集，直到测度充分小；$y$ 的绝对可积性再保证积分小。这个参数范围还保证 $E$ 上的 $h$ 几乎处处非零。
 
 在 $E$ 上取 $f=\overline h/(|h|\mu(E))$，在其补集上取零，则 $\|f\|_1=1$，$\varphi(f)=\mu(E)^{-1}\int_E|h|>\|\varphi\|-\epsilon$ 且为正实数。在该集合及其补集上分别估计，
 
@@ -64,13 +64,13 @@ $$
 \end{aligned}
 $$
 
-令 $\epsilon\downarrow0$ 得到所需下界。结合三角不等式，即得 Daugavet 等式。此论证利用的是支撑集上泛函值的下界及 $y$ 的积分上界。
+由 $\|\varphi\|-\epsilon<\varphi(f)\le\|\varphi\|$ 和 $0\le\int_E|y|\,d\mu<\epsilon$，可知上述右端下界随 $\epsilon\downarrow0$ 趋于 $1+\|\varphi\|\|y\|_1$。结合三角不等式，即得 Daugavet 等式。此证明并不要求 $\varphi$ 达到范数。
 
 ## 91.4 孤立点和原子为何破坏它
 
 如果紧度量空间 $K$ 有孤立点 $t_0$，则单点集合开闭，其指示函数连续。定义 $Tf=-f(t_0)1_{\{t_0\}}$，这是范数为一的秩一算子，而 $I+T$ 是将函数在该点的值置零的投影。故 $\|I+T\|\le1<2=1+\|T\|$。
 
-同样，若有限测度空间有正测度原子 $A$，则任何 $L^1$ 函数在 $A$ 上几乎处处为常数：对实函数可分别考察有理水平集，每个水平集在 $A$ 上只能是零测或满测，复函数分实虚部。因而 $Tf=-1_Af$ 是范数一的秩一算子，$I+T$ 是保留 $A^c$ 上函数的收缩算子，亦不满足 Daugavet 等式。
+同样，若有限测度空间有正测度原子 $A$，则任何 $L^1$ 函数在 $A$ 上几乎处处为常数。事实上，对实值可测有限函数 $f$，每个有理数 $r$ 对应的水平集 $A\cap\{f<r\}$ 均为零测或满测；其测度随 $r$ 单调，从零变为 $\mu(A)$。令 $a$ 为满测水平集对应有理数的下确界，由有理数水平集的可列性与稠密性可知 $f=a$ 几乎处处于 $A$ 上。复值函数对实部及虚部分别应用此论证。因而 $Tf=-1_Af$ 的值域为 $\operatorname{span}\{1_A\}$，且由 $\|Tf\|_1\le\|f\|_1$ 及在归一化的 $1_A$ 上取等可知 $\|T\|=1$。而 $I+T$ 是保留 $A^c$ 上函数的收缩算子，故不满足 Daugavet 等式。
 
 因此对于上述两种模型空间，无孤立点或无原子条件分别是 Daugavet 性质的必要条件。下一章建立该性质的切片判据及紧算子的相应等式。
 
@@ -90,7 +90,7 @@ $$
 
 <div data-mb-exercise="ch91-ex03">
 
-对具有 Daugavet 性质的 $C(K)$，利用有限个局部扰动给出定量估计：若 $\varphi(x)>\|\varphi\|-\epsilon$ 且 $|y(t_j)|>\|y\|-\epsilon$，给出含 $N$ 的范数下界。
+设 $K$ 为无孤立点的非空紧度量空间。按91.2取 $\|\varphi\|,\|y\|>0$、$0<\epsilon<\min\{\|\varphi\|,\|y\|\}$、单位球中的 $x$，满足 $\varphi(x)>\|\varphi\|-\epsilon$ 且为正实数；对互异的 $N$ 个点 $t_j$ 满足 $|y(t_j)|>\|y\|-\epsilon$，按该节构造支撑两两不交的局部扰动 $d_j$。求 $\|I+T\|$ 关于 $N$ 及 $\epsilon$ 的显式下界，其中 $Tf=\varphi(f)y$。
 
 </div>
 

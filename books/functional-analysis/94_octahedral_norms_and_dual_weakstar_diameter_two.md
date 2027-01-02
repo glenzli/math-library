@@ -10,7 +10,7 @@ $$
 S^*(x,\delta)=\{\varphi\in B_{X^*}:\operatorname{Re}\varphi(x)>1-\delta\}.
 $$
 
-称 $X^*$ 的单位球具有弱星强直径二性质，若任何有限个这类切片的凸组合都具有（对偶范数下的）直径二。此处的切片由 $x\in X$ 给定，定义泛函为弱星连续的评价映射；区别于由任意 $X^{**}$ 元素所定义的弱切片。
+称 $X^*$ 的单位球具有弱星强直径二性质，若任意有限个这类切片的凸组合都具有对偶范数下的直径二。切片由 $x\in X$ 定义，因为弱星连续线性泛函恰为原空间向量的评价映射；该类切片与由一般 $X^{**}$ 元素定义的弱切片应予区分。限制到 $0<\delta<1$ 不影响该性质：任意较厚的弱星切片均包含同方向某个较薄切片，而零泛函定义的非空切片为整个对偶单位球。
 
 **定理。** $X$ 的范数为八面体，当且仅当 $B_{X^*}$ 具有弱星强直径二性质。
 
@@ -47,7 +47,7 @@ $$
 C=\frac1m\sum_{i=1}^m S^*(x_i,\delta).
 $$
 
-由直径二，对任意 $0<\tau<\varepsilon/(4m)$，存在 $\varphi,\psi\in C$，使 $\|\varphi-\psi\|>2-\tau$。分别取其切片分解 $\varphi=m^{-1}\sum_i\varphi_i$、$\psi=m^{-1}\sum_i\psi_i$ 并选 $y\in S_X$ 使 $\operatorname{Re}(\varphi-\psi)(y)>2-\tau$，后者的存在性由对偶范数的定义和相位调整保证。于是
+由直径二，对任意 $0<\tau<\varepsilon/(4m)$，可选 $\varphi,\psi\in C$ 使 $\|\varphi-\psi\|>2-\tau$。取其切片分解 $\varphi=m^{-1}\sum_i\varphi_i$、$\psi=m^{-1}\sum_i\psi_i$，其中 $\varphi_i,\psi_i\in S^*(x_i,\delta)$。因为对偶范数等于 $\sup_{y\in S_X}\operatorname{Re}(\varphi-\psi)(y)$（实情形可调整符号，复情形可调整相位），可选 $y\in S_X$ 使该实部大于 $2-\tau$。于是
 
 $$
 \sum_{i=1}^m\left(2-\operatorname{Re}(\varphi_i-\psi_i)(y)\right)<m\tau.
@@ -59,17 +59,17 @@ $$
 \|x_i+y\|\ge\operatorname{Re}\varphi_i(x_i+y)>2-\delta-m\tau.
 $$
 
-对 $u\in S_E$ 选网点，得 $\|u+y\|>2-\delta-m\tau-\varepsilon/4>2-\varepsilon$。由 93.2 的支持泛函与标量缩放论证，$\|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|)$ 对任意 $x\in E$、$\lambda\in\mathbb K$ 成立。零子空间的情形直接成立。因此范数为八面体的。等权凸组合使各网点方向的误差均可由同一总体误差估计。
+对任意 $u\in S_E$，选网点 $x_i$ 使 $\|u-x_i\|\le\varepsilon/4$，则 $\|u+y\|\ge\|x_i+y\|-\|u-x_i\|>2-\delta-m\tau-\varepsilon/4>2-\varepsilon$。由 93.2 的支持泛函及标量缩放论证，$\|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|)$ 对任意 $x\in E$、$\lambda\in\mathbb K$ 成立。若 $E=\{0\}$ 或 $\varepsilon\ge1$，任取 $y\in S_X$ 即可。故范数具有八面体性质。
 
 ## 94.4 两个序列空间的差异
 
-无限维 $\ell^1$ 的标准范数是八面体的。设 $E$ 为有限维子空间，则
+无限维 $\ell^1$ 的标准范数是八面体的。只需考虑非零有限维子空间 $E$ 及 $0<\varepsilon<1$；若 $E=\{0\}$ 或 $\varepsilon\ge1$，任取单位坐标向量即满足条件。对非零有限维 $E$ 有
 
 $$
 \sup_{x\in S_E}|x_j|\longrightarrow0\qquad(j\to\infty).
 $$
 
-事实上，每个 $x\in\ell^1$ 的坐标趋于零，且坐标评价泛函的范数均为一；对紧集 $S_E$ 应用有限网论证，即得一致收敛。选 $j$ 使上述上确界不超过 $\varepsilon/2$。对任意 $x\in E$、$\lambda\in\mathbb K$，
+事实上，每个 $x\in\ell^1$ 的坐标趋于零，且各坐标评价泛函的范数均为一。给定 $\eta>0$，取紧集 $S_E$ 的有限 $\eta/2$ 网，由各网点坐标趋零，存在共同下标阈值，使所有网点在此后坐标模均小于 $\eta/2$；由评价泛函的范数界知 $S_E$ 上所有向量在此后坐标模均小于 $\eta$。取 $j$ 使上述上确界不超过 $\varepsilon/2$，由齐次性得 $|x_j|\le(\varepsilon/2)\|x\|_1$ 对所有 $x\in E$ 成立。因此对任意 $x\in E$、$\lambda\in\mathbb K$，
 
 $$
 \|x+\lambda e_j\|_1
