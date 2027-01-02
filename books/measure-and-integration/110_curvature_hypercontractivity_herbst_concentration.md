@@ -53,7 +53,7 @@ $$
 
 ## 110.3 由超收缩反推对数 Sobolev 不等式
 
-反过来，给定 $\kappa>0$，假设某正、保质量的同类 Neumann 谱半群满足
+反之，给定 $\kappa>0$，假设同类保持非负性与质量的 Neumann 谱半群满足
 $$
 \|P_tf\|_{1+e^{2\kappa t}}\le\|f\|_2,\qquad t\ge0
 $$
@@ -120,7 +120,7 @@ $$
 </div>
 <div data-mb-exercise="ch110-ex03">
 
-在 $\kappa>0$ 时，从 $L^2\to L^{1+e^{2\kappa t}}$ 超收缩的右导数反推对数 Sobolev 界，并说明如何从光滑正 Neumann 初值推广。
+在 $\kappa>0$ 时，从 $L^2\to L^{1+e^{2\kappa t}}$ 超收缩的右导数反推对数 Sobolev 不等式，并说明如何从光滑、严格正且满足 Neumann 边界条件的初值推广。
 
 </div>
 <div data-mb-exercise="ch110-ex04">
