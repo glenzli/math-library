@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "birational-geometry",
   "title": "双有理几何",
-  "description": "从平面曲线与例外曲线进入理想爆破、唯一提升和二次 Cremona 变换。",
+  "description": "平面点爆破、双有理映射及奇点解消、曲面交数、del Pezzo 曲面、椭圆曲面与除子正性。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
