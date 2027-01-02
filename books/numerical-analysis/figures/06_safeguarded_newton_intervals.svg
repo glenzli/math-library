@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
+<title id="title">带区间保护的 Newton 法的两次精确更新</title>
+<desc id="desc">第一次从区间 −3 到 7 的中点2提出 Newton 试点−8，位于准入区间3/4到13/4之外，采用二分保留−3到2。第二次中点−1/2提出试点1/8，恰在准入区间−9/8到1/8的右端，接纳并保留−3到1/8。宽度依次为10、5、25/8，根0始终在区间中。两行横轴分别使用不同的线性尺度以便读数。</desc>
+<rect x="1" y="1" width="758" height="388" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" fill="#26394a" font-size="14">
+<text x="380" y="29" font-size="19" font-weight="600" text-anchor="middle">区间保护：拒绝越界 Newton 试点，保留确定收缩率</text>
+<g font-size="13"><path d="M64 53H96" stroke="#607a9b" stroke-width="4"/><text x="104" y="58">旧区间</text><path d="M238 53H270" stroke="#a0c6c0" stroke-width="9"/><text x="278" y="58">准入区间</text><path d="M442 53H474" stroke="#267b82" stroke-width="5"/><text x="482" y="58">保留新区间</text><circle cx="655" cy="53" r="4" fill="#a05d34"/><text x="666" y="58">试点</text></g>
+<text x="64" y="86" font-weight="600">第1次：初始区间 [−3,7]，中点 2</text>
+<g stroke="#dce4eb" stroke-width="1"><path d="M64 130H694"/><path d="M400 98V160" stroke-dasharray="4 4"/></g>
+<path d="M274 130H694" stroke="#607a9b" stroke-width="4" stroke-linecap="round"/>
+<path d="M431.5 120H536.5" stroke="#a0c6c0" stroke-width="9" stroke-linecap="butt"/>
+<path d="M274 141H484" stroke="#267b82" stroke-width="5" stroke-linecap="round"/>
+<circle cx="64" cy="130" r="5" fill="#a05d34"/><circle cx="400" cy="130" r="4" fill="#26394a"/><circle cx="484" cy="130" r="4" fill="#267b82"/>
+<g font-size="13" text-anchor="middle"><text x="64" y="114" fill="#a05d34">−8（拒绝）</text><text x="274" y="160">−3</text><text x="694" y="160">7</text><text x="400" y="160">0</text><text x="484" y="160">2</text><text x="484" y="108">[3/4,13/4]</text></g>
+<text x="380" y="186" text-anchor="middle">采用二分更新：保留 [−3,2]，宽度 10 → 5。</text>
+<path d="M40 201H720" stroke="#dce4eb"/>
+<text x="64" y="221" font-weight="600">第2次：放大区间 [−3,2]，中点 −1/2</text>
+<path d="M442 234V300" stroke="#dce4eb" stroke-dasharray="4 4"/>
+<path d="M64 268H694" stroke="#607a9b" stroke-width="4" stroke-linecap="round"/>
+<path d="M300.25 258H457.75" stroke="#a0c6c0" stroke-width="9" stroke-linecap="butt"/>
+<path d="M64 279H457.75" stroke="#267b82" stroke-width="5" stroke-linecap="round"/>
+<circle cx="442" cy="268" r="4" fill="#26394a"/><circle cx="379" cy="268" r="4" fill="#607a9b"/><circle cx="457.75" cy="268" r="5" fill="#a05d34"/>
+<g font-size="13" text-anchor="middle"><text x="64" y="300">−3</text><text x="694" y="300">2</text><text x="436" y="300">0</text><text x="379" y="300">−1/2</text><text x="486.75" y="245" fill="#a05d34">1/8（接纳）</text><text x="367" y="245">[−9/8,1/8]</text></g>
+<text x="380" y="328" text-anchor="middle">接纳 Newton 试点：保留 [−3,1/8]，宽度 5 → 25/8。</text>
+<rect x="64" y="343" width="630" height="30" rx="5" fill="#edf4f6"/><text x="380" y="363" text-anchor="middle">两行独立线性尺度；实际两次几何收缩系数 1/2 与 5/8。</text>
+</g></svg>

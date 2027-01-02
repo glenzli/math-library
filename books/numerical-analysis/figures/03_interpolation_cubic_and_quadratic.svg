@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+<title id="title">三点二次插值与两点线性插值的真实误差</title>
+<desc id="desc">左图是 x 从0至2 的真实函数 x³ 与通过三个节点的二次多项式 3x²−2x，另显示前两个节点之间的直线 x。右图放大 x 从0至1，标明 x=1/2 时真实值为1/8、二次插值为−1/4、线性插值为1/2；两种插值误差的绝对值均为3/8。</desc>
+<rect x="1" y="1" width="758" height="398" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" fill="#26394a" font-size="14">
+<text x="380" y="29" text-anchor="middle" font-size="19" font-weight="600">插值多项式经过更多节点，不保证指定点更准确</text>
+<g fill="none" stroke-width="2.6"><path d="M105 53H137" stroke="#267b82"/><path d="M305 53H337" stroke="#a05d34"/><path d="M530 53H562" stroke="#697a99"/></g>
+<text x="144" y="58" fill="#267b82">f(t)=t³</text><text x="344" y="58" fill="#a05d34">p₂(t)=3t²−2t</text><text x="569" y="58" fill="#697a99">p₁(t)=t</text>
+<text x="206" y="81" font-weight="600" text-anchor="middle">三节点整体</text><text x="560" y="81" font-weight="600" text-anchor="middle">0≤t≤1 的局部放大</text>
+<g stroke="#dce4eb" fill="none"><path d="M62 80H350 M62 196H350 M62 312H350 M206 80V330 M350 80V330 M424 131H696 M424 192.5H696 M424 254H696 M560 112V322 M696 112V322"/></g>
+<g stroke="#546579" stroke-width="1.3" fill="none"><path d="M62 80V330 M62 312H350 M424 112V322 M424 254H696"/></g>
+<g font-size="12"><text x="53" y="84" text-anchor="end">8</text><text x="53" y="200" text-anchor="end">4</text><text x="53" y="316" text-anchor="end">0</text><text x="415" y="135" text-anchor="end">1</text><text x="415" y="196.5" text-anchor="end">1/2</text><text x="415" y="258" text-anchor="end">0</text></g>
+<path d="M62 312 C158 312 254 312 350 80" fill="none" stroke="#267b82" stroke-width="2.6"/><path d="M424 254 C514.666667 254 605.333333 254 696 131" fill="none" stroke="#267b82" stroke-width="2.6"/><path d="M62 312 C158 350.666667 254 273.333333 350 80" fill="none" stroke="#a05d34" stroke-width="2.6"/><path d="M424 254 C514.666667 336 605.333333 295 696 131" fill="none" stroke="#a05d34" stroke-width="2.6"/><path d="M62 312 C110 302.333333 158 292.666667 206 283" fill="none" stroke="#697a99" stroke-width="2.6"/><path d="M424 254 C514.666667 213 605.333333 172 696 131" fill="none" stroke="#697a99" stroke-width="2.6"/>
+<g fill="#26394a"><circle cx="62" cy="312" r="3.6"/><circle cx="206" cy="283" r="3.6"/><circle cx="350" cy="80" r="3.6"/><circle cx="424" cy="254" r="3.6"/><circle cx="696" cy="131" r="3.6"/></g>
+<g stroke="#26394a" stroke-dasharray="3 3" fill="none"><path d="M560 192.5V284.75"/></g>
+<g><circle cx="560" cy="192.5" r="3.8" fill="#697a99"/><circle cx="560" cy="238.625" r="3.8" fill="#267b82"/><circle cx="560" cy="284.75" r="3.8" fill="#a05d34"/></g>
+<g font-size="13"><text x="568" y="184.5" fill="#697a99">1/2</text><text x="568" y="231.625" fill="#267b82">1/8</text><text x="568" y="301.75" fill="#a05d34">−1/4</text><path d="M548 192.5H543V238.625H548 M548 238.625H543V284.75H548" fill="none" stroke="#607a83" stroke-width="1.3"/><text x="537" y="219.5625" text-anchor="end" fill="#607a83">3/8</text><text x="537" y="265.6875" text-anchor="end" fill="#607a83">3/8</text></g>
+<g font-size="13" text-anchor="middle"><text x="62" y="350">0</text><text x="206" y="350">1</text><text x="350" y="350">2</text><text x="424" y="350">0</text><text x="560" y="350">1/2</text><text x="696" y="350">1</text></g>
+<text x="380" y="375" text-anchor="middle">在 t=1/2，两种插值均有绝对误差 3/8，符号相反。</text>
+</g></svg>
