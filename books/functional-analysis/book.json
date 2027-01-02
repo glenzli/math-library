@@ -621,12 +621,12 @@
     {
       "id": "lipschitz-section-linearization-and-rademacher-obstruction",
       "file": "122_lipschitz_section_linearization_and_rademacher_obstruction.md",
-      "title": "第一百二十二章 Lipschitz 截面的有限维线性化与 Rademacher 阻碍"
+      "title": "第一百二十二章 Lipschitz 截面的有限维线性化与 Rademacher 系数算子的反例"
     },
     {
       "id": "uniform-local-linear-liftings-and-bidouble-dual-sections",
       "file": "123_uniform_local_linear_liftings_and_bidouble_dual_sections.md",
-      "title": "第一百二十三章 一致有限维线性提升、双对偶截面与对偶分裂"
+      "title": "第一百二十三章 一致有界有限维线性提升、双对偶截面与对偶分裂"
     },
     {
       "id": "l-infty-c0-local-liftings-and-phillips-noncomplementation",
@@ -636,7 +636,7 @@
     {
       "id": "separable-lipschitz-section-cube-averaging-linearization",
       "file": "125_separable_lipschitz_section_cube_averaging_linearization.md",
-      "title": "第一百二十五章 可分 Banach 商的局部 Lipschitz 截面与累积立方平均"
+      "title": "第一百二十五章 可分 Banach 商的局部 Lipschitz 截面与立方平均线性化"
     },
     {
       "id": "lipschitz-free-spaces-and-isometric-linear-lifting",
