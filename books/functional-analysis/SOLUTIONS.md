@@ -9587,21 +9587,21 @@ $$
 =\|a-b\|^2+2\langle a-b,x^+-p^+\rangle\ge0 .
 $$
 
-在同一节点集合序列的两个轨道上应用并求和，得到第2节的精确账本；若首尾距离相等，则和的每项都非负，所以每个 $\|a_i-b_i\|^2=0$。这使 $x_{i-1}-p_{i-1}=x_i-p_i$，因而相对偏移全圈恒定。取 $p$ 为周期轨道起点，若 $\|\mathcal P_hx-p\|=\|x-p\|$，便有 $x_N-p_N=x_0-p_0$，$p_N=p_0$ 给 $x_N=x_0$。故任何非固定点到任一固定点距离严格下降。
+在同一节点集合序列的两个轨道上应用并求和，得到第2节的精确恒等式；若首尾距离相等，则和的每项都非负，故每个 $\|a_i-b_i\|^2=0$。这使 $x_{i-1}-p_{i-1}=x_i-p_i$，因而相对偏移全周期恒定。取 $p$ 为周期轨道起点，若 $\|\mathcal P_hx-p\|=\|x-p\|$，便有 $x_N-p_N=x_0-p_0$，$p_N=p_0$ 得 $x_N=x_0$。故任何非固定点到任一固定点距离严格下降。
 
 </div>
 
 <div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
 
-一圈映射由非扩张投影复合而连续非扩张，且映射紧凸集 $C_0$ 到自身，由 Brouwer 定理有不动点 $p$。给初值轨道的周期起点 $x^{(k)}$，到 $p$ 的距离非增而收敛；紧性抽强收敛子列到 $a$，其后继子列趋 $\mathcal P_h a$，两者到 $p$ 的距离相等，解答1给 $\mathcal P_h a=a$。以 $a$ 为参考的距离也非增且沿子列趋零，故全序列趋 $a$。圈内每一投影非扩张，所以每个节点误差不超过周期起点误差。
+单周期映射由非扩张投影复合而连续非扩张，且映射紧凸集 $C_0$ 到自身，由 Brouwer 不动点定理可知存在不动点 $p$。给初值轨道的周期起点 $x^{(k)}$，到 $p$ 的距离非增，因而收敛；由紧性选取强收敛子列，其极限为 $a$，其后继子列收敛于 $\mathcal P_h a$，两者到 $p$ 的距离相等，解答1得 $\mathcal P_h a=a$。以 $a$ 为参考的距离也非增且沿子列收敛于零，故整个序列收敛于 $a$。周期内每一投影非扩张，故每个节点误差不超过周期起点误差。
 
-对于固定参考周期轨道 $p_i$，任另一周期轨道首尾距离相同，解答1给 $x_i=p_i+c$ 且 $a_i=b_i$。必要条件为 $p_i+c\in C_i$，以及同一 $b_i$ 同时位于 $N_{C_i}(p_i)$ 与 $N_{C_i}(p_i+c)$，互相代入法锥不等式得 $\langle b_i,c\rangle=0$。反过来若这些条件成立，则对 $z\in C_i$ 有 $\langle b_i,z-p_i-c\rangle=\langle b_i,z-p_i\rangle\le0$，故 $b_i\in N_{C_i}(p_i+c)$，新节点正是从 $p_{i-1}+c$ 投影来的。$p_N=p_0$ 知其周期。得到准确的偏移集合。若共同交集非空，任一交集元素形成常轨道；所有周期轨道与它每步位移相同，故也全为常轨道。反方向常轨道必须在所有集合中，故固定点集就是共同交集。
+对于固定参考周期轨道 $p_i$，任另一周期轨道首尾距离相同，解答1得 $x_i=p_i+c$ 且 $a_i=b_i$。必要条件为 $p_i+c\in C_i$，以及同一 $b_i$ 同时位于 $N_{C_i}(p_i)$ 与 $N_{C_i}(p_i+c)$，互相代入法锥不等式得 $\langle b_i,c\rangle=0$。反之，若这些条件成立，则对 $z\in C_i$ 有 $\langle b_i,z-p_i-c\rangle=\langle b_i,z-p_i\rangle\le0$，故 $b_i\in N_{C_i}(p_i+c)$，新节点正是从 $p_{i-1}+c$ 投影来的。$p_N=p_0$ 知其周期。得到偏移集合的精确刻画。若共同交集非空，任一交集元素构成常值轨道；所有周期轨道与它各节点间的位移相同，故也全为常轨道。反之，常值轨道必须在所有集合中，故固定点集就是共同交集。
 
 </div>
 
 <div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
 
-对两轨道的第 $i$ 步，利用第168章加强法锥比较于平移后的同一凸体 $C_i$，得到
+对两轨道的第 $i$ 步，利用第168章加强型法锥配对不等式于平移后的同一凸体 $C_i$，得到
 
 $$
 \langle a_i,x_i-p_i\rangle\ge2\|a_i\|\delta_C(d_i),\quad
@@ -9614,14 +9614,14 @@ $$
 
 <div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
 
-由于有限个距离函数连续、$C_0$ 紧，$\Delta_h$ 的最小值达到，且值为零当且仅当有共同交集元素。任一轨道 $x_i\in C_i$，所以 $\operatorname{dist}(x_0,C_i)\le\|x_i-x_0\|\le\sum_{j\le i}\|a_j\|\le L_x$。取最大再用 $\Delta_h$ 的最小值性质得到 $L_x\ge\Delta_h$。若轨道周期，相同位移可沿两个方向各自上界，最短弧长不超过总长度的一半，故 $L_p\ge2\Delta_h$。当 $\delta_C(s)\ge\beta s^2$，解答3的距离式给 $d_{i-1}^2\ge(1+4\beta\|b_i\|)d_i^2$，相乘得
+由于有限个距离函数连续、$C_0$ 紧，$\Delta_h$ 的最小值达到，且值为零当且仅当有共同交集元素。任一轨道 $x_i\in C_i$，故 $\operatorname{dist}(x_0,C_i)\le\|x_i-x_0\|\le\sum_{j\le i}\|a_j\|\le L_x$。取最大值再应用 $\Delta_h$ 的极小值的定义得到 $L_x\ge\Delta_h$。若轨道周期，相同位移可沿两个方向各自上界，最短弧长不超过总长度的一半，故 $L_p\ge2\Delta_h$。当 $\delta_C(s)\ge\beta s^2$，解答3的距离估计给出 $d_{i-1}^2\ge(1+4\beta\|b_i\|)d_i^2$，相乘得
 
 $$
 d_N\le d_0[\prod_i(1+4\beta\|b_i\|)]^{-1/2}
 \le d_0(1+4\beta L_p)^{-1/2}.
 $$
 
-对参考轨道任意（不必周期），仍有 $L_p\ge\Delta_h$，故 $\|\mathcal P_hx-\mathcal P_hp\|\le(1+4\beta\Delta_h)^{-1/2}\|x-p\|$。在 $\Delta_h>0$ 时为统一收缩；对周期参考还可使用较强的 $L_p\ge2\Delta_h$。
+对参考轨道任意（不必周期），仍有 $L_p\ge\Delta_h$，故 $\|\mathcal P_hx-\mathcal P_hp\|\le(1+4\beta\Delta_h)^{-1/2}\|x-p\|$。在 $\Delta_h>0$ 时为一致收缩；对周期参考还可使用较强的 $L_p\ge2\Delta_h$。
 
 </div>
 
@@ -9636,7 +9636,7 @@ z_{k+1}^{-\alpha}-z_k^{-\alpha}
 \ge \alpha A 2^{-1-\alpha}.
 $$
 
-若 $z_{k+1}<z_k/2$，差严格大于 $(2^\alpha-1)z_k^{-\alpha}$，由 $z_k\le z_0$ 又不小于 $(2^\alpha-1)z_0^{-\alpha}$。取两下界较小值 $c_*>0$，逐圈求和得 $z_k^{-\alpha}\ge z_0^{-\alpha}+kc_*$。开平方得距离 $\le(z_0^{-\alpha}+kc_*)^{-1/(2\alpha)}=O(k^{-1/(p-2)})$。圈内距离不超过相应起点距离，所以也受同一界控制。
+若 $z_{k+1}<z_k/2$，差严格大于 $(2^\alpha-1)z_k^{-\alpha}$，由 $z_k\le z_0$ 又不小于 $(2^\alpha-1)z_0^{-\alpha}$。取两下界较小值 $c_*>0$，逐周期求和得 $z_k^{-\alpha}\ge z_0^{-\alpha}+kc_*$。开平方得距离 $\le(z_0^{-\alpha}+kc_*)^{-1/(2\alpha)}=O(k^{-1/(p-2)})$。周期内距离不超过相应起点距离，故也受同一界控制。
 
 </div>
 
@@ -9651,7 +9651,7 @@ $$
 \le2\|a_j-a\|+e_{h_j}\to0 .
 $$
 
-故聚点为连续固定点。若连续固定点唯一 $a_*$，全部选取的离散固定点必须趋于它，否则从有正下界偏差的子列取聚点矛盾。再对同一固定网格从 $a_j$ 的连续轨道使用一圈误差，并对连续轨道应用初值非扩张性，即
+故聚点为连续固定点。若连续固定点唯一 $a_*$，任取离散固定点所成的序列均收敛于它，否则从有正下界偏差的子列取聚点矛盾。再对同一固定网格从 $a_j$ 的连续轨道使用单周期误差，并对连续轨道应用初值非扩张性，即
 $\sup_t\|u_{h_j}(t;a_j)-u(t;a_*)\|\le e_{h_j}+\|a_j-a_*\|\to0$。
 
 </div>
@@ -9664,7 +9664,7 @@ $\sup_t\|u_{h_j}(t;a_j)-u(t;a_*)\|\le e_{h_j}+\|a_j-a_*\|\to0$。
 
 <div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
 
-第3节条件下两种一圈映射均收缩（离散需 $h<\Delta$），所以各有唯一不动点。利用固定点方程并加减 $P(a_h)$，
+第3节条件下两种单周期映射均收缩（离散需 $h<\Delta$），故各有唯一不动点。利用固定点方程并加减 $P(a_h)$，
 
 $$
 \|a_h-a_*\|=\|P_h(a_h)-P(a_*)\|\le e_h+q\|a_h-a_*\|,
@@ -9676,7 +9676,7 @@ $$
 \|y_k-x_k\|\le q^k\|y_0-x_0\|+(1-q^k)e_h/(1-q).
 $$
 
-相同起点时所有圈末误差不超过 $e_h/(1-q)$，圈内加 $e_h$ 即得整时间一致界。正几何间隙和二次内缩确保 $q<1$，从而可以几何求和；若仅知非扩张（$q=1$），这一递推至多给 $k e_h$ 的累加误差，不能用于无限时间一致界。
+相同起点时所有周期末误差不超过 $e_h/(1-q)$，周期内加 $e_h$ 即得整时间一致界。严格正的几何间隙和二次内缩确保 $q<1$，从而可以几何求和；若仅知非扩张（$q=1$），这一递推至多得 $k e_h$ 的累加误差，不能用于无限时间一致界。
 
 </div>
 
@@ -9718,7 +9718,7 @@ $$
 \tfrac12\sum_i\|\Delta v_i\|^2\le2hV_r\to0 .
 $$
 
-由解答4的周期功式，离散支持函数耗散趋于连续周期功；第163章连续功式再给其等于 $\int_0^T\sigma_C(u_p')dt$。对球 $C=a\overline B$，支持函数为 $a\|\cdot\|$，除以 $a>0$ 就得到离散周期 play 路径长度 $\sum_i\|\Delta u_i\|\to\int_0^T\|u_p'\|dt$。这是借功账本得到的总变差收敛，并非只凭一致函数收敛得到。
+由解答4的周期功式，离散支持函数耗散趋于连续周期功；第163章连续功式再给其等于 $\int_0^T\sigma_C(u_p')dt$。对球 $C=a\overline B$，支持函数为 $a\|\cdot\|$，除以 $a>0$ 就得到离散周期 play 路径长度 $\sum_i\|\Delta u_i\|\to\int_0^T\|u_p'\|dt$。这是借功平衡式得到的总变差收敛，并非只凭一致函数收敛得到。
 
 </div>
 
@@ -9727,13 +9727,13 @@ $$
 
 <div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
 
-对任一可行初值 $a\in D(0)$，解满足 $u(t)\in D(t)$，于是 $\operatorname{dist}(a,D(t))\le\|u(t)-a\|\le\int_0^T\|u'\|$。取时间最大后再用 $\Delta$ 的定义，得到任意一圈长度至少 $\Delta$。对于两解，由第168章的中点内缩法锥配对和 play、stop 距离相等，得到 $(d^2)'\le-4\beta d^p(\|u_a'\|+\|u_b'\|)$，因此 $d$ 非增。积分中用 $d(t)\ge d_1$，并仅保留第一条解的长度，得
+对任一可行初值 $a\in D(0)$，解满足 $u(t)\in D(t)$，于是 $\operatorname{dist}(a,D(t))\le\|u(t)-a\|\le\int_0^T\|u'\|$。对时间取最大值后再用 $\Delta$ 的定义，得到任意单周期长度至少 $\Delta$。对于两解，由第168章的中点内缩法锥配对和 play、stop 距离相等，得到 $(d^2)'\le-4\beta d^p(\|u_a'\|+\|u_b'\|)$，因此 $d$ 非增。积分中用 $d(t)\ge d_1$，并仅保留第一条解的长度，得
 
 $$
 d_0^2-d_1^2\ge4\beta d_1^p\int_0^T\|u_a'\|dt\ge4\beta\Delta d_1^p=A d_1^p.
 $$
 
-因为 $a,b$ 任意，上式是全初值一圈约束，而不仅是到周期解的距离估计。
+因为 $a,b$ 任意，上式是任意初值的单周期收缩估计，而不仅是到周期解的距离估计。
 
 </div>
 
@@ -9745,32 +9745,32 @@ $$
 
 <div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
 
-由一圈偏差 $e$ 和收缩，$d_{k+1}\le\Phi(d_k)+e$。记 $R=(e/c)^{1/(p-1)}$，若 $R\ge D$ 则 $d_k\le D$ 已保证；否则 $d_k\le R$ 时由单调性 $d_{k+1}\le\Phi(R)+e=R$，若 $d_k>R$ 则 $e<cd_k^{p-1}$，所以 $d_{k+1}\le d_k$。从而总距离不超过 $\max(d_0,R)$。置 $w_k=(d_k-R)_+$，若 $w_k=0$ 则下一步仍0；若 $w_k>0$，超可加幂函数给
+由单周期偏差 $e$ 和收缩，$d_{k+1}\le\Phi(d_k)+e$。记 $R=(e/c)^{1/(p-1)}$，若 $R\ge D$ 则 $d_k\le D$ 已保证；否则 $d_k\le R$ 时由单调性 $d_{k+1}\le\Phi(R)+e=R$，若 $d_k>R$ 则 $e<cd_k^{p-1}$，故 $d_{k+1}\le d_k$。从而总距离不超过 $\max(d_0,R)$。置 $w_k=(d_k-R)_+$，若 $w_k=0$ 则下一步仍为零；若 $w_k>0$，超可加幂函数给
 
 $$
 d_{k+1}-R\le w_k-c[(R+w_k)^{p-1}-R^{p-1}]
 \le w_k-cw_k^{p-1}.
 $$
 
-后者非负因为 $cw_k^{p-2}\le1/(p-1)<1$，故亦界 $w_{k+1}$。设 $\nu=p-2$，当两步超额都为正，取负幂并用凸函数 $(1-z)^{-\nu}$ 在0处切线下界，得 $w_{k+1}^{-\nu}\ge w_k^{-\nu}+\nu c$。逐步求和即 $w_k\le(w_0^{-\nu}+\nu ck)^{-1/\nu}$；若某步降为0，则以后恒为0，仍满足该界。$w_0=0$ 单独处理，无须对0取负幂。
+后者非负因为 $cw_k^{p-2}\le1/(p-1)<1$，故亦界 $w_{k+1}$。设 $\nu=p-2$，当两步超额都为正，取负幂并用凸函数 $(1-z)^{-\nu}$ 在0处切线下界，得 $w_{k+1}^{-\nu}\ge w_k^{-\nu}+\nu c$。逐步求和即 $w_k\le(w_0^{-\nu}+\nu ck)^{-1/\nu}$；若某步降为0，则此后恒为零，仍满足该界。$w_0=0$ 单独处理，无须对0取负幂。
 
 </div>
 
 <div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
 
-由第170章，$P_h$ 与 $P$ 一圈一致差不超过 $e_h=\sqrt{8V_r h}+h$。连续轨道与重复追赶轨道的圈末点都在 $D(0)$；以相同初值应用解答3，得所有圈末差 $\le R_{e_h}=(e_h/c)^{1/(p-1)}$。对圈内任意时刻，先用连续初值非扩张性比较两个圈起点，再用同初值追赶一致误差 $e_h$，故任意时刻误差 $\le R_{e_h}+e_h=O(h^{1/[2(p-1)]})$。连续周期点 $a_*$ 唯一；离散任一固定点 $a_h$ 存在性由 Brouwer，令 $d=\|a_h-a_*\|$，由两固定点等式，
+由第170章，$P_h$ 与 $P$ 单周期一致差不超过 $e_h=\sqrt{8V_r h}+h$。连续轨道与重复追赶轨道的周期末点都在 $D(0)$；以相同初值应用解答3，得所有周期末差 $\le R_{e_h}=(e_h/c)^{1/(p-1)}$。对周期内任意时刻，先用连续初值非扩张性比较两个周期起点，再用同初值追赶一致误差 $e_h$，故任意时刻误差 $\le R_{e_h}+e_h=O(h^{1/[2(p-1)]})$。连续周期点 $a_*$ 唯一；离散任一固定点 $a_h$ 存在性由 Brouwer，令 $d=\|a_h-a_*\|$，由两固定点等式，
 
 $$
 d\le e_h+\|P(a_h)-P(a_*)\|\le e_h+d-c d^{p-1},
 $$
 
-故 $d\le R_{e_h}$。这只需存在并取任意离散固定点，不要求其先验唯一性。如果再用第170章细网格保持正几何间隙，则离散固定点唯一，与所求误差率相容。
+故 $d\le R_{e_h}$。这只需存在并取任意离散固定点，不要求其先验唯一性。如果再用第170章细网格保持严格正的几何间隙，则离散固定点唯一，与所求误差率相容。
 
 </div>
 
 <div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
 
-同一输入下 stop 节点差等于 play 节点差的相反数，因此周期点误差界给 $\max_i\|v_i-v_p(t_i)\|\le R_{e_h}+e_h$。由 $v_p=r-u_p$ 与 $u_p$ 的速度控制，相邻区间内 $\|v_p(t_i)-v_p(t)\|\le2h$。把输入功差写为各区间 $\int\langle v_i-v_p(t),r'(t)\rangle$，其模不超过 $V_r(R_{e_h}+e_h+2h)$。而 $\|\Delta v_i\|\le2\|\Delta r_i\|$ 使数值余项 $\frac12\sum_i\|\Delta v_i\|^2\le2hV_r$。离散周期功等于离散支持函数耗散加该余项，连续周期功恰为连续支持函数耗散，所以耗散差界 $V_r(R_{e_h}+e_h+4h)$，渐近阶 $O(h^{1/[2(p-1)]})$。一般一致收敛不蕴含总变差收敛（例如高频小振幅振荡），所以不能省略功账本及数值余项估计。
+同一输入下 stop 节点差等于 play 节点差的相反数，因此周期点误差界得 $\max_i\|v_i-v_p(t_i)\|\le R_{e_h}+e_h$。由 $v_p=r-u_p$ 与 $u_p$ 的速度控制，相邻区间内 $\|v_p(t_i)-v_p(t)\|\le2h$。把输入功差写为各区间 $\int\langle v_i-v_p(t),r'(t)\rangle$，其绝对值不超过 $V_r(R_{e_h}+e_h+2h)$。而 $\|\Delta v_i\|\le2\|\Delta r_i\|$ 使数值余项 $\frac12\sum_i\|\Delta v_i\|^2\le2hV_r$。离散周期功等于离散支持函数耗散加该余项，连续周期功恰为连续支持函数耗散，故耗散差界 $V_r(R_{e_h}+e_h+4h)$，渐近阶 $O(h^{1/[2(p-1)]})$。一般一致收敛不蕴含总变差收敛（例如高频小振幅振荡），故不能省略功平衡式及数值余项估计。
 
 </div>
 
@@ -9778,7 +9778,7 @@ $$
 
 <div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
 
-因 $v=r-u$，原扫掠方程的法向量 $u'=r'-v'$ 属于 $N_C(v)$，两输入止动状态均在同一固定 $C$ 上。令 $z=v-\widetilde v$，$w=r-r(0)-\widetilde r+\widetilde r(0)$，法锥单调性给 $\langle z,u'-\widetilde u'\rangle\ge0$，所以 $\frac12(\|z\|^2)'\le\langle z,w'\rangle$。令 $z_\epsilon=(\|z\|^2+\epsilon^2)^{1/2}$，有 $z_\epsilon'\le\|z\|\|w'\|/z_\epsilon\le\|w'\|$，积分后 $\epsilon\downarrow0$ 得距离上界 $\|z(0)\|+\int_0^t\|r'-\widetilde r'\|$。因为固定域方程只使用输入导数，任一输入添加常向量不改变 stop 解；锚定差恰忽略这一不相关平移，而且周期输入使 $w(0)=w(T)=0$，便于下一题分部积分。
+因 $v=r-u$，原扫掠方程的法向量 $u'=r'-v'$ 属于 $N_C(v)$，两输入的 stop 状态均在同一固定 $C$ 上。令 $z=v-\widetilde v$，$w=r-r(0)-\widetilde r+\widetilde r(0)$，由法锥的单调性得 $\langle z,u'-\widetilde u'\rangle\ge0$，故 $\frac12(\|z\|^2)'\le\langle z,w'\rangle$。令 $z_\epsilon=(\|z\|^2+\epsilon^2)^{1/2}$，有 $z_\epsilon'\le\|z\|\|w'\|/z_\epsilon\le\|w'\|$，积分后 $\epsilon\downarrow0$ 得距离上界 $\|z(0)\|+\int_0^t\|r'-\widetilde r'\|$。因为固定域方程只使用输入导数，任一输入添加常向量不改变 stop 解；锚定差消除这一不影响模型的常量平移，而且周期输入使 $w(0)=w(T)=0$，便于下一题分部积分。
 
 </div>
 
@@ -9791,7 +9791,7 @@ $$
 \le\langle z(t),w(t)\rangle-\int_0^t\langle z',w\rangle ds .
 $$
 
-两个 stop 皆在 $C$，所以 $\|z(t)\|\le D$。又 $\|v'\|\le\|r'\|+\|u'\|\le2\|r'\|$，同理另一轨道，故 $\int_0^T\|z'\|\le2(V+\widetilde V)$。代 $\|w\|_\infty=\delta$ 得全时刻平方界 $\|z(t)\|^2\le\|z(0)\|^2+2\delta[D+2(V+\widetilde V)]$。在 $t=T$ 有 $w(T)=0$，故末端项消失，得到 $\|z(T)\|^2\le\|z(0)\|^2+4\delta(V+\widetilde V)$。同初值时取平方根，再与解答1的速度差 $\zeta$ 取最小，得到一圈误差证书 $e$ 及路径证书 $e_{\rm path}$。
+两个 stop 皆在 $C$，故 $\|z(t)\|\le D$。又 $\|v'\|\le\|r'\|+\|u'\|\le2\|r'\|$，同理另一轨道，故 $\int_0^T\|z'\|\le2(V+\widetilde V)$。代 $\|w\|_\infty=\delta$ 得全时刻平方界 $\|z(t)\|^2\le\|z(0)\|^2+2\delta[D+2(V+\widetilde V)]$。在 $t=T$ 有 $w(T)=0$，故末端项消失，得到 $\|z(T)\|^2\le\|z(0)\|^2+4\delta(V+\widetilde V)$。同初值时取平方根，再与解答1的速度差 $\zeta$ 取最小，得到单周期误差估计 $e$ 及路径证书 $e_{\rm path}$。
 
 </div>
 
@@ -9811,7 +9811,7 @@ $$
 
 <div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
 
-第171章的 play 一圈收缩通过 $a\mapsto r(0)-a$ 的等距变换给 stop 映射的同一非线性收缩。由解答2，若基准和扰动圈末状态相距 $d_k$，下一步差 $\le e+d_k-cd_k^{p-1}$；同初值时第171章的不变区域结果给 $d_k\le R=(e/c)^{1/(p-1)}$。圈内比较时先以同一基准输入比较两起点，得非扩张界 $d_k$，再以相同初值比较输入，得 $e_{\rm path}$，故全时间界 $R+e_{\rm path}$。对周期固定点，令 $d$ 为初值差，固定点等式直接给 $d\le e+d-cd^{p-1}$，因此同样 $d\le R$，不需扰动固定点先验唯一性；整圈路径同上。若 $\zeta\to0$，$e,e_{\rm path}\le\zeta$，得到 $O(\zeta^{1/(p-1)})$；若只知 $\delta\to0$ 且变差有界，则两误差证书为 $O(\sqrt\delta)$，得到 $O(\delta^{1/[2(p-1)]})$。二次内缩直接改用 $q<1$ 的线性收缩递推 $d_{k+1}\le qd_k+e$，从相同初值误差至多 $e/(1-q)$，周期固定点差同样。相应路径阶为 $O(\zeta)$ 或 $O(\sqrt\delta)$。
+第171章的 play 单周期收缩通过 $a\mapsto r(0)-a$ 的等距变换给 stop 映射的同一非线性收缩。由解答2，若基准和扰动周期末状态相距 $d_k$，下一步差 $\le e+d_k-cd_k^{p-1}$；同初值时第171章的不变区域结果得 $d_k\le R=(e/c)^{1/(p-1)}$。周期内比较时先以同一基准输入比较两起点，得非扩张界 $d_k$，再以相同初值比较输入，得 $e_{\rm path}$，故全时间界 $R+e_{\rm path}$。对周期固定点，令 $d$ 为初值差，固定点等式直接得 $d\le e+d-cd^{p-1}$，因此同样 $d\le R$，不需扰动固定点先验唯一性；整个周期路径同上。若 $\zeta\to0$，$e,e_{\rm path}\le\zeta$，得到 $O(\zeta^{1/(p-1)})$；若只知 $\delta\to0$ 且变差有界，则两误差估计为 $O(\sqrt\delta)$，得到 $O(\delta^{1/[2(p-1)]})$。二次内缩直接改用 $q<1$ 的线性收缩递推 $d_{k+1}\le qd_k+e$，从相同初值误差至多 $e/(1-q)$，周期固定点差同样。相应路径阶为 $O(\zeta)$ 或 $O(\sqrt\delta)$。
 
 </div>
 
@@ -9824,7 +9824,7 @@ W-\widetilde W=\int\langle v_p-\widetilde v_p,r'\rangle+
 \int\langle\widetilde v_p,w'\rangle.
 $$
 
-第一项的模不超过 $V\|v_p-\widetilde v_p\|_\infty$。第二项直接估计 $\le C_{\max}\zeta$；也可因 $w(0)=w(T)=0$ 分部积分，将其写为 $-\int\langle\widetilde v_p',w\rangle$，再由 $\int\|\widetilde v_p'\|\le2\widetilde V$ 得模不超过 $2\widetilde V\delta$。取较小者即所需功差估计。若基准正间隙不退化、凸集幂型或二次内缩条件固定、扰动输入 $\delta\to0$ 且两变差均有统一上界，则解答4给周期路径误差趋0，两功差上界亦趋0，故耗散收敛；不必要求 $\zeta\to0$。在 $\Delta_r\to0$ 时则现有收缩常数可能失效，不能不加分析地保持这项定量结论。
+第一项的绝对值不超过 $V\|v_p-\widetilde v_p\|_\infty$。第二项直接估计 $\le C_{\max}\zeta$；也可因 $w(0)=w(T)=0$ 分部积分，将其写为 $-\int\langle\widetilde v_p',w\rangle$，再由 $\int\|\widetilde v_p'\|\le2\widetilde V$ 得其绝对值不超过 $2\widetilde V\delta$。取较小者即所需功差估计。若基准正间隙不退化、凸集幂型或二次内缩条件固定、扰动输入 $\delta\to0$ 且两变差均有统一上界，则解答4给周期路径误差趋于零，两功差上界亦趋于零，故耗散收敛；不必要求 $\zeta\to0$。在 $\Delta_r\to0$ 时则现有收缩常数可能失效，不能未经进一步论证直接保持这项定量结论。
 
 </div>
 
@@ -9838,7 +9838,7 @@ $$
 
 <div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
 
-令 $D=\|z_*-a\|$。解答1给 $\|z_\varepsilon-a\|\le D$，且 $w_\varepsilon=\varepsilon(a-z_\varepsilon)\in A z_\varepsilon$，$\|w_\varepsilon\|\le\varepsilon D$。任取趋零正序列，从有界路径点中抽弱收敛子列 $z_{\varepsilon_j}\rightharpoonup z$；图元素强趋零。对任意 $(y,v)\in\operatorname{gra}A$ 有 $\langle w_{\varepsilon_j}-v,z_{\varepsilon_j}-y\rangle\ge0$。含 $w_{\varepsilon_j}$ 的内积由有界性趋0，固定 $v$ 的内积由弱收敛取极限，得 $\langle -v,z-y\rangle\ge0$。因此 $(z,0)$ 与整张图单调相容，由极大性知 $z\in Z$。同时弱下半连续给 $\|z-a\|\le\liminf_j\|z_{\varepsilon_j}-a\|\le D$，投影唯一性给 $z=z_*$。这时 $\|z_{\varepsilon_j}-a\|\to D$，由解答1的平方不等式知 $\|z_{\varepsilon_j}-z_*\|^2\to0$。若全路径不强收敛，就有趋零序列其距离有统一严格正下界，但上述抽取可使其中子列强趋 $z_*$，矛盾。故完整路径强选择指定最近点。
+令 $D=\|z_*-a\|$。解答1得 $\|z_\varepsilon-a\|\le D$，且 $w_\varepsilon=\varepsilon(a-z_\varepsilon)\in A z_\varepsilon$，$\|w_\varepsilon\|\le\varepsilon D$。任取趋于零正序列，从有界路径点中选取弱收敛子列 $z_{\varepsilon_j}\rightharpoonup z$；图元素强趋于零。对任意 $(y,v)\in\operatorname{gra}A$ 有 $\langle w_{\varepsilon_j}-v,z_{\varepsilon_j}-y\rangle\ge0$。含 $w_{\varepsilon_j}$ 的内积由有界性趋于零，固定 $v$ 的内积由弱收敛取极限，得 $\langle -v,z-y\rangle\ge0$。因此 $(z,0)$ 与整张图单调相容，由极大性知 $z\in Z$。同时弱下半连续得 $\|z-a\|\le\liminf_j\|z_{\varepsilon_j}-a\|\le D$，投影唯一性得 $z=z_*$。此时 $\|z_{\varepsilon_j}-a\|\to D$，由解答1的平方不等式知 $\|z_{\varepsilon_j}-z_*\|^2\to0$。若全路径不强收敛，就有趋于零序列其距离存在一致正下界，但上述抽取可使其中子列强趋 $z_*$，矛盾。故完整路径强收敛选择指定最近点。
 
 </div>
 
@@ -9882,7 +9882,7 @@ $$
 (z_\varepsilon)_i=\frac{\varepsilon}{\mu_i+\varepsilon}a_i.
 $$
 
-当 $\mu_i=0$ 时坐标始终为 $a_i$，当 $\mu_i>0$ 时趋0。故强极限恰为 $a$ 到 $\ker B=Z$ 的正交投影。若有正特征值且最小正特征值为 $\mu_+$，则 $\|z_\varepsilon-P_Za\|\le (\varepsilon/\mu_+)\|a-P_Za\|$；若全为零，路径恒为锚点。这里即使零点集合不唯一，特殊线性结构也给出线性正则化速率。
+当 $\mu_i=0$ 时坐标始终为 $a_i$，当 $\mu_i>0$ 时趋于零。故强极限恰为 $a$ 到 $\ker B=Z$ 的正交投影。若有正特征值且最小正特征值为 $\mu_+$，则 $\|z_\varepsilon-P_Za\|\le (\varepsilon/\mu_+)\|a-P_Za\|$；若全为零，路径恒等于锚点。这里即使零点集合不唯一，特殊线性结构也给出线性正则化速率。
 
 </div>
 
@@ -9917,7 +9917,7 @@ e_{k+1}\le\|x_{k+1}-y\|+\|y-z_k\|+\|z_k-z_{k+1}\|
 \le \tau_k q_k\rho_k+q_ke_k+d_k.
 $$
 
-令 $\alpha_k=1-q_k$，$b_k=\tau_k q_k\rho_k+d_k$。在 $\sum\alpha_k=\infty$、$d_k/\alpha_k\to0$ 和 $\rho_k/\varepsilon_k\to0$ 时，因 $\tau_k q_k/\alpha_k=1/\varepsilon_k$，有 $b_k/\alpha_k\to0$。任意 $\eta>0$，充分大的 $k$ 满足 $(e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+$。连乘趋0，所以 $\limsup e_k\le\eta$；令 $\eta\downarrow0$，得 $e_k\to0$。又 $\varepsilon_k\to0$ 时 $z_k\to z_*$，三角不等式完成强选择证明。
+令 $\alpha_k=1-q_k$，$b_k=\tau_k q_k\rho_k+d_k$。在 $\sum\alpha_k=\infty$、$d_k/\alpha_k\to0$ 和 $\rho_k/\varepsilon_k\to0$ 时，因 $\tau_k q_k/\alpha_k=1/\varepsilon_k$，有 $b_k/\alpha_k\to0$。任意 $\eta>0$，充分大的 $k$ 满足 $(e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+$。乘积收敛至零，故 $\limsup e_k\le\eta$；令 $\eta\downarrow0$，得 $e_k\to0$。又 $\varepsilon_k\to0$ 时 $z_k\to z_*$，三角不等式完成强收敛选择证明。
 
 </div>
 
@@ -9930,7 +9930,7 @@ $$
 \ge\frac{\tau_{\min}\varepsilon_0}{1+\tau_{\max}\varepsilon_0}(k+1)^{-r}.
 $$
 
-$0<r<1$ 保证下界级数发散。利用 $t\mapsto(1+t)^{-r}$ 在 $t\ge0$ 的导数模至多 $r$，相邻参数相对差 $\le r/(k+1)$，所以 $d_k/(1-q_k)=O((k+1)^{r-1})$。若 $\rho_k=O((k+1)^{-1})$，残差比例亦趋零，且递推的总扰动不超过 $C/(k+1)$，因 $\tau_kq_k\le\tau_{\max}$。记上述收缩下界常数为 $c$，则 $e_{k+1}\le(1-c(k+1)^{-r})e_k+C/(k+1)$。取 $K$ 大使 $(1-r)(k+1)^{r-1}\le c/2$ 对 $k\ge K$ 成立，再取 $M\ge2C/c$ 且 $e_K\le M(K+1)^{r-1}$。若归纳假设 $e_k\le M(k+1)^{r-1}$，递推至少减少 $(cM-C)/(k+1)\ge cM/[2(k+1)]$；候选上界的下一步减少量至多 $M(1-r)(k+1)^{r-2}\le cM/[2(k+1)]$。因此 $e_{k+1}\le M(k+2)^{r-1}$。有限起始部分不影响渐近界，得所求 $O((k+1)^{r-1})$。
+$0<r<1$ 保证下界级数发散。利用 $t\mapsto(1+t)^{-r}$ 在 $t\ge0$ 的导数模至多 $r$，相邻参数相对差 $\le r/(k+1)$，故 $d_k/(1-q_k)=O((k+1)^{r-1})$。若 $\rho_k=O((k+1)^{-1})$，相对残差亦趋于零，且递推的总扰动不超过 $C/(k+1)$，因 $\tau_kq_k\le\tau_{\max}$。记上述收缩下界常数为 $c$，则 $e_{k+1}\le(1-c(k+1)^{-r})e_k+C/(k+1)$。取 $K$ 大使 $(1-r)(k+1)^{r-1}\le c/2$ 对 $k\ge K$ 成立，再取 $M\ge2C/c$ 且 $e_K\le M(K+1)^{r-1}$。若归纳假设 $e_k\le M(k+1)^{r-1}$，递推至少减少 $(cM-C)/(k+1)\ge cM/[2(k+1)]$；候选上界的下一步减少量至多 $M(1-r)(k+1)^{r-2}\le cM/[2(k+1)]$。因此 $e_{k+1}\le M(k+2)^{r-1}$。有限起始部分不影响渐近界，得所求 $O((k+1)^{r-1})$。
 
 </div>
 
@@ -9942,13 +9942,13 @@ $$
 x_\infty=a+(x_0-a)\exp\left(-\sum_{k=0}^{\infty}\log(1+2^{-k-1})\right).
 $$
 
-因级数有限，此值与 $a$ 不同。一般选择定理的累计收缩条件在这里失效。第二个例子取 $\tau_k=1,\varepsilon_k=(k+1)^{-1/2}$、$b\ne0$ 并令实际残差恰为 $\varepsilon_k b$。残差方程解给 $x_{k+1}-(a+b)=q_k[x_k-(a+b)]$。由 $1-q_k\ge (k+1)^{-1/2}/2$ 知连乘为0的极限，故 $x_\infty=a+b\ne a$。这里 $\|r_k\|\le\varepsilon_k|b|\to0$，但与正则化强度同比例，不能消除锚点偏移。
+因级数有限，此值与 $a$ 不同。一般选择定理的累计收缩条件在这里失效。第二个例子取 $\tau_k=1,\varepsilon_k=(k+1)^{-1/2}$、$b\ne0$ 并令实际残差恰为 $\varepsilon_k b$。残差方程解得 $x_{k+1}-(a+b)=q_k[x_k-(a+b)]$。由 $1-q_k\ge (k+1)^{-1/2}/2$ 知乘积极限为零，故 $x_\infty=a+b\ne a$。这里 $\|r_k\|\le\varepsilon_k|b|\to0$，但与正则化强度同比例，不能消除锚点偏移。
 
 </div>
 
 <div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
 
-局部误差界给静态偏差 $O(\sqrt{\varepsilon_k})$，而解答3给移动目标跟踪偏差 $O((k+1)^{r-1})$。三角不等式得 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$，慢项指数为 $\min(1-r,r/2)$。在 $0<r<1$ 内，两线段分别下降和上升，最优平衡为 $1-r=r/2$，即 $r=2/3$，所得上界 $O(k^{-1/3})$。若零点唯一，静态偏差为 $O(\varepsilon_k)$，慢项指数改为 $\min(1-r,r)$；在 $r=1/2$ 取得最大值 $1/2$。这是对已经证明的误差上界的指数平衡，不等于证明原问题存在匹配的最坏情形下界。
+局部误差界给静态偏差 $O(\sqrt{\varepsilon_k})$，而解答3给出移动目标跟踪偏差 $O((k+1)^{r-1})$。三角不等式得 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$，较慢衰减项的指数为 $\min(1-r,r/2)$。在 $0<r<1$ 内，两线段分别下降和上升，该上界的最佳指数平衡满足 $1-r=r/2$，即 $r=2/3$，所得上界 $O(k^{-1/3})$。若零点唯一，静态偏差为 $O(\varepsilon_k)$，较慢衰减项的指数改为 $\min(1-r,r)$；在 $r=1/2$ 取得最大值 $1/2$。这是对已经证明的误差上界的指数平衡，不等于证明原问题存在匹配的最坏情形下界。
 
 </div>
 
