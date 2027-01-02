@@ -586,32 +586,32 @@
     {
       "id": "transport-entropy-linearization-poincare-tensorization",
       "file": "115_transport_entropy_linearization_poincare_tensorization.md",
-      "title": "第一百一十五章 平方运输熵的线性化、Poincaré 不等式与张量化"
+      "title": "第一百一十五章　平方运输熵不等式的线性化与 Poincaré 不等式的张量化"
     },
     {
       "id": "poincare-exponential-and-two-level-concentration",
       "file": "116_poincare_exponential_and_two_level_concentration.md",
-      "title": "第一百一十六章 Poincaré 谱隙的指数集中与乘积两级尾界"
+      "title": "第一百一十六章　Poincaré 不等式蕴含的两级集中不等式"
     },
     {
       "id": "one-dimensional-weighted-hardy-poincare-muckenhoupt",
       "file": "117_one_dimensional_weighted_hardy_poincare_muckenhoupt.md",
-      "title": "第一百一十七章 一维加权 Hardy 不等式与 Poincaré 的 Muckenhoupt 判据"
+      "title": "第一百一十七章　一维加权 Hardy 不等式与 Poincaré 不等式的 Muckenhoupt 判据"
     },
     {
       "id": "log-concave-hazard-cheeger-poincare-tail-examples",
       "file": "118_log_concave_hazard_cheeger_poincare_tail_examples.md",
-      "title": "第一百一十八章 对数凹概率的风险率、Cheeger 常数与典型尾部的谱隙"
+      "title": "第一百一十八章　一维对数凹测度的风险率、Cheeger 不等式与谱隙"
     },
     {
       "id": "weighted-log-sobolev-hardy-tail-criterion",
       "file": "119_weighted_log_sobolev_hardy_tail_criterion.md",
-      "title": "第一百一十九章 一维加权对数 Sobolev 不等式的尾部 Hardy 判据"
+      "title": "第一百一十九章　一维加权对数 Sobolev 不等式的 Hardy 判据"
     },
     {
       "id": "weighted-log-sobolev-stretched-exponential-threshold",
       "file": "120_weighted_log_sobolev_stretched_exponential_threshold.md",
-      "title": "第一百二十章 拉伸指数密度的加权对数 Sobolev 阈值与尾部集中"
+      "title": "第一百二十章　加权对数 Sobolev 不等式的临界权重及内在度量集中"
     },
     {
       "id": "weak-poincare-truncated-hardy-heavy-tail",
