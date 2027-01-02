@@ -4,7 +4,7 @@
 
 ## 155.1 余链复形与商空间
 
-设有有限个实或复向量空间 $C^0,\ldots,C^m$，其中 $m\ge0$，以及线性映射
+设 $C^0,\ldots,C^m$（$m\ge0$）是同一数域 $\mathbb R$ 或 $\mathbb C$ 上的有限维向量空间，并给定线性映射
 $$
 D_i:C^i\longrightarrow C^{i+1}\qquad(0\le i<m)
 $$
