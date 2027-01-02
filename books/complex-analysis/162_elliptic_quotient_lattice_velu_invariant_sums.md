@@ -27,6 +27,8 @@ $$
 
 该构造满足商映射的因子分解性质。设 $\psi:E\to E'$ 为保原点全纯群同态且 $K\subset\ker\psi$，由第160章可写成 $\psi([z])=[cz]_{\Lambda'}$。由于对每个 $\lambda_K\in\Lambda_K$，有 $[\lambda_K]_\Lambda\in K$，故 $c\lambda_K\in\Lambda'$。因而映射 $\bar\psi:E_K\to E'$、$[z]_{\Lambda_K}\mapsto[cz]_{\Lambda'}$ 定义良好且全纯，并满足 $\psi=\bar\psi\varphi$。由 $\varphi$ 满射知此分解唯一。这就是有限子群商的泛性质。
 
+严格而言，$\Lambda_K$ 包含满秩格 $\Lambda$ 且为离散加法子群。因为其模 $\Lambda$ 仅有有限个陪集，可在 $\mathbb R^2$ 中取紧基本域，并由离散性知它本身亦为满秩格。两种格的基本域面积满足 $\operatorname{area}(\mathbb C/\Lambda_K)=\operatorname{area}(\mathbb C/\Lambda)/N$；这是第160章面积指数公式在恒等线性映射下的特例。
+
 ## 162.2 商格的 Weierstrass 函数有限求和
 
 记 $x(z)=\wp_\Lambda(z)$、$y(z)=\wp'_\Lambda(z)$。在 $K$ 中取每类的代表 $h$，零类取 0。则以下公式成立：
@@ -45,6 +47,8 @@ $$
 $$
 
 改变平移代表不影响结果，因为 $x,y$ 均以 $\Lambda$ 为周期。上述两式是复环面上的 Vélu 型坐标求和恒等式；商同源的仿射坐标由 $z$ 的这两个函数表示。对于核中的点，目标位于无穷远点，等式按亚纯意义理解。
+
+在求和表达中，取 $h$ 与其相反格类 $-h$ 配对，并使用 $x$ 的偶性，知 $X$ 关于 $z$ 为偶函数；这也与其商格 Weierstrass 函数的识别一致。各常数项的减去只校正零点处的 Laurent 常数项，不改变极点集合或周期。
 
 ## 162.3 商格不变量的有限修正
 
@@ -86,7 +90,9 @@ G_3&=g_3+\sum_{h\ne0}\big(140x(h)^3-21g_2x(h)-14g_3\big).
 \end{aligned}
 $$
 
-这些公式采用 $y=\wp'$、三次右侧首项 $4x^3$ 的规范。若改用 $Y=y/2$ 的其他椭圆曲线方程，系数表达也应相应换算，不能直接混用。
+这些公式采用 $y=\wp'$、三次右侧首项 $4x^3$ 的规范。若源、目标分别改用 $\widetilde y=y/2$、$\widetilde Y=Y/2$ 的 Weierstrass 方程，系数表达也应相应换算，不能直接混用。
+
+特别地，若改用 $\widetilde y=y/2$、$\widetilde Y=Y/2$，两条曲线方程分别为 $\widetilde y^2=x^3-(g_2/4)x-g_3/4$ 与 $\widetilde Y^2=X^3-(G_2/4)X-G_3/4$。本文所有不变量仍指原 $y=\wp'$ 的规范，采用另一坐标时须同时按此进行系数换算。
 
 ## 162.4 商映射的有理表达与导数
 
