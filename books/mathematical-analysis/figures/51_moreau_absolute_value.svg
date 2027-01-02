@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="385" viewBox="0 0 720 385" role="img" aria-labelledby="title desc">
+<title id="title">绝对值函数的 Moreau 包络与近端分解</title>
+<desc id="desc">参数 lambda 等于一。左图绝对值函数与其包络相比，包络在绝对值小于等于一时是平方除以二，在外部是绝对值减二分之一。右图近端映射 P 是软阈值函数，残差 r 是将输入截断在负一和一之间的函数，且 x=P+r；r 就是包络导数。</desc>
+<rect width="720" height="385" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="14" fill="#263548">
+<text x="360" y="26" text-anchor="middle" font-size="18" font-weight="600">绝对值函数的 Moreau 包络（λ = 1）</text>
+<text x="190" y="53" text-anchor="middle" font-weight="600">原函数与包络</text>
+<text x="527" y="53" text-anchor="middle" font-weight="600">近端映射与包络导数</text>
+<g stroke="#e2e7ee" stroke-width="1.2">
+<path d="M50 94H330 M50 194H330 M120 78V294 M260 78V294"/>
+<path d="M397 135H657 M397 255H657 M462 75V315 M592 75V315"/>
+</g>
+<g fill="none" stroke="#263548" stroke-width="1.5"><path d="M50 294H338 M190 294V75"/><path d="M390 195H668 M527 315V68"/></g>
+<path d="M50 94L190 294L330 94" fill="none" stroke="#8296a9" stroke-width="2.6" stroke-dasharray="7 4"/>
+<path d="M50 144L120 244Q190 344 260 244L330 144" fill="none" stroke="#16766f" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="120" cy="244" r="4" fill="#16766f" stroke="white"/>
+<circle cx="260" cy="244" r="4" fill="#16766f" stroke="white"/>
+<g text-anchor="middle"><text x="50" y="316">−2</text><text x="120" y="316">−1</text><text x="190" y="316">0</text><text x="260" y="316">1</text><text x="330" y="316">2</text></g>
+<g text-anchor="end"><text x="44" y="99">2</text><text x="44" y="199">1</text></g>
+<text x="342" y="298">x</text><text x="195" y="82">y</text>
+<text x="70" y="115" fill="#6a7e90">|x|</text>
+<text x="57" y="162" fill="#16766f">E₁f(x)</text>
+<text x="190" y="234" text-anchor="middle" fill="#16766f">x²/2</text>
+<path d="M397 255L462 195H592L657 135" fill="none" stroke="#365da6" stroke-width="3.0" stroke-linejoin="round"/>
+<path d="M397 255H462L592 135H657" fill="none" stroke="#ad591e" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<g text-anchor="middle"><text x="397" y="215">−2</text><text x="462" y="215">−1</text><text x="527" y="215">0</text><text x="592" y="215">1</text><text x="657" y="215">2</text></g>
+<text x="517" y="80" text-anchor="end">2</text><text x="517" y="140" text-anchor="end">1</text>
+<text x="517" y="260" text-anchor="end">−1</text><text x="517" y="320" text-anchor="end">−2</text>
+<text x="672" y="200">x</text>
+<text x="400" y="285" fill="#ad591e">r(x) = E₁′(x)</text>
+<text x="591" y="187" fill="#365da6" text-anchor="end">P₁f(x)</text>
+<text x="527" y="340" text-anchor="middle" font-size="15">x = P₁f(x) + r(x)</text>
+<text x="190" y="340" text-anchor="middle" font-size="14">在 x = ±1 处导数连续</text>
+<text x="360" y="369" text-anchor="middle" font-size="13" fill="#516474">虚线原函数保留角点；包络在零附近取二次形式，近端残差被截断。</text>
+</g>
+</svg>
