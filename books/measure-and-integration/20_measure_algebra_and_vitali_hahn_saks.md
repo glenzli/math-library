@@ -55,7 +55,7 @@ $$
 \tag{20.3}
 $$
 
-**证明。** 每个 $f_n$ 在 $L^\infty$ 上定义有界线性泛函，范数恰是 $\|f_n\|_1$，因为可以取测试函数为 $\operatorname{sgn}f_n$。逐 $g$ 的 Cauchy 性和一致有界原理给 $C=\sup_n\|f_n\|_1<\infty$。令 $\nu_n(A)=\int_A f_n\,d\mu$，用指标函数测试即可得逐集合收敛。定理 20.2 得到有限符号测度 $\nu\ll\mu$；[第十章的 Radon–Nikodym 定理](10_radon_nikodym_and_lebesgue_decomposition.md)给 $\nu=f\,\mu$，$f\in L^1$。对任意有限值简单函数 $s$，(20.3) 由逐集合收敛和有限加法直接成立。对一般 $g\in L^\infty$，取 $s$ 使 $\|g-s\|_\infty$ 任意小，两次误差积分之和至多 $(C+\|f\|_1)\|g-s\|_\infty$；先令 $n\to\infty$ 再令近似误差趋零，得 (20.3)。这只是弱收敛，不能据此断言 $\|f_n-f\|_1\to0$。
+**证明。** 先证实值情形。每个 $f_n$ 在 $L^\infty$ 上定义有界线性泛函，范数恰是 $\|f_n\|_1$，因为可以取测试函数为 $\operatorname{sgn}f_n$。逐 $g$ 的 Cauchy 性和一致有界原理给 $C=\sup_n\|f_n\|_1<\infty$。令 $\nu_n(A)=\int_A f_n\,d\mu$，用指标函数测试即可得逐集合收敛。定理 20.2 得到有限符号测度 $\nu\ll\mu$；[第十章的 Radon–Nikodym 定理](10_radon_nikodym_and_lebesgue_decomposition.md)给 $\nu=f\,\mu$，$f\in L^1$。对任意有限值简单函数 $s$，(20.3) 由逐集合收敛和有限加法直接成立。对一般 $g\in L^\infty$，取 $s$ 使 $\|g-s\|_\infty$ 任意小，两次误差积分之和至多 $(C+\|f\|_1)\|g-s\|_\infty$；先令 $n\to\infty$ 再令近似误差趋零，得 (20.3)。若 $f_n$ 为复值，先对实值 $g$ 测试，把 Cauchy 性分别传给 $\Re f_n$ 和 $\Im f_n$。将实值结论得到的两个极限合成 $f$，再将任意复值 $g$ 按实、虚部分拆，便得 (20.3)。两个分量各自满足 (20.2)，而 $|f_n|\le|\Re f_n|+|\Im f_n|$，故小集合上的绝对值积分也一致趋零。这只是弱收敛，不能据此断言 $\|f_n-f\|_1\to0$。
 
 ## 习题
 

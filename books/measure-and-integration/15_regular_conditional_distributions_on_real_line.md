@@ -22,17 +22,17 @@ $$
 $$
 F_y(x)=\inf\{g_r(y):r\in\mathbb Q,\ r>x\}. \tag{15.2}
 $$
-它不减，尾极限为 $0,1$，且 $F_y(r)=g_r(y)$ 对有理 $r$ 成立。若 $x_n\downarrow x$，任取有理 $r>x$，最终 $x_n<r$，故 $F_y(x_n)\le g_r(y)$；取下确界并结合单调性得到右连续。按实线分布函数与概率律的对应定理，$F_y$ 唯一确定概率 $\kappa(y,\cdot)$；在 $S\setminus S_0$ 放任意固定的概率，例如 $\delta_0$。
+它不减，尾极限为 $0,1$，且 $F_y(r)=g_r(y)$ 对有理 $r$ 成立。若 $x_n\downarrow x$，任取有理 $r>x$，最终 $x_n<r$，故 $F_y(x_n)\le g_r(y)$；取下确界并结合单调性得到右连续。按[第十七章定理 17.1](17_stieltjes_measures_and_bounded_variation.md)证明的实线分布函数与概率律的对应，$F_y$ 唯一确定概率 $\kappa(y,\cdot)$；在 $S\setminus S_0$ 放任意固定的概率，例如 $\delta_0$。
 
 对有理半线 $A=(-\infty,r]$，函数 $\kappa(\cdot,A)$ 可测，且（15.1）由构造成立。具有可测性的集合族包含全空间，并对补集与可数不交并封闭；由 $\pi$-$\lambda$ 定理，它包含 Borel 集。再对固定 $B$ 用相同论证延拓（15.1），即得存在。若两核都满足（15.1），在每个有理半线上它们是同一个导数的两个版本；把可数个例外集并起来，在其外两测度在全部有理半线上相等，故相同。这里不能改用不可数多的逐事件版本而不控制其例外集。
 
 ## 15.3 联合密度与条件积分公式
 
-**命题 15.3（由密度或条件核作积分）。** 若 $(X,Y)\in\mathbb R^2$ 有联合密度 $f(x,y)$，令 $f_Y(y)=\int f(x,y)\,dx$。在 $0<f_Y(y)<\infty$ 上可取
+**命题 15.3（由密度或条件核作积分）。** 若 $(X,Y)\in\mathbb R^2$ 有联合密度，取它的非负 Borel 可测版本 $f(x,y)$（可直接用 Borel 长度测度及 Radon–Nikodym 定理），令 $f_Y(y)=\int f(x,y)\,dx$。在 $0<f_Y(y)<\infty$ 上可取
 $$
 \kappa(y,A)=\frac{\int_A f(x,y)\,dx}{f_Y(y)} .
 $$
-在剩余点随意填固定概率。更一般地，若 $g(X)$ 可积，则 $y\mapsto\int g(x)\kappa(y,dx)$ 在 $\lambda$ 几乎处处有限，其与 $Y$ 复合给出 $\mathbb E[g(X)\mid\sigma(Y)]$ 的版本。
+在剩余点随意填固定概率。更一般地，若 $g:\mathbb R\to\mathbb R$ 是 Borel 可测函数且 $g(X)$ 可积，则 $y\mapsto\int g(x)\kappa(y,dx)$ 在 $\lambda$ 几乎处处有限（在不可积的截面上补零），其与 $Y$ 复合给出 $\mathbb E[g(X)\mid\sigma(Y)]$ 的版本。
 
 **证明。** 对密度公式，用 Tonelli 作 $x$ 积分；$f_Y$ 是 $\lambda$ 的密度，将密度公式乘以 $f_Y$ 后在 $B$ 上积分，正好给（15.1）。证明一般的条件期望式，从 $g=\mathbf1_A$ 的（15.1）开始，经过有限线性组合与非负函数的单调逼近，再取可积函数的正负部。对 $|g|$ 同一论证给出外层积分有限，所以无穷大只可能出现于 $\lambda$-零集；在那里重设为零，不影响条件期望版本。
 
