@@ -4,7 +4,7 @@
 
 ## 102.1 由分布构造逆时钟
 
-设 $\psi$ 为非零 Bernstein 函数，$\mu_s$ 为第70章的次概率卷积半群，即 $\widehat\mu_s(\lambda)=e^{-s\psi(\lambda)}$，总质量为 $e^{-sa}$，其中 $a=\psi(0)\ge0$。对固定阈值 $t>0$，定义
+设 $\psi$ 为非零 Bernstein 函数，$\mu_s$ 为第70章的次概率卷积半群，即 $\widehat\mu_s(\lambda)=e^{-s\psi(\lambda)}$，总质量为 $e^{-sa}$，其中 $a=\psi(0+)\ge0$，以下以 $\psi(0)=a$ 记连续延拓。对固定阈值 $t>0$，定义
 
 $$
 S_t(s)=\mu_s([0,t)),\qquad s\ge0.
@@ -17,22 +17,22 @@ $$
 \le\mu_s([0,t)).
 $$
 
-约定上界小于或等于零的区间为空集，且 $\mu_h$ 总质量不超过一。因此 $S_t$ 非增。该函数亦右连续：第70章的弱连续性与相对开集 $[0,t)$ 的 Portmanteau 下半连续性给 $\liminf_{h\downarrow0}S_t(s+h)\ge S_t(s)$，而非增性给相反方向的上界。因为 $\mu_0=\delta_0$，$S_t(0)=1$；同时对任意 $\lambda>0$，
+约定上界小于或等于零的区间为空集，且 $\mu_h$ 总质量不超过一。因此 $S_t$ 非增。该函数亦右连续：由第70章的弱连续性（有限测度；也可在紧化空间补上杀灭质量以得到概率），对相对开集 $[0,t)$ 应用 Portmanteau 下半连续性给 $\liminf_{h\downarrow0}S_t(s+h)\ge S_t(s)$，而非增性给相反方向的上界。因为 $\mu_0=\delta_0$，$S_t(0)=1$；同时对任意 $\lambda>0$，
 
 $$
 0\le S_t(s)\le e^{\lambda t-s\psi(\lambda)}\longrightarrow0
 \quad(s\to\infty).
 $$
 
-故它确定一个支撑于 $[0,\infty)$ 的概率测度 $\eta_t$ 的生存函数：
+故它确定一个集中于 $(0,\infty)$ 的概率测度 $\eta_t$（因为 $S_t(0)=1$ 且 $S_t(s)\to0$）的生存函数：
 
 $$
 \mathbb P(E_t>s)=S_t(s),\qquad \mathcal L(E_t)=\eta_t.
 $$
 
-该式给出达到阈值的逆时钟的一维分布。如果已经构造具有非减右连续路径的从属过程 $D_s$，将杀灭后的状态记为无穷远，那么取 $E_t=\inf\{s:D_s\ge t\}$ 有相同的生存事件 $\{E_t>s\}=\{D_s<t\}$。此处使用严格阈值 $D_s<t$，以保持与达到阈值时刻的定义一致，尤其适用于确定性漂移及含原子的分布。
+该式给出达到阈值的逆时钟的一维分布。如果已经构造具有非减右连续路径的从属过程 $D_s$，将杀灭后的状态记为无穷远，那么取 $E_t=\inf\{s\ge0:D_s\ge t\}$（空集的下确界为无穷），由非减性和右连续性（若 $D_s<t$，则其右侧某时间邻域仍低于 $t$）有相同的生存事件 $\{E_t>s\}=\{D_s<t\}$。此处使用严格阈值 $D_s<t$，以保持与达到阈值时刻的定义一致，尤其适用于确定性漂移及含原子的分布。
 
-当阈值 $t$ 增大时 $S_t(s)$ 非减，故逆时钟的概率分布关于一阶随机序单调不减。映射 $t\mapsto\eta_t(A)$ 可由生存函数关于 $t$ 的 Borel 可测性和单调类定理推广至任意 Borel 集 $A$。
+当阈值 $t$ 增大时 $S_t(s)$ 非减，故逆时钟的概率分布关于一阶随机序单调不减。对每个 $s$，$t\mapsto S_t(s)$ 非减，故 Borel 可测。由于半轴上的严格右尾生成 Borel 集，且 $\eta_t$ 为概率测度，由单调类定理知 $t\mapsto\eta_t(A)$ 对任意 Borel 集 $A$ 可测。
 
 ## 102.2 双重 Laplace 变换
 
@@ -46,7 +46,7 @@ $$
 \end{aligned}
 $$
 
-积分中单点 $t=x$ 的开闭不影响结果。定义关于运行时间变量 $s$ 的有限混合测度 $\xi_\lambda(A)=\int_0^\infty e^{-\lambda t}\eta_t(A)\,dt$，总质量 $1/\lambda$。上式给出其全部生存尾质量。因为密度 $(\psi(\lambda)/\lambda)e^{-s\psi(\lambda)}$ 积分到 $[s,\infty)$ 的值同为 $e^{-s\psi(\lambda)}/\lambda$，从而测度相等：
+积分中单点 $t=x$ 的开闭不影响结果。定义关于运行时间变量 $s$ 的有限混合测度 $\xi_\lambda(A)=\int_0^\infty e^{-\lambda t}\eta_t(A)\,dt$，总质量 $1/\lambda$。上式给出其全部生存尾质量。因为密度 $(\psi(\lambda)/\lambda)e^{-v\psi(\lambda)}$（$v\ge0$）在 $(s,\infty)$ 上关于 $v$ 的积分同为 $e^{-s\psi(\lambda)}/\lambda$，从而测度相等：
 
 $$
 \boxed{
@@ -89,7 +89,7 @@ $$
 S_t(s)\downarrow\mu_s(\{0\})=\exp[-s\psi(\infty)].
 $$
 
-第二个等式由 $\lambda\to\infty$ 的 Laplace 极限得到。若 $\psi$ 无界，则 $S_t(s)\to0$ 对全部 $s>0$，所以 $E_t\to0$ 依概率意义下（或等价地，$\eta_t\Rightarrow\delta_0$）。若 $\psi$ 有界，记其严格正极限为 $M$，则 $S_t(s)\to e^{-sM}$，逆时钟则弱收敛至参数为 $M$ 的指数分布。这一差别与第101章讨论的有界指数下的连续初值问题相对应。
+第二个等式由 $\lambda\to\infty$ 的 Laplace 极限得到。若 $\psi$ 无界，则对任意固定 $s>0$ 有 $S_t(s)\to0$，即 $\mathbb P(E_t>s)\to0$，故 $\eta_t\Rightarrow\delta_0$。若把这些变量取在同一概率空间，此即依概率收敛于零。若 $\psi$ 有界，记其严格正极限为 $M$，则 $S_t(s)\to e^{-sM}$，逆时钟则弱收敛至参数为 $M$ 的指数分布。这一差别与第101章讨论的有界指数下的连续初值问题相对应。
 
 ## 102.4 正则变化下的逆时钟尺度
 
@@ -107,15 +107,15 @@ $$
 \longrightarrow e^{-u\lambda^\alpha}.
 $$
 
-若 $0<\alpha<1$，极限对应于 Bernstein 指数 $\lambda^\alpha$ 的正稳定半群在时间 $u$ 的概率测度 $\mu_u^\alpha$（第88、90章）；若 $\alpha=1$，对应于 $\delta_u$。变换收敛严格给阈值 $[0,1)$ 的概率测度收敛：例如乘固定指数权 $e^{-x}$ 后推前到 $v=e^{-x}$，在紧区间 $[0,1]$ 上所有非负整数矩收敛到上述极限测度的加权矩，故多项式稠密给弱收敛。还原原测度时，仅需对于 $[0,1)$ 对应的 $v>e^{-1}$ 作测试，这一区间上 $1/v$ 有界，且边界 $v=e^{-1}$ 在极限测度没有原子（稳定密度连续，确定性情况则需 $u\ne1$）。因此
+若 $0<\alpha<1$，极限对应于 Bernstein 指数 $\lambda^\alpha$ 的正稳定半群在时间 $u$ 的概率测度 $\mu_u^\alpha$（第88、90章）；若 $\alpha=1$，对应于 $\delta_u$。以下由变换极限证明区间 $[0,1)$ 的质量收敛：将 $\kappa_{t,u}$ 乘以 $e^{-x}$ 后推前至 $v=e^{-x}\in[0,1]$，其非负整数阶矩为 $\widehat\kappa_{t,u}(j+1)$（$j\ge0$），收敛到上述候选极限测度的加权推前矩。所得测度总质量至多一，由多项式一致逼近得到加权推前测度的弱收敛。还原原测度时，只需应用有界测试函数 $v^{-1}\mathbf1_{(e^{-1},1]}(v)$（在 $v=0$ 及其余指标为零的点定义为零），且边界 $v=e^{-1}$ 在极限测度没有原子（当 $0<\alpha<1$ 时由第90章的稳定密度以及时间缩放知 $\mu_u^\alpha$ 绝对连续；当 $\alpha=1$ 时须有 $u\ne1$）。因此
 
 $$
 \mathbb P(Y_t>u)\longrightarrow\mu_u^\alpha([0,1))
 $$
 
-在极限逆时钟的分布连续点 $u$ 成立。即 $Y_t\Rightarrow E_1^\alpha$，其中 $E^\alpha$ 按第102.1节由指数 $\lambda^\alpha$ 定义；当 $\alpha=1$，它恒为1。
+对 $0<\alpha<1$ 的每个 $u>0$ 成立；对 $\alpha=1$，在 $u\ne1$ 的极限分布连续点成立。即 $Y_t\Rightarrow E_1^\alpha$，其中 $E^\alpha$ 按第102.1节由指数 $\lambda^\alpha$ 定义；当 $\alpha=1$，它恒为1。
 
-若 $\alpha=0$，上式的变换极限为 $e^{-u}$（与 $\lambda>0$ 无关），不能当成总质量为一的通常非负半轴上概率测度的 Laplace 变换。仍可直接夹逼所需区间质量：对任意 $\lambda>0$，
+若 $\alpha=0$，上式的变换极限为 $e^{-u}$（与 $\lambda>0$ 无关），不能当成非负半轴上概率测度的 Laplace 变换（它对应次概率测度 $e^{-u}\delta_0$）。仍可直接夹逼所需区间质量：对任意 $\lambda>0$，
 
 $$
 \kappa_{t,u}([0,1))\le e^\lambda\widehat\kappa_{t,u}(\lambda),
@@ -137,7 +137,7 @@ $$
 
 将该界与一取最小值是一个可积的指数尾上界；对任意 $r>0$，乘 $ru^{r-1}$ 仍在正半轴可积。由尾积分和支配收敛，$\mathbb E Y_t^r$ 收敛到相应极限变量的 $r$ 阶矩。
 
-当 $0<\alpha\le1$，由稳定分布的变换关系知 $\mu_s^\alpha$ 等于 $\mu_1^\alpha$ 按 $s^{1/\alpha}$ 的缩放；于是 $S_t^\alpha(s)=S_1^\alpha(s/t^\alpha)$，即 $E_t^\alpha$ 与 $t^\alpha E_1^\alpha$。第102.3节的矩变换给
+当 $0<\alpha\le1$，由稳定分布的变换关系知 $\mu_s^\alpha$ 等于 $\mu_1^\alpha$ 按 $s^{1/\alpha}$ 的缩放；于是 $S_t^\alpha(s)=S_1^\alpha(s/t^\alpha)$，即 $E_t^\alpha\stackrel{d}{=}t^\alpha E_1^\alpha$。第102.3节的矩变换给
 
 $$
 \int_0^\infty e^{-\lambda t}t^{\alpha r}\mathbb E(E_1^\alpha)^r\,dt
@@ -152,7 +152,7 @@ $$
 {\Gamma(1+\alpha r)\psi(1/t)^r}.}
 $$
 
-当 $r=1$，它恰恢复第100章势累积量的正则变化首项；这里还得到了整个逆时钟的概率尺度及全部有限正阶矩。
+当 $r=1$，由 $\mathbb EE_t=U_0([0,t))$，得到与第100章闭区间势累积量相同的渐近首项：对任意 $0<\epsilon<1$，$U_0([0,(1-\epsilon)t])\le U_0([0,t))\le U_0([0,t])$，再用第100章指数 $\alpha$ 的正则变化及 $\epsilon\downarrow0$，即知开、闭端点的渐近比例为一；这里还得到了整个逆时钟的概率尺度及全部有限正阶矩。
 
 ## 习题
 

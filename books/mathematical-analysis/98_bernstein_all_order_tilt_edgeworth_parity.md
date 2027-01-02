@@ -4,20 +4,20 @@
 
 ## 98.1 精确累积量的分级
 
-沿用第96、97章的假设：$X\ge0$，$\mathbb E e^{-tX}=e^{-\psi(t)}$，$\psi(0+)=0$，$\psi$ 是无穷端指数 $\alpha\in(0,1)$ 的正则变化 Bernstein 函数。令
+沿用第96、97章的假设：$X$ 为非负有限随机变量，$\mathbb E e^{-tX}=e^{-\psi(t)}$，$\psi(0+)=0$，$\psi$ 是无穷端指数 $\alpha\in(0,1)$ 的正则变化 Bernstein 函数。令
 
 $$
 m_t=\psi'(t),\quad \sigma_t^2=-\psi''(t),\quad H=t\sigma_t,\quad
 M_j(t)=\int s^j e^{-ts}d\nu(s).
 $$
 
-由第96章，$H\to\infty$，$M_2=\sigma_t^2$，倾斜标准化变量 $Y_t=(X-m_t)/\sigma_t$ 的连续特征指数由 Lévy 积分得到。定义对 $j\ge3$ 的实际标准化累积量系数
+由第96章，$H\to\infty$，$M_2=\sigma_t^2$，倾斜标准化变量 $Y_t=(X-m_t)/\sigma_t$ 的连续特征指数由 Lévy 积分得到。对于整数 $j\ge3$，定义实际标准化累积量（除以 $j!$ 的系数）
 
 $$
 c_j(t)=\frac{M_j(t)}{j!\,\sigma_t^j}.
 $$
 
-由于 $M_j(t)\sim\alpha(1-\alpha)\cdots(j-1-\alpha)\psi(t)/t^j$ 且 $H^2\asymp\psi(t)$，得到
+由 $c_jH^{j-2}=t^{j-2}M_j/(j!M_2)$、$M_j(t)\sim\alpha(1-\alpha)\cdots(j-1-\alpha)\psi(t)/t^j$ 和 $H^2\asymp\psi(t)$，得到
 
 $$
 c_j(t)=O(H^{-(j-2)}),\qquad
@@ -46,14 +46,14 @@ d(\boldsymbol m)=\sum_{j=3}^{N+2}jm_j,\qquad
 C_{\boldsymbol m}(t)=\prod_{j=3}^{N+2}\frac{c_j(t)^{m_j}}{m_j!}.
 $$
 
-于是 $C_{\boldsymbol m}=O(H^{-w(\boldsymbol m)})$，且 $d(\boldsymbol m)\equiv w(\boldsymbol m)\pmod 2$（两者相差 $2\sum_jm_j$）。定义 Fourier 近似函数
+于是 $C_{\boldsymbol m}=O(H^{-w(\boldsymbol m)})$，且 $d(\boldsymbol m)\equiv w(\boldsymbol m)\pmod 2$（两者相差 $2\sum_jm_j$）。定义 Fourier 近似函数（不要求其为概率特征函数）
 
 $$
 \chi_{t,N}^{\rm app}(u)=e^{-u^2/2}
 \sum_{w(\boldsymbol m)\le N} C_{\boldsymbol m}(t)(iu)^{d(\boldsymbol m)} .
 $$
 
-求和范围有限，因为每个非零指标分量对应的权重至少为一。零多指标对应常数项1。
+求和范围有限，因为对任意 $j\ge3$ 有 $(j-2)m_j\ge m_j$，从而 $w\le N$ 蕴含 $\sum_jm_j\le N$。零多指标对应常数项1。
 
 **引理（任意阶带权 Fourier 余项）。** 对任意固定整数 $N\ge1,k\ge0$，
 
@@ -62,7 +62,7 @@ $$
 =O_{N,k}(H^{-N-1}).
 $$
 
-**证明。** 在低频区间 $|u|\le H^{1/10}$，设 $A_t(u)=\sum_{j=3}^{N+2}c_j(t)(iu)^j$。对 $j\ge3$，$|c_ju^j|\le C H^{-(j-2)+j/10}\to0$ 一致成立；$|R_{t,N}(u)|\le C H^{-N-1+(N+3)/10}\to0$，故两者在该区间对充分大的 $t$ 一致小于一。指数函数在有界复圆盘上满足 Lipschitz 估计，去掉 $R_{t,N}$，引入的误差为 $O(H^{-N-1}|u|^{N+3})$。再将 $e^{A_t}$ 的普通 Taylor 展开截断于 $N$：
+**证明。** 在低频区间 $|u|\le H^{1/10}$，设 $A_t(u)=\sum_{j=3}^{N+2}c_j(t)(iu)^j$。对 $j\ge3$，$|c_ju^j|\le C H^{-(j-2)+j/10}\to0$ 一致成立；$|R_{t,N}(u)|\le C H^{-N-1+(N+3)/10}\to0$，故两者在该区间对充分大的 $t$ 一致小于一。指数函数在有界复圆盘上满足 Lipschitz 估计（$e^{A+R}-e^A=R\int_0^1e^{A+\theta R}d\theta$）。因而去掉 $R_{t,N}$ 引入的误差为 $O(H^{-N-1}|u|^{N+3})$。再将 $e^{A_t}$ 的普通 Taylor 展开截断于 $N$：
 
 $$
 e^{A_t}=\sum_{v=0}^N \frac{A_t^v}{v!}+O_N(|A_t|^{N+1}).
@@ -87,7 +87,7 @@ $$
 
 该定理对每个固定 $N$ 有效，常数可依赖 $N$、光滑阶数和 $\psi$。它不意味着当 $N\to\infty$ 时相应无穷级数必然收敛，也没有给出最优截断阶数。任意固定阶的渐近展开与无穷级数的收敛性是不同的结论。
 
-例如，列出权重2、3、4的多指标项：
+例如，取 $N\ge4$，列出权重2、3、4的多指标项：
 
 $$
 \begin{aligned}
@@ -109,7 +109,7 @@ $$
 \mathcal H_{2m}(0)=(-1)^m\frac{(2m)!}{2^m m!}.
 $$
 
-这由高斯密度的 Taylor 展开或 Hermite 生成函数直接得到。由于 $d(\boldsymbol m)\equiv w(\boldsymbol m)\pmod2$，均值处 $y=0$ 所有奇权重项消失。给定整数 $K\ge0$，取上一节展开阶数 $N=2K+1$，则
+这由高斯密度的 Taylor 展开或 Hermite 生成函数直接得到。由于 $d(\boldsymbol m)\equiv w(\boldsymbol m)\pmod2$，均值处 $y=0$ 所有奇权重项消失。给定非负整数 $K$，取上一节展开阶数 $N=2K+1$，则
 
 $$
 \frac{p_t(0)}{\varphi(0)}
