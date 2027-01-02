@@ -4,7 +4,7 @@
 
 ## 110.1 乘子定义和对称差分
 
-固定 $d\ge1$、$0<s<1$，采用第108章酉 Fourier 变换。对 Schwartz 函数 $u$，定义非负分数 Laplace 算子 $L_s=(-\Delta)^s$：
+固定 $d\ge1$、$0<s<1$，采用第108章酉 Fourier 变换。对 Schwartz 函数 $u$，定义分数 Laplace 算子（非负指其 $L^2$ 二次型非负，而非逐点保序） $L_s=(-\Delta)^s$：
 $$
 \widehat{L_s u}(\xi)=|\xi|^{2s}\widehat u(\xi).
 $$
@@ -26,7 +26,7 @@ $$
 \frac{2-e^{ih\cdot\xi}-e^{-ih\cdot\xi}}{|h|^{d+2s}}dh
 =|\xi|^{2s},
 $$
-最后一步使用第108章的旋转与尺度变换。故两者在 $L^2$ 中相等，由两函数的连续性得到逐点等式。
+最后一步使用第108章的旋转与尺度变换。这里可先对截断核计算逐频乘子，再令 $\epsilon\downarrow0$、$R\uparrow\infty$；非负乘子积分由单调收敛得到所示极限，且其乘以 $\widehat u$ 由 $|\xi|^{2s}|\widehat u|$ 控制，故同时在 $L^2$ 中收敛。截断空间积分又因前述一致于 $x$ 的界而一致收敛到原积分，故其逐点极限与 $L^2$ 极限几乎处处一致。故两者在 $L^2$ 中相等，由两函数的连续性得到逐点等式。
 
 ## 110.2 主值形式与非局部最大值性质
 
@@ -52,7 +52,7 @@ $$
 \frac1{C_{d,s}}\int\!\!\int
 \frac{(\overline v(x)-\overline v(y))(u(x)-u(y))}{|x-y|^{d+2s}}dx\,dy.}
 $$
-也可直接证明此式。先对 $|x-y|>\epsilon$ 的主值形式积分，使用交换 $x,y$ 将两式平均，得到差分乘积及因子 $1/2$；与主值常数 $2/C_{d,s}$ 相抵。再由 Cauchy–Schwarz 不等式及第108章的能量有限性，差分乘积绝对可积，令截断趋零即可。此恒等式使 $L_s$ 在该类上自伴意义对称且非负，因为取 $v=u$ 得 $[u]_{s,2}^2/C_{d,s}\ge0$。该算子在 $L^2$ 上的非负自伴实现通过 Fourier 变换与实值非负乘法算子酉等价，定义域为 $\{u\in L^2:|\xi|^{2s}\widehat u\in L^2\}$（这是闭的、稠密定义的自伴乘法算子，由乘法算子的标准谱理论可知）。本章的奇异积分等式先在 Schwartz 上证明，不由此断言定义域中的一般函数处处具有主值。
+也可直接证明此式。先对 $|x-y|>\epsilon$ 的截断表达式积分；截断核关于差变量属于 $L^1$，由 $u,v\in L^2$、平移等距和 Cauchy–Schwarz 不等式可知配对积分绝对可积。交换 $x,y$ 后将两式平均，得到差分乘积及因子 $1/2$；与主值常数 $2/C_{d,s}$ 相抵。再由 Cauchy–Schwarz 不等式及第108章的能量有限性，差分乘积绝对可积，令截断趋零即可。此恒等式表明 $L_s$ 在该类上关于复 $L^2$ 内积对称且非负，因为取 $v=u$ 得 $[u]_{s,2}^2/C_{d,s}\ge0$。该算子在 $L^2$ 上的非负自伴实现通过 Fourier 变换与实值非负乘法算子酉等价，定义域为 $\{u\in L^2:|\xi|^{2s}\widehat u\in L^2\}$（这是闭的、稠密定义的自伴乘法算子，由乘法算子的标准谱理论可知）。本章的奇异积分等式先在 Schwartz 上证明，不由此断言定义域中的一般函数处处具有主值。
 
 对于 $u_\lambda(x)=u(\lambda x)$，$\lambda>0$，直接在对称积分中置 $h'= \lambda h$，得
 $$
@@ -66,7 +66,7 @@ $$
 $$
 \lambda^s=\frac{s}{\Gamma(1-s)}\int_0^\infty (1-e^{-t\lambda})\frac{dt}{t^{1+s}}.
 $$
-当 $\lambda=0$ 直接成立；当 $\lambda>0$ 置 $r=t\lambda$，由第108章所用的 Gamma 分部积分得积分常数 $\Gamma(1-s)/s$。对 Schwartz $u$，$\|u-P_tu\|_2\le t\|\Delta u\|_2$，因为 $|1-e^{-t|\xi|^2}|\le t|\xi|^2$；另一方面 $\|u-P_tu\|_2\le2\|u\|_2$，故相应 Bochner 积分在零点和无穷远处均收敛。应用 Fourier 与上面的标量恒等式，得到
+当 $\lambda=0$ 直接成立；当 $\lambda>0$ 置 $r=t\lambda$，由第108章所用的 Gamma 分部积分得积分常数 $\Gamma(1-s)/s$。对 $t>0$ 与 Schwartz 函数 $u$，$\|u-P_tu\|_2\le t\|\Delta u\|_2$，因为 $|1-e^{-t|\xi|^2}|\le t|\xi|^2$；另一方面 $\|u-P_tu\|_2\le2\|u\|_2$，故相应 Bochner 积分在零点和无穷远处均收敛。应用 Fourier 与上面的标量恒等式，得到
 $$
 \boxed{L_s u=\frac{s}{\Gamma(1-s)}
 \int_0^\infty(u-P_tu)\frac{dt}{t^{1+s}}.}
@@ -80,7 +80,7 @@ $$
 \int_0^\infty G_t(h)t^{-1-s}dt
 =\frac{4^s\Gamma(d/2+s)}{\pi^{d/2}|h|^{d+2s}}.
 $$
-因此按二阶差的绝对估计用 Fubini 可交换时空积分，乘上 $s/(2\Gamma(1-s))$ 恰得对称积分中的 $1/C_{d,s}$。因此两种积分表示的归一化常数一致。通过 Fourier 支配收敛还得对 Schwartz $u$，$s\uparrow1$ 时 $L_su\to-\Delta u$ 于 $L^2$，$s\downarrow0$ 时 $L_su\to u$ 于 $L^2$（$\xi=0$ 单点不影响积分）；可取同一支配函数 $(1+|\xi|^2)|\widehat u|$，其平方可积。
+因此按二阶差的绝对估计用 Fubini 可交换时空积分：对固定 $x$，先积非负核与差分绝对值，结果有限，且界与 $x$ 无关。二阶差分的逐点积分表示与第110.1节的连续 $L^2$ 代表元一致，乘上 $s/(2\Gamma(1-s))$ 恰得对称积分中的 $1/C_{d,s}$。因此两种积分表示的归一化常数一致。通过 Fourier 支配收敛还得对 Schwartz $u$，$s\uparrow1$ 时 $L_su\to-\Delta u$ 于 $L^2$，$s\downarrow0$ 时 $L_su\to u$ 于 $L^2$（$\xi=0$ 单点不影响积分）；可取同一支配函数 $(1+|\xi|^2)|\widehat u|$，其平方可积。
 
 ## 习题
 

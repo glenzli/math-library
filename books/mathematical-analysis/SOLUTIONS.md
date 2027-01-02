@@ -6714,7 +6714,7 @@ $$
 </div>
 <div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
 
-设 $A=1+|\xi|^2$，$B=I_s A^{1/2-s}=\int(A+\eta^2)^{-s}d\eta$。定义 $\widehat{E_sg}=\sqrt{2\pi}\widehat g(A+\eta^2)^{-s}/B$。对 $\eta$ 积分给 $\sqrt{2\pi}\widehat g$，而加权平方积分为 $2\pi|\widehat g|^2/B=(2\pi/I_s)A^{s-1/2}|\widehat g|^2$。所以 $E_sg\in H^s$ 且迹正是 $g$，其能量等于 $(2\pi/I_s)\|g\|_{H^{s-1/2}}^2$，达到迹不等式等号。任给另一延拓 $U$，令 $V=U-E_sg$，法向积分 $\int\widehat Vd\eta$ 几乎处处为零。加权内积 $\langle E_sg,V\rangle_{H^s}$ 由 Cauchy–Schwarz 不等式绝对可积，可应用 Fubini 定理，其法向部分正比于 $\overline{\int\widehat Vd\eta}=0$。故 $\|U\|^2=\|E_sg\|^2+\|V\|^2$，等号仅当 $V=0$。最小延拓唯一，平方范数的最佳迹常数为 $I_s/(2\pi)$，范数常数为其平方根。
+设 $A=1+|\xi|^2$，$B=I_s A^{1/2-s}=\int(A+\eta^2)^{-s}d\eta$。定义 $\widehat{E_sg}=\sqrt{2\pi}\widehat g(A+\eta^2)^{-s}/B$。对 $\eta$ 积分给 $\sqrt{2\pi}\widehat g$，而加权平方积分为 $2\pi|\widehat g|^2/B=(2\pi/I_s)A^{s-1/2}|\widehat g|^2$。所以 $E_sg\in H^s$ 且迹正是 $g$，其能量等于 $(2\pi/I_s)\|g\|_{H^{s-1/2}}^2$，达到迹不等式等号。任给另一延拓 $U$，令 $V=U-E_sg$，法向积分 $\int\widehat Vd\eta$ 几乎处处为零。加权内积 $\langle E_sg,V\rangle_{H^s}$ 由 Cauchy–Schwarz 不等式绝对可积，可应用 Fubini 定理，其法向部分正比于 $\overline{\int\widehat Vd\eta}=0$。故 $\|U\|_{H^s}^2=\|E_sg\|_{H^s}^2+\|V\|_{H^s}^2$，仅当 $V=0$ 时达到最小能量。最小延拓唯一，平方范数的最佳迹常数为 $I_s/(2\pi)$，范数常数为其平方根。
 
 </div>
 <div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
@@ -6732,7 +6732,7 @@ $s=1$ 时 $I_1=\int(1+t^2)^{-1}dt=\pi$。对固定 $\xi$，置 $a=\sqrt{1+|\xi|^
 
 <div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
 
-对 Schwartz 函数，$\Delta_h^2u(x)=2u(x)-u(x+h)-u(x-h)$ 在小 $h$ 时由 Hesse 矩阵范数的上界得 $|\Delta_h^2u|\le C|h|^2$；在大 $h$ 时 $\le4\|u\|_\infty$。相应径向积分分别为 $\int_0^1 r^{1-2s}dr,\int_1^\infty r^{-1-2s}dr$，均有限。相应 $L^2$ 范数由二阶 Taylor 积分余项与平移等距得到 $O(|h|^2)$，远离原点时至多 $4\|u\|_2$，故对 $h$ 的加权积分同时以 Bochner 意义收敛。Fourier 变换乘子为 $2(1-\cos(h\cdot\xi))$，可与 Bochner 积分交换。旋转缩放如第108章使 $\int 2(1-\cos(h\cdot\xi))/|h|^{d+2s}dh=C_{d,s}|\xi|^{2s}$，故除以 $C_{d,s}$ 后得到 $L_su$。两函数连续，$L^2$ 等式即处处等式。
+对 Schwartz 函数，$\Delta_h^2u(x)=2u(x)-u(x+h)-u(x-h)$ 在小 $h$ 时由 Hesse 矩阵范数的上界得 $|\Delta_h^2u|\le C|h|^2$；在大 $h$ 时 $\le4\|u\|_\infty$。相应径向积分分别为 $\int_0^1 r^{1-2s}dr,\int_1^\infty r^{-1-2s}dr$，均有限。相应 $L^2$ 范数由二阶 Taylor 积分余项与平移等距得到 $O(|h|^2)$，远离原点时至多 $4\|u\|_2$，故对 $h$ 的加权积分同时以 Bochner 意义收敛。Fourier 变换乘子为 $2(1-\cos(h\cdot\xi))$，可与 Bochner 积分交换。先在截断区域计算乘子，令截断区域扩至全空间，未归一化的逐频乘子单调收敛且乘以 $\widehat u$ 后受 $C_{d,s}|\xi|^{2s}|\widehat u|$ 控制，故亦在 $L^2$ 中收敛。旋转缩放如第108章使 $\int 2(1-\cos(h\cdot\xi))/|h|^{d+2s}dh=C_{d,s}|\xi|^{2s}$，故除以 $C_{d,s}$ 后得到 $L_su$。两函数连续，$L^2$ 等式即处处等式。
 
 </div>
 <div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
@@ -6742,7 +6742,7 @@ $s=1$ 时 $I_1=\int(1+t^2)^{-1}dt=\pi$。对固定 $\xi$，置 $a=\sqrt{1+|\xi|^
 </div>
 <div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
 
-截断 $|x-y|>\epsilon$ 的主值表达，乘以 $\bar v(x)$ 后积分。交换 $x,y$ 得另一相同积分，两式取平均，出现因子 $1/2$，分子成为 $(\bar v(x)-\bar v(y))(u(x)-u(y))$。与主值系数 $2/C_{d,s}$ 相乘恰为 $1/C_{d,s}$。该差分乘积的绝对加权积分由两函数 Gagliardo 能量平方根之积控制，故可以令 $\epsilon\downarrow0$，左端由截断算子值在 $L^2$ 中的收敛性取极限。这证明能量内积公式，特别取 $v=u$ 得非负能量。对 $u_\lambda(x)=u(\lambda x)$，对称积分代换 $h'=\lambda h$，体积因子 $\lambda^{-d}$、倒幂因子 $\lambda^{d+2s}$，相乘得到 $\lambda^{2s}$，故 $L_su_\lambda(x)=\lambda^{2s}(L_su)(\lambda x)$。
+截断 $|x-y|>\epsilon$ 的主值表达，乘以 $\bar v(x)$ 后积分。截断核属于 $L^1$，故由 $u,v\in L^2$ 和 Cauchy–Schwarz 不等式，配对积分绝对可积。交换 $x,y$ 得另一相同积分，两式取平均，出现因子 $1/2$，分子成为 $(\bar v(x)-\bar v(y))(u(x)-u(y))$。与主值系数 $2/C_{d,s}$ 相乘恰为 $1/C_{d,s}$。该差分乘积的绝对加权积分由两函数 Gagliardo 能量平方根之积控制，故可以令 $\epsilon\downarrow0$，左端由截断算子值在 $L^2$ 中的收敛性取极限。这证明能量内积公式，特别取 $v=u$ 得非负能量。对 $u_\lambda(x)=u(\lambda x)$，对称积分代换 $h'=\lambda h$，体积因子 $\lambda^{-d}$、倒幂因子 $\lambda^{d+2s}$，相乘得到 $\lambda^{2s}$，故 $L_su_\lambda(x)=\lambda^{2s}(L_su)(\lambda x)$。
 
 </div>
 <div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
@@ -6793,7 +6793,7 @@ $$
 -a^{1-2s}\phi_s'=\frac{a^{2-2s}}{2\Gamma(s)}\int r^{s-2}e^{-r-a^2/(4r)}dr
 =\frac{2^{1-2s}}{\Gamma(s)}\int v^{-s}e^{-v-a^2/(4v)}dv,
 $$
-第二式由换元 $v=a^2/(4r)$ 得到。因为 $v^{-s}e^{-v}$ 可积且正，支配收敛得极限 $d_s=2^{1-2s}\Gamma(1-s)/\Gamma(s)$，表达式对任意 $a>0$ 也不超过 $d_s$。切向 Fourier 的通量为 $|\xi|^{2s}[-a^{1-2s}\phi_s'(a)]\widehat u(\xi)$，其中 $a=y|\xi|$。对 $\xi\ne0$ 在 $y\downarrow0$ 时趋 $d_s|\xi|^{2s}\widehat u(\xi)$ 并有 $d_s|\xi|^{2s}|\widehat u(\xi)|$ 控制，该上界平方可积。由支配收敛定理和 Plancherel 定理得通量的 $L^2$ 极限恰 $d_s L_su$。
+第二式由换元 $v=a^2/(4r)$ 得到。因为 $v^{-s}e^{-v}$ 可积且正，支配收敛得极限 $d_s=2^{1-2s}\Gamma(1-s)/\Gamma(s)$，表达式对任意 $a>0$ 也不超过 $d_s$。切向 Fourier 的通量为 $|\xi|^{2s}[-a^{1-2s}\phi_s'(a)]\widehat u(\xi)$，其中 $a=y|\xi|$。零频的法向通量为零，无须代入含 $a^{-1}$ 的 ODE。对 $\xi\ne0$ 在 $y\downarrow0$ 时趋 $d_s|\xi|^{2s}\widehat u(\xi)$ 并有 $d_s|\xi|^{2s}|\widehat u(\xi)|$ 控制，该上界平方可积。由支配收敛定理和 Plancherel 定理得通量的 $L^2$ 极限恰 $d_s L_su$。
 
 </div>
 <div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">

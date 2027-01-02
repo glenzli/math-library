@@ -4,7 +4,7 @@
 
 ## 109.1 全空间 Fourier Sobolev 阶数
 
-设 $d\ge2$，写 $\mathbb R^d=\mathbb R^{d-1}\times\mathbb R$，空间变量 $(x,y)$、频率 $(\xi,\eta)$。对任意 $s\ge0$ 定义
+设 $d\ge2$，写 $\mathbb R^d=\mathbb R^{d-1}\times\mathbb R$，空间变量 $(x,y)$、频率 $(\xi,\eta)$。对任意 $s\ge0$，定义 $H^s(\mathbb R^d)$ 为下列范数有限的 $L^2(\mathbb R^d)$ 函数（按几乎处处相等取等价类）：
 $$
 \|U\|_{H^s(\mathbb R^d)}^2=\int_{\mathbb R^{d-1}}\int_{\mathbb R}
 (1+|\xi|^2+\eta^2)^s|\widehat U(\xi,\eta)|^2d\eta\,d\xi .
@@ -38,11 +38,11 @@ $$
 \boxed{\|g\|_{H^{s-1/2}(\mathbb R^{d-1})}^2\le
 \frac{I_s}{2\pi}\|U\|_{H^s(\mathbb R^d)}^2.}
 $$
-由该估计、Schwartz 函数的稠密性与目标空间的完备性，迹算子可唯一连续延拓为 $\operatorname{Tr}:H^s(\mathbb R^d)\to H^{s-1/2}(\mathbb R^{d-1})$，其在 Schwartz 函数类上的值即为通常的超平面限制。对一般 $U$，由 Fubini 定理，法向加权平方积分对几乎所有 $\xi$ 有限；再由 Cauchy–Schwarz 不等式知 $\widehat U(\xi,\cdot)$ 几乎处处绝对可积。由同一估计，法向积分所定义的函数是有界线性算子，且对 Schwartz 与迹一致，故它给出了所有 $H^s$ 元素的迹 Fourier 表示。
+由该估计、Schwartz 函数的稠密性与目标空间的完备性，迹算子可唯一连续延拓为 $\operatorname{Tr}:H^s(\mathbb R^d)\to H^{s-1/2}(\mathbb R^{d-1})$，其在 Schwartz 函数类上的值即为通常的超平面限制。对一般 $U$，由 Fubini 定理，法向加权平方积分对几乎所有 $\xi$ 有限；再由 Cauchy–Schwarz 不等式知 $\widehat U(\xi,\cdot)$ 几乎处处绝对可积。由同一估计，映射 $U\mapsto\mathcal F_{x}^{-1}[(2\pi)^{-1/2}\int \widehat U(\xi,\eta)d\eta]$ 为从 $H^s$ 到 $H^{s-1/2}$ 的有界线性算子，且在 Schwartz 函数类上与通常的迹一致，故它给出了所有 $H^s$ 元素的迹 Fourier 表示。
 
 ## 109.3 指定迹的最小能量延拓
 
-对于任意 $g\in H^{s-1/2}(\mathbb R^{d-1})$，定义 Fourier 延拓
+继续假设 $s>1/2$。对于任意 $g\in H^{s-1/2}(\mathbb R^{d-1})$，定义 Fourier 延拓
 $$
 \boxed{
 \widehat{E_sg}(\xi,\eta)=
@@ -64,7 +64,7 @@ $$
 $$
 于是只有 $V=0$ 时达到最小值。延拓公式并不要求边界函数具有额外的点态光滑性。
 
-当 $s=1$，$I_1=\pi$，频域延拓相对法向变量为 $\sqrt{2/\pi}\sqrt A\,\widehat g/(A+\eta^2)$。由一维 Fourier 变换 $\int_{\mathbb R}e^{-a|y|}e^{-iy\eta}dy=2a/(a^2+\eta^2)$（分两半轴积分，$a>0$），可知只变换切向变量的延拓写成
+当 $s=1$，$I_1=\pi$，频域延拓相对法向变量为 $\sqrt{2/\pi}\sqrt A\,\widehat g/(A+\eta^2)$。由一维 Fourier 变换 $\int_{\mathbb R}e^{-a|y|}e^{-iy\eta}dy=2a/(a^2+\eta^2)$（分两半轴积分，$a>0$），可知以切向 $L^2$ 函数表示的各法向切片（选取关于 $y$ 连续的 $L^2_x$ 代表元）为
 $$
 \mathcal F_x(E_1g)(\xi,y)=e^{-\sqrt{1+|\xi|^2}|y|}\widehat g(\xi).
 $$
