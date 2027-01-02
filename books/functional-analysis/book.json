@@ -776,12 +776,12 @@
     {
       "id": "implicit-explicit-monotone-evolution-time-discretization",
       "file": "153_implicit_explicit_monotone_evolution_time_discretization.md",
-      "title": "第一百五十三章 极大单调扰动流的隐显预解时间离散"
+      "title": "第一百五十三章 极大单调扰动演化的隐式–显式时间离散"
     },
     {
       "id": "quasi-monotone-implicit-resolvent-exponential-formula",
       "file": "154_quasi_monotone_implicit_resolvent_exponential_formula.md",
-      "title": "第一百五十四章 拟单调关系的全隐式预解与非线性指数公式"
+      "title": "第一百五十四章 弱单调关系的全隐式预解与非线性指数公式"
     },
     {
       "id": "moreau-sweeping-moving-convex-sets-catching-up",
