@@ -10,14 +10,14 @@ $$
 \operatorname{Osc}(f)=\operatorname*{ess\,sup}_{\mu}f-\operatorname*{ess\,inf}_{\mu}f .
 $$
 
-令能量 $\mathcal E(f)=\int|f'|^2d\mu$。对 $\varepsilon>0$，记 $\beta_*(\varepsilon)$ 为最小非负常数使
+令能量 $\mathcal E(f)=\int|f'|^2d\mu$。对 $\varepsilon>0$，记 $\beta_*(\varepsilon)$ 为使下列不等式成立的最小非负常数（不存在有限常数时定义为正无穷）：
 
 $$
 \operatorname{Var}_\mu f\le
 \beta_*(\varepsilon)\mathcal E(f)+\varepsilon\operatorname{Osc}(f)^2
 $$
 
-对所有有界局部绝对连续、有限能量函数成立。该最优系数等于对非常值测试函数的 $(\operatorname{Var}f-\varepsilon\operatorname{Osc}^2)/\mathcal E(f)$ 正部取上确界（能量有限且为零的局部绝对连续函数必常值）。因方差不超过振幅平方的 $1/4$（取函数本质上下确界的中点作为中心），$\varepsilon\ge1/4$ 时可取零。下文研究 $\varepsilon\downarrow0$ 的行为。
+对所有有界局部绝对连续、有限能量函数成立。该最优系数等于对非零能量测试函数的 $(\operatorname{Var}f-\varepsilon\operatorname{Osc}^2)/\mathcal E(f)$ 正部取上确界（能量有限且为零的局部绝对连续函数必常值）。因方差不超过振幅平方的 $1/4$（取函数本质上下确界的中点作为中心），$\varepsilon\ge1/4$ 时可取零。下文研究 $\varepsilon\downarrow0$ 的行为。
 
 设右半区 $V_+(x)=\mu([x,b))$、$W_+(x)=\int_m^x\rho(t)^{-1}dt$，左半区类似定义 $V_-(x)=\mu((a,x])$、$W_-(x)=\int_x^m\rho(t)^{-1}dt$。对 $0<v<1/2$ 定义截断判据系数
 
@@ -28,7 +28,7 @@ H(v)=\max\left\{
 \right\}.
 $$
 
-每个固定 $v>0$ 所定义的取值区域的闭包为相应半区的紧子区间（在中位点连续延拓取值 $W_\pm=0$），因此 $H(v)<\infty$。
+对每个固定 $0<v<1/2$ 所定义的取值区域的闭包为相应半区的紧子区间（在中位点连续延拓取值 $W_\pm=0$），因此 $H(v)<\infty$。
 
 ## 121.2 双侧分位数截断 Hardy 判据
 
@@ -38,11 +38,11 @@ $$
 \frac14 H(4\varepsilon)\le\beta_*(\varepsilon)\le4 H(\varepsilon/2).
 $$
 
-因此在这一维正连续密度设定下，任意正误差都存在有限的弱 Poincaré 系数。若 $H(v)$ 随 $v\downarrow0$ 无界，则不存在正的普通谱隙，但弱 Poincaré 不等式仍成立。
+因此在这一维正连续密度设定下，任意正误差都存在有限的弱 Poincaré 系数（对 $0<\varepsilon<1/8$ 由定理，对更大的参数利用误差项随参数增大而不减）。若 $H(v)$ 随 $v\downarrow0$ 无界，则下界表明弱系数不可能统一有界，从而不存在有限的普通 Poincaré 常数，但弱 Poincaré 不等式仍成立。
 
 **证明上界。** 选左右截断点 $a_\varepsilon<m<b_\varepsilon$，分别满足左外尾质量和右外尾质量为 $\varepsilon/2$。由于密度严格正且连续，两个分位点存在且唯一。令 $g=f-f(m)$，则 $\operatorname{Var}f\le\int g^2d\mu$。连续代表的值位于其本质上下界之间（否则在某个具有正测度的开区间上超出本质界），所以 $|g|\le\operatorname{Osc}(f)$，两侧外尾区的积分之和至多 $\varepsilon\operatorname{Osc}(f)^2$。
 
-在中心右半区 $(m,b_\varepsilon)$ 应用第117章双权 Hardy 不等式，导数能量权与函数积分权均取 $\rho$。该区间的尾积分为 $\int_x^{b_\varepsilon}\rho$, 不超过 $V_+(x)$，且这里 $V_+(x)\ge\varepsilon/2$，故 Hardy 常数不超过 $4H(\varepsilon/2)$。左半区作坐标反射后同理。两侧中心区的导数能量之和不超过总能量，由此得到上界。
+因 $f$ 局部绝对连续，$g$ 在包含 $m$ 的紧区间上绝对连续且 $g(m)=0$，故在中心右半区 $(m,b_\varepsilon)$ 应用第117章双权 Hardy 不等式，导数能量权与函数积分权均取 $\rho$。该区间的尾积分为 $\int_x^{b_\varepsilon}\rho$, 不超过 $V_+(x)$，且这里 $V_+(x)\ge\varepsilon/2$，故 Hardy 常数不超过 $4H(\varepsilon/2)$。左半区作坐标反射后同理。两侧中心区的导数能量之和不超过总能量，由此得到上界。
 
 **证明下界。** 固定右侧点 $x>m$，令 $f_x$ 在左半区为零，右半区定义为
 
@@ -50,7 +50,7 @@ $$
 f_x(y)=\frac{W_+(\min(y,x))}{W_+(x)}.
 $$
 
-函数值在 $[0,1]$，振幅等于一，外尾区恒取一。导数能量为 $1/W_+(x)$。由 $\mu(f_x\ne0)\le1/2$ 与 Cauchy–Schwarz 不等式，
+函数值在 $[0,1]$，振幅等于一，外尾区恒取一。在 $m<y<x$ 上导数为 $1/(\rho(y)W_+(x))$，其余几乎处处为零，故导数能量为 $1/W_+(x)$。由 $\mu(f_x\ne0)\le1/2$ 与 Cauchy–Schwarz 不等式，
 
 $$
 (\mu f_x)^2\le\tfrac12\mu(f_x^2),\qquad
@@ -83,7 +83,7 @@ $$
 V(x)W(x)=\frac{(1+x)^2-(1+x)^{1-\kappa}}{(\kappa-1)(\kappa+1)}.
 $$
 
-该函数随 $x\ge0$ 严格单调递增至无穷。设 $V(x_v)=v$，则 $1+x_v=(2v)^{-1/(\kappa-1)}$。因此
+该乘积函数在 $x\ge0$ 的导数为 $[2(1+x)+(\kappa-1)(1+x)^{-\kappa}]/[(\kappa-1)(\kappa+1)]>0$，且趋于无穷。对 $0<v<1/2$ 设唯一的 $x_v>0$ 满足 $V(x_v)=v$，则 $1+x_v=(2v)^{-1/(\kappa-1)}$。因此
 
 $$
 H(v)=\frac{(2v)^{-2/(\kappa-1)}-2v}{(\kappa-1)(\kappa+1)}
@@ -107,7 +107,7 @@ V(x)W(x)\sim\alpha^{-2}x^{2-2\alpha},\qquad
 \log(1/V(x))\sim x^\alpha.
 $$
 
-当 $v\downarrow0$，右分位点 $x_v\to\infty$，有 $x_v\sim[\log(1/v)]^{1/\alpha}$。无须要求该乘积函数在整个半轴上严格单调：当 $x$ 充分大时，它与单调递增函数 $x^{2-2\alpha}$ 同阶，而在其余紧区间有界。因此上确界 $H(v)$ 与 $x_v^{2-2\alpha}$ 同阶：下界取 $x_v$ 处的值、上界利用 $x\le x_v$ 及乘积函数的相应估计。由对称性，两半区的估计相同。所以
+当 $v\downarrow0$，右分位点 $x_v\to\infty$，有 $x_v\sim[\log(1/v)]^{1/\alpha}$。无须要求该乘积函数在整个半轴上严格单调：当 $x$ 充分大时，它与单调递增函数 $x^{2-2\alpha}$ 同阶，而在其余紧区间有界。因此上确界 $H(v)$ 与 $x_v^{2-2\alpha}$ 同阶：下界取 $x_v$ 处的值；上界为紧区间上一致常数与 $x_v^{2-2\alpha}$ 的常数倍之和（当 $v$ 充分小时 $x_v$ 已趋于无穷）。由对称性，两半区的估计相同。所以
 
 $$
 \beta_*(\varepsilon)\asymp_\alpha
@@ -144,7 +144,7 @@ $$
 
 <div data-mb-exercise="ch121-ex05">
 
-设 $\beta_*(\varepsilon)$ 在 $\varepsilon\downarrow0$ 时有界。证明普通 Poincaré 不等式对有界局部绝对连续函数成立，并推广到所有有限能量、平方可积的局部绝对连续函数。
+设 $\beta_*(\varepsilon)$ 在 $\varepsilon\downarrow0$ 时有界。证明普通 Poincaré 不等式对有界、有限能量的局部绝对连续函数成立，并推广到所有有限能量、平方可积的局部绝对连续函数。
 
 </div>
 

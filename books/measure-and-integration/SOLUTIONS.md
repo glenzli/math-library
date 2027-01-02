@@ -7136,7 +7136,7 @@ $$
 \right)
 $$
 
-（此处 $0<\varepsilon_-,\varepsilon_+<1/2$，确保中心两半区非空）。若分布左右尾衰减不相同，可以把更多尾误差分配给较重的一侧，从而降低该最大值。对称分布用等分即可获得上一章的量级；不必预设任意分布皆以等分为最优。
+（此处 $0<\varepsilon_-,\varepsilon_+<1/2$，确保中心两半区非空）。若某侧的截断乘积上确界严格大于另一侧，可考虑向该侧增加误差预算：它的上确界不增，而另一侧的上确界不减，是否严格改善需比较这两个函数。对于对称分布，两侧函数相同且关于预算非增；任何分配至少有一侧预算不超过 $\varepsilon/2$，故等分使该最大值最小。非对称情形不必以等分为最优。
 
 </div>
 
@@ -7175,9 +7175,9 @@ $$
 
 <div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
 
-若 $a\le f\le b$，对预解极小点 $v$ 作截断 $\tilde v=\max(a,\min(v,b))$，每点离 $f$ 的距离不增加，同时 $|\tilde v'|\le|v'|$ 几乎处处，故整个极小目标不增。由严格凸极小问题的唯一性，$v=\tilde v$ 几乎处处，即 $J_\lambda$ 保留区间约束。有限次迭代仍保留，且满足区间约束的函数集合在 $L^2$ 中闭，所以对 $t>0$ 由 $J_{t/n}^n\to P_t$ 强收敛传递约束；$t=0$ 为恒等算子。取 $a,b$ 为原函数本质上下界即振幅不增。
+设 $f$ 有界实值且 $a\le f\le b$ 几乎处处，$\lambda>0$；对预解极小点 $v$ 作截断 $\tilde v=\max(a,\min(v,b))$，每点离 $f$ 的距离不增加，同时 $|\tilde v'|\le|v'|$ 几乎处处，故整个极小目标不增。由严格凸极小问题的唯一性，$v=\tilde v$ 几乎处处，即 $J_\lambda$ 保留区间约束。有限次迭代仍保留，且满足区间约束的函数集合在 $L^2$ 中闭，所以对 $t>0$ 由 $J_{t/n}^n\to P_t$ 强收敛传递约束；$t=0$ 为恒等算子。取 $a,b$ 为原函数本质上下界即振幅不增。
 
-此外常函数 $1$ 的形式能量为零；由形式表示，$1\in D(A)$、$A1=0$。所以 $P_t1=1$，由自伴性，$\mu(P_tf)=\langle P_tf,1\rangle=\langle f,P_t1\rangle=\mu f$。
+此外常函数 $1$ 属于形式域且与所有形式域测试函数的能量双线性形式值均为零；由形式表示，$1\in D(A)$、$A1=0$。所以 $P_t1=1$，由自伴性，$\mu(P_tf)=\langle P_tf,1\rangle=\langle f,P_t1\rangle=\mu f$。
 
 </div>
 
@@ -7202,7 +7202,7 @@ $$
 
 <div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
 
-$\kappa=2$ 时弱常数指数为 $\gamma=2/(\kappa-1)=2$。上界给方差 $\le C O^2(1+t)^{-1/2}$。在振幅一的统一测试类中，选上一章尾部测试点 $x\asymp\sqrt t$，则尾质量 $\asymp x^{-1}\asymp t^{-1/2}$、$V_+(x)W(x)\asymp x^2\asymp t$，故谱 Jensen 下界同阶。因此 $D(t)\asymp (1+t)^{-1/2}$。
+对 $t\ge1$ 考虑以下大时间估计。$\kappa=2$ 时弱常数指数为 $\gamma=2/(\kappa-1)=2$。上界给方差 $\le C O^2(1+t)^{-1/2}$。在振幅一的统一测试类中，选上一章尾部测试点 $x\asymp\sqrt t$，则尾质量 $\asymp x^{-1}\asymp t^{-1/2}$、$V_+(x)W(x)\asymp x^2\asymp t$，故谱 Jensen 下界同阶。因此 $D(t)\asymp (1+t)^{-1/2}$。
 
 $\kappa=5$ 时 $\gamma=1/2$，上界指数 $1/\gamma=2$；相同的截断位置 $x\asymp\sqrt t$ 产生尾质量 $x^{-4}\asymp t^{-2}$，指数因子仍有正的统一下界，故统一方差量级为 $(1+t)^{-2}$。
 
@@ -7216,7 +7216,7 @@ $\kappa=5$ 时 $\gamma=1/2$，上界指数 $1/\gamma=2$；相同的截断位置 
 
 <div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
 
-令 $g=f_x-\mu f_x$，谱测度 $\sigma$ 的总质量 $V_0=\|g\|_2^2\ge V_+(x)/2$，第一矩 $\int\lambda d\sigma=\mathcal E(g,g)=1/W(x)$。归一化为概率 $\sigma/V_0$，对凸函数 $e^{-2t\lambda}$ 应用 Jensen 不等式：
+令 $g=f_x-\mu f_x$，记 $W(x)=W_+(x)$，谱测度 $\sigma$ 的总质量 $V_0=\|g\|_2^2\ge V_+(x)/2$，第一矩 $\int\lambda d\sigma=\mathcal E(g,g)=1/W(x)$。归一化为概率 $\sigma/V_0$，对凸函数 $e^{-2t\lambda}$ 应用 Jensen 不等式：
 
 $$
 \operatorname{Var}(P_tf_x)
@@ -7233,7 +7233,7 @@ $$
 
 <div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
 
-对固定非零 $f$，函数 $r\mapsto(\|f\|_2^2-r\mathcal E(f))/\|f\|_1^2$ 为仿射且斜率非正，所以其上确界 $\beta_*$ 非增。对 $0\le\theta\le1$，每个仿射函数在 $\theta r+(1-\theta)s$ 的值等于其在 $r,s$ 的加权和，取上确界后不超过 $\theta\beta_*(r)+(1-\theta)\beta_*(s)$，即凸性。常数函数 $f=1$ 有能量零、两个范数均为一，故 $\beta_*\ge1$。谱测度给
+对固定非零形式域函数 $f$，函数 $r\mapsto(\|f\|_2^2-r\mathcal E(f))/\|f\|_1^2$ 为仿射且斜率非正，所以其上确界 $\beta_*$ 非增。对 $0\le\theta\le1$，每个仿射函数在 $\theta r+(1-\theta)s$ 的值等于其在 $r,s$ 的加权和，取上确界后不超过 $\theta\beta_*(r)+(1-\theta)\beta_*(s)$，即凸性。常数函数 $f=1$ 有能量零、两个范数均为一，故 $\beta_*\ge1$。谱测度给
 
 $$
 \|f\|_2^2=\int(1-e^{-t\lambda})\,d\nu_f+\langle f,P_tf\rangle
@@ -7246,7 +7246,7 @@ $$
 
 <div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
 
-以 $a=\|f\|_1^2$ 归一化 $u=\|f\|_2^2/a$、$e=\mathcal E(f)/a$。超 Poincaré 给 $u\le re+Kr^{-d/2}$ 对 $0<r\le1$ 成立。若 $u\ge2K$，取 $r=(2K/u)^{2/d}$，得 $u^{1+2/d}\le2(2K)^{2/d}e$；否则 $u^{1+2/d}\le(2K)^{2/d}u$。合并即 $u^{1+2/d}\le C(e+u)$。乘 $a^{1+2/d}$ 得
+设 $f$ 为非零形式域函数，$d>0$、$K\ge1$；以 $a=\|f\|_1^2$ 归一化 $u=\|f\|_2^2/a$、$e=\mathcal E(f)/a$。超 Poincaré 给 $u\le re+Kr^{-d/2}$ 对 $0<r\le1$ 成立。若 $u\ge2K$，取 $r=(2K/u)^{2/d}$，得 $u^{1+2/d}\le2(2K)^{2/d}e$；否则 $u^{1+2/d}\le(2K)^{2/d}u$。合并即 $u^{1+2/d}\le C(e+u)$。乘 $a^{1+2/d}$ 得
 
 $$
 \|f\|_2^{2+4/d}\le C(\mathcal E(f)+\|f\|_2^2)\|f\|_1^{4/d}.
@@ -7258,7 +7258,7 @@ $$
 
 <div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
 
-令 $v(t)=\|P_tf\|_2^2/\|f\|_1^2$。由谱定理求导有 $v'=-2\mathcal E(P_tf)/\|f\|_1^2\le0$，且收缩性给 $\|P_tf\|_1\le\|f\|_1$。如果 $v\ge2K$，超 Poincaré 中选 $r=(2K/v)^{2/d}$ 可得
+对非零 $f\in L^1\cap L^2$，令 $v(t)=\|P_tf\|_2^2/\|f\|_1^2$。在 $t>0$，由谱定理求导得 $v'=-2\mathcal E(P_tf)/\|f\|_1^2\le0$，且收缩性给 $\|P_tf\|_1\le\|f\|_1$。如果 $v\ge2K$，超 Poincaré 中选 $r=(2K/v)^{2/d}$ 可得
 
 $$
 v'\le-cv^{1+2/d},\qquad c=(2K)^{-2/d}.
@@ -7302,7 +7302,7 @@ $$
 
 <div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
 
-令 $w=\|f\|_2^2>0$、$a=\|f\|_1^2$，用 $\nu=f^2\mu/w$ 作概率。则 $\int \sqrt w/|f|\,d\nu=\sqrt{a/w}$，由 Jensen 不等式得 $\int\log(\sqrt w/|f|)d\nu\le\tfrac12\log(a/w)$。乘 $-2w$ 即 $\operatorname{Ent}_\mu(f^2)\ge w\log(w/a)$，熵正无穷时结论仍成立。LSI $\operatorname{Ent}(f^2)\le C\mathcal E(f)$ 因而给 $e=\mathcal E(f)/a\ge (u/C)\log u$，其中 $u=w/a\ge1$。函数 $H(u)=u-(r/C)u\log u$ 严格凹，$H'(u)=1-(r/C)(1+\log u)$。若 $0<r\le C$，唯一最大点 $e^{C/r-1}$ 在定义域内，其值为 $(r/C)e^{C/r-1}$；若 $r>C$，在 $[1,\infty)$ 上导数负，最大值 $H(1)=1$。对所有测试取上确界得到相应的 $\beta_*(r)$ 上界。
+对非零实值形式域函数 $f$，令 $w=\|f\|_2^2>0$、$a=\|f\|_1^2$，用 $\nu=f^2\mu/w$ 作概率。则 $\int \sqrt w/|f|\,d\nu=\sqrt{a/w}$，由 Jensen 不等式得 $\int\log(\sqrt w/|f|)d\nu\le\tfrac12\log(a/w)$。乘 $-2w$ 即 $\operatorname{Ent}_\mu(f^2)\ge w\log(w/a)$，熵正无穷时结论仍成立。LSI $\operatorname{Ent}(f^2)\le C\mathcal E(f)$ 因而给 $e=\mathcal E(f)/a\ge (u/C)\log u$，其中 $u=w/a\ge1$。函数 $H(u)=u-(r/C)u\log u$ 严格凹，$H'(u)=1-(r/C)(1+\log u)$。若 $0<r\le C$，唯一最大点 $e^{C/r-1}$ 在定义域内，其值为 $(r/C)e^{C/r-1}$；若 $r>C$，在 $[1,\infty)$ 上导数负，最大值 $H(1)=1$。对所有测试取上确界得到相应的 $\beta_*(r)$ 上界。
 
 </div>
 
@@ -7320,13 +7320,13 @@ $$
 
 <div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
 
-令 $g_t=P_tg$，初值有正下界、有限上界和有界前两阶导数。半群保这些界及总质量，且 $\partial_tg_t=g_t''-xg_t'$。对熵求导因总质量不变只剩 $\int(1+\log g_t)\partial_tg_t\,d\gamma$；高斯分部积分给
+令 $g_t=P_tg$，初值有正下界、有限上界和有界前两阶导数。半群保持给定上下界及总质量，且 $\partial_tg_t=g_t''-xg_t'$。固定紧正时间区间，时间导数由可积的 $C(1+|x|)$ 控制且对数有界；因总质量不变，对熵求导只剩 $\int(1+\log g_t)\partial_tg_t\,d\gamma$；高斯分部积分给
 
 $$
 \frac d{dt}\operatorname{Ent}_\gamma(g_t)=-\int\frac{|g_t'|^2}{g_t}\,d\gamma .
 $$
 
-有界性和高斯尾保证截断边界消失，正下界保证分母不趋零。导数交换下，用 Cauchy–Schwarz 将 $P_tg'$ 写成 $P_t[(g'/\sqrt g)\sqrt g]$，得 $|g_t'|^2/g_t\le e^{-2t}P_t(|g'|^2/g)$。积分并用不变性，Fisher 信息不超过初值的 $e^{-2t}$ 倍。Mehler 表示和有界收敛定理给 $g_t$ 趋于常数均值，熵趋零，故从零到无穷积分耗散式得 $\operatorname{Ent}_\gamma(g)\le\tfrac12\int |g'|^2/g\,d\gamma$。取 $g=f^2+\varepsilon$，$f\in C_c^\infty$，有 $|g'|^2/g\le4|f'|^2$；令 $\varepsilon\downarrow0$ 得所求 $\operatorname{Ent}_\gamma(f^2)\le2\int |f'|^2d\gamma$。一般形式域用截断、光滑卷积逼近并取几乎处处收敛子列，熵由 $s\log s\ge-1/e$ 和 Fatou 下半连续，能量通过形式范数收敛，故同一常数适用。
+有界性和高斯尾保证截断边界消失，正下界保证分母不趋零。导数交换下，用 Cauchy–Schwarz 将 $P_tg'$ 写成 $P_t[(g'/\sqrt g)\sqrt g]$，得 $|g_t'|^2/g_t\le e^{-2t}P_t(|g'|^2/g)$。积分并用不变性，Fisher 信息不超过初值的 $e^{-2t}$ 倍。Mehler 表示和有界收敛定理给 $g_t$ 趋于常数均值，熵趋零，且初始时刻由有界支配收敛得到熵的连续性，故从零到无穷积分耗散式得 $\operatorname{Ent}_\gamma(g)\le\tfrac12\int |g'|^2/g\,d\gamma$。取 $g=f^2+\varepsilon$，$f\in C_c^\infty$，有 $|g'|^2/g\le4|f'|^2$；令 $\varepsilon\downarrow0$ 得所求 $\operatorname{Ent}_\gamma(f^2)\le2\int |f'|^2d\gamma$。一般形式域用截断、光滑卷积逼近并取几乎处处收敛子列，熵由 $s\log s\ge-1/e$ 和 Fatou 下半连续，能量通过形式范数收敛，故同一常数适用。
 
 </div>
 
@@ -7353,7 +7353,7 @@ $$
 
 <div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
 
-令 $u(t)=\|P_tf\|_2^2/\|f\|_1^2$。由谱定理求导 $u'(t)=-2\mathcal E(P_tf)/\|f\|_1^2$。再用 $L^1$ 压缩及超 Poincaré，有 $u(t)\le r\mathcal E(P_tf)/\|f\|_1^2+\beta(r)$。若 $u(t)>U$，取 $r=r(u(t))$ 且 $\beta(r(u(t)))\le u(t)/2$，得 $u'\le-u/r(u)$。因为 $u$ 非增，在 $(0,t]$ 全程超过 $U$；函数 $\Psi(v)=\int_v^\infty r(w)/w\,dw$ 的导数为 $-r(v)/v$，所以
+取非零 $f\in L^1\cap L^2$，令 $u(t)=\|P_tf\|_2^2/\|f\|_1^2$。由谱定理在 $t>0$ 求导 $u'(t)=-2\mathcal E(P_tf)/\|f\|_1^2$。再用 $L^1$ 压缩及超 Poincaré，有 $u(t)\le r\mathcal E(P_tf)/\|f\|_1^2+\beta(r)$。若 $u(t)>U$，取 $r=r(u(t))$ 且 $\beta(r(u(t)))\le u(t)/2$，得 $u'\le-u/r(u)$。因为 $u$ 非增，在 $(0,t]$ 全程超过 $U$；函数 $\Psi(v)=\int_v^\infty r(w)/w\,dw$ 的导数为 $-r(v)/v$，所以
 
 $$
 \frac{d}{ds}\Psi(u(s))\ge1\quad(0<s\le t).
@@ -7432,19 +7432,19 @@ $$
 
 <div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
 
-当 $B(t)=\|P_t\|_{1\to\infty}<\infty$，对 $f\in L^1\cap L^2$，$\|P_{t/2}f\|_2^2=\langle f,P_tf\rangle\le B(t)\|f\|_1^2$，故 $\|P_{t/2}\|_{1\to2}\le\sqrt{B(t)}$，对偶给 $\|P_{t/2}\|_{2\to\infty}\le\sqrt{B(t)}$。取标准正交基 $(e_j)$，对任意有限有理（复情形有理实、虚部）系数组合，几乎处处
+当 $B(t)=\|P_t\|_{1\to\infty}<\infty$，对 $f\in L^1\cap L^2$，$\|P_{t/2}f\|_2^2=\langle f,P_tf\rangle\le B(t)\|f\|_1^2$，故 $\|P_{t/2}\|_{1\to2}\le\sqrt{B(t)}$，对偶给 $\|P_{t/2}\|_{2\to\infty}\le\sqrt{B(t)}$。在 $L^2(\mu)$ 可分的假设下取标准正交基 $(e_j)$，对任意有限有理（复情形有理实、虚部）系数组合，几乎处处
 
 $$
 |\sum_{j=1}^n c_j P_{t/2}e_j(x)|\le\sqrt{B(t)}(\sum_{j=1}^n |c_j|^2)^{1/2}.
 $$
 
-这些组合可数，去掉共同零测集后所有组合同时成立。固定点 $x$，系数在有限维稠密，故所有系数均满足；取单位系数上确界得到 $\sum_{j=1}^n|P_{t/2}e_j(x)|^2\le B(t)$，再令 $n\to\infty$。由于 $\mu(X)=1$，积分和 Tonelli 给 $\sum_j\|P_{t/2}e_j\|_2^2\le B(t)$，这就是概率归一化发挥作用之处。故 $P_{t/2}$ 为 Hilbert–Schmidt，而 $P_t=P_{t/2}^*P_{t/2}$ 的迹等于此平方 Hilbert–Schmidt 范数，得 $\operatorname{Tr}(P_t)\le B(t)$。
+这些组合可数，去掉共同零测集后所有组合同时成立。固定点 $x$，系数在有限维稠密，故所有系数均满足；取单位系数上确界得到 $\sum_{j=1}^n|P_{t/2}e_j(x)|^2\le B(t)$，无限维时再令 $n\to\infty$，有限维时直接对全基求和。由于 $\mu(X)=1$，积分和 Tonelli 给 $\sum_j\|P_{t/2}e_j\|_2^2\le B(t)$，这就是概率归一化发挥作用之处。故 $P_{t/2}$ 为 Hilbert–Schmidt 算子，而 $P_t=P_{t/2}^*P_{t/2}$ 的迹等于此平方 Hilbert–Schmidt 范数，得 $\operatorname{Tr}(P_t)\le B(t)$。
 
 </div>
 
 <div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
 
-令 $E_\lambda=\mathbf1_{[0,\lambda]}(A)$。若 $\xi_j$ 为其像中的单位向量，谱定理给
+在 $t>0$ 且 $B(t)<\infty$ 的假设下，令 $E_\lambda=\mathbf1_{[0,\lambda]}(A)$。若 $\xi_j$ 为其像中的单位向量，谱定理给
 
 $$
 \langle \xi_j,P_t\xi_j\rangle=\int_0^\lambda e^{-t a}d\nu_{\xi_j}(a)\ge e^{-t\lambda}.
@@ -7480,7 +7480,7 @@ $$
 \int e^{ux-u^2/2}e^{vx-v^2/2}d\gamma(x)=e^{uv}.
 $$
 
-在固定紧参数邻域内被积函数及其任意有限阶导数由多项式乘 $e^{C|x|}$ 控制，高斯测度下可积。因此取 $u,v$ 导数后在零参数评价，右侧只有同阶项非零，得 $\int H_nH_m d\gamma=n!\mathbf1_{\{n=m\}}$。各 $H_n$ 首一恰 $n$ 次，故张成所有多项式。若 $f\in L^2(\gamma)$ 与之全部正交，整函数 $F(z)=\int f(x)e^{zx}d\gamma(x)$ 的各阶零点导数皆零（整性由 Cauchy–Schwarz 和高斯指数矩的支配得出），所以恒零。其虚轴取值是 $L^1(dx)$ 函数 $f(x)e^{-x^2/2}/\sqrt{2\pi}$ 的 Fourier 变换，唯一性给 $f=0$。故 $H_n/\sqrt{n!}$ 是完备标准正交基。
+在固定紧参数邻域内被积函数及其任意有限阶导数由多项式乘 $e^{C|x|}$ 控制，高斯测度下可积。因此取 $u,v$ 导数后在零参数评价，右侧只有同阶项非零，得 $\int H_nH_m d\gamma=n!\mathbf1_{\{n=m\}}$。各 $H_n$ 首一恰 $n$ 次，故张成所有多项式。若 $f\in L^2(\gamma)$ 与之全部正交，整函数 $F(z)=\int f(x)e^{zx}d\gamma(x)$ 的各阶零点导数皆零（整性由 Cauchy–Schwarz 和高斯指数矩得出：当 $|z|\le R$ 时，任意固定阶 $k$ 导数的被积函数由可积的 $|f(x)||x|^k e^{R|x|}$ 控制），所以恒零。其虚轴取值是 $L^1(dx)$ 函数 $f(x)e^{-x^2/2}/\sqrt{2\pi}$ 的 Fourier 变换，唯一性给 $f=0$。故 $H_n/\sqrt{n!}$ 是完备标准正交基。
 
 由 Mehler 表示，
 
@@ -7490,7 +7490,7 @@ e^{ze^{-t}x-z^2/2}\int e^{z\sqrt{1-e^{-2t}}\,y}d\gamma(y)
 =e^{ze^{-t}x-z^2e^{-2t}/2}.
 $$
 
-对 $z$ 作 $n$ 阶导数并在零处取值，高斯指数矩控制交换微分，得 $P_tH_n=e^{-nt}H_n$。因此非负生成元在第 $n$ 个基向量上的特征值为 $n$。
+对 $z$ 作 $n$ 阶导数并在零处取值，高斯指数矩控制交换微分，得 $P_tH_n=e^{-nt}H_n$。由 $t^{-1}(P_tH_n-H_n)\to-nH_n$ 在 $L^2(\gamma)$ 中成立，故 $H_n\in D(A)$ 且非负生成元在对应基向量上的特征值为 $n$。
 
 </div>
 
