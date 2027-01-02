@@ -11,7 +11,7 @@
 3. [切空间、微分与切丛](03_tangent_vectors_and_differentials.md)
 4. [余切空间与一形式](04_cotangent_vectors_and_one_forms.md)
 5. [交替形式与外微分](05_exterior_forms_and_exterior_derivative.md)
-6. [外微分、边界取向与 Stokes 的平面版本](06_stokes_on_rectangles.md)
+6. [外微分、边界取向与平面 Green–Stokes 公式](06_stokes_on_rectangles.md)
 7. [黎曼度量与曲线长度](07_riemannian_metrics.md)
 8. [坐标域内的度量联络](08_metric_connection_on_coordinate_domains.md)
 9. [坐标域中的测地线](09_geodesic_equation_in_coordinates.md)
