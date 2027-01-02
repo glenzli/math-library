@@ -4104,7 +4104,7 @@ $$
 \int_0^\infty(1-e^{-tu})s e^{-su}\,du=s/s-s/(t+s)=t/(t+s).
 $$
 
-给定 $F(t)=a+bt+\int t/(t+s)\,d\rho(s)$，$\rho$ 正且 $\int(1+s)^{-1}d\rho(s)<\infty$。由 Tonelli 定理，
+给定 $F(t)=a+bt+\int t/(t+s)\,d\rho(s)$，$\rho$ 正且 $\int(1+s)^{-1}d\rho(s)<\infty$。由加权可积条件知 $\rho((0,R])<\infty$，故 $\rho$ 是 $\sigma$-有限测度，对非负核应用 Tonelli 定理，得
 
 $$
 F(t)=a+bt+\int_0^\infty(1-e^{-tu})m(u)\,du,\quad
@@ -4144,7 +4144,7 @@ m(u)=\frac1\pi\int_0^\infty s^{1/2}e^{-su}\,ds
 =\frac{\Gamma(3/2)}{\pi}u^{-3/2}=\frac{1}{2\sqrt\pi}u^{-3/2}.
 $$
 
-这里 $\Gamma(1/2)=\sqrt\pi$（高斯积分换元），$\Gamma(3/2)=\Gamma(1/2)/2$。还可独立验证归一化常数：分部积分，
+这里 $\Gamma(1/2)=\sqrt\pi$（高斯积分换元），$\Gamma(3/2)=\Gamma(1/2)/2$。还可独立验证归一化常数：先在 $[\varepsilon,R]$ 上分部积分，再由以下边界估计取极限，得
 
 $$
 \int_0^\infty(1-e^{-tu})u^{-3/2}du
@@ -4240,7 +4240,7 @@ $$
 \mu=2\delta_1+3\delta_0+\frac23\delta_{1/6},\qquad f(1)=\frac{17}3.
 $$
 
-对 $t\in[1/2,2]$、$u\in[0,1]$，有 $|t-1|\le1$、$1+(t-1)u\ge1/2$，故 $|\partial_u K_t|\le4$。若网格单元直径至多 $1/10$，则在每个单元内用代表点核值近似原核的误差至多 $4/10$，积分后总误差至多 $4\cdot(1/10)\cdot17/3=34/15$。该一致误差上界未利用原测度仅含三个原子的特殊结构；如果网格代表点分别直接选择三点的原位置，则可精确表达原函数，此时不会产生逼近误差。
+对 $t\in[1/2,2]$、$u\in[0,1]$，有 $|t-1|\le1$、$1+(t-1)u\ge1/2$，故 $|\partial_u K_t|\le4$。若网格单元直径至多 $1/10$，则在每个单元内用代表点核值近似原核的误差至多 $4/10$，积分后总误差至多 $4\cdot(1/10)\cdot17/3=34/15$。该一致误差上界未利用原测度仅含三个原子的特殊结构；如果三个原子所在单元的代表点均直接选为该原子位置（它们的最小间距为 $1/6>1/10$，故分属不同单元），则可精确表达原函数，此时不会产生逼近误差。
 
 </div>
 
@@ -4248,7 +4248,7 @@ $$
 
 <div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
 
-**解答。** 设 $f(t)=b+\sum_j c_j/(t+s_j)$，$c_j>0$、$s_j\ge0$ 互异。记极点为 $r_1<\cdots<r_m\le0$。在每个不含极点的实区间上，$f'(t)=-\sum_jc_j/(t+s_j)^2<0$。相邻极点间，左端右极限为正无穷、右端左极限为负无穷，故每个间隙恰有一个简单零点。最右极点的右侧各分母为正，故无零点。最左极点的左侧，若 $b=0$，各分母都负，所以 $f<0$；若 $b>0$，$f$ 在负无穷远处趋 $b$，在最左极点左侧趋负无穷，得到一个简单零点。故找到严格负的简单零点数为 $m-1$（$b=0$）或 $m$（$b>0$）。
+**解答。** 设 $f(t)=b+\sum_j c_j/(t+s_j)$，$b\ge0$、$c_j>0$、$s_j\ge0$ 互异且 $m\ge1$。记极点为 $r_1<\cdots<r_m\le0$。在每个不含极点的实区间上，$f'(t)=-\sum_jc_j/(t+s_j)^2<0$。相邻极点间，左端右极限为正无穷、右端左极限为负无穷，故每个间隙恰有一个简单零点。最右极点的右侧各分母为正，故无零点。最左极点的左侧，若 $b=0$，各分母都负，所以 $f<0$；若 $b>0$，$f$ 在负无穷远处趋 $b$，在最左极点左侧趋负无穷，得到一个简单零点。故找到严格负的简单零点数为 $m-1$（$b=0$）或 $m$（$b>0$）。
 
 将各项通分，以 $\prod_j(t+s_j)$ 作分母。因为每个极点留数为 $c_j$ 正，没有极点被约去。当 $b>0$ 时分子次数 $m$；当 $b=0$ 时分子最高项系数为 $\sum_jc_j>0$、次数 $m-1$。找到的根数已等于分子次数，因此不能再存在其他复根。
 
@@ -4281,7 +4281,7 @@ $$
 
 <div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
 
-**解答。** 设 $f$ 为非零 Stieltjes 函数。第74章的原子网格逼近给非零有理 Stieltjes 函数 $f_h$，保持 $f_h(1)=f(1)>0$，并局部一致趋于 $f$。有理情形的题二保证 $g_h(t)=1/(t f_h(t))$ 为 Stieltjes 函数。由紧化核严格正，$f(t)>0$ 对每个 $t>0$ 成立，所以 $g_h(t)\to1/(t f(t))$ 是有限正值。点态闭性给 $1/(tf(t))$ 属于 Stieltjes 类。第73章中完全 Bernstein 函数由其商 $F(t)/t$ 为 Stieltjes 来刻画，因此 $1/f$ 为完全 Bernstein 函数。反向，设非零完全 Bernstein 函数 $F$，$g=F/t$ 为非零 Stieltjes；把上述结果应用于 $g$，得到 $1/(tg)=1/F$ 为 Stieltjes。恒零函数无有限倒数；若不排除它，上述正性与有限逐点极限的论证不成立，故必须限定非零。
+**解答。** 设 $f$ 为非零 Stieltjes 函数。由第74章原子网格逼近选取一列 $h_n\downarrow0$，给出非零有理 Stieltjes 函数 $f_{h_n}$，保持 $f_{h_n}(1)=f(1)>0$，并局部一致趋于 $f$。有理情形的题二保证 $g_{h_n}(t)=1/(t f_{h_n}(t))$ 为 Stieltjes 函数。由紧化核严格正，$f(t)>0$ 对每个 $t>0$ 成立，所以 $g_{h_n}(t)\to1/(t f(t))$ 是有限正值。点态闭性给 $1/(tf(t))$ 属于 Stieltjes 类。第73章中完全 Bernstein 函数由其商 $F(t)/t$ 为 Stieltjes 来刻画，因此 $1/f$ 为完全 Bernstein 函数。反向，设非零完全 Bernstein 函数 $F$，$g=F/t$ 为非零 Stieltjes；把上述结果应用于 $g$，得到 $1/(tg)=1/F$ 为 Stieltjes。恒零函数无有限倒数；若不排除它，上述正性与有限逐点极限的论证不成立，故必须限定非零。
 
 </div>
 
@@ -4314,7 +4314,7 @@ $$
 F(G(t))=a+bG(t)+\int\frac{G(t)}{G(t)+s}\,d\rho(s).
 $$
 
-被积函数属于完全 Bernstein 类、连续依赖 $s$，且每个固定正 $t$ 处积分有限。第一题说明完整积分仍属于该类，故复合成立。若 $f$ 为非零 Stieltjes 函数，则 $1/f$ 为完全 Bernstein，所以 $(1/f)\circ G$ 是非零完全 Bernstein，再取倒数得 $f\circ G$ 为 Stieltjes。$f=0$ 时复合为零，结论也成立。不能把这一性质任意推广到两个 Stieltjes 函数，例如 $f(t)=1/t$ 就为 Stieltjes，而 $f(f(t))=t$ 严格递增，不可能是非恒定递减的 Stieltjes 函数。
+被积函数属于完全 Bernstein 类、连续依赖 $s$，且每个固定正 $t$ 处积分有限，$\rho$ 由加权条件知在紧子区间上有限。第一题说明完整积分仍属于该类，故复合成立。若 $f$ 为非零 Stieltjes 函数，则 $1/f$ 为完全 Bernstein，所以 $(1/f)\circ G$ 是非零完全 Bernstein，再取倒数得 $f\circ G$ 为 Stieltjes。$f=0$ 时复合为零，结论也成立。不能把这一性质任意推广到两个 Stieltjes 函数，例如 $f(t)=1/t$ 就为 Stieltjes，而 $f(f(t))=t$ 严格递增，不可能是非恒定递减的 Stieltjes 函数。
 
 </div>
 
@@ -4362,7 +4362,7 @@ $$
 
 <div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
 
-对紧集 $K\subset\Omega$，记 $R=\max_{z\in K}|z|$。若 $s>2R+1$，则 $|z+s|\ge s-R>s/2$，故 $|z/(z+s)|\le2R/s\le4R/(1+s)$。对 $0\le s\le2R+1$，$|z+s|$ 在紧乘积上连续且不为零，有严格正下界，因此 $|z/(z+s)|(1+s)$ 在该乘积上有有限上界。联合两部分得 $|z/(z+s)|\le C_K/(1+s)$。该主控关于 $\rho$ 可积，故积分在 $\Omega$ 连续。任意紧含于 $\Omega$ 的三角形围道上，使用该主控交换 $\rho$ 积分与围道积分；每个固定 $s$ 的核解析，内层围道积分为零，Morera 定理给整体解析。对 $z=x+iy,y>0$，
+对非空紧集 $K\subset\Omega$，记 $R=\max_{z\in K}|z|$。若 $s>2R+1$，则 $|z+s|\ge s-R>s/2$，故 $|z/(z+s)|\le2R/s\le4R/(1+s)$。对 $0\le s\le2R+1$，$|z+s|$ 在紧乘积上连续且不为零，有严格正下界，因此 $|z/(z+s)|(1+s)$ 在该乘积上有有限上界。联合两部分得 $|z/(z+s)|\le C_K/(1+s)$。该主控关于 $\rho$ 可积，故积分在 $\Omega$ 连续。任意紧含于 $\Omega$ 的三角形围道上，使用该主控交换 $\rho$ 积分与围道积分；每个固定 $s$ 的核解析，内层围道积分为零，Morera 定理给整体解析。对 $z=x+iy,y>0$，
 
 $$
 \operatorname{Im}\frac{z}{z+s}
@@ -4388,7 +4388,7 @@ $$
 
 <div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
 
-取 $0<c<d$。$F$ 在正区间的邻域解析且区间上的值实，故连续性和紧邻域上的一致连续性说明 $\sup_{x\in[c,d]}|\operatorname{Im}F(x+iy)|\to0$。所以对 $x$ 积分的极限为零。由第二题的虚部公式，所有项非负，应用 Tonelli 定理并仅保留 $u\in(c,d)$ 的积分，
+取 $0<c<d$。$F$ 在正区间的邻域解析且区间上的值实，故连续性和紧邻域上的一致连续性说明 $\sup_{x\in[c,d]}|\operatorname{Im}F(x+iy)|\to0$。所以对 $x$ 积分的极限为零。由习题 77.2 的虚部公式，所有项非负，应用 Tonelli 定理并仅保留 $u\in(c,d)$ 的积分，
 
 $$
 \int_c^d\operatorname{Im}F(x+iy)dx\ge
@@ -4401,14 +4401,14 @@ $$
 
 <div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
 
-由测度的非正支撑条件，令 $s=-u$，得 $F(z)=A+bz+\int(sz-1)/(s+z)d\widetilde\tau(s)$。在固定正点 $t$ 附近，取 $|z-t|<t/2$，核对全部 $s\ge0$ 一致有界，$\widetilde\tau$ 有限，故实轴上该式也成立。对 $0<t<1$，利用 $(st-1)/(s+t)=s-(1+s^2)/(s+t)$ 作核的差分，而不单独积分其中的 $s$，得到
+由测度的非正支撑条件，令 $s=-u$，得 $F(z)=A+bz+\int(sz-1)/(s+z)d\widetilde\tau(s)$。在固定正点 $t$ 附近，取 $|z-t|<t/2$，有核的绝对值不超过 $((3t/2)s+1)/(s+t/2)$，故在 $s\ge0$ 上一致有界，$\widetilde\tau$ 有限，故实轴上该式也成立。对 $0<t<1$，利用 $(st-1)/(s+t)=s-(1+s^2)/(s+t)$ 作核的差分，而不单独积分其中的 $s$，得到
 
 $$
 F(1)-F(t)-b(1-t)=
 \int(1+s^2)\left(\frac1{s+t}-\frac1{s+1}\right)d\widetilde\tau(s).
 $$
 
-其右端非负且随 $t\downarrow0$ 单调增加，由 $F(t)\ge0,b\ge0$ 左侧不超过 $F(1)$。 因此单调收敛排除 $s=0$ 的原子，且给出 $\int (1+s^2)/[s(1+s)]d\widetilde\tau<\infty$。将差分恒等式应用于任意 $0<r<t$ 可见 $F$ 单调不减，在 $r\downarrow0$ 有有限非负极限 $a$。令 $r\downarrow0$，所得差分核趋于 $(1+s^2)(1/s-1/(s+t))$，由单调收敛得到
+其右端非负且随 $t\downarrow0$ 单调增加，由 $F(t)\ge0,b\ge0$ 左侧不超过 $F(1)$。 因此单调收敛与 $s=0$ 时差分核 $1/t-1\to\infty$ 排除原点原子，且给出 $\int (1+s^2)/[s(1+s)]d\widetilde\tau<\infty$。将差分恒等式应用于任意 $0<r<t$ 可见 $F$ 单调不减，且 $0\le F(r)\le F(t)$，故在 $r\downarrow0$ 有有限非负极限 $a$。令 $r\downarrow0$，所得差分核趋于 $(1+s^2)(1/s-1/(s+t))$，由单调收敛得到
 
 $$
 F(t)=a+bt+\int_{(0,\infty)}\frac{t}{t+s}\frac{1+s^2}{s}d\widetilde\tau(s).
@@ -4454,19 +4454,19 @@ $$
 \ge\int\left(\int\frac{y\varphi(x)}{(x-u)^2+y^2}dx\right)d\sigma(u).
 $$
 
-对每个固定 $u$，内层令 $x=u+yv$，核变为 $\varphi(u+yv)/(1+v^2)$，由有界性及连续性，支配收敛得其趋于 $\pi\varphi(u)$。对外层用 Fatou，得到 $\int\varphi\,d\sigma\le\int\varphi\,dx$。由局部有限正则测度对非负连续紧支撑测试的比较判据，得 $\sigma\le dx$。例如对紧集选非负连续函数从开邻域近似其指标，再用正则性即可。由 Radon–Nikodym 定理，$d\sigma=\eta(u)du$，其中 $0\le\eta\le1$ 几乎处处，测度不等式保证密度几乎处处不超过一。
+对每个固定 $u$，内层令 $x=u+yv$，核变为 $\varphi(u+yv)/(1+v^2)$，由有界性及连续性，支配收敛得其趋于 $\pi\varphi(u)$。对外层用 Fatou，得到 $\int\varphi\,d\sigma\le\int\varphi\,dx$。由局部有限正则测度对非负连续紧支撑测试的比较判据，得 $\sigma\le dx$。具体地，对任意紧集 $C$，用 $\varphi_\varepsilon=(1-d(x,C)/\varepsilon)_+$ 代入，得到 $\sigma(C)\le|\{d(x,C)\le\varepsilon\}|$。取 $\varepsilon\downarrow0$ 得 $\sigma(C)\le |C|$，再由局部有限正则 Borel 测度的内正则性推广至所有 Borel 集。由 Radon–Nikodym 定理，$d\sigma=\eta(u)du$，其中 $0\le\eta\le1$ 几乎处处，测度不等式保证密度几乎处处不超过一。
 
 </div>
 
 <div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
 
-$H=\log F$ 在正实轴上取实值且局部解析。对任意正紧区间，虚部从上半平面趋零且一致。按第77章对 Herglotz 虚部积分并用 Fatou 可得该区间内部的 $\tau$ 质量为零，取可数覆盖知 $\tau((0,\infty))=0$。第二题给 $d\tau=\eta(u)/(1+u^2)du$，将其用 $s=-u>0$ 表示，并记 $\xi(s)=\eta(-s)$，有
+$H=\log F$ 在正实轴上取实值且局部解析。对任意正紧区间，虚部从上半平面趋零且一致。按第77章对 Herglotz 虚部积分并用 Fatou 可得该区间内部的 $\tau$ 质量为零，取可数覆盖知 $\tau((0,\infty))=0$。第二题给 $d\tau=\eta(u)/(1+u^2)du$，由于 $\tau$ 已绝对连续且在正半轴零质量，故无原点原子，可用 $s=-u>0$ 表示，并记 $\xi(s)=\eta(-s)$，有
 
 $$
 H(z)=A+\int_0^\infty \frac{sz-1}{(s+z)(1+s^2)}\xi(s)ds.
 $$
 
-以 $z=1$ 作为归一化点，核的恒等式为
+由在 $z=1$ 的邻域对原积分核的统一有界性（见习题77.4），可对有限测度 $\tau$ 应用支配收敛使该公式延拓到 $z=1$。以 $z=1$ 作为归一化点，核的恒等式为
 
 $$
 \frac{sz-1}{(s+z)(1+s^2)}-\frac{s-1}{(s+1)(1+s^2)}

@@ -10,9 +10,9 @@ $$
 F(t)=a+bt+\int_{(0,\infty)}\frac{t}{t+s}\,d\rho(s),
 $$
 
-其中 $a,b\ge0$、$\rho$ 为正 Borel 测度，且 $\int (1+s)^{-1}d\rho(s)<\infty$。积分对每个正参数有限，因为 $t/(t+s)\le\max(1,t)/(1+s)$。两边除以 $t$ 即知 $F(t)/t$ 正是 Stieltjes 函数；反之，将 Stieltjes 函数乘以 $t$ 即得到上述有理核表示。因此上述表示等价于商函数 $F(t)/t$ 属于 Stieltjes 类，且表示的唯一性由 Stieltjes 表示唯一性推出。
+其中 $a,b\ge0$、$\rho$ 为正 Borel 测度，且 $\int (1+s)^{-1}d\rho(s)<\infty$。加权条件保证 $\rho((0,R])\le(1+R)\int(1+s)^{-1}\,d\rho(s)<\infty$（$R>0$），故 $\rho$ 是 $\sigma$-有限测度。积分对每个正参数有限，因为 $t/(t+s)\le\max(1,t)/(1+s)$。两边除以 $t$ 即知 $F(t)/t$ 正是 Stieltjes 函数；反之，将 Stieltjes 函数乘以 $t$ 即得到上述有理核表示。因此上述表示等价于商函数 $F(t)/t$ 属于 Stieltjes 类，且表示的唯一性由 Stieltjes 表示唯一性推出。
 
-对每个固定 $s>0$，
+对每个固定 $s>0$ 及 $t>0$，
 
 $$
 \frac{t}{t+s}=\int_0^\infty (1-e^{-tu})\,s e^{-su}\,du.
@@ -29,7 +29,7 @@ $$
 
 ## 73.2 反向转换：完全单调 Lévy 密度
 
-设 $F$ 已经是 Bernstein 函数，且其唯一 Lévy 测度可写为 $m(u)\,du$，其中 $m$ 具有完全单调版本。由第69章，$m(u)=\int_{[0,\infty)}e^{-su}\,d\tau(s)$，$\tau$ 是各正 Laplace 参数处积分有限的正测度。由于 Lévy 条件包含 $\int_1^\infty m(u)\,du<\infty$，而 $m(u)\ge\tau(\{0\})$，必有 $\tau(\{0\})=0$。
+设 $F$ 已经是 Bernstein 函数，且其唯一 Lévy 测度可写为 $m(u)\,du$，其中 $m$ 取一个非负且完全单调的密度版本。由第69章，$m(u)=\int_{[0,\infty)}e^{-su}\,d\tau(s)$，$\tau$ 是各正 Laplace 参数处积分有限的正 Borel 测度，故局部有限且 $\sigma$-有限（69.1）。由于 Lévy 条件包含 $\int_1^\infty m(u)\,du<\infty$，而 $m(u)\ge\tau(\{0\})$，必有 $\tau(\{0\})=0$。
 
 由非负性和 Tonelli，对任意 $t>0$ 有
 
@@ -42,7 +42,7 @@ $$
 \end{aligned}
 $$
 
-定义正测度 $d\rho(s)=s^{-1}d\tau(s)$，则恰得有理核表示。取 $t=1$，由积分有限性得到 $\int(1+s)^{-1}d\rho(s)<\infty$。
+因 $\tau(\{0\})=0$，可在 $(0,\infty)$ 上定义正 Borel 测度 $d\rho(s)=s^{-1}d\tau(s)$，则恰得有理核表示。取 $t=1$，由积分有限性得到 $\int(1+s)^{-1}d\rho(s)<\infty$。
 
 综上，对非负函数 $F$，下列三种条件等价：
 
@@ -60,7 +60,7 @@ $$
 D_\alpha=\int_0^\infty\frac{v^{\alpha-1}}{1+v}\,dv
 $$
 
-（收敛且严格正）。则
+（在零附近核渐近于 $v^{\alpha-1}$，在无穷远渐近于 $v^{\alpha-2}$，故收敛且严格正）。则
 
 $$
 t^\alpha=\frac1{D_\alpha}\int_0^\infty\frac{t}{t+s}s^{\alpha-1}\,ds.
@@ -73,7 +73,7 @@ m(u)=\frac1{D_\alpha}\int_0^\infty s^\alpha e^{-su}\,ds
 =\frac{\Gamma(1+\alpha)}{D_\alpha}\,u^{-1-\alpha}.
 $$
 
-在零点附近乘以权函数 $u$ 后可积（$\alpha<1$），在无穷远处密度本身可积（$\alpha>0$），由幂函数各阶导数的计算知 $m$ 完全单调。
+在零点附近乘以权函数 $u$ 后可积（$\alpha<1$），在无穷远处密度本身可积（$\alpha>0$），由幂函数各阶导数的计算知 $m$ 完全单调。另外，第69章给出的同一函数 Lévy 密度为 $\alpha u^{-1-\alpha}/\Gamma(1-\alpha)$；由 Lévy 表示唯一性及两密度连续性可得 $\Gamma(1+\alpha)/D_\alpha=\alpha/\Gamma(1-\alpha)$，无须另用反射公式。
 
 再考虑 $F(t)=\log(1+t)$。由初等积分
 
@@ -82,7 +82,7 @@ $$
 =\int_1^\infty\left(\frac1s-\frac1{s+t}\right)ds=\log(1+t),
 $$
 
-所以 $d\rho(s)=\mathbf1_{\{s\ge1\}}ds/s$。该测度满足加权可积条件，对应的 Lévy 密度为 $m(u)=\int_1^\infty e^{-su}\,ds=e^{-u}/u$，是完全单调的。
+所以 $d\rho(s)=\mathbf1_{\{s\ge1\}}ds/s$。该测度的加权积分为 $\int_1^\infty [s(1+s)]^{-1}\,ds=\log2<\infty$，对应的 Lévy 密度为 $m(u)=\int_1^\infty e^{-su}\,ds=e^{-u}/u$，是完全单调的。
 
 相反，$F(t)=1-e^{-t}$ 是 Bernstein 函数，因为它非负且导数 $e^{-t}$ 完全单调。它的 Lévy 表示是 $a=b=0,\nu=\delta_1$。该正测度满足 Lévy 条件，但不具有 Lebesgue 密度；由第69章表示唯一性，不存在具有完全单调密度的其他 Lévy 表示测度。故它不是完全 Bernstein 函数。因此完全 Bernstein 类严格包含于 Bernstein 类。
 
@@ -96,7 +96,7 @@ $$
 \frac{s}{(t+s)^{k+1}}\,d\rho(s)\ge0.
 $$
 
-求导合法：在 $t$ 的任意紧正区间上，$s/(t+s)^{k+1}$ 被某个固定倍数的 $(1+s)^{-1}$ 控制。除了一般 Bernstein 函数的递增与凹性，还得到 $F(t)/t$ 的完全单调性；例如 $F(t)/t$ 递减且凸。完全 Bernstein 类关于非负线性组合封闭：若 $F_1,F_2$ 完全 Bernstein 且 $\gamma_1,\gamma_2\ge0$，则将常数、漂移和正测度分别作相应的非负线性组合，仍满足加权可积条件。组合后的 Lévy 密度恰是原密度的对应非负线性组合。
+求导合法：在 $t$ 的任意紧正区间上，若 $t\ge t_0>0$，则 $s/(t+s)^{k+1}\le t_0^{1-k}(t+s)^{-1}\le t_0^{1-k}\max(1,t_0^{-1})(1+s)^{-1}$，故各阶核均由可积函数控制。除了一般 Bernstein 函数的递增与凹性，还得到 $F(t)/t$ 的完全单调性；例如 $F(t)/t$ 递减且凸。完全 Bernstein 类关于非负线性组合封闭：若 $F_1,F_2$ 完全 Bernstein 且 $\gamma_1,\gamma_2\ge0$，则将常数、漂移和正测度分别作相应的非负线性组合，仍满足加权可积条件。组合后的 Lévy 密度恰是原密度的对应非负线性组合。
 
 ## 73.5 习题
 
