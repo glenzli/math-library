@@ -1,6 +1,6 @@
 # 第一百三十七章 Hilbert 非扩张映射、不动点存在与隐式锚定强收敛
 
-前两章用非紧性指标建立了比 Schauder 更宽松的不动点存在性条件。现在考虑另一种重要情形：非扩张映射只要求距离不增长，其像未必相对紧，也不要求非紧性严格下降。这时 Hilbert 空间的内积结构提供了不同的工具，尤其能从弱收敛及消失的残差辨认不动点，并通过带锚点的严格收缩近似构造不动点。进一步可以证明这些隐式近似并非任意选中一个不动点，而是强收敛到距离指定锚点最近的不动点。
+前两章用非紧性指标建立了不同于 Schauder 定理的不动点存在性条件。本章考虑非扩张映射仅要求距离不增加，其像未必相对紧，也不要求非紧性严格下降。利用 Hilbert 空间的内积结构，可从弱收敛及残差趋零推出不动点性质，并通过带固定锚点的压缩映射构造不动点。进一步证明隐式近似强收敛于锚点在不动点集上的度量投影。
 
 ## 137.1 非扩张映射的不动点集合
 
@@ -8,17 +8,17 @@
 $$
 \|Tx-Ty\|\le\|x-y\|\quad(x,y\in C).
 $$
-记 $\operatorname{Fix}(T)=\{x\in C:Tx=x\}$，由 $T$ 的 Lipschitz 连续性和 $C$ 的闭性，它在 $H$ 中闭。若有两个不动点 $p,q$，取 $z=(1-\lambda)p+\lambda q$、$0\le\lambda\le1$，利用非扩张性
+记 $\operatorname{Fix}(T)=\{x\in C:Tx=x\}$，由 $T$ 的 Lipschitz 连续性和 $C$ 的闭性，不动点集在 $H$ 中为闭集。若有两个不动点 $p,q$，取 $z=(1-\lambda)p+\lambda q$、$0\le\lambda\le1$，利用非扩张性
 $$
 \|Tz-p\|\le\|z-p\|=\lambda\|p-q\|,\qquad
 \|Tz-q\|\le(1-\lambda)\|p-q\|.
 $$
-在 Hilbert 空间展开平方，有对任意 $v$
+由 Hilbert 空间范数的平方恒等式，对任意 $v$
 $$
 (1-\lambda)\|v-p\|^2+\lambda\|v-q\|^2
 =\|v-z\|^2+\lambda(1-\lambda)\|p-q\|^2 .
 $$
-取 $v=Tz$ 并用两距离上界，左边至多 $\lambda(1-\lambda)\|p-q\|^2$，所以 $\|Tz-z\|=0$。因此不动点集若非空则是闭凸集；对任意 $a\in H$ 都有唯一的最近点 $P_Fa$（$F=\operatorname{Fix}(T)$），由 Hilbert 投影定理知
+取 $v=Tz$ 并用两距离上界，左边至多 $\lambda(1-\lambda)\|p-q\|^2$，所以 $\|Tz-z\|=0$。因此非空不动点集为闭凸集；对任意 $a\in H$ 都有唯一的度量投影 $P_Fa$（$F=\operatorname{Fix}(T)$），由 Hilbert 投影定理知
 $$
 \langle a-P_Fa,p-P_Fa\rangle\le0,\qquad p\in F.
 $$
@@ -27,12 +27,12 @@ $$
 
 **引理。** 若 $x_n\in C$、$x_n\rightharpoonup x$ 且 $\|x_n-Tx_n\|\to0$，那么 $x\in C$ 且 $Tx=x$。
 
-闭凸集在 Hilbert 空间弱闭（若 $x\notin C$，可由分离泛函与 $C$ 分开），所以 $x\in C$。令 $\epsilon_n=\|x_n-Tx_n\|$，利用非扩张性，
+闭凸集在 Hilbert 空间弱闭（若 $x\notin C$，可用连续线性泛函将该点与 $C$ 分离），所以 $x\in C$。令 $\epsilon_n=\|x_n-Tx_n\|$，利用非扩张性，
 $$
 \|x_n-Tx\|\le\epsilon_n+\|Tx_n-Tx\|
 \le\epsilon_n+\|x_n-x\|.
 $$
-弱收敛列有界，故平方后
+弱收敛列有界，对上述不等式两端平方得
 $$
 \|x_n-Tx\|^2-\|x_n-x\|^2\le
 2\epsilon_n\|x_n-x\|+\epsilon_n^2\longrightarrow0.
@@ -41,7 +41,7 @@ $$
 $$
 \|x-Tx\|^2+2\langle x_n-x,x-Tx\rangle\longrightarrow\|x-Tx\|^2 .
 $$
-从而 $x=Tx$。这条性质常称 $I-T$ 在零处半闭（demiclosedness）原则，即弱收敛输入加上残差强趋零足以辨认极限。它没有假定 $T$ 弱连续，后者对一般非线性非扩张映射并非已知条件。
+从而 $x=Tx$。此性质称为 $I-T$ 在零处半闭（demiclosedness）原则，即输入序列弱收敛且残差强收敛于零，则弱极限为不动点。此结论无须假设 $T$ 弱连续，一般非线性非扩张映射不必具有弱连续性。
 
 以下还将使用 Hilbert 空间的有界列存在弱收敛子列。可用反身性与弱序列紧性定理，也可以在此直接证明：任一给定序列的闭线性张成空间可分，取可数正交基，对一切坐标作有界列的对角抽取得收敛子列；Bessel 不等式给坐标极限对应一个同样有界范数的向量，再由有限坐标逼近及全序列统一范数界推出弱收敛。该结果在非可分 Hilbert 空间也适用，因为一条序列所张成的空间可分。
 
@@ -53,23 +53,23 @@ $$
 $$
 T_t(x)=t a+(1-t)Tx.
 $$
-因为 $C$ 凸，$T_t$ 自映 $C$；其 Lipschitz 常数不超过 $1-t<1$。$C$ 闭且位于完备空间中，故 Banach 压缩定理给唯一 $x_t\in C$ 满足
+因为 $C$ 凸，$T_t$ 为 $C$ 的自映射；其 Lipschitz 常数不超过 $1-t<1$。$C$ 闭且位于完备空间中，故 由 Banach 压缩映射原理得唯一 $x_t\in C$ 满足
 $$
 x_t=t a+(1-t)Tx_t.
 $$
-由 $x_t-Tx_t=t(a-Tx_t)$，$C$ 有界给 $\|x_t-Tx_t\|\le t\operatorname{diam}C$。取任意 $t_n\downarrow0$，有界列 $x_{t_n}$ 有弱收敛子列；其残差趋零，上一节半闭性引理给弱极限是不动点。这是一种 Hilbert 版本的 Browder–Göhde–Kirk 型存在性证明，不要求映射紧、凝聚或严格降低每个非零距离。若 $C$ 不有界，此存在性论证不能直接使用；例如全实线的平移 $T(x)=x+1$ 非扩张却无不动点。
+由 $x_t-Tx_t=t(a-Tx_t)$，$C$ 的有界性给出 $\|x_t-Tx_t\|\le t\operatorname{diam}C$。取任意 $t_n\downarrow0$，有界列 $x_{t_n}$ 有弱收敛子列；其残差趋零，由上一节半闭性引理知弱极限为不动点。此为 Hilbert 空间中的 Browder–Göhde–Kirk 型不动点存在定理，不要求映射紧、凝聚或严格降低每个非零距离。若 $C$ 无界，此存在性论证不能直接使用；例如全实线的平移 $T(x)=x+1$ 非扩张却无不动点。
 
 ## 137.4 隐式锚定路径的强极限
 
-设现在 $C$ 不一定有界，但假定 $F=\operatorname{Fix}(T)\ne\varnothing$。选 $a\in C$，定义同一收缩近似 $x_t=t a+(1-t)Tx_t$。固定 $p\in F$，对距离使用非扩张性，
+设 $C$ 不一定有界，但假定 $F=\operatorname{Fix}(T)\ne\varnothing$。取 $a\in C$，定义上述压缩映射的唯一不动点 $x_t=t a+(1-t)Tx_t$。固定 $p\in F$，由非扩张性得，
 $$
 \|x_t-p\|\le t\|a-p\|+(1-t)\|x_t-p\|,
 $$
-故 $\|x_t-p\|\le\|a-p\|$。所以整条路径有界，并且 $\|x_t-Tx_t\|=t\|a-Tx_t\|\le2t\|a-p\|$，趋于零。由半闭性，其任意 $t_n\downarrow0$ 的弱子列极限均属于 $F$。下面说明更强结论：
+故 $\|x_t-p\|\le\|a-p\|$。故隐式近似族有界，并且 $\|x_t-Tx_t\|=t\|a-Tx_t\|\le2t\|a-p\|$，随参数趋于零。由半闭性，对于任意 $t_n\downarrow0$ ，对应近似序列的任一弱收敛子列的极限均属于 $F$。下面说明更强结论：
 $$
 \boxed{x_t\longrightarrow P_Fa\quad\text{于范数，当 }t\downarrow0.}
 $$
-记 $p=P_Fa$。对隐式方程减 $p$ 后与 $x_t-p$ 取内积，
+记 $p=P_Fa$。将隐式方程两端减去 $p$，再与 $x_t-p$ 取内积，
 $$
 \|x_t-p\|^2
 =t\langle a-p,x_t-p\rangle+(1-t)\langle Tx_t-p,x_t-p\rangle
@@ -79,18 +79,18 @@ $$
 $$
 \|x_t-p\|^2\le\langle a-p,x_t-p\rangle.
 $$
-若存在 $t_n\downarrow0$ 且 $\|x_{t_n}-p\|\ge\epsilon>0$，由有界性提取弱收敛子列，极限 $q$ 属于 $F$。右端内积沿之趋向 $\langle a-p,q-p\rangle\le0$（投影变分不等式）。而左端至少 $\epsilon^2$，矛盾。所以全路径强收敛到投影。该证明不需要知道 $F$ 是否有界，只需它非空和闭凸。路径强收敛还不等于显式计算不动点的任意迭代都收敛；下一章讨论两个可实际逐步执行的平均与锚定方法。
+反设存在 $t_n\downarrow0$ 且 $\|x_{t_n}-p\|\ge\epsilon>0$，由有界性提取弱收敛子列，极限 $q$ 属于 $F$。右端内积沿该子列收敛于 $\langle a-p,q-p\rangle\le0$（投影变分不等式）。而左端至少 $\epsilon^2$，矛盾。因此隐式近似在参数趋零时强收敛于投影点。该证明不需要知道 $F$ 是否有界，只需它非空和闭凸。下一章考察显式平均与锚定迭代的收敛性。
 
 ## 习题
 
 <div data-mb-exercise="ch137-ex01">
 
-证明非扩张映射的不动点集闭而且凸（允许为空），并说明 Hilbert 投影变分不等式如何用于非空情形。
+证明非扩张映射的不动点集为闭凸集（允许为空），并说明 Hilbert 投影变分不等式如何用于非空情形。
 
 </div>
 <div data-mb-exercise="ch137-ex02">
 
-证明 $I-T$ 在零处的半闭性原则，解释闭凸定义域的弱闭性在何处使用。
+证明 $I-T$ 在零处的半闭性原则，解释闭凸定义域的弱闭性在证明中的作用。
 
 </div>
 <div data-mb-exercise="ch137-ex03">
