@@ -8,9 +8,9 @@
 
 在 $\mathbb R^2$ 取单位向量 $u_\theta=(\cos\theta,\sin\theta)$，$\theta\in[0,\pi)$。将无向直线写为 $L_{\theta,t}=\{x:u_\theta\cdot x=t\}$，其中 $t\in\mathbb R$。将法向角限制在半开区间内并使用带符号偏移，由此唯一确定无向直线。角 $\theta$ 是法向角而不是线的切向角。
 
-**命题 1.1（刚体运动下的直线测度）。** 对参数集使用 $d\mu=d\theta\,dt$。平移或旋转图形和直线时该测度不变；但 $\mu$ 在全体直线上的总量无穷，因此它本身不是一个均匀概率。
+**命题 1.1（刚体运动下的直线测度）。** 对参数集使用 $d\mu=d\theta\,dt$。平移、旋转或反射图形和直线时该测度不变；但 $\mu$ 在全体直线上的总量无穷，因此它本身不是一个均匀概率。
 
-**证明。** 平移 $a$ 使 $(\theta,t)$ 变为 $(\theta,t+u_\theta\cdot a)$，而对固定 $\theta$ 的 Lebesgue 位移积分保持不变。旋转角 $\alpha$ 先将 $\theta$ 改成 $\theta+\alpha$。若为回到半圈而把法向反转，需同时把 $t$ 改成 $-t$，这不改位移测度。角上的平移模 $\pi$ 也不改变角测度。最后 $\mu([0,\pi)\times[-M,M])=2\pi M$ 随 $M$ 无界，故无法直接归一化全空间。
+**证明。** 平移 $a$ 使 $(\theta,t)$ 变为 $(\theta,t+u_\theta\cdot a)$，而对固定 $\theta$ 的 Lebesgue 位移积分保持不变。旋转角 $\alpha$ 先将 $\theta$ 改成 $\theta+\alpha$。若为回到半圈而把法向反转，需同时把 $t$ 改成 $-t$，这不改位移测度。角上的平移模 $\pi$ 也不改变角测度。反射把法向角变为某个常数减 $\theta$ 后折回半圈，相应偏移至多改号，仍保持同一测度。最后 $\mu([0,\pi)\times[-M,M])=2\pi M$ 随 $M$ 无界，故无法直接归一化全空间。
 
 抽样窗口可由几何条件确定。例如，直线命中以原点为中心、半径 $R>0$ 的圆盘，当且仅当 $|t|\le R$。在此窗口上归一化后，$\theta$ 在半圈上均匀分布、$t$ 在 $[-R,R]$ 上均匀分布，二者独立。归一化常数依赖于所选窗口。第二章将采用上述圆盘窗口定义随机弦的一种抽样分布。平面直线测度的背景参见 [Santaló《Integral Geometry and Geometric Probability》](https://www.cambridge.org/core/books/integral-geometry-and-geometric-probability/C184465D9420B97C2FBF312E58245230)。
 
