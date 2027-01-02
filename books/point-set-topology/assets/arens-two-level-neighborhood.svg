@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 495" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Arens 两层空间的序列极限与局部邻域</title>
+<desc id="figure-description">有限示意四行各三列孤立点。每个固定的n，m趋于无穷的点列收敛到行点p_n；n趋于无穷的行点列收敛到顶点p。蓝色实点恰为所显示点中属于U(3,a)的点，其中a(n)=2；空心点在所示邻域外。没有绘出欧氏空间中的嵌入，任意阈值函数的邻域可能排除所有孤立点列。</desc>
+<rect width="820" height="495" rx="12" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="25" y="31" font-size="22" text-anchor="start" fill="#233c4d" font-weight="600">Arens 两层空间：序列极限与基本邻域</text>
+<text x="25" y="56" font-size="14" text-anchor="start" fill="#8596a1">有限示意（不是欧氏嵌入）；橙色箭头表示所标明的序列收敛。</text>
+<rect x="399" y="220" width="283" height="158" rx="9" fill="#e7f3f4"/>
+<text x="404" y="242" font-size="12" text-anchor="start" fill="#237b91">U(3,a) 的两行示意，a(n)=2</text>
+<text x="385" y="93" font-size="15" text-anchor="middle" fill="#b16533" font-weight="600">行点序列 (pₙ) 随 n→∞ 收敛至 p</text>
+<line x1="114" y1="145" x2="713" y2="145" stroke="#b16533" stroke-width="1.8" stroke-dasharray="5 5"/>
+<path d="M713 145 L703 139 M713 145 L703 151" stroke="#b16533" stroke-width="1.8" fill="none"/>
+<circle cx="753" cy="145" r="9" data-point="p" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="753" y="125" font-size="17" text-anchor="middle" fill="#233c4d" font-weight="600">p</text>
+<text x="716" y="128" font-size="13" text-anchor="middle" fill="#b16533">n→∞</text>
+<circle cx="150" cy="145" r="8" data-point="p-1" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="150" y="170" font-size="15" text-anchor="middle" fill="#233c4d" font-weight="600">p1</text>
+<path d="M150 226 L150 182 M143 191 L150 182 L157 191" stroke="#b16533" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="162" y="210" font-size="12" text-anchor="start" fill="#b16533">m→∞</text>
+<circle cx="150" cy="267" r="7" data-point="p-1-3" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="161" y="272" font-size="13" text-anchor="start" fill="#233c4d">p1,3</text>
+<circle cx="150" cy="318" r="7" data-point="p-1-2" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="161" y="323" font-size="13" text-anchor="start" fill="#233c4d">p1,2</text>
+<circle cx="150" cy="399" r="7" data-point="p-1-1" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="161" y="404" font-size="13" text-anchor="start" fill="#233c4d">p1,1</text>
+<text x="150" y="429" font-size="14" text-anchor="middle" fill="#8596a1">第 1 行</text>
+<circle cx="315" cy="145" r="8" data-point="p-2" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="315" y="170" font-size="15" text-anchor="middle" fill="#233c4d" font-weight="600">p2</text>
+<path d="M315 226 L315 182 M308 191 L315 182 L322 191" stroke="#b16533" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="327" y="210" font-size="12" text-anchor="start" fill="#b16533">m→∞</text>
+<circle cx="315" cy="267" r="7" data-point="p-2-3" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="326" y="272" font-size="13" text-anchor="start" fill="#233c4d">p2,3</text>
+<circle cx="315" cy="318" r="7" data-point="p-2-2" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="326" y="323" font-size="13" text-anchor="start" fill="#233c4d">p2,2</text>
+<circle cx="315" cy="399" r="7" data-point="p-2-1" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="326" y="404" font-size="13" text-anchor="start" fill="#233c4d">p2,1</text>
+<text x="315" y="429" font-size="14" text-anchor="middle" fill="#8596a1">第 2 行</text>
+<circle cx="477" cy="145" r="8" data-point="p-3" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="477" y="170" font-size="15" text-anchor="middle" fill="#233c4d" font-weight="600">p3</text>
+<path d="M477 226 L477 182 M470 191 L477 182 L484 191" stroke="#b16533" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="489" y="210" font-size="12" text-anchor="start" fill="#b16533">m→∞</text>
+<circle cx="477" cy="267" r="7" data-point="p-3-3" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="488" y="272" font-size="13" text-anchor="start" fill="#233c4d">p3,3</text>
+<circle cx="477" cy="318" r="7" data-point="p-3-2" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="488" y="323" font-size="13" text-anchor="start" fill="#233c4d">p3,2</text>
+<circle cx="477" cy="399" r="7" data-point="p-3-1" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="488" y="404" font-size="13" text-anchor="start" fill="#233c4d">p3,1</text>
+<text x="477" y="429" font-size="14" text-anchor="middle" fill="#8596a1">第 3 行</text>
+<circle cx="638" cy="145" r="8" data-point="p-4" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="638" y="170" font-size="15" text-anchor="middle" fill="#233c4d" font-weight="600">p4</text>
+<path d="M638 226 L638 182 M631 191 L638 182 L645 191" stroke="#b16533" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="210" font-size="12" text-anchor="start" fill="#b16533">m→∞</text>
+<circle cx="638" cy="267" r="7" data-point="p-4-3" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="649" y="272" font-size="13" text-anchor="start" fill="#233c4d">p4,3</text>
+<circle cx="638" cy="318" r="7" data-point="p-4-2" data-in-neighborhood="true" fill="#237b91" stroke="#237b91" stroke-width="2"/>
+<text x="649" y="323" font-size="13" text-anchor="start" fill="#233c4d">p4,2</text>
+<circle cx="638" cy="399" r="7" data-point="p-4-1" data-in-neighborhood="false" fill="#ffffff" stroke="#8596a1" stroke-width="2"/>
+<text x="649" y="404" font-size="13" text-anchor="start" fill="#233c4d">p4,1</text>
+<text x="638" y="429" font-size="14" text-anchor="middle" fill="#8596a1">第 4 行</text>
+<text x="36" y="267" font-size="12" text-anchor="start" fill="#8596a1">m=3</text>
+<text x="36" y="318" font-size="12" text-anchor="start" fill="#8596a1">m=2</text>
+<text x="36" y="399" font-size="12" text-anchor="start" fill="#8596a1">m=1</text>
+<text x="25" y="456" font-size="14" text-anchor="start" fill="#233c4d">蓝实点：属于 U(3,a)；空心点：不属于。真正的基本邻域允许每行独立的阈值。</text>
+<text x="25" y="478" font-size="14" text-anchor="start" fill="#233c4d">每行在图外仍有无限多孤立点；不能从有限图推断孤立点列收敛至 p。</text>
+</g>
+</svg>
