@@ -24,7 +24,7 @@ $$
 
 ## 44.2 Poisson 化与覆盖阈值
 
-**命题 44.1（覆盖窗口里的空类分布）。** 对固定 $x\in\mathbb R$，置 $n_m=\lfloor m\log m+x m\rfloor$。则
+**命题 44.1（覆盖窗口里的空类分布）。** 对固定 $x\in\mathbb R$，置 $n_m=\lfloor m\log m+x m\rfloor$，以下仅取充分大的 $m$ 使 $n_m\ge1$。则
 
 $$
 V_{n_m}\Longrightarrow\mathrm{Pois}(e^{-x}).
