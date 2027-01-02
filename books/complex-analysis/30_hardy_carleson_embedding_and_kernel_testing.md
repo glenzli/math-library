@@ -10,7 +10,7 @@ $$
  \qquad S(\mathbb T)=\mathbb D .
  \tag{30.1}
 $$
-设 $\mu$ 是盘内的有限非负 Borel 测度，写 $[\mu]_{\mathrm C}=\sup_I\mu(S(I))/m(I)$。这个常数有限时称 $\mu$ 为 Carleson 测度。设 $J_\mu f=f$，把同一个全纯函数看成 $L^2(\mu)$ 中的元素。我们首先问何时 $J_\mu:H^2\to L^2(\mu)$ 是有界算子。
+设 $\mu$ 是盘内的有限非负 Borel 测度，写 $[\mu]_{\mathrm C}=\sup_I\mu(S(I))/m(I)$。这个常数有限时称 $\mu$ 为 Carleson 测度。全纯函数 $f$ 在盘内逐点有值，却未必平方可积于 $\mu$。我们要判断何时每个 $f\in H^2$ 都有 $f\in L^2(\mu)$，且赋值 $J_\mu f=[f]_{L^2(\mu)}$ 定义一个有界算子。
 
 对 $a\in\mathbb D$，第二十章的归一化核是
 $$
