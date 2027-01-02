@@ -9595,7 +9595,7 @@ $$
 
 单周期映射由非扩张投影复合而连续非扩张，且映射紧凸集 $C_0$ 到自身，由 Brouwer 不动点定理可知存在不动点 $p$。给初值轨道的周期起点 $x^{(k)}$，到 $p$ 的距离非增，因而收敛；由紧性选取强收敛子列，其极限为 $a$，其后继子列收敛于 $\mathcal P_h a$，两者到 $p$ 的距离相等，解答1得 $\mathcal P_h a=a$。以 $a$ 为参考的距离也非增且沿子列收敛于零，故整个序列收敛于 $a$。周期内每一投影非扩张，故每个节点误差不超过周期起点误差。
 
-对于固定参考周期轨道 $p_i$，任另一周期轨道首尾距离相同，解答1得 $x_i=p_i+c$ 且 $a_i=b_i$。必要条件为 $p_i+c\in C_i$，以及同一 $b_i$ 同时位于 $N_{C_i}(p_i)$ 与 $N_{C_i}(p_i+c)$，互相代入法锥不等式得 $\langle b_i,c\rangle=0$。反之，若这些条件成立，则对 $z\in C_i$ 有 $\langle b_i,z-p_i-c\rangle=\langle b_i,z-p_i\rangle\le0$，故 $b_i\in N_{C_i}(p_i+c)$，新节点正是从 $p_{i-1}+c$ 投影来的。$p_N=p_0$ 知其周期。得到偏移集合的精确刻画。若共同交集非空，任一交集元素构成常值轨道；所有周期轨道与它各节点间的位移相同，故也全为常轨道。反之，常值轨道必须在所有集合中，故固定点集就是共同交集。
+固定参考周期轨道 $p_i$，另一周期轨道首尾距离相同，解答1得 $x_i=p_i+c$、$a_i=b_i$。因两节点可行且 $b_i$ 同时属于 $N_{C_i}(p_i)$ 和 $N_{C_i}(p_i+c)$，代入彼此节点得 $\langle b_i,c\rangle=0$。反之，若 $p_i+c\in C_i$ 且 $\langle b_i,c\rangle=0$ 对 $1\le i\le N$ 成立，则对任意 $z\in C_i$ 有 $\langle b_i,z-p_i-c\rangle=\langle b_i,z-p_i\rangle\le0$，故 $p_i+c=P_{C_i}(p_{i-1}+c)$；由 $p_N=p_0$ 与 $C_N=C_0$ 连同端点可行性知这是周期轨道，故这些条件给出精确偏移集合。若共同交集非空，任一交集点为常值参考轨道；全部周期轨道与其逐步位移相同，均为常值，而常值轨道必在共同交集内，故固定点集正是共同交集。若交集为空，一般亦可能非唯一，例如 $C_0=C_2=[0,1]\times[-1,1]$、$C_1=[2,3]\times[-1,1]$ 时投影复合将 $(x,y)$ 送至 $(1,y)$，其固定点集整条线段 $\{1\}\times[-1,1]$。
 
 </div>
 
@@ -9627,7 +9627,7 @@ $$
 
 <div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
 
-设 $z_k$ 为第 $k$ 圈起点到固定周期轨道的距离平方。由解答3的距离非增及 $\delta_C(s)\ge\beta s^p$，第 $k$ 圈每个节点的距离至少为终点距离 $z_{k+1}^{1/2}$，逐步求和给 $z_k-z_{k+1}\ge A z_{k+1}^{1+\alpha}$，其中 $A=4\beta L_p>0$，$\alpha=(p-2)/2>0$。若某项为零，则非增性使以后恒零。正的情形，若 $z_{k+1}\ge z_k/2$，则
+在 $\beta>0,p>2,\Delta_h>0$ 时，设 $z_k$ 为第 $k$ 圈起点到唯一周期轨道的距离平方。由解答3的距离非增及 $\delta_C(s)\ge\beta s^p$，第 $k$ 圈每个节点的距离至少为终点距离 $z_{k+1}^{1/2}$，逐步求和给 $z_k-z_{k+1}\ge A z_{k+1}^{1+\alpha}$，其中 $A=4\beta L_p>0$，$\alpha=(p-2)/2>0$。若某项为零，则非增性使以后恒零。正的情形，若 $z_{k+1}\ge z_k/2$，则
 
 $$
 z_{k+1}^{-\alpha}-z_k^{-\alpha}
@@ -9651,14 +9651,14 @@ $$
 \le2\|a_j-a\|+e_{h_j}\to0 .
 $$
 
-故聚点为连续固定点。若连续固定点唯一 $a_*$，任取离散固定点所成的序列均收敛于它，否则从有正下界偏差的子列取聚点矛盾。再对同一固定网格从 $a_j$ 的连续轨道使用单周期误差，并对连续轨道应用初值非扩张性，即
+故每个聚点均为连续固定点；由 $D(0)$ 紧进一步得到离散固定点到连续固定点集合的最大距离趋零（否则取正距离下界的反例序列并取子列）。若连续固定点唯一 $a_*$，则任取的离散固定点均收敛至它。若连续弹性交集非空，则每个连续固定点（由第167章等于交集元素）亦为所有离散映射固定点，反向的集合距离恒为零。再对从 $a_j$ 出发的连续轨道使用一圈误差估计，并应用连续轨道对初值的非扩张性，即
 $\sup_t\|u_{h_j}(t;a_j)-u(t;a_*)\|\le e_{h_j}+\|a_j-a_*\|\to0$。
 
 </div>
 
 <div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
 
-节点是连续时刻的子集，故 $\Delta_h\le\Delta$。对任意 $t$，在其网格区间选左端点 $t_i$，由输入变差界 $d_H(D(t),D(t_i))\le h$，得 $\operatorname{dist}(a,D(t))\le\operatorname{dist}(a,D(t_i))+h$。依次取最大与最小，得 $\Delta\le\Delta_h+h$。因此 $h\le\Delta/2$ 时 $\Delta_h\ge\Delta/2>0$。反射平移不改变中点内缩量，由第169章离散统一收缩给 $q_h=(1+4\beta\Delta_h)^{-1/2}\le(1+2\beta\Delta)^{-1/2}$。连续情况下任一从 $y\in D(0)$ 出发的参考轨道 $p(t)$ 满足 $p(t)\in D(t)$，故其一圈变差至少为 $\max_t\|p(t)-y\|\ge\max_t\operatorname{dist}(y,D(t))\ge\Delta$。第168章二次内缩距离式给两个任意同输入解间的终点距离不超过初始距离乘 $\exp(-2\beta\int_0^T\|p'\|dt)\le e^{-2\beta\Delta}$，故 $q=e^{-2\beta\Delta}<1$ 是连续一圈映射的统一收缩常数。
+节点是连续时刻的子集，故 $\Delta_h\le\Delta$。对任意 $t$，在其网格区间选左端点 $t_i$，由输入变差界 $d_H(D(t),D(t_i))\le h$，得 $\operatorname{dist}(a,D(t))\le\operatorname{dist}(a,D(t_i))+h$。依次取最大与最小，得 $\Delta\le\Delta_h+h$。因此在 $\Delta>0$ 且 $h\le\Delta/2$ 时 $\Delta_h\ge\Delta/2>0$。反射平移不改变中点内缩量，由第169章离散统一收缩给 $q_h=(1+4\beta\Delta_h)^{-1/2}\le(1+2\beta\Delta)^{-1/2}$。连续情况下任一从 $y\in D(0)$ 出发的参考轨道 $p(t)$ 满足 $p(t)\in D(t)$，故其一圈变差至少为 $\max_t\|p(t)-y\|\ge\max_t\operatorname{dist}(y,D(t))\ge\Delta$。第168章二次内缩距离式给两个任意同输入解间的终点距离不超过初始距离乘 $\exp(-2\beta\int_0^T\|p'\|dt)\le e^{-2\beta\Delta}$，故 $q=e^{-2\beta\Delta}<1$ 是连续一圈映射的统一收缩常数。
 
 </div>
 
@@ -9698,7 +9698,7 @@ W_h=\sum_i\langle v_i,\Delta r_i\rangle
 +\tfrac12\sum_i\|\Delta v_i\|^2 .
 $$
 
-周期轨道有 $u_N=u_0,r_N=r_0$，故 $v_N=v_0$，中间项消失。最后一项总非负，且因 $0\in C$，支持函数耗散亦非负。有限网格中这一右端采样余量不能直接忽略。
+周期轨道有 $u_N=u_0,r_N=r_0$，故 $v_N=v_0$，中间储能项消失。离散余项非负，且 $0\in C$ 保证支持函数耗散非负。该额外余项确可为正：取 $C=[-1,1]$、$r_0=0,r_1=1/2,r_2=0$，常值零 play 满足各投影等式，故塑性项为零，$W_h=1/4=\frac12[(1/2)^2+(-1/2)^2]$，而对应连续弹性周期功为零。
 
 </div>
 
@@ -9712,7 +9712,7 @@ $$
 =V_r(\xi_h+2h)\to0 .
 $$
 
-另一方面 $u_{i-1}+\Delta r_i\in D(t_i)$，投影最近点性质得 $\|\Delta u_i\|\le\|\Delta r_i\|$，所以 $\|\Delta v_i\|\le2\|\Delta r_i\|$。因 $\max_i\|\Delta r_i\|\le h$、$\sum_i\|\Delta r_i\|\le V_r$，
+另一方面 $u_{i-1}+\Delta r_i\in D(t_i)$，投影最近点性质给 $\|\Delta u_i\|\le\|\Delta r_i\|$。由反射平移的投影表达，$v_i=P_C(v_{i-1}+\Delta r_i)$，而 $v_{i-1}=P_C(v_{i-1})$，因此非扩张性给 $\|\Delta v_i\|\le\|\Delta r_i\|$，特别有较宽松的 $\|\Delta v_i\|\le2\|\Delta r_i\|$。利用 $\max_i\|\Delta r_i\|\le h$、$\sum_i\|\Delta r_i\|\le V_r$，得
 
 $$
 \tfrac12\sum_i\|\Delta v_i\|^2\le2hV_r\to0 .
@@ -9745,14 +9745,14 @@ $$
 
 <div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
 
-由单周期偏差 $e$ 和收缩，$d_{k+1}\le\Phi(d_k)+e$。记 $R=(e/c)^{1/(p-1)}$，若 $R\ge D$ 则 $d_k\le D$ 已保证；否则 $d_k\le R$ 时由单调性 $d_{k+1}\le\Phi(R)+e=R$，若 $d_k>R$ 则 $e<cd_k^{p-1}$，故 $d_{k+1}\le d_k$。从而总距离不超过 $\max(d_0,R)$。置 $w_k=(d_k-R)_+$，若 $w_k=0$ 则下一步仍为零；若 $w_k>0$，超可加幂函数给
+由单周期偏差 $e$ 和收缩不等式，$d_{k+1}\le\Phi(d_k)+e$。记 $R=(e/c)^{1/(p-1)}$，若 $R\ge D$，则 $d_k\le D$ 已给出所需不变界；若 $R<D$，在 $d_k\le R$ 时由单调性得 $d_{k+1}\le\Phi(R)+e=R$，在 $d_k>R$ 时由 $e<cd_k^{p-1}$ 得 $d_{k+1}\le d_k$。故 $d_k\le\max(d_0,R)$。记 $w_k=(d_k-R)_+$，若 $w_k=0$ 则后续均为零；若 $w_k>0$，对 $s=p-1>1$，比较 $g(w)=(R+w)^s-w^s$ 在0处的值与其非负导数 $s[(R+w)^{s-1}-w^{s-1}]$，有 $(R+w_k)^s\ge R^s+w_k^s$，因此
 
 $$
 d_{k+1}-R\le w_k-c[(R+w_k)^{p-1}-R^{p-1}]
 \le w_k-cw_k^{p-1}.
 $$
 
-后者非负因为 $cw_k^{p-2}\le1/(p-1)<1$，故亦界 $w_{k+1}$。设 $\nu=p-2$，当两步超额都为正，取负幂并用凸函数 $(1-z)^{-\nu}$ 在0处切线下界，得 $w_{k+1}^{-\nu}\ge w_k^{-\nu}+\nu c$。逐步求和即 $w_k\le(w_0^{-\nu}+\nu ck)^{-1/\nu}$；若某步降为0，则此后恒为零，仍满足该界。$w_0=0$ 单独处理，无须对0取负幂。
+右侧非负，因为 $cw_k^{p-2}\le1/(p-1)<1$，故取正部分得 $w_{k+1}\le w_k-cw_k^{p-1}$。设 $\nu=p-2$，仅当 $w_k,w_{k+1}>0$ 时取负幂，用凸函数 $(1-z)^{-\nu}$ 在0处切线下界得 $w_{k+1}^{-\nu}\ge w_k^{-\nu}+\nu c$。逐步求和得 $w_k\le(w_0^{-\nu}+\nu ck)^{-1/\nu}$；若某步降为0，则此后恒为零，仍满足该界。$w_0=0$ 单独处理，无须对0取负幂。$R$ 是不变上界而非真实误差下界；但抽象递推的等号序列 $d_k\equiv R$（当 $0<R\le D$）说明仅由该递推无法保证更小的普遍渐近误差半径。
 
 </div>
 
@@ -9791,7 +9791,7 @@ $$
 \le\langle z(t),w(t)\rangle-\int_0^t\langle z',w\rangle ds .
 $$
 
-两个 stop 皆在 $C$，故 $\|z(t)\|\le D$。又 $\|v'\|\le\|r'\|+\|u'\|\le2\|r'\|$，同理另一轨道，故 $\int_0^T\|z'\|\le2(V+\widetilde V)$。代 $\|w\|_\infty=\delta$ 得全时刻平方界 $\|z(t)\|^2\le\|z(0)\|^2+2\delta[D+2(V+\widetilde V)]$。在 $t=T$ 有 $w(T)=0$，故末端项消失，得到 $\|z(T)\|^2\le\|z(0)\|^2+4\delta(V+\widetilde V)$。同初值时取平方根，再与解答1的速度差 $\zeta$ 取最小，得到单周期误差估计 $e$ 及路径证书 $e_{\rm path}$。
+两 stop 均属于 $C$，故 $\|z(t)\|\le D$。由 $\|v'\|\le\|r'\|+\|u'\|\le2\|r'\|$，同理另一轨道，故 $\int_0^T\|z'\|\le2(V+\widetilde V)$。还可利用167.1节切向正交性，在共同有效的时刻 $\langle v',u'\rangle=0$，故 $\|r'\|^2=\|v'\|^2+\|u'\|^2$，于是实际上有 $\|v'\|\le\|r'\|$。采用前述较宽松的统一系数并代 $\|w\|_\infty=\delta$，得全时刻平方界 $\|z(t)\|^2\le\|z(0)\|^2+2\delta[D+2(V+\widetilde V)]$。由于 $w(T)=0$，末端项消失，得到 $\|z(T)\|^2\le\|z(0)\|^2+4\delta(V+\widetilde V)$。同初值时取平方根，再分别与解答1的速度差界取最小，得到 $e$ 及 $e_{\rm path}$。
 
 </div>
 
@@ -9805,7 +9805,7 @@ $$
 =\operatorname{dist}(a+r(t)-r(0),C).
 $$
 
-取 $a$ 的最小和 $t$ 的最大即所需表达。距离函数满足 $|\operatorname{dist}(x,C)-\operatorname{dist}(y,C)|\le\|x-y\|$，所以两个输入对应的时刻距离函数在 $(a,t)$ 上一致差不超过 $\delta$。最大与最小运算都保持这种一致差界，得 $|\Delta_r-\Delta_{\widetilde r}|\le\delta$。若 $\Delta_r>0$ 且 $\delta<\Delta_r$，则 $\Delta_{\widetilde r}\ge\Delta_r-\delta>0$，扰动后仍无弹性交集。在严格凸条件下，因此保留唯一周期解的充分几何条件。
+对时间取最大值再对 $a$ 取最小值得所需表达。由于距离函数为 1-Lipschitz，两输入对应的距离函数一致相差不超过 $\delta$；最大及最小均保持一致误差界，故 $|\Delta_r-\Delta_{\widetilde r}|\le\delta$。若 $\Delta_r>0$ 且 $\delta<\Delta_r$，则 $\Delta_{\widetilde r}\ge\Delta_r-\delta>0$，故在严格凸条件下由第168章保留周期解唯一性。临界反例为 $C=[-1,1]$ 上周期三角波峰值2（从0升至2再回零），其弹性交集为 $\{1\}$；将峰值减为 $2-\eta$ 后，交集为 $[1-\eta,1]$，任意小的 $\eta>0$ 即可产生非唯一弹性周期响应。
 
 </div>
 
@@ -9832,7 +9832,7 @@ $$
 
 <div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
 
-正则方程等价于 $a\in z_\varepsilon+\varepsilon^{-1}A z_\varepsilon$。第139章的 Minty 定理及单调性保证其解在全空间存在且唯一，即 $z_\varepsilon=J_{(1/\varepsilon)A}a$。取 $T=J_A$，则 $Z=\operatorname{Fix}T$，而 $T$ 非扩张。由连续性可知闭性；取两个不动点 $x,y$ 及 $w=(1-\theta)x+\theta y$，$0<\theta<1$，非扩张性给 $\|Tw-x\|\le\theta\|x-y\|$、$\|Tw-y\|\le(1-\theta)\|x-y\|$。若 $x=y$ 显然，否则两上界之和恰等于 $\|x-y\|$，三角不等式强迫等号，由 Hilbert 范数严格凸性知 $Tw=w$。故 $Z$ 闭凸，存在唯一投影 $z_*$。正则方程与任意零点的单调式为 $\langle a-z_\varepsilon,z_\varepsilon-z\rangle\ge0$。展开 $\|a-z\|^2=\|(a-z_\varepsilon)+(z_\varepsilon-z)\|^2$，交叉项非负，得所需不等式。
+正则方程等价于 $a\in z_\varepsilon+\varepsilon^{-1}A z_\varepsilon$。由 Minty 定理及单调性，解存在且唯一，即 $z_\varepsilon=J_{(1/\varepsilon)A}a$。取 $T=J_A$，则 $Z=\operatorname{Fix}T$，$T$ 非扩张，连续性给闭性。若 $x,y\in Z$、$w=(1-\theta)x+\theta y$、$0<\theta<1$，则 $\|Tw-x\|\le\theta\|x-y\|$、$\|Tw-y\|\le(1-\theta)\|x-y\|$。由平方范数恒等式 $\|Tw-w\|^2=(1-\theta)\|Tw-x\|^2+\theta\|Tw-y\|^2-\theta(1-\theta)\|x-y\|^2\le0$，故 $Tw=w$，$Z$ 凸。由投影定理存在唯一投影 $z_*$。正则方程与任意零点的单调式为 $\langle a-z_\varepsilon,z_\varepsilon-z\rangle\ge0$，展开范数平方 $\|a-z\|^2=\|(a-z_\varepsilon)+(z_\varepsilon-z)\|^2$ 即得所求平方距离不等式。
 
 </div>
 
@@ -9870,7 +9870,7 @@ $$
 \le \eta+\sqrt{2D\eta+\eta^2}=O(\varepsilon^{1/2}).
 $$
 
-若 $D=0$，路径已恒定；若 $Z=\{z_*\}$，距离 $\eta$ 本身即所求误差，故改进为 $K\varepsilon D=O(\varepsilon)$。这里额外的平方根损失来自比较指定最近点，而非到零点集合距离的误差界退化。
+若 $D=0$，路径恒定。也可利用解答1的平方不等式得到 $\|z_\varepsilon-z_*\|^2\le D^2-\|z_\varepsilon-a\|^2$，而 $\|z_\varepsilon-a\|\ge\|p-a\|-\eta\ge D-\eta$、$\eta\le D$；故 $\|z_\varepsilon-z_*\|^2\le2D\eta-\eta^2\le2K D^2\varepsilon$，给出同阶的更简洁上界。若 $Z=\{z_*\}$，则集合距离本身即为到指定点距离，故改进为 $K\varepsilon D=O(\varepsilon)$。这不表示一般误差界的平方根阶必为所有非唯一零点算子的最佳阶。
 
 </div>
 
@@ -9917,7 +9917,7 @@ e_{k+1}\le\|x_{k+1}-y\|+\|y-z_k\|+\|z_k-z_{k+1}\|
 \le \tau_k q_k\rho_k+q_ke_k+d_k.
 $$
 
-令 $\alpha_k=1-q_k$，$b_k=\tau_k q_k\rho_k+d_k$。在 $\sum\alpha_k=\infty$、$d_k/\alpha_k\to0$ 和 $\rho_k/\varepsilon_k\to0$ 时，因 $\tau_k q_k/\alpha_k=1/\varepsilon_k$，有 $b_k/\alpha_k\to0$。任意 $\eta>0$，充分大的 $k$ 满足 $(e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+$。乘积收敛至零，故 $\limsup e_k\le\eta$；令 $\eta\downarrow0$，得 $e_k\to0$。又 $\varepsilon_k\to0$ 时 $z_k\to z_*$，三角不等式完成强收敛选择证明。
+令 $\alpha_k=1-q_k$、$b_k=\tau_kq_k\rho_k+d_k$。若 $\sum_k\alpha_k=\infty$、$d_k/\alpha_k\to0$、$\rho_k/\varepsilon_k\to0$，由 $\tau_kq_k/\alpha_k=1/\varepsilon_k$ 知 $b_k/\alpha_k\to0$。任取 $\eta>0$，充分大的 $k$ 有 $b_k\le\eta\alpha_k$，所以 $(e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+$。由 $\prod_{j=m}^{n-1}(1-\alpha_j)\le\exp(-\sum_{j=m}^{n-1}\alpha_j)$，对任一充分大的固定 $m$ 令 $n\to\infty$ 得 $\limsup e_k\le\eta$；再令 $\eta\downarrow0$，得 $e_k\to0$。若另有 $\varepsilon_k\to0$，则 $z_k\to z_*$，三角不等式给强选择结论。更一般地，若 $\limsup b_k/\alpha_k=L<\infty$，同理取 $\eta>L$ 再令 $\eta\downarrow L$，可得 $\limsup e_k\le L$。
 
 </div>
 

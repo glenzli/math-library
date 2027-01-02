@@ -46,7 +46,7 @@ $$
 \frac{\tau_k}{1+\tau_k\varepsilon_k}\rho_k=\tau_k q_k\rho_k.}
 $$
 
-这是一种残差到位置误差的定量估计：不能直接将图方程残差 $\rho_k$ 当作位置误差。
+上述估计要求实际候选点有图元素见证 $w_{k+1}\in A x_{k+1}$。由内积估计可知误差到精确单步解的距离上界为 $(\varepsilon_k+1/\tau_k)^{-1}\rho_k$，而不是直接将残差范数视作位置误差。此系数不能普遍减小：取零算子 $A=0$ 且在一维令 $x_{k+1}=T_kx_k+(\varepsilon_k+1/\tau_k)^{-1}\rho_k$，即得到图残差 $r_k=\rho_k$ 和等号。
 
 ## 174.2 移动目标跟踪的标量引理
 
@@ -63,7 +63,7 @@ $$
 \boxed{e_{k+1}\le q_ke_k+d_k+\tau_k q_k\rho_k.}
 $$
 
-将 $b_k=d_k+\tau_k q_k\rho_k$、$\alpha_k=1-q_k\in(0,1)$ 代入。一般地，非负数列满足
+记 $b_k=d_k+\tau_k q_k\rho_k$、$\alpha_k=1-q_k\in(0,1)$。由递推式的反复代入，对于任何整数 $n>m\ge0$ 有 $e_n\le e_m\prod_{j=m}^{n-1}(1-\alpha_j)+\sum_{i=m}^{n-1}b_i\prod_{j=i+1}^{n-1}(1-\alpha_j)$，其中空乘积按1计。这是逐步扰动对最终跟踪误差的精确上界，后一项一般不等于不带权的残差累加。对一般非负数列若满足
 
 $$
 e_{k+1}\le(1-\alpha_k)e_k+b_k,\qquad
@@ -77,7 +77,7 @@ $$
 (e_{k+1}-\eta)_+\le(1-\alpha_k)(e_k-\eta)_+.
 $$
 
-乘积因子趋于零，因为 $\log(1-\alpha_k)\le-\alpha_k$；于是 $\limsup e_k\le\eta$，再令 $\eta\downarrow0$ 得结论。上述证明无须假设 $\sum b_k<\infty$：扰动量与每步收缩量之比趋于零即为充分条件。
+根据 $\log(1-\alpha_k)\le-\alpha_k$，从任意有限起点开始的乘积因子趋零，故 $\limsup_k e_k\le\eta$。再令 $\eta\downarrow0$ 得 $e_k\to0$。无需假设 $\sum b_k<\infty$。更一般地，若仍有 $\sum_k\alpha_k=\infty$，而 $L=\limsup_k b_k/\alpha_k<\infty$，则对任意 $\eta>L$ 存在指标使后续满足 $b_k\le\eta\alpha_k$，同一证明给 $\limsup_k e_k\le\eta$；令 $\eta\downarrow L$ 得 $\limsup_k e_k\le L$。这描述了相对误差未趋零时可保证的跟踪误差上界。
 
 ## 174.3 选择定理与典型下降日程
 
@@ -89,7 +89,7 @@ $$
 \frac{\rho_k}{\varepsilon_k}\to0.
 $$
 
-注意残差与收缩量之比满足恒等式
+残差与收缩量之比满足下述恒等式。另外第一项的发散条件可等价写为 $\sum_k\tau_k\varepsilon_k=\infty$：设 $s_k=\tau_k\varepsilon_k$。由于 $s_k/(1+s_k)\le s_k$，原条件蕴含后者；反之，若有无限多个 $s_k\ge1$，则对应项 $s_k/(1+s_k)\ge1/2$，级数发散，若仅有限多个，则对充分大的 $k$ 有 $s_k/(1+s_k)\ge s_k/2$，同样发散。
 
 $$
 \frac{\tau_k q_k\rho_k}{1-q_k}=\frac{\rho_k}{\varepsilon_k}.
@@ -115,7 +115,7 @@ $$
 =1-(1+1/(k+1))^{-r}\le\frac{r}{k+1},
 $$
 
-最后一个不等式由函数 $t\mapsto(1+t)^{-r}$ 的导数绝对值不超过 $r$ 得出。因此目标变化量与收缩量之比为 $O((k+1)^{r-1})\to0$。若 $\rho_k=o(\varepsilon_k)$，全部条件成立。当 $r=1$ 虽然仍保证累积收缩量发散，但上述目标变化量上界并不能保证比值趋于零；因此此证明不能判定该情形下的一般收敛性。
+最后一个不等式由 $t\mapsto(1+t)^{-r}$ 在 $t\ge0$ 时的导数绝对值不超过 $r$ 得出。因此 $d_k/(1-q_k)=O((k+1)^{r-1})\to0$。若 $\rho_k=o(\varepsilon_k)$，则全部条件成立。若 $r=1$，累积收缩量仍发散，但该特定相对漂移上界只能保证有界，不能证明趋零。此限制并不是 $r=1$ 一般不收敛的反例；例如 $A=0$ 时静态目标恒为 $a$，没有实际漂移，准确迭代仍由发散的累积收缩量得到 $x_k\to a$。
 
 ## 174.4 多项式跟踪率与静态误差的合成
 
@@ -162,13 +162,13 @@ $$
 
 由于 $\sum_j\log(1+\varepsilon_j)\le\sum_j\varepsilon_j<\infty$，乘积收敛至一个严格正数，极限不是锚点。可见静态路径恒等于锚点也不保证动态迭代的收缩量之和发散。
 
-其次仍令 $A=0$，用满足累计收缩量发散的日程，但设每步带方向固定的残差 $r_k=\varepsilon_k b$，其中常数 $b\ne0$。代入残差方程，实际更新为
+其次仍令 $A=0$，用满足 $\varepsilon_k\to0$ 且累计收缩量发散的日程，但设每步带方向固定的残差 $r_k=\varepsilon_k b$，其中常数 $b\ne0$。代入残差方程，实际更新为
 
 $$
 x_{k+1}=q_kx_k+(1-q_k)(a+b).
 $$
 
-同样的乘积论证得 $x_k\to a+b$。此时 $\rho_k=\varepsilon_k|b|\to0$，但 $\rho_k/\varepsilon_k=|b|$ 不趋于零；残差可以改变极限所选择的锚点。两个例子都发生于最简单的极大单调算子，说明选定点收敛需要控制累积收缩量与相对残差。
+由累积收缩量发散知 $\prod_{j<k}q_j\to0$，故 $x_k\to a+b$。此时 $\rho_k=\varepsilon_k|b|\to0$，但 $\rho_k/\varepsilon_k=|b|$ 恒为正。该残差恰好将迭代的锚点改为 $a+b$；在首个例子中没有任何求解残差，失败仅来自累积收缩量有限。对于零算子的准确迭代，若 $\sum_k(1-q_k)<\infty$，则尾部 $1-q_k\le1/2$ 且 $-\log q_k\le2(1-q_k)$，因前面有限项均正，乘积严格为正；若该级数发散，乘积为零。因此从任意初值均收敛至 $a$ 当且仅当累积收缩量发散。上述失败例子说明一般选择定理不能仅以静态收敛或绝对残差趋零代替相应的动态条件。
 
 ## 习题
 

@@ -4,7 +4,7 @@
 
 ## 172.1 固定空间中的 stop 方程及输入差
 
-设 $C\subset\mathbb R^d$ 为包含零且具有非空内部的紧凸体，直径 $D>0$。两输入 $r,\widetilde r$ 均在有限区间绝对连续，且为相同周期 $T$ 的函数。以 stop 状态 $v=r-u\in C$ 描述 play，连续方程等价于
+设 $C\subset\mathbb R^d$ 为包含零且具有非空内部的紧凸体，直径 $D>0$。设输入 $r,\widetilde r$ 均为 $T>0$ 周期函数，并在每个有限时间区间绝对连续。以 stop 状态 $v=r-u$ 描述 play，在所有时刻要求 $v(t)\in C$，而以下导数包含式在几乎处处的时刻成立：
 
 $$
 r'(t)-v'(t)\in N_C(v(t)),\qquad v(0)=v_0\in C.
@@ -27,7 +27,7 @@ w(t)=[r(t)-r(0)]-[\widetilde r(t)-\widetilde r(0)],\qquad
 \zeta=\int_0^T\|r'-\widetilde r'\|dt.
 $$
 
-由于 $w(0)=w(T)=0$，有 $\delta\le\zeta$。记相应 stop 解为 $v,\widetilde v$，差 $z=v-\widetilde v$。由法锥单调性，
+由于 $w(0)=w(T)=0$，对任意 $t$ 可分别由两端积分得 $\|w(t)\|\le\min(\int_0^t\|w'\|,\int_t^T\|w'\|)\le\zeta/2$，故事实上 $\delta\le\zeta/2$。反向不成立：在任意基准输入 $r$ 上叠加 $\widetilde r_n(t)=r(t)+n^{-1}\sin(2\pi nt/T)e$，其中 $e$ 为固定单位向量，则 $\delta_n=1/n\to0$，而 $\zeta_n=4$，且两输入变差一致有界。记相应 stop 解为 $v,\widetilde v$，差 $z=v-\widetilde v$，由固定法锥的单调性得
 
 $$
 \frac12(\|z\|^2)'=\langle z,r'-\widetilde r'\rangle
@@ -53,7 +53,7 @@ $$
 \le\langle z(t),w(t)\rangle-\int_0^t\langle z',w\rangle ds,
 $$
 
-因为 $w(0)=0$。由第157章连续扫掠速度估计 $\|u'\|\le\|r'\|$，有 $\|v'\|=\|r'-u'\|\le2\|r'\|$；另一个输入满足类似估计。因此 $\int_0^T\|z'\|\le2(V+\widetilde V)$。同时 $v,\widetilde v\in C$，所以 $\|z(t)\|\le D$。据此统一估计
+因 $w(0)=0$，初始边界项为零。由第157章速度控制，$\|u'\|\le\|r'\|$，故 $\|v'\|=\|r'-u'\|\le2\|r'\|$，对另一输入同样成立。于是 $\int_0^T\|z'\|\le2(V+\widetilde V)$。同时 $v,\widetilde v\in C$，所以 $\|z(t)\|\le D$。这里还可采用更精确的速度控制：在几乎处处的共同有效时刻，$u'\in N_C(v)$，由167.1节的切向正交性 $\langle u',v'\rangle=0$，故 $\|r'\|^2=\|v'\|^2+\|u'\|^2$，从而 $\|v'\|\le\|r'\|$。本节以下采用前述较宽松但有效的系数2，以便与原有误差证书对应。代入分部积分配对，得
 
 $$
 \boxed{\|z(t)\|^2\le\|z(0)\|^2+
@@ -98,7 +98,7 @@ $$
 \boxed{|\Delta_r-\Delta_{\widetilde r}|\le\delta.}
 $$
 
-若基准输入间隙 $\Delta_r>0$ 且 $\delta<\Delta_r$，则扰动输入也保持正间隙，故均满足弹性交集为空的条件。在严格凸条件下由第168章得到二者唯一周期轨道。这条几何估计不涉及输入速度，也不依赖上节平方根误差。对接近零间隙的输入，不应无条件认为微小扰动仍保留原来的周期唯一性条件。
+若基准输入间隙 $\Delta_r>0$ 且 $\delta<\Delta_r$，则 $\Delta_{\widetilde r}\ge\Delta_r-\delta>0$，故二者均无弹性交集；在严格凸假设下由第168章知周期解唯一。该充分条件涉及输入路径而非速度差。临界情形确实可能因任意小扰动丧失唯一性：取 $C=[-1,1]$，周期三角波在一周期内从0线性增至2再回0，其弹性交集为 $\{1\}$，故常值 play 周期解唯一。将峰值改为 $2-\eta$（$0<\eta<1$）并保持相同分段时间，则锚定一致输入误差为 $\eta$，弹性交集变为 $[1-\eta,1]$，存在无限多个常值周期响应。
 
 ## 172.4 不随圈数累积的输入误差
 
@@ -114,7 +114,7 @@ $$
 \sup_{t\ge0}\|v(t)-\widetilde v(t)\|\le R_e+e_{\rm path}.
 $$
 
-两个输入对应的周期映射均由 Brouwer 不动点定理保证存在固定点，记其 stop 初值为 $a,\widetilde a$。无须事先证明扰动输入唯一性，即可从固定点等式和收缩直接得
+由周期映射的连续性及紧凸集 $C$ 的不动点定理，两个输入均有周期固定点；基准输入因幂型内缩和正间隙而具有唯一固定点。任选相应 stop 周期初值 $a,\widetilde a$，则固定点恒等式为 $a=P_r^v(a)$、$\widetilde a=P_{\widetilde r}^v(\widetilde a)$。加减 $P_r^v(\widetilde a)$ 并使用基准映射的非线性收缩与两映射的一致误差，得
 
 $$
 \|a-\widetilde a\|\le e+\|a-\widetilde a\|-c\|a-\widetilde a\|^{p-1},
@@ -140,7 +140,7 @@ W-\widetilde W
 +\int_0^T\langle\widetilde v_p,w'\rangle dt.
 $$
 
-令 $C_{\max}=\max_{v\in C}\|v\|<\infty$，直接估计第二项的绝对值不超过 $C_{\max}\zeta$。亦可通过分部积分（$w(0)=w(T)=0$）写为 $-\int\langle\widetilde v_p',w\rangle$，故绝对值不超过 $2\widetilde V\delta$。综上，
+记 $C_{\max}=\max_{v\in C}\|v\|<\infty$，由积分的绝对值估计，第二项不超过 $C_{\max}\zeta$。另一方面因 $w(0)=w(T)=0$，通过绝对连续分部积分将其写为 $-\int_0^T\langle\widetilde v_p',w\rangle dt$。利用第2节的速度上界，绝对值不超过 $2\widetilde V\delta$；若使用由切向正交性得到的精确速度界，事实上可将此项进一步减至 $\widetilde V\delta$。原有较宽松的估计仍成立。综上
 
 $$
 \boxed{|W-\widetilde W|\le
