@@ -300,32 +300,32 @@
     },
     {
       "id": "quasirandom-product-growth-and-uniform-covering",
-      "title": "第六十一章　拟随机群的乘积增长：从混合误差到全群覆盖",
+      "title": "第六十一章　拟随机群的乘积集增长与覆盖",
       "file": "61_quasirandom_product_growth_and_uniform_covering.md"
     },
     {
       "id": "sl2-projective-line-and-steinberg-character",
-      "title": "第六十二章　有限域射影直线上的 SL₂：置换表示怎样分出 Steinberg 表示",
+      "title": "第六十二章　有限域射影直线的置换表示与 Steinberg 表示",
       "file": "62_sl2_projective_line_and_steinberg_character.md"
     },
     {
       "id": "borel-induction-and-sl2-principal-series",
-      "title": "第六十三章　从 Borel 子群诱导 SL₂ 主系列：两个双陪集如何决定不可约性",
+      "title": "第六十三章　Borel 诱导与 SL₂ 主系列的不可约性",
       "file": "63_borel_induction_and_sl2_principal_series.md"
     },
     {
       "id": "quadratic-principal-series-and-signed-determinant-intertwiner",
-      "title": "第六十四章　二次主系列的显式分裂：行列式核为什么产生两个等维表示",
+      "title": "第六十四章　二次主系列的行列式核算子与不可约分解",
       "file": "64_quadratic_principal_series_and_signed_determinant_intertwiner.md"
     },
     {
       "id": "quadratic-principal-characters-from-binary-form-sums",
-      "title": "第六十五章　二元二次型的字符和：二次主系列两个分量的完整字符公式",
+      "title": "第六十五章　二元二次型字符和与二次主系列特征标",
       "file": "65_quadratic_principal_characters_from_binary_form_sums.md"
     },
     {
       "id": "symplectic-heisenberg-groups-and-stone-von-neumann",
-      "title": "第六十六章　有限辛 Heisenberg 群：任意维数的中心字符唯一性",
+      "title": "第六十六章　有限辛 Heisenberg 群与 Stone–von Neumann 定理",
       "file": "66_symplectic_heisenberg_groups_and_stone_von_neumann.md"
     },
     {
