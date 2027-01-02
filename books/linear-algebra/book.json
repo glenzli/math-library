@@ -296,32 +296,32 @@
     {
       "id": "quotient-spaces-and-isomorphism-theorems",
       "file": "55_quotient_spaces_and_isomorphism_theorems.md",
-      "title": "第五十五章　商空间与三个同构定理：忽略一个子空间后剩下什么"
+      "title": "第五十五章　商空间与三个同构定理"
     },
     {
       "id": "exact-sequences-and-splittings",
       "file": "56_exact_sequences_and_splittings.md",
-      "title": "第五十六章　正合列与分裂：核与像如何组成一条可追踪的信息链"
+      "title": "第五十六章　正合列与分裂"
     },
     {
       "id": "affine-subspaces-and-barycentric-coordinates",
       "file": "57_affine_subspaces_and_barycentric_coordinates.md",
-      "title": "第五十七章　仿射子空间与重心坐标：不指定原点也能进行线性计算"
+      "title": "第五十七章　仿射子空间与重心坐标"
     },
     {
       "id": "convex-hulls-and-finite-dimensional-separation",
       "file": "58_convex_hulls_and_finite_dimensional_separation.md",
-      "title": "第五十八章　凸包与有限维分离：非负重心坐标怎样控制线段与距离"
+      "title": "第五十八章　凸包与有限维分离定理"
     },
     {
       "id": "convex-projection-and-distance-estimates",
       "file": "59_convex_projection_and_distance_estimates.md",
-      "title": "第五十九章　凸集的最近点投影：为什么改变输入不会被放大"
+      "title": "第五十九章　闭凸集的度量投影与距离估计"
     },
     {
       "id": "finite-polytopes-and-supporting-faces",
       "file": "60_finite_polytopes_and_supporting_faces.md",
-      "title": "第六十章　有限凸多胞体的顶点与支撑面：哪些点其实是冗余的"
+      "title": "第六十章　有限凸多胞体的极点与支撑函数"
     },
     {
       "id": "gram-matrices-and-isometric-realizations",
