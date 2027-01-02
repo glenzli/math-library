@@ -106,15 +106,15 @@
 77. [Enneper 曲面、悬链面、螺旋面及伴随族](77_enneper_catenoid_helicoid_and_associate_family.md)
 
 78. [亚纯紧化的极小曲面端部、完备性与总曲率](78_meromorphic_minimal_ends_completeness_and_total_curvature.md)
-79. [总曲率为 −4π 时，为什么只剩悬链面或 Enneper 曲面](79_end_order_formula_and_total_curvature_four_pi_classification.md)
+79. [端部阶数恒等式与总曲率 −4π 的极小曲面分类](79_end_order_formula_and_total_curvature_four_pi_classification.md)
 
-80. [不再要求曲面驻定，而让它沿平均曲率不断缩小](80_mean_curvature_flow_metric_evolution_and_shrinking_models.md)
-81. [一根闭合曲线越缩越短时，为什么所围面积反而匀速减少](81_curve_shortening_curvature_evolution_and_area_deficit.md)
+80. [平均曲率流的度量演化与收缩模型](80_mean_curvature_flow_metric_evolution_and_shrinking_models.md)
+81. [平面曲线缩短流、曲率演化及等周亏量](81_curve_shortening_curvature_evolution_and_area_deficit.md)
 
-82. [运动中的第二基本形式怎样满足热方程](82_hypersurface_mean_curvature_flow_and_curvature_pinching.md)
-83. [在正在收缩的空间放置一个反向热核](83_backward_heat_kernel_monotonicity_and_gaussian_density.md)
+82. [超曲面平均曲率流的第二基本形式演化与曲率夹挤](82_hypersurface_mean_curvature_flow_and_curvature_pinching.md)
+83. [反向热核、Huisken 单调性与 Gaussian 密度](83_backward_heat_kernel_monotonicity_and_gaussian_density.md)
 
-84. [图像平均曲率流的倾角是否会继续变陡](84_graphical_mean_curvature_flow_gradient_and_comparison.md)
+84. [图像平均曲率流的梯度估计与比较原理](84_graphical_mean_curvature_flow_gradient_and_comparison.md)
 85. [两张互不接触的曲面为何不能碰到一起](85_hypersurface_avoidance_and_higher_codimension_counterexample.md)
 
 86. [让度量从内在曲率出发演化，体积与标量曲率怎样改变](86_ricci_flow_scalar_curvature_volume_and_normalization.md)
