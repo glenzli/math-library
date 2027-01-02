@@ -296,27 +296,27 @@
     {
       "id": "power-error-stability-and-logarithmic-obstruction",
       "file": "55_power_error_stability_and_logarithmic_obstruction.md",
-      "title": "第五十五章　幂次误差的稳定性与临界的对数反例"
+      "title": "第五十五章　Hyers–Ulam–Rassias 幂次稳定性与临界反例"
     },
     {
       "id": "borel-lemma-and-smooth-taylor-jets",
       "file": "56_borel_lemma_and_smooth_taylor_jets.md",
-      "title": "第五十六章　Borel 引理：任意一列导数都能来自光滑函数"
+      "title": "第五十六章　Borel 引理与光滑函数的形式 Taylor 级数"
     },
     {
       "id": "almost-analytic-extensions-and-cauchy-green",
       "file": "57_almost_analytic_extensions_and_cauchy_green.md",
-      "title": "第五十七章　几乎解析延拓：让 Cauchy 核能够处理光滑实函数"
+      "title": "第五十七章　几乎解析延拓与 Cauchy–Green 公式"
     },
     {
       "id": "baire-one-limits-and-continuity-points",
       "file": "58_baire_one_limits_and_continuity_points.md",
-      "title": "第五十八章　Baire 一类函数与连续点"
+      "title": "第五十八章　Baire 一类函数与连续点集"
     },
     {
       "id": "separate-continuity-and-compact-vertical-sections",
       "file": "59_separate_continuity_and_compact_vertical_sections.md",
-      "title": "第五十九章　分开连续与紧参数上的一致连续点"
+      "title": "第五十九章　分别连续函数与紧参数截面"
     },
     {
       "id": "silverman-toeplitz-regular-matrix-summation",
