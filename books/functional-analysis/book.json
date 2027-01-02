@@ -96,12 +96,12 @@
     {
       "id": "unbounded-adjoint-and-selfadjointness",
       "file": "17_unbounded_adjoint_and_selfadjointness.md",
-      "title": "第十七章　微分式写得一样，为什么定义域会改掉算子"
+      "title": "第十七章　无界算子的伴随与自伴性"
     },
     {
       "id": "closed-forms-and-friedrichs-extension",
       "file": "18_closed_forms_and_friedrichs_extension.md",
-      "title": "第十八章　只知道能量，能否恢复自伴算子"
+      "title": "第十八章　闭二次型与 Friedrichs 延拓"
     },
     {
       "id": "spectral-measures-and-bounded-borel-calculus",
