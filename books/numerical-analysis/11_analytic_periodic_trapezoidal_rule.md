@@ -4,14 +4,14 @@
 
 ## 11.1 等距取样准确保留什么
 
-以下将积分归一化为周期平均
+对正整数 $N$ 及 $\theta\in\mathbb R$，以下定义归一化周期平均及平移求积值：
 $$
 \mathcal I f=\frac1{2\pi}\int_0^{2\pi}f(x)\,dx,\qquad
 Q_N(f;\theta)=\frac1N\sum_{j=0}^{N-1} f(\theta+2\pi j/N).
 $$
 对周期端点，这就是归一化的复合梯形法；普通积分需要再乘 $2\pi$。设 $f$ 具有绝对收敛的 Fourier 级数 $f(x)=\sum_{k\in\mathbb Z}\widehat f_k e^{ikx}$，其中 $\widehat f_k=\mathcal I(f(x)e^{-ikx})$。
 
-**命题 11.1（频率混叠的精确等式）。** 对任意 $N\ge1$ 和 $\theta\in\mathbb R$，
+**命题 11.1（频率混叠的精确等式）。** 对任意正整数 $N$ 和 $\theta\in\mathbb R$，
 $$
 Q_N(f;\theta)-\mathcal I f
        =\sum_{\ell\in\mathbb Z\setminus\{0\}}\widehat f_{\ell N}e^{i\ell N\theta}.
@@ -57,7 +57,7 @@ $$
 $$
 从（11.1）看，半格平移使第 $\ell N$ 项变号的条件是 $\ell$ 为奇数，平均后只留下偶数项。这是确定性的抵消，并不是用两次结果的差作为可靠的误差证书。
 
-**命题 11.4（随机平移的均方误差）。** 假定 $f$ 的 Fourier 级数绝对收敛，令 $\Theta$ 在 $[0,2\pi/N]$ 上均匀分布。则
+**命题 11.4（随机平移的均方误差）。** 假定 $f$ 的 Fourier 级数绝对收敛，取正整数 $N$，令 $\Theta$ 在 $[0,2\pi/N]$ 上均匀分布。则
 $$
 \mathbb E Q_N(f;\Theta)=\mathcal I f,\qquad
 \mathbb E|Q_N(f;\Theta)-\mathcal I f|^2
@@ -80,19 +80,19 @@ $$
 
 <div data-mb-exercise="ch11-ex02">
 
-**11.2** 对 $f(x)=\sin(kx+\varphi)$，$k\ge1$，求 $Q_N(f;\theta)$，并分别给出 $N\mid k$ 与 $N\nmid k$ 时梯形法何时精确。由此说明为什么 Fourier 阶数小于 $N$ 足以保证精确性。
+**11.2** 对 $f(x)=\sin(kx+\varphi)$，$k$ 为正整数，$\varphi\in\mathbb R$，求 $Q_N(f;\theta)$，并分别给出 $N\mid k$ 与 $N\nmid k$ 时梯形法何时精确。由此说明为什么 Fourier 阶数小于 $N$ 足以保证精确性。
 
 </div>
 
 <div data-mb-exercise="ch11-ex03">
 
-**11.3** 对例题 11.3 的 $f_r$，取四分之一格偏移 $\theta=\pi/(2N)$。求准确误差和值的符号，并比较其指数率和零偏移的误差。
+**11.3** 对例题 11.3 的 $f_r$，取四分之一格偏移 $\theta=\pi/(2N)$。求精确误差及求积值，判断二者的符号，并比较其指数率和零偏移的误差。
 
 </div>
 
 <div data-mb-exercise="ch11-ex04">
 
-**11.4** 对同一个 $f_r$ 随机平移网格，求一次求积误差的均方，并求 $m$ 次独立平移结果的平均值的均方误差。
+**11.4** 对同一个 $f_r$ 随机平移网格，求一次求积误差的均方，并对正整数 $m$，求 $m$ 次独立平移结果的平均值的均方误差。
 
 </div>
 
