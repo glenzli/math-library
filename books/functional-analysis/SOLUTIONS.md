@@ -4550,38 +4550,38 @@ $$
 
 <div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
 
-两个权为 $b_0(y)=(2/3-y)_+$、$b_1(y)=(2/3-(1-y))_+$，故 $P_\varepsilon(y)=b_1(y)/(b_0(y)+b_1(y))$。在 $y=1/2$ 时二权相等，结果是 $1/2$；在 $y=1/6$ 时 $b_1=0$、$b_0=1/2$，结果为 $0$。因此并非恒等映射，只是在所有点上与恒等映射距离小于 $\varepsilon$。
+两个权为 $b_0(y)=(2/3-y)_+$、$b_1(y)=(2/3-(1-y))_+$，故 $P_\varepsilon(y)=b_1(y)/(b_0(y)+b_1(y))$。在 $y=1/2$ 时两个权重相等，映射值为 $1/2$；在 $y=1/6$ 时 $b_1=0$、$b_0=1/2$，映射值为 $0$。故所得映射并非恒等映射，但其与恒等映射的距离在所有点均小于 $\varepsilon$。
 
 </div>
 
 <div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
 
-当 $\|f\|_\infty\le2$ 时，$|\int_0^1f|\le2$，因此 $\|Tf\|_\infty\le2$。该闭球非空、闭且凸，$T$ 连续且像落在由函数 $t\mapsto t$ 张成的一维有界集中，所以相对紧。若 $Tf=f$，便有 $f(t)=a t$，其中 $a=1+\frac12\int_0^1a s\,ds=1+a/4$。解得 $a=4/3$，对应的函数在球内，代入可验证它确为唯一不动点。
+当 $\|f\|_\infty\le2$ 时，$|\int_0^1f|\le2$，因此 $\|Tf\|_\infty\le2$。该闭球非空、闭且凸，$T$ 连续且像包含于由函数 $t\mapsto t$ 张成的一维子空间中的有界集，所以相对紧。若 $Tf=f$，必有 $f(t)=a t$，其中 $a=1+\frac12\int_0^1a s\,ds=1+a/4$。解得 $a=4/3$，相应函数属于所给闭球，直接代入可知它为唯一不动点。
 
 </div>
 
 <div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
 
-坐标右移是等距线性算子，新增首坐标 $\sqrt{1-\|x\|_2^2}$ 在闭球上连续，故 $T$ 连续。像的范数平方为 $1-\|x\|_2^2+\|x\|_2^2=1$。若是固定点，则 $x_{j+1}=x_j$ 对每个 $j$，而平方可和迫使常数为零，与范数一矛盾。$Te_n=e_{n+1}$，因此 $n\ne m$ 时 $\|Te_n-Te_m\|_2=\sqrt2$；像中的这列没有 Cauchy 子列，故像不相对紧。
+坐标右移是等距线性算子，新增的首坐标 $\sqrt{1-\|x\|_2^2}$ 在闭球上连续，故 $T$ 连续。任一像向量的范数平方为 $1-\|x\|_2^2+\|x\|_2^2=1$。若为不动点，则 $x_{j+1}=x_j$ 对每个 $j$，由平方可和性知该常数只能为零，与范数一矛盾。$Te_n=e_{n+1}$，因此 $n\ne m$ 时 $\|Te_n-Te_m\|_2=\sqrt2$；所得像向量列无 Cauchy 子列，故像不相对紧。
 
 </div>
 
 <div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
 
-给 $\varepsilon>0$，取 $K$ 的有限 $\varepsilon$ 网 $y_1,\ldots,y_m$。若 $x=\sum_i a_ix_i$ 是任意有限凸组合（$x_i\in K$，$a_i\ge0$、$\sum_i a_i=1$），逐个以距 $x_i$ 小于 $\varepsilon$ 的网点 $\tilde x_i$ 替换。则
+任给 $\varepsilon>0$，取 $K$ 的有限 $\varepsilon$ 网 $y_1,\ldots,y_m$。若 $x=\sum_i a_ix_i$ 是任意有限凸组合（$x_i\in K$，$a_i\ge0$、$\sum_i a_i=1$），将各向量分别替换为距 $x_i$ 小于 $\varepsilon$ 的网点 $\tilde x_i$。则
 
 $$
 \left\|x-\sum_i a_i\tilde x_i\right\|
 \le\sum_i a_i\|x_i-\tilde x_i\|<\varepsilon.
 $$
 
-有限维紧凸包 $\operatorname{conv}\{y_j\}$ 还可用有限个 $\varepsilon$ 球覆盖。于是原凸包有有限 $2\varepsilon$ 网，其闭包也全有界（例如略放宽半径）。闭包是 Banach 空间的闭子集，完备，故紧。若 $K$ 为空，结论平凡。
+有限维紧凸包 $\operatorname{conv}\{y_j\}$ 可进一步用有限个 $\varepsilon$ 球覆盖。于是原凸包具有有限 $2\varepsilon$ 网，其闭包也全有界（可取稍大的网半径）。闭包为 Banach 空间的闭子集，因而完备，故紧。若 $K$ 为空，结论平凡。
 
 </div>
 
 <div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
 
-单位圆非空且闭，甚至是紧的，映射线性连续，并把圆周映到自身，所以像也紧。少的条件是凸性；相对的两个单位向量中点为原点，不在圆上。不动点等式为 $x_1=-x_2$ 与 $x_2=x_1$，只可能有原点，但原点不属于单位圆。
+单位圆非空且闭，且为紧集，映射线性连续，并将单位圆映为自身，所以像也紧。不满足的假设为凸性；两个互为相反向量的单位向量中点为原点，不在圆上。不动点等式为 $x_1=-x_2$ 与 $x_2=x_1$，只可能有原点，但原点不属于单位圆。
 
 </div>
 
@@ -4589,19 +4589,19 @@ $$
 
 <div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
 
-若 $x=\lambda Tx$ 且 $0\le\lambda\le1$，就有 $\|x\|=\lambda\|Tx\|\le M$，所以中间解集有界。不用延拓也可以：$T$ 把闭球 $B_M$ 映回 $B_M$，而像相对紧，直接用 Schauder 即可。若 $M=0$，$T$ 恒为零，结论同样成立。
+若 $x=\lambda Tx$ 且 $0\le\lambda\le1$，就有 $\|x\|=\lambda\|Tx\|\le M$，所以中间解集有界。本例亦可直接应用 Schauder 定理：$T$ 把闭球 $B_M$ 映入 $B_M$，而像相对紧，故 Schauder 定理给出不动点。若 $M=0$，$T$ 恒为零，结论同样成立。
 
 </div>
 
 <div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
 
-方程 $x=\lambda(2x)$ 化为 $(1-2\lambda)x=0$。当 $\lambda=1/2$ 时所有实数都满足，所以 $\mathcal S=\mathbb R$。原方程 $x=Tx$ 则只有 $x=0$。这说明 Schaefer 的有界条件是一个充分条件，不是存在不动点的必要条件；不能由条件失败直接断言没有解。
+方程 $x=\lambda(2x)$ 等价于 $(1-2\lambda)x=0$。当 $\lambda=1/2$ 时所有实数都满足，所以 $\mathcal S=\mathbb R$。原方程 $x=Tx$ 则只有 $x=0$。这说明 Schaefer 的有界条件是存在不动点的充分而非必要条件；该条件不成立并不蕴涵无解。
 
 </div>
 
 <div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
 
-$-u''=H$、零端点给 $u(t)=H t(1-t)/2$。最大值在 $t=1/2$，恰为 $H/8$，因此在包含 $g=0$ 与正恒定源项的这一问题族中，普遍上界的系数 $1/8$ 已不能缩小。
+$-u''=H$、结合零边界条件得 $u(t)=H t(1-t)/2$。最大值在 $t=1/2$，等于 $H/8$，因此在包含 $g=0$ 与正恒定源项的这一问题族中，统一估计中的系数 $1/8$ 已不能缩小。
 
 </div>
 
@@ -4613,13 +4613,13 @@ $$
 G_{a,b}(t,s)=\frac{(\min(t,s)-a)(b-\max(t,s))}{b-a}.
 $$
 
-这由 $[0,1]$ 的核伸缩得出；也可验证关于 $t$ 连续、在 $t=s$ 的导数向下跳一、在两端为零。核的 $s$ 积分是 $(t-a)(b-t)/2$，而核非负，故 $\|Bq\|_\infty\le L^2\|q\|_\infty/8$。在最大值证明中改用 $w_\varepsilon=(H+\varepsilon)(t-a)(b-t)/2$，二阶导数仍为 $-(H+\varepsilon)$，得到 $|u(t)|\le H(t-a)(b-t)/2$ 以及先验范数界 $HL^2/8$。
+该式可由 $[0,1]$ 上的 Green 核作变量伸缩得到；亦可直接验证关于 $t$ 连续、在 $t=s$ 处的一阶导数跳跃量为负一、在两端为零。核关于 $s$ 的积分是 $(t-a)(b-t)/2$，而核非负，故 $\|Bq\|_\infty\le L^2\|q\|_\infty/8$。在最大值证明中改用 $w_\varepsilon=(H+\varepsilon)(t-a)(b-t)/2$，二阶导数仍为 $-(H+\varepsilon)$，得到 $|u(t)|\le H(t-a)(b-t)/2$ 以及先验范数界 $HL^2/8$。
 
 </div>
 
 <div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
 
-$g$ 连续，$u g(u)=u^2+u^4\ge0$，因此 86.2–86.3 得到经典解。又 $g'(u)=1+3u^2>0$，故按 86.4 唯一。若 $u$ 有负值，则因端点为零而在内点 $t_*$ 取负最小值，且 $u''(t_*)\ge0$。但 $g(u(t_*))<0$，所以 $h(t_*)=-u''(t_*)+g(u(t_*))<0$，与 $h\ge0$ 矛盾。证明只保证解存在、唯一和非负，没有用 $T$ 的任何收缩条件，不能据此声称其逐步迭代收敛。
+$g$ 连续，$u g(u)=u^2+u^4\ge0$，故由86.2–86.3知存在经典解。又 $g'(u)=1+3u^2>0$，故由86.4知该解唯一。若 $u$ 有负值，则因端点为零而在内点 $t_*$ 达到负的最小值，且 $u''(t_*)\ge0$。但 $g(u(t_*))<0$，所以 $h(t_*)=-u''(t_*)+g(u(t_*))<0$，与 $h\ge0$ 矛盾。上述结论为解的存在性、唯一性及非负性，但并未建立 $T$ 的收缩性或迭代收敛性。
 
 </div>
 
@@ -4635,25 +4635,25 @@ Q=\begin{pmatrix}9/25&12/25\\12/25&16/25\end{pmatrix},\qquad
 PQ=\begin{pmatrix}9/25&12/25\\0&0\end{pmatrix}.
 $$
 
-交集为零，$c=3/5$。也可直接计算 $(PQ)^n=(9/25)^{n-1}PQ$，故其范数为 $(9/25)^{n-1}\sqrt{(9/25)^2+(12/25)^2}=(3/5)^{2n-1}$。
+交集为零子空间，$c=3/5$。直接计算得 $(PQ)^n=(9/25)^{n-1}PQ$，故其范数为 $(9/25)^{n-1}\sqrt{(9/25)^2+(12/25)^2}=(3/5)^{2n-1}$。
 
 </div>
 
 <div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
 
-若 $M\subset N$，则 $K=M$、$R=P$，且 $QP=P$，取伴随有 $PQ=P$。因为 $M_0=0$，按约定 $c=0$，第一个循环就已给交集投影。若 $M\ne0$，使用原子空间单位向量可在两边选同一向量，使原始内积模为一；这个一来自不需要改变的交集，不能读出收敛速度。
+若 $M\subset N$，则 $K=M$、$R=P$，且 $QP=P$，取伴随得 $PQ=P$。因为 $M_0=0$，按约定 $c=0$，一次完整循环即等于交集投影。若 $M\ne0$，在原子空间中选取同一个共同单位向量，使原始内积模为一；该上确界来自保持不变的交集方向，因而不能刻画交替投影的收敛速度。
 
 </div>
 
 <div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
 
-若 $PQx=x$，则 $\|x\|=\|PQx\|\le\|Qx\|\le\|x\|$。正交投影取等意味着被投影的向量已在其像内，所以从第二次取等得 $Qx=x$，再用 $PQx=x$ 得 $Px=x$。故 $x\in M\cap N$；反过来任意交集向量被两个投影保持，当然固定。整个证明只用正交投影的 Pythagoras 恒等式。
+若 $PQx=x$，则 $\|x\|=\|PQx\|\le\|Qx\|\le\|x\|$。正交投影取等意味着被投影的向量已在其像内，所以由第二个等号成立得 $Qx=x$，再用 $PQx=x$ 得 $Px=x$。故 $x\in M\cap N$；反之，交集中的每个向量均被两个正交投影保持，故为固定点。整个证明只用正交投影的 Pythagoras 恒等式。
 
 </div>
 
 <div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
 
-因为 $P,Q,R$ 自伴，有 $(QP)^n-R=((PQ)^n-R)^*$，算子与伴随的范数相同，所以误差范数仍为 $c^{2n-1}$。强收敛可交换 $M,N$ 后重复 87.2：正自伴算子 $QPQ$ 的固定点仍是交集，其幂强收敛到 $R$，且 $(QP)^n=(QPQ)^{n-1}QP$，故 $(QP)^n x\to Rx$。这里只是使用了对称的证明，不能仅由一个算子的强收敛就不加条件推断伴随也强收敛。
+因为 $P,Q,R$ 自伴，有 $(QP)^n-R=((PQ)^n-R)^*$，算子与伴随的范数相同，故误差的算子范数仍为 $c^{2n-1}$。为证明强收敛，可交换 $M,N$ 的角色并重复87.2的论证：正自伴算子 $QPQ$ 的固定点仍是交集，其幂强收敛到 $R$，且 $(QP)^n=(QPQ)^{n-1}QP$，故 $(QP)^n x\to Rx$。此处使用的是关于两个子空间的对称论证，而非一般地由强收敛推出伴随算子的强收敛。
 
 </div>
 
@@ -4673,13 +4673,13 @@ $$
 \|m\|^2+\|n\|^2\le\frac{\|u\|^2}{1-c}.
 $$
 
-交集零使分解唯一；对两个分解相减，仍可应用同一不等式，于是它们的分量直和范数距离不超过 $(1-c)^{-1/2}$ 倍和向量距离。这给出分解对输入的统一 Lipschitz 依赖。
+由两个约化子空间的交集为零知分解唯一；对两组分解的差应用同一不等式，于是它们的分量直和范数距离不超过 $(1-c)^{-1/2}$ 倍和向量距离。故相应分解映射为一致 Lipschitz 连续的映射。
 
 </div>
 
 <div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
 
-第 $j$ 块的竖直向量 $(0,1/j)$ 可以写为 $a_j e_1+b_j v_j$，其中 $b_j=1/(j\sin(1/j))$、$a_j=-b_j\cos(1/j)$。有限个块的这些系数可组成有限支序列，故每个截断属于 $M+N$。全向量若也在和空间，则按逐块分解的唯一性，所有 $b_j$ 必须组成平方可和序列；但 $\sin(1/j)\le1/j$ 使 $b_j\ge1$ 对所有 $j$，矛盾。截断误差的范数平方为 $\sum_{j>J}1/j^2\to0$，所以这正是一个非闭性的见证。
+第 $j$ 块的竖直向量 $(0,1/j)$ 可以写为 $a_j e_1+b_j v_j$，其中 $b_j=1/(j\sin(1/j))$、$a_j=-b_j\cos(1/j)$。有限个块的这些系数可组成有限支撑序列，故每个截断属于 $M+N$。若原向量亦属于代数和，则按逐块分解的唯一性，系数族 $b_j$ 必须平方可和；但 $\sin(1/j)\le1/j$ 使 $b_j\ge1$ 对所有 $j$，矛盾。截断误差的范数平方为 $\sum_{j>J}1/j^2\to0$，从而证明该代数和不闭。
 
 </div>
 
@@ -4691,26 +4691,26 @@ $$
 \|(I-Q)Px\|\le \|(I-Q)x\|+\|(I-Q)(Px-x)\|\le d_N+d_M.
 $$
 
-对已在 $M$ 内的 $Px$，应用 88.2 得 $\|Px-Rx\|\le(d_N+d_M)/\sqrt{1-c^2}$。现在 $x-Px\perp M$，而 $Px-Rx\in M$，故
+对属于 $M$ 的 $Px$，应用 88.2 得 $\|Px-Rx\|\le(d_N+d_M)/\sqrt{1-c^2}$。又因 $x-Px\perp M$，而 $Px-Rx\in M$，故
 
 $$
 \|x-Rx\|^2=\|x-Px\|^2+\|Px-Rx\|^2
 \le d_M^2+\frac{(d_M+d_N)^2}{1-c^2}.
 $$
 
-左边就是原点 $x$ 到交集的距离平方，即所求。
+左边就是给定点 $x$ 到交集的距离平方，即所求。
 
 </div>
 
 <div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
 
-设 $u_j$ 只在第 $j$ 块为单位水平向量，故 $\|u_j\|=1$，并且 $K=0$，得到 $d(u_j,K)=1$。投向斜线的投影长度为 $\cos(1/j)$，所以 $d(u_j,N)=\sqrt{1-\cos^2(1/j)}=\sin(1/j)\to0$。若存在有限常数 $C$ 使 $d(x,K)\le C d(x,N)$ 对 $x\in M$ 成立，代入这些向量会要求 $1\le C\sin(1/j)$ 对任意 $j$ 成立，取极限矛盾。
+设 $u_j$ 只在第 $j$ 块为单位水平向量，故 $\|u_j\|=1$，并且 $K=0$，得到 $d(u_j,K)=1$。到斜线的正交投影的范数为 $\cos(1/j)$，所以 $d(u_j,N)=\sqrt{1-\cos^2(1/j)}=\sin(1/j)\to0$。若存在有限常数 $C$ 使 $d(x,K)\le C d(x,N)$ 对 $x\in M$ 成立，代入上述向量得 $1\le C\sin(1/j)$ 对任意 $j$ 成立，取极限矛盾。
 
 </div>
 
 <div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
 
-若 $0<\theta\le\pi/2$，两线交集为零，$c=\cos\theta$。对水平单位向量，$d(e_1,K)=1$，$d(e_1,N)=\sin\theta$，所以 $d(e_1,N)/\sqrt{1-c^2}=\sin\theta/\sin\theta=1$，精确取等。夹角可以趋零时，这些仍与交集相距一的向量却能有任意小的另一条约束残差，因此仅凭一个固定的残差阈值，不能得到对所有这类问题统一有效的距离阈值。
+若 $0<\theta\le\pi/2$，两线交集为零，$c=\cos\theta$。对水平单位向量，$d(e_1,K)=1$，$d(e_1,N)=\sin\theta$，故 $d(e_1,N)/\sqrt{1-c^2}=\sin\theta/\sin\theta=1$，等号成立。夹角可以趋零时，所取向量到交集的距离始终为一，而到另一子空间的距离可任意小，因此仅凭一个固定的残差阈值，不能得到对所有这类问题统一有效的距离阈值。
 
 </div>
 
@@ -4724,33 +4724,33 @@ $$
 x=\frac{1+\|x\|}{2}u+\frac{1-\|x\|}{2}(-u).
 $$
 
-若 $x=0$，可用任意单位向量及其相反向量各占一半。因光滑模量的目标对 $x$ 和 $y$ 分别凸，先应用此分解于 $x$、再应用于 $y$，最大上界不超过仅取单位向量时的上确界。反向由球面包含于球显然成立。取单位向量 $x$ 与 $y=0$ 给目标值零，故 $\rho_X(t)\ge0$；对任意球内的 $x,y$，$\|x\pm ty\|\le1+t$，得 $\rho_X(t)\le t$。
+若 $x=0$，可用任意单位向量及其相反向量以相等权重作凸组合。因光滑模量中被取上确界的函数对 $x$ 和 $y$ 分别凸，先应用此分解于 $x$、再应用于 $y$，所得上确界不超过仅取单位向量时的上确界。反向由单位球面包含于单位球得出。取单位向量 $x$ 与 $y=0$ 给目标值零，故 $\rho_X(t)\ge0$；对任意球内的 $x,y$，$\|x\pm ty\|\le1+t$，得 $\rho_X(t)\le t$。
 
 </div>
 
 <div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
 
-**解答。** Hahn–Banach 表示给
+**解答。** 由 Hahn–Banach 范数表示得
 
 $$
 1+\rho_X(t)=\sup_{\substack{x,y\in B_X\\ f,g\in B_{X^*}}}
 \operatorname{Re}\left(\frac{f+g}{2}(x)+t\frac{f-g}{2}(y)\right).
 $$
 
-改换独立上确界顺序，先对 $x,y$ 取上确界，得到 $\sup_{f,g\in B_{X^*}}(\|(f+g)/2\|+t\|(f-g)/2\|)$。这里仅使用对偶范数由在原空间单位球上取上确界来定义的事实，并不要求所有双对偶向量来自原空间。因此固定 $\varepsilon=\|f-g\|$ 可得上界 $1+\sup_\varepsilon(t\varepsilon/2-\delta_{X^*}(\varepsilon))$；反方向对每个固定 $\varepsilon$ 取距离至少 $\varepsilon$ 的逼近凸模量下确界的泛函对即可。减一得所求公式。
+交换各独立上确界的次序，先对 $x,y$ 取上确界，得到 $\sup_{f,g\in B_{X^*}}(\|(f+g)/2\|+t\|(f-g)/2\|)$。这里仅使用对偶范数由在原空间单位球上取上确界来定义的事实，而不要求原空间到双对偶空间的典范嵌入为满射。因此对任意给定泛函对令 $\varepsilon=\|f-g\|$ 即得上界 $1+\sup_\varepsilon(t\varepsilon/2-\delta_{X^*}(\varepsilon))$；反之对每个固定 $\varepsilon$ 取距离至少 $\varepsilon$ 的逼近凸模量下确界的泛函对即可。两边减一即得所求公式。
 
 </div>
 
 <div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
 
-**解答。** 平行四边形恒等式说明若 $x,y$ 在单位球内且距离至少 $\varepsilon$，则 $\|(x+y)/2\|^2+\|(x-y)/2\|^2\le1$，故中点范数至多 $\sqrt{1-\varepsilon^2/4}$。取两个单位向量 $u,v$ 满足实内积正交，令
+**解答。** 平行四边形恒等式表明若 $x,y$ 属于单位闭球且距离至少 $\varepsilon$，则 $\|(x+y)/2\|^2+\|(x-y)/2\|^2\le1$，故中点范数至多 $\sqrt{1-\varepsilon^2/4}$。取两个单位向量 $u,v$ 满足实内积正交，令
 
 $$
 x=\sqrt{1-\varepsilon^2/4}\,u+(\varepsilon/2)v,\qquad
 y=\sqrt{1-\varepsilon^2/4}\,u-(\varepsilon/2)v.
 $$
 
-两者单位、距离恰为 $\varepsilon$，中点范数达到上述界，便得到凸模量精确公式。对于光滑模量，再由 Cauchy–Schwarz 和平行四边形恒等式，
+两向量的范数均为一，距离恰为 $\varepsilon$，中点范数达到上述界，即得凸模量的精确表达式。对于光滑模量，再由 Cauchy–Schwarz 和平行四边形恒等式，
 
 $$
 \frac{\|x+ty\|+\|x-ty\|}{2}
@@ -4758,7 +4758,7 @@ $$
 \le\sqrt{1+t^2}.
 $$
 
-取实内积正交的单位向量 $x=u,y=v$，两范数均为 $\sqrt{1+t^2}$，所以光滑模量等于该值减一。
+取实内积正交的单位向量 $x=u,y=v$，两个范数均等于 $\sqrt{1+t^2}$，故该上界达到，光滑模量等于该值减一。
 
 </div>
 
@@ -4770,13 +4770,13 @@ $$
 \rho_{X^*}(t)\le\sup_{\varepsilon\ge0}(t\varepsilon/2-c\varepsilon^2)=\frac{t^2}{16c}.
 $$
 
-最大点为 $\varepsilon=t/(4c)$，扩大范围保证所得上界总合法。反向若 $\rho_X(t)\le Ct^2$，根据另一条公式 $\delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^2$ 对每个 $t\ge0$ 成立。取 $t=\varepsilon/(4C)$ 得 $\delta_{X^*}(\varepsilon)\ge\varepsilon^2/(16C)$。
+极大值点为 $\varepsilon=t/(4c)$，由于扩大了取上确界的范围，所得估计为有效上界。反之，若 $\rho_X(t)\le Ct^2$，根据另一条公式 $\delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^2$ 对每个 $t\ge0$ 成立。取 $t=\varepsilon/(4C)$ 得 $\delta_{X^*}(\varepsilon)\ge\varepsilon^2/(16C)$。
 
 </div>
 
 <div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
 
-**解答。** 在 $\ell^1_2$ 取 $x=(1,0),y=(0,1)$，两点的距离为二，中点的范数为一；在 $\ell^\infty_2$ 取 $x=(1,1),y=(1,-1)$，同样得到距离二与中点范数一。因此两者的凸模量在 $0\le\varepsilon\le2$ 恒为零。这两个实空间彼此对偶，故对任意 $t\ge0$，两个光滑模量都等于 $\sup_{0\le\varepsilon\le2}t\varepsilon/2=t$。它们既不一致凸也不一致光滑。
+**解答。** 在 $\ell^1_2$ 取 $x=(1,0),y=(0,1)$，两点的距离为二，中点的范数为一；在 $\ell^\infty_2$ 取 $x=(1,1),y=(1,-1)$，对应的距离亦为二，中点范数亦为一。因此两者的凸模量在 $0\le\varepsilon\le2$ 恒为零。这两个实空间互为等距对偶空间，故对任意 $t\ge0$，两个光滑模量都等于 $\sup_{0\le\varepsilon\le2}t\varepsilon/2=t$。它们既不一致凸也不一致光滑。
 
 </div>
 
@@ -4784,63 +4784,63 @@ $$
 
 <div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
 
-**解答。** 若 $\|x\|=1$，$\|j_x\|=j_x(x)=1$，则 $\|x+h\|\ge1+\operatorname{Re}j_x(h)$，$\|x-h\|\ge1-\operatorname{Re}j_x(h)$。对称和由定义不超过 $2+2\rho_X(\|h\|)$，减去后一条下界就得
+**解答。** 若 $\|x\|=1$，$\|j_x\|=j_x(x)=1$，则 $\|x+h\|\ge1+\operatorname{Re}j_x(h)$，$\|x-h\|\ge1-\operatorname{Re}j_x(h)$。由定义知对称范数和不超过 $2+2\rho_X(\|h\|)$，减去后一不等式的右端即得
 
 $$
 0\le\|x+h\|-1-\operatorname{Re}j_x(h)\le2\rho_X(\|h\|).
 $$
 
-若 $z=rx,\ r=\|z\|>0$，以 $h/r$ 代入单位点的不等式，再乘 $r$，得到
+若 $z=rx,\ r=\|z\|>0$，将 $h/r$ 代入单位向量处的余项不等式，再乘 $r$，得到
 
 $$
 0\le \|z+h\|-\|z\|-\operatorname{Re}j_x(h)
 \le2r\rho_X(\|h\|/r).
 $$
 
-一致光滑时该上界除以 $\|h\|$ 后趋于零，故是所需 Fréchet 余项。
+一致光滑时该上界除以 $\|h\|$ 后趋于零，即为所需的 Fréchet 余项估计。
 
 </div>
 
 <div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
 
-**解答。** 若 $\operatorname{Re}j_1(h)=\operatorname{Re}j_2(h)$ 对所有 $h$ 成立，对 $ih$ 也成立。因复线性，$\operatorname{Re}j_k(ih)=-\operatorname{Im}j_k(h)$，所以虚部也相等，得到 $j_1=j_2$。单位向量处 90.1 的余项界使每个候选支持泛函都给同一个实 Fréchet 导数，因而满足此条件。若范数在零点有实线性导数 $D$，对任一非零 $v$，由 $t\downarrow0$ 的单向差商得 $D(v)=\|v\|$ 及 $D(-v)=\|v\|$。线性性要求 $D(-v)=-D(v)$，矛盾。因此零点不可微。
+**解答。** 若 $\operatorname{Re}j_1(h)=\operatorname{Re}j_2(h)$ 对所有 $h$ 成立，该等式对方向 $ih$ 亦成立。因复线性，$\operatorname{Re}j_k(ih)=-\operatorname{Im}j_k(h)$，故相应虚部亦相等，得到 $j_1=j_2$。单位向量处 90.1 的余项界表明每个支持泛函的实部均给出同一实 Fréchet 导数，因而满足此条件。若范数在原点存在实线性导数 $D$，对任一非零 $v$，由 $t\downarrow0$ 的单向差商得 $D(v)=\|v\|$ 及 $D(-v)=\|v\|$。线性性要求 $D(-v)=-D(v)$，矛盾。故范数在原点不可 Fréchet 微分。
 
 </div>
 
 <div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
 
-**解答。** 对单位向量 $v$，90.1 给
+**解答。** 对单位向量 $v$，由90.1得
 
 $$
 \frac{\|x+tv\|-1-2\rho_X(t)}{t}\le\operatorname{Re}j_x(v)
 \le\frac{\|x+tv\|-1}{t}.
 $$
 
-对 $y$ 也有同样的区间。将 $x$ 的上界减去 $y$ 的下界，并用反三角不等式控制两个范数的差，便有 $\operatorname{Re}(j_x-j_y)(v)\le(d+2\rho_X(t))/t$。对所有单位 $v$ 取上确界等于泛函范数。若 $d>0$ 并取 $t=d^{1/q}$，则
+对 $y$ 也有同样的差商估计。以 $x$ 处线性泛函的上界减去 $y$ 处线性泛函的下界，并用反三角不等式控制两个范数的差，即有 $\operatorname{Re}(j_x-j_y)(v)\le(d+2\rho_X(t))/t$。对所有单位 $v$ 取上确界等于泛函范数。若 $d>0$ 并取 $t=d^{1/q}$，则
 
 $$
 \|j_x-j_y\|\le(1+2C)d^{1-1/q}.
 $$
 
-$d=0$ 时两个支持泛函相同。这是一条直接的连续性界；利用对偶凸模量还可改善幂次。
+$d=0$ 时两个支持泛函相同。该式给出显式的一致连续性估计；利用对偶凸模量还可改善幂次。
 
 </div>
 
 <div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
 
-**解答。** 上章给 $\delta_{X^*}(e)\ge e^2/(16C)$，所以
+**解答。** 由上一章的对偶估计得 $\delta_{X^*}(e)\ge e^2/(16C)$，所以
 
 $$
 \frac{e^2}{4C}\le ed,\qquad e=\|j_x-j_y\|,\quad d=\|x-y\|.
 $$
 
-若 $e>0$，得 $e\le4Cd$，$e=0$ 的情形亦成立。Hilbert 空间中 $\rho_H(t)=\sqrt{1+t^2}-1\le t^2/2$（实维数至少二时等式公式成立；任意 Hilbert 空间也有此上界），取 $C=1/2$ 得一般保证 $e\le2d$。而 Hilbert 的 Riesz 同构直接给精确值 $e=d$，说明这里的通用常数有损失。
+若 $e>0$，得 $e\le4Cd$，$e=0$ 的情形亦成立。Hilbert 空间中 $\rho_H(t)=\sqrt{1+t^2}-1\le t^2/2$（实维数至少二时等式公式成立；任意 Hilbert 空间也有此上界），取 $C=1/2$ 得到一般估计 $e\le2d$。而 Hilbert 空间的 Riesz 等距同构直接给出精确关系 $e=d$，说明前述统一估计在 Hilbert 空间中并非最优。
 
 </div>
 
 <div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
 
-**解答。** 对 $t>0$，$x+tv=(1+t,1-t)$，因此范数为 $1+t$；$x-tv$ 交换两坐标，范数相同。所以所求对称增量为 $t$。因 $x,v$ 均是单位向量，$\rho_X(t)\ge t$，与一般上界合用得等于 $t$。该值除以 $t$ 恒为一，故空间不一致光滑。沿实参数 $s$，$\|x+sv\|=1+|s|$，在零点没有双侧的一维导数，更不可能存在 $X$ 上的 Fréchet 导数。
+**解答。** 对 $t>0$，$x+tv=(1+t,1-t)$，因此范数为 $1+t$；$x-tv$ 由交换两坐标得到，范数相同。故所求对称范数增量为 $t$。因 $x,v$ 均是单位向量，$\rho_X(t)\ge t$，结合一般上界，得光滑模量等于 $t$。该值除以 $t$ 恒为一，故空间不一致光滑。而对实参数 $s$，$\|x+sv\|=1+|s|$，在零点无一维双侧导数，故不存在范数在该点的 $X$ 上的 Fréchet 导数。
 
 </div>
 
