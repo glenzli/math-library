@@ -48,10 +48,10 @@
 40. [环面束的整同调与底圆循环覆盖](40_torus_bundle_integral_homology_and_cyclic_covers.md)
 41. [Borsuk–Ulam 定理与实射影空间的杯积环](41_borsuk_ulam_projective_cup_powers_and_antipodal_covers.md)
 42. [同时半分测度定理与离散点集弱平分](42_ham_sandwich_hyperplanes_and_discrete_bisections.md)
-43. [一个空间至少要分成几块才能各自收缩](43_ls_category_cup_length_and_categorical_covers.md)
-44. [给起点和终点选一条路，为什么球面有奇偶之分](44_topological_complexity_zero_divisor_cups_and_spheres.md)
-45. [总空间什么也没留下，球面的圈空间却每隔几维留下一个生成元](45_loop_sphere_path_fibration_and_integral_homology.md)
-46. [每个次数只有一个生成元，整数杯积为什么仍不是幂运算](46_loop_sphere_cup_products_and_divided_powers.md)
+43. [Lusternik–Schnirelmann 范畴数与杯长下界](43_ls_category_cup_length_and_categorical_covers.md)
+44. [拓扑复杂度、零因子杯长与球面](44_topological_complexity_zero_divisor_cups_and_spheres.md)
+45. [球面圈空间的整系数同调](45_loop_sphere_path_fibration_and_integral_homology.md)
+46. [球面圈空间的杯积环与整数除幂代数](46_loop_sphere_cup_products_and_divided_powers.md)
 
 第十七章用提升到普遍覆盖的胞腔链计算局部系数，第十八章在实射影空间上比较普通整系数、符号系数与定向局部系数。
 
@@ -81,6 +81,6 @@
 
 第四十一章从射影空间双覆盖及杯幂推出 Borsuk–Ulam 和闭覆盖对径结论；第四十二章用参数球面的奇映射证明共同测度半分，并从连续密度过渡到离散严格侧计数。
 
-第四十三章用相对杯积与重心开星夹住范畴数；第四十四章把该障碍用于路径规则，用对角线零因子和显式半圆证明球面拓扑复杂度的奇偶区别。
+第四十三章由相对杯积建立范畴数下界，由重心细分建立维数上界；第四十四章利用对角映射的拉回核和局部半圆路径规则，计算球面的拓扑复杂度。
 
-第四十五章利用路径空间可缩，计算球面圈空间逐层移位的整同调；第四十六章用谱序列微分的导子法则补上其整数杯积。
+第四十五章利用路径空间的可缩性和 Serre 谱序列，计算球面圈空间的整系数同调；第四十六章由乘法谱序列的导子法则确定其杯积环。

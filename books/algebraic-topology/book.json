@@ -227,22 +227,22 @@
     {
       "id": "ls-category-cup-length-and-categorical-covers",
       "file": "43_ls_category_cup_length_and_categorical_covers.md",
-      "title": "第四十三章　一个空间至少要分成几块才能各自收缩"
+      "title": "第四十三章　Lusternik–Schnirelmann 范畴数与杯长下界"
     },
     {
       "id": "topological-complexity-zero-divisor-cups-and-spheres",
       "file": "44_topological_complexity_zero_divisor_cups_and_spheres.md",
-      "title": "第四十四章　给起点和终点选一条路，为什么球面有奇偶之分"
+      "title": "第四十四章　拓扑复杂度、零因子杯长与球面"
     },
     {
       "id": "loop-sphere-path-fibration-and-integral-homology",
       "file": "45_loop_sphere_path_fibration_and_integral_homology.md",
-      "title": "第四十五章　总空间什么也没留下，球面的圈空间却每隔几维留下一个生成元"
+      "title": "第四十五章　球面圈空间的整系数同调"
     },
     {
       "id": "loop-sphere-cup-products-and-divided-powers",
       "file": "46_loop_sphere_cup_products_and_divided_powers.md",
-      "title": "第四十六章　每个次数只有一个生成元，整数杯积为什么仍不是幂运算"
+      "title": "第四十六章　球面圈空间的杯积环与整数除幂代数"
     },
     {
       "id": "solutions",
