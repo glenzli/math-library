@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 396" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">二阶转置映射的 Choi 矩阵与正负特征空间</title>
+<desc id="figure-description">左边为基 b₁=e₁⊗e₁、b₂=e₁⊗e₂、b₃=e₂⊗e₁、b₄=e₂⊗e₂ 上的交换矩阵；第一第四基不变，第二第三互换。右边特征向量 b₁、b₄、b₂+b₃ 对应特征值+1，b₂−b₃对应特征值−1。未归一化反对称向量的二次型为−2，因此 Choi 矩阵非半正定，转置非完全正。</desc>
+<rect width="908" height="396" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="20" y="30" font-size="20" text-anchor="start" fill="#183047" font-weight="600">转置映射的 Choi 矩阵：交换与反对称方向</text>
+<rect x="16" y="46" width="420" height="333" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<rect x="447" y="46" width="445" height="333" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<text x="30" y="73" font-size="16" text-anchor="start" fill="#183047" font-weight="600">标准张量基上的矩阵</text>
+<text x="462" y="73" font-size="16" text-anchor="start" fill="#183047" font-weight="600">特征空间分解</text>
+<text x="151" y="98" font-size="14" text-anchor="middle" fill="#506979">b₁</text>
+<text x="212" y="98" font-size="14" text-anchor="middle" fill="#506979">b₂</text>
+<text x="273" y="98" font-size="14" text-anchor="middle" fill="#506979">b₃</text>
+<text x="334" y="98" font-size="14" text-anchor="middle" fill="#506979">b₄</text>
+<text x="98" y="134" font-size="14" text-anchor="end" fill="#506979">b₁</text>
+<rect x="125" y="107" width="52" height="44" rx="4" fill="#dcefe5" stroke="#a2c3ac"/>
+<text x="151" y="135" font-size="19" text-anchor="middle" fill="#245b48" font-weight="600">1</text>
+<rect x="186" y="107" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="212" y="135" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="247" y="107" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="273" y="135" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="308" y="107" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="334" y="135" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<text x="98" y="189" font-size="14" text-anchor="end" fill="#506979">b₂</text>
+<rect x="125" y="162" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="151" y="190" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="186" y="162" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="212" y="190" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="247" y="162" width="52" height="44" rx="4" fill="#dceef6" stroke="#aacbd9"/>
+<text x="273" y="190" font-size="19" text-anchor="middle" fill="#1c6484" font-weight="600">1</text>
+<rect x="308" y="162" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="334" y="190" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<text x="98" y="244" font-size="14" text-anchor="end" fill="#506979">b₃</text>
+<rect x="125" y="217" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="151" y="245" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="186" y="217" width="52" height="44" rx="4" fill="#dceef6" stroke="#aacbd9"/>
+<text x="212" y="245" font-size="19" text-anchor="middle" fill="#1c6484" font-weight="600">1</text>
+<rect x="247" y="217" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="273" y="245" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="308" y="217" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="334" y="245" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<text x="98" y="299" font-size="14" text-anchor="end" fill="#506979">b₄</text>
+<rect x="125" y="272" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="151" y="300" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="186" y="272" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="212" y="300" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="247" y="272" width="52" height="44" rx="4" fill="#f0f3f5" stroke="#d8e0e5"/>
+<text x="273" y="300" font-size="19" text-anchor="middle" fill="#7c8992">0</text>
+<rect x="308" y="272" width="52" height="44" rx="4" fill="#dcefe5" stroke="#a2c3ac"/>
+<text x="334" y="300" font-size="19" text-anchor="middle" fill="#245b48" font-weight="600">1</text>
+<text x="33" y="333" font-size="15" text-anchor="start" fill="#183047">b₁=e₁⊗e₁，b₂=e₁⊗e₂</text>
+<text x="33" y="355" font-size="15" text-anchor="start" fill="#183047">b₃=e₂⊗e₁，b₄=e₂⊗e₂</text>
+<rect x="463" y="91" width="413" height="73" rx="7" fill="#e3eef5" stroke="#a6c5d4"/>
+<text x="474" y="111" font-size="13" text-anchor="start" fill="#296b8a" font-weight="600">交换作用</text>
+<text x="558" y="144" font-size="19" text-anchor="middle" fill="#183047" font-weight="600">b₂</text>
+<text x="785" y="144" font-size="19" text-anchor="middle" fill="#183047" font-weight="600">b₃</text>
+<line x1="586" y1="132" x2="756" y2="132" stroke="#297895" stroke-width="2.1"/>
+<polygon points="756,132 747,127 747,137" fill="#297895"/>
+<line x1="756" y1="150" x2="586" y2="150" stroke="#297895" stroke-width="2.1"/>
+<polygon points="586,150 595,145 595,155" fill="#297895"/>
+<rect x="463" y="174" width="413" height="71" rx="7" fill="#e4f1e8" stroke="#98bcaa"/>
+<text x="475" y="196" font-size="17" text-anchor="start" fill="#216548" font-weight="600">+1　重数3</text>
+<text x="475" y="221" font-size="17" text-anchor="start" fill="#245b48">b₁，b₄，b₂+b₃</text>
+<text x="861" y="221" font-size="12" text-anchor="end" fill="#216548">对称子空间</text>
+<rect x="463" y="255" width="413" height="71" rx="7" fill="#f6e9e4" stroke="#d4a694"/>
+<text x="475" y="277" font-size="17" text-anchor="start" fill="#91482f" font-weight="600">−1　重数1</text>
+<text x="475" y="301" font-size="17" text-anchor="start" fill="#91482f">b₂−b₃</text>
+<text x="861" y="301" font-size="12" text-anchor="end" fill="#91482f">反对称子空间</text>
+<text x="468" y="348" font-size="15" text-anchor="start" fill="#91482f" font-weight="600">令 v=b₂−b₃，则 v* Cτ v = −2 &lt; 0。</text>
+<text x="468" y="368" font-size="14" text-anchor="start" fill="#91482f">因此 Cτ 非半正定，转置非完全正。</text>
+</g>
+</svg>

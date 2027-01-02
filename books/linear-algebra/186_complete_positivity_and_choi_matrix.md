@@ -80,6 +80,10 @@ C_\tau=\sum_{i,j=1}^n E_{ij}\otimes E_{ji}.
 $$
 对标准张量基 $e_a\otimes e_b$，该矩阵将其映为 $e_b\otimes e_a$。当 $n\ge2$ 时，非零向量 $e_1\otimes e_2-e_2\otimes e_1$ 的像为其相反向量，因而是特征值 $-1$ 的特征向量。所以 $C_\tau$ 不半正定，由定理186.1，$\tau$ 不是完全正映射。因此当输入输出维数同为 $n\ge2$ 时，正线性映射类严格包含完全正映射类。事实上，对该转置映射，取 $\mathbb C^2$ 的标准基 $f_1,f_2$，在 $\mathbb C^2\otimes\mathbb C^n$ 中令 $v=f_1\otimes e_1+f_2\otimes e_2$。半正定矩阵 $vv^*$ 在 $\operatorname{id}_2\otimes\tau$ 下的像将 $f_1\otimes e_2-f_2\otimes e_1$ 映为其负值，因此转置也不是2-正映射。当 $n=1$ 时，转置为恒等映射，当然完全正。
 
+![二阶转置的 Choi 矩阵在标准张量基上为交换矩阵：第一、第四标准基向量不变，第二、第三互换。三个对称方向有特征值+1，反对称差具有特征值−1，二次型为−2。](assets/transpose-choi-eigenspaces.svg)
+
+图 186.1　二阶转置映射的 Choi 矩阵及谱分解。交换作用保持对称子空间并在反对称子空间上取负；负特征值排除了完全正性。
+
 **命题 186.3（保单位二正映射的 Schwarz 不等式）。** 若 $\Phi$ 是保单位且2-正的映射，则对任意 $X\in M_n(\mathbb C)$（不要求 Hermitian），有
 $$
 \Phi(X)^*\Phi(X)\preceq\Phi(X^*X).
