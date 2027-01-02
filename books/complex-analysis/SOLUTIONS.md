@@ -6474,7 +6474,9 @@ $$
 
 <div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
 
-令 $\mathcal B_n$ 由 $p^{-n}(B)$（$B$ 为 Borel 集）及零集生成。任一 $U^nf=f\circ p^{\circ n}$ 是 $\mathcal B_n$ 可测。反向所有生成的非零集类的指标函数都可写成 $U^n\mathbf1_B$（原像族是 $\sigma$ 代数，加入零集并不改变 $L^2$ 等价类），其线性组合在 $L^2(\mathcal B_n)$ 中稠密。由于等距 $U^n$ 的像闭，得 $\mathcal H_n=U^nL^2=L^2(\mathcal B_n)$。由第一题 $\mathcal L^n=(U^n)^*$、$\mathcal L^n U^n=I$，因此 $Q_n=U^n\mathcal L^n$ 自伴，且 $Q_n^2=U^n(\mathcal L^n U^n)\mathcal L^n=Q_n$。它的值域包含于 $\mathcal H_n$，而它作用于 $U^nf$ 给自身，故像正好为 $\mathcal H_n$。因此它是该闭子空间的正交投影，也就是 $L^2$ 条件期望。
+令 $\mathcal B_n$ 由 $p^{-n}(B)$（$B$ 为 Borel 集）及环境完成测度空间中的所有零测集生成。任一 $U^nf=f\circ p^{\circ n}$ 是 $\mathcal B_n$ 可测。反向所有原像生成事件的指标函数都可写成 $U^n\mathbf1_B$（原像族是 $\sigma$ 代数，加入零集并不改变 $L^2$ 等价类），其线性组合在 $L^2(\mathcal B_n)$ 中稠密。由于等距 $U^n$ 的像闭，得 $\mathcal H_n=U^nL^2=L^2(\mathcal B_n)$。由第一题 $\mathcal L^n=(U^n)^*$、$\mathcal L^n U^n=I$，因此 $Q_n=U^n\mathcal L^n$ 自伴，且 $Q_n^2=U^n(\mathcal L^n U^n)\mathcal L^n=Q_n$。它的值域包含于 $\mathcal H_n$，而它作用于 $U^nf$ 给自身，故像正好为 $\mathcal H_n$。因此它是该闭子空间的正交投影，也就是 $L^2$ 条件期望。
+
+上述稠密性可进一步由如下事实直接验证：与某个 Borel 原像事件仅差环境零测集的事件族构成 $\sigma$ 代数（原像与补、可数并相容），包含原像代数和全部环境零测集，且本身包含于 $\mathcal B_n$。故每个 $\mathcal B_n$ 事件模零集均等于一个 Borel 原像事件。
 
 </div>
 
@@ -6682,7 +6684,7 @@ $$
 \le\frac1{\pi r^2}\int_{B(z,r)}G(w)dA(w)-G(z)\le C r^\alpha.
 $$
 
-重标半径并对一般中心使用支撑交点和双倍半径，就得统一球质量界。若 $z\in J$ 的某开邻域中 $\mu$ 质量为零，缩小为圆盘则 $\Delta G=0$ 在其中，Weyl 引理和连续性给调和性。由 $G\ge0,G(z)=0$ 及强最小原理，$G$ 在盘中恒为零；但 $z$ 为填充集边界，任意盘包含 $G>0$ 的逃逸点，矛盾。故平衡测度支撑为全部 $J$。
+重标半径并对一般中心使用支撑交点和双倍半径；对剩余直到一的较大半径用总质量一增大常数，就得所需的统一球质量界。若 $z\in J$ 的某开邻域中 $\mu$ 质量为零，缩小为圆盘则 $\Delta G=0$ 在其中，Weyl 引理和连续性给调和性。由 $G\ge0,G(z)=0$ 及强最小原理，$G$ 在盘中恒为零；但 $z$ 为填充集边界，任意盘包含 $G>0$ 的逃逸点，矛盾。故平衡测度支撑为全部 $J$。
 
 </div>
 

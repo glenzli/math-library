@@ -10,7 +10,7 @@ $$
 Uf=f\circ p.
 $$
 
-由 $p_\#\mu_p=\mu_p$ 可知，该算子保持 $L^2$ 范数，故为有界等距算子；一般不满射，因为其值域中的函数在同一目标点的不同原像上具有相同函数值。
+由 $p_\#\mu_p=\mu_p$ 可知，该算子保持 $L^2$ 范数，故为有界等距算子；一般不满射。例如在 $p(z)=z^d$ 的单位圆及均匀角测度模型中，任何 $Uf$ 都可选取一个在旋转 $z\mapsto e^{2\pi i/d}z$ 下不变的代表元。然而 $z\mapsto z$ 的等价类不具有该性质（该旋转保持测度且 $d\ge2$），故不属于 $U$ 的值域。
 
 对连续函数 $f$，上一章定义的转移算子 $\mathcal L$ 是各原像函数值的计重平均。由 Cauchy–Schwarz 不等式（权重为概率），
 
@@ -78,7 +78,7 @@ $$
 
 ## 115.3 未来信息与 Hilbert 正交投影
 
-令 $\mathcal B$ 为 Julia 集 Borel $\sigma$ 代数并补入所有 $\mu_p$ 零集。令 $\mathcal B_n$ 为由 $p^{\circ n}$ 的 Borel 像信息生成、再补入零集的 $\sigma$ 代数，即由所有 $p^{-n}(B)$ 的 Borel 原像生成并完成。于是 $\mathcal B_{n+1}\subset\mathcal B_n$，因为第 $n+1$ 次迭代由第 $n$ 次迭代再作一次 $p$ 决定。这里一份 $\mathcal B_n$ 可测函数只 “观察” 第 $n$ 次迭代点，不直接观察初始点。
+令 $\mathcal B$ 为 Julia 集 Borel $\sigma$ 代数并补入所有 $\mu_p$ 零集。令 $\mathcal B_n=\sigma(\{p^{-n}(B): B\text{ 为 Borel 集}\}\cup\mathcal N)$，其中 $\mathcal N$ 是环境完成测度空间 $(J_p,\mathcal B,\mu_p)$ 中的所有零测集。也就是说，由第 $n$ 次迭代点的 Borel 信息生成并补入环境中的全部零测集。于是 $\mathcal B_{n+1}\subset\mathcal B_n$，因为第 $n+1$ 次迭代由第 $n$ 次迭代再作一次 $p$ 决定。这里一份 $\mathcal B_n$ 可测函数只 “观察” 第 $n$ 次迭代点，不直接观察初始点。
 
 令 $\mathcal H_n=U^n\mathcal H$；因 $U$ 等距，$\mathcal H_n$ 闭。实际上
 
@@ -89,6 +89,8 @@ $$
 一方面，$U^nf=f\circ p^{\circ n}$ 是 $\mathcal B_n$ 可测的（对等价类选取 Borel 代表元）；另一方面，各生成事件 $p^{-n}(B)$ 的指标函数均可表示为 $U^n\mathbf1_B$，其有限线性组合在 $\mathcal B_n$ 的 $L^2$ 空间中稠密（原像族本身是 $\sigma$ 代数，加入零集不影响 $L^2$ 等价类）。由 $\mathcal H_n$ 的闭性即得所述等式。
 
 定义 $Q_n=U^n\mathcal L^n$。由 $\mathcal L=U^*$、$\mathcal L^nU^n=I$，可得 $Q_n^*=Q_n$ 且 $Q_n^2=Q_n$。其值域恰为 $\mathcal H_n$：$Q_n$ 的值属于该子空间，且对 $U^nf$ 的作用为 $U^nf$。因此 $Q_n$ 是到该闭子空间的正交投影，即 $L^2$ 条件期望 $\mathbb E(f\mid\mathcal B_n)$。亦可通过检验它与原函数对全部 $\mathcal B_n$ 可测平方可积测试函数的内积相等，得到这一刻画。
+
+为明确上述稠密性论证中补入零集的作用，设 $\mathcal C_n=\{A\in\mathcal B:\,\exists B\text{ 为 Borel 集},\ \mu_p(A\triangle p^{-n}(B))=0\}$。由原像与可数并、补集的相容性和零测集对可数并的封闭性，$\mathcal C_n$ 是 $\sigma$ 代数，包含全部 Borel 原像事件及环境零测集；反之任一 $A\in\mathcal C_n$ 均与一个原像事件仅差环境零测集，故属于 $\mathcal B_n$。因此两个 $\sigma$ 代数相等，$\mathcal B_n$ 中任一事件的指标等价类确为某个原像指标函数的等价类。
 
 ## 115.4 尾部平凡与精确性
 
