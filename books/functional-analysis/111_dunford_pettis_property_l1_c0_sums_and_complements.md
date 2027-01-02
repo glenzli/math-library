@@ -25,7 +25,7 @@ $$
 
 特别地，DP 性质在 Banach 空间有界线性同构下不变，同构与其逆的伴随均保持弱收敛及相应配对。
 
-## 111.2 弱零序列的直和尾部
+## 111.2 ℓ¹ 直和弱零序列的范数尾和一致性
 
 设 $(X_j)_{j\ge1}$ 为 Banach 空间序列，$E=(\bigoplus_jX_j)_{\ell^1}$、$\|x\|=\sum_j\|x_j\|$。记 $i_j:X_j\to E$ 为第 $j$ 个坐标的包含映射。对 $\varphi\in E^*$，定义 $\varphi_j=\varphi\circ i_j\in X_j^*$，于是 $\sup_j\|\varphi_j\|\le\|\varphi\|$。有限支撑向量按范数稠密，故 $\varphi(x)=\sum_j\varphi_j(x_j)$。反之，对任何满足 $M=\sup_j\|\varphi_j\|<\infty$ 的泛函族，该形式的级数绝对收敛，因为 $\sum_j|\varphi_j(x_j)|\le M\|x\|$，并定义范数至多 $M$ 的连续线性泛函。在各单一坐标上近似达到泛函范数，知该范数亦不小于 $\sup_j\|\varphi_j\|$。所以 $E^*$ 等距同构于 $(\bigoplus_jX_j^*)_{\ell^\infty}$，以该级数作配对。
 
@@ -49,7 +49,7 @@ $$
 
 该引理并不蕴涵 $\|x^n\|\to0$：每个固定坐标内部仍可存在不按范数收敛于零的弱零序列；该引理仅保证范数尾和关于序列指标一致趋零。
 
-## 111.3 l¹ 直和的稳定性
+## 111.3 ℓ¹ 直和的 DP 性质
 
 假设每个 $X_j$ 有 DP 性质。令 $x^n\rightharpoonup0$ 于 $E$，$\varphi^n\rightharpoonup0$ 于 $E^*$。对每个固定 $j$，原空间及对偶空间的坐标投影均有界，故 $x_j^n\rightharpoonup0$ 于 $X_j$、$\varphi_j^n\rightharpoonup0$ 于 $X_j^*$，故对应配对趋于零。一致有界原理给 $M=\sup_n\|\varphi^n\|<\infty$。对于任意 $N$，
 
@@ -62,7 +62,7 @@ $$
 
 对任意指标集 $I$，给定双弱零序列 $x^n,\varphi^n$。每个 $x^n$ 的非零坐标至多可数，其并集 $J$ 仍至多可数。取闭直和子空间 $E_J$，坐标截断 $P_J:E\to E_J$ 及包含映射 $i:E_J\to E$ 均有界线性。故 $P_Jx^n\in E_J$ 弱零（且 $iP_Jx^n=x^n$），$\psi^n=i^*\varphi^n\in E_J^*$ 弱零；由已证可数情形知 $\psi^n(P_Jx^n)=\varphi^n(x^n)\to0$。有限或空 $J$ 同理，空集合时所有 $x^n=0$。反之每个坐标空间在整体直和中是范数不超过一的坐标投影所补的闭子空间，故由111.1继承 DP 性质。因此任意 $\ell^1$ 直和有 DP 性质当且仅当全体坐标空间均有 DP 性质。
 
-## 111.4 c₀ 直和的对偶稳定性
+## 111.4 c₀ 直和的对偶及 DP 性质
 
 定义 $D=(\bigoplus_{j\ge1}X_j)_{c_0}$ 为满足 $\|x_j\|\to0$ 的分量族，范数为 $\sup_j\|x_j\|$。其对偶为 $(\bigoplus_jX_j^*)_{\ell^1}$。事实上，给定 $\varphi\in D^*$，令 $\varphi_j=\varphi\circ i_j$ 为坐标限制。对任意非空有限指标集 $J$ 与 $\eta>0$，在每个坐标的单位球内选 $u_j$，经适当相位调整使 $\varphi_j(u_j)\ge0$ 且 $\varphi_j(u_j)>\|\varphi_j\|-\eta/|J|$。这些向量及其他坐标取零构成 $u\in B_D$，因此 $\sum_{j\in J}\|\varphi_j\|<\varphi(u)+\eta\le\|\varphi\|+\eta$。令 $\eta\downarrow0$，再对有限指标集取上确界，得到 $\sum_j\|\varphi_j\|\le\|\varphi\|$。由有限支撑向量稠密及绝对和估计，$\varphi(x)=\sum_j\varphi_j(x_j)$，且 $\|\varphi\|\le\sum_j\|\varphi_j\|$。反向，任意范数可和的泛函族均由该级数定义连续线性泛函，故上述等距识别成立。
 

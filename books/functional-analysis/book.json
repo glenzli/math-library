@@ -556,7 +556,7 @@
     {
       "id": "dunford-pettis-property-dual-pairing-and-ck",
       "file": "109_dunford_pettis_property_dual_pairing_and_ck.md",
-      "title": "第一百零九章　Dunford–Pettis 性质、双弱配对与连续函数空间"
+      "title": "第一百零九章　Dunford–Pettis 性质的双弱配对判据与连续函数空间"
     },
     {
       "id": "dunford-pettis-property-al-spaces-and-operators",
@@ -571,7 +571,7 @@
     {
       "id": "dunford-pettis-weakly-compact-products-and-subspaces",
       "file": "112_dunford_pettis_weakly_compact_products_and_subspaces.md",
-      "title": "第一百一十二章　Dunford–Pettis 性质与两个弱紧算子的复合"
+      "title": "第一百一十二章　Dunford–Pettis 性质的算子复合刻画"
     },
     {
       "id": "limited-sets-gelfand-phillips-property-and-dual-sequences",
@@ -581,7 +581,7 @@
     {
       "id": "phillips-lemma-and-l-infinity-limited-counterexample",
       "file": "114_phillips_lemma_and_l_infinity_limited_counterexample.md",
-      "title": "第一百一十四章　Phillips 引理与 l∞ 中非紧有限制集合"
+      "title": "第一百一十四章　Phillips 引理与 ℓ∞ 中非相对紧的有限制集合"
     },
     {
       "id": "grothendieck-spaces-c0-operators-and-separable-quotients",

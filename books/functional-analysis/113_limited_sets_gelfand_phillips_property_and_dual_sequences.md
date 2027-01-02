@@ -2,7 +2,7 @@
 
 Dunford–Pettis 性质使用原空间和对偶空间中的双弱零序列刻画空间性质。本章考虑对偶序列在弱星拓扑下收敛于零时在有界集合上的一致收敛性，据此定义有限制集合及 Gelfand–Phillips 性质。本章先建立基本关系，再证明所有具有弱星序列紧对偶球的空间都满足 Gelfand–Phillips 性质，包括可分空间与自反空间。
 
-## 113.1 对偶上的两类一致收敛
+## 113.1 有限制集合与 Dunford–Pettis 集合
 
 设 $X$ 为 Banach 空间，$A\subset X$ 是非空有界集合。称 $A$ 为有限制集合（limited set），若任意弱星零序列 $\varphi_n\rightharpoonup^*0$ 于 $X^*$，均满足
 
@@ -54,7 +54,7 @@ $$
 
 设 $X$ 可分。取其范数稠密集的可数枚举 $(v_j)$（若必要可重复元素），对任意 $(\varphi_n)\subset B_{X^*}$，由标量有界序列的收敛子列性质，在每个 $v_j$ 处逐次选取评价收敛的嵌套子列，再对角化得 $\varphi_{n_k}(v_j)$ 对每个 $j$ 收敛。任给 $x\in X$，有 $|\varphi_{n_k}(x)-\varphi_{n_l}(x)|\le2\|x-v_j\|+|\varphi_{n_k}(v_j)-\varphi_{n_l}(v_j)|$。先取合适的 $v_j$，再令 $k,l$ 足够大，知各 $x$ 上的评价为 Cauchy 序列；定义 $\varphi(x)=\lim_k\varphi_{n_k}(x)$，由极限与线性性及 $|\varphi_{n_k}(x)|\le\|x\|$ 知 $\varphi\in B_{X^*}$。故该对偶球弱星序列紧。若 $X$ 自反，$X^*$ 亦自反，则由 Banach–Alaoglu 定理及自反性，其闭单位球弱紧，应用 Eberlein–Šmulian 定理得弱序列紧性；因规范映射 $X\to X^{**}$ 满射，$X^*$ 的弱拓扑与弱星拓扑相同，故亦弱星序列紧。应用定理113.2，得两类空间均有 GP 性质。
 
-## 113.4 有限制算子及反向的限制
+## 113.4 有限制算子与子空间的有限制性
 
 有界线性算子 $T:E\to X$ 称为有限制算子，若 $T(B_E)$ 为有限制集合。等价地每个 $\varphi_n\rightharpoonup^*0$ 于 $X^*$ 都满足
 
