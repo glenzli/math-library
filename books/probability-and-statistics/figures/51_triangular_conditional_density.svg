@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="384" viewBox="0 0 680 384" role="img" aria-labelledby="title desc">
+  <title id="title">三角形联合密度的条件切片与归一化</title>
+  <desc id="desc">联合密度在零小于 x 小于 y 小于一的三角形内等于二。固定 y 等于四分之三，截线长度为四分之三，边缘密度为二乘该长度即二分之三；条件密度在零至四分之三的开区间内等于三分之四，面积一，条件均值为八分之三。截线是密度计算所用的几何切片，并非正概率事件。</desc>
+  <rect width="680" height="384" rx="8" fill="white"/>
+  <g font-family="system-ui, sans-serif" fill="#263548" font-size="13">
+    <text x="340" y="28" text-anchor="middle" font-size="19" font-weight="600">从联合密度的截线到条件密度</text>
+    <text x="180" y="53" text-anchor="middle" font-size="15" font-weight="600">联合密度 f(x, y)</text>
+    <text x="500" y="53" text-anchor="middle" font-size="15" font-weight="600">给定 y = 3/4 的条件密度</text>
+
+    <!-- x/y unit scale is 220 px; origin is (70, 290). -->
+    <path d="M70 290 L70 70 L290 70 Z" fill="#e3f3ef" stroke="#8bb7af" stroke-width="1.2"/>
+    <path d="M70 66V290H302" fill="none" stroke="#8797a7" stroke-width="1.2"/>
+    <path d="M70 290L290 70" stroke="#8bb7af" stroke-dasharray="4 3" fill="none"/>
+    <text x="65" y="65" text-anchor="end">y</text><text x="307" y="295">x</text>
+    <text x="57" y="75" text-anchor="end">1</text>
+    <text x="65" y="308" text-anchor="end">0</text>
+    <text x="290" y="308" text-anchor="middle">1</text>
+    <path d="M70 125H235" stroke="#16766f" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="70" cy="125" r="4.8" fill="white" stroke="#16766f" stroke-width="2"/>
+    <circle cx="235" cy="125" r="4.8" fill="white" stroke="#16766f" stroke-width="2"/>
+    <circle cx="152.5" cy="125" r="5" fill="#b85e3e" stroke="white" stroke-width="1.4"/>
+    <text x="152.5" y="112" text-anchor="middle" fill="#16766f" font-weight="600">截线 y = 3/4</text>
+    <text x="58" y="130" text-anchor="end" fill="#16766f">3/4</text>
+    <path d="M152.5 130V290 M235 130V290" stroke="#9baab9" stroke-dasharray="3 4" fill="none"/>
+    <path d="M152.5 290v6 M235 290v6" stroke="#8797a7"/>
+    <text x="152.5" y="309" text-anchor="middle" fill="#b85e3e">3/8</text>
+    <text x="235" y="309" text-anchor="middle">3/4</text>
+    <text x="116" y="89" text-anchor="middle" fill="#16766f">f = 2</text>
+    <text x="185" y="335" text-anchor="middle" font-size="14">边缘密度：2 × 3/4 = 3/2</text>
+
+    <!-- Conditional density x-unit scale is 240 px; vertical rate scale is 135 px. -->
+    <rect x="380" y="110" width="180" height="180" fill="#e3f3ef"/>
+    <path d="M380 73V290H631" fill="none" stroke="#8797a7" stroke-width="1.2"/>
+    <path d="M380 110H560" stroke="#16766f" stroke-width="3" fill="none"/>
+    <path d="M560 115V286 M380 115V286" stroke="#16766f" stroke-opacity=".6" stroke-dasharray="3 4"/>
+    <path d="M560 290H620" stroke="#16766f" stroke-width="2.5"/>
+    <circle cx="380" cy="110" r="4.2" fill="white" stroke="#16766f" stroke-width="1.8"/>
+    <circle cx="560" cy="110" r="4.2" fill="white" stroke="#16766f" stroke-width="1.8"/>
+    <circle cx="380" cy="290" r="3.8" fill="#16766f"/>
+    <circle cx="560" cy="290" r="3.8" fill="#16766f"/>
+    <path d="M470 115V290" stroke="#b85e3e" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+    <path d="M470 291V298" stroke="#b85e3e" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="370" y="115" text-anchor="end" fill="#16766f">4/3</text>
+    <text x="374" y="308" text-anchor="end">0</text>
+    <text x="638" y="295">x</text>
+    <text x="620" y="308" text-anchor="middle">1</text>
+    <text x="560" y="308" text-anchor="middle">3/4</text>
+    <text x="470" y="308" text-anchor="middle" fill="#b85e3e">3/8</text>
+    <text x="470" y="180" text-anchor="middle" fill="#16766f" font-size="14">面积 = 1</text>
+    <text x="470" y="205" text-anchor="middle" fill="#16766f">3/4 × 4/3 = 1</text>
+    <text x="470" y="247" text-anchor="middle" fill="#b85e3e" font-weight="600">条件均值 3/8</text>
+    <text x="505" y="335" text-anchor="middle" font-size="14">归一化：2 ÷ (3/2) = 4/3</text>
+
+    <text x="340" y="368" text-anchor="middle" fill="#526275">截线用于密度归一化，并不表示事件 Y = 3/4 具有正概率。</text>
+  </g>
+</svg>
