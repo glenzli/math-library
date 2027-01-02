@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">夏威夷耳环：相切圆及开球内的完整尾族</title>
+<desc id="figure-description">左图按比例绘制半径一、一半、三分之一、五分之一的相切圆，均与原点相切。虚线圆为开球边界，半径五分之二。右图按另一统一比例放大原点附近，绘制编号五、六、八、十的圆。第五圆的最远点恰位于开球边界，故不属于开球；从第六圆起其任意点到原点距离不超过三分之一，严格小于五分之二，故全圆包含。有限示意并非无限圆族的完整绘制。</desc>
+<rect width="900" height="540" rx="12" fill="#ffffff"/>
+<g font-family="system-ui,-apple-system,sans-serif">
+<text x="25" y="32" font-size="23" text-anchor="start" fill="#203748" font-weight="600">夏威夷耳环：相切圆与缩小的尾族</text>
+<text x="25" y="57" font-size="14" text-anchor="start" fill="#6f8491">图示有限几个圆；所有未绘制的圆同样满足半径 rₙ = 1/n。</text>
+<text x="220" y="90" font-size="17" text-anchor="middle" fill="#203748" font-weight="600">原尺度：C₁、C₂、C₃、C₅</text>
+<text x="682" y="90" font-size="17" text-anchor="middle" fill="#203748" font-weight="600">局部放大：C₅、C₆、C₈、C₁₀</text>
+<circle cx="105" cy="248" r="54.4" fill="#eef6f7" stroke="#6f8491" stroke-width="1.8" stroke-dasharray="5 5" data-geometry="panel0-epsilon-2/5"/>
+<line x1="44.6" y1="248" x2="389.0" y2="248" stroke="#dae3e6" stroke-width="1"/>
+<circle cx="241.0" cy="248" r="136.0" fill="none" stroke="#325d9c" stroke-width="2.4" data-geometry="panel0-C1-center-r1-radius-1/1"/>
+<circle cx="173.0" cy="248" r="68.0" fill="none" stroke="#3989a2" stroke-width="2.4" data-geometry="panel0-C2-center-r2-radius-1/2"/>
+<circle cx="150.33333333333334" cy="248" r="45.333333333333336" fill="none" stroke="#579879" stroke-width="2.4" data-geometry="panel0-C3-center-r3-radius-1/3"/>
+<circle cx="132.2" cy="248" r="27.2" fill="none" stroke="#b5673d" stroke-width="2.4" data-geometry="panel0-C5-center-r5-radius-1/5"/>
+<circle cx="105" cy="248" r="5" fill="#203748" stroke="#203748" stroke-width="1.2" data-geometry="panel0-origin"/>
+<text x="93" y="267" font-size="15" text-anchor="middle" fill="#203748">o</text>
+<circle cx="159.4" cy="248" r="4.8" fill="#ffffff" stroke="#b5673d" stroke-width="2" data-geometry="panel0-C5-farthest-excluded"/>
+<line x1="26" y1="115" x2="43" y2="115" stroke="#325d9c" stroke-width="3"/>
+<text x="49" y="120" font-size="13" text-anchor="start" fill="#325d9c" font-weight="600">C1</text>
+<line x1="26" y1="395" x2="43" y2="395" stroke="#3989a2" stroke-width="3"/>
+<text x="49" y="400" font-size="13" text-anchor="start" fill="#3989a2" font-weight="600">C2</text>
+<line x1="26" y1="418" x2="43" y2="418" stroke="#579879" stroke-width="3"/>
+<text x="49" y="423" font-size="13" text-anchor="start" fill="#579879" font-weight="600">C3</text>
+<line x1="26" y1="441" x2="43" y2="441" stroke="#b5673d" stroke-width="3"/>
+<text x="49" y="446" font-size="13" text-anchor="start" fill="#b5673d" font-weight="600">C5</text>
+<text x="220" y="470" font-size="14" text-anchor="middle" fill="#6f8491">虚线：距 o = 2/5 的开球边界。</text>
+<circle cx="650" cy="248" r="110.0" fill="#eef6f7" stroke="#6f8491" stroke-width="1.8" stroke-dasharray="5 5" data-geometry="panel1-epsilon-2/5"/>
+<line x1="534.0" y1="248" x2="772.0" y2="248" stroke="#dae3e6" stroke-width="1"/>
+<circle cx="705.0" cy="248" r="55.0" fill="none" stroke="#b5673d" stroke-width="2.4" data-geometry="panel1-C5-center-r5-radius-1/5"/>
+<circle cx="695.8333333333334" cy="248" r="45.833333333333336" fill="none" stroke="#357f93" stroke-width="2.4" data-geometry="panel1-C6-center-r6-radius-1/6"/>
+<circle cx="684.375" cy="248" r="34.375" fill="none" stroke="#678f54" stroke-width="2.4" data-geometry="panel1-C8-center-r8-radius-1/8"/>
+<circle cx="677.5" cy="248" r="27.5" fill="none" stroke="#7f70a1" stroke-width="2.4" data-geometry="panel1-C10-center-r10-radius-1/10"/>
+<circle cx="650" cy="248" r="5" fill="#203748" stroke="#203748" stroke-width="1.2" data-geometry="panel1-origin"/>
+<text x="638" y="267" font-size="15" text-anchor="middle" fill="#203748">o</text>
+<circle cx="760.0" cy="248" r="4.8" fill="#ffffff" stroke="#b5673d" stroke-width="2" data-geometry="panel1-C5-farthest-excluded"/>
+<line x1="485" y1="386" x2="505" y2="386" stroke="#b5673d" stroke-width="3"/>
+<text x="514" y="391" font-size="14" text-anchor="start" fill="#b5673d">C5  最远距离 2/5</text>
+<line x1="485" y1="409" x2="505" y2="409" stroke="#357f93" stroke-width="3"/>
+<text x="514" y="414" font-size="14" text-anchor="start" fill="#357f93">C6  最远距离 2/6</text>
+<line x1="485" y1="432" x2="505" y2="432" stroke="#678f54" stroke-width="3"/>
+<text x="514" y="437" font-size="14" text-anchor="start" fill="#678f54">C8  最远距离 2/8</text>
+<line x1="485" y1="455" x2="505" y2="455" stroke="#7f70a1" stroke-width="3"/>
+<text x="514" y="460" font-size="14" text-anchor="start" fill="#7f70a1">C10  最远距离 2/10</text>
+<line x1="760.0" y1="255" x2="787.0" y2="288" stroke="#b5673d" stroke-width="1.3"/>
+<text x="789.0" y="296" font-size="13" text-anchor="start" fill="#b5673d" font-weight="600">C₅ 最远点：</text>
+<text x="789.0" y="313" font-size="13" text-anchor="start" fill="#b5673d">距 o = 2/5</text>
+<text x="25" y="503" font-size="15" text-anchor="start" fill="#203748" font-weight="600">对 n ≥ 6，任意 z ∈ Cₙ 皆有 |z−o| ≤ 2/n ≤ 1/3 &lt; 2/5，故全圆属于开球。</text>
+<text x="25" y="524" font-size="13" text-anchor="start" fill="#6f8491">C₅ 的空心最远点不在开球内；o 是所有圆共有且属于开球的切点。</text>
+</g>
+</svg>
