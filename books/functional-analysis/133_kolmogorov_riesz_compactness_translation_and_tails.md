@@ -2,7 +2,7 @@
 
 在有限维空间中有界集合自动相对紧，但在 $L^p(\mathbb R^d)$ 这样的无限维空间中，范数有界的函数可以不断向无穷远平移，也可以在越来越细的尺度上振荡。Kolmogorov–Riesz 紧致性判据将这两种非紧性现象分别量化为空间尾和一致平移连续性。本章证明其充要条件，并构造显式有限秩分片平均算子。有限秩近似的误差可由上述两个量作定量估计。
 
-## 133.1 单个 Lᵖ 函数的两个消失量
+## 133.1 Lᵖ 函数的空间尾与平移连续性
 
 设 $d\ge1$、$1\le p<\infty$，空间为 $L^p(\mathbb R^d)$，标量可取实数或复数，$\tau_h f(x)=f(x+h)$ 按几乎处处等价类定义。Lebesgue 测度的平移不变性保证该定义良好，且 $\|\tau_h f\|_p=\|f\|_p$。对每个固定 $f$，
 $$
@@ -22,7 +22,7 @@ A(R)=\sup_{f\in\mathcal F}\|1_{\{|x|_\infty>R\}}f\|_p,\quad
 \omega(\delta)=\sup_{\substack{f\in\mathcal F\\|h|_\infty\le\delta}}\|\tau_hf-f\|_p.
 $$
 
-## 133.2 紧集的必要条件
+## 133.2 相对紧性的必要条件
 
 **命题。** 若 $\mathcal F$ 在 $L^p$ 中相对紧，则 $B<\infty$、$A(R)\to0$、$\omega(\delta)\to0$。
 
@@ -38,7 +38,7 @@ $$
 
 有限网与截断、平移算子的一致范数控制保证了点态极限在相对紧集上的一致性。
 
-## 133.3 分片平均的定量误差
+## 133.3 分片平均投影及误差估计
 
 取边长为 $\ell>0$ 的半开立方体网格 $Q_k=\ell(k+[0,1)^d)$，$k\in\mathbb Z^d$。定义分片平均
 $$
@@ -63,7 +63,7 @@ $$
 $$
 对 $\mathcal F$ 取上确界，得到一致逼近误差界 $\sup_\mathcal F\|f-P_\ell f\|_p\le2^{d/p}\omega(\ell)$。
 
-## 133.4 充分性与 Kolmogorov–Riesz 判据
+## 133.4 Kolmogorov–Riesz 紧致性判据
 
 **定理。** 对 $1\le p<\infty$，$\mathcal F\subset L^p(\mathbb R^d)$ 相对紧当且仅当
 $$

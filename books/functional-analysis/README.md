@@ -159,7 +159,7 @@
 135. [第一百三十五章 Hausdorff 与 Kuratowski 非紧性指标、凸包及本质范数](135_hausdorff_kuratowski_noncompactness.md)
 136. [第一百三十六章 Darbo 非紧性收缩、凝聚映射及不动点存在性](136_darbo_condensing_fixed_point.md)
 137. [第一百三十七章 Hilbert 非扩张映射、不动点存在与隐式锚定强收敛](137_hilbert_nonexpansive_demiclosed_browder.md)
-138. [第一百三十八章 Krasnoselskii–Mann 平均迭代的弱收敛与 Halpern 的强锚定](138_mann_halpern_convergence_residual.md)
+138. [Krasnoselskii–Mann 与 Halpern 迭代：弱收敛与强收敛](138_mann_halpern_convergence_residual.md)
 139. [第一百三十九章 极大单调关系、Minty 满射定理与坚定非扩张预解](139_maximal_monotone_minty_resolvents.md)
 140. [第一百四十章 Yosida 正则化与近端点算法的强弱收敛](140_yosida_approximation_proximal_point_convergence.md)
 141. [第一百四十一章 凸次微分的极大单调性、Moreau 包络与 Fenchel 对偶近端](141_convex_subdifferential_moreau_envelope_duality.md)
