@@ -6319,7 +6319,7 @@ $K$ 为正、单射的紧自伴算子，故存在正交归一特征基 $\phi_j$ 
 </div>
 <div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
 
-以带系数 $\tau>0$ 的能量内积构造 $J_\tau f=u$，使 $\int uv\,d\gamma+\tau\int u'v'd\gamma=\int fv\,d\gamma$。若 $f\ge0$，取 $v=u_-\in H^1$，左边为 $-\int u_-^2d\gamma-\tau\int(u_-')^2d\gamma$，右边非负，迫使 $u_-=0$。取 $v=1$ 则 $\int u=\int f$。以特征函数作测试给 $J_\tau$ 乘子 $(1+\tau\lambda_j)^{-1}$，故 $(J_{t/N})^N f$ 的乘子趋 $e^{-\lambda_jt}$ 且不超过一。Parseval 及支配收敛使其在 $L^2(\gamma)$ 趋 $P_t f$。正锥范数闭，故 $P_t$ 保非负；常数特征值零给保质量。于是 $L^2$ 非负质量一的 $h_0$ 得 $P_th_0$ 同样为非负质量一的相对密度。
+以带系数 $\tau>0$ 的能量内积构造 $J_\tau f=u$，使 $\int uv\,d\gamma+\tau\int u'v'd\gamma=\int fv\,d\gamma$。若 $f\ge0$，取 $v=u_-\in H^1$，左边为 $-\int u_-^2d\gamma-\tau\int(u_-')^2d\gamma$，右边非负，迫使 $u_-=0$。取 $v=1$ 则 $\int u=\int f$。以特征函数作测试给 $J_\tau$ 乘子 $(1+\tau\lambda_j)^{-1}$，故对 $t>0$，$(J_{t/N})^N f$ 的乘子趋 $e^{-\lambda_jt}$ 且不超过一。Parseval 及支配收敛使其在 $L^2(\gamma)$ 趋 $P_t f$。正锥范数闭，故 $P_t$ 保非负；常数特征值零给保质量；$t=0$ 时恒等算子显然也有这些性质。于是 $L^2$ 非负质量一的 $h_0$ 得 $P_th_0$ 同样为非负质量一的相对密度。
 
 </div>
 <div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
