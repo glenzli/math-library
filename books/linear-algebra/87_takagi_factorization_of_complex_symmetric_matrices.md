@@ -61,7 +61,7 @@ $$
 $$
 u=(x+Jx)/2,\qquad v=(x-Jx)/(2i).
 $$
-由反线性和 $J^2=I$，可直接验证 $Ju=u,Jv=v$，且 $x=u+iv$。若 $u,v$ 均为不动向量且 $u+iv=0$，对该等式作用 $J$ 得 $u-iv=0$，两式相减得 $v=0,u=0$。所以这个表示唯一，$\dim_{\mathbb R} E_{\mathbb R}=\dim_{\mathbb C} E$。
+由反线性和 $J^2=I$，可直接验证 $Ju=u,Jv=v$，且 $x=u+iv$。若 $u,v$ 均为不动向量且 $u+iv=0$，对该等式作用 $J$ 得 $u-iv=0$，两式相减得 $v=0,u=0$。所以这个表示唯一，实线性映射 $E_{\mathbb R}\oplus E_{\mathbb R}\to E$（视 $E$ 为实向量空间），$(u,v)\mapsto u+iv$ 为同构。由 $\dim_{\mathbb R} E=2\dim_{\mathbb C} E$，得 $\dim_{\mathbb R} E_{\mathbb R}=\dim_{\mathbb C} E$。
 
 对 $u,v\in E_{\mathbb R}$，由 (87.4) 有 $\langle u,v\rangle=\overline{\langle u,v\rangle}$，即内积为实数。在该实内积空间中实施 Gram–Schmidt，可以得到实正交归一基；由 $E=E_{\mathbb R}+iE_{\mathbb R}$，这组基同时是 $E$ 的复标准正交基。$\square$
 
@@ -79,7 +79,7 @@ A\bar u_j=\sigma_ju_j.
 $$
 将各列关系表示为矩阵等式 $A\bar U=U\Sigma$，再右乘 $U^\top$ 即得 (87.1)，因为 $\bar U U^\top=I$。各 $\sigma_j^2$ 均为 $AA^*$ 的特征值，故这些 $\sigma_j$ 按重数计即为奇异值。$\square$
 
-对于同一正奇异值的特征空间，保持给定正对角元的酉合同基受到反线性关系的限制。若某个 $\sigma>0$ 重数为一，且单位向量 $u$ 满足 $T u=\sigma u$，则同一空间中的任意单位向量可表示为 $\eta u$（$|\eta|=1$）；其满足同一等式当且仅当 $\bar\eta=\eta$，即 $\eta=\pm1$。若重数大于一，对应基的实正交变换保持上述反线性关系。
+对于同一正奇异值的特征空间，保持给定正对角元的酉合同基受到反线性关系的限制。若某个 $\sigma>0$ 重数为一，且单位向量 $u$ 满足 $T u=\sigma u$，则同一空间中的任意单位向量可表示为 $\eta u$（$|\eta|=1$）；其满足同一等式当且仅当 $\bar\eta=\eta$，即 $\eta=\pm1$。若重数大于一，由固定向量基引理，其中满足 $Tu=\sigma u$ 的向量构成该特征空间的一个实形式。任取该实形式的两组标准正交基，它们之间的换基矩阵为实正交矩阵，反之实正交换基保持上述反线性关系。此处仅比较同一正奇异值的子空间。
 
 ## 87.4 一个并不相似对角化的例子
 

@@ -49,11 +49,11 @@ $$
 Q^{-1}C^{-1}(A-\lambda B)Q
 =\operatorname{diag}(I_r-(\lambda-c)T_f,\ I_s-(\lambda-c)N).
 $$
-有限块左乘 $T_f^{-1}$，得到 $F-\lambda I_r$。对幂零块，$I_s+cN$ 可逆：若 $N^k=0$ 且该块非空，逆为有限和 $\sum_{j=0}^{k-1}(-cN)^j$。故左乘 $(I_s+cN)^{-1}$ 可将其化成 $I_s-\lambda N_\infty$。上述变换均由与参数无关的可逆矩阵乘法构成，故为严格等价。又 $(I_s+cN)^{-1}$ 是 $N$ 的多项式、与 $N$ 交换，因此
+有限块左乘 $T_f^{-1}$，得到 $F-\lambda I_r$。对幂零块，$I_s+cN$ 可逆：若 $N^k=0$ 且该块非空，逆为有限和 $\sum_{j=0}^{k-1}(-cN)^j$。故左乘 $(I_s+cN)^{-1}$ 可将其化成 $I_s-\lambda N_\infty$。合并这些变换，令 $P=\operatorname{diag}(T_f^{-1},(I_s+cN)^{-1})Q^{-1}C^{-1}$，则 $P,Q$ 可逆且与 $\lambda$ 无关，满足 (90.1)，故得到严格等价。又 $(I_s+cN)^{-1}$ 是 $N$ 的多项式、与 $N$ 交换，因此
 $$
 N_\infty^j=(I_s+cN)^{-j}N^j\qquad(j\ge0),
 $$
-故 $N_\infty$ 幂零，且各次幂的核和秩分别与 $N^j$ 的一致。零维块省略。$\square$
+故 $N_\infty$ 幂零。由于 $(I_s+cN)^{-j}$ 可逆，$\ker N_\infty^j=\ker N^j$，两者秩相等；特别地，非零维幂零块的幂零指数也相等。零维块省略。$\square$
 
 ## 90.3 重数与幂零结构
 

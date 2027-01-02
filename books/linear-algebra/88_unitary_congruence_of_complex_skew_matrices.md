@@ -16,7 +16,7 @@ $$
 =\overline{\langle x,Py\rangle}.
 \tag{88.2}
 $$
-矩阵 $P$ 是 Hermitian 正半定的，由其非负特征值 $\sigma^2$ 对应的正交特征空间 $E_\sigma$ 给出正交直和分解。由 $P=-T^2$，$T$ 与 $P$ 交换（此处交换性指映射复合相等，其中一个映射为反线性）；所以 $T$ 保持每个 $E_\sigma$。
+矩阵 $P$ 是 Hermitian 正半定的，由其非负特征值 $\sigma^2$ 对应的正交特征空间 $E_\sigma$ 给出正交直和分解。由 $P=-T^2$，$T$ 与 $P$ 交换（此处交换性指映射复合相等，其中一个映射为反线性）；所以对 $x\in E_\sigma$，$P(Tx)=T(Px)=\sigma^2Tx$，其中 $\sigma^2$ 为实数，故 $T$ 保持每个 $E_\sigma$。
 
 若 $\sigma=0$，由式 (88.2) 得 $\|Tx\|^2=0$ 对每个 $x\in E_0$ 成立，因此 $T$ 在 $E_0$ 上为零。若 $\sigma>0$，将 $J=T/\sigma$ 限制在 $E_\sigma$，则
 $$
@@ -45,14 +45,14 @@ $$
 
 ## 88.3 复反对称矩阵的标准形
 
-**定理 88.2（酉合同下的二维反对称标准块）。** 对任意复反对称矩阵 $A$，存在酉矩阵 $U$ 以及正实数 $\sigma_1,\ldots,\sigma_\ell>0$，使
+**定理 88.2（酉合同下的二维反对称标准块）。** 对任意复反对称矩阵 $A$，存在酉矩阵 $U$、整数 $\ell$（$0\le2\ell\le n$）及正实数 $\sigma_1,\ldots,\sigma_\ell$，使
 $$
 A=UBU^\top,\qquad
 B=\operatorname{diag}(H_{\sigma_1},\ldots,H_{\sigma_\ell},0_{n-2\ell}),
 \quad H_\sigma=\begin{pmatrix}0&-\sigma\\\sigma&0\end{pmatrix}.
 \tag{88.4}
 $$
-其中每个正奇异值按成对形式出现；剩余奇异值为零。
+其中每个正奇异值按成对形式出现；剩余奇异值为零。允许 $\ell=0$（此时 $A=0$），也允许零块的尺寸为零。
 
 **证明。** 对每个正奇异空间 $E_\sigma$，令 $J=T/\sigma$，由引理 88.1 选取正交归一基的成对向量 $(u,v)$。则
 $$

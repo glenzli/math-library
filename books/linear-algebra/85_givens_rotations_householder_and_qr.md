@@ -44,11 +44,11 @@ $$
 $$
 A=Q_1R_1,\qquad Q_1^\top Q_1=I_n.
 $$
-若 $A$ 列满秩，$R_1$ 为可逆的上三角矩阵；若秩不足，$R_1$ 不可逆，但分解本身仍成立。
+由于 $Q_1^\top Q_1=I_n$，$Q_1$ 为单射，且 $R_1=Q_1^\top A$，故 $\operatorname{rank}R_1=\operatorname{rank}A$。若 $A$ 列满秩，$R_1$ 为可逆的上三角矩阵；若秩不足，$R_1$ 不可逆，但分解仍成立。
 
 ## 85.3 用反射使尾部一次对准坐标轴
 
-对非零向量 $x\in\mathbb R^d$，取 $r=\|x\|_2$。选择 $\alpha=r$ 或 $\alpha=-r$ 使得 $v=x-\alpha e_1\ne0$。若 $x$ 已经在目标方向上，可取恒等变换；以下讨论 $v\ne0$ 的情形。定义 Householder 反射矩阵
+对非零向量 $x\in\mathbb R^d$，取 $r=\|x\|_2$。因 $r>0$，两候选向量 $re_1$ 与 $-re_1$ 不同，至少有一个不等于 $x$，故可选择 $\alpha=r$ 或 $\alpha=-r$ 使得 $v=x-\alpha e_1\ne0$。若指定目标本身满足 $x=\alpha e_1$，可取恒等变换；以下讨论 $v\ne0$ 的情形。定义 Householder 反射矩阵
 $$
 H=I-\frac{2vv^\top}{v^\top v}.
 \tag{85.3}
