@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="475" viewBox="0 0 960 475" role="img" aria-labelledby="title desc">
+<title id="title">加权 Bernoulli 模型的紧性与平滑时间</title>
+<desc id="desc">四种速率。常数速率预解非紧，任意正时间无有限热迹或L1到L∞范数；幂速率预解紧且任意t&gt;0有限；对数速率预解紧且t&gt;1有限；双对数速率预解紧但任意正时间均不有限。时间轴只示意。</desc>
+<rect width="960" height="475" rx="14" fill="white"/>
+<style>text{font-family:PingFang SC,Noto Sans CJK SC,Helvetica,Arial,sans-serif;fill:#152c37;font-size:16px} .small{font-size:13px;fill:#566a73}.label{font-size:16px;font-weight:600}.title{font-size:24px;font-weight:700}</style>
+<text x="40" y="40" class="title" text-anchor="start">加权 Bernoulli 噪声半群：四种速率的判据</text>
+<text x="40" y="68" class="small" text-anchor="start">粗线表示 Z(t) 与 ‖Pₜ‖₁→∞ 同时有限的时间区间；空心端点不包含。</text>
+<text x="48" y="108" class="label" text-anchor="start">速率 aᵢ</text>
+<text x="282" y="108" class="label" text-anchor="start">预解紧性</text>
+<text x="500" y="108" class="label" text-anchor="start">正时间 t</text>
+<line x1="495.00" y1="122.00" x2="495.00" y2="421.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="495.0" y="447" class="small" text-anchor="middle">0</text>
+<line x1="624.00" y1="122.00" x2="624.00" y2="421.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="624.0" y="447" class="small" text-anchor="middle">1</text>
+<line x1="753.00" y1="122.00" x2="753.00" y2="421.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="753.0" y="447" class="small" text-anchor="middle">2</text>
+<line x1="882.00" y1="122.00" x2="882.00" y2="421.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="882.0" y="447" class="small" text-anchor="middle">3</text>
+<rect x="35" y="121" width="890" height="60" fill="#f5fafb" stroke="none" rx="0"/>
+<text x="48" y="154" class="label" text-anchor="start">1</text>
+<text x="308" y="154" class="label" text-anchor="start" style="fill:#b65b15">非紧</text>
+<line x1="495.00" y1="150.00" x2="882.00" y2="150.00" stroke="#aebdc3" stroke-width="1.8" stroke-dasharray="4 5"/>
+<text x="688.5" y="141" class="small" text-anchor="middle" style="fill:#b65b15">无有限正时间</text>
+<rect x="35" y="202" width="890" height="60" fill="white" stroke="none" rx="0"/>
+<text x="48" y="235" class="label" text-anchor="start">iᵞ（γ&gt;0）</text>
+<text x="308" y="235" class="label" text-anchor="start" style="fill:#006c79">紧</text>
+<line x1="495.00" y1="231.00" x2="882.00" y2="231.00" stroke="#aebdc3" stroke-width="1.8" stroke-dasharray="4 5"/>
+<line x1="495.00" y1="231.00" x2="882.00" y2="231.00" stroke="#006c79" stroke-width="5"/>
+<circle cx="495.00" cy="231" r="6" fill="white" stroke="#006c79" stroke-width="2.5"/>
+<path d="M870.000,224.000 L882.000,231.000 L870.000,238.000" fill="none" stroke="#006c79" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="513.0" y="220" class="small" text-anchor="start" style="fill:#006c79">t &gt; 0</text>
+<rect x="35" y="283" width="890" height="60" fill="#f5fafb" stroke="none" rx="0"/>
+<text x="48" y="316" class="label" text-anchor="start">ln(i+1)</text>
+<text x="308" y="316" class="label" text-anchor="start" style="fill:#006c79">紧</text>
+<line x1="495.00" y1="312.00" x2="882.00" y2="312.00" stroke="#aebdc3" stroke-width="1.8" stroke-dasharray="4 5"/>
+<line x1="624.00" y1="312.00" x2="882.00" y2="312.00" stroke="#006c79" stroke-width="5"/>
+<circle cx="624.00" cy="312" r="6" fill="white" stroke="#006c79" stroke-width="2.5"/>
+<path d="M870.000,305.000 L882.000,312.000 L870.000,319.000" fill="none" stroke="#006c79" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="642.0" y="301" class="small" text-anchor="start" style="fill:#006c79">t &gt; 1</text>
+<rect x="35" y="364" width="890" height="60" fill="white" stroke="none" rx="0"/>
+<text x="48" y="397" class="label" text-anchor="start">ln ln(i+eᵉ)</text>
+<text x="308" y="397" class="label" text-anchor="start" style="fill:#006c79">紧</text>
+<line x1="495.00" y1="393.00" x2="882.00" y2="393.00" stroke="#aebdc3" stroke-width="1.8" stroke-dasharray="4 5"/>
+<text x="688.5" y="384" class="small" text-anchor="middle" style="fill:#b65b15">无有限正时间</text>
+<text x="40" y="462" class="small" text-anchor="start">横轴仅表示由解析判据确定的集合；并非有限维数值估计。</text>
+</svg>
