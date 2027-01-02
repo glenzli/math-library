@@ -526,32 +526,32 @@
     {
       "id": "jko-limit-evi",
       "file": "103_jko_limit_evi.md",
-      "title": "第一百零三章 分位梯度流的连续极限、演化变分不等式与唯一性"
+      "title": "第一百零三章　分位数梯度流的连续极限与演化变分不等式"
     },
     {
       "id": "jko-weak-fokker-planck",
       "file": "104_jko_weak_fokker_planck.md",
-      "title": "第一百零四章 JKO 最优性的一阶变分与反射扩散的弱形式"
+      "title": "第一百零四章　JKO 步的一阶最优性条件与反射 Fokker–Planck 方程的弱形式"
     },
     {
       "id": "reflecting-heat-kernel-images-cosine",
       "file": "105_reflecting_heat_kernel_images_cosine.md",
-      "title": "第一百零五章 区间反射热核的镜像构造、余弦谱与概率半群"
+      "title": "第一百零五章　反射热核的镜像法、余弦谱与 Markov 半群"
     },
     {
       "id": "reflecting-heat-entropy-fisher-spectral-decay",
       "file": "106_reflecting_heat_entropy_fisher_spectral_decay.md",
-      "title": "第一百零六章 反射热流的熵耗散、Fisher 信息与谱衰减"
+      "title": "第一百零六章　反射热流的相对熵、Fisher 信息耗散与谱衰减"
     },
     {
       "id": "weighted-poincare-brascamp-lieb-neumann",
       "file": "107_weighted_poincare_brascamp_lieb_neumann.md",
-      "title": "第一百零七章 加权 Neumann Poincaré、不等式的曲率证书与 Brascamp–Lieb 界"
+      "title": "第一百零七章　加权 Neumann Poincaré 不等式与 Brascamp–Lieb 方差界"
     },
     {
       "id": "weighted-reflecting-diffusion-resolvent-spectral",
       "file": "108_weighted_reflecting_diffusion_resolvent_spectral.md",
-      "title": "第一百零八章 加权反射扩散的紧预解算子、谱半群与弱解唯一性"
+      "title": "第一百零八章　加权反射扩散的紧预解算子、谱半群与弱解唯一性"
     },
     {
       "id": "reflecting-bakry-emery-fisher-log-sobolev",
