@@ -526,32 +526,32 @@
     {
       "id": "global-shi-first-second-curvature-derivative-estimates",
       "file": "103_global_shi_first_second_curvature_derivative_estimates.md",
-      "title": "第一百零三章　曲率已有统一界时，空间导数为何也会在正时间受到控制"
+      "title": "第一百零三章　曲率一阶与二阶 Shi 型导数估计"
     },
     {
       "id": "all-order-curvature-derivative-estimates-by-time-weights",
       "file": "104_all_order_curvature_derivative_estimates_by_time_weights.md",
-      "title": "第一百零四章　已有完整曲率界，是否可以控制任意阶空间导数"
+      "title": "第一百零四章　全阶曲率导数估计的时间加权归纳"
     },
     {
       "id": "bounded-curvature-extension-and-smooth-metric-limit",
       "file": "105_bounded_curvature_extension_and_smooth_metric_limit.md",
-      "title": "第一百零五章　有限时间内曲率不爆破，为什么度量流可以继续下去"
+      "title": "第一百零五章　有界曲率延拓判据与光滑度量极限"
     },
     {
       "id": "conjugate-radius-injectivity-and-volume-scale",
       "file": "106_conjugate_radius_injectivity_and_volume_scale.md",
-      "title": "第一百零六章　为什么很大的共轭半径仍然不能保证正常坐标足够大"
+      "title": "第一百零六章　共轭半径、注入半径及体积下界"
     },
     {
       "id": "pointed-smooth-ricci-flow-compactness-and-ancient-limits",
       "file": "107_pointed_smooth_ricci_flow_compactness_and_ancient_limits.md",
-      "title": "第一百零七章　从一组正规化曲率流中取出同一个光滑的过去世界"
+      "title": "第一百零七章　带基点光滑 Ricci 流紧性与完备古老极限"
     },
     {
       "id": "harmonic-map-heat-gauge-and-inverse-deturck-construction",
       "file": "108_harmonic_map_heat_gauge_and_inverse_deturck_construction.md",
-      "title": "第一百零八章　怎样将任意 Ricci 流主动放进同一套严格抛物规范"
+      "title": "第一百零八章　调和映射热流规范及逆向 DeTurck 构造"
     },
     {
       "id": "ricci-deturck-energy-uniqueness-and-ricci-flow-uniqueness",
