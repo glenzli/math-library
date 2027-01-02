@@ -113,7 +113,7 @@ $$
 
 ## 142.5 有界积分泛函的极限
 
-若 $a\in L^\infty([0,\infty))$，线性泛函 $g\mapsto\int a(x)g(x)dx$ 在 $\mathcal X$ 连续，因此由路径中心极限与第141章积分误差，条件下 $\int a Z_t$ 趋于 $\int a Z_{b_0}$ 的分布。后者是中心 Gaussian：用对 $U_b$ 的均方连续性、有限区间的简单函数逼近及 $\sqrt{p_b}$ 的积分尾控制，可以用有限个点观测在 $L^2$ 逼近该积分，所以为 Gaussian。其协方差由核 $\mathcal K_b$ 通过双积分得到，例如对两个实有界测试 $a,d$，
+若 $a\in L^\infty([0,\infty))$，线性泛函 $g\mapsto\int a(x)g(x)dx$ 在 $\mathcal X$ 连续，因此由路径中心极限与第141章积分误差，条件下 $\int a Z_t$ 趋于 $\int a Z_{b_0}$ 的分布。后者是中心 Gaussian：由 $Z_b$ 的均方连续性，在有限区间分成网格单元 $I_i$ 并取各单元一点 $x_i$，用 $\sum_i Z_b(x_i)\int_{I_i}a(x)dx$ 逼近积分，$L^2$ 误差至多 $\|a\|_\infty$ 乘区间长度及网格尺度上的均方连续模，不要求 $a$ Riemann 可积。再用 $\|a\|_\infty\int_R^\infty\sqrt{p_b(x)}dx$ 控制积分尾，便可用有限个点观测在 $L^2$ 中逼近整个积分，所以为 Gaussian。其协方差由核 $\mathcal K_b$ 通过双积分得到，例如对两个实有界测试 $a,d$，
 
 $$
 \operatorname{Cov}\!\left(\int a Z_b,\int d Z_b\right)

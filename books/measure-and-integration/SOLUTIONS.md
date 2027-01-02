@@ -8766,7 +8766,7 @@ $$
 
 <div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
 
-写网格线性插值增量 $-\sum_j a_jY_j$，$a_j$ 为单元重叠比例，$\sum a_j=(y-x)/t$。无条件独立中心化给其四阶矩恰为 $\sum a_j^4\mathbb E Y_j^4+6\sum_{i<j}a_i^2 a_j^2\mathbb E Y_i^2\mathbb E Y_j^2$，故 $\le t^2\sum a_j^4+3(t\sum a_j^2)^2$。因 $a_j\le1$，第二项 $\le3(y-x)^2$；若 $y-x\ge t$，第一项 $\le t(y-x)\le(y-x)^2$，若 $y-x<t$，用 $\sum a_j^4\le(\sum a_j)^4$ 得 $\le (y-x)^4/t^2\le(y-x)^2$。在 $[0,R]$ 只观察到 $tj\le R+t$，选择其后长度 $\lfloor1/t\rfloor$ 的块，解答2给条件矩 $\le C_R(y-x)^2$。
+对 $x<y$，写网格线性插值增量 $\widetilde W_t(y)-\widetilde W_t(x)=-\sum_j a_jY_j$，$a_j$ 为单元重叠比例，$\sum a_j=(y-x)/t$。无条件独立中心化给其四阶矩恰为 $\sum a_j^4\mathbb E Y_j^4+6\sum_{i<j}a_i^2 a_j^2\mathbb E Y_i^2\mathbb E Y_j^2$，故 $\le t^2\sum a_j^4+3(t\sum a_j^2)^2$。因 $a_j\le1$，第二项 $\le3(y-x)^2$；若 $y-x\ge t$，第一项 $\le t(y-x)\le(y-x)^2$，若 $y-x<t$，用 $\sum a_j^4\le(\sum a_j)^4$ 得 $\le (y-x)^4/t^2\le(y-x)^2$。在 $[0,R]$ 只观察到 $tj\le R+t$，选择其后长度 $\lfloor1/t\rfloor$ 的块，解答2给条件矩 $\le C_R(y-x)^2$。
 
 二进网格的第 $m$ 含 $2^m$ 相邻对；由 Markov 不等式，每对增量超界的概率 $\le C_R(R2^{-m})^2/(a2^{-m\theta})^4$，故任一超界增量概率 $\le C'_Ra^{-4}2^{-m(1-4\theta)}$。对 $m\ge m_0$ 求和趋小（$0<\theta<1/4$）。在所有超界事件均未发生时，每个实点用逐层网格点逼近，相邻近似之间至多一个网格增量，于是距离至多 $R2^{-m_0}$ 的任意两个点的增量由常数倍 $\sum_{m\ge m_0}a2^{-m\theta}=O(a2^{-m_0\theta})$ 控制。初值由中心化偏移确定且有界，结合这种高概率连续模估计，Arzelà–Ascoli 给紧区间路径律紧。
 
@@ -8908,7 +8908,7 @@ $$
 
 $$
 \mathbb E e^{-N_t(-x)}
-=\prod_j(1-p_j(1-e^{-1}))
+=\prod_{j>R}(1-p_j(1-e^{-1}))
 \le\exp[-(1-e^{-1})\mathbb EN_t(-x)].
 $$
 
@@ -8924,7 +8924,7 @@ $$
 \mathbb Ee^{sY_r}=\Gamma(r)^{-1}\int_0^\infty v^{r-s-1}e^{-v}dv=\frac{\Gamma(r-s)}{\Gamma(r)}
 $$
 
-对 $s<r$ 成立。在原点附近可求导得到所有多项式矩；当 $s\ge r$，积分在零处发散，不可作有限期望解释。对有限向量的多项式分别用更高边缘矩及 Hölder 估计得到一致可积性，从而联合矩也收敛。
+对 $s<r$ 成立。在原点附近可求导得到所有多项式矩；当 $s\ge r$，积分在零处发散；对 $\min(e^{sy},M)$ 应用弱收敛后令 $M\to\infty$，可知条件指数矩趋 $+\infty$。对有限向量的多项式分别用更高边缘矩及 Hölder 估计得到一致可积性，从而联合矩也收敛。
 
 </div>
 

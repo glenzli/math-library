@@ -64,7 +64,7 @@ $$
 
 固定 $R>0$。$\widetilde W_t(x)-\widetilde W_t(y)$ 对 $0\le x<y\le R$ 只依赖于温度坐标 $tj\le R+t$ 的变量。可以在其补集中选取一个长度 $\lfloor1/t\rfloor$ 的连续整数块，起点温度坐标在 $[R+2,R+3]$，因此第2节给出条件矩估计，常数可以依赖 $R$。
 
-无条件下令 $Y_j=\sqrt t(\xi_j-p_b(tj))$。若 $x<y$，线性插值差等于 $-\sum_j a_jY_j$，其中 $0\le a_j\le1$ 为区间 $[x,y]$ 与各长度 $t$ 网格单元的重叠比例，$\sum_j a_j=(y-x)/t$。各 $Y_j$ 独立中心化，且 $\mathbb E Y_j^2\le t$、$\mathbb E Y_j^4\le t^2$；故四次展开（仅全同指标及成对指标贡献）给
+无条件下令 $Y_j=\sqrt t(\xi_j-p_b(tj))$。若 $x<y$，线性插值增量 $\widetilde W_t(y)-\widetilde W_t(x)$ 等于 $-\sum_j a_jY_j$，其中 $0\le a_j\le1$ 为区间 $[x,y]$ 与各长度 $t$ 网格单元的重叠比例，$\sum_j a_j=(y-x)/t$。各 $Y_j$ 独立中心化，且 $\mathbb E Y_j^2\le t$、$\mathbb E Y_j^4\le t^2$；故四次展开（仅全同指标及成对指标贡献）给
 
 $$
 \mathbb E|\widetilde W_t(y)-\widetilde W_t(x)|^4
