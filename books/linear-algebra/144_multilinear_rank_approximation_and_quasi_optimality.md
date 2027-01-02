@@ -23,7 +23,7 @@ $$
 
 ## 144.2 单模截断投影
 
-对每个固定 $i$，取 $P_i$ 为到该模展开矩阵 $T_{(i)}$ 的最前 $s_i$ 个左奇异方向张成空间的正交投影（若奇异值重复，可选相应子空间中的任一组合适的正交基）。记补零至长度 $n_i$ 的奇异值列表为 $\sigma_{i,1}\ge\cdots\ge\sigma_{i,n_i}\ge0$，定义尾部能量
+对每个固定 $i$，取 $P_i$ 为到该模展开矩阵 $T_{(i)}$ 的最前 $s_i$ 个左奇异方向张成空间的正交投影（若截断位置处奇异值重复，须保留全部严格大于该阈值的左奇异子空间，并从阈值对应的特征子空间中选取足够的正交归一方向，使总维数恰为 $s_i$；零奇异值也按此约定补足方向）。记补零至长度 $n_i$ 的奇异值列表为 $\sigma_{i,1}\ge\cdots\ge\sigma_{i,n_i}\ge0$，定义尾部能量
 $$
 \tau_i=\sum_{j=s_i+1}^{n_i}\sigma_{i,j}^2.
 $$
@@ -42,7 +42,7 @@ $$
 T_H=\widetilde P_1\cdots\widetilde P_kT.
 \tag{144.3}
 $$
-由于各投影作用于不同因子，互相交换。因此其积是到 $\operatorname{im}P_1\otimes\cdots\otimes\operatorname{im}P_k$ 的正交投影。由第142章的支撑判据，$T_H$ 的各模展开秩至多 $s_i$，所以 $T_H\in\mathcal M_{\boldsymbol s}$。
+由于各投影作用于不同因子，互相交换。因此其积是到 $\operatorname{im}P_1\otimes\cdots\otimes\operatorname{im}P_k$ 的正交投影。由第142章的支撑判据，$T_H$ 的各模展开秩至多 $s_i$，所以 $T_H\in\mathcal M_{\boldsymbol s}$。进一步，对于固定的乘积子空间 $W=\operatorname{im}P_1\otimes\cdots\otimes\operatorname{im}P_k$，任意 $X\in W$ 都满足 $\|T-X\|_F^2=\|T-T_H\|_F^2+\|T_H-X\|_F^2$，因为 $T-T_H\perp W$。故 $T_H$ 是该固定子空间内唯一的最优近似；这并不意味着它在所有满足秩约束的张量中也是最优近似。
 
 ## 144.3 尾部能量上界与准最优性
 
