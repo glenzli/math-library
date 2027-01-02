@@ -1,8 +1,8 @@
-# 第一百零一章 Sonine 卷积逆与一般化松弛方程
+# 第一百零一章　Sonine 卷积互逆与广义松弛方程
 
 上章构造了 Laplace 变换为 $1/\psi$ 的势测度。本章引入 Laplace 变换为 $\psi(\lambda)/\lambda$ 的 Lévy 尾核测度，建立二者的 Sonine 型卷积互逆关系，从而研究广义记忆导数及其 Volterra 积分方程。在无界完全 Bernstein 指数的条件下证明松弛方程解的存在唯一性，并求得幂指数情形的 Mittag–Leffler 级数解。
 
-## 101.1 Lévy 尾核和势测度互逆
+## 101.1　Lévy 尾核与势测度的互逆关系
 
 设非零 Bernstein 函数 $\psi$ 的表示为
 
@@ -54,7 +54,7 @@ $$
 \int_0^t\frac{(t-s)^{-\alpha}s^{\alpha-1}}{\Gamma(1-\alpha)\Gamma(\alpha)}ds=1.
 $$
 
-## 101.2 广义记忆导数
+## 101.2　广义记忆导数及积分逆
 
 对局部绝对连续函数 $f:[0,\infty)\to\mathbb R$ 定义
 
@@ -90,7 +90,7 @@ $$
 
 几乎处处成立。其中最左端和最右端是局部可积函数的累积积分，故具有局部绝对连续的代表元。二者几乎处处相等，由连续性知处处相等，取两端几乎处处存在的导数得 $D_\psi h=g$。故 $f=f_0+U*g$ 为满足初值的唯一局部绝对连续解（任意两个这类解由上述必要积分方程几乎处处相等，再由连续性得处处相等）。证明只在有限时间区间交换局部卷积，因此无须对 $g$ 额外假设全轴指数增长。
 
-## 101.3 带常数反应项的 Volterra 方程
+## 101.3　带反应项的 Volterra 松弛方程
 
 继续假定 $\psi$ 完全 Bernstein 且无界。取 $z\ge0$ 与局部 $C^1$ 函数 $g$，考虑
 
@@ -133,7 +133,7 @@ $$
 
 无界性假设保证 $U_z$ 没有原点原子，从而 $r_z(0)=1$。若 $\psi$ 有界，则 $U_z$ 含正的原点原子 $B_z>0$；将原测度版公式 $1-zU_z([0,t])$ 用于 $t>0$ 时，零点右极限为 $1-zB_z\ne1$，不能与连续初值1相容，此情形需重新指定初值概念，而不能继续声称有上述连续初值解。
 
-## 101.4 分数阶幂指数与 Mittag–Leffler 级数
+## 101.4　幂指数与 Mittag–Leffler 级数
 
 取 $\psi(\lambda)=\lambda^\alpha$，$0<\alpha<1$。其逆势核为 $u(t)=t^{\alpha-1}/\Gamma(\alpha)$，广义导数便是
 
@@ -169,31 +169,31 @@ $$
 
 本章从完全 Bernstein 势密度得出的完全单调性表明，尽管该级数在 $z>0$ 时各项符号交替，$E_\alpha(-zt^\alpha)$ 自身在 $t>0$ 始终非负且完全单调。对于 $\alpha=1$，核是 $K=\delta_0$，导数为通常导数，级数简化为 $e^{-zt}$。该卷积构造统一涵盖通常的常微分方程与分数阶松弛方程。
 
-## 习题
+## 101.5　习题
 
 <div data-mb-exercise="ch101-ex01">
 
-证明 Lévy 尾核局部可积并计算 $\widehat K$。对 $\psi(\lambda)=\lambda/(1+\lambda)$ 明确写出 $K,U$，直接验证 $K*U=\ell$，说明势测度原子不可忽略。
+**习题 101.1（Lévy 尾核与 Sonine 互逆）。** 证明 Lévy 尾核局部可积并计算 $\widehat K$。对 $\psi(\lambda)=\lambda/(1+\lambda)$ 明确写出 $K,U$，直接验证 $K*U=\ell$，说明势测度原子不可忽略。
 
 </div>
 <div data-mb-exercise="ch101-ex02">
 
-在无界完全 Bernstein 假设下证明 $f=f_0+U*g$ 的局部绝对连续性及方程 $D_\psi f=g$ 的唯一性（$g$ 局部 $C^1$）。
+**习题 101.2（一般记忆方程的解及唯一性）。** 在无界完全 Bernstein 假设下证明 $f=f_0+U*g$ 的局部绝对连续性及方程 $D_\psi f=g$ 的唯一性（$g$ 局部 $C^1$）。
 
 </div>
 <div data-mb-exercise="ch101-ex03">
 
-取 $\psi(\lambda)=a+b\lambda$，$b>0$，$z>0$，直接计算齐次解 $r_z(t)$，并用常微分方程核对其极限和初值。
+**习题 101.3（漂移和杀灭下的松弛解）。** 取 $\psi(\lambda)=a+b\lambda$，$b>0$，$z>0$，直接计算齐次解 $r_z(t)$，并用常微分方程核对其极限和初值。
 
 </div>
 <div data-mb-exercise="ch101-ex04">
 
-对 $\psi(\lambda)=\lambda^\alpha$、$0<\alpha<1$ 由 Beta 积分证明 $D_\psi(t^\gamma)=\Gamma(1+\gamma)t^{\gamma-\alpha}/\Gamma(1+\gamma-\alpha)$（$\gamma>0$）。进一步从卷积级数验证 Mittag–Leffler 松弛解。
+**习题 101.4（分数阶导数与 Mittag–Leffler 解）。** 对 $\psi(\lambda)=\lambda^\alpha$、$0<\alpha<1$ 由 Beta 积分证明 $D_\psi(t^\gamma)=\Gamma(1+\gamma)t^{\gamma-\alpha}/\Gamma(1+\gamma-\alpha)$（$\gamma>0$）。进一步从卷积级数验证 Mittag–Leffler 松弛解。
 
 </div>
 <div data-mb-exercise="ch101-ex05">
 
-若 $\psi(\lambda)=\lambda/(1+\lambda)$ 有界且 $z>0$，利用第100章的 $U_z$ 求形式松弛解 $1-zU_z([0,t])$ 的零点右极限，证明不存在同时满足 $f(0)=1$、局部绝对连续及 $D_\psi f+zf=0$ 的解。
+**习题 101.5（有界指数与连续初值的冲突）。** 若 $\psi(\lambda)=\lambda/(1+\lambda)$ 有界且 $z>0$，利用第100章的 $U_z$ 求形式松弛解 $1-zU_z([0,t])$ 的零点右极限，证明不存在同时满足 $f(0)=1$、局部绝对连续及 $D_\psi f+zf=0$ 的解。
 
 </div>
 

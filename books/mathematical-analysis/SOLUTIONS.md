@@ -5840,7 +5840,7 @@ $$
 
 <div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
 
-由第96.1节，$\log\chi_t(u)=\int e^{-ts}(e^{ivs}-1-ivs)d\nu(s)$，其中 $v=u/\sigma_t$。对实数 $w$ 作四阶 Taylor 展开
+**习题 97.1 解。** 由第96.1节，$\log\chi_t(u)=\int e^{-ts}(e^{ivs}-1-ivs)d\nu(s)$，其中 $v=u/\sigma_t$。对实数 $w$ 作四阶 Taylor 展开
 
 $$
 e^{iw}-1-iw=-w^2/2-iw^3/6+w^4/24+\rho(w),\qquad
@@ -5854,7 +5854,7 @@ $$
 </div>
 <div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
 
-当 $|u|>H^{1/10}$ 且 $H>1$，$\min(u^2,|u|^{\alpha/2})=|u|^{\alpha/2}$。由第96.2节，由全频 Fourier 上界得
+**习题 97.2 解。** 当 $|u|>H^{1/10}$ 且 $H>1$，$\min(u^2,|u|^{\alpha/2})=|u|^{\alpha/2}$。由第96.2节，由全频 Fourier 上界得
 
 $$
 \int_{|u|>H^{1/10}}(1+|u|^k)|\chi_t(u)|du
@@ -5867,7 +5867,7 @@ $$
 </div>
 <div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
 
-由 $C_t=3b_t-15a_t^2/2$ 以及 $a_tH\to(2-\alpha)/6,\ b_tH^2\to(2-\alpha)(3-\alpha)/24$，
+**习题 97.3 解。** 由 $C_t=3b_t-15a_t^2/2$ 以及 $a_tH\to(2-\alpha)/6,\ b_tH^2\to(2-\alpha)(3-\alpha)/24$，
 
 $$
 \lim H^2C_t=\frac{(2-\alpha)(3-\alpha)}8-\frac{5(2-\alpha)^2}{24}
@@ -5887,7 +5887,7 @@ $$
 </div>
 <div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
 
-令 $B_t=3a_t/H$、$D_t=1/(2H^2)$，皆为 $O(H^{-2})$。条件密度展开中积分因子是 $1+B_t(v-1)-D_t(v^2-2)$。乘 $v^k$ 积分，对于非负整数 $k$，得到
+**习题 97.4 解。** 令 $B_t=3a_t/H$、$D_t=1/(2H^2)$，皆为 $O(H^{-2})$。条件密度展开中积分因子是 $1+B_t(v-1)-D_t(v^2-2)$。乘 $v^k$ 积分，对于非负整数 $k$，得到
 
 $$
 \mathbb E[V_x^k\mid X\le x]=k! [1+kB_t-k(k+3)D_t+O_k(H^{-3})].
@@ -5910,7 +5910,7 @@ $\mu_1^2=1+2B_t-8D_t+O(H^{-3})$，故条件方差 $\mu_2-\mu_1^2=1+2B_t-12D_t+O(
 </div>
 <div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
 
-设 $\alpha=3/4,\beta=2/3$，$A_\gamma=\gamma(1-\gamma)$。由于 $a_tH=t M_3/(6M_2)$，
+**习题 97.5 解。** 设 $\alpha=3/4,\beta=2/3$，$A_\gamma=\gamma(1-\gamma)$。由于 $a_tH=t M_3/(6M_2)$，
 
 $$
 a_tH=\frac{A_\alpha(2-\alpha)t^\alpha+A_\beta(2-\beta)t^\beta}
@@ -5940,7 +5940,7 @@ $$
 
 <div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
 
-由 $H=t\sigma_t$ 和 $\sigma_t^2=M_2$，
+**习题 98.1 解。** 由 $H=t\sigma_t$ 和 $\sigma_t^2=M_2$，
 
 $$
 c_j H^{j-2}
@@ -5959,14 +5959,14 @@ $$
 </div>
 <div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
 
-取固定展开阶 $N\ge4$，把有限和 $A_t=\sum_{j=3}^{N+2}c_j(iu)^j$ 的第 $v$ 次幂除以 $v!$。其中多指标 $\boldsymbol m$ 若满足 $\sum_jm_j=v$，组合数为 $v!/\prod_jm_j!$，单项式的系数为 $C_{\boldsymbol m}(iu)^{d(\boldsymbol m)}$。渐近权重是各个 $c_j$ 的阶数之和，即 $\sum(j-2)m_j$。
+**习题 98.2 解。** 取固定展开阶 $N\ge4$，把有限和 $A_t=\sum_{j=3}^{N+2}c_j(iu)^j$ 的第 $v$ 次幂除以 $v!$。其中多指标 $\boldsymbol m$ 若满足 $\sum_jm_j=v$，组合数为 $v!/\prod_jm_j!$，单项式的系数为 $C_{\boldsymbol m}(iu)^{d(\boldsymbol m)}$。渐近权重是各个 $c_j$ 的阶数之和，即 $\sum(j-2)m_j$。
 
 权重3的分拆只有 $3$、$2+1$、$1+1+1$，对应次数5、7、9，系数分别为 $c_5,c_4c_3,c_3^3/6$。权重4的整数分拆为 $4$、$3+1$、$2+2$、$2+1+1$、$1+1+1+1$，其对应次数依次为6、8、8、10、12，系数为 $c_6,c_5c_3,c_4^2/2,c_4c_3^2/2,c_3^4/24$。第二和第三项有相同 Hermite 次数，故正文将二者合并为一项。这些是权重为3、4的全部整数分拆，不存在其他指标。
 
 </div>
 <div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
 
-令 $R_H=H^{1/10}$。当 $H$ 充分大，$|u|>R_H>1$，第96.2节给 $|\chi_t(u)|\le e^{-c|u|^{\alpha/2}}$。因此
+**习题 98.3 解。** 令 $R_H=H^{1/10}$。当 $H$ 充分大，$|u|>R_H>1$，第96.2节给 $|\chi_t(u)|\le e^{-c|u|^{\alpha/2}}$。因此
 
 $$
 \int_{|u|>R_H}(1+|u|^k)|\chi_t(u)|du
@@ -5987,7 +5987,7 @@ $$
 </div>
 <div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
 
-高斯密度 在零附近为 $\varphi(0)\sum_{m\ge0}(-1)^m y^{2m}/(2^m m!)$。由 Hermite 定义 $\mathcal H_j(0)=(-1)^j\varphi^{(j)}(0)/\varphi(0)$，得奇阶为零，偶阶 $\mathcal H_{2m}(0)=(-1)^m(2m)!/(2^m m!)$。特别地
+**习题 98.4 解。** 高斯密度 在零附近为 $\varphi(0)\sum_{m\ge0}(-1)^m y^{2m}/(2^m m!)$。由 Hermite 定义 $\mathcal H_j(0)=(-1)^j\varphi^{(j)}(0)/\varphi(0)$，得奇阶为零，偶阶 $\mathcal H_{2m}(0)=(-1)^m(2m)!/(2^m m!)$。特别地
 
 $$
 \mathcal H_6(0)=-15,\quad \mathcal H_8(0)=105,\quad
@@ -6005,7 +6005,7 @@ $$
 </div>
 <div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
 
-当 $\psi(t)=\sqrt t$，$m_t=1/(2\sqrt t),\ \sigma_t^2=t^{-3/2}/4,\ H^2=\sqrt t/4$。由第90章精确密度
+**习题 98.5 解。** 当 $\psi(t)=\sqrt t$，$m_t=1/(2\sqrt t),\ \sigma_t^2=t^{-3/2}/4,\ H^2=\sqrt t/4$。由第90章精确密度
 
 $$
 f(x)=\frac{e^{-1/(4x)}}{2\sqrt\pi\,x^{3/2}},
@@ -6021,7 +6021,7 @@ $$
 
 <div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
 
-由定义 $\Phi_d(y)=\mathcal H_d(y)\varphi(y)=(-1)^d\varphi^{(d)}(y)$，求 $q$ 阶导数即得 $\Phi_d^{(q)}=(-1)^d\varphi^{(d+q)}=(-1)^q\Phi_{d+q}$。因此在零点 Taylor 展开的第 $q$ 项为
+**习题 99.1 解。** 由定义 $\Phi_d(y)=\mathcal H_d(y)\varphi(y)=(-1)^d\varphi^{(d)}(y)$，求 $q$ 阶导数即得 $\Phi_d^{(q)}=(-1)^d\varphi^{(d+q)}=(-1)^q\Phi_{d+q}$。因此在零点 Taylor 展开的第 $q$ 项为
 
 $$
 \frac{(-v/H)^q}{q!}\Phi_d^{(q)}(0)
@@ -6033,7 +6033,7 @@ $$
 </div>
 <div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
 
-总权重2只有三组：
+**习题 99.2 解。** 总权重2只有三组：
 
 - $w=0,q=2$：空指标 $d=0$，贡献 $-\frac{(k+1)(k+2)}{2H^2}$。
 - $w=1,q=1$：只有 $m_3=1,d=3$，贡献 $3(k+1)c_3/H$。
@@ -6052,7 +6052,7 @@ $$
 </div>
 <div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
 
-当 $k=0$ 时 $(1)_q/q!=1$。枚举 $w=4,3,2,1,0$，对应 $q=0,1,2,3,4$：
+**习题 99.3 解。** 当 $k=0$ 时 $(1)_q/q!=1$。枚举 $w=4,3,2,1,0$，对应 $q=0,1,2,3,4$：
 
 $$
 \begin{aligned}
@@ -6076,7 +6076,7 @@ $$
 </div>
 <div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
 
-按权重截断到六阶，要求下列有限多项式在权重不超过6的项上相等
+**习题 99.4 解。** 按权重截断到六阶，要求下列有限多项式在权重不超过6的项上相等
 
 $$
 (1+T_2^{(0)}+T_4^{(0)}+T_6^{(0)})
@@ -6101,7 +6101,7 @@ $$
 </div>
 <div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
 
-指数 $1/2$ 的稳定情形 $\alpha=1/2$，$H^2=t^2\sigma_t^2=\sqrt t/4$；$c_3 H=(2-\alpha)/6=1/4$，且第98章证明均值处 $A_2=0$。所以
+**习题 99.5 解。** 指数 $1/2$ 的稳定情形 $\alpha=1/2$，$H^2=t^2\sigma_t^2=\sqrt t/4$；$c_3 H=(2-\alpha)/6=1/4$，且第98章证明均值处 $A_2=0$。所以
 
 $$
 T_2^{(0)}=A_2+3c_3/H-1/H^2=-\frac1{4H^2}=-t^{-1/2}.
@@ -6123,7 +6123,7 @@ $$
 
 <div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
 
-对于 $\lambda>0$，正测度变换满足 $\int e^{-\lambda x}dU_z(x)=1/(z+\psi(\lambda))$，且当 $x\in[0,R]$ 时指数函数至少 $e^{-\lambda R}$，故
+**习题 100.1 解。** 对于 $\lambda>0$，正测度变换满足 $\int e^{-\lambda x}dU_z(x)=1/(z+\psi(\lambda))$，且当 $x\in[0,R]$ 时指数函数至少 $e^{-\lambda R}$，故
 
 $$
 U_z([0,R])\le e^{\lambda R}/(z+\psi(\lambda)).
@@ -6144,7 +6144,7 @@ $$
 
 <div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
 
-任意非负有界、紧支撑 Borel 测试函数 $h$，利用 Tonelli 及卷积半群性质，
+**习题 100.2 解。** 任意非负有界、紧支撑 Borel 测试函数 $h$，利用 Tonelli 及卷积半群性质，
 
 $$
 \begin{aligned}
@@ -6160,7 +6160,7 @@ $$
 
 <div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
 
-$\psi$ 的完全 Bernstein 性可由 $\psi(\lambda)/\lambda=1/(1+\lambda)$ 是 Stieltjes 函数读出。当 $z=0$，
+**习题 100.3 解。** $\psi$ 的完全 Bernstein 性可由 $\psi(\lambda)/\lambda=1/(1+\lambda)$ 是 Stieltjes 函数读出。当 $z=0$，
 
 $$
 \widehat U_0(\lambda)=\frac{1+\lambda}{\lambda}=1+1/\lambda,
@@ -6186,7 +6186,7 @@ $$
 
 <div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
 
-重复卷积的 Laplace 变换为 $(z+\psi(\lambda))^{-k}$。另一方面 Gamma 积分给
+**习题 100.4 解。** 重复卷积的 Laplace 变换为 $(z+\psi(\lambda))^{-k}$。另一方面 Gamma 积分给
 
 $$
 \int_0^\infty e^{-(z+\psi(\lambda))t}\frac{t^{k-1}}{(k-1)!}\,dt
@@ -6206,7 +6206,7 @@ $$
 
 <div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
 
-因为 $0<\alpha<\beta\le1$，当 $\lambda\to\infty$ 时 $\psi(\lambda)\sim\lambda^\beta$；当 $\lambda\downarrow0$ 时 $\psi(\lambda)\sim\lambda^\alpha$。两端正则变化指数分别是 $\beta$ 与 $\alpha$。由于正幂是完全 Bernstein 函数且非负线性组合保持该性质，势密度存在且完全单调。应用第100.4–5节得到
+**习题 100.5 解。** 因为 $0<\alpha<\beta\le1$，当 $\lambda\to\infty$ 时 $\psi(\lambda)\sim\lambda^\beta$；当 $\lambda\downarrow0$ 时 $\psi(\lambda)\sim\lambda^\alpha$。两端正则变化指数分别是 $\beta$ 与 $\alpha$。由于正幂是完全 Bernstein 函数且非负线性组合保持该性质，势密度存在且完全单调。应用第100.4–5节得到
 
 $$
 \begin{aligned}
@@ -6225,7 +6225,7 @@ $$
 
 <div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
 
-对每个 $R>0$，
+**习题 101.1 解。** 对每个 $R>0$，
 
 $$
 \int_0^R\nu((t,\infty))dt=\int\min(R,s)d\nu(s)<\infty
@@ -6252,7 +6252,7 @@ $$
 
 <div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
 
-$U=u(s)ds$ 无原子且局部有限，$u$ 局部可积。设 $h=U*g$。写 $g(t-s)=g(0)+\int_0^{t-s}g'(r)dr$，用 Fubini 在有限区间变换积分得到
+**习题 101.2 解。** $U=u(s)ds$ 无原子且局部有限，$u$ 局部可积。设 $h=U*g$。写 $g(t-s)=g(0)+\int_0^{t-s}g'(r)dr$，用 Fubini 在有限区间变换积分得到
 
 $$
 h(t)=g(0)\int_0^t u(s)ds+
@@ -6271,7 +6271,7 @@ $$
 
 <div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
 
-此时 $K=b\delta_0+a\ell$，由上章 $u_z(t)=b^{-1}\exp[-(a+z)t/b]$。因此
+**习题 101.3 解。** 此时 $K=b\delta_0+a\ell$，由上章 $u_z(t)=b^{-1}\exp[-(a+z)t/b]$。因此
 
 $$
 r_z(t)=1-\frac{z}{b}\int_0^t e^{-(a+z)s/b}ds
@@ -6284,7 +6284,7 @@ $$
 
 <div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
 
-对 $\gamma>0$，$t^\gamma$ 局部绝对连续，导数 $\gamma t^{\gamma-1}$ 在零点局部可积。由 Caputo 核，
+**习题 101.4 解。** 对 $\gamma>0$，$t^\gamma$ 局部绝对连续，导数 $\gamma t^{\gamma-1}$ 在零点局部可积。由 Caputo 核，
 
 $$
 D_\psi(t^\gamma)
@@ -6302,7 +6302,7 @@ $$
 
 <div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
 
-由上章知 $U_z=\delta_0/(1+z)+(1+z)^{-2}e^{-zt/(1+z)}dt$，故对 $t>0$，
+**习题 101.5 解。** 由上章知 $U_z=\delta_0/(1+z)+(1+z)^{-2}e^{-zt/(1+z)}dt$，故对 $t>0$，
 
 $$
 1-zU_z([0,t])
@@ -6319,7 +6319,7 @@ $$
 
 <div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
 
-由半群和非负支撑，$\mu_{s+h}([0,t))=\int\mu_s([0,t-y))\,d\mu_h(y)\le\mu_s([0,t))$，故生存函数非增。由弱连续半群及 Portmanteau：$[0,t)$ 为半轴中的相对开集，所以 $\liminf_{h\downarrow0}\mu_{s+h}([0,t))\ge\mu_s([0,t))$，结合非增性得到右连续性。初值为1，而对任意 $\lambda>0$，
+**习题 102.1 解。** 由半群和非负支撑，$\mu_{s+h}([0,t))=\int\mu_s([0,t-y))\,d\mu_h(y)\le\mu_s([0,t))$，故生存函数非增。由弱连续半群及 Portmanteau：$[0,t)$ 为半轴中的相对开集，所以 $\liminf_{h\downarrow0}\mu_{s+h}([0,t))\ge\mu_s([0,t))$，结合非增性得到右连续性。初值为1，而对任意 $\lambda>0$，
 
 $$
 \mu_s([0,t))\le e^{\lambda t}\int e^{-\lambda x}d\mu_s(x)=e^{\lambda t-s\psi(\lambda)}\to0.
@@ -6331,7 +6331,7 @@ $$
 
 <div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
 
-由 Tonelli，
+**习题 102.2 解。** 由 Tonelli，
 
 $$
 \int_0^\infty e^{-\lambda t}S_t(s)dt
@@ -6353,7 +6353,7 @@ $$
 
 <div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
 
-$\psi(\lambda)=b\lambda$ 给 $\mu_s=\delta_{bs}$，所以 $\eta_t=\delta_{t/b}$、$\mathbb EE_t^r=(t/b)^r$。该矩的 Laplace 变换为 $\Gamma(1+r)/(b^r\lambda^{1+r})$，与一般公式相合。
+**习题 102.3 解。** $\psi(\lambda)=b\lambda$ 给 $\mu_s=\delta_{bs}$，所以 $\eta_t=\delta_{t/b}$、$\mathbb EE_t^r=(t/b)^r$。该矩的 Laplace 变换为 $\Gamma(1+r)/(b^r\lambda^{1+r})$，与一般公式相合。
 
 对于有界非零 Bernstein 指数，设 $M=\psi(\infty)>0$。对每个固定 $s>0$，$\mu_s$ 有限，故当 $t\downarrow0$ 时 $[0,t)$ 递减至 $\{0\}$，其质量趋于原Dirac 测度。又由 Laplace 极限
 
@@ -6368,7 +6368,7 @@ $$
 
 <div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
 
-令 $\kappa_{t,u}$ 为第102章尺度次概率测度，$\widehat\kappa_{t,u}(\lambda)\to e^{-u}$ 对 $\lambda>0$。设 $S=\kappa_{t,u}([0,1))$，则
+**习题 102.4 解。** 令 $\kappa_{t,u}$ 为第102章尺度次概率测度，$\widehat\kappa_{t,u}(\lambda)\to e^{-u}$ 对 $\lambda>0$。设 $S=\kappa_{t,u}([0,1))$，则
 
 $$
 e^{-\lambda}S\le\widehat\kappa_{t,u}(\lambda)
@@ -6389,7 +6389,7 @@ $$
 
 <div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
 
-$\psi$ 在无穷远的正则变化指数为 $\beta$，且 $\psi(1/t)\sim t^{-\beta}$ 当 $t\downarrow0$；在零点的指标为 $\alpha$，且 $\psi(1/t)\sim t^{-\alpha}$ 当 $t\to\infty$。由尺度定理及确定性缩放因子趋于一，
+**习题 102.5 解。** $\psi$ 在无穷远的正则变化指数为 $\beta$，且 $\psi(1/t)\sim t^{-\beta}$ 当 $t\downarrow0$；在零点的指标为 $\alpha$，且 $\psi(1/t)\sim t^{-\alpha}$ 当 $t\to\infty$。由尺度定理及确定性缩放因子趋于一，
 
 $$
 t^{-\beta}E_t\Rightarrow E_1^\beta\quad(t\downarrow0),\qquad

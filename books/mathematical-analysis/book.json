@@ -506,32 +506,32 @@
     {
       "id": "bernstein-saddle-edgeworth-deficit-corrections",
       "file": "97_bernstein_saddle_edgeworth_deficit_corrections.md",
-      "title": "第九十七章 一般 Bernstein 鞍点的 Edgeworth 修正与短缺量矩"
+      "title": "第九十七章　Bernstein 鞍点的 Edgeworth 型修正与条件短缺矩"
     },
     {
       "id": "bernstein-all-order-tilt-edgeworth-parity",
       "file": "98_bernstein_all_order_tilt_edgeworth_parity.md",
-      "title": "第九十八章 Bernstein 强倾斜的任意阶 Edgeworth 展开与奇偶消失"
+      "title": "第九十八章　Bernstein 倾斜分布的任意阶 Edgeworth 展开及奇偶消失"
     },
     {
       "id": "bernstein-all-order-endpoint-saddle-conditional-moments",
       "file": "99_bernstein_all_order_endpoint_saddle_conditional_moments.md",
-      "title": "第九十九章 Bernstein 端点鞍点积分的全阶修正与条件短缺矩递推"
+      "title": "第九十九章　Bernstein 端点鞍点积分的偶阶展开与条件矩递推"
     },
     {
       "id": "bernstein-potential-resolvent-measure-and-regular-variation",
       "file": "100_bernstein_potential_resolvent_measure_and_regular_variation.md",
-      "title": "第一百章 Bernstein 势测度、预解恒等式与正则变化尺度"
+      "title": "第一百章　Bernstein 势测度、预解恒等式与正则变化渐近"
     },
     {
       "id": "sonine-convolution-inverse-and-relaxation-equations",
       "file": "101_sonine_convolution_inverse_and_relaxation_equations.md",
-      "title": "第一百零一章 Sonine 卷积逆与一般化松弛方程"
+      "title": "第一百零一章　Sonine 卷积互逆与广义松弛方程"
     },
     {
       "id": "inverse-bernstein-clock-law-moments-stable-scaling",
       "file": "102_inverse_bernstein_clock_law_moments_stable_scaling.md",
-      "title": "第一百零二章 逆 Bernstein 时钟、矩公式及稳定尺度极限"
+      "title": "第一百零二章　逆 Bernstein 时钟的分布、矩与稳定尺度极限"
     },
     {
       "id": "inverse-clock-time-changed-semigroups-and-volterra",
