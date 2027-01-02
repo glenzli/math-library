@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 364" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">三阶伴随矩阵束的有限与倒序根链提升</title>
+<desc id="figure-description">指定阶数 d=3。有限参数 z=λ+h 的截断环内，首块 u₀=x，经 u₁=zx、u₂=z²x 递推；末块方程为 P(z)x=0。无穷远的倒序参数 w 截断环内，末块 u₂=x，逆序通过 u₁=wx、u₀=w²x；末块方程为 P 倒序乘 x 等于零。所有步骤只用乘法，不除以 w 或 z。两侧取 x 的坐标投影为逆映射。</desc>
+<rect width="920" height="364" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="21" y="28" font-size="20" text-anchor="start" fill="#183047" font-weight="600">指定阶数 d=3：有限根链与倒序根链</text>
+<rect x="16" y="44" width="888" height="145" rx="6" fill="#f5f9fb" stroke="#cbd5dd"/>
+<rect x="16" y="198" width="888" height="149" rx="6" fill="#f4faf6" stroke="#cbd5dd"/>
+<text x="31" y="68" font-size="16" text-anchor="start" fill="#183047" font-weight="600">有限参数 z=λ+h（模 hᵏ）</text>
+<text x="31" y="222" font-size="16" text-anchor="start" fill="#183047" font-weight="600">倒序参数 w（模 wᵏ）</text>
+<rect x="78" y="89" width="148" height="41" rx="5" fill="#dcedf4" stroke="#9bbdca"/>
+<text x="152.0" y="114" font-size="19" text-anchor="middle" fill="#183047" font-weight="600">u₀ = x</text>
+<rect x="310" y="89" width="148" height="41" rx="5" fill="#fff" stroke="#9bbdca"/>
+<text x="384.0" y="114" font-size="19" text-anchor="middle" fill="#183047">u₁ = zx</text>
+<rect x="542" y="89" width="148" height="41" rx="5" fill="#fff" stroke="#9bbdca"/>
+<text x="616.0" y="114" font-size="19" text-anchor="middle" fill="#183047">u₂ = z²x</text>
+<line x1="233" y1="109" x2="303" y2="109" stroke="#297895" stroke-width="2.3"/>
+<polygon points="303,109 294,104 294,114" fill="#297895"/>
+<text x="268.0" y="101" font-size="12" text-anchor="middle" fill="#297895">乘 z</text>
+<line x1="465" y1="109" x2="535" y2="109" stroke="#297895" stroke-width="2.3"/>
+<polygon points="535,109 526,104 526,114" fill="#297895"/>
+<text x="500.0" y="101" font-size="12" text-anchor="middle" fill="#297895">乘 z</text>
+<text x="734" y="105" font-size="13" text-anchor="start" fill="#297895" font-weight="600">递推由首块开始</text>
+<text x="734" y="124" font-size="13" text-anchor="start" fill="#297895">逆映射取 u₀</text>
+<rect x="78" y="243" width="148" height="41" rx="5" fill="#fff" stroke="#99bca8"/>
+<text x="152.0" y="268" font-size="19" text-anchor="middle" fill="#183047">u₀ = w²x</text>
+<rect x="310" y="243" width="148" height="41" rx="5" fill="#fff" stroke="#99bca8"/>
+<text x="384.0" y="268" font-size="19" text-anchor="middle" fill="#183047">u₁ = wx</text>
+<rect x="542" y="243" width="148" height="41" rx="5" fill="#dcefe5" stroke="#99bca8"/>
+<text x="616.0" y="268" font-size="19" text-anchor="middle" fill="#183047" font-weight="600">u₂ = x</text>
+<line x1="535" y1="263" x2="465" y2="263" stroke="#2c7759" stroke-width="2.3"/>
+<polygon points="465,263 474,258 474,268" fill="#2c7759"/>
+<text x="500.0" y="255" font-size="12" text-anchor="middle" fill="#2c7759">乘 w</text>
+<line x1="303" y1="263" x2="233" y2="263" stroke="#2c7759" stroke-width="2.3"/>
+<polygon points="233,263 242,258 242,268" fill="#2c7759"/>
+<text x="268.0" y="255" font-size="12" text-anchor="middle" fill="#2c7759">乘 w</text>
+<text x="734" y="259" font-size="13" text-anchor="start" fill="#2c7759" font-weight="600">递推由末块开始</text>
+<text x="734" y="278" font-size="13" text-anchor="start" fill="#2c7759">逆映射取 u₂</text>
+<text x="32" y="151" font-size="14" text-anchor="start" fill="#255c73">末块方程：P(z)x=0；常数项的首块为 x(0)。</text>
+<text x="32" y="173" font-size="13" text-anchor="start" fill="#183047">截断实例 (λ=2,k=2)：x=e₁，提升为 (e₁,(2+h)e₁,(4+4h)e₁)。</text>
+<text x="32" y="306" font-size="14" text-anchor="start" fill="#2c7759">末块方程：P♯(w)x=0；常数项为 (0,0,x(0))，不除以 w。</text>
+<text x="32" y="329" font-size="13" text-anchor="start" fill="#183047">截断实例 (k=3)：x=e₂，提升为 (w²e₂,we₂,e₂)。两例 P(z)=diag((z−2)²,1)，指定阶数3。</text>
+</g>
+</svg>
