@@ -256,32 +256,32 @@
     {
       "id": "error-free-products-and-compensated-horner",
       "file": "49_error_free_products_and_compensated_horner.md",
-      "title": "第四十九章　无误差乘积分解与补偿 Horner"
+      "title": "第四十九章　无误差乘积分解与补偿 Horner 法"
     },
     {
       "id": "horner-dynamic-error-and-rounding-certificates",
       "file": "50_horner_dynamic_error_and_rounding_certificates.md",
-      "title": "第五十章　Horner 的运行时证书：什么时候可以确认舍入"
+      "title": "第五十章　Horner 动态误差界与舍入认证"
     },
     {
       "id": "complex-step-differentiation-and-roundoff-models",
       "file": "51_complex_step_differentiation_and_roundoff_models.md",
-      "title": "第五十一章　复步长求导与分量舍入误差"
+      "title": "第五十一章　复步长求导及分量舍入误差"
     },
     {
       "id": "cauchy-coefficient-sampling-aliasing-and-radius",
       "file": "52_cauchy_coefficient_sampling_aliasing_and_radius.md",
-      "title": "第五十二章　圆周取样提取 Taylor 系数与混叠界"
+      "title": "第五十二章　圆周采样、Taylor 系数与混叠误差"
     },
     {
       "id": "clenshaw-evaluation-and-chebyshev-residuals",
       "file": "53_clenshaw_evaluation_and_chebyshev_residuals.md",
-      "title": "第五十三章　Clenshaw 递推与 Chebyshev 系数残差"
+      "title": "第五十三章　Clenshaw 递推与 Chebyshev 残差表示"
     },
     {
       "id": "reinsch-near-endpoint-recursions-and-error-filters",
       "file": "54_reinsch_near_endpoint_recursions_and_error_filters.md",
-      "title": "第五十四章　Reinsch 的端点递推与残差过滤"
+      "title": "第五十四章　Reinsch 端点递推与残差抑制"
     },
     {
       "id": "convex-quadrature-midpoint-trapezoid-and-slope-certificates",
