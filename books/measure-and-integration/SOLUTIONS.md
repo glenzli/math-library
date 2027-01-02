@@ -8515,7 +8515,7 @@ $$
 \sum_{j>R}p_j^2=O(t).
 $$
 
-对任意非负整数 $q$，将 $j=R+\ell$ 代入，用 $p_j\le e^{b-tj}$，得到 $\sum_{j>R}(tj)^q p_j\le e^{b-tR}\sum_{\ell\ge1}(tR+t\ell)^q e^{-t\ell}$。其中 $e^{b-tR}=O(t)$、$tR=O(1+\log(1/t))$，且每个固定 $i$ 有 $t\sum_{\ell\ge1}(t\ell)^i e^{-t\ell}=O(1)$，由 Riemann 和的统一指数尾界可得。因此该和为 $O((1+\log(1/t))^q)$。特别 $q=0,1$ 分别给 $\mathbb E K_>=O(1)$、$\mathbb E X_>=O(t^{-1}(1+\log(1/t)))$。两者非负，Markov 不等式给 $\mathbb P(t^{1/2}K_>>\varepsilon)=O(t^{1/2}/\varepsilon)$、$\mathbb P(t^{3/2}X_>>\varepsilon)=O(t^{1/2}(1+\log(1/t))/\varepsilon)$，均趋零且对紧参数一致。
+对任意非负整数 $q$，将 $j=R+\ell$ 代入，用 $p_j\le e^{b-tj}$，得到 $\sum_{j>R}(tj)^q p_j\le e^{b-tR}\sum_{\ell\ge1}(tR+t\ell)^q e^{-t\ell}$。其中 $e^{b-tR}=O(t)$、$tR=O(1+\log(1/t))$，且每个固定 $i$ 有 $t\sum_{\ell\ge1}(t\ell)^i e^{-t\ell}=O(1)$，由 Riemann 和的统一指数尾界可得。因此该和为 $O((1+\log(1/t))^q)$。对固定正整数 $q$，把 $(tX_>)^q$ 的有限截断展开按下标相等关系分组，每组大小 $d_i$，$\sum_i d_i=q$；独立 Bernoulli 的幂仍为自身，所以每种分组期望和至多 $\prod_i\sum_{j>R}(tj)^{d_i}p_j=O((1+\log(1/t))^q)$。分组数仅依赖 $q$，单调收敛给 $\mathbb E X_>^q=O(t^{-q}(1+\log(1/t))^q)$；去掉 $tj$ 权同理有 $\mathbb E K_>^q=O(1)$。特别 $q=0,1$ 的加权占据和分别给 $\mathbb E K_>=O(1)$、$\mathbb E X_>=O(t^{-1}(1+\log(1/t)))$。两者非负，Markov 不等式给 $\mathbb P(t^{1/2}K_>>\varepsilon)=O(t^{1/2}/\varepsilon)$、$\mathbb P(t^{3/2}X_>>\varepsilon)=O(t^{1/2}(1+\log(1/t))/\varepsilon)$，均趋零且对紧参数一致。
 
 </div>
 
@@ -8549,7 +8549,7 @@ $$
 
 <div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
 
-仅固定能量时 $t=\sqrt{C(0)/n}$、$b=0$，目标与均值之差 $O(1)$。在解答2特征函数上取部件数方向为零，低频 $|\varphi|\le1/L_t$ 时界为 $e^{-cL_t^3\varphi^2}$，高频则为 $e^{-cL_t}$。进行 $\varphi=t^{3/2}w$ 缩放，一维中心极限方差为 $2C(0)$，低频有统一 Gaussian 包络，高频积分至多 $2\pi t^{-3/2}e^{-cL_t}$；反演得主体一维局部极限，完整乘积同样成立。于是条件尾部密度 $\mathbb P(X_\le=n-X_>)/\mathbb P(X=n)$ 分母与 $t^{3/2}/\sqrt{4\pi C(0)}$ 相对趋一，分子全整数一致有界为 $O(t^{3/2})$，而中心差 $t^{3/2}(n-X_>-\mathbb E X_\le)$ 依概率趋零。与解答3一样由有界密度依概率趋一推出全变差趋零。固定能量条件下，Gibbs 权重为 $e^{bK-tn}/Z(t,b)$；仅在 $b=0$ 时无需另固定部件数即可使所有合法集合等概率。
+仅固定能量时 $t=\sqrt{C(0)/n}$、$b=0$，目标与均值之差 $O(1)$。在解答2特征函数上取部件数方向为零，低频 $|\varphi|\le1/L_t$ 时界为 $e^{-cL_t^3\varphi^2}$，高频则为 $e^{-cL_t}$。进行 $\varphi=t^{3/2}w$ 缩放，一维中心极限方差为 $2C(0)$，低频有统一 Gaussian 包络，高频积分至多 $2\pi t^{-3/2}e^{-cL_t}$；反演得主体一维局部极限，完整乘积同样成立。于是条件尾部密度 $\mathbb P(X_\le=n-X_>)/\mathbb P(X=n)$ 分母与 $t^{3/2}/\sqrt{4\pi C(0)}$ 相对趋一，分子全整数一致有界为 $O(t^{3/2})$，而中心差 $t^{3/2}(n-X_>-\mathbb E X_\le)$ 依概率趋零。与解答3一样由有界密度依概率趋一推出全变差趋零。固定能量条件下，Gibbs 权重为 $e^{bK-tn}/Z(t,b)$；当固定能量允许不同部件数（例如 $n\ge3$）时，仅在 $b=0$ 时无需另固定部件数即可使所有合法集合等概率。
 
 </div>
 
