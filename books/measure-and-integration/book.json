@@ -256,7 +256,7 @@
     {
       "id": "banach-indicatrix-and-level-crossing-variation",
       "file": "49_banach_indicatrix_and_level_crossing_variation.md",
-      "title": "第四十九章　Banach 层数公式：数穿过的高度就能求总变差"
+      "title": "第四十九章　Banach 层数公式与连续函数的总变差"
     },
     {
       "id": "weighted-area-formula-and-banach-zarecki",
@@ -266,12 +266,12 @@
     {
       "id": "stieltjes-product-rules-and-common-jumps",
       "file": "51_stieltjes_product_rules_and_common_jumps.md",
-      "title": "第五十一章　Stieltjes 乘积法则：两个跳跃同时发生时怎样记账"
+      "title": "第五十一章　Stieltjes 乘积法则与共同跳跃"
     },
     {
       "id": "bounded-variation-chain-rule-and-diffuse-parts",
       "file": "52_bounded_variation_chain_rule_and_diffuse_parts.md",
-      "title": "第五十二章　BV 链式法则：连续变化乘导数，跳跃取真实差值"
+      "title": "第五十二章　BV 函数的测度链式法则"
     },
     {
       "id": "henstock-kurzweil-gauges-and-tagged-partitions",
@@ -281,7 +281,7 @@
     {
       "id": "gauge-fundamental-theorem-and-lebesgue-comparison",
       "file": "54_gauge_fundamental_theorem_and_lebesgue_comparison.md",
-      "title": "第五十四章　逐点导数的积分与 Lebesgue 比较"
+      "title": "第五十四章　Henstock–Kurzweil 积分基本定理与 Lebesgue 积分"
     },
     {
       "id": "vitali-interval-selection-and-fine-covering",
