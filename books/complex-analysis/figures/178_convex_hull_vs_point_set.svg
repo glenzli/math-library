@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="355" viewBox="0 0 700 355" role="img" aria-label="Unit disk with inscribed hexagon illustrating distinct distances to a set and its convex hull">
+<title>Unit disk with inscribed hexagon illustrating distinct distances to a set and its convex hull</title>
+<rect width="700" height="355" rx="6" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#203246">
+<text x="190" y="25" text-anchor="middle" font-weight="600">单位圆盘与六个圆周点</text>
+<text x="525" y="25" text-anchor="middle" font-weight="600">两种不同的距离</text>
+<circle cx="190" cy="178" r="132" fill="#f6f9fc" stroke="#64798c" stroke-width="1.8"/>
+<polygon points="322.000000 178.000000 256.000000 63.684647 124.000000 63.684647 58.000000 178.000000 124.000000 292.315353 256.000000 292.315353" fill="#e1eee8" stroke="#16766f" stroke-width="2.2"/><path d="M190.000000 178.000000L304.315353 112.000000" stroke="#9aaaba" stroke-width="1.2" stroke-dasharray="5 4"/><path d="M304.315353 112.000000L322.000000 178.000000" stroke="#365da6" stroke-width="2" stroke-dasharray="6 4"/><path d="M304.315353 112.000000L256.000000 63.684647" stroke="#365da6" stroke-width="1.4" stroke-dasharray="5 4"/><path d="M304.315353 112.000000L289.000000 120.842323" stroke="#b86b37" stroke-width="3.5"/><circle cx="322.000000" cy="178.000000" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="256.000000" cy="63.684647" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="124.000000" cy="63.684647" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="58.000000" cy="178.000000" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="124.000000" cy="292.315353" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="256.000000" cy="292.315353" r="5" fill="#365da6" stroke="#fff" stroke-width="1.3"/><circle cx="304.315353" cy="112.000000" r="5" fill="#b86b37" stroke="#fff" stroke-width="1.3"/><circle cx="289.000000" cy="120.842323" r="4" fill="#16766f" stroke="#fff" stroke-width="1.2"/><text x="190" y="174" text-anchor="middle" fill="#16766f">conv E</text>
+<text x="319" y="112" fill="#b86b37" font-weight="600">a</text>
+<text x="284" y="105" fill="#16766f" font-weight="600">q</text>
+<text x="324" y="197" fill="#365da6" font-weight="600">v₀</text>
+<text x="246" y="54" fill="#365da6" font-weight="600">v₁</text>
+<text x="190" y="335" text-anchor="middle" font-size="14" fill="#556779">圆盘 R、点集 E、凸包 conv E</text>
+<rect x="383" y="60" width="292" height="104" rx="6" fill="#eef5f2"/>
+<path d="M398 82H428" stroke="#b86b37" stroke-width="3.5"/>
+<text x="438" y="88" font-size="15" font-weight="600">到凸包的距离</text>
+<text x="400" y="119" font-size="16">d(a, conv E) = 1 − √3/2</text>
+<text x="400" y="145" font-size="14">垂足 q 在相邻顶点的边中点</text>
+<rect x="383" y="180" width="292" height="104" rx="6" fill="#eef3f9"/>
+<path d="M398 202H428" stroke="#365da6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="438" y="208" font-size="15" font-weight="600">到离散点集的距离</text>
+<text x="400" y="239" font-size="16">d(a, E) = √(2 − √3)</text>
+<text x="400" y="265" font-size="14">最近点为相邻的两个顶点</text>
+<text x="525" y="319" text-anchor="middle" fill="#556779" font-size="14">几何例子，不特指某个动力系统</text>
+</g>
+</svg>
