@@ -134,7 +134,7 @@ $$
 $$
 满足条件的 $Z$ 在 $\mathbb P$ 几乎处处意义下唯一，记作 $\mathbb E[Y\mid\mathcal G]$。
 
-**证明。** 在 $(\Omega,\mathcal G)$ 上取参考测度 $\mathbb P|_\mathcal G$。令 $\nu_+(A)=\int_A Y^+\,\mathrm d\mathbb P$、$\nu_-(A)=\int_A Y^-\,\mathrm d\mathbb P$，分别用 $Y^+=\max(Y,0)$ 与 $Y^-=\max(-Y,0)$ 构造两个有限非负测度。它们都对 $\mathbb P|_\mathcal G$ 绝对连续，因为 $\mathbb P$ 零集上的积分为零。推论 10.7 给出两个 $\mathcal G$ 可测的非负密度 $g_+,g_-$，它们的总积分分别等于 $\nu_+(\Omega),\nu_-(\Omega)$，均有限。对 $\mathcal G$ 可测函数，用限制测度 $\mathbb P|_\mathcal G$ 积分与用原来的 $\mathbb P$ 相同：先核对 $\mathcal G$ 可测简单函数，再取单调极限即可。将它们在合并的 $\mathcal G$ 可测零例外集上置零，可令两者处处有限。于是 $Z=g_+-g_-$ 是 $\mathcal G$ 可测且可积的，两个积分表示相减得到 (10.3)。
+**证明。** 在 $(\Omega,\mathcal G)$ 上取参考测度 $\mathbb P|_\mathcal G$。令 $\nu_+(A)=\int_A Y^+\,\mathrm d\mathbb P$、$\nu_-(A)=\int_A Y^-\,\mathrm d\mathbb P$，分别用 $Y^+=\max(Y,0)$ 与 $Y^-=\max(-Y,0)$ 构造两个有限非负测度。它们都对 $\mathbb P|_\mathcal G$ 绝对连续，因为 $\mathbb P$ 零集上的积分为零。推论 10.7 给出两个 $\mathcal G$ 可测的非负密度 $g_+,g_-$，它们的总积分分别等于 $\nu_+(\Omega),\nu_-(\Omega)$，均有限。对 $\mathcal G$ 可测的非负函数，用限制测度 $\mathbb P|_\mathcal G$ 积分与用原来的 $\mathbb P$ 相同：先核对 $\mathcal G$ 可测非负简单函数，再取单调极限；对实值可积函数，分别对正、负部应用该结论后相减。将它们在合并的 $\mathcal G$ 可测零例外集上置零，可令两者处处有限。于是 $Z=g_+-g_-$ 是 $\mathcal G$ 可测且可积的，两个积分表示相减得到 (10.3)。
 
 若 $Z'$ 也满足条件，则 $\int_A(Z-Z')\,\mathrm d\mathbb P=0$ 对所有 $A\in\mathcal G$ 成立。分别取 $A=\{Z-Z'\ge 1/n\}$ 和 $A=\{Z'-Z\ge 1/n\}$，可知这些集合的概率都为零；取可数并得唯一性。
 
