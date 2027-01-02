@@ -766,32 +766,32 @@
     {
       "id": "periodic-meromorphic-linear-characteristic-rationality",
       "file": "151_periodic_meromorphic_linear_characteristic_rationality.md",
-      "title": "第一百五十一章 周期亚纯函数的线性特征增长与有理分类"
+      "title": "第一百五十一章 周期亚纯函数的线性特征增长与指数有理表示"
     },
     {
       "id": "single-period-floquet-meromorphic-polynomial-difference",
       "file": "152_single_period_floquet_meromorphic_polynomial_difference.md",
-      "title": "第一百五十二章 单周期 Floquet 乘子与多项式强迫差分"
+      "title": "第一百五十二章 单周期 Floquet 函数与多项式非齐次差分方程"
     },
     {
       "id": "double-period-constant-multipliers-sigma-divisor-characteristic",
       "file": "153_double_period_constant_multipliers_sigma_divisor_characteristic.md",
-      "title": "第一百五十三章 双周期常乘子、Sigma 除子重构与特征首项"
+      "title": "第一百五十三章 双周期常乘子函数的除子重构与特征渐近式"
     },
     {
       "id": "higher-theta-automorphy-fourier-dimension",
       "file": "154_higher_theta_automorphy_fourier_dimension.md",
-      "title": "第一百五十四章 高阶 theta 准周期空间的 Fourier 基与零点度数"
+      "title": "第一百五十四章 高阶 theta 准周期空间的 Fourier 基与零点计数"
     },
     {
       "id": "theta-divisor-balance-jet-interpolation",
       "file": "155_theta_divisor_balance_jet_interpolation.md",
-      "title": "第一百五十五章 Theta 零点除子平衡、合流插值与评价秩"
+      "title": "第一百五十五章 Theta 函数的零点除子与 Hermite 插值"
     },
     {
       "id": "theta-projective-maps-degree-two-and-embeddings",
       "file": "156_theta_projective_maps_degree_two_and_embeddings.md",
-      "title": "第一百五十六章 Theta 函数的射影映射、二阶双覆盖与高阶嵌入"
+      "title": "第一百五十六章 Theta 空间的射影映射、二次分歧覆盖与高阶嵌入"
     },
     {
       "id": "theta-degree-three-weierstrass-cubic-chord-law",
