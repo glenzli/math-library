@@ -38,7 +38,7 @@ $$
 
 设两个有限测度 $\mu,\nu$ 定义在 $\sigma(\mathcal A)$ 上，且在 $\mathcal A$ 上相同。令 $\rho=\mu+\nu$，它也是有限测度。下面证明每个 $E\in\sigma(\mathcal A)$ 均可由 $A\in\mathcal A$ 在 $\rho$ 的对称差测度下任意逼近。
 
-将所有满足上述可逼近性的集合记为 $\mathcal C$。它包含原代数，且由对称差在取补与有限并下的三角估计而对这些运算封闭。对可数并 $E=\bigcup_i E_i$，若各个 $E_i\in\mathcal C$，由于 $\rho$ 有限，$\rho(E\setminus\bigcup_{i\le m}E_i)\to0$。先选取项数充分大的有限并，再以其代数近似集合逼近 $E$，故 $\mathcal C$ 也是 $\sigma$ 代数。于是对任何 $E$、任意 $\varepsilon>0$，可取 $A\in\mathcal A$ 使 $\rho(E\triangle A)<\varepsilon$。因此
+将 $\sigma(\mathcal A)$ 中满足上述可逼近性的集合记为 $\mathcal C$。它包含原代数，且由对称差在取补与有限并下的三角估计而对这些运算封闭。对可数并 $E=\bigcup_i E_i$，若各个 $E_i\in\mathcal C$，由于 $\rho$ 有限，$\rho(E\setminus\bigcup_{i\le m}E_i)\to0$。先选取项数充分大的有限并，再以其代数近似集合逼近 $E$，故 $\mathcal C$ 也是 $\sigma$ 代数。于是对任何 $E$、任意 $\varepsilon>0$，可取 $A\in\mathcal A$ 使 $\rho(E\triangle A)<\varepsilon$。因此
 
 $$
 |\mu(E)-\nu(E)|
