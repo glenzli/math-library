@@ -92,7 +92,7 @@ $$
 
 同理在 $D_S$ 上定义 $\eta_S(y)=\zeta(z)$，其中 $(y,z)\in S$。两个输出的差 $m$ 满足 $(0,m)\in S$，借 $(0,0)\in R$ 得 $(0,m)\in S\circ R$，于是 $\zeta(m)=0$。因此该定义也良好且线性。
 
-对 $y\in I_R\cap D_S$，选 $x,z$ 使 $(x,y)\in R,(y,z)\in S$，它们的首尾属于复合关系，故 $\eta_R(y)=\xi(x)=\zeta(z)=\eta_S(y)$。因此 $\eta_0(y_R+y_S)=\eta_R(y_R)+\eta_S(y_S)$ 在 $I_R+D_S$ 上定义良好，因为两种分解的差属于两个子空间的交，而两个泛函在交上相等。将 $\eta_0$ 线性延伸到 $Y$ 得 $\eta$，由构造分别符合 $R^\vee$ 和 $S^\vee$ 的定义条件。故 $(\zeta,\xi)\in R^\vee\circ S^\vee$，反向包含得证。$\square$
+对 $y\in I_R\cap D_S$，选 $x,z$ 使 $(x,y)\in R,(y,z)\in S$，它们的首尾属于复合关系，故 $\eta_R(y)=\xi(x)=\zeta(z)=\eta_S(y)$。因此 $\eta_0(y_R+y_S)=\eta_R(y_R)+\eta_S(y_S)$ 在 $I_R+D_S$ 上定义良好，因为若 $y_R+y_S=y_R'+y_S'$，则 $d=y_R-y_R'=y_S'-y_S\in I_R\cap D_S$，两种取值之差为 $\eta_R(d)-\eta_S(d)=0$。该映射的线性性随之由两泛函的线性性得出。将 $\eta_0$ 线性延伸到 $Y$ 得 $\eta$，由构造分别符合 $R^\vee$ 和 $S^\vee$ 的定义条件。故 $(\zeta,\xi)\in R^\vee\circ S^\vee$，反向包含得证。$\square$
 
 这个证明只使用有限维向量空间中线性泛函可由子空间延伸的基本事实。若改用无限维拓扑向量空间的连续对偶，还需另行检查延伸与连续性条件，上述代数论证不足以直接推出相应结论。
 
