@@ -9956,7 +9956,7 @@ $$
 
 <div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
 
-由 $\beta$-余强单调性有 $\langle Bx-By,x-y\rangle\ge\beta\|Bx-By\|^2\ge0$，故单调；若 $Bx\ne By$，再用 Cauchy–Schwarz 约去 $\|Bx-By\|$ 得 $\|Bx-By\|\le\beta^{-1}\|x-y\|$，零差显然。更一般若 $B$ 单调且 Lipschitz 常数 $L_B<\infty$，取 $\lambda L_B<1$。对任意 $v$，$J_{\lambda A}(v-\lambda Bx)$ 对 $x$ 的 Lipschitz 常数不超过 $\lambda L_B$。Banach 不动点定理给唯一 $x$，满足 $v-\lambda Bx\in x+\lambda Ax$，正是 $v\in x+\lambda(A+B)x$。所以 $I+\lambda(A+B)$ 满射；由于 $A+B$ 单调，第139章 Minty 定理给极大单调性。第173章的静态选择遂可对该和算子使用，而无需假设整个和的预解能直接廉价计算。
+由 $\beta$-余强单调性有 $\langle Bx-By,x-y\rangle\ge\beta\|Bx-By\|^2\ge0$，故单调；若 $Bx\ne By$，再用 Cauchy–Schwarz 约去 $\|Bx-By\|$ 得 $\|Bx-By\|\le\beta^{-1}\|x-y\|$，零差显然。更一般若 $B$ 单调且 Lipschitz 常数 $L_B<\infty$，取 $\lambda L_B<1$。对任意 $v$，$J_{\lambda A}(v-\lambda Bx)$ 对 $x$ 的 Lipschitz 常数不超过 $\lambda L_B$。Banach 不动点定理给唯一 $x$，满足 $v-\lambda Bx\in x+\lambda Ax$，正是 $v\in x+\lambda(A+B)x$。所以 $I+\lambda(A+B)$ 满射；由于 $A+B$ 单调，第139章 Minty 定理给极大单调性。第173章的静态选择遂可对该和算子使用，而无需假设和算子的预解具有低成本显式表达。
 
 </div>
 
@@ -9975,7 +9975,7 @@ $$
 
 <div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
 
-令 $y=T_{\tau_k,\varepsilon_k}x_k$ 并取准确图元素 $w_y\in Ay$，使 $w_y+Bx_k+\varepsilon_k(y-a)+(y-x_k)/\tau_k=0$。从给定残差式减去此关系，$Bx_k$ 在两式中完全相同，故相消：
+令 $y=T_{\tau_k,\varepsilon_k}x_k$ 并取精确更新所对应的图元素 $w_y\in Ay$，使 $w_y+Bx_k+\varepsilon_k(y-a)+(y-x_k)/\tau_k=0$。从给定残差式减去此关系，$Bx_k$ 在两式中完全相同，故抵消：
 
 $$
 r_k=(w_{k+1}-w_y)+(\varepsilon_k+\tau_k^{-1})(x_{k+1}-y).
@@ -9988,26 +9988,26 @@ $$
 \le \rho_k\|x_{k+1}-y\|.
 $$
 
-差为零时直接成立，否则约去范数得到 $\|x_{k+1}-y\|\le\tau_k(1+\tau_k\varepsilon_k)^{-1}\rho_k$。如果前向计算也有误差，必须把它和后向图残差合并成原方程的真实残差才能使用此证书。
+差为零时直接成立，否则约去范数得到 $\|x_{k+1}-y\|\le\tau_k(1+\tau_k\varepsilon_k)^{-1}\rho_k$。如果前向计算也有误差，必须把它和后向图残差合并成原方程的真实残差才能使用该估计。
 
 </div>
 
 <div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
 
-从解答2的收缩及解答3残差界，三角不等式给 $e_{k+1}\le q_ke_k+d_k+\tau_kq_k\rho_k$，其中 $d_k$ 是第173章给和算子路径的参数漂移上界。因 $\tau_k q_k/(1-q_k)=1/\varepsilon_k$，所给三个条件使 $\sum_k(1-q_k)=\infty$、总扰动和收缩比趋零。第174章标量跟踪引理遂给 $e_k\to0$，再加上静态点 $z_{\varepsilon_k}\to P_Za$ 即完整强收敛。若 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$、$0<r<1$ 及步长有正下界且至多 $2\beta$，则
+从解答2的收缩及解答3残差界，三角不等式给 $e_{k+1}\le q_ke_k+d_k+\tau_kq_k\rho_k$，其中 $d_k$ 是第173章给和算子路径的相邻参数点距离的上界。因 $\tau_k q_k/(1-q_k)=1/\varepsilon_k$，所给三个条件使 $\sum_k(1-q_k)=\infty$、总扰动和收缩比趋于零。第174章标量跟踪引理遂给 $e_k\to0$，再加上静态点 $z_{\varepsilon_k}\to P_Za$ 即到指定最近零点的强收敛。若 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$、$0<r<1$ 及步长有正下界且至多 $2\beta$，则
 
 $$
 1-q_k\ge\frac{\tau_{\min}\varepsilon_0}{1+2\beta\varepsilon_0}(k+1)^{-r},\qquad
 d_k\le Dr/(k+1).
 $$
 
-故累计收缩发散、漂移比 $O((k+1)^{r-1})\to0$，$\rho_k=o(\varepsilon_k)$ 足够。若 $\rho_k=O((k+1)^{-1})$，总扰动为 $O((k+1)^{-1})$，由第174章的归纳上界得动态跟踪率 $O((k+1)^{r-1})$。在和算子的局部静态误差界下，静态偏差为 $O((k+1)^{-r/2})$，平衡两指数得 $r=2/3$、总上界 $O(k^{-1/3})$。若零点唯一，静态为 $O((k+1)^{-r})$，平衡得 $r=1/2$、总上界 $O(k^{-1/2})$。
+故收缩量级数发散、漂移比 $O((k+1)^{r-1})\to0$，$\rho_k=o(\varepsilon_k)$ 足够。若 $\rho_k=O((k+1)^{-1})$，总扰动为 $O((k+1)^{-1})$，由第174章的归纳上界得动态跟踪收敛率 $O((k+1)^{r-1})$。在和算子的局部静态误差界下，静态偏差为 $O((k+1)^{-r/2})$，平衡两指数得 $r=2/3$、总上界 $O(k^{-1/3})$。若零点唯一，静态为 $O((k+1)^{-r})$，平衡得 $r=1/2$、总上界 $O(k^{-1/2})$。
 
 </div>
 
 <div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
 
-取 $A=N_C,B=\nabla g$，若 $g$ 凸且梯度余强单调，当 $0\in N_Cx+\nabla g(x)$ 时等价于凸一阶最优条件 $g(y)\ge g(x)$（$y\in C$）；逆向由最优点的方向微分得到法锥包含。所以 $Z$ 是极小点集。利用 $J_{\eta N_C}=P_C$，公式变成投影 $(x_k-\tau_k\nabla g(x_k)+\tau_k\varepsilon_k a)/(1+\tau_k\varepsilon_k)$。二维例中 $A=0$、$B(x)=(\lambda x_1,0)$，有 $\langle Bx-By,x-y\rangle=\lambda(x_1-y_1)^2=\lambda^{-1}\|Bx-By\|^2$，故 $\beta=1/\lambda$。静态两坐标分别解 $(\lambda+\varepsilon)z_1=\varepsilon a_1$、$\varepsilon z_2=\varepsilon a_2$，于是 $z_\varepsilon=(\varepsilon a_1/(\lambda+\varepsilon),a_2)$。实际第二坐标满足 $x_{k+1,2}-a_2=q_k(x_{k,2}-a_2)$，若 $\sum(1-q_k)=\infty$，连乘趋0。故选中 $a_2$ 而非保留初始第二坐标，体现对非唯一极小点集合的选择作用。
+取 $A=N_C,B=\nabla g$，若 $g$ 凸且梯度余强单调，当 $0\in N_Cx+\nabla g(x)$ 时等价于凸一阶最优条件 $g(y)\ge g(x)$（$y\in C$）；逆向由最优点的方向微分得到法锥包含。所以 $Z$ 是极小点集。利用 $J_{\eta N_C}=P_C$，公式变成投影 $(x_k-\tau_k\nabla g(x_k)+\tau_k\varepsilon_k a)/(1+\tau_k\varepsilon_k)$。二维例中 $A=0$、$B(x)=(\lambda x_1,0)$，有 $\langle Bx-By,x-y\rangle=\lambda(x_1-y_1)^2=\lambda^{-1}\|Bx-By\|^2$，故 $\beta=1/\lambda$。静态两坐标分别解 $(\lambda+\varepsilon)z_1=\varepsilon a_1$、$\varepsilon z_2=\varepsilon a_2$，于是 $z_\varepsilon=(\varepsilon a_1/(\lambda+\varepsilon),a_2)$。实际第二坐标满足 $x_{k+1,2}-a_2=q_k(x_{k,2}-a_2)$，若 $\sum(1-q_k)=\infty$，乘积趋于零。故选中 $a_2$ 而非保留初始第二坐标，体现对非唯一极小点集合的选择作用。
 
 </div>
 
@@ -10061,13 +10061,13 @@ D\frac{|\varepsilon_{k+1}-\varepsilon_k|}{\max(\varepsilon_{k+1},\varepsilon_k)}
 +\frac{(1+\tau_k L)\tau_k}{1+\tau_k\varepsilon_k}\rho_k.
 $$
 
-其形式正是标量跟踪引理的递推，只需验证收缩量累计和总扰动相对收缩量趋零。
+其形式正是标量跟踪引理的递推，只需验证收缩量的累积和总扰动相对收缩量趋于零。
 
 </div>
 
 <div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
 
-在 $\tau_k\in[\tau_{\min},\tau_{\max}]$、$\tau_{\max}L<1$、$\varepsilon_k=\varepsilon_0(k+1)^{-r}$ 时，$c_k\ge c_0=1-\tau_{\max}^2L^2>0$、$d_k=2\tau_k\varepsilon_k\ge2\tau_{\min}\varepsilon_k$、$c_k+d_k\le1+2\tau_{\max}\varepsilon_0$。故 $1-q_k=m_k/(1+\sqrt{1-m_k})\ge m_k/2\ge c_0\tau_{\min}\varepsilon_k/(1+2\tau_{\max}\varepsilon_0)$。$0<r<1$ 时累计发散；相邻参数相对差由中值估计不超过 $r/(k+1)$，与收缩之比为 $O((k+1)^{r-1})\to0$。残差位置上界为 $O(\rho_k)$，故 $\rho_k=o(\varepsilon_k)$ 情形其收缩比例也趋0。由跟踪引理及静态路径选择知 $x_k\to P_Za$。精确第一步与静态点的差由其预解非扩张性不超过 $(1+\tau_kL)e_k/(1+\tau_k\varepsilon_k)\to0$；实际第一步误差由解答3亦趋0，故 $\widehat y_k\to P_Za$。若 $\rho_k=O((k+1)^{-1})$，总扰动 $O((k+1)^{-1})$，收缩至少 $c(k+1)^{-r}$，第174章归纳法给 $e_k=O((k+1)^{r-1})$；同一估计给第一步点到静态点的距离阶。再加静态局部误差界的 $O((k+1)^{-r/2})$ 或唯一零点时 $O((k+1)^{-r})$，分别用 $r=2/3$ 或 $1/2$ 平衡，即 $O(k^{-1/3})$ 或 $O(k^{-1/2})$。
+在 $\tau_k\in[\tau_{\min},\tau_{\max}]$、$\tau_{\max}L<1$、$\varepsilon_k=\varepsilon_0(k+1)^{-r}$ 时，$c_k\ge c_0=1-\tau_{\max}^2L^2>0$、$d_k=2\tau_k\varepsilon_k\ge2\tau_{\min}\varepsilon_k$、$c_k+d_k\le1+2\tau_{\max}\varepsilon_0$。故 $1-q_k=m_k/(1+\sqrt{1-m_k})\ge m_k/2\ge c_0\tau_{\min}\varepsilon_k/(1+2\tau_{\max}\varepsilon_0)$。$0<r<1$ 时对应级数发散；相邻参数相对差由中值估计不超过 $r/(k+1)$，与收缩之比为 $O((k+1)^{r-1})\to0$。残差位置上界为 $O(\rho_k)$，故 $\rho_k=o(\varepsilon_k)$ 情形其收缩比例也趋于零。由跟踪引理及静态路径选择知 $x_k\to P_Za$。精确第一步与静态点的差由其预解非扩张性不超过 $(1+\tau_kL)e_k/(1+\tau_k\varepsilon_k)\to0$；实际第一步误差由解答3亦趋于零，故 $\widehat y_k\to P_Za$。若 $\rho_k=O((k+1)^{-1})$，总扰动 $O((k+1)^{-1})$，收缩至少 $c(k+1)^{-r}$，第174章归纳法给 $e_k=O((k+1)^{r-1})$；同一估计给第一步点到静态点的距离阶。再加静态局部误差界的 $O((k+1)^{-r/2})$ 或唯一零点时 $O((k+1)^{-r})$，分别用 $r=2/3$ 或 $1/2$ 平衡，即 $O(k^{-1/3})$ 或 $O(k^{-1/2})$。
 
 </div>
 
@@ -10082,7 +10082,7 @@ $$
 <div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
 
 由预解定义，乘回 $1+\tau\varepsilon$ 后得
-$x_k-2\tau Bx_k+\tau Bx_{k-1}+\tau\varepsilon a-(1+\tau\varepsilon)x_{k+1}\in\tau A x_{k+1}$。移项并除以 $\tau$，即 $(x_k-x_{k+1})/\tau-2Bx_k+Bx_{k-1}\in A x_{k+1}+\varepsilon(x_{k+1}-a)=A_\varepsilon x_{k+1}$。新点在 $A$ 的定义域，因为预解值具有相应图元素。初始化计算 $Bx_{-1},Bx_0$，每步保存当前前向值，下一步只需计算新的 $Bx_{k+1}$，无需在第二个校正位置额外评价。若 $x_k=x_{k-1}=z$ 且 $-Bz\in A_\varepsilon z$，则把 $x_{k+1}=z$ 代入图关系即满足，由预解唯一性此更新确为 $z$。只给 $x_k=z$ 而旧位置不同一般不能确保更新仍在 $z$。
+$x_k-2\tau Bx_k+\tau Bx_{k-1}+\tau\varepsilon a-(1+\tau\varepsilon)x_{k+1}\in\tau A x_{k+1}$。移项并除以 $\tau$，即 $(x_k-x_{k+1})/\tau-2Bx_k+Bx_{k-1}\in A x_{k+1}+\varepsilon(x_{k+1}-a)=A_\varepsilon x_{k+1}$。新点在 $A$ 的定义域，因为预解值具有相应图元素。初始化计算 $Bx_{-1},Bx_0$，每步保存当前前向算子的取值，下一步只需计算新的 $Bx_{k+1}$，无需在第二个校正位置额外求值。若 $x_k=x_{k-1}=z$ 且 $-Bz\in A_\varepsilon z$，则把 $x_{k+1}=z$ 代入图关系即满足，由预解唯一性此更新确为 $z$。只给 $x_k=z$ 而旧位置不同一般不能确保更新仍在 $z$。
 
 </div>
 
@@ -10125,7 +10125,7 @@ $$
 
 <div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
 
-在 $\varepsilon=0$ 下，对任意 $z\in Z$，解答3说明 $\mathcal H_k(z)$ 非增且非负，所以有极限；求和得 $\sum_{k\ge0}\|d_{k+1}\|^2\le\mathcal H_0(z)/\nu$。故 $d_k\to0,b_k\to0$ 且 $x_k$ 有界。由解答1的图关系加上 $Bx_{k+1}$，得到 $-d_{k+1}/\tau+b_{k+1}-b_k\in(A+B)x_{k+1}$，该元素范数趋0。任取弱聚点 $u$，因 $d_{k+1}\to0$，相应后继位置也弱趋 $u$。将上述图元素与任意固定 $(y,w)\in\operatorname{gra}(A+B)$ 比较，传极限强趋零元素和有界弱趋位置，得到 $\langle-w,u-y\rangle\ge0$，极大单调性说明 $(u,0)$ 在图中，即 $u\in Z$。又 $\mathcal H_k(z)-\|x_k-z\|^2$ 由 $d_k,b_k\to0$ 和有界性趋零，故每个 $z\in Z$ 的距离平方有极限。若弱聚点有 $u,v$ 两个，将两个距离平方作差，沿两子列其极限分别为 $-\|u-v\|^2,+\|u-v\|^2$，但全序列差有极限，于是 $u=v$。有界序列的任意子列均可进一步弱收敛，唯一弱聚点保证全序列弱收敛到它。未引入锚定强单调项的一般情形不据此宣称强收敛。
+在 $\varepsilon=0$ 下，对任意 $z\in Z$，解答3说明 $\mathcal H_k(z)$ 非增且非负，所以有极限；求和得 $\sum_{k\ge0}\|d_{k+1}\|^2\le\mathcal H_0(z)/\nu$。故 $d_k\to0,b_k\to0$ 且 $x_k$ 有界。由解答1的图关系加上 $Bx_{k+1}$，得到 $-d_{k+1}/\tau+b_{k+1}-b_k\in(A+B)x_{k+1}$，该元素范数趋于零。任取弱聚点 $u$，因 $d_{k+1}\to0$，相应后继位置也弱收敛于 $u$。将上述图元素与任意固定 $(y,w)\in\operatorname{gra}(A+B)$ 比较，传极限强收敛至零的图元素和有界弱收敛的位置序列，得到 $\langle-w,u-y\rangle\ge0$，极大单调性说明 $(u,0)$ 在图中，即 $u\in Z$。又 $\mathcal H_k(z)-\|x_k-z\|^2$ 由 $d_k,b_k\to0$ 和有界性趋于零，故每个 $z\in Z$ 的距离平方有极限。若弱聚点有 $u,v$ 两个，将两个距离平方作差，沿两子列其极限分别为 $-\|u-v\|^2,+\|u-v\|^2$，但整个序列的差有极限，于是 $u=v$。有界序列的任意子列均可进一步弱收敛，唯一弱聚点保证整个序列弱收敛到它。未引入锚定强单调项的一般情形不据此宣称强收敛。
 
 </div>
 
@@ -10139,30 +10139,30 @@ $$
 
 <div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
 
-记 $d=u-v,b=Bu-Bv$、$t=\tau L$。平方完成得
+记 $d=u-v,b=Bu-Bv$、$t=\tau L$。配方得
 
 $$
 \Phi_z(u,v)^2=\|u-z-\tau b\|^2+g(u,v),\qquad g(u,v)=\tfrac12\|d\|^2-\tau^2\|b\|^2 .
 $$
 
-由于 $g\ge c\|d\|^2$，$c=1/2-t^2>0$，其平方根存在。故 $\Phi_z$ 是乘积向量 $(u-z-\tau b,\sqrt g)$ 的范数。固定 $u,v$ 仅改变 $z$，该向量差范数恰为 $\|z-z'\|$，由反三角不等式给1-Lipschitz 界。对于固定旧位置 $v$，令 $d'=u'-v,b'=Bu'-Bv$，利用 $\|b-b'\|\le L\|u-u'\|$、$\|b\|+\|b'\|\le L(\|d\|+\|d'\|)$ 及两次平方差的范数估计，得
-$|g(u,v)-g(u',v)|\le(\frac12+t^2)(\|d\|+\|d'\|)\|u-u'\|$。若两位移全零，平方根差为0；否则除以两个平方根之和，其下界为 $\sqrt c(\|d\|+\|d'\|)$，得到平方根差至多 $(\frac12+t^2)\|u-u'\|/\sqrt c$。第一分量的差至多 $(1+t)\|u-u'\|$，于是对乘积向量作反三角不等式得到 $C_t=\sqrt{(1+t)^2+(\frac12+t^2)^2/c}$ 的位置变动界。
+由于 $g\ge c\|d\|^2$，$c=1/2-t^2>0$，其平方根存在。故 $\Phi_z$ 是乘积向量 $(u-z-\tau b,\sqrt g)$ 的范数。固定 $u,v$ 仅改变 $z$，该向量差范数恰为 $\|z-z'\|$，由逆三角不等式给1-Lipschitz 界。对于固定旧位置 $v$，令 $d'=u'-v,b'=Bu'-Bv$，利用 $\|b-b'\|\le L\|u-u'\|$、$\|b\|+\|b'\|\le L(\|d\|+\|d'\|)$ 及两次平方差的范数估计，得
+$|g(u,v)-g(u',v)|\le(\frac12+t^2)(\|d\|+\|d'\|)\|u-u'\|$。若两位移全零，平方根差为0；否则除以两个平方根之和，其下界为 $\sqrt c(\|d\|+\|d'\|)$，得到平方根差至多 $(\frac12+t^2)\|u-u'\|/\sqrt c$。第一分量的差至多 $(1+t)\|u-u'\|$，于是对乘积向量作逆三角不等式得到 $C_t=\sqrt{(1+t)^2+(\frac12+t^2)^2/c}$ 的位置变动界。
 
 </div>
 
 <div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
 
 精确预解 $y_k$ 的图方程和实际 $x_{k+1}$ 的方程输入一致。当 $w_y\in Ay_k$ 为精确图元素，相减给
-$r_k=w_{k+1}-w_y+(\varepsilon_k+1/\tau)(x_{k+1}-y_k)$。同差向量取内积，单调性给 $\langle r_k,x_{k+1}-y_k\rangle\ge(\varepsilon_k+1/\tau)\|x_{k+1}-y_k\|^2$。由范数界和 Cauchy–Schwarz，位置误差至多 $\tau\rho_k/(1+\tau\varepsilon_k)$。令 $z_k=z_{\varepsilon_k}$，$E_k=\Phi_{z_k}(x_k,x_{k-1})$。第177章固定当步参数的收缩给 $\Phi_{z_k}(y_k,x_k)\le q_{\varepsilon_k} E_k$。再按解答1先改新位置、后改目标，得 $E_{k+1}\le q_{\varepsilon_k}E_k+C_t\tau\rho_k/(1+\tau\varepsilon_k)+\|z_{k+1}-z_k\|$。最后用第173章的静态比较 $\|z_{k+1}-z_k\|\le D_0|\varepsilon_{k+1}-\varepsilon_k|/\max(\varepsilon_{k+1},\varepsilon_k)$，即所求递推。固定步长确保所有历史误差都用同一个 $\Phi$，未擅自改变其系数。
+$r_k=w_{k+1}-w_y+(\varepsilon_k+1/\tau)(x_{k+1}-y_k)$。同差向量取内积，由单调性得 $\langle r_k,x_{k+1}-y_k\rangle\ge(\varepsilon_k+1/\tau)\|x_{k+1}-y_k\|^2$。由范数界和 Cauchy–Schwarz，位置误差至多 $\tau\rho_k/(1+\tau\varepsilon_k)$。令 $z_k=z_{\varepsilon_k}$，$E_k=\Phi_{z_k}(x_k,x_{k-1})$。第177章固定当前参数的收缩给 $\Phi_{z_k}(y_k,x_k)\le q_{\varepsilon_k} E_k$。再按解答1先改新位置、后改目标，得 $E_{k+1}\le q_{\varepsilon_k}E_k+C_t\tau\rho_k/(1+\tau\varepsilon_k)+\|z_{k+1}-z_k\|$。最后用第173章的静态比较 $\|z_{k+1}-z_k\|\le D_0|\varepsilon_{k+1}-\varepsilon_k|/\max(\varepsilon_{k+1},\varepsilon_k)$，即所求递推。固定步长确保所有历史误差都用同一个 $\Phi$，未擅自改变其系数。
 
 </div>
 
 <div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
 
 取 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$，$0<r<1$。设 $\gamma_\varepsilon=\min(2\tau\varepsilon/(1+t),\nu/(\frac12+t))$，则在 $0<\varepsilon\le\varepsilon_0$，可取 $c_0=\min(2\tau/(1+t),\nu/((\frac12+t)\varepsilon_0))>0$ 使 $\gamma_\varepsilon\ge c_0\varepsilon$。它亦有统一上界。由 $q_\varepsilon=(1+\gamma_\varepsilon)^{-1/2}$，有
-$1-q_\varepsilon=\gamma_\varepsilon/[\sqrt{1+\gamma_\varepsilon}(1+\sqrt{1+\gamma_\varepsilon})]\ge c_1\varepsilon$，故累计收缩发散。参数相对差 $1-(1+1/(k+1))^{-r}\le r/(k+1)$，所以静态漂移 $O((k+1)^{-1})=o(\varepsilon_k)$；求解误差 $\rho_k=o(\varepsilon_k)$ 使总扰动与收缩比趋零。于是第174章标量引理给 $E_k\to0$，由第177章能量下界得 $x_k-z_k\to0$；再用第173章 $z_k\to P_Za$ 的强选择，得 $x_k$ 强趋该点。
+$1-q_\varepsilon=\gamma_\varepsilon/[\sqrt{1+\gamma_\varepsilon}(1+\sqrt{1+\gamma_\varepsilon})]\ge c_1\varepsilon$，故收缩量级数发散。参数相对差 $1-(1+1/(k+1))^{-r}\le r/(k+1)$，所以静态漂移 $O((k+1)^{-1})=o(\varepsilon_k)$；求解误差 $\rho_k=o(\varepsilon_k)$ 使总扰动与收缩比趋于零。于是第174章标量引理给 $E_k\to0$，由第177章能量下界得 $x_k-z_k\to0$；再用第173章 $z_k\to P_Za$ 的强选择，得 $x_k$ 强收敛于该点。
 
-若 $\rho_k=O((k+1)^{-1})$，递推从充分晚时可写作 $E_{k+1}\le[1-c_2(k+1)^{-r}]E_k+C/(k+1)$。比较序列 $U_k=M(k+1)^{r-1}$ 满足 $U_k-U_{k+1}\le (1-r)M(k+1)^{r-2}$。其每步收缩项 $c_2(k+1)^{-r}U_k=c_2M/(k+1)$，选择 $M$ 足够大使 $c_2M>C$，再选足够晚的起点使 $U_k-U_{k+1}$ 由 $(c_2M-C)/(k+1)$ 控制。扩大 $M$ 还可使初始比较成立。故归纳 $E_k\le U_k$，即 $O((k+1)^{r-1})$。这里 $r<1$ 正是让比较序列本身的相邻下降比收缩项更小的条件。
+若 $\rho_k=O((k+1)^{-1})$，递推从当指标充分大时可写作 $E_{k+1}\le[1-c_2(k+1)^{-r}]E_k+C/(k+1)$。比较序列 $U_k=M(k+1)^{r-1}$ 满足 $U_k-U_{k+1}\le (1-r)M(k+1)^{r-2}$。其每步收缩项 $c_2(k+1)^{-r}U_k=c_2M/(k+1)$，选择 $M$ 足够大使 $c_2M>C$，再选足够充分大的起始指标使 $U_k-U_{k+1}$ 由 $(c_2M-C)/(k+1)$ 控制。扩大 $M$ 还可使初始比较成立。故归纳 $E_k\le U_k$，即 $O((k+1)^{r-1})$。这里 $r<1$ 正是让比较序列本身的相邻下降比收缩项更小的条件。
 
 </div>
 
@@ -10175,7 +10175,7 @@ w_{k+1}+Bx_{k+1}
 =r_k-d_{k+1}/\tau+b_{k+1}-b_k-\varepsilon_k(x_{k+1}-a).
 $$
 
-因为 $w_{k+1}\in A x_{k+1}$，这是原和算子的真实图元素。取范数并用 $\|b_j\|\le L\|d_j\|$ 得上界 $\rho_k+(1/\tau+L)\|d_{k+1}\|+L\|d_k\|+\varepsilon_k\|x_{k+1}-a\|$。在解答3日程下，历史误差控制相邻位置差趋零，实际位置强收敛因而有界，加上 $\rho_k=o(\varepsilon_k)$，此图残差趋零。若静态局部误差界成立，第173章给 $\|z_k-z_*\|=O(\sqrt{\varepsilon_k})$，而历史位置误差为 $O((k+1)^{r-1})$（假设 $\rho_k=O((k+1)^{-1})$）。总误差通过三角不等式为 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$。所保证的慢幂次是 $\min(1-r,r/2)$，其中一项下降、一项增加，最大值在 $1-r=r/2$ 即 $r=2/3$，得 $O((k+1)^{-1/3})$；这只是两个给定上界的平衡，并未排除额外结构带来更快收敛。
+因为 $w_{k+1}\in A x_{k+1}$，这是原和算子的真实图元素。取范数并应用 $\|b_j\|\le L\|d_j\|$ 得上界 $\rho_k+(1/\tau+L)\|d_{k+1}\|+L\|d_k\|+\varepsilon_k\|x_{k+1}-a\|$。在解答3参数序列下，历史误差控制相邻位置差趋于零，实际位置强收敛因而有界，加上 $\rho_k=o(\varepsilon_k)$，此图残差趋于零。若静态局部误差界成立，第173章给 $\|z_k-z_*\|=O(\sqrt{\varepsilon_k})$，而历史位置误差为 $O((k+1)^{r-1})$（假设 $\rho_k=O((k+1)^{-1})$）。总误差通过三角不等式为 $O((k+1)^{-(1-r)}+(k+1)^{-r/2})$。所保证的慢幂次是 $\min(1-r,r/2)$，其中一项下降、一项增加，最大值在 $1-r=r/2$ 即 $r=2/3$，得 $O((k+1)^{-1/3})$；这只是两个给定上界的平衡，并未排除额外结构带来更快收敛。
 
 </div>
 
@@ -10188,7 +10188,7 @@ z_1=\frac{\varepsilon^2-2\varepsilon}{1+\varepsilon^2},\qquad
 z_2=\frac{-2\varepsilon^2-\varepsilon}{1+\varepsilon^2}.
 $$
 
-两分子平方和为 $5\varepsilon^2(1+\varepsilon^2)$，所以到最近零点的距离恰为 $\sqrt5\,\varepsilon/\sqrt{1+\varepsilon^2}$。取 $\varepsilon_k=\varepsilon_0(k+1)^{-1/2}$、固定 $\tau\in(0,1/2)$、$\rho_k=O((k+1)^{-1})$，由解答3历史跟踪误差 $E_k=O((k+1)^{-1/2})$，故位置到静态点的距离同阶。静态距离亦为 $O(\varepsilon_k)=O((k+1)^{-1/2})$，三角不等式给到最近零点的实际位置距离同阶。这里更快的静态率来自具体旋转结构，而非一般极大单调算子的无条件率。
+两分子平方和为 $5\varepsilon^2(1+\varepsilon^2)$，所以到最近零点的距离恰为 $\sqrt5\,\varepsilon/\sqrt{1+\varepsilon^2}$。取 $\varepsilon_k=\varepsilon_0(k+1)^{-1/2}$、固定 $\tau\in(0,1/2)$、$\rho_k=O((k+1)^{-1})$，由解答3历史跟踪误差 $E_k=O((k+1)^{-1/2})$，故位置到静态点的距离同阶。静态距离亦为 $O(\varepsilon_k)=O((k+1)^{-1/2})$，三角不等式给到最近零点的实际位置距离同阶。这里更快的静态收敛率来自具体旋转结构，而非一般极大单调算子的无条件收敛率。
 
 </div>
 
@@ -10211,7 +10211,7 @@ $$
 +\alpha(1+\alpha)\|d_k\|^2.
 $$
 
-展开速度平方后，把右侧同类项合并，得
+展开位移范数平方后，把右侧同类项合并，得
 
 $$
 \phi_{k+1}\le(1+\alpha)\phi_k-\alpha\phi_{k-1}
@@ -10219,7 +10219,7 @@ $$
 2\alpha\langle d_{k+1},d_k\rangle.
 $$
 
-最后用 $2\langle d_{k+1},d_k\rangle\le\|d_{k+1}\|^2+\|d_k\|^2$，得到历史速度递推 $\phi_{k+1}\le(1+\alpha)\phi_k-\alpha\phi_{k-1}+2\alpha\|d_k\|^2-(1-\alpha)\|d_{k+1}\|^2$。上述只用图单调性和预解存在，未对 $A$ 的图斜率或单值性作任何要求。
+最后用 $2\langle d_{k+1},d_k\rangle\le\|d_{k+1}\|^2+\|d_k\|^2$，得到历史速度递推 $\phi_{k+1}\le(1+\alpha)\phi_k-\alpha\phi_{k-1}+2\alpha\|d_k\|^2-(1-\alpha)\|d_{k+1}\|^2$。上述只用图单调性和预解存在，未对 $A$ 的算子图的 Lipschitz 性或单值性作任何要求。
 
 </div>
 
@@ -10246,11 +10246,11 @@ $$
 
 <div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
 
-第二题给有界位置、$d_k\to0$ 及每个 $z\in Z$ 对应的能量极限 $E_k(z)\to\ell_z$。于是 $\phi_k-\alpha\phi_{k-1}=\ell_z+o(1)$。令 $\widetilde\phi_k=\phi_k-\ell_z/(1-\alpha)$，则 $\widetilde\phi_k=\alpha\widetilde\phi_{k-1}+o(1)$。给任意 $\eta>0$，充分晚时扰动绝对值不超过 $(1-\alpha)\eta$，展开几何和得 $\limsup|\widetilde\phi_k|\le\eta$；令 $\eta\downarrow0$，距离平方具有极限。
+第二题给有界位置、$d_k\to0$ 及每个 $z\in Z$ 对应的能量极限 $E_k(z)\to\ell_z$。于是 $\phi_k-\alpha\phi_{k-1}=\ell_z+o(1)$。令 $\widetilde\phi_k=\phi_k-\ell_z/(1-\alpha)$，则 $\widetilde\phi_k=\alpha\widetilde\phi_{k-1}+o(1)$。给任意 $\eta>0$，当指标充分大时扰动绝对值不超过 $(1-\alpha)\eta$，展开几何和得 $\limsup|\widetilde\phi_k|\le\eta$；令 $\eta\downarrow0$，距离平方具有极限。
 
-位置有界，每个子列都有进一步弱收敛子列。对其中 $x_{k_j}\rightharpoonup p$，对应 $w_{k_j}\to0$。对任意图点 $(u,v)$，$\langle w_{k_j}-v,x_{k_j}-u\rangle\ge0$；因位置有界且图元素强趋零，极限为 $\langle-v,p-u\rangle\ge0$，由极大单调性 $0\in Ap$。
+位置有界，每个子列都有进一步弱收敛子列。对其中 $x_{k_j}\rightharpoonup p$，对应 $w_{k_j}\to0$。对任意图点 $(u,v)$，$\langle w_{k_j}-v,x_{k_j}-u\rangle\ge0$；因位置有界且图元素强收敛于零，极限为 $\langle-v,p-u\rangle\ge0$，由极大单调性 $0\in Ap$。
 
-若另有弱聚点 $q\in Z$，则 $\phi_k(p)-\phi_k(q)=2\langle x_k,q-p\rangle+\|p\|^2-\|q\|^2$ 已有极限。沿趋 $p$ 和趋 $q$ 的弱子列分别取极限，两值之差为 $2\|q-p\|^2$，所以 $q=p$。若全序列不弱收敛到 $p$，存在连续线性泛函及子列，其泛函值离目标值有固定正距离；该子列再抽取弱收敛子列必趋 $p$，矛盾。这证明全序列弱收敛，距离平方存在极限用来排除多个零点聚点，而图闭性用来确定聚点确为零点。
+若另有弱聚点 $q\in Z$，则 $\phi_k(p)-\phi_k(q)=2\langle x_k,q-p\rangle+\|p\|^2-\|q\|^2$ 已有极限。沿趋 $p$ 和趋 $q$ 的弱子列分别取极限，两值之差为 $2\|q-p\|^2$，所以 $q=p$。若全序列不弱收敛到 $p$，存在连续线性泛函及子列，其泛函值离目标值有固定正距离；该子列再抽取弱收敛子列必趋 $p$，矛盾。这证明整个序列弱收敛，距离平方存在极限用来排除多个零点聚点，而图闭性用来确定聚点确为零点。
 
 </div>
 
@@ -10298,14 +10298,14 @@ $$
 
 <div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
 
-设 $A_\varepsilon=A+\varepsilon(I-a)$，它由单调性加上 $\varepsilon I$ 成为 $\varepsilon$-强单调关系。准确更新 $\widehat x=J_{\tau A_\varepsilon}y$ 等价于 $(y-\widehat x)/\tau-\varepsilon(\widehat x-a)\in A\widehat x$，移项即可得正文带参数的显式预解。实际点需有 $u\in Ax$，并定义 $r=u+\varepsilon(x-a)+(x-y)/\tau$，$\|r\|\le\rho$。由两图点 $(x,r+(y-x)/\tau)$ 与 $(\widehat x,(y-\widehat x)/\tau)$ 属于 $A_\varepsilon$，强单调性给
+设 $A_\varepsilon=A+\varepsilon(I-a)$，它由单调性加上 $\varepsilon I$ 成为 $\varepsilon$-强单调关系。精确更新 $\widehat x=J_{\tau A_\varepsilon}y$ 等价于 $(y-\widehat x)/\tau-\varepsilon(\widehat x-a)\in A\widehat x$，移项即可得正文带参数的显式预解。实际候选点须具有 $u\in Ax$，并定义 $r=u+\varepsilon(x-a)+(x-y)/\tau$，$\|r\|\le\rho$。由两图点 $(x,r+(y-x)/\tau)$ 与 $(\widehat x,(y-\widehat x)/\tau)$ 属于 $A_\varepsilon$，由强单调性得
 
 $$
 \langle r-(x-\widehat x)/\tau,x-\widehat x\rangle
 \ge\varepsilon\|x-\widehat x\|^2 .
 $$
 
-移项并用 Cauchy–Schwarz，若距离非零，可除以距离得到 $\|x-\widehat x\|\le\tau\rho/(1+\tau\varepsilon)$，零距离也成立。该证书必须含真实图元素 $u\in Ax$；例如单纯相邻内层迭代变化很小，未经额外证明并不保证上述图残差小，故不能直接替代 $\rho$。
+移项并用 Cauchy–Schwarz，若距离非零，可除以距离得到 $\|x-\widehat x\|\le\tau\rho/(1+\tau\varepsilon)$，零距离也成立。该估计必须基于真实图元素 $u\in Ax$；例如单纯相邻内层迭代变化很小，未经额外证明并不保证上述图残差小，故不能直接替代 $\rho$。
 
 </div>
 
@@ -10333,20 +10333,20 @@ F_{k+1}\le q_kF_k+
 +\sqrt{1-\alpha}D\frac{|\varepsilon_{k+1}-\varepsilon_k|}{\max(\varepsilon_{k+1},\varepsilon_k)} .
 $$
 
-记两附加项之和为 $b_k$。因为 $\varepsilon_k\to0$，晚时 $\gamma_k=2\tau\varepsilon_k/(1+\alpha)$；$1-q_k=\gamma_k/[\sqrt{1+\gamma_k}(1+\sqrt{1+\gamma_k})]$，因此有固定正的常数上下界乘 $\varepsilon_k$。条件 $\sum\varepsilon_k=\infty$ 给 $\sum(1-q_k)=\infty$，两相对误差条件给 $b_k/(1-q_k)\to0$。任取 $\eta>0$，充分晚时递推变为 $F_{k+1}\le q_k F_k+(1-q_k)\eta$，故 $(F_{k+1}-\eta)_+\le q_k(F_k-\eta)_+$。累计乘积趋零，得到 $\limsup F_k\le\eta$，所以 $F_k\to0$。历史范数下界给 $\|x_k-z_{\varepsilon_k}\|\le F_k/\sqrt{1-3\alpha}$；静态路径强趋 $P_Za$，于是 $x_k$ 也强趋 $P_Za$。
+记两附加项之和为 $b_k$。因为 $\varepsilon_k\to0$，在充分大的指标处 $\gamma_k=2\tau\varepsilon_k/(1+\alpha)$；$1-q_k=\gamma_k/[\sqrt{1+\gamma_k}(1+\sqrt{1+\gamma_k})]$，因此有固定正的常数上下界乘 $\varepsilon_k$。条件 $\sum\varepsilon_k=\infty$ 给 $\sum(1-q_k)=\infty$，两相对误差条件给 $b_k/(1-q_k)\to0$。任取 $\eta>0$，当指标充分大时递推变为 $F_{k+1}\le q_k F_k+(1-q_k)\eta$，故 $(F_{k+1}-\eta)_+\le q_k(F_k-\eta)_+$。连乘积趋于零，得到 $\limsup F_k\le\eta$，所以 $F_k\to0$。历史范数下界给 $\|x_k-z_{\varepsilon_k}\|\le F_k/\sqrt{1-3\alpha}$；静态路径强收敛于 $P_Za$，于是 $x_k$ 也强收敛于 $P_Za$。
 
 </div>
 
 <div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
 
-对 $\varepsilon_k=c(k+1)^{-p}$，$0<p<1$，由 $(1+s)^{-p}\ge1-ps$ 对 $s\ge0$ 得相邻参数比值变化不超过 $p/(k+1)$；同时正则强度和发散。若 $\rho_k=O((k+1)^{-1})$，跟踪递推对晚 $k$ 有 $F_{k+1}\le(1-C(k+1)^{-p})F_k+b/(k+1)$，取 $C>0,b>0$ 且 $1-C(k+1)^{-p}\ge0$。令 $s=1-p$，比较 $G_k=M(k+1)^{-s}$，由切线下界 $G_{k+1}\ge G_k-Ms(k+1)^{-s-1}$。又
+对 $\varepsilon_k=c(k+1)^{-p}$，$0<p<1$，由 $(1+s)^{-p}\ge1-ps$ 对 $s\ge0$ 得相邻参数比值变化不超过 $p/(k+1)$；同时正则化强度和发散。若 $\rho_k=O((k+1)^{-1})$，跟踪递推对充分大的 $k$ 有 $F_{k+1}\le(1-C(k+1)^{-p})F_k+b/(k+1)$，取 $C>0,b>0$ 且 $1-C(k+1)^{-p}\ge0$。令 $s=1-p$，比较 $G_k=M(k+1)^{-s}$，由切线下界 $G_{k+1}\ge G_k-Ms(k+1)^{-s-1}$。又
 
 $$
 (1-C(k+1)^{-p})G_k+b/(k+1)
 =G_k-(CM-b)/(k+1).
 $$
 
-在充分晚时 $Ms(k+1)^{-s}\le MC/2$，取 $M\ge2b/C$ 且覆盖起始比较点，右侧不超过 $G_{k+1}$，归纳即 $F_k=O((k+1)^{-(1-p)})$。静态误差 $O(\varepsilon_k^\beta)$ 与跟踪误差相加，给绝对误差 $O((k+1)^{-p\beta}+(k+1)^{-(1-p)})$。前一指数随 $p$ 增大，后一随 $p$ 减小，故保证的较小指数在两者相等即 $p=1/(1+\beta)$ 时最大，值为 $\beta/(1+\beta)$。
+在当指标充分大时 $Ms(k+1)^{-s}\le MC/2$，取 $M\ge2b/C$ 且覆盖起始比较点，右侧不超过 $G_{k+1}$，归纳即 $F_k=O((k+1)^{-(1-p)})$。静态误差 $O(\varepsilon_k^\beta)$ 与跟踪误差相加，给绝对误差 $O((k+1)^{-p\beta}+(k+1)^{-(1-p)})$。前一指数随 $p$ 增大，后一随 $p$ 减小，故保证的较小指数在两者相等即 $p=1/(1+\beta)$ 时最大，值为 $\beta/(1+\beta)$。
 
 同时 $u_{k+1}=r_{k+1}+(\alpha d_k-d_{k+1})/\tau-\varepsilon_k(x_{k+1}-a)\in Ax_{k+1}$，历史下界给 $d_k=O((k+1)^{-s})$，位置有界，且 $r_{k+1}=O((k+1)^{-1})$，所以 $\|u_{k+1}\|=O((k+1)^{-s}+(k+1)^{-p})$。这是实际可核对的原图元素范数，无需用未知最优点计算。
 
@@ -10370,6 +10370,6 @@ x_{k+1,2}&=\frac{(1+\alpha)x_{k,2}-\alpha x_{k-1,2}+\tau\varepsilon_k a_2}{1+\ta
 \end{aligned}
 $$
 
-没有正则项时第二坐标仅按惯性推进；例如两个初始第二坐标相等时它恒定，不必等于 $a_2$。正则项提供把平坦方向移动到锚点的收缩。取 $\beta=1$，$p=1/2$，且 $\rho_k=O((k+1)^{-1})$（准确求解为0），上一题给跟踪误差 $O((k+1)^{-1/2})$ 与静态偏差同阶，因此绝对位置误差为 $O((k+1)^{-1/2})$；原图元素范数也是 $O((k+1)^{-1/2})$。这里还可直接验证 $\|Ax_{k+1}\|=\lambda|x_{k+1,1}|\le\lambda\|x_{k+1}-z_*\|$。
+没有正则项时第二坐标仅按惯性推进；例如两个初始第二坐标相等时它恒定，不必等于 $a_2$。正则项提供把平坦方向移动到锚点的收缩。取 $\beta=1$，$p=1/2$，且 $\rho_k=O((k+1)^{-1})$（精确求解为0），上一题给跟踪误差 $O((k+1)^{-1/2})$ 与静态偏差同阶，因此绝对位置误差为 $O((k+1)^{-1/2})$；原图元素范数也是 $O((k+1)^{-1/2})$。这里还可直接验证 $\|Ax_{k+1}\|=\lambda|x_{k+1,1}|\le\lambda\|x_{k+1}-z_*\|$。
 
 </div>
