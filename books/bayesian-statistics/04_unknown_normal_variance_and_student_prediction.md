@@ -4,7 +4,7 @@
 
 方差首先改变读数的条件分布，也改变我们对均值的把握。本章先从第二章的 Gamma 积分出发，选择能同时更新这两项的先验。然后把未知方差真正积掉，看看为什么未来读数不再是简单地把一个方差估计值代入正态分布。
 
-## 4.1 方差放在分母，先看它的倒数
+## 4.1 精度参数与 Gamma 先验
 
 **定义 4.1（逆 Gamma 分布）。** 设 $\alpha,\beta>0$。若 $1/V$ 按第二章的形状、率约定服从 $\operatorname{Gamma}(\alpha,\beta)$，则记 $V\sim\operatorname{InvGamma}(\alpha,\beta)$。以 $\lambda=1/v$ 换元，Jacobian 的绝对值为 $v^{-2}$，得到 $V$ 在 $(0,\infty)$ 上的密度
 $$
@@ -25,7 +25,7 @@ $$
 
 **定义 4.2（正态–逆 Gamma 先验）。** 记 $M$ 为总体均值，$V$ 为单次读数的方差。取 $m_0\in\mathbb R$、$\kappa_0,\alpha_0,\beta_0>0$，先让 $V\sim\operatorname{InvGamma}(\alpha_0,\beta_0)$，再在给定 $V=v$ 时令 $M\sim\mathcal N(m_0,v/\kappa_0)$。本章把这样得到的联合分布记为 $\operatorname{NIG}(m_0,\kappa_0,\alpha_0,\beta_0)$。条件方差会随 $v$ 改变，所以 $M$ 与 $V$ 并不独立：给定较大的 $v$ 时，$M$ 的条件先验也更分散。这是本章所选的先验，不是未知方差时的必然要求。$\kappa_0$ 是固定的相对权重，不是一次读数的精度；给定 $v$ 时均值的先验精度是 $\kappa_0/v$。
 
-## 4.2 样本平均与组内散布各管什么
+## 4.2 样本均值与组内离差
 
 **命题 4.3（共轭更新及边际密度）。** 设 $(M,V)$ 有定义 4.2 的先验。给定 $(M,V)=(t,v)$ 时，$X_1,\ldots,X_n$ 独立且都为 $\mathcal N(t,v)$。对 $n\ge1$，记 $\overline x=n^{-1}\sum_i x_i$、$S_x=\sum_i(x_i-\overline x)^2$。给定 $X=x$，$(M,V)$ 的后验为 $\operatorname{NIG}(m_{\mathrm p},\kappa_{\mathrm p},\alpha_{\mathrm p},\beta_{\mathrm p})$，其中
 $$
@@ -69,7 +69,7 @@ $$
 
 已知 $v$ 时，组内散布 $S_x$ 不影响关于 $t$ 的归一化；未知 $v$ 时，它仍在指数 $e^{-S_x/(2v)}$ 里，不能消掉。式 (4.3) 还显示，如果样本均值与先验中心差得远，联合模型也可能把一部分差异归给较大的方差，而不是把这份差异全部判给均值。
 
-## 4.3 混合之后，正态尾部怎样变厚
+## 4.3 Student 后验及预测分布
 
 **定义 4.4（Student 分布的尺度）。** 对 $\nu>0$、位置 $m\in\mathbb R$ 与尺度平方 $\xi^2>0$，本章用 $\operatorname{Student}_\nu(m,\xi^2)$ 表示密度
 $$

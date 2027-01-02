@@ -15,142 +15,142 @@
     },
     {
       "id": "random-lines-and-buffon-counts",
-      "title": "第一章　先选直线窗口，再数 Buffon 针的交点",
+      "title": "第一章　随机直线测度与 Buffon 针交点计数",
       "file": "01_random_lines_and_buffon_counts.md"
     },
     {
       "id": "bertrand-chords-and-length-biased-lines",
-      "title": "第二章　同一个圆，为什么能有四种随机弦",
+      "title": "第二章　Bertrand 随机弦的四种抽样模型",
       "file": "02_bertrand_chords_and_length_biased_lines.md"
     },
     {
       "id": "projection-width-and-mean-chord",
       "file": "03_projection_width_and_mean_chord.md",
-      "title": "第三章　同一批随机截线，怎样同时读出宽度和面积"
+      "title": "第三章　凸体投影宽度、周长与平均弦长"
     },
     {
       "id": "covariogram-and-chord-length-tails",
       "file": "04_covariogram_and_chord_length_tails.md",
-      "title": "第四章　把凸体平移一段，为什么能量出弦长分布"
+      "title": "第四章　凸体协变图与弦长尾分布"
     },
     {
       "id": "random-circle-gaps-and-polygon-size",
       "file": "05_random_circle_gaps_and_polygon_size.md",
-      "title": "第五章　在圆周上随机点几下，得到的多边形有多大"
+      "title": "第五章　随机圆周间距与内接多边形的面积和周长"
     },
     {
       "id": "random-hulls-and-wendel-probability",
       "file": "06_random_hulls_and_wendel_probability.md",
-      "title": "第六章　需要多少随机方向，原点才通常被围在里面"
+      "title": "第六章　随机方向凸包的原点包含概率：Wendel 公式"
     },
     {
       "id": "exponential-circle-spacings-and-covering-limits",
       "file": "07_exponential_circle_spacings_and_covering_limits.md",
-      "title": "第七章　圆周上最大的空弧，为什么多一个对数"
+      "title": "第七章　指数间距表示、最大圆周间距与覆盖极限"
     },
     {
       "id": "random-inscribed-polygon-deficit-fluctuations",
       "file": "08_random_inscribed_polygon_deficit_fluctuations.md",
-      "title": "第八章　随机内接多边形的面积与周长，为何一起波动"
+      "title": "第八章　随机内接多边形的面积与周长亏损的联合波动"
     },
     {
       "id": "planar-poisson-neighbours-and-radial-arrivals",
       "file": "09_planar_poisson_neighbours_and_radial_arrivals.md",
-      "title": "第九章　把圆的面积当时钟，最近的随机点何时出现"
+      "title": "第九章　平面 Poisson 点过程的近邻距离与径向到达"
     },
     {
       "id": "poisson-disk-coverage-covariance-and-area-clt",
       "file": "10_poisson_disk_coverage_covariance_and_area_clt.md",
-      "title": "第十章　随机圆盘盖住一块地，比例怎样稳定下来"
+      "title": "第十章　Poisson 圆盘覆盖的协方差、方差与极限律"
     },
     {
       "id": "random-hull-holdout-and-efron-identity",
       "file": "11_random_hull_holdout_and_efron_identity.md",
-      "title": "第十一章　再扔进一个随机点，为什么只数凸包顶点就够了"
+      "title": "第十一章　随机凸包的留出法与 Efron 恒等式"
     },
     {
       "id": "disk-hull-missing-area-and-vertex-order",
       "file": "12_disk_hull_missing_area_and_vertex_order.md",
-      "title": "第十二章　点撒在整个圆盘内，凸包漏掉的面积降得有多快"
+      "title": "第十二章　圆盘随机凸包的未覆盖面积与顶点数阶"
     },
     {
       "id": "poisson-voronoi-palm-cells-and-area-bias",
       "file": "13_poisson_voronoi_palm_cells_and_area_bias.md",
-      "title": "第十三章　随机挑一个地盘，和看脚下的地盘，是同一回事吗"
+      "title": "第十三章　Poisson–Voronoi 单元的 Palm 分布与面积偏倚"
     },
     {
       "id": "poisson-line-tessellation-and-zero-cell",
       "file": "14_poisson_line_tessellation_and_zero_cell.md",
-      "title": "第十四章　随机直线把平面切开，脚下的一格有多大"
+      "title": "第十四章　Poisson 直线镶嵌与零单元的分布"
     },
     {
       "id": "finite-gaussian-zero-counts-from-coarea",
       "file": "15_finite_gaussian_zero_counts_from_coarea.md",
-      "title": "第十五章　高斯曲线穿过零线多少次，怎样从转向速度读出"
+      "title": "第十五章　有限高斯和的零点计数与共面积公式"
     },
     {
       "id": "kostlan-and-kac-real-zero-scales",
       "file": "16_kostlan_and_kac_real_zero_scales.md",
-      "title": "第十六章　同样是随机实多项式，实根为何能从对数变成平方根"
+      "title": "第十六章　Kostlan 与 Kac 随机多项式的实零点密度及增长阶"
     },
     {
       "id": "two-point-rice-from-separated-level-counts",
       "file": "17_two_point_rice_from_separated_level_counts.md",
-      "title": "第十七章　数成对出现的零点：二点 Rice 公式"
+      "title": "第十七章　零点对的二点 Rice 公式"
     },
     {
       "id": "stationary-gaussian-zero-pair-repulsion",
       "file": "18_stationary_gaussian_zero_pair_repulsion.md",
-      "title": "第十八章　两个零点隔得很近时，为什么成对密度是线性的"
+      "title": "第十八章　平稳高斯过程零点的二点密度与线性排斥"
     },
     {
       "id": "gaussian-sign-geometry-and-grid-crossings",
-      "title": "第十九章　只看一串正负号，能数准连续曲线的穿零次数吗",
+      "title": "第十九章　高斯符号相关与网格零点计数",
       "file": "19_gaussian_sign_geometry_and_grid_crossings.md"
     },
     {
       "id": "gaussian-orthant-comparison-and-persistence",
-      "title": "第二十章　相关越强，高斯曲线越可能一直留在零线上方吗",
+      "title": "第二十章　高斯同向矩形比较与持留概率",
       "file": "20_gaussian_orthant_comparison_and_persistence.md"
     },
     {
       "id": "planar-gaussian-critical-points-and-kac-rice",
       "file": "21_planar_gaussian_critical_points_and_kac_rice.md",
-      "title": "第二十一章　高斯地形上的峰、谷和鞍，各有多少"
+      "title": "第二十一章　平面高斯场临界点的 Kac–Rice 公式"
     },
     {
       "id": "excursion-euler-characteristic-on-flat-torus",
       "file": "22_excursion_euler_characteristic_on_flat_torus.md",
-      "title": "第二十二章　水位上升以后，岛屿和孔洞的平均差怎样算"
+      "title": "第二十二章　平坦环面高斯场超阈集的 Euler 示性数"
     },
     {
       "id": "gaussian-level-length-by-conditioned-coarea",
       "file": "23_gaussian_level_length_by_conditioned_coarea.md",
-      "title": "第二十三章　一条等高线有多长，为什么不能只看高度的概率密度"
+      "title": "第二十三章　固定高斯水平集长度的条件共面积公式"
     },
     {
       "id": "spherical-harmonic-level-length-and-great-circle-crofton",
       "file": "24_spherical_harmonic_level_length_and_great_circle_crofton.md",
-      "title": "第二十四章　随机球谐函数的零线，能不能只数大圆上的交点"
+      "title": "第二十四章　球谐函数零水平集长度与大圆 Crofton 公式"
     },
     {
       "id": "spherical-harmonic-excursion-euler-characteristic",
       "file": "25_spherical_harmonic_excursion_euler_characteristic.md",
-      "title": "第二十五章　球面的弯曲在超阈集合里留下哪一项"
+      "title": "第二十五章　球谐超阈集的 Euler 示性数与球面曲率"
     },
     {
       "id": "spherical-harmonic-critical-counts-and-heights",
       "file": "26_spherical_harmonic_critical_counts_and_heights.md",
-      "title": "第二十六章　球面上的峰、谷、鞍各有多少，它们出现在哪些高度"
+      "title": "第二十六章　球谐函数临界点的种类计数与高度分布"
     },
     {
       "id": "uniform-point-pair-distances-and-boundary-correction",
-      "title": "第二十七章　独立撒下两个点，它们相距很近的概率由什么决定",
+      "title": "第二十七章　均匀随机点对的距离分布与边界修正",
       "file": "27_uniform_point_pair_distances_and_boundary_correction.md"
     },
     {
       "id": "pair-selected-chords-and-beta-separation",
-      "title": "第二十八章　穿过两个随机内点的直线，为什么格外偏爱长弦",
+      "title": "第二十八章　随机点对诱导的弦长偏倚与相对间距 Beta 分布",
       "file": "28_pair_selected_chords_and_beta_separation.md"
     },
     {
@@ -166,142 +166,142 @@
     {
       "id": "gaussian-simplex-volumes-and-chi-products",
       "file": "31_gaussian_simplex_volumes_and_chi_products.md",
-      "title": "第三十一章　高斯单纯形的体积为什么是一串独立长度的积"
+      "title": "第三十一章　高斯单纯形的体积与独立卡分布乘积"
     },
     {
       "id": "log-gaussian-simplex-volume-and-fluctuations",
       "file": "32_log_gaussian_simplex_volume_and_fluctuations.md",
-      "title": "第三十二章　高斯单纯形体积取对数后，为什么只波动到对数尺度"
+      "title": "第三十二章　高斯单纯形对数体积的方差与极限分布"
     },
     {
       "id": "central-hyperplane-chambers-and-cell-bias",
       "file": "33_central_hyperplane_chambers_and_cell_bias.md",
-      "title": "第三十三章　随机超平面切出格子以后，从名单选和从球面选一样吗"
+      "title": "第三十三章　球面中心超平面排列与单元面积偏倚"
     },
     {
       "id": "spherical-zero-cell-angles-and-asymptotics",
       "file": "34_spherical_zero_cell_angles_and_asymptotics.md",
-      "title": "第三十四章　脚下那格通常有多大，为什么平面上恰好多出一个 Beta 参数"
+      "title": "第三十四章　球面零单元面积的渐近式与平面 Beta 分布"
     },
     {
       "id": "gaussian-faces-and-conic-intrinsic-volumes",
       "file": "35_gaussian_faces_and_conic_intrinsic_volumes.md",
-      "title": "第三十五章　把高斯点投到一只锥上，最后会落在哪一维的面"
+      "title": "第三十五章　高斯凸锥投影的面维数与锥内在体积"
     },
     {
       "id": "statistical-dimension-and-face-dimension-variance",
       "file": "36_statistical_dimension_and_face_dimension_variance.md",
-      "title": "第三十六章　不必真是子空间，也能用高斯投影量出一个平均维数"
+      "title": "第三十六章　凸锥统计维数与随机投影面维数的方差"
     },
     {
       "id": "spherical-cap-measures-and-short-chords",
-      "title": "第三十七章　单位球面上一只小球冠，面积怎样区分弧长和弦长",
+      "title": "第三十七章　球冠测度、短弧与短弦的渐近展开",
       "file": "37_spherical_cap_measures_and_short_chords.md"
     },
     {
       "id": "spherical-closest-pairs-and-poisson-forest-bounds",
-      "title": "第三十八章　从整把随机点里挑出最近的一对，为什么距离尺度会变",
+      "title": "第三十八章　球面随机最近点对与 Poisson 极限",
       "file": "38_spherical_closest_pairs_and_poisson_forest_bounds.md"
     },
     {
       "id": "spherical-random-covering-radius-and-empty-caps",
       "file": "39_spherical_random_covering_radius_and_empty_caps.md",
-      "title": "第三十九章　整张单位球面最大的空帽，为什么比固定中心的最近距离多出一个对数"
+      "title": "第三十九章　球面随机覆盖半径与最大空球冠"
     },
     {
       "id": "manifold-random-coverings-density-minimum-and-deterministic-nets",
       "file": "40_manifold_random_coverings_density_minimum_and_deterministic_nets.md",
-      "title": "第四十章　撒点密度不均匀时，最大的几何空洞究竟由哪里决定"
+      "title": "第四十章　紧黎曼流形随机覆盖半径与密度下界"
     },
     {
       "id": "manifold-nearest-neighbor-beta-gamma-limits",
       "file": "41_manifold_nearest_neighbor_beta_gamma_limits.md",
-      "title": "第四十一章　从一个指定位置寻找第几个近邻，为什么出现 Beta 与 Gamma 两种分布"
+      "title": "第四十一章　流形上的固定中心近邻距离：Beta 律与 Gamma 极限"
     },
     {
       "id": "random-quantization-distortion-covariance-and-strong-limit",
       "file": "42_random_quantization_distortion_covariance_and_strong_limit.md",
-      "title": "第四十二章　用同一批随机样本逼近所有位置，平均最近距离是否也有确定常数"
+      "title": "第四十二章　随机量化误差的积分矩、协方差与强收敛"
     },
     {
       "id": "random-subspace-projection-beta-covariance-and-entries",
       "file": "43_random_subspace_projection_beta_covariance_and_entries.md",
-      "title": "第四十三章　将固定向量投到随机子空间，为什么保留的长度比例具有 Beta 分布"
+      "title": "第四十三章　随机子空间投影的 Beta 分布及协方差"
     },
     {
       "id": "gaussian-random-projections-chi-square-concentration-and-jl",
       "file": "44_gaussian_random_projections_chi_square_concentration_and_jl.md",
-      "title": "第四十四章　为什么只需对数级个随机坐标，就能同时近似整批点之间的距离"
+      "title": "第四十四章　高斯随机投影的卡方集中与 Johnson–Lindenstrauss 型保距估计"
     },
     {
       "id": "gaussian-softmax-comparison-and-sudakov-width",
       "file": "45_gaussian_softmax_comparison_and_sudakov_width.md",
-      "title": "第四十五章　比较一组相关高斯读数时，为什么只看两两增量的方差就能限制最大值"
+      "title": "第四十五章　高斯增量的最大值比较与 Sudakov 高斯宽度下界"
     },
     {
       "id": "gaussian-width-chaining-and-dudley-entropy-integral",
       "file": "46_gaussian_width_chaining_and_dudley_entropy_integral.md",
-      "title": "第四十六章　一组几何点为何不能只数一次覆盖球，用每个尺度的增量怎样控制高斯宽度"
+      "title": "第四十六章　高斯宽度的多尺度链式估计与 Dudley 熵积分"
     },
     {
       "id": "gaussian-semigroup-entropy-and-herbst-concentration",
       "file": "47_gaussian_semigroup_entropy_and_herbst_concentration.md",
-      "title": "第四十七章　一组高斯读数经过非线性计算，为什么还可能很稳定"
+      "title": "第四十七章　高斯半群、熵不等式与 Herbst 集中"
     },
     {
       "id": "gaussian-width-fluctuations-and-spectral-norm",
       "file": "48_gaussian_width_fluctuations_and_spectral_norm.md",
-      "title": "第四十八章　方向越多，最大高斯读数的波动也一定越大吗"
+      "title": "第四十八章　高斯宽度的波动与随机矩阵算子范数"
     },
     {
       "id": "circle-geometric-graph-gaps-and-exact-connectivity",
       "file": "49_circle_geometric_graph_gaps_and_exact_connectivity.md",
-      "title": "第四十九章　圆周上断了一处，为什么图还可能是连通的"
+      "title": "第四十九章　圆周随机几何图的间距与精确连通概率"
     },
     {
       "id": "circle-interval-connectivity-poisson-window",
       "file": "50_circle_interval_connectivity_poisson_window.md",
-      "title": "第五十章　同样是长空档门槛，圆周和区间的连通概率差多少"
+      "title": "第五十章　圆周与区间随机几何图的 Poisson 连通临界窗口"
     },
     {
       "id": "renyi-parking-expectation-and-coverage-constant",
       "file": "51_renyi_parking_expectation_and_coverage_constant.md",
-      "title": "第五十一章　乱停的小车塞满一条长街，平均还会空出多少"
+      "title": "第五十一章　连续 Rényi 随机停车模型与覆盖常数"
     },
     {
       "id": "lattice-dimer-parking-empty-intervals",
       "file": "52_lattice_dimer_parking_empty_intervals.md",
-      "title": "第五十二章　换成格点停车，连续的空隙递推变成了什么"
+      "title": "第五十二章　格点二聚体停车与空区间演化"
     },
     {
       "id": "uniform-pareto-maxima-and-two-dimensional-records",
       "file": "53_uniform_pareto_maxima_and_two_dimensional_records.md",
-      "title": "第五十三章　多个指标都想更大，随机样本里有多少点无法被全面超越"
+      "title": "第五十三章　均匀样本的 Pareto 极大点与二维纪录"
     },
     {
       "id": "pareto-uncovered-volume-and-deletion-variance",
       "file": "54_pareto_uncovered_volume_and_deletion_variance.md",
-      "title": "第五十四章　前沿覆盖了多少空间，怎样量化尚未覆盖的体积"
+      "title": "第五十四章　Pareto 支配区域的未覆盖体积与删一方差界"
     },
     {
       "id": "planar-random-walk-hulls-and-spitzer-widom-perimeter",
       "file": "55_planar_random_walk_hulls_and_spitzer_widom_perimeter.md",
-      "title": "第五十五章　走过的路围成多长的边界：随机游走凸包的周长"
+      "title": "第五十五章　平面随机游走凸包的 Spitzer–Widom 周长公式"
     },
     {
       "id": "brownian-path-and-bridge-convex-hull-area",
       "file": "56_brownian_path_and_bridge_convex_hull_area.md",
-      "title": "第五十六章　布朗路径与布朗桥围起的区域有多大"
+      "title": "第五十六章　平面布朗运动与布朗桥凸包的面积和周长"
     },
     {
       "id": "random-inscribed-polygons-and-cubic-spacing-deficits",
       "file": "57_random_inscribed_polygons_and_cubic_spacing_deficits.md",
-      "title": "第五十七章　圆周上随机取点，内接多边形的周长和面积还有多少误差"
+      "title": "第五十七章　随机圆周内接多边形的面积与周长三次间距亏损"
     },
     {
       "id": "inscribed-polygon-fifth-spacing-and-two-scale-fluctuations",
       "file": "58_inscribed_polygon_fifth_spacing_and_two_scale_fluctuations.md",
-      "title": "第五十八章　同时测量圆的周长和面积，怎样分离被掩盖的第二个误差尺度"
+      "title": "第五十八章　内接多边形五次间距亏损与双尺度联合波动"
     },
     {
       "id": "solutions",

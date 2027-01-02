@@ -1,15 +1,15 @@
 # 度量比较几何
 
-本书从具体例子进入度量比较几何，逐步建立定义与基本结论。
+本书从度量树的距离比较出发，逐步建立 Gromov 双曲性、CAT(0) 与 CAT(1) 空间的基本理论，并研究边界、重心、凸性与投影、度量梯度流及最优运输。
 
 当前版本为扩写中的阶段稿。
 
 ## 正文
 
 1. [三脚树上的中点平方距离比较](01_introduction_to_metric_comparison_geometry.md)
-2. [四点距离如何识别树状几何](02_metric_four_point.md)
-3. [在有限度量树上何时存在自然的最近点](03_projection_to_tree_subsets.md)
-4. [树上的三个点为何只有一个共同交汇点](04_median_and_four_point_tree.md)
+2. [度量树的四点条件](02_metric_four_point.md)
+3. [有限度量树闭连通子集的最近点投影](03_projection_to_tree_subsets.md)
+4. [有限实树的三点中值与加权距离最小化](04_median_and_four_point_tree.md)
 5. [树上三角形的中心](05_metric_tree_triangle_centers.md)
 
 6. [Gromov 积、四点误差与有限树近似](06_gromov_products_and_finite_tree_approximation.md)
@@ -18,65 +18,65 @@
 8. [Gromov 序列边界与视觉度量](08_gromov_sequence_boundary_and_visual_metrics.md)
 9. [测地射线、同向判定与边界紧性](09_geodesic_rays_and_boundary_compactness.md)
 
-10. [Morse 稳定性：近似最短路不能长期远离最短路](10_morse_stability_of_quasigeodesics.md)
-11. [拟等距与无穷远：把方向可靠地搬到另一个空间](11_quasi_isometries_and_visual_boundary.md)
-12. [只比较一次中点的平方距离，能管住整个三角形吗](12_cat_zero_midpoint_comparison_and_projections.md)
-13. [没有向量加法，还能如何取平均](13_cat_zero_barycenters_jensen_and_transport.md)
-14. [从一个点出发没有向量可减，怎么量两条路的夹角](14_alexandrov_angles_and_first_variation.md)
-15. [把起步方向放大，能得到一块完整的切空间吗](15_metric_tangent_cones_and_cat_zero_limits.md)
-16. [最小包围球为何只有一个中心](16_cat_zero_circumcenters_and_bounded_isometry_actions.md)
-17. [轨道不收敛时，怎样从它的尾部找不动点](17_cat_zero_asymptotic_centers_and_averaged_iterations.md)
-18. [两块非正曲率空间只接在一点，会破坏三角比较吗](18_point_gluing_and_tree_assemblies.md)
-19. [只量去远处的距离差，怎样认回一条无穷远射线](19_busemann_functions_and_visual_limits.md)
-20. [一个等距变换把点移得最少，是否真的有一条轴](20_isometry_displacement_and_axial_criterion.md)
-21. [所有最短位移的点，怎样排成一束平行轴](21_minset_splitting_and_centralizer_actions.md)
-22. [一组可交换的轴，怎样长成一个平坦环面](22_flat_torus_theorem_by_minset_induction.md)
-23. [从平移长度重建平坦部分，但不要把横截面也算进去](23_translation_gram_matrices_and_hyperbolic_limits.md)
-24. [没有坐标和梯度，也能做一次近端最小化](24_cat_zero_resolvents_and_four_point_pairings.md)
-25. [一次一次做近端更新，会收敛到哪里](25_cat_zero_proximal_iteration_and_moreau_envelopes.md)
-26. [没有紧球时，用什么代替强收敛](26_cat_zero_delta_convergence_and_fejer.md)
-27. [轮流满足两个凸约束，会找到它们的交集吗](27_cat_zero_alternating_projections_and_regularity.md)
+10. [拟测地线的 Morse 稳定性](10_morse_stability_of_quasigeodesics.md)
+11. [拟等距嵌入与视觉边界映射](11_quasi_isometries_and_visual_boundary.md)
+12. [CAT(0) 中点平方距离比较与凸集投影](12_cat_zero_midpoint_comparison_and_projections.md)
+13. [CAT(0) 重心、Jensen 不等式与 Wasserstein 稳定性](13_cat_zero_barycenters_jensen_and_transport.md)
+14. [Alexandrov 角与距离的第一变分](14_alexandrov_angles_and_first_variation.md)
+15. [度量切锥、方向空间与 CAT(0) 性质](15_metric_tangent_cones_and_cat_zero_limits.md)
+16. [CAT(0) 外接球中心与有界等距群作用的不动点](16_cat_zero_circumcenters_and_bounded_isometry_actions.md)
+17. [CAT(0) 渐近中心、非扩张映射与平均迭代](17_cat_zero_asymptotic_centers_and_averaged_iterations.md)
+18. [CAT(0) 空间的单点粘合与树状组合](18_point_gluing_and_tree_assemblies.md)
+19. [Busemann 函数、误差估计与视觉极限](19_busemann_functions_and_visual_limits.md)
+20. [等距变换的位移函数、平移长度与轴线判据](20_isometry_displacement_and_axial_criterion.md)
+21. [轴向等距变换的最小集分裂与中心化子作用](21_minset_splitting_and_centralizer_actions.md)
+22. [自由阿贝尔群共同最小集与平坦环面定理](22_flat_torus_theorem_by_minset_induction.md)
+23. [平移长度二次型、Gram 矩阵与双曲秩限制](23_translation_gram_matrices_and_hyperbolic_limits.md)
+24. [CAT(0) 空间的近端映射与四点配对](24_cat_zero_resolvents_and_four_point_pairings.md)
+25. [CAT(0) 近端迭代的收敛性与 Moreau 包络](25_cat_zero_proximal_iteration_and_moreau_envelopes.md)
+26. [CAT(0) 空间的 Δ 收敛与 Fejér 单调性](26_cat_zero_delta_convergence_and_fejer.md)
+27. [CAT(0) 交替投影与线性正则性](27_cat_zero_alternating_projections_and_regularity.md)
 28. [只有一阶矩时的 CAT(0) 重心与相对方差](28_cat_zero_first_moment_barycenters_and_renormalized_variance.md)
 29. [递推度量平均与重心强大数律](29_inductive_metric_means_and_barycenter_strong_laws.md)
 
-30. [欧氏度量锥和两种测地线](30_euclidean_cone_metric_and_geodesic_chords.md)
-31. [CAT(0) 锥与 CAT(1) 方向空间](31_cat_zero_cones_and_cat_one_links.md)
-32. [把两座欧氏锥相乘，方向为什么要用球面联结](32_spherical_joins_from_products_of_euclidean_cones.md)
-33. [两棵树放在一起，为什么它们的 Tits 边界反而连通](33_cat_zero_product_visual_angular_and_tree_tits_boundaries.md)
+30. [欧氏度量锥与测地线分类](30_euclidean_cone_metric_and_geodesic_chords.md)
+31. [欧氏锥的 CAT(0) 条件与 CAT(1) 方向空间](31_cat_zero_cones_and_cat_one_links.md)
+32. [欧氏度量锥的乘积与球面联结](32_spherical_joins_from_products_of_euclidean_cones.md)
+33. [CAT(0) 乘积的视觉、角及 Tits 边界](33_cat_zero_product_visual_angular_and_tree_tits_boundaries.md)
 
-34. [向着同一个无穷远点走，距离函数的局部导数是多少](34_busemann_basepoint_cocycles_first_variation_and_horoballs.md)
-35. [无穷远的角究竟是从哪里量到的](35_cat_zero_angular_boundary_asymptotic_distance_and_busemann_slopes.md)
+34. [Busemann 基点余循环、第一变分与极限球](34_busemann_basepoint_cocycles_first_variation_and_horoballs.md)
+35. [CAT(0) 边界角距离与渐近距离公式](35_cat_zero_angular_boundary_asymptotic_distance_and_busemann_slopes.md)
 
-36. [把多个无穷远方向加权相加，怎样判断势函数有没有最低点](36_weighted_busemann_slopes_coercivity_and_tree_medians.md)
-37. [在双曲空间里，边界方向的加权重心什么时候唯一存在](37_hyperbolic_busemann_hessian_and_boundary_barycenter.md)
+36. [加权 Busemann 势的渐近斜率、强制性与树上中值](36_weighted_busemann_slopes_coercivity_and_tree_medians.md)
+37. [双曲空间 Busemann 函数的 Hessian 与边界重心](37_hyperbolic_busemann_hessian_and_boundary_barycenter.md)
 
-38. [边界质量不再是几个点，双曲空间的重心判据还能保留吗](38_hyperbolic_boundary_measures_weak_continuity_and_critical_atoms.md)
-39. [边界圆上的一个任意同胚，怎样用重心自然地延拓到双曲圆盘](39_disk_visual_measures_and_conformal_barycentric_extension.md)
+38. [双曲边界测度的重心判据、临界原子与弱连续性](38_hyperbolic_boundary_measures_weak_continuity_and_critical_atoms.md)
+39. [双曲圆盘的视觉测度与共形自然重心延拓](39_disk_visual_measures_and_conformal_barycentric_extension.md)
 
-40. [高维双曲空间的视觉测度怎样变化，边界重心映射的导数如何写成矩阵](40_high_dimensional_visual_measures_and_barycentric_differential.md)
-41. [重心映射的体积为什么不能增加，达到等号时怎样恢复整个等距映射](41_barycentric_jacobian_inequality_and_equivariant_rigidity.md)
+40. [高维双曲视觉测度与边界重心延拓的微分](40_high_dimensional_visual_measures_and_barycentric_differential.md)
+41. [重心延拓的 Jacobian 不等式与等变刚性](41_barycentric_jacobian_inequality_and_equivariant_rigidity.md)
 
-42. [没有向量加法，怎样在有限图上唯一地解出 Dirichlet 能量](42_cat_zero_graph_dirichlet_energy_and_harmonic_maps.md)
-43. [同步重心迭代为何有限步后必收缩，边界误差怎样由吸收概率传进来](43_cat_zero_graph_barycentric_iteration_and_harmonic_measure.md)
+42. [CAT(0) 目标空间的有限图 Dirichlet 能量与调和映射](42_cat_zero_graph_dirichlet_energy_and_harmonic_maps.md)
+43. [有限图同步重心迭代的收缩性与调和测度](43_cat_zero_graph_barycentric_iteration_and_harmonic_measure.md)
 
-44. [没有圆也没有向量坐标，为什么 CAT(0) 四点距离仍满足 Ptolemy 不等式](44_cat_zero_ptolemy_inequality_by_comparison_triangles.md)
-45. [把某一点推到无穷远，再把整个空间收进有限尺度，哪些度量条件能保持不变](45_ptolemy_metric_inversion_sphericalization_and_cross_ratios.md)
+44. [CAT(0) 空间的 Ptolemy 不等式](44_cat_zero_ptolemy_inequality_by_comparison_triangles.md)
+45. [Ptolemy 度量的反演、球面化与交比](45_ptolemy_metric_inversion_sphericalization_and_cross_ratios.md)
 
-46. [把近端步长缩到零，没有梯度坐标也能构造连续收缩流吗](46_cat_zero_gradient_flow_discrete_evi_and_contraction.md)
-47. [只有距离和函数下降量，怎样验证连续梯度流恰好沿最陡方向运动](47_metric_gradient_flow_slope_energy_identity_and_rates.md)
+46. [CAT(0) 近端连续极限与收缩演化变分不等式](46_cat_zero_gradient_flow_discrete_evi_and_contraction.md)
+47. [度量梯度流的下降斜率、能量恒等式与收敛率](47_metric_gradient_flow_slope_energy_identity_and_rates.md)
 
-48. [没有向量梯度可相加，为什么轮流沿几个能量下降仍会逼近它们的总梯度流](48_cat_zero_lie_trotter_resolvent_and_semigroup_splitting.md)
-49. [先走一个无约束下降步再投影回来，能否逼近始终留在凸集内的梯度流](49_cat_zero_projected_resolvent_flows_and_convex_constraints.md)
+48. [CAT(0) 梯度流的 Lie–Trotter 近端分裂与半群复合](48_cat_zero_lie_trotter_resolvent_and_semigroup_splitting.md)
+49. [CAT(0) 凸约束下的投影近端分裂及流极限](49_cat_zero_projected_resolvent_flows_and_convex_constraints.md)
 
-50. [正曲率上界下，中点平方距离比较怎样变成带半径限制的余弦比较](50_cat_positive_cosine_interpolation_and_local_squared_convexity.md)
-51. [在正曲率的小球内，怎样构造唯一重心、最近点与最小包围球](51_cat_positive_local_barycenters_projections_and_stability.md)
+50. [CAT(1) 球面余弦比较与局部平方距离强凸性](50_cat_positive_cosine_interpolation_and_local_squared_convexity.md)
+51. [CAT(1) 小球内的重心、最近点及外接球中心](51_cat_positive_local_barycenters_projections_and_stability.md)
 
-52. [没有向量平均，怎样用每个方向的一阶矩精确判定重心为何会粘在树的分叉点](52_cat_zero_barycenter_directional_criterion_and_tree_stickiness.md)
-53. [三脚树上的样本均值为何有时停止波动，有时却只有半边正态极限](53_tripod_empirical_barycenters_and_critical_limit_laws.md)
+52. [CAT(0) 重心的方向导数判据与实树局部粘滞性](52_cat_zero_barycenter_directional_criterion_and_tree_stickiness.md)
+53. [三脚树经验重心的粘滞现象与临界极限律](53_tripod_empirical_barycenters_and_critical_limit_laws.md)
 
-54. [树上的最优运输为什么能逐条边计算，而无需寻找所有点对的耦合](54_tree_wasserstein_one_cut_flux_and_transport.md)
-55. [为什么树距离可以被平方 Hilbert 距离表示，又如何从距离平均识别整个概率分布](55_tree_strong_negative_type_and_energy_distance.md)
-56. [平面的旋转商怎样满足三角比较的下界](56_lower_triangle_comparison_and_euclidean_quotients.md)
+54. [有限度量树上的 Wasserstein 距离与切口质量公式](54_tree_wasserstein_one_cut_flux_and_transport.md)
+55. [树度量的 Hilbert 嵌入、强负型与能量距离](55_tree_strong_negative_type_and_energy_distance.md)
+56. [三角比较下界与欧氏有限等距群商](56_lower_triangle_comparison_and_euclidean_quotients.md)
 
 [习题解答](SOLUTIONS.md)
 

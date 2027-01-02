@@ -1,8 +1,8 @@
-# 第二十五章　球面的弯曲在超阈集合里留下哪一项
+# 第二十五章　球谐超阈集的 Euler 示性数与球面曲率
 
 在平坦环面上把水位降到很低，最后露出整张环面，欧拉示性数为零。把同样的地形换到球上，最后的读数却应当是二。这个差异不能从梯度方差直接看出。本章继续用带符号的临界点数，但先算清球谐函数 Hessian 的两个随机曲率分量，找出球面曲率怎样进入公式。
 
-## 25.1 球谐函数在一点的四类读数
+## 25.1 球谐高度、梯度与 Hessian 的联合分布
 
 沿用[第二十四章](24_spherical_harmonic_level_length_and_great_circle_crofton.md)的单位方差实高斯球谐函数 $F=F_\ell$，其中 $\ell\ge1$，$\lambda=\ell(\ell+1)/2$。在单位球上有 $\Delta F=-2\lambda F$，且任一点的正交切向坐标中 $V=\nabla F$ 的协方差为 $\lambda I_2$。令 $H=\nabla^2F$，它的迹就是 $\Delta F$。写
 $$
@@ -30,7 +30,7 @@ $$
 $$
 取期望，旋转不变性使两侧积分密度常值，得到 $\mathbb E\|H\|_{\mathrm{HS}}^2=2\lambda(2\lambda-1)$。式（25.1）的平方范数是 $2\lambda^2 F^2+2(A^2+B^2)$；利用 $\mathbb EF^2=1$，得共同方差。最后 $\det H=\lambda^2F^2-A^2-B^2$，用独立性取条件期望，即得（25.2）。与平面计算相比，Bochner 恒等式中的曲率项没有消失。
 
-## 25.2 不带绝对值的 Hessian 行列式数出了拓扑
+## 25.2 Hessian 有符号行列式与 Euler 示性数
 
 令 $E_u=\{x\in\mathbb S^2:F(x)\ge u\}$，记 $\varphi(z)=(2\pi)^{-1/2}e^{-z^2/2}$，$\bar\Phi(u)=\int_u^\infty\varphi(z)\,dz$。
 
