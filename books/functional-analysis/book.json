@@ -436,32 +436,32 @@
     {
       "id": "schauder-fixed-points-via-compact-approximation",
       "file": "85_schauder_fixed_points_via_compact_approximation.md",
-      "title": "第八十五章　Schauder 不动点与紧像的有限维近似"
+      "title": "第八十五章　Schauder 不动点定理与紧像的有限维近似"
     },
     {
       "id": "schaefer-continuation-and-nonlinear-dirichlet-bounds",
       "file": "86_schaefer_continuation_and_nonlinear_dirichlet_bounds.md",
-      "title": "第八十六章　Schaefer 延拓与非线性 Dirichlet 问题的先验界"
+      "title": "第八十六章　Schaefer 不动点定理与非线性 Dirichlet 问题的先验估计"
     },
     {
       "id": "alternating-hilbert-projections-and-exact-norm-rate",
       "file": "87_alternating_hilbert_projections_and_exact_norm_rate.md",
-      "title": "第八十七章　Hilbert 子空间的交替投影与精确算子范数"
+      "title": "第八十七章　Hilbert 空间的交替投影与精确算子范数误差"
     },
     {
       "id": "friedrichs-angle-closed-sums-and-residual-bounds",
       "file": "88_friedrichs_angle_closed_sums_and_residual_bounds.md",
-      "title": "第八十八章　Friedrichs 角、闭子空间和与残差证书"
+      "title": "第八十八章　Friedrichs 角、子空间和的闭性与残差估计"
     },
     {
       "id": "dual-moduli-of-convexity-and-smoothness",
       "file": "89_dual_moduli_of_convexity_and_smoothness.md",
-      "title": "第八十九章　凸模量与光滑模量的对偶公式"
+      "title": "第八十九章　一致凸性与一致光滑性的对偶模量公式"
     },
     {
       "id": "uniform-frechet-norm-derivatives-and-duality-maps",
       "file": "90_uniform_frechet_norm_derivatives_and_duality_maps.md",
-      "title": "第九十章　范数的一致 Fréchet 导数与对偶映射"
+      "title": "第九十章　范数的一致 Fréchet 可微性与对偶映射"
     },
     {
       "id": "daugavet-rank-one-equations-and-nonatomic-spaces",
