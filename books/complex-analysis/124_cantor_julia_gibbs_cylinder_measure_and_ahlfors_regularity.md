@@ -4,7 +4,7 @@
 
 ## 124.1 统一圆柱权重
 
-固定 $p(z)=z^2-c$、实数 $c\ge3$。沿用第122至123章的记号，$I=[-\beta,\beta]$，$J$ 是两个分离逆分支生成的 Cantor 集。用二元无限词空间 $\Sigma=\{+,-\}^{\mathbb N}$ 编码，左移 $\sigma$ 删除首个符号。编码映射 $\pi_{\rm cod}:\Sigma\to J$ 为同胚，且 $p\circ\pi_{\rm cod}=\pi_{\rm cod}\circ\sigma$。有限词 $w$ 的圆柱记 $[w]$，对应区间 $I_w$，其归一化长度 $l_w=|I_w|/(2\beta)$；空词长度为1。
+固定 $p(z)=z^2-c$、实数 $c\ge3$。沿用第122至123章的记号，$I=[-\beta,\beta]$，$J$ 是两个分离逆分支生成的 Cantor 集。用二元无限词空间 $\Sigma=\{+,-\}^{\mathbb N}$ 编码，左移 $\sigma$ 删除首个符号。编码映射 $\pi_{\rm cod}:\Sigma\to J$ 为同胚，且 $p\circ\pi_{\rm cod}=\pi_{\rm cod}\circ\sigma$。有限词 $w$ 的圆柱记 $[w]$，对应区间 $I_w$，其归一化长度 $l_w=|I_w|/(2\beta)$；空词的符号长度为零，其归一化区间长度为 $l_{\varnothing}=1$。
 
 前两章已建立统一常数 $C\ge1,\ 0<r_-\le q<1$，使
 
@@ -94,6 +94,8 @@ $$
 
 另一方面，圆柱相关下界（取 $k=0$）给 $\nu_s(U\cap\sigma^{-n}V)\ge K\nu_s(U)\nu_s(V)$。令 $\epsilon\downarrow0$，得 $K\nu_s(A)\nu_s(A^c)=0$。$K>0$，故 $\nu_s(A)$ 必为0或1，即遍历性。
 
+上述遍历性论证只使用不变性和对全部圆柱的一致双边 Gibbs 界，所以也适用于任何满足此类界的其他不变概率，而不依赖第124.2节的有限层代表元选择。
+
 ## 124.4 零压力下的双边球质量
 
 令 $s_*$ 为 $P(s_*)=0$ 的唯一零点，记 $\nu_*=(\pi_{\rm cod})_*\nu_{s_*}$ 为 $J$ 上的概率。由 Gibbs 界，
@@ -119,7 +121,7 @@ $$
 \sum_{|w|=n}|I_w|^{s_*}=(2\beta)^{s_*}Z_n(s_*)\le (2\beta)^{s_*}C^{s_*}.
 $$
 
-而且 $\nu_*$ 与限制在 $J$ 上的 $\mathcal H^{s_*}$ 在常数因子意义下比较。具体地，对 Borel 集 $A\subset J$，球上界及覆盖定义给 $\nu_*(A)\le c_1\mathcal H^{s_*}(A)$（将任意覆盖集合放入不超过其直径的闭球）。反向，给包含 $A$ 的 $J$ 内相对开集 $O$ 和任意小 $\delta>0$，选每条属于 $O$ 的编码中首个满足 $J\cap I_w\subset O,\ |I_w|\le\delta$ 的词，所有这样的最短词构成互不为前缀的圆柱覆盖。每个点最终有这样的词，因为圆柱直径趋零且在 $J$ 内构成开邻域基。由 Gibbs 下界，
+而且 $\nu_*$ 与限制在 $J$ 上的 $\mathcal H^{s_*}$ 在常数因子意义下比较。具体地，对 Borel 集 $A\subset J$，球上界及覆盖定义给 $\nu_*(A)\le c_1\mathcal H^{s_*}(A)$。具体地，考虑直径充分小的任意可数覆盖 $(U_i)$，仅保留与 $A$ 相交者；选 $x_i\in U_i\cap A\subset J$。当 $\operatorname{diam}U_i>0$ 时，有 $A\cap U_i\subset\overline B(x_i,\operatorname{diam}U_i)$，故可用上述在支撑上成立的闭球质量上界控制 $\nu_*^*(A\cap U_i)$。直径为零的集合至多为单点，其质量因球上界及 $s_*>0$ 为零。由外测度的可数次可加性，再对全部覆盖取下确界即得所述不等式。反向，给包含 $A$ 的 $J$ 内相对开集 $O$ 和任意小 $\delta>0$，选每条属于 $O$ 的编码中首个满足 $J\cap I_w\subset O,\ |I_w|\le\delta$ 的词，所有这样的最短词构成互不为前缀的圆柱覆盖。每个点最终有这样的词，因为圆柱直径趋零且在 $J$ 内构成开邻域基。由 Gibbs 下界，
 
 $$
 \sum_w |I_w|^{s_*}\le (2\beta)^{s_*}D\sum_w\nu_*(J\cap I_w)\le (2\beta)^{s_*}D\nu_*(O).

@@ -10,7 +10,7 @@ $$
 \dim_H\nu=\inf\{\dim_H E:E\text{ 为 Borel 集且 }\nu(E)=1\}.
 $$
 
-若存在 $s>0$ 使
+若存在有限实数 $s\ge0$ 使
 
 $$
 \lim_{r\downarrow0}\frac{\log\nu(B(x,r))}{\log r}=s
@@ -18,7 +18,7 @@ $$
 
 对 $\nu$-几乎处处的 $x$ 成立，则称该测度为精确维数测度（exact dimensional）。以下证明 $\dim_H\nu=s$。证明中各点均在测度的支撑内，故以其为中心的正半径圆盘质量为正。
 
-取 $0<\epsilon<s$。对局部极限为 $s$ 的点，存在阈值，使更小 $r\in(0,1)$ 满足
+取 $\epsilon>0$；若 $s>0$，还令 $\epsilon<s$。对局部极限为 $s$ 的点，存在阈值，使更小 $r\in(0,1)$ 满足
 
 $$
 r^{s+\epsilon}\le\nu(B(x,r))\le r^{s-\epsilon}.
@@ -28,10 +28,10 @@ $$
 
 ## 121.2 下界：任何满测集不能太小
 
-设 $B$ 为任意满测 Borel 集。因为 $\bigcup_j E_j$ 满测，存在 $j$ 使 $\nu(B\cap E_j)>0$。记此交集为 $A$，考虑任意有限或可数的小直径覆盖 $(U_i)$ 的 Hausdorff 外测度构造。可忽略与 $A$ 不交者；其余任取 $x_i\in U_i\cap A$，若 $0<\operatorname{diam}U_i<1/(2j)$，则 $U_i\subset B(x_i,2\operatorname{diam}U_i)$。直径为零的集合是单点，在 $A$ 内因上质量幂界没有原子。故
+若 $s=0$，所需维数下界 $\dim_H\nu\ge0$ 自动成立。以下证明 $s>0$ 时的下界。设 $B$ 为任意满测 Borel 集。因为 $\bigcup_j E_j$ 满测，存在 $j$ 使 $\nu(B\cap E_j)>0$。记此交集为 $A$，考虑任意有限或可数的小直径覆盖 $(U_i)$ 的 Hausdorff 外测度构造。可忽略与 $A$ 不交者；其余任取 $x_i\in U_i\cap A$，若 $0<\operatorname{diam}U_i<1/(2j)$，则 $U_i\subset B(x_i,2\operatorname{diam}U_i)$。直径为零的集合是单点，在 $A$ 内因上质量幂界没有原子。故
 
 $$
-0<\nu(A)\le\sum_i(2\operatorname{diam} U_i)^{s-\epsilon}.
+0<\nu(A)\le\sum_i\nu^*(A\cap U_i)\le\sum_i(2\operatorname{diam} U_i)^{s-\epsilon}.
 $$
 
 对允许的覆盖取下确界，再令最大直径趋零，可得 $\mathcal H^{s-\epsilon}(A)>0$，故 $\dim_H B\ge s-\epsilon$。令 $\epsilon\to0$ 即得下界 $\dim_H\nu\ge s$。
@@ -46,7 +46,7 @@ $$
 
 因此 $\dim_H E_j\le s+\epsilon$。其可数并也满足这一维数上界，且测度为一。令 $\epsilon$ 趋零，得到上界 $\dim_H\nu\le s$。结合下界即得等式。
 
-这个上界证明并不依赖 $E_j$ 有正测度：只要给定某个有界点集在充分小的球上有统一下质量幂界，就能获得其维数上界。由按半径阈值与有界范围的可数分解，任意点态局部维数恰为 $t>0$ 的集合（包含于支撑）具有 Hausdorff 维数至多 $t$，即使该水平集的测度为零。
+这个上界证明并不依赖 $E_j$ 有正测度：只要给定某个有界点集在充分小的球上有统一下质量幂界，就能获得其维数上界。由按半径阈值与有界范围的可数分解，任意点态局部维数恰为有限值 $t\ge0$ 的集合（包含于支撑）具有 Hausdorff 维数至多 $t$，即使该水平集的测度为零。
 
 ## 121.4 一致膨胀多项式的 Green 测度维数
 
@@ -62,7 +62,7 @@ $$
 \boxed{\dim_H\mu=\frac{\log d}{\log d+\sum_cG(c)}\le1.}
 $$
 
-等号成立当且仅当全部临界点的轨道均有界。在一致膨胀条件下，这等价于填充 Julia 集连通（依据前述连通性判据）。上述维数是平衡测度的 Hausdorff 维数，而非整个 Julia 集的维数；由此仅可直接推出 $\dim_H J\ge\dim_H\mu$，不保证两者相等。对于非一致膨胀的多项式，本章方法尚不足以建立同样的结论。
+等号成立当且仅当全部临界点的轨道均有界。在一致膨胀条件下，这等价于填充 Julia 集连通（依据第98章的填充 Julia 集连通性判据）。上述维数是平衡测度的 Hausdorff 维数，而非整个 Julia 集的维数；由此仅可直接推出 $\dim_H J\ge\dim_H\mu$，不保证两者相等。对于非一致膨胀的多项式，本章方法尚不足以建立同样的结论。
 
 例如 $p(z)=z^d$ 的 Julia 集是单位圆，所有临界点为零且不逃逸，故测度维数为一，恰等于圆的 Hausdorff 维数。另取实数 $c\ge3$，$p(z)=z^2-c$，令
 
@@ -76,7 +76,7 @@ $$
 |p'(z)|\ge2\sqrt{c-\beta}>1.
 $$
 
-当 $c=3$ 时，上述严格不等式成立，且 $c-\beta$ 关于 $c\ge3$ 严格递增（导数为 $1-1/\sqrt{1+4c}>0$）。临界点零的一次迭代为 $-c$，由 $c>\beta$ 可知该轨道逃逸，故 $G(0)>0$。因此此族满足一致膨胀假设，其 Green 测度维数为 $\log2/(\log2+G(0))<1$。
+当 $c=3$ 时，$\beta=(1+\sqrt{13})/2<5/2$，故 $2\sqrt{3-\beta}>\sqrt2>1$。此外， $c-\beta$ 关于 $c\ge3$ 严格递增（导数为 $1-1/\sqrt{1+4c}>0$）。临界点零的一次迭代为 $-c$，由 $c>\beta$ 可知该轨道逃逸，故 $G(0)>0$。因此此族满足一致膨胀假设，其 Green 测度维数为 $\log2/(\log2+G(0))<1$。
 
 ## 习题
 
@@ -102,7 +102,7 @@ $$
 </div>
 <div data-mb-exercise="ch121-ex05">
 
-在第120章假设下，令 $E_\ell$ 为每步 Lyapunov 指数存在且等于 $\ell>0$ 的点集。证明 $\dim_H E_\ell\le \log d/\ell$；当 $\ell=\chi_\mu$ 时，两者相等。
+在第120章假设下，令 $E_\ell\subset J$ 为每步 Lyapunov 指数存在且等于 $\ell>0$ 的点集。证明 $\dim_H E_\ell\le \log d/\ell$；当 $\ell=\chi_\mu$ 时，两者相等。
 
 </div>
 

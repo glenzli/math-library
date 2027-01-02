@@ -17,7 +17,7 @@ $$
 C^{-|s|}Z_n(s)Z_m(s)\le Z_{n+m}(s)\le C^{|s|}Z_n(s)Z_m(s).
 $$
 
-因此第123.1节次可加、超可加论证照常给出有限极限，并有
+当 $s<0$ 时，粗长度界给 $2^nq^{ns}\le Z_n(s)\le2^n r_-^{ns}$，故归一化对数一致有界。因此第123.1节次可加、超可加论证照常给出有限极限，并有
 
 $$
 C^{-|s|}e^{nP(s)}\le Z_n(s)\le C^{|s|}e^{nP(s)}.
@@ -64,6 +64,8 @@ h(\eta)=\lim_{n\to\infty}\frac{\mathsf H_n(\eta)}n=\inf_{n\ge1}\frac{\mathsf H_n
 $$
 
 称该极限为符号熵率。以下变分论证仅依赖这一圆柱熵定义，无须额外引用一般测度熵的生成分割定理。由于各圆柱为开闭集，$\eta\mapsto\mathsf H_n(\eta)$ 在概率弱拓扑下连续；$h$ 是对应连续函数族的下确界，故为上半连续函数。又由 $\phi$ 的连续性，$\eta\mapsto\chi_\eta$ 弱连续。
+
+这里的符号熵率亦等于该移位的 Kolmogorov–Sinai 测度熵。为此，设 $\mathcal Q_k$ 为长度 $k$ 的圆柱分割。由前 $n$ 个移位时刻所得原像分割的共同加细为 $\mathcal Q_{n+k-1}$，故 $\mathcal Q_k$ 的熵率等于 $h(\eta)$。这给出测度熵不小于 $h(\eta)$。反之对任一有限 Borel 分割 $\mathcal P=(P_1,\ldots,P_m)$ 及任意 $\delta>0$，由测度正则性可取紧集 $K_i\subset P_i$，使 $\eta(\Sigma\setminus\bigcup_i K_i)=d_0<\delta$。各非空紧集彼此分离；取 $k$ 足够大，使任何长度 $k$ 的圆柱最多与一个非空 $K_i$ 相交（圆柱直径在符号空间的一种相容度量下随 $k$ 一致趋零）。令二元标志 $R=\mathbf1_{\Sigma\setminus\bigcup_iK_i}$，则已知圆柱与 $R=0$ 时，$\mathcal P$ 标签由唯一相交的紧集确定；$R=1$ 时其条件熵至多为 $\log m$。因而链式熵不等式给 $H_\eta(\mathcal P\mid\mathcal Q_k)\le H_2(d_0)+d_0\log m$，其中 $H_2$ 为二元熵。由第117.4节的有限分割条件熵不等式及不变性，$h_\eta(\sigma,\mathcal P)\le h_\eta(\sigma,\mathcal Q_k)+H_\eta(\mathcal P\mid\mathcal Q_k)\le h(\eta)+H_2(d_0)+d_0\log m$。令 $\delta\downarrow0$，再对全部有限 Borel 分割取上确界，即得反向不等式，故两种定义在本系统中一致。
 
 ## 126.3 变分原理和唯一性
 
@@ -112,7 +114,7 @@ $$
 \boxed{P'(s)=-\chi_{\nu_s}.}
 $$
 
-**证明。** 若 $s_j\to s$，取 $\nu_{s_j}$ 的任一弱收敛子列，极限为 $\eta\in\mathcal I$。由上半连续熵率及连续 Lyapunov 指数，
+**证明。** 若 $s_j\to s$，取 $\nu_{s_j}$ 的任一弱收敛子列（沿子列仍记为 $j$），极限为 $\eta\in\mathcal I$。由上半连续熵率及连续 Lyapunov 指数，
 
 $$
 h(\eta)-s\chi_\eta

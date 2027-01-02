@@ -6902,7 +6902,7 @@ $$
 </div>
 <div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
 
-若两个不同串的前 $n$ 符号相同而下一符号不同，则两编码点处于 $f_w(I_+)$ 与 $f_w(I_-)$，二者不交（$f_w$ 单射且一级区间不交），故单射。任意 $z\in K=J$ 有编码由第122章证明，所以满射。前 $n$ 符号相同的点距离不超过 $2\beta q^n$，说明连续。符号空间紧、目标 Hausdorff，连续双射为同胚。再由逆分支恒等式 $p\circ f_{\omega_1}=I$，取嵌套极限得 $p(x_\omega)=x_{\mathrm{shift}\omega}$，即动力共轭。Green 测度在长度三的圆柱上的质量为 $2^{-3}=1/8$，所以指定 $+,-,+$ 的概率为 $1/8$。
+若两个不同串的前 $n$ 符号相同而下一符号不同，则两编码点处于 $f_w(I_+)$ 与 $f_w(I_-)$，二者不交（$f_w$ 单射且一级区间不交），故单射。任意 $z\in K=J$ 有编码由第122章证明，所以满射。前 $n$ 符号相同的点距离不超过 $2\beta q^n$，说明连续。符号空间紧、目标 Hausdorff，连续双射为同胚。再由逆分支恒等式 $p\circ f_{\omega_1}=\operatorname{id}_{I}$（限制于实区间 $I$），取嵌套极限得 $p(x_\omega)=x_{\mathrm{shift}\omega}$，即动力共轭。Green 测度在长度三的圆柱上的质量为 $2^{-3}=1/8$，所以指定 $+,-,+$ 的概率为 $1/8$。
 
 </div>
 <div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
@@ -6956,7 +6956,7 @@ $$
 \log Z_n(s)-s\log C>0,
 $$
 
-则 $P(s)>0$，故 $s<s_*$；若 $\log Z_n(s)+s\log C<0$，则 $P(s)<0$，故 $s>s_*$。等价地，$Z_n(s)>C^s$ 蕴含前者，$Z_n(s)<C^{-s}$ 蕴含后者。若两个充分条件均不成立，则该层数据不足以通过此估计作出确定判断，不能仅凭 $Z_n(s)$ 与一的大小关系判定。上述压力估计区间宽度为 $2s\log C/n$。
+则 $P(s)>0$，故 $s<s_*$；若 $\log Z_n(s)+s\log C<0$，则 $P(s)<0$，故 $s>s_*$。等价地，$Z_n(s)>C^s$ 蕴含前者，$Z_n(s)<C^{-s}$ 蕴含后者。若两个充分条件均不成立，则该层数据不足以通过此估计作出确定判断，不能仅凭 $Z_n(s)$ 与一的大小关系判定。上述压力估计区间宽度为 $2s\log C/n$。若采用数值计算，为确认前一充分条件，应以 $\log Z_n(s)$ 的可靠下界与 $s\log C$ 的可靠上界作比较；为确认后一充分条件，则应以 $\log Z_n(s)+s\log C$ 的可靠上界严格小于零作判定。未经误差控制的近似值不能作为严格证书。
 
 </div>
 <div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
@@ -7072,7 +7072,7 @@ $$
 
 同样对补集应用，得到 $K_n\ge a\log(a/b)+(1-a)\log((1-a)/(1-b))\ge a\log(1/b)-\log2$。若 $K_n\le M$，则 $a\le(M+\log2)/\log(1/b)$。从有限圆柱并推广到开集、再用外正则性，即为正文引理。
 
-仅有 $K_n/n\to0$ 并不能在一般逻辑上保证 $(K_n)$ 有界，例如一个非负数列可按 $\sqrt n$ 增长。这时上述右侧分子若随层数无限增长，就不能在任意有限圆柱并上给统一的绝对连续性估计。正文的特殊信息是 $K_n=n(P-\log2+s\chi)+O(1)$，正因这个可控余项，增长率为零才真的给有界性。
+仅有 $K_n/n\to0$ 并不能在一般逻辑上保证 $(K_n)$ 有界，即使对圆柱相对熵也如此。例如令 $\nu$ 为公平 Bernoulli 概率，$\rho$ 为按坐标独立的概率，其中平方数编号 $1,4,9,\ldots$ 的符号恒为正，其余坐标公平。长度 $n$ 的分布在 $2^{n-\lfloor\sqrt n\rfloor}$ 个允许词上均匀，故 $K_n(\rho\mid\nu)=\lfloor\sqrt n\rfloor\log2$，满足 $K_n/n\to0$ 却无界。所有平方数编号的符号均为正的闭集在 $\rho$ 下质量为一，而在 $\nu$ 下的质量为 $\lim_{m\to\infty}2^{-m}=0$，故 $\rho\not\ll\nu$。这里构造的 $\rho$ 不要求移位不变，正符合绝对连续引理的一般前提。这时上述右侧分子若随层数无限增长，就不能在任意有限圆柱并上给统一的绝对连续性估计。正文的特殊信息是 $K_n=n(P-\log2+s\chi)+O(1)$，正因这个可控余项，增长率为零才真的给有界性。
 
 </div>
 <div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
@@ -7108,7 +7108,7 @@ $$
 </div>
 <div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
 
-对固定相似缩放比例 $a,b$，复合圆柱长度比为沿词的比例乘积，因此 $Z_n(s)=(a^s+b^s)^n$，$P(s)=\log(a^s+b^s)$。公平 Bernoulli 测度的平均对数膨胀指数 $\chi=-(\log a+\log b)/2$。若 $a=b$，则 $P(s)=\log2+s\log a=\log2-s\chi$，其零点为 $\log2/\chi$，与公平测度局部维数一致。
+对固定相似缩放比例 $a,b$，复合圆柱长度比为沿词的比例乘积，因此 $Z_n(s)=(a^s+b^s)^n$，$P(s)=\log(a^s+b^s)$。公平 Bernoulli 测度的平均对数膨胀指数 $\chi=-(\log a+\log b)/2$。记公平 Bernoulli 概率在相似系统极限集上的推前测度为 $\mu_{\rm sim}$。为验证该测度的维数确为 $\log2/\chi$，记原区间长度为 $L>0$，两一级像之间的距离为 $g L>0$。沿固定编码点的各级圆柱，令其长度为 $L_n$，质量为 $2^{-n}$；相应收缩比 $L_{n+1}/L_n$ 在 $\min(a,b)$ 与 $\max(a,b)$ 之间。由独立公平符号的大数定律，几乎处处有 $-\log L_n/n\to\chi$。给定该编码点 $x$，第 $n$ 层中其他任何圆柱从首次不同符号处即与该点所在圆柱分离，其间距离至少为 $g L_n$，因为共同前缀的区间长度不小于 $L_n$。故 $B(x,gL_n)$ 的质量不超过 $2^{-n}$，而 $B(x,2L_n)$ 包含该点的整个长为 $L_n$ 的圆柱，质量至少为 $2^{-n}$。对任意充分小半径 $r$，分别取与 $r$ 相邻的尺度 $gL_n$ 和 $2L_m$ 作质量夹逼；因相邻长度比具有严格正常数下界及小于一的上界，所选 $n,m\to\infty$ 时 $\log r=\log L_n+O(1)=\log L_m+O(1)$。上述对数长度极限与质量夹逼给几乎处处 $\log\mu_{\rm sim}(B(x,r))/\log r\to\log2/\chi$。由第121章的精确维数判据，公平测度的 Hausdorff 维数即为此值。若 $a=b$，则 $P(s)=\log2+s\log a=\log2-s\chi$，其零点为 $\log2/\chi$，与公平测度局部维数一致。
 
 若 $a\ne b$、$s>0$，指数函数严格凸，
 
@@ -7168,7 +7168,7 @@ $$
 </div>
 <div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
 
-首先 $P$ 是仿射函数 $h(\eta)-s\chi_\eta$ 的最大值，因 $\chi_\eta$ 有界而连续。若 $s_j\to s$，任取 $\nu_{s_j}$ 弱收敛子列，极限 $\eta$ 不变；由熵率上半连续性及 Lyapunov 指数连续，$h(\eta)-s\chi_\eta\ge\limsup_j P(s_j)=P(s)$，所以唯一性迫使 $\eta=\nu_s$。弱紧性给 $\nu_{s_j}\to\nu_s$，从而 $\chi_{\nu_s}$ 连续。对 $t>s$，分别在参数 $t$ 用 $\nu_s$ 作比较、在参数 $s$ 用 $\nu_t$ 作比较，得到
+首先 $P$ 是仿射函数 $h(\eta)-s\chi_\eta$ 的最大值，因 $\chi_\eta$ 有界而连续。若 $s_j\to s$，任取 $\nu_{s_j}$ 的弱收敛子列（仍记为 $j$），极限 $\eta$ 不变；由熵率上半连续性及 Lyapunov 指数连续，$h(\eta)-s\chi_\eta\ge\limsup_j P(s_j)=P(s)$，所以唯一性迫使 $\eta=\nu_s$。弱紧性给 $\nu_{s_j}\to\nu_s$，从而 $\chi_{\nu_s}$ 连续。对 $t>s$，分别在参数 $t$ 用 $\nu_s$ 作比较、在参数 $s$ 用 $\nu_t$ 作比较，得到
 
 $$
 -\chi_{\nu_s}\le (P(t)-P(s))/(t-s)\le-\chi_{\nu_t}.

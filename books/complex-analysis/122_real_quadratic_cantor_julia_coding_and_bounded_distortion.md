@@ -35,7 +35,7 @@ $$
 |I_{\omega_1\cdots\omega_n}|\le2\beta q^n\longrightarrow0.
 $$
 
-故其交集恰为一点 $x_\omega\in I$。满足 $p(x_\omega)=x_{\operatorname{shift}\omega}$：对有限层应用 $p\circ f_{\omega_1}=I$，再取嵌套极限即可。轨道始终位于 $I$，所以 $x_\omega\in K$。
+故其交集恰为一点 $x_\omega\in I$。满足 $p(x_\omega)=x_{\operatorname{shift}\omega}$：对有限层应用 $p\circ f_{\omega_1}=\operatorname{id}_{I}$（限制于实区间 $I$），再取嵌套极限即可。轨道始终位于 $I$，所以 $x_\omega\in K$。
 
 反之，对任意 $z\in K$，其轨道位于 $D$ 中。由 $p^{\circ j}(z)$ 返回 $p^{\circ (j-1)}(z)$ 时，必应用上述两个逆分支之一。因此存在符号序列 $\omega$，使 $z=f_{\omega_1\cdots\omega_n}(p^{\circ n}(z))$。由于 $f_{\omega_1\cdots\omega_n}$ 在 $D$ 上为 $q^n$-Lipschitz 映射，
 
@@ -50,6 +50,8 @@ K=\bigcap_{n\ge0}\bigcup_{|w|=n}I_w=\{x_\omega:\omega\in\{+,-\}^{\mathbb N}\}\su
 $$
 
 由于平面中的 $K$ 内部为空，故 $J=\partial K=K$。两个不同的无限字在首次分歧的位置落入同一单调逆分支所映出的两个不交区间，故编码映射为单射；上述论证已证明满射。该映射连续（前 $n$ 个符号相同则距离至多 $2\beta q^n$），由符号空间的紧性和目标空间的 Hausdorff 性可知它为同胚。因此 $p|_J$ 与二元单边移位共轭。
+
+具体地，若无限字以前缀 $w$ 开始，则其编码点属 $f_w(J)\subset I_w\cap J$。反之，编码点属于 $I_w\cap J$ 时，因同层圆柱区间两两不交，其前缀必为 $w$，故该点属 $f_w(J)$。于是 $f_w(J)=I_w\cap J$。圆柱在符号空间是开闭集，通过编码同胚在 $J$ 中也为开闭集。这一同胚还说明 $J$ 非空、无孤立点且全不连通，因而确为实 Cantor 集。
 
 ## 122.3 Green 测度的圆柱质量
 
