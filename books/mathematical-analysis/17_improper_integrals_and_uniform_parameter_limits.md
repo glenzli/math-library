@@ -6,14 +6,14 @@
 
 设 $u$ 在 $[a,\infty)$ 上局部黎曼可积。记 $\int_a^\infty u$ 为 $\int_a^R u$ 在 $R\to\infty$ 时的有限极限，若此极限存在。有限端点处的反常积分见[第六章](06_fundamental_theorem_of_calculus.md)；若有多个奇异端点或区间内的奇点，应适当分割区间，要求各段反常积分分别收敛，不能以不同端点处的发散项相互抵消来代替收敛。
 
-**命题 17.1（尾段柯西判据）。** $\int_a^\infty u$ 收敛，当且仅当对每个 $\varepsilon>0$，存在 $A_0$，使得 $B\ge A\ge A_0$ 时都成立
+**命题 17.1（尾段柯西判据）。** $\int_a^\infty u$ 收敛，当且仅当对每个 $\varepsilon>0$，存在 $A_0\ge a$，使得对所有实数 $B\ge A\ge A_0$ 都成立
 $$
 \left|\int_A^B u(x)\,dx\right|<\varepsilon.
 \tag{17.1}
 $$
 若 $\int_a^\infty|u|<\infty$，则 $\int_a^\infty u$ 收敛；反之不一定。
 
-**证明。** $\int_A^B u=\int_a^B u-\int_a^A u$，故 (17.1) 正是截断积分满足实数的柯西条件。对非负 $|u|$，截断积分的有界性使其单调收敛；再用 $|\int_A^B u|\le\int_A^B|u|$ 得绝对收敛蕴涵收敛。相应的比较估计也适用于反常积分：若 $|u|\le v$ 且非负 $v$ 的积分有限，右边的尾段可用 $v$ 的尾部控制。
+**证明。** 记 $S(R)=\int_a^R u(x)\,dx$。由区间可加性，$S(B)-S(A)=\int_A^B u(x)\,dx$。若 $S(R)$ 在 $R\to\infty$ 时有有限极限，由三角不等式立即得到 (17.1)。反之，若 (17.1) 成立，实数列 $S(a+n)$ 满足柯西条件，故由实数完备性收敛于某个 $L$。任给 $\varepsilon>0$，用 $\varepsilon/2$ 取 $A_0$，再取足够大的整数 $n$，使 $a+n\ge A_0$ 且 $|S(a+n)-L|<\varepsilon/2$。对任意 $R\ge a+n$，有 $|S(R)-S(a+n)|<\varepsilon/2$，故 $|S(R)-L|<\varepsilon$，即 $S(R)\to L$。对非负 $|u|$，截断积分的有界性使其单调收敛；再用 $|\int_A^B u|\le\int_A^B|u|$ 得绝对收敛蕴涵收敛。相应的比较估计也适用于反常积分：若 $|u|\le v$ 且非负 $v$ 的积分有限，右边的尾段可用 $v$ 的尾部控制。
 
 **定理 17.2（有振荡的尾界）。** 设 $h:[a,\infty)\to\mathbb R$ 连续，有一个满足 $|H|\le M$ 的原函数；设 $g$ 为非负、单调不增的 $C^1$ 函数，且 $g(x)\to0$。则 $\int_a^\infty g(x)h(x)\,dx$ 收敛；对任意 $B\ge A\ge a$，有
 $$
@@ -28,23 +28,27 @@ $$
 $$
 分部积分利用原函数 $H_A$ 的一致界估计振荡积分，而不需要控制 $h$ 的绝对值积分。令 $A\to\infty$，(17.1) 给出收敛。
 
-例如 $\int_1^\infty \sin x/x^\alpha\,dx$ 对所有 $\alpha>0$ 收敛，截断尾误差不超过 $2A^{-\alpha}$。不过在 $[2k\pi+\pi/6,2k\pi+5\pi/6]$ 上，$|\sin x|\ge1/2$；每段对绝对值积分的贡献至少是 $c_\alpha k^{-\alpha}$（$k\ge1$）。因此 $0<\alpha\le1$ 时只是条件收敛；当 $\alpha>1$ 时由 $\int_1^\infty x^{-\alpha}dx<\infty$ 得绝对收敛。
+例如 $\int_1^\infty \sin x/x^\alpha\,dx$ 对所有 $\alpha>0$ 收敛，截断尾误差不超过 $2A^{-\alpha}$。不过在 $[2k\pi+\pi/6,2k\pi+5\pi/6]$ 上，$|\sin x|\ge1/2$；每段对绝对值积分的贡献至少是 $c_\alpha k^{-\alpha}$（$k\ge1$）。因 $0<\alpha\le1$ 时 $k^{-\alpha}\ge k^{-1}$，由第八章例题 8.5 的调和级数发散可知原积分并非绝对收敛，故为条件收敛；当 $\alpha>1$ 时由 $\int_1^\infty x^{-\alpha}dx<\infty$ 得绝对收敛。
 
 ## 17.2　对参数一致的尾界，能做两件不同的事
 
-设 $J=[t_-,t_+]$，$u(t,x)$ 在 $J\times[a,\infty)$ 上连续。写 $F_R(t)=\int_a^R u(t,x)\,dx$。如果尾段条件 (17.1) 中的 $A_0$ 可以**同时**适用于所有 $t\in J$，就称尾积分一致小。
+设 $J=[t_-,t_+]$，$u(t,x)$ 在 $J\times[a,\infty)$ 上连续。写 $F_R(t)=\int_a^R u(t,x)\,dx$。若对任意 $\varepsilon>0$，存在 $A_0\ge a$，使对每个 $t\in J$、所有实数 $B\ge A\ge A_0$ 都有
+$$
+\left|\int_A^B u(t,x)\,dx\right|<\varepsilon,
+$$
+则称该含参积分满足一致柯西条件。
 
-**命题 17.3（一致尾界与连续性）。** 若尾积分一致小，则 $F_R$ 一致收敛到 $F(t)=\int_a^\infty u(t,x)\,dx$，并且 $F$ 连续。
+**命题 17.3（一致尾界与连续性）。** 若含参积分满足一致柯西条件，则 $F_R$ 一致收敛到 $F(t)=\int_a^\infty u(t,x)\,dx$，并且 $F$ 连续。
 
-**证明。** 每个固定 $t$ 用 (17.1) 得到 $F(t)$。取 $A=R\ge A_0$ 并令 $B\to\infty$，尾界给 $|F(t)-F_R(t)|\le\varepsilon$，而这个 $\varepsilon$ 与 $t$ 无关。在每个有限矩形 $J\times[a,R]$，$u$ 的一致连续性保证 $F_R$ 连续。连续函数的一致极限仍连续，可见[第九章](09_uniform_convergence_of_functions.md)。研究某一参数点的连续性时，只需在其相对于参数域的邻域内满足一致条件。一种充分条件是存在非负可积函数 $v$，使 $|u(t,x)|\le v(x)$ 对所有参数成立；也可利用 (17.2) 获得条件收敛情形的一致尾部估计。
+**证明。** 每个固定 $t$ 用 (17.1) 得到 $F(t)$。对给定 $\varepsilon>0$，在一致柯西条件中使用 $\varepsilon/2$ 并取相应的 $A_0$。取 $A=R\ge A_0$，令 $B\to\infty$，得 $|F(t)-F_R(t)|\le\varepsilon/2<\varepsilon$，其中 $A_0$ 与 $t$ 无关。在每个有限矩形 $J\times[a,R]$，$u$ 的一致连续性保证 $F_R$ 连续。连续函数的一致极限仍连续，可见[第九章](09_uniform_convergence_of_functions.md)。研究某一参数点的连续性时，只需在其相对于参数域的邻域内满足一致条件。一种充分条件是存在非负可积函数 $v$，使 $|u(t,x)|\le v(x)$ 对所有参数成立；也可利用 (17.2) 获得条件收敛情形的一致尾部估计。
 
-**定理 17.4（反常积分号下求导）。** 进一步设 $\partial_t u$ 连续。若在某个 $t_0\in J$，$\int_a^\infty u(t_0,x)\,dx$ 收敛，且 $\partial_t u$ 的尾积分在 $J$ 上一致小，则所有 $t\in J$ 的 $F(t)$ 存在，在 $J$ 的内部
+**定理 17.4（反常积分号下求导）。** 进一步设 $\partial_t u$ 连续。若在某个 $t_0\in J$，$\int_a^\infty u(t_0,x)\,dx$ 收敛，且参数导数 $\partial_tu$ 的反常积分在 $J$ 上满足一致柯西条件，则所有 $t\in J$ 的 $F(t)$ 存在，在 $J$ 的内部
 $$
 F'(t)=\int_a^\infty \partial_tu(t,x)\,dx .
 \tag{17.3}
 $$
 
-**证明。** 对有限 $R$，连续的 $\partial_tu$ 使 $F_R'(t)=G_R(t):=\int_a^R\partial_tu(t,x)\,dx$。例如把差商写成 $\partial_tu$ 在一段参数区间上的平均，再用紧矩形上一致连续性，让差商一致收敛。由命题 17.3，$G_R$ 一致收敛到连续的 $G$，即 (17.3) 右侧。微积分基本定理给
+**证明。** 对有限 $R$，连续的 $\partial_tu$ 使 $F_R'(t)=G_R(t):=\int_a^R\partial_tu(t,x)\,dx$。具体地，对内部参数 $t$ 和充分小的非零 $h$，将 $[u(t+h,x)-u(t,x)]/h$ 与 $\partial_tu(t,x)$ 的差写成 $\partial_tu(s,x)-\partial_tu(t,x)$ 在有向区间 $[t,t+h]$ 上的平均；由一致连续性，后者的绝对值对 $x\in[a,R]$ 一致趋于零。积分后的误差再乘以 $R-a$，即得所述求导公式。由命题 17.3，$G_R$ 一致收敛到连续的 $G$，即 (17.3) 右侧。微积分基本定理给
 $$
 F_R(t)=F_R(t_0)+\int_{t_0}^t G_R(s)\,ds .
 $$
@@ -52,15 +56,15 @@ $$
 
 ## 17.3　先加阻尼算值，再证明阻尼能拿掉
 
-记
+考察以下反常积分，其收敛性将在下文确定：
 $$
 I(t)=\int_0^\infty e^{-tx}\frac{\sin x}{x}\,dx,\qquad t\ge0,
 $$
-在 $x=0$ 处把 $\sin x/x$ 延拓为 $1$。对 $t>0$，可在任何紧参数区间 $t\ge\eta>0$ 上用 $e^{-\eta x}$ 支配 $\partial_tu=-e^{-tx}\sin x$，故 (17.3) 及直接计算指数正弦的截断积分给出
+在 $x=0$ 处把 $\sin x/x$ 连续延拓为 $1$。由中值定理和 $|\cos x|\le1$，有 $|\sin x/x|\le1$，所以对 $t>0$ 原积分绝对收敛。可在任何紧参数区间 $t\ge\eta>0$ 上用 $e^{-\eta x}$ 支配 $\partial_tu=-e^{-tx}\sin x$，故 (17.3) 及直接计算指数正弦的截断积分给出
 $$
 I'(t)=-\int_0^\infty e^{-tx}\sin x\,dx=-\frac1{1+t^2}.
 $$
-在截断段可用实原函数 $-e^{-tx}(t\sin x+\cos x)/(1+t^2)$，无穷远的项因 $t>0$ 而消失。又 $|I(t)|\le\int_0^\infty e^{-tx}dx=1/t$，所以由 $I(+\infty)=0$ 得 $I(t)=\int_t^\infty(1+s^2)^{-1}ds=\pi/2-\arctan t$。
+在截断段可用实原函数 $-e^{-tx}(t\sin x+\cos x)/(1+t^2)$，无穷远的项因 $t>0$ 而消失。又 $|I(t)|\le\int_0^\infty e^{-tx}dx=1/t$，故 $\lim_{t\to\infty}I(t)=0$。在 $[t,B]$ 上应用微积分基本定理，再令 $B\to\infty$，得 $I(t)=\int_t^\infty(1+s^2)^{-1}ds$。在 $(-\pi/2,\pi/2)$ 内，$\tan$ 的导数为 $1+\tan^2$ 且严格为正；由反函数求导法则，反正切函数的导数为 $(1+s^2)^{-1}$，并且 $\arctan s\to\pi/2$ 当 $s\to+\infty$。因此 $I(t)=\pi/2-\arctan t$。
 
 须另外处理 $t=0$ 的情形：若将 $t=0$ 代入导数积分，得到发散的 $\int_0^\infty\sin x\,dx$。然而，要证明原积分在 $t=0$ 处连续，只需在 $x\ge A>0$ 应用定理 17.2。函数 $g_t(x)=e^{-tx}/x$ 对所有 $t\ge0$ 都下降到零，且 $g_t(A)\le1/A$；所以原积分的尾界 $2/A$ 一致适用。命题 17.3 于是给出 $I(0)=\lim_{t\downarrow0}I(t)=\pi/2$。这里用于连续性的尾部估计与用于积分号下求导的尾部估计分别针对原被积函数和参数导数，二者不能混同。
 
