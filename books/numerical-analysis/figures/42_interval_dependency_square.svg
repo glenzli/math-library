@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 548" role="img" aria-labelledby="title desc">
+<title id="title">区间乘法中的独立性与平方函数的对角约束</title>
+<desc id="desc">中心化区间 H=[−0.1,0.1]，独立 h1,h2 允许整个正方形，其中异号象限乘积为负。真实平方只沿对角 h1=h2，乘积非负。下方统一数轴比较展开 Horner [-0.21,0.19]，独立乘积 [-0.01,0.01] 和真实平方 [0,0.01]。</desc>
+<rect x="1" y="1" width="766" height="546" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="28" font-size="19" text-anchor="middle" font-weight="600">区间乘法的依赖性误差：平方函数</text>
+<g transform="translate(100 64)">
+<rect x="0" y="0" width="220" height="220" fill="#eaf5f3" stroke="#8fa2b0"/>
+<rect x="0" y="0" width="110" height="110" fill="#fae6de"/>
+<rect x="110" y="110" width="110" height="110" fill="#fae6de"/>
+<path d="M-8 110H228 M110 -8V228" stroke="#91a4b0" stroke-width="1.3"/>
+<path d="M0 220L220 0" stroke="#237e85" stroke-width="3.5"/>
+<circle cx="110" cy="110" r="4.5" fill="#237e85"/>
+<text x="-7" y="232" text-anchor="end">−0.1</text><text x="220" y="232" text-anchor="middle">0.1</text>
+<text x="110" y="-12" text-anchor="middle">h₂</text><text x="233" y="115">h₁</text>
+<text x="-12" y="4" text-anchor="end">0.1</text><text x="-12" y="220" text-anchor="end">−0.1</text>
+<text x="52" y="44" text-anchor="middle" fill="#9a623e">负乘积</text><text x="166" y="177" text-anchor="middle" fill="#9a623e">负乘积</text>
+</g>
+<g transform="translate(386 78)">
+<rect x="0" y="0" width="26" height="16" rx="2" fill="#fae6de" stroke="#deb7a5"/><text x="36" y="13">独立取值允许异号乘积</text>
+<path d="M0 44H26" stroke="#237e85" stroke-width="3.5"/><text x="36" y="48">真实平方仅沿 h₁=h₂</text>
+<text x="0" y="88">独立乘积 h₁h₂ 可为负。</text><text x="0" y="112">同一变量平方 h² 恒非负。</text>
+<text x="0" y="148" fill="#657d95">中心平移减小幅度；</text><text x="0" y="170" fill="#657d95">保留对角约束才排除负值。</text>
+</g>
+<path d="M88 311H680" stroke="#dce4eb"/>
+<text x="112" y="334" font-weight="600">三种包围的统一值轴</text>
+<path d="M389.2 342V518" stroke="#657d95" stroke-dasharray="4 4"/>
+<path d="M112 380H640" stroke="#8496a6" stroke-width="8" stroke-linecap="round"/>
+<text x="112" y="366" text-anchor="middle" fill="#26394a">−0.21</text><text x="640" y="366" text-anchor="middle" fill="#26394a">0.19</text>
+<text x="112" y="400">展开 Horner 包围</text>
+<path d="M376 440H402.4" stroke="#9a623e" stroke-width="6" stroke-linecap="round"/>
+<text x="368" y="427" text-anchor="end" fill="#9a623e">−0.01</text><text x="410.4" y="427" fill="#9a623e">0.01</text>
+<text x="112" y="445">中心化独立乘积</text>
+<path d="M389.2 493H402.4" stroke="#237e85" stroke-width="6" stroke-linecap="round"/>
+<text x="381.2" y="480" text-anchor="end" fill="#237e85">0</text><text x="410.4" y="480" fill="#237e85">0.01</text>
+<text x="112" y="498">真实平方值域</text>
+<text x="389.2" y="535" text-anchor="middle" fill="#657d95">零</text>
+</g></svg>

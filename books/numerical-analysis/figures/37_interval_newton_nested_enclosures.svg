@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 464" role="img" aria-labelledby="title desc">
+<title id="title">平方根的两次区间 Newton 包围</title>
+<desc id="desc">初始区间[1,2]，第一次区间 Newton 得[11/8,23/16]宽1/16。下方面板放大该区间至原比例16倍，第二次得[181/128,3983/2816]宽1/2816。两次区间均含根，且新包围完全落入原区间。根号2位置仅用于图示。</desc>
+<rect x="1" y="1" width="766" height="462" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="30" font-size="19" font-weight="600" text-anchor="middle">区间 Newton：固定含根性质并逐步缩小包围</text>
+<rect x="84" y="56" width="624" height="155" rx="5" fill="#f4f7f9"/>
+<text x="108" y="78" font-weight="600">第一次：统一横坐标 [1,2]</text>
+<path d="M346.58701 101V196" stroke="#657d95" stroke-dasharray="4 4" stroke-width="1.4"/>
+<path d="M108 112H684" stroke="#8496a6" stroke-width="8" stroke-linecap="round"/><text x="108" y="98" text-anchor="middle" fill="#26394a">1</text><text x="684" y="98" text-anchor="middle" fill="#26394a">2</text>
+<text x="684" y="133" text-anchor="end">X₀，宽度 1</text>
+<path d="M324 158H360" stroke="#267e85" stroke-width="10" stroke-linecap="round"/>
+<path d="M324 151L279 144" stroke="#267e85"/><text x="276" y="140" fill="#267e85" text-anchor="end">11/8</text>
+<path d="M360 151L396 144" stroke="#267e85"/><text x="399" y="140" fill="#267e85">23/16</text>
+<text x="684" y="163" text-anchor="end" fill="#267e85">X₁，宽度 1/16</text>
+<text x="346.58701" y="194" text-anchor="middle" fill="#657d95">√2</text>
+<rect x="84" y="230" width="624" height="183" rx="5" fill="#f4f7f9"/>
+<text x="108" y="252" font-weight="600">第二次：放大 X₁（横轴比例 ×16）</text>
+<path d="M469.39219 274V399" stroke="#657d95" stroke-dasharray="4 4" stroke-width="1.4"/>
+<path d="M108 282H684" stroke="#267e85" stroke-width="8" stroke-linecap="round"/><text x="108" y="271" text-anchor="middle" fill="#26394a">11/8</text><text x="684" y="271" text-anchor="middle" fill="#26394a">23/16</text>
+<text x="684" y="307" text-anchor="end">X₁，宽度 1/16</text>
+<path d="M468 342H471.27273" stroke="#9a623e" stroke-width="5" stroke-linecap="round"/>
+<path d="M468 338L390 322" stroke="#9a623e"/><text x="387" y="318" text-anchor="end" fill="#9a623e">181/128</text>
+<path d="M471.27273 338L551.27273 324" stroke="#9a623e"/><text x="554.27273" y="320" fill="#9a623e">3983/2816</text>
+<text x="684" y="363" text-anchor="end" fill="#9a623e">X₂，宽度 1/2816</text>
+<text x="469.39219" y="393" text-anchor="middle" fill="#657d95">√2</text>
+<text x="384" y="441" text-anchor="middle">两面板横轴尺度不同；第二次相对于第一次，区间宽度缩小 176 倍。</text>
+</g></svg>
