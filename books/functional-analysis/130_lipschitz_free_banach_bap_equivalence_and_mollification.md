@@ -23,7 +23,7 @@ $$
 |\chi(r)-\chi(s)|\le\epsilon\log(s/r).
 $$
 
-由于 $u\mapsto\chi(Re^u)$ 是将仿射函数的值截断于区间 $[0,1]$ 所得函数，故 Lipschitz 常数不超过 $\epsilon$；并且非增。定义
+实际上，对任意 $u\in\mathbb R$，有 $\chi(Re^u)=\max(0,\min(1,1-\epsilon u))$。截断 $s\mapsto\max(0,\min(1,s))$ 为 $1$-Lipschitz 且非减，故 $u\mapsto\chi(Re^u)$ 非增且 Lipschitz 常数不超过 $\epsilon$。令 $u=\log(r/R)$、$v=\log(s/R)$，即得上述差估计。定义
 
 $$
 h(x)=\chi(\|x\|)\delta_x.
@@ -56,7 +56,7 @@ $$
 H(x)=\int_E h(x-u)\rho(u)\,du.
 $$
 
-由于 $h$ 连续紧支撑，Bochner 积分存在。由原映射的 Lipschitz 估计，
+对正维 $E$，核 $\rho$ 连续紧支撑，$h$ 连续紧支撑且全局 Lipschitz，故对每个 $x$，$u\mapsto h(x-u)\rho(u)$ 连续紧支撑，Bochner 可积。由积分范数不等式及 $\int_E\rho=1$，有 $\|H(x)-h(x)\|\le\int_E\|h(x-u)-h(x)\|\rho(u)du\le(1+\epsilon)\delta$，且任意 $x,y$ 满足 $\|H(x)-H(y)\|\le\int_E\|h(x-u)-h(y-u)\|\rho(u)du\le(1+\epsilon)\|x-y\|$。因而
 
 $$
 \|H-h\|_\infty\le(1+\epsilon)\delta,\qquad
@@ -69,9 +69,9 @@ $$
 \|h_\eta-h\|_\infty\le\eta.
 $$
 
-为此，在 $h$ 的紧像中取有限 $\eta$-网，按有限网点的顺序进行 Borel 分区，并令支撑之外取零。从而 $h_\eta$ 有限值且紧支撑，取值张成一个有限维子空间。
+取紧集 $K=\{x\in E:\|x\|\le Re^{1/\epsilon}\}$，$h$ 在其外为零。紧集 $h(K)$ 具有有限 $\eta$-网，记其网点为 $v_1,\ldots,v_m$。对 $x\in K$，取满足 $\|h(x)-v_j\|\le\eta$ 的最小指标 $j$，定义 $h_\eta(x)=v_j$；该指标由有限个连续函数的闭/开条件确定，故各取值集合为 Borel 集。在 $K$ 外令 $h_\eta=0$。因此 $h_\eta$ 为有限值强可测有界且紧支撑的函数，满足上述一致误差界，像包含于 $\operatorname{span}\{v_1,\ldots,v_m\}$。
 
-令 $H_\eta=h_\eta*\rho$，则 $H_\eta$ 的值均属于该有限维子空间，且 $\|H_\eta-H\|_\infty\le\eta$。平滑后两映射之差也满足相应的 Lipschitz 估计。将卷积改写为另一等价形式，令 $b=h_\eta-h$，
+令 $H_\eta=h_\eta*\rho$，该 Bochner 积分存在（$h_\eta$ 有限值有界且核具有紧支撑），而且取值于上述有限维闭子空间。由 $\|h_\eta-h\|_\infty\le\eta$ 及非负核的积分为一，得 $\|H_\eta-H\|_\infty\le\eta$。令 $b=h_\eta-h$，其强可测且有界紧支撑。卷积换元给
 
 $$
 H_\eta(x)-H(x)=\int_E b(v)\rho(x-v)\,dv.
@@ -87,7 +87,7 @@ $$
 \end{aligned}
 $$
 
-最后一步对连接 $x-v$ 与 $y-v$ 的直线应用微积分基本定理，继而对 $v$ 积分并平移变量。导函数具有紧支撑，故 $C_\rho=\int\|D\rho(w)\|_{E^*}dw<\infty$。该常数可以依赖于 $\delta$ 及 $E$ 的维数，固定平滑核后常数有限，并且 $\eta$ 可以任意缩小。因此
+最后一个不等式来自沿标量核自变量的线段应用微积分基本定理：$|\rho(x-v)-\rho(y-v)|\le\|x-y\|\int_0^1\|D\rho(y-v+t(x-y))\|_{E^*}dt$。由于被积函数非负，由 Tonelli 定理交换 $v,t$ 积分，然后对每个 $t$ 平移、反射变量 $v$；Lebesgue 测度保持，故右端积分为 $\|x-y\|C_\rho$，其中 $C_\rho=\int_E\|D\rho(w)\|_{E^*}dw<\infty$（导函数连续紧支撑）。固定核后 $C_\rho$ 有限，故可通过减小 $\eta$ 控制该 Lipschitz 误差。由三角不等式，
 
 $$
 \operatorname{Lip}(H_\eta)\le1+\epsilon+\eta C_\rho.
@@ -99,13 +99,13 @@ $$
 
 **定理。** 对每个有限维实 Banach 空间 $E$，自由空间 $\mathcal F(E)$ 具有度量逼近性质。
 
-**证明。** 给定需逼近的有限点集 $F\subset E$，选择 $R$ 使其都位于半径 $R$ 球内。使用前两节构造 $H_\eta$，令 $\eta C_\rho\le\epsilon$，再中心化 $u(x)=H_\eta(x)-H_\eta(0)$，于是 $u(0)=0$、取值张成有限维，且 $\operatorname{Lip}(u)\le1+2\epsilon$。由于 $h(0)=0$、在半径 $R$ 球内 $h=\delta$，有
+**证明。** 零维情形 $\mathcal F(E)=\{0\}$，直接成立。以下 $E$ 为正维，给定需逼近的有限点集 $F\subset E$，选择 $R>0$ 使其都位于半径 $R$ 球内。使用前两节构造 $H_\eta$，令 $\eta C_\rho\le\epsilon$，再中心化 $u(x)=H_\eta(x)-H_\eta(0)$，于是 $u(0)=0$、取值张成有限维，且 $\operatorname{Lip}(u)\le1+2\epsilon$。由于 $h(0)=0$、在半径 $R$ 球内 $h=\delta$，有
 
 $$
 \|u(x)-\delta_x\|\le2\big((1+\epsilon)\delta+\eta\big)\qquad(x\in F).
 $$
 
-将 $u$ 除以 $1+2\epsilon$ 定义 $\widetilde u$，其 Lipschitz 常数不超过一。对 $\|x\|\le R$，
+将 $u$ 除以 $1+2\epsilon$ 定义 $\widetilde u$，则 $\widetilde u(0)=0$，其像张成有限维，且 Lipschitz 常数不超过一。由于上一估计的证明只需 $h(x)=\delta_x$ 及 $h(0)=0$，对整个 $\|x\|\le R$ 的球均成立；又 $\|\delta_x\|=\|x\|\le R$，故
 
 $$
 \|\widetilde u(x)-\delta_x\|
@@ -113,9 +113,9 @@ $$
 \le2(1+\epsilon)\delta+2\eta+2\epsilon R.
 $$
 
-对任意给定的逼近精度，先选取 $\epsilon$ 充分小以控制最后一项，再选取 $\delta$ 充分小（固定 $\rho$ 后 $C_\rho$ 有限），最后选取 $\eta$ 充分小以同时控制 $\eta C_\rho$ 与误差。由第129.2节判据，可用范数不超过一的有限秩算子以任意精度逼近任意有限点评价集合，故整个自由空间具有 MAP。证毕。
+对给定目标误差 $\tau>0$，先选 $\epsilon>0$ 使 $2\epsilon R<\tau/3$，再选 $\delta>0$ 使 $2(1+\epsilon)\delta<\tau/3$，并选定支撑半径不超过 $\delta$ 的非负光滑归一核 $\rho$。此时 $C_\rho$ 已固定且有限，故可取 $\eta>0$ 使 $2\eta<\tau/3$ 且 $\eta C_\rho\le\epsilon$。因此 $\widetilde u$ 为保基点的有限维值域映射，$\operatorname{Lip}(\widetilde u)\le1$，对所有待逼近点 $x\in F$ 误差小于 $\tau$。第129.2节判据给出自由空间的 MAP。证毕。
 
-如果 $E=\{0\}$，自由空间为零，结论显然。在正维情形中构造的关键是最终的逼近常数恰为一，而不是某个随维数增长的常数；这将使不同维数的自由空间近似可以统一组合。
+在正维情形中构造的关键是最终的逼近常数恰为一，而不是某个随维数增长的常数；这将使不同维数的自由空间近似可以统一组合。
 
 ## 130.4 从 Banach 空间的 BAP 到自由空间的 BAP
 
@@ -157,7 +157,7 @@ $$
 T=\beta_X S J_X:X\to X.
 $$
 
-该算子为有限秩，且范数不超过 $\Lambda$，并在原有限集合上可实现任意精度的逼近。结合上一节得到
+该算子为有限秩，且 $\|T\|\le\|\beta_X\|\|S\|\|J_X\|\le\Lambda$。因为 $\beta_XJ_X=I_X$，对每个待逼近向量 $x$ 有 $\|Tx-x\|\le\|\beta_X\|\|SJ_Xx-J_Xx\|=\|SJ_Xx-J_Xx\|$，故可在原有限集合上达到任意精度的逼近。零空间情形 $X=\{0\}$、$\mathcal F(X)=\{0\}$ 均有 MAP。结合上一节得到
 
 **定理（可分情形的等价性）。** 对任意可分实 Banach 空间 $X$、任意 $\Lambda\ge1$，
 

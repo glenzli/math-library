@@ -6810,7 +6810,7 @@ $$
 
 设 $A\subset M$ 含基点，任意单位 Lipschitz 函数定义于 $M$ 后限制至 $A$ 不增范数，反之，由习题1的公式得到保持范数的延拓。因此任意由 $A$ 点评价组成的有限分子的自由范数在 $A,M$ 中相同。有限分子上的自然映射线性等距，延拓到完备自由空间后仍为等距嵌入。
 
-本题净分子 $\mu-\nu=(\delta_0-\delta_5)/2$，点2处的公共质量抵消。正质量点0与负质量点5的唯一净直接计划为 $1/2$ 单位质量沿距离5的路径运输，故 $W_1(\mu,\nu)=5/2$。由 $\|\delta_0-\delta_5\|=5$ 的等距嵌入性质亦知自由范数为 $5/2$。原概率耦合可将点2的共同质量作零距离自耦合，其余质量按净运输计划运输。
+本题的 $\delta_0,\delta_2,\delta_5$ 在概率测度表达式中为 Dirac 质量；在自由空间中则取相应点评价泛函。抵消点2处共同质量后，有限净分子为 $(\delta_0-\delta_5)/2$。净正质量点0、净负质量点5之间只有一个可行直接运输计划，流量为 $1/2$，距离为5，故 $W_1(\mu,\nu)=5/2$。自由空间由等距嵌入性质满足 $\|\delta_0-\delta_5\|=5$，故 $\|\mu-\nu\|_{\mathcal F}=5/2$。原耦合由净计划加上点2处 $1/2$ 质量的零距离自耦合给出。
 
 </div>
 
@@ -6859,7 +6859,7 @@ $$
 
 <div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
 
-映射 $x\mapsto h_x=\mathbf1_{[o,x]\cap T_\infty}$ 保持距离，因为两个指标函数差的 $L^1$ 范数恰等于对称差长度 $d(x,y)$。由自由空间泛性质得线性化 $H$，范数不超过1。对任意有限分子 $\gamma=\sum_i c_i\delta_{y_i}$，取各根弧之并组成有限实树，以所有端点和分叉点作顶点。由第127章子空间等距性，该分子相对于有限顶点度量和原空间的自由范数一致。按习题1，范数等于各边长度乘切割质量绝对值之和。$H\gamma=\sum_i c_i h_{y_i}$ 在每条边内部为对应切割质量常数；除零测度端点外各边两两不交，故其 $L^1$ 范数恰相同。故映射在有限分子空间等距，连续延拓至全空间仍等距且值域闭。
+映射 $x\mapsto h_x=\mathbf1_{[o,x]\cap T_\infty}$ 保持基点和距离，由126章泛性质给有界线性算子 $H$，范数不超过一。对任意有限分子 $\gamma=\sum_i c_i\delta_{y_i}$，取各根弧之并形成有限实树，并以根、所有 $y_i$（即使在某长根弧的内部）、所有末端及分叉点为有限顶点集合。加上基点系数而保持零总质量。由127.4节子空间等距性，分子在有限顶点度量和原空间中的自由范数相同，由习题128.1等于各边长度乘对应切割质量的绝对值。另一方面 $H\gamma=\sum_i c_i h_{y_i}$ 在每条不含其他支撑点或分叉点的边内部，取值为其远根一侧全部支撑点的系数和，且在有限子树之外为零；各边仅在零测度的端点相交，各边测度等于普通弧长。因此 $H\gamma$ 的 $L^1$ 范数与分子自由范数相同。由有限分子空间稠密性，$H$ 在整个自由空间中等距，因而值域闭。
 
 任意添加弧 $A_n$ 内的有向子区间 $(v,w]$，其中 $w$ 比 $v$ 更远离根，指标函数在 $L^1$ 中等于 $h_w-h_v$，属于 $H$ 的像。每条弧上的区间阶梯函数稠密；各添加弧两两不交且至多可数，所以先将函数限制于有限多条弧（$L^1$ 绝对积分尾趋零），再分别以阶梯函数逼近，可得到全 $L^1$ 的稠密子空间。该稠密子空间包含于闭值域，故 H 满射。
 
@@ -6873,7 +6873,7 @@ $$
 \gamma=s\delta_a+t\delta_b-(s+t)\delta_c.
 $$
 
-上述表示给出保基点差分的自然等距嵌入。星形树的三条切割边分别包含一个叶子，长度均为1，所以范数是 $|s|+|t|+|s+t|$。在整棵树的长度模型中，它对应三个分支上分别为常数 $s,t,-s-t$ 的函数。所有这样的向量构成二维实空间（前两个常数任意，第三个由总质量为零的条件确定）。而整棵树自由空间为三个 $L^1(0,1)$ 的 $\ell^1$ 直和，允许每条分支上的任意可积函数，因而嵌入的像为真子空间。因此该等距嵌入不是满射。
+这是自然等距嵌入：$c$ 为新基点时，$a,b$ 对应旧自由空间的差分 $\delta_a-\delta_c,\delta_b-\delta_c$；把定义在叶子集上、新基点取零的测试函数作 McShane 延拓再减去旧根处的值，因分子总质量为零，不改变评价值，故由限制与延拓得范数一致。三条切割边的长度均为1，其远根质量为 $s,t,-s-t$，故范数为 $|s|+|t|+|s+t|$。在整树长度空间中，该子空间对应三个分支上的常数函数 $s,t,-s-t$；前两常数任意，第三由总质量零确定，故维数为2。整树自由空间为三个 $L^1(0,1)$ 的 $\ell^1$ 直和，例如仅在某分支上取一个非恒定区间指标函数就不属于该像。因此嵌入非满射。
 
 </div>
 
@@ -6894,13 +6894,13 @@ $$
 
 <div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
 
-设有限集合 $A$ 上有任意精度的保基点映射 $u$，其 Lipschitz 常数不超 $\Lambda$ 且像张成有限维子空间。第126章的线性化给 $\widehat u$，范数不超 $\Lambda$，由于像包含在指定有限维子空间，稠密点评价张成的连续延拓仍落在此闭子空间，所以是有限秩算子。给有限多分子 $\gamma_l=\sum_i t_{li}\delta_{x_{li}}$，取其所需点的有限并。若 $u$ 在每点评价的误差不超 $\kappa$，则
+假设对每个有限点集 $A\subset M$ 和任意给定误差，存在定义在整个 $M$ 上的保基点 Lipschitz 映射 $u:M\to\mathcal F(M)$，其 Lipschitz 常数不超过 $\Lambda$，且其值域张成有限维子空间，在 $A$ 上逼近相应点评价。由第126章得有界线性算子 $\widehat u$，$\|\widehat u\|\le\Lambda$，且有限点评价组合的像属于指定的有限维张成；由于它是闭子空间且有限分子稠密，线性化的全空间值域仍包含于其中，故有限秩。对有限多个分子 $\gamma_l=\sum_it_{li}\delta_{x_{li}}$，取所有所涉点的有限并作为 $A$。若在 $A$ 上的误差不超过 $\kappa$，则
 
 $$
 \|\widehat u\gamma_l-\gamma_l\|\le\kappa\sum_i|t_{li}|.
 $$
 
-取充分小 $\kappa$ 可同时逼近所有分子。利用稠密性和统一范数界推广到任意有限集，即得有界逼近性质。反之，，有限秩算子 $S$ 确定 $u(x)=S\delta_x$，范数界传递为 Lipschitz 界，自由点集的逼近就是 $\delta_x$ 的逼近。
+给定任意有限向量集 $F\subset\mathcal F(M)$ 及 $\eta>0$，为每个 $\xi\in F$ 选分子 $\gamma_\xi$ 使 $\|\xi-\gamma_\xi\|<\eta/[2(\Lambda+1)]$。对这些分子取充分小的 $\kappa>0$，得到同一个有限秩算子 $\widehat u$ 使各分子误差至多 $\eta/2$。由统一范数界，$\|\widehat u\xi-\xi\|\le(\Lambda+1)\|\xi-\gamma_\xi\|+\|\widehat u\gamma_\xi-\gamma_\xi\|<\eta$，得 $\Lambda$-BAP。反向由 $\Lambda$-BAP 对 $\{\delta_x:x\in A\}$ 取有限秩 $S$，令 $u(x)=S\delta_x$，则 $u(o)=0$、$\operatorname{Lip}(u)\le\|S\|$，值域包含于有限维 $S(\mathcal F(M))$ 且满足指定误差界。
 
 线性化是在点评价泛函的线性组合上定义，因此所需条件为该值域线性张成有限维，无须仅具有有限个取值。若连续映射在连通的 $M$ 上只有有限值，则必为常值映射，因为连通集的连续像连通，而有限度量空间的连通子集只能是单点。故一般不能以任意精度逼近多个不同的点评价泛函。
 
@@ -6939,7 +6939,7 @@ $$
 
 由泛性质，保基点 Lipschitz 映射 $r$ 的线性化为 $\widehat r:\mathcal F(M)\to\mathcal F(A)$，其范数不超过 $L$。由 McShane 延拓定理得子度量空间自由空间的等距嵌入 $J:\mathcal F(A)\to\mathcal F(M)$。对每个 $a\in A$，$\widehat rJ\delta_a=\delta_{r(a)}=\delta_a$，由稠密性知 $\widehat rJ=I$，故 $J\widehat r$ 为到该像空间的有界投影。
 
-若原空间有 $\Lambda$-BAP，给定 $\mathcal F(A)$ 的有限集合 $F$，可取范数不超过 $\Lambda$ 的有限秩近似 $S$ 在 $JF$ 上任意精度逼近恒等。组合 $T=\widehat r S J$ 的范数不超过 $\Lambda L$，有限秩且在 $F$ 上误差不超过原误差乘 $L$。由有限集判据得 $\Lambda L$-BAP。当 $L=1,\Lambda=1$ 时，该空间具有 MAP。
+若 $A$ 为单点，则自由空间为零，直接有 MAP；以下 $A$ 含两个不同点，回缩恒等于 $A$ 推出 $L\ge1$。若原空间有 $\Lambda$-BAP，给定 $\mathcal F(A)$ 的有限集合 $F$，可取范数不超过 $\Lambda$ 的有限秩近似 $S$ 在 $JF$ 上任意精度逼近恒等。组合 $T=\widehat r S J$ 的范数不超过 $\Lambda L$，有限秩且在 $F$ 上误差不超过原误差乘 $L$。由有限集判据得 $\Lambda L$-BAP。当 $L=1,\Lambda=1$ 时，该空间具有 MAP。
 
 </div>
 
@@ -6966,7 +6966,7 @@ $$
 
 <div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
 
-取非负光滑核 $\rho$ 其积分为1，且支撑于半径 $\delta$ 球。对于有界连续 $h$，卷积可定义为 Bochner 积分，由范数积分不等式，
+在正维有限维空间 $E$ 上，选非负光滑紧支撑核 $\rho$，积分为1，支撑于半径 $\delta>0$ 的闭球。若 $h:E\to\mathcal F(E)$ 为有界 Lipschitz 映射，则对每个 $x$，$h(x-u)\rho(u)$ 连续紧支撑，Bochner 积分存在。由积分范数不等式，
 
 $$
 \|H(x)-h(x)\|\le \int\|h(x-u)-h(x)\|\rho(u)du
@@ -6975,7 +6975,7 @@ $$
 
 且对 $x,y$，在同一积分变量 $u$ 下比较两点处的卷积值，得到 $\|H(x)-H(y)\|\le\operatorname{Lip}(h)\|x-y\|$。因此卷积平滑不增加 Lipschitz 常数。
 
-由于 $h$ 连续且具有紧支撑，其像为紧集，取有限值 Borel 函数 $h_\eta$ 使 $\|h_\eta-h\|_\infty\le\eta$，其像张成有限维空间。定义 $H_\eta=h_\eta*\rho$，其值仍在该子空间中。令 $b=h_\eta-h$，差映射的增量范数可估计为
+因 $h$ 连续紧支撑，其值域为紧集。取该紧集的有限 $\eta$-网，使用最小可行网点指标的 Borel 分区选取 $h_\eta$，在原紧支撑之外取零，故 $\|h_\eta-h\|_\infty\le\eta$，且 $h_\eta$ 为强可测的有界有限值紧支撑函数。定义 $H_\eta=h_\eta*\rho$，其 Bochner 积分仍在有限维闭子空间 $\operatorname{span}h_\eta(E)$ 中。令 $b=h_\eta-h$，则该差映射的增量可估计为
 
 $$
 \left\|\int b(v)[\rho(x-v)-\rho(y-v)]dv\right\|
@@ -6988,7 +6988,7 @@ $$
 
 <div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
 
-给定待逼近有限点集 $F$，选取半径 $R$ 使其包含于相应球内。先依前两题构造 $h$，再构造 $H_\eta$，满足 $\operatorname{Lip}(H_\eta)\le1+\epsilon+\eta C_\rho$ 和 $\|H_\eta-h\|_\infty\le(1+\epsilon)\delta+\eta$，后一个估计由两次值近似的误差相加得到。取 $\eta C_\rho\le\epsilon$，中心化并缩放为
+若 $E$ 为零空间，则 $\mathcal F(E)=\{0\}$，MAP 直接成立。否则取任意待逼近有限点集 $F$ 与目标误差 $\tau>0$，选 $R>0$ 使 $F$ 包含在对应闭球内。按前两题构造 $h$ 和 $H_\eta$，满足 $\operatorname{Lip}(H_\eta)\le1+\epsilon+\eta C_\rho$、$\|H_\eta-h\|_\infty\le(1+\epsilon)\delta+\eta$。先选 $\epsilon>0$ 使 $2\epsilon R<\tau/3$，次选 $\delta>0$ 使 $2(1+\epsilon)\delta<\tau/3$，固定核 $\rho$ 后再选 $\eta>0$ 使 $\eta C_\rho\le\epsilon$ 且 $2\eta<\tau/3$。中心化并缩放为
 
 $$
 u(x)=(H_\eta(x)-H_\eta(0))/(1+2\epsilon).
@@ -7021,7 +7021,7 @@ $$
 
 <div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
 
-设可分实 Banach 空间 $X$ 的自由空间具有 $\Lambda$-BAP。由第126章得到 $\beta_X:\mathcal F(X)\to X$ 和 $J_X:X\to\mathcal F(X)$，均范数一，且 $\beta_XJ_X=I_X$。给定有限集合 $F\subset X$，选择自由空间的有限秩算子 $S$，范数不超过 $\Lambda$，使 $\|SJ_Xx-J_Xx\|\le\eta$ 对 $x\in F$ 成立。则 $T=\beta_X S J_X$ 为 $X$ 上有限秩算子，范数不超过 $\Lambda$，且
+设可分实 Banach 空间 $X$ 的自由空间具有 $\Lambda$-BAP。若 $X=\{0\}$，结论平凡。以下 $X\ne\{0\}$。由第126章得到 $\beta_X:\mathcal F(X)\to X$ 和 $J_X:X\to\mathcal F(X)$，均范数一，且 $\beta_XJ_X=I_X$。给定有限集合 $F\subset X$，选择自由空间的有限秩算子 $S$，范数不超过 $\Lambda$，使 $\|SJ_Xx-J_Xx\|\le\eta$ 对 $x\in F$ 成立。则 $T=\beta_X S J_X$ 为 $X$ 上有限秩算子，范数不超过 $\Lambda$，且
 
 $$
 \|Tx-x\|=\|\beta_X(SJ_Xx-J_Xx)\|\le\eta.
@@ -7045,7 +7045,7 @@ $d_f(a)$ 非增且右连续，因为当 $a_n\downarrow a$ 时 $1_{\{|f|>a_n\}}\u
 </div>
 <div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
 
-若 $f=g+h$、$a=\|h\|_\infty$，则 $(|f|-a)_+\le|g|$，故分解代价不小于 $J_t(a)=ta+\int_a^\infty d_f(u)du$。反之，对有限 $J_t(a)$ 取 $h=\operatorname{sgn}(f)\min(|f|,a)$、$g=f-h$，则代价至多 $J_t(a)$，故 $K=\inf_aJ_t(a)$。任意 $a$ 有 $J_t(a)\ge\int_0^\infty\min(t,d_f(u))du$。因为 $d_f(u)$ 非增，取 $a=f^*(t)$ 时在 $u<a$ 的部分 $d_f(u)>t$、在 $u>a$ 的部分 $d_f(u)\le t$，故取该阈值达到下界。这里 $a$ 有限，因为 $f\in L^1+L^\infty$ 的大阈值处的分布函数趋零。应用 Tonelli 定理与重排的等分布性得 $\int_0^\infty\min(t,d_f(u))du=\int_0^t f^*(s)ds$。阈值截断可在原子上直接减去固定振幅，不需切分原子或选取任意给定测度的子集。
+若 $f=g+h$，$g\in L^1,h\in L^\infty$，令 $a=\|h\|_\infty$，则 $(|f|-a)_+\le|g|$ 几乎处处，故分解代价至少为 $J_t(a)=ta+\int_a^\infty d_f(u)du$。反之，若 $J_t(a)<\infty$，取 $h=\operatorname{sgn}(f)\min(|f|,a)$（非零点符号为 $f/|f|$，零点取零）、$g=f-h$，得 $\|h\|_\infty\le a$、$\|g\|_1=\int_a^\infty d_f(u)du$。故 $K=\inf_{a\ge0}J_t(a)$ 且有有限候选值。任意 $a$ 都满足 $J_t(a)\ge\int_0^\infty\min(t,d_f(u))du$。由固定的原分解，大阈值处 $d_f(u)\le\|g\|_1/(u-\|h\|_\infty)$，趋零，故 $a=f^*(t)$ 有限。对 $u<a$ 有 $d_f(u)>t$；对 $u>a$，可行阈值集合有小于 $u$ 的元素，故 $d_f(u)\le t$，于是此次 $J_t(a)$ 精确等于下界，并由已有有限候选值知它有限。Tonelli 与重排等分布性质给最小值 $\int_0^t f^*(s)ds$。阈值截断作用于函数模值，不需要切分原子。
 
 </div>
 <div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
@@ -7059,12 +7059,12 @@ $$
 </div>
 <div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
 
-$f=A1_E$ 的重排等于 $A1_{(0,m)}$，故 $K(t,f)=A\min(t,m)$。对于 $q<\infty$，
+由 $\mu(E)=m\in(0,\infty)$，$f=A1_E$ 的递减重排为 $f^*=|A|1_{(0,m)}$（忽略端点），故 $K(t,f)=|A|\min(t,m)$。当 $A=0$ 时各范数为零。对 $1\le q<\infty$ 及 $0<\theta<1$，
 $$
-\|f\|_{\theta,q;K}^q=A^q\int_0^m t^{q(1-\theta)-1}dt+A^qm^q\int_m^\infty t^{-q\theta-1}dt
-=A^qm^{q(1-\theta)}\left(\frac1{q(1-\theta)}+\frac1{q\theta}\right).
+\|f\|_{\theta,q;K}^q=|A|^q\int_0^m t^{q(1-\theta)-1}dt+|A|^qm^q\int_m^\infty t^{-q\theta-1}dt
+=|A|^qm^{q(1-\theta)}\left(\frac1{q(1-\theta)}+\frac1{q\theta}\right).
 $$
-而 $q=\infty$ 时函数在 $t=m$ 前递增、其后递减，最大为 $Am^{1-\theta}$。对 $(0,1)$ 上 $f=x^{-1/p}$，非增重排即 $f^*(t)=t^{-1/p}$ 当 $0<t<1$，之后为零，因此 $\sup t^{1/p}f^*=1$。但 $\int_0^1 f^p=\int_0^1dx/x=+\infty$，故弱 $L^p$ 并不意味着强 $L^p$。
+因此有限 $q$ 时 $\|f\|_{\theta,q;K}=|A|m^{1-\theta}(1/[q(1-\theta)]+1/(q\theta))^{1/q}$。当 $q=\infty$，$t^{-\theta}K(t,f)$ 在 $t\le m$ 时为 $|A|t^{1-\theta}$，在 $t\ge m$ 时为 $|A|mt^{-\theta}$，所求上确界为 $|A|m^{1-\theta}$。对 $1<p<\infty$，在 $(0,1)$ 上令 $f(x)=x^{-1/p}$，则其重排为 $f^*(t)=t^{-1/p}$ 当 $0<t<1$，而 $t\ge1$ 时为零。故 $\sup_{t>0}t^{1/p}f^*(t)=1$，但 $\int_0^1|f(x)|^pdx=\int_0^1dx/x=+\infty$，即此函数属于弱 $L^p$ 而不属于强 $L^p$。
 
 </div>
 
@@ -7089,7 +7089,7 @@ $$
 </div>
 <div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
 
-取 $f_u=f1_{\{|f|\le u/M_\infty\}}$，则 $\|Tf_u\|_\infty\le M_\infty\|f_u\|_\infty\le u$，所以 $d_{Tf}(2u)\le M_0^{p_0}u^{-p_0}\int_{|f|>u/M_\infty}|f|^{p_0}$。乘层蛋糕因子并交换积分，
+设 $p_0<p<\infty$。取 $f_u=f1_{\{|f|\le u/M_\infty\}}$、$f^u=f-f_u$。大振幅块的 $p_0$ 次积分由 $(u/M_\infty)^{p_0-p}\|f\|_p^p$ 控制、小振幅块本质有界，因此两端假设均可应用，且 $\|Tf_u\|_\infty\le M_\infty\|f_u\|_\infty\le u$，所以 $d_{Tf}(2u)\le M_0^{p_0}u^{-p_0}\int_{|f|>u/M_\infty}|f|^{p_0}$。乘层蛋糕因子并交换积分，
 $$
 \|Tf\|_p^p\le p2^pM_0^{p_0}\int |f|^{p_0}\frac{(M_\infty |f|)^{p-p_0}}{p-p_0}\,d\mu
 =2^p\frac p{p-p_0}M_0^{p_0}M_\infty^{p-p_0}\|f\|_p^p.
@@ -7099,7 +7099,7 @@ $$
 </div>
 <div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
 
-对每个 $x\in E_\lambda$ 选取平均值大于 $\lambda$ 的开中心区间，覆盖任意紧集 $K\subset E_\lambda$，取有限子覆盖。按长度从大到小每次保留最长的剩余区间，并删除所有相交者。所选区间两两不交；若长度为 $\ell$ 的被删除区间与长度 $L\ge\ell$ 的所选区间相交，则两中心距小于 $(L+\ell)/2$，其任一点距保留区间中心不超过 $L/2+\ell\le3L/2$，故整个删除区间在三倍扩张中。于是 $|K|\le3\sum |I|\le3\lambda^{-1}\sum\int_I|f|\le3\lambda^{-1}\|f\|_1$。由内正则性得 $d_{Mf}(\lambda)\le3\|f\|_1/\lambda$。由于 $\|Mf\|_\infty\le\|f\|_\infty$ 且算子次线性，代入前题 $p_0=1,M_0=3,M_\infty=1$ 得 $\|Mf\|_p\le2(3p/(p-1))^{1/p}\|f\|_p$，$p>1$。
+固定 $\lambda>0$，令 $E_\lambda=\{x:Mf(x)>\lambda\}$；其可测性由有理半径上确界（固定半径的区间平均关于中心连续）得到。对每个 $x\in E_\lambda$ 选平均值大于 $\lambda$ 的开中心区间；对任意非空紧集 $K\subset E_\lambda$ 取有限子覆盖。每次选择剩余区间中的最长者，删去所有与其相交的区间，所得选定区间两两不交。若长度 $\ell$ 的删除区间与长度 $L\ge\ell$ 的所选区间相交，则两中心距小于 $(L+\ell)/2$，故删除区间任一点距所选中心小于 $L/2+\ell\le3L/2$，从而被所选区间的同中心三倍扩张覆盖。于是 $|K|\le3\sum |I|\le3\lambda^{-1}\sum\int_I|f|\le3\lambda^{-1}\|f\|_1$；空紧集亦满足。对 $E_\lambda\cap[-R,R]$ 用内正则性再令 $R\to\infty$，得 $d_{Mf}(\lambda)\le3\|f\|_1/\lambda$。由 $\|Mf\|_\infty\le\|f\|_\infty$ 及次线性，应用132.3节（$p_0=1,M_0=3,M_\infty=1$）得 $\|Mf\|_p\le2(3p/(p-1))^{1/p}\|f\|_p$，其中 $1<p<\infty$。
 
 </div>
 <div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
