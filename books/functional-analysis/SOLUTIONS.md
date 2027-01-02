@@ -1581,7 +1581,7 @@ $$
 
 <div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
 
-**解。** 若 $\|U_t-I\|\to0$，则 $\|J_a-I\|\le\sup_{0\le s\le a}\|U_s-I\|\to0$，且 $\operatorname{ran}J_a\subseteq D(G)$。充分小的 $a$ 使 $J_a$ 由 Neumann 级数可逆，于是 $D(G)=\mathcal H$。$G$ 是闭算子，闭图像定理给它有界，故 $H=-iG$ 有界。反过来若 $H$ 有界且定义在全空间，(21.2) 对每个 $x$ 都成立，因 $\|U_s\|=1$ 得 $\|(U_t-I)x\|\le |t|\|H\|\|x\|$，即算子范数连续。
+**解。** 若 $\|U_t-I\|\to0$，则 $\|J_a-I\|\le\sup_{0\le s\le a}\|U_s-I\|\to0$，且 $\operatorname{ran}J_a\subseteq D(G)$。充分小的 $a$ 使 $J_a$ 由 Neumann 级数可逆，于是 $D(G)=\mathcal H$。$G$ 是闭算子，由闭图像定理知它有界，故 $H=-iG$ 有界。反过来若 $H$ 有界且定义在全空间，(21.2) 对每个 $x$ 都成立，因 $\|U_s\|\le1$ 得 $\|(U_t-I)x\|\le |t|\|H\|\|x\|$，即算子范数连续。此估计亦覆盖零 Hilbert 空间。
 
 </div>
 

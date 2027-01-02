@@ -4,7 +4,7 @@
 
 ## 22.1　对轨道作 Laplace 积分，得到一步隐式解
 
-设 $X$ 为 Banach 空间。收缩半群 $(T(t))_{t\ge0}$ 满足 $T(0)=I$、$T(t+s)=T(t)T(s)$、$\|T(t)\|\le1$。强连续指每个 $x\in X$ 的轨道在 $0$ 右连续；半群性质与收缩界随即给全时段连续。生成元 $A$ 由 $h\downarrow0$ 的强差商定义，$D(A)$ 为存在该极限的向量。与[上一章](21_stone_unitary_groups_and_selfadjoint_generators.md)的酉群不同，这里不需要负时间或逆算子。
+设 $X$ 为 Banach 空间。收缩半群是一族有界线性算子 $(T(t))_{t\ge0}$，满足 $T(0)=I$、$T(t+s)=T(t)T(s)$、$\|T(t)\|\le1$。强连续指每个 $x\in X$ 的轨道在 $0$ 右连续；半群性质与收缩界随即给全时段连续。生成元 $A$ 由 $h\downarrow0$ 的强差商定义，$D(A)$ 为存在该极限的向量。与[上一章](21_stone_unitary_groups_and_selfadjoint_generators.md)的酉群不同，这里不需要负时间或逆算子。
 
 **引理 22.1（必要的预解界）。** 对强连续收缩半群，其生成元 $A$ 稠定义且闭。对每个 $\lambda>0$，$\lambda I-A:D(A)\to X$ 双射，且
 $$
@@ -14,7 +14,12 @@ R_\lambda x=\int_0^\infty e^{-\lambda t}T(t)x\,dt,\qquad
 \tag{22.1}
 $$
 
-**证明。** 对 $x$ 取短时间平均 $h^{-1}\int_0^h T(s)x\,ds$，其右差商极限为 $(T(h)x-x)/h$，故定义域稠密。对 $x\in D(A)$，用半群性质把差商与 $T(t)$ 交换，得 $T(t)x\in D(A)$ 和 $A T(t)x=T(t)Ax$，并有
+**证明。** 固定 $a>0$，令 $x_a=a^{-1}\int_0^a T(s)x\,ds$。对 $h>0$，半群律给
+$$
+\frac{T(h)x_a-x_a}{h}
+=\frac1a\left(\frac1h\int_a^{a+h}T(s)x\,ds-\frac1h\int_0^hT(s)x\,ds\right).
+$$
+由强连续性，右边在 $h\downarrow0$ 时趋于 $(T(a)x-x)/a$，故 $x_a\in D(A)$；再由 $x_a\to x$ 得定义域稠密。对 $x\in D(A)$，用半群性质把差商与 $T(t)$ 交换，得 $T(t)x\in D(A)$ 和 $A T(t)x=T(t)Ax$，并有
 $$
 T(t)x-x=\int_0^t T(s)Ax\,ds .
 \tag{22.2}
@@ -25,7 +30,7 @@ $$
 
 ## 22.2　把无界生成元磨平成有界的，再取时间演化极限
 
-**定理 22.2（收缩版 Hille–Yosida）。** 稠定义闭算子 $A$ 生成强连续收缩半群，当且仅当对每个 $\lambda>0$，$\lambda I-A$ 双射且其逆满足 $\|(\lambda I-A)^{-1}\|\le1/\lambda$。这样的半群唯一。
+**定理 22.2（收缩版 Hille–Yosida）。** 稠定义闭线性算子 $A$ 生成强连续收缩半群，当且仅当对每个 $\lambda>0$，$\lambda I-A$ 双射且其逆满足 $\|(\lambda I-A)^{-1}\|\le1/\lambda$。这样的半群唯一。
 
 **证明。** 必要性是引理 22.1。反之，设这些预解界已知，令
 $$
@@ -46,7 +51,7 @@ $$
 $$
 利用交换性可将差算子先作用于原向量，其后两个时间演化算子均为收缩。由 $A_\lambda x\to Ax$，此族对每个定义域内向量在任意紧时间区间上一致满足 Cauchy 条件。利用收缩性和定义域稠密，将该一致 Cauchy 性推广至每个 $x\in X$，记逐向量极限为 $T(t)x$。它仍收缩、强连续；在 $T_\lambda(t+s)=T_\lambda(t)T_\lambda(s)$ 中用强收敛及统一界，可得半群等式。
 
-为核对没有改变生成元，先对 $x\in D(A)$ 积分有界指数的微分式，给 $T_\lambda(t)x-x=\int_0^t T_\lambda(s)A_\lambda x\,ds$。因 $A_\lambda x\to Ax$ 及 $T_\lambda(s)$ 强一致趋于 $T(s)$，取极限得 (22.2)，所以新生成元 $B$ 延拓 $A$。给任意 $x\in D(B)$，取 $y\in D(A)$ 使 $(\lambda I-A)y=(\lambda I-B)x$；已知延拓，等式就是 $(\lambda I-B)(x-y)=0$。由引理 22.1 对 $B$ 得该算子单射，故 $x=y$，于是 $B=A$。若有另一收缩半群 $S$ 生成同一 $A$，对 $x\in D(A)$ 求导 $s\mapsto S(t-s)T(s)x$，两项抵消，端点相等；再用稠密性得唯一。
+为核对没有改变生成元，先对 $x\in D(A)$ 积分有界指数的微分式，给 $T_\lambda(t)x-x=\int_0^t T_\lambda(s)A_\lambda x\,ds$。因 $A_\lambda x\to Ax$ 及 $T_\lambda(s)$ 强一致趋于 $T(s)$，取极限得 (22.2)，所以新生成元 $B$ 延拓 $A$。给任意 $x\in D(B)$，取 $y\in D(A)$ 使 $(\lambda I-A)y=(\lambda I-B)x$；已知延拓，等式就是 $(\lambda I-B)(x-y)=0$。由引理 22.1 对 $B$ 得该算子单射，故 $x=y$，于是 $B=A$。若有另一收缩半群 $S$ 生成同一 $A$，对 $x\in D(A)$，仿照上一章的两项差商分解，在 $0<s<t$ 对 $s\mapsto S(t-s)T(s)x$ 求导。因 $T(s)x\in D(A)$ 且 $AT(s)x=T(s)Ax$，两项抵消；轨道在端点连续，所以 $S(t)x=T(t)x$，再用稠密性得唯一。
 
 这里只证明**收缩**版本；对仅有 $\|T(t)\|\le M e^{\omega t}$ 的一般半群，预解判据须另行使用适用于一般半群的预解幂估计。上述论证针对线性算子；(22.3) 不直接适用于非线性近端迭代。
 
@@ -73,7 +78,7 @@ $$
 
 <div data-mb-exercise="ch22-ex02">
 
-**习题 22.2。** 在上题中计算 $J_\lambda$ 与 $T_\lambda(t)$ 的对角元，证明 $J_\lambda\to I$ 不是算子范数收敛；且 $T_\lambda(t)\to T(t)$ 并非在含零的紧时间区间上依算子范数一致收敛。
+**习题 22.2。** 在上题中计算 $J_\lambda$ 与 $T_\lambda(t)$ 的对角元，证明 $J_\lambda\to I$ 不是算子范数收敛；且对任意 $T>0$，$T_\lambda(t)\to T(t)$ 在 $[0,T]$ 上并非依算子范数一致收敛。
 
 </div>
 

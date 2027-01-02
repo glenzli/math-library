@@ -62,7 +62,7 @@ $$
 
 利用各分量的有界算子指数，定义 $U_t x=\sum_j e^{itH_j}P_jx$。正交分解使其为酉群；强连续由每块的连续性及 $\|e^{itH_j}x_j-x_j\|\le2\|x_j\|$ 给出。若 $x\in D(H)$，各块差商在零点收敛于 $iH_jP_jx$，并由 $\|(e^{itH_j}-I)P_jx/t\|\le\|H_jP_jx\|$ 支配，故差商在全空间中收敛于 $iHx$。反过来若差商强收敛，则投影到每块得极限分量必是 $iH_jP_jx$，它们必须平方可和，故由 (21.3) 有 $x\in D(H)$。
 
-最后若两个强连续酉群 $U,V$ 有同一生成元 $G=iH$，对于 $x\in D(G)$ 固定 $t$，按 (21.2) 求导 $s\mapsto V_{t-s}U_sx$，两项由交换 $U_sG$ 抵消。两端相等给 $V_t x=U_t x$；用定义域稠密及算子有界推广到全空间。结合定理 21.2 即得双向对应。[下一章](22_contraction_semigroups_and_hille_yosida_approximation.md)将去掉反向时间，改用正实轴的预解来识别收缩演化。
+最后若两个强连续酉群 $U,V$ 有同一生成元 $G=iH$，对于 $x\in D(G)$ 固定 $t$，对 $s\mapsto V_{t-s}U_sx$ 作差商。把增量拆为 $V_{t-s-h}(U_{s+h}x-U_sx)+(V_{t-s-h}-V_{t-s})U_sx$；由酉算子的统一界、强连续性、$U_sx\in D(G)$ 与 (21.2)，两项除以 $h$ 后分别趋于 $V_{t-s}U_sGx$ 与 $-V_{t-s}G U_sx$，恰好抵消。两端相等给 $V_t x=U_t x$；用定义域稠密及算子有界推广到全空间。结合定理 21.2 即得双向对应。[下一章](22_contraction_semigroups_and_hille_yosida_approximation.md)将去掉反向时间，改用正实轴的预解来识别收缩演化。
 
 ## 习题
 

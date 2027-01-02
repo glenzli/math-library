@@ -4,7 +4,7 @@
 
 ## 19.1　从连续读数重建向量的谱质量
 
-设 $A$ 是非零复 Hilbert 空间 $H$ 上的有界自伴算子，$K=\sigma(A)\subset\mathbb R$，内积对第一变量线性。由[第十六章](16_selfadjoint_continuous_functional_calculus.md)的连续函数演算，对实值非负 $f\in C(K)$ 有 $\langle f(A)x,x\rangle\ge0$。对固定的 $x$，Riesz–Markov 定理（《测度与积分》第十三章）给出唯一有限正 Borel 测度 $\mu_x$：
+设 $A$ 是非零复 Hilbert 空间 $H$ 上的有界自伴算子，$K=\sigma(A)\subset\mathbb R$，内积对第一变量线性。由[第十六章](16_selfadjoint_continuous_functional_calculus.md)的连续函数演算，对实值非负 $f\in C(K)$ 有 $\langle f(A)x,x\rangle\ge0$。对固定的 $x$，这里使用 Riesz–Markov 定理（《测度与积分》第十三章）作为外部输入：紧度量空间 $K$ 上的正连续线性泛函由唯一有限正正则 Borel 测度表示。将它用在上述正线性读数上，给出唯一有限正 Borel 测度 $\mu_x$：
 $$
 \langle f(A)x,x\rangle=\int_K f\,d\mu_x,\qquad
 \mu_x(K)=\|x\|^2.
@@ -16,7 +16,7 @@ $$
 $$
 \mu_{x,y}=\frac14\sum_{k=0}^3 i^k\mu_{x+i^k y}.
 $$
-极化公式给出 $\langle f(A)x,y\rangle=\int f\,d\mu_{x,y}$；系数 $i^k$ 对应目前第一变量线性的约定。有限复测度由连续测试唯一识别：若两个有限复测度对所有 $f\in C(K)$ 的积分相等，则它们相等。对非空闭集 $F$ 用连续函数 $\max(0,1-n\,d(\cdot,F))$ 有界逐点逼近 $\mathbf1_F$，就得两测度在闭集上一致；闭集对有限交封闭并生成 Borel 集，由测度唯一性推出结论。空集不需逼近。
+极化公式给出 $\langle f(A)x,y\rangle=\int f\,d\mu_{x,y}$；系数 $i^k$ 对应目前第一变量线性的约定。极化式对一般复 $f$ 也成立，因为对任意半双线性形式，展开各 $x+i^k y$ 的对角读数后，乘 $i^k$ 求和恰好留下第一变量为 $x$、第二变量为 $y$ 的项。有限复测度由连续测试唯一识别：若两个有限复测度对所有 $f\in C(K)$ 的积分相等，则它们相等。对非空闭集 $F$ 用连续函数 $\max(0,1-n\,d(\cdot,F))$ 有界逐点逼近 $\mathbf1_F$，就得两测度在闭集上一致；闭集对有限交封闭并生成 Borel 集，由测度唯一性推出结论。空集不需逼近。
 
 **引理 19.1（交叉测度估计）。** 对任意 Borel 集 $B$，$(x,y)\mapsto\mu_{x,y}(B)$ 是半正定的半双线性形式，即对第一变量线性、第二变量共轭线性，且 $\mu_{x,x}(B)=\mu_x(B)\ge0$。因此
 $$
@@ -41,7 +41,7 @@ T_1=I,\qquad T_gT_h=T_{gh},\qquad T_g^*=T_{\bar g},
 \tag{19.4}
 $$
 
-**证明。** (19.2) 使 (19.3) 右侧成为有界的半双线性形式，模不超过 $\sup_K|g|\,\|x\|\|y\|$；[Hilbert 空间表示定理](06_riesz_representation_for_hilbert_spaces.md)由此产生唯一的 $T_g$ 和范数估计。线性、单位元及原有连续函数演算都可由配对读数直接核对；共轭测度的关系给出伴随公式。
+**证明。** (19.2) 使 (19.3) 右侧成为有界的半双线性形式，模不超过 $\sup_K|g|\,\|x\|\|y\|$；固定 $x$，右侧关于 $y$ 共轭线性，故先取其共轭再用[Hilbert 空间表示定理](06_riesz_representation_for_hilbert_spaces.md)，得唯一 $T_gx$ 及 $\|T_gx\|\le\sup_K|g|\,\|x\|$；表示的唯一性和第一变量的线性保证 $x\mapsto T_gx$ 线性。线性、单位元及原有连续函数演算都可由配对读数直接核对；共轭测度的关系给出伴随公式。
 
 以下证明演算的乘法性。若 $f\in C(K)$，先对所有 $p\in C(K)$ 测试：
 $$
@@ -64,7 +64,7 @@ $$
 
 ## 19.3　集合的指标函数就是频带投影
 
-令 $E(B)=T_{\mathbf1_B}$，$B\subseteq K$ 为 Borel 集。由 (19.4)，$E(B)^*=E(B)=E(B)^2$，所以是正交投影。又 $E(K)=I$，$E(B)E(C)=E(B\cap C)$。对两两不交的 $(B_j)$，部分和 $\sum_{j=1}^n\mathbf1_{B_j}$ 一致有界并逐点收敛到 $\mathbf1_{\bigcup_jB_j}$，所以
+令 $E(B)=T_{\mathbf1_B}$，$B\subseteq K$ 为 Borel 集。对实轴上的任意 Borel 集 $B$，亦约定 $E(B)=E(B\cap K)$。由 (19.4)，$E(B)^*=E(B)=E(B)^2$，所以是正交投影。又 $E(K)=I$，$E(B)E(C)=E(B\cap C)$。对两两不交的 $(B_j)$，部分和 $\sum_{j=1}^n\mathbf1_{B_j}$ 一致有界并逐点收敛到 $\mathbf1_{\bigcup_jB_j}$，所以
 $$
 E\Big(\bigcup_jB_j\Big)x=\sum_j E(B_j)x\qquad (x\in H).
 \tag{19.6}
@@ -79,7 +79,7 @@ $$
 $$
 右端为零当且仅当 $\mu_x$ 集中于 $K\cap\{\lambda\}$，因为非负被积函数在其他区域严格为正。这个条件等价于 $\|(I-E(\{\lambda\}))x\|=0$，此由 (19.5) 应用于补集的示性函数即得。谱点不一定对应非零单点谱投影。
 
-例如，对 $A=M_t$ 作用在 $L^2([0,1])$，连续演算就是乘以 $f(t)$；由 (19.1) 的唯一性，$\mu_x(B)=\int_B |x(t)|^2\,dt$，故 $E(B)$ 是乘以 $\mathbf1_B$。取 $a\in(0,1)$，$g_n(t)=\min\{1,n(a-t)_+\}$，这里 $s_+=\max\{s,0\}$。其算子强收敛到 $E([0,a))$，但差的算子范数对每个 $n$ 都是 $1$：在 $a$ 左侧有正测度的任意窄区间内，差的模能任意接近 $1$，把单位向量局部放在这样的区间便能检测到这点。[下一章](20_cyclic_spectral_representation_and_unbounded_multipliers.md)说明为何这不只是一个乘法算子的例子：任意有界自伴算子都能正交拆成这样的模型。
+例如，对 $A=M_t$ 作用在 $L^2([0,1])$，连续演算就是乘以 $f(t)$；由 (19.1) 的唯一性，$\mu_x(B)=\int_B |x(t)|^2\,dt$，再由极化知 $\mu_{x,y}(B)=\int_B x(t)\overline{y(t)}\,dt$，代入 (19.3) 即得 $E(B)$ 是乘以 $\mathbf1_B$。取 $a\in(0,1)$，$g_n(t)=\min\{1,n(a-t)_+\}$，这里 $s_+=\max\{s,0\}$。其算子强收敛到 $E([0,a))$，但差的算子范数对每个 $n$ 都是 $1$：在 $a$ 左侧有正测度的任意窄区间内，差的模能任意接近 $1$，把单位向量局部放在这样的区间便能检测到这点。[下一章](20_cyclic_spectral_representation_and_unbounded_multipliers.md)说明为何这不只是一个乘法算子的例子：任意有界自伴算子都能正交拆成这样的模型。
 
 ## 习题
 
@@ -113,7 +113,7 @@ $$
 
 <div data-mb-exercise="ch19-ex05">
 
-**习题 19.5。** 若 $\lambda\in K$，证明每个 $K\cap(\lambda-\varepsilon,\lambda+\varepsilon)$ 的谱投影都非零，并据此选出单位向量 $x_\varepsilon$ 满足 $\|(A-\lambda I)x_\varepsilon\|\le\varepsilon$。说明这不要求 $\lambda$ 是特征值。
+**习题 19.5。** 若 $\lambda\in K$，证明对任意 $\varepsilon>0$，$K\cap(\lambda-\varepsilon,\lambda+\varepsilon)$ 的谱投影均非零，并据此选出单位向量 $x_\varepsilon$ 满足 $\|(A-\lambda I)x_\varepsilon\|\le\varepsilon$。说明这不要求 $\lambda$ 是特征值。
 
 </div>
 
