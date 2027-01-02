@@ -2,7 +2,7 @@
 
 通过群作用，可以将群元素的代数运算转化为集合上的置换及其轨道结构。轨道–稳定子公式联系轨道基数与稳定子的指数；将其应用于共轭作用及陪集作用，分别导出类方程和有限群的 Sylow 定理。本章以这些结果为基础研究有限群的结构。
 
-## 3.1 轨道与稳定子
+## 3.1 群作用、轨道与稳定子
 
 群 $G$ 在集合 $X$ 上的左作用是映射 $G\times X\to X,\ (g,x)\mapsto gx$，对所有 $g,h\in G,x\in X$ 满足 $ex=x$、$(gh)x=g(hx)$。记 $\lambda_g(x)=gx$，则 $\lambda_g\lambda_{g^{-1}}=\lambda_{g^{-1}}\lambda_g=\lambda_e=\operatorname{id}_X$，故 $\lambda_g\in\operatorname{Sym}(X)$，且 $\lambda_{gh}=\lambda_g\circ\lambda_h$。因此每个左作用确定同态 $G\to\operatorname{Sym}(X)$；反之，每个这样的同态 $g\mapsto\lambda_g$ 都以 $gx=\lambda_g(x)$ 给出左作用。这两个构造互逆，且包含 $X=\varnothing$ 时唯一的空作用。
 
