@@ -48,6 +48,10 @@ $$
 
 若整数 $[G:H]$ 在 $k$ 中可逆，取 $f=[G:H]^{-1}\operatorname{id}_M$，相对迹恰为恒等，故任意 $M$ 都相对于 $H$ 投射。若 $[G:H]=0$ 在 $k$ 中成立，且 $\dim_k M$ 在 $k$ 中不为零，则相对投射性不成立：对假设的等式 $\operatorname{Tr}_H^G(f)=\operatorname{id}_M$ 取普通矩阵迹，左端为 $[G:H]\operatorname{tr}_k(f)=0$（迹在共轭下不变），右端为 $\dim_k M\ne0$，矛盾。这里的整数等式均指整数在域中的像。反之，若指数在域中为零而维数也在域中为零，不能由此推出相对投射性；习题46.2给出反例。
 
+![相对迹为三个共轭坐标投影之和](assets/ch46-higman-relative-trace-coordinate-projections.svg)
+
+图46.1　对 $k=\mathbb F_3$、$G=C_3=\langle s\rangle$ 的左正则模 $kG$，$f$ 为单位元坐标投影。三个共轭坐标投影之和为恒等算子，即相对迹等于恒等；而恒等算子的普通矩阵迹在 $k$ 中为零。这说明相对迹与通常的矩阵迹并非同一类型的映射。
+
 **推论（Sylow 检测）。** 若 $\operatorname{char}k=p>0$ 且 $P$ 为 Sylow $p$ 子群，则一个 $M$ 为投射 $kG$ 模，当且仅当 $\operatorname{Res}_P^G M$ 是投射 $kP$ 模。
 
 **证明。** 取全部右陪集 $Pg$ 的代表元集 $D$，有左 $kP$-模分解 $kG=\bigoplus_{g\in D}kP\,g$，各项同构于自由秩一左 $kP$ 模。所以自由 $kG$ 模限制到 $P$ 仍自由，限制保持直和项，故投射模限制后仍投射。反之，若限制模为投射 $kP$ 模，则为有限秩自由 $kP$ 模的直和项。施加诱导函子保持分裂映射，且 $kG\otimes_{kP}(kP)^r\cong(kG)^r$，故诱导该限制模所得为投射 $kG$ 模。又因 Sylow 子群指数 $[G:P]$ 在 $k$ 中可逆，Higman 判据保证 $M$ 相对于 $P$ 投射。由第一节的截面判据，$M$ 为上述诱导模的直和项，因此是投射 $kG$ 模。
