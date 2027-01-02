@@ -346,17 +346,17 @@
     {
       "id": "caratheodory-kernel-convergence-and-normalized-maps",
       "file": "67_caratheodory_kernel_convergence_and_normalized_maps.md",
-      "title": "第六十七章　域的极限如何被标准化 Riemann 映射看见"
+      "title": "第六十七章　Carathéodory 核收敛与标准化 Riemann 映射"
     },
     {
       "id": "extremal-length-and-conformal-rectangle-moduli",
       "file": "68_extremal_length_and_conformal_rectangle_moduli.md",
-      "title": "第六十八章　极值长度：不测原来的长度，而测一族曲线的共形形状"
+      "title": "第六十八章　极值长度、曲线族二模与矩形的共形模"
     },
     {
       "id": "annular-moduli-dirichlet-capacity-and-distortion",
       "file": "69_annular_moduli_dirichlet_capacity_and_distortion.md",
-      "title": "第六十九章　环域的两种曲线族、Dirichlet 容量与共形畸变"
+      "title": "第六十九章　环域的共形模、Dirichlet 容量与有界畸变"
     },
     {
       "id": "schwarz-reflection-and-boundary-corner-power",
@@ -371,7 +371,7 @@
     {
       "id": "jordan-boundary-extension-and-crosscut-area-estimates",
       "file": "72_jordan_boundary_extension_and_crosscut_area_estimates.md",
-      "title": "第七十二章　Jordan 域的边界怎样被 Riemann 映射准确读取"
+      "title": "第七十二章　Jordan 域的边界延拓与截弧面积估计"
     },
     {
       "id": "harmonic-measure-boundary-density-and-corner-scaling",

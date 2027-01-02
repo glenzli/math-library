@@ -84,15 +84,15 @@
 65. [权零亚纯模函数域与 j 导数分支](65_meromorphic_modular_functions_and_j_differential.md)
 
 66. [共形半径、Green 函数与内在度量](66_conformal_radius_and_green_regular_parts.md)
-67. [域的极限如何被标准化 Riemann 映射看见](67_caratheodory_kernel_convergence_and_normalized_maps.md)
+67. [Carathéodory 核收敛与标准化 Riemann 映射](67_caratheodory_kernel_convergence_and_normalized_maps.md)
 
-68. [极值长度：不测原来的长度，而测一族曲线的共形形状](68_extremal_length_and_conformal_rectangle_moduli.md)
-69. [环域的两种曲线族、Dirichlet 容量与共形畸变](69_annular_moduli_dirichlet_capacity_and_distortion.md)
+68. [极值长度、曲线族二模与矩形的共形模](68_extremal_length_and_conformal_rectangle_moduli.md)
+69. [环域的共形模、Dirichlet 容量与有界畸变](69_annular_moduli_dirichlet_capacity_and_distortion.md)
 
 70. [Schwarz 反射与边界角点的精确幂律](70_schwarz_reflection_and_boundary_corner_power.md)
 71. [Schwarz–Christoffel 积分与多边形的共形模](71_schwarz_christoffel_and_polygon_moduli.md)
 
-72. [Jordan 域的边界怎样被 Riemann 映射准确读取](72_jordan_boundary_extension_and_crosscut_area_estimates.md)
+72. [Jordan 域的边界延拓与截弧面积估计](72_jordan_boundary_extension_and_crosscut_area_estimates.md)
 73. [调和测度怎样把边界值变成一个概率平均](73_harmonic_measure_boundary_density_and_corner_scaling.md)
 
 74. [Bloch 圆盘：任意全纯函数也有可定量读取的单叶局部](74_elementary_bloch_disks_and_relatively_dense_omissions.md)
