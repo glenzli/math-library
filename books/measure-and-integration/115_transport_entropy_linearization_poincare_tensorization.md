@@ -8,18 +8,18 @@
 $$
 W_2(\nu,\mu)^2\le2C H(\nu|\mu)
 $$
-（$C>0$），称 $\mu$ 满足 $T_2(C)$。给定有界光滑函数 $g$，其中 $g$、$\nabla g$、$\nabla^2g$ 均有界，令
+（$C>0$），称 $\mu$ 满足 $T_2(C)$。给定有界实值 $C^2$ 函数 $g$，其中 $g$、$\nabla g$、$\nabla^2g$ 均有界，令
 $$
 Q_C(\epsilon g)(x)=\inf_{y\in\mathbb R^d}
 \left(\epsilon g(y)+\frac{|x-y|^2}{2C}\right).
 $$
-由于成本函数以二次阶增长，且 $g$ 有界连续，极小值能够取得。该函数有界且 Lipschitz：换元 $y=x+h$，每个被取下确界的函数可表示为 $\epsilon g(x+h)+|h|^2/(2C)$，具有共同的 Lipschitz 常数 $\epsilon\|\nabla g\|_\infty$（此处取 $\epsilon>0$），取下确界仍保持该常数上界。
+由于成本函数以二次阶增长，且 $g$ 有界连续，极小值能够取得，并且 $-\epsilon\|g\|_\infty\le Q_C(\epsilon g)(x)\le\epsilon\|g\|_\infty$（取 $y=x$ 得上界）。该函数有界且 Lipschitz：换元 $y=x+h$，每个被取下确界的函数可表示为 $\epsilon g(x+h)+|h|^2/(2C)$，具有共同的 Lipschitz 常数 $\epsilon\|\nabla g\|_\infty$（此处取 $\epsilon>0$），取下确界仍保持该常数上界。
 
 对于任意耦合 $\pi$，逐点有 $Q_C(\epsilon g)(x)-\epsilon g(y)\le|x-y|^2/(2C)$。以 $\nu,\mu$ 为边际，对全体耦合取成本的下确界，
 $$
 \nu Q_C(\epsilon g)-\epsilon\mu g\le W_2(\nu,\mu)^2/(2C)\le H(\nu|\mu).
 $$
-定义概率测度 $d\nu=e^{Q_C(\epsilon g)}d\mu/(\mu e^{Q_C(\epsilon g)})$，由于密度有界，$\nu$ 仍有有限二阶矩。将其相对于原测度的熵直接代入上式，得到
+定义概率测度 $d\nu=e^{Q_C(\epsilon g)}d\mu/(\mu e^{Q_C(\epsilon g)})$，由于密度有界，$\nu$ 仍有有限二阶矩。由密度公式 $H(\nu|\mu)=\nu Q_C(\epsilon g)-\log\mu e^{Q_C(\epsilon g)}$，将其代入上式，得到
 $$
 \log\mu\exp(Q_C(\epsilon g))\le\epsilon\mu g.
 $$
@@ -55,29 +55,29 @@ $$
 
 ## 115.2 对数 Sobolev 不等式的线性化与一次运输熵反例
 
-记 $\operatorname{Ent}_\mu h=\mu(h\log h)-(\mu h)\log(\mu h)$，$h\ge0$。若满足对数 Sobolev 不等式 $\operatorname{Ent}_\mu(f^2)\le2C\mu|\nabla f|^2$，取 $f=1+\epsilon g$（有界 $g$，$\epsilon$ 充分小），由 $u\log u$ 在 $1$ 附近的 Taylor 展开，得到
+记 $\operatorname{Ent}_\mu h=\mu(h\log h)-(\mu h)\log(\mu h)$，$h\ge0$。若满足对数 Sobolev 不等式 $\operatorname{Ent}_\mu(f^2)\le2C\mu|\nabla f|^2$，取 $f=1+\epsilon g$（具有上述有界一、二阶导数的有界 $g$，取 $\epsilon$ 使 $|\epsilon|\|g\|_\infty<1$），由 $u\log u$ 在 $1$ 附近的 Taylor 展开，得到
 $$
 \operatorname{Ent}_\mu((1+\epsilon g)^2)=2\epsilon^2\operatorname{Var}_\mu g+O(\epsilon^3).
 $$
 右侧梯度能量为 $2C\epsilon^2\mu|\nabla g|^2$。同样得到常数为 $C$ 的 Poincaré 不等式。因此两类不等式均蕴含该方差估计。
 
-对于一次运输熵不等式 $W_1^2\le2C H$，在非紧空间中也可对任意有界 Lipschitz 函数 $g$ 直接得到第113章的中心化指数矩不等式。事实上令 $M(s)=\mu(e^{s(g-\mu g)})$，定义概率测度 $d\nu_s=e^{s(g-\mu g)}d\mu/M(s)$；它的密度有界，故仍有有限二阶矩。对任意耦合积分 Lipschitz 函数的差值并取下确界，有 $|\nu_s g-\mu g|\le\operatorname{Lip}(g)W_1(\nu_s,\mu)$。由相对熵定义及假设，
+设 $C>0$ 且 $W_1(\nu,\mu)^2\le2C H(\nu|\mu)$ 对所有有限二阶矩的概率测度 $\nu$ 成立，在非紧空间中也可对任意有界 Lipschitz 函数 $g$ 直接得到第113章的中心化指数矩不等式。事实上令 $M(s)=\mu(e^{s(g-\mu g)})$，定义概率测度 $d\nu_s=e^{s(g-\mu g)}d\mu/M(s)$；它的密度有界，故仍有有限二阶矩。对任意耦合积分 Lipschitz 函数的差值并取下确界，有 $|\nu_s g-\mu g|\le\operatorname{Lip}(g)W_1(\nu_s,\mu)$。由相对熵定义及假设，
 $$
 \log M(s)=s(\nu_sg-\mu g)-H(\nu_s\mid\mu)
 \le |s|\operatorname{Lip}(g) W_1(\nu_s,\mu)-\frac{W_1(\nu_s,\mu)^2}{2C}
 \le \frac{C s^2\operatorname{Lip}(g)^2}{2}.
 $$
-在参数零处展开，仅得方差估计 $\operatorname{Var}_\mu g\le C\,\operatorname{Lip}(g)^2$，而非梯度能量的积分估计。例如，$\mu=(\delta_0+\delta_1)/2$ 在 $\mathbb R$ 上满足 $T_1(1/4)$：任意有限熵概率测度必集中于该两点，熵与距离按第113章计算。取 $g(x)=\cos(\pi x)$，有 $\operatorname{Var}_\mu g=1$，但 $g'(0)=g'(1)=0$，梯度能量为零。因此不存在有限的 Poincaré 常数。这里使用实函数的环境欧氏梯度；若改用离散梯度，则是另一不等式。
+在参数零处展开，仅得方差估计 $\operatorname{Var}_\mu g\le C\,\operatorname{Lip}(g)^2$，而非梯度能量的积分估计。例如，$\mu=(\delta_0+\delta_1)/2$ 在 $\mathbb R$ 上满足 $T_1(1/4)$：任意有限熵概率测度必集中于该两点，写 $\nu=(1-p)\delta_0+p\delta_1$，则 $W_1(\nu,\mu)=|p-1/2|$，且 $H(\nu|\mu)=p\log(2p)+(1-p)\log(2(1-p))\ge2(p-1/2)^2$（第113章；或由 $H(1/2)=H'(1/2)=0$、$H''(p)\ge4$ 积分后连续延至端点）。取 $g(x)=\cos(\pi x)$，有 $\operatorname{Var}_\mu g=1$，但 $g'(0)=g'(1)=0$，梯度能量为零。因此不存在有限的 Poincaré 常数。这里使用实函数的环境欧氏梯度；若改用离散梯度，则是另一不等式。
 
 ## 115.3 方差分解与 Poincaré 常数的张量化
 
-本节仅假设 Poincaré 不等式成立。设各因子概率测度 $\mu_i$ 位于 $\mathbb R^{d_i}$，在有界 $C^2$ 函数及其有界一、二阶导数类上满足常数 $C_i$ 的 Poincaré 不等式，$i=1,\ldots,n$。对两个独立因子及有界 $C^2$ 函数 $F(x,y)$，其一、二阶导数也有界，方差分解恒等式为
+本节仅假设 Poincaré 不等式成立。设各因子概率测度 $\mu_i$ 定义于 $\mathbb R^{d_i}$，在有界 $C^2$ 函数及其有界一、二阶导数类上满足常数 $C_i$ 的 Poincaré 不等式，$i=1,\ldots,n$。对两个独立因子及有界 $C^2$ 函数 $F(x,y)$，其一、二阶导数也有界，方差分解恒等式为
 $$
 \operatorname{Var}_{\mu_1\otimes\mu_2}F
 =\int\operatorname{Var}_{\mu_1}(F(\cdot,y))d\mu_2(y)
 +\operatorname{Var}_{\mu_2}\left(\int F(x,\cdot)d\mu_1(x)\right).
 $$
-第一项按 $\mu_1$ 的不等式控制，第二项按 $\mu_2$ 的不等式控制。由于一、二阶导数有界，平均后的函数可在积分号下求导；由 Jensen 不等式，
+第一项按 $\mu_1$ 的不等式控制，第二项按 $\mu_2$ 的不等式控制。由于一、二阶导数有界，平均后的函数可在积分号下作一、二阶微分（由有界导数与支配收敛），且平均后的函数及相应导数均有界；由 Jensen 不等式，
 $$
 \left|\nabla_y\int F(x,y)d\mu_1(x)\right|^2\le\int|\nabla_y F(x,y)|^2d\mu_1(x).
 $$
@@ -87,7 +87,7 @@ $$
 \le\sum_{i=1}^n C_i\int|\nabla_i F|^2d(\otimes_j\mu_j)
 \le\max_i C_i\int|\nabla F|^2d(\otimes_j\mu_j).
 $$
-取每个因子的最优常数 $C_i^*$（若不存在有限常数记为无穷）；选只依赖第 $i$ 块的测试函数，可知积测度的最优常数不小于 $C_i^*$，而上述证明给出相反方向的不等式。于是只要每个因子的最优常数有限，乘积的最优常数恰为 $\max_i C_i^*$。此结论不要求各因子的最优常数由某个非恒定函数达到。
+取每个因子的最优常数 $C_i^*$（若不存在有限常数记为无穷）；选只依赖第 $i$ 块的测试函数，可知积测度的最优常数不小于 $C_i^*$，而上述证明给出相反方向的不等式。于是只要每个因子的最优常数有限，乘积的最优常数恰为 $\max_i C_i^*$。若某个因子的最优常数无穷，单坐标测试同样表明积测度无有限常数。此结论不要求各因子的最优常数由某个非恒定函数达到。
 
 积测度的最优 Poincaré 常数与平方运输熵不等式的张量化常数具有相同的形式。这里的证明仅使用方差的正交分解和 Jensen 不等式，不需要运输熵假设。
 
@@ -99,18 +99,18 @@ $$
 \le C\int |D\Phi(x)^T\nabla g(\Phi(x))|^2d\mu(x)
 \le CL^2\int|\nabla g|^2d\eta.
 $$
-由二阶链式法则，复合函数仍满足测试函数的一、二阶导数有界条件。平移及非零标量缩放 $\Phi(x)=ax+b$ 的情形有逆映射，分别应用不等式可知最优常数恰好乘以 $a^2$。下一章将由 Poincaré 不等式导出两级集中估计，并给出不满足高斯集中不等式的反例。
+由二阶链式法则，复合函数仍满足测试函数的一、二阶导数有界条件。在 $k=d$ 时，平移及非零标量缩放 $\Phi(x)=ax+b$ 有逆映射，分别应用不等式可知最优常数恰好乘以 $a^2$。下一章将由 Poincaré 不等式导出两级集中估计，并给出不满足高斯集中不等式的反例。
 
 ## 115.5 习题
 
 <div data-mb-exercise="ch115-ex01">
 
-不引用非紧空间的运输对偶，证明 $T_2(C)$ 对有界光滑 $g$ 蕴涵 $\log\mu e^{Q_C(\epsilon g)}\le\epsilon\mu g$。
+不引用非紧空间的运输对偶，证明 $T_2(C)$ 对有界且一、二阶导数有界的实值 $g$ 及 $\epsilon>0$ 蕴涵 $\log\mu e^{Q_C(\epsilon g)}\le\epsilon\mu g$。
 
 </div>
 <div data-mb-exercise="ch115-ex02">
 
-证明下确界卷积的一致二阶展开，并从指数界推出与运输常数相同的 Poincaré 不等式。
+在第115.1节的测试函数类上证明下确界卷积关于 $\epsilon\downarrow0$ 的一致二阶展开，并从指数界推出与运输常数相同的 Poincaré 不等式。
 
 </div>
 <div data-mb-exercise="ch115-ex03">

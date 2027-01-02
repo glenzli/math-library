@@ -31,20 +31,20 @@ V(x)\sim\frac{Z_\alpha^{-1}}{\alpha}x^{1-\alpha}e^{-x^\alpha},
 W(x)\sim\frac{Z_\alpha}{\alpha}x^{1-\alpha-\gamma}e^{x^\alpha}.
 $$
 
-第一式由 L'Hôpital 法则：分子分母都趋零，分母（去掉常数 $Z_\alpha^{-1}/\alpha$）的导数为 $x^{-\alpha}e^{-x^\alpha}(1-\alpha)-\alpha e^{-x^\alpha}$，导数比趋于一。第二式两边趋无穷，候选渐近式的导数为
+第一式由 L'Hôpital 法则：分子分母都趋零，分母去掉常数因子 $Z_\alpha^{-1}/\alpha$ 后的导数为 $x^{-\alpha}e^{-x^\alpha}(1-\alpha)-\alpha e^{-x^\alpha}$，将该常数因子计入后，分子与分母的导数比趋于一。第二式两边趋无穷，候选渐近式的导数为
 
 $$
 \frac{Z_\alpha}{\alpha}e^{x^\alpha}\big[(1-\alpha-\gamma)x^{-\alpha-\gamma}+\alpha x^{-\gamma}\big]
 \sim Z_\alpha(1+x)^{-\gamma}e^{x^\alpha}=W'(x).
 $$
 
-$W\to\infty$ 可由其最终超过任意正常数的导数看出；候选分母的导数最终为正。由 L'Hôpital 法则得到第二式。第一式还给出 $\log(2/V(x))\sim x^\alpha$。故
+$W\to\infty$，因为 $W'(x)=Z_\alpha(1+x)^{-\gamma}e^{x^\alpha}\to+\infty$；候选分母的导数最终为正。由 L'Hôpital 法则得到第二式。第一式还给出 $\log(2/V(x))\sim x^\alpha$。故
 
 $$
 V(x)\log(2/V(x))W(x)\sim\frac1{\alpha^2}x^{2-\alpha-\gamma}.
 $$
 
-当 $x\downarrow0$，$V(x)\to1/2$、$W(x)\to0$，在其余紧区间上该乘积连续且有限。因此上确界有限当且仅当 $2-\alpha-\gamma\le0$，由上一章判据得结论。
+当 $x\downarrow0$，$V(x)\to1/2$、$W(x)\to0$，因而乘积在零端趋零，而任意内部紧区间上连续且有限。因此上确界有限当且仅当 $2-\alpha-\gamma\le0$，由上一章判据得结论。
 
 特别地，无附加权重的对数 Sobolev 不等式（$\gamma=0$）恰在 $\alpha\ge2$ 时成立。第117章的 Poincaré 判据只涉及 $VW\sim\alpha^{-2}x^{2-2\alpha-\gamma}$，因此无附加权重的 Poincaré 不等式恰在 $\alpha\ge1$ 成立。区间 $1\le\alpha<2$ 展示了谱隙和对数 Sobolev 的区别。即使密度在零点并非二阶可微，上述证明仍只依赖尾部积分，不受零点光滑性影响。
 
@@ -84,7 +84,7 @@ $$
 W(x)\sim\frac{Z_\kappa}{\kappa-1}(1+x)^{\kappa-1}[\log(e+x)]^{-\eta},
 $$
 
-通过比较候选函数的导数与 $W'$ 之比可证（$\kappa-1>0$ 保证候选函数趋无穷，积分也趋无穷）。于是
+将候选函数求导，可得主项 $Z_\kappa(1+x)^{\kappa-2}[\log(e+x)]^{-\eta}$，其余项相对于主项为 $O(1/\log x)$，故候选函数导数与 $W'$ 之比趋一（$\kappa-1>0$ 保证候选函数趋无穷，积分也趋无穷）。于是
 
 $$
 V(x)\log(2/V(x))W(x)\sim\frac1{\kappa-1}[\log(1+x)]^{1-\eta}.
@@ -109,13 +109,13 @@ $$
 
 ## 120.4 加权内在坐标与 Herbst 集中不等式
 
-设一般加权对数 Sobolev 不等式的能量权重为 $w=\omega\rho$，$\omega>0$ 连续。定义内在坐标
+设 $\mu(dx)=\rho(x)dx$ 为开区间上的严格正连续概率密度所确定的概率测度，$m$ 为其中位点，且满足第119章的加权对数 Sobolev 不等式，常数 $0<C<\infty$；能量权重为 $w=\omega\rho$，$\omega>0$ 连续。定义内在坐标
 
 $$
 r(x)=\int_m^x\frac{du}{\sqrt{\omega(u)}} .
 $$
 
-对有界、局部绝对连续函数 $H$，若 $\omega(x)|H'(x)|^2\le1$ 几乎处处，则将 $f=e^{\lambda H/2}$ 代入加权对数 Sobolev，不等式变为
+对有界、局部绝对连续函数 $H$，若 $\omega(x)|H'(x)|^2\le1$ 几乎处处，则 $f=e^{\lambda H/2}$ 有界、局部绝对连续，且其加权导数平方积分由 $\lambda^2\int e^{\lambda H}d\mu/4$ 控制，故可代入加权对数 Sobolev 不等式得到
 
 $$
 \operatorname{Ent}_\mu(e^{\lambda H})
@@ -128,13 +128,13 @@ $$
 \log\int e^{\lambda(H-\mu H)}d\mu\le C\lambda^2/4.
 $$
 
-同理对 $-H$；取有限正的不等式常数 $C$，对偏差阈值 $t>0$ 应用指数 Markov 不等式，取最优参数 $\lambda=2t/C$，得到
+同理对 $-H$；对偏差阈值 $t>0$ 应用指数 Markov 不等式，取最优参数 $\lambda=2t/C$，得到
 
 $$
 \mu(|H-\mu H|\ge t)\le 2e^{-t^2/C}.
 $$
 
-若 $H$ 无界但可积，且仍有加权导数界，则截断 $H_j=\max(-j,\min(H,j))$ 保持该导数界，$\mu H_j\to\mu H$，应用 Fatou 引理传递指数矩界，再应用指数 Markov 不等式得同一集中结论。阈值为零时右端等于二，结论仍成立。
+若 $H$ 局部绝对连续、无界但可积，且仍有加权导数界，则截断 $H_j=\max(-j,\min(H,j))$ 保持该导数界，$\mu H_j\to\mu H$，应用 Fatou 引理传递指数矩界，再应用指数 Markov 不等式得同一集中结论。阈值为零时右端等于二，结论仍成立。
 
 对拉伸指数族选择临界权重 $\omega=(1+|x|)^{2-\alpha}$。于是
 
@@ -142,7 +142,7 @@ $$
 r(x)=\operatorname{sgn}(x)\frac2\alpha\left[(1+|x|)^{\alpha/2}-1\right],
 $$
 
-其平方的增长阶为 $|x|^\alpha$，且在对称密度下可积、均值为零。代入 $H=r$ 得 $\mu_\alpha(|r(X)|\ge t)\le2 e^{-t^2/C}$，即在原坐标中获得具有 $e^{-c |x|^\alpha}$ 的尾概率上界。该结论仅说明临界权重对应的内在坐标满足高斯型集中，不意味着原坐标中无附加权重的对数 Sobolev 不等式成立。
+其平方的增长阶为 $|x|^\alpha$，且 $\omega|r'|^2=1$；由于拉伸指数密度具有任意有限阶矩且关于零对称，$r$ 可积、均值为零。代入 $H=r$ 得 $\mu_\alpha(|r(X)|\ge t)\le2 e^{-t^2/C}$，由 $r$ 为严格递增的奇函数，$\mu_\alpha(|X|\ge R)\le2\exp[-r(R)^2/C]$；当 $R$ 充分大时，由平方增长阶得到具有 $e^{-c |x|^\alpha}$ 的尾概率上界。该结论仅说明临界权重对应的内在坐标满足高斯型集中，不意味着原坐标中无附加权重的对数 Sobolev 不等式成立。
 
 ## 120.5 习题
 

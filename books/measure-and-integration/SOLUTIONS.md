@@ -6728,7 +6728,7 @@ $$
 
 <div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
 
-定义 $Q_C(\epsilon g)(x)=\inf_y(\epsilon g(y)+|x-y|^2/(2C))$。它因 $g$ 有界而处于 $[-\epsilon\|g\|_\infty,\epsilon\|g\|_\infty]$（上界采用 $y=x$），且由把候选写成 $y=x+h$ 获得 Lipschitz 常数 $\epsilon L$。逐点 $Q_C(\epsilon g)(x)-\epsilon g(y)\le|x-y|^2/(2C)$。对边际为 $\nu,\mu$ 的耦合积分，对耦合成本取下确界并应用 $T_2(C)$，
+在第115.1节的假设下取 $\epsilon>0$，定义 $Q_C(\epsilon g)(x)=\inf_y(\epsilon g(y)+|x-y|^2/(2C))$。它因 $g$ 有界而处于 $[-\epsilon\|g\|_\infty,\epsilon\|g\|_\infty]$（上界采用 $y=x$），且由把候选写成 $y=x+h$ 获得 Lipschitz 常数 $\epsilon L$。逐点 $Q_C(\epsilon g)(x)-\epsilon g(y)\le|x-y|^2/(2C)$。对边际为 $\nu,\mu$ 的耦合积分，对耦合成本取下确界并应用 $T_2(C)$，
 $$
 \nu Q_C(\epsilon g)-\epsilon\mu g\le W_2^2/(2C)\le H(\nu|\mu).
 $$
@@ -6738,7 +6738,7 @@ $$
 
 <div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
 
-因 $g$ 有界连续、代价二次增长，极小点存在，记为 $x+h$。与 $y=x$ 比较，$|h|^2/(2C)\le\epsilon(g(x)-g(x+h))\le\epsilon L|h|$，故 $|h|\le2C\epsilon L$。Taylor 公式与有界 Hessian 给
+在 $\epsilon>0$ 且 $g$ 满足第115.1节测试条件时，因 $g$ 有界连续、代价二次增长，极小点存在，记为 $x+h$。与 $y=x$ 比较，$|h|^2/(2C)\le\epsilon(g(x)-g(x+h))\le\epsilon L|h|$，故 $|h|\le2C\epsilon L$。Taylor 公式与有界 Hessian 给
 $$
 \epsilon g(x+h)+|h|^2/(2C)
 =\epsilon g(x)+\epsilon\nabla g(x)\cdot h+|h|^2/(2C)+O(\epsilon^3)
@@ -6762,13 +6762,13 @@ $$
 \mu(h\log h)=2\epsilon\mu g+3\epsilon^2\mu g^2+O(\epsilon^3),\quad
 (\mu h)\log(\mu h)=2\epsilon\mu g+\epsilon^2\mu g^2+2\epsilon^2(\mu g)^2+O(\epsilon^3).
 $$
-相减给熵 $2\epsilon^2\operatorname{Var}_\mu g+O(\epsilon^3)$；对数 Sobolev 右侧为 $2C\epsilon^2\int|\nabla g|^2d\mu$，故蕴涵 Poincaré。仅有 $T_1$ 则不足以推出该不等式：均匀两点概率的有限熵概率测度集中于两点，$W_1=|p-1/2|$，且 $H(p)\ge2(p-1/2)^2$（因为 $H''(p)=1/(p(1-p))\ge4$），所以 $T_1(1/4)$ 成立。取 $g(x)=\cos(\pi x)$，有 $g(0)=1,g(1)=-1$，方差为一，$g'(0)=g'(1)=0$，故任何环境梯度能量常数都不可能控制方差。这并不排除该离散空间上定义其他梯度和 Poincaré 不等式。
+相减给熵 $2\epsilon^2\operatorname{Var}_\mu g+O(\epsilon^3)$；对数 Sobolev 右侧为 $2C\epsilon^2\int|\nabla g|^2d\mu$，故蕴涵 Poincaré。仅有 $T_1$ 则不足以推出该不等式：均匀两点概率的有限熵概率测度集中于两点，$W_1=|p-1/2|$，且 $H(p)\ge2(p-1/2)^2$（因为 $H''(p)=1/(p(1-p))\ge4$），对 $p=0,1$ 由连续性传递熵界，所以 $T_1(1/4)$ 成立。取 $g(x)=\cos(\pi x)$，有 $g(0)=1,g(1)=-1$，方差为一，$g'(0)=g'(1)=0$，故任何环境梯度能量常数都不可能控制方差。这并不排除该离散空间上定义其他梯度和 Poincaré 不等式。
 
 </div>
 
 <div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
 
-设 $F$ 及其一二阶导数均有界。记 $m(y)=\int F(x,y)d\mu_1(x)$、$m_0=\int m(y)d\mu_2(y)$。则 $F-m_0=(F-m)+(m-m_0)$；第一项在固定 $y$ 下对 $x$ 积分为零，故混合内积为零。由此
+设 $F$ 为有界实值 $C^2$ 函数，且其一、二阶导数均有界。记 $m(y)=\int F(x,y)d\mu_1(x)$、$m_0=\int m(y)d\mu_2(y)$。则 $F-m_0=(F-m)+(m-m_0)$；第一项在固定 $y$ 下对 $x$ 积分为零，故混合内积为零。由此
 $$
 \operatorname{Var}_{\mu_1\otimes\mu_2}F
 =\int\operatorname{Var}_{\mu_1}F(\cdot,y)d\mu_2(y)+\operatorname{Var}_{\mu_2}m.
@@ -6779,7 +6779,7 @@ $$
 
 <div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
 
-$g\circ\Phi$ 有界，因为 $g$ 有界；其梯度 $D\Phi^T(\nabla g)\circ\Phi$ 有界，Hessian 中两项分别由 $D\Phi$ 两次乘以 $\nabla^2g$ 以及 $\nabla g$ 乘 $\nabla^2\Phi$ 形成，都有界。故属于 Poincaré 不等式的测试函数类。推前公式及链式法则给
+设 $g,\Phi$ 满足第115.4节的假设。$g\circ\Phi$ 有界，因为 $g$ 有界；其梯度 $D\Phi^T(\nabla g)\circ\Phi$ 有界，Hessian 中两项分别由 $D\Phi$ 两次乘以 $\nabla^2g$ 以及 $\nabla g$ 乘 $\nabla^2\Phi$ 形成，都有界。故属于 Poincaré 不等式的测试函数类。推前公式及链式法则给
 $$
 \operatorname{Var}_{\Phi_\#\mu}g=\operatorname{Var}_\mu(g\circ\Phi)
 \le C\int|D\Phi^T\nabla g(\Phi)|^2d\mu
@@ -6801,7 +6801,7 @@ $a=CL^2t^2/4<1$，故取对数有 $\log M(t)\le2\log M(t/2)-\log(1-a)$。归纳 
 $$
 \log M(t)\le 2^m\log M(t/2^m)+\sum_{j=0}^{m-1}2^j[-\log(1-a/4^j)].
 $$
-由于中心化且 $Z$ 有界，得到 $\log M(v)=O(v^2)$，首项趋于零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $L>0$ 且 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
+由于 $\mu Z=0$ 且 $Z$ 有界，当 $v\to0$ 时 $M(v)=1+O(v^2)$，故 $\log M(v)=O(v^2)$，首项趋于零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $L>0$ 且 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
 
 对无界 Lipschitz $g$，因有限一阶矩 $|g(x)|\le |g(0)|+L|x|$ 可积。截断 $g_R=\max(-R,\min(R,g))$ 仍为 $L$-Lipschitz，卷积逼近得到有界、导数至二阶有界的光滑函数 $g_{R,\eta}$，Lipschitz 常数不增，卷积半径 $\eta\downarrow0$ 时一致收敛至 $g_R$。指数矩估计先推广至 $g_R$。随 $R\uparrow\infty$，$|g_R|\le |g|$、$\mu g_R\to\mu g$，故由 Fatou 引理得 $\mu e^{t(g-\mu g)}\le e^{CL^2t^2}$ 于同一参数范围。
 
@@ -6809,13 +6809,13 @@ $$
 
 <div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
 
-记 $v=CL^2>0$。对 $t\in[0,1/\sqrt v]$，由指数 Markov 不等式得 $\mu(g-\mu g\ge r)\le e^{-tr+vt^2}$。该二次多项式的无约束最小点为 $t=r/(2v)$，因此 $r\le2\sqrt v$ 可取该值，得到 $e^{-r^2/(4v)}$；若 $r>2\sqrt v$，取端点 $t=1/\sqrt v$，指数为 $1-r/\sqrt v\le-r/(2\sqrt v)$。按这两段，最小值对应的指数衰减项分别是 $r^2/(4v)$ 和 $r/(2\sqrt v)$。负偏差应用 $-g$，相加得到双侧尾概率上界。对于有限独立乘积，张量化保证相同常数 $C$；在积空间的欧氏度量下 $L$-Lipschitz 函数对整个梯度的统一界为 $L$（可先截断并作光滑卷积逼近），因此 $v=CL^2$ 不额外乘以维数。有限一阶矩也由各因子的有限一阶矩推出。在 $r=0$ 时右侧等于二，仍为上界。
+若 $L=0$，函数恒定，直接得到所求尾界。否则记 $v=CL^2>0$。对 $t\in[0,1/\sqrt v]$，由指数 Markov 不等式得 $\mu(g-\mu g\ge r)\le e^{-tr+vt^2}$。该二次多项式的无约束最小点为 $t=r/(2v)$，因此 $r\le2\sqrt v$ 可取该值，得到 $e^{-r^2/(4v)}$；若 $r>2\sqrt v$，取端点 $t=1/\sqrt v$，指数为 $1-r/\sqrt v\le-r/(2\sqrt v)$。按这两段，最小值对应的指数衰减项分别是 $r^2/(4v)$ 和 $r/(2\sqrt v)$。负偏差应用 $-g$，相加得到双侧尾概率上界。对于有限独立乘积，张量化保证相同常数 $C$；在积空间的欧氏度量下 $L$-Lipschitz 函数对整个梯度的统一界为 $L$（可先截断并作光滑卷积逼近），因此 $v=CL^2$ 不额外乘以维数。有限一阶矩也由各因子的有限一阶矩推出。在 $r=0$ 时右侧等于二，仍为上界。
 
 </div>
 
 <div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
 
-按未来坐标积分定义 $G_i$，因为 $F$ 各坐标 Lipschitz，$G_i$ 对第 $i$ 块有同一常数 $L_i$；由有限一阶矩可积。由于独立，固定前序坐标后 $D_i=G_i-\int G_i d\mu_i$ 恰是关于 $\mu_i$ 的中心化变量。因此当 $A=\max_i\sqrt{C_i}L_i>0$、$|t|\le1/A$，第一题给 $\mathbb E(e^{tD_i}\mid X_1,\ldots,X_{i-1})\le e^{C_i L_i^2t^2}$；若 $L_i=0$，$D_i=0$。逐步积分掉最后一项，其余项的指数在给定过去时已知，乘上这一界后递推，得到
+按未来坐标积分定义 $G_i$，因为 $F$ 各坐标 Lipschitz，$G_i$ 对第 $i$ 块有同一常数 $L_i$；由有限一阶矩可积。由于独立，固定前序坐标后 $D_i=G_i-\int G_i d\mu_i$ 恰是关于 $\mu_i$ 的中心化变量。因此在各因子具有有限一阶矩及有限正常数的假设下，当 $A=\max_i\sqrt{C_i}L_i>0$、$|t|\le1/A$，第一题给 $\mathbb E(e^{tD_i}\mid X_1,\ldots,X_{i-1})\le e^{C_i L_i^2t^2}$；若 $L_i=0$，$D_i=0$。逐步积分掉最后一项，其余项的指数在给定过去时已知，乘上这一界后递推，得到
 $$
 \mathbb E e^{t\sum_i D_i}\le\prod_i e^{C_iL_i^2t^2}=e^{Vt^2}.
 $$
@@ -6825,7 +6825,7 @@ $$
 
 <div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
 
-令 $h=g-g(0)$，对 $\int_0^\infty h^2e^{-x}dx$ 分部积分，边界在零点为零，在无穷由有界性趋零，得 $2\int_0^\infty hh'e^{-x}dx$。Cauchy–Schwarz 后若积分非零，除以其平方根，平方得 $\int_0^\infty h^2e^{-x}\le4\int_0^\infty h'^2e^{-x}$；零时结论直接成立。负轴替换 $x=-y$ 同理。两边相加除以二，方差不超过关于常中心 $g(0)$ 的平方偏差，完成常数四的上界。
+先取第115章的测试函数 $g$，令 $h=g-g(0)$，对 $\int_0^\infty h^2e^{-x}dx$ 分部积分，边界在零点为零，在无穷由有界性趋零，得 $2\int_0^\infty hh'e^{-x}dx$。Cauchy–Schwarz 后若积分非零，除以其平方根，平方得 $\int_0^\infty h^2e^{-x}\le4\int_0^\infty h'^2e^{-x}$；零时结论直接成立。负轴替换 $x=-y$ 同理。两边相加除以二，方差不超过关于常中心 $g(0)$ 的平方偏差，完成常数四的上界。
 
 奇函数 $g_R$ 的均值零、除零测的折点外导数为 $\tfrac12 e^{|x|/2}\mathbf1_{|x|<R}$。固定 $R$ 后用光滑卷积逼近使函数一致收敛、导数在非折点收敛且全局有界，$\mu$ 对 Lebesgue 绝对连续，所以可用于常数下界。利用奇性及密度，
 $$
@@ -6872,7 +6872,7 @@ $W(u)$ 严格正且有限，故任一满足 Hardy 不等式的常数至少为 $W
 
 <div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
 
-假设 $B<\infty$，$F(m)=0$。对 $x>m$ 写 $F(x)=\int_m^x F' dt$，Cauchy–Schwarz 对权 $w\sqrt W$ 给
+假设 $B<\infty$，$F$ 满足第117.1节的端点绝对连续条件、有限能量且 $F(m)=0$。对 $x>m$ 写 $F(x)=\int_m^x F' dt$，Cauchy–Schwarz 对权 $w\sqrt W$ 给
 $$
 |F(x)|^2\le \int_m^x |F'|^2w\sqrt W\,dt\int_m^x(w\sqrt W)^{-1}dt
 =2\sqrt{W(x)}\int_m^x |F'|^2w\sqrt W\,dt
@@ -6916,7 +6916,7 @@ $$
 
 <div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
 
-均匀 $(0,1)$ 的中位点为 $1/2$，右侧乘积 $(1-x)(x-1/2)$ 是开口向下二次多项式，导数 $3/2-2x$ 在 $x=3/4$ 为零，该处值为 $1/16$。反射给 $B_-=1/16$。所以 $1/32\le C_P\le1/4$；由 Neumann–Wirtinger 不等式得到 $C_P=1/\pi^2$，位于该范围内。对于 $\rho(x)=\tfrac12 e^{-|x|}$，中位点为零，右侧 $V(x)=e^{-x}/2$，$W(x)=2(e^x-1)$，其乘积 $1-e^{-x}$ 单调趋一，故 $B_+=1$，左侧同为一。第三题给 $1/2\le C_P\le4$。第116章已严格得到双边指数分布最优常数为四：使用 $g_R(x)=\operatorname{sgn}(x)(e^{\min(|x|,R)/2}-1)$，平方范数与能量之比趋于四，配合积分分部的上界。因而 $C_P=4B_*$ 的上界在该例达到；若一般性中把四替换为任意更小的常数，则此例不满足所得不等式。
+均匀 $(0,1)$ 的中位点为 $1/2$，右侧乘积 $(1-x)(x-1/2)$ 是开口向下二次多项式，导数 $3/2-2x$ 在 $x=3/4$ 为零，该处值为 $1/16$。反射给 $B_-=1/16$。所以 $1/32\le C_P\le1/4$；由第107章 Neumann–Wirtinger 不等式和余弦测试函数的等号情形得到 $C_P=1/\pi^2$，位于该范围内。对于 $\rho(x)=\tfrac12 e^{-|x|}$，中位点为零，右侧 $V(x)=e^{-x}/2$，$W(x)=2(e^x-1)$，其乘积 $1-e^{-x}$ 单调趋一，故 $B_+=1$，左侧同为一。第三题给 $1/2\le C_P\le4$。第116章已严格得到双边指数分布最优常数为四：使用 $g_R(x)=\operatorname{sgn}(x)(e^{\min(|x|,R)/2}-1)$，平方范数与能量之比趋于四，配合积分分部的上界。因而 $C_P=4B_*$ 的上界在该例达到；若一般性中把四替换为任意更小的常数，则此例不满足所得不等式。
 
 </div>
 
@@ -6939,7 +6939,7 @@ $$
 
 <div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
 
-对 $f$ 局部绝对连续，右侧 $|f(x)-f(m)|\le\int_m^x|f'|$，乘密度并交换非负积分得 $\int_m^b|f-f(m)|d\mu\le\int_m^b|f'|T(t)dt\le h_*^{-1}\int_m^b|f'|d\mu$，左侧用 $F(t)$ 同理。于是得到全区间一级不等式。取 $g=f-f(m)$，将其用于 $g^2$（$g^2(m)=0$）且用 Cauchy–Schwarz，
+对局部绝对连续的 $f$，右侧 $|f(x)-f(m)|\le\int_m^x|f'|$，乘密度并交换非负积分得 $\int_m^b|f-f(m)|d\mu\le\int_m^b|f'|T(t)dt\le h_*^{-1}\int_m^b|f'|d\mu$，左侧用 $F(t)$ 同理。于是得到全区间一级不等式。进一步假设 $f\in L^2(\mu)$ 且 $\int |f'|^2d\mu<\infty$，取 $g=f-f(m)$，将其用于 $g^2$（$g^2(m)=0$）且用 Cauchy–Schwarz，
 $$
 \int g^2d\mu\le 2 h_*^{-1}\int |g||g'|d\mu\le 2 h_*^{-1}\|g\|_2\|g'\|_2.
 $$
@@ -6995,7 +6995,7 @@ $$
 
 <div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
 
-令 $m=(u+v)/2>0$，两个测试值为 $h_1,h_2$，约束 $(e^{h_1}+e^{h_2})/2\le1$。当 $u,v>0$ 时取 $e^{h_1}=u/m$、$e^{h_2}=v/m$，指数积分恰为一，线性测试值为
+设 $u,v\ge0$ 且至少一个严格正，令 $m=(u+v)/2>0$，两个测试值为 $h_1,h_2$，约束 $(e^{h_1}+e^{h_2})/2\le1$。当 $u,v>0$ 时取 $e^{h_1}=u/m$、$e^{h_2}=v/m$，指数积分恰为一，线性测试值为
 
 $$
 \frac12 u\log(u/m)+\frac12 v\log(v/m)=\operatorname{Ent}_\mu(H).
@@ -7007,7 +7007,7 @@ $$
 
 <div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
 
-对右半区有 $V_+\le1/2$，故 $V_+W_+\le B_{\log}/\log4$；左半区同理。由两权 Hardy 不等式，应用于在中位点为零的 $g$，并将左右能量相加，得到
+设 $B_{\log}<\infty$ 且 $f$ 局部绝对连续、导数能量有限。对右半区有 $V_+\le1/2$，故 $V_+W_+\le B_{\log}/\log4$；左半区同理。由两权 Hardy 不等式，应用于在中位点为零的 $g$，并将左右能量相加，得到
 
 $$
 \|g\|_{L^2(\mu)}^2\le\frac{4 B_{\log}}{\log4}\int |f'|^2w<\infty.
@@ -7100,7 +7100,7 @@ $$
 
 <div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
 
-在 $x>0$，内在坐标导数为 $r'(x)=1/[(1+x)\sqrt{\log(e+x)}]$，而 $2\sqrt{\log x}$ 的导数为 $1/(x\sqrt{\log x})$（$x>1$）。导数比趋一、两函数都趋于无穷（用导数渐近等价及比较发散积分），所以 L'Hôpital 给 $r(x)\sim2\sqrt{\log x}$。负半轴由对称性得 $|r(x)|\sim2\sqrt{\log |x|}$。幂尾密度下此坐标可积、均值为零；加权对数 Sobolev 及 Herbst 方法推出 $\mu(|r(X)|\ge t)\le2e^{-t^2/C}$。因此对任意固定 $0<c<4/C$，充分大的 $R$ 有
+取 $r(0)=0$、$\omega=(1+|x|)^2\log(e+|x|)$（第120.2节已证有限加权对数 Sobolev 常数）。在 $x>0$，内在坐标导数为 $r'(x)=1/[(1+x)\sqrt{\log(e+x)}]$，而 $2\sqrt{\log x}$ 的导数为 $1/(x\sqrt{\log x})$（$x>1$）。导数比趋一、两函数都趋于无穷（用导数渐近等价及比较发散积分），所以 L'Hôpital 给 $r(x)\sim2\sqrt{\log x}$。负半轴由对称性得 $|r(x)|\sim2\sqrt{\log |x|}$。幂尾密度下此坐标可积、均值为零；加权对数 Sobolev 及 Herbst 方法推出 $\mu(|r(X)|\ge t)\le2e^{-t^2/C}$。因此对任意固定 $0<c<4/C$，充分大的 $R$ 有
 
 $$
 \mu(|X|\ge R)\le2\exp(-r(R)^2/C)\le2R^{-c}.
