@@ -5356,7 +5356,7 @@ $$
 \le t^{-1}|t(u-v)|=|u-v|.
 $$
 
-$\psi_0(a,\cdot)$ 是符号乘线性函数或绝对值，二者同样 $1$-Lipschitz。各函数在 $u=0$ 为零，故绝对值不超过 $|u|$。当 $a=0$，两者相同；当 $a\ne0$ 且 $t|u|<|a|$，$a+tu$ 保持 $a$ 的符号，故 $\psi_t(a,u)=\operatorname{sgn}(a)u$。只在剩余集合 $\{0<|a|\le t|u|\}$ 上可能不同，此时从二者的模上界取和，得差至多 $2|u|$，从而得到所述指标误差界。
+$\psi_0(a,\cdot)$ 是符号倍的线性函数或绝对值函数，二者同样 $1$-Lipschitz。两个函数均在 $u=0$ 为零，故绝对值不超过 $|u|$。当 $a=0$，两者相同；当 $a\ne0$ 且 $t|u|<|a|$，$a+tu$ 保持 $a$ 的符号，故 $\psi_t(a,u)=\operatorname{sgn}(a)u$。仅在集合 $\{0<|a|\le t|u|\}$ 上可能不同，此时将二者的绝对值上界相加，得差至多 $2|u|$，从而得到所述含示性函数的误差上界。
 
 </div>
 <div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
@@ -5369,29 +5369,29 @@ $$
 \le\frac{16}{n|D(x)|^2}\longrightarrow0.
 $$
 
-这只要求固定的 $x$ 处非零，并不要求对所有这样的点有统一下界。另一方面 $\|e_n(x)\|_2\le2\sqrt{F(x)(1-F(x))}$，由假设 $J(F)<\infty$ 可积。因此支配收敛给 $\int\|e_n(x)\|_2dx\to0$，再由 Minkowski 得整体积分误差在 $L^2$ 中趋零。
+这仅使用固定 $x$ 处的分布函数差非零，并不要求对所有这样的点有统一下界。同时， $\|e_n(x)\|_2\le2\sqrt{F(x)(1-F(x))}$，由 $J(F)<\infty$ 知该上界可积。因此由支配收敛定理得到 $\int\|e_n(x)\|_2dx\to0$，再应用 Minkowski 积分不等式可得整体积分误差在 $L^2$ 中趋零。
 
 </div>
 <div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
 
-令 $K_n$ 为样本中零点个数，服从 $\mathrm{Bin}(n,p)$，则
+令 $K_n$ 为样本中取值为零的个数，服从 $\mathrm{Bin}(n,p)$，则
 
 $$
 W_1(\mu_n,\nu)=|K_n/n-q|,\qquad W_1(\mu,\nu)=|p-q|.
 $$
 
-若 $p=q$，$Z_n=|(K_n-np)/\sqrt n|$，依分布趋于 $|Z|$，其中 $Z\sim N(0,p(1-p))$。若 $p\ne q$，由大数律 $K_n/n-q$ 与 $p-q$ 同号的概率趋于一，所以 $Z_n$ 与 $\operatorname{sgn}(p-q)(K_n-np)/\sqrt n$ 以趋于一的概率相等，极限为中心正态 $N(0,p(1-p))$。桥表达式在 $[0,1)$ 上分别给 $|B(p)|$ 和 $\operatorname{sgn}(p-q)B(p)$，核对一致。
+若 $p=q$，$Z_n=|(K_n-np)/\sqrt n|$，依分布趋于 $|Z|$，其中 $Z\sim N(0,p(1-p))$。若 $p\ne q$，由大数定律 $K_n/n-q$ 与 $p-q$ 同号的概率趋于一，所以 $Z_n$ 与 $\operatorname{sgn}(p-q)(K_n-np)/\sqrt n$ 以趋于一的概率相等，极限为中心正态 $N(0,p(1-p))$。桥表达式在 $[0,1)$ 上分别给 $|B(p)|$ 和 $\operatorname{sgn}(p-q)B(p)$，与上述极限一致。
 
 </div>
 <div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
 
-运输到单点零的成本没有耦合选择：由于全部样本非负，$W_1(\mu_n,\delta_0)=n^{-1}\sum_i X_i$、$W_1(\mu,\delta_0)=1/2$。样本均值中心极限定理给方差 $\operatorname{Var} X=1/12$ 的中心正态。桥方式：$D(x)=x-1<0$ 在 $[0,1)$ 内，故极限 $Z=-\int_0^1B(x)dx$。其方差为
+运输到原点的点质量测度只有一个耦合：由于全部样本非负，$W_1(\mu_n,\delta_0)=n^{-1}\sum_i X_i$、$W_1(\mu,\delta_0)=1/2$。由样本均值的中心极限定理，极限为方差 $\operatorname{Var} X=1/12$ 的中心正态。也可用布朗桥表示：$D(x)=x-1<0$ 在 $[0,1)$ 内，故极限 $Z=-\int_0^1B(x)dx$。其方差为
 
 $$
 \int_0^1\int_0^1(\min(x,y)-xy)dxdy=\frac13-\frac14=\frac1{12}.
 $$
 
-积分是中心 Gaussian，故同一极限分布。
+该积分为中心高斯随机变量，且方差与样本均值所得极限相同。
 
 </div>
 <div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
@@ -5403,7 +5403,7 @@ Z=|B(1/3)|-B(2/3),\qquad
 \mathbb EZ=\sqrt{2/\pi}\sqrt{2/9}=\frac2{3\sqrt\pi}.
 $$
 
-在第一个区间总体分布函数恰相等，中心化绝对值的方向导数必须取绝对值而不是某个固定符号的线性函数。普通线性化将丢掉该项，甚至会错误预测极限期望为零。
+在第一个区间总体分布函数相等，中心化绝对值的方向导数必须取绝对值而不是某个固定符号的线性函数。若将方向导数替换为线性映射，则该项被遗漏，并错误得到极限期望为零。
 
 </div>
 
@@ -5411,36 +5411,36 @@ $$
 
 <div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
 
-单样本归一化过程 $\sqrt n(F_n-F)$ 的协方差为 $C_F(x,y)=F(\min(x,y))-F(x)F(y)$；第二样本为相应 $C_G$。相互独立使交叉协方差为零。故
+单样本归一化过程 $\sqrt n(F_n-F)$ 的协方差为 $C_F(x,y)=F(\min(x,y))-F(x)F(y)$；第二样本对应的协方差核为 $C_G$。两个样本序列独立，交叉协方差为零，故
 
 $$
 \operatorname{Cov}(U_{n,m}(x),U_{n,m}(y))
 =\frac{m}{n+m}C_F(x,y)+\frac{n}{n+m}C_G(x,y).
 $$
 
-因有效尺度 $a_{n,m}$ 除以第一样本的 $\sqrt n$ 为 $\sqrt{m/(n+m)}$，第一项乘此系数的平方；相应第二项乘 $n/(n+m)$。所以比例 $n/(n+m)\to\lambda$ 时权重分别为 $1-\lambda,\lambda$，而不是相反。有限维 Gaussian 极限的协方差即二者的极限组合。
+有效尺度 $a_{n,m}$ 除以第一样本的 $\sqrt n$ 等于 $\sqrt{m/(n+m)}$，第一项的协方差权重为该系数的平方；相应第二项乘 $n/(n+m)$。所以比例 $n/(n+m)\to\lambda$ 时权重分别为 $1-\lambda,\lambda$。有限维高斯极限的协方差即两个协方差核的极限加权和。
 
 </div>
 <div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
 
-定义 $B_*=\sqrt{1-\lambda}B_1-\sqrt\lambda B_2$。它连续且有限维向量为中心 Gaussian。独立性给其协方差
+定义 $B_*=\sqrt{1-\lambda}B_1-\sqrt\lambda B_2$。该过程具有连续样本路径，且有限维向量为中心高斯随机向量。由独立性可得其协方差
 
 $$
 \mathbb E B_*(s)B_*(t)=((1-\lambda)+\lambda)(\min(s,t)-st)=\min(s,t)-st .
 $$
 
-因此为标准 Brownian 桥。若 $n=m$，$a_{n,n}=\sqrt{n/2}$，所以
+因此为标准布朗桥。若 $n=m$，$a_{n,n}=\sqrt{n/2}$，所以
 
 $$
 \sqrt n W_1(\mu_n,\nu_n)\Longrightarrow \sqrt2\int_\mathbb R |B(F(x))|dx ,
 $$
 
-比有效尺度下极限多出 $\sqrt2$，不表示总体分布发生变化。
+相对于有效尺度下的极限，多出因子 $\sqrt2$，不表示总体分布发生变化。
 
 </div>
 <div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
 
-只在 $[0,2)$ 上分布函数非平凡，分别取 $p,q$。令 $Z=\sqrt{1-\lambda}B_1(p)-\sqrt\lambda B_2(q)$，为零均值正态，方差 $v=(1-\lambda)p(1-p)+\lambda q(1-q)$。若 $p=q$，中心化总体距离为零，极限是 $2|Z|$，即 $2\sqrt{p(1-p)}$ 倍标准半正态变量。若 $p\ne q$，极限为 $2\operatorname{sgn}(p-q)Z$，中心正态，方差 $4v$。这里两种中心化距离均使用有效尺度 $a_{n,m}$。
+两个分布函数仅在 $[0,2)$ 上可能取非平凡值，分别取 $p,q$。令 $Z=\sqrt{1-\lambda}B_1(p)-\sqrt\lambda B_2(q)$，为中心正态随机变量，方差 $v=(1-\lambda)p(1-p)+\lambda q(1-q)$。若 $p=q$，总体距离为零，极限是 $2|Z|$，即 $2\sqrt{p(1-p)}$ 倍标准半正态变量。若 $p\ne q$，极限为 $2\operatorname{sgn}(p-q)Z$，中心正态，方差 $4v$。这里两种中心化距离均使用有效尺度 $a_{n,m}$。
 
 </div>
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
@@ -5452,7 +5452,7 @@ $$
 \sqrt2\sqrt{2/\pi}\,\frac{\pi}{8}=\frac{\sqrt\pi}4.
 $$
 
-这一期望结论依赖矩控制，而非仅由分布极限读取均值。
+该期望极限需使用相应矩收敛结论，而不能仅由分布收敛推出。
 
 </div>
 <div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
@@ -5464,7 +5464,7 @@ $$
 \le K^{-1}\mathbb E|Z_{n,m}[a,b]|^4\to0
 $$
 
-对样本量一致。这给平方均匀可积，结合局部分布收敛得到二阶矩极限。令 $I_R=[-R,R]$，利用
+当截断阈值趋于无穷时，该收敛对样本量一致。故局部统计量的平方构成均匀可积族，结合局部分布收敛得到二阶矩极限。令 $I_R=[-R,R]$，利用
 
 $$
 \big|\|Z_{n,m}\|_2-\|Z_{n,m}[I_R]\|_2\big|
@@ -5472,7 +5472,7 @@ $$
 \le\int_{\mathbb R\setminus I_R}(\sqrt{F(1-F)}+\sqrt{G(1-G)})dx
 $$
 
-对极限桥方向积分也有同一界。先令样本量趋无穷，再令 $R\to\infty$ 得 $\|Z_{n,m}\|_2\to\|Z_\lambda\|_2$，故二阶矩收敛。仅二阶矩有界不足：如变量取 $\sqrt n$ 的概率为 $1/n$，其余为零，则依分布趋零但二阶矩恒一；所以必须控制平方的均匀可积性或使用上述局部与尾部拼接。
+对极限桥方向积分也有同一界。固定截断区间先令样本量趋于无穷，再令 $R\to\infty$ 得 $\|Z_{n,m}\|_2\to\|Z_\lambda\|_2$，故二阶矩收敛。仅有二阶矩一致有界不足以推出二阶矩收敛：例如随机变量取值为 $\sqrt n$ 的概率为 $1/n$，其余为零，则依分布趋零但二阶矩恒一；所以必须控制平方的均匀可积性或使用上述局部与尾部拼接。
 
 </div>
 
@@ -5480,26 +5480,26 @@ $$
 
 <div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
 
-给定原数据，设 Bootstrap 样本为 $X^*_j$。则
+给定原始样本，设自助样本为 $X^*_j$。则
 
 $$
 V_{n,m}(x)=m^{-1/2}\sum_{j=1}^m
 (\mathbf1_{\{X_j^*\le x\}}-F_n(x)).
 $$
 
-各项条件均值零、条件独立，且同一样本在 $x,y$ 的两个指标函数的乘积等于 $\mathbf1_{\{X_j^*\le\min(x,y)\}}$，于是
+各项条件均值为零，且条件独立。又同一样本在 $x,y$ 的两个示性函数的乘积等于 $\mathbf1_{\{X_j^*\le\min(x,y)\}}$，于是
 
 $$
 \operatorname{Cov}_*(V_{n,m}(x),V_{n,m}(y))
 =F_n(\min(x,y))-F_n(x)F_n(y).
 $$
 
-若 $x\le y$，两个指标的差是 $\mathbf1_{\{x<X_j^*\le y\}}$，其条件成功概率 $d=F_n(y)-F_n(x)$，故中心化和的条件方差为 $d(1-d)$，与 $m$ 无关。特别条件点态二阶矩为 $F_n(x)(1-F_n(x))$。
+若 $x\le y$，两个示性函数之差是 $\mathbf1_{\{x<X_j^*\le y\}}$，其条件事件概率 $d=F_n(y)-F_n(x)$，故归一化中心和的条件方差为 $d(1-d)$，与 $m$ 无关。特别条件点态二阶矩为 $F_n(x)(1-F_n(x))$。
 
 </div>
 <div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
 
-记小区间长度为 $w_i=x_{i+1}-x_i$、$d_i=F_n(x_{i+1})-F_n(x_i)\ge0$。对 $x\in[x_i,x_{i+1}]$，增量方差至多 $d_i$，故期望绝对增量至多 $\sqrt{d_i}$。积分后，Cauchy–Schwarz 给
+记小区间长度为 $w_i=x_{i+1}-x_i$、$d_i=F_n(x_{i+1})-F_n(x_i)\ge0$。对 $x\in[x_i,x_{i+1}]$，增量方差至多 $d_i$，故绝对增量的条件期望至多 $\sqrt{d_i}$。积分后，由 Cauchy–Schwarz 不等式可得
 
 $$
 \sum_iw_i\sqrt{d_i}\le
@@ -5509,7 +5509,7 @@ $$
 \le\sqrt{(b-a)\delta}.
 $$
 
-其中 $w_i\le\delta$，而 $\sum_i d_i=F_n(b)-F_n(a)\le1$。这只用到经验分布的单调和总质量至多一，完全没有按经验分布的跳点个数计数，因此适用于任意数据轨道。换成 Brownian 桥增量的对应方差时同理成立。
+其中 $w_i\le\delta$，而 $\sum_i d_i=F_n(b)-F_n(a)\le1$。这只用到经验分布的单调性与总增量至多一，不依赖经验分布函数的跳跃点数目，因此适用于任意数据轨道。对布朗桥复合过程的增量方差作相同估计即可。
 
 </div>
 <div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
@@ -5522,7 +5522,7 @@ F(x)-F(x)^2-\frac{F(x)(1-F(x))}{n}
 =(1-1/n)F(x)(1-F(x)).
 $$
 
-由条件均值零、条件二阶矩以及 Minkowski 积分不等式，
+由条件均值为零、条件二阶矩以及 Minkowski 积分不等式，
 
 $$
 (\mathbb E\|V_{n,m}\|_1^2)^{1/2}
@@ -5536,21 +5536,21 @@ $$
 \sup_n\mathbb P(T_n(R)>\epsilon)\le\epsilon^{-1}\int_{|x|>R}\sqrt{F(1-F)}\,dx\longrightarrow0
 $$
 
-当 $R\to\infty$。这是依概率的统一尾部控制；并不保证每条原数据轨道在所有 $R,n$ 下有同一个确定的尾界。
+当 $R\to\infty$。因此得到依概率的统一尾积分控制；并不保证每个原样本序列在所有 $R,n$ 下有同一个确定的尾界。
 
 </div>
 <div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
 
-给定原数据及固定 $a\in\mathbb R^k$，设 $Z_{n,j}=\sum_{i=1}^k a_i(\mathbf1_{\{X_j^*\le x_i\}}-F_n(x_i))$，则 $\sum_i a_i V_{n,m}(x_i)=m^{-1/2}\sum_{j=1}^m Z_{n,j}$，其中各 $Z_{n,j}$ 条件独立同分布、均值零，且绝对值不超过 $\sum_i|a_i|$。令条件方差 $v_n^2=a^{\mathsf T}\Sigma_n a$，由协方差计算，$\Sigma_n$ 的元素为 $F_n(x_i\wedge x_j)-F_n(x_i)F_n(x_j)$。
+固定原始数据及向量 $a\in\mathbb R^k$，设 $Z_{n,j}=\sum_{i=1}^k a_i(\mathbf1_{\{X_j^*\le x_i\}}-F_n(x_i))$，则 $\sum_i a_i V_{n,m}(x_i)=m^{-1/2}\sum_{j=1}^m Z_{n,j}$，其中各 $Z_{n,j}$ 条件独立同分布、条件均值为零，且绝对值不超过 $\sum_i|a_i|$。令条件方差 $v_n^2=a^{\mathsf T}\Sigma_n a$，由协方差计算，$\Sigma_n$ 的元素为 $F_n(x_i\wedge x_j)-F_n(x_i)F_n(x_j)$。
 
-对固定实 $u$，Taylor 展开给
+对固定实数 $u$，Taylor 展开可得
 
 $$
 \mathbb E_*\exp(iuZ_{n,1}/\sqrt m)
 =1-\frac{u^2v_n^2}{2m}+O_{a,u}(m^{-3/2}),
 $$
 
-其中余项在原数据上一致，因为 $Z_{n,1}$ 一致有界。沿满足 $F_n(x_i)\to F(x_i)$ 的任意数据轨道，$v_n^2\to v^2=a^{\mathsf T}\Sigma a$。条件特征函数为上述表达的 $m$ 次幂，且 $m\to\infty$，故趋于 $e^{-u^2v^2/2}$。由特征函数连续性定理得条件正态极限。当 $v=0$ 时，极限特征函数恒为1，表示集中于零的退化分布。再由 Cramér–Wold 原理得到有限维联合结论。
+其中余项的上界对原始数据一致，因为 $Z_{n,1}$ 一致有界。固定满足 $F_n(x_i)\to F(x_i)$ 的任意原样本序列后，$v_n^2\to v^2=a^{\mathsf T}\Sigma a$。条件特征函数为上述表达的 $m$ 次幂，且 $m\to\infty$，故趋于 $e^{-u^2v^2/2}$。由特征函数连续性定理得条件正态极限。当 $v=0$ 时，极限特征函数恒为1，表示集中于零的退化分布。再由 Cramér–Wold 原理得到有限维联合极限。
 
 </div>
 <div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
@@ -5562,9 +5562,9 @@ $$
 \le\mathbb E d_{\rm BL}(\mathcal L_*(V_{n,m}),Q)\to0.
 $$
 
-因为被取期望的距离至多2且依概率趋零。再令 $\widetilde H(u)=\int H(u,v)dQ(v)$，其模与 Lipschitz 常数均至多一。原经验过程的弱收敛给 $\mathbb E\widetilde H(U_n)\to\int\widetilde H(u)dQ(u)$，最后是 $Q\otimes Q$ 下 $H$ 的期望，故独立联合极限成立。
+因为上述随机距离至多2且依概率趋零。再令 $\widetilde H(u)=\int H(u,v)dQ(v)$，其绝对值上界与 Lipschitz 常数均至多一。原经验过程的弱收敛给 $\mathbb E\widetilde H(U_n)\to\int\widetilde H(u)dQ(u)$，极限即为 $Q\otimes Q$ 下 $H$ 的期望，故独立联合极限成立。
 
-只拥有两个边际极限不能推出独立性。例如若直接令 $V_n=U_n$，它们边际完全相同，联合极限却是 $(U,U)$ 而非独立副本（非退化情形下二者不同）。此处的条件分布逼近固定 $Q$ 恰提供了缺失的独立性信息。
+仅有两个边际极限不能推出独立性。例如若直接令 $V_n=U_n$，二者具有相同边际分布，联合极限却是 $(U,U)$ 而非独立副本（非退化情形下二者不同）。此处的条件分布逼近固定 $Q$ 提供了证明独立联合极限所需的条件分布控制。
 
 </div>
 
@@ -5579,21 +5579,21 @@ $$
 |\Psi(h)-\Psi(g)|\le\|h-g\|_1.
 $$
 
-第一个式子由 $L^1$ 范数的反三角不等式，第二个由符号线性部分及绝对值部分的逐点 Lipschitz 性。且对每个固定 $h$，逐点方向导数存在，误差受 $2|h|$ 控制，故由支配收敛 $\Psi_t(h)\to\Psi(h)$。紧集 $K$ 有有限 $\epsilon$-网；对任意 $h\in K$ 选其网点 $g$，则 $|\Psi_t(h)-\Psi(h)|\le2\epsilon+|\Psi_t(g)-\Psi(g)|$。取上确界及 $t\to0$，再令 $\epsilon\downarrow0$ 得一致收敛。
+第一个不等式来自 $L^1$ 范数的反三角不等式，第二个来自符号线性部分及绝对值部分的逐点 Lipschitz 性。对每个固定 $h$，逐点方向导数存在，误差的绝对值受 $2|h|$ 控制，故由支配收敛 $\Psi_t(h)\to\Psi(h)$。紧集 $K$ 有有限 $\epsilon$-网；对任意 $h\in K$ 选其网点 $g$，则 $|\Psi_t(h)-\Psi(h)|\le2\epsilon+|\Psi_t(g)-\Psi(g)|$。取上确界并令 $t\to0$，再令 $\epsilon\downarrow0$ 得一致收敛。
 
-对紧的随机元素序列，给定误差阈值 $\eta>0$ 和概率容差 $\epsilon>0$，选紧集 $K$ 对全部 $n$ 有 $\mathbb P(H_n\notin K)<\epsilon$。一致收敛意味着足够大 $n$ 时在 $K$ 上误差至多 $\eta$，所以 $\mathbb P(|\Psi_{t_n}(H_n)-\Psi(H_n)|>\eta)<\epsilon$。由于 $\epsilon$ 任意，所求依概率收敛成立。
+对分布族一致紧的随机元素序列，给定误差阈值 $\eta>0$ 和概率容差 $\epsilon>0$，选取紧集 $K$ 对全部 $n$ 有 $\mathbb P(H_n\notin K)<\epsilon$。一致收敛表明充分大 $n$ 时在 $K$ 上误差至多 $\eta$，所以 $\mathbb P(|\Psi_{t_n}(H_n)-\Psi(H_n)|>\eta)<\epsilon$。由于 $\epsilon$ 任意，所求依概率收敛成立。
 
 </div>
 <div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
 
-当 $0\le x<1$ 时 $F(x)=G(x)=1/2$，其余区间同为零或一。因此 $U(x)=B(1/2)$ 在单位长度区间上恒定，其余处为零，令 $N=B(1/2)\sim\mathcal N(0,1/4)$，则 $Z=|N|$。
+当 $0\le x<1$ 时 $F(x)=G(x)=1/2$，其余区间同为零或一。因此 $U(x)=B(1/2)$ 在单位长度区间上恒定，其余处为零，记 $N=B(1/2)\sim\mathcal N(0,1/4)$，则 $Z=|N|$。
 
-普通 Bootstrap 的无条件极限为 $Z_{\rm ord}^*=|N+N'|-|N|$，$N'$ 为独立同分布副本。若 $N\in(1,2)$ 且 $N'\in(-1,-1/2)$，有 $0<N+N'<N$，故 $|N+N'|-|N|=N'<0$。两区间正态概率严格正，独立性给交事件严格正概率。相反 $Z=|N|\ge0$ 几乎处处。因此极限分布确实不同。这一结论也可直接用两点分布的 Wasserstein 距离等于成功概率绝对差得到。
+普通自助法的无条件极限为 $Z_{\rm ord}^*=|N+N'|-|N|$，$N'$ 为独立同分布副本。在事件 $N\in(1,2)$ 且 $N'\in(-1,-1/2)$，有 $0<N+N'<N$，故 $|N+N'|-|N|=N'<0$。中心正态分布在两个开区间的概率均为正，由独立性知交事件概率为正。而 $Z=|N|\ge0$ 几乎处处。因此极限分布确实不同。该结论亦可由两点分布的 Wasserstein 距离等于成功概率绝对差得到。
 
 </div>
 <div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
 
-$F=p,G=q$ 在 $[0,1)$ 上成立，在 $x<0$ 时同为零、在 $x\ge1$ 时同为一。后两区间没有采样波动，因为 $\sqrt{F(1-F)}=0$。因此
+$F=p,G=q$ 在 $[0,1)$ 上成立，在 $x<0$ 时同为零、在 $x\ge1$ 时同为一。后两个区间的采样波动为零，因为 $\sqrt{F(1-F)}=0$。因此
 
 $$
 J_0=\begin{cases}
@@ -5619,9 +5619,9 @@ $$
 |Z_{n,m}^*-\Psi_t(V_{n,m})|\le 2\|w\|_1 .
 $$
 
-$U_n$ 紧且 $\sqrt{m/n}\to0$，所以该上界依概率趋零。$V_{n,m}$ 也紧，紧集展开给 $\Psi_t(V_{n,m})-\Psi(V_{n,m})\to0$。合并得 $e_{n,m}:=Z_{n,m}^*-\Psi(V_{n,m})\to0$ 依概率。
+$U_n$ 紧且 $\sqrt{m/n}\to0$，所以该上界依概率趋零。$V_{n,m}$ 也紧，紧集上的一致方向展开给出 $\Psi_t(V_{n,m})-\Psi(V_{n,m})\to0$。合并得 $e_{n,m}:=Z_{n,m}^*-\Psi(V_{n,m})\to0$ 依概率。
 
-对任意有界 Lipschitz 一单位测试函数 $h$，$|\mathbb E_*h(Z_{n,m}^*)-\mathbb E_*h(\Psi(V_{n,m}))|\le\mathbb E_*\min(2,|e_{n,m}|)$。取无条件期望得右侧趋零，再由 Markov 不等式知右侧依概率趋零。因为对全部测试函数统一成立，条件有界 Lipschitz 距离趋零。又由第93章及 $\Psi$ 的 Lipschitz 性，$d_{\rm BL}(\mathcal L_*(\Psi(V_{n,m})),\mathcal L(\Psi(U)))\to0$，三角不等式证明条件一致性。
+对任意绝对值上界和 Lipschitz 常数均至多一的测试函数 $h$，$|\mathbb E_*h(Z_{n,m}^*)-\mathbb E_*h(\Psi(V_{n,m}))|\le\mathbb E_*\min(2,|e_{n,m}|)$。取无条件期望得右侧趋零，再由 Markov 不等式知右侧依概率趋零。由于该误差上界与测试函数的选择无关，条件有界 Lipschitz 距离趋零。又由第93章及 $\Psi$ 的 Lipschitz 性，$d_{\rm BL}(\mathcal L_*(\Psi(V_{n,m})),\mathcal L(\Psi(U)))\to0$，三角不等式证明条件一致性。
 
 </div>
 <div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
@@ -5635,7 +5635,7 @@ $$
 =\sqrt n(W_1(\mu_{n,n}^*,\nu)-W_1(\mu_n,\nu)),
 $$
 
-正是普通 Bootstrap。当 $J_0>0$，正文已证明它不一致。选择 $0<\alpha<1/2$ 是为了保证原经验中心误差相对于方向差分带宽消失且带宽本身趋零；带宽过小则不能消除原中心漂移，过大则不保证方向极限，因此该理论不支持任意带宽。
+正是普通自助法。当 $J_0>0$，正文已证明它不一致。选择 $0<\alpha<1/2$ 可保证原经验中心误差相对于方向差分带宽消失且带宽本身趋零；带宽过小则不能消除原中心漂移，带宽不趋于零则不保证方向极限，故上述充分条件不涵盖任意带宽。
 
 </div>
 
@@ -5643,9 +5643,9 @@ $$
 
 <div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
 
-取坐标 $(v_1,\ldots,v_{N-1},s)$，前 $N-1$ 行间隔导数是 $sI$，最后一行的这些导数全为 $-s$；总和列为 $(v_1,\ldots,v_N)^T$。将前 $N-1$ 行加到最后一行，最后一行变成 $(0,\ldots,0,1)$，因此行列式绝对值为 $s^{N-1}$。联合密度为 $s^{N-1}e^{-s}$ 在正规化间隔单纯形与 $s>0$ 的乘积上。这可以分解为总和的 Gamma 密度 $s^{N-1}e^{-s}/(N-1)!$ 乘单纯形上的常数密度 $(N-1)!$，两者独立。
+取坐标 $(v_1,\ldots,v_{N-1},s)$，前 $N-1$ 行关于间隔坐标的导数是 $sI$，最后一行的这些导数全为 $-s$；关于总和的导数列为 $(v_1,\ldots,v_N)^T$。将前 $N-1$ 行加到最后一行，最后一行变成 $(0,\ldots,0,1)$，因此行列式绝对值为 $s^{N-1}$。联合密度为 $s^{N-1}e^{-s}$ 在归一化间隔单纯形与 $s>0$ 的乘积上。这可以分解为总和的 Gamma 密度 $s^{N-1}e^{-s}/(N-1)!$ 乘单纯形上的常数密度 $(N-1)!$，两者独立。
 
-交换对称性与各间隔和为一给 $\mathbb EV_j=1/N$。固定 $V_1=x$ 时，剩余单纯形的体积比为 $(1-x)^{N-2}/(N-2)!$，故边际密度是 $(N-1)(1-x)^{N-2}$ 于 $0<x<1$。积分得到
+交换对称性与各间隔和为一给 $\mathbb EV_j=1/N$。固定 $V_1=x$ 时，剩余单纯形的体积为 $(1-x)^{N-2}/(N-2)!$，故边际密度是 $(N-1)(1-x)^{N-2}$ 于 $0<x<1$。积分得到
 
 $$
 \mathbb E V_j^2=(N-1)\int_0^1 x^2(1-x)^{N-2}dx=\frac2{N(N+1)}.
@@ -5657,9 +5657,9 @@ $$
 
 <div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
 
-由 $\mathbb E E_j^k=k!$，直接展开得 $\mathbb E(E_j-1)^2=1$ 和 $\mathbb E(E_j-1)^4=24-24+12-4+1=9$。独立中心变量乘积中，只要某个指标出现一次，期望就为零。故四次和的期望为 $9\sum\alpha_j^4+6\sum_{i<j}\alpha_i^2\alpha_j^2$，不超过 $9(\sum\alpha_j^2)^2$。折线各段所占长度给 $0\le\alpha_j\le1$ 及 $\sum\alpha_j=N(t-s)$，除以 $N^2$ 得 $9(t-s)^2$。
+由 $\mathbb E E_j^k=k!$，直接展开得 $\mathbb E(E_j-1)^2=1$ 和 $\mathbb E(E_j-1)^4=24-24+12-4+1=9$。独立中心化随机变量的乘积中，只要某个指标出现一次，期望就为零。故加权和的四阶矩为 $9\sum\alpha_j^4+6\sum_{i<j}\alpha_i^2\alpha_j^2$，不超过 $9(\sum\alpha_j^2)^2$。由折线各段所占的长度可得 $0\le\alpha_j\le1$ 及 $\sum\alpha_j=N(t-s)$，除以 $N^2$ 得 $9(t-s)^2$。
 
-二进第 $l$ 层有 $2^l$ 个增量，各自四阶矩至多 $9\cdot2^{-2l}$。用阈值 $A2^{-\gamma l}$，失败概率总和至多 $9A^{-4}2^{-(1-4\gamma)l}$。当且仅当 $1-4\gamma>0$ 时这个几何上界的无穷和有限；于是选 $0<\gamma<1/4$ 可用统一高概率事件控制所有网格，再经连续性给 Hölder 型模。这里不能由这个四阶界直接取 $\gamma=1/4$；并不是断言布朗运动没有更高的 Hölder 正则性。
+二进网格第 $l$ 层有 $2^l$ 个增量，各自四阶矩至多 $9\cdot2^{-2l}$。用阈值 $A2^{-\gamma l}$，各相邻网格点增量超过阈值的概率之和至多 $9A^{-4}2^{-(1-4\gamma)l}$。当且仅当 $1-4\gamma>0$ 时这个几何上界的无穷和有限；于是选 $0<\gamma<1/4$ 可在统一的高概率事件上控制所有网格的相邻增量，再经连续性给 Hölder 连续模。这里不能由这个四阶界直接取 $\gamma=1/4$；并不是断言布朗运动没有更高的 Hölder 正则性。
 
 </div>
 
@@ -5671,7 +5671,7 @@ $$
 \mathbb P(M_N>(1+\epsilon)\log N)\le N^{-\epsilon}.
 $$
 
-反向利用独立性，
+另一侧的尾概率由独立性给出：
 
 $$
 \mathbb P(M_N\le(1-\epsilon)\log N)
@@ -5679,7 +5679,7 @@ $$
 \le e^{-N^\epsilon}\to0.
 $$
 
-因此所求比值趋于一。由间隔折线的单调性以及百分位参数差至多 $1/N$，实际经验阶梯与 $H_N$ 的一致差至多 $2M_N/S_N$。其乘 $\sqrt n$ 后等于至多 $2(\sqrt n/N)(M_N/\log N)\log N/(S_N/N)$，由大数定律和 $\log N/\sqrt N\to0$ 得依概率趋零。
+因此该比值依概率趋于一。由间隔折线的单调性以及分位参数差至多 $1/N$，经验分位阶梯函数与 $H_N$ 的一致范数误差至多 $2M_N/S_N$。其乘 $\sqrt n$ 后不超过 $2(\sqrt n/N)(M_N/\log N)\log N/(S_N/N)$，由大数定律和 $\log N/\sqrt N\to0$ 得依概率趋零。
 
 </div>
 
@@ -5691,7 +5691,7 @@ $$
 \sqrt nW_2(\mu_n,\mu)\Rightarrow d\left(\int_0^1 B(u)^2du\right)^{1/2}.
 $$
 
-矩收敛给 $n\mathbb EW_2^2\to d^2\int_0^1u(1-u)\,du=d^2/6$。一般 $p$ 由桥的点态高斯分布和 Tonelli 得
+由矩收敛得 $n\mathbb EW_2^2\to d^2\int_0^1u(1-u)\,du=d^2/6$。对一般 $p$，由桥的点态高斯分布和 Tonelli 得
 
 $$
 \lim_n n^{p/2}\mathbb EW_p^p
@@ -5700,7 +5700,7 @@ $$
 \frac{\Gamma(1+p/2)^2}{\Gamma(2+p)},
 $$
 
-其中 $Z_0\sim\mathcal N(0,1)$，正态绝对矩通过高斯密度的变量替换 $t=x^2/2$ 求得，最后积分是 Beta 积分。
+其中 $Z_0\sim\mathcal N(0,1)$，正态绝对矩通过高斯密度的变量代换 $t=x^2/2$ 求得，最后一个积分是 Beta 积分。
 
 </div>
 
@@ -5712,9 +5712,9 @@ $$
 \mathbb E[V_n^r\mathbf1_{\{V_n>K\}}]\le MK^{r-s},
 $$
 
-极限变量也有相同控制。对截断 $v^r\wedge K^r$ 用弱收敛，再令 $K\to\infty$，即得矩收敛。
+极限变量也有相同控制。对截断函数 $v^r\wedge K^r$ 应用弱收敛，再令 $K\to\infty$，即得矩收敛。
 
-本章 $V_n=\sqrt n\|Q_n-Q\|_\infty$ 的坏事件 $S_N<N/2$ 上满足 $V_n\le(b-a)\sqrt n$。坏事件对 $s$ 阶矩贡献不超过 $(b-a)^s n^{s/2}(e^{1/2}/2)^N$，其上界有限并且趋零。好事件上的 $s$ 阶矩由中心化指数鞅的足够高偶阶矩控制。由于 $\sqrt n W_p\le V_n$，可应用刚证明的一致可积论证于距离的任意阶矩。
+本章 $V_n=\sqrt n\|Q_n-Q\|_\infty$ 在事件 $S_N<N/2$ 上满足 $V_n\le(b-a)\sqrt n$。该事件对 $s$ 阶矩的贡献不超过 $(b-a)^s n^{s/2}(e^{1/2}/2)^N$，其上界有限并且趋零。补事件上的 $s$ 阶矩由中心化指数鞅的足够高偶阶矩控制。由于 $\sqrt n W_p\le V_n$，可应用刚证明的一致可积论证于距离的任意阶矩。
 
 </div>
 
@@ -5722,20 +5722,20 @@ $$
 
 <div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
 
-记 $g_p(x)=p|x|^{p-2}x$（在零点设为零），$p>1$ 保证它在包括零点的有限区间上连续。对有界 $x$ 和 $x+y$ 用基本积分公式，
+记 $g_p(x)=p|x|^{p-2}x$（在零点设为零），$p>1$ 保证它在含零点的任意有界闭区间上连续。对有界 $x$ 和 $x+y$ 应用微积分基本定理，
 
 $$
 |x+y|^p-|x|^p-g_p(x)y
 =y\int_0^1[g_p(x+ty)-g_p(x)]dt.
 $$
 
-绝对值不超过 $|y|\omega_g(|y|)$，只需导函数连续；并未要求导函数再可导。令 $x=Q(u)-R(u)$、$y=Q_n(u)-Q(u)$，所有值受紧支撑统一控制，即可对 $u$ 积分。在 $\sqrt n$ 尺度，误差被 $\sqrt n\|Q_n-Q\|_\infty\omega_g(\|Q_n-Q\|_\infty)$ 控制，第一因子依概率有界、第二因子依概率趋零。整个推导中 $R$ 只要求有界可测，因此固定目标可以有原子。
+绝对值不超过 $|y|\omega_g(|y|)$，仅要求一阶导数连续，并不要求二阶可导。令 $x=Q(u)-R(u)$、$y=Q_n(u)-Q(u)$，所有分位差由支撑的有界性一致控制，即可对 $u$ 积分。在 $\sqrt n$ 尺度，误差被 $\sqrt n\|Q_n-Q\|_\infty\omega_g(\|Q_n-Q\|_\infty)$ 控制，第一因子依概率有界、第二因子依概率趋零。整个推导中 $R$ 只要求有界可测，因此固定目标可以有原子。
 
 </div>
 
 <div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
 
-桥协方差核可写为两个中心指标函数的内积。故对任意 $A\in L^1$，Fubini 后方差为 $\int_0^1J(t)^2dt$，其中 $J(t)=\int_t^1A(u)du-\int_0^1uA(u)du$。若为零则绝对连续函数 $J$ 恒为零，几乎处处导数 $J'=-A$，故 $A=0$；反向显然。
+桥协方差核可写为两个中心示性函数的内积。故对任意 $A\in L^1$，由 Fubini 定理，方差为 $\int_0^1J(t)^2dt$，其中 $J(t)=\int_t^1A(u)du-\int_0^1uA(u)du$。若平方积分为零，则绝对连续函数 $J$ 恒为零，几乎处处导数 $J'=-A$，故 $A=0$；反之，零函数对应的积分为零。
 
 对 $A=1$，有 $J(t)=1/2-t$，平方积分为 $1/12$。对 $A(u)=2u-1$，有 $J(t)=t(1-t)-1/6$，因此
 
@@ -5744,19 +5744,19 @@ $$
 =\frac1{30}-\frac1{36}=\frac1{180}.
 $$
 
-两个 $J$ 的乘积积分为零，因为第一个关于 $t=1/2$ 反对称而第二个对称。
+两个 $J$ 的乘积积分为零，因为第一个关于 $t=1/2$ 反对称而第二个关于该点对称。
 
 </div>
 
 <div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
 
-分位函数分别为 $Q(u)=u$、$R(u)=d$，故 $C=\int_0^1(u-d)^2du=1/3-d+d^2$。$A(u)=2(u-d)=(2u-1)+(1-2d)$，前题两桥积分不相关，因此
+分位数函数分别为 $Q(u)=u$、$R(u)=d$，故 $C=\int_0^1(u-d)^2du=1/3-d+d^2$。$A(u)=2(u-d)=(2u-1)+(1-2d)$，由前题可知相应两个桥积分协方差为零，因此
 
 $$
 \sigma_\mu^2=\frac1{180}+\frac{(1-2d)^2}{12}.
 $$
 
-直接核验：因目标为单点，经验成本是样本平均 $n^{-1}\sum_j(X_j-d)^2$。令 $V=X-1/2$，则 $\mathbb EV=0$、$\mathbb EV^2=1/12$、$\mathbb EV^3=0$、$\mathbb EV^4=1/80$。所以
+另一方面，由于目标为单点，经验成本是样本均值 $n^{-1}\sum_j(X_j-d)^2$。令 $V=X-1/2$，则 $\mathbb EV=0$、$\mathbb EV^2=1/12$、$\mathbb EV^3=0$、$\mathbb EV^4=1/80$。所以
 
 $$
 \operatorname{Var}((X-d)^2)
@@ -5764,7 +5764,7 @@ $$
 =\frac1{180}+\frac{(1-2d)^2}{12}.
 $$
 
-标准中心极限定理给同一中心化高斯极限。这是对桥计算的独立验证，并非依赖目标具有密度。
+标准中心极限定理得到相同的中心化高斯极限。该计算独立验证桥积分方差公式，且不需要目标具有密度。
 
 </div>
 
@@ -5776,20 +5776,20 @@ $$
 A_\mu=e(2u-1)+(e-2c),\qquad A_\nu=bA_\mu.
 $$
 
-由习题2的计算，
+利用习题2的方差与协方差计算可得，
 
 $$
 \sigma_\mu^2=e^2/180+(e-2c)^2/12,\qquad
 \sigma_\nu^2=b^2\sigma_\mu^2.
 $$
 
-在有效样本尺度下，中心化成本趋于中心正态，方差为 $(1-\lambda+\lambda b^2)\sigma_\mu^2$。由于 $b>0$，第一因子严格正；第二因子为零当且仅当 $e=0$ 且 $c=0$，即 $b=1,c=0$，两总体相同。此时一阶成本极限为零，二阶尺度 $a_{n,m}^2$ 才有桥的平方范数极限。
+在有效样本尺度下，中心化成本依分布趋于中心正态随机变量，方差为 $(1-\lambda+\lambda b^2)\sigma_\mu^2$。由于 $b>0$，第一因子严格正；第二因子的值为零当且仅当 $e=0$ 且 $c=0$，即 $b=1,c=0$，两总体相同。此时一阶成本极限为零，二阶尺度 $a_{n,m}^2$ 的成本极限为桥的平方范数。
 
 </div>
 
 <div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
 
-共同分位函数为 $Q$，两份独立经验分位误差分别在 $\sqrt n,\sqrt m$ 尺度趋于 $B_1/f(Q),B_2/f(Q)$。乘有效尺度的差趋于 $(\sqrt{1-\lambda}B_1-\sqrt\lambda B_2)/f(Q)$。由独立性，分子仍是中心高斯过程且协方差为 $[(1-\lambda)+\lambda]K=K$，故与标准桥同分布。通过分位距离公式与连续范数即可得到极限。
+共同分位数函数为 $Q$，两个独立样本的经验分位数误差分别在 $\sqrt n,\sqrt m$ 尺度趋于 $B_1/f(Q),B_2/f(Q)$。乘有效尺度的差趋于 $(\sqrt{1-\lambda}B_1-\sqrt\lambda B_2)/f(Q)$。由独立性，分子仍是中心高斯过程且协方差为 $[(1-\lambda)+\lambda]K=K$，故与标准桥同分布。由分位数距离公式与范数的连续性即可得到极限。
 
 三角不等式与 $a_{n,m}\le\sqrt n,\sqrt m$ 给
 
@@ -5797,7 +5797,7 @@ $$
 a_{n,m}W_p(\mu_n,\nu_m)\le\sqrt n W_p(\mu_n,\mu)+\sqrt m W_p(\nu_m,\mu).
 $$
 
-右侧有任意高阶矩的一致上界（对正阶矩使用 $(x+y)^r\le \max(1,2^{r-1})(x^r+y^r)$），因此极限伴随全部有限正阶矩收敛。若改用 $\sqrt n$，尺度比 $\sqrt n/a_{n,m}=\sqrt{1+n/m}\to\infty$。桥范数几乎必然严格正，因为连续桥若恒为零，则 $B(1/2)=0$，而该点正态方差 $1/4$，此事件概率为零。在密度正且连续的假设下分母处处正且有限，故桥范数为零恰等价于桥恒为零。对任意有限 $M$ 与任意 $\delta>0$，尺度比足够大时，改尺度统计量不超过 $M$ 的事件包含于有效尺度统计量不超过 $\delta$ 的事件；用 Portmanteau 再令 $\delta\downarrow0$ 即知改尺度统计量趋正无穷依概率。
+右侧有各有限正阶矩的一致上界（对正阶矩使用 $(x+y)^r\le \max(1,2^{r-1})(x^r+y^r)$），因此弱收敛同时伴随各有限正阶矩收敛。若改用 $\sqrt n$，尺度比 $\sqrt n/a_{n,m}=\sqrt{1+n/m}\to\infty$。桥范数几乎必然严格正，因为连续桥若恒为零，则 $B(1/2)=0$，而该点正态方差 $1/4$，此事件概率为零。在密度正且连续的假设下分母处处正且有限，故桥范数为零恰等价于桥恒为零。对任意有限 $M$ 与任意 $\delta>0$，尺度比足够大时，采用新尺度的统计量不超过 $M$ 的事件包含于有效尺度统计量不超过 $\delta$ 的事件；应用 Portmanteau 定理再令 $\delta\downarrow0$ 即知采用新尺度的统计量依概率趋于正无穷。
 
 </div>
 
