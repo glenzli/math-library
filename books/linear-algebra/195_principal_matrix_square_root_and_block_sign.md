@@ -9,7 +9,7 @@ $$
 \sigma(A)\cap(-\infty,0]=\varnothing.
 \tag{195.1}
 $$
-即没有位于非正实轴上的特征值，所以 $A$ 可逆。称矩阵 $S$ 为 $A$ 的主平方根，若
+即没有位于非正实轴上的特征值，所以 $A$ 可逆。这也是存在满足 (195.2) 的平方根的必要条件：若 $S^2=A$ 且 $\operatorname{Re}\mu>0$ 对每个 $\mu\in\sigma(S)$ 成立，则由上三角化，$\sigma(A)=\{\mu^2:\mu\in\sigma(S)\}$；因 $\mu=x+iy$ 且 $x>0$，当 $y\ne0$ 时 $\operatorname{Im}(\mu^2)=2xy\ne0$，当 $y=0$ 时 $\mu^2=x^2>0$，故 (195.1) 成立。称矩阵 $S$ 为 $A$ 的主平方根，若
 $$
 S^2=A,\qquad \operatorname{Re}\mu>0
 \text{ 对每个 }\mu\in\sigma(S)\text{ 成立}.

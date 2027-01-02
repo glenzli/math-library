@@ -11118,7 +11118,7 @@ $$
 
 <div data-mb-solution="ch195-ex04-answer" data-mb-for="ch195-ex04">
 
-**195.4** 标量主平方根为 $S=3$，逆为 $1/3$，块矩阵为 $B=\begin{pmatrix}0&9\\1&0\end{pmatrix}$。由 $B^2=9I_2$，其特征值为 $3,-3$，且互异。故取 $f(z)=z/3$，它在这两个特征值上的值分别为1和-1，满足矩阵符号函数的多项式条件。于是
+**195.4** 标量主平方根为 $S=3$，逆为 $1/3$，块矩阵为 $B=\begin{pmatrix}0&9\\1&0\end{pmatrix}$。由 $\det(zI_2-B)=z^2-9$，其特征值为 $3,-3$，且互异。故取 $f(z)=z/3$，它在这两个特征值上的值分别为1和-1，满足矩阵符号函数的多项式条件。于是
 $$
 \operatorname{sign}(B)=B/3=\begin{pmatrix}0&3\\1/3&0\end{pmatrix}.
 $$
