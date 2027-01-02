@@ -6118,9 +6118,9 @@ $$
 
 <div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
 
-由弱星零性，$Tx=(\varphi_n(x))_n$ 属于 $c_0$，且由一致有界原理 $C=\sup_n\|\varphi_n\|<\infty$。故 $\|Tx\|_\infty\le C\|x\|$ 给 $\|T\|\le C$。反向每个 $n$ 有 $|\varphi_n(x)|\le\|Tx\|_\infty$，对单位球取上确界得 $\|\varphi_n\|\le\|T\|$，再对 $n$ 取上确界即等号。
+由弱星零性，$Tx=(\varphi_n(x))_n$ 属于 $c_0$，且由一致有界原理 $C=\sup_n\|\varphi_n\|<\infty$。故 $\|Tx\|_\infty\le C\|x\|$ 得 $\|T\|\le C$。反之，对每个 $n$ 有 $|\varphi_n(x)|\le\|Tx\|_\infty$，对单位球取上确界得 $\|\varphi_n\|\le\|T\|$，再对 $n$ 取上确界即得所需等式。
 
-令 $e_n\in\ell^1=c_0^*$ 为坐标泛函，则 $T^*e_n(x)=e_n(Tx)=\varphi_n(x)$，故 $T^*e_n=\varphi_n$。根据双伴随的定义，
+令 $e_n\in\ell^1=c_0^*$ 为坐标泛函，则 $T^*e_n(x)=e_n(Tx)=\varphi_n(x)$，故 $T^*e_n=\varphi_n$。由双伴随算子的定义，
 
 $$
 (T^{**}x^{**})_n=(T^{**}x^{**})(e_n)=x^{**}(T^*e_n)=x^{**}(\varphi_n).
@@ -6136,20 +6136,20 @@ $$
 \left|\sum_j a_ju_n(j)\right|\le\sum_{j\ge n}|a_j|\to0,
 $$
 
-所以 $u_n$ 弱星零。但是在闭子空间 $c\subset\ell^\infty$ 上，通常的极限泛函 $L(v)=\lim_jv_j$ 是范数一的线性泛函。由 Hahn–Banach 将其延拓至整个 $\ell^\infty$ 上，记为 $\widetilde L\in(\ell^\infty)^*$。每个 $u_n$ 在坐标方向趋于一，即 $\widetilde L(u_n)=1$，不趋零，故 $(u_n)$ 非弱零。这直接否定了 $\ell^1$ 的 Grothendieck 性质。
+故 $u_n$ 弱星零。另一方面，在闭子空间 $c\subset\ell^\infty$ 上，极限泛函 $L(v)=\lim_jv_j$ 是范数一的线性泛函。由 Hahn–Banach 定理将其延拓至整个 $\ell^\infty$ 上，记为 $\widetilde L\in(\ell^\infty)^*$。固定每个 $u_n$，其坐标序列收敛于一，即 $\widetilde L(u_n)=1$，不趋零，故 $(u_n)$ 非弱零。因此 $\ell^1$ 不具有 Grothendieck 性质。
 
 </div>
 
 <div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
 
-由开映射定理，存在 $c>0$ 使 $c B_Y^\circ\subset Q(B_X^\circ)$，这里上标圆圈表示开单位球。故任意 $\psi\in Y^*$，
+由开映射定理，存在 $c>0$ 使 $c B_Y^\circ\subset Q(B_X^\circ)$，其中上标圆圈表示开单位球。故任意 $\psi\in Y^*$，
 
 $$
 \|Q^*\psi\|=\sup_{\|x\|<1}|\psi(Qx)|\ge
 \sup_{\|y\|<c}|\psi(y)|=c\|\psi\|.
 $$
 
-于是 $Q^*$ 单射。如果 $Q^*\psi_n\to u$ 在 $X^*$ 范数成立，由下界 $(\psi_n)$ 是范数 Cauchy 序列，完备性给 $\psi_n\to\psi\in Y^*$，连续性给 $Q^*\psi=u$。所以其像是闭子空间，并且逆到 $Y^*$ 的范数至多 $1/c$。
+于是 $Q^*$ 单射。如果 $Q^*\psi_n\to u$ 在 $X^*$ 中按范数收敛，由下界估计知 $(\psi_n)$ 是范数 Cauchy 序列，由完备性得 $\psi_n\to\psi\in Y^*$，由连续性得 $Q^*\psi=u$。故其像为闭子空间，且其逆映射至 $Y^*$ 的范数至多 $1/c$。
 
 </div>
 
@@ -6161,9 +6161,9 @@ $\ell^1$ 可分，故前章定理给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位�
 
 <div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
 
-在 Grothendieck 空间，弱星零与弱零的对偶序列是同一类，故 DP 集合与有限制集相同。Gelfand–Phillips 性质给每个有限制集相对范数紧，结论得证。
+在 Grothendieck 空间中，弱星零与弱零的对偶序列构成同一类序列，故 DP 集合与有限制集相同。Gelfand–Phillips 性质保证每个有限制集相对范数紧，结论得证。
 
-若再有 Dunford–Pettis 性质，则相对弱紧集均为 DP 集，故皆相对范数紧。任意弱零序列连同零是弱紧集（收敛序列及极限在任意拓扑空间中紧），于是每个弱零序列范数趋零：若否，可抽取范数远离零的子列，并从相对范数紧性再抽取范数收敛子列，其弱极限必须为零，矛盾。因此 $X$ 有 Schur 性质。现设 $(x_n)$ 弱 Cauchy 而非范数 Cauchy，则存在 $\eta>0$、递增趋于无穷的指标 $n_j,m_j$，使 $\|x_{n_j}-x_{m_j}\|\ge\eta$。但对于每个 $x^*$，$x^*(x_n)$ Cauchy，故 $x_{n_j}-x_{m_j}$ 弱零，Schur 性使其范数趋零，矛盾。于是 $(x_n)$ 范数 Cauchy，完备性给范数收敛。
+若再有 Dunford–Pettis 性质，则相对弱紧集均为 DP 集，从而均相对范数紧。弱收敛于零的序列各项与零所成的集合为弱紧集（收敛序列及极限所成的集合在任意拓扑空间中均紧），于是每个弱零序列范数趋零：若否，可抽取范数具有正下界的子列，并从相对范数紧性再抽取范数收敛子列，其弱极限必须为零，矛盾。因此 $X$ 有 Schur 性质。现设 $(x_n)$ 弱 Cauchy 而非范数 Cauchy，则存在 $\eta>0$、递增趋于无穷的指标 $n_j,m_j$，使 $\|x_{n_j}-x_{m_j}\|\ge\eta$。但对于每个 $x^*$，$x^*(x_n)$ Cauchy，故 $x_{n_j}-x_{m_j}$ 弱零，Schur 性质保证其范数趋零，矛盾。于是 $(x_n)$ 范数 Cauchy，由完备性得范数收敛。
 
 </div>
 
@@ -6171,36 +6171,36 @@ $\ell^1$ 可分，故前章定理给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位�
 
 <div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
 
-若结论不成立，取一子列的不交 Borel 集，仍记 $A_n$，及 $\mu_n\in\mathcal H$，使 $|\mu_n|(A_n)\ge\eta>0$。根据实数正负分解或复相位四扇区，选 Borel 子集 $B_n\subset A_n$ 使 $|\mu_n(B_n)|\ge\eta/8$。由于不交性，算子 $T\mu=(\mu(B_n))_n$ 从 $M(K)$ 到 $\ell^1$ 有界，且范数至多一。由 $\mathcal H$ 相对弱紧，$T\mathcal H$ 相对弱紧；Eberlein–Šmulian 与 Schur 性给相对范数紧。
+若结论不成立，抽取不交 Borel 集序列的子列，重新编号为 $A_n$，及 $\mu_n\in\mathcal H$，使 $|\mu_n|(A_n)\ge\eta>0$。由实测度的正负分解或复测度的四扇区相位分解，选取 Borel 子集 $B_n\subset A_n$ 使 $|\mu_n(B_n)|\ge\eta/8$。由两两不交性，算子 $T\mu=(\mu(B_n))_n$ 从 $M(K)$ 到 $\ell^1$ 有界，且范数至多一。由于 $\mathcal H$ 相对弱紧，$T\mathcal H$ 相对弱紧；由 Eberlein–Šmulian 定理与 Schur 性质可得相对范数紧。
 
-给定 $\varepsilon>0$，取有限 $\varepsilon/2$ 范数网覆盖此像；有限个网中心的坐标都趋零，故充分大 $n$ 时各中心的第 $n$ 坐标模不超过 $\varepsilon/2$，全像的坐标模不超过 $\varepsilon$。与 $|\mu_n(B_n)|\ge\eta/8$ 矛盾。此方向不要求 $A_n$ 开，也不调用经典判据的充分性。
+给定 $\varepsilon>0$，取有限 $\varepsilon/2$ 范数网覆盖此像；有限个网中心的坐标序列均趋于零，故对充分大的 $n$，各中心的第 $n$ 坐标模不超过 $\varepsilon/2$，像集中各元素的该坐标模不超过 $\varepsilon$。这与 $|\mu_n(B_n)|\ge\eta/8$ 矛盾。此结论不要求 $A_n$ 开，也不依赖经典判据的充分性。
 
 </div>
 
 <div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
 
-令 $\rho=|\mu|$，它是有限正则正测度。取紧集 $L\subset B$ 使 $\rho(B\setminus L)<\delta/2$，取开集 $O\supset B$ 使 $\rho(O\setminus B)<\delta/2$；可将 $O$ 与 $U$ 相交，仍满足要求。在开闭集拓扑基中对每个 $x\in L$ 选择开闭集 $C_x$ 含 $x$ 且含于 $O$。紧性给有限子覆盖，它们的并 $C$ 为开闭集并满足 $L\subset C\subset O\subset U$。由于 $B\setminus C\subset B\setminus L$、$C\setminus B\subset O\setminus B$，得到 $\rho(B\triangle C)<\delta$。若 $L$ 为空，可取 $C=\emptyset$，同样成立。
+令 $\rho=|\mu|$，它是有限正则正测度。取紧集 $L\subset B$ 使 $\rho(B\setminus L)<\delta/2$，取开集 $O\supset B$ 使 $\rho(O\setminus B)<\delta/2$；可将 $O$ 与 $U$ 相交，仍满足要求。由开闭集拓扑基，为每个 $x\in L$ 选取开闭集 $C_x$ 含 $x$ 且含于 $O$。由紧性得有限子覆盖，它们的并 $C$ 为开闭集并满足 $L\subset C\subset O\subset U$。由于 $B\setminus C\subset B\setminus L$、$C\setminus B\subset O\setminus B$，得到 $\rho(B\triangle C)<\delta$。若 $L$ 为空集，可取 $C=\emptyset$，同样成立。
 
-在 $[0,1]$ 中，因空间连通，只有空集和全空间是开闭集。取 Lebesgue 测度、$B=[0,1/2]$、$U=[0,1]$，与任一开闭集的对称差测度都是 $1/2$，不可能任意小。在这里缺失的正是开闭集拓扑基。
+在 $[0,1]$ 中，由连通性，只有空集和全空间是开闭集。取 Lebesgue 测度、$B=[0,1/2]$、$U=[0,1]$，与任一开闭集的对称差测度都是 $1/2$，故不能任意小。
 
 </div>
 
 <div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
 
-定义 $(Va)(i)=a_j$ 当 $i\in A_j$，其余坐标为零。两两不交保证定义唯一，逐坐标计算给线性，且 $\|Va\|_\infty\le\|a\|_\infty$。因每个 $A_j$ 非空，选 $i_j\in A_j$，则 $(Va)(i_j)=a_j$，得到反向不等式，故 $V$ 等距。令 $(Wb)_j=b_{i_j}$，明显线性且范数至多一，常一序列证明范数正好为一。又 $(WVa)_j=(Va)(i_j)=a_j$，故 $WV=I$。于是 $V(\ell^\infty)$ 还是一个范数一投影 $VW$ 的闭像。
+定义 $(Va)(i)=a_j$ 当 $i\in A_j$，其余坐标为零。由两两不交性知定义无歧义，且该映射为线性，且 $\|Va\|_\infty\le\|a\|_\infty$。因每个 $A_j$ 非空，选 $i_j\in A_j$，则 $(Va)(i_j)=a_j$，得到反向不等式，故 $V$ 等距。令 $(Wb)_j=b_{i_j}$，为线性映射且范数不超过一，取常一序列知范数为一。又 $(WVa)_j=(Va)(i_j)=a_j$，故 $WV=I$。于是 $V(\ell^\infty)$ 为范数一投影 $VW$ 的闭像。
 
 </div>
 
 <div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
 
-不要求每个 $A_j$ 非空，仍可照前题定义范数不超过一的 $V$，且 $Ve_j=\mathbf1_{A_j}$。对于固定 $a\in\ell^\infty$，$(V^*\varphi_n)(a)=\varphi_n(Va)\to0$，故 $(V^*\varphi_n)$ 是 $(\ell^\infty)^*$ 中弱星零列。Phillips 引理直接给
+无须假定每个 $A_j$ 非空，仍可按上题定义范数不超过一的 $V$，且 $Ve_j=\mathbf1_{A_j}$。对于固定 $a\in\ell^\infty$，$(V^*\varphi_n)(a)=\varphi_n(Va)\to0$，故 $(V^*\varphi_n)$ 是 $(\ell^\infty)^*$ 中弱星零列。由 Phillips 引理得
 
 $$
 \sum_j|\varphi_n(\mathbf1_{A_j})|
 =\sum_j|(V^*\varphi_n)(e_j)|\longrightarrow0.
 $$
 
-每个这样的和本身也由 $\|\varphi_n\|$ 控制，可通过有限符号选择和单调极限验证。间断的并集无需读成测度无限可加性；证明使用的是有界序列到有界序列的线性算子和 Phillips 引理。
+每个这样的和本身亦由 $\|\varphi_n\|$ 控制，可由有限项符号（或相位）的选择以及单调极限证明。证明无需假定相应的集合函数具有可数可加性。
 
 </div>
 
@@ -6222,41 +6222,41 @@ $$
 g=\sum_{j\ge1}2^{-j}g_j
 $$
 
-由 Weierstrass 判别法一致收敛，故 $g$ 连续非负。由于所有项非负，$g(x)>0$ 当且仅当至少有一项 $g_j(x)>0$，所以 $\{g>0\}=\bigcup_jU_j$，为余零集。如果 $K$ 基本不连通，则按定义其闭包开，而闭包当然是闭集，故为开闭集。
+由 Weierstrass 判别法知该级数一致收敛，故 $g$ 连续非负。由于所有项非负，$g(x)>0$ 当且仅当至少有一项 $g_j(x)>0$，故 $\{g>0\}=\bigcup_jU_j$，为余零集。若 $K$ 基本不连通，则按定义其闭包开，而闭包本身为闭集，故为开闭集。
 
 </div>
 
 <div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
 
-若 $U\cap V=\emptyset$ 且 $V$ 开，则 $V\cap\overline U=\emptyset$：否则 $V$ 是与 $U$ 不交的开邻域，却包含 $U$ 闭包中的点，矛盾。若 $\overline U$ 也是开集，则 $K\setminus\overline U$ 为闭集，且包含 $V$，故包含 $\overline V$。于是 $\overline U\cap\overline V=\emptyset$。对不交开闭集族 $C_j$，有限值序列的不同坐标值对应不交下标集合 $A_i$；对应的并 $\bigcup_{j\in A_i}C_j$ 是不交开集。它们的闭包由基本不连通性质为开闭集，再由本题结论，闭包也两两不交。
+若 $U\cap V=\emptyset$ 且 $V$ 开，则 $V\cap\overline U=\emptyset$：否则 $V$ 是与 $U$ 不交的开邻域，却包含 $U$ 闭包中的一点，矛盾。若 $\overline U$ 也是开集，则 $K\setminus\overline U$ 为闭集，且包含 $V$，故包含 $\overline V$。于是 $\overline U\cap\overline V=\emptyset$。对不交开闭集族 $C_j$，有限值序列的不同坐标值对应不交下标集合 $A_i$；相应并集 $\bigcup_{j\in A_i}C_j$ 是不交开集。它们的闭包由基本不连通性知为开闭集，再由本题结论，各闭包两两不交。
 
 </div>
 
 <div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
 
-对有限值序列 $a$，拼接函数在 $C_j$ 上为 $a_j$，在 $\overline{\bigcup_j C_j}$ 的补集为零；稠密性说明至多有一个满足这些条件的连续函数。若 $a,b$ 为有限值序列，$a+b$ 和任意标量乘积仍为有限值序列，$V(a)+V(b)$ 及标量倍显然满足对应取值条件，故由唯一性 $V$ 线性。各个有限值块的开闭支撑不交，故 $\|Va\|_\infty\le\|a\|_\infty$。由有限值序列在 $\ell^\infty$ 范数中稠密且 $C(K)$ 完备，$V$ 唯一等范数有界延拓。若每个 $C_j$ 非空，选 $x_j\in C_j$，定义
+对有限值序列 $a$，拼接函数在 $C_j$ 上为 $a_j$，在 $\overline{\bigcup_j C_j}$ 的补集上为零；由稠密性知至多有一个满足这些条件的连续函数。若 $a,b$ 为有限值序列，$a+b$ 和与标量的乘积仍为有限值序列，$V(a)+V(b)$ 及标量倍满足对应取值条件，故由唯一性 $V$ 线性。各有限值块的开闭支撑两两不交，故 $\|Va\|_\infty\le\|a\|_\infty$。由有限值序列在 $\ell^\infty$ 的范数下稠密且 $C(K)$ 完备，$V$ 存在唯一的保范数有界线性延拓。若每个 $C_j$ 非空，选 $x_j\in C_j$，定义
 
 $$
 Wf=(f(x_j))_{j\ge1}\in\ell^\infty.
 $$
 
-该算子范数不超过一且对常值函数一达到一。由指定取值 $WVa=a$，先对有限值序列成立再由连续性对全部成立。因此 $W$ 是范数一的左逆，$V$ 等距。
+该算子范数不超过一且在常值函数一处达到一。由构造知 $WVa=a$，该式先对有限值序列成立，再由连续性推广至所有有界序列。因此 $W$ 是范数一的左逆，$V$ 等距。
 
 </div>
 
 <div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
 
-每个 $1/n$ 是孤立点，其单点开闭。零点的邻域基可取 $K_N=\{0\}\cup\{1/n:n\ge N\}$，这些集合开闭（补集是有限个孤立单点）。故存在开闭基。取 $U=\{1/(2n):n\ge1\}$，它是可数个开闭集的并，因而为余零集。其闭包是 $U\cup\{0\}$，它没有包含任意一个完整的零点尾部邻域，因而不开放。所以空间不基本不连通。
+每个 $1/n$ 是孤立点，其单点开闭。零点的邻域基可取 $K_N=\{0\}\cup\{1/n:n\ge N\}$，这些集合开闭（补集是有限个孤立单点）。故该空间具有开闭集基。取 $U=\{1/(2n):n\ge1\}$，它是可数个开闭集的并，因而为余零集。其闭包是 $U\cup\{0\}$，它不包含零点的任何一个尾部邻域，故非开集。因此该空间不是基本不连通空间。
 
-若指定序列 $a_n=(-1)^n$，希望连续函数满足 $f(1/n)=a_n$，则 $1/n\to0$ 要求 $a_n\to f(0)$，但该序列不收敛，故不存在这样的连续函数。这正是缺失拼接性质的具体表现。
+若指定序列 $a_n=(-1)^n$，若存在连续函数满足 $f(1/n)=a_n$，则 $1/n\to0$ 必有 $a_n\to f(0)$，但该序列不收敛，故不存在这样的连续函数。因此这一赋值不具有连续延拓。
 
 </div>
 
 <div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
 
-利用离散集合 $I$ 在 $\beta I$ 中稠密：对于开集 $U$，每个 $x\in U$ 的任意邻域与 $U\cap I$ 相交，故 $U\subset\overline{U\cap I}$；反向 $\overline{U\cap I}\subset\overline U$。因此 $\overline U=\overline{U\cap I}$。任何 $A\subset I$ 的指标函数在离散空间连续有界，延拓至紧化后只取零、一（由稠密性），其取一集恰为 $\overline A$，于是开闭。故 $\overline U$ 开，即极端不连通。由 $\ell^\infty(I)\cong C(\beta I)$，章中定理给 Grothendieck 性质。
+由离散集合 $I$ 在 $\beta I$ 中稠密可知：对于开集 $U$，每个 $x\in U$ 的任意邻域与 $U\cap I$ 相交，故 $U\subset\overline{U\cap I}$；反之有 $\overline{U\cap I}\subset\overline U$。因此 $\overline U=\overline{U\cap I}$。任何 $A\subset I$ 的指标函数在离散空间连续有界，延拓至紧化后只取零或一（由稠密性），其取值为一的集合恰为 $\overline A$，于是开闭。故 $\overline U$ 开，即极端不连通。由 $\ell^\infty(I)\cong C(\beta I)$，本章定理给出 Grothendieck 性质。
 
-若 $I$ 无限，在通常选择公理下取可数不同指标 $i_j$。仅在这些指标上取值且沿 $j$ 趋零的序列形成等距于 $c_0$ 的闭子空间。若 $\ell^\infty(I)$ 反身，则其闭子空间反身，而 $c_0$ 非反身，矛盾。因此这是非反身 Grothendieck 空间。
+若 $I$ 无限，在通常选择公理下取可数个互不相同的指标 $i_j$。在这些指标外取值为零且沿 $j$ 趋零的序列构成等距同构于 $c_0$ 的闭子空间。若 $\ell^\infty(I)$ 自反，则其闭子空间自反，但 $c_0$ 非自反，矛盾。因此这是非自反的 Grothendieck 空间。
 
 </div>
 
@@ -6264,23 +6264,23 @@ $$
 
 <div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
 
-若每个非空可数有序上界的集合都有最小上界，则递增有序上界的序列是特殊情形。反向，设 $\{x_1,x_2,\ldots\}$ 有一个序上界 $y$，令 $z_n=x_1\vee\cdots\vee x_n$。$z_n$ 递增且 $z_n\le y$，故存在 $z=\sup_nz_n$。每个 $x_i\le z$，且任意 $x_i$ 的共同上界也是所有 $z_n$ 的共同上界，故不小于 $z$。这说明 $z$ 恰是原集合上确界，有限集更直接取有限格并即可。
+若每个非空可数有序上界的集合都有最小上界，则递增且具有序上界的序列是特殊情形。反之，设 $\{x_1,x_2,\ldots\}$ 有一个序上界 $y$，令 $z_n=x_1\vee\cdots\vee x_n$。$z_n$ 递增且 $z_n\le y$，故存在 $z=\sup_nz_n$。每个 $x_i\le z$，且各 $x_i$ 的任一共同上界也是所有 $z_n$ 的共同上界，故不小于 $z$。故 $z$ 为原集合的上确界。有限集的上确界可直接取有限格并。
 
-不能简单把范数有界代替序有界。例如 $c_0$ 的标准单位向量 $e_n$ 的范数全为一，但若存在序上界 $y\in c_0$，则每个 $y_n\ge1$，与 $y_n\to0$ 矛盾。范数有界不保证可应用可数 Dedekind 完备性定义。
+范数有界与具有序上界是不同的条件。例如 $c_0$ 的标准单位向量 $e_n$ 的范数均为一，但若存在序上界 $y\in c_0$，则每个 $y_n\ge1$，与 $y_n\to0$ 矛盾。故仅有范数有界性不足以应用可数 Dedekind 完备性。
 
 </div>
 
 <div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
 
-令 $f(x)=\max(0,x-1/2)$，$f_n(x)=\min(nf(x),1)$。它们连续、非负、递增且以一为上界。若存在序上确界 $F\in C([0,1])$，则 $0\le F\le1$，且在 $(1/2,1]$ 上逐点极限为一，故在 $[1/2,1]$ 上 $F=1$。另一方面，对任意 $x<1/2$，可取连续函数 $\eta:[0,1]\to[0,1]$，$\eta(x)=1$ 且在 $[1/2,1]$ 上为零。于是 $(1-\eta)F$ 仍为全部 $f_n$ 的上界，最小上界性强迫 $F(x)=0$。因此 $F=0$ 于 $[0,1/2)$、$F=1$ 于 $[1/2,1]$，不连续，矛盾。这证明该空间不具可数 Dedekind 完备性。
+令 $f(x)=\max(0,x-1/2)$，$f_n(x)=\min(nf(x),1)$。它们连续、非负、递增且以常值函数一为上界。若存在序上确界 $F\in C([0,1])$，则 $0\le F\le1$，且原函数序列在 $(1/2,1]$ 上逐点收敛于一，故在 $[1/2,1]$ 上 $F=1$。另一方面，对任意 $x<1/2$，可取连续函数 $\eta:[0,1]\to[0,1]$，$\eta(x)=1$ 且在 $[1/2,1]$ 上为零。于是 $(1-\eta)F$ 仍为全部 $f_n$ 的上界，由最小上界性得 $F(x)=0$。因此 $F=0$ 于 $[0,1/2)$、$F=1$ 于 $[1/2,1]$，不连续，矛盾。这证明该空间不具可数 Dedekind 完备性。
 
 </div>
 
 <div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
 
-对 $F(x)=\sup\{r\in\mathbb Q:x\in C_r\}$，若 $F(x)>t$，存在 $r>t$ 且 $x\in C_r$，反向也成立；故 $\{F>t\}=\bigcup_{r>t}C_r$ 开。若 $F(x)<t$，选 $r$ 介于两者之间，必有 $x\notin C_r$。反向若某 $r<t$ 使 $x\notin C_r$，由于 $C_r$ 按 $r$ 非增，$F(x)\le r<t$。故 $\{F<t\}=\bigcup_{r<t}(K\setminus C_r)$ 亦开。因此 $F$ 连续。
+对 $F(x)=\sup\{r\in\mathbb Q:x\in C_r\}$，若 $F(x)>t$，存在 $r>t$ 且 $x\in C_r$，反之亦然；故 $\{F>t\}=\bigcup_{r>t}C_r$ 开。若 $F(x)<t$，选取 $r$ 严格介于两者之间，必有 $x\notin C_r$。反之，若某 $r<t$ 使 $x\notin C_r$，由于 $C_r$ 关于 $r$ 单调递减，$F(x)\le r<t$。故 $\{F<t\}=\bigcup_{r<t}(K\setminus C_r)$ 亦开。因此 $F$ 连续。
 
-对任意 $n$，$r<f_n(x)$ 则 $x\in U_r\subset C_r$，令 $r\uparrow f_n(x)$ 得 $F(x)\ge f_n(x)$。任意连续共同上界 $g$ 在 $U_r$ 上严格大于 $r$，在闭包 $C_r$ 上至少为 $r$；故 $g(x)\ge F(x)$。这便证明最小上界。逐点上确界可能在某些边界点不连续，例如在基本不连通空间中对非闭余零集 $U=\{f>0\}$ 的 $f_n=\min(nf,1)$，逐点上确界为 $\mathbf1_U$，但连续格上的序上确界为 $\mathbf1_{\overline U}$；因此不可直接替代。
+对任意 $n$，$r<f_n(x)$ 则 $x\in U_r\subset C_r$，令 $r\uparrow f_n(x)$ 得 $F(x)\ge f_n(x)$。任意连续共同上界 $g$ 在 $U_r$ 上严格大于 $r$，在闭包 $C_r$ 上至少为 $r$；故 $g(x)\ge F(x)$。因此所构造的函数为最小上界。逐点上确界可能在某些边界点不连续，例如在基本不连通空间中对非闭余零集 $U=\{f>0\}$ 的 $f_n=\min(nf,1)$，逐点上确界为 $\mathbf1_U$，但连续格上的序上确界为 $\mathbf1_{\overline U}$；故逐点上确界不能一般地替代序上确界。
 
 </div>
 
@@ -6288,20 +6288,20 @@ $$
 
 由第一题，只需处理递增且有序上界的序列 $f_n\in L^\infty$。取各自的可测代表和上界 $g$ 的代表。序关系给每条 $f_n\le f_{n+1}$、$f_n\le g$ 各有一个可测零集作为例外；有限本质范数的下上界也各有零集。把这些可数例外并成一个零集 $N$。在补集上定义 $F(\omega)=\sup_n f_n(\omega)$，在 $N$ 上置零，因可数上确界而 $\mathcal F$ 可测（不要求底空间有拓扑）。在 $N$ 外 $f_1\le F\le g$，故 $F\in L^\infty$。对任何其他序上界 $h$，将 $f_n\le h$ 的可数例外零集也并起来，在满测集上 $F\le h$，于是 $F$ 是序上确界。
 
-对于不可数多个零集，其并未必为零，甚至未必可测。比如 Lebesgue 空间中的每个单点为零测集，却不可数并成正测度的整个区间。因此不能简单沿用此逐点构造证明不可数 Dedekind 完备性；若需更一般命题，必须使用额外测度代数结构或证明。
+对于不可数多个零集，其并未必为零，甚至未必可测。例如 Lebesgue 空间中的每个单点为零测集，但所有单点集的并为具有正测度的整个区间。因此不能直接利用上述逐点构造证明不可数 Dedekind 完备性；更一般的结论需要附加的测度代数条件或独立证明。
 
 </div>
 
 <div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
 
-Rademacher 函数 $r_j$ 在 $L^2[0,1]$ 中正交归一。Bessel 不等式给
+Rademacher 函数 $r_j$ 在 $L^2[0,1]$ 中正交归一。由 Bessel 不等式得
 
 $$
 \sum_j\left|\int_0^1 f(t)r_j(t)dt\right|^2\le\|f\|_{L^2}^2
 \le\|f\|_{L^\infty}^2.
 $$
 
-因此 $T$ 有界线性且范数至多一。因为 $Tr_j=e_j$，同时 $\|r_j\|_\infty=1$，其单位球像包含一个没有范数收敛子列的序列，故 $T$ 非紧（事实上范数等于一）。$\ell^2$ 反身，所以该有界算子弱紧，亦符合 Grothendieck 结论。若目标为 $\ell^1$，其可分，由 Grothendieck 性质和第115章得任意有界算子弱紧；再用 $\ell^1$ 的 Schur 性与 Eberlein–Šmulian 定理，弱紧算子单位球像相对范数紧，故紧。
+因此 $T$ 有界线性且范数不超过一。因为 $Tr_j=e_j$，且 $\|r_j\|_\infty=1$，其的单位球像含有一个不存在范数收敛子列的序列，故 $T$ 非紧（事实上范数等于一）。$\ell^2$ 自反，所以该有界算子弱紧，亦满足 Grothendieck 性质所得结论。若目标为 $\ell^1$，其可分，由 Grothendieck 性质及第115章知任意有界算子弱紧；再由 $\ell^1$ 的 Schur 性与 Eberlein–Šmulian 定理，弱紧算子单位球像相对范数紧，故紧。
 
 </div>
 
@@ -6309,34 +6309,34 @@ $$
 
 <div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
 
-由于 $-r_3$ 与 $r_3$ 同分布并独立于其他两项，和的分布与 $r_1+2r_2+r_3$ 相同。八个符号配置中 $-4,4$ 各出现一次，$-2,2$ 各出现两次，零出现两次。因此
+由于 $-r_3$ 与 $r_3$ 同分布并独立于其他两项，原和的分布与 $r_1+2r_2+r_3$ 相同。在八种等概率的符号配置中 $-4,4$ 各出现一次，$-2,2$ 各出现两次，零出现两次。因此
 
 $$
 \mathbb E|S|=2,\quad \mathbb E S^2=(2\cdot16+4\cdot4)/8=6,\quad
 \mathbb E S^4=(2\cdot256+4\cdot16)/8=72.
 $$
 
-四阶公式也给 $3\cdot6^2-2(1+16+1)=72$。L1 下界为 $\sqrt6/\sqrt3=\sqrt2$、上界为 $\sqrt6$，实际绝对值期望2介于两界之间。
+四阶矩公式亦给出 $3\cdot6^2-2(1+16+1)=72$。L¹ 范数下界为 $\sqrt6/\sqrt3=\sqrt2$、上界为 $\sqrt6$，绝对值的期望为2，介于两界之间。
 
 </div>
 <div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
 
-设 $Ja_m$ 在 $L^1$ 中收敛到 $f$。由 $\|a_m-a_n\|_2\le\sqrt3\|Ja_m-Ja_n\|_1$，系数序列在完备空间 $\ell^2$ 中 Cauchy，收敛至某 $a$。再由 $\|J(a_m-a)\|_1\le\|a_m-a\|_2$，得 $Ja_m\to Ja$；极限唯一说明 $f=Ja$，所以像闭。对于任意 $f=Ja$，$\|J^{-1}f\|_2=\|a\|_2\le\sqrt3\|f\|_1$，即 $\|J^{-1}\|\le\sqrt3$。
+设 $Ja_m$ 在 $L^1$ 中收敛到 $f$。由 $\|a_m-a_n\|_2\le\sqrt3\|Ja_m-Ja_n\|_1$，系数序列在Banach 空间 $\ell^2$ 中 Cauchy，收敛至某 $a$。再由 $\|J(a_m-a)\|_1\le\|a_m-a\|_2$，得 $Ja_m\to Ja$；由极限唯一性得 $f=Ja$，故其像为闭子空间。对于任意 $f=Ja$，$\|J^{-1}f\|_2=\|a\|_2\le\sqrt3\|f\|_1$，即 $\|J^{-1}\|\le\sqrt3$。
 
 </div>
 <div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
 
-任何原像 $f$ 都满足 $|c|=\|Tf\|_2\le\|f\|_\infty$。取 $f=cr_j$，由正交归一性 $Tf=ce_j$，且 $\|f\|_\infty=|c|$。因此下确界等于 $|c|$ 并达到。零坐标的情形同样由 $f=0$ 得出。
+任何原像 $f$ 都满足 $|c|=\|Tf\|_2\le\|f\|_\infty$。取 $f=cr_j$，由正交归一性 $Tf=ce_j$，且 $\|f\|_\infty=|c|$。因此所求下确界为 $|c|$ 且该下确界可取到。零坐标的情形同样由 $f=0$ 得出。
 
 </div>
 <div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
 
-第115章的算子刻画说明从 Grothendieck 空间到可分 Banach 空间的所有有界算子均弱紧。第119.3节又证明 DP 空间上的弱紧算子严格奇异，故结论成立。它们未必紧：$L^\infty[0,1]$ 兼有两性质，目标 $\ell^2$ 可分；系数算子 $T$ 满足 $Tr_j=e_j$，而 $(r_j)$ 范数有界、$(e_j)$ 不能取范数收敛子列，所以 $T$ 非紧。
+第115章的算子刻画表明从 Grothendieck 空间到可分 Banach 空间的所有有界算子均弱紧。第119.3节又证明 DP 空间上的弱紧算子严格奇异，故结论成立。这类算子不一定紧：$L^\infty[0,1]$ 具有上述两种性质，目标 $\ell^2$ 可分；系数算子 $T$ 满足 $Tr_j=e_j$，而 $(r_j)$ 范数有界、$(e_j)$ 不存在范数收敛子列，所以 $T$ 非紧。
 
 </div>
 <div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
 
-若存在有界线性 $R:Y\to X$ 使 $AR=I$，则 $P=I-RA$ 满足 $AP=0$，在 $\ker A$ 上 $P$ 是恒等，故是到该核的有界投影。反过来若 $P$ 是到 $\ker A$ 的有界投影，则闭子空间 $M=\ker P$ 上的 $A|_M$ 单射：若 $Ax=0$ 且 $Px=0$，则 $Px=x=0$；满射：任意原像减去 $P$ 部分即落入 $M$。由有界逆定理得 $R=(A|_M)^{-1}$。若 $Y$ 无限维，$M$ 也无限维，$A|_M$ 有下界 $1/\|R\|$，违反严格奇异假设。
+若存在有界线性 $R:Y\to X$ 使 $AR=I$，则 $P=I-RA$ 满足 $AP=0$，在 $\ker A$ 上 $P$ 是恒等，故为到该核的有界投影。反之，若 $P$ 是到 $\ker A$ 的有界投影，则闭子空间 $M=\ker P$ 上的 $A|_M$ 单射：若 $Ax=0$ 且 $Px=0$，则 $Px=x=0$；满射：任意原像减去其在 $P$ 下的像即属于 $M$。由有界逆定理得 $R=(A|_M)^{-1}$。若 $Y$ 无限维，$M$ 也无限维，$A|_M$ 有下界 $1/\|R\|$，与严格奇异性矛盾。
 
 </div>
 
@@ -6344,39 +6344,39 @@ $$
 
 <div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
 
-令 $u=|s|/M$。当 $u>1$，比较两个非负量可得 $\frac{u-1}{u^2}\le1/4$ 等价于 $4u-4\le u^2$，即 $(u-2)^2\ge0$。平方并乘 $s^4/M^2$ 得
+令 $u=|s|/M$。若 $u>1$，由非负性知 $\frac{u-1}{u^2}\le1/4$ 等价于 $4u-4\le u^2$，即 $(u-2)^2\ge0$。平方并乘 $s^4/M^2$ 得
 
 $$
 (|s|-M)^2\le s^4/(16M^2).
 $$
 
-在 $s=\pm2M$ 时等号成立且左侧为 $M^2>0$，故任何更小常数都不成立。$|s|\le M$ 时原不等式因误差为零成立，零点也给平凡等号。
+在 $s=\pm2M$ 时等号成立且误差平方为 $M^2>0$，故不能采用更小的常数。$|s|\le M$ 时原不等式因左侧误差为零而成立，零点亦为平凡的等号情形。
 
 </div>
 <div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
 
-此选择有 $q=1/2$，$c/(1-q)=\sqrt3$。需要 $2^{-N}\le10^{-6}$，即 $N\ge\log_2 10^6$，最小整数20（$2^{19}=524288<10^6<1048576=2^{20}$）。所以20轮后系数残差至多 $2^{-20}\|b\|_2$，原像剩余级数范数至多 $\sqrt3\,2^{-20}\|b\|_2$。
+选取该常数时有 $q=1/2$，$c/(1-q)=\sqrt3$。要求 $2^{-N}\le10^{-6}$，即 $N\ge\log_2 10^6$，最小整数为20（$2^{19}=524288<10^6<1048576=2^{20}$）。故迭代20次后系数残差范数不超过 $2^{-20}\|b\|_2$，原像级数余项范数不超过 $\sqrt3\,2^{-20}\|b\|_2$。
 
 </div>
 <div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
 
-令 $b=he_j$，$h\ne0$。此时 $Jb=hr_j$ 恒有绝对值 $|h|$，而 $M=c|h|$ 且 $c=\sqrt3/2<1$。故 $L_c(b)=chr_j$，$TL_c(b)=cb$，残差为 $(1-c)b$。由实齐次性，第 $k$ 轮输出 $f_k=c(1-c)^khr_j$，所以
+令 $b=he_j$，$h\ne0$。此时 $Jb=hr_j$ 绝对值恒为 $|h|$，而 $M=c|h|$ 且 $c=\sqrt3/2<1$。故 $L_c(b)=chr_j$，$TL_c(b)=cb$，下一步残差为 $(1-c)b$。由实齐次性，第 $k$ 次迭代的输出 $f_k=c(1-c)^khr_j$，所以
 
 $$
 R_c(b)=\sum_{k=0}^\infty c(1-c)^khr_j=hr_j .
 $$
 
-$h=0$ 时原像显然为零。
+$h=0$ 时原像为零。
 
 </div>
 <div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
 
-设 $u_j=Ae_j$。对固定 $a$，$|(Aa)(t)|=|\sum_j a_ju_j(t)|\le\|a\|_2\|u(t)\|_2$ 几乎处处，故 $\|A\|\le\operatorname{ess\,sup}\|u(t)\|_2$。反向对可数稠密单位向量 $a$ 同时在一个满测集合上有 $|\langle a,u(t)\rangle|\le\|A\|$，连续性扩张至所有单位向量并取上确界，便得相反不等式。若 $n=4$ 且为右逆，有 $4=\mathbb E\sum_{j=1}^4u_jr_j\le2\|A\|$，所以范数至少2。标准 Rademacher 和给上界2，而且当四个正号同时出现时用单位向量 $(1,1,1,1)/2$ 得值2，故最小范数恰为2。
+设 $u_j=Ae_j$。对于任意固定的 $a$，$|(Aa)(t)|=|\sum_j a_ju_j(t)|\le\|a\|_2\|u(t)\|_2$ 几乎处处，故 $\|A\|\le\operatorname{ess\,sup}\|u(t)\|_2$。反之，对可数稠密单位向量 $a$ 同时在一个零测集的补集上有 $|\langle a,u(t)\rangle|\le\|A\|$，由连续性将不等式推广至所有单位向量并取上确界，即得反向不等式。若 $n=4$ 且为右逆，有 $4=\mathbb E\sum_{j=1}^4u_jr_j\le2\|A\|$，故范数不小于2。标准 Rademacher 和给出上界2，且在四个符号均为正的集合上，取单位向量 $(1,1,1,1)/2$ 得值2，故最小范数恰为2。
 
 </div>
 <div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
 
-有限支撑保持性使同一构造对 $T_n$ 给右逆，且取 $c=\sqrt3/2$ 后 $\|R_c(b)\|_\infty\le\sqrt3\|b\|_2$，不依赖 $n$。若该映射线性，就构成范数不超过 $\sqrt3$ 的线性右逆，而第120.4节证明任何线性右逆范数至少 $\sqrt n$；当 $n\ge4$，$\sqrt n\ge2>\sqrt3$，矛盾。有限维满射确有线性右逆，本例标准 Rademacher 和就是一个；不可能的是它们具有这里非线性构造所达到的统一小范数界。
+由有限支撑保持性知，同一构造给出 $T_n$ 的右逆，且取 $c=\sqrt3/2$ 后 $\|R_c(b)\|_\infty\le\sqrt3\|b\|_2$，常数与 $n$ 无关。若该映射线性，则为范数不超过 $\sqrt3$ 的线性右逆，但120.4节表明任何线性右逆范数至少 $\sqrt n$；当 $n\ge4$，$\sqrt n\ge2>\sqrt3$，矛盾。有限维满射确有线性右逆，本例的标准 Rademacher 和即为一个线性右逆；上述结论说明线性右逆无法达到非线性构造中与维数无关的范数上界。
 
 </div>
 
