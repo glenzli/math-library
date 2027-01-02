@@ -326,32 +326,32 @@
     {
       "id": "gram-matrices-and-isometric-realizations",
       "file": "61_gram_matrices_and_isometric_realizations.md",
-      "title": "第六十一章　Gram 矩阵与等距实现：知道所有两两内积，能恢复多少几何信息"
+      "title": "第六十一章　Gram 矩阵与等距实现"
     },
     {
       "id": "cholesky-factorization-and-positive-pivots",
       "file": "62_cholesky_factorization_and_positive_pivots.md",
-      "title": "第六十二章　Cholesky 分解与正定枢轴：把正矩阵拆成唯一的三角因子"
+      "title": "第六十二章　Cholesky 分解与正定枢轴"
     },
     {
       "id": "weighted-least-squares-and-metric-minimum-norm",
       "file": "63_weighted_least_squares_and_metric_minimum_norm.md",
-      "title": "第六十三章　加权最小二乘与度量最短解：误差空间和参数空间可以使用不同的尺子"
+      "title": "第六十三章　加权最小二乘与加权最小范数解"
     },
     {
       "id": "equality-constrained-least-squares-and-kkt",
       "file": "64_equality_constrained_least_squares_and_kkt.md",
-      "title": "第六十四章　等式约束下的最小二乘：从可行子空间到乘子方程"
+      "title": "第六十四章　等式约束最小二乘与 KKT 方程"
     },
     {
       "id": "matrix-condition-numbers-and-distance-to-singularity",
       "file": "65_matrix_condition_numbers_and_distance_to_singularity.md",
-      "title": "第六十五章　矩阵条件数与奇异边界：为什么有的线性方程对数据特别敏感"
+      "title": "第六十五章　矩阵条件数与奇异距离"
     },
     {
       "id": "linear-system-perturbations-and-residual-bounds",
       "file": "66_linear_system_perturbations_and_residual_bounds.md",
-      "title": "第六十六章　线性方程的扰动与残差：一个近似解究竟离真解多远"
+      "title": "第六十六章　线性方程组的扰动理论与残差估计"
     },
     {
       "id": "complexification-and-conjugation-invariant-subspaces",
