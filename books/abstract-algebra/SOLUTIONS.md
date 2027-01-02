@@ -16,7 +16,7 @@
 
 <div data-mb-solution="groups-integer-homomorphisms-answer" data-mb-for="groups-integer-homomorphisms">
 
-**解答 1.3.** 令 $a=f(1)$，由加法群中的整数幂公式 $f(n)=na$。反之，每个整数 $a$ 均定义同态 $n\mapsto na$。其像为 $a\mathbb Z$，且 $a=0$ 时核为全体整数，$a\ne0$ 时核仅含 $0$。因此单射当且仅当 $a\ne0$，满射当且仅当 $a=1$ 或 $a=-1$。
+**解答 1.3.** 令 $a=f(1)$。群同态保持整数倍，故任意 $n\in\mathbb Z$ 有 $f(n)=na$。反之，任意 $a\in\mathbb Z$ 给出保持加法的映射 $n\mapsto na$，因此这些恰是全部同态。像为 $a\mathbb Z$；若 $a=0$，核为 $\mathbb Z$；若 $a\ne0$，由整数无零因子知核为 $\{0\}$。因此单射当且仅当 $a\ne0$，满射当且仅当 $a\mathbb Z=\mathbb Z$，即 $a=\pm1$。
 
 </div>
 
@@ -63,7 +63,7 @@ $$
 
 <div data-mb-solution="actions-cube-answer" data-mb-for="actions-cube">
 
-**解答 3.1.** 任意二元子集都可由置换得到，故轨道大小为 $\binom42=6$。属于稳定子的置换分别排列 $\{1,2\}$ 与 $\{3,4\}$，共 $2\cdot2=4$ 个。也可由 $24/6=4$ 得到。
+**解答 3.1.** 所有二元子集均可由某个置换将 $\{1,2\}$ 映至，故轨道就是全体二元子集，基数为 $\binom42=6$。稳定子恰为保持 $\{1,2\}$ 及其补集 $\{3,4\}$ 各自不变的置换，因而同构于 $S_2\times S_2$，阶为 $2!\cdot2!=4$。轨道–稳定子公式亦得 $|S_4|/6=24/6=4$。
 
 </div>
 
@@ -95,7 +95,7 @@ $$
 
 <div data-mb-solution="free-nonsplit-cyclic-answer" data-mb-for="free-nonsplit-cyclic">
 
-**解答 4.3.** 若存在同态截面，则 $[1]_2$ 的像必须约化为 $[1]_2$，故是 $[1]_4$ 或 $[3]_4$。这二者均为四阶，而同态必将二阶元素映至阶整除二的元素，矛盾。
+**解答 4.3.** 第一个中间同态 $i:\mathbb Z/2\mathbb Z\to\mathbb Z/4\mathbb Z$，$[k]_2\mapsto[2k]_4$，因 $2\mid(k-k')$ 蕴含 $4\mid2(k-k')$ 而良定义，保持加法且单射。第二个 $q:[k]_4\mapsto[k]_2$ 是满同态，其核为 $\{[0]_4,[2]_4\}=\operatorname{im}i$，故确为短正合列。若分裂，存在同态截面 $s$ 满足 $q\circ s=\operatorname{id}$，故 $s([1]_2)$ 为 $[1]_4$ 或 $[3]_4$；两者均为4阶元素，而同态将阶2元素映成阶整除2的元素，矛盾。故该短正合列不分裂。
 
 </div>
 
@@ -129,7 +129,7 @@ $$
 
 <div data-mb-solution="factor-shift-eisenstein-answer" data-mb-for="factor-shift-eisenstein">
 
-**解答 6.2.** 平移是 $\mathbb Q[t]$ 的自同构，逆为 $t\mapsto t-1$，保持不可约性。平移后得到 $t^4+5t^3+10t^2+10t+5$，对素元 $5$ 满足 Eisenstein 条件。
+**解答 6.2.** 映射 $\mathbb Q[t]\to\mathbb Q[t]$，$h(t)\mapsto h(t+1)$ 为环自同构，其逆为 $h(t)\mapsto h(t-1)$；两映射均保持单位元与乘法，因而保持不可约性。将给定多项式平移，展开得到 $t^4+5t^3+10t^2+10t+5$。该式为正次数首一（故本原）整数多项式，首项系数不被5整除，其余各系数均被5整除，常数项5不被25整除；由 $p=5$ 的 Eisenstein 判据，该式在 $\mathbb Q[t]$ 中不可约。由自同构的逆映射知原多项式亦不可约。
 
 </div>
 
