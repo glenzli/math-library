@@ -37,13 +37,13 @@ Victor Chernozhukov、Denis Chetverikov、Kengo Kato 与 Yuta Koike，*Improved 
   \frac1n\sum_{i=1}^n\mathbb E X_{ij}^4\le B_n^2b_2^2.
   $$
 
-令 $\Sigma_n=n^{-1}\sum_{i=1}^n\mathbb E[X_iX_i^{\mathsf T}]$ 为 $S_n$ 的协方差矩阵，并取 $G\sim N(0,\Sigma_n)$。记 $\mathcal R_p$ 为轴平行超矩形的全体，即各坐标区间的笛卡尔积构成的集合。则
+令 $\Sigma_n=n^{-1}\sum_{i=1}^n\mathbb E[X_iX_i^{\mathsf T}]$ 为 $S_n$ 的协方差矩阵，并取 $G\sim N(0,\Sigma_n)$。按原论文的矩形形式，记 $\mathcal R_p$ 为全部闭轴平行超矩形 $\prod_{j=1}^p[a_j^\ell,a_j^r]$ 的集合，其中 $-\infty\le a_j^\ell\le a_j^r\le+\infty$，无限端点表示无界区间。则
 $$
 \sup_{A\in\mathcal R_p}
 \left|\mathbb P(S_n\in A)-\mathbb P(G\in A)\right|
 \le C\left(\frac{B_n^2\log^5(pn)}{n}\right)^{1/4},
 $$
-其中常数 $C$ 仅依赖于 $b_1,b_2$。该不等式对矩形类中的所有事件同时成立，其误差上界与所选矩形无关。
+其中常数 $C$ 仅依赖于 $b_1,b_2$。该不等式对矩形类中的所有事件同时成立，其误差上界与所选矩形无关。 对开区间或半开区间的有限笛卡尔积，可取递增的闭矩形序列逼近；由概率测度的从下连续性，相同的误差上界也适用于这些事件。
 
 ## 矩条件、逼近误差与适用范围
 
@@ -55,7 +55,7 @@ $$
 
 ## 同时推断与最大值统计量
 
-若仅对一个坐标设定阈值，则涉及相应的单变量尾概率。对所有坐标统一取区间 $[-t,t]$，共同接受事件为 $S_n\in[-t,t]^p$，其补事件为至少一个坐标超出该区间。记定理右端为 $\varepsilon_n$。若高斯参照分布满足 $\mathbb P(G\notin[-t,t]^p)$ 不超过 $\alpha$，则
+若仅对一个坐标设定阈值，则涉及相应的单变量尾概率。给定 $t\ge0$ 和 $0<\alpha<1$，对所有坐标统一取区间 $[-t,t]$，共同接受事件为 $S_n\in[-t,t]^p$，其补事件为至少一个坐标超出该区间。记定理右端为 $\varepsilon_n$。若高斯参照分布满足 $\mathbb P(G\notin[-t,t]^p)$ 不超过 $\alpha$，则
 $$
 \mathbb P\!\left(\max_{1\le j\le p}|S_{nj}|>t\right)
 \le \alpha+\varepsilon_n.
