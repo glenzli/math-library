@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" role="img" aria-label="Poisson–Jensen estimate: segment and auxiliary circle">
+<title>Poisson–Jensen estimate: segment and auxiliary circle</title>
+<rect width="680" height="420" rx="6" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#203246">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#365da6"/></marker></defs>
+<circle cx="212" cy="209" r="175" fill="#fafbfc" stroke="#64798c" stroke-width="2"/>
+<circle cx="212" cy="209" r="95" fill="#e8f2fa" stroke="#365da6" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="212" cy="209" r="70" fill="#e1efe8" stroke="#16766f" stroke-width="2"/>
+<path d="M212 209L212 34" stroke="#64798c" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M212 209 L282 209" stroke="#16766f" stroke-width="1.8"/>
+<path d="M282 209 L307 209" stroke="#365da6" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M307 209 L387 209" stroke="#b86b37" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="212" cy="209" r="3.6" fill="#203246"/><circle cx="282" cy="209" r="3.6" fill="#16766f"/><circle cx="307" cy="209" r="3.6" fill="#365da6"/>
+<text x="195" y="230">0</text><text x="272" y="194">z</text><text x="315" y="228">z+c</text>
+<text x="220" y="97" fill="#64798c">R</text><text x="244" y="204" fill="#16766f">r</text><text x="287" y="198" font-size="14" fill="#365da6">q</text>
+<text x="331" y="195" fill="#b86b37">R−r−q</text>
+<g font-size="16"><text x="435" y="95" font-weight="600">辅助圆周</text><text x="435" y="124">2r &lt; R &lt; 3r</text>
+<text x="435" y="174" fill="#365da6">q = |c|</text>
+<text x="435" y="205">u = z+tc，0 ≤ t ≤ 1</text>
+<text x="435" y="235">|u| ≤ r+q &lt; R</text>
+<text x="435" y="293" fill="#b86b37">R−r−q &gt; 0</text>
+<text x="435" y="321" fill="#556779" font-size="14">边界核的分母统一远离零</text></g>
+</g>
+</svg>

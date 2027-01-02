@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Exponential quotient: horizontal lines become centered circles">
+<title>Exponential quotient: horizontal lines become centered circles</title>
+<rect width="680" height="360" rx="6" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#203246">
+<defs><marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#556779"/></marker><marker id="t" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L5 3L0 6z" fill="#16766f"/></marker></defs>
+<text x="150" y="30" text-anchor="middle" font-weight="600">ζ 平面（基本条带）</text><text x="506" y="30" text-anchor="middle" font-weight="600">w 平面</text>
+<rect x="90" y="66" width="126" height="222" fill="#f2f5f8" stroke="#8d9aaa" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g stroke-width="2.4" fill="none"><path d="M90 107L216 107" stroke="#16766f" marker-end="url(#t)"/><path d="M90 177 L216 177" stroke="#365da6"/><path d="M90 247 L216 247" stroke="#b86b37"/></g>
+<g font-size="15"><text x="86" y="101" text-anchor="end" fill="#16766f">+s</text><text x="86" y="181" text-anchor="end" fill="#365da6">0</text><text x="86" y="251" text-anchor="end" fill="#b86b37">−s</text><text x="90" y="309" text-anchor="middle">x=0</text><text x="216" y="309" text-anchor="middle">x=1</text><text x="152" y="336" text-anchor="middle" fill="#556779">s=ln 2/(2π)</text></g>
+<path d="M251 177L342 177" stroke="#556779" stroke-width="2.1" marker-end="url(#b)"/>
+<text x="294" y="157" text-anchor="middle" font-size="15">w=exp(2πiζ)</text>
+<g fill="none" stroke-width="2.2"><circle cx="506" cy="177" r="128" stroke="#b86b37"/><circle cx="506" cy="177" r="64" stroke="#365da6"/><circle cx="506" cy="177" r="32" stroke="#16766f"/></g>
+<path d="M538 177 A32 32 0 0 0 506 145" fill="none" stroke="#16766f" stroke-width="2" marker-end="url(#t)"/>
+<g stroke="#8d9aaa" stroke-width="1.1" stroke-dasharray="3 4"><path d="M368 177L644 177"/><path d="M506 42L506 311"/></g>
+<circle cx="506" cy="177" r="4" fill="#fff" stroke="#203246" stroke-width="1.5"/>
+<text x="494" y="194">0</text>
+<g font-size="15" text-anchor="middle"><text x="535" y="202" fill="#16766f">1/2</text><text x="572" y="202" fill="#365da6">1</text><text x="635" y="202" fill="#b86b37">2</text></g>
+<text x="506" y="336" text-anchor="middle" font-size="15" fill="#556779">|w|=exp(−2πy)</text>
+</g>
+</svg>
