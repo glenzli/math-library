@@ -26,7 +26,7 @@ N\to\operatorname{Hom}_{\mathbb Z}(M,A),\qquad n\mapsto(m\mapsto u(m\otimes n)).
 $$
 由纯张量配对的可加性知该映射在 $n,m$ 上分别可加；其左线性来自 $u(m\otimes rn)=u(mr\otimes n)$，右式恰为 $r$ 作用于对应 Hom 元素后在 $m$ 处的值。反之，给定左模同态 $v:N\to\operatorname{Hom}_{\mathbb Z}(M,A)$，令 $b(m,n)=v(n)(m)$，则分别可加且 $b(mr,n)=v(n)(mr)=(rv(n))(m)=v(rn)(m)=b(m,rn)$，故由泛性质诱导唯一群同态 $u:M\otimes_R N\to A$。两构造互逆且保持加法，并与模同态及群同态的前后复合相容，给出自然阿贝尔群同构 $\operatorname{Hom}_{\mathbb Z}(M\otimes_R N,A)\cong\operatorname{Hom}_R(N,\operatorname{Hom}_{\mathbb Z}(M,A))$。若 $R$ 交换且 $M,N,A$ 均为左模，采用双线性张量泛性质，并令 $\operatorname{Hom}_R(M,A)$ 的标量逐点作用，则相同构造给出自然 $R$-模同构 $\operatorname{Hom}_R(M\otimes_R N,A)\cong\operatorname{Hom}_R(N,\operatorname{Hom}_R(M,A))$。
 
-## 11.3 右正合性和例子
+## 11.3 张量积的右正合性及商模
 
 设 $N'\xrightarrow{a}N\xrightarrow{b}N''\to0$ 是左模的正合列。则
 $$
