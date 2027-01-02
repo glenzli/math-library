@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 392" width="820" height="392" role="img" aria-labelledby="title desc">
+<title id="title">Klein 四元群的线性化关系</title>
+<desc id="desc">一个四点自由轨道加两个固定点的作用集合X，与三个二点轨道的作用集合Y同为6点，各非零元素固定2点，但全群共同固定点数不同，置换表示同构而作用集合不同构。</desc>
+<rect width="820" height="392" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="34" font-size="20" font-weight="600">Brauer 关系：相同的特征标，不同的群作用集合</text>
+<text x="193" y="70" text-anchor="middle" font-weight="600" font-size="15">X：自由轨道 + 两个单点轨道</text>
+<text x="617" y="70" text-anchor="middle" font-weight="600" font-size="15">Y：三个二点轨道</text>
+<rect x="67" y="85" width="252" height="90" rx="7" fill="#f5f8fa" stroke="#487e8a" stroke-width="1.4"/>
+<circle cx="168" cy="106" r="6.5" fill="#487e8a"/>
+<circle cx="212" cy="106" r="6.5" fill="#487e8a"/>
+<circle cx="168" cy="131" r="6.5" fill="#487e8a"/>
+<circle cx="212" cy="131" r="6.5" fill="#487e8a"/>
+<text x="193" y="167" text-anchor="middle" font-size="13">G / O</text>
+<rect x="67" y="189" width="116" height="52" rx="7" fill="#f5f8fa" stroke="#b97c4f" stroke-width="1.4"/>
+<circle cx="125" cy="204" r="6.5" fill="#b97c4f"/>
+<text x="125" y="233" text-anchor="middle" font-size="13">固定点</text>
+<rect x="203" y="189" width="116" height="52" rx="7" fill="#f5f8fa" stroke="#b97c4f" stroke-width="1.4"/>
+<circle cx="261" cy="204" r="6.5" fill="#b97c4f"/>
+<text x="261" y="233" text-anchor="middle" font-size="13">固定点</text>
+<rect x="490" y="85" width="254" height="45" rx="7" fill="#f5f8fa" stroke="#487e8a" stroke-width="1.4"/>
+<circle cx="529" cy="103" r="6.5" fill="#487e8a"/>
+<circle cx="553" cy="103" r="6.5" fill="#487e8a"/>
+<text x="617" y="122" text-anchor="middle" font-size="13">G / L₁</text>
+<rect x="490" y="137" width="254" height="45" rx="7" fill="#f5f8fa" stroke="#487e8a" stroke-width="1.4"/>
+<circle cx="529" cy="155" r="6.5" fill="#487e8a"/>
+<circle cx="553" cy="155" r="6.5" fill="#487e8a"/>
+<text x="617" y="174" text-anchor="middle" font-size="13">G / L₂</text>
+<rect x="490" y="189" width="254" height="45" rx="7" fill="#f5f8fa" stroke="#487e8a" stroke-width="1.4"/>
+<circle cx="529" cy="207" r="6.5" fill="#487e8a"/>
+<circle cx="553" cy="207" r="6.5" fill="#487e8a"/>
+<text x="617" y="226" text-anchor="middle" font-size="13">G / L₃</text>
+<path d="M410.000 90.000 L410.000 244.000" fill="none" stroke="#b7c4cb" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="410" y="169" text-anchor="middle" font-size="24" font-weight="600" fill="#ad7143">≠</text>
+<text x="193" y="275" text-anchor="middle" font-size="14">总点数 6；每个非零元素固定 2 点</text>
+<text x="617" y="275" text-anchor="middle" font-size="14">总点数 6；每个非零元素固定 2 点</text>
+<text x="193" y="302" text-anchor="middle" fill="#ad7143" font-size="16" font-weight="600">全群共同固定：2 点</text>
+<text x="617" y="302" text-anchor="middle" fill="#ad7143" font-size="16" font-weight="600">全群共同固定：0 点</text>
+<text x="410" y="351" text-anchor="middle" font-size="17" font-weight="600">因此复置换表示同构，但 G-集不同构。</text>
+<text x="410" y="376" text-anchor="middle" font-size="13">图中每个方框为一个轨道，点的位置不表示具体群元素作用。</text>
+</g></svg>
