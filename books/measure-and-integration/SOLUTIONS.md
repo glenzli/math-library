@@ -3401,7 +3401,7 @@ $$
 \int_X\nu(N_x)\,d\mu(x)=\lambda(N)=0.
 $$
 
-因此 $A_0=\{x:\nu(N_x)>0\}$ 是原域内的零测集合。若 $x\notin A_0$，则 $\nu(N_x)=0$。对 $N_x$ 的任意子集，都必属于 $\bar{\mathcal B}$ 且为零测；若 $\mathcal B$ 本来完备，它也必属于 $\mathcal B$；如果不完备，一般不能保证这一点（不过某个特定零测截面的全部子集仍可能属于 $\mathcal B$）。
+因此 $A_0=\{x:\nu(N_x)>0\}$ 是原域可测零集。对 $x\notin A_0$，有 $\nu(N_x)=0$。对 $N_x$ 的任意子集，都必属于 $\bar{\mathcal B}$ 且为零测；若 $\mathcal B$ 本来完备，它也属于 $\mathcal B$；如果不完备，一般不能保证这一点（但特定零测截面的全部子集仍可能属于 $\mathcal B$）。
 
 </div>
 
