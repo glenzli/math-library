@@ -32,14 +32,14 @@
 23. [Clenshaw–Curtis 求积与频率混叠](23_clenshaw_curtis_positive_weights_and_chebyshev_aliases.md)
 24. [Clenshaw–Curtis 混叠误差与嵌套诊断](24_clenshaw_curtis_alias_error_rates_and_nested_diagnostics.md)
 
-25. [Gauss–Radau、Lobatto 与有符号余项](25_gauss_radau_lobatto_and_signed_remainders.md)
-26. [Gauss–Kronrod 嵌套、节点外逸与误差诊断](26_gauss_kronrod_nesting_and_node_escape.md)
+25. [Gauss–Radau、Lobatto 求积及带符号余项](25_gauss_radau_lobatto_and_signed_remainders.md)
+26. [Gauss–Kronrod 嵌套求积与节点外逸](26_gauss_kronrod_nesting_and_node_escape.md)
 
-27. [差商的分母趋于零时，如何读出真正的导数信息](27_hermite_genocchi_divided_differences_and_confluence.md)
-28. [一个求积公式究竟有多坏：Peano 核与锐导数误差](28_peano_kernels_and_sharp_derivative_error_bounds.md)
+27. [Hermite–Genocchi 差商公式及合流插值](27_hermite_genocchi_divided_differences_and_confluence.md)
+28. [Peano 核与导数半范数的锐误差界](28_peano_kernels_and_sharp_derivative_error_bounds.md)
 
-29. [任意节点差分的矩条件，以及误差首项何时自动消失](29_arbitrary_node_derivative_weights_and_superconvergence.md)
-30. [有界噪声下的中心差分：不仅有上界，而且有精确下界](30_noisy_central_differences_and_sharp_minimax_steps.md)
+29. [任意节点差分的矩条件与超收敛](29_arbitrary_node_derivative_weights_and_superconvergence.md)
+30. [有界噪声中心差分的极小极大误差与步长](30_noisy_central_differences_and_sharp_minimax_steps.md)
 
 31. [割线法为何超线性，试位法为何会卡在一端](31_secant_convergence_and_false_position_stagnation.md)
 32. [逆插值提出试点，二分预算守住最坏情形](32_inverse_interpolation_and_certified_bisection_budgets.md)
