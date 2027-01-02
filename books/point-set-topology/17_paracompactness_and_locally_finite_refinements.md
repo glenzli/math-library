@@ -21,7 +21,7 @@ $$
 
 **定理 17.2（度量空间仿紧）。** 任意度量空间都仿紧，不要求可分或局部紧。
 
-**证明。** 设 $(X,d)$ 为度量空间，对给定开覆盖选取良序编号 $(U_\alpha)_\alpha$。对每个点 $x$，存在包含该点的最小指标 $\alpha(x)$。对 $n\ge1$，取尺度 $r_n=2^{-n}$，并定义
+**证明。** 设 $(X,d)$ 为度量空间。空空间结论成立；以下在选择公理下，对给定非空空间的开覆盖选取良序编号 $(U_\alpha)_\alpha$。对每个点 $x$，存在包含该点的最小指标 $\alpha(x)$。对 $n\ge1$，取尺度 $r_n=2^{-n}$，并定义
 $$
 \begin{aligned}
 C_{\alpha,n}&=\{x:\alpha(x)=\alpha,\ B(x,3r_n)\subset U_\alpha\},\\
@@ -33,12 +33,12 @@ $$
 
 固定一层，若 $\alpha<\beta$，$x\in C_{\alpha,n}$、$y\in C_{\beta,n}$，则 $y$ 不属于 $U_\alpha$（它的最小指标是 $\beta$），而 $B(x,3r_n)\subset U_\alpha$。因此 $d(x,y)\ge3r_n$。两个开集 $V_{\alpha,n},V_{\beta,n}$ 内的点与相应中心的距离均小于或等于 $r_n$，故不同开集中的点彼此距离至少 $r_n$。任意半径 $r_n/3$ 的邻域至多与该层一个开集相交。故每层开集族局部有限，但其可数并未必局部有限。
 
-令 $G_n=\bigcup_{k=1}^n\bigcup_\alpha V_{\alpha,k}$，这是递增开覆盖。记 $F_0=\varnothing$，对 $n\ge1$ 置
+令 $G_n=\bigcup_{k=1}^n\bigcup_\alpha V_{\alpha,k}$，这是一族递增且并集为 $X$ 的开集。记 $G_0=F_0=\varnothing$，对 $n\ge1$ 置
 $$
 F_n=\{x:d(x,X\setminus G_n)\ge2^{-n}\},
 \tag{17.3}
 $$
-当 $G_n=X$ 时取 $F_n=X$。这些是满足 $F_n\subset G_n$ 的递增闭集，内部覆盖 $X$：若 $x\in G_m$，则 $x$ 到补集有正距离，之后该距离只增不减，所以对某个 $N\ge m$ 严格大于 $2^{-N}$，即 $x\in\operatorname{int}F_N$。为得到全族局部有限的开细化，定义
+当 $G_n=X$ 时取 $F_n=X$；否则距离函数连续，故 $F_n$ 闭。由 $G_n$ 递增及阈值递减可知 $F_n$ 递增，并且 $F_n\subseteq G_n$，其内部覆盖 $X$：若有 $G_m=X$ 则直接成立；其余情形，若 $x\in G_m$，则 $x$ 到补集有正距离，之后该距离只增不减，所以对某个 $N\ge m$ 严格大于 $2^{-N}$，即 $x\in\operatorname{int}F_N$。为得到全族局部有限的开细化，定义
 $$
 W_{\alpha,n}=V_{\alpha,n}\setminus F_{n-1}.
 \tag{17.4}
