@@ -196,32 +196,32 @@
     {
       "id": "convolution-rearrangement-and-oneil-inequality",
       "file": "37_convolution_rearrangement_and_oneil_inequality.md",
-      "title": "第三十七章　卷积之后最大的那些值，怎样由两个原函数控制"
+      "title": "第三十七章　卷积重排与 O’Neil 不等式"
     },
     {
       "id": "riesz-potentials-and-sharp-lorentz-endpoints",
       "file": "38_riesz_potentials_and_sharp_lorentz_endpoints.md",
-      "title": "第三十八章　分数积分提高多少可积性，两个临界指数又为何特殊"
+      "title": "第三十八章　Riesz 位势与 Lorentz 空间端点估计"
     },
     {
       "id": "dyadic-relative-measure-differentiation",
       "file": "39_dyadic_relative_measure_differentiation.md",
-      "title": "第三十九章　二进分割怎样读出一份测度相对于另一份的密度"
+      "title": "第三十九章　二进分割与相对测度微分定理"
     },
     {
       "id": "dyadic-uniform-integrability-and-partition-entropy",
       "file": "40_dyadic_uniform_integrability_and_partition_entropy.md",
-      "title": "第四十章　比值的质量不在极限中消失：一致可积与分割相对熵"
+      "title": "第四十章　一致可积性与二进分割相对熵"
     },
     {
       "id": "weighted-hardy-averages-sharp-norms-and-endpoints",
       "file": "41_weighted_hardy_averages_sharp_norms_and_endpoints.md",
-      "title": "第四十一章　Hardy 区间平均：幂权何时允许平均，以及最优常数"
+      "title": "第四十一章　加权 Hardy 平均的算子范数及端点估计"
     },
     {
       "id": "dilation-averages-logarithmic-convolution-and-sharp-norms",
       "file": "42_dilation_averages_logarithmic_convolution_and_sharp_norms.md",
-      "title": "第四十二章　换到对数坐标：尺度平均的精确范数"
+      "title": "第四十二章　尺度平均的对数共轭与算子范数"
     },
     {
       "id": "weak-convergence-portmanteau-and-distribution-functions",

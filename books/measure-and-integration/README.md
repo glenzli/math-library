@@ -48,14 +48,14 @@
 35. [一维对称递减重排与 Pólya–Szegő 不等式](35_symmetric_decreasing_rearrangement_and_polya_szego.md)
 36. [一维非线性 Dirichlet 问题与 Talenti 比较](36_one_dimensional_talenti_comparison_for_dirichlet_problems.md)
 
-37. [卷积之后最大的那些值，怎样由两个原函数控制](37_convolution_rearrangement_and_oneil_inequality.md)
-38. [分数积分提高多少可积性，两个临界指数又为何特殊](38_riesz_potentials_and_sharp_lorentz_endpoints.md)
+37. [卷积重排与 O’Neil 不等式](37_convolution_rearrangement_and_oneil_inequality.md)
+38. [Riesz 位势与 Lorentz 空间端点估计](38_riesz_potentials_and_sharp_lorentz_endpoints.md)
 
-39. [二进分割怎样读出一份测度相对于另一份的密度](39_dyadic_relative_measure_differentiation.md)
-40. [比值的质量不在极限中消失：一致可积与分割相对熵](40_dyadic_uniform_integrability_and_partition_entropy.md)
+39. [二进分割与相对测度微分定理](39_dyadic_relative_measure_differentiation.md)
+40. [一致可积性与二进分割相对熵](40_dyadic_uniform_integrability_and_partition_entropy.md)
 
-41. [Hardy 区间平均：幂权何时允许平均，以及最优常数](41_weighted_hardy_averages_sharp_norms_and_endpoints.md)
-42. [换到对数坐标：尺度平均的精确范数](42_dilation_averages_logarithmic_convolution_and_sharp_norms.md)
+41. [加权 Hardy 平均的算子范数及端点估计](41_weighted_hardy_averages_sharp_norms_and_endpoints.md)
+42. [尺度平均的对数共轭与算子范数](42_dilation_averages_logarithmic_convolution_and_sharp_norms.md)
 43. [测度弱收敛时，哪些集合的质量能直接取极限](43_weak_convergence_portmanteau_and_distribution_functions.md)
 44. [不让质量逃到无穷远，怎样抽出分布的弱极限](44_tightness_helly_selection_and_bounded_lipschitz_metric.md)
 45. [用同一个均匀变量耦合分布：分位函数与实线搬运](45_quantile_coupling_and_one_dimensional_transport.md)
