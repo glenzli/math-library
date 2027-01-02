@@ -9234,7 +9234,7 @@ $$
 
 该计数包含所有最小周期整除 $k$ 的点。若 $p_d$ 计最小周期 $d$ 的点数，则 $N^k+1=\sum_{d\mid k}p_d$。利用 $\sum_{e\mid m}\mu(e)=1$ 当 $m=1$、否则为零，交换有限和可得 $p_k=\sum_{d\mid k}\mu(k/d)(N^d+1)$。
 
-对 $z\notin E[2]$ 的固定点，使用局部未分歧的 $\wp$ 坐标求导，得到乘子 $c^k\wp'(c^kz)/\wp'(z)=\pm c^k$，其模大于一。若 $z\in E[2]$，则 $c^kz=z$ 模格；在球面合适局部坐标中，用环面变量 $u$ 展开，$\pi(z+u)$ 的首个变化项为 $Au^2$，而 $\pi(c^kz+c^ku)$ 的首项为 $Ac^{2k}u^2$，所以乘子为 $c^{2k}$，仍排斥。这同时说明固定点的乘子都不为一。
+对 $z\notin E[2]$ 的固定点，使用局部未分歧的 $\wp$ 坐标求导，得到乘子 $c^k\wp'(c^kz)/\wp'(z)=\pm c^k$，其模大于一。若 $z\in E[2]$，则 $c^kz=z$ 模格；在球面合适局部坐标中，用环面变量 $u$ 展开，$\pi(z+u)$ 的首个变化项为 $Au^2$，而 $\pi(c^kz+c^ku)$ 的首项为 $Ac^{2k}u^2$，所以乘子为 $c^{2k}$，仍排斥。这同时说明固定点的乘子都不为一，在固定点局部坐标中迭代与恒等映射之差具有非零一次项，因此各固定点均为简单解。
 
 最后 $(c^k-1)^{-1}\Lambda$ 的基本胞直径等于原格胞直径除以 $|c^k-1|$，随 $k$ 增大趋零。对任意平面代表，选此格中的一个近邻格点，距离至多其格胞直径，得到一列趋近原代表的 $(c^k-1)$ 挠点。它们在球面像均为某次迭代的固定点；连续满射 $\pi$ 将逼近传给任一球面点，故周期点稠密。
 
@@ -9327,7 +9327,7 @@ $$
 
 界独立于 $y$，故一致趋于零。周期点方面，由第3题得到两核网格平均的凸组合，分别应用第1题，其误差至多两者最大，即 $\omega_{\tilde f}(D/(|c|^k-1))$，因为 $|c^k\pm1|\ge |c|^k-1$。两种情形若 $f$ 球面 Lipschitz，$\pi$ 为紧光滑映射、球面度量下微分范数一致有界，故 $\tilde f$ 的 Lipschitz 常数至多 $C_\pi\operatorname{Lip}(f)$，给出相应显式速率。
 
-若一个固定点的最小周期不是 $k$，必为 $k$ 的真因子并至多 $k/2$。所以非原始周期点数至多 $\sum_{j=1}^{\lfloor k/2\rfloor}(N^j+1)=O(N^{k/2})$，而全部固定点数为 $N^k+1$。令 $\delta_k$ 是补集比例，则 $\delta_k=O(N^{-k/2})$，故原始周期点集最终非空。不全为原始周期时等权总测度分解为 $\nu_k=(1-\delta_k)\nu_k^{\rm prim}+\delta_k\nu_k^{\rm lower}$，于是
+若一个固定点的最小周期不是 $k$，必为 $k$ 的真因子并至多 $k/2$。所以非原始周期点数至多 $\sum_{j=1}^{\lfloor k/2\rfloor}(N^j+1)=O(N^{k/2})$，而全部固定点数为 $N^k+1$。令 $\delta_k$ 是补集比例，则 $\delta_k=O(N^{-k/2})$，故原始周期点集最终非空。事实上 $k\ge2$ 时令 $m=\lfloor k/2\rfloor$，则 $\sum_{j=1}^m(N^j+1)\le N^{m+1}-N+m<N^k+1$；当 $m=1$ 时直接比较，当 $m\ge2$ 时利用 $N^{2m}-N^{m+1}\ge N^{m+1}\ge m$。所以每个正整数周期均有相应的点。不全为原始周期时等权总测度分解为 $\nu_k=(1-\delta_k)\nu_k^{\rm prim}+\delta_k\nu_k^{\rm lower}$，于是
 
 $$
 \left|\int f\,d\nu_k^{\rm prim}-\int f\,d\nu_k\right|\le 2\|f\|_\infty\delta_k.
@@ -9424,7 +9424,7 @@ $$
 
 对 $L^2$ 的两个测试，用连续函数分别近似，Cauchy–Schwarz 及 Koopman 等距确保相关差的近似误差对 $k$ 一致可控，同时均值也按 $L^2$ 收敛，故让近似误差趋零便得任意 $L^2$ 测试的混合性。若集合 $A$ 模零地在 $R^{-1}$ 下不变，则 $1_A\circ R^k=1_A$ 在 $L^2$ 成立，由混合取 $f=g=1_A$ 得 $\mu(A)=\mu(A)^2$，故遍历。
 
-然而对任一非零均值零 $g\in L^2$，可取 $f_k=g\circ R^{\circ k}$。它仍均值零且 $\|f_k\|_2=\|g\|_2$。直接逆像平均给 $\mathcal L^k f_k=g$（在连续测试中显然，随后由密度推广）。所以均值零子空间的算子范数至少一；由收缩性也不超过一，恰等于一。固定函数的混合与衰减和整体空间的统一指数衰减不同。
+然而对任一非零均值零 $g\in L^2$，可取 $f_k=g\circ R^{\circ k}$。它仍均值零且 $\|f_k\|_2=\|g\|_2$。直接逆像平均给 $\mathcal L^k f_k=g$（在连续测试中显然，随后由密度推广）。所以均值零子空间的算子范数至少一；由收缩性也不超过一，恰等于一。固定函数的强收敛由收缩性及连续函数的稠密性得到：$\|\mathcal L^k f-\mu(f)\|_2\le2\|f-f_0\|_2+\|\mathcal L^k f_0-\mu(f_0)\|_2$，其中 $f_0$ 连续。先令 $k$ 趋于无穷，再令近似误差趋零；此收敛不同于整个子空间上的算子范数收敛。
 
 </div>
 
@@ -9461,7 +9461,7 @@ $$
 
 <div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
 
-若 $z_0\in E[2]$，局部坐标 $z=z_0+\zeta$ 的取负等价于 $\zeta\mapsto-\zeta$（因 $2z_0$ 在格内）。取半径足够小的局部圆盘，使对于其中任意 $\zeta,\eta$，两种提升差均短于格注入半径。则
+若 $z_0\in E[2]$，局部坐标 $z=z_0+\zeta$ 的取负等价于 $\zeta\mapsto-\zeta$（因 $2z_0$ 在格内）。取半径 $r<\ell_\Lambda/4$ 的局部圆盘，其中 $\ell_\Lambda$ 为格的最短非零向量长度；对其中任意 $\zeta,\eta$，两种提升差均短于格注入半径 $\ell_\Lambda/2$，故非零格移位不能产生更短的差。则
 
 $$
 d_Q(\pi(z_0+\zeta),\pi(z_0+\eta))
@@ -9574,7 +9574,7 @@ $$
 
 <div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
 
-取 $\mathcal F_j=\sigma(Y_1,\ldots,Y_j)$、$\mathcal F_0$ 平凡，$M_j=\mathbb E(S_m\mid\mathcal F_j)$。用 Markov 性，$M_j=\sum_{i<j}f(Y_i)+G_j(Y_j)$，其中 $G_j=\sum_{\ell=0}^{m-j}P^\ell f$。由第3题，$\operatorname{Lip}(G_j)\le L_f\sum_{\ell=0}^\infty\rho^\ell=L_f/(1-\rho)$，故值域宽度至多 $b=D_Q L_f/(1-\rho)$。第一个鞅增量为 $G_1(Y_1)-\mathbb E G_1(Y_1)$，以后为 $G_j(Y_j)-P G_j(Y_{j-1})$，在相应过去条件下都均值零、值域区间宽度至多 $b$。
+取 $\mathcal F_j=\sigma(Y_1,\ldots,Y_j)$、$\mathcal F_0$ 平凡，$M_j=\mathbb E(S_m\mid\mathcal F_j)$。用 Markov 性，$M_j=\sum_{i<j}f(Y_i)+G_j(Y_j)$，其中 $G_j=\sum_{\ell=0}^{m-j}P^\ell f$。由第3题，$\operatorname{Lip}(G_j)\le L_f\sum_{\ell=0}^\infty\rho^\ell=L_f/(1-\rho)$，故值域宽度至多 $b=D_Q L_f/(1-\rho)$。第一个鞅增量为 $G_1(Y_1)-\mathbb E G_1(Y_1)$，以后为 $G_j(Y_j)-P G_j(Y_{j-1})$，在相应过去条件下都均值零、值域区间宽度至多 $b$。若 $a_j,b_j$ 分别为 $G_j$ 的最小值、最大值，条件增量的区间为 $[a_j-C_j,b_j-C_j]$，其中 $C_j$ 为条件均值；区间虽随过去平移，宽度仍为确定界。
 
 对任意这样的条件变量 $Z$，在条件分布中求 $h(s)=\log\mathbb E(e^{sZ}\mid\mathcal F)$。其二阶导数等于指数倾斜条件分布的方差；因其支持仍在同一长度 $b$ 区间，方差至多 $b^2/4$，由以区间中点为中心的平方偏差界可见。$h(0)=h'(0)=0$，二次积分给 $h(s)\le s^2 b^2/8$（任意实 $s$）。按条件期望塔式性质逐项累加增量指数矩，
 
@@ -9595,7 +9595,7 @@ $$
 =(Y_m,R_c(Y_m),\ldots,R_c^{m-1}(Y_m))
 $$
 
-几乎必然，其中 $Y_m\sim\mu$，于是正向轨道的随机初点分布正好等于逆路径的反序。求和不依赖时序，均值也精确为 $m\mu(f)$。第4题取 $t=m\varepsilon$，
+几乎必然，其中 $Y_m\sim\mu$，于是正向轨道的随机初点分布正好等于逆路径的反序。求和不依赖时序，均值也精确为 $m\mu(f)$。若 $L_f=0$，平均恒等于均值，结论直接成立。若 $L_f>0$ 且 $\varepsilon>0$，第4题取 $t=m\varepsilon$，
 
 $$
 \mu\left\{\left|\frac1m\sum_{j=0}^{m-1}f(R_c^j(z))-\mu(f)\right|\ge\varepsilon\right\}
@@ -9662,7 +9662,7 @@ v_{n,j}=n^{-1}U^{n-j+1}P(m^2),\qquad
 V_n=n^{-1}\sum_{k=1}^n U^kP(m^2).
 $$
 
-令 $a=P(m^2)-\sigma^2$，则 $\int a=0$，其 Lipschitz 常数有限。由解答3形式的平方展开和 $a$ 的指数相关衰减（利用 $U$ 保持 $L^2$ 范数消去整体移位），
+令 $a=P(m^2)-\sigma^2$，则 $\int a=0$，其 Lipschitz 常数满足 $\operatorname{Lip}(a)\le2\rho\|m\|_\infty\operatorname{Lip}(m)$。由解答3形式的平方展开和 $a$ 的指数相关衰减（利用 $U$ 保持 $L^2$ 范数消去整体移位），
 
 $$
 \|V_n-\sigma^2\|_2^2
