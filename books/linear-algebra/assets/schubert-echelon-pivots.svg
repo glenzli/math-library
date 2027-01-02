@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Schubert 胞的后主元标准矩阵与交维数</title>
+<desc id="figure-description">四行两列矩阵，主元位于第二行第一列和第四行第二列。自由参数 a、b、c 位于第一行第一、二列和第三行第二列，其余为强制零。右图为交维数序列，从 i=0 到4 依次为0、0、1、1、2，第二和第四行增加1。</desc>
+<rect width="900" height="360" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="22" y="30" font-size="21" text-anchor="start" fill="#183047" font-weight="600">Schubert 胞：主元元组 P=(2,4)</text>
+<rect x="18" y="47" width="420" height="295" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<rect x="450" y="47" width="432" height="295" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<text x="32" y="72" font-size="16" text-anchor="start" fill="#183047" font-weight="600">标准基矩阵</text>
+<text x="466" y="72" font-size="16" text-anchor="start" fill="#183047" font-weight="600">交空间维数 hᵢ = dim(W ∩ Fᵢ)</text>
+<text x="169" y="93" font-size="13" text-anchor="middle" fill="#516773">列 1</text>
+<text x="254" y="93" font-size="13" text-anchor="middle" fill="#516773">列 2</text>
+<text x="108" y="122" font-size="13" text-anchor="end" fill="#516773">行 1</text>
+<rect x="134" y="98" width="70" height="38" rx="4" fill="#deedf5" stroke="#8db5c8"/>
+<text x="169" y="123" font-size="20" text-anchor="middle" fill="#155d7a" font-weight="600">a</text>
+<rect x="219" y="98" width="70" height="38" rx="4" fill="#deedf5" stroke="#8db5c8"/>
+<text x="254" y="123" font-size="20" text-anchor="middle" fill="#155d7a" font-weight="600">b</text>
+<text x="108" y="169" font-size="13" text-anchor="end" fill="#516773">行 2</text>
+<rect x="134" y="145" width="70" height="38" rx="4" fill="#dcefe5" stroke="#85b69d"/>
+<text x="169" y="170" font-size="20" text-anchor="middle" fill="#216548" font-weight="600">1</text>
+<rect x="219" y="145" width="70" height="38" rx="4" fill="#edf0f3" stroke="#c6ced4"/>
+<text x="254" y="170" font-size="20" text-anchor="middle" fill="#71808a">0</text>
+<text x="335" y="169" font-size="13" text-anchor="start" fill="#216548" font-weight="600">主元行</text>
+<text x="108" y="216" font-size="13" text-anchor="end" fill="#516773">行 3</text>
+<rect x="134" y="192" width="70" height="38" rx="4" fill="#edf0f3" stroke="#c6ced4"/>
+<text x="169" y="217" font-size="20" text-anchor="middle" fill="#71808a">0</text>
+<rect x="219" y="192" width="70" height="38" rx="4" fill="#deedf5" stroke="#8db5c8"/>
+<text x="254" y="217" font-size="20" text-anchor="middle" fill="#155d7a" font-weight="600">c</text>
+<text x="108" y="263" font-size="13" text-anchor="end" fill="#516773">行 4</text>
+<rect x="134" y="239" width="70" height="38" rx="4" fill="#edf0f3" stroke="#c6ced4"/>
+<text x="169" y="264" font-size="20" text-anchor="middle" fill="#71808a">0</text>
+<rect x="219" y="239" width="70" height="38" rx="4" fill="#dcefe5" stroke="#85b69d"/>
+<text x="254" y="264" font-size="20" text-anchor="middle" fill="#216548" font-weight="600">1</text>
+<text x="335" y="263" font-size="13" text-anchor="start" fill="#216548" font-weight="600">主元行</text>
+<text x="40" y="293" font-size="14" text-anchor="start" fill="#155d7a" font-weight="600">自由参数：a, b, c（共3个）</text>
+<text x="40" y="315" font-size="13" text-anchor="start" fill="#476171">主元行组成单位矩阵；灰格强制为0</text>
+<line x1="506" y1="267" x2="839" y2="267" stroke="#dbe4e9" stroke-width="1"/>
+<text x="499" y="272" font-size="13" text-anchor="end" fill="#183047">0</text>
+<line x1="506" y1="195" x2="839" y2="195" stroke="#dbe4e9" stroke-width="1"/>
+<text x="499" y="200" font-size="13" text-anchor="end" fill="#183047">1</text>
+<line x1="506" y1="123" x2="839" y2="123" stroke="#dbe4e9" stroke-width="1"/>
+<text x="499" y="128" font-size="13" text-anchor="end" fill="#183047">2</text>
+<text x="513" y="286" font-size="13" text-anchor="middle" fill="#183047">0</text>
+<line x1="513" y1="267" x2="513" y2="273" stroke="#6a8190" stroke-width="1.4"/>
+<text x="590" y="286" font-size="13" text-anchor="middle" fill="#183047">1</text>
+<line x1="590" y1="267" x2="590" y2="273" stroke="#6a8190" stroke-width="1.4"/>
+<text x="667" y="286" font-size="13" text-anchor="middle" fill="#183047">2</text>
+<line x1="667" y1="267" x2="667" y2="273" stroke="#6a8190" stroke-width="1.4"/>
+<line x1="667" y1="96" x2="667" y2="267" stroke="#91bba8" stroke-width="1.1"/>
+<text x="667" y="94" font-size="12" text-anchor="middle" fill="#216548" font-weight="600">主元</text>
+<text x="744" y="286" font-size="13" text-anchor="middle" fill="#183047">3</text>
+<line x1="744" y1="267" x2="744" y2="273" stroke="#6a8190" stroke-width="1.4"/>
+<text x="821" y="286" font-size="13" text-anchor="middle" fill="#183047">4</text>
+<line x1="821" y1="267" x2="821" y2="273" stroke="#6a8190" stroke-width="1.4"/>
+<line x1="821" y1="96" x2="821" y2="267" stroke="#91bba8" stroke-width="1.1"/>
+<text x="821" y="94" font-size="12" text-anchor="middle" fill="#216548" font-weight="600">主元</text>
+<line x1="513" y1="267" x2="590" y2="267" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="590" y1="267" x2="590" y2="267" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="590" y1="267" x2="667" y2="267" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="667" y1="267" x2="667" y2="195" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="667" y1="195" x2="744" y2="195" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="744" y1="195" x2="744" y2="195" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="744" y1="195" x2="821" y2="195" stroke="#357e9d" stroke-width="2.7"/>
+<line x1="821" y1="195" x2="821" y2="123" stroke="#357e9d" stroke-width="2.7"/>
+<circle cx="513" cy="267" r="5" fill="#216548" stroke="#fff" stroke-width="1.2"/>
+<circle cx="590" cy="267" r="5" fill="#216548" stroke="#fff" stroke-width="1.2"/>
+<circle cx="667" cy="195" r="5" fill="#216548" stroke="#fff" stroke-width="1.2"/>
+<circle cx="744" cy="195" r="5" fill="#216548" stroke="#fff" stroke-width="1.2"/>
+<circle cx="821" cy="123" r="5" fill="#216548" stroke="#fff" stroke-width="1.2"/>
+<text x="850" y="286" font-size="13" text-anchor="middle" fill="#183047">i</text>
+<text x="466" y="316" font-size="14" text-anchor="start" fill="#216548" font-weight="600">第二、四层各增加1；与自由参数取值无关</text>
+</g>
+</svg>
