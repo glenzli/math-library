@@ -286,32 +286,32 @@
     {
       "id": "convex-quadrature-midpoint-trapezoid-and-slope-certificates",
       "file": "55_convex_quadrature_midpoint_trapezoid_and_slope_certificates.md",
-      "title": "第五十五章　凸函数求积的中点、梯形与割线证书"
+      "title": "第五十五章　凸函数的中点与梯形求积包围"
     },
     {
       "id": "convex-sample-envelopes-and-optimal-integral-bounds",
       "file": "56_convex_sample_envelopes_and_optimal_integral_bounds.md",
-      "title": "第五十六章　凸数据的支持线包络与最优积分区间"
+      "title": "第五十六章　凸数据的支持线包络与最优积分界"
     },
     {
       "id": "rouche-taylor-disk-certificates-and-root-clusters",
       "file": "57_rouche_taylor_disk_certificates_and_root_clusters.md",
-      "title": "第五十七章　Rouché 圆盘证书与复根聚簇"
+      "title": "第五十七章　Rouché 圆盘判据与复根聚簇"
     },
     {
       "id": "weierstrass-residual-disks-and-component-root-counts",
       "file": "58_weierstrass_residual_disks_and_component_root_counts.md",
-      "title": "第五十八章　Weierstrass 残差圆盘与连通根簇的计数"
+      "title": "第五十八章　Weierstrass 残差圆盘与根簇计数"
     },
     {
       "id": "durand-kerner-simultaneous-root-refinement",
       "file": "59_durand_kerner_simultaneous_root_refinement.md",
-      "title": "第五十九章　Durand–Kerner 同步多项式根迭代"
+      "title": "第五十九章　Durand–Kerner 同步迭代与二阶收敛"
     },
     {
       "id": "aberth-ehrlich-cubic-root-refinement",
       "file": "60_aberth_ehrlich_cubic_root_refinement.md",
-      "title": "第六十章　Aberth–Ehrlich 迭代的相互校正与三阶收敛"
+      "title": "第六十章　Aberth–Ehrlich 同步迭代与三阶收敛"
     },
     {
       "id": "componentwise-backward-error-for-linear-systems",
