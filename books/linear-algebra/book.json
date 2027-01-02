@@ -866,32 +866,32 @@
     {
       "id": "singular-value-products-and-log-majorization",
       "file": "169_singular_value_products_and_log_majorization.md",
-      "title": "第一百六十九章　外幂、奇异值乘积与对数优序"
+      "title": "第一百六十九章　矩阵外幂、奇异值乘积与对数优序"
     },
     {
       "id": "matrix-product-holder-inequalities",
       "file": "170_matrix_product_holder_inequalities.md",
-      "title": "第一百七十章　矩阵乘积的 Hölder 不等式"
+      "title": "第一百七十章　Schatten 量与矩阵乘积的 Hölder 不等式"
     },
     {
       "id": "hoffman-wielandt-spectral-matching",
       "file": "171_hoffman_wielandt_spectral_matching.md",
-      "title": "第一百七十一章　Hoffman–Wielandt 谱匹配定理"
+      "title": "第一百七十一章　正规矩阵的 Hoffman–Wielandt 谱匹配定理"
     },
     {
       "id": "mirsky-stability-and-singular-value-clipping",
       "file": "172_mirsky_stability_and_singular_value_clipping.md",
-      "title": "第一百七十二章　Mirsky 奇异值稳定性与谱区间裁剪"
+      "title": "第一百七十二章　Mirsky 奇异值扰动不等式与区间约束"
     },
     {
       "id": "hermitian-eigenvalue-sums-and-trace-convexity",
       "file": "173_hermitian_eigenvalue_sums_and_trace_convexity.md",
-      "title": "第一百七十三章　Hermitian 谱和变分与谱迹凸性"
+      "title": "第一百七十三章　Hermitian 特征值和的变分原理与谱迹凸性"
     },
     {
       "id": "log-determinant-and-minkowski-determinant",
       "file": "174_log_determinant_and_minkowski_determinant.md",
-      "title": "第一百七十四章　对数行列式的严格凹性与 Minkowski 行列式不等式"
+      "title": "第一百七十四章　正定矩阵的对数行列式与 Minkowski 行列式不等式"
     },
     {
       "id": "operator-convexity-inverse-and-square",
