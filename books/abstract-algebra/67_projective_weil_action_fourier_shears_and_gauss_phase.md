@@ -17,7 +17,7 @@ $$
  \quad(h\in H(W)).}
  \tag{67.1}
 $$
-若 $S_g'$ 同样满足此条件，$(S_g')^{-1}S_g$ 与所有 $\rho(h)$ 对易，由 Schur 引理是非零标量。因此 $S_g$ 的选择仅相差非零复标量。还可将每个 $S_g$ 酉化：因为 $\rho$ 与其扭转都酉，$S_g^\ast S_g$ 与 $\rho(h)$ 对易，故为恒等算子的正实数倍；除以该正实数的正平方根，即得酉实现，不同酉实现间的标量具有单位模。
+若 $S'_g$ 同样满足 (67.1)，则对每个 $h\in H(W)$，由两条共轭等式可见 $(S'_g)^{-1}S_g$ 与 $\rho(h)$ 对易，故由 Schur 引理为非零标量倍的恒等算子。再由两侧表示酉性，等式 $S_g\rho(h)=\rho(\alpha_g(h))S_g$ 蕴含 $\rho(h)^\ast S_g^\ast S_g\rho(h)=S_g^\ast S_g$，即 $S_g^\ast S_g$ 与所有 $\rho(h)$ 对易。由 Schur 引理 $S_g^\ast S_g=cI$，且对任意非零向量 $v$ 有 $c\|v\|^2=\|S_gv\|^2>0$，故 $c$ 为正实数。将 $S_g$ 除以 $\sqrt c$ 即得酉实现，任意两个酉实现之间仅相差单位模标量。
 
 ## 67.2 射影乘法与乘子
 
@@ -44,7 +44,7 @@ $$
 $$
  c'(g,h)=\frac{b(g)b(h)}{b(gh)}c(g,h).
 $$
-所以改变实现的标量选择使乘子乘以一个余边界，故乘子的上同调类不变。参见[射影表示与乘子](48_projective_representations_and_multiplier_cocycles.md)，该射影作用为 $\operatorname{Sp}(W,\omega)$ 到射影酉群的群同态，但所选 $S_g$ 不必满足普通群表示的乘法关系。
+因此乘子变更为 $c'=(\delta b)c$，其中 $\delta b(g,h)=b(g)b(h)/b(gh)$，故其上同调类不变。参见[射影表示与乘子](48_projective_representations_and_multiplier_cocycles.md)。在射影酉群 $PU(\mathcal V)=U(\mathcal V)/\{aI:|a|=1\}$ 中，式 (67.2) 成为 $[S_g][S_h]=[S_{gh}]$；而 $[S_1]=[I]$。由于 $S_g$ 的所有酉实现只差标量，这给出与选取无关的群同态 $\operatorname{Sp}(W,\omega)\to PU(\mathcal V)$，尚未说明所选 $S_g$ 本身是普通表示。
 
 在奇特征有限域上，这种作用可经适当的标量归一化得到线性 Weil 表示，本章仅证明由唯一性导出的**射影** Weil 作用并给出显式实现算子；尚未证明一般秩的乘子为余边界。以下计算阐明其中的标量问题。
 
@@ -57,7 +57,7 @@ $$
  g_A(x,y)=(Ax,A^{-\mathsf T}y),\qquad
  (D_Af)(t)=f(A^{-1}t).
 $$
-这里 $A^{-\mathsf T}=(A^{-1})^\mathsf T$。由于 $g_A$ 保持点积配对，故为辛变换，而 $D_A$ 是相应的酉置换算子。直接计算
+此处 $A^{-\mathsf T}=(A^{-1})^\mathsf T$，而 $(Ax)\cdot(A^{-\mathsf T}y')=x\cdot y'$ 与 $(A^{-\mathsf T}y)\cdot(Ax')=y\cdot x'$ 保持辛形式的两个配对项，所以 $g_A$ 是辛变换。$A$ 可逆，故在有限向量集上作用为置换，$D_A$ 在所用函数内积下为酉算子。直接计算：
 $$
  D_AT_xD_A^{-1}=T_{Ax},\qquad
  D_AM_yD_A^{-1}=M_{A^{-\mathsf T}y}.
@@ -88,7 +88,7 @@ $$
  (\mathcal Ff)(t)=q^{-m/2}\sum_{u\in F^m}\psi(t\cdot u)f(u).
 $$
 $J$ 保持辛形式，$\mathcal F$ 的酉性由加法字符正交性得到。具体来说，
-$\sum_{u\in F^m}\psi((t-v)\cdot u)$ 在 $t=v$ 时等于 $q^m$，否则为零，从而验证 Fourier 矩阵的各行构成标准正交组。逐项换元可得
+$\sum_{u\in F^m}\psi((t-v)\cdot u)$ 在 $t=v$ 时等于 $q^m$；若 $t\ne v$，线性形式 $u\mapsto(t-v)\cdot u$ 非零，从而满射到 $F$，各纤维等势，利用非平凡加法字符和为零即得求和为零。故 Fourier 矩阵各行标准正交，$\mathcal F$ 为酉算子。对任意 $f$，在 $\mathcal F T_xf$ 中作变量代换 $v=u+x$ 得 $\mathcal F T_xf(t)=\psi(-t\cdot x)\mathcal Ff(t)$；而 $\mathcal F M_yf(t)=\mathcal Ff(t+y)$ 直接由乘法字符关系得出。因此
 $$
  \mathcal F T_x\mathcal F^{-1}=M_{-x},\qquad
  \mathcal F M_y\mathcal F^{-1}=T_y.
@@ -116,7 +116,7 @@ $$
 ## 67.4 秩一关系中的二次 Gauss 相位
 
 取秩一 $m=1$。此时 $J$ 对应矩阵
-$\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，而剪切 $l_1$ 对应 $\begin{pmatrix}1&0\\1&1\end{pmatrix}$。直接计算得 $Jl_1=\begin{pmatrix}1&1\\-1&0\end{pmatrix}$，该矩阵满足二次特征方程，故 $(Jl_1)^3=-I$，在所有奇特征下成立。
+$\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，剪切 $l_1$ 对应 $\begin{pmatrix}1&0\\1&1\end{pmatrix}$，故 $M=Jl_1=\begin{pmatrix}1&1\\-1&0\end{pmatrix}$。其迹与行列式均为一，由 Cayley–Hamilton 定理得 $M^2-M+I=0$。两端乘以 $M+I$ 得 $M^3+I=0$，即 $(Jl_1)^3=-I=J^2$。
 
 取此前定义的 Fourier 算子 $\mathcal F$ 与剪切算子 $C=C_1$，令 $K=\mathcal FC$，则其矩阵核为
 $$
@@ -152,7 +152,7 @@ $$
  |G_0|^2=\sum_{u,v}\psi(-(u^2-v^2)/2)
  =\sum_{a,b}\psi(-ab/2)=q,
 $$
-作双射换元 $a=u-v,b=u+v$，其可逆性来自奇特征假设；对 $b\ne0$ 内层求和为零，$b=0$ 贡献 $q$。所以 $|\gamma|=1$。这也与两侧算子均酉相符。
+作双射换元 $a=u-v,b=u+v$，逆变换为 $u=(b+a)/2,v=(b-a)/2$，在奇特征下存在；于是 $u^2-v^2=ab$。对固定 $b\ne0$，$a\mapsto-ab/2$ 遍历 $F$，内层字符和为零；$b=0$ 的内层和为 $q$。故 $|G_0|^2=q$，由定义得 $|\gamma|=1$，并与式 (67.5) 两侧均为酉算子一致。
 
 式 (67.5) 具体给出了射影关系中的标量因子。它说明辛矩阵的乘法关系在未经相位归一化的酉实现中可能附带一个非平凡的 Gauss 相位。若要构造线性表示，就必须统一选择所有实现的相位，仅验证各算子满足共轭式 (67.1) 不足以证明普通群表示的乘法关系。
 
