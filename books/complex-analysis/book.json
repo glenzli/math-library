@@ -856,32 +856,32 @@
     {
       "id": "lattes-fourier-variance-periodic-coboundary",
       "file": "169_lattes_fourier_variance_periodic_coboundary.md",
-      "title": "第一百六十九章 Lattès 渐近方差的 Fourier 公式与周期余边界判据"
+      "title": "第一百六十九章 Lattès 渐近方差的 Fourier 表达与周期判据"
     },
     {
       "id": "lattes-analytic-pressure-spectral-perturbation",
       "file": "170_lattes_analytic_pressure_spectral_perturbation.md",
-      "title": "第一百七十章 Lattès 观测的解析谱压力与累积量生成函数"
+      "title": "第一百七十章 Lattès 加权转移算子的局部谱摄动与累积量"
     },
     {
       "id": "lattes-moderate-deviation-local-large-deviation",
       "file": "171_lattes_moderate_deviation_local_large_deviation.md",
-      "title": "第一百七十一章 Lattès 轨道的中偏差原理与小斜率大偏差率"
+      "title": "第一百七十一章 Lattès 轨道的中偏差原理与局部大偏差率"
     },
     {
       "id": "lattes-global-weighted-transfer-spectral-gap",
       "file": "172_lattes_global_weighted_transfer_spectral_gap.md",
-      "title": "第一百七十二章 Lattès 全实参数加权转移的正本征函数与耦合谱隙"
+      "title": "第一百七十二章 Lattès 加权转移的正本征函数与谱隙"
     },
     {
       "id": "lattes-global-pressure-large-deviations",
       "file": "173_lattes_global_pressure_large_deviations.md",
-      "title": "第一百七十三章 Lattès 全局实压力、严格曲率与完整轨道大偏差"
+      "title": "第一百七十三章 Lattès 压力的严格凸性与大偏差原理"
     },
     {
       "id": "lattes-twisted-transfer-nonlattice-spectral-gap",
       "file": "174_lattes_twisted_transfer_nonlattice_spectral_gap.md",
-      "title": "第一百七十四章 Lattès 振荡加权转移的单位圆谱与非格点判据"
+      "title": "第一百七十四章 Lattès 振荡转移算子的单位圆谱与非格点判据"
     },
     {
       "id": "lattes-local-limit-and-precise-tilted-deviation",
