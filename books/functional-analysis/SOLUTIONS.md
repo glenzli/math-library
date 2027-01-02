@@ -4278,7 +4278,7 @@ $$
 
 <div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
 
-残差递推给 $\|y_k\|\le3^{-k}\|y\|$，并且 $y-A S_m(y)=y_m$。所以输出误差至多 $3^{-m}\|y\|$。未加进去的右逆尾和满足
+由残差递推得 $\|y_k\|\le3^{-k}\|y\|$，并且 $y-A S_m(y)=y_m$。所以输出残差范数不超过 $3^{-m}\|y\|$。右逆级数的尾项满足
 
 $$
 \|S(y)-S_m(y)\|
@@ -4286,38 +4286,38 @@ $$
 =3^{1-m}\|y\|.
 $$
 
-这里区别了两个空间：尾和是定义域中所选原像的改变量，残差是值域中尚未命中的量。
+注意级数尾和属于定义域，而剩余残差属于目标空间，故两种估计分别在不同空间中成立。
 
 </div>
 
 <div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
 
-实空间取 $\widetilde S(y)=(S(y)-S(-y))/2$。线性 $A$ 作用后返回 $y$，正齐次加上奇性给出所有实标量的齐次性。复空间可取
+实空间中取 $\widetilde S(y)=(S(y)-S(-y))/2$。施加线性算子 $A$ 后得到 $y$，由正齐次性及奇对称性知其具有所有实标量的齐次性。复空间中可取
 
 $$
 \widetilde S(y)=\frac1{2\pi}\int_0^{2\pi}e^{-it}S(e^{it}y)\,dt .
 $$
 
-被积函数在 $t$ 上连续，所以 Banach 空间值 Riemann 积分存在。$A$ 可移入积分且每个被积向量的像为 $y$。代换 $t\mapsto t+\varphi$ 给 $\widetilde S(e^{i\varphi}y)=e^{i\varphi}\widetilde S(y)$，再加正齐次即得到所有复标量的齐次性。原常数范数界在取平均后仍成立。对 $y_j\to y$，所有旋转点落在一个紧集内，$S$ 在该集上一致连续，故平均后的函数仍连续。
+被积函数关于 $t$ 连续，所以 Banach 空间值 Riemann 积分存在。$A$ 可与积分运算交换且每个被积向量的像为 $y$。由变量代换 $t\mapsto t+\varphi$ 得 $\widetilde S(e^{i\varphi}y)=e^{i\varphi}\widetilde S(y)$，结合正齐次性即得到所有复标量的齐次性。取平均不增大原范数估计的常数。对 $y_j\to y$，所有旋转点落在一个紧集内，$S$ 在该集上一致连续，故平均后的函数仍连续。
 
 </div>
 
 <div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
 
-有限覆盖可令权直接为 $(\delta-\|u-u_j\|)_+$。任一 $u$ 至少有一项大于或等于 $\delta/2$，故分母可一致压离零。分子与分母是有限个 Lipschitz 函数的和，分子有界，因此其商在球面上 Lipschitz。设其常数为 $L$，范数界为 $C$。对非零 $y=ru,z=sv$，先假定 $r\le s$，则
+对该有限覆盖取权函数为 $(\delta-\|u-u_j\|)_+$。任一 $u$ 存在权重不小于 $\delta/2$，故分母具有统一严格正下界。分子与分母是有限个 Lipschitz 函数的和，分子有界，因此所得商映射在球面上为 Lipschitz 映射。设其常数为 $L$，范数界为 $C$。对非零 $y=ru,z=sv$，先假定 $r\le s$，则
 
 $$
 \|rV(u)-sV(v)\|\le rL\|u-v\|+C(s-r)
 \le (2L+C)\|y-z\|.
 $$
 
-用到 $s-r\le\|y-z\|$ 与 $r\|u-v\|\le\|y-z\|+(s-r)$。若其中一点为零，原范数界已经够用。这得到的是近似提举的 Lipschitz 性，没有用或暗含残差映射在任意两点间也收缩。
+其中利用 $s-r\le\|y-z\|$ 与 $r\|u-v\|\le\|y-z\|+(s-r)$。当任一点为零时，直接由原范数估计得相应结论。这得到的是近似提举的 Lipschitz 性，并不表明残差映射对于任意两点的距离均具有压缩性。
 
 </div>
 
 <div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
 
-由 $A S=I_Y$ 与 $A$ 的有界线性性，对复合求导得 $A DS(y)=I_Y$，所以 $DS(y)$ 是所需的有界线性右逆。若 $S$ 正齐次且在零点可微，则 $S(0)=0$，对固定 $v$ 与 $t\downarrow0$，
+由 $A S=I_Y$ 与 $A$ 的有界线性性，对复合求导得 $A DS(y)=I_Y$，故 $DS(y)$ 是所需的有界线性右逆。若 $S$ 正齐次且在零点可微，则 $S(0)=0$，对固定 $v$ 与 $t\downarrow0$，
 
 $$
 S(v)=S(tv)/t=DS(0)v+o(1).
@@ -4329,7 +4329,7 @@ $$
 
 <div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
 
-取 $y\ne0$ 的任意原像 $x_0$。在 $\ker A$ 中选 $z$ 使 $\|x_0-z\|\le\operatorname{dist}(x_0,\ker A)+\epsilon\|y\|$，这由下确界定义保证。则 $x=x_0-z$ 仍为原像且 $\|x\|\le(c+\epsilon)\|y\|$。反向若对每个 $y$ 已有一个原像 $S(y)$ 并满足 $\|S(y)\|\le c\|y\|$，则 $x-S(Ax)\in\ker A$，所以 $\operatorname{dist}(x,\ker A)\le\|x-(x-S(Ax))\|=\|S(Ax)\|\le c\|Ax\|$。这一方向不需要 $S$ 连续或线性。
+取 $y\ne0$ 的任意原像 $x_0$。在 $\ker A$ 中选 $z$ 使 $\|x_0-z\|\le\operatorname{dist}(x_0,\ker A)+\epsilon\|y\|$，其存在性由下确界的定义保证。则 $x=x_0-z$ 仍为原像且 $\|x\|\le(c+\epsilon)\|y\|$。反之，若对每个 $y$ 可选取原像 $S(y)$ 并满足 $\|S(y)\|\le c\|y\|$，则 $x-S(Ax)\in\ker A$，所以 $\operatorname{dist}(x,\ker A)\le\|x-(x-S(Ax))\|=\|S(Ax)\|\le c\|Ax\|$。上述推导无需 $S$ 连续或线性。
 
 </div>
 
@@ -4337,31 +4337,31 @@ $$
 
 <div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
 
-核 $K$ 是闭子空间，正交分解 $X=K\oplus K^\perp$。在纤维 $x_0+K$ 中，垂直分量 $x_\perp$ 不变，且 $\|x_\perp+z\|^2=\|x_\perp\|^2+\|z\|^2$，所以唯一最小值出现在 $z=0$。因此最小范数选择是 $A|_{K^\perp}$ 的逆；这个限制在两个 Banach 空间之间是有界线性双射，由开映射定理可知逆也是有界线性的。
+核 $K$ 是闭子空间，正交分解 $X=K\oplus K^\perp$。在纤维 $x_0+K$ 中，正交补分量 $x_\perp$ 不变，且 $\|x_\perp+z\|^2=\|x_\perp\|^2+\|z\|^2$，所以唯一最小值在 $z=0$。因此原像的最小范数选择映射为 $A|_{K^\perp}$ 的逆；这个限制在两个 Banach 空间之间是有界线性双射，由有界逆定理知其逆亦连续线性。
 
 </div>
 
 <div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
 
-在非零的有限维 $Y$ 中选基 $v_1,\ldots,v_d$，分别选 $x_i$ 使 $Ax_i=v_i$，令 $S(\sum c_i v_i)=\sum c_i x_i$。这是线性右逆；有限维坐标函子的连续性给 $\sum |c_i|\le C\|\sum c_i v_i\|$，故它有界。$Y=\{0\}$ 时零映射即可。对无限 Schauder 基，坐标可逐个连续，但不意味着系数绝对可和；任意选原像后，把基展开直接搬过去可能不收敛，也未必得到统一算子范数界。
+在非零的有限维 $Y$ 中取基 $v_1,\ldots,v_d$，分别取 $x_i$ 使 $Ax_i=v_i$，令 $S(\sum c_i v_i)=\sum c_i x_i$。这是线性右逆；由有限维坐标泛函的连续性得 $\sum |c_i|\le C\|\sum c_i v_i\|$，故它有界。$Y=\{0\}$ 时取零映射即可。对无限 Schauder 基，各坐标泛函连续，但不意味着系数绝对可和；任意选原像后，对应的原像线性组合序列未必收敛，也未必得到统一算子范数界。
 
 </div>
 
 <div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
 
-因 $\|A\|=1$，任何提举都有 $\|a\|_1\ge\|y\|_2$。另一方面，在贪心过程中可以把 $1/2$ 换成任何 $\delta\in(0,1)$，得到 $\|a\|_1\le\|y\|_2/(1-\delta)$；令 $\delta\downarrow0$ 得到相等的下确界。若非零 $y$ 的单位方向 $v$ 不等于任一 $\pm u_j$，则对每个非零 $a_j$ 都有 $a_j\langle u_j,v\rangle<|a_j|$。把这些项相加（绝对收敛，且至少一个项严格）得到 $\|Aa\|_2=\langle y,v\rangle<\|a\|_1$。所以该纤维没有达到下确界的向量。
+因 $\|A\|=1$，任何提举都有 $\|a\|_1\ge\|y\|_2$。另一方面，在递归逼近过程中可将 $1/2$ 替换为任何 $\delta\in(0,1)$，得到 $\|a\|_1\le\|y\|_2/(1-\delta)$；令 $\delta\downarrow0$ 即得下确界的精确值。若非零 $y$ 的单位方向 $v$ 不等于任一 $\pm u_j$，则对每个非零 $a_j$ 都有 $a_j\langle u_j,v\rangle<|a_j|$。对各项求和（绝对收敛，且至少一个项严格）得到 $\|Aa\|_2=\langle y,v\rangle<\|a\|_1$。所以该纤维的范数下确界不能达到。
 
 </div>
 
 <div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
 
-对 $z\in K$，$A(x+z)=Ax$，故 $R(x+z)=x+z-S(Ax)=R(x)+z$。若 $S$ 线性，$R=I-SA$ 自然线性。反过来，若 $R$ 线性，则 $S(Ax)=(I-R)x$ 线性地依赖 $x$；给任意两个 $y$ 选原像，用 $A$ 的满射性验证加法和标量乘法，即可知 $S$ 线性。$S$ 的连续性此时使它是有界线性右逆。
+对 $z\in K$，$A(x+z)=Ax$，故 $R(x+z)=x+z-S(Ax)=R(x)+z$。若 $S$ 线性，$R=I-SA$ 为线性映射。反之，若 $R$ 线性，则 $S(Ax)=(I-R)x$ 线性依赖于 $x$；对任意两个 $y$ 选原像，由 $A$ 的满射性可验证加法和标量乘法，故知 $S$ 线性。$S$ 的连续性此时使它是有界线性右逆。
 
 </div>
 
 <div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
 
-若 $S$ 在某点 $y$ Fréchet 可微，对 $AS=I$ 求导便有 $A DS(y)=I$。于是得到一个有界线性右逆，这与 Schur 性质给出的反例矛盾。因此每个连续右逆都处处不能 Fréchet 微分。上一章的构造只依赖连续近似提举和逐步变小的残差，不使用导数，故无需放弃其连续右逆的存在性结论。
+若 $S$ 在某点 $y$ Fréchet 可微，对 $AS=I$ 求导便有 $A DS(y)=I$。从而得到一个有界线性右逆，这与 Schur 性质给出的反例矛盾。故任一连续右逆均处处不可 Fréchet 微分。上一章的构造只依赖连续近似提举和残差的几何衰减，不使用导数，故此不可微结论不与连续右逆的存在性相矛盾。
 
 </div>
 
@@ -4369,31 +4369,31 @@ $$
 
 <div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
 
-$M$ 是前两个坐标的平面，$R$ 是 $\mathbb R^4$ 中前两个坐标的平面。在 $M$ 上，两方向分别伸长二和一，故 $\gamma(T)=1$。最小范数提举为
+$M$ 是前两个坐标的平面，$R$ 是 $\mathbb R^4$ 中前两个坐标的平面。在 $M$ 上，两个标准正交坐标方向的伸缩因子分别为二和一，故 $\gamma(T)=1$。最小范数原像映射为
 
 $$
 T^\dagger(y_1,y_2,y_3,y_4)=(y_1/2,y_2,0).
 $$
 
-于是 $TT^\dagger(y)=(y_1,y_2,0,0)$，$T^\dagger T(x)=(x_1,x_2,0)$，恰是两个正交投影。最小残差为 $\sqrt{y_3^2+y_4^2}$。
+于是 $TT^\dagger(y)=(y_1,y_2,0,0)$，$T^\dagger T(x)=(x_1,x_2,0)$，分别为相应的正交投影。最小残差为 $\sqrt{y_3^2+y_4^2}$。
 
 </div>
 
 <div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
 
-$N$ 是由 $(1,-1)$ 张成的直线，$M$ 是由 $(1,1)$ 张成的直线。$M$ 的单位向量可取 $(1,1)/\sqrt2$，其像范数为 $\sqrt2$，故 $\gamma(T)=\sqrt2$。将 $y$ 先投影为 $(y_1,0)$；在 $x_1+x_2=y_1$ 中，唯一与核垂直的解为 $(y_1/2,y_1/2)$。直接最小化也一样，因为 $x_1^2+x_2^2=\frac12[(x_1+x_2)^2+(x_1-x_2)^2]$，后一个平方在两坐标相等时为零。
+$N$ 是由 $(1,-1)$ 张成的直线，$M$ 是由 $(1,1)$ 张成的直线。$M$ 的单位向量可取 $(1,1)/\sqrt2$，其像范数为 $\sqrt2$，故 $\gamma(T)=\sqrt2$。将 $y$ 先投影为 $(y_1,0)$；在满足 $x_1+x_2=y_1$ 的原像中，唯一与核垂直的解为 $(y_1/2,y_1/2)$。通过直接最小化可得同一结果，因为 $x_1^2+x_2^2=\frac12[(x_1+x_2)^2+(x_1-x_2)^2]$，后一平方项在两坐标相等时为零。
 
 </div>
 
 <div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
 
-计算内积得 $(T^*y)_j=y_{j+1}$，所以伴随是左移。右移是等距映射，$\gamma(T)=1$；左移去掉由 $e_1$ 张成的核以后也是等距，$\gamma(T^*)=1$。右移的值域是首坐标为零的闭超平面，并不满射。先消掉目标的首坐标，再左移就是 $T^\dagger$；由于左移本来就忽略首坐标，这里 $T^\dagger=T^*$。
+计算内积得 $(T^*y)_j=y_{j+1}$，所以伴随是左移。右移是等距映射，$\gamma(T)=1$；左移限制在由 $e_1$ 张成的核的正交补上亦为等距映射，$\gamma(T^*)=1$。右移的值域是首坐标为零的闭超平面，并不满射。先将目标向量的首坐标置零，再施加左移，所得算子为 $T^\dagger$；由于左移算子不依赖首坐标，这里 $T^\dagger=T^*$。
 
 </div>
 
 <div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
 
-若存在精确解，坐标只能是 $x_n=n^{\alpha-p}$。它属于 $\ell^2$ 当且仅当 $2(p-\alpha)>1$，即 $p>\alpha+1/2$。有限支撑向量都在值域里，所以值域稠密；对给定 $y$，$y$ 的截断可以由有限支撑原像精确实现，故残差下确界恒为零。当 $p\le\alpha+1/2$，精确解并不存在，零残差不能达到；取等号时对应的是发散的调和级数。
+若存在精确解，坐标只能是 $x_n=n^{\alpha-p}$。它属于 $\ell^2$ 当且仅当 $2(p-\alpha)>1$，即 $p>\alpha+1/2$。有限支撑向量均属于值域，所以值域稠密；对给定 $y$，$y$ 的截断均存在有限支撑原像，故残差下确界恒为零。当 $p\le\alpha+1/2$，精确解并不存在，零残差不能达到；临界等号情形对应于发散的调和级数。
 
 </div>
 
@@ -4405,7 +4405,7 @@ $$
 \|(T+E)x\|\ge(\gamma(T)-\|E\|)\|x\|.
 $$
 
-右侧系数为正，故单射且值域闭。反例取投影 $T(x_1,x_2,\ldots)=(x_1,0,\ldots)$；它的值域是一维闭空间。给定 $\epsilon>0$，令 $E e_1=0$、$E e_n=(\epsilon/n)e_n$（$n\ge2$），则 $\|E\|=\epsilon/2$。$T+E$ 单射，但 $\|(T+E)e_n\|=\epsilon/n\to0$，故没有正的缩减下界，值域不闭。核允许微小扰动在原来完全消失的方向上产生一串越来越小的非零像。
+右端系数严格为正，故算子单射且值域闭。作为反例，取投影 $T(x_1,x_2,\ldots)=(x_1,0,\ldots)$；它的值域是一维闭空间。给定 $\epsilon>0$，令 $E e_1=0$、$E e_n=(\epsilon/n)e_n$（$n\ge2$），则 $\|E\|=\epsilon/2$。$T+E$ 单射，但 $\|(T+E)e_n\|=\epsilon/n\to0$，故不具有严格正的约化最小模，值域不闭。该例表明核方向上的任意小扰动仍可能破坏闭值域性质。
 
 </div>
 
@@ -4413,43 +4413,43 @@ $$
 
 <div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
 
-右移是等距的，满足第一条且最佳 $\beta=1$。但 $e_1$ 与所有右移的像正交，测试核非零，因而不满射。左移的伴随是右移且单射，所以第二条成立；左移本身把 $e_1$ 送到零，第一条失败，故没有唯一解。左移可实际满射，说明稠密性的检验并未规定输入端的稳定下界。
+右移是等距的，满足第一条且最佳 $\beta=1$。但 $e_1$ 与所有右移的像正交，伴随算子的核非零，因而不满射。左移的伴随是右移且单射，所以第二条成立；左移本身将 $e_1$ 映为零，第一条失败，故不具有单射性。然而左移为满射，说明值域稠密性不能单独保证输入端具有严格正的统一范数下界。
 
 </div>
 
 <div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
 
-展开平方得 $\|Lx\|^2=(1+q^2)\|x\|^2$，所以第一条的最佳常数是 $\sqrt{1+q^2}$。行列式为 $1+q^2>0$，因此 $L$ 可逆，也没有非零测试向量与全部像正交。即使 $q\ne0$ 时矩阵不对称，两个检验仍同时成立；解的范数实际上恰等于 $\|f\|/\sqrt{1+q^2}$。
+展开平方得 $\|Lx\|^2=(1+q^2)\|x\|^2$，所以第一条的最佳常数是 $\sqrt{1+q^2}$。矩阵的行列式为 $1+q^2>0$，因此 $L$ 可逆，也没有非零测试向量与全部像正交。当 $q\ne0$ 时矩阵非对称，但两个适定性条件均成立；解的范数等于 $\|f\|/\sqrt{1+q^2}$。
 
 </div>
 
 <div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
 
-约束直接给 $x_1=g$。因为 $B^*\lambda=(\lambda,0)$，第一式给 $\lambda=f_1$、$a x_2=f_2$，所以
+由约束方程得 $x_1=g$。因为 $B^*\lambda=(\lambda,0)$，由第一式得 $\lambda=f_1$、$a x_2=f_2$，所以
 
 $$
 x=(g,f_2/a),\qquad \lambda=f_1 .
 $$
 
-核 $Z$ 为第二坐标轴，在其中强制性常数取 $\alpha=a$；由 $\|B^*y\|=|y|$ 得 $\beta=1$。第一坐标方向不在核里，$A$ 在那里为零，这并不影响核上的修正或约束求解。
+核 $Z$ 为第二坐标轴，相应强制性常数可取 $\alpha=a$；由 $\|B^*y\|=|y|$ 得 $\beta=1$。第一坐标方向不属于核，$A$ 在此方向上为零，但不影响混合方程的存在唯一性。
 
 </div>
 
 <div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
 
-$B^*=B$，各个对角元非零故无核；但 $\|B^*e_n\|=1/n\to0$，没有 $\beta>0$。取 $g=(1/n)_{n\ge1}\in\ell^2$，若 $Bx=g$ 则所有 $x_n=1$，不可能在 $\ell^2$。所以无论 $f$ 是什么，混合方程无解。这里的问题已经发生在约束能否实现，不是 $A$ 的强制性不足。
+$B^*=B$，各个对角元非零故其核为零子空间；但 $\|B^*e_n\|=1/n\to0$，不存在 $\beta>0$。取 $g=(1/n)_{n\ge1}\in\ell^2$，若 $Bx=g$ 则必有所有 $x_n=1$，故不属于 $\ell^2$。所以无论 $f$ 是什么，混合方程无解。该例的无解源于约束方程不可解，与 $A$ 的强制性无关。
 
 </div>
 
 <div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
 
-由[第六章定理 6.7](06_riesz_representation_for_hilbert_spaces.md)应用于型 $\langle Au,v\rangle$，全空间强制性给出有界的 $A^{-1}$。因 $X\ne\{0\}$ 且 $\alpha>0$，有 $\|A\|>0$。将 $x=A^{-1}(f-B^*\lambda)$ 代入约束，得到
+应用[第六章定理 6.7](06_riesz_representation_for_hilbert_spaces.md)于型 $\langle Au,v\rangle$，全空间强制性保证存在有界逆算子 $A^{-1}$。因 $X\ne\{0\}$ 且 $\alpha>0$，有 $\|A\|>0$。将 $x=A^{-1}(f-B^*\lambda)$ 代入约束，得到
 
 $$
 BA^{-1}B^*\lambda=BA^{-1}f-g .
 $$
 
-给任意 $y$ 令 $v=A^{-1}B^*y$，则 $\|A\|\|v\|\ge\|B^*y\|\ge\beta\|y\|$。因此
+对任意 $y$ 令 $v=A^{-1}B^*y$，则 $\|A\|\|v\|\ge\|B^*y\|\ge\beta\|y\|$。因此
 
 $$
 \operatorname{Re}\langle BA^{-1}B^*y,y\rangle
@@ -4458,7 +4458,7 @@ $$
 \ge\frac{\alpha\beta^2}{\|A\|^2}\|y\|^2 .
 $$
 
-只在 $Z$ 上强制时不能保证 $A^{-1}$ 存在，因而需要正文中先提举约束、再压缩到 $Z$ 的做法。
+只在 $Z$ 上强制时不能保证 $A^{-1}$ 存在，因而需要正文中通过约束的右逆构造特解并将第一式压缩至 $Z$ 的方法。
 
 </div>
 
@@ -4466,7 +4466,7 @@ $$
 
 <div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
 
-当 $\delta\le1$ 时，若 $x_*<1$，选 $y=1$ 就有 $F(y)-F(x_*)=d(y,x_*)\ge\delta d(y,x_*)$，违反严格不等式。$x_*=1$ 则对每个 $y<1$ 有 $F(y)-F(1)<0$，故满足。若 $\delta>1$，任意 $x_*,y$ 且 $y\ne x_*$ 都有 $F(y)-F(x_*)\le|y-x_*|<\delta|y-x_*|$，所以全区间可取。
+当 $\delta\le1$ 时，若 $x_*<1$，取 $y=1$ 就有 $F(y)-F(x_*)=d(y,x_*)\ge\delta d(y,x_*)$，违反严格不等式。$x_*=1$ 则对每个 $y<1$ 有 $F(y)-F(1)<0$，故满足。若 $\delta>1$，任意 $x_*,y$ 且 $y\ne x_*$ 都有 $F(y)-F(x_*)\le|y-x_*|<\delta|y-x_*|$，故全区间均为满足条件的点。
 
 </div>
 
@@ -4478,7 +4478,7 @@ $$
 
 <div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
 
-条件为 $at\le\delta t$ 对所有 $t\ge0$，等价于 $a\le\delta$。取 $h(u,v)=\max(a,0)u$，则 $h\ge f$ 在 $D$ 上成立，且 $\|h\|=\max(a,0)\le\delta$。若 $a\le0$ 则零范数已是最小；若 $a>0$，任何合格的 $h$ 在 $(1,0)$ 的值至少是 $a$，范数因而至少是 $a$。$b$ 不出现，因为锥不测试纵坐标。
+条件为 $at\le\delta t$ 对所有 $t\ge0$，等价于 $a\le\delta$。取 $h(u,v)=\max(a,0)u$，则 $h\ge f$ 在 $D$ 上成立，且 $\|h\|=\max(a,0)\le\delta$。若 $a\le0$ 则零范数已是最小；若 $a>0$，任何合格的 $h$ 在 $(1,0)$ 的值至少是 $a$，范数因而至少是 $a$。系数 $b$ 不受限制，因为该凸锥包含于横坐标轴。
 
 </div>
 
@@ -4491,13 +4491,13 @@ g_n(x)\le\sum_j c_j|x_j|\le\sum_j |x_j|,\qquad
 c_n=1,\ c_j=1-2^{-j}\ (j\ne n)
 $$
 
-两步都需取等。第二步意味着所有 $j\ne n$ 都有 $x_j=0$；第一步要求 $x_n\ge0$，故 $x=e_n$。若问的是绝对值达到范数，$-e_n$ 也是取等点。
+两个不等式均须取等。第二个等号成立意味着所有 $j\ne n$ 都有 $x_j=0$；第一个等号成立要求 $x_n\ge0$，故 $x=e_n$。若考察泛函取值的绝对值达到范数的点，$-e_n$ 也是取等点。
 
 </div>
 
 <div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
 
-指数函数 $e^{-u}$ 连续且凸，其上图集 $C$ 闭且凸。因为 $v\ge e^{-u}>0$，$f<0$；沿 $(u,e^{-u})$ 且 $u\to+\infty$，值趋于 $0$，故上确界为零且不达到。固定 $u$ 后，$g$ 在 $v=e^{-u}$ 最大，剩余函数的导数为 $e^{-u}-\lambda$，在 $u=-\log\lambda$ 左正右负。唯一最大点是 $(-\log\lambda,\lambda)$，最大值为 $\lambda\log\lambda-\lambda$。差泛函是 $-\lambda u$，其欧氏范数为 $\lambda$。
+指数函数 $e^{-u}$ 连续且凸，其上图集 $C$ 闭且凸。因为 $v\ge e^{-u}>0$，$f<0$；沿边界 $(u,e^{-u})$，当 $u\to+\infty$，泛函值趋于 $0$，故上确界为零且不达到。固定 $u$ 时，$g$ 在 $v=e^{-u}$ 最大，所得一元函数的导数为 $e^{-u}-\lambda$，在 $u=-\log\lambda$ 左侧为正、右侧为负。唯一最大点是 $(-\log\lambda,\lambda)$，最大值为 $\lambda\log\lambda-\lambda$。泛函之差为 $-\lambda u$，其欧氏范数为 $\lambda$。
 
 </div>
 
@@ -4511,38 +4511,38 @@ $$
 
 <div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
 
-对单位 $y$，两段距离平方的最大值是 $2-2\min(\langle y,x\rangle,\langle y,v\rangle)$。两个实数的较小者不超过平均，且
+对单位 $y$，两距离平方的最大值是 $2-2\min(\langle y,x\rangle,\langle y,v\rangle)$。两个实数的最小值不超过平均，且
 
 $$
 \min(\langle y,x\rangle,\langle y,v\rangle)
 \le\langle y,(x+v)/2\rangle\le\|(x+v)/2\|.
 $$
 
-对 $y=u$，后一个等号由共线给出；因 $\langle x+v,x\rangle=\langle x+v,v\rangle$，前一个也取等。最小距离为 $\sqrt{2-2\sqrt{(1+\langle x,v\rangle)/2}}$。如果允许 $x=-v$，分母为零，不能使用这个公式来选点，即便某些维数下距离的数值仍可由另一个方向实现。
+对 $y=u$，后一不等式因两向量共线而取等；因 $\langle x+v,x\rangle=\langle x+v,v\rangle$，前一不等式亦取等。最小距离为 $\sqrt{2-2\sqrt{(1+\langle x,v\rangle)/2}}$。若 $x=-v$，则定义式的分母为零，不能使用这个公式来选点，此时需另行讨论。
 
 </div>
 
 <div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
 
-$g_1>0$ 时，取等要求 $y_1=1$。$g_1<0$ 则要求 $y_1=-1$，导致 $\|y-x\|_\infty\ge 2-2a>2a$，排除。只剩 $g_1=0$，此时 $g_2=\pm1$。若 $g_2=-1$，对偶距离为 $a+(2-a)=2>2a$，也排除。因此 $g=(0,1)$，取等要求 $y_2=1$。
+$g_1>0$ 时，等号成立要求 $y_1=1$。$g_1<0$ 则要求 $y_1=-1$，从而 $\|y-x\|_\infty\ge 2-2a>2a$，矛盾。因此只可能有 $g_1=0$，此时 $g_2=\pm1$。若 $g_2=-1$，对偶距离为 $a+(2-a)=2>2a$，亦矛盾。因此 $g=(0,1)$，取等要求 $y_2=1$。
 
 </div>
 
 <div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
 
-由于 $f(iz)=if(z)$，有 $H(iz)=-\operatorname{Im}f(z)$。代入给出 $H_{\mathbb C}(z)=\operatorname{Re}f(z)+i\operatorname{Im}f(z)=f(z)$。例如在 $X=\mathbb C$ 中令 $f(z)=z$ 与 $x=i$，则 $|f(x)|=1$，却有 $f(x)=i$。若两个距离都为零，必有 $g=f$、$y=x$，此时 $g(y)$ 不能等于 $1$。
+由于 $f(iz)=if(z)$，有 $H(iz)=-\operatorname{Im}f(z)$。代入给出 $H_{\mathbb C}(z)=\operatorname{Re}f(z)+i\operatorname{Im}f(z)=f(z)$。例如在 $X=\mathbb C$ 中令 $f(z)=z$ 与 $x=i$，则 $|f(x)|=1$，却有 $f(x)=i$。若要求两种距离均为零，必有 $g=f$、$y=x$，此时 $g(y)$ 并不等于 $1$。
 
 </div>
 
 <div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
 
-上界 $\|f\|\le1$ 来自积分的绝对值估计；对 $w_n$ 有 $\|w_n\|_1=1$ 且
+上界 $\|f\|\le1$ 由积分的绝对值估计得到；对 $w_n$ 有 $\|w_n\|_1=1$ 且
 
 $$
 f(w_n)=n\int_0^{1/n}(1-t)\,dt=1-\frac1{2n},
 $$
 
-故 $\|f\|=1$，缺口为 $1/(2n)$。另一方面，非零 $w$ 满足 $\int_0^1 t|w(t)|\,dt>0$，因为 $t>0$ 几乎处处，故 $|f(w)|<\|w\|_1$。把乘子 $1-t$ 在 $[0,1/n]$ 上改为 $1$，其余不改，即得 $g_n$，显然 $\|g_n\|=g_n(w_n)=1$。差乘子为 $t\mathbf1_{[0,1/n]}$，给出 $\|g_n-f\|\le1/n$；用在端点 $1/n$ 左方任意窄小区间上的归一化指示函数测试，得到反向不等式。
+故 $\|f\|=1$，缺口为 $1/(2n)$。另一方面，非零 $w$ 满足 $\int_0^1 t|w(t)|\,dt>0$，因为 $t>0$ 几乎处处，故 $|f(w)|<\|w\|_1$。将乘子 $1-t$ 在 $[0,1/n]$ 上改为 $1$，其余处保持不变，即得 $g_n$，显然 $\|g_n\|=g_n(w_n)=1$。差乘子为 $t\mathbf1_{[0,1/n]}$，给出 $\|g_n-f\|\le1/n$；取端点 $1/n$ 左侧长度任意小的区间上的归一化指示函数作为测试向量，得到反向不等式。
 
 </div>
 
