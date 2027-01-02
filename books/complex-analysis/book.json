@@ -196,32 +196,32 @@
     {
       "id": "koebe-distortion-growth-and-normality",
       "file": "37_koebe_distortion_growth_and_normality.md",
-      "title": "第三十七章　把圆盘内任意一点移到中心，再量它的伸缩"
+      "title": "第三十七章　Koebe 畸变、增长和正规性"
     },
     {
       "id": "subharmonic-means-and-positive-distributions",
       "file": "38_subharmonic_means_and_positive_distributions.md",
-      "title": "第三十八章　圆周的平均值大一些，中心藏着什么"
+      "title": "第三十八章　次调和均值、分布 Laplace 与正测度"
     },
     {
       "id": "logarithmic-riesz-decomposition-and-jensen-mass",
       "file": "39_logarithmic_riesz_decomposition_and_jensen_mass.md",
-      "title": "第三十九章　圆平均升高的那一截，能从盘内的质量逐层算出"
+      "title": "第三十九章　局部 Riesz 分解及 Jensen 质量公式"
     },
     {
       "id": "hardy-lp-boundary-representation-and-point-norms",
       "file": "40_hardy_lp_boundary_representation_and_point_norms.md",
-      "title": "第四十章　圆周的平均不必平方，边界仍能把圆盘重建出来"
+      "title": "第四十章　一般 Hardy Hᵖ 的强边界表示与点值范数"
     },
     {
       "id": "nontangential-fatou-limits-and-boundary-uniqueness",
       "file": "41_nontangential_fatou_limits_and_boundary_uniqueness.md",
-      "title": "第四十一章　从圆盘斜着走向圆周，还能读到同一个边界值吗"
+      "title": "第四十一章　Poisson 非切向极限与 Hardy 边界唯一性"
     },
     {
       "id": "schwarzian-ode-and-kraus-bound",
       "file": "42_schwarzian_ode_and_kraus_bound.md",
-      "title": "第四十二章　换了分式坐标，哪一种导数还能辨认变形"
+      "title": "第四十二章　Schwarzian、线性二阶方程与 Kraus 上界"
     },
     {
       "id": "nehari-univalence-and-sharp-hille-examples",
