@@ -9081,7 +9081,7 @@ $\alpha=1/2$ 的亲和度（不取对数）为 $c^{1/2}\prod_i(1+\lambda_i/2)^{-
 
 <div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
 
-在固定温度宽度 $\ell>0$ 的区间中选长度 $L_t\sim\ell'/t$ 的连续索引块，其中 $0<\ell'<\ell$ 固定，且起点温度 $tj_0$ 有界。第145章的坐标变换 $(K,X)\mapsto(K,X-j_0K)$ 是整数格双射，其中心缩放矩阵 $U_t$ 及逆统一有界，沿收敛子列趋正定变换的相应极限；行列式恒1。连续块的频率从 $\theta+j\varphi$ 变为 $\theta+i\varphi$ ($1\le i\le L_t$)，方差有统一正下界。原证明的低频 $e^{-c(L_t\theta^2+L_t^3\varphi^2)}$ 及高频 $e^{-c L_t}$ 界对实际长度成立；$L_t\asymp t^{-1}$ 使缩放后的低频支配、远尾指数小和二维 Fourier 反演都保持同样的 $t^2$ 格尺度。取回原坐标的一致性也由同样的有界变换及 Gaussian 尾估计完成。固定若干不交温度区间的并（可含尾区），其协方差 Riemann 和收敛到相应积分；若观察区及互补区各含正宽度块，两矩阵正定，互补局部极限可用。原中心极限的高阶矩控制来自整列的非负项和，删减变量不使其恶化。故精确比值 $Z_t$ 的局部极限仍在所有配置上一致收敛到 $R(Y_I)$，可重做解答1–3，得到相同的散度公式。无限区域的 Bernoulli 成功率可和，几乎必为有限成功配置，所以整个配置的密度关系仍成立。
+在固定温度宽度 $\ell>0$ 的区间中选长度 $L_t\sim\ell'/t$ 的连续索引块，其中 $0<\ell'<\ell$ 固定，且起点温度 $tj_0$ 有界。第145章的坐标变换 $(K,X)\mapsto(K,X-j_0K)$ 是整数格双射，其中心缩放矩阵 $U_t$ 及逆统一有界，沿收敛子列趋可逆线性变换的相应极限；行列式恒1。连续块的频率从 $\theta+j\varphi$ 变为 $\theta+i\varphi$ ($1\le i\le L_t$)，方差有统一正下界。原证明的低频 $e^{-c(L_t\theta^2+L_t^3\varphi^2)}$ 及高频 $e^{-c L_t}$ 界对实际长度成立；$L_t\asymp t^{-1}$ 使缩放后的低频支配、远尾指数小和二维 Fourier 反演都保持同样的 $t^2$ 格尺度。取回原坐标的一致性也由同样的有界变换及 Gaussian 尾估计完成。固定若干不交温度区间的并（可含尾区），其协方差 Riemann 和收敛到相应积分；若观察区及互补区各含正宽度块，两矩阵正定，互补局部极限可用。原中心极限的高阶矩控制来自整列的非负项和，删减变量不使其恶化。故精确比值 $Z_t$ 的局部极限仍在所有配置上一致收敛到 $R(Y_I)$，可重做解答1–3，得到相同的散度公式。无限区域的 Bernoulli 成功率可和，几乎必为有限成功配置，所以整个配置的密度关系仍成立。
 
 </div>
 
@@ -9224,7 +9224,7 @@ $$
 
 若 $T:X\to Y$ 可测，$Y$ 的任意有限分割 $\{B_i\}$ 拉回为 $X$ 的有限分割 $\{T^{-1}B_i\}$，而 $(T_*P)(B_i)=P(T^{-1}B_i)$，对 $Q$ 同理。各输出分割散度因此等于某个输入分割散度，不超过完整输入散度。对全部有限输出分割取上确界，由第4题给 $D_f(T_*P\Vert T_*Q)\le D_f(P\Vert Q)$。
 
-对于一般 Markov 核 $K(x,dy)$，令 $\lambda=P+Q$，构造 $\widetilde\lambda(dx,dy)=\lambda(dx)K(x,dy)$。联合概率 $\mathbf P(dx,dy)=P(dx)K(x,dy)$ 和 $\mathbf Q$ 的密度分别为 $p(x),q(x)$：在矩形上例如 $\mathbf P(A\times B)=\int_Ap(x)K(x,B)d\lambda(x)$，由积测度唯一性推广。故联合散度的透视积分为 $\int_X\int_Y\Phi_f(p(x),q(x))K(x,dy)d\lambda(x)=\int_X\Phi_f(p,q)d\lambda$，等于输入散度；非负被积函数允许 Tonelli 及无穷值。对乘积空间输出坐标作投影，使用确定性数据处理，得到 $D_f(PK\Vert QK)\le D_f(\mathbf P\Vert\mathbf Q)=D_f(P\Vert Q)$。该论证无需正则条件分布或绝对连续性。
+对于一般 Markov 核 $K(x,dy)$，令 $\lambda=P+Q$，构造 $\widetilde\lambda(dx,dy)=\lambda(dx)K(x,dy)$。联合概率 $\mathbf P(dx,dy)=P(dx)K(x,dy)$ 和 $\mathbf Q$ 的密度分别为 $p(x),q(x)$：在矩形上例如 $\mathbf P(A\times B)=\int_Ap(x)K(x,B)d\lambda(x)$，由第7章有限测度在生成矩形上的唯一性推广（这里的联合测度按正文第5节的核积分构造，并非独立积测度）。故联合散度的透视积分为 $\int_X\int_Y\Phi_f(p(x),q(x))K(x,dy)d\lambda(x)=\int_X\Phi_f(p,q)d\lambda$，等于输入散度；非负被积函数允许 Tonelli 及无穷值。对乘积空间输出坐标作投影，使用确定性数据处理，得到 $D_f(PK\Vert QK)\le D_f(\mathbf P\Vert\mathbf Q)=D_f(P\Vert Q)$。该论证无需正则条件分布或绝对连续性。
 
 </div>
 
@@ -9239,7 +9239,7 @@ $$
 =\mathbb E_{\mathbf Q}[{\bf1}_{Y\in B}s(Y)].
 $$
 
-且 $s(Y)$ 非负可积、$\sigma(Y)$ 可测，故是 $r(X)$ 在 $\sigma(Y)$ 上的条件期望。第149章给 $f$ 的可数仿射支撑线 $\ell_j$。因 $r$ 可积且 $\ell_j(r)$ 积分有意义，条件期望单调性给 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge a_j\mathbb E_{\mathbf Q}[r\mid Y]+b_j=\ell_j(s)$；去掉这些可数不等式的例外零集后取上确界，得 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge f(s)$。积分给 $D_f(P\Vert Q)\ge D_f(P_Y\Vert Q_Y)$。
+且 $s(Y)$ 非负可积、$\sigma(Y)$ 可测，故是 $r(X)$ 在 $\sigma(Y)$ 上的条件期望。第149章给 $f$ 的可数仿射支撑线 $\ell_j$。即使 $f(r)$ 不可积，也可令其非负条件期望为截断变量 $f(r)\wedge m$ 的条件期望的递增极限；由单调收敛，它满足各输出事件上的积分等式。因为 $r$ 可积，$\ell_j(r)$ 可积且不超过 $f(r)$。在任何条件期望颠倒的输出事件上积分会矛盾，故条件期望的单调性给 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge a_j\mathbb E_{\mathbf Q}[r\mid Y]+b_j=\ell_j(s)$；去掉这些可数不等式的例外零集后取上确界，得 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge f(s)$。积分给 $D_f(P\Vert Q)\ge D_f(P_Y\Vert Q_Y)$。
 
 </div>
 
