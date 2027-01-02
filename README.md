@@ -30,9 +30,10 @@
 <!-- progress:begin -->
 数据快照：[9be8e2b3](https://github.com/glenzli/math-library/commit/9be8e2b3c23d6e20d7313469dda5c348d3d86a3a) · 2027-01-02（已提交内容；非实时工作区）
 
-| 书目 | 正文章 | MSC 二级入口 | Lean 源文件 | 已登记完整形式化证据片段 |
-| ---: | ---: | ---: | ---: | ---: |
-| **535** | **11,426** | **530/534** | **4,953** | **7,012** |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/progress/zh-dark.svg">
+  <img alt="教材 535 册；正文 11,426 章；Lean 源文件 4,953；MSC 二级教学入口 530/534；完整形式化证据片段 7,012。" src="assets/progress/zh-light.svg">
+</picture>
 
 - MSC：盘点 63 个一级类；530 个二级类已有至少一处教学材料入口，不表示整个类别已写完。
 - 形式化：7,213 条来源索引记录，按原文路径与片段哈希去重后 7,160 个片段。 完整证据中本库证明 6,579、Mathlib 精确复用 433；部分/待处理 101、待核定修正 5、混合状态 42 未计入完整。

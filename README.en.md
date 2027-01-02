@@ -30,9 +30,10 @@ Browse by subject or prerequisite. The books are Markdown, with a `book.json` fo
 <!-- progress:begin -->
 Data snapshot: [9be8e2b3](https://github.com/glenzli/math-library/commit/9be8e2b3c23d6e20d7313469dda5c348d3d86a3a) · 2027-01-02 (committed data, not live working files)
 
-| Catalog books | Chapters | MSC secondary entry points | Lean source files | Source fragments with complete recorded evidence |
-| ---: | ---: | ---: | ---: | ---: |
-| **535** | **11,426** | **530/534** | **4,953** | **7,012** |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/progress/en-dark.svg">
+  <img alt="535 books; 11,426 chapters; 4,953 Lean source files; 530/534 MSC secondary teaching entry points; 7,012 source fragments with complete recorded evidence." src="assets/progress/en-light.svg">
+</picture>
 
 - MSC: 63 primary classes inventoried; 530 secondary classes have at least one teaching entry point, not complete class coverage.
 - Formalization: 7,213 source-index rows, 7,160 distinct path/hash fragments. Complete evidence: 6,579 library proofs and 433 exact Mathlib reuses. Partial/pending 101, corrections 5, and mixed status 42 are excluded.

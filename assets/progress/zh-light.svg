@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258" role="img">
+<title>Math Library 进度 (light)</title>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="20" y="27" font-size="16" font-weight="600" text-anchor="start" fill="#57606a">教材</text>
+<text x="20" y="67" font-size="35" font-weight="650" text-anchor="start" fill="#1f2328">535</text>
+<text x="20" y="89" font-size="13" font-weight="400" text-anchor="start" fill="#57606a">16 个学科卷群</text>
+<rect x="310.5" y="0.5" width="299" height="103" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="330" y="27" font-size="16" font-weight="600" text-anchor="start" fill="#57606a">正文章节</text>
+<text x="330" y="67" font-size="35" font-weight="650" text-anchor="start" fill="#1f2328">11,426</text>
+<text x="330" y="89" font-size="13" font-weight="400" text-anchor="start" fill="#57606a">已提交的编号正文</text>
+<rect x="620.5" y="0.5" width="299" height="103" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="640" y="27" font-size="16" font-weight="600" text-anchor="start" fill="#57606a">Lean 源文件</text>
+<text x="640" y="67" font-size="35" font-weight="650" text-anchor="start" fill="#1f2328">4,953</text>
+<text x="640" y="89" font-size="13" font-weight="400" text-anchor="start" fill="#57606a">已提交</text>
+<rect x="0.5" y="112.5" width="454" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="20" y="140" font-size="16" font-weight="600" text-anchor="start" fill="#57606a">MSC 二级教学入口</text>
+<text x="20" y="177" font-size="31" font-weight="650" text-anchor="start" fill="#1f2328">530/534</text>
+<text x="435" y="175" font-size="19" font-weight="600" text-anchor="end" fill="#1a7f37">99.3%</text>
+<rect x="20" y="189" width="415" height="9" rx="5" fill="#d8dee4"/>
+<rect x="20" y="189" width="411.89" height="9" rx="5" fill="#1a7f37"/>
+<text x="20" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">仅表示已有教学材料入口</text>
+<text x="20" y="244" font-size="12" font-weight="400" text-anchor="start" fill="#57606a">不是整类数学的完成率</text>
+<rect x="465.5" y="112.5" width="454" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="485" y="140" font-size="16" font-weight="600" text-anchor="start" fill="#57606a">完整形式化证据片段</text>
+<text x="485" y="177" font-size="31" font-weight="650" text-anchor="start" fill="#1f2328">7,012</text>
+<rect x="485" y="189" width="415" height="9" rx="5" fill="#d8dee4"/>
+<rect x="485" y="189" width="415" height="9" rx="5" fill="#087f8c"/>
+<rect x="485" y="189" width="389.37" height="9" rx="5" fill="#0969da"/>
+<rect x="485" y="214" width="9" height="9" rx="2" fill="#0969da"/>
+<text x="500" y="223" font-size="14" font-weight="400" text-anchor="start" fill="#1f2328">本库证明  6,579</text>
+<rect x="708" y="214" width="9" height="9" rx="2" fill="#087f8c"/>
+<text x="723" y="223" font-size="14" font-weight="400" text-anchor="start" fill="#1f2328">Mathlib 复用  433</text>
+<text x="485" y="244" font-size="12" font-weight="400" text-anchor="start" fill="#57606a">色带为完整证据的构成，不是全库完成率</text>
+</g>
+</svg>

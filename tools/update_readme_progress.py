@@ -12,6 +12,7 @@ import json
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
+from xml.sax.saxutils import escape, quoteattr
 
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- progress:begin -->"
@@ -173,11 +174,97 @@ def collect(snapshot: Snapshot):
     }
 
 
-def render(data, language: str) -> str:
-    groups = data[language]
+def dashboard_markup(data, language: str) -> str:
     books = sum(data["books"].values())
     chapters = sum(data["chapters"].values())
     complete = sum(data["complete"].values())
+    if language == "zh":
+        alt = (f"教材 {books:,} 册；正文 {chapters:,} 章；Lean 源文件 {data['lean_files']:,}；"
+               f"MSC 二级教学入口 {data['covered']}/{data['codes']}；完整形式化证据片段 {complete:,}。")
+    else:
+        alt = (f"{books:,} books; {chapters:,} chapters; {data['lean_files']:,} Lean source files; "
+               f"{data['covered']}/{data['codes']} MSC secondary teaching entry points; "
+               f"{complete:,} source fragments with complete recorded evidence.")
+    return ("<picture>\n"
+            f'  <source media="(prefers-color-scheme: dark)" srcset="assets/progress/{language}-dark.svg">\n'
+            f'  <img alt={quoteattr(alt)} src="assets/progress/{language}-light.svg">\n'
+            "</picture>")
+
+
+def dashboard_svg(data, language: str, dark: bool) -> str:
+    """Small static, self-contained SVG; GitHub needs no scripts or CSS injection."""
+    colors = (
+        dict(card="#161b22", border="#30363d", text="#f0f6fc", muted="#9da7b3",
+             track="#30363d", blue="#58a6ff", green="#3fb950", teal="#39c5cf")
+        if dark else
+        dict(card="#f6f8fa", border="#d0d7de", text="#1f2328", muted="#57606a",
+             track="#d8dee4", blue="#0969da", green="#1a7f37", teal="#087f8c")
+    )
+    theme = "dark" if dark else "light"
+    total = sum(data["complete"].values())
+    c = data["categories"]
+    zh = language == "zh"
+    title = "Math Library 进度" if zh else "Math Library progress"
+    elements = [f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258" role="img">',
+                f'<title>{escape(title)} ({theme})</title>',
+                '<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">']
+
+    def rect(x, y, w, h, fill, radius=8, stroke=None):
+        if w <= 0:
+            return
+        outline = f' stroke="{stroke}"' if stroke else ""
+        elements.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}"{outline}/>')
+
+    def txt(x, y, value, size, color, weight=400, anchor="start"):
+        elements.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                        f'text-anchor="{anchor}" fill="{color}">{escape(str(value))}</text>')
+
+    def card(x, y, w, h):
+        rect(x + .5, y + .5, w - 1, h - 1, colors["card"], 12, colors["border"])
+
+    metrics = [
+        ("教材" if zh else "Textbooks", sum(data["books"].values()),
+         f"{len(data['zh'])} 个学科卷群" if zh else f"{len(data['en'])} subject groups"),
+        ("正文章节" if zh else "Chapters", sum(data["chapters"].values()),
+         "已提交的编号正文" if zh else "Committed numbered chapters"),
+        ("Lean 源文件" if zh else "Lean source files", data["lean_files"],
+         "已提交" if zh else "Committed source files"),
+    ]
+    for i, (label, value, subtitle) in enumerate(metrics):
+        x = i * 310
+        card(x, 0, 300, 104)
+        txt(x + 20, 27, label, 16, colors["muted"], 600)
+        txt(x + 20, 67, f"{value:,}", 35, colors["text"], 650)
+        txt(x + 20, 89, subtitle, 13, colors["muted"])
+
+    card(0, 112, 455, 146)
+    txt(20, 140, "MSC 二级教学入口" if zh else "MSC secondary entry points", 16, colors["muted"], 600)
+    txt(20, 177, f"{data['covered']}/{data['codes']}", 31, colors["text"], 650)
+    ratio = data["covered"] / data["codes"]
+    txt(435, 175, f"{ratio:.1%}", 19, colors["green"], 600, "end")
+    rect(20, 189, 415, 9, colors["track"], 5)
+    rect(20, 189, round(415 * ratio, 2), 9, colors["green"], 5)
+    txt(20, 226, "仅表示已有教学材料入口" if zh else "Teaching entry points only", 14, colors["muted"])
+    txt(20, 244, "不是整类数学的完成率" if zh else "Not a measure of complete subject coverage", 12, colors["muted"])
+
+    card(465, 112, 455, 146)
+    txt(485, 140, "完整形式化证据片段" if zh else "Complete recorded evidence", 16, colors["muted"], 600)
+    txt(485, 177, f"{total:,}", 31, colors["text"], 650)
+    rect(485, 189, 415, 9, colors["track"], 5)
+    if total:
+        rect(485, 189, 415, 9, colors["teal"], 5)
+        rect(485, 189, round(415*c["proved"]/total, 2), 9, colors["blue"], 5)
+    rect(485, 214, 9, 9, colors["blue"], 2)
+    txt(500, 223, f"本库证明  {c['proved']:,}" if zh else f"Library proofs  {c['proved']:,}", 14, colors["text"])
+    rect(708, 214, 9, 9, colors["teal"], 2)
+    txt(723, 223, f"Mathlib 复用  {c['mathlib']:,}" if zh else f"Mathlib reuse  {c['mathlib']:,}", 14, colors["text"])
+    txt(485, 244, "色带为完整证据的构成，不是全库完成率" if zh else "Composition of recorded evidence, not overall completion", 12, colors["muted"])
+
+    return "\n".join(elements + ["</g>", "</svg>", ""])
+
+
+def render(data, language: str) -> str:
+    groups = data[language]
     c = data["categories"]
     parts = [START]
     revision = data["revision"]
@@ -186,9 +273,7 @@ def render(data, language: str) -> str:
         parts += [
             f"数据快照：[{revision[:8]}]({link}) · {data['date'][:10]}（已提交内容；非实时工作区）",
             "",
-            "| 书目 | 正文章 | MSC 二级入口 | Lean 源文件 | 已登记完整形式化证据片段 |",
-            "| ---: | ---: | ---: | ---: | ---: |",
-            f"| **{books:,}** | **{chapters:,}** | **{data['covered']}/{data['codes']}** | **{data['lean_files']:,}** | **{complete:,}** |",
+            dashboard_markup(data, language),
             "",
             f"- MSC：盘点 {data['primary']} 个一级类；{data['covered']} 个二级类已有至少一处教学材料入口，不表示整个类别已写完。",
             f"- 形式化：{data['records']:,} 条来源索引记录，按原文路径与片段哈希去重后 {data['spans']:,} 个片段。"
@@ -207,9 +292,7 @@ def render(data, language: str) -> str:
         parts += [
             f"Data snapshot: [{revision[:8]}]({link}) · {data['date'][:10]} (committed data, not live working files)",
             "",
-            "| Catalog books | Chapters | MSC secondary entry points | Lean source files | Source fragments with complete recorded evidence |",
-            "| ---: | ---: | ---: | ---: | ---: |",
-            f"| **{books:,}** | **{chapters:,}** | **{data['covered']}/{data['codes']}** | **{data['lean_files']:,}** | **{complete:,}** |",
+            dashboard_markup(data, language),
             "",
             f"- MSC: {data['primary']} primary classes inventoried; {data['covered']} secondary classes have at least one teaching entry point, not complete class coverage.",
             f"- Formalization: {data['records']:,} source-index rows, {data['spans']:,} distinct path/hash fragments. "
@@ -249,12 +332,20 @@ def main():
         new = old[:old.index(START)] + render(data, language) + old[old.index(END) + len(END):]
         if new != old:
             updates.append((path, new))
+    for language in ("zh", "en"):
+        for dark in (False, True):
+            name = f"{language}-{'dark' if dark else 'light'}.svg"
+            path = ROOT / "assets" / "progress" / name
+            new = dashboard_svg(data, language, dark)
+            if not path.exists() or path.read_text(encoding="utf-8") != new:
+                updates.append((path, new))
     for path, new in updates:
         if not args.check:
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(new, encoding="utf-8")
-        print(f"{'STALE' if args.check else 'Updated'}: {path.name}")
+        print(f"{'STALE' if args.check else 'Updated'}: {path.relative_to(ROOT)}")
     if not updates:
-        print("Both dashboards are current.")
+        print("Both dashboards and SVG cards are current.")
     return int(args.check and bool(updates))
 
 
