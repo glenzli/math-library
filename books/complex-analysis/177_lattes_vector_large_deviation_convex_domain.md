@@ -1,12 +1,12 @@
 # 第一百七十七章 Lattès 向量轨道大偏差的凸定义域、边界与退化空间
 
-上一章证明多观测压力的 Hessian 在去除固定余边界子空间后处处严格正定。本章由此推导完整的向量大偏差原理。相比标量情形，斜率不再有左右端点，而形成高维凸定义域；需要证明所有内部斜率都由有限倾斜参数达到，以及边界有限速率点可由内部逼近。最后将有效空间的结论准确提升到原空间。
+上一章确定了多观测压力 Hessian 的固定余边界核，并证明限制于正交补上的 Hessian 处处严格正定。本章据此建立向量大偏差原理，证明压力梯度像恰为速率函数有效定义域的内部，并给出有限速率边界点的凸逼近方法。最后将有效空间上的结论提升至原观测空间。
 
 ## 177.1 有效观测和良好凸速率函数
 
 保持向量实 Lipschitz 观测 $f$、$\mu(f)=0$、轨道平均 $A_N=S_N f/N$。第176章定义了退化子空间 $\mathcal N$ 与有效空间 $\mathcal V=\mathcal N^\perp$，并已证明压力 $\Lambda(t)$ 只依赖 $t$ 的有效投影。先假定没有退化方向，即 $\mathcal V=\mathbb R^d$（$d\ge1$）；最后一节再处理一般情形。
 
-设 $F=\sup_{x\in X}\|f(x)\|<\infty$，则 $A_N$ 总位于紧闭球 $\mathcal B_F=\{a:\|a\|\le F\}$。定义 Legendre–Fenchel 变换
+令 $F=\sup_{x\in X}\|f(x)\|<\infty$，则 $A_N$ 的取值均属于紧闭球 $\mathcal B_F=\{a:\|a\|\le F\}$。定义 Legendre–Fenchel 变换
 
 $$
 I(x)=\sup_{t\in\mathbb R^d}[\langle t,x\rangle-\Lambda(t)].
@@ -14,7 +14,7 @@ $$
 
 因为 $\Lambda(0)=0$，有 $I\ge0$；$\Lambda$ 为凸解析函数，$\nabla\Lambda(0)=\mu(f)=0$，故 $\Lambda(t)\ge0$，$I(0)=0$。作为连续仿射函数的上确界，$I$ 下半连续且凸。又 $\Lambda(t)\le F\|t\|$ 直接来自 $Z_N(t)$ 的有界指数矩估计，若 $\|x\|>F$，取 $t$ 沿 $x$ 方向趋于无穷即得 $I(x)=+\infty$。所以每个有限下水平集均闭且包含在 $\mathcal B_F$ 中，为紧集。$I$ 是良好速率函数。
 
-令 $\mathcal D=\{x:I(x)<\infty\}$ 为其有效定义域。它凸且含0，但不必闭。本节不预设其几何边界，也不假设每个边界斜率都有有限倾斜参数。
+记 $\mathcal D=\{x:I(x)<\infty\}$ 为速率函数的有效定义域。它为含0的凸集，但不必预先假定其闭合。下文将确定其内部及有限速率边界点的性质。
 
 ## 177.2 压力梯度像恰等于速率的定义域内部
 
@@ -39,13 +39,13 @@ $$
 \ge\delta\max_j |t_j|-M\ge(\delta/\sqrt d)\|t\|-M .
 $$
 
-所以连续函数 $\Lambda(t)-\langle t,x\rangle$ 是强制的，在有限维实空间取得最小值。由于其 Hessian 严格正定，最小值唯一；无约束一阶条件为 $\nabla\Lambda(t)=x$。于是
+因此连续函数 $\Lambda(t)-\langle t,x\rangle$ 具有强制性（参数模长趋于无穷时函数趋于正无穷），故在有限维实空间上达到最小值。由于 Hessian 严格正定，极小点唯一；一阶最优性条件为 $\nabla\Lambda(t)=x$。所以
 
 $$
 \boxed{\nabla\Lambda(\mathbb R^d)=\operatorname{int}\mathcal D,}
 $$
 
-且在内部每个斜率对应唯一 $t=t(x)$，$I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。全局单射也可直接由沿连接两个参数的线段积分 Hessian 的严格正性得到。局部逆函数定理说明 $t(x)$ 在内部光滑，微分恒等式知 $\nabla I(x)=t(x)$、$\nabla^2I(x)=H_{t(x)}^{-1}\succ0$。这个计算只在内部成立；对于有限速率边界点，$t(x)$ 往往需要趋向无界，不能直接代入此 Hessian 公式。
+因此每个内部斜率唯一对应一个参数 $t=t(x)$，且 $I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。也可沿任意两参数之间的线段积分 Hessian 的严格正性，证明梯度的全局单射性。由局部逆函数定理，$t(x)$ 在内部光滑，微分关系给出 $\nabla I(x)=t(x)$、$\nabla^2I(x)=H_{t(x)}^{-1}\succ0$。这些 Hessian 公式仅在内部成立；边界上的有限速率点不必对应有限参数 $t(x)$。
 
 ## 177.3 全闭集的大偏差上界
 
@@ -65,7 +65,7 @@ $$
 \le-\inf_{x\in H}I(x).}
 $$
 
-整个上界不要求 Hessian 非退化；它只依赖压力极限和有界轨道平均。有限覆盖允许每个方向使用不同参数，因而不是一个固定超平面估计就企图控制整个闭集。
+上述闭集上界只依赖压力极限与轨道平均的有界性，而不需要 Hessian 非退化。有限覆盖允许在各局部邻域中选取不同的倾斜参数。
 
 ## 177.4 内部下界及一般边界点
 
@@ -81,7 +81,7 @@ $$
 \end{aligned}
 $$
 
-最后因子趋一，取归一化对数下界并令 $\epsilon\downarrow0$，得到任一含内部点 $x$ 的开集的下界至少 $-I(x)$。
+最后的概率因子趋于一。取归一化对数下界并令 $\epsilon\downarrow0$，即得任一包含内部点 $x$ 的开集的下界 $-I(x)$。
 
 现在取任意 $\mathcal D$ 中的边界点 $x$（因此 $I(x)<\infty$），以及固定内部点 $x_0\in\operatorname{int}\mathcal D$。对 $0<\delta<1$，$x_\delta=(1-\delta)x+\delta x_0$ 是内部点：因为 $x_0$ 的一个小球 $B(x_0,r)$ 包含于凸集 $\mathcal D$，其凸组合 $(1-\delta)x+\delta B(x_0,r)=B(x_\delta,\delta r)$ 也在 $\mathcal D$ 内。又凸性给
 
@@ -98,11 +98,11 @@ $$
 \ge-\inf_{x\in G}I(x).}
 $$
 
-连同第3节上界，得到完整速度 $N$ 的向量大偏差原理。这一步没有将梯度像错误地等同于整个定义域；真正需要使用的只是其内部，而边界通过凸性与下半连续性处理。
+结合第3节的闭集上界，得到速度为 $N$ 的向量大偏差原理。梯度像为有效定义域的内部，而有限速率边界点则由凸性与下半连续性逼近。
 
 ## 177.5 固有退化的提升与维数零情形
 
-恢复一般退化子空间 $\mathcal N$ 及 $\mathcal V=\mathcal N^\perp$。若 $\dim\mathcal V>0$，将观测投影至 $\mathcal V$ 并在一组正交基中识别为 $\mathbb R^{\dim\mathcal V}$。第176章保证限制压力 Hessian 处处严格正定，上面四节直接适用，得到投影平均 $B_N=\operatorname{proj}_{\mathcal V} A_N$ 在 $\mathcal V$ 上的良好速率 $I_{\mathcal V}$。原指标定义
+恢复一般退化子空间 $\mathcal N$ 及其正交补 $\mathcal V=\mathcal N^\perp$。若 $\dim\mathcal V>0$，将观测正交投影至 $\mathcal V$，并用正交基将其识别为 $\mathbb R^{\dim\mathcal V}$。第176章保证限制压力的 Hessian 处处严格正定，故前四节适用，投影平均 $B_N=\operatorname{proj}_{\mathcal V} A_N$ 在 $\mathcal V$ 上具有良好速率函数 $I_{\mathcal V}$。定义全空间速率
 
 $$
 I_{\rm full}(x)=

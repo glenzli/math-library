@@ -10075,7 +10075,7 @@ $$
 \frac1{2\pi}\int e^{-ivb/\sqrt n}e^{-\sigma^2v^2/2}\,dv=g_\sigma(b/\sqrt n)
 $$
 
-及 $\widehat\phi(0)=\int\phi$，即证明所述一致局部极限。
+再用 $\widehat\phi(0)=\int\phi$，即得对全部平移参数一致的局部极限定理。
 
 </div>
 
@@ -10087,7 +10087,7 @@ $$
 \sum_{j\in\mathbb Z}\sup_{[j,j+1]}|\phi_R-\phi|\to0.
 $$
 
-单位区间质量界给 $\sqrt n\,\mathbb E_{n,t}|\phi_R(Y_n-b)-\phi(Y_n-b)|$ 不超过 $C$ 乘这个和，对 $b,n$ 一致。先固定 $R$ 取 $n\to\infty$，再取 $R\to\infty$，得到紧支撑连续测试的局部极限。
+由单位区间概率界，$\sqrt n\,\mathbb E_{n,t}|\phi_R(Y_n-b)-\phi(Y_n-b)|$ 不超过 $C$ 乘上述级数，且对 $b,n$ 一致。先固定 $R$ 令 $n\to\infty$，再令 $R\to\infty$，即得连续紧支撑测试函数的局部极限定理。
 
 </div>
 
@@ -10100,7 +10100,7 @@ $$
 \ell\|g_\sigma\|_\infty.
 $$
 
-令 $\ell\downarrow0$，即最大原子质量为 $o(n^{-1/2})$。无需假设单次观测连续分布或已有密度。
+令 $\ell\downarrow0$，知最大原子质量为 $o(n^{-1/2})$。证明不要求单次观测的分布具有密度。
 
 </div>
 
@@ -10146,7 +10146,7 @@ $$
 =\nu_t[(M_t^{j-i} d_{t,r})d_{t,s}]=0 .
 $$
 
-反序矩阵由转置也为零。同一时间为 Gram 矩阵 $\nu_t(d_t d_t^T)$，故 $S_N d_t$ 的协方差恰为 $N\nu_t(d_t d_t^T)$。又 $S_N f_t=S_N d_t-G_t+G_t\circ T^N$，余边界差统一有界。交叉项按 Cauchy–Schwarz 至多 $O(\sqrt N)$，差本身方差 $O(1)$；除以 $N$ 后趋0。应用解答2，即 $H_t=\nu_t(d_t d_t^T)$。
+交换两时间指标后，对应矩阵为上述矩阵的转置，故亦为零。同一时间的矩阵为 Gram 矩阵 $\nu_t(d_t d_t^T)$，因此 $S_N d_t$ 的协方差矩阵为 $N\nu_t(d_t d_t^T)$。再由 $S_N f_t=S_N d_t-G_t+G_t\circ T^N$，余边界差一致有界；Cauchy–Schwarz 不等式给交叉项 $O(\sqrt N)$、差本身的方差 $O(1)$，除以 $N$ 后趋零。应用解答2，得 $H_t=\nu_t(d_t d_t^T)$。
 
 </div>
 
@@ -10210,7 +10210,7 @@ $$
 
 <div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
 
-令 $\mathcal V=\mathcal N^\perp$。若 $x$ 有非零退化投影，沿该投影方向增大参数，因压力保持不变，原 Legendre 变换为无穷；若 $x\in\mathcal V$，原上确界恰为限制参数的上确界 $I_{\mathcal V}(x)$。投影平均 $B_N$ 与 $A_N$ 距离 $\le C/N$，因为有限退化基的轨道和各自有界。对闭 $H$，任意 $\epsilon>0$ 时充分大的 $N$ 有事件包含 $\{A_N\in H\}\subset\{\operatorname{dist}(B_N,H)\le\epsilon\}$；投影空间再交紧支撑球应用闭上界。让 $\epsilon\downarrow0$，紧集递减，由速率下半连续性，其速率下确界趋于交集的下确界：若不然，沿递减集取有界且偏小速率的子列，再抽紧聚点即矛盾。结果为 $-\inf_{H}I_{\rm full}$。对开集 $G$，任取 $x\in G\cap\mathcal V$ 且速率有限，选球 $B(x,\epsilon)\subset G$。充分晚事件 $\{B_N\in B(x,\epsilon/2)\}$ 包含于 $\{A_N\in G\}$，故投影开下界至少 $-I_{\mathcal V}(x)$；取下确界即可。若该交集中不存在有限速率点，下界平凡。若 $\mathcal V=\{0\}$，原平均一致趋0，速率在0为0其余为无穷，闭集不含0最终概率0，开集含0最终概率1，剩余情形均自动满足正确不等式。
+令 $\mathcal V=\mathcal N^\perp$。若 $x$ 的退化投影非零，则沿该投影方向增大参数时，压力保持不变，原 Legendre 变换为无穷；若 $x\in\mathcal V$，原上确界等于限制参数的上确界 $I_{\mathcal V}(x)$。由于有限退化基各自的轨道和有界，投影平均 $B_N$ 与 $A_N$ 的距离满足 $\le C/N$。对闭集 $H$，任意 $\epsilon>0$ 时充分大的 $N$ 满足包含关系 $\{A_N\in H\}\subset\{\operatorname{dist}(B_N,H)\le\epsilon\}$；再与投影空间中的紧支撑球相交，应用闭集上界。令 $\epsilon\downarrow0$，由紧集递减及速率下半连续性，速率下确界趋于交集的下确界：否则在递减集上选速率有界且偏小的点列，再取紧聚点即得矛盾。因此上界为 $-\inf_{H}I_{\rm full}$。对开集 $G$，任取 $x\in G\cap\mathcal V$ 且速率有限，选球 $B(x,\epsilon)\subset G$。对充分大的长度，事件 $\{B_N\in B(x,\epsilon/2)\}$ 包含于 $\{A_N\in G\}$，故投影开集下界至少为 $-I_{\mathcal V}(x)$；取下确界即可。若交集中无有限速率点，下界自动成立。若 $\mathcal V=\{0\}$，原轨道平均一致趋零，速率在0处为0而其余为无穷，闭集不含0时概率最终为0，开集含0时概率最终为1，其余情形亦满足对应不等式。
 
 </div>
 
@@ -10244,7 +10244,7 @@ $$
 \le\frac{r_\Lambda\rho^n}{1-\rho}.
 $$
 
-第 $j$ 步正向距离至多 $|c|^j$ 乘该初始代表差，故至多 $r_\Lambda\rho^{n-j}/(1-\rho)$，取商最短距离只会减小它。求观测和差，得到
+第 $j$ 步正向距离不超过 $|c|^j$ 乘初始代表差，故至多为 $r_\Lambda\rho^{n-j}/(1-\rho)$，而商距离不超过该代表差的长度。对观测差求和，得到
 $\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f r_\Lambda\rho/(1-\rho)^2=C_1$。除以 $n$ 即 $C_1/n$ 闭合误差。因周期经验概率不变，$A_n(p)\in\mathcal R_f$，所以有限轨道平均到旋转集的距离亦不超过该界。
 
 </div>
@@ -10277,7 +10277,7 @@ $\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f 
 
 <div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
 
-解析压力给 $G'(q)=\beta(t)-\langle t,a_q\rangle$；后者非负，因为 $a_q$ 属旋转集。由解答3的凹性，导数非增。因此 $0\le(q/2)G'(q)\le G(q)-G(q/2)\to0$，即所求更快方向缺陷。由 $a_q$ 的切线等号，$I(a_q)=q\langle t,a_q\rangle-\Lambda(qt)=G(q)-q G'(q)\to\iota_t$。任一聚点在暴露面内，且下半连续性给 $I(a_\infty)\le\iota_t$，由面上最小值定义反向亦成立。若面上取得 $\iota_t$ 的点唯一，由紧性及全部聚点相同知全族 $a_q$ 收敛该点；暴露面为单点时自然满足。若最小点不唯一，此证明不决定是否仍有唯一极限，也不证明所有最小点都作为聚点出现。
+由解析压力，$G'(q)=\beta(t)-\langle t,a_q\rangle$；因为 $a_q$ 属于旋转集，该值非负。由解答3的凹性，导数非增。因此 $0\le(q/2)G'(q)\le G(q)-G(q/2)\to0$，得到方向缺陷的改进渐近界。由 $a_q$ 的切线等式，$I(a_q)=q\langle t,a_q\rangle-\Lambda(qt)=G(q)-q G'(q)\to\iota_t$。任一聚点均在暴露面上，且下半连续性给出 $I(a_\infty)\le\iota_t$，反向不等式由面上最小值定义得到。若达到 $\iota_t$ 的面上点唯一，则由紧致性及聚点唯一性知全族 $a_q$ 收敛于该点；暴露面为单点时条件成立。若最小点不唯一，本证明不保证极限唯一，也不保证所有最小点均为聚点。
 
 </div>
 
@@ -10327,7 +10327,7 @@ $$
 \ge-\inf_{B(a,r/2)}I\ge-I(a).
 $$
 
-在 $a\in G$ 上取上确界，得 $-\inf_G I$，若其中无有限速率点则下界平凡。速率函数仍是原良好速率，因此得完整大偏差原理。
+在 $a\in G$ 上取上确界，得到下界 $-\inf_G I$；若其中没有有限速率点，下界自动成立。结合闭集上界，得到具有原良好速率函数的完整大偏差原理。
 
 </div>
 
@@ -10351,7 +10351,7 @@ $$
 N_n^{\mathrm{ex}}(G)\ge e^{n(\log D-a_0-\epsilon)}(1-o(1)).
 $$
 
-取对数下极限并令 $\epsilon\downarrow0$，得准确周期的开集下界。每条准确周期轨道包含恰 $n$ 个点，所有点的 $A_n$ 相同，故轨道计数是准确点数除以 $n$，指数不变。如果 $a_0\ge\frac12\log D$，粗略扣除可能大于已证明的总点数下界，不能由这一论证得出同样结论。
+取对数下极限并令 $\epsilon\downarrow0$，即得最小周期点数的开集下界。每条最小周期为给定长度的轨道恰含 $n$ 个点，所有点的 $A_n$ 相同，故轨道数为点数除以 $n$，指数界不变。若 $a_0\ge\frac12\log D$，短周期点数的粗上界可能大于已证明的总点数下界，因此该方法不足以推出相同结论。
 
 </div>
 
