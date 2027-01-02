@@ -286,32 +286,32 @@
     {
       "id": "hadamard-factorization-and-avoiding-zero-circles",
       "file": "55_hadamard_factorization_and_avoiding_zero_circles.md",
-      "title": "第五十五章　避开零点挑一圈，整函数剩下的因子为何只有多项式指数"
+      "title": "第五十五章　避零圆与 Hadamard 因子分解"
     },
     {
       "id": "phragmen-lindelof-sectors-and-vertical-growth",
       "file": "56_phragmen_lindelof_sectors_and_vertical_growth.md",
-      "title": "第五十六章　只有两条边界，怎样约束延伸到无穷远的全纯函数"
+      "title": "第五十六章　扇形最大模、三线界与指数型竖直增长"
     },
     {
       "id": "paley-wiener-fourier-support-and-sampling",
       "file": "57_paley_wiener_fourier_support_and_sampling.md",
-      "title": "第五十七章　频谱被关在有限区间，为什么整条实轴能从离散点恢复"
+      "title": "第五十七章　Paley–Wiener 有限频带与等距采样"
     },
     {
       "id": "elliptic-lattices-and-weierstrass-differential-equation",
       "file": "58_elliptic_lattices_and_weierstrass_differential_equation.md",
-      "title": "第五十八章　具有两个复周期的亚纯函数怎样构造"
+      "title": "第五十八章　周期格、Weierstrass 函数与三次微分方程"
     },
     {
       "id": "weierstrass-zeta-sigma-and-elliptic-function-field",
       "file": "59_weierstrass_zeta_sigma_and_elliptic_function_field.md",
-      "title": "第五十九章　用两种非周期函数整理零极点，再恢复全部椭圆函数"
+      "title": "第五十九章　zeta、sigma 与椭圆函数域"
     },
     {
       "id": "jacobi-theta-quasiperiodicity-zeros-and-poisson",
       "file": "60_jacobi_theta_quasiperiodicity_zeros_and_poisson.md",
-      "title": "第六十章　一维高斯和怎样记住二维周期格"
+      "title": "第六十章　Jacobi theta 准周期、零点与 Poisson 交换"
     },
     {
       "id": "theta-products-sigma-and-elliptic-fourier-expansions",
