@@ -286,32 +286,32 @@
     {
       "id": "hilbert-fredholm-atkinson-and-index",
       "file": "55_hilbert_fredholm_atkinson_and_index.md",
-      "title": "第五十五章　去掉有限维缺陷，算子还能怎样取逆"
+      "title": "第五十五章　Fredholm 算子、Atkinson 定理与指数"
     },
     {
       "id": "essential-spectrum-weyl-sequences-and-essential-norm",
       "file": "56_essential_spectrum_weyl_sequences_and_essential_norm.md",
-      "title": "第五十六章　紧扰动抹去多少谱，哪些部分绝不会消失"
+      "title": "第五十六章　本质谱、Weyl 序列与本质范数"
     },
     {
       "id": "analytic-fredholm-and-meromorphic-inverse",
       "file": "57_analytic_fredholm_and_meromorphic_inverse.md",
-      "title": "第五十七章　带复参数的 Fredholm 方程，为什么只有离散的坏点"
+      "title": "第五十七章　解析 Fredholm 定理与亚纯逆算子"
     },
     {
       "id": "riesz-projections-and-algebraic-spectral-multiplicity",
       "file": "58_riesz_projections_and_algebraic_spectral_multiplicity.md",
-      "title": "第五十八章　从预解算子的留数恢复整个广义特征空间"
+      "title": "第五十八章　Riesz 投影、根空间与谱簇稳定性"
     },
     {
       "id": "holomorphic-functional-calculus-and-spectral-mapping",
       "file": "59_holomorphic_functional_calculus_and_spectral_mapping.md",
-      "title": "第五十九章　把一个全纯函数作用在一般有界算子上"
+      "title": "第五十九章　全纯函数演算与谱映射定理"
     },
     {
       "id": "gelfand-characters-and-wiener-inverse-closedness",
       "file": "60_gelfand_characters_and_wiener_inverse_closedness.md",
-      "title": "第六十章　用标量方程判断交换 Banach 代数里的元素能否求逆"
+      "title": "第六十章　Gelfand 理论与 Wiener 逆闭性定理"
     },
     {
       "id": "normal-operators-commutative-cstar-and-continuous-calculus",

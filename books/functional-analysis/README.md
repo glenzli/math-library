@@ -69,14 +69,14 @@
 53. [Schatten 范数与非交换 Hölder 不等式](53_schatten_norms_von_neumann_and_holder.md)
 54. [二阶正规化 Fredholm 行列式](54_hilbert_schmidt_regularized_determinant_and_anomaly.md)
 
-55. [Hilbert Fredholm 算子、Atkinson 与指数](55_hilbert_fredholm_atkinson_and_index.md)
+55. [Fredholm 算子、Atkinson 定理与指数](55_hilbert_fredholm_atkinson_and_index.md)
 56. [本质谱、Weyl 序列与本质范数](56_essential_spectrum_weyl_sequences_and_essential_norm.md)
 
-57. [解析 Fredholm 与有限秩亚纯逆](57_analytic_fredholm_and_meromorphic_inverse.md)
-58. [Riesz 投影、广义特征空间与谱簇稳定](58_riesz_projections_and_algebraic_spectral_multiplicity.md)
+57. [解析 Fredholm 定理与亚纯逆算子](57_analytic_fredholm_and_meromorphic_inverse.md)
+58. [Riesz 投影、根空间与谱簇稳定性](58_riesz_projections_and_algebraic_spectral_multiplicity.md)
 
-59. [把一个全纯函数作用在一般有界算子上](59_holomorphic_functional_calculus_and_spectral_mapping.md)
-60. [用标量方程判断交换 Banach 代数里的元素能否求逆](60_gelfand_characters_and_wiener_inverse_closedness.md)
+59. [全纯函数演算与谱映射定理](59_holomorphic_functional_calculus_and_spectral_mapping.md)
+60. [Gelfand 理论与 Wiener 逆闭性定理](60_gelfand_characters_and_wiener_inverse_closedness.md)
 
 61. [一般正规算子的复谱，也可以进行连续函数演算](61_normal_operators_commutative_cstar_and_continuous_calculus.md)
 62. [把复谱中的一个 Borel 集变成正交投影](62_normal_spectral_measures_and_borel_functional_calculus.md)
