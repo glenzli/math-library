@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="396" viewBox="0 0 740 396" role="img" aria-labelledby="title desc">
+<title id="title">单原子矩级数的两种截尾几何因子</title>
+<desc id="desc">普通交错级数的几何因子 q=s，Euler 变换的几何因子 q=(1-s)/2，横轴参数 s，纵轴因子 q。两条直线在 s=q=1/3 相交。左侧普通级数的因子较小，右侧 Euler 变换因子较小。端点为极限，比较只针对 0&lt;s&lt;1 的单原子测度及相同项数精确截尾误差，不表示运行时间。</desc>
+<rect width="740" height="396" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15" fill="#263548">
+<text x="370" y="30" font-size="18" font-weight="600" text-anchor="middle">Euler 变换不总是减小截尾误差</text>
+<rect x="82" y="90" width="188" height="216" fill="#f0f4fb"/>
+<rect x="270" y="90" width="376" height="216" fill="#edf7f4"/>
+<g stroke="#d9e1ea" stroke-width="1.2"><path d="M82 90H646 M82 198H646 M82 234H646 M364 90V306"/></g>
+<path d="M82 78V306H658" stroke="#263548" stroke-width="1.5" fill="none"/>
+<path d="M270 90V306" stroke="#a7b2c0" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M82 306L646 90" stroke="#365da6" stroke-width="3" fill="none"/>
+<path d="M82 198L646 306" stroke="#16766f" stroke-width="3" fill="none"/>
+<g fill="white" stroke-width="1.8"><circle cx="82" cy="306" r="4" stroke="#365da6"/><circle cx="646" cy="90" r="4" stroke="#365da6"/><circle cx="82" cy="198" r="4" stroke="#16766f"/><circle cx="646" cy="306" r="4" stroke="#16766f"/></g>
+<circle cx="270" cy="234" r="5.6" fill="#ad591e" stroke="white" stroke-width="1.4"/>
+<text x="283" y="226" fill="#ad591e">s=q=1/3</text>
+<g text-anchor="end" font-size="14"><text x="71" y="311">0</text><text x="71" y="239">1/3</text><text x="71" y="203">1/2</text><text x="71" y="95">1</text></g>
+<g text-anchor="middle" font-size="14"><text x="82" y="327">0</text><text x="270" y="327">1/3</text><text x="364" y="327">1/2</text><text x="646" y="327">1</text></g>
+<text x="66" y="70">q</text><text x="665" y="311">s</text>
+<text x="176" y="117" text-anchor="middle" fill="#365da6" font-size="14">普通级数因子较小</text>
+<text x="458" y="117" text-anchor="middle" fill="#16766f" font-size="14">Euler 变换因子较小</text>
+<path d="M90 58h29" stroke="#365da6" stroke-width="3"/><text x="130" y="63" fill="#365da6">普通：q=s</text>
+<path d="M340 58h29" stroke="#16766f" stroke-width="3"/><text x="380" y="63" fill="#16766f">Euler：q=(1−s)/2</text>
+<text x="82" y="353" fill="#65748b" font-size="14">同样截取 K 项，误差绝对值均为 c/(1+s) 乘 qᴷ。</text>
+<text x="82" y="377" fill="#65748b" font-size="13">范围 0&lt;s&lt;1；仅比较精确算术中的截尾误差，不比较计算工作量。</text>
+</g>
+</svg>
