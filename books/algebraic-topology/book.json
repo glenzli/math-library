@@ -197,12 +197,12 @@
     {
       "id": "two-stage-postnikov-models-and-loop-transport",
       "file": "37_two_stage_postnikov_models_and_loop_transport.md",
-      "title": "第三十七章　底图绕一圈，为什么会改变上层提升"
+      "title": "第三十七章　两阶段 Postnikov 模型与底映射回路传递"
     },
     {
       "id": "cup-square-postnikov-lifts-and-secondary-labels",
       "file": "38_cup_square_postnikov_lifts_and_secondary_labels.md",
-      "title": "第三十八章　杯平方怎样把整数提升标签合并"
+      "title": "第三十八章　杯平方 Postnikov 模型与提升类的分类"
     },
     {
       "id": "mapping-torus-relative-homology-and-wang-sequence",
@@ -217,12 +217,12 @@
     {
       "id": "borsuk-ulam-projective-cup-powers-and-antipodal-covers",
       "file": "41_borsuk_ulam_projective_cup_powers_and_antipodal_covers.md",
-      "title": "第四十一章　为什么球面的两个对径点一定会被某些观测混在一起"
+      "title": "第四十一章　Borsuk–Ulam 定理与实射影空间的杯积环"
     },
     {
       "id": "ham-sandwich-hyperplanes-and-discrete-bisections",
       "file": "42_ham_sandwich_hyperplanes_and_discrete_bisections.md",
-      "title": "第四十二章　一张平面能否同时把几个不同的分布切成一半"
+      "title": "第四十二章　同时半分测度定理与离散点集弱平分"
     },
     {
       "id": "ls-category-cup-length-and-categorical-covers",
