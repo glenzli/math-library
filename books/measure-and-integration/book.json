@@ -496,32 +496,32 @@
     {
       "id": "bootstrap-quantile-process-uniform-composition",
       "file": "97_bootstrap_quantile_process_uniform_composition.md",
-      "title": "第九十七章 经验分位过程的 Bootstrap 复合表示与条件桥极限"
+      "title": "第九十七章　经验分位数过程的自助法复合表示与条件桥极限"
     },
     {
       "id": "empirical-wp-bootstrap-positive-and-zero-distance",
       "file": "98_empirical_wp_bootstrap_positive_and_zero_distance.md",
-      "title": "第九十八章 一般 Wasserstein-p 的 Bootstrap 正距离与零距离分界"
+      "title": "第九十八章　Wasserstein-p 距离自助法的正距离与零距离极限"
     },
     {
       "id": "1d-entropy-displacement-convexity-hwi-and-transport",
       "file": "99_1d_entropy_displacement_convexity_hwi_and_transport.md",
-      "title": "第九十九章 一维运输中的熵位移凸性、HWI 与运输信息不等式"
+      "title": "第九十九章　一维最优运输中的相对熵位移凸性与 HWI 不等式"
     },
     {
       "id": "1d-quantile-fokker-planck-evi-contraction",
       "file": "100_1d_quantile_fokker_planck_evi_contraction.md",
-      "title": "第一百章 一维 Fokker–Planck 方程的分位梯度流与演化变分不等式"
+      "title": "第一百章　一维 Fokker–Planck 方程的分位数梯度流与演化变分不等式"
     },
     {
       "id": "entropy-variational-formula-lsc-and-displacement-extension",
       "file": "101_entropy_variational_formula_lsc_and_displacement_extension.md",
-      "title": "第一百零一章 相对熵的变分表示、弱下半连续与位移凸性推广"
+      "title": "第一百零一章　相对熵的变分表示、下半连续性及位移凸性推广"
     },
     {
       "id": "quantile-jko-minimization-discrete-evi-and-contraction",
       "file": "102_quantile_jko_minimization_discrete_evi_and_contraction.md",
-      "title": "第一百零二章 分位 JKO 变分步、离散 EVI 与熵收敛"
+      "title": "第一百零二章　JKO 变分离散化、离散 EVI 与相对熵衰减"
     },
     {
       "id": "jko-limit-evi",
