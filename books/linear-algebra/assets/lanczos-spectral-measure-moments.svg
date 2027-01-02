@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title description">
+<title id="title">Lanczos 压缩的谱测度与矩匹配</title>
+<desc id="description">独立示例原矩阵 A=diag(-2,0,2)，初始单位向量谱权重为1/4、1/2、1/4；二阶 Lanczos 压缩 T2 的对角元均为0，次对角元为√2，谱点为±√2且各权1/2。左图两组离散谱点使用相同横轴和权重比例，右表比较零至四阶矩：两组零至三阶均为1,0,2,0，四阶分别8和4。</desc>
+<rect width="920" height="440" rx="12" fill="#fff"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172b3a" font-size="16">
+<text x="24" y="33" font-weight="600" font-size="20">Lanczos 压缩：不同谱测度的低阶矩可以完全一致</text>
+<text x="24" y="59" font-size="14">示例 A=diag(−2,0,2)，初始谱权重 (1/4,1/2,1/4)，取 k=2。</text>
+<rect x="20" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="39" y="105" font-size="18" text-anchor="start">谱点与权重（统一坐标尺度）</text>
+<line x1="59" y1="218" x2="409" y2="218" stroke="#91a5af" stroke-width="1.5"/>
+<text x="45" y="124" font-size="15" text-anchor="start" fill="#1b6e91">原谱测度</text>
+<line x1="94.0" y1="218" x2="94.0" y2="185.0" stroke="#1b6e91" stroke-width="4"/>
+<circle cx="94.0" cy="185.0" r="5.5" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<text x="94.0" y="176.0" font-size="14" text-anchor="middle" fill="#1b6e91">1/4</text>
+<text x="94.0" y="237" font-size="14" text-anchor="middle">−2</text>
+<line x1="234.0" y1="218" x2="234.0" y2="152.0" stroke="#1b6e91" stroke-width="4"/>
+<circle cx="234.0" cy="152.0" r="5.5" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<text x="234.0" y="143.0" font-size="14" text-anchor="middle" fill="#1b6e91">1/2</text>
+<text x="234.0" y="237" font-size="14" text-anchor="middle">0</text>
+<line x1="374.0" y1="218" x2="374.0" y2="185.0" stroke="#1b6e91" stroke-width="4"/>
+<circle cx="374.0" cy="185.0" r="5.5" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<text x="374.0" y="176.0" font-size="14" text-anchor="middle" fill="#1b6e91">1/4</text>
+<text x="374.0" y="237" font-size="14" text-anchor="middle">2</text>
+<line x1="59" y1="152" x2="69" y2="152" stroke="#91a5af" stroke-width="1"/>
+<text x="55" y="157" font-size="12" text-anchor="end" fill="#536775">1/2</text>
+<line x1="59" y1="355" x2="409" y2="355" stroke="#91a5af" stroke-width="1.5"/>
+<text x="45" y="261" font-size="15" text-anchor="start" fill="#b85c26">2阶 Lanczos 压缩</text>
+<line x1="135.00505063388334" y1="355" x2="135.00505063388334" y2="289.0" stroke="#b85c26" stroke-width="4"/>
+<circle cx="135.00505063388334" cy="289.0" r="5.5" fill="#b85c26" stroke="none" stroke-width="0"/>
+<text x="135.00505063388334" y="280.0" font-size="14" text-anchor="middle" fill="#b85c26">1/2</text>
+<text x="135.00505063388334" y="374" font-size="14" text-anchor="middle">−√2</text>
+<line x1="332.99494936611666" y1="355" x2="332.99494936611666" y2="289.0" stroke="#b85c26" stroke-width="4"/>
+<circle cx="332.99494936611666" cy="289.0" r="5.5" fill="#b85c26" stroke="none" stroke-width="0"/>
+<text x="332.99494936611666" y="280.0" font-size="14" text-anchor="middle" fill="#b85c26">1/2</text>
+<text x="332.99494936611666" y="374" font-size="14" text-anchor="middle">√2</text>
+<line x1="59" y1="289" x2="69" y2="289" stroke="#91a5af" stroke-width="1"/>
+<text x="55" y="294" font-size="12" text-anchor="end" fill="#536775">1/2</text>
+<text x="234" y="399" font-size="14" text-anchor="middle">横坐标：谱点；线段高度：谱权重。</text>
+<rect x="472" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="491" y="105" font-size="18" text-anchor="start">矩匹配与首个不匹配阶次</text>
+<text x="491" y="133" font-size="16" text-anchor="start">T₂ = [ 0, √2 ; √2, 0 ]</text>
+<line x1="490" y1="151" x2="880" y2="151" stroke="#aab9c2" stroke-width="1.2"/>
+<text x="545" y="176" font-size="15" text-anchor="middle">阶次 p</text>
+<text x="662" y="176" font-size="15" text-anchor="middle" fill="#1b6e91">原矩 mₚ</text>
+<text x="802" y="176" font-size="15" text-anchor="middle" fill="#a64b21">压缩矩</text>
+<rect x="493" y="185" width="384" height="34" rx="4" fill="#e8f2ec"/>
+<text x="545" y="207" font-size="16" text-anchor="middle">0</text>
+<text x="662" y="207" font-size="16" text-anchor="middle" fill="#1b6e91">1</text>
+<text x="802" y="207" font-size="16" text-anchor="middle" fill="#a64b21">1</text>
+<rect x="493" y="221" width="384" height="34" rx="4" fill="#e8f2ec"/>
+<text x="545" y="243" font-size="16" text-anchor="middle">1</text>
+<text x="662" y="243" font-size="16" text-anchor="middle" fill="#1b6e91">0</text>
+<text x="802" y="243" font-size="16" text-anchor="middle" fill="#a64b21">0</text>
+<rect x="493" y="257" width="384" height="34" rx="4" fill="#e8f2ec"/>
+<text x="545" y="279" font-size="16" text-anchor="middle">2</text>
+<text x="662" y="279" font-size="16" text-anchor="middle" fill="#1b6e91">2</text>
+<text x="802" y="279" font-size="16" text-anchor="middle" fill="#a64b21">2</text>
+<rect x="493" y="293" width="384" height="34" rx="4" fill="#e8f2ec"/>
+<text x="545" y="315" font-size="16" text-anchor="middle">3</text>
+<text x="662" y="315" font-size="16" text-anchor="middle" fill="#1b6e91">0</text>
+<text x="802" y="315" font-size="16" text-anchor="middle" fill="#a64b21">0</text>
+<rect x="493" y="329" width="384" height="34" rx="4" fill="#fff0dc"/>
+<text x="545" y="351" font-size="16" text-anchor="middle">4</text>
+<text x="662" y="351" font-size="16" text-anchor="middle" fill="#1b6e91">8</text>
+<text x="802" y="351" font-size="16" text-anchor="middle" fill="#a64b21">4</text>
+<text x="491" y="389" font-size="14" text-anchor="start" fill="#268268">前四个矩精确匹配（p=0,1,2,3）。</text>
+<text x="491" y="408" font-size="14" text-anchor="start" fill="#a64b21">第4阶之差为 4 = (β₁β₂)²。</text>
+</g>
+</svg>
