@@ -5235,33 +5235,33 @@ $$
 
 <div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
 
-**解答。** 由格三角不等式，$|x|\le|x-y|+|y|$，交换 $x,y$ 后同样有 $|y|\le|x-y|+|x|$。所以 $-|x-y|\le|x|-|y|\le|x-y|$，取格模即得 $\big||x|-|y|\big|\le|x-y|$。用范数的序相容性得到 $\||x|-|y|\|\le\|x-y\|$，即格模是 Lipschitz 常数为一的映射。若 $x_n\ge0$ 且 $x_n\to x$，则 $|x|=\lim_n|x_n|=\lim_nx_n=x$，故 $x\ge0$，证明正锥闭。
+**解答。** 由格三角不等式，$|x|\le|x-y|+|y|$，交换 $x,y$ 后同样有 $|y|\le|x-y|+|x|$。所以 $-|x-y|\le|x|-|y|\le|x-y|$，取格模即得 $\big||x|-|y|\big|\le|x-y|$。由范数的序相容性得 $\||x|-|y|\|\le\|x-y\|$，即格模运算具有 Lipschitz 常数一。若 $x_n\ge0$ 且 $x_n\to x$，则 $|x|=\lim_n|x_n|=\lim_nx_n=x$，故 $x\ge0$，证明正锥闭。
 
 </div>
 
 <div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
 
-**解答。** 所给 $|y|\le u+v$ 等价于 $-u-v\le y\le u+v$。因为 $-u\le u$，故 $y_1=(y\wedge u)\vee(-u)$ 满足 $-u\le y_1\le u$。另一方面，$y-v\le u$ 且 $y-v\le y$，所以 $y-v\le y\wedge u\le y_1$；$y+v\ge-u$ 且 $y+v\ge y\wedge u$，故 $y+v\ge y_1$。令 $y_2=y-y_1$，得到 $-v\le y_2\le v$。反过来任意 $-u\le y_1\le u$、$-v\le y_2\le v$ 都满足 $-u-v\le y_1+y_2\le u+v$。两包含关系合起来即为所求。若进一步 $y\ge0$，则 $y\wedge u\ge0$，上述截断可简化为 $y_1=y\wedge u$，从而 $0\le y_2\le v$。
+**解答。** 所给 $|y|\le u+v$ 等价于 $-u-v\le y\le u+v$。因为 $-u\le u$，故 $y_1=(y\wedge u)\vee(-u)$ 满足 $-u\le y_1\le u$。另一方面，$y-v\le u$ 且 $y-v\le y$，所以 $y-v\le y\wedge u\le y_1$；$y+v\ge-u$ 且 $y+v\ge y\wedge u$，故 $y+v\ge y_1$。令 $y_2=y-y_1$，得到 $-v\le y_2\le v$。反过来任意 $-u\le y_1\le u$、$-v\le y_2\le v$ 都满足 $-u-v\le y_1+y_2\le u+v$。结合两个包含关系即得所求区间恒等式。若再有 $y\ge0$，则 $y\wedge u\ge0$，上述截断可简化为 $y_1=y\wedge u$，从而 $0\le y_2\le v$。
 
 </div>
 
 <div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
 
-**解答。** 正性意味着保持序，故 $-|x|\le x\le|x|$ 推出 $-T|x|\le Tx\le T|x|$，进而 $|Tx|\le T|x|$ 与 $\|Tx\|\le\|T|x|\|$。由于 $\||x|\|=\|x\|$，全单位球上与正单位球上的范数上确界相等，哪怕暂允许它们为无穷。若该上确界无穷，取 $x_n\ge0$、$\|x_n\|\le 2^{-n}$ 而 $\|Tx_n\|\ge n$。$\sum_n x_n$ 绝对收敛于 $x$，且对每个固定 $n$，$x-x_n$ 是有限正和的范数极限，故为正。于是 $Tx\ge Tx_n\ge0$，所以 $\|Tx\|\ge n$ 对每个 $n$ 成立，这与 $Tx\in Y$ 有有限范数矛盾。可见算子有界。整个论证只对已存在的向量使用线性与正性，没有假设 $T(\sum x_n)=\sum Tx_n$，因此线性及保序性已经推出有界性，论证未预设 $T$ 连续。
+**解答。** 正性意味着保持序，故 $-|x|\le x\le|x|$ 推出 $-T|x|\le Tx\le T|x|$，进而 $|Tx|\le T|x|$ 与 $\|Tx\|\le\|T|x|\|$。由于 $\||x|\|=\|x\|$，全单位球上与正单位球上的范数上确界相等，即使允许上确界为无穷。若该上确界无穷，取 $x_n\ge0$、$\|x_n\|\le 2^{-n}$ 而 $\|Tx_n\|\ge n$。$\sum_n x_n$ 绝对收敛于 $x$，且对每个固定 $n$，$x-x_n$ 是有限正和的范数极限，故为正。于是 $Tx\ge Tx_n\ge0$，所以 $\|Tx\|\ge n$ 对每个 $n$ 成立，这与 $Tx\in Y$ 有有限范数矛盾。故该算子有界。上述论证仅对已定义的向量使用线性性及正性，没有假设 $T(\sum x_n)=\sum Tx_n$，因此线性及保序性已经推出有界性，论证未预设 $T$ 连续。
 
 </div>
 
 <div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
 
-**解答。** 记正锥上的 $F(x)=\sup_{|y|\le x} f(y)$。序区间中心对称，所以 $F(x)=\sup_{|y|\le x}|f(y)|$ 且 $0\le F(x)\le\|f\|\|x\|$。题二的区间恒等式把 $u+v$ 的约束变为两个独立约束；取上确界得 $F(u+v)\le F(u)+F(v)$。反向分别取两个泛函值距离各自上确界小于 $\varepsilon$ 的元素，相加再令 $\varepsilon\downarrow0$，即得等号。正齐次性由序区间缩放得到。对 $x=u-v$ 定义 $F(x)=F(u)-F(v)$：若还有 $x=u'-v'$，则 $u+v'=u'+v$，故定义与选取无关。把不同向量的正分解相加得到可加性，正缩放与交换 $u,v$ 分别处理非负与负标量，因而是线性泛函。它为正，从 $-|x|\le x\le|x|$ 得 $|F(x)|\le F(|x|)\le\|f\|\|x\|$，所以连续。
+**解答。** 记正锥上的 $F(x)=\sup_{|y|\le x} f(y)$。序区间中心对称，所以 $F(x)=\sup_{|y|\le x}|f(y)|$ 且 $0\le F(x)\le\|f\|\|x\|$。由第二题的区间恒等式， $u+v$ 的约束可分解为两个独立的序约束；取上确界得 $F(u+v)\le F(u)+F(v)$。反向分别取泛函值距各自上确界小于 $\varepsilon$ 的元素，相加再令 $\varepsilon\downarrow0$，即得等号。正齐次性由序区间缩放得到。对 $x=u-v$ 定义 $F(x)=F(u)-F(v)$：若还有 $x=u'-v'$，则 $u+v'=u'+v$，故定义与选取无关。由不同向量的正分解相加可得可加性，正缩放与交换 $u,v$ 分别处理非负与负标量，因而是线性泛函。它为正，从 $-|x|\le x\le|x|$ 得 $|F(x)|\le F(|x|)\le\|f\|\|x\|$，所以连续。
 
-对于 $x\ge0$，$F(x)\ge\pm f(x)$。若 $g\in X^*$ 是 $\pm f$ 的公共上界，则在正锥上 $g\ge0$；若 $|y|\le x$，有 $f(y)\le g(y^+)+g(y^-)=g(|y|)\le g(x)$。取上确界即 $F(x)\le g(x)$。故延拓的泛函恰为 $\pm f$ 的最小上界，即对偶格模 $|f|$。
+对于 $x\ge0$，$F(x)\ge\pm f(x)$。若 $g\in X^*$ 是 $\pm f$ 的公共上界，则在正锥上 $g\ge0$；若 $|y|\le x$，有 $f(y)\le g(y^+)+g(y^-)=g(|y|)\le g(x)$。取上确界得 $F(x)\le g(x)$。故延拓的泛函恰为 $\pm f$ 的最小上界，即对偶格模 $|f|$。
 
 </div>
 
 <div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
 
-**解答。** 令 $1/p+1/q=1$，在 $p=1$ 时取 $q=\infty$。按照 $\ell^p$ 的对偶表示，$f(y)=\sum_i a_i y_i$，$a\in\ell^q$。对 $x\ge0$、$|y|\le x$，由 Hölder 不等式级数绝对收敛，且 $\sum_i a_i y_i\le\sum_i |a_i|x_i$。反向取 $y_i=\operatorname{sgn}(a_i)x_i$，它属于 $\ell^p$ 并满足限制，且等号成立。故
+**解答。** 令 $1/p+1/q=1$，在 $p=1$ 时取 $q=\infty$。由 $\ell^p$ 的对偶表示，$f(y)=\sum_i a_i y_i$，$a\in\ell^q$。对 $x\ge0$、$|y|\le x$，由 Hölder 不等式级数绝对收敛，且 $\sum_i a_i y_i\le\sum_i |a_i|x_i$。取 $y_i=\operatorname{sgn}(a_i)x_i$，它属于 $\ell^p$ 并满足限制，且等号成立。故
 
 $$
 |f|(x)=\sum_i |a_i|x_i.
@@ -5275,26 +5275,26 @@ $$
 
 <div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
 
-**解答。** 设 $x_n\downarrow0$ 是 $L^p$ 格序中的下降序列。非负性和相邻项的序不等式都是几乎处处成立的；去掉它们的可数个异常零集后，所有条目同时非负、下降。令 $u=\lim_n x_n$（在该零集上任定为零）。$0\le u\le x_1$ 给出 $u\in L^p$，且它为每项的下界。若 $v$ 是任意公共下界，再去掉依赖于 $v$ 的可数个零集，即有 $v\le x_n$ 对所有 $n$ 成立，取极限得 $v\le u$ 几乎处处成立。所以 $u$ 的等价类是格下确界，只能等于零。因 $0\le x_n^p\le x_1^p$，支配收敛定理给出 $\|x_n\|_p^p\to0$。因此 $\|x_n\|_p\to0$。
+**解答。** 设 $x_n\downarrow0$ 是 $L^p$ 格序中的下降序列。非负性和相邻项的序不等式都是几乎处处成立的；除去可数个例外零集的并集后，所选代表函数均非负且逐点下降。令 $u=\lim_n x_n$（在该零集上置零）。$0\le u\le x_1$ 说明 $u\in L^p$，且它为每项的下界。若 $v$ 是任意公共下界，另除去依赖于 $v$ 的可数个零集，即有 $v\le x_n$ 对所有 $n$ 成立，取极限得 $v\le u$ 几乎处处成立。所以 $u$ 的等价类是格下确界，故等于零。因 $0\le x_n^p\le x_1^p$，支配收敛定理给出 $\|x_n\|_p^p\to0$。因此 $\|x_n\|_p\to0$。
 
 </div>
 
 <div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
 
-**解答。** 对每个 $t>0$，当 $n>1/t$ 时 $u_n(t)=0$；对 $t=0$ 恒有 $u_n(0)=1$。因此在全体实函数的逐点格中，下确界是 $\mathbf{1}_{\{0\}}$ 而非零函数。该函数在 $0$ 不连续，不属于 $C[0,1]$。若连续 $g$ 满足 $g\le u_n$ 对每个 $n$ 成立，则每个 $t>0$ 都有 $g(t)\le0$，由连续性 $g(0)\le0$。这证明任何连续下界不超过零，而零是连续下界，所以 $C[0,1]$ 中的格下确界为零。由于 $\|u_n\|_\infty=u_n(0)=1$，该范数并非序列序连续。
+**解答。** 对每个 $t>0$，当 $n>1/t$ 时 $u_n(t)=0$；对 $t=0$ 恒有 $u_n(0)=1$。因此在按逐点序定义的全体实函数空间中，下确界是 $\mathbf{1}_{\{0\}}$ 而非零函数。该函数在 $0$ 不连续，不属于 $C[0,1]$。若连续 $g$ 满足 $g\le u_n$ 对每个 $n$ 成立，则每个 $t>0$ 都有 $g(t)\le0$，由连续性 $g(0)\le0$。因此任意连续下界不超过零，而零是连续下界，所以 $C[0,1]$ 中的格下确界为零。由于 $\|u_n\|_\infty=u_n(0)=1$，该范数并非序列序连续。
 
 </div>
 
 <div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
 
-**解答。** 两个不交正元素 $u,v$ 满足 $u\wedge v=0$，从 $u+v=u\vee v+u\wedge v$ 得 $u+v=u\vee v$。若 $u,v$ 都与正元素 $w$ 不交，对于 $0\le z\le u+v,w$，可由题九十七章第二题的正分解写成 $z=z_1+z_2$、$0\le z_1\le u$、$0\le z_2\le v$。又因 $z_i\le z\le w$，分别推出 $z_i=0$，故 $(u+v)\wedge w=0$。归纳即得有限不交正元素的和等于格上确界。设 $|x_n|\le u$、$|x_n|\wedge|x_m|=0$（$n\ne m$），则每个有限和 $\sum_{n=1}^N|x_n|$ 都不超过 $u$。任取 $f\in X^*$，对偶格模给出
+**解答。** 两个不交正元素 $u,v$ 满足 $u\wedge v=0$，从 $u+v=u\vee v+u\wedge v$ 得 $u+v=u\vee v$。若 $u,v$ 都与正元素 $w$ 不交，对于 $0\le z\le u+v,w$，由第九十七章第二题的正分解可写成 $z=z_1+z_2$、$0\le z_1\le u$、$0\le z_2\le v$。又因 $z_i\le z\le w$，得 $z_i=0$，故 $(u+v)\wedge w=0$。归纳即得有限不交正元素的和等于格上确界。设 $|x_n|\le u$、$|x_n|\wedge|x_m|=0$（$n\ne m$），则每个有限和 $\sum_{n=1}^N|x_n|$ 都不超过 $u$。任取 $f\in X^*$，对偶格模给出
 
 $$
 \sum_{n=1}^N |f(x_n)|\le\sum_{n=1}^N |f|(|x_n|)
 =|f|\left(\sum_{n=1}^N|x_n|\right)\le |f|(u).
 $$
 
-左端单调不减且有界，故标量级数 $\sum |f(x_n)|$ 收敛，尤其 $f(x_n)\to0$。这对所有连续泛函成立，即为弱收敛于零。
+左端单调不减且有界，故标量级数 $\sum |f(x_n)|$ 收敛，故 $f(x_n)\to0$。由连续泛函的任意性，知该序列弱收敛于零。
 
 </div>
 
@@ -5306,7 +5306,7 @@ $$
 
 <div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
 
-**解答。** 标准基 $e_n$ 为非负数列，逐项有 $e_n\le\mathbf 1$，且不同行列的非零坐标不同，所以两两不交。题三即证明 $e_n\rightharpoonup0$（对整个 $\ell^\infty$ 对偶成立，而不是仅对 $\ell^1$ 所表示的泛函）。然而 $\|e_n\|_\infty=1$ 恒成立。若紧算子 $T$ 的 $\|Te_n\|$ 不趋零，则存在 $\varepsilon>0$ 和子列 $e_{n_k}$，使 $\|Te_{n_k}\|\ge\varepsilon$。由于 $e_n$ 有界，紧性给出进一步子列使 $Te_{n_{k_j}}\to y$ 于范数。对任意 $g\in Y^*$，$g\circ T$ 是连续线性泛函，故 $g(Te_{n_{k_j}})\to0$，从而 $g(y)=0$。由 Hahn–Banach 分离得 $y=0$，与该子列范数均至少为 $\varepsilon$ 矛盾。故 $\|Te_n\|\to0$。
+**解答。** 标准基 $e_n$ 为非负数列，逐项有 $e_n\le\mathbf 1$，且不同向量的非零坐标互异，所以两两不交。由第三题知 $e_n\rightharpoonup0$（对整个 $\ell^\infty$ 对偶成立，而不是仅对 $\ell^1$ 所表示的泛函）。然而 $\|e_n\|_\infty=1$ 恒成立。若紧算子 $T$ 的 $\|Te_n\|$ 不趋零，则存在 $\varepsilon>0$ 和子列 $e_{n_k}$，使 $\|Te_{n_k}\|\ge\varepsilon$。由于 $e_n$ 有界，由紧性可取进一步子列，使 $Te_{n_{k_j}}\to y$ 于范数。对任意 $g\in Y^*$，$g\circ T$ 是连续线性泛函，故 $g(Te_{n_{k_j}})\to0$，从而 $g(y)=0$。由 Hahn–Banach 分离得 $y=0$，与该子列范数均至少为 $\varepsilon$ 矛盾。故 $\|Te_n\|\to0$。
 
 </div>
 
@@ -5314,15 +5314,15 @@ $$
 
 <div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
 
-**解答。** 若 $a,b,c\ge0$ 且 $a\wedge c=b\wedge c=0$，令 $z=(a+b)\wedge c\ge0$。由正序区间分解可写 $z=z_1+z_2$，其中 $0\le z_1\le a$、$0\le z_2\le b$。又因 $z_i\le z\le c$，所以 $z_1\le a\wedge c=0$，$z_2\le b\wedge c=0$，从而 $z=0$。这证明正和保持不交；由归纳，整数倍保持不交，再由序支配知非负实倍也保持不交。
+**解答。** 若 $a,b,c\ge0$ 且 $a\wedge c=b\wedge c=0$，令 $z=(a+b)\wedge c\ge0$。由正序区间分解可写 $z=z_1+z_2$，其中 $0\le z_1\le a$、$0\le z_2\le b$。又因 $z_i\le z\le c$，所以 $z_1\le a\wedge c=0$，$z_2\le b\wedge c=0$，从而 $z=0$。故正元素的和仍与该元素不交；由归纳，正整数倍保持不交，再由序支配知非负实倍也保持不交。
 
-如果 $x,y\in S^\perp$，则对每个 $s\in S$，$|x|+|y|$ 与 $|s|$ 不交，而 $|x+y|\le|x|+|y|$，所以 $x+y\in S^\perp$。标量乘法由倍数性质得到，故为线性子空间。若 $|z|\le|x|$ 且 $x\in S^\perp$，则 $|z|\wedge|s|\le |x|\wedge|s|=0$，得序理想性质。最后，若 $x_n\to x$ 于范数，$x_n\in S^\perp$，则格模及格运算连续给出 $|x|\wedge|s|=\lim_n |x_n|\wedge|s|=0$ 对每个 $s$ 成立，故不交补是范数闭的。
+若 $x,y\in S^\perp$，则对每个 $s\in S$，$|x|+|y|$ 与 $|s|$ 不交，而 $|x+y|\le|x|+|y|$，所以 $x+y\in S^\perp$。标量乘法由数乘保持不交性得到，故为线性子空间。若 $|z|\le|x|$ 且 $x\in S^\perp$，则 $|z|\wedge|s|\le |x|\wedge|s|=0$，得序理想性质。最后，若 $x_n\to x$ 于范数，$x_n\in S^\perp$，则由格模及格运算的连续性得 $|x|\wedge|s|=\lim_n |x_n|\wedge|s|=0$ 对每个 $s$ 成立，故不交补是范数闭的。
 
 </div>
 
 <div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
 
-**解答。** 对 $z=(x+y)\wedge nu$ 使用正序区间分解写 $z=z_1+z_2$、$0\le z_1\le x$、$0\le z_2\le y$，且 $z_i\le z\le nu$，所以 $z_1\le x\wedge nu,z_2\le y\wedge nu$，得左边不等式。右边由两个截断的和同时不超过 $x+y$ 和 $2nu$ 得到。若两个递增序列各有上确界 $p,q$，则和序列的上确界为 $p+q$：任一上界 $v$ 控制所有同指标和，也就控制任意不同指标和（取较大指标），先对第一个指标再对第二个取上确界得到 $v\ge p+q$。对此处不等式取上确界，且偶数截断与全部正整数截断共尾，得 $P_u(x+y)=P_ux+P_uy$。正数 $\lambda$ 乘法保格下确界，故 $(\lambda x)\wedge nu=\lambda(x\wedge(n/\lambda)u)$，而正整数和 $n/\lambda$ 两种参数彼此共尾，故 $P_u(\lambda x)=\lambda P_ux$。零倍也显然成立。
+**解答。** 对 $z=(x+y)\wedge nu$ 使用正序区间分解写 $z=z_1+z_2$、$0\le z_1\le x$、$0\le z_2\le y$，且 $z_i\le z\le nu$，所以 $z_1\le x\wedge nu,z_2\le y\wedge nu$，得左边不等式。右端不等式由两个截断的和同时不超过 $x+y$ 和 $2nu$ 得到。若两个递增序列各有上确界 $p,q$，则和序列的上确界为 $p+q$：任一上界 $v$ 为所有同指标和的上界，因而亦为任意不同指标和的上界（取较大指标），先对第一个指标再对第二个取上确界得到 $v\ge p+q$。对上述格不等式取上确界，且偶数截断与全部正整数截断共尾，得 $P_u(x+y)=P_ux+P_uy$。正数 $\lambda$ 乘法保格下确界，故 $(\lambda x)\wedge nu=\lambda(x\wedge(n/\lambda)u)$，而正整数和 $n/\lambda$ 两种参数彼此共尾，故 $P_u(\lambda x)=\lambda P_ux$。零倍也显然成立。
 
 </div>
 
@@ -5330,21 +5330,21 @@ $$
 
 **解答。** 令 $p_n=x\wedge nu$、$p=\sup_n p_n$、$q=x-p$。由于 $0\le p\le x$，$q\ge0$。若 $h=q\wedge u$，则 $p_n+h\le p+q=x$ 以及 $p_n+h\le(n+1)u$，所以 $p_n+h\le p_{n+1}\le p$。取上确界 $p+h\le p$，故 $h=0$，即 $q\perp u$。
 
-若 $y\in D_u$，则 $|y|\perp u$，从而 $|y|\perp p_n$ 对每个 $n$ 成立。令 $z=|y|\wedge p$，则 $z\perp p_n$，且二者均不超过 $p$，因此 $z+p_n=z\vee p_n\le p$。这给出 $z\le p-p_n$ 对所有 $n$ 成立；因为 $p_n$ 的上确界为 $p$，$p-p_n$ 的下确界是零，故 $z=0$。所以 $p$ 与所有 $y\in D_u$ 不交，即 $p\in D_u^\perp=B_u$。
+若 $y\in D_u$，则 $|y|\perp u$，从而 $|y|\perp p_n$ 对每个 $n$ 成立。令 $z=|y|\wedge p$，则 $z\perp p_n$，且二者均不超过 $p$，因此 $z+p_n=z\vee p_n\le p$。由此得 $z\le p-p_n$ 对所有 $n$ 成立；因为 $p_n$ 的上确界为 $p$，$p-p_n$ 的下确界是零，故 $z=0$。故 $p$ 与所有 $y\in D_u$ 不交，即 $p\in D_u^\perp=B_u$。
 
 </div>
 
 <div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
 
-**解答。** 对正向量已由上题证明 $x=P_ux+(I-P_u)x$，其中第一份属于 $B_u$、第二份属于 $D_u$。对一般向量，利用正负部分解与两个序理想线性性也有同样的拆分。由于任意 $z\in B_u\cap D_u$ 既与所有 $D_u$ 中的元素不交又属于 $D_u$，故 $|z|\wedge|z|=0$，即交为零。于是分解唯一。对 $x\in B_u$，$x+0$ 就是唯一分解，故 $P_ux=x$；对 $x\in D_u$，$0+x$ 是唯一分解，故 $P_ux=0$。由此得像为 $B_u$，核为 $D_u$，且 $P_u^2=P_u$。
+**解答。** 对正向量已由上题证明 $x=P_ux+(I-P_u)x$，其中第一项属于 $B_u$、第二项属于 $D_u$。对一般向量，利用正负部分解与两个序理想线性性亦得同一形式的分解。由于任意 $z\in B_u\cap D_u$ 既与所有 $D_u$ 中的元素不交又属于 $D_u$，故 $|z|\wedge|z|=0$，故二者的交为零子空间。于是分解唯一。对 $x\in B_u$，$x+0$ 就是唯一分解，故 $P_ux=x$；对 $x\in D_u$，$0+x$ 是唯一分解，故 $P_ux=0$。由此得像为 $B_u$，核为 $D_u$，且 $P_u^2=P_u$。
 
-在正锥上 $0\le P_ux\le x$，所以 $P_u,I-P_u$ 均为正，且都不超过恒等算子。对一般 $x$，从 $-|x|\le x\le|x|$ 施加 $P_u$ 得 $|P_ux|\le P_u|x|\le |x|$，故 $\|P_ux\|\le\|x\|$。对 $I-P_u$ 的同样论证也成立，所以两个投影范数均不超过一。
+在正锥上 $0\le P_ux\le x$，所以 $P_u,I-P_u$ 均为正，且都不超过恒等算子。对一般 $x$，对 $-|x|\le x\le|x|$ 应用 $P_u$ 得 $|P_ux|\le P_u|x|\le |x|$，故 $\|P_ux\|\le\|x\|$。对 $I-P_u$ 作相同论证，所以两个投影范数均不超过一。
 
 </div>
 
 <div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
 
-**解答。** $u$ 在 $(0,1/2)$ 为正、在 $(1/2,1)$ 为零，所以主带投影就是乘上 $\mathbf1_{(0,1/2)}$。因此
+**解答。** $u$ 在 $(0,1/2)$ 为正、在 $(1/2,1)$ 为零，所以主带投影为乘以 $\mathbf1_{(0,1/2)}$。因此
 
 $$
 P_ux=(1-t)\mathbf1_{(0,1/2)},\qquad
@@ -5359,7 +5359,7 @@ $$
 \|(I-P_u)x\|_2^2=\int_{1/2}^1(1-t)^2dt=\frac1{24}.
 $$
 
-两者之和为 $8/24=1/3$，确实等于 $\int_0^1(1-t)^2dt=\|x\|_2^2$。这个等式在 $L^2$ 中来自两个函数支撑相离，不是一般 Banach 格都具有的平方范数恒等式。
+两者之和为 $8/24=1/3$，等于 $\int_0^1(1-t)^2dt=\|x\|_2^2$。此等式在 $L^2$ 中由两分量支撑不交得到；一般 Banach 格中不必满足这一平方范数恒等式。
 
 </div>
 
@@ -5367,13 +5367,13 @@ $$
 
 <div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
 
-**解答。** 若 $|x|\le au,|y|\le bu$，则 $|x+y|\le|x|+|y|\le(a+b)u$，标量乘法也保持有限倍控制。因此 $I_u$ 为线性子空间；由 $|z|\le|x|$ 直接推出 $|z|\le au$，故为序理想。对 $x\in I_u$，令 $\alpha=\inf\{c:|x|\le cu\}$，取控制常数 $c_n\to\alpha$。原 Banach 格中 $c_nu-|x|\to \alpha u-|x|$，正锥闭性给出 $\alpha u-|x|\ge0$，所以控制常数下确界能取得。$\alpha=0$ 则 $|x|=0$，即 $x=0$。正数乘法保序及格模齐次给出 $\|\lambda x\|_u=|\lambda|\|x\|_u$；对加法，$|x+y|\le(\|x\|_u+\|y\|_u)u$，故有三角不等式。以上即为范数公理。最后 $|x|\le\|x\|_u u$，用原范数的格单调性及齐次性即得 $\|x\|_X\le\|u\|_X\|x\|_u$。
+**解答。** 若 $|x|\le au,|y|\le bu$，则 $|x+y|\le|x|+|y|\le(a+b)u$，数乘亦保持有限倍序支配。因此 $I_u$ 为线性子空间；由 $|z|\le|x|$ 直接推出 $|z|\le au$，故为序理想。对 $x\in I_u$，令 $\alpha=\inf\{c:|x|\le cu\}$，取控制常数 $c_n\to\alpha$。原 Banach 格中 $c_nu-|x|\to \alpha u-|x|$，正锥闭性给出 $\alpha u-|x|\ge0$，所以控制常数下确界达到。$\alpha=0$ 则 $|x|=0$，即 $x=0$。正数乘法保序及格模齐次给出 $\|\lambda x\|_u=|\lambda|\|x\|_u$；对加法，$|x+y|\le(\|x\|_u+\|y\|_u)u$，故有三角不等式。以上即为范数公理。最后 $|x|\le\|x\|_u u$，用原范数的格单调性及齐次性即得 $\|x\|_X\le\|u\|_X\|x\|_u$。
 
 </div>
 
 <div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
 
-**解答。** 设 $(x_n)$ 在 $\|\cdot\|_u$ 下 Cauchy，由 $\|x_n-x_m\|_X\le\|u\|_X\|x_n-x_m\|_u$ 得它在原空间 Cauchy，于 $X$ 中存在极限 $x$。任给 $\varepsilon>0$，取 $N$ 使得 $n,m\ge N$ 时 $|x_n-x_m|\le\varepsilon u$。固定 $n\ge N$ 后令 $m\to\infty$，利用格模连续和正锥闭，得 $|x_n-x|\le\varepsilon u$。于是 $x-x_n\in I_u$，从而 $x\in I_u$，且 $\|x_n-x\|_u\le\varepsilon$。这证明完备。对正 $x,y$，设 $\alpha=\max(\|x\|_u,\|y\|_u)$，则 $x,y\le\alpha u$，所以 $x\vee y\le\alpha u$，从而 $\|x\vee y\|_u\le\alpha$。另一方面 $x,y\le x\vee y$，由序单位范数单调性，得到反向不等式，合并为 AM 等式。
+**解答。** 设 $(x_n)$ 在 $\|\cdot\|_u$ 下 Cauchy，由 $\|x_n-x_m\|_X\le\|u\|_X\|x_n-x_m\|_u$ 故该序列在原空间为 Cauchy 序列，由 $X$ 的完备性存在极限 $x$。任给 $\varepsilon>0$，取 $N$ 使得 $n,m\ge N$ 时 $|x_n-x_m|\le\varepsilon u$。固定 $n\ge N$ 后令 $m\to\infty$，利用格模连续和正锥闭，得 $|x_n-x|\le\varepsilon u$。于是 $x-x_n\in I_u$，从而 $x\in I_u$，且 $\|x_n-x\|_u\le\varepsilon$。故主理想在该范数下完备。对正 $x,y$，设 $\alpha=\max(\|x\|_u,\|y\|_u)$，则 $x,y\le\alpha u$，所以 $x\vee y\le\alpha u$，从而 $\|x\vee y\|_u\le\alpha$。另一方面 $x,y\le x\vee y$，由序单位范数单调性，得到反向不等式，合并为 AM 等式。
 
 </div>
 
@@ -5386,25 +5386,25 @@ I_u=\{x\in c_0:\sup_{n\ge1}n|x_n|<\infty\},\qquad
 \|x\|_u=\sup_{n\ge1}n|x_n|.
 $$
 
-每个有限支撑数列都满足该条件；而对任意 $x\in c_0$，取其前 $N$ 个坐标、将其余坐标置零的序列 $x^{(N)}$，有 $\|x-x^{(N)}\|_\infty=\sup_{n>N}|x_n|\to0$。所以理想在原范数中稠密。但 $x_n=n^{-1/2}$ 属于 $c_0$ 而 $\sup n|x_n|=\infty$，不属于 $I_u$。最后若 $y\perp u$，则每个坐标 $\min(|y_n|,1/n)=0$；因 $1/n>0$，故所有 $y_n=0$，说明 $u$ 是弱序单位。
+每个有限支撑数列都满足该条件；而对任意 $x\in c_0$，取保留前 $N$ 个坐标的有限支撑截断 $x^{(N)}$，有 $\|x-x^{(N)}\|_\infty=\sup_{n>N}|x_n|\to0$。故主理想在原范数下稠密。然而 $x_n=n^{-1/2}$ 属于 $c_0$ 而 $\sup n|x_n|=\infty$，不属于 $I_u$。最后若 $y\perp u$，则每个坐标 $\min(|y_n|,1/n)=0$；因 $1/n>0$，故所有 $y_n=0$，故 $u$ 为弱序单位。
 
 </div>
 
 <div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
 
-**解答。** 若 $u$ 为弱序单位，则 $D_u=\{0\}$，由上一章的分解 $P_u=I$。对 $x\ge0$，因此 $x\wedge nu\uparrow x$，从而 $x-(x\wedge nu)\downarrow0$。序列序连续性给出 $\|x-x\wedge nu\|_X\to0$，并且每个截断属于 $I_u$。对一般向量，用 $(x^+\wedge nu)-(x^-\wedge nu)$ 逼近，所得向量也属于 $I_u$，范数收敛由两正部分的收敛及三角不等式得到。故理想稠密。反过来，不假定序列 Dedekind 完备性或序连续性，若 $I_u$ 稠密，则对任意 $y\perp u$，由倍数不交及 $|x|\le cu$ 的定义知 $y\perp x$ 对每个 $x\in I_u$ 成立。取 $x_n\in I_u$ 趋于 $y$，格运算连续性给 $|y|\wedge|y|=\lim_n(|y|\wedge|x_n|)=0$，故 $y=0$，即 $u$ 是弱序单位。
+**解答。** 若 $u$ 为弱序单位，则 $D_u=\{0\}$，由上一章的分解 $P_u=I$。对 $x\ge0$，因此 $x\wedge nu\uparrow x$，从而 $x-(x\wedge nu)\downarrow0$。序列序连续性给出 $\|x-x\wedge nu\|_X\to0$，并且每个截断属于 $I_u$。对一般向量，用 $(x^+\wedge nu)-(x^-\wedge nu)$ 逼近，所得向量也属于 $I_u$，范数收敛由两正部分的收敛及三角不等式得到。故主理想稠密。反之，无需假设序列 Dedekind 完备性或序连续性，若 $I_u$ 稠密，则对任意 $y\perp u$，由倍数不交及 $|x|\le cu$ 的定义知 $y\perp x$ 对每个 $x\in I_u$ 成立。取 $x_n\in I_u$ 趋于 $y$，由格运算连续性得 $|y|\wedge|y|=\lim_n(|y|\wedge|x_n|)=0$，故 $y=0$，即 $u$ 是弱序单位。
 
 </div>
 
 <div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
 
-**解答。** 若 $y\perp u$，则 $\min(|y(t)|,t)=0$ 几乎处处；由于 $t>0$ 几乎处处，必有 $y=0$，所以 $u$ 是弱序单位。任取 $f\in I_u$ 有 $|f(t)|\le ct$ 几乎处处。若 $c>0$，任给 $0<\varepsilon<1$，在 $0<t<\min(1,\varepsilon/c)$ 的正测度区间上，$|1-f(t)|\ge1-|f(t)|\ge1-\varepsilon$。所以 $\|1-f\|_\infty\ge1-\varepsilon$ 对所有正 $\varepsilon$ 成立，即至少为一。$c=0$ 时 $f=0$，也恰为一；总体距离由 $f=0$ 达到。因此常量一到理想的距离正好是一。对截断，
+**解答。** 若 $y\perp u$，则 $\min(|y(t)|,t)=0$ 几乎处处；由于 $t>0$ 几乎处处，必有 $y=0$，所以 $u$ 是弱序单位。任取 $f\in I_u$ 有 $|f(t)|\le ct$ 几乎处处。若 $c>0$，任给 $0<\varepsilon<1$，在 $0<t<\min(1,\varepsilon/c)$ 的正测度区间上，$|1-f(t)|\ge1-|f(t)|\ge1-\varepsilon$。所以 $\|1-f\|_\infty\ge1-\varepsilon$ 对所有正 $\varepsilon$ 成立，即至少为一。$c=0$ 时 $f=0$，也恰为一；距离下确界由 $f=0$ 达到。因此常量一到理想的距离等于一。对截断，
 
 $$
 1-1\wedge nu=\max(1-nt,0).
 $$
 
-其本质上确界为一（对任意 $0<\varepsilon<1$，$0<t<\varepsilon/n$ 给函数值大于 $1-\varepsilon$）。故 $\|1-1\wedge nu\|_\infty=1$。尽管误差函数几乎处处单调下降到零，原范数全然不趋零，原因就在于 $L^\infty$ 的范数不具有序列序连续性。
+其本质上确界为一（对任意 $0<\varepsilon<1$，$0<t<\varepsilon/n$ 给函数值大于 $1-\varepsilon$）。故 $\|1-1\wedge nu\|_\infty=1$。尽管误差函数几乎处处单调下降到零，但误差的原范数不趋零，因为 $L^\infty$ 的范数不具有序列序连续性。
 
 </div>
 
@@ -5412,31 +5412,31 @@ $$
 
 <div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
 
-**解答。** 对正泛函 $g$，由于 $-|x|\le x\le|x|\le\|x\|e$，有 $|g(x)|\le g(|x|)\le\|x\|g(e)$，故 $g$ 连续且 $\|g\|\le g(e)$。而 $\|e\|=1$，在 $e$ 处取等得到 $\|g\|=g(e)$。若 $x\ge0$ 非零，Hahn–Banach 给出范数为一的 $h$ 使 $h(x)=\|x\|$。取第97章构造的对偶模 $|h|$，它为正，满足 $\||h|\|=\|h\|=1$，因而 $|h|(e)=1$，是态。又 $|h|(x)\ge h(x)=\|x\|$ 且由范数至多 $\|x\|$，所以恰取得 $\|x\|$。任意态 $f$ 都满足 $f(x)\le\|x\|$，故 $\|x\|=\max_{f\in S(X)}f(x)$。零向量情形显然，态空间的非空性可由 $x=e$ 的论证得到。
+**解答。** 对正泛函 $g$，由于 $-|x|\le x\le|x|\le\|x\|e$，有 $|g(x)|\le g(|x|)\le\|x\|g(e)$，故 $g$ 连续且 $\|g\|\le g(e)$。而 $\|e\|=1$，在 $e$ 处取等得到 $\|g\|=g(e)$。若 $x\ge0$ 非零，Hahn–Banach 给出范数为一的 $h$ 使 $h(x)=\|x\|$。取第97章构造的对偶模 $|h|$，它为正，满足 $\||h|\|=\|h\|=1$，因而 $|h|(e)=1$，是态。又 $|h|(x)\ge h(x)=\|x\|$ 且由范数至多 $\|x\|$，所以恰取得 $\|x\|$。任意态 $f$ 都满足 $f(x)\le\|x\|$，故 $\|x\|=\max_{f\in S(X)}f(x)$。对零向量等式亦成立，态空间的非空性可由 $x=e$ 的论证得到。
 
 </div>
 
 <div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
 
-**解答。** 对正 $z$，$z\wedge nu$ 随 $n$ 递增且被 $z$ 控制，由 $f$ 正性知 $f(z\wedge nu)$ 单调递增、有界于 $f(z)$，故 $0\le g(z)\le f(z)$。对正 $z,w$，使用正分解不等式
+**解答。** 对正 $z$，$z\wedge nu$ 随 $n$ 递增且以 $z$ 为上界，由 $f$ 正性知 $f(z\wedge nu)$ 单调递增、上界为 $f(z)$，故 $0\le g(z)\le f(z)$。对正 $z,w$，使用正分解不等式
 
 $$
 (z+w)\wedge nu\le z\wedge nu+w\wedge nu\le(z+w)\wedge 2nu.
 $$
 
-施加 $f$ 并取极限，由偶数序列同原序列共尾，得 $g(z+w)=g(z)+g(w)$。对 $\lambda>0$，$(\lambda z)\wedge nu=\lambda(z\wedge(n/\lambda)u)$；参数列与正整数共尾，得到 $g(\lambda z)=\lambda g(z)$，零标量也成立。对一般 $x=x_1-x_2$（$x_i\ge0$），定义 $g(x)=g(x_1)-g(x_2)$。如果 $x=y_1-y_2$，则 $x_1+y_2=y_1+x_2$，由可加性知定义独立于选择。正锥上的可加齐次推出线性延拓；且 $g,f-g$ 均正，因为正锥上 $0\le g\le f$。对任意 $x$，$|g(x)|\le g(|x|)\le f(|x|)\le\|x\|$，故连续。
+应用 $f$ 并取极限，由偶数指标集的共尾性，得 $g(z+w)=g(z)+g(w)$。对 $\lambda>0$，$(\lambda z)\wedge nu=\lambda(z\wedge(n/\lambda)u)$；参数列与正整数共尾，得到 $g(\lambda z)=\lambda g(z)$，零标量也成立。对一般 $x=x_1-x_2$（$x_i\ge0$），定义 $g(x)=g(x_1)-g(x_2)$。如果 $x=y_1-y_2$，则 $x_1+y_2=y_1+x_2$，由可加性知定义独立于选择。由正锥上的可加性与正齐次性得到线性延拓；且 $g,f-g$ 均正，因为正锥上 $0\le g\le f$。对任意 $x$，$|g(x)|\le g(|x|)\le f(|x|)\le\|x\|$，故连续。
 
 </div>
 
 <div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
 
-**解答。** 反设不交正向量 $u,v$ 均满足 $f(u),f(v)>0$。以前题的 $u$ 构造 $g$，则 $g(u)=f(u)$，而 $v\wedge nu=0$ 对所有 $n$ 成立，所以 $g(v)=0$。因此两个正泛函 $g$ 和 $f-g$ 都非零，后者在 $v$ 上取 $f(v)>0$。由第一题，取 $\alpha=g(e)$，可知 $0<\alpha<1$。令 $f_1=g/\alpha$、$f_2=(f-g)/(1-\alpha)$，二者均为态，且在 $v$ 上评价不同。于是 $f=\alpha f_1+(1-\alpha)f_2$ 为严格凸组合，这与 $f$ 为极端态矛盾。故极端态不可能在一对不交正元素上同时为正。对任意 $x$ 的正负部分解 $x=x^+-x^-$，二者不交，所以 $f(x^+),f(x^-)$ 至少一个为零，得到 $f(|x|)=f(x^+)+f(x^-)=|f(x^+)-f(x^-)|=|f(x)|$，即保持格模。
+**解答。** 反设不交正向量 $u,v$ 均满足 $f(u),f(v)>0$。按前题由 $u$ 构造 $g$，则 $g(u)=f(u)$，而 $v\wedge nu=0$ 对所有 $n$ 成立，所以 $g(v)=0$。因此两个正泛函 $g$ 和 $f-g$ 都非零，后者在 $v$ 上取 $f(v)>0$。令 $\alpha=g(e)$，由第一题可知 $0<\alpha<1$。令 $f_1=g/\alpha$、$f_2=(f-g)/(1-\alpha)$，二者均为态，且在 $v$ 上评价不同。于是 $f=\alpha f_1+(1-\alpha)f_2$ 为严格凸组合，这与 $f$ 为极端态矛盾。故极端态不可能在一对不交正元素上同时为正。对任意 $x$ 的正负部分解 $x=x^+-x^-$，二者不交，所以 $f(x^+),f(x^-)$ 至少一个为零，得到 $f(|x|)=f(x^+)+f(x^-)=|f(x^+)-f(x^-)|=|f(x)|$，即保持格模。
 
 </div>
 
 <div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
 
-**解答。** 假设态 $f$ 保持格模且 $f=\alpha g+(1-\alpha)h$，其中 $0<\alpha<1$，$g,h$ 也为态。若 $f(y)=0$，则 $f(|y|)=0$，由正性及严格正组合系数，$g(|y|)=h(|y|)=0$，从而 $g(y)=h(y)=0$。任取 $x$，令 $y=x-f(x)e$，它满足 $f(y)=0$，故 $g(x)=g(y)+f(x)g(e)=f(x)$，同理 $h(x)=f(x)$。因此 $f$ 是极端态。对于范数确定，第一题给出 $A_x=\{f\in S(X):f(|x|)=\|x\|\}$ 非空，它是紧凸态空间的弱星闭凸子集；若严格凸组合属于 $A_x$，两个态都必须在 $|x|$ 处取最大值，因此 $A_x$ 是面。由 Krein–Milman 定理 $A_x$ 有极点，面性质使该极点也是整个态空间的极点。按第三题，它保持格模，于是 $|f(x)|=f(|x|)=\|x\|$。故任意向量的范数可由某个极端态绝对评价取得。
+**解答。** 假设态 $f$ 保持格模且 $f=\alpha g+(1-\alpha)h$，其中 $0<\alpha<1$，$g,h$ 也为态。若 $f(y)=0$，则 $f(|y|)=0$，由正性及严格为正的组合系数，$g(|y|)=h(|y|)=0$，从而 $g(y)=h(y)=0$。任取 $x$，令 $y=x-f(x)e$，它满足 $f(y)=0$，故 $g(x)=g(y)+f(x)g(e)=f(x)$，同理 $h(x)=f(x)$。因此 $f$ 是极端态。关于范数表示，第一题给出 $A_x=\{f\in S(X):f(|x|)=\|x\|\}$ 非空，它是紧凸态空间的弱星闭凸子集；若严格凸组合属于 $A_x$，两个态都必须在 $|x|$ 处取最大值，因此 $A_x$ 是面。由 Krein–Milman 定理 $A_x$ 有极点，由面的性质，该极点亦为整个态空间的极点。按第三题，它保持格模，于是 $|f(x)|=f(|x|)=\|x\|$。故任意向量的范数等于某个极端态评价值的绝对值。
 
 </div>
 
@@ -5449,7 +5449,7 @@ f(x)=\lambda_1x_1+\lambda_2x_2/2+\lambda_3x_3/3,
 \qquad \lambda_i\ge0,\quad\sum_i\lambda_i=1.
 $$
 
-这对应标准概率单纯形，极点是三组集中在唯一坐标的权重，即 $f_1(x)=x_1,f_2(x)=x_2/2,f_3(x)=x_3/3$。对题设向量，$\|x\|_e=\max(1,3/2,5/3)=5/3$；第三个极端态评价为 $-5/3$，其绝对值取得此范数，另外两个绝对值较小。
+权重构成标准概率单纯形，其极点为在恰一坐标取一、其余坐标取零的权重。故各极端态为 $f_1(x)=x_1,f_2(x)=x_2/2,f_3(x)=x_3/3$。对题设向量，$\|x\|_e=\max(1,3/2,5/3)=5/3$；第三个极端态评价为 $-5/3$，其绝对值取得此范数，其余两个评价值的绝对值较小。
 
 </div>
 
@@ -5457,33 +5457,33 @@ $$
 
 <div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
 
-**解答。** 上一章证明 $K$ 是所有保持格模的态的集合。对固定 $x$，约束 $f(|x|)=|f(x)|$ 是弱星闭条件，因为两边均为弱星连续的实值函数。故这些闭约束的交 $K$ 为紧态空间 $S(X)$ 的闭子集，因此非空紧 Hausdorff（非空性由极端态存在性得到）。对任意 $x$，$Jx(f)=f(x)$ 为弱星连续的函数，所以属于 $C(K)$。$J$ 线性且 $Je=1$；由极端态确定范数，$\|Jx\|_\infty=\sup_{f\in K}|f(x)|=\|x\|$，故它等距单射。又 $J|x|(f)=f(|x|)=|f(x)|=|Jx(f)|$，所以保持格模，进而保持最大值、最小值。最后若 $Jx_n$ 在一致范数内趋于 $g$，等距性给 $(x_n)$ 为 $X$ 中的 Cauchy 列，完备性给极限 $x$。由连续性 $Jx_n\to Jx$，所以 $g=Jx$，像闭。
+**解答。** 上一章证明 $K$ 是所有保持格模的态的集合。对固定 $x$，约束 $f(|x|)=|f(x)|$ 是弱星闭条件，因为两边均为弱星连续的实值函数。故满足全部闭条件的集合 $K$ 为紧态空间 $S(X)$ 的闭子集，因而为非空紧 Hausdorff 空间（非空性由极端态存在性得到）。对任意 $x$，$Jx(f)=f(x)$ 为弱星连续的函数，所以属于 $C(K)$。$J$ 线性且 $Je=1$；由极端态确定范数，$\|Jx\|_\infty=\sup_{f\in K}|f(x)|=\|x\|$，故它等距单射。又 $J|x|(f)=f(|x|)=|f(x)|=|Jx(f)|$，所以保持格模，进而保持最大值、最小值。最后若 $Jx_n$ 在一致范数下收敛于 $g$，由等距性知 $(x_n)$ 为 $X$ 中的 Cauchy 列，由完备性可得极限 $x$。由连续性 $Jx_n\to Jx$，所以 $g=Jx$，像闭。
 
 </div>
 
 <div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
 
-**解答。** 设 $V$ 含常数，为实向量子格，并且分离点。给定 $h\in C(K)$、$\varepsilon>0$，对任意 $a,b$，当 $a\ne b$ 时选 $v\in V$ 且 $v(a)\ne v(b)$，对 $v$ 作仿射调整得到 $v_{a,b}\in V$ 在两点分别等于 $h(a),h(b)$；相同点则可直接取常数。固定 $a$，每个 $b$ 的一个邻域内 $v_{a,b}>h-\varepsilon$，这些邻域覆盖紧空间，取有限子覆盖并令 $g_a$ 为所选函数的逐点最大值。它在 $V$ 内，处处 $g_a>h-\varepsilon$，且 $g_a(a)=h(a)$。因连续性，在 $a$ 的邻域内 $g_a<h+\varepsilon$。让 $a$ 变化，再取有限邻域子覆盖，令 $g$ 为对应有限个 $g_a$ 的最小值。它仍在 $V$，并在每个点满足 $h-\varepsilon<g<h+\varepsilon$，所以 $\|h-g\|_\infty\le\varepsilon$，得到所需稠密性。
+**解答。** 设 $V$ 含常数，是分离点的实向量子格。给定 $h\in C(K)$、$\varepsilon>0$，对任意 $a,b$，当 $a\ne b$ 时选 $v\in V$ 且 $v(a)\ne v(b)$，对 $v$ 作仿射调整得到 $v_{a,b}\in V$ 在两点分别等于 $h(a),h(b)$；当两点相同时可直接取相应常数。固定 $a$，每个 $b$ 的一个邻域内 $v_{a,b}>h-\varepsilon$，这些邻域覆盖紧空间，取有限子覆盖并令 $g_a$ 为所选函数的逐点最大值。该函数属于 $V$，处处 $g_a>h-\varepsilon$，且 $g_a(a)=h(a)$。因连续性，在 $a$ 的邻域内 $g_a<h+\varepsilon$。当 $a$ 遍历空间时，再取有限邻域子覆盖，令 $g$ 为对应有限个 $g_a$ 的最小值。它仍在 $V$，并在每个点满足 $h-\varepsilon<g<h+\varepsilon$，所以 $\|h-g\|_\infty\le\varepsilon$，得到所需稠密性。
 
-在第一题的 $JX$ 中，常数由 $e$ 的实倍生成；不同泛函 $f_1,f_2$ 必在某 $x$ 上不同，所以相应的 $Jx$ 分离它们；且 $JX$ 是向量子格。因此上述引理说明 $JX$ 稠密。而第一题已经证明它闭，故 $JX=C(K)$，完成表示定理。
+在第一题的 $JX$ 中，包含由 $e$ 的实数倍给出的全部常数函数；不同泛函 $f_1,f_2$ 在某 $x$ 上不同，故相应的 $Jx$ 分离它们；且 $JX$ 是向量子格。因此上述引理说明 $JX$ 稠密。且由第一题知其为闭集，故 $JX=C(K)$，完成表示定理。
 
 </div>
 
 <div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
 
-**解答。** $u=(1/n)$ 的主理想由条件 $\sup_n n|x_n|<\infty$ 刻画，序单位范数正是 $\|x\|_u=\sup_n n|x_n|$。定义 $J:I_u\to\ell^\infty$ 为 $(Jx)_n=nx_n$；它线性、保持格模，且 $\|Jx\|_\infty=\|x\|_u$。给定任意有界数列 $y$，令 $x_n=y_n/n$，则 $x_n\to0$，并满足 $|x_n|\le\|y\|_\infty/n$，故 $x\in I_u$ 且 $Jx=y$。所以是等距格同构。$c_0$ 的原范数却是 $\sup_n |x_n|$，而非 $\sup_n n|x_n|$，因此新范数下的完备性和同构并不表示理想在原范数下是整个 $c_0$。例如 $x_n=n^{-1/2}$ 属于 $c_0$ 而不满足 $\sup n|x_n|<\infty$，故不属于 $I_u$。
+**解答。** $u=(1/n)$ 的主理想由条件 $\sup_n n|x_n|<\infty$ 刻画，序单位范数正是 $\|x\|_u=\sup_n n|x_n|$。定义 $J:I_u\to\ell^\infty$ 为 $(Jx)_n=nx_n$；它线性、保持格模，且 $\|Jx\|_\infty=\|x\|_u$。给定任意有界数列 $y$，令 $x_n=y_n/n$，则 $x_n\to0$，并满足 $|x_n|\le\|y\|_\infty/n$，故 $x\in I_u$ 且 $Jx=y$。故该映射为等距格同构。$c_0$ 的原范数为 $\sup_n |x_n|$，而非 $\sup_n n|x_n|$，因此新范数下的完备性和同构并不蕴涵理想在原范数下是整个 $c_0$。例如 $x_n=n^{-1/2}$ 属于 $c_0$ 而不满足 $\sup n|x_n|<\infty$，故不属于 $I_u$。
 
 </div>
 
 <div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
 
-**解答。** 每个点评价 $\delta_a$ 都为正、在常数一取一，并且 $\delta_a(|h|)=|\delta_a(h)|$，故由上一章为极端态。反向令 $f$ 为极端态，已知它保持格模。任取有限多个连续函数 $h_1,\ldots,h_m$，令 $g=\sum_i |h_i-f(h_i)\mathbf1|$。由格模保持与线性性，$f(g)=0$。若 $g$ 在紧空间处处严格正，则有 $g\ge\varepsilon\mathbf1$ 对某个 $\varepsilon>0$，推出 $f(g)\ge\varepsilon$，矛盾。因此至少某点 $a$ 使 $g(a)=0$，即同时有 $h_i(a)=f(h_i)$。所以由所有连续函数 $h$ 确定的闭集 $\{a:h(a)=f(h)\}$ 具有有限交性质，紧性保证存在同一个点 $a$ 属于全部这些闭集。于是 $f(h)=h(a)$ 对所有 $h$ 成立，即为点评价。点的唯一性由连续函数能分离紧 Hausdorff 空间的不同点得到。映射 $a\mapsto\delta_a$ 连续（每个 $h$ 的评价函数即 $h(a)$，且弱星拓扑由这些评价确定），并为从紧空间到 Hausdorff 空间的双射，故是同胚。
+**解答。** 每个点评价 $\delta_a$ 都为正、将常函数一映为一，并且 $\delta_a(|h|)=|\delta_a(h)|$，故由上一章为极端态。反之，设 $f$ 为极端态，已知它保持格模。任取有限多个连续函数 $h_1,\ldots,h_m$，令 $g=\sum_i |h_i-f(h_i)\mathbf1|$。由格模保持与线性性，$f(g)=0$。若 $g$ 在紧空间处处严格正，则有 $g\ge\varepsilon\mathbf1$ 对某个 $\varepsilon>0$，推出 $f(g)\ge\varepsilon$，矛盾。因此存在一点 $a$ 使 $g(a)=0$，即同时有 $h_i(a)=f(h_i)$。所以由所有连续函数 $h$ 确定的闭集 $\{a:h(a)=f(h)\}$ 具有有限交性质，紧性保证存在一点 $a$ 属于全部这些闭集。于是 $f(h)=h(a)$ 对所有 $h$ 成立，即为点评价。点的唯一性由连续函数能分离紧 Hausdorff 空间的不同点得到。映射 $a\mapsto\delta_a$ 连续（每个 $h$ 的评价函数即 $h(a)$，且弱星拓扑由这些评价确定），并为从紧空间到 Hausdorff 空间的双射，故是同胚。
 
 </div>
 
 <div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
 
-**解答。** 对任意 $h\in C(K)$，$-\|h\|_\infty\mathbf1\le h\le\|h\|_\infty\mathbf1$，施加正且保单位的 $T$ 得 $-\|h\|_\infty\mathbf1\le Th\le\|h\|_\infty\mathbf1$。于是 $\|T\|\le1$，取常函数一达到等号。若还保持格模，任给 $b\in L$，$f_b(h)=(Th)(b)$ 为正线性、归一化、保持格模的态，所以是极端态。由上一题唯一存在 $\phi(b)\in K$ 使 $(Th)(b)=h(\phi(b))$ 对每个 $h$ 成立，亦即 $Th=h\circ\phi$。$b\mapsto f_b$ 弱星连续（所有评价 $Th(b)$ 连续），再利用 $K$ 与其点评价空间的同胚，$\phi$ 连续。
+**解答。** 对任意 $h\in C(K)$，$-\|h\|_\infty\mathbf1\le h\le\|h\|_\infty\mathbf1$，应用正且保单位的 $T$ 得 $-\|h\|_\infty\mathbf1\le Th\le\|h\|_\infty\mathbf1$。于是 $\|T\|\le1$，取常函数一即得反向界。若还保持格模，任给 $b\in L$，$f_b(h)=(Th)(b)$ 为正线性、归一化、保持格模的态，所以是极端态。由上一题唯一存在 $\phi(b)\in K$ 使 $(Th)(b)=h(\phi(b))$ 对每个 $h$ 成立，亦即 $Th=h\circ\phi$。$b\mapsto f_b$ 弱星连续（所有评价 $Th(b)$ 连续），再利用 $K$ 与其点评价空间的同胚，$\phi$ 连续。
 
 对题设平均算子 $Th(t)=(h(t)+h(1-t))/2$，显然正、线性且保单位。取 $h(t)=t-1/2$，得到 $Th=0$，但 $T|h|(t)=|t-1/2|$，并非零函数。所以 $T|h|\ne|Th|$，不保持格模，不是格同态。
 
