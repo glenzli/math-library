@@ -97,15 +97,15 @@
 71. [极小球面超曲面的曲率夹逼与覆盖分类](71_minimal_spherical_hypersurface_curvature_gap_and_coverings.md)
 
 72. [精细 Kato 不等式与极小曲面的 Ricci 度量](72_refined_kato_inequality_and_minimal_surface_ricci_metric.md)
-73. [稳定性和体积增长合在一起，什么时候能逼出一张平面](73_stable_minimal_hypersurface_curvature_integrals_and_flatness.md)
+73. [稳定极小超曲面的曲率积分估计与平坦性](73_stable_minimal_hypersurface_curvature_integrals_and_flatness.md)
 
-74. [以空间一点为中心量面积，为什么极小曲面的密度不会随半径下降](74_euclidean_minimal_volume_monotonicity_and_density_rigidity.md)
-75. [把比较球换成双曲球，体积单调性还能精确保持吗](75_hyperbolic_minimal_volume_and_bounded_mean_curvature_comparison.md)
+74. [Euclidean 极小浸入的体积单调性与密度刚性](74_euclidean_minimal_volume_monotonicity_and_density_rigidity.md)
+75. [有界平均曲率与双曲极小浸入的体积比较](75_hyperbolic_minimal_volume_and_bounded_mean_curvature_comparison.md)
 
-76. [怎样用两份复分析数据构造一张极小曲面](76_weierstrass_null_differentials_and_periods.md)
-77. [悬链面和螺旋面为什么有相同的局部尺子，却不是同一张曲面](77_enneper_catenoid_helicoid_and_associate_family.md)
+76. [极小曲面的 Weierstrass 表示与实部周期](76_weierstrass_null_differentials_and_periods.md)
+77. [Enneper 曲面、悬链面、螺旋面及伴随族](77_enneper_catenoid_helicoid_and_associate_family.md)
 
-78. [把无限远压成几个点，极小曲面的端部怎样被极点控制](78_meromorphic_minimal_ends_completeness_and_total_curvature.md)
+78. [亚纯紧化的极小曲面端部、完备性与总曲率](78_meromorphic_minimal_ends_completeness_and_total_curvature.md)
 79. [总曲率为 −4π 时，为什么只剩悬链面或 Enneper 曲面](79_end_order_formula_and_total_curvature_four_pi_classification.md)
 
 80. [不再要求曲面驻定，而让它沿平均曲率不断缩小](80_mean_curvature_flow_metric_evolution_and_shrinking_models.md)
