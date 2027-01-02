@@ -10359,10 +10359,10 @@ $$
 
 <div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
 
-从上章全参数界，对两种基准概率定义 $L_n(u)=n^{-1}\log\zeta_n(e^{nu^TA_n})$，有 $|L_n(u)-\Lambda(u)|\le(C\|u\|+\log4)/n$。设 $G(q)=q\beta-\Lambda(qt)$，$G_n(q)=q\beta-L_n(qt)$，那么
+从上章全参数界，对两种基准概率定义 $L_n(u)=n^{-1}\log\zeta_n(e^{nu^TA_n})$，有 $|L_n(u)-\Lambda(u)|\le C\|u\|/n$。设 $G(q)=q\beta-\Lambda(qt)$，$G_n(q)=q\beta-L_n(qt)$，那么
 
 $$
-|G_n(q_n)-G(q_n)|\le(Cq_n\|t\|+\log4)/n=o(1).
+|G_n(q_n)-G(q_n)|\le Cq_n\|t\|/n=o(1).
 $$
 
 由第179章的渐近式知 $G(q_n)\to\iota$，因为 $q_n\to\infty$。因此 $G_n(q_n)\to\iota$，即 $L_n(q_nt)=q_n\beta-\iota+o(1)$。同理，因 $q_n/2\to\infty$ 且 $(q_n/2)/n\to0$，有 $G_n(q_n/2)\to\iota$。条件 $q_n/n\to0$ 使有限长度误差为 $o(1)$；若参数按 $n$ 的量级增长，则现有估计只能保证常数阶误差，不能由此推出相同的精确常数项。
@@ -10371,7 +10371,7 @@ $$
 
 <div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
 
-对有界观测指数矩微分，得 $\nabla L_n(q_nt)=\mathbb E_{n,q_nt}A_n=m_n$；故 $G_n'(q_n)=\beta-t^Tm_n$。$L_n$ 由对数矩凸性为凸，所以 $G_n$ 凹。用凹函数割线在右端的导数不大于割线斜率，
+对有界观测指数矩微分，得 $\nabla L_n(q_nt)=\mathbb E_{n,q_nt}A_n=m_n$；故 $G_n'(q_n)=\beta-t^Tm_n$。$L_n$ 由对数矩凸性为凸，故 $G_n$ 凹。其凸性来源还可直接写为 $\nabla^2L_n(u)=n\operatorname{Cov}_{\zeta_{n,u}}(A_n)\succeq0$。用凹函数割线在右端的导数不大于割线斜率，
 
 $$
 \frac{q_n}{2}(\beta-t^Tm_n)\le G_n(q_n)-G_n(q_n/2)\to0 .
@@ -10385,7 +10385,7 @@ $$
 
 固定 $Q$，令 $\varphi(a)=-Q\delta(a)$。所有 $A_n$ 在紧球 $K$ 中，$\varphi$ 连续有界；用有限长度 $\epsilon$ 的闭区间 $[v_j,v_j+\epsilon]$ 覆盖其值域。对每片 $F_j=F\cap K\cap\{\varphi\in[v_j,v_j+\epsilon]\}$，指数权上界为 $e^{n(v_j+\epsilon)}$，由基准概率闭集上界，未归一加权事件上指数至多 $\max_j(v_j+\epsilon-\inf_{F_j}I)\le -\inf_F(I+Q\delta)+\epsilon$，让 $\epsilon\downarrow0$ 即得。
 
-再令 $J(Q)=\inf_F(I+Q\delta)$。有限域为紧旋转集，且其上 $\delta\ge0$，所以 $J(Q)$ 非减。若 $F\cap\mathcal F_t$ 非空，$J(Q)\le\inf_{F\cap\mathcal F_t}I$。若 $Q_j\to\infty$ 时 $J(Q_j)$ 保持有限，取 $a_j\in F\cap\mathcal R_f$ 使 $I(a_j)+Q_j\delta(a_j)\le J(Q_j)+1/j$。利用 $I\ge0$ 得 $\delta(a_j)\to0$，紧性抽取 $a_j\to a\in F\cap\mathcal F_t$，且下半连续性给
+再令 $J(Q)=\inf_F(I+Q\delta)$。有限域为紧旋转集，且其上 $\delta\ge0$，所以 $J(Q)$ 非减。若 $F\cap\mathcal F_t$ 非空，$J(Q)\le\inf_{F\cap\mathcal F_t}I$。若 $Q_j\to\infty$ 时 $J(Q_j)$ 有统一有限上界，取 $a_j\in F\cap\mathcal R_f$ 使 $I(a_j)+Q_j\delta(a_j)\le J(Q_j)+1/j$。利用 $I\ge0$ 得 $\delta(a_j)\to0$，紧性抽取 $a_j\to a\in F\cap\mathcal F_t$，且下半连续性给
 
 $$
 \liminf_j J(Q_j)\ge \liminf_j I(a_j)\ge I(a)\ge\inf_{F\cap\mathcal F_t}I.
@@ -10419,6 +10419,6 @@ $$
 
 最优集合 $\mathcal M_t$ 非空紧凸，因为是凸下半连续 $I$ 在紧凸暴露面 $\mathcal F_t$ 上的极小点集。距离函数是凸的：若 $u,v$ 最近点分别为 $p_u,p_v$，则 $(1-s)p_u+sp_v\in\mathcal M_t$，故 $\operatorname{dist}((1-s)u+sv,\mathcal M_t)\le(1-s)\operatorname{dist}(u,\mathcal M_t)+s\operatorname{dist}(v,\mathcal M_t)$。Jensen 不等式给 $\operatorname{dist}(m_n,\mathcal M_t)\le\mathbb E_{n,q_nt}\operatorname{dist}(A_n,\mathcal M_t)$。设 $M=\sup\|f\|$，该距离至多 $2M$；将期望分为距离不超过 $\epsilon$ 及超过 $\epsilon$ 事件，得到上界 $\epsilon+2M\zeta_{n,q_nt}(\operatorname{dist}(A_n,\mathcal M_t)>\epsilon)$。上一题使第二项趋0，令 $\epsilon\downarrow0$ 即得距离趋零。
 
-经验概率的积分差为 $\ell_n(g\circ T)-\ell_n(g)=(g(T^nx)-g(x))/n$。取平均后，$\overline\nu_n$ 的不变性误差至多 $2\|g\|_\infty/n$。对任意弱聚点 $\overline\nu$ 及连续测试函数 $g$，取极限（$g\circ T$ 连续）得 $T_*\overline\nu=\overline\nu$。又 $\overline\nu_n(f)=m_n$；由于 $f$ 连续、$\mathcal M_t$ 闭，且均值到此集合的距离趋零，知 $\overline\nu(f)\in\mathcal M_t$。若方向平均最大化的不变概率唯一，则所有弱聚点皆为该概率，故全序列弱收敛。若仅 $\mathcal M_t$ 为单点，则只能确定极限旋转向量，不一定能唯一确定相应的不变概率。
+经验概率的积分差为 $\ell_n(g\circ T)-\ell_n(g)=(g(T^nx)-g(x))/n$。平均经验概率可写成 $\overline\nu_n=n^{-1}\sum_{j=0}^{n-1}(T^j)_*\zeta_{n,q_nt}$，故确为 Borel 概率。取平均后，$\overline\nu_n$ 的不变性误差至多 $2\|g\|_\infty/n$。对任意弱聚点 $\overline\nu$ 及连续测试函数 $g$，取极限（$g\circ T$ 连续）得 $T_*\overline\nu=\overline\nu$。又 $\overline\nu_n(f)=m_n$；由于 $f$ 连续、$\mathcal M_t$ 闭，且均值到此集合的距离趋零，知 $\overline\nu(f)\in\mathcal M_t$。若方向平均最大化的不变概率唯一，则所有弱聚点皆为该概率，故全序列弱收敛。若仅 $\mathcal M_t$ 为单点，则只能确定极限旋转向量，不一定能唯一确定相应的不变概率。
 
 </div>
