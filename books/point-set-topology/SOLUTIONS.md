@@ -4,25 +4,25 @@
 
 <div data-mb-solution="metric-product-answer" data-mb-for="metric-product">
 
-**解答 1.1.** 最大值为 $0$ 当且仅当两个坐标的距离同时为 $0$。对称性来自两坐标。对任意 $a,b,c,e\ge0$，$\max(a+c,b+e)\le\max(a,b)+\max(c,e)$，因为左端的两个候选值都不超过右端。把坐标三角不等式分别代入，就得到 $d$ 的三角不等式。开球是 $B_{d_X}(x,r)\times B_{d_Y}(y,r)$。积中收敛意味着两坐标最终分别进入各自的半径 $\varepsilon$ 球。若两坐标各自在指标 $N_X,N_Y$ 后进入该球，则从 $\max(N_X,N_Y)$ 起点就在积的半径 $\varepsilon$ 球中。
+**解答 1.1.** 最大值为 $0$ 当且仅当两个坐标的距离同时为 $0$。对称性由各坐标度量的对称性得到。对任意 $a,b,c,e\ge0$，$\max(a+c,b+e)\le\max(a,b)+\max(c,e)$，因为左端取最大值的两项都不超过右端。分别应用坐标度量的三角不等式即得 $d$ 的三角不等式。开球是 $B_{d_X}(x,r)\times B_{d_Y}(y,r)$。积中收敛蕴含两个坐标序列最终分别属于各自的半径 $\varepsilon$ 球。若两坐标各自在指标 $N_X,N_Y$ 后进入该球，则当指标不小于 $\max(N_X,N_Y)$ 时，序列项均属于积的半径 $\varepsilon$ 球。
 
 </div>
 
 <div data-mb-solution="metric-convergent-subspace-answer" data-mb-for="metric-convergent-subspace">
 
-**解答 1.2.** 每个 $1/k$ 在 $S$ 中是孤立点。当 $k>1$ 时，取小于它与左右两个相邻项距离的半径。当 $k=1$ 时，取小于 $1-1/2$ 的半径。由此，$A$ 是孤立点的并，所以开。序列 $1/(2n)$ 收敛到 $0$，故 $0\in\overline A$。其余不在 $A$ 的点是孤立的奇数指标项，它们的单点开球避开 $A$。所以 $\overline A=A\cup\{0\}$。
+**解答 1.2.** 每个 $1/k$ 在 $S$ 中是孤立点。当 $k>1$ 时，取小于该点与两个相邻项距离的最小值的半径。当 $k=1$ 时，取小于 $1-1/2$ 的半径。因此 $A$ 是孤立点单点集之并，所以开。序列 $1/(2n)$ 收敛到 $0$，故 $0\in\overline A$。除0外，不属于 $A$ 的各点是孤立的奇数指标项，它们的单点开球与 $A$ 不交。所以 $\overline A=A\cup\{0\}$。
 
 </div>
 
 <div data-mb-solution="metric-uniform-square-answer" data-mb-for="metric-uniform-square">
 
-**解答 1.3.** 当 $M=0$ 时定义域只有一点，一致连续。若 $M>0$，则在 $[-M,M]$ 上有 $|x^2-y^2|=|x-y||x+y|\le 2M|x-y|$，取 $\delta=\varepsilon/(2M)$ 即可。对整个 $\mathbb R$，取 $x_n=n$、$y_n=n+1/n$。输入距离为 $1/n\to0$，而 $y_n^2-x_n^2=2+1/n^2$，所以对 $\varepsilon=1$ 任何正的 $\delta$ 都无法在全空间满足要求。
+**解答 1.3.** 当 $M=0$ 时定义域只有一点，一致连续。若 $M>0$，则在 $[-M,M]$ 上有 $|x^2-y^2|=|x-y||x+y|\le 2M|x-y|$，故可取 $\delta=\varepsilon/(2M)$。对整个 $\mathbb R$，取 $x_n=n$、$y_n=n+1/n$。输入距离为 $1/n\to0$，而 $y_n^2-x_n^2=2+1/n^2$，所以对 $\varepsilon=1$ 任何正的 $\delta$ 都不能满足一致连续性的条件。
 
 </div>
 
 <div data-mb-solution="metric-truncation-answer" data-mb-for="metric-truncation">
 
-**解答 1.4.** 零点条件与对称性沿用 $d$。函数 $s\mapsto\min(1,s)$ 单调，且对 $a,b\ge0$ 有 $\min(1,a+b)\le\min(1,a)+\min(1,b)$。若一项至少为 $1$，右端至少为 $1$。否则右端为 $a+b$。把这两个事实用于 $d$ 的三角不等式可得 $d'$ 的三角不等式。对任意 $0<r<1$，$d'(x,y)<r$ 等价于 $d(x,y)<r$，故小球相同。任意给定的正半径都可缩到小于 $1$，所以两种度量的开集条件等价。
+**解答 1.4.** 正定性与对称性沿用 $d$。函数 $s\mapsto\min(1,s)$ 单调不减，且对 $a,b\ge0$ 有 $\min(1,a+b)\le\min(1,a)+\min(1,b)$。若有一项不小于 $1$，右端至少为 $1$。若两项均小于1，则右端为 $a+b$。结合这两个性质与 $d$ 的三角不等式可得 $d'$ 的三角不等式。对任意 $0<r<1$，$d'(x,y)<r$ 等价于 $d(x,y)<r$，故小球相同。任意给定的正半径都可缩到小于 $1$，故两种度量诱导相同的拓扑。
 
 </div>
 
@@ -30,7 +30,7 @@
 
 <div data-mb-solution="topology-finite-subbasis-answer" data-mb-for="topology-finite-subbasis">
 
-**解答 2.1.** 有限交的不同取值为 $X,\{a,b\},\{b,c\},\{b\}$。取并后只需再加入空并，得到
+**解答 2.1.** 各有限交的不同结果为 $X,\{a,b\},\{b,c\},\{b\}$。取任意并（包括空并），得到
 
 $$
 \mathcal T=\{\varnothing,\{b\},\{a,b\},\{b,c\},X\}.
@@ -42,21 +42,21 @@ $$
 
 <div data-mb-solution="topology-rational-base-answer" data-mb-for="topology-rational-base">
 
-**解答 2.2.** 若 $x\in U$ 且 $U$ 在实数中开，取 $r>0$ 使 $(x-r,x+r)\subseteq U$。由有理数稠密性，可选有理数 $a,b$ 满足 $x-r<a<x<b<x+r$。于是 $(a,b)$ 是含 $x$ 且包含于 $U$ 的基成员。
+**解答 2.2.** 若 $x\in U$ 且 $U$ 在实数中开，取 $r>0$ 使 $(x-r,x+r)\subseteq U$。由有理数的稠密性，可选有理数 $a,b$ 满足 $x-r<a<x<b<x+r$。于是 $(a,b)$ 是含 $x$ 且包含于 $U$ 的基成员。
 
-设 $\mathcal U$ 是一个开覆盖。对每个包含于某个 $U\in\mathcal U$ 的有理端点开区间 $B$，选取一个这样的 $U_B$。这些区间至多可数，选择也只涉及至多可数个成员。任取 $x\in\mathbb R$，先用覆盖找到一个含 $x$ 的 $U$，再在其中找到含 $x$ 的基成员 $B$。这使 $x\in U_B$，故所选 $U_B$ 覆盖 $\mathbb R$。
+设 $\mathcal U$ 是一个开覆盖。对每个包含于某个 $U\in\mathcal U$ 的有理端点开区间 $B$，选取一个这样的 $U_B$。此类基开区间至多可数，选择也只涉及至多可数个成员。任取 $x\in\mathbb R$，先取含 $x$ 的 $U$，再取其中包含 $x$ 的基成员 $B$。由此有 $x\in U_B$，故所选 $U_B$ 覆盖 $\mathbb R$。
 
 </div>
 
 <div data-mb-solution="topology-open-classifier-answer" data-mb-for="topology-open-classifier">
 
-**解答 2.3.** 对任意 $x\in X$，$(\chi_V\circ f)(x)=1$ 当且仅当 $f(x)\in V$。所以 $\chi_V\circ f=\chi_{f^{-1}(V)}$，且连续时对应的开集就是 $f^{-1}(V)$。若每个这样的复合都连续，则针对每个开集 $V$，取目标开集 $\{1\}\subseteq S$ 的逆像可知 $f^{-1}(V)$ 开，这正是 $f$ 连续。
+**解答 2.3.** 对任意 $x\in X$，$(\chi_V\circ f)(x)=1$ 当且仅当 $f(x)\in V$。所以 $\chi_V\circ f=\chi_{f^{-1}(V)}$，且由连续性，所对应的开集为 $f^{-1}(V)$。若每个这样的复合都连续，则对每个开集 $V$，取目标开集 $\{1\}\subseteq S$ 的逆像可知 $f^{-1}(V)$ 开，故 $f$ 连续。
 
 </div>
 
 <div data-mb-solution="topology-cocountable-closure-answer" data-mb-for="topology-cocountable-closure">
 
-**解答 2.4.** 若 $A$ 可数，则其补集开，所以 $\overline A=A$。若 $A$ 不可数，每个非空开集只排除可数个点，因此与 $A$ 相交，故 $\overline A=X$。在 $A$ 为真不可数子集时，任取 $x\in X\setminus A$。任何收敛到 $x$ 的序列必须最终等于 $x$，而取值于 $A$ 的序列各项均与 $x$ 不同。所以每个这样的 $x$ 都在闭包中，同时排除了来自 $A$ 的序列极限。
+**解答 2.4.** 若 $A$ 可数，则其补集开，所以 $\overline A=A$。若 $A$ 不可数，每个非空开集的补集均至多可数，因此与 $A$ 相交，故 $\overline A=X$。在 $A$ 为真不可数子集时，任取 $x\in X\setminus A$。任何收敛到 $x$ 的序列必须最终等于 $x$，而取值于 $A$ 的序列各项均与 $x$ 不同。所以每个这样的 $x$ 都在闭包中，但它不是任何取值于 $A$ 的收敛序列的极限。
 
 </div>
 
@@ -64,19 +64,19 @@ $$
 
 <div data-mb-solution="subspace-composition-answer" data-mb-for="subspace-composition">
 
-**解答 3.1.** 后一种开集形如 $A\cap(B\cap U)$，其中 $U$ 在 $X$ 中开。由于 $A\subseteq B$，这恰是 $A\cap U$。两批开集相同。
+**解答 3.1.** 后一种开集形如 $A\cap(B\cap U)$，其中 $U$ 在 $X$ 中开。由于 $A\subseteq B$，这恰是 $A\cap U$。故两种拓扑相同。
 
 </div>
 
 <div data-mb-solution="product-finite-coordinates-answer" data-mb-for="product-finite-coordinates">
 
-**解答 3.2.** 零序列属于这个集合。每个含零序列的基开集只限制有限个坐标。在其他一个坐标上改填 $2$，所得点仍在该基开集中，却离开了所求集合。所以零序列处没有包含在其中的基邻域。
+**解答 3.2.** 零序列属于给定集合。每个含零序列的基开集只限制有限个坐标。在某个不受限制的坐标上取值 $2$，所得点仍在该基开集中，但不属于给定集合。所以零序列处没有包含在其中的基邻域。
 
 </div>
 
 <div data-mb-solution="quotient-glued-map-answer" data-mb-for="quotient-glued-map">
 
-**解答 3.3.** 下降的充要条件是 $h(0)=h(1)$。这正是唯一非单点的等价类上取同一值的条件。商的泛性质给出唯一连续下降映射。
+**解答 3.3.** 经端点商分解的充要条件是 $h(0)=h(1)$。这正是唯一非单点的等价类上取同一值的条件。商的泛性质给出唯一的商空间上的连续映射。
 
 </div>
 
@@ -84,19 +84,19 @@ $$
 
 <div data-mb-solution="nets-two-limits-answer" data-mb-for="nets-two-limits">
 
-**解答 4.1.** 尾集都为 $\{1\}$，所以滤子由包含 $1$ 的子集组成。$1$ 的所有邻域含 $1$，而 $0$ 唯一的开邻域是全集，也含 $1$。故滤子收敛到两点。
+**解答 4.1.** 各尾集均为 $\{1\}$，所以滤子由包含 $1$ 的子集组成。$1$ 的所有邻域含 $1$，而 $0$ 唯一的开邻域是全集，也含 $1$。故滤子收敛到两点。
 
 </div>
 
 <div data-mb-solution="filters-cofinite-answer" data-mb-for="filters-cofinite">
 
-**解答 4.2.** 补集有限的集合含全集，不含空集，对取超集及有限交封闭。Zorn 的论证给出扩张。任一有限集 $A$ 的补集已在原滤子内，若扩张也含 $A$ 就会含空集。
+**解答 4.2.** 补集有限的集合含全集，不含空集，对取超集及有限交封闭。Zorn 引理给出扩张。任意有限集 $A$ 的补集已在原滤子内，若扩张后的滤子也含 $A$ 就会含空集。
 
 </div>
 
 <div data-mb-solution="filters-dichotomy-union-answer" data-mb-for="filters-dichotomy-union">
 
-**解答 4.3.** 若所有成员都不属于，由二选一性质它们的补集都属于。取补集的有限交，得到并的补集也属于。于是滤子同时含并与其补集，矛盾。
+**解答 4.3.** 若参与取并的各集合均不属于该超滤子，由二择一性质它们的补集都属于。将各补集取有限交，得到并的补集也属于。于是滤子同时含并与其补集，矛盾。
 
 </div>
 
@@ -104,19 +104,19 @@ $$
 
 <div data-mb-solution="separation-subspaces-answer" data-mb-for="separation-subspaces">
 
-**解答 5.1.** 子空间中的两点先在全空间取不交开邻域，再与子空间取交。积中的不同点必有一个不同坐标，在这一坐标取不交开邻域，再沿投影取逆像即可。空积是单点，空空间也自动满足条件。
+**解答 5.1.** 子空间中的两点先在全空间取不交开邻域，再与子空间取交。积中的不同点必有一个不同坐标，在这一坐标取不交开邻域，相应开邻域的投影逆像即为所需分离开集。空积是单点，空空间也自动满足条件。
 
 </div>
 
 <div data-mb-solution="countability-countable-dense-answer" data-mb-for="countability-countable-dense">
 
-**解答 5.2.** 从每个非空基开集取一点，所得至多可数。每个非空开集含一个非空基开集，从而与所取子集相交。空空间取空集即可。
+**解答 5.2.** 从每个非空基成员中选一点，所得子集至多可数。每个非空开集含一个非空基开集，从而与所取子集相交。空空间取空集即可。
 
 </div>
 
 <div data-mb-solution="countability-cocountable-lindelof-answer" data-mb-for="countability-cocountable-lindelof">
 
-**解答 5.3.** 开覆盖有一个非空成员，它的补集至多可数，对剩余各点再取一个覆盖成员即可。单点的补集开，给出 $T_1$。两个非空开集的交仍是余可数集，在不可数的全集中非空，所以不同点无法取不交开邻域。
+**解答 5.3.** 取开覆盖中的一个非空成员，它的补集至多可数，对补集中的每个点再选一个覆盖成员即可。由单点补集开可知满足 $T_1$。两个非空开集的交仍是余可数集，其补集可数而全集不可数，故非空，所以不同点无法取不交开邻域。
 
 </div>
 
@@ -124,25 +124,25 @@ $$
 
 <div data-mb-solution="compact-cover-real-answer" data-mb-for="compact-cover-real">
 
-**解答 6.1.** 有限集合中为每点选一个覆盖成员，就得到有限子覆盖。若集合无限，全部单点组成开覆盖，但有限多个单点只覆盖有限子集。
+**解答 6.1.** 在有限集合中对每点选取一个覆盖成员，就得到有限子覆盖。若集合无限，全体单点集组成开覆盖，但有限多个单点只覆盖有限子集。
 
 </div>
 
 <div data-mb-solution="compact-closed-equivalence-answer" data-mb-for="compact-closed-equivalence">
 
-**解答 6.2.** 等价关系是 $\Delta_X\cup(A\times A)$，其中两集合都闭。第 6.4 节给出商为 Hausdorff，商映射的连续满射性质给出紧致性。空集 $A$ 时等价关系只是对角。
+**解答 6.2.** 等价关系是 $\Delta_X\cup(A\times A)$，其中两集合都闭。第 6.4 节给出商为 Hausdorff，由紧空间的连续像紧致可得商空间紧致。空集 $A$ 时等价关系只是对角。
 
 </div>
 
 <div data-mb-solution="compact-open-projection-answer" data-mb-for="compact-open-projection">
 
-**解答 6.3.** 设闭集 $F$ 的投影不含 $x$，则 $\{x\}\times K$ 包含于积中开集 $(X\times K)\setminus F$。用第 6.3 节的有限邻域论证，在 $x$ 处取得开邻域 $U$ 使 $U\times K$ 都包含于该开集。于是 $U$ 与所取投影不交。
+**解答 6.3.** 设闭集 $F$ 的投影不含 $x$，则 $\{x\}\times K$ 包含于积中开集 $(X\times K)\setminus F$。利用第 6.3 节的有限邻域论证，在 $x$ 处取到开邻域 $U$ 使 $U\times K$ 包含于该开集。于是 $U$ 与该闭集的投影不交。
 
 </div>
 
 <div data-mb-solution="ordinal-countable-open-cover-answer" data-mb-for="ordinal-countable-open-cover">
 
-**解答 6.4.** 若可数覆盖 $(U_n)_{n\ge1}$ 没有有限子覆盖，对每个 $n$ 可选 $x_n\notin U_1\cup\cdots\cup U_n$。由序列紧致性，某子列 $(x_{n_j})$ 收敛到一个 $x$。选 $U_m$ 含 $x$，则子列最终进入 $U_m$。但只要 $n_j\ge m$，就有 $x_{n_j}\notin U_m$，矛盾。全体初段组成的覆盖没有可数子覆盖，因为可数多个初段的端点仍有小于 $\omega_1$ 的共同上界。
+**解答 6.4.** 若可数覆盖 $(U_n)_{n\ge1}$ 没有有限子覆盖，对每个 $n$ 可选 $x_n\notin U_1\cup\cdots\cup U_n$。由序列紧致性，存在子列 $(x_{n_j})$ 收敛到一个 $x$。取覆盖成员 $U_m$ 使其包含 $x$，则子列最终属于 $U_m$。然而当 $n_j\ge m$，就有 $x_{n_j}\notin U_m$，矛盾。上述由全体真初段组成的开覆盖没有可数子覆盖，因为可数多个初段的端点仍有小于 $\omega_1$ 的共同上界。
 
 </div>
 
