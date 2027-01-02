@@ -12,7 +12,7 @@ $$
        \left(f(y)+\frac{(y-x)^2}{2\lambda}\right).
  \tag{51.1}
 $$
-后一函数称为 **Moreau 包络**，前者给出相应的唯一近端点。因为 $f$ 有全局仿射下界，目标函数加入正二次项后在 $|y|\to\infty$ 时趋于 $+\infty$，且严格凸，所以最小点存在且唯一。取 $p=P_\lambda f(x)$，由支撑斜率判据，相应的最优性条件为
+后一函数称为 **Moreau 包络**，前者为相应的近端映射。因为 $f$ 有全局仿射下界，目标函数加入正二次项后在 $|y|\to\infty$ 时趋于 $+\infty$，且为连续严格凸函数，故在某紧区间内取得最小值，且最小点唯一。取 $p=P_\lambda f(x)$，由支撑斜率判据，相应的最优性条件为
 $$
                  p=P_\lambda f(x)
        \quad\Longleftrightarrow\quad
@@ -26,7 +26,7 @@ $$
                        (x-y)(p-q)\ge(p-q)^2 .
  \tag{51.3}
 $$
-若 $x\ge y$，则 $0\le p-q\le x-y$。故近端映射 $P_\lambda f$ 与残差映射 $x\mapsto x-P_\lambda f(x)$ 都非减，且都是 $1$-Lipschitz。残差映射的 Lipschitz 估计将在包络求导中使用。
+若 $x\ge y$，则由式（51.3）知 $p-q$ 不能为负；若 $p-q>0$，除以 $p-q$ 得 $p-q\le x-y$，而 $p=q$ 时亦成立，故 $0\le p-q\le x-y$。故近端映射 $P_\lambda f$ 与残差映射 $x\mapsto x-P_\lambda f(x)$ 都非减，且都是 $1$-Lipschitz。残差映射的 Lipschitz 估计将在包络求导中使用。
 
 ## 51.2 包络怎样变光滑，又怎样逼近原函数
 
@@ -52,7 +52,7 @@ $$
  E_\lambda f(x+h)-E_\lambda f(x)
        \ge \frac{x+h-p_h}{\lambda}h-\frac{h^2}{2\lambda}.
 $$
-因 $p_h\to p$，两侧在除以 $h$ 后（负 $h$ 时反向）得到相同的差商极限；Lipschitz 常数由残差映射的 Lipschitz 界得到。
+由近端映射的 Lipschitz 性知 $p_h\to p$，两侧在除以 $h$ 后（负 $h$ 时反向）得到相同的差商极限；Lipschitz 常数由残差映射的 Lipschitz 界得到。
 
 式（51.5）的左侧取候选点 $y=x$ 即得。对右侧，用 $f(y)\ge f(x)+s(y-x)$；对仿射下界加二次项后取最小值，得到 $E_\lambda f(x)\ge f(x)-\lambda s^2/2$。减小 $\lambda$ 使各候选点对应的二次惩罚项不减，故最小值随之不减。再由式（51.5）得到极限。
 
@@ -68,13 +68,13 @@ $$
  \end{aligned}
  \tag{51.6}
 $$
-因此对凸函数取 Moreau 包络，在 Fenchel 共轭中对应于添加二次项。
+上述变换无需交换极限或极值的不等式：$-\min_y=\sup_y(-\cdot)$，变量 $(x,y)\leftrightarrow(z,y)$ 为双射；$\sup_z(sz-z^2/(2\lambda))=\lambda s^2/2$ 为有限值，故即使 $f^*(s)=+\infty$，等式仍在扩展实值意义下成立。因此对凸函数取 Moreau 包络，在 Fenchel 共轭中对应于添加二次项。
 
-还可恢复近端点的分解。给定 $x$，令 $p=P_\lambda f(x)$、$s=(x-p)/\lambda$。由式（51.2）和 Fenchel–Young 等号，
+以下推导近端点分解。为使式（51.7）有定义，对可能取 $+\infty$ 的共轭函数 $f^*$，近端映射的最小化式按（51.1）在其有效定义域上解释；本节将直接构造该输入下的唯一最小点，而不套用有限值函数的存在性结论。给定 $x$，令 $p=P_\lambda f(x)$、$s=(x-p)/\lambda$。由式（51.2）和 Fenchel–Young 等号，
 $$
                  f^*(s')\ge s'p-f(p)=f^*(s)+p(s'-s).
 $$
-因此 $p$ 同时是 $f^*$ 在 $s$ 的支撑斜率。对函数 $s'\mapsto f^*(s')+\frac{\lambda}{2}(s'-x/\lambda)^2$，比较其在 $s'$ 与 $s$ 处的函数值，支撑下界的线性项由 $p+\lambda(s-x/\lambda)=0$ 抵消，故差值至少为 $\lambda(s'-s)^2/2$。所以其唯一最小点是 $s$，即
+因为 Fenchel–Young 等式给 $f^*(s)=sp-f(p)$ 为有限值，上式对所有 $s'$（含 $f^*(s')=+\infty$）成立。因此 $p$ 是 $f^*$ 在 $s$ 的次梯度。对函数 $s'\mapsto f^*(s')+\frac{\lambda}{2}(s'-x/\lambda)^2$，比较其在 $s'$ 与 $s$ 处的函数值，支撑下界的线性项由 $p+\lambda(s-x/\lambda)=0$ 抵消，故差值至少为 $\lambda(s'-s)^2/2$。所以其唯一最小点是 $s$，即
 $$
                     x=P_\lambda f(x)+\lambda P_{1/\lambda} f^*(x/\lambda).
  \tag{51.7}
