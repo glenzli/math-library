@@ -226,7 +226,7 @@
     {
       "id": "pade-coefficient-matching-and-residual-certificates",
       "file": "43_pade_coefficient_matching_and_residual_certificates.md",
-      "title": "第四十三章　Padé 逼近：系数匹配、缺失与误差证书"
+      "title": "第四十三章　Padé 逼近的系数匹配与残差误差界"
     },
     {
       "id": "stieltjes-pade-and-gauss-radau-bounds",
@@ -236,22 +236,22 @@
     {
       "id": "floater-hormann-partial-fractions-and-real-pole-exclusion",
       "file": "45_floater_hormann_partial_fractions_and_real_pole_exclusion.md",
-      "title": "第四十五章　Floater–Hormann 有理插值：为什么实轴上没有极点"
+      "title": "第四十五章　Floater–Hormann 有理插值与实轴无极点性质"
     },
     {
       "id": "floater-hormann-error-and-logarithmic-conditioning",
       "file": "46_floater_hormann_error_and_logarithmic_conditioning.md",
-      "title": "第四十六章　无极点之后：插值误差、对数条件数和求值检查"
+      "title": "第四十六章　Floater–Hormann 插值误差与 Lebesgue 条件数"
     },
     {
       "id": "sturm-sequences-and-exact-real-root-counts",
       "file": "47_sturm_sequences_and_exact_real_root_counts.md",
-      "title": "第四十七章　Sturm 链：不求出根也能精确数出实根"
+      "title": "第四十七章　Sturm 链与实根隔离"
     },
     {
       "id": "bernstein-descartes-subdivision-for-real-roots",
       "file": "48_bernstein_descartes_subdivision_for_real_roots.md",
-      "title": "第四十八章　Bernstein–Descartes 隔离：分割区间时怎样更新根证书"
+      "title": "第四十八章　Bernstein–Descartes 实根隔离与区间细分"
     },
     {
       "id": "error-free-products-and-compensated-horner",
