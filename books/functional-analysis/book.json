@@ -346,32 +346,32 @@
     {
       "id": "banach-saks-subsequences-and-block-averages",
       "file": "67_banach_saks_subsequences_and_block_averages.md",
-      "title": "第六十七章　Banach–Saks 子列：弱误差怎样在平均中消失"
+      "title": "第六十七章　Banach–Saks 子列与分块平均的定量估计"
     },
     {
       "id": "banach-limits-and-uniform-moving-averages",
       "file": "68_banach_limits_and_uniform_moving_averages.md",
-      "title": "第六十八章　Banach 极限：滑动平均一致时，取极限的方式不再重要"
+      "title": "第六十八章　Banach 极限与滑动平均的一致收敛"
     },
     {
       "id": "weighted-schur-tests-and-optimal-positive-weights",
       "file": "69_weighted_schur_tests_and_optimal_positive_weights.md",
-      "title": "第六十九章　加权 Schur 检验：从两条点态不等式到算子范数"
+      "title": "第六十九章　加权 Schur 检验与最优正权"
     },
     {
       "id": "cotlar-stein-almost-orthogonality-and-strong-sums",
       "file": "70_cotlar_stein_almost_orthogonality_and_strong_sums.md",
-      "title": "第七十章　Cotlar–Stein 近正交：许多算子为何可以有界地相加"
+      "title": "第七十章　Cotlar–Stein 近正交性与无条件强和"
     },
     {
       "id": "weakly-null-basic-subsequences-and-finite-norming-sets",
       "file": "71_weakly_null_basic_subsequences_and_finite_norming_sets.md",
-      "title": "第七十一章　弱收敛到零的向量，怎样选出可稳定取系数的子列"
+      "title": "第七十一章　弱零序列的基本子列选择与赋范泛函族"
     },
     {
       "id": "operators-from-c0-block-copies-and-essential-norm",
       "file": "72_operators_from_c0_block_copies_and_essential_norm.md",
-      "title": "第七十二章　非紧算子从 $c_0$ 出发，会在像里保留什么"
+      "title": "第七十二章　以 $c_0$ 为定义域的算子、本质范数与块子空间"
     },
     {
       "id": "frechet-spaces-and-uniform-boundedness-by-seminorms",
