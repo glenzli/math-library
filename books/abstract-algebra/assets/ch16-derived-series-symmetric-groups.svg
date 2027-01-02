@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" width="800" height="456" role="img" aria-labelledby="title desc">
+<title id="title">S3、S4 与 S5 的派生列</title>
+<desc id="desc">S3 的派生列阶数6、3、1，S4为24、12、4、1，S5为120、60、60并以后保持60。箭头表示取派生子群，不是一般任意包含。</desc>
+<rect width="800" height="456" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="33" font-size="20" font-weight="600">三个对称群的派生列</text>
+<text x="34" y="59" font-size="14">箭头表示对当前群取派生子群。括号中为子群阶。</text>
+<rect x="80" y="85" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="150" y="109" text-anchor="middle" font-weight="600" font-size="17">S₃</text>
+<text x="150" y="132" text-anchor="middle" font-size="13">(6)</text>
+<rect x="80" y="172" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="150" y="196" text-anchor="middle" font-weight="600" font-size="17">A₃</text>
+<text x="150" y="219" text-anchor="middle" font-size="13">(3)</text>
+<path d="M150.000 141.000 L150.000 172.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M145.000 151.500 L150.000 163.500 L155.000 151.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="80" y="259" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="150" y="283" text-anchor="middle" font-weight="600" font-size="17">{1}</text>
+<text x="150" y="306" text-anchor="middle" font-size="13">(1)</text>
+<path d="M150.000 228.000 L150.000 259.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M145.000 238.500 L150.000 250.500 L155.000 238.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="330" y="85" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="400" y="109" text-anchor="middle" font-weight="600" font-size="17">S₄</text>
+<text x="400" y="132" text-anchor="middle" font-size="13">(24)</text>
+<rect x="330" y="172" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="400" y="196" text-anchor="middle" font-weight="600" font-size="17">A₄</text>
+<text x="400" y="219" text-anchor="middle" font-size="13">(12)</text>
+<path d="M400.000 141.000 L400.000 172.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M395.000 151.500 L400.000 163.500 L405.000 151.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="330" y="259" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="400" y="283" text-anchor="middle" font-weight="600" font-size="17">V</text>
+<text x="400" y="306" text-anchor="middle" font-size="13">(4)</text>
+<path d="M400.000 228.000 L400.000 259.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M395.000 238.500 L400.000 250.500 L405.000 238.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="330" y="346" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="400" y="370" text-anchor="middle" font-weight="600" font-size="17">{1}</text>
+<text x="400" y="393" text-anchor="middle" font-size="13">(1)</text>
+<path d="M400.000 315.000 L400.000 346.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M395.000 325.500 L400.000 337.500 L405.000 325.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="580" y="85" width="140" height="56" rx="8" fill="#eef4f7" stroke="#7b9aa4" stroke-width="1.25"/>
+<text x="650" y="109" text-anchor="middle" font-weight="600" font-size="17">S₅</text>
+<text x="650" y="132" text-anchor="middle" font-size="13">(120)</text>
+<rect x="580" y="172" width="140" height="56" rx="8" fill="#f9eee5" stroke="#bc8259" stroke-width="1.25"/>
+<text x="650" y="196" text-anchor="middle" font-weight="600" font-size="17">A₅</text>
+<text x="650" y="219" text-anchor="middle" font-size="13">(60)</text>
+<path d="M650.000 141.000 L650.000 172.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M645.000 151.500 L650.000 163.500 L655.000 151.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<rect x="580" y="259" width="140" height="56" rx="8" fill="#f9eee5" stroke="#bc8259" stroke-width="1.25"/>
+<text x="650" y="283" text-anchor="middle" font-weight="600" font-size="17">A₅</text>
+<text x="650" y="306" text-anchor="middle" font-size="13">(60)</text>
+<path d="M650.000 228.000 L650.000 259.000" stroke="#4d7f89" stroke-width="1.8" fill="none"/>
+<path d="M645.000 238.500 L650.000 250.500 L655.000 238.500" fill="none" stroke="#4d7f89" stroke-width="1.8"/>
+<text x="150" y="405" text-anchor="middle" fill="#356d66">派生长度 2</text>
+<text x="400" y="430" text-anchor="middle" fill="#356d66">派生长度 3</text>
+<text x="650" y="405" text-anchor="middle" fill="#b2764d">以后恒为 A₅</text>
+</g></svg>
