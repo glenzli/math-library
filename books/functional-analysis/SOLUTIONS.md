@@ -6395,7 +6395,7 @@ $$
 \sup_{y\in S_Y}\|w_j(y)x_j\|\le 2^{-j}\theta K,
 $$
 
-因此向量级数绝对且一致收敛，其和为连续映射（利用 $X$ 完备）。在每个固定 $y$ 附近，$W(y)>0$，由连续性得局部正下界，所以分式连续；无须整个球面上的统一正下界。但上述估计并不给出全局 Lipschitz 常数。
+由于 $\sum_j 2^{-j}\theta K<\infty$，且 $X$ 完备，向量级数绝对且一致收敛，其和为连续映射。固定 $y\in S_Y$，由 $W(y)>0$ 及连续性，在 $y$ 的某邻域内 $W$ 具有正下界，故分式连续。若 $Y$ 有限维，球面紧且 $W$ 连续正，故存在统一正下界。若 $Y$ 无限维，则任取 $N$，由 Riesz 引理选单位向量到前 $N$ 个中心线性张成的距离大于 $\theta$，前 $N$ 个权重均为零，从而 $W(y)\le\theta 2^{-N}$，所以没有统一正下界。然而逐点局部正下界已足以保证连续性。
 
 </div>
 <div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
@@ -6411,7 +6411,7 @@ $$
 </div>
 <div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
 
-例如取 $\theta=1/10$，则截面范数界为 $K/(1-\theta)=10\sqrt3/9<2$（平方比较 $300/81<4$）。前 $M$ 次迭代的部分和 $R_M(y)$ 的系数残差为 $e_M(y)$，故 $\|T R_M(y)-y\|\le10^{-M}\|y\|$。由此取 $M=4$ 即可保证残差范数不超过 $10^{-4}\|y\|$，同时原像级数余项界为 $(10\sqrt3/9)10^{-4}\|y\|$。
+例如取 $\theta=1/10$，则截面的增长界常数为 $K/(1-\theta)=10\sqrt3/9<2$（平方比较 $300/81<4$）。令 $R_M(y)=\sum_{n=0}^{M-1}S(e_n(y))$，由递推恒等式得残差 $y-TR_M(y)=e_M(y)$，故 $\|TR_M(y)-y\|\le10^{-M}\|y\|$。因此由几何上界，对所有 $M\ge4$ 均保证残差范数不超过 $10^{-4}\|y\|$；在 $M=4$ 时原像级数余项范数不超过 $(10\sqrt3/9)10^{-4}\|y\|$。
 
 </div>
 <div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
@@ -6450,7 +6450,7 @@ $$
 </div>
 <div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
 
-若存在局部 Lipschitz 截面，应用第122.1节定理于 $E=Y$，得到同一范数界的有界线性右逆。反之若有界线性 $A:Y\to X$ 满足 $TA=I$，其在全空间的 Lipschitz 常数等于 $\|A\|$，自然限制为任意开球上的 Lipschitz 截面。因此所有局部 Lipschitz 截面常数的下确界与所有线性右逆范数的下确界相等：前一集合的每个常数都是后一集合某个元素的上界，反向由线性右逆本身作为截面给出。若最小值之一达到，则相应另一最小值也能达到，但不需声称一般最小值总存在。
+若 $Y=\{0\}$，零右逆（以及零截面）给最优常数零。若 $Y\ne\{0\}$ 且存在局部 Lipschitz 截面，应用第122.1节定理于 $E=Y$，得到同一范数界的有界线性右逆。反之若有界线性 $A:Y\to X$ 满足 $TA=I$，其在全空间的 Lipschitz 常数等于 $\|A\|$，自然限制为任意开球上的 Lipschitz 截面。因此所有局部 Lipschitz 截面常数的下确界与所有线性右逆范数的下确界相等：前一集合的每个常数都是后一集合某个元素的上界，反向由线性右逆本身作为截面给出。若最小值之一达到，则相应另一最小值也能达到，但不需声称一般最小值总存在。
 
 </div>
 <div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
@@ -6533,7 +6533,7 @@ $$
 
 $J_Y$ 单射，故 $TS_0=I$。
 
-如果只有 $\Pi J_X=I_X$，仅保证 $\Pi$ 在 $J_X(X)$ 上为规范嵌入的逆。然而 $Sy$ 可能不属于 $J_X(X)$；$J_YT\Pi$ 和 $T^{**}$ 虽然在 $J_X(X)$ 上一致，却未必在整个 $X^{**}$ 上一致。若要由稠密性推得两映射相等，还需验证相应拓扑下的连续性（$J_X(X)$ 的弱星稠密性不能替代范数稠密性）。因此必须另有兼容性证明，否则不能断言合成映射仍为右逆。
+仅有 $\Pi J_X=I_X$，只能保证两算子 $J_YT\Pi$ 与 $T^{**}$ 在 $J_X(X)$ 上一致，而 $Sy$ 未必在规范像中。它们未必关于相应弱星拓扑连续，不能由 Goldstine 定理所给弱星稠密性推出相等；若希望如此推理，必须验证两算子的弱星连续性或另证相容等式。事实上下一章的 $T=\pi:\ell^\infty\to\ell^\infty/c_0$ 给出反例：因 $\ell^\infty=(\ell^1)^*$，有有界线性映射 $\Pi=(J_{\ell^1})^*:(\ell^\infty)^{**}\to\ell^\infty$，且 $\Pi J_{\ell^\infty}=I$（直接评价 $\ell^1$ 元素即得）。第124章给出双对偶截面，却由 Phillips 引理知原空间无有界线性截面。故该 $\Pi$ 不能满足额外相容条件，并且合成 $\Pi S$ 不能是原空间的线性右逆。
 
 </div>
 
@@ -6543,7 +6543,7 @@ $J_Y$ 单射，故 $TS_0=I$。
 
 令 $L=\limsup_n |x_n|$。由于任意 $z\in c_0$ 均有 $|x_n-z_n|-|x_n|$ 的绝对值不超过 $|z_n|\to0$，故 $\|x-z\|_\infty\ge L$。由有限截断逼近得距离不超过 $L$，如正文所示。
 
-为使距离下确界取到，令 $w_n=\max(-L,\min(x_n,L))$，$z_n=x_n-w_n$。则 $|z_n|=(|x_n|-L)_+\to0$（由上极限定义），所以 $z\in c_0$。而 $\|x-z\|_\infty=\|w\|_\infty\le L$，结合下界知距离为 $L$。当 $L=0$ 时该构造取 $z=x$，距离为零。上述构造给出单点最小范数原像，并不保证这一选择关于商向量线性。
+为使距离下确界取到，令 $w_n=\max(-L,\min(x_n,L))$，$z_n=x_n-w_n$。则 $|z_n|=(|x_n|-L)_+\to0$（由上极限定义），所以 $z\in c_0$。而 $\|x-z\|_\infty=\|w\|_\infty\le L$，结合下界知距离为 $L$，且 $\pi w=\pi x$。当 $L=0$ 时取 $z=x$ 即可。注意本构造依赖原序列代表元，并未定义商上的单值截面：例如常一序列与其第一项改为零所得序列代表同一商向量，二者均有 $L=1$ 而剪裁后仍为两个不同原像。因此不能据此断言存在商向量的线性选择。
 
 </div>
 <div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
@@ -6572,7 +6572,7 @@ $$
 
 取稠密列 $(y_j)$，固定代表元 $x^{(j)}$，并在 $E_m=\operatorname{span}\{y_1,\ldots,y_m\}$ 上取等距提升 $S_m$。对每个 $j\le m$，因 $\pi S_m y_j=\pi x^{(j)}$，二者差属于 $c_0$，可选取统一的整数 $N_m>N_{m-1}$ 使 $|(S_m y_j)_n-x_n^{(j)}|\le1/m$ 对 $n\ge N_m$ 及所有 $j\le m$ 成立。
 
-对 $N_m\le n<N_{m+1}$，将坐标泛函 $(S_m\cdot)_n$ 以保持范数的方式延拓至 $E$，记作 $\lambda_n$。于是 $\|\lambda_n\|\le1$，而 $Sy=(\lambda_n(y))_n$ 给有界线性映射。固定 $j$，当 $n\ge N_j$，其块指标 $m(n)\ge j$，$\lambda_n(y_j)=(S_{m(n)}y_j)_n$，故误差不超过 $1/m(n)\to0$。因此对每个 $j$，$\pi Sy_j=y_j$。
+对 $N_m\le n<N_{m+1}$，将坐标泛函 $(S_m\cdot)_n$ 以保持范数的方式延拓至 $E$，记作 $\lambda_n$。对 $n<N_1$ 取 $\lambda_n=0$。于是 $\|\lambda_n\|\le1$，而 $Sy=(\lambda_n(y))_n$ 给有界线性映射。固定 $j$，当 $n\ge N_j$，其块指标 $m(n)\ge j$，$\lambda_n(y_j)=(S_{m(n)}y_j)_n$，故误差不超过 $1/m(n)\to0$。因此对每个 $j$，$\pi Sy_j=y_j$。
 
 由 $\pi S$ 与自然嵌入均连续，上述等式由稠密性延拓至整个 $E$。最后利用 $\pi$ 与 $S$ 均为收缩映射，有 $\|y\|=\|\pi Sy\|\le\|Sy\|\le\|y\|$，故 $S$ 等距。该构造无须相邻提升彼此相容，仅需对同一组代表元进行尾部近似。
 
@@ -6633,7 +6633,7 @@ $$
 S_2e_2=\int_0^1[R(y_0+t_1e_1+e_2)-R(y_0+t_1e_1)]dt_1.
 $$
 
-对这些表达施加 $T$，由 $TR(y)=y$，每一个被积差 $\mapsto e_i$，单位区间积分指向同一 $e_i$，从而 $TS_ne_i=e_i$（适用于所有相应基方向）。
+将 $T$ 与这些积分交换，由 $TR(y)=y$，每个被积差在 $T$ 下的像为对应的 $e_i$；对单位区间上的常向量积分仍为 $e_i$，故对上述各基方向均有 $TS_ne_i=e_i$。
 
 </div>
 <div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
@@ -6645,7 +6645,7 @@ R(z+e_i+te_{n+1})-R(z+e_i)
 -\big(R(z+te_{n+1})-R(z)\big).
 $$
 
-由两次 Lipschitz 不等式，该向量的范数不超过 $2Lt\|e_{n+1}\|$。其余积分区域的体积为一，对 $t$ 积分得 $L\|e_{n+1}\|$，即正文结论。
+由两次 Lipschitz 估计，该向量的范数不超过 $2Lt\|e_{n+1}\|$。其余积分变量区域体积为一，故积分范数不超过 $\int_0^1 2Lt\|e_{n+1}\|\,dt=L\|e_{n+1}\|$，即得所需估计。
 
 对固定 $h=\sum_{i=1}^k a_i e_i$、$n\ge k$，对相邻提升之差求和，有
 
@@ -6666,19 +6666,19 @@ $$
 </div>
 <div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
 
-在 $Z$ 内选范数可和的线性无关稠密张成方向 $e_i$（有限维时直接取有限基缩小），对 $E_n=\operatorname{span}(e_1,\ldots,e_n)\subset Z$ 作
+若 $Z=\{0\}$ 则取零算子；否则在 $Z$ 内选范数可和的线性无关稠密张成方向 $e_i$（有限维时直接取有限基缩小），对 $E_n=\operatorname{span}(e_1,\ldots,e_n)\subset Z$ 作
 
 $$
-A_n(h)=\int_{[0,1]^n}R(y_0+h+\sum_{i\le n}t_ie_i)\,dt,\qquad h\in E_n.
+A_n(h)=\int_{[0,1]^n}R(y_0+h+\sum_{i\le n}t_ie_i)\,dt,\qquad h\in E_n,\ \|h\|<\delta/2.
 $$
 
-由于移动量范数总和小于原球半径，截面均可评价，不要求 $y_0$ 在 $Z$ 中。施加 $T$，
+将方向选到 $\sum_i\|e_i\|<\delta/2$，与 $\|h\|<\delta/2$ 合起来保证移动量范数总和小于原球半径，截面均可评价，不要求 $y_0$ 在 $Z$ 中。施加 $T$，
 
 $$
 TA_n(h)=y_0+h+\frac12\sum_{i\le n}e_i.
 $$
 
-对 $h$ 求微分，中心 $y_0$ 和其余常数全部消失，因此 $TS_nh=h$。相邻平均仅在相同仿射位置加新方向 $t_{n+1}e_{n+1}$，第125.3节的可和误差证明不变。取极限及在 $Z$ 的稠密子空间延拓即可得 $S_Z:Z\to X$，$TS_Z z=z,\|S_Z\|\le L$。
+对 $h$ 求微分，中心 $y_0$ 和其余常数全部消失，因此 $TS_nh=h$。相邻平均仅在相同仿射位置加新方向 $t_{n+1}e_{n+1}$，第125.3节的可和误差证明不变。有限维时直接取最后一次立方平均的导数；无限维时取极限并从稠密子空间延拓，即可得 $S_Z:Z\to X$，$TS_Z z=z,\|S_Z\|\le L$。
 
 </div>
 
@@ -6694,7 +6694,7 @@ $$
 
 令 $m\to\infty$ 得同一估计对 $f_n-f$ 及任意 $x,y$ 成立，因此 $\|f_n-f\|_{\rm Lip}\le\epsilon$，$f$ 的 Lipschitz 范数有限。故空间完备。
 
-点评价满足 $|\delta_x(f)|\le\|f\|_{\rm Lip}d(x,o)$，取 $f(z)=d(z,o)$ 其评价值即为 $d(x,o)$，故 $\|\delta_x\|=d(x,o)$。同样对 $\delta_x-\delta_y$ 有范数上界 $d(x,y)$；选择 $f(z)=d(z,x)-d(o,x)$ 可使绝对评价差达到该值。这证明 $\|\delta_x-\delta_y\|=d(x,y)$，故该映射为等距嵌入。
+由基点取零及 Lipschitz 定义有 $|\delta_x(f)|\le\|f\|_{\rm Lip}d(x,o)$。取 $f(z)=d(z,o)$，其 Lipschitz 常数不超过一且 $f(o)=0$，故 $\delta_x(f)=d(x,o)$，于是 $\|\delta_x\|=d(x,o)$（含 $x=o$）。同样，对任意 Lipschitz 范数不超过一的 $f$，有 $|(\delta_x-\delta_y)(f)|\le d(x,y)$，故相应范数上界成立。取 $f(z)=d(z,x)-d(o,x)$，其 Lipschitz 常数不超过一、基点取零，且 $|f(x)-f(y)|=d(x,y)$，取得下界。故 $\|\delta_x-\delta_y\|=d(x,y)$，即等距嵌入。
 
 </div>
 <div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
@@ -6730,14 +6730,14 @@ $$
 </div>
 <div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
 
-若全局截面 $R$ 不以零为零，则 $TR(0)=0$，所以可用 $\widetilde R(y)=R(y)-R(0)$ 替换它而不改变提升等式及 Lipschitz 常数。由泛性质，存在 $\widehat R:\mathcal F(Y)\to X$，满足 $\widehat R(\delta_y)=\widetilde R(y)$、$\|\widehat R\|\le L$。对每个 $y$，$T\widehat R(\delta_y)=y=\beta_Y(\delta_y)$，因此按线性、稠密性和连续性，在整个自由空间上 $T\widehat R=\beta_Y$。
+当 $Y=\{0\}$，零映射即满足所需范数界。以下设 $Y\ne\{0\}$。若全局截面 $R$ 不以零为零，则 $TR(0)=0$，所以可用 $\widetilde R(y)=R(y)-R(0)$ 替换它而不改变提升等式及 Lipschitz 常数。由泛性质，存在 $\widehat R:\mathcal F(Y)\to X$，满足 $\widehat R(\delta_y)=\widetilde R(y)$、$\|\widehat R\|\le L$。对每个 $y$，$T\widehat R(\delta_y)=y=\beta_Y(\delta_y)$，因此按线性、稠密性和连续性，在整个自由空间上 $T\widehat R=\beta_Y$。
 
 因为 $Y$ 可分，本章由立方平均方法得到等距线性提升 $J:Y\to\mathcal F(Y)$，$\beta_YJ=I_Y$。令 $S=\widehat R J$，则 $TS=T\widehat R J=\beta_YJ=I_Y$，且 $\|S\|\le \|\widehat R\|\|J\|\le L$。该构造未增大截面的 Lipschitz 常数。
 
 </div>
 <div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
 
-取 $M$ 的可数稠密集 $D$。由 $\delta$ 等距连续，$\{\delta_x:x\in D\}$ 在 $\delta(M)$ 中稠密。以有理数为系数的有限评价和构成可数集合，且在这些点评价的实线性张成中稠密，由此在 $\mathcal F(M)$ 中稠密。因此 $\mathcal F(M)$ 可分。
+取度量空间 $M$ 的可数稠密集 $D$。由于 $\delta$ 等距，任意 $x\in M$ 可由 $D$ 中点逼近，$\delta_x$ 也可在自由空间范数下由 $\delta(D)$ 中元素逼近。于是任意有限点评价线性组合可由 $\delta(D)$ 中向量的有限实线性组合逼近。再利用每个固定有限组合的系数可由有理数逐项逼近（范数误差至多 $\sum_i|a_i-q_i|\|\delta_{d_i}\|$），知 $\delta(D)$ 的有限有理线性组合构成可数稠密集。因此 $\mathcal F(M)$ 可分。
 
 对偶空间未必可分。取 $M=\mathbb R$，其自由空间等距同构于 $L^1(\mathbb R)$，对偶为 $L^\infty(\mathbb R)$，该空间非可分。也可直接证明 Lipschitz 函数空间的非可分性：对任意 $A\subset\mathbb N$ 取
 

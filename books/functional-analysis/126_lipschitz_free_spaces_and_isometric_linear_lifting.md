@@ -11,7 +11,7 @@ $$
 \|f\|_{\rm Lip}=\sup_{x\ne y}\frac{|f(x)-f(y)|}{d(x,y)} .
 $$
 
-若 $M=\{o\}$，该空间为零；结论直接成立。因为函数在基点取零值，所定义表达式为范数。任意 Lipschitz 范数 Cauchy 序列 $(f_n)$ 在每个点处均为 Cauchy 序列，因为 $|f_n(x)-f_m(x)|\le\|f_n-f_m\|_{\rm Lip}d(x,o)$。定义逐点极限 $f$，对任意两点在 Lipschitz 范数的 Cauchy 条件中取极限，得 $f_n\to f$ 于该范数，且 $f(o)=0$。因此 $\operatorname{Lip}_0(M)$ 为 Banach 空间。
+若 $M=\{o\}$，约定 Lipschitz 常数为零，则 $\operatorname{Lip}_0(M)=\{0\}$，结论直接成立。以下设 $M$ 至少有两点。由三角不等式及函数在基点取零值，所定义表达式为范数（范数为零时函数常值而在基点为零）。若 $(f_n)$ 是 Lipschitz 范数的 Cauchy 序列，则 $|f_n(x)-f_m(x)|\le\|f_n-f_m\|_{\rm Lip}d(x,o)$，故逐点存在极限 $f$ 且 $f(o)=0$。给定 $\varepsilon>0$，当 $n,m\ge N$ 时，对所有 $x,y$ 有 $|(f_n-f_m)(x)-(f_n-f_m)(y)|\le\varepsilon d(x,y)$。固定 $n\ge N$ 并令 $m\to\infty$，得 $\|f_n-f\|_{\rm Lip}\le\varepsilon$。又 $\|f\|_{\rm Lip}\le\|f_n\|_{\rm Lip}+\varepsilon<\infty$，故 $f$ 属于该空间且为范数极限。因此 $\operatorname{Lip}_0(M)$ 完备。
 
 对 $x\in M$ 定义点评价 $\delta_x(f)=f(x)$，这是 $\operatorname{Lip}_0(M)^*$ 中的有界线性泛函。特别 $\delta_o=0$。设
 
@@ -32,7 +32,7 @@ $$
 
 **定理（自由空间的线性化）。** 给定实 Banach 空间 $X$，任意满足 $g(o)=0$ 的 Lipschitz 映射 $g:M\to X$，存在唯一有界线性算子 $\widehat g:\mathcal F(M)\to X$，满足 $\widehat g\delta_x=g(x)$ 且 $\|\widehat g\|=\operatorname{Lip}(g)$。
 
-**证明。** 首先对有限线性组合定义 $\widehat g(\sum_{i=1}^n a_i\delta_{x_i})=\sum_{i=1}^n a_i g(x_i)$。需验证定义与有限点评价的表示无关。对任意 $x^*\in X^*$，函数 $x^*\circ g\in\operatorname{Lip}_0(M)$，其 Lipschitz 范数至多 $\|x^*\|\operatorname{Lip}(g)$。因此
+首先对有限点评价线性组合拟定义 $\widehat g(\sum_{i=1}^n a_i\delta_{x_i})=\sum_{i=1}^na_i g(x_i)$，其中 $a_i$ 为实数。须验证定义与表示无关。对任意 $x^*\in X^*$，因 $g(o)=0$ 有 $(x^*\circ g)(o)=0$，且 $|x^*(g(x))-x^*(g(y))|\le\|x^*\|\operatorname{Lip}(g)d(x,y)$，故 $x^*\circ g\in\operatorname{Lip}_0(M)$，其 Lipschitz 范数不超过 $\|x^*\|\operatorname{Lip}(g)$。因此
 
 $$
 \left|x^*\left(\sum_i a_i g(x_i)\right)\right|
@@ -47,7 +47,7 @@ $$
 \operatorname{Lip}(g)\left\|\sum_i a_i\delta_{x_i}\right\|.
 $$
 
-若输入的点评价线性组合为零，则相应输出为零，故定义良好、线性且有界。由稠密性及 $X$ 完备性唯一连续延拓至 $\mathcal F(M)$；范数至多 $\operatorname{Lip}(g)$。反之，对不同 $x,y$，
+若输入的点评价线性组合为零，由上述估计知相应输出必为零。若两个表示给出同一输入，取其差即知输出差为零，故定义无歧义；线性性由有限组合的公式得到。由估计知算子有界，范数至多 $\operatorname{Lip}(g)$。由有限点评价线性张成的稠密性及 $X$ 完备性，存在唯一有界线性延拓 $\widehat g$ 至 $\mathcal F(M)$，保持范数界。反之，对不同点 $x,y$，
 
 $$
 \|g(x)-g(y)\|=\|\widehat g(\delta_x-\delta_y)\|
@@ -56,24 +56,24 @@ $$
 
 故 $\operatorname{Lip}(g)\le\|\widehat g\|$，故范数等式成立。
 
-特别地，将 $X$ 取为实数，得到 $\mathcal F(M)^*$ 与 $\operatorname{Lip}_0(M)$ 等距同构：任意有界线性泛函 $\Phi$ 在点评价上限制为 $f(x)=\Phi(\delta_x)$，该函数 Lipschitz，且由上述线性化定理的唯一性得到原泛函 $\Phi$。反之，每个 $f$ 以线性评价确定一个相应的泛函。
+特别地，取 $X=\mathbb R$，得到 $\mathcal F(M)^*\cong\operatorname{Lip}_0(M)$ 的等距线性同构：把 $\Phi\in\mathcal F(M)^*$ 映到 $f(x)=\Phi(\delta_x)$，其满足 $f(o)=0$、$\operatorname{Lip}(f)\le\|\Phi\|$。反向每个 $f$ 的线性化 $\widehat f$ 是连续线性泛函，且 $\|\widehat f\|=\operatorname{Lip}(f)$。由唯一性，两映射互逆，且由各自定义均为线性。对单点空间两空间均为零。
 
 ## 126.3 Banach 空间的重心映射与可分等距提升
 
-令 $M=Y$ 为实 Banach 空间，基点为零，度量由范数得到。恒等映射 $Y\to Y$ 是 $1$-Lipschitz（非零空间时 Lipschitz 常数恰一），故存在重心算子
+令 $M=Y$ 为实 Banach 空间，基点为零，度量由范数得到。若 $Y=\{0\}$，重心算子和其截面均为零映射。以下设 $Y\ne\{0\}$，恒等映射 $Y\to Y$ 的 Lipschitz 常数恰为一，故存在重心算子
 
 $$
 \beta_Y:\mathcal F(Y)\to Y,\qquad
 \beta_Y(\delta_y)=y,\quad \|\beta_Y\|=1 .
 $$
 
-该算子满射。对每个 $y$，$\delta_y$ 是范数恰为 $\|y\|$ 的原像；另一方面，任意 $\beta_Yu=y$ 的原像范数至少 $\|y\|$。因此 $\beta_Y$ 为等距商映射，即其诱导的商范数与 $Y$ 的范数相同。
+每个 $y$ 都有原像 $\delta_y$，其范数由等距性为 $\|y\|$，故重心算子满射。另一方面，若 $\beta_Yu=y$，由于 $\|\beta_Y\|=1$ 有 $\|u\|\ge\|y\|$。故 $\inf_{\beta_Yu=y}\|u\|=\|y\|$，且下确界由 $\delta_y$ 达到。换言之，$\beta_Y$ 诱导的 $\mathcal F(Y)/\ker\beta_Y$ 到 $Y$ 的线性同构等距。
 
 **定理（可分 Banach 空间的自由空间等距线性提升）。** 对每个非零可分实 Banach 空间 $Y$，存在有界线性 $J:Y\to\mathcal F(Y)$ 满足 $\beta_Y J=I_Y$，且 $J$ 等距，并且 $J(Y)$ 是 $\mathcal F(Y)$ 中范数一互补子空间。
 
 **证明。** $y\mapsto\delta_y$ 是重心算子的全局 $1$-Lipschitz 截面。由第125章的可分目标 Lipschitz 线性化定理得 $\beta_Y J=I_Y,\|J\|\le1$。又 $\|y\|=\|\beta_Y Jy\|\le\|Jy\|$，故 $J$ 等距。令 $P=J\beta_Y$，则 $P^2=J\beta_YJ\beta_Y=P$，值域为 $J(Y)$，且 $\|P\|\le1$。非零投影的范数不小于一，故等号成立。
 
-这为原来的提升方法提供了一个独立视角：若 $T:X\to Y$ 有全局 Lipschitz 截面 $R$（可减去 $R(0)\in\ker T$ 使其在零点为零），则由泛性质得 $\widehat R:\mathcal F(Y)\to X$，并有 $T\widehat R=\beta_Y$（在稠密的点评价张成上验证）。对可分 $Y$，合成 $\widehat R J$ 遂成为原映射的线性右逆，范数不超过 $\operatorname{Lip}(R)$。局部截面情形则由上一章直接的立方平均已解决，无需擅自延拓局部 Lipschitz 映射至全空间。
+这为原来的提升方法提供了一个独立视角：若实 Banach 空间间的有界线性满射 $T:X\to Y$ 有全局 Lipschitz 截面 $R$（可减去 $R(0)\in\ker T$ 使其在零点为零），则由泛性质得 $\widehat R:\mathcal F(Y)\to X$，并有 $T\widehat R=\beta_Y$（在稠密的点评价张成上验证）。对可分 $Y$，合成 $\widehat R J$ 遂成为原映射的线性右逆，范数不超过 $\operatorname{Lip}(R)$。局部截面情形则由上一章直接的立方平均已解决，无需擅自延拓局部 Lipschitz 映射至全空间。
 
 ## 126.4 实直线上的具体自由空间
 
@@ -101,9 +101,9 @@ $$
 =\left\|\sum_i a_i g_{t_i}\right\|_1 .
 $$
 
-由于评价线性组合为零时右侧亦为零，映射 $u\mapsto h$ 定义无歧义、线性且等距，可延拓至全 $\mathcal F(\mathbb R)$。任意有界区间 $(a,b]$ 的指标函数等于 $g_b-g_a$（因为两者有向积分的差恰覆盖该区间），故值域包含所有区间阶梯函数。区间阶梯函数在 Lebesgue $L^1(\mathbb R)$ 中稠密；由等距像的完备性知值域闭，故所得等距映射为满射。
+由范数等式，当原点评价线性组合为零时右侧的 $L^1$ 等价类为零，故映射 $u\mapsto h$ 与表示无关，且线性等距。由完备性唯一延拓至 $\mathcal F(\mathbb R)$，值域闭。对任意实数 $a<b$，有 $\mathbf1_{(a,b]}=g_b-g_a$ 几乎处处（分别考虑 $0\le a<b$、$a<b\le0$、$a<0<b$ 即可逐项验证），故值域包含所有有界区间指标函数的有限线性组合。此类阶梯函数在 Lebesgue $L^1(\mathbb R)$ 中稠密（可由有限测度可测集的区间并近似及简单函数逼近得到）。因此值域为整个 $L^1(\mathbb R)$，所构造映射为等距同构。
 
-该模型还可刻画运输代价：对有限支撑、总质量零的有符号测度 $\lambda=\sum_i a_i\delta_{t_i}^{\rm Dirac}$（其中 Dirac 质量不同于自由空间的点评价），密度式 $h=\sum_i a_i g_{t_i}$ 除有限个端点外等于 $-\lambda((-\infty,x])$。从而相应点评价线性组合的范数为实轴上累计质量绝对值的积分。若 $\lambda=\mu-\nu$ 是两个有限支撑概率测度之差，该积分即为《测度与积分》册中的一维 $W_1(\mu,\nu)$ 公式。因此实轴自由空间的范数与累计质量差的 $L^1$ 范数一致。
+该模型还给出实轴上的累计质量公式。设 $\lambda=\sum_i a_i\delta_{t_i}^{\rm Dirac}$ 为有限支撑有符号测度，$\sum_i a_i=0$；这里 Dirac 质量与自由空间中的点评价不同。令 $u=\sum_i a_i\delta_{t_i}$，$h=\sum_i a_i g_{t_i}$。对 $x<0$ 且 $x\notin\{t_i\}$，由有向区间定义 $h(x)=-\sum_{t_i<x}a_i$；对 $x>0$ 且不为端点，$h(x)=\sum_{t_i>x}a_i=-\sum_{t_i<x}a_i$，其中最后一步使用总质量零。因此几乎处处 $h(x)=-\lambda((-\infty,x])$，有 $\|u\|=\int_{\mathbb R}|\lambda((-\infty,x])|dx$。若 $\lambda=\mu-\nu$ 为有限支撑概率测度之差，该积分即由《测度与积分》册中的一维 $W_1(\mu,\nu)$ 公式所得。
 
 ## 习题
 
@@ -124,7 +124,7 @@ $$
 </div>
 <div data-mb-exercise="ch126-ex04">
 
-利用 $\mathcal F(Y)$ 的泛性质及重心映射，详细证明当 $Y$ 可分且 $T:X\to Y$ 有全局 $L$-Lipschitz 截面时，从自由空间等距提升可以得到范数至多 $L$ 的线性右逆。
+利用 $\mathcal F(Y)$ 的泛性质及重心映射，详细证明当实 Banach 空间 $Y$ 可分且有界线性满射 $T:X\to Y$ 有全局 $L$-Lipschitz 截面时，从自由空间等距提升可以得到范数至多 $L$ 的线性右逆。
 
 </div>
 <div data-mb-exercise="ch126-ex05">

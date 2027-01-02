@@ -24,7 +24,7 @@ $$
 S_\phi(e)=\int_E\phi(u)S(e-u)\,du.
 $$
 
-该积分存在，因为被积函数连续且支撑紧，可以利用有限维空间上的 Banach 值 Riemann 积分定义（亦可视为 Bochner 积分）。当 $e$ 和 $e+h$ 均在此较小球内，有
+对 $\|e\|<\delta/4$，核支撑上的 $u$ 满足 $\|u\|<\delta/4$，故 $\|e-u\|<\delta/2$，$S(e-u)$ 在原定义域中有意义。核支撑之外将被积函数取为零。所得被积函数连续（核在其支撑边界为零，且 $S$ 在相应紧集上有界）且紧支撑，故 Banach 值 Riemann 积分或 Bochner 积分均存在。当 $e$ 和 $e+h$ 均在该较小球内，由积分的范数估计、核非负及积分一得
 
 $$
 \|S_\phi(e+h)-S_\phi(e)\|\le L\|h\|.
@@ -34,13 +34,13 @@ $$
 
 ## 122.2 卷积微分给出线性右逆
 
-为证明可微性，在 $\|e\|<\delta/4$ 上换元写为 $S_\phi(e)=\int_K\phi(e-v) S(v)dv$，其中 $K$ 取为包含所有非零被积项支撑的固定紧球（例如半径 $3\delta/4$）。在该球内 $S$ 连续有界。利用标量光滑核在紧集上的一阶 Taylor 一致余项，可在积分号下对各坐标逐次微分任意阶。故 $S_\phi$ 在上述小球内光滑，导数为有界线性映射。特别
+为证明可微性，令 $K=\{v\in E:\|v\|\le 3\delta/4\}$。对 $\|e\|<\delta/4$，由换元 $v=e-u$ 得 $S_\phi(e)=\int_K\phi(e-v)S(v)dv$，其中核非零的 $v$ 均在 $K$ 中，且 $K$ 紧并包含于原定义域。固定 $e$，由光滑核一阶微分的连续性及有限维紧性，对充分小的 $h$，Taylor 余项 $\phi(e+h-v)-\phi(e-v)-D\phi(e-v)[h]$ 关于 $v\in K$ 一致为 $o(\|h\|)$。因 $S$ 在 $K$ 上有界，积分余项的范数亦为 $o(\|h\|)$，故 Fréchet 导数为 $D S_\phi(e)[h]=\int_K D\phi(e-v)[h]S(v)dv$。对高阶导数重复论证知其光滑。特别地
 
 $$
 A=D S_\phi(0):E\to X,\qquad \|A\|\le L.
 $$
 
-导数范数界由平滑映射的 Lipschitz 性给出：方向 $h$ 上差商的范数不超过 $L\|h\|$，取极限即得所需估计。由于 $T$ 为有界线性算子可与积分交换，从而
+导数范数界由平滑映射的 Lipschitz 估计得到：对固定 $h\in E$ 及充分小的非零实数 $t$，有 $\|(S_\phi(th)-S_\phi(0))/t\|\le L\|h\|$，令 $t\to0$ 得 $\|Ah\|\le L\|h\|$。有界线性算子 $T$ 与 Bochner 积分交换，故
 
 $$
 T S_\phi(e)=\int_E\phi(u)(e-u)\,du=e-c_\phi,
@@ -49,13 +49,13 @@ $$
 
 若核为偶函数则 $c_\phi=0$，但无论是否偶对称，对等式微分均得 $T A h=h$ 对 $h\in E$ 成立。
 
-**定理 122.1。** 如果一个有界线性满射在某非空开邻域存在 $L$-Lipschitz 截面，则对目标中的每个有限维子空间 $E$，存在范数至多 $L$ 的线性提升 $A:E\to X$，满足 $T A$ 为该子空间的自然嵌入。
+**定理 122.1。** 设 $X,Y$ 为实 Banach 空间且 $T:X\to Y$ 为有界线性满射。若其在某非空开邻域上存在 $L$-Lipschitz 截面，则对每个有限维子空间 $E\subset Y$，存在范数不超过 $L$ 的有界线性提升 $A:E\to X$，满足 $TA=\iota_E$，其中 $\iota_E:E\hookrightarrow Y$ 为自然嵌入。
 
-**证明。** 第122.1节先将原截面限制于 $y_0+E$ 的小球并作局部卷积，该卷积保持 Lipschitz 常数。第122.2节通过在平滑核上微分得到 $A$；因 $T S_\phi(e)$ 是线性自然嵌入加常向量，微分恰恢复嵌入。该证明只在有限维方向微分，不要求原截面可微，也不要求 Banach 值目标 $X$ 有 Radon–Nikodym 性质。
+**证明。** 当 $E=\{0\}$ 时取零映射即可。对非零 $E$，第122.1节先将原截面限制于 $y_0+E$ 的小球并作局部卷积，该卷积保持 Lipschitz 常数。第122.2节通过在平滑核上微分得到 $A$；因 $T S_\phi(e)$ 是线性自然嵌入加常向量，微分恰恢复嵌入。该证明只在有限维方向微分，不要求原截面可微，也不要求 Banach 值目标 $X$ 有 Radon–Nikodym 性质。
 
 ## 122.3 Rademacher 满射没有任何局部 Lipschitz 截面
 
-回顾第119章 $T:L^\infty[0,1]\to\ell^2$，$Tf=(\mathbb E[f r_j])_j$。第120章已证明前 $n$ 个坐标的截断算子 $T_n:L^\infty\to\ell^2_n$ 的任何线性右逆范数至少 $\sqrt n$。反设 $T$ 存在某个开球上的 Lipschitz 截面，常数 $L<\infty$。对每个 $n$，应用第122.1节构造，取 $E=\operatorname{span}(e_1,\ldots,e_n)$，得到 $A_n:E\to L^\infty$ 满足 $T A_n$ 自然嵌入，故 $T_nA_n=I_E$，且 $\|A_n\|\le L$。于是
+回顾第119章实 Banach 空间上的算子 $T:L^\infty[0,1]\to\ell^2$，$Tf=(\mathbb E[f r_j])_j$。令 $P_n:\ell^2\to\mathbb R^n$ 为前 $n$ 坐标投影，$\iota_n:\mathbb R^n\to\ell^2$ 为前 $n$ 坐标等距嵌入，记 $E=\iota_n(\mathbb R^n)$，目标 $\mathbb R^n$ 赋欧氏范数。第120章已证明 $T_n=P_nT$ 的每个线性右逆范数至少为 $\sqrt n$。反设 $T$ 存在某非空开球上的 Lipschitz 截面，常数为 $L<\infty$。应用122.1节构造得 $A_n:E\to L^\infty$ 满足 $TA_n=\iota_E$、$\|A_n\|\le L$；故 $T_n A_n\iota_n=I_{\mathbb R^n}$，并且 $A_n\iota_n$ 的范数等于 $\|A_n\|$。于是
 
 $$
 \sqrt n\le\|A_n\|\le L\qquad(n\ge1),
@@ -69,7 +69,7 @@ $$
 
 第121章构造了 $T$ 的连续实齐次截面 $R$，且 $\|R(y)\|\le C\|y\|$，其中 $C$ 不依赖维数。这不与上节结论矛盾，因为连续性不蕴含局部 Lipschitz 连续性。
 
-进一步，若一个实齐次截面在整个 $Y$ 上一致连续，则必为全局 Lipschitz。由一致连续性可取 $a>0$ 使 $\|u-v\|\le a$ 蕴含 $\|R(u)-R(v)\|\le1$（先取严格小于某阈值的条件，再将该阈值减半）。对任意 $y\ne z$ 取 $\lambda=a/\|y-z\|>0$，由齐次性，
+进一步，任意实赋范空间间的正齐次映射 $R:Y\to X$（不要求线性）若在全空间上一致连续，则全局 Lipschitz 连续。由一致连续性，取 $a>0$，使 $\|u-v\|\le a$ 时 $\|R(u)-R(v)\|\le1$（先选严格阈值，再将其减半）。对任意 $y\ne z$，取 $\lambda=a/\|y-z\|>0$，则 $\|\lambda y-\lambda z\|=a$，由正齐次性有
 
 $$
 \|R(y)-R(z)\|=\lambda^{-1}\|R(\lambda y)-R(\lambda z)\|
