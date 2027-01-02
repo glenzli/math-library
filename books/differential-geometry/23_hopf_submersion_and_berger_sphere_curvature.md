@@ -22,7 +22,7 @@ $$
 
 ## 23.2　把垂直长度作为一只独立旋钮
 
-更一般地，设 $p:M\to B$ 是主圆丛，竖直生成元为 $V$，其流的圆参数周期为 $2\pi$。取不变一形式 $\eta$，使 $\eta(V)=1$；水平空间取 $\ker\eta$。Cartan 公式给 $\iota_V d\eta=\mathcal L_V\eta-d(\eta(V))=0$，且 $d\eta$ 不变，故 $d\eta=p^*\Omega$ 对某个底面二形式 $\Omega$。给定底面度量 $h$ 与 $\varepsilon>0$，定义
+更一般地，设 $p:M\to B$ 是主圆丛，竖直生成元为 $V$，其流的圆参数周期为 $2\pi$。取不变一形式 $\eta$，使 $\eta(V)=1$；水平空间取 $\ker\eta$。Cartan 公式给 $\iota_V d\eta=\mathcal L_V\eta-d(\eta(V))=0$，且 $d\eta$ 在圆周作用下不变。取任一局部截面，定义底面二形式为 $d\eta$ 沿该截面的拉回。换截面时，两个提升的微分仅相差圆周平移后的竖直项，因不变性及 $\iota_Vd\eta=0$，所得配对相同。因此这些局部二形式粘合为唯一底面二形式 $\Omega$，且 $d\eta=p^*\Omega$。给定底面度量 $h$ 与 $\varepsilon>0$，定义
 $$
 g_\varepsilon=p^*h+\varepsilon^2\eta^2,\qquad Z=V/\varepsilon.
 \tag{23.2}
@@ -59,7 +59,7 @@ $R^M(X,Z)Z=-\nabla_Z\nabla_X Z=-(\varepsilon^2/4)(J^2x)^H$，与 $X$ 取内积�
 $$
 d\eta(X,Y)=2\operatorname{Im}(X^*Y).
 $$
-水平空间是一个复直线，可选 $X$ 与 $iX$ 为单位配对，故取合适底面取向有 $\Omega=2\,dA_h$，其中 $dA_h$ 是底球面积形式。底面 Levi-Civita 联络保持面积形式，因此 $J$ 平行，且 $|Jx|=2|x|$。在半径 $1/2$ 的底球上 $K_B=4$；代入（23.3）得到
+水平空间是一个复直线，可选 $X$ 与 $iX$ 为单位配对，故取合适底面取向有 $\Omega=2\,dA_h$，其中 $dA_h$ 是底球面积形式。底面 Levi-Civita 联络保持面积形式：局部定向正交单位标架的联络矩阵由 (18.1) 为斜对称，因此对该标架求导所得面积形式的协变导数为零。由于度量也平行，定义 $h(Jx,y)=2\,dA_h(x,y)$ 的 $J$ 平行，且 $|Jx|=2|x|$。在半径 $1/2$ 的底球上 $K_B=4$；代入（23.3）得到
 $$
 K_\varepsilon(X,Y)=4-3\varepsilon^2,\qquad
 K_\varepsilon(X,Z)=\varepsilon^2.
@@ -73,7 +73,16 @@ K_\varepsilon(\Pi)=c^2(4-3\varepsilon^2)+(1-c^2)\varepsilon^2.
 \tag{23.6}
 $$
 
-**证明。** 在正交标架 $X,Y,Z$ 上，$R(X,Y)Z=0$ 消去纯水平二向量与两个混合二向量之间的交叉项（用曲率的对称性）。两混合二向量之间的交叉项由 $\langle R(X,Z)Z,Y\rangle=-(\varepsilon^2/4)h(J^2x,y)=0$ 消去；这里 $J^2=-4I$，且 $x,y$ 正交。于是曲率二次型在 $X\wedge Y,\,X\wedge Z,\,Y\wedge Z$ 基下是对角的，对角元为（23.5）的三个读数。$\Pi$ 的单位面积二向量在 $X\wedge Y$ 上的系数绝对值等于其法向在 $Z$ 上的投影绝对值，即 $c$；余下两个系数平方和为 $1-c^2$。代入二次型即得结果。$\square$
+**证明。** 记 $r(a,b,c,d)=g_\varepsilon(R(a,b)c,d)$。先由第十章已证的首对、末对反对称及第一 Bianchi 恒等式推出对换对称性。具体地，
+$$
+\begin{aligned}
+r(a,b,c,d)
+ &=r(b,c,d,a)+r(c,a,d,b)\\
+ &=2r(c,d,a,b)+r(d,b,a,c)+r(a,d,b,c)\\
+ &=2r(c,d,a,b)-r(a,b,c,d),
+\end{aligned}
+$$
+其中每一步均使用 Bianchi 恒等式及两对反对称性。因此 $r(a,b,c,d)=r(c,d,a,b)$。这使配对 $Q(a\wedge b,c\wedge d)=g_\varepsilon(R(a,b)d,c)$ 在二向量空间上定义对称双线性型。其在单位简单二向量上的二次型值就是相应截面曲率。在正交标架 $X,Y,Z$ 上，由 $R(X,Y)Z=0$ 及两对位置的对换对称性，纯水平二向量与两个混合二向量之间的交叉项为零。两混合二向量之间的交叉项由 $\langle R(X,Z)Z,Y\rangle=-(\varepsilon^2/4)h(J^2x,y)=0$ 消去；这里 $J^2=-4I$，且 $x,y$ 正交。于是曲率二次型在 $X\wedge Y,\,X\wedge Z,\,Y\wedge Z$ 基下是对角的，对角元为（23.5）的三个读数。$\Pi$ 的单位面积二向量在 $X\wedge Y$ 上的系数绝对值等于其法向在 $Z$ 上的投影绝对值，即 $c$；余下两个系数平方和为 $1-c^2$。代入二次型即得结果。$\square$
 
 当 $\varepsilon^2>4/3$ 时，水平截面曲率为负而混合截面曲率仍为正；底球的度量和曲率保持不变。这类圆丛度量的竖直缩放属于 canonical variation，可对照 [Besse 的书](https://doi.org/10.1007/978-3-540-74311-8)。
 

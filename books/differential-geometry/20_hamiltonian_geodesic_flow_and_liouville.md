@@ -4,7 +4,7 @@
 
 ## 20.1 一张不用选度量就能写下的一形式
 
-设 $M$ 是 $n\ge2$ 维光滑流形，$\pi:T^*M\to M$ 是余切丛投影。对余切丛上的点 $(x,p)$ 以及它的一个切向量 $\zeta$，定义
+设 $M$ 是 $n\ge2$ 维无边界光滑流形。由各点的余切空间组成余切丛 $T^*M=\{(x,p):p\in T_x^*M\}$，投影为 $\pi(x,p)=x$。在坐标图中，以 $(x^i,p_i)$ 表示基点及余切分量，其中 $p=\sum_i p_i\,dx^i|_x$；换图时由第四章的坐标对偶基变换律，基点按原坐标变换，余切分量按逆坐标变换的转置导数变换。这些过渡映射双向光滑，且在纤维上可逆线性。与第三章切丛的坐标构造相同，由这些局部乘积图给出 $2n$ 维光滑流形结构；分离性由分离基点或同一图内的纤维坐标得到，第二可数性由底空间的可数图覆盖和欧氏图的可数基得到。对余切丛上的点 $(x,p)$ 以及它的一个切向量 $\zeta$，定义
 $$
 \lambda_{(x,p)}(\zeta)=p(d\pi_{(x,p)}\zeta).
 $$
@@ -12,7 +12,7 @@ $$
 $$
 \Omega=-d\lambda=\sum_i dx^i\wedge dp_i .
 $$
-该二形式为闭形式，且非退化：一个向量若与所有坐标方向的 $\Omega$ 配对均为零，则其位置分量和余切分量均为零，故 $\Omega$ 非退化。能量函数 $H$ 的 Hamilton 场采用约定 $\iota_{X_H}\Omega=dH$；若改变辛形式的符号约定，则须相应改变 Hamilton 场的定义。
+该二形式为闭形式（$d\Omega=-d^2\lambda=0$），且非退化：一个向量若与所有坐标方向的 $\Omega$ 配对均为零，则其位置分量和余切分量均为零，故 $\Omega$ 非退化。能量函数 $H$ 的 Hamilton 场采用约定 $\iota_{X_H}\Omega=dH$，其中一形式 $\iota_X\Omega$ 对 $Y$ 的取值为 $\Omega(X,Y)$。非退化性保证这一条件逐点唯一确定光滑向量场 $X_H$；若改变辛形式的符号约定，则须相应改变 Hamilton 场的定义。
 
 现在给 $M$ 选黎曼度量 $g$。用逆矩阵 $(g^{ij})$ 表示余切内积，令
 $$
@@ -36,11 +36,11 @@ $$
 
 ## 20.2 在能量壳上用接触形式读守恒
 
-记 $\Sigma=H^{-1}(1/2)$，将 $\lambda$ 限制到 $\Sigma$ 得一形式 $\alpha$。纤维径向场 $Z=\sum_i p_i\partial_{p_i}$ 满足 $dH(Z)=2H=1$ 在壳上，所以横截于 $\Sigma$。由 $d\lambda=\sum_i dp_i\wedge dx^i$ 得 $\iota_Z d\lambda=\lambda$，进而
+记 $\Sigma=H^{-1}(1/2)$，将 $\lambda$ 限制到 $\Sigma$ 得一形式 $\alpha$。纤维径向场 $Z=\sum_i p_i\partial_{p_i}$ 满足 $dH(Z)=2H=1$ 在壳上，所以横截于 $\Sigma$。由 $d\lambda=\sum_i dp_i\wedge dx^i$ 得 $\iota_Z d\lambda=\lambda$。这里收缩算子 $\iota_Z$ 将 $Z$ 代入形式的第一变量，并满足 $\iota_Z(\beta\wedge\gamma)=(\iota_Z\beta)\wedge\gamma+(-1)^{\deg\beta}\beta\wedge\iota_Z\gamma$；由交替多线性定义即可验证，应用于二形式的外积幂得
 $$
 \iota_Z\bigl((d\lambda)^n\bigr)=n\,\lambda\wedge (d\lambda)^{n-1}.
 $$
-左边是全空间体积形式与横向量的收缩，限制到壳处处非零。因此 $\alpha\wedge(d\alpha)^{n-1}$ 非零，$\alpha$ 是一个**接触形式**。对接触形式，Reeb 场定义为同时满足 $\alpha(R)=1$、$\iota_Rd\alpha=0$ 的场；它唯一，因为 $d\alpha$ 限制到 $\ker\alpha$ 非退化，这也可从上述顶次形式非零读出。
+左边是全空间体积形式与横向量的收缩，限制到壳处处非零。因此 $\alpha\wedge(d\alpha)^{n-1}$ 非零，$\alpha$ 是一个**接触形式**。对接触形式，Reeb 场定义为同时满足 $\alpha(R)=1$、$\iota_Rd\alpha=0$ 的场。由顶次形式非零可知 $\alpha$ 非零且 $d\alpha|_{\ker\alpha}$ 为非退化二形式。局部取 $S$ 使 $\alpha(S)=1$，在 $\ker\alpha$ 中唯一求解 $U$，使 $d\alpha(U,W)=-d\alpha(S,W)$ 对每个 $W\in\ker\alpha$ 成立。则 $R=S+U$ 满足 $\alpha(R)=1$，其与任意 $W\in\ker\alpha$ 的 $d\alpha$ 配对为零，与自身配对亦为零，故与所有向量配对为零。非退化性给唯一性，光滑线性系统的逆矩阵保证局部解光滑，唯一性使各局部解粘合。
 
 **命题 20.2（单位速度与 Reeb 场）。** $X_H$ 在 $\Sigma$ 上是 $\alpha$ 的 Reeb 场；它的流保持 $\alpha$ 和密度
 $$
@@ -48,7 +48,7 @@ d\mu=\frac{1}{(n-1)!}\left|\alpha\wedge(d\alpha)^{n-1}\right|.
 \tag{20.1}
 $$
 
-**证明。** $X_H$ 保持 $H$，所以切于 $\Sigma$。壳上 $\alpha(X_H)=p_i g^{ij}p_j=1$；而 $\iota_{X_H}d\lambda=-dH$ 在壳的切向量上为零。由 Reeb 场的唯一性得第一句。Cartan 公式给 $\mathcal L_{X_H}\alpha=d(\alpha(X_H))+\iota_{X_H}d\alpha=0$，故流还保持 $d\alpha$ 与 (20.1)。绝对值把顶次形式看成密度，不要求先给基流形选一个全局取向。若 $M$ 紧且无边界，则 $\Sigma$ 紧，这个光滑场的流对所有时间有定义；一般流形上结论适用于流存在的时段。
+**证明。** $X_H$ 保持 $H$，所以切于 $\Sigma$。壳上 $\alpha(X_H)=p_i g^{ij}p_j=1$；而 $\iota_{X_H}d\lambda=-dH$ 在壳的切向量上为零。由 Reeb 场的唯一性得第一句。由微分形式的标准 Cartan 公式 $\mathcal L_X\beta=d(\iota_X\beta)+\iota_X d\beta$（$\mathcal L_X\beta$ 为沿流拉回形式的瞬时导数），这里 $\mathcal L_{X_H}\alpha=d(\alpha(X_H))+\iota_{X_H}d\alpha=0$。因此流保持 $\alpha$；因拉回与外微分及楔积交换，也保持 $d\alpha$ 与 (20.1)。绝对值把顶次形式看成密度，不要求先给基流形选一个全局取向。若 $M$ 紧，则通过有限个局部余切正交标架可知单位余切球丛 $\Sigma$ 紧且无边界。紧无边界流形上的光滑向量场完备：各点局部流给出邻域内的一致存在时间，有限覆盖给出全空间统一的正存在时长，由唯一性反复接续即可延拓至任意正负时间；因此这个场的流对所有时间有定义。一般流形上结论适用于流存在的时段。
 
 ## 20.3 同一个密度也可以直接按基点和方向积分
 
@@ -90,7 +90,7 @@ $$
 
 <div data-mb-exercise="ch20-ex04">
 
-**练习 20.4。** 对机械能 $H(x,p)=\frac12|p|_g^2+V(x)$，取能量 $E>\sup_M V$。证明这个能量壳上的 $\lambda$ 仍给接触形式，求其 Reeb 场与 $X_H$ 的比例。解释为什么两者走同一条相线，却通常不按相同的时间走。
+**练习 20.4。** 设势能 $V$ 为 $M$ 上的光滑实函数。对机械能 $H(x,p)=\frac12|p|_g^2+V(x)$，取实数能量 $E>\sup_M V$。证明这个能量壳上的 $\lambda$ 仍给接触形式，求其 Reeb 场与 $X_H$ 的比例。解释为什么两者走同一条相线，却通常不按相同的时间走。
 
 </div>
 
