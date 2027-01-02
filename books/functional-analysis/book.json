@@ -376,32 +376,32 @@
     {
       "id": "frechet-spaces-and-uniform-boundedness-by-seminorms",
       "file": "73_frechet_spaces_and_uniform_boundedness_by_seminorms.md",
-      "title": "第七十三章　Fréchet 空间：同时控制所有阶导数，不必硬凑一个范数"
+      "title": "第七十三章　Fréchet 空间与一致有界原理"
     },
     {
       "id": "frechet-open-mapping-and-closed-graph",
       "file": "74_frechet_open_mapping_and_closed_graph.md",
-      "title": "第七十四章　Fréchet 空间的开映射与闭图像：用一串小修正代替一个范数球"
+      "title": "第七十四章　Fréchet 空间的开映射定理与闭图像定理"
     },
     {
       "id": "distributions-test-functions-and-jump-derivatives",
       "file": "75_distributions_test_functions_and_jump_derivatives.md",
-      "title": "第七十五章　分布与测试函数：阶跃的导数为什么还有一点质量"
+      "title": "第七十五章　分布、分布导数与跳跃公式"
     },
     {
       "id": "distribution-mollification-and-point-support",
       "file": "76_distribution_mollification_and_point_support.md",
-      "title": "第七十六章　把分布磨成光滑函数，以及一个点究竟能装下几阶奇性"
+      "title": "第七十六章　分布的卷积正则化与点支撑结构"
     },
     {
       "id": "schwartz-space-and-tempered-fourier-transform",
       "file": "77_schwartz_space_and_tempered_fourier_transform.md",
-      "title": "第七十七章　缓增分布的 Fourier 变换：不能逐点积分时，让测试函数先变换"
+      "title": "第七十七章　Schwartz 空间、缓增分布及 Fourier 变换"
     },
     {
       "id": "tempered-fundamental-solutions-and-fourier-multipliers",
       "file": "78_tempered_fundamental_solutions_and_fourier_multipliers.md",
-      "title": "第七十八章　用基本解响应一个点源，再用 Fourier 乘子确认唯一性"
+      "title": "第七十八章　常系数微分算子的基本解与 Fourier 乘子"
     },
     {
       "id": "continuous-homogeneous-sections-of-banach-quotients",

@@ -1,4 +1,4 @@
-# 第七十七章　缓增分布的 Fourier 变换：不能逐点积分时，让测试函数先变换
+# 第七十七章　Schwartz 空间、缓增分布及 Fourier 变换
 
 普通 Fourier 积分仅适用于满足相应可积性条件的函数。为将变换推广至分布，需要选取在 Fourier 变换下保持不变的测试函数空间。本章构造 Schwartz 空间及其连续线性对偶，定义缓增分布的 Fourier 变换，并建立导数和坐标乘法的变换公式。
 
@@ -14,7 +14,7 @@ $$
 
 $\mathcal S'(\mathbb R)$ 为 $\mathcal S(\mathbb R)$ 的连续线性对偶，其元素称为 **缓增分布**。连续性等价于存在整数 $m\ge0$ 与 $C<\infty$，使 $|T(\varphi)|\le C P_m(\varphi)$。点质量及其各阶导数显然满足该条件；对于局部可积且在无穷远处至多多项式增长的 $f$，将配对积分分为紧区间和尾部，并在尾部使用足够高次的权重，可得相应半范数界。任一缓增分布限制到 $\mathcal D$ 即为通常分布，因为在固定紧支撑上 Schwartz 半范数由相应导数上确界控制。反之通常分布未必能延拓到 $\mathcal S'$，例如习题 77.5 中的指数增长函数。若延拓存在则唯一：取 $\chi\in C_c^\infty$ 在 $[-1,1]$ 上为一，令 $\chi_R(x)=\chi(x/R)$；由 Leibniz 公式及 $\varphi$ 的快速衰减性知 $\chi_R\varphi\to\varphi$ 于全部 Schwartz 半范数（误差仅在 $|x|\ge R$，截断导数为 $O(R^{-r})$）。故 $\mathcal D$ 在 $\mathcal S$ 中稠密。
 
-## 77.2 Fourier 变换保留测试空间
+## 77.2 Fourier 变换下的 Schwartz 空间及其对偶
 
 本章采用下列 Fourier 变换约定：
 $$
@@ -53,7 +53,7 @@ $$
 $$
 而 $x\widehat\varphi=-i\widehat{\varphi'}$，所以 $\widehat{xT}(\varphi)=-i\widehat T(\varphi')$，即得第二式。对点质量，计算 $\widehat\varphi(a)=\int e^{-ia\xi}\varphi(\xi)d\xi$。再由测试函数的反演公式，$\int\widehat\varphi(x)dx=2\pi\varphi(0)$，得到常数的变换。
 
-## 77.3 操作的边界
+## 77.3 Schwartz 乘子与分布收敛
 
 若 $g\in C^\infty(\mathbb R)$，且对任意 $r\ge0$ 存在常数 $C_r,N_r$ 使 $|g^{(r)}(x)|\le C_r(1+|x|)^{N_r}$，由 Leibniz 公式可得 $p_{j,k}(g\varphi)\le\sum_{r=0}^k\binom kr C_rp_{j+N_r,k-r}(\varphi)$（可取 $N_r$ 为非负整数），故乘法是 $\mathcal S$ 上的连续操作，进而可按线性配对定义缓增分布乘以 $g$。求导亦为连续操作，故含多项式系数的微分算子保持 $\mathcal S$。任意光滑函数未必为此类乘子，例如 $e^{x^2}e^{-x^2}=1\notin\mathcal S$。缓增分布收敛蕴涵通常分布收敛而逆向不成立：例如 $T_n=e^{n^2}\delta_n$ 在每个固定紧支撑测试函数上最终为零，但对 Schwartz 函数 $\varphi(x)=e^{-x^2}$ 恒有 $T_n(\varphi)=1$。
 
