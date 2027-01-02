@@ -26,9 +26,9 @@ $$
 $$
 [第九章](09_rouche_and_zero_counting.md)定理 9.5 给出相同的零点数，也排除了边界零点。若 $w\ne b$，任何一个解都不是 $a$，因此其导数 $f'(z)$ 非零，都是单根。证毕。
 
-**推论 10.2（开映射定理）。** 非恒定全纯函数 $f:\Omega\to\mathbb C$ 将每个开子集 $U\subseteq\Omega$ 映为开集。
+**推论 10.2（开映射定理）。** 设 $\Omega$ 为域。非恒定全纯函数 $f:\Omega\to\mathbb C$ 将每个开子集 $U\subseteq\Omega$ 映为开集。若 $\Omega$ 只是开集，则须改为要求 $f$ 在每个连通分支上都不恒定。
 
-**证明。** 任取 $b\in f(U)$，选择 $a\in U$ 满足 $f(a)=b$。命题 10.1 的半径可取得使 $\overline{D(a,r)}\subset U$，于是 $D(b,\eta)\subset f(D(a,r))\subset f(U)$。每个像点都是内点，故 $f(U)$ 开；$U=\varnothing$ 时结论也成立。
+**证明。** 任取 $b\in f(U)$，选择 $a\in U$ 满足 $f(a)=b$。命题 10.1 的半径可取得使 $\overline{D(a,r)}\subset U$，于是 $D(b,\eta)\subset f(D(a,r))\subset f(U)$。每个像点都是内点，故 $f(U)$ 开；$U=\varnothing$ 时结论也成立。一般开集的连通分支是开域，逐分支应用此结论后取并集即可；若某个分支上函数恒定，则该分支的像是单点而不是开集。
 
 **推论 10.3（全纯局部逆）。** 在命题 10.1 的条件下，$f$ 在 $a$ 的一个开邻域上单射，当且仅当 $f'(a)\ne0$。在后一情形，可以取 $a$ 与 $b=f(a)$ 的开邻域 $U,V$，使 $f:U\to V$ 双射，其逆 $g:V\to U$ 全纯，且
 $$

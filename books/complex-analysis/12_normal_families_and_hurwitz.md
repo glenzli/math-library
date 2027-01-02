@@ -16,7 +16,7 @@ $$
 
 **定理 12.2（全纯函数的局部一致极限）。** 设 $f_n$ 在开集 $U$ 上全纯，并在 $U$ 上局部一致收敛于 $f$。则 $f$ 在 $U$ 上全纯；对每个整数 $k\ge 1$，$f_n^{(k)}$ 局部一致收敛于 $f^{(k)}$。
 
-**证明。** 任取 $a\in U$ 及 $r>0$ 使 $\overline{D(a,r)}\subset U$，记其正向圆周为 $C(a,r)$。由[第三章](03_primitives_and_cauchy_formula.md)的 Cauchy 积分公式，对每个 $z\in D(a,r)$，
+**证明。** 由局部一致收敛，$f$ 在每个包含于 $U$ 的小闭圆盘上是连续函数的一致极限，所以 $f$ 在 $U$ 内连续。任取 $a\in U$ 及 $r>0$ 使 $\overline{D(a,r)}\subset U$，记其正向圆周为 $C(a,r)$。由[第三章](03_primitives_and_cauchy_formula.md)的 Cauchy 积分公式，对每个 $z\in D(a,r)$，
 $$
 f_n(z)=\frac{1}{2\pi i}\int_{C(a,r)}\frac{f_n(\zeta)}{\zeta-z}\,d\zeta.
 $$
