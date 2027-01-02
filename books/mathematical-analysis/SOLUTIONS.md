@@ -5430,14 +5430,14 @@ $$
 
 <div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
 
-定义 $d\mathbb P_t=e^{-tX}d\mathbb P/L(t)$，其中 $L(t)=e^{-\psi(t)}>0$。任取 $t_0>0$，当 $t$ 位于小邻域 $[t_0/2,3t_0/2]$ 时，$X^me^{-tX}$ 可由有界函数 $X^me^{-t_0X/2}$ 控制。因此 $L'(t)=-\mathbb E[Xe^{-tX}]$、$L''(t)=\mathbb E[X^2e^{-tX}]$ 合法，即便原分布的均值或二阶矩无限也无妨。于是
+定义 $d\mathbb P_t=e^{-tX}d\mathbb P/L(t)$，其中 $L(t)=e^{-\psi(t)}>0$。任取 $t_0>0$，当 $t$ 位于小邻域 $[t_0/2,3t_0/2]$ 时，$X^me^{-tX}$ 可由有界函数 $X^me^{-t_0X/2}$ 控制。因此 $L'(t)=-\mathbb E[Xe^{-tX}]$、$L''(t)=\mathbb E[X^2e^{-tX}]$ 成立，即使原分布的均值或二阶矩为无穷。于是
 
 $$
 m_t=-L'(t)/L(t)=\psi'(t),\qquad
 v_t=L''(t)/L(t)-(L'(t)/L(t))^2=-\psi''(t).
 $$
 
-指数倾斜下的所有整数阶矩实际上均有限，这是指数因子带来的截尾效果。
+指数倾斜下的所有整数阶矩均有限，这是指数因子控制尾部的结果。
 
 </div>
 
@@ -5450,7 +5450,7 @@ m_t=\alpha t^{\alpha-1},\quad v_t=\alpha(1-\alpha)t^{\alpha-2},
 \quad \frac{v_t}{m_t^2}=\frac{1-\alpha}{\alpha t^\alpha}\to0.
 $$
 
-故对任意 $\delta>0$，Chebyshev 给 $\mathbb P_t(|X/m_t-1|\ge\delta)\le (1-\alpha)/(\delta^2\alpha t^\alpha)\to0$。对固定 $x>0$，Chernoff 指数 $tx-t^\alpha$ 的导数为 $x-\alpha t^{\alpha-1}$，严格递增，根为 $t_x=(\alpha/x)^{1/(1-\alpha)}$，确为唯一最小点。代入指数为 $-(1-\alpha)t_x^\alpha$，所以 Chernoff 的对数常数恰为 $(1-\alpha)\alpha^{\alpha/(1-\alpha)}$。本章的还原测度下界证明它是精确对数渐近常数。
+故对任意 $\delta>0$，由 Chebyshev 不等式得 $\mathbb P_t(|X/m_t-1|\ge\delta)\le (1-\alpha)/(\delta^2\alpha t^\alpha)\to0$。对固定 $x>0$，Chernoff 指数 $tx-t^\alpha$ 的导数为 $x-\alpha t^{\alpha-1}$，严格递增，根为 $t_x=(\alpha/x)^{1/(1-\alpha)}$，为唯一最小点。代入指数为 $-(1-\alpha)t_x^\alpha$，所以 Chernoff 的对数常数等于 $(1-\alpha)\alpha^{\alpha/(1-\alpha)}$。本章通过逆测度变换得到的下界说明它亦为精确对数渐近常数。
 
 </div>
 
@@ -5463,7 +5463,7 @@ $$
 \frac{\psi'(b_+t_x)}x\to b_+^{\alpha-1}<c.
 $$
 
-因此充分小 $x$ 时 $\psi'(b_-t_x)>cx>\psi'(b_+t_x)$。用单调逆函数得到 $b_-<t_{cx}/t_x<b_+$，任意逼近 $b$，故 $t_{cx}/t_x\to b$。再用 $\psi$ 单调增加与正则变化，
+因此充分小 $x$ 时 $\psi'(b_-t_x)>cx>\psi'(b_+t_x)$。由逆函数的单调性得到 $b_-<t_{cx}/t_x<b_+$，使夹逼常数趋于 $b$，故 $t_{cx}/t_x\to b$。再用 $\psi$ 单调增加与正则变化，
 
 $$
 b_-^\alpha\le\liminf_{x\downarrow0}\frac{\psi(t_{cx})}{\psi(t_x)}
@@ -5482,14 +5482,14 @@ $$
 (1+\delta)m_u=(1+\epsilon/2)(1-\epsilon)x=(1-\epsilon/2-\epsilon^2/2)x<x.
 $$
 
-因此 $E_x=[(1-\delta)m_u,(1+\delta)m_u]$ 对应的随机事件包含于 $\{X\le x\}$。两概率严格等价，Radon–Nikodym 逆密度为 $d\mathbb P/d\mathbb P_u=e^{uX-\psi(u)}$。在 $E_x$ 上 $X\ge(1-\delta)m_u$，于是
+因此 $E_x=[(1-\delta)m_u,(1+\delta)m_u]$ 对应的随机事件包含于 $\{X\le x\}$。两个概率测度等价，逆 Radon–Nikodym 导数为 $d\mathbb P/d\mathbb P_u=e^{uX-\psi(u)}$。在 $E_x$ 上 $X\ge(1-\delta)m_u$，于是
 
 $$
 \mathbb P(X\le x)\ge\int_{E_x}e^{uX-\psi(u)}d\mathbb P_u
 \ge e^{u(1-\delta)m_u-\psi(u)}\mathbb P_u(E_x).
 $$
 
-且 $\mathbb P_u(E_x)\to1$。若直接令倾斜均值为 $x$，由相对集中仅得 $X$ 位于 $[(1-\delta)x,(1+\delta)x]$ 的概率趋一，这个区间的一部分在阈值以上，不能据此保证 $X\le x$ 的倾斜概率具有可用下界。因此需先留正的相对余量。
+且 $\mathbb P_u(E_x)\to1$。若直接令倾斜均值为 $x$，由相对集中仅得 $X$ 位于 $[(1-\delta)x,(1+\delta)x]$ 的概率趋一，这个区间的一部分在阈值以上，不能据此保证 $X\le x$ 的倾斜概率具有可用下界。因此需先保留正的相对余量。
 
 </div>
 
@@ -5501,7 +5501,7 @@ $$
 -\log\mathbb P(X\le x)\sim(1-2/3)12x^{-2}=4x^{-2}.
 $$
 
-若只保留纯稳定高阶项 $\psi_0(t)=3t^{2/3}$，通式常数为 $(1/3)3^3(2/3)^2=4$，指数为 $(2/3)/(1/3)=2$。二者对数首项完全相同；低阶项是否影响前因子或次级指数不由此式决定。
+若只保留稳定指数的主项 $\psi_0(t)=3t^{2/3}$，一般公式中的常数为 $(1/3)3^3(2/3)^2=4$，指数为 $(2/3)/(1/3)=2$。二者对数首项完全相同；低阶项是否影响前因子或次级指数不由此式决定。
 
 </div>
 
@@ -5509,13 +5509,13 @@ $$
 
 <div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
 
-主支平方根的实部非负。写 $\sqrt{1-iv}=A+iB$，则 $A^2-B^2=1$，$A^2+B^2=\sqrt{1+v^2}$，故
+主值平方根的实部非负。写 $\sqrt{1-iv}=A+iB$，则 $A^2-B^2=1$，$A^2+B^2=\sqrt{1+v^2}$，故
 
 $$
 H(v)=\sqrt{\frac{\sqrt{1+v^2}+1}2}-1.
 $$
 
-用 $\sqrt{1+v^2}=1+v^2/2+O(v^4)$ 再开一次平方根，得 $H(v)=v^2/8+O(v^4)$，所以第一极限为 $1/8$。另将根式内部除以 $|v|$，得 $H(v)/|v|^{1/2}\to1/\sqrt2$，恰为 $\cos(\pi/4)$。
+用 $\sqrt{1+v^2}=1+v^2/2+O(v^4)$ 对外层平方根再作 Taylor 展开，得 $H(v)=v^2/8+O(v^4)$，所以第一极限为 $1/8$。另将根式内部除以 $|v|$，得 $H(v)/|v|^{1/2}\to1/\sqrt2$，等于 $\cos(\pi/4)$。
 
 </div>
 <div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
@@ -5540,19 +5540,19 @@ $$
 </div>
 <div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
 
-第92.2节的统一上界与 Gaussian 特征函数都在乘任意固定幂 $|u|^k$ 后可积，因此 Fourier 反演可逐次积分下微分。对任意 $y$，
+第92.2节的一致上界与 Gaussian 特征函数都在乘任意固定幂 $|u|^k$ 后可积，因此 Fourier 反演可在积分号下逐阶求导。对任意 $y$，
 
 $$
 p_t^{(k)}(y)-\varphi^{(k)}(y)=\frac1{2\pi}
 \int_{\mathbb R}(-iu)^k e^{-iuy}(\chi_t(u)-e^{-u^2/2})du .
 $$
 
-绝对值不超过右端积分去掉振荡因子后的绝对积分，与 $y$ 无关。该积分由逐点收敛及加权的统一可积支配趋于零，故结论成立。逐点特征函数收敛不能自动控制无穷频率的质量，甚至不能保证特征函数可积；此处关键信息正是第92.2节的全频估计。
+绝对值不超过去掉振荡因子后的绝对值积分乘以 $1/(2\pi)$，与 $y$ 无关。该积分由逐点收敛及加权的统一可积支配趋于零，故结论成立。逐点特征函数收敛不能自动控制无穷频率的质量，甚至不能保证特征函数可积；此处关键条件为第92.2节的全频估计。
 
 </div>
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
 
-此时 $t_x=(3x)^{-3/2}$，$I=(2/3)(3x)^{-1/2}$，$\sigma_t=\sqrt2\,t^{-5/6}/3$。代入第92.4节：
+此时 $t_x=(3x)^{-3/2}$，$I=(2/3)(3x)^{-1/2}$，$\sigma_t=\sqrt2\,t^{-5/6}/3$。代入第92.4节的公式：
 
 $$
 f_{1/3}(x)\sim\frac3{2\sqrt\pi}(3x)^{-5/4}
@@ -5561,7 +5561,7 @@ f_{1/3}(x)\sim\frac3{2\sqrt\pi}(3x)^{-5/4}
 \exp[-\tfrac2{3\sqrt3}x^{-1/2}].
 $$
 
-这同时确定了幂次、常数和指数，不能把对数等价单独当作这个乘法等价。
+这同时确定了幂次、常数和指数，仅有对数渐近不足以推出该乘法等价。
 
 </div>
 <div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
@@ -5573,7 +5573,7 @@ f(x)=\frac1{16}\frac{e^{-1/(4(x/16))}}{2\sqrt\pi(x/16)^{3/2}}
 =\frac2{\sqrt\pi x^{3/2}}e^{-4/x}.
 $$
 
-比例鞍点为 $t_x=(2/x)^2=4/x^2$，指数 $a(1-\alpha)t_x^\alpha=2\sqrt{t_x}=4/x$，分母常数 $\sqrt{2\pi a\alpha(1-\alpha)}=\sqrt{2\pi}$。幂次 $t_x^{3/4}=2^{3/2}x^{-3/2}$，除分母即 $2x^{-3/2}/\sqrt\pi$。对应首项在这个特殊情形恰好为精确密度。
+比例鞍点为 $t_x=(2/x)^2=4/x^2$，指数 $a(1-\alpha)t_x^\alpha=2\sqrt{t_x}=4/x$，分母常数 $\sqrt{2\pi a\alpha(1-\alpha)}=\sqrt{2\pi}$。幂次 $t_x^{3/4}=2^{3/2}x^{-3/2}$，除分母即 $2x^{-3/2}/\sqrt\pi$。此特殊情形的渐近首项即为精确密度。
 
 </div>
 
@@ -5588,7 +5588,7 @@ F(x)\sim\frac3{2\sqrt\pi}(3x)^{1/4}
 \exp[-\tfrac23(3x)^{-1/2}].
 $$
 
-第92章第4题的密度渐近与此式指数及前因子常数相同，分式取比得到 $f_{1/3}(x)/F(x)\sim (3x)^{-5/4-1/4}=(3x)^{-3/2}=t_x$。
+第92章第4题的密度渐近与此式指数及前因子常数相同，取密度与分布函数之比得到 $f_{1/3}(x)/F(x)\sim (3x)^{-5/4-1/4}=(3x)^{-3/2}=t_x$。
 
 </div>
 <div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
@@ -5601,19 +5601,19 @@ $$
 \longrightarrow0.
 $$
 
-最后由 $A_t(0)\to\varphi(0)>0$，分母可统一下界；结合 $e^w\le e^M$，得 $\sup_{|w|\le M}|A_t(w)/A_t(0)-e^w|\to0$，即所求。
+最后由 $A_t(0)\to\varphi(0)>0$，分母可统一下界；结合 $e^w\le e^M$，得 $\sup_{|w|\le M}|A_t(w)/A_t(0)-e^w|\to0$，即得结论。
 
 </div>
 <div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
 
-在条件概率下设 $V_x=t_x(x-X)$。其前三阶原点矩依次趋于 $1,2,6$，故方差趋于 $2-1=1$，第三中心矩趋于 $6-3\cdot2\cdot1+2\cdot1^3=2$。将尺度还原，得到
+在条件概率下设 $V_x=t_x(x-X)$。其前3阶原点矩分别趋于 $1,2,6$，故方差趋于 $2-1=1$，第三中心矩趋于 $6-3\cdot2\cdot1+2\cdot1^3=2$。还原尺度，得到
 
 $$
 \mathbb E[x-X\mid X\le x]\sim t_x^{-1},\quad
 \operatorname{Var}(x-X\mid X\le x)\sim t_x^{-2},
 $$
 
-第三中心矩等价于 $2t_x^{-3}$。如果改问 $X$ 自身的第三中心矩，则由于 $X=x-(x-X)$，其符号为负，等价于 $-2t_x^{-3}$。
+第三中心矩渐近于 $2t_x^{-3}$。若考虑 $X$ 自身的第三中心矩，则由于 $X=x-(x-X)$，其符号为负，渐近于 $-2t_x^{-3}$。
 
 </div>
 <div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
@@ -5631,7 +5631,7 @@ $$
 \frac{F(x)}{2\sqrt{x/\pi}e^{-1/(4x)}}\le1.
 $$
 
-故相对误差的绝对值至多为 $2x/(1+2x)\le 2x$。这不是仅从对数 Tauber 等价得到的结论，而是使用显式 Gaussian 尾积分的更强证据。
+故相对误差的绝对值至多为 $2x/(1+2x)\le 2x$。该相对误差估计依赖显式的高斯尾积分，而非仅由对数渐近关系推出。
 
 </div>
 <div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
@@ -5642,7 +5642,7 @@ $$
 \frac{t_1}{t_a}=a^{(1/\alpha-1)/(1-\alpha)}=a^{1/\alpha}.
 $$
 
-在同一缩放耦合下，事件 $X_a\le x$ 就是 $X_1\le y$，且 $t_a(x-X_a)=a^{1/\alpha}t_a(y-X_1)=t_1(y-X_1)$。故相应条件标准化短缺量不仅在极限相同，对每个 $x>0$ 已经同分布（只要条件事件概率正；充分小的 $x$ 由渐近保证）。
+在由确定性缩放给出的耦合下，事件 $X_a\le x$ 就是 $X_1\le y$，且 $t_a(x-X_a)=a^{1/\alpha}t_a(y-X_1)=t_1(y-X_1)$。故相应条件标准化短缺量对每个 $x>0$ 均同分布，而非仅在极限中同分布（只要条件事件概率正；充分小的 $x$ 由渐近保证）。
 
 </div>
 
@@ -5650,14 +5650,14 @@ $$
 
 <div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
 
-以 $v=u\varepsilon/\sqrt A$，由 $\alpha(\alpha-1)=-A$，$\alpha(\alpha-1)(\alpha-2)=A(2-\alpha)$，以及四阶下降阶乘为 $-A(2-\alpha)(3-\alpha)$，有
+以 $v=u\varepsilon/\sqrt A$，由 $\alpha(\alpha-1)=-A$，$\alpha(\alpha-1)(\alpha-2)=A(2-\alpha)$，以及四项下降乘积为 $-A(2-\alpha)(3-\alpha)$，有
 
 $$
 (1-iv)^\alpha=1-i\alpha v+\tfrac A2v^2
 +\tfrac{iA(2-\alpha)}6v^3-\tfrac{A(2-\alpha)(3-\alpha)}{24}v^4+O_\alpha(|v|^5).
 $$
 
-代入 $t^\alpha[1-(1-iv)^\alpha]-iu m_t/\sigma_t$。线性项 $it^\alpha\alpha v$ 等于 $iu m_t/\sigma_t$，故消去。由于 $t^\alpha=\varepsilon^{-2}$，后续项分别为 $-u^2/2$、$-i(2-\alpha)u^3\varepsilon/(6\sqrt A)$ 和 $(2-\alpha)(3-\alpha)u^4\varepsilon^2/(24A)$。余项乘 $t^\alpha$ 后为 $O_\alpha(|u|^5\varepsilon^3)$。
+代入 $t^\alpha[1-(1-iv)^\alpha]-iu m_t/\sigma_t$。线性项 $it^\alpha\alpha v$ 等于 $iu m_t/\sigma_t$，故线性项抵消。由于 $t^\alpha=\varepsilon^{-2}$，其余各阶项分别为 $-u^2/2$、$-i(2-\alpha)u^3\varepsilon/(6\sqrt A)$ 和 $(2-\alpha)(3-\alpha)u^4\varepsilon^2/(24A)$。余项乘 $t^\alpha$ 后为 $O_\alpha(|u|^5\varepsilon^3)$。
 
 </div>
 <div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
@@ -5669,12 +5669,12 @@ $$
 \le |R|+\tfrac12|z^2-a_1^2|+C|z|^3 .
 $$
 
-二次差由 $2|a_1||a_2+R|+|a_2+R|^2$ 控制，各项均至少含 $\varepsilon^3$ 且 $u$ 幂至多10。三次项用 $(x+y+w)^3\le9(x^3+y^3+w^3)$，至多为常数倍 $\varepsilon^3(|u|^9+|u|^{12}+|u|^{15})$（$\varepsilon\le1$）。因此总余项不超过 $C\varepsilon^3(1+|u|^{15})$，乘原 Gaussian 因子即得结论。
+二次差由 $2|a_1||a_2+R|+|a_2+R|^2$ 控制，各项均至少含 $\varepsilon^3$ 且 $u$ 幂至多10。三次项由 $(x+y+w)^3\le9(x^3+y^3+w^3)$，至多为常数倍 $\varepsilon^3(|u|^9+|u|^{12}+|u|^{15})$（$\varepsilon\le1$）。因此总余项至多为 $C\varepsilon^3(1+|u|^{15})$，乘高斯因子即得结论。
 
 </div>
 <div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
 
-当 $|u|>R_\varepsilon=\varepsilon^{-1/10}\ge1$，主控变为 $e^{-c|u|^\alpha}$。对给定 $k$，
+当 $|u|>R_\varepsilon=\varepsilon^{-1/10}\ge1$，控制函数化为 $e^{-c|u|^\alpha}$。对给定 $k$，
 
 $$
 \int_{|u|>R_\varepsilon}|u|^ke^{-c|u|^\alpha}du
@@ -5682,7 +5682,7 @@ $$
 \int_\mathbb R |u|^ke^{-c|u|^\alpha/2}du.
 $$
 
-右端积分有限（例如以 $w=|u|^\alpha$ 代换成 Gamma 积分）。且 $e^{-c\varepsilon^{-\alpha/10}/2}/\varepsilon^M\to0$，因为其对数 $-c\varepsilon^{-\alpha/10}/2-M\log\varepsilon\to-\infty$。故为 $o(\varepsilon^M)$。近似特征函数的尾部由 Gaussian 乘固定多项式主控，衰减更快，完全类似。
+右端的积分因子有限（例如以 $w=|u|^\alpha$ 代换成 Gamma 积分）。且 $e^{-c\varepsilon^{-\alpha/10}/2}/\varepsilon^M\to0$，因为其对数 $-c\varepsilon^{-\alpha/10}/2-M\log\varepsilon\to-\infty$。故为 $o(\varepsilon^M)$。近似函数的尾部由高斯函数乘以固定多项式控制，同理可证相应积分超越任意固定幂次衰减。
 
 </div>
 <div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
@@ -5693,18 +5693,18 @@ $$
 C_{1/3}=\frac{(5/3)(-1/3)}{24(2/9)}=-5/48.
 $$
 
-$\alpha=2/3$ 亦有 $A=2/9$，故 $C_{2/3}=(4/3)(1/3)/(24(2/9))=1/12$。负值表示密度相对于鞍点首项稍小（对充分小的 $x$，因为较高阶余项相对首个非零修正趋零）；正值则表示稍大。这不是原密度本身的符号，两者原密度均严格非负。
+$\alpha=2/3$ 亦有 $A=2/9$，故 $C_{2/3}=(4/3)(1/3)/(24(2/9))=1/12$。负值表示密度相对于鞍点首项小于（对充分小的 $x$，因为较高阶余项相对首个非零修正趋零）；正值则表示大于。修正系数的符号不表示密度本身的符号，两种密度均非负。
 
 </div>
 <div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
 
-$\varphi'(0)=0$，两个偶阶修正 $H_4\varphi$ 和 $H_6\varphi$ 均为偶函数，导数在零为零。第一奇阶修正满足 $H_3(0)=0,H_3'(0)=-3$，故
+$\varphi'(0)=0$，两个偶次多项式修正 $H_4\varphi$ 和 $H_6\varphi$ 均为偶函数，导数在零为零。第一奇阶修正满足 $H_3(0)=0,H_3'(0)=-3$，故
 
 $$
 \frac d{dy}(bH_3(y)\varphi(y))\big|_{y=0}=-3b\varphi(0).
 $$
 
-第94.3节的导数一致余项给所需结论。奇函数的值在零为零，但其一阶导数可以非零，故密度值的 $\varepsilon$ 阶修正消失和密度斜率的 $\varepsilon$ 阶修正同时成立。
+第94.3节的导数一致余项给出所需结论。奇函数在零点取零值，但其一阶导数可以非零，故密度值的 $\varepsilon$ 阶修正消失和密度斜率的 $\varepsilon$ 阶修正同时成立。
 
 </div>
 
@@ -5712,19 +5712,19 @@ $$
 
 <div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
 
-将 $y=-v\varepsilon/\sqrt A$ 代入。因为 Gaussian 函数及其多项式乘积的导数全局有界，Taylor 定理给
+将 $y=-v\varepsilon/\sqrt A$ 代入。因为 高斯函数及其多项式乘积的导数全局有界，Taylor 定理给
 
 $$
 \varphi(y)/\varphi(0)=1-y^2/2+O(|y|^3),\quad
 H_3(y)\varphi(y)/\varphi(0)=-3y+O(y^2).
 $$
 
-二阶修正函数 $\left(cH_4+b^2H_6/2\right)\varphi/\varphi(0)$ 在零等于 $C_\alpha$，与零点的差为 $O(|y|)$。整理后得到 $1+\varepsilon^2(C_\alpha+3bv/\sqrt A-v^2/(2A))+O_\alpha(\varepsilon^3(1+v^3))$，其中 $1+v+v^2+v^3$ 可由常数倍 $1+v^3$ 控制。最后第94章的全局余项仍为 $O(\varepsilon^3)$。乘 $e^{-v}$ 后 $\int_0^\infty(1+v^3)e^{-v}dv=7$，故总误差为 $O_\alpha(\varepsilon^3)$。
+二阶修正函数 $\left(cH_4+b^2H_6/2\right)\varphi/\varphi(0)$ 在零点取值为 $C_\alpha$，与零点的差为 $O(|y|)$。整理后得到 $1+\varepsilon^2(C_\alpha+3bv/\sqrt A-v^2/(2A))+O_\alpha(\varepsilon^3(1+v^3))$，其中 $1+v+v^2+v^3$ 可由常数倍 $1+v^3$ 控制。此外，第94章的全局余项仍为 $O(\varepsilon^3)$。乘 $e^{-v}$ 后 $\int_0^\infty(1+v^3)e^{-v}dv=7$，故总误差为 $O_\alpha(\varepsilon^3)$。
 
 </div>
 <div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
 
-由上一章第4题 $C_{1/3}=-5/48$。反向危险率的修正系数是 $1/[2(1-1/3)]=3/4$。分布函数修正 $D_{1/3}=C_{1/3}-3/4=-41/48$。因此 CDF 相对首项的第一个非零修正为 $-(41/48)t_x^{-1/3}$，而反向危险率相对于 $t_x$ 的同阶修正为 $+(3/4)t_x^{-1/3}$。
+由习题 94.4 $C_{1/3}=-5/48$。反向风险率的修正系数是 $1/[2(1-1/3)]=3/4$。分布函数修正 $D_{1/3}=C_{1/3}-3/4=-41/48$。因此 分布函数相对于首项的第一个非零修正为 $-(41/48)t_x^{-1/3}$，而反向风险率相对于 $t_x$ 的同阶修正为 $+(3/4)t_x^{-1/3}$。
 
 </div>
 <div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
@@ -5736,18 +5736,18 @@ J(s)=\frac{e^{-s^2}}{2s}-\frac{e^{-s^2}}{4s^3}
 +\frac34\int_s^\infty z^{-4}e^{-z^2}dz.
 $$
 
-最后积分不超过 $s^{-4}J(s)\le s^{-4}e^{-s^2}/(2s)$，故相对于首项误差为 $O(s^{-4})$。在半稳定情形 $s=1/(2\sqrt x)$，$F(x)=2J(s)/\sqrt\pi$，因而
+最后积分不超过 $s^{-4}J(s)\le s^{-4}e^{-s^2}/(2s)$，故相对于首项误差为 $O(s^{-4})$。在指数 $1/2$ 的情形 $s=1/(2\sqrt x)$，$F(x)=2J(s)/\sqrt\pi$，因而
 
 $$
 F(x)=2\sqrt{x/\pi}e^{-1/(4x)}[1-2x+O(x^2)].
 $$
 
-与本章系数相符，且在此具体情形具有更强余项。
+与本章系数相符，且在此具体情形具有更高阶的余项控制。
 
 </div>
 <div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
 
-用 $\int_0^\infty v^j e^{-v}dv=j!$。记 $q=q_\alpha$。均值积分为 $q(1-1)-(2-2)/(2A)=0$。乘 $v$ 的积分为 $q(2-1)-(6-2)/(2A)=q-2/A=-(2+\alpha)/(2A)$。乘 $v^2$ 的积分为 $q(6-2)-(24-4)/(2A)=4q-10/A=-2(3+\alpha)/A$。故第一原点矩 $1-(2+\alpha)\varepsilon^2/(2A)+O(\varepsilon^3)$，第二原点矩 $2-2(3+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。第二矩减第一矩平方得到方差 $1-(4+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。
+用 $\int_0^\infty v^j e^{-v}dv=j!$。记 $q=q_\alpha$。归一化修正项的积分为 $q(1-1)-(2-2)/(2A)=0$。乘 $v$ 的积分为 $q(2-1)-(6-2)/(2A)=q-2/A=-(2+\alpha)/(2A)$。乘 $v^2$ 的积分为 $q(6-2)-(24-4)/(2A)=4q-10/A=-2(3+\alpha)/A$。故一阶原点矩 $1-(2+\alpha)\varepsilon^2/(2A)+O(\varepsilon^3)$，二阶原点矩 $2-2(3+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。二阶原点矩减去一阶原点矩的平方，得到方差 $1-(4+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。
 
 </div>
 <div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
@@ -5760,7 +5760,7 @@ $$
 \left[1+\frac{1+2\alpha}{8A}t_x^{-\alpha}+O_\alpha(t_x^{-3\alpha/2})\right].
 $$
 
-而 $r=-1$ 时，$v^{-1}e^{-v}$ 在零附近不可积，不能使用支配积分。事实上对充分小 $x$，第94章的 $p_{t_x}(0)$ 为严格正，连续性使 $h_x(v)$ 在零附近有正下界，因此该负一阶矩实际发散。
+而 $r=-1$ 时，$v^{-1}e^{-v}$ 在零附近不可积，不能使用支配收敛定理。事实上对充分小 $x$，第94章的 $p_{t_x}(0)$ 为严格正，连续性使 $h_x(v)$ 在零附近有正下界，因此该负一阶矩本身发散。
 
 </div>
 
@@ -5770,7 +5770,7 @@ $$
 
 在 Bernstein 表示中 $\psi(t)=a+bt+\int(1-e^{-ts})d\nu(s)$，$a,b\ge0$，积分非负。因 $\psi(0+)=0$ 知 $a=0$；而 $\psi(t)/t\ge b$，指数 $\alpha<1$ 的正则变化给 $\psi(t)/t\to0$，故 $b=0$。
 
-又 $\psi(t)\to\infty$，所以 $\mathbb E e^{-tX}=e^{-\psi(t)}\to0$。当 $X\ge0$ 且 $t\to\infty$，有 $e^{-tX}\downarrow\mathbf 1_{\{X=0\}}$，由有界收敛，$\mathbb P(X=0)=0$。注意此结论并未单独证明存在密度；后者需要 Fourier 主控。
+又 $\psi(t)\to\infty$，所以 $\mathbb E e^{-tX}=e^{-\psi(t)}\to0$。当 $X\ge0$ 且 $t\to\infty$，有 $e^{-tX}\downarrow\mathbf 1_{\{X=0\}}$，由有界收敛，$\mathbb P(X=0)=0$。注意此结论并未单独证明存在密度；后者需要 Fourier 可积控制。
 
 </div>
 <div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
@@ -5784,7 +5784,7 @@ $$
 \longrightarrow\frac{a^{-\alpha}-b^{-\alpha}}{\Gamma(1-\alpha)}.
 $$
 
-因为 $0<a<b$，极限系数严格正，故对充分大 $t$ 有区间质量的统一正比例下界。严格右尾的定义 $N(s)=\nu((s,\infty))$ 保证差对应 $(a/t,b/t]$，即使存在原子也不需改写。
+因为 $0<a<b$，极限系数严格正，故对充分大 $t$ 有区间质量的统一正比例下界。采用严格右尾 $N(s)=\nu((s,\infty))$ 使差值对应于 $(a/t,b/t]$，即使存在原子也无须改变区间端点约定。
 
 </div>
 <div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
@@ -5795,13 +5795,13 @@ $$
 -\log|\chi_t(u)|\ge e^{-2}cc_0\psi(t)(v/t)^2\ge c_1u^2
 $$
 
-其中 $v/t=u/H_t$，$H_t^2\asymp\psi(t)$。当 $|v|\ge t$，选区间 $(1/|v|,2/|v|]$，则 $1-\cos(vs)\ge1-\cos1>0$、$e^{-ts}\ge e^{-2}$。用该区间质量下界得到 $-\log|\chi_t(u)|\ge c_2\psi(|v|)$。以正则变化和单调性作二进比例估计，
+其中 $v/t=u/H_t$，$H_t^2\asymp\psi(t)$。当 $|v|\ge t$，选区间 $(1/|v|,2/|v|]$，则 $1-\cos(vs)\ge1-\cos1>0$、$e^{-ts}\ge e^{-2}$。由该区间的质量下界得 $-\log|\chi_t(u)|\ge c_2\psi(|v|)$。以正则变化和单调性作二进尺度估计，
 
 $$
 \psi(|v|)\ge2^{-\alpha/2}\psi(t)(|v|/t)^{\alpha/2}.
 $$
 
-于是高频界至少 $c_3H_t^{2-\alpha/2}|u|^{\alpha/2}\ge c_3|u|^{\alpha/2}$。低高段合并完成所求。若仍固定在 $(1/t,2/t]$，对于很大的 $|v|$，$vs$ 可能跨过许多 $2\pi$ 的整倍数。尤其没有假设 Levy 测度具有密度，不能保证其中总有固定比例质量远离余弦的零阻尼点；随频率移动区间则保证相位始终落在 $[1,2]$。
+于是高频界至少 $c_3H_t^{2-\alpha/2}|u|^{\alpha/2}\ge c_3|u|^{\alpha/2}$。合并低频与高频估计即得结论。若仍仅考虑固定区间 $(1/t,2/t]$，对于很大的 $|v|$，$vs$ 可能跨过许多 $2\pi$ 的整数倍。尤其没有假设 Lévy 测度具有密度，不能仅由该区间的总质量保证其中具有统一正比例的质量远离余弦阻尼为零的位置；根据频率选取尺度区间则可保证相位绝对值始终落在 $[1,2]$。
 
 </div>
 <div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
@@ -5814,12 +5814,12 @@ $$
 =\int_\lambda^\infty g_x(v)dv.
 $$
 
-第96.4节的加权 $L^1$ 收敛特别给普通 $L^1$ 收敛，因此该积分趋于 $\int_\lambda^\infty e^{-v}dv=e^{-\lambda}$。这里使用同一个真实鞍点 $t_x$，没有重新匹配阈值 $x-\lambda/t_x$ 的鞍点。
+第96.4节的加权 $L^1$ 收敛特别给普通 $L^1$ 收敛，因此该积分趋于 $\int_\lambda^\infty e^{-v}dv=e^{-\lambda}$。这里使用同一个真实鞍点 $t_x$，无须为阈值重新选取 $x-\lambda/t_x$ 的鞍点。
 
 </div>
 <div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
 
-对每个 $0<\gamma<1$，$t^\gamma$ 是 Bernstein 函数（第88章的稳定表示），其正倍数及和仍具有 Bernstein 表示。此处 $\psi(0+)=0$，且 $\psi(t)\sim a t^\alpha$，所以具有指数 $\alpha$。鞍点满足
+对每个 $0<\gamma<1$，$t^\gamma$ 是 Bernstein 函数（第88章的幂函数的 Lévy 表示），其正倍数及和仍具有 Bernstein 表示。此处 $\psi(0+)=0$，且 $\psi(t)\sim a t^\alpha$，所以具有指数 $\alpha$。鞍点满足
 
 $$
 x=a\alpha t^{\alpha-1}+b\beta t^{\beta-1},\qquad
@@ -5832,7 +5832,7 @@ $$
 I(x)\ge I_a(x)+b t_a^\beta .
 $$
 
-右侧增加项随 $x\downarrow0$ 趋无穷。因此，即便 $I(x)\sim I_a(x)$，$e^{-I(x)}/e^{-I_a(x)}\le e^{-bt_a^\beta}\to0$，不能保持乘法等价。另一方面鞍点方程给 $x=a\alpha t_x^{\alpha-1}(1+O(t_x^{\beta-\alpha}))$，由此 $t_x/t_a\to1$，且真实方差与用主幂计算的方差之比趋一。于是并不存在由前置方差因子抵消此指数差的机制。
+右侧增加项随 $x\downarrow0$ 趋无穷。因此，即便 $I(x)\sim I_a(x)$，$e^{-I(x)}/e^{-I_a(x)}\le e^{-bt_a^\beta}\to0$，不能保持乘法等价。另一方面鞍点方程给 $x=a\alpha t_x^{\alpha-1}(1+O(t_x^{\beta-\alpha}))$，由此 $t_x/t_a\to1$，且实际方差与仅按主幂计算的方差之比趋一。因此这两个方差前因子的比值趋于一，不能抵消指数差所产生的衰减。
 
 </div>
 
