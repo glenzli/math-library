@@ -2630,7 +2630,7 @@ $$
 
 <div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
 
-**53.5 解。** 高度函数在赤道为零、半球内部为正，且 Hessian 的迹为 $\Delta u=-nu$，所以 $n$ 是 Dirichlet 特征值。单位球面的 Ricci 为 $(n-1)g$，赤道平均曲率为零，普通 Reilly 公式结合 $|\nabla^2u|^2\ge(\Delta u)^2/n$ 给任一正 Dirichlet 特征值至少为 $n$，故该函数的特征值即第一特征值。它自身 Hessian 纯迹，边界项为零，因此所有相关不等式取等。本章排除等号的条件是 $N>n$，并使用正的 $d=N-n$；这里 $d=0$，不适用该论证。
+**53.5 解。** 高度函数在赤道为零、半球内部为正，且 Hessian 的迹为 $\Delta u=-nu$，所以 $n$ 是 Dirichlet 特征值。单位球面的 Ricci 为 $(n-1)g$，赤道平均曲率为零。当 $n\ge2$ 时，普通 Reilly 公式结合 $|\nabla^2u|^2\ge(\Delta u)^2/n$ 给任一正 Dirichlet 特征值至少为 $n$，故该函数的特征值即第一特征值。$n=1$ 时此 Reilly 推导中的 $n-1$ 因子为零；取严格正的首 Dirichlet 特征函数 $\varphi_1$，Green 对称性给 $(\lambda_1-1)\int_M u\varphi_1\,dV_g=0$，内积严格为正，故仍有 $\lambda_1=1$。它自身 Hessian 纯迹，边界项为零，因此所有相关不等式取等。本章排除等号的条件是 $N>n$，并使用正的 $d=N-n$；这里 $d=0$，不适用该论证。
 
 </div>
 
