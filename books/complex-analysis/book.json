@@ -226,32 +226,32 @@
     {
       "id": "nehari-univalence-and-sharp-hille-examples",
       "file": "43_nehari_univalence_and_sharp_hille_examples.md",
-      "title": "第四十三章　什么时候局部不折叠，就足以保证整张图不重叠"
+      "title": "第四十三章　Nehari 充分判据与 Hille 锐性反例"
     },
     {
       "id": "julia-caratheodory-and-angular-derivatives",
       "file": "44_julia_caratheodory_and_angular_derivatives.md",
-      "title": "第四十四章　一个圆盘自映射靠近边界多快，为什么能确定角导数"
+      "title": "第四十四章　Julia 切圆盘不等式与 Carathéodory 角导数"
     },
     {
       "id": "denjoy-wolff-points-and-disk-orbits",
       "file": "45_denjoy_wolff_points_and_disk_orbits.md",
-      "title": "第四十五章　圆盘里没有固定点，反复套用同一个全纯函数会去哪里"
+      "title": "第四十五章　Denjoy–Wolff 点和圆盘迭代轨道"
     },
     {
       "id": "ahlfors-schwarz-curvature-and-little-picard",
       "file": "46_ahlfors_schwarz_curvature_and_little_picard.md",
-      "title": "第四十六章　给两个缺口的复平面配一把尺，为什么整函数就不敢避开它们"
+      "title": "第四十六章　Ahlfors–Schwarz 曲率比较与小 Picard"
     },
     {
       "id": "montel-omitted-values-and-great-picard",
       "file": "47_montel_omitted_values_and_great_picard.md",
-      "title": "第四十七章　两个漏掉的值，怎样把本性奇点逼成可去点或极点"
+      "title": "第四十七章　Montel 漏值正规性与大 Picard"
     },
     {
       "id": "caratheodory-fejer-and-toeplitz-defects",
       "file": "48_caratheodory_fejer_and_toeplitz_defects.md",
-      "title": "第四十八章　只给 Taylor 级数的开头，怎样判断函数能不能装进圆盘"
+      "title": "第四十八章　Carathéodory–Fejér 系数插值与 Toeplitz 缺差"
     },
     {
       "id": "confluent-pick-interpolation-and-jet-kernels",
