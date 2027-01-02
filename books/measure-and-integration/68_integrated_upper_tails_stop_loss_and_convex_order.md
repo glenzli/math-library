@@ -13,7 +13,7 @@ $$
 
 记 $\|X\|_\infty\le B$。则 $S_X(0)=0$、$S_X(1)=\mathbb EX$，上一章的对偶公式表明 $S_X$ 为凹函数（关于 $a$ 的仿射函数的下确界）。该公式在端点也成立：取 $t=B$ 时 $\mathbb E(X-t)_+=0$，取 $t=-B$ 时 $t+\mathbb E(X-t)_+=\mathbb EX$，并且对所有 $t$，对偶目标函数值均不小于相应端点的最优值。
 
-进一步，每个 $a\in[0,1]$ 可在 $t\in[-B,B]$ 中取到最优阈值（在内部由阈值存在性，端点如上）。所以分别在两个最优阈值处比较相应的对偶目标函数值，得 $|S_X(a)-S_X(b)|\le B|a-b|$。故 $S_X$ 不仅凹，而且连续。
+进一步，每个 $a\in[0,1]$ 可在 $t\in[-B,B]$ 中取到最优阈值（在内部由 $X$ 的几乎处处有界性及 67.1 中的阈值构造，端点如上）。所以分别在两个最优阈值处比较相应的对偶目标函数值，得 $|S_X(a)-S_X(b)|\le B|a-b|$。故 $S_X$ 不仅凹，而且连续。
 
 定义止损变换（又称正部积分或 call transform）
 
@@ -40,7 +40,7 @@ $$
 
 ## 68.2 由止损变换刻画凸序
 
-对两个有界实随机变量（可以定义在不同的概率空间上），若对每个实值凸函数 $\varphi:\mathbb R\to\mathbb R$ 都有 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$，则称 $X$ 在凸序下不超过 $Y$，记 $X\preceq_{\mathrm{cx}}Y$。由于仿射函数 $\varphi(x)=x$ 与 $\varphi(x)=-x$ 都凸，凸序要求二者均值相等。取 $\varphi(x)=(x-t)_+$ 又说明 $C_X(t)\le C_Y(t)$ 对所有 $t$ 成立。
+对两个有界实随机变量（可以定义在不同的概率空间上），若对每个实值凸函数 $\varphi:\mathbb R\to\mathbb R$（其在共同紧区间上的限制连续有界） 都有 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$，则称 $X$ 在凸序下不超过 $Y$，记 $X\preceq_{\mathrm{cx}}Y$。由于仿射函数 $\varphi(x)=x$ 与 $\varphi(x)=-x$ 都凸，凸序要求二者均值相等。取 $\varphi(x)=(x-t)_+$ 又说明 $C_X(t)\le C_Y(t)$ 对所有 $t$ 成立。
 
 反之，假设均值相同且上述止损比较成立。选择共同区间 $[-B,B]$（取 $B>0$），使两变量几乎处处取值于其中。在该区间每个连续凸函数可以由分段线性凸函数一致逼近：取一列最大间距趋于零的网格，使用连接相邻节点函数值的折线，因为凸性使相邻割线斜率非减，线性插值函数仍为凸函数；而原函数在该紧区间上的一致连续性保证线性插值一致收敛于原函数。对于这样的折线，在 $[-B,B]$ 上存在常数 $b,m_0$、内部折点 $t_j$ 与非负斜率增量 $\gamma_j$，使
 
@@ -72,7 +72,7 @@ $$
 
 两不等式合并得 $(X-t)_+\le\mathbb E[(Y-t)_+\mid\mathcal G]$，取期望即 $C_X(t)\le C_Y(t)$。所以 $X\preceq_{\mathrm{cx}}Y$，即条件期望使凸序不增。特别取 $\varphi(x)=x^2$，得到 $\operatorname{Var}(X)\le\operatorname{Var}(Y)$。此外，由 $\mathbb E[(Y-X)^2]=\mathbb E Y^2-\mathbb E X^2$（用 $\mathbb E(XY)=\mathbb E X^2$），相等当且仅当 $Y=X$ 几乎处处。
 
-常量 $m$ 在凸序下不超过任意均值为 $m$ 的有界随机变量（取平凡 $\sigma$ 代数）。另一方面，任意 $A\le X\le B$ 且均值为 $m$ 的变量都在凸序下不超过某个仅取端点 $A,B$ 的变量 $Y$：设 $A<B$，$Y$ 取 $B$ 的概率为 $(m-A)/(B-A)$，取 $A$ 的概率为一减去上述概率。由凸函数图像不超过端点弦，有 $\varphi(X)\le (B-X)\varphi(A)/(B-A)+(X-A)\varphi(B)/(B-A)$，取期望得所需比较。
+常量 $m$ 在凸序下不超过任意均值为 $m$ 的有界随机变量（取平凡 $\sigma$ 代数）。另一方面，任意 $A\le X\le B$ 且均值为 $m$ 的变量都在凸序下不超过某个仅取端点 $A,B$ 的变量 $Y$：设 $A<B$，$Y$ 取 $B$ 的概率为 $(m-A)/(B-A)$，取 $A$ 的概率为一减去上述概率。由凸函数图像不超过端点弦，有 $\varphi(X)\le (B-X)\varphi(A)/(B-A)+(X-A)\varphi(B)/(B-A)$，取期望得所需比较。若两端点重合，则此比较退化为同一常值分布的等号。
 
 ## 68.4 有限向量的主序
 
@@ -120,7 +120,7 @@ $$
 
 <div data-mb-exercise="ch68-ex05">
 
-证明任意有界 $Y$ 与 $X=\mathbb E[Y\mid\mathcal G]$ 满足 $X\preceq_{\mathrm{cx}}Y$，且方差相等当且仅当 $Y$ 为 $\mathcal G$ 可测的某个版本。
+证明任意有界 $Y$ 与 $X=\mathbb E[Y\mid\mathcal G]$ 满足 $X\preceq_{\mathrm{cx}}Y$，且方差相等当且仅当 $Y$ 存在 $\mathcal G$ 可测的版本。
 
 </div>
 

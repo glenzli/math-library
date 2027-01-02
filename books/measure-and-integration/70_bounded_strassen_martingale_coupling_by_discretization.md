@@ -35,7 +35,7 @@ $$
 \mathbb E[Y_h\mid Y]=Y,\qquad |Y_h-Y|\le h\ \text{几乎处处}.
 $$
 
-由条件 Jensen，$Y\preceq_{\rm cx}Y_h$，且 $Y_h$ 只取网格端点的有限多个值。因此两个有限近似分布满足
+由条件 Jensen，$Y\preceq_{\rm cx}Y_h$，且 $Y_h$ 只取网格端点的有限多个值。因此两个有限近似变量的分布满足
 
 $$
 X_h\preceq_{\rm cx}X\preceq_{\rm cx}Y\preceq_{\rm cx}Y_h.
@@ -79,7 +79,7 @@ $$
 
 ## 70.4 有界实分布的 Strassen 定理
 
-上一节证明了 $\mu\preceq_{\rm cx}\nu$ 推出鞅耦合存在。反向蕴含由条件 Jensen 不等式得到：若 $X,Y$ 在同一个概率空间上具有边缘 $\mu,\nu$ 且 $\mathbb E[Y\mid X]=X$，则条件 Jensen 给 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$ 对每个实值凸函数成立（因为变量有界，所有相关积分有限）。因此对具有共同有界支撑的实概率分布，
+上一节证明了 $\mu\preceq_{\rm cx}\nu$ 推出鞅耦合存在。反向蕴含由条件 Jensen 不等式得到：若 $X,Y$ 在同一个概率空间上具有边缘 $\mu,\nu$ 且 $\mathbb E[Y\mid X]=X$，则条件 Jensen 给 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$ 对每个实值凸函数成立（因为变量有界，所有相关积分有限）。因此对具有共同有界支撑的实概率分布（总可选包含其支撑的非退化紧区间），
 
 $$
 \mu\preceq_{\rm cx}\nu

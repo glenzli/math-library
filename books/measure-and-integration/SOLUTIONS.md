@@ -3819,7 +3819,7 @@ $$
 \int(\theta_*-\theta)f=\int(\theta_*-\theta)(f-a)\ge0.
 $$
 
-由此证明最优性，并给出 $S_f(\alpha)=a\alpha+\int(f-a)_+$。若 $\theta$ 也最优，非负被积函数 $(\theta_*-\theta)(f-a)$ 必几乎处处为零。因此在 $\{f>a\}$ 上 $\theta=1$、在 $\{f<a\}$ 上 $\theta=0$，反之这些条件与总积分约束共同保证等号成立。若 $\mu$ 无原子，由精确分割定理在 $\{f=a\}$ 内取子集 $E_0$，使 $\mu(E_0)=\alpha-\mu(f>a)$；令 $E=\{f>a\}\cup E_0$，其指标函数满足上述判据且积分等于 $\alpha$，故为最优指标函数。
+由此证明最优性，并给出 $S_f(\alpha)=a\alpha+\int(f-a)_+$。若 $\theta$ 也最优，非负被积函数 $(\theta_*-\theta)(f-a)$ 必几乎处处为零。因此在 $\{f>a\}$ 上 $\theta=1$ 几乎处处、在 $\{f<a\}$ 上 $\theta=0$ 几乎处处，反之这些条件与总积分约束共同保证等号成立。若 $\mu$ 无原子，由精确分割定理在 $\{f=a\}$ 内取子集 $E_0$，使 $\mu(E_0)=\alpha-\mu(f>a)$；令 $E=\{f>a\}\cup E_0$，其指标函数满足上述判据且积分等于 $\alpha$，故为最优指标函数。
 
 </div>
 
@@ -3999,7 +3999,7 @@ $$
 
 <div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
 
-**解答。** 四个区间的概率均为 $1/4$，而每个条件分布仍为相应区间的均匀分布，所以条件均值分别为 $1/8,3/8,5/8,7/8$。离散变量在这四个点的概率均为 $1/4$。令 $\mathcal G$ 是该四个区间的分割生成的 $\sigma$ 代数，定义离散变量 $X_h=\mathbb E[X\mid\mathcal G]$。因此对任意实值凸函数 $\varphi$，在每个区间分别应用 Jensen 不等式后求和，有 $\mathbb E\varphi(X_h)\le\mathbb E\varphi(X)$。所以它在凸序下不超过原均匀分布。本例中 $\mathbb E X_h=(1+3+5+7)/(8\cdot4)=1/2=\mathbb EX$，且逐点误差至多 $1/8$。
+**解答。** 四个区间的概率均为 $1/4$，而每个条件分布仍为相应区间的均匀分布，所以条件均值分别为 $1/8,3/8,5/8,7/8$。离散变量在这四个点的概率均为 $1/4$。令 $\mathcal G$ 是该四个区间的分割生成的 $\sigma$ 代数，定义离散变量 $X_h=\mathbb E[X\mid\mathcal G]$。因此对任意实值凸函数 $\varphi$，在每个区间分别应用 Jensen 不等式后求和，有 $\mathbb E\varphi(X_h)\le\mathbb E\varphi(X)$。所以它在凸序下不超过原均匀分布。本例中 $\mathbb E X_h=(1+3+5+7)/(8\cdot4)=1/2=\mathbb EX$，且误差几乎处处不超过 $1/8$。
 
 </div>
 
@@ -4018,7 +4018,7 @@ $$
 
 <div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
 
-**解答。** 较小变量 $X$ 按网格单元取条件均值 $X_h$；因单元内所有取值落在闭区间中，均值也在同区间，$|X_h-X|\le h$ 几乎处处。条件均值性质给 $X_h\preceq_{\rm cx}X$。较大变量 $Y$ 按左右端点线性权重随机取 $Y_h$，由权重定义 $\mathbb E[Y_h\mid Y]=Y$，且 $|Y_h-Y|\le h$，所以 $Y\preceq_{\rm cx}Y_h$。在 $X\preceq_{\rm cx}Y$ 的假设下由凸序的传递性得 $X_h\preceq_{\rm cx}Y_h$，且两者均有限支撑，故有限鞅耦合定理适用。若 $h\to0$，对任何连续测试函数 $\psi$，由其在共同紧区间上的一致连续性得
+**解答。** 较小变量 $X$ 按网格单元取条件均值 $X_h$；因单元内所有取值落在闭区间中，均值也在同区间，$|X_h-X|\le h$ 几乎处处。条件均值性质给 $X_h\preceq_{\rm cx}X$。较大变量 $Y$ 按左右端点线性权重随机取 $Y_h$，由权重定义 $\mathbb E[Y_h\mid Y]=Y$，且 $|Y_h-Y|\le h$ 几乎处处，所以 $Y\preceq_{\rm cx}Y_h$。在 $X\preceq_{\rm cx}Y$ 的假设下由凸序的传递性得 $X_h\preceq_{\rm cx}Y_h$，且两者均有限支撑，故有限鞅耦合定理适用。若 $h\to0$，对任何连续测试函数 $\psi$，由其在共同紧区间上的一致连续性得
 
 $$
 |\mathbb E\psi(X_h)-\mathbb E\psi(X)|\le\sup_{|s-t|\le h}|\psi(s)-\psi(t)|\to0
@@ -4143,7 +4143,7 @@ $$
 
 <div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
 
-设 $\gamma_{k_j}\Rightarrow\gamma$，使用仅依赖一个坐标的有界连续测试函数，可得极限联合分布的边缘为原边缘。故 $\int s\,d\gamma<\infty$，其中 $s=|x|+|y|$。令 $h$ 有界连续，取 $\chi_R$ 在 $s\le R$ 时为一、在 $s\ge2R$ 时为零 的连续截断函数，则 $F_R=h(x)(y-x)\chi_R(s)$ 有界连续，所以 $\int F_R\,d\gamma_{k_j}\to\int F_R\,d\gamma$。由于各 $\gamma_{k_j}$ 满足鞅约束，
+设 $\gamma_{k_j}\Rightarrow\gamma$，使用仅依赖一个坐标的有界连续测试函数，可得极限联合分布的边缘为原边缘。故 $\int s\,d\gamma<\infty$，其中 $s=|x|+|y|$。令 $h$ 有界连续，取连续截断函数 $\chi_R:[0,\infty)\to[0,1]$，在 $s\le R$ 时为一、在 $s\ge2R$ 时为零，则 $F_R=h(x)(y-x)\chi_R(s)$ 有界连续，所以 $\int F_R\,d\gamma_{k_j}\to\int F_R\,d\gamma$。由于各 $\gamma_{k_j}$ 满足鞅约束，
 
 $$
 \left|\int F_R\,d\gamma\right|

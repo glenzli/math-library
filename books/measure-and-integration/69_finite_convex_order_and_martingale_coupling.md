@@ -106,7 +106,7 @@ $$
 
 <div data-mb-exercise="ch69-ex01">
 
-给定有限支撑和正概率 $a_i,b_j$，证明耦合矩阵的三组约束恰等价于正确的两个边缘和条件均值 $\mathbb E[Y\mid X]=X$，再由条件 Jensen 推出凸序。
+给定各自互异的有限支撑点、正概率 $a_i,b_j$，证明耦合矩阵的三组约束恰等价于正确的两个边缘和条件均值 $\mathbb E[Y\mid X]=X$，再由条件 Jensen 推出凸序。
 
 </div>
 

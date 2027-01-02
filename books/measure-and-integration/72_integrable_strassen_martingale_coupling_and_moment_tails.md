@@ -16,7 +16,7 @@ $$
 X_k\preceq_{\rm cx} X,\qquad \mathbb E X_k=\mathbb EX.
 $$
 
-在中心区间，$|X_k-X|\le 1/k$。两个无界分割单元的并集为 $T_k'=\{X<-k\}\cup\{X\ge k\}$，这是 $\mathcal G_k$ 可测集合。条件 Jensen 不等式给出
+在中心区间，$|X_k-X|\le 1/k$ 几乎处处。两个无界分割单元的并集为 $T_k'=\{X<-k\}\cup\{X\ge k\}$，这是 $\mathcal G_k$ 可测集合。条件 Jensen 不等式给出
 
 $$
 \mathbb E[|X_k|\mathbf1_{T_k'}]\le\mathbb E[|X|\mathbf1_{T_k'}].
@@ -38,7 +38,7 @@ $$
 
 ## 72.2 一阶绝对矩尾部积分的一致估计
 
-对任何 $R>0$，$\psi_R(x)=(|x|-R/2)_+$ 是凸 Lipschitz 函数。若 $|x|>R$，有 $|x|\le2\psi_R(x)$；若 $|x|\le R$，相应的尾部积分的被积函数为零。因此凸序给出
+对任何 $R>0$，$\psi_R(x)=(|x|-R/2)_+$ 是凸 Lipschitz 函数。若 $|x|>R$，有 $|x|\le2\psi_R(x)$；若 $|x|\le R$，则 $|x|\mathbf1_{\{|x|>R\}}=0$；因此对所有实数均有 $|x|\mathbf1_{\{|x|>R\}}\le2\psi_R(x)$。因此凸序给出
 
 $$
 \sup_k\int_{|x|>R}|x|\,d\mu_k(x)
@@ -119,7 +119,7 @@ $$
 
 <div data-mb-exercise="ch72-ex02">
 
-设一阶可积概率测度族 $\{\mu_k\}$ 均满足 $\mu_k\preceq_{\rm cx}\mu$。选取适当的凸止损函数证明它们的一阶矩尾一致趋零；再说明如果联合测度的两边缘都具有这种性质，则联合函数 $|x|+|y|$ 也具有这种性质。
+设 $\mu$ 及概率测度族 $\{\mu_k\}$ 均一阶可积，且 $\mu_k\preceq_{\rm cx}\mu$。选取适当的凸止损函数证明它们的一阶矩尾一致趋零；再说明如果联合测度的两边缘都具有这种性质，则联合函数 $|x|+|y|$ 也具有这种性质。
 
 </div>
 
