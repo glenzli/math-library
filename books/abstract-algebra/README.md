@@ -73,11 +73,11 @@
 64. [二次主系列的行列式核算子与不可约分解](64_quadratic_principal_series_and_signed_determinant_intertwiner.md)
 65. [二元二次型字符和与二次主系列特征标](65_quadratic_principal_characters_from_binary_form_sums.md)
 66. [有限辛 Heisenberg 群与 Stone–von Neumann 定理](66_symplectic_heisenberg_groups_and_stone_von_neumann.md)
-67. [第六十七章　有限射影 Weil 作用：Fourier、辛剪切与 Gauss 相位](67_projective_weil_action_fourier_shears_and_gauss_phase.md)
-68. [第六十八章　秩一 Weil 表示的线性提升：怎样用 Gauss 相位真正满足群乘法](68_rank_one_weil_linearization_and_bruhat_normal_forms.md)
-69. [第六十九章　有限 Weil 表示的奇偶分量：从相位权重到四个不可约表示](69_even_odd_weil_irreducibles_and_quadratic_principal_series.md)
-70. [第七十章　奇偶行列式比：任意秩有限 Weil 作用的线性提升](70_weil_linearization_by_parity_determinant_ratio.md)
-71. [第七十一章　高秩 Weil 表示的显式相位与奇偶不可约分量](71_higher_rank_weil_normalizations_and_parity_irreducibility.md)
+67. [有限射影 Weil 表示及显式实现](67_projective_weil_action_fourier_shears_and_gauss_phase.md)
+68. [秩一 Weil 表示的 Gauss 相位归一化与线性提升](68_rank_one_weil_linearization_and_bruhat_normal_forms.md)
+69. [秩一 Weil 表示的奇偶分解与二次主系列](69_even_odd_weil_irreducibles_and_quadratic_principal_series.md)
+70. [奇偶行列式比与任意秩 Weil 表示的线性提升](70_weil_linearization_by_parity_determinant_ratio.md)
+71. [高秩 Weil 表示的显式归一化与不可约分解](71_higher_rank_weil_normalizations_and_parity_irreducibility.md)
 
 [习题解答](SOLUTIONS.md)
 

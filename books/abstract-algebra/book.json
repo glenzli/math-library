@@ -330,27 +330,27 @@
     },
     {
       "id": "projective-weil-action-fourier-shears-and-gauss-phase",
-      "title": "第六十七章　有限射影 Weil 作用：Fourier、辛剪切与 Gauss 相位",
+      "title": "第六十七章　有限射影 Weil 表示及显式实现",
       "file": "67_projective_weil_action_fourier_shears_and_gauss_phase.md"
     },
     {
       "id": "rank-one-weil-linearization-and-bruhat-normal-forms",
-      "title": "第六十八章　秩一 Weil 表示的线性提升：怎样用 Gauss 相位真正满足群乘法",
+      "title": "第六十八章　秩一 Weil 表示的 Gauss 相位归一化与线性提升",
       "file": "68_rank_one_weil_linearization_and_bruhat_normal_forms.md"
     },
     {
       "id": "even-odd-weil-irreducibles-and-quadratic-principal-series",
-      "title": "第六十九章　有限 Weil 表示的奇偶分量：从相位权重到四个不可约表示",
+      "title": "第六十九章　秩一 Weil 表示的奇偶分解与二次主系列",
       "file": "69_even_odd_weil_irreducibles_and_quadratic_principal_series.md"
     },
     {
       "id": "weil-linearization-by-parity-determinant-ratio",
-      "title": "第七十章　奇偶行列式比：任意秩有限 Weil 作用的线性提升",
+      "title": "第七十章　奇偶行列式比与任意秩 Weil 表示的线性提升",
       "file": "70_weil_linearization_by_parity_determinant_ratio.md"
     },
     {
       "id": "higher-rank-weil-normalizations-and-parity-irreducibility",
-      "title": "第七十一章　高秩 Weil 表示的显式相位与奇偶不可约分量",
+      "title": "第七十一章　高秩 Weil 表示的显式归一化与不可约分解",
       "file": "71_higher_rank_weil_normalizations_and_parity_irreducibility.md"
     },
     {
