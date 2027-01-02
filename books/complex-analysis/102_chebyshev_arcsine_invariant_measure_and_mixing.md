@@ -10,7 +10,7 @@ $$
 \int_J h(x)\,d\nu(x)=\frac1{2\pi}\int_0^{2\pi}h(2\cos\theta)\,d\theta.
 $$
 
-两半圆由余弦对称性给出相同贡献，故右边也等于 $\pi^{-1}\int_0^\pi h(2\cos\theta)d\theta$。在 $(0,\pi)$ 内取 $x=2\cos\theta$，有 $dx=-2\sin\theta\,d\theta=-\sqrt{4-x^2}\,d\theta$，所以
+两半圆由余弦对称性给出相同贡献，故右边也等于 $\frac1\pi\int_0^\pi h(2\cos\theta)\,d\theta$（此处的 $\pi$ 为圆周率，而非投影映射）。在 $(0,\pi)$ 内取 $x=2\cos\theta$，有 $dx=-2\sin\theta\,d\theta=-\sqrt{4-x^2}\,d\theta$，所以
 
 $$
 d\nu(x)=\frac{dx}{\pi\sqrt{4-x^2}}\qquad(-2<x<2).
@@ -70,7 +70,7 @@ $$
 \longrightarrow \left(\int_J g\,d\nu\right)\left(\int_J h\,d\nu\right).
 $$
 
-这说明不变概率测度下连续观测量的混合性质。若 $h$ 的 Lipschitz 常数不超过 $L$，由于 $\theta\mapsto2\cos\theta$ 的 Lipschitz 常数至多二，得到 $\omega_H(\delta)\le2L\delta$，因此相关误差不超过
+这说明不变概率测度下连续观测量的混合性质，并可推出通常测度意义下的混合性。事实上，连续函数在紧实区间上的有限 Borel 测度 $\nu$ 的 $L^2(\nu)$ 中稠密；给定 $g,h\in L^2(\nu)$，分别取连续逼近 $g_j,h_j$。由测度不变性，$\|g\circ p^{\circ n}\|_2=\|g\|_2$。Cauchy–Schwarz 不等式给相关积分替换为连续逼近后的一致误差上界 $\|g-g_j\|_2\|h\|_2+\|g_j\|_2\|h-h_j\|_2$，且两个边缘积分的乘积亦由同一范数估计收敛。先令 $n\to\infty$，再令 $j\to\infty$，便得到上述相关极限对所有平方可积观测量成立。特别取 Borel 集的示性函数，得到 $\nu(p^{-n}(A)\cap B)\to\nu(A)\nu(B)$，即测度混合性。若 $h$ 的 Lipschitz 常数不超过 $L$，由于 $\theta\mapsto2\cos\theta$ 的 Lipschitz 常数至多二，得到 $\omega_H(\delta)\le2L\delta$，因此相关误差不超过
 
 $$
 \frac{4\pi L}{2^n}\|g\|_\infty.
@@ -80,7 +80,7 @@ $$
 
 ## 102.4 Chebyshev 观测量的精确相关
 
-对整数 $k\ge0$，定义 $Q_k(x)=T_k(x/2)$，其中 $T_k$ 是 Chebyshev 多项式，满足 $T_k(\cos\theta)=\cos(k\theta)$。它们可以通过递推 $Q_0=1,Q_1=x/2,Q_{k+1}=xQ_k-Q_{k-1}$ 直接定义。由弧正弦测度的角度表示，
+对整数 $k\ge0$，定义 $Q_k(x)=T_k(x/2)$，其中 $T_k$ 是 Chebyshev 多项式，满足 $T_k(\cos\theta)=\cos(k\theta)$。它们可以通过递推 $Q_0=1,Q_1=x/2$ 以及 $Q_{k+1}=xQ_k-Q_{k-1}$（$k\ge1$）直接定义。由弧正弦测度的角度表示，
 
 $$
 \int_J Q_k Q_\ell\,d\nu=
