@@ -6,7 +6,7 @@
 
 设 $r$ 为实根。在 $r$ 的一个邻域假设
 $$
- f(x)=(x-r)^m g(x),\qquad m\in\mathbb N,\quad g\in C^2,\quad g(r)\ne0 .
+ f(x)=(x-r)^m g(x),\qquad m\in\mathbb N,\quad m\ge1,\quad g\in C^2,\quad g(r)\ne0 .
  \tag{35.1}
 $$
 以下“重数”指这个因式的指数 $m$。记 $e=x-r$，并缩小邻域使 $g$ 不为零。在非根点上令 $u(x)=g'(x)/g(x)$，则
@@ -37,7 +37,7 @@ $$
 
 ## 35.2 不输入重数，改为解一个局部单根问题
 
-定义 $h=f/f'$ 于根附近的非根点，并在 $r$ 处延拓 $h(r)=0$。由式（35.2），$h=e/(m+eu)$，所以 $h$ 可微且 $h'(r)=1/m\ne0$。在 $h$ 上做 Newton，代回原函数得到
+定义 $h=f/f'$ 于根附近的非根点，并在 $r$ 处延拓 $h(r)=0$。由式（35.2），$h=e/(m+eu)$，所以 $h$ 可微且 $h'(r)=1/m\ne0$。由 $u\in C^1$，延拓后的 $h$ 在小邻域内连续可微，且可缩小邻域使 $h'$ 不为零。在 $h$ 上做 Newton，代回原函数得到
 $$
  x_+=x-\frac{f(x)f'(x)}{f'(x)^2-f(x)f''(x)} .
  \tag{35.4}
@@ -97,7 +97,7 @@ $$
 
 <div data-mb-exercise="ch35-ex04">
 
-**35.4** 对 $f(x)=x^m$，求 $\kappa(x)$；若在 Newton 步外乘一个常数 $\widetilde m$（未必是正确重数），求误差倍率。讨论 $0<\widetilde m<2m$、$\widetilde m=2m$、$\widetilde m>2m$ 时的收敛行为。
+**35.4** 对 $f(x)=x^m$（$m$ 为正整数，$x\ne0$），求 $\kappa(x)$；若在 Newton 步外乘一个常数 $\widetilde m$（未必是正确重数），求误差倍率。讨论 $0<\widetilde m<2m$、$\widetilde m=2m$、$\widetilde m>2m$ 时的收敛行为。
 
 </div>
 
