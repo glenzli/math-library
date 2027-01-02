@@ -2,7 +2,7 @@
 
 前两章从一般极大单调关系研究预解和 Yosida 正则化。凸函数的次微分是极大单调理论的重要实例，可用于非光滑函数及扩展实值约束，并将隐式预解解释成一个强凸优化问题。本章从凸分析的定义出发证明次微分的极大单调性，再建立 Moreau 包络的可微性和原始、对偶近端的分解恒等式。
 
-## 141.1 仿射下界与近端极小点存在
+## 141.1 仿射下界与近端问题的适定性
 
 设 $H$ 为实 Hilbert 空间，$f:H\to(-\infty,+\infty]$ 为正常（proper，不恒为 $+\infty$ 且从不取 $-\infty$）、凸、范数下半连续函数。其有效定义域为 $\operatorname{dom}f=\{x:f(x)<+\infty\}$；次微分定义为
 $$
@@ -31,7 +31,7 @@ P_\lambda u=\operatorname{prox}_{\lambda f}(u)
 =\arg\min_y\left(f(y)+\frac1{2\lambda}\|y-u\|^2\right).
 $$
 
-## 141.2 最优性等价与极大单调
+## 141.2 次梯度最优性条件与极大单调性
 
 若 $p=P_\lambda u$，取任意 $y\in\operatorname{dom}f$ 及 $0<t\le1$，考察沿线段的比较点 $p_t=p+t(y-p)$：
 $$
@@ -57,7 +57,7 @@ P_\lambda=(I+\lambda\partial f)^{-1}.
 $$
 由前章得近端的坚定非扩张性，以及 $A_\lambda=(I-P_\lambda)/\lambda$ 的 $1/\lambda$-Lipschitz 界。此外， $P_\lambda x=x$ 当且仅当 $0\in\partial f(x)$，由次微分定义，这等价于 $x$ 为全局极小点。
 
-## 141.3 Moreau 包络及明确梯度
+## 141.3 Moreau 包络及其梯度
 
 定义有限值函数
 $$

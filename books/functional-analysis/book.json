@@ -711,7 +711,7 @@
     {
       "id": "yosida-approximation-proximal-point-convergence",
       "file": "140_yosida_approximation_proximal_point_convergence.md",
-      "title": "第一百四十章 Yosida 正则化与近端点算法的强弱收敛"
+      "title": "第一百四十章 Yosida 正则化与近端点算法的弱收敛和强收敛"
     },
     {
       "id": "convex-subdifferential-moreau-envelope-duality",
@@ -731,7 +731,7 @@
     {
       "id": "product-space-parallel-resolvent-diagonal-splitting",
       "file": "144_product_space_parallel_resolvent_diagonal_splitting.md",
-      "title": "第一百四十四章 有限个单调关系之和的积空间并行预解与对角分裂"
+      "title": "第一百四十四章 有限和单调包含式的积空间并行预解与对角分裂"
     },
     {
       "id": "maximal-monotone-strong-resolvent-graph-convergence",

@@ -2,7 +2,7 @@
 
 前两章的非扩张映射建立了不动点迭代的收敛理论。若需研究多值关系的包含式 $0\in Ax$，可由隐式方程 $x+\lambda a=y$、$a\in Ax$ 定义单值预解映射。极大单调性是该隐式方程在整个 Hilbert 空间中可解的充要条件。本章通过非扩张映射的单点延拓证明 Minty 满射定理。
 
-## 139.1 单调关系与极大性
+## 139.1 单调关系与极大单调性
 
 设 $H$ 为实 Hilbert 空间。多值关系 $A:H\rightrightarrows H$ 由其图
 $$
@@ -80,7 +80,7 @@ $$
 
 若 $A=B$ 为有界自伴正半定线性算子，令 $T=I+\lambda B$，则 $\langle Tx,x\rangle\ge\|x\|^2$，由 Cauchy–Schwarz 得 $\|Tx\|\ge\|x\|$。因此 $T$ 单射；若 $Tx_n\to y$，则 $\|x_n-x_m\|\le\|Tx_n-Tx_m\|$，由完备性有 $x_n\to x$，再由 $T$ 连续得 $Tx=y$，故值域闭。自伴性给 $\operatorname{ran}(T)^\perp=\ker T=\{0\}$，值域亦稠密，因而满射，故 $B$ 极大单调。若 $A=N_C$，对任意 $y\in H$，Hilbert 空间投影 $p=P_Cy$ 的变分不等式给 $y-p\in N_C(p)$；法锥关于非负标量封闭，故 $(y-p)/\lambda\in N_C(p)$，即 $y\in p+\lambda N_C(p)$。由满射性及 Minty 定理，$N_C$ 极大单调。
 
-## 139.4 预解与坚定非扩张对应
+## 139.4 预解与坚定非扩张映射的对应
 
 令 $A$ 极大单调、$\lambda>0$，定义预解
 $$
