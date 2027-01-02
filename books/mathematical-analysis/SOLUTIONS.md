@@ -6430,22 +6430,22 @@ $$
 
 <div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
 
-由于 $T(s)$ 收缩，Bochner–Fubini 交换积分的绝对范数上界为 $\|x\|\int_0^\infty e^{-\lambda t}dt=\|x\|/\lambda$。因此第102章的双重测度变换给
+由于 $T(s)$ 收缩，交换 Bochner 积分次序所需的绝对积分上界为 $\|x\|\int_0^\infty e^{-\lambda t}dt=\|x\|/\lambda$。因此第102章的双重测度变换给
 
 $$
 \widehat R_\psi(\lambda)x
 =\frac{\psi(\lambda)}{\lambda}\int_0^\infty e^{-s\psi(\lambda)}T(s)x\,ds.
 $$
 
-标准半群预解公式在正参数 $\psi(\lambda)$ 应用后给 $\widehat R_\psi(\lambda)=\psi(\lambda)(\psi(\lambda)I-A)^{-1}/\lambda$。对 $A=-zI,z>0$，$T(s)=e^{-zs}I$，所以标量变换为 $\psi(\lambda)/[\lambda(\psi(\lambda)+z)]$，与第101章公式一致。
+在正参数 $\psi(\lambda)$ 处应用标准半群预解公式得 $\widehat R_\psi(\lambda)=\psi(\lambda)(\psi(\lambda)I-A)^{-1}/\lambda$。对 $A=-zI,z>0$，$T(s)=e^{-zs}I$，所以标量变换为 $\psi(\lambda)/[\lambda(\psi(\lambda)+z)]$，与第101章公式一致。
 
-也可直接核对：$\mathbb E e^{-zE_t}=1-z\int_0^\infty e^{-zs}\mathbb P(E_t>s)ds$（对单变量使用 $1-e^{-zE_t}=\int_0^{E_t}ze^{-zs}ds$）。因此 $\mathbb E e^{-zE_t}=1-zU_z([0,t))$，因无界完全 Bernstein 指数的势没有原子，等于第101章的连续松弛解。
+也可直接计算：$\mathbb E e^{-zE_t}=1-z\int_0^\infty e^{-zs}\mathbb P(E_t>s)ds$（对单变量使用 $1-e^{-zE_t}=\int_0^{E_t}ze^{-zs}ds$）。因此 $\mathbb E e^{-zE_t}=1-zU_z([0,t))$，因无界完全 Bernstein 指数的势没有原子，等于第101章的连续松弛解。
 
 </div>
 
 <div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
 
-对 $x\in D(A)$，半群性质保证 $T(s)x\in D(A)$、$AT(s)x=T(s)Ax$。两向量分别被 $\|x\|,\|Ax\|$ 统一控制，且图范数下关于时间连续。因此可在完备的图范数空间 $(D(A),\|x\|+\|Ax\|)$ 取积分，得到 $AR_\psi(t)x=R_\psi(t)Ax$。
+对 $x\in D(A)$，半群性质保证 $T(s)x\in D(A)$、$AT(s)x=T(s)Ax$。两个向量的范数分别受 $\|x\|,\|Ax\|$ 控制，且轨道在图范数下连续。因此可在完备的图范数空间 $(D(A),\|x\|+\|Ax\|)$ 作积分，得到 $AR_\psi(t)x=R_\psi(t)Ax$。
 
 取 $r=R_\psi(\cdot)x$，则 $\widehat r=\psi(\lambda)(\psi(\lambda)I-A)^{-1}x/\lambda$，所以 $\widehat r=x/\lambda+\widehat{Ar}/\psi(\lambda)$。第100章 $\widehat U=1/\psi(\lambda)$，故由局部卷积的 Laplace 公式和唯一性得 $r(t)=x+(U*Ar)(t)$；两边连续保证逐点相等。
 
@@ -6498,18 +6498,18 @@ $$
 
 <div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
 
-在内紧区间上设 $\phi=\sin(\pi x/L)$、$u=f/\phi$，则 $f'=\phi u'+\phi' u$。展开并利用 $\phi''=-(\pi/L)^2\phi$，
+在开区间内的紧子区间上设 $\phi=\sin(\pi x/L)$、$u=f/\phi$，则 $f'=\phi u'+\phi' u$。展开并利用 $\phi''=-(\pi/L)^2\phi$，
 $$
 (f')^2-(\pi/L)^2 f^2
 =\phi^2(u')^2+2\phi\phi'uu'+((\phi')^2+\phi\phi'')u^2
 =\phi^2(u')^2+(\phi\phi'u^2)'.
 $$
-绝对连续性允许在 $[\epsilon,L-\epsilon]$ 上积分。边界项为 $[(\phi'/\phi)f^2]$，在零端点处由 Cauchy–Schwarz，$f(x)^2/x\le\int_0^x|f'|^2\to0$，右端点类似。因为 $\phi'/\phi$ 至多按端点距离的倒数增长，两个边界项均消失。左侧能量差因两项可积而收敛，右侧非负积分单调收敛，故右侧有限并等于全区间能量差。
+绝对连续性允许在 $[\epsilon,L-\epsilon]$ 上积分。边界项为 $[(\phi'/\phi)f^2]$，在零端点处由 Cauchy–Schwarz，$f(x)^2/x\le\int_0^x|f'|^2\to0$，右端点同理。因为 $\phi'/\phi$ 至多按端点距离的倒数增长，两个边界项均消失。左侧能量差因两项可积而收敛，右侧非负积分单调收敛，故右侧有限并等于全区间能量差。
 
 </div>
 <div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
 
-由上一题，$\|f'\|_2^2-(\pi/L)^2\|f\|_2^2=\int\phi^2((f/\phi)')^2\ge0$，整理即得系数 $L^2/\pi^2$。若取等，因 $\phi>0$ 在每个内紧区间均有 $(f/\phi)'=0$ 几乎处处；商为绝对连续函数，故恒定。内紧区间嵌套给出全开区间同一个常数，$f=A\sin(\pi x/L)$，延续至零端点。反过来这些函数使平方项为零，取非零 $A$ 证明常数最佳。
+由上一题，$\|f'\|_2^2-(\pi/L)^2\|f\|_2^2=\int\phi^2((f/\phi)')^2\ge0$，整理即得系数 $L^2/\pi^2$。若取等，因 $\phi>0$ 在每个开区间内的紧子区间有 $(f/\phi)'=0$ 几乎处处；商为绝对连续函数，故为常数。开区间内的紧子区间嵌套给出全开区间同一个常数，$f=A\sin(\pi x/L)$，由连续性延伸至端点。反过来这些函数使平方项为零，取非零 $A$ 证明常数最佳。
 
 </div>
 <div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
@@ -6518,17 +6518,17 @@ $$
 $$
 \|f\|_2^2=-\int F f'\le\|F\|_2\|f'\|_2\le (L/\pi)\|f\|_2\|f'\|_2 .
 $$
-对非零 $f$ 除以其范数后平方，零函数另行显然。若非零取等，则 $F$ 必在 Dirichlet 不等式中取等，所以 $F=B\sin(\pi x/L)$，$f=A\cos(\pi x/L)$；该函数直接满足等号，所以常数最佳。对一般函数 $g$，使用 $f=g-\bar g$，此函数零均值且导数等于 $g'$，给对应偏差界；等号函数为常数加该余弦。
+对非零 $f$ 除以其范数后平方，零函数显然满足不等式。若非零函数取等，则 $F$ 必在 Dirichlet 不等式中取等，所以 $F=B\sin(\pi x/L)$，$f=A\cos(\pi x/L)$；该函数直接满足等号，所以常数最佳。对一般函数 $g$，令 $f=g-\bar g$，此函数零均值且导数等于 $g'$，得到相应的偏差估计；等号函数为常数加该余弦。
 
 </div>
 <div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
 
-若 $f(0)=0$，在 $[L,2L]$ 上反射定义 $g(x)=f(2L-x)$，左半仍为 $f$，拼接连续且两半绝对连续，故全区间绝对连续；两端值为零。两种能量都变为原来两倍，因此 Dirichlet 常数为 $(2L)^2/\pi^2$，其等号限制为 $f=A\sin(\pi x/(2L))$，它反射后恰好为整区间正弦，故锐。若固定右端点则替换 $x$ 为 $L-x$。周期零均值时设 $c_k=L^{-1}\int f e^{-2\pi ikx/L}$，$c_0=0$，分部积分使用 $f(0)=f(L)$ 给导数系数 $(2\pi ik/L)c_k$。Parseval 得 $\|f'\|_2^2=L\sum_{k\ne0}(2\pi k/L)^2|c_k|^2\ge(2\pi/L)^2\|f\|_2^2$。取等要求非零系数仅 $k=\pm1$，即实正弦余弦组合，确有非零取等，常数最佳。
+若 $f(0)=0$，在 $[L,2L]$ 上反射定义 $g(x)=f(2L-x)$，左半仍为 $f$，拼接连续且两半绝对连续，故全区间绝对连续；两端值为零。两种能量都变为原来两倍，因此 Dirichlet 常数为 $(2L)^2/\pi^2$，其等号限制为 $f=A\sin(\pi x/(2L))$，它反射后恰好为整区间正弦，故常数最佳。若固定右端点则替换 $x$ 为 $L-x$。周期零均值时设 $c_k=L^{-1}\int f e^{-2\pi ikx/L}$，$c_0=0$，分部积分使用 $f(0)=f(L)$ 给导数系数 $(2\pi ik/L)c_k$。Parseval 得 $\|f'\|_2^2=L\sum_{k\ne0}(2\pi k/L)^2|c_k|^2\ge(2\pi/L)^2\|f\|_2^2$。取等要求非零系数仅 $k=\pm1$，即实正弦余弦组合，确有非零函数取等，常数最佳。
 
 </div>
 <div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
 
-对每个长度 $h=L/N$ 的区间，$f-\bar f_I$ 零平均，导数不变，故 $\|f-\bar f_I\|_{L^2(I)}^2\le h^2\|f'\|_{L^2(I)}^2/\pi^2$。求和后 $\|f-P_Nf\|_2\le h\|f'\|_2/\pi$。若所有 $\|f\|_2,\|f'\|_2\le M$，对任意 $\epsilon>0$ 先取 $N$ 使残差至多 $\epsilon/2$。投影 $P_N$ 是正交投影，其像在 $N$ 维空间半径 $M$ 的球内，有有限 $\epsilon/2$ 网，故原集合有有限 $\epsilon$ 网。全有界集合在完备度量空间中的闭包紧致（依次用有限 $2^{-j}$ 网抽取 Cauchy 子列再由完备性取极限），因此每个序列都有 $L^2$ 收敛子列。
+对每个长度 $h=L/N$ 的区间，$f-\bar f_I$ 零平均，导数不变，故 $\|f-\bar f_I\|_{L^2(I)}^2\le h^2\|f'\|_{L^2(I)}^2/\pi^2$。求和后 $\|f-P_Nf\|_2\le h\|f'\|_2/\pi$。若所有 $\|f\|_2,\|f'\|_2\le M$，对任意 $\epsilon>0$ 先选取 $N$ 使残差至多 $\epsilon/2$。投影 $P_N$ 是正交投影，其像在 $N$ 维空间半径 $M$ 的球内，有有限 $\epsilon/2$ 网，故原集合有有限 $\epsilon$ 网。全有界集合在完备度量空间中的闭包紧致（依次用有限 $2^{-j}$ 网抽取 Cauchy 子列再由完备性取极限），因此每个序列都有 $L^2$ 收敛子列。
 
 </div>
 
@@ -6551,17 +6551,17 @@ $$
 \beta A_\epsilon\le r_\epsilon+p\int_\epsilon^L x^{-\beta}|f|^{p-1}|f'|
 \le r_\epsilon+p A_\epsilon^{(p-1)/p} E^{1/p},
 $$
-其中 $r_\epsilon=\epsilon^{-\beta}|f(\epsilon)|^p\to0$，权指数满足 $(-\beta-1)(p-1)/p+\alpha/p=-\beta$。若 $A_\epsilon\ge1$，除以 $A_\epsilon^{(p-1)/p}$ 得 $\beta A_\epsilon^{1/p}\le r_\epsilon+pE^{1/p}$；若小于 $1$ 自然受控。因此单调收敛得到有限 $A$，再令 $\epsilon\downarrow0$，若 $A>0$ 除后得 $A\le(p/\beta)^pE$，为零时亦成立。
+其中 $r_\epsilon=\epsilon^{-\beta}|f(\epsilon)|^p\to0$，权指数满足 $(-\beta-1)(p-1)/p+\alpha/p=-\beta$。若 $A_\epsilon\ge1$，除以 $A_\epsilon^{(p-1)/p}$ 得 $\beta A_\epsilon^{1/p}\le r_\epsilon+pE^{1/p}$；若小于 $1$ 则已有界。因此单调收敛得到有限 $A$，再令 $\epsilon\downarrow0$，若 $A>0$ 除后得 $A\le(p/\beta)^pE$，为零时结论亦成立。
 
 </div>
 <div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
 
-取 $f_\delta=x^{a}$，$a=\beta/p+\delta>0$。左积分指数 $\alpha-p+pa=-\beta-1+\beta+p\delta=p\delta-1$，右边导数能量指数 $\alpha+p(a-1)$ 同样如此，故 $A=L^{p\delta}/(p\delta)$、$E=a^p A$。比值趋于 $(p/\beta)^p$，证明最佳。若非零取等，$A,E>0$。极限分部积分中边界右端项为 $-L^{-\beta}|f(L)|^p$，Hölder 与符号界的取等要求该项为零，并且 $|f|^{p-2}ff'=|f|^{p-1}|f'|$ 几乎处处。于是 $(|f|^p)'=p|f|^{p-2}ff'\ge0$，故 $|f|^p$ 非减且右端为零，只能恒零，矛盾。
+取 $f_\delta=x^{a}$，$a=\beta/p+\delta>0$。左积分指数 $\alpha-p+pa=-\beta-1+\beta+p\delta=p\delta-1$，右边导数能量指数 $\alpha+p(a-1)$ 同样如此，故 $A=L^{p\delta}/(p\delta)$、$E=a^p A$。比值趋于 $(p/\beta)^p$，证明最佳。若非零函数取等，$A,E>0$。极限分部积分中边界右端项为 $-L^{-\beta}|f(L)|^p$，Hölder 与符号界的取等要求该项为零，并且 $|f|^{p-2}ff'=|f|^{p-1}|f'|$ 几乎处处。于是 $(|f|^p)'=p|f|^{p-2}ff'\ge0$，故 $|f|^p$ 非减且右端为零，只能恒零，矛盾。
 
 </div>
 <div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
 
-无权取 $\alpha=0,\beta=p-1$；对任意 $g\in L^p(0,L)$，其原函数 $f(x)=\int_0^x g(t)dt$ 绝对连续、$f(0)=0$，因此 $\|Hg\|_p\le p/(p-1)\|g\|_p$。上一题的幂函数导数作为 $g$ 使范数比逼近该值，故最佳。$p=1$ 时取 $g=1_{(0,\epsilon)}$，$\|g\|_1=\epsilon$，$Hg=1$ 在 $(0,\epsilon)$ 上、$\epsilon/x$ 在 $(\epsilon,L)$ 上，范数为 $\epsilon(1+\log(L/\epsilon))$，比值发散。对 $p>1,\alpha\ge p-1$，取 $f=x^\delta$ 则两端共同积分 $\int_0^L x^{\alpha-p+p\delta}dx$ 有限，因为指数大于 $-1$；右端额外乘 $\delta^p$，故比值 $\delta^{-p}$ 发散，不存在有限统一常数。
+无权取 $\alpha=0,\beta=p-1$；对任意 $g\in L^p(0,L)$，其原函数 $f(x)=\int_0^x g(t)dt$ 绝对连续、$f(0)=0$，因此 $\|Hg\|_p\le p/(p-1)\|g\|_p$。上一题的幂函数导数作为 $g$ 使范数比逼近该值，故最佳。$p=1$ 时取 $g=1_{(0,\epsilon)}$，$\|g\|_1=\epsilon$，$Hg=1$ 在 $(0,\epsilon)$ 上、$\epsilon/x$ 在 $(\epsilon,L)$ 上，范数为 $\epsilon(1+\log(L/\epsilon))$，比值发散。对 $p>1,\alpha\ge p-1$，取 $f=x^\delta$ 则两端共有的积分 $\int_0^L x^{\alpha-p+p\delta}dx$ 有限，因为指数大于 $-1$；右端额外乘 $\delta^p$，故比值 $\delta^{-p}$ 发散，不存在有限统一常数。
 
 </div>
 <div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
@@ -6584,12 +6584,12 @@ $$
 </div>
 <div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
 
-$ff'\in L^1$，且 $f^2$ 的局部导数为 $2ff'$，两端极限为零。因此 $f(x)^2=2\int_{-\infty}^x ff'=-2\int_x^\infty ff'$，两等式平均得到 $f(x)^2\le\int|ff'|\le\|f\|_2\|f'\|_2$。非零取等时最大点 $x_0$ 存在，积分符号不等式要求左边 $ff'\ge0$、右边 $ff'\le0$；Cauchy–Schwarz 等号给 $|f'|=\lambda|f|$，$\lambda=\|f'\|_2/\|f\|_2>0$。所以左右分别 $f'=\lambda f$、$f'=-\lambda f$ 几乎处处，在零点也由绝对值等式成立。积分因子求解并用连续拼接，得 $f=C e^{-\lambda|x-x_0|}$。它的平方范数是 $C^2/\lambda$，导数平方范数 $C^2\lambda$，一致平方范数 $C^2$，确实取等。再以 $2\|f\|_2\|f'\|_2\le\|f\|_2^2+\|f'\|_2^2$ 得非齐次能量常数 $1/\sqrt2$，令 $\lambda=1$ 即非零取等，故最佳。
+$ff'\in L^1$，且 $f^2$ 的局部导数为 $2ff'$，两端极限为零。因此 $f(x)^2=2\int_{-\infty}^x ff'=-2\int_x^\infty ff'$，两等式平均得到 $f(x)^2\le\int|ff'|\le\|f\|_2\|f'\|_2$。非零函数取等时最大点 $x_0$ 存在，积分中的符号估计要求左边 $ff'\ge0$、右边 $ff'\le0$；Cauchy–Schwarz 等号给 $|f'|=\lambda|f|$，$\lambda=\|f'\|_2/\|f\|_2>0$。所以左右分别 $f'=\lambda f$、$f'=-\lambda f$ 几乎处处，在零点也由绝对值等式成立。积分因子求解并用连续拼接，得 $f=C e^{-\lambda|x-x_0|}$。它的平方范数是 $C^2/\lambda$，导数平方范数 $C^2\lambda$，上确界范数的平方 $C^2$，确实取等。再以 $2\|f\|_2\|f'\|_2\le\|f\|_2^2+\|f'\|_2^2$ 得非齐次能量常数 $1/\sqrt2$，令 $\lambda=1$ 即非零函数取等，故最佳。
 
 </div>
 <div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
 
-半轴上同样趋零至右侧无穷，故 $f(x)^2=-2\int_x^\infty ff'\le2\|f\|_2\|f'\|_2$。取 $f=C e^{-\lambda x}$，平方范数分别为 $C^2/(2\lambda),C^2\lambda/2$，一致平方范数为 $C^2$，即常数 $2$ 取等。若额外 $f(0)=0$，延拓至负半轴为零后局部绝对连续、范数不变，从实线不等式得常数 $1$。非零等号不可能，因为实线指数极值函数整个负半轴并非零。令 $g=e^{-|x|}$、$f_R(x)=\chi(x)g(x-R)$，$R>1$，$\chi(0)=0,\chi=1$ 在 $[1,\infty)$、$\chi'$ 有界。其零延拓与全实线平移 $g(x-R)$ 只在 $x\le1$ 有差异，函数及导数的平方积分差由指数尾和截断导数界趋零；一致范数皆一，故范数比趋一，证明最佳。
+半轴上同样在正无穷远处趋于零，故 $f(x)^2=-2\int_x^\infty ff'\le2\|f\|_2\|f'\|_2$。取 $f=C e^{-\lambda x}$，平方范数分别为 $C^2/(2\lambda),C^2\lambda/2$，上确界范数的平方为 $C^2$，即常数 $2$ 取等。若额外 $f(0)=0$，延拓至负半轴为零后局部绝对连续、范数不变，从实线不等式得常数 $1$。非零等号不可能，因为实线指数极值函数整个负半轴并非零。令 $g=e^{-|x|}$、$f_R(x)=\chi(x)g(x-R)$，$R>1$，$\chi(0)=0,\chi=1$ 在 $[1,\infty)$、$\chi'$ 有界。其零延拓与全实线平移 $g(x-R)$ 只在 $x\le1$ 有差异，函数及导数的平方积分差由指数尾和截断导数界趋零；上确界范数皆一，故所求范数之比趋于一，证明最佳。
 
 </div>
 <div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
@@ -6599,7 +6599,7 @@ $ff'\in L^1$，且 $f^2$ 的局部导数为 $2ff'$，两端极限为零。因此
 </div>
 <div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
 
-两个能量范数统一有界使一致范数也有界，且第一题给统一 $1/2$-Hölder 模，故各紧区间上由 Arzelà–Ascoli 有一致收敛子列。递增紧区间作对角抽取产生局部一致收敛。若 $g$ 是非零紧支撑光滑函数，平移 $g(x-jR)$（$R$ 超过支撑直径）使支撑互不相交、两个能量范数不变，局部一致趋零但任意两项 $L^2$ 距离为 $\sqrt2\|g\|_2$，故无全域强收敛子列。高 Hölder 指数失败可取 $f_\epsilon=\sqrt\epsilon\,\psi(x/\epsilon)$，其中 $\psi$ 非常值 Lipschitz 紧支撑，且 $\|f_\epsilon'\|_2=\|\psi'\|_2$、$\|f_\epsilon\|_2=\epsilon\|\psi\|_2$。两点 $\epsilon a,\epsilon b$ 的指数 $\alpha>1/2$ 差商为 $\epsilon^{1/2-\alpha}$ 乘固定正数，趋无穷。
+函数与导数的平方范数一致有界使上确界范数也有界，且第一题给出一致的 $1/2$ 阶 Hölder 连续模，故各紧区间上由 Arzelà–Ascoli 有一致收敛子列。递增紧区间作对角抽取产生局部一致收敛。若 $g$ 是非零紧支撑光滑函数，平移 $g(x-jR)$（$R$ 超过支撑直径）使支撑互不相交、两个能量范数不变，局部一致趋零但任意两项 $L^2$ 距离为 $\sqrt2\|g\|_2$，故无全域强收敛子列。高 Hölder 指数失败可取 $f_\epsilon=\sqrt\epsilon\,\psi(x/\epsilon)$，其中 $\psi$ 为非恒定且紧支撑的 Lipschitz 函数，且 $\|f_\epsilon'\|_2=\|\psi'\|_2$、$\|f_\epsilon\|_2=\epsilon\|\psi\|_2$。两点 $\epsilon a,\epsilon b$ 的指数 $\alpha>1/2$ 差商为 $\epsilon^{1/2-\alpha}$ 乘固定正数，趋无穷。
 
 </div>
 
@@ -6636,7 +6636,7 @@ $f$ 非零时其范数正且有限，可除去共同因子；零函数显然。�
 </div>
 <div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
 
-缩放 $f_\lambda(x)=f(\lambda x)$ 给 $\|f_\lambda\|_q=\lambda^{-d/q}\|f\|_q$、$\|\nabla f_\lambda\|_p=\lambda^{1-d/p}\|\nabla f\|_p$。若统一齐次界成立，取非零测试函数并任意缩放，则两指数必须相同，即 $1/q=1/p-1/d$。对 $C_c^\infty$ 的 $W^{1,p}$-范数完备化，任意 Cauchy 序列 $f_n$ 的梯度差趋零，由 Sobolev 式 $f_n$ 在 $L^{p^*}$ 中也 Cauchy，得到极限。其与 $L^p$ 极限在每个有限测度球上依测度相同，故几乎处处相同，嵌入不等式取范数极限保持。局部则令 $\chi=1$ 于 $B_R$、支撑于 $B_{2R}$、$|\nabla\chi|\le C/R$，用全域式于 $\chi f$，并由 $\nabla(\chi f)=\chi\nabla f+f\nabla\chi$ 及三角不等式给 $\|f\|_{L^{p^*}(B_R)}\le C_{d,p}(\|\nabla f\|_{L^p(B_{2R})}+R^{-1}\|f\|_{L^p(B_{2R})})$。
+缩放 $f_\lambda(x)=f(\lambda x)$ 给 $\|f_\lambda\|_q=\lambda^{-d/q}\|f\|_q$、$\|\nabla f_\lambda\|_p=\lambda^{1-d/p}\|\nabla f\|_p$。若统一齐次界成立，取非零测试函数并任意缩放，则两指数必须相同，即 $1/q=1/p-1/d$。对 $C_c^\infty$ 的 $W^{1,p}$-范数完备化，任意 Cauchy 序列 $f_n$ 的梯度差趋零，由 Sobolev 式 $f_n$ 在 $L^{p^*}$ 中也 Cauchy，得到极限。在每个有限测度球上，两种范数收敛均蕴含依测度收敛，故两个极限几乎处处相同，嵌入不等式取范数极限保持。局部则令 $\chi=1$ 于 $B_R$、支撑于 $B_{2R}$、$|\nabla\chi|\le C/R$，用全域式于 $\chi f$，并由 $\nabla(\chi f)=\chi\nabla f+f\nabla\chi$ 及三角不等式给 $\|f\|_{L^{p^*}(B_R)}\le C_{d,p}(\|\nabla f\|_{L^p(B_{2R})}+R^{-1}\|f\|_{L^p(B_{2R})})$。
 
 </div>
 <div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
@@ -6645,7 +6645,7 @@ $f$ 非零时其范数正且有限，可除去共同因子；零函数显然。�
 $$
 \|\nabla f_n\|_d^d=\frac{|\mathbb S^{d-1}|}{n}\int_{e^{-n}}^1 dr/r=|\mathbb S^{d-1}|.
 $$
-又 $\|f_n\|_d^d\le|\mathbb S^{d-1}|n^{-1}\int_0^1r^{d-1}(\log(1/r))^d dr$，令 $r=e^{-u}$ 得有限常积分乘 $n^{-1}$，而一致范数为 $n^{1-1/d}\to\infty$。取非负单位质量平滑核 $\varphi_{\epsilon_n}$，支撑半径 $\epsilon_n<e^{-n}/2$，则 $F_n=f_n*\varphi_{\epsilon_n}$ 在 $B_2$ 中紧支撑光滑，$F_n(0)=n^{1-1/d}$（平台内平均不变）。分布导数卷积公式及 Minkowski（对核加权平均）得 $\|\nabla F_n\|_d\le\|\nabla f_n\|_d,\ \|F_n\|_d\le\|f_n\|_d$。所以同一固定球内的光滑函数也具有有界两种能量但无界一致范数，排除了该临界嵌入。
+又 $\|f_n\|_d^d\le|\mathbb S^{d-1}|n^{-1}\int_0^1r^{d-1}(\log(1/r))^d dr$，令 $r=e^{-u}$ 得到一个有限常数乘以 $n^{-1}$，而上确界范数为 $n^{1-1/d}\to\infty$。取非负单位质量平滑核 $\varphi_{\epsilon_n}$，支撑半径 $\epsilon_n<e^{-n}/2$，则 $F_n=f_n*\varphi_{\epsilon_n}$ 在 $B_2$ 中紧支撑光滑，$F_n(0)=n^{1-1/d}$（平台内平均不变）。分布导数卷积公式及 Minkowski（对核加权平均）得 $\|\nabla F_n\|_d\le\|\nabla f_n\|_d,\ \|F_n\|_d\le\|f_n\|_d$。所以同一固定球内的光滑函数也具有有界两种能量但无界上确界范数，排除了该临界嵌入。
 
 </div>
 
@@ -6653,7 +6653,7 @@ $$
 
 <div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
 
-令 $h=y-x$，双积分按 Tonelli 变成 $\int |h|^{-d-2s}\|u(\cdot+h)-u\|_2^2dh$。酉 Fourier 的平移公式及 Plancherel 给平方差为 $\int |e^{ih\cdot\xi}-1|^2|\widehat u(\xi)|^2d\xi$。均为非负，因此无需能量先有限就可再用 Tonelli 换序。对 $\xi\ne0$，旋转坐标使 $h\cdot\xi=|\xi|h_1$，再置 $\widetilde h=|\xi|h$，使内层变成 $|\xi|^{2s}C_{d,s}$；$\xi=0$ 时双方零。常数内部在 $|h|\le1$ 处由 $|h|^2$ 控制，径向积分 $\int_0^1r^{1-2s}dr$ 有限；在 $|h|\ge1$ 处由四控制，$\int_1^\infty r^{-1-2s}dr$ 有限。常数非零、有限，故得扩展值恒等式（积分可能无穷，但无正负抵消）。
+令 $h=y-x$，双积分按 Tonelli 变成 $\int |h|^{-d-2s}\|u(\cdot+h)-u\|_2^2dh$。酉 Fourier 的平移公式及 Plancherel 表明差分的平方范数为 $\int |e^{ih\cdot\xi}-1|^2|\widehat u(\xi)|^2d\xi$。均为非负，因此无需能量先有限就可再用 Tonelli 换序。对 $\xi\ne0$，旋转坐标使 $h\cdot\xi=|\xi|h_1$，再置 $\widetilde h=|\xi|h$，使内层变成 $|\xi|^{2s}C_{d,s}$；$\xi=0$ 时双方零。常数内部在 $|h|\le1$ 处由 $|h|^2$ 控制，径向积分 $\int_0^1r^{1-2s}dr$ 有限；在 $|h|\ge1$ 处由四控制，$\int_1^\infty r^{-1-2s}dr$ 有限。常数非零、有限，故得扩展值恒等式（积分可能无穷，但无正负抵消）。
 
 </div>
 <div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
@@ -6662,12 +6662,12 @@ $$
 $$
 C_{d,s}=\frac{2\pi^{d/2}}{\Gamma(d/2+s)}\int_0^\infty t^{s-1}(1-e^{-1/(4t)})dt.
 $$
-置 $r=1/(4t)$，积分等于 $4^{-s}\int_0^\infty r^{-s-1}(1-e^{-r})dr$。分部积分取 $-r^{-s}/s$ 为原函数，两端乘积 $r^{-s}(1-e^{-r})$ 在零端以 $r^{1-s}$ 趋零，无穷端以 $r^{-s}$ 趋零，遂等于 $4^{-s}\Gamma(1-s)/s$。得到 $C_{d,s}=2\pi^{d/2}\Gamma(1-s)/(4^s s\Gamma(d/2+s))$。代 $d=1,s=1/2$，$\Gamma(1/2)=\sqrt\pi,\Gamma(1)=1$，得 $2\pi$。
+置 $r=1/(4t)$，积分等于 $4^{-s}\int_0^\infty r^{-s-1}(1-e^{-r})dr$。分部积分取 $-r^{-s}/s$ 为原函数，两端乘积 $r^{-s}(1-e^{-r})$ 在零端以 $r^{1-s}$ 趋零，无穷端以 $r^{-s}$ 趋零，从而等于 $4^{-s}\Gamma(1-s)/s$。得到 $C_{d,s}=2\pi^{d/2}\Gamma(1-s)/(4^s s\Gamma(d/2+s))$。代 $d=1,s=1/2$，$\Gamma(1/2)=\sqrt\pi,\Gamma(1)=1$，得 $2\pi$。
 
 </div>
 <div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
 
-对 $a\ge0$，$\max(1,a^s)\le(1+a)^s\le1+a^s$：上界由函数 $(1+a)^s-a^s$ 的导数非正且在零取一证明，下界直接。再用 $\max(1,a^s)\ge(1+a^s)/2$，取 $a=|\xi|^2$ 并积分，借前题将加权齐次项等于 $C_{d,s}^{-1}[u]^2_{s,2}$，得等价范数。Fourier 等距到正权加权 $L^2$，因此 Hilbert。截断 Fourier 尾后在稍大球中以 $C_c^\infty$ 逼近，因权在球内有界而仍加权收敛；反变换这些函数均 Schwartz，故稠密。Hölder 以指数 $1/s,1/(1-s)$ 给
+对 $a\ge0$，$\max(1,a^s)\le(1+a)^s\le1+a^s$：上界由函数 $(1+a)^s-a^s$ 的导数非正且在零取一证明，下界直接。再用 $\max(1,a^s)\ge(1+a^s)/2$，取 $a=|\xi|^2$ 并积分，借前题将加权齐次项等于 $C_{d,s}^{-1}[u]^2_{s,2}$，得等价范数。Fourier 等距到正权加权 $L^2$，因此 Hilbert。截断频域的尾部后在稍大球中以 $C_c^\infty$ 逼近，因权在球内有界而仍加权收敛；这些函数的 Fourier 逆变换均为 Schwartz 函数，故稠密。Hölder 以指数 $1/s,1/(1-s)$ 给
 $$
 \int(1+|\xi|^2)^s|\widehat u|^2\le
 (\int (1+|\xi|^2)|\widehat u|^2)^s(\int|\widehat u|^2)^{1-s},

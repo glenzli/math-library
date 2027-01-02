@@ -1,6 +1,6 @@
 # 第一百零八章 分数阶 Sobolev 能量的 Fourier 表示、精确常数与端点极限
 
-前两章的 Sobolev 不等式以通常的一阶导数度量函数的空间变化。对不具有通常导数，却在空间上有一定规律性的函数，一种自然的做法是累计两点差的平方，并按两点距离的适当负幂加权。另一种做法则是在 Fourier 频率上给高频分量增加分数次幂权。本章证明在全空间的平方可积理论里，这两种能量不只是同阶，而且以一个可显式计算的维数与指数常数精确相等，随后辨认它们趋向零阶及一阶时的归一化。
+分数阶 Sobolev 能量可以通过两点差分的加权平方积分定义，也可通过 Fourier 频率上的分数次幂定义。本章在全空间的平方可积函数类中证明二者的精确恒等式，求出依赖维数和分数阶指数的归一化常数，再研究非齐次空间、插值及零阶和一阶端点极限。
 
 ## 108.1 二次差分能量与 Fourier 规范
 
@@ -8,40 +8,40 @@
 $$
 \widehat u(\xi)=(2\pi)^{-d/2}\int_{\mathbb R^d}e^{-ix\cdot\xi}u(x)\,dx .
 $$
-先令 $u$ 为 Schwartz 函数，也允许复值。定义 Gagliardo 半范数的平方（双积分计数两种有序方向，不加 $1/2$）
+先令 $u$ 为 Schwartz 函数，也允许复值。定义 Gagliardo 半范数的平方（双积分对有序点对计数，不加 $1/2$）
 $$
 [u]_{s,2}^2=\int_{\mathbb R^d}\int_{\mathbb R^d}
 \frac{|u(x)-u(y)|^2}{|x-y|^{d+2s}}dx\,dy.
 $$
-把差向量记为 $h=y-x$，内层积分就是 $\|u(\cdot+h)-u\|_2^2$。当 $|h|\le1$，由沿线积分 $u(x+h)-u(x)=\int_0^1 h\cdot\nabla u(x+\theta h)d\theta$ 和 Minkowski 得 $\|u(\cdot+h)-u\|_2\le |h|\|\nabla u\|_2$；当 $|h|\ge1$，三角不等式给界 $2\|u\|_2$。因此外层在原点的径向可积性为 $\int_0^1 r^{1-2s}dr<\infty$，而无穷端为 $\int_1^\infty r^{-1-2s}dr<\infty$。范围 $0<s<1$ 恰由这两个积分分别保证。
+令差向量 $h=y-x$，内层积分为 $\|u(\cdot+h)-u\|_2^2$。当 $|h|\le1$，由沿线积分 $u(x+h)-u(x)=\int_0^1 h\cdot\nabla u(x+\theta h)d\theta$ 和 Minkowski 得 $\|u(\cdot+h)-u\|_2\le |h|\|\nabla u\|_2$；当 $|h|\ge1$，三角不等式给界 $2\|u\|_2$。因此原点附近的径向积分由 $\int_0^1 r^{1-2s}dr$ 控制，无穷远处由 $\int_1^\infty r^{-1-2s}dr$ 控制。这两个积分的有限性对应于 $0<s<1$。
 
-对于更一般 $u\in L^2(\mathbb R^d)$，同样定义双积分，允许值为 $+\infty$。平移变换公式及 Plancherel 定理给
+对于一般的 $u\in L^2(\mathbb R^d)$，同样定义双积分，允许值为 $+\infty$。平移变换公式及 Plancherel 定理给
 $$
 \int|u(x+h)-u(x)|^2dx
 =\int |e^{ih\cdot\xi}-1|^2|\widehat u(\xi)|^2d\xi .
 $$
-对非负函数使用 Tonelli（无需事先知道能量有限）便得到
+应用 Tonelli 定理（无需事先知道能量有限）便得到
 $$
 [u]_{s,2}^2=\int_{\mathbb R^d}|\widehat u(\xi)|^2
 \left(\int_{\mathbb R^d}\frac{|e^{ih\cdot\xi}-1|^2}{|h|^{d+2s}}dh\right)d\xi .
 $$
-若 $\xi\ne0$，先旋转将 $\xi/|\xi|$ 移至第一坐标方向，再按 $|\xi|$ 缩放 $h$，内层等于 $C_{d,s}|\xi|^{2s}$，其中
+若 $\xi\ne0$，先旋转坐标，将 $\xi/|\xi|$ 移至第一坐标方向，再按 $|\xi|$ 缩放 $h$，内层等于 $C_{d,s}|\xi|^{2s}$，其中
 $$
 C_{d,s}=\int_{\mathbb R^d}\frac{2(1-\cos h_1)}{|h|^{d+2s}}dh.
 $$
-$\xi=0$ 时内层零，公式也成立。常数有限且严格正，因为小 $h$ 时分子至多 $|h|^2$、大 $h$ 时至多四，并在非空开集严格正。因此对所有 $L^2$ 函数有扩展值恒等式
+$\xi=0$ 时内层零，公式也成立。该常数有限且严格为正，因为当 $|h|\le1$ 时分子至多 $|h|^2$、当 $|h|\ge1$ 时至多四，并在非空开集严格正。因此对所有 $L^2$ 函数有扩展值恒等式
 $$
 \boxed{[u]_{s,2}^2=C_{d,s}\int |\xi|^{2s}|\widehat u(\xi)|^2d\xi.}
 $$
 
 ## 108.2 精确常数的 Gaussian–Gamma 计算
 
-通过 Gamma 积分代换，
+由 Gamma 积分表示，
 $$
 |h|^{-d-2s}=\frac1{\Gamma(d/2+s)}\int_0^\infty t^{d/2+s-1}e^{-t|h|^2}dt,
 \qquad h\ne0.
 $$
-被积因子 $1-\cos h_1$ 非负，可 Tonelli 交换两积分。Gaussian Fourier 积分给
+被积因子 $1-\cos h_1$ 非负，由 Tonelli 定理可交换积分次序。高斯函数的 Fourier 积分给
 $$
 \int_{\mathbb R^d}(1-\cos h_1)e^{-t|h|^2}dh
 =(\pi/t)^{d/2}(1-e^{-1/(4t)}).
@@ -50,7 +50,7 @@ $$
 $$
 C_{d,s}=\frac{2\pi^{d/2}}{\Gamma(d/2+s)}\int_0^\infty t^{s-1}(1-e^{-1/(4t)})dt .
 $$
-置 $r=1/(4t)$，剩余积分为 $4^{-s}\int_0^\infty r^{-s-1}(1-e^{-r})dr$。利用分部积分，其边界项 $r^{-s}(1-e^{-r})$ 在零端趋零（因为 $s<1$），无穷端也趋零（$s>0$），所以
+置 $r=1/(4t)$，剩余积分为 $4^{-s}\int_0^\infty r^{-s-1}(1-e^{-r})dr$。利用分部积分，其边界项 $r^{-s}(1-e^{-r})$ 在零点附近趋零（因为 $s<1$），无穷远处也趋零（$s>0$），所以
 $$
 \int_0^\infty r^{-s-1}(1-e^{-r})dr
 =\frac1s\int_0^\infty r^{-s}e^{-r}dr=\frac{\Gamma(1-s)}s .
@@ -74,7 +74,7 @@ $$
 \le\|u\|_{H^s}^2
 \le\|u\|_2^2+C_{d,s}^{-1}[u]_{s,2}^2.
 $$
-两种非齐次范数决定同一个空间。这是 Hilbert 空间，因为 Fourier 变换将它等距映至按正权 $(1+|\xi|^2)^s$ 的加权 $L^2$，后者完备。Schwartz 函数在其中稠密：先截断频域到有限半径，使加权尾趋零，再在稍大球内对截断作通常 $L^2$ 的紧支撑光滑逼近（此处权有共同有限上下界），最后反变换这些紧支撑光滑频域函数得到 Schwartz 函数。
+两种非齐次范数决定同一个空间。Fourier 变换是该空间到带正权 $(1+|\xi|^2)^s$ 的加权 $L^2$ 空间的等距同构，故 $H^s$ 为 Hilbert 空间。Schwartz 函数在其中稠密：先截断频域到有限半径，使加权尾趋零，再在稍大的球内用紧支撑光滑函数作 $L^2$ 逼近（此处权有共同有限上下界），最后反变换这些紧支撑光滑频域函数得到 Schwartz 函数。
 
 若 $u\in H^1$，Hölder 在频域给直接插值
 $$
@@ -86,7 +86,7 @@ $$
 
 ## 108.4 尺度与两端极限
 
-令 $u_\lambda(x)=u(\lambda x)$，$\lambda>0$。直接在物理双积分中代换，得到
+令 $u_\lambda(x)=u(\lambda x)$，$\lambda>0$。直接在空间变量的双重积分中换元，得到
 $$
 \|u_\lambda\|_2^2=\lambda^{-d}\|u\|_2^2,\qquad
 [u_\lambda]_{s,2}^2=\lambda^{2s-d}[u]_{s,2}^2.
@@ -118,7 +118,7 @@ $$
 </div>
 <div data-mb-exercise="ch108-ex02">
 
-利用 Gaussian 积分与 Gamma 分部积分计算精确常数，核对 $C_{1,1/2}$。
+利用高斯积分和 Gamma 积分求出精确常数，并核对 $C_{1,1/2}$。
 
 </div>
 <div data-mb-exercise="ch108-ex03">
@@ -128,7 +128,7 @@ $$
 </div>
 <div data-mb-exercise="ch108-ex04">
 
-证明尺度律，并分别计算 $s\uparrow1$ 与 $s\downarrow0$ 时的归一化能量极限。
+证明缩放关系，并分别计算 $s\uparrow1$ 与 $s\downarrow0$ 时的归一化能量极限。
 
 </div>
 <div data-mb-exercise="ch108-ex05">
