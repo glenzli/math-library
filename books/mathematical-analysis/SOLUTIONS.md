@@ -5443,7 +5443,7 @@ $$
 
 <div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
 
-对于 $\psi(t)=t^\alpha$，
+对于 $\psi(t)=t^\alpha$，$0<\alpha<1$，
 
 $$
 m_t=\alpha t^{\alpha-1},\quad v_t=\alpha(1-\alpha)t^{\alpha-2},
@@ -5456,7 +5456,7 @@ $$
 
 <div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
 
-$\psi'$ 为严格递减且指数 $\alpha-1<0$ 的正则变化函数。令 $b=c^{-1/(1-\alpha)}$，取任意 $0<b_-<b<b_+$。由 $b_\pm^{\alpha-1}$ 的严格大小关系及 $\psi'(t_x)=x$，
+由第91.2节，$\psi'$ 严格递减、最终为正、趋于零且具有正则变化指数 $\alpha-1<0$。固定 $c>0$；$x$ 充分小时两个逆值 $t_x,t_{cx}$ 均存在且趋于无穷。令 $b=c^{-1/(1-\alpha)}$，取任意 $0<b_-<b<b_+$。由 $b_\pm^{\alpha-1}$ 的严格大小关系及 $\psi'(t_x)=x$，
 
 $$
 \frac{\psi'(b_-t_x)}x\to b_-^{\alpha-1}>c,\qquad
@@ -5482,7 +5482,7 @@ $$
 (1+\delta)m_u=(1+\epsilon/2)(1-\epsilon)x=(1-\epsilon/2-\epsilon^2/2)x<x.
 $$
 
-因此 $E_x=[(1-\delta)m_u,(1+\delta)m_u]$ 对应的随机事件包含于 $\{X\le x\}$。两个概率测度等价，逆 Radon–Nikodym 导数为 $d\mathbb P/d\mathbb P_u=e^{uX-\psi(u)}$。在 $E_x$ 上 $X\ge(1-\delta)m_u$，于是
+因此 $E_x=\{(1-\delta)m_u\le X\le(1+\delta)m_u\}$包含于 $\{X\le x\}$。两个概率测度等价，逆 Radon–Nikodym 导数为 $d\mathbb P/d\mathbb P_u=e^{uX-\psi(u)}$。在 $E_x$ 上 $X\ge(1-\delta)m_u$，于是
 
 $$
 \mathbb P(X\le x)\ge\int_{E_x}e^{uX-\psi(u)}d\mathbb P_u
@@ -5535,7 +5535,7 @@ $$
 +O(u^4 t^{-\alpha}).
 $$
 
-固定 $M$ 时，充分大 $t$ 保证 $|v|\le1/2$，Taylor 四阶余项常数统一，故余项为 $O_M(t^{-\alpha})$。这里对数取在 $u=0$ 值为零的连续选择。
+固定 $M>0$ 时，充分大 $t$ 保证 $|v|\le1/2$，Taylor 四阶余项常数统一，故余项为 $O_{\alpha,M}(t^{-\alpha})$。这里对数取在 $u=0$ 值为零的连续选择。
 
 </div>
 <div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
@@ -5547,7 +5547,7 @@ p_t^{(k)}(y)-\varphi^{(k)}(y)=\frac1{2\pi}
 \int_{\mathbb R}(-iu)^k e^{-iuy}(\chi_t(u)-e^{-u^2/2})du .
 $$
 
-绝对值不超过去掉振荡因子后的绝对值积分乘以 $1/(2\pi)$，与 $y$ 无关。该积分由逐点收敛及加权的统一可积支配趋于零，故结论成立。逐点特征函数收敛不能自动控制无穷频率的质量，甚至不能保证特征函数可积；此处关键条件为第92.2节的全频估计。
+取绝对值得 $|p_t^{(k)}(y)-\varphi^{(k)}(y)|\le(2\pi)^{-1}\int_{\mathbb R}|u|^k|\chi_t(u)-e^{-u^2/2}|du$，与 $y$ 无关。该积分由逐点收敛及加权的统一可积支配趋于零，故结论成立。逐点特征函数收敛不能自动控制无穷频率的质量，甚至不能保证特征函数可积；此处关键条件为第92.2节的全频估计。
 
 </div>
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
@@ -5588,7 +5588,7 @@ F(x)\sim\frac3{2\sqrt\pi}(3x)^{1/4}
 \exp[-\tfrac23(3x)^{-1/2}].
 $$
 
-第92章第4题的密度渐近与此式指数及前因子常数相同，取密度与分布函数之比得到 $f_{1/3}(x)/F(x)\sim (3x)^{-5/4-1/4}=(3x)^{-3/2}=t_x$。
+习题 92.4的密度渐近与此式指数及前因子常数相同，取密度与分布函数之比得到 $f_{1/3}(x)/F(x)\sim (3x)^{-5/4-1/4}=(3x)^{-3/2}=t_x$。
 
 </div>
 <div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
@@ -5618,7 +5618,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
 
-设 $J(b)=\int_b^\infty e^{-z^2}dz$，$T(b)=e^{-b^2}/(2b)$。分部积分得到 $J=T-R$，其中 $0\le R\le J/(2b^2)$。整理有
+对 $b>0$，设 $J(b)=\int_b^\infty e^{-z^2}dz$，$T(b)=e^{-b^2}/(2b)$。分部积分得到 $J=T-R$，其中 $0\le R\le J/(2b^2)$。整理有
 
 $$
 \frac{T(b)}{1+1/(2b^2)}\le J(b)\le T(b).
@@ -5662,7 +5662,7 @@ $$
 </div>
 <div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
 
-设 $z=a_1+a_2+R$，其中 $|a_1|\le C\varepsilon|u|^3$、$|a_2|\le C\varepsilon^2|u|^4$、$|R|\le C\varepsilon^3|u|^5$。近频率范围保证 $|z|\le1$ 对充分小的 $\varepsilon$ 成立。于是
+设 $z=a_1+a_2+R$，其中 $|a_1|\le C\varepsilon|u|^3$、$|a_2|\le C\varepsilon^2|u|^4$、$|R|\le C\varepsilon^3|u|^5$。近频率范围 $|u|\le\varepsilon^{-1/10}$ 确保 $|z|\le1$ 对充分小的 $\varepsilon$ 成立。于是
 
 $$
 |e^z-1-a_1-a_2-a_1^2/2|
@@ -5704,7 +5704,7 @@ $$
 \frac d{dy}(bH_3(y)\varphi(y))\big|_{y=0}=-3b\varphi(0).
 $$
 
-第94.3节的导数一致余项给出所需结论。奇函数在零点取零值，但其一阶导数可以非零，故密度值的 $\varepsilon$ 阶修正消失和密度斜率的 $\varepsilon$ 阶修正同时成立。
+由第94.3节的一阶导数一致余项，得到 $p_t'(0)=-3b\varphi(0)\varepsilon+O_\alpha(\varepsilon^3)$。奇函数在零点取零值，但其一阶导数可以非零，故密度值的 $\varepsilon$ 阶修正消失和密度斜率的 $\varepsilon$ 阶修正同时成立。
 
 </div>
 
@@ -5736,7 +5736,7 @@ J(s)=\frac{e^{-s^2}}{2s}-\frac{e^{-s^2}}{4s^3}
 +\frac34\int_s^\infty z^{-4}e^{-z^2}dz.
 $$
 
-最后积分不超过 $s^{-4}J(s)\le s^{-4}e^{-s^2}/(2s)$，故相对于首项误差为 $O(s^{-4})$。在指数 $1/2$ 的情形 $s=1/(2\sqrt x)$，$F(x)=2J(s)/\sqrt\pi$，因而
+对 $s>0$，最后积分不超过 $s^{-4}J(s)\le s^{-4}e^{-s^2}/(2s)$，故相对于首项误差为 $O(s^{-4})$。在指数 $1/2$ 的情形 $s=1/(2\sqrt x)$，$F(x)=2J(s)/\sqrt\pi$，因而
 
 $$
 F(x)=2\sqrt{x/\pi}e^{-1/(4x)}[1-2x+O(x^2)].
@@ -5752,7 +5752,7 @@ $$
 </div>
 <div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
 
-$x-X=t_x^{-1}V_x$。由第95.4节取 $r=-1/2$，$\Gamma(r+1)=\sqrt\pi$，修正系数 $-r(r+1+\alpha)/(2A)=(1+2\alpha)/(8A)$，所以
+$x-X=t_x^{-1}V_x$。由第95.4节在原条件 $X\le x$ 下的矩公式取 $r=-1/2$，$\Gamma(r+1)=\sqrt\pi$，修正系数 $-r(r+1+\alpha)/(2A)=(1+2\alpha)/(8A)$，所以
 
 $$
 \mathbb E[(x-X)^{-1/2}\mid X\le x]
@@ -5760,7 +5760,7 @@ $$
 \left[1+\frac{1+2\alpha}{8A}t_x^{-\alpha}+O_\alpha(t_x^{-3\alpha/2})\right].
 $$
 
-而 $r=-1$ 时，$v^{-1}e^{-v}$ 在零附近不可积，不能使用支配收敛定理。事实上对充分小 $x$，第94章的 $p_{t_x}(0)$ 为严格正，连续性使 $h_x(v)$ 在零附近有正下界，因此该负一阶矩本身发散。
+而 $r=-1$ 时，$v^{-1}e^{-v}$ 在零附近不可积，不能使用支配收敛定理。事实上对充分小 $x$，第94章的 $p_{t_x}(0)$ 为严格正，连续性使 $h_x(v)$ 在零附近有正下界，故 $\int_0^\infty v^{-1}h_x(v)dv=\infty$，由 $x-X=t_x^{-1}V_x$ 知相应条件负一阶矩发散。
 
 </div>
 
@@ -5789,7 +5789,7 @@ $$
 </div>
 <div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
 
-当 $|v|\le t$，在 $s\in(1/t,2/t]$ 上，因函数 $(1-\cos a)/a^2$ 在 $[-2,2]$ 连续延拓且有严格正的最小值 $c$，有 $1-\cos(vs)\ge c(v/t)^2$。再用 $e^{-ts}\ge e^{-2}$ 以及区间质量 $\ge c_0\psi(t)$，得到
+令 $v=u/\sigma_t$，并取 $t$ 充分大，使第96.2节区间质量界对所有 $w\ge t$ 有效、$H_t\ge1$。当 $|v|\le t$，在 $s\in(1/t,2/t]$ 上，因函数 $(1-\cos a)/a^2$ 在 $[-2,2]$ 连续延拓且有严格正的最小值 $c$，有 $1-\cos(vs)\ge c(v/t)^2$。再用 $e^{-ts}\ge e^{-2}$ 以及区间质量 $\ge c_0\psi(t)$，得到
 
 $$
 -\log|\chi_t(u)|\ge e^{-2}cc_0\psi(t)(v/t)^2\ge c_1u^2
@@ -5826,7 +5826,7 @@ x=a\alpha t^{\alpha-1}+b\beta t^{\beta-1},\qquad
 H_t^2=a\alpha(1-\alpha)t^\alpha+b\beta(1-\beta)t^\beta .
 $$
 
-定义 $t_a=(a\alpha/x)^{1/(1-\alpha)}$，$I_a(x)=a t_a^\alpha-t_ax$。因为 $I(x)=\sup_{s>0}(\psi(s)-sx)$，在 $s=t_a$ 处代入即得
+定义 $t_a=(a\alpha/x)^{1/(1-\alpha)}$，$I_a(x)=a t_a^\alpha-t_ax$。$\psi$ 严格凹，故 $\psi'(t_x)=x$ 给出 $s\mapsto\psi(s)-sx$ 的唯一全局最大点，即 $I(x)=\sup_{s>0}(\psi(s)-sx)$。代入 $s=t_a$ 即得
 
 $$
 I(x)\ge I_a(x)+b t_a^\beta .

@@ -12,13 +12,13 @@ m_t=\alpha t^{\alpha-1},\quad
 \sigma_t^2=\alpha(1-\alpha)t^{\alpha-2}.
 $$
 
-在右半平面取主值幂 $z^\alpha$。Laplace 积分在该半平面全纯（紧子集的实部正下界允许在积分号下求导），由恒等定理有 $\mathbb Ee^{-zX}=e^{-z^\alpha}$。标准化变量 $Y_t=(X-m_t)/\sigma_t$ 在倾斜概率下的特征函数是
+在右半平面取主值幂 $z^\alpha$。Laplace 积分在该半平面全纯（对任意紧子集，取小于其实部正下界的 $\epsilon>0$，各阶导数由有界函数 $X^ke^{-\epsilon X}$ 控制，故可在积分号下求导），由恒等定理有 $\mathbb Ee^{-zX}=e^{-z^\alpha}$。标准化变量 $Y_t=(X-m_t)/\sigma_t$ 在倾斜概率下的特征函数是
 
 $$
 \chi_t(u)=\exp\left[t^\alpha-(t-iu/\sigma_t)^\alpha-iu m_t/\sigma_t\right].
 $$
 
-记 $v=u/(t\sigma_t)$，则 $t\sigma_t=\sqrt{\alpha(1-\alpha)}\,t^{\alpha/2}\to\infty$。对固定 $u$，利用
+记 $v=u/(t\sigma_t)$，则 $t\sigma_t=\sqrt{\alpha(1-\alpha)}\,t^{\alpha/2}\to\infty$。对固定 $u\in\mathbb R$，充分大的 $t$ 使 $|v|\le1/2$，此时 Taylor 展开具有统一余项
 
 $$
 (1-iv)^\alpha=1-i\alpha v+
@@ -35,13 +35,13 @@ $$
 H(v)=\operatorname{Re}(1-iv)^\alpha-1.
 $$
 
-对于 $v>0$，令 $\theta=\arctan v$ 和 $r=\sqrt{1+v^2}$，则
+对于 $v>0$，令 $\theta=\arctan v$、$r=\sqrt{1+v^2}$，利用 $(1-iv)^\alpha=r^\alpha e^{-i\alpha\theta}$ 及其复导数，得
 
 $$
 H'(v)=\alpha r^{\alpha-1}\sin((1-\alpha)\theta)>0.
 $$
 
-因此 $H(v)>0$ 当 $v\ne0$。在零附近有 $H(v)/v^2\to\alpha(1-\alpha)/2$，而在无穷远有 $H(v)/|v|^\alpha\to\cos(\alpha\pi/2)>0$。结合其在远离零的紧区间上的连续性，存在只依赖 $\alpha$ 的 $c>0$，使
+因此由 $H(0)=0$ 及偶性得 $H(v)>0$（$v\ne0$）。在零附近有 $H(v)/v^2\to\alpha(1-\alpha)/2$，而在无穷远有 $H(v)/|v|^\alpha\to\cos(\alpha\pi/2)>0$。结合其在远离零的紧区间上的连续性，存在只依赖 $\alpha$ 的 $c>0$，使
 
 $$
 H(v)\ge
@@ -51,7 +51,7 @@ c |v|^\alpha,& |v|\ge1.
 \end{cases}
 $$
 
-于是当 $t\ge1$，若 $|u|\le t\sigma_t$，有
+由特征函数精确式知 $|\chi_t(u)|=\exp[-t^\alpha H(u/(t\sigma_t))]$。当 $t\ge1$，若 $|u|\le t\sigma_t$，有
 
 $$
 t^\alpha H(u/(t\sigma_t))\ge
@@ -69,7 +69,7 @@ $$
 
 ## 92.3 一致密度局部极限
 
-第90章已证明 $X$ 具有光滑密度 $f_\alpha$。倾斜变量具有连续密度 $g_t(s)=e^{-ts+t^\alpha} f_\alpha(s)$，标准化变量密度为 $p_t(y)=\sigma_t g_t(m_t+\sigma_t y)$。由可积特征函数的 Fourier 反演定理得到
+第90章已证明 $X$ 具有全实轴光滑密度（其原记号为 $g_\alpha$，本章记作 $f_\alpha$）。倾斜变量具有连续密度 $g_t(s)=e^{-ts+t^\alpha} f_\alpha(s)$，标准化变量密度为 $p_t(y)=\sigma_t g_t(m_t+\sigma_t y)$。由可积特征函数的 Fourier 反演定理得到
 
 $$
 p_t(y)=\frac1{2\pi}\int_{\mathbb R}e^{-iuy}\chi_t(u)\,du.
@@ -82,7 +82,7 @@ $$
 \le\frac1{2\pi}\|\chi_t-e^{-u^2/2}\|_1\longrightarrow0.
 $$
 
-同样，控制函数乘以任意固定阶的 $|u|^k$ 后仍可积，可在积分号下求导，得到 $\sup_y|p_t^{(k)}(y)-\varphi^{(k)}(y)|\to0$，这里 $k$ 为非负整数。特别 $\sup_y p_t(y)\le C_\alpha$ 对 $t\ge1$，为下一章的积分渐近提供一致上界。
+同样，控制函数乘以任意固定阶的 $|u|^k$ 后仍可积，可在积分号下求导，得到 $\sup_y|p_t^{(k)}(y)-\varphi^{(k)}(y)|\to0$，这里 $k$ 为非负整数。特别地，由 Fourier 反演式及统一可积控制函数的积分界，$\sup_y p_t(y)\le C_\alpha$ 对 $t\ge1$，为下一章的积分渐近提供一致上界。
 
 ## 92.4 正稳定密度的精确小值渐近
 
@@ -93,7 +93,7 @@ t=t_x=(\alpha/x)^{1/(1-\alpha)},\qquad
 m_t=x,\quad I(x)=(1-\alpha)t_x^\alpha.
 $$
 
-由原测度与倾斜测度的密度关系与 $p_{t_x}(0)\to\varphi(0)$，
+由精确密度关系 $f_\alpha(x)=e^{-I(x)}p_{t_x}(0)/\sigma_{t_x}$ 与 $p_{t_x}(0)\to\varphi(0)>0$，
 
 $$
 f_\alpha(x)\sim \frac{e^{-I(x)}}{\sqrt{2\pi}\,\sigma_{t_x}}

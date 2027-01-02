@@ -4,14 +4,14 @@
 
 ## 96.1 设定与倾斜指数
 
-设 $X\ge0$ 的 Laplace 变换为 $\mathbb E e^{-tX}=e^{-\psi(t)}$，其中 $\psi$ 为 Bernstein 函数，$\psi(0+)=0$，且在无穷端以指数 $\alpha\in(0,1)$ 正则变化。由第69章的表示与第86章的导数渐近，
+设 $X$ 为非负有限随机变量，其 Laplace 变换为 $\mathbb E e^{-tX}=e^{-\psi(t)}$，其中 $\psi$ 为 Bernstein 函数，$\psi(0+)=0$，且在无穷端以指数 $\alpha\in(0,1)$ 正则变化。由第69章的表示与第86章的导数渐近，
 
 $$
 \psi(t)=\int_{(0,\infty)}(1-e^{-ts})\,d\nu(s),\qquad
 \int(1\wedge s)\,d\nu(s)<\infty .
 $$
 
-由 $\psi(0+)=0$ 得常数项为零；又由于 $\psi(t)/t\to0$，且表示中的漂移非负，故漂移系数为零。由内部指数和单调性，$\psi(t)\to\infty$，所以 $\nu$ 非零且为无限测度。
+由 $\psi(0+)=0$ 得常数项为零；又由于 $\psi(t)/t\to0$，且表示中的漂移非负，故漂移系数为零。由内部指数和单调性，$\psi(t)\to\infty$；又 $\psi(t)\le\nu((0,\infty))$，故 $\nu((0,\infty))=\infty$；Lévy 条件同时保证 $\nu$ 为 $\sigma$-有限正 Borel 测度。
 
 定义指数倾斜概率 $d\mathbb P_t=e^{-tX+\psi(t)}d\mathbb P$，沿用
 
@@ -34,9 +34,9 @@ M_k(t)=(-1)^{k-1}\psi^{(k)}(t)\sim
 \alpha(1-\alpha)\cdots(k-1-\alpha)\frac{\psi(t)}{t^k}.
 $$
 
-$k=1$ 时系数为 $\alpha$。可在积分号下求导，因为在零附近 $s^k=O(s)$，在远离零的区域 $s^ke^{-ts}$ 有界，且远端 Lévy 测度有限。特别 $M_1=m_t,M_2=\sigma_t^2$。
+$k=1$ 时系数为 $\alpha$。可在积分号下求导，因为在零附近 $s^k=O(s)$，在 $s\ge1$ 处，任取紧正参数区间 $[t_0,t_1]$，$s^ke^{-ts}\le s^ke^{-t_0s}$ 有界，且远端 Lévy 测度有限。特别 $M_1=m_t,M_2=\sigma_t^2$。
 
-记 $\chi_t(u)=\mathbb E_t e^{iuY_t}$，$\psi$ 的积分式在 $\operatorname{Re}z>0$ 可全纯延拓，Laplace 变换也全纯且在正实轴上等于 $e^{-\psi}$，由恒等定理知等式在整个右半平面成立。于是令 $v=u/\sigma_t$，得精确连续指数表示
+记 $\chi_t(u)=\mathbb E_t e^{iuY_t}$，$\psi$ 的积分式在 $\operatorname{Re}z>0$ 可全纯延拓：对紧子集，有 $|1-e^{-zs}|\le |z|s$（$s\le1$）、$|1-e^{-zs}|\le2$（$s>1$），各正阶导数也满足上述一致可积控制。Laplace 变换亦全纯且在正实轴上等于 $e^{-\psi}$，由恒等定理知等式在整个右半平面成立。于是令 $v=u/\sigma_t$，由 $\chi_t(u)=\exp[\psi(t)-\psi(t-iv)-ivm_t]$。将 Lévy 积分式及 $m_t=\int se^{-ts}d\nu(s)$ 代入，并用 $|e^{ivs}-1-ivs|\le v^2s^2/2$ 及 $M_2(t)<\infty$ 确认积分绝对收敛，得到连续指数的精确表示
 
 $$
 \log\chi_t(u)=\int e^{-ts}(e^{ivs}-1-ivs)d\nu(s).
@@ -54,7 +54,7 @@ N(1/t)\sim\frac{\psi(t)}{\Gamma(1-\alpha)},\qquad
 \sim\frac{1-2^{-\alpha}}{\Gamma(1-\alpha)}\psi(t).
 $$
 
-后一个系数严格正，故对所有充分大 $w$，区间 $(1/w,2/w]$ 的质量不小于 $c_0\psi(w)$。该估计不要求 $\nu$ 具有密度。
+后一个系数严格正，故对所有充分大 $w$，区间 $(1/w,2/w]$ 的质量不小于 $c_0\psi(w)$，其中 $c_0>0$ 可由上述正极限比例的一半选取。该估计不要求 $\nu$ 具有密度。
 
 由倾斜特征函数的表达，
 
@@ -62,14 +62,14 @@ $$
 -\log|\chi_t(u)|=\int e^{-ts}(1-\cos(vs))d\nu(s).
 $$
 
-若 $|v|\le t$，考虑 $s\in(1/t,2/t]$，有 $|vs|\le2$，且 $1-\cos(vs)\ge c_1v^2s^2\ge c_1(v/t)^2$。同时， $e^{-ts}\ge e^{-2}$。因此
+若 $|v|\le t$，考虑 $s\in(1/t,2/t]$，有 $|vs|\le2$，函数 $(1-\cos a)/a^2$ 在 $a=0$ 连续延拓为 $1/2$，在 $[-2,2]$ 的最小值严格正，故 $1-\cos(vs)\ge c_1v^2s^2\ge c_1(v/t)^2$。同时， $e^{-ts}\ge e^{-2}$。因此
 
 $$
 -\log|\chi_t(u)|\ge c_2\psi(t)(v/t)^2\ge c_3u^2
 \quad(|u|\le H_t).
 $$
 
-最后一个不等式利用 $H_t^2\asymp\psi(t)$。若 $|v|\ge t$，则考虑 $s\in(1/|v|,2/|v|]$，此时 $|vs|\in(1,2]$，$1-\cos(vs)$ 有统一正下界，$e^{-ts}\ge e^{-2}$。故
+最后一个不等式利用 $H_t^2\asymp\psi(t)$。若 $|v|\ge t$，则考虑 $s\in(1/|v|,2/|v|]$，此时 $|vs|\in(1,2]$，$1-\cos(vs)\ge1-\cos1>0$，$e^{-ts}\ge e^{-2}$。故
 
 $$
 -\log|\chi_t(u)|\ge c_4\psi(|v|).
@@ -94,7 +94,7 @@ $$
 \quad(t\ge t_0,\ u\in\mathbb R).
 $$
 
-右端乘任意固定频率幂后仍可积。因此全频估计来自连续尺度上的尾部质量下界，而非测度密度的光滑性。
+右端乘任意固定频率幂后仍可积。该上界的常数和阈值依赖固定的指数及实际 $\psi$。因此全频估计来自连续尺度上的尾部质量下界，而非测度密度的光滑性。
 
 ## 96.3 一致密度局部极限
 
@@ -124,11 +124,11 @@ $$
 f(x)=e^{tx-\psi(t)}\sigma_t^{-1}p_t((x-m_t)/\sigma_t).
 $$
 
-它光滑于全实轴；作为两个连续密度的等式也逐点成立。证毕。
+该式定义原分布在全实轴上的光滑密度。对不同充分大 $t$ 所得密度都代表同一测度，因连续性而逐点相等；由于原分布在负半轴无质量，该密度在那里恒为零。证毕。
 
 ## 96.4 小值的乘法首项和条件短缺量
 
-对于充分小的 $x>0$，记 $t=t_x$ 为唯一满足 $m_t=x$ 的鞍点，$I(x)=\psi(t)-tx$。存在性与唯一性由第91章的严格递减导数及其趋零性得到。代入上述密度公式与 $p_t(0)\to\varphi(0)$，得到
+对于充分小的 $x>0$，记 $t=t_x$ 为唯一满足 $m_t=x$ 的鞍点，$I(x)=\psi(t)-tx$。存在性与唯一性由第91章的严格递减导数及其趋零性得到；$x\downarrow0$ 时 $t_x\to\infty$。代入上述密度公式与 $p_t(0)\to\varphi(0)$，得到
 
 $$
 f(x)\sim\frac{e^{-I(x)}}{\sqrt{2\pi}\sigma_t}.
@@ -141,7 +141,7 @@ F(x)=\mathbb P(X\le x)=\frac{e^{-I(x)}}{H_t}
 \int_0^\infty e^{-v}p_t(-v/H_t)dv .
 $$
 
-由于 $p_t$ 在全实轴上一致收敛且 $H_t\to\infty$，上式积分趋于 $\varphi(0)$，从而
+由于 $p_t$ 在全实轴上一致收敛、$H_t\to\infty$，且 $\sup_y p_t(y)$ 对充分大 $t$ 一致有界，由 $Ce^{-v}$ 的可积控制，支配收敛给出上式积分趋于 $\varphi(0)$，从而
 
 $$
 \boxed{F(x)\sim\frac{e^{-I(x)}}{\sqrt{2\pi}H_t}.}
@@ -155,7 +155,7 @@ $$
 g_x(v)=\frac{e^{-v}p_t(-v/H_t)}{\int_0^\infty e^{-z}p_t(-z/H_t)dz}.
 $$
 
-分母趋于严格正的 $\varphi(0)$，除去因子 $e^{-v}$ 后的分子一致有界且逐点趋 $\varphi(0)$，故对任意实数 $k\ge0$，由支配收敛得到
+分母趋于严格正的 $\varphi(0)$，除去因子 $e^{-v}$ 后的分子一致有界且逐点趋 $\varphi(0)$，故对任意固定实数 $k\ge0$，由支配收敛得到
 
 $$
 \int_0^\infty (1+v^k)|g_x(v)-e^{-v}|dv\to0,\qquad

@@ -37,7 +37,7 @@ $$
 \left(cu^4-\tfrac12 b^2u^6\right)\varepsilon^2\right].
 $$
 
-选择频率阈值 $R_\varepsilon=\varepsilon^{-1/10}$。在 $|u|\le R_\varepsilon$，有 $\varepsilon |u|^3\le\varepsilon^{7/10}$、$\varepsilon^2|u|^4\le\varepsilon^{8/5}$、$\varepsilon^3|u|^5\le\varepsilon^{5/2}$，所以指数中除二次项外的部分一致趋于零。写其为 $a_1+a_2+R$，其中 $a_1=-ibu^3\varepsilon$、$a_2=cu^4\varepsilon^2$、$|R|\le C|u|^5\varepsilon^3$。利用复指数二阶 Taylor 展开的余项估计
+选择频率阈值 $R_\varepsilon=\varepsilon^{-1/10}$。当 $\varepsilon>0$ 充分小，在 $|u|\le R_\varepsilon$ 上有 $|v|\le \varepsilon^{9/10}/\sqrt A\le1/2$，故可应用上节 Taylor 展开，且 $\varepsilon |u|^3\le\varepsilon^{7/10}$、$\varepsilon^2|u|^4\le\varepsilon^{8/5}$、$\varepsilon^3|u|^5\le\varepsilon^{5/2}$，所以指数中除二次项外的部分一致趋于零。写其为 $a_1+a_2+R$，其中 $a_1=-ibu^3\varepsilon$、$a_2=cu^4\varepsilon^2$、$|R|\le C|u|^5\varepsilon^3$。利用复指数二阶 Taylor 展开的余项估计
 
 $$
 |e^z-1-z-z^2/2|\le C|z|^3\quad(|z|\le1),
@@ -50,7 +50,7 @@ $$
 \le C_\alpha\varepsilon^3(1+|u|^{15})e^{-u^2/2}
 $$
 
-在此区间一致成立。例如交叉项 $a_1a_2$ 为 $\varepsilon^3$ 乘 $|u|$ 的七次幂，$R$ 为 $\varepsilon^3$ 乘 $|u|$ 的五次幂，其余二次及三次误差也可用上式固定多项式控制。
+在此区间一致成立。明确地，令 $z=a_1+a_2+R$，有 $|e^z-1-a_1-a_2-a_1^2/2|\le|R|+|z^2-a_1^2|/2+C|z|^3$。二次差用 $2|a_1||a_2+R|+|a_2+R|^2$ 控制，各项至少含 $\varepsilon^3$、$|u|$ 的幂不超过10；三次项用 $(x+y+w)^3\le9(x^3+y^3+w^3)$（非负 $x,y,w$）控制，幂次至多15。取 $\varepsilon\le1$，即得统一界。
 
 当 $|u|>R_\varepsilon$，第92.2节给
 
@@ -58,7 +58,7 @@ $$
 |\chi_t(u)|\le e^{-c_\alpha\min(u^2,|u|^\alpha)}.
 $$
 
-对任意固定整数 $k\ge0,M\ge1$，乘 $|u|^k$ 后的远端积分为 $O_{\alpha,k,M}(\varepsilon^M)$，因为对 $|u|>R_\varepsilon$，可将伸展指数型衰减因子分出 $e^{-c_\alpha R_\varepsilon^\alpha/2}$，另一部分乘任意固定幂后仍可积。近似函数的 Gaussian 尾同理。综上
+对任意固定整数 $k\ge0$、实数 $M>0$，乘 $|u|^k$ 后的远端积分为 $o_{\alpha,k,M}(\varepsilon^M)$，因为对 $|u|>R_\varepsilon$，可将伸展指数型衰减因子分出 $e^{-c_\alpha R_\varepsilon^\alpha/2}$，另一部分乘任意固定幂后仍可积。近似函数的高斯尾同理（$\varepsilon\le1$ 时其多项式系数一致有界）。综上
 
 $$
 \int_\mathbb R (1+|u|^k)|\chi_t(u)-\chi_t^{\rm app}(u)|\,du
@@ -69,7 +69,7 @@ $$
 
 ## 94.3 密度的 Hermite 展开
 
-记 $\varphi(y)=(2\pi)^{-1/2}e^{-y^2/2}$ 和概率型 Hermite 多项式 $H_j(y)=(-1)^j\varphi^{(j)}(y)/\varphi(y)$。由 Fourier 逆变换，乘因子 $(-iu)^j$ 对应第 $j$ 阶密度导数，由此得到密度的展开式
+记 $\varphi(y)=(2\pi)^{-1/2}e^{-y^2/2}$ 和概率型 Hermite 多项式 $H_j(y)=(-1)^j\varphi^{(j)}(y)/\varphi(y)$。由 Fourier 逆变换，乘因子 $(-iu)^j$ 对应第 $j$ 阶密度导数。具体地，$-iu^3=-(-iu)^3$、$u^4=(-iu)^4$、$-u^6=(-iu)^6$，再利用 $\varphi^{(j)}=(-1)^jH_j\varphi$，由此得到密度的展开式
 
 $$
 \begin{aligned}
@@ -107,7 +107,7 @@ f_\alpha(x)=\frac{t_x^{(2-\alpha)/2}e^{-(1-\alpha)t_x^\alpha}}{\sqrt{2\pi A}}
 }
 $$
 
-当 $\alpha=1/2$，该修正项为零，与第90章指数 $1/2$ 的精确密度一致。三阶奇多项式项在均值处为零，但特征指数三阶项经指数展开产生的平方项形成六阶偶多项式修正；如果只保留复指数的四阶项，则不能得到正确的二阶修正系数。
+当 $\alpha=1/2$，该阶修正系数为零（这里的余项界仍成立，不据此断言一般更高阶系数），与第90章指数 $1/2$ 的精确密度一致。三阶奇多项式项在均值处为零，但特征指数三阶项经指数展开产生的平方项形成六阶偶多项式修正；如果只保留复指数的四阶项，则不能得到正确的二阶修正系数。
 
 ## 习题
 

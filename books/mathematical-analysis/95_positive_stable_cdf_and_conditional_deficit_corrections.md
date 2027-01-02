@@ -4,7 +4,7 @@
 
 ## 95.1 端点层的统一加性展开
 
-沿用记号 $t=t_x$、$A=\alpha(1-\alpha)$、$\varepsilon=t^{-\alpha/2}$、$b,c,C_\alpha$。第93章的精确分布函数表达式为
+沿用记号 $t=t_x$、$A=\alpha(1-\alpha)$、$\varepsilon=t^{-\alpha/2}$、$b,c,C_\alpha$。固定 $0<\alpha<1$，$x\downarrow0$，第93章的精确分布函数表达式为
 
 $$
 F(x)=\frac{e^{-I(x)}}{t\sigma_t}
@@ -20,7 +20,7 @@ $$
 +O_\alpha(\varepsilon^3(1+v^3)).
 $$
 
-具体地，$\varphi(y)/\varphi(0)=1-y^2/2+O(|y|^3)$；$H_3(y)\varphi(y)/\varphi(0)=-3y+O(y^2)$；偶阶修正项在零点取值 $C_\alpha$，与零点取值之差为 $O(|y|)$。由于全局导数有界，这些 Taylor 余项对所有 $v\ge0$ 均为有效的加性误差上界，乘以 $e^{-v}$ 后可积。该误差界不是对整个半轴的相对误差估计。
+具体地，$\varphi(y)/\varphi(0)=1-y^2/2+O(|y|^3)$；$H_3(y)\varphi(y)/\varphi(0)=-3y+O(y^2)$；偶阶修正项在零点取值 $C_\alpha$，与零点取值之差因一阶导数全局有界而为 $O_\alpha(|y|)$。由于全局导数有界，这些 Taylor 余项对所有 $v\ge0$ 均为有效的加性误差上界，乘以 $e^{-v}$ 后可积。该误差界不是对整个半轴的相对误差估计。
 
 ## 95.2 CDF 的下一阶系数
 
@@ -31,7 +31,7 @@ q_\alpha=\frac{3b}{\sqrt A}=\frac{2-\alpha}{2A},\qquad
 P_\alpha(v)=C_\alpha+q_\alpha v-\frac{v^2}{2A}.
 $$
 
-因为 $\int_0^\infty v^j e^{-v}dv=j!$，将第95.1节展开积分得到
+因为对于整数 $j\ge0$ 有 $\int_0^\infty v^j e^{-v}dv=j!$，将第95.1节展开积分得到
 
 $$
 \int_0^\infty e^{-v}p_t(-v\varepsilon/\sqrt A)dv
@@ -54,7 +54,7 @@ F(x)=\frac{e^{-(1-\alpha)t^\alpha}}{\sqrt{2\pi A}\,t^{\alpha/2}}
 }
 $$
 
-由上一章密度修正系数和此式还可求反向风险率（密度与分布函数之比）的相对修正：
+由于两首项分别严格正，且分母的归一化因子为 $1+D_\alpha\varepsilon^2+O_\alpha(\varepsilon^3)$，其倒数为 $1-D_\alpha\varepsilon^2+O_\alpha(\varepsilon^3)$，结合上一章密度修正式即可求反向风险率（密度与分布函数之比）的相对修正：
 
 $$
 \frac{f_\alpha(x)}{F(x)}
@@ -73,7 +73,7 @@ $$
 h_x(v)=\frac{e^{-v}p_t(-v/(t\sigma_t))}{\int_0^\infty e^{-z}p_t(-z/(t\sigma_t))dz},\qquad v\ge0.
 $$
 
-利用前两节的结果，展开正分母的倒数，
+由前两节的结果，分母除以 $\varphi(0)$ 后为 $1+D_\alpha\varepsilon^2+O_\alpha(\varepsilon^3)$，充分小的 $x$ 时统一远离零。其倒数为 $1-D_\alpha\varepsilon^2+O_\alpha(\varepsilon^3)$，乘分子的全半轴加性展开；交叉项 $O_\alpha(\varepsilon^4(1+v^2))$ 被 $O_\alpha(\varepsilon^3(1+v^3))$ 控制，
 
 $$
 h_x(v)=e^{-v}\left[1+\varepsilon^2 Q_\alpha(v)
@@ -112,7 +112,7 @@ $$
 }
 $$
 
-特别 $r=1,2$ 得
+特别地，取 $r=1,2$ 并用二阶原点矩减去一阶原点矩的平方，得
 
 $$
 \begin{aligned}
@@ -123,7 +123,7 @@ $$
 \end{aligned}
 $$
 
-还原 $X$ 的条件均值和方差分别由 $X=x-V_x/t_x$ 以及方差的 $t_x^{-2}$ 缩放关系求得。这些系数依赖稳定指数的显式 Taylor 结构；一般 Bernstein 指数需要新的复分析与局部极限估计，不能直接使用本章的修正系数。
+由 $X=x-V_x/t_x$，条件均值为 $x-t_x^{-1}\mathbb E[V_x\mid X\le x]$，条件方差为 $t_x^{-2}\operatorname{Var}(V_x\mid X\le x)$，可直接代入上述展开。这些系数依赖稳定指数的显式 Taylor 结构；一般 Bernstein 指数需要新的复分析与局部极限估计，不能直接使用本章的修正系数。
 
 ## 习题
 

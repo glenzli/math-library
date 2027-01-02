@@ -4,7 +4,7 @@
 
 ## 93.1 从局部密度到小偏差概率
 
-设 $\mathbb Ee^{-sX}=e^{-s^\alpha}$，沿用第92章的记号，令
+固定 $0<\alpha<1$，设 $X$ 为正稳定变量，$\mathbb Ee^{-sX}=e^{-s^\alpha}$，沿用第92章的记号，令
 
 $$
 t=t_x=(\alpha/x)^{1/(1-\alpha)},\qquad
@@ -35,7 +35,7 @@ $$
 
 ## 93.2 局部指数形状
 
-固定 $w\in\mathbb R$。对于充分小的 $x$，$x+w/t_x>0$。由密度的测度变换关系与一致局部极限，
+固定 $w\in\mathbb R$。由于 $t_x x=\alpha t_x^\alpha\to\infty$，对任意固定 $M>0$，充分小的 $x$ 满足 $x+w/t_x>0$ 对所有 $|w|\le M$。由密度的测度变换关系与一致局部极限，
 
 $$
 \frac{f_\alpha(x+w/t_x)}{f_\alpha(x)}
@@ -43,7 +43,7 @@ $$
 \longrightarrow e^w.
 $$
 
-这在 $w$ 的任意固定紧区间上一致成立。类似地，将分布函数积分的上限改为 $x+w/t_x$，得到
+这在 $w$ 的任意固定紧区间上一致成立。同样固定 $t=t_x$，将分布函数积分的上限改为 $x+w/t_x$，得到
 
 $$
 \frac{F(x+w/t_x)}{F(x)}
@@ -51,11 +51,11 @@ $$
 {\int_{-\infty}^0 e^z p_{t_x}(z/(t_x\sigma_{t_x}))\,dz}\longrightarrow e^w.
 $$
 
-紧区间内的一致收敛由具有最大端点 $M$ 的统一可积控制函数 $Ce^z 1_{z\le M}$ 得到。该论证对变化的积分上限仍采用原阈值对应的同一倾斜参数，无须重新选择鞍点。
+对 $|w|\le M$，分子与 $\varphi(0)e^w$ 之差的绝对值不超过 $\int_{-\infty}^M e^z|p_{t_x}(z/(t_x\sigma_{t_x}))-\varphi(0)|dz$，由支配收敛趋于零；分母趋于 $\varphi(0)>0$，故在该紧区间上一致收敛。该论证对变化的积分上限仍采用原阈值对应的同一倾斜参数，无须重新选择鞍点。
 
 ## 93.3 给定小偏差时的短缺量
 
-在条件 $X\le x$ 下定义非负变量 $V_x=t_x(x-X)$。对于 $v\ge0$，由第93.1节积分变换，它在条件概率下的密度为
+由第93.1节知 $F(x)>0$ 对充分小的 $x>0$ 成立。在条件 $X\le x$ 下定义非负变量 $V_x=t_x(x-X)$。对于 $v\ge0$，由第93.1节积分变换，它在条件概率下的密度为
 
 $$
 h_x(v)=
@@ -63,7 +63,7 @@ h_x(v)=
 {\int_0^\infty e^{-z}p_{t_x}(-z/(t_x\sigma_{t_x}))\,dz}.
 $$
 
-分母趋于严格正的 $\varphi(0)$。于是 $h_x(v)\to e^{-v}$，且对充分小的 $x$ 有一致控制函数 $C e^{-v}$。从而 $h_x$ 在 $L^1([0,\infty))$ 中收敛至参数为一的指数分布密度，因而条件分布在总变差意义下收敛。对固定实数 $r>-1$，$v^r e^{-v}$ 可积，同一论证给出
+分母趋于严格正的 $\varphi(0)$。于是 $h_x(v)\to e^{-v}$，且对充分小的 $x$ 有一致控制函数 $C e^{-v}$。从而 $h_x$ 在 $L^1([0,\infty))$ 中收敛至参数为一的指数分布密度，因而条件分布在总变差意义下收敛（总变差距离为密度 $L^1$ 距离的一半）。对固定实数 $r>-1$，$v^r e^{-v}$ 可积，同一论证给出
 
 $$
 \mathbb E[V_x^r\mid X\le x]\longrightarrow \Gamma(r+1).
@@ -89,7 +89,7 @@ $$
 
 令 $b=1/(2\sqrt x)$，分部积分给 $\int_b^\infty e^{-z^2}dz=e^{-b^2}/(2b)-\int_b^\infty e^{-z^2}/(2z^2)dz$，第二项不超过原积分的 $1/(2b^2)$。因此 $F(x)\sim 2\sqrt{x/\pi}e^{-1/(4x)}$，与本章公式相同。
 
-若 Laplace 变换是 $e^{-a s^\alpha}$，$a>0$，则取 $t_x=(a\alpha/x)^{1/(1-\alpha)}$、$\sigma^2=a\alpha(1-\alpha)t_x^{\alpha-2}$、$I=a(1-\alpha)t_x^\alpha$，由相同论证或分布缩放得到
+若 Laplace 变换为 $e^{-a s^\alpha}$，$a>0$（$a$ 固定），则取 $t_x=(a\alpha/x)^{1/(1-\alpha)}$、$\sigma^2=a\alpha(1-\alpha)t_x^{\alpha-2}$、$I=a(1-\alpha)t_x^\alpha$，由相同论证或分布缩放得到
 
 $$
 F(x)\sim\frac{e^{-I}}{\sqrt{2\pi a\alpha(1-\alpha)}\,t_x^{\alpha/2}}.

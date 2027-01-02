@@ -11,20 +11,20 @@ $$
 =\exp[-tX+\psi(t)].
 $$
 
-该密度严格正且期望等于一，因此两个概率测度在同一可测空间上等价。对于 $t>0$，因 $x^me^{-tx}$ 有界，Laplace 变换的前两阶导数可在积分号下求导。令 $L(t)=e^{-\psi(t)}$，则
+该密度严格正且期望等于一，因此两个概率测度在同一可测空间上等价。对任意紧正参数区间 $[t_0,t_1]$（$t_0>0$），$X^me^{-tX}\le X^me^{-t_0X}$（$m=0,1,2$），后者为有界可积随机变量，故 Laplace 变换的前两阶导数可在积分号下求导。令 $L(t)=e^{-\psi(t)}$，则
 
 $$
 \mathbb E_t X=-\frac{L'(t)}{L(t)}=\psi'(t),\qquad
 \operatorname{Var}_t(X)=\frac{L''(t)}{L(t)}-\left(\frac{L'(t)}{L(t)}\right)^2=-\psi''(t).
 $$
 
-特别倾斜方差非负，对应 Laplace 指数的凹性。一般 Chernoff 上界为
+特别倾斜方差非负，对应 Laplace 指数的凹性。对任意 $x\ge0,t>0$，由 $e^{-tX}\ge e^{-tx}$ 在事件 $\{X\le x\}$ 上成立，得到 Chernoff 上界
 
 $$
 \mathbb P(X\le x)\le\exp(tx-\psi(t)).
 $$
 
-若 $t$ 使 $\psi'(t)=x$，指数在 $t$ 方向取得其最小值（当 $\psi$ 严格凹时唯一），这种倾斜使倾斜均值恰好达到原小值事件的阈值。仅凭均值并不能保证倾斜概率在阈值以下具有统一正下界，故在下界中需适当减小倾斜均值。
+由于 $tx-\psi(t)$ 为凸函数，若存在 $t>0$ 使 $\psi'(t)=x$，则该点为全局最小点（当 $\psi$ 严格凹时唯一），这种倾斜使倾斜均值恰好达到原小值事件的阈值。仅凭均值并不能保证倾斜概率在阈值以下具有统一正下界，故在下界中需适当减小倾斜均值。
 
 ## 91.2 正则变化下的倾斜集中
 
@@ -35,7 +35,7 @@ $$
 -\psi''(t)\sim\frac{\alpha(1-\alpha)\psi(t)}{t^2}.
 $$
 
-特别 $\psi(t)\to\infty$、$\psi'(t)\to0$，并且 $\psi'$ 最终严格递减；具体地，由 Lévy 表示知非零 Lévy 测度使 $\psi''(t)<0$ 对所有 $t>0$ 成立，而指数小于一排除了仅有漂移项的情形。因此给定充分小的 $x>0$，存在唯一 $t_x>0$（在充分大的参数区间内），满足 $\psi'(t_x)=x$，且 $t_x\to\infty$。
+由正则变化和单调性，$\psi(t)\to\infty$、$\psi(t)/t\to0$，所以 $\psi'(t)\to0$。因为 $\psi(0)=0$ 且表示漂移 $b\ge0$ 满足 $b\le\psi(t)/t$，故 $b=0$；而 $\psi$ 无界保证 Lévy 测度非零，于是 $-\psi''(t)=\int s^2e^{-ts}d\nu(s)>0$ 对所有 $t>0$ 成立，$\psi'$ 严格递减。因此固定任意 $T>0$，$0<x<\psi'(T)$ 时存在唯一 $t_x>T$，满足 $\psi'(t_x)=x$，且 $t_x\to\infty$。
 
 在倾斜概率下，均值 $m_t=\psi'(t)$、方差 $v_t=-\psi''(t)$，因此
 
@@ -60,7 +60,7 @@ $$
 I(x)\sim(1-\alpha)\psi(t_x).
 $$
 
-Chernoff 界取 $t=t_x$，得到 $-\log\mathbb P(X\le x)\ge I(x)$，其中零概率时左侧取无穷。为求原概率的下界，固定 $0<\epsilon<1/2$，取辅助倾斜参数 $u=t_{(1-\epsilon)x}$，故 $m_u=(1-\epsilon)x$。选择 $\delta=\epsilon/2$，则 $(1+\delta)m_u<x$，区间事件
+Chernoff 界取 $t=t_x$，得到 $-\log\mathbb P(X\le x)\ge I(x)$，其中零概率时左侧取无穷。为求原概率的下界，固定 $0<\epsilon<1/2$，取辅助倾斜参数 $u=t_{(1-\epsilon)x}$，于是 $x$ 充分小时 $u$ 存在，且 $u\to\infty$、$m_u=(1-\epsilon)x$。选择 $\delta=\epsilon/2$，则 $(1+\delta)m_u<x$，区间事件
 
 $$
 E_x=\{(1-\delta)m_u\le X\le(1+\delta)m_u\}
@@ -80,14 +80,14 @@ $$
 \frac{t_{(1-\epsilon)x}}{t_x}\longrightarrow (1-\epsilon)^{-1/(1-\alpha)}.
 $$
 
-下面利用固定倍数的夹逼证明：令 $b=(1-\epsilon)^{-1/(1-\alpha)}$，任取正的 $b_-<b<b_+$，对应的导数比极限 $b_\pm^{\alpha-1}$ 分别大于和小于 $1-\epsilon$，故对充分小 $x$，逆函数单调性给 $b_-t_x<u<b_+t_x$。令两个夹逼常数趋于 $b$即得等式。同样用 $\psi$ 的单调正则变化证明 $\psi(u)/\psi(t_x)\to (1-\epsilon)^{-\alpha/(1-\alpha)}$。原概率的下界因此给
+下面利用固定倍数的夹逼证明：令 $b=(1-\epsilon)^{-1/(1-\alpha)}$，任取正的 $b_-<b<b_+$，对应的导数比极限 $b_\pm^{\alpha-1}$ 分别大于和小于 $1-\epsilon$，故对充分小 $x$，逆函数单调性给 $b_-t_x<u<b_+t_x$。令两个夹逼常数趋于 $b$ 即得等式。再由 $\psi$ 非减，对 $b_-$、$b_+$ 使用 $\psi(b_-t_x)\le\psi(u)\le\psi(b_+t_x)$，除以 $\psi(t_x)$ 后取上下极限，再令两常数趋于 $b$，得到 $\psi(u)/\psi(t_x)\to(1-\epsilon)^{-\alpha/(1-\alpha)}$。同时 $um_u/\psi(u)\to\alpha$。原概率的下界因此给
 
 $$
 \limsup_{x\downarrow0}\frac{-\log\mathbb P(X\le x)}{\psi(t_x)}
 \le[1-(1-\delta)\alpha](1-\epsilon)^{-\alpha/(1-\alpha)}.
 $$
 
-这里 $\log\mathbb P_u(E_x)\to0$，除以趋于无穷的 $\psi(t_x)$ 不影响极限。令 $\epsilon\downarrow0$，结合 Chernoff 上界所给出的负对数下界得到
+这里 $\log\mathbb P_u(E_x)\to0$，除以趋于无穷的 $\psi(t_x)$ 不影响极限。对每个固定 $\epsilon$ 已先令 $x\downarrow0$；随后令 $\epsilon\downarrow0$（$\delta=\epsilon/2\downarrow0$），结合 Chernoff 界所给的负对数下界得到
 
 $$
 \boxed{-\log\mathbb P(X\le x)\sim (1-\alpha)\psi(t_x)
@@ -98,7 +98,7 @@ $$
 
 ## 91.4 稳定模型及尺度变化
 
-若 $\psi(t)=ct^\alpha$、$c>0$，则 $t_x=(c\alpha/x)^{1/(1-\alpha)}$，因此
+若 $\psi(t)=ct^\alpha$，$c>0$、$0<\alpha<1$，则 $t_x=(c\alpha/x)^{1/(1-\alpha)}$，因此
 
 $$
 -\log\mathbb P(X\le x)\sim
