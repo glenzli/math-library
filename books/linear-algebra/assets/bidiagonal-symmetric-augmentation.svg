@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 385" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">上双对角矩阵的对称增广三对角排列</title>
+<desc id="figure-description">四行三列型的主对角元 d1,d2,d3 和上对角元 e1,e2 对应交替右左坐标链 v1,u1,v2,u2,v3,u3；额外左坐标 u4 完全孤立。下图按该顺序列出增广矩阵的非零可能位置，实对称且主对角全零。</desc>
+<rect x="0" y="0" width="920" height="385" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="24" y="30" font-size="20" text-anchor="start" fill="#234052" font-weight="600">双对角矩阵 B 与对称增广矩阵的坐标重排</text>
+<rect x="20" y="48" width="232" height="268" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<rect x="266" y="48" width="634" height="112" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<rect x="266" y="170" width="634" height="198" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<text x="136" y="72" font-size="17" text-anchor="middle" fill="#234052" font-weight="600">B：4 × 3</text>
+<text x="583" y="70" font-size="16" text-anchor="middle" fill="#234052" font-weight="600">按右、左坐标交替排列</text>
+<text x="60" y="132" font-size="16" text-anchor="middle" fill="#1f7193">u₁</text>
+<text x="60" y="172" font-size="16" text-anchor="middle" fill="#1f7193">u₂</text>
+<text x="60" y="212" font-size="16" text-anchor="middle" fill="#1f7193">u₃</text>
+<text x="60" y="252" font-size="16" text-anchor="middle" fill="#1f7193">u₄</text>
+<text x="105" y="100" font-size="16" text-anchor="middle" fill="#26795f">v₁</text>
+<text x="154" y="100" font-size="16" text-anchor="middle" fill="#26795f">v₂</text>
+<text x="203" y="100" font-size="16" text-anchor="middle" fill="#26795f">v₃</text>
+<rect x="84" y="104" width="42" height="34" rx="5" fill="#e1f0f4" stroke="#d7e1e5"/>
+<text x="105" y="126" font-size="16" text-anchor="middle" fill="#215b72">d₁</text>
+<rect x="133" y="104" width="42" height="34" rx="5" fill="#e6f2e9" stroke="#d7e1e5"/>
+<text x="154" y="126" font-size="16" text-anchor="middle" fill="#296c52">e₁</text>
+<rect x="182" y="104" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="203" y="126" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="84" y="144" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="105" y="166" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="133" y="144" width="42" height="34" rx="5" fill="#e1f0f4" stroke="#d7e1e5"/>
+<text x="154" y="166" font-size="16" text-anchor="middle" fill="#215b72">d₂</text>
+<rect x="182" y="144" width="42" height="34" rx="5" fill="#e6f2e9" stroke="#d7e1e5"/>
+<text x="203" y="166" font-size="16" text-anchor="middle" fill="#296c52">e₂</text>
+<rect x="84" y="184" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="105" y="206" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="133" y="184" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="154" y="206" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="182" y="184" width="42" height="34" rx="5" fill="#e1f0f4" stroke="#d7e1e5"/>
+<text x="203" y="206" font-size="16" text-anchor="middle" fill="#215b72">d₃</text>
+<rect x="84" y="224" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="105" y="246" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="133" y="224" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="154" y="246" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<rect x="182" y="224" width="42" height="34" rx="5" fill="#fff" stroke="#d7e1e5"/>
+<text x="203" y="246" font-size="16" text-anchor="middle" fill="#85939a">0</text>
+<text x="136" y="294" font-size="15" text-anchor="middle" fill="#234052">额外的第4行恒为零</text>
+<text x="24" y="345" font-size="15" text-anchor="start" fill="#215b72">蓝色：主对角元 dⱼ</text>
+<text x="24" y="367" font-size="15" text-anchor="start" fill="#296c52">绿色：上对角元 eⱼ</text>
+<line x1="323" y1="111" x2="370" y2="111" stroke="#317f9a" stroke-width="3" />
+<text x="346.5" y="100" font-size="16" text-anchor="middle" fill="#317f9a" font-weight="600">d₁</text>
+<line x1="404" y1="111" x2="451" y2="111" stroke="#39866c" stroke-width="3" />
+<text x="427.5" y="100" font-size="16" text-anchor="middle" fill="#39866c" font-weight="600">e₁</text>
+<line x1="485" y1="111" x2="532" y2="111" stroke="#317f9a" stroke-width="3" />
+<text x="508.5" y="100" font-size="16" text-anchor="middle" fill="#317f9a" font-weight="600">d₂</text>
+<line x1="566" y1="111" x2="613" y2="111" stroke="#39866c" stroke-width="3" />
+<text x="589.5" y="100" font-size="16" text-anchor="middle" fill="#39866c" font-weight="600">e₂</text>
+<line x1="647" y1="111" x2="694" y2="111" stroke="#317f9a" stroke-width="3" />
+<text x="670.5" y="100" font-size="16" text-anchor="middle" fill="#317f9a" font-weight="600">d₃</text>
+<circle cx="306" cy="111" r="18" stroke="#26795f" stroke-width="1.8" fill="#e6f2e9"/>
+<text x="306" y="116" font-size="15" text-anchor="middle" fill="#26795f" font-weight="600">v₁</text>
+<circle cx="387" cy="111" r="18" stroke="#1f7193" stroke-width="1.8" fill="#e1f0f4"/>
+<text x="387" y="116" font-size="15" text-anchor="middle" fill="#1f7193" font-weight="600">u₁</text>
+<circle cx="468" cy="111" r="18" stroke="#26795f" stroke-width="1.8" fill="#e6f2e9"/>
+<text x="468" y="116" font-size="15" text-anchor="middle" fill="#26795f" font-weight="600">v₂</text>
+<circle cx="549" cy="111" r="18" stroke="#1f7193" stroke-width="1.8" fill="#e1f0f4"/>
+<text x="549" y="116" font-size="15" text-anchor="middle" fill="#1f7193" font-weight="600">u₂</text>
+<circle cx="630" cy="111" r="18" stroke="#26795f" stroke-width="1.8" fill="#e6f2e9"/>
+<text x="630" y="116" font-size="15" text-anchor="middle" fill="#26795f" font-weight="600">v₃</text>
+<circle cx="711" cy="111" r="18" stroke="#1f7193" stroke-width="1.8" fill="#e1f0f4"/>
+<text x="711" y="116" font-size="15" text-anchor="middle" fill="#1f7193" font-weight="600">u₃</text>
+<circle cx="857" cy="111" r="18" stroke="#1f7193" stroke-width="1.8" fill="#e1f0f4"/>
+<text x="857" y="116" font-size="15" text-anchor="middle" fill="#1f7193" font-weight="600">u₄</text>
+<text x="857" y="146" font-size="13" text-anchor="middle" fill="#596e79">孤立</text>
+<text x="280" y="190" font-size="16" text-anchor="start" fill="#234052" font-weight="600">重排后的 7 × 7 增广矩阵</text>
+<text x="480" y="207" font-size="12" text-anchor="middle" fill="#627681">v₁</text>
+<text x="514" y="207" font-size="12" text-anchor="middle" fill="#627681">u₁</text>
+<text x="548" y="207" font-size="12" text-anchor="middle" fill="#627681">v₂</text>
+<text x="582" y="207" font-size="12" text-anchor="middle" fill="#627681">u₂</text>
+<text x="616" y="207" font-size="12" text-anchor="middle" fill="#627681">v₃</text>
+<text x="650" y="207" font-size="12" text-anchor="middle" fill="#627681">u₃</text>
+<text x="684" y="207" font-size="12" text-anchor="middle" fill="#627681">u₄</text>
+<text x="450" y="223" font-size="12" text-anchor="middle" fill="#627681">v₁</text>
+<rect x="465" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="211" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="514" y="223" font-size="11" text-anchor="middle" fill="#215b72">d₁</text>
+<rect x="533" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="548" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="567" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="582" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="601" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="616" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="635" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="211" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="223" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="241" font-size="12" text-anchor="middle" fill="#627681">u₁</text>
+<rect x="465" y="229" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="480" y="241" font-size="11" text-anchor="middle" fill="#215b72">d₁</text>
+<rect x="499" y="229" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="514" y="241" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="533" y="229" width="30" height="17" rx="2" fill="#dfefe4" stroke="#e2e9ec"/>
+<text x="548" y="241" font-size="11" text-anchor="middle" fill="#296c52">e₁</text>
+<rect x="567" y="229" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="582" y="241" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="601" y="229" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="616" y="241" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="635" y="229" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="241" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="229" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="241" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="259" font-size="12" text-anchor="middle" fill="#627681">v₂</text>
+<rect x="465" y="247" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="259" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="247" width="30" height="17" rx="2" fill="#dfefe4" stroke="#e2e9ec"/>
+<text x="514" y="259" font-size="11" text-anchor="middle" fill="#296c52">e₁</text>
+<rect x="533" y="247" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="548" y="259" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="567" y="247" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="582" y="259" font-size="11" text-anchor="middle" fill="#215b72">d₂</text>
+<rect x="601" y="247" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="616" y="259" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="635" y="247" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="259" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="247" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="259" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="277" font-size="12" text-anchor="middle" fill="#627681">u₂</text>
+<rect x="465" y="265" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="277" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="265" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="514" y="277" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="533" y="265" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="548" y="277" font-size="11" text-anchor="middle" fill="#215b72">d₂</text>
+<rect x="567" y="265" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="582" y="277" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="601" y="265" width="30" height="17" rx="2" fill="#dfefe4" stroke="#e2e9ec"/>
+<text x="616" y="277" font-size="11" text-anchor="middle" fill="#296c52">e₂</text>
+<rect x="635" y="265" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="277" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="265" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="277" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="295" font-size="12" text-anchor="middle" fill="#627681">v₃</text>
+<rect x="465" y="283" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="295" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="283" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="514" y="295" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="533" y="283" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="548" y="295" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="567" y="283" width="30" height="17" rx="2" fill="#dfefe4" stroke="#e2e9ec"/>
+<text x="582" y="295" font-size="11" text-anchor="middle" fill="#296c52">e₂</text>
+<rect x="601" y="283" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="616" y="295" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="635" y="283" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="650" y="295" font-size="11" text-anchor="middle" fill="#215b72">d₃</text>
+<rect x="669" y="283" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="295" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="313" font-size="12" text-anchor="middle" fill="#627681">u₃</text>
+<rect x="465" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="514" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="533" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="548" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="567" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="582" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="601" y="301" width="30" height="17" rx="2" fill="#d7ebf1" stroke="#e2e9ec"/>
+<text x="616" y="313" font-size="11" text-anchor="middle" fill="#215b72">d₃</text>
+<rect x="635" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="301" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="313" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="450" y="331" font-size="12" text-anchor="middle" fill="#627681">u₄</text>
+<rect x="465" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="480" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="499" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="514" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="533" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="548" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="567" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="582" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="601" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="616" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="635" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="650" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<rect x="669" y="319" width="30" height="17" rx="2" fill="#fff" stroke="#e2e9ec"/>
+<text x="684" y="331" font-size="11" text-anchor="middle" fill="#85939a">0</text>
+<text x="280" y="242" font-size="14" text-anchor="start" fill="#234052">主对角全为零</text>
+<text x="280" y="264" font-size="14" text-anchor="start" fill="#234052">仅相邻坐标可能耦合</text>
+<text x="280" y="286" font-size="14" text-anchor="start" fill="#234052">零系数可断开链</text>
+<text x="280" y="308" font-size="14" text-anchor="start" fill="#234052">孤立坐标产生零谱</text>
+<text x="756" y="244" font-size="14" text-anchor="start" fill="#234052">排列保持谱</text>
+<text x="756" y="266" font-size="14" text-anchor="start" fill="#234052">正特征值对应</text>
+<text x="756" y="288" font-size="14" text-anchor="start" fill="#234052">原正奇异值</text>
+<text x="756" y="310" font-size="14" text-anchor="start" fill="#234052">零值须另计重数</text>
+</g>
+</svg>
