@@ -1,6 +1,6 @@
 # 第七十六章　紧度量空间上的 Wasserstein 距离与 Kantorovich–Rubinstein 对偶
 
-有限运输对偶通过凸锥分离获得。为了比较连续分布，本章在紧度量空间上建立同一 Lipschitz 单势公式。关键是共同离散化的误差随网格半径消失，有限运输矩阵的每个单元质量又能通过条件分布提升为真正的耦合。由此得到的距离与通常的弱收敛完全相容。 这把最优运输中的样本距离与测度论中的连续测试函数统一在同一个框架内。
+本章将有限度量空间上的单势对偶推广至紧度量空间。利用共同有限网点的离散化，先估计运输成本的逼近误差，再通过 Lipschitz 势的延拓得到 Kantorovich–Rubinstein 对偶。在此基础上证明 Wasserstein 距离的度量性质，并建立其收敛与弱收敛的等价性。
 
 ## 76.1 运输成本及有限近似
 
@@ -11,9 +11,9 @@ W_1(\mu,\nu)=\inf_{\pi\in\Pi(\mu,\nu)}
 \int_{M\times M}d(x,y)\,d\pi(x,y).
 $$
 
-耦合集合非空（乘积测度即为一个元素），成本有限，因为紧空间直径有限。实际上最小值能达到：紧度量空间的概率测度族弱序列紧（可由连续函数空间可分性、对可数稠密测试抽取对角子列、Riesz 表示定理得到）。对任何趋近下确界的耦合列，取弱收敛子列。连续边缘投影保持弱收敛，故极限边缘仍为 $\mu,\nu$；成本连续有界，积分收敛至下确界。
+耦合集合非空（乘积测度即为一个元素），成本有限，因为紧空间直径有限。原问题的下确界可达到：紧度量空间的概率测度族弱序列紧（可由连续函数空间可分性、对可数稠密测试函数的积分作对角抽取、Riesz 表示定理得到）。对任意成本趋于下确界的耦合序列，取弱收敛子列。连续边缘投影保持弱收敛，故极限边缘仍为 $\mu,\nu$；成本连续有界，积分收敛至下确界。
 
-固定 $\delta>0$，取有限 $\delta$-网点 $z_1,\ldots,z_N$，使每个 $x\in M$ 至少有一个 $d(x,z_i)\le\delta$。按第一个满足该条件的编号归入单元 $A_i$，得到不交的 Borel 分割。写 $P(x)=z_i$ 若 $x\in A_i$，则 $d(x,Px)\le\delta$。离散边缘 $\mu_\delta=P_\#\mu,\nu_\delta=P_\#\nu$ 放在同一个有限网点集上。
+固定 $\delta>0$，取有限 $\delta$-网点 $z_1,\ldots,z_N$，使每个 $x\in M$ 至少有一个 $d(x,z_i)\le\delta$。将每点归入编号最小的满足距离约束的网点所对应的单元 $A_i$，得到不交的 Borel 分割。写 $P(x)=z_i$ 若 $x\in A_i$，则 $d(x,Px)\le\delta$。离散边缘 $\mu_\delta=P_\#\mu,\nu_\delta=P_\#\nu$ 均为同一网点集上的概率测度。
 
 对任意原空间耦合 $\pi$，$(P,P)_\#\pi$ 是离散耦合，且
 
@@ -23,41 +23,41 @@ $$
 
 取原耦合的下确界，得到 $W_1(\mu_\delta,\nu_\delta)\le W_1(\mu,\nu)+2\delta$。
 
-反过来，记 $a_i=\mu(A_i),b_j=\nu(A_j)$，设 $\gamma$ 为离散最优矩阵。对 $a_i>0,b_j>0$ 定义归一化限制 $\mu_i(E)=\mu(E\cap A_i)/a_i$、$\nu_j(E)=\nu(E\cap A_j)/b_j$。矩阵中 $\gamma_{ij}>0$ 只可能出现在这种情形。构造
+反过来，记 $a_i=\mu(A_i),b_j=\nu(A_j)$，设 $\gamma$ 为离散最优矩阵。对 $a_i>0,b_j>0$ 定义归一化限制 $\mu_i(E)=\mu(E\cap A_i)/a_i$、$\nu_j(E)=\nu(E\cap A_j)/b_j$。矩阵中 $\gamma_{ij}>0$ 蕴含相应行、列的质量均为正。构造
 
 $$
 \pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\,\mu_i\otimes\nu_j.
 $$
 
-它的第一边缘为 $\sum_i a_i\mu_i=\mu$（零质量单元不参与求和），第二边缘同理为 $\nu$。在相应单元乘积上 $d(x,y)\le d(z_i,z_j)+2\delta$，故
+该耦合的第一边缘为 $\sum_i a_i\mu_i=\mu$（零质量单元不参与求和），第二边缘同理为 $\nu$。在相应单元乘积上 $d(x,y)\le d(z_i,z_j)+2\delta$，故
 
 $$
 W_1(\mu,\nu)\le\int d\,d\pi
 \le W_1(\mu_\delta,\nu_\delta)+2\delta.
 $$
 
-两式结合即离散化的双向误差界
+合并上述不等式，得离散运输成本的误差界
 
 $$
 |W_1(\mu,\nu)-W_1(\mu_\delta,\nu_\delta)|\le2\delta.
 $$
 
-## 76.2 从有限对偶到紧空间
+## 76.2 Kantorovich–Rubinstein 对偶
 
-记 $\operatorname{Lip}_1(M)$ 为 $\lvert f(x)-f(y)\rvert\le d(x,y)$ 的所有实函数。设
+记 $\operatorname{Lip}_1(M)$ 为 $\lvert f(x)-f(y)\rvert\le d(x,y)$ 的实值函数所成的集合。设
 
 $$
 D(\mu,\nu)=\sup_{f\in\operatorname{Lip}_1(M)}
 \left(\int f\,d\mu-\int f\,d\nu\right).
 $$
 
-对任意耦合，积分差是 $\int(f(x)-f(y))d\pi\le\int d(x,y)d\pi$，所以 $D\le W_1$。要证明反向，取离散问题的最优 $1$-Lipschitz 势 $f_\delta$，由上一章存在。将其延拓至整个空间：
+对任意耦合，积分差是 $\int(f(x)-f(y))d\pi\le\int d(x,y)d\pi$，所以 $D\le W_1$。要证明反向，取离散问题的最优 $1$-Lipschitz 势 $f_\delta$，其存在性已由上一章证明。将其延拓至整个空间：
 
 $$
 F_\delta(x)=\min_i\{f_\delta(z_i)+d(x,z_i)\}.
 $$
 
-有限最小值保持 $1$-Lipschitz 性；对每个网点 $z_j$，每项均 $\ge f_\delta(z_j)$（由离散 Lipschitz 关系），而 $i=j$ 时恰等于该值。故延拓保持原网点取值。又 $|F_\delta(x)-f_\delta(Px)|\le\delta$，因此
+有限个此类函数的逐点最小值保持 $1$-Lipschitz 性；对每个网点 $z_j$，每项均 $\ge f_\delta(z_j)$（由离散 Lipschitz 关系），而 $i=j$ 对应的项等于该值。故延拓保持原网点取值。又 $|F_\delta(x)-f_\delta(Px)|\le\delta$，因此
 
 $$
 \begin{aligned}
@@ -69,18 +69,18 @@ D(\mu,\nu)
 \end{aligned}
 $$
 
-让 $\delta\downarrow0$ 即得 Kantorovich–Rubinstein 公式
+令 $\delta\downarrow0$ 即得 Kantorovich–Rubinstein 公式
 
 $$
 \boxed{W_1(\mu,\nu)=
 \sup_{\operatorname{Lip}(f)\le1}\left(\int f\,d\mu-\int f\,d\nu\right).}
 $$
 
-上确界还能达到。固定基点 $z_0$，可将势均归一化为 $f(z_0)=0$，不改变积分差。归一化族一致有界且等度连续，按 Arzelà–Ascoli 定理在一致范数下相对紧；又是闭族，故紧。积分差关于一致范数连续，于是最大值存在。由于势族关于取负封闭，也可将目标值改写为绝对积分差的最大值。
+该上确界亦可达到。固定基点 $z_0$，将势函数归一化为 $f(z_0)=0$，不改变积分差。归一化族一致有界且等度连续，按 Arzelà–Ascoli 定理在一致范数下相对紧；又是闭族，故紧。积分差关于一致范数连续，于是最大值存在。由于势族关于取负封闭，该最优值也等于绝对积分差的最大值。
 
-## 76.3 距离公理和弱收敛
+## 76.3 Wasserstein 距离与弱收敛
 
-非负性来自原问题，且当 $\mu=\nu$ 时对角耦合使成本为零。若 $W_1=0$，取已证存在的最优耦合 $\pi$，由 $d\ge0$ 和积分为零可知 $d(x,y)=0$ 几乎处处，即 $x=y$ 几乎处处，因而两边缘相等。对称性来自转置耦合或势函数取负。对第三份概率测度 $\lambda$ 和任意 $1$-Lipschitz 势，
+非负性来自原问题，且当 $\mu=\nu$ 时对角耦合使成本为零。若 $W_1=0$，取最优耦合 $\pi$，由 $d\ge0$ 和积分为零可知 $d(x,y)=0$ 几乎处处，即 $x=y$ 几乎处处，因而两边缘测度相等。对称性来自转置耦合或势函数取负。对第三份概率测度 $\lambda$ 和任意 $1$-Lipschitz 势，
 
 $$
 \int f\,d(\mu-\lambda)
@@ -88,9 +88,9 @@ $$
 \le W_1(\mu,\nu)+W_1(\nu,\lambda).
 $$
 
-取最大值，证明三角不等式。这使 $W_1$ 成为紧度量空间上 Borel 概率测度集合的真正距离。
+取最大值，证明三角不等式。故 $W_1$ 是紧度量空间上 Borel 概率测度集合的度量。
 
-再证明它产生的收敛恰好为弱收敛。若 $W_1(\mu_k,\mu)\to0$，对任一连续实 $h$，取其一致连续模 $\omega_h(\eta)=\sup_{d(x,y)\le\eta}|h(x)-h(y)|$。由最优耦合及 Markov 不等式，
+下面证明该距离诱导的收敛等价于弱收敛。若 $W_1(\mu_k,\mu)\to0$，对任一连续实 $h$，取其一致连续模 $\omega_h(\eta)=\sup_{d(x,y)\le\eta}|h(x)-h(y)|$。由最优耦合及 Markov 不等式，
 
 $$
 \left|\int h\,d(\mu_k-\mu)\right|
@@ -100,16 +100,16 @@ $$
 
 先令 $k\to\infty$，再令 $\eta\downarrow0$，即得弱收敛。
 
-反过来，若 $\mu_k\Rightarrow\mu$，固定 $\epsilon>0$。归一化的 $1$-Lipschitz 族在一致范数下紧，可以用有限个族内函数 $f_1,\ldots,f_m$ 作 $\epsilon$-网。每个 $f$ 有一项满足 $\|f-f_j\|_\infty\le\epsilon$，故
+反过来，若 $\mu_k\Rightarrow\mu$，固定 $\epsilon>0$。归一化的 $1$-Lipschitz 族在一致范数下紧，可选取有限个归一化势 $f_1,\ldots,f_m$ 作 $\epsilon$-网。对每个 $f$，存在某项满足 $\|f-f_j\|_\infty\le\epsilon$，故
 
 $$
 \left|\int f\,d(\mu_k-\mu)\right|
 \le\max_j\left|\int f_j\,d(\mu_k-\mu)\right|+2\epsilon.
 $$
 
-取全族最大值，第一个右端因有限性与弱收敛而趋于零。再令 $\epsilon\downarrow0$ 即得 $W_1(\mu_k,\mu)\to0$。
+对归一化势函数族取最大值，右端第一项由有限性与弱收敛趋于零。再令 $\epsilon\downarrow0$ 即得 $W_1(\mu_k,\mu)\to0$。
 
-紧性在这里不能随意删去。例如实直线上 $\mu_k=(1-1/k)\delta_0+(1/k)\delta_k$ 弱收敛到 $\delta_0$，但因目标边缘恒为零，绝对距离成本恰为一，故 Wasserstein 距离并不趋于零。这与第四十六章的统一矩尾条件一致。
+若空间非紧，则弱收敛未必蕴含 Wasserstein 收敛。例如实直线上 $\mu_k=(1-1/k)\delta_0+(1/k)\delta_k$ 弱收敛到 $\delta_0$，但因目标边缘为原点的 Dirac 测度，运输成本为 1，故 Wasserstein 距离并不趋于零。这与第四十六章的统一矩尾条件一致。
 
 ## 76.4 习题
 
@@ -127,7 +127,7 @@ $$
 
 <div data-mb-exercise="ch76-ex03">
 
-利用有限最优势的距离函数延拓证明紧度量空间的 Lipschitz 对偶，并证明其最大值存在。
+利用离散最优 Lipschitz 势的距离延拓公式证明紧度量空间的 Lipschitz 对偶，并证明其最大值存在。
 
 </div>
 
@@ -139,7 +139,7 @@ $$
 
 <div data-mb-exercise="ch76-ex05">
 
-证明紧空间上的弱收敛和 $W_1$ 收敛等价，说明一致紧的势函数族在反向证明中的作用。另计算非紧实轴上 $\mu_k=(1-1/k)\delta_0+(1/k)\delta_k$ 的弱极限和到该极限的 $W_1$ 距离。
+证明紧空间上的弱收敛和 $W_1$ 收敛等价，说明归一化势函数族在一致范数下的紧性在反向蕴含证明中的作用。另计算非紧实轴上 $\mu_k=(1-1/k)\delta_0+(1/k)\delta_k$ 的弱极限和到该极限的 $W_1$ 距离。
 
 </div>
 

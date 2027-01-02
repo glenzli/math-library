@@ -4182,13 +4182,13 @@ $$
 
 <div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
 
-若所有递增函数的积分比较成立，任取上集 $U$，其指标函数 $\mathbf1_U$ 递增，所以得到 $\mu(U)\le\nu(U)$。反方向，对递增函数 $h$ 将其所有不同值由小到大写为 $a_1<\cdots<a_k$，则
+若所有递增函数的积分比较成立，任取上集 $U$，其指标函数 $\mathbf1_U$ 递增，所以得到 $\mu(U)\le\nu(U)$。反之，将递增函数 $h$ 的不同取值按升序排列为 $a_1<\cdots<a_k$，则
 
 $$
 h=a_1+\sum_{j=2}^k(a_j-a_{j-1})\mathbf1_{\{h\ge a_j\}}.
 $$
 
-这些超水平集均为上集，非恒定项的系数均正，而两概率对常数项积分相同，故上集质量比较推出 $\int h\,d\mu\le\int h\,d\nu$。若有单调耦合 $(X,Y)$ 满足 $X\le Y$ 几乎处处，则 $h(X)\le h(Y)$ 对每个递增 $h$ 成立，取期望给上述积分比较；特别对指标函数即随机序。
+这些超水平集均为上集，指标项的系数均正，而常数项在两概率测度下的积分相同，故上集概率比较推出 $\int h\,d\mu\le\int h\,d\nu$。若有单调耦合 $(X,Y)$ 满足 $X\le Y$ 几乎处处，则 $h(X)\le h(Y)$ 对每个递增 $h$ 成立，取期望得上述积分比较；特别对指标函数即随机序。
 
 </div>
 
@@ -4200,7 +4200,7 @@ $$
 \mu(S)\le\mu(\uparrow S)\le\nu(\uparrow S).
 $$
 
-这正是全部加权 Hall 条件。反之，若 $U$ 为上集，则 $\uparrow U=U$，将 Hall 条件用于 $S=U$ 就得 $\mu(U)\le\nu(U)$，即随机序。向上闭包不仅把任意源点子集变成上集，也恰描述其质量在单调耦合中允许到达的所有目标点。
+这即为加权 Hall 条件。反之，若 $U$ 为上集，则 $\uparrow U=U$，将 Hall 条件用于 $S=U$ 可得 $\mu(U)\le\nu(U)$，即随机序。向上闭包不仅将任意源点子集扩张为上集，也给出单调耦合中允许对应的目标点集合。
 
 </div>
 
@@ -4208,19 +4208,19 @@ $$
 
 在有限网络中，所有流量坐标位于对应有限容量区间，流守恒是有限线性等式；故可行流组成非空（例如零流）、闭且有界的有限维集合。总流量是连续线性函数，所以最大值达到。对最大流定义剩余边：原边未饱和时正方向可增流，原边流量大于零时逆方向可减流；可用容量分别是容量减流量与现有流量。若存在从源到汇的剩余路径，取单纯路径及其中最小的正可用容量，沿路径相应增减该值，仍满足容量与中间点守恒，而且源汇流量增加，矛盾。
 
-故从源在剩余图中可达的顶点集合 $W$ 不含汇。所有离开 $W$ 的原边饱和，所有进入 $W$ 的原边流量为零，否则分别具有可越过边界的正向或反向剩余边，违反可达集定义。对 $W$ 内顶点的守恒式相加，内部边相消，流量等于离开切割的流量减进入切割的流量，因而在此最大流上恰等于离开切割的容量和。任意流的总量都不超过任意割容量，这是同一个守恒式加容量不等式。于是最大流量等于最小割容量，证明未要求容量为整数。
+故从源在剩余图中可达的顶点集合 $W$ 不含汇。所有从 $W$ 离开的原边均饱和，所有进入 $W$ 的原边流量为零，否则分别具有可越过边界的正向或反向剩余边，与可达集定义矛盾。对 $W$ 内顶点的守恒式相加，内部边相消，流量等于离开切割的流量减进入切割的流量，因而在此最大流上恰等于离开切割的容量和。任意流的总量都不超过任意割容量，该不等式由流守恒及容量约束得到。于是最大流量等于最小割容量，证明未要求容量为整数。
 
 </div>
 
 <div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
 
-用左顶点表示源分布、右顶点表示目标分布，源边容量 $\mu(x)$、汇边容量 $\nu(y)$，仅在 $x\le y$ 时连 $x_L\to y_R$ 并给容量一。总量一的流恰好使源边及汇边饱和，中间流给所需耦合。取任一割，记 $S$ 为割内左点集，$T$ 为割内右点集。若有中间边离开割，容量一使割容量至少一；若无，则 $\uparrow S\subseteq T$。此时割容量为
+以左、右顶点分别表示两边缘的支撑点，源边容量 $\mu(x)$、汇边容量 $\nu(y)$，仅在 $x\le y$ 时连 $x_L\to y_R$ 并给容量一。流值为 1时源边及汇边饱和，中间各边的流量构成所需耦合。取任一割，记 $S$ 为割内左点集，$T$ 为割内右点集。若有中间边离开割，其容量为 1，故割容量不小于 1；若无，则 $\uparrow S\subseteq T$。此时割容量为
 
 $$
 1-\mu(S)+\nu(T)\ge1-\mu(S)+\nu(\uparrow S)\ge1,
 $$
 
-其中最后用 Hall 条件。因此最小割容量至少一，由上一题及源容量总和为一，最大流恰有总量一，存在耦合。若不存在，则最大流低于一，有割容量低于一；该割不容许任何跨割中间边，因此 $\uparrow S\subseteq T$ 且 $1-\mu(S)+\nu(T)<1$。故 $\mu(\uparrow S)\ge\mu(S)>\nu(T)\ge\nu(\uparrow S)$，向上闭包就是违背随机序的明确上集。
+其中最后一步使用 Hall 条件。因此最小割容量至少一，由上一题的最大流最小割定理及源边总容量为一知最大流值恰为 1，存在耦合。若不存在，则最大流值小于1，从而存在容量小于1的割；该割不含跨割的中间边，因此 $\uparrow S\subseteq T$ 且 $1-\mu(S)+\nu(T)<1$。故 $\mu(\uparrow S)\ge\mu(S)>\nu(T)\ge\nu(\uparrow S)$，向上闭包就是违背随机序的上集。
 
 </div>
 
@@ -4237,7 +4237,7 @@ $$
 \end{pmatrix}.
 $$
 
-四行均为 $1/4$、各列依次为 $0,1/2,0,1/2$，且所有非零项均从较小点送到较大点（允许相等），所以是单调耦合。第二种情形，$\mu$ 在 $01,10$ 各一半、$\nu$ 在 $00,11$ 各一半。两坐标在两个分布下都是等概率的零或一，边缘相同。然而上集 $U=\{01,10,11\}$ 有 $\mu(U)=1>\nu(U)=1/2$，排除 $\mu\preceq_{\rm st}\nu$；上集 $V=\{11\}$ 有 $\nu(V)=1/2>\mu(V)=0$，排除 $\nu\preceq_{\rm st}\mu$。故二者不可比较。
+四个行和均为 $1/4$、各列和依次为 $0,1/2,0,1/2$，且所有正值项的源点均不大于目标点（允许相等），所以是单调耦合。第二种情形，$\mu$ 在 $01,10$ 各一半、$\nu$ 在 $00,11$ 各一半。两坐标在两个分布下都是等概率的零或一，对应坐标边缘分布相同。然而上集 $U=\{01,10,11\}$ 有 $\mu(U)=1>\nu(U)=1/2$，排除 $\mu\preceq_{\rm st}\nu$；上集 $V=\{11\}$ 有 $\nu(V)=1/2>\mu(V)=0$，排除 $\nu\preceq_{\rm st}\mu$。故二者不可比较。
 
 </div>
 
@@ -4245,50 +4245,50 @@ $$
 
 <div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
 
-若所有有界 Borel 递增函数积分比较成立，对 Borel 上集 $U$ 取递增指标函数 $\mathbf1_U$ 即得上集比较。假设全部上集比较成立，任给有界 Borel 递增函数 $h$，取常数 $C\ge\|h\|_\infty$，令 $g=h+C\ge0$。对 $t\ge0$，超水平集 $\{g>t\}$ 为 Borel 上集。根据 $g(x)=\int_0^\infty\mathbf1_{\{g(x)>t\}}dt$，Tonelli 定理得
+若所有有界 Borel 递增函数积分比较成立，对任意 Borel 上集 $U$ 取其递增指标函数 $\mathbf1_U$ 即得上集比较。假设全部上集比较成立，任给有界 Borel 递增函数 $h$，取常数 $C\ge\|h\|_\infty$，令 $g=h+C\ge0$。对 $t\ge0$，超水平集 $\{g>t\}$ 为 Borel 上集。根据 $g(x)=\int_0^\infty\mathbf1_{\{g(x)>t\}}dt$，Tonelli 定理得
 
 $$
 \int g\,d\mu=\int_0^\infty\mu(g>t)dt\le\int_0^\infty\nu(g>t)dt=\int g\,d\nu.
 $$
 
-再从两边减去相同的常数积分 $C$，得到原有界递增函数的比较。
+从等式两边减去相同的常数项 $C$，得到原有界递增函数的比较。
 
 </div>
 
 <div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
 
-地板函数、乘以正数或除以正数、与常数取最大和最小，均为非递减 Borel 操作，所以 $q_k$ 为非递减 Borel 函数，取值在从 $-k$ 到 $k$ 的有限网格 $\{j/k:-k^2\le j\le k^2,\ j\in\mathbb Z\}$ 中。当 $k>|t|+1$，截断不活跃且 $0\le t-q_k(t)<1/k$，故逐点趋于恒等。于是逐坐标的 $Q_k$ 也是 Borel、保序、有限值域且逐点趋于恒等。若 $\mu\preceq_{\rm st}\nu$，任取有限网格递增函数 $\varphi$，$\varphi\circ Q_k$ 是有界 Borel 递增函数，通过推前积分公式获得
+向下取整函数、乘以正数或除以正数、与常数取最大和最小，均为保持单调性与 Borel 可测性的运算，所以 $q_k$ 为非递减 Borel 函数，取值在从 $-k$ 到 $k$ 的有限网格 $\{j/k:-k^2\le j\le k^2,\ j\in\mathbb Z\}$ 中。当 $k>|t|+1$，截断不改变取整后的值且 $0\le t-q_k(t)<1/k$，故逐点趋于恒等映射。于是逐坐标的 $Q_k$ 也是 Borel、保序、有限值域且逐点趋于恒等映射。若 $\mu\preceq_{\rm st}\nu$，任取有限网格递增函数 $\varphi$，$\varphi\circ Q_k$ 是有界 Borel 递增函数，由推前测度的积分公式得
 
 $$
 \int\varphi\,d\mu_k=\int\varphi\circ Q_k\,d\mu
 \le\int\varphi\circ Q_k\,d\nu=\int\varphi\,d\nu_k.
 $$
 
-故离散分布仍有随机序。对任意有界连续 $h$，由 $Q_k(x)\to x$ 及 $h$ 有界，可分别对 $\mu,\nu$ 用支配收敛，得到 $\int h\,d\mu_k\to\int h\,d\mu$、$\int h\,d\nu_k\to\int h\,d\nu$，即边缘弱收敛。
+故离散分布仍满足随机序关系。对任意有界连续 $h$，由 $Q_k(x)\to x$ 及 $h$ 有界，分别对 $\mu,\nu$ 应用支配收敛定理，得到 $\int h\,d\mu_k\to\int h\,d\mu$、$\int h\,d\nu_k\to\int h\,d\nu$，即边缘弱收敛。
 
 </div>
 
 <div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
 
-由边缘弱收敛，两个概率序列分别一致紧。具体取原边缘的高概率紧方箱，充分细的网格映像仍在稍大方箱内，对有限个粗网格再扩大方箱即可。给定 $\epsilon>0$，可以分别找到紧集 $K_1,K_2$ 使 $\sup_k\mu_k(K_1^c)<\epsilon/2,\sup_k\nu_k(K_2^c)<\epsilon/2$。对单调耦合 $\gamma_k$，
+由边缘弱收敛，两个概率序列分别一致紧。可直接取原边缘在其外概率任意小的紧方盒，指标充分大的网格映像包含于稍大的紧方盒，再将有限个初始网格包含于扩大的方盒内。给定 $\epsilon>0$，可以分别找到紧集 $K_1,K_2$ 使 $\sup_k\mu_k(K_1^c)<\epsilon/2,\sup_k\nu_k(K_2^c)<\epsilon/2$。对单调耦合 $\gamma_k$，
 
 $$
 \gamma_k((K_1\times K_2)^c)\le\mu_k(K_1^c)+\nu_k(K_2^c)<\epsilon.
 $$
 
-故一致紧。由 Prokhorov 定理抽取弱收敛子列。对联合弱极限，取纯坐标有界连续函数作为测试，利用上一题的边缘弱收敛，说明它的边缘为 $\mu,\nu$。集合 $C=\{(x,y):x_i\le y_i,\forall i\}$ 是各闭半空间之交，故闭。各 $\gamma_k(C)=1$，Portmanteau 定理给极限 $\gamma(C)\ge\limsup_j\gamma_{k_j}(C)=1$，即 $\gamma(C)=1$。这里只用到边缘的有界连续测试与一个闭集的概率，不需传递无界一阶矩积分，因此无需额外的矩尾一致可积性。
+故一致紧。由 Prokhorov 定理抽取弱收敛子列。对联合弱极限，取仅依赖一个坐标的有界连续函数作为测试，利用上一题的边缘弱收敛，可得其边缘为 $\mu,\nu$。集合 $C=\{(x,y):x_i\le y_i,\forall i\}$ 是各闭半空间之交，故闭。各 $\gamma_k(C)=1$，Portmanteau 定理给极限 $\gamma(C)\ge\limsup_j\gamma_{k_j}(C)=1$，即 $\gamma(C)=1$。上述论证只使用边缘的有界连续测试与一个闭集的概率，不需考虑无界一阶矩积分的极限，因此无需额外的矩尾一致可积性。
 
 </div>
 
 <div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
 
-若 $\mu\preceq_{\rm st}\nu$，每条射线 $(t,\infty)$ 为 Borel 上集，故 $\mu((t,\infty))\le\nu((t,\infty))$，也即 $F_\mu(t)\ge F_\nu(t)$。反过来，若上述分布函数比较对每个 $t$ 成立，则对于 $u\in(0,1)$，$\{t:F_\nu(t)\ge u\}\subseteq\{t:F_\mu(t)\ge u\}$，从而分位数 $q_\mu(u)=\inf\{t:F_\mu(t)\ge u\}$ 满足 $q_\mu(u)\le q_\nu(u)$。取共同均匀变量 $U$，定义 $X=q_\mu(U),Y=q_\nu(U)$。分位数的推前分布性质（可由 $\mathbb P(q_\mu(U)\le t)=\mathbb P(U\le F_\mu(t))=F_\mu(t)$ 直接核对）保证两边缘为 $\mu,\nu$；且 $X\le Y$，所以形成单调耦合，并推出随机序。
+若 $\mu\preceq_{\rm st}\nu$，每条射线 $(t,\infty)$ 为 Borel 上集，故 $\mu((t,\infty))\le\nu((t,\infty))$，也即 $F_\mu(t)\ge F_\nu(t)$。反过来，若上述分布函数比较对每个 $t$ 成立，则对于 $u\in(0,1)$，$\{t:F_\nu(t)\ge u\}\subseteq\{t:F_\mu(t)\ge u\}$，从而分位数 $q_\mu(u)=\inf\{t:F_\mu(t)\ge u\}$ 满足 $q_\mu(u)\le q_\nu(u)$。取同一个均匀随机变量 $U$，定义 $X=q_\mu(U),Y=q_\nu(U)$。分位数的推前分布性质（可由 $\mathbb P(q_\mu(U)\le t)=\mathbb P(U\le F_\mu(t))=F_\mu(t)$ 验证）保证两边缘为 $\mu,\nu$；且 $X\le Y$，故所得耦合为单调耦合，并推出随机序。
 
 </div>
 
 <div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
 
-由随机序定理，取单调耦合 $(X,Y)$。因一阶可积，对每个坐标 $Y_i-X_i\ge0$ 且可积；各坐标均值相等给出 $\mathbb E(Y_i-X_i)=0$，故每个差几乎处处为零。有限多个坐标同时相等的事件仍为满测度，遂 $X=Y$ 几乎处处，因此分布相同。凸序不蕴含随机序：取 $\mu=\delta_0,\nu=(\delta_{-1}+\delta_1)/2$，由 Jensen 有 $\mu\preceq_{\rm cx}\nu$，两者均值同为零但分布不同，所以不可有 $\mu\preceq_{\rm st}\nu$。随机序不蕴含凸序：取 $\mu=\delta_0,\nu=\delta_1$，常量有序耦合给出 $\mu\preceq_{\rm st}\nu$，而均值不同，不能满足凸序（仿射函数的两个方向测试要求同均值）。
+由随机序定理，取单调耦合 $(X,Y)$。因一阶可积，对每个坐标 $Y_i-X_i\ge0$ 且可积；各坐标均值相等给出 $\mathbb E(Y_i-X_i)=0$，故每个差几乎处处为零。有限多个坐标同时相等的事件仍为满测度，故 $X=Y$ 几乎处处，因此分布相同。凸序不蕴含随机序：取 $\mu=\delta_0,\nu=(\delta_{-1}+\delta_1)/2$，由 Jensen 有 $\mu\preceq_{\rm cx}\nu$，两者均值同为零但分布不同，所以不可有 $\mu\preceq_{\rm st}\nu$。随机序不蕴含凸序：取 $\mu=\delta_0,\nu=\delta_1$，由两个常值随机变量确定的单调耦合给出 $\mu\preceq_{\rm st}\nu$，而均值不同，不能满足凸序（仿射函数的两个方向测试要求均值相等）。
 
 </div>
 
@@ -4296,7 +4296,7 @@ $$
 
 <div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
 
-取 $\gamma_{ij}=a_i b_j$，有 $\sum_j\gamma_{ij}=a_i\sum_jb_j=a_i$，列和同理，故集合非空。每项非负且 $\gamma_{ij}\le a_i\le1$，所有约束为闭的线性等式或不等式，故这是有限维闭有界集，从而紧。成本线性连续，达到最小值。
+取 $\gamma_{ij}=a_i b_j$，有 $\sum_j\gamma_{ij}=a_i\sum_jb_j=a_i$，列和同理，故集合非空。每项非负且 $\gamma_{ij}\le a_i\le1$，所有约束均为闭线性等式或不等式，故这是有限维闭有界集，从而紧。成本函数线性连续，故达到最小值。
 
 若 $\phi_i+\psi_j\le c_{ij}$，逐项乘以 $\gamma_{ij}$ 后求和，利用行列和，得到
 
@@ -4306,22 +4306,22 @@ $$
 =\sum_{i,j}\gamma_{ij}(c_{ij}-\phi_i-\psi_j)\ge0.
 $$
 
-这也说明任意可行对偶目标不超过原问题的最小值。
+故任意可行对偶目标不超过原问题的最小值。
 
 </div>
 
 <div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
 
-取趋于某向量的锥内序列，以参数 $\eta^{(k)}\ge0,t^{(k)}\ge0$ 表示。行和向量收敛，故 $\sum_{i,j}\eta^{(k)}_{ij}$ 有界，逐项非负保证整个矩阵有界。取子列使 $\eta^{(k)}$ 收敛到 $\eta\ge0$。第三坐标减去 $\sum_{ij}c_{ij}\eta^{(k)}_{ij}$ 即为 $t^{(k)}$，沿此子列也收敛至某 $t\ge0$；于是极限仍有锥的参数表示，闭性得证。
+设锥内某序列收敛，以参数 $\eta^{(k)}\ge0,t^{(k)}\ge0$ 表示。行和向量收敛，故 $\sum_{i,j}\eta^{(k)}_{ij}$ 有界，各元素非负，故矩阵序列有界。取子列使 $\eta^{(k)}$ 收敛到 $\eta\ge0$。最后一个坐标减去 $\sum_{ij}c_{ij}\eta^{(k)}_{ij}$ 即为 $t^{(k)}$，沿此子列也收敛至某 $t\ge0$；于是极限仍有锥的参数表示，故该锥为闭集。
 
-设原最优值为 $V$，$\epsilon>0$。$(a,b,V-\epsilon)$ 位于锥外，因为存在相应参数将意味着 $\eta\in\Pi(a,b)$ 且其成本不超过 $V-\epsilon$。锥的严格分离给出在全锥非负、在该点严格为负的线性泛函 $(u,v,w)$（锥含零且可正比例扩张，故可取过原点的分离超平面）。因 $(0,0,1)\in K$，有 $w\ge0$；又
+设原最优值为 $V$，$\epsilon>0$。$(a,b,V-\epsilon)$ 位于锥外，否则相应的锥表示将给出 $\eta\in\Pi(a,b)$ 且其成本不超过 $V-\epsilon$。锥的严格分离给出在整个锥上非负、在该外点处严格为负的线性泛函 $(u,v,w)$（锥含零且可正比例扩张，故可取过原点的分离超平面）。因 $(0,0,1)\in K$，有 $w\ge0$；又
 
 $$
 u\cdot a+v\cdot b+wV\ge0,\qquad
 u\cdot a+v\cdot b+w(V-\epsilon)<0,
 $$
 
-所以 $w\epsilon>0$，从而 $w>0$。锥中由单项单位矩阵且 $t=0$ 产生的向量，对该泛函的值为 $u_i+v_j+wc_{ij}\ge0$。定义 $\phi_i=-u_i/w,\psi_j=-v_j/w$，即有 $\phi_i+\psi_j\le c_{ij}$，且对偶值大于 $V-\epsilon$。这对任意 $\epsilon>0$ 成立，结合第一题的弱对偶，对偶上确界恰为 $V$。
+所以 $w\epsilon>0$，从而 $w>0$。锥中由单个元素为一、其余元素为零的矩阵且 $t=0$ 产生的向量，对该泛函的值为 $u_i+v_j+wc_{ij}\ge0$。定义 $\phi_i=-u_i/w,\psi_j=-v_j/w$，即有 $\phi_i+\psi_j\le c_{ij}$，且对偶值大于 $V-\epsilon$。这对任意 $\epsilon>0$ 成立，结合第1题的弱对偶，对偶上确界恰为 $V$。
 
 </div>
 
@@ -4334,28 +4334,28 @@ $$
 \qquad 0\le s\le1/4.
 $$
 
-成本 $3(2/3-s)+2(1/4-s)+(1/12+s)=31/12-4s$ 关于 $s$ 严格递减，故唯一最优参数是 $s=1/4$，最优矩阵为
+成本 $3(2/3-s)+2(1/4-s)+(1/12+s)=31/12-4s$ 关于 $s$ 严格递减，故唯一的最优参数是 $s=1/4$，最优矩阵为
 
 $$
 \gamma^*=\begin{pmatrix}1/4&5/12\\0&1/3\end{pmatrix}.
 $$
 
-取 $\phi=(0,-2),\psi=(0,3)$，价格和为 $\left(\begin{smallmatrix}0&3\\-2&1\end{smallmatrix}\right)$，逐项不大于成本，且第一个、第二个和第四个位置等于成本，对应 $\gamma^*$ 的全部正项。因此差额为零，值为 $3(5/12)+1/3=19/12$。也可用差额公式证明唯一性：第三个位置的松弛量为四，故每个最优矩阵必须令 $\gamma_{21}=0$，边缘和随之唯一确定整个矩阵。
+取 $\phi=(0,-2),\psi=(0,3)$，对偶势之和的矩阵为 $\left(\begin{smallmatrix}0&3\\-2&1\end{smallmatrix}\right)$，逐项不大于成本，且第一、第二和第四个位置满足对偶约束等式，对应 $\gamma^*$ 的全部正项。因此差额为零，值为 $3(5/12)+1/3=19/12$。也可用差额公式证明唯一性：第三个位置的松弛量为4，故每个最优矩阵必须令 $\gamma_{21}=0$，由边缘约束可唯一确定整个矩阵。
 
 </div>
 
 <div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
 
-令 $f(x)=\min_y(d(x,y)-\psi(y))$。三角不等式使每一项在两个输入 $x,x'$ 间之差的绝对值不超过 $d(x,x')$，所以取最小值仍保有相同界。更明确地，取达到 $f(x')$ 的网点 $y'$，有 $f(x)\le d(x,y')-\psi(y')\le f(x')+d(x,x')$；交换两点得到绝对值不等式。
+令 $f(x)=\min_y(d(x,y)-\psi(y))$。三角不等式使每一项在两点 $x,x'$ 间之差的绝对值不超过 $d(x,x')$，所以取最小值仍满足相同的 Lipschitz 界。具体而言，取达到 $f(x')$ 的网点 $y'$，有 $f(x)\le d(x,y')-\psi(y')\le f(x')+d(x,x')$；交换两点得到绝对值不等式。
 
-价格可行性给 $\phi(x)\le\min_y(d(x,y)-\psi(y))=f(x)$；又选 $y=x$ 得 $f(x)\le-\psi(x)$。因为边缘质量非负，
+对偶势的可行性给出 $\phi(x)\le\min_y(d(x,y)-\psi(y))=f(x)$；又选 $y=x$ 得 $f(x)\le-\psi(x)$。因为边缘质量非负，
 
 $$
 \sum_i a_i f(z_i)-\sum_j b_j f(z_j)
 \ge\sum_i a_i\phi_i+\sum_j b_j\psi_j.
 $$
 
-Lipschitz 条件意味着 $(f,-f)$ 本身是可行价格，故强对偶已化为单势上确界。归一化 $f(z_1)=0$ 不改变目标值（两总质量均为一），并使每个 $|f(z_i)|\le d(z_i,z_1)$。归一化可行集闭有界，线性目标达到其最大值。这证明有限度量成本的最大值形式。
+Lipschitz 条件意味着 $(f,-f)$ 为一对可行对偶势，故强对偶可表示为对单个势函数取上确界。归一化 $f(z_1)=0$ 不改变目标值（两总质量均为一），并使每个 $|f(z_i)|\le d(z_i,z_1)$。归一化可行集闭有界，由线性目标函数连续性知其最大值存在。这证明有限度量成本的最大值形式。
 
 </div>
 
@@ -4378,7 +4378,7 @@ $$
 -\left(-\tfrac14-\tfrac94\right)=2.
 $$
 
-原问题可行值与对偶可行值相等，因此由弱对偶知二者同时最优。
+两者分别在原问题与对偶问题中可行，且目标函数值相等，因此由弱对偶知二者同时最优。
 
 </div>
 
@@ -4386,58 +4386,58 @@ $$
 
 <div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
 
-乘积测度 $\mu\otimes\nu$ 给出一个耦合，且 $0\le d(x,y)\le\operatorname{diam}(M)<\infty$，故下确界 $V$ 有限。取耦合序列 $\pi_\ell$ 令其成本趋于 $V$。由于 $M\times M$ 仍为紧度量空间，概率测度的弱序列紧性保证存在弱收敛子列，记其极限为 $\pi$。对任意连续实函数 $h$ 在 $M$ 上，函数 $(x,y)\mapsto h(x)$ 连续有界，故
+乘积测度 $\mu\otimes\nu$ 给出一个耦合，且 $0\le d(x,y)\le\operatorname{diam}(M)<\infty$，故下确界 $V$ 有限。选取耦合序列 $\pi_\ell$ 使其成本趋于 $V$。由于 $M\times M$ 仍为紧度量空间，概率测度的弱序列紧性保证存在弱收敛子列，记其极限为 $\pi$。对任意连续实函数 $h$ 定义在 $M$ 上，函数 $(x,y)\mapsto h(x)$ 连续有界，故
 
 $$
 \int h(x)\,d\pi=\lim_{\ell}\int h(x)\,d\pi_\ell=\int h\,d\mu
 $$
 
-（极限沿子列），第一边缘为 $\mu$（紧度量空间上的连续函数测试区分 Borel 概率测度）。第二边缘同理为 $\nu$。而成本函数 $(x,y)\mapsto d(x,y)$ 连续有界，故 $\int d\,d\pi=\lim_\ell\int d\,d\pi_\ell=V$。这说明 $\pi$ 达到下确界。
+（上述极限沿子列取得），第一边缘为 $\mu$（紧度量空间上的Borel 概率测度由连续测试函数的积分唯一确定）。第二边缘同理为 $\nu$。而成本函数 $(x,y)\mapsto d(x,y)$ 连续有界，故 $\int d\,d\pi=\lim_\ell\int d\,d\pi_\ell=V$。这说明 $\pi$ 达到下确界。
 
 </div>
 
 <div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
 
-记 $P$ 把单元 $A_i$ 映到网点 $z_i$，$d(x,Px)\le\delta$。原耦合推送出的 $(P,P)_\#\pi$ 具有离散边缘。由三角不等式，
+记 $P$ 将单元 $A_i$ 映到网点 $z_i$，$d(x,Px)\le\delta$。原耦合的推前测度 $(P,P)_\#\pi$ 具有离散边缘。由三角不等式，
 
 $$
 d(Px,Py)\le d(x,y)+2\delta,
 $$
 
-取期望及下确界得 $W_1(\mu_\delta,\nu_\delta)\le W_1(\mu,\nu)+2\delta$。
+对耦合测度积分并取下确界得 $W_1(\mu_\delta,\nu_\delta)\le W_1(\mu,\nu)+2\delta$。
 
-现在取离散最优矩阵 $\gamma$、边缘 $a_i=\mu(A_i),b_j=\nu(A_j)$。若 $\gamma_{ij}>0$，则由非负性及行列和知 $a_i,b_j>0$，因此可构造归一化限制 $\mu_i=\mu|_{A_i}/a_i$、$\nu_j=\nu|_{A_j}/b_j$。令
+反之，取离散最优矩阵 $\gamma$、边缘 $a_i=\mu(A_i),b_j=\nu(A_j)$。若 $\gamma_{ij}>0$，则由非负性和行、列和约束得 $a_i,b_j>0$，因此可构造归一化限制 $\mu_i=\mu|_{A_i}/a_i$、$\nu_j=\nu|_{A_j}/b_j$。令
 
 $$
 \pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\,\mu_i\otimes\nu_j.
 $$
 
-其第一边缘在每个非零单元上的分量为 $\sum_j\gamma_{ij}\mu_i=a_i\mu_i$，相加即 $\mu$；第二边缘相同论证。零质量单元全行或全列为零，既不影响和，也不进行除零定义。每项乘积测度集中于 $A_i\times A_j$，其点对的距离不超过 $d(z_i,z_j)+2\delta$。故 $\int d\,d\pi\le W_1(\mu_\delta,\nu_\delta)+2\delta$。结合两方向不等式正是所求误差界。
+其第一边缘限制在每个正质量单元的测度为 $\sum_j\gamma_{ij}\mu_i=a_i\mu_i$，对这些单元相加即得 $\mu$；第二边缘同理。零质量单元全行或全列为零，不参与求和，故无须定义除以零质量的归一化限制测度。每项乘积测度集中于 $A_i\times A_j$，其点对的距离不超过 $d(z_i,z_j)+2\delta$。故 $\int d\,d\pi\le W_1(\mu_\delta,\nu_\delta)+2\delta$。合并两个方向的不等式即得误差界。
 
 </div>
 
 <div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
 
-令 $D$ 为单势上确界。对可行势和任一耦合，以边缘积分差写成 $\int(f(x)-f(y))\,d\pi(x,y)$，不超过 $\int d(x,y)d\pi$，故 $D\le W_1$。
+令 $D$ 为单势对偶值。对可行势和任一耦合，边缘积分差可表示为 $\int(f(x)-f(y))\,d\pi(x,y)$，不超过 $\int d(x,y)d\pi$，故 $D\le W_1$。
 
-反向上，由上一章的有限度量成本对偶，离散问题有最优势 $f_\delta$。定义 $F_\delta(x)=\min_i(f_\delta(z_i)+d(x,z_i))$。每项均为 $1$-Lipschitz，最小值同样如此。对网点 $z_j$，由离散 Lipschitz 条件，所有项均 $\ge f_\delta(z_j)$，且第 $j$ 项正好为此值，故延拓确实保留网点上的函数值。于是 $|F_\delta(x)-f_\delta(Px)|\le\delta$。积分后分别对 $\mu,\nu$ 使用该误差，得到
+反之，由上一章的有限度量成本对偶，离散问题有最优势 $f_\delta$。定义 $F_\delta(x)=\min_i(f_\delta(z_i)+d(x,z_i))$。每项均为 $1$-Lipschitz，逐点最小值保持相同的 Lipschitz 界。对网点 $z_j$，由离散 Lipschitz 条件，所有项均 $\ge f_\delta(z_j)$，且第 $j$ 项正好为此值，故延拓函数保留网点上的函数值。于是 $|F_\delta(x)-f_\delta(Px)|\le\delta$。积分后分别对 $\mu,\nu$ 使用该误差，得到
 
 $$
 D\ge W_1(\mu_\delta,\nu_\delta)-2\delta
 \ge W_1(\mu,\nu)-4\delta
 $$
 
-（最后用第二题）。令 $\delta\downarrow0$，得 $D=W_1$。
+（最后一个不等式使用第2题）。令 $\delta\downarrow0$，得 $D=W_1$。
 
-固定 $z_0\in M$，势函数可减去常数 $f(z_0)$。归一化族中每项绝对值不大于 $\operatorname{diam}(M)$，且同有连续模 $t\mapsto t$。Arzelà–Ascoli 定理给出相对紧性，而一致极限仍满足归一化与 Lipschitz 条件，故族本身紧。目标积分差的变化至多为两倍的一致范数误差，因而连续，达到其最大值。
+固定 $z_0\in M$，将势函数减去常数 $f(z_0)$。归一化势函数族中每个函数的绝对值不大于 $\operatorname{diam}(M)$，且具有共同的连续模 $t\mapsto t$。Arzelà–Ascoli 定理给出相对紧性，而一致极限仍满足归一化与 Lipschitz 条件，故族本身紧。目标积分差的变化至多为两倍的一致范数误差，因而连续，故达到最大值。
 
 </div>
 
 <div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
 
-距离成本非负，对角耦合说明自距离为零；当 $W_1(\mu,\nu)=0$，第一题的最优耦合满足非负代价 $d(x,y)$ 的积分为零，故几乎处处 $d(x,y)=0$，即 $x=y$，两边缘必相同。交换耦合坐标不改变距离成本，证明对称性。
+距离成本非负，对角耦合说明自身到自身的距离为零；当 $W_1(\mu,\nu)=0$，第1题的最优耦合满足非负成本函数 $d(x,y)$ 的积分为零，故几乎处处 $d(x,y)=0$，即 $x=y$，两边缘测度相同。交换耦合坐标不改变距离成本，证明对称性。
 
-对任意 $1$-Lipschitz 势 $f$ 与第三份测度 $\lambda$，由第三题，
+对任意 $1$-Lipschitz 势 $f$ 与第三个概率测度 $\lambda$，由第3题，
 
 $$
 \int f\,d(\mu-\lambda)
@@ -4445,24 +4445,24 @@ $$
 \le W_1(\mu,\nu)+W_1(\nu,\lambda).
 $$
 
-对 $f$ 取最大值即得到三角不等式。若两边缘分别为 $\delta_x,\delta_y$，其任何耦合均须以概率一集中在 $(x,y)$，只有 $\delta_{(x,y)}$ 一种可能，故运输距离必为 $d(x,y)$。对偶也可由 $f(z)=d(z,y)$ 直接得到相同值。
+对 $f$ 取最大值即得三角不等式。若两边缘分别为 $\delta_x,\delta_y$，其任何耦合均集中于单点 $(x,y)$，即等于 $\delta_{(x,y)}$，故运输距离必为 $d(x,y)$。在对偶问题中也可取 $f(z)=d(z,y)$ 直接得到相同值。
 
 </div>
 
 <div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
 
-若 $W_1(\mu_k,\mu)\to0$，取任意连续实 $h$ 和最优耦合 $\pi_k$。在 $d(x,y)\le\eta$ 的集合上，积分差的被积绝对值至多 $\omega_h(\eta)$；在其余集合上，至多 $2\|h\|_\infty$，而该集合的 $\pi_k$ 质量至多 $W_1(\mu_k,\mu)/\eta$。因而
+若 $W_1(\mu_k,\mu)\to0$，取任意连续实 $h$ 和最优耦合 $\pi_k$。在 $d(x,y)\le\eta$ 的集合上，被积函数差的绝对值至多 $\omega_h(\eta)$；在其余集合上，至多 $2\|h\|_\infty$，该集合的 $\pi_k$ 测度至多 $W_1(\mu_k,\mu)/\eta$。因而
 
 $$
 \left|\int h\,d(\mu_k-\mu)\right|
 \le\omega_h(\eta)+\frac{2\|h\|_\infty W_1(\mu_k,\mu)}{\eta}.
 $$
 
-固定 $\eta>0$ 后取上极限，右侧趋至 $\omega_h(\eta)$；再令 $\eta\downarrow0$，紧空间连续函数一致连续，得积分差趋零。
+固定 $\eta>0$ 后取上极限，所得上界为 $\omega_h(\eta)$；再令 $\eta\downarrow0$，紧空间上的连续函数一致连续，得积分差趋零。
 
-若已知 $\mu_k\Rightarrow\mu$，第三题中的归一化 Lipschitz 族在一致范数下紧。对每个 $\epsilon>0$，有限族内 $\epsilon$-网 $f_1,\ldots,f_m$ 存在，故对任何归一化势 $f$ 有 $\left|\int f\,d(\mu_k-\mu)\right|\le\max_j\left|\int f_j\,d(\mu_k-\mu)\right|+2\epsilon$。对全部 $f$ 取上确界得到距离的相同上界；有限测试的最大误差因弱收敛而消失，再令 $\epsilon\downarrow0$ 即得所求。有限网在这里将逐个测试的收敛提升为全族一致收敛。
+若已知 $\mu_k\Rightarrow\mu$，第3题中的归一化 Lipschitz 族在一致范数下紧。对每个 $\epsilon>0$，有限族内 $\epsilon$-网 $f_1,\ldots,f_m$ 存在，故对任何归一化势 $f$ 有 $\left|\int f\,d(\mu_k-\mu)\right|\le\max_j\left|\int f_j\,d(\mu_k-\mu)\right|+2\epsilon$。对全部 $f$ 取上确界得到距离的相同上界；有限测试的最大误差因弱收敛而消失，再令 $\epsilon\downarrow0$ 即得所求。有限网将各固定势函数的积分收敛推广为积分在全族上一致收敛。
 
-对实轴例子，任意有界连续 $h$ 的积分差为 $(h(k)-h(0))/k$，绝对值至多 $2\|h\|_\infty/k\to0$，故弱极限为 $\delta_0$。所有到 $\delta_0$ 的耦合都使第二坐标为零，成本为 $\int|x|\,d\mu_k(x)=k/k=1$。所以在非紧空间上弱收敛本身不足以推出 $W_1$ 收敛。
+对实轴例子，任意有界连续 $h$ 的积分差为 $(h(k)-h(0))/k$，绝对值至多 $2\|h\|_\infty/k\to0$，故弱极限为 $\delta_0$。第二边缘为 $\delta_0$ 时，耦合的第二坐标几乎处处为零，成本为 $\int|x|\,d\mu_k(x)=k/k=1$。所以在非紧空间上弱收敛本身不足以推出 $W_1$ 收敛。
 
 </div>
 
@@ -4470,79 +4470,79 @@ $$
 
 <div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
 
-任取基点 $o,o'$，由三角不等式得 $d(o',x)\le d(o,x)+d(o,o')$，交换两基点得反向的类似上界，故对概率测度的一阶可积性等价。对任意耦合 $\pi$，有
+任取基点 $o,o'$，由三角不等式得 $d(o',x)\le d(o,x)+d(o,o')$，交换两基点得相反方向的上界，故两基点定义的一阶可积性等价。对任意耦合 $\pi$，有
 
 $$
 \int d(x,y)d\pi\le\int d(o,x)d\mu(x)+\int d(o,y)d\nu(y)<\infty.
 $$
 
-乘积测度为可行耦合，故下确界为有限非负值。取耦合序列 $\pi_n$ 使成本趋于下确界。由两个边缘测度的紧性，对任意 $\epsilon>0$ 可取紧集 $K_1,K_2$ 使各边缘在相应紧集外的质量小于 $\epsilon/2$。原耦合在 $K_1\times K_2$ 外的质量至多这两个量的和，故一致紧。Polish 乘积空间上的 Prokhorov 定理给出弱收敛子列 $\pi_{n_j}\Rightarrow\pi$。两个投影都是连续映射，因此极限仍有原边缘。固定 $R>0$，用有界连续测试 $d\wedge R$ 得
+乘积测度为可行耦合，故下确界为有限非负值。取耦合序列 $\pi_n$ 使成本趋于下确界。由两个边缘测度的紧性，对任意 $\epsilon>0$ 可取紧集 $K_1,K_2$ 使各边缘在相应紧集外的质量小于 $\epsilon/2$。各耦合在 $K_1\times K_2$ 外的测度不超过两边缘在相应紧集补集上的测度之和，故一致紧。Polish 乘积空间上的 Prokhorov 定理给出弱收敛子列 $\pi_{n_j}\Rightarrow\pi$。两个坐标投影均连续，因此极限仍有原边缘。固定 $R>0$，用有界连续测试 $d\wedge R$ 得
 
 $$
 \int(d\wedge R)d\pi=\lim_j\int(d\wedge R)d\pi_{n_j}
 \le W_1(\mu,\nu).
 $$
 
-令 $R\uparrow\infty$，单调收敛给成本不超过下确界；而 $\pi$ 可行，故恰等于下确界。这证明最优耦合存在。
+令 $R\uparrow\infty$，由单调收敛定理得成本不超过下确界；而 $\pi$ 可行，故恰等于下确界。这证明最优耦合存在。
 
 </div>
 
 <div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
 
-记 $r(x)=d(o,x)$。由于 $r\,d\mu$、$r\,d\nu$ 都是有限 Borel 测度，且 Polish 空间上有限 Borel 测度紧，对任意给定 $\epsilon>0$，可取紧集 $K$ 使两份加权测度在其外的质量之和小于 $\epsilon$。可将 $o$ 加入 $K$，仍紧。紧性保证有限 $\epsilon$-网存在，将 $o$ 也列为网点。构造 $P$ 将 $K$ 内的点送至第一个符合距离不超过 $\epsilon$ 的网点，其他点送至 $o$；因为半径球和 $K$ 都为 Borel 集，该映射可测。
+记 $r(x)=d(o,x)$。由于 $r\,d\mu$、$r\,d\nu$ 都是有限 Borel 测度，且 Polish 空间上有限 Borel 测度紧，对任意给定 $\epsilon>0$，可取紧集 $K$ 使两个加权测度在其外的测度之和小于 $\epsilon$。可将 $o$ 加入 $K$，仍紧。紧性保证有限 $\epsilon$-网存在，将 $o$ 也列为网点。构造 $P$ 将 $K$ 内的点映至编号最小的与其距离不超过 $\epsilon$ 的网点，补集中的点映至 $o$；因为相应闭球和 $K$ 都为 Borel 集，该映射可测。
 
-于是 $\int d(x,Px)d\mu\le\epsilon+\int_{M\setminus K}r\,d\mu$，对 $\nu$ 同理，所以二者之和小于 $3\epsilon$，可以任意小。
+于是 $\int d(x,Px)d\mu\le\epsilon+\int_{M\setminus K}r\,d\mu$，对 $\nu$ 同理，故两个积分量化误差之和小于 $3\epsilon$，可以任意小。
 
-记 $A_i=P^{-1}(z_i)$，$a_i=\mu(A_i),b_i=\nu(A_i)$。若离散耦合矩阵的一项 $\gamma_{ij}>0$，行列和保证 $a_i,b_j>0$，才能且只需在这些单元上定义归一化限制 $\mu_i,\nu_j$。所有零质量行列皆为零，不参与提升公式 $\pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\mu_i\otimes\nu_j$。第一边缘为 $\sum_i a_i\mu_i=\mu$，第二边缘为 $\nu$，故提升合法。
+记 $A_i=P^{-1}(z_i)$，$a_i=\mu(A_i),b_i=\nu(A_i)$。若离散耦合矩阵的一项 $\gamma_{ij}>0$，行列和保证 $a_i,b_j>0$，在这些正质量单元上定义归一化限制 $\mu_i,\nu_j$。所有零质量行列皆为零，不参与原空间耦合的求和公式 $\pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\mu_i\otimes\nu_j$。第一边缘为 $\sum_i a_i\mu_i=\mu$，第二边缘为 $\nu$，故所得耦合具有原边缘。
 
 </div>
 
 <div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
 
-记 $e_\mu,e_\nu$ 为量化误差。原耦合推送为离散耦合，由 $d(Px,Py)\le d(x,y)+d(x,Px)+d(y,Py)$，得 $W_1(\mu_P,\nu_P)\le W_1(\mu,\nu)+e_\mu+e_\nu$。另一方面，取离散最优矩阵并按第二题提升为 $\pi$。由 $d(x,y)\le d(Px,Py)+d(x,Px)+d(y,Py)$，积分中的三个值分别为离散最优成本及两个边缘量化误差，故 $W_1(\mu,\nu)\le W_1(\mu_P,\nu_P)+e_\mu+e_\nu$。二者合为绝对差界。
+记 $e_\mu,e_\nu$ 为量化误差。原耦合的推前测度为离散耦合，由 $d(Px,Py)\le d(x,y)+d(x,Px)+d(y,Py)$，得 $W_1(\mu_P,\nu_P)\le W_1(\mu,\nu)+e_\mu+e_\nu$。另一方面，取离散最优矩阵并依第2题构造原空间耦合 $\pi$。由 $d(x,y)\le d(Px,Py)+d(x,Px)+d(y,Py)$，对右端积分所得三项分别为离散最优成本及两个边缘量化误差，故 $W_1(\mu,\nu)\le W_1(\mu_P,\nu_P)+e_\mu+e_\nu$。合并两不等式得所求误差界。
 
-令 $D$ 为归一化 Lipschitz 势的上确界。对任意势 $f$ 与任一耦合，积分差是 $\int(f(x)-f(y))d\pi\le\int d(x,y)d\pi$，故 $D\le W_1$。由有限对偶取离散势 $f_P$ 使 $f_P(o)=0$，并令 $F_P(x)=\min_i[f_P(z_i)+d(x,z_i)]$，此延拓保持 $1$-Lipschitz 性与网点取值（由三角不等式及有限势的 Lipschitz 条件），故 $F_P(o)=0$。$|F_P(x)-f_P(Px)|\le d(x,Px)$ 蕴含
+令 $D$ 为归一化 Lipschitz 势的对偶最优值。对任意势 $f$ 与任一耦合，积分差是 $\int(f(x)-f(y))d\pi\le\int d(x,y)d\pi$，故 $D\le W_1$。由有限对偶取离散势 $f_P$ 使 $f_P(o)=0$，并令 $F_P(x)=\min_i[f_P(z_i)+d(x,z_i)]$，该延拓保持 $1$-Lipschitz 性与网点取值（由三角不等式及有限势的 Lipschitz 条件），故 $F_P(o)=0$。$|F_P(x)-f_P(Px)|\le d(x,Px)$ 蕴含
 
 $$
 D\ge W_1(\mu_P,\nu_P)-e_\mu-e_\nu\ge W_1(\mu,\nu)-2(e_\mu+e_\nu).
 $$
 
-第二题使两个误差之和趋至零成为可能，所以 $D=W_1$，得到所求对偶。
+由第2题，两个误差之和可任意小，所以 $D=W_1$，得到所求对偶。
 
 </div>
 
 <div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
 
-由归一化，所有 $1$-Lipschitz 势满足 $|f(x)|\le r(x)$。取一列 $f_j$ 的积分差趋于对偶上确界；选择包含 $o$ 的可数稠密集 $\{v_k\}$。对每个 $k$，$\{|f_j(v_k)|\}_j$ 有界于 $r(v_k)$，故实数列可抽取收敛子列。对 $k$ 依次抽取并用对角法，得到同时在每个 $v_k$ 收敛的子列（有限稠密集时无需无穷对角法）。
+由归一化，所有 $1$-Lipschitz 势满足 $|f(x)|\le r(x)$。取一列 $f_j$ 的积分差趋于对偶上确界；选择包含 $o$ 的可数稠密集 $\{v_k\}$。对每个 $k$，$\{|f_j(v_k)|\}_j$ 绝对值不超过 $r(v_k)$，故实数列可抽取收敛子列。按 $k$ 依次抽取并作对角抽取，得到同时在每个 $v_k$ 收敛的子列（有限稠密集时无需无穷对角法）。
 
-其极限值在稠密集上满足原 $1$-Lipschitz 不等式，并在 $o$ 处为零，故沿任意稠密点逼近序列具有 Cauchy 极限，唯一延拓成归一化 $1$-Lipschitz 势 $f$。对任意 $x\in M$，选 $v_k$ 使距离很小，由
+其极限值在稠密集上满足原 $1$-Lipschitz 不等式，并在 $o$ 处为零，故沿稠密集中趋于任意点的序列，其函数值为 Cauchy 列，且极限与逼近序列的选取无关，有唯一的连续延拓为归一化 $1$-Lipschitz 势 $f$。对任意 $x\in M$，选 $v_k$ 使其距离任意小，由
 
 $$
 |f_j(x)-f(x)|\le 2d(x,v_k)+|f_j(v_k)-f(v_k)|
 $$
 
-先让子列指标趋无穷，再让所选距离趋零，得到在 $x$ 点的收敛。最后 $|f_j|\le r$，两边缘的一阶矩有限，故支配收敛给 $\int f_j\,d(\mu-\nu)\to\int f\,d(\mu-\nu)$。$f$ 达到对偶上确界。这种论证不要求每个势或其子列在整个非紧空间全局有界、也不要求一致收敛；共同可积主控足以通过边缘积分。
+先令子列指标趋于无穷，再令逼近距离趋于零，得到在 $x$ 处逐点收敛。最后 $|f_j|\le r$，两边缘的一阶矩有限，故支配收敛给 $\int f_j\,d(\mu-\nu)\to\int f\,d(\mu-\nu)$。$f$ 达到对偶上确界。这种论证不要求每个势或其子列在整个非紧空间全局有界、也不要求一致收敛；共同的可积支配函数足以保证两个边缘积分收敛。
 
 </div>
 
 <div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
 
-非负性来自距离成本。若 $\mu=\nu$，对角耦合成本为零；若 $W_1=0$，由第一题取到的最优耦合满足 $\int d(x,y)d\pi=0$，故 $d(x,y)=0$ 几乎处处，即 $x=y$ 几乎处处，两边缘相同。转置耦合不改变成本，故对称。对任意 $\lambda\in\mathcal P_1(M)$ 与归一化 Lipschitz 势 $f$，由第三题对偶，
+非负性来自距离成本。若 $\mu=\nu$，对角耦合成本为零；若 $W_1=0$，由第1题取到的最优耦合满足 $\int d(x,y)d\pi=0$，故 $d(x,y)=0$ 几乎处处，即 $x=y$ 几乎处处，两边缘相同。转置耦合不改变成本，故对称。对任意 $\lambda\in\mathcal P_1(M)$ 与归一化 Lipschitz 势 $f$，由第3题的对偶公式，
 
 $$
 \int f\,d(\mu-\lambda)=\int f\,d(\mu-\nu)+\int f\,d(\nu-\lambda)
 \le W_1(\mu,\nu)+W_1(\nu,\lambda).
 $$
 
-对势取上确界得到三角不等式。所有成本有限已在第一题证明，因此得到距离。
+对势取上确界得到三角不等式。所有成本有限已在第1题中证明，故该函数为有限值度量。
 
-当第二边缘为 $\delta_y$，任何耦合都令第二坐标等于 $y$ 几乎处处，故成本只能是 $\int d(x,y)d\mu(x)$。取势 $f(x)=d(x,y)-d(o,y)$，它 $1$-Lipschitz、在 $o$ 处为零，且
+当第二边缘为 $\delta_y$，在任意耦合下，第二坐标等于 $y$ 几乎处处，故成本均为 $\int d(x,y)d\mu(x)$。取势 $f(x)=d(x,y)-d(o,y)$，它 $1$-Lipschitz、在 $o$ 处为零，且
 
 $$
 \int f\,d(\mu-\delta_y)=\int d(x,y)d\mu(x)
 $$
 
-（归一化常数抵消），恰为运输成本，故为一个最优势。
+（归一化常数抵消），与运输成本相等，故该势最优。
 
 </div>
 
@@ -4550,14 +4550,14 @@ $$
 
 <div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
 
-设 $W_1(\mu_n,\mu)\to0$，取最优耦合 $\pi_n$，以 $\mu$ 为第二边缘。给定有界连续 $h$ 和 $\epsilon>0$，选紧集 $K$ 使 $\mu(M\setminus K)<\epsilon$。对每个中心 $y_0\in K$，由连续性取小半径 $\delta_{y_0}>0$，使距离中心小于 $2\delta_{y_0}$ 时 $h$ 值与中心之差小于 $\epsilon/2$。有限个半径 $\delta_{y_0}$ 的球覆盖 $K$，取 $\eta$ 为这些半径最小值的一半。若 $y\in K$ 且 $d(x,y)\le\eta$，$x,y$ 均在一个中心的两倍半径内，故 $|h(x)-h(y)|<\epsilon$。其余点对的 $\pi_n$ 质量至多 $\mu(M\setminus K)+\pi_n(d>\eta)\le\epsilon+W_1(\mu_n,\mu)/\eta$。于是
+设 $W_1(\mu_n,\mu)\to0$，取最优耦合 $\pi_n$，以 $\mu$ 为第二边缘。给定有界连续 $h$ 和 $\epsilon>0$，选紧集 $K$ 使 $\mu(M\setminus K)<\epsilon$。对每个中心 $y_0\in K$，由连续性取半径 $\delta_{y_0}>0$，使到中心的距离小于 $2\delta_{y_0}$ 时 $h$ 值与中心之差小于 $\epsilon/2$。有限个半径 $\delta_{y_0}$ 的球覆盖 $K$，取 $\eta$ 为这些半径最小值的一半。若 $y\in K$ 且 $d(x,y)\le\eta$，$x,y$ 均属于相应中心、两倍半径的开球，故 $|h(x)-h(y)|<\epsilon$。该集合补集的 $\pi_n$ 测度至多 $\mu(M\setminus K)+\pi_n(d>\eta)\le\epsilon+W_1(\mu_n,\mu)/\eta$。于是
 
 $$
 \left|\int h\,d(\mu_n-\mu)\right|
 \le\epsilon+2\|h\|_\infty(\epsilon+W_1(\mu_n,\mu)/\eta).
 $$
 
-固定 $\epsilon$ 先令 $n\to\infty$，再令 $\epsilon\downarrow0$，得积分差趋零，即弱收敛。此外 $x\mapsto d(o,x)$ 属于归一化 Lipschitz 势族，由对偶式及对势取负的对称性，
+固定 $\epsilon$ 先令 $n\to\infty$，再令 $\epsilon\downarrow0$，得积分差趋零，即弱收敛。此外 $x\mapsto d(o,x)$ 属于归一化 Lipschitz 势族，由对偶式及对势取负封闭性，
 
 $$
 \left|\int d(o,x)d\mu_n(x)-\int d(o,x)d\mu(x)\right|
@@ -4577,7 +4577,7 @@ $$
 \to\int(r-R)_+\,d\mu.
 $$
 
-因 $r$ 在 $\mu$ 下可积，末项随 $R\to\infty$ 趋零。固定容差后先取足够大 $R$，使极限积分小，再取 $n$ 足够大，使这些 $\mu_n$ 的同类积分小；其余有限个 $n$ 也各自有可积的一阶矩，只需适当增大 $R$ 即统一控制。由于 $r\mathbf1_{\{r>2R\}}\le2(r-R)_+$，故 $\sup_n\int_{r>2R}r\,d\mu_n\to0$，重标阈值即统一尾界。
+因 $r$ 在 $\mu$ 下可积，末项随 $R\to\infty$ 趋零。给定任意正误差界，先取充分大的 $R$，使极限积分足够小，再取 $n$ 足够大，使对应 $\mu_n$ 的相应积分满足所需上界；其余有限个 $n$ 也各自有可积的一阶矩，只需增大 $R$ 即可同时控制这些积分。由于 $r\mathbf1_{\{r>2R\}}\le2(r-R)_+$，故 $\sup_n\int_{r>2R}r\,d\mu_n\to0$，调整截尾阈值的记号即得一致尾部积分估计。
 
 反过来，若弱收敛且统一矩尾成立，则对固定 $R$，有
 
@@ -4587,35 +4587,35 @@ $$
 +\int_{r>R}r\,d\mu_n+\int_{r>R}r\,d\mu.
 $$
 
-第一项随 $n\to\infty$ 趋零，最后两项随 $R\to\infty$ 一致变小（$\mu$ 已假设一阶可积）。于是矩收敛。因此这两个条件在弱收敛前提下等价。
+第一项随 $n\to\infty$ 趋零，最后两项随 $R\to\infty$ 一致趋于零（$\mu$ 已假设一阶可积）。于是矩收敛。因此这两个条件在弱收敛前提下等价。
 
 </div>
 
 <div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
 
-对 $f\in\mathcal L_o$，$|f|\le r$。定义有界连续截断 $f_R(x)=\max(-R,\min(R,f(x)))$。则 $|f(x)-f_R(x)|\le r(x)\mathbf1_{\{r(x)>R\}}$，由统一矩尾可使所有 $\mu_n$ 以及 $\mu$ 的截断误差一致很小。固定 $R$ 后，弱收敛给 $\int f_Rd(\mu_n-\mu)\to0$。再令 $R\to\infty$，即得固定势的积分差趋零。
+对 $f\in\mathcal L_o$，$|f|\le r$。定义有界连续截断 $f_R(x)=\max(-R,\min(R,f(x)))$。则 $|f(x)-f_R(x)|\le r(x)\mathbf1_{\{r(x)>R\}}$，由一阶矩尾部积分的一致估计可使所有 $\mu_n$ 以及 $\mu$ 的截断积分误差一致任意小。固定 $R$ 后，弱收敛给 $\int f_Rd(\mu_n-\mu)\to0$。再令 $R\to\infty$，即得固定势的积分差趋零。
 
-给定 $\epsilon>0$，先取 $R\ge1$ 使 $\sup_n\int_{r>R}r\,d\mu_n$ 与 $\int_{r>R}r\,d\mu$ 都小于 $\epsilon/2$。由弱收敛概率族在 Polish 空间上的一致紧性，找到一个共同紧集 $K$，使 $\sup_n\mu_n(M\setminus K)$ 和 $\mu(M\setminus K)$ 均小于 $\epsilon/(2R)$。于是
+给定 $\epsilon>0$，先取 $R\ge1$ 使 $\sup_n\int_{r>R}r\,d\mu_n$ 与 $\int_{r>R}r\,d\mu$ 都小于 $\epsilon/2$。由弱收敛概率族在 Polish 空间上的一致紧性，取一个共同紧集 $K$，使 $\sup_n\mu_n(M\setminus K)$ 和 $\mu(M\setminus K)$ 均小于 $\epsilon/(2R)$。于是
 
 $$
 \int_{M\setminus K}r\,d\mu_n
 \le\int_{r>R}r\,d\mu_n+R\mu_n(M\setminus K)<\epsilon.
 $$
 
-同理 $\mu$ 的外部一阶矩也小于 $\epsilon$，得到统一加权紧性。
+同理 $\mu$ 的在紧集补集上的一阶矩积分也小于 $\epsilon$，得到加权测度族的一致紧性。
 
 </div>
 
 <div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
 
-取第三题中的紧集 $K$。归一化 $1$-Lipschitz 势在 $K$ 上都满足 $|f(x)|\le r(x)\le\max_{x\in K}r(x)$，并有共同连续模 $t\mapsto t$。Arzelà–Ascoli 给出限制族在 $C(K)$ 的一致范数下全有界，因此存在有限网 $f_j|_K$，其中 $f_j$ 都取自原函数族（先以较小容差覆盖再从各相交球内选原族元素，也可得到同样的 $\epsilon$-网）。对任意 $f$，选择 $\sup_K|f-f_j|\le\epsilon$ 的一项。在 $K$ 内，$\int |f-f_j|d(\mu_n+\mu)\le2\epsilon$；在外部，$|f-f_j|\le2r$，由第三题的加权紧性得该部分积分小于 $4\epsilon$。因此
+取第3题中的紧集 $K$。归一化 $1$-Lipschitz 势在 $K$ 上都满足 $|f(x)|\le r(x)\le\max_{x\in K}r(x)$，并有共同连续模 $t\mapsto t$。Arzelà–Ascoli 给出限制族在 $C(K)$ 的一致范数下全有界，因此存在有限网 $f_j|_K$，其中 $f_j$ 都取自原函数族（先取较小半径的覆盖，再由每个与原族相交的球选取相应原族元素，也可得到同样的 $\epsilon$-网）。对任意 $f$，选择 $\sup_K|f-f_j|\le\epsilon$ 的一项。在 $K$ 内，$\int |f-f_j|d(\mu_n+\mu)\le2\epsilon$；在紧集补集上，$|f-f_j|\le2r$，由第3题的加权测度一致紧性得该部分积分小于 $4\epsilon$。因此
 
 $$
 \left|\int f\,d(\mu_n-\mu)\right|
 \le\max_j\left|\int f_j\,d(\mu_n-\mu)\right|+6\epsilon.
 $$
 
-对原函数族取上确界，左侧由对偶等于 $W_1(\mu_n,\mu)$，第一项因第三题且网点有限而趋零。故 $\limsup W_1(\mu_n,\mu)\le6\epsilon$，任意 $\epsilon>0$ 即得趋零。这一步强调的是在紧集上的全族一致控制，加上紧集外的积分误差，而非在整个空间的统一一致逼近。
+对原函数族取上确界，左侧由对偶等于 $W_1(\mu_n,\mu)$，第一项由第3题及近似函数族的有限性而趋于零。故 $\limsup W_1(\mu_n,\mu)\le6\epsilon$，任意 $\epsilon>0$ 即得趋零。该论证在紧集上进行一致逼近，并以紧集补集上的积分控制其余误差，无须在原空间上一致逼近全部势函数。
 
 </div>
 
@@ -4627,20 +4627,20 @@ $$
 \int h\,d(\mu_n^{(\theta)}-\delta_0)=n^{-\theta}(h(n)-h(0)),
 $$
 
-绝对值至多 $2n^{-\theta}\|h\|_\infty\to0$，故对所有 $\theta>0$ 弱极限均为 $\delta_0$。由上一章到单点的运输距离公式，
+绝对值至多 $2n^{-\theta}\|h\|_\infty\to0$，故对所有 $\theta>0$ 弱极限均为 $\delta_0$。由上一章以 Dirac 测度为目标边缘的距离公式，
 
 $$
 W_1(\mu_n^{(\theta)},\delta_0)=\int |x|d\mu_n^{(\theta)}(x)=n^{1-\theta}.
 $$
 
-于是 $\theta>1$ 时趋零；$\theta=1$ 时恒为一；$0<\theta<1$ 时趋于无穷。统一矩尾为
+于是 $\theta>1$ 时趋零；$\theta=1$ 时恒为 1；$0<\theta<1$ 时趋于无穷。一阶矩尾部积分的上确界为
 
 $$
 \sup_n\int_{\{|x|>R\}}|x|\,d\mu_n^{(\theta)}
 =\sup_{n>R}n^{1-\theta}
 $$
 
-（取 $R\ge1$）。$\theta>1$ 时该上确界趋零；$\theta=1$ 时恒为一；$\theta<1$ 时对任意有限 $R$ 上确界都是无穷。这同第一至四题组合得到的等价判据一致。
+（取 $R\ge1$）。$\theta>1$ 时该上确界趋零；$\theta=1$ 时恒为 1；$\theta<1$ 时对任意有限 $R$ 上确界都是无穷。这与前四题证明的等价收敛判据一致。
 
 </div>
 
