@@ -31,7 +31,7 @@ $$
 T_{\mathbb C}:V_{\mathbb C}\to W_{\mathbb C},\qquad
 T_{\mathbb C}(u+iv)=T(u)+iT(v).
 $$
-由复化空间的数乘定义及 $T$ 的实线性性，可知该映射复线性，且满足共轭相容性 $J_W T_{\mathbb C}=T_{\mathbb C}J_V$。
+由复化空间的数乘定义及 $T$ 的实线性性，可知该映射复线性，且满足共轭相容性 $J_W T_{\mathbb C}=T_{\mathbb C}J_V$。反之，若复线性映射 $F:V_{\mathbb C}\to W_{\mathbb C}$ 满足 $J_W F=FJ_V$，则对 $u\in V$，$J_W F(u)=F(u)$，故 $F(u)\in W$。令 $T=F|_V:V\to W$，则 $T$ 实线性，且由 $F$ 的复线性得 $F(u+iv)=T(u)+iT(v)$，故 $F=T_{\mathbb C}$，此 $T$ 唯一。另对可复合的实线性映射 $S,T$，逐项代入定义，有 $(S\circ T)_{\mathbb C}=S_{\mathbb C}\circ T_{\mathbb C}$，且恒等映射的复化为恒等映射。结合复化对加法及实标量数乘的保持性，此性质保证实系数算子多项式与复化相容。
 
 **定理 67.1（核、像与秩的复化）。**
 $$
