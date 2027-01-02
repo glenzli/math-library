@@ -326,12 +326,12 @@
     {
       "id": "cesaro-abel-and-elementary-tauberian-return",
       "file": "61_cesaro_abel_and_elementary_tauberian_return.md",
-      "title": "第六十一章　Cesàro 和、Abel 和与 Tauber 型返回"
+      "title": "第六十一章　Cesàro 和、Abel 和与 Tauber 型逆定理"
     },
     {
       "id": "riemann-rearrangement-and-prescribed-partial-sum-limits",
       "file": "62_riemann_rearrangement_and_prescribed_partial_sum_limits.md",
-      "title": "第六十二章　Riemann 重排与部分和极限的控制"
+      "title": "第六十二章　Riemann 重排定理与部分和的子列极限"
     },
     {
       "id": "unconditional-convergence-and-orthogonal-series",
@@ -341,7 +341,7 @@
     {
       "id": "formal-lagrange-inversion-and-composite-coefficients",
       "file": "64_formal_lagrange_inversion_and_composite_coefficients.md",
-      "title": "第六十四章　Lagrange 反演与复合幂级数的系数"
+      "title": "第六十四章　形式 Lagrange 反演与 Lagrange–Bürmann 公式"
     },
     {
       "id": "analytic-inverse-series-and-critical-singularities",
@@ -351,7 +351,7 @@
     {
       "id": "euler-transform-and-alternating-moment-series",
       "file": "66_euler_transform_and_alternating_moment_series.md",
-      "title": "第六十六章　Euler 变换与交错矩级数的加速"
+      "title": "第六十六章　Euler 变换与交错矩级数"
     },
     {
       "id": "hausdorff-moments-and-complete-difference-positivity",
