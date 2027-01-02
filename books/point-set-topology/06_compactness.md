@@ -30,7 +30,7 @@ $$
 
 ## 6.4 从紧空间到 Hausdorff 空间的商
 
-若 $X$ 紧、$Y$ Hausdorff 且 $f:X\to Y$ 连续，$X$ 中每个闭集的像紧且在 $Y$ 中闭，所以 $f$ 为闭映射。若 $f$ 满射，第 3 章的闭映射判据给出 $f$ 是商映射。若 $f$ 还是单射，则 $f$ 的反函数也连续，故为同胚。由此，第 3 章把两端粘合的区间映至圆周时，也可直接从连续双射、紧定义域和 Hausdorff 值域得到同胚。
+若 $X$ 紧、$Y$ Hausdorff 且 $f:X\to Y$ 连续，$X$ 中每个闭集的像紧且在 $Y$ 中闭，所以 $f$ 为闭映射。若 $f$ 满射，第 3 章的闭映射判据给出 $f$ 是商映射。若 $f$ 是双射，则闭映射性质还使 $f$ 的反函数连续，故为同胚。由此，第 3 章把两端粘合的区间映至圆周时，也可直接从连续双射、紧定义域和 Hausdorff 值域得到同胚。
 
 下面给出紧 Hausdorff 空间的商具有 Hausdorff 性的判据。设 $X$ 紧 Hausdorff，等价关系 $R\subseteq X\times X$ 闭，令 $q:X\to Q=X/R$。闭集 $F\subseteq X$ 的饱和化是 $R\cap(X\times F)$ 在第一坐标上的像。该交集为紧集，故其投影像紧且闭，由商拓扑可知 $q(F)$ 闭。两个不同的等价类为不交闭集，因为每个等价类都是固定一坐标取 $R$ 的逆像。由正规性为这两个等价类选取不交开邻域 $U,V$。集合 $Q\setminus q(X\setminus U)$ 与 $Q\setminus q(X\setminus V)$ 是相应两点的开邻域，不交，因为对应的完整等价类分别包含于 $U$ 或 $V$。故 $Q$ Hausdorff。反之，若 $Q$ Hausdorff，则 $R=(q\times q)^{-1}(\Delta_Q)$ 闭。
 
