@@ -3807,56 +3807,56 @@ $$
 
 <div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
 
-**解答。** 令 $A(t)=\mu(f>t)$。由于 $\mu$ 有限且 $f$ 几乎处处有限，$A(t)$ 在 $t\to-\infty$ 时趋近 $M$，在 $t\to+\infty$ 时趋近零。因 $0<\alpha<M$，$a=\inf\{t:A(t)\le\alpha\}$ 为有限实数。$A$ 非增，所以任意 $t>a$ 满足 $A(t)\le\alpha$，任意 $t<a$ 满足 $A(t)>\alpha$。取 $t=a+1/n$，集合 $\{f>t\}$ 递增到 $\{f>a\}$，故 $\mu(f>a)\le\alpha$。取 $t=a-1/n$，相应集合递减到 $\{f\ge a\}$，由有限测度的从上连续性得 $\mu(f\ge a)\ge\alpha$。因此若 $\mu(f=a)>0$，设 $\beta=(\alpha-\mu(f>a))/\mu(f=a)\in[0,1]$；否则设 $\beta=0$。权重 $\theta_*=\mathbf1_{\{f>a\}}+\beta\mathbf1_{\{f=a\}}$ 满足 $0\le\theta_*\le1$ 且积分为 $\alpha$。即使等值水平集由不可分割的原子组成，也可以通过分数权重调节积分。
+**解答。** 令 $A(t)=\mu(f>t)$。由于 $\mu$ 有限且 $f$ 几乎处处有限，$A(t)$ 在 $t\to-\infty$ 时趋于 $M$，在 $t\to+\infty$ 时趋于零。因 $0<\alpha<M$，$a=\inf\{t:A(t)\le\alpha\}$ 为有限实数。$A$ 非增，所以任意 $t>a$ 满足 $A(t)\le\alpha$，任意 $t<a$ 满足 $A(t)>\alpha$。取 $t=a+1/n$，集合 $\{f>t\}$ 递增到 $\{f>a\}$，故 $\mu(f>a)\le\alpha$。取 $t=a-1/n$，相应集合递减到 $\{f\ge a\}$，由测度的从上连续性得 $\mu(f\ge a)\ge\alpha$。因此若 $\mu(f=a)>0$，设 $\beta=(\alpha-\mu(f>a))/\mu(f=a)\in[0,1]$；否则设 $\beta=0$。权重 $\theta_*=\mathbf1_{\{f>a\}}+\beta\mathbf1_{\{f=a\}}$ 满足 $0\le\theta_*\le1$ 且积分为 $\alpha$。即使等值水平集由原子组成，也可以选取适当的常数权重实现指定积分。
 
 </div>
 
 <div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
 
-**解答。** 给定上题阈值 $a$ 及权重 $\theta_*$，对任何其他同质量可行权重 $\theta$，有 $\int(\theta_*-\theta)=0$。在 $\{f>a\}$ 上 $\theta_*-\theta=1-\theta\ge0$，在 $\{f<a\}$ 上 $\theta_*-\theta=-\theta\le0$，而等值集上 $f-a=0$。所以
+**解答。** 给定上一题构造的阈值 $a$ 及权重 $\theta_*$，对任何其他满足相同积分约束的可行权重 $\theta$，有 $\int(\theta_*-\theta)=0$。在 $\{f>a\}$ 上 $\theta_*-\theta=1-\theta\ge0$，在 $\{f<a\}$ 上 $\theta_*-\theta=-\theta\le0$，而水平集上 $f-a=0$。所以
 
 $$
 \int(\theta_*-\theta)f=\int(\theta_*-\theta)(f-a)\ge0.
 $$
 
-这证明最优性，并给出 $S_f(\alpha)=a\alpha+\int(f-a)_+$。若 $\theta$ 也最优，非负被积函数 $(\theta_*-\theta)(f-a)$ 必几乎处处为零。因此在 $\{f>a\}$ 上 $\theta=1$、在 $\{f<a\}$ 上 $\theta=0$，反之这些条件配合质量约束就能保证取等。若 $\mu$ 无原子，由精确分割定理在 $\{f=a\}$ 内取子集 $E_0$，使 $\mu(E_0)=\alpha-\mu(f>a)$；令 $E=\{f>a\}\cup E_0$，其指标满足上述判据且质量为 $\alpha$，就是最优指标函数。
+由此证明最优性，并给出 $S_f(\alpha)=a\alpha+\int(f-a)_+$。若 $\theta$ 也最优，非负被积函数 $(\theta_*-\theta)(f-a)$ 必几乎处处为零。因此在 $\{f>a\}$ 上 $\theta=1$、在 $\{f<a\}$ 上 $\theta=0$，反之这些条件与总积分约束共同保证等号成立。若 $\mu$ 无原子，由精确分割定理在 $\{f=a\}$ 内取子集 $E_0$，使 $\mu(E_0)=\alpha-\mu(f>a)$；令 $E=\{f>a\}\cup E_0$，其指标函数满足上述判据且积分等于 $\alpha$，故为最优指标函数。
 
 </div>
 
 <div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
 
-**解答。** 阈值为 $a=1$：函数值严格更大的原子概率为 $1/2$，函数值至少一的原子概率为 $5/6$，所需概率 $2/3$ 在两者之间。最优权重在值为三的原子上取一、值为负一的原子上取零；在值为一的原子上取 $\beta$，由
+**解答。** 阈值为 $a=1$：函数值严格大于阈值的原子总概率为 $1/2$，函数值不小于阈值的原子总概率为 $5/6$，所需概率 $2/3$ 在两者之间。最优权重在值为三的原子上取一、值为负一的原子上取零；在值为一的原子上取 $\beta$，由
 
 $$
 \frac12+\frac13\beta=\frac23
 $$
 
-得 $\beta=1/2$。故 $S_f(2/3)=3/2+1/6=5/3$。这也等于阈值对偶式 $1\cdot(2/3)+\int(f-1)_+=2/3+1=5/3$。若只许指标函数，三个原子概率以六分之一为单位分别为 $3,2,1$，要得到质量 $4/6$ 唯一方法是选取第一和第三个原子，其积分为 $3/2-1/6=4/3<5/3$。这说明阈值松弛与指标选取在有原子的空间中可能有严格差距。
+得 $\beta=1/2$。故 $S_f(2/3)=3/2+1/6=5/3$。这也等于阈值对偶式 $1\cdot(2/3)+\int(f-1)_+=2/3+1=5/3$。若权重仅允许为指标函数，三个原子概率以六分之一为单位分别为 $3,2,1$，满足测度 $4/6$ 的唯一选取是选取第一和第三个原子，其积分为 $3/2-1/6=4/3<5/3$。这说明阈值松弛与指标选取在有原子的空间中可能有不同的最优值。
 
 </div>
 
 <div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
 
-**解答。** 给定 $v$，对于所有 $E$，有 $v\cdot\int_E f=\int_E v\cdot f\le\int(v\cdot f)_+$，取 $E=\{v\cdot f>0\}$ 达到上界。所以 $h_R(v)=\int(v\cdot f)_+$。记 $F=\int f$，补集把 $y=\int_E f$ 送到 $F-y=\int_{\Omega\setminus E}f$，故中心平移为 $R-F/2$ 后关于零对称。其支撑函数
+**解答。** 给定 $v$，对于所有 $E$，有 $v\cdot\int_E f=\int_E v\cdot f\le\int(v\cdot f)_+$，取 $E=\{v\cdot f>0\}$ 达到上界。所以 $h_R(v)=\int(v\cdot f)_+$。记 $F=\int f$，取集合补集使 $y=\int_E f$ 对应于 $F-y=\int_{\Omega\setminus E}f$，故平移后的集合 $R-F/2$ 关于原点对称。其支撑函数
 
 $$
 h_{R-F/2}(v)=h_R(v)-v\cdot F/2=\tfrac12\int|v\cdot f|,
 $$
 
-其中使用 $s_+-s/2=|s|/2$。若空间无原子，第66章保证 $R$ 紧凸。对任意 $z\notin R$，选最近点 $y_0\in R$，存在性由紧性保证。对于任意 $y\in R$，$y_0+s(y-y_0)\in R$（$0\le s\le1$），所以平方距离在 $s=0$ 的右导数非负，即 $(z-y_0)\cdot(y-y_0)\le0$。取 $v=z-y_0\ne0$，就得到 $h_R(v)\le v\cdot y_0<v\cdot z$。因此不属于 $R$ 的点一定违反某个支撑不等式，证明 $R$ 是所有半空间 $v\cdot y\le h_R(v)$ 的交。这里若不能保证凸性，支撑函数通常只能恢复闭凸包。
+其中使用 $s_+-s/2=|s|/2$。若空间无原子，第66章保证 $R$ 紧凸。对任意 $z\notin R$，取最近点 $y_0\in R$，存在性由紧性保证。对于任意 $y\in R$，$y_0+s(y-y_0)\in R$（$0\le s\le1$），所以平方距离在 $s=0$ 的右导数非负，即 $(z-y_0)\cdot(y-y_0)\le0$。取 $v=z-y_0\ne0$，就得到 $h_R(v)\le v\cdot y_0<v\cdot z$。因此每个不属于 $R$ 的点均不满足至少一个支撑不等式，证明 $R$ 是所有半空间 $v\cdot y\le h_R(v)$ 的交。这里若不能保证凸性，支撑函数只确定其闭凸包。
 
 </div>
 
 <div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
 
-**解答。** 函数 $x^2$ 在 $[0,1]$ 上严格递增，故固定长度 $1/3$ 时最大积分在 $[2/3,1]$ 达到；最小积分在 $[0,1/3]$ 达到（可对 $-x^2$ 应用最大化结论）。于是
+**解答。** 函数 $x^2$ 在 $[0,1]$ 上严格递增，故在测度等于 $1/3$ 的约束下最大积分在 $[2/3,1]$ 达到；最小积分在 $[0,1/3]$ 达到（可对 $-x^2$ 应用最大化结论）。于是
 
 $$
 \min\int_E x^2\,dx=\frac1{81},\qquad
 \max\int_E x^2\,dx=\frac{1-(2/3)^3}{3}=\frac{19}{81}.
 $$
 
-对移动区间 $[b,b+1/3]$，$0\le b\le2/3$，积分 $( (b+1/3)^3-b^3)/3$ 为 $b$ 的连续函数，在两端分别达到上述最小值和最大值。由介值定理，每个介于两端的值均能取到，且全部对应可测、质量正确的集合。
+对平移区间 $[b,b+1/3]$，$0\le b\le2/3$，积分 $( (b+1/3)^3-b^3)/3$ 为 $b$ 的连续函数，在两端分别达到上述最小值和最大值。由介值定理，闭区间内的每个积分值均由某个满足测度约束的可测区间实现。
 
 </div>
 
@@ -3864,26 +3864,26 @@ $$
 
 <div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
 
-**解答。** 记 $B=\|X\|_\infty$。上一章的阈值公式在内部给出 $S_X(a)=\inf_t(C_X(t)+ta)$；在 $0$ 处选 $t=B$，在 $1$ 处选 $t=-B$ 也得到端点正确值。因此作为仿射函数族的逐点下确界，$S_X$ 为凹函数。每个质量 $a$ 都存在最优 $t_a\in[-B,B]$，所以对另一个质量 $b$，
+**解答。** 记 $B=\|X\|_\infty$。上一章的阈值公式在内部给出 $S_X(a)=\inf_t(C_X(t)+ta)$；在 $0$ 处选 $t=B$，在 $1$ 处选 $t=-B$ 也得到相应端点的最优值。因此作为仿射函数族的逐点下确界，$S_X$ 为凹函数。每个指定积分值 $a$ 都存在最优 $t_a\in[-B,B]$，所以对另一个积分值 $b$，
 
 $$
 S_X(b)-S_X(a)\le C_X(t_a)+t_a b-(C_X(t_a)+t_a a)=t_a(b-a)\le B|b-a|.
 $$
 
-交换 $a,b$ 得反向估计，所以 Lipschitz 连续。其次对任意 $\theta\in[0,1]$，有 $\theta(X-t)\le(X-t)_+$，且取 $\theta=\mathbf1_{\{X>t\}}$ 达到。故
+交换 $a,b$ 可得反向估计，所以 Lipschitz 连续。其次对任意 $\theta\in[0,1]$，有 $\theta(X-t)\le(X-t)_+$，且取 $\theta=\mathbf1_{\{X>t\}}$ 达到。故
 
 $$
 C_X(t)=\sup_{0\le\theta\le1}\mathbb E[\theta(X-t)]
 =\sup_{0\le a\le1}\left(S_X(a)-ta\right).
 $$
 
-第二步按权重质量 $a$ 对全体权重分组，从而将上确界拆为质量内和质量间两层；这是精确等式。
+第二步按权重的积分 $a$ 将所有可行权重分类，先在固定积分值的权重中取上确界，再对所有积分值取上确界。
 
 </div>
 
 <div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
 
-**解答。** 固定概率 $a$ 时阈值为 $1-a$，故 $S_X(a)=\int_{1-a}^1x\,dx=a-a^2/2$（包括两端点）。直接积分正部得到
+**解答。** 给定积分值 $a$ 时阈值为 $1-a$，故 $S_X(a)=\int_{1-a}^1x\,dx=a-a^2/2$（包括两端点）。计算正部函数的积分得
 
 $$
 C_X(t)=
@@ -3894,32 +3894,32 @@ C_X(t)=
 \end{cases}
 $$
 
-核对对偶式：$S_X(a)-ta=(1-t)a-a^2/2$ 为开口向下的二次式，顶点为 $a=1-t$。若 $t\le0$，在 $[0,1]$ 上最大值于 $a=1$ 达到，为 $1/2-t$；若 $0<t<1$，顶点在开区间，最大值为 $(1-t)^2/2$；若 $t\ge1$，最大值于零达到，为零。与止损变换完全一致。
+验证对偶式：$S_X(a)-ta=(1-t)a-a^2/2$ 为严格凹的二次函数，顶点为 $a=1-t$。若 $t\le0$，在 $[0,1]$ 上最大值于 $a=1$ 达到，为 $1/2-t$；若 $0<t<1$，顶点在开区间，最大值为 $(1-t)^2/2$；若 $t\ge1$，最大值在零处达到，等于零。与止损变换完全一致。
 
 </div>
 
 <div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
 
-**解答。** 选择包含两变量所有几乎处处取值的共同有界闭区间。实值凸函数在该区间连续，可以用节点间的线性插值一致逼近。凸性使各段斜率非减，因此每个折线可表示成 $b+m_0x+\sum_j\gamma_j(x-t_j)_+$：$m_0$ 是首段斜率，$\gamma_j\ge0$ 是第 $j$ 个折点处增加的斜率，调整 $b$ 使第一段取值吻合。均值相等保证两个变量的仿射期望相同，每个正部项由假设得到期望不等式，非负组合于是仍保持该不等式。让网格最大间距趋零，在共同区间一致逼近原函数，所以期望也收敛，得到全部实值凸函数的期望比较。均值相等不能省略：若 $X=0$、$Y=1$ 恒成立，则 $(0-t)_+\le(1-t)_+$ 对每个 $t$ 都成立，但对凸仿射函数 $\varphi(x)=-x$，有 $\mathbb E\varphi(X)=0>-1=\mathbb E\varphi(Y)$，故不具备所求凸序。
+**解答。** 选择两变量几乎处处取值于其中的共同紧区间。实值凸函数在该区间连续，可以用节点间的线性插值一致逼近。凸性使各段斜率非减，因此每个折线可表示成 $b+m_0x+\sum_j\gamma_j(x-t_j)_+$：$m_0$ 是首段斜率，$\gamma_j\ge0$ 是第 $j$ 个折点处增加的斜率，选择 $b$ 使首段的截距相同。均值相等保证两个变量的仿射期望相同，每个正部项由假设得到期望不等式，非负组合于是仍保持该不等式。令网格最大间距趋零，在共同区间一致逼近原函数，所以期望也收敛，得到全部实值凸函数的期望比较。均值相等不能省略：若 $X=0$、$Y=1$ 恒成立，则 $(0-t)_+\le(1-t)_+$ 对每个 $t$ 都成立，但对凸仿射函数 $\varphi(x)=-x$，有 $\mathbb E\varphi(X)=0>-1=\mathbb E\varphi(Y)$，故凸序关系不成立。
 
 </div>
 
 <div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
 
-**解答。** 两个取值列已经递减排列。$X$ 的部分和为 $3,5,6,6$；$Y$ 的部分和为 $4,5,6,6$。全部严格短前缀满足前者不超过后者，总和相同，所以 $X\preceq_{\mathrm{cx}}Y$。反向不成立，因为第一个前缀有严格不等。二者均值均为 $6/4=3/2$，二阶矩分别为
+**解答。** 两个取值列已按降序排列。$X$ 的部分和为 $3,5,6,6$；$Y$ 的部分和为 $4,5,6,6$。长度小于数列长度的各部分和均满足前者不超过后者，总和相同，所以 $X\preceq_{\mathrm{cx}}Y$。反向不成立，因为第一项的比较为严格不等式。二者均值均为 $6/4=3/2$，二阶矩分别为
 
 $$
 \mathbb E X^2=(9+4+1)/4=7/2,\qquad
 \mathbb EY^2=(16+1+1)/4=9/2.
 $$
 
-因此 $\operatorname{Var}(X)=7/2-9/4=5/4$，$\operatorname{Var}(Y)=9/2-9/4=9/4$，符合平方函数为凸函数所要求的方差比较。方差单独不能替代所有主序条件。
+因此 $\operatorname{Var}(X)=7/2-9/4=5/4$，$\operatorname{Var}(Y)=9/2-9/4=9/4$，与凸序所蕴含的方差不等式一致。方差单独不能替代所有主序条件。
 
 </div>
 
 <div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
 
-**解答。** 条件期望保均值，且 $Y$ 有界推出 $X$ 有界。对每个 $t$，由 $(Y-t)_+\ge Y-t$ 及非负性，条件期望满足 $\mathbb E[(Y-t)_+\mid\mathcal G]\ge X-t$ 且非负，因此它不小于 $(X-t)_+$。再取期望便得 $C_X(t)\le C_Y(t)$，由题三推出凸序。均值相同，所以
+**解答。** 条件期望保持均值，且 $Y$ 有界推出 $X$ 有界。对每个 $t$，由 $(Y-t)_+\ge Y-t$ 及非负性，条件期望满足 $\mathbb E[(Y-t)_+\mid\mathcal G]\ge X-t$ 且非负，因此它不小于 $(X-t)_+$。取期望即得 $C_X(t)\le C_Y(t)$，由第3题推出凸序。均值相同，所以
 
 $$
 \operatorname{Var}(Y)-\operatorname{Var}(X)
@@ -3927,7 +3927,7 @@ $$
 =\mathbb E(Y-X)^2,
 $$
 
-因为 $X$ 为有界 $\mathcal G$ 可测函数，有 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid\mathcal G)]=\mathbb EX^2$。方差相等当且仅当 $Y=X$ 几乎处处，此时 $X$ 是 $Y$ 的 $\mathcal G$ 可测版本。反之若 $Y$ 有这样的版本，条件期望保持该版本，故二者几乎处处相同，方差相等。
+因为 $X$ 为有界 $\mathcal G$ 可测函数，有 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid\mathcal G)]=\mathbb EX^2$。方差相等当且仅当 $Y=X$ 几乎处处，此时 $X$ 是 $Y$ 的 $\mathcal G$ 可测版本。反之若 $Y$ 存在这样的可测版本，条件期望保持该版本，故二者几乎处处相同，方差相等。
 
 </div>
 
@@ -3935,7 +3935,7 @@ $$
 
 <div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
 
-**解答。** 对给定支撑上的联合分布 $\gamma$，矩阵元素 $\gamma_{ij}$ 是事件 $X=x_i,Y=y_j$ 的概率，故非负；两个边缘条件分别给行和 $a_i$、列和 $b_j$。因 $a_i>0$，$\mathbb P(Y=y_j\mid X=x_i)=\gamma_{ij}/a_i$，所以条件均值要求 $\sum_j y_j\gamma_{ij}=a_i x_i$。反过来若一个矩阵满足上述三组约束与非负性，行和总计一，故它定义联合概率，并给出题设的边缘与条件均值。对凸 $\varphi$，归一化的第 $i$ 行权重和为一，因此
+**解答。** 对给定支撑上的联合分布 $\gamma$，矩阵元素 $\gamma_{ij}$ 是事件 $X=x_i,Y=y_j$ 的概率，故非负；两个边缘条件分别规定行和 $a_i$、列和 $b_j$。因 $a_i>0$，$\mathbb P(Y=y_j\mid X=x_i)=\gamma_{ij}/a_i$，所以条件均值要求 $\sum_j y_j\gamma_{ij}=a_i x_i$。反过来若一个矩阵满足上述三组约束与非负性，行和之和为一，故它定义联合概率，并给出题设的边缘与条件均值。对凸 $\varphi$，归一化后的第 $i$ 行权重和为一，因此
 
 $$
 a_i\varphi(x_i)\le\sum_j\gamma_{ij}\varphi(y_j).
@@ -3947,39 +3947,39 @@ $$
 
 <div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
 
-**解答。** 记 $P=\operatorname{conv}\{c_{ij}\}$，它为非空紧凸集。若 $z_*\notin P$，选 $p_*\in P$ 为到 $z_*$ 的最近点。对任意 $p\in P$，函数 $\|p_*+s(p-p_*)-z_*\|^2$ 在 $s\in[0,1]$ 上最小于零端，故其右导数 $2(p_*-z_*)\cdot(p-p_*)\ge0$。取 $\ell(v)=(p_*-z_*)\cdot v$，得 $\ell(z_*)=\ell(p_*)-\|p_*-z_*\|^2<\min_{p\in P}\ell(p)$。以 $u_i,v_j,w_i$ 记线性泛函在三个块上的系数，$\ell(c_{ij})=u_i+v_j+w_i y_j$。令 $\beta=\min_{ij}\ell(c_{ij})$ 再从所有 $u_i$ 中减去 $\beta$。因为 $\sum_i a_i=1$，调整之后
+**解答。** 记 $P=\operatorname{conv}\{c_{ij}\}$，它为非空紧凸集。若 $z_*\notin P$，选 $p_*\in P$ 为距离 $z_*$ 最近的点。对任意 $p\in P$，函数 $\|p_*+s(p-p_*)-z_*\|^2$ 在 $s\in[0,1]$ 上在左端点达到最小值，故其右导数 $2(p_*-z_*)\cdot(p-p_*)\ge0$。取 $\ell(v)=(p_*-z_*)\cdot v$，得 $\ell(z_*)=\ell(p_*)-\|p_*-z_*\|^2<\min_{p\in P}\ell(p)$。以 $u_i,v_j,w_i$ 记线性泛函在对应三个坐标块的系数，$\ell(c_{ij})=u_i+v_j+w_i y_j$。令 $\beta=\min_{ij}\ell(c_{ij})$ 再从所有 $u_i$ 中减去 $\beta$。因为 $\sum_i a_i=1$，调整之后
 
 $$
 u_i+v_j+w_i y_j\ge0,\qquad
 \sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j<0.
 $$
 
-若同时有可行的非负矩阵 $\gamma$，把第一组不等式乘 $\gamma_{ij}\ge0$ 并相加，通过行和、列和、行矩约束可得第二式左端非负，与其严格负性矛盾。故这确实是完整的不可行性证书。
+若同时有可行的非负矩阵 $\gamma$，将第一组不等式分别乘以 $\gamma_{ij}\ge0$ 并相加，利用行和、列和及行矩约束可得第二式左端非负，与其严格负性矛盾。故上述证书蕴含不可行性。
 
 </div>
 
 <div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
 
-**解答。** 假设凸序成立而耦合不可行，从上题得到一组 $u_i,v_j,w_i$ 的严格分离系数。令 $\varphi(t)=\max_i(-u_i-w_i t)$，为有限个仿射函数的最大值，故为实值凸函数。由逐项证书得到 $v_j\ge -u_i-w_i y_j$ 对每个 $i$ 成立，故 $v_j\ge\varphi(y_j)$。又 $\varphi(x_i)\ge-u_i-w_i x_i$，故 $u_i+w_i x_i\ge-\varphi(x_i)$。因两组概率均非负，
+**解答。** 假设凸序成立而耦合不可行，从上一题可得一组 $u_i,v_j,w_i$ 的严格分离系数。令 $\varphi(t)=\max_i(-u_i-w_i t)$，为有限个仿射函数的最大值，故为实值凸函数。由证书中的逐项不等式得到 $v_j\ge -u_i-w_i y_j$ 对每个 $i$ 成立，故 $v_j\ge\varphi(y_j)$。又 $\varphi(x_i)\ge-u_i-w_i x_i$，故 $u_i+w_i x_i\ge-\varphi(x_i)$。因两组概率均非负，
 
 $$
 \sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j
 \ge-\int\varphi\,d\mu+\int\varphi\,d\nu\ge0.
 $$
 
-最后一步由凸序，此结果矛盾于证书左端严格负。故目标向量必属于对应凸包，存在非负矩阵权重给行和、列和及行矩约束。题一知该矩阵定义鞅耦合。
+最后一步由凸序得到，该结果与证书左端严格为负矛盾。故目标向量必属于对应凸包，故存在满足行和、列和及行矩约束的非负矩阵。由第1题知该矩阵定义鞅耦合。
 
 </div>
 
 <div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
 
-**解答。** 设给定 $X=x$ 时 $Y=2$ 的概率为 $p(x)$，则 $2p(x)-2(1-p(x))=x$，所以 $p(x)=(x+2)/4$。对于 $x=-1,0,1$ 分别为 $1/4,1/2,3/4$。按行质量乘这些条件概率，得列对应 $-2,2$ 的矩阵
+**解答。** 设给定 $X=x$ 时 $Y=2$ 的概率为 $p(x)$，则 $2p(x)-2(1-p(x))=x$，所以 $p(x)=(x+2)/4$。对于 $x=-1,0,1$ 分别为 $1/4,1/2,3/4$。将各条件概率乘以相应的行概率，得列对应 $-2,2$ 的矩阵
 
 $$
 \gamma=\begin{pmatrix}3/16&1/16\\1/4&1/4\\1/16&3/16\end{pmatrix}.
 $$
 
-行和依次为 $1/4,1/2,1/4$，列和分别 $3/16+1/4+1/16=1/2$ 与 $1/2$。各行的加权矩为 $-2(3/16)+2(1/16)=-1/4$、零、$-2(1/16)+2(3/16)=1/4$，正是 $a_i x_i$。因此为鞅耦合。由于每行仅有两个不同的目标值，行和及行矩两条独立线性等式已唯一决定该行的两个元素，故整个耦合矩阵也唯一。
+行和依次为 $1/4,1/2,1/4$，列和分别 $3/16+1/4+1/16=1/2$ 与 $1/2$。各行的一阶矩为 $-2(3/16)+2(1/16)=-1/4$、零、$-2(1/16)+2(3/16)=1/4$，正是 $a_i x_i$。因此为鞅耦合。由于每行仅有两个不同的目标值，行和及行矩两条独立线性等式唯一确定该行的两个元素，故整个耦合矩阵也唯一。
 
 </div>
 
@@ -3991,7 +3991,7 @@ $$
 \sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j=(4-8)/2+(4-8)/2=-4<0.
 $$
 
-因此给出明确的不可行性证书。由题三恢复的凸函数为 $\varphi(t)=\max(-4-4t,-4+4t)=4|t|-4$。在 $x_i=\pm2$ 处它等于四，在 $y_j=\pm1$ 处等于零，所以 $\int\varphi\,d\mu=4>0=\int\varphi\,d\nu$，是凸序失败的直接见证。
+因此给出具体的不可行性证书。由第3题构造的凸函数为 $\varphi(t)=\max(-4-4t,-4+4t)=4|t|-4$。在 $x_i=\pm2$ 处它等于四，在 $y_j=\pm1$ 处等于零，所以 $\int\varphi\,d\mu=4>0=\int\varphi\,d\nu$，故该函数违反凸序所要求的积分不等式。
 
 </div>
 
@@ -3999,51 +3999,51 @@ $$
 
 <div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
 
-**解答。** 四个区间的概率均为 $1/4$，而每个条件分布仍为相应区间的均匀分布，所以条件均值分别为 $1/8,3/8,5/8,7/8$。离散后的分布是在这四点各取 $1/4$ 的概率。令 $\mathcal G$ 是该四块划分生成的 $\sigma$ 代数，离散变量即 $X_h=\mathbb E[X\mid\mathcal G]$。因此对任意实值凸函数 $\varphi$，在每个区间单独应用 Jensen 再求和，有 $\mathbb E\varphi(X_h)\le\mathbb E\varphi(X)$。所以它在凸序下不超过原均匀分布。本例中 $\mathbb E X_h=(1+3+5+7)/(8\cdot4)=1/2=\mathbb EX$，且逐点误差至多 $1/8$。
+**解答。** 四个区间的概率均为 $1/4$，而每个条件分布仍为相应区间的均匀分布，所以条件均值分别为 $1/8,3/8,5/8,7/8$。离散变量在这四个点的概率均为 $1/4$。令 $\mathcal G$ 是该四个区间的分割生成的 $\sigma$ 代数，定义离散变量 $X_h=\mathbb E[X\mid\mathcal G]$。因此对任意实值凸函数 $\varphi$，在每个区间分别应用 Jensen 不等式后求和，有 $\mathbb E\varphi(X_h)\le\mathbb E\varphi(X)$。所以它在凸序下不超过原均匀分布。本例中 $\mathbb E X_h=(1+3+5+7)/(8\cdot4)=1/2=\mathbb EX$，且逐点误差至多 $1/8$。
 
 </div>
 
 <div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
 
-**解答。** 对区间 $[i/4,(i+1)/4]$，原均匀变量的总概率为 $1/4$。条件于落入该区间，两端点的随机舍入权重均是线性函数，平均各为 $1/2$（例如左端平均权重 $4\int_{i/4}^{(i+1)/4}((i+1)/4-y)/(1/4)\,dy=1/2$）。因此每个区间向其左右端点各分配概率 $1/8$。内部网格点各接受相邻两区间的贡献，端点只接受一个，所以
+**解答。** 对区间 $[i/4,(i+1)/4]$，原均匀变量的总概率为 $1/4$。在原变量属于该区间的条件下，两端点的随机舍入权重均是线性函数，平均各为 $1/2$（例如左端平均权重 $4\int_{i/4}^{(i+1)/4}((i+1)/4-y)/(1/4)\,dy=1/2$）。因此每个区间对应的联合分布向左右端点分别贡献概率 $1/8$。内部网格点的概率为相邻两个区间贡献之和，两个外端点的概率仅来自相邻的一个区间，所以
 
 $$
 \mathbb P(Y_h=0,1/4,1/2,3/4,1)
 =(1/8,1/4,1/4,1/4,1/8)
 $$
 
-（等式左侧表示这五个概率依次排列）。总概率一，且关于 $1/2$ 对称，均值为 $1/2$。条件于 $Y=y$，若 $y$ 在一小区间内，两端点的随机舍入规则使其加权均值恰好为 $y$，所以 $\mathbb E[Y_h\mid Y]=Y$。由 Jensen，$Y\preceq_{\rm cx}Y_h$。
+（等式左侧表示这五个概率依次排列）。概率之和为一，且关于 $1/2$ 对称，均值为 $1/2$。给定 $Y=y$，若 $y$ 在一小区间内，两端点的随机舍入规则使其加权均值为 $y$，所以 $\mathbb E[Y_h\mid Y]=Y$。由条件 Jensen 不等式，$Y\preceq_{\rm cx}Y_h$。
 
 </div>
 
 <div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
 
-**解答。** 较小变量 $X$ 在网格各单元内取条件均值 $X_h$；因单元内所有取值落在闭区间中，均值也在同区间，$|X_h-X|\le h$ 几乎处处。条件均值性质给 $X_h\preceq_{\rm cx}X$。较大变量 $Y$ 按左右端点线性权重随机取 $Y_h$，由权重定义 $\mathbb E[Y_h\mid Y]=Y$，且 $|Y_h-Y|\le h$，所以 $Y\preceq_{\rm cx}Y_h$。在 $X\preceq_{\rm cx}Y$ 的假设下传递得到 $X_h\preceq_{\rm cx}Y_h$，且两者均有限支撑，故有限鞅耦合定理适用。若 $h\to0$，对任何连续测试函数 $\psi$，在共同紧区间上一致连续性给
+**解答。** 较小变量 $X$ 按网格单元取条件均值 $X_h$；因单元内所有取值落在闭区间中，均值也在同区间，$|X_h-X|\le h$ 几乎处处。条件均值性质给 $X_h\preceq_{\rm cx}X$。较大变量 $Y$ 按左右端点线性权重随机取 $Y_h$，由权重定义 $\mathbb E[Y_h\mid Y]=Y$，且 $|Y_h-Y|\le h$，所以 $Y\preceq_{\rm cx}Y_h$。在 $X\preceq_{\rm cx}Y$ 的假设下由凸序的传递性得 $X_h\preceq_{\rm cx}Y_h$，且两者均有限支撑，故有限鞅耦合定理适用。若 $h\to0$，对任何连续测试函数 $\psi$，由其在共同紧区间上的一致连续性得
 
 $$
 |\mathbb E\psi(X_h)-\mathbb E\psi(X)|\le\sup_{|s-t|\le h}|\psi(s)-\psi(t)|\to0
 $$
 
-对 $Y_h$ 同理。因此原两边缘的离散近似均弱收敛。若简单把 $X,Y$ 都舍入到最近网格点，则可能改变均值，更不能保证凸函数期望的比较方向；即使网格逐渐细化，每一层的有限鞅耦合仍需要精确的凸序，不能由渐近比较代替。
+对 $Y_h$ 同理。因此原两边缘的离散近似均弱收敛。若将 $X,Y$ 都舍入到最近网格点，则可能改变均值，更不能保证凸函数期望的比较方向；即使网格逐渐细化，有限分布的鞅耦合存在性仍须以每个网格尺度下的凸序关系为前提，不能以极限处的比较代替。
 
 </div>
 
 <div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
 
-**解答。** 设 $\gamma_k$ 的第一、第二边缘为 $\mu_k,\nu_k$，弱极限分别为 $\mu,\nu$。对紧矩形上的函数 $\psi(x)$（$\psi$ 连续），由弱收敛，
+**解答。** 设 $\gamma_k$ 的第一、第二边缘为 $\mu_k,\nu_k$，各自的弱极限为 $\mu,\nu$。对紧矩形上的函数 $\psi(x)$（$\psi$ 连续），由弱收敛，
 
 $$
 \int\psi(x)\,d\gamma=\lim_k\int\psi(x)\,d\gamma_k
 =\lim_k\int\psi\,d\mu_k=\int\psi\,d\mu.
 $$
 
-由连续测试唯一性，第一边缘即为 $\mu$；对 $\psi(y)$ 类似得到第二边缘 $\nu$。对于任意连续 $\varphi(x)$，鞅条件给 $\int\varphi(x)(y-x)d\gamma_k=0$。紧矩形上被积函数连续且有界，所以该等式传递到极限。定义符号测度 $\lambda(E)=\int \mathbf1_E(x)(y-x)d\gamma$，其全变差不超过矩形内 $|y-x|$ 的统一界。所有连续 $\varphi$ 的 $\lambda$ 积分均零，由 Riesz–Markov 唯一性 $\lambda=0$。于是每个 Borel $E$ 上 $\int\mathbf1_E(x)y\,d\gamma=\int\mathbf1_E(x)x\,d\gamma$，即在坐标变量的联合分布下 $\mathbb E[Y\mid X]=X$，鞅性质得到保留。
+由连续测试函数确定概率测度的唯一性，第一边缘即为 $\mu$；对 $\psi(y)$ 类似得到第二边缘 $\nu$。对于任意连续 $\varphi(x)$，鞅条件给 $\int\varphi(x)(y-x)d\gamma_k=0$。紧矩形上被积函数连续且有界，所以取弱极限后该等式仍成立。定义符号测度 $\lambda(E)=\int \mathbf1_E(x)(y-x)d\gamma$，其总变差不超过矩形内 $|y-x|$ 的统一界。所有连续 $\varphi$ 的 $\lambda$ 积分均零，由 Riesz–Markov 唯一性 $\lambda=0$。于是每个 Borel $E$ 上 $\int\mathbf1_E(x)y\,d\gamma=\int\mathbf1_E(x)x\,d\gamma$，即在坐标变量的联合分布下 $\mathbb E[Y\mid X]=X$，从而极限联合分布仍为鞅耦合。
 
 </div>
 
 <div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
 
-**解答。** 鞅条件 $\mathbb E[Y\mid X]=X$ 给 $\mathbb EY=\mathbb EX$ 及 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid X)]=\mathbb EX^2$（有界性保证这些积分有限）。因此
+**解答。** 鞅条件 $\mathbb E[Y\mid X]=X$ 给出 $\mathbb EY=\mathbb EX$ 及 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid X)]=\mathbb EX^2$（有界性保证这些积分有限）。因此
 
 $$
 \begin{aligned}
@@ -4054,7 +4054,7 @@ $$
 \end{aligned}
 $$
 
-若两个有界实分布满足凸序且具有相同二阶矩，70.4 的存在性给出一个鞅耦合。此时右侧为零，非负随机变量 $(Y-X)^2$ 的期望为零迫使 $Y=X$ 几乎处处，因此两个边缘分布相同。也就是说在凸序成立的前提下，方差相等足以推出分布完全相等，而不只是均值和二阶矩相同。
+若两个有界实分布满足凸序且具有相同二阶矩，由 70.4 的存在性定理可得一个鞅耦合。此时右侧为零，非负随机变量 $(Y-X)^2$ 的期望为零蕴含 $Y=X$ 几乎处处，因此两个边缘分布相同。即在凸序成立的前提下，方差相等足以推出分布完全相等，而不只是均值和二阶矩相同。
 
 </div>
 
@@ -4062,50 +4062,50 @@ $$
 
 <div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
 
-对源分布 $\mu=\sum_i a_i\delta_{x_i}$ 和目标 $\nu$ 的任意耦合 $\gamma$，定义 $\eta_i(B)=\gamma(\{x_i\}\times B)$。因第二边缘为 $\nu$，有 $\sum_i\eta_i=\nu$，故每个 $\eta_i$ 非负并绝对连续于 $\nu$。Radon–Nikodym 导数 $r_i=d\eta_i/d\nu$ 满足 $r_i\ge0,\sum_i r_i=1$ 几乎处处，特别是 $r_i\le1$。第一边缘约束为 $\int r_i\,d\nu=a_i$。在事件 $X=x_i$ 上的条件分布为 $\eta_i/a_i$，由于目标一阶可积，它的条件均值存在，等于 $a_i^{-1}\int yr_i(y)\,d\nu(y)$。故鞅条件正好要求 $\int yr_i\,d\nu=a_ix_i$。反向，从满足这些关系的权重组定义 $\gamma(\{x_i\}\times B)=\int_B r_i\,d\nu$ 即得到概率耦合，三个约束分别保证两个边缘及鞅条件。
+对源分布 $\mu=\sum_i a_i\delta_{x_i}$ 和目标 $\nu$ 的任意耦合 $\gamma$，定义 $\eta_i(B)=\gamma(\{x_i\}\times B)$。因第二边缘为 $\nu$，有 $\sum_i\eta_i=\nu$，故每个 $\eta_i$ 非负并绝对连续于 $\nu$。Radon–Nikodym 密度 $r_i=d\eta_i/d\nu$ 满足 $r_i\ge0,\sum_i r_i=1$ 几乎处处，特别是 $r_i\le1$。第一边缘约束为 $\int r_i\,d\nu=a_i$。在事件 $X=x_i$ 上的条件分布为 $\eta_i/a_i$，由于目标一阶可积，它的条件均值存在，等于 $a_i^{-1}\int yr_i(y)\,d\nu(y)$。故鞅条件等价于 $\int yr_i\,d\nu=a_ix_i$。反之，由满足这些关系的权重组定义 $\gamma(\{x_i\}\times B)=\int_B r_i\,d\nu$ 即得到概率耦合，相应约束分别保证两个边缘及鞅条件。
 
 </div>
 
 <div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
 
-在有限测度 $\nu$ 上，$L^\infty(\nu)$ 是 $L^1(\nu)$ 的对偶。权重组每个坐标均满足 $0\le r_i\le1$，故属于有限个对偶单位球的乘积。Banach–Alaoglu 定理及有限乘积紧性保证这一空间弱星紧。非负性等价于 $\int r_i g\,d\nu\ge0$ 对任意 $g\in L^1$ 非负成立；和为一等价于 $\int(\sum_i r_i-1)g\,d\nu=0$ 对任意 $g\in L^1$ 成立。两者均是弱星闭条件，且保持凸性，所以 $K$ 非空、弱星紧凸。由于 $\int|y|\,d\nu<\infty$，恒等函数 $y$ 在 $L^1(\nu)$ 中，质量测试函数一也在其中。故 $r\mapsto((\int r_i)_i,(\int yr_i)_i)$ 的所有坐标均弱星连续，它的有限维像 $C$ 紧且凸。如果没有一阶绝对矩控制，第二组积分未必存在或定义为弱星连续坐标。
+在有限测度 $\nu$ 上，$L^\infty(\nu)$ 是 $L^1(\nu)$ 的对偶。权重组每个坐标均满足 $0\le r_i\le1$，故属于有限个对偶单位球的乘积。Banach–Alaoglu 定理及有限乘积紧性表明该乘积空间弱星紧。非负性等价于 $\int r_i g\,d\nu\ge0$ 对任意 $g\in L^1$ 非负成立；和为一等价于 $\int(\sum_i r_i-1)g\,d\nu=0$ 对任意 $g\in L^1$ 成立。两者均是弱星闭条件，且均定义凸集，所以 $K$ 非空、弱星紧凸。由于 $\int|y|\,d\nu<\infty$，恒等函数 $y$ 在 $L^1(\nu)$ 中，质量测试函数一也在其中。故 $r\mapsto((\int r_i)_i,(\int yr_i)_i)$ 的所有坐标均弱星连续，它的有限维像 $C$ 紧且凸。如果没有一阶绝对矩控制，第二组积分未必存在或构成弱星连续的实值函数。
 
 </div>
 
 <div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
 
-记 $f_i(y)=u_i+w_i y$。由 $r_i(y)\ge0,\sum_i r_i(y)=1$，有 $\sum_i r_i(y)f_i(y)\le\max_i f_i(y)$。取 $E_i$ 为满足 $f_i(y)>f_j(y)$ 对所有 $j<i$ 且 $f_i(y)\ge f_j(y)$ 对所有 $j>i$ 的点组成的集合，则 $E_i$ 都是 Borel 集且形成分割，选择 $r_i=\mathbf1_{E_i}$ 逐点使上述不等式取等。积分存在，因为 $\max_i|f_i(y)|\le\max_i|u_i|+\max_i|w_i||y|$。这证明支撑函数公式。若 $\mu\preceq_{\rm cx}\nu$，对任何线性泛函有
+记 $f_i(y)=u_i+w_i y$。由 $r_i(y)\ge0,\sum_i r_i(y)=1$，有 $\sum_i r_i(y)f_i(y)\le\max_i f_i(y)$。取 $E_i$ 为满足 $f_i(y)>f_j(y)$ 对所有 $j<i$ 且 $f_i(y)\ge f_j(y)$ 对所有 $j>i$ 的点组成的集合，则 $E_i$ 都是 Borel 集且形成分割，取 $r_i=\mathbf1_{E_i}$，上述不等式逐点取等号。积分存在，因为 $\max_i|f_i(y)|\le\max_i|u_i|+\max_i|w_i||y|$。这证明支撑函数公式。若 $\mu\preceq_{\rm cx}\nu$，对任何线性泛函有
 
 $$
 \sum_i a_i(u_i+w_i x_i)\le \int\max_i f_i\,d\mu\le\int\max_i f_i\,d\nu=\sup_{z\in C}\ell(z).
 $$
 
-其中 $\max_i f_i$ 为凸 Lipschitz 函数。如果目标向量 $z_*$ 不在紧凸集 $C$ 内，以其最近点 $p$ 构造泛函 $\ell(z)=(z_*-p)\cdot z$，则 $\ell(z_*)=\ell(p)+\|z_*-p\|^2>\sup_{z\in C}\ell(z)$，其中最后的上确界等于 $\ell(p)$ 由沿线段的一侧导数得出。矛盾，故目标在 $C$ 内，由对应权重得到鞅耦合。
+其中 $\max_i f_i$ 为凸 Lipschitz 函数。如果目标向量 $z_*$ 不属于紧凸集 $C$，以其最近点 $p$ 构造泛函 $\ell(z)=(z_*-p)\cdot z$，则 $\ell(z_*)=\ell(p)+\|z_*-p\|^2>\sup_{z\in C}\ell(z)$，其中最后的上确界等于 $\ell(p)$ 由平方距离沿线段的单侧导数非负得出。矛盾，故目标向量属于 $C$，由对应权重得到鞅耦合。
 
 </div>
 
 <div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
 
-对 Laplace 密度 $\frac12e^{-|y|}$，正负半轴概率均为 $1/2$（零点没有质量）。积分分部得到 $\int_0^\infty ye^{-y}dy=1$，故
+对 Laplace 密度 $\frac12e^{-|y|}$，正负半轴概率均为 $1/2$（零点的概率为零）。由分部积分得 $\int_0^\infty ye^{-y}dy=1$，故
 
 $$
 \int_{[0,\infty)} y\,d\nu=\frac12,\qquad
 \int_{(-\infty,0)} y\,d\nu=-\frac12.
 $$
 
-所定义的 $X$ 等概率取 $-1,1$，并且两个条件事件上的 $Y$ 均值分别为 $-1,1$，恰等于 $X$。因此这是鞅耦合。对任意凸 Lipschitz 函数应用条件 Jensen 得 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$，即 $\tfrac12(\delta_{-1}+\delta_1)\preceq_{\rm cx}\nu$。
+所定义的 $X$ 等概率取 $-1,1$，并且两个条件事件下的 $Y$ 均值分别为 $-1,1$，等于 $X$。因此这是鞅耦合。对任意凸 Lipschitz 函数应用条件 Jensen 得 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$，即 $\tfrac12(\delta_{-1}+\delta_1)\preceq_{\rm cx}\nu$。
 
 </div>
 
 <div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
 
-给定 $X=x\in\{-1/2,0,1/2\}$，以概率 $(1+x)/2$ 令 $Y=1$，以概率 $(1-x)/2$ 令 $Y=-1$。这都是非负概率，条件均值为 $x$；又 $\mathbb EX=0$，所以 $\mathbb P(Y=1)=(1+\mathbb EX)/2=1/2$，目标正确。具体联合矩阵为
+给定 $X=x\in\{-1/2,0,1/2\}$，以概率 $(1+x)/2$ 令 $Y=1$，以概率 $(1-x)/2$ 令 $Y=-1$。两个条件概率均非负且和为一，条件均值为 $x$；又 $\mathbb EX=0$，所以 $\mathbb P(Y=1)=(1+\mathbb EX)/2=1/2$，满足指定的目标边缘分布。具体联合矩阵为
 
 $$
 \gamma=\begin{pmatrix}1/4&1/12\\1/6&1/6\\1/12&1/4\end{pmatrix},
 $$
 
-列对应 $-1,1$，行对应 $-1/2,0,1/2$。若 $X$ 是 $Y$ 的确定函数，由于 $Y$ 只有两个可能值，$X$ 至多有两个可能值，不可能实现三个正质量点的边缘。因此纯化在此不可能；无原子纯化所需的假设不成立，因为 $\nu$ 的两个点各为质量 $1/2$ 的原子。
+列对应 $-1,1$，行对应 $-1/2,0,1/2$。若 $X$ 是 $Y$ 的确定函数，由于 $Y$ 只有两个可能值，$X$ 至多有两个可能值，不可能实现含三个正概率原子的边缘。因此纯化在此不可能；无原子纯化所需的假设不成立，因为 $\nu$ 的两个原子的概率均为 $1/2$。
 
 </div>
 
@@ -4113,13 +4113,13 @@ $$
 
 <div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
 
-在中心区域 $[-k,k)$ 内，每个分割区间长度不超过 $1/k$，其中 $X_k$ 取条件均值且仍落在相应闭区间内，因此 $|X_k-X|\le1/k$ 几乎处处。尾部并集 $T'_k=\{X<-k\}\cup\{X\ge k\}$ 属于 $\mathcal G_k$，由 $|X_k|\le\mathbb E[|X|\mid\mathcal G_k]$，
+在中心区间 $[-k,k)$ 内，每个分割区间长度不超过 $1/k$，其中 $X_k$ 取条件均值且仍属于相应闭区间内，因此 $|X_k-X|\le1/k$ 几乎处处。两个尾部分割单元的并集 $T'_k=\{X<-k\}\cup\{X\ge k\}$ 属于 $\mathcal G_k$，由 $|X_k|\le\mathbb E[|X|\mid\mathcal G_k]$，
 
 $$
 \mathbb E[|X_k|\mathbf1_{T'_k}]\le\mathbb E[|X|\mathbf1_{T'_k}].
 $$
 
-所以尾部误差期望至多 $2\mathbb E[|X|\mathbf1_{T'_k}]$。中心及尾部相加，利用 $T'_k\subseteq\{|X|\ge k\}$ 得所求。右端趋零由 $X$ 可积。任取凸 Lipschitz 函数 $\varphi$，条件 Jensen 给出 $\varphi(X_k)\le\mathbb E[\varphi(X)\mid\mathcal G_k]$，取均值即保留凸序；塔式性质还给出 $\mathbb E X_k=\mathbb E X$。
+故在该并集上的误差绝对值积分不超过 $2\mathbb E[|X|\mathbf1_{T'_k}]$。将中心区间及其补集上的估计相加，利用 $T'_k\subseteq\{|X|\ge k\}$ 得所求。右端由 $X$ 可积而趋于零。任取凸 Lipschitz 函数 $\varphi$，条件 Jensen 给出 $\varphi(X_k)\le\mathbb E[\varphi(X)\mid\mathcal G_k]$，取均值即得所需凸序关系；条件期望的全期望公式还给出 $\mathbb E X_k=\mathbb E X$。
 
 </div>
 
@@ -4131,38 +4131,38 @@ $$
 \sup_k\int_{|t|>R}|t|\,d\mu_k\le2\int \varphi_R\,d\mu\longrightarrow0.
 $$
 
-极限使用 $\varphi_R(t)\le|t|\in L^1(\mu)$ 以及逐点趋零。对联合测度 $\gamma_k$，设边缘分别为 $\mu_k,\nu_k$，令 $s=|x|+|y|$。若 $s>R$，至少有一个绝对值大于 $R/2$，且较大的绝对值至少为 $s/2$，所以
+此极限由 $\varphi_R(t)\le|t|\in L^1(\mu)$ 及逐点趋零性质得到。对联合测度 $\gamma_k$，设边缘分别为 $\mu_k,\nu_k$，令 $s=|x|+|y|$。若 $s>R$，至少有一个绝对值大于 $R/2$，且较大的绝对值至少为 $s/2$，所以
 
 $$
 s\mathbf1_{\{s>R\}}\le2|x|\mathbf1_{\{|x|>R/2\}}+2|y|\mathbf1_{\{|y|>R/2\}}.
 $$
 
-在联合测度下积分并改写为两个边缘积分，当两族边缘都有统一尾控制，两项上确界趋零，故联合读数也有一致尾控制。
+对联合测度积分后表示为两个边缘上的积分，当两族边缘都有尾部积分一致趋于零的性质，两项上确界趋零，故联合函数的尾部积分亦一致趋于零。
 
 </div>
 
 <div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
 
-设 $\gamma_{k_j}\Rightarrow\gamma$，两个边缘已经通过纯坐标有界连续测试确认。故 $\int s\,d\gamma<\infty$，其中 $s=|x|+|y|$。令 $h$ 有界连续，取 $\chi_R$ 为一于 $s\le R$、为零于 $s\ge2R$ 的连续截断函数，则 $F_R=h(x)(y-x)\chi_R(s)$ 有界连续，所以 $\int F_R\,d\gamma_{k_j}\to\int F_R\,d\gamma$。由于各 $\gamma_{k_j}$ 满足鞅约束，
+设 $\gamma_{k_j}\Rightarrow\gamma$，使用仅依赖一个坐标的有界连续测试函数，可得极限联合分布的边缘为原边缘。故 $\int s\,d\gamma<\infty$，其中 $s=|x|+|y|$。令 $h$ 有界连续，取 $\chi_R$ 在 $s\le R$ 时为一、在 $s\ge2R$ 时为零 的连续截断函数，则 $F_R=h(x)(y-x)\chi_R(s)$ 有界连续，所以 $\int F_R\,d\gamma_{k_j}\to\int F_R\,d\gamma$。由于各 $\gamma_{k_j}$ 满足鞅约束，
 
 $$
 \left|\int F_R\,d\gamma\right|
 \le\|h\|_\infty\sup_j\int_{s>R}s\,d\gamma_{k_j}.
 $$
 
-右端趋零由第二题；另一方面 $F_R\to h(x)(y-x)$ 且其绝对值至多 $\|h\|_\infty s$，对极限测度使用支配收敛。于是 $\int h(x)(y-x)\,d\gamma=0$。置 $\lambda(B)=\int_{B\times\mathbb R}(y-x)d\gamma$ 为有限符号测度，其在任意连续紧支撑函数上的积分为零，唯一性给出 $\lambda=0$。因此对每个 Borel 集 $B$ 有 $\int_{\{X\in B\}}Yd\gamma=\int_{\{X\in B\}}Xd\gamma$。由于 $X$ 自身可积且 $\sigma(X)$ 可测，这正是 $\mathbb E_\gamma[Y\mid X]=X$。
+由第2题，右端趋于零；另一方面 $F_R\to h(x)(y-x)$ 且其绝对值至多 $\|h\|_\infty s$，对极限测度使用支配收敛。于是 $\int h(x)(y-x)\,d\gamma=0$。定义 $\lambda(B)=\int_{B\times\mathbb R}(y-x)d\gamma$ 为有限符号测度，其在任意连续紧支撑函数上的积分为零，由有限符号测度的唯一性得 $\lambda=0$。因此对每个 Borel 集 $B$ 有 $\int_{\{X\in B\}}Yd\gamma=\int_{\{X\in B\}}Xd\gamma$。由于 $X$ 自身可积且 $\sigma(X)$ 可测，这正是 $\mathbb E_\gamma[Y\mid X]=X$。
 
 </div>
 
 <div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
 
-由凸序存在鞅耦合。对任何一个这样的耦合，因二阶矩有限，由 Cauchy–Schwarz 有 $\mathbb E|XY|\le(\mathbb EX^2\mathbb EY^2)^{1/2}<\infty$。取 $X_R=\max(-R,\min(R,X))$，为关于 $X$ 的有界 Borel 函数。由鞅约束 $\mathbb E[X_RY]=\mathbb E[X_RX]$，两边分别以 $|XY|$、$X^2$ 可积支配，故令 $R\to\infty$ 得 $\mathbb EXY=\mathbb EX^2$。展开平方，
+由凸序存在鞅耦合。对任一鞅耦合，因二阶矩有限，由 Cauchy–Schwarz 有 $\mathbb E|XY|\le(\mathbb EX^2\mathbb EY^2)^{1/2}<\infty$。取 $X_R=\max(-R,\min(R,X))$，它是关于 $X$ 的有界 Borel 函数。由鞅约束 $\mathbb E[X_RY]=\mathbb E[X_RX]$，两侧被积函数分别由 $|XY|$、$X^2$ 可积地支配，故令 $R\to\infty$ 得 $\mathbb EXY=\mathbb EX^2$。展开平方，
 
 $$
 \mathbb E(Y-X)^2=\mathbb EY^2-2\mathbb EXY+\mathbb EX^2=\mathbb EY^2-\mathbb EX^2.
 $$
 
-若两二阶矩相等，非负随机变量 $(Y-X)^2$ 的期望为零，说明 $Y=X$ 几乎处处。特别地，两者具有相同分布。
+若两二阶矩相等，非负随机变量 $(Y-X)^2$ 的期望为零，蕴含 $Y=X$ 几乎处处。特别地，两者具有相同分布。
 
 </div>
 
@@ -4174,7 +4174,7 @@ $$
 \int h\,d\nu_k=(1-1/k)h(0)+(1/k)h(k)\longrightarrow h(0),
 $$
 
-所以弱极限为 $\delta_0$。然而每个 $\nu_k$ 的均值都是 $(1/k)k=1$，而极限均值为零。对任意 $R>0$，若 $k>R$，尾积分为 $(1/k)k=1$；若 $k\le R$，则尾积分为零。故 $\sup_k\int_{|y|>R}|y|\,d\nu_k=1$，永远不趋零。一阶矩尾一致可积的假设确实排除这种小质量移动到无穷远、却携走固定线性读数的现象。
+所以弱极限为 $\delta_0$。然而每个 $\nu_k$ 的均值都是 $(1/k)k=1$，而极限均值为零。对任意 $R>0$，若 $k>R$，尾部绝对积分为 $(1/k)k=1$；若 $k\le R$，则尾部绝对积分为零。故 $\sup_k\int_{|y|>R}|y|\,d\nu_k=1$，不随截尾阈值增大而趋于零。一阶绝对矩尾部积分的一致趋零条件，排除了弱极限中因概率质量向无穷远移动而导致的一阶矩不收敛。
 
 </div>
 
