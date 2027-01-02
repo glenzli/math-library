@@ -4,7 +4,7 @@
 
 ## 38.1 两个常特征值如何锁定方向分布
 
-设 $M^n$ 是常截面曲率 $c$ 的 $(n+1)$ 维环境中的连通双侧光滑浸入超曲面，形算子采用[第 36 章](36_space_form_parallel_jacobi_and_surface_tubes.md)约定 $S=-\overline\nabla\nu$。假设在所讨论区域上恰具有两个不同的常主曲率 $\lambda,\mu$，重数分别为正整数 $p,q$，$p+q=n$。记相应的正交主方向丛为 $E_\lambda,E_\mu$；它们光滑，例如 $E_\lambda$ 的投影是 $(S-\mu I)/(\lambda-\mu)$。
+设 $M^n$ 是常截面曲率 $c$ 的 $(n+1)$ 维环境中的连通双侧光滑浸入超曲面，形算子采用[第 36 章](36_space_form_parallel_jacobi_and_surface_tubes.md)约定 $S=-\overline\nabla\nu$。假设在所讨论区域上恰具有两个不同的常主曲率 $\lambda,\mu$，重数分别为正整数 $p,q$，$p+q=n$。记相应的正交主方向丛为 $E_\lambda,E_\mu$。光滑正交投影 $(S-\mu I)/(\lambda-\mu)$ 的像为 $E_\lambda$、核为 $E_\mu$；其秩由连续的整数值迹确定，故在连通区域上恒定，给出光滑子丛。
 
 常曲率环境的 Codazzi 方程是
 
@@ -13,7 +13,7 @@ $$
 \tag{38.1}
 $$
 
-因为环境曲率作用在切向量 $X,Y$ 和法向 $\nu$ 上的法向联络项为零；具体从 $\overline R(X,Y)\nu=0$ 的切向部分展开 $-\overline\nabla_X(SY)+\overline\nabla_Y(SX)+S[X,Y]$，即得 (38.1)。
+因为常截面曲率张量满足 $\overline R(X,Y)\nu=c(\langle Y,\nu\rangle X-\langle X,\nu\rangle Y)=0$。具体从 $\overline R(X,Y)\nu=0$ 的切向部分展开 $-\overline\nabla_X(SY)+\overline\nabla_Y(SX)+S[X,Y]$，即得 (38.1)。
 
 若 $X\in E_\lambda,Y\in E_\mu$，利用特征值常数，
 
@@ -47,7 +47,7 @@ $$
 D_ZY=\nabla_ZY+\langle SZ,Y\rangle\nu .
 $$
 
-若 $Y\in E_0$，则 $\langle SZ,Y\rangle=\langle Z,SY\rangle=0$，而 $\nabla_ZY\in E_0$，故环境导数也始终留在 $E_0$ 内。这意味着在连通区域中，这个 $q$ 维环境向量子空间是固定的，记为 $W$：可沿任意光滑路径用子空间内的平行标架求导，平直搬运保持该子空间，所以不会随着基点改变。
+若 $Y\in E_0$，则 $\langle SZ,Y\rangle=\langle Z,SY\rangle=0$，而 $\nabla_ZY\in E_0$，故环境导数也始终留在 $E_0$ 内。这意味着在连通区域中，这个 $q$ 维环境向量子空间是固定的，记为 $W$：在任一分段光滑路径上，将 $E_0$ 的诱导联络作平行移动。由于 $D$ 对该子丛封闭，沿路径在子丛内平行的向量亦满足环境方程 $D_tV=0$，故为固定环境向量。由任意起点的 $q$ 维基沿路径保持，及连通性给出的路径连通性，知该子空间在整个连通区域固定。
 
 考虑中心映射
 
@@ -55,7 +55,7 @@ $$
 C=x+\nu/\lambda .
 $$
 
-因为 $D_Z\nu=-SZ$，有 $dC(Z)=Z-SZ/\lambda$；它在 $E_\lambda$ 为零，在 $E_0=W$ 上等于恒等。特别 $C$ 在 $W^\perp$ 上的投影是常向量 $C_0$。由于 $\nu$ 与 $W$ 正交，在 $W^\perp$ 上的 $x$ 投影满足
+因为 $D_Z\nu=-SZ$，有 $dC(Z)=Z-SZ/\lambda$；它在 $E_\lambda$ 为零，在 $E_0=W$ 上等于恒等。特别是 $dC$ 的像在 $W$ 内，因此 $C$ 在固定子空间 $W^\perp$ 上的投影导数恒为零；由连通性，该投影为常向量 $C_0$。由于 $\nu$ 与 $W$ 正交，在 $W^\perp$ 上的 $x$ 投影满足
 
 $$
 \|x_{W^\perp}-C_0\|=\|\nu/\lambda\|=1/|\lambda|.
@@ -79,7 +79,7 @@ G=\frac{-\lambda x-\nu}{\mu-\lambda}.
 \tag{38.3}
 $$
 
-它们满足 $F+G=x$，且由 $\lambda\mu=-1$、$\langle x,\nu\rangle=0$ 以及两单位向量的性质得到
+它们满足 $F+G=x$，且由 $\lambda\mu=-1$、$\langle x,\nu\rangle=0$ 以及 $|x|=|\nu|=1$ 得到（此处为 $x,\nu$ 的单位性，并非 $F,G$ 本身为单位向量）
 
 $$
 \langle F,G\rangle=0,\qquad
@@ -87,7 +87,7 @@ $$
 \|G\|^2=\frac{1}{1+\mu^2}=s^2,\quad r^2+s^2=1.
 $$
 
-对切向量求导，球中法向的环境导数仍为 $D_Z\nu=-SZ$，故 $dF$ 在 $E_\lambda$ 上等于恒等、在 $E_\mu$ 上为零，$dG$ 相反。
+对切向量求导，球中法向的环境导数仍为 $D_Z\nu=-SZ$，因为球内 Weingarten 公式为 $\overline\nabla_Z\nu=-SZ$，而单位球面的径向项 $-\langle Z,\nu\rangle x$ 为零，故 $dF$ 在 $E_\lambda$ 上等于恒等、在 $E_\mu$ 上为零，$dG$ 相反。
 
 令环境子丛 $V_\lambda=\operatorname{span}(F,E_\lambda)$，$V_\mu=\operatorname{span}(G,E_\mu)$。二者正交，维数分别为 $p+1,q+1$，和为 $n+2$。球内超曲面的环境 Gauss 公式给
 
@@ -101,7 +101,7 @@ $$
 \lambda\nu-x=\lambda(\mu-\lambda)F,
 $$
 
-因为 $\lambda\mu+1=0$。所以 $D_ZY$ 留在 $V_\lambda$ 中，$D_ZF=dF(Z)$ 也在其中。同理 $\mu\nu-x=\mu(\lambda-\mu)G$，故 $V_\mu$ 同样在环境导数下不变。沿路径平行搬运可知这两个环境子空间都是固定的。
+因为 $\lambda\mu+1=0$。所以 $D_ZY$ 留在 $V_\lambda$ 中，$D_ZF=dF(Z)$ 也在其中。同理 $\mu\nu-x=\mu(\lambda-\mu)G$，故 $V_\mu$ 同样在环境导数下不变。如 38.2 节，对任一分段光滑路径，子丛内的平行移动亦为环境平直平行移动，故两环境子空间均独立于底点。在连通区域上遂为固定正交子空间。
 
 ## 38.4 球面乘积分类的结论
 
@@ -113,7 +113,7 @@ $$
 \tag{38.4}
 $$
 
-两个主曲率符号相反，绝对值分别为 $s/r$ 与 $r/s$。反之，对任意 $r,s>0,r^2+s^2=1$，在乘积 $x=(ru,sv)$（$\|u\|=\|v\|=1$）上取法向 $\nu=(su,-rv)$，直接求导得到主曲率 $-s/r$（重数 $p$）与 $r/s$（重数 $q$）。因此上述局部分类的各成员均可实现。环境曲率为负时，由 (38.2) 知两个常主曲率同号且仍可互异；本章仅分类欧氏空间及单位球面的情形，双曲空间的分类不直接由上述球面乘积公式推出。
+由 $r^2=1/(1+\lambda^2)$、$s^2=1-r^2$ 得 $|\lambda|=s/r$，同理 $|\mu|=r/s$；两主曲率符号相反。反之，对任意 $r,s>0,r^2+s^2=1$，在乘积 $x=(ru,sv)$（$\|u\|=\|v\|=1$）上取法向 $\nu=(su,-rv)$，直接求导得到主曲率 $-s/r$（重数 $p$）与 $r/s$（重数 $q$）。因此上述局部分类的各成员均可实现。环境曲率为负时，由 (38.2) 知两个常主曲率同号且仍可互异；本章仅分类欧氏空间及单位球面的情形，双曲空间的分类不直接由上述球面乘积公式推出。
 
 下一章将研究完整的闭球面乘积，计算其法向平行族的焦集、极小成员的半径，以及极小成员的面积二阶变分。
 
