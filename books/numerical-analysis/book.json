@@ -106,32 +106,32 @@
     {
       "id": "certified-adaptive-simpson-and-error-indicators",
       "file": "19_certified_adaptive_simpson_and_error_indicators.md",
-      "title": "第十九章　自适应 Simpson：两次答案很近，什么时候才能停"
+      "title": "第十九章　自适应 Simpson 求积及严格误差界"
     },
     {
       "id": "quadrature-information-bounds-and-lipschitz-minimax",
       "file": "20_quadrature_information_bounds_and_lipschitz_minimax.md",
-      "title": "第二十章　只取有限个样点，积分误差能小到什么程度"
+      "title": "第二十章　积分信息下界与 Lipschitz 极小极大误差"
     },
     {
       "id": "summation-tree-rounding-and-weighted-depth",
       "file": "21_summation_tree_rounding_and_weighted_depth.md",
-      "title": "第二十一章　把加法排成树，能少丢多少个有效位"
+      "title": "第二十一章　加法树的舍入传播与加权深度"
     },
     {
       "id": "error-free-two-sum-and-compensated-trees",
       "file": "22_error_free_two_sum_and_compensated_trees.md",
-      "title": "第二十二章　加法里丢掉的那部分，能否用另一个浮点数接住"
+      "title": "第二十二章　误差自由变换与补偿求和树"
     },
     {
       "id": "clenshaw-curtis-positive-weights-and-chebyshev-aliases",
       "file": "23_clenshaw_curtis_positive_weights_and_chebyshev_aliases.md",
-      "title": "第二十三章　余弦节点上的正权求积"
+      "title": "第二十三章　Clenshaw–Curtis 求积与频率混叠"
     },
     {
       "id": "clenshaw-curtis-alias-error-rates-and-nested-diagnostics",
       "file": "24_clenshaw_curtis_alias_error_rates_and_nested_diagnostics.md",
-      "title": "第二十四章　高频折到低频以后，求积还能有多准"
+      "title": "第二十四章　Clenshaw–Curtis 混叠误差与嵌套诊断"
     },
     {
       "id": "gauss-radau-lobatto-and-signed-remainders",
