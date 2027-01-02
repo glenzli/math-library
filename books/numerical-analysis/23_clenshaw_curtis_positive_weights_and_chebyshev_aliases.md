@@ -4,7 +4,7 @@
 
 ## 23.1 先从样点中分离余弦系数
 
-在 $[-1,1]$ 上，令 $T_k(\cos\theta)=\cos(k\theta)$ 为第 $k$ 个 Chebyshev 多项式。取 $n\ge1$，定义
+在 $[-1,1]$ 上，令 $T_k(\cos\theta)=\cos(k\theta)$ 为第 $k$ 个 Chebyshev 多项式（即第十二章的 $C_k$，这里的 $T_k$ 并非梯形公式）。取正整数 $n\ge1$，定义
 $$
  \theta_j=j\pi/n,\qquad x_j=\cos\theta_j,\qquad
  d_j=\begin{cases}1/2,&j\in\{0,n\},\\ 1,&0<j<n.\end{cases}
@@ -53,7 +53,7 @@ $$
  \end{cases}
  \tag{23.4}
 $$
-所有 $w_j>0$，$\sum_jw_j=2$，且 $w_{n-j}=w_j$。在两个端点，奇数 $n$ 时每个权为 $1/n^2$，偶数 $n$ 时为 $1/(n^2-1)$。任意节点扰动满足
+所有 $w_j>0$，$\sum_jw_j=2$，且 $w_{n-j}=w_j$。在两个端点（权重最小值可在端点取到），奇数 $n$ 时每个权为 $1/n^2$，偶数 $n$ 时为 $1/(n^2-1)$。任意节点扰动满足
 $$
  \left|\sum_{j=0}^n w_j\varepsilon_j\right|
  \le 2\max_{0\le j\le n}|\varepsilon_j|.
