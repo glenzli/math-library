@@ -4,7 +4,7 @@
 
 ## 156.1 给定外力可以吸收进移动集合
 
-沿用上一章的设定，即实 Hilbert 空间与 $L$-Lipschitz 的非空闭凸集合 $C(t)$。设 Bochner 可测且本质有界的外力 $g:[0,T]\to H$，$\|g(t)\|\le M$ 几乎处处。考虑
+沿用上一章的设定，即实 Hilbert 空间 $H$ 与关于 Hausdorff 距离具有 Lipschitz 常数 $L$ 的非空闭凸集合 $C(t)$，$t\in[0,T]$。给定初值 $u_0\in C(0)$ 和 Bochner 强可测、本质有界外力 $g:[0,T]\to H$，设 $\|g(t)\|\le M$ 几乎处处。所求轨道绝对连续，在全部时刻满足可行性与初值 $u(0)=u_0$，并几乎处处满足以下微分包含：
 
 $$
 u(t)\in C(t),\qquad g(t)-u'(t)\in N_{C(t)}(u(t)).
@@ -43,7 +43,7 @@ $$
 
 ## 156.2 状态依赖的外力
 
-设 $f:[0,T]\times H\to H$ 对每个固定 $x$ 在时间上 Bochner 可测，且存在 $M,\ell\ge0$ 使
+设 $f:[0,T]\times H\to H$ 对每个固定 $x$ 在时间上 Bochner 可测，且存在有限常数 $M,\ell\ge0$ 使
 
 $$
 \|f(t,x)\|\le M,\qquad
@@ -53,7 +53,7 @@ $$
 在同一满测度时间集合内，对 $t$ 及任意 $x,y$ 成立（亦可要求所有 $t$）。考虑
 
 $$
-f(t,u(t))-u'(t)\in N_{C(t)}(u(t)),\qquad u(0)=u_0\in C(0).
+u(t)\in C(t),\quad f(t,u(t))-u'(t)\in N_{C(t)}(u(t))\quad\text{a.e.},\qquad u(0)=u_0\in C(0).
 $$
 
 **定理。** 此问题存在唯一 Lipschitz 解，且速度的范数不超过 $L+2M$、法向作用力的范数不超过 $L+M$ 几乎处处成立。对于同一方程的不同初值，
@@ -62,7 +62,7 @@ $$
 \|u(t)-v(t)\|\le e^{\ell t}\|u(0)-v(0)\|.
 $$
 
-**证明。** 在连续函数空间 $C([0,\tau];H)$ 上，对任意 $w$ 将 $g_w(t)=f(t,w(t))$ 作为给定外力，定义 $\mathcal T w$ 为上一节对应的解。$g_w$ 强可测：由于连续 $w$ 可由时间上的简单函数一致近似，利用 $\ell$-Lipschitz 性，$f(t,w(t))$ 是在相应满测度集合上强可测函数的逐点极限；且其范数由 $M$ 控制。由第1节的稳定性，对任意 $w_1,w_2$，
+**证明。** 固定 $u_0\in C(0)$，在完备空间 $C([0,\tau];H)$ 上定义 $\mathcal T w$ 为初值 $u_0$、给定外力 $g_w(t)=f(t,w(t))$ 对应的受力解。由 $w$ 在紧区间上的一致连续性，可取时间分段常值函数 $w_n\to w$ 一致；每个 $f(t,w_n(t))$ 强可测，因为仅涉及有限个固定空间点的 Bochner 可测时间截面。在共同满测度时间集合上，$\|f(t,w_n(t))-f(t,w(t))\|\le\ell\|w_n(t)-w(t)\|\to0$，故 $g_w$ 强可测（零测例外集不影响 Bochner 等价类），且几乎处处 $\|g_w(t)\|\le M$。第1节的稳定性对任意 $w_1,w_2$ 给出
 
 $$
 \|\mathcal T w_1-\mathcal T w_2\|_\infty
@@ -73,14 +73,14 @@ $$
 
 ## 156.3 不同移动集合的稳定性
 
-设 $C(t),D(t)$ 均为非空闭凸的移动集合，关于 Hausdorff 距离的时间 Lipschitz 常数分别为 $L_C,L_D$，记 $\delta(t)=d_H(C(t),D(t))<\infty$。若相应状态为 $u(t)\in C(t),v(t)\in D(t)$，相应法向作用力 $n(t)\in N_{C(t)}u(t)$、$m(t)\in N_{D(t)}v(t)$，将另一集合中的状态投影至本集合，得到
+设非空闭凸移动集合 $C(t),D(t)$ 的 Hausdorff 时间 Lipschitz 常数分别为 $L_C,L_D$，并假设 $\delta(t)=d_H(C(t),D(t))<\infty$。由 Hausdorff 距离的三角不等式得 $|\delta(t)-\delta(s)|\le(L_C+L_D)|t-s|$，故 $\delta$ 在有限区间上连续有界。对于 $u(t)\in C(t)$、$v(t)\in D(t)$ 及法向量 $n(t)\in N_{C(t)}u(t)$、$m(t)\in N_{D(t)}v(t)$，通过将另一集合上的状态投影至本集合可得
 
 $$
 \langle n-m,u-v\rangle
 \ge-\delta(t)(\|n\|+\|m\|).
 $$
 
-事实上，$\langle n,v-u\rangle\le\langle n,v-P_Cv\rangle\le\|n\|\delta$，同理 $\langle m,u-v\rangle\le\|m\|\delta$，将两式相加即可得到所述不等式。对不同集合的法锥，单调性内积未必非负，但其负部可由集合间距离控制。
+具体地，$\langle n,v-u\rangle=\langle n,P_Cv-u\rangle+\langle n,v-P_Cv\rangle\le\|n\|\operatorname{dist}(v,C)\le\|n\|\delta$。同理，$\langle m,u-v\rangle\le\|m\|\operatorname{dist}(u,D)\le\|m\|\delta$。两式相加，左端为 $-\langle n-m,u-v\rangle$，改变符号即得上述估计。该估计在两集合相同时退化为普通法锥单调性。
 
 特别地，无外力的两个解分别满足 $n=-u'$、$m=-v'$，范数上界为 $L_C,L_D$。于是
 
@@ -108,7 +108,7 @@ $$
 
 ## 156.4 带外力的显式追赶投影
 
-假设本节额外有时间 Lipschitz 界 $\|f(t,x)-f(s,x)\|\le B|t-s|$，并采用给定处处 Lipschitz 代表。取网格 $t_i$、步长 $h_i=t_{i+1}-t_i$、网格宽度 $h$，定义
+假设本节额外有时间 Lipschitz 界 $\|f(t,x)-f(s,x)\|\le B|t-s|$，并采用给定处处 Lipschitz 代表。时间连续性保证第2节在共同满测度集上的范数界和空间 Lipschitz 界延拓到所有 $t$（取好时刻趋于所给时刻即可），从而网格点处的外力也满足这些界。取网格 $t_i$、步长 $h_i=t_{i+1}-t_i$、网格宽度 $h$，定义
 
 $$
 x_{i+1}=P_{C(t_{i+1})}(x_i+h_i f(t_i,x_i)),\qquad x_0=u_0 .
@@ -150,7 +150,7 @@ $$
 \sup_t E_h(t)\le e^{(2\ell+1)T}T[C_0^2h^2+4V(L+V)h].
 $$
 
-因此一般情况下线性插值以 $O(\sqrt h)$ 的统一范数误差趋向真实扫掠解。这里为保证显式使用 $f(t_i,x_i)$ 合法而加入时间 Lipschitz 性；第2节仅需 Bochner 可测性的存在定理并不因此变成必须时间连续的结论。若外力只有时间可测性，采用点值显式采样可能不一致，需要改用合适的时间平均并重新分析。
+由此得到 $O(\sqrt h)$ 的统一范数误差界。时间 Lipschitz 假设用于保证点值外力采样的一致性；存在性定理仅要求 Bochner 强可测、有界外力。若仅有时间可测性，显式点值采样一般不收敛。例如令 $H=\mathbb R$、$C(t)=\mathbb R$、$u_0=0$、$T=1$、$f(t,x)=\mathbf1_{\mathbb Q}(t)$。此函数可测、有界且关于状态的 Lipschitz 常数为零；由于它几乎处处为零，精确解恒为零。对均匀网格 $t_i=i/N$，所有采样时刻均为有理数，投影为恒等映射，故 $x_{i+1}=x_i+1/N$、$u_h(1)=1$，误差不趋零。若外力仅为时间可测，应另行构造（例如采用时间平均的）方案，并证明其一致性。
 
 ## 习题
 
