@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 415" width="820" height="415" role="img" aria-labelledby="title desc">
+<title id="title">双二次扩张的 Galois 对应</title>
+<desc id="desc">L=Q(√2,√3)，群 G 由改变√2或√3符号的两个自同构生成。上方为L及平凡群，中间三个二次域分别对应三个二阶子群，底部有理数域对应全群。域包含关系向上，子群包含关系向下。</desc>
+<rect width="820" height="415" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="33" font-size="20" font-weight="600">双二次扩张的中间域及对应子群</text>
+<text x="34" y="61" font-size="14">σ₂ 改变 √2 的符号；σ₃ 改变 √3 的符号。</text>
+<path d="M410.000 147.000 L150.000 190.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<path d="M410.000 147.000 L410.000 190.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<path d="M410.000 147.000 L670.000 190.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<path d="M150.000 254.000 L410.000 297.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<path d="M410.000 254.000 L410.000 297.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<path d="M670.000 254.000 L410.000 297.000" stroke="#3c7882" stroke-width="1.8" fill="none"/>
+<rect x="285" y="83" width="250" height="64" rx="8" fill="#f2f7f8" stroke="#73929a" stroke-width="1.25"/>
+<text x="410" y="109" font-size="18" font-weight="600" text-anchor="middle">ℚ(√2, √3)</text>
+<text x="410" y="133" font-size="14" fill="#4f7180" text-anchor="middle">{id}，阶 1</text>
+<rect x="40" y="190" width="220" height="64" rx="8" fill="#f2f7f8" stroke="#73929a" stroke-width="1.25"/>
+<text x="150" y="216" font-size="18" font-weight="600" text-anchor="middle">ℚ(√2)</text>
+<text x="150" y="240" font-size="14" fill="#4f7180" text-anchor="middle">⟨σ₃⟩，阶 2</text>
+<rect x="300" y="190" width="220" height="64" rx="8" fill="#f2f7f8" stroke="#73929a" stroke-width="1.25"/>
+<text x="410" y="216" font-size="18" font-weight="600" text-anchor="middle">ℚ(√3)</text>
+<text x="410" y="240" font-size="14" fill="#4f7180" text-anchor="middle">⟨σ₂⟩，阶 2</text>
+<rect x="560" y="190" width="220" height="64" rx="8" fill="#f2f7f8" stroke="#73929a" stroke-width="1.25"/>
+<text x="670" y="216" font-size="18" font-weight="600" text-anchor="middle">ℚ(√6)</text>
+<text x="670" y="240" font-size="14" fill="#4f7180" text-anchor="middle">⟨σ₂σ₃⟩，阶 2</text>
+<rect x="285" y="297" width="250" height="64" rx="8" fill="#f2f7f8" stroke="#73929a" stroke-width="1.25"/>
+<text x="410" y="323" font-size="18" font-weight="600" text-anchor="middle">ℚ</text>
+<text x="410" y="347" font-size="14" fill="#4f7180" text-anchor="middle">G，阶 4</text>
+<text x="34" y="393" font-size="14">沿连线向上为域的包含，向下为子群的包含；每条相邻域包含的扩张次数为 2。</text>
+</g></svg>

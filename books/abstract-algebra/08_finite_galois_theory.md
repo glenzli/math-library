@@ -36,6 +36,10 @@ $$
 
 令 $L=\mathbb Q(\sqrt2,\sqrt3)$。第一个扩张 $\mathbb Q(\sqrt2)/\mathbb Q$ 次数为2。若 $\sqrt3=a+b\sqrt2$（$a,b\in\mathbb Q$），两边平方并比较基 $1,\sqrt2$ 的系数得 $ab=0$。于是 $a^2=3$ 或 $b^2=3/2$，而有理数的平方在每个素数处的指数均为偶数，这两个等式均不成立。因此 $\sqrt3\notin\mathbb Q(\sqrt2)$，第二个单扩张次数也为2，故 $[L:\mathbb Q]=4$。$L$ 是 $(t^2-2)(t^2-3)$ 的可分分裂域，域自同构由两个根的像确定，且各像必须为相应的正负根；4个自同构和4种符号组合因此一一对应。记 $\sigma_2$ 仅改变 $\sqrt2$ 的符号、$\sigma_3$ 仅改变 $\sqrt3$ 的符号，二者交换且阶为2，Galois 群为 $C_2\times C_2$。$\langle\sigma_3\rangle,\langle\sigma_2\rangle,\langle\sigma_2\sigma_3\rangle$ 分别固定 $\mathbb Q(\sqrt2),\mathbb Q(\sqrt3),\mathbb Q(\sqrt6)$；每个给定域的次数均为2（相应平方根不是有理数），故由固定域次数等式，它们恰为这三个子群的固定域。
 
+![双二次扩张的中间域与 Galois 子群](assets/ch08-biquadratic-galois-correspondence.svg)
+
+图8.1　双二次扩张的 Galois 对应。每个节点同时给出中间域及其对应子群，连线向上表示域的包含，向下表示子群的包含。
+
 令 $\alpha=\sqrt[3]2$ 为实根，$\omega$ 为一个非实三次单位根。由 Eisenstein 判据及特征零的可分性，$t^3-2$ 在 $\mathbb Q[t]$ 中不可约且可分。根为 $\alpha,\alpha\omega,\alpha\omega^2$，故 $L=\mathbb Q(\alpha,\omega)$ 包含全部根；反之，两根的比值 $(\alpha\omega)/\alpha=\omega$，故它也是分裂域。$\mathbb Q(\alpha)$ 为实数域的子域，$t^2+t+1$ 的两个根均非实，故该多项式在此域上不可约，并有 $[L:\mathbb Q]=3\cdot2=6$。Galois 群通过置换三个根嵌入 $S_3$（其核固定全部生成根，故平凡），两群的阶均为6，因而同构。复共轭固定 $\alpha$ 且交换其余两根，生成一个二阶子群；由次数知其固定域恰为 $\mathbb Q(\alpha)$。固定 $\omega$ 的自同构子群阶为 $[L:\mathbb Q(\omega)]=3$，在 $S_3$ 中必为唯一的三阶子群 $A_3$，对应的固定域为二次 Galois 扩张 $\mathbb Q(\omega)$。
 
 ## 8.5 本原元与中间域的有限性
