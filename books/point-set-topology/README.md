@@ -6,12 +6,12 @@
 
 ## 正文
 
-1. [度量与收敛](01_metric_spaces_and_convergence.md)
+1. [度量空间与收敛](01_metric_spaces_and_convergence.md)
 2. [拓扑空间、基与子基](02_topological_spaces_and_bases.md)
-3. [子空间、积与商](03_subspaces_products_and_quotients.md)
-4. [网、滤子与选择](04_nets_filters_and_choice.md)
-5. [分离性与可数性](05_separation_and_countability.md)
-6. [紧致性](06_compactness.md)
+3. [子空间、积空间与商空间](03_subspaces_products_and_quotients.md)
+4. [网、滤子与选择公理](04_nets_filters_and_choice.md)
+5. [分离公理与可数性](05_separation_and_countability.md)
+6. [紧致性与序列紧致性](06_compactness.md)
 7. [任意积与 Tychonoff 定理](07_products_and_tychonoff.md)
 8. [连通与道路连通](08_connectedness_and_paths.md)
 9. [局部紧致性与紧化](09_local_compactness_and_compactification.md)
