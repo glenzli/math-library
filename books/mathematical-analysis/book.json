@@ -391,22 +391,22 @@
     {
       "id": "compactified-stieltjes-representation-and-rational-approximation",
       "file": "74_compactified_stieltjes_representation_and_rational_approximation.md",
-      "title": "第七十四章　Stieltjes 表示的紧化、点态闭性与有理逼近"
+      "title": "第七十四章　Stieltjes 表示的紧化、逐点闭性与有理逼近"
     },
     {
       "id": "stieltjes-complete-bernstein-reciprocal-duality",
       "file": "75_stieltjes_complete_bernstein_reciprocal_duality.md",
-      "title": "第七十五章　Stieltjes 与完全 Bernstein 函数的倒数对偶"
+      "title": "第七十五章　Stieltjes 函数与完全 Bernstein 函数的倒数对偶"
     },
     {
       "id": "complete-bernstein-composition-powers-and-operator-means",
       "file": "76_complete_bernstein_composition_powers_and_operator_means.md",
-      "title": "第七十六章　完全 Bernstein 函数的复合、幂与加权均值"
+      "title": "第七十六章　完全 Bernstein 函数的复合、幂与标量均值"
     },
     {
       "id": "complete-bernstein-pick-representation-and-boundary-support",
       "file": "77_complete_bernstein_pick_representation_and_boundary_support.md",
-      "title": "第七十七章　完全 Bernstein 函数的 Pick 刻画与解析边界测度"
+      "title": "第七十七章　完全 Bernstein 函数的 Pick 刻画与边界测度"
     },
     {
       "id": "complete-bernstein-exponential-representation-and-phase-density",

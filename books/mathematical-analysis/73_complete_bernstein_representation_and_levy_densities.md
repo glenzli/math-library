@@ -2,7 +2,7 @@
 
 完全 Bernstein 函数是 Lévy 测度具有完全单调密度的 Bernstein 函数。本章通过积分换序证明该性质等价于具有正有理核的积分表示，也等价于函数与自变量之商属于 Stieltjes 类，进而研究表示的唯一性、端点极限和基本闭性，并以分数幂、对数及反例说明该子类的范围。
 
-## 73.1 有理核的积分表示
+## 73.1　有理核表示及 Lévy 密度
 
 设 $F:(0,\infty)\to[0,\infty)$ 可以写为
 
@@ -27,7 +27,7 @@ $$
 
 对每个 $u>0$，函数 $s(1+s)e^{-su}$ 在 $s>0$ 有界，因此 $m(u)$ 有限。该函数是正测度 $s\,d\rho(s)$ 的 Laplace 变换，故完全单调。又在 $t=1$ 处，$\int(1-e^{-u})m(u)\,du<\infty$，而 $1-e^{-u}$ 与 $\min(1,u)$ 在 $u>0$ 可通过固定正倍数相互控制：上界由 $1-e^{-u}\le u$ 与不超过一得到，下界由 $1-e^{-u}\ge(1-e^{-1})u$ 对 $0<u\le1$ 和 $1-e^{-u}\ge1-e^{-1}$ 对 $u\ge1$ 得到。故 Lévy 密度满足 $\int_0^\infty \min(1,u)m(u)\,du<\infty$。第69章的表示定理说明 $F$ 是 Bernstein 函数。
 
-## 73.2 反向转换：完全单调 Lévy 密度
+## 73.2　完全单调 Lévy 密度的反向表示
 
 设 $F$ 已经是 Bernstein 函数，且其唯一 Lévy 测度可写为 $m(u)\,du$，其中 $m$ 取一个非负且完全单调的密度版本。由第69章，$m(u)=\int_{[0,\infty)}e^{-su}\,d\tau(s)$，$\tau$ 是各正 Laplace 参数处积分有限的正 Borel 测度，故局部有限且 $\sigma$-有限（69.1）。由于 Lévy 条件包含 $\int_1^\infty m(u)\,du<\infty$，而 $m(u)\ge\tau(\{0\})$，必有 $\tau(\{0\})=0$。
 
@@ -52,7 +52,7 @@ $$
 
 满足这些条件的 $F$ 称为完全 Bernstein 函数（complete Bernstein function）。术语“完全”指 Lévy 测度的密度完全单调，而非函数自身完全单调。非恒定 Bernstein 函数单调不减且不可能同时单调不增，因此不完全单调。
 
-## 73.3 分数幂、对数与严格的类包含
+## 73.3　分数幂、对数与严格子类关系
 
 取 $0<\alpha<1$，上一章证明 $t^{-(1-\alpha)}$ 是 Stieltjes 函数，所以 $F(t)=t^\alpha$ 是完全 Bernstein 函数。为求表示测度，令
 
@@ -86,7 +86,7 @@ $$
 
 相反，$F(t)=1-e^{-t}$ 是 Bernstein 函数，因为它非负且导数 $e^{-t}$ 完全单调。它的 Lévy 表示是 $a=b=0,\nu=\delta_1$。该正测度满足 Lévy 条件，但不具有 Lebesgue 密度；由第69章表示唯一性，不存在具有完全单调密度的其他 Lévy 表示测度。故它不是完全 Bernstein 函数。因此完全 Bernstein 类严格包含于 Bernstein 类。
 
-## 73.4 端点、组合与单调性质
+## 73.4　端点极限、导数与线性组合
 
 对完全 Bernstein 函数的有理核表示，$F(0+)=a$ 与 $\lim_{t\to\infty}F(t)/t=b$ 由上一章 Stieltjes 端点极限直接推出。两个端点极限确定 $a,b$，唯一的 $\rho$ 确定其余积分项。对于任意 $k\ge1$，直接对有理核求导可得
 
@@ -102,31 +102,31 @@ $$
 
 <div data-mb-exercise="ch73-ex01">
 
-证明 $t/(t+s)=\int_0^\infty(1-e^{-tu})s e^{-su}\,du$，并从有理核表示导出 Lévy 密度及必要的 Lévy 积分条件。
+**习题 73.1（有理核与 Lévy 密度）。** 证明 $t/(t+s)=\int_0^\infty(1-e^{-tu})s e^{-su}\,du$，并从有理核表示导出 Lévy 密度及必要的 Lévy 积分条件。
 
 </div>
 
 <div data-mb-exercise="ch73-ex02">
 
-设 Bernstein 函数的 Lévy 测度具有完全单调密度 $m$，用 Bernstein–Widder 表示证明其有理核表示；说明为何 $m$ 的 Laplace 表示测度在零处没有原子。
+**习题 73.2（完全单调密度的反向表示）。** 设 Bernstein 函数的 Lévy 测度具有完全单调密度 $m$，用 Bernstein–Widder 表示证明其有理核表示；说明为何 $m$ 的 Laplace 表示测度在零处没有原子。
 
 </div>
 
 <div data-mb-exercise="ch73-ex03">
 
-对 $F(t)=\sqrt t$，求有理核表示测度和 Lévy 密度，核对两个归一化常数，并证明该密度满足 Lévy 条件。
+**习题 73.3（平方根的两种表示）。** 对 $F(t)=\sqrt t$，求有理核表示测度和 Lévy 密度，核对两个归一化常数，并证明该密度满足 Lévy 条件。
 
 </div>
 
 <div data-mb-exercise="ch73-ex04">
 
-证明 $F(t)=1-e^{-t}$ 是 Bernstein 函数但不是完全 Bernstein 函数，说明表示唯一性在此反例中的作用。
+**习题 73.4（严格子类的反例）。** 证明 $F(t)=1-e^{-t}$ 是 Bernstein 函数但不是完全 Bernstein 函数，说明表示唯一性在此反例中的作用。
 
 </div>
 
 <div data-mb-exercise="ch73-ex05">
 
-对 $F(t)=2+3t+4t/(t+2)+\log(1+t)$，求 $a,b,\rho,m$ 并核对两种积分表示和端点极限。
+**习题 73.5（有理与对数项的组合表示）。** 对 $F(t)=2+3t+4t/(t+2)+\log(1+t)$，求 $a,b,\rho,m$ 并核对两种积分表示和端点极限。
 
 </div>
 

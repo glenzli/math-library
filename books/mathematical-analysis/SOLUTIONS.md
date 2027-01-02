@@ -4098,7 +4098,7 @@ $$
 
 <div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
 
-**解答。** $s,t>0$ 时
+**习题 73.1 解。** $s,t>0$ 时
 
 $$
 \int_0^\infty(1-e^{-tu})s e^{-su}\,du=s/s-s/(t+s)=t/(t+s).
@@ -4117,7 +4117,7 @@ $$
 
 <div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
 
-**解答。** 设 $F(t)=a+bt+\int(1-e^{-tu})m(u)\,du$，其中 $m$ 完全单调且满足 Lévy 条件。由 Bernstein–Widder 表示，存在正测度 $\tau$ 于 $[0,\infty)$，使 $m(u)=\int e^{-su}d\tau(s)$，每个 $u>0$ 时有限。若 $\tau(\{0\})>0$，则 $m(u)\ge\tau(\{0\})$ 对所有 $u>0$ 成立，导致 $\int_1^\infty m(u)du=\infty$，与 Lévy 条件矛盾。所以 $\tau$ 的零点原子为零。再次用 Tonelli，
+**习题 73.2 解。** 设 $F(t)=a+bt+\int(1-e^{-tu})m(u)\,du$，其中 $m$ 完全单调且满足 Lévy 条件。由 Bernstein–Widder 表示，存在正测度 $\tau$ 于 $[0,\infty)$，使 $m(u)=\int e^{-su}d\tau(s)$，每个 $u>0$ 时有限。若 $\tau(\{0\})>0$，则 $m(u)\ge\tau(\{0\})$ 对所有 $u>0$ 成立，导致 $\int_1^\infty m(u)du=\infty$，与 Lévy 条件矛盾。所以 $\tau$ 的零点原子为零。再次用 Tonelli，
 
 $$
 \int_0^\infty(1-e^{-tu})m(u)\,du
@@ -4131,7 +4131,7 @@ $$
 
 <div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
 
-**解答。** 第72章的 $B_{1/2}=\pi$ 给
+**习题 73.3 解。** 第72章的 $B_{1/2}=\pi$ 给
 
 $$
 \sqrt t=\frac1\pi\int_0^\infty\frac{t}{t+s}s^{-1/2}\,ds.
@@ -4158,13 +4158,13 @@ $$
 
 <div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
 
-**解答。** $F(t)=1-e^{-t}\ge0$，$F'(t)=e^{-t}$ 完全单调，因此 $F$ 是 Bernstein 函数。又 $F(t)=\int(1-e^{-tu})d\delta_1(u)$，其中 $\delta_1$ 满足 $\int\min(1,u)d\delta_1=1$，故该 Lévy 表示满足全部条件（$a=b=0$）。若 $F$ 完全 Bernstein，则其 Lévy 测度有一个完全单调 Lebesgue 密度 $m(u)du$。但 Bernstein 表示唯一性迫使 $m(u)du=\delta_1$；绝对连续测度在 Lebesgue 零集 $\{1\}$ 的测度必为零，而 $\delta_1(\{1\})=1$，矛盾。所以它不是完全 Bernstein 函数。排除另一密度表示需要 Lévy 表示的唯一性，仅有原子表示的存在性尚不充分。
+**习题 73.4 解。** $F(t)=1-e^{-t}\ge0$，$F'(t)=e^{-t}$ 完全单调，因此 $F$ 是 Bernstein 函数。又 $F(t)=\int(1-e^{-tu})d\delta_1(u)$，其中 $\delta_1$ 满足 $\int\min(1,u)d\delta_1=1$，故该 Lévy 表示满足全部条件（$a=b=0$）。若 $F$ 完全 Bernstein，则其 Lévy 测度有一个完全单调 Lebesgue 密度 $m(u)du$。但 Bernstein 表示唯一性迫使 $m(u)du=\delta_1$；绝对连续测度在 Lebesgue 零集 $\{1\}$ 的测度必为零，而 $\delta_1(\{1\})=1$，矛盾。所以它不是完全 Bernstein 函数。排除另一密度表示需要 Lévy 表示的唯一性，仅有原子表示的存在性尚不充分。
 
 </div>
 
 <div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
 
-**解答。** 从有理核表示读出 $a=2,b=3$，并由 $\log(1+t)=\int_1^\infty t/[s(t+s)]ds$ 得
+**习题 73.5 解。** 从有理核表示读出 $a=2,b=3$，并由 $\log(1+t)=\int_1^\infty t/[s(t+s)]ds$ 得
 
 $$
 d\rho(s)=4\,d\delta_2(s)+\mathbf1_{\{s\ge1\}}\frac{ds}s.
@@ -4185,7 +4185,7 @@ $$
 
 <div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
 
-**解答。** 令 $u=1/(1+s)$，则 $s=(1-u)/u$ 且 $1/(t+s)=u/[1+(t-1)u]$。因此将有限正测度 $(1+s)^{-1}d\sigma(s)$ 推前到 $(0,1)$，记为 $\mu_0$，可以写
+**习题 74.1 解。** 令 $u=1/(1+s)$，则 $s=(1-u)/u$ 且 $1/(t+s)=u/[1+(t-1)u]$。因此将有限正测度 $(1+s)^{-1}d\sigma(s)$ 推前到 $(0,1)$，记为 $\mu_0$，可以写
 
 $$
 \int_{(0,\infty)}\frac{d\sigma(s)}{t+s}
@@ -4198,7 +4198,7 @@ $$
 
 <div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
 
-**解答。** 对 $t$ 的各阶导数为
+**习题 74.2 解。** 对 $t$ 的各阶导数为
 
 $$
 \partial_t^k K_t(u)=(-1)^kk!\frac{u^k}{(1+(t-1)u)^{k+1}}.
@@ -4210,7 +4210,7 @@ $$
 
 <div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
 
-**解答。** 设 $f_n=\int K_t\,d\mu_n$ 点态趋于取有限值的函数 $f$。由于 $f_n(1)\to f(1)$，所有 $\mu_n([0,1])=f_n(1)$ 一致有界。故由紧区间上正测度的弱序列紧性（也可用可数稠密连续测试函数的积分抽取对角子列并应用 Riesz 表示），存在弱收敛子列 $\mu_{n_j}\Rightarrow\mu$，$\mu$ 为有限正测度。对每个 $t>0$，$K_t$ 是连续有界函数，故
+**习题 74.3 解。** 设 $f_n=\int K_t\,d\mu_n$ 点态趋于取有限值的函数 $f$。由于 $f_n(1)\to f(1)$，所有 $\mu_n([0,1])=f_n(1)$ 一致有界。故由紧区间上正测度的弱序列紧性（也可用可数稠密连续测试函数的积分抽取对角子列并应用 Riesz 表示），存在弱收敛子列 $\mu_{n_j}\Rightarrow\mu$，$\mu$ 为有限正测度。对每个 $t>0$，$K_t$ 是连续有界函数，故
 
 $$
 f(t)=\lim_j f_{n_j}(t)=\int_{[0,1]}K_t\,d\mu.
@@ -4222,7 +4222,7 @@ $$
 
 <div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
 
-**解答。** 对 $f_n$，原测度是 $\delta_{1/n}$；经加权和推前后得到
+**习题 74.4 解。** 对 $f_n$，原测度是 $\delta_{1/n}$；经加权和推前后得到
 
 $$
 \mu_n=\frac{n}{n+1}\delta_{n/(n+1)}.
@@ -4234,7 +4234,7 @@ $$
 
 <div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
 
-**解答。** $a=2,b=3$，原测度为 $4\delta_5$，经加权后质量 $4/6=2/3$，位置 $u=1/(1+5)=1/6$。所以紧化测度为
+**习题 74.5 解。** $a=2,b=3$，原测度为 $4\delta_5$，经加权后质量 $4/6=2/3$，位置 $u=1/(1+5)=1/6$。所以紧化测度为
 
 $$
 \mu=2\delta_1+3\delta_0+\frac23\delta_{1/6},\qquad f(1)=\frac{17}3.
@@ -4248,7 +4248,7 @@ $$
 
 <div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
 
-**解答。** 设 $f(t)=b+\sum_j c_j/(t+s_j)$，$b\ge0$、$c_j>0$、$s_j\ge0$ 互异且 $m\ge1$。记极点为 $r_1<\cdots<r_m\le0$。在每个不含极点的实区间上，$f'(t)=-\sum_jc_j/(t+s_j)^2<0$。相邻极点间，左端右极限为正无穷、右端左极限为负无穷，故每个间隙恰有一个简单零点。最右极点的右侧各分母为正，故无零点。最左极点的左侧，若 $b=0$，各分母都负，所以 $f<0$；若 $b>0$，$f$ 在负无穷远处趋 $b$，在最左极点左侧趋负无穷，得到一个简单零点。故找到严格负的简单零点数为 $m-1$（$b=0$）或 $m$（$b>0$）。
+**习题 75.1 解。** 设 $f(t)=b+\sum_j c_j/(t+s_j)$，$b\ge0$、$c_j>0$、$s_j\ge0$ 互异且 $m\ge1$。记极点为 $r_1<\cdots<r_m\le0$。在每个不含极点的实区间上，$f'(t)=-\sum_jc_j/(t+s_j)^2<0$。相邻极点间，左端右极限为正无穷、右端左极限为负无穷，故每个间隙恰有一个简单零点。最右极点的右侧各分母为正，故无零点。最左极点的左侧，若 $b=0$，各分母都负，所以 $f<0$；若 $b>0$，$f$ 在负无穷远处趋 $b$，在最左极点左侧趋负无穷，得到一个简单零点。故找到严格负的简单零点数为 $m-1$（$b=0$）或 $m$（$b>0$）。
 
 将各项通分，以 $\prod_j(t+s_j)$ 作分母。因为每个极点留数为 $c_j$ 正，没有极点被约去。当 $b>0$ 时分子次数 $m$；当 $b=0$ 时分子最高项系数为 $\sum_jc_j>0$、次数 $m-1$。找到的根数已等于分子次数，因此不能再存在其他复根。
 
@@ -4256,13 +4256,13 @@ $$
 
 <div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
 
-**解答。** 若 $f=b>0$ 是常量，则 $1/(tf)=b^{-1}/t$，立即属于有理 Stieltjes 类。否则由题一，每个零点 $r$ 都是严格负简单零点，$f'(r)<0$。$g(t)=1/(tf(t))$ 在这些点的留数为 $1/(rf'(r))>0$；在 $f$ 的非零极点处，$tf(t)$ 具有极点，取倒数消去极点。若 $f$ 含 $a/t$ 的正项（$a>0$），则 $tf(t)\to a$ 当 $t\to0$，所以 $g$ 原点无极点；若 $f$ 不含原点极点，则 $f(0)>0$，$g$ 在原点简单极点的留数为 $1/f(0)>0$。无其他有限极点。若 $b>0$ 则 $g(t)\to0$ 当 $t\to+\infty$，若 $b=0$ 则 $tf(t)\to\sum_j c_j$，$g(t)\to1/\sum_j c_j>0$。将所有简单极点的相应正部分分式从 $g$ 中减去，剩余有理函数无有限极点且在无穷远有有限极限，因此是非负常数。故 $g$ 由非负常数及正留数的非正实极点核构成，仍为有理 Stieltjes 函数。
+**习题 75.2 解。** 若 $f=b>0$ 是常量，则 $1/(tf)=b^{-1}/t$，立即属于有理 Stieltjes 类。否则由题一，每个零点 $r$ 都是严格负简单零点，$f'(r)<0$。$g(t)=1/(tf(t))$ 在这些点的留数为 $1/(rf'(r))>0$；在 $f$ 的非零极点处，$tf(t)$ 具有极点，取倒数消去极点。若 $f$ 含 $a/t$ 的正项（$a>0$），则 $tf(t)\to a$ 当 $t\to0$，所以 $g$ 原点无极点；若 $f$ 不含原点极点，则 $f(0)>0$，$g$ 在原点简单极点的留数为 $1/f(0)>0$。无其他有限极点。若 $b>0$ 则 $g(t)\to0$ 当 $t\to+\infty$，若 $b=0$ 则 $tf(t)\to\sum_j c_j$，$g(t)\to1/\sum_j c_j>0$。将所有简单极点的相应正部分分式从 $g$ 中减去，剩余有理函数无有限极点且在无穷远有有限极限，因此是非负常数。故 $g$ 由非负常数及正留数的非正实极点核构成，仍为有理 Stieltjes 函数。
 
 </div>
 
 <div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
 
-**解答。** 通分得
+**习题 75.3 解。** 通分得
 
 $$
 f(t)=\frac{3(t+3)}{(t+1)(t+4)},\quad
@@ -4281,13 +4281,13 @@ $$
 
 <div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
 
-**解答。** 设 $f$ 为非零 Stieltjes 函数。由第74章原子网格逼近选取一列 $h_n\downarrow0$，给出非零有理 Stieltjes 函数 $f_{h_n}$，保持 $f_{h_n}(1)=f(1)>0$，并局部一致趋于 $f$。有理情形的题二保证 $g_{h_n}(t)=1/(t f_{h_n}(t))$ 为 Stieltjes 函数。由紧化核严格正，$f(t)>0$ 对每个 $t>0$ 成立，所以 $g_{h_n}(t)\to1/(t f(t))$ 是有限正值。点态闭性给 $1/(tf(t))$ 属于 Stieltjes 类。第73章中完全 Bernstein 函数由其商 $F(t)/t$ 为 Stieltjes 来刻画，因此 $1/f$ 为完全 Bernstein 函数。反向，设非零完全 Bernstein 函数 $F$，$g=F/t$ 为非零 Stieltjes；把上述结果应用于 $g$，得到 $1/(tg)=1/F$ 为 Stieltjes。恒零函数无有限倒数；若不排除它，上述正性与有限逐点极限的论证不成立，故必须限定非零。
+**习题 75.4 解。** 设 $f$ 为非零 Stieltjes 函数。由第74章原子网格逼近选取一列 $h_n\downarrow0$，给出非零有理 Stieltjes 函数 $f_{h_n}$，保持 $f_{h_n}(1)=f(1)>0$，并局部一致趋于 $f$。有理情形的题二保证 $g_{h_n}(t)=1/(t f_{h_n}(t))$ 为 Stieltjes 函数。由紧化核严格正，$f(t)>0$ 对每个 $t>0$ 成立，所以 $g_{h_n}(t)\to1/(t f(t))$ 是有限正值。点态闭性给 $1/(tf(t))$ 属于 Stieltjes 类。第73章中完全 Bernstein 函数由其商 $F(t)/t$ 为 Stieltjes 来刻画，因此 $1/f$ 为完全 Bernstein 函数。反向，设非零完全 Bernstein 函数 $F$，$g=F/t$ 为非零 Stieltjes；把上述结果应用于 $g$，得到 $1/(tg)=1/F$ 为 Stieltjes。恒零函数无有限倒数；若不排除它，上述正性与有限逐点极限的论证不成立，故必须限定非零。
 
 </div>
 
 <div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
 
-**解答。** 若 $F_1,F_2$ 非零且完全 Bernstein，则它们处处严格正。倒数 $1/F_1,1/F_2$ 由上题属于 Stieltjes 类，故其和也是非零 Stieltjes 函数，再取倒数得到完全 Bernstein 函数。这恰是并联组合 $1/(1/F_1+1/F_2)$。在特殊情形 $F_1=t,F_2=t+2$，
+**习题 75.5 解。** 若 $F_1,F_2$ 非零且完全 Bernstein，则它们处处严格正。倒数 $1/F_1,1/F_2$ 由上题属于 Stieltjes 类，故其和也是非零 Stieltjes 函数，再取倒数得到完全 Bernstein 函数。这恰是并联组合 $1/(1/F_1+1/F_2)$。在特殊情形 $F_1=t,F_2=t+2$，
 
 $$
 F(t)=\frac{t(t+2)}{2t+2},\qquad
@@ -4302,13 +4302,13 @@ $$
 
 <div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
 
-若 $F_n(t)\to F(t)<\infty$ 对每个 $t>0$ 成立，且 $F_n$ 完全 Bernstein，则由第73章，$F_n(t)/t$ 属于 Stieltjes 类。第74章的点态闭性给其有限极限 $F(t)/t$ 仍为 Stieltjes，故 $F$ 完全 Bernstein。对参数正积分，先取 $[1/n,n]$ 上的截断积分，按有限网格分割，令每个单元的代表点为 $s_j$，构造有限和 $\sum_j\nu(I_j)K_{s_j}(t)$。每项系数非负，由非负线性组合闭性知此有限和属于该类。对每个固定 $t$，在紧区间上函数 $K_s(t)$ 随 $s$ 一致连续，且测度总质量有限，故随着网格细化，有限和趋于截断积分。由点态闭性，截断积分也属于该类。最后让 $n\to\infty$，因 $K_s(t)\ge0$，截断积分单调趋于完整积分；完整积分在每个正点有限，再次使用前面的闭性即得结论。
+**习题 76.1 解。** 若 $F_n(t)\to F(t)<\infty$ 对每个 $t>0$ 成立，且 $F_n$ 完全 Bernstein，则由第73章，$F_n(t)/t$ 属于 Stieltjes 类。第74章的点态闭性给其有限极限 $F(t)/t$ 仍为 Stieltjes，故 $F$ 完全 Bernstein。对参数正积分，先取 $[1/n,n]$ 上的截断积分，按有限网格分割，令每个单元的代表点为 $s_j$，构造有限和 $\sum_j\nu(I_j)K_{s_j}(t)$。每项系数非负，由非负线性组合闭性知此有限和属于该类。对每个固定 $t$，在紧区间上函数 $K_s(t)$ 随 $s$ 一致连续，且测度总质量有限，故随着网格细化，有限和趋于截断积分。由点态闭性，截断积分也属于该类。最后让 $n\to\infty$，因 $K_s(t)\ge0$，截断积分单调趋于完整积分；完整积分在每个正点有限，再次使用前面的闭性即得结论。
 
 </div>
 
 <div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
 
-若 $F,G$ 非零且完全 Bernstein，则 $G$ 在正轴严格正。对每个 $s>0$，$1/G$ 是 Stieltjes 函数，故 $1+s/G$ 仍为非零 Stieltjes 函数。再次用倒数对偶，$G/(G+s)$ 是完全 Bernstein 函数。写 $F$ 的积分表示为 $F(u)=a+bu+\int u/(u+s)d\rho(s)$，代入 $u=G(t)$ 后
+**习题 76.2 解。** 若 $F,G$ 非零且完全 Bernstein，则 $G$ 在正轴严格正。对每个 $s>0$，$1/G$ 是 Stieltjes 函数，故 $1+s/G$ 仍为非零 Stieltjes 函数。再次用倒数对偶，$G/(G+s)$ 是完全 Bernstein 函数。写 $F$ 的积分表示为 $F(u)=a+bu+\int u/(u+s)d\rho(s)$，代入 $u=G(t)$ 后
 
 $$
 F(G(t))=a+bG(t)+\int\frac{G(t)}{G(t)+s}\,d\rho(s).
@@ -4320,13 +4320,13 @@ $$
 
 <div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
 
-对 $0<\alpha<1$，第73章的正积分表示说明 $u\mapsto u^\alpha$ 属于完全 Bernstein 类。故若非零 $F$ 属于该类，由习题 76.2 可知 $F^\alpha$ 仍为完全 Bernstein；对恒零 $F$ 取正幂仍为零。$\alpha=1$ 是原函数。若 $f$ 非零且为 Stieltjes，则 $1/f$ 完全 Bernstein，故 $(1/f)^\alpha$ 完全 Bernstein 且非零，再取倒数即得 $f^\alpha$ 是 Stieltjes。恒零情形直接成立。对于 $p>1$，取完全 Bernstein 函数 $F(t)=t$，则 $F^p=t^p$ 的二阶导数为 $p(p-1)t^{p-2}>0$，不满足 Bernstein 函数的凹性，故任意正指数的幂运算闭性不成立。Stieltjes 类亦可用倒数对偶给出反例：$f=1/t$ 的 $p$ 次幂若仍为非零 Stieltjes，则其倒数 $t^p$ 必完全 Bernstein，已知矛盾。
+**习题 76.3 解。** 对 $0<\alpha<1$，第73章的正积分表示说明 $u\mapsto u^\alpha$ 属于完全 Bernstein 类。故若非零 $F$ 属于该类，由习题 76.2 可知 $F^\alpha$ 仍为完全 Bernstein；对恒零 $F$ 取正幂仍为零。$\alpha=1$ 是原函数。若 $f$ 非零且为 Stieltjes，则 $1/f$ 完全 Bernstein，故 $(1/f)^\alpha$ 完全 Bernstein 且非零，再取倒数即得 $f^\alpha$ 是 Stieltjes。恒零情形直接成立。对于 $p>1$，取完全 Bernstein 函数 $F(t)=t$，则 $F^p=t^p$ 的二阶导数为 $p(p-1)t^{p-2}>0$，不满足 Bernstein 函数的凹性，故任意正指数的幂运算闭性不成立。Stieltjes 类亦可用倒数对偶给出反例：$f=1/t$ 的 $p$ 次幂若仍为非零 Stieltjes，则其倒数 $t^p$ 必完全 Bernstein，已知矛盾。
 
 </div>
 
 <div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
 
-令 $0<\theta<1$，$C_\theta=\int_0^\infty u^{\theta-1}/(1+u)\,du\in(0,\infty)$。对于每个固定正 $t$，$F(t),G(t)>0$，取 $u=sF(t)/G(t)$，有
+**习题 76.4 解。** 令 $0<\theta<1$，$C_\theta=\int_0^\infty u^{\theta-1}/(1+u)\,du\in(0,\infty)$。对于每个固定正 $t$，$F(t),G(t)>0$，取 $u=sF(t)/G(t)$，有
 
 $$
 \int_0^\infty s^{\theta-1}(F^{-1}+sG^{-1})^{-1}ds
@@ -4340,7 +4340,7 @@ $$
 
 <div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
 
-若正数 $u=v$，显然 $\int_0^1u^{1-\theta}v^\theta d\theta=u$；若 $u\ne v$，直接积分
+**习题 76.5 解。** 若正数 $u=v$，显然 $\int_0^1u^{1-\theta}v^\theta d\theta=u$；若 $u\ne v$，直接积分
 
 $$
 \int_0^1u^{1-\theta}v^\theta d\theta
@@ -4362,7 +4362,7 @@ $$
 
 <div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
 
-对非空紧集 $K\subset\Omega$，记 $R=\max_{z\in K}|z|$。若 $s>2R+1$，则 $|z+s|\ge s-R>s/2$，故 $|z/(z+s)|\le2R/s\le4R/(1+s)$。对 $0\le s\le2R+1$，$|z+s|$ 在紧乘积上连续且不为零，有严格正下界，因此 $|z/(z+s)|(1+s)$ 在该乘积上有有限上界。联合两部分得 $|z/(z+s)|\le C_K/(1+s)$。该主控关于 $\rho$ 可积，故积分在 $\Omega$ 连续。任意紧含于 $\Omega$ 的三角形围道上，使用该主控交换 $\rho$ 积分与围道积分；每个固定 $s$ 的核解析，内层围道积分为零，Morera 定理给整体解析。对 $z=x+iy,y>0$，
+**习题 77.1 解。** 对非空紧集 $K\subset\Omega$，记 $R=\max_{z\in K}|z|$。若 $s>2R+1$，则 $|z+s|\ge s-R>s/2$，故 $|z/(z+s)|\le2R/s\le4R/(1+s)$。对 $0\le s\le2R+1$，$|z+s|$ 在紧乘积上连续且不为零，有严格正下界，因此 $|z/(z+s)|(1+s)$ 在该乘积上有有限上界。联合两部分得 $|z/(z+s)|\le C_K/(1+s)$。该主控关于 $\rho$ 可积，故积分在 $\Omega$ 连续。任意紧含于 $\Omega$ 的三角形围道上，使用该主控交换 $\rho$ 积分与围道积分；每个固定 $s$ 的核解析，内层围道积分为零，Morera 定理给整体解析。对 $z=x+iy,y>0$，
 
 $$
 \operatorname{Im}\frac{z}{z+s}
@@ -4375,7 +4375,7 @@ $$
 
 <div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
 
-由 Cayley 变换 $w=(z-i)/(z+i)$，$p(w)=-iF(z)$ 在圆盘解析且其实部非负。圆盘 Herglotz 定理给 $p(w)=i\gamma+\int(\zeta+w)/(\zeta-w)d\sigma(\zeta)$。乘 $i$ 后常数为 $A=-\gamma$。当 $\zeta=1$，$i(1+w)/(1-w)=z$，故该点原子产生 $bz$，$b=\sigma(\{1\})\ge0$。其余圆周点写 $\zeta=(u-i)/(u+i)$，直接通分，
+**习题 77.2 解。** 由 Cayley 变换 $w=(z-i)/(z+i)$，$p(w)=-iF(z)$ 在圆盘解析且其实部非负。圆盘 Herglotz 定理给 $p(w)=i\gamma+\int(\zeta+w)/(\zeta-w)d\sigma(\zeta)$。乘 $i$ 后常数为 $A=-\gamma$。当 $\zeta=1$，$i(1+w)/(1-w)=z$，故该点原子产生 $bz$，$b=\sigma(\{1\})\ge0$。其余圆周点写 $\zeta=(u-i)/(u+i)$，直接通分，
 
 $$
 i\frac{\zeta+w}{\zeta-w}
@@ -4388,7 +4388,7 @@ $$
 
 <div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
 
-取 $0<c<d$。$F$ 在正区间的邻域解析且区间上的值实，故连续性和紧邻域上的一致连续性说明 $\sup_{x\in[c,d]}|\operatorname{Im}F(x+iy)|\to0$。所以对 $x$ 积分的极限为零。由习题 77.2 的虚部公式，所有项非负，应用 Tonelli 定理并仅保留 $u\in(c,d)$ 的积分，
+**习题 77.3 解。** 取 $0<c<d$。$F$ 在正区间的邻域解析且区间上的值实，故连续性和紧邻域上的一致连续性说明 $\sup_{x\in[c,d]}|\operatorname{Im}F(x+iy)|\to0$。所以对 $x$ 积分的极限为零。由习题 77.2 的虚部公式，所有项非负，应用 Tonelli 定理并仅保留 $u\in(c,d)$ 的积分，
 
 $$
 \int_c^d\operatorname{Im}F(x+iy)dx\ge
@@ -4401,7 +4401,7 @@ $$
 
 <div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
 
-由测度的非正支撑条件，令 $s=-u$，得 $F(z)=A+bz+\int(sz-1)/(s+z)d\widetilde\tau(s)$。在固定正点 $t$ 附近，取 $|z-t|<t/2$，有核的绝对值不超过 $((3t/2)s+1)/(s+t/2)$，故在 $s\ge0$ 上一致有界，$\widetilde\tau$ 有限，故实轴上该式也成立。对 $0<t<1$，利用 $(st-1)/(s+t)=s-(1+s^2)/(s+t)$ 作核的差分，而不单独积分其中的 $s$，得到
+**习题 77.4 解。** 由测度的非正支撑条件，令 $s=-u$，得 $F(z)=A+bz+\int(sz-1)/(s+z)d\widetilde\tau(s)$。在固定正点 $t$ 附近，取 $|z-t|<t/2$，有核的绝对值不超过 $((3t/2)s+1)/(s+t/2)$，故在 $s\ge0$ 上一致有界，$\widetilde\tau$ 有限，故实轴上该式也成立。对 $0<t<1$，利用 $(st-1)/(s+t)=s-(1+s^2)/(s+t)$ 作核的差分，而不单独积分其中的 $s$，得到
 
 $$
 F(1)-F(t)-b(1-t)=
@@ -4420,7 +4420,7 @@ $$
 
 <div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
 
-设 $f$ 在割平面解析，在正轴取非负实值，在上半平面虚部非正。非负常数已是 Stieltjes 函数，故可设 $f$ 非常数。调和函数 $\operatorname{Im}f\le0$ 若在上半平面某点达到零，强极大值性质迫使其恒零；由开映射定理，原解析函数就恒为实值常数，矛盾。因此上半平面虚部严格负，不会有零点。在正轴 $f(t)$ 实，由恒等定理 $f(\bar z)=\overline{f(z)}$，下半平面虚部严格正，也无零点。由于 $f'(t)$ 为实数，
+**习题 77.5 解。** 设 $f$ 在割平面解析，在正轴取非负实值，在上半平面虚部非正。非负常数已是 Stieltjes 函数，故可设 $f$ 非常数。调和函数 $\operatorname{Im}f\le0$ 若在上半平面某点达到零，强极大值性质迫使其恒零；由开映射定理，原解析函数就恒为实值常数，矛盾。因此上半平面虚部严格负，不会有零点。在正轴 $f(t)$ 实，由恒等定理 $f(\bar z)=\overline{f(z)}$，下半平面虚部严格正，也无零点。由于 $f'(t)$ 为实数，
 
 $$
 f'(t)=\lim_{y\downarrow0}\frac{\operatorname{Im}f(t+iy)}{y}\le0.
@@ -4434,13 +4434,13 @@ $$
 
 <div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
 
-非零完全 Bernstein 函数的正积分表示在每个正点严格为正。由第77章 Pick 刻画，$F$ 在割平面解析且上半平面虚部非负。若 $F$ 非恒定，非负虚部在上半平面内不能达到零，否则由调和强极小值性质与开映射定理，$F$ 为实常数，矛盾。又由于正轴上实值，函数 $z\mapsto\overline{F(\bar z)}$ 和 $F$ 在正轴重合且均解析，由恒等定理处处相等，故下半平面虚部严格负。正轴取正值，于是 $F(\Omega)\subset\Omega$。若函数为非零非负常数，结论也显然成立。因此 $H=\log F$ 的主值分支在割平面解析，虚部在上半平面为 $F$ 的主值辐角，满足 $0\le\operatorname{Im}H<\pi$，并且在正轴取实值。
+**习题 78.1 解。** 非零完全 Bernstein 函数的正积分表示在每个正点严格为正。由第77章 Pick 刻画，$F$ 在割平面解析且上半平面虚部非负。若 $F$ 非恒定，非负虚部在上半平面内不能达到零，否则由调和强极小值性质与开映射定理，$F$ 为实常数，矛盾。又由于正轴上实值，函数 $z\mapsto\overline{F(\bar z)}$ 和 $F$ 在正轴重合且均解析，由恒等定理处处相等，故下半平面虚部严格负。正轴取正值，于是 $F(\Omega)\subset\Omega$。若函数为非零非负常数，结论也显然成立。因此 $H=\log F$ 的主值分支在割平面解析，虚部在上半平面为 $F$ 的主值辐角，满足 $0\le\operatorname{Im}H<\pi$，并且在正轴取实值。
 
 </div>
 
 <div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
 
-由上半平面 Herglotz 表示的虚部公式，
+**习题 78.2 解。** 由上半平面 Herglotz 表示的虚部公式，
 
 $$
 0\le by+\int\frac{y(1+u^2)}{(u-x)^2+y^2}d\tau(u)
@@ -4460,7 +4460,7 @@ $$
 
 <div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
 
-$H=\log F$ 在正实轴上取实值且局部解析。对任意正紧区间，虚部从上半平面趋零且一致。按第77章对 Herglotz 虚部积分并用 Fatou 可得该区间内部的 $\tau$ 质量为零，取可数覆盖知 $\tau((0,\infty))=0$。第二题给 $d\tau=\eta(u)/(1+u^2)du$，由于 $\tau$ 已绝对连续且在正半轴零质量，故无原点原子，可用 $s=-u>0$ 表示，并记 $\xi(s)=\eta(-s)$，有
+**习题 78.3 解。** $H=\log F$ 在正实轴上取实值且局部解析。对任意正紧区间，虚部从上半平面趋零且一致。按第77章对 Herglotz 虚部积分并用 Fatou 可得该区间内部的 $\tau$ 质量为零，取可数覆盖知 $\tau((0,\infty))=0$。第二题给 $d\tau=\eta(u)/(1+u^2)du$，由于 $\tau$ 已绝对连续且在正半轴零质量，故无原点原子，可用 $s=-u>0$ 表示，并记 $\xi(s)=\eta(-s)$，有
 
 $$
 H(z)=A+\int_0^\infty \frac{sz-1}{(s+z)(1+s^2)}\xi(s)ds.
@@ -4480,7 +4480,7 @@ $$
 
 <div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
 
-取正数 $c$ 与密度 $0\le\xi\le1$，定义
+**习题 78.4 解。** 取正数 $c$ 与密度 $0\le\xi\le1$，定义
 
 $$
 J(z)=\log c+\int_0^\infty[1/(s+1)-1/(s+z)]\xi(s)ds,\qquad F(z)=e^{J(z)}.
@@ -4501,7 +4501,7 @@ $$
 
 <div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
 
-在正实点 $t>0$，
+**习题 78.5 解。** 在正实点 $t>0$，
 
 $$
 \int_0^\infty\left(\frac1{s+1}-\frac1{s+t}\right)ds
