@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 432" role="img" aria-labelledby="title desc">
+<title id="title">Bernstein 椭圆、实区间与区间外极点</title>
+<desc id="desc">同一等比例复平面，实区间端点为−1和1。参数3/2的椭圆长半轴13/12，短半轴5/12；参数2的椭圆长半轴5/4，短半轴3/4，并在实轴右端接触极点5/4。可采用的参数严格小于2。参数3/2的闭椭圆到极点的最短距离为1/6，所以有理函数在边界上的最大模为6。</desc>
+<rect x="1" y="1" width="766" height="430" rx="10" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" fill="#25394b" font-size="14">
+<text x="384" y="28" text-anchor="middle" font-size="19" font-weight="600">解析域：闭椭圆不能包含极点</text>
+<path d="M83 188H704 M384 42V338" stroke="#8b9aa8" stroke-width="1.2"/>
+<text x="711" y="192">Re z</text><text x="395" y="49">Im z</text>
+<ellipse cx="384" cy="188" rx="235" ry="141" stroke="#aa6540" fill="none" stroke-width="2" stroke-dasharray="7 5"/>
+<ellipse cx="384" cy="188" rx="203.666667" ry="78.333333" stroke="#267b83" fill="#eaf4f4" fill-opacity=".8" stroke-width="2.4"/>
+<path d="M196 188H572" stroke="#4b688c" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="196" cy="188" r="4.5" fill="#4b688c"/><circle cx="572" cy="188" r="4.5" fill="#4b688c"/>
+<text x="196" y="213" text-anchor="middle">−1</text><text x="567" y="213" text-anchor="middle">1</text>
+<text x="391" y="208">0</text>
+<circle cx="587.666667" cy="188" r="4" fill="#267b83"/><circle cx="619" cy="188" r="6.5" fill="#aa6540"/>
+<path d="M587.666667 180V160H619V180" stroke="#54697b" stroke-width="1.3" fill="none"/>
+<text x="603.333333" y="150" text-anchor="middle">1/6</text>
+<path d="M587.666667 196L565 241" stroke="#267b83" fill="none"/>
+<text x="556" y="258" text-anchor="middle" fill="#267b83">13/12</text>
+<path d="M619 196L650 231" stroke="#aa6540" fill="none"/>
+<text x="657" y="249" text-anchor="middle" fill="#aa6540">极点 5/4</text>
+<text x="225" y="97" fill="#aa6540">ρ = 2（不可取）</text>
+<text x="255" y="146" fill="#267b83">ρ = 3/2</text>
+<rect x="69" y="351" width="630" height="64" rx="5" fill="#edf4f6"/>
+<text x="384" y="376" text-anchor="middle">两椭圆的焦点均为 ±1，允许参数为 1 &lt; ρ &lt; 2。</text>
+<text x="384" y="397" text-anchor="middle">ρ=3/2 时到极点距离至少 1/6，边界最大模 M=6。</text>
+</g></svg>
