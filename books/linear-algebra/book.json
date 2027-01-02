@@ -746,32 +746,32 @@
     {
       "id": "symmetric-tensor-rank-and-waring-decompositions",
       "file": "145_symmetric_tensor_rank_and_waring_decompositions.md",
-      "title": "第一百四十五章　对称张量秩与齐次多项式的幂分解"
+      "title": "第一百四十五章　对称张量秩与 Waring 幂分解"
     },
     {
       "id": "border-rank-and-nonclosed-tensor-approximation",
       "file": "146_border_rank_and_nonclosed_tensor_approximation.md",
-      "title": "第一百四十六章　边界秩与张量低秩逼近的不闭性"
+      "title": "第一百四十六章　边界秩与张量秩约束集合的非闭性"
     },
     {
       "id": "hodge-star-and-oriented-volume",
       "file": "147_hodge_star_and_oriented_volume.md",
-      "title": "第一百四十七章　Hodge 星算子与有向体积"
+      "title": "第一百四十七章　实外幂空间的 Hodge 星算子与有向体积"
     },
     {
       "id": "exterior-duality-and-complementary-minors",
       "file": "148_exterior_duality_and_complementary_minors.md",
-      "title": "第一百四十八章　外幂对偶与互补子式"
+      "title": "第一百四十八章　外幂对偶与 Jacobi 互补子式恒等式"
     },
     {
       "id": "decomposable-exterior-vectors-and-annihilators",
       "file": "149_decomposable_exterior_vectors_and_annihilators.md",
-      "title": "第一百四十九章　可分解外向量与楔积零化子"
+      "title": "第一百四十九章　外向量的可分解性与楔积零化子"
     },
     {
       "id": "plucker-coordinates-and-grassmann-charts",
       "file": "150_plucker_coordinates_and_grassmann_charts.md",
-      "title": "第一百五十章　Plücker 坐标与子空间的图坐标"
+      "title": "第一百五十章　Plücker 坐标与 Grassmann 图坐标"
     },
     {
       "id": "plucker-angles-and-subspace-distances",

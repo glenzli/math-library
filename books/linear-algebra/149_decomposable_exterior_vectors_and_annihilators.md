@@ -1,8 +1,8 @@
-# 第一百四十九章　可分解外向量与楔积零化子
+# 第一百四十九章　外向量的可分解性与楔积零化子
 
 一个非零纯外积 $v_1\wedge\cdots\wedge v_k$ 唯一确定其因子张成的 $k$ 维子空间。但外幂空间的非零元素未必可写成单个纯外积。例如在四维空间中两个独立平面的有向面积外向量之和一般不可分解。本章先从给定外向量的楔积零化子出发，建立一般次数下的可分解判据。再对二向量给出平方外积判据以及对应的坐标恒等式。
 
-## 149.1 非零纯外积决定子空间
+## 149.1 非零纯外积及其楔积零化子
 
 设 $V$ 为有限维实或复向量空间，$\dim V=n$，$1\le k\le n$。称非零 $\omega\in\bigwedge^kV$ 可分解，若存在 $v_1,\ldots,v_k\in V$ 使
 $$
@@ -15,7 +15,7 @@ W_\omega=\{v\in V:v\wedge\omega=0\}.
 $$
 因为楔积对 $v$ 线性，$W_\omega$ 是线性子空间。
 
-**命题 149.1。** 若非零 $\omega=v_1\wedge\cdots\wedge v_k$ 可分解，则
+**命题 149.1（纯外积的零化子）。** 若非零 $\omega=v_1\wedge\cdots\wedge v_k$ 可分解，则
 $$
 W_\omega=\operatorname{span}(v_1,\ldots,v_k).
 \tag{149.2}
@@ -29,9 +29,9 @@ $$
 
 因此虽然可分解外向量的因子分解并不唯一，但因子所张成的子空间由 $\omega$ 唯一确定。将 $\omega$ 乘以非零标量不改变 $W_\omega$，这一性质用于下一章的子空间齐次坐标。
 
-## 149.2 一般次数的可分解判据
+## 149.2 楔积零化子维数判据
 
-**定理 149.2。** 对任意非零 $\omega\in\bigwedge^k V$，$1\le k\le n$，有 $\dim W_\omega\le k$，而且
+**定理 149.2（一般外向量的可分解性）。** 对任意非零 $\omega\in\bigwedge^k V$，$1\le k\le n$，有 $\dim W_\omega\le k$，而且
 $$
 \omega\text{ 可分解}
 \quad\Longleftrightarrow\quad
@@ -64,7 +64,7 @@ f_{2r-1}\wedge f_{2r},
 $$
 其中 $2r=\operatorname{rank}B_\omega$。标准形中各非零二维块的系数均可规范为一，是因为相关数域为实数或复数，而交替型的非零二维块均可通过适当缩放获得上式。
 
-**定理 149.3。** 对任意非零二向量 $\omega\in\bigwedge^2V$，以下条件等价：
+**定理 149.3（二向量可分解性的等价判据）。** 对任意非零二向量 $\omega\in\bigwedge^2V$，以下条件等价：
 1. $\omega$ 可分解；
 2. $\operatorname{rank}B_\omega=2$；
 3. $\omega\wedge\omega=0$。
@@ -81,7 +81,7 @@ $$
 
 平方外积条件适用于二向量，不应直接用作任意次数下的可分解判据：例如对于奇数次数 $k$，总有 $\omega\wedge\omega=(-1)^{k^2}\omega\wedge\omega=-\omega\wedge\omega$，所以无论是否可分解，平方外积都为零。一般次数应使用定理149.2等一般可分解性判据。
 
-## 149.4 二向量的坐标判据
+## 149.4 二向量的 Plücker 二次关系
 
 取基 $e_1,\ldots,e_n$，写 $\omega=\sum_{i<j}p_{ij}e_i\wedge e_j$。对任意四个递增指标 $i<j<h<\ell$，展开平方外积得到 $e_i\wedge e_j\wedge e_h\wedge e_\ell$ 的坐标为
 $$
