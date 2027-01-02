@@ -5430,7 +5430,7 @@ $$
 
 <div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
 
-定义 $d\mathbb P_t=e^{-tX}d\mathbb P/L(t)$，其中 $L(t)=e^{-\psi(t)}>0$。任取 $t_0>0$，当 $t$ 位于小邻域 $[t_0/2,3t_0/2]$ 时，$X^me^{-tX}$ 可由有界函数 $X^me^{-t_0X/2}$ 控制。因此 $L'(t)=-\mathbb E[Xe^{-tX}]$、$L''(t)=\mathbb E[X^2e^{-tX}]$ 成立，即使原分布的均值或二阶矩为无穷。于是
+**习题 91.1 解。** 定义 $d\mathbb P_t=e^{-tX}d\mathbb P/L(t)$，其中 $L(t)=e^{-\psi(t)}>0$。任取 $t_0>0$，当 $t$ 位于小邻域 $[t_0/2,3t_0/2]$ 时，$X^me^{-tX}$ 可由有界函数 $X^me^{-t_0X/2}$ 控制。因此 $L'(t)=-\mathbb E[Xe^{-tX}]$、$L''(t)=\mathbb E[X^2e^{-tX}]$ 成立，即使原分布的均值或二阶矩为无穷。于是
 
 $$
 m_t=-L'(t)/L(t)=\psi'(t),\qquad
@@ -5443,7 +5443,7 @@ $$
 
 <div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
 
-对于 $\psi(t)=t^\alpha$，$0<\alpha<1$，
+**习题 91.2 解。** 对于 $\psi(t)=t^\alpha$，$0<\alpha<1$，
 
 $$
 m_t=\alpha t^{\alpha-1},\quad v_t=\alpha(1-\alpha)t^{\alpha-2},
@@ -5456,7 +5456,7 @@ $$
 
 <div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
 
-由第91.2节，$\psi'$ 严格递减、最终为正、趋于零且具有正则变化指数 $\alpha-1<0$。固定 $c>0$；$x$ 充分小时两个逆值 $t_x,t_{cx}$ 均存在且趋于无穷。令 $b=c^{-1/(1-\alpha)}$，取任意 $0<b_-<b<b_+$。由 $b_\pm^{\alpha-1}$ 的严格大小关系及 $\psi'(t_x)=x$，
+**习题 91.3 解。** 由第91.2节，$\psi'$ 严格递减、最终为正、趋于零且具有正则变化指数 $\alpha-1<0$。固定 $c>0$；$x$ 充分小时两个逆值 $t_x,t_{cx}$ 均存在且趋于无穷。令 $b=c^{-1/(1-\alpha)}$，取任意 $0<b_-<b<b_+$。由 $b_\pm^{\alpha-1}$ 的严格大小关系及 $\psi'(t_x)=x$，
 
 $$
 \frac{\psi'(b_-t_x)}x\to b_-^{\alpha-1}>c,\qquad
@@ -5476,7 +5476,7 @@ $$
 
 <div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
 
-取 $0<\epsilon<1/2$、$\delta=\epsilon/2$、$u=t_{(1-\epsilon)x}$。则
+**习题 91.4 解。** 取 $0<\epsilon<1/2$、$\delta=\epsilon/2$、$u=t_{(1-\epsilon)x}$。则
 
 $$
 (1+\delta)m_u=(1+\epsilon/2)(1-\epsilon)x=(1-\epsilon/2-\epsilon^2/2)x<x.
@@ -5495,7 +5495,7 @@ $$
 
 <div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
 
-这里 $\alpha=2/3$，$\psi(t)\sim3t^{2/3}$，$\psi'(t)=2t^{-1/3}+\tfrac13 t^{-2/3}\sim2t^{-1/3}$。由 $\psi'(t_x)=x$ 得 $t_x\sim(2/x)^3=8x^{-3}$，所以 $\psi(t_x)\sim3(8x^{-3})^{2/3}=12x^{-2}$。由指数 Tauber 公式，
+**习题 91.5 解。** 这里 $\alpha=2/3$，$\psi(t)\sim3t^{2/3}$，$\psi'(t)=2t^{-1/3}+\tfrac13 t^{-2/3}\sim2t^{-1/3}$。由 $\psi'(t_x)=x$ 得 $t_x\sim(2/x)^3=8x^{-3}$，所以 $\psi(t_x)\sim3(8x^{-3})^{2/3}=12x^{-2}$。由指数 Tauber 公式，
 
 $$
 -\log\mathbb P(X\le x)\sim(1-2/3)12x^{-2}=4x^{-2}.
@@ -5509,7 +5509,7 @@ $$
 
 <div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
 
-主值平方根的实部非负。写 $\sqrt{1-iv}=A+iB$，则 $A^2-B^2=1$，$A^2+B^2=\sqrt{1+v^2}$，故
+**习题 92.1 解。** 主值平方根的实部非负。写 $\sqrt{1-iv}=A+iB$，则 $A^2-B^2=1$，$A^2+B^2=\sqrt{1+v^2}$，故
 
 $$
 H(v)=\sqrt{\frac{\sqrt{1+v^2}+1}2}-1.
@@ -5520,7 +5520,7 @@ $$
 </div>
 <div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
 
-令 $A=\alpha(1-\alpha)$、$v=u/(\sqrt A\,t^{\alpha/2})$。三阶展开为
+**习题 92.2 解。** 令 $A=\alpha(1-\alpha)$、$v=u/(\sqrt A\,t^{\alpha/2})$。三阶展开为
 
 $$
 (1-iv)^\alpha=1-i\alpha v+\frac{Av^2}{2}
@@ -5540,7 +5540,7 @@ $$
 </div>
 <div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
 
-第92.2节的一致上界与 Gaussian 特征函数都在乘任意固定幂 $|u|^k$ 后可积，因此 Fourier 反演可在积分号下逐阶求导。对任意 $y$，
+**习题 92.3 解。** 第92.2节的一致上界与 Gaussian 特征函数都在乘任意固定幂 $|u|^k$ 后可积，因此 Fourier 反演可在积分号下逐阶求导。对任意 $y$，
 
 $$
 p_t^{(k)}(y)-\varphi^{(k)}(y)=\frac1{2\pi}
@@ -5552,7 +5552,7 @@ $$
 </div>
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
 
-此时 $t_x=(3x)^{-3/2}$，$I=(2/3)(3x)^{-1/2}$，$\sigma_t=\sqrt2\,t^{-5/6}/3$。代入第92.4节的公式：
+**习题 92.4 解。** 此时 $t_x=(3x)^{-3/2}$，$I=(2/3)(3x)^{-1/2}$，$\sigma_t=\sqrt2\,t^{-5/6}/3$。代入第92.4节的公式：
 
 $$
 f_{1/3}(x)\sim\frac3{2\sqrt\pi}(3x)^{-5/4}
@@ -5566,7 +5566,7 @@ $$
 </div>
 <div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
 
-$X$ 与 $16X_1$ 同分布，所以
+**习题 92.5 解。** $X$ 与 $16X_1$ 同分布，所以
 
 $$
 f(x)=\frac1{16}\frac{e^{-1/(4(x/16))}}{2\sqrt\pi(x/16)^{3/2}}
@@ -5581,7 +5581,7 @@ $$
 
 <div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
 
-鞍点仍为 $t_x=(3x)^{-3/2}$。第93.1节给
+**习题 93.1 解。** 鞍点仍为 $t_x=(3x)^{-3/2}$。第93.1节给
 
 $$
 F(x)\sim\frac3{2\sqrt\pi}(3x)^{1/4}
@@ -5593,7 +5593,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
 
-令 $A_t(w)=\int_{-\infty}^w e^z p_t(z/(t\sigma_t))\,dz$。由于 $t\sigma_t\to\infty$，在每个固定 $z$ 有 $p_t(z/(t\sigma_t))\to\varphi(0)$，并有统一有界性。对 $|w|\le M$，
+**习题 93.2 解。** 令 $A_t(w)=\int_{-\infty}^w e^z p_t(z/(t\sigma_t))\,dz$。由于 $t\sigma_t\to\infty$，在每个固定 $z$ 有 $p_t(z/(t\sigma_t))\to\varphi(0)$，并有统一有界性。对 $|w|\le M$，
 
 $$
 |A_t(w)-\varphi(0)e^w|
@@ -5606,7 +5606,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
 
-在条件概率下设 $V_x=t_x(x-X)$。其前3阶原点矩分别趋于 $1,2,6$，故方差趋于 $2-1=1$，第三中心矩趋于 $6-3\cdot2\cdot1+2\cdot1^3=2$。还原尺度，得到
+**习题 93.3 解。** 在条件概率下设 $V_x=t_x(x-X)$。其前3阶原点矩分别趋于 $1,2,6$，故方差趋于 $2-1=1$，第三中心矩趋于 $6-3\cdot2\cdot1+2\cdot1^3=2$。还原尺度，得到
 
 $$
 \mathbb E[x-X\mid X\le x]\sim t_x^{-1},\quad
@@ -5618,7 +5618,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
 
-对 $b>0$，设 $J(b)=\int_b^\infty e^{-z^2}dz$，$T(b)=e^{-b^2}/(2b)$。分部积分得到 $J=T-R$，其中 $0\le R\le J/(2b^2)$。整理有
+**习题 93.4 解。** 对 $b>0$，设 $J(b)=\int_b^\infty e^{-z^2}dz$，$T(b)=e^{-b^2}/(2b)$。分部积分得到 $J=T-R$，其中 $0\le R\le J/(2b^2)$。整理有
 
 $$
 \frac{T(b)}{1+1/(2b^2)}\le J(b)\le T(b).
@@ -5636,7 +5636,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
 
-令 $y=x/a^{1/\alpha}$，标准鞍点 $t_1=(\alpha/y)^{1/(1-\alpha)}$。比例鞍点 $t_a=(a\alpha/x)^{1/(1-\alpha)}$，则
+**习题 93.5 解。** 令 $y=x/a^{1/\alpha}$，标准鞍点 $t_1=(\alpha/y)^{1/(1-\alpha)}$。比例鞍点 $t_a=(a\alpha/x)^{1/(1-\alpha)}$，则
 
 $$
 \frac{t_1}{t_a}=a^{(1/\alpha-1)/(1-\alpha)}=a^{1/\alpha}.
@@ -5650,7 +5650,7 @@ $$
 
 <div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
 
-以 $v=u\varepsilon/\sqrt A$，由 $\alpha(\alpha-1)=-A$，$\alpha(\alpha-1)(\alpha-2)=A(2-\alpha)$，以及四项下降乘积为 $-A(2-\alpha)(3-\alpha)$，有
+**习题 94.1 解。** 以 $v=u\varepsilon/\sqrt A$，由 $\alpha(\alpha-1)=-A$，$\alpha(\alpha-1)(\alpha-2)=A(2-\alpha)$，以及四项下降乘积为 $-A(2-\alpha)(3-\alpha)$，有
 
 $$
 (1-iv)^\alpha=1-i\alpha v+\tfrac A2v^2
@@ -5662,7 +5662,7 @@ $$
 </div>
 <div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
 
-设 $z=a_1+a_2+R$，其中 $|a_1|\le C\varepsilon|u|^3$、$|a_2|\le C\varepsilon^2|u|^4$、$|R|\le C\varepsilon^3|u|^5$。近频率范围 $|u|\le\varepsilon^{-1/10}$ 确保 $|z|\le1$ 对充分小的 $\varepsilon$ 成立。于是
+**习题 94.2 解。** 设 $z=a_1+a_2+R$，其中 $|a_1|\le C\varepsilon|u|^3$、$|a_2|\le C\varepsilon^2|u|^4$、$|R|\le C\varepsilon^3|u|^5$。近频率范围 $|u|\le\varepsilon^{-1/10}$ 确保 $|z|\le1$ 对充分小的 $\varepsilon$ 成立。于是
 
 $$
 |e^z-1-a_1-a_2-a_1^2/2|
@@ -5674,7 +5674,7 @@ $$
 </div>
 <div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
 
-当 $|u|>R_\varepsilon=\varepsilon^{-1/10}\ge1$，控制函数化为 $e^{-c|u|^\alpha}$。对给定 $k$，
+**习题 94.3 解。** 当 $|u|>R_\varepsilon=\varepsilon^{-1/10}\ge1$，控制函数化为 $e^{-c|u|^\alpha}$。对给定 $k$，
 
 $$
 \int_{|u|>R_\varepsilon}|u|^ke^{-c|u|^\alpha}du
@@ -5687,7 +5687,7 @@ $$
 </div>
 <div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
 
-$\alpha=1/3$ 时 $A=2/9$，所以
+**习题 94.4 解。** $\alpha=1/3$ 时 $A=2/9$，所以
 
 $$
 C_{1/3}=\frac{(5/3)(-1/3)}{24(2/9)}=-5/48.
@@ -5698,7 +5698,7 @@ $\alpha=2/3$ 亦有 $A=2/9$，故 $C_{2/3}=(4/3)(1/3)/(24(2/9))=1/12$。负值�
 </div>
 <div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
 
-$\varphi'(0)=0$，两个偶次多项式修正 $H_4\varphi$ 和 $H_6\varphi$ 均为偶函数，导数在零为零。第一奇阶修正满足 $H_3(0)=0,H_3'(0)=-3$，故
+**习题 94.5 解。** $\varphi'(0)=0$，两个偶次多项式修正 $H_4\varphi$ 和 $H_6\varphi$ 均为偶函数，导数在零为零。第一奇阶修正满足 $H_3(0)=0,H_3'(0)=-3$，故
 
 $$
 \frac d{dy}(bH_3(y)\varphi(y))\big|_{y=0}=-3b\varphi(0).
@@ -5712,7 +5712,7 @@ $$
 
 <div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
 
-将 $y=-v\varepsilon/\sqrt A$ 代入。因为 高斯函数及其多项式乘积的导数全局有界，Taylor 定理给
+**习题 95.1 解。** 将 $y=-v\varepsilon/\sqrt A$ 代入。因为 高斯函数及其多项式乘积的导数全局有界，Taylor 定理给
 
 $$
 \varphi(y)/\varphi(0)=1-y^2/2+O(|y|^3),\quad
@@ -5724,12 +5724,12 @@ $$
 </div>
 <div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
 
-由习题 94.4 $C_{1/3}=-5/48$。反向风险率的修正系数是 $1/[2(1-1/3)]=3/4$。分布函数修正 $D_{1/3}=C_{1/3}-3/4=-41/48$。因此 分布函数相对于首项的第一个非零修正为 $-(41/48)t_x^{-1/3}$，而反向风险率相对于 $t_x$ 的同阶修正为 $+(3/4)t_x^{-1/3}$。
+**习题 95.2 解。** 由习题 94.4 $C_{1/3}=-5/48$。反向风险率的修正系数是 $1/[2(1-1/3)]=3/4$。分布函数修正 $D_{1/3}=C_{1/3}-3/4=-41/48$。因此 分布函数相对于首项的第一个非零修正为 $-(41/48)t_x^{-1/3}$，而反向风险率相对于 $t_x$ 的同阶修正为 $+(3/4)t_x^{-1/3}$。
 
 </div>
 <div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
 
-令 $J(s)=\int_s^\infty e^{-z^2}dz$，分部积分一次得 $J=e^{-s^2}/(2s)-\frac12\int_s^\infty z^{-2}e^{-z^2}dz$。再对余积分用 $d(e^{-z^2})=-2ze^{-z^2}dz$，得
+**习题 95.3 解。** 令 $J(s)=\int_s^\infty e^{-z^2}dz$，分部积分一次得 $J=e^{-s^2}/(2s)-\frac12\int_s^\infty z^{-2}e^{-z^2}dz$。再对余积分用 $d(e^{-z^2})=-2ze^{-z^2}dz$，得
 
 $$
 J(s)=\frac{e^{-s^2}}{2s}-\frac{e^{-s^2}}{4s^3}
@@ -5747,12 +5747,12 @@ $$
 </div>
 <div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
 
-用 $\int_0^\infty v^j e^{-v}dv=j!$。记 $q=q_\alpha$。归一化修正项的积分为 $q(1-1)-(2-2)/(2A)=0$。乘 $v$ 的积分为 $q(2-1)-(6-2)/(2A)=q-2/A=-(2+\alpha)/(2A)$。乘 $v^2$ 的积分为 $q(6-2)-(24-4)/(2A)=4q-10/A=-2(3+\alpha)/A$。故一阶原点矩 $1-(2+\alpha)\varepsilon^2/(2A)+O(\varepsilon^3)$，二阶原点矩 $2-2(3+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。二阶原点矩减去一阶原点矩的平方，得到方差 $1-(4+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。
+**习题 95.4 解。** 用 $\int_0^\infty v^j e^{-v}dv=j!$。记 $q=q_\alpha$。归一化修正项的积分为 $q(1-1)-(2-2)/(2A)=0$。乘 $v$ 的积分为 $q(2-1)-(6-2)/(2A)=q-2/A=-(2+\alpha)/(2A)$。乘 $v^2$ 的积分为 $q(6-2)-(24-4)/(2A)=4q-10/A=-2(3+\alpha)/A$。故一阶原点矩 $1-(2+\alpha)\varepsilon^2/(2A)+O(\varepsilon^3)$，二阶原点矩 $2-2(3+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。二阶原点矩减去一阶原点矩的平方，得到方差 $1-(4+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。
 
 </div>
 <div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
 
-$x-X=t_x^{-1}V_x$。由第95.4节在原条件 $X\le x$ 下的矩公式取 $r=-1/2$，$\Gamma(r+1)=\sqrt\pi$，修正系数 $-r(r+1+\alpha)/(2A)=(1+2\alpha)/(8A)$，所以
+**习题 95.5 解。** $x-X=t_x^{-1}V_x$。由第95.4节在原条件 $X\le x$ 下的矩公式取 $r=-1/2$，$\Gamma(r+1)=\sqrt\pi$，修正系数 $-r(r+1+\alpha)/(2A)=(1+2\alpha)/(8A)$，所以
 
 $$
 \mathbb E[(x-X)^{-1/2}\mid X\le x]
@@ -5768,14 +5768,14 @@ $$
 
 <div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
 
-在 Bernstein 表示中 $\psi(t)=a+bt+\int(1-e^{-ts})d\nu(s)$，$a,b\ge0$，积分非负。因 $\psi(0+)=0$ 知 $a=0$；而 $\psi(t)/t\ge b$，指数 $\alpha<1$ 的正则变化给 $\psi(t)/t\to0$，故 $b=0$。
+**习题 96.1 解。** 在 Bernstein 表示中 $\psi(t)=a+bt+\int(1-e^{-ts})d\nu(s)$，$a,b\ge0$，积分非负。因 $\psi(0+)=0$ 知 $a=0$；而 $\psi(t)/t\ge b$，指数 $\alpha<1$ 的正则变化给 $\psi(t)/t\to0$，故 $b=0$。
 
 又 $\psi(t)\to\infty$，所以 $\mathbb E e^{-tX}=e^{-\psi(t)}\to0$。当 $X\ge0$ 且 $t\to\infty$，有 $e^{-tX}\downarrow\mathbf 1_{\{X=0\}}$，由有界收敛，$\mathbb P(X=0)=0$。注意此结论并未单独证明存在密度；后者需要 Fourier 可积控制。
 
 </div>
 <div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
 
-由第87章的尾部结果，$N(1/t)\sim\psi(t)/\Gamma(1-\alpha)$，$N$ 在零端以指数 $-\alpha$ 正则变化。因此
+**习题 96.2 解。** 由第87章的尾部结果，$N(1/t)\sim\psi(t)/\Gamma(1-\alpha)$，$N$ 在零端以指数 $-\alpha$ 正则变化。因此
 
 $$
 \frac{\nu((a/t,b/t])}{\psi(t)}
@@ -5789,7 +5789,7 @@ $$
 </div>
 <div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
 
-令 $v=u/\sigma_t$，并取 $t$ 充分大，使第96.2节区间质量界对所有 $w\ge t$ 有效、$H_t\ge1$。当 $|v|\le t$，在 $s\in(1/t,2/t]$ 上，因函数 $(1-\cos a)/a^2$ 在 $[-2,2]$ 连续延拓且有严格正的最小值 $c$，有 $1-\cos(vs)\ge c(v/t)^2$。再用 $e^{-ts}\ge e^{-2}$ 以及区间质量 $\ge c_0\psi(t)$，得到
+**习题 96.3 解。** 令 $v=u/\sigma_t$，并取 $t$ 充分大，使第96.2节区间质量界对所有 $w\ge t$ 有效、$H_t\ge1$。当 $|v|\le t$，在 $s\in(1/t,2/t]$ 上，因函数 $(1-\cos a)/a^2$ 在 $[-2,2]$ 连续延拓且有严格正的最小值 $c$，有 $1-\cos(vs)\ge c(v/t)^2$。再用 $e^{-ts}\ge e^{-2}$ 以及区间质量 $\ge c_0\psi(t)$，得到
 
 $$
 -\log|\chi_t(u)|\ge e^{-2}cc_0\psi(t)(v/t)^2\ge c_1u^2
@@ -5806,7 +5806,7 @@ $$
 </div>
 <div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
 
-第96章给 $t_x x=t_x\psi'(t_x)\sim\alpha\psi(t_x)\to\infty$，故对固定 $\lambda\ge0$，$x-\lambda/t_x>0$ 最终成立。因 $X$ 有连续密度，
+**习题 96.4 解。** 第96章给 $t_x x=t_x\psi'(t_x)\sim\alpha\psi(t_x)\to\infty$，故对固定 $\lambda\ge0$，$x-\lambda/t_x>0$ 最终成立。因 $X$ 有连续密度，
 
 $$
 \frac{F(x-\lambda/t_x)}{F(x)}
@@ -5819,7 +5819,7 @@ $$
 </div>
 <div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
 
-对每个 $0<\gamma<1$，$t^\gamma$ 是 Bernstein 函数（第88章的幂函数的 Lévy 表示），其正倍数及和仍具有 Bernstein 表示。此处 $\psi(0+)=0$，且 $\psi(t)\sim a t^\alpha$，所以具有指数 $\alpha$。鞍点满足
+**习题 96.5 解。** 对每个 $0<\gamma<1$，$t^\gamma$ 是 Bernstein 函数（第88章的幂函数的 Lévy 表示），其正倍数及和仍具有 Bernstein 表示。此处 $\psi(0+)=0$，且 $\psi(t)\sim a t^\alpha$，所以具有指数 $\alpha$。鞍点满足
 
 $$
 x=a\alpha t^{\alpha-1}+b\beta t^{\beta-1},\qquad

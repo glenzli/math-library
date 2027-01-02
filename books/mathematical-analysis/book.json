@@ -476,32 +476,32 @@
     {
       "id": "bernstein-exponential-tauberian-small-deviation-tilt",
       "file": "91_bernstein_exponential_tauberian_small_deviation_tilt.md",
-      "title": "第九十一章 Bernstein 指数的指数 Tauber 小偏差反演"
+      "title": "第九十一章　Bernstein 指数的指数型 Tauber 定理与小值概率"
     },
     {
       "id": "positive-stable-tilted-fourier-local-limit-and-density-asymptotic",
       "file": "92_positive_stable_tilted_fourier_local_limit_and_density_asymptotic.md",
-      "title": "第九十二章 正稳定指数倾斜的局部极限定理与密度鞍点渐近"
+      "title": "第九十二章　正稳定倾斜分布的局部极限定理与密度鞍点渐近"
     },
     {
       "id": "positive-stable-small-deviation-prefactor-and-conditional-overshoot",
       "file": "93_positive_stable_small_deviation_prefactor_and_conditional_overshoot.md",
-      "title": "第九十三章 正稳定小偏差的精确乘子与条件短缺量"
+      "title": "第九十三章　正稳定小值概率的乘法渐近与条件短缺量"
     },
     {
       "id": "positive-stable-tilted-edgeworth-and-saddle-correction",
       "file": "94_positive_stable_tilted_edgeworth_and_saddle_correction.md",
-      "title": "第九十四章 正稳定倾斜分布的 Edgeworth 型展开与鞍点密度修正"
+      "title": "第九十四章　正稳定倾斜密度的 Edgeworth 型展开与鞍点修正"
     },
     {
       "id": "positive-stable-cdf-and-conditional-deficit-corrections",
       "file": "95_positive_stable_cdf_and_conditional_deficit_corrections.md",
-      "title": "第九十五章 正稳定小偏差分布函数与条件短缺量的下一阶修正"
+      "title": "第九十五章　正稳定小值概率与条件短缺量的下一阶修正"
     },
     {
       "id": "bernstein-levy-tilt-fourier-smoothing-exact-saddle",
       "file": "96_bernstein_levy_tilt_fourier_smoothing_exact_saddle.md",
-      "title": "第九十六章 正则变化 Bernstein 倾斜的 Fourier 主控与精确鞍点首项"
+      "title": "第九十六章　正则变化 Bernstein 指数的倾斜局部极限与鞍点渐近"
     },
     {
       "id": "bernstein-saddle-edgeworth-deficit-corrections",
