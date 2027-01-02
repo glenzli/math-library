@@ -466,32 +466,32 @@
     {
       "id": "empirical-w1-directional-limit-against-fixed-target",
       "file": "91_empirical_w1_directional_limit_against_fixed_target.md",
-      "title": "第九十一章 对固定目标的经验 Wasserstein-1 方向极限"
+      "title": "第九十一章　经验 Wasserstein-1 距离对固定目标的方向极限"
     },
     {
       "id": "two-sample-w1-bridge-directional-limits-and-moments",
       "file": "92_two_sample_w1_bridge_directional_limits_and_moments.md",
-      "title": "第九十二章 双样本 Wasserstein-1 的桥方向极限及矩渐近"
+      "title": "第九十二章　双样本 Wasserstein-1 距离的方向极限与矩收敛"
     },
     {
       "id": "empirical-cdf-bootstrap-conditional-l1-bridge",
       "file": "93_empirical_cdf_bootstrap_conditional_l1_bridge.md",
-      "title": "第九十三章 经验分布 Bootstrap 的条件 L¹ 桥极限"
+      "title": "第九十三章　经验分布函数自助法的条件 L¹ 布朗桥极限"
     },
     {
       "id": "wasserstein-directional-bootstrap-failure-and-valid-alternatives",
       "file": "94_wasserstein_directional_bootstrap_failure_and_valid_alternatives.md",
-      "title": "第九十四章 Wasserstein-1 方向 Bootstrap 的失效判据与有效改良"
+      "title": "第九十四章　Wasserstein-1 距离自助法的一致性判据与方向修正"
     },
     {
       "id": "uniform-order-spacing-quantile-process-and-wp-bridge",
       "file": "95_uniform_order_spacing_quantile_process_and_wp_bridge.md",
-      "title": "第九十五章 指数间隔、经验分位过程与平滑总体的 Wasserstein-p 桥极限"
+      "title": "第九十五章　指数间隔、经验分位过程与 Wasserstein-p 距离的桥极限"
     },
     {
       "id": "empirical-wp-fixed-target-twosample-gaussian-delta",
       "file": "96_empirical_wp_fixed_target_twosample_gaussian_delta.md",
-      "title": "第九十六章 固定目标与双样本的 Wasserstein-p 成本高斯极限"
+      "title": "第九十六章　固定目标与双样本 Wasserstein-p 运输成本的高斯极限"
     },
     {
       "id": "bootstrap-quantile-process-uniform-composition",
