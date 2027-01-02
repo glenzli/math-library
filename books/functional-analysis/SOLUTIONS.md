@@ -6384,18 +6384,18 @@ $h=0$ 时原像为零。
 
 <div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
 
-开放映射保证存在 $c>0$，使所有满足 $\|y\|<c$ 的向量均有某个范数小于一的原像。给定 $y\ne0$，令 $u=cy/(2\|y\|)$，则 $\|u\|=c/2<c$，存在 $Tx'=u$ 且 $\|x'\|<1$。取 $x=(2\|y\|/c)x'$，由线性性 $Tx=y$ 且 $\|x\|\le(2/c)\|y\|$，所以可取 $K=2/c$。$y=0$ 时直接取 $x=0$ 即满足全部要求。
+由开映射定理可知存在 $c>0$，使所有满足 $\|y\|<c$ 的向量均有范数小于一的原像。给定 $y\ne0$，令 $u=cy/(2\|y\|)$，则 $\|u\|=c/2<c$，存在 $Tx'=u$ 且 $\|x'\|<1$。取 $x=(2\|y\|/c)x'$，由线性性 $Tx=y$ 且 $\|x\|\le(2/c)\|y\|$，故可取 $K=2/c$。$y=0$ 时直接取 $x=0$ 即满足全部要求。
 
 </div>
 <div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
 
-每个 $w_j(y)=2^{-j}(\theta-\|y-y_j\|)_+$ 都连续，且 $0\le w_j(y)\le2^{-j}\theta$。由于 $\sum_j2^{-j}=1$，Weierstrass 主控给标量级数一致收敛，所以 $W$ 连续。对于每个 $y$，因 $(y_j)$ 稠密，存在 $j$ 使 $\|y-y_j\|<\theta$，该项严格正，故 $W(y)>0$。又
+每个 $w_j(y)=2^{-j}(\theta-\|y-y_j\|)_+$ 都连续，且 $0\le w_j(y)\le2^{-j}\theta$。由于 $\sum_j2^{-j}=1$，由 Weierstrass 判别法知标量级数一致收敛，故 $W$ 连续。对于每个 $y$，因 $(y_j)$ 稠密，存在 $j$ 使 $\|y-y_j\|<\theta$，对应权函数值严格为正，故 $W(y)>0$。又
 
 $$
 \sup_{y\in S_Y}\|w_j(y)x_j\|\le 2^{-j}\theta K,
 $$
 
-因此向量级数一致绝对范数收敛到连续映射（利用 $X$ 完备）。在每个固定 $y$ 附近，$W(y)>0$ 及连续性给局部正下界，所以分式连续；不需整个球面上的统一正下界。但没有统一下界时不能据此估计全局 Lipschitz 常数。
+因此向量级数绝对且一致收敛，其和为连续映射（利用 $X$ 完备）。在每个固定 $y$ 附近，$W(y)>0$，由连续性得局部正下界，所以分式连续；无须整个球面上的统一正下界。但上述估计并不给出全局 Lipschitz 常数。
 
 </div>
 <div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
@@ -6406,17 +6406,17 @@ $$
 TS_1(y)-y=\tfrac12[(TS_0(y)-y)-(TS_0(-y)+y)],
 $$
 
-故模不超过 $\theta$。径向扩张 $S(y)=\|y\|S_1(y/\|y\|)$ 对正标量齐次，再由奇性得到负标量齐次，零标量由定义成立。$y\ne0$ 时它连续；当 $y\to0$，$\|S(y)-S(0)\|\le K\|y\|\to0$，故在零连续。径向扩张同时给 $\|S(y)\|\le K\|y\|$ 与 $\|TS(y)-y\|\le\theta\|y\|$。
+故范数不超过 $\theta$。径向扩张 $S(y)=\|y\|S_1(y/\|y\|)$ 具有正齐次性，由奇性亦知其关于负标量齐次，零标量情形由定义成立。$y\ne0$ 时它连续；当 $y\to0$，$\|S(y)-S(0)\|\le K\|y\|\to0$，故在零连续。径向扩张还给出 $\|S(y)\|\le K\|y\|$ 与 $\|TS(y)-y\|\le\theta\|y\|$。
 
 </div>
 <div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
 
-例如取 $\theta=1/10$，则截面范数界为 $K/(1-\theta)=10\sqrt3/9<2$（平方比较 $300/81<4$）。前 $M$ 轮输出 $R_M(y)$ 的系数误差等于 $e_M(y)$，故 $\|T R_M(y)-y\|\le10^{-M}\|y\|$。由该保证取 $M=4$ 即达 $10^{-4}\|y\|$，同时原像剩余误差界为 $(10\sqrt3/9)10^{-4}\|y\|$。
+例如取 $\theta=1/10$，则截面范数界为 $K/(1-\theta)=10\sqrt3/9<2$（平方比较 $300/81<4$）。前 $M$ 次迭代的部分和 $R_M(y)$ 的系数残差为 $e_M(y)$，故 $\|T R_M(y)-y\|\le10^{-M}\|y\|$。由此取 $M=4$ 即可保证残差范数不超过 $10^{-4}\|y\|$，同时原像级数余项界为 $(10\sqrt3/9)10^{-4}\|y\|$。
 
 </div>
 <div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
 
-若 $R(y)=R(z)$，应用 $T$ 立即得 $y=z$，因此 $R:Y\to R(Y)$ 是连续双射。对任意 $x=R(y)$，$T(x)=y$，故其逆映射恰为 $T|_{R(Y)}$，为连续映射。因此是同胚。这里 $R(Y)$ 仅作为拓扑子空间；它不一定为线性子空间，且 $R$ 本身不一定可加。故不能将这种拓扑同胚直接视为 Banach 空间线性同构，亦不能推出有界线性右逆。
+若 $R(y)=R(z)$，应用 $T$ 得 $y=z$，因此 $R:Y\to R(Y)$ 是连续双射。对任意 $x=R(y)$，$T(x)=y$，故其逆映射恰为 $T|_{R(Y)}$，为连续映射。因此该映射为同胚。这里 $R(Y)$ 只赋予诱导拓扑；它不一定为线性子空间，而且 $R$ 未必可加。故这一拓扑同胚不必是 Banach 空间线性同构，亦不能推出有界线性右逆。
 
 </div>
 
@@ -6424,7 +6424,7 @@ $$
 
 <div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
 
-若 $e,e+h$ 落在较小球内，则对核支撑上的每个 $u$，$e-u,e+h-u$ 都落在 $S$ 原来的定义球内。因此
+若 $e,e+h$ 属于较小球内，则对核支撑上的每个 $u$，$e-u,e+h-u$ 均属于 $S$ 原定义球内。因此
 
 $$
 \begin{aligned}
@@ -6434,18 +6434,18 @@ $$
 \end{aligned}
 $$
 
-这里非负核及其积分一均是关键。若在原球的边缘直接作同样卷积，则某些 $e-u$ 可能超出 $S$ 定义域；限制到较小球避免了使用未知的延拓。
+这一估计利用了核的非负性及其积分为一。若在原球边界附近直接作同样卷积，则某些 $e-u$ 可能超出 $S$ 定义域；限制到较小球可保证卷积良定义，而无须延拓。
 
 </div>
 <div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
 
-在固定紧球 $K$ 上写 $S_\phi(e)=\int_K\phi(e-v)S(v)dv$。$S(v)$ 连续有界，标量 $\phi$ 在包含 $e-K$ 的紧集上可微且一阶余项均匀。因此
+取固定紧球 $K$，将卷积表示为 $S_\phi(e)=\int_K\phi(e-v)S(v)dv$。$S(v)$ 连续有界，标量函数 $\phi$ 在包含 $e-K$ 的紧集上可微且其一阶 Taylor 余项关于积分变量一致趋零。因此
 
 $$
 D S_\phi(e)[h]=\int_K D\phi(e-v)[h]\,S(v)dv.
 $$
 
-证明是把 $\phi(e+h-v)-\phi(e-v)-D\phi(e-v)[h]$ 除以 $\|h\|$，其在 $v\in K$ 一致趋零，乘上 $\|S(v)\|$ 的可积上界即可得到 Fréchet 微分。高阶同理。对任意方向 $h$，较小球内差商 $\|[S_\phi(e+th)-S_\phi(e)]/t\|\le L\|h\|$。令 $t\to0$ 得 $\|D S_\phi(e)[h]\|\le L\|h\|$，故导数算子范数至多 $L$。
+为此将 $\phi(e+h-v)-\phi(e-v)-D\phi(e-v)[h]$ 除以 $\|h\|$，其在 $v\in K$ 一致趋零，利用 $\|S(v)\|$ 的可积上界即得 Fréchet 微分。高阶微分同理。对任意方向 $h$，较小球内差商 $\|[S_\phi(e+th)-S_\phi(e)]/t\|\le L\|h\|$。令 $t\to0$ 得 $\|D S_\phi(e)[h]\|\le L\|h\|$，故导数算子范数至多 $L$。
 
 </div>
 <div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
@@ -6455,25 +6455,25 @@ $$
 </div>
 <div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
 
-第120章证明 $n$ 坐标的线性右逆最小范数为 $\sqrt n$。第122.1节线性化给任意局部 Lipschitz 截面常数至少 $\sqrt{25}=5$。另一方面
+第120章证明 $n$ 坐标的线性右逆最小范数为 $\sqrt n$。应用第122.1节线性化可知任意局部 Lipschitz 截面的常数不小于 $\sqrt{25}=5$。另一方面
 
 $$
 A(a_1,\ldots,a_{25})=\sum_{j=1}^{25}a_jr_j
 $$
 
-由 Rademacher 正交性为线性右逆，范数至多 $\sqrt{25}=5$（Cauchy–Schwarz），取全系数 $1/5$ 及所有正号事件的正测度可达等号。因此其限制到任意非空开球是 Lipschitz 截面且常数5；线性映射的范数也等于其限制在非空开球上的最优 Lipschitz 常数（每个方向都可作足够短的线段）。
+由 Rademacher 函数的正交性知其为线性右逆，范数至多 $\sqrt{25}=5$（Cauchy–Schwarz），取所有系数均为 $1/5$ 并利用全正号事件具有正测度，知等号成立。因此将其限制于任意非空开球得到常数为5的 Lipschitz 截面；线性映射的范数也等于其限制在非空开球上的最优 Lipschitz 常数（沿任意方向可在开球内选取足够短的线段）。
 
 </div>
 <div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
 
-设 $R$ 在全空间一致连续，取 $a>0$，保证 $\|u-v\|\le a$ 时 $\|R(u)-R(v)\|\le1$。给定 $y\ne z$，设 $\lambda=a/\|y-z\|$，则 $\|\lambda y-\lambda z\|=a$，由正齐次性
+设 $R$ 在全空间一致连续，取 $a>0$，使 $\|u-v\|\le a$ 时 $\|R(u)-R(v)\|\le1$。给定 $y\ne z$，设 $\lambda=a/\|y-z\|$，则 $\|\lambda y-\lambda z\|=a$，由正齐次性
 
 $$
 \|R(y)-R(z)\|=\lambda^{-1}\|R(\lambda y)-R(\lambda z)\|
 \le a^{-1}\|y-z\|.
 $$
 
-故全局 Lipschitz。第122.3节已证明 Rademacher 系数算子不存在局部 Lipschitz 截面，所以第121章的实齐次连续截面不可能全空间一致连续。另一方面第121.3节有 $R(0)=0,\|R(y)\|\le K/(1-\theta)\|y\|$，因而在原点满足一点线性增长界；这并未给出离开原点后任意两点的同一控制。
+故该映射全局 Lipschitz 连续。第122.3节已证明 Rademacher 系数算子不存在局部 Lipschitz 截面，所以第121章的实齐次连续截面不可能在全空间一致连续。另一方面第121.3节有 $R(0)=0,\|R(y)\|\le K/(1-\theta)\|y\|$，因而满足相对于原点的线性增长估计；该估计不能推出对任意两点的 Lipschitz 界。
 
 </div>
 
@@ -6481,46 +6481,46 @@ $$
 
 <div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
 
-取任意 $\|y\|=1$，$E=\operatorname{span}\{y\}$。由 $TS_Ey=y$，有 $1\le\|T\|\|S_Ey\|\le\|T\| C$。因此非零目标空间必有 $\|T\|C\ge1$。
+取任意 $\|y\|=1$，$E=\operatorname{span}\{y\}$。由 $TS_Ey=y$，有 $1\le\|T\|\|S_Ey\|\le\|T\| C$。因此若目标空间非零，必有 $\|T\|C\ge1$。
 
-在乘积 $K=\prod_{y\in Y}C\|y\|B_{X^{**}}$ 中，加法条件 $s(u+v)-s(u)-s(v)=0$ 是有限坐标之间的线性等式，对每个 $x^*$ 评价后为连续的标量零等式，因此闭。数乘同理；提升条件可由全部 $y^*\in Y^*$ 的评价等式 $s(y)(T^*y^*)=y^*(y)$ 表示，也闭。
+在乘积 $K=\prod_{y\in Y}C\|y\|B_{X^{**}}$ 中，加法条件 $s(u+v)-s(u)-s(v)=0$ 是有限坐标之间的线性等式，对任意 $x^*$ 评价后得到连续标量函数的零点条件，故为闭条件。数乘条件同理；提升条件可由全部 $y^*\in Y^*$ 的评价等式 $s(y)(T^*y^*)=y^*(y)$ 表示，亦为闭条件。
 
-若选有限个此类约束，把其中出现的有限个向量（含 $u+v,\lambda u$ 等）取线性张成 $E$，在这些坐标上用 $J_XS_E$ 赋值。每个向量落在对应的球中，所有给定线性约束和提升约束均由 $S_E$ 保证。未出现的坐标置零。这就证实了任意有限闭条件组具有非空交集，从而可使用紧性。
+任取有限个此类约束，将其中出现的有限个向量（含 $u+v,\lambda u$ 等）的线性张成记为 $E$，在相应坐标上以 $J_XS_E$ 赋值。每个赋值均属于对应球，所有给定线性约束和提升约束均由 $S_E$ 保证。其余坐标置零。故闭条件族具有有限交性质。
 
 </div>
 <div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
 
-对每个整数 $m\ge1$，由正文定理应用常数 $C+1/m$ 给出双对偶截面，范数不超过 $C+1/m$。要达到 $C$，在固定紧乘积
+对每个整数 $m\ge1$，应用本章定理，取常数 $C+1/m$ 得到双对偶截面，范数不超过 $C+1/m$。为达到常数 $C$，在固定紧乘积
 
 $$
 K=\prod_{y\in Y}(C+1)\|y\|B_{X^{**}}
 $$
 
-中考虑所有线性及提升闭条件，再加入对每个 $m,y$ 的范数条件 $\|s(y)\|\le(C+1/m)\|y\|$。这些球条件弱星闭，因为范数是对原 Banach 空间单位对偶测试向量的上确界。任取有限个条件，只需选其中最大的 $m$ 的双对偶截面（没有范数条件时任选 $m=1$），便满足所有选定条件。因此紧性给共同满足点，令 $m\to\infty$ 即知其范数至多 $C$。
+中考虑所有线性及提升闭条件，并加入对每个 $m,y$ 的范数条件 $\|s(y)\|\le(C+1/m)\|y\|$。这些范数约束为弱星闭条件，因为范数是对单位对偶球评价绝对值的上确界。任取有限个条件，取其中最大的 $m$ 的双对偶截面（没有范数条件时任选 $m=1$），即可满足所有选定条件。由紧性得共同满足条件的元素，令 $m\to\infty$ 即知其范数至多 $C$。
 
-同样可直接在有限交证明中使用范数 $C+1/m$ 的局部提升；重要的是用一个固定紧的乘积，同时施加全部精度要求。
+也可直接在有限交证明中使用范数 $C+1/m$ 的局部提升；其中须采用同一个紧乘积，并同时施加所有范数约束。
 
 </div>
 <div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
 
 由 $S$ 定义 $R:X^*\to Y^*$ 为 $(Rx^*)(y)=(Sy)(x^*)$，则 $RT^*=I$。$P=T^*R$ 满足 $P^2=T^*RT^*R=P$，且值域为 $T^*Y^*$，范数至多 $\|T\|\|S\|$。
 
-反向设 $P:X^*\to T^*Y^*$ 是有界投影，在该值域上取恒等。由于 $T$ 满射，由开放映射定理存在 $K$，对每个 $y$ 可取 $Tx=y,\|x\|\le K\|y\|$。因此对每个 $y^*\in Y^*$，
+反之，设 $P:X^*\to T^*Y^*$ 是有界投影，并在其值域上为恒等。由于 $T$ 满射，由开映射定理存在 $K$，对每个 $y$ 可选取 $Tx=y,\|x\|\le K\|y\|$。因此对每个 $y^*\in Y^*$，
 
 $$
 |y^*(y)|=|(T^*y^*)(x)|\le K\|T^*y^*\|\|y\|.
 $$
 
-在单位球取上确界，得 $\|y^*\|\le K\|T^*y^*\|$，所以 $T^*$ 单射且在值域上具有范数至多 $K$ 的逆。令 $R=(T^*)^{-1}P$，便有 $RT^*=I$。按正文的反向构造 $S=R^*J_Y$，其满足 $T^{**}S=J_Y$。该方向未要求投影弱星连续，因此只能得到双对偶截面。
+对单位球取上确界，得 $\|y^*\|\le K\|T^*y^*\|$，故 $T^*$ 单射且在值域上的逆范数不超过 $K$。令 $R=(T^*)^{-1}P$，便有 $RT^*=I$。由正文的构造 $S=R^*J_Y$，满足 $T^{**}S=J_Y$。该方向未要求投影弱星连续，因此只能得到双对偶截面。
 
 </div>
 <div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
 
-若 $TS_0=I$，则 $P=I_X-S_0T$ 满足 $TP=0$，故值域包含于 $M=\ker T$；又对 $x\in M$ 有 $Px=x$，故 $P$ 是到 $M$ 的投影，$\|P\|\le1+\|S_0\|\|T\|$。
+若 $TS_0=I$，则 $P=I_X-S_0T$ 满足 $TP=0$，故其值域包含于 $M=\ker T$；且对 $x\in M$ 有 $Px=x$，因此 $P$ 是到 $M$ 的投影，$\|P\|\le1+\|S_0\|\|T\|$。
 
-反向若 $P$ 是 $X$ 到 $M$ 的有界投影，令 $N=\ker P$（闭子空间）。$T|_N:N\to Y$ 单射，因为若 $x\in N\cap\ker T$，则 $Px$ 同时为零和 $x$。它也满射：对任意 $y=Tx$，有 $T(x-Px)=y$ 且 $x-Px\in N$。故由有界逆定理，$S_0=(T|_N)^{-1}$ 是有界线性右逆。
+反之，若 $P$ 是 $X$ 到 $M$ 的有界投影，令 $N=\ker P$（闭子空间）。$T|_N:N\to Y$ 单射，因为若 $x\in N\cap\ker T$，则 $Px$ 既等于零，也等于 $x$。该限制映射亦满射：对任意 $y=Tx$，有 $T(x-Px)=y$ 且 $x-Px\in N$。故由有界逆定理，$S_0=(T|_N)^{-1}$ 是有界线性右逆。
 
-若 $M$ 自反且一致有限维提升常数为 $C$，第123.4节直接给 $\|S_0\|\le C$；带入上述构造得 $P=I_X-S_0T$、$\|P\|\le1+C\|T\|$。
+若 $M$ 自反且一致有限维提升常数为 $C$，第123.4节给出 $\|S_0\|\le C$；代入上述构造得 $P=I_X-S_0T$、$\|P\|\le1+C\|T\|$。
 
 </div>
 <div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
@@ -6533,7 +6533,7 @@ $$
 
 $J_Y$ 单射，故 $TS_0=I$。
 
-如果只有 $\Pi J_X=I_X$，则它只说明 $\Pi$ 在 $J_X(X)$ 上是自然逆。然而 $Sy$ 可能不属于 $J_X(X)$；$J_YT\Pi$ 和 $T^{**}$ 虽然在 $J_X(X)$ 上一致，却未必在整个 $X^{**}$ 上一致。若想由这一稠密嵌入推延拓相等性，还需相应拓扑连续性（$J_X(X)$ 的弱星稠密性不能替代范数稠密性）。因此必须另有兼容性证明，不能自动断言合成仍是右逆。
+如果只有 $\Pi J_X=I_X$，仅保证 $\Pi$ 在 $J_X(X)$ 上为规范嵌入的逆。然而 $Sy$ 可能不属于 $J_X(X)$；$J_YT\Pi$ 和 $T^{**}$ 虽然在 $J_X(X)$ 上一致，却未必在整个 $X^{**}$ 上一致。若要由稠密性推得两映射相等，还需验证相应拓扑下的连续性（$J_X(X)$ 的弱星稠密性不能替代范数稠密性）。因此必须另有兼容性证明，否则不能断言合成映射仍为右逆。
 
 </div>
 
@@ -6541,14 +6541,14 @@ $J_Y$ 单射，故 $TS_0=I$。
 
 <div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
 
-令 $L=\limsup_n |x_n|$。因为任何 $z\in c_0$ 都有 $|x_n-z_n|-|x_n|$ 的绝对值不超过 $|z_n|\to0$，故 $\|x-z\|_\infty\ge L$。用有限截断逼近可得距离不超过 $L$，如正文所示。
+令 $L=\limsup_n |x_n|$。由于任意 $z\in c_0$ 均有 $|x_n-z_n|-|x_n|$ 的绝对值不超过 $|z_n|\to0$，故 $\|x-z\|_\infty\ge L$。由有限截断逼近得距离不超过 $L$，如正文所示。
 
-为实现精确距离，令 $w_n=\max(-L,\min(x_n,L))$，$z_n=x_n-w_n$。则 $|z_n|=(|x_n|-L)_+\to0$（由上极限定义），所以 $z\in c_0$。而 $\|x-z\|_\infty=\|w\|_\infty\le L$，结合下界便为 $L$。当 $L=0$ 时该构造取 $z=x$，正确给零距离。这里构造的是单点最小范数原像，不自动保证这个构造随商向量线性。
+为使距离下确界取到，令 $w_n=\max(-L,\min(x_n,L))$，$z_n=x_n-w_n$。则 $|z_n|=(|x_n|-L)_+\to0$（由上极限定义），所以 $z\in c_0$。而 $\|x-z\|_\infty=\|w\|_\infty\le L$，结合下界知距离为 $L$。当 $L=0$ 时该构造取 $z=x$，距离为零。上述构造给出单点最小范数原像，并不保证这一选择关于商向量线性。
 
 </div>
 <div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
 
-给定线性提升 $L:E\to X$，令 $(Ly)_n=\lambda_n(y)$。取单位球面的上确界与坐标上确界可交换，故
+给定线性提升 $L:E\to X$，令 $(Ly)_n=\lambda_n(y)$。对单位球面与坐标指标取上确界的次序可以交换，故
 
 $$
 \sup_{n>N}\|\lambda_n\|=
@@ -6556,32 +6556,32 @@ $$
 =\sup_{\|y\|=1}\|P_N L y\|_\infty.
 $$
 
-由商范数公式，最后被取上确界的函数随 $N$ 点态递减至一，且连续。紧单位球面的有限子覆盖论证保证一致趋一，从而上述上确界趋一。
+由商范数公式，右端上确界所对应的函数随 $N$ 逐点单调递减至一，且连续。由紧单位球面的有限子覆盖论证知该收敛一致，从而上述上确界趋一。
 
-令 $\widetilde\lambda_n=\lambda_n/\max(1,\|\lambda_n\|)$，确实是与输入 $y$ 无关的标量乘法，故 $S_Ey=(\widetilde\lambda_n(y))_n$ 线性。且
+令 $\widetilde\lambda_n=\lambda_n/\max(1,\|\lambda_n\|)$，为与输入 $y$ 无关的标量乘法，故 $S_Ey=(\widetilde\lambda_n(y))_n$ 线性。且
 
 $$
 |(S_Ey)_n-(Ly)_n|
 \le(\|\lambda_n\|-1)_+\|y\|\longrightarrow0.
 $$
 
-所以差属于 $c_0$，$\pi S_Ey=y$。由 $\|\widetilde\lambda_n\|\le1$ 得 $\|S_Ey\|_\infty\le\|y\|$，由商映射反向不等式即得等距。
+故差属于 $c_0$，$\pi S_Ey=y$。由 $\|\widetilde\lambda_n\|\le1$ 得 $\|S_Ey\|_\infty\le\|y\|$，再由商映射的范数估计得反向不等式，故等距。
 
 </div>
 <div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
 
-取稠密列 $(y_j)$，固定代表元 $x^{(j)}$，并在 $E_m=\operatorname{span}\{y_1,\ldots,y_m\}$ 上取等距提升 $S_m$。对每个 $j\le m$，因 $\pi S_m y_j=\pi x^{(j)}$，二者差属于 $c_0$，可以选统一整数 $N_m>N_{m-1}$ 使 $|(S_m y_j)_n-x_n^{(j)}|\le1/m$ 对 $n\ge N_m$ 及所有 $j\le m$ 成立。
+取稠密列 $(y_j)$，固定代表元 $x^{(j)}$，并在 $E_m=\operatorname{span}\{y_1,\ldots,y_m\}$ 上取等距提升 $S_m$。对每个 $j\le m$，因 $\pi S_m y_j=\pi x^{(j)}$，二者差属于 $c_0$，可选取统一的整数 $N_m>N_{m-1}$ 使 $|(S_m y_j)_n-x_n^{(j)}|\le1/m$ 对 $n\ge N_m$ 及所有 $j\le m$ 成立。
 
 对 $N_m\le n<N_{m+1}$，将坐标泛函 $(S_m\cdot)_n$ 以保持范数的方式延拓至 $E$，记作 $\lambda_n$。于是 $\|\lambda_n\|\le1$，而 $Sy=(\lambda_n(y))_n$ 给有界线性映射。固定 $j$，当 $n\ge N_j$，其块指标 $m(n)\ge j$，$\lambda_n(y_j)=(S_{m(n)}y_j)_n$，故误差不超过 $1/m(n)\to0$。因此对每个 $j$，$\pi Sy_j=y_j$。
 
-由 $\pi S$ 与自然嵌入均连续，这些等式从稠密列延伸到整个 $E$。最后利用 $\pi$ 与 $S$ 均为收缩映射，有 $\|y\|=\|\pi Sy\|\le\|Sy\|\le\|y\|$，使 $S$ 等距。此构造不要求相邻提升直接相容，仅以同一组代表元的尾近似相容。
+由 $\pi S$ 与自然嵌入均连续，上述等式由稠密性延拓至整个 $E$。最后利用 $\pi$ 与 $S$ 均为收缩映射，有 $\|y\|=\|\pi Sy\|\le\|Sy\|\le\|y\|$，故 $S$ 等距。该构造无须相邻提升彼此相容，仅需对同一组代表元进行尾部近似。
 
 </div>
 <div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
 
-$\mathcal A$ 由各坐标值 $a_n=\varphi(e_n)$ 唯一确定，且 $(\mathcal A\varphi)(e_n)=a_n$，所以 $\mathcal A^2=\mathcal A$，其值域为全部由 $\ell^1$ 系数表示的泛函。$\mathcal N=I-\mathcal A$ 因而也是投影，值域为 $c_0^\perp$。由正文的范数可加式，$\|\mathcal A\|,\|\mathcal N\|\le1$。$\mathcal A$ 的值域含非零坐标泛函，$\mathcal N$ 的值域含非零商泛函的拉回：常一序列的商范数为一，Hahn–Banach 定理给在该商向量上非零的 $Y^*$ 元素。非零投影范数至少一，所以两者范数都恰为一。
+$\mathcal A$ 由各坐标值 $a_n=\varphi(e_n)$ 唯一确定，且 $(\mathcal A\varphi)(e_n)=a_n$，所以 $\mathcal A^2=\mathcal A$，其值域为全部由 $\ell^1$ 系数表示的泛函。$\mathcal N=I-\mathcal A$ 因而也是投影，值域为 $c_0^\perp$。由正文的范数可加性，$\|\mathcal A\|,\|\mathcal N\|\le1$。$\mathcal A$ 的值域含非零坐标泛函，$\mathcal N$ 的值域含非零商泛函的拉回：常一序列的商范数为一，Hahn–Banach 定理给出在该商向量上非零的 $Y^*$ 元素。非零投影范数至少一，所以两者范数均为一。
 
-$\pi^*$ 是 $Y^*$ 到 $c_0^\perp$ 的等距同构，故 $R=(\pi^*)^{-1}\mathcal N$ 的范数至多一，且对 $\psi\in Y^*$，$\pi^*\psi\in c_0^\perp$，故 $\mathcal N\pi^*\psi=\pi^*\psi$，$R\pi^*\psi=\psi$。取任意非零 $\psi$，则 $\|\psi\|=\|R\pi^*\psi\|\le\|R\|\|\psi\|$，所以 $\|R\|=1$。
+$\pi^*$ 是 $Y^*$ 到 $c_0^\perp$ 的等距同构，故 $R=(\pi^*)^{-1}\mathcal N$ 的范数至多一，且对 $\psi\in Y^*$，$\pi^*\psi\in c_0^\perp$，故 $\mathcal N\pi^*\psi=\pi^*\psi$，$R\pi^*\psi=\psi$。取任意非零 $\psi$，则 $\|\psi\|=\|R\pi^*\psi\|\le\|R\|\|\psi\|$，故 $\|R\|=1$。
 
 </div>
 <div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
@@ -6592,9 +6592,9 @@ $$
 \sum_h|\mu_j(A_h)|=\left(P\sum_h\sigma_h\mathbf1_{A_h}\right)_j\le\|P\|.
 $$
 
-这给统一有界的总变差。对每个固定 $A$，$P\mathbf1_A\in c_0$，所以 $\mu_j(A)\to0$。第114章定理114.1 Phillips 引理给 $\sum_n|\mu_j(\{n\})|\to0$。但 $\mathbf1_{\{n\}}=e_n\in c_0$，故 $Pe_n=e_n$，使每个 $j$ 的单点绝对和恰为一，矛盾。
+故总变差一致有界。对每个固定 $A$，$P\mathbf1_A\in c_0$，所以 $\mu_j(A)\to0$。第114章定理114.1 Phillips 引理给出 $\sum_n|\mu_j(\{n\})|\to0$。但 $\mathbf1_{\{n\}}=e_n\in c_0$，故 $Pe_n=e_n$，从而每个 $j$ 的单点绝对和恰为一，矛盾。
 
-若对偶左逆 $R$ 弱星连续，上一章结论给原空间有界线性右逆 $S$，进而 $P=I-S\pi$ 为上述投影。因此这种弱星连续性必失效。这里引用前篇已证明的 Phillips 引理，不需要假定有限可加集合函数具有可数可加性。
+若对偶左逆 $R$ 弱星连续，由第123章结论得原空间有界线性右逆 $S$，进而 $P=I-S\pi$ 为上述投影。因此该对偶左逆必非弱星连续。这里引用第114章已证明的 Phillips 引理，不需要假定有限可加集合函数具有可数可加性。
 
 </div>
 
@@ -6602,9 +6602,9 @@ $$
 
 <div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
 
-取 $Y$ 的可数稠密列 $y_1,y_2,\ldots$，从第一个非零元素开始选择，之后按顺序扫描，只在当前 $y_j$ 不属于已选向量的有限线性张成时将其加入。每增加一个都在旧张成之外，所以得到线性无关序列 $(v_i)$。每个被扫描向量要么被加入，要么已在当时的张成中，故整条稠密列包含于 $\bigcup_n\operatorname{span}(v_1,\ldots,v_n)$，其闭包为 $Y$。无限维意味着所选序列不能有限，因为有限维子空间闭。
+取 $Y$ 的可数稠密列 $y_1,y_2,\ldots$，依次考察各项，只在当前 $y_j$ 不属于已选向量的有限线性张成时选取该向量。新选取的各向量均不属于先前所选向量的线性张成，所以得到线性无关序列 $(v_i)$。每个序列元素或被选取，或已属于当时的线性张成，故该稠密序列的各项均包含于 $\bigcup_n\operatorname{span}(v_1,\ldots,v_n)$，其闭包为 $Y$。因有限维子空间闭而原空间无限维，所选序列必含无穷多个元素。
 
-给定原球半径 $\delta>0$，例如取 $e_i=\delta 2^{-i-2}v_i/\|v_i\|$。这些方向非零，保持原序列的有限线性独立和张成，且 $\sum_{i\ge1}\|e_i\|=\delta/4<\delta/2$。所以立方 $\sum_{i\le n}t_i e_i$（$0\le t_i\le1$）始终落在半径 $\delta/2$ 的球内，给平移参数留有充分余量。
+给定原球半径 $\delta>0$，例如取 $e_i=\delta 2^{-i-2}v_i/\|v_i\|$。所得序列各项非零，保持原序列的线性无关性及线性张成，且 $\sum_{i\ge1}\|e_i\|=\delta/4<\delta/2$。故立方 $\sum_{i\le n}t_i e_i$（$0\le t_i\le1$）均包含于半径 $\delta/2$ 的球内，保证平移后仍处于原定义球内。
 
 </div>
 <div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
@@ -6615,7 +6615,7 @@ $$
 A_1(se_1)=\int_0^1 R(y_0+(t+s)e_1)\,dt.
 $$
 
-将积分区间平移并减去 $A_1(0)$，得到 $\int_1^{1+s}R(y_0+te_1)dt-\int_0^sR(y_0+te_1)dt$，故除以 $s$ 取极限得
+将积分区间平移并减去 $A_1(0)$，得到 $\int_1^{1+s}R(y_0+te_1)dt-\int_0^sR(y_0+te_1)dt$，除以 $s$ 并取极限得
 
 $$
 S_1e_1=R(y_0+e_1)-R(y_0).
@@ -6638,30 +6638,30 @@ $$
 </div>
 <div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
 
-对 $i\le n$，用 $z=y_0+\sum_{j\le n,j\ne i}t_je_j$。将原 $S_ne_i$ 额外写成在 $t\in[0,1]$ 上的常数积分，则两次提升差的被积函数为
+对 $i\le n$，用 $z=y_0+\sum_{j\le n,j\ne i}t_je_j$。将 $S_ne_i$ 表示为在 $t\in[0,1]$ 上关于该变量的常值积分，则两次提升差的被积函数为
 
 $$
 R(z+e_i+te_{n+1})-R(z+e_i)
 -\big(R(z+te_{n+1})-R(z)\big).
 $$
 
-由两次 Lipschitz 不等式，模不超过 $2Lt\|e_{n+1}\|$。其余积分区域体积一，对 $t$ 积分给 $L\|e_{n+1}\|$，即正文结论。
+由两次 Lipschitz 不等式，该向量的范数不超过 $2Lt\|e_{n+1}\|$。其余积分区域的体积为一，对 $t$ 积分得 $L\|e_{n+1}\|$，即正文结论。
 
-对固定 $h=\sum_{i=1}^k a_i e_i$、$n\ge k$，依次相减并求和，
+对固定 $h=\sum_{i=1}^k a_i e_i$、$n\ge k$，对相邻提升之差求和，有
 
 $$
 \|Sh-S_nh\|\le
 L\left(\sum_{i=1}^k|a_i|\right)\sum_{j=n+1}^\infty\|e_j\|.
 $$
 
-右侧为可计算的任意给定有限坐标输入的尾误差；因为坐标系数和可能不受全空间范数的统一约束，不能把该式自动变成整个单位球上算子范数收敛证书。
+右侧给出了任意给定有限线性组合的尾和误差估计；由于系数绝对值和未必受全空间范数的统一控制，故不能据此推出算子范数收敛。
 
 </div>
 <div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
 
-记 $\lambda_{\rm lin}=\inf\{\|S\|: S:Y\to X\text{有界线性},\ TS=I\}$，$\lambda_{\rm Lip}$ 为定义在任意非空开球上的截面的 Lipschitz 常数下确界。每个有界线性右逆本身为全局 Lipschitz 截面，限制到开球仍给常数至多其范数，所以 $\lambda_{\rm Lip}\le\lambda_{\rm lin}$。
+记 $\lambda_{\rm lin}=\inf\{\|S\|: S:Y\to X\text{有界线性},\ TS=I\}$，$\lambda_{\rm Lip}$ 为定义在某非空开球上的截面的 Lipschitz 常数下确界。每个有界线性右逆本身为全局 Lipschitz 截面，其限制于开球后的 Lipschitz 常数不超过算子范数，所以 $\lambda_{\rm Lip}\le\lambda_{\rm lin}$。
 
-反向，每个局部 Lipschitz 截面 $R$ 由第125.4节得到线性右逆 $S$，且 $\|S\|\le\operatorname{Lip}(R)$。对所有这种 $R$ 取下确界即 $\lambda_{\rm lin}\le\lambda_{\rm Lip}$。故两数相等。若某一集合为空，规定其下确界为 $+\infty$，上述构造说明另一集合也为空，因此等式在扩充实数意义下仍成立。该论证不需要任一最优常数必被某个截面达到。
+反之，每个局部 Lipschitz 截面 $R$ 由第125.4节可得线性右逆 $S$，且 $\|S\|\le\operatorname{Lip}(R)$。对所有这种 $R$ 取下确界即 $\lambda_{\rm lin}\le\lambda_{\rm Lip}$。故两数相等。若某一集合为空，规定其下确界为 $+\infty$，由上述构造知另一集合也为空，因此等式在扩充实数意义下仍成立。该论证无须假定某个截面达到任一最优常数。
 
 </div>
 <div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
@@ -6686,28 +6686,28 @@ $$
 
 <div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
 
-若 $(f_n)$ 在 Lipschitz 范数中 Cauchy，则 $|f_n(x)-f_m(x)|\le\|f_n-f_m\|_{\rm Lip}d(x,o)$，故其逐点极限 $f$ 存在且 $f(o)=0$。给定 $\epsilon>0$，对 $n,m$ 足够大及任意 $x,y$，有
+若 $(f_n)$ 在 Lipschitz 范数下为 Cauchy 序列，则 $|f_n(x)-f_m(x)|\le\|f_n-f_m\|_{\rm Lip}d(x,o)$，故其逐点极限 $f$ 存在且 $f(o)=0$。任给 $\epsilon>0$，对 $n,m$ 足够大及任意 $x,y$，有
 
 $$
 |(f_n-f_m)(x)-(f_n-f_m)(y)|\le\epsilon\,d(x,y).
 $$
 
-令 $m\to\infty$ 得同式关于 $f_n-f$ 对所有 $x,y$ 成立，因此 $\|f_n-f\|_{\rm Lip}\le\epsilon$，$f$ 有限 Lipschitz 范数。故空间完备。
+令 $m\to\infty$ 得同一估计对 $f_n-f$ 及任意 $x,y$ 成立，因此 $\|f_n-f\|_{\rm Lip}\le\epsilon$，$f$ 的 Lipschitz 范数有限。故空间完备。
 
-点评价满足 $|\delta_x(f)|\le\|f\|_{\rm Lip}d(x,o)$，而取 $f(z)=d(z,o)$ 即达到 $d(x,o)$，故 $\|\delta_x\|=d(x,o)$。同样对 $\delta_x-\delta_y$ 有范数上界 $d(x,y)$；选择 $f(z)=d(z,x)-d(o,x)$ 可使绝对评价差达到该值。这证明 $\|\delta_x-\delta_y\|=d(x,y)$，恰是等距嵌入。
+点评价满足 $|\delta_x(f)|\le\|f\|_{\rm Lip}d(x,o)$，取 $f(z)=d(z,o)$ 其评价值即为 $d(x,o)$，故 $\|\delta_x\|=d(x,o)$。同样对 $\delta_x-\delta_y$ 有范数上界 $d(x,y)$；选择 $f(z)=d(z,x)-d(o,x)$ 可使绝对评价差达到该值。这证明 $\|\delta_x-\delta_y\|=d(x,y)$，故该映射为等距嵌入。
 
 </div>
 <div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
 
-若有限评价和 $u=\sum_i a_i\delta_{x_i}$，意欲定义 $v=\sum_i a_i g(x_i)$。对每个 $x^*\in X^*$，因为 $x^*\circ g$ 是基点零的 Lipschitz 函数，有
+若有限评价和 $u=\sum_i a_i\delta_{x_i}$，拟定义 $v=\sum_i a_i g(x_i)$。对每个 $x^*\in X^*$，由于 $x^*\circ g$ 为在基点取零值的 Lipschitz 函数，有
 
 $$
 |x^*(v)|=|u(x^*\circ g)|\le\|u\|\|x^*\|\operatorname{Lip}(g).
 $$
 
-令 $\|x^*\|\le1$ 并取上确界，得 $\|v\|\le\|u\|\operatorname{Lip}(g)$。若两个评价和表示同一个 $u$，对它们之差使用该界，输出之差为零，所以定义不依赖表示。线性连续延拓到 $\mathcal F(M)$ 的范数至多 $\operatorname{Lip}(g)$。
+对 $\|x^*\|\le1$ 取上确界，得 $\|v\|\le\|u\|\operatorname{Lip}(g)$。若两个评价线性组合表示同一元素 $u$，对其差应用该估计，输出之差为零，所以定义不依赖表示。连续线性延拓所得算子在 $\mathcal F(M)$ 上的范数不超过 $\operatorname{Lip}(g)$。
 
-反向，由 $\delta$ 等距，对任意两点 $x,y$，$\|g(x)-g(y)\|\le\|\widehat g\|\|\delta_x-\delta_y\|=\|\widehat g\|d(x,y)$，取上确界给反向范数不等式。从而范数相等。若有另一有界线性延拓，则在每个点评价上都相同，因而在稠密的线性张成上相同，连续性使它们整体相同，证明唯一性。
+反之，由 $\delta$ 等距，对任意两点 $x,y$，$\|g(x)-g(y)\|\le\|\widehat g\|\|\delta_x-\delta_y\|=\|\widehat g\|d(x,y)$，取上确界得反向范数不等式。从而范数相等。若存在另一有界线性延拓，则在每个点评价上都相同，因而在稠密的线性张成上相同，由连续性知二者在整个空间相同，证明唯一性。
 
 </div>
 <div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
@@ -6719,33 +6719,33 @@ h=g_2-2g_1+g_{-1}
 =-\mathbf1_{(-1,0]}-\mathbf1_{(0,1]}+\mathbf1_{(1,2]}.
 $$
 
-三个区间不交且长度均为1，所以 $\|u\|=\|h\|_1=3$。取 $f(t)=\int_0^t\operatorname{sgn}(h(x))dx$，这是从零出发的 $1$-Lipschitz 函数。其在三个相关点的值为 $f(-1)=1,\ f(1)=-1,\ f(2)=0$。故
+三个区间两两不交且长度均为1，所以 $\|u\|=\|h\|_1=3$。取 $f(t)=\int_0^t\operatorname{sgn}(h(x))dx$，此函数在零点取零值，且为 $1$-Lipschitz 函数。其在三个相关点的值为 $f(-1)=1,\ f(1)=-1,\ f(2)=0$。故
 
 $$
 u(f)=f(2)-2f(1)+f(-1)=0+2+1=3 .
 $$
 
-正好达到范数。这里实直线模型的负向区间符号不可忽略，否则对 $-1$ 的评价会得到错误结果。
+因此该函数达到范数上界。负向有向区间的符号决定对 $-1$ 的正确评价。
 
 </div>
 <div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
 
 若全局截面 $R$ 不以零为零，则 $TR(0)=0$，所以可用 $\widetilde R(y)=R(y)-R(0)$ 替换它而不改变提升等式及 Lipschitz 常数。由泛性质，存在 $\widehat R:\mathcal F(Y)\to X$，满足 $\widehat R(\delta_y)=\widetilde R(y)$、$\|\widehat R\|\le L$。对每个 $y$，$T\widehat R(\delta_y)=y=\beta_Y(\delta_y)$，因此按线性、稠密性和连续性，在整个自由空间上 $T\widehat R=\beta_Y$。
 
-因为 $Y$ 可分，正文已用立方平均得到等距线性提升 $J:Y\to\mathcal F(Y)$，$\beta_YJ=I_Y$。令 $S=\widehat R J$，则 $TS=T\widehat R J=\beta_YJ=I_Y$，且 $\|S\|\le \|\widehat R\|\|J\|\le L$。这个方法保留原截面 Lipschitz 常数，不另引入不必要的投影常数。
+因为 $Y$ 可分，本章由立方平均方法得到等距线性提升 $J:Y\to\mathcal F(Y)$，$\beta_YJ=I_Y$。令 $S=\widehat R J$，则 $TS=T\widehat R J=\beta_YJ=I_Y$，且 $\|S\|\le \|\widehat R\|\|J\|\le L$。该构造未增大截面的 Lipschitz 常数。
 
 </div>
 <div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
 
-取 $M$ 的可数稠密点集 $D$。由 $\delta$ 等距连续，$\{\delta_x:x\in D\}$ 在 $\delta(M)$ 中稠密。含有理数系数的有限评价和构成可数集合，且在这些点评价的实线性张成中稠密，再取闭包即在 $\mathcal F(M)$ 中稠密。因此 $\mathcal F(M)$ 可分。
+取 $M$ 的可数稠密集 $D$。由 $\delta$ 等距连续，$\{\delta_x:x\in D\}$ 在 $\delta(M)$ 中稠密。以有理数为系数的有限评价和构成可数集合，且在这些点评价的实线性张成中稠密，由此在 $\mathcal F(M)$ 中稠密。因此 $\mathcal F(M)$ 可分。
 
-但对偶不必可分。取 $M=\mathbb R$，其自由空间同构于 $L^1(\mathbb R)$，对偶为 $L^\infty(\mathbb R)$，该空间非可分。也可直接证明 Lipschitz 函数空间的非可分性：对任意 $A\subset\mathbb N$ 取
+对偶空间未必可分。取 $M=\mathbb R$，其自由空间等距同构于 $L^1(\mathbb R)$，对偶为 $L^\infty(\mathbb R)$，该空间非可分。也可直接证明 Lipschitz 函数空间的非可分性：对任意 $A\subset\mathbb N$ 取
 
 $$
 f_A(t)=\int_0^t \mathbf1_{\bigcup_{n\in A}(n,n+1]}(x)dx .
 $$
 
-每个 $f_A$ 从零出发且 Lipschitz 常数至多一。若 $A\ne A'$，在某个单位区间内 $f_A-f_{A'}$ 的斜率恰为1或 $-1$，故两者 Lipschitz 范数距离至少一。这样得到不可数的两两距离至少一的函数集合，排除可分性。该反例同时说明 Banach 空间可分不保证其对偶可分。
+每个 $f_A$ 在零点取零值且 Lipschitz 常数至多一。若 $A\ne A'$，在某个单位区间内 $f_A-f_{A'}$ 的斜率恰为1或 $-1$，故两者 Lipschitz 范数距离至少一。由此得到不可数的两两距离至少一的函数集合，故该空间不可分。因此可分 Banach 空间的对偶未必可分。
 
 </div>
 
