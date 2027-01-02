@@ -7462,7 +7462,7 @@ $$
 
 <div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
 
-若 $B(t)\le Ct^{-d/2}$ 对 $0<t\le1$，在计数界中令 $t=1/\lambda$（$\lambda\ge1$），得 $N_A(\lambda)\le eC\lambda^{d/2}$。若本征值按重数排列，则 $j\le N_A(\lambda_j)$，给大 $j$ 的下界 $\lambda_j\ge c j^{2/d}$。若 $B(t)\le C_0e^{C_1t^{-\delta}}$，其中 $C_0,C_1,\delta>0$，则 $\log N_A(\lambda)\le\log C_0+t\lambda+C_1t^{-\delta}$ 对非零计数成立。函数 $g(t)=t\lambda+C_1t^{-\delta}$ 的导数为 $\lambda-\delta C_1t^{-(\delta+1)}$，二阶导数正，故充分大 $\lambda$ 时最小点在 $0<t\le1$ 内的 $t_*=(\delta C_1/\lambda)^{1/(1+\delta)}$。代入得
+若 $B(t)\le Ct^{-d/2}$ 对 $0<t\le1$，在计数界中令 $t=1/\lambda$（$\lambda\ge1$），得 $N_A(\lambda)\le eC\lambda^{d/2}$。若特征值按重数排列，则 $j\le N_A(\lambda_j)$，给大 $j$ 的下界 $\lambda_j\ge c j^{2/d}$。若 $B(t)\le C_0e^{C_1t^{-\delta}}$，其中 $C_0,C_1,\delta>0$，则 $\log N_A(\lambda)\le\log C_0+t\lambda+C_1t^{-\delta}$ 对非零计数成立。函数 $g(t)=t\lambda+C_1t^{-\delta}$ 的导数为 $\lambda-\delta C_1t^{-(\delta+1)}$，二阶导数为正，故充分大 $\lambda$ 时最小点在 $0<t\le1$ 内的 $t_*=(\delta C_1/\lambda)^{1/(1+\delta)}$。代入得
 
 $$
 g(t_*)=[(\delta C_1)^{1/(1+\delta)}+C_1(\delta C_1)^{-\delta/(1+\delta)}]\lambda^{\delta/(1+\delta)}.

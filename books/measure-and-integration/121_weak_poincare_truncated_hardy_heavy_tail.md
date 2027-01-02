@@ -126,7 +126,7 @@ $$
 
 <div data-mb-exercise="ch121-ex02">
 
-使左、右外尾分别取质量 $0<\varepsilon_-,\varepsilon_+<1/2$，和为 $\varepsilon$。推出弱 Poincaré 常数相应的非对称截断上界；说明何时可选择不同的分配。
+设左、右外尾的概率质量分别为 $0<\varepsilon_-,\varepsilon_+<1/2$，其和为 $\varepsilon$。推出弱 Poincaré 常数相应的非对称截断上界；讨论非对称尾部条件下的误差分配。
 
 </div>
 
