@@ -776,32 +776,32 @@
     {
       "id": "plucker-angles-and-subspace-distances",
       "file": "151_plucker_angles_and_subspace_distances.md",
-      "title": "第一百五十一章　Plücker 角与子空间距离"
+      "title": "第一百五十一章　主角、Plücker 内积与子空间度量"
     },
     {
       "id": "grassmann-graph-transitions-and-projection-tangents",
       "file": "152_grassmann_graph_transitions_and_projection_tangents.md",
-      "title": "第一百五十二章　子空间图坐标的变换与投影切向结构"
+      "title": "第一百五十二章　Grassmann 图坐标变换与正交投影切向空间"
     },
     {
       "id": "exterior-multiplication-and-contraction",
       "file": "153_exterior_multiplication_and_contraction.md",
-      "title": "第一百五十三章　外乘算子与缩并算子"
+      "title": "第一百五十三章　外乘、缩并及反交换恒等式"
     },
     {
       "id": "koszul-exactness-and-orthogonal-decomposition",
       "file": "154_koszul_exactness_and_orthogonal_decomposition.md",
-      "title": "第一百五十四章　Koszul 正合性与外代数的正交分解"
+      "title": "第一百五十四章　单向量 Koszul 复形的正合性与正交分解"
     },
     {
       "id": "finite-complex-hodge-decomposition-and-euler-identity",
       "file": "155_finite_complex_hodge_decomposition_and_euler_identity.md",
-      "title": "第一百五十五章　有限复形的 Hodge 分解与 Euler 维数恒等式"
+      "title": "第一百五十五章　有限维余链复形的 Hodge 分解与 Euler–Poincaré 恒等式"
     },
     {
       "id": "cochain-least-squares-and-harmonic-representatives",
       "file": "156_cochain_least_squares_and_harmonic_representatives.md",
-      "title": "第一百五十六章　复形上的最小二乘与调和代表"
+      "title": "第一百五十六章　余链复形的最小二乘问题与调和代表"
     },
     {
       "id": "snake-lemma-and-connecting-linear-maps",
