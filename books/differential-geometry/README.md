@@ -88,15 +88,15 @@
 65. [第一 Laplace 特征值的保角极值条件与特征映射](65_conformal_first_eigenvalue_extrema_and_eigenmaps.md)
 
 66. [自由边界极小浸入与 Steklov 坐标特征函数](66_free_boundary_minimal_immersions_and_steklov_coordinates.md)
-67. [球内的临界悬链面，怎样让三个坐标都同为首个模式](67_critical_catenoid_and_explicit_steklov_spectrum.md)
+67. [临界悬链面的自由边界条件与 Steklov 谱](67_critical_catenoid_and_explicit_steklov_spectrum.md)
 
-68. [已经垂直碰到球壁，为什么曲面仍可能不稳定](68_free_boundary_second_variation_and_equatorial_disk_index.md)
-69. [临界悬链面究竟有几个降低面积的方向](69_critical_catenoid_morse_index_and_rotation_fields.md)
+68. [自由边界面积第二变分与赤道圆盘的指标](68_free_boundary_second_variation_and_equatorial_disk_index.md)
+69. [临界悬链面的 Morse 指标及旋转零模](69_critical_catenoid_morse_index_and_rotation_fields.md)
 
-70. [平均曲率为零时，第二基本形式还能怎样变化](70_simons_identity_for_minimal_hypersurfaces.md)
-71. [曲率平方没有跨过一条界，整个曲面为什么只剩两种模型](71_minimal_spherical_hypersurface_curvature_gap_and_coverings.md)
+70. [极小超曲面的 Simons 恒等式](70_simons_identity_for_minimal_hypersurfaces.md)
+71. [极小球面超曲面的曲率夹逼与覆盖分类](71_minimal_spherical_hypersurface_curvature_gap_and_coverings.md)
 
-72. [第二基本形式的长度为何比它自身变化得更慢](72_refined_kato_inequality_and_minimal_surface_ricci_metric.md)
+72. [精细 Kato 不等式与极小曲面的 Ricci 度量](72_refined_kato_inequality_and_minimal_surface_ricci_metric.md)
 73. [稳定性和体积增长合在一起，什么时候能逼出一张平面](73_stable_minimal_hypersurface_curvature_integrals_and_flatness.md)
 
 74. [以空间一点为中心量面积，为什么极小曲面的密度不会随半径下降](74_euclidean_minimal_volume_monotonicity_and_density_rigidity.md)
