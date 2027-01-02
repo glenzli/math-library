@@ -1258,13 +1258,13 @@ $$
 
 <div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
 
-**练习 19.1。** 保留 $7,4$，余下奇异值为 $2,1$。由定理 19.2，算子范数的最小误差是 $2$，Frobenius 范数是 $\sqrt{2^2+1^2}=\sqrt5$，而 $S_1$ 是 $2+1=3$。$A_2=\operatorname{diag}(7,4,0,0)$ 同时达到它们。因第二、第三奇异值间有严格间隔，定理 19.3 给这个 Frobenius 最佳矩阵唯一；这里没有从误差值本身推断其他两种范数的唯一性。
+**练习 19.1。** 保留 $7,4$，被截去的奇异值为 $2,1$。由定理 19.2，算子范数的最小误差是 $2$，Frobenius 范数是 $\sqrt{2^2+1^2}=\sqrt5$，而 $S_1$ 是 $2+1=3$。$A_2=\operatorname{diag}(7,4,0,0)$ 同时达到它们。因第二、第三奇异值间有严格间隔，定理 19.3 保证 Frobenius 最佳矩阵唯一；这里没有从误差值本身推断其他两种范数的唯一性。
 
 </div>
 
 <div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
 
-**练习 19.2。** 取任意单位向量 $q\in\operatorname{span}(e_2,e_3)$，并令 $P=e_1e_1^*+qq^*$。定理 19.3 要求保留 $e_1$、舍弃 $e_4$，并在二重特征空间里留一维，故全部最佳矩阵是
+**练习 19.2。** 取任意单位向量 $q\in\operatorname{span}(e_2,e_3)$，并令 $P=e_1e_1^*+qq^*$。定理 19.3 要求保留 $e_1$、舍弃 $e_4$，并在二重特征空间里选取一维子空间，故全部最佳矩阵是
 $$
 B=PA=5e_1e_1^*+3qq^* .
 $$
@@ -1280,13 +1280,13 @@ $$
 
 <div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
 
-**练习 19.4。** 若只读算子范数，则最佳下界是 $\sigma_2(A)=4$，只能直接推出至少一条奇异轴不短于四。取 $j=2$ 的式（19.2）则给 $\sigma_2(A-B)\ge\sigma_3(A)=2$，从而确认还有第二条长度不小于二的轴。取 $B=6u_1v_1^*$ 正好删掉原来最长的项，其余谱为 $4,2,0$，故两条下界同时达到。
+**练习 19.4。** 由算子范数最优近似定理，最佳下界为 $\sigma_2(A)=4$，只能直接推出至少一个奇异值不小于四。取 $j=2$ 的式（19.2）则给 $\sigma_2(A-B)\ge\sigma_3(A)=2$，从而确认第二大奇异值亦不小于二。取 $B=6u_1v_1^*$ 为保留首个奇异值的截断，其误差的奇异值为 $4,2,0$，故两个下界均可达到。
 
 </div>
 
 <div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
 
-**练习 19.5。** 算子范数只读尾部的最大值。秩至多一时这仍至少是四；秩二时可做到三，故最低是二。Frobenius 范数把尾部合在一起，秩二的最好误差为 $\sqrt{3^2+2^2+1^2}=\sqrt{14}>3$，而秩三时为 $\sqrt{2^2+1^2}=\sqrt5<3$，故必须至少为三。一个是最坏单方向损失，一个是所有方向的平方损失之和，因此对同一个数值阈值给出不同的预算。
+**练习 19.5。** 误差的最小算子范数等于尾部最大奇异值。秩至多一时这仍至少是四；秩二时可做到三，故最低是二。Frobenius 范数由尾部奇异值的平方和确定，秩二的最好误差为 $\sqrt{3^2+2^2+1^2}=\sqrt{14}>3$，而秩三时为 $\sqrt{2^2+1^2}=\sqrt5<3$，故必须至少为三。算子范数取单位向量像的最大范数；Frobenius 范数由全部奇异值的平方和开方得到，故两个范数的误差阈值约束可对应不同的最小秩。
 
 </div>
 
@@ -1294,19 +1294,19 @@ $$
 
 <div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
 
-**练习 20.1。** 阈值一与 $5,2,0.3,0.1$ 的距离分别为 $4,1,0.7,0.9$，均严格大于 $0.2$，故命题 20.1 保证数值秩始终为二。在阈值 $0.3$ 处，未扰动时因采用严格大于，只计前两项。取扰动 $\operatorname{diag}(0,0,0.2,0)$，其算子范数刚好为 $0.2$，第三项变为 $0.5$，数值秩变为三。正好贴着阈值的项，没有正的扰动余量。
+**练习 20.1。** 阈值一与 $5,2,0.3,0.1$ 的距离分别为 $4,1,0.7,0.9$，均严格大于 $0.2$，故命题 20.1 保证数值秩始终为二。在阈值 $0.3$ 处，未扰动时因采用严格大于，只计前两项。取扰动 $\operatorname{diag}(0,0,0.2,0)$，其算子范数刚好为 $0.2$，第三项变为 $0.5$，数值秩变为三。等于阈值的奇异值对任意小的正向变化均可能改变计数。
 
 </div>
 
 <div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
 
-**练习 20.2。** 以 $e_1,e_2$ 为输出基，$f_1,f_2,f_3$ 为输入基。正负谱分别由 $(e_1,\pm f_1)/\sqrt2$、$(e_2,\pm f_2)/\sqrt2$ 给出，是 $\pm3,\pm1$，另一个特征向量 $(0,f_3)$ 给零。五个向量规范正交，已是全基。因为 $f_3\in\ker A$，与它相配的输出是零，没有正长度可再分成一对非零正负特征值；矩形差额恰表现为零特征方向。
+**练习 20.2。** 以 $e_1,e_2$ 为输出基，$f_1,f_2,f_3$ 为输入基。正负谱分别由 $(e_1,\pm f_1)/\sqrt2$、$(e_2,\pm f_2)/\sqrt2$ 给出，是 $\pm3,\pm1$，另一个特征向量 $(0,f_3)$ 给零。五个向量标准正交，构成一组完备特征基。因为 $f_3\in\ker A$，与它相配的输出是零，没有正长度可再分成一对非零正负特征值；矩形差额恰表现为零特征方向。
 
 </div>
 
 <div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
 
-**练习 20.3。** 奇异值按序都为 $1+\delta,1$，没有任何改变量。差矩阵为 $\operatorname{diag}(-\delta,\delta)$，算子范数为 $\delta$；原谱间隔 $g=\delta$，所以不满足式（20.3）的 $\varepsilon<g$。第一左、右方向都从 $e_1$ 换到 $e_2$，夹角为 $\pi/2$。让 $\delta$ 任意小仍有这一换位，说明要把误差和间隔比较，而不是只说绝对误差小。
+**练习 20.3。** 奇异值按序都为 $1+\delta,1$，完全不变。差矩阵为 $\operatorname{diag}(-\delta,\delta)$，算子范数为 $\delta$；原谱间隔 $g=\delta$，所以不满足式（20.3）的 $\varepsilon<g$。第一左、右方向都从 $e_1$ 换到 $e_2$，夹角为 $\pi/2$。让 $\delta$ 任意小仍有该主方向交换，说明稳定性须结合谱间隔与扰动范数判断。
 
 </div>
 
@@ -1322,7 +1322,7 @@ $$
 
 <div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
 
-**练习 20.5。** 投影 $P$ 与 $H=\mathcal H(A)$ 交换；在 $\operatorname{im}(I-P)$ 上，$H$ 的所有特征值 $\lambda$ 都不超过 $b$，所以 $|\,\lambda-\alpha\,|\ge\alpha-b>0$。在其规范正交特征基中逐坐标平方相加，得到
+**练习 20.5。** 投影 $P$ 与 $H=\mathcal H(A)$ 交换；在 $\operatorname{im}(I-P)$ 上，$H$ 的所有特征值 $\lambda$ 都不超过 $b$，所以 $|\,\lambda-\alpha\,|\ge\alpha-b>0$。在其标准正交特征基中逐坐标平方相加，得到
 $$
 (\alpha-b)\|(I-P)w\|\le
 \|(H-\alpha I)(I-P)w\|
@@ -1336,13 +1336,13 @@ $$
 
 <div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
 
-**解。** 展开 $(A+E)^3$ 的一次项得到 $A^2E+AEA+EA^2$。在 $(\lambda,\mu)$ 谱块上，它的系数为 $\lambda^2+\lambda\mu+\mu^2$；对 $\lambda\ne\mu$，恰等于 $(\lambda^3-\mu^3)/(\lambda-\mu)$，对 $\lambda=\mu$，则等于 $3\lambda^2=f'(\lambda)$。剩下的项至少含两个 $E$，其范数为 $O(\|E\|_{\rm op}^2)$。三个一次项一般不能合成 $3A^2E$，因为 $A$ 与 $E$ 未必对易。
+**解。** 展开 $(A+E)^3$ 的一次项得到 $A^2E+AEA+EA^2$。在 $(\lambda,\mu)$ 谱块上，它的系数为 $\lambda^2+\lambda\mu+\mu^2$；对 $\lambda\ne\mu$，恰等于 $(\lambda^3-\mu^3)/(\lambda-\mu)$，对 $\lambda=\mu$，则等于 $3\lambda^2=f'(\lambda)$。剩下的项至少含两个 $E$，其范数为 $O(\|E\|_{\rm op}^2)$。三个一次项一般不能简化为 $3A^2E$，因为 $A$ 与 $E$ 未必对易。
 
 </div>
 
 <div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
 
-**解。** 从 (21.2) 取迹，余量仍为 $o(\|E\|_{\rm op})$，因为固定维数下 $|\operatorname{tr}Z|\le n\|Z\|_{\rm op}$。当 $\lambda\ne\mu$，$\operatorname{tr}(P_\lambda E P_\mu)=\operatorname{tr}(P_\mu P_\lambda E)=0$。当 $\lambda=\mu$，该迹等于 $\operatorname{tr}(P_\lambda E)$。故导数的迹为 $\sum_\lambda f'(\lambda)\operatorname{tr}(P_\lambda E)=\operatorname{tr}(f'(A)E)$。矩阵的非对角块差商仍然存在，只是在取迹时被投影的正交性消去了。
+**解。** 从 (21.2) 取迹，余项仍为 $o(\|E\|_{\rm op})$，因为固定维数下 $|\operatorname{tr}Z|\le n\|Z\|_{\rm op}$。当 $\lambda\ne\mu$，$\operatorname{tr}(P_\lambda E P_\mu)=\operatorname{tr}(P_\mu P_\lambda E)=0$。当 $\lambda=\mu$，该迹等于 $\operatorname{tr}(P_\lambda E)$。故导数的迹为 $\sum_\lambda f'(\lambda)\operatorname{tr}(P_\lambda E)=\operatorname{tr}(f'(A)E)$。矩阵的非对角块差商仍然存在，只是在取迹时因正交谱投影的乘积为零而对迹无贡献。
 
 </div>
 
@@ -1356,13 +1356,13 @@ E_{11}&(\log4)E_{12}/3\\
 (\log4)E_{21}/3&E_{22}/4
 \end{pmatrix}.
 $$
-若用 $f'(A)E$，上、下非对角元分别乘以 $1$ 与 $1/4$。当 $E_{12}\ne0$ 且 $E$ 是 Hermitian 时，两值不再互为共轭，不可能是这个 Hermitian 矩阵函数的导数。
+若用 $f'(A)E$，上、下非对角元分别乘以 $1$ 与 $1/4$。当 $E_{12}\ne0$ 且 $E$ 是 Hermitian 时，两个非对角元不再互为共轭，不可能是这个 Hermitian 矩阵函数的导数。
 
 </div>
 
 <div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
 
-**解。** 标量不等式 $\big||s|-|t|\big|\le|s-t|$ 使 (21.3) 的 $K=1$ 适用。若 $A\mapsto |A|$ 在零处有一个实线性导数 $L$，对非零 Hermitian 方向 $E$，取正数 $t\downarrow0$ 得 $|tE|/t=|E|$，所以 $L(E)=|E|$。换成方向 $-E$，仍得 $L(-E)=|E|$；线性性却要求 $L(-E)=-L(E)$，矛盾。范数 Lipschitz 与零谱处的可微性是两件事。
+**解。** 标量不等式 $\big||s|-|t|\big|\le|s-t|$ 使 (21.3) 的 $K=1$ 适用。若 $A\mapsto |A|$ 在零处有一个实线性导数 $L$，对非零 Hermitian 方向 $E$，取正数 $t\downarrow0$ 得 $|tE|/t=|E|$，所以 $L(E)=|E|$。换成方向 $-E$，仍得 $L(-E)=|E|$；线性性却要求 $L(-E)=-L(E)$，矛盾。由此说明范数 Lipschitz 连续性不能推出零谱处的 Fréchet 可微性。
 
 </div>
 
@@ -1373,7 +1373,7 @@ $$
 L_f(A)[E]=
 \begin{pmatrix}f'(\lambda)U&qv\\ qv^*&f'(\mu)e\end{pmatrix}.
 $$
-若在前两个坐标换酉基 $W$，新表示为 $U'=W^*UW,\ v'=W^*v$、$e'=e$。套入同一公式后所得上方块和交叉块只是原来的 $W^*\,(\cdot)\,W$ 与 $W^*(\cdot)$，即整个导数矩阵按 $\operatorname{diag}(W,1)$ 作酉换基。线性映射本身不依赖那一重谱空间的具体基。
+若在前两个坐标换酉基 $W$，新表示为 $U'=W^*UW,\ v'=W^*v$、$e'=e$。代入相同的导数公式后所得上方块和交叉块只是原来的 $W^*\,(\cdot)\,W$ 与 $W^*(\cdot)$，即整个导数矩阵按 $\operatorname{diag}(W,1)$ 作酉换基。线性映射本身不依赖该重特征空间的具体基。
 
 </div>
 
@@ -1385,13 +1385,13 @@ $$
 $$
 X=\begin{pmatrix}1/4&4/5\\4/5&-1/3\end{pmatrix}.
 $$
-$SX+XS$ 的对应项依次为 $4(1/4)=1$、$5(4/5)=4$、$5(4/5)=4$、$6(-1/3)=-2$，正好得到 $E$。这也显示非对角元的分母必须同时取两边的特征值。
+$SX+XS$ 的对应项依次为 $4(1/4)=1$、$5(4/5)=4$、$5(4/5)=4$、$6(-1/3)=-2$，即得 $E$。由此可见非对角元的分母必须同时取两边的特征值。
 
 </div>
 
 <div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
 
-**解。** 此处 $s=\sqrt a,t=\sqrt b$，还知道 $\|A-B\|_{\rm op}=|a-b|$，因为第二坐标差为零。第一条的左边为 $|\sqrt a-\sqrt b|$，等于 $|a-b|/(\sqrt a+\sqrt b)$，所以取等。第二条的左边为 $|a^{-1/2}-b^{-1/2}|=|\sqrt a-\sqrt b|/(\sqrt a\sqrt b)=|a-b|/[st(s+t)]$，也取等。所以不必构造非对易例子，两个估计的常数已经由标量差决定。
+**解。** 此处 $s=\sqrt a,t=\sqrt b$，还知道 $\|A-B\|_{\rm op}=|a-b|$，因为第二坐标差为零。第一条的左边为 $|\sqrt a-\sqrt b|$，等于 $|a-b|/(\sqrt a+\sqrt b)$，所以取等。第二条的左边为 $|a^{-1/2}-b^{-1/2}|=|\sqrt a-\sqrt b|/(\sqrt a\sqrt b)=|a-b|/[st(s+t)]$，也取等。故这两个扰动界的常数已在可交换的对角矩阵情形下达到。
 
 </div>
 
@@ -1421,7 +1421,7 @@ $$
 
 <div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
 
-**解。** 取一维 $A=\delta$、$B=0$，其中 $0<\delta\le1$。平方根差为 $\sqrt\delta$，正好等于 (22.4) 的右边。如果存在固定的 $C$ 使 $\sqrt\delta\le C\delta^\alpha$，就有 $\delta^{1/2-\alpha}\le C$ 对全部这种 $\delta$ 成立；当 $\alpha>1/2$，令 $\delta\downarrow0$ 矛盾。由此精确指出，失去离零的距离后，即使在有界半正定矩阵集内，也不能统一改回较高的误差幂次。
+**解。** 取一维 $A=\delta$、$B=0$，其中 $0<\delta\le1$。平方根差为 $\sqrt\delta$，正好等于 (22.4) 的右边。如果存在固定的 $C$ 使 $\sqrt\delta\le C\delta^\alpha$，就有 $\delta^{1/2-\alpha}\le C$ 对全部这种 $\delta$ 成立；当 $\alpha>1/2$，令 $\delta\downarrow0$ 矛盾。因此不设正的最小谱值下界时，即使在有界半正定矩阵集内，也不能将 Hölder 指数统一提高。
 
 </div>
 
@@ -1461,18 +1461,18 @@ $$
 
 <div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
 
-**习题 23.4 解。** 任取 $x=(x_1,x_2)^T$，令 $y=(0,x_2+x_1)^T$、$z=(x_1,-x_1)^T$，则 $y+z=x$。$Ay=0$，且 $Bz=0$，所以代价为零，说明并联二次型恒为零。另一方面，两个值域是 $\operatorname{span}\{(1,0)^T\}$ 与 $\operatorname{span}\{(1,1)^T\}$，交集为零；(23.3) 也给 $A:B=0$。输入各自不为零，只是没有共同的代价方向。
+**习题 23.4 解。** 任取 $x=(x_1,x_2)^T$，令 $y=(0,x_2+x_1)^T$、$z=(x_1,-x_1)^T$，则 $y+z=x$。$Ay=0$，且 $Bz=0$，所以代价为零，说明并联二次型恒为零。另一方面，两个值域是 $\operatorname{span}\{(1,0)^T\}$ 与 $\operatorname{span}\{(1,1)^T\}$，交集为零；(23.3) 也给 $A:B=0$。两个输入矩阵均非零，但其值域的交空间为零。
 
 </div>
 
 <div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
 
-**习题 23.5 解。** 写 $T=(A+B)^\dagger B$。对未正则化的问题，$y_0=Tx,z_0=(I-T)x$ 是一组最优分拆。加上 $\varepsilon I$ 后，每组分拆只增加 $\varepsilon(\|y\|^2+\|z\|^2)$，故最小代价不降；用原最优分拆作新问题的候选又得
+**习题 23.5 解。** 写 $T=(A+B)^\dagger B$。对未正则化的问题，$y_0=Tx,z_0=(I-T)x$ 是一组最优分拆。加上 $\varepsilon I$ 后，每组分拆只增加 $\varepsilon(\|y\|^2+\|z\|^2)$，故最小代价不降；将原最优分拆代入正则化后的目标函数又得
 $$
 0\le x^T(A_\varepsilon:B_\varepsilon-A:B)x
 \le\varepsilon\bigl(\|Tx\|^2+\|(I-T)x\|^2\bigr).
 $$
-因此对所有单位向量右侧至多为 $\varepsilon(\|T\|_{\mathrm{op}}^2+\|I-T\|_{\mathrm{op}}^2)$。由于差为半正定，这也是其算子范数的上界，给出线性趋近。证明不曾要求 $U^\dagger$ 是可逆矩阵。
+因此对所有单位向量右侧至多为 $\varepsilon(\|T\|_{\mathrm{op}}^2+\|I-T\|_{\mathrm{op}}^2)$。由于差为半正定，这也是其算子范数的上界，给出关于正则化参数的线性误差界。证明不曾要求 $U^\dagger$ 是可逆矩阵。
 
 </div>
 
@@ -1491,19 +1491,19 @@ $$
 
 <div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
 
-**习题 24.2 解。** 第一坐标两输入皆一，三种平均在这里都是一。第二坐标上，调和、几何、算术依次为 $2/(1/4+1/16)=32/5,\ \sqrt{4\cdot16}=8,\ (4+16)/2=10$。所以三矩阵分别是 $\operatorname{diag}(1,32/5)$、$\operatorname{diag}(1,8)$ 与 $\operatorname{diag}(1,10)$。相邻差都是第一对角元为零、第二对角元为正，沿第一坐标轴取等，而沿其他非零且含第二坐标分量的方向严格。它们不是整矩阵相等，也不是严格正定差。
+**习题 24.2 解。** 第一坐标两输入皆一，三种平均在这里都是一。第二坐标上，调和、几何、算术依次为 $2/(1/4+1/16)=32/5,\ \sqrt{4\cdot16}=8,\ (4+16)/2=10$。所以三矩阵分别是 $\operatorname{diag}(1,32/5)$、$\operatorname{diag}(1,8)$ 与 $\operatorname{diag}(1,10)$。相邻差都是第一对角元为零、第二对角元为正，沿第一坐标轴取等，而沿其他非零且含第二坐标分量的方向严格。因此这些矩阵不相等，但相邻差仅为半正定而非正定。
 
 </div>
 
 <div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
 
-**习题 24.3 解。** Schur 补给可行条件 $I_2-X^2\succeq0$。因 $X$ 对称，等价于它的每个特征值都在 $[-1,1]$，又等价于 $-I_2\preceq X\preceq I_2$。所以 $X=\operatorname{diag}(-1,1)$ 虽有负特征值仍可行，最大元为 $I_2$。$X=0$ 显然也可行；若误设为方程 $X^2=I_2$，就会排除它。平方等式只是最大元达到边界时的一条性质，不是全部可行集的刻画。
+**习题 24.3 解。** Schur 补给可行条件 $I_2-X^2\succeq0$。因 $X$ 对称，等价于它的每个特征值都在 $[-1,1]$，又等价于 $-I_2\preceq X\preceq I_2$。所以 $X=\operatorname{diag}(-1,1)$ 虽有负特征值仍可行，最大元为 $I_2$。$X=0$ 亦为可行矩阵；若误设为方程 $X^2=I_2$，就会排除它。平方等式只是最大元达到边界时的一条性质，不是全部可行集的刻画。
 
 </div>
 
 <div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
 
-**习题 24.4 解。** 统一用 $A^{-1/2}$ 作合同，令 $C=A^{-1/2}BA^{-1/2}$。左端两输入变成 $C^s$ 与 $C^u$，共享同一份正交谱分解。故它们的加权几何平均等于 $(C^s)^{1-t}(C^u)^t=C^{s(1-t)+ut}$。搬回原坐标，就是所求的 $(A,B)$ 中间点。观测到这两输入在归一化后是同一张矩阵的幂，才可以相加指数；对四个任意矩阵不会同时落在这个一参数族里，不能把这个证明当一般的结合律。
+**习题 24.4 解。** 统一用 $A^{-1/2}$ 作合同，令 $C=A^{-1/2}BA^{-1/2}$。左端两输入变成 $C^s$ 与 $C^u$，共享同一份正交谱分解。故它们的加权几何平均等于 $(C^s)^{1-t}(C^u)^t=C^{s(1-t)+ut}$。施行逆合同变换，就是所求的 $(A,B)$ 中间点。归一化后的两个输入为同一正定矩阵的幂，故可利用同一谱分解合并指数；四个任意正定矩阵一般不具有这一共同谱幂表示，不能把这个证明当一般的结合律。
 
 </div>
 
@@ -1519,7 +1519,7 @@ $$
 \det(A\#_t B)=\det A\,(\det C)^t
 =(\det A)^{1-t}(\det B)^t.
 $$
-相同的行列式只保证路径保持行列式，不保证保持矩阵。例如 $A=I_2,B=\operatorname{diag}(4,1/4)$，则整条路径为 $\operatorname{diag}(4^t,4^{-t})$，各点行列式都为一，矩阵却不断变化。
+相同的行列式只保证路径保持行列式，不保证保持矩阵。例如 $A=I_2,B=\operatorname{diag}(4,1/4)$，则整条路径为 $\operatorname{diag}(4^t,4^{-t})$，路径上的行列式恒为一，但矩阵随参数变化。
 
 </div>
 
