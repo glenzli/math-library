@@ -4986,7 +4986,7 @@ $$
 
 <div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
 
-令 $K=\sum_{i=1}^n\mathbf1_{\{X_i=1\}}\sim\operatorname{Bin}(n,q)$，经验测度在点一的质量为 $K/n$。两个支撑点的距离为一，任何耦合将至少 $|K/n-q|$ 的质量从一个点移至另一点，而将公共质量置于对角线并耦合剩余质量可达到该成本。因此
+令 $K=\sum_{i=1}^n\mathbf1_{\{X_i=1\}}\sim\operatorname{Bin}(n,q)$，经验测度在点一的质量为 $K/n$。两个支撑点的距离为一，任何耦合将至少 $|K/n-q|$ 的质量从一个点移至另一点，而将公共质量置于对角线并将差额从质量过多的点运至另一点可达到该成本。因此
 
 $$
 W_p(\mu_n,\mu)^p=|K/n-q|.
@@ -5054,7 +5054,7 @@ $$
 
 <div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
 
-对任意固定 $x$，$F_n(x)$ 是独立 Bernoulli$(F(x))$ 变量的平均，故 $\mathbb E|F_n(x)-F(x)|\le\sqrt{F(x)(1-F(x))/n}$。由 Tonelli 定理及分布函数距离公式可得
+对任意固定 $x$，独立同分布的样本给出 $F_n(x)$ 为独立 Bernoulli$(F(x))$ 变量的平均，故 $\mathbb E|F_n(x)-F(x)|\le\sqrt{F(x)(1-F(x))/n}$。由 Tonelli 定理及分布函数距离公式可得
 
 $$
 \mathbb E W_1(\mu_n,\mu)
@@ -5210,7 +5210,7 @@ $$
 
 <div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
 
-第86章给 $\mathbb EW_p(\mu_n,\mu)^p\le C_{d,p}n^{-p/d}$，因为 $d>2p$。取 $c=1$ 和 $D=\sqrt d$，集中界给
+第86章给 $\mathbb EW_p(\mu_n,\mu)^p\le C_{d,p}n^{-p/d}$，因为 $d>2p$。对 $n\ge2$，取 $c=1$ 和 $D=\sqrt d$，集中界给
 
 $$
 \mathbb P\left(W_p(\mu_n,\mu)^p>
@@ -5231,7 +5231,7 @@ $$
 \le M_rR^{p-r}.
 $$
 
-目标测度的图耦合给出确定性误差上界 $(M_rR^{p-r})^{1/p}$。经验测度与其截断测度的图耦合成本至多样本位移的 $p$ 阶均值，其期望不超过同一数，应用 Markov 不等式可得以至少 $1-\eta$ 的概率相应误差不超过 $(M_rR^{p-r}/\eta)^{1/p}$。截断分布的集中不等式给出的误差界以至少 $1-\delta$ 的概率成立；两事件同时成立的概率至少为 $1-\eta-\delta$，不需要它们独立，三角不等式将三项误差相加即得结论。
+目标测度的图耦合给出确定性误差上界 $(M_rR^{p-r})^{1/p}$。经验测度与其截断测度的图耦合成本至多样本位移的 $p$ 阶均值，其期望不超过同一数，应用 Markov 不等式可得以至少 $1-\eta$ 的概率相应误差不超过 $(M_rR^{p-r}/\eta)^{1/p}$。截断分布的集中不等式给出的误差界以至少 $1-\delta$ 的概率成立；若 $\eta,\delta>0$ 且和小于一，则两事件同时成立的概率至少为 $1-\eta-\delta$，不需要它们独立，三角不等式将三项误差相加即得结论。
 
 现在固定 $M_r,\eta,\delta$ 等，令 $\omega_n=\varsigma_{n,d,p}+n^{-1/2}$，取 $R=\omega_n^{-1/r}$。两项尾部误差为 $O(R^{1-r/p})=O(\omega_n^{1/p-1/r})$。中间项的 $p$ 次方至多常数倍 $R^p\omega_n$，故取 $p$ 次方根也为 $O(R\omega_n^{1/p})=O(\omega_n^{1/p-1/r})$。因此采用该截断半径所得的整体概率误差界为 $O(\omega_n^{1/p-1/r})$，常数可以依赖固定的矩和风险容限。
 
@@ -5286,7 +5286,7 @@ $$
 \frac19\begin{pmatrix}2&1\\1&2\end{pmatrix}.
 $$
 
-上述两个正态分量具有非零协方差，故此加权绝对值和不能按独立半正态变量计算。
+上述两个中心高斯分量的平方协方差为 $2(1/9)^2>0$（由二元高斯四阶矩公式，亦可将第二分量分解为第一分量的线性函数与独立中心高斯余项求得）。故绝对值分量并不独立，不能按独立半正态变量计算该加权和。
 
 </div>
 
@@ -5330,12 +5330,12 @@ $$
 <\infty
 $$
 
-因为远端积分等于常数倍 $\int_e^\infty [x(\log x)^2]^{-1}dx<\infty$。但当 $x$ 大时 $F(x)\ge1/2$，故 $\sqrt{F(x)(1-F(x))}\ge (1/\sqrt2)/(x\log x)$，其积分发散。由第90.3节可知，按样本量平方根缩放的经验 Wasserstein-1 距离族不紧，由第90.2节知其期望趋于无穷。这个例子表明有限二阶矩不足以保证 $J(F)$ 有限。
+因为远端积分等于正的有限常数倍 $\int_e^\infty [x(\log x)^2]^{-1}dx<\infty$。但当 $x$ 大时 $F(x)\ge1/2$，故 $\sqrt{F(x)(1-F(x))}\ge (1/\sqrt2)/(x\log x)$，其积分发散。由第90.3节可知，按样本量平方根缩放的经验 Wasserstein-1 距离族不紧，由第90.2节知其期望趋于无穷。这个例子表明有限二阶矩不足以保证 $J(F)$ 有限。
 
 </div>
 <div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
 
-令 $J_R$ 和 $V_R$ 如第90.3节。由中心正态随机变量绝对值的期望公式及 Minkowski 积分不等式可得 $\mathbb EV_R=\sqrt{2/\pi}J_R$ 和 $\|V_R\|_2\le J_R$。令 $m_R=\mathbb EV_R>0$，将期望在 $V_R\le m_R/2$ 与补集分开，并对补集项应用 Cauchy–Schwarz：
+令 $J_R$ 和 $V_R$ 如第90.3节。由中心正态随机变量绝对值的期望公式及 Minkowski 积分不等式可得 $\mathbb EV_R=\sqrt{2/\pi}J_R$ 和 $\|V_R\|_2\le J_R$。取 $J_R>0$ 的截断区间，令 $m_R=\mathbb EV_R>0$，将期望在 $V_R\le m_R/2$ 与补集分开，并对补集项应用 Cauchy–Schwarz：
 
 $$
 m_R\le m_R/2+J_R\,\mathbb P(V_R>m_R/2)^{1/2}.

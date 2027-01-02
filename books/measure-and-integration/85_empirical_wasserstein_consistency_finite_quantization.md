@@ -4,13 +4,13 @@
 
 ## 85.1 有限值量化与经验测度的耦合
 
-令 $(S,d)$ 为 Polish 空间，固定 $1\le p<\infty$，$\mu$ 为其上满足 $\int d(x,x_0)^p d\mu(x)<\infty$ 的 Borel 概率测度。给定独立同分布的随机变量 $X_1,X_2,\ldots\sim\mu$，定义经验测度
+令 $(S,d)$ 为非空 Polish 空间，取基点 $x_0\in S$，固定 $1\le p<\infty$，$\mu$ 为其上满足 $\int d(x,x_0)^p d\mu(x)<\infty$ 的 Borel 概率测度。给定独立同分布的随机变量 $X_1,X_2,\ldots\sim\mu$，对每个整数 $n\ge1$ 定义经验测度
 
 $$
 \mu_n=\frac1n\sum_{i=1}^n\delta_{X_i}.
 $$
 
-经验测度由有限个点质量组成，故 $\mu_n\in\mathcal P_p(S)$。函数 $(X_1,\ldots,X_n)\mapsto W_p(\mu_n,\mu)$ 为 Borel 可测函数。按相同下标耦合两个样本序列，可得
+每个样本点的基点距离有限，且经验测度由有限个点质量组成，故 $\mu_n\in\mathcal P_p(S)$。函数 $(X_1,\ldots,X_n)\mapsto W_p(\mu_n,\mu)$ 为 Borel 可测函数。按相同下标耦合两个样本序列，可得
 
 $$
 W_p\left(\frac1n\sum_i\delta_{x_i},\frac1n\sum_i\delta_{y_i}\right)^p
@@ -32,11 +32,11 @@ W_p(\mu_n,\mu_n^{(m)})^p\le\frac1n\sum_{i=1}^n d(X_i,q_m(X_i))^p,\qquad
 W_p(\mu,\mu^{(m)})\le a_m.
 $$
 
-由有限 $p$ 阶矩条件可知，第一式右端的样本均值可积。
+由于量化距离的 $p$ 次方由基点距离的 $p$ 次方支配，第一式右端的样本均值可积。
 
 ## 85.2 几乎必然相合性
 
-对于固定 $m$，经验量化测度和目标量化测度集中于同一有限集 $\{z_1,\ldots,z_m\}$。以各不交分割单元的经验质量与总体质量构成向量 $u_n,u$，对各分割单元的示性函数应用强大数定律，可得 $u_{n,j}\to u_j$ 几乎必然。若该有限集的直径为 $D_m$，在每个原子处匹配其公共质量，再耦合剩余质量，得
+对于固定 $m$，经验量化测度和目标量化测度集中于同一有限集 $\{z_1,\ldots,z_m\}$。以各不交分割单元的经验质量与总体质量构成向量 $u_n,u$，对各分割单元的示性函数应用强大数定律，可得 $u_{n,j}\to u_j$ 几乎必然。若该有限集的直径为 $D_m$，在每个原子处匹配其公共质量；若剩余质量为正，将剩余两测度的乘积除以共同剩余质量，得
 
 $$
 W_p(\mu_n^{(m)},\mu^{(m)})^p\le
@@ -76,11 +76,11 @@ $$
 \mathbb E W_p(\mu_n,\mu)^p\longrightarrow0.
 $$
 
-这里无须更高阶矩；上式只要求有限 $p$ 阶矩，而非有限 $2p$ 阶矩。由 Markov 和 Jensen，可分别获得依概率收敛及 $\mathbb E W_p(\mu_n,\mu)\to0$。
+这里无须更高阶矩；上式只要求有限 $p$ 阶矩，而非有限 $2p$ 阶矩。由 Markov 不等式及 Jensen 不等式（对概率空间上的距离随机变量）可分别得到依概率收敛及 $\mathbb E W_p(\mu_n,\mu)\to0$。
 
 ## 85.4 有限量化的定量误差上界
 
-设有限量化的分割单元的总体质量为 $u_j$，经验频率 $u_{n,j}$。其方差为 $u_j(1-u_j)/n$。由 Cauchy–Schwarz，
+设有限量化的分割单元的总体质量为 $u_j$，经验频率 $u_{n,j}$。由于经验频率是独立同分布的 Bernoulli 示性变量的均值，其方差为 $u_j(1-u_j)/n$。由 Cauchy–Schwarz，
 
 $$
 \mathbb E\sum_j|u_{n,j}-u_j|\le

@@ -4,7 +4,7 @@
 
 ## 90.1 尾积分条件与分布收敛的充分性
 
-沿用第89章 $F,F_n,G_n,V_n=\sqrt n W_1(\mu_n,\mu)$，假设 $\mu$ 有有限一阶矩。定义下列可取无穷值的非负积分
+沿用第89章 $F,F_n,G_n,V_n=\sqrt n W_1(\mu_n,\mu)$，假设 $\mu$ 有有限一阶矩。定义下列可取无穷值的 Lebesgue 积分
 
 $$
 J(F)=\int_{\mathbb R}\sqrt{F(x)(1-F(x))}\,dx.
@@ -16,9 +16,9 @@ $$
 \left\|\int_A|G_n(x)|dx\right\|_2\le\int_A\sqrt{F(x)(1-F(x))}\,dx.
 $$
 
-依据同样的 Minkowski 积分不等式，布朗桥积分亦满足该上界（无界情形可先在有界区间截断，再应用单调收敛）。若 $J(F)<\infty$，尾部区域 $A=\mathbb R\setminus[-R,R]$ 的上界随 $R\to\infty$ 趋零，且对 $n$ 一致。特别地，全空间上的桥积分 $V=\int_{\mathbb R}|B(F(x))|dx$ 属于 $L^2$，$\|V_n\|_2,\|V\|_2\le J(F)$。
+依据同样的 Minkowski 积分不等式，布朗桥积分亦满足该上界（对经验过程及布朗桥，均可先在有界区间截断，再对非负积分及其平方应用单调收敛定理）。若 $J(F)<\infty$，尾部区域 $A=\mathbb R\setminus[-R,R]$ 的上界随 $R\to\infty$ 趋零，且对 $n$ 一致。特别地，全空间上的桥积分 $V=\int_{\mathbb R}|B(F(x))|dx$ 属于 $L^2$，$\|V_n\|_2,\|V\|_2\le J(F)$。
 
-结合第89章有限区间的分布收敛、上述尾积分的一致趋零性质以及任意有界 Lipschitz 测试函数（先截断、再令样本量趋无穷、最后令 $R\to\infty$），可得
+结合第89章有限区间的分布收敛、上述尾积分的一致趋零性质，对任意有界 Lipschitz 测试函数以 Lipschitz 常数乘尾部 $L^2$ 范数控制截断误差（先截断、再令样本量趋无穷、最后令 $R\to\infty$），可得
 
 $$
 \boxed{\sqrt n W_1(\mu_n,\mu)\ \Longrightarrow\ \int_{\mathbb R}|B(F(x))|dx}
@@ -42,7 +42,7 @@ $$
 =\mathbb EV=\sqrt{\frac2\pi}J(F).
 $$
 
-若 $J(F)=\infty$，则对非负函数 $\mathbb E|G_n(x)|$ 使用 Fatou 引理，得 $\liminf_n \mathbb EV_n=\infty$，即期望趋于无穷。故 $\sup_n\sqrt n\,\mathbb EW_1<\infty$ 当且仅当 $J(F)<\infty$（这里每个 $\mathbb EW_1$ 因有限一阶矩仍有限）。期望趋于无穷本身不蕴含分布族不紧，后者还需下节证明。
+若 $J(F)=\infty$，则对非负函数 $\mathbb E|G_n(x)|$ 使用 Fatou 引理，得 $\liminf_n \mathbb EV_n=\infty$，即期望趋于无穷。故 $\sup_n\sqrt n\,\mathbb EW_1<\infty$ 当且仅当 $J(F)<\infty$（每个 $\mathbb EW_1$ 仍有限，因为由三角不等式经原点点质量耦合可得期望至多 $2\int|x|d\mu(x)$）。期望趋于无穷本身不蕴含分布族不紧，后者还需下节证明。
 
 ## 90.3 紧性的必要条件
 
@@ -74,7 +74,7 @@ $$
 \ge\mathbb P(V_R>K)\ge\frac1{2\pi}.
 $$
 
-由于该正下界与 $K$ 无关，$(V_n)$ 不紧。反之，$J(F)<\infty$ 时，统一二阶矩上界蕴含紧性。所以 $J(F)<\infty$ 与紧性等价。此处的必要性只给足以排除紧性的尾概率下界，并未声称 $V_n\to\infty$ 依概率成立。
+由于该正下界与 $K$ 无关，$(V_n)$ 不紧。反之，$J(F)<\infty$ 时，统一二阶矩上界通过 Markov 不等式蕴含紧性。所以 $J(F)<\infty$ 与紧性等价。此处的必要性只给足以排除紧性的尾概率下界，并未声称 $V_n\to\infty$ 依概率成立。
 
 ## 90.4 二阶矩收敛及例子
 
@@ -85,14 +85,14 @@ $$
 =n^{-1}\mathbb EY_1^4+3(1-1/n)(\mathbb EY_1^2)^2\le4 .
 $$
 
-由 Minkowski，$\|V_n[a,b]\|_4\le4^{1/4}(b-a)$。因此局部统计量的平方构成均匀可积族，结合第89章的分布收敛，其二阶矩收敛至桥积分的二阶矩。再取 $[a,b]=[-R,R]$ 并逐步扩大区间，利用第90.1节的统一 $L^2$ 尾界及 $|\|V_n\|_2-\|V_n[-R,R]\|_2|\le\|V_n-V_n[-R,R]\|_2$，得到
+由 Minkowski，$\|V_n[a,b]\|_4\le4^{1/4}(b-a)$。因此由上述四阶矩一致有界性可知，局部统计量的平方构成均匀可积族，结合第89章的分布收敛，其二阶矩收敛至桥积分的二阶矩。再取 $[a,b]=[-R,R]$ 并逐步扩大区间，利用第90.1节的统一 $L^2$ 尾界及 $|\|V_n\|_2-\|V_n[-R,R]\|_2|\le\|V_n-V_n[-R,R]\|_2$，得到
 
 $$
 \mathbb EV_n^2\longrightarrow\mathbb EV^2,\qquad
 \operatorname{Var}V_n\longrightarrow\operatorname{Var}V.
 $$
 
-例如，若 $\mu$ 为 $[0,1]$ 上均匀分布，$J(F)=\int_0^1\sqrt{x(1-x)}dx=\pi/8$，所以 $\sqrt n\,\mathbb E W_1\to\sqrt{2\pi}/8$。若总体为 Pareto 分布，$F(x)=0$ 当 $x<1$，$F(x)=1-x^{-\alpha}$ 当 $x\ge1$，有限一阶矩等价于 $\alpha>1$。当 $x$ 充分大时 $\sqrt{F(x)(1-F(x))}\asymp x^{-\alpha/2}$，故样本量平方根缩放后紧性的条件恰为 $\alpha>2$；$1<\alpha\le2$ 时虽然 Wasserstein-1 距离有限，按样本量平方根缩放后的距离族却不紧。更一般地，有限 $2+\epsilon$ 阶矩通过 Markov 尾界蕴含 $J(F)<\infty$，而有限二阶矩本身未必足够。
+例如，若 $\mu$ 为 $[0,1]$ 上均匀分布，$J(F)=\int_0^1\sqrt{x(1-x)}dx=\pi/8$，所以 $\sqrt n\,\mathbb E W_1\to\sqrt{2\pi}/8$。若总体为参数 $\alpha>0$ 的 Pareto 分布，$F(x)=0$ 当 $x<1$，$F(x)=1-x^{-\alpha}$ 当 $x\ge1$，有限一阶矩等价于 $\alpha>1$。当 $x$ 充分大时 $\sqrt{F(x)(1-F(x))}\asymp x^{-\alpha/2}$，故样本量平方根缩放后紧性的条件恰为 $\alpha>2$；$1<\alpha\le2$ 时虽然 Wasserstein-1 距离有限，按样本量平方根缩放后的距离族却不紧。更一般地，对任意 $\epsilon>0$，有限 $2+\epsilon$ 阶矩通过 Markov 尾界蕴含 $J(F)<\infty$，而有限二阶矩本身未必足够。
 
 ## 90.5 习题
 
