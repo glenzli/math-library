@@ -356,32 +356,32 @@
     {
       "id": "complexification-and-conjugation-invariant-subspaces",
       "file": "67_complexification_and_conjugation_invariant_subspaces.md",
-      "title": "第六十七章　实空间的复化与共轭不变子空间：复数计算结果什么时候能返回实空间"
+      "title": "第六十七章　实向量空间的复化与共轭不变子空间"
     },
     {
       "id": "realification-and-real-linear-complex-maps",
       "file": "68_realification_and_real_linear_complex_maps.md",
-      "title": "第六十八章　复空间的实化与实线性映射：怎样分开复线性和共轭线性作用"
+      "title": "第六十八章　复空间的实化与实线性映射的分解"
     },
     {
       "id": "vandermonde-and-polynomial-interpolation",
       "file": "69_vandermonde_and_polynomial_interpolation.md",
-      "title": "第六十九章　Vandermonde 矩阵与多项式插值：为什么不同节点能决定唯一多项式"
+      "title": "第六十九章　Vandermonde 矩阵与多项式插值"
     },
     {
       "id": "hermite-interpolation-and-confluent-vandermonde",
       "file": "70_hermite_interpolation_and_confluent_vandermonde.md",
-      "title": "第七十章　Hermite 插值与合流 Vandermonde 矩阵：在节点上同时指定值和导数"
+      "title": "第七十章　Hermite 插值与合流 Vandermonde 矩阵"
     },
     {
       "id": "finite-differences-and-binomial-basis",
       "file": "71_finite_differences_and_binomial_basis.md",
-      "title": "第七十一章　有限差分与二项式基：等距节点上的多项式怎样逐阶降次"
+      "title": "第七十一章　有限差分与二项式基"
     },
     {
       "id": "orthogonal-polynomials-and-three-term-recurrence",
       "file": "72_orthogonal_polynomials_and_three_term_recurrence.md",
-      "title": "第七十二章　正交多项式与三项递推：如何在多项式空间中构造一组适合内积的基"
+      "title": "第七十二章　正交多项式与三项递推"
     },
     {
       "id": "gaussian-quadrature-and-positive-weights",
