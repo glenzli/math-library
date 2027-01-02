@@ -5,6 +5,8 @@
 ## 88.1 先确定何谓最高阶部分
 
 令 $g$ 为 $n$ 维光滑流形上的正定度量，记 Ricci 流的右端为 $\mathscr P(g)=-2\operatorname{Ric}_g$，取任意对称协变二阶张量 $h$ 作为度量的微小变分。第四十六章给联络变分
+
+局部变分 $g+\epsilon h$ 的正定性为开条件，因此任意对称 $h$ 都是允许的切向变分。在紧流形上若 $h$ 光滑，$\epsilon$ 可统一取充分小；主符号的计算本身只涉及局部。
 $$
  C^k{}_{ij}=\tfrac12g^{k\ell}
        (\nabla_i h_{j\ell}+\nabla_j h_{i\ell}-\nabla_\ell h_{ij}),
@@ -21,6 +23,8 @@ $$
  \tag{88.1}
 $$
 这里 $\equiv$ 表示二阶主部相等，不是全张量等式。对于固定非零协向量 $\xi$，约定 Fourier 主符号以 $\partial_j\mapsto i\xi_j$ 替换最高阶普通导数。由 (88.1)，
+
+以 $i\xi$ 替换导数的约定使 Laplace 主符号为负标量。这里主符号是点态作用于 $\operatorname{Sym}^2T_x^*M$ 的线性算子，不是整个 Ricci 流的空间谱。
 $$
  \sigma_\xi(D\mathscr P_g)h_{ij}
     =-|\xi|_g^2 h_{ij}-\xi_i\xi_j\operatorname{tr}_gh
@@ -45,7 +49,11 @@ $$
 $$
 核的维数为 $n$，故 Ricci 流的完整度量方程并非逐分量独立的严格抛物系统。
 
+事实上记 $c=|\xi|^2$，主符号的像恰为任意横向对称块 $k_{ab}$ 而 $k_{1a}=0$、$k_{11}=\sum_{a>1}k_{aa}$ 的张量。它与核交于零，且维数为 $n(n-1)/2$，故 $\operatorname{Sym}^2 T_x^*M$ 是像与核直和。像上算子为 $-c I$，故全部特征值为零与 $-c$，重数分别为 $n$ 与 $n(n-1)/2$；这一分解未必关于原张量内积正交。
+
 更本质的原因是同时拉回度量与几何张量后方程形式不变。若 $\psi$ 是任意**不随时间变化**的微分同胚，则 $\psi^*g(t)$ 满足同样的 Ricci 流方程，因为 $\operatorname{Ric}_{\psi^*g}=\psi^*\operatorname{Ric}_g$。若 $\psi_t$ 随时间变化，拉回的导数还会出现 Lie 导数，所以不能把任意时间变化的重参数化都说成原方程的解。
+
+若已给随时间变化的微分同胚 $\psi_t$，令 $Y_t=\partial_t\psi_t\circ\psi_t^{-1}$，则 $\partial_t(\psi_t^*g_t)=\psi_t^*(\partial_tg_t+\mathcal L_{Y_t}g_t)$。对已给几何流，只有在各时刻 $\mathcal L_{Y_t}g_t=0$ 时，这样的拉回仍满足无修正方程。
 
 ## 88.3 选一套参考联络，把退化方向补上
 
@@ -65,6 +73,8 @@ $$
  DW_g(h)^k\equiv\nabla_i h^{ik}-\tfrac12\nabla^k\operatorname{tr}_g h.
 $$
 给 Lie 导数再求变分时，$\mathcal L_W h$ 只含 $h$ 的一阶导数，而 $\mathcal L_{DW(h)}g$ 给主要的二阶贡献：
+
+具体地，$DW_g(h)^k=(Dg^{-1})(h)^{ij}(\Gamma(g)^k_{ij}-\Gamma(\bar g)^k_{ij})+g^{ij}C^k{}_{ij}$，前项关于变分为零阶，后项的一阶部分由联络变分式确定。Lie 项变分的最高阶来自 $\mathcal L_{DW_g(h)}g$。
 $$
  D(\mathcal L_Wg)(h)_{ij}
  \equiv\nabla_i\nabla^k h_{kj}+\nabla_j\nabla^k h_{ki}
@@ -98,6 +108,8 @@ $$
  \tag{88.7}
 $$
 该方程为各分量共享同一正定主系数矩阵的拟线性抛物系统。在度量及逆度量具有一致界的局部时空区域内，空间主部一致椭圆。这里建立的是方程的主部结构，拟线性系统的短时间存在仍需抛物型方程的相应定理。
+
+若在坐标紧域中 $cI\le g\le CI$（$0<c\le C<\infty$），则 $C^{-1}|\xi|_{\mathbb R^n}^2\le g^{ab}\xi_a\xi_b\le c^{-1}|\xi|_{\mathbb R^n}^2$。各分量的主系数为同一矩阵，故在固定分量内积下得到一致抛物性。
 
 ## 88.4 修正方程如何严格返回几何方程
 

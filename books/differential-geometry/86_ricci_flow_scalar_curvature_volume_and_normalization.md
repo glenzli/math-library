@@ -25,6 +25,8 @@ $$
 $$
 标量曲率方程由扩散项及非负的二次反应项组成。体积元的变化由 Ricci 张量的迹决定：标量曲率为正时局部体积密度减小，为负时增大。
 
+这里体积密度指固定流形的 Riemann 体积测度在同一局部坐标或固定正密度下的密度；其时间变化不要求给每个特征方向单独指定长度演化。
+
 令 $V(t)=\int_MdV_g$、$r(t)=V(t)^{-1}\int_M R\,dV_g$，由 (86.2) 得
 $$
  V'=-rV,\qquad
@@ -32,6 +34,13 @@ $$
  \tag{86.3}
 $$
 第二个等式中，紧致无边界条件使 $\int\Delta R$ 为零，$-R^2$ 项源于体积元的变化。因此 (86.2) 的非负反应项不直接保证任意维数下总标量曲率或体积的单调性。
+
+另由商法则可得未归一化平均标量曲率的精确变化率：
+$$
+ r'=2\langle|\operatorname{Ric}^{\circ}|^2\rangle_t+
+ \left(\frac2n-1\right)\langle(R-r)^2\rangle_t+\frac2n r^2,
+$$
+其中 $\langle u\rangle_t=V(t)^{-1}\int_Mu\,dV_g$、$\operatorname{Ric}^{\circ}=\operatorname{Ric}-(R/n)g$。事实上 $r'=2\langle|\operatorname{Ric}|^2\rangle_t-\langle R^2\rangle_t+r^2$；拆分无迹部分即得上式。
 
 ## 86.2 尺度可变，但空间维数不变
 
@@ -56,6 +65,8 @@ $$
 $$
 这个证明对 $R_0$ 正、负、零都成立，只要考虑的时间区间中 (86.5) 有有限值。特别地，$R_0>0$ 时右端在 $n/(2R_0)$ 处趋于正无穷；若流还光滑延伸至该时刻，紧性和光滑性会保证 $R$ 有界，矛盾。所以这给出光滑延拓时间上界，而不意味着奇异一定精确发生于该上界。
 
+由初始下界 $R_0\ge0$ 得标量曲率始终非负。若 $R_0>0$，凡从该初值开始的光滑区间 $[0,T)$，都有 $T\le n/(2R_0)$；不要求解一直存在到该上界。
+
 由 $V'/V=-r\le-y(t)$ 再积分，有
 $$
  V(t)\le V(0)(1-2R_0t/n)^{n/2}.
@@ -66,6 +77,8 @@ $$
 ## 86.3 精确模型：Einstein 因子可以各自改变尺度
 
 若 $g_0$ 是 Einstein 度量，$\operatorname{Ric}_{g_0}=\lambda g_0$，则取 $c(t)=1-2\lambda t>0$ 和 $g(t)=c(t)g_0$。常数倍度量具有相同的 Levi-Civita 联络和同一个 $(0,2)$ Ricci 张量，故 $g_t=-2\lambda g_0=-2\operatorname{Ric}_{g(t)}$。它的标量曲率与体积为
+
+这里 Einstein 常数 $\lambda$ 是在整个初始度量上固定的实常数。对于空间上一致的正倍率 $c(t)$，Christoffel 系数、混合曲率及协变 Ricci 张量不变，但其作为自伴线性算子的特征值乘 $c(t)^{-1}$，体积元乘 $c(t)^{n/2}$。
 $$
  R(t)=\frac{n\lambda}{c(t)},\qquad V(t)=c(t)^{n/2}V(0).
 $$
@@ -100,6 +113,8 @@ $$
 $$
 式 (86.8) 为固定总体积的归一化 Ricci 流。对于其任意给定光滑解，体积元的变化率为 $(\widehat r-\widehat R)dV_{\widehat g}$，在全流形上的积分为零；但点态体积密度并不必保持不变。
 
+该时间重参数化可逆地构造：若给定归一化流 $\widehat g(s)$，解 $a'(s)=-(2/n)\widehat r(s)a(s)$、$a(0)=1$，定义 $t(s)=\int_0^s a(q)dq$，则 $g(t(s))=a(s)\widehat g(s)$。因 $a>0$ 而 $t$ 严格递增，按链式法则 $\partial_tg=a^{-1}(a'\widehat g+a\partial_s\widehat g)=-2\operatorname{Ric}_{\widehat g}=-2\operatorname{Ric}_g$。在给定光滑时间值域内成立，不能单独推出任一时间参数下的全局存在。
+
 将 (46.4) 再用于归一化方程，由 $\widehat r$ 空间常值可得
 $$
  \partial_s\widehat R
@@ -115,6 +130,8 @@ $$
  \tag{86.10}
 $$
 其中 $\operatorname{Ric}^{\circ}=\operatorname{Ric}-(\widehat R/n)\widehat g$。这一式来自 $|\operatorname{Ric}|^2=|\operatorname{Ric}^{\circ}|^2+\widehat R^2/n$，以及 $\langle \widehat R\rangle=\widehat r$。当 $n=2$ 时，Ricci 恒为度量乘 $\widehat R/2$，两项都为零。曲面情况因而有进一步的共形结构，下一章将单独利用。
+
+将 (86.9) 连同 $\partial_s dV=(\widehat r-\widehat R)dV$ 积分，得 $2\langle|\operatorname{Ric}|^2\rangle-\langle\widehat R^2\rangle+(1-2/n)\widehat r^2$；拆分无迹部分并使用方差恒等式后为 (86.10)。维数大于二时该式本身不保证平均标量曲率的单调方向。
 
 ## 习题
 

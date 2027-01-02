@@ -13,6 +13,8 @@ $$
 $$
 其中 $R^M$ 使用第十章的曲率号，$\{e_k\}$ 是当前时刻的任意正交标架，$R$ 不加上标时仅指标量曲率。上式与标架选择无关；总和可在一点上对角化 $P$ 后核对。对角化后 $\mathcal C_g(P)=\sum_k\lambda_k\langle R^M(\cdot,e_k)e_k,\cdot\rangle$ 是对称张量，由 Jacobi 曲率算子的自伴性可知。
 
+对于任意对称张量 $T$，有 $\mathcal C_g(g)=\operatorname{Ric}$、$\operatorname{tr}_g\mathcal C_g(T)=\langle T,\operatorname{Ric}\rangle$（见练习89.1）。前者由正交基缩并曲率，后者由曲率的两个反对称性调整指标后缩并。这些恒等式固定了本章的符号约定。
+
 由第四十六章的联络变分，对 $h=-2P$ 有
 $$
  C^k{}_{ij}
@@ -35,6 +37,8 @@ $$
                     -\sum_kP(e_k,R^M(e_k,e_i)e_j).
 $$
 第一个总和中 $\sum_kR^M(e_k,e_i)e_k=-B e_i$，由 Ricci 的缩并定义和输出两指标反对称性得到，故第一项等于 $(P^2)_{ij}=P(e_i,B e_j)$。对第二项，利用曲率前两个输入及内积输出两指标的反对称性，
+
+例如 $\langle\sum_k R^M(e_k,e_i)e_k,e_j\rangle=-\sum_k\langle R^M(e_k,e_i)e_j,e_k\rangle=-P_{ij}$，故第一项确为 $P(Be_i,e_j)=P(e_i,Be_j)$，其中 $B$ 自伴。
 $$
  \begin{aligned}
  -\sum_{k,\ell}P(e_k,e_\ell)\langle R^M(e_k,e_i)e_j,e_\ell\rangle
@@ -53,6 +57,8 @@ $$
 ## 89.2 抬起指标后少掉了一个二次项
 
 从度量演化 $\partial_tg=-2P$ 知有 $\partial_tg^{-1}=2g^{-1}Pg^{-1}$。所以在固定参数域上给 $B=g^{-1}P$ 求时间导数时，逆度量项恰好抵消 (89.3) 的最后一项，且固定时刻的 $\nabla g^{-1}=0$。故
+
+在固定坐标下 $\partial_tB=2g^{-1}Pg^{-1}P+g^{-1}\partial_tP$，第一项与 $g^{-1}(-2P^2)$ 相消。空间 Laplace 与抬指标交换使用的是当时 $\nabla g^{-1}=0$，并非逆度量不随时间变化。
 $$
  \boxed{(\partial_t-\Delta)B=2g^{-1}\mathcal C_g(P).}
  \tag{89.4}
@@ -91,6 +97,8 @@ $$
  \tag{89.7}
 $$
 而在 Ricci 主标架中，三个不同坐标二平面之间的曲率算子混合项也为零：对三个互异指标 $i,j,k$，$\operatorname{Ric}_{ij}=\langle R^M(e_k,e_i)e_j,e_k\rangle$，因为 Ricci 缩并其余两项为零。Riemann 曲率的对称性使所有不同二平面间的三个混合项均形如这一分量或其相反数；因此它们随 $\operatorname{Ric}_{ij}=0$ 消失。这解释了在三维，Ricci 算子可以确定完整的曲率算子，而不只恢复曲率迹。
+
+若取二向量正交基 $e_1\wedge e_2,e_1\wedge e_3,e_2\wedge e_3$，规定曲率算子满足 $\langle\mathcal R(e_i\wedge e_j),e_k\wedge e_\ell\rangle=\langle R^M(e_i,e_j)e_\ell,e_k\rangle$，则其对角元素为相应的 $K_{ij}$。Ricci 主标架中三个非对角元素均零。因此 (89.7) 恢复全部曲率分量，而不仅是三个坐标平面的曲率。
 
 现在考虑 Ricci 非负但恰有零特征值的一个点。设 $\lambda_1=0$，$\lambda_2,\lambda_3\ge0$。在这一方向，(89.4) 的纯代数反应（把扩散项与反应项分开）由 (89.6)、(89.7) 给
 $$
