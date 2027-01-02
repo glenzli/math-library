@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+<title id="title">二维临界 Sobolev 对数径向反例</title>
+<desc id="desc">横轴为 y=log(1/r)，对应从球边界向球心；纵轴为 f_n(r)。n=1、4、9 的折线从原点起分别以 1、1/2、1/3 的斜率到达 y=n，再保持高度 1、2、3。三条曲线的梯度平方积分均为 2π，而峰值随 n 的平方根增长。横轴截断于 10，平台实际延伸至无穷远。</desc>
+<rect x="1" y="1" width="758" height="438" rx="10" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" fill="#29394b" font-size="14">
+<text x="380" y="28" text-anchor="middle" font-size="19" font-weight="600">临界情形 d=p=2：恒定梯度能量与增长的峰值</text>
+<text x="380" y="52" text-anchor="middle" font-size="14" fill="#5f7083">fₙ(r)=min(n, log(1/r))/√n　　0&lt;r≤1</text>
+<g fill="none" stroke-width="3">
+<path d="M100 80H132" stroke="#a16a38"/><path d="M320 80H352" stroke="#22797d"/><path d="M530 80H562" stroke="#5e639f"/>
+</g>
+<text x="140" y="85" fill="#a16a38">n=1，斜率 1</text><text x="360" y="85" fill="#22797d">n=4，斜率 1/2</text><text x="570" y="85" fill="#5e639f">n=9，斜率 1/3</text>
+<g fill="none" stroke="#dce4eb" stroke-width="1">
+<path d="M80 260H680 M80 190H680 M80 120H680"/>
+<path d="M140 110V330 M320 110V330 M620 110V330" stroke-dasharray="4 4"/>
+</g>
+<g fill="none" stroke="#546579" stroke-width="1.5"><path d="M80 110V330H692"/><path d="M686 325L692 330L686 335"/></g>
+<text x="61" y="334" text-anchor="end">0</text><text x="61" y="264" text-anchor="end">1</text><text x="61" y="194" text-anchor="end">2</text><text x="61" y="124" text-anchor="end">3</text><text x="33" y="103">fₙ</text>
+<path d="M80 330L140 260H680" fill="none" stroke="#a16a38" stroke-width="3"/><circle cx="140" cy="260" r="4" fill="#a16a38"/><path d="M80 330L320 190H680" fill="none" stroke="#22797d" stroke-width="3"/><circle cx="320" cy="190" r="4" fill="#22797d"/><path d="M80 330L620 120H680" fill="none" stroke="#5e639f" stroke-width="3"/><circle cx="620" cy="120" r="4" fill="#5e639f"/>
+<g font-size="13"><text x="80" y="350" text-anchor="middle">0</text><text x="140" y="350" text-anchor="middle">1</text><text x="320" y="350" text-anchor="middle">4</text><text x="620" y="350" text-anchor="middle">9</text><text x="680" y="350" text-anchor="middle">10</text></g>
+<text x="380" y="374" text-anchor="middle">y=log(1/r)　（向右趋近球心，平台继续延伸）</text>
+<rect x="75" y="390" width="610" height="34" rx="5" fill="#edf4f6"/>
+<text x="380" y="412" text-anchor="middle" font-size="14">梯度能量 2π∫₀ⁿ(1/√n)²dy=2π　　峰值 √n</text>
+</g></svg>

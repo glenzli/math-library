@@ -116,6 +116,10 @@ $$
 $$
 换元为 $u=\log(1/r)$。但 $\|f_n\|_\infty=n^{1-1/d}\to\infty$。
 
+![二维临界 Sobolev 对数径向函数的三条折线剖面](figures/107_critical_sobolev_logarithmic_profiles.svg)
+
+图中仅取 $d=p=2$ 和 $n=1,4,9$，横坐标为 $y=\log(1/r)$ 而非径向距离 $r$，从左至右趋向球心。折线在 $y=n$ 进入平台；其梯度平方积分等于 $2\pi\int_0^n n^{-1}dy=2\pi$，而平台高度为 $\sqrt n$。这说明临界梯度能量保持不变时，峰值仍可增长。
+
 要把反例变成紧支撑光滑函数，取非负的 $\varphi\in C_c^\infty(B_1)$，使 $\int_{\mathbb R^d}\varphi=1$。令 $\varphi_\epsilon(x)=\epsilon^{-d}\varphi(x/\epsilon)$，并取 $F_n=f_n*\varphi_{\epsilon_n}$，其中 $0<\epsilon_n<e^{-n}/2$。核的支撑位于 $B_{\epsilon_n}$，完全落在 $f_n$ 的常值平台内，所以 $F_n(0)=f_n(0)$。若 $|x|\ge 1+\epsilon_n$，对于核支撑中的每个 $y$ 都有 $|x-y|>1$，故 $F_n(x)=0$。这样 $F_n$ 光滑且支撑在固定的 $B_2$ 内。
 
 局部 Lipschitz 函数的分布导数等于几乎处处导数，可沿坐标直线分部积分并应用 Fubini 定理证明。于是 $\nabla F_n=(\nabla f_n)*\varphi_{\epsilon_n}$，由 Minkowski 积分不等式及核的单位质量得到 $\|\nabla F_n\|_d\le\|\nabla f_n\|_d$、$\|F_n\|_d\le\|f_n\|_d$。因此即使在 $C_c^\infty(B_2)$ 中，也不存在由 $\|f\|_d+\|\nabla f\|_d$ 统一控制 $\|f\|_\infty$ 的有限常数。更精细的临界指数可积性需要另一套不等式。
