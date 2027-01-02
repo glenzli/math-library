@@ -536,32 +536,32 @@
     {
       "id": "euclidean-distance-matrices-and-centered-gram",
       "file": "103_euclidean_distance_matrices_and_centered_gram.md",
-      "title": "第一百零三章　欧氏距离矩阵与中心化 Gram 重建"
+      "title": "第一百零三章　欧氏距离平方矩阵与中心化 Gram 重建"
     },
     {
       "id": "conditionally-negative-type-and-exponential-kernels",
       "file": "104_conditionally_negative_type_and_exponential_kernels.md",
-      "title": "第一百零四章　条件负定型与指数核"
+      "title": "第一百零四章　条件负半定性与指数核"
     },
     {
       "id": "principal-components-and-centered-data-projections",
       "file": "105_principal_components_and_centered_data_projections.md",
-      "title": "第一百零五章　主成分与中心化数据的最优投影"
+      "title": "第一百零五章　主成分分析与最优平方投影"
     },
     {
       "id": "orthogonal-procrustes-and-rigid-alignment",
       "file": "106_orthogonal_procrustes_and_rigid_alignment.md",
-      "title": "第一百零六章　正交 Procrustes 问题与刚性对齐"
+      "title": "第一百零六章　正交 Procrustes 问题与刚性最小二乘对齐"
     },
     {
       "id": "column-pivoted-qr-and-rank-revelation",
       "file": "107_column_pivoted_qr_and_rank_revelation.md",
-      "title": "第一百零七章　列主元 QR 与秩揭示"
+      "title": "第一百零七章　列主元 QR 分解与秩判定"
     },
     {
       "id": "skeleton-decomposition-and-maximum-volume-minors",
       "file": "108_skeleton_decomposition_and_maximum_volume_minors.md",
-      "title": "第一百零八章　矩阵骨架分解与最大体积子式"
+      "title": "第一百零八章　矩阵骨架分解、Schur 补与最大体积子式"
     },
     {
       "id": "total-least-squares-and-attainment",
