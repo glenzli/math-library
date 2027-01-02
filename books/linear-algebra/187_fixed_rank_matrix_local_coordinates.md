@@ -8,7 +8,7 @@
 $$
 \mathcal M_r=\{A\in\mathbb F^{m\times n}:\operatorname{rank}A=r\}.
 $$
-先取 $r\ge1$ 且 $A\in\mathcal M_r$。根据秩的子式刻画，存在一个非零的 $r$ 阶子式。适当排列行、列后，将该子式对应的子矩阵置于左上角，记为
+先取 $r\ge1$ 且 $A\in\mathcal M_r$。根据秩的子式刻画，存在一个非零的 $r$ 阶子式。这里的行、列指标可分别选取，不要求该子式为主子式。适当排列行、列后，将该子式对应的子矩阵置于左上角，记为
 $$
 A=\begin{pmatrix}P&Q\\R&S\end{pmatrix},
 $$
@@ -80,7 +80,7 @@ $$
 $$
 U^*HV=\begin{pmatrix}H_{11}&H_{12}\\H_{21}&0\end{pmatrix}.
 $$
-在这组坐标下，$P_c,P_r$ 都对应前 $r$ 个坐标的投影（各自环境尺寸可能不同）。因此只留下 $H$ 的右下块的操作正是 $(I_m-P_c)H(I_n-P_r)$，故有 (187.5)。又 $I_n-P_r$ 的像为 $\ker A$，而 $I_m-P_c$ 的核为 $\operatorname{im}A$，故与定理中的基无关条件等价。$\square$
+在变换后的坐标中，列空间投影的矩阵为 $U^*P_cU=\operatorname{diag}(I_r,0_{m-r})$，行空间投影的矩阵为 $V^*P_rV=\operatorname{diag}(I_r,0_{n-r})$。因此只留下 $H$ 的右下块的操作正是 $(I_m-P_c)H(I_n-P_r)$，故有 (187.5)。又 $I_n-P_r$ 的像为 $\ker A$，而 $I_m-P_c$ 的核为 $\operatorname{im}A$，故与定理中的基无关条件等价。$\square$
 
 这个条件也给出切空间的维数：在适配的基中其余三个块可任取，右下块必须为零，故恰有 $r(m+n-r)$ 个独立域值坐标，与局部坐标数一致。
 
