@@ -4,7 +4,7 @@
 
 ## 158.1 复形映射与短正合列
 
-设 $A^\bullet,B^\bullet,C^\bullet$ 为有限余链复形，微分分别记为 $d_A^j,d_B^j,d_C^j$。为统一处理端点，规定在有限次数范围外所有空间及映射均为零。给定逐次映射 $i^j:A^j\to B^j$、$p^j:B^j\to C^j$，满足
+设 $A^\bullet,B^\bullet,C^\bullet$ 为同一数域上的有限维余链复形，微分分别记为 $d_A^j,d_B^j,d_C^j$。为统一处理端点，规定在有限次数范围外所有空间及映射均为零。给定逐次映射 $i^j:A^j\to B^j$、$p^j:B^j\to C^j$，满足
 $$
 d_B^ji^j=i^{j+1}d_A^j,\qquad
 d_C^jp^j=p^{j+1}d_B^j.
@@ -117,7 +117,7 @@ $$
 $$
 \chi(B)=\chi(A)+\chi(C).
 $$
-该结果不依赖连接映射是否为零，并由逐次维数可加性和 Euler–Poincaré 恒等式推出。各次上同调维数仍取决于相邻连接映射，不能仅根据同次数的原余链空间分解就直接相加。
+该结果不依赖连接映射是否为零，并由逐次维数可加性和 Euler–Poincaré 恒等式推出。各次上同调维数仍取决于相邻连接映射，不能仅根据同次数的原余链空间分解就直接相加。具体令 $s_j=\operatorname{rank}\delta_j$，由 $\ker i_*=\operatorname{im}\delta_{j-1}$ 及 $\operatorname{im}p_*=\ker\delta_j$ 可得 $\dim\operatorname{im}i_*=\dim H^j(A)-s_{j-1}$ 与 $\dim\operatorname{im}p_*=\dim H^j(C)-s_j$。又 $\ker p_*=\operatorname{im}i_*$，故 $\dim H^j(B)=\dim H^j(A)+\dim H^j(C)-s_{j-1}-s_j$。这给出相对于逐次维数可加性的准确修正，且其交替和中的连接秩项两两抵消。
 
 ## 习题
 

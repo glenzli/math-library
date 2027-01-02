@@ -4,7 +4,7 @@
 
 ## 157.1 两条短正合列之间的相容映射
 
-设所有向量空间都是有限维实或复向量空间，给定两条短正合列
+设所有向量空间均为同一数域 $\mathbb R$ 或 $\mathbb C$ 上的有限维向量空间，给定两条短正合列
 $$
 0\longrightarrow A\xrightarrow{i}B\xrightarrow{p}C\longrightarrow0,
 \qquad
@@ -69,13 +69,13 @@ $$
 
 在 $\ker h$ 处，若 $c=p(b)$ 且 $g(b)=0$，连接映射构造中的代表元为零，故 $\delta(c)=0$。反过来若 $\delta(c)=0$，选择提升 $b$ 及代表元 $a'$ 如 (157.2)。由 $a'\in\operatorname{im}f$，存在 $a$ 满足 $f(a)=a'$。于是 $g(b-i(a))=i'(a')-i'f(a)=0$，且 $p(b-i(a))=c$。故 $c$ 属于 $\ker g$ 在 $p$ 下的像。
 
-在 $\operatorname{coker}f$ 处，若 $[a']=\delta(c)$，则存在 $b$ 使 $i'(a')=g(b)$，因此 $\overline i'([a'])=0$。反过来若 $\overline i'([a'])=0$，则存在 $b\in B$ 使 $i'(a')=g(b)$。令 $c=p(b)$，有 $h(c)=p'g(b)=p'i'(a')=0$，所以 $c\in\ker h$。由连接映射定义 $\delta(c)=[a']$，得到所需反向包含。
+在 $\operatorname{coker}f$ 处，若 $[a']=\delta(c)$，先选取 $c$ 的提升 $b_0$ 及其对应的代表元 $a_0'$，满足 $i'(a_0')=g(b_0)$。对给定代表元 $a'$，由 $[a']=[a_0']$ 得 $a'-a_0'=f(a)$ 对某个 $a\in A$ 成立。于是 $b=b_0+i(a)$ 仍提升 $c$，且 $g(b)=i'(a')$。故 $\overline i'([a'])=0$。反过来若 $\overline i'([a'])=0$，则存在 $b\in B$ 使 $i'(a')=g(b)$。令 $c=p(b)$，有 $h(c)=p'g(b)=p'i'(a')=0$，所以 $c\in\ker h$。由连接映射定义 $\delta(c)=[a']$，得到所需反向包含。
 
 在 $\operatorname{coker}g$ 处，若 $[b']=\overline i'([a'])$，则 $\overline p'([b'])=0$，因为 $p'i'=0$。反过来若 $\overline p'([b'])=0$，则 $p'(b')=h(c)$ 对某个 $c\in C$ 成立。选 $b\in B$ 使 $p(b)=c$，由交换图有 $p'(b'-g(b))=0$，故存在 $a'\in A'$ 使 $b'-g(b)=i'(a')$。在余核中取类即得 $[b']=\overline i'([a'])$。
 
 最后 $\overline p'$ 满射，因为每个 $c'\in C'$ 都有某个 $b'\in B'$ 满足 $p'(b')=c'$，故诱导余核映射满射。从而序列正合。$\square$
 
-特别地，若连接映射为零，核序列和余核序列分别成为短正合列；若连接映射不为零，则连接映射刻画这两条截短序列的非正合性。
+特别地，若连接映射为零，核序列和余核序列分别成为短正合列。一般地，由 (157.3) 得 $\ker\delta=p(\ker g)$ 及 $\operatorname{im}\delta=\ker\overline i'$，故诱导同构 $(\ker h)/p(\ker g)\cong\ker\overline i'$。核序列右端满射性的缺失与余核序列左端单射性的缺失由同一连接像准确描述。
 
 ## 157.4 一个非零连接映射的例子
 
