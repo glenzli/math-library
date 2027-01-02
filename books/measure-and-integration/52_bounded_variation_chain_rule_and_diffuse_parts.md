@@ -4,7 +4,7 @@
 
 ## 52.1 Stieltjes 测度的原子与非原子分解
 
-设 $f:[a,b]\to\mathbb R$ 右连续、有界变差，$\Phi$ 在包含 $f$ 值域闭包的一个紧区间的邻域内为 $C^1$。沿用上一章在 $(a,b]$ 上的 Stieltjes 测度约定，不另给左端点 $a$ 分配初始质量。记 $\Delta f(x)=f(x)-f(x-)$（$a<x\le b$），$df^c=df-\sum_{x\in(a,b]}\Delta f(x)\delta_x$，即 $df$ 去掉所有原子后的部分。这个记号不表示一定对 Lebesgue 测度绝对连续；它还可能带有 Cantor 型的奇异连续部分。
+设 $f:[a,b]\to\mathbb R$ 右连续、有界变差，$\Phi$ 在包含 $f$ 值域闭包的一个紧区间的邻域内为 $C^1$。沿用上一章在 $(a,b]$ 上的 Stieltjes 测度约定，在左端点 $a$ 处无原子质量。记 $\Delta f(x)=f(x)-f(x-)$（$a<x\le b$），$df^c=df-\sum_{x\in(a,b]}\Delta f(x)\delta_x$，即 $df$ 的非原子部分。非原子部分不必对 Lebesgue 测度绝对连续，还可含有 Cantor 型的奇异连续部分。
 
 由于 $\Phi$ 在该紧区间上 Lipschitz，$\Phi(f)$ 仍为右连续 BV 函数。每个原子质量等于跳跃两端复合函数值之差：
 
