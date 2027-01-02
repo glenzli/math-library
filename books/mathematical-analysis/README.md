@@ -34,13 +34,13 @@
 - [研究资料与来源](SOURCES.md)
 
 24. [Rademacher 可微定理与方向一致性](24_rademacher_differentiability_and_directional_uniformity.md)
-25. [Whitney 立方体和大集合上的一阶吻合](25_whitney_cubes_and_large_set_c1_agreement.md)
+25. [多维 Whitney 一阶延拓与大测度紧集](25_whitney_cubes_and_large_set_c1_agreement.md)
 
 26. [McShane–Whitney 极值 Lipschitz 延拓](26_mcshane_whitney_extremal_lipschitz_extensions.md)
-27. [Kirszbraun 保常数延拓与 Hilbert 球交](27_kirszbraun_hilbert_ball_intersections.md)
-28. [度量导数、曲线长度与弧长参数](28_metric_derivatives_length_and_arclength.md)
-29. [Banach 层数、带权换元与截线计数](29_banach_crossing_counts_and_weighted_area.md)
-30. [Lipschitz 面积公式与降秩像](30_lipschitz_area_formula_and_rank_loss.md)
+27. [Kirszbraun 的 Hilbert 空间保常数延拓](27_kirszbraun_hilbert_ball_intersections.md)
+28. [度量导数、曲线长度与弧长参数化](28_metric_derivatives_length_and_arclength.md)
+29. [Banach 原像重数公式与带权一维换元](29_banach_crossing_counts_and_weighted_area.md)
+30. [Lipschitz 面积公式与降秩像的零测性](30_lipschitz_area_formula_and_rank_loss.md)
 31. [标量余面积公式与临界切片](31_scalar_coarea_and_critical_slices.md)
 
 32. [Gevrey 光滑类与平坦截断的准确阶](32_gevrey_classes_and_sharp_flat_cutoffs.md)

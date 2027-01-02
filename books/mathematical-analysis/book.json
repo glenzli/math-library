@@ -146,32 +146,32 @@
     {
       "id": "whitney-cubes-and-large-set-c1-agreement",
       "file": "25_whitney_cubes_and_large_set_c1_agreement.md",
-      "title": "第二十五章　怎样在一块大集合上同时保住函数和斜率"
+      "title": "第二十五章　多维 Whitney 一阶延拓与大测度紧集"
     },
     {
       "id": "mcshane-whitney-extremal-lipschitz-extensions",
       "file": "26_mcshane_whitney_extremal_lipschitz_extensions.md",
-      "title": "第二十六章　只给出一部分函数值，怎样补全所有点而不增加斜率"
+      "title": "第二十六章　McShane–Whitney 极值 Lipschitz 延拓"
     },
     {
       "id": "kirszbraun-hilbert-ball-intersections",
       "file": "27_kirszbraun_hilbert_ball_intersections.md",
-      "title": "第二十七章　值不是一个数，能不能仍不增加斜率地把它补出来"
+      "title": "第二十七章　Kirszbraun 的 Hilbert 空间保常数延拓"
     },
     {
       "id": "metric-derivatives-length-and-arclength",
       "file": "28_metric_derivatives_length_and_arclength.md",
-      "title": "第二十八章　没有向量相减，曲线还能有速度吗"
+      "title": "第二十八章　度量导数、曲线长度与弧长参数化"
     },
     {
       "id": "banach-crossing-counts-and-weighted-area",
       "file": "29_banach_crossing_counts_and_weighted_area.md",
-      "title": "第二十九章　来回经过同一高度，换元时为什么每次都要算进去"
+      "title": "第二十九章　Banach 原像重数公式与带权一维换元"
     },
     {
       "id": "lipschitz-area-formula-and-rank-loss",
       "file": "30_lipschitz_area_formula_and_rank_loss.md",
-      "title": "第三十章　一个面被折起来，面积该怎样数重数"
+      "title": "第三十章　Lipschitz 面积公式与降秩像的零测性"
     },
     {
       "id": "scalar-coarea-and-critical-slices",
