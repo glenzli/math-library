@@ -10,32 +10,32 @@ $$
 H(x,t)=\left(1-t+\frac{2t}{\|x\|}\right)x\qquad(x\in A,\ t\in I).
 $$
 
-$A$ 中没有零点，所以公式连续。比例系数为正，因而 $\|H(x,t)\|=(1-t)\|x\|+2t$。这是 $\|x\|$ 与 $2$ 的凸组合，位于 $[1,2]$。在 $t=0$ 时 $H$ 是恒等映射，在 $t=1$ 时为 $x\mapsto 2x/\|x\|$。若 $x\in S_2$，则比例系数恒为 $1$。所以末时刻的映射收缩到 $S_2$，且同伦全程固定 $S_2$。
+$A$ 中没有零点，所以公式连续。比例系数为正，因而 $\|H(x,t)\|=(1-t)\|x\|+2t$。这是 $\|x\|$ 与 $2$ 的凸组合，位于 $[1,2]$。在 $t=0$ 时 $H$ 是恒等映射，在 $t=1$ 时为 $x\mapsto 2x/\|x\|$。若 $x\in S_2$，则比例系数恒为 $1$。故同伦的末端映射为到 $S_2$ 的回缩，且整个同伦逐点固定 $S_2$。
 
 </div>
 
 <div data-mb-solution="homotopy-interval-endpoints-answer" data-mb-for="homotopy-interval-endpoints">
 
-**解答 1.2**　若这样的 $r:I\to\{0,1\}$ 存在，将其后复合包含映射 $\{0,1\}\hookrightarrow\mathbb R$，得到实值连续函数 $h$，满足 $h(0)=0$、$h(1)=1$。由中间值定理，存在 $t\in I$ 使 $h(t)=1/2$，与 $h(I)\subseteq\{0,1\}$ 矛盾。
+**解答 1.2**　若这样的 $r:I\to\{0,1\}$ 存在，与包含映射 $\{0,1\}\hookrightarrow\mathbb R$ 后复合，得到实值连续函数 $h$，满足 $h(0)=0$、$h(1)=1$。由中间值定理，存在 $t\in I$ 使 $h(t)=1/2$，与 $h(I)\subseteq\{0,1\}$ 矛盾。
 
 </div>
 
 <div data-mb-solution="homotopy-identity-cylinder-answer" data-mb-for="homotopy-identity-cylinder">
 
-**解答 1.3**　从 $(X\times I)\amalg X$ 到 $X\times I$，在第一支上取恒等映射，在第二支上取 $x\mapsto(x,0)$。两个公式对粘合的点取同一值，因而下降为连续映射 $M_{\operatorname{id}_X}\to X\times I$。反向映射取 $(x,s)\mapsto[x,s]$，由商映射在第一支上的限制给出。两映射的复合在每个代表上都是恒等，特别地 $j(x)=[x,0]$，所以 $j(X)$ 对应 $X\times\{0\}$。
+**解答 1.3**　从 $(X\times I)\amalg X$ 到 $X\times I$，第一分支上取恒等映射，第二分支上取 $x\mapsto(x,0)$。两个定义在被识别点上的取值一致，因而下降为连续映射 $M_{\operatorname{id}_X}\to X\times I$。逆映射取 $(x,s)\mapsto[x,s]$，由商映射在第一分支上的限制给出。两映射的复合在各等价类上的作用均为恒等，特别地 $j(x)=[x,0]$，所以 $j(X)$ 对应 $X\times\{0\}$。
 
 </div>
 
 <div data-mb-solution="homotopy-cone-two-points-answer" data-mb-for="homotopy-cone-two-points">
 
-**解答 1.4**　在两条柱线上分别取公式
+**解答 1.4**　在两个区间副本上分别定义
 
 $$
 (a,t)\longmapsto(\cos(\pi t),\sin(\pi t)),\qquad
 (b,t)\longmapsto(\cos(\pi t),-\sin(\pi t)).
 $$
 
-将 $y$ 送到 $(1,0)$，将锥顶代表 $v$ 送到 $(-1,0)$。两条柱线的 $t=0$ 都送到 $y$ 的像，$t=1$ 都送到 $v$ 的像。故公式下降为连续映射 $C_f\to S^1$。两条柱线分别一一覆盖去掉端点的上下半圆，故下降后的映射双射。$C_f$ 是两个闭区间与两个单点的有限余并的商，因而紧。连续双射 $C_f\to S^1$ 把闭集送成 Hausdorff 空间中的紧集，因此是闭映射，逆映射连续。
+将 $y$ 送到 $(1,0)$，将锥顶代表 $v$ 送到 $(-1,0)$。两个区间的 $t=0$ 都送到 $y$ 的像，$t=1$ 都送到 $v$ 的像。故公式下降为连续映射 $C_f\to S^1$。两个区间的内部与上下半圆去掉端点所得部分分别一一对应，故下降后的映射双射。$C_f$ 是两个闭区间与两个单点的有限不交并的商，因而紧。连续双射 $C_f\to S^1$ 把闭集送成 Hausdorff 空间中的紧集，因此是闭映射，逆映射连续。
 
 </div>
 
@@ -45,7 +45,7 @@ $$
 
 <div data-mb-solution="fundamental-group-basepoint-paths-answer" data-mb-for="fundamental-group-basepoint-paths">
 
-**解答 2.1**　令 $c=[\bar v*u]\in\pi_1(X,y)$，则 $c^{-1}=[\bar u*v]$。按照先走左边的乘法约定，对任意 $[\alpha]\in\pi_1(X,x)$，有
+**解答 2.1**　令 $c=[\bar v*u]\in\pi_1(X,y)$，则 $c^{-1}=[\bar u*v]$。按照从左至右的路径拼接约定，对任意 $[\alpha]\in\pi_1(X,x)$，有
 
 $$
 c\,\Phi_u([\alpha])\,c^{-1}
@@ -54,27 +54,27 @@ c\,\Phi_u([\alpha])\,c^{-1}
 =\Phi_v([\alpha]).
 $$
 
-中间两处 $u*\bar u$ 都可按命题 2.1 收缩为以 $x$ 为基点的常值路径。用于共轭的 $c$ 以 $y$ 为基点。
+中间两处 $u*\bar u$ 均由命题 2.1 端点固定同伦于以 $x$ 为基点的常值路径。用于共轭的 $c$ 以 $y$ 为基点。
 
 </div>
 
 <div data-mb-solution="fundamental-group-product-answer" data-mb-for="fundamental-group-product">
 
-**解答 2.2**　任意一条环路 $\gamma:I\to X\times Y$ 的两个坐标是以 $x,y$ 为基点的环路。反过来，对这样的环路 $\alpha,\beta$，$s\mapsto(\alpha(s),\beta(s))$ 是一条以 $(x,y)$ 为基点的环路。若在两个坐标中各有端点固定同伦，则将两张同伦逐点配对，得到积空间中的端点固定同伦。若已给定积空间里的端点固定同伦，两张投影又给出各自坐标中的端点固定同伦。因此两个对应下降为类上的互逆映射，且路径拼接的公式逐坐标运作，故是群同构。
+**解答 2.2**　任意一条环路 $\gamma:I\to X\times Y$ 的两个坐标是以 $x,y$ 为基点的环路。反过来，对这样的环路 $\alpha,\beta$，$s\mapsto(\alpha(s),\beta(s))$ 是一条以 $(x,y)$ 为基点的环路。若两个坐标中分别有端点固定同伦，取两同伦的乘积，得到积空间中的端点固定同伦。若已给定积空间里的端点固定同伦，与两个投影分别复合得到各坐标的端点固定同伦。因此两个对应诱导同伦类集合上的互逆映射，且路径拼接的公式与逐坐标取投影交换，故是群同构。
 
-把 $X,Y$ 都取为圆，第二章算得每个坐标的基本群为 $\mathbb Z$，所以 $\pi_1(S^1\times S^1)\cong\mathbb Z\times\mathbb Z$。两个坐标的整数分别记录在相应圆的生成环路上的指数。
+令 $X,Y$ 均为圆，第二章已证每个坐标的基本群为 $\mathbb Z$，所以 $\pi_1(S^1\times S^1)\cong\mathbb Z\times\mathbb Z$。两个坐标的整数分别记录在相应圆的生成环路上的指数。
 
 </div>
 
 <div data-mb-solution="fundamental-group-four-edges-answer" data-mb-for="fundamental-group-four-edges">
 
-**解答 2.3**　按照第二章的开集取法，$G_4$ 每一半都可缩，交叠处有四个道路连通分支。推论 2.6 给出三个自由生成元 $L_2=[P_2*\bar P_1]$、$L_3=[P_3*\bar P_1]$、$L_4=[P_4*\bar P_1]$，自由群的关系由字的拼接与逆对消去描述。将 $L_2,L_3,L_4$ 分别送到置换群 $S_3$ 中的 $(12),(23),\operatorname{id}$，由自由群的性质得到一个群同态。$(12)\circ(23)$ 把 $1$ 送到 $2$，而 $(23)\circ(12)$ 把 $1$ 送到 $3$。两个置换不交换，因此 $L_2$ 与 $L_3$ 也不交换。
+**解答 2.3**　按照第二章的开集取法，$G_4$ 相应的两个开集均可缩，其交集有四个道路连通分支。推论 2.6 给出三个自由生成元 $L_2=[P_2*\bar P_1]$、$L_3=[P_3*\bar P_1]$、$L_4=[P_4*\bar P_1]$，不存在除群公理所蕴含关系以外的生成元关系。将 $L_2,L_3,L_4$ 分别送到置换群 $S_3$ 中的 $(12),(23),\operatorname{id}$，由自由群的性质得到一个群同态。$(12)\circ(23)$ 把 $1$ 送到 $2$，而 $(23)\circ(12)$ 把 $1$ 送到 $3$。两个置换不交换，因此 $L_2$ 与 $L_3$ 也不交换。
 
 </div>
 
 <div data-mb-solution="fundamental-group-cylinder-answer" data-mb-for="fundamental-group-cylinder">
 
-**解答 2.4**　$j,r$ 分别把 $y,j(y)$ 送到 $j(y),y$，其中 $rj=\operatorname{id}_Y$。故 $r_*\circ j_*$ 是 $\pi_1(Y,y)$ 的恒等。命题 1.4 中从 $\operatorname{id}_{M_f}$ 到 $jr$ 的同伦固定 $j(Y)$。对一条以 $j(y)$ 为基点的环路，将该同伦限制到环路的像，在环路参数的两端都恒等于 $j(y)$。所以 $(jr)_*$ 是 $\pi_1(M_f,j(y))$ 的恒等。这给出 $j_*\circ r_*=\operatorname{id}$，两张诱导同态互为逆。
+**解答 2.4**　$j,r$ 分别把 $y,j(y)$ 送到 $j(y),y$，其中 $rj=\operatorname{id}_Y$。故 $r_*\circ j_*$ 是 $\pi_1(Y,y)$ 的恒等。命题 1.4 中从 $\operatorname{id}_{M_f}$ 到 $jr$ 的同伦固定 $j(Y)$。对一条以 $j(y)$ 为基点的环路，将该同伦与环路的参数映射复合，在环路参数的两端都恒等于 $j(y)$。所以 $(jr)_*$ 是 $\pi_1(M_f,j(y))$ 的恒等。这给出 $j_*\circ r_*=\operatorname{id}$，两个诱导同态互逆。
 
 </div>
 
@@ -84,13 +84,13 @@ $$
 
 <div data-mb-solution="cover-circle-action-answer" data-mb-for="cover-circle-action">
 
-**解答 3.1**　令 $j$ 对应纤维点 $\exp(2\pi i j/m)$。次数为 $k$ 的标准环路为 $t\mapsto\exp(2\pi i kt)$。从第 $j$ 个点出发的提升是 $t\mapsto\exp(2\pi i (j+kt)/m)$，因为取 $m$ 次方得到原环路。终点对应 $j+k$ 模 $m$。其余次数为 $k$ 的环路与这条标准环路端点固定同伦，所以由命题 3.3 得到同一终点。
+**解答 3.1**　令 $j$ 对应纤维点 $\exp(2\pi i j/m)$。次数为 $k$ 的标准环路为 $t\mapsto\exp(2\pi i kt)$。从第 $j$ 个点出发的提升是 $t\mapsto\exp(2\pi i (j+kt)/m)$，因为取 $m$ 次方得到原环路。终点对应 $j+k$ 模 $m$。任意次数为 $k$ 的环路与这条标准环路端点固定同伦，所以由命题 3.3 得到同一终点。
 
 </div>
 
 <div data-mb-solution="cover-torus-diagonal-answer" data-mb-for="cover-torus-diagonal">
 
-**解答 3.2**　对任何足够短的开弧 $U\subseteq S^1$，可在 $U$ 上选两个连续平方根。若目标为 $(u,v)\in U\times S^1$，则对每个平方根 $z$ 有唯一 $w=v/z$。这两个连续局部逆分别在原像的两个开分支中成立，因为 $z$ 位于 $z\mapsto z^2$ 的两张开片之一。所以 $P$ 为二重覆盖。对两个坐标环路，像分别在两坐标上取次数 $(2,1)$ 和 $(0,1)$。像子群生成于这两个向量，即 $2\mathbb Z\times\mathbb Z$。
+**解答 3.2**　对任何足够短的开弧 $U\subseteq S^1$，可在 $U$ 上选两个连续平方根。若目标为 $(u,v)\in U\times S^1$，则对每个平方根 $z$ 有唯一 $w=v/z$。这两个连续局部逆分别定义在原像中的两个开覆盖片上，因为 $z$ 位于 $z\mapsto z^2$ 的两张开片之一。所以 $P$ 为二重覆盖。对两个坐标环路，其像在两个坐标上的次数向量分别为 $(2,1)$ 和 $(0,1)$。像子群由这两个向量生成，即 $2\mathbb Z\times\mathbb Z$。
 
 </div>
 
@@ -100,7 +100,7 @@ $$
 
 <div data-mb-solution="cw-cylinder-extension-answer" data-mb-for="cw-cylinder-extension">
 
-**解答 4.1**　在 $(0,1)$ 处，$\lambda=2$，像为 $(0,0)$。在 $(3/4,1)$ 处，$\lambda=4/3$，像为 $(1,2/3)$。若 $|x|>0$，比较两个阈值。$1/|x|\le 2/(2-t)$ 等价于 $|x|\ge (2-t)/2$，此时像在侧面；相反的不等式使像在底面。等号时两项同时达到，像在底面的端点。
+**解答 4.1**　在 $(0,1)$ 处，$\lambda=2$，像为 $(0,0)$。在 $(3/4,1)$ 处，$\lambda=4/3$，像为 $(1,2/3)$。若 $|x|>0$，比较两个阈值。$1/|x|\le 2/(2-t)$ 等价于 $|x|\ge (2-t)/2$，此时像点位于侧面；相反的不等式下像点位于底面。等号成立时两个阈值相等，像在底面的端点。
 
 </div>
 
@@ -112,7 +112,7 @@ $$
 u\longmapsto \frac{(2u,\|u\|^2-1)}{1+\|u\|^2}\in S^n.
 $$
 
-当 $\|x\|\to1$，有 $\|u\|\to\infty$，像的前 $n$ 个坐标趋于零，末坐标趋于 $1$，且这一结论与方向无关。故可在全部边界点取北极，以连续方式延拓。所得映射经商给出 $D^n/S^{n-1}\to S^n$ 的连续双射。定义域紧且值域 Hausdorff，故为同胚。
+当 $\|x\|\to1$，有 $\|u\|\to\infty$，像的前 $n$ 个坐标趋于零，末坐标趋于 $1$，且这一结论与方向无关。故可在全部边界点定义映射值为北极，从而连续延拓。所得映射经商给出 $D^n/S^{n-1}\to S^n$ 的连续双射。定义域紧且值域 Hausdorff，故为同胚。
 
 </div>
 
@@ -122,13 +122,13 @@ $$
 
 <div data-mb-solution="singular-chain-constant-edge-answer" data-mb-for="singular-chain-constant-edge">
 
-**解答 5.1**　设 $\sigma:\Delta^2\to X$ 常值为 $x$。三条限制边都是常值路径 $c_x$，所以 $\partial\sigma=c_x-c_x+c_x=c_x$。因此常值路径是边界，在 $H_1(X)$ 中为零。
+**解答 5.1**　设 $\sigma:\Delta^2\to X$ 常值为 $x$。三个面限制均为常值路径 $c_x$，所以 $\partial\sigma=c_x-c_x+c_x=c_x$。因此常值路径是边界，在 $H_1(X)$ 中为零。
 
 </div>
 
 <div data-mb-solution="singular-homology-components-answer" data-mb-for="singular-homology-components">
 
-**解答 5.2**　两个道路连通分支给出 $H_0(X)=\mathbb Z^2$。设 $x,y$ 分别来自两区间，则 $[x]-[y]$ 生成总系数为零的子群 $\widetilde H_0(X)=\mathbb Z$。每条奇异单纯形的像连通，因此落在一份区间内，且边界也在同一份区间内。链复形是两区间链复形的直和。两者分别可缩，故 $H_1(X)=0$。
+**解答 5.2**　由两个道路连通分支得 $H_0(X)=\mathbb Z^2$。设 $x,y$ 分别属于两个区间，则 $[x]-[y]$ 生成总系数为零的子群 $\widetilde H_0(X)=\mathbb Z$。每条奇异单纯形的像连通，故包含于一个区间内，其边界的各项亦具有同样性质。因此奇异链复形为两个区间的奇异链复形直和。两者分别可缩，故 $H_1(X)=0$。
 
 </div>
 
@@ -138,20 +138,20 @@ $$
 
 <div data-mb-solution="relative-interval-ends-answer" data-mb-for="relative-interval-ends">
 
-**解答 6.1**　区间无正次同调，$H_0(I)=\mathbb Z$。$A$ 的同调仅在零次非零，且 $H_0(A)=\mathbb Z^2$。因而长正合列给出
+**解答 6.1**　区间的正次同调群为零，$H_0(I)=\mathbb Z$。$A$ 的同调仅在零次非零，且 $H_0(A)=\mathbb Z^2$。因而长正合列给出
 
 $$
 0\to H_1(I,A)\xrightarrow{\partial_*}\mathbb Z^2
 \xrightarrow{(a,b)\mapsto a+b}\mathbb Z\to H_0(I,A)\to0.
 $$
 
-所以 $H_0(I,A)=0$，$H_1(I,A)=\mathbb Z$，更高次数均为零。路径 $t\mapsto t$ 的边界为 $[1]-[0]$，生成中间加法同态的核，因此该路径给出 $H_1(I,A)$ 的生成元。
+所以 $H_0(I,A)=0$，$H_1(I,A)=\mathbb Z$，更高次数的相对同调群均为零。路径 $t\mapsto t$ 的边界为 $[1]-[0]$，生成中间加法同态的核，因此该路径给出 $H_1(I,A)$ 的生成元。
 
 </div>
 
 <div data-mb-solution="relative-circle-mv-answer" data-mb-for="relative-circle-mv">
 
-**解答 6.2**　两段开弧 $U,V$ 都可缩，故相应片段为
+**解答 6.2**　两个开弧 $U,V$ 都可缩，故约化 Mayer–Vietoris 序列的相应片段为
 
 $$
 0\longrightarrow\widetilde H_1(S^1)
@@ -159,7 +159,7 @@ $$
 \longrightarrow 0.
 $$
 
-取交叠的两分支各一点 $p,q$。沿 $U$ 从 $p$ 走到 $q$，记为 $u$，再沿 $V$ 从 $q$ 走回 $p$，记为 $v$。链 $u+v$ 为闭链，连接像由 $\partial u$ 给出，即 $[q]-[p]$。该点差生成 $\widetilde H_0(U\cap V)$，所以环路生成圆的一次同调。
+在交集的两个道路连通分支中各取一点 $p,q$。在 $U$ 中选取从 $p$ 到 $q$ 的路径 $u$，在 $V$ 中选取从 $q$ 到 $p$ 的路径 $v$。链 $u+v$ 为闭链，连接像由 $\partial u$ 给出，即 $[q]-[p]$。该零次同调类之差生成 $\widetilde H_0(U\cap V)$，故该环路的同调类为圆的一次同调群的生成元。
 
 </div>
 
