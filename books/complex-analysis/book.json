@@ -646,32 +646,32 @@
     {
       "id": "cantor-julia-lyapunov-multifractal-legendre-spectrum",
       "file": "127_cantor_julia_lyapunov_multifractal_legendre_spectrum.md",
-      "title": "第一百二十七章 Cantor Julia 的 Lyapunov 多重分形与 Legendre 维数谱"
+      "title": "第一百二十七章 Cantor Julia 集的 Lyapunov 多重分形与 Legendre 维数谱"
     },
     {
       "id": "cantor-julia-endpoint-entropy-spectrum-block-concatenation",
       "file": "128_cantor_julia_endpoint_entropy_spectrum_block_concatenation.md",
-      "title": "第一百二十八章 Cantor Julia 端点指数谱与受控符号块拼接"
+      "title": "第一百二十八章 Cantor Julia 集的端点指数维数谱与符号块拼接"
     },
     {
       "id": "cantor-julia-irregular-lyapunov-sets-and-interval-spectra",
       "file": "129_cantor_julia_irregular_lyapunov_sets_and_interval_spectra.md",
-      "title": "第一百二十九章 Cantor Julia 不规则 Lyapunov 点集及区间极限谱"
+      "title": "第一百二十九章 Cantor Julia 集的 Lyapunov 不规则集与区间维数谱"
     },
     {
       "id": "cantor-julia-transfer-operator-coupling-spectral-gap",
       "file": "130_cantor_julia_transfer_operator_coupling_spectral_gap.md",
-      "title": "第一百三十章 Cantor Julia 转移算子的正特征函数与耦合谱隙"
+      "title": "第一百三十章 Cantor Julia 系统的转移算子、正特征函数与谱隙"
     },
     {
       "id": "cantor-julia-analytic-pressure-asymptotic-variance-strict-curvature",
       "file": "131_cantor_julia_analytic_pressure_asymptotic_variance_strict_curvature.md",
-      "title": "第一百三十一章 Cantor Julia 解析压力、渐近方差及严格正曲率"
+      "title": "第一百三十一章 Cantor Julia 系统的解析压力、渐近方差及压力二阶导数正性"
     },
     {
       "id": "meromorphic-nevanlinna-characteristic-first-fundamental-theorem",
       "file": "132_meromorphic_nevanlinna_characteristic_first_fundamental_theorem.md",
-      "title": "第一百三十二章 亚纯函数的 Nevanlinna 特征与第一基本定理"
+      "title": "第一百三十二章 亚纯函数的 Nevanlinna 特征函数与第一基本定理"
     },
     {
       "id": "ahlfors-shimizu-spherical-area-and-rationality",
