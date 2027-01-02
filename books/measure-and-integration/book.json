@@ -376,12 +376,12 @@
     {
       "id": "finite-stochastic-order-and-monotone-coupling-via-flow",
       "file": "73_finite_stochastic_order_and_monotone_coupling_via_flow.md",
-      "title": "第七十三章　有限偏序集上的随机序与最大流单调耦合"
+      "title": "第七十三章　有限偏序集上的随机序、单调耦合与最大流"
     },
     {
       "id": "multivariate-stochastic-order-monotone-grid-and-weak-limits",
       "file": "74_multivariate_stochastic_order_monotone_grid_and_weak_limits.md",
-      "title": "第七十四章　多维随机序的单调网格与弱极限耦合"
+      "title": "第七十四章　多维坐标随机序与单调耦合"
     },
     {
       "id": "finite-kantorovich-transport-duality",
@@ -391,17 +391,17 @@
     {
       "id": "compact-metric-wasserstein-lipschitz-duality",
       "file": "76_compact_metric_wasserstein_lipschitz_duality.md",
-      "title": "第七十六章　紧度量空间的 Wasserstein 距离与 Lipschitz 对偶"
+      "title": "第七十六章　紧度量空间上的 Wasserstein 距离与 Kantorovich–Rubinstein 对偶"
     },
     {
       "id": "polish-wasserstein-duality-via-integrable-quantization",
       "file": "77_polish_wasserstein_duality_via_integrable_quantization.md",
-      "title": "第七十七章　Polish 空间的可积离散化与 Wasserstein 对偶"
+      "title": "第七十七章　Polish 空间上的 Wasserstein 距离与 Kantorovich–Rubinstein 对偶"
     },
     {
       "id": "wasserstein-convergence-moment-tightness-and-lipschitz-tests",
       "file": "78_wasserstein_convergence_moment_tightness_and_lipschitz_tests.md",
-      "title": "第七十八章　Wasserstein 收敛、一阶矩尾与一致 Lipschitz 测试"
+      "title": "第七十八章　Wasserstein 收敛的弱收敛与一阶矩判据"
     },
     {
       "id": "polish-wasserstein-p-and-gluing-by-partitions",
