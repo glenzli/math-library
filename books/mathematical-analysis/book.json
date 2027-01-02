@@ -106,7 +106,7 @@
     {
       "id": "partial-summation-and-abel-endpoint-limits",
       "file": "19_partial_summation_and_abel_endpoint_limits.md",
-      "title": "第十九章　走到收敛区间边缘，抵消还能不能留下来"
+      "title": "第十九章　部分求和与幂级数的阿贝尔端点定理"
     },
     {
       "id": "recent-research",
@@ -121,27 +121,27 @@
     {
       "id": "riemann-stieltjes-sums-and-integration-by-parts",
       "file": "20_riemann_stieltjes_sums_and_integration_by_parts.md",
-      "title": "第二十章　Riemann–Stieltjes 和：用累计增量代替区间长度"
+      "title": "第二十章　有界变差与黎曼–斯蒂尔切斯积分"
     },
     {
       "id": "helly-selection-and-stieltjes-convergence",
       "file": "21_helly_selection_and_stieltjes_convergence.md",
-      "title": "第二十一章　有界变差的累计曲线怎样取极限"
+      "title": "第二十一章　Helly 选择定理与斯蒂尔切斯积分收敛"
     },
     {
       "id": "borel-smooth-jets-and-flat-cutoffs",
       "file": "22_borel_smooth_jets_and_flat_cutoffs.md",
-      "title": "第二十二章　任意写下的一串导数，光滑函数真的都能照单全收吗"
+      "title": "第二十二章　Borel 光滑导数实现与平坦截断"
     },
     {
       "id": "whitney-c1-extension-on-closed-sets-of-the-line",
       "file": "23_whitney_c1_extension_on_closed_sets_of_the_line.md",
-      "title": "第二十三章　只在闭集上给出函数值和斜率，怎样补齐中间空隙"
+      "title": "第二十三章　紧集上的一维 Whitney 一阶延拓"
     },
     {
       "id": "rademacher-differentiability-and-directional-uniformity",
       "file": "24_rademacher_differentiability_and_directional_uniformity.md",
-      "title": "第二十四章　只沿直线量变化，怎样证明多元函数真的可微"
+      "title": "第二十四章　Rademacher 可微定理与方向一致性"
     },
     {
       "id": "whitney-cubes-and-large-set-c1-agreement",

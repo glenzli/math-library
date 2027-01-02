@@ -24,16 +24,16 @@
 16. [平面 Jordan 区域上的换元定理](16_planar_change_of_variables_on_jordan_regions.md)
 17. [反常积分与含参积分的一致收敛](17_improper_integrals_and_uniform_parameter_limits.md)
 18. [实幂级数的收敛半径与逐项微积分](18_real_power_series_and_interior_calculus.md)
-19. [部分求和与 Abel 端点定理](19_partial_summation_and_abel_endpoint_limits.md)
-20. [Riemann–Stieltjes 标记和与分部积分](20_riemann_stieltjes_sums_and_integration_by_parts.md)
-21. [Helly 选择与 Stieltjes 读数收敛](21_helly_selection_and_stieltjes_convergence.md)
+19. [部分求和与幂级数的阿贝尔端点定理](19_partial_summation_and_abel_endpoint_limits.md)
+20. [有界变差与黎曼–斯蒂尔切斯积分](20_riemann_stieltjes_sums_and_integration_by_parts.md)
+21. [Helly 选择定理与斯蒂尔切斯积分收敛](21_helly_selection_and_stieltjes_convergence.md)
 22. [Borel 光滑导数实现与平坦截断](22_borel_smooth_jets_and_flat_cutoffs.md)
-23. [一维闭集的 Whitney 一阶延拓](23_whitney_c1_extension_on_closed_sets_of_the_line.md)
+23. [紧集上的一维 Whitney 一阶延拓](23_whitney_c1_extension_on_closed_sets_of_the_line.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
-24. [Rademacher 可微与有限方向网](24_rademacher_differentiability_and_directional_uniformity.md)
+24. [Rademacher 可微定理与方向一致性](24_rademacher_differentiability_and_directional_uniformity.md)
 25. [Whitney 立方体和大集合上的一阶吻合](25_whitney_cubes_and_large_set_c1_agreement.md)
 
 26. [McShane–Whitney 极值 Lipschitz 延拓](26_mcshane_whitney_extremal_lipschitz_extensions.md)
