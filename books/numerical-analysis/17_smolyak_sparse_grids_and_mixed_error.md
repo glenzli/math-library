@@ -4,7 +4,7 @@
 
 ## 17.1　每加一层，只保留它真正增加的积分量
 
-设 $Q_\ell$ 是 $[0,1]$ 上步长 $h=2^{-\ell}$ 的复合梯形公式，层号 $\ell\ge0$；$Q_0$ 只取两端点。置 $\Delta_0=Q_0$，$\Delta_\ell=Q_\ell-Q_{\ell-1}$（$\ell\ge1$）。每个粗小区间 $[x-h,x+h]$ 新增中点 $x$，所以
+设 $Q_\ell$ 是 $[0,1]$ 上步长 $h=2^{-\ell}$ 的复合梯形公式，层号 $\ell$ 为非负整数；$Q_0$ 只取两端点。置 $\Delta_0=Q_0$，$\Delta_\ell=Q_\ell-Q_{\ell-1}$（$\ell\ge1$）。每个粗小区间 $[x-h,x+h]$ 新增中点 $x$，所以
 $$
 \Delta_\ell g=h\sum_{\text{粗区间中点 }x}
 \left[g(x)-\tfrac12(g(x-h)+g(x+h))\right].
@@ -19,14 +19,14 @@ $\Delta_0$ 本身的算子范数不超过一。与[第四章](04_quadrature_and_
 
 ## 17.2　从长方盒求和改成低总层数求和
 
-在 $[0,1]^d$ 上记 $\boldsymbol\ell=(\ell_1,\ldots,\ell_d)\in\mathbb N_0^d$，$|\boldsymbol\ell|_1=\sum_j\ell_j$。$\Delta_{\boldsymbol\ell}=\Delta_{\ell_1}^{(1)}\cdots\Delta_{\ell_d}^{(d)}$ 是分别在每个方向施加的有限点求值算子。定义
+固定正整数 $d$，并取非负整数 $L$。在 $[0,1]^d$ 上记 $\boldsymbol\ell=(\ell_1,\ldots,\ell_d)\in\mathbb N_0^d$，$|\boldsymbol\ell|_1=\sum_j\ell_j$。$\Delta_{\boldsymbol\ell}=\Delta_{\ell_1}^{(1)}\cdots\Delta_{\ell_d}^{(d)}$ 是分别在每个方向施加的有限点求值算子。定义
 $$
 S_L f=\sum_{|\boldsymbol\ell|_1\le L}\Delta_{\boldsymbol\ell} f,\qquad
 I f=\int_{[0,1]^d} f(x)\,dx .
 $$
 这就是此处的 Smolyak 稀疏求积。每一项是带符号的差量，$S_L$ 按总层数排除高层差项，并不固定舍弃某个坐标方向。
 
-**定理 17.1（总层数截断的误差）。** 假设对于任意 $J\subseteq\{1,\ldots,d\}$，混合导数 $\partial_J^2 f=\prod_{j\in J}\partial_{x_j}^2 f$ 都存在且连续，空集时约定为 $f$。令 $M=\max_J\|\partial_J^2 f\|_\infty$。则存在只依赖 $d$ 的常数 $C_d$，对 $L\ge0$ 有
+**定理 17.1（总层数截断的误差）。** 假设对于任意 $J\subseteq\{1,\ldots,d\}$，混合偏导算子 $\partial_J^2 f=\left(\prod_{j\in J}\partial_{x_j}^2\right)f$ 所表示的各阶迭代偏导均存在且连续（固定坐标次序下的算子复合，包含求二阶偏导所需的一阶中间导数），空集时约定为 $f$。令 $M=\max_J\|\partial_J^2 f\|_\infty$。则存在只依赖 $d$ 的常数 $C_d$，对 $L\ge0$ 有
 $$
 |If-S_Lf|\le C_d M\,4^{-L}(L+1)^{d-1}.
 \tag{17.3}

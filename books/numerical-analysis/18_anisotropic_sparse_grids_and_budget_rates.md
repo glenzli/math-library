@@ -20,7 +20,7 @@ $$
 
 ## 18.2　按误差和成本的同一账本截断
 
-一个出生层格点块的大小至多 $2^d\,2^{|\boldsymbol\ell|_1}$。把 (18.1) 的上界除以这个工作量的尺度，得到 $2^{-\sum_j(s_j+1)\ell_j}$。据此令 $w_j=s_j+1$，选择
+一个出生层格点块的大小介于 $2^{-d}\,2^{|\boldsymbol\ell|_1}$ 与 $2^d\,2^{|\boldsymbol\ell|_1}$ 之间。将 (18.1) 的指数衰减包络与该节点数尺度相比，得到忽略与层号无关常数后的比例尺度 $2^{-\sum_j(s_j+1)\ell_j}$。据此令 $w_j=s_j+1$，取实阈值 $L\ge0$，选择
 $$
 \mathcal I_L=\{\boldsymbol\ell\in\mathbb N_0^d:\ w\cdot\boldsymbol\ell\le L\},
 \qquad
