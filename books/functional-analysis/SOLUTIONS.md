@@ -4848,19 +4848,19 @@ $$
 
 <div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
 
-**解答。** 对任意 $x$，$\|T(x)\|=|\varphi(x)|\|y\|\le\|\varphi\|\|y\|\|x\|$，因此 $\|T\|\le\|\varphi\|\|y\|$。反向由泛函范数是单位球上的上确界，对任意 $\epsilon>0$ 存在 $\|x_\epsilon\|\le1$ 使 $|\varphi(x_\epsilon)|>\|\varphi\|-\epsilon$（若 $\varphi=0$ 结论显然）。因此 $\|T\|\ge(\|\varphi\|-\epsilon)\|y\|$，令 $\epsilon\downarrow0$ 得精确等式。这个证明没有要求泛函范数实际达到。
+**解答。** 对任意 $x$，$\|T(x)\|=|\varphi(x)|\|y\|\le\|\varphi\|\|y\|\|x\|$，因此 $\|T\|\le\|\varphi\|\|y\|$。反向由泛函范数的上确界定义，对任意 $\epsilon>0$ 存在 $\|x_\epsilon\|\le1$ 使 $|\varphi(x_\epsilon)|>\|\varphi\|-\epsilon$（若 $\varphi=0$ 结论显然）。因此 $\|T\|\ge(\|\varphi\|-\epsilon)\|y\|$，令 $\epsilon\downarrow0$ 得精确等式。该证明不要求泛函达到范数。
 
 </div>
 
 <div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
 
-**解答。** 对每个非零的 $\varphi(d_j)$，选择模为一的标量 $\lambda_j$ 使 $\lambda_j\varphi(d_j)=|\varphi(d_j)|$；若该值为零，随意选 $\lambda_j=1$。支撑两两不交，所以任意一点至多一个 $d_j$ 非零，从而
+**解答。** 对每个非零的 $\varphi(d_j)$，选择模为一的标量 $\lambda_j$ 使 $\lambda_j\varphi(d_j)=|\varphi(d_j)|$；若该值为零，可取 $\lambda_j=1$。支撑两两不交，所以任意一点至多一个 $d_j$ 非零，从而
 
 $$
 \left\|\sum_j\lambda_j d_j\right\|_\infty\le\max_j\|d_j\|_\infty\le2.
 $$
 
-因此 $\sum_j|\varphi(d_j)|=|\varphi(\sum_j\lambda_j d_j)|\le2\|\varphi\|$。这个界不随扰动个数增长，是选择那些对全局泛函影响很小的局部修改的关键。
+因此 $\sum_j|\varphi(d_j)|=|\varphi(\sum_j\lambda_j d_j)|\le2\|\varphi\|$。该上界与扰动个数无关，可据此选取泛函值的模较小的扰动。
 
 </div>
 
@@ -4878,13 +4878,13 @@ $$
 \end{aligned}
 $$
 
-其中 $\varphi(x)$ 已经是非负实数。先把 $N$ 选得充分大以控制最后一项，再把 $\epsilon$ 选小以控制中间乘积与 $\|\varphi\|\|y\|$ 的差，得到 $\|I+T\|\ge1+\|\varphi\|\|y\|$。结合范数三角不等式即得等式。
+其中 $\varphi(x)$ 已经是非负实数。先取充分大的 $N$ 以控制末项，再取 $\epsilon$ 充分小以控制第二项与 $\|\varphi\|\|y\|$ 的差，得到 $\|I+T\|\ge1+\|\varphi\|\|y\|$。结合范数三角不等式即得等式。
 
 </div>
 
 <div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
 
-**解答。** 对正测度集 $A$，无原子性意味着存在可测子集 $B$，使 $0<\mu(B)<\mu(A)$。于是 $B$ 与 $A\setminus B$ 都有正测度，挑测度较小的一份，其测度不超过 $\mu(A)/2$。反复在所选集合内做同样的选择，经 $n$ 轮得到正测度集 $E_n$，其测度至多 $2^{-n}\mu(A)$。有限测度保证这些值趋零。$L^1$ 函数的积分对测度绝对连续，给任意 $\epsilon>0$ 的某个 $\delta>0$ 使 $\mu(E)<\delta$ 蕴含 $\int_E|y|<\epsilon$。在 91.3 中对正测度高值集 $U$ 作上述选择，即找到同时满足两项要求的 $E$。
+**解答。** 对正测度集 $A$，无原子性意味着存在可测子集 $B$，使 $0<\mu(B)<\mu(A)$。于是 $B$ 与 $A\setminus B$ 都有正测度，取测度较小的集合，其测度不超过 $\mu(A)/2$。递归地在所选集合中进行该构造，经 $n$ 轮得到正测度集 $E_n$，其测度至多 $2^{-n}\mu(A)$。有限测度保证这些值趋零。$L^1$ 函数的积分对测度绝对连续，对任意 $\epsilon>0$ 存在 $\delta>0$ 使 $\mu(E)<\delta$ 蕴含 $\int_E|y|<\epsilon$。在 91.3 中对正测度高值集 $U$ 作上述选择，即得到同时满足两项要求的 $E$。
 
 </div>
 
@@ -4897,7 +4897,7 @@ T=\begin{pmatrix}-1&0\\0&0\end{pmatrix},\qquad
 I+T=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
 $$
 
-在最大范数下，它们的算子范数都为一，所以 $\|I+T\|=1\ne2=1+\|T\|$。若 $A$ 是有限测度空间的正测度原子，$L^1$ 函数在其上几乎处处为某个常数，因而 $f\mapsto-1_Af$ 的值域恰为 $\operatorname{span}\{1_A\}$，是秩一。作用在归一化 $1_A$ 上得范数至少一，普遍的积分界给范数至多一；$I+T$ 只保留补集，范数至多一。这同样破坏 Daugavet 等式。
+在最大范数下，它们的算子范数都为一，所以 $\|I+T\|=1\ne2=1+\|T\|$。若 $A$ 是有限测度空间的正测度原子，$L^1$ 函数在其上几乎处处为某个常数，因而 $f\mapsto-1_Af$ 的值域恰为 $\operatorname{span}\{1_A\}$，故为秩一算子。作用于归一化的 $1_A$ 上得范数至少一，由积分估计知范数至多一；$I+T$ 为在补集上的截断算子，范数至多一。故该算子亦不满足 Daugavet 等式。
 
 </div>
 
@@ -4917,14 +4917,14 @@ $$
 |\varphi(y)-1|^2=|\varphi(y)|^2+1-2\operatorname{Re}\varphi(y)<2\delta.
 $$
 
-由 Hahn–Banach 选择 $\|\psi\|=1$ 且 $\operatorname{Re}\psi(x+y)=\|x+y\|>2-\eta$。而两项分别不超过一，所以各项必须大于 $1-\eta$。对 $\tau\ge0$ 得 $\|y+\tau x\|\ge\operatorname{Re}\psi(y+\tau x)>(1+\tau)(1-\eta)$，再由三角不等式
+由 Hahn–Banach 选择 $\|\psi\|=1$ 且 $\operatorname{Re}\psi(x+y)=\|x+y\|>2-\eta$。由于两项均不超过一，故各项均大于 $1-\eta$。对 $\tau\ge0$ 得 $\|y+\tau x\|\ge\operatorname{Re}\psi(y+\tau x)>(1+\tau)(1-\eta)$，再由三角不等式
 
 $$
 \|y+\tau\varphi(y)x\|\ge\|y+\tau x\|-\tau|\varphi(y)-1|
 >(1+\tau)(1-\eta)-\tau\sqrt{2\delta}.
 $$
 
-令两个参数趋零，就可推出秩一算子的范数等式。
+令两个参数趋零，即得秩一算子的范数等式。
 
 </div>
 
@@ -4936,26 +4936,26 @@ $$
 \|y-u\|^2=\|y\|^2+1-2\operatorname{Re}\langle y,u\rangle<2\delta.
 $$
 
-同一切片中的任意 $y,z$ 均距 $u$ 不超过 $\sqrt{2\delta}$，故 $\|y-z\|\le2\sqrt{2\delta}$。取上确界得所需直径界。它随 $\delta\downarrow0$ 趋零，和 Daugavet 空间的每个切片直径恒等于二相反。
+同一切片中的任意 $y,z$ 均距 $u$ 不超过 $\sqrt{2\delta}$，故 $\|y-z\|\le2\sqrt{2\delta}$。取上确界得所需直径界。它随 $\delta\downarrow0$ 趋零，与 Daugavet 空间切片直径恒为二的性质不同。
 
 </div>
 
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
 
-**解答。** 设支撑两两不交且 $\|d_j\|_\infty\le M$。与 91.5 第二题相同，对任意连续泛函 $\varphi$，所有有限前缀的和 $\sum_{j=1}^N|\varphi(d_j)|\le M\|\varphi\|$，所以 $\varphi(d_j)\to0$。这正是 $d_j$ 弱收敛到零。若 $T$ 紧但 $\|Td_j\|$ 不趋零，则存在范数至少某个固定正数的子列。因 $d_j$ 有界，紧性给这一子列的范数收敛子列，极限记为 $v$。对任意泛函 $\psi$，$\psi(Td_j)=(T^*\psi)(d_j)\to0$，故子列范数极限满足 $\psi(v)=0$ 对所有 $\psi$ 成立，由 Hahn–Banach 得 $v=0$，与子列范数有正下界矛盾。
+**解答。** 设支撑两两不交且 $\|d_j\|_\infty\le M$。与 91.5 第二题相同，对任意连续泛函 $\varphi$，所有有限部分和 $\sum_{j=1}^N|\varphi(d_j)|\le M\|\varphi\|$，所以 $\varphi(d_j)\to0$。故 $d_j$ 弱收敛到零。若 $T$ 紧但 $\|Td_j\|$ 不趋零，则存在范数至少某个固定正数的子列。因 $d_j$ 有界，可由紧性选取其范数收敛子列，极限记为 $v$。对任意泛函 $\psi$，$\psi(Td_j)=(T^*\psi)(d_j)\to0$，故子列范数极限满足 $\psi(v)=0$ 对所有 $\psi$ 成立，由 Hahn–Banach 得 $v=0$，与子列范数有正下界矛盾。
 
 </div>
 
 <div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
 
-**解答。** 对给定 $\eta>0$，紧性保证 $T(B_X)$ 存在有限的 $\eta/2$ 网 $g_1,\ldots,g_k\in L^1$。对每个 $g_j$ 的积分绝对连续性，选择 $\delta_j>0$ 使 $\mu(E)<\delta_j$ 时 $\int_E|g_j|<\eta/2$。取 $\delta_0=\min_j\delta_j>0$。对任意单位球中的 $f$，可取某个网点满足 $\|Tf-g_j\|_1<\eta/2$，从而 $\int_E|Tf|\le\|Tf-g_j\|_1+\int_E|g_j|<\eta$。若再选择单位 $L^1$ 函数 $f$ 支撑于这样的 $E$ 且使 $\|Tf\|_1$ 接近 $\|T\|$，则按集合内外分开估计，
+**解答。** 对给定 $\eta>0$，紧性保证 $T(B_X)$ 存在有限的 $\eta/2$ 网 $g_1,\ldots,g_k\in L^1$。由各 $g_j$ 的积分绝对连续性，可选 $\delta_j>0$ 使 $\mu(E)<\delta_j$ 时 $\int_E|g_j|<\eta/2$。取 $\delta_0=\min_j\delta_j>0$。对任意单位球中的 $f$，可取某个网点满足 $\|Tf-g_j\|_1<\eta/2$，从而 $\int_E|Tf|\le\|Tf-g_j\|_1+\int_E|g_j|<\eta$。若再选单位 $L^1$ 函数 $f$ 支撑于这样的 $E$ 且使 $\|Tf\|_1$ 接近 $\|T\|$，分别估计集合及其补集上的积分，得，
 
 $$
 \|f+Tf\|_1\ge1+\|Tf\|_1-2\int_E|Tf|
 >1+\|Tf\|_1-2\eta.
 $$
 
-这使集中在 $E$ 上的单位输入不会与紧算子的输出发生大量重叠抵消。无原子性与对偶泛函提供了这样的 $f$ 的具体选择。
+该估计控制支撑集 $E$ 上的范数损失。无原子性及对偶范数的表示保证所需 $f$ 的存在性。
 
 </div>
 
@@ -4969,7 +4969,7 @@ $$
 0<1-\frac{2-\gamma}{\|\theta\|}<1.
 $$
 
-并且 $\operatorname{Re}(\theta/\|\theta\|)(y)> (2-\gamma)/\|\theta\|$ 等价于 $\operatorname{Re}\theta(y)>2-\gamma$。因此确是定义中的切片。$u$ 的实部值超过 $2-\gamma/2$，故新切片非空。对其中 $y$，$\operatorname{Re}\varphi(y)$ 与 $\operatorname{Re}\psi(y)$ 各至多一，所以各自均大于 $1-\gamma$；前一个保证在原切片中，后一个与 $\operatorname{Re}\psi(x)>1-\gamma/4$ 相加，给出 $\|x+y\|>2-5\gamma/4>2-\varepsilon$。
+并且 $\operatorname{Re}(\theta/\|\theta\|)(y)> (2-\gamma)/\|\theta\|$ 等价于 $\operatorname{Re}\theta(y)>2-\gamma$。因此满足标准切片的定义。$u$ 的实部值超过 $2-\gamma/2$，故新切片非空。对其中 $y$，$\operatorname{Re}\varphi(y)$ 与 $\operatorname{Re}\psi(y)$ 各至多一，所以各自均大于 $1-\gamma$；前一个不等式说明该点属于原切片，后一个与 $\operatorname{Re}\psi(x)>1-\gamma/4$ 相加，给出 $\|x+y\|>2-5\gamma/4>2-\varepsilon$。
 
 </div>
 
@@ -4981,7 +4981,7 @@ $$
 \operatorname{Re}\omega(v/\|v\|)=\frac{\operatorname{Re}\omega(v)}{\|v\|}\ge\operatorname{Re}\omega(v)>1-\delta'.
 $$
 
-归一化后仍在最终切片中，所有先前建立的全体点性质均继承。若只分别选点，得到的逻辑陈述是对每个 $j$ 存在一个 $v_j$ 满足第 $j$ 条性质，不能推出存在同一个 $v$ 对全部 $j$ 成立。逐次取非空子切片并使其全体点满足性质，正是避免交换这两个量词的办法。
+归一化后仍在最终切片中，此前关于各子切片全体点的估计仍成立。若分别选取向量，则只能证明对每个 $j$ 存在一个 $v_j$ 满足第 $j$ 条性质，不能推出存在同一个 $v$ 对全部 $j$ 成立。逐次取非空子切片并使其全体点满足性质，可保证同一向量满足全部估计。
 
 </div>
 
@@ -4994,20 +4994,20 @@ $$
 >(1-\varepsilon)(t+1).
 $$
 
-对 $x\ne0$、$\lambda\ne0$，置 $t=\|x\|/|\lambda|$ 与 $u=x/(\lambda t)$，则 $u\in S_E$，无论标量域实或复，恒有 $x+\lambda y=\lambda(tu+y)$。于是 $\|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|)$。若 $x=0$ 或 $\lambda=0$，利用 $\|y\|=1$ 即得同一结论。
+对 $x\ne0$、$\lambda\ne0$，令 $t=\|x\|/|\lambda|$ 与 $u=x/(\lambda t)$，则 $u\in S_E$，在实或复标量域下均有 $x+\lambda y=\lambda(tu+y)$。于是 $\|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|)$。若 $x=0$ 或 $\lambda=0$，利用 $\|y\|=1$ 即得同一结论。
 
 </div>
 
 <div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
 
-**解答。** 写 $q=1-\eta\in(0,1)$。第一步取单位 $v_1$，第二步以 $\operatorname{span}\{v_1\}$ 为旧空间，给 $\|c_1v_1+c_2v_2\|\ge q(|c_1|+|c_2|)$。第三步以 $\operatorname{span}\{v_1,v_2\}$ 为旧空间，得到
+**解答。** 令 $q=1-\eta\in(0,1)$。第一步取单位 $v_1$，第二步以 $\operatorname{span}\{v_1\}$ 为有限维子空间，得 $\|c_1v_1+c_2v_2\|\ge q(|c_1|+|c_2|)$。第三步以 $\operatorname{span}\{v_1,v_2\}$ 为有限维子空间，得到
 
 $$
 \left\|\sum_{j=1}^3c_jv_j\right\|\ge q(q(|c_1|+|c_2|)+|c_3|)
 \ge q^2\sum_{j=1}^3|c_j|.
 $$
 
-归纳假设前 $N-1$ 个向量的下界为 $q^{N-2}\sum_{j=1}^{N-1}|c_j|$，则下一步给 $q^{N-1}\sum_{j=1}^{N-1}|c_j|+q|c_N|$，因 $q\ge q^{N-1}$（$N\ge2$），所需一般下界成立。所有上界则由三角不等式不超过 $\sum_j|c_j|$，所以在较小 $\eta$ 下有限向量组接近 $\ell^1$ 几何。
+设前 $N-1$ 个向量的下界为 $q^{N-2}\sum_{j=1}^{N-1}|c_j|$，则归纳步骤给出 $q^{N-1}\sum_{j=1}^{N-1}|c_j|+q|c_N|$，因 $q\ge q^{N-1}$（$N\ge2$），所需一般下界成立。由三角不等式知相应上界为 $\sum_j|c_j|$，故当 $\eta$ 充分小时，有限向量组满足近似的 $\ell^1$ 型估计。
 
 </div>
 
@@ -5020,7 +5020,7 @@ $$
 =\frac{2\cdot99^5}{100^5}=1.9019800998.
 $$
 
-为避免把这一个具体下界误认为直径恰等于它，可对任意越来越小的正 $\eta$ 重复构造。距离下界 $2(1-\eta)^5$ 趋于二，而凸组合包含在单位球中，其直径至多二，故上确界为二。这个结论不需要同一对点适用于所有 $\eta$。
+对任意充分小的正 $\eta$ 重复构造。距离下界 $2(1-\eta)^5$ 趋于二，而凸组合包含在单位球中，其直径至多二，故上确界为二。无需同一对点适用于所有 $\eta$。
 
 </div>
 
@@ -5035,7 +5035,7 @@ $$
 \psi=s\psi_1+(1-s)\psi_2
 $$
 
-均在给定凸组合中，并且 $\|\varphi-\psi\|\ge\operatorname{Re}(\varphi-\psi)(y)\ge s(2-2\eta)+(1-s)(2-2\eta)=2-2\eta$。任取 $\eta\downarrow0$，结合所有点都在对偶单位球，直径即为二。
+均在给定凸组合中，并且 $\|\varphi-\psi\|\ge\operatorname{Re}(\varphi-\psi)(y)\ge s(2-2\eta)+(1-s)(2-2\eta)=2-2\eta$。令 $\eta\downarrow0$，由凸组合包含于对偶单位球，直径即为二。
 
 </div>
 
@@ -5047,7 +5047,7 @@ $$
 \sum_i\beta_i\bigl(2-\operatorname{Re}(\varphi_i-\psi_i)(y)\bigr)<\tau.
 $$
 
-因 $y$ 单位且分量泛函均在单位球内，每个括号都非负。故逐个有 $2-\operatorname{Re}(\varphi_i-\psi_i)(y)<\tau/\beta_i$，得所求。要使全部方向的损失不超过某个小数，应该选整体误差 $\tau$ 正比于最小权重，而不能忽略权重大小。若某权重为零，则这一项无法从总体差值控制，这就是题设要求正权重的理由。
+因 $y$ 单位且分量泛函均在单位球内，每个括号都非负。因此对各分量均有 $2-\operatorname{Re}(\varphi_i-\psi_i)(y)<\tau/\beta_i$，得所求。要使全部方向的损失不超过给定正数，可取总体误差 $\tau$ 正比于最小权重。若某权重为零，则这一项无法从总体差值控制，因此需假设所有权重为正。
 
 </div>
 
@@ -5068,7 +5068,7 @@ $$
 \ge(1-\varepsilon)(\|x\|_1+|\lambda|).
 $$
 
-对零子空间任取单位坐标向量就足够。于是八面体范数的所有量词都得到验证。
+对零子空间可任取单位坐标向量。因此八面体条件成立。
 
 </div>
 
@@ -5081,7 +5081,7 @@ $$
 \sum_{j\ne1}|\varphi_j|\le1-|\varphi_1|<1/32.
 $$
 
-于是到 $e_1$ 的 $\ell^1$ 距离小于 $1/4+1/32=9/32$。任意两切片点的距离小于 $9/16$，直径上确界至多 $9/16<2$。弱星强直径二性质包含单个切片的情形，故它在这里失败。由 94.1 的对偶定理，原空间 $c_0$ 不具有八面体范数。
+于是到 $e_1$ 的 $\ell^1$ 距离小于 $1/4+1/32=9/32$。任意两切片点的距离小于 $9/16$，直径上确界至多 $9/16<2$。弱星强直径二性质要求单个切片的直径亦为二，故该性质不成立。由 94.1 的对偶定理，原空间 $c_0$ 不具有八面体范数。
 
 </div>
 
@@ -5093,7 +5093,7 @@ $$
 \|u+y\|^2+\|u-y\|^2=2\|u\|^2+2\|y\|^2=4.
 $$
 
-所以两项范数中至少一个不超过 $\sqrt2$。若八面体性质成立，选 $0<\varepsilon<1-\sqrt2/2$，则应存在某个 $y$ 使两者均不小于 $2(1-\varepsilon)>\sqrt2$，矛盾。因此范数不是八面体的；由对偶定理，对偶球的弱星强直径二性质也失败。这里不需要假设维数大于一，任何非零 Hilbert 空间均成立。
+所以两项范数中至少一个不超过 $\sqrt2$。若八面体性质成立，选 $0<\varepsilon<1-\sqrt2/2$，则存在 $y$ 使两者均不小于 $2(1-\varepsilon)>\sqrt2$，矛盾。因此范数不是八面体的；由对偶定理，对偶球也不具有弱星强直径二性质。此结论对任意非零 Hilbert 空间均成立。
 
 </div>
 
@@ -5107,27 +5107,27 @@ $$
 \operatorname{Re}\varphi(h)\le\frac{\|x+th\|-1}{t}\le\operatorname{Re}\varphi_t(h).
 $$
 
-若右侧不趋于 $\operatorname{Re}\varphi(h)$，取一条沿 $t_j\downarrow0$ 的反例序列。在 $\operatorname{span}_{\mathbb K}\{x,h\}$ 的对偶单位球内取限制泛函的收敛子列，极限在 $x$ 的实值为一且范数至多一，用 Hahn–Banach 延拓成 $J(x)$ 的元素。由于唯一性，这个延拓就是 $\varphi$，导致限制在 $h$ 的实值趋于 $\operatorname{Re}\varphi(h)$，矛盾。因而正向差商极限成立，再用方向 $-h$ 得负向极限。复情形的 Banach 范数是实值函数，所以 $D(h)=\operatorname{Re}\varphi(h)$ 是底层实空间上的连续实线性泛函，完全满足定义；它并不是一个非零复线性实值导数。
+若右侧不趋于 $\operatorname{Re}\varphi(h)$，可选 $t_j\downarrow0$ 使该差的绝对值有统一正下界。在 $\operatorname{span}_{\mathbb K}\{x,h\}$ 的对偶单位球内取限制泛函的收敛子列，极限在 $x$ 处的取值的实部为一且范数至多一，用 Hahn–Banach 延拓成 $J(x)$ 的元素。由于唯一性，这个延拓就是 $\varphi$，导致限制在 $h$ 处的取值的实部趋于 $\operatorname{Re}\varphi(h)$，矛盾。因而正向差商极限成立，再用方向 $-h$ 得负向极限。复情形的 Banach 范数是实值函数，所以 $D(h)=\operatorname{Re}\varphi(h)$ 是底层实空间上的连续实线性泛函，符合实 Gâteaux 导数的定义；此导数不被要求为复线性。
 
 </div>
 
 <div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
 
-**解答。** 若 Fréchet 可微，按 95.1 其导数为唯一支持泛函 $\varphi$ 的实部。给定 $\eta>0$，先选固定的小步长 $t>0$，由统一余项得到 $\|x+tv\|\le1+t\operatorname{Re}\varphi(v)+\eta t$ 对任意单位 $v$ 成立。任取 $\psi\in U_\delta(x)$，利用
+**解答。** 若 Fréchet 可微，按 95.1 其导数为唯一支持泛函 $\varphi$ 的实部。给定 $\eta>0$，先选固定的充分小步长 $t>0$，由余项的一致估计得到 $\|x+tv\|\le1+t\operatorname{Re}\varphi(v)+\eta t$ 对任意单位 $v$ 成立。任取 $\psi\in U_\delta(x)$，利用
 
 $$
 1-\delta+t\operatorname{Re}\psi(v)<\operatorname{Re}\psi(x+tv)\le\|x+tv\|,
 $$
 
-可得 $\|\psi-\varphi\|\le\eta+\delta/t$（通过改变单位测试向量的相位使其差泛函取值实且非负）。故切片直径不超过 $2(\eta+\delta/t)$。对已选的 $t$ 再取 $0<\delta<\eta t$，便得直径小于 $4\eta$。$\eta$ 可任意小，所以成立。关键在于步长 $t$ 对球面方向统一且先固定，随后切片厚度才趋零。
+可得 $\|\psi-\varphi\|\le\eta+\delta/t$（通过改变单位测试向量的相位使其差泛函取值实且非负）。故切片直径不超过 $2(\eta+\delta/t)$。对已选的 $t$ 再取 $0<\delta<\eta t$，便得直径小于 $4\eta$。$\eta$ 任意，故结论成立。此处先选取关于球面方向一致的步长 $t$，再选取切片厚度。
 
 </div>
 
 <div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
 
-**解答。** 若切片直径趋零，则对任意满足近似取等的两序列及任意固定薄切片，两序列的尾部同时落入该切片，范数差便由该切片直径控制。反之，若直径不能趋零，则存在 $\delta_n\downarrow0$、$\epsilon>0$ 及 $\varphi_n,\psi_n\in U_{\delta_n}(x)$ 满足 $\|\varphi_n-\psi_n\|>\epsilon$，两列却均近似取等，违反序列条件。
+**解答。** 若切片直径趋零，则对任意满足近似达到泛函范数的两序列及任意固定厚度的切片，两序列的尾部同时落入该切片，范数差便由该切片直径控制。反之，若直径不能趋零，则存在 $\delta_n\downarrow0$、$\epsilon>0$ 及 $\varphi_n,\psi_n\in U_{\delta_n}(x)$ 满足 $\|\varphi_n-\psi_n\|>\epsilon$，而两列均近似达到范数，与序列判据矛盾。
 
-由于支持泛函全在任何切片内，直径趋零意味着唯一的 $\varphi$。对小的非零 $h$，取 $\psi_h$ 支持 $x+h$，有 $\operatorname{Re}\psi_h(x)\ge1-2\|h\|$，因此 $\psi_h,\varphi\in U_{3\|h\|}(x)$。支持泛函的下界及 $\|\psi_h\|=1$ 给
+由于所有支持泛函均属于任意近似支持切片，直径趋零意味着唯一的 $\varphi$。对小的非零 $h$，取 $\psi_h$ 支持 $x+h$，有 $\operatorname{Re}\psi_h(x)\ge1-2\|h\|$，因此 $\psi_h,\varphi\in U_{3\|h\|}(x)$。支持泛函的下界及 $\|\psi_h\|=1$ 给
 
 $$
 0\le\|x+h\|-1-\operatorname{Re}\varphi(h)
@@ -5135,7 +5135,7 @@ $$
 \le\|h\|\operatorname{diam}U_{3\|h\|}(x).
 $$
 
-右侧是 $o(\|h\|)$，因此得到 Fréchet 可微。
+右侧是 $o(\|h\|)$，故范数 Fréchet 可微。
 
 </div>
 
@@ -5159,7 +5159,7 @@ $$
 \frac{\|x+h^{(j)}\|_1-\|x\|_1-D(h^{(j)})}{\|h^{(j)}\|_1}=1
 $$
 
-对所有 $j$ 成立。余项不满足 Fréchet 条件，这说明每个方向的极限存在不足以控制变化的方向序列。
+对所有 $j$ 成立。该余项不满足 Fréchet 可微性的条件，故沿每个固定方向的差商收敛并不保证关于扰动方向的一致收敛。
 
 </div>
 
@@ -5167,7 +5167,7 @@ $$
 
 <div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
 
-**解答。** 对每个 $n\ge2$，取 $y_n\in S(\varphi,1/n)$，因为 $\|\varphi\|=1$，切片非空。任给 $\varepsilon>0$，取 $m$ 使 $\operatorname{diam}S(\varphi,1/m)<\varepsilon$。当 $n,k\ge m$，两个点都在该切片内，故 $\|y_n-y_k\|<\varepsilon$，于是序列 Cauchy。由完备性和闭单位球得极限 $x\in B_X$，且连续性给 $\operatorname{Re}\varphi(x)=1$。任意另一近似取等序列 $z_n$ 最终也在上述切片内，而 $x$ 在所有切片内，故 $z_n\to x$，即强暴露。若 $x=(v+w)/2$、$v,w\in B_X$，两者的泛函实部均不超过一且平均为一，故均取值一；由强暴露应用于常值序列得 $v=w=x$。因此 $x$ 是极点。
+**解答。** 对每个 $n\ge2$，取 $y_n\in S(\varphi,1/n)$，因为 $\|\varphi\|=1$，切片非空。任给 $\varepsilon>0$，取 $m$ 使 $\operatorname{diam}S(\varphi,1/m)<\varepsilon$。当 $n,k\ge m$，两个点都在该切片内，故 $\|y_n-y_k\|<\varepsilon$，故该序列为 Cauchy 序列。由完备性和闭单位球可得极限 $x\in B_X$，由泛函的连续性得 $\operatorname{Re}\varphi(x)=1$。任意另一近似达到范数的序列 $z_n$ 最终也在上述切片内，而 $x$ 在所有切片内，故 $z_n\to x$，即强暴露。若 $x=(v+w)/2$、$v,w\in B_X$，两者的泛函实部均不超过一且平均为一，故均取值一；对常值序列应用强暴露性质可得 $v=w=x$。因此 $x$ 是极点。
 
 </div>
 
@@ -5181,20 +5181,20 @@ $$
 \le\operatorname{diam}_{X^{**}}V_\delta(\varphi)\to0.
 $$
 
-如前题在越来越薄的原球切片中选点，由 $X$ 本身完备得到单位向量 $x$ 并证强暴露。这里不需要整个双对偶都由 $X$ 表示，只需要等距嵌入让近似支持切片的直径估计传回原空间，再以原空间完备性保证取到极限。$J(x)$ 是 $\varphi$ 的唯一支持泛函，故对偶范数导数为 $h\mapsto\operatorname{Re}h(x)$。
+如前题，在厚度趋于零的原球切片中选点，由 $X$ 的完备性得到单位向量 $x$ 并证其为强暴露点。该证明不要求原空间 $X$ 自反；等距嵌入导出的直径估计与原空间的完备性已足够。$J(x)$ 是 $\varphi$ 的唯一支持泛函，故对偶范数导数为 $h\mapsto\operatorname{Re}h(x)$。
 
 </div>
 
 <div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
 
-**解答。** 设 $\varphi$ 强暴露 $x$。对任意小 $h\ne0$，选择 $y_h\in B_X$ 使 $\operatorname{Re}(\varphi+h)(y_h)>\|\varphi+h\|-\|h\|^2$；这是对偶单位范数的上确界定义所保证的近似取等，而非假设取到最大值。这样
+**解答。** 设 $\varphi$ 强暴露 $x$。对任意小 $h\ne0$，选择 $y_h\in B_X$ 使 $\operatorname{Re}(\varphi+h)(y_h)>\|\varphi+h\|-\|h\|^2$；其存在性由对偶范数的上确界定义保证，而不要求范数达到。于是
 
 $$
 \operatorname{Re}\varphi(y_h)>\|\varphi+h\|-\|h\|^2-\|h\|
 \ge1-2\|h\|-\|h\|^2.
 $$
 
-由强暴露，$\|y_h-x\|\to0$；若不统一成立，可取一列 $h_n\to0$ 使距离不趋零，与近似取等序列条件矛盾。又下界 $\|\varphi+h\|\ge1+\operatorname{Re}h(x)$ 来自测试 $x$。上界由近似取等及 $\operatorname{Re}\varphi(y_h)\le1$ 得
+由强暴露，$\|y_h-x\|\to0$；若收敛关于扰动方向不一致，可取一列 $h_n\to0$ 使距离不趋零，与近似取等序列条件矛盾。又下界 $\|\varphi+h\|\ge1+\operatorname{Re}h(x)$ 由在 $x$ 处的取值得到。上界由近似极大化条件及 $\operatorname{Re}\varphi(y_h)\le1$ 得
 
 $$
 0\le\|\varphi+h\|-1-\operatorname{Re}h(x)
@@ -5214,20 +5214,20 @@ $$
 \|x-y_n\|^2=4-\|x+y_n\|^2\to0,
 $$
 
-故具有 LUR。在 $\ell^1$，$e_1$ 被坐标泛函 $\varphi(y)=y_1$ 强暴露：当 $\operatorname{Re}y_1>1-\delta$，有 $|y_1-1|\le\sqrt{2\delta}$、$\sum_{j>1}|y_j|<\delta$，因而 $\|y-e_1\|_1\to0$。但是取固定序列 $y_n=e_2$，有 $\|e_1+y_n\|_1=2$，而 $\|e_1-y_n\|_1=2$ 不趋零，说明范数在 $e_1$ 处没有 LUR。强暴露一个点只约束给定泛函的近似取等序列，LUR 则约束所有与该点相加后几乎无抵消的单位向量，后者更强。
+故具有 LUR。在 $\ell^1$，$e_1$ 被坐标泛函 $\varphi(y)=y_1$ 强暴露：当 $\operatorname{Re}y_1>1-\delta$，有 $|y_1-1|\le\sqrt{2\delta}$、$\sum_{j>1}|y_j|<\delta$，因而 $\|y-e_1\|_1\to0$。但是取固定序列 $y_n=e_2$，有 $\|e_1+y_n\|_1=2$，而 $\|e_1-y_n\|_1=2$ 不趋零，故范数在 $e_1$ 处没有 LUR。强暴露要求关于一个给定泛函的极大化序列范数收敛；局部一致凸性则要求所有与该点之和范数趋于二的单位向量序列范数收敛至该点。
 
 </div>
 
 <div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
 
-**解答。** 泛函 $\varphi$ 的 $\ell^1$ 范数为一。对给定 $\delta>0$，选 $N$ 使 $2^{-N}+2^{-(N+1)}<\delta$。令 $y^+,y^-$ 的头 $N$ 个坐标均为一，第 $N+1$ 个坐标分别取一和负一，其余为零。两者都在 $c_0$ 单位球中，
+**解答。** 泛函 $\varphi$ 的 $\ell^1$ 范数为一。对给定 $\delta>0$，选 $N$ 使 $2^{-N}+2^{-(N+1)}<\delta$。令 $y^+,y^-$ 的前 $N$ 个坐标均为一，第 $N+1$ 个坐标分别取一和负一，其余为零。两者都在 $c_0$ 单位球中，
 
 $$
 \varphi(y^+)=1-2^{-N}+2^{-(N+1)},\qquad
 \varphi(y^-)=1-2^{-N}-2^{-(N+1)}>1-\delta.
 $$
 
-而 $\|y^+-y^-\|_\infty=2$，故每个此类切片直径为二，不能强暴露一点。由 96.2，对偶空间 $\ell^1$ 的范数在 $\varphi$ 处不是 Fréchet 可微。但把 $\varphi$ 看成 $\ell^1$ 元素 $(2^{-j})_{j\ge1}$，所有坐标非零，上一章判据证明其 Gâteaux 可微，导数是 $h\mapsto\operatorname{Re}\sum_{j\ge1}h_j$ 对 $h\in\ell^1$。两种可微性确实不同。
+而 $\|y^+-y^-\|_\infty=2$，故每个此类切片直径为二，不能强暴露一点。由 96.2，对偶空间 $\ell^1$ 的范数在 $\varphi$ 处不是 Fréchet 可微。但把 $\varphi$ 看成 $\ell^1$ 元素 $(2^{-j})_{j\ge1}$，所有坐标非零，上一章判据证明其 Gâteaux 可微，导数是 $h\mapsto\operatorname{Re}\sum_{j\ge1}h_j$ 对 $h\in\ell^1$。因此该点具有 Gâteaux 可微性而不具有 Fréchet 可微性。
 
 </div>
 
