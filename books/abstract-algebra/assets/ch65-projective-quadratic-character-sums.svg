@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-labelledby="title desc">
+<title id="title">二元二次型的秩与射影字符和</title>
+<desc id="desc">在 F5 上，二次型 y² 的六个射影代表字符值为 1,1,1,1,1,0；x²+y² 的字符值为 1,-1,0,0,-1,1，和分别为5与0。</desc>
+<rect width="760" height="310" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="600">秩一与非退化二次型的射影字符和（F₅）</text>
+<text x="240" y="76" text-anchor="middle" font-size="15" font-weight="600">0</text>
+<text x="308" y="76" text-anchor="middle" font-size="15" font-weight="600">1</text>
+<text x="376" y="76" text-anchor="middle" font-size="15" font-weight="600">2</text>
+<text x="444" y="76" text-anchor="middle" font-size="15" font-weight="600">3</text>
+<text x="512" y="76" text-anchor="middle" font-size="15" font-weight="600">4</text>
+<text x="580" y="76" text-anchor="middle" font-size="15" font-weight="600">∞</text>
+<text x="24" y="76" font-weight="600">射影坐标 t</text>
+<text x="24" y="123" font-size="16" font-weight="600">Q₁(x,y)=y²</text>
+<text x="24" y="146" font-size="13" fill="#52697a">秩一</text>
+<text x="24" y="205" font-size="16" font-weight="600">Q₂(x,y)=x²+y²</text>
+<text x="24" y="228" font-size="13" fill="#52697a">秩二（非退化）</text>
+<rect x="212" y="106" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="240" y="127" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="240" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="280" y="106" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="308" y="127" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="308" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="348" y="106" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="376" y="127" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="376" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="416" y="106" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="444" y="127" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="444" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="484" y="106" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="512" y="127" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="512" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="552" y="106" width="56" height="56" rx="8" fill="#edf1f4" stroke="#65737f" stroke-width=".7"/>
+<text x="580" y="127" text-anchor="middle" font-size="12" fill="#394653">0</text>
+<text x="580" y="148" text-anchor="middle" font-size="18" font-weight="600" fill="#65737f">0</text>
+<text x="695" y="140" text-anchor="middle" font-size="17" font-weight="600">Σ = 5</text>
+<rect x="212" y="188" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="240" y="209" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="240" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<rect x="280" y="188" width="56" height="56" rx="8" fill="#f6e4e2" stroke="#9a4137" stroke-width=".7"/>
+<text x="308" y="209" text-anchor="middle" font-size="12" fill="#394653">2</text>
+<text x="308" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#9a4137">−1</text>
+<rect x="348" y="188" width="56" height="56" rx="8" fill="#edf1f4" stroke="#65737f" stroke-width=".7"/>
+<text x="376" y="209" text-anchor="middle" font-size="12" fill="#394653">0</text>
+<text x="376" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#65737f">0</text>
+<rect x="416" y="188" width="56" height="56" rx="8" fill="#edf1f4" stroke="#65737f" stroke-width=".7"/>
+<text x="444" y="209" text-anchor="middle" font-size="12" fill="#394653">0</text>
+<text x="444" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#65737f">0</text>
+<rect x="484" y="188" width="56" height="56" rx="8" fill="#f6e4e2" stroke="#9a4137" stroke-width=".7"/>
+<text x="512" y="209" text-anchor="middle" font-size="12" fill="#394653">2</text>
+<text x="512" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#9a4137">−1</text>
+<rect x="552" y="188" width="56" height="56" rx="8" fill="#dcefe8" stroke="#276849" stroke-width=".7"/>
+<text x="580" y="209" text-anchor="middle" font-size="12" fill="#394653">1</text>
+<text x="580" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#276849">+1</text>
+<text x="695" y="222" text-anchor="middle" font-size="17" font-weight="600">Σ = 0</text>
+<text x="380" y="286" text-anchor="middle" font-size="13" fill="#52697a">每格上方为 Q 的域内值，下方为二次字符值 η(Q)。</text>
+</g></svg>
