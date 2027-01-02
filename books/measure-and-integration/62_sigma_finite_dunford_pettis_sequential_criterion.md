@@ -14,7 +14,7 @@ $$
 
 该等价关系来自第十四章的对偶表示定理。
 
-**定理。** 对非空函数族 $\mathcal U\subseteq L^1(\mu)$，下列两个条件等价：
+**定理。** 对非空函数族 $\mathcal U\subseteq L^1(\mu)$，下列两个条件等价（空间为 σ 有限，函数族取实值可积函数）：
 
 - $\tau(M)\to0$ 且 $\rho(k)\to0$；
 - 从 $\mathcal U$ 中取出的每个序列都具有在 $L^1$ 中弱收敛的子列（极限可以不在 $\mathcal U$ 内）。
@@ -23,7 +23,7 @@ $$
 
 ## 62.2 充分性：对角子列与局部弱极限
 
-由上章，两个尾条件推出 $\sup_{f\in\mathcal U}\|f\|_1\le C$。给定任意序列 $(f_n)$，将其限制于 $E_1$，用 [第二十三章](23_dunford_pettis_weak_compactness_and_uniform_integrability.md) 的有限测度结论选取弱收敛子列。再将该子列限制于 $E_2$ 并选取进一步的弱收敛子列，依次进行，最后取对角子列 $(g_n)$。对于每个固定 $k$，它在 $E_k$ 上都弱收敛于某个 $u_k\in L^1(E_k)$。
+由上章，两个尾条件推出 $\sup_{f\in\mathcal U}\|f\|_1\le C$。给定任意序列 $(f_n)$，将其限制于 $E_1$，用 [第二十三章](23_dunford_pettis_weak_compactness_and_uniform_integrability.md) 的有限测度结论选取弱收敛子列。再将该子列限制于 $E_2$ 并选取进一步的弱收敛子列，依次进行，最后取对角子列 $(g_n)$。对于每个固定 $k$，它的尾部属于第 $k$ 次抽取所得的子列，因而在 $E_k$ 上弱收敛于某个 $u_k\in L^1(E_k)$。
 
 这些极限相容：若 $m\ge k$，任取 $h\in L^\infty(E_k)$ 并将其零延拓至 $E_m$，两个限制序列的弱收敛性给出 $\int_{E_k}u_k h=\int_{E_k}u_m h$。由有界测试函数的分离性，$u_m=u_k$ 在 $E_k$ 几乎处处成立。故在各不交层 $E_k\setminus E_{k-1}$（取 $E_0=\varnothing$）上用 $u_k$ 定义 $u$，得到全局可测函数，且它在每个 $E_k$ 上几乎处处等于 $u_k$。
 
@@ -47,7 +47,7 @@ $$
 
 设 $f_n\rightharpoonup f$ 于 $L^1$。减去极限，令 $v_n=f_n-f\rightharpoonup0$；只需证明 $(v_n)$ 具有积分紧性，因为 $f$ 自身的积分尾趋零。
 
-反设积分紧性不成立，则存在 $\epsilon>0$，对于每个 $k$ 都有指标任意大的 $v_n$ 满足 $\int_{X\setminus E_k}|v_n|\ge\epsilon$。这可以从紧性失败推出：若对某个 $k$ 只有有限个满足该下界的项，则增大 $k$ 可使这有限项在补集上的积分也小于 $\epsilon$，与紧性失败给出的统一正下界矛盾（选 $\epsilon$ 小于该正下界）。据此构造递增索引 $k_j,n_j$，并构造一个固定的测试函数 $h$。设 $k_0=0,E_{k_0}=\varnothing$。在第 $j$ 步，$h$ 已定义在 $E_{k_{j-1}}$，绝对值不超过一；将其作零延拓，作为固定有界测试。由弱收敛可取充分大的 $n_j$，同时满足
+反设积分紧性不成立，则存在 $\epsilon>0$，对于每个 $k$ 都有指标任意大的 $v_n$ 满足 $\int_{X\setminus E_k}|v_n|\ge\epsilon$。这可以从紧性失败推出：若对某个 $k$ 只有有限个满足该下界的项，则增大 $k$ 可使这有限项在补集上的积分也小于 $\epsilon$，与紧性失败给出的统一正下界矛盾（取 $\epsilon$ 严格小于 $\lim_{k\to\infty}\sup_n\int_{X\setminus E_k}|v_n|$）。据此构造递增索引 $k_j,n_j$，并构造一个固定的测试函数 $h$。设 $k_0=0,E_{k_0}=\varnothing$。在第 $j$ 步，$h$ 已定义在 $E_{k_{j-1}}$，绝对值不超过一；将其作零延拓，作为固定有界测试。由弱收敛可取充分大的 $n_j$，同时满足
 
 $$
 \left|\int_{E_{k_{j-1}}}h v_{n_j}\right|<\epsilon/4,\qquad

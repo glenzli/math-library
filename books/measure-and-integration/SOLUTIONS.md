@@ -3565,7 +3565,7 @@ $$
 
 <div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
 
-**解答。** 对固定整数 $K_j\ge2^j(M+1)$，利用 $a_n(K_j)\to a(K_j)$ 取充分大的 $n_j$ 使 $|a_{n_j}(K_j)-a(K_j)|\le1/j$。于是 $K_j\mu(E_j)\le\int_{E_j}|f_{n_j}|\le M$，可得 $\mu(E_j)\le2^{-j}$。集中部分的范数为 $a_{n_j}(K_j)$，它与 $a(K_j)$ 的差趋零且 $a(K_j)\to\alpha$。当 $k\le K_j$ 时，
+**解答。** 对固定整数 $K_j\ge2^j(M+1)$，利用 $a_n(K_j)\to a(K_j)$ 取充分大的 $n_j$ 使 $|a_{n_j}(K_j)-a(K_j)|\le1/j$。于是 $K_j\mu(E_j)\le\int_{E_j}|f_{n_j}|\le M$，可得 $\mu(E_j)\le2^{-j}$。集中部分的范数为 $a_{n_j}(K_j)$，它与 $a(K_j)$ 的差趋零且 $a(K_j)\to\alpha$。当 $1\le k\le K_j$ 时，
 
 $$
 \{|g_j|>k\}=\{k<|f_{n_j}|\le K_j\},
@@ -3639,7 +3639,7 @@ $$
 
 <div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
 
-**解答。** 由 Fatou 引理，$f\in L^p$；设 $a_n=f_n-f$、$H_n=|f_n|^p-|a_n|^p-|f|^p$。$a_n$ 在 $L^p$ 中有界且逐点趋零，$H_n$ 也几乎处处趋零。用 64.1，
+**解答。** 由 Fatou 引理，$f\in L^p$；设 $a_n=f_n-f$、$H_n=|f_n|^p-|a_n|^p-|f|^p$。$a_n$ 在 $L^p$ 中有界且几乎处处趋零，$H_n$ 也几乎处处趋零。用 64.1，
 
 $$
 |H_n|\le\varepsilon |a_n|^p+(C_{\varepsilon,p}+1)|f|^p.
@@ -3715,7 +3715,7 @@ $$
 
 <div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
 
-**解答。** 应用精确分割定理，先取 $E_1\subset E$ 使 $\mu(E_1)=1/3$，剩余测度为 $2/3$。在剩余集上的限制测度仍无原子，因此再取 $E_2$ 使其测度为 $1/5<2/3$。最后令 $E_3=E\setminus(E_1\cup E_2)$，得
+**解答。** 由题设无原子性与精确分割定理，先取 $E_1\subset E$ 使 $\mu(E_1)=1/3$，剩余测度为 $2/3$。在剩余集上的限制测度仍无原子，因此再取 $E_2$ 使其测度为 $1/5<2/3$。最后令 $E_3=E\setminus(E_1\cup E_2)$，得
 
 $$
 \mu(E_3)=1-\frac13-\frac15=\frac7{15}.
