@@ -476,32 +476,32 @@
     {
       "id": "structural-rank-and-bipartite-matchings",
       "file": "91_structural_rank_and_bipartite_matchings.md",
-      "title": "第九十一章　结构秩与二分图匹配"
+      "title": "第九十一章　结构秩、二分图匹配与 Hall 条件"
     },
     {
       "id": "total-unimodularity-and-integral-vertices",
       "file": "92_total_unimodularity_and_integral_vertices.md",
-      "title": "第九十二章　全幺模矩阵与整数顶点"
+      "title": "第九十二章　全幺模矩阵与多面体的整数顶点"
     },
     {
       "id": "graph-incidence-cycle-and-cut-spaces",
       "file": "93_graph_incidence_cycle_and_cut_spaces.md",
-      "title": "第九十三章　图关联矩阵的秩、循环与割空间"
+      "title": "第九十三章　图的关联矩阵、循环空间与割空间"
     },
     {
       "id": "weighted-graph-laplacian-and-matrix-tree",
       "file": "94_weighted_graph_laplacian_and_matrix_tree.md",
-      "title": "第九十四章　加权图 Laplacian 与矩阵树定理"
+      "title": "第九十四章　加权图 Laplacian 与加权矩阵树定理"
     },
     {
       "id": "discrete-dirichlet-problem-and-schur-complement",
       "file": "95_discrete_dirichlet_problem_and_schur_complement.md",
-      "title": "第九十五章　离散 Dirichlet 问题与 Schur 补"
+      "title": "第九十五章　离散 Dirichlet 问题与边界 Schur 补"
     },
     {
       "id": "graph-laplacian-pseudoinverse-and-effective-resistance",
       "file": "96_graph_laplacian_pseudoinverse_and_effective_resistance.md",
-      "title": "第九十六章　图 Laplacian 伪逆与有效电阻"
+      "title": "第九十六章　图 Laplacian 的伪逆与有效电阻变分原理"
     },
     {
       "id": "graph-algebraic-connectivity-and-rayleigh-bounds",
