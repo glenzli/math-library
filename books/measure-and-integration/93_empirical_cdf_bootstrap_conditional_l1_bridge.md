@@ -10,7 +10,7 @@ $$
 J(F)=\int_{\mathbb R}\sqrt{F(x)(1-F(x))}\,dx<\infty.
 $$
 
-沿用 $F_n$ 为经验分布函数。给定原始数据 $\mathcal D_n=(X_1,\ldots,X_n)$，从 $F_n$ 独立有放回抽取 $m=m_n$ 个 Bootstrap 样本，$m_n\to\infty$，但暂不要求 $m_n/n$ 的极限。记经验分布函数为 $F^*_{n,m}$。定义原经验过程与 Bootstrap 过程
+这个条件也包含一阶绝对矩可积性：在充分远的左尾 $F\le1/2$ 时 $F\le\sqrt{F(1-F)}$，在右尾 $F\ge1/2$ 时 $1-F\le\sqrt{F(1-F)}$；两条尾概率积分因此有限，故由尾积分公式有 $\mathbb E|X_1|<\infty$。沿用 $F_n$ 为经验分布函数。给定原始数据 $\mathcal D_n=(X_1,\ldots,X_n)$，从 $F_n$ 独立有放回抽取 $m=m_n$ 个 Bootstrap 样本，$m_n\to\infty$，但暂不要求 $m_n/n$ 的极限。记经验分布函数为 $F^*_{n,m}$。定义原经验过程与 Bootstrap 过程
 
 $$
 U_n=\sqrt n(F_n-F),\qquad V_{n,m}=\sqrt m(F_{n,m}^*-F_n).

@@ -5555,7 +5555,7 @@ $$
 </div>
 <div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
 
-令 $Q=\mathcal L(U)$，给定乘积空间的有界 $1$-Lipschitz 测试函数 $H$，先固定 $u=U_n$。由条件分布与 $Q$ 的有界 Lipschitz 距离，有
+令 $Q=\mathcal L(U)$，给定乘积空间的测试函数 $H$，满足 $\|H\|_\infty\le1$ 且 Lipschitz 常数至多一，先固定 $u=U_n$。由条件分布与 $Q$ 的有界 Lipschitz 距离，有
 
 $$
 \left|\mathbb E H(U_n,V_{n,m})-\mathbb E\int H(U_n,v)dQ(v)\right|
@@ -5602,7 +5602,7 @@ J_0=\begin{cases}
 \end{cases}
 $$
 
-若 $p=q$，$J_0>0$ 且普通 Bootstrap 不一致；原方向极限为 $|N|$，$N\sim\mathcal N(0,p(1-p))$。若 $p\ne q$，$J_0=0$，普通 Bootstrap 一致，原极限为 $\operatorname{sgn}(p-q)N$，其分布为同一中心正态分布。可见固定目标距离从零变成严格正值时，尽管统计量仍含绝对值，真实方向映射在波动区域上已经线性化。
+若 $p=q$，$J_0>0$ 且普通 Bootstrap 不一致；原方向极限为 $|N|$，$N\sim\mathcal N(0,p(1-p))$。若 $p\ne q$，$J_0=0$，普通 Bootstrap 一致，原极限为 $\operatorname{sgn}(p-q)N$，其分布为同一中心正态分布。可见在这个两点模型中，固定目标距离严格正就保证整个非平凡波动区域上线性化。一般分布即使距离严格正，仍可能存在正桥质量的相等区域，必须用第94.3节的 $J_0$ 判据。
 
 </div>
 <div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
