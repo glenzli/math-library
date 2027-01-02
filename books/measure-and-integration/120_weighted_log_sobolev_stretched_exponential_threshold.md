@@ -48,6 +48,10 @@ $$
 
 特别地，无附加权重的对数 Sobolev 不等式（$\gamma=0$）恰在 $\alpha\ge2$ 时成立。第117章的 Poincaré 判据只涉及 $VW\sim\alpha^{-2}x^{2-2\alpha-\gamma}$，因此无附加权重的 Poincaré 不等式恰在 $\alpha\ge1$ 成立。区间 $1\le\alpha<2$ 展示了谱隙和对数 Sobolev 的区别。即使密度在零点并非二阶可微，上述证明仍只依赖尾部积分，不受零点光滑性影响。
 
+![拉伸指数分布的加权对数 Sobolev 临界权重](assets/figures/ch120-weight-threshold.svg)
+
+图120.1　拉伸指数分布的加权对数 Sobolev 不等式成立当且仅当 γ≥2−α（包含实线边界）。横虚线 γ=0 为无附加权重的情形：1≤α<2 时只有 Poincaré 不等式，α≥2 时对数 Sobolev 不等式也成立。横轴的 α=0 不属于参数域。
+
 ## 120.2 幂尾分布的临界幂权重与对数修正
 
 考虑另一对称族 $\rho_\kappa(x)=Z_\kappa^{-1}(1+|x|)^{-\kappa}$，其中 $\kappa>1$。取能量权重 $w=(1+|x|)^\gamma\rho_\kappa$。中位点为零，右半轴有

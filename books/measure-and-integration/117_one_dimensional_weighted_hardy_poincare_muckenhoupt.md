@@ -22,6 +22,10 @@ $$
 
 必要性：固定 $a\in(m,b)$，取 $F_a(x)=W(\min(x,a))$。它在 $m$ 为零，导数在 $x<a$ 为 $1/w(x)$，在 $x>a$ 为零。于是导数能量为 $W(a)$，左端至少为 $V(a)W(a)^2$，故 $C_H\ge V(a)W(a)$。对 $a$ 取上确界便得下界；若 $B=+\infty$，由此族测试函数可知不存在有限常数。
 
+![Hardy 必要性证明中的截断积分测试函数](assets/figures/ch117-hardy-truncated-test.svg)
+
+图117.1　取 m=0、b=1、w=v=1、a=2/5。截断测试函数在 [0,a] 上斜率为 1，在 [a,1) 上恒等于 a。橙色区域标示常值的尾区，尾区上平方积分是 (1−a)a²，导数能量为 a，故比值至少为 a(1−a)。
+
 ## 117.2 加权 Cauchy–Schwarz 估计与充分性
 
 假设 $B<\infty$。固定 $m<x<b$，由 $F(x)=\int_m^x F'(t)dt$ 及 Cauchy–Schwarz 不等式，以 $w(t)\sqrt{W(t)}$ 作为权，
