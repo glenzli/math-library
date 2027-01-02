@@ -76,32 +76,32 @@
     {
       "id": "cyclic-vectors-and-companion-matrices",
       "file": "13_cyclic_vectors_and_companion_matrices.md",
-      "title": "第十三章　没有足够特征值时，怎样用一条轨道做基"
+      "title": "第十三章　循环向量、伴随矩阵与主分解"
     },
     {
       "id": "polynomial-smith-form-and-rational-canonical-form",
       "file": "14_polynomial_smith_form_and_rational_canonical_form.md",
-      "title": "第十四章　把多项式消元变成任意域上的相似标准形"
+      "title": "第十四章　多项式 Smith 形与有理标准形"
     },
     {
       "id": "unitary-schur-and-real-quasitriangular-forms",
       "file": "15_unitary_schur_and_real_quasitriangular_forms.md",
-      "title": "第十五章　矩阵都能酉上三角化，哪些还能酉对角化"
+      "title": "第十五章　Schur 三角化与正规矩阵的谱定理"
     },
     {
       "id": "polar-decomposition-and-nearest-orthogonal-matrices",
       "file": "16_polar_decomposition_and_nearest_orthogonal_matrices.md",
-      "title": "第十六章　把伸缩与转向分开：极分解与最近的正交矩阵"
+      "title": "第十六章　极分解与最近的酉矩阵及正交矩阵"
     },
     {
       "id": "tensor-products-vectorization-and-singular-values",
       "file": "17_tensor_products_vectorization_and_singular_values.md",
-      "title": "第十七章　两个独立方向怎样合在一个线性空间里"
+      "title": "第十七章　张量积、Kronecker 积与向量化"
     },
     {
       "id": "exterior-powers-cauchy-binet-and-volume",
       "file": "18_exterior_powers_cauchy_binet_and_volume.md",
-      "title": "第十八章　外幂怎样把子式与体积放进一张矩阵"
+      "title": "第十八章　外幂、Cauchy–Binet 公式与体积"
     },
     {
       "id": "optimal-low-rank-approximation-and-equality",
