@@ -20,19 +20,19 @@ $$
 $$
 u_\lambda'(t)=-A_\lambda u_\lambda(t),\qquad u_\lambda(0)=x.
 $$
-由于右端全局 Lipschitz，Hilbert 空间的 Picard 迭代构造唯一全时间的 $C^1$ 解：可以在长度小于 Lipschitz 常数倒数的时间段中用 Banach 不动点定理，逐段接续得到任意有限时间的解。记 $S_\lambda(t)x=u_\lambda(t)$。自治与唯一性给 $S_\lambda(t+s)=S_\lambda(t)S_\lambda(s)$，$S_\lambda(0)=I$。由单调性，
+由于右端全局 Lipschitz，Hilbert 空间的 Picard 迭代构造唯一全时间的 $C^1$ 解：可以在长度小于 Lipschitz 常数倒数的时间段中用 Banach 不动点定理，逐段接续得到任意有限正向时间的解。记 $S_\lambda(t)x=u_\lambda(t)$。自治与唯一性给 $S_\lambda(t+s)=S_\lambda(t)S_\lambda(s)$，$S_\lambda(0)=I$。由单调性，
 $$
 \frac12\frac d{dt}\|S_\lambda(t)x-S_\lambda(t)y\|^2
 =-\langle A_\lambda S_\lambda(t)x-A_\lambda S_\lambda(t)y,S_\lambda(t)x-S_\lambda(t)y\rangle\le0 .
 $$
 因此 $S_\lambda(t)$ 为收缩映射。
 
-单个正则化轨道的速度范数单调非增。对 $t,h\ge0$，由半群律与收缩性得
+正则化轨道的速度范数实际上单调非增。对任意 $t\ge s\ge0$、$h>0$，由半群律与收缩性，$\|S_\lambda(t+h)x-S_\lambda(t)x\|\le\|S_\lambda(s+h)x-S_\lambda(s)x\|$。特别取 $s=0$，得
 $$
 \|S_\lambda(t+h)x-S_\lambda(t)x\|
 \le\|S_\lambda(h)x-x\|.
 $$
-两端除以 $h$，令 $h\downarrow0$，得到
+两端除以正 $h$ 并令 $h\downarrow0$，由轨道为 $C^1$ 函数，得到 $\|A_\lambda S_\lambda(t)x\|\le\|A_\lambda S_\lambda(s)x\|$（$t\ge s$）；特别取 $s=0$ 得
 $$
 \|A_\lambda S_\lambda(t)x\|\le\|A_\lambda x\|.
 $$
@@ -56,7 +56,7 @@ $$
 $$
 \boxed{\|S_\lambda(t)x-S_\mu(t)x\|\le M\sqrt{2t(\lambda+\mu)}.}
 $$
-所以在任一有界闭时间区间上，正则化轨道构成一致 Cauchy 族，存在连续极限 $S(t)x$。令 $\mu\downarrow0$ 又得近似误差界
+对任意固定 $T<\infty$，上界对 $0\le t\le T$ 一致成立，且随 $\lambda,\mu\downarrow0$ 趋于零。由 Banach 空间 $C([0,T];H)$ 的完备性，$S_\lambda(\cdot)x$ 存在一致范数极限；不同 $T$ 上的极限由唯一性相容，记为 $S(\cdot)x$。在上述不等式中令 $\mu\downarrow0$，得到
 $$
 \|S_\lambda(t)x-S(t)x\|\le M\sqrt{2t\lambda}.
 $$
@@ -64,13 +64,13 @@ $$
 
 ## 147.3 从正则化轨道得到原包含的强解
 
-要识别极限为真实演化，必须处理原关系的多值与弱闭性。固定 $T>0$，$p_\lambda=A_\lambda u_\lambda$ 在 Bochner 空间 $L^2(0,T;H)$ 有界，取 $\lambda_j\downarrow0$ 子列使 $p_{\lambda_j}\rightharpoonup p$ 于该 Hilbert 空间。由轨道一致收敛及 $u_{\lambda_j}'=-p_{\lambda_j}$，分布求导得 $u'=-p$，其中 $u=S(\cdot)x$。$u$ 为 $M$-Lipschitz（也可通过 $L^2$ 弱极限归属闭凸集合 $\{v:\|v(t)\|\le M\ {\rm a.e.}\}$ 得速度界），因而绝对连续。
+要识别极限为真实演化，必须处理原关系的多值与弱闭性。固定 $T>0$，$p_\lambda=A_\lambda u_\lambda$ 在 Bochner 空间 $L^2(0,T;H)$ 有界，取 $\lambda_j\downarrow0$ 子列使 $p_{\lambda_j}\rightharpoonup p$ 于该 Hilbert 空间。用积分式 $u_{\lambda_j}(t)=x-\int_0^t p_{\lambda_j}(s)ds$。固定 $t$ 时该积分是 $L^2(0,T;H)$ 到 $H$ 的有界线性映射，故右侧弱收敛到 $x-\int_0^t p(s)ds$，而左侧由轨道一致收敛强趋 $u(t)$，其中 $u=S(\cdot)x$。由弱极限唯一性得 $u(t)=x-\int_0^t p(s)ds$，故 $u'=-p$ 几乎处处。$u$ 为 $M$-Lipschitz（也可通过 $L^2$ 弱极限归属闭凸集合 $\{v:\|v(t)\|\le M\ {\rm a.e.}\}$ 得速度界），因而绝对连续。
 
 记 $v_j=u_{\lambda_j}-\lambda_j p_{\lambda_j}$，则 $v_j\to u$ 在 $L^2$ 中强收敛，且 $p_{\lambda_j}(t)\in A(v_j(t))$。为由强弱收敛证明极限图归属，避免对不可数个固定图点逐一排除零测集，取依赖时间的测试图点
 $$
 z(t)=J_1(u(t)+p(t)),\qquad b(t)=u(t)+p(t)-z(t)\in A(z(t)).
 $$
-二者均为 Bochner 可测且属于 $L^2$：预解为 Lipschitz 映射，$u,p\in L^2$，时间区间长度有限。对每个 $j$ 由单调性积分得
+由于 $u,p\in L^2(0,T;H)$ 为强可测函数，连续映射 $J_1$ 保持强可测性（取简单函数近似并应用连续性），且 $\|J_1w\|\le\|w\|+\|J_1 0\|$。有限时间长度保证常向量属于 $L^2$，故 $z$ 与 $b=u+p-z$ 均为 Bochner 平方可积。对每个 $j$，在相应满测度集上由单调性逐时得非负内积，再由 Cauchy–Schwarz 知可积，因而
 $$
 \int_0^T\langle v_j-z,p_{\lambda_j}-b\rangle dt\ge0.
 $$
@@ -80,7 +80,7 @@ u'(t)+A u(t)\ni0\quad\text{a.e. }t,\qquad u(0)=x .
 $$
 在每个有界时间区间绝对连续、几乎处处满足包含式的解称为强解。
 
-任取两条绝对连续强解 $u,v$，由 $-u'\in Au,-v'\in Av$ 与单调性，$\tfrac12(\|u-v\|^2)'=-\langle u-v,(-u')-(-v')\rangle\le0$ 几乎处处。积分得收缩不等式，特别地，同一初点的解唯一。若 $A$ 为 $\alpha$-强单调关系（$\alpha>0$），同理平方距离的导数不超过 $-2\alpha\|u-v\|^2$，应用积分因子得
+任取两条局部绝对连续强解 $u,v$，在二者均可微且满足包含式的满测度集合上，$-u'(t)\in Au(t)$、$-v'(t)\in Av(t)$。平方距离的绝对连续性及单调性给 $\tfrac12(\|u-v\|^2)'=-\langle u-v,(-u')-(-v')\rangle\le0$ 几乎处处。积分后得收缩性，特别地同一初值的解唯一。若 $A$ 为 $\alpha$-强单调关系（$\alpha>0$），则上述半平方距离的导数不超过 $-\alpha\|u-v\|^2$，即 $\frac{d}{dt}\|u-v\|^2\le-2\alpha\|u-v\|^2$；乘以积分因子 $e^{2\alpha t}$ 并积分后开平方得
 $$
 \|S(t)x-S(t)y\|\le e^{-\alpha t}\|x-y\|\quad(x,y\in D(A)).
 $$
@@ -109,7 +109,7 @@ $$
 $$
 S(t)x=\operatorname{sgn}(x)\max(|x|-t,0).
 $$
-直接核对除进入零点的时刻外，衰减段速度为 $-\operatorname{sgn}x$、停住时速度零，故为强解；唯一性保证与 Yosida 极限相同。这个例子包含有限时间到达停滞态的非光滑演化，而一般 Bounded Lipschitz 线性向量场不会产生这种图关系。
+直接核对除进入零点的时刻外，衰减段速度为 $-\operatorname{sgn}x$、停住时速度零，故为强解；唯一性保证与 Yosida 极限相同。这个例子包含从非平衡初值出发有限时间到达停滞态的非光滑演化。相反，自治全局 Lipschitz 单值向量场的解若在有限时刻到达平衡点，由反向时间方程的唯一性（向量场取负后仍 Lipschitz），此前的轨道也必恒为该平衡点。
 
 ## 习题
 

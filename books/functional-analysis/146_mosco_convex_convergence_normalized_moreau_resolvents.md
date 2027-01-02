@@ -4,7 +4,7 @@
 
 ## 146.1 弱下界与强恢复
 
-设 $H$ 为实 Hilbert 空间、$f_j,f:H\to(-\infty,+\infty]$ 均为适当下半连续凸函数。称 $f_j$ Mosco 收敛于 $f$（等式 $f_j\xrightarrow M f$），若以下两条件成立：
+设 $H$ 为实 Hilbert 空间、$f_j,f:H\to(-\infty,+\infty]$ 均为正常（至少一点有限）、范数下半连续凸函数。称 $f_j$ Mosco 收敛于 $f$（等式 $f_j\xrightarrow M f$），若以下两条件成立：
 
 - 对任何 $x_j\rightharpoonup x$，有 $\liminf_j f_j(x_j)\ge f(x)$（弱下界）。
 - 对每个 $x\in H$，存在 $x_j\to x$ 强收敛，满足 $\limsup_j f_j(x_j)\le f(x)$（强恢复）。
@@ -16,7 +16,7 @@ $$
 e_\lambda f(z)=\inf_{x\in H}\left(f(x)+\frac{\|x-z\|^2}{2\lambda}\right),
 \qquad P_\lambda f(z)=\operatorname{prox}_{\lambda f}(z).
 $$
-由正常下半连续凸函数的连续仿射下界（见第141章的闭凸上图集分离证明），及二次项的强制性和严格凸性可知极小点存在且唯一，包络为有限值函数。又 $P_\lambda f=J_{\lambda\partial f}$，并有包络梯度
+由第141章，正常范数下半连续凸函数具有连续仿射下界；加上二次项后目标函数有有限下确界且具有强制性，由 Hilbert 空间有界序列的弱子列紧性及目标的弱下半连续性达到极小值，再由严格凸性知极小点唯一。因此包络处处为有限值函数，且 $P_\lambda f=J_{\lambda\partial f}$，包络的梯度为
 $$
 \nabla e_\lambda f(z)=\frac{z-P_\lambda f(z)}{\lambda},
 $$
@@ -40,13 +40,13 @@ $$
 $$
 f_j(q_j)\le (1-t_j)f_j(y_j)+t_jM-\frac{t_j}{2\lambda}\|p_j-z\|^2\longrightarrow-\infty .
 $$
-最后一项收敛于 $-\infty$，因为 $t_j$ 为 $1/\|p_j-y_j\|$，而 $y_j,z$ 有界，故该商的数量级与 $\|p_j\|$ 同阶。对弱收敛子列应用 Mosco 弱下界，推出极限点的 $f$ 值 $\le-\infty$，与函数的正常性矛盾。故 $p_j$ 有界。
+由于 $y_j\to y$，沿假设的无界子列有 $\|p_j-z\|/\|p_j\|\to1$、$\|p_j-y_j\|/\|p_j\|\to1$，故 $t_j\|p_j-z\|^2=\|p_j-z\|^2/\|p_j-y_j\|\to+\infty$。其余两项有界，故 $f_j(q_j)\to-\infty$。取有界序列 $q_j$ 的弱收敛子列，记极限为 $q$；由 Mosco 弱下界的子列性质得 $f(q)\le\liminf f_j(q_j)=-\infty$，与 $f$ 的正常性矛盾。因此近端点序列有界。
 
-再由 $p$ 的强恢复 $p_j^\sharp\to p$ 且 $F_j(p_j^\sharp)\to F(p)$，得到 $\limsup_jF_j(p_j)\le F(p)$。取趋于下极限的子列并再从有界的 $p_j$ 中提取弱收敛子列，记其极限为 $q$，由 Mosco 弱下界及二次范数弱下半连续性，
+取 $p$ 的强恢复序列 $p_j^\sharp\to p$，其函数值收敛至 $f(p)$，故 $F_j(p_j^\sharp)\to F(p)$ 及 $\limsup_j F_j(p_j)\le F(p)<+\infty$。记 $L=\liminf_jF_j(p_j)$（暂允许为 $-\infty$），取趋于 $L$ 的子列；由有界性进一步提取弱收敛子列，记极限为 $q$。沿该子列，由 Mosco 弱下界 $\liminf f_j(p_j)\ge f(q)>-\infty$ 及二次项的弱下半连续性（且二次项非负），两者下极限可相加，得到
 $$
-F(p)\le F(q)\le\liminf_jF_j(p_j)\le F(p).
+F(p)\le F(q)\le L=\liminf_jF_j(p_j)\le\limsup_jF_j(p_j)\le F(p).
 $$
-因此极小值收敛于 $F(p)$，且由极小点的唯一性 $q=p$。若下极限为 $-\infty$，同一弱下界将给出矛盾，故已排除此情形。最后利用 $F_j$ 的 $1/\lambda$ 强凸性与极小性（或近端点次微分条件）：
+因此 $L$ 有限，极小值收敛于 $F(p)$，且 $F(q)=F(p)$，由极小点唯一性得 $q=p$。为得到整个近端序列的强收敛，利用第141章近端最优性条件 $(z-p_j)/\lambda\in\partial f_j(p_j)$：对有限值的 $p_j^\sharp$（充分大 $j$ 时均有限）应用支撑不等式，并展开二次项，得
 $$
 F_j(p_j^\sharp)\ge F_j(p_j)+\frac1{2\lambda}\|p_j^\sharp-p_j\|^2 .
 $$
@@ -102,7 +102,7 @@ $$
 f(p_\lambda)+\langle a_\lambda,x-p_\lambda\rangle
 =e_\lambda f(x)+\frac{\|x-p_\lambda\|^2}{2\lambda}\ge e_\lambda f(x).
 $$
-而 $e_\lambda f(x)\uparrow f(x)$ 于 $\lambda\downarrow0$（包括 $f(x)=+\infty$）：单调性来自二次惩罚；若包络沿小 $\lambda$ 有有界上界，取仿射下界 $f(y)\ge\langle b,y\rangle+c$，它给 $e_\lambda f(x)\ge\langle b,p_\lambda\rangle+c+\|p_\lambda-x\|^2/(2\lambda)$，完成平方或解二次不等式即知 $\|p_\lambda-x\|\to0$。由下半连续，$\liminf e_\lambda f(x)\ge\liminf f(p_\lambda)\ge f(x)$。有限 $f(x)$ 时由候选点 $x$ 给包络上界，无穷情形若始终有界则上述下界矛盾。因此支撑公式成立。对于有限 $f(x)$，同论证还给 $p_\lambda\to x,f(p_\lambda)\to f(x)$（由 $f(p_\lambda)\le e_\lambda f(x)\le f(x)$ 和下半连续）。
+而 $e_\lambda f(x)\uparrow f(x)$ 于 $\lambda\downarrow0$（包括 $f(x)=+\infty$）：单调性来自二次惩罚；若包络沿小 $\lambda$ 有有界上界，取仿射下界 $f(y)\ge\langle b,y\rangle+c$，记统一上界为 $M$、$r_\lambda=\|p_\lambda-x\|$，则 $M\ge e_\lambda f(x)\ge\langle b,x\rangle+c-\|b\|r_\lambda+r_\lambda^2/(2\lambda)$。由 $\|b\|r_\lambda\le r_\lambda^2/(4\lambda)+\lambda\|b\|^2$，可知 $r_\lambda^2\le4\lambda(M-\langle b,x\rangle-c+\lambda\|b\|^2)$，因此 $p_\lambda\to x$。由下半连续，$\liminf e_\lambda f(x)\ge\liminf f(p_\lambda)\ge f(x)$。有限 $f(x)$ 时由候选点 $x$ 给包络上界，无穷情形若始终有界则上述下界矛盾。因此支撑公式成立。对于有限 $f(x)$，同论证还给 $p_\lambda\to x,f(p_\lambda)\to f(x)$（由 $f(p_\lambda)\le e_\lambda f(x)\le f(x)$ 和下半连续）。
 
 若 $x_j\rightharpoonup x$，任取图点 $(p,a)$ 和146.3节的带函数值强恢复点 $(p_j,a_j)$。由次微分不等式
 $$
@@ -111,7 +111,7 @@ f(p)+\langle a,x-p\rangle .
 $$
 因为 $x_j$ 有界且 $a_j$ 强收敛，相应强弱内积项收敛。对所有图点取上确界，得到 $\liminf_j f_j(x_j)\ge f(x)$，即 Mosco 弱下界。
 
-对 $f(x)<\infty$，任取 $\lambda_k\downarrow0$，$p^k=P_{\lambda_k}f(x)\to x$ 且 $f(p^k)\to f(x)$。对于每个 $k$ 固定，$a^k=(x-p^k)/\lambda_k$ 是对应次微分值，由146.3节取强恢复点 $p_j^k\to p^k$ 且 $f_j(p_j^k)\to f(p^k)$。选取严格递增的指标序列 $J_k$ 使当 $j\ge J_k$，两项误差均不超过 $1/k$；对 $J_k\le j<J_{k+1}$ 取 $x_j=p_j^k$（初始有限项任取）。于是 $x_j\to x$ 且 $f_j(x_j)\to f(x)$。当 $f(x)=+\infty$ 时取常值序列即满足强恢复条件。因此得到 Mosco 收敛。
+若 $f(x)<+\infty$，任取正参数 $\lambda_k\downarrow0$，由包络恢复证明知 $p^k=P_{\lambda_k}f(x)\to x$ 且 $f(p^k)\to f(x)$。每个 $a^k=(x-p^k)/\lambda_k$ 属于 $\partial f(p^k)$。由146.3节，对每个固定 $k$ 选取带值恢复点 $p_j^k\to p^k$ 且 $f_j(p_j^k)\to f(p^k)$。递归选取严格递增的正整数 $J_k$，使所有 $j\ge J_k$ 都有 $\|p_j^k-p^k\|+|f_j(p_j^k)-f(p^k)|\le1/k$（其中 $f_j(p_j^k)$ 为有限值）。对 $J_k\le j<J_{k+1}$ 令 $x_j=p_j^k$，在初始有限个指标任取 $x_j=x$。随着 $j\to\infty$，对应的 $k\to\infty$，由三角不等式得 $x_j\to x$ 且 $f_j(x_j)\to f(x)$。若 $f(x)=+\infty$，常值序列即满足强恢复条件。因此 Mosco 收敛的两个条件均成立。
 
 综上，有
 $$

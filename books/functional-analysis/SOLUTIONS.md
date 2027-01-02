@@ -7747,7 +7747,7 @@ $$
 \langle p-q,z-w\rangle=\|p-q\|^2+\lambda\langle p-q,a-b\rangle
 \ge(1+\lambda\mu)\|p-q\|^2.
 $$
-由 Cauchy–Schwarz 不等式得 $\|p-q\|\le q_\lambda\|z-w\|$，$q_\lambda=1/(1+\lambda\mu)<1$。预解为完备 Hilbert 空间上的压缩映射，故每个预解有唯一不动点 $u_j$ 存在，且由预解定义为相应关系的零点。对固定输入取强极限，极限关系的预解 $J_\lambda$ 亦具有相同压缩常数，故有唯一零点 $u$。比较两个不动点得
+由 Cauchy–Schwarz，$(1+\lambda\mu)\|p-q\|^2\le\|p-q\|\|z-w\|$；当 $p\ne q$ 时除以 $\|p-q\|$ 得 $\|p-q\|\le q_\lambda\|z-w\|$，当 $p=q$ 时估计亦成立，其中 $q_\lambda=(1+\lambda\mu)^{-1}<1$。因各预解定义在完备 Hilbert 空间上，Banach 压缩映射原理保证每个预解有唯一不动点 $u_j$，即原关系的唯一零点。对任意极限图点 $(p,a),(q,b)$，选取各自强恢复图点并传递强单调不等式，可知 $A$ 也为 $\mu$-强单调；或者直接对固定输入 $z,w$ 的距离估计取极限，得到原预解 $J_\lambda$ 同样具有压缩常数 $q_\lambda$。故原关系有唯一零点 $u$。比较两个不动点得
 $$
 \|u_j-u\|\le q_\lambda\|u_j-u\|+\|J_{j,\lambda}u-J_\lambda u\|,
 $$
@@ -7759,7 +7759,7 @@ $$
 
 <div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
 
-固定 $z,\lambda>0$，令 $F_j(x)=f_j(x)+\|x-z\|^2/(2\lambda)$，近端点为其极小点 $p_j$。由 $f$ 适当，存在 $y$ 使 $f(y)<\infty$；Mosco 强恢复给 $y_j\to y$ 且 $f_j(y_j)\to f(y)$，所以 $F_j(p_j)\le F_j(y_j)\le M$ 对充分大 $j$。若 $p_j$ 不有界，沿子列有 $\|p_j\|\to\infty$，从而
+固定 $z\in H$、$\lambda>0$，令 $F_j(x)=f_j(x)+\|x-z\|^2/(2\lambda)$，近端点为其极小点 $p_j$。由 $f$ 适当，存在 $y$ 使 $f(y)<\infty$；Mosco 强恢复给 $y_j\to y$ 且 $f_j(y_j)\to f(y)$，所以 $F_j(p_j)\le F_j(y_j)\le M$ 对充分大 $j$。若 $p_j$ 不有界，沿子列有 $\|p_j\|\to\infty$，从而
 $$
 f_j(p_j)\le M-\|p_j-z\|^2/(2\lambda).
 $$
@@ -7774,9 +7774,9 @@ $$
 
 <div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
 
-设 $F=f+\|\cdot-z\|^2/(2\lambda)$、$p=\arg\min F$。取 $p$ 的强恢复序列 $v_j$，则 $F_j(v_j)\to F(p)$，由极小性有 $\limsup F_j(p_j)\le F(p)$。由第一题知近端点有界，在收敛至下极限的子列中再取 $p_j\rightharpoonup q$。Mosco 弱下界及范数平方的弱下半连续性得
+设 $F=f+\|\cdot-z\|^2/(2\lambda)$、$p=\arg\min F$。对 $p$ 取强恢复序列 $v_j$，则 $F_j(v_j)\to F(p)$，由极小性得 $\limsup_jF_j(p_j)\le F(p)<+\infty$。由第一题知 $p_j$ 有界；设 $L=\liminf_jF_j(p_j)$，取使极小值趋于 $L$ 的子列，再提取 $p_j\rightharpoonup q$ 的子列。由 Mosco 弱下界，沿该子列 $\liminf f_j(p_j)\ge f(q)>-\infty$，且二次项非负弱下半连续，故其下极限可与前者相加，从而
 $$
-F(p)\le F(q)\le \liminf_j F_j(p_j)\le F(p).
+F(p)\le F(q)\le L=\liminf_jF_j(p_j)\le\limsup_jF_j(p_j)\le F(p).
 $$
 故极小值收敛于 $F(p)$，极小点由严格凸性唯一确定。进一步，，$F_j$ 为 $1/\lambda$ 强凸且 $p_j$ 为极小点，故 $F_j(v_j)\ge F_j(p_j)+\|v_j-p_j\|^2/(2\lambda)$。此式可对两点 $(p_j,v_j)$ 应用强凸性与极小性，除以线段参数再令参数趋零得到。两端的函数值均趋于 $F(p)$，故 $\|v_j-p_j\|\to0$，结合 $v_j\to p$ 得 $p_j\to p$ 强收敛。最后 $f_j(p_j)=F_j(p_j)-\|p_j-z\|^2/(2\lambda)\to F(p)-\|p-z\|^2/(2\lambda)=f(p)$。极小值正是包络值，故同时得到包络值收敛。
 
@@ -7861,13 +7861,13 @@ $$
 
 <div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
 
-固定 $[0,T]$，$p_j=A_{\lambda_j}u_{\lambda_j}$ 在 $L^2(0,T;H)$，中一致有界，可提取弱收敛子列，其极限为 $p$。$u_{\lambda_j}\to u$ 一致，且 $u_{\lambda_j}(t)=x-\int_0^t p_j(s)ds$。由弱收敛性与固定区间内 Bochner 积分算子的有界线性性得 $u(t)=x-\int_0^t p(s)ds$，于是 $u'=-p$ 几乎处处。集合 $\{v:\|v(t)\|\le M\ {\rm a.e.}\}$ 在 $L^2$ 中为闭凸集，因而弱闭，故 $p$ 也满足统一速度界。
+固定 $T>0$，$p_j=A_{\lambda_j}u_{\lambda_j}$ 在 $L^2(0,T;H)$ 中一致有界，提取弱收敛子列，记其极限为 $p$。对每个 $t\in[0,T]$，有 $u_{\lambda_j}(t)=x-\int_0^t p_j(s)ds$，由于 $L^2(0,T;H)\to H$ 的 Bochner 积分算子具有范数上界 $\sqrt t$，右端弱收敛于 $x-\int_0^t p(s)ds$，且左端一致范数收敛至 $u(t)$，故 $u(t)=x-\int_0^t p(s)ds$，从而 $u'=-p$ 几乎处处。集合 $\{v\in L^2(0,T;H):\|v(t)\|\le M\text{ a.e.}\}$ 为凸集且范数闭（强收敛序列可抽取几乎处处强收敛子列，即得闭性），从而弱闭。故 $p$ 满足相同的几乎处处速度范数上界。
 
 令 $v_j=u_{\lambda_j}-\lambda_j p_j$，它强收敛于 $u$，且 $p_j\in A v_j$。取
 $$
 z=J_1(u+p),\qquad b=u+p-z\in A z .
 $$
-作为时间的函数，$z,b$ 均可由 Lipschitz 映射构造并属于 $L^2$。对每个 $j$ 应用图的单调性得 $\int\langle v_j-z,p_j-b\rangle\ge0$。由强弱内积配对取极限得 $\int\langle u-z,p-b\rangle\ge0$，而 $p-b=z-u$，故 $-\int\|u-z\|^2\ge0$，即 $u=z,p=b$ 几乎处处。由此证明 $p\in Au$，从而 $u'+Au\ni0$ 几乎处处且 $u(0)=x$，故为绝对连续强解。对任意两强解，平方差导数几乎处处为 $-2\langle u-v,(-u')-(-v')\rangle\le0$，积分得收缩性，同一初点时距离始终零，证明唯一性。
+作为时间函数，$z,b$ 均强可测，因为 $J_1$ 为连续映射，且 $\|J_1w\|\le\|w\|+\|J_1 0\|$ 与时间区间长度有限保证 $z,b\in L^2(0,T;H)$。对每个 $j$，几乎处处的图单调性给 $\int_0^T\langle v_j-z,p_j-b\rangle\ge0$。由第2题的轨道一致收敛、$\lambda_jp_j\to0$ 于 $L^2$ 及 $p_j\rightharpoonup p$，得到 $0\le\int_0^T\langle u-z,p-b\rangle=-\int_0^T\|u-z\|^2$，其中使用 $p-b=z-u$。故 $u=z$ 且 $p=b\in Au$ 几乎处处，结合积分式知 $u$ 为具有初值 $x$ 的局部绝对连续强解。若 $u,v$ 为任意两条强解，则平方差导数几乎处处为 $-2\langle u-v,(-u')-(-v')\rangle\le0$，故由绝对连续性积分得收缩性，同初值时距离恒为零，从而解唯一。
 
 </div>
 
@@ -7893,7 +7893,7 @@ $$
 J_\lambda z=\operatorname{sgn}z\max(|z|-\lambda,0),\qquad
 A_\lambda z=\operatorname{sgn}z\min(1,|z|/\lambda).
 $$
-对 $x\ge0$，若 $x\ge\lambda$，解先沿 $u_\lambda(t)=x-t$ 下降到 $\lambda$，到达时刻 $x-\lambda$；随后满足 $u_\lambda'=-u_\lambda/\lambda$，为 $\lambda e^{-(t-(x-\lambda))/\lambda}$。若 $0\le x<\lambda$，整个时间区间内有 $u_\lambda(t)=x e^{-t/\lambda}$。负初值的情形由奇性得到。对固定 $x$ 及趋于零的 $\lambda$，上述轨道与 $\max(x-t,0)$ 一致误差至多 $\lambda$：在线性阶段两轨道相同，在达到 $\lambda$ 后两个函数均在 $[0,\lambda]$。因此 $S(t)x=\operatorname{sgn}x\max(|x|-t,0)$。它在达到零点前速度为初值符号的相反数，到达之后速度零，而零点的次微分包含零，故满足原包含几乎处处。由唯一性知该强解即半群轨道。
+对 $x\ge0$，若 $x\ge\lambda$，在 $0\le t\le x-\lambda$ 时解为 $u_\lambda(t)=x-t$；随后由 $u_\lambda'=-u_\lambda/\lambda$ 及连接点初值 $\lambda$ 得 $u_\lambda(t)=\lambda e^{-(t-x+\lambda)/\lambda}$。若 $0\le x<\lambda$，则全程为 $u_\lambda(t)=xe^{-t/\lambda}$。两个公式由正则化方程直接验证，在连接点处函数与导数均相同；负初值由奇性得到。与 $\max(x-t,0)$ 比较，在线性阶段误差为零，而进入 $[0,\lambda]$ 后两轨道始终在该区间，故非负初值的全时间误差不超过 $\lambda$；负初值同理。因此全时间一致极限为 $S(t)x=\operatorname{sgn}(x)\max(|x|-t,0)$。零点之前速度为初值符号的相反数，达到零点以后恒为零，故满足原包含式几乎处处；由唯一性知为原半群轨道。
 
 </div>
 
@@ -7950,7 +7950,7 @@ $$
 $$
 移项即得离散 EVI。特别地，取 $v=x_k$，相应两个平方项之和为 $\|x_k-x_{k+1}\|^2$，得到 $\phi(x_{k+1})+h\|a_{k+1}\|^2\le\phi(x_k)$。逐项求和即得 $\phi(x_n)+h\sum\|a_k\|^2\le\phi(x)$。连续情形 $-u'\in\partial\phi(u)$ 几乎处处，故 $\phi(u)-\phi(v)\le\langle-u',u-v\rangle=-\tfrac12(\|u-v\|^2)'$，即连续 EVI。
 
-固定 $T$，取 $h=T/n$，由第二题 $U_h\to u$ 一致，且 $U_h'=-P_h$ 在 $L^2$ 一致有界。若取弱极限子列，由分布导数的唯一性知其为 $u'$，所以 $\int_0^T\|u'\|^2\le\liminf\int_0^T\|U_h'\|^2=\liminf h\sum_k\|a_k\|^2$（从收敛于下极限的子列中再提取弱收敛子列）。$x_n=U_h(T)\to u(T)$，故由下半连续性得 $\phi(u(T))\le\liminf\phi(x_n)$；因 $\phi$ 正常且下半连续而不能为 $-\infty$。将两个下极限估计与离散耗散不等式结合，得到 $\phi(u(T))+\int_0^T\|u'\|^2\le\phi(x)$。故 $\phi(u(T))$ 有限，无须预先假设逐时刻次梯度选择的连续性。
+固定 $T>0$，取 $h=T/n$。由第二题 $U_h\to u$ 在 $[0,T]$ 上一致，$U_h'=-P_h$ 于 $L^2(0,T;H)$ 一致有界，且 $\int_0^T\|U_h'\|^2=h\sum_{k=1}^n\|a_k\|^2$。取后者趋于下极限的子列，再抽取速度弱收敛子列；由一致收敛及积分算子的有界线性性（或分布导数唯一性）知弱极限为 $u'$。由范数弱下半连续性，$\int_0^T\|u'\|^2\le\liminf_n h\sum_{k=1}^n\|a_k\|^2$。又 $x_n=U_h(T)\to u(T)$，故由下半连续性 $\phi(u(T))\le\liminf_n\phi(x_n)$，而 $\phi$ 正常保证后一项不为 $-\infty$。因 $\phi(x_n)\le\phi(x)<\infty$，速度平方积分非负，两下极限之和不超过和的下极限，结合离散耗散界得 $\phi(u(T))+\int_0^T\|u'\|^2\le\phi(x)$。因此任意有限正时间能量有限，而不需事先证明能量连续性或等式。
 
 </div>
 
@@ -7961,7 +7961,7 @@ $$
 (J_{t/n})^n x=U\operatorname{diag}((1+t\beta_i/n)^{-n})U^Tx
 \longrightarrow U\operatorname{diag}(e^{-t\beta_i})U^Tx .
 $$
-后者满足 $u'=-Bu$，故等于 $S(t)x$。对每个固定 $t\in[0,T]$，有限个特征值估计 $z=t\beta_i$ 具有统一上界，$-n\log(1+z/n)=-z+z^2/(2n)+O(n^{-2})$ 一致于这些有界 $z$，相应指数函数值之差为 $O(n^{-1})$；故有限矩阵情形可优于一般的 $n^{-1/2}$ 保证。该速率依赖谱的有界性，不应未经证明推广到无界多值关系。
+后者满足 $u'=-Bu$ 及 $u(0)=x$，由强解唯一性知为 $S(t)x$。对 $0\le t\le T$，令 $z=t\beta_i$，则所有 $z$ 位于固定有界区间 $[0,T\max_i\beta_i]$；Taylor 展开给 $-n\log(1+z/n)=-z+z^2/(2n)+O(n^{-2})$，余项在该区间一致。由指数函数在相应有界区间的 Lipschitz 估计，$(1+z/n)^{-n}-e^{-z}=O(n^{-1})$ 一致成立，故上述有限维矩阵例的整个向量误差为 $O(n^{-1})\|x\|$，一致于 $0\le t\le T$。该较快收敛率依赖谱的有界性，不由一般极大单调误差估计直接推出。
 
 </div>
 
@@ -7993,16 +7993,16 @@ $$
 
 <div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
 
-在 $[0,1]$ 依次划分为长度 $\ell_n=2^{-n}$ 的相邻区间 $I_n$。令 $u$ 在各区间的两个端点为零，中点值为 $a_n=n^{-2}$，在两个半区间上分别线性延拓；令 $u(1)=0$。它连续且绝对连续：分段常值的导数的绝对值积分为 $\sum_n2a_n<\infty$，且从 $0$ 积分该导数即得 $u$。
+令 $t_0=0$、$t_n=\sum_{k=1}^n 2^{-k}=1-2^{-n}$，在相邻区间 $I_n=[t_{n-1},t_n]$ 上令 $u$ 为两端值零、中点值 $a_n=n^{-2}$ 的三角形脉冲，并取 $u(1)=0$。因 $a_n\to0$，在累积端点 $1$ 处连续。设 $v$ 为各上升半区间取 $2a_n/\ell_n$、各下降半区间取 $-2a_n/\ell_n$ 的分段常值函数（在节点任取零）。有 $\int_0^1|v|=\sum_n 2a_n<\infty$。每个完整脉冲的带符号积分为零，故对任意 $t<1$ 有 $\int_0^t v=u(t)$，在 $t=1$ 亦由绝对可积性得零。因而 $u$ 为绝对连续函数且 $u'=v$ 几乎处处。
 
-在各脉冲内部 $u>0$，取 $p=-1/(2\sqrt u)$，端点取任意有限值（这些点构成零测集）。函数 $-\sqrt x$ 在 $x>0$ 二阶导数正，连续延拓到 $0$，并在该定义域外赋正无穷值，得到正常下半连续凸函数。故该 $p$ 是几乎处处有效的次梯度选择。分别对线性上升段与下降段积分，有
+在每个脉冲内部且 $u(t)>0$ 时取 $p(t)=-1/(2\sqrt{u(t)})$，端点取任意有限值（节点仅为可数集，不要求在那里属于次微分）。函数 $\phi(x)=-\sqrt x$ 在 $x>0$ 二阶导数为 $1/(4x^{3/2})>0$，连续延至零；将 $x<0$ 的函数值定义为 $+\infty$ 即得正常下半连续凸函数。在正点其唯一导数是上述次梯度，故 $p$ 为几乎处处有效的次梯度选择。两半区间均可用 $u$ 作为积分变量：上升段 $dt=(\ell_n/(2a_n))\,du$，下降段取相反符号。于是
 
 $$
 \int_{I_n}|p|=\frac{\ell_n}{\sqrt{a_n}},\qquad
 \int_{I_n}|pu'|=2\sqrt{a_n}.
 $$
 
-第一式之和 $\sum_n n2^{-n}<\infty$；第二式之和 $2\sum_n1/n=+\infty$。能量 $\phi(u(t))$ 也由于每个脉冲的能量变化贡献 $2/n$ 的变差，故能量轨道不具有绝对连续性。仅假设轨道绝对连续及次梯度可积，不足以保证链式法则的可积导数结论。
+第一式之和为 $\sum_n n2^{-n}<\infty$；第二式之和为 $2\sum_n1/n=+\infty$，所以 $u'\in L^1$、$p\in L^1$ 而 $pu'\notin L^1$。能量轨道在每个脉冲两端为零、中点为 $-1/n$；取含前 $N$ 个脉冲两端与中点的分割，其变差和至少 $2\sum_{n=1}^N1/n\to\infty$，故能量轨道不是有界变差函数，从而不绝对连续。此例满足题设的弱化假设，说明平方可积假设不能仅以两项各自可积替代。
 
 </div>
 
@@ -8068,7 +8068,7 @@ $$
 =\frac2t(E(t/2)-E(t))\le\frac{2R^2}{t^2}.
 $$
 
-取满足包含式的时刻 $r_j\downarrow t$，对应 $p_j=-u'(r_j)\in Au(r_j)$，范数一致有界，提取弱收敛子列，记其极限为 $p_*$. 由 $u(r_j)\to u(t)$ 及极大单调图的强弱闭性，$p_*\in Au(t)$；由范数的弱下半连续性得 $\|p_*\|\le\sqrt2R/t$。最小范数元不超过该元素范数，故对每个正时间成立。
+在 $r>t$ 的几乎处处时刻，已知 $p(r)=-u'(r)\in Au(r)$ 且 $\|p(r)\|\le\sqrt2 R/t$。从满测度集合取 $r_j\downarrow t$，提取有界向量 $p_j=p(r_j)$ 的弱收敛子列，记其极限为 $p_*$。由轨道连续性 $u(r_j)\to u(t)$ 于范数及强弱图闭性得 $p_*\in Au(t)$；范数弱下半连续性给 $\|p_*\|\le\liminf_j\|p_j\|\le\sqrt2R/t$。因 $Au(t)$ 非空闭凸，存在唯一最小范数元 $A^0 u(t)$，其范数不超过 $\|p_*\|$，故结论对每个正时刻成立，而不只是几乎处处的速度存在点。
 
 </div>
 
@@ -8092,7 +8092,7 @@ $$
 
 <div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
 
-各坐标的速度为 $-ne^{-n^2r}$，所以 $\|u'(r)\|^2=\sum_{n\ge1}n^2e^{-2n^2r}$。由 Tonelli 定理可交换非负项的级数与积分，
+对于任意正时间区间 $[s,t]$（$0<s<t$），各坐标速度为 $-ne^{-n^2r}$，其平方级数被 $\sum_{n\ge1}n^2e^{-2n^2s}<+\infty$ 一致控制，所以逐坐标微分得到 $\ell^2$ 范数意义的导数且 $\|u'(r)\|^2=\sum_{n\ge1}n^2e^{-2n^2r}$。由 Tonelli 定理，对非负项交换级数与积分，得
 
 $$
 \int_s^t \|u'(r)\|^2dr
@@ -8100,7 +8100,7 @@ $$
 =\phi(u(s))-\phi(u(t)).
 $$
 
-当 $s>0$ 时两级数分别收敛；当 $s=0$ 时 Tonelli 定理同样适用，但所得级数 $\frac12\sum_{n\ge1}(1-e^{-2n^2t})$ 对任意 $t>0$ 发散（通项趋于 $1/2$）。因此正时间能量等式不意味着包含初始时刻的耗散积分为有限值。
+若 $s>0$，两能量级数分别有限，故上式给正时间的能量等式。若 $s=0$，在 $(0,t)$ 上导数仍由坐标公式确定，Tonelli 定理适用于该非负可测函数，即使积分为无限值；逐项积分得 $\frac12\sum_{n\ge1}(1-e^{-2n^2t})$，对每个 $t>0$ 均发散，因通项趋于 $1/2$。故 $\int_0^t\|u'\|^2=+\infty$，与初始无限能量相符。
 
 </div>
 

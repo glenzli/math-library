@@ -31,7 +31,7 @@ $$
 $$
 而 $2\Rightarrow1$ 显然。此证明对任意正参数均适用，无须比较不同参数的预解迭代是否构成压缩。
 
-若已知 $z_j\to z$ 强收敛，则同一非扩张估计还给出 $J_{j,\lambda}z_j\to J_\lambda z$。对固定的 $\lambda$，Yosida 近似 $A_{j,\lambda}=(I-J_{j,\lambda})/\lambda$ 因而也关于强收敛的输入强收敛于 $A_\lambda z$。此结论要求固定 $\lambda>0$，不能直接推广至 $\lambda=\lambda_j\downarrow0$ 的联合极限。
+若 $z_j\to z$ 于范数，则 $\|J_{j,\lambda}z_j-J_\lambda z\|\le\|z_j-z\|+\|J_{j,\lambda}z-J_\lambda z\|\to0$。在固定 $\lambda>0$ 下，$A_{j,\lambda}z_j=(z_j-J_{j,\lambda}z_j)/\lambda\to A_\lambda z$ 于范数，不能直接推广至正则化参数随指标同时趋于零的情形。例如在实直线上取 $A_jx=jx-1$，它为极大单调（$I+\lambda A_j$ 满射），且 $J_{j,\lambda}z=(z+\lambda)/(1+j\lambda)\to0$ 对每个固定正 $\lambda$ 和 $z$ 成立。极限关系为 $A=N_{\{0\}}$，其预解恒为零且 $A^0(0)=0$。但若 $\lambda_j=j^{-2}$，则 $A_{j,\lambda_j}0=-1/(1+j\lambda_j)\to-1\ne A^0(0)$。所以即使在极限定义域内的固定输入，两个参数的联合极限也需额外条件。
 
 ## 145.2 变图的弱极限与配对子条件
 
@@ -46,9 +46,9 @@ $$
 =\langle x_j,y_j\rangle-\langle x_j,a_j\rangle
 -\langle p_j,y_j\rangle+\langle p_j,a_j\rangle .
 $$
-由于弱收敛序列有界，右端后三项由强收敛和弱收敛的内积连续性收敛。在上述内积上极限条件下，取上极限得到 $\langle x-p,y-a\rangle\ge0$。对所有图点均成立，由极大单调性知 $(x,y)\in\operatorname{gra}A$。特别地，当 $x_j$ 或 $y_j$ 至少一列强收敛，配对上极限条件自动成立；两个分量仅弱收敛时，该条件不一定成立。
+例如 $\langle x_j,a_j\rangle=\langle x_j,a\rangle+\langle x_j,a_j-a\rangle\to\langle x,a\rangle$，其中第二项由弱收敛列 $x_j$ 的有界性趋零；另一个强弱项同理，$\langle p_j,a_j\rangle\to\langle p,a\rangle$。对上述单调不等式取上极限并代入配对上极限假设，得 $0\le\langle x,y\rangle-\langle x,a\rangle-\langle p,y\rangle+\langle p,a\rangle=\langle x-p,y-a\rangle$。对任意 $(p,a)\in\operatorname{gra}A$ 成立，由极大单调性得 $(x,y)\in\operatorname{gra}A$。特别地，若 $x_j$ 或 $y_j$ 至少一个分量强收敛，内积收敛于极限内积，附加条件即成立；双弱收敛一般不足以保证此条件。
 
-作为反例，单个极大单调关系的图也未必为弱–弱序列闭集。取 $H=\ell^2$，$e_j$ 为标准基，$A=\partial\|\cdot\|^4/4$，即 $Ax=\|x\|^2x$。该连续凸函数的次微分极大单调（第141章）。令 $x_j=e_1+e_j$（$j\ge2$），则 $x_j\rightharpoonup e_1$，但 $Ax_j=2e_1+2e_j\rightharpoonup2e_1\ne A(e_1)$。内积 $\langle x_j,Ax_j\rangle=4$ 大于相应弱极限的内积二，故不满足附加条件。可见图点的强恢复性不能推出无条件的弱–弱图闭性。
+即使单个极大单调关系的图也未必弱–弱序列闭。在实 Hilbert 空间 $H=\ell^2$ 上取 $f(x)=\|x\|^4/4$，它连续凸（因范数凸且 $s\mapsto s^4/4$ 在 $[0,\infty)$ 上凸、单调非减）。由范数平方及标量函数的 Fréchet 微分法则，$\nabla f(x)=\|x\|^2x$。令 $A=\partial f$，其为单值极大单调关系，即 $Ax=\{\|x\|^2x\}$，以下将单值关系写作相应算子。取标准正交基 $e_j$，令 $x_j=e_1+e_j$（$j\ge2$），则 $x_j\rightharpoonup e_1$，而 $Ax_j=2e_1+2e_j\rightharpoonup2e_1\ne Ae_1$。由于 $\langle x_j,Ax_j\rangle=4>\langle e_1,2e_1\rangle=2$，附加配对条件恰不成立，故此反例不与上述判据矛盾。
 
 ## 145.3 固定有限步的算法稳定性
 
@@ -66,7 +66,7 @@ $$
 \|z_j^k-z^k\|\le\|z_j^0-z^0\|+
 \sum_{i=0}^{k-1}\|J_{j,\lambda}z^i-J_\lambda z^i\|.
 $$
-每个固定 $k$ 是有限和，所以逐点收敛足够；若 $k=k(j)\to\infty$，和项数量增加，当前假设没有足够的统一误差界，不能直接推出联合极限。类似地，固定有限次的非扩张预解和反射、加权平均的复合也稳定：由于反射 $2J_{j,\lambda}-I$ 随强收敛输入有相同性质，逐次归纳即可。这里不需要为多个关系构造和的预解或假设其极大单调性。
+每个固定 $k$ 是有限和，所以逐点收敛足够；若 $k=k(j)\to\infty$，和项数量增加，当前假设没有足够的统一误差界，不能直接推出联合极限。例如在实线上，常值关系 $A_jx=1/j$（满射判据直接给极大单调）强预解收敛于零关系 $A=0$；固定尺度 $\lambda>0$，$J_{j,\lambda}z=z-\lambda/j$。从零初值出发固定 $k$ 步误差为 $k\lambda/j$，但取 $k=j$ 时误差恒为 $\lambda>0$。类似地，固定有限次的非扩张预解和反射、加权平均的复合也稳定：由于反射 $2J_{j,\lambda}-I$ 随强收敛输入有相同性质，逐次归纳即可。这里不需要为多个关系构造和的预解或假设其极大单调性。
 
 ## 145.4 一致强单调条件下的零点强收敛
 
@@ -78,9 +78,9 @@ $$
 $$
 (1+\lambda\mu)\|p-q\|^2\le\langle z-w,p-q\rangle\le\|z-w\|\|p-q\|,
 $$
-所以 Lipschitz 常数至少可取 $q_\lambda=1/(1+\lambda\mu)<1$。于是 Banach 不动点定理提供唯一固定点 $u_j$，它正是 $0\in A_j u_j$ 的唯一零点。
+所以 Lipschitz 常数不超过 $q_\lambda=1/(1+\lambda\mu)<1$。于是 Banach 不动点定理提供唯一固定点 $u_j$，它正是 $0\in A_j u_j$ 的唯一零点。
 
-若还满足强预解收敛，则对极限关系的任意两个图点应用强恢复性质并取极限，极限 $A$ 也为 $\mu$-强单调。也可对固定输入直接取极限，得到 $J_\lambda$ 为具有相同压缩常数 $q_\lambda$ 的压缩映射。故极限关系有唯一零点 $u$。比较两个不动点，
+若还满足强预解收敛，则对任意两极限图点 $(p,a),(q,b)\in\operatorname{gra}A$，分别选取强恢复图点 $(p_j,a_j),(q_j,b_j)\in\operatorname{gra}A_j$。由 $\langle p_j-q_j,a_j-b_j\rangle\ge\mu\|p_j-q_j\|^2$ 对两端取极限，得 $\langle p-q,a-b\rangle\ge\mu\|p-q\|^2$，故 $A$ 也为 $\mu$-强单调。亦可对两个固定输入的预解压缩估计取极限，得 $J_\lambda$ 具有不超过 $q_\lambda$ 的 Lipschitz 常数。由 Banach 压缩映射原理，极限关系有唯一零点 $u$。比较两个不动点，
 $$
 \begin{aligned}
 \|u_j-u\|&=\|J_{j,\lambda}u_j-J_\lambda u\|\\
