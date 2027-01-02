@@ -206,32 +206,32 @@
     {
       "id": "parametric-regular-values-and-generic-distance-critical-points",
       "file": "37_parametric_regular_values_and_generic_distance_critical_points.md",
-      "title": "第三十七章　参数如何消去退化：正则截面和一般距离函数"
+      "title": "第三十七章　参数正则值定理与距离平方函数的非退化临界点"
     },
     {
       "id": "monotone-inverses-absolute-continuity-and-null-images",
       "file": "38_monotone_inverses_absolute_continuity_and_null_images.md",
-      "title": "第三十八章　零集怎样被拉长：单调逆函数的绝对连续性"
+      "title": "第三十八章　单调逆函数的绝对连续性与保零集性质"
     },
     {
       "id": "monotone-substitution-and-absolutely-continuous-composition",
       "file": "39_monotone_substitution_and_absolutely_continuous_composition.md",
-      "title": "第三十九章　换元不需要逆函数绝对连续，复合则要看谁在里面"
+      "title": "第三十九章　单调换元与绝对连续函数的复合"
     },
     {
       "id": "faber-schauder-dyadic-interpolation-and-holder-regularity",
       "file": "40_faber_schauder_dyadic_interpolation_and_holder_regularity.md",
-      "title": "第四十章　逐层补中点：Faber–Schauder 展开与 Hölder 连续性"
+      "title": "第四十章　Faber–Schauder 展开与 Hölder 连续性"
     },
     {
       "id": "takagi-critical-modulus-and-nowhere-differentiability",
       "file": "41_takagi_critical_modulus_and_nowhere_differentiability.md",
-      "title": "第四十一章　Takagi 函数：几乎 Lipschitz，却处处没有有限导数"
+      "title": "第四十一章　Takagi 函数的连续模与不可微性"
     },
     {
       "id": "dini-monotone-convergence-and-quantile-stability",
       "file": "42_dini_monotone_convergence_and_quantile_stability.md",
-      "title": "第四十二章　单调性怎样让逐点收敛变成一致收敛"
+      "title": "第四十二章　Dini 定理、单调分布函数与分位误差"
     },
     {
       "id": "darboux-derivatives-and-dense-discontinuities",

@@ -50,15 +50,15 @@
 35. [一维紧集上的最优 C¹,¹ 延拓](35_sharp_c11_jet_extension_and_endpoint_envelopes.md)
 
 36. [光滑 Sard 定理与临界值零测性](36_smooth_sard_rank_strata_and_taylor_cover.md)
-37. [参数如何消去退化：正则截面和一般距离函数](37_parametric_regular_values_and_generic_distance_critical_points.md)
+37. [参数正则值定理与距离平方函数的非退化临界点](37_parametric_regular_values_and_generic_distance_critical_points.md)
 
-38. [零集怎样被拉长：单调逆函数的绝对连续性](38_monotone_inverses_absolute_continuity_and_null_images.md)
-39. [换元不需要逆函数绝对连续，复合则要看谁在里面](39_monotone_substitution_and_absolutely_continuous_composition.md)
+38. [单调逆函数的绝对连续性与保零集性质](38_monotone_inverses_absolute_continuity_and_null_images.md)
+39. [单调换元与绝对连续函数的复合](39_monotone_substitution_and_absolutely_continuous_composition.md)
 
-40. [逐层补中点：Faber–Schauder 展开与 Hölder 连续性](40_faber_schauder_dyadic_interpolation_and_holder_regularity.md)
-41. [Takagi 函数：几乎 Lipschitz，却处处没有有限导数](41_takagi_critical_modulus_and_nowhere_differentiability.md)
+40. [Faber–Schauder 展开与 Hölder 连续性](40_faber_schauder_dyadic_interpolation_and_holder_regularity.md)
+41. [Takagi 函数的连续模与不可微性](41_takagi_critical_modulus_and_nowhere_differentiability.md)
 
-42. [单调性怎样让逐点收敛变成一致收敛](42_dini_monotone_convergence_and_quantile_stability.md)
+42. [Dini 定理、单调分布函数与分位误差](42_dini_monotone_convergence_and_quantile_stability.md)
 43. [导数的振荡可以密布，却不能跳过中间值](43_darboux_derivatives_and_dense_discontinuities.md)
 44. [只检验中点够不够：凸性与支撑斜率](44_midpoint_convexity_and_supporting_slopes.md)
 45. [从中心二阶差分读出曲率上下界](45_centered_second_differences_and_curvature_bounds.md)
