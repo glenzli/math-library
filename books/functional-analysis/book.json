@@ -796,7 +796,7 @@
     {
       "id": "sweeping-variation-reparametrization-projection-jumps",
       "file": "157_sweeping_variation_reparametrization_projection_jumps.md",
-      "title": "第一百五十七章 扫掠过程的变差时钟、速率无关性与投影跳跃"
+      "title": "第一百五十七章 扫掠过程的时间重参数化、速率无关性与投影跳跃"
     },
     {
       "id": "scalar-play-stop-hysteresis-order-energy-dissipation",
@@ -821,7 +821,7 @@
     {
       "id": "prandtl-ishlinskii-measure-play-inverse-stieltjes",
       "file": "162_prandtl_ishlinskii_measure_play_inverse_stieltjes.md",
-      "title": "第一百六十二章 连续阈值 Prandtl–Ishlinskii 逆算子与 Stieltjes 测度"
+      "title": "第一百六十二章 测度型 Prandtl–Ishlinskii 算子的逆与 Stieltjes 测度"
     },
     {
       "id": "vector-play-stop-convex-yield-energy-stability",
