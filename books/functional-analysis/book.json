@@ -466,12 +466,12 @@
     {
       "id": "daugavet-rank-one-equations-and-nonatomic-spaces",
       "file": "91_daugavet_rank_one_equations_and_nonatomic_spaces.md",
-      "title": "第九十一章　Daugavet 秩一等式与无原子空间"
+      "title": "第九十一章　Daugavet 性质与无原子函数空间"
     },
     {
       "id": "daugavet-slice-geometry-and-compact-operators",
       "file": "92_daugavet_slice_geometry_and_compact_operators.md",
-      "title": "第九十二章　Daugavet 切片几何与紧算子范数等式"
+      "title": "第九十二章　Daugavet 性质的切片判据与紧算子"
     },
     {
       "id": "daugavet-slice-refinement-and-octahedral-norms",
@@ -481,7 +481,7 @@
     {
       "id": "octahedral-norms-and-dual-weakstar-diameter-two",
       "file": "94_octahedral_norms_and_dual_weakstar_diameter_two.md",
-      "title": "第九十四章　八面体范数与对偶球的弱星强直径二"
+      "title": "第九十四章　八面体范数与对偶单位球的弱星强直径二性质"
     },
     {
       "id": "smulian-lemma-and-local-norm-differentiability",
