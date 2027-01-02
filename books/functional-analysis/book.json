@@ -886,12 +886,12 @@
     {
       "id": "anchored-tikhonov-forward-backward-splitting",
       "file": "175_anchored_tikhonov_forward_backward_splitting.md",
-      "title": "第一百七十五章 锚定 Tikhonov 前向后向分裂的移动零点选择"
+      "title": "第一百七十五章 锚定 Tikhonov 前向后向分裂的动态零点选择"
     },
     {
       "id": "tikhonov-forward-backward-forward-monotone-tracking",
       "file": "176_tikhonov_forward_backward_forward_monotone_tracking.md",
-      "title": "第一百七十六章 一般单调 Lipschitz 和算子的锚定前向后向前向跟踪"
+      "title": "第一百七十六章 单调 Lipschitz 和算子的锚定前向后向前向分裂"
     },
     {
       "id": "tikhonov-forward-reflected-backward-history-energy",
@@ -901,7 +901,7 @@
     {
       "id": "tikhonov-reflected-backward-dynamic-history-tracking",
       "file": "178_tikhonov_reflected_backward_dynamic_history_tracking.md",
-      "title": "第一百七十八章 反射前向后向法的动态 Tikhonov 选择与历史残差证书"
+      "title": "第一百七十八章 反射前向后向法的动态 Tikhonov 选择与历史误差估计"
     },
     {
       "id": "inertial-proximal-point-history-energy-rotation-boundary",
@@ -911,7 +911,7 @@
     {
       "id": "dynamic-anchored-inertial-proximal-selection",
       "file": "180_dynamic_anchored_inertial_proximal_selection.md",
-      "title": "第一百八十章 动态锚定惯性近端迭代的强选择与不精确图证书"
+      "title": "第一百八十章 动态锚定惯性近端迭代的强收敛选择与图残差估计"
     },
     {
       "id": "solutions",

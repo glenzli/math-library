@@ -1,4 +1,4 @@
-# 第一百七十六章 一般单调 Lipschitz 和算子的锚定前向后向前向跟踪
+# 第一百七十六章 单调 Lipschitz 和算子的锚定前向后向前向分裂
 
 上一章利用余强单调性建立单次显式前向映射的非扩张性。一般单调 Lipschitz 算子不一定具有余强单调性，例如反对称线性算子。本章引入前向后向前向（forward-backward-forward）分裂方法，借助隐式锚定项的强单调性建立相对静态正则化目标的收缩估计，并将动态跟踪方法推广至一般单调 Lipschitz 和算子。
 
@@ -21,7 +21,7 @@ $$
 
 第一步等价于 $(x-y)/\tau-Bx-\varepsilon(y-a)\in Ay$。若 $x=z_\varepsilon$，第一步有 $y=z_\varepsilon$，第二步校正为零，所以 $z_\varepsilon$ 是该映射的不动点。需要强调的是 $y\in\operatorname{dom}A$，但 $x^+$ 未必在 $\operatorname{dom}A$ 中；因 $B$ 定义在全 Hilbert 空间，下一步仍有意义。如果 $A=N_C$，每次第一步的投影点 $y$ 可行，而校正点 $x^+$ 不一定可行，不能将该方法误称为所有实际迭代点均可行的投影梯度。例如取 $H=\mathbb R^2$、$C=[-1,1]\times\{0\}$、$B(x_1,x_2)=(-x_2,x_1)$、$a=0$、$x=(1,0)$，并取 $0<\tau<1$、$\varepsilon>0$。第一步 $y=(1/(1+\tau\varepsilon),0)\in C$，但校正点的第二坐标为 $\tau(1-1/(1+\tau\varepsilon))>0$，故 $x^+\notin C$。
 
-## 176.2 一步平方距离的严格下降
+## 176.2 相对于正则化点的距离下降
 
 令 $A_\varepsilon=A+\varepsilon(I-a)$，即 $A_\varepsilon y=Ay+\varepsilon(y-a)$。对任意 $(y,p),(z,q)\in\operatorname{gra}A_\varepsilon$，有 $p-\varepsilon(y-a)\in Ay$、$q-\varepsilon(z-a)\in Az$，故由 $A$ 单调性得 $\langle p-q,y-z\rangle\ge\varepsilon\|y-z\|^2$。因此第一步与静态零点的图关系分别为
 
@@ -57,7 +57,7 @@ $$
 
 两项下降量分别源于 Lipschitz 前向校正后的 Fejér 型距离估计与隐式锚定项的强单调性。由于 $\varepsilon>0$、$\tau L<1$，两个系数均严格为正。若 $x\ne z$，则 $x-y$ 和 $y-z$ 不可能同时为零，所以相对于该静态点的平方距离严格减少；若 $x=z$，两项均为零。该估计本身并非任意两输入之间的收缩估计。
 
-## 176.3 从双项下降提取单目标收缩因子
+## 176.3 相对于正则化点的收缩因子
 
 对任意两个向量 $r,v$ 与正数 $c,d$，有
 
@@ -82,7 +82,7 @@ $$
 
 上述估计保证固定正则化目标的算法从任意初值线性收敛，并保证不动点唯一（若 $F_{\tau,\varepsilon}x=x$，则上述估计蕴含 $x=z_\varepsilon$）。应注意上述结论为**相对于已知静态点的距离收缩**，这里并未证明任意两点间的全局 Lipschitz 常数小于1，也无须后者。这区别于对整个映射的全局收缩性估计。
 
-## 176.4 图方程误差与动态跟踪
+## 176.4 非精确分裂与动态跟踪
 
 在第 $k$ 步，设第一步求得近似点 $\widehat y_k$ 及其图元素 $\widehat w_k\in A\widehat y_k$，满足
 
@@ -122,7 +122,7 @@ $$
 
 第一步实际点 $\widehat y_k$ 亦收敛于 $z_*$。事实上，在第4节一般跟踪条件下，精确第一步的预解非扩张性及 $0<\tau_kL<1$ 给 $\|y_k-z_{\varepsilon_k}\|\le(1+\tau_kL)e_k/(1+\tau_k\varepsilon_k)\le2e_k\to0$。第一步位置残差不超过 $\tau_k\rho_k/(1+\tau_k\varepsilon_k)$，而此量又不超过递推的非负总扰动 $b_k\to0$，故 $\|\widehat y_k-y_k\|\to0$。无需假定 $\rho_k$ 自身在任意可变步长下趋零，也不需要除以可能退化的 $\tau_k\varepsilon_k$。与静态收敛合并，即得第一步实际点的强收敛；在 $A=N_C$ 的模型中该点始终属于约束集，而最终校正点可能不属于它。
 
-## 176.5 反对称旋转例子
+## 176.5 反对称线性算子的分裂迭代
 
 取 $H=\mathbb R^2$，$A=0$（零算子），$B=LJ$，其中
 

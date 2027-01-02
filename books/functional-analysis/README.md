@@ -196,12 +196,12 @@
 172. [第一百七十二章 周期 Play 的输入扰动、长期轨道稳定性与循环功](172_periodic_play_input_perturbation_work_stability.md)
 173. [第一百七十三章 极大单调算子的锚定 Tikhonov 预解路径与最小距离选择](173_maximal_monotone_tikhonov_resolvent_selection.md)
 174. [锚定 Tikhonov 近端迭代及正则化路径跟踪](174_anchored_proximal_tikhonov_tracking.md)
-175. [第一百七十五章 锚定 Tikhonov 前向后向分裂的移动零点选择](175_anchored_tikhonov_forward_backward_splitting.md)
-176. [第一百七十六章 一般单调 Lipschitz 和算子的锚定前向后向前向跟踪](176_tikhonov_forward_backward_forward_monotone_tracking.md)
+175. [锚定 Tikhonov 前向后向分裂的动态零点选择](175_anchored_tikhonov_forward_backward_splitting.md)
+176. [单调 Lipschitz 和算子的锚定前向后向前向分裂](176_tikhonov_forward_backward_forward_monotone_tracking.md)
 177. [第一百七十七章 锚定前向反射后向分裂的历史能量与固定正则收缩](177_tikhonov_forward_reflected_backward_history_energy.md)
-178. [第一百七十八章 反射前向后向法的动态 Tikhonov 选择与历史残差证书](178_tikhonov_reflected_backward_dynamic_history_tracking.md)
+178. [反射前向后向法的动态 Tikhonov 选择与历史误差估计](178_tikhonov_reflected_backward_dynamic_history_tracking.md)
 179. [第一百七十九章 惯性近端点迭代的历史能量与旋转稳定性边界](179_inertial_proximal_point_history_energy_rotation_boundary.md)
-180. [第一百八十章 动态锚定惯性近端迭代的强选择与不精确图证书](180_dynamic_anchored_inertial_proximal_selection.md)
+180. [动态锚定惯性近端迭代的强收敛选择与图残差估计](180_dynamic_anchored_inertial_proximal_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
