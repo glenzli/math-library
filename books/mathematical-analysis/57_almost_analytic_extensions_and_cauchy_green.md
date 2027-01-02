@@ -1,6 +1,6 @@
 # 第五十七章　几乎解析延拓：让 Cauchy 核能够处理光滑实函数
 
-实轴上的光滑函数未必能延成全纯函数，但可以延成一个在靠近实轴时非常接近满足 Cauchy–Riemann 方程的函数。做法并不神秘：在虚方向写一份有限的 Taylor 多项式，最高项以外的导数就会逐级抵消。这个抵消是有用途的。实谱附近的预解式会带来 $1/|\operatorname{Im}z|$ 型分母；若 $\bar\partial$ 的误差在实轴消失得足够快，仍能用 Cauchy–Green 积分重建光滑函数，并在一个具体例子中控制函数对矩阵的扰动。
+实轴上的光滑函数一般不能延拓为全纯函数，但可以构造其几乎解析延拓，使 $\bar\partial$ 在实轴附近具有指定的消失阶。本章首先利用虚方向的 Taylor 多项式与逐项抵消构造有限阶延拓，再借助 Borel 型构造得到无限阶延拓，最后通过 Cauchy–Green 公式推导有限维自伴矩阵函数的扰动估计。
 
 ## 57.1 有限阶：相邻项刚好抵消
 
@@ -10,23 +10,23 @@ $$
 F_m(x+iy)=\chi(y)\sum_{k=0}^m f^{(k)}(x)\frac{(iy)^k}{k!}.
 $$
 
-它在实轴上就是 $f$。每个 $k\ge1$ 项对 $i\partial_y$ 求导，给 $-f^{(k)}(x)(iy)^{k-1}/(k-1)!$，与前一项对 $\partial_x$ 的导数反号。因此在 $|y|\le1$ 只有最高项留下：
+该函数在实轴上的限制为 $f$。对每个 $k\ge1$ 的项应用 $i\partial_y$ 得 $-f^{(k)}(x)(iy)^{k-1}/(k-1)!$，与前一项对 $\partial_x$ 的导数反号。因此在 $|y|\le1$ 区域内仅剩最高阶项：
 
 $$
 \bar\partial F_m(x+iy)=\frac12 f^{(m+1)}(x)\frac{(iy)^m}{m!}.
 $$
 
-远离实轴，另有一项来自 $\chi'$，但它不影响在 $y=0$ 处的消失阶。因此这不是把 $f$ 真正作解析延拓；它只把违背全纯性的误差压到了要求的阶数。
+远离实轴，还需计入截断函数的导数 $\chi'$ 所产生的项，但它不影响在 $y=0$ 处的消失阶。因此延拓不必全纯，但其非全纯部分满足所需的消失阶估计。
 
 ## 57.2 光滑情形可以匹配所有阶
 
-若 $f\in C_c^\infty(\mathbb R)$，可像 [Borel 引理](56_borel_lemma_and_smooth_taylor_jets.md) 一样，对第 $k$ 项使用独立的 $\chi(\lambda_k y)$。对混合导数 $\partial_x^a\partial_y^b$，其范数由一个依赖 $k,a,b,f,\chi$ 的常数乘 $\lambda_k^{b-k}$ 控制。取 $\lambda_k\ge2^k$ 足够大，使对每个 $a+b<k$，对应范数都不超过 $2^{-k}$。这只有有限个条件；然后每个固定阶数的导数级数一致收敛，得到紧支撑的 $C^\infty$ 函数 $F$，且
+若 $f\in C_c^\infty(\mathbb R)$，可像 [Borel 引理](56_borel_lemma_and_smooth_taylor_jets.md) 一样，对第 $k$ 项使用独立的 $\chi(\lambda_k y)$。对混合导数 $\partial_x^a\partial_y^b$，其范数由一个依赖 $k,a,b,f,\chi$ 的常数乘 $\lambda_k^{b-k}$ 控制。取 $\lambda_k\ge2^k$ 充分大，使所有 $a+b<k$ 对应的范数均不超过 $2^{-k}$。每个固定 $k$ 只需满足有限个条件。故对每个固定导数阶数，相应级数一致收敛，得到紧支撑的 $C^\infty$ 函数 $F$，且
 
 $$
 \partial_y^k F(x,0)=i^k f^{(k)}(x).
 $$
 
-进而 $\partial_y^k\bar\partial F(x,0)=0$ 对所有 $k$ 成立：$\partial_x\partial_y^k$ 给 $i^kf^{(k+1)}$，$i\partial_y^{k+1}$ 给它的负值。由 Taylor 余项和紧支撑，在每个指定的 $N$ 下都有 $\bar\partial F(x+iy)=O_N(|y|^N)$（一致于 $x$）。这样的延拓称为几乎解析延拓，不要求它离开实轴后真的全纯。
+进而 $\partial_y^k\bar\partial F(x,0)=0$ 对所有 $k$ 成立：$\partial_x\partial_y^k F(x,0)=i^kf^{(k+1)}(x)$，而 $i\partial_y^{k+1}F(x,0)$ 是其相反数。由 Taylor 余项和紧支撑，对于每个非负整数 $N$ 都有 $\bar\partial F(x+iy)=O_N(|y|^N)$（一致于 $x$）。这样的延拓称为几乎解析延拓，不要求它在实轴之外全纯。
 
 ## 57.3 Cauchy–Green 积分与实谱的分母
 
@@ -37,7 +37,7 @@ F(w)=-\frac1\pi\int_{\mathbb C}
               \frac{\bar\partial F(z)}{z-w}\,dA(z).
 $$
 
-平面上 $|z-w|^{-1}$ 在奇点处局部可积，故单个 $w$ 无需另作主值。现在取有限维自伴矩阵 $A$，对各实本征值 $w$ 应用此式并按谱分解组合。选 $F_m$ 为实函数 $f$ 的延拓，则
+平面上 $|z-w|^{-1}$ 在奇点处局部可积，故单个 $w$ 无需按主值意义解释。现在取有限维自伴矩阵 $A$，对各实本征值 $w$ 应用此式并利用谱分解求和。选 $F_m$ 为实函数 $f$ 的延拓，则
 
 $$
 f(A)=-\frac1\pi\int_{\mathbb C}\bar\partial F_m(z)
@@ -52,19 +52,19 @@ $$
                               {|\operatorname{Im}z|^2}\,dA(z).
 $$
 
-这个证书说明 $C_c^3$ 函数可用二阶延拓得到与矩阵维数无关的扰动常数。它没有说任意标量 Lipschitz 函数都能用同一证明做到这一点；这里的可积性确实用了额外的光滑度。
+上述估计表明 $C_c^3$ 函数可用二阶延拓得到与矩阵维数无关的扰动常数。这里的可积性依赖于附加光滑度，不能据此断言任意标量 Lipschitz 函数均满足同一扰动估计。
 
 ## 57.4 习题
 
 <div data-mb-exercise="ch57-ex01">
 
-**1. 保留一次项改变了什么？** 让 $\chi=1$ 的区域内先取 $F_0(x+iy)=f(x)$，再取 $F_1=f(x)+iy f'(x)$。分别计算 $\bar\partial$，说明为什么加上看似很小的一次项会改变误差阶。
+**1. 保留一次项改变了什么？** 让 $\chi=1$ 的区域内先取 $F_0(x+iy)=f(x)$，再取 $F_1=f(x)+iy f'(x)$。分别计算 $\bar\partial$，说明加入一次项对消失阶的影响。
 
 </div>
 
 <div data-mb-exercise="ch57-ex02">
 
-**2. 哪个指数决定能否压下混合导数？** 对第 $k$ 项 $f^{(k)}(x)(iy)^k\chi(\lambda_k y)/k!$，写出 $\partial_x^a\partial_y^b$ 的缩放估计。解释要求所有 $a+b<k$ 的范数同时小是可行的，而不能期待同样的方法压小 $b=k$ 的范数。
+**2. 哪个指数决定能否压下混合导数？** 对第 $k$ 项 $f^{(k)}(x)(iy)^k\chi(\lambda_k y)/k!$，写出 $\partial_x^a\partial_y^b$ 的缩放估计。解释要求所有 $a+b<k$ 的范数同时小是可行的，而同一方法一般不能任意减小 $b=k$ 的范数。
 
 </div>
 
