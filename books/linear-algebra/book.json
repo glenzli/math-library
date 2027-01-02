@@ -386,32 +386,32 @@
     {
       "id": "gaussian-quadrature-and-positive-weights",
       "file": "73_gaussian_quadrature_and_positive_weights.md",
-      "title": "第七十三章　高斯求积与正权重"
+      "title": "第七十三章　高斯求积的精确性与正权重"
     },
     {
       "id": "polynomial-orthogonal-projection-and-least-squares",
       "file": "74_polynomial_orthogonal_projection_and_least_squares.md",
-      "title": "第七十四章　多项式正交投影与有限维最小二乘"
+      "title": "第七十四章　多项式正交投影与积分、离散最小二乘"
     },
     {
       "id": "cauchy-matrices-and-determinants",
       "file": "75_cauchy_matrices_and_determinants.md",
-      "title": "第七十五章　Cauchy 矩阵与行列式"
+      "title": "第七十五章　Cauchy 矩阵、行列式与有理插值"
     },
     {
       "id": "rational-interpolation-with-fixed-poles",
       "file": "76_rational_interpolation_with_fixed_poles.md",
-      "title": "第七十六章　指定极点的有理插值与多阶评价"
+      "title": "第七十六章　固定分母的有理插值与多阶求值"
     },
     {
       "id": "indefinite-orthogonality-and-radicals",
       "file": "77_indefinite_orthogonality_and_radicals.md",
-      "title": "第七十七章　非正定正交补与根空间"
+      "title": "第七十七章　对称双线性型的正交补与根空间"
     },
     {
       "id": "real-witt-decomposition-and-null-subspaces",
       "file": "78_real_witt_decomposition_and_null_subspaces.md",
-      "title": "第七十八章　实对称型的 Witt 分解与全迷向子空间"
+      "title": "第七十八章　实对称双线性型的 Witt 分解与全迷向子空间"
     },
     {
       "id": "adjoints-for-nondegenerate-symmetric-forms",
