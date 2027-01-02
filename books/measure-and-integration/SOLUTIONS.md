@@ -8642,9 +8642,9 @@ $$
 
 <div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
 
-第 $j$ 项向量为 $\sqrt t(e(tj),\psi(tj))(\xi_j-p_b(tj))$，协方差由独立性相加，得到 $t\sum_j q_b(tj)(e,\psi)(e,\psi)^T$。截断至 $tj\le R$，每个矩阵元素的 Riemann 和对固定 $b$ 收敛；余项受 $C(1+x^2)e^{-x}$ 包络，一致趋零。对 $b$ 的导数（只作用于 $q_b$）也有同样包络，积分与和因此等度 Lipschitz，由紧区间上的有限参数网格得到一致收敛至 $\Gamma_b$。
+第 $j$ 项向量为 $\sqrt t(e(tj),\psi(tj))(\xi_j-p_b(tj))$，中心化部分和因方差尾和有限在 $L^2$ 中收敛，故协方差可由独立性逐项相加，得到 $t\sum_j q_b(tj)(e,\psi)(e,\psi)^T$。截断至 $tj\le R$，每个矩阵元素的 Riemann 和对固定 $b$ 收敛；余项受 $C(1+x^2)e^{-x}$ 包络，一致趋零。对 $b$ 的导数（只作用于 $q_b$）也有同样包络，积分与和因此等度 Lipschitz，由紧区间上的有限参数网格得到一致收敛至 $\Gamma_b$。
 
-给定线性组合 $(v,u)$，单项 $Z_j$ 均值为0，且 $\operatorname{Var}(Z_j)\le Ct(1+tj)^2e^{-tj}=O(t)$。因为 Bernoulli 中心化变量的三阶绝对矩不超过 $q_b$，有 $\sum_j\mathbb E|Z_j|^3\le Ct^{3/2}\sum_j(1+tj)^3e^{-tj}=O(\sqrt t)$。展开 $\mathbb E e^{iZ_j}=1-\mathbb E Z_j^2/2+r_j$，其中 $\sum|r_j|\le\sum\mathbb E|Z_j|^3/6=o(1)$。总方差有界，最大单项方差 $O(t)$，因此相对1的因子偏差的平方和趋零，对数乘积等于 $-\sum_j\mathbb E Z_j^2/2+o(1)$。取指数即得目标特征函数极限，且以上界都统一于紧参数集。
+给定线性组合 $(v,u)$，单项 $Z_j$ 均值为0，且 $\operatorname{Var}(Z_j)\le Ct(1+tj)^2e^{-tj}=O(t)$。因为 Bernoulli 中心化变量的三阶绝对矩不超过 $q_b$，有 $\sum_j\mathbb E|Z_j|^3\le Ct^{3/2}\sum_j(1+tj)^3e^{-tj}=O(\sqrt t)$。展开 $\mathbb E e^{iZ_j}=1-\mathbb E Z_j^2/2+r_j$，其中 $\sum|r_j|\le\sum\mathbb E|Z_j|^3/6=o(1)$。总方差有界，最大单项方差 $O(t)$，因此相对1的因子偏差的平方和趋零，对充分小的 $t$，因所有因子一致接近1而选其共同解析对数分支，对数和等于 $-\sum_j\mathbb E Z_j^2/2+o(1)$。取指数即得目标特征函数极限，且以上界都统一于紧参数集。
 
 </div>
 
@@ -8681,7 +8681,7 @@ $$
 \int(\varphi-a^Te)^2q=u^TC^\psi u-2a^TBu+a^T\Sigma a.
 $$
 
-$\Sigma\succ0$，平方完成给唯一极小点 $a=\Sigma^{-1}Bu$，极小值正是 $u^T(C^\psi-B^T\Sigma^{-1}B)u\ge0$。极小值为零当且仅当 $\varphi=a^Te$ 在加权几乎处处意义成立。因此 Schur 补既半正定，其退化方向也完全由约束函数的线性张成空间识别。几何上，$1,x$ 是线性无关函数，故投影消去的子空间为二维；对任意给定的一组统计量，未必有两个非零方向的方差被消去，它们可能原本就与两个约束正交。
+$\Sigma\succ0$，平方完成给唯一极小点 $a=\Sigma^{-1}Bu$，极小值正是 $u^T(C^\psi-B^T\Sigma^{-1}B)u\ge0$。极小值为零当且仅当 $\varphi=a^Te$ 在加权几乎处处意义成立。因此 Schur 补既半正定，其退化方向也完全由约束函数的线性张成空间识别。几何上，$1,x$ 是线性无关函数，故投影消去的子空间为二维；对任意给定的一组统计量，未必有两个非零方向的方差被消去，它们可能原本就与两个约束正交；实际退化方向只由测试函数张成空间与约束子空间的相交关系决定。
 
 </div>
 
@@ -8701,13 +8701,13 @@ $$
 
 <div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
 
-在参数收敛的子列上，第139章以任意固定有界局部 Riemann 可积 $\psi$ 给 $W=\sqrt t\sum_j\psi(tj)(\xi_j-p_b(tj))$ 紧。故积分差 $\sqrt t W$ 依概率趋0；离散中心 $t\sum \psi(tj)p_b(tj)$ 则由参数紧区间上一致的 Riemann 和估计及指数尾界趋于 $\int\psi p_b$。若 $b\to b_0$，后者又趋至 $\int\psi p_{b_0}$。特别有限个区间指标测试的误差最大值依概率趋零。对任何 $|\psi|\le1$ 且 Lipschitz 常数不超过1的函数，在 $[0,R]$ 用区间长度 $\le\delta$ 的阶梯函数近似，积分误差 $\le\delta(L(b)+L(b_0))$，阶梯测试差值由这些有限区间质量差的绝对值和支配。两测度的尾部质量由 $C(b)/R,C(b_0)/R$ 控制。因此先取 $R$ 足够大、再取 $\delta$ 小、最后令 $t$ 小，即有界 Lipschitz 距离依概率趋零。对于一般紧参数序列，若与 $p_bdx$ 的距离不趋零，则存在反例子列并可继续抽出 $b\to b_0$；此时上述收敛和 $\|p_b-p_{b_0}\|_1\to0$ 构成矛盾，故结论对整个序列成立。
+在参数收敛的子列上，第139章以任意固定有界局部 Riemann 可积 $\psi$ 给 $W=\sqrt t\sum_j\psi(tj)(\xi_j-p_b(tj))$ 紧。故积分差 $\sqrt t W$ 依概率趋0；离散中心 $t\sum \psi(tj)p_b(tj)$ 则由参数紧区间上一致的 Riemann 和估计及指数尾界趋于 $\int\psi p_b$。若 $b\to b_0$，后者又趋至 $\int\psi p_{b_0}$。特别有限个区间指标测试的误差最大值依概率趋零。对任何 $|\psi|\le1$ 且 Lipschitz 常数不超过1的函数，在 $[0,R]$ 用定义在互不重叠、覆盖整个截断区间且长度 $\le\delta$ 的子区间上的阶梯函数近似，积分误差 $\le\delta(L(b)+L(b_0))$，阶梯测试差值由这些有限区间质量差的绝对值和支配。两测度的尾部质量由 $C(b)/R,C(b_0)/R$ 控制。因此先取 $R$ 足够大、再取 $\delta$ 小、最后令 $t$ 小，即有界 Lipschitz 距离依概率趋零。对于一般紧参数序列，若与 $p_bdx$ 的距离不趋零，则存在反例子列并可继续抽出 $b\to b_0$；此时上述收敛和 $\|p_b-p_{b_0}\|_1\to0$ 构成矛盾，故结论对整个序列成立。
 
 </div>
 
 <div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
 
-取 $m=\lfloor x/t\rfloor$，由 $p_b$ 非增知 $\int_{(m+1)t}^\infty p_b\le t\sum_{j>m}p_b(tj)\le\int_{mt}^\infty p_b$。而 $x$ 在这两个端点之间，两个积分之差至多 $t$；所以离散中心误差至多 $t$（因而满足正文的 $2t$ 界）。点态条件收敛来自阈值指标测试。固定区间上，非增 $H_t,H_b$、并且 $H_b$ Lipschitz 常数不超过1，意味着对于 $x\in[x_i,x_{i+1}]$，上误差 $H_t(x)-H_b(x)\le H_t(x_i)-H_b(x_i)+\delta$，下误差 $H_b(x)-H_t(x)\le H_b(x_{i+1})-H_t(x_{i+1})+\delta$。由有限网格点态收敛得到紧区间一致收敛。对于 $x\ge R$，高度非负且都不超过 $C(b)/R$，得到整个半轴上一致结论。
+取 $m=\lfloor x/t\rfloor$，由 $p_b$ 非增知 $\int_{(m+1)t}^\infty p_b\le t\sum_{j>m}p_b(tj)\le\int_{mt}^\infty p_b$。而 $x$ 在这两个端点之间，两个积分之差至多 $t$；所以离散中心误差至多 $t$（因而满足正文的 $2t$ 界）。点态条件收敛来自阈值指标测试。固定区间上，非增 $H_t,H_b$、并且 $H_b$ Lipschitz 常数不超过1，意味着对于 $x\in[x_i,x_{i+1}]$，上误差 $H_t(x)-H_b(x)\le H_t(x_i)-H_b(x_i)+\delta$，下误差 $H_b(x)-H_t(x)\le H_b(x_{i+1})-H_t(x_{i+1})+\delta$。由有限网格点态收敛得到紧区间上的一致依概率收敛。对于 $x\ge R$，高度非负且都不超过 $C(b)/R$，得到整个半轴上一致结论。
 
 所有部件为正，故 $H_t(0)=tK=tk=L(b)=H_b(0)$。Tonelli 交换非负和和积分，
 
@@ -8766,9 +8766,9 @@ $$
 
 <div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
 
-对 $x<y$，写网格线性插值增量 $\widetilde W_t(y)-\widetilde W_t(x)=-\sum_j a_jY_j$，$a_j$ 为单元重叠比例，$\sum a_j=(y-x)/t$。无条件独立中心化给其四阶矩恰为 $\sum a_j^4\mathbb E Y_j^4+6\sum_{i<j}a_i^2 a_j^2\mathbb E Y_i^2\mathbb E Y_j^2$，故 $\le t^2\sum a_j^4+3(t\sum a_j^2)^2$。因 $a_j\le1$，第二项 $\le3(y-x)^2$；若 $y-x\ge t$，第一项 $\le t(y-x)\le(y-x)^2$，若 $y-x<t$，用 $\sum a_j^4\le(\sum a_j)^4$ 得 $\le (y-x)^4/t^2\le(y-x)^2$。在 $[0,R]$ 只观察到 $tj\le R+t$，选择其后长度 $\lfloor1/t\rfloor$ 的块，第2题给条件矩 $\le C_R(y-x)^2$。
+对 $x<y$，写网格线性插值增量 $\widetilde W_t(y)-\widetilde W_t(x)=-\sum_j a_jY_j$，$a_j$ 为单元重叠比例，$\sum a_j=(y-x)/t$。无条件独立中心化给其四阶矩恰为 $\sum a_j^4\mathbb E Y_j^4+6\sum_{i<j}a_i^2 a_j^2\mathbb E Y_i^2\mathbb E Y_j^2$，故 $\le t^2\sum a_j^4+3(t\sum a_j^2)^2$。因 $a_j\le1$，第二项 $\le3(y-x)^2$；若 $y-x\ge t$，第一项 $\le t(y-x)\le(y-x)^2$，若 $y-x<t$，用 $\sum a_j^4\le(\sum a_j)^4$ 得 $\le (y-x)^4/t^2\le(y-x)^2$。在 $[0,R]$ 只观察到 $tj\le R+t$，选择其后长度 $\lfloor1/t\rfloor$ 且起点温度处于 $[R+2,R+3]$ 的连续整数块，第2题给条件矩 $\le C_R(y-x)^2$。
 
-二进网格的第 $m$ 含 $2^m$ 相邻对；由 Markov 不等式，每对增量超界的概率 $\le C_R(R2^{-m})^2/(a2^{-m\theta})^4$，故任一超界增量概率 $\le C'_Ra^{-4}2^{-m(1-4\theta)}$。对 $m\ge m_0$ 求和趋小（$0<\theta<1/4$）。在所有超界事件均未发生时，每个实点用逐层网格点逼近，相邻近似之间至多一个网格增量，于是距离至多 $R2^{-m_0}$ 的任意两个点的增量由常数倍 $\sum_{m\ge m_0}a2^{-m\theta}=O(a2^{-m_0\theta})$ 控制。初值由中心化偏移确定且有界，结合这种高概率连续模估计，Arzelà–Ascoli 给紧区间路径律紧。
+二进网格的第 $m$ 含 $2^m$ 相邻对；由 Markov 不等式，每对增量超界的概率 $\le C_R(R2^{-m})^2/(a2^{-m\theta})^4$，故任一超界增量概率 $\le C'_Ra^{-4}2^{-m(1-4\theta)}$。对 $m\ge m_0$ 求和趋小（$0<\theta<1/4$）。在所有超界事件均未发生时，每个实点用逐层网格点逼近，相邻近似之间至多一个网格增量，于是距离至多 $R2^{-m_0}$ 的任意两个点的增量由常数倍 $\sum_{m\ge m_0}a2^{-m\theta}=O(a2^{-m_0\theta})$ 控制。初值由中心化偏移确定且有界，由固定粗网格增量和起点值还可获得上确界的概率界，结合这种高概率连续模估计，Arzelà–Ascoli 给紧区间路径律紧。
 
 </div>
 
@@ -8808,7 +8808,7 @@ $$
 \operatorname{Cov}(Z_b(x),Y)=v_b(x)^T-v_b(x)^T\Sigma_b^{-1}\Sigma_b=0.
 $$
 
-展开两残差的乘积得原核减去 $v_b(x)^T\Sigma_b^{-1}v_b(y)$。联合高斯且交叉协方差为0，特征函数分解，故任何有限个残差点与 $Y$ 独立。由可数稠密点生成路径信息，扩展至整个过程的独立性。
+展开两残差的乘积得原核减去 $v_b(x)^T\Sigma_b^{-1}v_b(y)$。联合高斯且交叉协方差为0，特征函数分解，故任何有限个残差点与 $Y$ 独立。由可数稠密点生成路径信息，由单调类定理及正文第142.4节的点值 Borel 生成性扩展至整个过程的独立性。
 
 </div>
 
@@ -8834,7 +8834,7 @@ $$
 
 <div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
 
-$a\in L^\infty$ 时，$\left|\int a g\right|\le\|a\|_\infty\|g\|_{L^1}$，所以积分测试在 $\mathcal X$ 连续。第4题的弱收敛及第141章的插值积分误差给原 $\int aZ_t$ 的条件分布趋于 $\int aZ_{b_0}$。在有限区间可把积分用分格上的权积分乘某格点 $Z_b$ 近似，误差的 $L^2$ 范数由均方连续性和 $\|a\|_\infty$ 控制，远端误差的 $L^2$ 范数由 $\|a\|_\infty\int_R^\infty\sqrt{p_b}$ 控制。故它是高斯线性组合的 $L^2$ 极限，联合多个有界测试同理。由 $\sqrt{\mathbb E Z_b(x)^2}\le\sqrt{p_b(x)}$ 和 Cauchy–Schwarz，双积分协方差绝对可积，于是 Fubini 给 $\operatorname{Cov}(\int aZ_b,\int dZ_b)=\iint a(x)d(y)\mathcal K_b(x,y)dxdy$。
+$a\in L^\infty$ 时，$\left|\int a g\right|\le\|a\|_\infty\|g\|_{L^1}$，所以积分测试在 $\mathcal X$ 连续。第4题的弱收敛及第141章的插值积分误差给原 $\int aZ_t$ 的条件分布趋于 $\int aZ_{b_0}$。在有限区间可把积分用分格上的权积分乘某格点 $Z_b$ 近似，误差的 $L^2$ 范数不超过区间长度乘以均方连续模及 $\|a\|_\infty$，远端误差的 $L^2$ 范数由 $\|a\|_\infty\int_R^\infty\sqrt{p_b}$ 控制。故它是高斯线性组合的 $L^2$ 极限，联合多个有界测试同理。由 $\sqrt{\mathbb E Z_b(x)^2}\le\sqrt{p_b(x)}$ 和 Cauchy–Schwarz，双积分协方差绝对可积，于是 Fubini 给 $\operatorname{Cov}(\int aZ_b,\int dZ_b)=\iint a(x)d(y)\mathcal K_b(x,y)dxdy$。
 
 原分拆的部件数约束给出 $Z_t(0)=0$，原能量固定给 $\int Z_t=0$，因为 $\int H_t=t^2 n=C(b)=\int H_b$。线性插值保持起点并且其积分与原积分差趋0。点值及面积是 $\mathcal X$ 的连续线性泛函，所以弱极限中二者也必几乎必然为0。这一独立守恒验证与投影过程的具体表达完全一致。
 
@@ -8878,7 +8878,7 @@ $$
 M_t=\frac{g_b(c_t^*)e^{iu^TB_b^T\Sigma_b^{-1}c_t^*-u^TV_bu/2}}{D_t/t^2}.
 $$
 
-误差统一于 $|F_t|\le1$。完整局部极限给 $D_t/t^2=g_b(0)+o(1)$ 且分母有正下界；高斯密度及矩阵在紧参数内连续有界，故 $M_t$ 一致有界且依概率趋 $m=e^{-u^TV_{b_0}u/2}$，由有界性得 $\mathbb E|M_t-m|\to0$。于是对任意测试，$|\mathbb E[F_t M_t]-m\mathbb E F_t|\le\mathbb E|M_t-m|$。由第1题以及 $|e^{ia}-e^{ib}|\le |a-b|$，恢复完整主体 $W_t$ 不影响极限。第137章全变差收敛蕴含对所有模至多1的尾部测试原及条件期望差趋零，故右端也可采用条件尾期望。
+误差统一于 $|F_t|\le1$。完整局部极限给 $D_t/t^2=g_b(0)+o(1)$ 且分母有正下界；高斯密度及矩阵在紧参数内连续有界，故 $M_t$ 一致有界且依概率趋 $m=e^{-u^TV_{b_0}u/2}$，由有界性得 $\mathbb E|M_t-m|\to0$。于是对任意测试，$|\mathbb E[F_t M_t]-m\mathbb E F_t|\le\mathbb E|M_t-m|$。由第1题以及 $|e^{ia}-e^{ib}|\le |a-b|$，恢复完整主体 $W_t$ 不影响极限。第137章全变差收敛蕴含对所有模至多1的尾部可测测试，原与条件期望差不超过2倍尾部全变差距离，因而一致趋零，故右端也可采用条件尾期望。
 
 </div>
 
