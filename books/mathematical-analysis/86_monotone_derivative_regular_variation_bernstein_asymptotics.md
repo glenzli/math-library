@@ -4,14 +4,14 @@
 
 ## 86.1 单调导数夹逼
 
-设 $H$ 在 $(0,\infty)$ 正且连续可微，在指定端点（$x\to\infty$ 或 $x\downarrow0$）具有指数 $\gamma\in\mathbb R$ 的正则变化，即 $H(\lambda x)/H(x)\to\lambda^\gamma$ 对每个 $\lambda>0$ 成立。若 $H'$ 非增，取 $\lambda>1$，由被积导数的单调性，
+设 $H$ 在某指定端点的邻域内为正且连续可微，在指定端点（$x\to\infty$ 或 $x\downarrow0$）具有指数 $\gamma\in\mathbb R$ 的正则变化，即 $H(\lambda x)/H(x)\to\lambda^\gamma$ 对每个 $\lambda>0$ 成立。若 $H'$ 在该邻域非增，取固定的 $\lambda>1$，并令 $x$ 充分靠近指定端点，使 $[x/\lambda,\lambda x]$ 包含于该邻域，由被积导数的单调性，
 
 $$
 \frac{H(\lambda x)-H(x)}{(\lambda-1)x}\le H'(x)
 \le\frac{H(x)-H(x/\lambda)}{(1-1/\lambda)x}.
 $$
 
-若 $H'$ 非减，则两侧不等号及上下界顺序交换。这些不等式不要求 $H'$ 为正：它可能在整个区间为负。
+若 $H'$ 非减，则两差商的上下界角色互换。这些不等式不要求 $H'$ 为正：它可能在整个区间为负。
 
 在 $H'$ 非增的情形，两侧乘 $x/H(x)>0$ 并取所选端点的下、上极限，得到
 
@@ -22,7 +22,7 @@ $$
 \le\frac{1-\lambda^{-\gamma}}{1-1/\lambda}.
 $$
 
-当 $\lambda\downarrow1$，两端都趋于 $\gamma$。若 $H'$ 非减，则对两端互换后同样成立：两端的差商在 $\lambda\downarrow1$ 都趋同一极限。故
+当 $\lambda\downarrow1$，两端都趋于 $\gamma$。若 $H'$ 非减，则归一化后，左侧差商作为上界、右侧差商作为下界，而两者在 $\lambda\downarrow1$ 都趋于 $\gamma$，故所得极限相同。因此
 
 $$
 \boxed{\frac{xH'(x)}{H(x)}\longrightarrow\gamma.}
@@ -40,14 +40,14 @@ $$
 
 因此 $F'$ 最终严格正，且以指数 $\alpha-1<0$ 正则变化。完全单调性说明 $F''$ 非减，因为 $F'''\ge0$；再将第86.1节的结论应用于 $F'$，得到 $-F''(x)\sim(1-\alpha)F'(x)/x$。
 
-一般地，记 $H_k(x)=(-1)^{k-1}F^{(k)}(x)$，$k\ge1$。它是非负完全单调函数，$H_k'=-H_{k+1}$ 非减且非正。若已经知道 $H_k$ 的指数为 $\alpha-k<0$，则差商引理给 $H_{k+1}(x)\sim(k-\alpha)H_k(x)/x$，且其指数为 $\alpha-k-1$。归纳得到
+一般地，记 $H_k(x)=(-1)^{k-1}F^{(k)}(x)$，$k\ge1$。它是非负完全单调函数，$H_k'=-H_{k+1}$ 非减且非正（因为 $H_{k+1}$ 非增且非负）。若已经知道 $H_k$ 的指数为 $\alpha-k<0$，则差商引理给 $H_{k+1}(x)\sim(k-\alpha)H_k(x)/x$，且其指数为 $\alpha-k-1$。归纳得到
 
 $$
 \boxed{(-1)^{k-1}F^{(k)}(x)\sim
 \alpha(1-\alpha)(2-\alpha)\cdots(k-1-\alpha)\frac{F(x)}{x^k},\quad k\ge1.}
 $$
 
-$k=1$ 时空因子只剩 $\alpha$。两个端点的证明相同，且不要求 $F$ 为完全 Bernstein 函数；一般 Bernstein 函数的导数完全单调已足够。
+$k=1$ 时约定空积为一，故系数为 $\alpha$。两个端点的证明相同，且不要求 $F$ 为完全 Bernstein 函数；一般 Bernstein 函数的导数完全单调已足够。
 
 由函数的正则变化首项可确定各固定阶导数的渐近首项。相应系数与幂函数 $x^\alpha$ 的导数系数一致；上述论证以完全单调性为依据，并未直接微分原渐近关系。
 
@@ -68,7 +68,7 @@ $$
 \qquad(k\ge1,\ \alpha=0).
 $$
 
-若 $\alpha=1$，86.1 给 $F'(x)\sim F(x)/x$，所以 $F'$ 最终正且慢变。对 $F'$ 再应用 86.1，得 $-F''(x)=o(F'(x)/x)=o(F(x)/x^2)$；再应用上述单调估计递推，
+若 $\alpha=1$，第86.1节给出 $F'(x)\sim F(x)/x$，所以 $F'$ 最终正且慢变。对 $F'$ 再应用 86.1，得 $-F''(x)=o(F'(x)/x)=o(F(x)/x^2)$；再应用上述单调估计递推，
 
 $$
 \frac{xF'(x)}{F(x)}\longrightarrow1,\qquad
@@ -94,13 +94,13 @@ g(x)=\alpha x^{\alpha-1}\left(1+\tfrac12\sin x\right),\qquad
 H(x)=1+\int_1^x g(t)dt.
 $$
 
-函数 $H$ 为正且严格递增。分部积分表明 $\int_1^x t^{\alpha-1}\sin t\,dt$ 有有限极限：边界项有界并收敛，剩余积分因 $t^{\alpha-2}$ 可积。因此 $H(x)\sim x^\alpha$，但
+函数 $H$ 为正且严格递增。分部积分表明 $\int_1^x t^{\alpha-1}\sin t\,dt$ 有有限极限：边界项有界并收敛，剩余积分因 $t^{\alpha-2}$ 可积。因此 $H(x)=x^\alpha+O(1)\sim x^\alpha$，因而在无穷端以指数 $\alpha$ 正则变化，但
 
 $$
 \frac{xH'(x)}{H(x)}=\frac{\alpha x^\alpha}{H(x)}(1+\tfrac12\sin x)
 $$
 
-沿 $\sin x=1$ 和 $\sin x=-1$ 的尺度序列分别趋于 $3\alpha/2$ 与 $\alpha/2$，没有极限。该函数本身单调，而对数斜率没有极限，故原函数单调不能代替导数单调。
+沿 $x_n=\pi/2+2\pi n$ 和 $y_n=3\pi/2+2\pi n$分别趋于 $3\alpha/2$ 与 $\alpha/2$，没有极限。该函数本身单调，而对数斜率没有极限，故原函数单调不能代替导数单调。
 
 ## 86.5 习题
 

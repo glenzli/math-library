@@ -4,13 +4,13 @@
 
 ## 85.1 倒数尺度变换
 
-设正测度 $\rho\ne0$、$\int(1+s)^{-1}d\rho(s)<\infty$，令 $I(x)=\int x/(x+s)d\rho(s)$。定义倒数尺度 $u=1/s$ 上的正测度 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 的推前测度，即对非负 Borel 函数 $g$，
+设 $\rho\ne0$ 为 $(0,\infty)$ 上的正 Borel 测度、$\int(1+s)^{-1}d\rho(s)<\infty$，令 $I(x)=\int x/(x+s)d\rho(s)$。定义倒数尺度 $u=1/s$ 上的正测度 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 的推前测度，即对非负 Borel 函数 $g$，
 
 $$
 \int g(u)\,d\widetilde\rho(u)=\int g(1/s)\frac{d\rho(s)}s.
 $$
 
-虽然 $s^{-1}d\rho(s)$ 总质量可能无穷，仍满足相应的加权可积条件：
+反演映射是 $(0,\infty)$ 上的 Borel 双射，$\widetilde\rho\ne0$。虽然 $s^{-1}d\rho(s)$ 总质量可能无穷，仍满足相应的加权可积条件：
 
 $$
 \int\frac{d\widetilde\rho(u)}{1+u}
@@ -30,7 +30,7 @@ $$
 K(x)=\int_{[x,\infty)}\frac{d\rho(s)}s,\qquad H(x)=I(x)/x,
 $$
 
-则 $\widetilde R(z)=K(1/z)$、$\widetilde I(z)=H(1/z)$。在 $x>0$ 时 $K(x)<\infty$，因为 $s\ge x$ 时 $1/s$ 受 $(1+s)^{-1}$ 的常数倍控制。
+则 $\widetilde R(z)=K(1/z)$、$\widetilde I(z)=H(1/z)$。在 $x>0$ 时 $K(x)<\infty$，因为 $s\ge x$ 时 $1/s\le(1+1/x)/(1+s)$。
 
 ## 85.2 单位指数的充要关系
 
@@ -52,7 +52,7 @@ $$
 
 ## 85.3 累积质量相对于积分为小项
 
-当 $I$ 具有指数一时，另可证明
+定义 $R(x)=\rho((0,x])$。当 $I$ 在指定端点具有指数一时，另可证明
 
 $$
 \boxed{R(x)/I(x)\longrightarrow0.}
@@ -64,14 +64,14 @@ $$
 \int\frac2{1+y}d\tau_x(y)=I(2x)/I(x)\longrightarrow2.
 $$
 
-因为 $2-2/(1+y)=2y/(1+y)\ge y$ 对 $0\le y\le1$，便有 $\int y\,d\tau_x\to0$。由 Markov 不等式，概率质量集中于 $y=0$，故 $\tau_x\Rightarrow\delta_0$。原累积质量的恢复公式给
+因为 $2-2/(1+y)=2y/(1+y)\ge y$ 对 $0\le y\le1$，便有 $\int y\,d\tau_x\to0$。由 Markov 不等式，对 $0<\delta\le1$ 有 $\tau_x([\delta,1])\le[2-I(2x)/I(x)]/\delta\to0$，故概率质量集中于 $y=0$，故 $\tau_x\Rightarrow\delta_0$。原累积质量的恢复公式给
 
 $$
 R(x)/I(x)=\int\mathbf1_{[1/2,1]}(y)y^{-1}d\tau_x(y)
 \le2\tau_x([1/2,1])\longrightarrow0.
 $$
 
-对于同一紧化概率，指数零和一分别对应右、左端点上的 Dirac 极限，内部指数对应具有连续密度的极限概率。因此指数一时应由加权尾部而非原累积质量刻画渐近首项。
+对于同一紧化概率，指数零和一分别对应右、左端点上的 Dirac 极限，内部指数对应在开区间 $(0,1)$ 内具有连续密度的极限概率。因此指数一时应由加权尾部而非原累积质量刻画渐近首项。
 
 还可由紧化概率直接恢复加权右尾：
 
@@ -79,7 +79,7 @@ $$
 \frac{xK(x)}{I(x)}=\int_{[0,1]}\frac{\mathbf1_{[0,1/2]}(y)}{1-y}d\tau_x(y).
 $$
 
-在 $y=1$ 处定义右端积分函数为零。该式根据 $s\ge x$ 即 $t\ge1$ 对应 $y\le1/2$，且 $x/s=1/t$、$d\nu_x=(1+t)d\eta_x$ 得到。测试函数在集中点 $y=0$ 连续，取值一，故积分趋一，与定理 85.1 一致。
+在 $y=1$ 处定义右端积分函数为零。闭区间 $[0,1/2]$ 包含原概率 $\tau_x$ 的零质量端点 $0$，因此不影响等式。该式根据 $s\ge x$ 即 $t\ge1$ 对应 $y\le1/2$，且 $x/s=1/t$、$d\nu_x=(1+t)d\eta_x$ 得到。测试函数全局有界，且在集中点 $y=0$ 连续、取值一，故积分趋一，与定理 85.1 一致。
 
 ## 85.4 两个端点的例子及整个函数
 
@@ -91,7 +91,7 @@ $$
 
 故 $I$ 指数一而 $R/I\to0$；内部指数情形的常数比例不能直接推广至指数一。
 
-无穷端取 $d\rho(s)=\mathbf1_{\{s\ge e\}}ds/[\log s]^2$。可积性由 $\int_e^\infty ds/[s(\log s)^2]=1$ 保证；当 $x\ge e$，$K(x)=1/\log x$，故 $I(x)\sim x/\log x$。同时 $R(x)=\int_e^x ds/(\log s)^2\sim x/(\log x)^2$：二者都趋无穷，后者函数的导数为 $(\log x)^{-2}(1-2/\log x)$，与 $R'(x)$ 之比趋一。比例 $R/I$ 也趋零。
+无穷端取 $d\rho(s)=\mathbf1_{\{s\ge e\}}ds/[\log s]^2$。可积性由 $\int_e^\infty ds/[s(\log s)^2]=1$ 保证；当 $x\ge e$，$K(x)=1/\log x$，故 $I(x)\sim x/\log x$。同时 $R(x)=\int_e^x ds/(\log s)^2\sim x/(\log x)^2$：两者都趋于无穷：$x\ge2e$ 时 $R(x)\ge x/[2(\log x)^2]$。由 L’Hôpital 法则，后者函数的导数为 $(\log x)^{-2}(1-2/\log x)$，与 $R'(x)$ 之比趋一。比例 $R/I$ 也趋零。
 
 若整个完全 Bernstein 函数为 $F(x)=a+bx+I(x)$，边界时必须区分已有常数及线性项。例如在无穷端，对任意此类表示，由支配收敛
 
@@ -99,7 +99,7 @@ $$
 I(x)/x=\int\frac{d\rho(s)}{x+s}\longrightarrow0\quad(x\to\infty),
 $$
 
-因为 $x\ge1$ 时被 $(1+s)^{-1}$ 控制。因此若 $b>0$，$F(x)\sim bx$ 自动具有指数一，由此不能判定积分部分 $I$ 或尾部 $K$ 是否慢变。类似地，在零端 $I(x)\to0$（$0<x\le1$ 时有理核被 $(1+s)^{-1}$ 控制），若 $a>0$，则整个函数 $F(x)\to a$ 自动慢变。边界 Tauber 型定理针对积分部分。若由整个函数的边界指数推断表示测度的渐近性质，必须先辨明常数项或漂移项是否产生该指数。
+因为 $x\ge1$ 时被 $(1+s)^{-1}$ 控制。因此若 $b>0$，$F(x)\sim bx$ 自动具有指数一，由此不能判定积分部分 $I$ 或尾部 $K$ 是否慢变。类似地，在零端 $I(x)\to0$，因为 $0<x\le1$ 时 $x/(x+s)\le1/(1+s)$（等价于 $xs\le s$），可应用支配收敛定理。若 $a>0$，则整个函数 $F(x)\to a$ 自动慢变。边界 Tauber 型定理针对积分部分。若由整个函数的边界指数推断表示测度的渐近性质，必须先辨明常数项或漂移项是否产生该指数。
 
 ## 85.5 习题
 

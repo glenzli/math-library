@@ -5004,7 +5004,7 @@ $$
 
 <div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
 
-令 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 经映射 $u=1/s$ 的推前测度。直接计算
+设 $\rho\ne0$ 且满足第85.1节的加权可积条件。令 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 经映射 $u=1/s$ 的推前测度，因该映射双射且权重严格正，故 $\widetilde\rho\ne0$。直接计算
 
 $$
 \int(1+u)^{-1}d\widetilde\rho(u)=\int\frac{1}{1+1/s}\frac{d\rho(s)}s=\int(1+s)^{-1}d\rho(s)<\infty.
@@ -5022,13 +5022,13 @@ $$
 
 <div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
 
-$I$ 指数一意味着 $H(\lambda x)/H(x)=I(\lambda x)/[\lambda I(x)]\to1$，即 $H$ 慢变。由倒数尺度，$\widetilde I(z)=H(1/z)$ 慢变于互换后的端点。因此由第84章，$\widetilde R$ 最终正且慢变，且 $\widetilde I(z)\sim\widetilde R(z)$，还原变量 $x$ 得 $H(x)\sim K(x)$。反之，若 $K$ 最终正且慢变，则 $\widetilde R$ 同样慢变，由第84章得 $\widetilde I\sim\widetilde R$，所以 $H\sim K$ 且慢变，$I=xH$ 指数一。对闭尾与严格尾，若 $K$ 慢变，固定 $\lambda>1$ 有 $K(\lambda x)\le K_>(x)\le K(x)$，故 $K_>/K\to1$。若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得 $K/K_>\to1$，所以两种尾的慢变等价。
+$I$ 指数一意味着 $H(\lambda x)/H(x)=I(\lambda x)/[\lambda I(x)]\to1$，即 $H$ 慢变。由倒数尺度，$\widetilde I(z)=H(1/z)$ 慢变于互换后的端点。因此由第84章，$\widetilde R$ 最终正且慢变，且 $\widetilde I(z)\sim\widetilde R(z)$，还原变量 $x$ 得 $H(x)\sim K(x)$。反之，若 $K$ 最终正且慢变，则 $\widetilde R$ 同样慢变，由第84章得 $\widetilde I\sim\widetilde R$，所以 $H\sim K$ 且慢变，$I=xH$ 指数一。对闭尾与严格尾，若 $K$ 最终严格正且慢变，固定 $\lambda>1$ 有 $K(\lambda x)\le K_>(x)\le K(x)$，故 $K_>/K\to1$。若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得 $K/K_>\to1$，所以两种尾的慢变等价。
 
 </div>
 
 <div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
 
-由单位指数 $I(2x)/I(x)\to2$，紧化概率满足 $\int2/(1+y)d\tau_x(y)\to2$。因 $y\le2-2/(1+y)$，故 $\int y\,d\tau_x\to0$。Markov 给每个 $\delta>0$ 的 $\tau_x([\delta,1])\to0$，于是弱收敛到 $\delta_0$。恢复原累积质量，
+由单位指数 $I(2x)/I(x)\to2$，紧化概率满足 $\int2/(1+y)d\tau_x(y)\to2$。因 $y\le2-2/(1+y)$，故 $\int y\,d\tau_x\to0$。由 Markov 不等式，对 $0<\delta\le1$ 有 $\tau_x([\delta,1])\le[2-I(2x)/I(x)]/\delta\to0$，于是弱收敛到 $\delta_0$。恢复原累积质量，
 
 $$
 0\le R(x)/I(x)=\int\mathbf1_{[1/2,1]}(y)y^{-1}d\tau_x(y)
@@ -5041,7 +5041,7 @@ $$
 \frac{xK(x)}{I(x)}=\int\mathbf1_{[0,1/2]}(y)(1-y)^{-1}\,d\tau_x(y)\longrightarrow1.
 $$
 
-最后的测试函数在 $y=1$ 定义为零，该函数有界且在 $y=0$ 处连续，值为一；因此概率集中足以推出该极限。
+最后的测试函数在 $y=1$ 定义为零；原 $\tau_x$ 在 $y=0$ 无质量，故包含端点不改变等式，该函数有界且在 $y=0$ 处连续，值为一；因此概率集中足以推出该极限。
 
 </div>
 
@@ -5061,7 +5061,7 @@ $$
 
 <div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
 
-若 $H'$ 非增，则在 $[x,\lambda x]$ 上 $H'(t)\le H'(x)$，而在 $[x/\lambda,x]$ 上 $H'(t)\ge H'(x)$，积分给
+设 $\lambda>1$ 且 $x$ 充分靠近指定端点，使 $H>0$ 且 $H'$ 单调的邻域包含 $[x/\lambda,\lambda x]$。若 $H'$ 非增，则在 $[x,\lambda x]$ 上 $H'(t)\le H'(x)$，而在 $[x/\lambda,x]$ 上 $H'(t)\ge H'(x)$，积分给
 
 $$
 \frac{H(\lambda x)-H(x)}{(\lambda-1)x}\le H'(x)
@@ -5124,7 +5124,7 @@ $$
 xH'(x)/H(x)=\alpha(x^\alpha/H(x))(1+\tfrac12\sin x),
 $$
 
-取 $x_n=\pi/2+2\pi n$ 与 $y_n=3\pi/2+2\pi n$，分别趋于 $3\alpha/2$ 及 $\alpha/2$，故无极限。这构造保持原函数的单调性，却不满足导数单调；若其导数单调，上述差商定理将推出极限为 $\alpha$，故不能删去导数单调的假设。
+取 $x_n=\pi/2+2\pi n$ 与 $y_n=3\pi/2+2\pi n$，相应的对数斜率分别趋于 $3\alpha/2$ 及 $\alpha/2$，故无极限。这构造保持原函数的单调性，却不满足导数单调；若其导数单调，上述差商定理将推出极限为 $\alpha$，故不能删去导数单调的假设。
 
 </div>
 
@@ -5132,7 +5132,7 @@ $$
 
 <div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
 
-固定 $t>0$，在 $s>t$ 上 $1\wedge s\ge1\wedge t>0$，故 $N(t)<\infty$。由 Tonelli，
+由 Lévy 条件，$\nu$ 是 $\sigma$-有限 Borel 测度。固定 $t>0$，在 $s>t$ 上 $1\wedge s\ge1\wedge t>0$，故 $N(t)<\infty$。由 Tonelli，
 
 $$
 A(t)=\int_0^t\int\mathbf1_{\{s>v\}}d\nu(s)dv=\int(s\wedge t)d\nu(s),
@@ -5150,7 +5150,7 @@ $$
 
 <div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
 
-令 $y=1/x$，将尾核式除以 $N(y)$。对固定 $u>0$，比值 $N(yu)/N(y)\to u^{-\alpha}$。选 $0<\epsilon<1-\alpha$，在有效尺度内 $N(t/2)/N(t)\le2^{\alpha+\epsilon}$。若 $0<u<1$ 且 $2^{-j-1}<u\le2^{-j}$，由非增性和迭代得到 $N(yu)/N(y)\le2^{(j+1)(\alpha+\epsilon)}\le2^{\alpha+\epsilon}u^{-\alpha-\epsilon}$；$u\ge1$ 则比值至多一。乘以 $e^{-u}$ 后具有可积控制函数。零端 $y$ 充分小，二进尺度界在整个 $0<u<1$ 上成立，故直接支配收敛。无穷端先固定有效阈值 $T$（原二进阈值可取更小一倍），将相同估计用于 $yu\ge T$。剩余部分至多
+令 $y=1/x$，在 $N$ 最终为正且以指数 $-\alpha$ 正则变化的指定端点，将尾核式除以 $N(y)$。对固定 $u>0$，比值 $N(yu)/N(y)\to u^{-\alpha}$。选 $0<\epsilon<1-\alpha$，在有效尺度内 $N(t/2)/N(t)\le2^{\alpha+\epsilon}$。若 $0<u<1$ 且 $2^{-j-1}<u\le2^{-j}$，由非增性和迭代得到 $N(yu)/N(y)\le2^{(j+1)(\alpha+\epsilon)}\le2^{\alpha+\epsilon}u^{-\alpha-\epsilon}$；$u\ge1$ 则比值至多一。乘以 $e^{-u}$ 后具有可积控制函数。零端 $y$ 充分小，二进尺度界在整个 $0<u<1$ 上成立，故直接支配收敛。无穷端先固定有效阈值 $T$（原二进阈值可取更小一倍），将相同估计用于 $yu\ge T$。剩余部分至多
 
 $$
 \int_0^{T/y}\frac{N(yu)}{N(y)}du=\frac{A(T)}{yN(y)}.
@@ -5162,7 +5162,7 @@ $$
 
 <div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
 
-设 $H(y)=Z(1/y)>0$ 在给定端点正则变化指数 $\gamma>0$。将 $dA(t)$ 按 $s=t/y$ 缩放并除以 $H(y)$ 得 $\theta_y$；乘 $e^{-s}$ 的总质量恰为 $Z(1/y)/H(y)=1$，再推前至 $v=e^{-s}$ 得 $\tau_y$。其每个整数阶矩为
+设 $A(t)=\mu([0,t])$，$\mu$ 为局部有限非零正 Borel 测度（允许原点原子），其 Laplace 变换 $Z$ 在正轴有限。设 $H(y)=Z(1/y)>0$ 在给定端点正则变化指数 $\gamma>0$。将 $dA(t)$ 按 $s=t/y$ 缩放并除以 $H(y)$ 得 $\theta_y$；乘 $e^{-s}$ 的总质量恰为 $Z(1/y)/H(y)=1$，再推前至 $v=e^{-s}$ 得 $\tau_y$。其每个整数阶矩为
 
 $$
 \int v^k\,d\tau_y(v)=Z((k+1)/y)/Z(1/y)=H(y/(k+1))/H(y)\to(k+1)^{-\gamma}.
@@ -5174,7 +5174,7 @@ $$
 
 <div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
 
-令 $Z(x)=I(x)/x$，其对应正测度为 $dA=N(t)dt$。若 $I$ 指数 $\alpha\in(0,1)$，则 $H(y)=Z(1/y)=yI(1/y)$ 于互换端点指数 $1-\alpha>0$。上一题给 $A(y)\sim yI(1/y)/\Gamma(2-\alpha)$，且 $A$ 具有指数 $1-\alpha$。因 $N$ 非增，即使存在跳跃，对 $\lambda>1$ 有
+令 $Z(x)=I(x)/x$，其对应正测度为 $dA=N(t)dt$。若 $I$ 在指定端点具有正则变化指数 $\alpha\in(0,1)$，则 $H(y)=Z(1/y)=yI(1/y)$ 于互换端点指数 $1-\alpha>0$。上一题给 $A(y)\sim yI(1/y)/\Gamma(2-\alpha)$，且 $A$ 最终严格正、具有指数 $1-\alpha$。因 $N$ 非增，即使存在跳跃，对 $\lambda>1$ 有
 
 $$
 \frac{A(\lambda y)-A(y)}{(\lambda-1)y}
@@ -5196,7 +5196,7 @@ A(t)=\frac{t^{1-\alpha}}{1-\alpha},\quad
 I(x)=\int_0^\infty e^{-u}(u/x)^{-\alpha}du=x^\alpha\Gamma(1-\alpha).
 $$
 
-故 $I(x)/N(1/x)=\Gamma(1-\alpha)$ 精确成立，且 $A(y)/(yI(1/y))=1/\Gamma(2-\alpha)$ 同样精确。对一般整体 $F=a+bx+I(x)$，若在无穷端具有内部指数，单调二进估计（取 $\epsilon<\min(\alpha,1-\alpha)$）给 $F\to\infty$、$F/x\to0$，所以 $bx\le F$ 推出 $b=0$，另有 $a/F\to0$，于是 $I\sim F$。若在零端有内部指数，则同样估计给 $F\to0$、$x/F\to0$，所以 $a\le F$ 推出 $a=0$，而 $bx/F\to0$，故 $I\sim F$。因而相应端点在排除相应非积分项的影响后，Lévy 尾可用整体 $F$ 的首项恢复。
+故 $I(x)/N(1/x)=\Gamma(1-\alpha)$ 精确成立，且 $A(y)/(yI(1/y))=1/\Gamma(2-\alpha)$ 同样精确。对一般整体 $F=a+bx+I(x)$，若在无穷端具有内部指数，单调二进估计（取 $\epsilon<\min(\alpha,1-\alpha)$）给 $F\to\infty$、$F/x\to0$，所以 $bx\le F$ 推出 $b=0$，另有 $a/F\to0$，于是 $I\sim F$ 且 $I$ 最终正、具有相同指数。若在零端有内部指数，则同样估计给 $F\to0$、$x/F\to0$，所以 $a\le F$ 推出 $a=0$，而 $bx/F\to0$，故 $I\sim F$ 且 $I$ 最终正、具有相同指数。因而相应端点在排除相应非积分项的影响后，Lévy 尾可用整体 $F$ 的首项恢复。
 
 </div>
 
@@ -5210,7 +5210,7 @@ $$
 \mu_n([R,\infty))\le\frac{1-L_n(\lambda)}{1-e^{-\lambda R}}<\varepsilon.
 $$
 
-其余有限个 $n$ 的尾质量各自趋零，故增大 $R$ 可统一处理。因此序列紧。对弱收敛子列应用有界连续测试函数 $e^{-\lambda x}$ 得到极限的变换 $L$，唯一性保证整个序列弱收敛。
+其余有限个 $n$ 的尾质量各自趋零，故增大 $R$ 可统一处理。因此序列紧，可抽取弱收敛子列。对弱收敛子列应用有界连续测试函数 $e^{-\lambda x}$ 得到极限的变换 $L$，唯一性保证整个序列弱收敛。
 
 只知某一个正 $\lambda_0$ 的收敛则没有上述选择小 $\lambda$ 的自由。例如 $\mu_n=\tfrac12\delta_0+\tfrac12\delta_n$，变换在每个固定 $\lambda_0>0$ 都趋于 $1/2$，但任意有限 $R$ 之外最终至少有一半质量，故不紧。
 
@@ -5238,13 +5238,13 @@ $$
 
 <div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
 
-$\psi$ 严格递增，值域为 $(0,1)$ 在 $\lambda>0$ 上成立。故 $1/t$ 位于其值域恰当 $t>1$；此时
+$\psi$ 严格递增，值域为 $(0,1)$ 在 $\lambda>0$ 上成立。故 $1/t$ 位于其值域当且仅当 $t>1$；此时
 
 $$
 r_t=-\log(1-1/t),\qquad a_t=\frac1{-\log(1-1/t)}.
 $$
 
-长时间 $r_t\sim1/t$，$a_t\sim t$。又 $\psi(\lambda)\sim\lambda$ 当 $\lambda\downarrow0$，指数一，故 $X_t/a_t$ 弱收敛到 $\delta_1$。事实上原变量具有 Poisson$(t)$ 分布，长时间归一化趋于一也可由均值和方差直接得到。但 $t\le1$ 时不存在有限正的 $r_t$ 满足尺度方程，不得把这个构造推广至短时间端。
+长时间 $r_t\sim1/t$，$a_t\sim t$。又 $\psi(\lambda)\sim\lambda$ 当 $\lambda\downarrow0$，指数一，故 $X_t/a_t$ 弱收敛到 $\delta_1$。事实上 $e^{-t(1-e^{-\lambda})}$ 是 Poisson$(t)$ 分布的 Laplace 变换，故由唯一性知原变量具有该分布，长时间归一化趋于一也可由均值和方差直接得到。但 $t\le1$ 时不存在有限正的 $r_t$ 满足尺度方程，不得把这个构造推广至短时间端。
 
 </div>
 
@@ -5257,7 +5257,7 @@ t\log(1+\lambda r_t)=1+
 t\log\left(\frac{1+\lambda r_t}{1+r_t}\right)\longrightarrow1.
 $$
 
-令 $V_t=e^{-X_t/a_t}$。每个正整数次矩都趋于 $e^{-1}$，零阶矩为一，因此由单位区间多项式逼近，$V_t$ 弱收敛至 $(1-e^{-1})\delta_0+e^{-1}\delta_1$。通过逆映射转回紧化半轴，即 $X_t/a_t$ 弱收敛至 $e^{-1}\delta_0+(1-e^{-1})\delta_\infty$。每个固定 $R>0$ 都是该紧化极限的连续阈值，故 $\mathbb P(X_t/a_t\le R)\to e^{-1}$。这个常数作为所有正阈值处的分布函数值，无法在 $R\to\infty$ 时趋于一，所以不能对应于取有限值的随机变量。
+令 $V_t=e^{-X_t/a_t}$。每个正整数次矩都趋于 $e^{-1}$，零阶矩为一，因此由单位区间多项式逼近，$V_t$ 弱收敛至 $(1-e^{-1})\delta_0+e^{-1}\delta_1$。通过逆映射转回紧化半轴，即 $X_t/a_t$ 弱收敛至 $e^{-1}\delta_0+(1-e^{-1})\delta_\infty$。对每个有限 $R>0$，紧化半轴中 $[0,R]$ 的相对边界 $\{R\}$ 不带极限质量，故 $\mathbb P(X_t/a_t\le R)\to e^{-1}$。这个常数作为所有正阈值处的分布函数值，无法在 $R\to\infty$ 时趋于一，所以不能对应于取有限值的随机变量。
 
 </div>
 
@@ -5310,7 +5310,7 @@ $$
 \mathbb P(S_{1/2}\le x)\le e^{-1/(4x)}.
 $$
 
-另一方面在 $S_{1/2}\le x$ 时 $S_{1/2}^{-p}\ge x^{-p}$，Markov 给 $x^p\mathbb E S_{1/2}^{-p}$ 为概率上界。分别取 $p=1,2$，由前题得 $2x$ 与 $12x^2$（二者均可进一步与一取最小值）。当 $x\downarrow0$，$12x^2=o(x)$，而 $e^{-1/(4x)}=o(x^m)$ 对任意 $m>0$ 成立，故指数上界比任意固定多项式界具有更高的衰减阶。这里比较的是上界，不证明真实小值概率与指数上界等价。
+另一方面当 $x>0$ 时，在 $S_{1/2}\le x$ 事件上 $S_{1/2}^{-p}\ge x^{-p}$，Markov 给 $x^p\mathbb E S_{1/2}^{-p}$ 为概率上界。分别取 $p=1,2$，由前题得 $2x$ 与 $12x^2$（二者均可进一步与一取最小值）。当 $x\downarrow0$，$12x^2=o(x)$，而 $e^{-1/(4x)}=o(x^m)$ 对任意 $m>0$ 成立，故指数上界比任意固定多项式界具有更高的衰减阶。这里比较的是上界，不证明真实小值概率与指数上界等价。
 
 </div>
 
@@ -5337,7 +5337,7 @@ $$
 
 <div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
 
-对于 $\operatorname{Re}z>0$，$L(z)=\mathbb Ee^{-zS_\alpha}$ 全纯，因为紧子集上可由 $x^m e^{-\varepsilon x}$ 控制任意次导数。与 $e^{-z^\alpha}$ 在正实轴相等，所以由恒等定理，它们在整个右半平面相等。令 $z=\varepsilon-i\xi$ 并使 $\varepsilon\downarrow0$，由支配收敛定理得到特征函数。对 $\xi\ne0$，$\arg(-i\xi)=-\operatorname{sign}(\xi)\pi/2$，所以
+对于 $\operatorname{Re}z>0$，$L(z)=\mathbb Ee^{-zS_\alpha}$ 全纯，因为紧子集的实部具有严格正下界，可取更小的 $\varepsilon>0$，并由 $x^m e^{-\varepsilon x}$ 控制任意次导数。与 $e^{-z^\alpha}$ 在正实轴相等，所以由恒等定理，它们在整个右半平面相等。令 $z=\varepsilon-i\xi$ 并使 $\varepsilon\downarrow0$，由支配收敛定理得到特征函数。对 $\xi\ne0$，$\arg(-i\xi)=-\operatorname{sign}(\xi)\pi/2$，所以
 
 $$
 \varphi_\alpha(\xi)=\exp[-|\xi|^\alpha e^{-i\operatorname{sign}(\xi)\pi\alpha/2}].
@@ -5416,7 +5416,7 @@ J(v)=\frac{e^{-v^2}}{2v}-\int_v^\infty \frac{e^{-u^2}}{2u^2}du.
 $$
 
 余项介于 $0$ 与 $J(v)/(2v^2)$ 之间，故
-$e^{-v^2}/[2v(1+1/(2v^2))]\le J(v)\le e^{-v^2}/(2v)$。因此 $J(v)\sim e^{-v^2}/(2v)$。取 $v=1/(2\sqrt x)$，半稳定小值概率为 $(2/\sqrt\pi)J(v)$，故
+$e^{-v^2}/[2v(1+1/(2v^2))]\le J(v)\le e^{-v^2}/(2v)$。因此 $J(v)\sim e^{-v^2}/(2v)$。取 $v=1/(2\sqrt x)$（$x>0$），半稳定小值概率为 $(2/\sqrt\pi)J(v)$，故
 
 $$
 F_{1/2}(x)\sim\frac{2\sqrt x}{\sqrt\pi}e^{-1/(4x)}.

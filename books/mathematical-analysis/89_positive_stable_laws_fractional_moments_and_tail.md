@@ -4,7 +4,7 @@ Laplace 变换 $e^{-\lambda^\alpha}$ 确定内部指数下的正稳定分布。�
 
 ## 89.1 缩放与正阶矩
 
-设 $0<\alpha<1$，$S_\alpha$ 具有变换 $\mathbb E e^{-\lambda S_\alpha}=e^{-\lambda^\alpha}$。若 $S_\alpha'$ 是独立同分布的随机变量，则对 $a,b>0$，
+设 $0<\alpha<1$，$S_\alpha$ 具有变换 $\mathbb E e^{-\lambda S_\alpha}=e^{-\lambda^\alpha}$。若 $S_\alpha'$ 与 $S_\alpha$ 独立且同分布，则对 $a,b>0$，
 
 $$
 aS_\alpha+bS_\alpha'\ \stackrel{d}{=}\
@@ -19,7 +19,7 @@ $$
 x^q=\frac q{\Gamma(1-q)}\int_0^\infty(1-e^{-\lambda x})\lambda^{-q-1}d\lambda,
 $$
 
-由变量代换及分部积分得到。应用 Tonelli 定理并代入稳定分布的 Laplace 变换，得到
+当 $x>0$ 时作变量代换 $u=\lambda x$ 并分部积分；边界项在零处为 $O(u^{1-q})$、在无穷处趋零。$x=0$ 时两边均为零。应用 Tonelli 定理并代入稳定分布的 Laplace 变换，得到
 
 $$
 \mathbb E S_\alpha^q=\frac q{\Gamma(1-q)}
@@ -32,7 +32,7 @@ $$
 \mathbb E S_\alpha^q=\frac{\Gamma(1-q/\alpha)}{\Gamma(1-q)},\qquad 0<q<\alpha.
 $$
 
-当 $q\ge\alpha$，$q<1$ 时由积分已知发散，$q\ge1$ 时用 $x^q\ge x^\alpha$ 对 $x\ge1$ 成立，同样得到发散。于是所有得到全部有限正阶矩的范围。
+当 $q\ge\alpha$，$q<1$ 时由积分已知发散，$q\ge1$ 时，因 $0\le x^\alpha\le1$（$0\le x\le1$），已知的 $\alpha$ 阶矩发散来自 $x>1$；由 $x^q\ge x^\alpha$（$x\ge1$）知该矩也发散。于是所有得到全部有限正阶矩的范围。
 
 ## 89.2 负阶矩与小值界
 
@@ -50,13 +50,13 @@ $$
 =\frac{\Gamma(1+p/\alpha)}{\Gamma(1+p)}.
 $$
 
-所有负阶矩均有限，而正阶矩只在 $q<\alpha$ 时有限。使用 Laplace 变换还可直接估计小值概率，因为在 $S_\alpha\le x$ 时 $e^{-\lambda S_\alpha}\ge e^{-\lambda x}$，
+所有负阶矩均有限，而正阶矩只在 $q<\alpha$ 时有限。使用 Laplace 变换还可直接估计小值概率，因为对于 $x>0$、$\lambda>0$，在 $S_\alpha\le x$ 时 $e^{-\lambda S_\alpha}\ge e^{-\lambda x}$，
 
 $$
 \mathbb P(S_\alpha\le x)\le \exp(\lambda x-\lambda^\alpha).
 $$
 
-对 $x>0$ 选取最小化上界的参数 $\lambda=(\alpha/x)^{1/(1-\alpha)}$，得到
+对于固定的 $x>0$，上述指数上界的对数 $\lambda x-\lambda^\alpha$ 对 $\lambda>0$ 严格凸（其二阶导数为 $\alpha(1-\alpha)\lambda^{\alpha-2}>0$），故唯一驻点 $\lambda=(\alpha/x)^{1/(1-\alpha)}$ 给出全局最小值，因此
 
 $$
 \mathbb P(S_\alpha\le x)\le
@@ -74,7 +74,7 @@ $$
 \lambda\int_0^\infty e^{-\lambda x}N(x)dx.
 $$
 
-由于左侧当 $\lambda\downarrow0$ 渐近 $\lambda^\alpha$，$N$ 非增且局部可积，应用第八十七章的 Laplace Tauber 反演及单调密度差商，得
+由于左侧本身具有 Lévy 型积分表示 $\int(1-e^{-\lambda s})\,d\operatorname{Law}(S_\alpha)(s)$，其表示测度为原分布（非稳定过程的 Lévy 测度），且满足加权条件；又当 $\lambda\downarrow0$ 左侧渐近 $\lambda^\alpha$，$N$ 非增且局部可积，应用第八十七章的 Laplace Tauber 反演及单调密度差商，得
 
 $$
 \mathbb P(S_\alpha>x)\sim\frac{x^{-\alpha}}{\Gamma(1-\alpha)},\qquad x\to\infty.
@@ -98,14 +98,14 @@ $$
 \frac{\psi(\lambda r)}{\psi(r)}\ge2^{n\gamma}\ge2^{-\gamma}\lambda^\gamma.
 $$
 
-因此在 $\lambda\ge1$ 时，被积函数由 $\lambda^{p-1}\exp[-2^{-\gamma}\lambda^\gamma]$ 控制；在 $(0,1)$ 上被 $\lambda^{p-1}$ 控制。两者可积，与充分小的 $t$ 无关。支配收敛证明
+因此在 $\lambda\ge1$ 时，被积函数由 $\lambda^{p-1}\exp[-2^{-\gamma}\lambda^\gamma]$ 控制（仅需充分小的 $t$ 使 $r_t\ge r_0$）；在 $(0,1)$ 上被 $\lambda^{p-1}$ 控制。两者可积，与充分小的 $t$ 无关。支配收敛证明
 
 $$
 \lim_{t\downarrow0}\mathbb E Y_t^{-p}
 =\frac{\Gamma(1+p/\alpha)}{\Gamma(1+p)}.
 $$
 
-但正阶矩未必收敛。取 $\psi(\lambda)=\lambda^\alpha+\lambda^\beta$，$0<\beta<\alpha$。小时间缩放仍趋于 $S_\alpha$，但随机变量的分布等于独立稳定变量 $t^{1/\alpha}S_\alpha+t^{1/\beta}S_\beta$ 的和，因 Laplace 变换相同。对 $\beta\le q<\alpha$，每个正时间的 $q$ 阶矩均无穷，尽管极限分布的 $q$ 阶矩有限。类似地，零端增长给出的长时间稳定极限也不能保证负矩收敛：例如 $\psi(\lambda)=(1-e^{-\lambda})^\alpha$ 是 Bernstein 函数（由复合封闭性），零端指数 $\alpha$，但无穷端 $\psi\to1$。故任意 $t>0$ 的 $X_t$ 在零点具有原子质量 $e^{-t}$，负矩总无穷。
+但正阶矩未必收敛。取 $\psi(\lambda)=\lambda^\alpha+\lambda^\beta$，$0<\beta<\alpha$。小时间缩放仍趋于 $S_\alpha$，由 Laplace 变换唯一性知 $X_t$ 同分布于相互独立的稳定变量之和 $t^{1/\alpha}S_\alpha+t^{1/\beta}S_\beta$；乘以正的有限系数 $r_t$ 不改变矩的有限性。对 $\beta\le q<\alpha$，每个正时间的 $q$ 阶矩均无穷，尽管极限分布的 $q$ 阶矩有限。类似地，零端增长给出的长时间稳定极限也不能保证负矩收敛：例如 $\psi(\lambda)=(1-e^{-\lambda})^\alpha$ 是 Bernstein 函数（由第71.2节一般 Bernstein 函数的复合闭性），零端指数 $\alpha$，但无穷端 $\psi\to1$。故由 $\lim_{\lambda\to\infty}e^{-t\psi(\lambda)}=e^{-t}$ 知任意 $t>0$ 的 $X_t$ 在零点具有原子质量 $e^{-t}$，负矩总无穷。
 
 ## 89.5 习题
 
