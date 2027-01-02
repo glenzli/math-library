@@ -9,7 +9,7 @@ $$
  T=\sum_j s_j\, R_{u_j,v_j},\qquad
  R_{x,y}z=\langle z,y\rangle x ,
 $$
-其中对应正奇异值的 $(u_j)$ 与 $(v_j)$ 分别正交归一。具体地，取 $v_j$ 为 $T^*T$ 在正谱上的单位本征向量，令 $u_j=T v_j/s_j$，可验证 $\langle u_i,u_j\rangle=\delta_{ij}$。剩余空间上 $T$ 为零，级数以算子范数收敛。
+其中对应正奇异值的 $(u_j)$ 与 $(v_j)$ 分别正交归一。具体地，取 $v_j$ 为 $T^*T$ 在正谱上的单位本征向量，令 $u_j=T v_j/s_j$，可验证 $\langle u_i,u_j\rangle=\delta_{ij}$。由紧自伴谱定理，所取 $v_j$ 的闭线性张成空间为 $(\ker(T^*T))^\perp=(\ker T)^\perp$；在其正交补上 $T$ 为零，级数按算子范数收敛。
 
 称紧算子 $T$ 为迹类，若 $\|T\|_1=\sum_j s_j(T)<\infty$；全体迹类记作 $\mathcal S_1$。本章的下标 $1$ 特指奇异值序列的绝对和范数，并不表示从 $L^1$ 到 $L^1$ 的算子范数。
 
@@ -30,14 +30,14 @@ $$
  \sum_{j\le n}s_j b_j+s_n\sum_{j>n}b_j
  \le\sum_{j\le n}s_j .
 $$
-由此得上界。取 $e_i=v_i,f_i=u_i$ 可取得等号；有限秩不足 $n$ 时将两组补成长度 $n$，在输入侧以核中的单位正交向量补足，因此新增项均为零。
+由此得上界。若正奇异值至少有 $n$ 个，取 $e_i=v_i,f_i=u_i$ 即可取得等号；否则先选取全部对应正奇异值的奇异向量，再把两组分别扩充到长度 $n$，在输入侧以 $\ker T$ 中的单位正交向量补足。因此新增项为零；$T=0$ 的情形同样成立。
 
-**定理 51.2（迹类 Banach 理想）。** $\mathcal S_1$ 在 $\|\cdot\|_1$ 下为 Banach 空间，有限秩算子在其中稠密，并且对任意有界算子 $A,B$，
+**定理 51.2（迹类 Banach 理想）。** $\mathcal S_1$ 在通常算子的线性运算下为 Banach 空间，范数为 $\|\cdot\|_1$，有限秩算子在其中稠密，并且对任意有界算子 $A,B$，
 $$
  \|ATB\|_1\le\|A\|\,\|T\|_1\,\|B\|,\qquad T\in\mathcal S_1.
 $$
 
-**证明。** 令引理 51.1 中的 $n$ 遍取所有有限整数，得到迹范数为相应有限测试族的共同上确界。因此齐次性与三角不等式立即成立，$\|T\|\le\|T\|_1$ 还保证非退化性。对迹范数的 Cauchy 列 $T_m$，它也在算子范数下 Cauchy，极限 $T$ 仍紧。对固定的一组有限测试向量，$\sum\langle (T_m-T_k)e_i,f_i\rangle$ 随 $k\to\infty$ 收敛到对 $T_m-T$ 的测试。原来的迹范数 Cauchy 界因此传递给一切有限测试。再由引理的上确界形式，得到 $T_m-T\in\mathcal S_1$ 且 $\|T_m-T\|_1\to0$；进而 $T$ 属于同一空间。
+**证明。** 令引理 51.1 中的 $n$ 遍取所有有限整数，得到迹范数为相应有限测试族的共同上确界。由于紧算子的和仍紧，这一有限测试上界保证迹类对相加封闭，并给出齐次性与三角不等式；$\|T\|\le\|T\|_1$ 还保证非退化性。对迹范数的 Cauchy 列 $T_m$，它也在算子范数下 Cauchy，极限 $T$ 仍紧。对固定的一组有限测试向量，$\sum\langle (T_m-T_k)e_i,f_i\rangle$ 随 $k\to\infty$ 收敛到对 $T_m-T$ 的测试。原来的迹范数 Cauchy 界因此传递给一切有限测试。再由引理的上确界形式，得到 $T_m-T\in\mathcal S_1$ 且 $\|T_m-T\|_1\to0$；进而 $T$ 属于同一空间。
 
 对 $T\in\mathcal S_1$，奇异值展开截断至前 $N$ 项时，差的迹范数恰为 $\sum_{j>N}s_j\to0$，故有限秩稠密。秩一算子 $R_{x,y}$ 的唯一可能非零奇异值为 $\|x\|\|y\|$。因而在迹类 Banach 空间中，级数
 $$
@@ -62,13 +62,13 @@ $$
        |\langle e_i,v_j\rangle\langle u_j,e_i\rangle|
  \le\sum_j s_j .
 $$
-最后一步关于下标 $i$ 应用 Cauchy–Schwarz，两个平方和均为一。由绝对收敛性可交换求和次序。由正交基展开恒等式给出 $\sum_i\langle e_i,v_j\rangle\langle u_j,e_i\rangle=\langle u_j,v_j\rangle$，从而
+最后一步关于 $i$ 应用 Cauchy–Schwarz，两个平方和由 Parseval 恒等式均为一。由上述绝对和界可交换求和次序。正交基展开给出 $\sum_i\langle e_i,v_j\rangle\langle u_j,e_i\rangle=\langle u_j,v_j\rangle$，从而
 $$
  \operatorname{Tr}T=\sum_j s_j\langle u_j,v_j\rangle .
 $$
 右端仅依赖所固定的奇异值展开，从而与用于对角元计算的正交基无关，且给出迹的绝对值界。线性性也由任一固定正交基上的绝对收敛级数得到。
 
-对秩一算子有 $\operatorname{Tr}R_{x,y}=\langle x,y\rangle$。因此 $\operatorname{Tr}(A R_{x,y})=\langle Ax,y\rangle=\operatorname{Tr}(R_{x,y}A)$。对有限秩求和，再由迹范数稠密性、理想估计及迹的连续性取极限，循环恒等式得证。循环性只在两种积均属于迹类的这套假设下由此保证；不能对任意有界算子的交换子无条件使用。
+对秩一算子有 $\operatorname{Tr}R_{x,y}=\langle x,y\rangle$。因此 $\operatorname{Tr}(A R_{x,y})=\langle Ax,y\rangle=\operatorname{Tr}(R_{x,y}A)$。对有限秩求和，再由迹范数稠密性、理想估计及迹的连续性取极限，循环恒等式得证。这里的推导要求 $T$ 本身迹类且 $A$ 有界；这保证两种积都迹类。它没有证明在两个原因子均非迹类时的任何更强结论，尤其不能仅因交换子属于迹类就把其迹写成两个可能未定义的迹之差。
 
 **定理 51.4（迹配对的精确范数）。** 对迹类 $T$，
 $$
