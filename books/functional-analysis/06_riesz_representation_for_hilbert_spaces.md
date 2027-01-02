@@ -6,7 +6,7 @@
 
 ## 6.1 从零读数找到正交方向
 
-设标量域 $\mathbb F$ 为 $\mathbb R$ 或 $\mathbb C$。沿用第五章的约定：内积对第一变量线性，对第二变量共轭线性。因此
+设标量域 $\mathbb F$ 为 $\mathbb R$ 或 $\mathbb C$。第五章定义了实内积空间；在复向量空间中，复内积是满足共轭对称性 $\langle x,y\rangle=\overline{\langle y,x\rangle}$ 及正定性（$\langle x,x\rangle\ge0$，等号当且仅当 $x=0$）的二元型，本书约定它对第一变量线性、对第二变量共轭线性。复内积的实部在限制为实标量的空间上是第五章意义下的实内积，因此诱导范数满足范数公理。复 Hilbert 空间就是在这个范数下完备的复内积空间。统一地，实、复情形都有
 $$
 \langle ax,by\rangle=a\overline b\,\langle x,y\rangle,
 \qquad \|x\|=\sqrt{\langle x,x\rangle}.
@@ -30,7 +30,7 @@ $$
 $$
 所以 $x\in M$，即 $M$ 闭。又因为同时属于 $M$ 和 $M^\perp$ 的向量与自身正交，故 $M\cap M^\perp=\{0\}$。这也给出了 $f=0$ 时的结论。
 
-设 $f\ne 0$，取 $x_0$ 使 $f(x_0)\ne 0$。第五章的闭子空间投影定理说：在 Hilbert 空间中，关于任一闭线性子空间 $M$，每个向量都唯一分解为 $M$ 中的向量与 $M^\perp$ 中的向量之和。这里 $H$ 完备，且刚证得 $M$ 闭，故可写 $x_0=m_0+z$，其中 $m_0\in M$、$z\in M^\perp$。于是 $f(z)=f(x_0)\ne 0$。取 $e=z/\|z\|$，便有 $f(e)\ne 0$。
+设 $f\ne 0$，取 $x_0$ 使 $f(x_0)\ne 0$。第五章定理 5.8 给出实 Hilbert 空间中的闭子空间正交分解；本节上文已将该结论推广到复 Hilbert 空间。因 $H$ 完备且 $M$ 闭，可写 $x_0=m_0+z$，其中 $m_0\in M$、$z\in M^\perp$。于是 $f(z)=f(x_0)\ne 0$。取 $e=z/\|z\|$，便有 $f(e)\ne 0$。
 
 任取 $w\in M^\perp$。向量 $w-\frac{f(w)}{f(e)}e$ 仍在 $M^\perp$ 中，同时它的读数为零，所以也在 $M$ 中。它只能是零向量。这说明 $M^\perp=\mathbb F e$；其中任何单位向量都不在 $M$ 中，故读数非零。再对任意 $x$ 使用投影定理，得到唯一分解 $x=m+\alpha e$。由于 $\langle m,e\rangle=0$ 且 $\langle e,e\rangle=1$，与 $e$ 作内积便得到 $\alpha=\langle x,e\rangle$。
 
@@ -53,7 +53,7 @@ $$
 
 如果 $y$ 和 $z$ 都表示 $f$，那么对所有 $x\in H$ 都有 $\langle x,y-z\rangle=0$。取 $x=y-z$ 得 $\|y-z\|^2=0$，因此 $y=z$。
 
-任给 $y\in H$，映射 $x\mapsto\langle x,y\rangle$ 对 $x$ 线性。第五章的 Cauchy–Schwarz 不等式适用于实或复内积空间中的任意两个向量，给出
+任给 $y\in H$，映射 $x\mapsto\langle x,y\rangle$ 对 $x$ 线性。第五章及第6.1节建立的实、复 Cauchy–Schwarz 不等式适用于内积空间中的任意两个向量，给出
 $$
 |\langle x,y\rangle|\le \|x\|\|y\|.
 $$
@@ -160,7 +160,7 @@ $$
 $$
 对 $u\ne0$ 除以 $\|u\|$，得到 $\|Au\|\ge\alpha\|u\|$，而 $u=0$ 时该式也成立。这说明 $A$ 单射。若 $Au_n$ 在 $H$ 中收敛，对 $u_n-u_m$ 使用下界，知 $(u_n)$ 是 Cauchy 列，故收敛到某个 $u\in H$。由 $A$ 有界，$Au_n\to Au$，值域因此闭。
 
-若 $w$ 属于值域的正交补，则 $\langle Au,w\rangle=0$ 对每个 $u$ 成立。特别取 $u=w$，强制性给 $\alpha\|w\|^2\le0$，所以 $w=0$。闭值域的正交补只有零向量，由第五章的投影定理，值域就是 $H$。这就得到唯一的 $Au=f$，而前述下界给 $\|u\|\le\|f\|/\alpha$。这个证明也覆盖零空间，届时解和右端都为零。
+若 $w$ 属于值域的正交补，则 $\langle Au,w\rangle=0$ 对每个 $u$ 成立。特别取 $u=w$，由强制性得 $\alpha\|w\|^2\le0$，故 $w=0$。闭值域的正交补为零，由第 6.1 节说明的实、复闭子空间正交分解可知，值域就是 $H$。于是 $Au=f$ 有唯一解，由前述下界得 $\|u\|\le\|f\|/\alpha$。此证明包括零空间，此时解和右端均为零。
 
 **例题 6.8（系数带虚部的变分方程）。** 在 $\ell^2(\mathbb C)$ 上取
 $$
@@ -210,7 +210,7 @@ $$
 
 <div data-mb-exercise="ch06-ex06">
 
-**练习 6.6**　在 $H=\mathbb C^2$ 上令 $A(u_1,u_2)=(2u_1+(1+i)u_2,\ 2u_2)$、$a(u,v)=\langle Au,v\rangle$，右端取 $\ell(v)=(3+i)\overline{v_1}+2\overline{v_2}$。求满足定理 6.7 的最佳强制性常数，解出 $u$，并核对定理给出的范数估计。
+**练习 6.6**　在配备标准内积（对第一变量线性）的 $H=\mathbb C^2$ 上，令 $A(u_1,u_2)=(2u_1+(1+i)u_2,\ 2u_2)$、$a(u,v)=\langle Au,v\rangle$，右端取 $\ell(v)=(3+i)\overline{v_1}+2\overline{v_2}$。求满足定理 6.7 的最佳强制性常数，解出 $u$，并核对定理给出的范数估计。
 
 </div>
 

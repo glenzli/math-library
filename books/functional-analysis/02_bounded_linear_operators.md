@@ -179,7 +179,7 @@ $$
 $$
 所以 $(T_nx)_{n\ge 1}$ 是 $Y$ 中的 Cauchy 序列。由 $Y$ 的完备性，可以定义 $T:X\to Y$、$Tx=\lim_{n\to\infty}T_nx$。对任意 $\alpha,\beta\in\mathbb F$ 和 $x,y\in X$，由加法和数乘的连续性，对 $T_n(\alpha x+\beta y)=\alpha T_nx+\beta T_ny$ 取极限，得到 $T(\alpha x+\beta y)=\alpha Tx+\beta Ty$。
 
-范数 Cauchy 序列有界，故 $M=\sup_n\|T_n\|<\infty$。令 $n\to\infty$，将估计 $\|T_nx\|_Y\le M\|x\|_X$ 传给极限，得到 $\|Tx\|_Y\le M\|x\|_X$，所以 $T\in\mathcal B(X,Y)$。
+由于 $(T_n)$ 在算子范数下是 Cauchy 列，可取正整数 $N_0$，使 $n\ge N_0$ 时 $\|T_n-T_{N_0}\|\le 1$。由三角不等式，后续各项的范数不超过 $\|T_{N_0}\|+1$；其余只有有限项。因此 $M=\sup_n\|T_n\|<\infty$。对固定的 $x\in X$，在 $\|T_nx\|_Y\le M\|x\|_X$ 中令 $n\to\infty$，得到 $\|Tx\|_Y\le M\|x\|_X$，故 $T\in\mathcal B(X,Y)$。
 
 给定 $\varepsilon>0$，选择 $N$ 使得对所有 $n,m\ge N$ 都有 $\|T_n-T_m\|\le\varepsilon$。固定 $n\ge N$，对每个 $x\in X$ 令 $m\to\infty$，得到
 $$
