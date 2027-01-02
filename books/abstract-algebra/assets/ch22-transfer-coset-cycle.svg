@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 355" width="780" height="355" role="img" aria-labelledby="title desc">
+<title id="title">转移的陪集循环公式</title>
+<desc id="desc">右乘g循环置换三个右陪集Ht1,Ht2,Ht3。按循环次序修正因子h1,h2,h3，乘积等于t1 g³ t1逆。</desc>
+<rect width="780" height="355" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="34" font-size="20" font-weight="600">右陪集置换中的一个三循环</text>
+<rect x="78" y="87" width="124" height="50" rx="9" fill="#eef4f6" stroke="#7b9aa4" stroke-width="1.2"/>
+<text x="140" y="118" font-size="19" text-anchor="middle" font-weight="600">Ht₁</text>
+<rect x="578" y="87" width="124" height="50" rx="9" fill="#eef4f6" stroke="#7b9aa4" stroke-width="1.2"/>
+<text x="640" y="118" font-size="19" text-anchor="middle" font-weight="600">Ht₂</text>
+<rect x="328" y="234" width="124" height="50" rx="9" fill="#eef4f6" stroke="#7b9aa4" stroke-width="1.2"/>
+<text x="390" y="265" font-size="19" text-anchor="middle" font-weight="600">Ht₃</text>
+<path d="M202.000 112.000 L578.000 112.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M385.000 117.000 L397.000 112.000 L385.000 107.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M608.000 137.000 L440.000 234.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M525.830 178.670 L517.938 189.000 L530.830 187.330" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M340.000 234.000 L172.000 137.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M262.830 183.670 L249.938 182.000 L257.830 192.330" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="390" y="95" text-anchor="middle" fill="#356d66">× g；h₁ = t₁ g t₂⁻¹</text>
+<text x="565" y="208" text-anchor="middle" fill="#356d66">h₂ = t₂ g t₃⁻¹</text>
+<text x="206" y="208" text-anchor="middle" fill="#356d66">h₃ = t₃ g t₁⁻¹</text>
+<text x="390" y="313" text-anchor="middle" font-weight="600" font-size="19">h₁ h₂ h₃ = t₁ g³ t₁⁻¹ ∈ H</text>
+<text x="390" y="337" text-anchor="middle" font-size="14">转移取该乘积在阿贝尔化中的像。</text>
+</g></svg>

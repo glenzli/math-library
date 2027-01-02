@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 285" width="780" height="285" role="img" aria-labelledby="title desc">
+<title id="title">循环商中的进位</title>
+<desc id="desc">m等于5时，指数3加4得到7，剩余类代表为2，进位1对应增加一个核元素c。</desc>
+<rect width="780" height="285" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="33" font-size="20" font-weight="600">循环商中的一次进位</text>
+<text x="32" y="59" font-size="15">例：m = 5，i = 3，j = 4</text>
+<path d="M70.000 154.000 L350.000 154.000" fill="none" stroke="#49838a" stroke-width="4"/>
+<path d="M420.000 154.000 L700.000 154.000" fill="none" stroke="#b97c4f" stroke-width="4"/>
+<circle cx="70" cy="154" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="70" y="179" text-anchor="middle" font-size="13">0</text>
+<circle cx="140" cy="154" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="140" y="179" text-anchor="middle" font-size="13">1</text>
+<circle cx="210" cy="154" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="210" y="179" text-anchor="middle" font-size="13">2</text>
+<circle cx="280" cy="154" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="280" y="179" text-anchor="middle" font-size="13">3</text>
+<circle cx="350" cy="154" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="350" y="179" text-anchor="middle" font-size="13">4</text>
+<circle cx="420" cy="154" r="4.3" fill="#b97c4f" stroke="#fff" stroke-width="1.1"/>
+<text x="420" y="179" text-anchor="middle" font-size="13">5</text>
+<circle cx="490" cy="154" r="4.3" fill="#b97c4f" stroke="#fff" stroke-width="1.1"/>
+<text x="490" y="179" text-anchor="middle" font-size="13">6</text>
+<circle cx="560" cy="154" r="4.3" fill="#b97c4f" stroke="#fff" stroke-width="1.1"/>
+<text x="560" y="179" text-anchor="middle" font-size="13">7</text>
+<circle cx="630" cy="154" r="4.3" fill="#b97c4f" stroke="#fff" stroke-width="1.1"/>
+<text x="630" y="179" text-anchor="middle" font-size="13">8</text>
+<circle cx="700" cy="154" r="4.3" fill="#b97c4f" stroke="#fff" stroke-width="1.1"/>
+<text x="700" y="179" text-anchor="middle" font-size="13">9</text>
+<path d="M280.000 148.000 L280.000 100.000 L560.000 100.000 L560.000 148.000" fill="none" stroke="#487e8a" stroke-width="2.4"/>
+<path d="M415.000 105.000 L427.000 100.000 L415.000 95.000" fill="none" stroke="#487e8a" stroke-width="2.7"/>
+<text x="420" y="88" text-anchor="middle" font-size="17">+4</text>
+<path d="M560.000 161.000 L560.000 214.000 L210.000 214.000 L210.000 161.000" fill="none" stroke="#b97c4f" stroke-width="2.4"/>
+<path d="M390.000 209.000 L378.000 214.000 L390.000 219.000" fill="none" stroke="#b97c4f" stroke-width="2.7"/>
+<text x="385" y="237" fill="#a36d40" text-anchor="middle" font-size="15">−5；核坐标增加 c</text>
+<text x="70" y="266" font-weight="600">7 = 5 + 2；余数 2，进位系数 1。</text>
+</g></svg>
