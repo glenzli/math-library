@@ -1,6 +1,6 @@
 # 第十八章　沿曲面转一圈，平行搬运的箭头为何没有回正
 
-把一个箭头沿球面搬运，要求它在每一小步都不主动转向。绕一条闭路回来，箭头却未必指向原来的方向。这里有两种角度容易混淆：一是箭头相对于手边所选坐标标架转了多少，二是箭头相对于它自己出发的方向转了多少。前者会因换标架而变，后者取整周模以后不变。本章把 Levi–Civita 联络写成一个记录标架旋转速率的一形式，由它分清标架转角和平行搬运的转角，再用 Stokes 定理说明为什么小圈的搬运误差正是圈内曲率的积分。
+沿定向曲面闭路平行移动的向量在返回初始点时，可能相对于其初始方向发生旋转。向量关于局部正交标架的角坐标依赖标架，而闭路平行移动给出的旋转是内蕴对象，其旋转角按模整周理解。本章以联络一形式描述 Levi–Civita 联络，建立曲率形式与 Gauss 曲率的关系，并由 Stokes 定理导出闭路回转角的曲率积分公式。
 
 ## 18.1 定向决定旋转的正方向
 
@@ -19,7 +19,7 @@ $$
 \omega'=\omega+d\theta .
 \tag{18.2}
 $$
-若整体上只能把换框角看成一个圆值函数，公式可在每个局部的实角提升下成立。两个提升相差整数周，微分相同，故 $\omega'-\omega$ 在全域仍有定义。一条闭曲线上它的积分可以是非零的 $2\pi$ 整数倍，不宜把它一概当成全域实函数的微分。
+若标架变换的角参数仅能作为圆值函数全局定义，则公式在每个局部实值角提升下成立。两个提升局部相差整数周，其微分相同，故 $\omega'-\omega$ 是全域一形式。沿闭曲线的积分可以是非零的 $2\pi$ 整数倍，因而此一形式未必是全域实值函数的微分。
 
 **命题 18.1（二维曲率形式）。** 按第 10 章的曲率约定，若 $K=\langle R(e_1,e_2)e_2,e_1\rangle$，$dA$ 为正向面积形式，则
 $$
@@ -45,7 +45,7 @@ $$
 \mathfrak h(\gamma)=-\int_\gamma\omega\pmod{2\pi}.
 \tag{18.5}
 $$
-这就是沿闭路的**holonomy**（平行搬运的回转）。换标架后只增加整数周，不改变同一个回转。反向沿路走得到角度的负类。若闭路不包含在一张标架的定义域内，可以分段解平行方程并在拼接处换框；始末回转仍可比较，但不能在整条路上直接套一张不存在的标架。
+沿闭路的平行移动产生一个保内积且保取向的线性自同构，即 **holonomy** 所描述的平行移动回转。更换标架造成的角度差是整数周，不改变该旋转。反向闭路的回转角为原角的负类。若闭曲线不能包含于单个标架的定义域，则须分段解平行移动方程并在拼接点变换标架；所得始末向量仍可在同一切空间比较。
 
 **定理 18.2（有边界区域的回转公式）。** 若紧有向区域 $D$ 的整个邻域有一组定向单位标架，且 $\partial D$ 是一条正向分段光滑简单闭曲线，则
 $$
@@ -55,7 +55,7 @@ $$
 
 **证明。** 由 (18.5)、Stokes 公式与 (18.3)，$-\int_{\partial D}\omega=-\int_Dd\omega=\int_DK\,dA$。这里正向边界指曲面留在行进方向左侧。若改用反向闭路，左端取负，右侧也应使用反向的区域取向。$\square$
 
-**例 18.3（球面纬线）。** 单位球去掉两极后，用余纬 $\vartheta\in(0,\pi)$ 和经度 $\lambda\bmod2\pi$。度量为 $d\vartheta^2+\sin^2\vartheta\,d\lambda^2$，定向取 $d\vartheta\wedge d\lambda$ 为正。取 $e_1=\partial_\vartheta$，$e_2=(\sin\vartheta)^{-1}\partial_\lambda$。由度量联络得 $\nabla_{\partial_\lambda}\partial_\vartheta=\cos\vartheta\,e_2$，故 $\omega=\cos\vartheta\,d\lambda$。沿余纬固定、经度增加的一周，回转为 $-2\pi\cos\vartheta$ 模 $2\pi$，即 $2\pi(1-\cos\vartheta)$ 模 $2\pi$。后一个数正是北侧球冠面积，与 $K=1$ 相符。经纬标架在北极奇异，不能用这张标架在整个球冠上直接做 Stokes；模整周换算恰好说明这个问题不能忽略。
+**例 18.3（球面纬线）。** 单位球去掉两极后，取余纬 $\vartheta\in(0,\pi)$、经度 $\lambda\bmod2\pi$。度量为 $d\vartheta^2+\sin^2\vartheta\,d\lambda^2$，取 $d\vartheta\wedge d\lambda$ 为正向。令 $e_1=\partial_\vartheta$，$e_2=(\sin\vartheta)^{-1}\partial_\lambda$。由度量联络得 $\nabla_{\partial_\lambda}\partial_\vartheta=\cos\vartheta\,e_2$，故 $\omega=\cos\vartheta\,d\lambda$。沿余纬固定且经度递增的闭曲线，回转角为 $-2\pi\cos\vartheta$ 模 $2\pi$，即 $2\pi(1-\cos\vartheta)$ 模 $2\pi$。后一表达式为北侧球冠的面积，与 $K=1$ 的曲率积分一致。由于经纬标架在北极奇异，不能用此标架直接在整个球冠上应用 Stokes 定理；二者的相等是模整数周意义下的旋转角相等。
 
 ## 18.3 共形改变会怎样修改曲率
 
@@ -72,9 +72,9 @@ $$
 **证明。** 从第 8 章的度量联络系数计算，
 $\nabla_{\partial_x}\partial_x=u_x\partial_x-u_y\partial_y$，
 $\nabla_{\partial_y}\partial_x=u_y\partial_x+u_x\partial_y$。
-分别对 $e^{-u}\partial_x$ 作协变导数时，$\partial_x$ 分量由 $e^{-u}$ 的导数抵掉，剩下 $-u_y e_2$ 和 $u_x e_2$，故给出 $\omega$。再求 $d\omega=(u_{xx}+u_{yy})\,dx\wedge dy$；与 $dA=e^{2u}dx\wedge dy$ 和 (18.3) 比较便得曲率。$\square$
+对 $e^{-u}\partial_x$ 分别作两个坐标方向的协变导数时，$\partial_x$ 分量与 $e^{-u}$ 的导数项抵消，得 $-u_y e_2$ 和 $u_x e_2$，从而确定 $\omega$。计算外微分得 $d\omega=(u_{xx}+u_{yy})\,dx\wedge dy$；由 $dA=e^{2u}dx\wedge dy$ 及 (18.3) 即得曲率公式。$\square$
 
-这样一来，平行搬运可以先计算沿边的联络积分，也可以先算内部曲率再用 (18.6)。下一章让向量不再是平行的任意箭头，而是边界本身的切向量；这时它自己沿曲面的转动也必须记账。
+因此，在定理 (18.6) 的条件下，闭路平行移动的回转角既可由边界上的联络积分求得，也可由区域内的曲率积分求得。下一章将讨论边界切向量场的协变变化及相应的 Gauss–Bonnet 公式。
 
 对照阅读：Danny Calegari，[Riemannian Geometry Notes：曲率形式与 Gauss–Bonnet](https://math.uchicago.edu/~dannyc/courses/riem_geo_2013/riem_geo_notes.pdf#page=44)。
 
