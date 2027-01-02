@@ -43,15 +43,15 @@
 35. [闭曲线的法圆盘束与管体积、重心](35_curve_normal_disks_and_exact_tube_centroids.md)
 
 36. [常曲率环境中的法向 Jacobi 场与曲面管体积](36_space_form_parallel_jacobi_and_surface_tubes.md)
-37. [法空间不只一个方向时，管体积的首个弯曲改正仍是内在曲率](37_higher_codimension_tube_and_scalar_curvature.md)
+37. [高余维子流形的 Weyl 管体积与标量曲率](37_higher_codimension_tube_and_scalar_curvature.md)
 
-38. [如果只有两种常主曲率，超曲面为什么只能局部是乘积](38_two_constant_principal_curvatures_and_product_classification.md)
-39. [从一族球面乘积中找出极小成员，为什么能精确数出负变分方向](39_spherical_products_focal_sets_and_clifford_index.md)
+38. [具有两个常主曲率的超曲面的局部分类](38_two_constant_principal_curvatures_and_product_classification.md)
+39. [球面乘积的焦集、极小成员及面积指标](39_spherical_products_focal_sets_and_clifford_index.md)
 
-40. [知道度量和形算子，何时真的能画出一张超曲面](40_hypersurface_fundamental_theorem_and_flat_ambient_connection.md)
-41. [法方向多了以后，仅知道内在曲率为什么还不足以构造浸入](41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md)
+40. [超曲面基本定理与平坦扩张联络](40_hypersurface_fundamental_theorem_and_flat_ambient_connection.md)
+41. [Gauss–Codazzi–Ricci 方程与高余维浸入基本定理](41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md)
 
-42. [把一族等距切片按不同尺度连接起来，径向和切向曲率为何读出不同的导数](42_warped_product_connections_and_sectional_curvature.md)
+42. [一维底翘曲积的联络、截面曲率与测地线](42_warped_product_connections_and_sectional_curvature.md)
 43. [把 Ricci 方向收缩成一个尺度方程，为何 Einstein 条件不必等于常截面曲率](43_warped_einstein_equations_and_radial_analysis.md)
 
 44. [如果 Ricci 曲率可以被一个势函数的 Hessian 抵消，度量就会怎样随流演化](44_gradient_ricci_soliton_identities_and_warped_equations.md)
