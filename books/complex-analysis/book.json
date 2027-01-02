@@ -106,27 +106,27 @@
     {
       "id": "blaschke-products-and-bounded-zero-sets",
       "file": "19_blaschke_products_and_bounded_zero_sets.md",
-      "title": "第十九章　既放进零点又不让函数长大：Blaschke 积"
+      "title": "第十九章　Blaschke 乘积与有界全纯函数的零点集"
     },
     {
       "id": "hardy-space-and-l2-boundary-values",
       "file": "20_hardy_space_and_l2_boundary_values.md",
-      "title": "第二十章　圆内的全纯函数，怎样在边界留下平方可积影子"
+      "title": "第二十章　Hardy 空间 H² 与 L² 边界值"
     },
     {
       "id": "bounded-outer-functions-and-fejer-riesz",
       "file": "21_bounded_outer_functions_and_fejer_riesz.md",
-      "title": "第二十一章　只量到圆周上的幅度，怎样选出没有零点的因子"
+      "title": "第二十一章　有界外函数与 Fejér–Riesz 分解"
     },
     {
       "id": "herglotz-measures-and-singular-inner-functions",
       "file": "22_herglotz_measures_and_singular_inner_functions.md",
-      "title": "第二十二章　边界的零测集也能在盘内装下一份信息"
+      "title": "第二十二章　Herglotz 表示与奇异内函数"
     },
     {
       "id": "bounded-hardy-canonical-factorization",
       "file": "23_bounded_hardy_canonical_factorization.md",
-      "title": "第二十三章　有界 Hardy 函数的三件事：零点、奇异质量与幅度"
+      "title": "第二十三章　有界 Hardy 函数的规范因子分解"
     },
     {
       "id": "beurling-invariant-subspaces-and-cyclic-outer-functions",
