@@ -656,12 +656,12 @@
     {
       "id": "lipschitz-free-approximation-property-compact-doubling",
       "file": "129_lipschitz_free_approximation_property_compact_doubling.md",
-      "title": "第一百二十九章 Lipschitz 自由空间的逼近性质与紧倍增度量"
+      "title": "第一百二十九章 紧倍增度量空间的 Lipschitz 自由空间与有界逼近性质"
     },
     {
       "id": "lipschitz-free-banach-bap-equivalence-and-mollification",
       "file": "130_lipschitz_free_banach_bap_equivalence_and_mollification.md",
-      "title": "第一百三十章 有限维自由空间的度量逼近与 Banach 空间 BAP 等价"
+      "title": "第一百三十章 有限维 Banach 空间自由空间的 MAP 与 BAP 等价性"
     },
     {
       "id": "real-interpolation-k-functional-rearrangement-and-lorentz",
@@ -671,7 +671,7 @@
     {
       "id": "marcinkiewicz-weak-type-interpolation-and-endpoints",
       "file": "132_marcinkiewicz_weak_type_interpolation_and_endpoints.md",
-      "title": "第一百三十二章 Marcinkiewicz 弱型插值与端点的强弱差别"
+      "title": "第一百三十二章 Marcinkiewicz 弱型插值定理与极大算子的强型估计"
     },
     {
       "id": "kolmogorov-riesz-compactness-translation-and-tails",
