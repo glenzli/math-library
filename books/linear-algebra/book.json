@@ -1016,12 +1016,12 @@
     {
       "id": "trace-powers-and-newton-identities",
       "file": "199_trace_powers_and_newton_identities.md",
-      "title": "第一百九十九章　矩阵幂迹与 Newton 系数恒等式"
+      "title": "第一百九十九章　矩阵幂迹与 Newton 恒等式"
     },
     {
       "id": "faddeev-leverrier-and-adjugate-projections",
       "file": "200_faddeev_leverrier_and_adjugate_projections.md",
-      "title": "第二百章　Faddeev–LeVerrier 递推与伴随矩阵谱投影"
+      "title": "第二百章　Faddeev–LeVerrier 递推、余子式伴随阵与谱投影"
     },
     {
       "id": "solutions",

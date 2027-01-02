@@ -207,8 +207,8 @@
 196. [矩阵平方根的 Newton 与 Denman–Beavers 迭代](196_matrix_square_root_newton_and_denman_beavers.md)
 197. [Brauer 特征值包含定理与 Cassini 卵形区域](197_brauer_cassini_ovals_and_spectral_counting.md)
 198. [广义严格对角占优与逆矩阵的比较估计](198_generalized_diagonal_dominance_and_inverse_bounds.md)
-199. [矩阵幂迹与 Newton 系数恒等式](199_trace_powers_and_newton_identities.md)
-200. [Faddeev–LeVerrier 递推与伴随矩阵谱投影](200_faddeev_leverrier_and_adjugate_projections.md)
+199. [矩阵幂迹与 Newton 恒等式](199_trace_powers_and_newton_identities.md)
+200. [Faddeev–LeVerrier 递推、余子式伴随阵与谱投影](200_faddeev_leverrier_and_adjugate_projections.md)
 
 [习题解答](SOLUTIONS.md)
 
