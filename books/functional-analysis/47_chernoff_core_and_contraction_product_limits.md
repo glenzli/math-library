@@ -16,7 +16,7 @@ $$
 $e^{n(V-I)}x=e^{-n}\sum_{k\ge0}n^kV^kx/k!$。对任意两个迭代次数 $k,n$，将两次迭代之差表示为相邻迭代差的望远镜和，用收缩性得到
 $\|V^k x-V^n x\|\le |k-n|\|(V-I)x\|$。上式的权重是均值和方差都为 $n$ 的 Poisson 概率，所以应用三角不等式和 Cauchy–Schwarz 即得 $\mathbb E|k-n|\le \sqrt n$。$\square$
 
-若 $V=F(h)$，那么 $A_h=(F(h)-I)/h$ 是有界算子，且 $e^{tA_h}$ 本身是收缩半群：在指数展开里将参数 $n$ 替换为 $t/h$，得到 $F(h)$ 各次幂的凸组合。因此可以用相应的有界生成元半群研究离散乘积极限。
+若 $h>0$、$V=F(h)$ 为有界线性收缩算子，则 $A_h=(F(h)-I)/h$ 是有界线性算子，$e^{tA_h}$ 对 $t\ge0$ 为收缩半群，因为在指数展开中将参数 $n$ 替换为 $t/h$ 即得 $F(h)$ 各次幂的 Poisson 加权平均。因而可以用相应的有界生成元半群研究离散乘积极限。
 
 ## 47.2 用预解和另一种随机时间传递半群
 
@@ -35,19 +35,19 @@ $$
 $$
 由半群性质和 Fubini 定理，$m$ 次隐式步等于 $\mathbb E S(T)y$，其中 $T$ 为 $m$ 个独立、参数为一的指数随机变量之和乘以 $t/m$。它的均值为 $t$，方差为 $t^2/m$。对定义域向量，强导数为 $S(s)Gy$，所以 $\|S(T)y-S(t)y\|\le |T-t|\|Gy\|$。取期望并应用 Cauchy–Schwarz 不等式即得结论。$\square$
 
-**定理 47.3（收缩版 Chernoff 乘积公式）。** 令 $G$ 生成强连续收缩半群 $S$，$F(h)$ 为收缩算子族，$F(0)=I$。假设存在 $G$ 的一个线性核心 $\mathcal D\subset D(G)$，即任何 $x\in D(G)$ 都能用 $\mathcal D$ 中同时逼近 $x$ 与 $Gx$ 的序列逼近，并且
+**定理 47.3（收缩版 Chernoff 乘积公式）。** 令 $G$ 生成强连续收缩半群 $S$，$(F(h))_{h\ge0}$ 为有界线性收缩算子族，$F(0)=I$。假设存在 $G$ 的一个线性核心 $\mathcal D\subset D(G)$，即任何 $x\in D(G)$ 都能用 $\mathcal D$ 中同时逼近 $x$ 与 $Gx$ 的序列逼近，并且
 $$
      \lim_{h\downarrow0}\frac{F(h)y-y}{h}=Gy\qquad(y\in\mathcal D).
  \tag{47.3}
 $$
-那么对每个 $x\in X$ 与 $T<\infty$，
+那么对每个 $x\in X$ 与 $0\le T<\infty$，
 $$
                  \lim_{n\to\infty}\sup_{0\le t\le T}
                                 \|F(t/n)^n x-S(t)x\|=0 .
  \tag{47.4}
 $$
 
-**证明。** 令 $A_h=(F(h)-I)/h$，它生成收缩半群。对任意 $\lambda>0$、$y\in\mathcal D$，
+**证明。** 对 $h>0$，令 $A_h=(F(h)-I)/h$，它生成收缩半群。由核心假设，$\mathcal D$ 关于图范数 $\|x\|+\|Gx\|$ 在 $D(G)$ 中稠密。对任意 $\lambda>0$、$y\in\mathcal D$，
 $$
  R(\lambda,A_h)(\lambda I-G)y-y
           =R(\lambda,A_h)(A_h-G)y\longrightarrow0 .

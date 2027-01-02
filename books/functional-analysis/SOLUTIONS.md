@@ -2559,11 +2559,11 @@ $$
 
 <div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
 
-**45.3** 给定范数紧的函数族 $\mathcal F$ 和误差 $\varepsilon$。先取 $\varepsilon/4$ 有限网，由各网点函数的一致连续性，存在统一的 $\delta>0$，当 $d(x,x')<\delta$ 时其取值之差小于 $\varepsilon/2$。三角不等式给出该函数族在相应点对上的取值之差均小于 $\varepsilon$。取覆盖 $K$ 的有限个半径 $\delta/2$ 球，中心为 $x_i$，设 $w_i(x)=(\delta-d(x,x_i))_+$。至少一个 $w_i(x)>0$，故
+**45.3** 给定范数紧的函数族 $\mathcal F$ 和误差 $\varepsilon>0$。先取 $\varepsilon/8$ 有限网，由各网点函数的一致连续性，存在统一的 $\delta>0$，当 $d(x,x\prime)<\delta$ 时，各网点函数的取值之差小于 $\varepsilon/4$。由三角不等式，整个函数族中的每个函数在相应点对上的取值之差小于 $\varepsilon/2$。取覆盖 $K$ 的有限个半径 $\delta/2$ 的球，中心为 $x_i$，设 $w_i(x)=(\delta-d(x,x_i))_+$。至少一个 $w_i(x)>0$，故
 $$
            P f(x)=\sum_i \frac{w_i(x)}{\sum_jw_j(x)}f(x_i)
 $$
-有定义且连续。算子的值域包含于有限个连续权函数的线性张成空间，非负权重的和为一，故 $\|P\|\le1$。对应权重为正的两点距离小于 $\delta$，故对全族 $\|Pf-f\|_\infty<\varepsilon$，证明了所求性质。
+有定义且连续。值域包含于有限个连续权函数的线性张成空间；由非负权重之和为一可得 $\|P\|\le1$。任意取得正权的中心与 $x$ 的距离均小于 $\delta$，所以对每个 $f\in\mathcal F$ 有 $\|Pf-f\|_\infty\le\varepsilon/2<\varepsilon$，证明所求性质。
 
 </div>
 
@@ -2616,7 +2616,7 @@ $$
 
 <div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
 
-**46.5** 任取有界输入列，缩放后使它位于单位球。其输出位于一个弱紧闭包，Eberlein–Šmulian 定理保证能从中抽取弱收敛子列。$\ell^1$ 的 Schur 性（第十二章的例子）把这条子列的弱收敛提升为范数收敛，因此满足紧算子的序列判据。$\ell^2$ 仍可使用 Eberlein–Šmulian，却没有 Schur 性：$e_j\rightharpoonup0$ 而范数等于一；$\ell^2$ 恒等算子也正是反例。
+**46.5** 任取有界输入列，缩放后使它位于单位球。其输出位于一个弱紧闭包，这里可用 Eberlein–Šmulian 定理的外部输入方向：Banach 空间中的弱紧集内任意序列都有弱收敛于该集一点的子列（参见 [Eberlein, Weak Compactness in Banach Spaces I, PNAS 33 (1947), 51–53](https://doi.org/10.1073/pnas.33.3.51)；此处不重证一般定理）。因此能从中抽取弱收敛子列。对本题还可直接得到这一步：$\ell^1$ 的坐标泛函分点，把弱紧的输出闭包连续单射地映入可度量 Hausdorff 乘积 $\mathbb F^{\mathbb N}$，所以该闭包在弱拓扑下与紧度量的像同胚，自然具有序列紧性。$\ell^1$ 的 Schur 性（第十二章的例子）把这条子列的弱收敛提升为范数收敛，因此满足紧算子的序列判据。$\ell^2$ 仍可使用 Eberlein–Šmulian，却没有 Schur 性：$e_j\rightharpoonup0$ 而范数等于一；$\ell^2$ 恒等算子也正是反例。
 
 </div>
 
@@ -2692,7 +2692,7 @@ $$
 $$
          J(h)-e^{h(A+B)}=-\frac{h^3}{24}\bigl([A,K]+2[B,K]\bigr)+O(h^4).
 $$
-上述符号取决于分裂因子的次序，此处 $A$ 的两个半步分别位于乘积的两端。
+上述符号及系数对应于 $A$ 的两个半步位于乘积两端的约定。当交换 $A,B$ 时，相应交换子也必须按新的次序计算。
 
 </div>
 

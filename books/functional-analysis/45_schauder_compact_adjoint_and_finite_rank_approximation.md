@@ -8,7 +8,7 @@ Schauder 定理刻画 Banach 空间间紧算子与伴随算子的紧性等价关
 
 **定理 45.1（Schauder 伴随紧性定理）。** 有界线性 $T:X\to Y$ 紧，当且仅当 $T^*$ 紧。
 
-**证明。** 若 $T$ 紧，则给定 $\varepsilon>0$，可为 $T(B_X)$ 选有限 $\varepsilon$ 网 $y_1,\ldots,y_m$。对 $f,g\in B_{Y^*}$，对每个 $Tx$ 选取距离不超过网半径的网点，得
+**证明。** 若 $T$ 紧，则给定 $\varepsilon>0$，可取 $T(B_X)$ 的有限 $\varepsilon$ 网 $y_1,\ldots,y_m$。对于 $f,g\in B_{Y^*}$ 与任意 $x\in B_X$，选 $i$ 使 $\|Tx-y_i\|\le\varepsilon$，则 $|(f-g)(Tx)|\le |f(y_i)-g(y_i)|+\|f-g\|\varepsilon$。由 $\|f-g\|\le2$，对 $x\in B_X$ 取上确界得
 $$
    \|T^*f-T^*g\|\le
         \max_{1\le i\le m}|f(y_i)-g(y_i)|+2\varepsilon.
@@ -39,7 +39,7 @@ $$
 
 **定理 45.3（紧算子的一侧逼近条件）。** 给定紧算子 $T:X\to Y$。若 $Y$ 或 $X^*$ 有逼近性质，则 $T$ 是有限秩算子的算子范数极限。
 
-**证明。** 若 $Y$ 有逼近性质，在 $T(B_X)$ 的紧闭包上逼近恒等，再作复合 $PT$。
+**证明。** 若 $Y$ 有逼近性质，对任意 $\varepsilon>0$，在紧集 $K=\overline{T(B_X)}$ 上取有限秩有界线性算子 $P:Y\to Y$，使 $\sup_{y\in K}\|Py-y\|<\varepsilon$。于是 $PT$ 为有限秩，且 $\|PT-T\|<\varepsilon$。
 
 若 $X^*$ 有逼近性质，定理 45.1 表明 $T^*$ 的单位球像具有紧闭包；在这个闭包上取有限秩 $P:X^*\to X^*$，使 $\|P T^*-T^*\|<\varepsilon$。有限维值域的坐标泛函给出
 $$
@@ -58,7 +58,7 @@ $$
 
 <div data-mb-exercise="ch45-ex01">
 
-**45.1** 假设 $Y$ 为实 Banach 空间，$T(B_X)$ 可被 $m$ 个半径 $\varepsilon$ 的球覆盖，中心取在 $T(B_X)$。令 $M=\|T\|$。利用读数格子，为 $T^*(B_{Y^*})$ 构造一个半径 $2\varepsilon+\eta$ 的有限网，并给出网点数的显式上界。复数情形怎样改变计数？
+**45.1** 假设 $Y$ 为实 Banach 空间，$T(B_X)$ 可被 $m$ 个半径 $\varepsilon$ 的球覆盖，中心取在 $T(B_X)$。令 $M=\|T\|$，给定 $\eta>0$。利用读数格子，为 $T^*(B_{Y^*})$ 构造一个半径 $2\varepsilon+\eta$ 的有限网，并给出网点数的显式上界。复数情形怎样改变计数？
 
 </div>
 

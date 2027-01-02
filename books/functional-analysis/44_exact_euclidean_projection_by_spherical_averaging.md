@@ -4,7 +4,7 @@
 
 ## 44.1 典范球面实现及其积分投影
 
-记 $E=\mathbb R^d$ 带欧氏范数、$S=S^{d-1}$，$\sigma$ 为球面旋转不变概率测度。对 $d=1$，$S$ 是两点等权的离散球面。令 $J:E\to C(S)$，$Jx(u)=u\cdot x$，且 $C(S)$ 用上确界范数，故 $J$ 等距。记
+令 $d\ge1$，记 $E=\mathbb R^d$ 带欧氏范数、$S=S^{d-1}$，$\sigma$ 为球面旋转不变概率测度。对 $d=1$，$S$ 是两点等权的离散球面。令 $J:E\to C(S)$，$Jx(u)=u\cdot x$，且 $C(S)$ 为实连续函数空间、配上确界范数，故 $J$ 等距。记
 $$
                          a_d=\int_S |u_1|\,d\sigma(u).
 $$
@@ -21,9 +21,9 @@ $$
 
 ## 44.2 将任意候选投影转成同一个算子
 
-下面直接构造 $O(d)$ 上的双侧不变概率测度。取随机矩阵 $A$ 的各元素为相互独立的标准实高斯变量。因每一列的分布非退化，先前列所张成的真子空间对下一列的条件分布为零测集，故 $A$ 几乎处处可逆。其极分解中的正交因子 $R=A(A^\top A)^{-1/2}$ 确定正交群上的概率分布。$UAV$ 与 $A$ 同分布（它们的矩阵空间欧氏范数与体积相同），且其正交因子为 $URV$，故这个分布左右不变。
+下面直接构造 $O(d)$ 上的双侧不变概率测度。取随机矩阵 $A$ 的各元素为相互独立的标准实高斯变量。对每列而言，在给定先前各列的条件下，其分布仍具有关于 Lebesgue 测度的密度；这些先前各列所张成的真子空间的条件概率为零。故由逐列归纳可知 $A$ 以概率一可逆。其极分解中的正交因子 $R=A(A^\top A)^{-1/2}$ 确定正交群上的概率分布。对于任意固定 $U,V\in O(d)$，变换 $A\mapsto UAV$ 是矩阵 Euclidean 空间的线性等距变换，保持 Gauss 密度与 Lebesgue 测度，故 $UAV$ 与 $A$ 同分布，而且其正交因子为 $URV$，从而所构造分布左右不变。
 
-**定理 44.2（在球面函数空间中的最小性）。** 任意 $T:C(S)\to E$ 若 $TJ=I_E$，则 $\|T\|\ge d a_d$。因此 $\lambda(J(E),C(S))=d a_d$。
+**定理 44.2（在球面函数空间中的最小性）。** 任意有界线性 $T:C(S)\to E$ 若 $TJ=I_E$，则 $\|T\|\ge d a_d$。因此 $\lambda(J(E),C(S))=d a_d$。
 
 **证明。** 定义 $U_Rg(u)=g(R^{-1}u)$，这在 $C(S)$ 上是等距映射且 $U_RJx=JRx$。设
 $$
@@ -53,9 +53,9 @@ $$
  S_\delta=\sum_i\theta_i u_i u_i^\top,\qquad
           \|S_\delta-I_d/d\|\le2\delta.
 $$
-类似地，函数 $|v\cdot u|$ 对所有欧氏单位 $v$ 的 Lipschitz 常数均为一，所以 $\sum_i\theta_i|v\cdot u_i|\le a_d+\delta$。
+同样，对任意欧氏单位向量 $v$，函数 $u\mapsto|v\cdot u|$ 的 Lipschitz 常数至多一，因此 $\sum_i\theta_i|v\cdot u_i|\le a_d+\delta$，该估计与 $v$ 无关。
 
-视 $E\subset X$ 为等距子空间，用 Hahn–Banach 将有限个方向泛函 $u_i\cdot x$ 延拓为范数一的 $\varphi_i\in X^*$。取 $\delta<1/(2d)$，此时 $S_\delta$ 可逆，定义
+视 $E\subset X$ 为等距子空间，用 Hahn–Banach 定理将有限个方向泛函 $u_i\cdot x$ 延拓为范数一的 $\varphi_i\in X^*$。取 $0<\delta<1/(2d)$，由 $\|S_\delta-I_d/d\|\le 2\delta$ 可知 $S_\delta$ 的最小特征值至少为 $d^{-1}-2\delta>0$；故 $S_\delta$ 可逆且 $\|S_\delta^{-1}\|\le(d^{-1}-2\delta)^{-1}$。定义
 $$
                    P_\delta x=S_\delta^{-1}\sum_i\theta_i\varphi_i(x)u_i.
 $$

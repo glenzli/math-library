@@ -42,7 +42,7 @@ $$
  \tag{43.3}
 $$
 
-**证明。** 同第四十二章，将 $E$ 的 John 椭球归一化为其中的 Euclidean 单位球 $B_2\subset B_E$，并取接触证书 $\sum_i c_i u_i u_i^\top=I$、$\sum_i c_i=d$。对每个单位接触向量 $u_i$，线性泛函 $u_i\cdot e$ 在原范数 $E$ 上的范数恰为一：在接触处取 $B_E$ 的支撑超平面，因其还支撑内接的 $B_2$，其单位法向正是 $u_i$；于是该坐标以一为支撑值，又由对称性在负方向也不超过一。以 Hahn–Banach 延拓为 $X$ 上的 $\varphi_i$，仍有 $\|\varphi_i\|=1$。定义
+**证明。** 同第四十二章，将 $E$ 的 John 椭球归一化为其中的 Euclidean 单位球 $B_2\subset B_E$，取单位接触向量 $u_i\in\partial B_2\cap\partial B_E$ 及正权重 $c_i>0$，满足 $\sum_i c_i u_i u_i^\top=I$、$\sum_i c_i=d$。对每个接触向量 $u_i$，取 $B_E$ 在该点的支撑超平面。它也支撑内接的 $B_2$，故外向单位法向为 $u_i$，支撑值为一。由 $B_E$ 的中心对称性，$|u_i\cdot e|\le1$ 对每个 $e\in B_E$ 成立，且在 $e=u_i$ 处取等。因而线性泛函 $u_i\cdot e$ 在 $E$ 上范数为一，可由 Hahn–Banach 定理保范延拓为 $\varphi_i\in X^*$。定义
 $$
                          Px=\sum_i c_i\varphi_i(x)u_i.
 $$
