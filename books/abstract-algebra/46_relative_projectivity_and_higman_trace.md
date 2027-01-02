@@ -1,10 +1,10 @@
-# 第四十六章　相对投射性：把一个子群同态的迹搬回全群
+# 第四十六章　相对投射模与 Higman 相对迹判据
 
 当域的特征整除有限群的阶时，通常的群平均投影不再适用。本章引入相对投射模，证明相对投射性等价于诱导–限制余单位的分裂，继而以子群端同态的相对迹给出 Higman 判据及 Sylow 子群检测定理。
 
 全章设 $G$ 为有限群、$k$ 为域、$H\le G$；除非另加说明，模均指有限维左模。对 $kH$ 模 $N$，记 $\operatorname{Ind}_H^G N=kG\otimes_{kH}N$；对 $kG$ 模 $M$，记 $\operatorname{Res}_H^G M$ 为限制到 $H$ 的模。
 
-## 46.1 只需检查一个固定的诱导表示
+## 46.1 诱导–限制的截面判据
 
 称 $G$-模 $M$ **相对于 $H$ 投射**，若它是某一 $\operatorname{Ind}_H^G N$ 的直和项。令
 
@@ -23,7 +23,7 @@ $$
 
 对 $h\in H$，由于外层张量的平衡关系及内层张量的平衡关系，$gh\otimes(1\otimes n)=g\otimes(h\otimes n)=g\otimes(1\otimes hn)$；故 $s_B$ 良定义，且左乘公式表明它为 $G$-等变映射。直接计算 $\epsilon_Bs_B(g\otimes n)=g\otimes n$。若 $M$ 为 $B$ 的直和项，取等变映射 $j:M\to B$、$p:B\to M$ 满足 $pj=\operatorname{id}_M$，定义 $s_M=(1\otimes p)s_Bj$，其中 $1\otimes p$ 是限制 $p$ 后再施加诱导函子所得的映射。由 $\epsilon_M(1\otimes p)(g\otimes b)=gp(b)=p(gb)=p\epsilon_B(g\otimes b)$，得 $\epsilon_Ms_M=p\epsilon_Bs_Bj=pj=\operatorname{id}_M$，故所需截面存在。
 
-## 46.2 每份陪集坐标是第一份搬过去的
+## 46.2 Higman 相对迹判据
 
 对 $f\in\operatorname{End}_{kH}(M)$ 定义
 
@@ -44,7 +44,7 @@ $$
 
 若将代表元 $g$ 更换为 $gh$（$h\in H$），则由 $H$-线性及平衡关系得 $gh\otimes f(h^{-1}g^{-1}m)=g\otimes f(g^{-1}m)$，故 $S_f$ 与代表元选择无关。对 $a\in G$，在 $aS_f(m)$ 的和式中以 $ag$ 作为 $G/H$ 的代表集，因 $(ag)^{-1}am=g^{-1}m$ 可知 $aS_f(m)=S_f(am)$，故 $S_f$ 等变。反过来，固定含1的左陪集代表集，将任一等变映射 $S:M\to\operatorname{Ind}_H^G\operatorname{Res}_H^G M$ 的单位陪集坐标记为 $f:M\to M$。由于 $H$ 保持单位陪集且将其余陪集置换于其余陪集，该坐标投影与 $H$ 作用交换，故 $f$ 为 $H$-线性映射。由 $S(g^{-1}m)=g^{-1}S(m)$，取等式两边单位陪集坐标，得 $S(m)$ 的 $g\otimes M$ 坐标恰为 $f(g^{-1}m)$，故 $S=S_f$。最后 $\epsilon_MS_f(m)=\sum_{gH}gf(g^{-1}m)=\operatorname{Tr}_H^G(f)(m)$。因此截面存在等价于恒等映射属于相对迹的像。
 
-## 46.3 两种无需找矩阵的判法
+## 46.3 指数判据及 Sylow 子群检测
 
 若整数 $[G:H]$ 在 $k$ 中可逆，取 $f=[G:H]^{-1}\operatorname{id}_M$，相对迹恰为恒等，故任意 $M$ 都相对于 $H$ 投射。若 $[G:H]=0$ 在 $k$ 中成立，且 $\dim_k M$ 在 $k$ 中不为零，则相对投射性不成立：对假设的等式 $\operatorname{Tr}_H^G(f)=\operatorname{id}_M$ 取普通矩阵迹，左端为 $[G:H]\operatorname{tr}_k(f)=0$（迹在共轭下不变），右端为 $\dim_k M\ne0$，矛盾。这里的整数等式均指整数在域中的像。反之，若指数在域中为零而维数也在域中为零，不能由此推出相对投射性；习题46.2给出反例。
 

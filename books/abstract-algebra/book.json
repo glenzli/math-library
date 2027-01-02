@@ -211,31 +211,31 @@
     {
       "id": "frobenius-induced-characters-with-abelian-kernel",
       "file": "43_frobenius_induced_characters_with_abelian_kernel.md",
-      "title": "第四十三章　阿贝尔 Frobenius 核：从平移特征标拼成整张表"
+      "title": "第四十三章　阿贝尔 Frobenius 核的不可约特征标"
     },
     {
       "id": "supersolvable-groups-and-monomial-characters",
       "file": "44_supersolvable_groups_and_monomial_characters.md",
-      "title": "第四十四章　超可解群的单项性：高维表示从一条线诱导出来"
+      "title": "第四十四章　超可解群的单项表示"
     },
     {
       "id": "finite-heisenberg-characters-and-central-tensor-rules",
       "file": "45_finite_heisenberg_characters_and_central_tensor_rules.md",
-      "title": "第四十五章　有限 Heisenberg 群：中心怎样唯一指定一个高维表示"
+      "title": "第四十五章　有限 Heisenberg 群的不可约表示与张量积分解"
     },
     {
       "id": "relative-projectivity-and-higman-trace",
-      "title": "第四十六章　相对投射性：把一个子群同态的迹搬回全群",
+      "title": "第四十六章　相对投射模与 Higman 相对迹判据",
       "file": "46_relative_projectivity_and_higman_trace.md"
     },
     {
       "id": "modular-vertices-sources-and-intersection",
-      "title": "第四十七章　模表示的顶点与源：最小的诱导子群为何共轭",
+      "title": "第四十七章　不可分解模的顶点与源",
       "file": "47_modular_vertices_sources_and_intersection.md"
     },
     {
       "id": "projective-representations-and-multiplier-cocycles",
-      "title": "第四十八章　射影表示的乘子：矩阵相乘为什么只能对到一个标量",
+      "title": "第四十八章　射影表示、乘子与有限中央扩张",
       "file": "48_projective_representations_and_multiplier_cocycles.md"
     },
     {
