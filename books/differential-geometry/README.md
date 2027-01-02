@@ -52,15 +52,15 @@
 41. [Gauss–Codazzi–Ricci 方程与高余维浸入基本定理](41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md)
 
 42. [一维底翘曲积的联络、截面曲率与测地线](42_warped_product_connections_and_sectional_curvature.md)
-43. [把 Ricci 方向收缩成一个尺度方程，为何 Einstein 条件不必等于常截面曲率](43_warped_einstein_equations_and_radial_analysis.md)
+43. [翘曲 Einstein 方程与径向分析](43_warped_einstein_equations_and_radial_analysis.md)
 
-44. [如果 Ricci 曲率可以被一个势函数的 Hessian 抵消，度量就会怎样随流演化](44_gradient_ricci_soliton_identities_and_warped_equations.md)
-45. [二维稳态 Ricci 孤子从一个光滑极点长出，为什么会变成平面或雪茄状曲面](45_complete_rotational_steady_surface_solitons_and_cigar.md)
+44. [梯度 Ricci 孤子恒等式与翘曲方程](44_gradient_ricci_soliton_identities_and_warped_equations.md)
+45. [完备旋转稳态曲面孤子与雪茄孤子](45_complete_rotational_steady_surface_solitons_and_cigar.md)
 
-46. [让热密度沿 Ricci 流反向演化，为什么曲率能量的变化只剩一个平方](46_perelman_f_first_variation_and_conjugate_heat.md)
-47. [引入剩余时间与归一化热密度，为什么收缩孤子成为新的熵等号](47_perelman_w_entropy_shrinker_equality_and_scaling.md)
+46. [Perelman 的 F 泛函、第一变分与共轭热方程](46_perelman_f_first_variation_and_conjugate_heat.md)
+47. [Perelman 的 W 熵、尺度不变性与收缩孤子](47_perelman_w_entropy_shrinker_equality_and_scaling.md)
 
-48. [加权面积的热算子为什么读出 Hessian 修正的 Ricci 曲率，怎样给出谱隙](48_weighted_bochner_curvature_dimension_and_lichnerowicz.md)
+48. [加权 Bochner 恒等式、曲率维数与 Lichnerowicz 谱估计](48_weighted_bochner_curvature_dimension_and_lichnerowicz.md)
 49. [固定加权曲率下，热流为什么使 Fisher 信息衰减，并推出对数 Sobolev 不等式](49_weighted_heat_fisher_information_and_log_sobolev.md)
 
 50. [带权空间中的距离球为什么像另一个维数的模型增长](50_weighted_radial_riccati_laplacian_and_bishop_gromov.md)
