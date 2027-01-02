@@ -326,7 +326,7 @@
     {
       "id": "chacon-biting-lemma-and-concentration-truncation",
       "file": "63_chacon_biting_lemma_and_concentration_truncation.md",
-      "title": "第六十三章　Chacon 咬截引理与集中质量的截断"
+      "title": "第六十三章　Chacon 咬截引理与积分集中部分的分解"
     },
     {
       "id": "brezis-lieb-integral-splitting-and-norm-defects",
@@ -336,12 +336,12 @@
     {
       "id": "nonatomic-measure-divisibility-and-dyadic-uniform-variable",
       "file": "65_nonatomic_measure_divisibility_and_dyadic_uniform_variable.md",
-      "title": "第六十五章　无原子测度的精确分割与二进均匀变量"
+      "title": "第六十五章　无原子测度的精确分割与均匀随机变量"
     },
     {
       "id": "lyapunov-convex-range-and-finite-purification",
       "file": "66_lyapunov_convex_range_and_finite_purification.md",
-      "title": "第六十六章　Lyapunov 凸值域与有限混合的纯化"
+      "title": "第六十六章　Lyapunov 凸性定理与有限动作的积分纯化"
     },
     {
       "id": "bathtub-selection-and-vector-measure-support-functions",
