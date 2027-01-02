@@ -31,21 +31,21 @@ $$
 \|Jx\|_\infty=\sup_{f\in K}|f(x)|=\|x\|.
 $$
 
-故 $J$ 等距且单射。再由每个 $f\in K$ 保持格模，得到 $J|x|=|Jx|$；故 $J$ 也保持有限格上确界和下确界。因为 $X$ 完备，像 $JX$ 在 $C(K)$ 中是范数闭的向量子格。
+因此 $J$ 等距且单射。由于每个 $f\in K$ 保持格模，有 $J|x|=|Jx|$ 逐点成立；借助格上、下确界公式，$J$ 亦保持有限格上、下确界。又若 $(Jx_n)$ 在一致范数下收敛至 $g\in C(K;\mathbb R)$，由等距性知 $(x_n)$ 在 $X$ 中为 Cauchy 序列，完备性给出其极限 $x$。由 $J$ 的连续性及极限唯一性知 $g=Jx$。故 $JX$ 为闭向量子格。
 
 ## 102.2 格形式的 Stone–Weierstrass
 
 **引理。** 若 $K$ 为非空紧 Hausdorff 空间，实连续函数空间中的向量子格 $V\subset C(K)$ 含全部常数函数，并且分离 $K$ 的点，则 $V$ 在 $C(K)$ 的一致范数中稠密。
 
-证明：给定 $h\in C(K)$ 与 $\varepsilon>0$。对每对不同点 $a,b\in K$，选 $u\in V$ 使 $u(a)\ne u(b)$，利用仿射变换（常数和实数倍仍在 $V$）可得 $v_{a,b}\in V$ 满足 $v_{a,b}(a)=h(a)$、$v_{a,b}(b)=h(b)$。若 $a=b$，取常数 $h(a)$ 即可。固定 $a$，对每个 $b$，在 $b$ 的某个邻域内有 $v_{a,b}>h-\varepsilon$。这些邻域覆盖 $K$，取有限子覆盖，令 $g_a$ 为相应有限个 $v_{a,b}$ 的最大值。由于 $V$ 为向量子格，$g_a\in V$；它在整个 $K$ 上逐点大于 $h-\varepsilon$，且 $g_a(a)=h(a)$。故存在 $a$ 的一个邻域，在其中 $g_a<h+\varepsilon$。
+证明：给定 $h\in C(K;\mathbb R)$ 与 $\varepsilon>0$。对不同点 $a,b\in K$，由分离性可选 $u\in V$ 使 $u(a)\ne u(b)$。构造 $v_{a,b}=h(a)\mathbf1+\frac{h(b)-h(a)}{u(b)-u(a)}(u-u(a)\mathbf1)$，它属于 $V$，且 $v_{a,b}(a)=h(a)$、$v_{a,b}(b)=h(b)$；当 $a=b$ 时令 $v_{a,a}=h(a)\mathbf1$。固定 $a$，各开集 $\{t:v_{a,b}(t)>h(t)-\varepsilon\}$ 包含相应点 $b$，故构成 $K$ 的开覆盖。取有限子覆盖对应的 $b_1,\ldots,b_m$，令 $g_a=\bigvee_{j=1}^m v_{a,b_j}\in V$。因覆盖性质，在每个 $t\in K$ 有 $g_a(t)>h(t)-\varepsilon$，且 $g_a(a)=h(a)$，故由连续性知开集 $\{t:g_a(t)<h(t)+\varepsilon\}$ 包含 $a$。
 
-当 $a$ 遍历各点时，所得邻域亦覆盖 $K$。再取有限子覆盖，令 $g$ 为相应有限个 $g_a$ 的最小值。它仍属于 $V$，并在每个点有
+令 $a$ 遍历 $K$，后一族开集亦覆盖 $K$，由紧性选取有限子覆盖所对应的 $a_1,\ldots,a_l$，令 $g=\bigwedge_{j=1}^l g_{a_j}\in V$。有限个函数均在每个点严格大于 $h-\varepsilon$，故其最小值亦如此；而每个点至少属于某一上方约束邻域，因而最小值在该点小于 $h+\varepsilon$。于是
 
 $$
 h-\varepsilon<g<h+\varepsilon.
 $$
 
-故 $\|g-h\|_\infty\le\varepsilon$，证明稠密性。
+因此 $\|g-h\|_\infty\le\varepsilon$；实际由于 $|g-h|$ 连续且在非空紧空间上达到最大值，此处严格小于 $\varepsilon$，也可先用任意更小的误差参数。故所需一致范数稠密性成立。
 
 将引理应用于 $V=JX$：它含常数；若 $f_1,f_2\in K$ 不同，作为线性泛函，存在某个 $x\in X$ 使其评价不同，故 $Jx$ 分离这两个点；格性质已在 102.1 证明。由引理像空间稠密，且像已证明为闭集，故 $JX=C(K)$，从而
 
@@ -57,7 +57,7 @@ $$
 
 ## 102.3 对已知连续函数空间的极端态辨认
 
-给定一个紧 Hausdorff 空间 $L$，在 $C(L)$ 上的每个点评价 $\delta_a:h\mapsto h(a)$（$a\in L$）都是保持格模的态，因而极端。反过来，设 $f$ 是 $C(L)$ 上的极端态。任取有限个函数 $h_1,\ldots,h_m\in C(L)$，令
+给定一个非空紧 Hausdorff 空间 $L$，在 $C(L)$ 上的每个点评价 $\delta_a:h\mapsto h(a)$（$a\in L$）都是保持格模的态，因而极端。反过来，设 $f$ 是 $C(L)$ 上的极端态。任取有限个函数 $h_1,\ldots,h_m\in C(L)$，令
 
 $$
 g=\sum_{i=1}^m|h_i-f(h_i)\mathbf1|.
@@ -73,7 +73,7 @@ $$
 
 ## 102.4 正算子与保单位格映射
 
-设 $K,L$ 为非空紧 Hausdorff 空间，$T:C(K)\to C(L)$ 是处处定义的正线性算子。由于 $-\|h\|_\infty\mathbf1\le h\le\|h\|_\infty\mathbf1$，可得 $|Th|\le\|h\|_\infty T\mathbf1$，故 $\|T\|\le\|T\mathbf1\|_\infty$，又取 $h=\mathbf1$ 得等号：
+设 $K,L$ 为非空紧 Hausdorff 空间，并在实连续函数空间 $C(K;\mathbb R)$、$C(L;\mathbb R)$ 上使用逐点序及一致范数。令 $T:C(K;\mathbb R)\to C(L;\mathbb R)$ 为处处定义的正线性算子。记两空间的恒一函数均为 $\mathbf1$（由所在空间区分）。对任意 $h$，$-\|h\|_\infty\mathbf1\le h\le\|h\|_\infty\mathbf1$，作用 $T$ 得 $|Th|\le\|h\|_\infty T\mathbf1$。由格范数单调性可得 $\|Th\|_\infty\le\|h\|_\infty\|T\mathbf1\|_\infty$，故 $T$ 有界且 $\|T\|\le\|T\mathbf1\|_\infty$。因 $K$ 非空，取单位向量 $h=\mathbf1$ 得反向不等式，所以
 
 $$
 \|T\|=\|T\mathbf1\|_\infty.
@@ -81,7 +81,7 @@ $$
 
 特别是保单位的正算子范数为一。
 
-若进一步 $T\mathbf1=\mathbf1$ 且 $T|h|=|Th|$，则它为某个连续映射 $\phi:L\to K$ 的拉回算子。证明：对每个 $b\in L$，定义 $f_b(h)=(Th)(b)$。由正性、保单位及格模保持性，它是 $C(K)$ 上的极端态。由 102.3，存在唯一 $\phi(b)\in K$ 使 $f_b(h)=h(\phi(b))$ 对所有 $h\in C(K)$ 成立。因此 $Th=h\circ\phi$。为证明 $\phi$ 连续，由 $b\mapsto f_b$ 的弱星连续性，即每个评价 $b\mapsto f_b(h)=(Th)(b)$ 连续，再由 $K$ 与其点评价极端态空间的同胚，$\phi$ 连续。反之，任意连续 $\phi$ 的拉回 $h\mapsto h\circ\phi$ 均为正、保单位且保持格模。因此保单位格同态与上述连续映射的拉回具有等价关系。
+若更有 $T\mathbf1=\mathbf1$ 且 $T|h|=|Th|$（对所有 $h$ 成立），则存在唯一连续映射 $\phi:L\to K$ 使 $Th=h\circ\phi$。事实上，对每个 $b\in L$，定义实线性泛函 $f_b(h)=(Th)(b)$。该泛函为正、归一、保持格模，故由101.4为极端态。由102.3，存在唯一 $\phi(b)\in K$ 使对所有 $h$ 有 $f_b(h)=h(\phi(b))$，从而 $Th=h\circ\phi$。由于所有评价 $b\mapsto f_b(h)=(Th)(b)$ 连续，映射 $b\mapsto f_b$ 在弱星拓扑下连续；结合102.3所证点评价映射的同胚，得到 $\phi$ 连续，且逐点唯一性给出映射的唯一性。反之，任一连续映射 $\phi:L\to K$ 的拉回 $h\mapsto h\circ\phi$ 是正的实线性算子，并保持单位及格模。
 
 ## 102.5 习题
 
@@ -105,13 +105,13 @@ $$
 
 <div data-mb-exercise="ch102-ex04">
 
-对紧 Hausdorff 空间 $L$，证明 $C(L)$ 的所有极端态都是唯一的点评价，并证明点评价映射是同胚。
+对非空紧 Hausdorff 空间 $L$，证明 $C(L)$ 的所有极端态都是唯一的点评价，并证明点评价映射是同胚。
 
 </div>
 
 <div data-mb-exercise="ch102-ex05">
 
-设 $T:C(K)\to C(L)$ 正线性且保单位。证明 $\|T\|=1$；若还保持格模，证明 $T$ 必来自连续映射的拉回。若 $K=L=[0,1]$ 且 $(Th)(t)=\tfrac12(h(t)+h(1-t))$，说明它虽保单位、正却不是格同态。
+设 $K,L$ 为非空紧 Hausdorff 空间，$T:C(K)\to C(L)$ 正线性且保单位。证明 $\|T\|=1$；若还保持格模，证明 $T$ 必来自连续映射的拉回。若 $K=L=[0,1]$ 且 $(Th)(t)=\tfrac12(h(t)+h(1-t))$，说明它虽保单位、正却不是格同态。
 
 </div>
 
