@@ -46,7 +46,7 @@
     {
       "id": "composite-simpson-error",
       "file": "07_composite_simpson_error.md",
-      "title": "第七章　复合 Simpson 公式与误差"
+      "title": "第七章　复合 Simpson 公式及其误差"
     },
     {
       "id": "gaussian-quadrature-and-orthogonal-polynomials",
@@ -56,22 +56,22 @@
     {
       "id": "euler-maclaurin-trapezoidal-expansion",
       "file": "09_euler_maclaurin_trapezoidal_expansion.md",
-      "title": "第九章　梯形误差怎样从区间端点读出"
+      "title": "第九章　Euler–Maclaurin 公式与梯形误差展开"
     },
     {
       "id": "romberg-extrapolation-and-diagnostics",
       "file": "10_romberg_extrapolation_and_diagnostics.md",
-      "title": "第十章　用两层网格消去同一项误差"
+      "title": "第十章　Romberg 外推及误差估计"
     },
     {
       "id": "analytic-periodic-trapezoidal-rule",
       "file": "11_analytic_periodic_trapezoidal_rule.md",
-      "title": "第十一章　周期梯形法何时比任何幂次都快"
+      "title": "第十一章　解析周期函数的梯形求积"
     },
     {
       "id": "bernstein-ellipses-and-gaussian-quadrature",
       "file": "12_bernstein_ellipses_and_gaussian_quadrature.md",
-      "title": "第十二章　非周期的高斯求积，为何由一个椭圆决定速度"
+      "title": "第十二章　Bernstein 椭圆与高斯求积误差"
     },
     {
       "id": "endpoint-singular-quadrature-and-subtraction",
