@@ -256,32 +256,32 @@
     {
       "id": "confluent-pick-interpolation-and-jet-kernels",
       "file": "49_confluent_pick_interpolation_and_jet_kernels.md",
-      "title": "第四十九章　多个点上同时指定导数，Pick 矩阵怎样记录"
+      "title": "第四十九章　带重数 Pick 插值、局部核和最小次数"
     },
     {
       "id": "runge-approximation-and-moving-rational-poles",
       "file": "50_runge_approximation_and_moving_rational_poles.md",
-      "title": "第五十章　把极点搬到哪里，取决于紧集的外面怎样连通"
+      "title": "第五十章　Runge 逼近与规定极点"
     },
     {
       "id": "cauchy-transform-and-zero-area-rational-density",
       "file": "51_cauchy_transform_and_zero_area_rational_density.md",
-      "title": "第五十一章　没有面积的紧集上，为什么连共轭函数也能用有理式逼近"
+      "title": "第五十一章　Cauchy 变换和零面积紧集的有理稠密性"
     },
     {
       "id": "analytic-capacity-and-bounded-removability",
       "file": "52_analytic_capacity_and_bounded_removability.md",
-      "title": "第五十二章　从无穷远读一个系数，就能判断一整块奇点能否擦去"
+      "title": "第五十二章　解析容量、有界可去性与覆盖界"
     },
     {
       "id": "exact-analytic-capacity-on-a-line",
       "file": "53_exact_analytic_capacity_on_a_line.md",
-      "title": "第五十三章　在一条直线上，长度恰好是解析容量的四倍"
+      "title": "第五十三章　共线紧集解析容量的精确公式"
     },
     {
       "id": "entire-function-order-and-canonical-product-growth",
       "file": "54_entire_function_order_and_canonical_product_growth.md",
-      "title": "第五十四章　整函数长得有多快，零点还能排得有多密"
+      "title": "第五十四章　整函数的增长阶与正规乘积"
     },
     {
       "id": "hadamard-factorization-and-avoiding-zero-circles",
