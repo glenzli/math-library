@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter, defaultdict
+from functools import lru_cache
+import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -20,6 +22,23 @@ END = "<!-- progress:end -->"
 COMPLETE = {"proved", "mathlib"}
 KNOWN = COMPLETE | {"partial", "pending", "correction"}
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+
+# The numbered-object grammar is the same as books/generate_math_formalization_register.py.
+# Unnumbered prose and equations do not have a comparable complete inventory.
+OBJECT_KINDS = {
+    "定义": "definition", "命题": "proposition", "定理": "theorem", "引理": "lemma",
+    "推论": "corollary", "例题": "example", "例": "example", "反例": "counterexample",
+    "外部输入": "external-input", "基础输入": "external-input", "先修": "external-input",
+    "物理模型": "external-model", "公理": "principle", "原理": "principle",
+    "猜想": "conjecture", "开放问题": "open-question",
+}
+OBJECT_START = re.compile(
+    rf"^\s*\*\*({'|'.join(OBJECT_KINDS)})\s*(\d+(?:\.(?:\d+|[A-Za-z]))*(?:[a-z])?)(?=\s|[（(。．.:：*])"
+)
+OBJECT_BOUNDARY = re.compile(r"^\s*\*\*(?:证明|解答|解|外部输入|推导|证明状态)(?=[\s。．.:：（(*])")
+EXERCISE_START = re.compile(r'<div\s+data-mb-exercise="([^"]+)">')
+NON_PROOF = {"conjecture", "open-question", "external-model"}
+KIND_ALIASES = {"def": "definition", "prop": "proposition", "thm": "theorem", "cor": "corollary"}
 
 
 def git(*args: str) -> str:
@@ -110,6 +129,104 @@ def msc(snapshot: Snapshot):
     return len(primary), len(covered), len(covered | missing)
 
 
+def numbered_objects(raw: bytes):
+    """Find explicit numbered objects and exercise spans, using the register grammar."""
+    lines = raw.decode("utf-8").splitlines()
+    starts = []
+    inside_code = False
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            inside_code = not inside_code
+            continue
+        if inside_code:
+            continue
+        label = OBJECT_START.match(line)
+        exercise = EXERCISE_START.search(line)
+        if label:
+            starts.append((i, OBJECT_KINDS[label[1]], label[2]))
+        if exercise:
+            starts.append((i, "exercise", exercise[1]))
+    result = []
+    for i, (start, kind, identifier) in enumerate(starts):
+        stop = starts[i + 1][0] if i + 1 < len(starts) else len(lines)
+        if kind == "exercise":
+            stop = next((j + 1 for j in range(start + 1, len(lines))
+                         if lines[j].strip() == "</div>"), 0)
+            if not stop:
+                return []  # Cannot establish full chapter coverage from a malformed span.
+        else:
+            stop = next((j for j in range(start + 1, stop) if lines[j].startswith("## ")), stop)
+            stop = next((j for j in range(start + 1, stop) if OBJECT_BOUNDARY.match(lines[j])), stop)
+        if kind not in NON_PROOF:
+            result.append((start + 1, stop, kind, identifier))
+    return result
+
+
+def exact_excerpt(lines, location):
+    start, end = location["start_line"], location["end_line"]
+    if not 1 <= start <= end <= len(lines):
+        return False
+    excerpt = b"".join(lines[start - 1:end])
+    return (hashlib.sha256(excerpt).hexdigest() == location["sha256"] and
+            location["title"].encode("utf-8") in excerpt)
+
+
+def chapter_coverage(snapshot, chapters, evidence_by_path, status_by_source):
+    touched, full = Counter(), Counter()
+    # Only candidate chapters with indexed evidence need source reads: the
+    # remaining denominator chapters cannot satisfy either predicate.
+    group_by_file = {path: group for group, paths in chapters.items() for path in paths}
+
+    @lru_cache(maxsize=4)
+    def solution_lines(path):
+        return snapshot.read(path).splitlines(keepends=True) if path in snapshot.paths else ()
+
+    def exercise_answer(record, identifier):
+        source, solution = record["source"], record.get("solution")
+        if (not solution or solution.get("status") != "conclusions_matched" or
+                source.get("id") != identifier or solution.get("for") != identifier):
+            return False
+        lines = solution_lines(solution["path"])
+        return (exact_excerpt(lines, solution) and
+                f'data-mb-for="{identifier}"'.encode("utf-8") in
+                b"".join(lines[solution["start_line"]-1:solution["end_line"]]))
+
+    for path in sorted(evidence_by_path.keys() & group_by_file.keys()):
+        raw = snapshot.read(path)
+        lines = raw.splitlines(keepends=True)
+        file_hash = hashlib.sha256(raw).hexdigest()
+        valid = []
+        for record in evidence_by_path[path]:
+            source = record["source"]
+            if (status_by_source[path, source["sha256"]] <= COMPLETE and
+                    exact_excerpt(lines, source)):
+                valid.append(record)
+        if not valid:
+            continue
+        group = group_by_file[path]
+        touched[group] += 1
+        # Full here is deliberately an evidence-matched lower bound, not a claim
+        # that every statement in the unnumbered prose has been formalized.
+        by_start = defaultdict(list)
+        for record in valid:
+            if record["source"]["file_sha256"] == file_hash:
+                by_start[record["source"]["start_line"]].append(record)
+
+        def matches(item):
+            start, end, kind, identifier = item
+            return any(
+                KIND_ALIASES.get(record["kind"], record["kind"]) == kind and
+                record["source"]["end_line"] >= end and
+                (kind != "exercise" or exercise_answer(record, identifier))
+                for record in by_start[start]
+            )
+
+        objects = numbered_objects(raw)
+        if objects and all(matches(item) for item in objects):
+            full[group] += 1
+    return touched, full
+
+
 def collect(snapshot: Snapshot):
     zh, slugs = catalog(snapshot, "books/CATALOG.md")
     en, en_slugs = catalog(snapshot, "books/CATALOG.en.md")
@@ -130,6 +247,7 @@ def collect(snapshot: Snapshot):
 
     indexes = sorted(p for p in snapshot.paths if p.startswith("formalization/") and p.endswith(".jsonl"))
     records, status_by_source = 0, defaultdict(set)
+    evidence_by_path = defaultdict(list)
     for index in indexes:
         for record in snapshot.rows(index):
             source = record["source"]
@@ -149,6 +267,8 @@ def collect(snapshot: Snapshot):
             # Same text fingerprint in the same file counts once, even across
             # revisions. Conflicting states are kept apart from complete evidence.
             status_by_source[(path, digest)].add(status)
+            if status in COMPLETE:
+                evidence_by_path[path].append(record)
             records += 1
 
     categories = Counter()
@@ -162,12 +282,14 @@ def collect(snapshot: Snapshot):
         else:
             categories[next(iter(states))] += 1
 
+    touched, full = chapter_coverage(snapshot, chapters, evidence_by_path, status_by_source)
     register = sum(1 for _ in snapshot.rows("books/FORMALIZATION_REGISTER.jsonl"))
     lean_files = sum(p.startswith("formalization/") and p.endswith(".lean") for p in snapshot.paths)
     primary, covered, codes = msc(snapshot)
     return {
         "zh": zh, "en": en, "books": book_counts, "chapters": {k: len(v) for k, v in chapters.items()},
-        "complete": complete_by_group, "categories": categories, "records": records,
+        "complete": complete_by_group, "chapter_touched": touched, "chapter_full": full,
+        "categories": categories, "records": records,
         "spans": len(status_by_source), "indexes": len(indexes), "register": register,
         "lean_files": lean_files, "primary": primary, "covered": covered, "codes": codes,
         "revision": snapshot.revision, "date": snapshot.date, "en_catalog_count": len(en_slugs),
@@ -178,13 +300,19 @@ def dashboard_markup(data, language: str) -> str:
     books = sum(data["books"].values())
     chapters = sum(data["chapters"].values())
     complete = sum(data["complete"].values())
+    touched = sum(data["chapter_touched"].values())
+    full = sum(data["chapter_full"].values())
     if language == "zh":
         alt = (f"教材 {books:,} 册；正文 {chapters:,} 章；Lean 源文件 {data['lean_files']:,}；"
-               f"MSC 二级教学入口 {data['covered']}/{data['codes']}；完整形式化证据片段 {complete:,}。")
+               f"MSC 二级教学入口 {data['covered']}/{data['codes']}；完整形式化证据片段 {complete:,}；"
+               f"有完整证据章节 {touched:,}/{chapters:,}（{touched/chapters:.1%}）；"
+               f"编号对象全部匹配章节 {full:,}/{chapters:,}（{full/chapters:.1%}）。")
     else:
         alt = (f"{books:,} books; {chapters:,} chapters; {data['lean_files']:,} Lean source files; "
                f"{data['covered']}/{data['codes']} MSC secondary teaching entry points; "
-               f"{complete:,} source fragments with complete recorded evidence.")
+               f"{complete:,} source fragments with complete recorded evidence; "
+               f"{touched:,}/{chapters:,} chapters with evidence ({touched/chapters:.1%}); "
+               f"{full:,}/{chapters:,} chapters with all numbered objects matched ({full/chapters:.1%}).")
     return ("<picture>\n"
             f'  <source media="(prefers-color-scheme: dark)" srcset="assets/progress/{language}-dark.svg">\n'
             f'  <img alt={quoteattr(alt)} src="assets/progress/{language}-light.svg">\n'
@@ -205,7 +333,7 @@ def dashboard_svg(data, language: str, dark: bool) -> str:
     c = data["categories"]
     zh = language == "zh"
     title = "Math Library 进度" if zh else "Math Library progress"
-    elements = [f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258" role="img">',
+    elements = [f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="386" viewBox="0 0 920 386" role="img">',
                 f'<title>{escape(title)} ({theme})</title>',
                 '<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">']
 
@@ -260,12 +388,35 @@ def dashboard_svg(data, language: str, dark: bool) -> str:
     txt(723, 223, f"Mathlib 复用  {c['mathlib']:,}" if zh else f"Mathlib reuse  {c['mathlib']:,}", 14, colors["text"])
     txt(485, 244, "色带为完整证据的构成，不是全库完成率" if zh else "Composition of recorded evidence, not overall completion", 12, colors["muted"])
 
+    chapter_total = sum(data["chapters"].values())
+    chapter_metrics = [
+        ("有完整形式化证据的章节" if zh else "Chapters with recorded evidence",
+         sum(data["chapter_touched"].values()), colors["blue"],
+         "至少一处当前原文片段匹配" if zh else "At least one current source fragment matched"),
+        ("编号对象全部匹配的章节" if zh else "All numbered objects matched",
+         sum(data["chapter_full"].values()), colors["teal"],
+         "按编号对象口径，不含未编号叙述" if zh else "Numbered objects only; unnumbered prose excluded"),
+    ]
+    for i, (label, value, accent, subtitle) in enumerate(chapter_metrics):
+        x = i * 465
+        card(x, 266, 455, 120)
+        txt(x + 20, 293, label, 16, colors["muted"], 600)
+        txt(x + 20, 330, f"{value:,}/{chapter_total:,}", 30, colors["text"], 650)
+        ratio = value / chapter_total
+        txt(x + 435, 328, f"{ratio:.1%}", 19, accent, 600, "end")
+        rect(x + 20, 343, 415, 9, colors["track"], 5)
+        rect(x + 20, 343, round(415 * ratio, 2), 9, accent, 5)
+        txt(x + 20, 374, subtitle, 13, colors["muted"])
+
     return "\n".join(elements + ["</g>", "</svg>", ""])
 
 
 def render(data, language: str) -> str:
     groups = data[language]
     c = data["categories"]
+    chapters = sum(data["chapters"].values())
+    touched = sum(data["chapter_touched"].values())
+    full = sum(data["chapter_full"].values())
     parts = [START]
     revision = data["revision"]
     link = f"https://github.com/glenzli/math-library/commit/{revision}"
@@ -279,15 +430,17 @@ def render(data, language: str) -> str:
             f"- 形式化：{data['records']:,} 条来源索引记录，按原文路径与片段哈希去重后 {data['spans']:,} 个片段。"
             f" 完整证据中本库证明 {c['proved']:,}、Mathlib 精确复用 {c['mathlib']:,}；"
             f"部分/待处理 {c['partial']+c['pending']:,}、待核定修正 {c['correction']:,}、混合状态 {c['mixed']:,} 未计入完整。",
+            f"- 章节覆盖：{touched:,}/{chapters:,} 章（{touched/chapters:.1%}）有至少一处完整证据与当前原文片段匹配；"
+            f"{full:,}/{chapters:,} 章（{full/chapters:.1%}）全部可识别编号对象与题解均有完整证据，为保守的编号对象覆盖口径，不代表未编号叙述已完成。",
             f"- 教材对象登记目前 {data['register']:,} 条；登记与形式化来源索引范围不同且仍在扩充，不以其作为全库形式化百分比的分母。",
             "",
             "### 按学科看进度",
             "",
-            "| 学科（点击进入书目） | 册 | 章 | 完整证据片段 |",
-            "| --- | ---: | ---: | ---: |",
+            "| 学科（点击进入书目） | 册 | 章 | 有证据章 | 编号全匹配章 | 完整证据片段 |",
+            "| --- | ---: | ---: | ---: | ---: | ---: |",
         ]
         catalog_name = "CATALOG.md"
-        note = "章数：书目对应 book.json 中存在的非零编号正文；含子卷，不重复计算翻译。完整证据：来源索引已登记 proved/mathlib、声明与标准公理元数据齐全且同一片段无其他未完成状态；按文件路径和原文 SHA-256 去重。统计脚本只读 Git 快照，不重新审查数学或执行 Lean，故不代表全部人类数学的完成率。"
+        note = "章数：书目对应 book.json 中存在的非零编号正文；含子卷，不重复计算翻译。完整证据：来源索引已登记 proved/mathlib、声明与标准公理元数据齐全且同一片段无其他未完成状态；按文件路径和原文 SHA-256 去重。有证据章要求当前原文区间 SHA-256 匹配。编号全匹配章要求当前整章文件哈希一致，按教材登记器现有编号规则识别的全部非开放证明对象均有对应完整证据，习题配答须结论已核对且当前原文区间匹配；不包含未编号叙述，不将未识别对象或开放问题算作已证。统计脚本只读 Git 快照，不重新审查数学或执行 Lean。"
     else:
         parts += [
             f"Data snapshot: [{revision[:8]}]({link}) · {data['date'][:10]} (committed data, not live working files)",
@@ -298,17 +451,19 @@ def render(data, language: str) -> str:
             f"- Formalization: {data['records']:,} source-index rows, {data['spans']:,} distinct path/hash fragments. "
             f"Complete evidence: {c['proved']:,} library proofs and {c['mathlib']:,} exact Mathlib reuses. "
             f"Partial/pending {c['partial']+c['pending']:,}, corrections {c['correction']:,}, and mixed status {c['mixed']:,} are excluded.",
+            f"- Chapters: {touched:,}/{chapters:,} ({touched/chapters:.1%}) have at least one complete evidence fragment matching current source; "
+            f"{full:,}/{chapters:,} ({full/chapters:.1%}) have all identifiable numbered objects and paired solutions matched, a conservative numbered-object metric, not a claim about every unnumbered statement.",
             f"- The textbook register contains {data['register']:,} entries. It covers a different, still-growing inventory, not a denominator for total formalization.",
             "",
             "### Progress by subject",
             "",
-            "| Subject (catalog link) | Books | Chapters | Complete evidence fragments |",
-            "| --- | ---: | ---: | ---: |",
+            "| Subject (catalog link) | Books | Chapters | With evidence | All numbered objects matched | Complete evidence fragments |",
+            "| --- | ---: | ---: | ---: | ---: | ---: |",
         ]
         catalog_name = "CATALOG.en.md"
-        note = "Chapters are existing nonzero-numbered Markdown files registered in the canonical Chinese catalog's book.json manifests, including subvolumes but not duplicate translations. Complete evidence means a source-index entry marked proved/mathlib with declaration and standard-axiom metadata, and no competing incomplete status for the same path/SHA-256. This is a committed-metadata count only: the script neither re-audits mathematics nor runs Lean, and cannot measure the fraction of all human mathematics completed."
+        note = "Chapters are existing nonzero-numbered Markdown files registered in the canonical Chinese catalog's book.json manifests, including subvolumes but not duplicate translations. Complete evidence means a source-index entry marked proved/mathlib with declaration and standard-axiom metadata, and no competing incomplete status for the same path/SHA-256. Chapter coverage requires a matching current source-span SHA-256. All-numbered-object coverage requires a matching current whole-chapter hash and complete evidence for every identifiable non-open numbered object under the existing register grammar, with matched and source-bound exercise solutions. It excludes unnumbered prose and does not claim open questions are proved. The script neither re-audits mathematics nor runs Lean."
     for group, label in groups.items():
-        parts.append(f"| [{label}](books/{catalog_name}#{group}) | {data['books'][group]:,} | {data['chapters'].get(group, 0):,} | {data['complete'][group]:,} |")
+        parts.append(f"| [{label}](books/{catalog_name}#{group}) | {data['books'][group]:,} | {data['chapters'].get(group, 0):,} | {data['chapter_touched'][group]:,} | {data['chapter_full'][group]:,} | {data['complete'][group]:,} |")
     parts += ["", f"> {note}", END]
     return "\n".join(parts)
 
