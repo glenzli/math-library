@@ -1,10 +1,10 @@
 # 第一百三十章 有限维自由空间的度量逼近与 Banach 空间 BAP 等价
 
-上一章通过有限网和局部权重证明紧倍增度量的自由空间具有一个依赖倍增常数的有界逼近性质。然而，若要研究一般 Banach 空间与其自由空间的逼近性质之间的关系，仅有依赖有限维几何的常数并不够：当有限秩近似的维数增大时，该常数可能随之发散。本章用对数截断、平滑卷积和有限维值域近似，证明任意有限维实 Banach 空间的自由空间具有范数一的度量逼近性质，再利用第126章的重心提升证明可分 Banach 空间和自由空间具有等价的有界逼近性质。
+上一章通过有限网和局部权重证明紧倍增度量的自由空间具有依赖于倍增常数的有界逼近性质。然而，要研究 Banach 空间与其自由空间的逼近性质的关系，还需与维数无关的逼近常数：当有限秩近似的维数增大时，依赖维数的常数可能无界。本章用对数截断、平滑卷积和有限维值域近似，证明任意有限维实 Banach 空间的自由空间具有范数一的度量逼近性质，并利用第126章的重心提升证明可分 Banach 空间和自由空间具有等价的有界逼近性质。
 
 ## 130.1 对数截断与近单位 Lipschitz 常数
 
-设 $E$ 为有限维实 Banach 空间，$x\mapsto\delta_x\in\mathcal F(E)$ 为基点零的标准等距嵌入。我们首先证明对给定半径 $R>0$，可以在 $\|x\|\le R$ 保持原嵌入，同时将其截断成紧支撑 Lipschitz 映射而仅付出任意小的常数损失。
+设 $E$ 为有限维实 Banach 空间，$x\mapsto\delta_x\in\mathcal F(E)$ 为基点零的标准等距嵌入。首先证明，对给定半径 $R>0$，可在 $\|x\|\le R$ 上保持原嵌入，并构造具有紧支撑、Lipschitz 常数任意接近一的映射。
 
 给定 $\epsilon>0$，令径向权重 $\chi:[0,\infty)\to[0,1]$ 为
 
@@ -23,13 +23,13 @@ $$
 |\chi(r)-\chi(s)|\le\epsilon\log(s/r).
 $$
 
-事实上 $u\mapsto\chi(Re^u)$ 是将仿射函数限制在区间 $[0,1]$ 的截断函数，Lipschitz 常数至多 $\epsilon$；非增性显然。定义
+由于 $u\mapsto\chi(Re^u)$ 是将仿射函数的值截断于区间 $[0,1]$ 所得函数，故 Lipschitz 常数不超过 $\epsilon$；并且非增。定义
 
 $$
 h(x)=\chi(\|x\|)\delta_x.
 $$
 
-在球 $\|x\|\le R$ 上等于 $\delta_x$，且支撑包含于 $\|x\|\le Re^{1/\epsilon}$，这个球因有限维而紧。若 $\|x\|=r\le s=\|y\|$ 且 $r>0$，将差分解为
+在球 $\|x\|\le R$ 上等于 $\delta_x$，且支撑包含于 $\|x\|\le Re^{1/\epsilon}$，该闭球由有限维性知为紧集。若 $\|x\|=r\le s=\|y\|$ 且 $r>0$，差可分解为
 
 $$
 h(x)-h(y)=\chi(s)(\delta_x-\delta_y)+(\chi(r)-\chi(s))\delta_x.
@@ -44,34 +44,34 @@ $$
 \le(1+\epsilon)\|x-y\|,
 $$
 
-其中 $\log u\le u-1$。若 $r=0$，$h(x)=0$，直接由 $\|h(y)\|\le\|y\|$ 得同样估计。交换两点即可处理所有情形。
+其中 $\log u\le u-1$。若 $r=0$，$h(x)=0$，由 $\|h(y)\|\le\|y\|$ 得同一估计。交换两点即得其余情形。
 
-因此任意半径上的原嵌入可延伸成紧支撑且 Lipschitz 常数不超过 $1+\epsilon$ 的映射。这里使用对数跨度，是因为普通线性截断在大半径区域中乘以 $\|\delta_x\|$ 后，不容易保证常数损失任意小。
+因此任意半径上的原嵌入的限制可延拓为紧支撑且 Lipschitz 常数不超过 $1+\epsilon$ 的映射。采用对数截断可控制权重变化与 $\|\delta_x\|$ 的乘积，从而使 Lipschitz 常数任意接近一。
 
 ## 130.2 有限维上的 Bochner 平滑与有限维像逼近
 
-选择 $E$ 上的线性坐标及 Lebesgue 测度，令 $\rho$ 为非负光滑紧支撑函数，积分为1，支撑包含于 $\|u\|\le\delta$。定义
+选择 $E$ 上的一组线性坐标并赋予相应的 Lebesgue 测度，取 $\rho$ 为非负光滑紧支撑函数，积分为1，支撑包含于 $\|u\|\le\delta$。定义
 
 $$
 H(x)=\int_E h(x-u)\rho(u)\,du.
 $$
 
-由于 $h$ 连续紧支撑，积分是 Bochner 积分。由其 Lipschitz 估计，
+由于 $h$ 连续紧支撑，Bochner 积分存在。由原映射的 Lipschitz 估计，
 
 $$
 \|H-h\|_\infty\le(1+\epsilon)\delta,\qquad
 \operatorname{Lip}(H)\le1+\epsilon.
 $$
 
-但是 $H$ 未必已经取值于有限维空间。为了解决这一点，由 $h$ 紧支撑、连续，像为紧子集（加上域外的零值），因此对任意 $\eta>0$ 存在一个有限值 Borel 映射 $h_\eta:E\to\mathcal F(E)$，满足
+所得 $H$ 的值域未必张成有限维子空间。为进一步构造有限维值域的映射，由 $h$ 紧支撑、连续，其像为紧集（加上域外的零值），故对任意 $\eta>0$ 存在一个有限值 Borel 映射 $h_\eta:E\to\mathcal F(E)$，满足
 
 $$
 \|h_\eta-h\|_\infty\le\eta.
 $$
 
-具体可在 $h$ 的紧像中取有限 $\eta$-网，按最近候选的顺序进行 Borel 分区，并令支撑之外取零。于是 $h_\eta$ 有限值且紧支撑，取值张成一个有限维子空间。
+为此，在 $h$ 的紧像中取有限 $\eta$-网，按有限网点的顺序进行 Borel 分区，并令支撑之外取零。从而 $h_\eta$ 有限值且紧支撑，取值张成一个有限维子空间。
 
-令 $H_\eta=h_\eta*\rho$，则 $H_\eta$ 的值也都在这个有限维子空间内，且 $\|H_\eta-H\|_\infty\le\eta$。更重要的是平滑使两者的 Lipschitz 常数误差也受控制。换一种卷积表示，令 $b=h_\eta-h$，
+令 $H_\eta=h_\eta*\rho$，则 $H_\eta$ 的值均属于该有限维子空间，且 $\|H_\eta-H\|_\infty\le\eta$。平滑后两映射之差也满足相应的 Lipschitz 估计。将卷积改写为另一等价形式，令 $b=h_\eta-h$，
 
 $$
 H_\eta(x)-H(x)=\int_E b(v)\rho(x-v)\,dv.
@@ -87,13 +87,13 @@ $$
 \end{aligned}
 $$
 
-最后一步沿连接 $x-v$ 与 $y-v$ 的直线使用基本积分公式，再对 $v$ 积分并平移变量。导函数紧支撑，故 $C_\rho=\int\|D\rho(w)\|_{E^*}dw<\infty$。这个常数可依赖 $\delta$ 及 $E$ 的维数，但在固定平滑核下是有限的，而 $\eta$ 可以任意缩小。因此
+最后一步对连接 $x-v$ 与 $y-v$ 的直线应用微积分基本定理，继而对 $v$ 积分并平移变量。导函数具有紧支撑，故 $C_\rho=\int\|D\rho(w)\|_{E^*}dw<\infty$。该常数可以依赖于 $\delta$ 及 $E$ 的维数，固定平滑核后常数有限，并且 $\eta$ 可以任意缩小。因此
 
 $$
 \operatorname{Lip}(H_\eta)\le1+\epsilon+\eta C_\rho.
 $$
 
-这条 Lipschitz 误差估计是有限值粗略近似再平滑的核心；直接用不连续的有限值函数 $h_\eta$ 进行自由空间线性化一般不合法。
+上述估计说明有限值近似经卷积后可得到接近原映射的 Lipschitz 增量界；而直接对不连续的有限值函数 $h_\eta$ 应用自由空间线性化一般不满足定理的假设。
 
 ## 130.3 有限维空间的自由空间具有 MAP
 
@@ -105,7 +105,7 @@ $$
 \|u(x)-\delta_x\|\le2\big((1+\epsilon)\delta+\eta\big)\qquad(x\in F).
 $$
 
-将 $u$ 再除以 $1+2\epsilon$ 得 $\widetilde u$，使 Lipschitz 常数不超过一。对 $\|x\|\le R$，
+将 $u$ 除以 $1+2\epsilon$ 定义 $\widetilde u$，其 Lipschitz 常数不超过一。对 $\|x\|\le R$，
 
 $$
 \|\widetilde u(x)-\delta_x\|
@@ -113,7 +113,7 @@ $$
 \le2(1+\epsilon)\delta+2\eta+2\epsilon R.
 $$
 
-给定任意精度，先取 $\epsilon$ 小以控制最后一项，再选 $\delta$ 小（固定 $\rho$ 后 $C_\rho$ 有限），最后选 $\eta$ 同时控制 $\eta C_\rho$ 与误差。由第129.2节判据，得到具有范数不超过一的有限秩算子，任意精度逼近任意有限点评价集合，进而得到整个自由空间的 MAP。证毕。
+对任意给定的逼近精度，先选取 $\epsilon$ 充分小以控制最后一项，再选取 $\delta$ 充分小（固定 $\rho$ 后 $C_\rho$ 有限），最后选取 $\eta$ 充分小以同时控制 $\eta C_\rho$ 与误差。由第129.2节判据，可用范数不超过一的有限秩算子以任意精度逼近任意有限点评价集合，故整个自由空间具有 MAP。证毕。
 
 如果 $E=\{0\}$，自由空间为零，结论显然。在正维情形中构造的关键是最终的逼近常数恰为一，而不是某个随维数增长的常数；这将使不同维数的自由空间近似可以统一组合。
 
@@ -121,20 +121,20 @@ $$
 
 **定理。** 若实 Banach 空间 $X$ 具有 $\Lambda$-BAP，则 $\mathcal F(X)$ 也具有 $\Lambda$-BAP（这里不要求 $X$ 可分）。
 
-**证明。** 给定有限点集合 $F\subset X$，选择有限秩线性算子 $T:X\to X$，$\|T\|\le\Lambda$，使 $\|Tx-x\|$ 在 $F$ 上足够小。令 $E=T(X)$，这是有限维 Banach 子空间；将 $T$ 视为保零的 Lipschitz 映射 $X\to E$，第126章泛性质作用于 $x\mapsto\delta_{Tx}$，给线性算子
+**证明。** 给定有限点集合 $F\subset X$，选取有限秩线性算子 $T:X\to X$，$\|T\|\le\Lambda$，使 $\|Tx-x\|$ 在 $F$ 上充分小。令 $E=T(X)$，这是有限维 Banach 子空间；将 $T$ 视为保零的 Lipschitz 映射 $X\to E$，将第126章泛性质应用于 $x\mapsto\delta_{Tx}$，得到有界线性算子
 
 $$
 \widehat T:\mathcal F(X)\to\mathcal F(E),\qquad
 \widehat T\delta_x=\delta_{Tx},\quad\|\widehat T\|\le\Lambda.
 $$
 
-由上一节，$\mathcal F(E)$ 有 MAP，所以对有限点集合 $\{\delta_{Tx}:x\in F\}$，取范数不超过1的有限秩算子 $S_E$，使它逼近这些点评价。记 $J:\mathcal F(E)\to\mathcal F(X)$ 为第127章的等距嵌入。则
+由上一节，$\mathcal F(E)$ 有 MAP，故对有限点集合 $\{\delta_{Tx}:x\in F\}$，取范数不超过1的有限秩算子 $S_E$，以任意精度逼近这些点评价泛函。记 $J:\mathcal F(E)\to\mathcal F(X)$ 为第127章的等距嵌入。则
 
 $$
 S=J S_E\widehat T
 $$
 
-有限秩、范数不超过 $\Lambda$。对 $x\in F$，
+为有限秩算子，且范数不超过 $\Lambda$。对 $x\in F$，
 
 $$
 \|S\delta_x-\delta_x\|\le
@@ -143,21 +143,21 @@ $$
 \le\eta+\|Tx-x\|.
 $$
 
-两个误差均可任意小，而范数界保持不变。应用第129.2节或其有限点评价的线性版本，得到 $\mathcal F(X)$ 的 $\Lambda$-BAP。证毕。
+两项误差均可任意减小，且所取算子的范数界不变。应用第129.2节的度量判据，得到 $\mathcal F(X)$ 的 $\Lambda$-BAP。证毕。
 
-注意 $\widehat T$ 自身通常不是有限秩：即使 $T$ 只有有限维像 $E$，其自由空间 $\mathcal F(E)$ 仍可能无限维（例如 $\mathcal F(\mathbb R)\cong L^1(\mathbb R)$）。必须再通过 $S_E$ 的有限秩逼近，这正是本章证明有限维自由空间 MAP 的必要性。
+应注意 $\widehat T$ 自身未必为有限秩：即使 $T$ 只有有限维像 $E$，其自由空间 $\mathcal F(E)$ 仍可能无限维（例如 $\mathcal F(\mathbb R)\cong L^1(\mathbb R)$）。为得到有限秩逼近，尚需引入 $S_E$ 的有限秩逼近，因此有限维 Banach 空间自由空间的 MAP 是上述证明的关键。
 
 ## 130.5 可分 Banach 空间的等价结论
 
 第126章的重心提升定理说明，若非零实 Banach 空间 $X$ 可分，则存在范数一重心满射 $\beta_X:\mathcal F(X)\to X$ 及范数一线性等距截面 $J_X:X\to\mathcal F(X)$，满足 $\beta_XJ_X=I_X$。
 
-因此若 $\mathcal F(X)$ 具有 $\Lambda$-BAP，对 $X$ 中任意有限点集先用 $J_X$ 嵌入，然后取自由空间里范数不超过 $\Lambda$ 的有限秩近似算子 $S$，再组合
+因此若 $\mathcal F(X)$ 具有 $\Lambda$-BAP，对 $X$ 中任意有限集合，先用 $J_X$ 嵌入，再取自由空间上范数不超过 $\Lambda$ 的有限秩近似算子 $S$，并构造复合算子
 
 $$
 T=\beta_X S J_X:X\to X.
 $$
 
-它是有限秩、范数不超过 $\Lambda$，且在原有限集合上逼近任意精度。结合上一节得到
+该算子为有限秩，且范数不超过 $\Lambda$，并在原有限集合上可实现任意精度的逼近。结合上一节得到
 
 **定理（可分情形的等价性）。** 对任意可分实 Banach 空间 $X$、任意 $\Lambda\ge1$，
 
@@ -167,7 +167,7 @@ X\text{ 有 }\Lambda\text{-BAP}
 \mathcal F(X)\text{ 有 }\Lambda\text{-BAP}.
 $$
 
-尤其度量逼近性质也在可分情形完全等价。对非可分 $X$，本章已独立证明从 $X$ 到 $\mathcal F(X)$ 的方向；反方向依赖之前的可分重心提升，不能由该证明直接推广。
+特别地，度量逼近性质在可分情形亦等价。对非可分 $X$，本章已证明从 $X$ 到 $\mathcal F(X)$ 的方向；反方向依赖第126章的可分重心提升定理，该证明不能直接推广至非可分情形。
 
 ## 习题
 
@@ -178,7 +178,7 @@ $$
 </div>
 <div data-mb-exercise="ch130-ex02">
 
-证明 Bochner 平滑保持原 Lipschitz 常数及统一误差界。再严谨推导有限值近似经过平滑后的 Lipschitz 误差 $\eta C_\rho$。
+证明 Bochner 平滑保持原 Lipschitz 常数及统一误差界。并推导有限值近似经过平滑后的 Lipschitz 误差 $\eta C_\rho$。
 
 </div>
 <div data-mb-exercise="ch130-ex03">
@@ -188,7 +188,7 @@ $$
 </div>
 <div data-mb-exercise="ch130-ex04">
 
-证明一般 $X$ 的 $\Lambda$-BAP 推出其自由空间的同常数 BAP。解释为什么不能直接把有限秩线性 $T$ 的自由空间线性化当成有限秩算子。
+证明一般 $X$ 的 $\Lambda$-BAP 推出其自由空间的同常数 BAP。说明为何不能一般地将有限秩线性 $T$ 的自由空间线性化视为有限秩算子。
 
 </div>
 <div data-mb-exercise="ch130-ex05">
