@@ -10365,7 +10365,7 @@ $$
 |G_n(q_n)-G(q_n)|\le(Cq_n\|t\|+\log4)/n=o(1).
 $$
 
-第179章给 $G(q_n)\to\iota$ 因 $q_n\to\infty$。于是 $G_n(q_n)\to\iota$，即 $L_n(q_nt)=q_n\beta-\iota+o(1)$。同样 $q_n/2\to\infty$ 且 $(q_n/2)/n\to0$，也有 $G_n(q_n/2)\to\iota$。条件 $q_n/n\to0$ 保障有限长度误差为 $o(1)$；若参数按 $n$ 量级增长，现有估计只给常数级误差，不能凭它得到同一精确常数项。这里不是将两个固定参数的极限形式上交换。
+由第179章的渐近式知 $G(q_n)\to\iota$，因为 $q_n\to\infty$。因此 $G_n(q_n)\to\iota$，即 $L_n(q_nt)=q_n\beta-\iota+o(1)$。同理，因 $q_n/2\to\infty$ 且 $(q_n/2)/n\to0$，有 $G_n(q_n/2)\to\iota$。条件 $q_n/n\to0$ 使有限长度误差为 $o(1)$；若参数按 $n$ 的量级增长，则现有估计只能保证常数阶误差，不能由此推出相同的精确常数项。
 
 </div>
 
@@ -10377,7 +10377,7 @@ $$
 \frac{q_n}{2}(\beta-t^Tm_n)\le G_n(q_n)-G_n(q_n/2)\to0 .
 $$
 
-周期情形 $A_n(p)$ 恰为 $p$ 对应不变周期经验概率的平均，因此其方向分量至多 $\beta$，方向缺陷非负。对于原测度，由格网耦合可为几乎处处的点配一个周期点，使平均距离至多 $C_2/n$，因此 $t^TA_n\le\beta+C_2\|t\|/n$。这给在任意倾斜下仍有 $\beta-t^Tm_n\ge-C_2\|t\|/n$；乘以 $q_n$ 后下界趋0。合上界即所求。非周期轨道的有限时间经验概率并非严格不变，故不能直接要求其平均落在旋转向量集内，原有限轨道方向缺陷的下界才会出现负误差。
+在周期情形中，$A_n(p)$ 等于点 $p$ 所对应的不变周期经验概率的观测平均，故其方向分量不超过 $\beta$，方向缺陷非负。对于原测度，格网耦合保证对几乎处处的点可配以一个周期点，使两者平均距离不超过 $C_2/n$，因而 $t^TA_n\le\beta+C_2\|t\|/n$。任意指数倾斜后仍有 $\beta-t^Tm_n\ge-C_2\|t\|/n$；乘以 $q_n$ 后，下界趋于零。结合上界即得结论。非周期轨道的有限经验概率并非严格不变，故其平均不必属于旋转向量集，方向缺陷因此可能取小的负值。
 
 </div>
 
@@ -10391,7 +10391,7 @@ $$
 \liminf_j J(Q_j)\ge \liminf_j I(a_j)\ge I(a)\ge\inf_{F\cap\mathcal F_t}I.
 $$
 
-若面交集为空，则有限极限不可能（否则得到上述聚点），所以极限为 $+\infty$。若交集非空，速率在旋转集有限，结合下界、上界得到精确极限。这也涵盖 $F\cap\mathcal R_f$ 为空时每个下确界都为 $+\infty$。
+若面交集为空，则上述有限极限的假设导出矛盾，故极限为 $+\infty$。若交集非空，速率在旋转集上有限，结合上、下界即得精确极限。该证明也涵盖 $F\cap\mathcal R_f$ 为空时各下确界均为 $+\infty$ 的情形。
 
 </div>
 
@@ -10411,7 +10411,7 @@ $$
 \limsup_n n^{-1}\log\zeta_{n,q_nt}(A_n\in F)\le\iota-J(Q).
 $$
 
-让 $Q\to\infty$ 用第三题结论，得到 $\iota-\inf_{F\cap\mathcal F_t}I$。令 $F=\{a:\operatorname{dist}(a,\mathcal M_t)\ge\epsilon\}$，这是与最小速率集不交的闭集。如果面上的交集非空，紧性和下半连续性使最小值存在且严格大于 $\iota$（否则极小点在 $\mathcal M_t$ 中）；若为空，右侧为负无穷。故任意 $\epsilon>0$ 都有严格负的上指数，意味着存在 $c_\epsilon>0$ 使足够大 $n$ 时偏离事件概率至多 $e^{-c_\epsilon n}$。这里没有给一般开集的下界。
+令 $Q\to\infty$，由第三题结论得到上界 $\iota-\inf_{F\cap\mathcal F_t}I$。取 $F=\{a:\operatorname{dist}(a,\mathcal M_t)\ge\epsilon\}$，这是与最小速率点集不相交的闭集。若其与暴露面的交集非空，紧性与下半连续性保证最小值存在且严格大于 $\iota$（否则相应极小点属于 $\mathcal M_t$）；若交集为空，则右端为负无穷。因此任意 $\epsilon>0$ 均对应严格负的上指数，即存在 $c_\epsilon>0$，使充分大的 $n$ 下偏离事件的概率不超过 $e^{-c_\epsilon n}$。此结论不包含一般开集的下界。
 
 </div>
 
@@ -10419,6 +10419,6 @@ $$
 
 最优集合 $\mathcal M_t$ 非空紧凸，因为是凸下半连续 $I$ 在紧凸暴露面 $\mathcal F_t$ 上的极小点集。距离函数是凸的：若 $u,v$ 最近点分别为 $p_u,p_v$，则 $(1-s)p_u+sp_v\in\mathcal M_t$，故 $\operatorname{dist}((1-s)u+sv,\mathcal M_t)\le(1-s)\operatorname{dist}(u,\mathcal M_t)+s\operatorname{dist}(v,\mathcal M_t)$。Jensen 不等式给 $\operatorname{dist}(m_n,\mathcal M_t)\le\mathbb E_{n,q_nt}\operatorname{dist}(A_n,\mathcal M_t)$。设 $M=\sup\|f\|$，该距离至多 $2M$；将期望分为距离不超过 $\epsilon$ 及超过 $\epsilon$ 事件，得到上界 $\epsilon+2M\zeta_{n,q_nt}(\operatorname{dist}(A_n,\mathcal M_t)>\epsilon)$。上一题使第二项趋0，令 $\epsilon\downarrow0$ 即得距离趋零。
 
-轨道经验概率的积分差 $\ell_n(g\circ T)-\ell_n(g)=(g(T^nx)-g(x))/n$，取平均得 $\overline\nu_n$ 的不变性误差至多 $2\|g\|_\infty/n$。任意弱聚点 $\overline\nu$ 对连续 $g$ 取极限（$g\circ T$ 仍连续），即 $T_*\overline\nu=\overline\nu$。又 $\overline\nu_n(f)=m_n$；因 $f$ 连续且 $\mathcal M_t$ 闭、均值到此集合距离趋零，$\overline\nu(f)\in\mathcal M_t$。若方向平均最大化的不变概率唯一，则所有弱聚点必为它；紧概率空间中的聚点唯一性推出整族弱收敛。若仅 $\mathcal M_t$ 为单点，确能确定极限旋转向量，却不必唯一确定产生该向量的概率。
+经验概率的积分差为 $\ell_n(g\circ T)-\ell_n(g)=(g(T^nx)-g(x))/n$。取平均后，$\overline\nu_n$ 的不变性误差至多 $2\|g\|_\infty/n$。对任意弱聚点 $\overline\nu$ 及连续测试函数 $g$，取极限（$g\circ T$ 连续）得 $T_*\overline\nu=\overline\nu$。又 $\overline\nu_n(f)=m_n$；由于 $f$ 连续、$\mathcal M_t$ 闭，且均值到此集合的距离趋零，知 $\overline\nu(f)\in\mathcal M_t$。若方向平均最大化的不变概率唯一，则所有弱聚点皆为该概率，故全序列弱收敛。若仅 $\mathcal M_t$ 为单点，则只能确定极限旋转向量，不一定能唯一确定相应的不变概率。
 
 </div>
