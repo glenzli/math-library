@@ -73,6 +73,8 @@ $$
 
 由于 $\Lambda$ 采用归一化逆像平均，估计中的 $D^{-n}$ 单索引权重给出常数项 $\log D$。上述证明利用所有计重逆像上的指数权和，不要求单条正向轨道具有正的初始测度。
 
+这里压力估计中的最大值 $M_n(t)$ 可取到，因为 $S_n f$ 连续而空间紧致。次可加极限的证明中，经验概率的积分恰为 $M_n(t)/n$；沿任一弱收敛子列，该积分连续地传至极限，因此支撑函数恒等式成立而无需选择遍历概率。
+
 ## 178.3 有限速率域就是旋转向量集
 
 设 $I(a)=\sup_t(\langle t,a\rangle-\Lambda(t))$ 为第177章的速率函数。若 $a\in\mathcal R_f$，则 $\langle t,a\rangle\le\beta(t)$，并由第2节下界
@@ -122,6 +124,15 @@ $$
 
 若 $T^n p=p$，则其经验概率为不变概率（即使最小周期更短），故 $A_n(p)\in\mathcal R_f$。由此，每个有限轨道平均到旋转集的距离不超过 $C_1/n$，得到定量的轨道逼近结论。
 
+若保留尚未放宽的初始提升差，则令 $s=|c|$，由几何级数公式还可得较强的估计
+
+$$
+\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\frac{\sum_{j=0}^{n-1}s^j}{|c^n-1|}
+\le \frac{L_f r_\Lambda}{s-1}.
+$$
+
+所以闭合常数可取 $L_f r_\Lambda\rho/(1-\rho)$；此前记号 $C_1$ 的较宽界在后续使用时仍然有效。
+
 ## 178.5 周期旋转向量的凸逼近与实际稠密性
 
 记 $\mathcal R_n^{\rm per}=\{A_n(p): T^np=p\}$，它是有限非空集；有限性由映射度数大于1、固定迭代非恒等得出，也可由两套环面周期格网直接看出。其凸包包含在 $\mathcal R_f$。对每个 $a=\nu(f)\in\mathcal R_f$，有 $a=\int A_n d\nu$，故对任意单位方向 $t$，$\langle t,a\rangle\le\max_x\langle t,A_n(x)\rangle$。第4节的闭合界进一步给 $\max_x\langle t,A_n(x)\rangle\le\max_{b\in\mathcal R_n^{\rm per}}\langle t,b\rangle+C_1/n$。利用前面相同的最近点分离论证，可知 $a$ 到 $\operatorname{conv}\mathcal R_n^{\rm per}$ 的距离至多 $C_1/n$。所以两者 Hausdorff 距离有
@@ -131,6 +142,8 @@ d_H(\operatorname{conv}\mathcal R_n^{\rm per},\mathcal R_f)\le C_1/n .
 $$
 
 此外，不取凸包的周期旋转向量并集仍稠密于 $\mathcal R_f$。任取 $a\in\mathcal R_f$ 和 $\delta>0$，由第3节 $I(a)<\infty$，第177章的开集大偏差下界保证充分大的 $n$ 下，原平衡概率中的事件 $\|A_n-a\|<\delta/2$ 具有正概率（归一化对数下极限有限）。因此可选 $x_n$ 属于该事件。由第4节闭合，存在 $T^np_n=p_n$，且有 $\|A_n(p_n)-a\|<\delta/2+C_1/n<\delta$，其中最后一步在充分大 $n$ 时成立。故 $\bigcup_n\mathcal R_n^{\rm per}$ 稠密；更进一步，对每个固定旋转向量 $a$，所有充分大的轨道长度均可选相应周期点逼近。该实际周期逼近为定性结论；$C_1/n$ 是轨道闭合误差及凸包逼近界，并未给出不取凸包的 $\mathcal R_n^{\rm per}$ 对每个旋转向量的统一误差率。
+
+由旋转集的紧致性，实际周期旋转向量集本身还具有不带明确速率的 Hausdorff 收敛：给定 $\delta>0$，在旋转集内选有限 $\delta/2$-网。对每个网点用前述定性结论找到一个长度阈值，使所有超过阈值的长度均存在相距小于 $\delta/2$ 的周期旋转向量。取这些有限阈值的最大值，再由三角不等式及 $\mathcal R_n^{\rm per}\subset\mathcal R_f$ 得 $d_H(\mathcal R_n^{\rm per},\mathcal R_f)\to0$。这里仍没有声称其收敛速度为 $O(n^{-1})$。
 
 ## 习题
 

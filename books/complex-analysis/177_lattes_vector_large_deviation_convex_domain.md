@@ -47,6 +47,8 @@ $$
 
 因此每个内部斜率唯一对应一个参数 $t=t(x)$，且 $I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。也可沿任意两参数之间的线段积分 Hessian 的严格正性，证明梯度的全局单射性。由局部逆函数定理，$t(x)$ 在内部光滑，微分关系给出 $\nabla I(x)=t(x)$、$\nabla^2I(x)=H_{t(x)}^{-1}\succ0$。这些 Hessian 公式仅在内部成立；边界上的有限速率点不必对应有限参数 $t(x)$。
 
+更精确地，若内部点列 $x_j\in\operatorname{int}\mathcal D$ 趋向边界点 $x$，则对应的有限参数必满足 $\|t(x_j)\|\to\infty$。否则存在参数有界子列，可取收敛子列 $t(x_{j_k})\to t_*$；由梯度连续性得 $x=\nabla\Lambda(t_*)\in\operatorname{int}\mathcal D$，与边界假设矛盾。这个结论不依赖该边界点的速率是否有限。
+
 ## 177.3 全闭集的大偏差上界
 
 任取闭集 $H\subset\mathbb R^d$。因原轨道平均在 $\mathcal B_F$ 内，只需考虑紧集 $H_0=H\cap\mathcal B_F$。若 $H_0$ 为空，则相应概率为0；若非空，取任意有限 $M_0<\inf_{x\in H_0}I(x)$，即使下确界是无穷也可以任取有限 $M_0$。
@@ -100,6 +102,8 @@ $$
 
 结合第3节的闭集上界，得到速度为 $N$ 的向量大偏差原理。梯度像为有效定义域的内部，而有限速率边界点则由凸性与下半连续性逼近。
 
+内部倾斜的均方收敛使用有限维恒等式 $\mathbb E\|A_N-x\|^2=\operatorname{tr}\operatorname{Cov}(A_N)+\|\mathbb EA_N-x\|^2$。迹为有限个方差之和，故由矩阵估计趋于零，偏差平方也趋于零。于是相应开球的倾斜概率由 Markov 不等式趋于一。
+
 ## 177.5 固有退化的提升与维数零情形
 
 恢复一般退化子空间 $\mathcal N$ 及其正交补 $\mathcal V=\mathcal N^\perp$。若 $\dim\mathcal V>0$，将观测正交投影至 $\mathcal V$，并用正交基将其识别为 $\mathbb R^{\dim\mathcal V}$。第176章保证限制压力的 Hessian 处处严格正定，故前四节适用，投影平均 $B_N=\operatorname{proj}_{\mathcal V} A_N$ 在 $\mathcal V$ 上具有良好速率函数 $I_{\mathcal V}$。定义全空间速率
@@ -114,6 +118,8 @@ $$
 具体提升上界：若 $H$ 闭，则对足够大的 $N$，$\{A_N\in H\}\subset\{\operatorname{dist}(B_N,H)\le\epsilon\}$，对于任意固定 $\epsilon>0$。交上 $\mathcal B_F$ 与 $\mathcal V$ 是紧集，用投影的闭集上界得 $-\inf_{x\in\mathcal V\cap\mathcal B_F,\operatorname{dist}(x,H)\le\epsilon} I_{\mathcal V}(x)$。让 $\epsilon\downarrow0$，由这些紧集递减及速率下半连续性，连续缩窗的速率下确界趋于交集的下确界：若有限则取近似极小子列在紧集抽聚点，若交集速率为无穷，则任何有界速率子列均会矛盾。这给原闭集上界。
 
 对于开集 $G$，任取 $x\in G\cap\mathcal V$ 且速率有限，选球 $B(x,\epsilon)\subset G$。充分大的 $N$ 时，$B_N\in B(x,\epsilon/2)$ 保证 $A_N\in G$，投影开集下界至少为 $-I_{\mathcal V}(x)$；取 $x$ 逼近下确界即可。若 $\dim\mathcal V=0$，全部观测均为余边界，$A_N=O(1/N)$ 一致趋零，此时速率在0为0、在别处为无穷，开闭集不等式由这项确定性界直接验证。故任意退化情形也得到原空间完整良好大偏差原理。
+
+全空间速率的良好性也可直接核验：对每个有限 $M$，其下水平集等于 $\{x\in\mathcal V:I_{\mathcal V}(x)\le M\}$。后者在闭子空间 $\mathcal V$ 中紧，作为原空间的子集仍紧，且域外速率为无穷。因此提升后仍为良好速率函数。
 
 ## 习题
 

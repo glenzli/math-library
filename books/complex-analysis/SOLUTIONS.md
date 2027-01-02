@@ -10126,7 +10126,7 @@ $$
 
 <div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
 
-固定 $t_0$，在围绕 $\lambda_{t_0}$ 及余谱分离的紧圆上利用算子值 Neumann 级数，得到局部解析谱投影及主本征值。秩1在小扰动下保持，正实参数处主值与正权重矩阵的唯一正主值相符。余谱幂统一指数界及 $C(z)=\mu(\Pi_z1)$ 在实点非零给
+固定 $t_0$，在围绕 $\lambda_{t_0}$ 及余谱分离的紧圆上利用算子值 Neumann 级数，得到局部解析谱投影及主本征值。秩1在小扰动下保持，正实参数处主值与正加权转移算子的唯一正主值相符。余谱幂统一指数界及 $C(z)=\mu(\Pi_z1)$ 在实点非零给
 
 $$
 \log Z_N(z)=N\log\lambda(z)+\log C(z)+O(\theta^N)
@@ -10164,7 +10164,7 @@ $$
 \exp(-i\sqrt N\,u^Tm_t)\frac{Z_N(t+iu/\sqrt N)}{Z_N(t)}.
 $$
 
-由解答2的谱分解，其对数为 $N[\Lambda(t+iu/\sqrt N)-\Lambda(t)-iu^Tm_t/\sqrt N]$ 加前系数差及指数小余项。前系数差趋0，多变量解析 Taylor 展开给指数趋 $-u^TH_tu/2$。故特征函数趋中心 Gaussian 的特征函数；半正定矩阵允许退化，Lévy 定理仍适用。对 $\nu_t$ 由解答2的归一化谱公式同理。令 $\{n_j\}$ 为 $\mathcal N$ 的有限正交归一基，每个 $n_j^Tf=g_j\circ T-g_j$，于是 $|n_j^TS_Nf|\le2\|g_j\|_\infty$ 对所有 $N$、初点一致。压力沿 $\mathcal N$ 恒定给 $n_j^Tm_t=0$，所以退化投影的中心尺度范数 $O(N^{-1/2})$ 逐路径趋0。真正具有正方差各方向的空间恰为 $\mathcal N^\perp$，且与倾斜参数无关。
+由解答2的谱分解，其对数在局部规范化分支下为 $N[\Lambda(t+iu/\sqrt N)-\Lambda(t)-iu^Tm_t/\sqrt N]$ 加前系数差及指数小余项。前系数差趋0，多变量解析 Taylor 展开给指数趋 $-u^TH_tu/2$。故特征函数趋中心 Gaussian 的特征函数；半正定矩阵允许退化，Lévy 定理仍适用。对 $\nu_t$ 由解答2的归一化谱公式同理。令 $\{n_j\}$ 为 $\mathcal N$ 的有限正交归一基，每个 $n_j^Tf=g_j\circ T-g_j$，于是 $|n_j^TS_Nf|\le2\|g_j\|_\infty$ 对所有 $N$、初点一致。压力沿 $\mathcal N$ 恒定给 $n_j^Tm_t=0$，所以退化投影的中心尺度范数 $O(N^{-1/2})$ 逐路径趋0。真正具有正方差各方向的空间恰为 $\mathcal N^\perp$，且与倾斜参数无关。
 
 </div>
 
@@ -10178,7 +10178,7 @@ Legendre 变换 $I(x)=\sup_t(\langle t,x\rangle-\Lambda(t))$ 为连续仿射函�
 
 <div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
 
-若 $x=\nabla\Lambda(t)$，由凸性切线下界，对任意 $v$ 有 $\langle v,x\rangle-\Lambda(v)\le\langle t,x\rangle-\Lambda(t)$，故 $I(x)$ 有限且在 $t$ 处取得上确界。Hessian 严格正定，由逆函数定理梯度在 $t$ 附近的像含 $x$ 的开邻域，所以 $x$ 在定义域内部。反过来取内部点 $x$，选 $\delta>0$ 使 $v_{j,\pm}=x\pm\delta e_j$ 全部属于定义域，令 $M=\max I(v_{j,\pm})$。定义式给 $\Lambda(t)-\langle t,x\rangle\ge\max_{j,\pm}[\langle t,\pm\delta e_j\rangle-I(v_{j,\pm})]\ge\delta\|t\|/\sqrt d-M$。故该函数强制且连续，有极小点；严格正定 Hessian 给唯一性，一阶条件 $\nabla\Lambda(t)=x$。由逆函数定理，内部对应的 $t(x)$ 光滑，且 $I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。微分时与 $dt$ 有关项由 $\nabla\Lambda(t(x))=x$ 恰抵消，所以 $\nabla I(x)=t(x)$，再微分恒等式 $\nabla\Lambda(t(x))=x$ 得 $\nabla^2 I(x)=H_{t(x)}^{-1}$。
+若 $x=\nabla\Lambda(t)$，由凸性切线下界，对任意 $v$ 有 $\langle v,x\rangle-\Lambda(v)\le\langle t,x\rangle-\Lambda(t)$，故 $I(x)$ 有限且在 $t$ 处取得上确界。Hessian 严格正定，由逆函数定理梯度在 $t$ 附近的像含 $x$ 的开邻域，所以 $x$ 在定义域内部。反过来取内部点 $x$，选 $\delta>0$ 使 $v_{j,\pm}=x\pm\delta e_j$ 全部属于定义域，令 $M=\max I(v_{j,\pm})$。定义式给 $\Lambda(t)-\langle t,x\rangle\ge\max_{j,\pm}[\langle t,\pm\delta e_j\rangle-I(v_{j,\pm})]\ge\delta\|t\|/\sqrt d-M$。故该函数强制且连续，有极小点；严格正定 Hessian 给唯一性，一阶条件 $\nabla\Lambda(t)=x$。由逆函数定理，内部对应的 $t(x)$ 光滑，且 $I(x)=\langle t(x),x\rangle-\Lambda(t(x))$。微分时与 $dt$ 有关项由 $\nabla\Lambda(t(x))=x$ 恰抵消，所以 $\nabla I(x)=t(x)$，再微分恒等式 $\nabla\Lambda(t(x))=x$ 得 $\nabla^2 I(x)=H_{t(x)}^{-1}$。若内部点列趋于定义域边界，而对应参数有有界子列，则其收敛子列极限经梯度连续性映为边界点，与梯度像恰为内部矛盾，故对应参数模必趋无穷。
 
 </div>
 
@@ -10245,7 +10245,7 @@ $$
 $$
 
 第 $j$ 步正向距离不超过 $|c|^j$ 乘初始代表差，故至多为 $r_\Lambda\rho^{n-j}/(1-\rho)$，而商距离不超过该代表差的长度。对观测差求和，得到
-$\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f r_\Lambda\rho/(1-\rho)^2=C_1$。除以 $n$ 即 $C_1/n$ 闭合误差。因周期经验概率不变，$A_n(p)\in\mathcal R_f$，所以有限轨道平均到旋转集的距离亦不超过该界。
+$\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f r_\Lambda\rho/(1-\rho)^2=C_1$。除以 $n$ 即 $C_1/n$ 闭合误差。若使用精确初始差 $r_\Lambda/|c^n-1|$ 并求几何和，亦可将 $C_1$ 收紧为 $L_f r_\Lambda/(|c|-1)$。因周期经验概率不变，$A_n(p)\in\mathcal R_f$，所以有限轨道平均到旋转集的距离亦不超过该界。
 
 </div>
 
@@ -10259,13 +10259,13 @@ $\|S_n f(x)-S_n f(p)\|\le L_f r_\Lambda\sum_{\ell=1}^n\rho^\ell/(1-\rho)\le L_f 
 
 <div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
 
-由于 $c\Lambda\subset\Lambda$，有 $(c^n\mp1)\Lambda\subset\Lambda$，且非零。两格网分别为 $(c^n\mp1)^{-1}\Lambda/\Lambda$，指数即面积比 $|c^n\mp1|^2$。将半开基本平行四边形 $Q_\Lambda$ 乘 $(c^n\mp1)^{-1}$，得到细格基本区域；对其格商代表作平移，在环面上划分全部区域（重合仅可能在零测边界），每区归一面积为 $1/|G_n^\pm|$。从区域的格网代表 $g$ 到区域内任一点 $z$ 的提升偏移不超过 $R_\Lambda/|c^n\mp1|\le R_\Lambda\rho^n/(1-\rho)$。沿正向 $j$ 步商距不超过该值乘 $|c|^j$，故和观测差至多 $C_2=L_f R_\Lambda\rho/(1-\rho)^2$。于是区域上指数权重介于 $e^{-C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 与 $e^{C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 之间。对等权区域积分求和，利用 $\mu$ 是环面归一面积推前，给 $e^{-C_2\|t\|}W_n^\pm(t)\le Z_n(t)\le e^{C_2\|t\|}W_n^\pm(t)$。
+由于 $c\Lambda\subset\Lambda$，有 $(c^n\mp1)\Lambda\subset\Lambda$，且非零。两格网分别为 $(c^n\mp1)^{-1}\Lambda/\Lambda$，指数即面积比 $|c^n\mp1|^2$。将半开基本平行四边形 $Q_\Lambda$ 乘 $(c^n\mp1)^{-1}$，得到细格基本区域；对其格商代表作平移，在环面上划分全部区域（重合仅可能在零测边界），每区归一面积为 $1/|G_n^\pm|$。从区域的格网代表 $g$ 到区域内任一点 $z$ 的提升偏移不超过 $R_\Lambda/|c^n\mp1|\le R_\Lambda\rho^n/(1-\rho)$。沿正向 $j$ 步商距不超过该值乘 $|c|^j$，故和观测差至多 $C_2=L_f R_\Lambda\rho/(1-\rho)^2$；若保留精确细胞尺度，并直接求几何和，则可同样取较强的常数 $L_f R_\Lambda/(|c|-1)$。于是区域上指数权重介于 $e^{-C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 与 $e^{C_2\|t\|}e^{\langle t,S_n f(\pi g)\rangle}$ 之间。对等权区域积分求和，利用 $\mu$ 是环面归一面积推前，给 $e^{-C_2\|t\|}W_n^\pm(t)\le Z_n(t)\le e^{C_2\|t\|}W_n^\pm(t)$。
 
 </div>
 
 <div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
 
-符号商识别 $[\zeta]$ 与 $[-\zeta]$，故 $T^n\pi[\zeta]=\pi[\zeta]$ 恰当 $[c^n\zeta]=\pm[\zeta]$，即 $\zeta$ 落在两套格网之一。每个球面点的环面纤维至多2个点，每个环面点在两套列表中至多各出现一次，所以球面点的重复次数 $m_p$ 在1到4之间。设每点正权重 $w_p=e^{\langle t,S_n f(p)\rangle}$。总归一重复和为 $\widetilde W_n=(\sum_p m_p w_p)/(\sum_p m_p)$，不同点和为 $W_n=(\sum_p w_p)/|F_n|$。因此二者比在 $[1/4,4]$。解答1的乘法界对两格网归一和的加权平均 $\widetilde W_n$ 仍成立，故 $|\log W_n-\log Z_n|\le C_2\|t\|+\log4$。固定 $t$ 除以 $n$ 取极限得 $\Lambda(t)$。未归一指数和为 $|F_n|W_n$；因合计格网数 $2(D^n+1)$ 与 $|F_n|$ 相差至多因子4，得 $\lim n^{-1}\log |F_n|=\log D$，所以未归一压力为 $\Lambda(t)+\log D$。这里计的是满足 $T^np=p$ 的不同点，并未删去短周期点。
+符号商识别 $[\zeta]$ 与 $[-\zeta]$，故 $T^n\pi[\zeta]=\pi[\zeta]$ 恰当 $[c^n\zeta]=\pm[\zeta]$，即 $\zeta$ 落在两套格网之一。若其提升不固定于取负，则 $\{z,-z\}$ 是两个不同点，恰出现在同一格网内；若固定于取负，则唯一提升同时属于两套格网。故每个球面不动点的重复次数 $m_p$ 恰为2（也是第164章的精确计数）。设每点正权重 $w_p=e^{\langle t,S_n f(p)\rangle}$。总归一重复和为 $\widetilde W_n=(\sum_p m_p w_p)/(\sum_p m_p)$，不同点和为 $W_n=(\sum_p w_p)/|F_n|$。因此 $\widetilde W_n=W_n$。解答1的乘法界对两格网归一和的加权平均 $\widetilde W_n$ 仍成立，故 $|\log W_n-\log Z_n|\le C_2\|t\|$。固定 $t$ 除以 $n$ 取极限得 $\Lambda(t)$。未归一指数和为 $|F_n|W_n$；由合计格网数 $2(D^n+1)=2|F_n|$ 得 $|F_n|=D^n+1$，从而 $\lim n^{-1}\log |F_n|=\log D$，所以未归一压力为 $\Lambda(t)+\log D$。这里计的是满足 $T^np=p$ 的不同点，并未删去短周期点。
 
 </div>
 
@@ -10298,15 +10298,15 @@ $$
 e^{-K_tD_Q}\lambda_t^n\le Z_n(t)\le e^{K_tD_Q}\lambda_t^n .
 $$
 
-取对数得到 $|\log Z_n(t)-n\Lambda(t)|\le C_0\|t\|$，$C_0=D_QL_f\rho/(1-\rho)$。第179章的格网和不同周期点比较为 $|\log W_n(t)-\log Z_n(t)|\le C_2\|t\|+\log4$，三角不等式给周期矩误差 $|\log W_n(t)-n\Lambda(t)|\le(C_0+C_2)\|t\|+\log4$。两界均适于每个 $n,t$，所以对任意 $\|t_n\|=o(n)$，除 $n$ 后误差趋0，不需关于 $t_n$ 的统一谱间隙。
+取对数得到 $|\log Z_n(t)-n\Lambda(t)|\le C_0\|t\|$，$C_0=D_QL_f\rho/(1-\rho)$。第179章的格网和不同周期点比较为 $|\log W_n(t)-\log Z_n(t)|\le C_2\|t\|$，三角不等式给周期矩误差 $|\log W_n(t)-n\Lambda(t)|\le(C_0+C_2)\|t\|$。两界均适于每个 $n,t$，所以对任意 $\|t_n\|=o(n)$，除 $n$ 后误差趋0，不需关于 $t_n$ 的统一谱间隙。
 
 </div>
 
 <div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
 
-在原环面均匀取 $u$，独立取符号 $\pm$，概率为相应格网点数占两个格网点数总和的比例。等面积基本区域给出格网点 $g^\pm(u)$，其条件分布准确均匀于对应格网。第179章轨道和振荡估计给 $\|A_n(\pi u)-A_n(\pi g^\pm(u))\|\le C_2/n$。第二个球面点的概率 $\widetilde\eta_n$ 按格网索引计重；不同点 $p$ 的出现次数 $r_p$ 在1至4间，因为符号商纤维至多2且有两套格网。故 $\widetilde\eta_n(\{p\})/\eta_n(\{p\})=r_p/(\sum r_p/|F_n|)\in[1/4,4]$。
+在原环面均匀取 $u$，独立取符号 $\pm$，概率为相应格网点数占两个格网点数总和的比例。等面积基本区域给出格网点 $g^\pm(u)$，其条件分布准确均匀于对应格网。第179章轨道和振荡估计给 $\|A_n(\pi u)-A_n(\pi g^\pm(u))\|\le C_2/n$。第二个球面点的概率 $\widetilde\eta_n$ 按格网索引计重。对普通的一对不同提升 $z,-z$，恰在同一套格网中出现两项；若 $z=-z$，唯一提升同时在两套格网中出现，仍出现两项。由此每个球面不动点恰贡献两个索引（第164、179章），故 $\widetilde\eta_n=\eta_n$，正是不同点均匀概率。
 
-若第二点轨道平均在闭集 $F$，第一点平均必在 $F^{C_2/n}$，故 $\eta_n(A_n\in F)\le4\widetilde\eta_n(A_n\in F)\le4\mu(A_n\in F^{C_2/n})$。若第一点在 $G_{-C_2/n}$，第二点平均必仍在开 $G$，故 $\eta_n(A_n\in G)\ge\frac14\widetilde\eta_n(A_n\in G)\ge\frac14\mu(A_n\in G_{-C_2/n})$。这样比较了事件概率，而不必将示性函数近似成 Lipschitz 函数。
+若第二点轨道平均在闭集 $F$，第一点平均必在 $F^{C_2/n}$，故 $\eta_n(A_n\in F)\le\mu(A_n\in F^{C_2/n})$。若第一点在 $G_{-C_2/n}$，第二点平均必仍在开 $G$，故 $\eta_n(A_n\in G)\ge\mu(A_n\in G_{-C_2/n})$。这样比较了事件概率，而不必将示性函数近似成 Lipschitz 函数。
 
 </div>
 
@@ -10339,7 +10339,7 @@ $$
 \max_j(v_j+\epsilon-\inf_{F_j}I)\le\sup_{a\in F}(\varphi(a)-I(a))+\epsilon.
 $$
 
-令 $\epsilon\downarrow0$。对开 $G$，取任意 $a\in G$、有限 $I(a)$，找含 $a$ 的小开集 $V\subset G$ 使 $\varphi\ge\varphi(a)-\epsilon$。未归一加权事件至少为 $e^{n(\varphi(a)-\epsilon)}\eta_n(A_n\in V)$，下指数至少为 $\varphi(a)-\epsilon-\inf_VI\ge\varphi(a)-\epsilon-I(a)$，再让 $\epsilon$ 趋零并优化 $a$。由 $n^{-1}\log W_n(t)\to\Lambda(t)$，归一化后速率为 $I_t(a)=I(a)-t^Ta+\Lambda(t)$；其有限水平集在紧 $\mathcal R_f$ 上闭，故仍良好。凸共轭定义给非负性，$I_t(a)=0$ 当且仅当 $\Lambda(u)\ge\Lambda(t)+a^T(u-t)$ 对所有 $u$，即 $a\in\partial\Lambda(t)$。全实解析性给 $\partial\Lambda(t)=\{\nabla\Lambda(t)\}$，所以零点唯一。
+令 $\epsilon\downarrow0$。对开 $G$，取任意 $a\in G$、有限 $I(a)$，找含 $a$ 的小开集 $V\subset G$ 使 $\varphi\ge\varphi(a)-\epsilon$。未归一加权事件至少为 $e^{n(\varphi(a)-\epsilon)}\eta_n(A_n\in V)$，下指数至少为 $\varphi(a)-\epsilon-\inf_VI\ge\varphi(a)-\epsilon-I(a)$，再让 $\epsilon$ 趋零并优化 $a$。由 $n^{-1}\log W_n(t)\to\Lambda(t)$，归一化后速率为 $I_t(a)=I(a)-t^Ta+\Lambda(t)$；其有限水平集在紧 $\mathcal R_f$ 上闭，故仍良好。凸共轭定义给非负性，$I_t(a)=0$ 当且仅当 $\Lambda(u)\ge\Lambda(t)+a^T(u-t)$ 对所有 $u$，即 $a\in\partial\Lambda(t)$。全实解析性给 $\partial\Lambda(t)=\{\nabla\Lambda(t)\}$，所以零点唯一。对任意正半径，唯一零点的外部闭集与有限域相交所得集合紧；$I_t$ 下半连续，且该集合不含零点，所以其速率下确界严格正（空交集取无穷）。这给出偏离该斜率的指数概率集中。
 
 </div>
 
