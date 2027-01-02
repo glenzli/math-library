@@ -7563,7 +7563,7 @@ $$
 $$
 d\int_{\mathbb C}(1+|w|^2)^{-2}dA(w)=2\pi d\int_0^\infty r/(1+r^2)^2dr=\pi d.
 $$
-因此归一化总面积 $A_R(\infty)=d$。
+因此归一化球面总面积满足 $A_R(\infty)=d$。
 
 </div>
 <div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
@@ -7573,7 +7573,7 @@ $$
 A_f(r)=2d^2\int_0^r\frac{t^{2d-1}}{(1+t^{2d})^2}dt
 =d\,\frac{r^{2d}}{1+r^{2d}}.
 $$
-因此 $T_A(r)=d\int_0^r t^{2d-1}/(1+t^{2d})dt=\tfrac12\log(1+r^{2d})$，$A_f(\infty)=d$。$r\ge1$ 时 $T(r,z^d)=d\log r$，相差 $\tfrac12\log(1+r^{-2d})$，介于零与 $\tfrac12\log 2$，与第133.3节归一化完全吻合。
+所以 $T_A(r)=d\int_0^r t^{2d-1}/(1+t^{2d})dt=\tfrac12\log(1+r^{2d})$，且 $A_f(\infty)=d$。当 $r\ge1$ 时，$T(r,z^d)=d\log r$，两种特征相差 $\tfrac12\log(1+r^{-2d})$，介于零与 $\tfrac12\log 2$ 之间，与第133.3节的归一化公式一致。
 
 </div>
 
@@ -7600,7 +7600,7 @@ $$
 $$
 |f'/f(z)|\le (6L_R+M_R)/r+\sum_j|z-c_j|^{-1}.
 $$
-固定 $0<\delta<1$，由 $(\sum u_j)^\delta\le\sum u_j^\delta$ 及第三题均匀核界，圆周平均的 $\delta$ 次幂不超过 $[(6L_R+M_R)/r]^\delta+C_\delta M_R r^{-\delta}$，总为 $O_f(1+r^\sigma)$。取对数 Jensen 上界即 $m(r,f'/f)=O_f(\log r)$。全部常量仅依赖函数的阶与固定 $\delta$，$R$ 的选择范围统一；即使 $r$ 穿过零极点，分数矩估计仍有限，故结论对所有充分大 $r$ 成立。
+固定 $0<\delta<1$，由次可加性 $(\sum u_j)^\delta\le\sum u_j^\delta$ 和第三题的统一核估计，圆周平均的 $\delta$ 次幂不超过 $[(6L_R+M_R)/r]^\delta+C_\delta M_R r^{-\delta}$，其量级为 $O_f(1+r^\sigma)$。应用对数 Jensen 界即得 $m(r,f'/f)=O_f(\log r)$。固定 $\delta$ 后所有常数可关于 $R$ 在选定范围内一致选取；即使 $r$ 对应圆周经过零极点，分数矩仍有限，故估计对所有充分大的 $r$ 成立。
 
 </div>
 <div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
@@ -7651,7 +7651,7 @@ $$
 N(r,a;f)=N(1,a;f)+\int_1^r n(t,a;f)\frac{dt}{t}
 =r/\pi+O_a(\log r).
 $$
-由 $T(r,e^z)=r/\pi$，故每个 $a\ne0,\infty$ 的亏值为零；零和无穷均漏取、计数恒零，亏值各为一。它们的和等于二，恰用尽亏值总和界。
+由 $T(r,e^z)=r/\pi$ 可知，任意 $a\ne0,\infty$ 对应的亏值为零。零和无穷远均为遗漏值，其计数函数恒为零，亏值均为一。因此亏值之和等于二，即达到亏值总和上界。
 
 </div>
 
@@ -7664,7 +7664,7 @@ $$
 </div>
 <div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
 
-$h'/h$ 为整函数，在单连通平面有整原函数 $G$，选择常数使 $e^{G(0)}=h(0)$，则 $he^{-G}$ 导数零且初值一，故 $h=e^G$。令 $u(\theta)=\operatorname{Re}G(re^{i\theta})$，因为 $h$ 无极点，$\frac1{2\pi}\int u^+=T(r,h)$；均值性质又给 $\frac1{2\pi}\int u=\operatorname{Re}G(0)$。所以 $\frac1{2\pi}\int |u|=2T(r,h)-\operatorname{Re}G(0)$。若 $G=\sum c_kz^k$，在圆周对实部取 $k$ 次正 Fourier 系数（$k\ge1$），得到 $c_kr^k/2$。因此 $|c_k|\le2r^{-k}(2T(r,h)-\operatorname{Re}G(0))=O(r^{\rho-k})$。对 $k>\rho$ 令 $r\to\infty$ 得 $c_k=0$。故 $G$ 为多项式，不需要最大模增长的先验界。
+$h'/h$ 为整函数，在单连通平面具有整原函数 $G$。选取积分常数使 $e^{G(0)}=h(0)$，则 $he^{-G}$ 导数恒为零且原点取值为一，故 $h=e^G$。令 $u(\theta)=\operatorname{Re}G(re^{i\theta})$，因 $h$ 无极点，$\frac1{2\pi}\int u^+=T(r,h)$；由调和均值性质，$\frac1{2\pi}\int u=\operatorname{Re}G(0)$。因此 $\frac1{2\pi}\int |u|=2T(r,h)-\operatorname{Re}G(0)$。若 $G=\sum c_kz^k$，对圆周上的实部计算第 $k$ 个正 Fourier 系数（$k\ge1$），得到 $c_kr^k/2$。故 $|c_k|\le2r^{-k}(2T(r,h)-\operatorname{Re}G(0))=O(r^{\rho-k})$。当 $k>\rho$，令 $r\to\infty$ 得 $c_k=0$，故 $G$ 为多项式，不需要最大模的先验增长界。
 
 </div>
 <div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
@@ -7678,7 +7678,7 @@ $h'/h$ 为整函数，在单连通平面有整原函数 $G$，选择常数使 $e
 $$
 T(r,F)=3r^2/\pi+O(r+\log r).
 $$
-对每个有限非零目标 $w$，第二基本定理取 $0,w,\infty$，得到 $\overline N(r,w;F)\ge T(r,F)-O_w(\log r)$；第一基本定理给 $N(r,w;F)\le T(r,F)+O_w(1)$。因 $\overline N\le N$，二者均为 $3r^2/\pi+O_w(r+\log r)$，其它亏值均零。
+对每个有限非零目标 $w$，将第二基本定理应用于 $0,w,\infty$，得 $\overline N(r,w;F)\ge T(r,F)-O_w(\log r)$；由第一基本定理，$N(r,w;F)\le T(r,F)+O_w(1)$。结合 $\overline N\le N$，知两种积分计数均为 $3r^2/\pi+O_w(r+\log r)$，故其他目标的亏值均为零。
 
 </div>
 <div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
@@ -7701,7 +7701,7 @@ $$
 </div>
 <div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
 
-将平移晶格点与平铺平面的半开基本格胞配对。若所有点到自己格胞内位置的距离至多 $C$，中心位于半径 $R$ 盘内的格胞之并包含半径 $\max(0,R-C)$ 的圆盘，并包含在半径 $R+C$ 的盘内（允许忽略零面积边界）。每胞面积均 $A_\Lambda$，计数乘面积夹在两个盘面积间；展开给 $\pi R^2/A_\Lambda+O_\Lambda(R+1)$。若 $f$ 每基本域极阶总和为 $D$，辩值原理给任意目标原像的重数和同为 $D$，不计重数则为 $r(a)$。分别按有限原像类的晶格平移估计并求和，得 $n(t,a)=\pi Dt^2/A_\Lambda+O_a(t+1)$ 与 $\overline n(t,a)=\pi r(a)t^2/A_\Lambda+O_a(t+1)$。对 $t\in[1,R]$ 除以 $t$ 积分，初始区间及原点贡献至多 $O(\log R+1)$，得 $N(R,a)=\pi DR^2/(2A_\Lambda)+O_a(R+\log R)$ 与相应截断的 $r(a)$ 首项。
+以平移晶格点为标记，使其与平铺平面的半开基本格胞一一对应。若各标记点至所在格胞所有位置的距离不超过 $C$，则标记点位于半径 $R$ 圆盘内的格胞并包含半径 $\max(0,R-C)$ 的圆盘，且包含于半径 $R+C$ 的圆盘内（可忽略零面积边界）。各格胞面积均为 $A_\Lambda$，故点数乘以面积位于两圆盘面积之间；展开即得 $\pi R^2/A_\Lambda+O_\Lambda(R+1)$。若 $f$ 的每个基本域的极点总阶数为 $D$，则由辐角原理，任意目标值的计重原像数均为 $D$，不同原像数则为 $r(a)$。分别对各模格原像类应用晶格点估计后求和，得到 $n(t,a)=\pi Dt^2/A_\Lambda+O_a(t+1)$ 及 $\overline n(t,a)=\pi r(a)t^2/A_\Lambda+O_a(t+1)$。在 $t\in[1,R]$ 上除以 $t$ 积分，初始区间及原点计数项至多为 $O(\log R+1)$，得 $N(R,a)=\pi DR^2/(2A_\Lambda)+O_a(R+\log R)$，以及截断计数对应的 $r(a)$ 首项。
 
 </div>
 <div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
@@ -7711,7 +7711,7 @@ $$
 </div>
 <div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
 
-在有限原像 $z$，$f-a$ 的零阶 $m$ 意味着 $f'$ 在此零阶 $m-1$；在极点阶 $m$，$f'$ 有极阶 $m+1$。模格点求所有极阶总和得 $D+r(\infty)$；双周期辩值原理使其等于所有零阶总和。这些零阶恰为各有限目标的重数缺损 $\sum_{a\in\mathbb C}(D-r(a))$，而无穷目标还有缺损 $D-r(\infty)$。合并得总缺损 $2D$，仅有限个非零项。由上一题将每项除以 $D$ 即得截断亏值总和二。Weierstrass $\wp$ 的每格有二阶极点一处、$D=2$，且三个半周期有限值 $e_i$ 互异、各仅一处二重原像，因此 $r(e_i)=r(\infty)=1$，四个各截断亏值 $1/2$。其余目标有两个简单原像模格点，截断亏值零；所有普通亏值也零。
+在取有限值的原像点 $z$，若 $f-a$ 的零阶为 $m$，则 $f'$ 的零阶为 $m-1$；在阶数为 $m$ 的极点处，$f'$ 的极阶为 $m+1$。按模格求所有极阶之和，得 $D+r(\infty)$；由双周期辐角原理，该数等于全部零阶之和。这些零阶之和即各有限目标的重数缺损总和 $\sum_{a\in\mathbb C}(D-r(a))$，而无穷远目标还具有缺损 $D-r(\infty)$。合计总缺损为 $2D$，其中仅有限个非零项。依上一题的截断亏值公式，将各项除以 $D$ 即得总和二。Weierstrass $\wp$ 在每个格胞内有一个二阶极点，故 $D=2$；三个半周期有限值 $e_i$ 互不相同，每个均仅有一个二重原像模格类，因此 $r(e_i)=r(\infty)=1$，这四个目标的截断亏值均为 $1/2$。其余目标均具有两个简单原像模格类，截断亏值为零；全部普通亏值亦为零。
 
 </div>
 
@@ -7733,7 +7733,7 @@ $$
 $$
 \frac1{2\pi}\int_0^{2\pi}v_R(f(re^{i\theta}))d\theta-v_R(f(0))=T_A(r,g)-dT_A(r,f).
 $$
-因 $v_R$ 有界，右端模不超过 $2\|v_R\|_\infty$，无异常半径。由第133章的 $T=T_A+O(1)$，立刻推出 $T(r,g)=dT(r,f)+O(1)$。
+由于 $v_R$ 有界，右端绝对值不超过 $2\|v_R\|_\infty$，且无异常半径。由第133章的关系 $T=T_A+O(1)$，立即得到 $T(r,g)=dT(r,f)+O(1)$。
 
 </div>
 <div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
