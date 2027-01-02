@@ -44,7 +44,7 @@ $$
 =\frac1{2\pi}\int_0^{2\pi}\log|g(re^{i\theta})|\,d\theta-\log|g(0)|.
 \tag{18.2}
 $$
-当只关心 $s<r$ 内时，每个 $|a|\le s$ 至少贡献 $\log(r/s)$，而圆周平均不超过 $\log M_g(r)$，故
+固定 $0<s<r$，为估计半径为 $s$ 的闭圆盘内的非零零点数，注意每个 $|a|\le s$ 至少贡献 $\log(r/s)$，而圆周平均不超过 $\log M_g(r)$，故
 $$
 n_g(s)\le
 \frac{\log M_g(r)-\log|g(0)|}{\log(r/s)}.
