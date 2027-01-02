@@ -416,32 +416,32 @@
     {
       "id": "adjoints-for-nondegenerate-symmetric-forms",
       "file": "79_adjoints_for_nondegenerate_symmetric_forms.md",
-      "title": "第七十九章　非退化对称型下的伴随算子"
+      "title": "第七十九章　非退化对称双线性型的伴随算子"
     },
     {
       "id": "indefinite-isometries-and-reflections",
       "file": "80_indefinite_isometries_and_reflections.md",
-      "title": "第八十章　实非退化型的等距与反射"
+      "title": "第八十章　实非退化对称型的等距与反射"
     },
     {
       "id": "fourier-matrices-and-circulant-diagonalization",
       "file": "81_fourier_matrices_and_circulant_diagonalization.md",
-      "title": "第八十一章　离散 Fourier 矩阵与循环矩阵的对角化"
+      "title": "第八十一章　离散 Fourier 变换与循环矩阵的幺正对角化"
     },
     {
       "id": "polynomial-convolution-and-circulant-embeddings",
       "file": "82_polynomial_convolution_and_circulant_embeddings.md",
-      "title": "第八十二章　多项式卷积与循环矩阵嵌入"
+      "title": "第八十二章　普通卷积、循环卷积与 Toeplitz 矩阵嵌入"
     },
     {
       "id": "fitting-decomposition-and-rank-stabilization",
       "file": "83_fitting_decomposition_and_rank_stabilization.md",
-      "title": "第八十三章　Fitting 分解与秩的稳定"
+      "title": "第八十三章　Fitting 分解与算子幂的秩稳定"
     },
     {
       "id": "drazin-inverse-and-group-inverse",
       "file": "84_drazin_inverse_and_group_inverse.md",
-      "title": "第八十四章　Drazin 逆与群逆"
+      "title": "第八十四章　Drazin 逆的代数刻画与群逆"
     },
     {
       "id": "givens-rotations-householder-and-qr",
