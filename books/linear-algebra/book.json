@@ -716,32 +716,32 @@
     {
       "id": "rectangular-householder-bidiagonalization",
       "file": "139_rectangular_householder_bidiagonalization.md",
-      "title": "第一百三十九章　矩形矩阵的 Householder 双对角约化"
+      "title": "第一百三十九章　矩形矩阵的 Householder 双对角化"
     },
     {
       "id": "singular-values-as-symmetric-eigenvalues",
       "file": "140_singular_values_as_symmetric_eigenvalues.md",
-      "title": "第一百四十章　奇异值的对称谱表示与残差证书"
+      "title": "第一百四十章　奇异值的对称增广表示与残差界"
     },
     {
       "id": "symmetric-tensors-and-polarization",
       "file": "141_symmetric_tensors_and_polarization.md",
-      "title": "第一百四十一章　对称张量、齐次多项式与极化"
+      "title": "第一百四十一章　对称张量、齐次多项式与极化恒等式"
     },
     {
       "id": "tensor-flattenings-and-multilinear-ranks",
       "file": "142_tensor_flattenings_and_multilinear_ranks.md",
-      "title": "第一百四十二章　张量展开、多线性秩与张量秩"
+      "title": "第一百四十二章　模展开、多线性秩与张量秩"
     },
     {
       "id": "higher-order-svd-and-tucker-core",
       "file": "143_higher_order_svd_and_tucker_core.md",
-      "title": "第一百四十三章　高阶奇异值分解与 Tucker 核"
+      "title": "第一百四十三章　高阶奇异值分解与 Tucker 表示"
     },
     {
       "id": "multilinear-rank-approximation-and-quasi-optimality",
       "file": "144_multilinear_rank_approximation_and_quasi_optimality.md",
-      "title": "第一百四十四章　多线性秩近似与 HOSVD 的准最优性"
+      "title": "第一百四十四章　多线性秩约束下截断 HOSVD 的准最优性"
     },
     {
       "id": "symmetric-tensor-rank-and-waring-decompositions",
