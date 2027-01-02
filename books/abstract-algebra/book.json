@@ -121,17 +121,17 @@
     {
       "id": "hall-subgroups-in-finite-solvable-groups",
       "file": "25_hall_subgroups_in_finite_solvable_groups.md",
-      "title": "第二十五章　把几个素数同时挑出来：可解群的 Hall 子群"
+      "title": "第二十五章　有限可解群的 Hall 子群"
     },
     {
       "id": "character-orthogonality-and-integral-class-sums",
       "file": "26_character_orthogonality_and_integral_class_sums.md",
-      "title": "第二十六章　把共轭类的元素加起来，为什么能读出表示次数"
+      "title": "第二十六章　特征标正交关系与类和的代数整性"
     },
     {
       "id": "prime-power-conjugacy-classes-and-burnside-solvability",
       "file": "27_prime_power_conjugacy_classes_and_burnside_solvability.md",
-      "title": "第二十七章　一个素数幂大小的共轭类，为什么会挡住有限单群"
+      "title": "第二十七章　素数幂共轭类与 Burnside 两素数可解定理"
     },
     {
       "id": "schreier-refinement-and-jordan-holder-factors",
@@ -146,7 +146,7 @@
     {
       "id": "induced-representations-and-frobenius-reciprocity",
       "file": "30_induced_representations_and_frobenius_reciprocity.md",
-      "title": "第三十章　怎样把子群上的表示延伸到整个群"
+      "title": "第三十章　诱导表示与 Frobenius 互反定理"
     },
     {
       "id": "mackey-decomposition-and-permutation-module-rank",
