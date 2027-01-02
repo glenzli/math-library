@@ -240,32 +240,32 @@
     },
     {
       "id": "finite-abelian-twisted-group-algebras-and-radicals",
-      "title": "第四十九章　交换群的扭曲群代数：交换子配对怎样定出矩阵块",
+      "title": "第四十九章　阿贝尔群的扭曲群代数与退化核",
       "file": "49_finite_abelian_twisted_group_algebras_and_radicals.md"
     },
     {
       "id": "projective-characters-and-multiplier-regular-classes",
-      "title": "第五十章　射影特征标：不是每个共轭类都留下一个取值位置",
+      "title": "第五十章　正则共轭类与射影特征标的正交性",
       "file": "50_projective_characters_and_multiplier_regular_classes.md"
     },
     {
       "id": "dihedral-double-covers-and-projective-character-tables",
-      "title": "第五十一章　二面体双覆盖：一张带符号的特征标表怎样算全",
+      "title": "第五十一章　二面体群的中央双覆盖与射影特征标",
       "file": "51_dihedral_double_covers_and_projective_character_tables.md"
     },
     {
       "id": "schreier-coset-graphs-and-free-subgroup-bases",
-      "title": "第五十二章　Schreier 余类图：自由群的子群怎样从一棵树外读出基",
+      "title": "第五十二章　Schreier 陪集图与自由子群的基",
       "file": "52_schreier_coset_graphs_and_free_subgroup_bases.md"
     },
     {
       "id": "stallings-folding-and-free-subgroup-intersections",
-      "title": "第五十三章　Stallings 折叠：用很小的标号图保存自由子群",
+      "title": "第五十三章　Stallings 折叠与自由子群的核心图",
       "file": "53_stallings_folding_and_free_subgroup_intersections.md"
     },
     {
       "id": "finite-cover-completion-and-marshall-hall-theorem",
-      "title": "第五十四章　有限标号图的覆盖补全：Hall 定理与子群分离",
+      "title": "第五十四章　有限覆盖补全与 Marshall Hall 定理",
       "file": "54_finite_cover_completion_and_marshall_hall_theorem.md"
     },
     {
