@@ -4,7 +4,7 @@
 
 ## 57.1 有限阶：相邻项刚好抵消
 
-令 $z=x+iy$，$\bar\partial=\tfrac12(\partial_x+i\partial_y)$。若 $f\in C_c^{m+1}(\mathbb R)$，选 $\chi\in C_c^\infty(\mathbb R)$，在 $|y|\le1$ 内为一。令
+令 $z=x+iy$，$\bar\partial=\tfrac12(\partial_x+i\partial_y)$。对非负整数 $m$，若 $f\in C_c^{m+1}(\mathbb R)$，选 $\chi\in C_c^\infty(\mathbb R)$，在 $|y|\le1$ 内为一。令
 
 $$
 F_m(x+iy)=\chi(y)\sum_{k=0}^m f^{(k)}(x)\frac{(iy)^k}{k!}.
@@ -30,21 +30,21 @@ $$
 
 ## 57.3 Cauchy–Green 积分与实谱的分母
 
-若 $F$ 是紧支撑的 $C^1$ 平面函数，在大圆内删去以 $w$ 为中心的小圆，对 $F(z)/(z-w)$ 使用 Green 公式。外边界积分为零，内边界方向为负，令小圆半径趋零时贡献 $-2\pi i F(w)$。于是
+若 $F$ 是紧支撑的 $C^1$ 平面函数，在大圆内删去以 $w$ 为中心的小圆，对 $F(z)/(z-w)$ 使用 Green 公式。外边界积分为零，内边界方向为负，令小圆半径趋零时贡献 $-2\pi i F(w)$。所用 Green 公式为 $\int_{\partial\Omega}H\,dz=2i\int_\Omega\bar\partial H\,dA$，其中边界取正向、$dA=dx\,dy$。在删去小圆的区域上，$\bar\partial(F(z)/(z-w))=\bar\partial F(z)/(z-w)$。由局部可积性取极限，得到
 
 $$
 F(w)=-\frac1\pi\int_{\mathbb C}
               \frac{\bar\partial F(z)}{z-w}\,dA(z).
 $$
 
-平面上 $|z-w|^{-1}$ 在奇点处局部可积，故单个 $w$ 无需按主值意义解释。现在取有限维自伴矩阵 $A$，对各实本征值 $w$ 应用此式并利用谱分解求和。选 $F_m$ 为实函数 $f$ 的延拓，则
+平面上 $|z-w|^{-1}$ 在奇点处局部可积，故单个 $w$ 无需按主值意义解释。现在取有限维自伴矩阵 $A$，对各实本征值 $w$ 应用此式并利用谱分解求和。若 $f\in C_c^{m+1}(\mathbb R)$ 且 $m\ge1$，选取 57.1 构造的有限阶延拓 $F_m$，得到
 
 $$
 f(A)=-\frac1\pi\int_{\mathbb C}\bar\partial F_m(z)
                            (zI-A)^{-1}\,dA(z).
 $$
 
-在 $m\ge1$ 时，可用 $\|(zI-A)^{-1}\|\le1/|\operatorname{Im}z|$ 与消失阶保证这个矩阵值积分绝对收敛。对另一同维数的自伴矩阵 $B$，预解式差等于 $(zI-A)^{-1}(A-B)(zI-B)^{-1}$，因而当 $m\ge2$，
+在 $m\ge1$ 时，可用 $\|(zI-A)^{-1}\|\le1/|\operatorname{Im}z|$ 与消失阶保证这个矩阵值积分绝对收敛。对另一同维数的自伴矩阵 $B$，在 $z\notin\mathbb R$ 时预解式差等于 $(zI-A)^{-1}(A-B)(zI-B)^{-1}$，因而当 $m\ge2$，
 
 $$
 \|f(A)-f(B)\|\le \frac{\|A-B\|}{\pi}
@@ -58,13 +58,13 @@ $$
 
 <div data-mb-exercise="ch57-ex01">
 
-**1. 保留一次项改变了什么？** 让 $\chi=1$ 的区域内先取 $F_0(x+iy)=f(x)$，再取 $F_1=f(x)+iy f'(x)$。分别计算 $\bar\partial$，说明加入一次项对消失阶的影响。
+**1. 保留一次项改变了什么？** 设 $f\in C_c^2(\mathbb R)$。在 $\chi=1$ 的区域内先取 $F_0(x+iy)=f(x)$，再取 $F_1=f(x)+iy f'(x)$。分别计算 $\bar\partial$，说明加入一次项对消失阶的影响。
 
 </div>
 
 <div data-mb-exercise="ch57-ex02">
 
-**2. 哪个指数决定能否压下混合导数？** 对第 $k$ 项 $f^{(k)}(x)(iy)^k\chi(\lambda_k y)/k!$，写出 $\partial_x^a\partial_y^b$ 的缩放估计。解释要求所有 $a+b<k$ 的范数同时小是可行的，而同一方法一般不能任意减小 $b=k$ 的范数。
+**2. 哪个指数决定能否压下混合导数？** 设 $f\in C_c^\infty(\mathbb R)$。对第 $k$ 项 $f^{(k)}(x)(iy)^k\chi(\lambda_k y)/k!$，写出 $\partial_x^a\partial_y^b$ 的缩放估计。解释要求所有 $a+b<k$ 的范数同时小是可行的，而同一方法一般不能任意减小 $b=k$ 的范数。
 
 </div>
 
@@ -76,7 +76,7 @@ $$
 
 <div data-mb-exercise="ch57-ex04">
 
-**4. 预解式差为什么需要两次消失？** 对自伴矩阵 $A,B$ 推导预解式差恒等式。在用 $|y|^{-1}$ 逐因子控制的证明中，判定 $F_1$ 和 $F_2$ 哪一个能保证差积分的绝对收敛。
+**4. 预解式差为什么需要两次消失？** 设 $f\in C_c^3(\mathbb R)$，对同维自伴矩阵 $A,B$ 推导预解式差恒等式。在用 $|y|^{-1}$ 逐因子控制的证明中，判定 $F_1$ 和 $F_2$ 哪一个能保证差积分的绝对收敛。
 
 </div>
 
