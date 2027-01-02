@@ -2732,7 +2732,7 @@ $$
 
 <div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
 
-对密度积分得到 $U(x)=Cx^\rho$。又令 $u=st$，
+**习题 49.1 解。** 对密度积分得到 $U(x)=Cx^\rho$。又令 $u=st$，
 $$
  Z(s)=C\rho\int_0^\infty e^{-st}t^{\rho-1}\,dt
      =C\rho\,s^{-\rho}\Gamma(\rho)
@@ -2744,13 +2744,13 @@ $$
 
 <div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
 
-由几何级数求和得到 $Z(s)=\sum_{n\ge1}e^{-sn}=1/(e^s-1)\sim1/s$。于是定理 49.2 的 $\rho=1,L=1,A=1$，得到 $U(x)\sim x/\Gamma(2)=x$。直接计数 $U(x)=\lfloor x\rfloor$，首项相同。该变换的渐近行为确定了累积测度的主阶增长，而不涉及每个具体跳跃的位置。
+**习题 49.2 解。** 由几何级数求和得到 $Z(s)=\sum_{n\ge1}e^{-sn}=1/(e^s-1)\sim1/s$。于是定理 49.2 的 $\rho=1,L=1,A=1$，得到 $U(x)\sim x/\Gamma(2)=x$。直接计数 $U(x)=\lfloor x\rfloor$，首项相同。该变换的渐近行为确定了累积测度的主阶增长，而不涉及每个具体跳跃的位置。
 
 </div>
 
 <div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
 
-以 $z=e^{-s}$ 代入 $\sum_{n\ge1}z^n/n=-\log(1-z)$，得
+**习题 49.3 解。** 以 $z=e^{-s}$ 代入 $\sum_{n\ge1}z^n/n=-\log(1-z)$，得
 $$
            Z(s)=-\log(1-e^{-s})\sim\log(1/s).
 $$
@@ -2760,7 +2760,7 @@ $$
 
 <div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
 
-对 $s>0$，$|U'(t)|\le2+t$，故 Laplace 积分绝对收敛；又 $U(0)=0$、$|e^{-st}U(t)|\le2te^{-st}\to0$，故分部积分的边界项为零，得到
+**习题 49.4 解。** 对 $s>0$，$|U'(t)|\le2+t$，故 Laplace 积分绝对收敛；又 $U(0)=0$、$|e^{-st}U(t)|\le2te^{-st}\to0$，故分部积分的边界项为零，得到
 $$
  Z(s)=s\int_0^\infty e^{-st}t(1+\sin t)\,dt
      =\frac1s+\frac{2s^2}{(1+s^2)^2}.
@@ -2771,7 +2771,7 @@ $$
 
 <div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
 
-由 $(\log x)^\beta$ 慢变，给定的 $U(x)$ 是指数为 $2$ 的正则变动函数。定理 49.1 给
+**习题 49.5 解。** 由 $(\log x)^\beta$ 慢变，给定的 $U(x)$ 是指数为 $2$ 的正则变动函数。定理 49.1 给
 $$
        Z(s)\sim C\Gamma(3)s^{-2}(\log(1/s))^\beta
              =2C s^{-2}(\log(1/s))^\beta.
@@ -2784,13 +2784,13 @@ $$
 
 <div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
 
-当 $s>0$，$sx-e^x$ 是严格凹函数，最大点由 $e^x=s$ 给出，所以 $f^*(s)=s\log s-s$。当 $s=0$，$-e^x$ 的上确界是零，但只在 $x\to-\infty$ 时逼近。若 $s<0$，沿 $x\to-\infty$ 有 $sx-e^x\to+\infty$，故共轭为 $+\infty$。上确界为有限值不保证存在最大点。
+**习题 50.1 解。** 当 $s>0$，$sx-e^x$ 是严格凹函数，最大点由 $e^x=s$ 给出，所以 $f^*(s)=s\log s-s$。当 $s=0$，$-e^x$ 的上确界是零，但只在 $x\to-\infty$ 时逼近。若 $s<0$，沿 $x\to-\infty$ 有 $sx-e^x\to+\infty$，故共轭为 $+\infty$。上确界为有限值不保证存在最大点。
 
 </div>
 
 <div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
 
-最优位置满足 $s=\operatorname{sgn}(x)|x|^{p-1}$，即 $x=\operatorname{sgn}(s)|s|^{q-1}$，当 $s=0$ 时最优点为零。代入得 $f^*(s)=|s|^q/q$，因为 $(q-1)p=q$，且 $1-1/p=1/q$。Fenchel–Young 给
+**习题 50.2 解。** 最优位置满足 $s=\operatorname{sgn}(x)|x|^{p-1}$，即 $x=\operatorname{sgn}(s)|s|^{q-1}$，当 $s=0$ 时最优点为零。代入得 $f^*(s)=|s|^q/q$，因为 $(q-1)p=q$，且 $1-1/p=1/q$。Fenchel–Young 给
 $$
                       xs\le\frac{|x|^p}{p}+\frac{|s|^q}{q}.
 $$
@@ -2800,7 +2800,7 @@ $$
 
 <div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
 
-令 $y=x-a$，有
+**习题 50.3 解。** 令 $y=x-a$，有
 $$
  g^*(s)=\sup_y\bigl((s-b)y-f(y)+(s-b)a-c\bigr)
        =f^*(s-b)+a(s-b)-c .
@@ -2811,7 +2811,7 @@ $$
 
 <div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
 
-在 $x=0$，支撑斜率区间是 $[-1,1]$，所以 $|s|\le1$ 时最大点为零。对 $|s|>1$，最大点满足 $s=mx+\operatorname{sgn}(x)$，故
+**习题 50.4 解。** 在 $x=0$，支撑斜率区间是 $[-1,1]$，所以 $|s|\le1$ 时最大点为零。对 $|s|>1$，最大点满足 $s=mx+\operatorname{sgn}(x)$，故
 $$
  x(s)=\frac{\operatorname{sgn}(s)(|s|-1)_+}{m},
  \qquad f^*(s)=\frac{(|s|-1)_+^2}{2m}.
@@ -2822,7 +2822,7 @@ $$
 
 <div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
 
-若 $0\le s\le1$，在 $x\le0$ 有 $sx\le0$，在 $x\ge0$ 有 $(s-1)x\le0$，最大值零在 $x=0$ 取得。若 $s<0$，令 $x\to-\infty$；若 $s>1$，令 $x\to+\infty$；两者都得 $f^*(s)=+\infty$。所以 $f^{**}(x)=\sup_{0\le s\le1}sx$，等于 $x$ 当 $x\ge0$，等于零当 $x\le0$。在 $x=0$，区间 $[0,1]$ 中每个斜率都产生同一个最大值零，正是该角点的支撑斜率区间。
+**习题 50.5 解。** 若 $0\le s\le1$，在 $x\le0$ 有 $sx\le0$，在 $x\ge0$ 有 $(s-1)x\le0$，最大值零在 $x=0$ 取得。若 $s<0$，令 $x\to-\infty$；若 $s>1$，令 $x\to+\infty$；两者都得 $f^*(s)=+\infty$。所以 $f^{**}(x)=\sup_{0\le s\le1}sx$，等于 $x$ 当 $x\ge0$，等于零当 $x\le0$。在 $x=0$，区间 $[0,1]$ 中每个斜率都产生同一个最大值零，正是该角点的支撑斜率区间。
 
 </div>
 
@@ -2830,7 +2830,7 @@ $$
 
 <div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
 
-当 $|x|\le\lambda$，$x/\lambda\in[-1,1]=\partial f(0)$，故近端点为零。当 $x>\lambda$，取 $p=x-\lambda>0$ 满足式（51.2）；当 $x<-\lambda$，相应取 $p=x+\lambda$。代入目标得到
+**习题 51.1 解。** 当 $|x|\le\lambda$，$x/\lambda\in[-1,1]=\partial f(0)$，故近端点为零。当 $x>\lambda$，取 $p=x-\lambda>0$ 满足式（51.2）；当 $x<-\lambda$，相应取 $p=x+\lambda$。代入目标得到
 $$
  P_\lambda f(x)=\operatorname{sgn}(x)(|x|-\lambda)_+,\qquad
  E_\lambda f(x)=
@@ -2845,7 +2845,7 @@ $$
 
 <div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
 
-目标关于 $y$ 的导数为 $my+(y-x)/\lambda$，故
+**习题 51.2 解。** 目标关于 $y$ 的导数为 $my+(y-x)/\lambda$，故
 $$
  P_\lambda f(x)=\frac{x}{1+\lambda m},
  \qquad E_\lambda f(x)=\frac{m}{2(1+\lambda m)}x^2 .
@@ -2856,7 +2856,7 @@ $$
 
 <div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
 
-从 $b+(y-x)/\lambda=0$ 得 $P_\lambda f(x)=x-\lambda b$。代入得
+**习题 51.3 解。** 从 $b+(y-x)/\lambda=0$ 得 $P_\lambda f(x)=x-\lambda b$。代入得
 $$
  E_\lambda f(x)=b(x-\lambda b)+c+\lambda b^2/2
                =f(x)-\lambda b^2/2 .
@@ -2867,7 +2867,7 @@ $$
 
 <div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
 
-$f$ 在 $p<0$、$p=0$、$p>0$ 的支撑斜率分别为 $\{0\},[0,1],\{1\}$。所以近端点分别为 $x$（$x<0$）、$0$（$0\le x\le\lambda$）、$x-\lambda$（$x>\lambda$）。而 $f^*$ 是区间 $[0,1]$ 的指标凸函数，近端最小化是在此区间中找距离 $x/\lambda$ 最近的值：
+**习题 51.4 解。** $f$ 在 $p<0$、$p=0$、$p>0$ 的支撑斜率分别为 $\{0\},[0,1],\{1\}$。所以近端点分别为 $x$（$x<0$）、$0$（$0\le x\le\lambda$）、$x-\lambda$（$x>\lambda$）。而 $f^*$ 是区间 $[0,1]$ 的指标凸函数，近端最小化是在此区间中找距离 $x/\lambda$ 最近的值：
 $$
                 P_{1/\lambda}f^*(x/\lambda)=\max(0,\min(1,x/\lambda)).
 $$
@@ -2877,7 +2877,7 @@ $$
 
 <div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
 
-由第 1 题的包络公式，
+**习题 51.5 解。** 由第 1 题的包络公式，
 $$
           (E_\lambda f)'(c\lambda)=\max(-1,\min(1,c)).
 $$
@@ -2889,31 +2889,31 @@ $$
 
 <div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
 
-对任一分割，所有增量均非负，其两积分之和为 $1$，所以增量的 $p$ 次幂和至多为一，单段分割达到这个值。因此 $V_p=1$。在 $N$ 等分上，每个增量不超过 $2/N$，故幂和至多 $(2/N)^{p-1}$ 乘增量和一。只要 $p>1$，该上界便趋零。
+**习题 52.1 解。** 对任一分割，所有增量均非负，其两积分之和为 $1$，所以增量的 $p$ 次幂和至多为一，单段分割达到这个值。因此 $V_p=1$。在 $N$ 等分上，每个增量不超过 $2/N$，故幂和至多 $(2/N)^{p-1}$ 乘增量和一。只要 $p>1$，该上界便趋零。
 
 </div>
 
 <div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
 
-第52.3节的精确变差公式给出 $V_p^p=2\sum_{j\ge1}j^{-p/2}$。所以 $V_1,V_2$ 都无穷，$V_3$ 有限。改变中点值后的平方和与 $\sum_{j\ge2}1/[j(\log j)^{2\beta}]$ 的收敛性相同；积分中代换 $u=\log x$ 后，相应尾积分等于 $\int u^{-2\beta}\,du$。故 $V_2<\infty$ 当且仅当 $\beta>1/2$，临界值 $\beta=1/2$ 时发散。
+**习题 52.2 解。** 第52.3节的精确变差公式给出 $V_p^p=2\sum_{j\ge1}j^{-p/2}$。所以 $V_1,V_2$ 都无穷，$V_3$ 有限。改变中点值后的平方和与 $\sum_{j\ge2}1/[j(\log j)^{2\beta}]$ 的收敛性相同；积分中代换 $u=\log x$ 后，相应尾积分等于 $\int u^{-2\beta}\,du$。故 $V_2<\infty$ 当且仅当 $\beta>1/2$，临界值 $\beta=1/2$ 时发散。
 
 </div>
 
 <div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
 
-若 $s\le t$，则 $(\sqrt t-\sqrt s)^2\le t-s$，因为展开后只需 $s\le\sqrt{ts}$。这给出 $1/2$-Hölder 界。令 $s=0$，相应 Lipschitz 比为 $1/\sqrt t$，趋于无穷。由于 $f$ 单调，任一分割的绝对增量和等于 $f(1)-f(0)=1$，故 $p$ 次幂和至多一；单段分割达到上界，所以每个 $V_p$ 都等于一。
+**习题 52.3 解。** 若 $s\le t$，则 $(\sqrt t-\sqrt s)^2\le t-s$，因为展开后只需 $s\le\sqrt{ts}$。这给出 $1/2$-Hölder 界。令 $s=0$，相应 Lipschitz 比为 $1/\sqrt t$，趋于无穷。由于 $f$ 单调，任一分割的绝对增量和等于 $f(1)-f(0)=1$，故 $p$ 次幂和至多一；单段分割达到上界，所以每个 $V_p$ 都等于一。
 
 </div>
 
 <div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
 
-任取 $[c,d]$ 的分割，其像为一个非减的有限点列；删除重复点只会删除零增量。留下的点构成 $[a,b]$ 的分割，故 $V_p(f\circ\phi)\le V_p(f)$。反过来，对 $[a,b]$ 的任一严格递增分割，满射保证每个内点有原像。不同像值的任意原像均具有与像值相同的严格顺序，端点可选 $c,d$。由此构造原区间的分割且不改变其增量，得到反向不等式。恒值区间仅在第一步中产生重复点。
+**习题 52.4 解。** 任取 $[c,d]$ 的分割，其像为一个非减的有限点列；删除重复点只会删除零增量。留下的点构成 $[a,b]$ 的分割，故 $V_p(f\circ\phi)\le V_p(f)$。反过来，对 $[a,b]$ 的任一严格递增分割，满射保证每个内点有原像。不同像值的任意原像均具有与像值相同的严格顺序，端点可选 $c,d$。由此构造原区间的分割且不改变其增量，得到反向不等式。恒值区间仅在第一步中产生重复点。
 
 </div>
 
 <div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
 
-各三角形区间的中点值均为 $N^{-1/p}$，故 $\|f_N\|_\infty=N^{-1/p}\to0$。第52.3节的有限区间个数情形同样适用，给
+**习题 52.5 解。** 各三角形区间的中点值均为 $N^{-1/p}$，故 $\|f_N\|_\infty=N^{-1/p}\to0$。第52.3节的有限区间个数情形同样适用，给
 
 $$
 V_p(f_N)^p=2N(N^{-1/p})^p=2,\qquad
@@ -2928,13 +2928,13 @@ $$
 
 <div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
 
-对任一小段，用均值定理得 $g(t_j)-g(t_{j-1})=2\xi_j(t_j-t_{j-1})$，其中 $\xi_j$ 在该小段内。左端点和与 $2t^2$ 的 Riemann 和只相差一个随网格直径趋零的误差项：$|t_{j-1}-\xi_j|$ 不超过网格直径。故 $\int_0^1 f\,dg=\int_0^1 2t^2\,dt=2/3$。$df$ 的每段增量就是时间增量，另一积分直接化成 $\int_0^1 t^2\,dt=1/3$。两积分之和为 $1$，等于两端乘积之差。
+**习题 53.1 解。** 对任一小段，用均值定理得 $g(t_j)-g(t_{j-1})=2\xi_j(t_j-t_{j-1})$，其中 $\xi_j$ 在该小段内。左端点和与 $2t^2$ 的 Riemann 和只相差一个随网格直径趋零的误差项：$|t_{j-1}-\xi_j|$ 不超过网格直径。故 $\int_0^1 f\,dg=\int_0^1 2t^2\,dt=2/3$。$df$ 的每段增量就是时间增量，另一积分直接化成 $\int_0^1 t^2\,dt=1/3$。两积分之和为 $1$，等于两端乘积之差。
 
 </div>
 
 <div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
 
-连续实函数 $f$ 的值域为紧区间，故 $\Phi'$ 在该区间上由有界 $\Phi''$ 给出 Lipschitz 界，故 $\Phi'\circ f$ 有有限 $p$-变差。于是因 $2/p>1$，Young 积分存在。在分割上逐段用 Taylor 公式，$\Phi(f(t_j))-\Phi(f(t_{j-1}))$ 与 $\Phi'(f(t_{j-1}))\Delta f_j$ 的差至多为 $(\sup|\Phi''|)\,|\Delta f_j|^2/2$。而
+**习题 53.2 解。** 连续实函数 $f$ 的值域为紧区间，故 $\Phi'$ 在该区间上由有界 $\Phi''$ 给出 Lipschitz 界，故 $\Phi'\circ f$ 有有限 $p$-变差。于是因 $2/p>1$，Young 积分存在。在分割上逐段用 Taylor 公式，$\Phi(f(t_j))-\Phi(f(t_{j-1}))$ 与 $\Phi'(f(t_{j-1}))\Delta f_j$ 的差至多为 $(\sup|\Phi''|)\,|\Delta f_j|^2/2$。而
 
 $$
 \sum_j|\Delta f_j|^2\le
@@ -2947,13 +2947,13 @@ $$
 
 <div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
 
-记 $\omega_f(\delta)=\sup_{|u-v|\le\delta}|f(u)-f(v)|$。对网格直径至多 $\delta$ 的分割，比较其标记和与任何细化的标记和。在一段原区间里，将原标记点的函数值分别乘以各细化子段的积分函数增量，其总和等于原段贡献；将其替换为各细化子段的标记点后，每项改变的绝对值不超过 $\omega_f(\delta)|\Delta g|$。从而整体误差至多 $\omega_f(\delta)V_1(g)$。任意两个细分割均可与其公共细化比较，此界趋零，故存在与标记无关的极限。证明无需假设 $f$ 具有有限 $p$-变差。
+**习题 53.3 解。** 记 $\omega_f(\delta)=\sup_{|u-v|\le\delta}|f(u)-f(v)|$。对网格直径至多 $\delta$ 的分割，比较其标记和与任何细化的标记和。在一段原区间里，将原标记点的函数值分别乘以各细化子段的积分函数增量，其总和等于原段贡献；将其替换为各细化子段的标记点后，每项改变的绝对值不超过 $\omega_f(\delta)|\Delta g|$。从而整体误差至多 $\omega_f(\delta)V_1(g)$。任意两个细分割均可与其公共细化比较，此界趋零，故存在与标记无关的极限。证明无需假设 $f$ 具有有限 $p$-变差。
 
 </div>
 
 <div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
 
-对任意 $0<\gamma<1$，系数为 $2^{-k\gamma}$ 的这类正弦或余弦级数满足
+**习题 53.4 解。** 对任意 $0<\gamma<1$，系数为 $2^{-k\gamma}$ 的这类正弦或余弦级数满足
 
 $$
 \sum_{2^kh\le1} h\,2^{k(1-\gamma)}
@@ -2967,7 +2967,7 @@ $$
 
 <div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
 
-先在每个固定分割上取函数值极限，再取上确界，得 $V_p(f)\le\liminf_n V_p(f_n)<\infty$，故各份积分都存在。选 $p'>p$，仍满足 $1/p'+1/q>1$。令 $h_n=f_n-f$；由 Minkowski 不等式知其 $p$-变差一致有界，于是
+**习题 53.5 解。** 先在每个固定分割上取函数值极限，再取上确界，得 $V_p(f)\le\liminf_n V_p(f_n)<\infty$，故各份积分都存在。选 $p'>p$，仍满足 $1/p'+1/q>1$。令 $h_n=f_n-f$；由 Minkowski 不等式知其 $p$-变差一致有界，于是
 
 $$
 V_{p'}(h_n)^{p'}\le
@@ -2982,25 +2982,25 @@ $$
 
 <div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
 
-对任意 $\epsilon>0$，选整数 $m$ 使 $M/m<\epsilon$。当 $\|x\|<r/m$ 时，有 $\|A(x)\|=\|A(mx)\|/m\le M/m$。所以 $A$ 在零点连续，实线性由有理齐次性取极限得到。对非零 $x$，任取 $0<t<r/\|x\|$，实齐次性给 $t\|A(x)\|=\|A(tx)\|\le M$。让 $t$ 从下方趋于 $r/\|x\|$，得到所求算子范数界。
+**习题 54.1 解。** 对任意 $\epsilon>0$，选整数 $m$ 使 $M/m<\epsilon$。当 $\|x\|<r/m$ 时，有 $\|A(x)\|=\|A(mx)\|/m\le M/m$。所以 $A$ 在零点连续，实线性由有理齐次性取极限得到。对非零 $x$，任取 $0<t<r/\|x\|$，实齐次性给 $t\|A(x)\|=\|A(tx)\|\le M$。让 $t$ 从下方趋于 $r/\|x\|$，得到所求算子范数界。
 
 </div>
 
 <div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
 
-复共轭映射 $z\mapsto\overline z$ 连续且可加，却将 $i$ 映为 $-i$，所以并非复线性。设 $A_n(x)=2^{-n}f(2^n x)$，若复结构缺陷一致不超过 $C$，则 $\|A_n(ix)-iA_n(x)\|\le2^{-n}C$。取极限得 $A(ix)=iA(x)$。$f$ 的局部有界性转移给与它一致接近的 $A$，故 $A$ 已实线性；加上与乘 $i$ 对易，即是复线性。
+**习题 54.2 解。** 复共轭映射 $z\mapsto\overline z$ 连续且可加，却将 $i$ 映为 $-i$，所以并非复线性。设 $A_n(x)=2^{-n}f(2^n x)$，若复结构缺陷一致不超过 $C$，则 $\|A_n(ix)-iA_n(x)\|\le2^{-n}C$。取极限得 $A(ix)=iA(x)$。$f$ 的局部有界性转移给与它一致接近的 $A$，故 $A$ 已实线性；加上与乘 $i$ 对易，即是复线性。
 
 </div>
 
 <div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
 
-同号非零输入的加法缺陷绝对值为 $\delta$。异号输入处的两个函数值相互抵消，故缺陷就是 $f(x+y)$，其模至多 $\delta$；若某输入为零则缺陷为零。因此最大缺陷恰为 $\delta$。若加法 $A$ 与有界函数 $f$ 的差在全定义域有界，则 $A$ 自己也有界；利用 $A(nx)=nA(x)$ 可知只能为零。于是最小一致误差就是 $\|f\|_\infty=\delta$，确实达到 Hyers 上界。
+**习题 54.3 解。** 同号非零输入的加法缺陷绝对值为 $\delta$。异号输入处的两个函数值相互抵消，故缺陷就是 $f(x+y)$，其模至多 $\delta$；若某输入为零则缺陷为零。因此最大缺陷恰为 $\delta$。若加法 $A$ 与有界函数 $f$ 的差在全定义域有界，则 $A$ 自己也有界；利用 $A(nx)=nA(x)$ 可知只能为零。于是最小一致误差就是 $\|f\|_\infty=\delta$，确实达到 Hyers 上界。
 
 </div>
 
 <div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
 
-分别将中点条件应用于输入对 $(x,y)$ 与 $(x+y,0)$，借 $f(0)=0$ 得到
+**习题 54.4 解。** 分别将中点条件应用于输入对 $(x,y)$ 与 $(x+y,0)$，借 $f(0)=0$ 得到
 
 $$
 \left\|f((x+y)/2)-\tfrac12(f(x)+f(y))\right\|\le\epsilon,\qquad
@@ -3013,7 +3013,7 @@ $$
 
 <div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
 
-令实轴上的 $f(x)=|x|$。它满足 $f(2x)=2f(x)$，所以 $A_n=f$；但 $f(1)+f(-1)=2\ne f(0)$。放大的输入对 $(2^n,-2^n)$ 的缺陷模是 $2^{n+1}$，除以 $2^n$ 后仍为 $2$，并未趋零。因此失败的是用统一缺陷界证明极限可加的那一步，二倍条件只保证了这条极限的存在。
+**习题 54.5 解。** 令实轴上的 $f(x)=|x|$。它满足 $f(2x)=2f(x)$，所以 $A_n=f$；但 $f(1)+f(-1)=2\ne f(0)$。放大的输入对 $(2^n,-2^n)$ 的缺陷模是 $2^{n+1}$，除以 $2^n$ 后仍为 $2$，并未趋零。因此失败的是用统一缺陷界证明极限可加的那一步，二倍条件只保证了这条极限的存在。
 
 </div>
 

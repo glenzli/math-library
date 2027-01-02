@@ -266,27 +266,27 @@
     {
       "id": "laplace-stieltjes-abelian-and-karamata-tauberian",
       "file": "49_laplace_stieltjes_abelian_and_karamata_tauberian.md",
-      "title": "第四十九章　Laplace 尾部与累积质量：什么时候能从变换反推原来的增长"
+      "title": "第四十九章　Laplace–Stieltjes 变换与 Karamata 型 Tauber 定理"
     },
     {
       "id": "fenchel-conjugates-and-strong-convexity",
       "file": "50_fenchel_conjugates_and_strong_convexity.md",
-      "title": "第五十章　Fenchel 共轭：不用横坐标，怎样用支撑直线重建凸函数"
+      "title": "第五十章　Fenchel 共轭、次微分与强凸性"
     },
     {
       "id": "moreau-envelopes-and-proximal-splitting",
       "file": "51_moreau_envelopes_and_proximal_splitting.md",
-      "title": "第五十一章　Moreau 包络：把一个角点磨平，同时记住原函数的斜率"
+      "title": "第五十一章　Moreau 包络与近端映射"
     },
     {
       "id": "p-variation-and-continuous-oscillation",
       "file": "52_p_variation_and_continuous_oscillation.md",
-      "title": "第五十二章　$p$-变差：怎样量连续函数的总振荡"
+      "title": "第五十二章　$p$-变差及其基本性质"
     },
     {
       "id": "young-integration-and-critical-counterexample",
       "file": "53_young_integration_and_critical_counterexample.md",
-      "title": "第五十三章　Young 积分：粗糙增量何时仍能相乘"
+      "title": "第五十三章　Young 积分与临界指数反例"
     },
     {
       "id": "cauchy-additive-equation-and-hyers-stability",
