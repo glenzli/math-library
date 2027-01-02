@@ -1693,7 +1693,7 @@ $\operatorname{Cov}^*(X_1^*,\bar X_3^*)=\operatorname{Var}^*(X_1^*)/3=8/9$，因
 
 <div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
 
-**24.4** 对 $y>0$，$(1-\Pr(X>\theta-y n^{-1/\beta}))^n\to e^{-c y^\beta}$，所以这就是真实归一误差的极限尾。照正文，对确定阈值 $\theta-zm^{-1/\beta}$ 数右尾频数 $C(z)$。其均值为 $n$ 乘上 $\Pr(X>\theta-zm^{-1/\beta})\sim cz^\beta/m$；$\operatorname{Var}((m/n)C(z))\le (m^2/n)\Pr(X>\theta-zm^{-1/\beta})\to0$。连续性保证用严格还是非严格比较不影响这个固定阈值的计数几乎处处性质，因此 $(m/n)C(z)\to cz^\beta$ 依概率。随机阈值 $M_n-y m^{-1/\beta}$ 等于 $\theta-[y+m^{1/\beta}(\theta-M_n)]m^{-1/\beta}$。括号内趋于 $y$，因为真实误差 $n^{1/\beta}(\theta-M_n)$ 紧而 $(m/n)^{1/\beta}\to0$。利用相邻的固定 $z$ 对计数作单调夹逼，再令其趋于 $y$，再取全体 $m$ 次都低于阈值的条件概率 $(1-C/n)^m$，其极限为 $e^{-c y^\beta}$。需要严格下尾时用“至少为阈值”的计数，同一夹逼仍成立。极限从正侧连续地趋于一，给出零处的分布函数收敛；负侧归一误差不会出现。
+**24.4** 对 $y>0$，$(1-\Pr(X>\theta-y n^{-1/\beta}))^n\to e^{-c y^\beta}$，所以这就是真实归一误差的极限尾。照正文，对确定阈值 $\theta-zm^{-1/\beta}$ 数右尾频数 $C(z)$。其均值为 $n$ 乘上 $\Pr(X>\theta-zm^{-1/\beta})\sim cz^\beta/m$；$\operatorname{Var}((m/n)C(z))\le (m^2/n)\Pr(X>\theta-zm^{-1/\beta})\to0$。连续性保证用严格还是非严格比较不影响这个固定阈值的计数几乎处处性质，因此 $(m/n)C(z)\to cz^\beta$ 依概率。随机阈值 $M_n-y m^{-1/\beta}$ 等于 $\theta-[y+m^{1/\beta}(\theta-M_n)]m^{-1/\beta}$。括号内趋于 $y$，因为真实误差 $n^{1/\beta}(\theta-M_n)$ 紧而 $(m/n)^{1/\beta}\to0$。利用相邻的固定 $z$ 对计数作单调夹逼，再令其趋于 $y$，再取全体 $m$ 次都低于阈值的条件概率 $(1-C/n)^m$，其极限为 $e^{-c y^\beta}$。计算归一误差的严格上尾事件时，重抽观测必须全部严格低于阈值，故尾频数应计入达到或超过阈值的观测；上述夹逼同样适用。极限从正侧连续地趋于一，给出零处的分布函数收敛；负侧归一误差不会出现。
 
 </div>
 
