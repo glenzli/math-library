@@ -4,7 +4,7 @@
 
 ## 22.1　两侧的正谱把 Sylvester 方程锁定
 
-**引理 22.1（正定左右系数）。** 设 $S,T$ 是正定 Hermitian 矩阵，最小特征值分别为 $s,t>0$。对任意同尺寸矩阵 $E$，方程 $SX+XT=E$ 有唯一解
+**引理 22.1（正定左右系数）。** 设 $S,T$ 是同阶正定 Hermitian 矩阵，最小特征值分别为 $s,t>0$。对任意同阶矩阵 $E$，方程 $SX+XT=E$ 有唯一解
 $$
 X=\int_0^\infty e^{-uS}E e^{-uT}\,du ,
 \qquad
@@ -50,7 +50,7 @@ $$
 \tag{22.4}
 $$
 
-**证明。** 先设 $A,B$ 正定且 $A\preceq B$。沿 $A_\theta=A+\theta(B-A)$，每个矩阵仍正定。平方根沿方向 $E=B-A$ 的导数由 (22.1) 给出，被积矩阵 $e^{-uS}E e^{-uS}$ 均为半正定。于是对任意固定向量 $v$，实值函数 $v^*A_\theta^{1/2}v$ 的导数非负，故是非降函数。这证明正定情形保序。在半正定情形，把两边都加 $\epsilon I$ 再令 $\epsilon\downarrow0$；对同一矩阵与其平移，标量界 $0\le\sqrt{\lambda+\epsilon}-\sqrt\lambda\le\sqrt\epsilon$ 可按同一组谱投影直接应用，故其平方根范数收敛，由半正定锥的闭性，保序关系仍成立。
+**证明。** 先设 $A,B$ 正定且 $A\preceq B$。沿 $A_\theta=A+\theta(B-A)$，每个矩阵仍正定。在每个 $\theta\in[0,1]$ 处记 $S=A_\theta^{1/2}$。由定理 22.2，平方根沿方向 $E=B-A$ 的导数满足 $SX+XS=E$，再应用 (22.1) 的积分表示，其中每个被积矩阵 $e^{-uS}E e^{-uS}$ 均为半正定，故导数亦为半正定。于是对任意固定向量 $v$，实值函数 $v^*A_\theta^{1/2}v$ 的导数非负，故是非降函数。这证明正定情形保序。在半正定情形，把两边都加 $\epsilon I$ 再令 $\epsilon\downarrow0$；对同一矩阵与其平移，标量界 $0\le\sqrt{\lambda+\epsilon}-\sqrt\lambda\le\sqrt\epsilon$ 可按同一组谱投影直接应用，故其平方根范数收敛，由半正定锥的闭性，保序关系仍成立。
 
 令 $\delta=\|A-B\|_{\rm op}$，则 $A\preceq B+\delta I$。由保序和在 $B$ 的谱上使用 $\sqrt{\lambda+\delta}\le\sqrt\lambda+\sqrt\delta$，得 $A^{1/2}\preceq B^{1/2}+\sqrt\delta I$。交换 $A,B$ 可得反向估计，所以差的谱全部落在 $[-\sqrt\delta,\sqrt\delta]$，即 (22.4)。等号可由标量 $B=0,A=\delta$ 取到。这表明在包含零谱的半正定矩阵范围内，Hölder 指数 $1/2$ 不可统一提高。
 

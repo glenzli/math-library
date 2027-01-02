@@ -34,7 +34,7 @@ $$
 $$
 g=\sigma_k(A)-\sigma_{k+1}(A)>0,\qquad \varepsilon<g.
 $$
-设 $P$ 为 $\mathcal H(A)$ 的最大的 $k$ 个正特征值对应的谱投影，$\widetilde W$ 的列为 $\mathcal H(\widetilde A)$ 的前 $k$ 个正单位特征向量。前者的选定谱块与其余谱分离，后者的边界特征值有重数时可选取相应的任意一组标准正交的 $k$ 个特征向量。
+设 $P$ 为 $\mathcal H(A)$ 的前 $k$ 个正特征值（按非增次序计重数）对应的谱投影，$\widetilde W$ 的列为 $\mathcal H(\widetilde A)$ 的前 $k$ 个正单位特征向量。前者的选定谱块与其余谱分离，后者的边界特征值有重数时，可在相应特征空间中任选所需维数的子空间并取标准正交基。由命题 20.1，所选扰动奇异值均为正。对于任意这样的标准正交特征向量组，将一列写为 $w_i=(a_i,b_i)$，其正特征值为 $\sigma_i$，则 $\widetilde A b_i=\sigma_i a_i$、$\widetilde A^*a_i=\sigma_i b_i$，从而 $\|a_i\|^2=\|b_i\|^2=1/2$。若两列的特征值不同，$a_i,a_j$ 分别属于 $\widetilde A\widetilde A^*$ 的不同特征空间，$b_i,b_j$ 分别属于 $\widetilde A^*\widetilde A$ 的不同特征空间，故各自正交；若两列特征值相同，则由上述两个方程及伴随关系得 $\langle a_i,a_j\rangle=\langle b_i,b_j\rangle$，而正交的 $w_i,w_j$ 使两项之和为零，故各自亦正交。因此令 $\widetilde u_i=\sqrt2a_i$、$\widetilde v_i=\sqrt2b_i$ 即得成对的标准正交左右奇异向量。后文的 $\widetilde U,\widetilde V$ 均由这同一选择得到，所以 $\widetilde W=\begin{pmatrix}\widetilde U\\\widetilde V\end{pmatrix}/\sqrt2$。
 
 **定理 20.3（跨谱间隔的子空间误差）。** 有
 $$

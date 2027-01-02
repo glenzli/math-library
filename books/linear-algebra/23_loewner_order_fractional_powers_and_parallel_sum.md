@@ -46,7 +46,7 @@ $$
 \operatorname{Ran}(A:B)=\operatorname{Ran}A\cap\operatorname{Ran}B . \tag{23.3}
 $$
 
-**证明。** 令 $z=x-y$，目标二次型为 $y^T U y-2y^T Bx+x^T Bx$。因为正半定二次型为零当且仅当对应矩阵把该向量变成零，所以 $\ker U=\ker A\cap\ker B$。于是 $Bx$ 与 $\ker U$ 正交，$Uy=Bx$ 有解，例如 $y_0=U^\dagger Bx$。代入 $y=y_0+h$，目标值的增量为 $h^T U h\ge0$，因此最小值为 $x^T(B-BU^\dagger B)x$。由于 $BU^\dagger U=B$，矩阵 $B-BU^\dagger B=BU^\dagger A$；左边对称，右边取转置即为 $AU^\dagger B$。由最小值表示可直接推出非负性、交换 $y,z$ 的对称性和两变量的单调性。若两个矩阵均正定，则 $B^{-1}UA^{-1}=A^{-1}+B^{-1}$，求逆得到 $AU^{-1}B$。最后，最小值为零当且仅当能将 $x$ 分成两个分别位于 $\ker A,\ker B$ 的向量，故得核；对称矩阵的值域是核的正交补，再取正交补得到值域式。
+**证明。** 令 $z=x-y$，目标二次型为 $y^T U y-2y^T Bx+x^T Bx$。因为正半定二次型为零当且仅当对应矩阵把该向量变成零，所以 $\ker U=\ker A\cap\ker B$。于是 $Bx$ 与 $\ker U$ 正交，$Uy=Bx$ 有解，例如 $y_0=U^\dagger Bx$。代入 $y=y_0+h$，目标值的增量为 $h^T U h\ge0$，因此最小值为 $x^T(B-BU^\dagger B)x$。由第九章的广义逆投影公式，$U^\dagger U$ 为到 $(\ker U)^\perp$ 的正交投影。因为 $\ker U\subseteq\ker B$，故 $B(I-U^\dagger U)=0$，即 $BU^\dagger U=B$；于是矩阵 $B-BU^\dagger B=BU^\dagger A$；左边对称，右边取转置即为 $AU^\dagger B$。由最小值表示可直接推出非负性、交换 $y,z$ 的对称性和两变量的单调性。若两个矩阵均正定，则 $B^{-1}UA^{-1}=A^{-1}+B^{-1}$，求逆得到 $AU^{-1}B$。最后，最小值为零当且仅当能将 $x$ 分成两个分别位于 $\ker A,\ker B$ 的向量，故得核；对称矩阵的值域是核的正交补，再取正交补得到值域式。
 
 该运算即 [Anderson 与 Duffin 的矩阵并联和](https://doi.org/10.1016/0022-247X(69)90200-5)。其调和平均是 $2(A:B)$，因而两个相等的正定矩阵 $A=B$ 的调和平均等于 $A$，而非 $A/2$。即使两个半正定矩阵均非零，若其值域交为零空间，并联和仍为零矩阵；该充要条件由 (23.3) 给出。
 
