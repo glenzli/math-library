@@ -71,7 +71,7 @@ $$
 
 ## 82.4 p 次运输成本的 Wasserstein 重心
 
-更一般地固定 $p\in(1,\infty)$，此时设 $\mu_1,\ldots,\mu_r\in\mathcal P_p(\mathbb R)$，权重仍为正且和为一，考虑在 $\mathcal P_p(\mathbb R)$ 中最小化 $\nu\mapsto\sum_i\lambda_i W_p(\nu,\mu_i)^p$。这个矩假设与前节的二阶矩假设须区分：当 $p>2$，仅有二阶矩有限未必足够。对每个 $u\in(0,1)$，令 $a_i=Q_i(u)$，点态问题是最小化
+进一步固定 $p\in(1,\infty)$，设 $\mu_1,\ldots,\mu_r\in\mathcal P_p(\mathbb R)$，权重仍为正且和为一，考虑在 $\mathcal P_p(\mathbb R)$ 中最小化 $\nu\mapsto\sum_i\lambda_i W_p(\nu,\mu_i)^p$。该矩假设不可直接以之前的二阶矩假设代替：当 $p>2$，仅有二阶矩有限未必足够。对每个 $u\in(0,1)$，令 $a_i=Q_i(u)$，逐点最小化问题是最小化
 
 $$
 \Phi_u(q)=\sum_i\lambda_i|q-a_i|^p.
@@ -85,7 +85,7 @@ $$
 
 唯一确定。若 $u<v$，每个 $Q_i(u)\le Q_i(v)$，故对每个固定的 $q$，方程左端（对应 $u$）不小于参数 $v$ 时的相应函数值。它们作为 $q$ 的函数严格递增，零点因此满足 $q(u)\le q(v)$。于是 $q$ 是非减函数，且 $|q(u)|^p\le\sum_i|Q_i(u)|^p$，故属于 $\mathcal C_p$。它满足逐点最小性，故对参数积分后得到最优概率测度 $q_\#du$；任何在正测度集上不同于 $q(u)$的候选分位数具有严格较大的积分目标值，故唯一。
 
-对于 $p=1$，设各 $\mu_i\in\mathcal P_1(\mathbb R)$，逐点目标为 $\Phi_u(q)=\sum_i\lambda_i|q-Q_i(u)|$，其最小值点恰为加权中位数，即左右严格一侧的总权重各不超过 $1/2$。这可通过次梯度区间 $\sum_{a_i<q}\lambda_i-\sum_{a_i>q}\lambda_i+[-\sum_{a_i=q}\lambda_i,\sum_{a_i=q}\lambda_i]$ 是否包含零来核对。选择最小的加权中位数
+对于 $p=1$，设各 $\mu_i\in\mathcal P_1(\mathbb R)$，逐点目标函数为 $\Phi_u(q)=\sum_i\lambda_i|q-Q_i(u)|$，其最小点为加权中位数，即严格小于或大于中位数的节点总权重分别不超过 $1/2$。这可通过次梯度区间 $\sum_{a_i<q}\lambda_i-\sum_{a_i>q}\lambda_i+[-\sum_{a_i=q}\lambda_i,\sum_{a_i=q}\lambda_i]$ 含零的充要条件验证。选择最小的加权中位数
 
 $$
 q(u)=\inf\{t:\sum_i\lambda_i\mathbf1_{\{Q_i(u)\le t\}}\ge1/2\}
@@ -115,7 +115,7 @@ $$
 
 <div data-mb-exercise="ch82-ex04">
 
-对 $1<p<\infty$ 和 $\mu_i\in\mathcal P_p(\mathbb R)$，证明点态 p 次损失最小值点存在唯一、随分位数参数非减，且具有有限 $p$ 阶矩，因而构成真实 Wasserstein 重心；核对 $p=2$ 的特例。
+对 $1<p<\infty$ 和 $\mu_i\in\mathcal P_p(\mathbb R)$，证明逐点 p 次损失存在唯一最小点、随分位数参数非减，且具有有限 $p$ 阶矩，故其推前分布为 Wasserstein 重心；核对 $p=2$ 的特例。
 
 </div>
 
