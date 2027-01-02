@@ -61,17 +61,17 @@ $$
 $$
 右侧梯度能量为 $2C\epsilon^2\mu|\nabla g|^2$。同样得到常数为 $C$ 的 Poincaré 不等式。因此两类不等式均蕴含该方差估计。
 
-对于一次运输熵 $W_1^2\le2C H$，即使在这里的非紧空间，仍可对任意有界 Lipschitz 函数 $g$ 直接得到第113章的中心化指数界。事实上令 $M(s)=\mu(e^{s(g-\mu g)})$，取概率 $d\nu_s=e^{s(g-\mu g)}d\mu/M(s)$；它的密度有界，故仍有有限二阶矩。对任意耦合积分 Lipschitz 差值并取下确界，有 $|\nu_s g-\mu g|\le\operatorname{Lip}(g)W_1(\nu_s,\mu)$。由相对熵定义及假设，
+对于一次运输熵不等式 $W_1^2\le2C H$，在非紧空间中也可对任意有界 Lipschitz 函数 $g$ 直接得到第113章的中心化指数矩不等式。事实上令 $M(s)=\mu(e^{s(g-\mu g)})$，定义概率测度 $d\nu_s=e^{s(g-\mu g)}d\mu/M(s)$；它的密度有界，故仍有有限二阶矩。对任意耦合积分 Lipschitz 函数的差值并取下确界，有 $|\nu_s g-\mu g|\le\operatorname{Lip}(g)W_1(\nu_s,\mu)$。由相对熵定义及假设，
 $$
 \log M(s)=s(\nu_sg-\mu g)-H(\nu_s\mid\mu)
 \le |s|\operatorname{Lip}(g) W_1(\nu_s,\mu)-\frac{W_1(\nu_s,\mu)^2}{2C}
 \le \frac{C s^2\operatorname{Lip}(g)^2}{2}.
 $$
-在小参数处只直接给 $\operatorname{Var}_\mu g\le C\,\operatorname{Lip}(g)^2$，不是对梯度局部能量的积分。这个区别不能忽略。例如 $\mu=(\delta_0+\delta_1)/2$ 在 $\mathbb R$ 上满足 $T_1(1/4)$：任意有限熵概率必支撑在两点上，熵与距离按第113章计算。取 $g(x)=\cos(\pi x)$，有 $\operatorname{Var}_\mu g=1$，但 $g'(0)=g'(1)=0$，能量为零。不可能有有限常数 Poincaré 不等式。这也说明在一般支撑的测度上，明确采用何种梯度结构是实质条件；这里明确采用实函数的环境 Euclidean 导数。
+在参数零处展开，仅得方差估计 $\operatorname{Var}_\mu g\le C\,\operatorname{Lip}(g)^2$，而非梯度能量的积分估计。例如，$\mu=(\delta_0+\delta_1)/2$ 在 $\mathbb R$ 上满足 $T_1(1/4)$：任意有限熵概率测度必集中于该两点，熵与距离按第113章计算。取 $g(x)=\cos(\pi x)$，有 $\operatorname{Var}_\mu g=1$，但 $g'(0)=g'(1)=0$，梯度能量为零。因此不存在有限的 Poincaré 常数。这里使用实函数的环境欧氏梯度；若改用离散梯度，则是另一不等式。
 
 ## 115.3 方差分解与 Poincaré 常数的张量化
 
-现在直接从 Poincaré 出发，不再假定运输或熵条件。设各因子 $\mu_i$ 位于 $\mathbb R^{d_i}$，在有界 $C^2$ 函数及其有界一二阶导数类上满足常数 $C_i$ 的 Poincaré 不等式，$i=1,\ldots,n$。对两个独立因子及有界 $C^2$ 函数 $F(x,y)$，其一二阶导数也有界，方差分解恒等式为
+本节仅假设 Poincaré 不等式成立。设各因子概率测度 $\mu_i$ 位于 $\mathbb R^{d_i}$，在有界 $C^2$ 函数及其有界一、二阶导数类上满足常数 $C_i$ 的 Poincaré 不等式，$i=1,\ldots,n$。对两个独立因子及有界 $C^2$ 函数 $F(x,y)$，其一、二阶导数也有界，方差分解恒等式为
 $$
 \operatorname{Var}_{\mu_1\otimes\mu_2}F
 =\int\operatorname{Var}_{\mu_1}(F(\cdot,y))d\mu_2(y)

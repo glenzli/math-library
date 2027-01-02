@@ -6793,7 +6793,7 @@ $$
 
 <div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
 
-设 $Z=g-\mu g$、$M(t)=\mu e^{tZ}$。对有界且一二阶导数有界的光滑 $g$，$e^{tZ/2}$ 是合格测试，梯度为 $(t/2)e^{tZ/2}\nabla g$，因而
+设 $Z=g-\mu g$、$M(t)=\mu e^{tZ}$。对有界且一二阶导数有界的光滑 $g$，$e^{tZ/2}$ 属于测试函数类，梯度为 $(t/2)e^{tZ/2}\nabla g$，因而
 $$
 M(t)-M(t/2)^2\le Ct^2L^2M(t)/4=aM(t).
 $$
@@ -6801,7 +6801,7 @@ $a=CL^2t^2/4<1$，故取对数有 $\log M(t)\le2\log M(t/2)-\log(1-a)$。归纳 
 $$
 \log M(t)\le 2^m\log M(t/2^m)+\sum_{j=0}^{m-1}2^j[-\log(1-a/4^j)].
 $$
-中心化、$Z$ 有界给 $\log M(v)=O(v^2)$，首项趋零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $L>0$ 且 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
+由于中心化且 $Z$ 有界，得到 $\log M(v)=O(v^2)$，首项趋于零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $L>0$ 且 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
 
 对无界 Lipschitz $g$，因有限一阶矩 $|g(x)|\le |g(0)|+L|x|$ 可积。截断 $g_R=\max(-R,\min(R,g))$ 仍为 $L$-Lipschitz，卷积逼近得到有界、导数至二阶有界的光滑函数 $g_{R,\eta}$，Lipschitz 常数不增，卷积半径 $\eta\downarrow0$ 时一致收敛至 $g_R$。指数矩估计先推广至 $g_R$。随 $R\uparrow\infty$，$|g_R|\le |g|$、$\mu g_R\to\mu g$，故由 Fatou 引理得 $\mu e^{t(g-\mu g)}\le e^{CL^2t^2}$ 于同一参数范围。
 
