@@ -29,11 +29,11 @@ $$
 
 该交换只涉及有限项的积分，每一项在相应正参数有限，故有限差分与积分可以交换。又 $f\circ\psi$ 光滑，故除以 $h^k$ 后令 $h\downarrow0$ 得各阶交错导数非负，零阶亦非负。因此 $f\circ\psi$ 是完全单调函数。
 
-由 Bernstein 表示的各项非负性，非零 Bernstein 函数在正轴上必严格为正：若在某个正点取零，则常数项、线性项和 $\int(1-e^{-ts})\,d\nu$ 全部为零，且被积核在 $s>0$ 时严格为正，因此其表示中的常数、线性系数及测度均为零，函数恒为零。所以当 $\psi$ 非零时自动有 $\psi(t)>0$。若 $\psi\equiv0$，须另行要求外层函数 $f$ 在零点具有有限取值；可能为无穷的 $f(0+)$ 不能用作有限常值函数。
+由 Bernstein 表示的各项非负性，非零 Bernstein 函数在正轴上必严格为正：若在某个正点取零，则常数项、线性项和 $\int(1-e^{-ts})\,d\nu$ 全部为零，且被积核在 $s>0$ 时严格为正，因此其表示中的常数、线性系数及测度均为零，函数恒为零。所以当 $\psi$ 非零时自动有 $\psi(t)>0$。当 $\psi\equiv0$ 时，若要沿自然连续延拓定义复合，须另行要求 $f(0+)$ 有限，并定义 $f(0)=f(0+)$；可能为无穷的 $f(0+)$ 不能用作有限常值函数。
 
 ## 71.2 Bernstein 函数的复合闭性
 
-设 $\phi,\psi$ 为 Bernstein 函数。若 $\psi$ 非零，由上节可知，因为 $\phi'$ 完全单调，$\phi'\circ\psi$ 仍完全单调；又 $\psi'$ 完全单调，由乘积闭性可知
+设 $\phi,\psi$ 为 Bernstein 函数，均用 69.2 的有限连续极限延拓至零点。若 $\psi$ 非零，由上节可知，因为 $\phi'$ 完全单调，$\phi'\circ\psi$ 仍完全单调；又 $\psi'$ 完全单调，由乘积闭性可知
 
 $$
 (\phi\circ\psi)'(t)=(\phi'\circ\psi)(t)\psi'(t)
@@ -41,11 +41,11 @@ $$
 
 完全单调。因 $\phi\circ\psi\ge0$，所以它也是 Bernstein 函数。若 $\psi\equiv0$，取 $\phi$ 在零点的连续延拓值 $\phi(0+)$，复合为非负常数，同样是 Bernstein 函数。
 
-由定义直接可知 Bernstein 函数的非负线性组合也保持此类性质。例如，$\log(1+t)$ 与 $t^\alpha$（$0<\alpha\le1$）均为 Bernstein 函数，所以若 $\psi$ 是 Bernstein 函数，则 $\log(1+\psi)$ 和 $\psi^\alpha$ 也是 Bernstein 函数（在恒零情形时相应值均为零）。而 $(1+t)^{-\beta}$（$\beta>0$）完全单调，故 $(1+\psi(t))^{-\beta}$ 也完全单调。Bernstein 函数不具有任意代数运算下的闭性：例如恒等函数 $t\mapsto t$ 为 Bernstein 函数，但其自乘所得 $t^2$ 的二阶导数为正，不是 Bernstein 函数。
+由定义直接可知 Bernstein 函数的非负线性组合也保持此类性质。例如，$\log(1+t)$ 与 $t^\alpha$（$0<\alpha\le1$）均为 Bernstein 函数，所以若 $\psi$ 是 Bernstein 函数，则 $\log(1+\psi)$ 和 $\psi^\alpha$ 也是 Bernstein 函数（恒零内层时相应函数恒零）。而 $(1+t)^{-\beta}$（$\beta>0$）完全单调，故 $(1+\psi(t))^{-\beta}$ 也完全单调（当 $\psi\equiv0$ 时该复合恒为一）。Bernstein 函数不具有任意代数运算下的闭性：例如恒等函数 $t\mapsto t$ 为 Bernstein 函数，但其自乘所得 $t^2$ 的二阶导数为正，不是 Bernstein 函数。
 
 ## 71.3 从属的测度形式
 
-对两个 Bernstein 函数 $\phi,\psi$，记第70章构造的有限正测度半群为 $(\mu_t^\phi)_{t\ge0}$、$(\mu_s^\psi)_{s\ge0}$，满足
+对两个 Bernstein 函数 $\phi,\psi$，均取零点连续延拓，记第70章构造的有限正测度半群为 $(\mu_t^\phi)_{t\ge0}$、$(\mu_s^\psi)_{s\ge0}$，满足（$\lambda\ge0$）
 
 $$
 \int e^{-\lambda u}\,d\mu_t^\phi(u)=e^{-t\phi(\lambda)},\qquad
@@ -58,9 +58,9 @@ $$
 \rho_t(A)=\int_{[0,\infty)}\mu_s^\psi(A)\,d\mu_t^\phi(s).
 $$
 
-首先验证被积函数的可测性：由时间弱连续性，$s\mapsto\int h\,d\mu_s^\psi$ 对每个有界连续 $h$ 连续。若 $A$ 为开集，其指标可由递增的有界连续函数逐点逼近，例如 $\min\{1,k\,\operatorname{dist}(x,A^c)\}$，全空间的情况取常数一。由单调收敛，$s\mapsto\mu_s^\psi(A)$ 可测。具有该可测性的集合类对取补集及可数不交并封闭（总质量 $\mu_s^\psi([0,\infty))=e^{-s\psi(0+)}$ 连续），且开集构成对有限交封闭且生成 Borel 集族的集合类，所以由单调类或 $\pi$-$\lambda$ 定理，对所有 Borel 集均成立。故 $\rho_t$ 有定义；由测度的可数可加性及单调收敛，$\rho_t$ 也是有限正测度，其质量至多 $\mu_t^\phi([0,\infty))$。
+首先验证被积函数的可测性：由时间弱连续性，$s\mapsto\int h\,d\mu_s^\psi$ 对每个有界连续 $h$ 连续。若 $A$ 为开集，其指标可由递增的有界连续函数逐点逼近，例如 $\min\{1,k\,\operatorname{dist}(x,A^c)\}$，全空间的情况取常数一。由单调收敛，$s\mapsto\mu_s^\psi(A)$ 可测。具有该可测性的集合类对取补集及可数不交并封闭（总质量 $\mu_s^\psi([0,\infty))=e^{-s\psi(0+)}$ 连续），且开集构成对有限交封闭且生成 Borel 集族的集合类，故此集合类为包含开集的 Dynkin 系统，由 $\pi$-$\lambda$ 定理，对所有 Borel 集均成立。故 $\rho_t$ 有定义。因为 $0\le\mu_s^\psi(A)\le\mu_s^\psi([0,\infty))\le1$，积分有限；对可数不交的 Borel 集，利用 $\mu_s^\psi$ 的可数可加性及单调收敛交换积分与非负项求和，得到 $\rho_t$ 的可数可加性。故 $\rho_t$ 是有限正测度，总质量至多 $\mu_t^\phi([0,\infty))$。
 
-Tonelli 型换序（先对非负简单函数，再单调逼近）给
+对非负简单函数先由定义得到积分换序，并用单调逼近推广至非负 Borel 函数（同时证明其内层积分关于 $s$ 可测）。应用于 $e^{-\lambda v}$（$\lambda\ge0$）得
 
 $$
 \begin{aligned}

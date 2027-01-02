@@ -16,7 +16,7 @@ $$
 f(t)=\frac a t+b+\int_{(0,\infty)}\frac{d\sigma(s)}{t+s},\qquad t>0.
 $$
 
-积分对每个 $t>0$ 都有限，因为 $(1+s)/(t+s)\le\max(1,t^{-1})$。对固定紧区间 $[t_0,t_1]$ 内的 $t$，各阶导数核的绝对值可用 $\sigma$ 下可积的函数控制，因为 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$。所以可逐阶在积分号下求导，对 $k\ge1$ 有
+加权条件还保证 $\sigma((0,R])\le(1+R)\int(1+s)^{-1}\,d\sigma(s)<\infty$（$R>0$），故 $\sigma$ 是 $\sigma$-有限测度。积分对每个 $t>0$ 都有限，因为 $(1+s)/(t+s)\le\max(1,t^{-1})$。对固定紧区间 $[t_0,t_1]\subset(0,\infty)$ 内的 $t$，各阶导数核的绝对值可用 $\sigma$ 下可积的函数控制，因为 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$。所以可逐阶在积分号下求导，对 $k\ge1$ 有
 
 $$
 (-1)^k f^{(k)}(t)=k!\left(\frac a{t^{k+1}}+
@@ -50,7 +50,7 @@ $$
 
 对每个 $u>0$，$h(u)$ 有限：函数 $(1+s)e^{-su}$ 在 $s\ge0$ 上有界，故由原加权可积条件得到所需有限性。由第69章的 Laplace 表示判据，$h$ 完全单调。它未必在 $u=0$ 具有有限连续延拓，因为 $\sigma$ 总质量可能无穷。
 
-反过来，设 $b\ge0$、$h:(0,\infty)\to[0,\infty)$ 完全单调，并且对每个 $t>0$ 有 $\int_0^\infty e^{-tu}h(u)\,du<\infty$。第69章的 Bernstein–Widder 表示给出正测度 $\tau$ 于 $[0,\infty)$，使 $h(u)=\int e^{-su}\,d\tau(s)$，所有正参数下有限。分离零点原子 $a=\tau(\{0\})$ 及限制测度 $\sigma=\tau|_{(0,\infty)}$，再由 Tonelli，
+反过来，设 $b\ge0$、$h:(0,\infty)\to[0,\infty)$ 完全单调，并且对每个 $t>0$ 有 $\int_0^\infty e^{-tu}h(u)\,du<\infty$。第69章的 Bernstein–Widder 表示给出正测度 $\tau$ 于 $[0,\infty)$，使 $h(u)=\int e^{-su}\,d\tau(s)$，所有正参数下的积分有限，故 $\tau$ 局部有限且 $\sigma$-有限。分离零点原子 $a=\tau(\{0\})$（有限性由 69.1 的局部有限性保证）及限制测度 $\sigma=\tau|_{(0,\infty)}$，再由 Tonelli，
 
 $$
 \int_0^\infty e^{-tu}h(u)\,du=\frac a t+\int_{(0,\infty)}\frac{d\sigma(s)}{t+s}.
@@ -58,11 +58,11 @@ $$
 
 在 $t=1$ 处，左侧有限，由此得到所需的加权可积条件。于是 $f=b+\int e^{-tu}h(u)\,du$ 是 Stieltjes 函数。
 
-由此得到等价刻画：Stieltjes 函数是常量加上一个完全单调密度的 Laplace 变换。与一般正测度的 Laplace 表示相比，这里除 $b$ 所对应的零点原子之外，其余表示测度具有关于 Lebesgue 测度的密度 $h(u)$，且该密度须为完全单调函数。
+由此得到等价刻画：Stieltjes 函数是常量加上一个完全单调密度的 Laplace 变换。与一般正测度的 Laplace 表示相比，这里除 $b$ 所对应的零点原子之外，其余表示测度具有关于 Lebesgue 测度的密度 $h(u)$，且该密度须为完全单调函数。因为 $\int e^{-tu}h(u)\,du$ 对各 $t>0$ 有限，特别 $\int_0^R h(u)\,du\le e^R\int_0^\infty e^{-u}h(u)\,du<\infty$（$R>0$），故该密度在包括零点的有界区间上可积，定义局部有限测度；零点的唯一可能原子来自 $b\delta_0$。
 
 ## 72.3 表示的唯一性
 
-若两个 Stieltjes 表示给出同一个函数，由端点极限确定 $a,b$。其次由上一节，两个 Laplace 表示测度均可写为 $b\delta_0+h_i(u)\,du$，且所有正参数 Laplace 积分有限。由第69章的唯一性，这两个 Borel 测度相等，故两个密度 $h_1,h_2$ 几乎处处相等。它们在 $(0,\infty)$ 连续，故在 $(0,\infty)$ 上处处相等。再应用 Bernstein–Widder 表示的唯一性，$h_i$ 所对应的正测度 $a\delta_0+\sigma_i$ 也相等，故 $\sigma_1=\sigma_2$。由两次应用 Laplace 表示唯一性，即得 Stieltjes 表示的唯一性。
+若两个 Stieltjes 表示给出同一个函数，由端点极限确定 $a,b$。其次由上一节，两个 Laplace 表示测度均可写为 $b\delta_0+h_i(u)\,du$，且所有正参数 Laplace 积分有限。由第69章的唯一性，这两个 Borel 测度相等，故两个密度 $h_1,h_2$ 关于 Lebesgue 测度几乎处处相等。由两密度在 $(0,\infty)$ 上的连续性，知二者在该区间处处相等。再应用 Bernstein–Widder 表示的唯一性，$h_i$ 所对应的正测度 $a\delta_0+\sigma_i$ 也相等，故 $\sigma_1=\sigma_2$。由两次应用 Laplace 表示唯一性，即得 Stieltjes 表示的唯一性。
 
 ## 72.4 有理函数和分数幂
 
@@ -80,7 +80,7 @@ $$
 t^{-\alpha}=\frac1{B_\alpha}\int_0^\infty \frac{s^{-\alpha}}{t+s}\,ds.
 $$
 
-所以正测度 $d\sigma(s)=B_\alpha^{-1}s^{-\alpha}ds$ 给出 Stieltjes 表示。在 $\alpha=1/2$ 时，令 $v=w^2$ 可计算 $B_{1/2}=\int_0^\infty 2(1+w^2)^{-1}dw=\pi$，故 $t^{-1/2}=\pi^{-1}\int_0^\infty s^{-1/2}/(t+s)\,ds$。端点 $\alpha=1$ 由 $a/t$ 项直接表示，$\alpha=0$ 由常数项表示。若 $\alpha>1$，$t^{-\alpha}$ 虽完全单调，但 $t f(t)=t^{1-\alpha}$ 严格递减，故不属于 Stieltjes 类。这给出了非负指数范围内幂函数的 Stieltjes 性质判别。
+所以正测度 $d\sigma(s)=B_\alpha^{-1}s^{-\alpha}ds$ 给出 Stieltjes 表示。在 $\alpha=1/2$ 时，令 $v=w^2$ 可计算 $B_{1/2}=\int_0^\infty 2(1+w^2)^{-1}dw=\pi$，故 $t^{-1/2}=\pi^{-1}\int_0^\infty s^{-1/2}/(t+s)\,ds$。端点 $\alpha=1$ 由 $a/t$ 项直接表示，$\alpha=0$ 由常数项表示。若 $\alpha>1$，由 $(-1)^k(t^{-\alpha})^{(k)}=\alpha(\alpha+1)\cdots(\alpha+k-1)t^{-\alpha-k}>0$（$k\ge1$）及零阶正性知 $t^{-\alpha}$ 仍完全单调，但 $t f(t)=t^{1-\alpha}$ 严格递减，故不属于 Stieltjes 类。这给出了非负指数范围内幂函数的 Stieltjes 性质判别。
 
 ## 72.5 习题
 

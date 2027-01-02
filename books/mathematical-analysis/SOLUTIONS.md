@@ -3695,7 +3695,7 @@ $$
 \operatorname{Var}(K/N)=s(1-s)/N.
 $$
 
-$N=1$ 时直接用 Bernoulli 分布同样得出此公式。Chebyshev 不等式给 $\mathbb P(|K/N-s|\ge\varepsilon)\le s(1-s)/(N\varepsilon^2)$，故归一化离散分布关于常数的偏差概率趋于零，相应极限点为 $s$。借助连续函数在紧区间上的一致连续性和这个概率界，也能直接推出 $\mu_N$ 弱收敛到 $c\delta_s$。
+$N=1$ 时直接用 Bernoulli 分布同样得出该公式。Chebyshev 不等式给 $\mathbb P(|K/N-s|\ge\varepsilon)\le s(1-s)/(N\varepsilon^2)$，故对每个 $\varepsilon>0$，归一化离散分布在 $\{|x-s|\ge\varepsilon\}$ 上的质量趋零。对连续 $q$ 与 $\eta>0$，取 $\varepsilon>0$ 使 $|x-s|<\varepsilon$ 时 $|q(x)-q(s)|<\eta$。由上述概率界，$|\int q\,d\mu_N-cq(s)|\le c\eta+2c\|q\|_\infty s(1-s)/(N\varepsilon^2)$，先令 $N\to\infty$，再令 $\eta\downarrow0$，得 $\mu_N$ 弱收敛到 $c\delta_s$。
 
 </div>
 
@@ -3803,7 +3803,7 @@ $$
 g(t+b)=\int e^{-ts}\,e^{-(b-a)s}\,d\nu_a(s).
 $$
 
-因附加因子不超过一，得到有限正测度 $e^{-(b-a)s}\nu_a(ds)$，它与 $\nu_b$ 的有限 Laplace 表示相同，故由唯一性相等。两边分别乘以 $e^{bs}$，得到 $e^{bs}\nu_b(ds)=e^{as}\nu_a(ds)$，说明所有移位测度在上述反向加权后给出相同的正测度，其总质量可能无穷。记为 $\sigma$；给定 $t>0$ 取 $a<t$，便有 $g(t)=\int e^{-ts}\,d\sigma$。若另一 $\widetilde\sigma$ 也表示 $g$，固定 $a>0$ 后 $e^{-as}\sigma$、$e^{-as}\widetilde\sigma$ 均为质量 $g(a)$ 的有限测度，Laplace 变换均为 $g(t+a)$，于是相等。乘回正函数后得 $\sigma=\widetilde\sigma$。局部有限性由 $\sigma=e^{as}\nu_a$ 在紧区间上加权有界直接得到。
+因附加因子不超过一，得到有限正测度 $e^{-(b-a)s}\nu_a(ds)$，它与 $\nu_b$ 的有限 Laplace 表示相同，故由唯一性相等。两边分别乘以 $e^{bs}$，得到 $e^{bs}\nu_b(ds)=e^{as}\nu_a(ds)$，说明所有移位测度在上述反向加权后给出相同的正测度，其总质量可能无穷。记为 $\sigma$；给定 $t>0$ 取 $a<t$，便有 $g(t)=\int e^{-ts}\,d\sigma$。若另一 $\widetilde\sigma$ 也表示 $g$，固定 $a>0$，将两测度分别乘以 $e^{-as}$ 后 均为质量 $g(a)$ 的有限测度，Laplace 变换均为 $g(t+a)$，于是相等。乘回正函数后得 $\sigma=\widetilde\sigma$。局部有限性由 $\sigma=e^{as}\nu_a$ 在紧区间上加权有界直接得到。
 
 </div>
 
@@ -3815,19 +3815,19 @@ $$
 t^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}\,ds.
 $$
 
-这里零附近 $\gamma>0$ 保证局部可积，无穷远在任一 $t>0$ 下有指数衰减。故由 69.1 完全单调，唯一表示测度的密度为 $s^{\gamma-1}/\Gamma(\gamma)$。其无穷远总质量 $\int_1^\infty s^{\gamma-1}ds$ 发散（$\gamma-1>-1$）。亦可由 $t\downarrow0$ 时函数趋于无穷推出：有限正测度的 Laplace 变换在所有非负自变量都被其总质量控制，不能有这样的极限。
+这里零附近 $\gamma>0$ 保证局部可积，无穷远在任一 $t>0$ 下有指数衰减。对每个 $t>0$ 积分有限，故由 69.1 的一般表示判据知其完全单调，唯一表示测度的密度为 $s^{\gamma-1}/\Gamma(\gamma)$。其无穷远总质量 $\int_1^\infty s^{\gamma-1}ds$ 发散（$\gamma-1>-1$）。亦可由 $t\downarrow0$ 时函数趋于无穷推出：有限正测度的 Laplace 变换在所有非负自变量都被其总质量控制，不能有这样的极限。
 
 </div>
 
 <div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
 
-**解答。** 因 $f\ge0,f'\ge0$，存在有限 $a=f(0+)$。对 $f'$ 的完全单调性应用 69.1，写 $f'(u)=\int e^{-us}\,d\sigma(s)$。定义 $b=\sigma(\{0\})$、$\nu=s^{-1}\sigma|_{(0,\infty)}$。对 $0<\epsilon<t$ 由 Tonelli 得
+**解答。** 因 $f\ge0,f'\ge0$，存在有限 $a=f(0+)$。对 $f'$ 的完全单调性应用 69.1，写 $f'(u)=\int e^{-us}\,d\sigma(s)$。定义 $b=\sigma(\{0\})$、$\nu=s^{-1}\sigma|_{(0,\infty)}$；局部有限性给 $b<\infty$，且 $\nu$ 在各 $[1/n,n]$ 上有限，因而 $\sigma$-有限。对 $0<\epsilon<t$ 由 Tonelli 得
 
 $$
 f(t)-f(\epsilon)=b(t-\epsilon)+\int_{(0,\infty)}(e^{-\epsilon s}-e^{-ts})\,d\nu(s).
 $$
 
-被积函数非负且随着 $\epsilon\downarrow0$ 增大至 $1-e^{-ts}$，故单调收敛给 $f(t)=a+bt+\int(1-e^{-ts})\,d\nu(s)$。取 $t=1$，利用 $1-e^{-s}\ge(1-e^{-1})\min\{1,s\}$（$s\le1$ 用凹性，$s\ge1$ 用单调性），得 $\int\min\{1,s\}d\nu<\infty$。反过来对任意 $t>0$，
+被积函数非负且随着 $\epsilon\downarrow0$ 增大至 $1-e^{-ts}$，故单调收敛给 $f(t)=a+bt+\int(1-e^{-ts})\,d\nu(s)$。取 $t=1$，利用 $1-e^{-s}\ge(1-e^{-1})\min\{1,s\}$（$s\le1$ 用凹性，$s\ge1$ 用单调性），得 $\int\min\{1,s\}d\nu<\infty$。反过来若该加权积分有限，则对任意 $t>0$，
 
 $$
 0\le1-e^{-ts}\le\min\{ts,1\}\le\max\{t,1\}\min\{s,1\},
@@ -3845,7 +3845,7 @@ $$
 
 <div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
 
-**解答。** 设 $t>0$，在 $\epsilon\le s\le R$ 上分部积分，以 $u=1-e^{-ts}$、$dv=s^{-1-\alpha}ds$ 得
+**解答。** 固定 $t>0$、$0<\alpha<1$，在 $\epsilon\le s\le R$ 上分部积分，以 $u=1-e^{-ts}$、$dv=s^{-1-\alpha}ds$ 得
 
 $$
 \int_\epsilon^R(1-e^{-ts})s^{-1-\alpha}ds
@@ -3888,7 +3888,7 @@ $$
 
 <div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
 
-**解答。** 因为 $s\in[1/n,n]$ 时 $\min\{1,s\}\ge1/n$，故 $\nu([1/n,n])\le n\int\min\{1,s\}\,d\nu<\infty$。这些区间递增并覆盖 $(0,\infty)$，因此限制测度单调趋于 $\nu$。对每个 $\lambda\ge0$，由非负核 $1-e^{-\lambda s}$ 的单调收敛，$\psi_n(\lambda)\to\psi(\lambda)$。有限 Lévy 测度情形已知 $\nabla_h^k e^{-t\psi_n(\lambda)}\ge0$；差分是有限线性组合，故取 $n\to\infty$ 得 $\nabla_h^k e^{-t\psi(\lambda)}\ge0$。若 $k\ge1$，除以 $h^k$ 并令 $h\downarrow0$，由光滑性及差分积分式趋于 $(-1)^k(e^{-t\psi})^{(k)}(\lambda)$，从而各阶符号非负。零阶本身严格正，故完全单调。
+**解答。** 因为 $s\in[1/n,n]$ 时 $\min\{1,s\}\ge1/n$，故 $\nu([1/n,n])\le n\int\min\{1,s\}\,d\nu<\infty$。这些区间递增并覆盖 $(0,\infty)$，因此限制测度单调趋于 $\nu$。对每个 $\lambda\ge0$，由非负核 $1-e^{-\lambda s}$ 的单调收敛，$\psi_n(\lambda)\to\psi(\lambda)$。有限 Lévy 测度情形已知 $\nabla_h^k e^{-t\psi_n(\lambda)}\ge0$；差分是有限线性组合，故取 $n\to\infty$ 得 $\nabla_h^k e^{-t\psi(\lambda)}\ge0$。若 $k\ge1$，由 68.1 中不依赖完全单调性的差分积分恒等式及光滑性，除以 $h^k$ 再令 $h\downarrow0$，所得差商趋于 $(-1)^k(e^{-t\psi})^{(k)}(\lambda)$，从而各阶符号非负。零阶本身严格正，故完全单调。
 
 </div>
 
@@ -3983,7 +3983,7 @@ $$
 
 **解答。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛得开集质量函数可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
 
-定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛定理可知其可数可加，且总质量有界。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
+定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛及各 $\mu_s^\psi$ 的可数可加性得其可数可加；又 $\mu_s^\psi([0,\infty))\le1$，故总质量不超过有限的 $\mu_t^\phi([0,\infty))$。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
 
 $$
 \int e^{-\lambda v}\,d\rho_t(v)
@@ -4020,7 +4020,7 @@ $$
 
 <div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
 
-**解答。** 对每个紧正区间 $[t_0,t_1]$，有 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$，故积分可逐阶微分。$k\ge1$ 时
+**解答。** 对每个紧区间 $[t_0,t_1]\subset(0,\infty)$，有 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$，故积分可逐阶微分。$k\ge1$ 时
 
 $$
 (-1)^kf^{(k)}(t)=k!\left(a t^{-k-1}+\int (t+s)^{-k-1}\,d\sigma(s)\right)\ge0.
@@ -4045,15 +4045,15 @@ $$
 
 <div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
 
-**解答。** 由 $1/(t+s)=\int_0^\infty e^{-(t+s)u}\,du$，对所有正项使用 Tonelli 得
+**解答。** 由 $1/(t+s)=\int_0^\infty e^{-(t+s)u}\,du$，由 $\sigma$ 的加权可积条件知其 $\sigma$-有限；对非负核使用 Tonelli 定理 得
 
 $$
 f(t)=b+\int_0^\infty e^{-tu}\left(a+\int e^{-su}\,d\sigma(s)\right)du.
 $$
 
-括号里的 $h$ 是正测度 $a\delta_0+\sigma$ 的 Laplace 变换，它对每个 $u>0$ 有限，因为 $(1+s)e^{-su}$ 在 $s\ge0$ 有界；于是 $h$ 完全单调。反过来，若 $h$ 完全单调且其 Laplace 积分在所有 $t>0$ 有限，由 Bernstein–Widder 定理可写 $h(u)=\int e^{-su}d\tau(s)$，其中 $\tau$ 为正测度。分离 $a=\tau(\{0\})$ 与 $\sigma=\tau|_{(0,\infty)}$，再用 Tonelli 即得Stieltjes 积分表示。$t=1$ 时积分有限，保证 $\int(1+s)^{-1}d\sigma(s)<\infty$。
+括号里的 $h$ 是正测度 $a\delta_0+\sigma$ 的 Laplace 变换，它对每个 $u>0$ 有限，因为 $(1+s)e^{-su}$ 在 $s\ge0$ 有界；于是 $h$ 完全单调。反过来，若 $h$ 完全单调且其 Laplace 积分在所有 $t>0$ 有限，由 Bernstein–Widder 定理可写 $h(u)=\int e^{-su}d\tau(s)$，其中 $\tau$ 为正测度。分离 $a=\tau(\{0\})$（由局部有限性知 $a<\infty$）与 $\sigma=\tau|_{(0,\infty)}$，再用 Tonelli 即得Stieltjes 积分表示。$t=1$ 时积分有限，保证 $\int(1+s)^{-1}d\sigma(s)<\infty$。
 
-若两个积分表示给出相同的 $f$，对应的 Laplace 测度为 $b_i\delta_0+h_i(u)du$，由正参数 Laplace 变换唯一性二者相等，故 $b_1=b_2$ 且 $h_1=h_2$ 几乎处处。由完全单调密度的连续性，二者处处相等。再对 $h_i$ 使用同一个唯一性定理，得到 $a_1\delta_0+\sigma_1=a_2\delta_0+\sigma_2$，因此 $a_1=a_2,\sigma_1=\sigma_2$。所有两层测度均满足所用唯一性定理要求的正参数可积条件。
+若两个积分表示给出相同的 $f$，对应的 Laplace 测度为 $b_i\delta_0+h_i(u)du$，由正参数 Laplace 变换唯一性二者相等，故 $b_1=b_2$ 且 $h_1=h_2$ 关于 Lebesgue 测度几乎处处。由完全单调密度的连续性，二者处处相等。再对 $h_i$ 使用同一个唯一性定理，得到 $a_1\delta_0+\sigma_1=a_2\delta_0+\sigma_2$，因此 $a_1=a_2,\sigma_1=\sigma_2$。所有两层测度均满足所用唯一性定理要求的正参数可积条件。
 
 </div>
 
