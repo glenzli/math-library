@@ -586,32 +586,32 @@
     {
       "id": "polynomial-green-measure-mixing-and-exactness",
       "file": "115_polynomial_green_measure_mixing_and_exactness.md",
-      "title": "第一百一十五章　Green 平衡测度的混合性与精确性"
+      "title": "第一百一十五章　多项式 Green 平衡测度的混合性与精确性"
     },
     {
       "id": "polynomial-green-measure-lyapunov-and-critical-heights",
       "file": "116_polynomial_green_measure_lyapunov_and_critical_heights.md",
-      "title": "第一百一十六章 多项式 Green 平衡测度的 Lyapunov 指数与临界逃逸高度"
+      "title": "第一百一十六章 多项式 Green 平衡测度的 Lyapunov 指数及临界点逃逸高度"
     },
     {
       "id": "polynomial-entropy-via-inverse-labels-and-holomorphic-graph-area",
       "file": "117_polynomial_entropy_via_inverse_labels_and_holomorphic_graph_area.md",
-      "title": "第一百一十七章 多项式的熵：逆分支标签与全纯轨迹图面积"
+      "title": "第一百一十七章 多项式的测度熵与拓扑熵：逆分支分割与全纯轨迹图"
     },
     {
       "id": "polynomial-green-holder-regularities-and-ball-mass-bounds",
       "file": "118_polynomial_green_holder_regularities_and_ball_mass_bounds.md",
-      "title": "第一百一十八章 多项式 Green 函数的 Hölder 正则性与平衡测度球质量"
+      "title": "第一百一十八章 多项式 Green 函数的 Hölder 正则性及平衡测度的球质量估计"
     },
     {
       "id": "repelling-periodic-point-green-measure-local-dimension",
       "file": "119_repelling_periodic_point_green_measure_local_dimension.md",
-      "title": "第一百一十九章 排斥周期点处 Green 平衡测度的精确局部维数"
+      "title": "第一百一十九章 排斥周期点处 Green 平衡测度的局部维数"
     },
     {
       "id": "uniformly-expanding-julia-inverse-branches-and-local-dimensions",
       "file": "120_uniformly_expanding_julia_inverse_branches_and_local_dimensions.md",
-      "title": "第一百二十章 一致膨胀 Julia 集的逆分支与局部维数"
+      "title": "第一百二十章 一致膨胀 Julia 集上的逆分支与局部维数"
     },
     {
       "id": "exact-dimensional-green-measure-and-hausdorff-dimension",
