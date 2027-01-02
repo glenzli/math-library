@@ -5004,7 +5004,7 @@ $$
 
 <div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
 
-设 $\rho\ne0$ 且满足第85.1节的加权可积条件。令 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 经映射 $u=1/s$ 的推前测度，因该映射双射且权重严格正，故 $\widetilde\rho\ne0$。直接计算
+**习题 85.1 解。** 设 $\rho\ne0$ 且满足第85.1节的加权可积条件。令 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 经映射 $u=1/s$ 的推前测度，因该映射双射且权重严格正，故 $\widetilde\rho\ne0$。直接计算
 
 $$
 \int(1+u)^{-1}d\widetilde\rho(u)=\int\frac{1}{1+1/s}\frac{d\rho(s)}s=\int(1+s)^{-1}d\rho(s)<\infty.
@@ -5022,13 +5022,13 @@ $$
 
 <div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
 
-$I$ 指数一意味着 $H(\lambda x)/H(x)=I(\lambda x)/[\lambda I(x)]\to1$，即 $H$ 慢变。由倒数尺度，$\widetilde I(z)=H(1/z)$ 慢变于互换后的端点。因此由第84章，$\widetilde R$ 最终正且慢变，且 $\widetilde I(z)\sim\widetilde R(z)$，还原变量 $x$ 得 $H(x)\sim K(x)$。反之，若 $K$ 最终正且慢变，则 $\widetilde R$ 同样慢变，由第84章得 $\widetilde I\sim\widetilde R$，所以 $H\sim K$ 且慢变，$I=xH$ 指数一。对闭尾与严格尾，若 $K$ 最终严格正且慢变，固定 $\lambda>1$ 有 $K(\lambda x)\le K_>(x)\le K(x)$，故 $K_>/K\to1$。若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得 $K/K_>\to1$，所以两种尾的慢变等价。
+**习题 85.2 解。** $I$ 指数一意味着 $H(\lambda x)/H(x)=I(\lambda x)/[\lambda I(x)]\to1$，即 $H$ 慢变。由倒数尺度，$\widetilde I(z)=H(1/z)$ 慢变于互换后的端点。因此由第84章，$\widetilde R$ 最终正且慢变，且 $\widetilde I(z)\sim\widetilde R(z)$，还原变量 $x$ 得 $H(x)\sim K(x)$。反之，若 $K$ 最终正且慢变，则 $\widetilde R$ 同样慢变，由第84章得 $\widetilde I\sim\widetilde R$，所以 $H\sim K$ 且慢变，$I=xH$ 指数一。对闭尾与严格尾，若 $K$ 最终严格正且慢变，固定 $\lambda>1$ 有 $K(\lambda x)\le K_>(x)\le K(x)$，故 $K_>/K\to1$。若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得 $K/K_>\to1$，所以两种尾的慢变等价。
 
 </div>
 
 <div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
 
-由单位指数 $I(2x)/I(x)\to2$，紧化概率满足 $\int2/(1+y)d\tau_x(y)\to2$。因 $y\le2-2/(1+y)$，故 $\int y\,d\tau_x\to0$。由 Markov 不等式，对 $0<\delta\le1$ 有 $\tau_x([\delta,1])\le[2-I(2x)/I(x)]/\delta\to0$，于是弱收敛到 $\delta_0$。恢复原累积质量，
+**习题 85.3 解。** 由单位指数 $I(2x)/I(x)\to2$，紧化概率满足 $\int2/(1+y)d\tau_x(y)\to2$。因 $y\le2-2/(1+y)$，故 $\int y\,d\tau_x\to0$。由 Markov 不等式，对 $0<\delta\le1$ 有 $\tau_x([\delta,1])\le[2-I(2x)/I(x)]/\delta\to0$，于是弱收敛到 $\delta_0$。恢复原累积质量，
 
 $$
 0\le R(x)/I(x)=\int\mathbf1_{[1/2,1]}(y)y^{-1}d\tau_x(y)
@@ -5047,13 +5047,13 @@ $$
 
 <div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
 
-对 $\rho(ds)=\mathbf1_{(0,1)}ds$，总质量一，表示条件成立。$0<x<1$ 时 $R(x)=x$、$K(x)=\log(1/x)$，而 $I(x)=x\int_0^1(x+s)^{-1}ds=x\log(1+1/x)\sim x\log(1/x)$（$x\downarrow0$），故 $R/I\to0$。对第二个例子，$(1+s)^{-1}\le1/s$，$\int_e^\infty ds/[s(\log s)^2]=1$，表示条件成立。$x\ge e$ 时直接积分 $K(x)=\int_x^\infty ds/[s(\log s)^2]=1/\log x$，在无穷端慢变；由单位指数定理 $I(x)\sim x/\log x$。同时 $R(x)=\int_e^xds/(\log s)^2\sim x/(\log x)^2$；用 l'Hôpital，导数比 $[1-2/\log x]^{-1}\to1$，两函数确实同趋无穷：例如 $R(x)\ge (x-x/2)/(\log x)^2$ 当 $x\ge2e$。于是 $R/I\sim1/\log x\to0$。
+**习题 85.4 解。** 对 $\rho(ds)=\mathbf1_{(0,1)}ds$，总质量一，表示条件成立。$0<x<1$ 时 $R(x)=x$、$K(x)=\log(1/x)$，而 $I(x)=x\int_0^1(x+s)^{-1}ds=x\log(1+1/x)\sim x\log(1/x)$（$x\downarrow0$），故 $R/I\to0$。对第二个例子，$(1+s)^{-1}\le1/s$，$\int_e^\infty ds/[s(\log s)^2]=1$，表示条件成立。$x\ge e$ 时直接积分 $K(x)=\int_x^\infty ds/[s(\log s)^2]=1/\log x$，在无穷端慢变；由单位指数定理 $I(x)\sim x/\log x$。同时 $R(x)=\int_e^xds/(\log s)^2\sim x/(\log x)^2$；用 l'Hôpital，导数比 $[1-2/\log x]^{-1}\to1$，两函数确实同趋无穷：例如 $R(x)\ge (x-x/2)/(\log x)^2$ 当 $x\ge2e$。于是 $R/I\sim1/\log x\to0$。
 
 </div>
 
 <div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
 
-当 $x\ge1$，$(x+s)^{-1}\le(1+s)^{-1}$，对每个 $s>0$ 在 $x\to\infty$ 时趋零，所以支配收敛给 $I(x)/x\to0$。当 $0<x\le1$，$x/(x+s)\le1/(1+s)$ （等价于 $xs\le s$），每个 $s>0$ 下它在零端趋零，故 $I(x)\to0$。取 $\rho=\delta_1$，则 $I(x)=x/(x+1)$ 在无穷端趋于一，只是指数零。令 $F(x)=x+I(x)$，则 $F(x)\sim x$，指数一来自漂移项 $bx$。对同一测度 $\rho$，令另一个整个函数 $G(x)=1+I(x)$，则在零端 $G(x)\to1$，从而慢变，但其积分部分 $I(x)\sim x$、指数一，并非慢变。这说明直接产生边界指数的常数或线性项会掩盖积分部分的真实指数。
+**习题 85.5 解。** 当 $x\ge1$，$(x+s)^{-1}\le(1+s)^{-1}$，对每个 $s>0$ 在 $x\to\infty$ 时趋零，所以支配收敛给 $I(x)/x\to0$。当 $0<x\le1$，$x/(x+s)\le1/(1+s)$ （等价于 $xs\le s$），每个 $s>0$ 下它在零端趋零，故 $I(x)\to0$。取 $\rho=\delta_1$，则 $I(x)=x/(x+1)$ 在无穷端趋于一，只是指数零。令 $F(x)=x+I(x)$，则 $F(x)\sim x$，指数一来自漂移项 $bx$。对同一测度 $\rho$，令另一个整个函数 $G(x)=1+I(x)$，则在零端 $G(x)\to1$，从而慢变，但其积分部分 $I(x)\sim x$、指数一，并非慢变。这说明直接产生边界指数的常数或线性项会掩盖积分部分的真实指数。
 
 </div>
 
@@ -5061,7 +5061,7 @@ $$
 
 <div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
 
-设 $\lambda>1$ 且 $x$ 充分靠近指定端点，使 $H>0$ 且 $H'$ 单调的邻域包含 $[x/\lambda,\lambda x]$。若 $H'$ 非增，则在 $[x,\lambda x]$ 上 $H'(t)\le H'(x)$，而在 $[x/\lambda,x]$ 上 $H'(t)\ge H'(x)$，积分给
+**习题 86.1 解。** 设 $\lambda>1$ 且 $x$ 充分靠近指定端点，使 $H>0$ 且 $H'$ 单调的邻域包含 $[x/\lambda,\lambda x]$。若 $H'$ 非增，则在 $[x,\lambda x]$ 上 $H'(t)\le H'(x)$，而在 $[x/\lambda,x]$ 上 $H'(t)\ge H'(x)$，积分给
 
 $$
 \frac{H(\lambda x)-H(x)}{(\lambda-1)x}\le H'(x)
@@ -5074,7 +5074,7 @@ $$
 
 <div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
 
-令 $H_k=(-1)^{k-1}F^{(k)}$。由 Bernstein 定义，$F'\ge0$ 且 $F'$ 非增；上题应用于指数 $\alpha\in(0,1)$ 的 $F$，得到 $H_1=F'\sim\alpha F/x$，最终正且指数 $\alpha-1$。完全单调性使每个 $H_k$ 非负，导数 $H_k'=-H_{k+1}$ 非减（因为 $H_{k+1}$ 非增）。若已知 $H_k$ 最终正、指数 $\alpha-k<0$，将习题 86.1 的结论应用于 $H_k$ 得
+**习题 86.2 解。** 令 $H_k=(-1)^{k-1}F^{(k)}$。由 Bernstein 定义，$F'\ge0$ 且 $F'$ 非增；上题应用于指数 $\alpha\in(0,1)$ 的 $F$，得到 $H_1=F'\sim\alpha F/x$，最终正且指数 $\alpha-1$。完全单调性使每个 $H_k$ 非负，导数 $H_k'=-H_{k+1}$ 非减（因为 $H_{k+1}$ 非增）。若已知 $H_k$ 最终正、指数 $\alpha-k<0$，将习题 86.1 的结论应用于 $H_k$ 得
 
 $$
 H_{k+1}=-H_k'\sim(k-\alpha)H_k/x.
@@ -5086,7 +5086,7 @@ $$
 
 <div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
 
-若 $\alpha=0$，第一题给 $H_1=F'=o(F/x)$。因 $H_k'=-H_{k+1}$，且 $H_{k+1}$ 非负非增，
+**习题 86.3 解。** 若 $\alpha=0$，第一题给 $H_1=F'=o(F/x)$。因 $H_k'=-H_{k+1}$，且 $H_{k+1}$ 非负非增，
 
 $$
 \tfrac{x}{2}H_{k+1}(x)\le\int_{x/2}^x H_{k+1}(t)dt
@@ -5099,7 +5099,7 @@ $$
 
 <div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
 
-逐项微分 $F=x^\alpha$ 给
+**习题 86.4 解。** 逐项微分 $F=x^\alpha$ 给
 
 $$
 F^{(k)}(x)=\alpha(\alpha-1)\cdots(\alpha-k+1)x^{\alpha-k},
@@ -5111,7 +5111,7 @@ $$
 
 <div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
 
-在 $x\ge1$，$g(x)=\alpha x^{\alpha-1}(1+\sin x/2)>0$，故 $H=1+\int_1^xg$ 严格递增且正。分部积分
+**习题 86.5 解。** 在 $x\ge1$，$g(x)=\alpha x^{\alpha-1}(1+\sin x/2)>0$，故 $H=1+\int_1^xg$ 严格递增且正。分部积分
 
 $$
 \int_1^x t^{\alpha-1}\sin t\,dt
@@ -5132,7 +5132,7 @@ $$
 
 <div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
 
-由 Lévy 条件，$\nu$ 是 $\sigma$-有限 Borel 测度。固定 $t>0$，在 $s>t$ 上 $1\wedge s\ge1\wedge t>0$，故 $N(t)<\infty$。由 Tonelli，
+**习题 87.1 解。** 由 Lévy 条件，$\nu$ 是 $\sigma$-有限 Borel 测度。固定 $t>0$，在 $s>t$ 上 $1\wedge s\ge1\wedge t>0$，故 $N(t)<\infty$。由 Tonelli，
 
 $$
 A(t)=\int_0^t\int\mathbf1_{\{s>v\}}d\nu(s)dv=\int(s\wedge t)d\nu(s),
@@ -5150,7 +5150,7 @@ $$
 
 <div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
 
-令 $y=1/x$，在 $N$ 最终为正且以指数 $-\alpha$ 正则变化的指定端点，将尾核式除以 $N(y)$。对固定 $u>0$，比值 $N(yu)/N(y)\to u^{-\alpha}$。选 $0<\epsilon<1-\alpha$，在有效尺度内 $N(t/2)/N(t)\le2^{\alpha+\epsilon}$。若 $0<u<1$ 且 $2^{-j-1}<u\le2^{-j}$，由非增性和迭代得到 $N(yu)/N(y)\le2^{(j+1)(\alpha+\epsilon)}\le2^{\alpha+\epsilon}u^{-\alpha-\epsilon}$；$u\ge1$ 则比值至多一。乘以 $e^{-u}$ 后具有可积控制函数。零端 $y$ 充分小，二进尺度界在整个 $0<u<1$ 上成立，故直接支配收敛。无穷端先固定有效阈值 $T$（原二进阈值可取更小一倍），将相同估计用于 $yu\ge T$。剩余部分至多
+**习题 87.2 解。** 令 $y=1/x$，在 $N$ 最终为正且以指数 $-\alpha$ 正则变化的指定端点，将尾核式除以 $N(y)$。对固定 $u>0$，比值 $N(yu)/N(y)\to u^{-\alpha}$。选 $0<\epsilon<1-\alpha$，在有效尺度内 $N(t/2)/N(t)\le2^{\alpha+\epsilon}$。若 $0<u<1$ 且 $2^{-j-1}<u\le2^{-j}$，由非增性和迭代得到 $N(yu)/N(y)\le2^{(j+1)(\alpha+\epsilon)}\le2^{\alpha+\epsilon}u^{-\alpha-\epsilon}$；$u\ge1$ 则比值至多一。乘以 $e^{-u}$ 后具有可积控制函数。零端 $y$ 充分小，二进尺度界在整个 $0<u<1$ 上成立，故直接支配收敛。无穷端先固定有效阈值 $T$（原二进阈值可取更小一倍），将相同估计用于 $yu\ge T$。剩余部分至多
 
 $$
 \int_0^{T/y}\frac{N(yu)}{N(y)}du=\frac{A(T)}{yN(y)}.
@@ -5162,7 +5162,7 @@ $$
 
 <div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
 
-设 $A(t)=\mu([0,t])$，$\mu$ 为局部有限非零正 Borel 测度（允许原点原子），其 Laplace 变换 $Z$ 在正轴有限。设 $H(y)=Z(1/y)>0$ 在给定端点正则变化指数 $\gamma>0$。将 $dA(t)$ 按 $s=t/y$ 缩放并除以 $H(y)$ 得 $\theta_y$；乘 $e^{-s}$ 的总质量恰为 $Z(1/y)/H(y)=1$，再推前至 $v=e^{-s}$ 得 $\tau_y$。其每个整数阶矩为
+**习题 87.3 解。** 设 $A(t)=\mu([0,t])$，$\mu$ 为局部有限非零正 Borel 测度（允许原点原子），其 Laplace 变换 $Z$ 在正轴有限。设 $H(y)=Z(1/y)>0$ 在给定端点正则变化指数 $\gamma>0$。将 $dA(t)$ 按 $s=t/y$ 缩放并除以 $H(y)$ 得 $\theta_y$；乘 $e^{-s}$ 的总质量恰为 $Z(1/y)/H(y)=1$，再推前至 $v=e^{-s}$ 得 $\tau_y$。其每个整数阶矩为
 
 $$
 \int v^k\,d\tau_y(v)=Z((k+1)/y)/Z(1/y)=H(y/(k+1))/H(y)\to(k+1)^{-\gamma}.
@@ -5174,7 +5174,7 @@ $$
 
 <div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
 
-令 $Z(x)=I(x)/x$，其对应正测度为 $dA=N(t)dt$。若 $I$ 在指定端点具有正则变化指数 $\alpha\in(0,1)$，则 $H(y)=Z(1/y)=yI(1/y)$ 于互换端点指数 $1-\alpha>0$。上一题给 $A(y)\sim yI(1/y)/\Gamma(2-\alpha)$，且 $A$ 最终严格正、具有指数 $1-\alpha$。因 $N$ 非增，即使存在跳跃，对 $\lambda>1$ 有
+**习题 87.4 解。** 令 $Z(x)=I(x)/x$，其对应正测度为 $dA=N(t)dt$。若 $I$ 在指定端点具有正则变化指数 $\alpha\in(0,1)$，则 $H(y)=Z(1/y)=yI(1/y)$ 于互换端点指数 $1-\alpha>0$。上一题给 $A(y)\sim yI(1/y)/\Gamma(2-\alpha)$，且 $A$ 最终严格正、具有指数 $1-\alpha$。因 $N$ 非增，即使存在跳跃，对 $\lambda>1$ 有
 
 $$
 \frac{A(\lambda y)-A(y)}{(\lambda-1)y}
@@ -5188,7 +5188,7 @@ $$
 
 <div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
 
-对 $d\nu(s)=\alpha s^{-1-\alpha}ds$，在零端乘 $s$ 后为 $\alpha s^{-\alpha}ds$ 可积，在无穷端为 $\alpha s^{-1-\alpha}ds$ 可积，故满足 Lévy 条件。直接积分得
+**习题 87.5 解。** 对 $d\nu(s)=\alpha s^{-1-\alpha}ds$，在零端乘 $s$ 后为 $\alpha s^{-\alpha}ds$ 可积，在无穷端为 $\alpha s^{-1-\alpha}ds$ 可积，故满足 Lévy 条件。直接积分得
 
 $$
 N(t)=\int_t^\infty\alpha s^{-1-\alpha}ds=t^{-\alpha},\quad
@@ -5204,7 +5204,7 @@ $$
 
 <div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
 
-给定 $\varepsilon>0$，取 $\lambda>0$ 使 $1-L(\lambda)<\varepsilon/4$。由逐点收敛，充分大 $n$ 有 $1-L_n(\lambda)<\varepsilon/2$。选 $R$ 使 $1-e^{-\lambda R}>1/2$，则
+**习题 88.1 解。** 给定 $\varepsilon>0$，取 $\lambda>0$ 使 $1-L(\lambda)<\varepsilon/4$。由逐点收敛，充分大 $n$ 有 $1-L_n(\lambda)<\varepsilon/2$。选 $R$ 使 $1-e^{-\lambda R}>1/2$，则
 
 $$
 \mu_n([R,\infty))\le\frac{1-L_n(\lambda)}{1-e^{-\lambda R}}<\varepsilon.
@@ -5218,7 +5218,7 @@ $$
 
 <div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
 
-尺度方程 $tc a_t^{-\alpha}=1$ 给出精确的 $a_t=(ct)^{1/\alpha}$。于是
+**习题 88.2 解。** 尺度方程 $tc a_t^{-\alpha}=1$ 给出精确的 $a_t=(ct)^{1/\alpha}$。于是
 
 $$
 \mathbb E e^{-\lambda X_t/a_t}
@@ -5232,13 +5232,13 @@ $$
 
 <div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
 
-在无穷端 $\psi(\lambda)/\lambda^\beta\to1$，正则变化指数 $\beta$，所以短时间 $r_t\to\infty$ 且 $r_t^\beta\sim1/t$，故 $a_t\sim t^{1/\beta}$，$X_t/a_t\Rightarrow S_\beta$。在零端 $\psi(\lambda)/\lambda^\alpha\to1$，正则变化指数 $\alpha$，所以长时间 $r_t\to0$ 且 $r_t^\alpha\sim1/t$，$a_t\sim t^{1/\alpha}$，归一化变量趋于 $S_\alpha$。若使用各自渐近等价的幂尺度，乘法因子趋于一，故弱极限不变。这可以由弱收敛的紧性及有界连续函数在紧集上的统一连续性证明。
+**习题 88.3 解。** 在无穷端 $\psi(\lambda)/\lambda^\beta\to1$，正则变化指数 $\beta$，所以短时间 $r_t\to\infty$ 且 $r_t^\beta\sim1/t$，故 $a_t\sim t^{1/\beta}$，$X_t/a_t\Rightarrow S_\beta$。在零端 $\psi(\lambda)/\lambda^\alpha\to1$，正则变化指数 $\alpha$，所以长时间 $r_t\to0$ 且 $r_t^\alpha\sim1/t$，$a_t\sim t^{1/\alpha}$，归一化变量趋于 $S_\alpha$。若使用各自渐近等价的幂尺度，乘法因子趋于一，故弱极限不变。这可以由弱收敛的紧性及有界连续函数在紧集上的统一连续性证明。
 
 </div>
 
 <div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
 
-$\psi$ 严格递增，值域为 $(0,1)$ 在 $\lambda>0$ 上成立。故 $1/t$ 位于其值域当且仅当 $t>1$；此时
+**习题 88.4 解。** $\psi$ 严格递增，值域为 $(0,1)$ 在 $\lambda>0$ 上成立。故 $1/t$ 位于其值域当且仅当 $t>1$；此时
 
 $$
 r_t=-\log(1-1/t),\qquad a_t=\frac1{-\log(1-1/t)}.
@@ -5250,7 +5250,7 @@ $$
 
 <div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
 
-尺度方程给 $t\log(1+r_t)=1$，故 $r_t=e^{1/t}-1$、$a_t=(e^{1/t}-1)^{-1}$。对每个固定 $\lambda>0$，
+**习题 88.5 解。** 尺度方程给 $t\log(1+r_t)=1$，故 $r_t=e^{1/t}-1$、$a_t=(e^{1/t}-1)^{-1}$。对每个固定 $\lambda>0$，
 
 $$
 t\log(1+\lambda r_t)=1+
@@ -5265,7 +5265,7 @@ $$
 
 <div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
 
-由独立性，
+**习题 89.1 解。** 由独立性，
 
 $$
 \mathbb E\exp\left[-\lambda n^{-1/\alpha}\sum_{j=1}^nS_{\alpha,j}\right]
@@ -5279,7 +5279,7 @@ $$
 
 <div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
 
-对于 $\alpha=1/2$，公式给 $\mathbb E S_{1/2}^{-p}=\Gamma(1+2p)/\Gamma(1+p)$。于是负一阶矩为 $\Gamma(3)/\Gamma(2)=2$，负二阶矩为 $\Gamma(5)/\Gamma(3)=12$。正四分之一阶矩为
+**习题 89.2 解。** 对于 $\alpha=1/2$，公式给 $\mathbb E S_{1/2}^{-p}=\Gamma(1+2p)/\Gamma(1+p)$。于是负一阶矩为 $\Gamma(3)/\Gamma(2)=2$，负二阶矩为 $\Gamma(5)/\Gamma(3)=12$。正四分之一阶矩为
 
 $$
 \mathbb E S_{1/2}^{1/4}=
@@ -5292,7 +5292,7 @@ $$
 
 <div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
 
-任意非负随机变量 $X$ 和 $q>0$，点态 $X^q=\int_0^\infty qx^{q-1}\mathbf1_{\{x<X\}}dx$，故 Tonelli 给
+**习题 89.3 解。** 任意非负随机变量 $X$ 和 $q>0$，点态 $X^q=\int_0^\infty qx^{q-1}\mathbf1_{\{x<X\}}dx$，故 Tonelli 给
 
 $$
 \mathbb E X^q=q\int_0^\infty x^{q-1}\mathbb P(X>x)dx.
@@ -5304,7 +5304,7 @@ $$
 
 <div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
 
-将 $\alpha=1/2$ 代入Laplace 变换的最小化指数界，得到
+**习题 89.4 解。** 将 $\alpha=1/2$ 代入Laplace 变换的最小化指数界，得到
 
 $$
 \mathbb P(S_{1/2}\le x)\le e^{-1/(4x)}.
@@ -5316,7 +5316,7 @@ $$
 
 <div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
 
-无穷端 $\psi(\lambda)\sim\lambda^{2/3}$，故 $r_t=\psi^{-1}(1/t)$ 存在且趋于无穷，$Y_t=r_tX_t$ 趋于 $S_{2/3}$。由本章的二进尺度一致控制函数和支配收敛，任意 $p>0$ 均有
+**习题 89.5 解。** 无穷端 $\psi(\lambda)\sim\lambda^{2/3}$，故 $r_t=\psi^{-1}(1/t)$ 存在且趋于无穷，$Y_t=r_tX_t$ 趋于 $S_{2/3}$。由本章的二进尺度一致控制函数和支配收敛，任意 $p>0$ 均有
 
 $$
 \mathbb E Y_t^{-p}\longrightarrow
@@ -5337,7 +5337,7 @@ $$
 
 <div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
 
-对于 $\operatorname{Re}z>0$，$L(z)=\mathbb Ee^{-zS_\alpha}$ 全纯，因为紧子集的实部具有严格正下界，可取更小的 $\varepsilon>0$，并由 $x^m e^{-\varepsilon x}$ 控制任意次导数。与 $e^{-z^\alpha}$ 在正实轴相等，所以由恒等定理，它们在整个右半平面相等。令 $z=\varepsilon-i\xi$ 并使 $\varepsilon\downarrow0$，由支配收敛定理得到特征函数。对 $\xi\ne0$，$\arg(-i\xi)=-\operatorname{sign}(\xi)\pi/2$，所以
+**习题 90.1 解。** 对于 $\operatorname{Re}z>0$，$L(z)=\mathbb Ee^{-zS_\alpha}$ 全纯，因为紧子集的实部具有严格正下界，可取更小的 $\varepsilon>0$，并由 $x^m e^{-\varepsilon x}$ 控制任意次导数。与 $e^{-z^\alpha}$ 在正实轴相等，所以由恒等定理，它们在整个右半平面相等。令 $z=\varepsilon-i\xi$ 并使 $\varepsilon\downarrow0$，由支配收敛定理得到特征函数。对 $\xi\ne0$，$\arg(-i\xi)=-\operatorname{sign}(\xi)\pi/2$，所以
 
 $$
 \varphi_\alpha(\xi)=\exp[-|\xi|^\alpha e^{-i\operatorname{sign}(\xi)\pi\alpha/2}].
@@ -5349,7 +5349,7 @@ $$
 
 <div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
 
-由特征函数模等于 $e^{-c_\alpha|\xi|^\alpha}$，对任意 $m\ge0$，$|\xi|^m|\varphi_\alpha(\xi)|$ 可积，故
+**习题 90.2 解。** 由特征函数模等于 $e^{-c_\alpha|\xi|^\alpha}$，对任意 $m\ge0$，$|\xi|^m|\varphi_\alpha(\xi)|$ 可积，故
 
 $$
 g_\alpha^{(m)}(x)=\frac1{2\pi}\int_{\mathbb R}(-i\xi)^m e^{-i\xi x}\varphi_\alpha(\xi)d\xi.
@@ -5368,7 +5368,7 @@ $$
 
 <div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
 
-令 $u=1/(2\sqrt x)$，则 $x=1/(4u^2)$，$dx=-du/(2u^3)$。所以
+**习题 90.3 解。** 令 $u=1/(2\sqrt x)$，则 $x=1/(4u^2)$，$dx=-du/(2u^3)$。所以
 
 $$
 g_{1/2}(x)|dx|
@@ -5390,7 +5390,7 @@ $$
 
 <div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
 
-在任意 $a\in[a_0,a_1]$、$a_0>0$ 的紧区间上，一阶导数的绝对值被 $2a_1u^{-2}e^{-u^2-a_0^2/u^2}$ 控制，它在零端和无穷端均可积，故可微分。取 $v=a/u$，有 $du=-a v^{-2}dv$，$u^{-2}=v^2/a^2$，故
+**习题 90.4 解。** 在任意 $a\in[a_0,a_1]$、$a_0>0$ 的紧区间上，一阶导数的绝对值被 $2a_1u^{-2}e^{-u^2-a_0^2/u^2}$ 控制，它在零端和无穷端均可积，故可微分。取 $v=a/u$，有 $du=-a v^{-2}dv$，$u^{-2}=v^2/a^2$，故
 
 $$
 H'(a)=-2a\int_0^\infty u^{-2}e^{-u^2-a^2/u^2}du
@@ -5409,7 +5409,7 @@ $t=0$ 由归一化也成立，由 Laplace 变换唯一性知其为指数二分�
 
 <div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
 
-记 $J(v)=\int_v^\infty e^{-u^2}du$，$v>0$。将指数项写成 $-(1/2u)(e^{-u^2})'$ 并分部积分，得
+**习题 90.5 解。** 记 $J(v)=\int_v^\infty e^{-u^2}du$，$v>0$。将指数项写成 $-(1/2u)(e^{-u^2})'$ 并分部积分，得
 
 $$
 J(v)=\frac{e^{-v^2}}{2v}-\int_v^\infty \frac{e^{-u^2}}{2u^2}du.

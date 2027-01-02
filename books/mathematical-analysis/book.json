@@ -446,32 +446,32 @@
     {
       "id": "stieltjes-index-one-reciprocal-tail-variation",
       "file": "85_stieltjes_index_one_reciprocal_tail_variation.md",
-      "title": "第八十五章　Stieltjes 的单位指数边界与倒数尺度尾部"
+      "title": "第八十五章　Stieltjes 正则变化的单位指数与倒数尺度尾部"
     },
     {
       "id": "monotone-derivative-regular-variation-bernstein-asymptotics",
       "file": "86_monotone_derivative_regular_variation_bernstein_asymptotics.md",
-      "title": "第八十六章　单调导数的正则变化与 Bernstein 函数高阶导数"
+      "title": "第八十六章　单调导数与 Bernstein 函数的高阶导数渐近"
     },
     {
       "id": "bernstein-levy-tail-regular-variation-tauberian",
       "file": "87_bernstein_levy_tail_regular_variation_tauberian.md",
-      "title": "第八十七章　Bernstein 的 Lévy 尾部正则变化与双端 Tauber 反演"
+      "title": "第八十七章　Bernstein 函数的 Lévy 尾与双端 Abel–Tauber 定理"
     },
     {
       "id": "bernstein-laplace-semigroup-and-stable-scaling",
       "file": "88_bernstein_laplace_semigroup_and_stable_scaling.md",
-      "title": "第八十八章 Bernstein 卷积半群的正则变化稳定尺度极限"
+      "title": "第八十八章　Bernstein 卷积半群的正则变化与稳定尺度极限"
     },
     {
       "id": "positive-stable-laws-fractional-moments-and-tail",
       "file": "89_positive_stable_laws_fractional_moments_and_tail.md",
-      "title": "第八十九章 正稳定分布的分数阶矩、精确尾与矩收敛"
+      "title": "第八十九章　正稳定分布的分数阶矩、概率尾及矩收敛"
     },
     {
       "id": "positive-stable-smooth-density-and-half-stable-formula",
       "file": "90_positive_stable_smooth_density_and_half_stable_formula.md",
-      "title": "第九十章 正稳定分布的光滑密度与半稳定显式公式"
+      "title": "第九十章　正稳定分布的光滑密度与指数二分之一的显式公式"
     },
     {
       "id": "bernstein-exponential-tauberian-small-deviation-tilt",
