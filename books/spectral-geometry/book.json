@@ -26,12 +26,12 @@
     {
       "id": "rectangle-spectral-product",
       "file": "03_rectangle_spectral_product.md",
-      "title": "第三章　矩形的两条边怎样共同决定鼓面振动"
+      "title": "第三章　矩形 Laplace 谱的乘积结构与热核"
     },
     {
       "id": "square-drum-mode-nodes",
       "file": "04_square_drum_mode_nodes.md",
-      "title": "第四章　方形鼓上两种等频振型叠加，零线会变成什么"
+      "title": "第四章　方形鼓重特征值的节点集与节点域"
     },
     {
       "id": "dirichlet-neumann-rectangle-comparison",
@@ -41,17 +41,17 @@
     {
       "id": "spectral-scaling-on-domains",
       "file": "06_spectral_scaling_on_domains.md",
-      "title": "第六章　缩放区域后谱怎样变化"
+      "title": "第六章　Laplace 谱的区域尺度律"
     },
     {
       "id": "minimax-and-spectral-bracketing",
       "file": "07_minimax_and_spectral_bracketing.md",
-      "title": "第七章　不解振型，也能比较谱表"
+      "title": "第七章　极小极大原理与 Dirichlet–Neumann 谱夹逼"
     },
     {
       "id": "weyl-law-by-cube-bracketing",
       "file": "08_weyl_law_by_cube_bracketing.md",
-      "title": "第八章　高频振型怎样数出体积"
+      "title": "第八章　立方体夹逼与 Dirichlet Weyl 律"
     },
     {
       "id": "flat-torus-spectrum-and-heat-kernel",
@@ -61,7 +61,7 @@
     {
       "id": "round-sphere-spectrum-and-counting",
       "file": "10_round_sphere_spectrum_and_counting.md",
-      "title": "第十章　圆球面怎样给振动排等级"
+      "title": "第十章　圆球面的球谐谱与谱计数"
     },
     {
       "id": "compact-manifold-resolvent-and-laplace-spectrum",
@@ -76,72 +76,72 @@
     {
       "id": "smooth-heat-kernel-and-markov-semigroup",
       "file": "13_smooth_heat_kernel_and_markov_semigroup.md",
-      "title": "第十三章　正时间的光滑热核：为什么能逐点看温度"
+      "title": "第十三章　闭流形上的光滑热核与 Markov 半群"
     },
     {
       "id": "bochner-li-yau-and-heat-harnack",
       "file": "14_bochner_li_yau_and_heat_harnack.md",
-      "title": "第十四章　Bochner 与 Li–Yau：沿时空路径比较温度"
+      "title": "第十四章　Bochner 公式、Li–Yau 估计与谱隙"
     },
     {
       "id": "heat-trace-and-tauberian-weyl-law",
       "file": "15_heat_trace_and_tauberian_weyl_law.md",
-      "title": "第十五章　只有短时热迹，怎样找回高频计数"
+      "title": "第十五章　热迹渐近与 Tauberian Weyl 律"
     },
     {
       "id": "spectral-riesz-means-and-second-terms",
       "file": "16_spectral_riesz_means_and_second_terms.md",
-      "title": "第十六章　给谱计数做一次平均，能保留多少信息"
+      "title": "第十六章　谱 Riesz 平均与次项渐近"
     },
     {
       "id": "cheeger-constant-and-coarea-bound",
       "file": "17_cheeger_constant_and_coarea_bound.md",
-      "title": "第十七章　一条细腰怎样限制最低振动频率"
+      "title": "第十七章　Cheeger 常数与谱隙下界"
     },
     {
       "id": "heat-semigroup-and-buser-upper-bound",
       "file": "18_heat_semigroup_and_buser_upper_bound.md",
-      "title": "第十八章　一段热扩散怎样把切口变成谱上界"
+      "title": "第十八章　热半群估计与 Buser 型谱隙上界"
     },
     {
       "id": "finite-quotients-and-character-heat-traces",
       "file": "19_finite_quotients_and_character_heat_traces.md",
-      "title": "第十九章　把对称的位置认成一点，哪些振型还能留下"
+      "title": "第十九章　有限等距群作用与特征标热迹"
     },
     {
       "id": "spherical-rotation-quotients-and-cone-heat-term",
       "file": "20_spherical_rotation_quotients_and_cone_heat_term.md",
-      "title": "第二十章　旋转商的两个极点，在短时热迹里留下多少"
+      "title": "第二十章　球面循环旋转商的锥点热迹常数"
     },
     {
       "id": "flat-holonomy-and-twisted-torus-heat-traces",
       "file": "21_flat_holonomy_and_twisted_torus_heat_traces.md",
-      "title": "第二十一章　局部相位都能消去，振动为何仍能辨认绕行"
+      "title": "第二十一章　平直联络的绕行相位与环面热迹"
     },
     {
       "id": "magnetic-ground-state-and-diamagnetic-heat-comparison",
       "file": "22_magnetic_ground_state_and_diamagnetic_heat_comparison.md",
-      "title": "第二十二章　模长怎样看见扩散，却看不见绕行的相位"
+      "title": "第二十二章　磁性 Laplace 基态与抗磁热核比较"
     },
     {
       "id": "thin-product-spectral-bands-and-heat-crossover",
       "file": "23_thin_product_spectral_bands_and_heat_crossover.md",
-      "title": "第二十三章　越压越薄的矩形，在哪些时间里还是二维的"
+      "title": "第二十三章　薄乘积区域的谱带与热迹尺度过渡"
     },
     {
       "id": "weighted-neumann-limit-in-variable-thickness-strips",
       "file": "24_weighted_neumann_limit_in_variable_thickness_strips.md",
-      "title": "第二十四章　薄条带的厚度不均匀，降到一维后为什么还留着权重"
+      "title": "第二十四章　变厚薄条带的 Neumann 谱加权极限"
     },
     {
       "id": "second-dirichlet-shape-variation-and-reduced-resolvent",
       "file": "25_second_dirichlet_shape_variation_and_reduced_resolvent.md",
-      "title": "第二十五章　一阶都没变，振膜为什么仍能在二阶变调"
+      "title": "第二十五章　Dirichlet 谱的二阶形状变分与约化预解算子"
     },
     {
       "id": "degenerate-second-order-spectral-splitting",
       "file": "26_degenerate_second_order_spectral_splitting.md",
-      "title": "第二十六章　一阶斜率全相同，共用的频率还能在二阶分开吗"
+      "title": "第二十六章　重特征值的二阶谱分裂"
     },
     {
       "id": "robin-boundary-penalty-and-dirichlet-limit",
@@ -156,142 +156,142 @@
     {
       "id": "interval-resolvent-trace-and-normalized-spectral-product",
       "file": "29_interval_resolvent_trace_and_normalized_spectral_product.md",
-      "title": "第二十九章　区间的全部振动频率怎样组成一个有限的谱乘积"
+      "title": "第二十九章　区间预解迹与归一化无穷谱乘积"
     },
     {
       "id": "dirichlet-cut-green-correction-and-determinant-gluing",
       "file": "30_dirichlet_cut_green_correction_and_determinant_gluing.md",
-      "title": "第三十章　在区间中间加一处切口，为何只少掉一项预解响应"
+      "title": "第三十章　Dirichlet 切口的预解修正与行列式拼接"
     },
     {
       "id": "equi-length-metric-graphs-and-kirchhoff-spectra",
       "file": "31_equi_length_metric_graphs_and_kirchhoff_spectra.md",
-      "title": "第三十一章　等长的边把一张连续图变成怎样的矩阵谱"
+      "title": "第三十一章　等边长度量图的 Kirchhoff 谱与离散矩阵"
     },
     {
       "id": "metric-graph-scattering-and-closed-walk-determinants",
       "file": "32_metric_graph_scattering_and_closed_walk_determinants.md",
-      "title": "第三十二章　边长各不相同时，怎样用往返的波读出谱"
+      "title": "第三十二章　度量图的散射矩阵、谱行列式与闭游走"
     },
     {
       "id": "metric-graph-vertex-forms-and-interlacing",
       "file": "33_metric_graph_vertex_forms_and_interlacing.md",
-      "title": "第三十三章　在图上固定或粘住一个顶点，为什么每两条频率间只插进一条"
+      "title": "第三十三章　度量图的顶点条件与谱交错"
     },
     {
       "id": "metric-graph-vertex-dirichlet-to-neumann-and-bound-states",
       "file": "34_metric_graph_vertex_dirichlet_to_neumann_and_bound_states.md",
-      "title": "第三十四章　强吸引的顶点只留下一个负模态，衰减尺度为何由顶点度数决定"
+      "title": "第三十四章　度量图的顶点 Dirichlet-to-Neumann 映射与负谱"
     },
     {
       "id": "dihedral-wedge-heat-kernels-and-image-sums",
       "file": "35_dihedral_wedge_heat_kernels_and_image_sums.md",
-      "title": "第三十五章　把热源沿两面墙照镜子，为什么有些角里只需有限张镜像"
+      "title": "第三十五章　二面体扇形域的镜像热核"
     },
     {
       "id": "wedge-corner-heat-trace-and-reflection-perimeter",
       "file": "36_wedge_corner_heat_trace_and_reflection_perimeter.md",
-      "title": "第三十六章　热迹的角点常数，来自旋转镜像而不是墙的总长"
+      "title": "第三十六章　扇形热核的截取热迹与角点常数"
     },
     {
       "id": "disk-mobius-balance-and-weinstock-equality",
       "file": "37_disk_mobius_balance_and_weinstock_equality.md",
-      "title": "第三十七章　把圆盘边界质量摆正，第一 Steklov 特征值为何不超过圆"
+      "title": "第三十七章　圆盘 Möbius 平衡与 Weinstock 不等式"
     },
     {
       "id": "annular-steklov-modes-and-balanced-maximum",
       "file": "38_annular_steklov_modes_and_balanced_maximum.md",
-      "title": "第三十八章　圆环的两条边可以同动也可以反动，哪一个振型最先出现"
+      "title": "第三十八章　圆环 Steklov 模态与平衡最大值"
     },
     {
       "id": "weighted-disk-steklov-mode-splitting",
       "file": "39_weighted_disk_steklov_mode_splitting.md",
-      "title": "第三十九章　圆盘边界质量多一点、少一点，哪两种等频振型先分开"
+      "title": "第三十九章　加权圆盘的 Steklov 重特征值分裂"
     },
     {
       "id": "oscillatory-boundary-weights-and-steklov-homogenization",
       "file": "40_oscillatory_boundary_weights_and_steklov_homogenization.md",
-      "title": "第四十章　边界质量越来越快地振荡，低频振型为何只看见它的平均值"
+      "title": "第四十章　快速振荡边界权下的 Steklov 谱均匀化"
     },
     {
       "id": "sunada-almost-conjugacy-and-fano-plane-quotients",
       "file": "41_sunada_almost_conjugacy_and_fano_plane_quotients.md",
-      "title": "第四十一章　两群不同的对称识别，为什么能留下完全一样的频谱"
+      "title": "第四十一章　Sunada 等谱判据与 Fano 平面商曲面"
     },
     {
       "id": "fano-incidence-unitary-transplantation-and-form-spectra",
       "file": "42_fano_incidence_unitary_transplantation_and_form_spectra.md",
-      "title": "第四十二章　七点与七条线之间的一张关联矩阵，怎样把振型整个搬到另一曲面"
+      "title": "第四十二章　Fano 关联矩阵与幺正谱移植"
     },
     {
       "id": "flat-torus-dual-lattice-and-theta-doubling",
       "file": "43_flat_torus_dual_lattice_and_theta_doubling.md",
-      "title": "第四十三章　平直环面的谱记录哪一个格子，格子的 Theta 级数怎样重排"
+      "title": "第四十三章　平直环面的对偶格谱与 Theta 恒等式"
     },
     {
       "id": "even-unimodular-lattice-theta-and-nonisometric-tori",
       "file": "44_even_unimodular_lattice_theta_and_nonisometric_tori.md",
-      "title": "第四十四章　两张十六维环面的每个频率都一样，最短向量却能证明它们不同"
+      "title": "第四十四章　十六维偶幺模格与等谱不等距环面"
     },
     {
       "id": "epstein-zeta-mellin-poisson-and-functional-equation",
       "file": "45_epstein_zeta_mellin_poisson_and_functional_equation.md",
-      "title": "第四十五章　格点高斯和怎样把大尺度与小尺度互换，再将谱幂级数延拓到整个复平面"
+      "title": "第四十五章　Epstein ζ 函数的 Mellin 表达、Poisson 求和与函数方程"
     },
     {
       "id": "torus-zeta-determinant-scaling-and-circle-value",
       "file": "46_torus_zeta_determinant_scaling_and_circle_value.md",
-      "title": "第四十六章　无穷多个正频率的乘积如何正规化，平直环面整体缩放为什么只留下平方因子"
+      "title": "第四十六章　平直环面的 ζ 正规化行列式与尺度律"
     },
     {
       "id": "flat-two-torus-eta-product-and-zeta-determinant",
       "file": "47_flat_two_torus_eta_product_and_zeta_determinant.md",
-      "title": "第四十七章　二维平直环面的谱行列式，为什么能化成一个指数收敛的复乘积"
+      "title": "第四十七章　二维平直环面的 Dedekind eta 乘积与 ζ 行列式"
     },
     {
       "id": "modular-fundamental-domain-and-hexagonal-determinant-maximum",
       "file": "48_modular_fundamental_domain_and_hexagonal_determinant_maximum.md",
-      "title": "第四十八章　在同面积的二维平直环面里，为什么六角格而不是正方格使谱行列式最大"
+      "title": "第四十八章　定面积平直环面的六角格行列式极大值"
     },
     {
       "id": "twisted-two-torus-determinant-and-quasiperiodic-product",
       "file": "49_twisted_two_torus_determinant_and_quasiperiodic_product.md",
-      "title": "第四十九章　环面不再要求振型绕一圈后相位原样返回，谱行列式会变成怎样的乘积"
+      "title": "第四十九章　非平凡绕行相位下二维环面的谱行列式"
     },
     {
       "id": "flat-holonomy-determinant-limit-and-rectangular-maximum",
       "file": "50_flat_holonomy_determinant_limit_and_rectangular_maximum.md",
-      "title": "第五十章　近乎平凡的绕行相位为什么只多出一个小本征值，矩形环面又在哪里让行列式最大"
+      "title": "第五十章　平直联络行列式的零模极限与矩形环面的相位极大值"
     },
     {
       "id": "local-heat-parametrix-transport-and-scalar-curvature",
       "file": "51_local_heat_parametrix_transport_and_scalar_curvature.md",
-      "title": "第五十一章　把热核的 Euclidean 高斯形状搬到流形上，哪一个短时系数首先读出标量曲率"
+      "title": "第五十一章　局部热核拟解、输运方程与标量曲率"
     },
     {
       "id": "flat-schrodinger-heat-coefficients-and-constant-potential-rigidity",
       "file": "52_flat_schrodinger_heat_coefficients_and_constant_potential_rigidity.md",
-      "title": "第五十二章　平直环面上放入一个势函数，热迹怎样认出它的均值、方差和梯度能量"
+      "title": "第五十二章　平直环面 Schrödinger 算子的热迹系数与常势刚性"
     },
     {
       "id": "hyperbolic-three-space-radial-heat-kernel",
       "file": "53_hyperbolic_three_space_radial_heat_kernel.md",
-      "title": "第五十三章　三维双曲空间的热核为什么恰是 Euclidean 高斯函数乘两个曲率因子"
+      "title": "第五十三章　三维双曲空间的径向热核"
     },
     {
       "id": "compact-hyperbolic-three-orbital-heat-trace-and-lengths",
       "file": "54_compact_hyperbolic_three_orbital_heat_trace_and_lengths.md",
-      "title": "第五十四章　紧双曲三维流形的热迹怎样在高斯尾项中记录闭测地线的长度"
+      "title": "第五十四章　紧双曲三维流形的轨道热迹与加权长度信息"
     },
     {
       "id": "hyperbolic-length-euler-product-and-resolvent-trace",
       "file": "55_hyperbolic_length_euler_product_and_resolvent_trace.md",
-      "title": "第五十五章　闭测地线的长度乘积怎样把三维双曲热迹变为预解算子迹"
+      "title": "第五十五章　双曲长度 Euler 乘积与预解算子差迹"
     },
     {
       "id": "hyperbolic-shifted-zeta-determinant-and-zero-mode-limit",
       "file": "56_hyperbolic_shifted_zeta_determinant_and_zero_mode_limit.md",
-      "title": "第五十六章　为什么移位 Laplace 行列式等于体积因子乘以闭测地线乘积"
+      "title": "第五十六章　双曲移位 Laplace 算子的 ζ 行列式与零模极限"
     },
     {
       "id": "solutions",

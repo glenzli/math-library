@@ -21,37 +21,37 @@
     {
       "id": "spline-local-bases",
       "file": "02_spline_local_bases.md",
-      "title": "第二章　B 样条怎样在局部支撑上拼成常数"
+      "title": "第二章　B 样条的局部支撑、非负性与单位分解"
     },
     {
       "id": "knot-insertion-invariance",
       "file": "03_knot_insertion_invariance.md",
-      "title": "第三章　加一个样条节点为什么不必改变原曲线"
+      "title": "第三章　一次与二次 B 样条的保形插结"
     },
     {
       "id": "cubic-hermite-piecewise-splines",
       "file": "04_cubic_hermite_piecewise_splines.md",
-      "title": "第四章　分段三次多项式怎样接成 C¹"
+      "title": "第四章　分段三次 Hermite 插值与 C¹ 连续性"
     },
     {
       "id": "variational-natural-cubic-splines",
       "file": "05_variational_natural_cubic_splines.md",
-      "title": "第五章　自然三次样条为什么最小弯曲能量"
+      "title": "第五章　自然三次样条的弯曲能量最小化"
     },
     {
       "id": "cubic-smoothing-spline-variational",
       "file": "06_cubic_smoothing_spline_variational.md",
-      "title": "第六章　数据带噪时，样条不必穿过每个点"
+      "title": "第六章　带噪数据的加权三次平滑样条"
     },
     {
       "id": "smoothing-matrix-and-leave-one-out",
       "file": "07_smoothing_matrix_and_leave_one_out.md",
-      "title": "第七章　平滑矩阵和不重算的留一预测"
+      "title": "第七章　平滑矩阵与留一误差恒等式"
     },
     {
       "id": "periodic-cubic-splines-and-seam-matching",
       "file": "08_periodic_cubic_splines_and_seam_matching.md",
-      "title": "第八章　首尾接成环：周期三次样条"
+      "title": "第八章　周期三次样条及接缝条件"
     },
     {
       "id": "uniform-periodic-error-and-fourier-smoothing",
@@ -61,182 +61,182 @@
     {
       "id": "monotone-hermite-and-slope-limiting",
       "file": "10_monotone_hermite_and_slope_limiting.md",
-      "title": "第十章　数据一直往上，三次样条为什么还可能向下"
+      "title": "第十章　单调三次 Hermite 插值与保形斜率选择"
     },
     {
       "id": "tensor-product-splines-and-interpolation",
       "file": "11_tensor_product_splines_and_interpolation.md",
-      "title": "第十一章　从一排样条到一张曲面，需要解多大的方程"
+      "title": "第十一章　张量积样条曲面与插值方程"
     },
     {
       "id": "spline-boundary-conditions-and-nonuniform-error",
       "file": "12_spline_boundary_conditions_and_nonuniform_error.md",
-      "title": "第十二章　两端条件选不同，为什么三次样条会少两阶精度"
+      "title": "第十二章　三次样条的端点条件与非均匀网格误差"
     },
     {
       "id": "spline-boundary-error-localization-and-estimated-slopes",
       "file": "13_spline_boundary_error_localization_and_estimated_slopes.md",
-      "title": "第十三章　端点条件错了，误差能传到第几个网格点"
+      "title": "第十三章　三次样条端点误差的局部化与斜率估计"
     },
     {
       "id": "bezier-subdivision-and-chord-error",
       "file": "14_bezier_subdivision_and_chord_error.md",
-      "title": "第十四章　贝塞尔曲线切成两段，为什么形状一点不变"
+      "title": "第十四章　Bézier 曲线的保形细分与弦逼近误差"
     },
     {
       "id": "bernstein-sign-variation-and-line-crossings",
       "file": "15_bernstein_sign_variation_and_line_crossings.md",
-      "title": "第十五章　只看控制点在直线哪一侧，能判断几次相交"
+      "title": "第十五章　Bernstein 变号数与曲线交点计数"
     },
     {
       "id": "rational-bezier-weights-and-exact-arcs",
       "file": "16_rational_bezier_weights_and_exact_arcs.md",
-      "title": "第十六章　多给控制点一个权重，贝塞尔曲线就能画准圆弧吗"
+      "title": "第十六章　有理 Bézier 曲线的权重、齐次细分与精确圆弧"
     },
     {
       "id": "nurbs-homogeneous-insertion-and-circle-joins",
       "file": "17_nurbs_homogeneous_insertion_and_circle_joins.md",
-      "title": "第十七章　同一个圆分成几段，为什么结点能改、接缝的速度却要算"
+      "title": "第十七章　NURBS 的齐次插结、整圆表示与接缝导数"
     },
     {
       "id": "bezier-degree-elevation-and-endpoint-jets",
       "file": "18_bezier_degree_elevation_and_endpoint_jets.md",
-      "title": "第十八章　升阶不改贝塞尔曲线，两端的高阶导数又能各自指定吗"
+      "title": "第十八章　Bézier 曲线的保形升阶与双端 Hermite 数据"
     },
     {
       "id": "bezier-patch-seams-and-geometric-continuity",
       "file": "19_bezier_patch_seams_and_geometric_continuity.md",
-      "title": "第十九章　两片贝塞尔曲面共用一条边，什么时候不会留下折痕"
+      "title": "第十九章　Bézier 曲面片的接缝与几何连续性"
     },
     {
       "id": "spline-collocation-total-nonnegativity-from-insertion",
       "file": "20_spline_collocation_total_nonnegativity_from_insertion.md",
-      "title": "第二十章　怎样从一次次插结看出样条配点矩阵的符号"
+      "title": "第二十章　由保形插结导出低次 B 样条配点矩阵的全非负性"
     },
     {
       "id": "variation-diminishing-and-alternating-residual-certificates",
       "file": "21_variation_diminishing_and_alternating_residual_certificates.md",
-      "title": "第二十一章　样条不添符号起伏，为什么求回系数时却怕交错噪声"
+      "title": "第二十一章　样条的变号缩减与配点逆矩阵的交错扰动"
     },
     {
       "id": "exact-knot-removal-and-local-compatibility",
       "file": "22_exact_knot_removal_and_local_compatibility.md",
-      "title": "第二十二章　加结能保形，删掉这个结点还能保形吗"
+      "title": "第二十二章　精确删结与局部相容性条件"
     },
     {
       "id": "approximate-knot-removal-and-uniform-curve-certificates",
       "file": "23_approximate_knot_removal_and_uniform_curve_certificates.md",
-      "title": "第二十三章　结点不能精确删掉时，怎样给一个可用的误差承诺"
+      "title": "第二十三章　近似删结的控制点优化与一致曲线误差界"
     },
     {
       "id": "variable-stiffness-splines-and-moment-transmission",
       "file": "24_variable_stiffness_splines_and_moment_transmission.md",
-      "title": "第二十四章　弯曲刚度变了，接缝处该连续的是哪个量"
+      "title": "第二十四章　变刚度样条的弯曲能量与弯矩传递"
     },
     {
       "id": "tension-splines-and-the-piecewise-linear-limit",
       "file": "25_tension_splines_and_the_piecewise_linear_limit.md",
-      "title": "第二十五章　给插值样条加张力，三次曲线怎样变成折线"
+      "title": "第二十五章　张力样条与分段线性插值极限"
     },
     {
       "id": "convex-cubic-hermite-and-slope-interval-propagation",
       "file": "26_convex_cubic_hermite_and_slope_interval_propagation.md",
-      "title": "第二十六章　折线已经是凸的，为什么三次样条还可能接不出来"
+      "title": "第二十六章　凸三次 Hermite 插值与可行斜率区间传播"
     },
     {
       "id": "convex-c1-interpolation-with-one-local-knot",
       "file": "27_convex_c1_interpolation_with_one_local_knot.md",
-      "title": "第二十七章　允许补一个结点时，哪些凸数据终于能光滑地接上"
+      "title": "第二十七章　增结点的凸 C¹ 插值存在性判据"
     },
     {
       "id": "thin-plate-splines-biharmonic-energy-and-conditional-positivity",
       "file": "28_thin_plate_splines_biharmonic_energy_and_conditional_positivity.md",
-      "title": "第二十八章　二维散乱点之间，怎样让一张曲面的总弯曲能量最小"
+      "title": "第二十八章　二维薄板样条的双调和核与条件正定性"
     },
     {
       "id": "thin-plate-smoothing-affine-modes-and-leave-one-out",
       "file": "29_thin_plate_smoothing_affine_modes_and_leave_one_out.md",
-      "title": "第二十九章　散乱点不必全部精确穿过时，平滑强度怎样只压缩非仿射方向"
+      "title": "第二十九章　薄板平滑样条的谱、仿射再现与留一误差"
     },
     {
       "id": "cardinal-bspline-derivatives-and-coefficient-difference-penalties",
       "file": "30_cardinal_bspline_derivatives_and_coefficient_difference_penalties.md",
-      "title": "第三十章　均匀 B 样条的导数，为什么能由系数的差分表示"
+      "title": "第三十章　均匀 B 样条的导数与系数差分惩罚"
     },
     {
       "id": "periodic-pspline-collocation-symbols-and-penalty-scaling",
       "file": "31_periodic_pspline_collocation_symbols_and_penalty_scaling.md",
-      "title": "第三十一章　周期 P 样条的平滑增益，不仅取决于差分，还取决于如何采样"
+      "title": "第三十一章　周期 P 样条的配点谱与惩罚尺度"
     },
     {
       "id": "periodic-pspline-uniform-continuum-limit",
       "file": "32_periodic_pspline_uniform_continuum_limit.md",
-      "title": "第三十二章　固定频率的增益趋稳，能推出整条周期样条也趋稳吗"
+      "title": "第三十二章　周期 P 样条的连续一致极限"
     },
     {
       "id": "periodic-pspline-trace-scaling-and-resolved-bandwidth",
       "file": "33_periodic_pspline_trace_scaling_and_resolved_bandwidth.md",
-      "title": "第三十三章　网格不断变密，平滑后还剩多少有效自由度"
+      "title": "第三十三章　周期 P 样条的有效自由度与分辨尺度"
     },
     {
       "id": "periodic-smoothing-equivalent-kernels-and-sign",
       "file": "34_periodic_smoothing_equivalent_kernels_and_sign.md",
-      "title": "第三十四章　把平滑增益变成空间中的核，为什么四阶平滑反而可能产生负值"
+      "title": "第三十四章　周期平滑等价核及二阶导数惩罚的负瓣"
     },
     {
       "id": "periodic-smoothing-white-noise-risk-and-sobolev-rates",
       "file": "35_periodic_smoothing_white_noise_risk_and_sobolev_rates.md",
-      "title": "第三十五章　降噪究竟该选多宽的平滑核，怎样由函数光滑性决定误差速度"
+      "title": "第三十五章　周期平滑的白噪声风险与 Sobolev 最优速率"
     },
     {
       "id": "marsden-identity-and-schoenberg-variance",
       "file": "36_marsden_identity_and_schoenberg_variance.md",
-      "title": "第三十六章　B 样条不求插值方程，只取局部函数值，怎样自动重现直线并计算误差"
+      "title": "第三十六章　Marsden 恒等式、Schoenberg 近似与局部方差"
     },
     {
       "id": "local-quasi-interpolation-and-quadratic-reproduction",
       "file": "37_local_quasi_interpolation_and_quadratic_reproduction.md",
-      "title": "第三十七章　消去 Greville 采样的二次偏差，能否得到不依赖网格均匀性的三阶局部误差"
+      "title": "第三十七章　局部准插值的二次多项式再现与三阶误差"
     },
     {
       "id": "marsden-polar-forms-and-local-polynomial-coefficients",
       "file": "38_marsden_polar_forms_and_local_polynomial_coefficients.md",
-      "title": "第三十八章　任意次数的多项式怎样变成局部 B 样条系数：对称极形式与错开参数"
+      "title": "第三十八章　Marsden 极形式与局部 B 样条多项式系数"
     },
     {
       "id": "full-order-local-quasi-interpolation-and-derivative-estimates",
       "file": "39_full_order_local_quasi_interpolation_and_derivative_estimates.md",
-      "title": "第三十九章　每个支撑只采样有限个点，怎样实现完整次数重现并控制各阶导数误差"
+      "title": "第三十九章　完整次数再现的局部准插值与导数误差"
     },
     {
       "id": "general-degree-bspline-divided-differences-and-knot-insertion",
       "file": "40_general_degree_bspline_divided_differences_and_knot_insertion.md",
-      "title": "第四十章　任意次数的样条怎样精确保形插结：从截断幂差商到相邻控制系数公式"
+      "title": "第四十章　任意次数 B 样条的截断幂差商及保形插结"
     },
     {
       "id": "general-degree-collocation-total-nonnegativity-and-sign-variation",
       "file": "41_general_degree_collocation_total_nonnegativity_and_sign_variation.md",
-      "title": "第四十一章　保形插结怎样证明任意次数配点矩阵的全非负和变号缩减"
+      "title": "第四十一章　任意次数 B 样条配点矩阵的全非负性与变号缩减"
     },
     {
       "id": "cardinal-spline-fourier-gram-and-riesz-bounds",
       "file": "42_cardinal_spline_fourier_gram_and_riesz_bounds.md",
-      "title": "第四十二章　实直线上的均匀样条整移位，为什么具有统一的平方范数稳定性"
+      "title": "第四十二章　基数 B 样条整移位的 Fourier–Gram 符号与 Riesz 界"
     },
     {
       "id": "cardinal-spline-inverse-gram-exponential-duals-and-projection",
       "file": "43_cardinal_spline_inverse_gram_exponential_duals_and_projection.md",
-      "title": "第四十三章　局部 B 样条的双对偶基为何具有指数衰减，怎样得到无限样条空间的正交投影"
+      "title": "第四十三章　基数 B 样条的指数衰减对偶基与正交投影"
     },
     {
       "id": "centered-cardinal-spline-sampling-and-fundamental-interpolants",
       "file": "44_centered_cardinal_spline_sampling_and_fundamental_interpolants.md",
-      "title": "第四十四章　无限等距节点上的样条插值为何可逆：中心基数 B 样条的采样符号与基本插值函数"
+      "title": "第四十四章　偶阶中心基数 B 样条的采样符号与基本插值函数"
     },
     {
       "id": "cardinal-interpolation-moments-polynomial-reproduction-and-error",
       "file": "45_cardinal_interpolation_moments_polynomial_reproduction_and_error.md",
-      "title": "第四十五章　基本插值函数为何不只是通过整数点：周期矩、全阶多项式再现与一致误差"
+      "title": "第四十五章　基数样条插值的周期矩、多项式再现与一致误差"
     },
     {
       "id": "cardinal-bspline-dyadic-refinement-and-nested-spaces",
@@ -246,7 +246,7 @@
     {
       "id": "cardinal-bspline-orthogonal-detail-mask-and-moments",
       "file": "47_cardinal_bspline_orthogonal_detail_mask_and_moments.md",
-      "title": "第四十七章　怎样从样条细网格中提取正交细节：有限掩模与消失矩"
+      "title": "第四十七章　基数 B 样条的正交细节空间、有限掩模与消失矩"
     },
     {
       "id": "solutions",
