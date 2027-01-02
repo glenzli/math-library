@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 426" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">奇异值裁剪到区间及最小距离的平方误差</title>
+<desc id="figure-description">左：标量函数 c(s) 将低于2的奇异值提升至2、介于2与5之间的保留、超过5的降至5。虚线表示恒等函数，彩色竖直线为 s 与 c(s) 的差。右：原奇异值7、4、1、0分别裁剪至5、4、2、2，差的平方为4、0、1、4，总和9，Frobenius 距离3。</desc>
+<rect width="910" height="426" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="20" y="29" font-size="20" text-anchor="start" fill="#183047" font-weight="600">奇异值区间约束 [2,5]：逐项裁剪与误差</text>
+<rect x="17" y="45" width="484" height="366" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<rect x="512" y="45" width="381" height="366" rx="6" fill="#f6fafb" stroke="#cbd5dd"/>
+<text x="32" y="70" font-size="16" text-anchor="start" fill="#183047" font-weight="600">标量最近点 c(s)</text>
+<text x="528" y="70" font-size="16" text-anchor="start" fill="#183047" font-weight="600">习题 172.3 的奇异值及误差平方</text>
+<rect x="64.0" y="185.0" width="416.0" height="105.0" rx="0" fill="#e4f0e9" stroke="none"/>
+<line x1="64.0" y1="360.0" x2="64.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="360.0" x2="480.0" y2="360.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="64.0" y="380" font-size="12" text-anchor="middle" fill="#183047">0</text>
+<text x="53.0" y="364.0" font-size="12" text-anchor="end" fill="#183047">0</text>
+<line x1="116.0" y1="360.0" x2="116.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="325.0" x2="480.0" y2="325.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="116.0" y="380" font-size="12" text-anchor="middle" fill="#183047">1</text>
+<text x="53.0" y="329.0" font-size="12" text-anchor="end" fill="#183047">1</text>
+<line x1="168.0" y1="360.0" x2="168.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="290.0" x2="480.0" y2="290.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="168.0" y="380" font-size="12" text-anchor="middle" fill="#183047">2</text>
+<text x="53.0" y="294.0" font-size="12" text-anchor="end" fill="#183047">2</text>
+<line x1="220.0" y1="360.0" x2="220.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="255.0" x2="480.0" y2="255.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="220.0" y="380" font-size="12" text-anchor="middle" fill="#183047">3</text>
+<text x="53.0" y="259.0" font-size="12" text-anchor="end" fill="#183047">3</text>
+<line x1="272.0" y1="360.0" x2="272.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="220.0" x2="480.0" y2="220.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="272.0" y="380" font-size="12" text-anchor="middle" fill="#183047">4</text>
+<text x="53.0" y="224.0" font-size="12" text-anchor="end" fill="#183047">4</text>
+<line x1="324.0" y1="360.0" x2="324.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="185.0" x2="480.0" y2="185.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="324.0" y="380" font-size="12" text-anchor="middle" fill="#183047">5</text>
+<text x="53.0" y="189.0" font-size="12" text-anchor="end" fill="#183047">5</text>
+<line x1="376.0" y1="360.0" x2="376.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="150.0" x2="480.0" y2="150.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="376.0" y="380" font-size="12" text-anchor="middle" fill="#183047">6</text>
+<text x="53.0" y="154.0" font-size="12" text-anchor="end" fill="#183047">6</text>
+<line x1="428.0" y1="360.0" x2="428.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="115.0" x2="480.0" y2="115.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="428.0" y="380" font-size="12" text-anchor="middle" fill="#183047">7</text>
+<text x="53.0" y="119.0" font-size="12" text-anchor="end" fill="#183047">7</text>
+<line x1="480.0" y1="360.0" x2="480.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<line x1="64.0" y1="80.0" x2="480.0" y2="80.0" stroke="#e0e7eb" stroke-width="1"/>
+<text x="480.0" y="380" font-size="12" text-anchor="middle" fill="#183047">8</text>
+<text x="53.0" y="84.0" font-size="12" text-anchor="end" fill="#183047">8</text>
+<line x1="64.0" y1="360.0" x2="487.0" y2="360.0" stroke="#617b8a" stroke-width="1.7"/>
+<line x1="64.0" y1="360.0" x2="64.0" y2="75.0" stroke="#617b8a" stroke-width="1.7"/>
+<text x="480.0" y="397" font-size="13" text-anchor="middle" fill="#183047">s</text>
+<text x="42" y="84" font-size="12" text-anchor="end" fill="#183047">c(s)</text>
+<line x1="64.0" y1="360.0" x2="480.0" y2="80.0" stroke="#9ba7af" stroke-width="1.7" stroke-dasharray="5 5"/>
+<line x1="64.0" y1="290.0" x2="168.0" y2="290.0" stroke="#2a7761" stroke-width="3"/>
+<line x1="168.0" y1="290.0" x2="324.0" y2="185.0" stroke="#2a7761" stroke-width="3"/>
+<line x1="324.0" y1="185.0" x2="480.0" y2="185.0" stroke="#2a7761" stroke-width="3"/>
+<line x1="428.0" y1="115.0" x2="428.0" y2="185.0" stroke="#b36937" stroke-width="2.2"/>
+<circle cx="428.0" cy="115.0" r="4" fill="#fff" stroke="#ab673c" stroke-width="1.6"/>
+<circle cx="428.0" cy="185.0" r="5" fill="#216548" stroke="#fff" stroke-width="1.1"/>
+<circle cx="272.0" cy="220.0" r="4" fill="#fff" stroke="#ab673c" stroke-width="1.6"/>
+<circle cx="272.0" cy="220.0" r="5" fill="#216548" stroke="#fff" stroke-width="1.1"/>
+<line x1="116.0" y1="325.0" x2="116.0" y2="290.0" stroke="#b36937" stroke-width="2.2"/>
+<circle cx="116.0" cy="325.0" r="4" fill="#fff" stroke="#ab673c" stroke-width="1.6"/>
+<circle cx="116.0" cy="290.0" r="5" fill="#216548" stroke="#fff" stroke-width="1.1"/>
+<line x1="64.0" y1="360.0" x2="64.0" y2="290.0" stroke="#b36937" stroke-width="2.2"/>
+<circle cx="64.0" cy="360.0" r="4" fill="#fff" stroke="#ab673c" stroke-width="1.6"/>
+<circle cx="64.0" cy="290.0" r="5" fill="#216548" stroke="#fff" stroke-width="1.1"/>
+<text x="75" y="397" font-size="12" text-anchor="start" fill="#657886">灰色虚线：恒等函数</text>
+<text x="464" y="177.0" font-size="12" text-anchor="end" fill="#216548">上界 5</text>
+<text x="464" y="282.0" font-size="12" text-anchor="end" fill="#216548">下界 2</text>
+<text x="566" y="106" font-size="14" text-anchor="middle" fill="#183047" font-weight="600">原值</text>
+<text x="676" y="106" font-size="14" text-anchor="middle" fill="#183047" font-weight="600">裁剪值</text>
+<text x="824" y="106" font-size="14" text-anchor="middle" fill="#183047" font-weight="600">平方误差</text>
+<rect x="532" y="118" width="337" height="40" rx="4" fill="#fff" stroke="#dbe5e9"/>
+<text x="566" y="143" font-size="19" text-anchor="middle" fill="#183047">7</text>
+<line x1="606" y1="137" x2="634" y2="137" stroke="#577484" stroke-width="1.7"/>
+<polygon points="634,137 626,132 626,142" fill="#577484"/>
+<text x="676" y="143" font-size="19" text-anchor="middle" fill="#216548" font-weight="600">5</text>
+<text x="824" y="143" font-size="19" text-anchor="middle" fill="#ab673c" font-weight="600">4</text>
+<rect x="532" y="170" width="337" height="40" rx="4" fill="#fff" stroke="#dbe5e9"/>
+<text x="566" y="195" font-size="19" text-anchor="middle" fill="#183047">4</text>
+<line x1="606" y1="189" x2="634" y2="189" stroke="#577484" stroke-width="1.7"/>
+<polygon points="634,189 626,184 626,194" fill="#577484"/>
+<text x="676" y="195" font-size="19" text-anchor="middle" fill="#216548" font-weight="600">4</text>
+<text x="824" y="195" font-size="19" text-anchor="middle" fill="#ab673c" font-weight="600">0</text>
+<rect x="532" y="222" width="337" height="40" rx="4" fill="#fff" stroke="#dbe5e9"/>
+<text x="566" y="247" font-size="19" text-anchor="middle" fill="#183047">1</text>
+<line x1="606" y1="241" x2="634" y2="241" stroke="#577484" stroke-width="1.7"/>
+<polygon points="634,241 626,236 626,246" fill="#577484"/>
+<text x="676" y="247" font-size="19" text-anchor="middle" fill="#216548" font-weight="600">2</text>
+<text x="824" y="247" font-size="19" text-anchor="middle" fill="#ab673c" font-weight="600">1</text>
+<rect x="532" y="274" width="337" height="40" rx="4" fill="#fff" stroke="#dbe5e9"/>
+<text x="566" y="299" font-size="19" text-anchor="middle" fill="#183047">0</text>
+<line x1="606" y1="293" x2="634" y2="293" stroke="#577484" stroke-width="1.7"/>
+<polygon points="634,293 626,288 626,298" fill="#577484"/>
+<text x="676" y="299" font-size="19" text-anchor="middle" fill="#216548" font-weight="600">2</text>
+<text x="824" y="299" font-size="19" text-anchor="middle" fill="#ab673c" font-weight="600">4</text>
+<line x1="534" y1="320" x2="870" y2="320" stroke="#cbd5dd" stroke-width="1.4"/>
+<text x="536" y="345" font-size="16" text-anchor="start" fill="#183047" font-weight="600">平方误差总和：4+0+1+4 = 9</text>
+<text x="536" y="373" font-size="16" text-anchor="start" fill="#216548" font-weight="600">最小 Frobenius 距离为 3</text>
+<text x="536" y="393" font-size="12" text-anchor="start" fill="#576b76">同奇异向量构造达到该下界。</text>
+</g>
+</svg>
