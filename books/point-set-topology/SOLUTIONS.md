@@ -150,19 +150,19 @@ $$
 
 <div data-mb-solution="products-sequence-limits-answer" data-mb-for="products-sequence-limits">
 
-**解答 7.1.** 取极限点的一个积基邻域，涉及有限多个坐标。每个坐标提供一个从此往后满足条件的指标。取这些指标的最大值即可。若基邻域不加坐标限制，它含每个序列项。
+**解答 7.1.** 取极限点的一个积基邻域，涉及有限多个坐标。每个受限坐标均有一个保证此后序列项满足条件的起始指标。取这些起始指标的最大值，便同时满足全部有限坐标条件。若基邻域不加坐标限制，它包含所有序列项。
 
 </div>
 
 <div data-mb-solution="inverse-closed-intersection-answer" data-mb-for="inverse-closed-intersection">
 
-**解答 7.2.** 取 $X_n=K_n$，向前的映射为包含。一个兼容族在各 $K_n$ 中代表同一个 $X$ 的点，故逆极限与全交同胚（投影至 $K_1$ 给出相反映射）。由命题的非空结论得到全交非空。
+**解答 7.2.** 取 $X_n=K_n$，连接映射为包含映射。一个相容坐标族在各 $K_n$ 中对应同一个 $X$ 的点，故逆极限与全交同胚（投影至 $K_1$ 给出逆映射）。由命题的非空结论得到全交非空。
 
 </div>
 
 <div data-mb-solution="inverse-projection-example-answer" data-mb-for="inverse-projection-example">
 
-**解答 7.3.** 令每个 $X_n=\{0,1\}$ 离散，$n>m$ 时令 $p_{mn}$ 为常值 $0$，相同指标的映射为恒等。这是逆系统。兼容性要求各坐标为 $0$，于是逆极限为单点，投影无法取值 $1$。
+**解答 7.3.** 令每个 $X_n=\{0,1\}$ 离散，$n>m$ 时令 $p_{mn}$ 为常值 $0$，相同指标的映射为恒等。这是逆系统。兼容性要求各坐标为 $0$，于是逆极限为单点，投影不取值 $1$。
 
 </div>
 
@@ -170,19 +170,19 @@ $$
 
 <div data-mb-solution="connected-indiscrete-answer" data-mb-for="connected-indiscrete">
 
-**解答 8.1.** 进入平凡拓扑空间的任意集合函数都连续，因为只需取空集和全集的逆像。对两个给定端点可定义一个在两半区间分别取这两个值的函数，它就是所需道路。
+**解答 8.1.** 以平凡拓扑空间为值域的任意集合映射都连续，因为空集与全集为仅有的开集。对任意两点，定义在两半区间分别取这两个值的函数，所得映射即为连接道路。
 
 </div>
 
 <div data-mb-solution="connected-configuration-answer" data-mb-for="connected-configuration">
 
-**解答 8.2.** 三个区间 $(-\infty,0),(0,1),(1,\infty)$ 都是道路连通的，在该子空间中也都是开闭的。一个连通子集不能同时碰到某个区间和其开补，因此这些区间恰是两种分支。
+**解答 8.2.** 三个区间 $(-\infty,0),(0,1),(1,\infty)$ 都是道路连通的，在该子空间中均为开闭集。一个连通子集不能同时与该区间及其补集相交，因此这些区间恰为连通分支与道路分支。
 
 </div>
 
 <div data-mb-solution="connected-image-discrete-answer" data-mb-for="connected-image-discrete">
 
-**解答 8.3.** 像连通。如果像至少有两个点，其中一个单点和其非空补集在离散子空间中都是开集，构成分离。因此像至多一个点。
+**解答 8.3.** 连续像连通。如果像中至少含有两个点，其中一个单点集及其非空补集在离散子空间中都是开集，给出分离。因此像至多一个点。
 
 </div>
 
@@ -190,19 +190,19 @@ $$
 
 <div data-mb-solution="localcompact-rationals-answer" data-mb-for="localcompact-rationals">
 
-**解答 9.1.** 若有紧邻域 $K$ 含有某个有理区间 $\mathbb Q\cap(a,b)$，则包含映射到 $\mathbb R$ 的像 $K$ 在实数中紧且闭。由有理数稠密性，$K$ 必包含 $(a,b)$ 的所有实数，与 $K\subseteq\mathbb Q$ 矛盾。
+**解答 9.1.** 若存在紧邻域 $K$ 含有某个有理区间 $\mathbb Q\cap(a,b)$，则经包含映射得到的 $\mathbb R$ 中的子集 $K$ 紧且闭。由有理数稠密性，$K$ 必包含 $(a,b)$ 的所有实数，与 $K\subseteq\mathbb Q$ 矛盾。
 
 </div>
 
 <div data-mb-solution="localcompact-reals-circle-answer" data-mb-for="localcompact-reals-circle">
 
-**解答 9.2.** 从 $t\in\mathbb R$ 取 $((2t)/(1+t^2),(t^2-1)/(1+t^2))$，并将 $\infty$ 取到 $(0,1)$。原有部分连续，且对圆中 $y\ne1$ 的点，$t=x/(1-y)$ 是唯一原像。$|t|\to\infty$ 时图像趋于 $(0,1)$，故任一开邻域的逆像含一个 $\mathbb R^+$ 中的余紧邻域，并在原空间内开。得到紧空间到 Hausdorff 圆周的连续双射，所以同胚。
+**解答 9.2.** 将 $t\in\mathbb R$ 映为 $((2t)/(1+t^2),(t^2-1)/(1+t^2))$，并将 $\infty$ 映至 $(0,1)$。映射在原实直线上连续，且对圆中 $y\ne1$ 的点，$t=x/(1-y)$ 是唯一原像。$|t|\to\infty$ 时像点趋于 $(0,1)$，故该点任一开邻域的逆像含一个 $\mathbb R^+$ 中的余紧邻域，并在原空间内开。从而得到紧空间到 Hausdorff 圆周的连续双射，故同胚。
 
 </div>
 
 <div data-mb-solution="proper-composition-answer" data-mb-for="proper-composition">
 
-**解答 9.3.** 对末端空间的任意紧集 $K$，先沿第二张真映射取逆像，仍紧；再沿第一张真映射取逆像，一样紧。这正是复合映射的逆像。
+**解答 9.3.** 对末端空间的任意紧集 $K$，先沿后一个真映射取逆像，所得集合紧；再沿前一个真映射取逆像，所得集合仍紧。该集合即为所给紧集在复合映射下的逆像。
 
 </div>
 
@@ -210,19 +210,19 @@ $$
 
 <div data-mb-solution="normal-closed-neighborhood-answer" data-mb-for="normal-closed-neighborhood">
 
-**解答 10.1.** 取 $f$ 在 $A$ 上为 $0$、在 $X\setminus O$ 上为 $1$。令 $V=f^{-1}([0,1/2))$。它的闭包包含于闭集 $f^{-1}([0,1/2])$，后者避开 $X\setminus O$，故满足所需包含。
+**解答 10.1.** 取 $f$ 在 $A$ 上为 $0$、在 $X\setminus O$ 上为 $1$。令 $V=f^{-1}([0,1/2))$。该开集的闭包包含于闭集 $f^{-1}([0,1/2])$，该闭集与 $X\setminus O$ 不交，故满足所需包含。
 
 </div>
 
 <div data-mb-solution="normal-interval-extension-answer" data-mb-for="normal-interval-extension">
 
-**解答 10.2.** 先将 $u$ 送到 $2u-1$，它取值于 $[-1,1]$。按有界的 Tietze 延拓至 $V:X\to[-1,1]$，再令 $(V+1)/2$。
+**解答 10.2.** 先将函数 $u$ 变换为 $2u-1$，所得函数取值于 $[-1,1]$。应用有界 Tietze 延拓定理得到 $V:X\to[-1,1]$，所需延拓为 $(V+1)/2$。
 
 </div>
 
 <div data-mb-solution="metrization-weighted-cube-answer" data-mb-for="metrization-weighted-cube">
 
-**解答 10.3.** 三角不等式逐项成立，且不同点的一个坐标产生正距离。固定 $x$ 时距函数是连续有限和的一致极限，所以球在积拓扑下开。反向，任一个积基邻域只限制有限多个坐标。对每个受限坐标 $n$ 取半径 $\varepsilon_n>0$ 的区间含于要求，用小于每个 $2^{-n}\varepsilon_n$ 的 $d$ 半径即可。若没有受限坐标，整个空间本来就是邻域。
+**解答 10.3.** 三角不等式逐项成立，且不同点的至少一个坐标给出正的距离项。固定 $x$ 时距离函数是连续函数有限部分和的一致极限，故球在积拓扑下开。反之，任意积基邻域只限制有限多个坐标。对每个受限坐标 $n$ 取半径 $\varepsilon_n>0$ 的区间含于要求，取小于全部 $2^{-n}\varepsilon_n$ 的正数作为 $d$-球半径。若没有受限坐标，整个空间即为邻域。
 
 </div>
 
@@ -230,25 +230,25 @@ $$
 
 <div data-mb-solution="complete-rationals-answer" data-mb-for="complete-rationals">
 
-**解答 11.1.** 有理 Cauchy 序列在实数中有极限，交给等价类的是良定义函数。对两列取极限得到原定义的距离，所以是等距嵌入。有理数稠密保证每个实数都是有理序列极限，故满射。
+**解答 11.1.** 有理 Cauchy 序列在实数中有极限，由序列极限定义的等价类映射良定义。两列各自取极限后所得距离等于原度量公式，故是等距嵌入。有理数稠密保证每个实数均为有理数 Cauchy 序列的极限，故满射。
 
 </div>
 
 <div data-mb-solution="baire-countable-answer" data-mb-for="baire-countable">
 
-**解答 11.2.** 若可数，它是可数个单点的并。每个单点闭且内部空，其补集开且稠密。Baire 定理给出这些补集的交稠密，因空间非空而交非空，与这些单点覆盖空间矛盾。
+**解答 11.2.** 若空间可数，则为可数个单点的并。每个单点闭且内部为空，其补集开且稠密。Baire 定理给出这些补集的交稠密，由于空间非空，该稠密交集非空，与这些单点覆盖空间矛盾。
 
 </div>
 
 <div data-mb-solution="ascoli-no-equicontinuity-answer" data-mb-for="ascoli-no-equicontinuity">
 
-**解答 11.3.** 每个值在 $[0,1]$，故一致有界。若在 $1$ 处等度连续，给 $\varepsilon=1/2$ 的共同尺度要求所有 $n$ 在某个足够接近 $1$ 的固定 $x<1$ 处满足 $1-x^n<1/2$。但这个 $x^n\to0$，所以该尺度无法成立。
+**解答 11.3.** 每个值在 $[0,1]$，故一致有界。若在 $1$ 处等度连续，对 $\varepsilon=1/2$ 的等度连续性条件要求所有 $n$ 在某个充分接近 $1$ 的固定 $x<1$ 处满足 $1-x^n<1/2$。然而 $x^n\to0$，故与所要求的等度连续性矛盾。
 
 </div>
 
 <div data-mb-solution="ascoli-incomplete-values-answer" data-mb-for="ascoli-incomplete-values">
 
-**解答 11.4.** 常值函数在任意两点的振荡都是零。给定 $\varepsilon>0$，足够靠后的 $q_n$ 都与某个固定尾项相距小于 $\varepsilon$，这是实数列的 Cauchy 性。再给剩余有限个值各取一个球，就得到取值集的有限覆盖。若有一致收敛子列，固定一点取值，便得到在 $\mathbb Q$ 中有极限的子列。但它在 $\mathbb R$ 中的极限必为 $\sqrt2$。因此取值集在 $\mathbb Q$ 中的闭包不紧，其全有界性无法保证函数族的相对紧致性。
+**解答 11.4.** 各常值函数在定义域任意两点的振荡均为零。给定 $\varepsilon>0$，指标充分大的 $q_n$ 都与某个固定尾项相距小于 $\varepsilon$，这是实数列的 Cauchy 性。再为剩余有限个取值分别增加一个球，就得到取值集的有限球覆盖。若有一致收敛子列，在固定点取值即得到在 $\mathbb Q$ 中有极限的子列。然而该子列在 $\mathbb R$ 中的极限必为 $\sqrt2$。因此取值集在 $\mathbb Q$ 中的闭包不紧，故逐点全有界性不足以保证函数族的相对紧致性。
 
 </div>
 
@@ -256,19 +256,19 @@ $$
 
 <div data-mb-solution="profinite-product-basic-answer" data-mb-for="profinite-product-basic">
 
-**解答 12.1.** 每条纤维开并闭，而且紧。用包含于该纤维的柱集覆盖它，再取有限个。目标有限，故总共只用了有限多个柱集，依赖的坐标有共同上界 $n$。两个点若在前 $n$ 个坐标相同，会属于完全相同的这些柱集，故同纤维。
+**解答 12.1.** 每个纤维均开闭，因而为紧空间的紧闭子集。以包含于该纤维的柱集覆盖它，由紧致性取有限子覆盖。因目标空间有限，共仅需有限多个柱集，依赖的坐标有共同上界 $n$。两个点若在前 $n$ 个坐标相同，对每个所选柱集，要么二者同时属于，要么均不属于，故二者属于同一纤维。
 
 </div>
 
 <div data-mb-solution="profinite-finite-cover-answer" data-mb-for="profinite-finite-cover">
 
-**解答 12.2.** 对每点取一个开闭邻域包含于某个 $O_i$，再由紧致性抽有限子覆盖 $V_j$。这些 $V_j$ 及其补集的所有非空有限布尔交形成分割。每块和每个 $V_j$ 或包含或不交，至少包含于某个 $V_j$，得结论。
+**解答 12.2.** 对每点取开闭邻域包含于某个 $O_i$，再由紧致性取有限子覆盖 $V_j$。这些 $V_j$ 及其补集的所有非空布尔原子（对各成员或其补分别取交）构成分割。每个分割块或者包含于 $V_j$，或者与其不交，由覆盖性，至少包含于一个 $V_j$，得结论。
 
 </div>
 
 <div data-mb-solution="profinite-binary-fibers-answer" data-mb-for="profinite-binary-fibers">
 
-**解答 12.3.** $3/8$ 等于 $2^{-2}+2^{-3}$，所以有限展开后接零是 $011\,000\ldots$。把第三位的 $1$ 换成 $0$，再令此后的位全为 $1$，得到 $010\,111\ldots$。第 12.3 节的纤维判据说明没有第三条串。若给定前缀 $w$，就在它后面分别接 $0\,111\ldots$ 和 $1\,000\ldots$。两个尾串分别有几何级数和 $1/2$ 与首项 $1/2$，接在 $w$ 后同乘 $2^{-|w|}$，故同像。
+**解答 12.3.** $3/8$ 等于 $2^{-2}+2^{-3}$，故有限二进展开后补零为 $011\,000\ldots$。将第三位的 $1$ 换成 $0$，此后各位均取 $1$，得到 $010\,111\ldots$。第 12.3 节的纤维判据说明不存在第三个不同的原像串。若给定前缀 $w$，在该前缀后分别连接 $0\,111\ldots$ 和 $1\,000\ldots$。两个尾串分别有几何级数和 $1/2$ 与首项 $1/2$，接在 $w$ 后同乘 $2^{-|w|}$，故同像。
 
 </div>
 
