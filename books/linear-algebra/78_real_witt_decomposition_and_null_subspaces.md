@@ -59,7 +59,7 @@ $$
 $$
 \ell'=\ell-b(\ell,f)e.
 $$
-有 $b(\ell',e)=0$、$b(\ell',f)=0$，所以 $\ell'\in H^\perp$；而 $\ell,e$ 均属于 $L$，故 $\ell'\in L$。这说明
+有 $b(\ell',e)=0$、$b(\ell',f)=0$，所以 $\ell'\in H^\perp$；而 $\ell,e$ 均属于 $L$，故 $\ell'\in L$。任意 $\ell\in L$ 于是等于 $b(\ell,f)e+\ell'$，而若 $ce\in H^\perp$，由 $b(ce,f)=c$ 得 $c=0$。故下式确为直和：
 $$
 L=\operatorname{span}(e)\oplus(L\cap H^\perp).
 $$
@@ -71,7 +71,7 @@ $$
 $$
 \bar b([v],[w])=b(v,w).
 $$
-改变代表元仅引入根空间元素，故定义良好；若某个商类与所有商类正交，则其代表元属于 $R$，故该商型非退化。由标准形可知其惯性为 $(p,m,0)$。设 $\pi:V\to V/R$ 为商映射，对全迷向子空间 $L$，
+改变代表元仅引入根空间元素，故定义良好；若某个商类与所有商类正交，则其代表元属于 $R$，故该商型非退化。由标准形可知其惯性为 $(p,m,0)$。设 $\pi:V\to V/R$ 为商映射。对全迷向子空间 $L$，由 $\bar b(\pi(u),\pi(v))=b(u,v)=0$（$u,v\in L$），其商像也是全迷向子空间，故由秩与零度定理得
 $$
 \dim L=\dim \pi(L)+\dim(L\cap R)\le \min(p,m)+r.
 $$
