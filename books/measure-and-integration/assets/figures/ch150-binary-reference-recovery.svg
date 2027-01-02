@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">二点随机核与参考恢复</title>
+<desc id="desc">P=(3/4,1/4)，Q 均匀，翻转核 K 行为 (4/5,1/5)、(1/5,4/5)，输出首坐标 13/20，恢复 59/100；Q 始终均匀。实际 TV=4/25。</desc>
+<rect width="960" height="500" rx="14" fill="white"/>
+<style>text{font-family:PingFang SC,Noto Sans CJK SC,Helvetica,Arial,sans-serif;fill:#152c37;font-size:16px} .small{font-size:13px;fill:#566a73}.label{font-size:16px;font-weight:600}.title{font-size:24px;font-weight:700}</style>
+<text x="45" y="42" class="title" text-anchor="start">随机翻转后的参考恢复</text>
+<text x="45" y="72" class="small" text-anchor="start">在均匀参考律 Q 下，反向核 R=K。色条宽度等于各坐标的真实概率。</text>
+<text x="175.0" y="130" class="label" text-anchor="middle">输入 P</text>
+<rect x="85" y="145" width="135.0" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="220.0" y="145" width="45.0" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="152.5" y="165" class="small" text-anchor="middle" style="fill:white">3/4</text>
+<text x="242.5" y="165" class="small" text-anchor="middle" style="fill:white">1/4</text>
+<text x="479.0" y="130" class="label" text-anchor="middle">输出 P_Y</text>
+<rect x="389" y="145" width="117.0" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="506.0" y="145" width="62.99999999999999" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="447.5" y="165" class="small" text-anchor="middle" style="fill:white">13/20</text>
+<text x="537.5" y="165" class="small" text-anchor="middle" style="fill:white">7/20</text>
+<text x="783.0" y="130" class="label" text-anchor="middle">恢复 P̃</text>
+<rect x="693" y="145" width="106.19999999999999" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="799.2" y="145" width="73.80000000000001" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="746.1" y="165" class="small" text-anchor="middle" style="fill:white">59/100</text>
+<text x="836.1" y="165" class="small" text-anchor="middle" style="fill:white">41/100</text>
+<text x="175.0" y="275" class="label" text-anchor="middle">参考 Q</text>
+<rect x="85" y="290" width="90.0" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="175.0" y="290" width="90.0" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="130.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<text x="220.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<text x="479.0" y="275" class="label" text-anchor="middle">参考 Q_Y</text>
+<rect x="389" y="290" width="90.0" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="479.0" y="290" width="90.0" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="434.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<text x="524.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<text x="783.0" y="275" class="label" text-anchor="middle">恢复 Q</text>
+<rect x="693" y="290" width="90.0" height="28" fill="#006c79" stroke="none" rx="0"/>
+<rect x="783.0" y="290" width="90.0" height="28" fill="#6559a1" stroke="none" rx="0"/>
+<text x="738.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<text x="828.0" y="310" class="small" text-anchor="middle" style="fill:white">1/2</text>
+<line x1="275.00" y1="159.00" x2="379.00" y2="159.00" stroke="#566a73" stroke-width="2"/>
+<polygon points="379,159 369,154 369,164" fill="#566a73"/>
+<text x="326" y="147" class="small" text-anchor="middle">K</text>
+<line x1="579.00" y1="159.00" x2="683.00" y2="159.00" stroke="#566a73" stroke-width="2"/>
+<polygon points="683,159 673,154 673,164" fill="#566a73"/>
+<text x="630" y="147" class="small" text-anchor="middle">R=K</text>
+<line x1="275.00" y1="304.00" x2="379.00" y2="304.00" stroke="#566a73" stroke-width="2"/>
+<polygon points="379,304 369,299 369,309" fill="#566a73"/>
+<text x="326" y="292" class="small" text-anchor="middle">K</text>
+<line x1="579.00" y1="304.00" x2="683.00" y2="304.00" stroke="#566a73" stroke-width="2"/>
+<polygon points="683,304 673,299 673,309" fill="#566a73"/>
+<text x="630" y="292" class="small" text-anchor="middle">R=K</text>
+<text x="45" y="222" class="label" text-anchor="start">实际 TV(P,P̃) = 3/4 − 59/100 = 4/25 = 0.16</text>
+<text x="45" y="250" class="small" text-anchor="start">Δ_KL ≈ 0.08511；√(Δ_KL/2) ≈ 0.20629</text>
+<text x="45" y="360" class="label" text-anchor="start">参考律 Q 在两次核作用后保持不变。</text>
+<rect x="45" y="411" width="17" height="17" fill="#006c79" stroke="none" rx="0"/>
+<text x="69" y="425" class="small" text-anchor="start">坐标 0</text>
+<rect x="175" y="411" width="17" height="17" fill="#6559a1" stroke="none" rx="0"/>
+<text x="199" y="425" class="small" text-anchor="start">坐标 1</text>
+<text x="873" y="425" class="small" text-anchor="end">P 的恢复不等于精确逆变换</text>
+</svg>
