@@ -169,7 +169,7 @@ $$
 
 <div data-mb-solution="cellular-degree-m-answer" data-mb-for="cellular-degree-m">
 
-**解答 7.1**　圆上的附着映射将一次绕行送到 $m$ 次绕行。由第七章的拼接等式，它在 $H_1(S^1)$ 上的作用为乘 $m$。胞腔复形为 $\mathbb Z\xrightarrow{m}\mathbb Z\xrightarrow{0}\mathbb Z$，依次在次数 $2,1,0$。若 $m=0$，$H_1$ 与 $H_2$ 都为 $\mathbb Z$。若 $m\ne 0$，$H_1=\mathbb Z/m\mathbb Z$，$H_2=0$。
+**解答 7.1**　所给附着映射将圆的生成环路映为 $m$ 次绕行。由第七章的拼接等式，它在 $H_1(S^1)$ 上的作用为乘 $m$。胞腔复形为 $\mathbb Z\xrightarrow{m}\mathbb Z\xrightarrow{0}\mathbb Z$，依次在次数 $2,1,0$。若 $m=0$，$H_1$ 与 $H_2$ 都为 $\mathbb Z$。若 $m\ne 0$，$H_1=\mathbb Z/m\mathbb Z$，$H_2=0$。
 
 </div>
 
@@ -185,19 +185,19 @@ $$
 
 <div data-mb-solution="cohomology-moore-space-answer" data-mb-for="cohomology-moore-space">
 
-**解答 8.1**　该空间的同调为 $H_0=\mathbb Z$、$H_1=\mathbb Z/m$、$H_2=0$。因 $\operatorname{Ext}^1(\mathbb Z,A)=0$，定理 8.1 给出 $H^1(X;A)\cong\operatorname{Hom}(\mathbb Z/m,A)$。代入 $A=\mathbb Z$ 得零，代入 $A=\mathbb Z/m$ 得 $\mathbb Z/m$。对二次整系数上同调，求值目标 $\operatorname{Hom}(H_2,\mathbb Z)$ 为零，所以 $H^2(X;\mathbb Z)=\operatorname{Ext}^1(\mathbb Z/m,\mathbb Z)=\mathbb Z/m$，最后一步用乘 $m$ 的自由分解。
+**解答 8.1**　该空间的整数系数同调群为 $H_0=\mathbb Z$、$H_1=\mathbb Z/m$、$H_2=0$。因 $\operatorname{Ext}^1(\mathbb Z,A)=0$，定理 8.1 给出 $H^1(X;A)\cong\operatorname{Hom}(\mathbb Z/m,A)$。代入 $A=\mathbb Z$ 得零，代入 $A=\mathbb Z/m$ 得 $\mathbb Z/m$。对二次整系数上同调，求值目标 $\operatorname{Hom}(H_2,\mathbb Z)$ 为零，所以 $H^2(X;\mathbb Z)=\operatorname{Ext}^1(\mathbb Z/m,\mathbb Z)=\mathbb Z/m$，末一等式由乘 $m$ 的自由分解得到。
 
 </div>
 
 <div data-mb-solution="cohomology-torus-kunneth-answer" data-mb-for="cohomology-torus-kunneth">
 
-**解答 8.2**　圆的同调在次数 $0,1$ 均为 $\mathbb Z$，其余为零。因此所有 Künneth 式中的 $\operatorname{Tor}_1$ 项为零。两个零次项的张量产生 $H_0=\mathbb Z$。一次项由次数对 $(1,0)$ 和 $(0,1)$ 的两个张量项给出，故 $H_1=\mathbb Z^2$。次数对 $(1,1)$ 是二维同调的唯一来源，得到 $H_2=\mathbb Z$。
+**解答 8.2**　圆的同调在次数 $0,1$ 均为 $\mathbb Z$，其余为零。因此所有 Künneth 式中的 $\operatorname{Tor}_1$ 项为零。两个零次同调群的张量积给出 $H_0=\mathbb Z$。一次同调由次数对 $(1,0)$ 和 $(0,1)$ 对应的两个张量项给出，故 $H_1=\mathbb Z^2$。次数对 $(1,1)$ 对应的张量项是二次同调的唯一非零项，得到 $H_2=\mathbb Z$。
 
 </div>
 
 <div data-mb-solution="cohomology-bockstein-attachment-parity-answer" data-mb-for="cohomology-bockstein-attachment-parity">
 
-**解答 8.3**　胞腔微分从次数二到次数一为乘 $m$，故 $H_1(X_m)=\mathbb Z/m$。由泛系数公式，$H^1(X_m;A)=\operatorname{Hom}(\mathbb Z/m,A)$。当 $4\mid m$ 时，生成元可被送到模四的 $1$，它约化后给出 $u$。于是 $\beta(u)=0$，故 $u^2=0$。当 $m\equiv2\pmod 4$ 时，模四值只能为 $0$ 或 $2$，约化后均为零。由长正合列，$\beta(u)\ne0$，故 $u^2$ 非零。两类偶数给出相同的模二胞腔微分，但杯平方区分了它们。
+**解答 8.3**　胞腔微分从次数二到次数一为乘 $m$，故 $H_1(X_m)=\mathbb Z/m$。由泛系数公式，$H^1(X_m;A)=\operatorname{Hom}(\mathbb Z/m,A)$。当 $4\mid m$ 时，可取将生成元映为模四的 $1$ 的同态，模二化后得到 $u$。于是 $\beta(u)=0$，故 $u^2=0$。当 $m\equiv2\pmod 4$ 时，该同态在生成元处的取值只能为模四的 $0$ 或 $2$，约化后均为零。由长正合列，$\beta(u)\ne0$，故 $u^2$ 非零。这两种偶数情形的模二胞腔微分均为零，而其杯平方不同。
 
 </div>
 
@@ -207,13 +207,13 @@ $$
 
 <div data-mb-solution="duality-orientation-sign-answer" data-mb-for="duality-orientation-sign">
 
-**解答 9.1**　反转定向使每个有向顶维单纯形的系数变号，故基本类变为 $-[M]$。帽积对链是线性的，所以对偶映射在每个次数上乘 $-1$。例如环面上横向上同调类 $u$ 对原来的定向给出正向纵环路；对反向定向给出负向纵环路。
+**解答 9.1**　反转定向使每个有向顶维单纯形的系数变号，故基本类变为 $-[M]$。帽积关于第二个变量线性，所以各次数的对偶同构均乘以 $-1$。例如环面上横向上同调类 $u$ 在原定向下对应于正向纵向环路的同调类；反转定向后则对应其相反类。
 
 </div>
 
 <div data-mb-solution="duality-even-rank-answer" data-mb-for="duality-even-rank">
 
-**解答 9.2**　令 $B(u,v)=\langle u\smile v,[M]\rangle$。由杯积的分次交换性，该形式在有理数上反对称。对任意非零 $u$，定理 9.3 给出非零的 $u\frown[M]\in H_1(M;\mathbb Q)$。有理系数的求值将一次上同调识别为一次同调的对偶，可由定理 8.1 的证明在域上直接得到。故可取某个 $v$ 使 $B(u,v)=\langle v,u\frown[M]\rangle\ne0$。所以该反对称形式非退化。设矩阵大小为 $d$，则 $\det B=\det B^\mathsf{T}=\det(-B)=(-1)^d\det B$。非零行列式在有理数上迫使 $d$ 为偶数。
+**解答 9.2**　令 $B(u,v)=\langle u\smile v,[M]\rangle$。由杯积的分次交换性，该有理双线性形式反对称。对任意非零 $u$，由定理 9.3 得非零的 $u\frown[M]\in H_1(M;\mathbb Q)$。有理系数求值诱导一次上同调到一次同调对偶空间的同构，这可由定理 8.1 的证明对域系数的相应版本得到。故存在 $v$ 使 $B(u,v)=\langle v,u\frown[M]\rangle\ne0$。所以该反对称形式非退化。设矩阵大小为 $d$，则 $\det B=\det B^\mathsf{T}=\det(-B)=(-1)^d\det B$。因行列式在有理数域中非零，故 $d$ 为偶数。
 
 </div>
 
@@ -223,13 +223,13 @@ $$
 
 <div data-mb-solution="fibration-product-boundary-answer" data-mb-for="fibration-product-boundary">
 
-**解答 10.1**　设 $F$ 的基点是 $f_0$，则 $B$ 中的基立方体 $\beta$ 可提升为 $u\mapsto(\beta(u),f_0)$。顶面依然取基点，所以连接同态为零。任意带基点立方体到 $B\times F$ 由两个坐标的带基点立方体唯一确定，边界固定的同伦也逐坐标成对，沿第一坐标拼接同样逐分量运作。因此 $\pi_n(B\times F)\cong\pi_n(B)\times\pi_n(F)$。
+**解答 10.1**　设 $F$ 的基点是 $f_0$，则 $B$ 中的保基点立方体映射 $\beta$ 可提升为 $u\mapsto(\beta(u),f_0)$。顶面映为基点，所以连接同态为零。任意从立方体到 $B\times F$ 的保基点映射由两个分量的保基点映射唯一确定，相对边界的同伦也由两个分量的相对边界同伦确定，沿第一参数坐标的拼接与分量投影交换。因此 $\pi_n(B\times F)\cong\pi_n(B)\times\pi_n(F)$。
 
 </div>
 
 <div data-mb-solution="fibration-null-section-answer" data-mb-for="fibration-null-section">
 
-**解答 10.2**　对任意带基点立方体 $\beta:I^n\to B$，可取提升 $s\beta$。它的整个边界取 $e$，故在纤维中的顶面代表零。连接同态与所取提升无关，于是 $\partial[\beta]=0$。等价地，$p_*s_*=\operatorname{id}$，由正合性得 $\ker\partial=\pi_n(B,b)$。
+**解答 10.2**　对任意带基点立方体 $\beta:I^n\to B$，可取提升 $s\beta$。该提升在整个边界上取值为 $e$，故顶面代表纤维中的零同伦类。连接同态与所取提升无关，于是 $\partial[\beta]=0$。等价地，$p_*s_*=\operatorname{id}$，由正合性得 $\ker\partial=\pi_n(B,b)$。
 
 </div>
 
@@ -239,13 +239,13 @@ $$
 
 <div data-mb-solution="whitehead-weak-contractible-answer" data-mb-for="whitehead-weak-contractible">
 
-**解答 11.1**　映射 $X\to *$ 在道路分支上为双射，并且在每个正次同伦群上诱导零群到零群的同构。由 Whitehead 定理，它是同伦等价，因此 $X$ 可缩。CW 条件在证明中保证可以沿特征圆盘把边界已变好的映射逐层延拓，并用弱拓扑使逐层构造给出整体连续同伦。
+**解答 11.1**　映射 $X\to *$ 诱导道路连通分支的双射，并且在每个正次同伦群上诱导零群到零群的同构。由 Whitehead 定理，它是同伦等价，因此 $X$ 可缩。CW 条件保证在已指定低维骨架的同伦后沿特征圆盘逐层构造延拓，再由弱拓扑验证逐层所得同伦的整体连续性。
 
 </div>
 
 <div data-mb-solution="hurewicz-sphere-generator-answer" data-mb-for="hurewicz-sphere-generator">
 
-**解答 11.2**　Hurewicz 同态按定义把 $[\operatorname{id}_{S^n}]$ 送到球面的定向基本类。该类生成 $H_n(S^n)=\mathbb Z$。由胞腔逼近，$S^n$ 是 $(n-1)$ 连通的，故定理 11.4 使 Hurewicz 同态成为同构。若自映射的同调度数为零，则它将基本类送到零，所以其带基点同伦类为零。
+**解答 11.2**　Hurewicz 同态按定义把 $[\operatorname{id}_{S^n}]$ 送到球面的定向基本类。该类生成 $H_n(S^n)=\mathbb Z$。由胞腔逼近，$S^n$ 是 $(n-1)$ 连通的，故定理 11.4 给出 Hurewicz 同构。若自映射的同调度数为零，则它将基本类送到零，所以其带基点同伦类为零。
 
 </div>
 
@@ -255,25 +255,25 @@ $$
 
 <div data-mb-solution="serre-hopf-coefficients-answer" data-mb-for="serre-hopf-coefficients">
 
-**解答 12.1**　模 $2$ 的 $E^2$ 页在 $(0,0),(2,0),(0,1),(2,1)$ 各有一个 $\mathbb F_2$。唯一可能的箭头为 $d_2:E^2_{2,0}\to E^2_{0,1}$。总空间 $S^3$ 的 $H_1,H_2$ 均为零，所以该箭头既无核又无余核，因而为同构。稳定页仅 $(0,0),(2,1)$ 非零，各等于 $\mathbb F_2$。
+**解答 12.1**　模 $2$ 的 $E^2$ 页在 $(0,0),(2,0),(0,1),(2,1)$ 各有一个 $\mathbb F_2$。唯一可能非零的微分为 $d_2:E^2_{2,0}\to E^2_{0,1}$。总空间 $S^3$ 的 $H_1,H_2$ 均为零，故该微分的核与余核均为零，因而为同构。稳定页上仅 $(0,0),(2,1)$ 非零，各同构于 $\mathbb F_2$。
 
 </div>
 
 <div data-mb-solution="serre-rotation-torus-answer" data-mb-for="serre-rotation-torus">
 
-**解答 12.2**　旋转通过同伦 $z\mapsto e^{it\theta}z$ 与恒等相连，故在纤维同调上的输运为恒等。两行都在 $p=0,1$ 各有一个 $\mathbb Z$，因为底空间为圆。没有 $r\ge2$ 的微分，故总次数 $0,2$ 各只有一个 $\mathbb Z$。总次数一处有短正合列 $0\to\mathbb Z\to H_1\to\mathbb Z\to0$，选取右侧生成元的一个提升得到截面。因此 $H_1=\mathbb Z^2$。
+**解答 12.2**　旋转通过 $z\mapsto e^{it\theta}z$ 与恒等映射同伦，故在纤维同调上的输运为恒等。两行都在 $p=0,1$ 各有一个 $\mathbb Z$，因为底空间为圆。没有 $r\ge2$ 的微分，故总次数 $0,2$ 各只有一个 $\mathbb Z$。总次数一对应的过滤给出短正合列 $0\to\mathbb Z\to H_1\to\mathbb Z\to0$，取右端自由阿贝尔群生成元的一个提升即可构造分裂截面。因此 $H_1=\mathbb Z^2$。
 
 </div>
 
 <div data-mb-solution="serre-three-edge-local-coefficients-answer" data-mb-for="serre-three-edge-local-coefficients">
 
-**解答 12.3**　用各边在起点的系数来记边坐标。第一、第二条边的终点系数原样传输，第三条边的终点系数要作用 $T_q$。故 $A_q^3\to A_q^3$ 的边界为
+**解答 12.3**　以各有向边在其起点的系数作为边坐标。第一、第二条边的终点系数由恒等输运给出，第三条边的终点系数须经 $T_q$ 输运。故 $A_q^3\to A_q^3$ 的边界为
 
 $$
 (a_0,a_1,a_2)\longmapsto(T_q a_2-a_0,\ a_0-a_1,\ a_1-a_2).
 $$
 
-循环要求三个边坐标相同且被 $T_q$ 固定，所以 $E^2_{1,q}=\ker(T_q-1)$。对余核先模掉前两条边的边界，便把三个顶点的系数副本识别起来。第三条边的边界在这个商上是 $(T_q-1)a_2$，故 $E^2_{0,q}=\operatorname{coker}(T_q-1)$。这里只有两列，后续没有非零微分。
+闭链条件要求三个边坐标相等，且该系数被 $T_q$ 固定，所以 $E^2_{1,q}=\ker(T_q-1)$。为计算余核，先对前两条边的边界像取商，因而三个顶点的系数群副本被识别为同一群。第三条边的边界在这个商上是 $(T_q-1)a_2$，故 $E^2_{0,q}=\operatorname{coker}(T_q-1)$。第二页只有两列，故后续微分均为零。
 
 </div>
 
