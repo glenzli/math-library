@@ -164,6 +164,10 @@ $$
 
 它与 $G_2$ 的协方差为零，联合高斯向量的零协方差蕴含独立性（其二元特征函数恰为各边缘特征函数之积）。故
 
+![部件数和能量的联合高斯等值线及回归线](assets/figures/ch133-gaussian-covariance-regression.svg)
+
+图133.1　令横轴 v 为归一化能量、纵轴 u 为归一化部件数。联合高斯协方差决定倾斜椭圆；虚线为回归均值 u=(ln2)v/(2C)，在 v=0 处，竖线标出残差的标准差 τ。椭圆表示等 Mahalanobis 距离，而非一维标准差覆盖概率。
+
 $$
 \tau^2:=\operatorname{Var}R
 =\frac12-\frac{\ell^2}{2C}=\frac{C-\ell^2}{2C}>0.
