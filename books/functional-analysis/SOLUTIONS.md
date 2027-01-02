@@ -3833,7 +3833,7 @@ $$
 $$
  M^{\mathsf T}M=\begin{pmatrix}20&10\\10&10\end{pmatrix}
 $$
-的最大特征值为 $15+5\sqrt5$。设 $s=\sqrt{15+5\sqrt5}$、$\varphi=(1+\sqrt5)/2$，令 $v=(\varphi,1)^{\mathsf T}$，则 $M^{\mathsf T}Mv=s^2v$。取 $u=Mv/s$ 即有 $Mv=su$、$M^{\mathsf T}u=sv$，且 $u,v$ 均逐坐标严格正。以该组正权作 Schur 检验得到精确范数 $s<\sqrt{30}$。
+的最大特征值为 $15+5\sqrt5$，故 $s=\|M\|=\sqrt{15+5\sqrt5}$。置 $\varphi=(1+\sqrt5)/2$，取 $v=(\varphi,1)^{\mathsf T}$ 及 $u=Mv/s$，则 $M^{\mathsf T}Mv=s^2v$，因而 $Mv=su$、$M^{\mathsf T}u=sv$，且两个权向量均严格正。Schur 检验给出上界 $s$；单位向量 $v/\|v\|_2$ 的像的范数等于 $s$，故此上界是精确范数，且 $s<\sqrt{30}$。
 
 </div>
 
@@ -3862,7 +3862,7 @@ $$
  =1+2\left(\frac23\frac12+\frac13\frac14\right)
  =\frac{11}{6}.
 $$
-一般 $m$ 与 $3$ 的差为
+对一般的块长 $m$，精确范数 $3$ 与二次型 $\langle Tf_m,f_m\rangle$ 的差为
 $$
  2\sum_{d=m}^\infty 2^{-d}+\frac2m\sum_{d=1}^{m-1} d\,2^{-d}.
 $$
@@ -3897,7 +3897,7 @@ $$
 
 <div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
 
-**70.3** 对角项因 $\|v_j\|=1$ 都为 $1$。当 $i\ne j$，$\|T_i^*T_j\|=|\langle v_i,v_j\rangle|$，仅在 $|i-j|=1$ 时为 $\eta/(1+\eta^2)$，否则为零。另一方面 $\|T_iT_j^*\|=|\langle e_i,e_j\rangle|=0$。故 $A\le1+2\sqrt{\eta/(1+\eta^2)}$、$B=1$。若令 $Ue_j=e_{j+1}$，则强和在每个坐标向量上的作用与 $(I+\eta U)/\sqrt{1+\eta^2}$ 相同，由连续性及稠密性知二者相等。其范数上界为 $(1+\eta)/\sqrt{1+\eta^2}$。对 $h_m=m^{-1/2}\sum_{j=1}^m e_j$，有 $\|Uh_m-h_m\|=\sqrt{2/m}$，故 $(I+\eta U)h_m$ 与 $(1+\eta)h_m$ 的范数差至多为 $\eta\sqrt{2/m}$。令 $m\to\infty$ 得相同的下界，证明实际范数为 $(1+\eta)/\sqrt{1+\eta^2}$。
+对角项因 $\|v_j\|=1$ 都为 $1$。当 $i\ne j$，$\|T_i^*T_j\|=|\langle v_j,v_i\rangle|$，仅在 $|i-j|=1$ 时为 $\eta/(1+\eta^2)$，否则为零。另一方面 $\|T_iT_j^*\|=|\langle e_j,e_i\rangle|=0$。第一个矩阵的行和最大值（在任意 $i\ge2$ 处取得）为 $A=1+2\sqrt{\eta/(1+\eta^2)}$，第二个矩阵的行和均为 $B=1$。由定理 70.2，强和存在且有界；令 $Ue_j=e_{j+1}$，则强和与 $(I+\eta U)/\sqrt{1+\eta^2}$ 在标准单位向量上相同，故由稠密性二者相等。由于 $\|U\|=1$，算子和的范数上界为 $(1+\eta)/\sqrt{1+\eta^2}$。令 $h_m=m^{-1/2}\sum_{j=1}^m e_j$，有 $\|Uh_m-h_m\|=\sqrt{2/m}$，故 $\|(I+\eta U)h_m\|\ge1+\eta-\eta\sqrt{2/m}$。令 $m\to\infty$ 即得精确范数 $(1+\eta)/\sqrt{1+\eta^2}$。
 
 </div>
 
@@ -3993,7 +3993,7 @@ $$
 
 <div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
 
-若一个因子含 $c_0$ 副本，令另一坐标为零即可将该副本嵌入 $X$，因此 $X$ 也含副本。反之，若两因子均不含，任取有界算子 $S:c_0\to X$，它的两个坐标算子 $S_Y,S_Z$ 都紧。对像中的任意有界输入列，先从 $S_Y$ 的像取范数收敛子列，再对该子列的 $S_Z$ 的像取范数收敛子列。此时两坐标同时收敛，在最大范数中即为 $S$ 的像收敛。因此 $S$ 紧，再用推论 72.3 可知 $X$ 不含 $c_0$ 副本。
+若任一因子含 $c_0$ 副本，令另一坐标为零即可将该副本等距嵌入 $X$，故 $X$ 亦含副本。反之，若两个因子均不含 $c_0$ 副本，则对任意有界算子 $S:c_0\to X$，其坐标算子 $S_Y,S_Z$ 均由推论 72.3 知为紧算子。任取定义域 $c_0$ 中有界序列，先利用 $S_Y$ 的紧性抽取像收敛的子列，再利用 $S_Z$ 的紧性从该输入子列进一步抽取其像收敛的子列。此时两个坐标的像均收敛，在最大范数下 $S$ 的像也收敛。故 $S$ 紧；再次应用推论 72.3 得 $X$ 不含 $c_0$ 副本。
 
 </div>
 

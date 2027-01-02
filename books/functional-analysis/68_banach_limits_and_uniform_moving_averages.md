@@ -18,7 +18,7 @@ $$
 $$
 相应地，$q(a)=\lim_{m\to\infty}\inf_{k\ge1}(P_m a)_k=-p(-a)$。$p$ 是有限值的次线性泛函，并且 $q(a)\le p(a)$。
 
-**证明。** 固定整数 $h\ge1$，对 $m=dh+r$、$0\le r<h$，令 $U_0=0$，反复应用次可加性得 $U_m(a)\le dU_h(a)+U_r(a)$。余项绝对值不超过 $h\|a\|_\infty$，取上极限得 $\limsup_m U_m(a)/m\le U_h(a)/h$。再对 $h$ 取下确界，并利用任意 $m$ 对应的商均不小于该下确界，即得等式。最小块平均的极限可通过对序列 $-a$ 应用相应的上界结论得到。有限值性由下列估计保证： $|U_m(a)|\le m\|a\|_\infty$；对非负倍数和加法，分别用 $U_m(ta)=tU_m(a)$（$t\ge0$）及 $U_m(a+b)\le U_m(a)+U_m(b)$，取极限即得次线性。每个 $m$ 的最小块平均都不超过最大块平均，所以 $q(a)\le p(a)$。
+**证明。** 固定整数 $h\ge1$，对 $m=dh+r$、$0\le r<h$，令 $U_0=0$。由次可加性有 $U_m(a)\le dU_h(a)+U_r(a)$，且 $|U_r(a)|\le h\|a\|_\infty$。因 $d/m\to1/h$，取上极限得 $\limsup_m U_m(a)/m\le U_h(a)/h$。再对 $h$ 取下确界，结合逐项下界，得所述极限。注意 $\inf_k(P_ma)_k=-U_m(-a)/m$，故其极限为 $-p(-a)$。有限值性由 $|U_m(a)|\le m\|a\|_\infty$ 保证，次线性由 $U_m(ta)=tU_m(a)$（$t\ge0$）及 $U_m(a+b)\le U_m(a)+U_m(b)$ 取极限得到。每个 $m$ 的最小块平均不超过最大块平均，故 $q(a)\le p(a)$。
 
 ## 68.2 正性、平移不变和可取值的区间
 
@@ -36,7 +36,7 @@ $$
 
 反之，若 $B\le p$，对 $a\ge0$ 有 $p(-a)\le0$，所以 $-B(a)\le p(-a)\le0$，即 $B$ 为正。由 $p(c\mathbf1)=c$ 对任意 $c\in\mathbb R$ 成立，分别对 $\pm\mathbf1$ 应用支配不等式得 $B(\mathbf1)=1$。又因为 $P_m(a-Sa)=(a-S^m a)/m$，其范数不超过 $2\|a\|_\infty/m$，故 $p(a-Sa)=p(Sa-a)=0$。对这两个向量应用 $B\le p$，得到 $B(a-Sa)=0$。
 
-任一 Banach 极限既受 $p$ 控制，也由 $-B(a)=B(-a)\le p(-a)$ 得 $B(a)\ge q(a)$。为证明上端点能够取得，在一维子空间 $\operatorname{span}\{a\}$ 定义 $B_0(ta)=t\,p(a)$。若 $a=0$ 则取子空间上的零泛函。若 $t\ge0$，控制不等式 $B_0(ta)\le p(ta)$ 取等号；若 $t<0$，则由 $p(a)+p(-a)\ge0$ 得 $t p(a)\le(-t)p(-a)=p(ta)$。用 [实 Hahn–Banach 定理](04_hahn_banach_real_extension.md) 延拓 $B_0\le p$ 到整个 $X$。由此得到一个在 $a$ 上取 $p(a)$ 的 Banach 极限。对 $-a$ 应用同一构造，得到取 $q(a)$ 的另一 Banach 极限。两泛函的凸组合仍为 Banach 极限，因而区间中每一点都能取得。
+任一 Banach 极限由支配关系得 $B(a)\ge -p(-a)=q(a)$。为证明上端点可取，在子空间 $\operatorname{span}\{a\}$ 上定义 $B_0(ta)=t\,p(a)$；当 $a=0$ 时该子空间为零空间且 $p(0)=0$，故定义仍唯一。若 $t\ge0$，有 $B_0(ta)=p(ta)$；若 $t<0$，由 $p(a)+p(-a)\ge p(0)=0$ 得 $t p(a)\le(-t)p(-a)=p(ta)$。用 [实 Hahn–Banach 定理](04_hahn_banach_real_extension.md) 将 $B_0$ 延拓为满足 $B\le p$ 的全空间线性泛函。由前述刻画，该延拓为 Banach 极限，且 $B(a)=p(a)$。对 $-a$ 应用同一构造可得在 $a$ 上取 $q(a)$ 的 Banach 极限。两者的任一凸组合仍为 Banach 极限，因此闭区间内所有值均可取得。
 
 ## 68.3 几乎收敛不是从第一项开始求平均
 
@@ -59,7 +59,7 @@ $$
  \tag{68.3}
 $$
 
-**证明。** 对 $a=(I-S)b$，由差分求和得 $\|P_m a\|_\infty\le2\|b\|_\infty/m$。由于 $\|P_m\|\le1$ 对每个 $m$ 都成立，由一致有界性及稠密性可将结论延拓到该值域的范数闭包。反过来，
+**证明。** 对 $a=(I-S)b$，由差分求和得 $\|P_m a\|_\infty\le2\|b\|_\infty/m$。又 $\|P_m\|\le1$。若 $a$ 属于差分值域的范数闭包，对任意 $\varepsilon>0$ 取 $b$ 使 $\|a-(I-S)b\|_\infty<\varepsilon$，则 $\|P_m a\|_\infty\le\varepsilon+2\|b\|_\infty/m$，故取上极限并令 $\varepsilon\downarrow0$ 即得左侧条件。反之，
 $$
  a-P_m a=(I-S)\left(\frac1m\sum_{j=1}^{m-1}\sum_{i=0}^{j-1}S^i a\right);
 $$
