@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="390" viewBox="0 0 680 390" role="img" aria-label="极坐标中径向与角向坐标基的度量尺度">
+<title>极坐标中的径向与角向尺度</title>
+<rect width="680" height="390" fill="white"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#16766f"/></marker></defs>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<circle cx="185" cy="195" r="75" fill="none" stroke="#a8b5c4" stroke-width="1.5"/>
+<circle cx="185" cy="195" r="150" fill="none" stroke="#a8b5c4" stroke-width="1.5"/>
+<path d="M20 195 H365 M185 365 V25" stroke="#c8d0d9" stroke-width="1.2"/>
+<path d="M185 195 L314.90381 120" stroke="#8f9ba9" stroke-dasharray="5 4" stroke-width="1.5"/>
+<path d="M260 195 A75 75 0 0 0 249.95191 157.5 M335 195 A150 150 0 0 0 314.90381 120" stroke="#be682d" stroke-width="4" fill="none"/>
+<path d="M260 195 V120 M335 195 V45" stroke="#16766f" stroke-width="2.4" marker-end="url(#arrow)" fill="none"/>
+<circle cx="185" cy="195" r="3" fill="#263548"/><circle cx="260" cy="195" r="4" fill="#263548"/><circle cx="335" cy="195" r="4" fill="#263548"/>
+<text x="174" y="218" text-anchor="end">O</text>
+<text x="260" y="215" text-anchor="middle">r=1</text><text x="335" y="215" text-anchor="middle">r=2</text>
+<text x="211" y="184" fill="#be682d" font-size="14">π/6</text>
+<text x="370" y="72" font-size="19" font-weight="600">相同角增量 Δθ=π/6</text>
+<line x1="373" y1="112" x2="416" y2="112" stroke="#be682d" stroke-width="4"/>
+<text x="430" y="118">圆弧长度 rΔθ</text>
+<text x="430" y="149">r=1：π/6</text>
+<text x="430" y="179">r=2：π/3</text>
+<path d="M373 224 H416" stroke="#16766f" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="430" y="230">角向坐标基 ∂θ</text>
+<text x="430" y="260">范数等于 r</text>
+<text x="370" y="310" fill="#4b5563">两圆均采用同一欧氏度量；</text>
+<text x="370" y="334" fill="#4b5563">坐标增量相同，长度不同。</text>
+</g></svg>
