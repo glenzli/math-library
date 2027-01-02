@@ -59,7 +59,7 @@ $$
 
 ## 26.3 热方程的时空强紧性
 
-设 $\Omega$ 有界，取 $X=H_0^1(\Omega)$、$B=L^2(\Omega)$、$Y=H^{-1}(\Omega)=(H_0^1(\Omega))^*$，并用完整 $H^1$ 范数定义其对偶范数。上一章由零延拓和平移估计证明了第一条嵌入紧；对第二条，$f$ 作用为 $\varphi\mapsto\int_\Omega f\varphi$，Cauchy–Schwarz 给连续性，测试函数的 $L^2$ 稠密性给单射。在 $H^{-1}$ 中，$\Delta u$ 由 $\langle\Delta u,\varphi\rangle=-\int_\Omega\nabla u\cdot\nabla\varphi$ 定义，因而
+设 $\Omega\subset\mathbb R^n$ 为有界开集，取 $X=H_0^1(\Omega)$、$B=L^2(\Omega)$、$Y=H^{-1}(\Omega)=(H_0^1(\Omega))^*$，并用完整 $H^1$ 范数定义其对偶范数。上一章由零延拓和平移估计证明了第一条嵌入紧；对第二条，$f$ 作用为 $\varphi\mapsto\int_\Omega f\varphi$，Cauchy–Schwarz 给连续性，测试函数的 $L^2$ 稠密性给单射。在 $H^{-1}$ 中，$\Delta u$ 由 $\langle\Delta u,\varphi\rangle=-\int_\Omega\nabla u\cdot\nabla\varphi$ 定义，因而
 $$
  \|\Delta u\|_{H^{-1}}\le\|\nabla u\|_2.
 $$
@@ -88,7 +88,7 @@ $$
 
 <div data-mb-exercise="ch26-ex03">
 
-**26.3　时间导数属于 $L^q$ 时的改进估计。** 若 (26.3) 中的 $v$ 实际还有 $\|v\|_{L^p(0,T;Y)}\le K_p$，把 (26.4) 改进为 $K_p\rho$。比较当 $p>1$ 时两种收敛速率。
+**26.3　时间导数属于 $L^p$ 时的改进估计。** 若 (26.3) 中的 $v$ 实际还有 $\|v\|_{L^p(0,T;Y)}\le K_p$，把 (26.4) 改进为 $K_p\rho$。比较当 $p>1$ 时两种收敛速率。
 
 </div>
 

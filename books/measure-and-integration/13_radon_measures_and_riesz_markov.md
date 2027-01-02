@@ -118,7 +118,7 @@ L(f)=\int_K f\,d\mu\qquad(f\in C(K)).
 $$
 反过来，每个这样的 $\mu$ 都给出正线性泛函，且其算子范数等于 $\mu(K)$。
 
-**证明。** 取命题 13.5 构造的 $\mu$。先令 $f\in C(K)$ 非负，对给定 $\delta>0$，取正整数 $N$ 使 $N\delta\ge\|f\|_\infty$。令 $U_j=\{x:f(x)>j\delta\}$（$1\le j\le N$）。对任意允许用于各 $U_j$ 的 $h_j$，有
+**证明。** 若 $K=\varnothing$，则连续函数空间仅含零函数，唯一表示测度为零，结论成立。以下设 $K$ 非空，取命题 13.5 构造的 $\mu$。先令 $f\in C(K)$ 非负，对给定 $\delta>0$，取正整数 $N$ 使 $N\delta\ge\|f\|_\infty$。令 $U_j=\{x:f(x)>j\delta\}$（$1\le j\le N$）。对任意允许用于各 $U_j$ 的 $h_j$，有
 $$
 0\le\delta\sum_{j=1}^{N} h_j(x)\le f(x),
 $$

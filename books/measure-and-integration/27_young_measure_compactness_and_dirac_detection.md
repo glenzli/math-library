@@ -4,7 +4,7 @@
 
 ## 27.1 紧值域上的 Young 测度存在性
 
-设 $\Omega\subset\mathbb R^d$ 有有限 Lebesgue 测度，$K\subset\mathbb R^m$ 非空且紧。设 $u_j:\Omega\to K$ 可测。所谓一个概率核 $x\mapsto\nu_x$，这里指 $\nu_x$ 是 $K$ 上的 Radon 概率，且对每个 Borel 集 $B\subset K$，$x\mapsto\nu_x(B)$ 可测。若一个子列使任意 $\Phi\in C(K)$ 都满足
+设 $\Omega\subset\mathbb R^d$ 为有限 Lebesgue 测度的可测集，$K\subset\mathbb R^m$ 非空且紧。先对实值连续测试函数证明，复值情形由实部和虚部分别处理。设 $u_j:\Omega\to K$ 可测。所谓一个概率核 $x\mapsto\nu_x$，这里指 $\nu_x$ 是 $K$ 上的 Radon 概率，且对每个 Borel 集 $B\subset K$，$x\mapsto\nu_x(B)$ 可测。若一个子列使任意 $\Phi\in C(K)$ 都满足
 $$
        \Phi(u_{j_k})\overset{*}{\rightharpoonup}
                      \langle\nu_x,\Phi\rangle
@@ -19,7 +19,7 @@ $$
 
 这些极限继承有理线性关系、$F_1=1$、$\|F_P\|_\infty\le\|P\|_\infty$，以及 $P\ge0$ 时 $F_P\ge0$；最后一条用非负的 $L^1$ 测试即可看出。因全部关系和条件只有可数多条，可以只删去一个零测集，使它们在每个剩余的 $x$ 处同时成立。于是 $P\mapsto F_P(x)$ 是范数不超过一的有理线性泛函，唯一延拓为 $C(K)$ 上的连续实线性泛函。这个泛函仍正：若 $\Phi\ge0$，用 $P$ 一致逼近 $\Phi$，再给 $P$ 加一个趋零的正有理常数，使其非负。由 Riesz 表示，此泛函由一份概率 $\nu_x$ 给出。被删去的点可任意放一个固定概率。
 
-对任意 $\Phi\in C(K)$，积分值由一致逼近函数对应的 $F_P$ 的逐点极限确定，故可测。对开集 $U\subset K$，用 $\min(1,n\,\operatorname{dist}(z,K\setminus U))$ 从下逼近 $\mathbf1_U$（$U=K$ 直接用常数一），可知 $\nu_x(U)$ 可测。使概率核取值可测的集合构成对补集及可数不交并封闭的类；开集对有限交封闭且生成 Borel σ 代数，故由单调类判据得到整个概率核的可测性。最后对任意连续 $\Phi$ 先以 $\mathscr A$ 中的函数作一致逼近；与测试函数 $\psi$ 的积分配对误差在序列端和概率测度端均不超过 $\|\psi\|_1\|\Phi-P\|_\infty$，故弱星收敛从 $\mathscr A$ 推广至 $\Phi$。唯一性可通过比较可数稠密函数族，在一个共同的零测集之外应用 Riesz 表示的唯一性得到。$\square$
+对任意 $\Phi\in C(K)$，在前述共同满测集上，积分值由一致逼近函数对应的 $F_P$ 的逐点极限确定；在其余点取固定概率的积分值，故整个积分值函数可测。对开集 $U\subset K$，用 $\min(1,n\,\operatorname{dist}(z,K\setminus U))$ 从下逼近 $\mathbf1_U$（$U=K$ 直接用常数一），可知 $\nu_x(U)$ 可测。使概率核取值可测的集合构成对补集及可数不交并封闭的类；开集对有限交封闭且生成 Borel σ 代数，故由引理 7.5 的 π–λ 定理得到整个概率核的可测性。最后对任意连续 $\Phi$ 先以 $\mathscr A$ 中的函数作一致逼近；与测试函数 $\psi$ 的积分配对误差在序列端和概率测度端均不超过 $\|\psi\|_1\|\Phi-P\|_\infty$，故弱星收敛从 $\mathscr A$ 推广至 $\Phi$。唯一性可通过比较可数稠密函数族，在一个共同的零测集之外应用 Riesz 表示的唯一性得到。$\square$
 
 ## 27.2 依测度收敛的 Dirac 判据
 

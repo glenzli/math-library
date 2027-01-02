@@ -18,7 +18,7 @@ $$
 
 ## 14.2 局部有界泛函的测度与密度
 
-选 $X_n\in\mathcal A$ 递增覆盖 $X$，且 $\mu(X_n)<\infty$，例如把 $\sigma$ 有限覆盖的前 $n$ 项取并。固定 $n$，在 $X_n$ 的迹 $\sigma$ 代数上令 $\nu_n(A)=\Lambda(\mathbf1_A)$。这些指示函数属于 $L^p(\mu)$。若 $A$ 是不交并 $\bigsqcup_{j\ge1}A_j\subseteq X_n$，则
+设 $\Lambda:L^p(\mu;\mathbb K)\to\mathbb K$ 为有界线性泛函。选 $X_n\in\mathcal A$ 递增覆盖 $X$，且 $\mu(X_n)<\infty$，例如把 $\sigma$ 有限覆盖的前 $n$ 项取并。固定 $n$，在 $X_n$ 的迹 $\sigma$ 代数上令 $\nu_n(A)=\Lambda(\mathbf1_A)$。这些指示函数属于 $L^p(\mu)$。若 $A$ 是不交并 $\bigsqcup_{j\ge1}A_j\subseteq X_n$，则
 $$
 \left\|\mathbf1_A-\sum_{j=1}^N\mathbf1_{A_j}\right\|_p
 =\mu\!\left(A\setminus\bigcup_{j=1}^N A_j\right)^{1/p}\longrightarrow0.
@@ -83,7 +83,7 @@ $$
 
 <div data-mb-exercise="ch14-ex02">
 
-**练习 14.2（复值积分泛函的范数与相位）。** 取 $h(t)=t\,e^{2\pi i t}$ 于 $(0,1)$，求 $\Lambda_h$ 在复 $L^2$ 上的范数。找出一个单位 $f$ 使 $\Lambda_h(f)=\|\Lambda_h\|$，并说明为何直接取 $h/\|h\|_2$ 不合适。
+**练习 14.2（复值积分泛函的范数与相位）。** 在 $(0,1)$ 上取 Lebesgue 测度，令 $h(t)=t\,e^{2\pi i t}$，求 $\Lambda_h$ 在复 $L^2$ 上的范数。找出一个单位 $f$ 使 $\Lambda_h(f)=\|\Lambda_h\|$，并说明为何直接取 $h/\|h\|_2$ 不合适。
 
 </div>
 

@@ -36,7 +36,7 @@ $$
 
 该刻画无须假设函数族在某个固定的 $L^p$ 范数下有界。关于这一判据的另一种折线构造，可参看 [Samuel Drapeau 的 Uniform Integrability 讲义](https://www.samuel-drapeau.info/SP_Lecture/lecture/03-Integration/036-uniform-integrability/)。
 
-**例 24.2（给定随机变量的条件期望族）。** 在概率空间上固定 $Z\in L^1$。对任意子 $\sigma$ 代数 $\mathcal G$，令 $m_\mathcal G=\mathbb E[Z\mid\mathcal G]$。为 $Z$ 的单元素族取上述折线 $\Phi$。条件期望的正性给 $|m_\mathcal G|\le\mathbb E[|Z|\mid\mathcal G]$，而对每个 $R_j$，
+**例 24.2（给定随机变量的条件期望族）。** 在概率空间上固定 $Z\in L^1$。对任意子 $\sigma$ 代数 $\mathcal G$，令 $m_\mathcal G=\mathbb E[Z\mid\mathcal G]$。为 $Z$ 的单元素族取上述折线 $\Phi$。由推论 10.10 得条件期望，利用其正性得 $|m_\mathcal G|\le\mathbb E[|Z|\mid\mathcal G]$；若原随机变量取复值，则按实部、虚部分别定义条件期望，对可数稠密的单位复数方向取实部的上确界，同一不等式仍成立。随后对每个 $R_j$，
 $$
 \bigl(\mathbb E[|Z|\mid\mathcal G]-R_j\bigr)_+
 \le\mathbb E[(|Z|-R_j)_+\mid\mathcal G].
@@ -98,7 +98,7 @@ $$
 
 <div data-mb-exercise="ch24-ex03">
 
-**练习 24.3。** 假设 $f_n\rightharpoonup f$ 于 $L^1$ 且 $\int f_n^2\to\int f^2<\infty$。直接证明该列不仅在 $L^1$ 中强收敛，而且在 $L^2$ 中强收敛。提示：用截断的 $f$ 作为弱收敛测试，再控制截断误差。
+**练习 24.3。** 假设 $f_n\rightharpoonup f$ 于 $L^1$ 且 $\int f_n^2\to\int f^2<\infty$。证明该列在 $L^1$ 中强收敛，且去掉至多有限个平方积分可能无穷的初始项后，在 $L^2$ 中强收敛。提示：用截断的 $f$ 作为弱收敛测试，再控制截断误差。
 
 </div>
 

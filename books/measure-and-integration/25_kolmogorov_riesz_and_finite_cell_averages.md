@@ -4,7 +4,7 @@
 
 ## 25.1 网格平均与平移估计
 
-固定 $1\le p<\infty$。记 $\tau_y f(x)=f(x+y)$。将 $\mathbb R^n$ 划分为边长为 $h$ 的半开立方体网格单元 $Q=h(k+[0,1)^n)$，$k\in\mathbb Z^n$；令 $P_h f$ 在每个单元上等于其平均值 $h^{-n}\int_Q f$。由于 $L^p$ 函数在有限测度集上可积，该平均有定义。由 Jensen 不等式得 $\|P_h f\|_p\le\|f\|_p$。
+固定 $1\le p<\infty$。记 $\tau_y f(x)=f(x+y)$。将 $\mathbb R^n$ 划分为边长为 $h>0$ 的半开立方体网格单元 $Q=h(k+[0,1)^n)$，$k\in\mathbb Z^n$；令 $P_h f$ 在每个单元上等于其平均值 $h^{-n}\int_Q f$。由于 $L^p$ 函数在有限测度集上可积，该平均有定义。由 Jensen 不等式得 $\|P_h f\|_p\le\|f\|_p$。
 
 **引理 25.1（网格平均的积分范数误差估计）。** 对 $f\in L^p(\mathbb R^n)$，
 $$
