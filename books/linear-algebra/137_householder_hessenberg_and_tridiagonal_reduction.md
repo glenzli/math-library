@@ -4,7 +4,7 @@
 
 ## 137.1 单个 Householder 反射
 
-设 $x\in\mathbb R^m$。若 $x$ 已属于第一坐标轴 $\mathbb R e_1$（包括零向量），取 $H=I_m$ 即可保持其零元结构。若 $x$ 不属于该坐标轴，取 $\alpha=\pm\|x\|$，令 $v=x-\alpha e_1$，则 $v\ne0$。定义
+设 $x\in\mathbb R^m$。若 $x$ 已属于第一坐标轴 $\mathbb R e_1$（包括零向量），取 $H=I_m$，并令 $\alpha=x_1$，则已有 $Hx=\alpha e_1$，无需构造反射向量。若 $x$ 不属于该坐标轴，取 $\alpha=\pm\|x\|$，令 $v=x-\alpha e_1$，则 $v\ne0$。定义
 $$
 H=I_m-2\frac{vv^{\mathsf T}}{v^{\mathsf T}v}.
 \tag{137.1}
@@ -71,7 +71,7 @@ $$
 
 ## 137.4 反射的低秩计算形式
 
-(137.1) 中的反射是对恒等矩阵的秩一修改。若将反射向量嵌入 $n$ 维空间得 $\widetilde v$，其中已处理坐标置零，则可令
+(137.1) 中的反射是对恒等矩阵的秩一修改。对非恒等的反射，若将非零反射向量嵌入 $n$ 维空间得 $\widetilde v$，其中已处理坐标置零，则可令
 $$
 Q_j=I_n-\tau \widetilde v\widetilde v^{\mathsf T},
 \qquad \tau=2/(\widetilde v^{\mathsf T}\widetilde v).
@@ -81,7 +81,7 @@ $$
 C'=C-\tau\widetilde v(\widetilde v^{\mathsf T}C),\qquad
 C''=C'-\tau(C'\widetilde v)\widetilde v^{\mathsf T}.
 $$
-两式所得矩阵与 $Q_j^{\mathsf T}CQ_j$ 相同，每步仅涉及矩阵向量乘法和向量外积。对于密集的 $n$ 阶矩阵，每步计算需要 $O(n^2)$ 次标量运算，进行至多 $n-2$ 次约化，总运算量为 $O(n^3)$。初始三对角约化具有一定计算成本；后续谱迭代可利用三对角结构降低单步运算量。
+两式所得矩阵与 $Q_j^{\mathsf T}CQ_j$ 相同；若本步选择恒等变换，则直接跳过更新，无须计算分母 $\widetilde v^{\mathsf T}\widetilde v$。每步非平凡反射仅涉及矩阵向量乘法和向量外积。对于密集的 $n$ 阶矩阵，每步计算需要 $O(n^2)$ 次标量运算，进行至多 $n-2$ 次约化，总运算量为 $O(n^3)$。初始三对角约化具有一定计算成本；后续谱迭代可利用三对角结构降低单步运算量。
 
 ## 习题
 

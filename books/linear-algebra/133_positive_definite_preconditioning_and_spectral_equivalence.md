@@ -36,7 +36,7 @@ $$
 \langle u,Bv\rangle_M=u^{\mathsf T}Av
 =\langle Bu,v\rangle_M,
 $$
-因为 $A$ 对称且 $MB=A$。对非零 $v$，$\langle v,Bv\rangle_M=v^{\mathsf T}Av>0$。故 $B$ 在该内积下自伴且正定。$\square$
+因为 $A$ 对称且 $MB=A$。对非零 $v$，$\langle v,Bv\rangle_M=v^{\mathsf T}Av>0$。故 $B$ 在该内积下自伴且正定。$\square$ 由 $v\mapsto M^{1/2}v$ 将 $M$ 内积空间等距映至欧氏空间及 (133.2) 可知，诱导算子范数满足 $\|B\|_M=\|\widehat A\|_2$，同理 $\|B^{-1}\|_M=\|\widehat A^{-1}\|_2$。因此 $\kappa_M(B):=\|B\|_M\|B^{-1}\|_M=\kappa_2(\widehat A)$。这不等价于声称 $B$ 的欧氏范数条件数 $\kappa_2(B)$ 也等于该谱比：相似变换一般不保持奇异值。
 
 因此不能将左预条件后的 $B$ 直接视作欧氏内积下的实对称矩阵而套用共轭梯度公式；须采用 $M$ 内积或等价的对称变换 (133.1)。
 
