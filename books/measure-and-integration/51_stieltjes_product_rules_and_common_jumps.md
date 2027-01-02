@@ -4,7 +4,7 @@ Stieltjes 乘积法则依赖于跳点处被积函数的取值约定。两个右�
 
 ## 51.1 Stieltjes 增量测度与跳跃约定
 
-设 $f,g:[a,b]\to\mathbb R$ 都右连续且有界变差。用 [Stieltjes 增量测度](17_stieltjes_measures_and_bounded_variation.md)记 $df((s,t])=f(t)-f(s)$、$dg((s,t])=g(t)-g(s)$，两者都不给 $a$ 赋原子。记 $f_-(x)=f(x-)$（$x>a$），以及 $\Delta f=f-f_-$。左极限存在，因为每个右连续 BV 函数是两个单调函数之差。原子质量 $df(\{x\})=\Delta f(x)$，跳点可数，且 $\sum|\Delta f|\le V(f;[a,b])$。$g$ 也一样。
+设 $f,g:[a,b]\to\mathbb R$ 都右连续且有界变差。用 [Stieltjes 增量测度](17_stieltjes_measures_and_bounded_variation.md)记 $df((s,t])=f(t)-f(s)$、$dg((s,t])=g(t)-g(s)$，两者都不给 $a$ 赋原子。记 $f_-(x)=f(x-)$（$x>a$），在 $a$ 处取 $f_-(a)=f(a)$，以及 $\Delta f=f-f_-$（$g$ 同样约定）。左极限存在，因为每个右连续 BV 函数是两个单调函数之差。原子质量 $df(\{x\})=\Delta f(x)$，跳点可数，且 $\sum|\Delta f|\le V(f;[a,b])$。$g$ 也一样。
 
 乘积仍为 BV 函数：各子区间上的乘积增量绝对值不超过 $\|f\|_\infty$ 与 $g$ 的增量绝对值之积加上 $\|g\|_\infty$ 与 $f$ 的增量绝对值之积。以下所有乘积法则都在有限符号测度意义下成立，不局限于普通导数的几乎处处等式。
 
@@ -25,7 +25,7 @@ $$
 d(fg)=f_-\,dg+g\,df=f\,dg+g_-\,df .
 $$
 
-后一等式也可对换 $f,g$ 得到。若两项都采用旧值，方形的对角线就没有被算进去；若两项都采用新值，对角线会被算两次。对角线只给出共同跳点的乘积，所以
+后一等式也可对换 $f,g$ 得到。若两项都采用旧值，方形的对角线就没有被算进去；若两项都采用新值，对角线会被算两次。在任意这样的 $I$ 中，对角线的积分由 Fubini 写成 $\int_I df(\{v\})\,dg(v)$。函数 $v\mapsto df(\{v\})=\Delta f(v)$ 只在至多可数的跳点可能非零，积分遂等于 $\sum_{x\in I}\Delta f(x)\Delta g(x)$；该和绝对收敛，因为 $\sup_x|\Delta f(x)|$ 有限且 $\sum_x|\Delta g(x)|<\infty$。因此在有限符号测度意义下有
 
 $$
 d(fg)=f_-\,dg+g_-\,df+\sum_{x\in(a,b]}\Delta f(x)\Delta g(x)\,\delta_x .
