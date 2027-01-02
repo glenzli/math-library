@@ -826,32 +826,32 @@
     {
       "id": "dual-isogeny-lattes-branch-periodic-points",
       "file": "163_dual_isogeny_lattes_branch_periodic_points.md",
-      "title": "第一百六十三章 对偶同源、Lattès 有理映射的分歧和周期点"
+      "title": "第一百六十三章 对偶同源与 Lattès 映射的临界点及周期点"
     },
     {
       "id": "lattes-preimage-periodic-equidistribution-lattice",
       "file": "164_lattes_preimage_periodic_equidistribution_lattice.md",
-      "title": "第一百六十四章 Lattès 映射的逆像等分布、周期点与格网误差"
+      "title": "第一百六十四章 Lattès 映射的逆像与周期点等分布"
     },
     {
       "id": "lattes-transfer-mixing-balanced-measure",
       "file": "165_lattes_transfer_mixing_balanced_measure.md",
-      "title": "第一百六十五章 Lattès 转移算子、Fourier 模式混合与平衡概率唯一性"
+      "title": "第一百六十五章 Lattès 转移算子、混合性与平衡概率"
     },
     {
       "id": "lattes-flat-quotient-metric-invariant-density",
       "file": "166_lattes_flat_quotient_metric_invariant_density.md",
-      "title": "第一百六十六章 Lattès 映射的平坦商度量、四个锥点与不变测度密度"
+      "title": "第一百六十六章 Lattès 映射的平坦商度量与不变测度"
     },
     {
       "id": "lattes-inverse-coupling-wasserstein-concentration",
       "file": "167_lattes_inverse_coupling_wasserstein_concentration.md",
-      "title": "第一百六十七章 Lattès 逆像的距离配对、Wasserstein 收缩与轨道统计集中"
+      "title": "第一百六十七章 Lattès 逆像的耦合、Wasserstein 收缩与集中不等式"
     },
     {
       "id": "lattes-central-limit-reverse-martingale",
       "file": "168_lattes_central_limit_reverse_martingale.md",
-      "title": "第一百六十八章 Lattès 轨道的中心极限定理：逆向鞅分解与精确方差"
+      "title": "第一百六十八章 Lattès 轨道的中心极限定理与渐近方差"
     },
     {
       "id": "lattes-fourier-variance-periodic-coboundary",
