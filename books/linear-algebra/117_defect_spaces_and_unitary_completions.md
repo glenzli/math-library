@@ -36,7 +36,7 @@ $$
 C^*C=J^*U^*(I-P)UJ
 =I-T^*T.
 $$
-矩阵 $C$ 与 $C^*C$ 的核相同（由二次型恒等式即得），所以 $\operatorname{rank}C=d$。值域含于维数 $\dim K-n$ 的空间，故 $\dim K\ge n+d$。
+矩阵 $C$ 与 $C^*C$ 的核相同（由二次型恒等式即得），所以 $\operatorname{rank}C=d$。值域含于维数 $\dim K-n$ 的空间，故 $\dim K\ge n+d$。此外，$C^*C=D_T^2$ 给出 $\|Cx\|=\|D_Tx\|$。映射 $D_Tx\mapsto Cx$ 因而良定义、线性且等距，将缺陷空间 $E_T$ 等距映至 $\operatorname{im}C$；达到最小维数时，后者即整个 $(JH)^\perp$。
 
 反过来设 $T$ 为收缩，直接取 $K=H\oplus E_T$ 并以 $Jx=(x,0)$ 嵌入。考虑 $V_0:H\to K$，
 $$

@@ -31,7 +31,7 @@ VV^*=\widetilde FQ\widetilde F^*
 $$
 故 $V$ 是酉方阵，且 $VF=\widetilde FQ=\widetilde F$。因此两个框架向量族通过同一个酉变换对应。$\square$
 
-对角元 $Q_{jj}=\|f_j\|^2$ 意味着 $0\le \|f_j\|^2\le1$，因为正交投影不增加范数。另一方面 $\operatorname{tr}Q=n$，所以
+对角元 $Q_{jj}=\|f_j\|^2$ 又等于 $\varepsilon_j^*Q\varepsilon_j=\|Q\varepsilon_j\|^2$，其中 $\varepsilon_j$ 为第 $j$ 个标准基向量。因此 $0\le \|f_j\|^2\le1$，等号 $\|f_j\|^2=1$ 当且仅当 $\varepsilon_j\in\operatorname{im}Q$，等号 $\|f_j\|^2=0$ 当且仅当 $\varepsilon_j\in\ker Q$。另一方面 $\operatorname{tr}Q=n$，所以
 $$
 \sum_{j=1}^m\|f_j\|^2=n.
 \tag{120.2}
