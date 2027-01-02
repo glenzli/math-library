@@ -4,25 +4,25 @@
 
 <div data-mb-solution="groups-permutation-generators-answer" data-mb-for="groups-permutation-generators">
 
-**解答 1.1.** 计算 $sc$ 时，$1$ 先到 $2$ 再到 $1$，$2$ 到 $3$，$3$ 到 $2$，所以 $sc=(2\,3)$。计算 $cs$ 时，$1$ 到 $3$，$2$ 回到 $2$，$3$ 到 $1$，所以 $cs=(1\,3)$。由 $c$ 本身生成的子群有 $e,c,c^2$ 三个元素。$s$ 有阶 $2$，而该子群的两个非单位元都有阶 $3$，所以 $s$ 不在其中。三项 $s,sc,sc^2$ 两两不同，由左消去可知。它们同 $e,c,c^2$ 也无重合，否则右乘相应的 $c$ 的逆幂就能推出 $s\in\langle c\rangle$。这六个元素都在 $\langle\{s,c\}\rangle$ 中，而三元集合的置换恰有 $3\cdot2\cdot1=6$ 个，故等式成立。
+**解答 1.1.** 计算 $sc$ 时，$1$ 先到 $2$ 再到 $1$，$2$ 到 $3$，$3$ 到 $2$，故 $sc=(2\,3)$。计算 $cs$ 时，$1$ 到 $3$，$2$ 回到 $2$，$3$ 到 $1$，故 $cs=(1\,3)$。由 $c$ 本身生成的子群有 $e,c,c^2$ 三个元素。$s$ 有阶 $2$，而该子群的两个非单位元都有阶 $3$，故 $s$ 不在其中。三项 $s,sc,sc^2$ 两两不同，由左消去可知。它们与 $e,c,c^2$ 中各元素均不相同，否则右乘相应的 $c$ 的逆幂即得 $s\in\langle c\rangle$。这六个元素都在 $\langle\{s,c\}\rangle$ 中，而三元集合的置换的个数为 $3\cdot2\cdot1=6$，故等式成立。
 
 </div>
 
 <div data-mb-solution="groups-integer-generators-answer" data-mb-for="groups-integer-generators">
 
-**解答 1.2.** 所有由 $18,30$ 作出的整数线性组合都在 $6\mathbb Z$ 中，因为两项都被 $6$ 整除。另一方面，$2\cdot18-30=6$ 在生成的子群中，反复相加与取负可得任意 $6$ 的倍数。因此 $\langle\{18,30\}\rangle=6\mathbb Z$。
+**解答 1.2.** 所有由 $18,30$ 所形成的整数线性组合都在 $6\mathbb Z$ 中，因为两项都被 $6$ 整除。另一方面，$2\cdot18-30=6$ 属于生成的子群，由加法及取逆封闭性可得任意 $6$ 的倍数。因此 $\langle\{18,30\}\rangle=6\mathbb Z$。
 
 </div>
 
 <div data-mb-solution="groups-integer-homomorphisms-answer" data-mb-for="groups-integer-homomorphisms">
 
-**解答 1.3.** 令 $a=f(1)$，由加法群中的整数幂公式 $f(n)=na$。反过来，每个整数 $a$ 都给出同态 $n\mapsto na$。其像为 $a\mathbb Z$，且 $a=0$ 时核为全体整数，$a\ne0$ 时核只有 $0$。因此单射恰在 $a\ne0$ 时成立，满射恰在 $a=1$ 或 $a=-1$ 时成立。
+**解答 1.3.** 令 $a=f(1)$，由加法群中的整数幂公式 $f(n)=na$。反之，每个整数 $a$ 均定义同态 $n\mapsto na$。其像为 $a\mathbb Z$，且 $a=0$ 时核为全体整数，$a\ne0$ 时核仅含 $0$。因此单射当且仅当 $a\ne0$，满射当且仅当 $a=1$ 或 $a=-1$。
 
 </div>
 
 <div data-mb-solution="groups-subgroup-union-answer" data-mb-for="groups-subgroup-union">
 
-**解答 1.4.** 若一个子群包含另一个，并集就是较大的子群。反过来，假设两边都没有包含关系，取 $h\in H\setminus K$ 与 $k\in K\setminus H$。若 $hk\in H$，左乘 $h^{-1}$ 得 $k\in H$，矛盾。若 $hk\in K$，右乘 $k^{-1}$ 得 $h\in K$，也矛盾。所以 $hk$ 不在并中，并集无法对乘法封闭。
+**解答 1.4.** 若一个子群包含另一个，并集就是较大的子群。反之，假设两个子群互不包含，取 $h\in H\setminus K$ 与 $k\in K\setminus H$。若 $hk\in H$，左乘 $h^{-1}$ 得 $k\in H$，矛盾。若 $hk\in K$，右乘 $k^{-1}$ 得 $h\in K$，也矛盾。故 $hk$ 不在并中，并集无法对乘法封闭。
 
 </div>
 
@@ -30,32 +30,32 @@
 
 <div data-mb-solution="quotient-index-two-answer" data-mb-for="quotient-index-two">
 
-**解答 2.1.** 当 $g\in H$ 时 $gH=H=Hg$。若 $g\notin H$，因为有两个左陪集，$gH$ 是 $H$ 的补集。取逆给出左右陪集的双射，故右陪集也有两个，$Hg$ 同样是 $H$ 的补集。因此 $gH=Hg$，$H$ 正规。令 $a=gH$ 是另一陪集。$H$ 是单位元，且 $a^{-1}$ 是与 $H$ 不同的元素，所以只能是 $a$。因此 $a^2=H$，商群与 $\mathbb Z/2\mathbb Z$ 同构。
+**解答 2.1.** 当 $g\in H$ 时 $gH=H=Hg$。若 $g\notin H$，因为有两个左陪集，$gH$ 是 $H$ 的补集。取逆得到左右陪集的双射，故右陪集也有两个，$Hg$ 同样是 $H$ 的补集。因此 $gH=Hg$，$H$ 正规。令 $a=gH$ 是另一陪集。$H$ 是单位元，且 $a^{-1}$ 是与 $H$ 不同的元素，故只能是 $a$。因此 $a^2=H$，商群与 $\mathbb Z/2\mathbb Z$ 同构。
 
 </div>
 
 <div data-mb-solution="quotient-modular-map-answer" data-mb-for="quotient-modular-map">
 
-**解答 2.2.** 若规则良定义，$[0]_m=[m]_m$ 在目标中也必须同值，所以 $n\mid m$。若 $n\mid m$，两个整数同余模 $m$ 必然同余模 $n$，故规则良定义且保持加法。每个 $[b]_n$ 都是 $[b]_m$ 的像，因而像为整个 $\mathbb Z/n\mathbb Z$。核为所有 $[a]_m$ 中 $n\mid a$ 的类，即由 $[n]_m$ 生成的子群，含 $m/n$ 个元素。
+**解答 2.2.** 若规则良定义，$[0]_m=[m]_m$ 在目标群中也必须同值，故 $n\mid m$。若 $n\mid m$，两个整数同余模 $m$ 必然同余模 $n$，故规则良定义且保持加法。每个 $[b]_n$ 都是 $[b]_m$ 的像，因而像为整个 $\mathbb Z/n\mathbb Z$。核为所有 $[a]_m$ 中 $n\mid a$ 的类，即由 $[n]_m$ 生成的子群，含 $m/n$ 个元素。
 
 </div>
 
 <div data-mb-solution="quotient-intersection-example-answer" data-mb-for="quotient-intersection-example">
 
-**解答 2.3.** $4$ 和 $6$ 的整数线性组合都是偶数，而 $6-4=2$，所以 $H+N=2\mathbb Z$。同时被 $4$ 和 $6$ 整除的整数是 $12$ 的倍数，因此 $H\cap N=12\mathbb Z$。定理 2.6 在这里给出
+**解答 2.3.** $4$ 和 $6$ 的整数线性组合都是偶数，而 $6-4=2$，故 $H+N=2\mathbb Z$。同时被 $4$ 和 $6$ 整除的整数是 $12$ 的倍数，因此 $H\cap N=12\mathbb Z$。定理 2.6 在这里得到
 
 $$
 4\mathbb Z/12\mathbb Z\longrightarrow 2\mathbb Z/6\mathbb Z,\qquad
 4k+12\mathbb Z\longmapsto 4k+6\mathbb Z.
 $$
 
-源中的三个陪集代表 $0,4,8$ 分别送到目标中用 $0,4,2$ 代表的陪集。
+源群中的三个陪集代表 $0,4,8$ 分别映至目标群中用 $0,4,2$ 代表的陪集。
 
 </div>
 
 <div data-mb-solution="quotient-internal-product-answer" data-mb-for="quotient-internal-product">
 
-**解答 2.4.** 对 $h\in H,n\in N$，交换子 $hnh^{-1}n^{-1}$ 属于 $N$，因为 $hnh^{-1}\in N$，也属于 $H$，因为 $nh^{-1}n^{-1}\in H$。交只有 $e$，所以 $hn=nh$。这使乘法映射 $H\times N\to G$ 成为同态，且 $HN=G$ 保证满射。若 $hn=e$，则 $h=n^{-1}\in H\cap N=\{e\}$，因而 $h=n=e$。核平凡使映射单射，故它是同构。
+**解答 2.4.** 对 $h\in H,n\in N$，交换子 $hnh^{-1}n^{-1}$ 属于 $N$，因为 $hnh^{-1}\in N$，也属于 $H$，因为 $nh^{-1}n^{-1}\in H$。交只有 $e$，故 $hn=nh$。这使乘法映射 $H\times N\to G$ 成为同态，且 $HN=G$ 保证满射。若 $hn=e$，则 $h=n^{-1}\in H\cap N=\{e\}$，因而 $h=n=e$。核平凡使映射单射，故它是同构。
 
 </div>
 
@@ -63,19 +63,19 @@ $$
 
 <div data-mb-solution="actions-cube-answer" data-mb-for="actions-cube">
 
-**解答 3.1.** 任意二元子集都可由置换送达，故轨道大小为 $\binom42=6$。稳定的置换分别排列 $\{1,2\}$ 与 $\{3,4\}$，共 $2\cdot2=4$ 个。也可由 $24/6=4$ 得到。
+**解答 3.1.** 任意二元子集都可由置换得到，故轨道大小为 $\binom42=6$。属于稳定子的置换分别排列 $\{1,2\}$ 与 $\{3,4\}$，共 $2\cdot2=4$ 个。也可由 $24/6=4$ 得到。
 
 </div>
 
 <div data-mb-solution="actions-sylow-twenty-answer" data-mb-for="actions-sylow-twenty">
 
-**解答 3.2.** Sylow $5$-子群数整除 $4$ 且模 $5$ 余 $1$，因此只有一个。共轭将它送到自身，故正规。任一非单位元的阶整除 $5$ 且大于一，故它生成整个子群。
+**解答 3.2.** Sylow $5$-子群数整除 $4$ 且模 $5$ 余 $1$，故恰有一个。共轭将它映至自身，故正规。任一非单位元的阶整除 $5$ 且大于1，故它生成整个子群。
 
 </div>
 
 <div data-mb-solution="actions-order-square-answer" data-mb-for="actions-order-square">
 
-**解答 3.3.** 非平凡中心的阶只能为 $p$ 或 $p^2$。若中心为全群即成立；否则 $G/Z(G)$ 有素数阶，因而循环。设 $gZ(G)$ 生成它，则全群任意两个元素可写成 $g^i z$ 与 $g^j w$，中心元素与一切因子交换，故两元素可交换。
+**解答 3.3.** 非平凡中心的阶只能为 $p$ 或 $p^2$。若中心为全群即成立；否则 $G/Z(G)$ 有素数阶，因而循环。设 $gZ(G)$ 生成它，则全群中的任意两个元素可写成 $g^i z$ 与 $g^j w$，中心元素与一切因子交换，故两元素可交换。
 
 </div>
 
@@ -83,19 +83,19 @@ $$
 
 <div data-mb-solution="free-cyclic-presentation-answer" data-mb-for="free-cyclic-presentation">
 
-**解答 4.1.** 任意字是 $t^k$，按模 $m$ 归约后至多有 $m$ 个候选。令 $t$ 映至加法群 $\mathbb Z/m\mathbb Z$ 的 $[1]$，关系成立，产生满同态。目标恰有 $m$ 点，故这些代表全相异。
+**解答 4.1.** 任意字是 $t^k$，按模 $m$ 归约后至多有 $m$ 个可能的代表元。令 $t$ 映至加法群 $\mathbb Z/m\mathbb Z$ 的 $[1]$，关系成立，产生满同态。目标恰含 $m$ 个元素，故这些代表元两两不同。
 
 </div>
 
 <div data-mb-solution="free-abelianization-answer" data-mb-for="free-abelianization">
 
-**解答 4.2.** 将字母分别送到 $(1,0),(0,1)$，得到到 $\mathbb Z^2$ 的同态并经过阿贝尔化。反向送 $(m,n)$ 到阿贝尔化中的 $a^mb^n$，由交换性为同态。两个方向的复合固定各自生成元，故为恒等。
+**解答 4.2.** 将字母分别映至 $(1,0),(0,1)$，得到取值于 $\mathbb Z^2$ 的同态且诱导出阿贝尔化上的同态。反向映射 $(m,n)$ 到阿贝尔化中的 $a^mb^n$，由交换性知为同态。两个复合映射分别固定相应生成元，故为恒等。
 
 </div>
 
 <div data-mb-solution="free-nonsplit-cyclic-answer" data-mb-for="free-nonsplit-cyclic">
 
-**解答 4.3.** 若存在同态截面，则 $[1]_2$ 的像必须约化为 $[1]_2$，所以是 $[1]_4$ 或 $[3]_4$。这两者都为四阶，同态却要把二阶元素送到阶整除二的元素，矛盾。
+**解答 4.3.** 若存在同态截面，则 $[1]_2$ 的像必须约化为 $[1]_2$，故是 $[1]_4$ 或 $[3]_4$。这二者均为四阶，而同态必将二阶元素映至阶整除二的元素，矛盾。
 
 </div>
 
@@ -103,19 +103,19 @@ $$
 
 <div data-mb-solution="rings-upper-triangular-answer" data-mb-for="rings-upper-triangular">
 
-**解答 5.1.** 上三角乘法的对角元分别是两因子对应对角元的积，相加也逐坐标。单位矩阵映到 $(1,1)$，而每对元素可由对角矩阵给出。核为两对角元均为零的上三角矩阵，商由第一同构定理为 $k\times k$。
+**解答 5.1.** 上三角乘法的对角元分别是两因子对应对角元的积，加法亦逐坐标进行。单位矩阵映到 $(1,1)$，且每个有序对均为某对角矩阵的像。核为两对角元均为零的上三角矩阵，由第一同构定理，商环同构于 $k\times k$。
 
 </div>
 
 <div data-mb-solution="rings-crt-three-answer" data-mb-for="rings-crt-three">
 
-**解答 5.2.** 可取三份系数 $15,10,6$，分别在目标坐标模 $2,3,5$ 取 $1$，其余坐标取零。于是 $15+20+18=53$，给出 $[23]_{30}$。CRT 及 $(2)\cap(3)\cap(5)=(30)$ 说明类唯一。
+**解答 5.2.** 可取三个系数 $15,10,6$，分别在对应坐标模 $2,3,5$ 取 $1$，其余坐标为零。于是 $15+20+18=53$，得到 $[23]_{30}$。CRT 及 $(2)\cap(3)\cap(5)=(30)$ 保证剩余类唯一。
 
 </div>
 
 <div data-mb-solution="rings-prime-quotient-answer" data-mb-for="rings-prime-quotient">
 
-**解答 5.3.** 因为 $2\cdot3\in(6)$ 而 $2,3$ 分别不在其中，$(6)$ 不素。极大理想一定素，故它也不极大；也可用 $(6)\subsetneq(2)\subsetneq\mathbb Z$ 直接验证。
+**解答 5.3.** 因为 $2\cdot3\in(6)$ 而 $2,3$ 均不属于该理想，$(6)$ 不素。极大理想一定素，故它也不极大；也可用 $(6)\subsetneq(2)\subsetneq\mathbb Z$ 直接验证。
 
 </div>
 
@@ -123,7 +123,7 @@ $$
 
 <div data-mb-solution="factor-polynomial-gcd-answer" data-mb-for="factor-polynomial-gcd">
 
-**解答 6.1.** 相减得 $(t^3-1)-t(t^2-1)=t-1$。两多项式都被 $t-1$ 整除，任何公因子又整除此线性组合，故最大公因子为 $t-1$。
+**解答 6.1.** 直接计算得 $(t^3-1)-t(t^2-1)=t-1$。两多项式都被 $t-1$ 整除，任何公因子必整除该线性组合，故最大公因子为 $t-1$。
 
 </div>
 
@@ -135,7 +135,7 @@ $$
 
 <div data-mb-solution="factor-content-scaling-answer" data-mb-for="factor-content-scaling">
 
-**解答 6.3.** 写 $u=a/b$ 且整数 $a,b$ 互素，$bf=ag$。若某素数整除 $b$，则整除 $g$ 的所有系数，矛盾，所以 $b$ 为单位。若某素数整除 $a$，则整除 $f$ 的所有系数，亦矛盾。故 $a,b$ 都是单位。
+**解答 6.3.** 写 $u=a/b$ 且整数 $a,b$ 互素，$bf=ag$。若某素数整除 $b$，则整除 $g$ 的所有系数，矛盾，故 $b$ 为单位。若某素数整除 $a$，则整除 $f$ 的所有系数，同样矛盾。故 $a,b$ 都是单位。
 
 </div>
 
