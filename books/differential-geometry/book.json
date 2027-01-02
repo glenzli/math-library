@@ -496,32 +496,32 @@
     {
       "id": "reduced-volume-small-time-scaling-and-exact-models",
       "file": "97_reduced_volume_small_time_scaling_and_exact_models.md",
-      "title": "第九十七章　约化体积从一出发，比较的尺度与歧义又在哪里"
+      "title": "第九十七章　约化体积的短时归一、抛物缩放及精确模型"
     },
     {
       "id": "perelman-entropy-lower-bound-and-local-noncollapsing",
       "file": "98_perelman_entropy_lower_bound_and_local_noncollapsing.md",
-      "title": "第九十八章　曲率没有超过某个尺度时，为什么体积不能偷偷消失"
+      "title": "第九十八章　Perelman 熵下界与局部体积不塌缩"
     },
     {
       "id": "entropy-to-nash-and-snapshot-heat-operator-bounds",
       "file": "99_entropy_to_nash_and_snapshot_heat_operator_bounds.md",
-      "title": "第九十九章　几何熵的下界如何约束一次热传播的放大能力"
+      "title": "第九十九章　熵下界导出的 Nash 不等式及固定度量热传播估计"
     },
     {
       "id": "noncollapsing-volume-packing-and-metric-precompactness",
       "file": "100_noncollapsing_volume_packing_and_metric_precompactness.md",
-      "title": "第一百章　球的体积既不能太小也不能太大，为什么就能用有限网格观察几何"
+      "title": "第一百章　球体积比较、有限网与 Gromov–Hausdorff 预紧性"
     },
     {
       "id": "parabolic-curvature-blowup-selection-and-scaled-geometry",
       "file": "101_parabolic_curvature_blowup_selection_and_scaled_geometry.md",
-      "title": "第一百零一章　高曲率点应该怎样放大，才能不把原来的几何问题弄丢"
+      "title": "第一百零一章　曲率爆破点的抛物缩放与度量预算"
     },
     {
       "id": "riemann-curvature-tensor-evolution-and-norm-comparison",
       "file": "102_riemann_curvature_tensor_evolution_and_norm_comparison.md",
-      "title": "第一百零二章　完整曲率张量的演化中，哪部分真正是热方程的主部"
+      "title": "第一百零二章　完整 Riemann 曲率张量的演化与范数比较"
     },
     {
       "id": "global-shi-first-second-curvature-derivative-estimates",

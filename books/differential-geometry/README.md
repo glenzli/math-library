@@ -133,15 +133,15 @@
 95. [约化距离的第二变分与共轭热次解](95_reduced_distance_second_variation_and_conjugate_heat_subsolution.md)
 
 96. [光滑支撑比较与约化体积的整体单调性](96_reduced_volume_global_comparison_by_smooth_supports.md)
-97. [约化体积从一出发，比较的尺度与歧义又在哪里](97_reduced_volume_small_time_scaling_and_exact_models.md)
+97. [约化体积的短时归一、抛物缩放及精确模型](97_reduced_volume_small_time_scaling_and_exact_models.md)
 
-98. [曲率没有超过某个尺度时，为什么体积不能偷偷消失](98_perelman_entropy_lower_bound_and_local_noncollapsing.md)
-99. [几何熵的下界如何约束一次热传播的放大能力](99_entropy_to_nash_and_snapshot_heat_operator_bounds.md)
+98. [Perelman 熵下界与局部体积不塌缩](98_perelman_entropy_lower_bound_and_local_noncollapsing.md)
+99. [熵下界导出的 Nash 不等式及固定度量热传播估计](99_entropy_to_nash_and_snapshot_heat_operator_bounds.md)
 
-100. [球的体积既不能太小也不能太大，为什么就能用有限网格观察几何](100_noncollapsing_volume_packing_and_metric_precompactness.md)
-101. [高曲率点应该怎样放大，才能不把原来的几何问题弄丢](101_parabolic_curvature_blowup_selection_and_scaled_geometry.md)
+100. [球体积比较、有限网与 Gromov–Hausdorff 预紧性](100_noncollapsing_volume_packing_and_metric_precompactness.md)
+101. [曲率爆破点的抛物缩放与度量预算](101_parabolic_curvature_blowup_selection_and_scaled_geometry.md)
 
-102. [完整曲率张量的演化中，哪部分真正是热方程的主部](102_riemann_curvature_tensor_evolution_and_norm_comparison.md)
+102. [完整 Riemann 曲率张量的演化与范数比较](102_riemann_curvature_tensor_evolution_and_norm_comparison.md)
 103. [曲率已有统一界时，空间导数为何也会在正时间受到控制](103_global_shi_first_second_curvature_derivative_estimates.md)
 
 104. [已有完整曲率界，是否可以控制任意阶空间导数](104_all_order_curvature_derivative_estimates_by_time_weights.md)
