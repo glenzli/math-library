@@ -55,7 +55,7 @@ $$
  \phi(z)=\frac{1+z}{1-z},\qquad
  f_\beta(z)=\exp\bigl(i\beta\log\phi(z)\bigr),\qquad \beta>0,
 $$
-其中 $\log$ 取在右半平面上的全纯分支，并规定其在正实轴上为实对数。$\phi$ 将单位圆盘映为右半平面，且 $i\beta\,\phi'/\phi$ 无零点，故 $f_\beta$ 为全纯函数且其导数不为零。沿实直径，$\log\phi(x)$ 从 $-\infty$ 严格单调增加至 $+\infty$；因此相差 $2\pi/\beta$ 的两个实参数对应同一个像，该函数并非单叶函数。结合上一章对 $w^{i\beta}$ 的计算与式 (42.2)，得到
+其中 $\log$ 取在右半平面上的全纯分支，并规定其在正实轴上为实对数。$\phi$ 将单位圆盘映为右半平面，且 $i\beta\,\phi'/\phi$ 无零点，故 $f_\beta$ 为全纯函数且其导数不为零。事实上有 $f_\beta'(z)=f_\beta(z)i\beta\phi'(z)/\phi(z)$，且指数函数不取零值。沿实直径，$\log\phi(x)$ 从 $-\infty$ 严格单调增加至 $+\infty$；因此相差 $2\pi/\beta$ 的两个实参数对应同一个像，该函数并非单叶函数。结合上一章对 $w^{i\beta}$ 的计算与式 (42.2)，得到
 $$
  S f_\beta(z)=\frac{2(1+\beta^2)}{(1-z^2)^2}.
 $$
