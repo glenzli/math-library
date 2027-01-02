@@ -16,7 +16,7 @@
     {
       "id": "introduction-to-riemann-surfaces",
       "file": "01_introduction_to_riemann_surfaces.md",
-      "title": "第一章　黎曼曲面的对象与第一个例子"
+      "title": "第一章　黎曼球面与黎曼曲面的定义"
     },
     {
       "id": "branching-of-the-power-map",
@@ -26,12 +26,12 @@
     {
       "id": "riemann-hurwitz-count",
       "file": "03_riemann_hurwitz_count.md",
-      "title": "第三章　分歧点为什么会改变曲面的欧拉数"
+      "title": "第三章　分支覆盖的 Riemann–Hurwitz 公式"
     },
     {
       "id": "meromorphic-functions-local-orders",
       "file": "04_meromorphic_functions_local_orders.md",
-      "title": "第四章　怎样从零点和极点读出亚纯函数的次数"
+      "title": "第四章　亚纯函数的局部阶数与映射次数"
     },
     {
       "id": "divisors-on-riemann-sphere",
@@ -61,17 +61,17 @@
     {
       "id": "principal-parts-and-residue-obstructions",
       "file": "10_principal_parts_and_residue_obstructions.md",
-      "title": "第十章　给定主部：先检验不能被消去的留数"
+      "title": "第十章　亚纯函数与微分主部的留数判据"
     },
     {
       "id": "riemann-roch-by-residue-duality",
       "file": "11_riemann_roch_by_residue_duality.md",
-      "title": "第十一章　Riemann–Roch：把极点预算变成维数"
+      "title": "第十一章　留数对偶与 Riemann–Roch 定理"
     },
     {
       "id": "divisor-linear-systems-and-projective-maps",
       "file": "12_divisor_linear_systems_and_projective_maps.md",
-      "title": "第十二章　除子怎样把曲面送进射影空间"
+      "title": "第十二章　除子线性系与射影映射"
     },
     {
       "id": "canonical-maps-and-riemann-roch-embedding",
@@ -81,51 +81,51 @@
     {
       "id": "hyperelliptic-models-and-infinity-charts",
       "file": "14_hyperelliptic_models_and_infinity_charts.md",
-      "title": "第十四章　把平方根的两张纸接成紧黎曼曲面"
+      "title": "第十四章　超椭圆曲线的紧化与全纯微分"
     },
     {
       "id": "weierstrass-gaps-and-wronskian-weights",
       "file": "15_weierstrass_gaps_and_wronskian_weights.md",
-      "title": "第十五章　从极点缺口到 Wronskian 的零点总数"
+      "title": "第十五章　Weierstrass 缺口与 Wronskian 权重"
     },
     {
       "id": "annulus-modulus-and-neck-energy",
       "file": "16_annulus_modulus_and_neck_energy.md",
-      "title": "第十六章　圆环的脖子有多长，从穿过它的能量读出"
+      "title": "第十六章　圆环的共形模数与 Dirichlet 能量"
     },
     {
       "id": "nodal-plumbing-and-dehn-monodromy",
       "file": "17_nodal_plumbing_and_dehn_monodromy.md",
-      "title": "第十七章　把结点接开，再绕参数一圈会拧动哪条曲线"
+      "title": "第十七章　结点的局部粘合与 Dehn 扭转的 monodromy"
     },
     {
       "id": "regular-differentials-and-node-residue-cycles",
       "file": "18_regular_differentials_and_node_residue_cycles.md",
-      "title": "第十八章　颈部缩成结点，两侧的微分还要对上什么"
+      "title": "第十八章　结点曲面的正则微分与留数匹配"
     },
     {
       "id": "plumbing-period-logs-and-neck-energy",
       "file": "19_plumbing_period_logs_and_neck_energy.md",
-      "title": "第十九章　穿过长颈，周期和能量为什么一起出现对数"
+      "title": "第十九章　粘合退化中的周期对数项与能量"
     },
     {
       "id": "abel-theorem-and-third-kind-periods",
       "file": "20_abel_theorem_and_third_kind_periods.md",
-      "title": "第二十章　两堆零与极点，为什么能用全纯微分的积分来比较"
+      "title": "第二十章　Abel 定理与第三类微分的周期"
     },
     {
       "id": "jacobi-inversion-and-fibers-of-divisors",
       "file": "21_jacobi_inversion_and_fibers_of_divisors.md",
-      "title": "第二十一章　周期环面里的任一点，为什么能由恰好亏格那么多个点拼出"
+      "title": "第二十一章　Jacobi 反演与有效除子的纤维"
     },
     {
       "id": "branch-cycles-and-riemann-existence",
-      "title": "第二十二章　只指定绕分支值时怎样换页，能造出一张黎曼曲面吗",
+      "title": "第二十二章　分支置换与 Riemann 存在定理",
       "file": "22_branch_cycles_and_riemann_existence.md"
     },
     {
       "id": "deck-groups-and-regular-branched-covers",
-      "title": "第二十三章　哪些换页是整张覆盖的对称性",
+      "title": "第二十三章　覆盖变换群与正则分支覆盖",
       "file": "23_deck_groups_and_regular_branched_covers.md"
     },
     {
@@ -141,7 +141,7 @@
     {
       "id": "schottky-doubles-of-bordered-surfaces",
       "file": "26_schottky_doubles_of_bordered_surfaces.md",
-      "title": "第二十六章　沿边界缝两张半面：Schottky 双面"
+      "title": "第二十六章　有边黎曼曲面的 Schottky 双面"
     },
     {
       "id": "proper-disk-maps-and-boundary-ramification",
@@ -151,152 +151,152 @@
     {
       "id": "clifford-inequality-and-special-divisors",
       "file": "28_clifford_inequality_and_special_divisors.md",
-      "title": "第二十八章　缺少独立条件的除子，截面也不能长得任意快"
+      "title": "第二十八章　特殊除子与 Clifford 不等式"
     },
     {
       "id": "basepoint-free-pencil-trick-and-multiplication-defects",
       "file": "29_basepoint_free_pencil_trick_and_multiplication_defects.md",
-      "title": "第二十九章　两条没有共同零点的截面，怎样算出所有乘法关系"
+      "title": "第二十九章　无基点笔束技巧与截面乘法的核及余核"
     },
     {
       "id": "symmetric-products-and-abel-jacobi-jet-differential",
       "file": "30_symmetric_products_and_abel_jacobi_jet_differential.md",
-      "title": "第三十章　重合的点仍有独立方向：对称积和 Abel–Jacobi 的高阶取值"
+      "title": "第三十章　对称积、Abel–Jacobi 微分与局部高阶取值"
     },
     {
       "id": "picard-first-order-deformations-and-petri-tangent-spaces",
       "file": "31_picard_first_order_deformations_and_petri_tangent_spaces.md",
-      "title": "第三十一章　让线丛动一个无穷小量：Petri 乘法与特殊除子切空间"
+      "title": "第三十一章　线丛的一阶变形与 Petri 乘法"
     },
     {
       "id": "automorphism-groups-and-hurwitz-bound",
       "file": "32_automorphism_groups_and_hurwitz_bound.md",
-      "title": "第三十二章　高亏格曲面的对称怎么数，为什么上界里是八十四"
+      "title": "第三十二章　高亏格黎曼曲面的自同构群与 Hurwitz 界"
     },
     {
       "id": "prime-order-actions-and-branch-signatures",
       "file": "33_prime_order_actions_and_branch_signatures.md",
-      "title": "第三十三章　素数阶对称能固定多少点，为什么只固定一个点总是不行"
+      "title": "第三十三章　素数阶自同构的固定点与分支数据"
     },
     {
       "id": "poincare-metric-and-schwarz-pick-on-quotients",
       "file": "34_poincare_metric_and_schwarz_pick_on_quotients.md",
-      "title": "第三十四章　圆盘边缘为何在无穷远，全纯映射又为何只能缩短"
+      "title": "第三十四章　Poincaré 度量与商曲面上的 Schwarz–Pick 引理"
     },
     {
       "id": "hyperbolic-cusps-and-annular-core-geodesics",
       "file": "35_hyperbolic_cusps_and_annular_core_geodesics.md",
-      "title": "第三十五章　缩小圆环的内圈，什么时候短闭曲线变成双曲尖点"
+      "title": "第三十五章　双曲尖点与圆环的核心测地线"
     },
     {
       "id": "hyperbolic-fermi-cylinders-and-collar-modulus",
       "file": "36_hyperbolic_fermi_cylinders_and_collar_modulus.md",
-      "title": "第三十六章　沿双曲测地线量出法向距离，怎样算出领圈的共形模数"
+      "title": "第三十六章　双曲 Fermi 坐标与领圈模数"
     },
     {
       "id": "simple-geodesic-collars-from-axis-trace-bounds",
       "file": "37_simple_geodesic_collars_from_axis_trace_bounds.md",
-      "title": "第三十七章　一条简单闭测地线，为什么能自带一条宽领圈"
+      "title": "第三十七章　简单闭测地线的自身领圈定理"
     },
     {
       "id": "right-hyperbolic-hexagons-from-lorentz-normals",
       "file": "38_right_hyperbolic_hexagons_from_lorentz_normals.md",
-      "title": "第三十八章　任意三个正长度，怎样定下一个双曲直角六边形"
+      "title": "第三十八章　双曲直角六边形的构造与边长公式"
     },
     {
       "id": "hyperbolic-pairs-of-pants-and-geodesic-gluing",
       "file": "39_hyperbolic_pairs_of_pants_and_geodesic_gluing.md",
-      "title": "第三十九章　三条闭测地线的长度，怎样决定一条双曲裤子的接缝"
+      "title": "第三十九章　双曲裤形曲面及测地边界粘合"
     },
     {
       "id": "one-holed-torus-twist-and-crossing-length",
       "file": "40_one_holed_torus_twist_and_crossing_length.md",
-      "title": "第四十章　把双曲裤子的两条同长边缝起来，穿过缝线的测地线会增长多少"
+      "title": "第四十章　一洞双曲环面的扭转参数与穿缝测地线长度"
     },
     {
       "id": "fricke-trace-relation-and-twist-reconstruction",
       "file": "41_fricke_trace_relation_and_twist_reconstruction.md",
-      "title": "第四十一章　三条闭测地线的迹为什么满足一个三次方程，怎样反解扭转量"
+      "title": "第四十一章　Fricke 迹恒等式与扭转参数反解"
     },
     {
       "id": "extremal-length-annulus-and-flat-torus",
       "file": "42_extremal_length_annulus_and_flat_torus.md",
-      "title": "第四十二章　共形类没有固定的长度单位，如何从整个曲线族读出确定的长度比"
+      "title": "第四十二章　极值长度与圆环、平直环面的共形不变量"
     },
     {
       "id": "marked-torus-optimal-quasiconformal-distortion",
       "file": "43_marked_torus_optimal_quasiconformal_distortion.md",
-      "title": "第四十三章　两个标记环面互相变形，最小可能的局部伸缩比为什么由仿射映射达到"
+      "title": "第四十三章　标记环面的最优拟共形畸变"
     },
     {
       "id": "schwarzian-chain-rule-and-second-order-ode",
       "file": "44_schwarzian_chain_rule_and_second_order_ode.md",
-      "title": "第四十四章　一个三阶微分式怎样分辨 Möbius 换坐标，并恢复二阶微分方程"
+      "title": "第四十四章　Schwarzian 导数及二阶线性微分方程"
     },
     {
       "id": "complex-projective-structures-quadratic-differentials-and-holonomy",
       "file": "45_complex_projective_structures_quadratic_differentials_and_holonomy.md",
-      "title": "第四十五章　固定一张黎曼曲面以后，为什么它的复射影结构排成二次微分空间"
+      "title": "第四十五章　复射影结构、二次微分与 holonomy"
     },
     {
       "id": "regular-singular-schwarzian-monodromy-and-apparent-poles",
       "file": "46_regular_singular_schwarzian_monodromy_and_apparent_poles.md",
-      "title": "第四十六章　Schwarzian 在穿孔处留下二阶极点，什么时候发展映射只多出一个分歧而不留下单值障碍"
+      "title": "第四十六章　Schwarzian 正则奇点、共振与表观极点"
     },
     {
       "id": "spherical-fuchsian-schwarzian-and-accessory-parameters",
       "file": "47_spherical_fuchsian_schwarzian_and_accessory_parameters.md",
-      "title": "第四十七章　球面上几个正则奇点的指数配好以后，为什么还可能留下独立的附属参数"
+      "title": "第四十七章　球面正则奇点的 Schwarzian 连接与附属参数"
     },
     {
       "id": "three-point-schwarzian-hypergeometric-and-gauss-connection",
       "file": "48_three_point_schwarzian_hypergeometric_and_gauss_connection.md",
-      "title": "第四十八章　三点 Schwarzian 方程怎样变成超几何方程，两个局部解基如何由 Gamma 系数连接"
+      "title": "第四十八章　三点 Schwarzian 方程与超几何连接公式"
     },
     {
       "id": "hypergeometric-monodromy-irreducibility-and-hermitian-signature",
       "file": "49_hypergeometric_monodromy_irreducibility_and_hermitian_signature.md",
-      "title": "第四十九章　三穿孔球面的超几何解怎样判断不可约性，为什么相同的局部旋转可以产生不同的全局几何"
+      "title": "第四十九章　超几何 monodromy 的不可约性与不变 Hermitian 型"
     },
     {
       "id": "euclidean-schwarz-christoffel-triangles-and-beta-lengths",
       "file": "50_euclidean_schwarz_christoffel_triangles_and_beta_lengths.md",
-      "title": "第五十章　三点的指数差之和恰好为一，为什么超几何解能直接画出欧氏三角形"
+      "title": "第五十章　欧氏三角形的 Schwarz–Christoffel 映射与 Beta 长度公式"
     },
     {
       "id": "hyperbolic-schwarz-triangles-reflection-monodromy-and-area",
       "file": "51_hyperbolic_schwarz_triangles_reflection_monodromy_and_area.md",
-      "title": "第五十一章　三角形三个角之和低于一，超几何解比为什么会在双曲圆盘里展开"
+      "title": "第五十一章　双曲 Schwarz 三角形的反射、monodromy 与面积"
     },
     {
       "id": "two-meromorphic-pencils-bidegree-genus-and-gonality",
       "file": "52_two_meromorphic_pencils_bidegree_genus_and_gonality.md",
-      "title": "第五十二章　两条亚纯函数若没有共同的覆盖来源，为什么它们的次数能限制曲面亏格"
+      "title": "第五十二章　双亚纯笔束的亏格界与最小映射次数"
     },
     {
       "id": "superelliptic-unique-infinity-semigroup-and-prime-gonality",
       "file": "53_superelliptic_unique_infinity_semigroup_and_prime_gonality.md",
-      "title": "第五十三章　互素次幂曲线在无穷远只留一个点，为什么所有极点阶都能由两个整数生成"
+      "title": "第五十三章　互素幂次曲线的无穷远半群与最小映射次数"
     },
     {
       "id": "riemann-theta-automorphy-principal-polarization-and-elliptic-zero",
       "file": "54_riemann_theta_automorphy_principal_polarization_and_elliptic_zero.md",
-      "title": "第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛"
+      "title": "第五十四章　Riemann Theta 线丛、主极化与消失定理"
     },
     {
       "id": "higher-level-theta-basis-finite-heisenberg-and-gaussian-norms",
       "file": "55_higher_level_theta_basis_finite_heisenberg_and_gaussian_norms.md",
-      "title": "第五十五章　把 Theta 线丛取 k 次幂后，为什么恰有 k 的亏格次方个全纯截面"
+      "title": "第五十五章　高次 Theta 截面基与有限 Heisenberg 表示"
     },
     {
       "id": "theta-addition-formula-and-kummer-map",
       "file": "56_theta_addition_formula_and_kummer_map.md",
-      "title": "第五十六章　两个 Theta 函数相乘后为何只需要二层截面，以及它怎样把相反点映到同一处"
+      "title": "第五十六章　Theta 加法公式与 Kummer 映射"
     },
     {
       "id": "theta-divisor-stabilizer-kummer-fibers-and-three-theta-embedding",
       "file": "57_theta_divisor_stabilizer_kummer_fibers_and_three_theta_embedding.md",
-      "title": "第五十七章　Theta 零除子若不可约，三层截面为什么已经足以把环面嵌进射影空间"
+      "title": "第五十七章　Theta 零点除子的稳定子、Kummer 纤维与三次幂嵌入"
     },
     {
       "id": "solutions",

@@ -2,7 +2,7 @@
 
 第六章从一张接触型超曲面读出了 Reeb 场。本章把位置挪到流形的真正边界：知道一侧的辛形式与原始一形式以后，能否把边界外再接上一截，甚至一直延伸出去？能否把两块带边界的精确辛流形拼成一块，而不在接缝附近重新找原始一形式？这两个问题由同一个指数领圈解决，但需要区分 Liouville 场沿哪一侧穿过边界。
 
-## 11.1 领圈上的原始一形式不只是同伦等价
+## 11.1 Liouville 领圈的原始一形式
 
 设 $W$ 是紧的 $2n$ 维光滑带边界流形，$n\ge1$，$\lambda$ 是一形式，$\omega=d\lambda$ 为辛形式，按 $\omega^n$ 定向。记 $Y$ 为
 $$
@@ -38,7 +38,7 @@ $$
 
 **例题 11.3（单位余切盘丛）。** 在 $T^*Q$ 上取典范一形式 $\lambda=p\,dq$，$Q$ 是闭黎曼流形。坐标里 $\iota_{\sum_j p_j\partial_{p_j}}d\lambda=\lambda$，所以 $Y$ 是径向余切伸缩场。单位盘丛 $\{|p|_q\le1\}$ 的边界是 $Y$ 的正边界，且外接端用 $(s,q,p/|p|_q)\mapsto(q,e^s p/|p|_q)$ 正好覆盖 $\{|p|_q\ge1\}$。因此其完备化是整个 $T^*Q$，并保留全局 $\lambda$。更一般的背景可参阅 [Cieliebak 与 Eliashberg 关于 Stein 和 Weinstein 的专著](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/37288)。
 
-## 11.3 边界形式还记得内部体积
+## 11.3 Stokes 定理与边界接触体积
 
 令接触体积 $\operatorname{Vol}_\alpha(M)=\int_M\alpha\wedge(d\alpha)^{n-1}$，其中以接触定向积分。由 Stokes 定理，
 $$

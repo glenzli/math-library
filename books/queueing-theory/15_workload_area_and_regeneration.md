@@ -1,8 +1,8 @@
-# 第十五章　忙期下方的面积，怎样给出长期平均工作量
+# 第十五章　工作量面积与再生周期的长期平均
 
 只知道服务台忙了多久，还不知道顾客到来时会面对几笔没做完的工作。短时间内积压很高和长时间内积压很低，可以有相同的忙期长度，却给出不同的平均等待。本章沿着工作量曲线，一面计算它什么时候回到零，一面把曲线下面的面积记下来；再用每次归零后重新开始的周期，求长期平均。
 
-## 15.1 起点固定时，先求到空之前的面积
+## 15.1 首次清空前的期望工作量面积
 
 沿用[第十四章](14_mg1_busy_period_branching.md)的 $M/G/1$ 模型，设 $b_2=\mathbb ES^2<\infty$、$\rho<1$，工作量 $W(t)$ 在忙时以速率一减少，在到达时跳增服务时长。初始给 $W(0)=w>0$，$\tau_w$ 是首次清空的时刻。上一章的根服务换成常数 $w$ 后，
 $\tau_w\overset d=w+\sum_{j=1}^{K_w}B_j$，$K_w\sim\operatorname{Pois}(\lambda w)$，所以
@@ -26,7 +26,7 @@ $$
 
 这个平方账本只用到下降与跳跃两部分。关于一般输入下用储存过程的鞅处理类似问题，参见 [Kella 与 Whitt](https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/useful-martingales-for-stochastic-storage-processes-with-levy-input/EE4138C58FB2F886B5A3390A9D94964C)。
 
-## 15.2 一个周期平均多少面积、多久
+## 15.2 再生周期中的面积与长度均值
 
 以一次清空为周期起点，下一个到来之前为空闲，平均等待时间 $1/\lambda$；随后有一个由 $S$ 发起的新忙期，平均时长 $b_1/(1-\rho)$。所以周期平均长度为
 $$

@@ -1,4 +1,4 @@
-# 第五十四章　周期矩阵为什么不仅给出一个复环面，还能给出一只具有正曲率的 Theta 线丛
+# 第五十四章　Riemann Theta 线丛、主极化与消失定理
 
 第九章用归一化全纯微分得到具有正定虚部的周期矩阵，第二十、二十一章把除子积分放进 Jacobi 环面。为了从这个环面进一步研究全纯线丛和除子，一个关键工具是 Riemann Theta 级数。它不是环面上的单值全纯函数，而是满足精确准周期关系的全纯截面。这些变换因子还直接给出线丛的一阶 Chern 类及其主极化。
 
@@ -89,7 +89,7 @@ $$
 
 因为 $Y^{-1}$ 正定，这个形式是正的，因此该全纯线丛具有正曲率。在此我们使用标准的 Hermitian 线丛 Chern–Weil 公式；这里只计算代表类的显式形式，不需要预先应用复环面嵌入定理。
 
-## 54.4 为什么这是主极化
+## 54.4 Theta 线丛的主极化
 
 用格坐标 $z=u+\Omega v$，其中实向量 $u,v$ 按整数格取模。将 $dz=du+\Omega dv$、$d\bar z=du+\bar\Omega dv$ 代入 (54.5)。由于 $Y^{-1}$ 对称，$du\wedge du$ 项为零；由于 $\Omega=X+iY$ 对称，矩阵 $\Omega^TY^{-1}\bar\Omega=XY^{-1}X+Y$ 也是实对称，故 $dv\wedge dv$ 项为零。混合项系数为 $(i/2)Y^{-1}(\bar\Omega-\Omega)=I$，所以
 
@@ -134,7 +134,7 @@ $$
 
 由辐角原理，每个格平移意义下的基本域恰有一个零点且为单根。结合 (54.9)，它就是 $\tfrac12(1+\tau)$ 模周期格的像。这个一维结论和 (54.8) 的线丛次数一一致。
 
-## 54.6 沿 Abel–Jacobi 曲线计算零点和它们的和
+## 54.6 Theta 截面沿 Abel–Jacobi 曲线的零点
 
 设 $X$ 是亏格 $g\ge1$ 的紧连通黎曼曲面，取[第九章](09_harmonic_representatives_and_period_matrices.md)的归一全纯微分 $\omega_1,\ldots,\omega_g$，让 $\Omega$ 等于它们的 $b$ 周期矩阵。于是 $A_\Omega$ 就是 Jacobian $J(X)$。固定 $p_0\in X$，记 $\mathcal A=\mathcal A_{p_0}$ 为[第二十章](20_abel_theorem_and_third_kind_periods.md)的 Abel–Jacobi 映射，并按加法把 $\mathcal A$ 用到除子上。记 $\Theta$ 为 $\theta$ 在 $J(X)$ 上的有效零除子，$\operatorname{Supp}(\Theta)$ 为其支撑。
 
@@ -177,7 +177,7 @@ $$
 $$
 从 $\eta$ 减去 $2\pi i\sum_j u_j\omega_j$ 使 $a$ 周期为零。所得 $b$ 周期向量除以 $2\pi i$，再对周期格取模，就是 $z-z_*$。命题 20.1 说明这正是 $\mathcal A(D_z-D_{z_*})$。取 $\kappa=z_*-\mathcal A(D_{z_*})$ 得到（54.10），也说明结果与参考参数无关。
 
-## 54.7 Theta 的零点对应次数 g−1 的有效除子
+## 54.7 Riemann 消失定理与次数 g−1 的有效除子
 
 把各点的 Abel–Jacobi 像相加，得到
 $$
@@ -208,7 +208,7 @@ $$
 
 若把基点改为 $q_0$ 并记 $a=\mathcal A_{p_0}(q_0)$，新的点映射为 $\mathcal A_{q_0}(p)=\mathcal A_{p_0}(p)-a$。新基点对应的参数 $z$ 给出原来参数 $z+a$ 的零除子 $D$，且 $\mathcal A_{q_0}(D)=\mathcal A_{p_0}(D)-ga$。由（54.10），$\kappa_{q_0}=\kappa_{p_0}+(g-1)a$，恰好补偿 $W_{g-1}$ 的平移。另一种常用记法写 $W_{g-1}-\mathcal K$，对应此处 $\mathcal K=-\kappa$。[Grava，《Riemann Surfaces》，§5.3，定理 5.17](https://people.sissa.it/~grava/Chapt1_5_2018.pdf#page=109)
 
-## 54.8 何时拉回截面在整条曲面上恒零
+## 54.8 拉回 Theta 截面恒零的判据
 
 **推论 54.3。** 给 $z\in J(X)$，取满足 $\mathcal A(D)=z-\kappa$ 的次数 $g$ 有效除子 $D$，这样的 $D$ 由 Jacobi 反演保证存在。则 $s_z\equiv0$ 当且仅当 $\ell(D)\ge2$。若 $\ell(D)=1$，则 $s_z$ 的零除子就是 $D$。
 
