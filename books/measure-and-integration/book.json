@@ -616,32 +616,32 @@
     {
       "id": "weak-poincare-truncated-hardy-heavy-tail",
       "file": "121_weak_poincare_truncated_hardy_heavy_tail.md",
-      "title": "第一百二十一章 弱 Poincaré 不等式与分位截断 Hardy 判据"
+      "title": "第一百二十一章　弱 Poincaré 不等式的分位数截断 Hardy 判据"
     },
     {
       "id": "weak-poincare-semigroup-variance-decay-sharpness",
       "file": "122_weak_poincare_semigroup_variance_decay_sharpness.md",
-      "title": "第一百二十二章 弱谱隙的方差衰减及重尾扩散的锐时间尺度"
+      "title": "第一百二十二章　弱 Poincaré 不等式与扩散半群的方差衰减"
     },
     {
       "id": "super-poincare-nash-ultracontractivity",
       "file": "123_super_poincare_nash_ultracontractivity.md",
-      "title": "第一百二十三章 超 Poincaré 不等式、Nash 准则与热半群的超收缩性"
+      "title": "第一百二十三章　超 Poincaré 不等式、Nash 不等式与半群的超有界性"
     },
     {
       "id": "entropy-super-poincare-gaussian-non-ultracontractivity",
       "file": "124_entropy_super_poincare_gaussian_non_ultracontractivity.md",
-      "title": "第一百二十四章 熵控制的指数型超 Poincaré 与 Gaussian 半群的反例"
+      "title": "第一百二十四章　对数 Sobolev 不等式蕴含的超 Poincaré 不等式及高斯反例"
     },
     {
       "id": "super-poincare-inverse-integral-ultracontractive-rates",
       "file": "125_super_poincare_inverse_integral_ultracontractive_rates.md",
-      "title": "第一百二十五章 超 Poincaré 准则的反函数积分与次指数热平滑"
+      "title": "第一百二十五章　超 Poincaré 不等式的积分判据与热半群范数估计"
     },
     {
       "id": "ultracontractive-heat-trace-spectrum-gaussian-hermite",
       "file": "126_ultracontractive_heat_trace_spectrum_gaussian_hermite.md",
-      "title": "第一百二十六章 超收缩的热迹界与离散谱：Gaussian Hermite 反例"
+      "title": "第一百二十六章　热半群的迹估计、谱计数与高斯 Hermite 谱"
     },
     {
       "id": "spectral-profile-faber-krahn-super-poincare-truncation",
