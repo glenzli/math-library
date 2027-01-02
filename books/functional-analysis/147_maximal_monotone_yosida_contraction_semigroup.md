@@ -111,6 +111,10 @@ S(t)x=\operatorname{sgn}(x)\max(|x|-t,0).
 $$
 直接核对除进入零点的时刻外，衰减段速度为 $-\operatorname{sgn}x$、停住时速度零，故为强解；唯一性保证与 Yosida 极限相同。这个例子包含从非平衡初值出发有限时间到达停滞态的非光滑演化。相反，自治全局 Lipschitz 单值向量场的解若在有限时刻到达平衡点，由反向时间方程的唯一性（向量场取负后仍 Lipschitz），此前的轨道也必恒为该平衡点。
 
+![绝对值次微分流与 Yosida 正则化轨道比较](assets/ch147-yosida-absolute-value-flow.svg)
+
+图147.1　取初值2，比较极限轨道与参数1、1/4的 Yosida 正则化轨道（指数段由显式公式采样绘制）。极限轨道在有限时间达到零点，正则化轨道则仅渐近衰减。
+
 ## 习题
 
 <div data-mb-exercise="ch147-ex01">

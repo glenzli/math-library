@@ -116,6 +116,10 @@ $$
 
 </div>
 
+![三角脉冲的轨道与能量变化](assets/ch149-chain-rule-pulses.svg)
+
+图149.1　习题149.3的一种反例构造。图示前四个区间，轨道及其能量；其余无限个脉冲位于灰色区域，未按比例逐一绘制。由峰值与谷值可分别读出各脉冲的轨道变差和能量变差。
+
 <div data-mb-exercise="ch149-ex04">
 
 对外力方程 $u'+p=h$ 的已有强解，假设 $u\in W^{1,2}(a,b;H)$、$p,h\in L^2(a,b;H)$ 且 $p(t)\in\partial\phi(u(t))$ 几乎处处，证明精确能量等式 $\phi(u(t))+\frac12\int_s^t(\|u'\|^2+\|p\|^2)=\phi(u(s))+\frac12\int_s^t\|h\|^2$。

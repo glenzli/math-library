@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-labelledby="title desc">
+<title id="title">三角脉冲轨道与非绝对连续能量</title>
+<desc id="desc">前四个脉冲的区间长度为 2^{-n}，峰值为 n^{-2}；灰色区间 [15/16,1] 中其余无限脉冲未绘。上图为轨道 u，下图为能量 −√u，各脉冲的轨道变差为 2/n²，能量变差为 2/n。</desc>
+<rect width="820" height="470" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="29" font-weight="600" font-size="19">三角脉冲：轨道绝对连续，能量不绝对连续</text>
+<rect x="718.625" y="75" width="43.375" height="114" fill="#e8ecee"/>
+<path d="M68.000 189.000 L68.000 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M415.000 189.000 L415.000 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M415.000 189.000 L415.000 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M588.500 189.000 L588.500 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M588.500 189.000 L588.500 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M675.250 189.000 L675.250 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M675.250 189.000 L675.250 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M718.625 189.000 L718.625 75.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M68.000 189.000 L762.000 189.000" stroke="#5d6b78" stroke-width="1.4"/>
+<path d="M68.000 189.000 L68.000 75.000" stroke="#5d6b78" stroke-width="1.4"/>
+<path d="M68.000 186.000 L68.000 193.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M415.000 186.000 L415.000 193.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M588.500 186.000 L588.500 193.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M675.250 186.000 L675.250 193.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M718.625 186.000 L718.625 193.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M762.000 186.000 L762.000 193.000" stroke="#5d6b78" stroke-width="1"/>
+<text x="45" y="194" font-size="12">0</text>
+<text x="45" y="80" font-size="12">1</text>
+<rect x="718.625" y="252" width="43.375" height="114" fill="#e8ecee"/>
+<path d="M68.000 366.000 L68.000 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M415.000 366.000 L415.000 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M415.000 366.000 L415.000 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M588.500 366.000 L588.500 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M588.500 366.000 L588.500 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M675.250 366.000 L675.250 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M675.250 366.000 L675.250 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M718.625 366.000 L718.625 252.000" stroke="#dfe7eb" stroke-width="1"/>
+<path d="M68.000 252.000 L762.000 252.000" stroke="#5d6b78" stroke-width="1.4"/>
+<path d="M68.000 366.000 L68.000 252.000" stroke="#5d6b78" stroke-width="1.4"/>
+<path d="M68.000 249.000 L68.000 256.000" stroke="#5d6b78" stroke-width="1"/>
+<text x="68" y="270" font-size="12" text-anchor="middle">0</text>
+<path d="M415.000 249.000 L415.000 256.000" stroke="#5d6b78" stroke-width="1"/>
+<text x="415" y="270" font-size="12" text-anchor="middle">1/2</text>
+<path d="M588.500 249.000 L588.500 256.000" stroke="#5d6b78" stroke-width="1"/>
+<text x="588.5" y="270" font-size="12" text-anchor="middle">3/4</text>
+<path d="M675.250 249.000 L675.250 256.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M718.625 249.000 L718.625 256.000" stroke="#5d6b78" stroke-width="1"/>
+<path d="M762.000 249.000 L762.000 256.000" stroke="#5d6b78" stroke-width="1"/>
+<text x="762" y="270" font-size="12" text-anchor="middle">1</text>
+<text x="45" y="257" font-size="12">0</text>
+<text x="40" y="370" font-size="12">−1</text>
+<text x="21" y="70" font-size="15" font-weight="600" fill="#20667c">u(t)</text>
+<text x="18" y="242" font-size="14" font-weight="600" fill="#b85c1e">φ(u(t))</text>
+<path d="M68.000 189.000 L241.500 75.000 L415.000 189.000" fill="none" stroke="#20667c" stroke-width="2.7"/>
+<circle cx="241.5" cy="75" r="4.3" fill="#20667c" stroke="#fff" stroke-width="1.1"/>
+<path d="M68.000 252.000 Q68.000 309.000 241.500 366.000 Q415.000 309.000 415.000 252.000" fill="none" stroke="#b85c1e" stroke-width="2.8"/>
+<circle cx="241.5" cy="366" r="4.3" fill="#b85c1e" stroke="#fff" stroke-width="1.1"/>
+<text x="241.5" y="57" font-size="13" text-anchor="middle" fill="#52616b">1</text>
+<path d="M415.000 189.000 L501.750 160.500 L588.500 189.000" fill="none" stroke="#20667c" stroke-width="2.7"/>
+<circle cx="501.75" cy="160.5" r="4.3" fill="#20667c" stroke="#fff" stroke-width="1.1"/>
+<path d="M415.000 252.000 Q415.000 280.500 501.750 309.000 Q588.500 280.500 588.500 252.000" fill="none" stroke="#b85c1e" stroke-width="2.8"/>
+<circle cx="501.75" cy="309" r="4.3" fill="#b85c1e" stroke="#fff" stroke-width="1.1"/>
+<text x="501.75" y="57" font-size="13" text-anchor="middle" fill="#52616b">2</text>
+<path d="M588.500 189.000 L631.875 176.333 L675.250 189.000" fill="none" stroke="#20667c" stroke-width="2.7"/>
+<circle cx="631.875" cy="176.333" r="4.3" fill="#20667c" stroke="#fff" stroke-width="1.1"/>
+<path d="M588.500 252.000 Q588.500 271.000 631.875 290.000 Q675.250 271.000 675.250 252.000" fill="none" stroke="#b85c1e" stroke-width="2.8"/>
+<circle cx="631.875" cy="290" r="4.3" fill="#b85c1e" stroke="#fff" stroke-width="1.1"/>
+<text x="631.875" y="57" font-size="13" text-anchor="middle" fill="#52616b">3</text>
+<path d="M675.250 189.000 L696.938 181.875 L718.625 189.000" fill="none" stroke="#20667c" stroke-width="2.7"/>
+<circle cx="696.938" cy="181.875" r="4.3" fill="#20667c" stroke="#fff" stroke-width="1.1"/>
+<path d="M675.250 252.000 Q675.250 266.250 696.938 280.500 Q718.625 266.250 718.625 252.000" fill="none" stroke="#b85c1e" stroke-width="2.8"/>
+<circle cx="696.938" cy="280.5" r="4.3" fill="#b85c1e" stroke="#fff" stroke-width="1.1"/>
+<text x="696.938" y="57" font-size="13" text-anchor="middle" fill="#52616b">4</text>
+<text x="44" y="392" fill="#20667c" font-size="15">上：峰值 aₙ=1/n²，单段轨道变差为 2/n²。</text>
+<text x="44" y="416" fill="#b85c1e" font-size="15">下：谷值 −1/n，单段能量变差为 2/n。</text>
+<rect x="44" y="436" width="14" height="14" fill="#e8ecee" stroke="#b3bcc3"/>
+<text x="66" y="448" font-size="13">灰色尾区 [15/16,1]：其余无限多个脉冲省略，图只显示前四个。</text>
+</g></svg>
