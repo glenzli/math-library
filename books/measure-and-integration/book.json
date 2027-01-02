@@ -346,7 +346,7 @@
     {
       "id": "bathtub-selection-and-vector-measure-support-functions",
       "file": "67_bathtub_selection_and_vector_measure_support_functions.md",
-      "title": "第六十七章　阈值最优选取与向量测度的支撑函数"
+      "title": "第六十七章　浴缸原理与向量测度的支撑函数"
     },
     {
       "id": "integrated-upper-tails-stop-loss-and-convex-order",
@@ -356,22 +356,22 @@
     {
       "id": "finite-convex-order-and-martingale-coupling",
       "file": "69_finite_convex_order_and_martingale_coupling.md",
-      "title": "第六十九章　有限凸序与鞅耦合的分离证明"
+      "title": "第六十九章　有限分布的凸序与鞅耦合定理"
     },
     {
       "id": "bounded-strassen-martingale-coupling-by-discretization",
       "file": "70_bounded_strassen_martingale_coupling_by_discretization.md",
-      "title": "第七十章　有界实分布的 Strassen 鞅耦合：从有限网格到弱极限"
+      "title": "第七十章　有界实分布的 Strassen 鞅耦合定理"
     },
     {
       "id": "finite-source-integrable-target-martingale-allocation",
       "file": "71_finite_source_integrable_target_martingale_allocation.md",
-      "title": "第七十一章　有限源与可积目标的鞅分配"
+      "title": "第七十一章　有限支撑源分布与可积目标分布的鞅耦合"
     },
     {
       "id": "integrable-strassen-martingale-coupling-and-moment-tails",
       "file": "72_integrable_strassen_martingale_coupling_and_moment_tails.md",
-      "title": "第七十二章　可积实分布的 Strassen 定理与一阶矩尾控制"
+      "title": "第七十二章　可积实分布的 Strassen 鞅耦合定理"
     },
     {
       "id": "finite-stochastic-order-and-monotone-coupling-via-flow",
