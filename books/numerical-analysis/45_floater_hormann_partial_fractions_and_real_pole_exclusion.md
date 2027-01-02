@@ -4,7 +4,7 @@
 
 ## 45.1 相邻小块各自插值
 
-设 $x_0<\cdots<x_n$，给定数据 $y_j$，取整数 $0\le d\le n$。令 $p_i$ 为在 $x_i,\ldots,x_{i+d}$ 上插值的次数至多 $d$ 的多项式，并定义
+设 $n$ 为非负整数，实节点 $x_0<\cdots<x_n$，给定实数据 $y_j$，取整数 $0\le d\le n$。令 $p_i$ 为在 $x_i,\ldots,x_{i+d}$ 上插值的次数至多 $d$ 的多项式，并定义
 
 $$
 \lambda_i(x)=\frac{(-1)^i}{\prod_{j=i}^{i+d}(x-x_j)},\quad
@@ -33,7 +33,7 @@ $$
 
 对每一个固定 $j$，参与 $w_j$ 的项全有符号 $(-1)^{d-j}$，故 $w_j\ne0$。在 $x=x_j$ 附近，将分子分母同时乘 $(x-x_j)$，得到连续的延拓 $R_d(x_j)=y_j$；此处的两个形式极点不是实际极点。实际计算若恰在节点求值，应直接返回对应的数据值，而不使用含零分母的表达式。
 
-若数据来自 $f$，由 [Newton 插值余项](27_hermite_genocchi_divided_differences_and_confluence.md)，把每块的误差乘上 $\lambda_i$ 后，节点差积恰好抵消：
+若 $f$ 定义于所有节点及待估计的非节点 $x$，且 $y_j=f(x_j)$，由 [Newton 插值余项](27_hermite_genocchi_divided_differences_and_confluence.md)，把每块的误差乘上 $\lambda_i$ 后，节点差积恰好抵消：
 
 $$
 f(x)-R_d(x)
@@ -70,7 +70,7 @@ $$
 
 <div data-mb-exercise="ch45-ex05">
 
-**5. 等距节点的权可以预先化简。** 令 $x_j=a+jh$，将每个 $w_j$ 乘以公共因子 $d!h^d$ 后写成二项式系数和。证明当 $d\le j\le n-d$ 时，缩放权的绝对值等于 $2^d$，其他节点也不会超过这个数。
+**5. 等距节点的权可以预先化简。** 令 $x_j=a+jh$（$h>0$），将每个 $w_j$ 乘以公共因子 $d!h^d$ 后写成二项式系数和。证明当 $d\le j\le n-d$ 时，缩放权的绝对值等于 $2^d$，其他节点也不会超过这个数。
 
 </div>
 
