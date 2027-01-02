@@ -143,19 +143,19 @@ $$
 
 <div data-mb-solution="field-quadratic-inverse-answer" data-mb-for="field-quadratic-inverse">
 
-**解答 7.1.** 与共轭元素相乘得 $(3+2\sqrt2)(3-2\sqrt2)=9-8=1$。一般元素与其共轭的乘积为 $a^2-2b^2$。它为零时，若 $b\ne0$ 会推出 $\sqrt2$ 为有理数；若 $b=0$ 则 $a=0$。故可用共轭元素除以该非零有理数求逆。
+**解答 7.1.** $(3+2\sqrt2)(3-2\sqrt2)=9-8=1$，故所求逆为 $3-2\sqrt2$。一般地，$(a+b\sqrt2)(a-b\sqrt2)=a^2-2b^2$。若该有理数为零，则当 $b\ne0$ 时 $a/b$ 的平方为2，与 $\sqrt2\notin\mathbb Q$ 矛盾；当 $b=0$ 时则 $a=0$。所以对于非零元素，分母非零，逆元为 $(a-b\sqrt2)/(a^2-2b^2)\in\mathbb Q(\sqrt2)$。
 
 </div>
 
 <div data-mb-solution="field-present-four-answer" data-mb-for="field-present-four">
 
-**解答 7.2.** $t^2+t+1$ 在 $\mathbb F_2$ 中无根，故为不可约多项式。令 $a$ 为相应商域中的 $[t]$。四个元素为 $0,1,a,a+1$，且 $a^2=a+1$，$(a+1)^2=a$。因此 Frobenius 固定 $0,1$，交换 $a,a+1$。
+**解答 7.2.** 在 $\mathbb F_2$ 上，$t^2+t+1$ 在0和1处的值均为1，故作为二次多项式不可约。于是 $\mathbb F_4=\mathbb F_2[t]/(t^2+t+1)$ 为域，记 $a=[t]$，由唯一低次代表元知恰有 $0,1,a,a+1$ 四个元素。关系 $a^2+a+1=0$ 给出 $a^2=a+1$，且 $(a+1)^2=a^2+1=a$。故 Frobenius $x\mapsto x^2$ 固定 $0,1$，交换 $a,a+1$，阶为2。
 
 </div>
 
 <div data-mb-solution="field-extension-degree-answer" data-mb-for="field-extension-degree">
 
-**解答 7.3.** $t^3-2$ 由第 6 章的 Eisenstein 判据不可约，故扩张次数为 $3$，一组基为 $1,\alpha,\alpha^2$。由 $\alpha^3=2$，逆元为 $\alpha^2/2$。
+**解答 7.3.** 令 $\alpha=\sqrt[3]2$。$t^3-2$ 由第6章的 Eisenstein 判据（素数2）不可约，故 $[\mathbb Q(\alpha):\mathbb Q]=3$，一组基按次序取 $1,\alpha,\alpha^2$。由 $\alpha^3=2$ 得 $\alpha^{-1}=\alpha^2/2$，所以逆元相对于此基的坐标为 $(0,0,1/2)$。
 
 </div>
 
@@ -163,7 +163,7 @@ $$
 
 <div data-mb-solution="galois-finite-field-answer" data-mb-for="galois-finite-field">
 
-**解答 8.1.** $\mathbb F_{p^r}$ 是 $t^{p^r}-t$ 的可分分裂域，相应的 Galois 群有 $r$ 个元素。Frobenius 阶也为 $r$，故生成该群。对每个 $d\mid r$，唯一的指数 $d$ 子群由 Frobenius 的 $d$ 次幂生成，固定域对 $\mathbb F_p$ 的次数为 $d$，恰含 $p^d$ 个元素。
+**解答 8.1.** 设 $p$ 为素数、$r\ge1$。$\mathbb F_{p^r}$ 是 $t^{p^r}-t$ 在 $\mathbb F_p$ 上的可分分裂域，故 Galois 群阶为 $r$。Frobenius $\mathrm{Fr}(x)=x^p$ 固定 $\mathbb F_p$ 且阶为 $r$，故 $\operatorname{Gal}(\mathbb F_{p^r}/\mathbb F_p)=\langle\mathrm{Fr}\rangle\cong C_r$。对每个正因子 $d\mid r$，唯一指数为 $d$ 的子群为 $\langle\mathrm{Fr}^{\,d}\rangle$，对应固定域次数为 $d$，因而含 $p^d$ 个元素，且恰为 $\{x\in\mathbb F_{p^r}:x^{p^d}=x\}$。Galois 对应保证由此得到全部子域（任意子域均含素子域），且每个 $d$ 只对应一个子域。子域之间的包含关系对应这些正因子的整除关系。
 
 </div>
 
@@ -175,7 +175,7 @@ $$
 
 <div data-mb-solution="galois-nonnormal-cubic-answer" data-mb-for="galois-nonnormal-cubic">
 
-**解答 8.3.** 该域为实数域的子域，而另外两个根为非实数。任意自同构都将 $\alpha$ 映至同一个域中的根，仅有 $\alpha$ 满足此条件；由该生成元确定自同构，故只有恒等自同构。
+**解答 8.3.** 令 $\alpha=\sqrt[3]2$ 为实根。多项式 $t^3-2$ 另两个根为 $\alpha\omega$、$\alpha\omega^2$，其中 $\omega$ 为非实三次单位根。由于 $\mathbb Q(\alpha)\subseteq\mathbb R$，另两个根不在该域，故它不是分裂域。任何固定 $\mathbb Q$ 的域自同构均将 $\alpha$ 映至同一域中其最小多项式的根，而唯一这样的根为 $\alpha$，所以自同构固定整个生成域，必为恒等映射。故自同构群为平凡群。
 
 </div>
 
@@ -189,7 +189,7 @@ $$
 
 <div data-mb-solution="module-free-cyclic-answer" data-mb-for="module-free-cyclic">
 
-**解答 9.1.** 第二条关系给出 $e_2=-e_1$，故该群由 $e_1$ 生成且阶整除二。将 $e_1,e_2$ 都送到 $[1]\in\mathbb Z/2$ 给出满同态，故该群同构于 $\mathbb Z/2$。
+**解答 9.1.** 所求群为 $\mathbb Z^2/\langle 2e_1,e_1+e_2\rangle$。在此商中第二条关系给出 $e_2=-e_1$（等式指二者的剩余类），故该群由 $e_1$ 生成且其阶整除2。将 $e_1,e_2$ 均映至 $[1]\in\mathbb Z/2$，两关系均映至零，因此诱导满同态至 $\mathbb Z/2$。源群至多有2个元素，且满射到2元群，故该同态是同构，所求群为 $\mathbb Z/2$。
 
 </div>
 
@@ -201,7 +201,7 @@ $$
 
 <div data-mb-solution="module-split-example-answer" data-mb-for="module-split-example">
 
-**解答 9.3.** 第一因子的包含映射的像恰为第二因子的投影的核，包含映射单射、投影满射。第二投影与第二因子包含映射的复合为 $1_N$，故给出截面。
+**解答 9.3.** 定义 $i:K\to K\oplus N,\ k\mapsto(k,0)$ 与 $p:K\oplus N\to N,\ (k,n)\mapsto n$。第一映射单射，第二映射满射，且 $\ker p=\{(k,0):k\in K\}=\operatorname{im}i$，所以是短正合列。定义同态 $s:N\to K\oplus N,\ n\mapsto(0,n)$，则 $ps=1_N$，故由分裂判据此列分裂。
 
 </div>
 
@@ -229,7 +229,7 @@ $$
 
 <div data-mb-solution="tensor-quotient-ideal-answer" data-mb-for="tensor-quotient-ideal">
 
-**解答 11.1.** 将 $[r]\otimes n$ 映至 $[rn]$，更换 $r$ 的代表元仅改变一个 $IN$ 中的元素，且所得配对为平衡映射。反向将 $n$ 映至 $[1]\otimes n$，它在 $in$ 上为零，因为 $[1]\otimes in=[i]\otimes n=0$。故反向映射经商模 $N/IN$ 分解。在纯张量及任意剩余类上验证两复合均为恒等映射。
+**解答 11.1.** 令 $IN$ 为由 $in$（$i\in I,n\in N$）生成的子模。映射 $([r],n)\mapsto[rn]\in N/IN$ 良定义且双线性：改变 $r$ 的代表元仅使 $rn$ 改变一个 $IN$ 中的元素。故由张量泛性质诱导线性同态 $\Phi:(R/I)\otimes_R N\to N/IN$。反向由 $n\mapsto[1]\otimes n$ 得线性映射，它在每个生成元 $in$ 上为零，因为 $[1]\otimes in=[i]\otimes n=0$，因此在 $IN$ 上为零，诱导 $\Psi:N/IN\to(R/I)\otimes_R N$。有 $\Phi\Psi([n])=[n]$，且 $\Psi\Phi([r]\otimes n)=[1]\otimes rn=[r]\otimes n$。剩余类及纯张量分别生成两端，故两映射互逆，所求同构成立。
 
 </div>
 
@@ -249,7 +249,7 @@ $$
 
 <div data-mb-solution="projectives-split-surjection-answer" data-mb-for="projectives-split-surjection">
 
-**解答 12.1.** 将 $1_P$ 沿 $p$ 提升为截面 $s$。每个 $b$ 分解为 $(b-s(p(b)))+s(p(b))$，第一项属于核，且分解唯一，因为对分解应用 $p$ 可唯一确定第二项。
+**解答 12.1.** 由投射性，将 $1_P$ 沿 $p$ 提升得同态截面 $s:P\to B$，满足 $ps=1_P$。任取 $b\in B$，有 $b=(b-s(p(b)))+s(p(b))$，第一项属于 $\ker p$。若 $u+s(v)=0$（$u\in\ker p,v\in P$），施行 $p$ 得 $v=0$，所以 $u=0$。因此线性映射 $\ker p\oplus P\to B,\ (u,v)\mapsto u+s(v)$ 双射，其逆为 $b\mapsto(b-s(p(b)),p(b))$，故为所求同构。
 
 </div>
 
@@ -261,7 +261,7 @@ $$
 
 <div data-mb-solution="flat-direct-sum-answer" data-mb-for="flat-direct-sum">
 
-**解答 12.3.** 张量与直和相容，给定右模单射，与平坦模直和的张量映射等于对应坐标单射的直和。有限支撑向量的像为零时每个坐标都必须为零，故该直和映射单射。
+**解答 12.3.** 设 $(F_i)_{i\in S}$ 为一族平坦左 $R$-模，$f:A\to B$ 为右模单同态。由一般环上张量与左模直和的自然相容性，$f\otimes1_{\bigoplus_i F_i}$ 在两端的自然同构下对应 $\bigoplus_i(f\otimes1_{F_i}):\bigoplus_i(A\otimes_R F_i)\to\bigoplus_i(B\otimes_R F_i)$。每个分量映射由平坦性为单射，故若有限支撑向量的像为零，则各分量向量均为零。因此所得直和映射为单射，证明 $\bigoplus_iF_i$ 平坦；空直和为零模也成立。
 
 </div>
 
