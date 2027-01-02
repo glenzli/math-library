@@ -556,32 +556,32 @@
     {
       "id": "julia-equilibrium-log-energy-and-capacity",
       "file": "109_julia_equilibrium_log_energy_and_capacity.md",
-      "title": "第一百零九章　Julia 集的对数能量、平衡测度与容量"
+      "title": "第一百零九章　Julia 集的对数能量变分、平衡测度与容量"
     },
     {
       "id": "general-polynomial-julia-green-measure-and-capacity",
       "file": "110_general_polynomial_julia_green_measure_and_capacity.md",
-      "title": "第一百一十章　一般多项式的 Green 测度与对数容量"
+      "title": "第一百一十章　一般多项式的 Green 边界测度、平衡测度及容量"
     },
     {
       "id": "general-polynomial-balanced-measure-and-escaping-preimage-limits",
       "file": "111_general_polynomial_balanced_measure_and_escaping_preimage_limits.md",
-      "title": "第一百一十一章　一般多项式的平衡测度回拉与逃逸前像等分布"
+      "title": "第一百一十一章　多项式的计重回拉、平衡测度与逃逸前像等分布"
     },
     {
       "id": "polynomial-local-degrees-uniform-disk-image-bounds",
       "file": "112_polynomial_local_degrees_uniform_disk_image_bounds.md",
-      "title": "第一百一十二章　多项式的局部次数与一致圆盘像下界"
+      "title": "第一百一十二章　多项式的局部次数与一致圆盘像半径估计"
     },
     {
       "id": "brolin-preimage-equidistribution-nonexceptional-targets",
       "file": "113_brolin_preimage_equidistribution_nonexceptional_targets.md",
-      "title": "第一百一十三章　多项式非例外目标的 Brolin 前像等分布定理"
+      "title": "第一百一十三章　Brolin 定理：多项式非例外目标的计重前像等分布"
     },
     {
       "id": "polynomial-transfer-operator-balanced-measure-uniqueness",
       "file": "114_polynomial_transfer_operator_balanced_measure_uniqueness.md",
-      "title": "第一百一十四章　多项式的转移算子与平衡概率的唯一性"
+      "title": "第一百一十四章　多项式的转移算子与平衡概率的分类"
     },
     {
       "id": "polynomial-green-measure-mixing-and-exactness",
