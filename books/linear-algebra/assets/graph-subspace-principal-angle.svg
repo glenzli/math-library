@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title description">
+<title id="title">图子空间的主角度与正交投影差</title>
+<desc id="description">正文定理125.1中一个正奇异值对应的二维平面，示意取 σ=3/4。目标直线为 e 轴，图直线方向单位向量 g=(4/5,3/5)。由 e 到图直线的垂足为 (16/25,12/25)，残差垂直图直线且范数3/5。投影差 P_G−P_M 的矩阵为 1/25乘以[−9,12;12,9]，特征值±3/5，故算子范数等于 sinθ=3/5，tanθ=σ=3/4。</desc>
+<rect width="920" height="440" rx="12" fill="#fff"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172b3a" font-size="16">
+<text x="24" y="33" font-weight="600" font-size="20">图子空间：一个奇异值对应的二维主角度</text>
+<text x="24" y="59" font-size="14">示意取 σ=3/4；图直线 G 由 e+σf 张成，目标直线 M 由 e 张成。</text>
+<rect x="20" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="39" y="105" font-size="18" text-anchor="start">单位向量、主角度与正交投影</text>
+<line x1="50.75" y1="324" x2="389.0" y2="324" stroke="#536775" stroke-width="2"/>
+<line x1="102" y1="344.5" x2="102" y2="119.0" stroke="#91a5af" stroke-width="1.5"/>
+<text x="414" y="328" font-size="14" text-anchor="start">e</text>
+<text x="111" y="124.0" font-size="14" text-anchor="start">f</text>
+<text x="110" y="342" font-size="13" text-anchor="start">0</text>
+<line x1="61.0" y1="354.75" x2="378.75" y2="116.4375" stroke="#1b6e91" stroke-width="3.1"/>
+<text x="398" y="120" font-size="15" text-anchor="middle" fill="#1b6e91">G</text>
+<text x="366" y="316" font-size="15" text-anchor="middle" fill="#536775">M</text>
+<line x1="102" y1="324" x2="307.0" y2="324.0" stroke="#268268" stroke-width="3"/>
+<line x1="307.0" y1="324.0" x2="233.2" y2="225.6" stroke="#b85c26" stroke-width="2.8" stroke-dasharray="5 3"/>
+<circle cx="307.0" cy="324.0" r="5.5" fill="#268268" stroke="none" stroke-width="0"/>
+<circle cx="266.0" cy="201.0" r="5" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<circle cx="233.2" cy="225.6" r="5" fill="#b85c26" stroke="none" stroke-width="0"/>
+<text x="317.0" y="344.0" font-size="14" text-anchor="start" fill="#268268">e=(1,0)</text>
+<text x="274.0" y="191.0" font-size="14" text-anchor="start" fill="#1b6e91">g=(4/5,3/5)</text>
+<text x="223.2" y="230.6" font-size="15" text-anchor="end" fill="#a64b21">q</text>
+<text x="290.35" y="290.0" font-size="14" text-anchor="start" fill="#a64b21">‖e−q‖=3/5</text>
+<path d="M 244.68 216.99 L 253.29 228.47 L 241.81 237.08" fill="none" stroke="#b85c26" stroke-width="1.7"/>
+<path d="M 157 324 A 55 55 0 0 0 146.0 291.0" fill="none" stroke="#268268" stroke-width="2"/>
+<text x="167" y="305" font-size="16" text-anchor="start" fill="#268268">θ</text>
+<text x="39" y="378" font-size="14" text-anchor="start">垂线把 e 投影到 G：q=(16/25,12/25)。</text>
+<text x="39" y="400" font-size="14" text-anchor="start" fill="#268268">tan θ=3/4，sin θ=3/5。</text>
+<rect x="472" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="491" y="105" font-size="18" text-anchor="start">投影差的谱与主角度</text>
+<text x="491" y="141" font-size="18" text-anchor="start">P_M = eeᵀ，P_G = ggᵀ</text>
+<text x="491" y="172" font-size="15" text-anchor="start">在正交基 (e,f) 中：</text>
+<text x="491" y="221" font-size="18" text-anchor="start">P_G−P_M = 1/25</text>
+<path d="M 718 190 H 707 V 250 H 718 M 847 190 H 857 V 250 H 847" fill="none" stroke="#172b3a" stroke-width="2"/>
+<text x="746" y="211" font-size="18" text-anchor="middle">−9</text>
+<text x="821" y="211" font-size="18" text-anchor="middle">12</text>
+<text x="746" y="241" font-size="18" text-anchor="middle">12</text>
+<text x="821" y="241" font-size="18" text-anchor="middle">9</text>
+<line x1="492" y1="270" x2="880" y2="270" stroke="#cad5da" stroke-width="1"/>
+<text x="491" y="302" font-size="16" text-anchor="start">两个特征值：−3/5，3/5</text>
+<text x="491" y="337" font-size="20" text-anchor="start" fill="#1b6e91">‖P_G−P_M‖₂ = 3/5</text>
+<text x="491" y="367" font-size="18" text-anchor="start" fill="#1b6e91">= σ/√(1+σ²) = sin θ</text>
+<text x="491" y="398" font-size="13" text-anchor="start">各奇异值平面的最大值给出整体投影差范数。</text>
+</g>
+</svg>
