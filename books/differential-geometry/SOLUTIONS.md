@@ -1766,7 +1766,7 @@ $$
 \nabla_{e_\theta}X=\cos\theta\,e_\phi,\qquad
 \nabla_{e_\phi}X=-\cos\theta\,e_\theta.
 $$
-故 $|\nabla X|^2=2\cos^2\theta$，而 $\operatorname{Ric}(X,X)=r^{-2}|X|^2=\sin^2\theta$。用 $r^2\sin\theta\,d\theta\,d\phi$ 积分，第一项给 $4\pi r^2\int_0^\pi\cos^2\theta\sin\theta\,d\theta=8\pi r^2/3$，第二项给 $2\pi r^2\int_0^\pi\sin^3\theta\,d\theta=8\pi r^2/3$。例如赤道上两点态值分别为零和一，不相等。
+两式在极点以外的正交标架中成立；两个范数平方作为光滑标量可延拓至极点，且极点不影响积分。故 $|\nabla X|^2=2\cos^2\theta$，而 $\operatorname{Ric}(X,X)=r^{-2}|X|^2=\sin^2\theta$。用 $r^2\sin\theta\,d\theta\,d\phi$ 积分，第一项给 $4\pi r^2\int_0^\pi\cos^2\theta\sin\theta\,d\theta=8\pi r^2/3$，第二项给 $2\pi r^2\int_0^\pi\sin^3\theta\,d\theta=8\pi r^2/3$。例如赤道上两点态值分别为零和一，不相等。
 
 </div>
 
@@ -1810,7 +1810,7 @@ $$
 
 <div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
 
-**解 32.3。** 单位法向可取定向切平面中将速度正向旋转四分之一周所得的向量；它沿测地线平行，且在周期末与速度一同返回原向量。故 (32.3) 两条不变线的乘子分别为 $e^{-\kappa L}$ 和 $e^{\kappa L}$；流方向的向量 $(v,0)$ 在 $d\phi_L$ 下不变，乘子为一。
+**解 32.3。** 单位法向可取定向切平面中将速度正向旋转四分之一周所得的向量；Levi-Civita 联络保持度量及定向面积形式，故与正向四分之一周旋转算子交换，从而该法向沿测地线平行。周期测地线的速度也按周期返回（而不只是位置返回），因此在周期末该法向返回原向量。故 (32.3) 两条不变线的乘子分别为 $e^{-\kappa L}$ 和 $e^{\kappa L}$；流方向的向量 $(v,0)$ 在 $d\phi_L$ 下不变，乘子为一。
 
 </div>
 
@@ -1847,7 +1847,7 @@ $\langle u,-\kappa u'\rangle-\langle-\kappa u,u'\rangle=0$；稳定、不稳定�
 $$
 T\ge \frac1{2a}\log\left(1+\frac{2a}{\varepsilon}\right).
 $$
-这个时间只取决于曲率负下界参数 $a$ 和目标斜率误差；实际路径的曲率更负时，所需时长可能更小。
+这个时间只取决于负曲率的绝对值下界参数 $a$（$-K\ge a^2$） 和目标斜率误差；实际路径的曲率更负时，所需时长可能更小。
 
 </div>
 
@@ -1873,7 +1873,7 @@ $$
 $$
 j_-(L)=\exp\left(\int_0^L s_-(\phi_t(x,v))\,dt\right),
 $$
-在闭定向曲面上，平行法向也随周期速度回到原向量，故这就是稳定乘子。由于 $-b\le s_-\le-a$，乘子位于所述闭区间。两个初始特征方向的 Wronskian 配对非零且被 $d\phi_L$ 保持，故两个乘子之积为一，不稳定乘子为其倒数。
+在闭定向曲面上，平行法向也随周期速度回到原向量，故这就是稳定乘子。由于 $-b\le s_-\le-a$，乘子位于所述闭区间。两条特征线的生成向量可取 $(u,s_-u)$ 和 $(u,s_+u)$（$u$ 为单位法向），其 Wronskian 配对为 $s_+-s_-\ge2a>0$且被 $d\phi_L$ 保持，故两个乘子之积为一，不稳定乘子为其倒数。
 
 </div>
 
@@ -1892,7 +1892,7 @@ $$
 
 <div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
 
-**解 34.2。** 圆周方向上 $D\nu$ 的特征值为 $1/R$，母线方向的法向不变，所以两条主曲率是 $-1/R,0$。由 (34.1) 变为 $-1/(R+t),0$，面积因子 $(1+t/R)\cdot1$，直接比相同轴高与相同角宽截出的圆柱面积也可核查。
+**解 34.2。** 在圆柱侧面上，取偏移参数 $|t|<R$ 且仅在远离端部的局部侧面讨论。圆周方向上 $D\nu$ 的特征值为 $1/R$，母线方向的法向不变，所以两条主曲率是 $-1/R,0$。由 (34.1) 变为 $-1/(R+t),0$，面积因子 $(1+t/R)\cdot1$，直接比相同轴高与相同角宽截出的圆柱面积也可核查。
 
 </div>
 
@@ -1918,13 +1918,13 @@ $$
 
 <div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
 
-**解 35.1。** 第一法基指向圆心，第二根可取垂直圆平面，于是 $\kappa_1=1/R,\kappa_2=0$，从而 $J=1-z_1/R$ 正。圆长 $\ell=2\pi R$，所以管体积为 $2\pi^2 R\varepsilon^2$，侧面积为 $4\pi^2 R\varepsilon$。半径 $\varepsilon<R$ 时横截圆不碰到旋转轴，绕轴坐标的角与横截点可唯一恢复。
+**解 35.1。** 第一法基指向圆心，第二根可取垂直圆平面，于是 $\kappa_1=1/R,\kappa_2=0$，从而 $J=1-z_1/R$ 正。圆长 $\ell=2\pi R$，所以管体积为 $2\pi^2 R\varepsilon^2$，侧面积为 $4\pi^2 R\varepsilon$。半径 $\varepsilon<R$ 时，利用参数式 $((R-z_1)\cos\theta,(R-z_1)\sin\theta,z_2)$，由于 $R-z_1>0$，由绕轴角（模 $2\pi$）、离轴距离及第三坐标可唯一恢复 $\theta,z_1,z_2$，故整个法向圆盘映射单射。
 
 </div>
 
 <div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
 
-**解 35.2。** 换基可写成 $N'=NQ(s)$，其中 $Q(s)$ 是二维旋转矩阵。微分时多出的 $N Q'(s)z$ 位于法空间，计算体积行列式时被全部法列吸收；原有切向系数只把 $\kappa$ 的坐标和 $z$ 同时旋转，保持两者内积。因此同一个点的因子仍为 $1-\kappa\cdot z$。
+**解 35.2。** 换基可写成 $N'=NQ(s)$，其中 $Q(s)$ 是二维旋转矩阵。微分时多出的 $N Q'(s)z$ 位于法空间，计算体积行列式时被全部法列吸收；具体地，旧基矩阵为 $N$，新基为 $\widetilde N=NQ$，同一法向向量的坐标满足 $z_{\mathrm{old}}=Qz_{\mathrm{new}}$，曲率向量的坐标亦满足 $\kappa_{\mathrm{new}}=Q^T\kappa_{\mathrm{old}}$，故内积保持。因而同一个点的因子仍为 $1-\kappa\cdot z$。
 
 </div>
 
@@ -1942,7 +1942,7 @@ $$
 
 <div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
 
-**解 35.5。** 固定 $\varepsilon$ 后，法空间的极坐标切列长因子给 $\varepsilon^{k-1}dA_{\eta}$。$\partial_s E$ 的法向部分是法基的无穷小正交转动作用在 $\varepsilon\eta$ 上，因此垂直于 $\eta$，已落在这组法球切列的张成空间中。减去这部分后只剩 $T$ 的系数 $1-\varepsilon\sum_i\kappa_i\eta_i$。在法球上对称性给线性项积分为零，而单位法球面积为 $k\omega_k$，从而积分得到 $k\omega_k\ell\varepsilon^{k-1}$。
+**解 35.5。** 固定 $\varepsilon$ 后，法空间的极坐标切列长因子给 $\varepsilon^{k-1}dA_{\eta}$。$\partial_s E$ 的法向部分是法基的无穷小正交转动作用在 $\varepsilon\eta$ 上，因此垂直于 $\eta$，已落在这组法球切列的张成空间中。减去这部分后只剩 $T$ 的系数 $1-\varepsilon\sum_i\kappa_i\eta_i$。在法球上对称性给线性项积分为零，而单位法球面积为 $k\omega_k$（由极坐标积分，单位球体积等于其面积乘 $\int_0^1 r^{k-1}dr=1/k$），从而积分得到 $k\omega_k\ell\varepsilon^{k-1}$。
 
 </div>
 
@@ -1956,7 +1956,7 @@ $$
 
 <div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
 
-**解 36.2。** 此时 $h(t)=\cos t-\sin t$，最小正根为 $\pi/4$。在此前该主方向的微分未退化，但其他主方向可能先出现焦点，不同初始点的法向测地线也可能提前相交，并出现全局距离割点。因此不能断言全曲面的法向单射半径等于 $\pi/4$，该值仅给出正则法向坐标半径的上界。
+**解 36.2。** 此时 $h(t)=\cos t-\sin t$，最小正根为 $\pi/4$。在此前该主方向的微分未退化，但其他主方向可能先出现焦点，不同初始点的法向测地线也可能提前相交，并出现全局距离割点。因此不能断言全曲面的正则法向管半径等于 $\pi/4$；任何含该点的更大开参数区间都不可能给出法向微分同胚，故 $\pi/4$ 只是此正则法向管半径的上界。此处论证针对正则管状坐标，而非仅凭单射性排除某一点的微分奇性。
 
 </div>
 
@@ -1968,7 +1968,7 @@ $$
 V=2\pi\cosh(2R)\sinh(2\varepsilon)-4\pi\varepsilon.
 $$
 
-用 (36.5)，$A=4\pi\sinh^2 R,\chi=2$，得到 $8\pi\sinh^2R\sinh\varepsilon\cosh\varepsilon+2\pi\sinh(2\varepsilon)-4\pi\varepsilon$。借 $\cosh(2R)=1+2\sinh^2R$，恰等于上述直接结果。$\varepsilon<R$ 确保内半径仍为正，球面法向坐标无交叠。
+用 (36.5)，$A=4\pi\sinh^2 R,\chi=2$，得到 $8\pi\sinh^2R\sinh\varepsilon\cosh\varepsilon+2\pi\sinh(2\varepsilon)-4\pi\varepsilon$。借 $\cosh(2R)=1+2\sinh^2R$，恰等于上述直接结果。在单连通完备双曲空间中，从球心出发的极坐标在正半径全域单射（Cartan–Hadamard 定理）；$\varepsilon<R$ 保证内半径仍为正，故球面法向坐标确无交叠。
 
 </div>
 
