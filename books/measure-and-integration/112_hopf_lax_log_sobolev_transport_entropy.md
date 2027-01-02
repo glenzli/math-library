@@ -1,4 +1,4 @@
-# 第一百一十二章 Hopf–Lax 半群、对数 Sobolev 与运输熵不等式
+# 第一百一十二章　Hopf–Lax 半群与对数 Sobolev 不等式蕴含的运输熵界
 
 第99章在一维通过分位函数和位移凸性得到了运输熵界。这里使用另一种可用于有限维积空间的方法：对测试势做 Hopf–Lax 下确界卷积，利用它满足的 Hamilton–Jacobi 方程及对数 Sobolev，推导一个指数积分不等式。再通过熵变分和 Kantorovich 对偶，即可得到平方 Wasserstein 距离与相对熵的控制。
 

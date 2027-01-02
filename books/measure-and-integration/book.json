@@ -556,32 +556,32 @@
     {
       "id": "reflecting-bakry-emery-fisher-log-sobolev",
       "file": "109_reflecting_bakry_emery_fisher_log_sobolev.md",
-      "title": "第一百零九章 加权反射扩散的 Fisher 曲率恒等式与对数 Sobolev 界"
+      "title": "第一百零九章　加权反射扩散的 Fisher 信息耗散与对数 Sobolev 不等式"
     },
     {
       "id": "curvature-hypercontractivity-herbst-concentration",
       "file": "110_curvature_hypercontractivity_herbst_concentration.md",
-      "title": "第一百一十章 曲率对数 Sobolev 界的超收缩与 Herbst 集中"
+      "title": "第一百一十章　对数 Sobolev 不等式、超收缩与 Herbst 集中"
     },
     {
       "id": "log-sobolev-bounded-perturbation-tensorization",
       "file": "111_log_sobolev_bounded_perturbation_tensorization.md",
-      "title": "第一百一十一章 对数 Sobolev 不等式的有界扰动稳定性与乘积张量化"
+      "title": "第一百一十一章　对数 Sobolev 不等式的有界扰动与张量化"
     },
     {
       "id": "hopf-lax-log-sobolev-transport-entropy",
       "file": "112_hopf_lax_log_sobolev_transport_entropy.md",
-      "title": "第一百一十二章 Hopf–Lax 半群、对数 Sobolev 与运输熵不等式"
+      "title": "第一百一十二章　Hopf–Lax 半群与对数 Sobolev 不等式蕴含的运输熵界"
     },
     {
       "id": "transport-entropy-duality-t1-t2-tensorization",
       "file": "113_transport_entropy_duality_t1_t2_tensorization.md",
-      "title": "第一百一十三章 运输熵不等式的等价对偶与平方成本张量化"
+      "title": "第一百一十三章　运输熵不等式的对偶刻画与平方成本张量化"
     },
     {
       "id": "dimension-free-gaussian-concentration-transport-equivalence",
       "file": "114_dimension_free_gaussian_concentration_transport_equivalence.md",
-      "title": "第一百一十四章 维数无关的高斯集合集中与平方运输熵等价"
+      "title": "第一百一十四章　维数无关高斯集中与平方运输熵不等式的等价性"
     },
     {
       "id": "transport-entropy-linearization-poincare-tensorization",
