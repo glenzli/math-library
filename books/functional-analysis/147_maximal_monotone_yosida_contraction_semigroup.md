@@ -38,7 +38,7 @@ $$
 $$
 若初点 $x\in D(A)$，取任意 $a\in A x$ 并令 $M=\|a\|$，于是任意非负时间及任意 $\lambda>0$ 对应的速度范数均不超过 $M$。
 
-## 147.2 两种正则化参数的 Cauchy 估计
+## 147.2 Yosida 正则化轨道的 Cauchy 估计
 
 固定 $x\in D(A)$，任取正参数 $\lambda,\mu>0$，记 $u_\lambda=S_\lambda(\cdot)x,\ u_\mu=S_\mu(\cdot)x$，以及 $p=A_\lambda u_\lambda,\ q=A_\mu u_\mu$。两个对应图点为 $(u_\lambda-\lambda p,p)$、$(u_\mu-\mu q,q)$，由原关系的单调性，
 $$
@@ -62,7 +62,7 @@ $$
 $$
 并且 $S(t)x$ 作为时间的函数为 $M$-Lipschitz 连续。由于 $J_\lambda u_\lambda(t)\in D(A)$ 且 $\|J_\lambda u_\lambda(t)-u_\lambda(t)\|\le\lambda M$，故每一极限值属于 $\overline{D(A)}$。
 
-## 147.3 从正则化轨道得到原包含的强解
+## 147.3 极大单调演化包含式的强解
 
 要识别极限为真实演化，必须处理原关系的多值与弱闭性。固定 $T>0$，$p_\lambda=A_\lambda u_\lambda$ 在 Bochner 空间 $L^2(0,T;H)$ 有界，取 $\lambda_j\downarrow0$ 子列使 $p_{\lambda_j}\rightharpoonup p$ 于该 Hilbert 空间。用积分式 $u_{\lambda_j}(t)=x-\int_0^t p_{\lambda_j}(s)ds$。固定 $t$ 时该积分是 $L^2(0,T;H)$ 到 $H$ 的有界线性映射，故右侧弱收敛到 $x-\int_0^t p(s)ds$，而左侧由轨道一致收敛强趋 $u(t)$，其中 $u=S(\cdot)x$。由弱极限唯一性得 $u(t)=x-\int_0^t p(s)ds$，故 $u'=-p$ 几乎处处。$u$ 为 $M$-Lipschitz（也可通过 $L^2$ 弱极限归属闭凸集合 $\{v:\|v(t)\|\le M\ {\rm a.e.}\}$ 得速度界），因而绝对连续。
 
@@ -86,7 +86,7 @@ $$
 $$
 此证明无须假设原关系是可微映射。
 
-## 147.4 延拓到定义域闭包与半群律
+## 147.4 收缩半群在定义域闭包上的构造
 
 记 $X=\overline{D(A)}$。147.2节首先处理定义域内的初值。对任意 $x\in X$，取 $x_m\in D(A)$、$x_m\to x$。由 $S_\lambda$ 的收缩性，对任意 $0\le t\le T$，
 $$

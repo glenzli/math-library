@@ -33,7 +33,7 @@ $$
 
 若 $z_j\to z$ 于范数，则 $\|J_{j,\lambda}z_j-J_\lambda z\|\le\|z_j-z\|+\|J_{j,\lambda}z-J_\lambda z\|\to0$。在固定 $\lambda>0$ 下，$A_{j,\lambda}z_j=(z_j-J_{j,\lambda}z_j)/\lambda\to A_\lambda z$ 于范数，不能直接推广至正则化参数随指标同时趋于零的情形。例如在实直线上取 $A_jx=jx-1$，它为极大单调（$I+\lambda A_j$ 满射），且 $J_{j,\lambda}z=(z+\lambda)/(1+j\lambda)\to0$ 对每个固定正 $\lambda$ 和 $z$ 成立。极限关系为 $A=N_{\{0\}}$，其预解恒为零且 $A^0(0)=0$。但若 $\lambda_j=j^{-2}$，则 $A_{j,\lambda_j}0=-1/(1+j\lambda_j)\to-1\ne A^0(0)$。所以即使在极限定义域内的固定输入，两个参数的联合极限也需额外条件。
 
-## 145.2 变图的弱极限与配对子条件
+## 145.2 变图的弱极限与内积上极限条件
 
 上述等价还推出一个弱极限的图归属判据。设强预解收敛成立，且 $(x_j,y_j)\in\operatorname{gra}A_j$ 满足
 $$
@@ -50,7 +50,7 @@ $$
 
 即使单个极大单调关系的图也未必弱–弱序列闭。在实 Hilbert 空间 $H=\ell^2$ 上取 $f(x)=\|x\|^4/4$，它连续凸（因范数凸且 $s\mapsto s^4/4$ 在 $[0,\infty)$ 上凸、单调非减）。由范数平方及标量函数的 Fréchet 微分法则，$\nabla f(x)=\|x\|^2x$。令 $A=\partial f$，其为单值极大单调关系，即 $Ax=\{\|x\|^2x\}$，以下将单值关系写作相应算子。取标准正交基 $e_j$，令 $x_j=e_1+e_j$（$j\ge2$），则 $x_j\rightharpoonup e_1$，而 $Ax_j=2e_1+2e_j\rightharpoonup2e_1\ne Ae_1$。由于 $\langle x_j,Ax_j\rangle=4>\langle e_1,2e_1\rangle=2$，附加配对条件恰不成立，故此反例不与上述判据矛盾。
 
-## 145.3 固定有限步的算法稳定性
+## 145.3 近端点迭代的有限步稳定性
 
 设强预解收敛成立，固定正参数 $\lambda>0$。若 $z_j^0\to z^0$ 强收敛，分别定义近端点迭代
 $$

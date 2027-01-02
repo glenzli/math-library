@@ -741,7 +741,7 @@
     {
       "id": "mosco-convex-convergence-normalized-moreau-resolvents",
       "file": "146_mosco_convex_convergence_normalized_moreau_resolvents.md",
-      "title": "第一百四十六章 凸函数的 Mosco 收敛与归一化 Moreau 预解等价"
+      "title": "第一百四十六章 凸函数的 Mosco 收敛与归一化 Moreau 包络及预解"
     },
     {
       "id": "maximal-monotone-yosida-contraction-semigroup",
@@ -751,7 +751,7 @@
     {
       "id": "implicit-euler-nonlinear-semigroup-resolvent-stability",
       "file": "148_implicit_euler_nonlinear_semigroup_resolvent_stability.md",
-      "title": "第一百四十八章 隐式 Euler 指数公式、非线性半群稳定性与能量耗散"
+      "title": "第一百四十八章 隐式 Euler 离散、非线性指数公式与能量耗散"
     },
     {
       "id": "convex-subgradient-chain-rule-energy-equality",
