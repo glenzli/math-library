@@ -6119,31 +6119,31 @@ $$
 
 <div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
 
-设 $\tau_j\to0$ 且 $X_{\tau_j}\to X$ 一致。由 $\int_0^T\|X_{\tau_j}'\|^2dt\le2H(x^0)$，在 Hilbert 空间 $L^2((0,T);\mathcal H)$ 中抽取弱收敛子列，记弱极限 $W$。每个 $t\in[0,T]$ 和 $h\in\mathcal H$ 的时间测试 $1_{(0,t)}h$ 属于此空间，故
+设 $\tau_j\to0$ 且 $X_{\tau_j}\to X$ 一致。由 $\int_0^T\|X_{\tau_j}'\|^2dt\le2H(x^0)$，在 Hilbert 空间 $L^2((0,T);\mathcal H)$ 中选取弱收敛子列，记弱极限 $W$。每个 $t\in[0,T]$ 和 $h\in\mathcal H$ 对应的时间测试函数 $1_{(0,t)}h$ 属于此空间，故
 $$
 \langle X(t)-x^0,h\rangle=\lim_j\int_0^t\langle X_{\tau_j}',h\rangle dr=\int_0^t\langle W,h\rangle dr.
 $$
-由任意 $h$ 得 $X(t)=x^0+\int_0^tW(r)dr$。$W$ Bochner 可积（有限时间上平方可积即足够），故 $X$ 绝对连续且 $X'=W$ 几乎处处。最后弱下半连续给 $\int_0^T\|X'\|^2\le\liminf_j\int_0^T\|X_{\tau_j}'\|^2\le2H(x^0)$。
+由于等式对任意 $h$ 成立，故 $X(t)=x^0+\int_0^tW(r)dr$。$W$ Bochner 可积（有限时间上平方可积即足够），故 $X$ 绝对连续且 $X'=W$ 几乎处处。由范数平方的弱下半连续性可得 $\int_0^T\|X'\|^2\le\liminf_j\int_0^T\|X_{\tau_j}'\|^2\le2H(x^0)$。
 
 </div>
 <div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
 
-设 $s_j=\tau_j\lceil s/\tau_j\rceil$、$t_j=\tau_j\lfloor t/\tau_j\rfloor$。对其间离散 EVI 求和并丢掉非负位移平方，左边是端点平方距离差的一半、$\int_{s_j}^{t_j}\kappa\|U_{\tau_j}-v\|^2/2$、$\int_{s_j}^{t_j}H(U_{\tau_j})$ 的和。由 $U_{\tau_j}\to X$ 一致及有界值域，平方距离在时间上一致收敛，乘任意固定实数 $\kappa$ 后仍一致收敛，故第二项传极限无须符号条件。端点项也收敛。对任意 $r\in(s,t)$，最终属于 $(s_j,t_j)$，由熵下半连续 $H(X(r))\le\liminf H(U_{\tau_j}(r))$。对非负函数 $1_{(s_j,t_j)}H(U_{\tau_j})$ 用 Fatou 得 $\int_s^tH(X)\le\liminf_j\int_{s_j}^{t_j}H(U_{\tau_j})$。右侧 $(t_j-s_j)H(v)\to(t-s)H(v)$，完成积分 EVI。
+设 $s_j=\tau_j\lceil s/\tau_j\rceil$、$t_j=\tau_j\lfloor t/\tau_j\rfloor$。在相应网格区间对离散 EVI 求和，并舍去非负单步距离平方项，左端为端点平方距离差的一半、$\int_{s_j}^{t_j}\kappa\|U_{\tau_j}-v\|^2/2$、$\int_{s_j}^{t_j}H(U_{\tau_j})$ 之和。由 $U_{\tau_j}\to X$ 一致及有界值域，平方距离在时间上一致收敛，乘以任意固定实数 $\kappa$ 后仍一致收敛，故第二项取极限不要求符号条件。端点项也收敛。对任意 $r\in(s,t)$，当指标足够大时属于 $(s_j,t_j)$，由熵的下半连续性可得 $H(X(r))\le\liminf H(U_{\tau_j}(r))$。对非负函数 $1_{(s_j,t_j)}H(U_{\tau_j})$ 应用 Fatou 引理得到 $\int_s^tH(X)\le\liminf_j\int_{s_j}^{t_j}H(U_{\tau_j})$。右侧 $(t_j-s_j)H(v)\to(t-s)H(v)$，完成积分 EVI。
 
 </div>
 <div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
 
-固定有限熵 $v$ 后，积分 EVI 由距离平方的绝对连续性及 Lebesgue 微分定理给几乎处处 $\langle X',X-v\rangle+\kappa\|X-v\|^2/2+H(X)\le H(v)$。由于 $\mathcal H\times\mathbb R$ 第二可数，子空间 $G$ 也第二可数，从每个非空基本开集选一点得到可数稠密子集 $(v_n,H(v_n))$。对这些可数测试去掉各自异常零测集的并，连同 $X'$ 不存在的零测集；剩余同一满测集上的每个 $t$ 都满足全部 $v_n$ 的不等式。任给有限熵 $v$，由图像稠密性取 $v_{n_j}\to v$ 且 $H(v_{n_j})\to H(v)$。固定该时刻的 $X,X'$，内积和平方距离连续，右端也收敛，遂得同一时刻对所有有限熵 $v$ 成立。仅用 $\mathcal K$ 的稠密点不能保证熵右端收敛。
+固定具有有限熵的参照点 $v$ 后，积分 EVI 结合距离平方的绝对连续性及 Lebesgue 微分定理，得到几乎处处成立的不等式 $\langle X',X-v\rangle+\kappa\|X-v\|^2/2+H(X)\le H(v)$。由于 $\mathcal H\times\mathbb R$ 第二可数，子空间 $G$ 也第二可数，从每个非空基本开集选一点得到可数稠密子集 $(v_n,H(v_n))$。对这些可数测试除去相应异常零测集的并，连同 $X'$ 不存在的零测集；所得满测集中的每个 $t$ 都满足全部 $v_n$ 的不等式。任取有限熵 $v$，由图像稠密性取 $v_{n_j}\to v$ 且 $H(v_{n_j})\to H(v)$。固定该时刻的 $X,X'$，内积和平方距离连续，右端也收敛，故同一时刻对所有有限熵 $v$ 成立。仅取 $\mathcal K$ 的稠密点不能保证熵右端收敛。
 
 </div>
 <div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
 
-两条曲线 $X,Y$ 各有共同满测集，使各自的 EVI 可取另一个曲线当前的值为参照。交集仍满测，分别令 $v=Y(t),X(t)$ 后相加，得到 $\langle X'-Y',X-Y\rangle+\kappa\|X-Y\|^2\le0$。令 $F=\|X-Y\|^2$，则 $F$ 绝对连续且 $F'+2\kappa F\le0$ 几乎处处，所以 $e^{2\kappa t}F(t)\le F(0)$，开方得所求。若初值相同则 $F=0$。任意趋零步长列均由紧性抽取一致收敛子列，极限必满足相同初值的 EVI。若离散族不向唯一极限一致收敛，可选一列步长使一致距离至少某个正数，而这列也有趋于相同极限的一致收敛子列，矛盾。
+两条曲线 $X,Y$ 各有共同满测集，使各自的 EVI 可取另一条曲线在该时刻的值为参照。两个满测集的交集仍为满测集，分别令 $v=Y(t),X(t)$ 后相加，得到 $\langle X'-Y',X-Y\rangle+\kappa\|X-Y\|^2\le0$。令 $F=\|X-Y\|^2$，则 $F$ 绝对连续且 $F'+2\kappa F\le0$ 几乎处处，所以 $e^{2\kappa t}F(t)\le F(0)$，开平方即得距离估计。若初值相同则 $F=0$。任意趋零步长列均可由紧性选取一致收敛子列，极限必满足相同初值的 EVI。若离散族不向唯一极限一致收敛，可选一列步长使一致距离至少某个正数，但该序列仍包含一致收敛于同一极限的子列，矛盾。
 
 </div>
 <div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
 
-第101章给 $H(v)\ge\kappa\|v-Q_\gamma\|^2/2$，故 $Y(t)=Q_\gamma$ 是常值 EVI 轨道。上题比较它与 $X$，有 $W_2(\mu_t,\gamma)\le e^{-\kappa t}W_2(\mu_0,\gamma)$。对于熵率，$t>0$ 时令 $k_\tau=\lceil t/\tau\rceil$，则 $U_\tau(t)=x^{k_\tau}$，$k_\tau\tau\to t$。第102章给 $H(U_\tau(t))\le(1+\kappa\tau)^{-2k_\tau}H(x^0)$。因为 $k_\tau\log(1+\kappa\tau)\to\kappa t$，再用 $U_\tau(t)\to X(t)$ 及下半连续性，得 $H(X(t))\le e^{-2\kappa t}H(x^0)$，$t=0$ 亦成立。
+由第101章可得 $H(v)\ge\kappa\|v-Q_\gamma\|^2/2$，故 $Y(t)=Q_\gamma$ 是常值 EVI 轨道。将上题的距离估计应用于它与 $X$，有 $W_2(\mu_t,\gamma)\le e^{-\kappa t}W_2(\mu_0,\gamma)$。为估计相对熵的衰减，$t>0$ 时令 $k_\tau=\lceil t/\tau\rceil$，则 $U_\tau(t)=x^{k_\tau}$，$k_\tau\tau\to t$。由第102章可得 $H(U_\tau(t))\le(1+\kappa\tau)^{-2k_\tau}H(x^0)$。因为 $k_\tau\log(1+\kappa\tau)\to\kappa t$，再由 $U_\tau(t)\to X(t)$ 及下半连续性，得 $H(X(t))\le e^{-2\kappa t}H(x^0)$，$t=0$ 亦成立。
 
 </div>
 
@@ -6151,35 +6151,35 @@ $$
 
 <div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
 
-令 $\xi\in C^1(I)$ 且两端取零。对正负充分小的 $\epsilon$，$T_\epsilon'=1+\epsilon\xi'>0$，且 $T_\epsilon(a)=a,T_\epsilon(b)=b$，因此它为区间到自身的保序微分同胚，推前仍为区间概率。变换密度满足 $\rho_\epsilon(T_\epsilon(z))=\rho(z)/(1+\epsilon\xi'(z))$，不要求原密度可微。代入相对熵定义并换元，
+令 $\xi\in C^1(I)$ 且在两端为零。当 $\epsilon$ 的绝对值充分小时，$T_\epsilon'=1+\epsilon\xi'>0$，且 $T_\epsilon(a)=a,T_\epsilon(b)=b$，因此它是区间到自身的严格递增微分同胚，推前测度仍为区间上的概率测度。推前测度的密度满足 $\rho_\epsilon(T_\epsilon(z))=\rho(z)/(1+\epsilon\xi'(z))$，不要求原密度可微。代入相对熵定义并换元，
 $$
 H(\mu_\epsilon\mid\gamma)-H(\mu\mid\gamma)=\int[V(z+\epsilon\xi(z))-V(z)-\log(1+\epsilon\xi'(z))]d\mu(z).
 $$
-原熵有限，括号项在小参数内有界，差商也有统一界：势能用 $V'$ 的上界乘 $\|\xi\|_\infty$，对数则在 $|\epsilon|\|\xi'\|_\infty\le1/2$ 时用 $2\|\xi'\|_\infty$。由支配收敛得到导数 $\int(V'\xi-\xi')d\mu$。
+原相对熵有限，括号项在参数绝对值充分小的范围内有界，差商亦一致有界：势能差商可用 $V'$ 的上界乘 $\|\xi\|_\infty$，对数差商则在 $|\epsilon|\|\xi'\|_\infty\le1/2$ 时的绝对值不超过 $2\|\xi'\|_\infty$。使用支配收敛定理得到导数 $\int(V'\xi-\xi')d\mu$。
 
 </div>
 <div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
 
-因 $T_\epsilon$ 保序，新分位为 $T_\epsilon\circ u=u+\epsilon\xi(u)$，故距离惩罚的导数在零点为 $\tau^{-1}\int_0^1(u-x)\xi(u)ds$。上一题熵导数加上它，因 JKO 最优且两向变分允许，导数必须为零。移项即 $\tau^{-1}\int(u-x)\xi(u)=\int(\xi'-V'\xi)d\mu$。当 $\xi=\psi'$，保持端点不动的 $\xi(a)=\xi(b)=0$ 正等价于 Neumann 测试 $\psi'(a)=\psi'(b)=0$，此时右边是 $\int L\psi\,d\mu$。这里并未要求原密度具有能赋予边界值的导数。
+因 $T_\epsilon$ 严格递增，推前测度的分位数函数为 $T_\epsilon\circ u=u+\epsilon\xi(u)$，故距离惩罚项在参数零处的导数为 $\tau^{-1}\int_0^1(u-x)\xi(u)ds$。结合上一题的熵变分公式，因为双向变分可行且参数零处为极小值，导数为零。移项即 $\tau^{-1}\int(u-x)\xi(u)=\int(\xi'-V'\xi)d\mu$。当 $\xi=\psi'$，保持端点不动的 $\xi(a)=\xi(b)=0$ 正等价于 Neumann 测试 $\psi'(a)=\psi'(b)=0$，此时右边是 $\int L\psi\,d\mu$。该条件不要求密度导数具有边界迹。
 
 </div>
 <div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
 
-Taylor 余项在展开中心 $u=x^{k+1}$ 处满足 $|\psi(u)-\psi(x^k)-(u-x^k)\psi'(u)|\le\|\psi''\|_\infty|u-x^k|^2/2$。积分用上一题得 $\langle\psi,\mu^{k+1}-\mu^k\rangle=\tau\langle L\psi,\mu^{k+1}\rangle+r_k$。任意网格段之并的总绝对余项由第102章预算界定为 $\|\psi''\|_\infty\sum_k\|x^{k+1}-x^k\|^2/2\le\tau\|\psi''\|_\infty H(x^0)$。网格时间分别趋向 $s,t$，端点概率和分段常值概率均因分位一致收敛而在 $W_2$ 中相应收敛；紧区间概率空间上 $\mu\mapsto\int L\psi\,d\mu$ 连续且一致连续，故积分逼近到 $\int_s^t\langle L\psi,\mu_r\rangle dr$。两个端点测试积分也收敛，余项趋零，得所需弱方程。
+Taylor 余项在展开中心 $u=x^{k+1}$ 处满足 $|\psi(u)-\psi(x^k)-(u-x^k)\psi'(u)|\le\|\psi''\|_\infty|u-x^k|^2/2$。积分并利用上一题的一阶变分式可得 $\langle\psi,\mu^{k+1}-\mu^k\rangle=\tau\langle L\psi,\mu^{k+1}\rangle+r_k$。任意网格段之并的余项绝对值之和由第102章累积运动能量估计控制为 $\|\psi''\|_\infty\sum_k\|x^{k+1}-x^k\|^2/2\le\tau\|\psi''\|_\infty H(x^0)$。网格时间分别趋向 $s,t$，端点概率和分段常值概率均因分位数函数的一致收敛而在 $W_2$ 中相应收敛；紧区间概率空间上 $\mu\mapsto\int L\psi\,d\mu$ 连续且一致连续，故时间积分收敛于 $\int_s^t\langle L\psi,\mu_r\rangle dr$。两个端点测试积分也收敛，余项趋零，得到所需弱方程。
 
 </div>
 <div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
 
-对紧支撑光滑空间测试与光滑时间测试作分部积分，弱式给内部 $\partial_t\rho=\rho''+(V'\rho)'$；在所给光滑条件下分布等式即点态等式。令 $J=-\rho'-V'\rho$。对普通 Neumann 测试 $\psi$，
+对紧支撑光滑空间测试与光滑时间测试作分部积分，弱式给内部 $\partial_t\rho=\rho''+(V'\rho)'$；在所给光滑条件下分布等式即点态等式。令 $J=-\rho'-V'\rho$。对满足 Neumann 边界条件的测试函数 $\psi$，
 $$
 \int_I L\psi\,\rho=\int_I\psi\,(-J')+[\psi J]_a^b=\int_I\psi\,\partial_t\rho+[\psi J]_a^b.
 $$
-弱方程的时间导数又给左边等于 $\int\psi\,\partial_t\rho$，于是 $[\psi J]_a^b=0$。令 $y=(z-a)/(b-a)$，测试 $p(y)=3y^2-2y^3$ 的端点导数为零，且两端值 $0,1$；测试 $1-p$ 则取 $1,0$。分别代入得 $J(b)=J(a)=0$。若反过来已知内部方程与这两个边界条件，以上两次分部积分和时间积分给弱式，故在该光滑类中等价。
+对弱积分方程取时间导数可知左边等于 $\int\psi\,\partial_t\rho$，于是 $[\psi J]_a^b=0$。令 $y=(z-a)/(b-a)$，测试 $p(y)=3y^2-2y^3$ 的端点导数为零，且两端值 $0,1$；测试 $1-p$ 则取 $1,0$。分别代入得到 $J(b)=J(a)=0$。若反过来已知内部方程与这两个边界条件，以上两次分部积分和时间积分得到弱积分方程，故在该光滑类中等价。
 
 </div>
 <div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
 
-令 $\psi_n(z)=\cos(n\pi z)$，$n=0,1,\ldots$，其导数两端为零且 $L\psi_n=\psi_n''=-(n\pi)^2\psi_n$。弱方程给 $a_n(t)-a_n(s)=-(n\pi)^2\int_s^t a_n(r)dr$，因此 $a_n$ 绝对连续并几乎处处满足线性微分方程。乘积分因子得到 $a_n(t)=e^{-(n\pi)^2t}a_n(0)$，包括 $a_0(t)=1$。函数 $z\mapsto\cos(\pi z)$ 为 $[0,1]$ 到 $[-1,1]$ 的连续双射且逆连续。Chebyshev 多项式 $T_n$ 由 $T_0=1,T_1=y,T_{n+1}=2yT_n-T_{n-1}$ 递推，满足 $T_n(\cos\theta)=\cos(n\theta)$ 且次数为 $n$、首项系数非零，故所有余弦矩决定变量 $y=\cos(\pi z)$ 的一切多项式矩。Weierstrass 逼近定理使这些矩决定 $[-1,1]$ 上全部连续测试积分，继而决定概率测度。通过上述同胚再推回 $[0,1]$，所以这些矩唯一确定 $\mu_t$。这给 $V=0$ 时独立于 EVI 的弱解唯一性检验。
+令 $\psi_n(z)=\cos(n\pi z)$，$n=0,1,\ldots$，其导数两端为零且 $L\psi_n=\psi_n''=-(n\pi)^2\psi_n$。由弱方程得 $a_n(t)-a_n(s)=-(n\pi)^2\int_s^t a_n(r)dr$，因此 $a_n$ 绝对连续并几乎处处满足线性微分方程。使用积分因子得到 $a_n(t)=e^{-(n\pi)^2t}a_n(0)$，包括 $a_0(t)=1$。函数 $z\mapsto\cos(\pi z)$ 为 $[0,1]$ 到 $[-1,1]$ 的连续双射且逆连续。Chebyshev 多项式 $T_n$ 由 $T_0=1,T_1=y,T_{n+1}=2yT_n-T_{n-1}$ 递推，满足 $T_n(\cos\theta)=\cos(n\theta)$ 且次数为 $n$、首项系数非零，故所有余弦矩决定变量 $y=\cos(\pi z)$ 的一切多项式矩。Weierstrass 逼近定理说明这些矩确定 $[-1,1]$ 上全部连续测试积分，继而决定概率测度。通过上述同胚将测度拉回至 $[0,1]$，所以这些矩唯一确定 $\mu_t$。从而获得 $V=0$ 时独立于 EVI 的弱解唯一性证明。
 
 </div>
 
@@ -6187,37 +6187,37 @@ $$
 
 <div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
 
-$G_t(z)=(4\pi t)^{-1/2}e^{-z^2/(4t)}$ 的整数周期平移和 $p_t=\sum_kG_t(z+2k)$ 在紧的正时间区间及紧空间区间上，各有限阶偏导尾部由多项式乘 $e^{-c k^2}$ 控制，故可逐项求导、光滑且满足热方程。每项正，$p_t$ 偶且周期二，一个周期积分还原 Gaussian 的全实轴质量一。核 $K_t(x,y)=p_t(x-y)+p_t(x+y)$ 正且对称。$x$ 导数在零因 $p_t'$ 奇而相消；在一处 $p_t'(1+y)=p_t'(y-1)=-p_t'(1-y)$，亦为零。质量积分为 $\int_{-y}^{1-y}p_t+\int_y^{1+y}p_t$，第一段反射为 $\int_{y-1}^yp_t$，合为长度二的周期，质量一。对称性给另一向质量一。并且 $K_t(x,y)\ge G_t(x-y)\ge (4\pi t)^{-1/2}e^{-1/(4t)}>0$。
+$G_t(z)=(4\pi t)^{-1/2}e^{-z^2/(4t)}$ 的周期为 2 的平移求和 $p_t=\sum_kG_t(z+2k)$ 在紧的正时间区间及紧空间区间上，任意有限阶偏导数的尾项由多项式乘 $e^{-c k^2}$ 控制，因而可以逐项求导，所得函数光滑且满足热方程。每项正，$p_t$ 偶且以 2 为周期，在完整周期上积分，换元得到高斯核的全实轴积分为一。核 $K_t(x,y)=p_t(x-y)+p_t(x+y)$ 正且对称。$x$ 导数在零因 $p_t'$ 奇而相消；在一处 $p_t'(1+y)=p_t'(y-1)=-p_t'(1-y)$，亦为零。对核积分得 $\int_{-y}^{1-y}p_t+\int_y^{1+y}p_t$，第一段反射为 $\int_{y-1}^yp_t$，合为长度为 2 的周期区间，积分为一。由对称性可知另一变量方向的积分亦为一。并且 $K_t(x,y)\ge G_t(x-y)\ge (4\pi t)^{-1/2}e^{-1/(4t)}>0$。
 
 </div>
 <div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
 
-按周期二的 Fourier 规范，
+采用周期为 2 的 Fourier 系数定义，
 $$
 \widehat p_t(n)=\frac12\int_{-1}^1 p_t(z)e^{-in\pi z}dz
 =\frac12\int_{\mathbb R}G_t(z)e^{-in\pi z}dz
 =\tfrac12e^{-n^2\pi^2t},
 $$
-中间等式把各周期平移换元，因为指数因子对平移 $2k$ 不变。系数绝对可和且 Fourier 基完备，故其级数等于 $p_t$。将 $p_t(x-y)+p_t(x+y)$ 的余弦项用 $\cos(A-B)+\cos(A+B)=2\cos A\cos B$ 合并，得 $K_t=1+2\sum_{n\ge1}e^{-n^2\pi^2t}\cos(n\pi x)\cos(n\pi y)$。用 $e_0=1,e_n=\sqrt2\cos(n\pi x)$ 写成 $\sum_{n\ge0}e^{-n^2\pi^2t}e_n(x)e_n(y)$，正交性 $\int e_ne_m=\delta_{nm}$。两核相乘并逐项积分（绝对一致收敛），只保留 $n=m$，系数乘成 $e^{-n^2\pi^2(t+s)}$，正是 $K_{t+s}$。
+中间等式由各周期内的变量换元得到，因为指数因子对平移 $2k$ 不变。所得系数绝对可和且 Fourier 基完备，故其级数等于 $p_t$。将 $p_t(x-y)+p_t(x+y)$ 的余弦项用 $\cos(A-B)+\cos(A+B)=2\cos A\cos B$ 合并，得 $K_t=1+2\sum_{n\ge1}e^{-n^2\pi^2t}\cos(n\pi x)\cos(n\pi y)$。用 $e_0=1,e_n=\sqrt2\cos(n\pi x)$ 写成 $\sum_{n\ge0}e^{-n^2\pi^2t}e_n(x)e_n(y)$，正交性 $\int e_ne_m=\delta_{nm}$。将两核级数相乘并逐项积分（绝对一致收敛），仅保留 $n=m$，系数乘成 $e^{-n^2\pi^2(t+s)}$，即 $K_{t+s}$。
 
 </div>
 <div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
 
-将 $\psi$ 偶延伸并以周期二复制成一致连续的 $\psi_e$。镜像核给 $P_t\psi(y)=\int_{-1}^1p_t(y-z)\psi_e(z)dz$，按周期换元等于 $\int_\mathbb R G_t(w)\psi_e(y-w)dw$。因一致连续性，给 $\epsilon>0$ 取 $\delta>0$ 使小于 $\delta$ 的平移差一致小于 $\epsilon$。将积分分为两部分得 $\|P_t\psi-\psi\|_\infty\le\epsilon+2\|\psi\|_\infty\int_{|w|\ge\delta}G_t(w)dw$，尾项以 $w=\sqrt t\,v$ 换元趋零，故一致收敛。对任意概率初值，Fubini 得 $\int\psi\,d\mu_t=\int P_t\psi\,d\mu_0\to \int\psi\,d\mu_0$，即弱收敛。紧区间概率的弱收敛等价于 $W_2$ 收敛；正时刻核关于时间一致连续，也给概率曲线在正时间的 $W_2$ 连续性。
+将 $\psi$ 作偶延拓及周期为 2 的延拓，得到一致连续的 $\psi_e$。由镜像核的表示得 $P_t\psi(y)=\int_{-1}^1p_t(y-z)\psi_e(z)dz$，按周期逐段换元可得 $\int_\mathbb R G_t(w)\psi_e(y-w)dw$。利用一致连续性，给定 $\epsilon>0$ 取 $\delta>0$ 使小于 $\delta$ 的平移差一致小于 $\epsilon$。将积分分为两部分得到 $\|P_t\psi-\psi\|_\infty\le\epsilon+2\|\psi\|_\infty\int_{|w|\ge\delta}G_t(w)dw$，尾项以 $w=\sqrt t\,v$ 换元趋零，故一致收敛。对于任意初始概率测度，由 Fubini 定理得 $\int\psi\,d\mu_t=\int P_t\psi\,d\mu_0\to \int\psi\,d\mu_0$，即弱收敛。紧区间上的概率测度的弱收敛等价于 $W_2$ 收敛；正时间核关于时间一致连续，也可推出概率曲线在正时间的 $W_2$ 连续性。
 
 </div>
 <div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
 
-在正时间 $\rho_t$ 光滑，满足热方程和 Neumann 边界；对 $\psi\in C^2$ 且 $\psi'$ 两端零，分部积分两次给 $\partial_t\langle\psi,\mu_t\rangle=\langle\psi'',\mu_t\rangle$。积分得正时间积分等式，令下端点趋零用上题弱初值收敛、$\psi''$ 有界，得到全时段弱式。若另一概率曲线也满足弱式，取 $\psi_n=\cos(n\pi x)$，得其矩 $a_n(t)$ 满足 $a_n'(t)=-n^2\pi^2a_n(t)$ 几乎处处并有相同初值（积分方程给绝对连续性），故每时刻 $a_n(t)=a_n(0)e^{-n^2\pi^2t}$。所有这些矩决定概率：$y=\cos(\pi x)$ 是从 $[0,1]$ 到 $[-1,1]$ 的同胚，而 $\cos(n\pi x)=T_n(y)$，Chebyshev 多项式按次数构成多项式基。Weierstrass 逼近使矩确定所有连续函数积分，从而确定测度。由此反射核曲线是唯一弱解，第104章有限熵 JKO 极限有相同弱式及初值，所以必重合。
+在正时间 $\rho_t$ 光滑，满足热方程和 Neumann 边界；对 $\psi\in C^2$ 且 $\psi'$ 两端零，通过两次分部积分得 $\partial_t\langle\psi,\mu_t\rangle=\langle\psi'',\mu_t\rangle$。对时间积分得正时间的积分恒等式，由上题的弱初值收敛、$\psi''$ 有界，可令积分下端点趋于零得到弱积分方程。若另一概率曲线也满足弱式，取 $\psi_n=\cos(n\pi x)$，得其矩 $a_n(t)$ 满足 $a_n'(t)=-n^2\pi^2a_n(t)$ 几乎处处并有相同初值（积分方程给绝对连续性），故每时刻 $a_n(t)=a_n(0)e^{-n^2\pi^2t}$。这些矩唯一确定概率测度：$y=\cos(\pi x)$ 是从 $[0,1]$ 到 $[-1,1]$ 的同胚，而 $\cos(n\pi x)=T_n(y)$，Chebyshev 多项式按次数构成多项式基。Weierstrass 逼近定理说明这些矩确定所有连续函数积分，从而确定测度。因此反射热核构造的曲线为唯一概率弱解，第104章有限熵 JKO 极限有相同弱式及初值，故两者相同。
 
 </div>
 <div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
 
-固定 $\mu_0=\delta_0$，则 $\rho_t(x)=K_t(x,0)=2p_t(x)$。镜像式 $\rho_t(x)=2\sum_{k\in\mathbb Z}(4\pi t)^{-1/2}e^{-(x+2k)^2/(4t)}$。余弦级数为
+固定 $\mu_0=\delta_0$，则 $\rho_t(x)=K_t(x,0)=2p_t(x)$。镜像表示为 $\rho_t(x)=2\sum_{k\in\mathbb Z}(4\pi t)^{-1/2}e^{-(x+2k)^2/(4t)}$。余弦级数为
 $$
 \rho_t(x)=1+2\sum_{n=1}^\infty e^{-n^2\pi^2t}\cos(n\pi x).
 $$
-对 $n\ge1$，余弦正交性 $\int_0^1\cos^2(n\pi x)dx=1/2$，故 $\int\rho_t(x)\cos(n\pi x)dx=e^{-n^2\pi^2t}$；零阶矩为一。这与 $a_n(0)=\cos0=1$ 完全吻合。
+对 $n\ge1$，余弦正交性 $\int_0^1\cos^2(n\pi x)dx=1/2$，故 $\int\rho_t(x)\cos(n\pi x)dx=e^{-n^2\pi^2t}$；零阶矩为一。这与 $a_n(0)=\cos0=1$ 一致。
 
 </div>
 
@@ -6225,36 +6225,36 @@ $$
 
 <div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
 
-任意正时间紧区间上密度严格正、有正下界，且相关导数有界，故积分内可微。由热方程和 Neumann 条件，
+在任一正时间紧区间上密度严格正、有正下界，且相关导数有界，故可在积分号下求导。由热方程和 Neumann 条件，
 $$
 H'=\int(1+\log\rho)\rho_{xx}=[(1+\log\rho)\rho_x]_0^1-\int\rho_x^2/\rho=-I.
 $$
-故 $0<s<t$ 时有 $H(t)+\int_s^tI=H(s)$。若初值熵有限，以核 $K_t(x,\cdot)$ 的质量一及凸函数 $v\log v$ 用 Jensen，得 $H(t)\le H(0)$，因为对 $x$ 积分后核的另一向质量也为一。另一方面弱初值收敛与熵下半连续给 $H(0)\le\liminf_{t\downarrow0}H(t)$。于是 $H(t)\to H(0)$，令 $s\downarrow0$，因 $I\ge0$ 单调积分极限给精确耗散从零时刻成立。若初值熵无穷，不能要求有限右端。
+故 $0<s<t$ 时有 $H(t)+\int_s^tI=H(s)$。若初值具有有限熵，利用核 $K_t(x,\cdot)$ 的积分归一化性质和凸函数 $v\log v$ 应用 Jensen 不等式，得到 $H(t)\le H(0)$，因为对 $x$ 积分后核在另一变量方向的积分也为一。另一方面弱初值收敛与熵的下半连续性给出 $H(0)\le\liminf_{t\downarrow0}H(t)$。于是 $H(t)\to H(0)$，令 $s\downarrow0$，因 $I\ge0$ 由单调收敛定理将耗散恒等式延至零时刻。若初值熵无穷，不能得到有限的从零时刻起的熵耗散上界。
 
 </div>
 <div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
 
-设 $v=\log\rho$，由热方程 $v_t=v_{xx}+v_x^2$，且边界 $v_x=0$。对 $\int\rho v_x^2$ 求导给 $\int\rho_{xx}v_x^2+2\int\rho v_x(v_{xxx}+2v_xv_{xx})$。对第一项分部积分，边界 $\rho_xv_x^2=0$，得到 $-2\int\rho v_x^2v_{xx}$。合并剩余项为 $2\int\rho v_xv_{xxx}+2\int\rho v_x^2v_{xx}$。再将 $v_{xxx}$ 分部积分，边界 $\rho v_xv_{xx}=0$，且 $\rho_x=\rho v_x$，所得是 $-2\int\rho(v_{xx})^2-2\int\rho v_x^2v_{xx}$，同另项相消，所以 $I'=-2\int\rho(v_{xx})^2\le0$。于是 $H''=-I'\ge0$。如果 $I'=0$，严格正密度与连续性给 $v_{xx}=0$，由端点 $v_x=0$ 得 $v$ 常数，概率归一化给 $\rho=1$。
+设 $v=\log\rho$，由热方程 $v_t=v_{xx}+v_x^2$，且在边界处有 $v_x=0$。对 $\int\rho v_x^2$ 求导得到 $\int\rho_{xx}v_x^2+2\int\rho v_x(v_{xxx}+2v_xv_{xx})$。对第一项分部积分，边界项 $\rho_xv_x^2=0$，得到 $-2\int\rho v_x^2v_{xx}$。合并余项得到 $2\int\rho v_xv_{xxx}+2\int\rho v_x^2v_{xx}$。再将 $v_{xxx}$ 分部积分，边界项 $\rho v_xv_{xx}=0$，且 $\rho_x=\rho v_x$，得到 $-2\int\rho(v_{xx})^2-2\int\rho v_x^2v_{xx}$，与相应项相消，所以 $I'=-2\int\rho(v_{xx})^2\le0$。于是 $H''=-I'\ge0$。如果 $I'=0$，由密度的严格正性及连续性可知 $v_{xx}=0$，由端点 $v_x=0$ 得 $v$ 为常数，由质量归一化得到 $\rho=1$。
 
 </div>
 <div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
 
-令 $a_n=\int\cos(n\pi x)d\mu_0$，正时间密度为 $1+2\sum_{n\ge1}a_ne^{-n^2\pi^2t}\cos(n\pi x)$。由余弦基的正交性，$D(t)=2\sum_{n\ge1}a_n^2e^{-2n^2\pi^2t}$，故对 $t\ge s>0$，逐项 $D(t)\le e^{-2\pi^2(t-s)}D(s)$；若初始密度平方可积，Parseval 允许 $s=0$。初始密度 $1+\epsilon\cos(\pi x)$（$0<|\epsilon|<1$）只有 $a_1=\epsilon/2$ 非零，$D(t)=(\epsilon^2/2)e^{-2\pi^2t}$。此例得到等号且 $D(0)>0$，更大的统一指数必在 $t>s$ 违背此精确式。因此衰减指数锐。
+令 $a_n=\int\cos(n\pi x)d\mu_0$，在正时间密度表示为 $1+2\sum_{n\ge1}a_ne^{-n^2\pi^2t}\cos(n\pi x)$。由余弦基的正交性，$D(t)=2\sum_{n\ge1}a_n^2e^{-2n^2\pi^2t}$，故对 $t\ge s>0$，逐项比较得 $D(t)\le e^{-2\pi^2(t-s)}D(s)$；若初始密度平方可积，由 Parseval 恒等式可取 $s=0$。初始密度 $1+\epsilon\cos(\pi x)$（$0<|\epsilon|<1$）只有 $a_1=\epsilon/2$ 非零，$D(t)=(\epsilon^2/2)e^{-2\pi^2t}$。此例达到等号且 $D(0)>0$，更大的统一指数必在 $t>s$ 与该恒等式矛盾。故该衰减指数为锐指数。
 
 </div>
 <div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
 
-非均匀初值必有非零余弦矩，否则矩唯一性迫使它为均匀测度。令 $n_0$ 为最小非零编号。由精确谱式，$e^{2n_0^2\pi^2t}D(t)=2a_{n_0}^2+2\sum_{n>n_0}a_n^2e^{-2(n^2-n_0^2)\pi^2t}$；对 $t\ge t_0>0$，尾部由可和指数列控制，支配收敛趋零。$w_t=\rho_t-1$ 均匀趋零且积分零，Taylor $(1+w_t)\log(1+w_t)=w_t+w_t^2/2+O(|w_t|^3)$，故 $H(t)=D(t)/2+O(\|w_t\|_\infty D(t))$，从而 $H(t)\sim a_{n_0}^2e^{-2n_0^2\pi^2t}$。另外 $\log v\le v-1$ 给 $H(t)\le\int\rho_t(\rho_t-1)=D(t)$，结合谱界只给 $H(t)\le D(s)e^{-2\pi^2(t-s)}$ 而不是 $H(s)$ 为前因子的界，因为只知道 $H(s)\le D(s)$，不能用较小的 $H(s)$ 替换右侧。
+非均匀初值必有非零余弦矩，否则余弦矩对概率测度的唯一确定性说明它应为均匀测度。令 $n_0$ 为最小的非零余弦矩编号。由精确谱式，$e^{2n_0^2\pi^2t}D(t)=2a_{n_0}^2+2\sum_{n>n_0}a_n^2e^{-2(n^2-n_0^2)\pi^2t}$；对 $t\ge t_0>0$，尾部由可求和的指数列控制，由支配收敛知该和趋零。$w_t=\rho_t-1$ 一致趋零且积分零，由 Taylor 展开 $(1+w_t)\log(1+w_t)=w_t+w_t^2/2+O(|w_t|^3)$，故 $H(t)=D(t)/2+O(\|w_t\|_\infty D(t))$，从而 $H(t)\sim a_{n_0}^2e^{-2n_0^2\pi^2t}$。另外 $\log v\le v-1$ 给 $H(t)\le\int\rho_t(\rho_t-1)=D(t)$，结合谱界仅可推出 $H(t)\le D(s)e^{-2\pi^2(t-s)}$ 而不是 $H(s)$ 为系数的界，因为只知道 $H(s)\le D(s)$，不能用较小的 $H(s)$ 替换右侧。
 
 </div>
 <div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
 
-共同部分密度 $\min(\rho,1)$ 的剩余质量为 $m=\frac12\int|\rho-1|$。先将共同部分用恒等耦合，剩余两边如果 $m>0$，将两剩余归一化概率作乘积耦合并乘以 $m$；若 $m=0$ 则已经相同。直径一使后一部分的平方运输成本至多 $m$，所以 $W_2^2\le m\le\frac12\sqrt{\int(\rho-1)^2}=\sqrt D/2$（Cauchy–Schwarz）。对 $\rho_0=1+\epsilon\cos(\pi x)$、$|\epsilon|<1$，$D(t)=\epsilon^2e^{-2\pi^2t}/2$，代入得
+共同部分密度 $\min(\rho,1)$ 的剩余质量为 $m=\frac12\int|\rho-1|$。先对共同部分作恒等耦合，若剩余部分满足 $m>0$，将两个剩余部分分别归一化后作乘积耦合，再乘以 $m$；若 $m=0$ 则两个测度已相同。由区间直径为一知后一部分的平方运输成本不超过 $m$，所以 $W_2^2\le m\le\frac12\sqrt{\int(\rho-1)^2}=\sqrt D/2$（Cauchy–Schwarz）。对 $\rho_0=1+\epsilon\cos(\pi x)$、$|\epsilon|<1$，$D(t)=\epsilon^2e^{-2\pi^2t}/2$，代入得
 $$
 W_2(\mu_t,dx)^2\le\frac{|\epsilon|}{2\sqrt2}e^{-\pi^2t},\qquad
 W_2(\mu_t,dx)\le 2^{-3/4}|\epsilon|^{1/2}e^{-\pi^2t/2}.
 $$
-这是有效上界，不要求等号成立。
+该估计为上界，并不主张其达到等号。
 
 </div>
 
@@ -6262,7 +6262,7 @@ $$
 
 <div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
 
-令 $g=f-\gamma(f)$，$\int g r\,dx=0$。定义 $w'(x)=r(x)^{-1}\int_0^x g(t)r(t)dt$，再从零积分确定 $w(0)=0$。因 $r>0$ 且足够光滑，此定义合法；$(rw')'=gr$，所以 $Lw=r^{-1}(rw')'=g$。在零端内积分为零，在一端由均值零亦为零，故两端 $w'=0$。反向若方程 $Lw=g$ 具有相应 Neumann 边界，积分 $\int g\,d\gamma=\int(rw')'dx=[rw']_0^1=0$，所以均值零是必要相容条件。
+令 $g=f-\gamma(f)$，$\int g r\,dx=0$。定义 $w'(x)=r(x)^{-1}\int_0^x g(t)r(t)dt$，再积分并选取常数使 $w(0)=0$。因 $r>0$ 且足够光滑，该定义有意义；$(rw')'=gr$，所以 $Lw=r^{-1}(rw')'=g$。在左端点积分为零，在右端点由零均值条件知积分亦为零，故两端 $w'=0$。反之，若方程 $Lw=g$ 具有相应 Neumann 边界，积分 $\int g\,d\gamma=\int(rw')'dx=[rw']_0^1=0$，故零均值是必要相容条件。
 
 </div>
 <div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
@@ -6273,35 +6273,35 @@ $$
 =\int(w'')^2r\,dx+\int (V')^2(w')^2r\,dx
 -\int V'(w'^2)'r\,dx.
 $$
-第三项分部积分的边界为 $-[V'r(w')^2]_0^1$，由两端 $w'=0$ 消失，剩余 $\int (V''r+V'r')w'^2dx$。利用 $r'=-V'r$，该项等于 $\int(V''-(V')^2)w'^2d\gamma$。和原平方项恰好相消含 $(V')^2$ 的部分，得到 $\int(Lw)^2d\gamma=\int(w'')^2d\gamma+\int V''(w')^2d\gamma$。若缺少边界条件，不能忽略原来该边界项。
+第三项分部积分产生的边界项为 $-[V'r(w')^2]_0^1$，由于两端 $w'=0$ 消失，剩余 $\int (V''r+V'r')w'^2dx$。利用 $r'=-V'r$，该项等于 $\int(V''-(V')^2)w'^2d\gamma$。与平方展开式第二项中的 $(V')^2$ 项相消，得到 $\int(Lw)^2d\gamma=\int(w'')^2d\gamma+\int V''(w')^2d\gamma$。若缺少边界条件，不能忽略上述边界项。
 
 </div>
 <div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
 
-由 $g=Lw$、Neumann 弱分部积分和 $g'=f'$，
+由 $g=Lw$、Neumann 边界条件下的分部积分公式和 $g'=f'$，
 $$
 \operatorname{Var}_\gamma(f)=\int g^2d\gamma=-\int f'w'd\gamma
 \le\left(\int(f')^2/V''d\gamma\right)^{1/2}
 \left(\int V''(w')^2d\gamma\right)^{1/2}.
 $$
-第二个平方根由上一题不超过 $\operatorname{Var}_\gamma(f)^{1/2}$。非零方差时除以它并平方，得到 Brascamp–Lieb 界，零方差显然成立。若 $V''\ge\kappa>0$，则右边 $\le\kappa^{-1}\int(f')^2d\gamma$。对于非恒定光滑 $f$，若第一界取等号，则上述 Bochner 比较必须等号，因而 $\int(w'')^2d\gamma=0$。$w''$ 连续、$r>0$，所以 $w''=0$，$w'$ 常数且端点零，故 $w'=0$、$g=Lw=0$，矛盾。故光滑非恒定函数不能达到此等号。
+由上一题知第二个平方根不超过 $\operatorname{Var}_\gamma(f)^{1/2}$。方差非零时，两边同除以方差的平方根再平方，得到 Brascamp–Lieb 界，方差为零时直接成立。若 $V''\ge\kappa>0$，则右边 $\le\kappa^{-1}\int(f')^2d\gamma$。对于非恒定光滑 $f$，若第一界取等号，则上述 Bochner 恒等式导出的估计必须达到等号，因而 $\int(w'')^2d\gamma=0$。$w''$ 连续、$r>0$，故 $w''=0$，$w'$ 常数且端点零，故 $w'=0$、$g=Lw=0$，矛盾。故光滑非恒定函数不能达到此等号。
 
 </div>
 <div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
 
-令 $\bar f=\int_0^1f dx$。加权方差是关于常数 $c$ 的最小平方误差，因此
+令 $\bar f=\int_0^1f dx$。加权方差是在所有常数 $c$ 中所取的最小平方误差，因此
 $$
 \operatorname{Var}_\gamma(f)\le\int(f-\bar f)^2r\,dx
 \le r_{\max}\int(f-\bar f)^2dx
 \le(r_{\max}/\pi^2)\int(f')^2dx
 \le\frac{r_{\max}}{\pi^2r_{\min}}\int(f')^2d\gamma.
 $$
-无权 Neumann 常数来自所给区间 Poincaré 定理；若 $V$ 常，则 $r=1$，取 $f=\cos\pi x$ 有无权均值零，方差 $1/2$、梯度能量 $\pi^2/2$，故常数 $1/\pi^2$ 锐。一般 $r_{\max}/r_{\min}=e^{\max V-\min V}$，得到谱隙下界 $\pi^2e^{-\operatorname{osc}V}$。
+无权 Neumann Poincaré 常数由本章的区间不等式得到；若 $V$ 常，则 $r=1$，取 $f=\cos\pi x$ 的无权均值为零，方差 $1/2$、梯度能量 $\pi^2/2$，故常数 $1/\pi^2$ 为锐常数。一般 $r_{\max}/r_{\min}=e^{\max V-\min V}$，得到谱隙下界 $\pi^2e^{-\operatorname{osc}V}$。
 
 </div>
 <div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
 
-设 $D(t)=\int(h_t-1)^2d\gamma$，光滑热流 $\partial_t h=Lh$、两端导数零且质量一。求导并分部积分得 $D'=2\int(h-1)Lh\,d\gamma=-2\int(h')^2d\gamma\le-2\lambda_0D$，其中 $\lambda_0$ 是本章任一谱隙下界（方差恰 $D$）。乘积分因子得 $D(t)\le e^{-2\lambda_0(t-s)}D(s)$。若 $V=x^2/2$，有 $V''=1$，曲率下界 $\kappa=1$；又 $\operatorname{osc}(V)=1/2$，第二下界 $\pi^2e^{-1/2}>1$（例如 $\pi>3,e^{1/2}<2$），故第二项在此更强，可取 $\lambda_0=\pi^2e^{-1/2}$。
+设 $D(t)=\int(h_t-1)^2d\gamma$。对于光滑热流 $\partial_t h=Lh$，两端导数为零且质量为一，对时间求导并作分部积分得到 $D'=2\int(h-1)Lh\,d\gamma=-2\int(h')^2d\gamma\le-2\lambda_0D$，其中 $\lambda_0$ 是本章任一谱隙下界（方差恰 $D$）。乘以积分因子得 $D(t)\le e^{-2\lambda_0(t-s)}D(s)$。若 $V=x^2/2$，有 $V''=1$，曲率下界 $\kappa=1$；又 $\operatorname{osc}(V)=1/2$，第二个下界 $\pi^2e^{-1/2}>1$（例如 $\pi>3,e^{1/2}<2$），故第二个下界较大，可取 $\lambda_0=\pi^2e^{-1/2}$。
 
 </div>
 
@@ -6309,12 +6309,12 @@ $$
 
 <div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
 
-$r$ 有正的有限上下界，故 $a(u,v)=\int(uv+u'v')d\gamma$ 给与通常 $H^1$ 等价的 Hilbert 内积。对 $f\in L^2(\gamma)$，$v\mapsto\langle f,v\rangle_\gamma$ 有界，Riesz 给唯一 $Kf$ 使 $a(Kf,v)=\langle f,v\rangle_\gamma$。取 $v=Kf$ 得 $\|Kf\|_\mathcal V\le\|f\|_\gamma$。以 $Kf,Kg$ 相互作测试，得 $\langle f,Kg\rangle_\gamma=\langle Kf,g\rangle_\gamma$，所以自伴；$\langle f,Kf\rangle_\gamma=a(Kf,Kf)\ge0$，若 $Kf=0$，则 $f$ 与稠密 $H^1$ 正交，故 $f=0$。紧性来自单位球的像在 $H^1$ 有界；一维绝对连续代表满足 $\|u\|_\infty\le\|u\|_2+\|u'\|_2$、$|u(x)-u(y)|\le\|u'\|_2|x-y|^{1/2}$，故由 Arzelà–Ascoli 相对紧于 $C([0,1])$，进而在 $L^2(\gamma)$ 相对紧。
+$r$ 具有严格正下界和有限上界，故 $a(u,v)=\int(uv+u'v')d\gamma$ 给出与通常 $H^1$ 等价的 Hilbert 内积。对 $f\in L^2(\gamma)$，$v\mapsto\langle f,v\rangle_\gamma$ 有界，由 Riesz 表示定理存在唯一 $Kf$ 使 $a(Kf,v)=\langle f,v\rangle_\gamma$。取 $v=Kf$ 得 $\|Kf\|_\mathcal V\le\|f\|_\gamma$。以 $Kf,Kg$ 互为测试函数，得 $\langle f,Kg\rangle_\gamma=\langle Kf,g\rangle_\gamma$，故算子自伴；$\langle f,Kf\rangle_\gamma=a(Kf,Kf)\ge0$，若 $Kf=0$，则 $f$ 与稠密子空间 $H^1$ 正交，故 $f=0$。紧性来自单位球的像在 $H^1$ 有界；一维绝对连续代表满足 $\|u\|_\infty\le\|u\|_2+\|u'\|_2$、$|u(x)-u(y)|\le\|u'\|_2|x-y|^{1/2}$，由 Arzelà–Ascoli 定理，在 $C([0,1])$中相对紧，因而在 $L^2(\gamma)$ 相对紧。
 
 </div>
 <div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
 
-$K$ 为正、单射的紧自伴算子，故正交归一特征基 $\phi_j$ 在 $L^2(\gamma)$ 完备，$\mu_j>0$ 且 $\mu_j\le1$。令 $\lambda_j=\mu_j^{-1}-1$，由定义 $K\phi_j=\mu_j\phi_j$ 给 $\int\phi_j'v' d\gamma=\lambda_j\int\phi_jv d\gamma$。对内部紧支撑测试，分布方程 $(r\phi_j')'=-\lambda_jr\phi_j$ 的右边连续（$\phi_j\in H^1\subset C$），故 $r\phi_j'\in C^1$，正密度给 $\phi_j\in C^2$。对一般测试分部积分，边界项 $[r\phi_j'v]_0^1=0$，独立选端点值即 $\phi_j'(0)=\phi_j'(1)=0$。因此 $L\phi_j=-\lambda_j\phi_j$。若 $u\in\mathcal V$ 与所有 $\phi_j$ 在能量内积下正交，则 $0=a(u,\phi_j)=(1+\lambda_j)\langle u,\phi_j\rangle_\gamma$，所有 $L^2$ 系数为零使 $u=0$，故有限张成在 $\mathcal V$ 稠密。由 $H^1$ 连续嵌入 $C$、光滑函数一致稠密于 $C$，有限张成亦在 $C$ 中一致稠密。
+$K$ 为正、单射的紧自伴算子，故存在正交归一特征基 $\phi_j$ 在 $L^2(\gamma)$ 完备，$\mu_j>0$ 且 $\mu_j\le1$。令 $\lambda_j=\mu_j^{-1}-1$，由特征值方程 $K\phi_j=\mu_j\phi_j$ 得到 $\int\phi_j'v' d\gamma=\lambda_j\int\phi_jv d\gamma$。对区间内部紧支撑的测试函数，分布方程 $(r\phi_j')'=-\lambda_jr\phi_j$ 的右边连续（$\phi_j\in H^1\subset C$），故 $r\phi_j'\in C^1$，由密度严格正可得 $\phi_j\in C^2$。对一般测试函数分部积分，边界项 $[r\phi_j'v]_0^1=0$，两端的测试函数值可独立指定，故 $\phi_j'(0)=\phi_j'(1)=0$。因此 $L\phi_j=-\lambda_j\phi_j$。若 $u\in\mathcal V$ 与所有 $\phi_j$ 在能量内积下正交，则 $0=a(u,\phi_j)=(1+\lambda_j)\langle u,\phi_j\rangle_\gamma$，由于全部 $L^2$ Fourier 系数为零， $u=0$，因此特征函数有限线性组合构成的子空间在 $\mathcal V$ 稠密。由 $H^1$ 连续嵌入 $C$、光滑函数一致稠密于 $C$，该子空间亦在 $C$ 中一致稠密。
 
 </div>
 <div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
@@ -6329,12 +6329,12 @@ $$
 \|P_th_0-1\|_\gamma^2=\sum_{j\ge1}e^{-2\lambda_jt}|\langle h_0,\phi_j\rangle_\gamma|^2
 \le e^{-2\lambda_1t}\|h_0-1\|_\gamma^2 .
 $$
-零特征值只对应常数，因为 $\lambda=0$ 的弱特征方程取 $v=\phi$ 就得导数平方积分零。每个非零特征函数零均值，上一章的 Poincaré 常数使 $\lambda_j\ge\lambda_0^{\rm lb}>0$。最小正特征值存在（预解谱 $K$ 紧，非零特征值有限重并趋零）。取初始密度 $h_0=1+\epsilon\phi_1$，$\phi_1$ 连续有界且零均值，故充分小非零 $\epsilon$ 保证正且质量一，误差平方正好 $\epsilon^2 e^{-2\lambda_1t}$，达到该统一衰减率。
+零特征值只对应常数，因为 $\lambda=0$ 的弱特征方程取 $v=\phi$ 就得导数平方积分零。每个与正特征值对应的特征函数均为零均值，由上一章 Poincaré 不等式得 $\lambda_j\ge\lambda_0^{\rm lb}>0$。最小正特征值存在（预解谱 $K$ 紧，每个非零特征值重数有限，且正特征值列趋于零）。取初始相对密度 $h_0=1+\epsilon\phi_1$，$\phi_1$ 连续有界且零均值，故充分小非零 $\epsilon$ 保证正且质量一，误差平方正好 $\epsilon^2 e^{-2\lambda_1t}$，故该统一衰减指数为锐指数。
 
 </div>
 <div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
 
-对 $C^2$ 测试 $\psi$ 且 $\psi'$ 两端零，分部积分给 $\langle L\psi,\phi_j\rangle_\gamma=-\lambda_j\langle\psi,\phi_j\rangle_\gamma$。对 $h_v=P_vh_0$ 的有限谱截断，把各项指数求导并积分，得 $\langle h_t,\psi\rangle_\gamma-\langle h_s,\psi\rangle_\gamma=\int_s^t\langle h_v,L\psi\rangle_\gamma dv$ 的相应有限和式。截断误差在非负时间上一致 $L^2$ 控制（初值谱尾范数），所以可传极限，得全弱方程。对任一满足同一弱方程的概率曲线，以 $\phi_j$ 作测试，得各矩 $c_j(t)=\int\phi_jd\mu_t$ 满足 $c_j(t)-c_j(s)=-\lambda_j\int_s^t c_j(v)dv$，故唯一值 $c_j(t)=e^{-\lambda_jt}c_j(0)$。特征函数有限张成在连续函数中一致稠密，两个概率若所有这些矩相同则所有连续测试积分相同，从而测度相同。平方可积非负初值的熵有限，因为 $z\log z\le z^2$ 对 $z\ge1$ 且负部有界，故第103、104章的 JKO 极限存在并满足同一弱式，由唯一性等于谱半群曲线。
+对 $C^2$ 测试 $\psi$ 且 $\psi'$ 两端零，由分部积分得到 $\langle L\psi,\phi_j\rangle_\gamma=-\lambda_j\langle\psi,\phi_j\rangle_\gamma$。对 $h_v=P_vh_0$ 的有限谱部分和，可以对各项指数求导并积分，得 $\langle h_t,\psi\rangle_\gamma-\langle h_s,\psi\rangle_\gamma=\int_s^t\langle h_v,L\psi\rangle_\gamma dv$ 相应的有限和恒等式。截断误差在非负时间上一致具有 $L^2$ 范数上界（初值谱尾范数），故可取极限得到完整弱积分方程。对任一满足同一弱方程的概率曲线，以 $\phi_j$ 作测试函数，得各矩 $c_j(t)=\int\phi_jd\mu_t$ 满足 $c_j(t)-c_j(s)=-\lambda_j\int_s^t c_j(v)dv$，故唯一确定为 $c_j(t)=e^{-\lambda_jt}c_j(0)$。特征函数有限线性组合构成的子空间在连续函数中一致稠密，若两个概率测度所有这些矩相同则其所有连续测试函数的积分相同，从而测度相同。平方可积非负初值的熵有限，因为 $z\log z\le z^2$ 对 $z\ge1$ 且负部有界，故第103、104章的 JKO 极限存在并满足同一弱式，由唯一性等于谱半群曲线。
 
 </div>
 
