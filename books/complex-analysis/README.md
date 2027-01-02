@@ -203,7 +203,7 @@
 178. [Lattès 旋转向量集与周期闭合](178_lattes_rotation_set_rate_domain_periodic_closing.md)
 179. [Lattès 周期轨道压力与暴露面选择](179_lattes_periodic_pressure_exposed_face_zero_temperature.md)
 180. [Lattès 有限长度压力与周期点偏差计数](180_lattes_uniform_finite_pressure_periodic_deviation_counts.md)
-181. [第一百八十一章 Lattès 同时大倾斜与长轨道极限的暴露面选择](181_lattes_joint_large_tilt_long_orbit_exposed_face_selection.md)
+181. [Lattès 大倾斜与长轨道的联合极限及暴露面选择](181_lattes_joint_large_tilt_long_orbit_exposed_face_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
