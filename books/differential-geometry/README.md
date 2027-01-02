@@ -115,15 +115,15 @@
 83. [反向热核、Huisken 单调性与 Gaussian 密度](83_backward_heat_kernel_monotonicity_and_gaussian_density.md)
 
 84. [图像平均曲率流的梯度估计与比较原理](84_graphical_mean_curvature_flow_gradient_and_comparison.md)
-85. [两张互不接触的曲面为何不能碰到一起](85_hypersurface_avoidance_and_higher_codimension_counterexample.md)
+85. [超曲面平均曲率流的避免原理及高余维反例](85_hypersurface_avoidance_and_higher_codimension_counterexample.md)
 
-86. [让度量从内在曲率出发演化，体积与标量曲率怎样改变](86_ricci_flow_scalar_curvature_volume_and_normalization.md)
-87. [二维度量只改变比例时，为什么曲率会朝同一个负常数靠近](87_surface_ricci_flow_conformal_energy_and_negative_curvature.md)
+86. [Ricci 流的标量曲率、体积演化及归一化](86_ricci_flow_scalar_curvature_volume_and_normalization.md)
+87. [曲面 Ricci 流的共形方程、能量与负曲率比较](87_surface_ricci_flow_conformal_energy_and_negative_curvature.md)
 
-88. [为什么 Ricci 流看起来像热方程，却必须先处理坐标自由度](88_ricci_flow_principal_symbol_and_deturck_gauge.md)
-89. [不仅要知道曲率的和，还要知道每个方向怎样演化](89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md)
+88. [Ricci 流的主符号与 DeTurck 规范](88_ricci_flow_principal_symbol_and_deturck_gauge.md)
+89. [Ricci 张量演化及三维零特征值反应](89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md)
 
-90. [一个曲率张量第一次失去非负性时，可以选择哪个方向来比较](90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md)
+90. [三维 Ricci 流的张量最大值原理及曲率夹挤](90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md)
 91. [三维截面曲率的三个主分量能否一起保持非负](91_three_dimensional_sectional_curvature_operator_and_preservation.md)
 
 92. [当空间本身也在 Ricci 流下变化，热方程的梯度为何反而容易控制](92_coupled_heat_equation_bochner_cancellation_and_gradient_estimates.md)

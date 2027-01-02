@@ -436,32 +436,32 @@
     {
       "id": "hypersurface-avoidance-and-higher-codimension-counterexample",
       "file": "85_hypersurface_avoidance_and_higher_codimension_counterexample.md",
-      "title": "第八十五章　两张互不接触的曲面为何不能碰到一起"
+      "title": "第八十五章　超曲面平均曲率流的避免原理及高余维反例"
     },
     {
       "id": "ricci-flow-scalar-curvature-volume-and-normalization",
       "file": "86_ricci_flow_scalar_curvature_volume_and_normalization.md",
-      "title": "第八十六章　让度量从内在曲率出发演化，体积与标量曲率怎样改变"
+      "title": "第八十六章　Ricci 流的标量曲率、体积演化及归一化"
     },
     {
       "id": "surface-ricci-flow-conformal-energy-and-negative-curvature",
       "file": "87_surface_ricci_flow_conformal_energy_and_negative_curvature.md",
-      "title": "第八十七章　二维度量只改变比例时，为什么曲率会朝同一个负常数靠近"
+      "title": "第八十七章　曲面 Ricci 流的共形方程、能量与负曲率比较"
     },
     {
       "id": "ricci-flow-principal-symbol-and-deturck-gauge",
       "file": "88_ricci_flow_principal_symbol_and_deturck_gauge.md",
-      "title": "第八十八章　为什么 Ricci 流看起来像热方程，却必须先处理坐标自由度"
+      "title": "第八十八章　Ricci 流的主符号与 DeTurck 规范"
     },
     {
       "id": "ricci-tensor-evolution-and-three-dimensional-null-eigenvalue",
       "file": "89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md",
-      "title": "第八十九章　不仅要知道曲率的和，还要知道每个方向怎样演化"
+      "title": "第八十九章　Ricci 张量演化及三维零特征值反应"
     },
     {
       "id": "three-dimensional-ricci-tensor-maximum-principle-and-pinching",
       "file": "90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md",
-      "title": "第九十章　一个曲率张量第一次失去非负性时，可以选择哪个方向来比较"
+      "title": "第九十章　三维 Ricci 流的张量最大值原理及曲率夹挤"
     },
     {
       "id": "three-dimensional-sectional-curvature-operator-and-preservation",
