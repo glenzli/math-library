@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 395" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">边界秩退化序列的足够小误差与发散分解项</title>
+<desc id="figure-description">在七个 ε 等于二的负整数次幂的节点上，用对数刻度绘制误差平方 3ε²+ε⁴ 与两项范数平方 (1+ε²)³/ε²、1/ε²。ε 减小时误差趋零，而两分解项范数逐渐发散。图采用精确有理数样本，不以连线表示额外采样。</desc>
+<rect x="0" y="0" width="920" height="395" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="24.00" y="30.00" font-size="20" text-anchor="start" fill="#234052" font-weight="600">边界秩退化：逼近误差与分解项范数</text>
+<text x="24.00" y="53.00" font-size="14" text-anchor="start" fill="#234052">取 ε = 2⁻ʲ（j=1,…,7），纵轴为范数平方的以 2 为底对数。</text>
+<rect x="20" y="69" width="432" height="286" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<text x="236.00" y="92.00" font-size="17" text-anchor="middle" fill="#234052" font-weight="600">误差平方 3ε² + ε⁴</text>
+<line x1="85.00" y1="300.00" x2="403.00" y2="300.00" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="304.00" font-size="12" text-anchor="end" fill="#5d707d">-14</text>
+<line x1="85.00" y1="265.50" x2="403.00" y2="265.50" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="269.50" font-size="12" text-anchor="end" fill="#5d707d">-11</text>
+<line x1="85.00" y1="231.00" x2="403.00" y2="231.00" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="235.00" font-size="12" text-anchor="end" fill="#5d707d">-8</text>
+<line x1="85.00" y1="196.50" x2="403.00" y2="196.50" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="200.50" font-size="12" text-anchor="end" fill="#5d707d">-5</text>
+<line x1="85.00" y1="162.00" x2="403.00" y2="162.00" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="166.00" font-size="12" text-anchor="end" fill="#5d707d">-2</text>
+<line x1="85.00" y1="127.50" x2="403.00" y2="127.50" stroke="#dce5e9" stroke-width="1" />
+<text x="76.00" y="131.50" font-size="12" text-anchor="end" fill="#5d707d">1</text>
+<line x1="85.00" y1="300.00" x2="408.00" y2="300.00" stroke="#91a5af" stroke-width="1.4" />
+<line x1="85.00" y1="300.00" x2="85.00" y2="113.00" stroke="#91a5af" stroke-width="1.4" />
+<line x1="85.00" y1="300.00" x2="85.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="85.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">1</text>
+<line x1="138.00" y1="300.00" x2="138.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="138.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">2</text>
+<line x1="191.00" y1="300.00" x2="191.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="191.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">3</text>
+<line x1="244.00" y1="300.00" x2="244.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="244.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">4</text>
+<line x1="297.00" y1="300.00" x2="297.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="297.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">5</text>
+<line x1="350.00" y1="300.00" x2="350.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="350.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">6</text>
+<line x1="403.00" y1="300.00" x2="403.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="403.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">7</text>
+<text x="76.00" y="107.00" font-size="12" text-anchor="end" fill="#5d707d">log₂(·)</text>
+<text x="419.00" y="320.00" font-size="13" text-anchor="start" fill="#234052">j</text>
+<line x1="85.00" y1="142.44" x2="138.00" y2="166.43" stroke="#2a718c" stroke-width="2.5" />
+<line x1="138.00" y1="166.43" x2="191.00" y2="189.69" stroke="#2a718c" stroke-width="2.5" />
+<line x1="191.00" y1="189.69" x2="244.00" y2="212.75" stroke="#2a718c" stroke-width="2.5" />
+<line x1="244.00" y1="212.75" x2="297.00" y2="235.77" stroke="#2a718c" stroke-width="2.5" />
+<line x1="297.00" y1="235.77" x2="350.00" y2="258.77" stroke="#2a718c" stroke-width="2.5" />
+<line x1="350.00" y1="258.77" x2="403.00" y2="281.77" stroke="#2a718c" stroke-width="2.5" />
+<circle cx="85.00" cy="142.44" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="138.00" cy="166.43" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="191.00" cy="189.69" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="244.00" cy="212.75" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="297.00" cy="235.77" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="350.00" cy="258.77" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<circle cx="403.00" cy="281.77" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<text x="236.00" y="343.00" font-size="14" text-anchor="middle" fill="#234052">ε → 0 时逼近误差趋零</text>
+<rect x="468" y="69" width="432" height="286" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<text x="684.00" y="92.00" font-size="17" text-anchor="middle" fill="#234052" font-weight="600">两纯幂项的范数平方</text>
+<line x1="533.00" y1="288.50" x2="851.00" y2="288.50" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="292.50" font-size="12" text-anchor="end" fill="#5d707d">0</text>
+<line x1="533.00" y1="254.00" x2="851.00" y2="254.00" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="258.00" font-size="12" text-anchor="end" fill="#5d707d">3</text>
+<line x1="533.00" y1="219.50" x2="851.00" y2="219.50" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="223.50" font-size="12" text-anchor="end" fill="#5d707d">6</text>
+<line x1="533.00" y1="185.00" x2="851.00" y2="185.00" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="189.00" font-size="12" text-anchor="end" fill="#5d707d">9</text>
+<line x1="533.00" y1="150.50" x2="851.00" y2="150.50" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="154.50" font-size="12" text-anchor="end" fill="#5d707d">12</text>
+<line x1="533.00" y1="116.00" x2="851.00" y2="116.00" stroke="#dce5e9" stroke-width="1" />
+<text x="524.00" y="120.00" font-size="12" text-anchor="end" fill="#5d707d">15</text>
+<line x1="533.00" y1="300.00" x2="856.00" y2="300.00" stroke="#91a5af" stroke-width="1.4" />
+<line x1="533.00" y1="300.00" x2="533.00" y2="113.00" stroke="#91a5af" stroke-width="1.4" />
+<line x1="533.00" y1="300.00" x2="533.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="533.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">1</text>
+<line x1="586.00" y1="300.00" x2="586.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="586.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">2</text>
+<line x1="639.00" y1="300.00" x2="639.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="639.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">3</text>
+<line x1="692.00" y1="300.00" x2="692.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="692.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">4</text>
+<line x1="745.00" y1="300.00" x2="745.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="745.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">5</text>
+<line x1="798.00" y1="300.00" x2="798.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="798.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">6</text>
+<line x1="851.00" y1="300.00" x2="851.00" y2="305.00" stroke="#91a5af" stroke-width="1" />
+<text x="851.00" y="320.00" font-size="12" text-anchor="middle" fill="#234052">7</text>
+<text x="524.00" y="107.00" font-size="12" text-anchor="end" fill="#5d707d">log₂(·)</text>
+<text x="867.00" y="320.00" font-size="13" text-anchor="start" fill="#234052">j</text>
+<line x1="533.00" y1="254.39" x2="586.00" y2="239.48" stroke="#b85c26" stroke-width="2.5" />
+<line x1="586.00" y1="239.48" x2="639.00" y2="218.73" stroke="#b85c26" stroke-width="2.5" />
+<line x1="639.00" y1="218.73" x2="692.00" y2="196.31" stroke="#b85c26" stroke-width="2.5" />
+<line x1="692.00" y1="196.31" x2="745.00" y2="173.45" stroke="#b85c26" stroke-width="2.5" />
+<line x1="745.00" y1="173.45" x2="798.00" y2="150.49" stroke="#b85c26" stroke-width="2.5" />
+<line x1="798.00" y1="150.49" x2="851.00" y2="127.50" stroke="#b85c26" stroke-width="2.5" />
+<circle cx="533.00" cy="254.39" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="586.00" cy="239.48" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="639.00" cy="218.73" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="692.00" cy="196.31" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="745.00" cy="173.45" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="798.00" cy="150.49" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<circle cx="851.00" cy="127.50" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<line x1="533.00" y1="265.50" x2="586.00" y2="242.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="586.00" y1="242.50" x2="639.00" y2="219.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="639.00" y1="219.50" x2="692.00" y2="196.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="692.00" y1="196.50" x2="745.00" y2="173.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="745.00" y1="173.50" x2="798.00" y2="150.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<line x1="798.00" y1="150.50" x2="851.00" y2="127.50" stroke="#328267" stroke-width="2.5" stroke-dasharray="6 3"/>
+<rect x="528.8" y="261.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="581.8" y="238.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="634.8" y="215.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="687.8" y="192.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="740.8" y="169.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="793.8" y="146.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<rect x="846.8" y="123.3" width="8.4" height="8.4" rx="1" fill="#328267" stroke="white"/>
+<text x="684.00" y="343.00" font-size="14" text-anchor="middle" fill="#234052">ε → 0 时两项范数均趋于无穷大</text>
+<circle cx="63.00" cy="377.00" r="5" fill="#2a718c" stroke="white" stroke-width="1.4"/>
+<text x="76.00" y="382.00" font-size="13" text-anchor="start" fill="#234052">‖Tε − W‖²</text>
+<circle cx="490.00" cy="377.00" r="5" fill="#b85c26" stroke="white" stroke-width="1.4"/>
+<text x="503.00" y="382.00" font-size="13" text-anchor="start" fill="#234052">(1+ε²)³/ε²</text>
+<rect x="644" y="372" width="9" height="9" rx="1" fill="#328267" stroke="white"/>
+<text x="663.00" y="382.00" font-size="13" text-anchor="start" fill="#234052">1/ε²</text>
+<text x="890.00" y="382.00" font-size="12" text-anchor="end" fill="#627681">点间线仅引导视线</text>
+</g>
+</svg>
