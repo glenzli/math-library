@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="452" viewBox="0 0 720 452" role="img" aria-label="三维超曲面归一主曲率的正性三角形，Q等于二分之一的圆内接三角形，Q小于二分之一位于其内部">
+<title>三维超曲面的主曲率夹挤几何</title>
+<rect width="720" height="452" fill="white"/>
+<g font-family="system-ui,sans-serif" fill="#253447" font-size="15">
+<text x="28" y="31" font-size="21" font-weight="600">三维夹挤：αᵢ = λᵢ/H，α₁+α₂+α₃=1</text>
+<path d="M284.00000,67.00000 L104.00000,378.76915 L464.00000,378.76915 Z" stroke="#73818e" stroke-width="1.6" fill="#edf3f6"/>
+<circle cx="284.00000" cy="274.84610" r="103.92305" stroke="#b26735" stroke-width="2.5" fill="#f4e5d5" fill-opacity=".70"/>
+<circle cx="284.00000" cy="274.84610" r="65.72671" stroke="#17776c" stroke-width="2.5" fill="#d5ebe5"/>
+<path d="M284.00000,67.00000 L284.00000,378.76915 M104.00000,378.76915 L374.00000,222.88457 M464.00000,378.76915 L194.00000,222.88457" stroke="#8ea1ab" stroke-opacity=".65" stroke-dasharray="4 6" fill="none"/>
+<circle cx="284.00000" cy="378.76915" r="4.7" fill="#b26735"/><circle cx="374.00000" cy="222.88457" r="4.7" fill="#b26735"/><circle cx="194.00000" cy="222.88457" r="4.7" fill="#b26735"/>
+<circle cx="284.00000" cy="274.84610" r="4.7" fill="#253447"/>
+<g font-size="14" text-anchor="middle"><text x="284" y="56">(1,0,0)</text>
+<text x="103" y="399">(0,1,0)</text><text x="464" y="399">(0,0,1)</text>
+<text x="252" y="371">(0,½,½)</text>
+<text x="155" y="216">(½,½,0)</text>
+<text x="408" y="216">(½,0,½)</text>
+<text x="284" y="260" font-size="12" font-weight="600">球面比例</text>
+</g>
+<g font-size="14"><text x="490" y="92" font-weight="600">Q = ∑αᵢ²</text>
+<path d="M490 125h30" stroke="#17776c" stroke-width="3"/><text x="526" y="130">Q = 0.4</text>
+<path d="M490 157h30" stroke="#b26735" stroke-width="3"/><text x="526" y="162">Q = 1/2</text>
+<path d="M490 189h30" stroke="#73818e" stroke-width="1.6"/><text x="526" y="194">αᵢ = 0 的边界</text>
+<circle cx="505" cy="220" r="4.7" fill="#253447"/><text x="526" y="224">Q = 1/3</text>
+<text x="490" y="264">有色圆盘位于正性三角形内；</text>
+<text x="490" y="285">临界圆与三边仅相切于中点，</text>
+<text x="490" y="306">对应一个主曲率为零。</text>
+</g>
+<text x="28" y="435" font-size="13" fill="#536678">按 α₁+α₂+α₃=1 平面中的 Euclidean 距离等比例绘制，圆心是 (⅓,⅓,⅓)。</text>
+</g></svg>

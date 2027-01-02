@@ -125,6 +125,10 @@ $$
 $$
 左端严格为正；在 $q_0=1/m$ 时上下界重合为 $1/m$，在临界阈值时左端退化为零。
 
+![三维超曲面的归一主曲率平面及临界夹挤圆](figures/82_normalized_principal_curvature_pinching.svg)
+
+在 $m=3$ 时，令 $\alpha_i=\lambda_i/H$，平面 $\sum_i\alpha_i=1$ 内的非负主曲率组成等边三角形，且 $Q=\sum_i\alpha_i^2=1/3+\sum_i(\alpha_i-1/3)^2$。因此给定 $Q$ 的等值线是以 $(1/3,1/3,1/3)$ 为中心的圆；$Q=1/2$ 的圆恰与三条边相切于中点（临界主曲率列表）。严格夹挤 $Q<1/2$ 的区域位于三角形内部。此图说明维数三的点态代数条件，不预断言空间上每个点的曲率都能实现任意给定列表。
+
 对 $m\ge2$，Cauchy–Schwarz 给 $Q\ge1/m$。如果某个主曲率 $\lambda_1\le0$，其余项的和为 $H-\lambda_1\ge H>0$，故
 $$
  S\ge\sum_{i=2}^m\lambda_i^2
