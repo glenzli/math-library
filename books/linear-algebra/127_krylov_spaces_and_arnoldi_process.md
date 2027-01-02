@@ -8,11 +8,12 @@
 $$
 \mathcal K_k(A,b)=\operatorname{span}\{b,Ab,\ldots,A^{k-1}b\},
 $$
-并令 $\mathcal K_0(A,b)=\{0\}$。称这些空间为由 $A,b$ 生成的 Krylov 子空间。显然它们嵌套，且
+并令 $\mathcal K_0(A,b)=\{0\}$。称这些空间为由 $A,b$ 生成的 Krylov 子空间。显然它们嵌套，并且对每个 $k\ge1$，
 $$
 \mathcal K_{k+1}=\mathcal K_k+A\mathcal K_k.
 \tag{127.1}
 $$
+零阶情形需单独处理：$\mathcal K_0=\{0\}$ 而 $\mathcal K_1=\operatorname{span}\{b\}\ne\{0\}$。
 
 **命题 127.1。** 存在唯一整数 $s\in\{1,\ldots,n\}$，使 $b,Ab,\ldots,A^{s-1}b$ 线性无关而 $A^sb\in\mathcal K_s$。此时 $\mathcal K_s$ 是 $A$ 的不变子空间，且 $\mathcal K_k=\mathcal K_s$ 对所有 $k\ge s$ 都成立。对任意 $1\le k\le s$，有 $\dim\mathcal K_k=k$。
 
