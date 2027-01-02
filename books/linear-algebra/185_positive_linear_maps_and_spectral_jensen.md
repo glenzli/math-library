@@ -14,7 +14,7 @@ $$
 
 若 $\Phi$ 保单位，从 $aI_n\preceq T\preceq bI_n$ 可推出 $aI_m\preceq\Phi(T)\preceq bI_m$。因此当 $T$ 的谱位于某个实区间 $I$，$\Phi(T)$ 的谱也在这个区间内（取 $a,b$ 为 $T$ 的最小、最大特征值）。故定义于该区间的谱函数亦可作用于输出矩阵。
 
-例如，对任意 $S\in\mathbb C^{n\times m}$，$\Phi(T)=S^*TS$ 为正映射，且当 $S^*S=I_m$ 时保单位；转置 $\Phi(T)=T^{\mathsf T}$ 也是保单位的正线性映射，因为对于半正定 $T$, $T^{\mathsf T}=\overline T\succeq0$。后者并不是一般合同和的例子，下一章会给出严格区分方法。
+例如，对任意 $S\in\mathbb C^{n\times m}$，$\Phi(T)=S^*TS$ 为正映射，且当 $S^*S=I_m$ 时保单位；转置 $\Phi(T)=T^{\mathsf T}$ 也是保单位的正线性映射，因为对于半正定 $T$, $T^{\mathsf T}=\overline T\succeq0$。当 $n\ge2$ 时，转置不能写成有限合同和，下一章会给出严格区分方法；当 $n=1$ 时，转置就是恒等映射，本身具有单项合同表示。
 
 ## 185.2 从谱投影构造一次等距压缩
 
