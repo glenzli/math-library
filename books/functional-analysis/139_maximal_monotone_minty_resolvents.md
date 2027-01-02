@@ -16,7 +16,7 @@ $$
 $$
 则 $(x,a)$ 已属于图。必要性由将该点加入原图得到；充分性则由任意严格的单调扩张必包含此类新点得到。
 
-例如正半定有界自伴算子 $A=B$ 单调；闭凸集 $C\ne\varnothing$ 的法锥关系
+例如设 $B:H\to H$ 为有界自伴正半定线性算子（即 $\langle Bx,x\rangle\ge0$ 对所有 $x\in H$ 成立），则 $\langle x-y,Bx-By\rangle=\langle x-y,B(x-y)\rangle\ge0$，故单值关系 $A=B$ 单调。又设 $C\subset H$ 为非空闭凸集，定义其法锥关系
 $$
 N_C(x)=\{a\in H:\langle a,y-x\rangle\le0\text{ 对所有 }y\in C\},\quad x\in C,
 $$
@@ -46,13 +46,13 @@ $$
 $$
 \Phi(v)=\max_i(\|v-v_i\|^2-r_i^2).
 $$
-投影到有限维线性空间 $\operatorname{span}\{v_i\}$ 不增大任何一项距离，故只需在其中求取极小点 $v_*$；强制性及连续性保证最小点存在。称在极小点处达到最大值的指标 $i$ 为活动指标。下证 $v_*$ 属于活动点的凸包。否则，取其在此有限凸包上的最近点 $w$，对所有活动指标 $i$，
+固定非空有限点集，令 $V=\operatorname{span}\{v_i\}$。由正交投影的勾股恒等式，对任意 $v$ 与每个 $v_i\in V$ 有 $\|v-v_i\|^2=\|P_Vv-v_i\|^2+\|v-P_Vv\|^2$，故可在 $V$ 中极小化 $\Phi$。该函数连续且 $\|v\|\to\infty$ 时 $\Phi(v)\to+\infty$（任取其中一项即可估计），故由有限维有界闭集的紧性取得极小点 $v_*$。令活动指标集 $I_*=\{i:\|v_*-v_i\|^2-r_i^2=\Phi(v_*)\}$，它非空。下证 $v_*\in K=\operatorname{conv}\{v_i:i\in I_*\}$。否则，由有限凸包的紧性和投影定理取 $w=P_Kv_*$，则 $w\ne v_*$，且 $\langle v_*-w,v_i-w\rangle\le0$ 对所有 $i\in I_*$ 成立，故
 $$
 \langle v_*-v_i,v_*-w\rangle\ge\|v_*-w\|^2>0.
 $$
-向 $w$ 移动少许会严格降低每个活动二次函数；非活动项原先有严格间隙且有限个，故也不会超过原最大值。这与最小性矛盾。
+向 $w$ 移动少许会严格降低每个活动二次函数；非活动项原先有严格间隙且有限个，故由连续性，当正步长充分小，每个非活动项仍严格小于原最大值。这与最小性矛盾。
 
-故可写 $v_*=\sum_i\alpha_i v_i$，$\alpha_i\ge0$、$\sum_i\alpha_i=1$，且非活动指标的权重为零。令 $\bar u=\sum_i\alpha_i u_i$。利用加权平方距离恒等式及非扩张性，
+故可写 $v_*=\sum_i\alpha_i v_i$，其中 $\alpha_i\ge0$、$\sum_i\alpha_i=1$，且非活动指标的权重为零。记 $\bar u=\sum_i\alpha_i u_i$。对任意有限向量族 $w_i$、权重 $\alpha_i$ 及 $w$，以 $\bar w=\sum_i\alpha_iw_i$，展开平方并利用 $\sum_i\alpha_i(w_i-\bar w)=0$ 得 $\sum_i\alpha_i\|w-w_i\|^2=\|w-\bar w\|^2+\sum_i\alpha_i\|\bar w-w_i\|^2$；再将 $\sum_{i,j}\alpha_i\alpha_j\|w_i-w_j\|^2$ 展开，得 $\sum_i\alpha_i\|\bar w-w_i\|^2=\tfrac12\sum_{i,j}\alpha_i\alpha_j\|w_i-w_j\|^2$。将这两式分别用于 $u_i,v_i$，再使用非扩张性得
 $$
 \begin{aligned}
 \Phi(v_*)&=\sum_i\alpha_i(\|v_*-v_i\|^2-\|u_0-u_i\|^2)\\
@@ -61,7 +61,7 @@ $$
 \le0 .
 \end{aligned}
 $$
-因此任意有限个闭球 $\overline B(F(u_i),\|u_0-u_i\|)$ 的交集非空。固定其中一个球。该球弱紧（Hilbert 空间自反），其余闭球弱闭，由有限交性质知整个闭球族的交集非空。取交集中的 $v_0$，即得到所需单点延拓。这里只需单点延拓，无须调用全空间 Lipschitz 延拓定理。
+因此，对任意有限个 $u_i\in D$，闭球 $\overline B(F(u_i),\|u_0-u_i\|)$ 有公共点。固定 $u_1\in D$ 的对应闭球 $B_1$，它由 Hilbert 空间的反身性为弱紧集；各闭球为范数闭凸集，故弱闭。各闭球与 $B_1$ 的交构成弱紧集 $B_1$ 中具有有限交性质的闭集族，所以整个闭球族有公共点 $v_0$。令新增点的映射值为 $v_0$，则由各球条件，新映射保持非扩张性。这里仅构造单点延拓，无须证明任意集合上的整体延拓。
 
 ## 139.3 Minty 满射定理
 
@@ -78,7 +78,7 @@ $$
 $$
 所以 $x=y,a=b$，$(x,a)$ 属于原图，$A$ 极大。特别地，只需对某个正 $\lambda$ 具有满射性，即可由极大性推出所有正 $\lambda$ 的满射性。
 
-若 $A=B$ 为正半定有界自伴算子，则 $T=I+\lambda B$ 满足 $\langle Tx,x\rangle\ge\|x\|^2$，所以 $\|Tx\|\ge\|x\|$，故其值域闭，由自伴性知 $\operatorname{ran}(T)^\perp=\ker T=\{0\}$，因而满射，$B$ 极大单调。若 $A=N_C$，Hilbert 空间的度量投影 $p=P_Cy$ 的变分不等式给出 $y-p\in N_C(p)$，因法锥为锥，$y\in p+\lambda N_C(p)$，故在全空间具有满射性，从而 $N_C$ 极大单调。
+若 $A=B$ 为有界自伴正半定线性算子，令 $T=I+\lambda B$，则 $\langle Tx,x\rangle\ge\|x\|^2$，由 Cauchy–Schwarz 得 $\|Tx\|\ge\|x\|$。因此 $T$ 单射；若 $Tx_n\to y$，则 $\|x_n-x_m\|\le\|Tx_n-Tx_m\|$，由完备性有 $x_n\to x$，再由 $T$ 连续得 $Tx=y$，故值域闭。自伴性给 $\operatorname{ran}(T)^\perp=\ker T=\{0\}$，值域亦稠密，因而满射，故 $B$ 极大单调。若 $A=N_C$，对任意 $y\in H$，Hilbert 空间投影 $p=P_Cy$ 的变分不等式给 $y-p\in N_C(p)$；法锥关于非负标量封闭，故 $(y-p)/\lambda\in N_C(p)$，即 $y\in p+\lambda N_C(p)$。由满射性及 Minty 定理，$N_C$ 极大单调。
 
 ## 139.4 预解与坚定非扩张对应
 
@@ -86,7 +86,7 @@ $$
 $$
 J_\lambda=(I+\lambda A)^{-1}:H\to H .
 $$
-满射性保证对每个 $y$，至少存在一个 $x$ 满足 $y=x+\lambda a$；若两个解满足同一个 $y$，将两图点的单调性与 $a_1-a_2=-(x_1-x_2)/\lambda$ 结合，即得 $x_1=x_2$。故预解是在全空间定义的单值映射。
+满射性保证对每个 $y\in H$ 至少存在 $x\in H$ 及 $a\in Ax$ 满足 $y=x+\lambda a$。若两个图点 $(x_1,a_1),(x_2,a_2)$ 对应相同 $y$，则 $a_1-a_2=-(x_1-x_2)/\lambda$，由单调性得 $0\le-\|x_1-x_2\|^2/\lambda$，因此 $x_1=x_2$，并有 $a_1=a_2$。故预解在全空间定义且单值。
 
 对 $u,v$，记 $p=J_\lambda u,q=J_\lambda v$。由 $(u-p)/\lambda\in Ap$ 与 $(v-q)/\lambda\in Aq$，
 $$
@@ -102,7 +102,7 @@ $$
 \|J_\lambda u-J_\lambda v\|^2+
 \|(I-J_\lambda)u-(I-J_\lambda)v\|^2\le\|u-v\|^2 .
 $$
-所以 $J_\lambda$ 和 $I-J_\lambda$ 都坚定非扩张，特别地，二者均为非扩张映射。
+由平方和不等式，对任意 $u,v$，令 $d=J_\lambda u-J_\lambda v$、$e=u-v$，有 $\|d\|^2+\|e-d\|^2\le\|e\|^2$；该式关于 $d$ 与 $e-d=(I-J_\lambda)u-(I-J_\lambda)v$ 对称。故 $J_\lambda$ 与 $I-J_\lambda$ 均具有坚定非扩张性，分别舍去另一个非负平方项即得二者均为非扩张映射。
 
 反之，任取全空间上的坚定非扩张映射 $J:H\to H$，固定 $\lambda>0$，定义
 $$

@@ -55,7 +55,7 @@ $$
 \|p_{N-1}-q_{N-1}\|\le
 \frac{\|z_0-\bar z\|}{\sqrt{\lambda(2-\lambda)N}}\quad(N\ge1).
 $$
-以上残差单调性证明使用了固定参数 $\lambda$；若改用变松弛参数，Fejér 下降不等式仍给出加权残差的平方和估计，但不自动得到同一末次界。
+上述固定参数证明通过相邻位移得到残差的单调性。对变松弛参数 $0\le\lambda_k\le2$，将迭代写为 $z_{k+1}=(1-\lambda_k/2)z_k+(\lambda_k/2)Sz_k$，由第138章 Mann 迭代的残差单调性，$\|z_k-Sz_k\|=2\|p_k-q_k\|$ 仍单调非增；同一 Fejér 下降计算得 $\sum_{k<N}\lambda_k(2-\lambda_k)\|p_k-q_k\|^2\le\|z_0-\bar z\|^2$。只要 $\sum_{k<N}\lambda_k(2-\lambda_k)>0$，可得末项估计 $\|p_{N-1}-q_{N-1}\|\le\|z_0-\bar z\|/\sqrt{\sum_{k<N}\lambda_k(2-\lambda_k)}$。若参数固定或一致远离两个端点，便得到 $O(N^{-1/2})$ 上界；一般变参数情形不能将加权和直接替换为固定系数乘以 $N$。下文仍研究固定参数。
 
 ## 143.3 弱极限及独立的影子极限论证
 
@@ -69,7 +69,7 @@ $$
 \|z_k-z_*\|^2-\|z_k-z_{**}\|^2
 =2\langle z_k,z_{**}-z_*\rangle+\|z_*\|^2-\|z_{**}\|^2 .
 $$
-沿两个弱收敛子列的极限分别为 $-\|z_*-z_{**}\|^2$ 和 $+\|z_*-z_{**}\|^2$，矛盾。所以弱子列极限唯一，有界 Hilbert 序列的弱子列紧性保证 $z_k\rightharpoonup z_*$。
+沿两个弱收敛子列取极限，平方距离差的极限分别为 $-\|z_*-z_{**}\|^2$ 与 $+\|z_*-z_{**}\|^2$，而全列极限唯一，故 $z_*=z_{**}$。由序列有界性，确有弱子列极限；若全列不弱收敛于此唯一极限，可取位于其某一弱邻域外的子列，再由有界性得弱收敛子列，与全部弱子列极限唯一相矛盾。因此 $z_k\rightharpoonup z_*$。
 
 以下证明 $p_k,q_k$ 弱收敛于 $p_*=J_Az_*$。预解的范数连续性并不蕴含弱连续性。记
 $$
@@ -79,9 +79,9 @@ $$
 $$
 p_k-q_k\longrightarrow0,\qquad a_k+b_k=(p_k-q_k)/\gamma\longrightarrow0.
 $$
-对影子序列任一弱子列极限，取相应子列 $p_{k_j}\rightharpoonup p$，则 $q_{k_j}\rightharpoonup p$，$a_{k_j}\rightharpoonup a=(z_*-p)/\gamma$，$b_{k_j}\rightharpoonup-a$。将两关系的图点组合为积关系 $(A\times B)$ 的图。该积关系在 $H^2$ 上极大单调：逐分量相加可得单调性，而 $I+\gamma(A\times B)$ 的满射性来自两个预解，故由 Minty 判据极大。
+任取 $p_k$ 的弱收敛子列 $p_{k_j}\rightharpoonup p$（由有界性存在）。由残差关系及主序列弱收敛，$q_{k_j}\rightharpoonup p$、$a_{k_j}\rightharpoonup a=(z_*-p)/\gamma$、$b_{k_j}\rightharpoonup-a$。令 $H^2$ 取通常的积 Hilbert 内积 $\langle(x_1,x_2),(y_1,y_2)\rangle=\langle x_1,y_1\rangle+\langle x_2,y_2\rangle$。则 $( (p_k,q_k),(a_k,b_k))\in\operatorname{gra}(A\times B)$。积关系的单调性由各分量单调性相加得到；对于任意 $(u,v)\in H^2$，取 $x=J_Au$、$y=J_Bv$，便得 $(u,v)\in(x,y)+\gamma(A\times B)(x,y)$，故由 Minty 判据 极大单调。
 
-下证附加配对上极限条件的弱图闭性判据：若 $(x_j,y_j)$ 属于极大单调图，$(x_j,y_j)$ 弱收敛到 $(x,y)$，且 $\limsup\langle x_j,y_j\rangle\le\langle x,y\rangle$，则 $(x,y)$ 在图中。证明：对图内任意 $(s,t)$ 展开 $\langle x_j-s,y_j-t\rangle\ge0$，对其取上极限，并使用剩余内积项的弱连续性，得 $\langle x-s,y-t\rangle\ge0$，由极大性即得结论。
+以下证明带配对上极限条件的弱–弱图闭性判据：设 $(x_j,y_j)\in\operatorname{gra}C$，其中 $C$ 为实 Hilbert 空间上的极大单调关系，且 $x_j\rightharpoonup x$、$y_j\rightharpoonup y$、$\limsup_j\langle x_j,y_j\rangle\le\langle x,y\rangle$。对任意 $(s,t)\in\operatorname{gra}C$，由单调性有 $0\le\langle x_j-s,y_j-t\rangle=\langle x_j,y_j\rangle-\langle x_j,t\rangle-\langle s,y_j\rangle+\langle s,t\rangle$。后面三项有确定极限，故取上极限并用假设得 $0\le\langle x-s,y-t\rangle$。由极大性判据，$(x,y)\in\operatorname{gra}C$。注意上极限条件不可由两个变量的弱收敛单独推出。
 
 对本问题，
 $$
@@ -106,7 +106,7 @@ $$
 &=\langle p_k-q_k,a_k-a_*\rangle+\langle q_k-p_*,a_k+b_k\rangle\longrightarrow0.
 \end{aligned}
 $$
-因残差强趋零且其余因子有界。故 $p_k\to p_*$ 于范数，$q_k-p_k\to0$ 又得 $q_k\to p_*$。若 $B$ 强单调，将强单调性用于第二项即可得到相同结论。该结论只保证影子序列强收敛，不直接保证主序列 $z_k$ 的强收敛。
+右端两项均由残差的范数趋零及其余因子的范数有界性而趋零，故 $\mu\|p_k-p_*\|^2\to0$，即 $p_k\to p_*$ 于范数；又因 $q_k-p_k\to0$，得 $q_k\to p_*$。若 $B$ 为强单调，则同一右端控制 $\mu\|q_k-p_*\|^2$，故先证 $q_k\to p_*$，再由一致性残差得 $p_k\to p_*$。以上只保证两个影子序列强收敛；主变量满足 $z_k=p_k+\gamma a_k$，仅知 $a_k$ 弱收敛至 $a_*$，不能由影子的强收敛直接推出主变量的强收敛。
 
 ## 习题
 

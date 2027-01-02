@@ -13,7 +13,7 @@ $$
 \langle X,Y\rangle_\omega=\sum_i\omega_i\langle x_i,y_i\rangle,\quad
 D=\{(u,\ldots,u):u\in H\}.
 $$
-$D$ 是闭线性子空间，其正交投影将各坐标映为同一个加权平均值。具体地， $Z=(z,\ldots,z)$、$z=\sum_i\omega_i x_i$ 满足 $X-Z\perp_\omega D$，故 $P_D X=Z$。相应法锥关系为
+由于 $m$ 有限且 $\omega_i>0$，加权积范数与通常有限积范数等价：$\min_i\omega_i\sum_i\|x_i\|^2\le\|X\|_\omega^2\le\max_i\omega_i\sum_i\|x_i\|^2$，故 $\mathcal H$ 完备。$D$ 是闭线性子空间。对 $X=(x_i)_i$ 令 $z=\sum_i\omega_i x_i$、$Z=(z,\ldots,z)$，则任取 $u\in H$，有 $\langle X-Z,(u,\ldots,u)\rangle_\omega=\langle\sum_i\omega_i x_i-z,u\rangle=0$，故 $X-Z\perp_\omega D$，即 $P_DX=Z$。若 $X\in D$，由于 $D$ 为线性空间，可在法锥不等式中取 $Y=X\pm W$（$W\in D$）而得 $N_D(X)=D^\perp_\omega$；再由加权内积定义即得
 $$
 N_D(X)=
 \begin{cases}
@@ -32,7 +32,7 @@ $$
 J_{\gamma\mathcal A}(X)=
 \big(J_{(\gamma/\omega_1)A_1}x_1,\ldots,J_{(\gamma/\omega_m)A_m}x_m\big).
 $$
-每个坐标预解均在全空间定义，故满射与单调性再由 Minty 定理得 $\mathcal A$ 极大单调。
+每个坐标的原关系 $A_i$ 极大单调，故 $I+(\gamma/\omega_i)A_i$ 在 $H$ 上满射；逐坐标选取预解点即知 $I+\gamma\mathcal A$ 在 $\mathcal H$ 上满射。结合积关系的单调性，由 Minty 定理得 $\mathcal A$ 极大单调。
 
 ## 144.2 为什么与原问题严格等价
 
@@ -70,7 +70,7 @@ $$
 \|q_{i,k}-z_k\|\le\rho_k/\sqrt{\omega_i},\quad
 \rho_{N-1}\le\frac{\|X_0-X_*\|_\omega}{\sqrt{\lambda(2-\lambda)N}}.
 $$
-第一个不等式由加权 Cauchy–Schwarz 不等式得出，最后一个不等式来自第143章。由此得到每个有限迭代步的两类残差：各坐标与公共变量的距离及关系值之和的范数。由于关系可能多值且定义域不同，在有限迭代步，不能将 $a_{i,k}\in A_iq_{i,k}$ 未经论证即改写为 $a_{i,k}\in A_i z_k$。
+由 $\|\sum_i a_{i,k}\|=\gamma^{-1}\|\sum_i\omega_i(z_k-q_{i,k})\|\le\gamma^{-1}(\sum_i\omega_i\|z_k-q_{i,k}\|^2)^{1/2}$ 得第一个不等式；由各平方项非负得第二个不等式；第三个不等式为第143章在加权 Hilbert 空间应用于固定点 $X_*$ 的末项残差估计，其中 $N\ge1$。由此得到两类有限步残差：影子坐标与公共变量之间的距离，以及关系值之和的范数。注意各 $a_{i,k}$ 属于 $A_iq_{i,k}$ 而非必然属于 $A_i z_k$，尤其当定义域不同或某些关系多值时，不能把这一估计视作公共点处的真实和关系残差估计；它是分裂图上的一致性与和关系值残差。
 
 固定点与原包含式的关系值分解的对应如下：若 $X_*$ 固定，则 $q_i=u_*=z_*$，有
 $$
@@ -98,16 +98,16 @@ $$
 
 ## 144.5 凸函数与约束的实际解释
 
-若 $A_i=\partial f_i$，其中 $f_i$ 是适当下半连续凸函数，由第141章，$J_{t A_i}=\operatorname{prox}_{t f_i}$。算法每一坐标只求一个近端问题。只要存在某 $u$ 及 $a_i\in\partial f_i(u)$ 使 $\sum_i a_i=0$，逐项次梯度不等式相加即知 $u$ 最小化 $\sum_i f_i$。但反过来，从任意最小点推出这种分解需要适当的次微分和法则条件；本章不把没有证据的最小点直接转换为固定点存在性。
+若 $A_i=\partial f_i$，其中 $f_i:H\to(-\infty,+\infty]$ 是正常（至少一点有限）、范数下半连续凸函数，由第141章，$J_{t A_i}=\operatorname{prox}_{t f_i}$。算法每一坐标只求一个近端问题。只要存在某 $u$ 及 $a_i\in\partial f_i(u)$ 使 $\sum_i a_i=0$，逐项次梯度不等式相加即知 $u$ 最小化 $\sum_i f_i$。但反过来，从任意最小点推出这种分解需要适当的次微分和法则条件；本章不把没有证据的最小点直接转换为固定点存在性。
 
-特别地，若 $f_i=\iota_{C_i}$ 是非空闭凸集的示性函数，则 $\operatorname{prox}_{t f_i}=P_{C_i}$ 与 $t>0$ 无关；当交集非空，在交集点取所有法锥值为零即可构造满足条件的分解，故算法收敛于公共可行点。此时并行投影迭代可以由统一公式实现。一般结论仅给共同影子序列的弱极限属于交集，并不保证其为初值在交集上的度量投影。
+特别地，若 $f_i=\iota_{C_i}$ 为非空闭凸集 $C_i$ 的示性函数（集合内为零，外部为 $+\infty$），则对每个 $t>0$，$\operatorname{prox}_{t f_i}=P_{C_i}$。若交集非空，对于其中任一点 $u$，各法锥均包含零向量，故取 $a_i=0$ 即给出原包含式的一个解及分解。由前述收敛定理，公共影子序列弱收敛于某个交集点；若要保证该极限是初始公共变量在交集上的度量投影，还需额外的投影选择机制或假设，本证明不提供此结论。
 
 考虑一维二次函数例：取 $f_i(u)=c_i(u-b_i)^2/2$，$c_i>0$，则
 $$
 u_*=\frac{\sum_i c_ib_i}{\sum_i c_i},\qquad
 J_{(\gamma/\omega_i)A_i}(r)=\frac{r+(\gamma c_i/\omega_i)b_i}{1+\gamma c_i/\omega_i}.
 $$
-这里 $a_i^*=c_i(u_*-b_i)$，因此 $x_{i,*}=u_*-\gamma c_i(u_*-b_i)/\omega_i$。代入加权平均和近端公式得到 $u_*$，说明权重改变迭代变量及预解参数，但不改变原二次优化问题的极小点。
+这里 $A_i(u)=c_i(u-b_i)$，故 $\sum_i A_i(u)=u\sum_i c_i-\sum_i c_i b_i$，唯一零点为上式中的 $u_*$。若令 $a_i^*=c_i(u_*-b_i)$ 及 $x_{i,*}=u_*-\gamma a_i^*/\omega_i$，则 $\sum_i\omega_i x_{i,*}=u_*-\gamma\sum_i a_i^*=u_*$；并且 $2u_*-x_{i,*}=u_*+\gamma c_i(u_*-b_i)/\omega_i$，代入相应预解公式得 $q_i=[u_*+\gamma c_i(u_*-b_i)/\omega_i+(\gamma c_i/\omega_i)b_i]/[1+\gamma c_i/\omega_i]=u_*$。所以该点为不动点，原二次目标的极小点不受权重选择影响。
 
 ## 习题
 

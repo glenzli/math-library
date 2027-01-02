@@ -38,13 +38,13 @@ $$
 $$
 \langle x_n-y,a_n-b\rangle\ge0.
 $$
-弱收敛列有界，故取极限得到 $\langle x-y,a-b\rangle\ge0$。由极大性知 $a\in Ax$。若 $x_n\rightharpoonup x$、$a_n\to a$ 强，同理可取极限并推出图的归属关系。两个变量均仅弱收敛时，内积一般不连续，故不能直接应用此图闭性结论。
+弱收敛列有界，因此 $\langle x_n-y,a_n-b\rangle=\langle x_n-x,a_n-b\rangle+\langle x-y,a_n-b\rangle\to\langle x-y,a-b\rangle$。由极大性知 $a\in Ax$。若 $x_n\rightharpoonup x$、$a_n\to a$ 强收敛，则对称地拆出 $\langle x_n-y,a_n-a\rangle$，同样得图归属。两变量仅弱收敛时不能直接取内积极限，而且极大单调图确实未必弱–弱序列闭：在实 $\ell^2$ 上令 $A(x)=\|x\|x$。由 Cauchy–Schwarz，$\langle x-y,Ax-Ay\rangle\ge(\|x\|+\|y\|)(\|x\|-\|y\|)^2\ge0$；对任意 $u\ne0$ 及 $\lambda>0$，唯一 $r>0$ 满足 $r+\lambda r^2=\|u\|$，取 $x=ru/\|u\|$ 即有 $x+\lambda Ax=u$，零输入取零。由 Minty 判据，$A$ 极大单调。但 $x_n=e_1+e_n$（$n\ge2$）弱收敛于 $e_1$，$Ax_n=\sqrt2(e_1+e_n)$ 弱收敛于 $\sqrt2e_1\ne Ae_1$。
 
 固定 $x\in\operatorname{dom} A$。对于任意 $\lambda_n\downarrow0$，向量 $A_{\lambda_n}x$ 有界，故存在弱收敛子列，其极限 $a$ 由140.1节及强弱图闭性属于 $Ax$，并由弱下半连续性
 $$
 \|a\|\le\liminf\|A_{\lambda_n}x\|\le\|A^0x\|.
 $$
-因此 $a=A^0x$。沿该子列，由同一上界及弱下半连续性知范数趋于 $\|A^0x\|$；Hilbert 空间中的弱收敛与范数收敛共同蕴含强收敛。任意趋零的参数序列均具有此类子列，因此若不具有强收敛性，可选取距离保持正下界的参数序列，得到矛盾。故
+因此由最小范数元的唯一性知 $a=A^0x$。对所选弱收敛子列，利用 $\|A_{\lambda_n}x\|\le\|A^0x\|$ 与该子列的范数弱下半连续性，得到范数收敛于 $\|A^0x\|$。由 Hilbert 空间范数平方展开，弱收敛加范数收敛蕴含强收敛。对任意 $\lambda_n\to0$ 的正参数序列（不要求单调）均可作此抽取。若近似族不强收敛于 $A^0x$，存在正参数序列趋于零且对应向量与 $A^0x$ 的距离有共同正下界，与其可提取强收敛于 $A^0x$ 的子列矛盾，故
 $$
 \boxed{A_\lambda x\longrightarrow A^0x\quad\text{强收敛，}\ \lambda\downarrow0.}
 $$
@@ -74,7 +74,7 @@ $$
 $$
 左边有极限，沿分别弱收敛于 $w$ 与 $v$ 的子列，右边极限分别为 $-\|w-v\|^2$ 与 $\|w-v\|^2$，故 $w=v$。有界列任意子列有弱收敛子列（Hilbert 空间的弱序列紧性），且弱聚点唯一，因此整个序列弱收敛于某 $z_*\in Z$。
 
-该结论一般仅保证弱收敛，不保证全序列强收敛，也不一定收敛到初值在 $Z$ 上的投影；欲指定这个零点，可使用第138章的锚定方法或增加额外假设。
+以上一般只得到弱收敛，并不确定弱极限是否为某个给定锚点在 $Z$ 上的投影。若要得到该投影，可固定一个参数 $\lambda>0$，取 $T=J_\lambda:H\to H$（非扩张且 $\operatorname{Fix}(T)=Z$），并以给定锚点 $a\in H$ 应用第138章特定权重的 Halpern 迭代，则显式锚定序列强收敛于 $P_Za$；这不是未加锚定的变参数近端点算法本身的结论。
 
 ## 140.4 残差上界与强单调情形
 
@@ -87,7 +87,7 @@ $$
 $$
 \|x_{k+2}-x_{k+1}\|\le\|x_{k+1}-x_k\|,
 $$
-所以残差范数逐步不增，残差平方和估计进一步给出末次残差上界 $\|a_N\|\le\|x_0-z\|/(\lambda\sqrt N)$。进一步 $\|a_N\|=o(N^{-1/2})$：对于非增且可和的非负平方项序列，$N$ 乘末项不超过从 $\lfloor N/2\rfloor$ 到末项的部分和的两倍，该尾和趋于零。
+故 $\|a_k\|$（$k\ge1$）单调非增，由前 $N$ 项平方和估计得 $\|a_N\|\le\|x_0-z\|/(\lambda\sqrt N)$。进一步令 $b_k=\|a_k\|^2$，则 $\sum_{k\ge1} b_k<\infty$，且 $b_k$ 单调非增。对 $N\ge2$，$(N-\lfloor N/2\rfloor)b_N\le\sum_{k=\lfloor N/2\rfloor+1}^{N}b_k$，右端趋于零，且 $N-\lfloor N/2\rfloor\ge N/2$，故 $Nb_N\to0$，即 $\|a_N\|=o(N^{-1/2})$。
 
 若 $A$ 是 $\mu$-强单调（$\mu>0$），即
 $$
@@ -102,7 +102,7 @@ $$
 $$
 \|x_N-z_*\|\le\|x_0-z_*\|\prod_{k=0}^{N-1}(1+\mu\lambda_k)^{-1}.
 $$
-若 $\lambda_k\ge\lambda_*>0$，得几何收敛估计。仅凭单调性不能得到此类几何收敛估计。
+当 $\lambda_k\ge\lambda_*>0$ 时，乘积至多 $(1+\mu\lambda_*)^{-N}$，给出几何收敛率。更一般地，若 $\sum_k\log(1+\mu\lambda_k)=+\infty$，该乘积趋于零。若 $\sum_k\lambda_k=+\infty$，这一条件必成立：若有无穷多个 $\lambda_k\ge1/\mu$，对应对数项至少 $\log 2$；否则最终 $\mu\lambda_k<1$，且 $\log(1+\mu\lambda_k)\ge\mu\lambda_k/2$。反之 $\log(1+\mu\lambda_k)\le\mu\lambda_k$，故两级数同时收敛或发散。不能仅由任意正步长推出收敛，例如 $A=\mu I$、$x_0\ne0$ 且 $\sum_k\lambda_k<\infty$ 时，乘积公式取等号并有正极限，迭代并不趋于零。
 
 ## 140.5 例：标量绝对值与法锥
 
@@ -111,7 +111,7 @@ $$
 J_\lambda y=\operatorname{sgn}(y)\max(|y|-\lambda,0),\qquad
 A_\lambda y=\frac{\operatorname{sgn}(y)\min(|y|,\lambda)}{\lambda},
 $$
-其中 $\operatorname{sgn}(0)=0$。将各区间的公式代回方程可验证满射性，故 $A$ 极大单调。Yosida 近似在原点附近为斜率等于 $1/\lambda$ 的线性函数，区间外为常值，极限为 $A0$ 的最小范数元零；近端点迭代的绝对值满足 $|x_{k+1}|=\max(|x_k|-\lambda,0)$（固定步长时有限步到达零点）。
+其中 $\operatorname{sgn}(0)=0$。按 $y>\lambda$、$y<-\lambda$ 及 $|y|\le\lambda$ 三种情形分别取 $(x,a)=(y-\lambda,1),(y+\lambda,-1),(0,y/\lambda)$，可见 $y=x+\lambda a$ 且 $a\in Ax$，故满射性成立，$A$ 极大单调。Yosida 近似在 $|y|\le\lambda$ 上为 $y/\lambda$，在其外为 $\operatorname{sgn}(y)$，故在零点的近似值恒为零，等于 $A0$ 的最小范数元。固定步长时 $|x_N|=\max(|x_0|-N\lambda,0)$（由递推归纳得），故至多且恰需 $\lceil|x_0|/\lambda\rceil$ 步到达零点，允许初值为零时迭代次数为零。
 
 对闭凸集 $C$ 的法锥，$J_\lambda=P_C$，所以 $A_\lambda(x)=(x-P_Cx)/\lambda$。若 $x\in C$，该近似恒为零；若 $x\notin C$，因 $C$ 闭，距离为正，范数随 $\lambda\downarrow0$ 发散，符合140.2节的定义域判别。
 

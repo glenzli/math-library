@@ -7322,7 +7322,7 @@ $$
 $$
 \langle v_*-v_i,v_*-w\rangle\ge\|v_*-w\|^2>0
 $$
-对活动 $i$ 成立。向 $w$ 走小步使所有活动项下降；非活动项有限且有严格间隙，连续性使它们不超过原最大值，矛盾。故有活动权 $\alpha_i\ge0$、和为一，$v_*=\sum_i\alpha_iv_i$。
+对活动 $i$ 成立。向 $w$ 走小步使所有活动项下降；非活动项有限且有严格间隙，连续性使它们仍严格低于原最大值，故全部有限项的最大值严格下降，矛盾。故有活动权 $\alpha_i\ge0$、和为一，$v_*=\sum_i\alpha_iv_i$。
 
 令 $\bar u=\sum_i\alpha_i u_i$，由加权平方距离恒等式得，
 $$
@@ -7386,7 +7386,7 @@ $$
 
 若 $x_n\to x,a_n\rightharpoonup a$，且有 $a_n\in Ax_n$，则对所有图点 $(y,b)$ 有 $\langle x_n-y,a_n-b\rangle\ge0$。由于 $a_n$ 有界，内积中的强收敛误差项趋零，固定向量 $x-y$ 与弱收敛列的内积可取极限，得与全图单调相容的 $(x,a)$。由极大性知 $a\in Ax$。交换强弱变量，利用 $x_n$ 的有界性，同理得到弱强闭性。
 
-对 $x\in\operatorname{dom}A$，$A_\lambda x$ 的范数一致不超过 $\|A^0x\|$，且 $J_\lambda x=x-\lambda A_\lambda x\to x$。对任意 $\lambda_n\downarrow0$，取 $A_{\lambda_n}x$ 的弱收敛子列，由图闭性知极限 $a$ 属于 $Ax$，$\|a\|\le\liminf\|A_{\lambda_n}x\|\le\|A^0x\|$，故由最小范数元唯一性得 $a=A^0x$。该子列范数也收敛至 $\|a\|$，故强收敛。若近似族不强收敛于 $A^0x$，可选距离始终不小于某个正数的趋零参数序列，此与上述强收敛子列性质矛盾。
+对 $x\in\operatorname{dom}A$，先由极大性知 $Ax$ 等于半空间交，故非空闭凸，存在唯一最小范数元 $A^0x$。由第一题，$\|A_\lambda x\|\le\|A^0x\|$，且 $J_\lambda x=x-\lambda A_\lambda x\to x$。给定任意正参数序列 $\lambda_n\to0$，抽取弱收敛子列 $A_{\lambda_{n_j}}x\rightharpoonup a$。因 $A_{\lambda_{n_j}}x\in A(J_{\lambda_{n_j}}x)$，强弱图闭性给 $a\in Ax$，并由范数弱下半连续性有 $\|a\|\le\liminf_j\|A_{\lambda_{n_j}}x\|\le\|A^0x\|$，故 $a=A^0x$。再由同一上界和下半连续性知该子列的范数收敛于 $\|A^0x\|$；Hilbert 范数平方展开给强收敛。若近似族不强收敛于 $A^0x$，可选与其距离有正下界的趋零参数序列，与上述强收敛子列性质矛盾。
 
 若定义域外的近似范数不趋于正无穷，存在趋零参数序列使 $A_{\lambda_n}x$ 有界。于是 $J_{\lambda_n}x\to x$，取弱收敛子列及强弱图闭性即得 $Ax\ne\varnothing$，矛盾。故范数趋于正无穷。
 
@@ -7433,11 +7433,11 @@ $$
 \left\langle p-q,\frac{u-p-v+q}{\lambda}\right\rangle
 \ge\mu\|p-q\|^2 .
 $$
-故 $\langle p-q,u-v\rangle\ge(1+\lambda\mu)\|p-q\|^2$。由 Cauchy–Schwarz 不等式，$J_\lambda$ 的 Lipschitz 常数至多 $(1+\lambda\mu)^{-1}<1$。在完备 $H$ 上，由压缩映射定理得唯一不动点 $z_*$，即原关系的唯一零点。按给定步长迭代得
+故 $\langle p-q,u-v\rangle\ge(1+\lambda\mu)\|p-q\|^2$。若 $p=q$，压缩估计平凡成立；否则由 Cauchy–Schwarz 不等式并除以 $\|p-q\|$，得 $\|J_\lambda u-J_\lambda v\|\le(1+\lambda\mu)^{-1}\|u-v\|$，其中压缩常数小于一。因为极大单调性保证 $J_\lambda$ 在完备 $H$ 上处处定义，由 Banach 压缩映射原理有唯一不动点 $z_*$，即唯一零点。逐步应用压缩估计得
 $$
 \|x_N-z_*\|\le\|x_0-z_*\|\prod_{k=0}^{N-1}(1+\mu\lambda_k)^{-1}.
 $$
-步长的正下界 $\lambda_*$ 给出几何收敛因子 $(1+\mu\lambda_*)^{-N}$。
+若 $\lambda_k\ge\lambda_*>0$，右端乘积至多 $(1+\mu\lambda_*)^{-N}$，给出几何收敛率。一般地，当 $\sum_k\lambda_k=+\infty$ 时，由 $\log(1+\mu\lambda_k)\ge\log2$ 在 $\mu\lambda_k\ge1$ 时成立、否则 $\log(1+\mu\lambda_k)\ge\mu\lambda_k/2$，知对数级数发散，故乘积趋零。仅要求步长为正不足以保证这一点；例如 $A=\mu I$、$x_0\ne0$ 及 $\sum_k\lambda_k<\infty$ 时，上述乘积取等号且有正极限，不能推出收敛到零点。
 
 对绝对值关系，方程 $y=x+\lambda a$ 按 $y>\lambda$、$y<-\lambda$ 与 $|y|\le\lambda$ 三种情形分别得 $x=y-\lambda,y+\lambda,0$，分别对应 $a=1,-1,y/\lambda$，均满足原关系及隐式方程。因此 $A_\lambda y=\operatorname{sgn}(y)\min(|y|/\lambda,1)$，且 $J_\lambda y=\operatorname{sgn}(y)\max(|y|-\lambda,0)$。迭代点的绝对值为 $\max(|x_0|-N\lambda,0)$，故达到零所需的最小非负迭代次数为 $\lceil |x_0|/\lambda\rceil$。
 
@@ -7454,7 +7454,7 @@ $$
 $$
 对所有上图点 $(x,t)$ 成立，后一严格不等式由 $\|z_0-w\|^2>0$。上图集包含从任一上图点沿纵坐标正向的整条射线，故 $b\le0$；若 $b=0$，代入 $(x_0,f(x_0))$ 即得矛盾，所以 $b<0$。对有效定义域中的点令 $t=f(x)$ 得 $f(x)\ge(c-\langle a,x\rangle)/b$。
 
-因此 $F_u(y)=f(y)+\|y-u\|^2/(2\lambda)$ 有有限下界，且具有强制性；任一极小化序列有界，由有界性提取弱收敛子列。由 Hahn–Banach 分离定理，闭凸上图集为弱闭集，故 $f$ 弱下半连续；平方范数也弱下半连续，故弱极限达到下确界。因平方距离严格凸、$f$ 凸，若存在两个不同极小点，则其中点的目标值严格小于最小值，矛盾，故极小点唯一。
+由仿射下界得 $F_u(y)=f(y)+\|y-u\|^2/(2\lambda)$ 有有限下界且具有强制性：平方项在 $\|y\|\to\infty$ 时为二次增长，仿射下界的负部至多线性增长。又存在 $f(y)<\infty$ 的点，故下确界为有限实数，取有限函数值的极小化序列，它有界，故由反身性及弱序列紧性取得弱收敛子列。$F_u$ 凸且范数下半连续，上图集为范数闭凸集，由 Hahn–Banach 分离亦为弱闭集，因此 $F_u$ 弱下半连续，弱极限达到下确界。因平方距离严格凸、$f$ 凸，若存在两个不同极小点，则其中点的目标值严格小于下确界，矛盾，故极小点唯一。
 
 </div>
 
@@ -7479,18 +7479,18 @@ $$
 $$
 f_\lambda(\theta u+(1-\theta)v)\le\theta f_\lambda(u)+(1-\theta)f_\lambda(v),
 $$
-故包络为凸函数。令 $v=u+h$、$a=(u-p)/\lambda,b=(u+h-q)/\lambda$。在 $v$ 处选择比较点 $p$，得到 $f_\lambda(v)-f_\lambda(u)\le\langle a,h\rangle+\|h\|^2/(2\lambda)$；在 $u$ 处选择比较点 $q$，得到 $f_\lambda(v)-f_\lambda(u)\ge\langle b,h\rangle-\|h\|^2/(2\lambda)$。由 $I-P_\lambda$ 的坚定非扩张性，$\|b-a\|\le\|h\|/\lambda$，因此
+故包络为凸函数。令 $v=u+h$、$a=(u-p)/\lambda,b=(u+h-q)/\lambda$。在 $v$ 处以 $p$ 为比较点，得到 $f_\lambda(v)-f_\lambda(u)\le\langle a,h\rangle+\|h\|^2/(2\lambda)$；在 $u$ 处以 $q$ 为比较点，得到 $f_\lambda(v)-f_\lambda(u)\ge\langle b,h\rangle-\|h\|^2/(2\lambda)$。因 $A_\lambda=\lambda^{-1}(I-P_\lambda)$ 单调，$\langle b-a,h\rangle\ge0$，因此
 $$
--\tfrac{3}{2\lambda}\|h\|^2\le f_\lambda(u+h)-f_\lambda(u)-\langle a,h\rangle
+-\tfrac1{2\lambda}\|h\|^2\le f_\lambda(u+h)-f_\lambda(u)-\langle a,h\rangle
 \le\tfrac1{2\lambda}\|h\|^2.
 $$
-上、下界均为 $o(\|h\|)$，故 Fréchet 导数的 Riesz 表示向量为 $(u-P_\lambda u)/\lambda$，即 Yosida 近似。其 $1/\lambda$-Lipschitz 性由预解补映射的非扩张性得到。
+这里下界使用了 Yosida 近似的单调性 $\langle b-a,h\rangle\ge0$，而非仅用 Lipschitz 性。上下界均为 $o(\|h\|)$，故 Fréchet 导数为 $h\mapsto\langle a,h\rangle$，其 Riesz 表示向量即梯度 $(u-P_\lambda u)/\lambda$。该梯度的 $1/\lambda$-Lipschitz 性由预解补映射的非扩张性得到。
 
 </div>
 
 <div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
 
-由 $f^*(a)=\sup_y(\langle a,y\rangle-f(y))$，故 $f(x)+f^*(a)\ge\langle a,x\rangle$。对于有效定义域中的 $x$，等号当且仅当任意 $y$ 有 $\langle a,y\rangle-f(y)\le\langle a,x\rangle-f(x)$，即 $a\in\partial f(x)$。等号时对所有 $b$，
+由 $f^*(a)=\sup_y(\langle a,y\rangle-f(y))$，得到 $f(x)+f^*(a)\ge\langle a,x\rangle$；因内积为有限实数，等号要求 $f(x),f^*(a)$ 均有限。对有效定义域中的 $x$，等号成立当且仅当任意 $y$ 有 $\langle a,y\rangle-f(y)\le\langle a,x\rangle-f(x)$，即 $a\in\partial f(x)$。反过来此条件本身保证共轭在 $a$ 处有限并取相应上确界。因此在等号成立时对所有 $b$，
 $$
 f^*(b)\ge\langle b,x\rangle-f(x)=f^*(a)+\langle b-a,x\rangle,
 $$
@@ -7514,7 +7514,7 @@ $$
 
 <div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
 
-$A+B$ 单调，因为和关系的任意两个图点可分解为 $A$ 图点及 $B$ 值，两项的单调性配对均非负。取 $\lambda L<1$，对任意 $u\in H$ 定义 $\Phi(x)=J_{\lambda A}(u-\lambda Bx)$。由预解非扩张，
+和关系 $A+B$ 单调，因为任意两个图点可分解为 $A$ 的图点及 $B$ 的映射值，配对内积的两项均非负。取 $\lambda>0$ 使 $\lambda L<1$（当 $L=0$ 时任取 $\lambda>0$）；固定任意 $u\in H$，定义 $\Phi(x)=J_{\lambda A}(u-\lambda Bx)$。由极大单调性，$J_{\lambda A}$ 在全空间有定义且非扩张，故
 $$
 \|\Phi(x)-\Phi(y)\|\le\lambda L\|x-y\|,
 $$
@@ -7530,7 +7530,7 @@ $$
 =\|x-y\|^2-2\gamma\langle Bx-By,x-y\rangle+\gamma^2\|Bx-By\|^2
 \le\|x-y\|^2-\gamma(2\beta-\gamma)\|Bx-By\|^2.
 $$
-当 $0<\gamma<2\beta$，残差平方项的系数为正。例如，取 $\mathbb R^2$ 的 $Bx=(-x_2,x_1)$，其为线性等距旋转，且 $\langle Bx-By,x-y\rangle=0$，故单调且 Lipschitz 连续；但当 $x\ne y$，$Bx\ne By$，余强制不等式中对应的正系数平方项严格为正，任何 $\beta>0$ 都不成立。
+当 $0<\gamma<2\beta$ 时，残差平方项的系数为正。边界 $\gamma=2\beta$ 仍保证非扩张，但迭代可能不收敛：令 $B=\beta^{-1}I$ 以及 $A=0$，则边界迭代为 $x_{k+1}=-x_k$，非零初值时不收敛。另一方面，取 $\mathbb R^2$ 上的 $Bx=(-x_2,x_1)$，则 $\|Bx-By\|=\|x-y\|$，且 $\langle Bx-By,x-y\rangle=0$，故 $B$ 单调且 $1$-Lipschitz。若 $x\ne y$，则 $\|Bx-By\|^2>0$，所以不满足任何正余强制系数。
 
 </div>
 
@@ -7560,7 +7560,7 @@ $$
 $$
 \|b_{k+1}\|\le (\gamma_*^{-1}+\beta^{-1})\|r_k\|\to0 .
 $$
-任一弱收敛子列 $x_{k_j}\rightharpoonup w$，相应后继点因 $r_{k_j}\to0$ 同样弱收敛于 $w$。由第一题知和关系极大单调，由弱强图闭性得 $0\in(A+B)w$，所以弱子列极限属于 $Z$。若存在两个弱子列极限 $w,v$，平方距离差的极限沿两子列分别为 $\mp\|w-v\|^2$，而两距离均具有整个序列的极限，故 $w=v$。有界列具有弱收敛子列，由弱子列极限的唯一性得整个序列弱收敛。
+任取弱收敛子列 $x_{k_j}\rightharpoonup w$，由 $r_{k_j}\to0$ 强知 $x_{k_j+1}\rightharpoonup w$。第一题给 $A+B$ 极大单调，且 $b_{k_j+1}\in(A+B)x_{k_j+1}$ 强趋零，故由弱强图闭性知 $0\in(A+B)w$。若有两个弱子列极限 $w,v$，均属于 $Z$，则上述下降保证两距离平方均有全列极限，其差由展开内积可知沿两个子列分别趋于 $-\|w-v\|^2$、$\|w-v\|^2$，故 $w=v$。Hilbert 有界序列必有弱收敛子列；若全序列不弱收敛于该唯一极限，可在某一弱邻域外取子列再抽弱收敛子列，矛盾。故全序列弱收敛于 $Z$ 中某点。
 
 </div>
 
@@ -7570,9 +7570,9 @@ $$
 $$
 \sum_k\|r_k\|^2\le2\max(1,(\gamma^*)^2/c)\|x_0-z\|^2 .
 $$
-对前 $N$ 项取平均给最好残差不超过 $\sqrt{2\max(1,(\gamma^*)^2/c)}\|x_0-z\|/\sqrt N$。固定 $\gamma$ 时，$T_\gamma$ 非扩张，故 $\|r_{k+1}\|=\|T_\gamma x_k-T_\gamma x_{k+1}\|\le\|r_k\|$；最佳界即末项界。再由非增平方项可和知 $N\|r_N\|^2\to0$（后半段的尾和控制 $N$ 倍末项），故末项 $o(N^{-1/2})$。
+对前 $N$ 项取平均给最好残差不超过 $\sqrt{2\max(1,(\gamma^*)^2/c)}\|x_0-z\|/\sqrt N$。固定 $\gamma$ 时，$T_\gamma$ 非扩张，故 $\|r_{k+1}\|=\|T_\gamma x_k-T_\gamma x_{k+1}\|\le\|r_k\|$；前 $N$ 项的最好残差界即 $\|r_{N-1}\|$ 的末项界；后继 $\|r_N\|$ 也不超过它。再由非增平方项可和知 $N\|r_N\|^2\to0$（后半段的尾和控制 $N$ 倍末项），故末项 $o(N^{-1/2})$。
 
-取 $A=0$ 与 $Bx=(-x_2,x_1)$，预解 $J_{\gamma A}=I$，所以 $x_{k+1}=x_k-\gamma Bx_k$。该 $B$ 为线性等距映射且 $\langle Bx,x\rangle=0$，于是 $\|x_{k+1}\|^2=(1+\gamma^2)\|x_k\|^2$。任意固定 $\gamma>0$、非零初值的迭代点范数均按几何速率发散，尽管唯一零点存在且和关系极大单调；该算子不满足余强制性。
+取 $A=0$、$Bx=(-x_2,x_1)$，则 $J_{\gamma A}=I$，$x_{k+1}=(I-\gamma B)x_k$。由 $B$ 等距且 $\langle x,Bx\rangle=0$ 得 $\|x_{k+1}\|^2=(1+\gamma^2)\|x_k\|^2$，因此固定 $\gamma>0$ 下 $\|x_N\|=(1+\gamma^2)^{N/2}\|x_0\|$，非零初值的范数趋于正无穷。该算子单调且 Lipschitz，但非余强制。另一方面因 $B^2=-I$，$(I+\gamma B)^{-1}=(I-\gamma B)/(1+\gamma^2)$，故相应隐式近端点迭代将范数逐步乘以 $(1+\gamma^2)^{-1/2}$，收敛于唯一零点零。这说明显式与隐式步骤的收敛条件不同。
 
 </div>
 
@@ -7621,7 +7621,7 @@ $$
 0\le\langle u_j-s,v_j-t\rangle
 =\langle u_j,v_j\rangle-\langle u_j,t\rangle-\langle s,v_j\rangle+\langle s,t\rangle .
 $$
-对右侧取上极限，其余内积项由弱收敛性取极限，故 $0\le\langle u-s,v-t\rangle$。由极大性 $(u,v)\in\operatorname{gra}C$。积关系 $A\times B$ 由逐分量的单调性知其为单调关系，且$I+\gamma(A\times B)$ 满射，故极大单调。
+对右端取上极限，剩余内积项由弱收敛性具有相应极限，故结合假设得 $0\le\langle u-s,v-t\rangle$。由极大性 $(u,v)\in\operatorname{gra}C$。取积空间 $H^2$ 的通常积内积，$A\times B$ 由各分量单调性相加为单调关系；对任意 $(u,v)\in H^2$，分别取 $x=J_Au,y=J_Bv$，即有 $(u,v)\in(x,y)+\gamma(A\times B)(x,y)$，故满射并由 Minty 定理知极大单调。
 
 取对应任意弱子列极限的子列 $p_{k_j}\rightharpoonup p$（由预解非扩张性知有界），由残差强收敛于零及 $z_k\rightharpoonup z_*$，有 $q_{k_j}\rightharpoonup p,a_{k_j}\rightharpoonup a=(z_*-p)/\gamma,b_{k_j}\rightharpoonup-a$。图点在积关系中，且
 $$
@@ -7653,7 +7653,7 @@ $$
 \left\langle X-(z,\ldots,z),(u,\ldots,u)\right\rangle_\omega
 =\left\langle\sum_i\omega_ix_i-z,u\right\rangle=0 .
 $$
-所以 $P_DX=(z,\ldots,z)$，而 $D^\perp_\omega=\{Y:\sum_i\omega_i y_i=0\}$。法锥在 $D$ 上等于该正交补，域外为空。任意两个图点的单调性配对为零，故单调；任意 $X$ 可分解成 $P_DX+(X-P_DX)$，第二项在 $D^\perp_\omega$，故 $I+\gamma N_D$ 满射且 $J_{\gamma N_D}=P_D$，由 Minty 定理得极大单调性。对 $\mathcal A=(\omega_i^{-1}A_i)_i$，图点加权配对为 $\sum_i\langle x_i-y_i,a_i-b_i\rangle\ge0$，其中 $a_i\in A_ix_i,b_i\in A_iy_i$。各坐标的 $I+(\gamma/\omega_i)A_i$ 满射，故积关系满足 Minty 满射判据，且预解逐坐标为 $J_{(\gamma/\omega_i)A_i}$。
+由正交性得 $P_DX=(z,\ldots,z)$，并有 $D^\perp_\omega=\{Y:\sum_i\omega_i y_i=0\}$。因 $D$ 为闭线性子空间，在 $X\in D$ 时对任意 $W\in D$ 代入法锥不等式的 $X\pm W$ 可知 $N_D(X)=D^\perp_\omega$；域外为空。任意两个图点的单调性配对为零，故单调；对任意 $X$，有 $X=P_DX+\gamma[(X-P_DX)/\gamma]$ 且括号内向量属于 $N_D(P_DX)$，故 $I+\gamma N_D$ 满射、$J_{\gamma N_D}=P_D$，由 Minty 定理得极大单调性。对 $\mathcal A=(\omega_i^{-1}A_i)_i$，取 $a_i\in A_ix_i,b_i\in A_iy_i$，图点的加权配对为 $\sum_i\omega_i\langle x_i-y_i,(a_i-b_i)/\omega_i\rangle=\sum_i\langle x_i-y_i,a_i-b_i\rangle\ge0$。对任意输入 $U=(u_i)_i$，取 $x_i=J_{(\gamma/\omega_i)A_i}u_i$ 即有 $U\in X+\gamma\mathcal A(X)$，故积关系满足 Minty 满射判据，且预解逐坐标为 $J_{(\gamma/\omega_i)A_i}$。
 
 </div>
 
@@ -7695,7 +7695,7 @@ $$
 
 <div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
 
-$A_1u=u,\ A_2u=2(u-3)$，由原包含式得 $3u-6=0$，即 $u_*=2$。关系值 $a_1=2,a_2=-2$ 之和为零。由不动点公式得 $x_{1,*}=2-2/(1/3)=-4$、$x_{2,*}=2-(-2)/(2/3)=5$。加权平均为 $(-4)/3+10/3=2$。预解 $J_{3A_1}r=r/4$；第二预解参数 $3/2$，故 $J_{(3/2)A_2}r=(r+9)/4$。两坐标的预解输入 $2z_*-x_{1,*}=8$、$2z_*-x_{2,*}=-1$，预解输出均为二，故松弛迭代保持该点不变。若使用未缩放的积关系，包含式变为 $(1/3)A_1+(2/3)A_2$，方程 $(1/3)u+(4/3)(u-3)=0$ 给出 $u=12/5\ne2$。对应凸目标变为 $(1/3)f_1+(2/3)f_2$，与原目标 $f_1+f_2$ 并非仅相差一个正常数因子，故不等权重时省去缩放将改变原问题。
+由 $A_1u=u$、$A_2u=2(u-3)$，原包含式等价于 $3u-6=0$，故 $u_*=2$，相应关系值为 $a_1=2,a_2=-2$，且和为零。由不动点公式（$\gamma=1$），$x_{1,*}=2-2/(1/3)=-4$，$x_{2,*}=2-(-2)/(2/3)=5$，加权平均 $z_*=(-4)/3+10/3=2$。两个预解参数分别为 $3,3/2$。解 $r=x+3A_1x=4x$ 及 $r=x+(3/2)A_2x=4x-9$，得 $J_{3A_1}r=r/4$、$J_{(3/2)A_2}r=(r+9)/4$。对应输入 $2z_*-x_{1,*}=8$、$2z_*-x_{2,*}=-1$，两输出均为2，故任意固定松弛参数 $0<\lambda<2$ 下均不更新。若省略缩放，所得包含式为 $(1/3)u+(4/3)(u-3)=0$，唯一解为 $12/5\ne2$；对应优化目标 $(1/3)f_1+(2/3)f_2$ 并非原目标 $f_1+f_2$ 的共同正常数倍，故原问题被改变。
 
 </div>
 
