@@ -676,32 +676,32 @@
     {
       "id": "ahlfors-shimizu-spherical-area-and-rationality",
       "file": "133_ahlfors_shimizu_spherical_area_and_rationality.md",
-      "title": "第一百三十三章 Ahlfors–Shimizu 球面面积特征及有理性逆定理"
+      "title": "第一百三十三章 Ahlfors–Shimizu 球面面积特征与有理性判据"
     },
     {
       "id": "poisson-jensen-and-finite-order-logarithmic-derivative",
       "file": "134_poisson_jensen_and_finite_order_logarithmic_derivative.md",
-      "title": "第一百三十四章 Poisson–Jensen 公式与有限阶的对数导数引理"
+      "title": "第一百三十四章 Poisson–Jensen 公式与有限阶亚纯函数的对数导数引理"
     },
     {
       "id": "nevanlinna-second-fundamental-theorem-finite-order",
       "file": "135_nevanlinna_second_fundamental_theorem_finite_order.md",
-      "title": "第一百三十五章 有限阶亚纯函数的第二基本定理与亏值约束"
+      "title": "第一百三十五章 有限阶亚纯函数的第二基本定理与亏值关系"
     },
     {
       "id": "finite-exceptional-values-exponential-rational",
       "file": "136_finite_exceptional_values_exponential_rational.md",
-      "title": "第一百三十六章 有限阶亚纯函数的两个有限原像目标与指数—有理分解"
+      "title": "第一百三十六章 具有两个有限原像值的有限阶亚纯函数及指数—有理分解"
     },
     {
       "id": "truncated-defects-ramification-elliptic-sharpness",
       "file": "137_truncated_defects_ramification_elliptic_sharpness.md",
-      "title": "第一百三十七章 截断亏值、完全分歧值预算与椭圆函数的锐例"
+      "title": "第一百三十七章 截断亏值、完全分歧值约束与椭圆函数的等号情形"
     },
     {
       "id": "nevanlinna-rational-composition-characteristic",
       "file": "138_nevanlinna_rational_composition_characteristic.md",
-      "title": "第一百三十八章 有理复合的 Nevanlinna 特征增长、球面势能与次数乘法"
+      "title": "第一百三十八章 有理复合的 Nevanlinna 特征、球面势函数与次数乘法"
     },
     {
       "id": "rational-composition-ramification-defects",
