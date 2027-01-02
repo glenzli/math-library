@@ -4,7 +4,7 @@
 
 ## 19.1　把差分从一列移到另一列
 
-若 $S_k^{(m)}=\sum_{j=m}^k a_j$，并令 $S_{m-1}^{(m)}=0$，则
+对整数 $m\le n$，若 $S_k^{(m)}=\sum_{j=m}^k a_j$（$m\le k\le n$），并令 $S_{m-1}^{(m)}=0$，则
 $$
 \sum_{k=m}^n a_k b_k
 = S_n^{(m)}b_n+\sum_{k=m}^{n-1}S_k^{(m)}(b_k-b_{k+1}).
@@ -17,16 +17,16 @@ $$
 \tag{19.2}
 $$
 
-**定理 19.1（一致 Dirichlet 判据）。** 对定义在同一集合 $E$ 上的两列实函数 $a_k(x),b_k(x)$，假设从 $k=1$ 开始的所有部分和 $\sum_{k=1}^n a_k(x)$ 关于 $n,x$ 一致有界，绝对值均不超过 $C$。若对每个 $x\in E$ 均有 $b_k(x)\ge b_{k+1}(x)\ge0$，并且 $\sup_{x\in E}b_k(x)\to0$，则 $\sum_{k\ge1}a_kb_k$ 在 $E$ 上一致收敛。
+**定理 19.1（一致 Dirichlet 判据）。** 对定义在同一非空集合 $E$ 上的两列实函数 $a_k(x),b_k(x)$，假设从 $k=1$ 开始的所有部分和 $\sum_{k=1}^n a_k(x)$ 关于 $n,x$ 一致有界，绝对值均不超过 $C$。若对每个 $x\in E$ 均有 $b_k(x)\ge b_{k+1}(x)\ge0$，并且 $\sup_{x\in E}b_k(x)\to0$，则 $\sum_{k\ge1}a_kb_k$ 在 $E$ 上一致收敛。
 
-**证明。** 从第 $m$ 项起的部分和等于两个原级数部分和之差，绝对值至多 $2C$。逐点应用 (19.2)，任意尾段的绝对值至多 $2C\sup_E b_m$，此界与 $n\ge m$ 无关，且当 $m\to\infty$ 时趋于零。由[一致柯西判据](09_uniform_convergence_of_functions.md)，得到一致收敛。若仅知 $b_m(x)$ 逐点趋于零，同样给出逐点收敛，却未必能控制整个集合上的尾段。
+**证明。** 记 $A_k(x)=\sum_{j=1}^k a_j(x)$，并置 $A_0(x)=0$。从第 $m$ 项起的任一部分和为 $A_k(x)-A_{m-1}(x)$，绝对值至多 $2C$。逐点应用 (19.2)，任意尾段的绝对值至多 $2C\sup_E b_m$，此界与 $n\ge m$ 无关，且当 $m\to\infty$ 时趋于零。由[一致柯西判据](09_uniform_convergence_of_functions.md)，得到一致收敛。若仅知 $b_m(x)$ 逐点趋于零，同样给出逐点收敛，却未必能控制整个集合上的尾段。
 
 **例 19.2（离开零角之后的三角级数）。** 恒等式
 $$
 2\sin(\theta/2)\cos(k\theta)=
 \sin((k+\tfrac12)\theta)-\sin((k-\tfrac12)\theta)
 $$
-可用于计算余弦数列的有限部分和。在 $\theta\in[\delta,2\pi-\delta]$ 且 $0<\delta<\pi$ 时，分母 $\sin(\theta/2)$ 有严格为正的统一下界。取 $b_k=1/k$ 得 $\sum_{k\ge1}\cos(k\theta)/k$ 在该闭区间上一致收敛；而 $\theta=0$ 的级数是调和级数。下节将计算该余弦级数的和。
+可用于计算余弦数列的有限部分和。在 $\theta\in[\delta,2\pi-\delta]$ 且 $0<\delta<\pi$ 时，分母 $\sin(\theta/2)$ 的下界为 $\sin(\delta/2)>0$；将上述恒等式对 $1\le k\le n$ 求和，分子为两个正弦值之差，故部分和的绝对值至多 $1/\sin(\delta/2)$。取 $a_k(\theta)=\cos(k\theta)$、$b_k=1/k$，由定理 19.1 得 $\sum_{k\ge1}\cos(k\theta)/k$ 在该闭区间上一致收敛；而 $\theta=0$ 的级数是调和级数。下节将计算该余弦级数的和。
 
 ## 19.2　边界自己的部分和若收敛，里面就接得过去
 
@@ -48,17 +48,17 @@ $$
 \sum_{n\ge0}a_n r^n=(1-r)\sum_{n\ge0}S_n r^n.
 \tag{19.4}
 $$
-左侧因 $a_n$ 有界而绝对收敛，右侧按几何界也绝对收敛，有限和里的端项 $S_Nr^N\to0$。右侧是对 $S_n$ 的加权平均，权重总和为一；当 $r\uparrow1$ 时，固定有限前段的权重趋于零。即使原级数发散，这一加权平均也可能存在有限极限。例如$a_n=(-1)^n$ 时，左侧为 $1/(1+r)$，趋于 $1/2$，但原来的部分和不收敛。把这种有限径向极限叫作阿贝尔和，并不等于证明普通级数收敛。
+由于 $a_0=S_0$ 且 $a_n=S_n-S_{n-1}$（$n\ge1$），$a_n$ 有界，故左侧绝对收敛，右侧按几何界也绝对收敛，有限和里的端项 $S_Nr^N\to0$。右侧是对 $S_n$ 的加权平均，权重总和为一；当 $r\uparrow1$ 时，固定有限前段的权重趋于零。即使原级数发散，这一加权平均也可能存在有限极限。例如 $a_n=(-1)^n$ 时，左侧为 $1/(1+r)$，趋于 $1/2$，但原来的部分和不收敛。如果径向级数对 $0\le r<1$ 收敛，且在 $r\uparrow1$ 时存在有限极限，则称这一极限为原级数的阿贝尔和。阿贝尔和存在并不蕴涵普通级数收敛。
 
 **例 19.4（算出余弦级数的和）。** 固定 $0<\theta<2\pi$，设
 $$
 F_\theta(r)=\sum_{n\ge1}\frac{r^n}{n}\cos(n\theta),\qquad |r|<1.
 $$
-由[上一章](18_real_power_series_and_interior_calculus.md)逐项求导。记 $c=\cos\theta$；递推 $\cos((n+1)\theta)-2c\cos(n\theta)+\cos((n-1)\theta)=0$ 给
+由于 $|\cos(n\theta)/n|\le1$，该幂级数在 $|r|<1$ 内绝对收敛，收敛半径至少为 $1$。由[上一章](18_real_power_series_and_interior_calculus.md)可逐项求导。记 $c=\cos\theta$；递推 $\cos((n+1)\theta)-2c\cos(n\theta)+\cos((n-1)\theta)=0$ 给
 $$
 (1-2cr+r^2)\sum_{n\ge0}r^n\cos(n\theta)=1-cr .
 $$
-由此直接得到 $(1-2cr+r^2)F_\theta'(r)=c-r$：其常数项是 $c$，一次项是 $-r$，其余由递推相消。由 $F_\theta(0)=0$ 积分可得 $F_\theta(r)=-\frac12\log(1-2cr+r^2)$；对 $|r|<1$，对数内部为正。例 19.2 已证给定 $\theta$ 的边界级数收敛，故可应用 (19.3)：
+由此直接得到 $(1-2cr+r^2)F_\theta'(r)=c-r$：其常数项是 $c$，一次项是 $-r$，其余由递推相消。由 $F_\theta(0)=0$ 积分可得 $F_\theta(r)=-\frac12\log(1-2cr+r^2)$；对 $|r|<1$，有 $1-2cr+r^2=(r-c)^2+\sin^2\theta>0$：若 $\sin\theta=0$，则在所给角度范围内 $\theta=\pi$、$c=-1$，而 $r\ne-1$。例 19.2 已证给定 $\theta$ 的边界级数收敛，故可应用 (19.3)：
 $$
 \sum_{n\ge1}\frac{\cos(n\theta)}n
 =-\tfrac12\log(2-2\cos\theta)
