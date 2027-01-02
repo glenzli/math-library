@@ -4,7 +4,7 @@
 
 ## 75.1 有限运输问题与弱对偶
 
-设有限源点集 $X=\{x_1,\ldots,x_m\}$、目标点集 $Y=\{y_1,\ldots,y_n\}$，质量 $a_i,b_j\ge0$，满足 $\sum_i a_i=\sum_j b_j=1$。允许某些质量为零。耦合矩阵的集合为
+设非空有限源点集 $X=\{x_1,\ldots,x_m\}$、目标点集 $Y=\{y_1,\ldots,y_n\}$，质量 $a_i,b_j\ge0$，满足 $\sum_i a_i=\sum_j b_j=1$。允许某些质量为零。耦合矩阵的集合为
 
 $$
 \Pi(a,b)=\left\{\gamma_{ij}\ge0:
@@ -47,7 +47,7 @@ $$
 
 它是凸锥，因为参数非负且表达式线性。它也是闭集：若其中一列向量收敛，则其第一组坐标之和（即 $\sum_{i,j}\eta_{ij}$）有界，所以所有 $\eta_{ij}$ 有界。抽取子列使矩阵收敛至非负矩阵；最后一个坐标减去运输成本确定 $t$，故 $t$ 沿同一子列趋于非负值，极限仍在锥中。
 
-取 $\epsilon>0$，则点 $(a,b,V-\epsilon)\notin K$，否则其锥表示将给出成本不大于 $V-\epsilon$ 的耦合。由有限维闭凸锥与外点的严格分离，存在实向量 $(u,v,w)$，使
+取 $\epsilon>0$，则点 $(a,b,V-\epsilon)\notin K$，否则其锥表示将给出成本不大于 $V-\epsilon$ 的耦合。由有限维闭凸锥与外点的严格分离（锥含原点且对非负倍数封闭，故分离泛函在整个锥上非负），存在实向量 $(u,v,w)$，使
 
 $$
 (u,v,w)\cdot k\ge0\quad(k\in K),\qquad
@@ -81,7 +81,7 @@ $$
 \widehat\psi_j=\min_i(c_{ij}-\widehat\phi_i).
 $$
 
-第一步可得 $\widehat\phi_i\ge\phi_i$ 且 $\widehat\phi_i+\psi_j\le c_{ij}$，由第二步可得 $\widehat\psi_j\ge\psi_j$，更新后的对偶势仍可行，且目标函数值不减。记 $M=\max_{i,j}|c_{ij}|$，比较第一式在任意两行的最小值之差，得 $|\widehat\phi_i-\widehat\phi_1|\le2M$。从每个 $\widehat\phi_i$ 减去 $\widehat\phi_1$，并将该常数加到每个 $\widehat\psi_j$ 上，两边缘的总质量相等，故目标函数值不变；第二个最小值等式仍成立。归一化后分别有 $|\widehat\phi_i|\le2M$、$|\widehat\psi_j|\le3M$。将此构造用于目标趋于 $V$ 的一列可行价格，归一化后的对偶势均属于同一个有限维紧盒，抽取收敛子列。极限仍然可行，目标由连续性等于 $V$。因此上式的 $\sup$ 可以换为 $\max$，该结论也适用于含零质量坐标的边缘。
+第一步可得 $\widehat\phi_i\ge\phi_i$ 且 $\widehat\phi_i+\psi_j\le c_{ij}$，由第二步可得 $\widehat\psi_j\ge\psi_j$，更新后的对偶势仍可行，且目标函数值不减。记 $M=\max_{i,j}|c_{ij}|$，利用对任意 $j$ 都有 $|c_{ij}-c_{1j}|\le 2M$，在第一式对两行分别取最小值，得 $|\widehat\phi_i-\widehat\phi_1|\le2M$。从每个 $\widehat\phi_i$ 减去 $\widehat\phi_1$，并将该常数加到每个 $\widehat\psi_j$ 上，两边缘的总质量相等，故目标函数值不变；第二个最小值等式在归一化后仍成立（右侧所有候选值同时加同一常数）。归一化后分别有 $|\widehat\phi_i|\le2M$、$|\widehat\psi_j|\le3M$。将此构造用于目标趋于 $V$ 的一列可行价格，归一化后的对偶势均属于同一个有限维紧盒，抽取收敛子列。极限仍然可行，目标由连续性等于 $V$。因此上式的 $\sup$ 可以换为 $\max$，该结论也适用于含零质量坐标的边缘。
 
 ## 75.3 互补松弛条件与有限运输实例
 
@@ -121,7 +121,7 @@ $$
 
 ## 75.4 有限度量空间的单势 Lipschitz 对偶
 
-令两份质量均放置于同一有限度量空间 $M=\{z_1,\ldots,z_N\}$，成本为 $d(z_i,z_j)$，记最小值 $W_1(a,b)$。定义 $1$-Lipschitz 势为满足 $|f(z_i)-f(z_j)|\le d(z_i,z_j)$ 的函数。
+令两份概率质量均定义于同一非空有限度量空间 $M=\{z_1,\ldots,z_N\}$，成本为 $d(z_i,z_j)$，记最小值 $W_1(a,b)$。定义 $1$-Lipschitz 势为满足 $|f(z_i)-f(z_j)|\le d(z_i,z_j)$ 的函数。
 
 对任意可行对偶势 $(\phi,\psi)$，定义
 
