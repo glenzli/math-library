@@ -4025,7 +4025,7 @@ $|f_n|\le n^{-2}$、$|f_n'|\le n^{-1}$，所以函数列及其一阶导数列均
 
 <div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
 
-由点态收敛知泛函族逐点有界。定理 73.2 保证存在共同的 $j,C$，使对所有 $n$ 有 $|T_n f|\le C p_j(f)$。取极限得到 $|Tf|\le C p_j(f)$，故极限泛函连续。若 $f$ 在 $[-j,j]$ 的一个邻域内为零，则 $p_j(f)=0$，每个 $T_n f$ 与 $Tf$ 都为零。故该紧区间对整个泛函族及其极限均适用。
+由点态收敛知泛函族逐点有界，且逐点极限 $Tf=\lim_n T_nf$ 由线性极限性质仍为线性泛函。定理 73.2 保证存在共同的 $j,C$，使 $|T_n f|\le C p_j(f)$ 对每个 $n$ 及所有 $f$ 成立。取极限得 $|Tf|\le C p_j(f)$，故 $T$ 连续。若 $f$ 在区间 $[-j,j]$ 的邻域内恒为零，则各阶导数在该区间均为零，从而 $p_j(f)=0$，故每个 $T_nf$ 与 $Tf$ 均为零。
 
 </div>
 
@@ -4051,7 +4051,7 @@ $p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D
 
 <div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
 
-每个紧区间上的函数值的上确界范数均受式（73.2）中某个半范数控制，因此该恒等映射连续且为双射。然而 $f_n(x)=n^{-1}\sin(nx)$ 在较弱拓扑下趋零，$f_n'(0)=1$，所以在较强拓扑下不趋零。若原映射开，逆恒等映射就会连续，矛盾。该较弱拓扑不完备，例如 $\sqrt{x^2+1/n}$ 在每个紧区间都一致趋于 $|x|$，故构成 Cauchy 列，却没有光滑函数作为极限。
+每个紧区间上的函数值上确界范数均由式（73.2）中的某个半范数控制，因此该恒等映射连续且为双射。然而 $f_n(x)=n^{-1}\sin(nx)$ 一致趋零，故在较弱拓扑下趋零，而 $f_n'(0)=1$ 表明其在较强拓扑下不趋零。若原映射开，则逆恒等映射连续，矛盾。较弱拓扑不完备：令 $g_n(x)=\sqrt{x^2+1/n}$，由 $0\le g_n(x)-|x|\le1/\sqrt n$ 知其在各紧区间上一致趋于 $|x|$，是该拓扑中的 Cauchy 列；但唯一可能的逐点极限 $|x|$ 不光滑，因而在此空间内无极限。
 
 </div>
 
@@ -4112,7 +4112,7 @@ $$
 
 <div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
 
-令 $x=a+\varepsilon t$，差化为 $\int\rho(t)(\varphi(a+\varepsilon t)-\varphi(a))dt$。由中值定理，其绝对值不超过
+令 $x=a+\varepsilon t$，差化为 $\int\rho(t)(\varphi(a+\varepsilon t)-\varphi(a))dt$。由微积分基本定理沿实变量的积分估计（对复值测试函数也适用），其绝对值不超过
 $$
               \varepsilon\|\varphi'\|_\infty\int |t|\rho(t)\,dt .
 $$
@@ -4191,7 +4191,7 @@ $$
 
 <div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
 
-对 $H_\varepsilon$ 直接积分得 $(\varepsilon+i\xi)^{-1}=(\varepsilon-i\xi)/(\varepsilon^2+\xi^2)$，且 $H_\varepsilon\to H$ 按 Schwartz 测试成立，这是由 $|H_\varepsilon|\le1$ 与测试可积跟出的支配收敛。实部为 $\pi$ 倍的单位质量 Poisson 核，趋于 $\pi\delta_0$。对于 $\xi/(\xi^2+\varepsilon^2)$ 的配对，在对称小区间减去测试值 $\varphi(0)$，所减部分因核为奇函数而积为零。剩余测试值在零附近为 $O(|\xi|)$，所得核乘积有可积的统一界；远离零可直接取极限。故这一项趋于 $\operatorname{pv}(1/\xi)$，乘上原来的 $-i$ 得结论。
+对 $H_\varepsilon$ 直接积分得 $(\varepsilon+i\xi)^{-1}=(\varepsilon-i\xi)/(\varepsilon^2+\xi^2)$，且 $H_\varepsilon\to H$ 按 Schwartz 测试成立，这是由 $|H_\varepsilon|\le1$ 与测试可积跟出的支配收敛。实部为 $\pi$ 倍的单位质量 Poisson 核：换元 $\xi=\varepsilon t$ 后的测试积分是 $\int_{\mathbb R}\varphi(\varepsilon t)/(1+t^2)\,dt$，由支配收敛极限为 $\pi\varphi(0)$。因此它趋于 $\pi\delta_0$。对于 $\xi/(\xi^2+\varepsilon^2)$ 的配对，在对称小区间减去测试值 $\varphi(0)$，所减部分因核为奇函数而积为零。剩余测试值在零附近为 $O(|\xi|)$，所得核乘积有可积的统一界；远离零可直接取极限。故这一项趋于 $\operatorname{pv}(1/\xi)$，乘上原来的 $-i$ 得结论。
 
 </div>
 
@@ -4241,7 +4241,7 @@ $$
 
 <div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
 
-固定 $A>0$。若 $|x|\le R-A$，当 $|t|\le A$ 时有 $|x-t|\le R$，所以 $f_R(x-t)=1$。由核非负，
+固定 $A>0$ 并取 $R>A$。若 $|x|\le R-A$ 且 $|t|\le A$，则 $|x-t|\le R$，因而 $f_R(x-t)=1$。由 $G_m\ge0$ 及 $f_R\ge0$ 得
 $$
               (G_m*f_R)(x)\ge\int_{-A}^A G_m(t)\,dt.
 $$
@@ -4250,7 +4250,7 @@ $$
        \left(\frac{2(R-A)}{2R+2}\right)^{1/p}
                      \int_{-A}^A G_m(t)\,dt.
 $$
-先令 $R\to\infty$，再令 $A\to\infty$，范数比值可任意接近 $m^{-2}$。对 $p=\infty$，$\|f_R\|_\infty=1$，由同一逐点下界得相同结论。因此式（78.5）中的估计常数即为最佳算子范数常数。
+先令 $R\to\infty$，上述下界趋于 $\int_{-A}^A G_m(t)\,dt$。再令 $A\to\infty$，该积分趋于 $m^{-2}$，故任何统一估计常数均不得小于 $m^{-2}$。当 $p=\infty$ 时，$\|f_R\|_\infty=1$，而在正长度区间 $[-R+A,R-A]$ 上同样成立逐点下界，故本质上确界满足同一极限下界。结合式（78.5），对每个 $1\le p\le\infty$，常数 $m^{-2}$ 即为最佳常数。
 
 </div>
 

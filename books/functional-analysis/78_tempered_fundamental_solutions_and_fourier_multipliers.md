@@ -14,7 +14,7 @@ $$
              \widehat K_\lambda(\xi)=\frac1{\lambda+i\xi}.
  \tag{78.1}
 $$
-第二式也可直接对正半轴的指数函数积分得到。此基本解在负半轴上恒为零，故称为因果基本解。$\lambda+i\xi$ 在实轴不为零，乘以其倒数在 Schwartz 空间上定义连续乘法算子：其倒数的各阶导数光滑且有多项式界，由 [上一章](77_schwartz_space_and_tempered_fourier_transform.md) 的乘子判据得出。因此若某个缓增分布满足 $(D+\lambda)T=0$，对齐次方程作 Fourier 变换，并以原测试函数除以该乘子构造新的测试函数，可得 $\widehat T=0$、$T=0$。上述唯一性限于缓增分布类。
+第二式亦可直接对正半轴上的指数函数积分得到。由于 $K_\lambda$ 在负半轴上恒为零，它是因果基本解。函数 $r(\xi)=(\lambda+i\xi)^{-1}$ 满足 $r^{(k)}(\xi)=(-i)^k k!(\lambda+i\xi)^{-k-1}$，各阶导数均有界，故由 [上一章](77_schwartz_space_and_tempered_fourier_transform.md) 的乘子判据知其乘法保持 Schwartz 空间。若缓增分布满足 $(D+\lambda)T=0$，则 $(\lambda+i\xi)\widehat T=0$。对任意 $\varphi\in\mathcal S$，取测试函数 $r\varphi\in\mathcal S$，即得 $\widehat T(\varphi)=((\lambda+i\xi)\widehat T)(r\varphi)=0$。Fourier 变换的单射性给出 $T=0$。唯一性限于缓增分布；在通常分布中可加上齐次解 $ce^{-\lambda x}$（$c\ne0$ 时该函数所定义的分布并非缓增分布，可用习题77.5的反射情形检验）。
 
 ## 78.2 二阶正质量算子的指数核
 
@@ -28,7 +28,7 @@ $$
                 D^2G_m=m^2G_m-\delta_0,\qquad LG_m=\delta_0.
  \tag{78.3}
 $$
-从 Fourier 公式 $\widehat{D^2 T}=-\xi^2\widehat T$ 得
+由 $\widehat{D^2 T}=-\xi^2\widehat T$，式（78.3）变为 $(m^2+\xi^2)\widehat G_m=1$。因 $m>0$，其倒数在实轴光滑且各阶导数至多多项式增长（反复求导所得有理函数的分母为 $(m^2+\xi^2)$ 的幂次），故可用该乘子在 Schwartz 测试函数上作除法，得到
 $$
                            \widehat G_m(\xi)=\frac1{m^2+\xi^2}.
  \tag{78.4}
@@ -45,13 +45,13 @@ $$
  \tag{78.5}
 $$
 
-**证明。** $G_m\in L^1$、$f\in\mathcal S$，Fubini 给 $\widehat{G_m*f}=\widehat G_m\,\widehat f$。式（78.4）的右侧作为乘子把 $\mathcal S$ 送回自身，因此反演后得到 Schwartz 解。若有两个缓增解，对差作 Fourier 变换，得到乘上 $m^2+\xi^2$ 后为零。由于可在 Schwartz 测试函数上除以 $m^2+\xi^2$，差的变换必零，给唯一性。
+**证明。** $G_m\in L^1$、$f\in\mathcal S\subset L^1$，卷积属于 $L^1$ 且连续（由 $f$ 的一致连续性和 $G_m$ 的可积性），Fubini 给 $\widehat{G_m*f}=\widehat G_m\,\widehat f$。式（78.4）的右侧作为乘子把 $\mathcal S$ 送回自身，因此 Fourier 反演适用并逐点识别 $G_m*f$ 为该 Schwartz 函数的逆变换；乘以 $m^2+\xi^2$ 后恰为 $\widehat f$，所以它确实解方程。若有两个缓增解，对差作 Fourier 变换，得到乘上 $m^2+\xi^2$ 后为零。由于可在 Schwartz 测试函数上除以 $m^2+\xi^2$，差的变换必零，给唯一性。
 
 又 $G_m\ge0$ 且 $\int G_m=m^{-2}$。将该核归一化为概率密度，利用平移不改变 $L^p$ 范数这一性质，结合 Jensen 或 Minkowski，即得式（78.5）；$p=\infty$ 时可直接估计卷积积分。该估计仅依赖于核的总质量，不要求事先求得卷积的逐点表达式。
 
 ## 78.3 乘子在实轴有零时，不能对测试函数随意作除法
 
-若算子改为 $D$，基本解 $H=\mathbf1_{(0,\infty)}$ 仍存在，但加上任意常数后仍为基本解。事实上，任何分布满足 $DT=0$ 都是常数分布：若测试函数 $\varphi$ 的积分为零，取积分下限为 $-\infty$ 的原函数，该函数仍有紧支撑，记为 $\psi$。于是 $T(\varphi)=T(\psi')=-(DT)(\psi)=0$。固定一个积分为一的测试函数，并从任意测试函数中减去它的适当倍数，便得 $T(\varphi)=c\int\varphi$。
+若算子改为 $D$，基本解 $H=\mathbf1_{(0,\infty)}$ 仍存在，但加上任意常数分布后仍为基本解。事实上若 $DT=0$ 于通常分布空间，对满足 $\int\varphi=0$ 的任意测试函数，令 $\psi(x)=\int_{-\infty}^x\varphi(t)\,dt$；由于被积函数具有紧支撑且总积分零，$\psi$ 光滑紧支撑，于是 $T(\varphi)=T(\psi')=-(DT)(\psi)=0$。固定 $\eta\in\mathcal D$ 满足 $\int\eta=1$，则任意 $\varphi$ 可写为 $\varphi=(\varphi-(\int\varphi)\eta)+(\int\varphi)\eta$，第一项积分为零，故 $T(\varphi)=c\int\varphi$，其中 $c=T(\eta)$。反之常数分布的导数为零。
 
 因此 $D^2T=0$ 蕴含 $T$ 是仿射函数给出的分布：首先由上一结论知 $DT$ 是常数，再减去相应的 $cx$。例如 $-D^2$ 的一个基本解为 $-|x|/2$，加上任意仿射函数后仍为基本解。其 Fourier 乘子 $\xi^2$ 在零频率为零；与带正质量的 $m^2+\xi^2$ 相比，此时不能直接应用非消失乘子的除法论证。
 

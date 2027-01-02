@@ -24,21 +24,21 @@ $$
  \tag{76.3}
 $$
 
-**证明。** 当 $x$ 在一个紧段内移动时，所有窗口的 $y$ 支撑都躺在同一个紧区间中。对至少一阶的差商，$\rho$ 的各阶导数在此范围内一致收敛到相应的导数；利用式（75.1）即可将求导传过 $T$，重复得全部阶。另有 $(DT)_y(\rho(x-y))=-T_y(\partial_y\rho(x-y))=T_y(\rho'(x-y))$，给交换公式。
+**证明。** 当 $x$ 在一个紧段内移动时，所有窗口的 $y$ 支撑都躺在同一个紧区间中。固定 $x$，差商 $[\rho(x+h-y)-\rho(x-y)]/h$ 与 $\rho'(x-y)$ 之差的各阶 $y$ 导数在共同紧支撑上一致趋零，由光滑性和积分形式的差商公式可见。利用式（75.1）的有限阶控制即可将求导传过 $T$；再对 $\rho^{(k)}$ 重复得全部阶。另有 $(DT)_y(\rho(x-y))=-T_y(\partial_y\rho(x-y))=T_y(\rho'(x-y))$，给交换公式。
 
-对于式（76.3），$x$ 也只在 $\varphi$ 的紧支撑上积分。以 Riemann 和近似 $\int \varphi(x)\rho(x-y)dx$，得到有限个测试函数的线性组合；各 Riemann 和的支撑包含于统一紧集，对任一固定阶的 $y$ 导数，Riemann 和均一致收敛到相应积分。因此可在极限中交换 $T$ 与积分。最后将积分写为 $\check\rho*\varphi$ 即得。
+对于式（76.3），取紧区间 $I$ 包含 $\varphi$ 的支撑，并取紧区间 $K$ 包含所有 $\rho(x-\cdot)$ 的支撑（$x\in I$）。对每个固定非负整数 $j$，函数 $(x,y)\mapsto\varphi(x)\partial_y^j\rho(x-y)$ 在 $I\times K$ 上一致连续，故关于 $x$ 的 Riemann 和在 $y\in K$ 上一致收敛到积分。Riemann 和与积分均为支撑包含于 $K$ 的光滑测试函数，同一论证适用于式（75.1）所需的有限多个导数；因此可交换 $T$ 与该积分。又 $\int\varphi(x)\rho(x-y)\,dx=(\check\rho*\varphi)(y)$，即得式（76.3）。
 
-若 $\rho\ge0$、$\int\rho=1$，令 $\rho_\varepsilon(t)=\varepsilon^{-1}\rho(t/\varepsilon)$。对任一测试函数，$\check\rho_\varepsilon*\varphi$ 的所有固定阶导数一致趋于 $\varphi$ 的相应阶导数，因为可把导数交给 $\varphi$，再用它在短平移下的一致连续性；所有这些测试函数的支撑也在一个固定紧集内。因此式（76.3）和有限阶界给
+若 $\rho\ge0$、$\int\rho=1$，令 $\rho_\varepsilon(t)=\varepsilon^{-1}\rho(t/\varepsilon)$（$\varepsilon>0$）。对任一测试函数，$\check\rho_\varepsilon*\varphi$ 的所有固定阶导数一致趋于 $\varphi$ 的相应阶导数，因为可把导数交给 $\varphi$，再用它在短平移下的一致连续性；所有这些测试函数的支撑也在一个固定紧集内。因此式（76.3）和有限阶界给
 $$
                                 T*\rho_\varepsilon\longrightarrow T
-                          \quad\text{按测试函数读数}.
+                          \quad\text{于分布意义下，}\quad\varepsilon\downarrow0.
  \tag{76.4}
 $$
 此处的分布收敛一般不蕴涵逐点收敛或一致收敛。例如对 $T=\delta_0$，正则化函数即为尺度趋零的 $\rho_\varepsilon$。
 
 ## 76.2 支撑在一点：测试函数只有有限多个 Taylor 数据有用
 
-分布在开集 $O$ 上为零，是指它在所有支撑在 $O$ 中的测试函数上均取值为零。分布的支撑是分布为零的最大开集的补集；利用紧集上的有限光滑单位分解，可由局部消失性质得到整体消失性质。本节中“支撑包含于 $\{0\}$”意味着任一在零点邻域内恒为零的测试函数均被映为零。
+分布 $T$ 在开集 $O$ 上为零，是指对所有 $\operatorname{supp}\varphi\subset O$ 的测试函数均有 $T(\varphi)=0$。定义 $\operatorname{supp}T$ 为所有这类开集之并的补集。若 $\operatorname{supp}\varphi$ 包含于上述开集之并，可取覆盖该紧集的有限子覆盖及从属于该覆盖、在支撑邻域内和为一的光滑单位分解，将 $\varphi$ 写成有限个分别支撑于各开集的测试函数之和，故 $T(\varphi)=0$。特别地，$\operatorname{supp}T\subset\{0\}$ 当且仅当任一在零点邻域内恒等于零的测试函数均被 $T$ 映为零。
 
 **定理 76.2（点支撑结构）。** 若 $T$ 的支撑包含于 $\{a\}$，则存在非负整数 $m\ge0$ 和唯一的一组系数（忽略尾部的零系数）使
 $$
@@ -52,13 +52,13 @@ $$
 $$
                  \varphi^{(j)}(x)=o(|x|^{m-j})\qquad (j\le m)
 $$
-（在 $j=m$ 时由连续性得到，较低阶可由迭代积分得到）。在 $|x|\le C_0\varepsilon$，应用 Leibniz 公式对 $\chi_\varepsilon\varphi$ 求第 $j$ 阶导数；其中 $\chi_\varepsilon$ 的 $r$ 阶导数为 $O(\varepsilon^{-r})$，$\varphi$ 的 $j-r$ 阶导数为 $o(\varepsilon^{m-j+r})$。其乘积为 $o(\varepsilon^{m-j})$。各项在支撑外均为零，故从零阶至 $m$ 阶的最大范数都趋零。由式（75.1）得到 $T(\varphi)=0$。
+（当 $j=m$ 时由连续性得到，较低阶由从零点出发的迭代积分估计得到。）取 $C_0>0$ 使 $\operatorname{supp}\chi\subset[-C_0,C_0]$。由上式的小量估计，对于每个 $j\le m$，$\sup_{|x|\le C_0\varepsilon}|\varphi^{(j)}(x)|=o(\varepsilon^{m-j})$。在 Leibniz 公式中，给 $\chi_\varepsilon$ 的 $r$ 阶导数的上界为 $O(\varepsilon^{-r})$，相应 $\varphi$ 的 $j-r$ 阶导数上界为 $o(\varepsilon^{m-j+r})$，乘积为 $o(\varepsilon^{m-j})$。各乘积在 $\operatorname{supp}\chi_\varepsilon$ 外为零，故所有直到 $m$ 阶的导数上确界均趋于零。由式（75.1）和前面的截断等式知 $T(\varphi)=0$。
 
 对任意 $\varphi$，减去
 $$
           \chi(x)\sum_{j=0}^m\varphi^{(j)}(0)\frac{x^j}{j!}
 $$
-所得函数在原点的零至 $m$ 阶导数均为零。所以 $T(\varphi)$ 是这有限个导数值的线性组合，也就是式（76.5）（符号由 $\delta_0^{(j)}(\varphi)=(-1)^j\varphi^{(j)}(0)$ 决定）。依次取测试函数 $\chi(x)x^j/j!$，其零点导数向量是标准单位向量，故系数唯一。上述论证仅需分布 $T$ 在包含支撑的某个紧区间上具有有限阶控制，而无需全局阶数估计。
+所得函数在原点的零至 $m$ 阶导数均为零。因此 $T(\varphi)=\sum_{j=0}^m b_j\varphi^{(j)}(0)$，其中 $b_j=T(\chi(x)x^j/j!)$。由 $\delta_0^{(j)}(\varphi)=(-1)^j\varphi^{(j)}(0)$ 知式（76.5）的系数为 $c_j=(-1)^j b_j$。为验证唯一性，对任意有限阶表示，依次取 $\chi(x)x^j/j!$ 作为测试函数；其各阶原点导数除第 $j$ 阶为一外均为零，因而确定每个系数（尾部零系数不影响表示）。平移回 $a$ 即得一般结论。
 
 ## 习题
 

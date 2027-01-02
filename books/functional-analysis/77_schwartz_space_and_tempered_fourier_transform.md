@@ -10,9 +10,9 @@ $$
                   =\sup_{x\in\mathbb R}(1+|x|)^j|\varphi^{(k)}(x)|<\infty .
  \tag{77.1}
 $$
-即函数及其各阶导数均具有快速衰减性。用这些半范数定义拓扑，取有限多个半范数的最大值可构成递增序列。这是 Fréchet 空间：Cauchy 列的各阶导数在每个紧区间上一致收敛，由微积分基本定理可知极限间的求导关系；对每个权重，相应的加权 Cauchy 估计在逐点取极限后仍成立，故函数列在该半范数下收敛。
+上述条件称为快速衰减性。取递增半范数 $P_m=\max_{0\le j,k\le m}p_{j,k}$ 即得到等价的可数分点半范数族。若 $(\varphi_n)$ 在各半范数下均 Cauchy，则各阶导数在每个紧区间一致收敛，由微积分基本定理知它们是某个光滑函数 $\varphi$ 的各阶导数。固定 $j,k$ 与 $\eta>0$，当 $n,\ell$ 充分大时有 $(1+|x|)^j|\varphi_n^{(k)}(x)-\varphi_\ell^{(k)}(x)|\le\eta$ 对所有 $x$ 成立。令 $\ell\to\infty$ 后对 $x$ 取上确界，得 $p_{j,k}(\varphi_n-\varphi)\le\eta$，且由三角不等式知 $p_{j,k}(\varphi)<\infty$。故 $\varphi\in\mathcal S$，原序列在此拓扑下收敛，从而 $\mathcal S$ 是 Fréchet 空间。
 
-$\mathcal S'(\mathbb R)$ 是它的连续线性对偶，元素称为**缓增分布**。等价地，存在某个整数 $m$、常数 $C$，使 $|T(\varphi)|\le C\max_{j,k\le m}p_{j,k}(\varphi)$。点质量、其各阶导数以及具有多项式增长的局部可积函数所定义的分布均属于该空间。例如 $\int f\varphi$ 可取充分高次的权重，使 $|f(x)\varphi(x)|$ 由可积函数控制。相反，通常分布未必能延拓为 $\mathcal S'$：$\mathcal S$ 要求任意多项式阶的衰减，但一般不要求指数衰减。
+$\mathcal S'(\mathbb R)$ 为 $\mathcal S(\mathbb R)$ 的连续线性对偶，其元素称为 **缓增分布**。连续性等价于存在整数 $m\ge0$ 与 $C<\infty$，使 $|T(\varphi)|\le C P_m(\varphi)$。点质量及其各阶导数显然满足该条件；对于局部可积且在无穷远处至多多项式增长的 $f$，将配对积分分为紧区间和尾部，并在尾部使用足够高次的权重，可得相应半范数界。任一缓增分布限制到 $\mathcal D$ 即为通常分布，因为在固定紧支撑上 Schwartz 半范数由相应导数上确界控制。反之通常分布未必能延拓到 $\mathcal S'$，例如习题 77.5 中的指数增长函数。若延拓存在则唯一：取 $\chi\in C_c^\infty$ 在 $[-1,1]$ 上为一，令 $\chi_R(x)=\chi(x/R)$；由 Leibniz 公式及 $\varphi$ 的快速衰减性知 $\chi_R\varphi\to\varphi$ 于全部 Schwartz 半范数（误差仅在 $|x|\ge R$，截断导数为 $O(R^{-r})$）。故 $\mathcal D$ 在 $\mathcal S$ 中稠密。
 
 ## 77.2 Fourier 变换保留测试空间
 
@@ -28,14 +28,14 @@ $$
  \qquad (i\xi)^j\widehat\varphi=\widehat{\varphi^{(j)}}.
  \tag{77.3}
 $$
-前者来自求导入积分，后者来自分部积分，端点因为快速衰减而消失。对二式组合所得的量用 Fourier 积分的 $L^1$ 上界，再用权重 $(1+|x|)^{-2}$ 可积，便可将变换后的每个半范数控制在原函数的有限个半范数上。经典 Fourier 反演给 $\widehat{\widehat\varphi}(x)=2\pi\varphi(-x)$，所以变换是 $\mathcal S$ 上的连续线性同构。
+前者来自求导入积分，后者来自分部积分，端点因为快速衰减而消失。对二式组合所得的量用 Fourier 积分的 $L^1$ 上界，再用权重 $(1+|x|)^{-2}$ 可积，便可将变换后的每个半范数控制在原函数的有限个半范数上。此时 $\varphi,\widehat\varphi$ 都属于 Schwartz 空间，特别都可积；经典 Fourier 反演定理（可积且其变换可积的连续函数满足 $\varphi(x)=(2\pi)^{-1}\int e^{ix\xi}\widehat\varphi(\xi)\,d\xi$）给 $\widehat{\widehat\varphi}(x)=2\pi\varphi(-x)$，所以变换是 $\mathcal S$ 上的连续线性同构。
 
 按 [第七十五章](75_distributions_test_functions_and_jump_derivatives.md) 的**线性配对**约定，对 $T\in\mathcal S'$ 定义
 $$
                             \widehat T(\varphi)=T(\widehat\varphi).
  \tag{77.4}
 $$
-这里右端仍用式（77.2）的核，而非逆 Fourier 变换的核。若 $T$ 由 $f\in L^1$ 给出，由 Fubini 定理可验证式（77.4）就是普通的 $\widehat f$ 所给的分布。故上述定义与普通 Fourier 变换相容。
+右端采用式（77.2）的 Fourier 核，而非逆变换核。由于测试函数上的 Fourier 变换为连续线性同构，式（77.4）确实定义缓增分布，且在缓增分布空间上亦为双射；对任意 $\varphi\in\mathcal S$，有 $\widehat{\widehat T}(\varphi)=T(2\pi\varphi(-\cdot))$。若 $T=T_f$，$f\in L^1$，则 Fubini 定理适用（绝对二重积分不超过 $\|f\|_1\|\varphi\|_1$），得到 $\widehat T(\varphi)=\int\widehat f(\xi)\varphi(\xi)\,d\xi$。因此上述定义与普通 Fourier 变换相容。以下的分布收敛均指在相应测试函数空间上逐个配对收敛；由定义可知 Fourier 变换保持这种缓增分布收敛。
 
 **命题 77.1（导数、坐标乘法与点质量）。** 在上述约定下，
 $$
@@ -55,7 +55,7 @@ $$
 
 ## 77.3 操作的边界
 
-设光滑函数及其各阶导数均具有至多多项式增长，它与 Schwartz 函数的乘积仍在 $\mathcal S$ 中，且相应的乘法算子连续。多项式系数的微分和本章的坐标乘法都是这种操作。反过来，任意光滑但增长太快的函数不一定是合格乘子。此外，通常分布空间中的收敛不同于缓增分布空间中的收敛；后者必须能对没有紧支撑、但有快速衰减的测试函数确定配对值。
+若 $g\in C^\infty(\mathbb R)$，且对任意 $r\ge0$ 存在常数 $C_r,N_r$ 使 $|g^{(r)}(x)|\le C_r(1+|x|)^{N_r}$，由 Leibniz 公式可得 $p_{j,k}(g\varphi)\le\sum_{r=0}^k\binom kr C_rp_{j+N_r,k-r}(\varphi)$（可取 $N_r$ 为非负整数），故乘法是 $\mathcal S$ 上的连续操作，进而可按线性配对定义缓增分布乘以 $g$。求导亦为连续操作，故含多项式系数的微分算子保持 $\mathcal S$。任意光滑函数未必为此类乘子，例如 $e^{x^2}e^{-x^2}=1\notin\mathcal S$。缓增分布收敛蕴涵通常分布收敛而逆向不成立：例如 $T_n=e^{n^2}\delta_n$ 在每个固定紧支撑测试函数上最终为零，但对 Schwartz 函数 $\varphi(x)=e^{-x^2}$ 恒有 $T_n(\varphi)=1$。
 
 ## 习题
 
