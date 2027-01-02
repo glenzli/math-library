@@ -956,32 +956,32 @@
     {
       "id": "fixed-rank-matrix-local-coordinates",
       "file": "187_fixed_rank_matrix_local_coordinates.md",
-      "title": "第一百八十七章　固定秩矩阵的局部坐标与切空间"
+      "title": "第一百八十七章　固定秩矩阵流形与切空间"
     },
     {
       "id": "rank-bounded-matrix-tangent-cones",
       "file": "188_rank_bounded_matrix_tangent_cones.md",
-      "title": "第一百八十八章　有界秩矩阵集合的切锥与投影"
+      "title": "第一百八十八章　有界秩矩阵集合的切锥与最佳逼近"
     },
     {
       "id": "positive-matrix-scaling-and-margins",
       "file": "189_positive_matrix_scaling_and_margins.md",
-      "title": "第一百八十九章　正矩阵的行列缩放与指定边际"
+      "title": "第一百八十九章　严格正矩阵的指定边际缩放"
     },
     {
       "id": "sinkhorn-alternating-matrix-scaling",
       "file": "190_sinkhorn_alternating_matrix_scaling.md",
-      "title": "第一百九十章　Sinkhorn 交替归一化的收敛"
+      "title": "第一百九十章　Sinkhorn 迭代及其全局收敛性"
     },
     {
       "id": "nonnegative-matrix-scaling-and-total-support",
       "file": "191_nonnegative_matrix_scaling_and_total_support.md",
-      "title": "第一百九十一章　非负矩阵的同支撑缩放与完整支撑条件"
+      "title": "第一百九十一章　非负矩阵缩放与完整支撑判据"
     },
     {
       "id": "support-constrained-scaling-and-relative-entropy",
       "file": "192_support_constrained_scaling_and_relative_entropy.md",
-      "title": "第一百九十二章　支撑约束下的交替归一化与相对熵"
+      "title": "第一百九十二章　支撑约束下的 Sinkhorn 迭代与熵最小化"
     },
     {
       "id": "matrix-sign-and-spectral-splitting",
