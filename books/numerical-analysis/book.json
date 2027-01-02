@@ -16,7 +16,7 @@
     {
       "id": "errors-and-conditioning",
       "file": "01_errors_and_conditioning.md",
-      "title": "第一章　绝对误差、相对误差与条件性"
+      "title": "第一章　数值误差及问题的条件性"
     },
     {
       "id": "floating-point-and-rounding",
@@ -26,7 +26,7 @@
     {
       "id": "interpolation-and-error",
       "file": "03_interpolation_and_error.md",
-      "title": "第三章　多项式插值与误差公式"
+      "title": "第三章　多项式插值与 Lagrange 余项"
     },
     {
       "id": "quadrature-and-trapezoidal-error",
@@ -36,12 +36,12 @@
     {
       "id": "linear-systems-factorization-and-residuals",
       "file": "05_linear_systems_factorization_and_residuals.md",
-      "title": "第五章　线性方程组、三角分解和残差"
+      "title": "第五章　线性方程组的三角分解、残差与条件数"
     },
     {
       "id": "bisection-and-safeguarded-newton",
       "file": "06_bisection_and_safeguarded_newton.md",
-      "title": "第六章　二分法与受保护的 Newton 迭代"
+      "title": "第六章　二分法与带区间保护的 Newton 迭代"
     },
     {
       "id": "composite-simpson-error",
