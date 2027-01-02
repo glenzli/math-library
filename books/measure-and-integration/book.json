@@ -676,32 +676,32 @@
     {
       "id": "distinct-partitions-joint-energy-count-clt",
       "file": "133_distinct_partitions_joint_energy_count_clt.md",
-      "title": "第一百三十三章 不同部件分拆的部件数与能量联合中心极限"
+      "title": "第一百三十三章　互异正整数分拆的部件数与能量联合中心极限定理"
     },
     {
       "id": "distinct-partitions-joint-local-limit-conditional-count",
       "file": "134_distinct_partitions_joint_local_limit_conditional_count.md",
-      "title": "第一百三十四章 分拆的二维一致局部极限与固定能量部件数分布"
+      "title": "第一百三十四章　互异正整数分拆的二维局部极限定理与条件部件数分布"
     },
     {
       "id": "distinct-partitions-two-parameter-tilt-uniform-local-limit",
       "file": "135_distinct_partitions_two_parameter_tilt_uniform_local_limit.md",
-      "title": "第一百三十五章 不同部件分拆的双参数倾斜与一致二维局部极限"
+      "title": "第一百三十五章　互异正整数分拆的双参数 Gibbs 分布与一致二维局部极限定理"
     },
     {
       "id": "distinct-partitions-interior-count-saddle-prefactor",
       "file": "136_distinct_partitions_interior_count_saddle_prefactor.md",
-      "title": "第一百三十六章 固定部件数的不同整数分拆：内部鞍点前因子与大偏差率"
+      "title": "第一百三十六章　互异正整数分拆的定部件数计数渐近与大偏差原理"
     },
     {
       "id": "distinct-partitions-extreme-tail-conditioning",
       "file": "137_distinct_partitions_extreme_tail_conditioning.md",
-      "title": "第一百三十七章 不同部件分拆的极端尾部：固定能量与固定部件数条件下的概率解耦"
+      "title": "第一百三十七章　固定能量及部件数条件下极端尾部的全变差收敛"
     },
     {
       "id": "distinct-partitions-poisson-extreme-order-statistics",
       "file": "138_distinct_partitions_poisson_extreme_order_statistics.md",
-      "title": "第一百三十八章 不同部件分拆的极值点过程、次大部件与间距分布"
+      "title": "第一百三十八章　互异正整数分拆的极值点过程与顺序统计量"
     },
     {
       "id": "distinct-partitions-conditional-linear-statistics-clt",
