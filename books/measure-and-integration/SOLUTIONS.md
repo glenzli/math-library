@@ -8944,7 +8944,7 @@ $$
 
 <div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
 
-独立中心化项给 $\mathbb E Y_I=0$，$\operatorname{Cov}(Y_I)=t\sum_{j\in I_t}q_b(tj)e(tj)e(tj)^T=\Sigma_{I,t}$，无限和仍由各项二阶矩和有限以及中心确定性和绝对收敛合法。故 $\mathbb E\|Y_I\|^2=\operatorname{Tr}\Sigma_{I,t}=o(1)$，即 $L^2$ 收敛于0。给定总约束和观测统计量后，未观测区域的中心化缩放目标为
+独立中心化项给 $\mathbb E Y_I=0$，$\operatorname{Cov}(Y_I)=t\sum_{j\in I_t}q_b(tj)e(tj)e(tj)^T=\Sigma_{I,t}$，无限和由独立中心化向量的二阶矩和有限保证 $L^2$ 收敛，几乎必然有限的成功集合及绝对收敛的确定性中心级数给出同一随机和。故 $\mathbb E\|Y_I\|^2=\operatorname{Tr}\Sigma_{I,t}=o(1)$，即 $L^2$ 收敛于0。给定总约束和观测统计量后，未观测区域的中心化缩放目标为
 
 $$
 \begin{pmatrix}\sqrt t(k-K_I-\mathbb EK_J)\\t^{3/2}(n-X_I-\mathbb EX_J)\end{pmatrix}
@@ -8957,7 +8957,7 @@ $$
 
 <div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
 
-设保留块起点为 $j_0+1$，长度 $L_t$，定义 $X'_J=X_J-j_0K_J$。变换整数目标 $(a,d)\mapsto(a,d-j_0a)$ 是整数格双射；缩放中心变量变成 $U_tY_J$，$U_t=\left(\begin{smallmatrix}1&0\\-tj_0&1\end{smallmatrix}\right)$，其行列式1，及逆范数在有界 $tj_0$ 下均一致有界。连续块在新频率下恰有 $\theta+i\varphi$ 的连续整数相位，$i=1,\ldots,L_t$。块所在温度区间及 $b$ 有界使 $q_b$ 具有一致的正常数下界，所以第135章低频高斯包络和高频指数小的基本域界成立，剩余特征因子模至多1。新中心特征函数的三阶矩余项仍趋于零：从原三阶矩的非负项和中删去变量不增大上界，且 $U_t$ 范数有界。任选使 $tj_0$ 收敛的子列，则协方差趋 $U_0\Sigma_JU_0^T$，正定。整数 Fourier 反演换元、低频支配收敛及高频指数界给出新坐标的局部近似误差趋于零；目标所对应的 Fourier 相位因子模1，所以对所有目标统一。原中心目标 $y$ 在新坐标为 $U_ty$，局部极限主项的密度 $g_{U_0\Sigma_JU_0^T}(U_ty)$。因 $\det U_0=1$，$g_{U_0\Sigma_JU_0^T}(U_0y)=g_{\Sigma_J}(y)$；有界球上密度一致连续、球外因 $U_t$ 最小奇异值的统一正常数下界可使高斯尾一致趋小，故替换 $U_t$ 为 $U_0$ 的误差对所有 $y$ 一致趋于零。若完整序列局部极限公式失败，可对该子列再次抽取使 $tj_0$ 收敛，矛盾。因而得到原整数目标的完整一致局部极限。
+设保留块起点为 $j_0+1$，长度 $L_t$，定义 $X'_J=X_J-j_0K_J$。变换整数目标 $(a,d)\mapsto(a,d-j_0a)$ 是整数格双射；缩放中心变量变成 $U_tY_J$，$U_t=\left(\begin{smallmatrix}1&0\\-tj_0&1\end{smallmatrix}\right)$，其行列式1，及逆范数在有界 $tj_0$ 下均一致有界。连续块在新频率下恰有 $\theta+i\varphi$ 的连续整数相位，$i=1,\ldots,L_t$。块所在温度区间及 $b$ 有界使 $q_b$ 具有一致的正常数下界，所以第135章低频高斯包络和高频指数小的基本域界成立，剩余特征因子模至多1。新中心特征函数的三阶矩余项仍趋于零：从原三阶矩的非负项和中删去变量不增大上界，且 $U_t$ 范数有界。任选使 $tj_0$ 收敛的子列，则协方差趋 $U_0\Sigma_JU_0^T$，正定。整数 Fourier 反演换元、低频支配收敛及高频指数界给出新坐标的局部近似误差趋于零；目标所对应的 Fourier 相位因子模1，所以对所有目标统一。原中心目标 $y$ 在新坐标为 $U_ty$，局部极限主项的密度 $g_{U_0\Sigma_JU_0^T}(U_ty)$。因 $\det U_0=1$，$g_{U_0\Sigma_JU_0^T}(U_0y)=g_{\Sigma_J}(y)$；有界球上密度一致连续、球外因 $U_t$ 最小奇异值具有一致的正常数下界，故高斯尾可在扩大球半径时一致控制，故替换 $U_t$ 为 $U_0$ 的误差对所有 $y$ 一致趋于零。若完整序列局部极限公式失败，可对该子列再次抽取使 $tj_0$ 收敛，矛盾。因而得到原整数目标的完整一致局部极限。
 
 </div>
 
@@ -8969,19 +8969,19 @@ $$
 Z_t=\mathbb P(K_J=k-K_I,X_J=n-X_I)/\mathbb P(E_t).
 $$
 
-按第1题，分子除 $t^2$ 为 $g_{\Sigma_{b_0}}(c_t-Y_I)+o(1)$，且误差一致于全部整数目标；分母除 $t^2$ 趋 $g_{\Sigma_{b_0}}(0)>0$。所以 $Z_t$ 一致有界，且由 $c_t\to0,Y_I\to0$ 依概率成立，连续密度给 $Z_t\to1$ 依概率。一致有界性使 $\mathbb E|Z_t-1|\to0$，由全变差的密度公式得到条件律与原律距离趋于零。密度本身由独立区域积分定义，观测集无限时仍可应用，只要整数和定义良好。
+按第2题的局部极限定理，分子除 $t^2$ 为 $g_{\Sigma_{b_0}}(c_t-Y_I)+o(1)$，且误差一致于全部整数目标；分母除 $t^2$ 趋 $g_{\Sigma_{b_0}}(0)>0$。所以 $Z_t$ 一致有界，且由 $c_t\to0,Y_I\to0$ 依概率成立，连续密度给 $Z_t\to1$ 依概率。一致有界性使 $\mathbb E|Z_t-1|\to0$，由全变差的密度公式得到条件律与原律距离趋于零。密度本身由独立区域积分定义，观测集无限时仍可应用，只要整数和定义良好。
 
 </div>
 
 <div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
 
-至多 $r$ 个索引的集合有 $\operatorname{Tr}\Sigma_{I,t}\le rt\sup_x(1+x^2)q_b(x)=O_r(t)$，因为 $q_b(x)$ 在紧 $b$ 区间由指数包络支配。取 $r+1$ 个不交连续 $L_t$ 块，起点温度至多 $r$，最多 $r$ 个观测索引无法击中全部块，故至少一个完整保留。第3题适用任意这样的索引序列，若统一结论失败，取违反一致收敛的序列，其条件仍满足，矛盾。原观测向量为对应 Bernoulli 产品；若温度各自趋有限 $x_i$，成功率趋 $p_{b_0}(x_i)$；若某温度趋无穷，成功率趋于零。固定维数下产品律随各成功率连续变化，所以条件向量给同一独立 Bernoulli 极限，即使不同整数位置温度极限重合。此处只保证观测格点数量固定（或在其他条件下观测方差小），不是大块的无条件独立。
+至多 $r$ 个索引的集合有 $\operatorname{Tr}\Sigma_{I,t}\le rt\sup_x(1+x^2)q_b(x)=O_r(t)$，因为 $q_b(x)$ 在紧 $b$ 区间由指数包络支配。取 $r+1$ 个不交连续 $L_t$ 块，起点温度至多 $r$，最多 $r$ 个观测索引至多与 $r$ 个整数块相交，故至少一个完整保留。第3题适用任意这样的索引序列，若统一结论失败，取违反一致收敛的序列，其条件仍满足，矛盾。原观测向量为对应 Bernoulli 产品；若温度各自趋有限 $x_i$，成功率趋 $p_{b_0}(x_i)$；若某温度趋无穷，成功率趋于零。固定维数下产品律随各成功率连续变化，所以条件向量给同一独立 Bernoulli 极限，即使不同整数位置温度极限重合。此处只保证观测格点数量固定（或在其他条件下观测方差小），不是大块的无条件独立。
 
 </div>
 
 <div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
 
-对每个固定偏移图样，观测至多 $r$ 个不同索引，由第4题其条件出现概率一致接近原 Bernoulli 产品概率。温度偏移 $th_i\to0$ 且 $b\to b_0$，这些概率在 $tj\in[u,v]$ 上一致接近 $p_{b_0}(tj)^{r_1}(1-p_{b_0}(tj))^{r_0}$。离散平均由 Riemann 和收敛到该函数在 $[u,v]$ 上积分除长度。对经验频率的方差按 $j,\ell$ 双和展开：若二者涉及索引集不交，原概率独立，联合及边缘各依赖至多 $2r$ 个索引，故由一致产品近似其条件协方差为一致 $o(1)$。若重合，则 $\ell-j=h_i-h_{i'}$ 对某对偏移成立；对每个 $j$ 至多 $r^2$ 个 $\ell$，故这样的总对数为 $O(n_t)$，协方差模至多1。除以 $n_t^2$，非重合部分贡献 $o(1)$，重合部分 $O(1/n_t)\to0$。因此方差趋于零、均值趋上述积分，得到条件均方极限。
+对每个固定偏移图样，观测至多 $r$ 个不同索引，由第4题其条件出现概率一致接近原 Bernoulli 产品概率。温度偏移 $th_i\to0$ 且 $b\to b_0$，这些概率在 $tj\in[u,v]$ 上一致接近 $p_{b_0}(tj)^{r_1}(1-p_{b_0}(tj))^{r_0}$。因 $tn_t\to v-u$，离散平均由 Riemann 和收敛到该函数在 $[u,v]$ 上积分除长度。对经验频率的方差按 $j,\ell$ 双和展开：若二者涉及索引集不交，原概率独立，联合及边缘各依赖至多 $2r$ 个索引，故由一致产品近似其条件协方差为一致 $o(1)$。若重合，则 $\ell-j=h_i-h_{i'}$ 对某对偏移成立；对每个 $j$ 至多 $r^2$ 个 $\ell$，故这样的总对数为 $O(n_t)$，协方差模至多1。除以 $n_t^2$，非重合部分贡献 $o(1)$，重合部分 $O(1/n_t)\to0$。因此方差趋于零、均值趋上述积分，得到条件均方极限。
 
 </div>
 
@@ -9002,7 +9002,7 @@ $$
 \frac{g_{\Sigma_J}(-Y_I)}{g_\Sigma(0)}\right|\to0 .
 $$
 
-密度比正为 $R(Y_I)=\sqrt{\det\Sigma/\det\Sigma_J}\exp(-Y_I^T\Sigma_J^{-1}Y_I/2)$。因 $\mathbb E_I Z_t=1$，上述一致误差给 $\mathbb E_I R(Y_I)\to1$。将 $R(Y_I)$ 除以其正的精确期望，得到新概率密度，和真实密度的 $L^1$ 误差趋于零，由全变差公式知两律的距离趋于零。二者比较的是同一个随 $t$ 变化的离散观测配置空间。
+近似密度权为 $R(Y_I)=\sqrt{\det\Sigma/\det\Sigma_J}\exp(-Y_I^T\Sigma_J^{-1}Y_I/2)$。因 $\mathbb E_I Z_t=1$，上述一致误差给 $\mathbb E_I R(Y_I)\to1$。将 $R(Y_I)$ 除以其正的精确期望，得到新概率密度，和真实密度的 $L^1$ 误差趋于零，由全变差公式知两律的距离趋于零。二者比较的是同一个随 $t$ 变化的离散观测配置空间。
 
 </div>
 
@@ -9021,7 +9021,7 @@ $$
 
 <div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
 
-由第2题，$\mathbb E|Z_t-R(Y_I)|\to0$，故 $\mathbb E|Z_t-1|-\mathbb E|R(Y_I)-1|\to0$。后者因连续有界测试，趋于 $\mathbb E|R(G_I)-1|$，其中 $G_I\sim\mathcal N(0,\Sigma_I)$。总变差即其一半。$\Sigma_I,\Sigma_J$ 正定，故 $R(0)=\sqrt{\det\Sigma/\det\Sigma_J}>1$，远端趋于零，在满支撑高斯概率下不几乎处处等于1，所以距离极限严格正。又 $\mathbb E R(G_I)=1$ 且 $R(G_I)>0$ 几乎必然，绝对差期望的一半等于 $1-\mathbb E\min(R(G_I),1)<1$。作白化变换 $G_I=\Sigma_I^{1/2}Z$，$Z$ 为标准二维高斯，权重变成 $\sqrt{\det(I+H)}e^{-Z^THZ/2}$，其中 $H=\Sigma_I^{1/2}\Sigma_J^{-1}\Sigma_I^{1/2}$；正交对角化且 $Z$ 旋转不变，所以表达只依赖 $H$ 的两个特征值。若观测矩阵趋于零且 $\Sigma_J$ 趋正定矩阵，$H\to0$，权重逐点趋1且一致有界，距离常数趋于零。
+由第2题，$\mathbb E|Z_t-R(Y_I)|\to0$，故 $\mathbb E|Z_t-1|-\mathbb E|R(Y_I)-1|\to0$。后者因连续有界测试，趋于 $\mathbb E|R(G_I)-1|$，其中 $G_I\sim\mathcal N(0,\Sigma_I)$。总变差即其一半。$\Sigma_I,\Sigma_J$ 正定，故 $R(0)=\sqrt{\det\Sigma/\det\Sigma_J}>1$，远端趋于零，在满支撑高斯概率下不几乎处处等于1，所以距离极限严格正。又 $\mathbb E R(G_I)=1$ 且 $R(G_I)>0$ 几乎必然，绝对差期望的一半等于 $1-\mathbb E\min(R(G_I),1)<1$。作白化变换 $G_I=\Sigma_I^{1/2}Z$，$Z$ 为标准二维高斯，权重变成 $\sqrt{\det(I+H)}e^{-Z^THZ/2}$，其中 $H=\Sigma_I^{1/2}\Sigma_J^{-1}\Sigma_I^{1/2}$；正交对角化且 $Z$ 旋转不变，所以表达只依赖 $H$ 的两个特征值。若观测矩阵趋于零且 $\Sigma_J$ 趋正定矩阵，$H\to0$，权重逐点趋1且由 $\sqrt{\det(I+H)}$ 在该参数极限下一致控制，支配收敛给出距离常数趋于零。
 
 </div>
 
@@ -9033,7 +9033,7 @@ $$
 \mathbb E|w^TY_I|^4\le\sum\mathbb E U_j^4+3(\sum\mathbb E U_j^2)^2=O(1).
 $$
 
-第2题给出条件密度 $Z_t$ 一致有界，因此条件四阶矩也为 $O(1)$。取两个坐标方向并用 $\|Y_I\|^4\le2(Y_{I,1}^4+Y_{I,2}^4)$，证明向量条件矩一致界。故坐标一阶和任意二阶乘积一致可积；从第3题弱极限取期望，得均值趋于零、协方差趋 $\Sigma_{I\mid E}$。而在条件事件中 $Y_J=c_t-Y_I$，$c_t$ 为确定向量，故 $\operatorname{Cov}(Y_J\mid E_t)=\operatorname{Cov}(Y_I\mid E_t)$、$\operatorname{Cov}(Y_I,Y_J\mid E_t)=-\operatorname{Cov}(Y_I\mid E_t)$ 精确成立。取极限即两个区域的方差及交叉协方差收敛，且中心均值 $\mathbb E[Y_J\mid E_t]\to0$。这不依赖对补集无限变量再做矩估计。
+第2题给出条件密度 $Z_t$ 一致有界，因此条件四阶矩也为 $O(1)$。取两个坐标方向并用 $\|Y_I\|^4\le2(Y_{I,1}^4+Y_{I,2}^4)$，证明向量条件矩一致界。故坐标一阶和任意二阶乘积一致可积（由四阶矩统一有界及 Cauchy–Schwarz 不等式）；从第3题弱极限取期望，得均值趋于零、协方差趋 $\Sigma_{I\mid E}$。而在条件事件中 $Y_J=c_t-Y_I$，$c_t$ 为确定向量，故 $\operatorname{Cov}(Y_J\mid E_t)=\operatorname{Cov}(Y_I\mid E_t)$、$\operatorname{Cov}(Y_I,Y_J\mid E_t)=-\operatorname{Cov}(Y_I\mid E_t)$ 精确成立。取极限即两个区域的方差及交叉协方差收敛，且中心均值 $\mathbb E[Y_J\mid E_t]\to0$。这不依赖对补集无限变量再做矩估计。
 
 </div>
 
@@ -9055,7 +9055,7 @@ $\frac12\sum_{i=1}^2[\log(1+\lambda_i)-\lambda_i/(1+\lambda_i)]$。括号中的�
 <div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
 
 对任意固定 $\alpha>0$，$z^\alpha$ 在闭有界区间 $[0,M]$ 连续有界，故由第1题同样的密度一致逼近和弱收敛，
-$\mathbb E_{P_t}Z_t^\alpha\to\mathbb E R(G_A)^\alpha$。令 $M=B^{-1/2}AB^{-1/2}$、$V=B^{-1/2}G_A$，在 $M$ 的正交本征坐标中 $V_i$ 是独立方差 $\lambda_i$ 的中心高斯。完成一维高斯积分得 $\mathbb E e^{-\alpha V_i^2/2}=(1+\alpha\lambda_i)^{-1/2}$，故
+$\mathbb E_{P_t}Z_t^\alpha\to\mathbb E R(G_A)^\alpha$。令 $M_0=B^{-1/2}AB^{-1/2}$、$V=B^{-1/2}G_A$，在 $M_0$ 的正交特征坐标中 $V_i$ 是独立方差 $\lambda_i$ 的中心高斯。完成一维高斯积分得 $\mathbb E e^{-\alpha V_i^2/2}=(1+\alpha\lambda_i)^{-1/2}$，故
 
 $$
 \mathbb E R(G_A)^\alpha=c^\alpha\prod_i(1+\alpha\lambda_i)^{-1/2},\qquad
@@ -9115,7 +9115,7 @@ $$
 
 <div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
 
-原测度下两个配置块独立，故在 $W_I=w$ 与 $W_J=(k,n)-w$ 的事件中分别条件化，联合律仍为各自条件配置律的乘积。上述两事件的交集恰为 $W_I=w$ 且 $E_t$。令 $\pi_t(w)=Q_t(W_I=w)$。对条件支持中 $W_I(i)=w,W_J(j)=(k,n)-w$ 的配置，联合概率为 $\pi_t(w)Q_{I,t}(i\mid W_I=w)Q_{J,t}(j\mid W_J=(k,n)-w)$。第一边缘由第一配置决定 $w$，所以其概率恰是 $\pi_t(w)$ 乘其条件概率；第二边缘也唯一决定同一个 $w$，同样含因子 $\pi_t(w)$。因而联合比边缘乘积为 $1/\pi_t(w)$。取其对数和全条件期望，即互信息
+原测度下两个配置块独立，故在 $W_I=w$ 与 $W_J=(k,n)-w$ 的事件中分别条件化，联合律仍为各自条件配置律的乘积。上述两事件的交集恰为 $W_I=w$ 且 $E_t$。令 $\pi_t(w)=Q_t(W_I=w)$。对条件支持中 $W_I(i)=w,W_J(j)=(k,n)-w$ 且 $\pi_t(w)>0$ 的配置，联合概率为 $\pi_t(w)Q_{I,t}(i\mid W_I=w)Q_{J,t}(j\mid W_J=(k,n)-w)$。第一边缘由第一配置决定 $w$，所以其概率恰是 $\pi_t(w)$ 乘其条件概率；第二边缘也唯一决定同一个 $w$，同样含因子 $\pi_t(w)$。因而联合比边缘乘积为 $1/\pi_t(w)$。取其对数和全条件期望，即互信息
 
 $$
 \mathcal T_{2,t}=-\sum_w\pi_t(w)\log\pi_t(w)=H(W_I\mid E_t).
@@ -9147,7 +9147,7 @@ $$
 
 <div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
 
-在两观测块联合空间，原律为 $P_{I,t}\otimes P_{J,t}$。精确对数拆分给
+假设两观测块及其剩余区域均为固定有限区间的并（允许无穷尾部），且分别含正长度区间；在两观测块联合空间，原律为 $P_{I,t}\otimes P_{J,t}$。精确对数拆分给
 $\mathcal I_t=D_{\rm KL}(Q_{IJ,t}\Vert P_{IJ,t})-D_{\rm KL}(Q_{I,t}\Vert P_{I,t})-D_{\rm KL}(Q_{J,t}\Vert P_{J,t})$。三块协方差 $A,B,C_0\succ0$，$S=A+B+C_0$。第147章给联合相对熵的极限常数 $\frac12[\log(\det S/\det C_0)-\operatorname{Tr}(S^{-1}(A+B))]$；两个边缘常数的补矩阵分别为 $B+C_0$、$A+C_0$，迹分别为 $\operatorname{Tr}(S^{-1}A),\operatorname{Tr}(S^{-1}B)$。相减时迹恰消去，得到
 
 $$
@@ -9172,7 +9172,7 @@ $$
 
 在两密度都为0处右边也是0。因此换测度后积分相同，包括无穷情形。
 
-取 Lebesgue 分解 $P=rQ+P^\perp$，选 $Q$ 零测集 $N$ 支撑 $P^\perp$。在 $N^c$ 使用共同支配测度 $Q$，密度为 $r,1$，透视值 $f(r)$；在 $N$ 使用 $P^\perp$，密度为 $1,0$，透视值 $f_\infty$，因此 $D_f(P\Vert Q)=\int f(r)dQ+P^\perp(X) f_\infty$。若奇异质量为零，该部分积分定义为0。若把生成函数变为 $g(s)=f(s)-c(s-1)$，则 $g_\infty=f_\infty-c$（无穷减有限仍无穷），每个透视值相应改变 $-c(p-q)$；其积分为 $-c(P(X)-Q(X))=0$。当 $c$ 取 $f$ 在1的支撑斜率时 $g\ge0$，且仍在1归零，所以可以采用正文规范而不改变散度。
+取 Lebesgue 分解 $P=rQ+P^\perp$，选 $Q$ 零测集 $N$ 支撑 $P^\perp$。在 $N^c$ 使用共同支配测度 $Q$，密度为 $r,1$，透视值 $f(r)$；在 $N$ 使用 $P^\perp$，密度为 $1,0$，透视值 $f_\infty$，因此 $D_f(P\Vert Q)=\int f(r)dQ+P^\perp(X) f_\infty$。若奇异质量为零，该部分积分定义为0。若把生成函数变为 $g(s)=f(s)-c(s-1)$，则 $g_\infty=f_\infty-c$（无穷减有限仍无穷），每个透视值相应改变 $-c(p-q)$；其绝对值可积，积分为 $-c(P(X)-Q(X))=0$，故原生成函数的透视值负部可积，即使正部积分无穷亦可作这一归一化。当 $c$ 取 $f$ 在1的支撑斜率时 $g\ge0$，且仍在1归零，所以可以采用正文规范而不改变散度。
 
 </div>
 
@@ -9194,7 +9194,7 @@ Hellinger 平方对应 $f(s)=(\sqrt s-1)^2/2$，$f(0)=1/2$，$f(s)/s=(1-1/\sqrt 
 
 对任一支撑线有 $a_r\le\lim_{s\to\infty}f(s)/s=f_\infty$。而对 $r>1$，由 $\ell_r(1)\le f(1)=0$，得 $a_r\ge f(r)/(r-1)$，右边沿有理数趋无穷时趋于 $f_\infty$，包括无穷情形。故斜率上确界恰为 $f_\infty$。
 
-因此当 $q>0$ 时，$\sup_j(a_jp+b_jq)=qf(p/q)$；当 $q=0,p>0$ 时等于 $p f_\infty$；原点为0。透视函数作为可数仿射函数的上确界联合凸且下半连续。对有限次概率混合，选共同支配测度（例如全部概率之和），各混合密度为对应凸组合；逐点凸性再积分给 $D_f(\sum_i\theta_iP_i\Vert\sum_i\theta_iQ_i)\le\sum_i\theta_iD_f(P_i\Vert Q_i)$。
+因此当 $q>0$ 时，$\sup_j(a_jp+b_jq)=qf(p/q)$；当 $q=0,p>0$ 时等于 $p f_\infty$；原点为0。透视函数作为可数仿射函数的上确界联合凸且下半连续。对有限次概率混合，选共同支配测度（例如全部概率之和），各混合密度为对应凸组合；逐点凸性再积分（零权重项省略）给 $D_f(\sum_i\theta_iP_i\Vert\sum_i\theta_iQ_i)\le\sum_i\theta_iD_f(P_i\Vert Q_i)$。
 
 </div>
 
@@ -9239,7 +9239,7 @@ $$
 =\mathbb E_{\mathbf Q}[{\bf1}_{Y\in B}s(Y)].
 $$
 
-且 $s(Y)$ 非负可积、$\sigma(Y)$ 可测，故是 $r(X)$ 在 $\sigma(Y)$ 上的条件期望。第149章给 $f$ 的可数仿射支撑线 $\ell_j$。即使 $f(r)$ 不可积，也可令其非负条件期望为截断变量 $f(r)\wedge m$ 的条件期望的递增极限；由单调收敛，它满足各输出事件上的积分等式。因为 $r$ 可积，$\ell_j(r)$ 可积且不超过 $f(r)$。若条件期望在某个输出事件上违反该不等式，则积分刻画将导致矛盾，故条件期望的单调性给 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge a_j\mathbb E_{\mathbf Q}[r\mid Y]+b_j=\ell_j(s)$；除去上述可数族不等式的例外零集后取上确界，得 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge f(s)$。积分给 $D_f(P\Vert Q)\ge D_f(P_Y\Vert Q_Y)$。
+且 $s(Y)$ 非负可积、$\sigma(Y)$ 可测，故是 $r(X)$ 在 $\sigma(Y)$ 上的条件期望。第149章给 $f$ 的可数仿射支撑线 $\ell_j$。即使 $f(r)$ 不可积，也可令其非负条件期望为截断变量 $f(r)\wedge m$ 的条件期望的递增极限（合并可数个例外零集，在其上将所有截断版本统一取零）；由单调收敛，它满足各输出事件上的积分等式。因为 $r$ 可积，$\ell_j(r)$ 可积且不超过 $f(r)$。若条件期望在某个输出事件上违反该不等式，则积分刻画将导致矛盾，故条件期望的单调性给 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge a_j\mathbb E_{\mathbf Q}[r\mid Y]+b_j=\ell_j(s)$；除去上述可数族不等式的例外零集后取上确界，得 $\mathbb E_{\mathbf Q}[f(r)\mid Y]\ge f(s)$。积分给 $D_f(P\Vert Q)\ge D_f(P_Y\Vert Q_Y)$。
 
 </div>
 
@@ -9253,7 +9253,7 @@ $$
 
 <div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
 
-在正文输入空间假设下，第15章给参考联合律 $\mathbf Q$ 中的反向条件核 $R(y,dx)$，满足 $\mathbf Q(dx,dy)=Q_Y(dy)R(y,dx)$。对输入坐标取边缘则 $Q_YR=Q$。若有限严格凸散度取等，上一题给 $r(X)=s(Y)$ 几乎处处，所以
+在正文输入空间假设下，第15章给参考联合律 $\mathbf Q$ 中的反向条件核 $R(y,dx)$，满足 $\mathbf Q(dx,dy)=Q_Y(dy)R(y,dx)$。对输入坐标取边缘则 $Q_YR=Q$。若有限严格凸散度的数据处理不等式取等，上一题给 $r(X)=s(Y)$ 几乎处处，所以
 
 $$
 \mathbf P(dx,dy)=r(x)\mathbf Q(dx,dy)
@@ -9273,7 +9273,7 @@ $$
 
 <div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
 
-令 $\widetilde{\mathbf P}=P_Y(dy)R(y,dx)=s(y)\mathbf Q(dx,dy)$，而 $\mathbf P=r(x)\mathbf Q$。由条件均值式，在 $s(Y)=0$ 的事件 $r(X)=0$ 几乎处处，故 $\mathbf P\ll\widetilde{\mathbf P}$，密度比在 $s>0$ 处为 $r/s$。假设输入 KL 有限，则数据处理给输出 KL 有限。$\mathbb E_{\mathbf P}|\log r(X)|<\infty$，因为正部分等于相对 $Q$ 的 $r\log r$ 正部分积分、有限，负部分由 $-u\log u\le1/e$ 控制；同样 $\mathbb E_{\mathbf P}|\log s(Y)|=\int |\log s|dP_Y<\infty$。所以可以无歧义拆分对数比积分：
+保留第3节关于输入空间的假设，令 $\widetilde{\mathbf P}=P_Y(dy)R(y,dx)=s(y)\mathbf Q(dx,dy)$，而 $\mathbf P=r(x)\mathbf Q$。由条件均值式，在 $s(Y)=0$ 的事件 $r(X)=0$ 几乎处处，故 $\mathbf P\ll\widetilde{\mathbf P}$，密度比在 $s>0$ 处为 $r/s$。假设输入 KL 有限，则数据处理给输出 KL 有限。$\mathbb E_{\mathbf P}|\log r(X)|<\infty$，因为正部分等于相对 $Q$ 的 $r\log r$ 正部分积分、有限，负部分由 $-u\log u\le1/e$ 控制；同样 $\mathbb E_{\mathbf P}|\log s(Y)|=\int |\log s|dP_Y<\infty$。所以可以无歧义拆分对数比积分：
 
 $$
 \begin{aligned}
