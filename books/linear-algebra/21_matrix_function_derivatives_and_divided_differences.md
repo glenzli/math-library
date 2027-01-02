@@ -1,8 +1,8 @@
-# 第二十一章　矩阵的特征值重了，为什么矩阵函数仍能求导
+# 第二十一章　Hermitian 矩阵函数的 Fréchet 导数与差商
 
 Hermitian 矩阵函数的谱定义只依赖特征值及相应的正交谱投影，而不依赖重特征空间中的具体基。本章利用一阶差商构造矩阵函数的 Fréchet 导数公式，并在 Frobenius 范数下证明由标量 Lipschitz 性得到的矩阵函数扰动界。
 
-## 21.1　先算多项式里只含一次扰动的项
+## 21.1　谱差商与 Fréchet 导数
 
 设 $A$ 是有限维 Hermitian 矩阵，写其谱分解为 $A=\sum_\lambda \lambda P_\lambda$，求和遍历所有不同特征值，每个 $P_\lambda$ 是整个特征子空间的正交投影。实对称情形是同一构造的实数版本；参照[第七章](07_spectral_theorem_for_real_symmetric_matrices.md)的谱分解。对定义在谱上的实函数 $f$，令 $f(A)=\sum_\lambda f(\lambda)P_\lambda$。若 $f$ 在谱的开区间邻域上为 $C^1$，定义其一阶差商为
 $$
@@ -35,7 +35,7 @@ $$
 $$
 其中第一步由 $A$ 的正交谱块逐项平方得出。由 $r(\lambda)=r'(\lambda)=0$，在每个 $\lambda\in\sigma(A)$ 处均有 $r(\lambda+h)=o(|h|)$。给定任意 $\eta>0$，利用有限谱点的共同邻域可选 $\delta>0$，使对全部这些 $\lambda$ 及 $|h|<\delta$ 均有 $|r(\lambda+h)|\le\eta|h|$，并保证 $\lambda+h$ 属于 $f$ 的定义域。当 $\|E\|_{\rm op}<\delta$ 时，对 $A+E$ 的任意特征值 $\nu$，选最近的谱点 $\lambda$，上式谱距离估计给 $|\nu-\lambda|\le\|E\|_{\rm op}$，故 $|r(\nu)|\le\eta\|E\|_{\rm op}$。因此该估计关于 $A+E$ 的全部特征值一致；对 $A+E$ 作谱分解便得 $\|r(A+E)\|_{\rm op}=o(\|E\|_{\rm op})$，而 $r(A)=0$。多项式导数式遂同样适用，且 $p^{[1]}$ 在原谱上的各个值和 $f^{[1]}$ 完全一致。该证明不要求扰动前后的特征向量能够连续对应。
 
-## 21.2　用两套谱投影直接比较两个函数值
+## 21.2　Frobenius 范数下的 Lipschitz 估计
 
 **命题 21.2（Frobenius 范数下的标量 Lipschitz 界）。** 若 $f$ 在包含 $A,B$ 的谱的实区间是 $K$-Lipschitz，则对 Hermitian 矩阵 $A,B$，
 $$
@@ -51,7 +51,7 @@ P_\lambda(A-B)Q_\mu=(\lambda-\mu)P_\lambda Q_\mu .
 $$
 当 $\lambda=\mu$ 时两块都为零；否则两块的比例系数的绝对值不超过 $K$。矩阵的各 $P_\lambda ZQ_\mu$ 块在 Frobenius 内积下两两正交：左右任一指标不同都可用相应的投影正交性使迹为零。因此利用各谱块的 Frobenius 范数平方可加性，得到 (21.3)。上述证明依赖 Frobenius 范数的平方可加性，不能据此推出同一常数下的算子范数 Lipschitz 界。
 
-**例 21.3（为什么不是简单相乘）。** 取 $A=\operatorname{diag}(1,4)$，扰动只有两个相等的非零对称块 $E_{12}=E_{21}=1$。对 $f(t)=\sqrt t$，两个块在导数中都乘 $(2-1)/(4-1)=1/3$；而 $f'(A)E$ 在相应位置分别取 $1/2,1/4$，甚至不再对称。
+**例 21.3（矩阵函数导数与左乘标量导数的区别）。** 取 $A=\operatorname{diag}(1,4)$，扰动只有两个相等的非零对称块 $E_{12}=E_{21}=1$。对 $f(t)=\sqrt t$，两个块在导数中都乘 $(2-1)/(4-1)=1/3$；而 $f'(A)E$ 在相应位置分别取 $1/2,1/4$，甚至不再对称。
 
 对一般 $f$，由 (21.2) 可知，$L_f(A)[E]=f'(A)E$ 当且仅当每个非零块 $P_\lambda E P_\mu$ 都满足 $f^{[1]}(\lambda,\mu)=f'(\lambda)$。这是因为 $f'(A)E$ 的同一块等于 $f'(\lambda)P_\lambda E P_\mu$。若 $A,E$ 对易，由 $P_\lambda(AE-EA)P_\mu=(\lambda-\mu)P_\lambda E P_\mu$，因此仅 $\lambda=\mu$ 的谱块可能非零，故等式成立。仍用本例的 $A,E$，若改取 $f(t)=t+(t-1)^2(t-4)^2$，它在 $1,4$ 处的函数值与一阶导数都同 $t\mapsto t$，故所有差商都为一。此时 $L_f(A)[E]=E=f'(A)E$，而 $(AE-EA)_{12}=-3$。
 

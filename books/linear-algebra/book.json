@@ -106,22 +106,22 @@
     {
       "id": "optimal-low-rank-approximation-and-equality",
       "file": "19_optimal_low_rank_approximation_and_equality.md",
-      "title": "第十九章　为什么删掉最短的奇异轴已经足够好"
+      "title": "第十九章　最佳低秩近似与等号条件"
     },
     {
       "id": "singular-value-perturbations-and-spectral-gap-stability",
       "file": "20_singular_value_perturbations_and_spectral_gap_stability.md",
-      "title": "第二十章　奇异值靠得住，奇异方向要看间隔"
+      "title": "第二十章　奇异值扰动与奇异子空间稳定性"
     },
     {
       "id": "matrix-function-derivatives-and-divided-differences",
       "file": "21_matrix_function_derivatives_and_divided_differences.md",
-      "title": "第二十一章　矩阵的特征值重了，为什么矩阵函数仍能求导"
+      "title": "第二十一章　Hermitian 矩阵函数的 Fréchet 导数与差商"
     },
     {
       "id": "matrix-square-root-sylvester-and-perturbation",
       "file": "22_matrix_square_root_sylvester_and_perturbation.md",
-      "title": "第二十二章　矩阵平方根怎样随输入变化，接近零时又会怎样"
+      "title": "第二十二章　矩阵平方根的导数与扰动估计"
     },
     {
       "id": "recent-research",
@@ -136,12 +136,12 @@
     {
       "id": "loewner-order-fractional-powers-and-parallel-sum",
       "file": "23_loewner_order_fractional_powers_and_parallel_sum.md",
-      "title": "第二十三章　矩阵的大小能开平方，却不一定能平方"
+      "title": "第二十三章　Löwner 序、矩阵分数幂与并联和"
     },
     {
       "id": "positive-matrix-geometric-means-and-block-order",
       "file": "24_positive_matrix_geometric_means_and_block_order.md",
-      "title": "第二十四章　两张正定矩阵之间，什么才是几何平均"
+      "title": "第二十四章　正定矩阵几何平均与加权序界"
     },
     {
       "id": "majorization-and-doubly-stochastic-mixing",
