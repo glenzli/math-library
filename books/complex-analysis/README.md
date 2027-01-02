@@ -83,7 +83,7 @@
 64. [全纯模形式的维数与 Eisenstein 生成](64_holomorphic_modular_forms_and_eisenstein_generators.md)
 65. [权零亚纯模函数域与 j 导数分支](65_meromorphic_modular_functions_and_j_differential.md)
 
-66. [从一个域的内部看边界：共形半径、Green 函数和局部尺度](66_conformal_radius_and_green_regular_parts.md)
+66. [共形半径、Green 函数与内在度量](66_conformal_radius_and_green_regular_parts.md)
 67. [域的极限如何被标准化 Riemann 映射看见](67_caratheodory_kernel_convergence_and_normalized_maps.md)
 
 68. [极值长度：不测原来的长度，而测一族曲线的共形形状](68_extremal_length_and_conformal_rectangle_moduli.md)

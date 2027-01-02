@@ -316,32 +316,32 @@
     {
       "id": "theta-products-sigma-and-elliptic-fourier-expansions",
       "file": "61_theta_products_sigma_and_elliptic_fourier_expansions.md",
-      "title": "第六十一章　同一个椭圆函数怎样在格点和 Fourier 表示之间切换"
+      "title": "第六十一章　theta 乘积、sigma 表示与椭圆 Fourier 级数"
     },
     {
       "id": "modular-lattice-equivalence-and-fundamental-domain",
       "file": "62_modular_lattice_equivalence_and_fundamental_domain.md",
-      "title": "第六十二章　同一个复格为什么有无穷多个参数表示"
+      "title": "第六十二章　复格相似与模群基本域"
     },
     {
       "id": "eisenstein-fourier-series-and-complete-j-invariant",
       "file": "63_eisenstein_fourier_series_and_complete_j_invariant.md",
-      "title": "第六十三章　用一个复数给所有复格相似类编号"
+      "title": "第六十三章　Eisenstein Fourier 展开与完整 j 不变量"
     },
     {
       "id": "holomorphic-modular-forms-and-eisenstein-generators",
       "file": "64_holomorphic_modular_forms_and_eisenstein_generators.md",
-      "title": "第六十四章　为什么两个 Eisenstein 级数就能生成全部全纯模形式"
+      "title": "第六十四章　全纯模形式的维数与 Eisenstein 生成"
     },
     {
       "id": "meromorphic-modular-functions-and-j-differential",
       "file": "65_meromorphic_modular_functions_and_j_differential.md",
-      "title": "第六十五章　一个函数生成全部模函数，它的临界点还能说明什么"
+      "title": "第六十五章　权零亚纯模函数域与 j 导数分支"
     },
     {
       "id": "conformal-radius-and-green-regular-parts",
       "file": "66_conformal_radius_and_green_regular_parts.md",
-      "title": "第六十六章　从一个域的内部看边界：共形半径、Green 函数和局部尺度"
+      "title": "第六十六章　共形半径、Green 函数与内在度量"
     },
     {
       "id": "caratheodory-kernel-convergence-and-normalized-maps",

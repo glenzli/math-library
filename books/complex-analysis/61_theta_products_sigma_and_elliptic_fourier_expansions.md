@@ -1,8 +1,8 @@
-# 第六十一章　同一个椭圆函数怎样在格点和 Fourier 表示之间切换
+# 第六十一章　theta 乘积、sigma 表示与椭圆 Fourier 级数
 
 Weierstrass 函数由二维格点上的级数或乘积定义，极点位置及主部具有明确的格结构。Jacobi theta 函数由单个整数指标的高斯型 Fourier 级数构造。前两章分别建立了它们的零点、准周期和解析性质。本章利用零点与准周期乘子确定归一化的奇 theta 函数的乘积表示，再通过对数导数建立其与 Weierstrass zeta、$\wp$ 函数的关系，进而推导一维 Fourier 级数表示及其水平带内的收敛性。
 
-## 61.1 用准周期证明归一化的 theta 乘积
+## 61.1 归一化 Jacobi theta 乘积
 
 沿用 $\tau\in\mathbb H$、$\Lambda_\tau=\mathbb Z+\tau\mathbb Z$，令
 $$
@@ -134,7 +134,7 @@ $$
 
 上述两个 Fourier 展开的绝对收敛性仅在指定的开水平带内得到保证。其中显式余切项和余割平方项具有格点处的极点。若计算点位于收敛带之外，可先利用周期或准周期关系将其移入给定水平带。
 
-## 61.4 当虚周期变大：从二维格退化到三角函数
+## 61.4 格的三角退化极限
 
 考察归一格族 $\Lambda_{\tau}$，令 $\operatorname{Im}\tau\to\infty$，同时允许实部变化。此时 $|Q|\to0$，可由上一节的 Fourier 表示导出 Weierstrass 函数向三角函数的退化极限。
 
