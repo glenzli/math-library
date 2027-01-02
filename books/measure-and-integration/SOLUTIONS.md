@@ -6342,11 +6342,11 @@ $$
 
 <div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
 
-写 $f=\sum_j c_j\phi_j$，由 $\sum_j|c_j|^2<\infty$，对任意 $t>0,k\ge0$，因函数 $(1+\lambda)^{2k+1}e^{-2t\lambda}$ 在非负轴有界，
+写 $f=\sum_j c_j\phi_j$，由 $\sum_j|c_j|^2<\infty$，对任意 $t>0,k\ge0$，由于函数 $(1+\lambda)^{2k+1}e^{-2t\lambda}$ 在非负轴有界，
 $$
 \sum_j(1+\lambda_j)^{2k+1}|c_j|^2e^{-2\lambda_jt}<\infty .
 $$
-因此按谱乘子定义的 $u_k=L^kP_tf$ 属于能量空间 $H^1$，且有限谱和在此范数收敛。有限谱和满足 $\int u_k'v'd\gamma=-\int u_{k+1}v\,d\gamma$，取极限仍成立。故 $(ru_k')'=ru_{k+1}$ 在分布意义成立，右侧连续，使 $ru_k'$ 连续可微，故 $u_k\in C^2$；对一般 $H^1$ 测试积分反推 $[ru_k'v]_0^1=0$，所以两端导数为零。因 $u_k''=u_{k+1}+V'u_k'$，且每个 $u_k$ 都先有 $C^2$ 正则性，光滑 $V'$ 允许对全族反复提升，得到任意阶空间正则性。谱乘子逐项时间求导在紧正时间区间内由类似加权估计一致控制，得到 $\partial_t^jP_tf=u_j$；空间光滑性和相应连续性也随微分方程提升。因此可以在任意正时间经典微分和分部积分。
+因此按谱乘子定义的 $u_k=L^kP_tf$ 属于能量空间 $H^1$，且有限谱部分和在此范数收敛。有限谱部分和满足 $\int u_k'v'd\gamma=-\int u_{k+1}v\,d\gamma$，取极限后等式仍成立。故 $(ru_k')'=ru_{k+1}$ 在分布意义成立，右端连续，因此 $ru_k'$ 连续可微，故 $u_k\in C^2$；对于一般 $H^1$ 测试函数，分部积分得到 $[ru_k'v]_0^1=0$，所以两端导数为零。因 $u_k''=u_{k+1}+V'u_k'$，且每个 $u_k$ 都先有 $C^2$ 正则性，光滑 $V'$ 允许对全部函数逐次提升正则性，得到任意阶空间正则性。谱乘子逐项时间求导在紧正时间区间内由类似加权估计一致控制，得到 $\partial_t^jP_tf=u_j$；空间光滑性和相应连续性也随微分方程提升。因此可以在任意正时间作经典微分及分部积分。
 
 </div>
 
@@ -6371,30 +6371,30 @@ $$
 
 <div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
 
-曲率下界给 $\mathcal I'(t)\le-2\kappa\mathcal I(t)$，故 $\mathcal I(P_th)\le e^{-2\kappa t}\mathcal I(h)$，先在正时间成立，再由初值在 $H^1$ 的连续性及共同正下界传递至零。由谱隙，$P_th$ 在 $L^2$ 趋质量 $M$，保正及上下界使熵也趋零。积累 $\operatorname{Ent}'=-\mathcal I$，
+曲率下界给 $\mathcal I'(t)\le-2\kappa\mathcal I(t)$，故 $\mathcal I(P_th)\le e^{-2\kappa t}\mathcal I(h)$，先在正时间成立，再由初值在 $H^1$ 的连续性及共同正下界传递至零。由谱隙下界，$P_th$ 在 $L^2$ 收敛于常数 $M$，保持非负性及上下界使熵也趋零。在时间上积分 $\operatorname{Ent}'=-\mathcal I$，
 $$
 \operatorname{Ent}_\gamma(h)=\int_0^\infty\mathcal I_\gamma(P_th)dt
 \le\frac{\mathcal I_\gamma(h)}{2\kappa}.
 $$
-对 $f\in H^1$，取 $h_\epsilon=f^2+\epsilon$，此函数正有界且有 $H^1$ 正则性，故
+对 $f\in H^1$，取 $h_\epsilon=f^2+\epsilon$，此函数严格正、有界且属于 $H^1$，故
 $$
 \operatorname{Ent}_\gamma(f^2+\epsilon)\le
 \frac1{2\kappa}\int\frac{4 f^2(f')^2}{f^2+\epsilon}d\gamma
 \le\frac2\kappa\int(f')^2d\gamma .
 $$
-因一维嵌入 $H^1\subset C(I)$，$f$ 有界，$\epsilon\to0$ 时熵收敛（$0\log0=0$），得完整不等式；零函数情形直接成立。
+因一维嵌入 $H^1\subset C(I)$，$f$ 有界，$\epsilon\to0$ 时熵收敛（$0\log0=0$），得到完整的不等式；零函数情形直接成立。
 
 </div>
 
 <div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
 
-对正且有共同上下界的 $H^1$ 概率密度，熵–Fisher 界作用于每个 $h_t$ 给 $\mathcal I_\gamma(h_t)\ge2\kappa\operatorname{Ent}_\gamma(h_t)$，所以熵耗散产生 $\operatorname{Ent}'\le-2\kappa\operatorname{Ent}$，积分得
+对正且有共同的上下界的 $H^1$ 概率密度，熵–Fisher 界作用于每个 $h_t$ 给 $\mathcal I_\gamma(h_t)\ge2\kappa\operatorname{Ent}_\gamma(h_t)$，所以熵耗散产生 $\operatorname{Ent}'\le-2\kappa\operatorname{Ent}$，积分得
 $$
 \operatorname{Ent}_\gamma(P_th)\le e^{-2\kappa t}\operatorname{Ent}_\gamma(h).
 $$
 Fisher 恒等式同样给 $\mathcal I'(t)\le-2\kappa\mathcal I(t)$，因此 $\mathcal I_\gamma(P_th)\le e^{-2\kappa t}\mathcal I_\gamma(h)$。
 
-若初值仅非负、质量一且平方可积，用光滑函数逼近于 $L^2$ 后取正部（仍属 $H^1$），加正小量再按质量归一化，得到正且有上下界的 $H^1$ 局部初值 $h_n\to h$ 于 $L^2$。半群是 $L^2$ 收缩，故 $P_th_n\to P_th$。任意一列非负 $L^2$ 收敛函数有统一 $L^2$ 范数界，而 $|u\log u|/u^2\to0$ 在无穷端，故截去高端可将所有熵的尾贡献统一做小；低端有 $0\log0=0$ 的连续性，截断后的有界连续函数积分依测度收敛，故熵连续。取 $n\to\infty$ 得一般平方可积初值的熵衰减，未假定此类 $h$ 有初始 Fisher 信息。
+若初值仅非负、质量一且平方可积，用光滑函数在 $L^2$ 中逼近后取正部（仍属 $H^1$），加趋于零的正数再按质量归一化，得到正且有上下界的 $H^1$ 初值 $h_n\to h$ 于 $L^2$。半群为 $L^2$ 收缩，故 $P_th_n\to P_th$。任意一列非负 $L^2$ 收敛函数有统一 $L^2$ 范数界，而 $|u\log u|/u^2\to0$ 在无穷端，故截去大值部分可将所有熵的尾积分一致控制为任意小；零值附近有 $0\log0=0$ 的连续性，截断后的有界连续函数积分依测度收敛，故熵连续。取 $n\to\infty$ 得一般平方可积初值的熵衰减，未假定此类 $h$ 有初始 Fisher 信息。
 
 </div>
 
@@ -6418,7 +6418,7 @@ $$
 
 <div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
 
-正性给 $|P_tf|\le P_t|f|$。凸函数 $|u|^p$ 为可数仿射支撑线的上包络，而正性和保常数把每条仿射下界 $|f|^p\ge af+b$ 传递成 $P_t|f|^p\ge aP_tf+b$，故 $|P_tf|^p\le P_t|f|^p$。积分与保质量给 $L^p$ 收缩，再由有界函数稠密性延拓。
+由正性可得 $|P_tf|\le P_t|f|$。凸函数 $|u|^p$ 为可数仿射支撑线的逐点上确界，而正性和保持常数函数把每条仿射下界 $|f|^p\ge af+b$ 传递成 $P_t|f|^p\ge aP_tf+b$，故 $|P_tf|^p\le P_t|f|^p$。积分与质量守恒给 $L^p$ 收缩，再由有界函数稠密性延拓。
 
 对正有界 $f$，$u_t=P_tf$ 正有共同上下界。记 $p=p(t)$、$Z=\int u_t^p d\gamma$。求导后用 Neumann 分部积分，
 $$
@@ -6434,9 +6434,9 @@ $$
 
 <div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
 
-将对数 Sobolev 作用于 $u_t^{p/2}$ 给 $\operatorname{Ent}(u_t^p)\le p^2/(2\kappa)\int u_t^{p-2}(u_t')^2 d\gamma$。应用前题导数公式，选 $p'=2\kappa(p-1)$，则导数至多零。因此 $q(t)=1+(p_0-1)e^{2\kappa t}$ 时 $\|P_tf\|_{q(t)}\le\|f\|_{p_0}$。取 $p_0=3,q=9$，方程 $8=2e^{2\kappa t}$ 得 $t=(\log4)/(2\kappa)$，等号时间或更长时间均充分（概率范数随指数非递减）。
+将对数 Sobolev 作用于 $u_t^{p/2}$ 给 $\operatorname{Ent}(u_t^p)\le p^2/(2\kappa)\int u_t^{p-2}(u_t')^2 d\gamma$。应用前题导数公式，选 $p'=2\kappa(p-1)$，则导数非正。因此 $q(t)=1+(p_0-1)e^{2\kappa t}$ 时 $\|P_tf\|_{q(t)}\le\|f\|_{p_0}$。取 $p_0=3,q=9$，方程 $8=2e^{2\kappa t}$ 得 $t=(\log4)/(2\kappa)$，等号时间或更长时间均充分（概率范数随指数非递减）。
 
-一般初值先取非负有界函数加 $\epsilon>0$，保常数给加量的传播，加量趋零后界仍成立；带符号输入用 $|P_tf|\le P_t|f|$。最后取有界截断逼近 $L^3$ 初值，超收缩不等式用于差值给输出在 $L^9$ 中 Cauchy，而原 $L^3$ 收缩确定相同的输出极限，故不等式延拓。
+一般初值先取非负有界函数加 $\epsilon>0$，保持常数函数给加量的传播，加量趋零后界仍成立；带符号输入用 $|P_tf|\le P_t|f|$。最后取有界截断逼近 $L^3$ 初值，超收缩不等式用于差值给输出在 $L^9$ 中 Cauchy，而原 $L^3$ 收缩确定相同的输出极限，故不等式延拓。
 
 </div>
 
@@ -6447,7 +6447,7 @@ $$
 0\ge\frac{\kappa\operatorname{Ent}_\gamma(f^2)}{2\int f^2d\gamma}
 -\frac{\int (f')^2d\gamma}{\int f^2d\gamma},
 $$
-从而 $\operatorname{Ent}_\gamma(f^2)\le(2/\kappa)\int(f')^2d\gamma$。任意实 $H^1$ 的 $f$ 由光滑 Neumann 的有限谱和 $f_j$ 逼近，先以 $\sqrt{f_j^2+\epsilon^2}$ 应用正初值结论，导数平方不超过 $(f_j')^2$；让 $\epsilon\to0$，再让 $j\to\infty$，利用一维 $H^1$ 嵌入一致范数及熵连续性，得到全部 $H^1$ 的结论。
+从而 $\operatorname{Ent}_\gamma(f^2)\le(2/\kappa)\int(f')^2d\gamma$。任意实 $H^1$ 的 $f$ 由光滑 Neumann 的有限谱部分和 $f_j$ 逼近，先以 $\sqrt{f_j^2+\epsilon^2}$ 应用正初值结论，导数平方不超过 $(f_j')^2$；让 $\epsilon\to0$，再让 $j\to\infty$，利用一维 $H^1$ 嵌入一致范数及熵连续性，得到全部 $H^1$ 的结论。
 
 </div>
 
@@ -6474,7 +6474,7 @@ $$
 $$
 积分后首项为零，而 $\gamma(f^2)\log\gamma(f^2)=\epsilon^2\int G^2+O_G(\epsilon^4)$。故 $\operatorname{Ent}_\gamma(f^2)=2\epsilon^2\int G^2+O_G(|\epsilon|^3)$。对数 Sobolev 右端为 $2\epsilon^2\int(G')^2/\kappa$，除以 $2\epsilon^2$ 再取极限得 $\operatorname{Var}_\gamma(G)\le\kappa^{-1}\int(G')^2d\gamma$。去掉常数即可覆盖一般 $G$。
 
-此外对 Lipschitz $F$，$H(s)=\log\int e^{s(F-\gamma(F))}d\gamma$ 在零端展开为 $\operatorname{Var}_\gamma(F)s^2/2+O(s^3)$。Herbst 界 $H(s)\le K^2s^2/(2\kappa)$ 迫使 $\operatorname{Var}_\gamma(F)\le K^2/\kappa$，与能量 Poincaré 在 $|F'|\le K$ 时的结果一致。
+此外对 Lipschitz $F$，$H(s)=\log\int e^{s(F-\gamma(F))}d\gamma$ 在零处展开为 $\operatorname{Var}_\gamma(F)s^2/2+O(s^3)$。Herbst 界 $H(s)\le K^2s^2/(2\kappa)$ 迫使 $\operatorname{Var}_\gamma(F)\le K^2/\kappa$，与能量 Poincaré 在 $|F'|\le K$ 时的结果一致。
 
 </div>
 
@@ -6500,13 +6500,13 @@ $$
 $$
 若 $w=e^{-W}/\int e^{-W}d\mu$，可取比值 $M_1/m=e^{\operatorname{osc}W}$。
 
-若 $V''\ge-K$，令 $\widetilde V=V+(K+\kappa)(x-1/2)^2/2$，则 $\widetilde V''\ge\kappa$，其概率有常数 $2/\kappa$。原概率相对它的扰动势 $W=V-\widetilde V$ 的振荡为 $(K+\kappa)/8$，因此比较常数为 $C(\kappa)=2e^{(K+\kappa)/8}/\kappa$。其对数导数 $1/8-1/\kappa$ 在 $\kappa=8$ 由负变正，故最小证书为 $e^{1+K/8}/4$，并非断言原势最优常数。
+若 $V''\ge-K$，令 $\widetilde V=V+(K+\kappa)(x-1/2)^2/2$，则 $\widetilde V''\ge\kappa$，其概率有常数 $2/\kappa$。原概率相对它的扰动势 $W=V-\widetilde V$ 的振荡为 $(K+\kappa)/8$，因此比较常数为 $C(\kappa)=2e^{(K+\kappa)/8}/\kappa$。其对数导数 $1/8-1/\kappa$ 在 $\kappa=8$ 由负变正，故最小估计为 $e^{1+K/8}/4$，并非断言原势最优常数。
 
 </div>
 
 <div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
 
-令 $G(y)=\int g(x,y)d\mu(x)$。用 Fubini 展开两项，
+令 $G(y)=\int g(x,y)d\mu(x)$。由 Fubini 定理展开两项，
 $$
 \int\operatorname{Ent}_\mu(g(\cdot,y))d\nu(y)+\operatorname{Ent}_\nu(G)
 =\int g\log g\,d(\mu\otimes\nu)-(\int g)\log(\int g),
@@ -6520,7 +6520,7 @@ $$
 \quad |\nabla_yu_\epsilon|^2\le\frac{G\int|\nabla_y f|^2d\mu}{G+\epsilon^2}
 \le\int|\nabla_y f|^2d\mu .
 $$
-故对 $\nu$ 应用 LSI 得 $\operatorname{Ent}_\nu(G+\epsilon^2)\le C_\nu\int|\nabla_yf|^2d(\mu\otimes\nu)$；让 $\epsilon\downarrow0$，有限有界区间内熵连续，得 $\operatorname{Ent}_\nu(G)$ 的同一估计。熵分解的第一项逐纤维应用 $\mu$ 的 LSI，最后两项相加得到区分坐标的乘积不等式。
+故对 $\nu$ 应用 LSI 得 $\operatorname{Ent}_\nu(G+\epsilon^2)\le C_\nu\int|\nabla_yf|^2d(\mu\otimes\nu)$；令 $\epsilon\downarrow0$，有限有界区间内熵连续，得 $\operatorname{Ent}_\nu(G)$ 的同一估计。熵分解的第一项逐截面应用 $\mu$ 的 LSI，最后两项相加得到区分坐标的乘积不等式。
 
 </div>
 
@@ -6531,7 +6531,7 @@ $$
 \operatorname{Ent}_{\mu}(f^2)\le\sum_iC_i\int|\partial_i f|^2d\mu
 \le C_{\max}\int|\nabla f|^2d\mu,\qquad C_{\max}=\max_iC_i .
 $$
-此常数若每因子一致有界便不依赖维数。设 $Y=F-\mu(F)$，$F$ 对 Euclidean 距离 Lipschitz 常数 $K$，则 $|\nabla F|\le K$ 几乎处处。令 $M(s)=\mu(e^{sY})$、$H=\log M$。对 $e^{sY/2}$ 用 LSI：
+此常数若每因子一致有界便不依赖维数。设 $Y=F-\mu(F)$，$F$ 对欧氏距离 Lipschitz 常数 $K$，则 $|\nabla F|\le K$ 几乎处处。令 $M(s)=\mu(e^{sY})$、$H=\log M$。对 $e^{sY/2}$ 用 LSI：
 $$
 sH'-H=\operatorname{Ent}_\mu(e^{sY})/M
 \le C_{\max}K^2s^2/4.
@@ -6542,7 +6542,7 @@ $$
 
 <div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
 
-参考独立乘积概率已具有 LSI 常数 $C_{\max}$。若 $\pi=e^{-W}\mu/\mu(e^{-W})$，归一化因子抵消密度上下界之比，故 $\pi$ 的 LSI 常数不超过 $C_{\max}e^{\operatorname{osc}W}$。对 $K$-Lipschitz 欧氏观测重复第4题的指数参数计算，得到
+参考独立乘积测度具有 LSI 常数 $C_{\max}$。若 $\pi=e^{-W}\mu/\mu(e^{-W})$，归一化因子抵消密度上下界之比，故 $\pi$ 的 LSI 常数不超过 $C_{\max}e^{\operatorname{osc}W}$。对 $K$-Lipschitz 欧氏观测重复第4题的指数参数计算，得到
 $$
 \pi(|F-\pi(F)|\ge b)\le
 2\exp\!\left(-\frac{b^2}{C_{\max}e^{\operatorname{osc}W}K^2}\right)
@@ -6563,7 +6563,7 @@ $$
 
 <div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
 
-在 $t\ge\delta>0$，每个候选函数 $G_y(x,t)=\varphi(y)+|x-y|^2/(2t)$ 的空间 Lipschitz 常数 $\le\operatorname{diam}(K)/\delta$，时间导数绝对值 $\le\operatorname{diam}(K)^2/(2\delta^2)$。因此全体候选的最小值 $Q_t\varphi$ 具有相同 Lipschitz 控制，Rademacher 定理给 $(x,t)$ 内部几乎处处可微。在任一可微点选极小点 $y_*$，$G_{y_*}-Q\varphi\ge0$ 且该点取零，故差的微分为零，得到
+在 $t\ge\delta>0$，每个候选函数 $G_y(x,t)=\varphi(y)+|x-y|^2/(2t)$ 的空间 Lipschitz 常数 $\le\operatorname{diam}(K)/\delta$，时间导数绝对值 $\le\operatorname{diam}(K)^2/(2\delta^2)$。因此全体候选的最小值 $Q_t\varphi$ 具有相同 Lipschitz 控制，Rademacher 定理给 $(x,t)$ 内部几乎处处可微。在任一可微点选极小点 $y_*$，$G_{y_*}-Q\varphi\ge0$ 且该点取零，故在该点两者微分相同，得到
 $$
 \nabla Q_t\varphi=(x-y_*)/t,\qquad \partial_t Q_t\varphi=-|x-y_*|^2/(2t^2).
 $$
@@ -6585,23 +6585,23 @@ $$
 
 <div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
 
-相对熵有限时，熵变分给 $\int\kappa Q_1\varphi\,d\nu-\log\int e^{\kappa Q_1\varphi}d\mu\le\operatorname{Ent}(\nu|\mu)$。前题的积分界意味着对全部连续 $\varphi$，
+相对熵有限时，熵变分给 $\int\kappa Q_1\varphi\,d\nu-\log\int e^{\kappa Q_1\varphi}d\mu\le\operatorname{Ent}(\nu|\mu)$。由上一题的指数积分界可得对全部连续 $\varphi$，
 $$
 \int Q_1\varphi\,d\nu-\int\varphi d\mu\le\kappa^{-1}\operatorname{Ent}(\nu|\mu).
 $$
-取源点 $y$、目标点 $x$ 的成本 $c(x,y)=|x-y|^2/2$。Kantorovich 对偶为 $\sup\{\int u\,d\nu+\int v\,d\mu:u(x)+v(y)\le c(x,y)\}$，固定 $v=-\varphi$ 后，最大连续可行 $u$ 为 $Q_1\varphi$。于是该对偶最优值即左边对 $\varphi$ 的上确界；由于成本前因子 $1/2$，其值为 $W_2^2/2$。遂 $W_2(\mu,\nu)^2\le(2/\kappa)\operatorname{Ent}(\nu|\mu)$。右侧熵无穷时不等式自动成立。若给定的 LSI 常数记为 $C$（即 $C\int|\nabla f|^2$），取 $\kappa=2/C$，运输熵常数就是 $C$。
+取源点 $y$、目标点 $x$ 的成本 $c(x,y)=|x-y|^2/2$。Kantorovich 对偶为 $\sup\{\int u\,d\nu+\int v\,d\mu:u(x)+v(y)\le c(x,y)\}$，固定 $v=-\varphi$ 后，最大连续可行 $u$ 为 $Q_1\varphi$。于是该对偶最优值即左边对 $\varphi$ 的上确界；由于成本前因子 $1/2$，其值为 $W_2^2/2$。从而 $W_2(\mu,\nu)^2\le(2/\kappa)\operatorname{Ent}(\nu|\mu)$。右侧熵无穷时不等式自动成立。若给定的 LSI 常数记为 $C$（即 $C\int|\nabla f|^2$），取 $\kappa=2/C$，运输熵常数就是 $C$。
 
 </div>
 
 <div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
 
-设各一维概率 $\mu_i\propto e^{-V_i}dx_i$、$V_i''\ge\kappa>0$。由第109章各有 LSI 常数 $2/\kappa$，张量化给积测度 $\mu$ 同一常数。第4题即得 $W_2(\mu,\nu)^2\le 2\operatorname{Ent}(\nu|\mu)/\kappa$，没有维数依赖。
+设各一维概率 $\mu_i\propto e^{-V_i}dx_i$、$V_i''\ge\kappa>0$。由第109章各有 LSI 常数 $2/\kappa$，张量化给乘积测度 $\mu$ 同一常数。第4题即得 $W_2(\mu,\nu)^2\le 2\operatorname{Ent}(\nu|\mu)/\kappa$，没有维数依赖。
 
 若 $\pi=e^{-W}\mu/\int e^{-W}d\mu$，并且 $\operatorname{osc}W<\infty$，有界扰动给 $\pi$ 的 LSI 常数 $C_\pi=(2/\kappa)e^{\operatorname{osc}W}$，因此
 $$
 W_2(\pi,\nu)^2\le C_\pi\operatorname{Ent}(\nu|\pi).
 $$
-两个度量的位置、参考概率以及熵的分母都必须是扰动后 $\pi$。只要统一曲率下界 $\kappa$ 有维数无关正下界、扰动振荡有维数无关上界，后者常数才保持维数无关；不满足这些条件时该证书不提供这样的保证。
+运输距离中的参考测度与相对熵中的参考测度均应取扰动后的 $\pi$。只要统一曲率下界 $\kappa$ 有维数无关正下界、扰动振荡有维数无关上界，后者常数才保持维数无关；不满足这些条件时该估计不能保证维数无关性。
 
 </div>
 
@@ -6609,20 +6609,20 @@ $$
 
 <div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
 
-对任一概率耦合 $\pi$，Cauchy–Schwarz 给 $\int d(x,y)d\pi\le(\int d(x,y)^2d\pi)^{1/2}$，于是取平方成本的下确界便有 $W_1\le W_2$（可取平方成本的近似最优或紧空间最优耦合）。故 $W_2^2\le2CH$ 推出 $W_1^2\le2CH$。对于连续 $h$，熵变分给 $H(\nu|\mu)\ge\nu h-\log\mu e^h$，故 $\nu h-H(\nu|\mu)\le\log\mu e^h$ 对所有 $\nu$。选 $Z=\mu e^h>0$，令 $d\nu_h=e^h d\mu/Z$，则 $H(\nu_h|\mu)=\int(h-\log Z)d\nu_h=\nu_h h-\log Z$，从而该上界在 $\nu_h$ 达到。这证明反向熵极值，不需要假设 $\mu$ 具有 Lebesgue 密度。
+对任一概率耦合 $\pi$，Cauchy–Schwarz 给 $\int d(x,y)d\pi\le(\int d(x,y)^2d\pi)^{1/2}$，对平方成本取下确界得到 $W_1\le W_2$（可取平方成本的近似最优或紧空间最优耦合）。故 $W_2^2\le2CH$ 推出 $W_1^2\le2CH$。对于连续 $h$，熵变分给 $H(\nu|\mu)\ge\nu h-\log\mu e^h$，故 $\nu h-H(\nu|\mu)\le\log\mu e^h$ 对所有 $\nu$。选 $Z=\mu e^h>0$，令 $d\nu_h=e^h d\mu/Z$，则 $H(\nu_h|\mu)=\int(h-\log Z)d\nu_h=\nu_h h-\log Z$，从而该上界在 $\nu_h$ 达到。这证明熵的对偶变分公式，不需要假设 $\mu$ 具有 Lebesgue 密度。
 
 </div>
 
 <div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
 
-设 $T_1(C)$ 成立，对 1-Lipschitz 的 $g$ 与 $\lambda\ge0$，反向熵极值及 Lipschitz 对偶给
+设 $T_1(C)$ 成立，对 1-Lipschitz 的 $g$ 与 $\lambda\ge0$，熵的对偶变分公式及 Lipschitz 对偶给
 $$
 \log\mu e^{\lambda(g-\mu g)}
 =\sup_\nu(\lambda(\nu g-\mu g)-H)
 \le\sup_\nu(\lambda W_1-W_1^2/(2C))
 \le C\lambda^2/2.
 $$
-负 $\lambda$ 用 $-g$ 处理。反之假设这一 Laplace 界，对每个 $\lambda>0$，熵变分给 $\lambda(\nu g-\mu g)\le H+C\lambda^2/2$；取 1-Lipschitz 函数的上确界得到 $\lambda W_1\le H+C\lambda^2/2$。若 $W_1>0$、$H<\infty$，选 $\lambda=W_1/C$ 得 $W_1^2\le2CH$。其余情形自动满足。若实际 Lipschitz 常数为 $L>0$，则标准化后 $\log\mu e^{\lambda(g-\mu g)}\le CL^2\lambda^2/2$。由 Markov 对 $\lambda>0$ 有 $\mu\{g-\mu g\ge r\}\le e^{-\lambda r+CL^2\lambda^2/2}$，取 $\lambda=r/(CL^2)$（$r=0$ 时使用平凡界），得 $e^{-r^2/(2CL^2)}$，对 $-g$ 同理，两边相加给双尾界。
+负 $\lambda$ 用 $-g$ 处理。反之假设这一 Laplace 界，对每个 $\lambda>0$，熵变分给 $\lambda(\nu g-\mu g)\le H+C\lambda^2/2$；取 1-Lipschitz 函数的上确界得到 $\lambda W_1\le H+C\lambda^2/2$。若 $W_1>0$、$H<\infty$，选 $\lambda=W_1/C$ 得 $W_1^2\le2CH$。其余情形自动满足。若实际 Lipschitz 常数为 $L>0$，则标准化后 $\log\mu e^{\lambda(g-\mu g)}\le CL^2\lambda^2/2$。由 Markov 对 $\lambda>0$ 有 $\mu\{g-\mu g\ge r\}\le e^{-\lambda r+CL^2\lambda^2/2}$，取 $\lambda=r/(CL^2)$（$r=0$ 时使用平凡界），得 $e^{-r^2/(2CL^2)}$，对 $-g$ 同理，将两侧尾概率上界相加得到双侧尾界。
 
 </div>
 
@@ -6632,13 +6632,13 @@ $$
 $$
 W_2(\nu,\mu)^2/2=\sup_\varphi(\nu Q\varphi-\mu\varphi).
 $$
-若满足 $T_2(C)$，则对任意 $\nu$、$\varphi$，$\nu Q\varphi/C-H\le\mu\varphi/C$；用反向熵极值取 $\nu$ 上确界，得 $\log\mu e^{Q\varphi/C}\le\mu\varphi/C$。反过来若该指数界成立，熵变分给 $\nu Q\varphi/C-\log\mu e^{Q\varphi/C}\le H$，结合上界得 $\nu Q\varphi-\mu\varphi\le CH$。对连续势取上确界即 $W_2^2/2\le CH$。在这些证明中目标测度是 $\nu$，源测度和指数积分参考均为 $\mu$，势 $-\varphi$ 在源坐标。
+若满足 $T_2(C)$，则对任意 $\nu$、$\varphi$，$\nu Q\varphi/C-H\le\mu\varphi/C$；用熵的对偶变分公式取 $\nu$ 上确界，得 $\log\mu e^{Q\varphi/C}\le\mu\varphi/C$。反过来若该指数界成立，熵变分给 $\nu Q\varphi/C-\log\mu e^{Q\varphi/C}\le H$，结合上界得 $\nu Q\varphi-\mu\varphi\le CH$。对连续势取上确界即 $W_2^2/2\le CH$。在这些证明中目标测度是 $\nu$，源测度和指数积分参考均为 $\mu$，势 $-\varphi$ 在源坐标。
 
 </div>
 
 <div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
 
-对于两坐标的平方和成本，$Q_1Q_2=Q_2Q_1=Q$，因为逐坐标最小化与同时对两变量求最小值相同。假设两个因子同满足 $T_2(C)$。固定 $x_2$，先用第一因子的指数界给 $\int e^{Q_1Q_2\varphi(\cdot,x_2)/C}d\mu_1\le e^{\int Q_2\varphi(y_1,x_2)d\mu_1(y_1)/C}$，再对 $x_2$ 积分。令 $\bar\varphi(y_2)=\int\varphi(y_1,y_2)d\mu_1(y_1)$，对任意固定 $z_2$ 有 $Q_2\varphi(y_1,x_2)\le\varphi(y_1,z_2)+d_2(x_2,z_2)^2/2$；积掉 $y_1$ 后对 $z_2$ 取最小，得 $\int Q_2\varphi(y_1,x_2)d\mu_1(y_1)\le Q_2\bar\varphi(x_2)$。于是
+对于两坐标的平方和成本，$Q_1Q_2=Q_2Q_1=Q$，因为逐坐标极小化与同时对两变量求最小值相同。假设两个因子同满足 $T_2(C)$。固定 $x_2$，先用第一因子的指数界给 $\int e^{Q_1Q_2\varphi(\cdot,x_2)/C}d\mu_1\le e^{\int Q_2\varphi(y_1,x_2)d\mu_1(y_1)/C}$，再对 $x_2$ 积分。令 $\bar\varphi(y_2)=\int\varphi(y_1,y_2)d\mu_1(y_1)$，对任意固定 $z_2$ 有 $Q_2\varphi(y_1,x_2)\le\varphi(y_1,z_2)+d_2(x_2,z_2)^2/2$；积分消去 $y_1$ 后对 $z_2$ 取最小，得 $\int Q_2\varphi(y_1,x_2)d\mu_1(y_1)\le Q_2\bar\varphi(x_2)$。于是
 $$
 \int e^{Q\varphi/C}d(\mu_1\otimes\mu_2)
 \le\int e^{Q_2\bar\varphi/C}d\mu_2
@@ -6651,7 +6651,7 @@ $$
 
 <div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
 
-$\nu=(1-p,p)$ 与 $\mu=(1/2,1/2)$ 任一耦合的两个异点权重之差为 $p-1/2$（符号依坐标顺序），其和至少 $|p-1/2|$。在同点先耦合 $\min(p,1/2)$ 和 $\min(1-p,1/2)$，剩余异点质量正好等于差的绝对值。因此因异点距离恒一，$W_1=|p-1/2|$，$W_2^2=|p-1/2|$。相对熵 $H(p)=p\log(2p)+(1-p)\log(2(1-p))$ 在 $1/2$ 处值和一阶导数均为零，二阶导 $H''(p)=1/[p(1-p)]\ge4$，故 $H(p)\ge2(p-1/2)^2$（端点由连续性延拓）。于是 $W_1^2\le H(p)/2$，即 $T_1(1/4)$；Taylor 展开给 $H(p)=2(p-1/2)^2+o((p-1/2)^2)$，使任何更小的 $C$ 违背邻近 $1/2$ 的运输式。因此该常数锐。同一展开下 $W_2^2/H(p)\sim1/(2|p-1/2|)\to\infty$，故没有任何有限 $T_2$ 常数。
+$\nu=(1-p,p)$ 与 $\mu=(1/2,1/2)$ 任一耦合的两个异点权重之差为 $p-1/2$（符号取决于坐标次序），其和至少 $|p-1/2|$。在同点先耦合 $\min(p,1/2)$ 和 $\min(1-p,1/2)$，剩余异点质量正好等于差的绝对值。因此因异点距离恒一，$W_1=|p-1/2|$，$W_2^2=|p-1/2|$。相对熵 $H(p)=p\log(2p)+(1-p)\log(2(1-p))$ 在 $1/2$ 处值和一阶导数均为零，二阶导 $H''(p)=1/[p(1-p)]\ge4$，故 $H(p)\ge2(p-1/2)^2$（端点由连续性延拓）。于是 $W_1^2\le H(p)/2$，即 $T_1(1/4)$；Taylor 展开给 $H(p)=2(p-1/2)^2+o((p-1/2)^2)$，使任何更小的 $C$ 违背邻近 $1/2$ 的运输式。因此该常数锐。同一展开下 $W_2^2/H(p)\sim1/(2|p-1/2|)\to\infty$，故没有任何有限 $T_2$ 常数。
 
 </div>
 
@@ -6670,11 +6670,11 @@ $$
 
 <div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
 
-对积空间 $K^n$ 与 $d_n^2=\sum_i d_i^2$，第113章张量化给 $\mu^{\otimes n}$ 与单因子相同的 $T_2(C)$，故题1原样应用，得所有半数集合 $A$ 在所有维数上相同的尾界 $e^{-(r-\sqrt{2C\log2})_+^2/(2C)}$。对经验测度 $L_n(X),L_n(Y)$，取耦合 $\frac1n\sum_{i=1}^n\delta_{(x_i,y_i)}$，其两个边缘分别为两经验测度，平方成本为 $n^{-1}\sum_i d(x_i,y_i)^2=d_n(X,Y)^2/n$。最优成本不超过这个值，故
+对乘积空间 $K^n$ 与 $d_n^2=\sum_i d_i^2$，第113章张量化给 $\mu^{\otimes n}$ 与单因子相同的 $T_2(C)$，故题1原样应用，得所有半数质量集合 $A$ 在所有维数上相同的尾界 $e^{-(r-\sqrt{2C\log2})_+^2/(2C)}$。对经验测度 $L_n(X),L_n(Y)$，取耦合 $\frac1n\sum_{i=1}^n\delta_{(x_i,y_i)}$，其两个边缘分别为两经验测度，平方成本为 $n^{-1}\sum_i d(x_i,y_i)^2=d_n(X,Y)^2/n$。最优成本不超过这个值，故
 $$
 W_2(L_n(X),L_n(Y))\le d_n(X,Y)/\sqrt n .
 $$
-由 Wasserstein 三角不等式，到任一固定概率 $\nu$ 的距离差绝对值不超过两经验概率的距离，因此 $X\mapsto W_2(L_n(X),\nu)$ 连续且 Lipschitz 常数 $\le1/\sqrt n$，相关典型集合均 Borel。
+由 Wasserstein 三角不等式，到任一固定概率 $\nu$ 的距离差绝对值不超过两经验测度的距离，因此 $X\mapsto W_2(L_n(X),\nu)$ 连续且 Lipschitz 常数 $\le1/\sqrt n$，相关典型集合均 Borel。
 
 </div>
 
@@ -6694,12 +6694,12 @@ $$
 
 <div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
 
-只考虑 $H<\infty$、$W=W_2(\nu,\mu)>0$，其余情形结论自动。给 $0<\epsilon<W/2$、$\delta>0$，取题3的集合 $A_n,B_n$。对于 $X\in B_n,Y\in A_n$，由题2的坐标耦合及三角不等式，
+只考虑 $H<\infty$、$W=W_2(\nu,\mu)>0$，其余情形结论自动。任取 $0<\epsilon<W/2$、$\delta>0$，取题3的集合 $A_n,B_n$。对于 $X\in B_n,Y\in A_n$，由题2的坐标耦合及三角不等式，
 $$
 W\le W_2(\nu,L_n(X))+W_2(L_n(X),L_n(Y))+W_2(L_n(Y),\mu)
 \le2\epsilon+d_n(X,Y)/\sqrt n .
 $$
-故 $d_n(X,A_n)\ge\sqrt n(W-2\epsilon)$。由于大 $n$ 时 $\mu^n(A_n)\ge1/2$，由统一浓缩假设
+故 $d_n(X,A_n)\ge\sqrt n(W-2\epsilon)$。当 $n$ 充分大时 $\mu^n(A_n)\ge1/2$，由统一集中假设得
 $$
 e^{-n(H+\delta)}\nu^n(B_n)
 \le\mu^n(B_n)
@@ -6710,17 +6710,17 @@ $$
 \frac{(\sqrt n(W-2\epsilon)-a)_+^2}{2Cn}
 \le H+\delta+\frac{\log b-\log\nu^n(B_n)}n .
 $$
-左边因 $a$ 固定、$W-2\epsilon>0$，极限是 $(W-2\epsilon)^2/(2C)$，右边附加项趋零（$b$ 固定且 $\nu^n(B_n)\to1$）。于是 $(W-2\epsilon)^2\le2C(H+\delta)$。令两个任意小参数趋零得 $W^2\le2CH$。这证明反向且保持高斯二次指数所对应的常数，即使原集中含固定平移和前置因子。
+左边因 $a$ 固定、$W-2\epsilon>0$，极限是 $(W-2\epsilon)^2/(2C)$，右边附加项趋零（$b$ 固定且 $\nu^n(B_n)\to1$）。于是 $(W-2\epsilon)^2\le2C(H+\delta)$。令两个任意小参数趋零得 $W^2\le2CH$。这证明反向且保持高斯二次指数所对应的常数，即使原集中含固定平移和乘法系数。
 
 </div>
 
 <div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
 
-在两点积空间中 $d_n(X,Y)^2$ 就是两个字符串不相同坐标数。令偶数 $n$，$A_n=\{S_n\le n/2\}$（$S_n=\sum_i x_i$），由二项对称性 $\mu^n(A_n)\ge1/2$。若 $S_n(X)\le n/2$，距集合为零；若 $S_n(X)>n/2$，每翻转一个坐标至多使 $S_n$ 降一，故至少需 $S_n(X)-n/2$ 次翻转，且将该数目的坐标一改成零即可达到 $A_n$，所以
+在两点乘积空间中 $d_n(X,Y)^2$ 就是两个向量不同坐标的数目。取偶数 $n$，$A_n=\{S_n\le n/2\}$（$S_n=\sum_i x_i$），由二项对称性 $\mu^n(A_n)\ge1/2$。若 $S_n(X)\le n/2$，距集合为零；若 $S_n(X)>n/2$，每翻转一个坐标至多使 $S_n$ 降一，故至少需 $S_n(X)-n/2$ 次翻转，且将该数目的坐标一改成零即可达到 $A_n$，所以
 $$
 d_n(X,A_n)^2=(S_n(X)-n/2)_+ .
 $$
-二项中心极限定理知 $(S_n-n/2)/(\sqrt n/2)\Rightarrow G\sim N(0,1)$。阈值一是极限分布连续点，因此 $\mu^n\{S_n-n/2\ge\sqrt n/2\}\to\mathbb P(G\ge1)>0$。在该事件上 $d_n(X,A_n)\ge n^{1/4}/\sqrt2$，于是此距离阈值的尾概率有正下极限。如果所有积维数适用任何固定 $C>0,a\ge0,b\ge1$ 的 Gaussian 型尾界，则该概率至多 $b\exp(-(n^{1/4}/\sqrt2-a)_+^2/(2C))\to0$，矛盾。故两点概率虽满足一次运输熵，但关于平方和距离不具有维数无关高斯集中。
+二项中心极限定理知 $(S_n-n/2)/(\sqrt n/2)\Rightarrow G\sim N(0,1)$。阈值一是极限分布连续点，因此 $\mu^n\{S_n-n/2\ge\sqrt n/2\}\to\mathbb P(G\ge1)>0$。在该事件上 $d_n(X,A_n)\ge n^{1/4}/\sqrt2$，于是此距离阈值的尾概率有正下极限。如果所有积维数适用任何固定 $C>0,a\ge0,b\ge1$ 的高斯型尾界，则该概率至多 $b\exp(-(n^{1/4}/\sqrt2-a)_+^2/(2C))\to0$，矛盾。故两点概率虽满足一次运输熵，但关于平方和距离不具有维数无关高斯集中。
 
 </div>
 
