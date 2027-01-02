@@ -896,32 +896,32 @@
     {
       "id": "operator-convexity-inverse-and-square",
       "file": "175_operator_convexity_inverse_and_square.md",
-      "title": "第一百七十五章　逆矩阵与平方的算子凸性"
+      "title": "第一百七十五章　平方函数与逆函数的算子凸性"
     },
     {
       "id": "operator-concavity-logarithms-and-fractional-powers",
       "file": "176_operator_concavity_logarithms_and_fractional_powers.md",
-      "title": "第一百七十六章　分数幂与对数的算子凹性"
+      "title": "第一百七十六章　分数幂与矩阵对数的算子凹性和保序性"
     },
     {
       "id": "matrix-perspectives-and-joint-convexity",
       "file": "177_matrix_perspectives_and_joint_convexity.md",
-      "title": "第一百七十七章　矩阵透视与联合凸性"
+      "title": "第一百七十七章　矩阵透视的联合凸凹性与合同等变性"
     },
     {
       "id": "geometric-mean-joint-concavity-and-compressions",
       "file": "178_geometric_mean_joint_concavity_and_compressions.md",
-      "title": "第一百七十八章　加权几何平均的联合凹性与压缩变换"
+      "title": "第一百七十八章　矩阵几何平均的联合凹性与压缩不等式"
     },
     {
       "id": "matrix-polynomial-companion-pencils",
       "file": "179_matrix_polynomial_companion_pencils.md",
-      "title": "第一百七十九章　矩阵多项式与伴随矩阵束"
+      "title": "第一百七十九章　矩阵多项式的伴随矩阵束与线性化"
     },
     {
       "id": "matrix-polynomial-root-chains-and-infinity",
       "file": "180_matrix_polynomial_root_chains_and_infinity.md",
-      "title": "第一百八十章　矩阵多项式的根链与无穷远特征值"
+      "title": "第一百八十章　矩阵多项式的局部根链与无穷远强线性化"
     },
     {
       "id": "lie-trotter-product-formula",
