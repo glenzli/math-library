@@ -176,32 +176,32 @@
     {
       "id": "numerical-range-ellipses-and-toeplitz-hausdorff",
       "file": "31_numerical_range_ellipses_and_toeplitz_hausdorff.md",
-      "title": "第三十一章　特征值之间还有什么：从二阶椭圆到数值域"
+      "title": "第三十一章　矩阵数值域与 Toeplitz–Hausdorff 定理"
     },
     {
       "id": "nonnormal-transient-growth-and-resolvent-pseudospectra",
       "file": "32_nonnormal_transient_growth_and_resolvent_pseudospectra.md",
-      "title": "第三十二章　谱都在左边，为什么一开始还会放大"
+      "title": "第三十二章　非正规矩阵的瞬态增长与伪谱"
     },
     {
       "id": "positive-matrices-perron-eigenvectors-and-collatz-wielandt",
       "file": "33_positive_matrices_perron_eigenvectors_and_collatz_wielandt.md",
-      "title": "第三十三章　正元素矩阵为何只有一个占优势的正特征方向"
+      "title": "第三十三章　正矩阵的 Perron 定理与 Collatz–Wielandt 公式"
     },
     {
       "id": "irreducible-nonnegative-matrices-periods-and-cyclic-limits",
       "file": "34_irreducible_nonnegative_matrices_periods_and_cyclic_limits.md",
-      "title": "第三十四章　非负不可约矩阵的周期怎样决定外围谱与矩阵幂极限"
+      "title": "第三十四章　不可约非负矩阵的周期、外围谱与幂极限"
     },
     {
       "id": "courant-fischer-weyl-and-hermitian-interlacing",
       "file": "35_courant_fischer_weyl_and_hermitian_interlacing.md",
-      "title": "第三十五章　不必逐一求特征向量，也能控制特征值的变化"
+      "title": "第三十五章　特征值变分原理、交错与扰动不等式"
     },
     {
       "id": "inverse-compression-spectra-and-nested-subspaces",
       "file": "36_inverse_compression_spectra_and_nested_subspaces.md",
-      "title": "第三十六章　交错条件究竟只是必要约束，还是足以反向构造一个子空间"
+      "title": "第三十六章　逆压缩谱与 Fan–Pall 定理"
     },
     {
       "id": "block-elimination-and-generalized-schur-complements",
