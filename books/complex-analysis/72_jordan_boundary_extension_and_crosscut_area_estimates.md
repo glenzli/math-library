@@ -15,7 +15,7 @@ $C_r$ 为一段圆弧，两端分别趋至源圆周上的不同点。删去该�
 $$
  L(r)=\int_{C_r}|f'(z)|\,|dz|,
 $$
-允许取无穷。则对任意 $r_0<1$，
+允许取无穷。则对任意 $0<r_0<1$，
 $$
  \int_0^{r_0} L(r)^2\,\frac{dr}{r}
  \le 2\pi\,|\Omega|.
@@ -78,7 +78,7 @@ $$
 
 <div data-mb-exercise="ch72-ex01">
 
-**72.1** 对固定半径 $0<r_0<1$，证明区间 $(r_0e^{-N},r_0)$ 中存在半径 $r$ 满足 $L(r)^2\le 2\pi|\Omega|/N+\varepsilon$，其中 $\varepsilon>0$。
+**72.1** 对固定半径 $0<r_0<1$ 和实数 $N>0$，证明区间 $(r_0e^{-N},r_0)$ 中存在半径 $r$ 满足 $L(r)^2\le 2\pi|\Omega|/N+\varepsilon$，其中 $\varepsilon>0$。
 
 </div>
 
