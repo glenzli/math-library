@@ -141,27 +141,27 @@
     {
       "id": "pick-interpolation-and-schur-reduction",
       "file": "26_pick_interpolation_and_schur_reduction.md",
-      "title": "第二十六章　圆盘里指定几处数值，怎样判断它们能由同一个有界函数实现"
+      "title": "第二十六章　Pick 插值与逐点 Schur 约简"
     },
     {
       "id": "minimum-norm-interpolation-and-blaschke-degree",
       "file": "27_minimum_norm_interpolation_and_blaschke_degree.md",
-      "title": "第二十七章　插值的范数压到最低时，为什么剩下唯一一个有限乘积"
+      "title": "第二十七章　极小范数插值与 Blaschke 次数"
     },
     {
       "id": "finite-clark-measures-and-boundary-fibers",
       "file": "28_finite_clark_measures_and_boundary_fibers.md",
-      "title": "第二十八章　圆周纤维与有限 Clark 测度"
+      "title": "第二十八章　有限 Clark 测度与圆周纤维"
     },
     {
       "id": "clark-bases-quadrature-and-unitary-perturbations",
       "file": "29_clark_bases_quadrature_and_unitary_perturbations.md",
-      "title": "第二十九章　Clark 基、边界求积与压缩移位的酉补全"
+      "title": "第二十九章　Clark 基、边界求积与秩一酉补全"
     },
     {
       "id": "hardy-carleson-embedding-and-kernel-testing",
       "file": "30_hardy_carleson_embedding_and_kernel_testing.md",
-      "title": "第三十章　圆内的测量能否受边界控制，为什么只需检查一层层小窗"
+      "title": "第三十章　圆盘 Hardy 空间的 Carleson 嵌入与核检验"
     },
     {
       "id": "vanishing-carleson-measures-and-essential-norm",
