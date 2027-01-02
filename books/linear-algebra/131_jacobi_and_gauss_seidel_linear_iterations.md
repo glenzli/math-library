@@ -82,7 +82,7 @@ $$
 |\lambda||a_{ii}||v_i|
 \le |\lambda|\sum_{j<i}|a_{ij}||v_j|+\sum_{j>i}|a_{ij}||v_j|.
 $$
-除以 $|\lambda||v_i|$，利用 $|\lambda|\ge1$ 与 $|v_j|\le|v_i|$，可推出 $|a_{ii}|\le\sum_{j\ne i}|a_{ij}|$，矛盾。因此所有特征值的模严格小于一，由定理 131.1 得收敛。$\square$
+除以 $|\lambda||v_i|$，利用 $|\lambda|\ge1$ 与 $|v_j|\le|v_i|$，可推出 $|a_{ii}|\le\sum_{j\ne i}|a_{ij}|$，矛盾。因此所有特征值的模严格小于一，由定理 131.1 得收敛。$\square$ 严格行对角占优还给出显式误差界。令 $\ell_i=\sum_{j<i}|a_{ij}|$、$u_i=\sum_{j>i}|a_{ij}|$，则 $|a_{ii}|-\ell_i>u_i\ge0$。由 $(D+L)e_{k+1}=-Ue_k$，取 $i$ 使 $|(e_{k+1})_i|=\|e_{k+1}\|_\infty$，有 $(|a_{ii}|-\ell_i)\|e_{k+1}\|_\infty\le u_i\|e_k\|_\infty$。故 $\|e_k\|_\infty\le q_G^k\|e_0\|_\infty$（$k\ge1$），其中 $q_G=\max_i u_i/(|a_{ii}|-\ell_i)<1$。
 
 ## 131.4 正定矩阵中的能量下降
 
