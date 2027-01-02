@@ -316,32 +316,32 @@
     {
       "id": "annulus-steklov-spectrum-and-perimeter-counterexample",
       "file": "61_annulus_steklov_spectrum_and_perimeter_counterexample.md",
-      "title": "第六十一章　在圆盘上挖一个孔，为什么周长谱界会失效"
+      "title": "第六十一章　圆环的 Steklov 谱与 Weinstock 不等式的反例"
     },
     {
       "id": "hersch-bound-and-spherical-conformal-balancing",
       "file": "62_hersch_bound_and_spherical_conformal_balancing.md",
-      "title": "第六十二章　把球面捏变形后，第一种温差会消散得更快吗"
+      "title": "第六十二章　球面测度的保角平衡与 Hersch 不等式"
     },
     {
       "id": "yang-yau-degree-bound-and-meromorphic-maps",
       "file": "63_yang_yau_degree_bound_and_meromorphic_maps.md",
-      "title": "第六十三章　一张曲面盖住圆球几次，谱界就多出几份球面积"
+      "title": "第六十三章　分歧覆盖、映射次数与 Yang–Yau 型谱界"
     },
     {
       "id": "takahashi-minimal-immersions-and-eigenfunction-maps",
       "file": "64_takahashi_minimal_immersions_and_eigenfunction_maps.md",
-      "title": "第六十四章　什么时候几条特征函数拼在一起，真的画出一张极小子流形"
+      "title": "第六十四章　Takahashi 判据、极小浸入与特征映射"
     },
     {
       "id": "conformal-first-eigenvalue-extrema-and-eigenmaps",
       "file": "65_conformal_first_eigenvalue_extrema_and_eigenmaps.md",
-      "title": "第六十五章　第一种温差要达到极大值，为什么往往需要几种模式"
+      "title": "第六十五章　第一 Laplace 特征值的保角极值条件与特征映射"
     },
     {
       "id": "free-boundary-minimal-immersions-and-steklov-coordinates",
       "file": "66_free_boundary_minimal_immersions_and_steklov_coordinates.md",
-      "title": "第六十六章　极小曲面碰到球壁时，坐标为什么变成通量模式"
+      "title": "第六十六章　自由边界极小浸入与 Steklov 坐标特征函数"
     },
     {
       "id": "critical-catenoid-and-explicit-steklov-spectrum",

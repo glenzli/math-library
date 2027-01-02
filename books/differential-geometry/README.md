@@ -79,15 +79,15 @@
 59. [定体积 Steklov 谱的球形最优性与一阶变分](59_ball_steklov_optimality_and_quadrupole_response.md)
 
 60. [保角边界质量与 Weinstock 不等式](60_conformal_boundary_mass_and_weinstock_inequality.md)
-61. [在圆盘上挖一个孔，为什么周长谱界会失效](61_annulus_steklov_spectrum_and_perimeter_counterexample.md)
+61. [圆环的 Steklov 谱与 Weinstock 不等式的反例](61_annulus_steklov_spectrum_and_perimeter_counterexample.md)
 
-62. [把球面捏变形后，第一种温差会消散得更快吗](62_hersch_bound_and_spherical_conformal_balancing.md)
-63. [一张曲面盖住圆球几次，谱界就多出几份球面积](63_yang_yau_degree_bound_and_meromorphic_maps.md)
+62. [球面测度的保角平衡与 Hersch 不等式](62_hersch_bound_and_spherical_conformal_balancing.md)
+63. [分歧覆盖、映射次数与 Yang–Yau 型谱界](63_yang_yau_degree_bound_and_meromorphic_maps.md)
 
-64. [什么时候几条特征函数拼在一起，真的画出一张极小子流形](64_takahashi_minimal_immersions_and_eigenfunction_maps.md)
-65. [第一种温差要达到极大值，为什么往往需要几种模式](65_conformal_first_eigenvalue_extrema_and_eigenmaps.md)
+64. [Takahashi 判据、极小浸入与特征映射](64_takahashi_minimal_immersions_and_eigenfunction_maps.md)
+65. [第一 Laplace 特征值的保角极值条件与特征映射](65_conformal_first_eigenvalue_extrema_and_eigenmaps.md)
 
-66. [极小曲面碰到球壁时，坐标为什么变成通量模式](66_free_boundary_minimal_immersions_and_steklov_coordinates.md)
+66. [自由边界极小浸入与 Steklov 坐标特征函数](66_free_boundary_minimal_immersions_and_steklov_coordinates.md)
 67. [球内的临界悬链面，怎样让三个坐标都同为首个模式](67_critical_catenoid_and_explicit_steklov_spectrum.md)
 
 68. [已经垂直碰到球壁，为什么曲面仍可能不稳定](68_free_boundary_second_variation_and_equatorial_disk_index.md)
