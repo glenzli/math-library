@@ -166,32 +166,32 @@
     {
       "id": "vanishing-carleson-measures-and-essential-norm",
       "file": "31_vanishing_carleson_measures_and_essential_norm.md",
-      "title": "第三十一章　测量虽然有界，为什么还可能存在甩不掉的边界峰"
+      "title": "第三十一章　消失 Carleson 条件、紧性与本质范数"
     },
     {
       "id": "bergman-projection-weighted-schur-and-lp-duality",
       "file": "32_bergman_projection_weighted_schur_and_lp_duality.md",
-      "title": "第三十二章　投到全纯函数，为什么平方以外也能控制范数"
+      "title": "第三十二章　Bergman 投影的加权 Schur 界与对偶"
     },
     {
       "id": "bergman-endpoint-bloch-and-abel-duality",
       "file": "33_bergman_endpoint_bloch_and_abel_duality.md",
-      "title": "第三十三章　投影不能保住端点范数，还能保住怎样的导数"
+      "title": "第三十三章　Bloch 端点与 Abel 对偶配对"
     },
     {
       "id": "analytic-dirichlet-energy-and-douglas-boundary-formula",
       "file": "34_analytic_dirichlet_energy_and_douglas_boundary_formula.md",
-      "title": "第三十四章　圆盘里积累的导数能量，为什么等于圆周上两两相减"
+      "title": "第三十四章　解析 Dirichlet 空间与 Douglas 边界能量公式"
     },
     {
       "id": "dirichlet-composition-and-bergman-counting-measures",
       "file": "35_dirichlet_composition_and_bergman_counting_measures.md",
-      "title": "第三十五章　把一个解析函数塞进另一个，面积会被读过多少次"
+      "title": "第三十五章　Dirichlet 复合算子与 Bergman 面积嵌入"
     },
     {
       "id": "univalent-area-and-koebe-quarter",
       "file": "36_univalent_area_and_koebe_quarter.md",
-      "title": "第三十六章　单叶函数怎样从面积得到四分之一圆盘"
+      "title": "第三十六章　单叶函数的面积定理与 Koebe 四分之一"
     },
     {
       "id": "koebe-distortion-growth-and-normality",

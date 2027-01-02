@@ -39,8 +39,8 @@
 31. [消失 Carleson 条件、紧性与本质范数](31_vanishing_carleson_measures_and_essential_norm.md)
 32. [Bergman 投影的加权 Schur 界与对偶](32_bergman_projection_weighted_schur_and_lp_duality.md)
 33. [Bloch 端点与 Abel 对偶配对](33_bergman_endpoint_bloch_and_abel_duality.md)
-34. [圆盘里积累的导数能量，为什么等于圆周上两两相减](34_analytic_dirichlet_energy_and_douglas_boundary_formula.md)
-35. [把一个解析函数塞进另一个，面积会被读过多少次](35_dirichlet_composition_and_bergman_counting_measures.md)
+34. [解析 Dirichlet 空间与 Douglas 边界能量公式](34_analytic_dirichlet_energy_and_douglas_boundary_formula.md)
+35. [Dirichlet 复合算子与 Bergman 面积嵌入](35_dirichlet_composition_and_bergman_counting_measures.md)
 
 36. [单叶函数的面积定理与 Koebe 四分之一](36_univalent_area_and_koebe_quarter.md)
 37. [Koebe 畸变、增长和正规性](37_koebe_distortion_growth_and_normality.md)
