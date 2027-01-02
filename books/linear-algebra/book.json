@@ -656,32 +656,32 @@
     {
       "id": "krylov-spaces-and-arnoldi-process",
       "file": "127_krylov_spaces_and_arnoldi_process.md",
-      "title": "第一百二十七章　Krylov 子空间与 Arnoldi 过程"
+      "title": "第一百二十七章　Krylov 子空间及 Arnoldi 正交化"
     },
     {
       "id": "hermitian-lanczos-and-moment-matching",
       "file": "128_hermitian_lanczos_and_moment_matching.md",
-      "title": "第一百二十八章　Hermitian Lanczos 与矩匹配"
+      "title": "第一百二十八章　Hermitian 矩阵的 Lanczos 三项递推与矩匹配"
     },
     {
       "id": "gmres-and-krylov-residual-minimization",
       "file": "129_gmres_and_krylov_residual_minimization.md",
-      "title": "第一百二十九章　GMRES 与 Krylov 最小残差"
+      "title": "第一百二十九章　Krylov 子空间的广义最小残差法（GMRES）"
     },
     {
       "id": "conjugate-gradient-and-energy-minimization",
       "file": "130_conjugate_gradient_and_energy_minimization.md",
-      "title": "第一百三十章　共轭梯度与能量最小化"
+      "title": "第一百三十章　共轭梯度法与能量误差最小化"
     },
     {
       "id": "jacobi-and-gauss-seidel-linear-iterations",
       "file": "131_jacobi_and_gauss_seidel_linear_iterations.md",
-      "title": "第一百三十一章　Jacobi 与 Gauss–Seidel 线性方程迭代"
+      "title": "第一百三十一章　线性方程组的 Jacobi 与 Gauss–Seidel 定常迭代"
     },
     {
       "id": "relaxation-and-weighted-jacobi",
       "file": "132_relaxation_and_weighted_jacobi.md",
-      "title": "第一百三十二章　加权 Jacobi 与逐坐标松弛"
+      "title": "第一百三十二章　加权 Jacobi 与逐次松弛（SOR）迭代"
     },
     {
       "id": "positive-definite-preconditioning-and-spectral-equivalence",
