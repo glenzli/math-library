@@ -136,12 +136,12 @@
     {
       "id": "strong-resolvent-and-heat-semigroup-convergence",
       "file": "25_strong_resolvent_and_heat_semigroup_convergence.md",
-      "title": "第二十五章　静态问题的解趋近以后，热演化也会趋近吗"
+      "title": "第二十五章　强预解收敛与热半群"
     },
     {
       "id": "increasing-closed-forms-and-hard-wall-limits",
       "file": "26_increasing_closed_forms_and_hard_wall_limits.md",
-      "title": "第二十六章　把一块区域的能量罚得越来越重，它会不会变成墙"
+      "title": "第二十六章　递增闭二次型与 Dirichlet 硬壁极限"
     },
     {
       "id": "compact-convex-barycenters-and-extreme-probability-measures",
@@ -156,12 +156,12 @@
     {
       "id": "mazur-convexification-and-weak-lower-semicontinuity",
       "file": "29_mazur_convexification_and_weak_lower_semicontinuity.md",
-      "title": "第二十九章　弱收敛留下的尾项，怎样拼成强收敛"
+      "title": "第二十九章　Mazur 引理、弱下半连续性与凸极小值"
     },
     {
       "id": "uniform-convexity-and-metric-projections",
       "file": "30_uniform_convexity_and_metric_projections.md",
-      "title": "第三十章　一致凸性怎样把最近点逼出来"
+      "title": "第三十章　一致凸性与度量投影"
     },
     {
       "id": "order-units-states-and-kadison-representation",
