@@ -78,14 +78,14 @@
 59. [全纯函数演算与谱映射定理](59_holomorphic_functional_calculus_and_spectral_mapping.md)
 60. [Gelfand 理论与 Wiener 逆闭性定理](60_gelfand_characters_and_wiener_inverse_closedness.md)
 
-61. [一般正规算子的复谱，也可以进行连续函数演算](61_normal_operators_commutative_cstar_and_continuous_calculus.md)
-62. [把复谱中的一个 Borel 集变成正交投影](62_normal_spectral_measures_and_borel_functional_calculus.md)
+61. [正规算子的连续函数演算与交换 C∗-代数](61_normal_operators_commutative_cstar_and_continuous_calculus.md)
+62. [正规算子的谱测度与 Borel 函数演算](62_normal_spectral_measures_and_borel_functional_calculus.md)
 
-63. [数值域：不用寻找特征向量，也能看见算子作用的复平面范围](63_numerical_range_convexity_and_resolvent_bounds.md)
-64. [谱相同的两个算子，为何对微小范数扰动可能完全不同](64_pseudospectra_and_rank_one_perturbation_equivalence.md)
+63. [数值域的凸性、谱包含与预解估计](63_numerical_range_convexity_and_resolvent_bounds.md)
+64. [伪谱的扰动刻画及精确例子](64_pseudospectra_and_rank_one_perturbation_equivalence.md)
 
-65. [幂有界算子的平均为何收敛：不动方向与差分方向](65_power_bounded_mean_ergodic_decomposition.md)
-66. [Abel 平均的同一极限与闭值域的一致收敛判据](66_abel_ergodic_means_and_closed_range_uniformity.md)
+65. [幂有界算子的平均遍历分解](65_power_bounded_mean_ergodic_decomposition.md)
+66. [Abel 平均与一致遍历的闭值域判据](66_abel_ergodic_means_and_closed_range_uniformity.md)
 
 67. [Banach–Saks 子列：弱误差怎样在平均中消失](67_banach_saks_subsequences_and_block_averages.md)
 68. [Banach 极限：滑动平均一致时，取极限的方式不再重要](68_banach_limits_and_uniform_moving_averages.md)

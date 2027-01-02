@@ -316,32 +316,32 @@
     {
       "id": "normal-operators-commutative-cstar-and-continuous-calculus",
       "file": "61_normal_operators_commutative_cstar_and_continuous_calculus.md",
-      "title": "第六十一章　一般正规算子的复谱，也可以进行连续函数演算"
+      "title": "第六十一章　正规算子的连续函数演算与交换 C∗-代数"
     },
     {
       "id": "normal-spectral-measures-and-borel-functional-calculus",
       "file": "62_normal_spectral_measures_and_borel_functional_calculus.md",
-      "title": "第六十二章　把复谱中的一个 Borel 集变成正交投影"
+      "title": "第六十二章　正规算子的谱测度与 Borel 函数演算"
     },
     {
       "id": "numerical-range-convexity-and-resolvent-bounds",
       "file": "63_numerical_range_convexity_and_resolvent_bounds.md",
-      "title": "第六十三章　数值域：不用寻找特征向量，也能看见算子作用的复平面范围"
+      "title": "第六十三章　数值域的凸性、谱包含与预解估计"
     },
     {
       "id": "pseudospectra-and-rank-one-perturbation-equivalence",
       "file": "64_pseudospectra_and_rank_one_perturbation_equivalence.md",
-      "title": "第六十四章　谱相同的两个算子，为何对微小范数扰动可能完全不同"
+      "title": "第六十四章　伪谱的扰动刻画及精确例子"
     },
     {
       "id": "power-bounded-mean-ergodic-decomposition",
       "file": "65_power_bounded_mean_ergodic_decomposition.md",
-      "title": "第六十五章　幂有界算子的平均为何收敛：不动方向与差分方向"
+      "title": "第六十五章　幂有界算子的平均遍历分解"
     },
     {
       "id": "abel-ergodic-means-and-closed-range-uniformity",
       "file": "66_abel_ergodic_means_and_closed_range_uniformity.md",
-      "title": "第六十六章　Abel 平均的同一极限与闭值域的一致收敛判据"
+      "title": "第六十六章　Abel 平均与一致遍历的闭值域判据"
     },
     {
       "id": "banach-saks-subsequences-and-block-averages",
