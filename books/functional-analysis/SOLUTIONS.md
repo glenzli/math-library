@@ -4007,31 +4007,31 @@ $$
 
 <div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
 
-若一列数列对所有 $p_j$ 都 Cauchy，则每个固定坐标都为 Cauchy 实数列，取其极限定义新数列。在任意固定前 $j$ 个坐标上，有限多个坐标同时收敛，故 $p_j$ 收敛，从而度量完备。任一零点邻域包含某个半范数球，它也包含所有 $t e_{j+1}$（$t\in\mathbb R$）。若拓扑由范数给出，其范数单位球应是这样的邻域，却不能含同一非零向量的任意大倍数，矛盾。
+若数列空间中的序列在每个 $p_j$ 下均为 Cauchy 列，则每个固定坐标都为 Cauchy 实数列，所得各坐标极限确定一个数列。在任意固定前 $j$ 个坐标上，有限多个坐标均收敛，故该序列在半范数 $p_j$ 下收敛，从而度量完备。任一零点邻域包含某个半范数球，该半范数球包含所有 $t e_{j+1}$（$t\in\mathbb R$）。若拓扑由范数给出，其范数单位球应是这样的邻域，而任一范数单位球均不能包含同一非零向量的任意标量倍数，矛盾。
 
 </div>
 
 <div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
 
-$|f_n|\le n^{-2}$、$|f_n'|\le n^{-1}$，所以函数自身和一阶导数都一致趋零。可是 $f_n''(x)=-\sin(nx)$，例如在 $x=\pi/(2n)$ 取模一，充分大的 $n$ 时该点在 $[-2,2]$ 内，故 $p_2(f_n)\ge1$。若在 Fréchet 拓扑收敛，函数值极限迫使极限函数恒零，和 $p_2$ 不趋零矛盾。
+$|f_n|\le n^{-2}$、$|f_n'|\le n^{-1}$，所以函数列及其一阶导数列均一致趋零。另一方面 $f_n''(x)=-\sin(nx)$，例如在 $x=\pi/(2n)$ 取模一，充分大的 $n$ 时，该点属于 $[-2,2]$ 内，故 $p_2(f_n)\ge1$。若在 Fréchet 拓扑收敛，由函数值的收敛性知极限函数必为零，与 $p_2$ 不趋零矛盾。
 
 </div>
 
 <div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
 
-若 $(x_n)$ 有界，取整数 $j$ 使每个 $x_n$ 都在 $[-j,j]$，则 $|T_n f|\le p_j(f)$ 对所有 $n$ 成立。反过来，用一个光滑测试 $f(x)=x$，读数是 $x_n$；若位置序列无界，则不能逐点有界。这里统一性要求的是一整族在每个固定输入上有界。
+若 $(x_n)$ 有界，取整数 $j$ 使每个 $x_n$ 都在 $[-j,j]$，则 $|T_n f|\le p_j(f)$ 对所有 $n$ 成立。反之，取光滑函数 $f(x)=x$，相应的泛函取值为 $x_n$；若位置序列无界，则该泛函族并非逐点有界。此处逐点有界性针对固定输入下的整个泛函族。
 
 </div>
 
 <div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
 
-点态收敛先给逐点有界。定理 73.2 产生同一个 $j,C$，使对所有 $n$ 有 $|T_n f|\le C p_j(f)$。取极限得到 $|Tf|\le C p_j(f)$，所以极限连续。若 $f$ 在 $[-j,j]$ 的一个邻域内为零，则 $p_j(f)=0$，每个 $T_n f$ 与 $Tf$ 都为零。因此无需按每个算子单独扩大测试区间。
+由点态收敛知泛函族逐点有界。定理 73.2 保证存在共同的 $j,C$，使对所有 $n$ 有 $|T_n f|\le C p_j(f)$。取极限得到 $|Tf|\le C p_j(f)$，故极限泛函连续。若 $f$ 在 $[-j,j]$ 的一个邻域内为零，则 $p_j(f)=0$，每个 $T_n f$ 与 $Tf$ 都为零。故该紧区间对整个泛函族及其极限均适用。
 
 </div>
 
 <div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
 
-$p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D$ 对 Fréchet 拓扑连续。若固定 $j$，取 $f_n(x)=n^{-j}\sin(nx)$，其到第 $j$ 阶的导数都由 $1$ 控制，所以 $p_j(f_n)\le1$；但第 $j+1$ 阶导数的振幅为 $n$，且充分大的 $n$ 会在 $[-j,j]$ 内达到这一振幅，故 $p_j(Df_n)=n$。因此同一个有限阶半范数不足以控制求导后的相同阶数。
+$p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D$ 对 Fréchet 拓扑连续。若固定 $j$，取 $f_n(x)=n^{-j}\sin(nx)$，其零阶至第 $j$ 阶导数的绝对值均不超过 $1$，所以 $p_j(f_n)\le1$；但第 $j+1$ 阶导数的振幅为 $n$，且当 $n$ 充分大时，在 $[-j,j]$ 上可达到这一振幅，故 $p_j(Df_n)=n$。因此同一个有限阶半范数不足以控制求导后的相同阶数。
 
 </div>
 
@@ -4039,19 +4039,19 @@ $p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D
 
 <div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
 
-积拓扑的基本开集形如 $U\times V$，其中 $U,V$ 分别开。若 $V$ 非空，其投影恰为 $U$；若 $V$ 为空，投影也为空。一般开集是这类集合的并，因此投影开。给定 $U\times V$ 且选中一个固定的 $v\in V$，每个 $u\in U$ 已经有原像 $(u,v)$，无需先求近似原像再修正。
+积拓扑的基本开集形如 $U\times V$，其中 $U,V$ 分别开。若 $V$ 非空，其投影恰为 $U$；若 $V$ 为空，投影也为空。任意开集均为此类基本开集的并，因此投影开。给定 $U\times V$，取固定的 $v\in V$，每个 $u\in U$ 具有原像 $(u,v)$，无需先求近似原像再修正。
 
 </div>
 
 <div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
 
-定义 $Af(x)=\int_0^x f(t)\,dt$。它光滑且 $D(Af)=f$，所以 $D$ 满射、$A$ 是线性右逆。对整数 $j\ge1$，零阶读数满足 $\sup_{|x|\le j}|Af(x)|\le j p_j(f)$，其第 $1$ 至 $j$ 阶导数就是 $f$ 的第 $0$ 至 $j-1$ 阶导数。因此 $p_j(Af)\le j p_j(f)$，给出连续性。$D$ 的核包含且恰为常数函数，故不是单射。开映射只保证附近的输出都有附近的某个原像，并不保证原像唯一。
+定义 $Af(x)=\int_0^x f(t)\,dt$。它光滑且 $D(Af)=f$，所以 $D$ 满射、$A$ 是线性右逆。对整数 $j\ge1$，函数值满足 $\sup_{|x|\le j}|Af(x)|\le j p_j(f)$，其第 $1$ 至 $j$ 阶导数分别为 $f$ 的第 $0$ 至 $j-1$ 阶导数。因此 $p_j(Af)\le j p_j(f)$，故该右逆连续。$D$ 的核包含且恰为常数函数，故不是单射。开映射定理只保证像集的开性，而不保证原像的唯一性。
 
 </div>
 
 <div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
 
-每个紧区间上的函数值最大范数都被式（73.2）中某个半范数控制，因此该恒等映射连续且为双射。但 $f_n(x)=n^{-1}\sin(nx)$ 在较弱拓扑趋零，$f_n'(0)=1$，所以在较强拓扑不趋零。若原映射开，逆恒等映射就会连续，矛盾。弱拓扑不完备，例如 $\sqrt{x^2+1/n}$ 在每个紧区间都一致趋于 $|x|$，因此 Cauchy，却没有光滑函数作为极限。
+每个紧区间上的函数值的上确界范数均受式（73.2）中某个半范数控制，因此该恒等映射连续且为双射。然而 $f_n(x)=n^{-1}\sin(nx)$ 在较弱拓扑下趋零，$f_n'(0)=1$，所以在较强拓扑下不趋零。若原映射开，逆恒等映射就会连续，矛盾。该较弱拓扑不完备，例如 $\sqrt{x^2+1/n}$ 在每个紧区间都一致趋于 $|x|$，故构成 Cauchy 列，却没有光滑函数作为极限。
 
 </div>
 
@@ -4061,7 +4061,7 @@ $p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D
 $$
                f_n(x)-f_n(0)=\int_0^x f_n'(t)\,dt
 $$
-的极限，得 $f(x)-f(0)=\int_0^xg(t)\,dt$，因此 $f'=g$。这证明图像闭。但 $f_n(x)=\sin(nx)/n$ 的函数值范数趋零、导数范数恒为一，故 $T$ 不连续。这里输入范数不完备：光滑函数 $\sqrt{x^2+1/n}$ 在最大范数下 Cauchy，其极限 $|x|$ 不是 $C^1$。
+两端取极限，得 $f(x)-f(0)=\int_0^xg(t)\,dt$，因此 $f'=g$。因此图像闭。但 $f_n(x)=\sin(nx)/n$ 的函数值范数趋零、导数范数恒为一，故 $T$ 不连续。此处定义域在所赋范数下不完备：光滑函数 $\sqrt{x^2+1/n}$ 在最大范数下 Cauchy，其极限 $|x|$ 不是 $C^1$。
 
 </div>
 
@@ -4071,7 +4071,7 @@ $$
 $$
                           Tx=y,\qquad p_j(x)<\delta^{-1}q_k(y)+\eta.
 $$
-因此可取 $C=1/\delta$。在 $q_k(y)=0$ 时，缩放后的输出仍一直在该半范数球内，让 $\eta$ 任意小就得到所说的原像控制；未断言原像可以按 $y$ 线性选择。
+因此可取 $C=1/\delta$。在 $q_k(y)=0$ 时，缩放后的输出仍属于该半范数球内，令 $\eta$ 为任意小的正数即得相应的原像估计；该结论不保证原像可关于 $y$ 作线性选择。
 
 </div>
 
@@ -4083,19 +4083,19 @@ $$
 $$
  (DT_H)(\varphi)=-\int_0^\infty\varphi'(x)\,dx=\varphi(0),
 $$
-因为测试函数在充分远处为零。因此分布导数为 $\delta_0$。改变 $H$ 在一个点的值不改变 Lebesgue 积分，也就不改变这一分布及其导数。
+因为测试函数具有紧支撑。因此分布导数为 $\delta_0$。改变 $H$ 在一个点的值不改变 Lebesgue 积分，故不改变这一分布及其导数。
 
 </div>
 
 <div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
 
-$|x|$ 在零点连续，故跳跃系数是零；两侧的经典导数分别为 $-1,1$。因此 $DT_f=T_{\operatorname{sgn}}$。再求导时，$\operatorname{sgn}$ 在两侧的经典导数为零，却在零点有从 $-1$ 到 $1$ 的跳跃，故 $D^2T_f=2\delta_0$。
+$|x|$ 在零点连续，故跳跃系数是零；两侧的经典导数分别为 $-1,1$。因此 $DT_f=T_{\operatorname{sgn}}$。再求导时，$\operatorname{sgn}$ 在两侧的经典导数为零，而在零点由 $-1$ 跳至 $1$，故 $D^2T_f=2\delta_0$。
 
 </div>
 
 <div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
 
-第一个跳点 $0$ 从零跳到一，第二个跳点 $1$ 从一跳到零，故 $DT_f=\delta_0-\delta_1$，$D^2T_f=\delta'_0-\delta'_1$。后一分布对 $\varphi$ 的读数是 $-\varphi'(0)+\varphi'(1)$。也可直接算 $\int_0^1\varphi''(x)\,dx$，两种方法给同一符号。
+在第一个分割点 $0$ 的跳跃量为正一，在第二个分割点 $1$ 的跳跃量为负一，故 $DT_f=\delta_0-\delta_1$，$D^2T_f=\delta'_0-\delta'_1$。后一分布在 $\varphi$ 上的取值是 $-\varphi'(0)+\varphi'(1)$。亦可直接计算 $\int_0^1\varphi''(x)\,dx$，所得符号一致。
 
 </div>
 
@@ -4106,7 +4106,7 @@ $$
  (g\delta_a')(\varphi)=-(g\varphi)'(a)
              =-g(a)\varphi'(a)-g'(a)\varphi(a).
 $$
-第一项来自 $g(a)\delta_a'$，第二项来自 $-g'(a)\delta_a$。所以 $x\delta'_0=-\delta_0$，因为导数型点分布读到了乘子在零点的导数 $1$，而不只读它在零点的函数值 $0$。
+第一项来自 $g(a)\delta_a'$，第二项来自 $-g'(a)\delta_a$。所以 $x\delta'_0=-\delta_0$，因为乘积涉及乘子在零点的导数值 $1$，而不只涉及函数值 $0$。
 
 </div>
 
@@ -4116,7 +4116,7 @@ $$
 $$
               \varepsilon\|\varphi'\|_\infty\int |t|\rho(t)\,dt .
 $$
-若 $\rho$ 偶，$\int t\rho(t)dt=0$，故展开测试函数时的一阶项消失。用 Taylor 二阶余项，所得上界是 $\varepsilon^2\|\varphi''\|_\infty\int t^2\rho(t)dt/2$。
+若 $\rho$ 偶，$\int t\rho(t)dt=0$，故测试函数 Taylor 展开中的一次项积分为零。由 Taylor 公式的二阶余项估计，所得上界为 $\varepsilon^2\|\varphi''\|_\infty\int t^2\rho(t)dt/2$。
 
 </div>
 
@@ -4124,23 +4124,23 @@ $$
 
 <div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
 
-上界 $|\delta_0^{(m)}(\varphi)|\le\|\varphi^{(m)}\|_\infty$ 直接来自定义。对 $m\ge1$，选紧支撑光滑 $\psi$ 使 $\psi^{(m)}(0)=1$，并取 $\varphi_\varepsilon(x)=\varepsilon^m\psi(x/\varepsilon)$。充分小 $\varepsilon$ 时支撑在给定区间内。对 $j<m$，$\|\varphi_\varepsilon^{(j)}\|_\infty=\varepsilon^{m-j}\|\psi^{(j)}\|_\infty\to0$；但 $\varphi_\varepsilon^{(m)}(0)$ 恒为一。因此不能只用第 $0$ 到第 $m-1$ 阶范数控制。$m=0$ 时本来已是最小非负阶。
+上界 $|\delta_0^{(m)}(\varphi)|\le\|\varphi^{(m)}\|_\infty$ 由定义直接得到。对 $m\ge1$，选紧支撑光滑 $\psi$ 使 $\psi^{(m)}(0)=1$，并取 $\varphi_\varepsilon(x)=\varepsilon^m\psi(x/\varepsilon)$。当 $\varepsilon$ 充分小时，测试函数的支撑包含于给定区间。对 $j<m$，$\|\varphi_\varepsilon^{(j)}\|_\infty=\varepsilon^{m-j}\|\psi^{(j)}\|_\infty\to0$；但 $\varphi_\varepsilon^{(m)}(0)$ 恒等于一。故不可能仅以第 $0$ 到第 $m-1$ 阶范数控制。$m=0$ 时即为最小非负阶。
 
 </div>
 
 <div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
 
-取 $\chi_-$ 在 $-1$ 附近等于一且支撑避开 $1$，取 $\chi_+$ 在 $1$ 附近等于一且支撑避开 $-1$，并让两支撑不交。则 $\chi_-T$ 只可能支撑在 $-1$，$\chi_+T$ 只可能支撑在 $1$。对任意测试函数，$(1-\chi_--\chi_+)\varphi$ 在两点附近都为零，所以
+取 $\chi_-$ 在 $-1$ 附近等于一且支撑避开 $1$，取 $\chi_+$ 在 $1$ 附近等于一且支撑避开 $-1$，并要求二者的支撑互不相交。则 $\chi_-T$ 的支撑包含于 $-1$，$\chi_+T$ 只可能支撑在 $1$。对任意测试函数，$(1-\chi_--\chi_+)\varphi$ 在两点各自的一个邻域内恒为零，所以
 $$
                          T=\chi_-T+\chi_+T .
 $$
-分别对两个加数使用定理 76.2（在相应坐标平移后），便得到两处各自有限的点质量导数之和。
+分别对两个加数应用定理 76.2（必要时先作平移），即得分别支撑于两点的 Dirac 分布及其导数的有限和。
 
 </div>
 
 <div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
 
-$\delta_0^{(m)}*\rho_\varepsilon$ 在 $x$ 的值是 $(-1)^m$ 乘上测试函数 $y\mapsto\rho_\varepsilon(x-y)$ 在 $y=0$ 的 $m$ 阶导数。后一个导数是 $(-1)^m\rho_\varepsilon^{(m)}(x)$，其负号来自 $x-y$ 对 $y$ 的微分。两次因子相消，故结果为 $\rho_\varepsilon^{(m)}(x)$。
+$\delta_0^{(m)}*\rho_\varepsilon$ 在 $x$ 处的取值等于 $(-1)^m$ 乘以测试函数 $y\mapsto\rho_\varepsilon(x-y)$ 在 $y=0$ 的 $m$ 阶导数。后一个导数是 $(-1)^m\rho_\varepsilon^{(m)}(x)$，其符号因子源于 $x-y$ 对 $y$ 的微分。两个符号因子相消，故结果为 $\rho_\varepsilon^{(m)}(x)$。
 
 </div>
 
@@ -4151,13 +4151,13 @@ $$
      (H*\rho_\varepsilon)(x)=\int_0^\infty\rho_\varepsilon(x-y)\,dy
                        =\int_{-\infty}^x\rho_\varepsilon(t)\,dt.
 $$
-所以导数为 $\rho_\varepsilon(x)\ge0$，函数光滑且非减。偶性给零点恰积到一半质量。因为每个正则化函数连续，它们若在任何包含零点的邻域上一致收敛，极限就必连续；阶跃在零点不连续，不论给单点填什么值，都不可能是这样的一致极限。
+所以导数为 $\rho_\varepsilon(x)\ge0$，函数光滑且非减。由偶性及归一化条件知原点取值为二分之一。因为每个正则化函数连续，若其在包含零点的某个邻域上一致收敛，则极限函数连续；阶跃在零点不连续，无论如何规定其在原点的函数值，都不可能是这样的一致极限。
 
 </div>
 
 <div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
 
-对 $k\ge1$，乘积法则给 $(x\varphi)^{(k)}(0)=k\varphi^{(k-1)}(0)$。故 $x\delta_0^{(k)}=-k\delta_0^{(k-1)}$，而 $x\delta_0=0$。写 $T=\sum_{k=0}^m c_k\delta_0^{(k)}$，则 $xT=-\sum_{k=1}^m k c_k\delta_0^{(k-1)}$。这些分布线性独立，所以 $xT=0$ 迫使所有 $k\ge1$ 的 $c_k$ 为零，剩下 $c_0\delta_0$。
+对 $k\ge1$，由乘积法则得 $(x\varphi)^{(k)}(0)=k\varphi^{(k-1)}(0)$。故 $x\delta_0^{(k)}=-k\delta_0^{(k-1)}$，而 $x\delta_0=0$。写 $T=\sum_{k=0}^m c_k\delta_0^{(k)}$，则 $xT=-\sum_{k=1}^m k c_k\delta_0^{(k-1)}$。由定理 76.2 的唯一性知这些分布线性无关，所以 $xT=0$ 迫使所有 $k\ge1$ 的 $c_k$ 为零，故 $c_0\delta_0$。
 
 </div>
 
@@ -4165,12 +4165,12 @@ $$
 
 <div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
 
-高斯的任意阶导数都是多项式乘高斯，乘上任何固定多项式仍然有界，所以 $\varphi\in\mathcal S$。由 $\varphi'=-x\varphi$，
+高斯的任意阶导数都是多项式乘高斯，再乘以任意固定多项式仍有界，所以 $\varphi\in\mathcal S$。由 $\varphi'=-x\varphi$，
 $$
           i\xi\widehat\varphi=\widehat{\varphi'}
               =-\widehat{x\varphi}=-i(\widehat\varphi)'.
 $$
-即 $(\widehat\varphi)'=-\xi\widehat\varphi$，故 $\widehat\varphi(\xi)=C e^{-\xi^2/2}$。普通高斯积分给 $C=\widehat\varphi(0)=\sqrt{2\pi}$。
+即 $(\widehat\varphi)'=-\xi\widehat\varphi$，故 $\widehat\varphi(\xi)=C e^{-\xi^2/2}$。由高斯积分得 $C=\widehat\varphi(0)=\sqrt{2\pi}$。
 
 </div>
 
@@ -4180,12 +4180,12 @@ $$
 $$
                  \widehat{\delta_a^{(k)}}(\xi)=(i\xi)^k e^{-ia\xi}.
 $$
-若直接用配对，它读取 $(-1)^k(\widehat\varphi)^{(k)}(a)$，而对核求导得到 $(-i\xi)^k$，相乘也是 $(i\xi)^k$。另一方面，
+若直接按分布配对定义，所得取值为 $(-1)^k(\widehat\varphi)^{(k)}(a)$，而对核求导得到 $(-i\xi)^k$，两个符号因子的乘积为 $(i\xi)^k$。另一方面，
 $$
  \widehat{e^{iax}}(\varphi)=\int e^{iax}\widehat\varphi(x)\,dx
                           =2\pi\varphi(a),
 $$
-最后一步是测试函数的反演。因此 $\widehat{e^{iax}}=2\pi\delta_a$。
+最后一个等式由 Fourier 反演公式得到。因此 $\widehat{e^{iax}}=2\pi\delta_a$。
 
 </div>
 
@@ -4197,22 +4197,22 @@ $$
 
 <div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
 
-由 $\widehat{1}=2\pi\delta_0$，每乘一次 $x$ 就将变换乘算子 $iD_\xi$。因此
+由 $\widehat{1}=2\pi\delta_0$，每作一次 $x$ 的乘法即在变换后施加算子 $iD_\xi$。因此
 $$
                     \widehat{x^m}=2\pi i^m\delta_0^{(m)}.
 $$
-求频率导数得到 $2\pi i^m\delta_0^{(m+1)}$，再乘 $i$ 恰为 $2\pi i^{m+1}\delta_0^{(m+1)}$，与 $\widehat{x^{m+1}}$ 的公式吻合。
+求频率导数得到 $2\pi i^m\delta_0^{(m+1)}$，再乘以 $i$ 得 $2\pi i^{m+1}\delta_0^{(m+1)}$，与 $\widehat{x^{m+1}}$ 的公式一致。
 
 </div>
 
 <div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
 
-对任何固定 $j,k$，$\varphi_n(x)=e^{-bn}\psi(x-n)$ 的支撑移到 $n$ 附近，而 $p_{j,k}(\varphi_n)$ 至多按常数倍的 $e^{-bn}(1+n)^j$ 增减，故趋零。可是
+对任何固定 $j,k$，$\varphi_n(x)=e^{-bn}\psi(x-n)$ 的支撑为原函数支撑向 $n$ 平移所得，而 $p_{j,k}(\varphi_n)$ 由 $e^{-bn}(1+n)^j$ 的常数倍控制，故趋零。可是
 $$
                   \int e^{bx}\varphi_n(x)\,dx
                       =\int e^{bt}\psi(t)\,dt>0
 $$
-与 $n$ 无关。若存在缓增延拓，因这些 $\varphi_n$ 都紧支撑，它必须给出上述不趋零的读数，这与 Schwartz 拓扑下的连续性矛盾。
+与 $n$ 无关。若存在缓增延拓，由于各 $\varphi_n$ 均具有紧支撑，该延拓在这些函数上的取值必须等于上述非零常数，这与 Schwartz 拓扑下的连续性矛盾。
 
 </div>
 
@@ -4220,7 +4220,7 @@ $$
 
 <div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
 
-$K_2=H e^{-2x}$ 在零点的跳跃为一，分段导数为 $-2K_2$，故 $(D+2)K_2=\delta_0$。普通积分给 $\|K_2\|_1=\int_0^\infty e^{-2x}dx=1/2$，以及
+$K_2=H e^{-2x}$ 在零点的跳跃为一，分段导数为 $-2K_2$，故 $(D+2)K_2=\delta_0$。由积分计算得 $\|K_2\|_1=\int_0^\infty e^{-2x}dx=1/2$，以及
 $$
               \widehat K_2(\xi)=\int_0^\infty e^{-(2+i\xi)x}\,dx
                               =\frac1{2+i\xi}.
@@ -4231,11 +4231,11 @@ $$
 
 <div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
 
-将基本解平移得到 $u(x)=G_m(x-a)$，因常系数算子与平移交换，$(m^2-D^2)u=\delta_a$。变换时用 $y=x-a$，核产生因子 $e^{-ia\xi}$，所以
+平移基本解得 $u(x)=G_m(x-a)$，因常系数算子与平移交换，$(m^2-D^2)u=\delta_a$。变换时用 $y=x-a$，指数核产生因子 $e^{-ia\xi}$，所以
 $$
                 \widehat u(\xi)=\frac{e^{-ia\xi}}{m^2+\xi^2}.
 $$
-由乘子的可除性，齐次缓增解为零，故此解唯一。
+由乘子的非消失性及其倒数的乘子性质，齐次缓增解为零，故此解唯一。
 
 </div>
 
@@ -4245,32 +4245,32 @@ $$
 $$
               (G_m*f_R)(x)\ge\int_{-A}^A G_m(t)\,dt.
 $$
-对 $p<\infty$，据此将输出范数下界除以输入范数上界 $(2R+2)^{1/p}$，得到至少
+对 $p<\infty$，据此以输出范数的下界除以输入范数的上界 $(2R+2)^{1/p}$，所得范数比值不小于
 $$
        \left(\frac{2(R-A)}{2R+2}\right)^{1/p}
                      \int_{-A}^A G_m(t)\,dt.
 $$
-先令 $R\to\infty$，再令 $A\to\infty$，比值可任意接近 $m^{-2}$。对 $p=\infty$，$\|f_R\|_\infty=1$，同一逐点下界直接给相同结论。因此式（78.5）虽由一般的不等式得到，但其算子范数常数恰为最优。
+先令 $R\to\infty$，再令 $A\to\infty$，范数比值可任意接近 $m^{-2}$。对 $p=\infty$，$\|f_R\|_\infty=1$，由同一逐点下界得相同结论。因此式（78.5）中的估计常数即为最佳算子范数常数。
 
 </div>
 
 <div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
 
-$DH=\delta_0$，故第一式的全体解是 $u=H+c$，因为齐次解只能为常数。在负半轴取零要求 $c=0$。第二式可先取 $u=-|x|/2$，全体解为
+$DH=\delta_0$，故第一式的全体解是 $u=H+c$，这是由于齐次分布解恰为常数分布。在负半轴取零要求 $c=0$。第二式的一个特解为 $u=-|x|/2$，全体解为
 $$
                    u=-|x|/2+a x+b .
 $$
-在 $x<0$，这个函数为 $(1/2+a)x+b$，故负半轴取零要求 $a=-1/2$、$b=0$；此时 $u=-\max(x,0)$。齐次项是否可留由所加的条件决定，不由同一个点源等式自行决定。
+在 $x<0$，这个函数为 $(1/2+a)x+b$，故负半轴取零要求 $a=-1/2$、$b=0$；此时 $u=-\max(x,0)$。附加的负半轴消失条件唯一确定了相应的齐次项。
 
 </div>
 
 <div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
 
-常系数微分与 $D$ 交换，故 $u=DG_m$ 求得所需的源导数。$G_m$ 连续，所以它的一阶分布导数仅由分段函数
+常系数微分与 $D$ 交换，故 $u=DG_m$ 为具有相应源项导数的解。$G_m$ 连续，所以它的一阶分布导数仅由分段函数
 $$
                     u(x)=-\tfrac12\operatorname{sgn}(x)e^{-m|x|}
 $$
-给出；其 Fourier 变换为 $i\xi/(m^2+\xi^2)$。左、右极限是 $1/2,-1/2$，因此 $u$ 已经有大小为 $-1$ 的跳跃，不像基本解 $G_m$ 本身连续。唯一性仍由相同的非零乘子给出。
+给出；其 Fourier 变换为 $i\xi/(m^2+\xi^2)$。左、右极限是 $1/2,-1/2$，因此 $u$ 具有跳跃量 $-1$ 的跳跃，而基本解 $G_m$ 在原点连续。唯一性仍由相应 Fourier 乘子的可除性得到。
 
 </div>
 
