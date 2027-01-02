@@ -41,7 +41,7 @@
     {
       "id": "random-hulls-and-wendel-probability",
       "file": "06_random_hulls_and_wendel_probability.md",
-      "title": "第六章　随机方向凸包的原点包含概率：Wendel 公式"
+      "title": "第六章　随机凸包的原点包含概率与 Wendel 公式"
     },
     {
       "id": "exponential-circle-spacings-and-covering-limits",

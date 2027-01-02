@@ -11,7 +11,7 @@
 3. [凸体投影宽度、周长与平均弦长](03_projection_width_and_mean_chord.md)
 4. [凸体协变图与弦长尾分布](04_covariogram_and_chord_length_tails.md)
 5. [随机圆周间距与内接多边形的面积和周长](05_random_circle_gaps_and_polygon_size.md)
-6. [随机方向凸包的原点包含概率：Wendel 公式](06_random_hulls_and_wendel_probability.md)
+6. [随机凸包的原点包含概率与 Wendel 公式](06_random_hulls_and_wendel_probability.md)
 7. [指数间距表示、最大圆周间距与覆盖极限](07_exponential_circle_spacings_and_covering_limits.md)
 8. [随机内接多边形的面积与周长亏损的联合波动](08_random_inscribed_polygon_deficit_fluctuations.md)
 9. [平面 Poisson 点过程的近邻距离与径向到达](09_planar_poisson_neighbours_and_radial_arrivals.md)

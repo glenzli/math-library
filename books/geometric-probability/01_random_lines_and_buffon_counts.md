@@ -14,7 +14,7 @@
 
 抽样窗口可由几何条件确定。例如，直线命中以原点为中心、半径 $R>0$ 的圆盘，当且仅当 $|t|\le R$。在此窗口上归一化后，$\theta$ 在半圈上均匀分布、$t$ 在 $[-R,R]$ 上均匀分布，二者独立。归一化常数依赖于所选窗口。第二章将采用上述圆盘窗口定义随机弦的一种抽样分布。平面直线测度的背景参见 [Santaló《Integral Geometry and Geometric Probability》](https://www.cambridge.org/core/books/integral-geometry-and-geometric-probability/C184465D9420B97C2FBF312E58245230)。
 
-## 1.2 Buffon 针的命中概率与交点期望
+## 1.2 Buffon 针：命中概率与交点数期望
 
 设一组无穷多条等距平行线，格距为 $d>0$。取长度 $L\ge0$ 的线段，其中心的法向坐标模 $d$ 均匀分布，线段与格线的夹角 $\alpha$ 在 $[0,\pi/2]$ 上均匀分布，且两者独立。这里仅规定中心法向坐标模格距的分布，而非无界平面上的均匀分布。给定 $\alpha$，针的法向投影长度为 $\ell=L\sin\alpha$。针端恰落在格线上的事件概率为零。
 
