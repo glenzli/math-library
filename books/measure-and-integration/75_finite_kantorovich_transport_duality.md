@@ -74,14 +74,14 @@ V=\sup_{\phi_i+\psi_j\le c_{ij}}
 \left(\sum_i a_i\phi_i+\sum_j b_j\psi_j\right).}
 $$
 
-有限成本下，上确界也确实达到，而不必另引线性规划对偶实现定理。给任意可行价格 $(\phi,\psi)$，依次令
+对有限实成本矩阵，双势对偶的上确界亦可达到；以下直接证明。给定任意可行对偶势 $(\phi,\psi)$，依次令
 
 $$
 \widehat\phi_i=\min_j(c_{ij}-\psi_j),\qquad
 \widehat\psi_j=\min_i(c_{ij}-\widehat\phi_i).
 $$
 
-第一步给 $\widehat\phi_i\ge\phi_i$ 且 $\widehat\phi_i+\psi_j\le c_{ij}$，第二步于是给 $\widehat\psi_j\ge\psi_j$，新价格仍可行且目标不减。记 $M=\max_{i,j}|c_{ij}|$，比较第一式在任意两行的最小值，得 $|\widehat\phi_i-\widehat\phi_1|\le2M$。从每个 $\widehat\phi_i$ 减去 $\widehat\phi_1$，并在每个 $\widehat\psi_j$ 加回该常数，两边缘质量相等保证目标值不变；第二式仍保持。归一化后分别有 $|\widehat\phi_i|\le2M$、$|\widehat\psi_j|\le3M$。将此构造用于目标趋于 $V$ 的一列可行价格，归一化价格落在固定有限维紧盒中，抽取收敛子列。极限保持可行性，目标由连续性等于 $V$。因此上式的 $\sup$ 可以换为 $\max$，即使边缘含零质量点也成立。
+第一步可得 $\widehat\phi_i\ge\phi_i$ 且 $\widehat\phi_i+\psi_j\le c_{ij}$，由第二步可得 $\widehat\psi_j\ge\psi_j$，更新后的对偶势仍可行，且目标函数值不减。记 $M=\max_{i,j}|c_{ij}|$，比较第一式在任意两行的最小值之差，得 $|\widehat\phi_i-\widehat\phi_1|\le2M$。从每个 $\widehat\phi_i$ 减去 $\widehat\phi_1$，并将该常数加到每个 $\widehat\psi_j$ 上，两边缘的总质量相等，故目标函数值不变；第二个最小值等式仍成立。归一化后分别有 $|\widehat\phi_i|\le2M$、$|\widehat\psi_j|\le3M$。将此构造用于目标趋于 $V$ 的一列可行价格，归一化后的对偶势均属于同一个有限维紧盒，抽取收敛子列。极限仍然可行，目标由连续性等于 $V$。因此上式的 $\sup$ 可以换为 $\max$，该结论也适用于含零质量坐标的边缘。
 
 ## 75.3 互补松弛条件与有限运输实例
 
