@@ -16,7 +16,7 @@ $$
  \bigl(H^r(X;\mathbb Z)\times1\bigr)\ \oplus\
  \bigl(H^{r-1}(X;\mathbb Z)\times\sigma\bigr).
 $$
-这里 $\alpha\times\beta=\mathrm{pr}_X^*\alpha\smile\mathrm{pr}_C^*\beta$。在链层，外积用 Alexander–Whitney 的对应双次数分量来求值，故在洗牌 $\mathrm{sh}(c\otimes e)$ 上确定第二分量的系数。这个分解不要求 $X$ 的上同调无挠。
+这里 $\alpha\times\beta=\mathrm{pr}_X^*\alpha\smile\mathrm{pr}_C^*\beta$。具体地，$N_*(C)$ 是分别在次数零和一的两个自由秩一链复形之直和，各微分为零。因此 $N_*(X)\otimes N_*(C)$ 在次数 $r$ 是 $N_r(X)\oplus N_{r-1}(X)$，其两分量的微分均由 $N_*(X)$ 的微分给出。取整数系数上链即得 $C^r(X;\mathbb Z)\oplus C^{r-1}(X;\mathbb Z)$，余边界分别作用在两项上。第三十四章的链同伦等价对偶后仍给链同伦等价，因此得到所列上同调直和。这不是借助一般上同调的 Künneth 张量公式。杯积的前后面公式表明上述外积上链就是对 Alexander–Whitney 相应双次数分量的求值；由 $AS=1$，在洗牌 $\mathrm{sh}(c\otimes e)$ 上恰读取第二分量的系数。因此该分解不要求 $X$ 的上同调无挠。后面所用外积乘法的符号公式来自拉回的乘法自然性与第三十四章的分次交换律：将第二因子的第一个类交换至第一因子的第二个类之后，其余因子顺序保持不变。
 
 因此 $z=a\times1+\xi\times\sigma$，其中 $\xi\in H^1(X;\mathbb Z)$。反过来，对任何 $\xi$ 取该上同调类的余循环代表；其限制于 $X\times *$ 与 $f^*U$ 之差是一个余边界，利用投影拉回的原像上链修正该代表，即可使限制在链层恰为 $f^*U$。第三十五章的余循环表示由此得到一个严格限制为 $f$ 的 $\overline F$，故每个 $\xi$ 都由相应底映射回路实现。
 
