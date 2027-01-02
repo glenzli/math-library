@@ -61,7 +61,7 @@ $$
 
 **证明。** 对每个单位向量，$\operatorname{Re}(e^{-i\theta}x^*Ax)=x^*H_\theta x$。Hermitian 谱分解表明后者为各实特征值的加权平均，故最大值和等号条件均如命题所述。再固定同一 $x$ 得 $|x^*(A-B)x|\le\|A-B\|_2$：每个 $W(A)$ 的点均存在一个相应的 $W(B)$ 的点，其距离不超过该范数，反向比较同理，故得 Hausdorff 距离界。
 
-最大特征值简单时，单位特征向量之间只相差一个模为一的标量，故支持线与数值域仅交于一点 $z_\theta$。这时还可将其写为 $z_\theta=e^{i\theta}(h_A(\theta)+i h_A'(\theta))$：相邻方向的任何最大点在角度趋回 $\theta$ 时都趋于唯一的 $z_\theta$，分别以该点和邻近方向的最大点估计支持函数的差商，得到 $h_A'(\theta)=\operatorname{Im}(e^{-i\theta}z_\theta)$。若最大特征值有重数，则须考察最大特征子空间上的二次型取值集合，不能仅由一个任意特征向量确定整个支持面。
+最大特征值简单时，单位特征向量之间只相差一个模为一的标量，故支持线与数值域仅交于一点 $z_\theta$。这时还可将其写为 $z_\theta=e^{i\theta}(h_A(\theta)+i h_A'(\theta))$：设 $g(t,z)=\operatorname{Re}(e^{-it}z)$，取 $z_{\theta+s}$ 为邻近方向的任一最大点。由 $W(A)$ 紧，任一 $s\to0$ 的最大点序列的收敛子列之极限仍最大化 $g(\theta,\cdot)$：对任意 $z\in W(A)$，由 $g(\theta+s,z_{\theta+s})\ge g(\theta+s,z)$ 取极限即得。最大点唯一，故 $z_{\theta+s}\to z_\theta$。由两方向的最大化性质，$g(\theta+s,z_\theta)-g(\theta,z_\theta)\le h_A(\theta+s)-h_A(\theta)\le g(\theta+s,z_{\theta+s})-g(\theta,z_{\theta+s})$。两边除以 $s$（当 $s<0$ 时不等号反向），由 $\partial_tg(t,z)=\operatorname{Im}(e^{-it}z)$ 的连续性及上述收敛，两端差商均趋于 $\operatorname{Im}(e^{-i\theta}z_\theta)$。因此 $h_A'(\theta)=\operatorname{Im}(e^{-i\theta}z_\theta)$。若最大特征值有重数，则须考察最大特征子空间上的二次型取值集合，不能仅由一个任意特征向量确定整个支持面。
 
 ## 31.4 习题
 

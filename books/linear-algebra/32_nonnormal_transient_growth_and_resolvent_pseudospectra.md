@@ -85,7 +85,7 @@ $$
 
 <div data-mb-exercise="ch32-ex02">
 
-**32.2** 若 $\mu_2(A)\le-\alpha<0$，且输入 $f(t)$ 的欧氏范数不超过 $F$，对 $\dot x=Ax+f(t)$ 由变参数公式给出依赖 $\|x(0)\|$、$\alpha,F$ 的范数上界。
+**32.2** 若 $\mu_2(A)\le-\alpha<0$，且输入 $f:[0,\infty)\to\mathbb C^n$ 局部可积，几乎处处满足 $\|f(t)\|_2\le F$，对 $\dot x=Ax+f(t)$ 的绝对连续解由变参数公式给出依赖 $\|x(0)\|$、$\alpha,F$ 的范数上界。
 
 </div>
 

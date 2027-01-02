@@ -87,7 +87,7 @@ $$
        \lambda_i^{(\varepsilon)}=\lambda_i+2i\varepsilon,\qquad
        \mu_i^{(\varepsilon)}=\mu_i+(2i+1)\varepsilon .
 $$
-由 (36.4) 可见，两边原谱的相邻间隔均留出至少 $\varepsilon$，于是得到 (36.2) 的严格交错。在同一组基下以这些 $\lambda_i^{(\varepsilon)}$ 为对角元的矩阵记为 $A^{(\varepsilon)}$。由命题36.2，对每个 $\varepsilon$ 可取单位向量 $v^{(\varepsilon)}$，它的相应压缩谱恰为 $\mu_i^{(\varepsilon)}$。
+由 (36.4)，对每个 $1\le i<n$ 有 $\mu_i^{(\varepsilon)}-\lambda_i^{(\varepsilon)}=\mu_i-\lambda_i+\varepsilon\ge\varepsilon$，且 $\lambda_{i+1}^{(\varepsilon)}-\mu_i^{(\varepsilon)}=\lambda_{i+1}-\mu_i+\varepsilon\ge\varepsilon$。因此两列严格交错，特别地原谱的扰动值两两不同，满足 (36.2)。在同一组基下以这些 $\lambda_i^{(\varepsilon)}$ 为对角元的矩阵记为 $A^{(\varepsilon)}$。由命题36.2，对每个 $\varepsilon$ 可取单位向量 $v^{(\varepsilon)}$，它的相应压缩谱恰为 $\mu_i^{(\varepsilon)}$。
 
 取 $\varepsilon_k=1/k$。有限维单位球面紧，故存在一个子列，使得这些单位向量收敛到一个单位向量 $v$。式 (36.1) 使证明无需追踪变动超平面的基：对每个 $t$，
 $$
