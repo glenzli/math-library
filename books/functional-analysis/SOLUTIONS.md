@@ -1382,7 +1382,7 @@ $$
 
 <div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
 
-**解。** 令 $y\in D(A^*)$，取标准基向量 $e_n$ 作测试，得到 $(A^*y)_n=ny_n$。故 $y$ 必须在题设的最大对角域内；反之若 $(ny_n)\in\ell^2$，用 Cauchy–Schwarz 在伴随定义中即可得到表示。因此 $A^*=A$。$u_n=n^{-s}$ 属于该域恰在 $\sum n^{2-2s}<\infty$，即 $s>3/2$。逆算子逐项乘 $1/(n-i)$，范数是 $\sup_{n\ge1}|n-i|^{-1}=1/\sqrt2$，在第一基向量上取到。
+**解。** 有限支撑序列属于 $D(A)$ 且在 $\ell^2$ 中稠密，故伴随有定义。令 $y\in D(A^*)$，取标准基向量 $e_n$ 作测试，得到 $(A^*y)_n=ny_n$。故 $y$ 必须在题设的最大对角域内；反之若 $(ny_n)\in\ell^2$，用 Cauchy–Schwarz 在伴随定义中即可得到表示。因此 $A^*=A$。$u_n=n^{-s}$ 属于该域恰在 $\sum n^{2-2s}<\infty$，即 $s>3/2$。对任意 $f\in\ell^2$，令 $u_n=f_n/(n-i)$；因 $|n/(n-i)|\le1$，$u\in D(A)$ 且 $(A-iI)u=f$，逐项解也唯一，所以逆算子逐项乘 $1/(n-i)$，范数是 $\sup_{n\ge1}|n-i|^{-1}=1/\sqrt2$，在第一基向量上取到。
 
 </div>
 
@@ -1400,13 +1400,13 @@ $$
 
 <div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
 
-**解。** 紧支撑光滑测试仍给伴随向量在 $H^1$，其作用是 $-iv'$。对一般 $u$ 积分分部，边界项是 $-i u(0)(e^{i\theta}\overline{v(1)}-\overline{v(0)})$。测试函数的 $u(0)$ 可任取，所以它恒消失当且仅当 $v(1)=e^{i\theta}v(0)$，恰与原定义域相同。解 $-iu'=\lambda u$ 得 $u(x)=u(0)e^{i\lambda x}$，端点关系给 $\lambda=\theta+2\pi k$、$k\in\mathbb Z$。相应向量 $e^{i(\theta+2\pi k)x}$ 是标准 Fourier 基乘一个模为一的函数，故为完备正交基。
+**解。** 新定义域包含稠密的 $C_c^\infty(0,1)$；紧支撑光滑测试仍给伴随向量在 $H^1$，其作用是 $-iv'$。对一般 $u$ 积分分部，边界项是 $-i u(0)(e^{i\theta}\overline{v(1)}-\overline{v(0)})$。测试函数的 $u(0)$ 可任取（取 $u(x)=c e^{i\theta x}$），所以它恒消失当且仅当 $v(1)=e^{i\theta}v(0)$，恰与原定义域相同。解 $-iu'=\lambda u$ 得 $u(x)=u(0)e^{i\lambda x}$，端点关系给 $\lambda=\theta+2\pi k$、$k\in\mathbb Z$。相应向量 $e^{i(\theta+2\pi k)x}$ 是标准 Fourier 基 $\{e^{2\pi ikx}:k\in\mathbb Z\}$ 乘一个模为一的函数，故为完备正交基。这里使用 Fourier 系在 $L^2(0,1)$ 中完备的标准结论；也可由圆周上的 Stone–Weierstrass 定理（三角多项式共轭封闭、含常数且分离点）及连续周期函数在 $L^2(0,1)$ 中的稠密性得到，后者因为包含 $C_c^\infty(0,1)$。
 
 </div>
 
 <div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
 
-**解。** 若 $\delta=\inf_n|a_n-z|>0$，给定 $f\in\ell^2$，逐项解 $u_n=f_n/(a_n-z)$。它是 $L^2$ 意义下的平方可和序列，且 $|a_n/(a_n-z)|\le1+|z|/\delta$ 保证 $u$ 在算子域；逆有界且唯一。若 $\delta=0$，要么某个 $a_n=z$ 直接给非零核，要么找标准基向量序列使 $\|(A-zI)e_n\|\to0$，与有界逆的下界矛盾。故谱是序列值的闭包。若实聚点 $z$ 不等于任一 $a_n$，逐项本征方程只容许零向量，例如 $a_n=1/n$ 时的 $z=0$。
+**解。** 最大对角域包含所有有限支撑序列，故稠密；如 17.1 的逐坐标伴随测试所示，实系数保证 $A^*=A$。若 $\delta=\inf_n|a_n-z|>0$，给定 $f\in\ell^2$，逐项解 $u_n=f_n/(a_n-z)$。它属于 $\ell^2$，且 $|a_n/(a_n-z)|\le1+|z|/\delta$ 保证 $u$ 在算子域；逆有界且唯一。若 $\delta=0$，要么某个 $a_n=z$ 直接给非零核，要么找标准基向量序列使 $\|(A-zI)e_n\|\to0$，与有界逆的下界矛盾。故谱是序列值的闭包。若实聚点 $z$ 不等于任一 $a_n$，逐项本征方程只容许零向量，例如 $a_n=1/n$ 时的 $z=0$。
 
 </div>
 
