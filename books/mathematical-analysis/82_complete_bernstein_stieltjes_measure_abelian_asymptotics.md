@@ -11,7 +11,7 @@ F(x)=a+bx+I(x),\qquad
 I(x)=\int_{(0,\infty)}\frac{x}{x+s}\,d\rho(s),
 $$
 
-其中 $a,b\ge0$，$\rho$ 为正测度且 $\int(1+s)^{-1}d\rho(s)<\infty$。记其累积质量 $R(t)=\rho((0,t])$，对每个有限 $t$ 此质量有限，且 $R$ 非减。由
+其中 $a,b\ge0$，$\rho$ 为 $(0,\infty)$ 上的正 Borel 测度且 $\int(1+s)^{-1}d\rho(s)<\infty$。记其累积质量 $R(t)=\rho((0,t])$，对 $0<t<\infty$，有 $R(t)\le(1+t)\int(1+s)^{-1}d\rho(s)<\infty$，且 $R$ 非减。因此 $\rho$ 是 $\sigma$-有限测度。由
 
 $$
 \frac{x}{x+s}=\int_s^\infty\frac{x}{(x+t)^2}\,dt
@@ -36,7 +36,7 @@ $$
 \frac{R(xu)}{R(x)}\longrightarrow u^\alpha\qquad(u>0)
 $$
 
-当 $x$ 沿指定方向趋近端点。采用第48章的单调二进尺度估计。任给 $\epsilon>0$，在相应端点充分小的邻域内，相邻二进尺度满足
+当 $x$ 沿指定方向趋近端点。采用第48章的单调二进尺度估计。任给 $0<\epsilon<\min(\alpha,1-\alpha)$，在相应端点充分靠近该端点的尺度区域内，相邻二进尺度满足
 
 $$
 2^{\alpha-\epsilon}\le R(2y)/R(y)\le2^{\alpha+\epsilon}.
@@ -52,7 +52,7 @@ u^{\alpha+\epsilon},&u\ge1.
 \end{cases}
 $$
 
-例如 $u\ge1$ 时以 $2^j\le u<2^{j+1}$ 确定相邻二进尺度，使用单调性和 $j+1$ 次上界；$u\le1$ 时以 $2^{-j-1}<u\le2^{-j}$ 确定相邻二进尺度，用单调性和 $j$ 次反向迭代下界。无穷端可选择阈值大于原有效尺度界的两倍，零端可选择阈值小于其一半，确保所需多一步的二进点仍处于有效范围。
+例如 $u\ge1$ 时以 $2^j\le u<2^{j+1}$ 确定相邻二进尺度，使用单调性和 $j+1$ 次上界；$u\le1$ 时以 $2^{-j-1}<u\le2^{-j}$ 确定相邻二进尺度，用单调性和 $j$ 次下界的反向迭代。由 $j+1\le 1+\log_2u$（$u\ge1$）及 $2^{-j}<2u$（$u\le1$），可取统一常数 $C=2^{\alpha+\epsilon}$。若原比值界在 $y\ge T_0$（或 $0<y\le T_0$）有效，则取 $x,xu\ge2T_0$（或 $x,xu\le T_0/2$），所有必要的分母尺度均在有效区域。
 
 同一二进尺度估计还给出下列端点增长界：无穷端 $R(x)\to\infty$ 且 $R(x)/x\to0$；零端 $R(x)\to0$ 且 $x/R(x)\to0$。例如选择 $\epsilon<\min(\alpha,1-\alpha)$，在无穷端固定一个起始尺度 $y_0$，比较 $R(x)$ 与 $R(y_0)$ 的二进幂得 $C_1x^{\alpha-\epsilon}\le R(x)\le C_2x^{\alpha+\epsilon}$；在零端反向比较同一起始尺度可得 $C_1x^{\alpha+\epsilon}\le R(x)\le C_2x^{\alpha-\epsilon}$。常数可随起始尺度改变。
 
@@ -65,7 +65,7 @@ $$
 C_\alpha=\Gamma(1+\alpha)\Gamma(1-\alpha).}
 $$
 
-**证明。** 用第82.1节的公式，将 $I(x)$ 除以 $R(x)$；对固定 $u>0$，被积函数趋于 $u^\alpha/(1+u)^2$。固定充分大的适用尺度阈值 $T$。在 $xu\ge T$ 时使用 82.2 的二进上界，选 $\epsilon<\min(\alpha,1-\alpha)$，则可用函数
+**证明。** 用第82.1节的公式，将 $I(x)$ 除以 $R(x)$；对固定 $u>0$，被积函数趋于 $u^\alpha/(1+u)^2$。固定充分大的适用尺度阈值 $T$。取 $x\ge T$，在 $xu\ge T$ 时使用 82.2 的二进上界，选 $\epsilon<\min(\alpha,1-\alpha)$，则可用函数
 
 $$
 C\,\frac{u^{\alpha-\epsilon}\mathbf1_{(0,1]}(u)+
@@ -85,7 +85,7 @@ $$
 
 ## 82.4 零端的 Abel 渐近公式
 
-若 $R$ 在零端而非无穷端正则变化，指数仍为 $\alpha\in(0,1)$，则相同公式成立于 $x\downarrow0$。证明中固定充分小的阈值 $T>0$，对 $xu\le T$ 的部分使用零端二进控制，仍得相同的可积主控与点态极限。对剩余部分 $t=xu>T$，积分误差为
+若 $R$ 在零端正则变化（无须对无穷端的正则变化作任何假设），指数仍为 $\alpha\in(0,1)$，则相同公式成立于 $x\downarrow0$。证明中固定充分小的阈值 $T>0$，当 $x\le T$ 时，对 $xu\le T$ 的部分使用零端二进控制，仍得相同的可积主控与点态极限。对剩余部分 $t=xu>T$，积分误差为
 
 $$
 \frac1{R(x)}\int_T^\infty\frac{xR(t)}{(x+t)^2}dt

@@ -26,7 +26,7 @@ $$
 =\int_{\mathbb R}K(u)\eta(t+u)\,du.}
 $$
 
-核 $K$ 是对称的非负概率密度：$K(-u)=K(u)$，且它是 $e^u/(1+e^u)$ 的导数，因此积分为一。于是 $0\le g'\le1$。此外 $K$ 在负半轴递增、正半轴递减，$K(0)=1/4$，$K(\pm\infty)=0$，故 $\int_{\mathbb R}|K'(u)|du=1/2$。
+核 $K$（Logistic 密度）是对称的非负概率密度：$K(-u)=K(u)$，且它是 $e^u/(1+e^u)$ 的导数，因此积分为一。于是 $0\le g'\le1$。此外 $K$ 在负半轴递增、正半轴递减，$K(0)=1/4$，$K(\pm\infty)=0$，故 $\int_{\mathbb R}|K'(u)|du=1/2$。
 
 改写为 $g'(t)=\int K(v-t)\eta(v)dv$，利用平移差估计与 $|\eta|\le1$，
 
@@ -49,7 +49,7 @@ $$
 \frac{F(ax)}{F(x)}\longrightarrow a^\alpha\qquad(x\to\infty).
 $$
 
-在零处的正则变化则把 $x\to\infty$ 改为 $x\downarrow0$。对 $\alpha\in\mathbb R$，令 $h=\log a$，这等价于 $g(t+h)-g(t)\to \alpha h$，极限方向分别为 $t\to\infty$ 或 $t\to-\infty$。
+在零处的正则变化则把 $x\to\infty$ 改为 $x\downarrow0$。设 $F$ 在相应端点邻域内为正。对 $\alpha\in\mathbb R$，令 $h=\log a$，这等价于 $g(t+h)-g(t)\to \alpha h$，极限方向分别为 $t\to\infty$ 或 $t\to-\infty$。
 
 **定理 80.1。** 对非零完全 Bernstein 函数，两种方向中任取一种，以下等价：
 
@@ -72,7 +72,7 @@ $$
 
 ## 80.3 相位密度的充分条件
 
-若 $\xi(s)\to\alpha$ 随 $s\to\infty$，则 $\eta(t+u)\to\alpha$ 对每个固定 $u$ 成立；由 $K$ 可积及相位有界，应用支配收敛定理得到 $g'(t)\to\alpha$。若 $\xi(s)\to\alpha$ 随 $s\downarrow0$，同理对应 $t\to-\infty$。由于密度只在几乎处处意义下确定，条件应理解为存在有此普通极限的可测版本（或等价的本质极限）。
+若 $\xi(s)\to\alpha$ 随 $s\to\infty$，则 $\eta(t+u)\to\alpha$ 对每个固定 $u$ 成立（取具有所述普通极限的代表元）；由 $K$ 可积及相位有界，应用支配收敛定理得到 $g'(t)\to\alpha$。若 $\xi(s)\to\alpha$ 随 $s\downarrow0$，同理对应 $t\to-\infty$。由于密度只在几乎处处意义下确定，条件应理解为存在有此普通极限的可测版本（即相应端点的本质极限存在；可在一个零测集上重新定义密度以取得普通极限）。
 
 例如对 $\xi(s)=\mathbf1_{(a,b)}(s)$，$0<a<b<\infty$，指数表示给
 
@@ -90,7 +90,7 @@ $$
 \xi(s)=\frac12+\frac12\sin((\log s)^2)\qquad(s>0).
 $$
 
-它连续且在 $[0,1]$ 内，由第七十八章的指数表示定义一个非零完全 Bernstein 函数。此相位在两个端点均无极限，也无本质极限：可令 $(\log s)^2$ 分别等于 $\pi/2+2\pi n$ 与 $3\pi/2+2\pi n$，且在这些点的邻域内保持接近相应极值的函数值；邻域具有正 Lebesgue 测度。
+它连续且在 $[0,1]$ 内，按第七十八章的指数表示，给定任意 $F(1)>0$ 即确定一个非零完全 Bernstein 函数。此相位在两个端点均无极限，也无本质极限：可令 $(\log s)^2$ 分别等于 $\pi/2+2\pi n$ 与 $3\pi/2+2\pi n$，且在这些点的邻域内保持接近相应极值的函数值；邻域具有正 Lebesgue 测度。
 
 然而对数斜率为
 
@@ -99,7 +99,7 @@ g'(t)=\frac12+\frac12\operatorname{Im}\left(
 e^{it^2}\int_{\mathbb R}K(u)e^{iu^2}e^{2itu}du\right).
 $$
 
-积分中的 $K(u)e^{iu^2}$ 属于 $L^1(\mathbb R)$，由 Riemann–Lebesgue 引理随 $|t|\to\infty$ 趋于零。也可直接证明：先截去 $|u|>R$ 的尾部使其积分任意小，再对有限区间中的光滑振幅作分部积分得到 $O_R(1/|t|)$。所以 $g'(t)\to1/2$ 在两个端点均成立。由定理 80.1，$F$ 在零端和无穷端都以指数 $1/2$ 正则变化，尽管未经平滑的相位没有极限。此例表明，正实轴对数斜率的端点极限不能直接确定负实轴相位密度是否收敛。
+积分中的 $K(u)e^{iu^2}$ 属于 $L^1(\mathbb R)$，由 Riemann–Lebesgue 引理，其在频率 $2t$ 的 Fourier 积分随 $|t|\to\infty$ 趋于零。也可直接证明：先截去 $|u|>R$ 的尾部使其积分任意小，再对有限区间中的光滑振幅作分部积分得到 $O_R(1/|t|)$。所以 $g'(t)\to1/2$ 在两个端点均成立。由定理 80.1，$F$ 在零端和无穷端都以指数 $1/2$ 正则变化，尽管未经平滑的相位没有极限。此例表明，正实轴对数斜率的端点极限不能直接确定负实轴相位密度是否收敛。
 
 ## 80.5 习题
 

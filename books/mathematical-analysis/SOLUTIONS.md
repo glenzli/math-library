@@ -4523,7 +4523,7 @@ $$
 \arg F(-t+iy)=\int_\mathbb R\frac{y\widetilde\xi(t+v)}{v^2+y^2}dv,
 $$
 
-其中 $\widetilde\xi$ 是密度在负参数处的零延拓。若 $t$ 为其 Lebesgue 点，记 $h(v)=|\widetilde\xi(t+v)-\widetilde\xi(t)|$。给定 $\epsilon>0$，取充分小的 $\rho>0$，使 $\int_{-r}^{r}h(v)dv\le\epsilon r$ 对所有 $r\le2\rho$ 成立。对 $y<\rho$，在 $|v|\le y$ 的部分，误差积分不超过 $y^{-1}\epsilon y=\epsilon$。在每个环带 $2^j y<|v|\le2^{j+1}y$ 与 $|v|\le\rho$ 的交上，其核不超过 $2^{-2j}/y$，而 $h$ 积分不超过 $\epsilon 2^{j+1}y$，故合计上界 $2\epsilon\sum_{j\ge0}2^{-j}=4\epsilon$。注意最后一个非空环带的外半径不超过 $2\rho$。在 $|v|>\rho$ 的部分，由 $h\le1$，核积分不超过 $2y/\rho$。因此总误差的上极限至多 $5\epsilon$，令 $\epsilon\downarrow0$ 得零。因为归一前的核总积分为 $\pi$，所求极限即 $\pi\widetilde\xi(t)=\pi\xi(t)$。Lebesgue 微分定理保证几乎所有正 $t$ 是这种点。
+其中 $\widetilde\xi$ 是 $[0,1]$ 值密度在非正参数处的零延拓。若 $t$ 为其 Lebesgue 点，记 $h(v)=|\widetilde\xi(t+v)-\widetilde\xi(t)|$。给定 $\epsilon>0$，取充分小的 $\rho>0$，使 $\int_{-r}^{r}h(v)dv\le\epsilon r$ 对所有 $r\le2\rho$ 成立。对 $y<\rho$，在 $|v|\le y$ 的部分，误差积分不超过 $y^{-1}\epsilon y=\epsilon$。在每个环带 $2^j y<|v|\le2^{j+1}y$ 与 $|v|\le\rho$ 的交上，其核不超过 $2^{-2j}/y$，而 $h$ 积分不超过 $\epsilon 2^{j+1}y$，故合计上界 $2\epsilon\sum_{j\ge0}2^{-j}=4\epsilon$。注意最后一个非空环带的外半径不超过 $2\rho$。在 $|v|>\rho$ 的部分，由 $h\le1$，核积分不超过 $2y/\rho$。因此总误差的上极限至多 $5\epsilon$，令 $\epsilon\downarrow0$ 得零。因为归一前的核总积分为 $\pi$，所求极限即 $\pi\widetilde\xi(t)=\pi\xi(t)$。Lebesgue 微分定理保证几乎所有正 $t$ 是这种点。
 
 </div>
 
@@ -4537,19 +4537,19 @@ $$
 =(k+1)!\int_0^\infty\frac{\xi(s)}{(s+t)^{k+2}}ds\ge0.
 $$
 
-这正是完全单调性。由 $0\le\xi\le1$ 及 $\int_0^\infty(s+t)^{-2}ds=1/t$，得 $0\le tF'/F\le1$。若下界在某个 $t$ 取等，则严格正核与非负密度的积分为零，推出 $\xi=0$ 几乎处处；反向显然。对上界取等情形，类似地将密度替换为 $1-\xi$，推出 $\xi=1$ 几乎处处。由第78章，两者分别为 $F=c$ 和 $F=ct$。对 $\lambda\ge1$，将不等式 $0\le(\log F)'(u)\le1/u$ 从 $t$ 到 $\lambda t$，得到 $0\le\log[F(\lambda t)/F(t)]\le\log\lambda$，指数化即 $F(t)\le F(\lambda t)\le\lambda F(t)$。
+这正是完全单调性。由 $0\le\xi\le1$ 及 $\int_0^\infty(s+t)^{-2}ds=1/t$，得 $0\le tF'/F\le1$。若下界在某个 $t$ 取等，则严格正核与非负密度的积分为零，推出 $\xi=0$ 几乎处处；反向显然。对上界取等情形，类似地将密度替换为 $1-\xi$，推出 $\xi=1$ 几乎处处。由第78章，两者分别为 $F=c$ 和 $F=ct$，其中 $c>0$。对 $\lambda\ge1$，将不等式 $0\le(\log F)'(u)\le1/u$ 在 $[t,\lambda t]$ 上积分，得到 $0\le\log[F(\lambda t)/F(t)]\le\log\lambda$，取指数即得 $F(t)\le F(\lambda t)\le\lambda F(t)$。若 $\lambda>1$，任一侧取等都要求相应连续非负差函数在区间上积分为零，故由上述等号条件知 $F=c$ 或 $F=ct$；$\lambda=1$ 时恒取等。
 
 </div>
 
 <div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
 
-对于上半平面点，由第78章计算得 $0\le\arg F(z)\le\int_0^\infty y/((s+x)^2+y^2)ds=\arg z$。下半平面由共轭对称得 $\arg z\le\arg F(z)\le0$，在正轴辐角等于零，所以关于正实轴对称的扇区映入自身。对非零 $F,G$，若 $\xi_F+\xi_G\le1$ 几乎处处，指数表示相乘后归一化值为 $F(1)G(1)$，密度为非负且不超过一的 $\xi_F+\xi_G$，故 $FG$ 完全 Bernstein。若它是完全 Bernstein，则主值对数 $\log(FG)$ 和 $\log F+\log G$ 在正轴上相等，并在割平面解析，故恒等。第一题在共同满测度集合上给边界相位相加，从而 $\xi_{FG}=\xi_F+\xi_G$，后者必须不超过一。对比值，若 $\xi_F\ge\xi_G$，差在 $[0,1]$，可按同样方法将指数式相除证明充分性；若 $F/G$ 完全 Bernstein，其主值对数与 $\log F-\log G$ 在正实轴上相等，继而由恒等定理在割平面上相等，由边界相位关系得 $\xi_{F/G}=\xi_F-\xi_G\ge0$。这证明两项充要判据。
+设 $z=x+iy$、$y>0$。由第78章计算得 $0\le\arg F(z)\le\int_0^\infty y/((s+x)^2+y^2)ds=\arg z$。下半平面由共轭对称得 $\arg z\le\arg F(z)\le0$，在正轴辐角等于零，所以关于正实轴对称的扇区映入自身。对非零 $F,G$，若 $\xi_F+\xi_G\le1$ 几乎处处，指数表示相乘后归一化值为 $F(1)G(1)$，密度为非负且不超过一的 $\xi_F+\xi_G$，故 $FG$ 完全 Bernstein。若它是完全 Bernstein，则主值对数 $\log(FG)$ 和 $\log F+\log G$ 在正轴上相等，并在割平面全纯，故由恒等定理恒等。第一题在共同满测度集合上给边界相位相加，从而 $\xi_{FG}=\xi_F+\xi_G$，后者必须不超过一。对比值，若 $\xi_F\ge\xi_G$，差在 $[0,1]$，可按同样方法将指数式相除证明充分性；若 $F/G$ 完全 Bernstein，其主值对数与 $\log F-\log G$ 在正实轴上相等，继而由恒等定理在割平面上相等，由边界相位关系得 $\xi_{F/G}=\xi_F-\xi_G\ge0$。这证明两项充要判据。
 
 </div>
 
 <div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
 
-由第78章，$\log t$ 的指数密度恒为一，因此 $t/F(t)$ 的密度是 $1-\xi_F$（归一化值为 $1/F(1)$）。因为仍在 $[0,1]$ 内，按表示定理它完全 Bernstein。对 $F^{1-\theta}G^\theta$，密度为 $(1-\theta)\xi_F+\theta\xi_G$，归一值为 $F(1)^{1-\theta}G(1)^\theta$。只要 $0\le\theta\le1$，密度仍属于 $[0,1]$，故几何均值总保持该类。对任意 $r>0$，若 $r\xi_F\le1$ 几乎处处，指数式直接说明 $F^r$（正实轴上实幂的解析延拓）完全 Bernstein；反之若 $F^r$ 属于该类，其主值对数与 $r\log F$ 在正实轴上相等，继而由恒等定理在割平面上相等，由习题 79.1 的边界相位公式知其密度必须为 $r\xi_F$，故 $r\xi_F\le1$ 为必要条件。特别 $0<r\le1$ 总满足，但更大的指数是否允许取决于该密度的上界。
+由第78章，$\log t$ 的指数密度恒为一，因此 $t/F(t)$ 的密度是 $1-\xi_F$（归一化值为 $1/F(1)$）。因为仍在 $[0,1]$ 内，按表示定理它完全 Bernstein。对 $F^{1-\theta}G^\theta$，密度为 $(1-\theta)\xi_F+\theta\xi_G$，归一值为 $F(1)^{1-\theta}G(1)^\theta$。只要 $0\le\theta\le1$，密度仍属于 $[0,1]$，故几何均值总保持该类。对任意 $r>0$，若 $r\xi_F\le1$ 几乎处处，指数式直接说明 $F^r$（正实轴上实幂的解析延拓）完全 Bernstein；反之若 $F^r$ 属于该类，其主值对数与 $r\log F$ 在正实轴上相等，继而由恒等定理在割平面上相等，由习题 79.1 的边界相位公式知其密度必须为 $r\xi_F$，故 $r\xi_F\le1$ 为必要条件。特别地，$0<r\le1$ 总满足，但更大的指数是否允许取决于该密度的上界。
 
 </div>
 
@@ -4604,7 +4604,7 @@ $$
 
 <div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
 
-令 $t=\log x$，$g(t)=\log F(e^t)$，其导数就是所讨论的对数斜率 $xF'(x)/F(x)$。若 $g'(t)\to\alpha$ 沿 $t\to\infty$ 或 $t\to-\infty$，则对固定 $h=\log a$，由有向积分
+设 $F$ 为非零完全 Bernstein 函数，令 $t=\log x$，$g(t)=\log F(e^t)$，其导数就是所讨论的对数斜率 $xF'(x)/F(x)$。若 $g'(t)\to\alpha$ 沿 $t\to\infty$ 或 $t\to-\infty$，则对固定 $h=\log a$，由有向积分
 
 $$
 \log\frac{F(ax)}{F(x)}=g(t+h)-g(t)=\int_0^h g'(t+v)dv\longrightarrow\alpha h.
@@ -4645,7 +4645,7 @@ g'(t)=\frac12+\frac12\operatorname{Im}\left[e^{it^2}
 \int_\mathbb R K(u)e^{iu^2}e^{2itu}du\right].
 $$
 
-令 $H(u)=K(u)e^{iu^2}$，有 $\int|H|=\int K=1$。取 $R$ 足够大使 $|u|>R$ 部分的绝对积分小于 $\epsilon$；在 $[-R,R]$ 内，$H$ 光滑，分部积分给
+令 $H(u)=K(u)e^{iu^2}$，有 $\int|H|=\int K=1$。取 $R$ 足够大使 $|u|>R$ 部分的绝对积分小于 $\epsilon$；在 $[-R,R]$ 内，$H$ 连续可微，分部积分给
 
 $$
 \left|\int_{-R}^R H(u)e^{2itu}du\right|
@@ -4661,7 +4661,7 @@ $$
 
 <div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
 
-对固定 $x>0$，先在有限上限 $R$ 下积分：
+设 $F$ 为非零完全 Bernstein 函数、$u=\xi-\alpha$。对固定 $x>0$，先在有限上限 $R$ 下积分：
 
 $$
 \int_0^R\left(\frac1{1+s}-\frac1{x+s}\right)ds
@@ -4757,7 +4757,7 @@ $$
 =\frac{x}{x+s}.
 $$
 
-将这个非负积分代入 $I(x)$，交换正测度积分与 Lebesgue 积分可应用 Tonelli 定理：
+由加权条件，$\rho((0,R])\le(1+R)\int(1+s)^{-1}d\rho(s)<\infty$，故 $\rho$ 是 $\sigma$-有限测度。将上述非负积分代入 $I(x)$，交换正测度积分与 Lebesgue 积分可应用 Tonelli 定理：
 
 $$
 I(x)=\int_0^\infty\frac{x}{(x+t)^2}\rho((0,t])dt
@@ -4794,7 +4794,7 @@ $$
 
 <div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
 
-由第一题，$I(x)/R(x)=\int_0^\infty [R(xu)/R(x)](1+u)^{-2}du$。固定充分大的阈值 $T$。在 $xu\ge T$ 的部分，用第二题的幂比较，有统一主控
+由第一题，$I(x)/R(x)=\int_0^\infty [R(xu)/R(x)](1+u)^{-2}du$。固定充分大的阈值 $T$ 并令 $x\ge T$。在 $xu\ge T$ 的部分，用第二题的幂比较，有统一主控
 
 $$
 C(1+u)^{-2}\begin{cases}
@@ -4816,7 +4816,7 @@ Beta 参数之和为二，分母 $\Gamma(2)=1$，所以常数即 $C_\alpha$。
 
 <div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
 
-在零端固定充分小的 $T>0$，用第二题的幂控制 $xu\le T$ 部分。其可积主控与上一题完全相同，对固定 $u$ 被积函数仍趋于 $u^\alpha/(1+u)^2$。剩余部分令 $t=xu$，则
+在零端固定充分小的 $T>0$ 且令 $x\le T$，用习题 82.2 的幂界控制 $xu\le T$ 的部分。其可积主控与上一题完全相同，对固定 $u$ 被积函数仍趋于 $u^\alpha/(1+u)^2$。剩余部分令 $t=xu$，则
 
 $$
 \frac{x}{R(x)}\int_T^\infty\frac{R(t)}{(x+t)^2}dt
@@ -4890,7 +4890,7 @@ $$
 
 <div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
 
-对任意向指定端点的尺度序列，因 $\tau_x$ 均为紧区间 $[0,1]$ 上的概率，可抽取弱收敛子列。第一题中的测试均连续有界，所以子列极限的每个测试积分值均为 $\lambda^\alpha$。由第二题唯一性，此极限必为 $\tau_*$。若任一有界连续测试在整个尺度趋近中不收敛到 $\tau_*$ 的积分，存在误差始终远离零的尺度序列；取收敛子列后立即矛盾。因此所有测试积分均收敛，得到 $\tau_x\Rightarrow\tau_*$。
+对任意向指定端点的尺度序列，$\tau_x$ 均为紧区间 $[0,1]$ 上的概率，由弱序列紧性可抽取弱收敛子列（第74章的连续测试函数对角抽取与 Riesz 表示定理）。第一题中的测试均连续有界，所以子列极限的每个测试积分值均为 $\lambda^\alpha$。由第二题唯一性，此极限必为 $\tau_*$。若任一有界连续测试在整个尺度趋近中不收敛到 $\tau_*$ 的积分，存在误差始终远离零的尺度序列；取收敛子列后立即矛盾。因此所有测试积分均收敛，得到 $\tau_x\Rightarrow\tau_*$。
 
 由定义及 $t\in(0,1]$ 等价于 $y\in[1/2,1)$，有
 
@@ -4913,9 +4913,9 @@ $$
 
 <div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
 
-从有理核表示看，$F$ 非减。若它在无穷端以 $\alpha\in(0,1)$ 正则变化，则用第82章的二进比较（同样适用于具有相应正则变化性质的一般非减函数），得 $F(x)\to\infty$ 及 $F(x)/x\to0$。若 $b>0$，由 $F(x)\ge bx$ 得 $F(x)/x\ge b$，矛盾，故 $b=0$。常数 $a$ 与 $F$ 的比值趋零，故 $I=F-a\sim F$，也具有指数 $\alpha$。第三题给 $R\sim I/C_\alpha\sim F/C_\alpha$。
+从有理核表示看，$F$ 非减。若它在无穷端以 $\alpha\in(0,1)$ 正则变化，则用第82章的二进比较（同样适用于具有相应正则变化性质的一般非减函数），得 $F(x)\to\infty$ 及 $F(x)/x\to0$。若 $b>0$，由 $F(x)\ge bx$ 得 $F(x)/x\ge b$，矛盾，故 $b=0$。常数 $a$ 与 $F$ 的比值趋零，故 $I=F-a\sim F$，$I$ 最终为正且以指数 $\alpha$ 正则变化，所以 $\rho\ne0$。第三题给 $R\sim I/C_\alpha\sim F/C_\alpha$。
 
-若在零端正则变化，则二进比较给 $F(x)\to0$、$x/F(x)\to0$。由 $F(x)\ge a$ 可知 $a=0$；又 $bx/F(x)\to0$，所以 $I=F-bx\sim F$，仍由第三题得到 $R\sim F/C_\alpha$。可见必须区分这两个端点才能对相应的非积分项作正确处理。
+若在零端正则变化，则二进比较给 $F(x)\to0$、$x/F(x)\to0$。由 $F(x)\ge a$ 可知 $a=0$；又 $bx/F(x)\to0$，所以 $I=F-bx\sim F$，因此 $I$ 最终为正且具有同一指数、$\rho\ne0$，再由习题 83.3 得到 $R\sim F/C_\alpha$。可见必须区分这两个端点才能对相应的非积分项作正确处理。
 
 </div>
 
@@ -4942,7 +4942,7 @@ $$
 
 <div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
 
-因 $\lambda=2$ 时慢变比趋一且 $R$ 非减，对固定 $0<\epsilon<1$，在相应端点的有效区域内有 $1\le R(2y)/R(y)\le2^\epsilon$。$0<u\le1$ 时 $R(xu)/R(x)\le1$。$u>1$ 时取 $2^j\le u<2^{j+1}$；只要分母尺度 $x,2x,\ldots,2^jx$ 均有效，单调性及相邻比迭代给 $R(xu)/R(x)\le2^{(j+1)\epsilon}\le2^\epsilon u^\epsilon$。在无穷端若 $x$ 已足够大即对所有 $u>1$ 成立；在零端取有效区间 $0<y\le T$ 后，对 $xu\le T$ 的部分成立。对零端，选 $T$ 使 $R(T/2)>0$，对 $0<x<T/2$ 取 $n$ 使 $T/2<2^nx\le T$，则 $R(T/2)\le R(2^nx)\le2^{n\epsilon}R(x)$。因此 $R(x)\ge R(T/2)(x/T)^\epsilon$，$x/R(x)\le Cx^{1-\epsilon}\to0$。
+设 $R$ 在讨论的端点附近严格为正，因 $\lambda=2$ 时慢变比趋一且 $R$ 非减，对固定 $0<\epsilon<1$，在相应端点的有效区域内有 $1\le R(2y)/R(y)\le2^\epsilon$。$0<u\le1$ 时 $R(xu)/R(x)\le1$。$u>1$ 时取 $2^j\le u<2^{j+1}$；只要分母尺度 $x,2x,\ldots,2^jx$ 均有效，单调性及相邻比迭代给 $R(xu)/R(x)\le2^{(j+1)\epsilon}\le2^\epsilon u^\epsilon$。在无穷端若 $x$ 已足够大即对所有 $u>1$ 成立；在零端取有效区间 $0<y\le T$ 后，对 $xu\le T$ 的部分成立。对零端，选 $T$ 使 $R(T/2)>0$，对 $0<x<T/2$ 取 $n$ 使 $T/2<2^nx\le T$，则 $R(T/2)\le R(2^nx)\le2^{n\epsilon}R(x)$。因此 $R(x)\ge R(T/2)(x/T)^\epsilon$，$x/R(x)\le Cx^{1-\epsilon}\to0$。
 
 </div>
 
@@ -4966,7 +4966,7 @@ $$
 
 <div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
 
-利用第83章定义的紧化概率，有 $\int2/(1+y)d\tau_x=I(2x)/I(x)\to1$。而 $1-y\le2(2/(1+y)-1)$ 对 $0\le y\le1$ 成立，所以 $\int(1-y)d\tau_x\to0$；从 $\delta\,\tau_x([0,1-\delta])\le\int(1-y)d\tau_x$ 得概率质量向 $y=1$ 集中。对任一有界函数 $h$，若在 $1$ 连续，则在靠近 $1$ 时 $h$ 与 $h(1)$ 的差可任意小，其余区域的概率趋于零，所以 $\int h\,d\tau_x\to h(1)$。尤其这给弱收敛 $\tau_x\Rightarrow\delta_1$，且可应用到恢复函数 $h=\mathbf1_{[1/2,1]}(y)/y$（在零处定义为零）。因为它有界、在 $y=1$ 处连续且 $h(1)=1$，$R(x)/I(x)\to1$。$I$ 严格正，所以 $R$ 最终正，并与 $I$ 具有相同慢变性。
+利用第83章定义的紧化概率，有 $\int2/(1+y)d\tau_x=I(2x)/I(x)\to1$。而 $1-y\le2(2/(1+y)-1)$ 对 $0\le y\le1$ 成立，所以 $\int(1-y)d\tau_x\to0$；对于 $0<\delta\le1$，由 $\delta\,\tau_x([0,1-\delta])\le\int(1-y)d\tau_x$ 得概率质量向 $y=1$ 集中。对任一有界 Borel 函数 $h$，若在 $1$ 连续，则在靠近 $1$ 时 $h$ 与 $h(1)$ 的差可任意小，其余区域的概率趋于零，所以 $\int h\,d\tau_x\to h(1)$。尤其这给弱收敛 $\tau_x\Rightarrow\delta_1$，且可应用到恢复函数 $h=\mathbf1_{[1/2,1]}(y)/y$（在零处定义为零）。因为它有界、在 $y=1$ 处连续且 $h(1)=1$，$R(x)/I(x)\to1$。$I$ 严格正，所以 $R$ 最终正，并与 $I$ 具有相同慢变性。
 
 </div>
 
@@ -4990,7 +4990,7 @@ $$
 R(x)=\int_{\log(1/x)}^\infty v^{-2}dv=\frac1{\log(1/x)}.
 $$
 
-总质量为一，故表示可积。固定 $u>0$，在足够小的 $x$ 下
+总质量为一且 $(1+s)^{-1}\le1$，故满足表示测度的加权可积条件。固定 $u>0$，在足够小的 $x$ 下
 
 $$
 \frac{R(xu)}{R(x)}=\frac{\log(1/x)}{\log(1/x)-\log u}\to1,
