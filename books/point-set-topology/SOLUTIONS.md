@@ -44,13 +44,13 @@ $$
 
 **解答 2.2.** 若 $x\in U$ 且 $U$ 在实数中开，取 $r>0$ 使 $(x-r,x+r)\subseteq U$。由有理数的稠密性，可选有理数 $a,b$ 满足 $x-r<a<x<b<x+r$。于是 $(a,b)$ 是含 $x$ 且包含于 $U$ 的基成员。
 
-设 $\mathcal U$ 是一个开覆盖。对每个包含于某个 $U\in\mathcal U$ 的有理端点开区间 $B$，选取一个这样的 $U_B$。此类基开区间至多可数，选择也只涉及至多可数个成员。任取 $x\in\mathbb R$，先取含 $x$ 的 $U$，再取其中包含 $x$ 的基成员 $B$。由此有 $x\in U_B$，故所选 $U_B$ 覆盖 $\mathbb R$。
+设 $\mathcal U$ 是一个开覆盖。对每个包含于某个 $U\in\mathcal U$ 的有理端点开区间 $B$，选取一个这样的 $U_B$。此类基开区间至多可数，这一步使用可数选择。任取 $x\in\mathbb R$，先取含 $x$ 的 $U$，再取其中包含 $x$ 的基成员 $B$。由此有 $x\in U_B$，故所选 $U_B$ 覆盖 $\mathbb R$。
 
 </div>
 
 <div data-mb-solution="topology-open-classifier-answer" data-mb-for="topology-open-classifier">
 
-**解答 2.3.** 对任意 $x\in X$，$(\chi_V\circ f)(x)=1$ 当且仅当 $f(x)\in V$。所以 $\chi_V\circ f=\chi_{f^{-1}(V)}$，且由连续性，所对应的开集为 $f^{-1}(V)$。若每个这样的复合都连续，则对每个开集 $V$，取目标开集 $\{1\}\subseteq S$ 的逆像可知 $f^{-1}(V)$ 开，故 $f$ 连续。
+**解答 2.3.** 先设 $f$ 连续，则复合映射 $\chi_V\circ f$ 连续。对任意 $x\in X$，$(\chi_V\circ f)(x)=1$ 当且仅当 $f(x)\in V$。所以 $\chi_V\circ f=\chi_{f^{-1}(V)}$，且由连续性，所对应的开集为 $f^{-1}(V)$。若每个这样的复合都连续，则对每个开集 $V$，取目标开集 $\{1\}\subseteq S$ 的逆像可知 $f^{-1}(V)$ 开，故 $f$ 连续。
 
 </div>
 
@@ -110,13 +110,13 @@ $$
 
 <div data-mb-solution="countability-countable-dense-answer" data-mb-for="countability-countable-dense">
 
-**解答 5.2.** 从每个非空基成员中选一点，所得子集至多可数。每个非空开集含一个非空基开集，从而与所取子集相交。空空间取空集即可。
+**解答 5.2.** 借助可数选择，从每个非空基成员中选一点，所得子集至多可数。每个非空开集含一个非空基开集，从而与所取子集相交。空空间取空集即可。
 
 </div>
 
 <div data-mb-solution="countability-cocountable-lindelof-answer" data-mb-for="countability-cocountable-lindelof">
 
-**解答 5.3.** 取开覆盖中的一个非空成员，它的补集至多可数，对补集中的每个点再选一个覆盖成员即可。由单点补集开可知满足 $T_1$。两个非空开集的交仍是余可数集，其补集可数而全集不可数，故非空，所以不同点无法取不交开邻域。
+**解答 5.3.** 取开覆盖中的一个非空成员，它的补集至多可数，借助可数选择，对补集中的每个点再选一个覆盖成员即可。由单点补集开可知满足 $T_1$。两个非空开集的交仍是余可数集，其补集可数而全集不可数，故非空，所以不同点无法取不交开邻域。
 
 </div>
 
@@ -142,7 +142,7 @@ $$
 
 <div data-mb-solution="ordinal-countable-open-cover-answer" data-mb-for="ordinal-countable-open-cover">
 
-**解答 6.4.** 若可数覆盖 $(U_n)_{n\ge1}$ 没有有限子覆盖，对每个 $n$ 可选 $x_n\notin U_1\cup\cdots\cup U_n$。由序列紧致性，存在子列 $(x_{n_j})$ 收敛到一个 $x$。取覆盖成员 $U_m$ 使其包含 $x$，则子列最终属于 $U_m$。然而当 $n_j\ge m$，就有 $x_{n_j}\notin U_m$，矛盾。上述由全体真初段组成的开覆盖没有可数子覆盖，因为可数多个初段的端点仍有小于 $\omega_1$ 的共同上界。
+**解答 6.4.** 若可数覆盖 $(U_n)_{n\ge1}$ 没有有限子覆盖，借助可数选择，对每个 $n$ 选取 $x_n\notin U_1\cup\cdots\cup U_n$。由序列紧致性，存在子列 $(x_{n_j})$ 收敛到一个 $x$。取覆盖成员 $U_m$ 使其包含 $x$，则子列最终属于 $U_m$。然而当 $n_j\ge m$，就有 $x_{n_j}\notin U_m$，矛盾。上述由全体真初段组成的开覆盖没有可数子覆盖，因为可数多个初段的端点仍有小于 $\omega_1$ 的共同上界。
 
 </div>
 

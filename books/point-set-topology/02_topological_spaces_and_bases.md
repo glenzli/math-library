@@ -48,7 +48,7 @@ $$
 
 如果 $Y$ 的拓扑由子基 $\mathcal S$ 生成，只需检查每个 $S\in\mathcal S$ 的逆像开。逆像保持任意并、有限交，且 $f^{-1}(Y)=X$，故子基逆像开蕴含生成拓扑中每个开集的逆像开。两个连续映射的复合仍连续，因为 $(g\circ f)^{-1}(W)=f^{-1}(g^{-1}(W))$。恒等映射也连续。
 
-在同一集合 $X$ 上赋予两个拓扑时，恒等函数 $(X,\mathcal T_2)\to(X,\mathcal T_1)$ 连续的条件恰为 $\mathcal T_1\subseteq\mathcal T_2$。在实数的离散拓扑与通常拓扑之间，由此得到连续双射。对反方向的恒等映射，离散目标中的开集 $\{0\}$ 的逆像 $\{0\}$ 不是通常拓扑中的开集，因为不含任何以 $0$ 为中心的开区间。因此该连续双射的逆映射在 $0$ 处不连续。
+在同一集合 $X$ 上赋予两个拓扑时，恒等函数 $(X,\mathcal T_2)\to(X,\mathcal T_1)$ 连续的条件恰为 $\mathcal T_1\subseteq\mathcal T_2$。在实数的离散拓扑与通常拓扑之间，由此得到从离散拓扑到通常拓扑的恒等连续双射。对反方向的恒等映射，离散目标中的开集 $\{0\}$ 的逆像 $\{0\}$ 不是通常拓扑中的开集，因为不含任何以 $0$ 为中心的开区间。因此该连续双射的逆映射在 $0$ 处不连续。
 
 给定 $U\subseteq X$，定义 $\chi_U:X\to S$，在 $U$ 上取 $1$，在补集上取 $0$。三个目标开集的逆像分别为 $\varnothing$、$U$、$X$。其中空集与全集的开性自动成立，连续性等价于 $U$ 开。因而 $X$ 的开集与连续映射 $X\to S$ 一一对应。给定这样的连续映射，取 $\{1\}$ 的逆像即可恢复开集。
 
@@ -62,7 +62,7 @@ $$
 
 因此 $x\in\overline A$ 当且仅当 $x$ 的每个开邻域都与 $A$ 相交。度量空间中只须验证开球条件，因为每个开邻域都含一个开球。
 
-对函数 $f:X\to Y$，连续性也等价于对每个 $A\subseteq X$ 有 $f(\overline A)\subseteq\overline{f(A)}$。若 $f$ 连续，$x\in\overline A$，则 $f(x)$ 的每个开邻域的逆像均与 $A$ 相交，故该邻域与 $f(A)$ 相交。反过来，给定闭集 $F\subseteq Y$，令 $A=f^{-1}(F)$。由该包含，$f(\overline A)\subseteq\overline{f(A)}\subseteq F$，所以 $\overline A\subseteq A$，即 $A$ 闭。该包含关系一般不能加强为等式。例如 $f(x)=1/(1+x^2)$ 将整条实线映到 $(0,1]$，右端的闭包还包含 $0$。
+对函数 $f:X\to Y$，连续性也等价于对每个 $A\subseteq X$ 有 $f(\overline A)\subseteq\overline{f(A)}$。若 $f$ 连续，$x\in\overline A$，则 $f(x)$ 的每个开邻域的逆像均与 $A$ 相交，故该邻域与 $f(A)$ 相交。反过来，给定闭集 $F\subseteq Y$，令 $A=f^{-1}(F)$。由该包含，$f(\overline A)\subseteq\overline{f(A)}\subseteq F$，所以 $\overline A\subseteq A$，即 $A$ 闭。该包含关系一般不能加强为等式。例如对通常拓扑的实直线取 $A=\mathbb R$ 及 $f:\mathbb R\to\mathbb R$、$f(x)=1/(1+x^2)$，则 $f(\overline A)=(0,1]$，而 $\overline{f(A)}=[0,1]$。
 
 在一般拓扑空间中，序列 $(x_n)$ 收敛到 $x$，若 $x$ 的每个开邻域都包含从某一项起的全部 $x_n$。若 $f$ 连续，$f(x)$ 的开邻域的逆像是 $x$ 的开邻域，于是 $f$ 将收敛于 $x$ 的序列映为收敛于 $f(x)$ 的序列。在 Sierpiński 空间里，常值序列 $1,1,\ldots$ 同时收敛到 $0$ 和 $1$，因为 $0$ 的唯一开邻域与 $1$ 的两个开邻域都含 $1$。
 
@@ -88,7 +88,7 @@ $$
 
 <div data-mb-exercise="topology-open-classifier">
 
-**练习 2.3.** 记连续映射 $f:X\to Y$。若 $\chi_V:Y\to S$ 对应开集 $V\subseteq Y$，证明 $\chi_V\circ f$ 对应 $f^{-1}(V)$。反过来，若对每个开集 $V$，复合 $\chi_V\circ f$ 都连续，证明 $f$ 连续。
+**练习 2.3.** 给定拓扑空间间的集合映射 $f:X\to Y$。若 $f$ 连续，且 $\chi_V:Y\to S$ 对应开集 $V\subseteq Y$，证明 $\chi_V\circ f$ 对应开集 $f^{-1}(V)$。反过来，若对每个开集 $V$，复合 $\chi_V\circ f$ 都连续，证明 $f$ 连续。
 
 </div>
 

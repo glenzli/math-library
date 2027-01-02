@@ -23,7 +23,7 @@ d(x,z)-d(y,z)\le d(x,y),\qquad
 d(y,z)-d(x,z)\le d(x,y).
 $$
 
-因而 $\lvert d(x,z)-d(y,z)\rvert\le d(x,y)$。固定 $z$ 后，点 $x$ 到点 $z$ 的距离函数满足以该度量为界的 Lipschitz 不等式。
+因而 $\lvert d(x,z)-d(y,z)\rvert\le d(x,y)$。固定 $z$ 后，映射 $x\mapsto d(x,z)$ 是到通常度量实直线的1-Lipschitz 映射。
 
 **定义 1.2（开球与开集）。** 给定 $x\in X$ 和实数 $r>0$，定义开球
 $B_d(x,r)=\{y\in X:d(x,y)<r\}$。子集 $U\subseteq X$ 称为开集，若每个 $x\in U$ 均存在 $r>0$ 使 $B_d(x,r)\subseteq U$。补集为开集的集合称为闭集。
@@ -69,7 +69,7 @@ $$
 
 1. $f$ 连续。
 2. $Y$ 中每个开集 $V$ 的逆像 $f^{-1}(V)$ 在 $X$ 中开。
-3. 对每个收敛到 $x$ 的序列 $(x_n)$，序列 $(f(x_n))$ 收敛到 $f(x)$。
+3. 对任意 $x\in X$ 和每个收敛到 $x$ 的序列 $(x_n)$，序列 $(f(x_n))$ 收敛到 $f(x)$。
 
 **证明。** 假设条件 1。若 $x\in f^{-1}(V)$，开集 $V$ 含有某个球 $B_{d_Y}(f(x),\varepsilon)$。根据在 $x$ 处的连续性，存在含于 $f^{-1}(V)$ 的球 $B_{d_X}(x,\delta)$，从而条件 2 成立。反过来，对任意 $x$ 和 $\varepsilon>0$，条件 2 使 $f^{-1}(B_{d_Y}(f(x),\varepsilon))$ 成为含 $x$ 的开集。取包含于该开集的、以 $x$ 为中心的开球，得到连续性所需的 $\delta$。
 
