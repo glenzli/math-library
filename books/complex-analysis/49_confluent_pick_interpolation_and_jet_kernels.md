@@ -4,7 +4,7 @@
 
 ## 49.1 指定的数据是什么，矩阵就取什么
 
-给出单位盘内互异的 $a_1,\dots,a_s$，正整数 $m_i$，以及每处局部 Taylor 多项式
+给出单位盘内互异的 $a_1,\dots,a_s$（$s\ge1$），正整数 $m_i$，以及每处局部 Taylor 多项式
 $$
  p_i(\zeta)=\sum_{k=0}^{m_i-1}c_{i,k}\zeta^k,\qquad
                  f(a_i+\zeta)-p_i(\zeta)=O(\zeta^{m_i}).
@@ -84,13 +84,13 @@ $$
 
 <div data-mb-exercise="ch49-ex03">
 
-**49.3** 在 $a\in\mathbb D$ 要求 $f(a)=f'(a)=0$，另在 $b\ne a$ 指定 $f(b)=v$。证明 $|v|\le|\phi_a(b)|^2$ 正好是可行条件，且等号时解唯一。说明此时 $P$ 的秩。
+**49.3** 在 $a\in\mathbb D$ 要求 $f(a)=f'(a)=0$，另在 $b\in\mathbb D\setminus\{a\}$ 指定 $f(b)=v$。证明 $|v|\le|\phi_a(b)|^2$ 正好是可行条件，且等号时解唯一。说明此时 $P$ 的秩。
 
 </div>
 
 <div data-mb-exercise="ch49-ex04">
 
-**49.4** 给定 $a_1=0,c_{1,0}=1$，另在 $b\ne0$ 要求 $f(b)=1,f'(b)=d\ne0$。只读矩阵中涉及原点的列，说明为什么 $P$ 不可能正半定。
+**49.4** 给定 $a_1=0,c_{1,0}=1$，另在 $b\in\mathbb D\setminus\{0\}$ 要求 $f(b)=1,f'(b)=d\ne0$。只读矩阵中涉及原点的列，说明为什么 $P$ 不可能正半定。
 
 </div>
 
