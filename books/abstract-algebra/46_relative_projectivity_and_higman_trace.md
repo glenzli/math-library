@@ -2,7 +2,7 @@
 
 当域的特征整除有限群的阶时，通常的群平均投影不再适用。本章引入相对投射模，证明相对投射性等价于诱导–限制余单位的分裂，继而以子群端同态的相对迹给出 Higman 判据及 Sylow 子群检测定理。
 
-全章设 $G$ 有限、$k$ 为域，表示都有限维，写 $\operatorname{Ind}_H^G N=kG\otimes_{kH}N$，$\operatorname{Res}_H^G M$ 为限制到 $H$ 的表示。
+全章设 $G$ 为有限群、$k$ 为域、$H\le G$；除非另加说明，模均指有限维左模。对 $kH$ 模 $N$，记 $\operatorname{Ind}_H^G N=kG\otimes_{kH}N$；对 $kG$ 模 $M$，记 $\operatorname{Res}_H^G M$ 为限制到 $H$ 的模。
 
 ## 46.1 只需检查一个固定的诱导表示
 
@@ -21,7 +21,7 @@ $$
  s_B:g\otimes n\longmapsto g\otimes(1\otimes n).
 $$
 
-因为若 $h\in H$，外层张量中的 $gh$ 可移至内层张量，得到 $g\otimes(h\otimes n)=g\otimes(1\otimes hn)$，故公式保持平衡关系，且与 $G$ 作用相容；再复合 $\epsilon_B$ 即为恒等。若 $M$ 是 $B$ 的直和项，将 $M$ 嵌入 $B$，再复合该截面，最后对内层模施加投影 $B\to M$，得到所需截面。
+对 $h\in H$，由于外层张量的平衡关系及内层张量的平衡关系，$gh\otimes(1\otimes n)=g\otimes(h\otimes n)=g\otimes(1\otimes hn)$；故 $s_B$ 良定义，且左乘公式表明它为 $G$-等变映射。直接计算 $\epsilon_Bs_B(g\otimes n)=g\otimes n$。若 $M$ 为 $B$ 的直和项，取等变映射 $j:M\to B$、$p:B\to M$ 满足 $pj=\operatorname{id}_M$，定义 $s_M=(1\otimes p)s_Bj$，其中 $1\otimes p$ 是限制 $p$ 后再施加诱导函子所得的映射。由 $\epsilon_M(1\otimes p)(g\otimes b)=gp(b)=p(gb)=p\epsilon_B(g\otimes b)$，得 $\epsilon_Ms_M=p\epsilon_Bs_Bj=pj=\operatorname{id}_M$，故所需截面存在。
 
 ## 46.2 每份陪集坐标是第一份搬过去的
 
@@ -42,15 +42,15 @@ $$
  S_f(m)=\sum_{gH\in G/H}g\otimes f(g^{-1}m).
 $$
 
-更换代表元 $g$ 为 $gh$ 时，$gh\otimes f(h^{-1}g^{-1}m)=g\otimes f(g^{-1}m)$，故良定义。$G$ 左乘置换陪集代表集，从而 $S_f$ 为 $G$-线性的。若 $S$ 是任一 $G$-线性映射到该诱导模，取 $1\otimes M$ 分量得到 $f$，它与 $H$ 的作用交换，因为 $H$ 保持这一陪集且不将其他陪集映入该陪集。将 $m$ 替换为 $g^{-1}m$，利用 $S$ 的等变性，从单位陪集坐标确定 $S(m)$ 的 $gH$ 坐标得 $f(g^{-1}m)$。故任意 $S$ 都是 $S_f$。最后 $\epsilon_M S_f=\operatorname{Tr}_H^G(f)$，故截面存在当且仅当恒等映射属于相对迹的像。
+若将代表元 $g$ 更换为 $gh$（$h\in H$），则由 $H$-线性及平衡关系得 $gh\otimes f(h^{-1}g^{-1}m)=g\otimes f(g^{-1}m)$，故 $S_f$ 与代表元选择无关。对 $a\in G$，在 $aS_f(m)$ 的和式中以 $ag$ 作为 $G/H$ 的代表集，因 $(ag)^{-1}am=g^{-1}m$ 可知 $aS_f(m)=S_f(am)$，故 $S_f$ 等变。反过来，固定含1的左陪集代表集，将任一等变映射 $S:M\to\operatorname{Ind}_H^G\operatorname{Res}_H^G M$ 的单位陪集坐标记为 $f:M\to M$。由于 $H$ 保持单位陪集且将其余陪集置换于其余陪集，该坐标投影与 $H$ 作用交换，故 $f$ 为 $H$-线性映射。由 $S(g^{-1}m)=g^{-1}S(m)$，取等式两边单位陪集坐标，得 $S(m)$ 的 $g\otimes M$ 坐标恰为 $f(g^{-1}m)$，故 $S=S_f$。最后 $\epsilon_MS_f(m)=\sum_{gH}gf(g^{-1}m)=\operatorname{Tr}_H^G(f)(m)$。因此截面存在等价于恒等映射属于相对迹的像。
 
 ## 46.3 两种无需找矩阵的判法
 
-若 $[G:H]$ 在 $k$ 中可逆，取 $f=[G:H]^{-1}\operatorname{id}_M$ 可知每个 $M$ 都相对于 $H$ 投射。另一方面，若 $[G:H]=0$ 于 $k$ 且 $\dim_kM$ 在 $k$ 中不为零，则 $M$ 不能相对于 $H$ 投射：对相对迹取普通矩阵迹，得到 $[G:H]\operatorname{tr}_k(f)=0$，但 $\operatorname{tr}_k(\operatorname{id}_M)=\dim_kM$。该条件是相对投射性的必要条件所导出的障碍，不能一般地用作充分判据。
+若整数 $[G:H]$ 在 $k$ 中可逆，取 $f=[G:H]^{-1}\operatorname{id}_M$，相对迹恰为恒等，故任意 $M$ 都相对于 $H$ 投射。若 $[G:H]=0$ 在 $k$ 中成立，且 $\dim_k M$ 在 $k$ 中不为零，则相对投射性不成立：对假设的等式 $\operatorname{Tr}_H^G(f)=\operatorname{id}_M$ 取普通矩阵迹，左端为 $[G:H]\operatorname{tr}_k(f)=0$（迹在共轭下不变），右端为 $\dim_k M\ne0$，矛盾。这里的整数等式均指整数在域中的像。反之，若指数在域中为零而维数也在域中为零，不能由此推出相对投射性；习题46.2给出反例。
 
 **推论（Sylow 检测）。** 若 $\operatorname{char}k=p>0$ 且 $P$ 为 Sylow $p$ 子群，则一个 $M$ 为投射 $kG$ 模，当且仅当 $\operatorname{Res}_P^G M$ 是投射 $kP$ 模。
 
-**证明。** 自由 $kG$ 模限制后仍自由，因为由陪集分解 $kG$ 是自由左 $kP$ 模；限制亦保持直和项。反之，若限制模投射，它是自由 $kP$ 模的直和项，其诱导模仍为自由 $kG$ 模的直和项。由于 $[G:P]$ 可逆，$M$ 相对于 $P$ 投射，且由第一节可识别为该诱导模的直和项，故 $M$ 投射。
+**证明。** 取全部右陪集 $Pg$ 的代表元集 $D$，有左 $kP$-模分解 $kG=\bigoplus_{g\in D}kP\,g$，各项同构于自由秩一左 $kP$ 模。所以自由 $kG$ 模限制到 $P$ 仍自由，限制保持直和项，故投射模限制后仍投射。反之，若限制模为投射 $kP$ 模，则为有限秩自由 $kP$ 模的直和项。施加诱导函子保持分裂映射，且 $kG\otimes_{kP}(kP)^r\cong(kG)^r$，故诱导该限制模所得为投射 $kG$ 模。又因 Sylow 子群指数 $[G:P]$ 在 $k$ 中可逆，Higman 判据保证 $M$ 相对于 $P$ 投射。由第一节的截面判据，$M$ 为上述诱导模的直和项，因此是投射 $kG$ 模。
 
 对 $H=\{1\}$，相对投射性恰是通常的投射性，因为从平凡子群诱导得到的恰为自由群代数模。下一章将利用其他 $p$ 子群刻画非投射的不可分解表示。
 
@@ -70,7 +70,7 @@ $$
 
 <div data-mb-exercise="ch46-ex03">
 
-取左正则模 $kG$，令 $f$ 为投影到群单位元对应的基向量张成的直线的向量空间映射。直接计算 $\operatorname{Tr}_{\{1\}}^G(f)$，不使用群阶的逆元。
+取左正则模 $kG$，令 $f$ 为相对于群元素基的单位元坐标投影，即 $f(1)=1$、$f(x)=0$ 对每个 $x\in G\setminus\{1\}$。直接计算 $\operatorname{Tr}_{\{1\}}^G(f)$，不使用群阶的逆元。
 
 </div>
 
