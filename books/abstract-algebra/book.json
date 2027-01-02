@@ -91,17 +91,17 @@
     {
       "id": "cyclic-quotient-extensions-and-norm-maps",
       "file": "19_cyclic_quotient_extensions_and_norm_maps.md",
-      "title": "第十九章　循环商的全部乘法障碍只是一项幂"
+      "title": "第十九章　循环商扩张与范数映射"
     },
     {
       "id": "frattini-quotient-and-burnside-basis",
       "file": "20_frattini_quotient_and_burnside_basis.md",
-      "title": "第二十章　哪些元素拿来当生成元也没有用"
+      "title": "第二十章　Frattini 子群与 Burnside 基定理"
     },
     {
       "id": "p-group-automorphisms-and-lifted-bases",
       "file": "21_p_group_automorphisms_and_lifted_bases.md",
-      "title": "第二十一章　看见所有生成方向，为什么还看不见所有自同构"
+      "title": "第二十一章　有限 p 群的自同构与 Frattini 商"
     },
     {
       "id": "finite-group-transfer-and-burnside-normal-complements",
@@ -111,12 +111,12 @@
     {
       "id": "abelian-sylow-focal-quotients-and-abelianization",
       "file": "23_abelian_sylow_focal_quotients_and_abelianization.md",
-      "title": "第二十三章　阿贝尔 Sylow 子群怎样读出群的阿贝尔化"
+      "title": "第二十三章　阿贝尔 Sylow 子群与焦点公式"
     },
     {
       "id": "coprime-complements-and-schur-zassenhaus",
       "file": "24_coprime_complements_and_schur_zassenhaus.md",
-      "title": "第二十四章　互素阶怎样消去扩张缺陷：正规 Hall 子群的补群"
+      "title": "第二十四章　正规 Hall 子群的补群与 Schur–Zassenhaus 定理（可解核情形）"
     },
     {
       "id": "hall-subgroups-in-finite-solvable-groups",
