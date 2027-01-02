@@ -21,12 +21,12 @@
     {
       "id": "cauchy-and-subsequences",
       "file": "02_cauchy_and_subsequences.md",
-      "title": "第二章　Cauchy 判据与收敛子列"
+      "title": "第二章　柯西判据与收敛子列"
     },
     {
       "id": "continuity-and-uniform-continuity",
       "file": "03_continuity_and_uniform_continuity.md",
-      "title": "第三章　连续性与一致连续"
+      "title": "第三章　连续性与一致连续性"
     },
     {
       "id": "derivatives-and-mean-value",
@@ -36,7 +36,7 @@
     {
       "id": "riemann-integration",
       "file": "05_riemann_integration.md",
-      "title": "第五章　Riemann 积分与上下和"
+      "title": "第五章　黎曼积分与上下和"
     },
     {
       "id": "fundamental-theorem-of-calculus",

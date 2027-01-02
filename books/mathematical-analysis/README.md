@@ -7,10 +7,10 @@
 ## 正文
 
 1. [实数的完备性与数列极限](01_real_completeness_and_limits.md)
-2. [Cauchy 判据与收敛子列](02_cauchy_and_subsequences.md)
-3. [连续性与一致连续](03_continuity_and_uniform_continuity.md)
+2. [柯西判据与收敛子列](02_cauchy_and_subsequences.md)
+3. [连续性与一致连续性](03_continuity_and_uniform_continuity.md)
 4. [导数与中值定理](04_derivatives_and_mean_value.md)
-5. [Riemann 积分与上下和](05_riemann_integration.md)
+5. [黎曼积分与上下和](05_riemann_integration.md)
 6. [微积分基本定理](06_fundamental_theorem_of_calculus.md)
 7. [Taylor 公式与余项估计](07_taylor_formula_and_remainders.md)
 8. [数项级数与绝对收敛](08_series_and_absolute_convergence.md)
