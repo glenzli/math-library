@@ -566,32 +566,32 @@
     {
       "id": "total-least-squares-and-attainment",
       "file": "109_total_least_squares_and_attainment.md",
-      "title": "第一百零九章　总体最小二乘与最小值是否达到"
+      "title": "第一百零九章　总体最小二乘的谱刻画与解的存在性"
     },
     {
       "id": "ridge-regularization-and-singular-value-filters",
       "file": "110_ridge_regularization_and_singular_value_filters.md",
-      "title": "第一百一十章　岭正则化与奇异值滤波"
+      "title": "第一百一十章　岭正则化、奇异值滤波与稳定性"
     },
     {
       "id": "generalized-tikhonov-and-common-kernels",
       "file": "111_generalized_tikhonov_and_common_kernels.md",
-      "title": "第一百一十一章　广义 Tikhonov 正则化与共同核"
+      "title": "第一百一十一章　广义 Tikhonov 正则化与解的共同核判据"
     },
     {
       "id": "regularization-path-and-limiting-problems",
       "file": "112_regularization_path_and_limiting_problems.md",
-      "title": "第一百一十二章　正则参数路径与端点极限"
+      "title": "第一百一十二章　广义正则化的参数路径与端点极限"
     },
     {
       "id": "hankel-rank-and-exponential-recurrences",
       "file": "113_hankel_rank_and_exponential_recurrences.md",
-      "title": "第一百一十三章　Hankel 矩阵的秩与指数型递推"
+      "title": "第一百一十三章　指数型序列的 Hankel 秩与最小递推"
     },
     {
       "id": "prony-reconstruction-and-identifiability",
       "file": "114_prony_reconstruction_and_identifiability.md",
-      "title": "第一百一十四章　Prony 重建与有限数据可辨识性"
+      "title": "第一百一十四章　Prony 重建与有限样本的模型可辨识性"
     },
     {
       "id": "repeated-root-recurrences-and-binomial-sequences",
