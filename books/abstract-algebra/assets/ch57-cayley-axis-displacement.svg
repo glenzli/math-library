@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="title desc">
+<title id="title">自由群 Cayley 树的平移位移</title>
+<desc id="desc">以 g=b² 和 v=a 为例：从 a 到 b²a 的唯一测地段先到 1，再沿轴走到 b²，最后到 b²a；轴上移动二，轴外两段各一。</desc>
+<rect width="720" height="330" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="31" text-anchor="middle" font-size="19" font-weight="600">平移位移 = 轴上的平移长度 + 两倍轴距</text>
+<path d="M34.000 208.000 L682.000 208.000" stroke="#7695a3" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M80.000 208.000 L168.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M119.000 213.000 L131.000 208.000 L119.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="124" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<path d="M168.000 208.000 L256.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M207.000 213.000 L219.000 208.000 L207.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="212" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<path d="M256.000 208.000 L344.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M295.000 213.000 L307.000 208.000 L295.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="300" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<path d="M344.000 208.000 L432.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M383.000 213.000 L395.000 208.000 L383.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="388" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<path d="M432.000 208.000 L520.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M471.000 213.000 L483.000 208.000 L471.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="476" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<path d="M520.000 208.000 L608.000 208.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M559.000 213.000 L571.000 208.000 L559.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="564" y="197" text-anchor="middle" font-size="12" fill="#487e8a">b</text>
+<circle cx="80" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="80" y="234" text-anchor="middle">b⁻²</text>
+<circle cx="168" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="168" y="234" text-anchor="middle">b⁻¹</text>
+<circle cx="256" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="256" y="234" text-anchor="middle">1 = p</text>
+<circle cx="344" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="344" y="234" text-anchor="middle">b</text>
+<circle cx="432" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="432" y="234" text-anchor="middle">b² = gp</text>
+<circle cx="520" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="520" y="234" text-anchor="middle">b³</text>
+<circle cx="608" cy="208" r="4.3" fill="#487e8a" stroke="#fff" stroke-width="1.1"/>
+<text x="608" y="234" text-anchor="middle">b⁴</text>
+<path d="M256.000 208.000 L256.000 120.000" stroke="#ba8852" stroke-width="2.2" fill="none"/>
+<path d="M261.000 169.000 L256.000 157.000 L251.000 169.000" fill="none" stroke="#ba8852" stroke-width="2"/>
+<path d="M432.000 208.000 L432.000 120.000" stroke="#ba8852" stroke-width="2.2" fill="none"/>
+<path d="M437.000 169.000 L432.000 157.000 L427.000 169.000" fill="none" stroke="#ba8852" stroke-width="2"/>
+<text x="244" y="158" text-anchor="end" fill="#ba8852">a</text>
+<text x="444" y="158" fill="#ba8852">a</text>
+<path d="M256.000 120.000 L256.000 208.000 L344.000 208.000 L432.000 208.000 L432.000 120.000" stroke="#245e91" stroke-width="5.5" fill="none" opacity=".7"/>
+<path d="M251.000 159.000 L256.000 171.000 L261.000 159.000" fill="none" stroke="#163d61" stroke-width="2.8"/>
+<path d="M295.000 213.000 L307.000 208.000 L295.000 203.000" fill="none" stroke="#163d61" stroke-width="2.8"/>
+<path d="M383.000 213.000 L395.000 208.000 L383.000 203.000" fill="none" stroke="#163d61" stroke-width="2.8"/>
+<path d="M437.000 169.000 L432.000 157.000 L427.000 169.000" fill="none" stroke="#163d61" stroke-width="2.8"/>
+<circle cx="256" cy="120" r="4.3" fill="#245e91" stroke="#fff" stroke-width="1.1"/>
+<text x="256" y="105" text-anchor="middle" font-weight="600">a = v</text>
+<circle cx="432" cy="120" r="4.3" fill="#245e91" stroke="#fff" stroke-width="1.1"/>
+<text x="432" y="105" text-anchor="middle" font-weight="600">b²a = gv</text>
+<text x="344" y="77" text-anchor="middle" fill="#487e8a">g=b²</text>
+<path d="M279.000 87.000 L410.000 87.000" stroke="#487e8a" stroke-width="2" fill="none"/>
+<text x="344" y="267" text-anchor="middle" font-weight="600" fill="#487e8a">平移轴 A_g</text>
+<text x="344" y="301" text-anchor="middle" font-size="17" font-weight="600">轴距 1 + 轴段 2 + 轴距 1 = 位移 4</text>
+<path d="M339.500 92.000 L351.500 87.000 L339.500 82.000" fill="none" stroke="#487e8a" stroke-width="2.7"/>
+</g></svg>
