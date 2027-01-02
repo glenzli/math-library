@@ -69,6 +69,10 @@ t,&\kappa=0,\\
 $$
 这给下一章的统一比较尺度。也可对照 [ETH Zürich 微分几何讲义中的小球计算](https://metaphor.ethz.ch/x/2023/fs/401-3532-08L/ex/ex_7.pdf)。
 
+![三种二维常曲率模型的相对球面积](figures/16_constant_curvature_ball_area_ratio.svg)
+
+图中采用二维单连通常曲率模型，绘制球面积与同半径欧氏圆盘面积的比值。对 $\kappa=1,0,-1$，相应比值为 $2(1-\cos\rho)/\rho^2$、$1$、$2(\cosh\rho-1)/\rho^2$；正曲率模型图示范围 $0<\rho\le3<\pi$ 位于对跖点切割半径之前。三条曲线在零半径处均按连续极限取 $1$。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十六章)

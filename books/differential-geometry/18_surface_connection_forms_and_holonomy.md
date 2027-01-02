@@ -57,6 +57,10 @@ $$
 
 **例 18.3（球面纬线）。** 单位球去掉两极后，取余纬 $\vartheta\in(0,\pi)$、经度 $\lambda\bmod2\pi$。度量为 $d\vartheta^2+\sin^2\vartheta\,d\lambda^2$，取 $d\vartheta\wedge d\lambda$ 为正向。令 $e_1=\partial_\vartheta$，$e_2=(\sin\vartheta)^{-1}\partial_\lambda$。由度量联络得 $\nabla_{\partial_\lambda}\partial_\vartheta=\cos\vartheta\,e_2$，故 $\omega=\cos\vartheta\,d\lambda$。沿余纬固定且经度递增的闭曲线，回转角为 $-2\pi\cos\vartheta$ 模 $2\pi$，即 $2\pi(1-\cos\vartheta)$ 模 $2\pi$。后一表达式为北侧球冠的面积，与 $K=1$ 的曲率积分一致。由于经纬标架在北极奇异，不能用此标架直接在整个球冠上应用 Stokes 定理；二者的相等是模整数周意义下的旋转角相等。
 
+![单位球面正向三角形闭路及其回转](figures/18_spherical_triangle_holonomy.svg)
+
+另一个具体实例为单位球面上由 $N=(0,0,1)$、$A=(1,0,0)$、$B=(0,1,0)$ 确定的球面八分之一三角形。边界 $N\to A\to B\to N$ 按球面外向定向为正，面积为 $4\pi/8=\pi/2$。初始向量 $e_x$ 沿 $N\to A$ 是测地线的单位切向，到 $A$ 时为 $-e_z$；沿赤道 $A\to B$，常环境向量 $-e_z$ 始终切于球面并平行；沿 $B\to N$，它等于该测地线切向的相反向量，故返回 $N$ 时成为 $e_y$。在北极正向切平面 $(e_x,e_y)$ 中，这正是 $+\pi/2$ 的回转，与该区域的曲率积分相符。
+
 ## 18.3 共形度量的曲率公式
 
 **命题 18.4（平面共形坐标的曲率）。** 若在正向坐标 $(x,y)$ 中
