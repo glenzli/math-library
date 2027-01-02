@@ -226,22 +226,22 @@
     {
       "id": "weak-convergence-portmanteau-and-distribution-functions",
       "file": "43_weak_convergence_portmanteau_and_distribution_functions.md",
-      "title": "第四十三章　测度弱收敛时，哪些集合的质量能直接取极限"
+      "title": "第四十三章　概率测度的弱收敛与 Portmanteau 定理"
     },
     {
       "id": "tightness-helly-selection-and-bounded-lipschitz-metric",
       "file": "44_tightness_helly_selection_and_bounded_lipschitz_metric.md",
-      "title": "第四十四章　不让质量逃到无穷远，怎样抽出分布的弱极限"
+      "title": "第四十四章　一致紧性、Helly 选择与有界 Lipschitz 度量"
     },
     {
       "id": "quantile-coupling-and-one-dimensional-transport",
       "file": "45_quantile_coupling_and_one_dimensional_transport.md",
-      "title": "第四十五章　用同一个均匀变量耦合分布：分位函数与实线搬运"
+      "title": "第四十五章　分位耦合与一维最优输运"
     },
     {
       "id": "quantile-lp-convergence-and-moment-tails",
       "file": "46_quantile_lp_convergence_and_moment_tails.md",
-      "title": "第四十六章　弱收敛何时保得住矩：分位函数的 $L^p$ 收敛"
+      "title": "第四十六章　分位函数的 $L^p$ 收敛与矩收敛"
     },
     {
       "id": "total-variation-scheffe-and-maximal-coupling",
