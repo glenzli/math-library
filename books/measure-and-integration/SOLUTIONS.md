@@ -6371,7 +6371,7 @@ $$
 
 <div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
 
-曲率下界给 $\mathcal I'(t)\le-2\kappa\mathcal I(t)$，故 $\mathcal I(P_th)\le e^{-2\kappa t}\mathcal I(h)$，先在正时间成立，再由初值在 $H^1$ 的连续性及共同正下界传递至零。由谱隙下界，$P_th$ 在 $L^2$ 收敛于常数 $M$，保持非负性及上下界使熵也趋零。在时间上积分 $\operatorname{Ent}'=-\mathcal I$，
+在 $V''\ge\kappa>0$ 且 $h\in H^1$ 具有严格正下界时，曲率下界给 $\mathcal I'(t)\le-2\kappa\mathcal I(t)$，故 $\mathcal I(P_th)\le e^{-2\kappa t}\mathcal I(h)$，先在正时间成立，再由初值在 $H^1$ 的连续性及共同正下界传递至零。由谱隙下界，$P_th$ 在 $L^2$ 收敛于常数 $M$，保持非负性及上下界使熵也趋零。在时间上积分 $\operatorname{Ent}'=-\mathcal I$，
 $$
 \operatorname{Ent}_\gamma(h)=\int_0^\infty\mathcal I_\gamma(P_th)dt
 \le\frac{\mathcal I_\gamma(h)}{2\kappa}.
@@ -6388,7 +6388,7 @@ $$
 
 <div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
 
-对正且有共同的上下界的 $H^1$ 概率密度，熵–Fisher 界作用于每个 $h_t$ 给 $\mathcal I_\gamma(h_t)\ge2\kappa\operatorname{Ent}_\gamma(h_t)$，所以熵耗散产生 $\operatorname{Ent}'\le-2\kappa\operatorname{Ent}$，积分得
+在 $V''\ge\kappa>0$ 时，对具有共同严格正下界和有限上界的 $H^1$ 相对概率密度，熵–Fisher 界作用于每个 $h_t$ 给 $\mathcal I_\gamma(h_t)\ge2\kappa\operatorname{Ent}_\gamma(h_t)$，所以熵耗散产生 $\operatorname{Ent}'\le-2\kappa\operatorname{Ent}$，积分得
 $$
 \operatorname{Ent}_\gamma(P_th)\le e^{-2\kappa t}\operatorname{Ent}_\gamma(h).
 $$
@@ -6418,7 +6418,7 @@ $$
 
 <div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
 
-由正性可得 $|P_tf|\le P_t|f|$。凸函数 $|u|^p$ 为可数仿射支撑线的逐点上确界，而正性和保持常数函数把每条仿射下界 $|f|^p\ge af+b$ 传递成 $P_t|f|^p\ge aP_tf+b$，故 $|P_tf|^p\le P_t|f|^p$。积分与质量守恒给 $L^p$ 收缩，再由有界函数稠密性延拓。
+由正性可得 $|P_tf|\le P_t|f|$。对有限 $1\le p<\infty$，凸函数 $|u|^p$ 为可数仿射支撑线的逐点上确界，而正性和保持常数函数把每条仿射下界 $|f|^p\ge af+b$ 传递成 $P_t|f|^p\ge aP_tf+b$，在相应可数满测集交集上取支撑线上确界，故 $|P_tf|^p\le P_t|f|^p$。积分与质量守恒给 $L^p$ 收缩，再由有界函数稠密性延拓。
 
 对具有 $0<c\le f\le C<\infty$ 的初值，$u_t=P_tf$ 有共同正上下界。记 $p=p(t)$、$Z=\int u_t^p d\gamma$。求导后用 Neumann 分部积分，
 $$
@@ -6442,7 +6442,7 @@ $$
 
 <div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
 
-给定 $\kappa>0$，假设 $\|P_tf\|_{1+e^{2\kappa t}}\le\|f\|_2$。若 $f$ 光滑、正且 Neumann，谱定义域给 $\partial_tP_tf|_{0}=Lf$ 于 $L^2$，有共同正上下界，使范数右导数可用前式在 $0$ 处计算。因 $p(0)=2,p'(0)=2\kappa$，右导数非正给
+给定 $\kappa>0$，假设 $\|P_tf\|_{1+e^{2\kappa t}}\le\|f\|_2$。若 $f$ 光滑、正且 Neumann，由 Neumann 分部积分，$Lf$ 的谱系数为 $-\lambda_j\langle f,\phi_j\rangle_\gamma$，故 $f$ 属于谱定义域且 $\partial_tP_tf|_{0}=Lf$ 于 $L^2$，有共同正上下界，使范数右导数可用前式在 $0$ 处计算。因 $p(0)=2,p'(0)=2\kappa$，右导数非正给
 $$
 0\ge\frac{\kappa\operatorname{Ent}_\gamma(f^2)}{2\int f^2d\gamma}
 -\frac{\int (f')^2d\gamma}{\int f^2d\gamma},
@@ -6461,13 +6461,13 @@ $$
 $$
 \gamma(Y\ge b)\le\exp(-sb+s^2K^2/(2\kappa)).
 $$
-若 $K>0$，取 $s=\kappa b/K^2$ 得 $\exp(-\kappa b^2/(2K^2))$；对 $-Y$ 同样估计并相加，得双侧界 $2e^{-\kappa b^2/(2K^2)}$。若 $K=0$，变量恒定，中心化后正阈值尾概率为零。中心化正是将积分常数 $H'(0)$ 消去。
+若 $K>0$ 且 $b>0$，取 $s=\kappa b/K^2$ 得 $\exp(-\kappa b^2/(2K^2))$；对 $-Y$ 同样估计并相加，得双侧界 $2e^{-\kappa b^2/(2K^2)}$。若 $K=0$，变量恒定，中心化后正阈值尾概率为零。中心化正是将积分常数 $H'(0)$ 消去。
 
 </div>
 
 <div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
 
-令 $\gamma(G)=0$、$f=1+\epsilon G$，则 $\int f^2=1+\epsilon^2\int G^2$。因为 $G$ 有界，可以一致展开
+令 $G\in H^1$、$\gamma(G)=0$、$f=1+\epsilon G$，并要求 $|\epsilon|$ 充分小，则 $\int f^2=1+\epsilon^2\int G^2$。因为 $G$ 有界，可以一致展开
 $$
 (1+\epsilon G)^2\log((1+\epsilon G)^2)
 =2\epsilon G+3\epsilon^2G^2+O_G(|\epsilon|^3).
@@ -6493,14 +6493,14 @@ $$
 
 <div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
 
-对 $\nu=w\mu$、$m\le w\le M_1$，由前题非负性，
+对 $\nu=w\mu$、$0<m\le w\le M_1<\infty$，由前题非负性，
 $$
 \operatorname{Ent}_\nu(f^2)\le M_1\operatorname{Ent}_\mu(f^2)
 \le M_1 C\int|\nabla f|^2d\mu\le\frac{M_1}{m}C\int|\nabla f|^2d\nu .
 $$
 若 $w=e^{-W}/\int e^{-W}d\mu$，可取比值 $M_1/m=e^{\operatorname{osc}W}$。
 
-若 $V''\ge-K$，令 $\widetilde V=V+(K+\kappa)(x-1/2)^2/2$，则 $\widetilde V''\ge\kappa$，其概率有常数 $2/\kappa$。原概率相对它的扰动势 $W=V-\widetilde V$ 的振荡为 $(K+\kappa)/8$，因此比较常数为 $C(\kappa)=2e^{(K+\kappa)/8}/\kappa$。其对数导数 $1/8-1/\kappa$ 在 $\kappa=8$ 由负变正，故最小估计为 $e^{1+K/8}/4$，并非断言原势最优常数。
+若 $V''\ge-K$、$K\ge0$，对任意 $\kappa>0$ 令 $\widetilde V=V+(K+\kappa)(x-1/2)^2/2$，则 $\widetilde V''\ge\kappa$，其概率有常数 $2/\kappa$。原概率相对它的扰动势 $W=V-\widetilde V$ 的振荡为 $(K+\kappa)/8$，因此比较常数为 $C(\kappa)=2e^{(K+\kappa)/8}/\kappa$。其对数导数 $1/8-1/\kappa$ 在 $\kappa=8$ 由负变正，故最小估计为 $e^{1+K/8}/4$，并非断言原势最优常数。
 
 </div>
 
@@ -6513,7 +6513,7 @@ $$
 $$
 即乘积熵，因 $\int G\log G$ 两次相消。
 
-对 $g=f^2$，设 $u_\epsilon=(G+\epsilon^2)^{1/2}$。用 Hilbert 范数的反三角不等式知 $u_\epsilon$ Lipschitz；由 Lipschitz 差商的支配与 Fubini，几乎处处
+假设两因子的概率测度关于 Lebesgue 测度具有有界密度，且 $f$ 为乘积欧氏域上的 Lipschitz 函数。对 $g=f^2$，设 $u_\epsilon=(G+\epsilon^2)^{1/2}$。用 Hilbert 范数的反三角不等式知 $u_\epsilon$ Lipschitz；由 Lipschitz 差商的支配与 Fubini，几乎处处
 $$
 \nabla_yu_\epsilon=
 \frac{\int f\nabla_y f\,d\mu}{\sqrt{G+\epsilon^2}},
@@ -6531,7 +6531,7 @@ $$
 \operatorname{Ent}_{\mu}(f^2)\le\sum_iC_i\int|\partial_i f|^2d\mu
 \le C_{\max}\int|\nabla f|^2d\mu,\qquad C_{\max}=\max_iC_i .
 $$
-此常数若每因子一致有界便不依赖维数。设 $Y=F-\mu(F)$，$F$ 对欧氏距离 Lipschitz 常数 $K$，则 $|\nabla F|\le K$ 几乎处处。令 $M(s)=\mu(e^{sY})$、$H=\log M$。对 $e^{sY/2}$ 用 LSI：
+若各因子的正有限常数具有统一上界，即可选取维数无关的对数 Sobolev 常数。设 $Y=F-\mu(F)$，$F$ 对欧氏距离 Lipschitz 常数 $K$，则 $|\nabla F|\le K$ 几乎处处。令 $M(s)=\mu(e^{sY})$、$H=\log M$。对 $e^{sY/2}$ 用 LSI：
 $$
 sH'-H=\operatorname{Ent}_\mu(e^{sY})/M
 \le C_{\max}K^2s^2/4.
@@ -6547,7 +6547,7 @@ $$
 \pi(|F-\pi(F)|\ge b)\le
 2\exp\!\left(-\frac{b^2}{C_{\max}e^{\operatorname{osc}W}K^2}\right)
 $$
-（$K>0$、$b>0$）。必须使用 $\pi$ 下的均值做中心化；$K=0$ 时尾概率为零。若 $C_{\max}$ 与 $\operatorname{osc}W$ 均独立于 $d$，该估计才维数无关；若振荡随 $d$ 线性增长，损失因子呈指数增长，不能宣称相同的维数无关集中。
+（$K>0$、$b>0$）。必须使用 $\pi$ 下的均值作中心化；$K=0$ 时正阈值的尾概率为零。若 $C_{\max}$ 与 $\operatorname{osc}W$ 均独立于 $d$，该估计才维数无关；若振荡随 $d$ 线性增长，损失因子呈指数增长，不能宣称相同的维数无关集中。
 
 </div>
 
@@ -6573,7 +6573,7 @@ $$
 
 <div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
 
-记 $a=\kappa t,u_t=Q_t\varphi,Z=\int e^{au_t}d\mu$。在紧正时间区间，时间与空间 Lipschitz 界保证积分微分合法于几乎每处时间。计算
+记 $a=\kappa t,u_t=Q_t\varphi,Z=\int e^{au_t}d\mu$。在紧正时间区间，时间与空间 Lipschitz 界及正归一化积分的下界保证 $Z,H$ 绝对连续，并可在几乎每个时刻对积分求导。计算
 $$
 Z'=\int e^{au_t}(a'u_t+a\partial_tu_t)d\mu,\qquad
 H'=\frac{a'}{a^2Z}\operatorname{Ent}_\mu(e^{au_t})
@@ -6589,7 +6589,7 @@ $$
 $$
 \int Q_1\varphi\,d\nu-\int\varphi d\mu\le\kappa^{-1}\operatorname{Ent}(\nu|\mu).
 $$
-取源点 $y$、目标点 $x$ 的成本 $c(x,y)=|x-y|^2/2$。Kantorovich 对偶为 $\sup\{\int u\,d\nu+\int v\,d\mu:u(x)+v(y)\le c(x,y)\}$，固定 $v=-\varphi$ 后，最大连续可行 $u$ 为 $Q_1\varphi$。于是该对偶最优值即左边对 $\varphi$ 的上确界；由于成本前因子 $1/2$，其值为 $W_2^2/2$。从而 $W_2(\mu,\nu)^2\le(2/\kappa)\operatorname{Ent}(\nu|\mu)$。右侧熵无穷时不等式自动成立。若给定的 LSI 常数记为 $C$（即 $C\int|\nabla f|^2$），取 $\kappa=2/C$，运输熵常数就是 $C$。
+取源点 $y$、目标点 $x$ 的成本 $c(x,y)=|x-y|^2/2$。Kantorovich 对偶为 $\sup\{\int u\,d\nu+\int v\,d\mu:u(x)+v(y)\le c(x,y)\}$，固定 $v=-\varphi$ 后，最大连续可行 $u$ 为 $Q_1\varphi$。于是该对偶最优值即左边对 $\varphi$ 的上确界；由于成本前因子 $1/2$，其值为 $W_2^2/2$。从而 $W_2(\mu,\nu)^2\le(2/\kappa)\operatorname{Ent}(\nu|\mu)$。右侧熵无穷时不等式自动成立。若给定的 LSI 常数记为 $C$（即 $C\int|\nabla f|^2$），若 $0<C<\infty$，取 $\kappa=2/C$，可得运输熵不等式的常数 $C$。
 
 </div>
 
@@ -6645,7 +6645,7 @@ $$
 \le e^{\int\bar\varphi\,d\mu_2/C}
 =e^{\int\varphi\,d(\mu_1\otimes\mu_2)/C}.
 $$
-用题3即得乘积 $T_2(C)$，归纳可处理有限多因子。各因子常数为 $C_i$ 时先统一放宽到 $\max C_i$。若距离平方为 $\sum_i a_i d_i^2$，则单个距离改为 $\sqrt{a_i}d_i$ 使其平方 Wasserstein 成本乘 $a_i$，熵不变，常数变为 $a_iC_i$，再张量化给 $\max_i a_i C_i$。
+用题3即得乘积 $T_2(C)$，归纳可处理有限多因子。各因子常数为 $C_i$ 时先统一放宽到 $\max C_i$。若距离平方为 $\sum_i a_i d_i^2$ 且各 $a_i>0$，则单个距离改为 $\sqrt{a_i}d_i$ 使其平方 Wasserstein 成本乘 $a_i$，熵不变，常数变为 $a_iC_i$，再张量化给 $\max_i a_i C_i$。
 
 </div>
 
@@ -6680,7 +6680,7 @@ $$
 
 <div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
 
-令 $H(\nu|\mu)=H<\infty$、$r=d\nu/d\mu$。$\nu$ 几乎处处有 $0<r<\infty$，且 $\int\log r\,d\nu=H$。负部 $\int_{r<1}r(-\log r)d\mu\le1/e$（因为实函数 $t(-\log t)$ 在 $[0,1]$ 上最大为 $1/e$），故正部由有限熵也有限，$\log r\in L^1(\nu)$。对任意 $\epsilon,\delta>0$，令
+令 $H(\nu|\mu)=H<\infty$，取 $r=d\nu/d\mu$ 的非负 Borel 代表（在无穷值的 $\mu$ 零测集上改为零）。$\nu$ 几乎处处有 $0<r<\infty$，且 $\int\log r\,d\nu=H$。负部 $\int_{r<1}r(-\log r)d\mu\le1/e$（因为实函数 $t(-\log t)$ 在 $[0,1]$ 上最大为 $1/e$），故正部由有限熵也有限，$\log r\in L^1(\nu)$。对任意 $\epsilon,\delta>0$，令
 $$
 A_n=\{W_2(L_n(X),\mu)\le\epsilon\},\quad B_n^0=\{W_2(L_n(X),\nu)\le\epsilon\}.
 $$

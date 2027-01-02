@@ -31,7 +31,7 @@ $$
 $$
 G(x',t')=\varphi(y_*)+|x'-y_*|^2/(2t')
 $$
-对于所有允许的 $x',t'$ 均不小于 $Q_{t'}\varphi(x')$，且在 $(x,t)$ 取等号。由于两函数在此点可微，两函数之差在该点取得局部极小值零，故微分相等。从而（不必假设极小点唯一）
+对于所有允许的 $x',t'$ 均不小于 $Q_{t'}\varphi(x')$，且在 $(x,t)$ 取等号。由于两函数在此点可微，两函数之差在该点取得局部极小值零，故微分相等。因此（不需要在求导前假设极小点唯一；可微点上的接触等式对任意极小点成立）
 $$
 \nabla_x Q_t\varphi(x)=\frac{x-y_*}{t},\qquad
 \partial_t Q_t\varphi(x)=-\frac{|x-y_*|^2}{2t^2},
@@ -40,7 +40,7 @@ $$
 $$
 \boxed{\partial_t Q_t\varphi=-\tfrac12|\nabla Q_t\varphi|^2.}
 $$
-即 Hamilton–Jacobi 方程。这里无需证明紧域边界上的可微性，因为下文的概率均关于 Lebesgue 测度绝对连续，边界是零测集。由上一节 Lipschitz 估计，以上导数在任意远离零时间的紧区间上一致有界，故可用于积分号下求导。
+即 Hamilton–Jacobi 方程。这里无需证明紧域边界上的可微性，因为下文的概率均关于 Lebesgue 测度绝对连续，边界是零测集。由上一节 Lipschitz 估计，以上导数在任意远离零时间的紧区间上一致有界，因此由 Fubini，固定几乎每个正时间，Hamilton–Jacobi 恒等式对于 $\mu$ 几乎每个空间点成立，可用于积分号下求导。
 
 ## 112.3 变参数指数积分不等式
 
@@ -53,7 +53,7 @@ $$
 Z(t)=\int e^{a(t)Q_t\varphi}d\mu,\qquad
 H(t)=\frac1{a(t)}\log Z(t),\quad t>0.
 $$
-在任意满足 $0<\delta<T$ 的紧时间区间上，$Q_t\varphi$ 关于时间和空间联合为 Lipschitz 函数且有界，故 $Z,H$ 绝对连续，利用支配收敛定理及 Fubini 定理可在几乎每个 $t$ 对积分求导。令 $u_t=Q_t\varphi$，则
+在任意满足 $0<\delta<T$ 的紧时间区间上，$Q_t\varphi$ 关于时间和空间联合为 Lipschitz 函数且有界，在此区间参数 $a(t)$ 和 $Z(t)$ 均有严格正下界，因此 $Z,H$ 绝对连续，利用支配收敛定理及 Fubini 定理可在几乎每个 $t$ 对积分求导。令 $u_t=Q_t\varphi$，则
 $$
 \begin{aligned}
 H'(t)&=\frac{a'}{a^2Z}\operatorname{Ent}_\mu(e^{au_t})
@@ -76,7 +76,7 @@ $$
 \boxed{\int e^{\kappa Q_1\varphi}d\mu\le
 \exp\left(\kappa\int\varphi\,d\mu\right).}
 $$
-该式也对任意连续 $\varphi$ 成立：紧立方体上的 Lipschitz 函数在一致范数下稠密，而 $Q_1$ 关于一致范数为 1-Lipschitz（每个候选值的差的绝对值不超过两函数的一致范数差），故可取一致极限。
+该式也对任意连续 $\varphi$ 成立：紧立方体上的 Lipschitz 函数在一致范数下稠密，而 $Q_1$ 关于一致范数为 1-Lipschitz（每个候选值的差的绝对值不超过两函数的一致范数差），故可取一致极限（指数函数在统一有界值域上连续，积分同步收敛）。
 
 ## 112.4 由对偶推导运输熵不等式
 
@@ -106,7 +106,7 @@ $$
 $$
 \boxed{W_2(\mu,\nu)^2\le \frac2\kappa\operatorname{Ent}(\nu|\mu).}
 $$
-该 Talagrand 型运输熵不等式由对数 Sobolev 不等式推出，证明不依赖高维分位数表示。若已知 $\operatorname{Ent}_\mu(f^2)\le C\int|\nabla f|^2d\mu$，取 $\kappa=2/C$，则常数为 $C$，即 $W_2^2\le C\operatorname{Ent}(\nu|\mu)$。
+该 Talagrand 型运输熵不等式由对数 Sobolev 不等式推出，证明不依赖高维分位数表示。若已知 $\operatorname{Ent}_\mu(f^2)\le C\int|\nabla f|^2d\mu$ 且 $0<C<\infty$，取 $\kappa=2/C$，则常数为 $C$，即 $W_2^2\le C\operatorname{Ent}(\nu|\mu)$。
 
 ## 112.5 乘积测度及有界扰动下的运输熵界
 

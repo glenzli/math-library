@@ -6,17 +6,17 @@
 
 取 $I=[0,1]$，假设 $V\in C^\infty(I)$，参考概率测度为 $d\gamma=r dx$、$r=Z^{-1}e^{-V}$，生成元 $L=\partial_x^2-V'\partial_x$，满足 Neumann 边界条件。设 $P_t$ 为第108章构造的自伴、保持常数、质量及非负性的谱半群。
 
-对 $f\in L^2(\gamma)$，由谱展开知对任意 $t>0$ 及任意整数 $k\ge0$，
+对 $f\in L^2(\gamma)$，由 Parseval 恒等式及 $(1+\lambda)^{2k+1}e^{-2t\lambda}$ 对 $\lambda\ge0$ 的有界性，谱展开给出对任意 $t>0$ 及任意整数 $k\ge0$，
 $$
 \sum_{j\ge0}(1+\lambda_j)^{2k+1}e^{-2t\lambda_j}|\langle f,\phi_j\rangle_\gamma|^2<\infty.
 $$
-因第108章特征函数在能量内积下完备且 $a(\phi_i,\phi_j)=(1+\lambda_j)\delta_{ij}$，可得 $L^kP_tf\in H^1$，这里 $L^k$ 可先按谱乘子 $(-\lambda_j)^k$ 定义。先对有限谱截断建立能量弱式，再取极限，得对每个 $k$，$u_k=L^kP_tf$ 满足弱方程 $(r u_k')'=r u_{k+1}$ 且满足零导数边界条件。右端 $r u_{k+1}$ 连续，故 $r u_k'$ 有 $C^1$ 代表，从而 $u_k\in C^2$；利用 $u_k''=u_{k+1}+V'u_k'$ 及系数光滑，逐阶提高所有 $u_k$ 的空间正则性。由谱乘子关于 $t$ 的微分和任意正时间下的上述估计，时间导数 $\partial_t^jP_tf=L^jP_tf$，在任意远离零的紧时间区间内这些正则性及连续性都成立（先在加权 $H^1$ 中通过支配收敛定理，再利用微分方程提升正则性）。因此以下计算在任意 $t>0$ 均在经典导数意义下成立，不必假设初值已有高阶边界相容性。
+因第108章特征函数在能量内积下完备且 $a(\phi_i,\phi_j)=(1+\lambda_j)\delta_{ij}$，可得 $L^kP_tf\in H^1$，这里 $L^k$ 可先按谱乘子 $(-\lambda_j)^k$ 定义。先对有限谱截断建立能量弱式，再取极限，得对每个 $k$，$u_k=L^kP_tf$ 满足 $\int u_k'v'd\gamma=-\int u_{k+1}v\,d\gamma$（任意 $v\in H^1$）。取内部测试得分布方程 $(r u_k')'=r u_{k+1}$，再由任意端点值的测试函数得到零导数边界条件。因一维 $H^1$ 有连续代表，右端 $r u_{k+1}$ 连续；分布原函数与经典原函数相差常数，故 $r u_k'$ 有 $C^1$ 代表，从而 $u_k\in C^2$；利用 $u_k''=u_{k+1}+V'u_k'$ 及系数光滑，逐阶提高所有 $u_k$ 的空间正则性。由谱乘子关于 $t$ 的微分和任意正时间下的上述估计，时间导数 $\partial_t^jP_tf=L^jP_tf$，在任意远离零的紧时间区间内这些正则性及连续性都成立（先在加权 $H^1$ 中通过支配收敛定理，再利用微分方程提升正则性）。因此以下计算在任意 $t>0$ 均在经典导数意义下成立，不必假设初值已有高阶边界相容性。
 
 现在先取 $h_0\in H^1$ 且 $0<c\le h_0\le C<\infty$，令 $h_t=P_th_0$。由正性及 $P_t1=1$ 可得 $c\le h_t\le C$，且 $\gamma(h_t)=M=\gamma(h_0)$ 保持。由于一维 $H^1$ 连续嵌入 $C(I)$，谱展开还表明 $t\downarrow0$ 时 $h_t\to h_0$ 于 $H^1$ 及一致范数，故可将正时间恒等式在相应连续性条件下延至零时刻。
 
 ## 109.2 熵耗散与 Fisher 信息耗散恒等式
 
-定义下列两个泛函（不要求质量归一化）：
+对具有正下界的正函数 $h$ 定义下列两个泛函（不要求质量归一化）：
 $$
 \operatorname{Ent}_\gamma(h)=\int h\log\frac h{\gamma(h)}d\gamma,\qquad
 \mathcal I_\gamma(h)=\int\frac{(h')^2}{h}d\gamma .
@@ -50,7 +50,7 @@ $$
 
 ## 109.3 正曲率下的对数 Sobolev 不等式
 
-假设 $V''\ge\kappa>0$。由上式及微分不等式，
+假设 $V''\ge\kappa>0$。对第109.1节的有严格正下界的 $H^1$ 初值 $h$，由上式得到 $\mathcal I'\le-2\kappa\mathcal I$，从而
 $$
 \mathcal I_\gamma(P_th)\le e^{-2\kappa(t-s)}\mathcal I_\gamma(P_sh),\quad t\ge s>0.
 $$
@@ -66,7 +66,7 @@ $$
 \mathcal I_\gamma(h_\epsilon)=\int\frac{4f^2(f')^2}{f^2+\epsilon}d\gamma
 \le4\int(f')^2d\gamma .
 $$
-当 $\epsilon\downarrow0$，由 $f$ 有界及 $u\log u$ 在零处连续延拓为零，熵收敛至 $\operatorname{Ent}_\gamma(f^2)$；零函数 $f=0$ 时按熵为零的约定直接成立。于是得到能量形式的对数 Sobolev 不等式
+当 $\epsilon\downarrow0$，由 $f$ 有界及 $u\log u$ 在零处连续延拓为零，且 $\gamma(f^2+\epsilon)\log\gamma(f^2+\epsilon)\to\gamma(f^2)\log\gamma(f^2)$，因此熵收敛至 $\operatorname{Ent}_\gamma(f^2)$；零函数 $f=0$ 时按熵为零的约定直接成立。于是得到能量形式的对数 Sobolev 不等式
 $$
 \boxed{\operatorname{Ent}_\gamma(f^2)\le\frac2\kappa\int(f')^2d\gamma,\qquad f\in H^1.}
 $$
@@ -74,15 +74,15 @@ $$
 
 ## 109.4 熵指数衰减及非正曲率下的估计
 
-取 $h$ 为正且有界的 $H^1$ 相对概率密度，$h_t=P_th$。将上一节的熵–Fisher 界应用于 $h_t$（或取 $f=\sqrt{h_t}$），得到
+仍设 $V''\ge\kappa>0$；取 $h$ 为具有严格正下界和有限上界的 $H^1$ 相对概率密度，$h_t=P_th$。将上一节的熵–Fisher 界应用于 $h_t$（或取 $f=\sqrt{h_t}$），得到
 $$
 \operatorname{Ent}_\gamma(h_t)\le e^{-2\kappa t}\operatorname{Ent}_\gamma(h),
 \qquad
 \mathcal I_\gamma(h_t)\le e^{-2\kappa t}\mathcal I_\gamma(h).
 $$
-第一式由 $\operatorname{Ent}'=-\mathcal I\le-2\kappa\operatorname{Ent}$，第二式由曲率 Fisher 恒等式。若 $h\in L^2$ 非负且 $\gamma(h)=1$，可用非负 $H^1$ 有界函数加趋零的正数、再归一化逼近它于 $L^2$（光滑函数的正部截断在 $L^2$ 中为收缩映射，且保持 $H^1$）。$P_t$ 的 $L^2$ 收缩给各固定时刻相应的 $L^2$ 逼近。熵在非负 $L^2$ 收敛下连续：$u\log u$ 在有界区间上一致连续，尾部可由 $|u\log u|\le o(u^2)$ 控制大值部分，在零处连续。因此上述熵衰减界推广至所有这种平方可积概率相对密度。不对一般平方可积初值断言从零时刻起的有限 Fisher 信息衰减估计。
+第一式由微分不等式 $\operatorname{Ent}'=-\mathcal I\le-2\kappa\operatorname{Ent}$ 及时间积分得出，第二式由曲率 Fisher 恒等式。若 $h\in L^2$ 非负且 $\gamma(h)=1$，可用非负 $H^1$ 有界函数加趋零的正数、再归一化逼近它于 $L^2$（光滑函数的正部截断在 $L^2$ 中为收缩映射，且保持 $H^1$）。$P_t$ 的 $L^2$ 收缩给各固定时刻相应的 $L^2$ 逼近。熵在非负 $L^2$ 收敛下连续：该收敛蕴含依测度收敛、$L^2$ 范数统一有界及总质量收敛；函数 $u\log u$ 连续延拓至零值，且 $|u\log u|/u^2\to0$ 当 $u\to\infty$，故可统一控制大值部分，再由有界连续截断的积分收敛和质量修正项连续性得到熵收敛。因此上述熵衰减界推广至所有这种平方可积概率相对密度。不对一般平方可积初值断言从零时刻起的有限 Fisher 信息衰减估计。
 
-若只有下界 $V''\ge-K$、$K\ge0$，同一恒等式仍给出 $\mathcal I_\gamma(P_th)\le e^{2Kt}\mathcal I_\gamma(h)$，但该上界不能直接在无穷时间区间上积分得到有限的对数 Sobolev 常数。有限区间上的参考密度仍可能具有对数 Sobolev 界，可用其他比较方法得到；本章曲率证明需要 $\kappa>0$。
+对具有上述正下界及 $H^1$ 正则性的初值，若只有下界 $V''\ge-K$、$K\ge0$，同一恒等式仍给出 $\mathcal I_\gamma(P_th)\le e^{2Kt}\mathcal I_\gamma(h)$，但该上界不能直接在无穷时间区间上积分得到有限的对数 Sobolev 常数。有限区间上的参考密度仍可能具有对数 Sobolev 界，可用其他比较方法得到；本章曲率证明需要 $\kappa>0$。
 
 ## 109.5 习题
 
@@ -103,7 +103,7 @@ $$
 </div>
 <div data-mb-exercise="ch109-ex04">
 
-证明相对概率密度的熵与 Fisher 指数衰减。并将熵衰减估计推广至平方可积非负初值。
+在第109.4节的正曲率和初值条件下，证明相对概率密度的熵与 Fisher 信息指数衰减。并将熵衰减估计推广至平方可积非负初值。
 
 </div>
 <div data-mb-exercise="ch109-ex05">
