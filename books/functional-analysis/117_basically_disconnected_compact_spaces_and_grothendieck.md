@@ -8,7 +8,7 @@
 
 基本不连通空间具有开闭集拓扑基。给定 $x\in U$ 且 $U$ 开，由紧 Hausdorff 空间的正则性，可取开邻域 $V$ 使 $x\in V\subset\overline V\subset U$。由正规性及 Urysohn 引理选取 $f:K\to[0,1]$，$f(x)=1$、$f=0$ 在 $K\setminus V$ 上。则余零集的闭包包含 $x$ 且含于 $\overline V\subset U$，又是开闭集，即得所需的开闭邻域。
 
-任意可数族开闭集 $C_j$ 的并是余零集：函数级数 $\sum_{j\ge1}2^{-j}\mathbf1_{C_j}$ 一致收敛，且其取正值的集合为 $\bigcup_jC_j$。由基本不连通性得
+任意可数族开闭集 $C_j$ 的并是余零集：函数级数 $\sum_{j\ge1}2^{-j}\mathbf1_{C_j}$ 由 Weierstrass 判别法一致收敛，故其和连续，且取正值的集合恰为 $\bigcup_jC_j$。由基本不连通性得
 
 $$
 \overline{\bigcup_{j\in A}C_j}\text{ 是开闭集}\qquad(A\subset\mathbb N).
@@ -31,7 +31,7 @@ D_i=\overline{\bigcup_{j\in A_i}C_j},\qquad
 V(a)=\sum_{i=1}^m\lambda_i\mathbf1_{D_i}.
 $$
 
-各 $D_i$ 为开闭集且两两不交，因此 $V(a)$ 连续，$\|V(a)\|_\infty\le\|a\|_\infty$。在 $C_j$ 上，$V(a)$ 等于 $a_j$；在 $K\setminus \overline{\bigcup_j C_j}$ 上为零。由于有限个闭包的并等于有限个并集的闭包，这些开闭集的并恰为 $\overline{\bigcup_jC_j}$。因此该连续函数由上述取值条件唯一确定：若两个连续函数满足上述条件，则在 $\bigcup_j C_j$（及其闭包）相等，并在闭包之外同为零。由这一唯一性，算子保持有限值序列的加法与数乘，故 $V$ 线性。
+各 $D_i$ 为开闭集且两两不交，因此 $V(a)$ 连续，$\|V(a)\|_\infty\le\|a\|_\infty$。在 $C_j$ 上，$V(a)$ 等于 $a_j$；在 $K\setminus \overline{\bigcup_j C_j}$ 上为零。又由有限个集合之并的闭包等于各闭包的并，知 $\bigcup_iD_i=\overline{\bigcup_j C_j}$。若两个连续函数满足上述取值条件，它们在 $\bigcup_j C_j$ 上相等，因连续性而在其闭包上也相等，且在闭包之外均为零。因此由这些条件唯一确定 $V(a)$。有限值序列之和及数乘仍为有限值序列，其对应函数的和及数乘满足相应取值条件，故由唯一性得 $V$ 线性。
 
 有界标量序列可在 $\ell^\infty$ 范数下由有限值序列逼近（对实数取有限区间划分，对复数取有界区域的有限网格划分），于是利用范数界和 $C(K)$ 完备性，将 $V$ 唯一连续延拓至整个 $\ell^\infty$。当 $a=e_j$ 时，函数 $\mathbf1_{C_j}$ 满足上述取值与补集上为零的条件，因此即为算子的像。如果每个 $C_j$ 非空，则 $V$ 等距，因为在任意 $C_j$ 上取得 $a_j$，有 $\|V(a)\|_\infty\ge\sup_j|a_j|$。若有空集，范数估计及指标函数关系仍成立，但不一定等距。
 
@@ -41,24 +41,24 @@ $$
 
 **定理。** 若紧 Hausdorff 空间 $K$ 基本不连通，则 $C(K)$ 是 Grothendieck 空间。
 
-设 $\varphi_n\in C(K)^*$ 弱星零。由 Riesz 表示定理将其表示为正则测度 $\mu_n\in M(K)$，由一致有界原理 $\sup_n\|\mu_n\|<\infty$。采用第116章的 Dieudonné–Grothendieck 测度弱紧判据（其中充分性作为外部定理引用）。若 $\{\mu_n\}$ 不相对弱紧，则存在不交开集 $U_j$ 与递增下标 $n_j$，使 $|\mu_{n_j}|(U_j)\ge\eta>0$。与第116章相同，可令下标严格递增：任何固定有限个测度在不交开集上的变差趋零。由第116章的相位分组与开闭集近似（由117.1节，空间具有开闭集基），可找到开闭集 $C_j\subset U_j$，使
+设 $\varphi_n\in C(K)^*$ 弱星零。由 Riesz 表示定理表示为正则测度 $\mu_n\in M(K)$，且由一致有界原理 $\sup_n\|\mu_n\|<\infty$。采用第116章的 Dieudonné–Grothendieck 测度弱紧判据（其充分性作为外部定理引用）。若 $\{\mu_n\}$ 不相对弱紧，判据给出不交开集序列及一致趋零条件的失败；用116.3节的子列选择，得到两两不交开集 $U_j$ 与严格递增下标 $n_j$，使 $|\mu_{n_j}|(U_j)\ge\eta>0$。由117.1节，$K$ 有开闭集基。应用116.1节相位分组及116.2节开闭近似，先选相位集使测度值模至少为 $\eta/8$，再控制对称差的变差小于 $\eta/16$，可取开闭集 $C_j\subset U_j$，使
 
 $$
 |\mu_{n_j}(C_j)|\ge\eta/16.
 $$
 
-对该不交开闭集族应用 117.2 的算子 $V$，从而 $\theta_j=V^*\varphi_{n_j}$ 是 $(\ell^\infty)^*$ 中的弱星零列。由 Phillips 引理得 $\sum_k|\theta_j(e_k)|\to0$，但
+由117.2节，对这些两两不交的开闭集构造 $V:\ell^\infty\to C(K)$。令 $\theta_j=V^*\varphi_{n_j}$；对任意固定 $a\in\ell^\infty$，有 $\theta_j(a)=\varphi_{n_j}(Va)\to0$。故 $(\theta_j)$ 为 $(\ell^\infty)^*$ 中的弱星零列。Phillips 引理给 $\sum_k|\theta_j(e_k)|\to0$，但
 
 $$
 |\theta_j(e_j)|=|\varphi_{n_j}(\mathbf1_{C_j})|
 =|\mu_{n_j}(C_j)|\ge\eta/16,
 $$
 
-矛盾。因此 $\{\mu_n\}$ 相对弱紧。由 Eberlein–Šmulian 定理，任意子序列均有弱收敛子列，且极限必须为原弱星极限零。故原序列弱收敛于零，Grothendieck 性质成立。
+矛盾。因此 $\{\mu_n\}$ 相对弱紧。若 $(\varphi_n)$ 不弱收敛于零，则存在 $x^{**}\in C(K)^{**}$、$\epsilon>0$ 及子列 $(\varphi_{n_j})$ 使 $|x^{**}(\varphi_{n_j})|\ge\epsilon$。由相对弱紧性及 Eberlein–Šmulian 定理，此子列进一步有弱收敛子列，其弱星极限同为原序列的弱星极限零，从而其弱极限为零。这与正下界矛盾。故原序列弱收敛于零，Grothendieck 性质成立。
 
 ## 117.4 两个拓扑边界例子
 
-离散集合 $I$ 的 Stone–Čech 紧化 $\beta I$ 极端不连通。为此考虑稠密的离散子集 $I$：任意开集 $U\subset\beta I$ 的闭包等于 $\overline{U\cap I}$。因为 $I$ 稠密，对 $U$ 中任意一点，其每个邻域都与 $U\cap I$ 相交，故得等式。任意 $A\subset I$ 的闭包是开闭集（由指标函数的连续延拓得到），因此 $U$ 的闭包为开。于是 $\ell^\infty(I)=C(\beta I)$ 对任意指标集合都具有 Grothendieck 性质。
+离散集合 $I$ 的 Stone–Čech 紧化 $\beta I$ 极端不连通。由于 $I$ 稠密，任意开集 $U\subset\beta I$ 的闭包等于 $\overline{U\cap I}$：任意 $x\in U$ 的邻域与 $U$ 的交为包含 $x$ 的开邻域（取开邻域即可），因而与 $I$ 相交；反向包含显然。任意 $A\subset I$ 的指标函数延拓为 $\beta I$ 上的连续函数，由稠密性，其值仅为零或一。取值为一的集合是开闭集，且其中 $A$ 稠密，故恰为 $\overline A$。于是 $U$ 的闭包为开。由 Stone–Čech 延拓性质，$\ell^\infty(I)$ 与 $C(\beta I)$ 等距同构，对任意指标集合均具有 Grothendieck 性质。空集合情形两空间均为零。
 
 零维紧空间（即具有开闭集基的紧空间）未必基本不连通。例如 $K=\{0\}\cup\{1/n:n\ge1\}$，其孤立点单集和包含序列尾部的零点邻域构成开闭基。令 $U=\{1/(2n):n\ge1\}$；它是可数个开闭单点的并，因而是余零集，但其闭包含零却不含奇数指标对应的各项，故非开集。该 $C(K)$ 与收敛序列空间 $c$ 等距同构，后者可分但非反身（包含闭子空间 $c_0$），故不具有 Grothendieck 性质。该例说明在孤立点上指定任意有界函数值未必能连续延拓至零点。
 

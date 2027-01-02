@@ -6155,7 +6155,7 @@ $$
 
 <div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
 
-$\ell^1$ 可分，故前章定理给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位球中任意序列 $x_n$，$(Tx_n)$ 相对弱紧，Eberlein–Šmulian 给弱收敛子列。$\ell^1$ 的 Schur 性说明该子列范数收敛。因此 $T(B_X)$ 中每个序列包含范数收敛子列，由度量空间的相对紧判据，$T$ 紧。若目标为 $\ell^2$ 则无法照搬最后一步，其弱零标准基范数不趋于零。
+$\ell^1$ 可分，故115.2的可分目标结论给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位球中任意序列 $x_n$，$(Tx_n)$ 相对弱紧，Eberlein–Šmulian 给弱收敛子列。$\ell^1$ 的 Schur 性说明该子列范数收敛。因此 $T(B_X)$ 中每个序列包含范数收敛子列，由度量空间的相对紧判据，$T$ 紧。若目标为 $\ell^2$ 则无法照搬最后一步，其弱零标准基范数不趋于零。
 
 </div>
 
@@ -6171,7 +6171,7 @@ $\ell^1$ 可分，故前章定理给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位�
 
 <div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
 
-若结论不成立，抽取不交 Borel 集序列的子列，重新编号为 $A_n$，及 $\mu_n\in\mathcal H$，使 $|\mu_n|(A_n)\ge\eta>0$。由实测度的正负分解或复测度的四扇区相位分解，选取 Borel 子集 $B_n\subset A_n$ 使 $|\mu_n(B_n)|\ge\eta/8$。由两两不交性，算子 $T\mu=(\mu(B_n))_n$ 从 $M(K)$ 到 $\ell^1$ 有界，且范数至多一。由于 $\mathcal H$ 相对弱紧，$T\mathcal H$ 相对弱紧；由 Eberlein–Šmulian 定理与 Schur 性质可得相对范数紧。
+若结论不成立，则存在 $\eta>0$，抽取并重新编号两两不交的 Borel 集子列 $A_n$ 后，可选取 $\mu_n\in\mathcal H$ 使 $|\mu_n|(A_n)\ge\eta$（先减小原正下界）。由116.1节的实测度 Hahn 分解或复测度的单位圆四扇区分解，可选 Borel 集 $B_n\subset A_n$ 满足 $|\mu_n(B_n)|\ge\eta/8$。由于两两不交，$\sum_n|\mu(B_n)|\le\sum_n|\mu|(B_n)\le\|\mu\|$，故 $T\mu=(\mu(B_n))_n$ 定义范数不超过一的线性算子 $T:M(K)\to\ell^1$。因 $\mathcal H$ 相对弱紧，其像相对弱紧，再由 Eberlein–Šmulian 定理及 Schur 性质知像相对范数紧。
 
 给定 $\varepsilon>0$，取有限 $\varepsilon/2$ 范数网覆盖此像；有限个网中心的坐标序列均趋于零，故对充分大的 $n$，各中心的第 $n$ 坐标模不超过 $\varepsilon/2$，像集中各元素的该坐标模不超过 $\varepsilon$。这与 $|\mu_n(B_n)|\ge\eta/8$ 矛盾。此结论不要求 $A_n$ 开，也不依赖经典判据的充分性。
 
@@ -6200,15 +6200,15 @@ $$
 =\sum_j|(V^*\varphi_n)(e_j)|\longrightarrow0.
 $$
 
-每个这样的和本身亦由 $\|\varphi_n\|$ 控制，可由有限项符号（或相位）的选择以及单调极限证明。证明无需假定相应的集合函数具有可数可加性。
+对每个固定 $n$ 及任意有限集 $F$，选标量 $\lambda_j$（$j\in F$）使 $|\lambda_j|\le1$ 且 $\lambda_j\varphi_n(\mathbf1_{A_j})=|\varphi_n(\mathbf1_{A_j})|$（零值处可取 $\lambda_j=0$）。由两两不交性，$\|\sum_{j\in F}\lambda_j\mathbf1_{A_j}\|_\infty\le1$，故 $\sum_{j\in F}|\varphi_n(\mathbf1_{A_j})|\le\|\varphi_n\|$。取有限部分和的上确界即得绝对和有界。证明无须假定相应的集合函数可数可加。
 
 </div>
 
 <div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
 
-假设存在有界满射 $Q:\ell^\infty\to c_0$。由于母空间 Grothendieck，商空间 $c_0$ 也 Grothendieck；它可分，故必反身。但 $c_0^{**}=\ell^\infty$ 而自然嵌入非满射，故矛盾。无限维 $\ell^1$ 同样可分且非反身，例如其标准基序列无弱收敛子列（Schur 性），所以也不可能是该有界满射的目标。
+假设存在有界线性满射 $Q:\ell^\infty\to c_0$。由于母空间 Grothendieck，商空间 $c_0$ 也 Grothendieck；它可分，故必反身。但 $c_0^{**}=\ell^\infty$ 而自然嵌入非满射，故矛盾。无限维 $\ell^1$ 同样可分且非反身，例如其标准基序列无弱收敛子列（Schur 性），所以也不可能是该有界线性满射的目标。
 
-若存在 $\ell^\infty$ 到 $c_0$ 的有界投影，当然给出到 $c_0$ 的有界满射。因此上述结论比第114章的无投影推论更强，它甚至禁止不要求在 $c_0$ 上为恒等的满射；前章仅用 Phillips 引理的证明则不需要本章引入的测度弱紧判据。
+若存在 $\ell^\infty$ 到 $c_0$ 的有界投影，当然给出到 $c_0$ 的有界线性满射。因此上述结论比第114章的无投影推论更强，它甚至禁止不要求在 $c_0$ 上为恒等的满射；前章仅用 Phillips 引理的证明则不需要本章引入的测度弱紧判据。
 
 </div>
 
@@ -6280,15 +6280,15 @@ $$
 
 对 $F(x)=\sup\{r\in\mathbb Q:x\in C_r\}$，若 $F(x)>t$，存在 $r>t$ 且 $x\in C_r$，反之亦然；故 $\{F>t\}=\bigcup_{r>t}C_r$ 开。若 $F(x)<t$，选取 $r$ 严格介于两者之间，必有 $x\notin C_r$。反之，若某 $r<t$ 使 $x\notin C_r$，由于 $C_r$ 关于 $r$ 单调递减，$F(x)\le r<t$。故 $\{F<t\}=\bigcup_{r<t}(K\setminus C_r)$ 亦开。因此 $F$ 连续。
 
-对任意 $n$，$r<f_n(x)$ 则 $x\in U_r\subset C_r$，令 $r\uparrow f_n(x)$ 得 $F(x)\ge f_n(x)$。任意连续共同上界 $g$ 在 $U_r$ 上严格大于 $r$，在闭包 $C_r$ 上至少为 $r$；故 $g(x)\ge F(x)$。因此所构造的函数为最小上界。逐点上确界可能在某些边界点不连续，例如在基本不连通空间中对非闭余零集 $U=\{f>0\}$ 的 $f_n=\min(nf,1)$，逐点上确界为 $\mathbf1_U$，但连续格上的序上确界为 $\mathbf1_{\overline U}$；故逐点上确界不能一般地替代序上确界。
+对任意 $n$，取有理数 $r<f_n(x)$，则 $x\in U_r\subset C_r$，令 $r\uparrow f_n(x)$ 得 $F(x)\ge f_n(x)$。任意连续共同上界 $g$ 在 $U_r$ 上严格大于 $r$，故在 $C_r$ 上至少为 $r$，从而 $g(x)\ge F(x)$，证得最小上界。逐点上确界不一定连续。具体取 $K=\beta\mathbb N$，将 $f(j)=1/j$ 延拓为连续函数 $f$，其在非主超滤子处为零（因为对任意正阈值，大于该阈值的自然数集合有限）。令 $U=\{f>0\}=\mathbb N$，这是稠密非闭的余零集。$f_n=\min(nf,1)$ 的逐点上确界为 $\mathbf1_U$，而其连续格中的序上确界为 $\mathbf1_{\overline U}=1$，故不能以逐点上确界替代。
 
 </div>
 
 <div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
 
-由第一题，只需处理递增且有序上界的序列 $f_n\in L^\infty$。取各自的可测代表和上界 $g$ 的代表。序关系给每条 $f_n\le f_{n+1}$、$f_n\le g$ 各有一个可测零集作为例外；有限本质范数的下上界也各有零集。把这些可数例外并成一个零集 $N$。在补集上定义 $F(\omega)=\sup_n f_n(\omega)$，在 $N$ 上置零，因可数上确界而 $\mathcal F$ 可测（不要求底空间有拓扑）。在 $N$ 外 $f_1\le F\le g$，故 $F\in L^\infty$。对任何其他序上界 $h$，将 $f_n\le h$ 的可数例外零集也并起来，在满测集上 $F\le h$，于是 $F$ 是序上确界。
+由第一题，只需处理递增且有序上界的序列 $f_n\in L^\infty$。取各自的可测代表和上界 $g$ 的代表。序关系给每条 $f_n\le f_{n+1}$、$f_n\le g$ 各有一个可测零集作为例外；有限本质范数的下上界也各有零集。把这些可数例外并成一个零集 $N$。在补集上定义 $F(\omega)=\sup_n f_n(\omega)$，在 $N$ 上置零，因可数上确界而 $F$ 可测（不要求底空间有拓扑）。在 $N$ 外 $f_1\le F\le g$，故 $F\in L^\infty$。对任何其他序上界 $h$，将 $f_n\le h$ 的可数例外零集也并起来，在满测集上 $F\le h$，于是 $F$ 是序上确界。
 
-对于不可数多个零集，其并未必为零，甚至未必可测。例如 Lebesgue 空间中的每个单点为零测集，但所有单点集的并为具有正测度的整个区间。因此不能直接利用上述逐点构造证明不可数 Dedekind 完备性；更一般的结论需要附加的测度代数条件或独立证明。
+不可数个可测零集的并未必为零，甚至未必可测。例如 Lebesgue 区间的每个单点均为零测集，但所有单点的并为整个区间，具有正测度。这里仅说明上述可数并零集的证明不能直接推广；不能据此断言该测度空间的 $L^\infty$ 不具通常的 Dedekind 完备性。
 
 </div>
 
@@ -6344,7 +6344,7 @@ $$
 
 <div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
 
-令 $u=|s|/M$。若 $u>1$，由非负性知 $\frac{u-1}{u^2}\le1/4$ 等价于 $4u-4\le u^2$，即 $(u-2)^2\ge0$。平方并乘 $s^4/M^2$ 得
+设 $M>0$。若 $|s|>M$，令 $u=|s|/M>1$；此时 $\frac{u-1}{u^2}\le1/4$ 等价于 $4u-4\le u^2$，即 $(u-2)^2\ge0$。因双方非负，平方后乘以 $s^4/M^2$，得
 
 $$
 (|s|-M)^2\le s^4/(16M^2).
@@ -6371,7 +6371,7 @@ $h=0$ 时原像为零。
 </div>
 <div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
 
-设 $u_j=Ae_j$。对于任意固定的 $a$，$|(Aa)(t)|=|\sum_j a_ju_j(t)|\le\|a\|_2\|u(t)\|_2$ 几乎处处，故 $\|A\|\le\operatorname{ess\,sup}\|u(t)\|_2$。反之，对可数稠密单位向量 $a$ 同时在一个零测集的补集上有 $|\langle a,u(t)\rangle|\le\|A\|$，由连续性将不等式推广至所有单位向量并取上确界，即得反向不等式。若 $n=4$ 且为右逆，有 $4=\mathbb E\sum_{j=1}^4u_jr_j\le2\|A\|$，故范数不小于2。标准 Rademacher 和给出上界2，且在四个符号均为正的集合上，取单位向量 $(1,1,1,1)/2$ 得值2，故最小范数恰为2。
+设 $u_j=Ae_j$，取其实可测代表，记 $u(t)=(u_j(t))_{j=1}^n$。由 Cauchy–Schwarz，对任意固定 $a$，$|(Aa)(t)|=|\sum_j a_ju_j(t)|\le\|a\|_2\|u(t)\|_2$ 几乎处处，故 $\|A\|\le\operatorname{ess\,sup}\|u(t)\|_2$。反向在单位球面中选取可数稠密集合，并除去这些单位向量各自范数估计所对应的例外零集之并；在补集上由连续性知所有单位向量满足 $|\langle a,u(t)\rangle|\le\|A\|$，对单位向量取上确界后再取本质上确界得反向不等式。若 $n=4$ 且 $A$ 为右逆，有 $\mathbb E u_jr_i=\delta_{ij}$，由 Cauchy–Schwarz 得 $4=\mathbb E\sum_{j=1}^4u_jr_j\le2\|A\|$。而标准 Rademacher 和的范数不超过2；取单位向量 $(1,1,1,1)/2$，在全正号的正测度集合上取得值2，故最小范数为2。
 
 </div>
 <div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">

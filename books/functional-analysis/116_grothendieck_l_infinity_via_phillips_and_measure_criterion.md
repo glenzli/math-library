@@ -12,7 +12,7 @@ $$
 \sup_{\mu\in\mathcal H}|\mu|(U_j)\longrightarrow0.
 $$
 
-这里使用总变差而非仅仅 $\mu(U_j)$，符号或复相位之间的抵消不能保证总变差趋于零。下面利用算子理论证明必要性。若条件失败，则可取 $\mu_j\in\mathcal H$、两两不交开集 $U_j$，使 $|\mu_j|(U_j)\ge\eta>0$。对每个 $j$ 选择 Borel 集 $B_j\subset U_j$ 满足 $|\mu_j(B_j)|\ge\eta/8$：实数情形可用正负分解；复数情形可将 Radon–Nikodym 相位划分为四个宽 $\pi/2$ 的扇区，必有一组对应的变差不小于 $\eta/4$，乘以适当单位复数后，积分的实部至少为该变差的 $1/\sqrt2$ 倍，故所取常数 $1/8$ 满足要求。因而 $\{B_j\}$ 也不交。
+这里使用总变差而非仅仅 $\mu(U_j)$，符号或复相位的抵消不能保证总变差趋零。下面证明必要性。若一致趋零条件不成立，存在 $\eta>0$；抽取并重新编号开集的子列后，可选取 $\mu_j\in\mathcal H$ 使 $|\mu_j|(U_j)\ge\eta$（将原正下界适当缩小即可）。对每个 $j$ 选 Borel 集 $B_j\subset U_j$ 使 $|\mu_j(B_j)|\ge\eta/8$：实情形由 Hahn 分解可得；复情形写 $d\mu_j=h_j\,d|\mu_j|$，其中 $|h_j|=1$ 几乎处处。取四个互不交的半开扇区划分单位圆，每组宽度 $\pi/2$，对应 Borel 集构成 $U_j$ 的分割（忽略一个零变差集）。至少一组的变差不小于 $\eta/4$，乘以单位复数使对应扇区的中心相位为零后，积分实部至少为该变差的 $1/\sqrt2$ 倍，故 $\eta/8$ 的下界成立。由于 $B_j\subset U_j$，这些集合两两不交。
 
 考虑有界算子
 
@@ -30,7 +30,7 @@ $$
 \overline A=\{\mathcal U:A\in\mathcal U\},
 $$
 
-这些集合依据超滤子对有限交及补集的性质构成拓扑基，自然数对应的主超滤子集合稠密。反之，每个开闭集都是有限个此类基元素的并，因而仍对应某个 $A$。这里 $\overline A$ 也是 $A$ 在 $\beta\mathbb N$ 中的闭包。每个有界序列作为 $\mathbb N$ 上的有界连续函数，唯一延拓至 $\beta\mathbb N$ 上的连续函数，保持范数。这是 Stone–Čech 的延拓性质，于是
+这些集合构成拓扑基，因为两个基元素的交对应原集合的交，补集对应补集。主超滤子组成的自然数集稠密：每个非空基元素所对应的集合非空，包含一个主超滤子。每个开闭集是有限个基元素的并（由紧性），故仍对应某个 $A$。对任意 $\mathcal U\in\overline A$ 以及任意含 $\mathcal U$ 的基邻域 $\overline B$，有 $A\cap B\in\mathcal U$，从而 $A\cap B\ne\varnothing$，该邻域与 $A$ 的主超滤子相交。由此及 $\overline A$ 闭可知该记号确为 $A$ 在 $\beta\mathbb N$ 中的闭包。每个有界序列视为 $\mathbb N$ 上的有界连续函数，唯一等范数延拓至 $\beta\mathbb N$；于是
 
 $$
 \ell^\infty=C(\beta\mathbb N)
@@ -38,13 +38,13 @@ $$
 
 给出等距同构。可先对有限值有界序列由开闭集指标函数构造延拓，再由一致逼近得到一般有界实或复序列的延拓；由稠密性可得延拓唯一且保持范数。
 
-下面说明正则测度的开闭集近似性质。若 $K$ 是具有开闭集拓扑基的紧 Hausdorff 空间，$\mu\in M(K)$，$B\subset U$ 为 Borel 集且 $U$ 开，则对任意 $\delta>0$ 存在开闭集 $C\subset U$ 使 $|\mu|(B\triangle C)<\delta$。证明。由正则性选取紧集 $L\subset B$ 及开集 $O\supset B$，使 $|\mu|(B\setminus L)+|\mu|(O\setminus B)<\delta$，并可将 $O$ 与 $U$ 相交。由开闭集基的性质，为 $L$ 中每一点选取含于 $O$ 的开闭邻域，取有限子覆盖并令其并集为 $C$ 满足 $L\subset C\subset O$。于是 $B\triangle C$ 包含于两误差集合之并，结论成立。
+若 $K$ 为具有开闭集基的紧 Hausdorff 空间，$\mu\in M(K)$，$B\subset U$ 为 Borel 集且 $U$ 开，则任给 $\delta>0$，存在开闭集 $C\subset U$ 使 $|\mu|(B\triangle C)<\delta$。证明。由有限正则测度 $|\mu|$ 的内外正则性，选紧集 $L\subset B$ 及开集 $O\supset B$，使 $|\mu|(B\setminus L)+|\mu|(O\setminus B)<\delta$，将 $O$ 替换为 $O\cap U$ 后仍满足估计。若 $L=\varnothing$，取 $C=\varnothing$ 即可；否则由开闭集基，为 $L$ 中每点选取含于 $O$ 的开闭邻域，取有限子覆盖的并 $C$，满足 $L\subset C\subset O\subset U$。由 $B\triangle C\subset (B\setminus L)\cup(O\setminus B)$ 得证。
 
 ## 116.3 从 Phillips 引理到 Grothendieck 定理
 
 设 $\varphi_n$ 是 $(\ell^\infty)^*$ 的弱星零列。由 Riesz 表示定理，将其表示为 $\mu_n\in M(\beta\mathbb N)$。由一致有界原理，这些测度的变差范数一致有界。我们证明这族测度对任何两两不交开集 $U_j$ 满足总变差一致趋于零的条件。
 
-反设结论不成立，可取递增的下标 $n_j$（必要时抽取开集序列的子列并重新编号为 $j$），满足 $|\mu_{n_j}|(U_j)\ge\eta>0$。测度下标可以取为严格递增，因为每个固定的有限测度在不交开集上的变差序列趋零，对有限族测度也一致趋于零。由 116.1 的相位分组，选择 $B_j\subset U_j$ 使 $|\mu_{n_j}(B_j)|\ge\eta/8$，再由116.2节的近似性质，得到开闭集 $C_j\subset U_j$ 满足 $|\mu_{n_j}(C_j)|\ge\eta/16$。这些开闭集两两不交，故对应两两不交的自然数子集 $A_j$。
+反设一致趋零条件不成立。则可取某 $\eta>0$ 及无限多的开集指标 $j$，使 $\sup_n|\mu_n|(U_j)>2\eta$。对任意固定 $N$，由于开集两两不交且各测度有限，有 $\max_{1\le n\le N}|\mu_n|(U_j)\to0$。故可递归选取严格递增的开集指标及严格递增测度指标 $n_j$，重新编号开集后满足 $|\mu_{n_j}|(U_j)\ge\eta$。由116.1节的相位分组，选 Borel 集 $B_j\subset U_j$ 使 $|\mu_{n_j}(B_j)|\ge\eta/8$，再由116.2节取开闭集 $C_j\subset U_j$，满足 $|\mu_{n_j}|(B_j\triangle C_j)<\eta/16$。因 $|\mu_{n_j}(B_j)-\mu_{n_j}(C_j)|\le|\mu_{n_j}|(B_j\triangle C_j)$，得 $|\mu_{n_j}(C_j)|\ge\eta/16$。这些开闭集两两不交，故对应两两不交的自然数子集 $A_j$。
 
 定义有界线性算子 $V:\ell^\infty\to\ell^\infty$：
 
@@ -62,7 +62,7 @@ $$
 
 最后，弱收敛子列的极限必为其弱星极限零。若原序列非弱零，存在双对偶泛函及一子列，使该泛函在子列上的绝对值具有正下界；相对弱紧性和 Eberlein–Šmulian 可进一步抽取弱收敛子列，极限只能为零，矛盾。所以原序列弱零。$\ell^\infty$ 为 Grothendieck 空间。其中使用了116.1节测度弱紧判据的充分性。
 
-由于 $\ell^\infty$ 含有闭的非反身子空间 $c_0$，而反身 Banach 空间的闭子空间反身，所以 $\ell^\infty$ 不反身。这证明了上一章可分性条件不能去掉。另由前章任意到可分空间的有界算子均弱紧，特别所有 $\ell^\infty\to c_0$ 的有界算子弱紧，因此不存在一个限制于 $c_0$ 是恒等的有界线性算子。
+由于 $\ell^\infty$ 含有闭的非反身子空间 $c_0$，而反身 Banach 空间的闭子空间反身，所以 $\ell^\infty$ 不反身。这说明第115章“可分 Grothendieck 空间必反身”中的可分性条件不能去掉。另由前章任意到可分空间的有界算子均弱紧，特别所有 $\ell^\infty\to c_0$ 的有界算子弱紧，因此不存在一个限制于 $c_0$ 是恒等的有界线性算子。
 
 ## 116.4 习题
 
@@ -92,7 +92,7 @@ $$
 
 <div data-mb-exercise="ch116-ex05">
 
-利用 Grothendieck 性质和可分商结论证明不存在有界满射 $\ell^\infty\to c_0$，也不存在有界满射到无限维 $\ell^1$；与第114章的无投影结论比较。
+利用 Grothendieck 性质和可分商结论证明不存在有界线性满射 $\ell^\infty\to c_0$，也不存在有界线性满射到无限维 $\ell^1$；与第114章的无投影结论比较。
 
 </div>
 

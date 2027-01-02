@@ -14,7 +14,7 @@ $$
 
 将收敛序列减去其极限，即知此定义等价于每个弱星收敛的序列均弱收敛于同一极限。弱星收敛序列由一致有界原理必为范数有界。这里定义的是序列条件，不能据此断言对偶空间上的弱星拓扑与弱拓扑相同。
 
-**定理。** $X$ 为 Grothendieck 空间当且仅当每个有界线性算子 $T:X\to c_0$ 都弱紧。
+**定理。** 设 $X$ 为实或复 Banach 空间。$X$ 为 Grothendieck 空间当且仅当每个有界线性算子 $T:X\to c_0$ 都弱紧（标量域相同）。
 
 先设 $X$ 具有该性质。记 $\varphi_n=T^*e_n$，其中 $e_n$ 是 $c_0^*=\ell^1$ 的标准基。由于 $Tx\in c_0$，有 $\varphi_n(x)=(Tx)_n\to0$，故 $(\varphi_n)$ 弱星零，由假设它也弱收敛于零。对任意 $x^{**}\in X^{**}$，
 
@@ -28,13 +28,13 @@ $$
 
 ## 115.2 可分目标的更强结论
 
-若 $X$ 具有 Grothendieck 性质，而 $Y$ 为可分 Banach 空间，则任意有界线性 $T:X\to Y$ 都弱紧。证明。$Y^*$ 单位球弱星序列紧（可由稠密可数测试点的对角抽取及一致范数界证明）。给定 $T^*(B_{Y^*})$ 中的任意序列，从相应的原像序列中抽取弱星收敛子列 $\psi_{n_j}\overset{*}{\rightharpoonup}\psi$。由于伴随算子对弱星拓扑连续，$T^*\psi_{n_j}\overset{*}{\rightharpoonup}T^*\psi$，由 Grothendieck 性质，该子列弱收敛。Eberlein–Šmulian 定理的相对弱紧版本说明 $T^*(B_{Y^*})$ 相对弱紧。因此 $T^*$ 弱紧，而 Gantmacher 定理的伴随等价性可知 $T$ 弱紧。
+设 $X,Y$ 为同一标量域上的 Banach 空间，$X$ 具有 Grothendieck 性质且 $Y$ 可分。则任意有界线性算子 $T:X\to Y$ 弱紧。证明。由113.3节，$B_{Y^*}$ 弱星序列紧。任取 $T^*(B_{Y^*})$ 中的序列，逐项选取原像 $\psi_n\in B_{Y^*}$，抽取弱星收敛子列 $\psi_{n_j}\overset{*}{\rightharpoonup}\psi\in B_{Y^*}$。伴随算子弱星连续，因为 $(T^*\psi)(x)=\psi(Tx)$，故 $T^*\psi_{n_j}\overset{*}{\rightharpoonup}T^*\psi$。由 Grothendieck 性质，此子列弱收敛，且其极限仍在像集内。因此 $T^*(B_{Y^*})$ 弱序列紧，由 Eberlein–Šmulian 定理知其弱紧。故 $T^*$ 弱紧，再由第46章的伴随不变性得 $T$ 弱紧。
 
-反身空间满足 Grothendieck 性质，因为此时对偶的双对偶测试全来自原空间。若 $X$ 本身可分且 Grothendieck，令 $T=I_X$ 代入上述结论，则单位球相对弱紧且弱闭，故弱紧，$X$ 反身。从而在可分 Banach 空间类中，Grothendieck 性质与反身性等价；只有在可能不可分的空间中，两者才有分离的机会。
+反身空间满足 Grothendieck 性质，因为此时 $X^*$ 上的全部弱测试 $X^{**}$ 都是由原空间 $X$ 的规范嵌入给出的弱星测试。若 $X$ 本身可分且 Grothendieck，令 $T=I_X$ 代入上述结论，则单位球相对弱紧且弱闭，故弱紧，$X$ 反身。从而在可分 Banach 空间类中，Grothendieck 性质与反身性等价；只有在可能不可分的空间中，两者才有分离的机会。
 
 ## 115.3 商空间与补空间
 
-设 $Q:X\to Y$ 为有界满射。若 $X$ 是 Grothendieck 空间，则 $Y$ 也是。给定 $Y^*$ 中的弱星零列 $(\psi_n)$，$Q^*\psi_n$ 在 $X^*$ 中弱星零，故弱零。另一方面由开映射定理存在常数 $c>0$ 使 $\|Q^*\psi\|\ge c\|\psi\|$，故 $Q^*:Y^*\to Q^*(Y^*)$ 是到闭子空间的同构。任意 $y^{**}\in Y^{**}$，可以先定义在这个子空间上的连续线性泛函
+设 $Q:X\to Y$ 为有界线性满射。若 $X$ 是 Grothendieck 空间，则 $Y$ 也是。给定 $Y^*$ 中的弱星零列 $(\psi_n)$，$Q^*\psi_n$ 在 $X^*$ 中弱星零，故弱零。另一方面由开映射定理存在常数 $c>0$ 使 $\|Q^*\psi\|\ge c\|\psi\|$，故 $Q^*:Y^*\to Q^*(Y^*)$ 是到闭子空间的同构。任意 $y^{**}\in Y^{**}$，可以先定义在这个子空间上的连续线性泛函
 
 $$
 Q^*\psi\longmapsto y^{**}(\psi),
@@ -46,7 +46,7 @@ Grothendieck 性质未必由一般闭子空间继承。例如 $c_0$ 不是 Groth
 
 ## 115.4 与有限制集的联系
 
-第113章称有界集 $A\subset X$ 为有限制集（limited set），若每个弱星零列 $\varphi_n$ 都满足 $\sup_{x\in A}|\varphi_n(x)|\to0$；若仅要求对弱零列成立，则称为 DP 集合。在 Grothendieck 空间中两类集合一致，因为序列条件等价。若这样的空间同时有 Dunford–Pettis 性质和 Gelfand–Phillips 性质，则每个相对弱紧集均为 DP 集，从而是有限制集合，并且相对范数紧。特别地，对任意弱零序列，其项所成集合与零的并相对弱紧，故序列的范数必须趋零（否则存在范数具有正下界的子列，再由相对范数紧性抽取范数收敛子列，即得矛盾）。因此该空间具有 Schur 性质。
+第113章称有界集 $A\subset X$ 为有限制集（limited set），若每个弱星零列 $\varphi_n$ 都满足 $\sup_{x\in A}|\varphi_n(x)|\to0$；若仅要求对弱零列成立，则称为 DP 集合。在 Grothendieck 空间中两类集合一致，因为两类零序列一致。若这样的空间同时有 Dunford–Pettis 性质和 Gelfand–Phillips 性质，则每个相对弱紧集均为 DP 集，从而是有限制集合，并且相对范数紧。特别地，若序列 $x_n\rightharpoonup0$，则 $\{x_n:n\ge1\}\cup\{0\}$ 弱紧，故相对范数紧。若 $\|x_n\|$ 不趋零，可选范数具有正下界的子列，再抽取范数收敛子列。其弱极限为零，故其范数极限必为零，矛盾。从而 $X$ 具有 Schur 性质。
 
 ## 115.5 习题
 
@@ -64,13 +64,13 @@ Grothendieck 性质未必由一般闭子空间继承。例如 $c_0$ 不是 Groth
 
 <div data-mb-exercise="ch115-ex03">
 
-设 $Q:X\to Y$ 有界满射。用开映射定理证明 $Q^*$ 有统一下界，并说明 $Q^*$ 的像为闭子空间。
+设 $Q:X\to Y$ 有界线性满射。用开映射定理证明 $Q^*$ 有统一下界，并说明 $Q^*$ 的像为闭子空间。
 
 </div>
 
 <div data-mb-exercise="ch115-ex04">
 
-若 $X$ 是 Grothendieck 空间，证明任意 $T:X\to\ell^1$ 均为紧算子。
+若 $X$ 是 Grothendieck 空间，证明任意有界线性算子 $T:X\to\ell^1$ 均为紧算子。
 
 </div>
 
