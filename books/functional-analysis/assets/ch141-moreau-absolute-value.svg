@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 372" width="820" height="372" role="img" aria-labelledby="title desc">
+<title id="title">绝对值函数的 Moreau 包络与近端映射</title>
+<desc id="desc">参数 λ=1。左图原函数绝对值为灰色虚线，Moreau 包络为蓝色，连接点 u=±1。右图近端映射是绿色软阈值函数，包络梯度是橙色截断函数，二者的和等于原输入。</desc>
+<rect width="820" height="372" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="29" font-size="18" font-weight="600">绝对值与 Moreau 包络</text>
+<text x="445" y="29" font-size="18" font-weight="600">近端映射与包络梯度</text>
+<path d="M54 280 L54 65.6" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="54" y="297" font-size="12" text-anchor="middle" fill="#52616b">−3</text>
+<path d="M106 280 L106 65.6" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="106" y="297" font-size="12" text-anchor="middle" fill="#52616b">−2</text>
+<path d="M158 280 L158 65.6" fill="none" stroke="#c5ced3" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="158" y="297" font-size="12" text-anchor="middle" fill="#52616b">−1</text>
+<path d="M210 280 L210 65.6" fill="none" stroke="#c5ced3" stroke-width="1"/>
+<text x="210" y="297" font-size="12" text-anchor="middle" fill="#52616b">0</text>
+<path d="M262 280 L262 65.6" fill="none" stroke="#c5ced3" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="262" y="297" font-size="12" text-anchor="middle" fill="#52616b">1</text>
+<path d="M314 280 L314 65.6" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="314" y="297" font-size="12" text-anchor="middle" fill="#52616b">2</text>
+<path d="M366 280 L366 65.6" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="366" y="297" font-size="12" text-anchor="middle" fill="#52616b">3</text>
+<path d="M48.8 280 L371.2 280" fill="none" stroke="#566570" stroke-width="1.4"/>
+<path d="M48.8 213 L371.2 213" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="201" y="208" font-size="12" text-anchor="end" fill="#52616b">1</text>
+<path d="M48.8 146 L371.2 146" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="201" y="141" font-size="12" text-anchor="end" fill="#52616b">2</text>
+<path d="M48.8 79 L371.2 79" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="201" y="74" font-size="12" text-anchor="end" fill="#52616b">3</text>
+<path d="M210 280 L210 65.6" stroke="#566570" stroke-width="1.4" fill="none"/>
+<text x="379" y="285" font-style="italic">u</text>
+<path d="M454 261.8 L454 60.2" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="454" y="178" font-size="12" text-anchor="middle" fill="#52616b">−3</text>
+<path d="M506 261.8 L506 60.2" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="506" y="178" font-size="12" text-anchor="middle" fill="#52616b">−2</text>
+<path d="M558 261.8 L558 60.2" fill="none" stroke="#c5ced3" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="558" y="178" font-size="12" text-anchor="middle" fill="#52616b">−1</text>
+<path d="M610 261.8 L610 60.2" fill="none" stroke="#c5ced3" stroke-width="1"/>
+<text x="610" y="178" font-size="12" text-anchor="middle" fill="#52616b">0</text>
+<path d="M662 261.8 L662 60.2" fill="none" stroke="#c5ced3" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="662" y="178" font-size="12" text-anchor="middle" fill="#52616b">1</text>
+<path d="M714 261.8 L714 60.2" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="714" y="178" font-size="12" text-anchor="middle" fill="#52616b">2</text>
+<path d="M766 261.8 L766 60.2" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="766" y="178" font-size="12" text-anchor="middle" fill="#52616b">3</text>
+<path d="M448.8 257 L771.2 257" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="601" y="252" font-size="12" text-anchor="end" fill="#52616b">−2</text>
+<path d="M448.8 209 L771.2 209" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="601" y="204" font-size="12" text-anchor="end" fill="#52616b">−1</text>
+<path d="M448.8 161 L771.2 161" fill="none" stroke="#566570" stroke-width="1.4"/>
+<path d="M448.8 113 L771.2 113" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="601" y="108" font-size="12" text-anchor="end" fill="#52616b">1</text>
+<path d="M448.8 65 L771.2 65" fill="none" stroke="#dfe6ea" stroke-width="1"/>
+<text x="601" y="60" font-size="12" text-anchor="end" fill="#52616b">2</text>
+<path d="M610 261.8 L610 60.2" stroke="#566570" stroke-width="1.4" fill="none"/>
+<text x="779" y="166" font-style="italic">u</text>
+<path d="M54 79 L210 280 L366 79" fill="none" stroke="#828b96" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M54 112.5 L158 246.5 Q210 313.5 262 246.5 L366 112.5" fill="none" stroke="#20667c" stroke-width="3.4"/>
+<circle cx="158" cy="246.5" r="4.5" fill="#20667c" stroke="#fff" stroke-width="1.2"/>
+<circle cx="262" cy="246.5" r="4.5" fill="#20667c" stroke="#fff" stroke-width="1.2"/>
+<path d="M454 257 L558 161 L662 161 L766 65" fill="none" stroke="#328065" stroke-width="3.4"/>
+<path d="M454 209 L558 209 L662 113 L766 113" fill="none" stroke="#b85c1e" stroke-width="3.1" stroke-dasharray="8 3"/>
+<circle cx="558" cy="209" r="4.5" fill="#b85c1e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="558" cy="161" r="4.5" fill="#328065" stroke="#fff" stroke-width="1.2"/>
+<circle cx="662" cy="113" r="4.5" fill="#b85c1e" stroke="#fff" stroke-width="1.2"/>
+<circle cx="662" cy="161" r="4.5" fill="#328065" stroke="#fff" stroke-width="1.2"/>
+<path d="M44 319 L72 319" stroke="#828b96" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="82" y="324" >f(u)=|u|</text>
+<path d="M190 319 L218 319" stroke="#20667c" stroke-width="3.4"/>
+<text x="229" y="324" >f₁(u)（包络）</text>
+<path d="M445 319 L473 319" stroke="#328065" stroke-width="3.4"/>
+<text x="484" y="324" >prox₁f(u)</text>
+<path d="M610 319 L638 319" stroke="#b85c1e" stroke-width="3.1" stroke-dasharray="8 3"/>
+<text x="649" y="324" >∇f₁(u)</text>
+<text x="44" y="351" font-size="13">虚竖线：阈值 u=±1；包络在连接点连续可微。</text>
+<text x="445" y="351" font-size="13">参数 λ=1：近端值与包络梯度之和为 u。</text>
+</g></svg>

@@ -110,6 +110,10 @@ $$
 
 例如，取实直线上的 $f(x)=|x|$。对于 $|a|\le1$，$ax-|x|\le0$ 且 $x=0$ 取等号；对于 $|a|>1$，沿 $x$ 与 $a$ 同号的方向令 $|x|\to\infty$，上确界为 $+\infty$。故共轭 $f^*$ 为区间 $[-1,1]$ 的示性函数（在区间内取零，区间外取 $+\infty$）。对偶近端为到该区间的度量投影，Moreau 恒等式得 $P_\lambda u=u-\lambda P_{[-1,1]}(u/\lambda)=\operatorname{sgn}(u)(|u|-\lambda)_+$。代入包络公式，当 $|u|\le\lambda$，有 $P_\lambda u=0$ 及 $f_\lambda(u)=u^2/(2\lambda)$；当 $|u|>\lambda$，有 $|P_\lambda u|=|u|-\lambda$、$|P_\lambda u-u|=\lambda$，故 $f_\lambda(u)=|u|-\lambda/2$。包络的导数在内区间为 $u/\lambda$、在外区间为 $\operatorname{sgn}(u)$，连接点的左右导数均相等。
 
+![绝对值的 Moreau 包络、近端映射与包络梯度](assets/ch141-moreau-absolute-value.svg)
+
+图141.1　参数取1时，绝对值函数的 Moreau 包络（左）与相应近端映射及包络梯度（右）。虚竖线为两连接点，右图二者在每个输入处的和等于该输入。
+
 ## 习题
 
 <div data-mb-exercise="ch141-ex01">

@@ -109,6 +109,10 @@ J_{(\gamma/\omega_i)A_i}(r)=\frac{r+(\gamma c_i/\omega_i)b_i}{1+\gamma c_i/\omeg
 $$
 这里 $A_i(u)=c_i(u-b_i)$，故 $\sum_i A_i(u)=u\sum_i c_i-\sum_i c_i b_i$，唯一零点为上式中的 $u_*$。若令 $a_i^*=c_i(u_*-b_i)$ 及 $x_{i,*}=u_*-\gamma a_i^*/\omega_i$，则 $\sum_i\omega_i x_{i,*}=u_*-\gamma\sum_i a_i^*=u_*$；并且 $2u_*-x_{i,*}=u_*+\gamma c_i(u_*-b_i)/\omega_i$，代入相应预解公式得 $q_i=[u_*+\gamma c_i(u_*-b_i)/\omega_i+(\gamma c_i/\omega_i)b_i]/[1+\gamma c_i/\omega_i]=u_*$。所以该点为不动点，原二次目标的极小点不受权重选择影响。
 
+![两坐标加权积空间的对角投影与反射](assets/ch144-weighted-diagonal-reflection.svg)
+
+图144.1　取习题144.5中的两个二次函数与权重，图示积空间不动点、共同影子、反射输入和各坐标预解的数值关系。图示正交性依加权内积定义，并非欧氏平面中的直角。
+
 ## 习题
 
 <div data-mb-exercise="ch144-ex01">
