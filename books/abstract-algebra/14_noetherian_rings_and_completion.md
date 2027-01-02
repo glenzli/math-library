@@ -4,17 +4,17 @@
 
 ## 14.1 Noether 性与多项式
 
-称模 $M$ 为 Noether 模，若其任意递增子模链均稳定。这个性质等价于每个子模有限生成。若某个子模不有限生成，从其中逐次选取不属于已有有限生成子模的元素，就得严格递增的子模链。反之，递增列的并为子模；它的有限个生成元都属于某一个链成员，因此从该项起稳定。交换环若作为自身的模具有 Noether 性，则称为 Noether 环。
+设 $M$ 为模。称 $M$ 为 Noether 模，若其每一条递增子模链 $M_1\subseteq M_2\subseteq\cdots$ 最终稳定。这等价于 $M$ 的每个子模皆有限生成。若存在非有限生成子模 $N$，令 $N_0=0$，递归选择 $x_{i+1}\in N\setminus N_i$ 并令 $N_{i+1}=N_i+Rx_{i+1}$；因为每个 $N_i$ 有限生成而 $N$ 非有限生成，递归总能继续，故得到严格递增链，与 Noether 性矛盾。反之，递增子模链的并为子模，若其有有限生成系，则全部生成元均属于某个链成员，此后该链恒等于并。因此等价。称交换环 $R$ 为 Noether 环，若它作为自身上的模为 Noether 模，等价于任意理想均有限生成。
 
-在短正合列中，若首尾两模均为 Noether 模，则中间项亦为 Noether 模。对中间的任一子模，取其像的有限生成系，并在所给子模中选取原像；该子模与左端的交也有限生成。对任意子模中的元素，减去所选原像的相应线性组合，所得元素属于该交，故所得两组元素生成整个子模。因此有限个 Noether 模的直和仍 Noether。商模同样具有 Noether 性，用原像比较递增链即可。由此，Noether 环上每个有限生成模都是 Noether。
+Noether 性对子模和商模封闭：对子模结论来自定义；对商模，递增链的原像为原模中的递增链，稳定后取像即得所需结论。给定短正合列 $0\to A\xrightarrow{i}B\xrightarrow{p}C\to0$，若 $A,C$ 为 Noether 模，则 $B$ 亦为 Noether 模。将 $A$ 视为 $B$ 的子模，对任意子模 $N\subseteq B$，取 $p(N)$ 的有限生成系并在 $N$ 中选取原像 $x_i$，再取 $N\cap A$ 的有限生成系 $y_j$。对任一 $x\in N$，用 $x_i$ 的线性组合匹配 $p(x)$，两者之差属于 $N\cap A$，故可由 $y_j$ 生成。所以两组元素共同生成 $N$，即 $B$ Noether。由标准直和短正合列归纳，有限个 Noether 模的直和仍 Noether；因此 Noether 环上的有限生成模作为有限秩自由模的商亦为 Noether 模。
 
-**Hilbert 基定理。** 若 $R$ Noether，则 $R[t]$ Noether。对 $R[t]$ 的理想 $J$，取其非零多项式的首系数及零组成集合，得到 $R$ 的理想：将相应多项式乘以 $t$ 的幂，使其次数一致，若首系数之和非零，即为该和多项式的首系数；否则其和为零；任意标量倍若非零，则为相应标量乘积多项式的首系数。取这个理想的有限个非零生成元，逐一选取以此为首系数的多项式 $f_i\in J$。若该理想为零，则 $J=0$。令 $d$ 为这些 $f_i$ 次数的最大值。任意 $f\in J$ 若次数至少 $d$，可把首系数写成这些生成元的线性组合，用相应 $f_i$ 乘适当 $t$ 幂和标量消去首项。重复上述运算使次数下降，直到余项次数低于 $d$。低次余项均属于 $J\cap R[t]_{<d}$，这个子模在有限秩自由模中，故有限生成。该子模及各 $f_i$ 共同生成 $J$，完成证明。归纳得到有限变量的版本，取商还得到 Noether 环的任意有限生成交换代数是 Noether 环。
+**Hilbert 基定理。** 若交换环 $R$ 为 Noether 环，则 $R[t]$ 为 Noether 环。设 $J\subseteq R[t]$ 为理想，并令 $L\subseteq R$ 为 $J$ 中非零多项式的全部首系数与零所成集合。它为理想：取两个首系数，可将相应多项式乘适当的 $t$ 幂使次数一致；若两首系数之和非零，则此和为所得和多项式的首系数，若为零则仍属 $L$。标量倍若非零，是相应标量乘积多项式的首系数，若为零也属 $L$；故加法、取负及吸收性成立，包括 $R$ 有零因子的情形。由 Noether 性，若 $L=0$ 则 $J=0$；否则取非零有限生成系 $a_1,\ldots,a_s$ 并选择 $f_i\in J$ 的首系数分别为 $a_i$。令 $d=\max_i\deg f_i$（可为零）。对任意非零 $f\in J$ 且 $\deg f\ge d$，将首系数写成 $a_i$ 的线性组合，以相应 $f_i$ 乘标量及 $t$ 的适当非负幂构成同次数的消去项，减去后所得多项式仍在 $J$ 且为零或次数更低。有限步后得到 $J\cap R[t]_{<d}$ 中的余项（当 $d=0$ 时余项必为零）。该交是有限秩自由 $R$-模 $R[t]_{<d}$ 的子模，故有有限 $R$-生成系。此生成系连同各 $f_i$ 生成整个理想 $J$。因此 $R[t]$ Noether。对变元数归纳并应用 Noether 性在取商下的封闭性，即得有限生成交换 $R$-代数亦为 Noether 环。
 
 ## 14.2 Nakayama 引理
 
-设 $M$ 是有限生成模，$I$ 包含于 $R$ 的每个极大理想。若 $IM=M$，则 $M=0$。选取生成元 $m_1,\ldots,m_r$，由假设可写出 $m_i=\sum_j a_{ij}m_j$，其中 $a_{ij}\in I$。于是 $(1-A)m=0$。左乘伴随矩阵，得到 $\det(1-A)m=0$。该行列式模 $I$ 等于 $1$，故其不属于任何极大理想。第 5.3 节的单位判据说明它可逆，故所有 $m_i$ 为零。
+**Nakayama 引理。** 设 $R$ 为交换含幺环，$M$ 为有限生成 $R$-模，$I$ 为包含于每个极大理想的理想（即 $I\subseteq\operatorname{Jac}(R)$）。若 $IM=M$，则 $M=0$。若 $M$ 的生成系为空，结论立即成立；否则取生成元 $m_1,\ldots,m_r$。由 $IM=M$，每个 $m_i$ 可表示为这些生成元的线性组合 $m_i=\sum_j a_{ij}m_j$，其中 $a_{ij}\in I$（将 $IM$ 中有限和的各模元素再按生成系展开）。令 $A=(a_{ij})$、$m=(m_i)_i$，则 $(1-A)m=0$。因 $R$ 交换，伴随矩阵恒等式成立，左乘伴随矩阵得到 $\det(1-A)m=0$。该行列式模 $I$ 同余于 $1$，故在任一极大理想模下皆等于 $1$，因此不属于任何极大理想。由单位判据，行列式为单位，因而全部 $m_i$ 为零，即 $M=0$。
 
-特别地，在局部环 $(R,\mathfrak m)$ 中，如果若干元素的像在 $M/\mathfrak mM$ 生成，令 $N$ 为这些元素生成的子模，就有 $M=N+\mathfrak mM$，进而 $(M/N)=\mathfrak m(M/N)$，上述引理给出 $M=N$。这提供了由剩余域上生成系的提升判定原模的生成系的判据。
+特别地，设 $(R,\mathfrak m)$ 为局部环且 $M$ 有限生成。若若干元素的像在剩余域 $R/\mathfrak m$ 上生成 $M/\mathfrak mM$，令 $N$ 为这些元素生成的子模，则 $M=N+\mathfrak mM$。于是有限生成商模 $M/N$ 满足 $\mathfrak m(M/N)=M/N$。由 $\mathfrak m$ 为唯一极大理想，Nakayama 引理适用，得 $M/N=0$，故原元素生成 $M$。特别地，若 $M/\mathfrak mM=0$，则 $M=0$。
 
 例取 $R=k[t]_{(t)}$，$M=k(t)$。乘 $t$ 在 $M$ 上可逆，所以 $tM=M$，但 $M\ne0$。对任意有限个拟取的生成元，存在 $N\ge0$ 使它们都在 $t^{-N}R$ 中，因为各分母仅含有限次 $t$ 因子，其他因子在 $R$ 中可逆。这些元素生成的子模亦包含于 $t^{-N}R$ 内，不含 $t^{-(N+1)}$。此反例说明有限生成假设不可省略。
 
@@ -30,13 +30,13 @@
 
 从第二个条件推出第三个条件，首先在局部环 $(R,\mathfrak m)$ 上证明。取 $M/\mathfrak mM$ 的一组基，在 $M$ 中选取原像。由 Nakayama 引理，这些原像定义满射 $R^r\to M$。记其核为 $K$。第 9.2 节说明有限呈示性与有限生成系的选取无关，故 $K$ 有限生成。由基的选择，$R^r/\mathfrak mR^r\to M/\mathfrak mM$ 是同构，因而 $K\subseteq\mathfrak mR^r$。
 
-现在证明 $K\cap\mathfrak mR^r=\mathfrak mK$。给定交中的元素 $x$，在 $\mathfrak m\otimes_R R^r$ 中选取乘法映射下的像为 $x$ 的原像 $y$。$y$ 在 $\mathfrak m\otimes_R M$ 中的像在乘法映射下映至 $M$ 的零元。由 $M$ 平坦，$\mathfrak m\otimes_R M\to R\otimes_R M\cong M$ 单射，故这个像为零。张量的右正合性表明 $y$ 来自 $\mathfrak m\otimes_R K$，再应用乘法映射即得 $x\in\mathfrak mK$。反向包含由子模的封闭性及理想乘法即得。于是 $K=\mathfrak m K$，再用 Nakayama 得 $K=0$。故原先选取的基的任一组提升均为模的自由基。
+证明 $K\cap\mathfrak mR^r=\mathfrak mK$。任取 $x\in K\cap\mathfrak mR^r$，因 $x$ 为 $\mathfrak m$ 的元素与 $R^r$ 元素的有限乘积和，存在 $y\in\mathfrak m\otimes_R R^r$，其乘法像为 $x$。将 $y$ 映入 $\mathfrak m\otimes_R M$，再取乘法像，所得为 $x$ 在 $M$ 中的像，即零。因 $M$ 平坦，包含 $\mathfrak m\hookrightarrow R$ 诱导 $\mathfrak m\otimes_R M\to R\otimes_R M\cong M$ 单射，故 $y$ 在 $\mathfrak m\otimes_R M$ 中的像已为零。对 $K\to R^r\to M\to0$ 施行张量函子 $\mathfrak m\otimes_R(-)$，由右正合性，$y$ 来自某个 $\mathfrak m\otimes_R K$ 的元素。再取乘法像，得 $x\in\mathfrak mK$。反向包含因 $K$ 为子模且 $\mathfrak mK\subseteq\mathfrak mR^r$ 成立。由 $K\subseteq\mathfrak mR^r$，等式化为 $K=\mathfrak mK$。$K$ 有限生成，Nakayama 引理给 $K=0$。故原满同态为同构；任意提升剩余域基得到的生成系均为自由基。若基为空，同样由 Nakayama 得 $M=0$。
 
-对一般 $R$，先在 $R_{\mathfrak p}$ 上应用上述结论。有限呈示由局部化正合性保持。平坦性也保持，因为对任意 $R_{\mathfrak p}$-模 $N$，$N\otimes_{R_{\mathfrak p}}M_{\mathfrak p}\cong N\otimes_R M$，可将分母移至 $N$ 上。将 $M_{\mathfrak p}$ 的有限基逐个表示为分式，并分别乘以其分母，得到仍是基的一组元素的像。用这些分子定义 $\phi:R^r\to M$。其余核有限生成且在 $\mathfrak p$ 处局部化为零，故存在 $s\notin\mathfrak p$ 同时零化余核的有限个生成元，得到满射 $\phi_s$。$M_s$ 有限呈示，故 $\ker\phi_s$ 有限生成，又因 $\phi_{\mathfrak p}$ 为同构，该核在 $\mathfrak p$ 处为零。对其有限个生成元再取分母的共同乘积 $t\notin\mathfrak p$ 消去它们，便有 $\phi_{st}$ 为同构。取 $f=st$ 即得第三个条件。秩可对局部基模去 $\mathfrak pR_{\mathfrak p}$ 读取。
+对一般交换环 $R$ 及素理想 $\mathfrak p$，考虑局部环 $R_{\mathfrak p}$。有限呈示由局部化的正合性保持；平坦性也保持：对任一 $R_{\mathfrak p}$-模 $N$，扩张标量和张量积的泛性质给出自然同构 $N\otimes_{R_{\mathfrak p}}M_{\mathfrak p}\cong N\otimes_R M$，其映射为 $n\otimes(m/s)\mapsto(s^{-1}n)\otimes m$，逆用 $m/1$；故 $R_{\mathfrak p}$-模单射经右侧函子仍为单射。由局部情形，$M_{\mathfrak p}$ 有有限自由基。将每个基元写为分式，再乘以其分母（在局部环中为单位），得到另一组基，其元素均为 $M$ 中分子的像。由这些分子定义 $\phi:R^r\to M$，则 $\phi_{\mathfrak p}$ 为同构。余核有限生成且在 $\mathfrak p$ 处为零；各生成元分别被某个不在 $\mathfrak p$ 的元素零化，取其乘积 $s\notin\mathfrak p$，得满射 $\phi_s$。$M_s$ 仍有限呈示，故 $K_s=\ker\phi_s$ 有限生成；局部化至 $R_{\mathfrak p}$ 后该核为零。将其每个生成元在进一步局部化中为零的见证取为 $R\setminus\mathfrak p$ 的元素（$R_s$ 的分母为 $s$ 的幂，可清除），取这些见证的乘积 $t\notin\mathfrak p$，使 $(K_s)_t=0$。故 $\phi_{st}$ 为同构，取 $f=st$ 即得 $M_f$ 有限自由。空生成系时上述乘积约定为1。其秩等于进一步局部化后模去 $\mathfrak pR_{\mathfrak p}$ 的剩余域向量空间维数。
 
-最后，设 $M$ 满足第三个条件。这些基本开集对应的 $f$ 生成单位理想，否则某个极大理想不属于任何这些开集。从 $1$ 的有限线性组合表示中得到有限子覆盖 $D(f_1),\ldots,D(f_m)$。将每个 $M_{f_i}$ 的有限基的分子合并，得到 $M$ 的一个有限生成子模。相应商模在每个 $f_i$ 处为零，因而在所有极大理想处为零，由第 13.4 节就是零模。于是有有限自由满射 $p:R^a\to M$。$p_{f_i}$ 的目标自由，故有截面 $s_i$。局部化后的核由自由模标准基到该核的投影生成。再取这些局部生成元的分子，并用第 13.4 节检验相应商模为零，可知 $\ker p$ 有限生成，所以 $M$ 有限呈示。
+反之设条件3成立。若 $R$ 为零环，仅有零模，结论立即成立；否则，这些基本开集 $D(f)$ 覆盖 $\operatorname{Spec}R$。全部所取 $f$ 生成单位理想（若为真理想，则包含于某极大理想，后者不在任一这些开集中），故 $1$ 为有限多个 $f_i$ 的线性组合，得到有限覆盖 $D(f_1),\ldots,D(f_m)$。将各 $M_{f_i}$ 的有限基的分子收集成有限集合，令其生成子模为 $M_0$。在每个 $f_i$ 处，因这些分子与原基仅差单位因子，所以 $(M/M_0)_{f_i}=0$。每个极大理想至少属于一个 $D(f_i)$，进一步局部化到该极大理想仍为零。由局部零模判据，$M/M_0=0$，故 $M$ 有限生成。取有限自由满射 $p:R^a\to M$，其核记为 $K$。各局部化 $p_{f_i}$ 的目标自由，故存在截面 $s_i$，且其核为自由模的直和项，由标准坐标向量在该核上的投影有限生成。由局部化正合性，$\ker p_{f_i}=K_{f_i}$，故可将这些局部生成元逐个写为分子属于 $K$ 的分式；收集有限多个分子并令其生成 $K_0$，则 $(K/K_0)_{f_i}=0$ 对全部 $i$ 成立。再用所有极大理想处的零模判据，得 $K=K_0$ 有限生成，因而 $M$ 有限呈示。
 
-对有限呈示的 $M$，从一组有限呈示可把 $\operatorname{Hom}_R(M,N)$ 写为两个 $N$ 的有限直和之间的同态的核。局部化保持这个核，因而 $\operatorname{Hom}_R(M,N)_{f_i}\cong\operatorname{Hom}_{R_{f_i}}(M_{f_i},N_{f_i})$。将 $s_i$ 表示为 $u_i/f_i^{d_i}$，其中 $u_i:M\to R^a$。等式 $p_{f_i}s_i=\operatorname{id}_{M_{f_i}}$ 说明在 $\operatorname{Hom}_R(M,M)$ 中再乘以一个 $f_i$ 的幂可零化 $pu_i-f_i^{d_i}\operatorname{id}_M$。于是有 $v_i:M\to R^a$ 与整数 $n_i\ge0$ 使 $pv_i=f_i^{n_i}\operatorname{id}_M$。由于 $D(f_i^{n_i})$ 仍覆盖，取 $c_i\in R$ 使 $\sum_i c_i f_i^{n_i}=1$。则 $\sum_i c_i v_i$ 是 $p$ 的截面，故 $M$ 有限生成且投射。零环时只有零模，三条条件也都成立。证毕。
+对有限呈示的 $M$，取有限呈示 $R^b\to R^a\to M\to0$。任意 $R$-模 $N$ 的 $\operatorname{Hom}_R(M,N)$ 是 $N^a\to N^b$ 的核，由局部化保持核、有限直和及该有限呈示，可得自然同构 $\operatorname{Hom}_R(M,N)_{f_i}\cong\operatorname{Hom}_{R_{f_i}}(M_{f_i},N_{f_i})$，映射由同态局部化及分母标量乘法诱导。于是每个截面 $s_i$ 可写为 $u_i/f_i^{d_i}$，其中 $u_i:M\to R^a$、$d_i\ge0$。等式 $p_{f_i}s_i=\operatorname{id}_{M_{f_i}}$ 和 Hom 的上述识别说明 $pu_i-f_i^{d_i}\operatorname{id}_M$ 在 $\operatorname{Hom}_R(M,M)_{f_i}$ 中为零，因此存在 $e_i\ge0$ 使 $f_i^{e_i}(pu_i-f_i^{d_i}\operatorname{id}_M)=0$。令 $v_i=f_i^{e_i}u_i$、$n_i=d_i+e_i$，则 $pv_i=f_i^{n_i}\operatorname{id}_M$。由于 $D(f_i)\subseteq D(f_i^{n_i})$（若 $n_i=0$ 则后者为全谱），这些开集仍覆盖原谱，故相应 $f_i^{n_i}$ 生成单位理想。取 $c_i\in R$ 使 $\sum_i c_i f_i^{n_i}=1$，于是 $p(\sum_i c_i v_i)=\operatorname{id}_M$。该同态为截面，故 $M$ 为有限自由模的直和项，有限生成且投射。这完成三条件的等价证明。证毕。
 
 例取 $R=k\times k$，令 $e=(1,0)$、$M=Re$。由 $R=Re\oplus R(1-e)$，$M$ 投射且平坦。呈示 $R\xrightarrow{1-e}R\to M\to0$ 给出有限呈示。在基本开集 $D(e)$ 上，$e$ 等于 $1$，$M_e=R_e\cong k$，秩为一。在 $D(1-e)$ 上，$e$ 等于零，$M_{1-e}=0$，秩为零。两个基本开集覆盖 $\operatorname{Spec}R$。若全局存在一组自由基，它在两处局部化应给出同一个秩，所以此模不存在全局自由基。
 
@@ -46,11 +46,11 @@
 $$
 N\cap I^nM=I^{n-c}(N\cap I^cM).
 $$
-考虑分次环 $\mathcal R=\bigoplus_{n\ge0} I^nt^n\subseteq R[t]$。若 $I$ 由 $a_1,\ldots,a_s$ 生成，该环由 $a_it$ 作为 $R$-代数生成，故为 Noether 环。分次模 $\bigoplus_{n\ge0}I^nMt^n$ 由 $M$ 的零次有限生成元在 $\mathcal R$ 上生成。因而其分次子模
+考虑 Rees 分次环 $\mathcal R=\bigoplus_{n\ge0}I^nt^n\subseteq R[t]$（$I^0=R$）。因为 $R$ Noether，$I$ 有有限生成系 $a_1,\ldots,a_s$，而 $\mathcal R$ 由 $a_it$ 作为 $R$-代数生成，故由 Hilbert 基定理为 Noether 环。令 $\mathcal M=\bigoplus_{n\ge0}I^nMt^n$，形式符号 $t^n$ 记录次数，乘法作用由 $(rt^a)(mt^b)=(rm)t^{a+b}$ 给出。$M$ 的有限生成系置于零次即生成 $\mathcal M$，因此 $\mathcal M$ 为 Noether $\mathcal R$-模。考虑其中的分次子集
 $$
 \bigoplus_{n\ge0}(N\cap I^nM)t^n
 $$
-有限生成。将生成元替换为它们的全部齐次分量，仍可生成该子模，令这些分量次数的最大值为 $c$（零子模可取 $c=0$）。一个 $n$ 次齐次元是由这些 $d\le c$ 次生成元与 $I^{n-d}t^{n-d}$ 中系数的积组成的和。将 $I^{n-d}$ 写成 $I^{n-c}I^{c-d}$，可得左边包含于右边。反之，乘以 $I^{n-c}$ 保持 $N$ 并把 $I^cM$ 映入 $I^nM$，所以右边包含于左边。
+确为子模，因为 $I^a(N\cap I^bM)\subseteq N\cap I^{a+b}M$。由 Noether 性它有限生成。将各生成元拆成有限多个齐次分量，所有分量仍属于该分次子模，且仍生成之。令 $c$ 为其齐次生成元次数的最大值（零子模可取 $c=0$）。对 $n\ge c$，取任一 $x\in N\cap I^nM$，将 $xt^n$ 写成齐次生成元的线性组合并取 $n$ 次分量。展开后每项形如 $u y$，其中 $y\in N\cap I^dM$、$d\le c$，$u\in I^{n-d}=I^{n-c}I^{c-d}$；故可写为 $I^{n-c}$ 乘以 $N\cap I^cM$ 中元素的有限和。因此 $N\cap I^nM\subseteq I^{n-c}(N\cap I^cM)$。反向包含因 $N$ 为子模且 $I^{n-c}I^cM=I^nM$ 成立，即为所需等式。
 
 ## 14.4 完备化的正合性
 
@@ -58,17 +58,17 @@ $$
 $$
 0\to N/(N\cap I^nM)\to M/I^nM\to P/I^nP\to0.
 $$
-第一箭头的核由交给出；若 $m$ 的像在 $I^nP$ 中，将该像的有限和表示中的各 $P$-元素提升至 $M$，得到 $I^nM$ 中的元，与 $m$ 的差在 $N$；这证明中间项的正合性。末同态满射性来自原满射。
+记原满同态为 $p:M\to P$，其核为 $N$；原模的包含诱导 $N/(N\cap I^nM)\to M/I^nM$ 的单射，且复合到 $P/I^nP$ 为零。若 $p(m)\in I^nP$，将其写为有限和 $\sum_j a_j p_j$（$a_j\in I^n,p_j\in P$），并为各 $p_j$ 选取原像 $m_j\in M$。则 $p(m-\sum_j a_jm_j)=0$，而 $\sum_j a_jm_j\in I^nM$，故 $m$ 在 $M/I^nM$ 中的类来自 $N$。这证明中间项正合；末同态满射由 $p$ 满射得到。以上构造与各层自然过渡映射相容。
 
-取逆极限后，单射性与中间项的正合性可逐坐标验证。末同态亦为满射：给定相容的右侧序列，先选取其第一层的原像，再假定已选取相容原像至第 $n$ 层。任取第 $n+1$ 层中的原像后，该原像在前一层中的像和已选第 $n$ 层之差属于左项的像。左项的层间映射是商的满射，故可在第 $n+1$ 层减去相应左项的像，得到相容的原像。由归纳完成。最后 Artin–Rees 给出
+令 $A_n=N/(N\cap I^nM)$、$B_n=M/I^nM$、$C_n=P/I^nP$。各层 $A_n\to B_n$ 单射，故逆极限上的首同态单射；若相容族 $(b_n)_n$ 映至右侧零族，各层存在唯一 $a_n\in A_n$ 映为 $b_n$，且由交换性及各层单射，这些唯一原像构成相容族。因此中间项正合。末同态也满射：给定相容族 $(c_n)_n$，先选择 $b_1$ 映为 $c_1$。若已选到 $b_n$，任取 $c_{n+1}$ 在 $B_{n+1}$ 的原像 $b'_{n+1}$。其在 $B_n$ 中的像与 $b_n$ 之差映至 $C_n$ 为零，因而等于某个 $a_n\in A_n$ 的像。$A_{n+1}\to A_n$ 由商诱导且满射（因 $N\cap I^{n+1}M\subseteq N\cap I^nM$），故可取提升 $a_{n+1}$ 并从 $b'_{n+1}$ 减去其像，所得 $b_{n+1}$ 仍映为 $c_{n+1}$ 且下降为 $b_n$。递归选择得到相容原像族。于是取逆极限后的列正合。注意此处的左项逆极限尚需与 $N$ 自身的完备化比较；由 Artin–Rees 引理得到
 $$
 I^nN\subseteq N\cap I^nM,\qquad N\cap I^{n+c}M\subseteq I^nN.
 $$
-故左侧逆极限同构于 $\widehat N$。具体地，通过各层自然商映射给出 $\widehat N\to\varprojlim N/(N\cap I^nM)$；反向在第 $n$ 层取另一系统的第 $n+c$ 层中的代表元并取商，两个复合由相容性为各层的恒等映射。于是完备化保持所给短正合列。
+由上述两族降滤过的互相包含，$\widehat N=\varprojlim N/I^nN$ 与 $\varprojlim N/(N\cap I^nM)$ 自然同构。具体地，第一包含给出逐层商映射并诱导正向映射。反向，对相容族在第 $n+c$ 层的剩余类，因 $N\cap I^{n+c}M\subseteq I^nN$，可取其在 $N/I^nN$ 中的像；这些像相容且与代表元无关。正向后反向在第 $n$ 层等于由第 $n+c$ 层下降到第 $n$ 层，因相容性故为原剩余类；反向后正向同理。于是所取逆极限的正合列正是 $0\to\widehat N\to\widehat M\to\widehat P\to0$。因此 Noether 环上有限生成模的 $I$-进完备化函子正合。
 
-对 $R=k[t]$、$I=(t)$，每个相容的截断多项式族唯一对应一个形式幂级数，故 $\widehat R=k[[t]]$。对 $\mathbb Z$ 与 $(p)$，逆极限由所有兼容的模 $p^n$ 类组成，即 $p$-进整数。自然映射的单射性取决于 $\bigcap I^nM$ 是否为零。例如 $M=k[t]/(t-1)$ 中 $t$ 的作用为 $1$，故 $(t)$-进完备化为零。
+若 $R=k[t]$、$I=(t)$，相容的截断多项式族由每个固定次数的稳定系数唯一确定，故与一个形式幂级数一一对应，且加乘逐层相容，所以 $\widehat R\cong k[[t]]$。对 $\mathbb Z$ 与 $(p)$（$p$ 为素数），$\widehat{\mathbb Z}=\varprojlim\mathbb Z/p^n\mathbb Z$ 是 $p$-进整数环 $\mathbb Z_p$（此处完备化取 $(p)$）。自然模同态 $M\to\widehat M,\ m\mapsto(m+I^nM)_n$ 的核为 $\bigcap_{n\ge1}I^nM$，所以单射等价于该交为零。例取非零模 $M=k[t]/(t-1)$，其上 $t$ 作用为恒等，故 $(t)^nM=M$ 对每个 $n$ 成立，所有商均为零，完备化亦为零。
 
-**交定理的局部版本。** 若 $(R,\mathfrak m)$ 是 Noether 局部环，$M$ 有限生成且 $I\subseteq\mathfrak m$，则 $\bigcap_{n\ge1}I^nM=0$。设 $N$ 为这个交。因为 $N$ 是 Noether 模的子模，所以有限生成。对 $N\subseteq M$ 应用 Artin–Rees，取 $n=c+1$，并注意 $N$ 已包含于每个 $I^nM$，得到 $N=IN$。由 Nakayama $N=0$。因此在这里 $M\to\widehat M$ 单射，其中局部环及理想的包含条件保证可应用 Nakayama 引理。
+**Krull 交定理的局部形式。** 若 $(R,\mathfrak m)$ 为 Noether 局部环，$M$ 为有限生成模，$I\subseteq\mathfrak m$ 为理想，则 $\bigcap_{n\ge1}I^nM=0$。记交为子模 $N$，由 $M$ Noether 知 $N$ 有限生成。对 $N\subseteq M$ 应用 Artin–Rees，取 $n=c+1$，得到 $N=N\cap I^{c+1}M=I(N\cap I^cM)=IN$，其中最后使用 $N$ 包含于每个 $I^nM$（若 $c=0$，约定 $I^0M=M$）。由 $I\subseteq\mathfrak m=\operatorname{Jac}(R)$ 及 Nakayama 引理，$N=0$。故此条件下自然映射 $M\to\widehat M$ 为单射。
 
 以下有限模算例可直接计算完备化。取 $R=\mathbb Z$、$M=\mathbb Z/12$，按 $(2)$ 完备化。第一层 $2M$ 由 $[2]$ 生成，商是 $\mathbb Z/2$；自第二层起，$2^nM$ 恰为 $\{[0],[4],[8]\}$，商为 $\mathbb Z/4$，且层间过渡为恒等。到第一层的过渡映射为模二约化，所以完备化是 $\mathbb Z/4$，原映射的核是上述三个元素。这里 $R$ 不是局部环，而完备化仍可由该稳定的逆系统确定。
 
@@ -86,15 +86,15 @@ $$
 
 **定理。** 设 $R$ 为交换 Noether 环，$I\subseteq R$ 为理想，$B=\widehat R$ 为 $I$-进完备环。对每个有限生成 $R$-模 $M$ 有自然同构 $B\otimes_R M\cong\widehat M$，且 $B$ 为平坦 $R$-模。环映射 $R\to B$ 忠实平坦当且仅当 $I$ 包含在 $R$ 的每个极大理想中，也就是包含在 Jacobson 根中。特别地，Noether 局部环上按任意包含于极大理想中的理想完备化均忠实平坦。
 
-**证明。** 对 $b=(b_n)_n\in B$ 和 $m\in M$，将 $b\otimes m$ 映至由 $b_n[m]_n\in M/I^nM$ 构成的相容族。该公式是 $R$-平衡的，并与模同态自然相容。对有限自由模，它是同构，因为有限多个坐标的逆极限逐坐标计算。Noether 性使有限生成模 $M$ 有有限呈示 $R^a\to R^b\to M\to0$。将该列分成关于第一箭头之像的两个短正合列，上一节说明完备化保持该余核，张量的右正合性则说明 $B\otimes_R(-)$ 亦保持该余核。比较两边的有限自由项，得到自然同构 $B\otimes_R M\cong\widehat M$。
+**证明。** 令 $B=\varprojlim R/I^n$。每层 $M/I^nM$ 自然为 $R/I^n$-模，因而 $\widehat M$ 逐层带有 $B$-模结构。对 $b=(b_n)_n\in B$ 和 $m\in M$，令 $(b,m)\mapsto(b_n[m]_n)_n$；该配对相容、分别可加且 $R$-平衡，诱导 $B$-线性映射 $\theta_M:B\otimes_R M\to\widehat M$（$B$ 的标量作用可在纯张量上核验）。它自然于 $M$。对有限秩自由模 $R^r$，两端均自然同构于 $B^r$，此映射恰为对应同构。对任意有限生成模 $M$，由 Noether 性取有限呈示 $R^a\xrightarrow{d}R^b\to M\to0$。令 $J=\operatorname{im}d$，则 $J,\ker d$ 皆有限生成；将呈示分为 $0\to\ker d\to R^a\to J\to0$ 和 $0\to J\to R^b\to M\to0$，由上一节的完备化正合性，$\widehat M$ 是 $\widehat d$ 的余核；张量右正合性则使 $B\otimes_R M$ 成为 $1_B\otimes d$ 的余核。$\theta$ 的自然性给出这两个余核之间由有限自由项同构所诱导的同构，且正是 $\theta_M$。故对每个有限生成模 $\theta_M$ 为自然同构。
 
 对任意有限生成理想 $J\subseteq R$，映射 $B\otimes_R J\to B$ 在上述自然同构下对应 $\widehat J\to\widehat R$。由上一节的正合性知其单射。由第 12.5 节的理想判据，$B$ 平坦。
 
-平坦环映射称为**忠实平坦**，若张量函子 $B\otimes_R(-)$ 忠实。平坦性使张量保持同态的像，所以忠实等价于任一非零模张量后非零。要检验后者，只需检验每个极大理想 $\mathfrak m$ 的 $B/\mathfrak mB$ 非零。事实上，非零模中任一非零元素 $x$ 生成一个循环子模 $Rx\cong R/\operatorname{Ann}(x)$。将其湮灭理想包含在极大理想 $\mathfrak m$ 中，便有从 $B/\operatorname{Ann}(x)B$ 到 $B/\mathfrak mB$ 的满射。若后者非零，前者也非零，而且由平坦性，其换底仍嵌入原模的换底。
+称平坦环同态 $R\to B$ 忠实平坦，若函子 $B\otimes_R(-)$ 忠实，即任意两个不同同态在换底后仍不同。因函子可加，忠实等价于非零同态换底后非零；平坦性及右正合性使它保持同态的像，故又等价于任一非零模 $M$ 的换底非零（必要性可取非零模的恒等同态；充分性应用于非零同态的像）。此条件等价于每个极大理想 $\mathfrak m$ 均有 $B/\mathfrak m B\ne0$：必要性取非零模 $R/\mathfrak m$。反之对非零模 $M$，取 $0\ne x\in M$，循环子模 $Rx\cong R/\operatorname{Ann}(x)$ 具有真零化理想；选取包含它的极大理想 $\mathfrak m$。由张量与商的同构，$B\otimes_R Rx\cong B/\operatorname{Ann}(x)B$ 满射到非零的 $B/\mathfrak m B$，故自身非零；平坦性使它沿 $Rx\hookrightarrow M$ 嵌入 $B\otimes_R M$，故后者亦非零。
 
-对有限模 $R/\mathfrak m$ 应用完备化的自然同构，有 $B/\mathfrak mB\cong\widehat{R/\mathfrak m}$。若 $I\subseteq\mathfrak m$，$I$ 在该域上的作用为零，完备化仍为该域。若 $I\nsubseteq\mathfrak m$，$I$ 在域中的像为整个域，每一层的商都为零。这证明所述判据。证毕。 [Stacks Project，Noether 环的完备化与忠实平坦性](https://stacks.math.columbia.edu/tag/00MC)
+对有限生成模 $R/\mathfrak m$ 应用完备化比较同构，得 $B/\mathfrak mB\cong\widehat{R/\mathfrak m}$。若 $I\subseteq\mathfrak m$，$I$ 在剩余域上作用为零，各层商均为该域，过渡皆为恒等，故完备化为非零的剩余域。若 $I\nsubseteq\mathfrak m$，则 $I$ 的像为域中的非零理想，故为全域，每一正次幂亦为全域，各层商为零。因此对非零环，前一段判据恰等价于 $I$ 包含于全部极大理想，也即包含于 Jacobson 根。若 $R$ 为零环（仅有零模），条件及忠实平坦性均平凡成立。证毕。 [Stacks Project，Noether 环的完备化与忠实平坦性](https://stacks.math.columbia.edu/tag/00MC)
 
-忠实平坦性还可以检验线性方程在原环上的可解性。设 $A:R^s\to R^t$ 是矩阵，$b\in R^t$，并记 $Q=\operatorname{coker}A$。换底至 $B$ 后可解当且仅当 $[b]$ 在 $B\otimes_RQ$ 中为零。任一模 $Q$ 的自然映射 $q\mapsto1\otimes q$ 在忠实平坦时单射。事实上，再次施行张量函子所得映射为 $b'\otimes q\mapsto b'\otimes1\otimes q$，两个 $B$ 因子的乘法给出左逆。由平坦性，原映射的核张量后为零，由忠实性，该核为零。因此 $[b]=0$，即 $Ax=b$ 在 $R$ 上也有解。
+忠实平坦性还可检验有限组线性方程的可解性。设 $A:R^s\to R^t$ 为矩阵，$b\in R^t$，令 $Q=\operatorname{coker}A$。在 $R$ 上存在解 $Ax=b$ 当且仅当 $[b]=0$ 于 $Q$；由张量的右正合性，$B$ 上的相应方程有解当且仅当 $1\otimes[b]=0$ 于 $B\otimes_R Q$。若 $R\to B$ 忠实平坦，则任意 $R$-模 $Q$ 的自然映射 $\eta_Q:Q\to B\otimes_R Q,\ q\mapsto1\otimes q$ 单射。事实上，对 $\eta_Q$ 施行 $B\otimes_R(-)$，所得映射在张量结合律识别下为 $b'\otimes q\mapsto b'\otimes1\otimes q$，由 $b_1\otimes b_2\otimes q\mapsto b_1b_2\otimes q$ 给出左逆，故单射。平坦性使其核等于原核的换底，而忠实性使非零模的换底非零，故原核为零。因此若方程于 $B$ 上有解，则 $[b]=0$ 于 $Q$，即在 $R$ 上有解。反向直接换底即可。
 
 例如 $\mathbb Z\to\mathbb Z_p$ 平坦。对素数 $q\ne p$，$p$ 在 $\mathbb Z/q$ 上可逆，故 $(\mathbb Z/q)^\wedge=0$，故 $\mathbb Z_p/q\mathbb Z_p=0$，所以此映射不忠实平坦。改取局部环 $\mathbb Z_{(p)}$ 后，$\mathbb Z_{(p)}/(p^n)\cong\mathbb Z/(p^n)$，因为与 $p$ 互素的分母在每层商环中均可逆。完备环仍为 $\mathbb Z_p$，此时映射忠实平坦。
 

@@ -269,19 +269,19 @@ $$
 
 <div data-mb-solution="localization-zero-examples-answer" data-mb-for="localization-zero-examples">
 
-**解答 13.1.** 在第一种局部化中，任意模元素都被分母集合中的 $n$ 零化，故为零。第二种局部化使 $2$ 可逆；将 $\mathbb Z/6$ 映至 $\mathbb Z/3$，$2$ 在后者可逆，诱导满射。若分式的分子为 $3$ 的倍数，乘 $2$ 后在原模为零，故局部化后也为零。若分子不被 $3$ 整除，就不会被任何 $2$ 的幂零化。故所得同构类型为 $\mathbb Z/3$。
+**解答 13.1.** 令 $S=\mathbb Z\setminus\{0\}$，则 $S^{-1}\mathbb Z=\mathbb Q$。每个 $\mathbb Z/n$ 的元素均被 $n\in S$ 零化，故 $S^{-1}(\mathbb Z/n)=0$；由局部化与张量的同构，$\mathbb Q\otimes_{\mathbb Z}(\mathbb Z/n)=0$（包括 $n=1$）。再取 $S_2=\{2^j:j\ge0\}$。模3约化 $\mathbb Z/6\to\mathbb Z/3$ 中，$2$ 在目标上作用可逆，故诱导同态 $S_2^{-1}(\mathbb Z/6)\to\mathbb Z/3,\ [a]/2^j\mapsto[a]_3[2]_3^{-j}$。它满射（分母取1）。若某分式像为零，则 $3\mid a$，此时 $2[a]=0$ 于 $\mathbb Z/6$，故原分式为零。所得同态为同构，因此只使2可逆时局部化结果为 $\mathbb Z/3$。
 
 </div>
 
 <div data-mb-solution="localization-local-int-answer" data-mb-for="localization-local-int">
 
-**解答 13.2.** 元素表示为 $a/s$，且 $p\nmid s$。当 $p\nmid a$ 时其逆元为 $s/a$。其他元素在 $p\mathbb Z_{(p)}$ 中，模 $p$ 诱导到 $\mathbb F_p$ 的满射且核正是这个理想。该理想由所有非单位元组成，因而唯一极大。
+**解答 13.2.** $\mathbb Z_{(p)}=\{a/s\in\mathbb Q:a,s\in\mathbb Z,\ p\nmid s\}$。若 $p\nmid a$，则分式逆元 $s/a$ 仍属于该环，所以为单位。若 $p\mid a$，则 $a/s$ 属于理想 $p\mathbb Z_{(p)}$。映射 $a/s\mapsto[a]_p[s]_p^{-1}$ 为到域 $\mathbb F_p$ 的含幺满同态（交叉相乘验证良定义，分母非零），其核恰为 $p\mathbb Z_{(p)}$，故该理想为极大理想，且其中不含单位。反之其他元素均为单位，因此它是唯一极大理想，并精确给出全体单位及非单位。
 
 </div>
 
 <div data-mb-solution="localization-scalar-to-field-answer" data-mb-for="localization-scalar-to-field">
 
-**解答 13.3.** 对两个呈示与 $k$ 张量。第一个关系的系数 $t^2$ 映至零，余核为 $k$；第二个关系的系数 $t-1$ 映至 $-1$，余核为零。
+**解答 13.3.** 标量同态 $k[t]\to k$ 由 $t\mapsto0$ 定义。对呈示 $R\xrightarrow{\times t^2}R\to R/(t^2)\to0$ 与 $k$ 张量，由右正合性及 $k\otimes_R R\cong k$，所得余核为 $k\xrightarrow{0}k$ 的余核，即 $k$。同理，第二个呈示的关系系数 $t-1$ 映至 $-1$，故换底后的关系映射为乘 $-1$ 的同构，余核为零，得到 $k\otimes_RR/(t-1)=0$。
 
 </div>
 
@@ -295,19 +295,19 @@ $$
 
 <div data-mb-solution="nakayama-local-generators-answer" data-mb-for="nakayama-local-generators">
 
-**解答 14.2.** 该局部环的唯一极大理想为 $(t)$。对 $M/Rx$ 有 $(M/Rx)=t(M/Rx)$，故由 Nakayama 引理得 $M/Rx=0$。
+**解答 14.2.** 由局部化的素理想对应，$R=k[t]_{(t)}$ 的唯一极大理想为 $tR$。因为 $x$ 的剩余类生成 $M/tM$，有 $M=Rx+tM$。于是有限生成商模 $M/Rx$ 满足 $M/Rx=t(M/Rx)$。由 Nakayama 引理，$M/Rx=0$，所以 $M=Rx$，即 $x$ 生成 $M$。
 
 </div>
 
 <div data-mb-solution="completion-intersection-power-answer" data-mb-for="completion-intersection-power">
 
-**解答 14.3.** 该交集为 $(t^{\max(n,2)})$。取 $c=2$，当 $n\ge2$ 时等式右端 $I^{n-2}(N\cap I^2 M)=(t^n)$，与左端一致。
+**解答 14.3.** 因 $R=k[t]$ 是 PID，理想 $(t^2)$ 与 $(t^n)$ 的交恰由二者共同倍数生成，故 $N\cap I^nM=(t^{\max(n,2)})$（$n=0$ 时也成立，约定 $I^0=R$）。取 $c=2$，对任意 $n\ge2$，有 $I^{n-2}(N\cap I^2M)=(t^{n-2})(t^2)=(t^n)=N\cap I^nM$。故 $c=2$ 满足 Artin–Rees 等式。
 
 </div>
 
 <div data-mb-solution="completion-local-polynomial-fidelity-answer" data-mb-for="completion-local-polynomial-fidelity">
 
-**解答 14.4.** 令 $A=k[y]_{(y)}$。在 $A[x]/(x^n)$ 中，任何 $f\notin(x,y)$ 的常数项 $f(0,y)$ 都是 $A$ 中的单位，其余项被 $x$ 整除。提取常数项，用有限几何级数求逆，故 $R/(x^n)\cong A[x]/(x^n)$。逆向映射由 $A$ 的分母在 $R$ 中都可逆给出。取逆极限得到 $A[[x]]$。$(x)$ 包含于 $R$ 的极大理想，故 $R\to A[[x]]$ 忠实平坦。若在 $k[x,y]$ 上取非零模 $k[x,y]/(x-1)$，$x$ 在该模上的作用为恒等映射，每一层商为零。由张量与完备化的比较，它与 $k[y][[x]]$ 张量也为零。
+**解答 14.4.** 令 $A=k[y]_{(y)}$。对 $n\ge1$，自然映射 $k[x,y]\to A[x]/(x^n)$ 使每个 $f\notin(x,y)$ 映为单位：其关于 $x$ 的常数项 $f(0,y)$ 在 $A$ 中为单位，其余项被 $x$ 整除，故提取常数项后用有限几何级数可逆转 $1$ 加幂零元的形式。由局部化泛性质，诱导 $R/(x^n)\to A[x]/(x^n)$。反向，因为 $k[y]\setminus(y)$ 的元素都不在 $(x,y)$ 中，故在 $R$ 中为单位，可定义 $A[x]/(x^n)\to R/(x^n)$。两复合在原多项式、分母逆元及 $x$ 上为恒等，且构造与模 $x^n$ 过渡相容，故逐层是自然同构。取逆极限得 $\widehat R=A[[x]]$。由于 $(x)R\subseteq(x,y)R$（唯一极大理想），Noether 局部环的完备化判据给出 $R\to A[[x]]$ 忠实平坦。若 $R_0=k[x,y]$，则其 $(x)$-进完备环为 $k[y][[x]]$。取非零模 $M=R_0/(x-1)\cong k[y]$，$x$ 在其上作用为恒等，所以 $x^nM=M$ 对每个 $n\ge1$ 成立，完备化为零。由有限生成模的完备化与张量自然同构，$\widehat R_0\otimes_{R_0}M=0$，给出不忠实平坦的反例。
 
 </div>
 
@@ -315,13 +315,13 @@ $$
 
 <div data-mb-solution="representations-order-two-answer" data-mb-for="representations-order-two">
 
-**解答 15.1.** 若生成元作用为 $g$，则 $(1+g)/2$ 与 $(1-g)/2$ 互补，各自为幂等算子、相乘为零、和为恒等。它们的像分别由 $g$ 作用为 $1$ 与 $-1$ 的向量组成，故给出所求直和。
+**解答 15.1.** 设生成元在表示空间 $V$ 上的线性作用为 $T$，则 $T^2=1$。因 $\operatorname{char}k\ne2$，定义 $P_+=(1+T)/2$ 与 $P_-=(1-T)/2$，分别满足 $P_\pm^2=P_\pm$、$P_+P_-=P_-P_+=0$ 及 $P_++P_-=1$。由 $TP_\pm=\pm P_\pm$ 知像包含于相应特征子空间；反之若 $Tv=\pm v$，则 $P_\pm(v)=v$，故两像恰为相应特征子空间。任意 $v=P_+(v)+P_-(v)$，交为零（可用互相正交的投影，或由 $2v=0$ 推出），故 $V=\ker(T-1)\oplus\ker(T+1)$。
 
 </div>
 
 <div data-mb-solution="representations-modular-coinvariants-answer" data-mb-for="representations-modular-coinvariants">
 
-**解答 15.2.** 在 $k[u]/(u^p)$ 中，固定 $g$ 等价于被 $u$ 零化，故不变量为 $ku^{p-1}$。余不变量为 $V/uV\cong k$，因为 $g-1=u$，其他 $g^j-1$ 都是 $u$ 的倍数。$p\ge2$ 使 $u^{p-1}$ 属于 $uV$，自然映射为零。
+**解答 15.2.** 由群代数的截断多项式同构，$V=k[u]/(u^p)$，$g=1+u$，因此固定 $g$ 等价于被 $u$ 零化。对 $v=\sum_{j=0}^{p-1}a_j u^j$，乘 $u$ 为零当且仅当 $a_0=\cdots=a_{p-2}=0$，故 $V^G=ku^{p-1}$。余不变量关系由 $g^jv-v$ 生成；$g-1=u$，而其他 $g^j-1$ 皆为 $u$ 的倍数，因而关系子空间恰为 $uV$，故 $V_G=V/uV\cong k$。因 $p\ge2$，$u^{p-1}\in uV$，故自然映射 $V^G\to V_G$ 在一维不变量上恒为零。
 
 </div>
 
@@ -341,7 +341,7 @@ $$
 
 <div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
 
-**练习 16.2 解答。** 在直积群中，有
+**练习 16.2 解答。** 直积群的交换子由坐标分别计算：
 $$
 [(g,h),(g',h')]=([g,g'],[h,h']),
 $$
@@ -371,13 +371,13 @@ $$
 
 <div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
 
-**练习 17.1 解答。** 练习 16.1 给出 $\gamma_2=\langle r^2\rangle$。对旋转 $r^k$，与任一旋转的交换子都是 $1$，与反射 $r^\ell s$ 的交换子为 $r^{-2k}$（反射为交换子的第一个因子）。故 $\gamma_3=\langle r^4\rangle$、$\gamma_4=1$。一个旋转在中心恰当 $r^{2k}=1$，无反射在中心，因为反射共轭 $r$ 为 $r^{-1}$，而 $r$ 的阶为 $8$。所以 $Z_1=\langle r^4\rangle$。商 $D_{16}/Z_1$ 是旋转阶为四的二面体群：旋转像阶四、反射像阶二且作用取逆，元素有两个各长四的旋转陪集。由相同计算可知商中心由 $r^2$ 的像生成，所以 $Z_2=\langle r^2\rangle$。再取商，旋转像阶二，取逆为恒等，商交换，故 $Z_3=D_{16}$。幂零类为 $3$，派生长度却为 $2$，因为第一派生子群是非平凡循环群。
+**练习 17.1 解答。** 由练习16.1得 $\gamma_2=\langle r^2\rangle$。对 $r^k$，任一旋转与它的交换子为1，任一反射 $r^\ell s$ 作第一因子与它的交换子为 $r^{-2k}$，因为该反射将 $r^k$ 共轭为 $r^{-k}$。因此 $[D_{16},\langle r^2\rangle]=\langle r^4\rangle$，再取交换子得平凡群。下中心列为 $\gamma_1=D_{16},\gamma_2=\langle r^2\rangle,\gamma_3=\langle r^4\rangle,\gamma_4=1$。一个旋转 $r^k$ 属于中心恰当 $r^{2k}=1$（与反射交换的条件）；任何反射均不属于中心，因为其共轭 $r$ 为 $r^{-1}\ne r$。故 $Z_0=1$、$Z_1=\langle r^4\rangle$。商 $D_{16}/Z_1$ 的旋转像阶4、反射像阶2且仍为取逆作用，两个不同的旋转陪集各含4元，因此是对应的8阶二面体群；其中心由 $r^2$ 的像生成，故 $Z_2=\langle r^2\rangle$。再取商，旋转像阶2，取逆作用平凡，故该商为交换群，从而 $Z_3=D_{16}$。上下中心列均证明幂零类为3。另一方面第一派生子群 $\langle r^2\rangle$ 是非平凡循环群，其派生子群为1，故派生长度为2。
 
 </div>
 
 <div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
 
-**练习 17.2 解答。** 设 $x=(a,b,c)$，任取 $y=(u,v,w)$。共轭 $yxy^{-1}=[y,x]x$，由 (17.3)，$[y,x]=(0,0,ub-av)$，故前两坐标不变，第三坐标加上 $ub-av$。若 $(a,b)=(0,0)$，共轭类仅含该中心元素本身，这样的中心元素有 $p$ 个。若 $(a,b)\ne(0,0)$，至少一个系数非零，可令相应的 $u$ 或 $v$ 变化，从而使 $ub-av$ 取遍 $\mathbb F_p$，因此该共轭类大小为 $p$。总类数为 $p+(p^3-p)/p=p^2+p-1$。
+**练习 17.2 解答。** 设 $x=(a,b,c)$、$y=(u,v,w)$。由 $yxy^{-1}=[y,x]x$ 及 (17.3)，有 $[y,x]=(0,0,ub-av)$，故 $yxy^{-1}=(a,b,c+ub-av)$。若 $(a,b)=(0,0)$，则每个共轭像均等于 $x$，共有 $p$ 个中心元素，各给出一个大小1的共轭类。若 $(a,b)\ne(0,0)$，则线性映射 $(u,v)\mapsto ub-av$ 从 $\mathbb F_p^2$ 到 $\mathbb F_p$ 非零，因而满射。于是该共轭类恰为 $\{(a,b,d):d\in\mathbb F_p\}$，大小为 $p$。共有 $p^2-1$ 个非零二元组 $(a,b)$，每个对应一个这类共轭类，故全部类数为 $p+(p^2-1)=p^2+p-1$，可能的大小恰为1与 $p$。
 
 </div>
 
@@ -409,7 +409,7 @@ $$
 
 <div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
 
-**练习 18.2。** 令 $x$ 生成 $C_4$，识别核的非零元为 $x^2$；取 $s(\bar1)=x$、$s(\bar0)=1$（商以加法写）。唯一可能非零的表项是 $f(\bar1,\bar1)$，其值由 $x^2$ 确定，等于核的非零元。中间群交换，故作用平凡；更换截面时该项增加 $2c(\bar1)-c(\bar0)=0$。因此无论选 $x$ 还是 $x^3$ 作提升，所得因子集均不为零。Klein 四元群取核为第一坐标 $C_2$、商为第二坐标 $C_2$，用第二坐标的嵌入作截面，则全部因子集的各表项为零，故分裂。
+**练习 18.2 解答。** 令 $x$ 生成 $C_4$，将 $A=C_2$ 的非零元识别为 $x^2$，$Q=C_2$ 采用加法记号。取 $s(\bar0)=1,s(\bar1)=x$，则因归一化 $f(\bar0,\bar0)=f(\bar0,\bar1)=f(\bar1,\bar0)=0$；而 $s(\bar1)^2=x^2$ 且 $s(\bar0)=1$，故 $f(\bar1,\bar1)=\bar1\in A$。中间群交换，故作用平凡。对任意归一化 $c:Q\to A$，$c(\bar0)=0$，有 $(\delta c)(\bar1,\bar1)=2c(\bar1)-c(\bar0)=0$（系数群阶2），其他三项由归一化亦为零。这穷尽截面的两种选择，即 $x$ 或 $x^3$ 的提升，均无法将因子集化为零，故扩张不分裂。对 Klein 四元群 $C_2\times C_2$，取第一坐标为核、第二坐标为商，第二因子的包含给出同态截面，四个因子集表项均为零，故扩张分裂。
 
 </div>
 
