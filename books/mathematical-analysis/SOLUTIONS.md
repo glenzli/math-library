@@ -4517,7 +4517,7 @@ $$
 
 <div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
 
-由指数表示的虚部及主值对数性质，对 $t>0,y>0$，
+**习题 79.1 解。** 由指数表示的虚部及主值对数性质，对 $t>0,y>0$，
 
 $$
 \arg F(-t+iy)=\int_\mathbb R\frac{y\widetilde\xi(t+v)}{v^2+y^2}dv,
@@ -4529,7 +4529,7 @@ $$
 
 <div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
 
-指数表示先在正实轴取对数；对局部严格正的 $t$ 区间，核的任意固定阶导数关于 $s$ 具有一致的可积控制函数，故可在积分号下求导：
+**习题 79.2 解。** 指数表示先在正实轴取对数；对局部严格正的 $t$ 区间，核的任意固定阶导数关于 $s$ 具有一致的可积控制函数，故可在积分号下求导：
 
 $$
 (\log F)'(t)=\int_0^\infty\frac{\xi(s)}{(s+t)^2}ds,\quad
@@ -4543,19 +4543,19 @@ $$
 
 <div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
 
-设 $z=x+iy$、$y>0$。由第78章计算得 $0\le\arg F(z)\le\int_0^\infty y/((s+x)^2+y^2)ds=\arg z$。下半平面由共轭对称得 $\arg z\le\arg F(z)\le0$，在正轴辐角等于零，所以关于正实轴对称的扇区映入自身。对非零 $F,G$，若 $\xi_F+\xi_G\le1$ 几乎处处，指数表示相乘后归一化值为 $F(1)G(1)$，密度为非负且不超过一的 $\xi_F+\xi_G$，故 $FG$ 完全 Bernstein。若它是完全 Bernstein，则主值对数 $\log(FG)$ 和 $\log F+\log G$ 在正轴上相等，并在割平面全纯，故由恒等定理恒等。第一题在共同满测度集合上给边界相位相加，从而 $\xi_{FG}=\xi_F+\xi_G$，后者必须不超过一。对比值，若 $\xi_F\ge\xi_G$，差在 $[0,1]$，可按同样方法将指数式相除证明充分性；若 $F/G$ 完全 Bernstein，其主值对数与 $\log F-\log G$ 在正实轴上相等，继而由恒等定理在割平面上相等，由边界相位关系得 $\xi_{F/G}=\xi_F-\xi_G\ge0$。这证明两项充要判据。
+**习题 79.3 解。** 设 $z=x+iy$、$y>0$。由第78章计算得 $0\le\arg F(z)\le\int_0^\infty y/((s+x)^2+y^2)ds=\arg z$。下半平面由共轭对称得 $\arg z\le\arg F(z)\le0$，在正轴辐角等于零，所以关于正实轴对称的扇区映入自身。对非零 $F,G$，若 $\xi_F+\xi_G\le1$ 几乎处处，指数表示相乘后归一化值为 $F(1)G(1)$，密度为非负且不超过一的 $\xi_F+\xi_G$，故 $FG$ 完全 Bernstein。若它是完全 Bernstein，则主值对数 $\log(FG)$ 和 $\log F+\log G$ 在正轴上相等，并在割平面全纯，故由恒等定理恒等。第一题在共同满测度集合上给边界相位相加，从而 $\xi_{FG}=\xi_F+\xi_G$，后者必须不超过一。对比值，若 $\xi_F\ge\xi_G$，差在 $[0,1]$，可按同样方法将指数式相除证明充分性；若 $F/G$ 完全 Bernstein，其主值对数与 $\log F-\log G$ 在正实轴上相等，继而由恒等定理在割平面上相等，由边界相位关系得 $\xi_{F/G}=\xi_F-\xi_G\ge0$。这证明两项充要判据。
 
 </div>
 
 <div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
 
-由第78章，$\log t$ 的指数密度恒为一，因此 $t/F(t)$ 的密度是 $1-\xi_F$（归一化值为 $1/F(1)$）。因为仍在 $[0,1]$ 内，按表示定理它完全 Bernstein。对 $F^{1-\theta}G^\theta$，密度为 $(1-\theta)\xi_F+\theta\xi_G$，归一值为 $F(1)^{1-\theta}G(1)^\theta$。只要 $0\le\theta\le1$，密度仍属于 $[0,1]$，故几何均值总保持该类。对任意 $r>0$，若 $r\xi_F\le1$ 几乎处处，指数式直接说明 $F^r$（正实轴上实幂的解析延拓）完全 Bernstein；反之若 $F^r$ 属于该类，其主值对数与 $r\log F$ 在正实轴上相等，继而由恒等定理在割平面上相等，由习题 79.1 的边界相位公式知其密度必须为 $r\xi_F$，故 $r\xi_F\le1$ 为必要条件。特别地，$0<r\le1$ 总满足，但更大的指数是否允许取决于该密度的上界。
+**习题 79.4 解。** 由第78章，$\log t$ 的指数密度恒为一，因此 $t/F(t)$ 的密度是 $1-\xi_F$（归一化值为 $1/F(1)$）。因为仍在 $[0,1]$ 内，按表示定理它完全 Bernstein。对 $F^{1-\theta}G^\theta$，密度为 $(1-\theta)\xi_F+\theta\xi_G$，归一值为 $F(1)^{1-\theta}G(1)^\theta$。只要 $0\le\theta\le1$，密度仍属于 $[0,1]$，故几何均值总保持该类。对任意 $r>0$，若 $r\xi_F\le1$ 几乎处处，指数式直接说明 $F^r$（正实轴上实幂的解析延拓）完全 Bernstein；反之若 $F^r$ 属于该类，其主值对数与 $r\log F$ 在正实轴上相等，继而由恒等定理在割平面上相等，由习题 79.1 的边界相位公式知其密度必须为 $r\xi_F$，故 $r\xi_F\le1$ 为必要条件。特别地，$0<r\le1$ 总满足，但更大的指数是否允许取决于该密度的上界。
 
 </div>
 
 <div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
 
-对 $a>0$，积分 $\int_a^\infty[1/(s+1)-1/(s+t)]ds=\log[(a+t)/(a+1)]$，所以 $t+a$ 的密度为 $\mathbf1_{(a,\infty)}$，归一化值为 $a+1$。因此 $t+2$ 对应 $\mathbf1_{(2,\infty)}$；由上一题，$t/(t+2)$ 对应互补密度 $\mathbf1_{(0,2)}$，归一化值为 $1/3$。对 $(t+2)/(t+5)$，相位密度由相减为 $\mathbf1_{(2,5)}$（忽略端点零集），归一化值 $3/6=1/2$，在 $[0,1]$ 内，故为完全 Bernstein。反向比值若属于此类，则第三题判据要求 $\mathbf1_{(5,\infty)}-\mathbf1_{(2,\infty)}\ge0$ 几乎处处；其在 $(2,5)$ 上为负，故反向 $(t+5)/(t+2)$ 不属于该类。
+**习题 79.5 解。** 对 $a>0$，积分 $\int_a^\infty[1/(s+1)-1/(s+t)]ds=\log[(a+t)/(a+1)]$，所以 $t+a$ 的密度为 $\mathbf1_{(a,\infty)}$，归一化值为 $a+1$。因此 $t+2$ 对应 $\mathbf1_{(2,\infty)}$；由上一题，$t/(t+2)$ 对应互补密度 $\mathbf1_{(0,2)}$，归一化值为 $1/3$。对 $(t+2)/(t+5)$，相位密度由相减为 $\mathbf1_{(2,5)}$（忽略端点零集），归一化值 $3/6=1/2$，在 $[0,1]$ 内，故为完全 Bernstein。反向比值若属于此类，则第三题判据要求 $\mathbf1_{(5,\infty)}-\mathbf1_{(2,\infty)}\ge0$ 几乎处处；其在 $(2,5)$ 上为负，故反向 $(t+5)/(t+2)$ 不属于该类。
 
 </div>
 
@@ -4563,7 +4563,7 @@ $$
 
 <div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
 
-令 $x=e^t$、$s=e^{t+u}$，则 $ds=e^{t+u}du$，并且
+**习题 80.1 解。** 令 $x=e^t$、$s=e^{t+u}$，则 $ds=e^{t+u}du$，并且
 
 $$
 \frac{x\,ds}{(x+s)^2}=\frac{e^{2t+u}}{e^{2t}(1+e^u)^2}du
@@ -4584,7 +4584,7 @@ $$
 
 <div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
 
-写成 $g'(t)=\int_\mathbb R K(v-t)\eta(v)dv$，用 $0\le\eta\le1$，有
+**习题 80.2 解。** 写成 $g'(t)=\int_\mathbb R K(v-t)\eta(v)dv$，用 $0\le\eta\le1$，有
 
 $$
 |g'(t+h)-g'(t)|\le
@@ -4604,7 +4604,7 @@ $$
 
 <div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
 
-设 $F$ 为非零完全 Bernstein 函数，令 $t=\log x$，$g(t)=\log F(e^t)$，其导数就是所讨论的对数斜率 $xF'(x)/F(x)$。若 $g'(t)\to\alpha$ 沿 $t\to\infty$ 或 $t\to-\infty$，则对固定 $h=\log a$，由有向积分
+**习题 80.3 解。** 设 $F$ 为非零完全 Bernstein 函数，令 $t=\log x$，$g(t)=\log F(e^t)$，其导数就是所讨论的对数斜率 $xF'(x)/F(x)$。若 $g'(t)\to\alpha$ 沿 $t\to\infty$ 或 $t\to-\infty$，则对固定 $h=\log a$，由有向积分
 
 $$
 \log\frac{F(ax)}{F(x)}=g(t+h)-g(t)=\int_0^h g'(t+v)dv\longrightarrow\alpha h.
@@ -4618,7 +4618,7 @@ $$
 
 <div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
 
-对区间相位，直接用指数表示，
+**习题 80.4 解。** 对区间相位，直接用指数表示，
 
 $$
 \begin{aligned}
@@ -4636,7 +4636,7 @@ $$
 
 <div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
 
-取 $t_n^\pm=\pm\sqrt{\pi/2+2\pi n}$ 与 $v_n^\pm=\pm\sqrt{3\pi/2+2\pi n}$。对应 $s=e^{t_n^\pm}$ 的相位值为一，而 $s=e^{v_n^\pm}$ 为零。正号沿无穷端、负号沿零端；相位连续，因此在任意足够远的端点邻域中都存在正测度子区间使相位大于 $3/4$，也存在正测度子区间使其小于 $1/4$，故没有本质极限。
+**习题 80.5 解。** 取 $t_n^\pm=\pm\sqrt{\pi/2+2\pi n}$ 与 $v_n^\pm=\pm\sqrt{3\pi/2+2\pi n}$。对应 $s=e^{t_n^\pm}$ 的相位值为一，而 $s=e^{v_n^\pm}$ 为零。正号沿无穷端、负号沿零端；相位连续，因此在任意足够远的端点邻域中都存在正测度子区间使相位大于 $3/4$，也存在正测度子区间使其小于 $1/4$，故没有本质极限。
 
 但相位在对数坐标变成 $\eta(v)=1/2+(1/2)\sin(v^2)$，其平滑斜率为
 
@@ -4661,7 +4661,7 @@ $$
 
 <div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
 
-设 $F$ 为非零完全 Bernstein 函数、$u=\xi-\alpha$。对固定 $x>0$，先在有限上限 $R$ 下积分：
+**习题 81.1 解。** 设 $F$ 为非零完全 Bernstein 函数、$u=\xi-\alpha$。对固定 $x>0$，先在有限上限 $R$ 下积分：
 
 $$
 \int_0^R\left(\frac1{1+s}-\frac1{x+s}\right)ds
@@ -4681,7 +4681,7 @@ $$
 
 <div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
 
-当 $x\ge1$，差核在 $[0,(1+s)^{-1}]$ 之间，并随 $x\to\infty$ 点态趋于 $(1+s)^{-1}$。在零端，$u$ 有界；无穷远端假设 $\int_1^\infty |u(s)|/s\,ds<\infty$ 蕴含 $|u|/(1+s)$ 可积。支配收敛应用于第一题公式给
+**习题 81.2 解。** 当 $x\ge1$，差核在 $[0,(1+s)^{-1}]$ 之间，并随 $x\to\infty$ 点态趋于 $(1+s)^{-1}$。在零端，$u$ 有界；无穷远端假设 $\int_1^\infty |u(s)|/s\,ds<\infty$ 蕴含 $|u|/(1+s)$ 可积。支配收敛应用于第一题公式给
 
 $$
 \lim_{x\to\infty}F(x)/x^\alpha
@@ -4699,7 +4699,7 @@ $$
 
 <div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
 
-在无穷端固定 $R\ge1$，设 $u$ 在 $(R,\infty)$ 保持非负或非正。由于 $x\ge1$ 时差核非负且随 $x$ 增大趋于 $1/(1+s)$，单调收敛用于非负 $|u|$ 得尾积分绝对值趋于 $\int_R^\infty |u|/(1+s)ds$。这与权重 $|u|/s$ 的可积性等价，因为 $s\ge1$ 时二者之比在 $[1/2,1]$ 内。剩余有界区间上具有可积控制函数，贡献有有限极限。故若权重积分发散，$u$ 最终非负时总对数比值趋 $+\infty$、比值趋无穷；最终非正时总对数比值趋 $-\infty$、比值趋零。若可积，由第二题得到有限的正常数。因此固定符号条件下是充要关系。
+**习题 81.3 解。** 在无穷端固定 $R\ge1$，设 $u$ 在 $(R,\infty)$ 保持非负或非正。由于 $x\ge1$ 时差核非负且随 $x$ 增大趋于 $1/(1+s)$，单调收敛用于非负 $|u|$ 得尾积分绝对值趋于 $\int_R^\infty |u|/(1+s)ds$。这与权重 $|u|/s$ 的可积性等价，因为 $s\ge1$ 时二者之比在 $[1/2,1]$ 内。剩余有界区间上具有可积控制函数，贡献有有限极限。故若权重积分发散，$u$ 最终非负时总对数比值趋 $+\infty$、比值趋无穷；最终非正时总对数比值趋 $-\infty$、比值趋零。若可积，由第二题得到有限的正常数。因此固定符号条件下是充要关系。
 
 在零端，设 $u$ 在 $(0,R)$ 固定符号，取 $R\le1$。当 $x\downarrow0$，核负且其绝对值单调增至 $1/[s(1+s)]$，在该区间与 $1/s$ 的比值也介于 $1/2$ 与一。远离零的部分因 $u$ 有界、余核可积而趋于有限极限。因此假设最终非负且零端加权积分发散，总对数比值趋 $-\infty$，比值趋零；最终非正且发散时则趋 $+\infty$、比值趋无穷。可积时由习题 81.2 知比值收敛到有限的正常数。
 
@@ -4707,7 +4707,7 @@ $$
 
 <div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
 
-相位偏差为 $u(s)=\beta\mathbf1_{(a,b)}(s)$，在两个端点邻域内都为零，故两方向绝对加权可积。由第一题公式对有限区间积分，得
+**习题 81.4 解。** 相位偏差为 $u(s)=\beta\mathbf1_{(a,b)}(s)$，在两个端点邻域内都为零，故两方向绝对加权可积。由第一题公式对有限区间积分，得
 
 $$
 F(x)=F(1)x^\alpha\left[\frac{(b+1)(x+a)}{(a+1)(x+b)}\right]^\beta .
@@ -4727,7 +4727,7 @@ $$
 
 <div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
 
-当 $x>T^2$，写作
+**习题 81.5 解。** 当 $x>T^2$，写作
 
 $$
 \begin{aligned}
@@ -4750,7 +4750,7 @@ $$
 
 <div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
 
-对固定 $x>0,s>0$，
+**习题 82.1 解。** 对固定 $x>0,s>0$，
 
 $$
 \int_s^\infty\frac{x}{(x+t)^2}dt=\left[-\frac{x}{x+t}\right]_s^\infty
@@ -4770,7 +4770,7 @@ $$
 
 <div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
 
-由正则变化，$R(2y)/R(y)\to2^\alpha$ 在指定端点成立。因此任给 $0<\epsilon<\min(\alpha,1-\alpha)$，在充分靠近端点的尺度上，有 $2^{\alpha-\epsilon}\le R(2y)/R(y)\le2^{\alpha+\epsilon}$。若 $u\ge1$，选 $j\ge0$ 使 $2^j\le u<2^{j+1}$。由单调性及 $j+1$ 次尺度比上界，
+**习题 82.2 解。** 由正则变化，$R(2y)/R(y)\to2^\alpha$ 在指定端点成立。因此任给 $0<\epsilon<\min(\alpha,1-\alpha)$，在充分靠近端点的尺度上，有 $2^{\alpha-\epsilon}\le R(2y)/R(y)\le2^{\alpha+\epsilon}$。若 $u\ge1$，选 $j\ge0$ 使 $2^j\le u<2^{j+1}$。由单调性及 $j+1$ 次尺度比上界，
 
 $$
 R(xu)/R(x)\le R(2^{j+1}x)/R(x)
@@ -4794,7 +4794,7 @@ $$
 
 <div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
 
-由第一题，$I(x)/R(x)=\int_0^\infty [R(xu)/R(x)](1+u)^{-2}du$。固定充分大的阈值 $T$ 并令 $x\ge T$。在 $xu\ge T$ 的部分，用第二题的幂比较，有统一主控
+**习题 82.3 解。** 由第一题，$I(x)/R(x)=\int_0^\infty [R(xu)/R(x)](1+u)^{-2}du$。固定充分大的阈值 $T$ 并令 $x\ge T$。在 $xu\ge T$ 的部分，用第二题的幂比较，有统一主控
 
 $$
 C(1+u)^{-2}\begin{cases}
@@ -4816,7 +4816,7 @@ Beta 参数之和为二，分母 $\Gamma(2)=1$，所以常数即 $C_\alpha$。
 
 <div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
 
-在零端固定充分小的 $T>0$ 且令 $x\le T$，用习题 82.2 的幂界控制 $xu\le T$ 的部分。其可积主控与上一题完全相同，对固定 $u$ 被积函数仍趋于 $u^\alpha/(1+u)^2$。剩余部分令 $t=xu$，则
+**习题 82.4 解。** 在零端固定充分小的 $T>0$ 且令 $x\le T$，用习题 82.2 的幂界控制 $xu\le T$ 的部分。其可积主控与上一题完全相同，对固定 $u$ 被积函数仍趋于 $u^\alpha/(1+u)^2$。剩余部分令 $t=xu$，则
 
 $$
 \frac{x}{R(x)}\int_T^\infty\frac{R(t)}{(x+t)^2}dt
@@ -4841,7 +4841,7 @@ $T>0$，$R(T)$ 有限，后一核在 $s>T$ 处由常数倍 $(1+s)^{-1}$ 估计�
 
 <div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
 
-$d\rho(t)=\alpha t^{\alpha-1}dt$，其中 $0<\alpha<1$。在零端 $(1+t)^{-1}\alpha t^{\alpha-1}$ 可积（指数 $\alpha-1>-1$），在无穷端至多 $\alpha t^{\alpha-2}$，也可积（指数 $\alpha-2<-1$）。累积质量为 $R(x)=\int_0^x\alpha t^{\alpha-1}dt=x^\alpha$，两端都以指数 $\alpha$ 正则变化。直接求
+**习题 82.5 解。** $d\rho(t)=\alpha t^{\alpha-1}dt$，其中 $0<\alpha<1$。在零端 $(1+t)^{-1}\alpha t^{\alpha-1}$ 可积（指数 $\alpha-1>-1$），在无穷端至多 $\alpha t^{\alpha-2}$，也可积（指数 $\alpha-2<-1$）。累积质量为 $R(x)=\int_0^x\alpha t^{\alpha-1}dt=x^\alpha$，两端都以指数 $\alpha$ 正则变化。直接求
 
 $$
 I(x)=\int_0^\infty\frac{x}{x+t}\alpha t^{\alpha-1}dt
@@ -4857,7 +4857,7 @@ $$
 
 <div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
 
-归一化缩放测度 $\nu_x$ 的定义意味着 $\int h(t)d\nu_x(t)=I(x)^{-1}\int h(s/x)d\rho(s)$，对所有非负可测 $h$ 成立。特别取 $h(t)=1/(1+t)$，右侧正是 $I(x)/I(x)=1$，因此 $\eta_x(dt)=(1+t)^{-1}d\nu_x(t)$ 是概率。它经 $y=(1+t)^{-1}$ 推前至 $[0,1]$ 后得到 $\tau_x$，仍是概率。原测度 $\rho$ 只要求 $(1+s)^{-1}$ 加权积分有限，总质量可以无限，所以加权前的 $\nu_x$ 也可能总质量无限，不是概率。
+**习题 83.1 解。** 归一化缩放测度 $\nu_x$ 的定义意味着 $\int h(t)d\nu_x(t)=I(x)^{-1}\int h(s/x)d\rho(s)$，对所有非负可测 $h$ 成立。特别取 $h(t)=1/(1+t)$，右侧正是 $I(x)/I(x)=1$，因此 $\eta_x(dt)=(1+t)^{-1}d\nu_x(t)$ 是概率。它经 $y=(1+t)^{-1}$ 推前至 $[0,1]$ 后得到 $\tau_x$，仍是概率。原测度 $\rho$ 只要求 $(1+s)^{-1}$ 加权积分有限，总质量可以无限，所以加权前的 $\nu_x$ 也可能总质量无限，不是概率。
 
 对 $\lambda>0$，
 
@@ -4874,7 +4874,7 @@ $$
 
 <div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
 
-定义 $\nu_*(dt)=B_\alpha^{-1}t^{\alpha-1}dt$，它乘以 $(1+t)^{-1}$ 后总积分为一，因为 $B_\alpha=\int_0^\infty t^{\alpha-1}/(1+t)dt$。将这一概率推前至 $[0,1]$ 得 $\tau_*$。其测试积分值为
+**习题 83.2 解。** 定义 $\nu_*(dt)=B_\alpha^{-1}t^{\alpha-1}dt$，它乘以 $(1+t)^{-1}$ 后总积分为一，因为 $B_\alpha=\int_0^\infty t^{\alpha-1}/(1+t)dt$。将这一概率推前至 $[0,1]$ 得 $\tau_*$。其测试积分值为
 
 $$
 \int\frac{\lambda}{1+(\lambda-1)y}d\tau_*
@@ -4890,7 +4890,7 @@ $$
 
 <div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
 
-对任意向指定端点的尺度序列，$\tau_x$ 均为紧区间 $[0,1]$ 上的概率，由弱序列紧性可抽取弱收敛子列（第74章的连续测试函数对角抽取与 Riesz 表示定理）。第一题中的测试均连续有界，所以子列极限的每个测试积分值均为 $\lambda^\alpha$。由第二题唯一性，此极限必为 $\tau_*$。若任一有界连续测试在整个尺度趋近中不收敛到 $\tau_*$ 的积分，存在误差始终远离零的尺度序列；取收敛子列后立即矛盾。因此所有测试积分均收敛，得到 $\tau_x\Rightarrow\tau_*$。
+**习题 83.3 解。** 对任意向指定端点的尺度序列，$\tau_x$ 均为紧区间 $[0,1]$ 上的概率，由弱序列紧性可抽取弱收敛子列（第74章的连续测试函数对角抽取与 Riesz 表示定理）。第一题中的测试均连续有界，所以子列极限的每个测试积分值均为 $\lambda^\alpha$。由第二题唯一性，此极限必为 $\tau_*$。若任一有界连续测试在整个尺度趋近中不收敛到 $\tau_*$ 的积分，存在误差始终远离零的尺度序列；取收敛子列后立即矛盾。因此所有测试积分均收敛，得到 $\tau_x\Rightarrow\tau_*$。
 
 由定义及 $t\in(0,1]$ 等价于 $y\in[1/2,1)$，有
 
@@ -4913,7 +4913,7 @@ $$
 
 <div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
 
-从有理核表示看，$F$ 非减。若它在无穷端以 $\alpha\in(0,1)$ 正则变化，则用第82章的二进比较（同样适用于具有相应正则变化性质的一般非减函数），得 $F(x)\to\infty$ 及 $F(x)/x\to0$。若 $b>0$，由 $F(x)\ge bx$ 得 $F(x)/x\ge b$，矛盾，故 $b=0$。常数 $a$ 与 $F$ 的比值趋零，故 $I=F-a\sim F$，$I$ 最终为正且以指数 $\alpha$ 正则变化，所以 $\rho\ne0$。第三题给 $R\sim I/C_\alpha\sim F/C_\alpha$。
+**习题 83.4 解。** 从有理核表示看，$F$ 非减。若它在无穷端以 $\alpha\in(0,1)$ 正则变化，则用第82章的二进比较（同样适用于具有相应正则变化性质的一般非减函数），得 $F(x)\to\infty$ 及 $F(x)/x\to0$。若 $b>0$，由 $F(x)\ge bx$ 得 $F(x)/x\ge b$，矛盾，故 $b=0$。常数 $a$ 与 $F$ 的比值趋零，故 $I=F-a\sim F$，$I$ 最终为正且以指数 $\alpha$ 正则变化，所以 $\rho\ne0$。第三题给 $R\sim I/C_\alpha\sim F/C_\alpha$。
 
 若在零端正则变化，则二进比较给 $F(x)\to0$、$x/F(x)\to0$。由 $F(x)\ge a$ 可知 $a=0$；又 $bx/F(x)\to0$，所以 $I=F-bx\sim F$，因此 $I$ 最终为正且具有同一指数、$\rho\ne0$，再由习题 83.3 得到 $R\sim F/C_\alpha$。可见必须区分这两个端点才能对相应的非积分项作正确处理。
 
@@ -4921,7 +4921,7 @@ $$
 
 <div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
 
-在无穷端，$(\log x)^{-1}$ 是慢变化因子，因为对任意固定 $\lambda>0$，$\log(\lambda x)/\log x\to1$。所以 $I$ 以指数 $1/3$ 正则变化。用第三题，
+**习题 83.5 解。** 在无穷端，$(\log x)^{-1}$ 是慢变化因子，因为对任意固定 $\lambda>0$，$\log(\lambda x)/\log x\to1$。所以 $I$ 以指数 $1/3$ 正则变化。用第三题，
 
 $$
 R(x)\sim\frac{A}{\Gamma(4/3)\Gamma(2/3)}
@@ -4942,13 +4942,13 @@ $$
 
 <div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
 
-设 $R$ 在讨论的端点附近严格为正，因 $\lambda=2$ 时慢变比趋一且 $R$ 非减，对固定 $0<\epsilon<1$，在相应端点的有效区域内有 $1\le R(2y)/R(y)\le2^\epsilon$。$0<u\le1$ 时 $R(xu)/R(x)\le1$。$u>1$ 时取 $2^j\le u<2^{j+1}$；只要分母尺度 $x,2x,\ldots,2^jx$ 均有效，单调性及相邻比迭代给 $R(xu)/R(x)\le2^{(j+1)\epsilon}\le2^\epsilon u^\epsilon$。在无穷端若 $x$ 已足够大即对所有 $u>1$ 成立；在零端取有效区间 $0<y\le T$ 后，对 $xu\le T$ 的部分成立。对零端，选 $T$ 使 $R(T/2)>0$，对 $0<x<T/2$ 取 $n$ 使 $T/2<2^nx\le T$，则 $R(T/2)\le R(2^nx)\le2^{n\epsilon}R(x)$。因此 $R(x)\ge R(T/2)(x/T)^\epsilon$，$x/R(x)\le Cx^{1-\epsilon}\to0$。
+**习题 84.1 解。** 设 $R$ 在讨论的端点附近严格为正，因 $\lambda=2$ 时慢变比趋一且 $R$ 非减，对固定 $0<\epsilon<1$，在相应端点的有效区域内有 $1\le R(2y)/R(y)\le2^\epsilon$。$0<u\le1$ 时 $R(xu)/R(x)\le1$。$u>1$ 时取 $2^j\le u<2^{j+1}$；只要分母尺度 $x,2x,\ldots,2^jx$ 均有效，单调性及相邻比迭代给 $R(xu)/R(x)\le2^{(j+1)\epsilon}\le2^\epsilon u^\epsilon$。在无穷端若 $x$ 已足够大即对所有 $u>1$ 成立；在零端取有效区间 $0<y\le T$ 后，对 $xu\le T$ 的部分成立。对零端，选 $T$ 使 $R(T/2)>0$，对 $0<x<T/2$ 取 $n$ 使 $T/2<2^nx\le T$，则 $R(T/2)\le R(2^nx)\le2^{n\epsilon}R(x)$。因此 $R(x)\ge R(T/2)(x/T)^\epsilon$，$x/R(x)\le Cx^{1-\epsilon}\to0$。
 
 </div>
 
 <div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
 
-以第82章的正核恒等式 $I(x)=\int R(xu)(1+u)^{-2}du$ 为起点。若 $x$ 趋向无穷，则对所有 $u>0$ 上题给主控
+**习题 84.2 解。** 以第82章的正核恒等式 $I(x)=\int R(xu)(1+u)^{-2}du$ 为起点。若 $x$ 趋向无穷，则对所有 $u>0$ 上题给主控
 
 $$
 \frac{\mathbf1_{\{u\le1\}}+2^\epsilon u^\epsilon\mathbf1_{\{u>1\}}}{(1+u)^2}.
@@ -4966,13 +4966,13 @@ $$
 
 <div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
 
-利用第83章定义的紧化概率，有 $\int2/(1+y)d\tau_x=I(2x)/I(x)\to1$。而 $1-y\le2(2/(1+y)-1)$ 对 $0\le y\le1$ 成立，所以 $\int(1-y)d\tau_x\to0$；对于 $0<\delta\le1$，由 $\delta\,\tau_x([0,1-\delta])\le\int(1-y)d\tau_x$ 得概率质量向 $y=1$ 集中。对任一有界 Borel 函数 $h$，若在 $1$ 连续，则在靠近 $1$ 时 $h$ 与 $h(1)$ 的差可任意小，其余区域的概率趋于零，所以 $\int h\,d\tau_x\to h(1)$。尤其这给弱收敛 $\tau_x\Rightarrow\delta_1$，且可应用到恢复函数 $h=\mathbf1_{[1/2,1]}(y)/y$（在零处定义为零）。因为它有界、在 $y=1$ 处连续且 $h(1)=1$，$R(x)/I(x)\to1$。$I$ 严格正，所以 $R$ 最终正，并与 $I$ 具有相同慢变性。
+**习题 84.3 解。** 利用第83章定义的紧化概率，有 $\int2/(1+y)d\tau_x=I(2x)/I(x)\to1$。而 $1-y\le2(2/(1+y)-1)$ 对 $0\le y\le1$ 成立，所以 $\int(1-y)d\tau_x\to0$；对于 $0<\delta\le1$，由 $\delta\,\tau_x([0,1-\delta])\le\int(1-y)d\tau_x$ 得概率质量向 $y=1$ 集中。对任一有界 Borel 函数 $h$，若在 $1$ 连续，则在靠近 $1$ 时 $h$ 与 $h(1)$ 的差可任意小，其余区域的概率趋于零，所以 $\int h\,d\tau_x\to h(1)$。尤其这给弱收敛 $\tau_x\Rightarrow\delta_1$，且可应用到恢复函数 $h=\mathbf1_{[1/2,1]}(y)/y$（在零处定义为零）。因为它有界、在 $y=1$ 处连续且 $h(1)=1$，$R(x)/I(x)\to1$。$I$ 严格正，所以 $R$ 最终正，并与 $I$ 具有相同慢变性。
 
 </div>
 
 <div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
 
-$\int_1^\infty (1+s)^{-1}s^{-1}ds<\infty$（在 $s\ge1$ 时不超过 $\int_1^\infty s^{-2}ds$）。对 $x>0$，
+**习题 84.4 解。** $\int_1^\infty (1+s)^{-1}s^{-1}ds<\infty$（在 $s\ge1$ 时不超过 $\int_1^\infty s^{-2}ds$）。对 $x>0$，
 
 $$
 I(x)=\lim_{A\to\infty}\left[\log A-\log(x+A)+\log(x+1)\right]=\log(1+x).
@@ -4984,7 +4984,7 @@ $$
 
 <div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
 
-作 $v=\log(1/s)$，对 $0<x\le e^{-1}$，
+**习题 84.5 解。** 作 $v=\log(1/s)$，对 $0<x\le e^{-1}$，
 
 $$
 R(x)=\int_{\log(1/x)}^\infty v^{-2}dv=\frac1{\log(1/x)}.

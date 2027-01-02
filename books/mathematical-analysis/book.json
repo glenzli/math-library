@@ -416,32 +416,32 @@
     {
       "id": "complete-bernstein-sector-bounds-log-slopes-and-phase-operations",
       "file": "79_complete_bernstein_sector_bounds_log_slopes_and_phase_operations.md",
-      "title": "第七十九章　完全 Bernstein 的扇区界、对数斜率与相位运算"
+      "title": "第七十九章　完全 Bernstein 函数的边界相位、对数斜率与运算判据"
     },
     {
       "id": "complete-bernstein-regular-variation-and-logistic-phase",
       "file": "80_complete_bernstein_regular_variation_and_logistic_phase.md",
-      "title": "第八十章　完全 Bernstein 的正则变化与对数尺度相位平均"
+      "title": "第八十章　完全 Bernstein 函数的正则变化与对数尺度相位平均"
     },
     {
       "id": "complete-bernstein-power-constants-and-log-corrections",
       "file": "81_complete_bernstein_power_constants_and_log_corrections.md",
-      "title": "第八十一章　完全 Bernstein 的精确幂渐近与对数修正"
+      "title": "第八十一章　完全 Bernstein 函数的幂渐近与对数幂修正"
     },
     {
       "id": "complete-bernstein-stieltjes-measure-abelian-asymptotics",
       "file": "82_complete_bernstein_stieltjes_measure_abelian_asymptotics.md",
-      "title": "第八十二章　完全 Bernstein 的 Stieltjes 表示与正则变化 Abel 方向"
+      "title": "第八十二章　完全 Bernstein 函数的 Stieltjes 表示与 Abel 型渐近定理"
     },
     {
       "id": "stieltjes-regular-variation-tauberian-converse",
       "file": "83_stieltjes_regular_variation_tauberian_converse.md",
-      "title": "第八十三章　Stieltjes 变换的正则变化 Tauber 反演"
+      "title": "第八十三章　Stieltjes 变换的正则变化与 Tauber 型反演"
     },
     {
       "id": "stieltjes-slow-variation-endpoint-zero",
       "file": "84_stieltjes_slow_variation_endpoint_zero.md",
-      "title": "第八十四章　Stieltjes 正则变化的零指数边界"
+      "title": "第八十四章　Stieltjes 正则变化的零指数情形"
     },
     {
       "id": "stieltjes-index-one-reciprocal-tail-variation",
