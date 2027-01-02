@@ -1,8 +1,8 @@
-# 第七十一章　完全单调函数的复合与 Bernstein 半群的积分从属
+# 第七十一章　完全单调函数、Bernstein 函数的复合与从属化
 
 完全单调函数关于乘积及以严格正 Bernstein 函数为内层的复合具有闭性，Bernstein 函数自身也具有复合闭性。本章利用正测度表示及有限差分证明这些性质，并将标量复合对应到第70章的卷积半群，建立测度积分从属（subordination，又称从属化）公式。
 
-## 71.1 完全单调函数的乘积及复合
+## 71.1　完全单调函数的乘积与复合
 
 设 $f,g$ 在 $(0,\infty)$ 完全单调，由 Leibniz 法则，
 
@@ -31,7 +31,7 @@ $$
 
 由 Bernstein 表示的各项非负性，非零 Bernstein 函数在正轴上必严格为正：若在某个正点取零，则常数项、线性项和 $\int(1-e^{-ts})\,d\nu$ 全部为零，且被积核在 $s>0$ 时严格为正，因此其表示中的常数、线性系数及测度均为零，函数恒为零。所以当 $\psi$ 非零时自动有 $\psi(t)>0$。当 $\psi\equiv0$ 时，若要沿自然连续延拓定义复合，须另行要求 $f(0+)$ 有限，并定义 $f(0)=f(0+)$；可能为无穷的 $f(0+)$ 不能用作有限常值函数。
 
-## 71.2 Bernstein 函数的复合闭性
+## 71.2　Bernstein 函数的复合闭性
 
 设 $\phi,\psi$ 为 Bernstein 函数，均用 69.2 的有限连续极限延拓至零点。若 $\psi$ 非零，由上节可知，因为 $\phi'$ 完全单调，$\phi'\circ\psi$ 仍完全单调；又 $\psi'$ 完全单调，由乘积闭性可知
 
@@ -43,7 +43,7 @@ $$
 
 由定义直接可知 Bernstein 函数的非负线性组合也保持此类性质。例如，$\log(1+t)$ 与 $t^\alpha$（$0<\alpha\le1$）均为 Bernstein 函数，所以若 $\psi$ 是 Bernstein 函数，则 $\log(1+\psi)$ 和 $\psi^\alpha$ 也是 Bernstein 函数（恒零内层时相应函数恒零）。而 $(1+t)^{-\beta}$（$\beta>0$）完全单调，故 $(1+\psi(t))^{-\beta}$ 也完全单调（当 $\psi\equiv0$ 时该复合恒为一）。Bernstein 函数不具有任意代数运算下的闭性：例如恒等函数 $t\mapsto t$ 为 Bernstein 函数，但其自乘所得 $t^2$ 的二阶导数为正，不是 Bernstein 函数。
 
-## 71.3 从属的测度形式
+## 71.3　卷积半群的积分从属公式
 
 对两个 Bernstein 函数 $\phi,\psi$，均取零点连续延拓，记第70章构造的有限正测度半群为 $(\mu_t^\phi)_{t\ge0}$、$(\mu_s^\psi)_{s\ge0}$，满足（$\lambda\ge0$）
 
@@ -80,7 +80,7 @@ $$
 
 这就是卷积测度半群的积分从属公式。该公式表示以外层函数对应的时间参数测度加权混合内层半群；该解释仅依赖测度半群，且无须预先构造随机过程。若任一函数在零点的常数项非零，测度可能不是概率测度，公式仍成立；复合半群的总质量由 $\exp(-t\phi(\psi(0+)))$ 给出（若 $\psi(0+)=0$ 则取外层的零点连续值）。
 
-## 71.4 两个具体的复合
+## 71.4　离散跳跃与 Gamma 时间测度的从属
 
 令 $\phi(\lambda)=c(1-e^{-r\lambda})$、$\psi(\lambda)=b\lambda$，其中 $c,r>0$、$b\ge0$。外层的时间分布是 $\mu_t^\phi=e^{-tc}\sum_{k\ge0}(tc)^k\delta_{kr}/k!$，内层是 $\mu_s^\psi=\delta_{bs}$。从属公式将原离散原子位置 $kr$ 变为 $bkr$，即
 
@@ -102,31 +102,31 @@ $$
 
 <div data-mb-exercise="ch71-ex01">
 
-通过有限差分和正测度表示证明：若 $f$ 完全单调、$\psi$ 是处处严格正的 Bernstein 函数，则 $f\circ\psi$ 完全单调。说明外层测度可能无限时为何仍可以交换有限差分和积分。
+**习题 71.1（完全单调函数的复合判据）。** 通过有限差分和正测度表示证明：若 $f$ 完全单调、$\psi$ 是处处严格正的 Bernstein 函数，则 $f\circ\psi$ 完全单调。说明外层测度可能无限时为何仍可以交换有限差分和积分。
 
 </div>
 
 <div data-mb-exercise="ch71-ex02">
 
-利用乘积与复合闭性证明两个 Bernstein 函数的复合仍为 Bernstein 函数。证明非零 Bernstein 函数在正轴总严格正，并给出 Bernstein 函数的乘积不保持此性质的例子。
+**习题 71.2（Bernstein 函数的复合闭性）。** 利用乘积与复合闭性证明两个 Bernstein 函数的复合仍为 Bernstein 函数。证明非零 Bernstein 函数在正轴总严格正，并给出 Bernstein 函数的乘积不保持此性质的例子。
 
 </div>
 
 <div data-mb-exercise="ch71-ex03">
 
-对 $0<\alpha<1$、$\beta>0$，说明 $\log(1+t^\alpha)$ 和 $(1+t^\alpha)^{-\beta}$ 分别具有何种完全单调性或 Bernstein 性质，并直接计算其一阶导数及符号加以核对。
+**习题 71.3（分数幂复合的例子）。** 对 $0<\alpha<1$、$\beta>0$，说明 $\log(1+t^\alpha)$ 和 $(1+t^\alpha)^{-\beta}$ 分别具有何种完全单调性或 Bernstein 性质，并直接计算其一阶导数及符号加以核对。
 
 </div>
 
 <div data-mb-exercise="ch71-ex04">
 
-从时间弱连续性证明 $s\mapsto\mu_s^\psi(A)$ 对任意 Borel 集可测，再独立推导从属公式的 Laplace 变换。强调何处需要非负测度及 Tonelli 型换序。
+**习题 71.4（从属公式及可测性）。** 从时间弱连续性证明 $s\mapsto\mu_s^\psi(A)$ 对任意 Borel 集可测，再独立推导从属公式的 Laplace 变换。强调何处需要非负测度及 Tonelli 型换序。
 
 </div>
 
 <div data-mb-exercise="ch71-ex05">
 
-取 $\phi(\lambda)=\log(1+\lambda)$、$\psi(\lambda)=b\lambda$，$b>0$。利用 Gamma 时间混合与内层点质量，求 $\mu_t^{\phi\circ\psi}$ 的显式密度（$t>0$）及其 Laplace 变换。
+**习题 71.5（尺度变换的 Gamma 分布）。** 取 $\phi(\lambda)=\log(1+\lambda)$、$\psi(\lambda)=b\lambda$，$b>0$。利用 Gamma 时间混合与内层点质量，求 $\mu_t^{\phi\circ\psi}$ 的显式密度（$t>0$）及其 Laplace 变换。
 
 </div>
 

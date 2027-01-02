@@ -356,7 +356,7 @@
     {
       "id": "hausdorff-moments-and-complete-difference-positivity",
       "file": "67_hausdorff_moments_and_complete_difference_positivity.md",
-      "title": "第六十七章　Hausdorff 矩问题与完全差分正性"
+      "title": "第六十七章　Hausdorff 矩定理与完全差分非负性"
     },
     {
       "id": "bernstein-widder-complete-monotonicity-and-laplace",
@@ -371,12 +371,12 @@
     {
       "id": "bernstein-exponential-and-convolution-semigroups",
       "file": "70_bernstein_exponential_and_convolution_semigroups.md",
-      "title": "第七十章　Bernstein 指数函数与卷积测度半群"
+      "title": "第七十章　Bernstein 函数的指数变换与卷积半群"
     },
     {
       "id": "complete-monotone-composition-and-bernstein-subordination",
       "file": "71_complete_monotone_composition_and_bernstein_subordination.md",
-      "title": "第七十一章　完全单调函数的复合与 Bernstein 半群的积分从属"
+      "title": "第七十一章　完全单调函数、Bernstein 函数的复合与从属化"
     },
     {
       "id": "stieltjes-functions-and-completely-monotone-laplace-densities",

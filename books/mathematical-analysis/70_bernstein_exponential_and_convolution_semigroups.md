@@ -1,8 +1,8 @@
-# 第七十章　Bernstein 指数函数与卷积测度半群
+# 第七十章　Bernstein 函数的指数变换与卷积半群
 
 设 $\psi$ 为 Bernstein 函数，则对每个非负参数 $t$，$e^{-t\psi}$ 是具有有限正测度表示的完全单调函数。不同参数对应的测度满足卷积半群关系，并关于参数弱连续。本章由有限 Lévy 测度的指数展开构造半群，再利用截断测度与有限差分推广至一般情形，最后建立 Bernstein 函数的反向指数判据。
 
-## 70.1 有限 Lévy 测度的指数展开
+## 70.1　有限 Lévy 测度的指数展开
 
 设 $\psi$ 为 Bernstein 函数，沿用第69章表示
 
@@ -37,7 +37,7 @@ $$
 
 若 $a=b=0$ 且 $M>0$，这是复合 Poisson 分布：跳跃次数服从参数为 $tM$ 的 Poisson 分布，条件于次数 $k$，取 $k$ 个独立跳跃，其共同分布为 $\nu/M$，对其和的分布加权。上述分布通过测度卷积直接定义，无须预先构造随机变量族。$M=0$ 时则仅剩 $e^{-ta}\delta_{bt}$。
 
-## 70.2 无穷 Lévy 测度与完全单调性
+## 70.2　一般 Lévy 测度的指数变换
 
 一般情形仅假定 $\int\min\{1,s\}\,d\nu(s)<\infty$。取 $\nu_n=\nu|_{[1/n,n]}$（$n\ge1$）。因为 $\min\{1,s\}\ge1/n$ 于该区间，故 $\nu_n([1/n,n])\le n\int\min\{1,s\}\,d\nu(s)<\infty$。这些区间递增且并为 $(0,\infty)$，故限制测度递增到 $\nu$。令
 
@@ -55,7 +55,7 @@ $$
 
 由 Bernstein–Widder 定理，对每个 $t\ge0$ 存在唯一有限正测度 $\mu_t$ 于 $[0,\infty)$，其 Laplace 变换为 $e^{-t\psi(\lambda)}$。该测度的总质量为 $e^{-ta}$，$t=0$ 时对应 $\delta_0$。由有限 Lévy 测度情形及有限差分极限，即建立了无穷 Lévy 测度情形的表示。
 
-## 70.3 卷积半群及时间连续性
+## 70.3　卷积半群及弱连续性
 
 对于时间 $t,u\ge0$，卷积的 Laplace 变换满足
 
@@ -84,7 +84,7 @@ $$
 
 给定半轴上的有界连续函数 $\phi$，其对应 $\phi(-\log v)$ 不一定在 $v=0$ 连续。为处理这个端点，取 $0<\delta<1/4$ 以及连续截断 $\chi_\delta$，使它在 $[0,\delta]$ 为零、在 $[2\delta,1]$ 为一、取值介于零与一之间。乘积 $\chi_\delta(v)\phi(-\log v)$ 在 $v=0$ 处取零后成为连续函数，其积分因上述弱收敛而收敛。余项的绝对值至多 $\|\phi\|_\infty\rho_j([0,2\delta])$。可用一个连续上界函数支撑于 $[0,4\delta]$ 且在 $[0,2\delta]$ 为一，由弱收敛得到 $\limsup_j\rho_j([0,2\delta])\le\rho([0,4\delta])$，而 $\delta\downarrow0$ 时右端趋于 $\rho(\{0\})=0$，故这些质量的上极限可以任意小。对 $\rho$ 的余项同样如此。故 $\int\phi\,d\mu_{t_j}\to\int\phi\,d\mu_t$，即半轴上的弱连续性，其中也包括 $t\downarrow0$。
 
-## 70.4 逆向指数判据
+## 70.4　Bernstein 函数的逆向指数判据
 
 上述指数性质还可用于刻画 Bernstein 函数。设 $\psi\ge0$ 在 $(0,\infty)$ 光滑。若对每个 $t>0$，$e^{-t\psi}$ 完全单调，则对 $k\ge1$、$h>0$，
 
@@ -104,31 +104,31 @@ $$
 
 <div data-mb-exercise="ch70-ex01">
 
-对 $\psi(\lambda)=a+b\lambda+c(1-e^{-r\lambda})$（$a,b,c\ge0,r>0$），写出 $\mu_t$ 的显式离散测度及总质量，验证其 Laplace 变换。
+**习题 70.1（复合 Poisson 型离散半群）。** 对 $\psi(\lambda)=a+b\lambda+c(1-e^{-r\lambda})$（$a,b,c\ge0,r>0$），写出 $\mu_t$ 的显式离散测度及总质量，验证其 Laplace 变换。
 
 </div>
 
 <div data-mb-exercise="ch70-ex02">
 
-在一般 Lévy 测度情形，证明限制 $\nu_n$ 有限且单调趋于 $\nu$；使用有限差分极限导出 $e^{-t\psi}$ 的完全单调性。
+**习题 70.2（截断测度与完全单调性）。** 在一般 Lévy 测度情形，证明限制 $\nu_n$ 有限且单调趋于 $\nu$；使用有限差分极限导出 $e^{-t\psi}$ 的完全单调性。
 
 </div>
 
 <div data-mb-exercise="ch70-ex03">
 
-利用卷积测度的定义及 Laplace 变换唯一性证明半群性质。当 $\psi(\lambda)=b\lambda$ 时验证对应的测度。
+**习题 70.3（卷积半群的性质）。** 利用卷积测度的定义及 Laplace 变换唯一性证明半群性质。当 $\psi(\lambda)=b\lambda$ 时验证对应的测度。
 
 </div>
 
 <div data-mb-exercise="ch70-ex04">
 
-证明时间趋于零时 $\mu_t$ 弱收敛至 $\delta_0$。可使用 $\mathcal L(\mu_t)(\lambda)=e^{-t\psi(\lambda)}$ 及正函数 $1-e^{-\lambda s}$，直接估计离零点的质量。
+**习题 70.4（零时间的弱连续性）。** 证明时间趋于零时 $\mu_t$ 弱收敛至 $\delta_0$。可使用 $\mathcal L(\mu_t)(\lambda)=e^{-t\psi(\lambda)}$ 及正函数 $1-e^{-\lambda s}$，直接估计离零点的质量。
 
 </div>
 
 <div data-mb-exercise="ch70-ex05">
 
-若非负光滑 $\psi$ 的 $e^{-t\psi}$ 对每个 $t>0$ 都完全单调，独立证明 $\psi'$ 完全单调。解释为何使用 $k\ge1$ 的差分，以及零阶差分为何不能直接消去常数项。
+**习题 70.5（指数判据的逆向证明）。** 若非负光滑 $\psi$ 的 $e^{-t\psi}$ 对每个 $t>0$ 都完全单调，独立证明 $\psi'$ 完全单调。解释为何使用 $k\ge1$ 的差分，以及零阶差分为何不能直接消去常数项。
 
 </div>
 

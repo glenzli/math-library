@@ -3650,7 +3650,7 @@ $$
 
 <div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
 
-**解答。** 因为 $a_n=\int_0^1x^n\,dx$，
+**习题 67.1 解。** 因为 $a_n=\int_0^1x^n\,dx$，
 
 $$
 w_{N,k}=\binom Nk\int_0^1x^k(1-x)^{N-k}\,dx.
@@ -3669,7 +3669,7 @@ $$
 
 <div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
 
-**解答。** $k\binom Nk=N\binom{N-1}{k-1}$，因此
+**习题 67.2 解。** $k\binom Nk=N\binom{N-1}{k-1}$，因此
 
 $$
 \sum_k k\binom Nk x^k(1-x)^{N-k}=Nx.
@@ -3688,7 +3688,7 @@ $$
 
 <div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
 
-**解答。** $c\delta_s$ 的各阶矩为 $cs^n$，由定理的唯一性，它就是表示测度。差分公式给 $w_{N,k}=c\binom Nk s^k(1-s)^{N-k}$，归一化后是随机变量 $K/N$ 的分布，其中 $K$ 为参数 $(N,s)$ 的二项分布。由上一题对 $N\ge2$ 的计算，
+**习题 67.3 解。** $c\delta_s$ 的各阶矩为 $cs^n$，由定理的唯一性，它就是表示测度。差分公式给 $w_{N,k}=c\binom Nk s^k(1-s)^{N-k}$，归一化后是随机变量 $K/N$ 的分布，其中 $K$ 为参数 $(N,s)$ 的二项分布。由上一题对 $N\ge2$ 的计算，
 
 $$
 \mathbb E(K/N)=s,\qquad
@@ -3701,7 +3701,7 @@ $N=1$ 时直接用 Bernoulli 分布同样得出该公式。Chebyshev 不等式�
 
 <div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
 
-**解答。** 令 $a_0=1$、$a_1=3/4$、$a_n=0$ 对 $n\ge2$。显然各项非负且单调不增，并趋于零。一阶差分均非负，但
+**习题 67.4 解。** 令 $a_0=1$、$a_1=3/4$、$a_n=0$ 对 $n\ge2$。显然各项非负且单调不增，并趋于零。一阶差分均非负，但
 
 $$
 \nabla^2a_0=a_0-2a_1+a_2=-\frac12.
@@ -3713,7 +3713,7 @@ $$
 
 <div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
 
-**解答。** 有限正测度 $\delta_{1/2}+3\delta_{3/4}$ 的第 $n$ 阶矩恰为题中数据，由唯一性无其他表示测度。总质量 $a_0=4$，两个端点均无原子。差分由积分式直接得到
+**习题 67.5 解。** 有限正测度 $\delta_{1/2}+3\delta_{3/4}$ 的第 $n$ 阶矩恰为题中数据，由唯一性无其他表示测度。总质量 $a_0=4$，两个端点均无原子。差分由积分式直接得到
 
 $$
 \nabla^k a_n=2^{-n}2^{-k}+3(3/4)^n(1/4)^k.
@@ -3727,7 +3727,7 @@ $$
 
 <div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
 
-**解答。** 对 $t>0$，$\nabla_h f(t)=-\int_0^h f'(t+u)\,du$，即一阶表达式。假设 $k$ 重积分公式成立，再对 $t$ 作用一次差分算子，在积分内把 $(-1)^k f^{(k)}$ 的差写为 $\int_0^h(-1)^{k+1}f^{(k+1)}(t+\sum_{j=1}^k u_j+v)\,dv$，各积分变量的范围为 $[0,h]^{k+1}$。由紧区间连续性及归纳即得各阶公式，且被积函数非负，所以差分非负。对 $t\downarrow0$，用有限差分式
+**习题 68.1 解。** 对 $t>0$，$\nabla_h f(t)=-\int_0^h f'(t+u)\,du$，即一阶表达式。假设 $k$ 重积分公式成立，再对 $t$ 作用一次差分算子，在积分内把 $(-1)^k f^{(k)}$ 的差写为 $\int_0^h(-1)^{k+1}f^{(k+1)}(t+\sum_{j=1}^k u_j+v)\,dv$，各积分变量的范围为 $[0,h]^{k+1}$。由紧区间连续性及归纳即得各阶公式，且被积函数非负，所以差分非负。对 $t\downarrow0$，用有限差分式
 
 $$
 \nabla_h^k f(t)=\sum_{j=0}^k(-1)^j\binom kj f(t+jh)
@@ -3739,7 +3739,7 @@ $$
 
 <div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
 
-**解答。** $\mu_n$ 由网格序列 $f(k/n)$ 的完全差分非负性得到，满足 $\int v^k\,d\mu_n=f(k/n)$。对 $u=v^n$ 的推前 $\rho_n$，有
+**习题 68.2 解。** $\mu_n$ 由网格序列 $f(k/n)$ 的完全差分非负性得到，满足 $\int v^k\,d\mu_n=f(k/n)$。对 $u=v^n$ 的推前 $\rho_n$，有
 
 $$
 \int u^j\,d\rho_n=\int v^{nj}\,d\mu_n=f(j)
@@ -3758,7 +3758,7 @@ $$
 
 <div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
 
-**解答。** 取 $\nu=2\delta_0+3\delta_1+\delta_2$，则其 Laplace 变换恰为 $2+3e^{-t}+e^{-2t}$，由唯一性它就是表示测度。总质量为六，$f(0)=6$；原点的原子质量为二，且 $t\to\infty$ 时两个非常数指数项均趋于零，故极限为二。当 $k\ge1$，
+**习题 68.3 解。** 取 $\nu=2\delta_0+3\delta_1+\delta_2$，则其 Laplace 变换恰为 $2+3e^{-t}+e^{-2t}$，由唯一性它就是表示测度。总质量为六，$f(0)=6$；原点的原子质量为二，且 $t\to\infty$ 时两个非常数指数项均趋于零，故极限为二。当 $k\ge1$，
 
 $$
 (-1)^k f^{(k)}(t)=3e^{-t}+2^k e^{-2t},
@@ -3770,7 +3770,7 @@ $$
 
 <div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
 
-**解答。** 由 Gamma 函数的正实轴定义 $\Gamma(\gamma)=\int_0^\infty u^{\gamma-1}e^{-u}du$，取 $u=(1+t)s$ 得
+**习题 68.4 解。** 由 Gamma 函数的正实轴定义 $\Gamma(\gamma)=\int_0^\infty u^{\gamma-1}e^{-u}du$，取 $u=(1+t)s$ 得
 
 $$
 (1+t)^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}e^{-s}\,ds.
@@ -3782,7 +3782,7 @@ $$
 
 <div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
 
-**解答。** 取 $\nu$ 非零，故各正 $t$ 时 $f(t)>0$。在 $L^2(\nu)$ 中，函数 $e^{-ts/2}$ 与 $s e^{-ts/2}$ 的平方可积性由 $t>0$ 及 $\nu$ 有限保证。Cauchy–Schwarz 得
+**习题 68.5 解。** 取 $\nu$ 非零，故各正 $t$ 时 $f(t)>0$。在 $L^2(\nu)$ 中，函数 $e^{-ts/2}$ 与 $s e^{-ts/2}$ 的平方可积性由 $t>0$ 及 $\nu$ 有限保证。Cauchy–Schwarz 得
 
 $$
 \left(\int s e^{-ts}\,d\nu\right)^2\le
@@ -3797,7 +3797,7 @@ $$
 
 <div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
 
-**解答。** 由有限表示，$g(t+a)=\int e^{-ts}\,d\nu_a(s)$ 对 $t\ge0$ 成立。若 $b>a$，则
+**习题 69.1 解。** 由有限表示，$g(t+a)=\int e^{-ts}\,d\nu_a(s)$ 对 $t\ge0$ 成立。若 $b>a$，则
 
 $$
 g(t+b)=\int e^{-ts}\,e^{-(b-a)s}\,d\nu_a(s).
@@ -3809,7 +3809,7 @@ $$
 
 <div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
 
-**解答。** 取 $u=ts$ 于 Gamma 积分，得
+**习题 69.2 解。** 取 $u=ts$ 于 Gamma 积分，得
 
 $$
 t^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}\,ds.
@@ -3821,7 +3821,7 @@ $$
 
 <div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
 
-**解答。** 因 $f\ge0,f'\ge0$，存在有限 $a=f(0+)$。对 $f'$ 的完全单调性应用 69.1，写 $f'(u)=\int e^{-us}\,d\sigma(s)$。定义 $b=\sigma(\{0\})$、$\nu=s^{-1}\sigma|_{(0,\infty)}$；局部有限性给 $b<\infty$，且 $\nu$ 在各 $[1/n,n]$ 上有限，因而 $\sigma$-有限。对 $0<\epsilon<t$ 由 Tonelli 得
+**习题 69.3 解。** 因 $f\ge0,f'\ge0$，存在有限 $a=f(0+)$。对 $f'$ 的完全单调性应用 69.1，写 $f'(u)=\int e^{-us}\,d\sigma(s)$。定义 $b=\sigma(\{0\})$、$\nu=s^{-1}\sigma|_{(0,\infty)}$；局部有限性给 $b<\infty$，且 $\nu$ 在各 $[1/n,n]$ 上有限，因而 $\sigma$-有限。对 $0<\epsilon<t$ 由 Tonelli 得
 
 $$
 f(t)-f(\epsilon)=b(t-\epsilon)+\int_{(0,\infty)}(e^{-\epsilon s}-e^{-ts})\,d\nu(s).
@@ -3839,13 +3839,13 @@ $$
 
 <div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
 
-**解答。** 由显式式子，$a=2$、$b=3$、$\nu=5\delta_4$，其加权质量 $\int\min\{1,s\}d\nu=5<\infty$。直接求导 $f'(t)=3+20e^{-4t}$，为有限非负指数混合，所以完全单调；原函数各项非负，故是 Bernstein 函数。另有 $\lim_{t\downarrow0}f(t)=2$ 和 $\lim_{t\to\infty}f'(t)=3$，核对两个端点系数。导数测度是 $3\delta_0+20\delta_4=b\delta_0+s\nu(ds)$，借助表示唯一性再次核实计算结果。
+**习题 69.4 解。** 由显式式子，$a=2$、$b=3$、$\nu=5\delta_4$，其加权质量 $\int\min\{1,s\}d\nu=5<\infty$。直接求导 $f'(t)=3+20e^{-4t}$，为有限非负指数混合，所以完全单调；原函数各项非负，故是 Bernstein 函数。另有 $\lim_{t\downarrow0}f(t)=2$ 和 $\lim_{t\to\infty}f'(t)=3$，核对两个端点系数。导数测度是 $3\delta_0+20\delta_4=b\delta_0+s\nu(ds)$，借助表示唯一性再次核实计算结果。
 
 </div>
 
 <div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
 
-**解答。** 固定 $t>0$、$0<\alpha<1$，在 $\epsilon\le s\le R$ 上分部积分，以 $u=1-e^{-ts}$、$dv=s^{-1-\alpha}ds$ 得
+**习题 69.5 解。** 固定 $t>0$、$0<\alpha<1$，在 $\epsilon\le s\le R$ 上分部积分，以 $u=1-e^{-ts}$、$dv=s^{-1-\alpha}ds$ 得
 
 $$
 \int_\epsilon^R(1-e^{-ts})s^{-1-\alpha}ds
@@ -3869,7 +3869,7 @@ $$
 
 <div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
 
-**解答。** 其 Lévy 测度为 $c\delta_r$，总质量 $c$，故 $\nu^{*k}=c^k\delta_{kr}$（零次取 $\delta_0$）。由有限测度指数式，
+**习题 70.1 解。** 其 Lévy 测度为 $c\delta_r$，总质量 $c$，故 $\nu^{*k}=c^k\delta_{kr}$（零次取 $\delta_0$）。由有限测度指数式，
 
 $$
 \mu_t=e^{-ta-tc}\sum_{k=0}^{\infty}\frac{(tc)^k}{k!}\delta_{bt+kr}.
@@ -3888,13 +3888,13 @@ $$
 
 <div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
 
-**解答。** 因为 $s\in[1/n,n]$ 时 $\min\{1,s\}\ge1/n$，故 $\nu([1/n,n])\le n\int\min\{1,s\}\,d\nu<\infty$。这些区间递增并覆盖 $(0,\infty)$，因此限制测度单调趋于 $\nu$。对每个 $\lambda\ge0$，由非负核 $1-e^{-\lambda s}$ 的单调收敛，$\psi_n(\lambda)\to\psi(\lambda)$。有限 Lévy 测度情形已知 $\nabla_h^k e^{-t\psi_n(\lambda)}\ge0$；差分是有限线性组合，故取 $n\to\infty$ 得 $\nabla_h^k e^{-t\psi(\lambda)}\ge0$。若 $k\ge1$，由 68.1 中不依赖完全单调性的差分积分恒等式及光滑性，除以 $h^k$ 再令 $h\downarrow0$，所得差商趋于 $(-1)^k(e^{-t\psi})^{(k)}(\lambda)$，从而各阶符号非负。零阶本身严格正，故完全单调。
+**习题 70.2 解。** 因为 $s\in[1/n,n]$ 时 $\min\{1,s\}\ge1/n$，故 $\nu([1/n,n])\le n\int\min\{1,s\}\,d\nu<\infty$。这些区间递增并覆盖 $(0,\infty)$，因此限制测度单调趋于 $\nu$。对每个 $\lambda\ge0$，由非负核 $1-e^{-\lambda s}$ 的单调收敛，$\psi_n(\lambda)\to\psi(\lambda)$。有限 Lévy 测度情形已知 $\nabla_h^k e^{-t\psi_n(\lambda)}\ge0$；差分是有限线性组合，故取 $n\to\infty$ 得 $\nabla_h^k e^{-t\psi(\lambda)}\ge0$。若 $k\ge1$，由 68.1 中不依赖完全单调性的差分积分恒等式及光滑性，除以 $h^k$ 再令 $h\downarrow0$，所得差商趋于 $(-1)^k(e^{-t\psi})^{(k)}(\lambda)$，从而各阶符号非负。零阶本身严格正，故完全单调。
 
 </div>
 
 <div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
 
-**解答。** 由加法推前和 Tonelli，
+**习题 70.3 解。** 由加法推前和 Tonelli，
 
 $$
 \int e^{-\lambda s}d(\mu_t*\mu_u)(s)
@@ -3908,7 +3908,7 @@ $$
 
 <div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
 
-**解答。** 固定 $\lambda>0$ 及 $\varepsilon>0$，在 $s\ge\varepsilon$ 上 $1-e^{-\lambda s}\ge1-e^{-\lambda\varepsilon}>0$，因此
+**习题 70.4 解。** 固定 $\lambda>0$ 及 $\varepsilon>0$，在 $s\ge\varepsilon$ 上 $1-e^{-\lambda s}\ge1-e^{-\lambda\varepsilon}>0$，因此
 
 $$
 \mu_t([\varepsilon,\infty))
@@ -3931,7 +3931,7 @@ $$
 
 <div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
 
-**解答。** 固定 $\lambda>0$、$h>0$ 和 $k\ge1$。因 $e^{-t\psi}$ 完全单调，$\nabla_h^k e^{-t\psi(\lambda)}\ge0$。又 $k\ge1$ 时 $\nabla_h^k1=0$，所以
+**习题 70.5 解。** 固定 $\lambda>0$、$h>0$ 和 $k\ge1$。因 $e^{-t\psi}$ 完全单调，$\nabla_h^k e^{-t\psi(\lambda)}\ge0$。又 $k\ge1$ 时 $\nabla_h^k1=0$，所以
 
 $$
 0\le\frac1t\nabla_h^k e^{-t\psi}(\lambda)
@@ -3947,7 +3947,7 @@ $$
 
 <div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
 
-**解答。** 由完全单调函数的 Laplace 表示，$f(u)=\int e^{-su}\,d\sigma(s)$ 对每个 $u>0$ 有限。因此 $F(t)=f(\psi(t))=\int e^{-s\psi(t)}\,d\sigma(s)$，其中 $\psi(t)>0$ 保证有限。又 $e^{-s\psi}$ 对每个 $s\ge0$ 完全单调。对 $h>0,k\ge1$，
+**习题 71.1 解。** 由完全单调函数的 Laplace 表示，$f(u)=\int e^{-su}\,d\sigma(s)$ 对每个 $u>0$ 有限。因此 $F(t)=f(\psi(t))=\int e^{-s\psi(t)}\,d\sigma(s)$，其中 $\psi(t)>0$ 保证有限。又 $e^{-s\psi}$ 对每个 $s\ge0$ 完全单调。对 $h>0,k\ge1$，
 
 $$
 \nabla_h^k F(t)=\sum_{j=0}^k(-1)^j\binom kj\int e^{-s\psi(t+jh)}\,d\sigma(s)
@@ -3960,13 +3960,13 @@ $$
 
 <div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
 
-**解答。** 若 Bernstein 函数 $\psi$ 在某个正 $t_0$ 为零，其非负表示各项 $a,bt_0,\int(1-e^{-t_0s})d\nu(s)$ 都必须为零。因为 $t_0>0$ 且核在 $(0,\infty)$ 严格正，便有 $a=b=0,\nu=0$，于是 $\psi$ 恒零。故非零时 $\psi$ 处处为正，可以应用上一题的复合判据：若 $\phi$ 也是 Bernstein 函数，则 $\phi'$ 完全单调，$\phi'\circ\psi$ 完全单调；再乘完全单调 $\psi'$ 仍完全单调（Leibniz）。而这正是 $(\phi\circ\psi)'$，加上复合非负，即证明 Bernstein 性质。恒零内层时以零点连续值定义复合，得到非负常数。反例是 $\phi(t)=\psi(t)=t$，各自为 Bernstein 函数，但其乘积 $t^2$ 的导数 $2t$ 递增，不完全单调，所以乘积闭性不成立。
+**习题 71.2 解。** 若 Bernstein 函数 $\psi$ 在某个正 $t_0$ 为零，其非负表示各项 $a,bt_0,\int(1-e^{-t_0s})d\nu(s)$ 都必须为零。因为 $t_0>0$ 且核在 $(0,\infty)$ 严格正，便有 $a=b=0,\nu=0$，于是 $\psi$ 恒零。故非零时 $\psi$ 处处为正，可以应用上一题的复合判据：若 $\phi$ 也是 Bernstein 函数，则 $\phi'$ 完全单调，$\phi'\circ\psi$ 完全单调；再乘完全单调 $\psi'$ 仍完全单调（Leibniz）。而这正是 $(\phi\circ\psi)'$，加上复合非负，即证明 Bernstein 性质。恒零内层时以零点连续值定义复合，得到非负常数。反例是 $\phi(t)=\psi(t)=t$，各自为 Bernstein 函数，但其乘积 $t^2$ 的导数 $2t$ 递增，不完全单调，所以乘积闭性不成立。
 
 </div>
 
 <div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
 
-**解答。** 当 $0<\alpha<1$，$t^\alpha$ 为 Bernstein 函数。因为 $\log(1+u)$ 是 Bernstein 函数，由复合闭性，$\log(1+t^\alpha)$ 也是。因 $(1+u)^{-\beta}$ 完全单调，复合判据给 $(1+t^\alpha)^{-\beta}$ 完全单调。其一阶导数分别为
+**习题 71.3 解。** 当 $0<\alpha<1$，$t^\alpha$ 为 Bernstein 函数。因为 $\log(1+u)$ 是 Bernstein 函数，由复合闭性，$\log(1+t^\alpha)$ 也是。因 $(1+u)^{-\beta}$ 完全单调，复合判据给 $(1+t^\alpha)^{-\beta}$ 完全单调。其一阶导数分别为
 
 $$
 \frac{d}{dt}\log(1+t^\alpha)=\frac{\alpha t^{\alpha-1}}{1+t^\alpha}>0,
@@ -3981,7 +3981,7 @@ $$
 
 <div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
 
-**解答。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛得开集质量函数可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
+**习题 71.4 解。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛得开集质量函数可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
 
 定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛及各 $\mu_s^\psi$ 的可数可加性得其可数可加；又 $\mu_s^\psi([0,\infty))\le1$，故总质量不超过有限的 $\mu_t^\phi([0,\infty))$。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
 
@@ -3998,7 +3998,7 @@ $$
 
 <div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
 
-**解答。** 外层 $\phi$ 对应的时间参数测度为形状参数 $t>0$、单位速率的 Gamma 测度，其密度为 $s^{t-1}e^{-s}/\Gamma(t)$。内层 $\psi(\lambda)=b\lambda$ 的半群为 $\mu_s^\psi=\delta_{bs}$。因此从属测度是 Gamma 测度在映射 $s\mapsto v=bs$ 下的推前，因 $b>0$，变量代换得
+**习题 71.5 解。** 外层 $\phi$ 对应的时间参数测度为形状参数 $t>0$、单位速率的 Gamma 测度，其密度为 $s^{t-1}e^{-s}/\Gamma(t)$。内层 $\psi(\lambda)=b\lambda$ 的半群为 $\mu_s^\psi=\delta_{bs}$。因此从属测度是 Gamma 测度在映射 $s\mapsto v=bs$ 下的推前，因 $b>0$，变量代换得
 
 $$
 d\mu_t^{\phi\circ\psi}(v)
@@ -4020,7 +4020,7 @@ $$
 
 <div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
 
-**解答。** 对每个紧区间 $[t_0,t_1]\subset(0,\infty)$，有 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$，故积分可逐阶微分。$k\ge1$ 时
+**习题 72.1 解。** 对每个紧区间 $[t_0,t_1]\subset(0,\infty)$，有 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$，故积分可逐阶微分。$k\ge1$ 时
 
 $$
 (-1)^kf^{(k)}(t)=k!\left(a t^{-k-1}+\int (t+s)^{-k-1}\,d\sigma(s)\right)\ge0.
@@ -4032,7 +4032,7 @@ $$
 
 <div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
 
-**解答。** 当 $t\to\infty$ 时，$a/t\to0$；在 $t\ge1$ 条件下 $(t+s)^{-1}\le(1+s)^{-1}$ 并逐点趋零，由支配收敛，积分趋零。因此 $\lim_{t\to\infty}f(t)=b$。当 $t\downarrow0$，在 $0<t\le1$ 有 $t/(t+s)\le1/(1+s)$，且 $s>0$ 时左侧趋零，故由支配收敛 $\lim_{t\downarrow0}t f(t)=a$。对所给函数，$(a,b,\sigma)=(2,3,4\delta_5)$，其中 $\int(1+s)^{-1}d\sigma=4/6<\infty$。对应密度 $h(u)=a+\int e^{-su}d\sigma(s)=2+4e^{-5u}$，其为完全单调函数，且
+**习题 72.2 解。** 当 $t\to\infty$ 时，$a/t\to0$；在 $t\ge1$ 条件下 $(t+s)^{-1}\le(1+s)^{-1}$ 并逐点趋零，由支配收敛，积分趋零。因此 $\lim_{t\to\infty}f(t)=b$。当 $t\downarrow0$，在 $0<t\le1$ 有 $t/(t+s)\le1/(1+s)$，且 $s>0$ 时左侧趋零，故由支配收敛 $\lim_{t\downarrow0}t f(t)=a$。对所给函数，$(a,b,\sigma)=(2,3,4\delta_5)$，其中 $\int(1+s)^{-1}d\sigma=4/6<\infty$。对应密度 $h(u)=a+\int e^{-su}d\sigma(s)=2+4e^{-5u}$，其为完全单调函数，且
 
 $$
 b+\int_0^\infty e^{-tu}h(u)\,du
@@ -4045,7 +4045,7 @@ $$
 
 <div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
 
-**解答。** 由 $1/(t+s)=\int_0^\infty e^{-(t+s)u}\,du$，由 $\sigma$ 的加权可积条件知其 $\sigma$-有限；对非负核使用 Tonelli 定理 得
+**习题 72.3 解。** 由 $1/(t+s)=\int_0^\infty e^{-(t+s)u}\,du$，由 $\sigma$ 的加权可积条件知其 $\sigma$-有限；对非负核使用 Tonelli 定理 得
 
 $$
 f(t)=b+\int_0^\infty e^{-tu}\left(a+\int e^{-su}\,d\sigma(s)\right)du.
@@ -4059,7 +4059,7 @@ $$
 
 <div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
 
-**解答。** 以 $v=w^2$ 换元，
+**习题 72.4 解。** 以 $v=w^2$ 换元，
 
 $$
 B_{1/2}=\int_0^\infty\frac{v^{-1/2}}{1+v}\,dv
@@ -4078,7 +4078,7 @@ $$
 
 <div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
 
-**解答。** 对 $u>0$ 有 $h(u)=1+2e^{-u}+3e^{-2u}$，逐项积分得
+**习题 72.5 解。** 对 $u>0$ 有 $h(u)=1+2e^{-u}+3e^{-2u}$，逐项积分得
 
 $$
 f(t)=4+\frac1t+\frac2{t+1}+\frac3{t+2}.
