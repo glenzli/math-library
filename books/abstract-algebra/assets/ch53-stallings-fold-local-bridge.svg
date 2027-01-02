@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 344" width="820" height="344" role="img" aria-labelledby="title desc">
+<title id="title">Stallings 折叠的局部连接路径</title>
+<desc id="desc">两条同标号 a 的边从顶点 u 通向不同终点 v1、v2，折叠使两终点及两边合并。旧图中 v1 经 e1 的逆返回 u，再沿 e2 到 v2，标号 a逆a 表示单位元。</desc>
+<rect width="820" height="344" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="34" font-size="21" font-weight="600">折叠不改变闭路所表示的自由群元素</text>
+<text x="210" y="70" text-anchor="middle" font-size="15" font-weight="600">折叠前：两个相同标号的出边</text>
+<text x="624" y="70" text-anchor="middle" font-size="15" font-weight="600">折叠后：识别边及终点</text>
+<rect x="32" y="88" width="354" height="165" rx="9" fill="#f6f9fa" stroke="#b3c5cc"/>
+<rect x="435" y="88" width="353" height="165" rx="9" fill="#f6f9fa" stroke="#b3c5cc"/>
+<rect x="70.0" y="150" width="46" height="38" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="93" y="175" text-anchor="middle" font-size="17" font-weight="600">u</text>
+<rect x="290.0" y="111" width="46" height="38" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="313" y="136" text-anchor="middle" font-size="17" font-weight="600">v₁</text>
+<rect x="290.0" y="189" width="46" height="38" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="313" y="214" text-anchor="middle" font-size="17" font-weight="600">v₂</text>
+<rect x="478.0" y="150" width="46" height="38" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="501" y="175" text-anchor="middle" font-size="17" font-weight="600">u</text>
+<rect x="686.0" y="150" width="74" height="38" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="723" y="175" text-anchor="middle" font-size="17" font-weight="600">v₁ = v₂</text>
+<path d="M117.000 162.000 L288.000 135.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M198.341 154.219 L209.414 147.408 L196.781 144.341" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M117.000 176.000 L288.000 203.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M196.781 193.659 L209.414 190.592 L198.341 183.781" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="204" y="130" text-anchor="middle" font-size="16">e₁：a</text>
+<text x="204" y="218" text-anchor="middle" font-size="16">e₂：a</text>
+<path d="M525.000 169.000 L683.000 169.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M599.000 174.000 L611.000 169.000 L599.000 164.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="604" y="152" text-anchor="middle" font-size="17">a</text>
+<text x="410" y="177" text-anchor="middle" font-size="26" font-weight="600" fill="#ac734e">→</text>
+<rect x="33" y="270" width="754" height="49" rx="8" fill="#fbf1e9" stroke="#c28e66"/>
+<text x="410" y="300" text-anchor="middle" font-size="17" font-weight="600">原图中 v₁ → u → v₂ 的连接路径标号为 a⁻¹a = 1。</text>
+</g></svg>

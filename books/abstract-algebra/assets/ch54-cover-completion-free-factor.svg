@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 398" width="820" height="398" role="img" aria-labelledby="title desc">
+<title id="title">有限覆盖补全中的原基与新增自由基</title>
+<desc id="desc">以 H=⟨a²,b⟩ 为例，原核心图的两个顶点 o,v 之间有两条反向排列的正 a 边，o 顶点有 b 环。补全只在 v 处添加 b 环。原生成树不变，新增 b 环对应 aba逆。</desc>
+<rect width="820" height="398" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="34" font-size="21" font-weight="600">补全只增加缺失标号边，保持原生成树</text>
+<text x="218" y="68" text-anchor="middle" font-size="17" font-weight="600">原核心图 Γ</text>
+<text x="620" y="68" text-anchor="middle" font-size="17" font-weight="600">完整二点覆盖 Γ̂</text>
+<rect x="32" y="85" width="368" height="215" rx="9" fill="#f5f9fa" stroke="#b7c8ce"/>
+<rect x="420" y="85" width="368" height="215" rx="9" fill="#f5f9fa" stroke="#b7c8ce"/>
+<defs><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#487e8a"/></marker><marker id="orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#b97c4f"/></marker></defs>
+<path d="M125 177 Q216.5 121 308 177" fill="none" stroke="#487e8a" stroke-width="3.4" marker-end="url(#blue)"/>
+<path d="M308 193 Q216.5 250 125 193" fill="none" stroke="#487e8a" stroke-width="1.9" marker-end="url(#blue)"/>
+<text x="216.5" y="129" text-anchor="middle" font-size="14" font-weight="600">a（树边）</text>
+<text x="216.5" y="247" text-anchor="middle" font-size="14">a</text>
+<path d="M91 166 C39 104 146 92 117 162" fill="none" stroke="#487e8a" stroke-width="2.1" marker-end="url(#blue)"/>
+<text x="92" y="110" text-anchor="middle" font-size="15">b</text>
+<circle cx="104" cy="185" r="20" fill="#fff" stroke="#487e8a" stroke-width="3"/>
+<text x="104" y="191" text-anchor="middle" font-size="17" font-weight="600">o</text>
+<circle cx="329" cy="185" r="20" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="329" y="191" text-anchor="middle" font-size="17" font-weight="600">v</text>
+<text x="104" y="226" text-anchor="middle" font-size="13">基点</text>
+<path d="M518 177 Q606.0 121 694 177" fill="none" stroke="#487e8a" stroke-width="3.4" marker-end="url(#blue)"/>
+<path d="M694 193 Q606.0 250 518 193" fill="none" stroke="#487e8a" stroke-width="1.9" marker-end="url(#blue)"/>
+<text x="606" y="129" text-anchor="middle" font-size="14" font-weight="600">a（树边）</text>
+<text x="606" y="247" text-anchor="middle" font-size="14">a</text>
+<path d="M484 166 C432 104 539 92 510 162" fill="none" stroke="#487e8a" stroke-width="2.1" marker-end="url(#blue)"/>
+<text x="485" y="110" text-anchor="middle" font-size="15">b</text>
+<path d="M728 166 C780 104 673 92 702 162" fill="none" stroke="#b97c4f" stroke-width="2.9" marker-end="url(#orange)"/>
+<text x="722" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#b97c4f">新增 b</text>
+<circle cx="497" cy="185" r="20" fill="#fff" stroke="#487e8a" stroke-width="3"/>
+<text x="497" y="191" text-anchor="middle" font-size="17" font-weight="600">o</text>
+<circle cx="715" cy="185" r="20" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="715" y="191" text-anchor="middle" font-size="17" font-weight="600">v</text>
+<text x="497" y="226" text-anchor="middle" font-size="13">基点</text>
+<text x="215" y="278" text-anchor="middle" font-size="15" font-weight="600">原自由基：a²，b</text>
+<text x="604" y="278" text-anchor="middle" font-size="15" font-weight="600">补全自由基：a²，b，aba⁻¹</text>
+<rect x="32" y="316" width="756" height="55" rx="8" fill="#fcf2e9" stroke="#d3a682"/>
+<text x="410" y="350" text-anchor="middle" font-size="16" font-weight="600">新增树外环边给出自由因子生成元 aba⁻¹，原自由基作为子集保留。</text>
+</g></svg>
