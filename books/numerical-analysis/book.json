@@ -346,17 +346,17 @@
     {
       "id": "poincare-miranda-face-sign-existence-certificates",
       "file": "67_poincare_miranda_face_sign_existence_certificates.md",
-      "title": "第六十七章　Poincaré–Miranda 面符号证书与多变量零点存在性"
+      "title": "第六十七章　Poincaré–Miranda 定理与多元零点存在性"
     },
     {
       "id": "interval-exclusion-and-finite-global-root-covers",
       "file": "68_interval_exclusion_and_finite_global_root_covers.md",
-      "title": "第六十八章　区间排除与紧域内全部零点的有限覆盖证书"
+      "title": "第六十八章　区间排除与紧域的全体零点覆盖"
     },
     {
       "id": "interval-branch-and-bound-global-minimum-certificates",
       "file": "69_interval_branch_and_bound_global_minimum_certificates.md",
-      "title": "第六十九章　区间分支定界与全局最小值的有限误差证书"
+      "title": "第六十九章　区间分支定界与全局最小值"
     },
     {
       "id": "box-constrained-gradient-faces-and-hessian-minimum-certificates",
