@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title description">
+<title id="title">框架系数空间的最小范数解</title>
+<desc id="description">原框架为 e1、e2、e1，取 x=(2,1)。在 c2=1 的平面内以 c1,c3 为坐标，所有表示系数满足 c1+c3=2。投影点 (1,1) 对应 c0=(1,1,1)，一般点 (2,0) 对应 c=(2,1,0)。投影线段垂直于仿射解集；第三个坐标 c2 恒为1，因此在该平面比较距坐标原点的距离等价于比较全空间范数。原点对应 (0,1,0)，不是三维原点。最小范数平方为3，另一点范数平方为5。</desc>
+<rect width="920" height="440" rx="12" fill="#fff"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172b3a" font-size="16">
+<text x="24" y="33" font-weight="600" font-size="20">有限框架：仿射表示系数集上的最小范数解</text>
+<text x="24" y="59" font-size="14">原例向量族 e₁, e₂, e₁；取 x=(2,1)，所有系数满足 c₁+c₃=2、c₂=1。</text>
+<rect x="20" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="39" y="105" font-size="18" text-anchor="start">系数平面 c₂=1 的截面</text>
+<line x1="104.0" y1="350.0" x2="104.0" y2="110.6" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="57.8" y1="329.0" x2="377.0" y2="329.0" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="104.0" y="349" font-size="13" text-anchor="middle" fill="#536775">0</text>
+<line x1="188.0" y1="350.0" x2="188.0" y2="110.6" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="57.8" y1="245.0" x2="377.0" y2="245.0" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="188.0" y="349" font-size="13" text-anchor="middle" fill="#536775">1</text>
+<text x="94" y="250.0" font-size="13" text-anchor="end" fill="#536775">1</text>
+<line x1="272.0" y1="350.0" x2="272.0" y2="110.6" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="57.8" y1="161.0" x2="377.0" y2="161.0" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="272.0" y="349" font-size="13" text-anchor="middle" fill="#536775">2</text>
+<text x="94" y="166.0" font-size="13" text-anchor="end" fill="#536775">2</text>
+<line x1="57.8" y1="329" x2="377.0" y2="329" stroke="#91a5af" stroke-width="1.4"/>
+<line x1="104" y1="350.0" x2="104" y2="110.6" stroke="#91a5af" stroke-width="1.4"/>
+<text x="410" y="333" font-size="14" text-anchor="start">c₁</text>
+<text x="112" y="113.6" font-size="14" text-anchor="start">c₃</text>
+<circle cx="104" cy="329" r="3.5" fill="#536775" stroke="none" stroke-width="0"/>
+<line x1="62.0" y1="119.0" x2="293.0" y2="350.0" stroke="#1b6e91" stroke-width="3.2"/>
+<text x="326" y="132" font-size="15" text-anchor="middle" fill="#1b6e91">c₁+c₃=2</text>
+<line x1="104" y1="329" x2="188.0" y2="245.0" stroke="#268268" stroke-width="3"/>
+<line x1="104" y1="329" x2="272.0" y2="329.0" stroke="#b85c26" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="188.0" y1="245.0" x2="272.0" y2="329.0" stroke="#1b6e91" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M 171.2 261.8 L 188.0 278.6 L 204.8 261.8" fill="none" stroke="#268268" stroke-width="2"/>
+<circle cx="188.0" cy="245.0" r="6" fill="#268268" stroke="none" stroke-width="0"/>
+<circle cx="272.0" cy="329.0" r="6" fill="#b85c26" stroke="none" stroke-width="0"/>
+<text x="199.0" y="232.0" font-size="14" text-anchor="start" fill="#268268">c₀=(1,1,1)</text>
+<text x="277.0" y="316.0" font-size="14" text-anchor="start" fill="#a64b21">c=(2,1,0)</text>
+<text x="39" y="378" font-size="14" text-anchor="start">平面原点对应 (0,1,0)，不是全空间原点。</text>
+<text x="39" y="400" font-size="14" text-anchor="start" fill="#268268">绿色线段垂直于蓝色仿射解集。</text>
+<rect x="472" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="491" y="105" font-size="18" text-anchor="start">最小范数与核方向</text>
+<text x="491" y="142" font-size="16" text-anchor="start">合成算子 F(c₁,c₂,c₃)=(c₁+c₃,c₂)</text>
+<text x="491" y="172" font-size="16" text-anchor="start">一般解：c(t)=(1+t,1,1−t)</text>
+<text x="491" y="202" font-size="16" text-anchor="start">ker F=span{(1,0,−1)}</text>
+<line x1="493" y1="220" x2="877" y2="220" stroke="#cad5da" stroke-width="1"/>
+<text x="491" y="252" font-size="16" text-anchor="start" fill="#268268">c₀=(1,1,1) 与核方向正交</text>
+<text x="491" y="280" font-size="19" text-anchor="start">‖c(t)‖²=3+2t²</text>
+<text x="491" y="309" font-size="15" text-anchor="start" fill="#268268">最小值 3 仅在 t=0 取得</text>
+<text x="491" y="348" font-size="15" text-anchor="start" fill="#a64b21">当 t=1 时，系数 c=(2,1,0)</text>
+<text x="491" y="376" font-size="16" text-anchor="start" fill="#a64b21">‖c‖²=5，而 ‖c₀‖²=3</text>
+</g>
+</svg>
