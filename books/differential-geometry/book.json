@@ -91,17 +91,17 @@
     {
       "id": "polar-jacobi-density-and-small-balls",
       "file": "16_polar_jacobi_density_and_small_balls.md",
-      "title": "第十六章　从 Jacobi 场读出极坐标体积和小球修正"
+      "title": "第十六章　测地极坐标的体积密度与小球展开"
     },
     {
       "id": "ricci-volume-comparison-and-bonnet-myers",
       "file": "17_ricci_volume_comparison_and_bonnet_myers.md",
-      "title": "第十七章　Ricci 下界怎样限制体积增长与直径"
+      "title": "第十七章　Ricci 曲率下界、体积比较与直径界"
     },
     {
       "id": "surface-connection-forms-and-holonomy",
       "file": "18_surface_connection_forms_and_holonomy.md",
-      "title": "第十八章　沿曲面转一圈，平行搬运的箭头为何没有回正"
+      "title": "第十八章　曲面联络形式与平行移动回转"
     },
     {
       "id": "gauss-bonnet-with-boundary-and-corners",
