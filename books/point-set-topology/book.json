@@ -212,17 +212,17 @@
     {
       "id": "topologists-sine-curve-connected-not-path-connected",
       "file": "43_topologists_sine_curve_connected_not_path_connected.md",
-      "title": "第四十三章　走到一条越来越密的曲线旁，却无法沿连续路径跨过去"
+      "title": "第四十三章　拓扑学家的正弦曲线与道路分支"
     },
     {
       "id": "comb-contractibility-and-local-connected-quotients",
       "file": "44_comb_contractibility_and_local_connected_quotients.md",
-      "title": "第四十四章　把所有点都收缩到原点，仍可能找不到一个连通的小邻域"
+      "title": "第四十四章　梳状空间的可缩性与商映射的局部连通性"
     },
     {
       "id": "box-topology-and-finite-coordinate-sequence-support",
       "file": "45_box_topology_and_finite_coordinate_sequence_support.md",
-      "title": "第四十五章　盒拓扑中的收敛：逐坐标逼近还不够"
+      "title": "第四十五章　盒拓扑的点列收敛与有限坐标支集"
     },
     {
       "id": "box-products-connected-components-and-clopen-separators",
