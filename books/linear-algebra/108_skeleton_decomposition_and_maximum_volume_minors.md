@@ -33,11 +33,11 @@ $$
 
 ## 108.2 较低阶选取与 Schur 补残差
 
-若希望选取低于原矩阵秩的阶数，可选 $1\le k\le\min(m,n)$，使 $k\times k$ 交叉块 $W=A_{I,J}$ 可逆。仍令
+给定希望保留的阶数 $1\le k\le r=\operatorname{rank}A$。由秩的子式刻画可选取一个非奇异的 $k\times k$ 交叉块 $W=A_{I,J}$（若 $k=r$ 则回到精确分解；若 $k<r$ 则研究近似）。仍令
 $$
 \widetilde A=A_{:,J}W^{-1}A_{I,:}.
 $$
-此时 $\widetilde A$ 的秩至多 $k$，近似矩阵未必等于 $A$，但可精确恢复 $A$ 的所选行与列：取 $I$ 行得到 $WW^{-1}A_{I,:}=A_{I,:}$，取 $J$ 列得到 $A_{:,J}W^{-1}W=A_{:,J}$。
+由乘积秩界，$\widetilde A$ 的秩至多 $k$。该矩阵未必等于 $A$，但可精确恢复 $A$ 的所选行与列：取 $I$ 行得到 $WW^{-1}A_{I,:}=A_{I,:}$，取 $J$ 列得到 $A_{:,J}W^{-1}W=A_{:,J}$。特别地，其交叉块仍为非奇异矩阵 $W$，故 $\operatorname{rank}\widetilde A\ge k$，结合上界得到 $\operatorname{rank}\widetilde A=k$。
 
 将所选行、列分别移到最前面，写成分块形式
 $$
@@ -59,7 +59,7 @@ $$
 $$
 \|A-\widetilde A\|=\|E-DW^{-1}F\|.
 $$
-若 $k=r$，由定理 108.1，Schur 余块为零；若 $k<r$，则余块必非零矩阵，否则 $A=\widetilde A$ 的秩将至多为 $k$，矛盾。
+进一步，令 $L_0=\begin{pmatrix}I&0\\-DW^{-1}&I\end{pmatrix}$、$R_0=\begin{pmatrix}I&-W^{-1}F\\0&I\end{pmatrix}$，它们均为可逆矩阵（对角单位块维数与相应行、列分块一致）。直接乘法给出 $L_0 A R_0=\operatorname{diag}(W,E-DW^{-1}F)$，故 $\operatorname{rank}A=k+\operatorname{rank}(E-DW^{-1}F)$。因而 Schur 补的秩为 $r-k$：当 $k=r$ 时为零矩阵，当 $k<r$ 时必非零。若剩余行或列为空，相应 Schur 补按空矩阵解释，其秩和两种范数均为零。
 
 ## 108.3 最大体积选取与插值系数
 
