@@ -19,7 +19,7 @@ $$
 \le D\frac{|\varepsilon-\delta|}{\max(\varepsilon,\delta)}.
 $$
 
-固定 $\tau>0,0<\alpha<1/3$，每步选 $\varepsilon_k>0$。令 $y_k=x_k+\alpha(x_k-x_{k-1})$，理想新位置为
+固定 $\tau>0,0<\alpha<1/3$ 及任意初始历史 $x_{-1},x_0\in H$，每步选 $\varepsilon_k>0$。令 $d_k=x_k-x_{k-1}$、$y_k=x_k+\alpha d_k$，理想新位置为
 
 $$
 \widehat x_{k+1}
@@ -27,7 +27,7 @@ $$
 \left(\frac{y_k+\tau\varepsilon_k a}{1+\tau\varepsilon_k}\right).
 $$
 
-它等价于 $(y_k-\widehat x_{k+1})/\tau\in A\widehat x_{k+1}+\varepsilon_k(\widehat x_{k+1}-a)$，故在第179章的强单调历史收缩中可取 $\mu=\varepsilon_k$。无须假设原关系自身强单调。
+由预解定义，$(y_k-\widehat x_{k+1})/\tau-\varepsilon_k(\widehat x_{k+1}-a)\in A\widehat x_{k+1}$。这等价于对 $A_{\varepsilon_k}=A+\varepsilon_k(I-a)$ 求步长 $\tau$ 的惯性近端更新；$A_{\varepsilon_k}$ 是极大单调（第175章全空间单调 Lipschitz 扰动结论）且 $\varepsilon_k$-强单调，唯一零点为 $z_{\varepsilon_k}$。因此可使用第179章的固定目标强单调历史能量下降式，其中 $\mu=\varepsilon_k$。无需原算子本身强单调。
 
 实际计算允许得到满足
 
@@ -50,7 +50,7 @@ $$
 \boxed{\|\Delta_k\|\le \frac{\tau\rho_k}{1+\tau\varepsilon_k}.}
 $$
 
-该估计依赖于上述图残差，不适用于未经证明等价的其他内层停止准则。
+该估计建立在实际图点及原方程的残差定义上；不能直接将未经证明等价的其他内层停止指标代替 $\rho_k$。系数 $\tau/(1+\tau\varepsilon_k)$ 亦为一般情况下的锐上界：取 $H=\mathbb R,A=0$，使实际点为 $x_{k+1}=\widehat x_{k+1}+\tau\rho_k/(1+\tau\varepsilon_k)$，并取图元素 $u_{k+1}=0$，则残差恰为 $\rho_k$，位置差达到上界。
 
 ## 180.2 历史距离是乘积空间中的范数
 
@@ -61,7 +61,7 @@ $$
 =(1-\alpha)\|e\|^2+2\alpha\langle e,d\rangle+\alpha\|d\|^2.
 $$
 
-由上章正二次型界，该二次型诱导等价的 Hilbert 范数；相应内积由极化恒等式确定。记
+该二次型可写为 $\mathcal N(e,d)^2=(1-2\alpha)\|e\|^2+\alpha\|e+d\|^2$。因 $0<\alpha<1/3$（实际上此正定性只需要 $0<\alpha<1/2$），它是线性双射 $(e,d)\mapsto(\sqrt{1-2\alpha}\,e,\sqrt\alpha(e+d))$ 下的乘积 Hilbert 范数，故满足范数公理、与原乘积范数等价且完备。其相应内积也可由极化得到。注意这里只说明范数正定，动态收缩常数仍使用第179章在 $\alpha<1/3$ 下证明的严格能量下降，不能因此将动态参数范围直接扩大。记
 
 $$
 F_k(z)=\mathcal N(x_k-z,x_k-x_{k-1}).
@@ -92,7 +92,7 @@ q_k=(1+\gamma_k)^{-1/2},\qquad
 \frac{2(1-3\alpha)}{3\alpha}\right\}.
 $$
 
-先比较精确更新在旧目标处的历史距离，再计入实际位置误差，最后替换为下一目标，得到
+对当步目标 $z_k=z_{\varepsilon_k}$，令精确候选的历史距离为 $\mathcal N(\widehat x_{k+1}-z_k,\widehat x_{k+1}-x_k)$，第179章下降式给其不超过 $q_kF_k$。将精确候选替换为实际更新点时，由范数三角不等式加至多 $\sqrt{1+2\alpha}\|\Delta_k\|$；再将目标换成 $z_{k+1}$，加至多 $\sqrt{1-\alpha}\|z_{k+1}-z_k\|$。代入第1节图残差估计及第173章参数比较，得
 
 $$
 \boxed{
@@ -102,9 +102,9 @@ F_{k+1}\le q_k F_k+
 }
 $$
 
-对于 $\varepsilon_k\to0$，当指标充分大时 $\gamma_k=2\tau\varepsilon_k/(1+\alpha)$。由 $1-(1+\gamma)^{-1/2}=\gamma/[\sqrt{1+\gamma}(1+\sqrt{1+\gamma})]$，有 $1-q_k$ 与 $\varepsilon_k$ 同阶。特别地，若 $\sum_k\varepsilon_k=\infty$，则 $\sum_k(1-q_k)=\infty$。
+对于 $\varepsilon_k\to0$，充分大的 $k$ 满足 $\gamma_k=2\tau\varepsilon_k/(1+\alpha)$，由恒等式 $1-(1+\gamma)^{-1/2}=\gamma/[\sqrt{1+\gamma}(1+\sqrt{1+\gamma})]$ 知 $\lim_k(1-q_k)/\varepsilon_k=\tau/(1+\alpha)>0$。因此 $\sum_k\varepsilon_k=\infty$ 与 $\sum_k(1-q_k)=\infty$ 等价，并且在所列条件下，位置残差项与收缩量之比趋零等价于 $\rho_k/\varepsilon_k\to0$。对于目标变化项，若 $D=0$，静态路径恒定，该项自动为零；下文仍给出便于统一应用的充分日程条件。
 
-设递推右端的两项附加误差之和为 $b_k$，若 $b_k/(1-q_k)\to0$，则 $F_k\to0$。证明为：给定任意 $\eta>0$，充分晚时 $b_k\le(1-q_k)\eta$；于是 $(F_{k+1}-\eta)_+\le q_k(F_k-\eta)_+$，累计乘积因 $\log q_k\le-(1-q_k)$ 趋0，故 $\limsup F_k\le\eta$。让 $\eta\downarrow0$ 即得结论。
+设递推右端的两项附加误差之和为 $b_k$。若累计收缩 $\sum_k(1-q_k)=\infty$ 且 $b_k/(1-q_k)\to0$，则 $F_k\to0$。证明为：给定任意 $\eta>0$，充分晚时 $b_k\le(1-q_k)\eta$；于是 $(F_{k+1}-\eta)_+\le q_k(F_k-\eta)_+$，累计乘积因 $\log q_k\le-(1-q_k)$ 趋0，故 $\limsup F_k\le\eta$。让 $\eta\downarrow0$ 即得结论。
 
 结合静态路径的强收敛和 $\|x_k-z_{\varepsilon_k}\|\le F_k/\sqrt{1-3\alpha}$，可得 $x_k\to z_*$ 强收敛。由此得到以下充分的参数序列条件为
 
@@ -147,7 +147,7 @@ $$
 =O((k+1)^{-(1-p)}+(k+1)^{-p\beta}).
 $$
 
-取 $p=1/(1+\beta)$ 可使两个指数相等，得 $O((k+1)^{-\beta/(1+\beta)})$ 的保证。第173章在原图局部误差界下所得通用静态阶 $\beta=1/2$ 对应 $p=2/3$；若独立的结构分析给 $\beta=1$，则可采用 $p=1/2$。上述选择优化的是已证明的误差上界，而非声称这个指数一定是算法的最优复杂度。
+取 $p=1/(1+\beta)$ 使两个正指数相等，这时它们的较小值取得最大值 $\beta/(1+\beta)$，对应误差上界 $O((k+1)^{-\beta/(1+\beta)})$。在第173章原图的局部误差界成立时可取 $\beta=1/2$，故 $p=2/3$；若结构分析给 $O(\varepsilon)$ 的静态偏差，可取 $\beta=1,p=1/2$。此外，若同时关心后述原图残差范数上界，其随 $p$ 的衰减指数为 $\min(1-p,p)$，单独优化该原图残差上界时 $p=1/2$ 为最佳平衡。这与优化位置误差上界时所取的 $p$ 未必相同。上述均仅是对已证明上界的指数优化，并非证明算法的最优复杂度。
 
 原图可用残差为
 
@@ -156,7 +156,7 @@ u_{k+1}=r_{k+1}+\frac{\alpha d_k-d_{k+1}}{\tau}
 -\varepsilon_k(x_{k+1}-a)\in A x_{k+1}.
 $$
 
-动态跟踪使 $x_k$ 有界，且 $d_k\to0$（由历史范数下界），所以 $u_{k+1}\to0$；在上述定量日程下，$\|u_{k+1}\|=O((k+1)^{-(1-p)}+(k+1)^{-p})$。这是原算子的图残差，不包含未知真解，只用可计算的内层图元素与位置历史。
+在第3节所列充分条件下，动态跟踪使 $x_k$ 有界，且 $d_k\to0$（由历史范数下界），同时 $\varepsilon_k\to0$、$\|r_{k+1}\|\le\rho_k=o(\varepsilon_k)$，所以 $u_{k+1}\to0$；在上述定量日程下，$\|u_{k+1}\|=O((k+1)^{-(1-p)}+(k+1)^{-p})$。这是原算子的图残差，不包含未知真解，只用可计算的内层图元素与位置历史。
 
 ## 180.5 退化零点集中的精确静态例
 

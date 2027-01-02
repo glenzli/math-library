@@ -10,7 +10,7 @@ $$
 \langle Bx-By,x-y\rangle\ge\beta\|Bx-By\|^2.
 $$
 
-此条件蕴含单调性，也蕴含 $\beta^{-1}$-Lipschitz 性（由 Cauchy–Schwarz，非零差时除以 $\|Bx-By\|$，零差时结论直接成立）。记 $M=A+B$。由第142章的和算子结论，$M$ 极大单调；以下给出适用于一般单调 Lipschitz 算子的证明。若 $B$ 的 Lipschitz 常数为 $L_B<\infty$，选 $\lambda>0$ 使 $\lambda L_B<1$。对给定 $v\in H$，方程 $x+\lambda Mx\ni v$ 等价于 $x=J_{\lambda A}(v-\lambda Bx)$，右端是严格收缩（预解非扩张），故 由 Banach 不动点定理得唯一不动点。于是 $I+\lambda M$ 满射，结合 $M$ 单调及第139章 Minty 定理，知 $M$ 极大单调。
+此条件蕴含单调性；由 Cauchy–Schwarz，若 $Bx\ne By$，则 $\beta\|Bx-By\|^2\le\|Bx-By\|\|x-y\|$，除以 $\|Bx-By\|$ 得 $\beta^{-1}$-Lipschitz 性，零差情形直接成立。更一般地，设 $B$ 单调且全空间 Lipschitz，常数为 $L_B<\infty$，则 $M=A+B$ 单调（对任意两个图点，分别应用两个算子的单调性）。取 $\lambda>0$ 使 $\lambda L_B<1$，常映射的情形也可任取正 $\lambda$。对任意 $v\in H$，包含式 $v\in x+\lambda Mx$ 等价于 $x=J_{\lambda A}(v-\lambda Bx)$；右端将完整 Hilbert 空间映入自身，且 Lipschitz 常数至多 $\lambda L_B<1$。由 Banach 不动点定理存在唯一解。因此 $I+\lambda M$ 满射，结合 $M$ 的单调性及 Minty 定理，知 $M$ 极大单调。此证明不需要 $B$ 具有余强单调性，因而亦适用于下一章。
 
 假设 $Z=\{x:0\in A x+B x\}$ 非空，固定锚点 $a\in H$，令 $z_*=P_Za$、$D=\|z_*-a\|$。由第173章对 $M$ 的结论，对每个 $\varepsilon>0$，静态正则化路径点 $z_\varepsilon$ 由
 
@@ -58,7 +58,7 @@ $$
 \le q\|x-y\|,\qquad q=(1+\tau\varepsilon)^{-1}<1.}
 $$
 
-令 $y=x=z_\varepsilon$，隐式包含式即为静态正则化方程。因此 $T_{\tau,\varepsilon}z_\varepsilon=z_\varepsilon$，由收缩性知其为唯一不动点。线性正则项位于隐式步骤中，收缩估计使用分母 $1+\tau\varepsilon$，而非显式迭代中的因子 $1-\tau\varepsilon$。固定 $\varepsilon$ 反复应用前向后向映射，从任意初值均以几何因子 $q^k$ 收敛至正则化解。
+令 $y=x=z_\varepsilon$，隐式包含式即为静态正则化方程，故 $T_{\tau,\varepsilon}z_\varepsilon=z_\varepsilon$，由收缩性知它为唯一不动点。固定 $\varepsilon$ 反复应用映射，有 $\|T_{\tau,\varepsilon}^kx-z_\varepsilon\|\le q^k\|x-z_\varepsilon\|$。这里允许端点步长 $\tau=2\beta$：此时前向映射一般只非扩张，但隐式正则化仍提供严格收缩。例如取 $A=0,B=\beta^{-1}I,a=0$，端点步长下 $T_{2\beta,\varepsilon}x=-x/(1+2\beta\varepsilon)$，恰达到所给收缩常数。若 $\tau>2\beta$，同一例的倍率为 $(\tau/\beta-1)/(1+\tau\varepsilon)$，对 $0<\varepsilon<1/\beta-2/\tau$ 大于1。因此所给步长范围不能不依赖正则强度而普遍扩大。
 
 ## 175.3 不精确后向求解的残差尺度
 
@@ -82,7 +82,7 @@ $$
 \le \tau_k q_k \rho_k,\quad q_k=(1+\tau_k\varepsilon_k)^{-1}.}
 $$
 
-这与第174章整体隐式近端的残差到位置误差的估计相同，但实际只要求给出 $A$ 的实际图元素。若计算 $Bx_k$ 时也发生近似误差，应将该误差纳入上述图方程的实际残差上界；只有包含原始算子取值 $Bx_k$ 后，估计才适用于原问题。
+该估计与第174章整体隐式近端步的残差界相同，但仅需给出 $A$ 的真实图元素。若数值程序使用近似前向值 $\widetilde B_k$，并实际控制的是 $\widetilde r_k=w_{k+1}+\widetilde B_k+\varepsilon_k(x_{k+1}-a)+(x_{k+1}-x_k)/\tau_k$，则原问题残差满足 $r_k=\widetilde r_k+(Bx_k-\widetilde B_k)$。若已知 $\|\widetilde r_k\|\le\eta_k$ 及 $\|Bx_k-\widetilde B_k\|\le\theta_k$，本节估计中应取 $\rho_k=\eta_k+\theta_k$。若仅计算近似方程的残差而未控制前向取值误差，则不能据此声称已控制原方程的残差。
 
 ## 175.4 移动目标选择及多项式日程
 
@@ -101,13 +101,13 @@ $$
 d_k/(1-q_k)\to0,\qquad \rho_k/\varepsilon_k\to0
 $$
 
-的条件下，由第174章标量跟踪引理（对任意阈值 $\eta>0$ 使尾部扰动 $\le\eta(1-q_k)$，再对超阈值非负部分连乘），因 $\tau_k q_k/(1-q_k)=1/\varepsilon_k$，得 $e_k\to0$。再由静态选择得到
+的条件下，记 $b_k=d_k+\tau_kq_k\rho_k$。由 $\tau_kq_k/(1-q_k)=1/\varepsilon_k$，知 $b_k/(1-q_k)\to0$。第174章标量跟踪引理适用：给定任意 $\eta>0$，充分大的 $k$ 满足 $b_k\le\eta(1-q_k)$，故 $(e_{k+1}-\eta)_+\le q_k(e_k-\eta)_+$。由 $\log q_k\le-(1-q_k)$，从任意有限起点开始的乘积趋零，故 $\limsup e_k\le\eta$；令 $\eta\downarrow0$ 得 $e_k\to0$。结合 $\varepsilon_k\to0$ 及静态路径的强收敛，得到
 
 $$
 \boxed{x_k\longrightarrow P_Za\quad\text{强收敛于 }H.}
 $$
 
-一类适用的参数序列为 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$、$0<r<1$、$0<\tau_{\min}\le\tau_k\le2\beta$。第174章的计算表明 $1-q_k\ge c(k+1)^{-r}$、$d_k\le Dr/(k+1)$，所以收缩量级数发散、目标变化量与收缩量之比趋于零。若 $\rho_k=o(\varepsilon_k)$，得到强收敛选择结论。
+一类适用的参数序列是 $\varepsilon_k=\varepsilon_0(k+1)^{-r}$、$\varepsilon_0>0$、$0<r<1$、$0<\tau_{\min}\le\tau_k\le2\beta$。由 $1-q_k=\tau_k\varepsilon_k/(1+\tau_k\varepsilon_k)$ 得 $1-q_k\ge\tau_{\min}\varepsilon_0(k+1)^{-r}/(1+2\beta\varepsilon_0)$，故级数发散。相对参数变化满足 $1-(1+1/(k+1))^{-r}\le r/(k+1)$（由导数绝对值上界），故 $d_k\le Dr/(k+1)$，与收缩量之比为 $O((k+1)^{r-1})\to0$。因此 $\rho_k=o(\varepsilon_k)$ 足以保证上述强收敛选择定理的条件。
 
 若进一步 $\rho_k=O((k+1)^{-1})$，则扰动 $d_k+\tau_kq_k\rho_k=O((k+1)^{-1})$。由第174章的多项式递推，$e_k=O((k+1)^{r-1})$。若 $A+B$ 满足第173章静态局部零点误差界，则 $\|z_{\varepsilon_k}-z_*\|=O((k+1)^{-r/2})$，因此 $r=2/3$ 给 $O(k^{-1/3})$ 的总误差上界；若零点唯一，静态界为 $O((k+1)^{-r})$，$r=1/2$ 给 $O(k^{-1/2})$。以上结论来自动态跟踪收缩和静态误差的合成，不声称已达到所有前向后向分裂算法的最优复杂度。
 
@@ -126,7 +126,7 @@ $$
 z_\varepsilon=(\varepsilon a_1/(\lambda+\varepsilon),a_2).
 $$
 
-算法的第二坐标精确满足 $x_{k+1,2}-a_2=q_k(x_{k,2}-a_2)$，故由累积收缩性得其收敛于 $a_2$；第一坐标由动态跟踪定理得趋于零。由此可见，正则项选定最优集合中的一个点，而无锚定的普通前向步会使第二坐标保留初值。
+对任意精确更新，两个坐标分别满足 $x_{k+1,1}=[(1-\tau_k\lambda)x_{k,1}+\tau_k\varepsilon_k a_1]/(1+\tau_k\varepsilon_k)$ 与 $x_{k+1,2}-a_2=q_k(x_{k,2}-a_2)$。若 $\sum_k(1-q_k)=\infty$，则第二坐标误差为初始误差乘 $\prod_{j<k}q_j\to0$；在第4节跟踪条件下，第一坐标收敛于0。因而整体收敛于 $(0,a_2)$。与之相比，不含锚定项的精确前向后向步在第二坐标上是恒等映射，永久保留初值而非指定锚点坐标。
 
 余强单调性是上述单次前向非扩张估计的核心。某些单调 Lipschitz 映射（例如旋转的反对称线性算子）不存在任何正的余强单调常数，因而单次前向步骤可以增大距离。下一章将用第二次前向校正处理这一更一般的情况。
 
