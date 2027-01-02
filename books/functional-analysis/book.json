@@ -856,7 +856,7 @@
     {
       "id": "periodic-catching-up-projection-paracontraction",
       "file": "169_periodic_catching_up_projection_paracontraction.md",
-      "title": "第一百六十九章 周期追赶投影的旁收缩、周期记忆与一致凸离散速度"
+      "title": "第一百六十九章 周期追赶投影的旁收缩、周期记忆与一致凸条件下的离散收敛率"
     },
     {
       "id": "periodic-sweeping-discretization-uniform-attraction-work",
@@ -881,7 +881,7 @@
     {
       "id": "anchored-proximal-tikhonov-tracking",
       "file": "174_anchored_proximal_tikhonov_tracking.md",
-      "title": "第一百七十四章 锚定近端迭代的 Tikhonov 移动目标跟踪"
+      "title": "第一百七十四章 锚定 Tikhonov 近端迭代及正则化路径跟踪"
     },
     {
       "id": "anchored-tikhonov-forward-backward-splitting",

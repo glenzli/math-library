@@ -59,7 +59,7 @@ $$
 
 这里得到的是特定零点的选择，无须 $A$ 强单调或零点唯一。若锚点已经属于 $Z$，则 $D=0$，正则化路径恒等于 $a$，也符合定理。
 
-## 173.3 参数比较的两条精细不等式
+## 173.3 正则化参数依赖性与单调量
 
 取任意 $\varepsilon,\delta>0$，令 $u=z_\varepsilon-a,v=z_\delta-a$，$d=u-v$。图单调性给
 
@@ -92,7 +92,7 @@ $$
 
 因此随着正则化强度减弱，锚点位移范数非减，图元素范数 $\varepsilon\|z_\varepsilon-a\|$ 非增。还有一项由平方距离比较式得到的有限能量估计：对非增序列 $\varepsilon_k>0$，由 $(\varepsilon_k-\varepsilon_{k+1})/(\varepsilon_k+\varepsilon_{k+1})\le1$，有 $\|z_{\varepsilon_{k+1}}-z_{\varepsilon_k}\|^2\le\|z_{\varepsilon_{k+1}}-a\|^2-\|z_{\varepsilon_k}-a\|^2$。求和并用锚点距离上界，得 $\sum_k\|z_{\varepsilon_{k+1}}-z_{\varepsilon_k}\|^2\le D^2-\|z_{\varepsilon_0}-a\|^2$。此不推出路径总长度有限，也不蕴含向量序关系的单调性。
 
-## 173.4 误差界条件下的定量选择率
+## 173.4 误差界条件下的定量收敛率
 
 前面的强收敛本身不能保证任何代数收敛阶，即使零点已唯一也需额外条件。例如在 $H=\mathbb R$ 上取单值算子 $A(x)=\operatorname{sgn}(x)e^{-1/|x|}$（$x\ne0$），$A(0)=0$。它连续严格递增；由任意与其图单调相容的点 $(x,v)$ 对 $y>x$、$y<x$ 分别应用单调不等式并令 $y\to x$，可知 $v=A(x)$，故它极大单调。其唯一零点为0，取锚点 $a=1$，正则化方程的解满足 $0<z_\varepsilon<1$ 且 $e^{-1/z_\varepsilon}=\varepsilon(1-z_\varepsilon)$。因第2节知 $z_\varepsilon\to0$，取对数得 $1/z_\varepsilon=\log(1/\varepsilon)-\log(1-z_\varepsilon)$，所以 $z_\varepsilon\sim1/\log(1/\varepsilon)$，慢于任意正幂 $\varepsilon^\gamma$。故以下额外假设局部零点误差界：在 $z_*$ 某邻域内，对所有 $x\in\operatorname{dom}A$ 有
 
@@ -122,7 +122,7 @@ $$
 
 当 $D=0$ 路径恒定。由误差界先得到零点集合的距离 $O(\varepsilon)$，而指定最近点的距离需要额外考虑投影几何。还可直接利用第2节平方不等式获得较简洁的同阶界：由 $\|z_\varepsilon-a\|\ge\|p_\varepsilon-a\|-\eta_\varepsilon\ge D-\eta_\varepsilon$，且 $\eta_\varepsilon\le\|z_\varepsilon-z_*\|\le D$，故 $\|z_\varepsilon-z_*\|^2\le D^2-\|z_\varepsilon-a\|^2\le2D\eta_\varepsilon-\eta_\varepsilon^2\le2K D^2\varepsilon$。若零点唯一，则 $p_\varepsilon=z_*$，集合距离即为真正距离，直接有 $O(\varepsilon)$；非唯一零点时某些特殊结构也可有更快的速率（见习题5），故不可将此充分上界等同于一般最优阶。
 
-## 173.5 为动态跟踪准备的静态性质
+## 173.5 相邻正则化路径点的距离估计
 
 动态 Tikhonov 方案通常每步只对当前位置求一次带有递减 $\varepsilon_k$ 的正则预解，无须精确求解每个 $z_{\varepsilon_k}$。第3节给相邻移动目标的确定性漂移界
 
