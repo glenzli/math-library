@@ -226,32 +226,32 @@
     {
       "id": "absolute-projection-constants-and-kadets-snobar",
       "file": "43_absolute_projection_constants_and_kadets_snobar.md",
-      "title": "第四十三章　有限维子空间总能投回去，范数最坏要付多少"
+      "title": "第四十三章　绝对投影常数与 Kadets–Snobar 定理"
     },
     {
       "id": "exact-euclidean-projection-by-spherical-averaging",
       "file": "44_exact_euclidean_projection_by_spherical_averaging.md",
-      "title": "第四十四章　把欧氏空间当成球面函数，为什么最好的投影有一个精确常数"
+      "title": "第四十四章　实欧氏空间的绝对投影常数"
     },
     {
       "id": "schauder-compact-adjoint-and-finite-rank-approximation",
       "file": "45_schauder_compact_adjoint_and_finite_rank_approximation.md",
-      "title": "第四十五章　只在有限个输出点上读泛函，怎样把紧性送到伴随"
+      "title": "第四十五章　Schauder 定理、双对偶与有限秩逼近"
     },
     {
       "id": "gantmacher-weak-compactness-and-bidual-range",
       "file": "46_gantmacher_weak_compactness_and_bidual_range.md",
-      "title": "第四十六章　看双对偶的像落在哪里，就知道原算子是不是弱紧"
+      "title": "第四十六章　Gantmacher 判据与弱紧算子"
     },
     {
       "id": "chernoff-core-and-contraction-product-limits",
       "file": "47_chernoff_core_and_contraction_product_limits.md",
-      "title": "第四十七章　只在一个算子核心上校对小步，何时能得到整条演化"
+      "title": "第四十七章　Chernoff 乘积公式与生成元核心"
     },
     {
       "id": "lie-strang-commutators-and-unbounded-frequency",
       "file": "48_lie_strang_commutators_and_unbounded_frequency.md",
-      "title": "第四十八章　对称小步为什么快一阶，为什么仍拦不住任意高频"
+      "title": "第四十八章　Lie 与 Strang 分裂的误差估计"
     },
     {
       "id": "projective-and-injective-banach-tensor-norms",

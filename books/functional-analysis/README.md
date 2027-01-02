@@ -53,13 +53,13 @@
 41. [无条件级数与 c₀ 上的紧合成算子](41_unconditional_series_and_compact_c0_synthesis.md)
 42. [Dvoretzky–Rogers 定理与求和算子的维数估计](42_dvoretzky_rogers_and_dimension_of_summing.md)
 
-43. [绝对投影常数与 Kadets–Snobar 上界](43_absolute_projection_constants_and_kadets_snobar.md)
-44. [球面对称平均与欧氏精确投影常数](44_exact_euclidean_projection_by_spherical_averaging.md)
+43. [绝对投影常数与 Kadets–Snobar 定理](43_absolute_projection_constants_and_kadets_snobar.md)
+44. [实欧氏空间的绝对投影常数](44_exact_euclidean_projection_by_spherical_averaging.md)
 
-45. [Schauder 伴随紧性与有限秩逼近](45_schauder_compact_adjoint_and_finite_rank_approximation.md)
-46. [Gantmacher 弱紧判据与双对偶像](46_gantmacher_weak_compactness_and_bidual_range.md)
-47. [Chernoff 核心与收缩乘积极限](47_chernoff_core_and_contraction_product_limits.md)
-48. [Lie–Strang 交换子误差与无界高频](48_lie_strang_commutators_and_unbounded_frequency.md)
+45. [Schauder 定理、双对偶与有限秩逼近](45_schauder_compact_adjoint_and_finite_rank_approximation.md)
+46. [Gantmacher 判据与弱紧算子](46_gantmacher_weak_compactness_and_bidual_range.md)
+47. [Chernoff 乘积公式与生成元核心](47_chernoff_core_and_contraction_product_limits.md)
+48. [Lie 与 Strang 分裂的误差估计](48_lie_strang_commutators_and_unbounded_frequency.md)
 49. [同一个分离变量的和，为何有两种大小](49_projective_and_injective_banach_tensor_norms.md)
 50. [一个表示零算子的张量，为什么还可能有非零的迹](50_approximation_property_and_the_nuclear_tensor_kernel.md)
 
