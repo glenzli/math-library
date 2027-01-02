@@ -1,4 +1,4 @@
-# 第一百一十八章 可数 Dedekind 完备 AM 空间与 L∞ 算子
+# 第一百一十八章 可数 Dedekind 完备的 AM 空间与 L∞ 算子
 
 上一章将基本不连通的紧空间与 Grothendieck 序列性质联系起来。在测度论中，对于 $L^\infty$ 及其他具有序单位的 Banach 格，连续函数表示中的紧空间未必具有明确的拓扑描述。本章给出序论刻画：$C(K)$ 的可数 Dedekind 完备性等价于 $K$ 的基本不连通性。利用 AM 空间表示定理，可推出 $L^\infty$ 空间的 Grothendieck 性质，并区分其到可分目标空间的弱紧性与范数紧性。
 
@@ -10,7 +10,7 @@
 
 空紧空间的两项性质均平凡，以下设 $K$ 非空。先证明必要性。给定非负连续 $f$，令 $U=\{f>0\}$。函数 $f_n=\min(nf,1)$ 递增，且被常值函数一控制。设 $F=\sup_n f_n$ 在 $C(K)$ 中存在。因为 $0\le F\le1$，且在 $U$ 内 $f_n(x)\uparrow1$，所以 $F=1$ 在 $U$ 及其闭包上。若 $x\notin\overline U$，则在 $\overline U$ 外的开邻域可选择连续函数 $0\le\eta\le1$，$\eta(x)=1$，$\eta=0$ 在 $\overline U$ 上。函数 $(1-\eta)F$ 仍是所有 $f_n$ 的序上界：在 $\overline U$ 上没改变，在外面 $f_n=0$ 且该函数非负。由最小上界性 $F\le(1-\eta)F$，故 $F(x)=0$。因此 $F=\mathbf1_{\overline U}$，其连续性说明 $\overline U$ 开闭。对任意实连续函数的余零集，可先取绝对值转成这种情形，故 $K$ 基本不连通。
 
-## 118.2 由拓扑结构构造序上确界
+## 118.2 序上确界的水平集构造
 
 反之，假设 $K$ 基本不连通，且 $(f_n)$ 是有序上界的递增实连续函数序列。存在实常数 $a,b$ 使 $a\le f_n(x)\le b$ 对所有 $n,x$ 成立：可分别取下界为 $f_1$ 的最小值，上界为给定连续上界的最大值。对每个有理数 $r$，令
 
@@ -35,7 +35,7 @@ $$
 
 对任意 $n$ 及 $x\in K$，任取有理数 $r<f_n(x)$，则 $x\in U_r\subset C_r$。令 $r$ 从下方趋近 $f_n(x)$，由上确界定义得 $F(x)\ge f_n(x)$。若 $g\in C(K)$ 为该序列任意上界，则在 $U_r$ 上有 $g>r$，由连续性在 $C_r$ 上 $g\ge r$。故对每个 $x$，$g(x)$ 是 $\{r\in\mathbb Q:x\in C_r\}$ 的上界，因而 $g(x)\ge F(x)$。于是 $F$ 是序上确界，充分性得证。
 
-## 118.3 应用于 AM 空间与 L∞
+## 118.3 AM 空间与 L∞ 的 Grothendieck 性质
 
 第102章的 Kakutani 表示定理表明，具有序单位且原范数等于序单位范数的实 AM 空间，等距格同构于某紧 Hausdorff 空间的 $C(K;\mathbb R)$。格同构及其逆均保持序关系，故保持存在的序上确界。因此若该 AM 空间可数 Dedekind 完备，则 $C(K;\mathbb R)$ 亦然。由本章定理，$K$ 基本不连通，再由第117章知 $C(K;\mathbb R)$ 具有 Grothendieck 性质。该性质在 Banach 空间的有界线性同构下保持：若 $U:E\to X$ 为同构且 $(\varphi_n)\subset E^*$ 弱星零，则 $(U^{-1})^*\varphi_n$ 在 $X^*$ 中弱星零，故若 $X$ 为 Grothendieck 空间，该像序列也弱零；再用弱连续的 $U^*$ 即得 $(\varphi_n)$ 弱零。故原 AM 空间具有 Grothendieck 性质。
 
@@ -43,7 +43,7 @@ $$
 
 因此 $L^\infty(\mu;\mathbb R)$ 具有 Grothendieck 性质。对复标量情形，记上述实等距格同构为 $U:L^\infty(\mu;\mathbb R)\to C(K;\mathbb R)$，定义 $U_{\mathbb C}(u+iv)=Uu+iUv$，它显然复线性且双射。由 $\|u\|_\infty,\|v\|_\infty\le\|u+iv\|_\infty$ 及三角不等式，可得 $\|U_{\mathbb C}f\|_\infty\le2\|f\|_\infty$，对其逆也有同样估计，故为有界同构。第117章定理对复空间成立，故复 $L^\infty$ 也具有 Grothendieck 性质。零空间情形直接成立。这里无须假定测度有限或 $\sigma$ 有限，也无须假定 $L^\infty$ 是 $L^1$ 的对偶。
 
-## 118.4 到可分空间的算子及一个非紧例子
+## 118.4 到可分空间的弱紧算子与非紧性实例
 
 由第115章，任意有界线性 $T:L^\infty(\mu)\to Y$，只要 $Y$ 是可分 Banach 空间，便为弱紧算子。特别地，到 $\ell^1$ 的有界算子由于 Schur 性而为紧算子。然而，到 Hilbert 空间的有界算子未必紧。令 $\Omega=[0,1]$ 取 Lebesgue 测度，$r_j$ 为 Rademacher 函数（与二进制位对应的取值 $\pm1$ 函数）。它们在 $L^2[0,1]$ 中正交归一且 $\|r_j\|_\infty=1$。定义
 

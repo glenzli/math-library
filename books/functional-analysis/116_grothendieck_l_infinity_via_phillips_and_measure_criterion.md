@@ -1,8 +1,8 @@
-# 第一百一十六章 ℓ∞ 的 Grothendieck 性质与不交开集弱紧判据
+# 第一百一十六章 ℓ∞ 的 Grothendieck 性质与正则测度弱紧判据
 
 第114章利用 Phillips 引理证明了 $\ell^\infty$ 的标准坐标向量所成集合为有限制集合，第115章给出了 Grothendieck 性质的算子刻画：到 $c_0$ 的一切有界线性算子均弱紧。本章结合 Phillips 引理与正则测度的 Dieudonné–Grothendieck 弱紧判据，证明 $\ell^\infty$ 具有 Grothendieck 性质。证明的关键在于 Stone–Čech 紧化中的开闭集结构与不交开集上的一致变差估计。
 
-## 116.1 正则测度的弱紧判据
+## 116.1 Dieudonné–Grothendieck 弱紧判据
 
 令 $K$ 是紧 Hausdorff 空间，$M(K)$ 是有限正则有符号或复 Borel 测度空间，范数为总变差。由 Riesz 表示定理，$M(K)$ 与 $C(K)^*$ 等距同构。本章采用经典 Dieudonné–Grothendieck 弱紧判据，其中充分性作为外部定理引用：
 
@@ -40,7 +40,7 @@ $$
 
 若 $K$ 为具有开闭集基的紧 Hausdorff 空间，$\mu\in M(K)$，$B\subset U$ 为 Borel 集且 $U$ 开，则任给 $\delta>0$，存在开闭集 $C\subset U$ 使 $|\mu|(B\triangle C)<\delta$。证明。由有限正则测度 $|\mu|$ 的内外正则性，选紧集 $L\subset B$ 及开集 $O\supset B$，使 $|\mu|(B\setminus L)+|\mu|(O\setminus B)<\delta$，将 $O$ 替换为 $O\cap U$ 后仍满足估计。若 $L=\varnothing$，取 $C=\varnothing$ 即可；否则由开闭集基，为 $L$ 中每点选取含于 $O$ 的开闭邻域，取有限子覆盖的并 $C$，满足 $L\subset C\subset O\subset U$。由 $B\triangle C\subset (B\setminus L)\cup(O\setminus B)$ 得证。
 
-## 116.3 从 Phillips 引理到 Grothendieck 定理
+## 116.3 ℓ∞ 的 Grothendieck 性质
 
 设 $\varphi_n$ 是 $(\ell^\infty)^*$ 的弱星零列。由 Riesz 表示定理，将其表示为 $\mu_n\in M(\beta\mathbb N)$。由一致有界原理，这些测度的变差范数一致有界。我们证明这族测度对任何两两不交开集 $U_j$ 满足总变差一致趋于零的条件。
 

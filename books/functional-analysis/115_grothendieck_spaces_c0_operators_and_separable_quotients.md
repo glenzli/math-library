@@ -1,8 +1,8 @@
-# 第一百一十五章 Grothendieck 空间、到 c₀ 的算子与可分商
+# 第一百一十五章 Grothendieck 空间的弱紧算子刻画与可分商
 
 弱星收敛由对原空间各向量的逐点评价刻画，弱收敛则由对双对偶中各泛函的逐点评价刻画。虽然两种拓扑一般不同，但在某些 Banach 空间的对偶中，两类收敛序列完全一致。本章研究这一 Grothendieck 性质及其关于可分目标空间的算子刻画，并讨论自反性、可分商及互补子空间的限制。第116章将利用 Phillips 引理和正则测度的弱紧判据给出一个重要的非自反实例。
 
-## 115.1 序列性质与算子表述
+## 115.1 Grothendieck 性质的定义及 c₀ 算子刻画
 
 Banach 空间 $X$ 称为 Grothendieck 空间，若每个 $X^*$ 中的弱星零序列同时为弱零序列：
 
@@ -26,7 +26,7 @@ $$
 
 反之，给定弱星零列 $(\varphi_n)$，定义 $Tx=(\varphi_n(x))_n$。由弱星零性，$Tx\in c_0$；由一致有界原理，$T$ 有界线性。由假设，算子弱紧，故 $T^{**}x^{**}\in c_0$。同一坐标等式给出 $x^{**}(\varphi_n)\to0$，故该序列弱收敛于零。
 
-## 115.2 可分目标的更强结论
+## 115.2 到可分空间的弱紧算子
 
 设 $X,Y$ 为同一标量域上的 Banach 空间，$X$ 具有 Grothendieck 性质且 $Y$ 可分。则任意有界线性算子 $T:X\to Y$ 弱紧。证明。由113.3节，$B_{Y^*}$ 弱星序列紧。任取 $T^*(B_{Y^*})$ 中的序列，逐项选取原像 $\psi_n\in B_{Y^*}$，抽取弱星收敛子列 $\psi_{n_j}\overset{*}{\rightharpoonup}\psi\in B_{Y^*}$。伴随算子弱星连续，因为 $(T^*\psi)(x)=\psi(Tx)$，故 $T^*\psi_{n_j}\overset{*}{\rightharpoonup}T^*\psi$。由 Grothendieck 性质，此子列弱收敛，且其极限仍在像集内。因此 $T^*(B_{Y^*})$ 弱序列紧，由 Eberlein–Šmulian 定理知其弱紧。故 $T^*$ 弱紧，再由第46章的伴随不变性得 $T$ 弱紧。
 
@@ -44,7 +44,7 @@ $$
 
 Grothendieck 性质未必由一般闭子空间继承。例如 $c_0$ 不是 Grothendieck：其对偶中的标准基 $e_n\in\ell^1$ 弱星零，但以 $\ell^\infty=(\ell^1)^*$ 中的常一序列评价，其值恒为一。下一章将证明空间 $\ell^\infty$ 为 Grothendieck，从而 $c_0$ 是一个反例。由此亦知 $c_0$ 不可能在 $\ell^\infty$ 中互补，与上一章 Phillips 引理的推论一致。
 
-## 115.4 与有限制集的联系
+## 115.4 Grothendieck 性质、有限制集合与 Schur 性质
 
 第113章称有界集 $A\subset X$ 为有限制集（limited set），若每个弱星零列 $\varphi_n$ 都满足 $\sup_{x\in A}|\varphi_n(x)|\to0$；若仅要求对弱零列成立，则称为 DP 集合。在 Grothendieck 空间中两类集合一致，因为两类零序列一致。若这样的空间同时有 Dunford–Pettis 性质和 Gelfand–Phillips 性质，则每个相对弱紧集均为 DP 集，从而是有限制集合，并且相对范数紧。特别地，若序列 $x_n\rightharpoonup0$，则 $\{x_n:n\ge1\}\cup\{0\}$ 弱紧，故相对范数紧。若 $\|x_n\|$ 不趋零，可选范数具有正下界的子列，再抽取范数收敛子列。其弱极限为零，故其范数极限必为零，矛盾。从而 $X$ 具有 Schur 性质。
 

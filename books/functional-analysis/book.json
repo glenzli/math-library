@@ -586,12 +586,12 @@
     {
       "id": "grothendieck-spaces-c0-operators-and-separable-quotients",
       "file": "115_grothendieck_spaces_c0_operators_and_separable_quotients.md",
-      "title": "第一百一十五章 Grothendieck 空间、到 c₀ 的算子与可分商"
+      "title": "第一百一十五章 Grothendieck 空间的弱紧算子刻画与可分商"
     },
     {
       "id": "grothendieck-l-infinity-via-phillips-and-measure-criterion",
       "file": "116_grothendieck_l_infinity_via_phillips_and_measure_criterion.md",
-      "title": "第一百一十六章 ℓ∞ 的 Grothendieck 性质与不交开集弱紧判据"
+      "title": "第一百一十六章 ℓ∞ 的 Grothendieck 性质与正则测度弱紧判据"
     },
     {
       "id": "basically-disconnected-compact-spaces-and-grothendieck",
@@ -601,12 +601,12 @@
     {
       "id": "sigma-dedekind-complete-am-spaces-and-l-infinity-operators",
       "file": "118_sigma_dedekind_complete_am_spaces_and_l_infinity_operators.md",
-      "title": "第一百一十八章 可数 Dedekind 完备 AM 空间与 L∞ 算子"
+      "title": "第一百一十八章 可数 Dedekind 完备的 AM 空间与 L∞ 算子"
     },
     {
       "id": "rademacher-hilbert-quotient-and-strictly-singular-surjections",
       "file": "119_rademacher_hilbert_quotient_and_strictly_singular_surjections.md",
-      "title": "第一百一十九章 Rademacher 系数的 Hilbert 商与严格奇异满射"
+      "title": "第一百一十九章 Rademacher 系数算子的 Hilbert 商与严格奇异满射"
     },
     {
       "id": "nonlinear-bounded-lifting-by-rademacher-truncation",
