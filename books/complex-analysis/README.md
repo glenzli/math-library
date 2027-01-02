@@ -23,7 +23,7 @@
 15. [覆盖映射与单值分支](15_covering_maps_and_single_valued_branches.md)
 16. [无穷乘积与 Weierstrass 因子分解](16_infinite_products_and_weierstrass_factorization.md)
 17. [Mittag-Leffler 定理与部分分式](17_mittag_leffler_and_partial_fractions.md)
-18. [圆周上的对数平均怎样数零点：Jensen 公式](18_jensen_formula_and_zero_counting.md)
+18. [Jensen 公式与零点计数](18_jensen_formula_and_zero_counting.md)
 19. [既放进零点又不让函数长大：Blaschke 积](19_blaschke_products_and_bounded_zero_sets.md)
 20. [圆内的全纯函数，怎样在边界留下平方可积影子](20_hardy_space_and_l2_boundary_values.md)
 21. [只量到圆周上的幅度，怎样选出没有零点的因子](21_bounded_outer_functions_and_fejer_riesz.md)
