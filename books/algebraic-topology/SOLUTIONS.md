@@ -245,7 +245,7 @@ $$
 
 <div data-mb-solution="hurewicz-sphere-generator-answer" data-mb-for="hurewicz-sphere-generator">
 
-**解答 11.2**　Hurewicz 同态按定义把 $[\operatorname{id}_{S^n}]$ 送到球面的定向基本类。该类生成 $H_n(S^n)=\mathbb Z$。由胞腔逼近，$S^n$ 是 $(n-1)$ 连通的，故定理 11.4 给出 Hurewicz 同构。若自映射的同调度数为零，则它将基本类送到零，所以其带基点同伦类为零。
+**解答 11.2**　Hurewicz 同态按定义把 $[\operatorname{id}_{S^n}]$ 送到球面的定向基本类。该类生成 $H_n(S^n)=\mathbb Z$。由胞腔逼近，$S^n$ 是 $(n-1)$ 连通的，故定理 11.4 给出 Hurewicz 同构。若自映射的同调度数为零，则它将基本类送到零。若自映射保基点，由 Hurewicz 同构可知其带基点同伦类为零；若未保持预先选定的基点，则以源基点在该映射下的像为目标基点，同一 Hurewicz 同构仍适用。因此任意度数为零的球面自映射均同伦于常值映射。
 
 </div>
 
