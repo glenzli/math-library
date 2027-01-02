@@ -616,32 +616,32 @@
     {
       "id": "exact-dimensional-green-measure-and-hausdorff-dimension",
       "file": "121_exact_dimensional_green_measure_and_hausdorff_dimension.md",
-      "title": "第一百二十一章 Green 测度的精确维数与 Hausdorff 维数"
+      "title": "第一百二十一章 Green 平衡测度的精确维数与 Hausdorff 维数"
     },
     {
       "id": "real-quadratic-cantor-julia-coding-and-bounded-distortion",
       "file": "122_real_quadratic_cantor_julia_coding_and_bounded_distortion.md",
-      "title": "第一百二十二章 实逃逸二次多项式的 Cantor Julia 编码与有界畸变"
+      "title": "第一百二十二章 实二次 Cantor Julia 集的符号编码与有界畸变"
     },
     {
       "id": "real-quadratic-julia-pressure-and-bowen-dimension",
       "file": "123_real_quadratic_julia_pressure_and_bowen_dimension.md",
-      "title": "第一百二十三章 实二次 Julia 集的压力零点与 Bowen 维数公式"
+      "title": "第一百二十三章 实二次 Cantor Julia 集的压力与 Bowen 维数公式"
     },
     {
       "id": "cantor-julia-gibbs-cylinder-measure-and-ahlfors-regularity",
       "file": "124_cantor_julia_gibbs_cylinder_measure_and_ahlfors_regularity.md",
-      "title": "第一百二十四章 Cantor Julia 的 Gibbs 圆柱概率与 Ahlfors 正则性"
+      "title": "第一百二十四章 Cantor Julia 集的 Gibbs 测度与 Ahlfors 正则性"
     },
     {
       "id": "green-measure-dimension-strict-gap-via-relative-entropy",
       "file": "125_green_measure_dimension_strict_gap_via_relative_entropy.md",
-      "title": "第一百二十五章 Green 测度维数的严格亏损与相对熵判据"
+      "title": "第一百二十五章 Green 平衡测度与 Julia 集的维数差及相对熵判据"
     },
     {
       "id": "cantor-julia-variational-pressure-unique-equilibrium",
       "file": "126_cantor_julia_variational_pressure_unique_equilibrium.md",
-      "title": "第一百二十六章 Cantor Julia 的压力变分原理与唯一平衡概率"
+      "title": "第一百二十六章 Cantor Julia 集的压力变分原理与平衡概率唯一性"
     },
     {
       "id": "cantor-julia-lyapunov-multifractal-legendre-spectrum",

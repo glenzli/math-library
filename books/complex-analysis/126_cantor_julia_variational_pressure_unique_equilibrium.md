@@ -1,8 +1,8 @@
-# 第一百二十六章 Cantor Julia 的压力变分原理与唯一平衡概率
+# 第一百二十六章 Cantor Julia 集的压力变分原理与平衡概率唯一性
 
 第123章利用长度压力零点确定实逃逸二次 Julia 集的维数，第124章构造不变遍历 Gibbs 测度，第125章通过相对熵证明 Green 测度维数严格小于集合维数。本章将相对熵论证推广至全体不变概率测度，建立压力变分原理、平衡概率的唯一性及压力函数的可微性，为下一章确定不同 Lyapunov 指数水平集的维数提供基础。
 
-## 126.1 将几何压力推广到所有实参数
+## 126.1 实参数的几何压力及 Gibbs 概率
 
 固定 $p(z)=z^2-c$，$c\ge3$，沿用二元符号空间 $\Sigma$、左移 $\sigma$、编码 $\pi_{\rm cod}$ 与归一化圆柱长度 $l_w$，以及畸变常数 $C\ge1$。对任意实数 $s$ 定义
 
@@ -38,7 +38,7 @@ $$
 \left|-\log l_w-\sum_{j=0}^{n-1}\phi(\sigma^j\omega)\right|\le\log C.
 $$
 
-## 126.2 不变概率的圆柱熵率
+## 126.2 不变概率的圆柱熵率及测度熵
 
 对 $\sigma$-不变 Borel 概率 $\eta$ 定义有限层熵和 Lyapunov 指数
 
@@ -67,7 +67,7 @@ $$
 
 这里的符号熵率亦等于该移位的 Kolmogorov–Sinai 测度熵。为此，设 $\mathcal Q_k$ 为长度 $k$ 的圆柱分割。由前 $n$ 个移位时刻所得原像分割的共同加细为 $\mathcal Q_{n+k-1}$，故 $\mathcal Q_k$ 的熵率等于 $h(\eta)$。这给出测度熵不小于 $h(\eta)$。反之对任一有限 Borel 分割 $\mathcal P=(P_1,\ldots,P_m)$ 及任意 $\delta>0$，由测度正则性可取紧集 $K_i\subset P_i$，使 $\eta(\Sigma\setminus\bigcup_i K_i)=d_0<\delta$。各非空紧集彼此分离；取 $k$ 足够大，使任何长度 $k$ 的圆柱最多与一个非空 $K_i$ 相交（圆柱直径在符号空间的一种相容度量下随 $k$ 一致趋零）。令二元标志 $R=\mathbf1_{\Sigma\setminus\bigcup_iK_i}$，则已知圆柱与 $R=0$ 时，$\mathcal P$ 标签由唯一相交的紧集确定；$R=1$ 时其条件熵至多为 $\log m$。因而链式熵不等式给 $H_\eta(\mathcal P\mid\mathcal Q_k)\le H_2(d_0)+d_0\log m$，其中 $H_2$ 为二元熵。由第117.4节的有限分割条件熵不等式及不变性，$h_\eta(\sigma,\mathcal P)\le h_\eta(\sigma,\mathcal Q_k)+H_\eta(\mathcal P\mid\mathcal Q_k)\le h(\eta)+H_2(d_0)+d_0\log m$。令 $\delta\downarrow0$，再对全部有限 Borel 分割取上确界，即得反向不等式，故两种定义在本系统中一致。
 
-## 126.3 变分原理和唯一性
+## 126.3 压力变分原理与平衡概率唯一性
 
 **定理（本 Cantor Julia 系统的压力变分原理）。** 对所有 $s\in\mathbb R$，
 
@@ -143,7 +143,7 @@ $$
 
 上述证明建立了 $C^1$ 正则性和严格凸性，但没有证明压力实解析或二阶导数处处为正。此类更强结论通常需要额外的转移算子估计。
 
-## 126.5 Lyapunov 指数的参数范围
+## 126.5 平衡概率的 Lyapunov 指数参数化
 
 定义
 
