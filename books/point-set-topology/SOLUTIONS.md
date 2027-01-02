@@ -150,7 +150,7 @@ $$
 
 <div data-mb-solution="products-sequence-limits-answer" data-mb-for="products-sequence-limits">
 
-**解答 7.1.** 取极限点的一个积基邻域，涉及有限多个坐标。每个受限坐标均有一个保证此后序列项满足条件的起始指标。取这些起始指标的最大值，便同时满足全部有限坐标条件。若基邻域不加坐标限制，它包含所有序列项。
+**解答 7.1.** 所给坐标极限组成积空间中的点（在给定极限点族下无须另作选择）。取该点的一个积基邻域，涉及有限多个坐标。每个受限坐标均有一个保证此后序列项满足条件的起始指标。取这些起始指标的最大值，便同时满足全部有限坐标条件。若基邻域不加坐标限制，它包含所有序列项。
 
 </div>
 
@@ -190,7 +190,7 @@ $$
 
 <div data-mb-solution="localcompact-rationals-answer" data-mb-for="localcompact-rationals">
 
-**解答 9.1.** 若存在紧邻域 $K$ 含有某个有理区间 $\mathbb Q\cap(a,b)$，则经包含映射得到的 $\mathbb R$ 中的子集 $K$ 紧且闭。由有理数稠密性，$K$ 必包含 $(a,b)$ 的所有实数，与 $K\subseteq\mathbb Q$ 矛盾。
+**解答 9.1.** 若某有理点有紧邻域 $K$，由相对拓扑可知 $K$ 必含该点的一个有理区间 $\mathbb Q\cap(a,b)$，则经包含映射得到的 $\mathbb R$ 中的子集 $K$ 紧且闭。由有理数稠密性，$K$ 必包含 $(a,b)$ 的所有实数，与 $K\subseteq\mathbb Q$ 矛盾。
 
 </div>
 
@@ -248,7 +248,7 @@ $$
 
 <div data-mb-solution="ascoli-incomplete-values-answer" data-mb-for="ascoli-incomplete-values">
 
-**解答 11.4.** 各常值函数在定义域任意两点的振荡均为零。给定 $\varepsilon>0$，指标充分大的 $q_n$ 都与某个固定尾项相距小于 $\varepsilon$，这是实数列的 Cauchy 性。再为剩余有限个取值分别增加一个球，就得到取值集的有限球覆盖。若有一致收敛子列，在固定点取值即得到在 $\mathbb Q$ 中有极限的子列。然而该子列在 $\mathbb R$ 中的极限必为 $\sqrt2$。因此取值集在 $\mathbb Q$ 中的闭包不紧，故逐点全有界性不足以保证函数族的相对紧致性。
+**解答 11.4.** 各常值函数在定义域任意两点的振荡均为零。给定 $\varepsilon>0$，指标充分大的 $q_n$ 都与某个固定尾项相距小于 $\varepsilon$，这是实数列的 Cauchy 性。再为剩余有限个取值分别增加一个球，就得到取值集的有限球覆盖。若有一致收敛子列，在固定点取值即得到在 $\mathbb Q$ 中有极限的子列。然而该子列在 $\mathbb R$ 中的极限必为 $\sqrt2\notin\mathbb Q$，与极限唯一性矛盾。故不存在所述一致收敛子列。若取值集在 $\mathbb Q$ 中的闭包紧，则其中的数列应有收敛子列，同样矛盾，故逐点全有界性不足以保证函数族的相对紧致性。
 
 </div>
 
