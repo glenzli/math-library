@@ -526,32 +526,32 @@
     {
       "id": "explicit-julia-periodic-point-equidistribution",
       "file": "103_explicit_julia_periodic_point_equidistribution.md",
-      "title": "第一百零三章　三个显式 Julia 模型中的周期点等分布"
+      "title": "第一百零三章　显式 Julia 动力系统的周期点等分布"
     },
     {
       "id": "global-bottcher-conjugacy-for-connected-filled-julia-sets",
       "file": "104_global_bottcher_conjugacy_for_connected_filled_julia_sets.md",
-      "title": "第一百零四章　连通填充 Julia 集的全局 Böttcher 共轭"
+      "title": "第一百零四章　连通填充 Julia 集外域的全局 Böttcher 共轭"
     },
     {
       "id": "external-radial-limits-harmonic-measure-and-log-potentials",
       "file": "105_external_radial_limits_harmonic_measure_and_log_potentials.md",
-      "title": "第一百零五章　外径向极限、不变调和测度与对数位势"
+      "title": "第一百零五章　外域径向极限、不变调和测度及对数位势"
     },
     {
       "id": "hardy-radial-grids-and-uniform-discrete-l2-bounds",
       "file": "106_hardy_radial_grids_and_uniform_discrete_l2_bounds.md",
-      "title": "第一百零六章　Hardy 解析函数的径向网格与一致离散 L² 界"
+      "title": "第一百零六章　Hardy 空间的径向网格与最优离散均方估计"
     },
     {
       "id": "connected-julia-exterior-backward-orbit-equidistribution",
       "file": "107_connected_julia_exterior_backward_orbit_equidistribution.md",
-      "title": "第一百零七章　连通 Julia 集的外域前像等分布"
+      "title": "第一百零七章　连通填充 Julia 集的逃逸点前像等分布"
     },
     {
       "id": "julia-global-log-potential-and-distributional-green-measure",
       "file": "108_julia_global_log_potential_and_distributional_green_measure.md",
-      "title": "第一百零八章　Julia 集边界上的全局对数位势与 Green 测度"
+      "title": "第一百零八章　Julia 边界测度的全局对数位势与分布 Green 测度"
     },
     {
       "id": "julia-equilibrium-log-energy-and-capacity",
