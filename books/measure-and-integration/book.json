@@ -166,32 +166,32 @@
     {
       "id": "decreasing-rearrangement-and-lorentz-spaces",
       "file": "31_decreasing_rearrangement_and_lorentz_spaces.md",
-      "title": "第三十一章　质量一样的函数，峰值分布也许完全不同"
+      "title": "第三十一章　递减重排、Hardy–Littlewood 不等式与 Lorentz 空间"
     },
     {
       "id": "k-functional-and-real-interpolation-of-lorentz-spaces",
       "file": "32_k_functional_and_real_interpolation_of_lorentz_spaces.md",
-      "title": "第三十二章　从可积分到有界之间，怎样用切分代价建立插值空间"
+      "title": "第三十二章　K 泛函与 Lorentz 空间的实插值"
     },
     {
       "id": "lorentz-holder-products-and-endpoint-pairings",
       "file": "33_lorentz_holder_products_and_endpoint_pairings.md",
-      "title": "第三十三章　弱可积的函数怎样与另一种函数安全配对"
+      "title": "第三十三章　Lorentz 空间的 Hölder 不等式与乘积估计"
     },
     {
       "id": "marcinkiewicz-weak-type-interpolation-and-endpoint",
       "file": "34_marcinkiewicz_weak_type_interpolation_and_endpoint.md",
-      "title": "第三十四章　两端只得到弱估计时，中间为什么能得到强估计"
+      "title": "第三十四章　Marcinkiewicz 插值定理与极大算子"
     },
     {
       "id": "symmetric-decreasing-rearrangement-and-polya-szego",
       "file": "35_symmetric_decreasing_rearrangement_and_polya_szego.md",
-      "title": "第三十五章　把峰值集中到中间，为什么梯度代价不会增加"
+      "title": "第三十五章　一维对称递减重排与 Pólya–Szegő 不等式"
     },
     {
       "id": "one-dimensional-talenti-comparison-for-dirichlet-problems",
       "file": "36_one_dimensional_talenti_comparison_for_dirichlet_problems.md",
-      "title": "第三十六章　给定同样的载荷分布，怎样比较整个 Dirichlet 解"
+      "title": "第三十六章　一维非线性 Dirichlet 问题与 Talenti 比较"
     },
     {
       "id": "convolution-rearrangement-and-oneil-inequality",

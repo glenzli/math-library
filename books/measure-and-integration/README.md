@@ -39,14 +39,14 @@
 29. [Orlicz 模量、Luxemburg 范数与 Orlicz 心空间](29_orlicz_modular_and_luxemburg_norm.md)
 30. [Orlicz 心空间的积分对偶与奇异泛函](30_orlicz_heart_integral_duals_and_singular_parts.md)
 
-31. [递减重排、Hardy–Littlewood 与 Lorentz 空间](31_decreasing_rearrangement_and_lorentz_spaces.md)
-32. [K 泛函及 Lorentz 实插值](32_k_functional_and_real_interpolation_of_lorentz_spaces.md)
+31. [递减重排、Hardy–Littlewood 不等式与 Lorentz 空间](31_decreasing_rearrangement_and_lorentz_spaces.md)
+32. [K 泛函与 Lorentz 空间的实插值](32_k_functional_and_real_interpolation_of_lorentz_spaces.md)
 
-33. [Lorentz 乘积、局部弱积分和端点配对](33_lorentz_holder_products_and_endpoint_pairings.md)
-34. [Marcinkiewicz 弱型到强型实插值](34_marcinkiewicz_weak_type_interpolation_and_endpoint.md)
+33. [Lorentz 空间的 Hölder 不等式与乘积估计](33_lorentz_holder_products_and_endpoint_pairings.md)
+34. [Marcinkiewicz 插值定理与极大算子](34_marcinkiewicz_weak_type_interpolation_and_endpoint.md)
 
-35. [一维对称递减重排、收缩性与 Pólya–Szegő](35_symmetric_decreasing_rearrangement_and_polya_szego.md)
-36. [一维非线性通量方程与 Talenti 比较](36_one_dimensional_talenti_comparison_for_dirichlet_problems.md)
+35. [一维对称递减重排与 Pólya–Szegő 不等式](35_symmetric_decreasing_rearrangement_and_polya_szego.md)
+36. [一维非线性 Dirichlet 问题与 Talenti 比较](36_one_dimensional_talenti_comparison_for_dirichlet_problems.md)
 
 37. [卷积之后最大的那些值，怎样由两个原函数控制](37_convolution_rearrangement_and_oneil_inequality.md)
 38. [分数积分提高多少可积性，两个临界指数又为何特殊](38_riesz_potentials_and_sharp_lorentz_endpoints.md)
