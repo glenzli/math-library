@@ -4,7 +4,7 @@
 
 ## 82.1 把面积搬到边界
 
-设 $\Omega\subset\mathbb C$ 有界，边界是正向的 $C^2$ Jordan 曲线，$f$ 在 $\overline\Omega$ 的邻域全纯。取 $dA=dx\,dy$。由于 $d\overline z\wedge dz=2i\,dx\wedge dy$，Green 公式给
+设 $\Omega\subset\mathbb C$ 为有界 Jordan 域，边界是一条正向的正则 $C^2$ Jordan 曲线，$f$ 在 $\overline\Omega$ 的邻域全纯。取 $dA=dx\,dy$。由于 $d\overline z\wedge dz=2i\,dx\wedge dy$，Green 公式给
 
 $$
 \int_\Omega f(z)\,dA(z)
@@ -23,7 +23,7 @@ $$
 
 ## 82.2 从外部 Cauchy 变换看求积点
 
-归一化面积 Cauchy 变换为
+后续围道积分使用贴近边界的外侧曲线：由边界为嵌入的正则 $C^2$ 闭曲线，法线局部坐标在充分小的双侧管状邻域内有效；紧性可使邻域宽度统一选定，且内、外侧平行曲线均为单闭曲线。故可在闭区域的任意给定开邻域内选取贴近边界的外侧围道。归一化面积 Cauchy 变换定义为
 
 $$
 C_\Omega(z)=\frac1\pi\int_\Omega \frac{dA(w)}{z-w}.
@@ -36,7 +36,7 @@ C_\Omega(z)=Q(z),\qquad
 Q(z)=\sum_j\sum_{k=1}^{m_j}\frac{c_{j,k}}{(z-a_j)^k}.
 $$
 
-反过来，若外部变换已知等于这样的有理式，取绕着 $\overline\Omega$ 的一条靠外曲线 $\Gamma$，仍留在 $f$ 的全纯邻域内。Cauchy 公式先给 $f(w)$，对面积积分并换序，便得到 $\int_\Omega f\,dA=(1/(2i))\oint_\Gamma f(z)C_\Omega(z)\,dz$，再求留数即恢复同一条求积公式。这里的 Jordan 边界假设确保可以沿外侧选这样一条曲线；有洞时，某个测试函数可能不允许把曲线包过那个洞。
+反过来，若外部变换已知等于这样的有理式（所有 $a_j$ 均在 $\Omega$ 内，且 $Q$ 没有多项式部分），取绕着 $\overline\Omega$ 的一条靠外曲线 $\Gamma$，仍留在 $f$ 的全纯邻域内。Cauchy 公式先给 $f(w)$，对面积积分并换序，便得到 $\int_\Omega f\,dA=(1/(2i))\oint_\Gamma f(z)C_\Omega(z)\,dz$，再求留数即恢复同一条求积公式。这里的 Jordan 边界假设确保可以沿外侧选这样一条曲线；有洞时，某个测试函数可能不允许把曲线包过那个洞。
 
 ## 82.3 为什么内部也能重建 Schwarz 函数
 
@@ -47,7 +47,14 @@ H(z)=\frac1{2\pi i}\oint_{\partial\Omega}
                       \frac{\overline w}{w-z}\,dw,\qquad z\in\Omega.
 $$
 
-把 Green 公式用于去掉 $z$ 周围小圆后的区域，小圆项趋向 $\overline z$，给出 $\overline z=H(z)+C_\Omega(z)$。因此 $H$ 连续延到边界，且令 $S=H+Q$，它在内部亚纯，并在边界满足 $S=\overline z$。其内部极部就是 $Q$ 的极部，$H$ 只补齐没有极点的部分。三种读法于是连成一条链：边界共轭的亚纯延拓、面积积分的有限求积、外部 Cauchy 变换的有理性。
+取小圆 $B(z,\varepsilon)\subset\Omega$，在挖去它的区域上应用 Green 公式（内圆在该区域的边界中取负向），得到
+
+$$
+H(z)-\frac1{2\pi i}\oint_{|w-z|=\varepsilon}\frac{\overline w}{w-z}\,dw
+=\frac1\pi\int_{\Omega\setminus B(z,\varepsilon)}\frac{dA(w)}{w-z}.
+$$
+
+这里小圆积分按正向书写，代入 $w=z+\varepsilon e^{it}$ 即等于 $\overline z$；右边因核的局部绝对可积性，趋于 $-C_\Omega(z)$。因此 $\overline z=H(z)+C_\Omega(z)$。因此 $H$ 连续延到边界，且令 $S=H+Q$，它在内部亚纯，并在边界满足 $S=\overline z$。其内部极部就是 $Q$ 的极部，$H$ 只补齐没有极点的部分。三种读法于是连成一条链：边界共轭的亚纯延拓、面积积分的有限求积、外部 Cauchy 变换的有理性。
 
 ## 82.4 习题
 

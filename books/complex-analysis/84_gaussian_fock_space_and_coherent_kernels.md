@@ -12,7 +12,7 @@ $$
 \|F\|_\alpha^2=\frac{\alpha}{\pi}\int_\mathbb C |F(z)|^2e^{-\alpha|z|^2}dA(z)<\infty\right\}.
 $$
 
-内积在第一个变量上线性。若 $F(z)=\sum_{n\ge0}a_n z^n$，圆上的幂函数正交给出径向积分恒等式
+在此空间中定义内积 $\langle F,G\rangle_\alpha=(\alpha/\pi)\int_{\mathbb C}F(z)\overline{G(z)}e^{-\alpha|z|^2}\,dA(z)$，取第一个变量线性的约定。该积分由 Cauchy–Schwarz 不等式绝对收敛，其诱导的范数即上述加权范数。若 $F(z)=\sum_{n\ge0}a_n z^n$，圆上的幂函数正交给出径向积分恒等式
 
 $$
 \|F\|_\alpha^2
@@ -39,7 +39,7 @@ $$
 K_w(z)=\sum_{n=0}^\infty \overline{e_n(w)}e_n(z)=e^{\alpha z\overline w}.
 $$
 
-由系数内积得 $F(w)=\langle F,K_w\rangle_\alpha$，而 $\|K_w\|_\alpha^2=K_w(w)=e^{\alpha|w|^2}$，所以
+由于 $\sum_n |e_n(w)|^2=e^{\alpha|w|^2}<\infty$，归一基系数 $\overline{e_n(w)}$ 平方可和，故 $K_w\in\mathcal F_\alpha^2$。再由 Cauchy–Schwarz 不等式知系数配对绝对收敛，并由系数内积得 $F(w)=\langle F,K_w\rangle_\alpha$，而 $\|K_w\|_\alpha^2=K_w(w)=e^{\alpha|w|^2}$，所以
 
 $$
 |F(w)|\le e^{\alpha|w|^2/2}\|F\|_\alpha.
@@ -89,7 +89,7 @@ $$
 
 ## 84.4 与另外两个全纯空间的区别
 
-在单位圆盘上的 Hardy 空间中，系数范数不带阶乘；单位圆 Bergman 空间的系数范数则有 $1/(n+1)$。这里的 $n!/\alpha^n$ 来自对整个径向半轴积分，而不是边界或固定圆盘；写成归一基时，核因此变成指数。下一章把这些单项式与实轴上同样具有 Gauss 权的 Hermite 基一一对应。
+在单位圆盘上的平方可积 Hardy 空间 $H^2$ 中，系数范数平方不带额外权重；采用面积归一化 $dA/\pi$ 的 Bergman 空间 $A^2$ 的系数范数平方则带有 $1/(n+1)$ 的权重。这里的 $n!/\alpha^n$ 来自对整个径向半轴积分，而不是边界或固定圆盘；写成归一基时，核因此变成指数。下一章把这些单项式与实轴上同样具有 Gauss 权的 Hermite 基一一对应。
 
 ## 84.5 习题
 

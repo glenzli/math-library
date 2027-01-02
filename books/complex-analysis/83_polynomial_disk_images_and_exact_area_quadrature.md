@@ -12,7 +12,7 @@ $$
  =\int_{\mathbb D}g(w)\overline{\phi'(w)}\,dA(w).
 $$
 
-在单位圆盘上，幂函数 $w^k$ 的正交公式为 $\int w^j\overline w^{\,k}\,dA=\pi\delta_{jk}/(k+1)$。将 $\overline{\phi'}=\sum_{k=0}^{m-1}(k+1)\overline a_{k+1}\overline w^{\,k}$ 代入，正交范数消去系数 $k+1$，给出
+由于 $f$ 在 $\overline\Omega$ 的邻域全纯，且 $\phi$ 将闭单位圆盘映入该邻域，紧性和连续性保证 $g$ 在一个半径略大于一的圆盘上仍全纯。其 Taylor 级数在闭单位圆盘绝对一致收敛，故可以逐项进行下述积分。在单位圆盘上，幂函数 $w^k$ 的正交公式为 $\int w^j\overline w^{\,k}\,dA=\pi\delta_{jk}/(k+1)$。将 $\overline{\phi'}=\sum_{k=0}^{m-1}(k+1)\overline a_{k+1}\overline w^{\,k}$ 代入，正交范数消去系数 $k+1$，给出
 
 $$
 \int_\Omega f(z)\,dA(z)
@@ -23,7 +23,7 @@ $$
 
 ## 83.2 看见同一个极点
 
-在单位圆上 $\overline w=w^{-1}$，故 $z=\phi(w)$ 的边界共轭为 $\overline{\phi(w)}=\sum_{j=0}^m\overline a_j w^{-j}$。$\phi$ 在圆盘内的反函数 $w=\psi(z)$ 全纯，于是
+在单位圆上 $\overline w=w^{-1}$，故 $z=\phi(w)$ 的边界共轭为 $\overline{\phi(w)}=\sum_{j=0}^m\overline a_j w^{-j}$。由 $\phi$ 在闭单位圆盘的一个邻域单叶，且其导数处处非零，反函数 $w=\psi(z)$ 可全纯定义在包含 $\overline\Omega$ 的开邻域上；在目标边界上亦取相应的源圆周值。于是
 
 $$
 S(z)=\overline a_0+\sum_{j=1}^m\overline a_j\,\psi(z)^{-j}
