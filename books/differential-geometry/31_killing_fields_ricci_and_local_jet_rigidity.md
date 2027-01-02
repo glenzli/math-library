@@ -1,8 +1,8 @@
-# 第三十一章　负 Ricci 曲率为什么排斥连续的等距转动
+# 第三十一章　Killing 场、Ricci 曲率与一阶初值唯一性
 
 Killing 场是局部等距变换的无穷小生成元。本章建立 Killing 场的二阶微分恒等式及其积分形式，研究非正 Ricci 曲率对闭流形上 Killing 场的限制，并利用 Jacobi 场证明 Killing 场的一阶初值唯一性。与上一章调和一形式的 Bochner 恒等式相比，此处积分恒等式中 Ricci 项的符号相反。
 
-## 31.1 等距运动的瞬时方程
+## 31.1　Killing 方程与局部等距流
 
 设 $(M,g)$ 为连通黎曼流形，暂不要求紧。一个光滑向量场 $X$ 若满足 $\mathcal L_Xg=0$，称为 **Killing 场**。若 $\Phi_t$ 为它的局部流，则
 $$
@@ -22,7 +22,7 @@ $$
 $$
 因此 $\nabla X$ 在每一点都是斜对称的线性映射。以正交基取迹，并由 (30.1) 的点态余微分公式 $\delta\alpha=-\sum_i\nabla_i\alpha_i$，得 $\delta\alpha=0$。这里公式本身不需要紧性；在非紧情形可用紧支集形式定义形式伴随。这并不蕴含 $d\alpha=0$，因为 $d\alpha$ 由 $\nabla\alpha$ 的反对称部分决定。
 
-## 31.2 和调和条件相反的积分符号
+## 31.2　Killing–Bochner 恒等式
 
 **定理 31.1（Killing–Bochner 恒等式）。** 令 $X$ 为 Killing 场，$\alpha=X^\flat$，采用[第三十章](30_bochner_identity_and_harmonic_one_forms.md)的一形式 Laplace 号约定，则
 $$
@@ -45,15 +45,15 @@ $$
 $$
 交换最后一式的求导次序。因迹与协变导数由度量相容性可交换，$\sum_i\nabla_j\nabla_i\alpha_i=0$ 来自 $\delta\alpha=0$，余下的协变导数交换子由 (30.4) 等于 $\operatorname{Ric}(e_j,X)$，即得粗糙 Laplace 恒等式。再由 (30.2) 得 Hodge 恒等式；对粗糙 Laplace 恒等式作积分配对即得 (31.3)，其中利用度量换指标保持 $\nabla$ 的范数。
 
-**推论 31.2（非正 Ricci 的等距速度）。** 在连通定向闭流形上，若 $\operatorname{Ric}\le0$，全部 Killing 场都是平行场。若在某一点 $\operatorname{Ric}$ 负定，则没有非零 Killing 场。
+**推论 31.2（非正 Ricci 曲率下的 Killing 场）。** 在连通定向闭流形上，若 $\operatorname{Ric}\le0$，全部 Killing 场都是平行场。若在某一点 $\operatorname{Ric}$ 负定，则没有非零 Killing 场。
 
 **证明。** (31.3) 左侧非负而右侧非正，因此均为零。由左侧为零得 $\nabla X=0$；右侧为零结合连续性及 $\operatorname{Ric}(X,X)\le0$，知该函数处处为零。若 Ricci 在某点负定，则 $X$ 在该点取零值，沿任意光滑路径的平行移动均保持零向量，由流形连通从而分段光滑路径连通，知其处处为零。反之，任何平行向量场均满足 (31.1)，故非正 Ricci 情形下 Killing 场空间恰为平行向量场空间。
 
 该推论只限制由 Killing 场生成的等距变换族，并不排除离散等距变换。在平坦环面上，Killing 场均来自平移；某些平坦环面另有离散的旋转等距变换，但相应欧氏旋转的无穷小生成元通常不能下降为环面上的向量场。
 
-## 31.3 给一点的速度和转轴，就固定整个场
+## 31.3　Killing 场的一阶初值唯一性
 
-**定理 31.3（一阶喷流决定 Killing 场）。** 若 $M$ 连通，固定 $p\in M$，则 Killing 场由 $X(p)$ 和斜对称线性映射 $(\nabla X)_p$ 唯一决定。其空间的维数至多
+**定理 31.3（Killing 场的一阶初值唯一性）。** 若 $M$ 连通，固定 $p\in M$，则 Killing 场由 $X(p)$ 和斜对称线性映射 $(\nabla X)_p$ 唯一决定。其空间的维数至多
 $$
 n+\frac{n(n-1)}2=\frac{n(n+1)}2 .
 \tag{31.4}

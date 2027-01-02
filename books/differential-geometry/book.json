@@ -166,32 +166,32 @@
     {
       "id": "killing-fields-ricci-and-local-jet-rigidity",
       "file": "31_killing_fields_ricci_and_local_jet_rigidity.md",
-      "title": "第三十一章　负 Ricci 曲率为什么排斥连续的等距转动"
+      "title": "第三十一章　Killing 场、Ricci 曲率与一阶初值唯一性"
     },
     {
       "id": "constant-negative-curvature-geodesic-flow-jacobi-splitting",
       "file": "32_constant_negative_curvature_geodesic_flow_jacobi_splitting.md",
-      "title": "第三十二章　测地线互相远离时，为什么仍有一半扰动会收缩"
+      "title": "第三十二章　常负曲率测地流的 Jacobi 稳定分裂"
     },
     {
       "id": "pinched-negative-curvature-surface-anosov-via-riccati",
       "file": "33_pinched_negative_curvature_surface_anosov_via_riccati.md",
-      "title": "第三十三章　曲率沿路变化时，怎样找到一直收缩的方向"
+      "title": "第三十三章　夹挤负曲率曲面上的 Anosov 测地流"
     },
     {
       "id": "parallel-hypersurfaces-and-symmetric-tube-volume",
       "file": "34_parallel_hypersurfaces_and_symmetric_tube_volume.md",
-      "title": "第三十四章　沿法向推出一层薄壳，为什么三次项记着曲面的拓扑"
+      "title": "第三十四章　欧氏平行超曲面与对称管体积"
     },
     {
       "id": "curve-normal-disks-and-exact-tube-centroids",
       "file": "35_curve_normal_disks_and_exact_tube_centroids.md",
-      "title": "第三十五章　把一根闭曲线包进圆管，体积和重心为什么都不数弯曲次数"
+      "title": "第三十五章　闭曲线的法圆盘束与管体积、重心"
     },
     {
       "id": "space-form-parallel-jacobi-and-surface-tubes",
       "file": "36_space_form_parallel_jacobi_and_surface_tubes.md",
-      "title": "第三十六章　空间本身也弯曲时，薄壳体积怎样分辨环境曲率与曲面拓扑"
+      "title": "第三十六章　常曲率环境中的法向 Jacobi 场与曲面管体积"
     },
     {
       "id": "higher-codimension-tube-and-scalar-curvature",
