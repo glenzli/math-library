@@ -6,6 +6,8 @@
 
 沿用第七十章的常曲率环境 $\kappa$、维数 $m\ge2$、双侧极小超曲面及形算子 $A$。写 $a=|A|=\sqrt S$。先在 $a>0$ 的一点计算，选该点的正交规范主标架，满足 $A_{ij}=\lambda_i\delta_{ij}$。记 $T_{ijk}=\nabla_k A_{ij}$。Codazzi 与 $A$ 的对称性给 $T$ 的三个指标全对称，迹零条件求导给 $\sum_i T_{iik}=0$。
 
+在该点 $a>0$ 时范数光滑，故可用真实的协变导数计算 $\partial_k a$。选主标架仅用于固定点的代数计算，不要求在邻域内对角化或对主曲率函数求导。
+
 对于每个固定 $k$，记 $x_i=T_{iik}$，则
 $$
  \partial_k a=\frac{\sum_i\lambda_i x_i}{a},
@@ -32,6 +34,8 @@ $$
 $$
 式 (72.1) 称为精细 Kato 不等式，系数 $1+2/m$ 由迹零约束和全对称指标的重数确定，而非额外的曲率正性条件。后面的习题将证明该系数相对于所用点态代数假设是锐的。
 
+所有估计只用迹零向量上的 Cauchy–Schwarz 以及 $T$ 的全对称性；三个指标两两不同时的项被舍弃。因此习题给出的代数等号例只能说明所用代数约束下的最优系数，不自动证明所有这样的点态数据可实现于实际极小超曲面。
+
 ## 72.2 消化 Simons 方程中的梯度项
 
 在 $a>0$ 的开集上，$\tfrac12\Delta a^2=a\Delta a+|\nabla a|^2$。由 (70.3) 与 (72.1)，
@@ -40,6 +44,8 @@ $$
  \tag{72.2}
 $$
 为了在后续积分中不避开 $a=0$ 的点，令 $a_\epsilon=\sqrt{S+\epsilon^2}$，其中 $\epsilon>0$。在 $a>0$ 处，$\nabla a_\epsilon=(a/a_\epsilon)\nabla a$；在 $a=0$ 处，$\nabla S=2\langle\nabla A,A\rangle=0$，故 $\nabla a_\epsilon=0$。这样 (72.1) 的右侧可在全流形改成 $\nabla a_\epsilon$，而 $\tfrac12\Delta(a_\epsilon^2)=\tfrac12\Delta S$。故有全局光滑不等式
+
+在 $a>0$ 处，$|\nabla a_\epsilon|\le|\nabla a|$；而 $a=0$ 处 $\nabla a_\epsilon=0$。故全局仍有 $|\nabla A|^2\ge(1+2/m)|\nabla a_\epsilon|^2$，将此代入 $\tfrac12\Delta S=a_\epsilon\Delta a_\epsilon+|\nabla a_\epsilon|^2$ 即为 (72.3)。
 $$
  a_\epsilon\Delta a_\epsilon
    \ge\frac2m|\nabla a_\epsilon|^2+m\kappa S-S^2 .
@@ -62,6 +68,8 @@ $$
  \widehat K=a^{-1}\left(K-\tfrac12\Delta_g\log a\right)=0 .
 $$
 因此重新定标的度量局部平坦。当环境为 Euclidean 空间时，$K=-a^2/2<0$，(72.4) 等价于 $\Delta\log(-K)=4K$。这是由极小条件导出的 Ricci 型条件，刻画原曲面度量与局部平坦度量之间的精确保角关系。当 $a=0$ 时，$\widehat g$ 退化，不再为 Riemann 度量，故上述平坦性结论仅适用于非零曲率范数的开集。
+
+这只是一条局部平坦性恒等式，并不保证 $\widehat g$ 在非零集上完备或全局等距于某一平坦区域；在零集附近，它的退化及拓扑结构需另行分析。
 
 ## 习题
 
@@ -91,7 +99,7 @@ $$
 
 <div data-mb-exercise="ch72-ex05">
 
-**练习 72.5。** 在 Euclidean 空间的极小超曲面上，证明单位法向 $n$ 满足 $\Delta_g n=-|A|^2 n$。若存在一个常环境向量 $b$ 使 $w=\langle n,b\rangle>0$ 处处成立，再证明对任意紧支撑光滑实函数 $\phi$，
+**练习 72.5。** 在 Euclidean 空间的极小超曲面上，证明单位法向 $n$ 满足 $\Delta_g n=-|A|^2 n$。若存在一个常环境向量 $b$ 使 $w=\langle n,b\rangle>0$ 处处成立，再证明对任意内部紧支撑光滑实函数 $\phi$，
 $$
  \int_M(|\nabla\phi|^2-|A|^2\phi^2)\,dV_g
        =\int_M w^2|\nabla(\phi/w)|^2\,dV_g\ge0 .

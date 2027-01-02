@@ -29,6 +29,8 @@ $$
                           -\nabla_{\nabla_{e_k}e_k}A\bigr).
 $$
 在任一点，取该点联络系数为零的正交规范标架，并在该点对角化 $A_{ij}=\lambda_i\delta_{ij}$。用 $\nabla_k$ 简记 $\nabla_{e_k}$，二阶导数按张量的协变导数理解。Codazzi 与前一节的散度等式依次给
+
+这里的二阶协变导数包括对一阶导数张量的导数，不是把在选定点对角化的矩阵分量当作邻域内常数。用 $\nabla_k\nabla_i A_{kj}$ 表示相应二阶缩并时，度量相容性允许先进行 $k$ 指标缩并；散度为零使 $\sum_k\nabla_i\nabla_k A_{kj}=0$。
 $$
  \begin{aligned}
  (\Delta A)_{ij}
@@ -47,6 +49,8 @@ $$
 这是第十章曲率交换公式在二阶协变张量上的表达。对 $A(Y,Z)$ 作协变导数交换时，标量项的曲率作用为零，两个输入向量分别接受曲率作用；移至张量项后即出现两个负号。
 
 在承载主方向的正交标架中，Gauss 方程给 $K_{ki}=\kappa+\lambda_k\lambda_i$（$k\ne i$），并且
+
+当 $k=i$ 时，曲率作用为零，以下截面曲率表达式仅对 $k\ne i$ 使用；最终求和补上相应的零项即可。
 $$
  R^M(e_k,e_i)e_j=K_{ki}(\delta_{ij}e_k-\delta_{kj}e_i).
 $$
@@ -59,6 +63,8 @@ $$
  \end{aligned}
 $$
 求和可补上 $k=i$ 的零项。于是得到不依赖主标架的张量恒等式
+
+具体地，环境曲率项的和为 $\kappa(m\lambda_i-\sum_k\lambda_k)=m\kappa\lambda_i$，二次主曲率乘积项的和为 $\lambda_i^2\sum_k\lambda_k-\lambda_i\sum_k\lambda_k^2=-S\lambda_i$。因此没有假设任何主曲率为常数。
 $$
  \boxed{\Delta A=(m\kappa-|A|^2)A.}
  \tag{70.2}
@@ -75,6 +81,8 @@ $$
 $$
 
 这是极小超曲面中的 Simons 恒等式。在闭连通浸入上积分没有边界项，因此
+
+无边界紧流形上散度积分为零，故 $\int_M\Delta S=0$。若流形具有边界，则会产生 $\int_{\partial M}\partial_\nu S$；若非紧，则需另外控制截断或无穷远项，不能直接使用 (70.4)。
 $$
  \int_M|\nabla A|^2\,dV_g
       =\int_M S(S-m\kappa)\,dV_g .
