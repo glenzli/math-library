@@ -236,32 +236,32 @@
     {
       "id": "gershgorin-disks-and-diagonal-scaling",
       "file": "43_gershgorin_disks_and_diagonal_scaling.md",
-      "title": "第四十三章　Gershgorin 圆盘：从逐行误差估计定位矩阵的特征值"
+      "title": "第四十三章　Gershgorin 圆盘定理与对角相似缩放"
     },
     {
       "id": "adapted-matrix-norms-and-spectral-radius",
       "file": "44_adapted_matrix_norms_and_spectral_radius.md",
-      "title": "第四十四章　改变坐标长度如何逼近谱半径：矩阵幂的增长与收敛"
+      "title": "第四十四章　适配矩阵范数、谱半径与矩阵幂"
     },
     {
       "id": "matrix-exponentials-and-constant-linear-systems",
       "file": "45_matrix_exponentials_and_constant_linear_systems.md",
-      "title": "第四十五章　矩阵指数：从幂级数到 Jordan 块和常系数方程"
+      "title": "第四十五章　矩阵指数与常系数线性微分方程"
     },
     {
       "id": "matrix-logarithms-and-branch-uniqueness",
       "file": "46_matrix_logarithms_and_branch_uniqueness.md",
-      "title": "第四十六章　矩阵对数：幂零尾项、指数分支与唯一性"
+      "title": "第四十六章　矩阵对数的存在性与主对数唯一性"
     },
     {
       "id": "matrix-commutants-and-jordan-intertwiners",
       "file": "47_matrix_commutants_and_jordan_intertwiners.md",
-      "title": "第四十七章　与给定矩阵交换的所有矩阵：从 Jordan 链逐块计算"
+      "title": "第四十七章　矩阵交换子代数与 Jordan 块交织"
     },
     {
       "id": "single-matrix-bicommutant-and-cyclic-criterion",
       "file": "48_single_matrix_bicommutant_and_cyclic_criterion.md",
-      "title": "第四十八章　双交换子定理：为什么与所有对称变换都交换就只剩矩阵多项式"
+      "title": "第四十八章　单矩阵双交换子定理与循环算子"
     },
     {
       "id": "sylvester-equations-and-spectral-separation",
