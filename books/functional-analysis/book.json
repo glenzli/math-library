@@ -496,17 +496,17 @@
     {
       "id": "banach-lattices-positive-functionals-and-dual-modulus",
       "file": "97_banach_lattices_positive_functionals_and_dual_modulus.md",
-      "title": "第九十七章　Banach 格、正算子与对偶模的构造"
+      "title": "第九十七章　Banach 格、正线性算子与对偶格"
     },
     {
       "id": "order-continuous-lattice-norms-and-disjoint-sequences",
       "file": "98_order_continuous_lattice_norms_and_disjoint_sequences.md",
-      "title": "第九十八章　格范数的序连续性与不交向量列"
+      "title": "第九十八章　Banach 格的序列序连续性与不交序列"
     },
     {
       "id": "principal-bands-and-positive-order-projections",
       "file": "99_principal_bands_and_positive_order_projections.md",
-      "title": "第九十九章　主带与正序投影"
+      "title": "第九十九章　主带与主带投影"
     },
     {
       "id": "principal-ideals-order-unit-norms-and-weak-units",
@@ -521,7 +521,7 @@
     {
       "id": "kakutani-am-space-representation-and-lattice-maps",
       "file": "102_kakutani_am_space_representation_and_lattice_maps.md",
-      "title": "第一百零二章　Kakutani 序单位 AM 空间表示与格映射"
+      "title": "第一百零二章　Kakutani 表示定理与保单位格同态"
     },
     {
       "id": "al-spaces-positive-norm-functionals-and-finite-l1-representation",
