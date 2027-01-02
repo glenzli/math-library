@@ -53,7 +53,7 @@ $$
 
 当 $\mathcal H^i=0$ 时，$\Delta$ 可逆，$G$ 就是通常的 $\Delta^{-1}$；当存在非零调和方向时，应使用伪逆；此时不能假定 $\Delta$ 可逆。
 
-由相同的投影分解还可得 $\Delta y=x$ 的最小范数解判据。因为 $\operatorname{im}\Delta=(\ker\Delta)^\perp=(\mathcal H^i)^\perp$，故方程有解当且仅当 $x_H=0$；在此条件下最小范数解恰为 $Gx$。若 $x_H\ne0$，则无法精确求解该方程，但 $Gx$ 仍是最小残差、最小范数的解，方程残差 $x-\Delta Gx$ 等于 $x_H$。
+由相同的投影分解还可得 $\Delta y=x$ 的最小范数解判据。因为 $\operatorname{im}\Delta=(\ker\Delta)^\perp=(\mathcal H^i)^\perp$，故方程有解当且仅当 $x_H=0$；在此条件下最小范数解恰为 $Gx$。若 $x_H\ne0$，则方程不可解，但 $Gx$ 仍是唯一最小范数最小二乘解。事实上，对任意 $y$，有 $\|x-\Delta y\|^2=\|x-x_H-\Delta y\|^2+\|x_H\|^2$，因为第一项对应的向量属于 $\operatorname{im}\Delta$，与 $x_H$ 正交。第一项的最小值为零，由 $\Delta Gx=x-x_H$ 实现，全部最小二乘解恰为 $Gx+\mathcal H^i$；由于 $Gx\perp\mathcal H^i$，其中仅 $Gx$ 的范数最小，残差 $x-\Delta Gx$ 等于 $x_H$。
 
 ## 156.3 最近闭向量与调和代表
 

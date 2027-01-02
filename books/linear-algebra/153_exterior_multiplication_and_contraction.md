@@ -118,6 +118,6 @@ $$
 
 <div data-mb-exercise="ch153-ex05">
 
-**153.5** 对任意内积向量 $v\ne0$ 和每个外向量 $\omega\in\mathcal E$，证明 $\|\epsilon_v\omega\|^2+\|\iota_{v^\flat}\omega\|^2=\|v\|^2\|\omega\|^2$，解释这一恒等式与互补投影之间的联系。
+**153.5** 在本节的实内积空间中，对任意向量 $v\ne0$ 和每个外向量 $\omega\in\mathcal E$，证明 $\|\epsilon_v\omega\|^2+\|\iota_{v^\flat}\omega\|^2=\|v\|^2\|\omega\|^2$，解释这一恒等式与互补投影之间的联系。
 
 </div>
