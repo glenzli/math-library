@@ -74,7 +74,14 @@ V=\sup_{\phi_i+\psi_j\le c_{ij}}
 \left(\sum_i a_i\phi_i+\sum_j b_j\psi_j\right).}
 $$
 
-这里只需此上确界版本；在后章的度量成本情形还会直接证明归一化价格的最优值能达到。一般有限运输的对偶可进一步由线性规划理论取得最大值。
+有限成本下，上确界也确实达到，而不必另引线性规划对偶实现定理。给任意可行价格 $(\phi,\psi)$，依次令
+
+$$
+\widehat\phi_i=\min_j(c_{ij}-\psi_j),\qquad
+\widehat\psi_j=\min_i(c_{ij}-\widehat\phi_i).
+$$
+
+第一步给 $\widehat\phi_i\ge\phi_i$ 且 $\widehat\phi_i+\psi_j\le c_{ij}$，第二步于是给 $\widehat\psi_j\ge\psi_j$，新价格仍可行且目标不减。记 $M=\max_{i,j}|c_{ij}|$，比较第一式在任意两行的最小值，得 $|\widehat\phi_i-\widehat\phi_1|\le2M$。从每个 $\widehat\phi_i$ 减去 $\widehat\phi_1$，并在每个 $\widehat\psi_j$ 加回该常数，两边缘质量相等保证目标值不变；第二式仍保持。归一化后分别有 $|\widehat\phi_i|\le2M$、$|\widehat\psi_j|\le3M$。将此构造用于目标趋于 $V$ 的一列可行价格，归一化价格落在固定有限维紧盒中，抽取收敛子列。极限保持可行性，目标由连续性等于 $V$。因此上式的 $\sup$ 可以换为 $\max$，即使边缘含零质量点也成立。
 
 ## 75.3 互补松弛条件与有限运输实例
 
