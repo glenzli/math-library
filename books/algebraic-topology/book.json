@@ -167,32 +167,32 @@
     {
       "id": "thom-class-euler-class-and-integral-gysin-sequence",
       "file": "31_thom_class_euler_class_and_integral_gysin_sequence.md",
-      "title": "第三十一章　球面束的 Euler 类怎样进入长正合列"
+      "title": "第三十一章　Thom 同构、Euler 类与 Gysin 序列"
     },
     {
       "id": "lens-spaces-cohomology-and-bockstein-multiplication",
       "file": "32_lens_spaces_cohomology_and_bockstein_multiplication.md",
-      "title": "第三十二章　透镜空间的整数挠元和模二杯平方"
+      "title": "第三十二章　透镜空间的整数与模二上同调环"
     },
     {
       "id": "alexander-whitney-and-simplicial-shuffle-maps",
       "file": "33_alexander_whitney_and_simplicial_shuffle_maps.md",
-      "title": "第三十三章　一个积单纯形怎样切开，两条链又怎样洗牌"
+      "title": "第三十三章　Alexander–Whitney 映射与单纯洗牌映射"
     },
     {
       "id": "eilenberg-zilber-homotopy-and-graded-commutativity",
       "file": "34_eilenberg_zilber_homotopy_and_graded_commutativity.md",
-      "title": "第三十四章　给折线与对角线填出一份自然链同伦"
+      "title": "第三十四章　Eilenberg–Zilber 链同伦与杯积分次交换律"
     },
     {
       "id": "simplicial-cocycle-models-and-cohomology-representability",
       "file": "35_simplicial_cocycle_models_and_cohomology_representability.md",
-      "title": "第三十五章　一份余循环为什么可以看成一张单纯映射"
+      "title": "第三十五章　余循环的单纯表示与 Eilenberg–Mac Lane 模型"
     },
     {
       "id": "cochain-fibrations-and-explicit-coboundary-torsors",
       "file": "36_cochain_fibrations_and_explicit_coboundary_torsors.md",
-      "title": "第三十六章　每个单纯形都能提升，为什么整个空间未必有截面"
+      "title": "第三十六章　上链纤维化与余边界挠子"
     },
     {
       "id": "two-stage-postnikov-models-and-loop-transport",
