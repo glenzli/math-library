@@ -23,7 +23,7 @@
 15. [群代数与表示](15_group_algebras_and_representations.md)
 16. [交换子、派生列与可解群](16_commutators_derived_series_and_solvable_groups.md)
 17. [中心列和有限素数幂阶群](17_central_series_and_finite_p_groups.md)
-18. [核和商相同，群的乘法还可能在哪里不同](18_abelian_kernel_extensions_and_factor_sets.md)
+18. [阿贝尔核群扩张与因子集](18_abelian_kernel_extensions_and_factor_sets.md)
 19. [循环商的全部乘法障碍只是一项幂](19_cyclic_quotient_extensions_and_norm_maps.md)
 20. [哪些元素拿来当生成元也没有用](20_frattini_quotient_and_burnside_basis.md)
 21. [看见所有生成方向，为什么还看不见所有自同构](21_p_group_automorphisms_and_lifted_bases.md)
