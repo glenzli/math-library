@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="390" viewBox="0 0 680 390" role="img" aria-label="Berger 三球面的水平和混合截面曲率随竖直尺度平方变化">
+<title>Berger 三球面的截面曲率与竖直尺度</title>
+<rect width="680" height="390" fill="white"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<rect x="241.666667" y="48" width="83.333333" height="284" fill="#fae8d4"/>
+<g stroke="#dde4ea" stroke-width="1"><path d="M75 78H575 M75 120H575 M75 204H575 M75 246H575 M75 288H575 M75 330H575"/></g>
+<path d="M75 48V332 M75 162H600" stroke="#263548" stroke-width="1.5" fill="none"/>
+<g font-size="14" text-anchor="end"><text x="65" y="83">4</text><text x="65" y="125">2</text><text x="65" y="167">0</text><text x="65" y="209">−2</text><text x="65" y="251">−4</text><text x="65" y="293">−6</text><text x="65" y="335">−8</text></g>
+<g font-size="14" text-anchor="middle"><text x="75" y="350">0</text><text x="200" y="350">1</text><text x="241.666667" y="350">4/3</text><text x="325" y="350">2</text><text x="450" y="350">3</text><text x="575" y="350">4</text></g>
+<path d="M200 48V332 M241.666667 48V332 M325 48V332" stroke="#a9b2bc" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M75 78L575 330" fill="none" stroke="#be682d" stroke-width="3"/>
+<path d="M75 162L575 78" fill="none" stroke="#16766f" stroke-width="3"/>
+<circle cx="75" cy="78" r="4" fill="white" stroke="#be682d" stroke-width="1.8"/>
+<circle cx="75" cy="162" r="4" fill="white" stroke="#16766f" stroke-width="1.8"/>
+<circle cx="200" cy="141" r="4" fill="#263548"/><circle cx="241.666667" cy="162" r="4" fill="#be682d"/>
+<text x="583" y="75" fill="#16766f">混合</text><text x="581" y="330" fill="#be682d">水平</text>
+<text x="75" y="27" font-weight="600">截面曲率 K</text>
+<text x="617" y="376" text-anchor="end">s=ε²</text>
+<text x="388" y="23" font-size="14" fill="#be682d">水平：4−3s</text>
+<text x="524" y="23" font-size="14" fill="#16766f">混合：s</text>
+<path d="M283.333333 56 L345 45 H423" stroke="#8e642f" stroke-width="1.2" fill="none"/>
+<text x="429" y="46" font-size="14" fill="#8e642f">水平负且 Ricci 正</text>
+</g></svg>

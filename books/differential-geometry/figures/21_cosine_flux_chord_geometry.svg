@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="390" viewBox="0 0 680 390" role="img" aria-label="圆盘入射弦、法向夹角与有号偏移">
+<title>圆盘弦的通量抽样参数</title>
+<rect width="680" height="390" fill="#fff"/>
+<defs><marker id="ray" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#365da6"/></marker></defs>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<circle cx="220" cy="193" r="125" fill="#f7fafc" stroke="#8ca0b4" stroke-width="1.8"/>
+<path d="M345.000000,193.000000L157.500000,84.746825" stroke="#365da6" stroke-width="3" fill="none"/>
+<path d="M345.000000,193.000000 L276.800499,153.625000" stroke="#365da6" stroke-width="2.6" marker-end="url(#ray)"/>
+<path d="M345.000000,193.000000 L291.250000,193.000000" stroke="#8c9baa" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M312.500000,193.000000 A32.5 32.5 0 0 1 316.854174,176.750000" fill="none" stroke="#be682d" stroke-width="2.3"/>
+<path d="M220.000000,193.000000 L251.250000,138.873412" fill="none" stroke="#16766f" stroke-width="2.5"/>
+<path d="M251.250000,138.873412L246.562500,146.992400L238.443512,142.304900L243.131012,134.185912" fill="none" stroke="#16766f" stroke-width="1.4"/>
+<circle cx="345.00000" cy="193.00000" r="4" fill="#263548"/><circle cx="157.50000" cy="84.74682" r="4" fill="#263548"/><circle cx="220.00000" cy="193.00000" r="4" fill="#263548"/><circle cx="251.25000" cy="138.87341" r="4" fill="#263548"/>
+<text x="351" y="211">x</text><text x="141.50000" y="74.74682">y</text>
+<text x="210" y="216" text-anchor="end">O</text><text x="265.25000" y="128.87341">H</text>
+<text x="310" y="183" fill="#be682d">θ</text><text x="250" y="181" fill="#16766f">b</text>
+<text x="190" y="266" fill="#4b5563">半径 R</text>
+<text x="393" y="58" font-size="19" font-weight="600">由角度到弦的偏移</text>
+<text x="393" y="100" fill="#be682d">入射角 θ（图示 π/6）</text>
+<text x="393" y="135" fill="#16766f">有号偏移 b=R sin θ</text>
+<text x="393" y="170" fill="#365da6">弦长 ℓ=2R cos θ</text>
+<path d="M393 194 H640" stroke="#d8e0e7"/>
+<text x="393" y="231" font-weight="600">归一化通量抽样</text>
+<text x="393" y="265">角度密度 cos θ/2</text>
+<text x="393" y="297">偏移密度 1/(2R)</text>
+<text x="393" y="329" fill="#4b5563">偏移在 [−R,R] 上均匀</text>
+</g></svg>

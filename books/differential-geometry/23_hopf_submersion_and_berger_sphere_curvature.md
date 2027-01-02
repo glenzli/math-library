@@ -86,6 +86,10 @@ $$
 
 当 $\varepsilon^2>4/3$ 时，水平截面曲率为负而混合截面曲率仍为正；底球的度量和曲率保持不变。这类圆丛度量的竖直缩放属于 canonical variation，可对照 [Besse 的书](https://doi.org/10.1007/978-3-540-74311-8)。
 
+![Berger 度量下水平、混合截面曲率随竖直尺度平方变化](figures/23_berger_sectional_curvature_scaling.svg)
+
+以 $s=\varepsilon^2>0$ 为横轴，两条曲线分别为水平截面曲率 $4-3s$ 与混合截面曲率 $s$，任一倾角的截面曲率介于两者之间。两者在 $s=1$ 处相等，水平曲率在 $s=4/3$ 处变号；阴影的开区间 $4/3<s<2$ 内，水平曲率为负，而水平与竖直 Ricci 特征值 $4-2s$、$2s$ 均为正。
+
 ## 23.4　习题
 
 <div data-mb-exercise="ch23-ex01">

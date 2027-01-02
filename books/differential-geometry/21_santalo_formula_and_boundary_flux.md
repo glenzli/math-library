@@ -60,6 +60,10 @@ $$
 $$
 二维情形的期望值为 $\pi\,\operatorname{area}(M)/\operatorname{length}(\partial M)$；三维情形为 $4\,\operatorname{vol}(M)/\operatorname{area}(\partial M)$。这些值以归一化通量测度为抽样分布，并不对应独立均匀选取两个边界端点的抽样方式。
 
+![圆盘入射弦的角参数与有号垂距](figures/21_cosine_flux_chord_geometry.svg)
+
+对半径 $R$ 的圆盘，设 $x$ 为入口点，$y$ 为出口点，$H$ 为圆心到弦的垂足。以入口内法向为零角，从正向切线一侧计有号入射角 $\theta$。垂足距离为 $|b|=R|\sin\theta|$，弦长为 $2R\cos\theta=2\sqrt{R^2-b^2}$。在归一化通量抽样下，角密度为 $\cos\theta/2$，故变换 $b=R\sin\theta$ 后的有号偏移密度为 $1/(2R)$。图中取 $\theta=\pi/6$，其中 $b=R/2$。
+
 ## 习题
 
 <div data-mb-exercise="ch21-ex01">
