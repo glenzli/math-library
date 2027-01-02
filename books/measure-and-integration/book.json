@@ -406,12 +406,12 @@
     {
       "id": "polish-wasserstein-p-and-gluing-by-partitions",
       "file": "79_polish_wasserstein_p_and_gluing_by_partitions.md",
-      "title": "第七十九章　Polish 空间的 Wasserstein-p 距离与划分黏合"
+      "title": "第七十九章　Polish 空间上的 p-Wasserstein 距离与黏合引理"
     },
     {
       "id": "wasserstein-p-moment-convergence-and-completeness",
       "file": "80_wasserstein_p_moment_convergence_and_completeness.md",
-      "title": "第八十章　Wasserstein-p 的矩收敛判据与完备性"
+      "title": "第八十章　p-Wasserstein 收敛判据、完备性与可分性"
     },
     {
       "id": "real-line-wasserstein-quantile-optimal-transport",
@@ -421,17 +421,17 @@
     {
       "id": "real-line-wasserstein-geodesics-and-quantile-barycenters",
       "file": "82_real_line_wasserstein_geodesics_and_quantile_barycenters.md",
-      "title": "第八十二章　实线 Wasserstein 空间的分位数几何与重心"
+      "title": "第八十二章　实线 Wasserstein 空间的测地线与重心"
     },
     {
       "id": "compact-continuous-kantorovich-duality-and-potentials",
       "file": "83_compact_continuous_kantorovich_duality_and_potentials.md",
-      "title": "第八十三章 紧空间 Kantorovich 对偶与最优传输势"
+      "title": "第八十三章　紧度量空间上连续成本的 Kantorovich 对偶"
     },
     {
       "id": "cyclic-monotonicity-compact-brenier-transport",
       "file": "84_cyclic_monotonicity_compact_brenier_transport.md",
-      "title": "第八十四章 循环单调性与紧支撑 Brenier 传输"
+      "title": "第八十四章　循环单调性与紧支撑的 Brenier 定理"
     },
     {
       "id": "empirical-wasserstein-consistency-finite-quantization",
