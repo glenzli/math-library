@@ -5,6 +5,8 @@
 ## 82.1 先区分协变第二基本形式与形算子
 
 设 $F_t:M^m\to\mathbb R^{m+1}$ 为双侧光滑超曲面的法向平均曲率流，采用第八十章的迹规范。取时空光滑单位法向 $n$，写
+
+局部计算并不要求 $M$ 紧致；双侧性与给定的时空光滑单位法向保证 $H$ 的符号在各点使用一致的法向规范。对于等式 (82.7) 的全局最大原理，后文另加紧致无边界与 $H>0$ 的条件。
 $$
  h_{ij}=\langle D_iF_j,n\rangle,\quad A^i{}_j=g^{ik}h_{kj},
  \quad H=\operatorname{tr}A,\quad S=\operatorname{tr}(A^2)=|h|^2 .
@@ -31,6 +33,8 @@ $$
  \tag{82.1}
 $$
 其中 $(h^2)_{ij}=h_{ik}g^{k\ell}h_{\ell j}$；第二行用 $\langle D_iD_jn,n\rangle=-\langle D_i n,D_jn\rangle$ 及 Gauss 分解 $D_iF_j=\Gamma^k_{ij}F_k+h_{ij}n$。再给 $A=g^{-1}h$ 求导，不能遗失逆度量的导数，得到
+
+在固定坐标中 $\partial_t(g^{-1}h)=(\partial_tg^{-1})h+g^{-1}\partial_th$，其中第一项为 $2HA^2$，第二项为 $(\nabla^2H)^\sharp-HA^2$。相加即为 (82.2)，这一步不能对协变分量作不变度量下的简单抬指标。
 $$
  \partial_t A=(\nabla^2 H)^\sharp+HA^2 .
  \tag{82.2}
@@ -49,6 +53,8 @@ $$
  \end{aligned}
 $$
 曲率采用第十章符号，Gauss 方程在这个标架中给 $R(e_k,e_i)e_j=\lambda_k\lambda_i(\delta_{ij}e_k-\delta_{kj}e_i)$。和式的非对角项为零，对角第 $i$ 项为
+
+例如令 $i=j$、$k\ne i$，则 $R(e_k,e_i)e_k=-\lambda_k\lambda_i e_i$，$R(e_k,e_i)e_i=\lambda_k\lambda_i e_k$；代入两个曲率作用项分别得到 $\lambda_k\lambda_i^2$ 和 $-\lambda_k^2\lambda_i$。$k=i$ 时两项均为零。非对角项在该主标架下亦为零。
 $$
  \sum_k\lambda_k\lambda_i(\lambda_i-\lambda_k)
  =H\lambda_i^2-S\lambda_i .
@@ -95,6 +101,8 @@ $$
                        +\frac4{H^3}\langle\nabla S,\nabla H\rangle .
 $$
 利用 $\nabla S=2\langle A,\nabla A\rangle$，逐项配成
+
+显式展开 $\nabla Q=H^{-2}\nabla S-2SH^{-3}\nabla H$，右端漂移项即 $2H^{-3}\langle\nabla H,\nabla S\rangle-4SH^{-4}|\nabla H|^2$。平方项的交叉项为 $4H^{-3}\langle\nabla A,A\otimes dH\rangle=2H^{-3}\langle\nabla S,\nabla H\rangle$；两者相加恢复前式，且 $H^2$ 的所有反应项已消去。
 $$
  \boxed{
  (\partial_t-\Delta)Q
@@ -108,6 +116,14 @@ $$
  \max_M Q(t)\le\max_M Q(0).
 $$
 该估计控制的是曲率比值，而非绝对曲率上界。例如收缩球面满足 $Q=1/m$ 恒定，但在坍缩时 $S$ 发散。
+
+令 $q_0=\max_M Q(0)$。若 $m\ge2$ 且 $1/m\le q_0<1/(m-1)$，则不只可得正性，还能给出定量夹挤。写 $\alpha_i=\lambda_i/H$，有 $\sum_i\alpha_i=1$、$\sum_i\alpha_i^2\le q_0$。对任一 $i$，Cauchy–Schwarz 给 $q_0\ge \alpha_i^2+(1-\alpha_i)^2/(m-1)$（$m\ge2$）。解这个二次不等式得到
+$$
+ \frac{1-\sqrt{(m-1)(mq_0-1)}}{m}\le
+ \frac{\lambda_i}{H}\le
+ \frac{1+\sqrt{(m-1)(mq_0-1)}}{m}.
+$$
+左端严格为正；在 $q_0=1/m$ 时上下界重合为 $1/m$，在临界阈值时左端退化为零。
 
 对 $m\ge2$，Cauchy–Schwarz 给 $Q\ge1/m$。如果某个主曲率 $\lambda_1\le0$，其余项的和为 $H-\lambda_1\ge H>0$，故
 $$
