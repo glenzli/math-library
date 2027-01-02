@@ -24,7 +24,7 @@ $$
 $$
 令 $k\to\infty$，由支配收敛定理得闭集不等式；空集情形显然成立。由概率测度的总质量为 1，通过取补集得到开集不等式。证明中固定连续函数后先令 $n$ 趋于无穷，再令该函数逼近闭集的指标函数。
 
-**（2 ⇒ 3 ⇒ 4）。** 利用 $\operatorname{int}(A)\subset A\subset\overline A$ 比较。若边界质量为零，内点、集合本身与闭包的极限测度相等，由两个方向的不等式即可得到测度极限。再取 $A=(-\infty,x]$，其边界为 $\{x\}$。分布函数在 $x$ 连续等价于 $\mu(\{x\})=0$，于是 3 推出 4。
+**（2 ⇒ 3 ⇒ 4）。** 利用 $\operatorname{int}(A)\subset A\subset\overline A$ 比较。若 $\mu(\partial A)=0$，则 $\mu(\operatorname{int}A)=\mu(A)=\mu(\overline A)$。对内点集应用开集下界、对闭包应用闭集上界，得 $\mu(A)\le\liminf_n\mu_n(A)\le\limsup_n\mu_n(A)\le\mu(A)$，故测度收敛。再取 $A=(-\infty,x]$，其边界为 $\{x\}$。分布函数在 $x$ 连续等价于 $\mu(\{x\})=0$，于是 3 推出 4。
 
 ## 43.2 分布函数连续点判据的充分性
 

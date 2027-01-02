@@ -22,7 +22,7 @@ D(P\|Q)=
 \end{cases}
 $$
 
-在 $p=0$ 处，被积项定义为零。可在积分中写 $t=p/q$，用 $t\log t\ge-1/e$ 说明负部积分有限，因而避免正负部积分同时无穷的不定形式。两个量均不依赖 $\sigma$ 有限的共同控制测度的选取：换用使 $\lambda\ll\eta$ 的 $\sigma$ 有限测度 $\eta$，设 $r=d\lambda/d\eta$，由 Radon–Nikodym 积分关系，新密度分别为 $rp$、$rq$（在 $\{r=0\}$ 上均取零）。两种被积表达式均提取公因子 $r$，零质量处的被积项定义为零。
+在 $p=0$ 处，被积项定义为零。当 $P\ll Q$ 时，可在 $Q$ 几乎处处写 $t=p/q=dP/dQ$，并在 $t=0$ 处令 $t\log t=0$。由 $D(P\|Q)=\int t\log t\,dQ$ 及 $t\log t\ge-1/e$，负部积分不超过 $1/e$，因而避免正负部积分同时无穷的不定形式。两个量均不依赖 $\sigma$ 有限的共同控制测度的选取：换用使 $\lambda\ll\eta$ 的 $\sigma$ 有限测度 $\eta$，设 $r=d\lambda/d\eta$，由 Radon–Nikodym 积分关系，新密度分别为 $rp$、$rq$（在 $\{r=0\}$ 上均取零）。两种被积表达式均提取公因子 $r$，零质量处的被积项定义为零。
 
 ## 48.2 Hellinger 距离、全变差及相对熵的不等式
 
@@ -33,13 +33,13 @@ H^2\le d_{\rm TV}(P,Q)\le\sqrt{1-\rho^2}
      = H\sqrt{2-H^2}.
 $$
 
-相对熵还给出 Hellinger 距离的上界。只需讨论 $D<\infty$。在 $P$ 下令 $Z=\sqrt{q/p}$（只在 $p>0$ 的集合上定义），则 $\mathbb E_P Z=\rho$。对 $\log$ 用 Jensen 不等式，再用 $-\log r\ge 1-r$，得到
+相对熵还给出 Hellinger 距离的上界。只需讨论 $D<\infty$。在 $P$ 下令 $Z=\sqrt{q/p}$（只在 $p>0$ 的集合上定义），则 $\mathbb E_P Z=\rho$。由 $D<\infty$ 可知 $p>0$ 时 $q>0$ 在 $P$ 几乎处处成立，且 $\log Z$ 绝对可积。因此 $\rho>0$，对 $\log$ 应用 Jensen 不等式，再用 $-\log r\ge 1-r$（$r>0$），得到
 
 $$
 D(P\|Q)=-2\mathbb E_P\log Z\ge-2\log\rho\ge2H^2.
 $$
 
-在 $D=\infty$ 时这些不等式仍按扩展值理解，特别地 $\rho=0$ 时两测度相互奇异。
+在 $D=\infty$ 时这些不等式仍按扩展值理解，特别地，$\rho=0$ 当且仅当 $pq=0$ 在 $\lambda$ 几乎处处成立，即两测度相互奇异。
 
 ## 48.3 Pinsker 不等式及其最优常数
 
