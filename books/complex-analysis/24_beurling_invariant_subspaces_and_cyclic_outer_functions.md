@@ -27,7 +27,7 @@ $$
 
 **证明。** 取引理 24.1 中的单位向量 $\theta\in W$，先只知它属于 $H^2$。正交关系 $\langle S^j\theta,\theta\rangle=0$ 对 $j\ge1$ 成立。把内积写成边界积分，得到 $|\theta^*|^2$ 的一侧非零 Fourier 系数全为零；因它是实函数，另一侧也为零。零阶 Fourier 系数等于 $\|\theta\|_2^2=1$。因此 $|\theta^*|^2=1$ 几乎处处：有限测度在所有三角多项式上的积分确定它在连续函数上的积分，后者唯一确定测度。Poisson 表示给出 $|\theta(z)|\le1$，所以 $\theta$ 是内函数。
 
-若 $\psi\in W$，将 $\langle S^j\psi,\theta\rangle=\langle \psi,S^j\theta\rangle=0$ 写成边界积分。此时两组等式分别消掉 $\psi^*\overline{\theta^*}$ 的两个方向上的非零 Fourier 系数。这仍是可积密度，故为常数 $c$ 几乎处处。由 $|\theta^*|=1$ 得 $\psi^*=c\theta^*$，进而 $\psi=c\theta$。于是 $W=\mathbb C\theta$。把它代入引理 24.1，利用 $M_\theta$ 等距以及多项式在 $H^2$ 稠密，得 $M=\theta H^2$。若 $\phi H^2=M$，用 $H^2=\mathbb C1\oplus zH^2$ 和 $M_\phi$ 的等距性知 $M\ominus SM=\mathbb C\phi$，所以 $\phi$ 与 $\theta$ 只差一个模一常数。$\square$
+若 $\psi\in W$，对每个整数 $j\ge1$，将 $\langle S^j\psi,\theta\rangle=\langle \psi,S^j\theta\rangle=0$ 写成边界积分。此时两组等式分别消掉 $\psi^*\overline{\theta^*}$ 的两个方向上的非零 Fourier 系数。这仍是可积密度，故为常数 $c$ 几乎处处。由 $|\theta^*|=1$ 得 $\psi^*=c\theta^*$，进而 $\psi=c\theta$。于是 $W=\mathbb C\theta$。把它代入引理 24.1，利用 $M_\theta$ 等距以及多项式在 $H^2$ 稠密，得 $M=\theta H^2$。若另一内函数 $\phi$ 也满足 $\phi H^2=M$，用 $H^2=\mathbb C1\oplus zH^2$ 和 $M_\phi$ 的等距性知 $M\ominus SM=\mathbb C\phi$，所以 $\phi$ 与 $\theta$ 只差一个模一常数。$\square$
 
 例如 $M=z^2H^2$ 的游荡空间为 $\mathbb Cz^2$。一般闭不变子空间的生成元却不能仅由盘内零点确定。例如 $S_t(z)=\exp(-t(1+z)/(1-z))$ 在盘内无零点，且边界模几乎处处为一；当 $t>0$ 时，其原点值 $e^{-t}$ 表明它不是模一常数，故 $S_tH^2$ 为真闭不变子空间。
 

@@ -86,7 +86,7 @@ $$
 
 <div data-mb-exercise="ch21-ex04">
 
-**习题 21.4。** 若 $w,v$ 各满足定理 21.1 的上下界条件，且 $\|\log w-\log v\|_{L^\infty}\le\varepsilon$，证明对每个 $z\in\mathbb D$ 都有 $e^{-\varepsilon}\le|O_w(z)/O_v(z)|\le e^\varepsilon$；再证明在 $|z|\le R<1$，归一化后的复数比值与 $1$ 的距离至多为 $\exp(\varepsilon(1+R)/(1-R))-1$。
+**习题 21.4。** 若 $w,v$ 各满足定理 21.1 的上下界条件，且 $\|\log w-\log v\|_{L^\infty}\le\varepsilon$，证明对每个 $z\in\mathbb D$ 都有 $e^{-\varepsilon}\le|O_w(z)/O_v(z)|\le e^\varepsilon$；再证明对按 (21.2) 取正原点值的两个因子，复数比值 $O_w(z)/O_v(z)$ 在 $|z|\le R<1$ 上与 $1$ 的距离至多为 $\exp(\varepsilon(1+R)/(1-R))-1$。
 
 </div>
 
