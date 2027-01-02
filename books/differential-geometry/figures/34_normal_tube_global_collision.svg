@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="418" viewBox="0 0 680 418" role="img" aria-label="两单位球外法向在焦点出现前发生全局相交">
+<title>法向坐标的全局单射与局部微分退化</title>
+<rect width="680" height="418" fill="white"/>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#bd6b31"/></marker></defs>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<text x="36" y="29" font-size="19" font-weight="600">两个单位球：沿球心连线的截面</text>
+<path d="M62 206H618" stroke="#c4ccd5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="213.100000" cy="206.000000" r="126.900000" fill="none" stroke="#365da6" stroke-dasharray="6 4" stroke-opacity=".8" stroke-width="2"/><circle cx="213.100000" cy="206.000000" r="94" fill="#f4f8fc" stroke="#365da6" stroke-width="2.4"/><circle cx="213.1" cy="206" r="3.8" fill="#365da6"/><circle cx="466.900000" cy="206.000000" r="126.900000" fill="none" stroke="#16766f" stroke-dasharray="6 4" stroke-opacity=".8" stroke-width="2"/><circle cx="466.900000" cy="206.000000" r="94" fill="#f4f8fc" stroke="#16766f" stroke-width="2.4"/><circle cx="466.9" cy="206" r="3.8" fill="#16766f"/>
+<path d="M307.100000,206.000000 L340.000000,206.000000 M372.900000,206.000000 L340.000000,206.000000" stroke="#bd6b31" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<circle cx="307.1" cy="206" r="4" fill="#365da6"/>
+<circle cx="372.9" cy="206" r="4" fill="#16766f"/>
+<circle cx="340" cy="206" r="4.5" fill="#bd6b31"/>
+<path d="M307.100000,223.860000 L307.100000,253.940000 L372.900000,253.940000 L372.900000,223.860000" stroke="#bd6b31" stroke-width="1.4" fill="none"/>
+<text x="340" y="275.94" text-anchor="middle" fill="#bd6b31">间隙 2δ</text>
+<text x="213.1" y="230" text-anchor="middle">−(1+δ)</text><text x="466.9" y="230" text-anchor="middle">1+δ</text>
+<path d="M340 197V137L400 113H460" fill="none" stroke="#bd6b31" stroke-width="1.2"/>
+<text x="462" y="107" fill="#bd6b31">t=δ：两法向相交</text>
+<text x="340" y="191" text-anchor="middle" fill="#bd6b31">O</text>
+<path d="M42 359H77" stroke="#365da6" stroke-width="2.5"/><text x="87" y="364">原球面</text>
+<path d="M223 359H258" stroke="#16766f" stroke-width="2" stroke-dasharray="6 4"/><text x="268" y="364">外偏移距离 δ 的球面</text>
+<text x="42" y="397" fill="#526477">图中 δ=0.35；相交时各局部横向倍率均为 1+δ &gt; 0。</text>
+</g></svg>
