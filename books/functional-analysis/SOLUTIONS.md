@@ -8108,19 +8108,19 @@ $$
 
 <div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
 
-记 $J_\lambda^A=(I+\lambda A)^{-1}$。要求 $y=J_\lambda^{A-b}x$ 等价于存在 $p\in Ay$ 使 $x=y+\lambda(p-b)$，即 $x+\lambda b=y+\lambda p$。故
+记 $J_\lambda^A=(I+\lambda A)^{-1}$。求解 $y=J_\lambda^{A-b}x$ 等价于存在 $p\in Ay$ 使 $x=y+\lambda(p-b)$，即 $x+\lambda b=y+\lambda p$。故
 
 $$
 J_\lambda^{A-b}(x)=J_\lambda^A(x+\lambda b).
 $$
 
-原关系极大单调使右端对所有 $x\in H$ 有定义。平移的是关系值而非自变量，故 $D(A-b)=D(A)$，定义域闭包仍为 $X$。这一点保证常外力变化时轨道拼接的状态空间不变。
+由原关系的极大单调性，右端对任意 $x\in H$ 均有定义。关系值的平移不改变自变量，故 $D(A-b)=D(A)$，定义域闭包仍为 $X$。因此常外力变化时轨道拼接的状态空间不变。
 
 </div>
 
 <div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
 
-设 $r=u-v$，则 $r$ 绝对连续，平方范数导数为 $2\langle r,r'\rangle$ 几乎处处。由单调性，
+设 $r=u-v$，则 $r$ 绝对连续，其平方范数的导数为 $2\langle r,r'\rangle$ 几乎处处。由单调性，
 
 $$
 \langle r,r'\rangle
@@ -8128,43 +8128,43 @@ $$
 \le\|r\|\|b-c\|.
 $$
 
-取 $R_\epsilon=\sqrt{\|r\|^2+\epsilon^2}$，其导数为 $R_\epsilon'=\langle r,r'\rangle/R_\epsilon$，所以 $R_\epsilon'\le(\|r\|/R_\epsilon)\|b-c\|\le\|b-c\|$。积分至 $t$，再令正数 $\epsilon\downarrow0$ 得 $\|r(t)\|\le\|r(0)\|+\int_0^t\|b-c\|$。直接除以 $\|r\|$ 会在两轨道相交的时刻失去定义，且这些时刻可能形成正测度集合；正则化使证明无须单独分析零集。
+取 $R_\epsilon=\sqrt{\|r\|^2+\epsilon^2}$，其导数为 $R_\epsilon'=\langle r,r'\rangle/R_\epsilon$，由此 $R_\epsilon'\le(\|r\|/R_\epsilon)\|b-c\|\le\|b-c\|$。积分至时刻 $t$，再令 $\epsilon\downarrow0$ 得 $\|r(t)\|\le\|r(0)\|+\int_0^t\|b-c\|$。直接除以 $\|r\|$ 在两轨道重合的时刻无定义，且重合时刻的集合可能具有正测度；正则化可避免另行处理该零集。
 
 </div>
 
 <div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
 
-$A=0$ 时 $A-b$ 是恒向量关系 $-b$，其常外力流为 $S_b(t)x=x+tb$。阶梯外力拼接恰为 $x+\int_0^t b(s)ds$；Bochner $L^1$ 收敛保证积分在 $t$ 上一致收敛，故任意外力轨道
+$A=0$ 时 $A-b$ 是常值关系 $-b$，其常外力流为 $S_b(t)x=x+tb$。分段常值外力的拼接轨道为 $x+\int_0^t b(s)ds$；Bochner $L^1$ 收敛保证相应积分关于 $t$ 一致收敛，故任意外力对应的轨道为
 
 $$
 U_b(t)x=x+\int_0^t b(s)ds.
 $$
 
-例如取一个固定单位向量 $v$，令 $x-y=\alpha v$、$b(s)-c(s)=\lambda(s)v$，其中 $\alpha\ge0,\lambda(s)\ge0$ 可积，则轨道差始终沿同一正向射线，范数正好是 $\alpha+\int_0^t\lambda(s)ds$，比较式取等号。
+例如取一个固定单位向量 $v$，令 $x-y=\alpha v$、$b(s)-c(s)=\lambda(s)v$，其中 $\alpha\ge0,\lambda(s)\ge0$ 可积，则轨道差始终取值于同一非负射线，范数为 $\alpha+\int_0^t\lambda(s)ds$，比较不等式此时为等式。
 
 </div>
 
 <div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
 
-第一段常外力为 $b_0$，从图元素 $p_0\in Ax$ 得速度上界 $M_0=\|p_0-b_0\|$。第一段末取图元素 $p_1$，由终点性质满足 $\|p_1-b_0\|\le M_0$；故第二段速度至多
+首段常外力为 $b_0$，由图元素 $p_0\in Ax$ 得速度的范数上界 $M_0=\|p_0-b_0\|$。由终点性质在首段末可取图元素 $p_1$，满足 $\|p_1-b_0\|\le M_0$；故第二段速度至多
 
 $$
 \|p_1-b_1\|\le M_0+\|b_1-b_0\|=:M_1.
 $$
 
-第二段末同理取 $p_2$，其与 $b_1$ 的差范数至多 $M_1$，第三段速度至多 $M_2=M_1+\|b_2-b_1\|$。三段的速度都不超过 $M_2$，轨道在接口连续，因此跨任意两个时刻的距离可通过分段长度求和控制于 $M_2$ 乘总时间差，得到所求全局 Lipschitz 常数。
+同理在第二段末取 $p_2$，其与 $b_1$ 的差的范数不超过 $M_1$，第三段速度的范数不超过 $M_2=M_1+\|b_2-b_1\|$。三段的速度都不超过 $M_2$，轨道在各节点连续，因此任意两时刻的轨道距离不超过 $M_2$ 与两时刻之差的乘积，得到所求全局 Lipschitz 常数。
 
 </div>
 
 <div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
 
-当 $u>0$，$p=1$，方程 $u'+p=\beta$ 变为 $u'=\beta-1<0$。故轨道在 $t_*=x/(1-\beta)$ 首次到达零。之后取 $u=0$、$p=\beta\in[-1,1]=\partial|0|$，方程仍成立。因此
+当 $u>0$，$p=1$，方程 $u'+p=\beta$ 变为 $u'=\beta-1<0$。所以轨道在时刻 $t_*=x/(1-\beta)$ 首次到达零。此后取 $u=0$、$p=\beta\in[-1,1]=\partial|0|$，微分包含仍成立。因此
 
 $$
 u(t)=\max(x-(1-\beta)t,0).
 $$
 
-停止后速度为零，外力完全由次微分中选择的关系值 $p=\beta$ 抵消。连接时刻的方程只需在几乎处处意义成立；比较式保证这条连续轨道是唯一解。
+停止后速度为零，外力由所选次梯度 $p=\beta$ 抵消。微分包含仅要求几乎处处成立，故无需在连接时刻考察导数；比较不等式保证该轨道的唯一性。
 
 </div>
 
@@ -8178,7 +8178,7 @@ $$
 e^{-\eta T}\|w-z\|_\infty\le d_\eta(w,z)\le\|w-z\|_\infty.
 $$
 
-这给等价且完备的度量。由外力比较，
+因此该度量与一致距离等价且完备。由外力比较不等式，
 
 $$
 e^{-\eta t}\|\mathcal F_xw(t)-\mathcal F_xz(t)\|
@@ -8186,56 +8186,56 @@ e^{-\eta t}\|\mathcal F_xw(t)-\mathcal F_xz(t)\|
 \le (L/\eta)d_\eta(w,z).
 $$
 
-若 $\eta>L$，收缩因子严格小于一，与 $T$ 无关。因而即使 $LT\ge1$ 使普通一致距离下的粗略估计未呈收缩，指数权仍然给任意有限时间固定点。
+若 $\eta>L$，收缩因子严格小于 1，与 $T$ 无关。因而即使 $LT\ge1$ 使普通一致距离下的估计不足以保证收缩性，指数加权距离仍可保证任意有限时间区间上的固定点的存在唯一性。
 
 </div>
 
 <div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
 
-方程为 $u'=\lambda u$，所以 $P(t)x=e^{\lambda t}x$。映射 $B(x)=-\lambda x$ 的 Lipschitz 常数是 $\lambda=L$，但它反单调。任意两个不同起点满足
+微分方程为 $u'=\lambda u$，所以 $P(t)x=e^{\lambda t}x$。映射 $B(x)=-\lambda x$ 的 Lipschitz 常数是 $\lambda=L$，且它为反单调映射。任意两个不同初值满足
 
 $$
 \|P(t)x-P(t)y\|=e^{Lt}\|x-y\|.
 $$
 
-因此一般非单调扰动的稳定因子 $e^{Lt}$ 在此例取等号。若错误地把 $A+B$ 当成极大单调并推得非扩张，就会和显式解直接矛盾。
+因此一般非单调扰动的稳定因子 $e^{Lt}$ 在此例中达到等号。若将 $A+B$ 视为极大单调并推得非扩张，则非扩张性结论与显式解矛盾。
 
 </div>
 
 <div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
 
-法锥关系 $N_C(x)$ 在 $x\in C$ 时总含零（定义为满足 $\langle p,y-x\rangle\le0$ 对所有 $y\in C$ 的向量），域外为空，故 $D(N_C)=C$。其无外力流在 $C$ 上为恒等映射：常轨道、关系值零即是唯一强解。若 $C=[0,\infty)$、$x=0$、$B(x)=1$，显式漂移 $x-hB(x)=-h$ 不属于 $C$，无外力半群在该初值处没有定义。冻结漂移则使用 $S_{-B(x)}(h)x$，其平移关系 $N_C+B(x)$ 极大单调、定义域仍为 $C$，所以对所有 $x\in C$ 定义且取值于 $C$。在该具体例中，它甚至在 $0$ 停留，因为 $-1\in N_C(0)$ 可抵消冻结漂移。
+法锥关系 $N_C(x)$ 在 $x\in C$ 时包含零向量（法锥定义为满足 $\langle p,y-x\rangle\le0$ 对所有 $y\in C$ 的向量），在集合外为空集，故 $D(N_C)=C$。其无外力流在 $C$ 上为恒等映射：常轨道与零关系值构成唯一强解。若 $C=[0,\infty)$、$x=0$、$B(x)=1$，显式漂移 $x-hB(x)=-h$ 不属于 $C$，无外力半群在该初值处没有定义。冻结漂移步采用 $S_{-B(x)}(h)x$，其平移关系 $N_C+B(x)$ 极大单调、定义域仍为 $C$，因此对所有 $x\in C$ 有定义且取值于 $C$。本例中的轨道在 $0$ 保持静止，因为 $-1\in N_C(0)$ 可抵消冻结漂移。
 
 </div>
 
 <div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
 
-$A=0$ 时冻结常外力 $-\lambda x_j$ 给线性段 $u_h(t_j+\tau)=(1-\lambda\tau)x_j$，故网格 $x_N=(1-\lambda h)^N x_0$。精确解为 $u(T)=e^{-\lambda T}x_0$。当 $h\downarrow0,N=T/h$，
+$A=0$ 时冻结常外力 $-\lambda x_j$ 对应线性轨道 $u_h(t_j+\tau)=(1-\lambda\tau)x_j$，故节点值为 $x_N=(1-\lambda h)^N x_0$。精确解为 $u(T)=e^{-\lambda T}x_0$。当 $h\downarrow0,N=T/h$，
 
 $$
 N\log(1-\lambda h)=-\lambda T-\frac{\lambda^2T}{2}h+O(h^2).
 $$
 
-指数展开得 $x_N-u(T)=-e^{-\lambda T}(\lambda^2T/2)x_0h+O(h^2)$。所以当 $x_0\ne0$、$T>0$ 时误差确实是一阶而非二阶，与一般误差上界的阶数一致。若 $x_0=0$ 则两者恒等，属于可显著更好的特殊情况。
+对指数函数作展开得 $x_N-u(T)=-e^{-\lambda T}(\lambda^2T/2)x_0h+O(h^2)$。因此当 $x_0\ne0$、$T>0$ 时节点误差具有非零一阶项，与一般误差上界的阶数一致。若 $x_0=0$ 则两轨道一致。
 
 </div>
 
 <div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
 
-图初值强解在有限时间区间有有界速度，$B(u)$ 连续有界，$p=-u'-B(u)$ 平方可积，故第149章凸链式法则适用：
+定义域初值的强解在有限时间区间具有本质有界导数，$B(u)$ 连续有界，$p=-u'-B(u)$ 平方可积，故第149章的凸链式法则可应用：
 
 $$
 \phi(u(t))+\int_0^t\|u'\|^2
 =\phi(x)-\int_0^t\langle B(u),u'\rangle.
 $$
 
-若 $B=\nabla\psi$，并且 $\psi$ 在 $H$ 上连续 Fréchet 可微（或在含轨道的邻域内具有该性质），则连续梯度与绝对连续 Lipschitz 轨道给普通链式法则 $\psi(u(t))-\psi(x)=\int_0^t\langle\nabla\psi(u),u'\rangle$。将其移至左侧得
+若 $B=\nabla\psi$，并且 $\psi$ 在 $H$ 上连续 Fréchet 可微（或在含轨道的邻域内具有该性质），则沿 Lipschitz 轨道应用 Fréchet 微分的链式法则，得到 $\psi(u(t))-\psi(x)=\int_0^t\langle\nabla\psi(u),u'\rangle$。代入前式并整理得
 
 $$
 (\phi+\psi)(u(t))+\int_0^t\|u'\|^2=(\phi+\psi)(x).
 $$
 
-所以即使 $\psi$ 非凸，总能量沿该强解仍单调耗散；非凸性影响流的距离收缩，而非这个已存在强解的能量恒等式。
+即使 $\psi$ 非凸，总能量沿强解仍单调非增；该非凸性可能影响流的收缩性，但不改变上述能量恒等式。
 
 </div>
 
@@ -8253,7 +8253,7 @@ $$
 \end{aligned}
 $$
 
-若 $p_0\in Ax_0$，由预解定义 $J_h^A(x_0+hp_0)=x_0$。于是
+若 $p_0\in Ax_0$，由预解定义可得 $J_h^A(x_0+hp_0)=x_0$。于是
 
 $$
 \|x_1-x_0\|
@@ -8261,50 +8261,50 @@ $$
 \le h\|p_0+B(x_0)\|.
 $$
 
-即使试验点不属于 $X$，该计算仍合法，因为预解定义于整个 $H$。
+即使显式漂移点不属于 $X$，该计算仍然适定，因为预解定义于整个 $H$。
 
 </div>
 
 <div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
 
-令 $M_0=\|p_0+B(x_0)\|$。第一步由上一题得 $\|x_1-x_0\|\le hM_0$；后续反复用一步 Lipschitz 性，
+令 $M_0=\|p_0+B(x_0)\|$。首步由上一题可知 $\|x_1-x_0\|\le hM_0$；逐步应用单步 Lipschitz 估计，
 
 $$
 \|x_{j+1}-x_j\|\le(1+hL)^j hM_0\le h e^{L T}M_0=h M_T
 $$
 
-当 $jh\le T$。累加并用 $h\le1$ 说明所有相关网格点距 $x_0$ 至多 $(T+1)M_T$。由 $B$ Lipschitz，$\|B(x_j)\|\le\|B(x_0)\|+L(T+1)M_T$。而离散方程选出了
+当 $jh\le T$。求和并利用 $h\le1$ 可知所有相关节点至 $x_0$ 的距离不超过 $(T+1)M_T$。由 $B$ Lipschitz，$\|B(x_j)\|\le\|B(x_0)\|+L(T+1)M_T$。由离散方程确定图元素
 
 $$
 a_{j+1}=(x_j-x_{j+1})/h-B(x_j)\in Ax_{j+1},
 $$
 
-因此 $\|a_{j+1}\|\le M_T+\|B(x_0)\|+L(T+1)M_T$。这里只控制离散包含中实际使用的图元素；即使某个 $Ax_{j+1}$ 还含有范数任意大的元素，也不影响该选择和比较证明。
+因此 $\|a_{j+1}\|\le M_T+\|B(x_0)\|+L(T+1)M_T$。上述估计仅控制离散包含中实际使用的图元素；即使 $Ax_{j+1}$ 包含范数无界的元素集合，也不影响对所选图元素的估计。
 
 </div>
 
 <div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
 
-在每段有 $U_h'=-a_{j+1}-B(x_j)$、$u'=-p-B(u)$，故 $\frac12E'=-\langle e,a_{j+1}-p\rangle-\langle e,B(x_j)-B(u)\rangle$。分解第一配对的 $e=x_{j+1}-u+(U_h-x_{j+1})$。$A$ 单调给
+在各子区间内有 $U_h'=-a_{j+1}-B(x_j)$、$u'=-p-B(u)$，故 $\frac12E'=-\langle e,a_{j+1}-p\rangle-\langle e,B(x_j)-B(u)\rangle$。将第一项中的误差分解为 $e=x_{j+1}-u+(U_h-x_{j+1})$。$A$ 的单调性给出
 
 $$
 -\langle x_{j+1}-u,a_{j+1}-p\rangle\le0,
 $$
 
-而剩余第一项的绝对值至多 $h M_T(K_A+K_u)$。第二配对由 Lipschitz 性及 $\|x_j-U_h\|\le hM_T$，
+第一内积的余项绝对值不超过 $h M_T(K_A+K_u)$。第二内积由 Lipschitz 性和 $\|x_j-U_h\|\le hM_T$，
 
 $$
 -\langle e,B(x_j)-B(u)\rangle\le L\|e\|^2+LhM_T\|e\|
 \le(3L/2)E+(L/2)h^2M_T^2.
 $$
 
-两式乘二并合并即 $E'\le3LE+2hM_T(K_A+K_u)+Lh^2M_T^2$。若没有图上的单调性，就不能丢弃第一块配对，无法通过这一途径获得统一小时间步误差。
+将两式相加并乘以 2，得到 $E'\le3LE+2hM_T(K_A+K_u)+Lh^2M_T^2$。上述论证依赖图单调性保证相应内积非正。
 
 </div>
 
 <div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
 
-预解为 $\arg\min_y(|y|+(y-z)^2/(2h))$。由次梯度方程 $z-y\in h\partial|y|$，得到软阈值
+预解为 $\arg\min_y(|y|+(y-z)^2/(2h))$。由次梯度包含式 $z-y\in h\partial|y|$，得到软阈值映射
 
 $$
 J_h^A(z)=\operatorname{sgn}(z)\max(|z|-h,0).
@@ -8323,7 +8323,7 @@ F_h^E=\frac{1-h\beta}{1+h\alpha}I,\qquad
 x_n=\left(\frac{1-h\beta}{1+h\alpha}\right)^n x_0.
 $$
 
-对充分小的正 $h$，乘子为正。Taylor 展开给 $\log(1-h\beta)-\log(1+h\alpha)=-(\alpha+\beta)h+O(h^2)$。若 $nh=t$，指数化后乘子趋于 $e^{-(\alpha+\beta)t}$。精确微分方程 $u'=-(\alpha+\beta)u$ 正有 $u(t)=e^{-(\alpha+\beta)t}x_0$，所以离散极限一致。若 $\alpha+\beta<0$，真实流具有指数扩张，不能错误地要求所有扰动问题的数值极限是收缩流。
+对充分小的正 $h$，乘子为正。Taylor 展开给 $\log(1-h\beta)-\log(1+h\alpha)=-(\alpha+\beta)h+O(h^2)$。若 $nh=t$，指数化后标量乘子趋于 $e^{-(\alpha+\beta)t}$。精确微分方程 $u'=-(\alpha+\beta)u$ 的解为 $u(t)=e^{-(\alpha+\beta)t}x_0$，故离散极限与精确流一致。若 $\alpha+\beta<0$，真实流具有指数扩张，故扰动演化未必为收缩流。
 
 </div>
 
@@ -8331,28 +8331,28 @@ $$
 
 <div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
 
-任取 $c=a+B(x)\in Cx$、$d=b+B(y)\in Cy$。$A$ 单调给 $\langle a-b,x-y\rangle\ge0$，$B$ Lipschitz 给 $\langle B(x)-B(y),x-y\rangle\ge-L\|x-y\|^2$，故加上线性位移后 $\langle c+Lx-d-Ly,x-y\rangle\ge0$。
+任取 $c=a+B(x)\in Cx$、$d=b+B(y)\in Cy$。$A$ 的单调性给出 $\langle a-b,x-y\rangle\ge0$，$B$ 的 Lipschitz 性给出 $\langle B(x)-B(y),x-y\rangle\ge-L\|x-y\|^2$，故作线性平移后 $\langle c+Lx-d-Ly,x-y\rangle\ge0$。
 
-方程 $z\in y+\lambda(C+LI)y$ 等价于 $z\in(1+\lambda L)y+\lambda Ay+\lambda B(y)$。除以 $1+\lambda L$ 并置 $\gamma=\lambda/(1+\lambda L)$，得到
+方程 $z\in y+\lambda(C+LI)y$ 等价于 $z\in(1+\lambda L)y+\lambda Ay+\lambda B(y)$。除以 $1+\lambda L$ 并令 $\gamma=\lambda/(1+\lambda L)$，得到
 
 $$
 y=J_\gamma^A(z/(1+\lambda L)-\gamma B(y)).
 $$
 
-映射从闭空间 $X$ 到 $D(A)\subset X$，其 Lipschitz 常数至多 $\gamma L=\lambda L/(1+\lambda L)<1$，故有唯一不动点。于是对任意 $z$ 有解，结合 Minty 判据得 $C+LI$ 极大单调。
+该映射从闭集 $X$ 取值于 $D(A)\subset X$，其 Lipschitz 常数至多 $\gamma L=\lambda L/(1+\lambda L)<1$，故由压缩映射原理知存在唯一不动点。因此对任意 $z$ 有解，结合 Minty 判据得 $C+LI$ 极大单调。
 
 </div>
 
 <div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
 
-设 $y=J_h^C z$、$v=J_h^C w$，则 $z-y=hc$、$w-v=hd$，其中 $c\in Cy,d\in Cv$。取差并与 $y-v$ 配对：
+设 $y=J_h^C z$、$v=J_h^C w$，则 $z-y=hc$、$w-v=hd$，其中 $c\in Cy,d\in Cv$。两式相减并与 $y-v$ 配对：
 
 $$
 \langle z-w,y-v\rangle=\|y-v\|^2+h\langle c-d,y-v\rangle
 \ge(1-hL)\|y-v\|^2.
 $$
 
-当 $y\ne v$ 且 $hL<1$，由 Cauchy–Schwarz 后除 $\|y-v\|$，得到 $\|y-v\|\le\|z-w\|/(1-hL)$；$y=v$ 时自动成立。若 $C$ 强单调常数为 $\alpha>0$，改用 $\langle c-d,y-v\rangle\ge\alpha\|y-v\|^2$，右端变为 $(1+h\alpha)\|y-v\|^2$，得到因子 $(1+h\alpha)^{-1}$。在此强单调情形已有小步长满射和单调性，由 Minty 可推广到任意 $h>0$ 存在预解。
+当 $y\ne v$ 且 $hL<1$，由 Cauchy–Schwarz 不等式并除以 $\|y-v\|$，得到 $\|y-v\|\le\|z-w\|/(1-hL)$；$y=v$ 时结论显然成立。若 $C$ 强单调常数为 $\alpha>0$，改用 $\langle c-d,y-v\rangle\ge\alpha\|y-v\|^2$，右端变为 $(1+h\alpha)\|y-v\|^2$，得到 Lipschitz 常数上界 $(1+h\alpha)^{-1}$。根据小步长满射性和单调性，依据 Minty 可推广到任意 $h>0$ 均存在预解。
 
 </div>
 
@@ -8364,33 +8364,33 @@ $$
 (J_{t/n}^C)^n x=(1-tL/n)^{-n}x\longrightarrow e^{Lt}x.
 $$
 
-而精确演化为 $u'-Lu=0$，解 $u(t)=e^{Lt}x$，正好一致。这个例子也说明未加位移的拟单调关系预解未必收缩，并且步长条件具有实际意义：在 $hL=1$ 时 $I+hC$ 为零算子，预解不可能在整个空间单值存在。
+而精确演化为 $u'-Lu=0$，解 $u(t)=e^{Lt}x$，与上述极限一致。此外，本例表明未加位移的拟单调关系预解未必收缩，并且步长条件不可普遍放宽：在 $hL=1$ 时 $I+hC$ 为零算子，预解不可能作为全空间上的单值映射存在。
 
 </div>
 
 <div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
 
-令 $e=U_h-u$，$E=\|e\|^2$，在第 $j$ 段 $U_h'=-c_{j+1}$、$u'=-c(t)$。故
+令 $e=U_h-u$，$E=\|e\|^2$，在第 $j$ 个子区间 $U_h'=-c_{j+1}$、$u'=-c(t)$。故
 
 $$
 \tfrac12E'=-\langle x_{j+1}-u,c_{j+1}-c\rangle
 -\langle U_h-x_{j+1},c_{j+1}-c\rangle.
 $$
 
-拟单调性给第一项至多 $L\|x_{j+1}-u\|^2$。第二项利用到右网格点距离不超过 $hM_T$ 及两关系值界，至多 $hM_T(M_T+K_T)$。又
+由拟单调性，第一项不超过 $L\|x_{j+1}-u\|^2$。第二项由插值与右端点距离不超过 $hM_T$ 及两个关系值的范数界，不超过 $hM_T(M_T+K_T)$。又
 
 $$
 \|x_{j+1}-u\|^2\le2\|U_h-u\|^2+2\|x_{j+1}-U_h\|^2
 \le2E+2h^2M_T^2.
 $$
 
-合并并乘二便得 $E'\le4LE+4Lh^2M_T^2+2hM_T(M_T+K_T)$。从零初始平方误差作 Gronwall，即得固定时间平方误差 $O(h)$。
+相加并乘以 2 得 $E'\le4LE+4Lh^2M_T^2+2hM_T(M_T+K_T)$。由平方误差初值为零，应用 Gronwall 不等式，即得固定时间区间上的统一平方误差界 $O(h)$。
 
 </div>
 
 <div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
 
-令内部误差导致的网格差为 $d_j=\|\tilde x_j-x_j\|$。由假设和预解稳定性，
+令单步求解误差引起的节点偏差为 $d_j=\|\tilde x_j-x_j\|$。由假设和预解稳定性，
 
 $$
 d_{j+1}\le Dh^{3/2}+(1-hL)^{-1}d_j,\qquad d_0=0.
@@ -8403,7 +8403,7 @@ d_j\le D h^{3/2} j e^{2L(T+1)}
 \le D(T+1)e^{2L(T+1)}\sqrt h .
 $$
 
-因此固定时间内内部误差累积仍为 $O(\sqrt h)$，不会破坏图初值的时间离散上界。若每步只保证固定正误差 $\epsilon$（与 $h$ 无关），同一估计成为 $O(\epsilon/h)$，不能保证网格差趋零；甚至 $C=0$ 时若每次人为加同向误差 $+\epsilon$，网格差恰为 $j\epsilon$，真实累积问题确实存在。
+因此固定时间内单步求解误差的累积量仍为 $O(\sqrt h)$，故维持了定义域初值对应的时间离散误差阶。若每步只保证固定正误差 $\epsilon$（与 $h$ 无关），同一估计成为 $O(\epsilon/h)$，不能保证网格差趋零；例如 $C=0$ 时若每次引入同向误差 $+\epsilon$，网格差恰为 $j\epsilon$，故误差可能随步数线性累积。
 
 </div>
 
@@ -8411,19 +8411,19 @@ $$
 
 <div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
 
-固定某个同时满足两个包含式的时刻 $t$，因为 $u,v$ 均属于 $C(t)$，将比较点 $v$ 代入 $-u'\in N_{C(t)}(u)$ 得 $\langle-u',v-u\rangle\le0$，即 $\langle-u',u-v\rangle\ge0$。同样由 $-v'\in N_{C(t)}(v)$ 得 $\langle-v',u-v\rangle\le0$。两式相减得到 $\langle-u'+v',u-v\rangle\ge0$，故绝对连续函数的链式法则给
+固定任意同时满足两个包含式的时刻 $t$，由于 $u,v$ 均属于 $C(t)$，将可行点 $v$ 代入 $-u'\in N_{C(t)}(u)$ 得 $\langle-u',v-u\rangle\le0$，即 $\langle-u',u-v\rangle\ge0$。同样由 $-v'\in N_{C(t)}(v)$ 得 $\langle-v',u-v\rangle\le0$。合并两式得 $\langle-u'+v',u-v\rangle\ge0$，故绝对连续函数的链式法则给出
 
 $$
 \frac12\frac{d}{dt}\|u-v\|^2=\langle u'-v',u-v\rangle\le0
 $$
 
-几乎处处成立。积分得 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|$。法锥定义只使用所有可行比较点的内积不等式，不需要集合任何内点，即使 $C(t)$ 是仿射子空间或单点仍成立。
+几乎处处成立。积分得 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|$。法锥定义仅依赖可行比较点的内积不等式，不要求集合具有非空内部，即使 $C(t)$ 是仿射子空间或单点，结论仍成立。
 
 </div>
 
 <div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
 
-由 $u_i\in C(t_i)$，Hausdorff 假设给 $\operatorname{dist}(u_i,C(t_{i+1}))\le L(t_{i+1}-t_i)$。追赶更新 $u_{i+1}=P_{C(t_{i+1})}u_i$ 达到距离，故节点位移具同一界。投影最优性给 $u_i-u_{i+1}\in N_{C(t_{i+1})}(u_{i+1})$，法锥为锥，再除以正步长，得到 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$。线性插值速度为 $(u_{i+1}-u_i)/(t_{i+1}-t_i)$，范数不超过 $L$。故 $\|u_h-\bar u_h\|\le Lh$。取 $\bar u_h\in C(\theta_h)$，用三角不等式和时刻差 $|\theta_h-t|\le h$ 得
+由 $u_i\in C(t_i)$，结合 Hausdorff 距离条件得 $\operatorname{dist}(u_i,C(t_{i+1}))\le L(t_{i+1}-t_i)$。追赶投影 $u_{i+1}=P_{C(t_{i+1})}u_i$ 实现该距离，故节点位移满足同一估计。投影最优性给出 $u_i-u_{i+1}\in N_{C(t_{i+1})}(u_{i+1})$，利用法锥的正齐次性，再除以正步长，得到 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$。线性插值速度为 $(u_{i+1}-u_i)/(t_{i+1}-t_i)$，范数不超过 $L$。故 $\|u_h-\bar u_h\|\le Lh$。取 $\bar u_h\in C(\theta_h)$，用三角不等式和时刻差 $|\theta_h-t|\le h$ 得
 
 $$
 \operatorname{dist}(u_h(t),C(t))
@@ -8431,13 +8431,13 @@ $$
 \le2Lh.
 $$
 
-各节点符合可行性；节点间插值虽然未必恰好可行，但距离误差一致趋零。
+节点满足可行性条件；节点间插值未必可行，但其至瞬时集合的距离一致趋于零。
 
 </div>
 
 <div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
 
-设两个网格右端点函数为 $\theta_h,\theta_k$，其差不超过 $h+k$。因 $\bar u_k\in C(\theta_k)$，投影 $z=P_{C(\theta_h)}\bar u_k$ 距 $\bar u_k$ 至多 $L(h+k)$。由 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$，得到
+设两个网格右端点函数为 $\theta_h,\theta_k$，两者之差的绝对值不超过 $h+k$。因 $\bar u_k\in C(\theta_k)$，投影 $z=P_{C(\theta_h)}\bar u_k$ 至 $\bar u_k$ 的距离不超过 $L(h+k)$。由 $-u_h'\in N_{C(\theta_h)}(\bar u_h)$，得到
 
 $$
 \langle u_h',\bar u_h-\bar u_k\rangle
@@ -8446,13 +8446,13 @@ $$
 \le L^2(h+k).
 $$
 
-交换两网格得到另一项同样的上界。加和给 $\langle u_h'-u_k',\bar u_h-\bar u_k\rangle\le2L^2(h+k)$，再由 $\|u_h'-u_k'\|\le2L$ 及端点插值差之和至多 $L(h+k)$，得
+交换两网格得另一项的相同上界。将两式相加得 $\langle u_h'-u_k',\bar u_h-\bar u_k\rangle\le2L^2(h+k)$，再由 $\|u_h'-u_k'\|\le2L$ 及插值点与相应右端点距离之和至多 $L(h+k)$，得
 
 $$
 \tfrac12(\|u_h-u_k\|^2)'=\langle u_h'-u_k',u_h-u_k\rangle\le4L^2(h+k).
 $$
 
-相同初值使距离初始零，积分至任意 $t\le T$ 得 $\|u_h(t)-u_k(t)\|^2\le8L^2 T(h+k)$。论证仅使用两个时刻差及各自最大步长，没有用到网格包含关系，所以上确界界对任意两划分成立。
+由于初值相同，积分至任意 $t\le T$ 得 $\|u_h(t)-u_k(t)\|^2\le8L^2 T(h+k)$。论证仅使用两个时刻差及各自最大步长，不要求网格之间具有包含关系，故一致估计对任意两划分成立。
 
 </div>
 
@@ -8465,19 +8465,19 @@ $$
 L^2(|t-t_*|+2h).
 $$
 
-在固定时间区间 $I$ 积分，可把 $u_h$ 替换成 $u$：其误差绝对值至多 $L|I|\sup_t\|u_h(t)-u(t)\|\to0$。随后将 $-u_h'$ 与固定强可测测试 $\mathbf1_I(z_*-u(t))\in L^2(0,T;H)$ 配对，用导数在 Bochner $L^2$ 的弱收敛得
+对固定时间区间 $I$ 积分，可将 $u_h$ 替换成 $u$：其误差绝对值至多 $L|I|\sup_t\|u_h(t)-u(t)\|\to0$。再将 $-u_h'$ 与固定的强可测测试函数 $\mathbf1_I(z_*-u(t))\in L^2(0,T;H)$ 配对，由导数在 Bochner $L^2$ 的弱收敛得
 
 $$
 \int_I\langle-u',z_*-u\rangle\le L^2\int_I|t-t_*|dt.
 $$
 
-选 $t_*$ 为 $u'$ 的 Bochner Lebesgue 点，并在 $t_*$ 两侧半径 $\varepsilon$ 的区间内除以长度，利用 $u$ 的连续性和导数平均在范数中趋于 $u'(t_*)$，左侧平均趋于 $\langle-u'(t_*),z_*-u(t_*)\rangle$，右侧趋零。因此该内积非正。Lebesgue 点的满测度集合仅依赖导数函数 $u'$，与固定比较点 $z_*$ 无关；在任意这一集合内的 $t_*$ 上，前述论证对所有 $z_*\in C(t_*)$ 都成立，从而确实得到整个法锥条件而非每个比较点各自的不同几乎处处结论。
+选 $t_*$ 为 $u'$ 的 Bochner Lebesgue 点，并在 $t_*$ 两侧半径 $\varepsilon$ 的区间内除以长度，利用 $u$ 的连续性和导数平均按范数趋于 $u'(t_*)$，左侧平均趋于 $\langle-u'(t_*),z_*-u(t_*)\rangle$，右端趋于零。因此该内积非正。Lebesgue 点的满测度集合仅依赖导数函数 $u'$，与固定比较点 $z_*$ 无关；在该集合内任意 $t_*$ 上，以上论证对所有 $z_*\in C(t_*)$ 都成立，因此法锥条件在与比较点无关的同一满测度集合上成立。
 
 </div>
 
 <div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
 
-取 $u(t)=\max(u_0,a(t))$。因 $a$ 非减且 Lipschitz，$u$ 同样是非减 Lipschitz 函数，满足初值、始终 $u(t)\ge a(t)$。若严格大于 $a(t)$，则局部仍严格大于，故 $u\equiv u_0$ 在此附近，导数为零，法锥 $\{0\}$ 满足包含式；若 $u(t)=a(t)$，法锥为 $(-\infty,0]$，而 $u'\ge0$ 几乎处处，故 $-u'\in N_{C(t)}u$。这证明 $u$ 为扫掠解，由唯一性是所求显式解。离散更新 $u_{i+1}=\max(u_i,a(t_{i+1}))$，若 $u_i=\max(u_0,a(t_i))$，则因 $a$ 非减，有 $u_{i+1}=\max(u_0,a(t_{i+1}))$，初始条件给归纳起点。因此每个网格点与精确解都一致。
+取 $u(t)=\max(u_0,a(t))$。因 $a$ 非减且 Lipschitz，$u$ 也是非减 Lipschitz 连续函数，满足初值条件且始终有 $u(t)\ge a(t)$。若轨道值严格大于 $a(t)$，则由连续性在该时刻附近仍有严格不等式，故 $u\equiv u_0$ 于该邻域上，导数为零，法锥 $\{0\}$ 满足包含式；若 $u(t)=a(t)$，法锥为 $(-\infty,0]$，而 $u'\ge0$ 几乎处处，故 $-u'\in N_{C(t)}u$。故 $u$ 为扫掠解，由唯一性即为所求解。离散节点更新为 $u_{i+1}=\max(u_i,a(t_{i+1}))$，若 $u_i=\max(u_0,a(t_i))$，则因 $a$ 非减，有 $u_{i+1}=\max(u_0,a(t_{i+1}))$，归纳初值由可行性条件给出。因此所有节点值均与精确解在相应时刻的值相同。
 
 </div>
 
@@ -8485,13 +8485,13 @@ $$
 
 <div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
 
-给定外力 $g$，令 $a(t)=\int_0^t g(s)ds$，则 $\|a(t)-a(s)\|\le M|t-s|$。对 $D(t)=C(t)-a(t)$，任意 $x-a(t)$（$x\in C(t)$）到 $D(s)$ 的距离至多 $\operatorname{dist}(x,C(s))+\|a(t)-a(s)\|$；交换 $t,s$ 给反向距离，所以 $d_H(D(t),D(s))\le (L+M)|t-s|$。应用无外力扫掠定理得 $z(t)\in D(t)$、$-z'(t)\in N_{D(t)}(z(t))$、$\|z'\|\le L+M$。置 $u=z+a$，有 $u\in C(t)$，因为平移后所有比较向量差不变，法锥 $N_{D(t)}z=N_{C(t)}u$，且 $g-u'=-z'$，故满足受力包含式。反向变换同样成立，因此唯一；速度界 $\|u'\|\le\|z'\|+\|g\|\le L+2M$，法向作用力界 $\|g-u'\|=\|z'\|\le L+M$。
+给定外力 $g$，令 $a(t)=\int_0^t g(s)ds$，则 $\|a(t)-a(s)\|\le M|t-s|$。对 $D(t)=C(t)-a(t)$，任意 $x-a(t)$（$x\in C(t)$）到 $D(s)$ 的距离至多 $\operatorname{dist}(x,C(s))+\|a(t)-a(s)\|$；交换 $t,s$ 得到反向距离的估计，所以 $d_H(D(t),D(s))\le (L+M)|t-s|$。由无外力扫掠定理得 $z(t)\in D(t)$、$-z'(t)\in N_{D(t)}(z(t))$、$\|z'\|\le L+M$。令 $u=z+a$，有 $u\in C(t)$，由于平移保持比较向量之差，法锥 $N_{D(t)}z=N_{C(t)}u$，且 $g-u'=-z'$，因而满足受力微分包含。反向变换同样成立，故解唯一。速度估计为 $\|u'\|\le\|z'\|+\|g\|\le L+2M$，法向作用力界 $\|g-u'\|=\|z'\|\le L+M$。
 
 </div>
 
 <div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
 
-在同一集合上，法锥单调性给 $\frac12(\|u-v\|^2)'\le\langle g-h,u-v\rangle\le\|g-h\|\|u-v\|$。令 $r_\varepsilon=\sqrt{\|u-v\|^2+\varepsilon^2}$，则 $r_\varepsilon'\le\|g-h\|\|u-v\|/r_\varepsilon\le\|g-h\|$。积分、令 $\varepsilon\downarrow0$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\int_0^t\|g-h\|$。对状态依赖外力定义 $\mathcal T w$ 为给定 $g(t)=f(t,w(t))$ 的受力解，初值固定；连续 $w$ 可由简单函数一致逼近，所以可测性和 Lipschitz 性保证此外力 Bochner 可测，且范数不超过 $M$。在时间长度 $\tau$ 上，
+在同一集合上，由法锥单调性得 $\frac12(\|u-v\|^2)'\le\langle g-h,u-v\rangle\le\|g-h\|\|u-v\|$。令 $r_\varepsilon=\sqrt{\|u-v\|^2+\varepsilon^2}$，则 $r_\varepsilon'\le\|g-h\|\|u-v\|/r_\varepsilon\le\|g-h\|$。积分并令 $\varepsilon\downarrow0$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\int_0^t\|g-h\|$。对状态依赖外力定义 $\mathcal T w$ 为外力 $g(t)=f(t,w(t))$ 对应的解，初值固定；连续 $w$ 可由简单函数一致逼近，由可测性和空间 Lipschitz 条件知此外力 Bochner 可测，且范数不超过 $M$。在长度为 $\tau$ 的时间区间内，
 
 $$
 \|\mathcal T w_1-\mathcal T w_2\|_\infty
@@ -8499,7 +8499,7 @@ $$
 \le\ell\tau\|w_1-w_2\|_\infty .
 $$
 
-取 $\ell\tau<1$（$\ell=0$ 不限制），得到连续函数空间上的压缩映射固定点，并以其末值为下一段初值重复有限次，得到全区间解。对同一 $f$ 的两个初值，在积分稳定性中取 $g=f(t,u),h=f(t,v)$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\ell\int_0^t\|u-v\|ds$，由 Gronwall 得指数稳定性。
+取 $\ell\tau<1$（$\ell=0$ 不限制），由压缩映射原理得唯一固定点，并以其终点值为下一段初值重复构造有限次，得到整个区间上的解。对同一 $f$ 的两个初值，对积分稳定性估计代入 $g=f(t,u),h=f(t,v)$，得到 $\|u(t)-v(t)\|\le\|u(0)-v(0)\|+\ell\int_0^t\|u-v\|ds$，由 Gronwall 得指数稳定性。
 
 </div>
 
@@ -8511,19 +8511,19 @@ $$
 \langle n,v-u\rangle=\langle n,z-u\rangle+\langle n,v-z\rangle\le\|n\|\delta.
 $$
 
-再对 $z'=P_Du$ 和 $m\in N_Dv$ 同样得到 $\langle m,u-v\rangle\le\|m\|\delta$。两式分别改写符号再相加，得 $\langle n-m,u-v\rangle\ge-\delta(\|n\|+\|m\|)$。对无外力解，$n=-u'$、$m=-v'$，由上一章速度界 $\|n\|\le L_C,\|m\|\le L_D$，于是
+再利用 $z'=P_Du$ 和 $m\in N_Dv$ 同理得 $\langle m,u-v\rangle\le\|m\|\delta$。将两式相加并改变符号，得 $\langle n-m,u-v\rangle\ge-\delta(\|n\|+\|m\|)$。对无外力解，$n=-u'$、$m=-v'$，由上一章速度界 $\|n\|\le L_C,\|m\|\le L_D$，于是
 
 $$
 \tfrac12(\|u-v\|^2)'=-\langle n-m,u-v\rangle\le\delta(t)(L_C+L_D).
 $$
 
-积分得 $\|u(t)-v(t)\|^2\le\|u(0)-v(0)\|^2+2(L_C+L_D)\int_0^t\delta(s)ds$。该证明只需 Hausdorff 距离有界，不要求集合之间存在任何特定匹配映射或共同内点。
+积分得 $\|u(t)-v(t)\|^2\le\|u(0)-v(0)\|^2+2(L_C+L_D)\int_0^t\delta(s)ds$。该证明只需 Hausdorff 距离有界，无需假设集合间存在特定的点对应关系或共同内点。
 
 </div>
 
 <div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
 
-在一步中记 $C_+=C(t_{i+1})$、$f_i=f(t_i,x_i)$。由投影非扩张，
+对一个时间步记 $C_+=C(t_{i+1})$、$f_i=f(t_i,x_i)$。由投影的非扩张性和集合移动条件，
 
 $$
 \begin{aligned}
@@ -8534,34 +8534,34 @@ $$
 \end{aligned}
 $$
 
-又投影最优性给 $x_i+h_i f_i-x_{i+1}\in N_{C_+}(x_{i+1})$，除以 $h_i$ 得离散法向作用力 $n_h=f_i-(x_{i+1}-x_i)/h_i$ 属于该法锥。其范数恰为到 $C_+$ 的距离除以 $h_i$，而
+又由投影的法锥刻画得 $x_i+h_i f_i-x_{i+1}\in N_{C_+}(x_{i+1})$，两端除以 $h_i$ 得离散法向作用力 $n_h=f_i-(x_{i+1}-x_i)/h_i$ 属于该法锥。其范数恰为到 $C_+$ 的距离除以 $h_i$，且
 
 $$
 \operatorname{dist}(x_i+h_i f_i,C_+)
 \le h_i\|f_i\|+\operatorname{dist}(x_i,C_+)\le Vh_i .
 $$
 
-所以两种量都由同一个 $V=L+M$ 控制。这比仅使用 $n_h=f_h-u_h'$ 的三角不等式更紧；线性插值速度最多 $V$，到右端点差不超过 $Vh$。
+因此两类估计均由同一常数 $V=L+M$ 控制。后一范数估计强于直接对 $n_h=f_h-u_h'$ 应用三角不等式所得的界；线性插值的速度范数不超过 $V$，与右端点值的距离不超过 $Vh$。
 
 </div>
 
 <div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
 
-令 $E_h=\|u_h-u\|^2$，$V=L+M$，$n_h=f_h-u_h'$、$n=f(t,u)-u'$。两法锥分别属于 $C(\theta_h)$ 与 $C(t)$，Hausdorff 差至多 $Lh$；且 $\|n_h\|,\|n\|\le V$。第三题给 $\langle-n_h+n,\bar u_h-u\rangle\le2VLh$，而 $\|u_h-\bar u_h\|\le Vh$，所以
+令 $E_h=\|u_h-u\|^2$，$V=L+M$，$n_h=f_h-u_h'$、$n=f(t,u)-u'$。两法锥分别对应集合 $C(\theta_h)$ 与 $C(t)$，集合间的 Hausdorff 距离不超过 $Lh$；且 $\|n_h\|,\|n\|\le V$。由第三题的估计得 $\langle-n_h+n,\bar u_h-u\rangle\le2VLh$，而 $\|u_h-\bar u_h\|\le Vh$，故
 
 $$
 \langle-n_h+n,u_h-u\rangle
 \le 2VLh+2V^2h.
 $$
 
-由 $t-t_i\le h$、$\|x_i-u_h(t)\|\le Vh$，时间和空间 Lipschitz 性给 $\|f_h-f(t,u(t))\|\le(B+\ell V)h+\ell\sqrt{E_h}$。代入 $E_h'/2=\langle f_h-f(t,u)-n_h+n,u_h-u\rangle$，设置 $C_0=B+\ell V$，得到
+由 $t-t_i\le h$、$\|x_i-u_h(t)\|\le Vh$，结合时间和空间 Lipschitz 条件得 $\|f_h-f(t,u(t))\|\le(B+\ell V)h+\ell\sqrt{E_h}$。代入 $E_h'/2=\langle f_h-f(t,u)-n_h+n,u_h-u\rangle$，令 $C_0=B+\ell V$，得到
 
 $$
 \tfrac12 E_h'\le\ell E_h+C_0h\sqrt{E_h}+2V(L+V)h
 \le(\ell+\tfrac12)E_h+\tfrac12 C_0^2 h^2+2V(L+V)h.
 $$
 
-最后一步使用 Young 不等式。由 $E_h(0)=0$，乘 $e^{-(2\ell+1)t}$ 积分，利用 $t\le T$ 得 $E_h(t)\le e^{(2\ell+1)T}T[C_0^2h^2+4V(L+V)h]$。取平方根即 $\sup_t\|u_h-u\|=O(\sqrt h)$，所有常数独立于网格划分。该结果的时间 Lipschitz 假设用于估计显式点值外力差，不能无理由删除。
+最后一步使用 Young 不等式。由 $E_h(0)=0$，两端乘以 $e^{-(2\ell+1)t}$ 后积分，由 $t\le T$ 得 $E_h(t)\le e^{(2\ell+1)T}T[C_0^2h^2+4V(L+V)h]$。开平方得 $\sup_t\|u_h-u\|=O(\sqrt h)$，所有常数与网格划分无关。时间 Lipschitz 假设保证显式点值采样的一致性，不能在不改变离散方案的情况下普遍省略。
 
 </div>
 
