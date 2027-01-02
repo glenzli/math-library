@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" role="img" aria-label="方框区域的外边界与内边界诱导取向">
+<title>方框区域的边界取向与矩形分解</title>
+<rect width="680" height="400" fill="white"/>
+<defs><marker id="out" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#365da6"/></marker><marker id="in" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#16766f"/></marker></defs>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<rect x="40" y="40" width="320" height="80" fill="#e5edf9"/><rect x="40" y="280" width="320" height="80" fill="#e5edf9"/>
+<rect x="40" y="120" width="80" height="160" fill="#e5f2ef"/><rect x="280" y="120" width="80" height="160" fill="#e5f2ef"/>
+<rect x="40" y="40" width="320" height="320" fill="none" stroke="#365da6" stroke-width="2.5"/>
+<rect x="120" y="120" width="160" height="160" fill="none" stroke="#16766f" stroke-width="2.5"/>
+<g stroke="#8494a6" stroke-width="1.6" stroke-dasharray="6 5"><path d="M40 120 H120 M280 120 H360 M40 280 H120 M280 280 H360"/></g>
+<g stroke="#365da6" stroke-width="2.7" marker-end="url(#out)"><path d="M165 360 H238"/><path d="M360 238 V165"/><path d="M238 40 H165"/><path d="M40 165 V238"/></g>
+<g stroke="#16766f" stroke-width="2.7" marker-end="url(#in)"><path d="M170 120 H235"/><path d="M280 170 V235"/><path d="M235 280 H170"/><path d="M120 235 V170"/></g>
+<text x="200" y="85" text-anchor="middle">上条</text><text x="200" y="325" text-anchor="middle">下条</text>
+<text x="80" y="205" text-anchor="middle">左条</text><text x="320" y="205" text-anchor="middle">右条</text>
+<text x="200" y="206" text-anchor="middle" fill="#6b7280">孔</text>
+<text x="400" y="91" font-size="19" font-weight="600">边界诱导取向</text>
+<path d="M403 132 H440" stroke="#365da6" stroke-width="2.7" marker-end="url(#out)"/>
+<text x="453" y="137" fill="#365da6">外框：逆时针</text>
+<path d="M403 180 H440" stroke="#16766f" stroke-width="2.7" marker-end="url(#in)"/>
+<text x="453" y="185" fill="#16766f">内框：顺时针</text>
+<path d="M403 228 H440" stroke="#8494a6" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="453" y="233">内部公共边</text>
+<text x="400" y="284" font-size="15" fill="#4b5563">沿每条边界正向行进时，</text>
+<text x="400" y="308" font-size="15" fill="#4b5563">方框区域均位于左侧。</text>
+</g></svg>
