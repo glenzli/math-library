@@ -10,7 +10,7 @@ $$
 \sup_{x\in A}|\varphi_n(x)|\longrightarrow0.
 $$
 
-弱星零表示在每个固定 $x\in X$ 上的配对趋于零；有限制性要求这种收敛在整个 $A$ 上一致。有界性本身并不足以保证有限制性。称 $A$ 为 Dunford–Pettis 集合，如果同一结论只要求对弱零（非仅弱星零）的对偶序列成立。由于 $X^*$ 的弱拓扑强于弱星拓扑，所以有限制集合一定是 DP 集合，逆命题一般不成立。
+弱星零要求 $\varphi_n(x)\to0$ 对每个固定 $x\in X$ 成立，而有限制性要求在集合 $A$ 上一致趋零。有界性本身不足以保证有限制性：在 $c_0$ 中，取标准基集合 $\{e_j:j\ge1\}$ 及对偶坐标泛函 $e_n^*$，则 $e_n^*\rightharpoonup^*0$，但 $\sup_j|e_n^*(e_j)|=1$。称非空有界集合 $A$ 为 Dunford–Pettis 集合（DP 集合），若任意弱零对偶序列均满足上式的一致收敛条件。因为对偶弱收敛蕴涵弱星收敛，所以有限制集合必为 DP 集合；逆向一般不成立（见113.2）。
 
 任何范数相对紧的集合都是有限制集合：若 $\varphi_n$ 弱星零，由一致有界原理 $\sup_n\|\varphi_n\|=M<\infty$。给定 $\epsilon>0$，在 $A$ 的范数紧闭包中取有限 $\epsilon$ 网 $x_1,\ldots,x_N$。对每个 $x\in A$ 选距离小于 $\epsilon$ 的网点，则
 
@@ -26,7 +26,7 @@ $$
 
 **定理 113.1。** Banach 空间 $X$ 具有 DP 性质，当且仅当它的每个相对弱紧集合都是 DP 集合。
 
-**证明。** 先设 $X$ 有 DP 性质。若相对弱紧的 $A$ 不是 DP 集合，则存在弱零对偶序列 $\varphi_n$ 满足 $\sup_A|\varphi_n(x)|$ 不趋零。取子列后可选 $x_n\in A$ 和 $\epsilon>0$，使 $|\varphi_n(x_n)|\ge\epsilon$。由于 $A$ 相对弱紧，其弱闭包弱紧；Eberlein–Šmulian 定理可取子列 $x_{n_k}\rightharpoonup x$，故 $x_{n_k}-x$ 弱零。第109章的双弱配对判据知 $\varphi_{n_k}(x_{n_k}-x)\to0$，而 $\varphi_{n_k}(x)\to0$，从而 $\varphi_{n_k}(x_{n_k})\to0$，矛盾。
+**证明。** 先设 $X$ 有 DP 性质。若相对弱紧的 $A$ 非 DP 集合，则存在弱零对偶序列 $\varphi_n$ 使 $\sup_{x\in A}|\varphi_n(x)|$ 不趋零，故取适当子列并重新编号，可设存在 $\epsilon>0$ 使各上确界大于 $\epsilon$。对每项选 $x_n\in A$ 满足 $|\varphi_n(x_n)|>\epsilon$。由 $A$ 相对弱紧，其弱闭包弱紧，Eberlein–Šmulian 定理给出子列 $x_{n_k}\rightharpoonup x$。不要求 $x\in A$；因 $x_{n_k}-x\rightharpoonup0$ 且 $\varphi_{n_k}\rightharpoonup0$ 于 $X^*$，由双弱配对判据得 $\varphi_{n_k}(x_{n_k}-x)\to0$。又 $\varphi_{n_k}(x)\to0$（以规范双对偶像评价），从而 $\varphi_{n_k}(x_{n_k})\to0$，矛盾。
 
 反之，若每个相对弱紧集合都是 DP 集合，任取 $x_n\rightharpoonup0$ 于 $X$，$\varphi_n\rightharpoonup0$ 于 $X^*$。集合 $\{0,x_1,x_2,\ldots\}$ 在弱拓扑中紧，因为收敛序列及其极限组成的集合紧（任一开覆盖中覆盖零的一个开集已覆盖全部充分晚的项，其余至多有限项）。故 $\sup_m|\varphi_n(x_m)|\to0$，从而 $|\varphi_n(x_n)|\to0$。由配对判据得到 DP 性质。
 
@@ -36,9 +36,9 @@ $$
 
 **定理 113.2。** 若 $B_{X^*}$ 在弱星拓扑下序列紧，则 $X$ 有 GP 性质。
 
-**证明。** 先证明一个有限维逼近引理：若 $A$ 是有界但非范数相对紧的集合，则存在 $\epsilon>0$，对每个有限维子空间 $E\subset X$，均可找 $x\in A$ 使 $\operatorname{dist}(x,E)>\epsilon$。反设结论不成立，对每个 $\epsilon>0$ 存在某有限维 $E$ 使所有 $x\in A$ 与 $E$ 的距离不超过 $\epsilon$。为每个 $x$ 选一个误差至多 $2\epsilon$ 的 $E$ 中近似向量，由有限维有界集全有界，取有限 $\epsilon$ 网覆盖这些近似向量，从而得到 $A$ 的有限 $3\epsilon$ 网。令 $\epsilon$ 任意小便知 $A$ 全有界；因 $X$ 完备，闭包范数紧，矛盾。
+**证明。** 首先证明有限维逼近引理。若有界集合 $A$ 非范数相对紧，则存在 $\epsilon>0$，使对任意有限维子空间 $E\subset X$，均存在 $x\in A$ 满足 $\operatorname{dist}(x,E)>\epsilon$。反设对每个 $\epsilon>0$，存在有限维 $E$ 使 $\sup_{x\in A}\operatorname{dist}(x,E)\le\epsilon$。任取该 $\epsilon$，对每个 $x\in A$ 选 $y_x\in E$ 使 $\|x-y_x\|<2\epsilon$，则 $\|y_x\|\le\sup_{z\in A}\|z\|+2\epsilon$。有限维有界集全有界，故 $\{y_x:x\in A\}$ 具有有限开球 $\epsilon$ 网，其中心取在 $X$ 中；三角不等式给 $A$ 有有限开球 $3\epsilon$ 网。由于 $\epsilon>0$ 任意，$A$ 全有界；又 $X$ 完备，$A$ 的范数闭包也完备且全有界，因而紧，矛盾，证得引理。
 
-设有限制集合 $A$ 不相对紧，由该引理递归选择 $x_n\in A$，使 $\operatorname{dist}(x_n,E_{n-1})>\epsilon$，其中 $E_{n-1}=\operatorname{span}\{x_1,\ldots,x_{n-1}\}$。在商空间 $X/E_{n-1}$ 中对 $x_n+E_{n-1}$ 使用 Hahn–Banach 支持泛函，再与商映射复合，得到 $\varphi_n\in B_{X^*}$ 满足
+假设有限制集合 $A$ 不相对紧。令 $E_0=\{0\}$，依上引理递归选 $x_n\in A$ 使 $\operatorname{dist}(x_n,E_{n-1})>\epsilon$，其中 $E_{n-1}=\operatorname{span}\{x_1,\ldots,x_{n-1}\}$ 为闭有限维子空间。商空间 $X/E_{n-1}$ 中元素 $x_n+E_{n-1}$ 的范数正是该距离。由 Hahn–Banach 定理选范数一的商空间泛函，在此非零元素上取值为其范数（实或复情形均可取正实值）。与范数不超过一的商映射复合得 $\varphi_n\in B_{X^*}$，满足
 
 $$
 \varphi_n|_{E_{n-1}}=0,\qquad\varphi_n(x_n)=\operatorname{dist}(x_n,E_{n-1})>\epsilon.
@@ -52,11 +52,11 @@ $$
 
 与有限制性矛盾，定理得证。该论证依赖于序列紧性而非仅拓扑紧性；一般非可度量的弱星紧单位球不能只凭紧性自动抽取收敛子列。
 
-若 $X$ 可分，可在其范数稠密的可数点集上对单位球中的任意序列选取逐点评价收敛的对角子列；一致范数界将其逐点 Cauchy 性推广至所有 $x\in X$，极限定义有界线性泛函。因此其对偶球弱星序列紧。若 $X$ 自反，则 $X^*$ 自反、对偶的弱与弱星拓扑相同，单位球弱紧且由 Eberlein–Šmulian 弱序列紧。因此这两类空间都具有 GP 性质。
+设 $X$ 可分。取其范数稠密集的可数枚举 $(v_j)$（若必要可重复元素），对任意 $(\varphi_n)\subset B_{X^*}$，由标量有界序列的收敛子列性质，在每个 $v_j$ 处逐次选取评价收敛的嵌套子列，再对角化得 $\varphi_{n_k}(v_j)$ 对每个 $j$ 收敛。任给 $x\in X$，有 $|\varphi_{n_k}(x)-\varphi_{n_l}(x)|\le2\|x-v_j\|+|\varphi_{n_k}(v_j)-\varphi_{n_l}(v_j)|$。先取合适的 $v_j$，再令 $k,l$ 足够大，知各 $x$ 上的评价为 Cauchy 序列；定义 $\varphi(x)=\lim_k\varphi_{n_k}(x)$，由极限与线性性及 $|\varphi_{n_k}(x)|\le\|x\|$ 知 $\varphi\in B_{X^*}$。故该对偶球弱星序列紧。若 $X$ 自反，$X^*$ 亦自反，则由 Banach–Alaoglu 定理及自反性，其闭单位球弱紧，应用 Eberlein–Šmulian 定理得弱序列紧性；因规范映射 $X\to X^{**}$ 满射，$X^*$ 的弱拓扑与弱星拓扑相同，故亦弱星序列紧。应用定理113.2，得两类空间均有 GP 性质。
 
 ## 113.4 有限制算子及反向的限制
 
-有界算子 $T:E\to X$ 称为有限制算子，若 $T(B_E)$ 为有限制集合。等价地每个 $\varphi_n\rightharpoonup^*0$ 于 $X^*$ 都满足
+有界线性算子 $T:E\to X$ 称为有限制算子，若 $T(B_E)$ 为有限制集合。等价地每个 $\varphi_n\rightharpoonup^*0$ 于 $X^*$ 都满足
 
 $$
 \|T^*\varphi_n\|_{E^*}
