@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" width="780" height="320" role="img" aria-labelledby="title desc">
+<title id="title">诱导表示中的两个陪集坐标</title>
+<desc id="desc">在 S3 上从 A3 的非平凡一维表示诱导，两个直和分量为1张量u和s张量u。旋转c在两分量分别作用为ω和ω逆，反射s交换两个分量。</desc>
+<rect width="780" height="320" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="31" y="35" font-size="22" font-weight="600">两个陪集分量及生成元作用</text>
+<text x="31" y="62" font-size="15">G = S₃，H = A₃，ω 为原始三次单位根</text>
+<rect x="66" y="104" width="220" height="70" rx="8" fill="#eaf1f4" stroke="#82a1ad" stroke-width="1.4"/>
+<text x="176" y="131" text-anchor="middle" font-size="18" font-weight="600">H</text>
+<text x="176" y="155" text-anchor="middle" font-size="16">e₁ = 1 ⊗ u</text>
+<rect x="494" y="104" width="220" height="70" rx="8" fill="#eaf1f4" stroke="#82a1ad" stroke-width="1.4"/>
+<text x="604" y="131" text-anchor="middle" font-size="18" font-weight="600">sH</text>
+<text x="604" y="155" text-anchor="middle" font-size="16">e₂ = s ⊗ u</text>
+<path d="M286.000 125.000 L494.000 125.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M385.000 130.000 L397.000 125.000 L385.000 120.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M494.000 155.000 L286.000 155.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M395.000 150.000 L383.000 155.000 L395.000 160.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="390" y="111" text-anchor="middle" fill="#356d66" font-size="16" font-weight="600">s</text>
+<text x="390" y="177" text-anchor="middle" fill="#356d66" font-size="16" font-weight="600">s</text>
+<path d="M176.000 174.000 L176.000 208.000 L91.000 208.000 L91.000 174.000" fill="none" stroke="#b97c4f" stroke-width="2"/>
+<path d="M138.500 203.000 L126.500 208.000 L138.500 213.000" fill="none" stroke="#b97c4f" stroke-width="2"/>
+<path d="M604.000 174.000 L604.000 208.000 L689.000 208.000 L689.000 174.000" fill="none" stroke="#b97c4f" stroke-width="2"/>
+<path d="M641.500 213.000 L653.500 208.000 L641.500 203.000" fill="none" stroke="#b97c4f" stroke-width="2"/>
+<text x="133" y="232" text-anchor="middle" font-size="15" fill="#a86e45">c：乘 ω</text>
+<text x="646" y="232" text-anchor="middle" font-size="15" fill="#a86e45">c：乘 ω⁻¹</text>
+<text x="390" y="279" text-anchor="middle" font-size="16" font-weight="600">旋转保持两陪集分量，反射交换它们。</text>
+<text x="390" y="301" text-anchor="middle" font-size="14">两个分量分别不是全群的不变子空间。</text>
+</g></svg>
