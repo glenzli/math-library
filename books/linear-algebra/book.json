@@ -986,32 +986,32 @@
     {
       "id": "matrix-sign-and-spectral-splitting",
       "file": "193_matrix_sign_and_spectral_splitting.md",
-      "title": "第一百九十三章　矩阵符号函数与左右半平面的谱分解"
+      "title": "第一百九十三章　矩阵符号函数与半平面谱分解"
     },
     {
       "id": "newton-matrix-sign-iteration",
       "file": "194_newton_matrix_sign_iteration.md",
-      "title": "第一百九十四章　Newton 符号迭代与 Cayley 平方变换"
+      "title": "第一百九十四章　Newton 矩阵符号迭代及 Cayley 变换"
     },
     {
       "id": "principal-matrix-square-root-and-block-sign",
       "file": "195_principal_matrix_square_root_and_block_sign.md",
-      "title": "第一百九十五章　一般矩阵的主平方根与块符号函数"
+      "title": "第一百九十五章　矩阵主平方根的存在唯一性与块符号函数"
     },
     {
       "id": "matrix-square-root-newton-and-denman-beavers",
       "file": "196_matrix_square_root_newton_and_denman_beavers.md",
-      "title": "第一百九十六章　Newton 平方根迭代与 Denman–Beavers 成对迭代"
+      "title": "第一百九十六章　矩阵平方根的 Newton 与 Denman–Beavers 迭代"
     },
     {
       "id": "brauer-cassini-ovals-and-spectral-counting",
       "file": "197_brauer_cassini_ovals_and_spectral_counting.md",
-      "title": "第一百九十七章　Brauer 双行谱定位与 Cassini 卵形区域"
+      "title": "第一百九十七章　Brauer 特征值包含定理与 Cassini 卵形区域"
     },
     {
       "id": "generalized-diagonal-dominance-and-inverse-bounds",
       "file": "198_generalized_diagonal_dominance_and_inverse_bounds.md",
-      "title": "第一百九十八章　广义对角占优、比较矩阵与逆的逐项界"
+      "title": "第一百九十八章　广义严格对角占优与逆矩阵的比较估计"
     },
     {
       "id": "trace-powers-and-newton-identities",
