@@ -5805,7 +5805,7 @@ $$
 
 <div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
 
-给定原样本，利用原经验分位数函数作用于独立均匀变量 $V_i$，每个排序位置占有长度 $1/n$ 的分位参数区间，故所得随机变量为从经验测度独立有放回地抽取的样本。由于 $Q_n$ 非减，如果 $V_{(1)}\le\cdots\le V_{(m)}$，则重抽样后的排序值可写成 $Q_n(V_{(1)}),\ldots,Q_n(V_{(m)})$，即使存在重合值亦成立。因此对 $u>0$，$Q_{n,m}^*(u)=Q_n(V_{(\lceil mu\rceil)})=Q_n(S_m(u))$，在 $u=0$ 选取一致端点版本即可。
+给定原样本，利用原经验分位数函数作用于相互独立、独立于原样本且均匀分布于 $[0,1]$ 的变量 $V_i$，每个排序位置占有长度 $1/n$ 的分位参数区间，故所得随机变量为从经验测度独立有放回地抽取的样本。由于 $Q_n$ 非减，如果 $V_{(1)}\le\cdots\le V_{(m)}$，则重抽样后的排序值可写成 $Q_n(V_{(1)}),\ldots,Q_n(V_{(m)})$，即使存在重合值亦成立。因此对 $u>0$，$Q_{n,m}^*(u)=Q_n(V_{(\lceil mu\rceil)})=Q_n(S_m(u))$，在 $u=0$ 选取一致端点版本即可。
 
 写 $Q_n=Q+n^{-1/2}H_n$，代入得
 
@@ -5819,7 +5819,7 @@ $$
 
 <div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
 
-第95章的指数折线构造与一致 Taylor 余项给出一个在 $C[0,1]$ 中分布族紧的连续过程 $\widetilde H_n$，满足 $\|H_n-\widetilde H_n\|_\infty\to0$ 依概率。对任意 $\delta$，
+在第95章的指数间隔同分布构造上，指数折线与一致 Taylor 余项给出一个在 $C[0,1]$ 中分布族紧的连续过程 $\widetilde H_n$，满足 $\|H_n-\widetilde H_n\|_\infty\to0$ 依概率。对任意 $\delta$，
 
 $$
 \omega(H_n,\delta)\le2\|H_n-\widetilde H_n\|_\infty+\omega(\widetilde H_n,\delta).
@@ -5846,9 +5846,9 @@ $$
 
 <div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
 
-$H_n$ 与 $V_m$ 对每个 $(n,m)$ 均相互独立，二者边际都弱收敛至 $Z$。边际分布族紧蕴含联合分布族紧，由独立性可将乘积测试函数的期望分解；在紧子集可用有限和乘积测试函数一致逼近连续测试函数，从而确定联合极限是独立的 $(Z,Z')$。再利用 $U_{n,m}^*-V_m\to0$ 依概率及 Slutsky 定理，获得 $(H_n,U_{n,m}^*)\Rightarrow(Z,Z')$。
+$H_n$ 与 $V_m$ 对每个 $(n,m)$ 均相互独立，二者在 $n,m\to\infty$ 时边际都弱收敛至 $Z$。边际分布族紧蕴含联合分布族紧，由独立性可将乘积测试函数的期望分解；在紧子集可用有限和乘积测试函数一致逼近连续测试函数，从而确定联合极限是独立的 $(Z,Z')$。再利用 $U_{n,m}^*-V_m\to0$ 依概率及 Slutsky 定理，获得 $(H_n,U_{n,m}^*)\Rightarrow(Z,Z')$。
 
-精确分解 $\sqrt m(Q_{n,m}^*-Q)=\sqrt{m/n}H_n+U_{n,m}^*$ 因而依分布趋于 $\sqrt\rho Z+Z'$。其协方差为
+当 $m/n\to\rho\in[0,\infty)$ 时，由精确分解 $\sqrt m(Q_{n,m}^*-Q)=\sqrt{m/n}H_n+U_{n,m}^*$ 可得该过程依分布趋于 $\sqrt\rho Z+Z'$。其协方差为
 
 $$
 \operatorname{Cov}((\sqrt\rho Z+Z')(s),(\sqrt\rho Z+Z')(t))
@@ -5861,7 +5861,7 @@ $$
 
 <div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
 
-由分位数距离公式可得 $mW_2(\mu_{n,m}^*,\mu_n)^2=\|U_{n,m}^*\|_2^2$。均匀总体的 $f(Q)=1$，所以条件过程分布收敛至标准桥，且
+由分位数距离公式可得 $mW_2(\mu_{n,m}^*,\mu_n)^2=\|U_{n,m}^*\|_2^2$。在原样本量和重抽样量均趋无穷且比例有界时，均匀总体的 $f(Q)=1$，所以条件过程分布收敛至标准桥，且
 
 $$
 \mathbb E\|B\|_2^2=\int_0^1u(1-u)\,du=\frac16.
@@ -5900,7 +5900,7 @@ $$
 T_{n,m}^*=\|\sqrt{m/n}H_n+U_{n,m}^*\|_p-\sqrt{m/n}\|H_n\|_p.
 $$
 
-由联合桥极限，$m/n\to\rho>0$ 时该统计量依分布收敛至 $Y_\rho=\|\sqrt\rho Z+Z'\|_p-\sqrt\rho\|Z\|_p$。记 $S=\sqrt\rho Z+Z',T=Z-\sqrt\rho Z'$，有限维联合高斯且两者交叉协方差为零，故两个过程独立，均与 $\sqrt{1+\rho}Z$ 同分布。由反三角不等式，
+由联合桥极限，当 $n,m\to\infty$ 且 $m/n\to\rho\in(0,\infty)$ 时该统计量依分布收敛至 $Y_\rho=\|\sqrt\rho Z+Z'\|_p-\sqrt\rho\|Z\|_p$。记 $S=\sqrt\rho Z+Z',T=Z-\sqrt\rho Z'$，有限维联合高斯且两者交叉协方差为零，故两个过程独立，均与 $\sqrt{1+\rho}Z$ 同分布。由反三角不等式，
 
 $$
 \sqrt\rho\|Z\|_p
@@ -5930,13 +5930,13 @@ $$
 \le2\sqrt{m/n}\|H_n\|_p.
 $$
 
-因为 $H_n$ 在 $L^p$ 中紧，若 $m/n\to0$，右侧趋零依概率，而且只依赖原样本，可直接控制条件有界 Lipschitz 距离。于是中心化固定目标统计量也具有第一种方法的正确极限。如果仅有 $m/n$ 有界，它可能沿某子列趋于正数；前题证明此时实际条件分布不一致，所以小样本比例趋零在固定真实目标的中心化方法中是必要的。
+因为 $H_n$ 在 $L^p$ 中紧，若 $m/n\to0$ 且 $m\to\infty$，右侧趋零依概率，而且只依赖原样本，可直接控制条件有界 Lipschitz 距离。于是中心化固定目标统计量也具有第一种方法的正确极限。在 $n,m\to\infty$ 且 $m/n$ 有界的范围内，若比例不趋零，则存在趋于严格正数的比例子列；前题证明沿该子列条件分布不一致，所以在此范围内，小样本比例趋零对于固定真实目标的中心化方法是必要的。
 
 </div>
 
 <div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
 
-设共同分位为 $Q$、密度 $f$，两份原经验分位误差分别为 $\sqrt n(Q_n-Q)$ 与 $\sqrt\ell(R_\ell-Q)$。重抽样中心化过程分别为 $\sqrt n(Q_n^*-Q_n)$、$\sqrt\ell(R_\ell^*-R_\ell)$。第97章给出每一组原过程与重抽样中心化过程的联合极限为相互独立的 $Z$ 的副本；两组原样本与附加抽样变量彼此独立，故四个极限过程相互独立。
+设共同分位数函数为 $Q$、密度为 $f$，且两个独立原样本的样本量 $n,\ell\to\infty$，$n/(n+\ell)\to\lambda\in[0,1]$；两份原经验分位误差分别为 $\sqrt n(Q_n-Q)$ 与 $\sqrt\ell(R_\ell-Q)$。重抽样中心化过程分别为 $\sqrt n(Q_n^*-Q_n)$、$\sqrt\ell(R_\ell^*-R_\ell)$。第97章给出每一组原过程与重抽样中心化过程的联合极限为相互独立的 $Z$ 的副本；两组原样本与附加抽样变量彼此独立，故四个极限过程相互独立。
 
 在有效样本量尺度 $b_{n,\ell}$，重抽样中心化分位差是
 
@@ -5945,7 +5945,7 @@ $$
 -\sqrt{n/(n+\ell)}\,\sqrt\ell(R_\ell^*-R_\ell).
 $$
 
-两边各有正确的条件桥极限，且给定原样本独立，所以乘积条件分布收敛，由线性映射导出极限 $\sqrt{1-\lambda}Z_1'-\sqrt\lambda Z_2'$。其协方差仍恰为单条 $Z$ 的协方差，故与 $Z$ 同分布。取 $L^p$ 范数得到正确的条件极限 $\|Z\|_p$。原分位差在相同尺度下依分布趋于 $\sqrt{1-\lambda}Z_1-\sqrt\lambda Z_2$，也是单桥且与重抽样误差独立。普通中心化距离相当于两过程之和的范数减原过程范数，因而其无条件极限是 $\|Z+Z'\|_p-\|Z\|_p$，由习题2取负值的概率严格为正，由习题3可知普通中心化方法不一致。
+两边各有正确的条件桥极限，且给定原样本独立，所以乘积条件分布收敛，通过第97.5节的条件一阶矩控制将变化的确定性系数替换为其极限，再由线性映射导出极限 $\sqrt{1-\lambda}Z_1'-\sqrt\lambda Z_2'$。其协方差仍恰为单条 $Z$ 的协方差，故与 $Z$ 同分布。取 $L^p$ 范数得到正确的条件极限 $\|Z\|_p$。原分位差在相同尺度下依分布趋于 $\sqrt{1-\lambda}Z_1-\sqrt\lambda Z_2$，也是单桥且与重抽样误差独立。普通中心化距离相当于两过程之和的范数减原过程范数，因而其无条件极限是 $\|Z+Z'\|_p-\|Z\|_p$，由习题2取负值的概率严格为正，由习题3可知普通中心化方法不一致。
 
 </div>
 
@@ -5990,12 +5990,12 @@ $$
 H(\mu\mid\gamma)\le\langle G_Q,Q-R\rangle-\tfrac\kappa2\|Q-R\|_2^2
 \le \sqrt I W_2-\tfrac\kappa2 W_2^2.
 $$
-此即 HWI 不等式。再将一阶支撑不等式应用于从 $R$ 到 $Q$ 的变分，由于参考测度的一阶变分代表为零，得 $H\ge\kappa W_2^2/2$；当 $\kappa>0$ 才能除以 $\kappa$ 得所需的运输-熵不等式。对 HWI 右侧配方，$W_2\sqrt I-\kappa W_2^2/2=I/(2\kappa)-\kappa(W_2-\sqrt I/\kappa)^2/2\le I/(2\kappa)$，得到对数 Sobolev 式。$\kappa=0$ 时运输下界只剩 $H\ge0$，HWI 右端的负二次项消失，不能由这一证明得到有限系数；这不等于声称有限区间上不存在其他方法导出的不等式。
+此即 HWI 不等式。再将一阶支撑不等式应用于从 $R$ 到 $Q$ 的变分，由于参考测度的一阶变分代表为零，得 $H\ge\kappa W_2^2/2$；当 $\kappa>0$ 才能除以 $\kappa$ 得所需的运输-熵不等式。当 $\kappa>0$ 时对 HWI 右侧配方，$W_2\sqrt I-\kappa W_2^2/2=I/(2\kappa)-\kappa(W_2-\sqrt I/\kappa)^2/2\le I/(2\kappa)$，得到对数 Sobolev 式。$\kappa=0$ 时运输下界只剩 $H\ge0$，HWI 右端的负二次项消失，不能由这一证明得到有限系数；这不等于声称有限区间上不存在其他方法导出的不等式。
 
 </div>
 <div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
 
-对严格正的 $h$，取 $\rho=h^2r$ 且 $\int h^2d\gamma=1$。则 $H=\int h^2\log h^2d\gamma$，$I=\int h^2|2h'/h|^2d\gamma=4\int|h'|^2d\gamma$，故 $H\le2\kappa^{-1}\int|h'|^2d\gamma$。若 $h$ 为一般实 $C^1$ 函数，设 $h_\epsilon=(h^2+\epsilon^2)^{1/2}/(1+\epsilon^2)^{1/2}$。所得函数严格正且平方积分归一化，$h_\epsilon^2\to h^2$ 一致，连续函数 $x\log x$ 在 $x=0$ 取零，因此熵收敛。另一方面 $|h_\epsilon'|^2=h^2|h'|^2/((1+\epsilon^2)(h^2+\epsilon^2))\le|h'|^2$，故其 Dirichlet 能量的上极限不超过原能量。让 $\epsilon\downarrow0$ 即得结论。
+仍设 $\kappa>0$；对严格正的 $h$，取 $\rho=h^2r$ 且 $\int h^2d\gamma=1$。则 $H=\int h^2\log h^2d\gamma$，$I=\int h^2|2h'/h|^2d\gamma=4\int|h'|^2d\gamma$，故 $H\le2\kappa^{-1}\int|h'|^2d\gamma$。若 $h$ 为一般实 $C^1$ 函数，设 $h_\epsilon=(h^2+\epsilon^2)^{1/2}/(1+\epsilon^2)^{1/2}$。所得函数严格正且平方积分归一化，$h_\epsilon^2\to h^2$ 一致，连续函数 $x\log x$ 在 $x=0$ 取零，因此熵收敛。另一方面 $|h_\epsilon'|^2=h^2|h'|^2/((1+\epsilon^2)(h^2+\epsilon^2))\le|h'|^2$，故其 Dirichlet 能量的上极限不超过原能量。让 $\epsilon\downarrow0$ 即得结论。
 
 </div>
 
@@ -6008,17 +6008,17 @@ $$
 </div>
 <div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
 
-固定参照概率测度 $\eta$ 的分位数函数 $R$，则 $D=\|Q_t-R\|_2^2/2$、$D'=\langle Q_t-R,\partial_tQ_t\rangle=\langle G_{Q_t},R-Q_t\rangle$。由第99章一阶支撑不等式可得 $D'+\kappa D+H(\mu_t\mid\gamma)\le H(\eta\mid\gamma)$。乘以 $e^{\kappa t}$ 后左侧距离项成为 $(e^{\kappa t}D)'$，从零到 $t$ 积分得到
+固定具有严格正 $C^1$ 密度的参照概率测度 $\eta$，记其分位数函数为 $R$，则 $D=\|Q_t-R\|_2^2/2$、$D'=\langle Q_t-R,\partial_tQ_t\rangle=\langle G_{Q_t},R-Q_t\rangle$。由第99章一阶支撑不等式可得 $D'+\kappa D+H(\mu_t\mid\gamma)\le H(\eta\mid\gamma)$。乘以 $e^{\kappa t}$ 后左侧距离项成为 $(e^{\kappa t}D)'$，从零到 $t$ 积分得到
 $$
 e^{\kappa t}D(t)+\int_0^t e^{\kappa s}H(\mu_s\mid\gamma)ds
 \le D(0)+H(\eta\mid\gamma)\int_0^t e^{\kappa s}ds.
 $$
-特别地，当 $\kappa=0$ 时 $D(t)+\int_0^t H(\mu_s\mid\gamma)ds\le D(0)+tH(\eta\mid\gamma)$；取平稳测度为参照即右端为 $D(0)$。这时既得到距离非增（也可直接从微分式），又得到熵的时间积分的有限上界。
+特别地，当 $\kappa=0$ 时 $D(t)+\int_0^t H(\mu_s\mid\gamma)ds\le D(0)+tH(\eta\mid\gamma)$；取平稳测度为参照即右端为 $D(0)$。这时既得到距离非增（也可直接从微分式），又得到熵的时间积分的有限上界；若解全时间存在，则该界亦控制无穷时间积分。
 
 </div>
 <div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
 
-对同一方程的两个解，记分位数函数之差 $z=Q-\widetilde Q$，则 $z'=-(G_Q-G_{\widetilde Q})$（此处导数为时间）。强单调性给 $\tfrac12(d/dt)\|z\|_2^2\le-\kappa\|z\|_2^2$，积分因子得 $\|z_t\|_2\le e^{-\kappa t}\|z_0\|_2$。分位数距离等于 $W_2$，因此相同初值的两个解必相同。取 $\widetilde\mu=\gamma$ 得平方距离的衰减因子 $e^{-2\kappa t}$。EVI 取 $\gamma$ 时，若只利用 $H\ge0$，则 $D'+\kappa D\le0$，平方距离上界的因子为 $e^{-\kappa t}$；若 $\kappa>0$，此界较弱，使用第99章下界 $H\ge\kappa D$，则 $D'+2\kappa D\le0$，得到较强的衰减上界。
+对同一方程的两个解，记分位数函数之差 $z=Q-\widetilde Q$，则 $z'=-(G_Q-G_{\widetilde Q})$（此处导数为时间）。第99章带常数 $\kappa$ 的单调性不等式给出 $\tfrac12(d/dt)\|z\|_2^2\le-\kappa\|z\|_2^2$，积分因子得 $\|z_t\|_2\le e^{-\kappa t}\|z_0\|_2$。分位数距离等于 $W_2$，因此相同初值的两个解必相同。取 $\widetilde\mu=\gamma$ 得平方距离的衰减因子 $e^{-2\kappa t}$。EVI 取 $\gamma$ 时，若只利用 $H\ge0$，则 $D'+\kappa D\le0$，平方距离上界的因子为 $e^{-\kappa t}$；若 $\kappa>0$，此界较弱，使用第99章下界 $H\ge\kappa D$，则 $D'+2\kappa D\le0$，得到较强的衰减上界。
 
 </div>
 <div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
@@ -6055,7 +6055,7 @@ $$
 </div>
 <div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
 
-若绝对连续，取 $\phi_n=\max(-n,\min(n,\log h))$（$h=0$ 时 $-n$）。有 $e^{\phi_n}\le h+1$ 且趋于 $h$，故其积分趋于一。对 $h\ge1$，$h\phi_n$ 非负单调趋向 $h\log h$；对 $h<1$，绝对值由 $|h\log h|\le1/e$ 支配，因此 $\int\phi_n d\mu\to H(\mu\mid\gamma)$（允许无穷值）。若 $\mu\not\ll\gamma$，取 $\gamma(A)=0,\mu(A)>0$，$\phi_n=n1_A$ 使归一化积分等于一，测试值为 $n\mu(A)\to\infty$。最后对固定有界 Borel 函数，先用简单函数逼近，再以有限 Radon 测度 $\mu+\gamma$ 的内外正则性及 Urysohn 引理，以连续函数逼近各示性函数，得到一致有界连续逼近列在 $L^1(\mu+\gamma)$ 中收敛。指数在共同值域 Lipschitz，故两个测试积分分别收敛，对数也收敛（指数积分严格正）。由此连续测试具有同一上确界。
+若绝对连续，取 $\phi_n=\max(-n,\min(n,\log h))$（$h=0$ 时 $-n$）。有 $e^{\phi_n}\le h+1$ 且趋于 $h$，故其积分趋于一。对 $h\ge1$，$h\phi_n$ 非负单调趋向 $h\log h$；对 $h<1$，绝对值由 $|h\log h|\le1/e$ 支配，因此 $\int\phi_n d\mu\to H(\mu\mid\gamma)$（允许无穷值）。若 $\mu\not\ll\gamma$，取 $\gamma(A)=0,\mu(A)>0$，$\phi_n=n1_A$ 使归一化积分等于一，测试值为 $n\mu(A)\to\infty$。最后对固定有界 Borel 函数，先用简单函数一致逼近，再由有限 Radon 测度 $\mu+\gamma$ 的内外正则性及 Urysohn 引理，以连续函数逼近各示性函数，线性组合后截断至原有值域界，得到在 $L^1(\mu+\gamma)$ 中收敛的一致有界连续逼近列。指数在共同值域 Lipschitz，故两个测试积分分别收敛，对数也收敛（指数积分严格正）。由此连续测试具有同一上确界。
 
 </div>
 <div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
@@ -6075,7 +6075,7 @@ $$
 </div>
 <div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
 
-对两个有限熵端点分别取恢复概率 $\mu_{i,n}$。$L^1$ 密度收敛推出弱收敛；由紧区间支撑知 $W_2$ 收敛，由分位数等距表示即 $\|Q_{i,n}-Q_i\|_2\to0$。线性插值保留该收敛，且 $\|Q_{0,n}-Q_{1,n}\|_2\to\|Q_0-Q_1\|_2$。将第99章光滑端点的强凸式应用于 $\mu_{i,n}$，右侧各项收敛，左侧由下半连续性其下极限至少为插值极限的熵，得到一般的位移凸性。若有端点熵为无穷，对严格中间参数右端为无穷，不等式自动成立。$\kappa>0$ 时对单个恢复列使用第99章 $W_2^2(\mu_n,\gamma)\le2H(\mu_n\mid\gamma)/\kappa$ 取极限得一般运输界。恢复序列只控制 $L^1$ 密度与熵，并未给出 $\nabla\log\rho_n$ 的能量收敛或有界性，不能凭此把 Fisher 信息相关式自动推广到同一类密度。
+对两个有限熵端点分别取恢复概率 $\mu_{i,n}$。$L^1$ 密度收敛推出弱收敛；由紧区间支撑知 $W_2$ 收敛，由分位数等距表示即 $\|Q_{i,n}-Q_i\|_2\to0$。线性插值保留该收敛，且 $\|Q_{0,n}-Q_{1,n}\|_2\to\|Q_0-Q_1\|_2$。将第99章光滑端点的强凸式应用于 $\mu_{i,n}$，右侧各项收敛，左侧由下半连续性其下极限至少为插值极限的熵，得到一般的位移凸性。若有端点熵为无穷，对严格中间参数右端为无穷，不等式自动成立；两端点参数直接按恒等式处理，不使用 $0\cdot\infty$。$\kappa>0$ 时对单个恢复列使用第99章 $W_2^2(\mu_n,\gamma)\le2H(\mu_n\mid\gamma)/\kappa$ 取极限得一般运输界。恢复序列只控制 $L^1$ 密度与熵，并未给出 $\nabla\log\rho_n$ 的能量收敛或有界性，不能凭此把 Fisher 信息相关式自动推广到同一类密度。
 
 </div>
 
@@ -6083,12 +6083,12 @@ $$
 
 <div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
 
-分位数函数集合 $\mathcal K$ 在 $L^2(0,1)$ 紧致，亦即区间上概率测度的空间在 $W_2$ 中紧。最小化目标 $H(v)+\|v-x\|^2/(2\tau)$ 下半连续，且测试 $v=Q_\gamma$ 时有限，故有限下确界可由最小化序列的收敛子列及下半连续性达到。不要求初始测度具有有限熵，因为这个测试不使用 $H(x)$。由第101章位移强凸及平方距离恒等式，目标的强凸系数为 $\kappa+1/\tau>0$。若有两个不同的有限熵极小点，则中点的目标值至多为最小值减去 $(\kappa+1/\tau)\|v-w\|^2/8$，与最小性矛盾，故唯一。
+分位数函数集合 $\mathcal K$ 在 $L^2(0,1)$ 紧致，亦即区间上概率测度的空间在 $W_2$ 中紧。最小化目标 $H(v)+\|v-x\|^2/(2\tau)$ 下半连续，且测试 $v=Q_\gamma$ 时有限，故有限下确界可由最小化序列的收敛子列及下半连续性达到。不要求初始测度具有有限熵，因为这个测试不使用 $H(x)$。由第101章带参数 $\kappa$ 的位移凸性及平方距离恒等式，目标的强凸系数为 $\kappa+1/\tau>0$。若有两个不同的有限熵极小点，则中点的目标值至多为最小值减去 $(\kappa+1/\tau)\|v-w\|^2/8$，与最小性矛盾，故唯一。
 
 </div>
 <div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
 
-对 $u=J_\tau x$、有限熵参照 $v$，取 $u_\lambda=u+\lambda(v-u)$ 作为极小化问题的比较点，得到 $0\le H(u_\lambda)-H(u)+(\|u_\lambda-x\|^2-\|u-x\|^2)/(2\tau)$。强凸上界与平方展开使右边至多
+对 $u=J_\tau x$、有限熵参照 $v$，取 $u_\lambda=u+\lambda(v-u)$ 作为极小化问题的比较点，得到 $0\le H(u_\lambda)-H(u)+(\|u_\lambda-x\|^2-\|u-x\|^2)/(2\tau)$。对 $0<\lambda\le1$ 由带参数 $\kappa$ 的位移凸性上界与平方展开，右边至多
 $$
 \lambda[H(v)-H(u)-\tfrac\kappa2(1-\lambda)\|v-u\|^2+\tfrac1\tau\langle u-x,v-u\rangle+\tfrac{\lambda}{2\tau}\|v-u\|^2].
 $$
@@ -6106,12 +6106,12 @@ $$
 </div>
 <div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
 
-在变分支撑不等式中取 $v=Q_\gamma$，用 $H(Q_\gamma)=0$，得 $H(u)\le\tau^{-1}\|x-u\|\|u-Q_\gamma\|-\kappa\|u-Q_\gamma\|^2/2\le\|x-u\|^2/(2\kappa\tau^2)$（将二次函数配方）。对 $H(x)$ 有限的输入，离散 EVI 取 $v=x$ 得 $H(x)-H(u)\ge(1/\tau+\kappa/2)\|u-x\|^2$。结合前式得到 $H(x)\ge[1+2\kappa\tau+\kappa^2\tau^2]H(u)$，迭代即给熵的衰减上界 $(1+\kappa\tau)^{-2k}$。后验距离界可由近端映射的收缩估计及三角不等式推出：$(1+\kappa\tau)\|u-Q_\gamma\|\le\|x-Q_\gamma\|\le\|x-u\|+\|u-Q_\gamma\|$，整理得 $\|u-Q_\gamma\|\le\|u-x\|/(\kappa\tau)$。
+设 $\kappa>0$；在变分支撑不等式中取 $v=Q_\gamma$，用 $H(Q_\gamma)=0$，得 $H(u)\le\tau^{-1}\|x-u\|\|u-Q_\gamma\|-\kappa\|u-Q_\gamma\|^2/2\le\|x-u\|^2/(2\kappa\tau^2)$（将二次函数配方）。对 $H(x)$ 有限的输入，离散 EVI 取 $v=x$ 得 $H(x)-H(u)\ge(1/\tau+\kappa/2)\|u-x\|^2$。结合前式得到 $H(x)\ge[1+2\kappa\tau+\kappa^2\tau^2]H(u)$，迭代即给熵的衰减上界 $(1+\kappa\tau)^{-2k}$。后验距离界可由近端映射的收缩估计及三角不等式推出：$(1+\kappa\tau)\|u-Q_\gamma\|\le\|x-Q_\gamma\|\le\|x-u\|+\|u-Q_\gamma\|$，整理得 $\|u-Q_\gamma\|\le\|u-x\|/(\kappa\tau)$。
 
 </div>
 <div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
 
-以 $x^k$ 本身作为变分步的比较点，$H(x^{k+1})+\|x^{k+1}-x^k\|^2/(2\tau)\le H(x^k)$。逐项求和并利用 $H\ge0$，得 $\sum_{k=n}^{m-1}\|x^{k+1}-x^k\|^2\le2\tau H(x^n)\le2\tau H(x^0)$。线性分位插值每段速度为 $(x^{k+1}-x^k)/\tau$，平方时间积分为 $\|x^{k+1}-x^k\|^2/\tau$，累计不超过 $2H(x^0)$。任意 $s<t$ 利用积分速度及 Cauchy–Schwarz 得 $\|X_\tau(t)-X_\tau(s)\|\le\sqrt{2H(x^0)}|t-s|^{1/2}$。值域包含于紧集 $\mathcal K$，因此在有理时间（并含端点）上对任意趋零步长序列作对角收敛子列；有限时间网格及统一连续模保证该子列一致 Cauchy，由完备性得到一致极限。每个时间段分段常值插值与线性插值偏差至多单步长度 $\le\sqrt{2\tau H(x^0)}$，也趋零。该结论仅建立轨道的紧性，不能直接确定极限满足的偏微分方程。
+设初始熵有限，且 $\tau>0$、$1+\kappa\tau>0$。以 $x^k$ 本身作为变分步的比较点，$H(x^{k+1})+\|x^{k+1}-x^k\|^2/(2\tau)\le H(x^k)$。逐项求和并利用 $H\ge0$，得 $\sum_{k=n}^{m-1}\|x^{k+1}-x^k\|^2\le2\tau H(x^n)\le2\tau H(x^0)$。线性分位插值每段速度为 $(x^{k+1}-x^k)/\tau$，平方时间积分为 $\|x^{k+1}-x^k\|^2/\tau$，累计不超过 $2H(x^0)$。任意 $s<t$ 利用积分速度及 Cauchy–Schwarz 得 $\|X_\tau(t)-X_\tau(s)\|\le\sqrt{2H(x^0)}|t-s|^{1/2}$。值域包含于紧集 $\mathcal K$，因此在有理时间（并含端点）上对任意趋零步长序列作对角收敛子列；有限时间网格及统一连续模保证该子列一致 Cauchy，由完备性得到一致极限。每个时间段分段常值插值与线性插值偏差至多单步长度 $\le\sqrt{2\tau H(x^0)}$，也趋零。该结论仅建立轨道的紧性，不能直接确定极限满足的偏微分方程。
 
 </div>
 

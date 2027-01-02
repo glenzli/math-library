@@ -16,12 +16,12 @@ I(\mu\mid\gamma)=\int_a^b\rho|(\log\rho+V)'|^2\,dx .
 $$
 两个泛函在此类密度上均有限。将 $h=\rho/(Z^{-1}e^{-V})$ 代入，利用 $h\log h-h+1\ge0$ 和 $\int h\,d\gamma=1$，可得 $H\ge0$，等号当且仅当 $h\equiv1$（严格正的连续密度使几乎处处相等变为处处相等）。
 
-记 $Q$ 为 $\mu$ 的分位数函数。在此假设下，分布函数严格递增，$Q\in C^2([0,1])$，$Q(0)=a,Q(1)=b$，且 $\rho(Q(u))Q'(u)=1$。应用变量代换 $x=Q(u)$ 得
+记 $Q$ 为 $\mu$ 的分位数函数。在此假设下，分布函数是由 $[a,b]$ 到 $[0,1]$ 的严格递增 $C^2$ 双射，且导数有正下界，$Q\in C^2([0,1])$，$Q(0)=a,Q(1)=b$，且 $\rho(Q(u))Q'(u)=1$。应用变量代换 $x=Q(u)$ 得
 $$
 \mathcal H(Q):=H(\mu\mid\gamma)
 =\int_0^1[-\log Q'(u)+V(Q(u))]\,du+\log Z .
 $$
-反之，任何满足上述端点、严格正导数的 $C^2$ 函数都对应一个具有上述性质的概率密度。这些函数的凸组合保持端点与严格正导数，因而构成 $L^2(0,1)$ 中的一个凸子集（不声称在 $L^2$ 中闭）。
+反之，任何满足上述端点、严格正导数的 $C^2$ 函数，其逆函数在 $[a,b]$ 上严格递增，导数给出一个积分为一且具有上述性质的概率密度。这些函数的凸组合保持端点与严格正导数，因而构成 $L^2(0,1)$ 中的一个凸子集（不声称在 $L^2$ 中闭）。
 
 ## 99.2 相对熵的位移凸性
 
@@ -29,7 +29,7 @@ $$
 $$
 Q_t=(1-t)Q_0+tQ_1,\quad 0\le t\le1.
 $$
-由第82章，该插值是 $W_2$ 常速测地线的分位数函数，$\|\Delta Q\|_2=W_2(\mu_0,\mu_1)$。由于分位数插值的导数具有统一正下界，可以在积分号下对 $\mathcal H(Q_t)$ 微分：
+由第82章，该插值是 $W_2$ 常速测地线的分位数函数，$\|\Delta Q\|_2=W_2(\mu_0,\mu_1)$。由于两端分位数函数的导数均具有正下界，插值的导数也具有统一正下界；在紧参数域内，被积函数的前两阶时间导数均连续有界，故可在积分号下对 $\mathcal H(Q_t)$ 微分：
 $$
 \frac{d^2}{dt^2}\mathcal H(Q_t)
 =\int_0^1\left[\frac{(\Delta Q')^2}{(Q_t')^2}+V''(Q_t)(\Delta Q)^2\right]du
@@ -50,7 +50,7 @@ $$
 
 ## 99.3 一阶变分及 Fisher 信息
 
-变分方向 $v=Q_1-Q_0$ 满足 $v(0)=v(1)=0$，由能量积分表示可得
+沿从 $Q=Q_0$ 到 $Q_1$ 的线性插值计算，变分方向 $v=Q_1-Q_0$ 满足 $v(0)=v(1)=0$，由能量积分表示可得
 $$
 D\mathcal H(Q)[v]=\int_0^1\left[-\frac{v'}{Q'}+V'(Q)v\right]du
 =\int_0^1G_Qv\,du
@@ -87,7 +87,7 @@ W_2^2(\mu,\gamma)\le \frac2\kappa H(\mu\mid\gamma),\qquad
 H(\mu\mid\gamma)\le\frac1{2\kappa}I(\mu\mid\gamma).
 $$
 
-**证明。** 令参考概率测度的分位数函数为 $Q_\gamma$，$H(\gamma\mid\gamma)=0$。将 $R=Q_\gamma$ 代入一阶强凸不等式，移项后应用 Cauchy–Schwarz 不等式可得
+**证明。** 令参考概率测度的分位数函数为 $Q_\gamma$，$H(\gamma\mid\gamma)=0$。将 $R=Q_\gamma$ 代入一阶支撑不等式（对任意实数 $\kappa$ 成立），移项后应用 Cauchy–Schwarz 不等式可得
 $$
 \mathcal H(Q)\le\langle G_Q,Q-Q_\gamma\rangle-\frac\kappa2\|Q-Q_\gamma\|_2^2
 \le\sqrt{I}\,W_2-\frac\kappa2 W_2^2.
@@ -99,7 +99,7 @@ W\sqrt I-\frac\kappa2W^2
 $$
 证毕。证明仅使用相对熵的位移凸性与一阶变分公式，未预先假定运输不等式或对数 Sobolev 不等式。
 
-对数 Sobolev 不等式可以改写为函数不等式。若 $h$ 为严格正的 $C^1$ 函数，$\int h^2d\gamma=1$，则取 $\rho=h^2\rho_\gamma$，有
+以下仍假设 $\kappa>0$；对数 Sobolev 不等式可以改写为函数不等式。若 $h$ 为严格正的 $C^1$ 函数，$\int h^2d\gamma=1$，则取 $\rho=h^2\rho_\gamma$，有
 $$
 I(\mu\mid\gamma)=4\int_a^b |h'|^2\,d\gamma,\qquad
 \int h^2\log h^2\,d\gamma\le\frac2\kappa\int|h'|^2\,d\gamma .
@@ -115,7 +115,7 @@ $$
 </div>
 <div data-mb-exercise="ch99-ex02">
 
-计算位移插值的二阶导数，推出两端点强凸不等式与一阶切线不等式；说明 $V''\ge0$ 时的严格凸性。
+计算位移插值的二阶导数，推出带曲率下界 $\kappa$ 的位移凸性不等式与一阶支撑不等式；说明 $V''\ge0$ 时的严格凸性。
 
 </div>
 <div data-mb-exercise="ch99-ex03">
@@ -125,12 +125,12 @@ $$
 </div>
 <div data-mb-exercise="ch99-ex04">
 
-从一阶强凸性证明 HWI、运输-熵和对数 Sobolev 三个不等式，并解释最后两个为什么在 $\kappa=0$ 时不能由本证明得到有限系数。
+从一阶支撑不等式证明 HWI，并在 $\kappa>0$ 时证明运输-熵和对数 Sobolev 不等式，并解释最后两个为什么在 $\kappa=0$ 时不能由本证明得到有限系数。
 
 </div>
 <div data-mb-exercise="ch99-ex05">
 
-将对数 Sobolev 式改写成 $\int h^2d\gamma=1$ 时的函数形式，并通过正值近似推广到不要求严格为正的实 $C^1$ 函数。
+在 $\kappa>0$ 时，将对数 Sobolev 式改写成 $\int h^2d\gamma=1$ 时的函数形式，并通过正值近似推广到不要求严格为正的实 $C^1$ 函数。
 
 </div>
 

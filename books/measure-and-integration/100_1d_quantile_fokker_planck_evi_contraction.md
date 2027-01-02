@@ -4,7 +4,7 @@
 
 ## 100.1 无通量边界条件与分位数的时间导数
 
-继续使用 $V\in C^2([a,b])$ 和 $\gamma(dx)=Z^{-1}e^{-V(x)}dx$。设 $\rho_t(x)$ 为严格正的平滑概率密度，满足
+继续使用 $V\in C^2([a,b])$ 和 $\gamma(dx)=Z^{-1}e^{-V(x)}dx$。设 $\rho_t(x)$ 为定义在共同时间区间 $[0,T]$（或全时间）上、固定 $a<b$ 区间中的严格正平滑概率密度，满足
 $$
 \partial_t\rho_t=\partial_x(\partial_x\rho_t+V'\rho_t),\qquad
 \partial_x\rho_t+V'\rho_t=0\quad(x=a,b).
@@ -31,7 +31,7 @@ $$
 
 ## 100.2 演化变分不等式（EVI）
 
-设 $V''\ge\kappa$。对于任意固定的严格正 $C^1$ 概率密度 $\eta$，其分位数函数为 $R$，定义 $D(t)=\tfrac12W_2^2(\mu_t,\eta)=\tfrac12\|Q_t-R\|_2^2$。由分位时间方程，
+设 $V''\ge\kappa$。对于任意固定的具有严格正 $C^1$ 概率密度的概率测度 $\eta$，其分位数函数为 $R$，定义 $D(t)=\tfrac12W_2^2(\mu_t,\eta)=\tfrac12\|Q_t-R\|_2^2$。由分位时间方程，
 $$
 D'(t)=-\langle Q_t-R,G_{Q_t}\rangle=\langle G_{Q_t},R-Q_t\rangle.
 $$
@@ -60,7 +60,7 @@ $$
 =-\langle G_{Q_t}-G_{\widetilde Q_t},Q_t-\widetilde Q_t\rangle
 \le-\kappa\|Q_t-\widetilde Q_t\|_2^2.
 $$
-最后一步利用第99章的强单调性。因此乘以 $e^{2\kappa t}$，得到稳定性估计（$\kappa<0$ 时为可能扩张的稳定界）
+最后一步利用第99章带常数 $\kappa$ 的单调性不等式。因此乘以 $e^{2\kappa t}$，得到稳定性估计（$\kappa<0$ 时为可能扩张的稳定界）
 $$
 W_2(\mu_t,\widetilde\mu_t)\le e^{-\kappa t}W_2(\mu_0,\widetilde\mu_0).
 $$
@@ -87,7 +87,7 @@ $$
 $$
 W_2^2(\mu_t,\gamma)\le\frac2\kappa e^{-2\kappa t}H(0).
 $$
-该界与两解的收缩估计有所不同：两解收缩的初始系数是 $W_2^2(\mu_0,\gamma)$，不大于熵估计的相应初始系数，而熵耗散恒等式还给出 Fisher 信息的时间积分。在解全时间存在的前提下，$H(t)\to0$，故 $\int_0^\infty I(\mu_s\mid\gamma)ds=H(0)$。
+该界与两解的收缩估计有所不同：两解收缩的初始系数是 $W_2^2(\mu_0,\gamma)$，不大于熵估计的相应初始系数，而熵耗散恒等式还给出 Fisher 信息的时间积分。在 $\kappa>0$ 且解全时间存在的前提下，$H(t)\to0$，故 $\int_0^\infty I(\mu_s\mid\gamma)ds=H(0)$。
 
 ## 100.5 平稳解的唯一性与 Lipschitz 函数积分估计
 
@@ -113,17 +113,17 @@ $$
 </div>
 <div data-mb-exercise="ch100-ex03">
 
-由强单调性推导两解 $W_2$ 收缩及光滑正解唯一性；比较 $\kappa>0$ 时以平衡为参照的 EVI 的两个不同的平方距离衰减上界。
+由第99章的单调性不等式推导两解 $W_2$ 距离稳定性、正曲率下的收缩及光滑正解唯一性；比较 $\kappa>0$ 时以平衡为参照的 EVI 的两个不同的平方距离衰减上界。
 
 </div>
 <div data-mb-exercise="ch100-ex04">
 
-分别从密度方程与分位梯度流导出相对熵耗散恒等式，并在 $\kappa>0$ 时证明熵的指数衰减及无穷时间信息积分公式。
+分别从密度方程与分位梯度流导出相对熵耗散恒等式，并在 $\kappa>0$ 时证明熵的指数衰减；若解全时间存在，再证明无穷时间信息积分公式。
 
 </div>
 <div data-mb-exercise="ch100-ex05">
 
-确定无通量方程的唯一光滑正平稳解，说明它不要求正曲率；再由 $W_2$ 收缩推出任意 Lipschitz 测试函数的积分误差界。
+确定无通量方程的唯一光滑正平稳解，说明它不要求正曲率；再在 $\kappa>0$ 时由 $W_2$ 收缩推出任意 Lipschitz 测试函数的积分误差界。
 
 </div>
 
