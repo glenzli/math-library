@@ -136,7 +136,7 @@ $$
 L=U\operatorname{diag}(\log\lambda_i)U^* .
 $$
 
-**证明。** 因 $\lambda_i>0$，每个标量实对数都有定义，所定义的 $L$ 为 Hermitian 矩阵，且其谱上的每个指数恰为 $\lambda_i$。任意 Hermitian 对数的特征值全实，必位于定理 46.5 的主条带内，而 $A$ 的谱避开非正实轴，由主对数的唯一性可知，该 Hermitian 对数等于所列矩阵。$\square$
+**证明。** 因 $\lambda_i>0$，每个标量实对数都有定义，所定义的 $L=U\operatorname{diag}(\log\lambda_i)U^*$ 为 Hermitian 矩阵。由矩阵指数的相似变换公式及对角矩阵指数的逐项计算，$e^L=U\operatorname{diag}(e^{\log\lambda_i})U^*=U\operatorname{diag}(\lambda_i)U^*=A$；这里使用同一酉谱基而不仅是比较两个矩阵的谱。任意 Hermitian 对数的特征值全实，必位于定理 46.5 的主条带内，而 $A$ 的谱避开非正实轴，由主对数的唯一性可知，该 Hermitian 对数等于所列矩阵。$\square$
 
 即使 $A$ 正定，仍可存在非 Hermitian 矩阵对数。例如对 $I_n$，$0$ 与 $2\pi iI_n$ 都是复对数，只有前者是 Hermitian 对数。故 Hermitian 对数的唯一性不能推广到任意矩阵对数。
 
