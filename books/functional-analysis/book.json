@@ -831,7 +831,7 @@
     {
       "id": "vector-ball-play-straight-loading-threshold-failure",
       "file": "164_vector_ball_play_straight_loading_threshold_failure.md",
-      "title": "第一百六十四章 向量球形 Play 的直线加载解析解与阈值相加的失败"
+      "title": "第一百六十四章 球形向量 Play 的直线加载解析解与阈值相加反例"
     },
     {
       "id": "vector-ball-play-circular-loading-exact-periodic",
@@ -851,7 +851,7 @@
     {
       "id": "uniformly-convex-play-quantitative-cycle-attraction",
       "file": "168_uniformly_convex_play_quantitative_cycle_attraction.md",
-      "title": "第一百六十八章 严格与一致凸屈服集：周期塑性吸引的几何速度"
+      "title": "第一百六十八章 严格凸与一致凸屈服集：周期塑性响应的定量吸引"
     },
     {
       "id": "periodic-catching-up-projection-paracontraction",
