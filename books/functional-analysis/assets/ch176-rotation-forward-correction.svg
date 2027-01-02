@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="title desc">
+<title id="title">二维旋转算子的前向校正</title>
+<desc id="desc">取 τL=1/2，未正则化例中初点x=(1,0)，第一步y=(1,−1/2)，第二步校正点x+=(3/4,−1/2)。第一步的范数平方增至5/4，校正后降为13/16。</desc>
+<rect width="800" height="390" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="31" font-size="20" font-weight="600">旋转算例：单次前向扩张，第二次校正收缩</text>
+<circle cx="250" cy="207" r="133" stroke="#9cabb7" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+<path d="M90.400 207.000 L442.850 207.000" stroke="#788690" stroke-width="1"/>
+<path d="M250.000 359.950 L250.000 54.050" stroke="#788690" stroke-width="1"/>
+<text x="448" y="202" >e₁</text>
+<text x="258" y="57" >e₂</text>
+<text x="234" y="223" >O</text>
+<path d="M250.000 207.000 L383.000 207.000" stroke="#445b87" stroke-width="2.3"/>
+<path d="M250.000 207.000 L383.000 273.500" stroke="#b35d22" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M250.000 207.000 L349.750 273.500" stroke="#17667a" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M383.000 207.000 L383.000 273.500" stroke="#b35d22" stroke-width="3.4"/>
+<path d="M383.000 273.500 L349.750 273.500" stroke="#17667a" stroke-width="3.4"/>
+<path d="M378.000 235.250 L383.000 247.250 L388.000 235.250" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<path d="M371.375 268.500 L359.375 273.500 L371.375 278.500" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<circle cx="250" cy="207" r="4.3" fill="#788690" stroke="#fff" stroke-width="1.1"/>
+<circle cx="383" cy="207" r="4.3" fill="#445b87" stroke="#fff" stroke-width="1.1"/>
+<circle cx="383" cy="273.5" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<circle cx="349.75" cy="273.5" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<text x="392" y="197" font-weight="600" fill="#445b87">x</text>
+<text x="393" y="278.5" font-weight="600" fill="#b35d22">y</text>
+<text x="334.75" y="297.5" font-weight="600" fill="#17667a">x⁺</text>
+<text x="113" y="101" font-size="14" fill="#788690">单位圆</text>
+<text x="487" y="101" font-weight="600">τL = 1/2, ε = 0</text>
+<text x="487" y="145" fill="#445b87">x=(1,0)：‖x‖² = 1</text>
+<text x="487" y="181" fill="#b35d22">y=(1,−1/2)：‖y‖² = 5/4</text>
+<text x="487" y="217" fill="#17667a">x⁺=(3/4,−1/2)：‖x⁺‖² = 13/16</text>
+<text x="487" y="275" font-size="14">第一步向外扩张，校正后回到圆内。</text>
+<text x="38" y="375" font-size="14">橙色箭头：第一步前向更新；青色箭头：第二次前向校正。</text>
+</g></svg>
