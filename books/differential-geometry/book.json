@@ -466,32 +466,32 @@
     {
       "id": "three-dimensional-sectional-curvature-operator-and-preservation",
       "file": "91_three_dimensional_sectional_curvature_operator_and_preservation.md",
-      "title": "第九十一章　三维截面曲率的三个主分量能否一起保持非负"
+      "title": "第九十一章　三维曲率算子演化及非负截面曲率的保持"
     },
     {
       "id": "coupled-heat-equation-bochner-cancellation-and-gradient-estimates",
       "file": "92_coupled_heat_equation_bochner_cancellation_and_gradient_estimates.md",
-      "title": "第九十二章　当空间本身也在 Ricci 流下变化，热方程的梯度为何反而容易控制"
+      "title": "第九十二章　Ricci 流耦合热方程的 Bochner 恒等式及梯度估计"
     },
     {
       "id": "ricci-flow-heat-propagator-variance-and-entropy-inequalities",
       "file": "93_ricci_flow_heat_propagator_variance_and_entropy_inequalities.md",
-      "title": "第九十三章　一次热传播在每个目标点上混合了什么，能否精确估计混合程度"
+      "title": "第九十三章　Ricci 流热传播测度的方差及熵不等式"
     },
     {
       "id": "perelman-reduced-distance-regularized-action-and-first-variation",
       "file": "94_perelman_reduced_distance_regularized_action_and_first_variation.md",
-      "title": "第九十四章　标记一个未来时空点后，如何测量过去的几何距离"
+      "title": "第九十四章　Perelman 约化距离、极小路径及第一变分"
     },
     {
       "id": "reduced-distance-second-variation-and-conjugate-heat-subsolution",
       "file": "95_reduced_distance_second_variation_and_conjugate_heat_subsolution.md",
-      "title": "第九十五章　约化距离何以提供一个反向共轭热核的比较对象"
+      "title": "第九十五章　约化距离的第二变分与共轭热次解"
     },
     {
       "id": "reduced-volume-global-comparison-by-smooth-supports",
       "file": "96_reduced_volume_global_comparison_by_smooth_supports.md",
-      "title": "第九十六章　约化距离在割集不可微时，如何仍然得到整个流形上的单调量"
+      "title": "第九十六章　光滑支撑比较与约化体积的整体单调性"
     },
     {
       "id": "reduced-volume-small-time-scaling-and-exact-models",

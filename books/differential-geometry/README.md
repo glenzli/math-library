@@ -124,15 +124,15 @@
 89. [Ricci 张量演化及三维零特征值反应](89_ricci_tensor_evolution_and_three_dimensional_null_eigenvalue.md)
 
 90. [三维 Ricci 流的张量最大值原理及曲率夹挤](90_three_dimensional_ricci_tensor_maximum_principle_and_pinching.md)
-91. [三维截面曲率的三个主分量能否一起保持非负](91_three_dimensional_sectional_curvature_operator_and_preservation.md)
+91. [三维曲率算子演化及非负截面曲率的保持](91_three_dimensional_sectional_curvature_operator_and_preservation.md)
 
-92. [当空间本身也在 Ricci 流下变化，热方程的梯度为何反而容易控制](92_coupled_heat_equation_bochner_cancellation_and_gradient_estimates.md)
-93. [一次热传播在每个目标点上混合了什么，能否精确估计混合程度](93_ricci_flow_heat_propagator_variance_and_entropy_inequalities.md)
+92. [Ricci 流耦合热方程的 Bochner 恒等式及梯度估计](92_coupled_heat_equation_bochner_cancellation_and_gradient_estimates.md)
+93. [Ricci 流热传播测度的方差及熵不等式](93_ricci_flow_heat_propagator_variance_and_entropy_inequalities.md)
 
-94. [标记一个未来时空点后，如何测量过去的几何距离](94_perelman_reduced_distance_regularized_action_and_first_variation.md)
-95. [约化距离何以提供一个反向共轭热核的比较对象](95_reduced_distance_second_variation_and_conjugate_heat_subsolution.md)
+94. [Perelman 约化距离、极小路径及第一变分](94_perelman_reduced_distance_regularized_action_and_first_variation.md)
+95. [约化距离的第二变分与共轭热次解](95_reduced_distance_second_variation_and_conjugate_heat_subsolution.md)
 
-96. [约化距离在割集不可微时，如何仍然得到整个流形上的单调量](96_reduced_volume_global_comparison_by_smooth_supports.md)
+96. [光滑支撑比较与约化体积的整体单调性](96_reduced_volume_global_comparison_by_smooth_supports.md)
 97. [约化体积从一出发，比较的尺度与歧义又在哪里](97_reduced_volume_small_time_scaling_and_exact_models.md)
 
 98. [曲率没有超过某个尺度时，为什么体积不能偷偷消失](98_perelman_entropy_lower_bound_and_local_noncollapsing.md)
