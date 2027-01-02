@@ -12,7 +12,7 @@
 4. [导数与中值定理](04_derivatives_and_mean_value.md)
 5. [黎曼积分与上下和](05_riemann_integration.md)
 6. [微积分基本定理](06_fundamental_theorem_of_calculus.md)
-7. [Taylor 公式与余项估计](07_taylor_formula_and_remainders.md)
+7. [泰勒公式与余项估计](07_taylor_formula_and_remainders.md)
 8. [数项级数与绝对收敛](08_series_and_absolute_convergence.md)
 9. [函数列与一致收敛](09_uniform_convergence_of_functions.md)
 10. [多元函数的微分与链式法则](10_multivariate_differentiability.md)
