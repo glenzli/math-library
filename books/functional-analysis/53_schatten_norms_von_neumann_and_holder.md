@@ -1,8 +1,8 @@
-# 第五十三章　让奇异值按任意指数可和：Schatten 范数与非交换 Hölder 估计
+# 第五十三章　Schatten 范数与非交换 Hölder 不等式
 
 Schatten 类由紧算子的奇异值序列的可和指数确定，迹类与 Hilbert–Schmidt 类分别为指数一和二的情形。由于算子的奇异方向通常不同，乘积的 Schatten 范数不能由奇异值逐项相乘直接确定。本章证明 von Neumann 迹不等式与 Schatten 范数的对偶表征，再利用三线定理导出非交换 Hölder 不等式。
 
-## 53.1 两套奇异方向之间的迹不等式
+## 53.1 von Neumann 迹不等式
 
 沿用 $\mathcal H$ 为可分复 Hilbert 空间的约定，内积对第一项线性。对紧算子 $T$，$s_j(T)$ 表示递减的奇异值。若 $1\le p<\infty$，定义 Schatten 类及其范数
 $$
@@ -37,7 +37,7 @@ $$
 $$
 最后的等号是单位对角系数矩阵 $p_{ij}=1_{\{i=j\}}$ 的同一求和恒等式。应用于 $T$ 的有限奇异值截断与 $F$，再取极限，即得不等式。该非负矩阵估计表明，不同奇异方向之间的迹配对不能超过奇异值的同序配对。关于更一般的 Schatten 迹不等式，见 [相关研究论文](https://arxiv.org/abs/1906.00758)。
 
-## 53.2 从配对读出范数并完成空间
+## 53.2 Schatten 范数的对偶表示与完备性
 
 **定理 53.2（Schatten 范数的有限秩对偶表示）。** 若 $1<p<\infty$，$1/p+1/p'=1$，则对紧算子 $T$（允许所定义的范数为无穷），
 $$
@@ -61,7 +61,7 @@ $$
 $$
 截断至前 $n$ 个奇异方向达到所给距离上界。反向若 $s_{n+1}>0$，任意秩至多 $n$ 的 $G$ 在前 $n+1$ 个右奇异向量的张成空间内存在一个单位核向量 $v$，这是由维数关系推出的；于是 $\|(T-G)v\|=\|Tv\|\ge s_{n+1}$。若 $s_{n+1}=0$，下界平凡。对 $ATB$ 用 $AGB$ 作秩至多 $n$ 的近似，因此 $s_{n+1}(ATB)\le\|A\|\|B\|s_{n+1}(T)$。逐项取 $p$ 次幂求和就得理想估计。对 $p=1$，第五十一章已经给出完备性和相同性质；对 $p=\infty$，它们分别还原为有界算子空间的完备性与算子范数的乘积界。
 
-## 53.3 乘积的指数如何相加
+## 53.3 非交换 Hölder 不等式
 
 **定理 53.3（非交换 Hölder 不等式）。** 设 $1\le p,q,r\le\infty$，且 $1/r=1/p+1/q$（$1/\infty=0$）。若 $A\in\mathcal S_p,B\in\mathcal S_q$，则 $AB\in\mathcal S_r$ 且
 $$
@@ -103,31 +103,31 @@ $$
 
 <div data-mb-exercise="ch53-ex01">
 
-**53.1　指数大小决定空间包含。** 证明 $1\le p<q<\infty$ 时 $\mathcal S_p\subset\mathcal S_q$ 且 $\|T\|_q\le\|T\|_p$；用一个对角算子说明包含可以是严格的。
+**53.1　Schatten 类的严格包含关系。** 证明 $1\le p<q<\infty$ 时 $\mathcal S_p\subset\mathcal S_q$ 且 $\|T\|_q\le\|T\|_p$；用一个对角算子说明包含可以是严格的。
 
 </div>
 
 <div data-mb-exercise="ch53-ex02">
 
-**53.2　投影为何能达到乘积界。** 若 $P$ 为正秩 $n$ 的正交投影，求 $\|P\|_p$，并核对取 $A=B=P$ 时定理 53.3 精确取等（包括 $\infty$ 指数）。
+**53.2　投影算子与 Hölder 界的取等。** 若 $P$ 为正秩 $n$ 的正交投影，求 $\|P\|_p$，并核对取 $A=B=P$ 时定理 53.3 精确取等（包括 $\infty$ 指数）。
 
 </div>
 
 <div data-mb-exercise="ch53-ex03">
 
-**53.3　一对不对齐的秩一方向。** 取 $A=R_{x,y}$、$B=R_{u,v}$，四向量均非零。计算乘积的任意 Schatten 范数，并给出定理 53.3 在此处取等的条件。
+**53.3　秩一算子乘积的范数估计。** 取 $A=R_{x,y}$、$B=R_{u,v}$，四向量均非零。计算乘积的任意 Schatten 范数，并给出定理 53.3 在此处取等的条件。
 
 </div>
 
 <div data-mb-exercise="ch53-ex04">
 
-**53.4　找出使配对最大的测试。** 在二维空间取矩阵 $T=\begin{pmatrix}0&2\\1&0\end{pmatrix}$。对 $p=3$，求 $\|T\|_3$，写一个 $\|F\|_{3/2}=1$ 且 $\operatorname{Tr}(F^*T)=\|T\|_3$ 的显式矩阵。
+**53.4　有限维 Schatten 对偶范数的取等。** 在二维空间取矩阵 $T=\begin{pmatrix}0&2\\1&0\end{pmatrix}$。对 $p=3$，求 $\|T\|_3$，写一个 $\|F\|_{3/2}=1$ 且 $\operatorname{Tr}(F^*T)=\|T\|_3$ 的显式矩阵。
 
 </div>
 
 <div data-mb-exercise="ch53-ex05">
 
-**53.5　乘积改善可和性却未必改善到迹类。** 在 $\ell^2$ 上令 $A e_j=j^{-1/3}e_j$。证明 $A\in\mathcal S_4$ 但 $A\notin\mathcal S_2$，而 $A^2\in\mathcal S_2$ 但 $A^2\notin\mathcal S_1$。说明非交换 Hölder 不等式给出的可和指数结论。
+**53.5　非交换 Hölder 不等式的指数反例。** 在 $\ell^2$ 上令 $A e_j=j^{-1/3}e_j$。证明 $A\in\mathcal S_4$ 但 $A\notin\mathcal S_2$，而 $A^2\in\mathcal S_2$ 但 $A^2\notin\mathcal S_1$。说明非交换 Hölder 不等式给出的可和指数结论。
 
 </div>
 

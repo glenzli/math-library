@@ -60,14 +60,14 @@
 46. [Gantmacher 判据与弱紧算子](46_gantmacher_weak_compactness_and_bidual_range.md)
 47. [Chernoff 乘积公式与生成元核心](47_chernoff_core_and_contraction_product_limits.md)
 48. [Lie 与 Strang 分裂的误差估计](48_lie_strang_commutators_and_unbounded_frequency.md)
-49. [同一个分离变量的和，为何有两种大小](49_projective_and_injective_banach_tensor_norms.md)
-50. [一个表示零算子的张量，为什么还可能有非零的迹](50_approximation_property_and_the_nuclear_tensor_kernel.md)
+49. [射影与内射 Banach 张量范数](49_projective_and_injective_banach_tensor_norms.md)
+50. [逼近性质与核算子的张量表示](50_approximation_property_and_the_nuclear_tensor_kernel.md)
 
-51. [迹类奇异值、循环迹和迹对偶](51_trace_class_singular_values_and_trace_duality.md)
-52. [外幂 Fredholm 行列式与可逆判据](52_fredholm_determinants_and_exterior_power_series.md)
+51. [迹类算子、迹与对偶表示](51_trace_class_singular_values_and_trace_duality.md)
+52. [Fredholm 行列式及其解析性质](52_fredholm_determinants_and_exterior_power_series.md)
 
-53. [Schatten 范数、von Neumann 迹界和非交换 Hölder](53_schatten_norms_von_neumann_and_holder.md)
-54. [Hilbert–Schmidt 正规化行列式与乘法修正](54_hilbert_schmidt_regularized_determinant_and_anomaly.md)
+53. [Schatten 范数与非交换 Hölder 不等式](53_schatten_norms_von_neumann_and_holder.md)
+54. [二阶正规化 Fredholm 行列式](54_hilbert_schmidt_regularized_determinant_and_anomaly.md)
 
 55. [Hilbert Fredholm 算子、Atkinson 与指数](55_hilbert_fredholm_atkinson_and_index.md)
 56. [本质谱、Weyl 序列与本质范数](56_essential_spectrum_weyl_sequences_and_essential_norm.md)

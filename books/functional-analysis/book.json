@@ -256,32 +256,32 @@
     {
       "id": "projective-and-injective-banach-tensor-norms",
       "file": "49_projective_and_injective_banach_tensor_norms.md",
-      "title": "第四十九章　同一个分离变量的和，为何有两种大小"
+      "title": "第四十九章　射影与内射 Banach 张量范数"
     },
     {
       "id": "approximation-property-and-the-nuclear-tensor-kernel",
       "file": "50_approximation_property_and_the_nuclear_tensor_kernel.md",
-      "title": "第五十章　一个表示零算子的张量，为什么还可能有非零的迹"
+      "title": "第五十章　逼近性质与核算子的张量表示"
     },
     {
       "id": "trace-class-singular-values-and-trace-duality",
       "file": "51_trace_class_singular_values_and_trace_duality.md",
-      "title": "第五十一章　无限矩阵怎样保住迹：奇异值之和"
+      "title": "第五十一章　迹类算子、迹与对偶表示"
     },
     {
       "id": "fredholm-determinants-and-exterior-power-series",
       "file": "52_fredholm_determinants_and_exterior_power_series.md",
-      "title": "第五十二章　多加无穷多个小方向，行列式还能不能保留下来"
+      "title": "第五十二章　Fredholm 行列式及其解析性质"
     },
     {
       "id": "schatten-norms-von-neumann-and-holder",
       "file": "53_schatten_norms_von_neumann_and_holder.md",
-      "title": "第五十三章　让奇异值按任意指数可和：Schatten 范数与非交换 Hölder 估计"
+      "title": "第五十三章　Schatten 范数与非交换 Hölder 不等式"
     },
     {
       "id": "hilbert-schmidt-regularized-determinant-and-anomaly",
       "file": "54_hilbert_schmidt_regularized_determinant_and_anomaly.md",
-      "title": "第五十四章　除掉累积的一阶项，让平方可和的扰动也能定义行列式"
+      "title": "第五十四章　二阶正规化 Fredholm 行列式"
     },
     {
       "id": "hilbert-fredholm-atkinson-and-index",
