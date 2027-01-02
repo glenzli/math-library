@@ -16,7 +16,7 @@ $$
 
 ## 52.2 多项式链式法则及一致逼近
 
-对 $\Phi(u)=u^m$，从 $m=1$ 作归纳。将 [乘积法则](51_stieltjes_product_rules_and_common_jumps.md) 的两边都取无原子部分，得到
+对 $\Phi(u)=u^m$，常数情形 $m=0$ 的导数和增量测度均为零。对正整数 $m$ 从 $m=1$ 作归纳。将 [乘积法则](51_stieltjes_product_rules_and_common_jumps.md) 的两边都取无原子部分，得到
 
 $$
 d(f^m)^c=f^{m-1}df^c+f\,d(f^{m-1})^c
@@ -32,7 +32,7 @@ $$
 \le \|\Phi'-q_j\|_\infty |df|([a,b])\longrightarrow0.
 $$
 
-因为原子投影 $\nu\mapsto\sum_x\nu(\{x\})\delta_x$ 在总变差范数下有界，非原子部分仍在总变差范数下收敛。而 $P_j'(f)$ 向 $\Phi'(f)$ 一致收敛，由此得测度链式公式
+原子投影 $\nu\mapsto\sum_x\nu(\{x\})\delta_x$ 的总变差范数不超过 $|\nu|([a,b])$，因为其绝对原子质量之和不超过原测度的总变差。故该投影有界，非原子部分仍在总变差范数下收敛。而 $P_j'(f)$ 向 $\Phi'(f)$ 一致收敛，由此得测度链式公式
 
 $$
 d(\Phi(f))=\Phi'(f)\,df^c
