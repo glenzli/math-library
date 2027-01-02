@@ -806,32 +806,32 @@
     {
       "id": "snake-lemma-and-connecting-linear-maps",
       "file": "157_snake_lemma_and_connecting_linear_maps.md",
-      "title": "第一百五十七章　蛇引理与连接线性映射"
+      "title": "第一百五十七章　蛇引理与核、余核的连接映射"
     },
     {
       "id": "short-exact-complexes-and-long-exact-cohomology",
       "file": "158_short_exact_complexes_and_long_exact_cohomology.md",
-      "title": "第一百五十八章　复形的短正合列与上同调长正合列"
+      "title": "第一百五十八章　余链复形短正合列与上同调长正合列"
     },
     {
       "id": "finite-cochain-homotopies-and-splittings",
       "file": "159_finite_cochain_homotopies_and_splittings.md",
-      "title": "第一百五十九章　有限余链复形的同伦与分裂"
+      "title": "第一百五十九章　有限维余链复形的同伦与线性分裂"
     },
     {
       "id": "tensor-product-complexes-and-finite-kunneth-identity",
       "file": "160_tensor_product_complexes_and_finite_kunneth_identity.md",
-      "title": "第一百六十章　复形张量积与有限维 Künneth 公式"
+      "title": "第一百六十章　余链复形的张量积与有限维 Künneth 公式"
     },
     {
       "id": "filtered-vector-spaces-and-associated-graded",
       "file": "161_filtered_vector_spaces_and_associated_graded.md",
-      "title": "第一百六十一章　有限滤过、适配基与伴随分次空间"
+      "title": "第一百六十一章　有限滤过向量空间及其伴随分次"
     },
     {
       "id": "pairs-of-filtrations-and-common-adapted-bases",
       "file": "162_pairs_of_filtrations_and_common_adapted_bases.md",
-      "title": "第一百六十二章　双滤过与共同适配基"
+      "title": "第一百六十二章　双滤过的共同适配基与线性分类"
     },
     {
       "id": "echelon-grassmann-cells",
