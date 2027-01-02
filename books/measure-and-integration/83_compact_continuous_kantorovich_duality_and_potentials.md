@@ -32,7 +32,7 @@ $$
 
 ## 83.2 双势延拓与对偶最优值的达到
 
-有限线性规划强对偶给出一组 $\alpha_i,\beta_j$，满足 $\alpha_i+\beta_j\le c_{ij}$ 且 $\sum_i\alpha_i\mu_i+\sum_j\beta_j\nu_j=P_\delta$。定义
+由第75.2节的有限运输强对偶及其最大值实现证明，取一组 $\alpha_i,\beta_j$，满足 $\alpha_i+\beta_j\le c_{ij}$ 且 $\sum_i\alpha_i\mu_i+\sum_j\beta_j\nu_j=P_\delta$。定义
 
 $$
 \phi_\delta(x)=\min_j[c(x,y_j)-\beta_j],\qquad
