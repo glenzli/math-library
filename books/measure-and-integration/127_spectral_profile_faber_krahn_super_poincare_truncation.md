@@ -87,7 +87,7 @@ $$
 
 则 $\Lambda(s)\ge2/r$，而 $2/s\le 2/s_0+2(2/(cr))^\alpha$。由第127.3节得 $\beta(r)\le C(1+r^{-\alpha})$。因此多项式型 Faber–Krahn 下界与相应超 Poincaré 上界在指数意义下等价。例如 $\alpha=d/2$ 时，下界为 $s^{-2/d}$，其对应第123章证明的超有界性范数上界 $B(t)\lesssim t^{-d/2}$。这里 $d=2\alpha$ 是有效尺度参数，不要求与几何维数一致。
 
-相同论证可处理非幂型。例如若 $\beta(r)\le e^{C/r}$ 对 $0<r\le r_0$，取 $r=C/\log(1/(2s))$（$s$ 足够小使其不超过 $r_0$），可得 $\Lambda(s)\ge (2C)^{-1}\log(1/(2s))$。反向若 $\Lambda(s)\ge c\log(1/s)$ 对小 $s$，取 $s\le e^{-2/(cr)}$，即得到指数型 $\beta(r)\lesssim e^{2/(cr)}$。下一章的无限 Bernoulli 乘积正会呈现这种对数谱轮廓。
+相同论证可处理非幂型。例如若 $\beta(r)\le e^{C/r}$ 对 $0<r\le r_0$，取 $r=C/\log(1/(2s))$（$s$ 足够小使其不超过 $r_0$），可得 $\Lambda(s)\ge (2C)^{-1}\log(1/(2s))$。反向若 $\Lambda(s)\ge c\log(1/s)$ 对 $0<s\le s_0<1$ 成立，取 $s=\min(s_0,e^{-2/(cr)})$，使 $\Lambda(s)\ge2/r$，并由第3节得 $\beta(r)\le 2/s\le 2/s_0+2e^{2/(cr)}$。特别在小 $r$ 时得到指数型 $\beta(r)\lesssim e^{2/(cr)}$。下一章的无限 Bernoulli 乘积正会呈现这种对数谱轮廓。
 
 ## 127.5 谱轮廓导出的超有界性积分判据
 
