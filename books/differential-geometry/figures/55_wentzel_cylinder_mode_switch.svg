@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="435" viewBox="0 0 710 435" role="img" aria-label="积圆筒 a=2r 的第一正 Wentzel 特征值随无量纲边界扩散系数变化">
+<title>圆筒 Wentzel 第一正特征值的模式转换</title>
+<rect width="710" height="435" fill="white"/>
+<defs><clipPath id="chart"><rect x="65" y="43" width="532" height="227"/></clipPath></defs>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263548">
+<text x="32" y="29" font-size="20" font-weight="600">积圆筒 a=2r：最低谱值的模式转换</text>
+<path d="M65 58.6H597 M65 134.1H597 M65 209.6H597" fill="none" stroke="#dce4ec"/>
+<path d="M65 43V270H626" fill="none" stroke="#75889a" stroke-width="1.4"/>
+<g text-anchor="end" font-size="14"><text x="53" y="64">1.00</text><text x="53" y="139">0.90</text><text x="53" y="215">0.80</text><text x="53" y="275">0.72</text></g>
+<g text-anchor="middle" font-size="14"><text x="65" y="290">0</text><text x="198" y="290">0.1</text><text x="331" y="290">0.2</text><text x="464" y="290">0.3</text><text x="597" y="290">0.4</text></g>
+<g clip-path="url(#chart)">
+<path d="M65.00000,238.59641 L597.00000,-63.40359" fill="none" stroke="#be682d" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M65.00000,58.60000 L597.00000,58.60000" fill="none" stroke="#365da6" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M65.00000,238.59641 L382.07977,58.60000 L597.00000,58.60000" fill="none" stroke="#16766f" stroke-width="4"/>
+</g>
+<path d="M382.07977,270.00000 L382.07977,58.60000" stroke="#7d8996" fill="none" stroke-dasharray="3 4"/>
+<circle cx="382.0797725788328" cy="58.599999999999966" r="5" fill="#16766f"/>
+<text x="382.0797725788328" y="313" text-anchor="middle" font-size="14" fill="#526477">β/r≈0.238</text>
+<text x="24" y="50" fill="#526477">r w</text><text x="625" y="291">β/r</text>
+<text x="36" y="347" fill="#be682d" font-size="15">-- 圆周一次同号模式：tanh 1+β/r</text>
+<text x="36" y="376" fill="#365da6" font-size="15">-- 两端反号常值：1</text>
+<text x="36" y="405" fill="#16766f" font-size="15">━ 第一正值：取上述两者的较小值；重数 2 → 3 → 1</text>
+</g></svg>
