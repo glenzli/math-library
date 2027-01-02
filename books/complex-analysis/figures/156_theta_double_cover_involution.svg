@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="350" viewBox="0 0 680 350" role="img" aria-label="Four half-period classes and a generic pair of the theta double cover">
+<title>Four half-period classes and a generic pair of the theta double cover</title>
+<rect width="680" height="350" rx="6" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#203246">
+<defs><marker id="c" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#365da6"/></marker></defs>
+<text x="180" y="29" text-anchor="middle" font-weight="600">标准空间，τ=i</text>
+<rect x="80" y="55" width="220" height="220" fill="#f5f8fb" stroke="#64798c" stroke-width="2"/>
+<path d="M80 165H300M190 55V275" stroke="#9aaaba" stroke-dasharray="4 5" stroke-width="1.4"/>
+<g stroke="#9aaaba" stroke-width="2" fill="none"><path d="M80 165H300"/><path d="M190 55V275"/></g>
+<g fill="#b86b37" stroke="#fff" stroke-width="1.5"><circle cx="80" cy="275" r="5"/><circle cx="190" cy="275" r="5"/><circle cx="80" cy="165" r="5"/><circle cx="190" cy="165" r="5"/></g>
+<g fill="#fff" stroke="#b86b37" stroke-width="1.6"><circle cx="300" cy="275" r="4.3"/><circle cx="80" cy="55" r="4.3"/><circle cx="300" cy="55" r="4.3"/><circle cx="190" cy="55" r="4.3"/><circle cx="300" cy="165" r="4.3"/></g>
+<g font-size="14" fill="#b86b37"><text x="63" y="297">0</text><text x="181" y="297">1/2</text><text x="22" y="169">τ/2</text><text x="199" y="158">(1+τ)/2</text></g>
+<path d="M135 209L245 121" stroke="#365da6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#365da6" stroke="#fff" stroke-width="1.5"><circle cx="135" cy="209" r="5"/><circle cx="245" cy="121" r="5"/></g>
+<text x="116" y="228" fill="#365da6">a</text><text x="253" y="112" fill="#365da6">−a</text>
+<g fill="#556779" font-size="14"><text x="73" y="45">τ</text><text x="301" y="45">1+τ</text><text x="302" y="297">1</text><text x="190" y="326" text-anchor="middle">相对边识别，空心点是格平移副本</text></g>
+<path d="M342 165L405 165" stroke="#365da6" stroke-width="2" marker-end="url(#c)"/>
+<text x="373" y="147" text-anchor="middle" fill="#365da6">Φ₂</text>
+<rect x="420" y="77" width="231" height="184" rx="10" fill="#f8fafb" stroke="#ccd6e1"/>
+<text x="535" y="100" text-anchor="middle" font-weight="600">射影直线上的纤维</text>
+<circle cx="440" cy="135" r="5" fill="#365da6"/><text x="456" y="140" fill="#365da6">Φ₂(a)=Φ₂(−a)</text><text x="456" y="160" font-size="14">两个不同原像，各一次</text>
+<circle cx="440" cy="195" r="5" fill="#b86b37"/><text x="456" y="200" fill="#b86b37">四个不同分歧值</text><text x="456" y="220" font-size="14">各有唯一二重原像</text>
+</g>
+</svg>

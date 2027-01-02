@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" role="img" aria-label="Theta zero count: oriented parallelogram and boundary pairing">
+<title>Theta zero count: oriented parallelogram and boundary pairing</title>
+<rect width="680" height="340" rx="6" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#203246">
+<defs>
+<marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#365da6"/></marker>
+<marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#16766f"/></marker></defs>
+<path d="M100 250L330 250L399 74L169 74Z" fill="#f8fafb" stroke="#8d9aaa" stroke-width="1.4"/>
+<g fill="none" stroke-width="2.5"><path d="M100 250L330 250" stroke="#365da6"/><path d="M399 74L169 74" stroke="#365da6"/><path d="M330 250L399 74" stroke="#16766f"/><path d="M169 74L100 250" stroke="#16766f"/></g>
+<g fill="none" stroke-width="2.5"><path d="M170 250 L244 250" marker-end="url(#a)" stroke="#365da6"/><path d="M329 74L255 74" marker-end="url(#a)" stroke="#365da6"/><path d="M355 186L377 130" marker-end="url(#b)" stroke="#16766f"/><path d="M150 122L128 178" marker-end="url(#b)" stroke="#16766f"/></g>
+<g fill="#203246"><circle cx="100" cy="250" r="3.5"/><circle cx="330" cy="250" r="3.5"/><circle cx="399" cy="74" r="3.5"/><circle cx="169" cy="74" r="3.5"/></g>
+<text x="90" y="277" text-anchor="middle">z*</text><text x="330" y="277" text-anchor="middle">z*+1</text><text x="399" y="57" text-anchor="middle">z*+1+τ</text><text x="169" y="57" text-anchor="middle">z*+τ</text>
+<g fill="#556779" font-size="16" text-anchor="middle"><text x="252" y="165">Q</text><text x="252" y="187" font-size="14">逆时针</text></g>
+<text x="210" y="300" text-anchor="middle" fill="#365da6">下边：ℓ(z)</text><text x="286" y="39" text-anchor="middle" fill="#365da6">上边：−ℓ(z+τ)</text>
+<g font-size="16"><text x="449" y="110" font-weight="600">两条平行边</text><text x="449" y="141" fill="#16766f">ℓ(z+1)=ℓ(z)</text><text x="449" y="167" fill="#16766f">沿 τ 的两边相消</text>
+<text x="449" y="214" fill="#365da6">ℓ(z+τ)=ℓ(z)−2πim</text><text x="449" y="240" fill="#365da6">上下边差积分：2πim</text><text x="449" y="287" font-weight="600">计重零点数：m</text></g>
+</g>
+</svg>
