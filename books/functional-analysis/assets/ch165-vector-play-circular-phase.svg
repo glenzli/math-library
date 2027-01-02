@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="title desc">
+<title id="title">超临界圆周加载的周期响应相位</title>
+<desc id="desc">取 a=3、R=5，在 r=(5,0) 时 stop=v=(9/5,12/5)，play=u=(16/5,-12/5)。三角形的直角位于 u，u 与 v 正交，v 相位超前而 u 相位滞后。</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="31" font-size="20" font-weight="600">超临界圆周加载：周期解的几何分解</text>
+<path d="M93.500 184.000 L487.200 184.000" stroke="#c8d3d8" stroke-width="1.3"/>
+<path d="M140.000 342.100 L140.000 35.200" stroke="#c8d3d8" stroke-width="1.2"/>
+<text x="481" y="178" fill="#74838e">e₁</text>
+<text x="146" y="38" fill="#74838e">e₂</text>
+<path d="M140.000 184.000 L338.400 332.800 L450.000 184.000 L140.000 184.000" fill="#e8f1f2" stroke="none"/>
+<path d="M140.000 184.000 L450.000 184.000" stroke="#445b87" stroke-width="3"/>
+<path d="M140.000 184.000 L338.400 332.800" stroke="#b35d22" stroke-width="3"/>
+<path d="M338.400 332.800 L450.000 184.000" stroke="#17667a" stroke-width="3"/>
+<path d="M140.000 184.000 L251.600 35.200" stroke="#17667a" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M290.000 189.000 L302.000 184.000 L290.000 179.000" fill="none" stroke="#445b87" stroke-width="2.7"/>
+<path d="M232.200 259.400 L244.800 262.600 L238.200 251.400" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<path d="M395.200 265.400 L398.400 252.800 L387.200 259.400" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M196.800 116.600 L200.000 104.000 L188.800 110.600" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M328.000 325.000 L335.800 314.600 L346.200 322.400" stroke="#475760" fill="none" stroke-width="1.5"/>
+<circle cx="140" cy="184" r="4.3" fill="#445b87" stroke="#fff" stroke-width="1.1"/>
+<circle cx="450" cy="184" r="4.3" fill="#445b87" stroke="#fff" stroke-width="1.1"/>
+<circle cx="338.4" cy="332.8" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<circle cx="251.6" cy="35.2" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<text x="126" y="203" >O</text>
+<text x="462" y="203" fill="#445b87" font-weight="600">r</text>
+<text x="316.4" y="352.8" fill="#b35d22" font-weight="600">u</text>
+<text x="260.6" y="38.2" fill="#17667a" font-weight="600">v</text>
+<text x="293" y="124" fill="#17667a">stop 超前</text>
+<text x="179" y="264" fill="#b35d22">play 滞后</text>
+<text x="514" y="105" font-weight="600">a=3, R=5</text>
+<text x="514" y="147" >‖v‖=3, ‖u‖=4, ‖r‖=5</text>
+<text x="514" y="185" font-weight="600">r=u+v，且 u ⟂ v</text>
+<text x="514" y="220" font-size="14">v 平移至 u 的端点。</text>
+<text x="514" y="260" fill="#17667a">v=(9/5, 12/5)</text>
+<text x="514" y="286" fill="#b35d22">u=(16/5, −12/5)</text>
+</g></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" aria-labelledby="title desc">
+<title id="title">球形 Play 的阈值相加反例</title>
+<desc id="desc">a=b=1，t=2 ln 2，两个止动向量的长度分别为1和2，其差的长度严格大于外层阈值1，直接解因此不满足外层的可行性。</desc>
+<rect width="800" height="430" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="31" font-size="20" font-weight="600">不同半径的止动向量与外层可行性</text>
+<circle cx="244" cy="230" r="87" stroke="#d1dce0" stroke-width="1.4" fill="none"/>
+<circle cx="244" cy="230" r="174" stroke="#d1dce0" stroke-width="1.4" fill="none"/>
+<path d="M52.600 230.000 L438.880 230.000" stroke="#74838e" stroke-width="1.1"/>
+<path d="M244.000 412.700 L244.000 47.300" stroke="#74838e" stroke-width="1.1"/>
+<text x="449" y="234" >e₁</text>
+<text x="252" y="54" >e₂</text>
+<text x="229" y="249" >O</text>
+<text x="147" y="246" fill="#75838c" font-size="13">1</text>
+<text x="57" y="246" fill="#75838c" font-size="13">2</text>
+<path d="M244.000 143.000 L244.000 56.000" stroke="#8997a1" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="244" cy="143" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="244" cy="56" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<path d="M 244.000 143.000 A 87 87 0 0 1 320.765 189.059" stroke="#17667a" stroke-width="2.5" fill="none"/>
+<path d="M244.000 230.000 L320.765 189.059" stroke="#17667a" stroke-width="3"/>
+<path d="M280.324 216.294 L288.559 206.235 L275.618 207.471" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<circle cx="320.765" cy="189.059" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<path d="M 244.000 56.000 A 174 174 0 0 1 348.400 90.800" stroke="#b35d22" stroke-width="2.5" fill="none"/>
+<path d="M244.000 230.000 L348.400 90.800" stroke="#b35d22" stroke-width="3"/>
+<path d="M297.200 167.400 L300.400 154.800 L289.200 161.400" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<circle cx="348.4" cy="90.8" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<path d="M320.765 189.059 L348.400 90.800" stroke="#404d59" stroke-dasharray="6 4" stroke-width="2.4"/>
+<text x="331.765" y="208.059" fill="#17667a" font-weight="600">v₁</text>
+<text x="359.4" y="83.8" fill="#b35d22" font-weight="600">v₂</text>
+<text x="467" y="126" font-weight="600">取 a=b=1, t=2 ln 2</text>
+<text x="467" y="168" fill="#17667a">v₁ = (15/17, 8/17)</text>
+<text x="467" y="196" fill="#b35d22">v₂ = (6/5, 8/5)</text>
+<text x="467" y="244" font-weight="600">‖v₂−v₁‖² = 9945/7225 > 1</text>
+<text x="467" y="275" >外层约束要求 ‖v₂−v₁‖ ≤ 1。</text>
+<text x="467" y="308" font-size="14">初始两向量共线，加载后方向不同。</text>
+<text x="38" y="414" font-size="14">实线为两向量及其球面轨迹；虚线为差向量（长度大于外层半径）。</text>
+</g></svg>

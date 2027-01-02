@@ -68,6 +68,10 @@ $$
 
 超临界周期响应的 play 轨道为圆周，并在全周期内持续发生塑性运动。
 
+![圆周周期解的相位与正交分解](assets/ch165-vector-play-circular-phase.svg)
+
+图165.1　取 $a=3$、$R=5$，在输入为 $(5,0)$ 的时刻，周期响应满足 $r=u+v$，且 $u$ 与 $v$ 正交；stop 超前，play 滞后。
+
 ## 165.3 周期响应的全局指数吸引估计
 
 设 $v$ 是同一输入下任意可行初值对应的 stop 解，$u=r-v$。以下与上一节周期解比较。由输入相同，$v'-v_p'=-(u'-u_p')$；又 $u'\in N_{a\overline B}(v)$ 且 $v_p\in a\overline B$，有 $\langle v-v_p,u'\rangle\ge0$。再利用 $u_p'=\lambda_p v_p$，
