@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "probability-and-statistics",
   "title": "概率论与数理统计",
-  "description": "从有限概率模型推进到期望、分布与统计推断。",
+  "description": "从有限概率空间出发，研究随机变量、条件期望、极限定理、参数估计与统计检验，并进一步讨论大偏差、经验似然和向量渐近推断。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
