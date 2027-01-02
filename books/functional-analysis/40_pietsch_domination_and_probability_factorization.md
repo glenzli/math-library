@@ -6,7 +6,7 @@
 
 设 $X,Y$ 是同一标量域上的实或复 Banach 空间，$1\le p<\infty$。令 $K=B_{X^*}$ 带弱星拓扑。由[第二十三章定理 23.1](23_banach_alaoglu_goldstine_and_reflexivity.md)，它是紧 Hausdorff 空间。每个固定的 $x\in X$ 对应一个连续函数 $a\mapsto a(x)$。因此可以在对偶单位球上考虑正则 Borel 概率测度及连续求值函数的积分。
 
-**定理 40.1（Pietsch 支配定理）。** 有界线性算子 $T:X\to Y$ 是绝对 $p$-求和的，当且仅当存在 $K$ 上的 Radon 概率测度 $\mu$ 和常数 $C<\infty$，使
+**定理 40.1（Pietsch 支配定理）。** 有界线性算子 $T:X\to Y$ 是绝对 $p$-求和的，当且仅当存在 $K$ 上的 Radon 概率测度 $\mu$ 和常数 $0\le C<\infty$，使
 $$
  \|Tx\|\le C
          \left(\int_K |a(x)|^p\,d\mu(a)\right)^{1/p}
@@ -25,16 +25,16 @@ $$
 
 ## 40.2 由有限列上的分离得到统一测度
 
-**外部输入（紧 Hausdorff 空间上的 Riesz–Markov 表示）。** 设 $K$ 为紧 Hausdorff 空间。$C(K;\mathbb R)$ 上的每个有界正线性泛函 $L$，均由唯一有限正则 Borel 测度 $\mu$ 表示，即 $L(f)=\int_K f\,\mathrm d\mu$ 对每个 $f\in C(K;\mathbb R)$ 成立。正性要求 $L(f)\ge0$ 对所有逐点非负的 $f$ 成立，表示测度的质量是 $\mu(K)=L(1)$。这里的正则性指每个 Borel 集的质量可从内用紧集、从外用开集逼近。本节使用 Feliks Przytycki 与 Mariusz Urbański 的 [*Conformal Fractals: Ergodic Theory Methods* 第三章](https://www.cambridge.org/core/books/abs/conformal-fractals/ergodic-theory-on-compact-metric-spaces/9248BBE77E14036C29496E133DD2016F)（Cambridge University Press，2010，定理 3.1.2，第 69 页）的正泛函情形。探针球的弱星拓扑可能不可度量，因此需要该定理的紧 Hausdorff 版本。
+**外部输入（紧 Hausdorff 空间上的 Riesz–Markov 表示）。** 设 $K$ 为紧 Hausdorff 空间。$C(K;\mathbb R)$ 上的每个有界正线性泛函 $L$，均由唯一有限正则 Borel 测度 $\mu$ 表示，即 $L(f)=\int_K f\,\mathrm d\mu$ 对每个 $f\in C(K;\mathbb R)$ 成立。正性要求 $L(f)\ge0$ 对所有逐点非负的 $f$ 成立，表示测度的质量是 $\mu(K)=L(1)$。这里的正则性指每个 Borel 集的质量可从内用紧集、从外用开集逼近。探针球的弱星拓扑可能不可度量，因此需要紧 Hausdorff 版本，而非仅限紧度量空间的版本。可直接采用 Walter Rudin 的 [*Real and Complex Analysis*, 3rd ed.](https://books.google.com/books?id=Z_fuAAAAMAAJ)（McGraw-Hill，1987，第 2 章，定理 2.14）在局部紧 Hausdorff 空间上对正泛函的表示定理。这里 $K$ 紧，$C_c(K)=C(K)$，所得测度质量有限；对 Borel 集的补集使用外正则性，即得到该集合的内正则性。实正泛函也可先作复线性延拓，保持在非负实函数上的正性，因此适用同一版本。本章不重证测度表示。
 
-反过来，若 $T=0$，取零泛函处的点质量和 $C=0$ 即可。以下记 $C=\pi_p(T)>0$。$\mathcal P(K)$ 表示 $K$ 上的 Radon 概率测度集。由上述外部输入，它对应于 $C(K;\mathbb R)^*$ 中满足 $L(1)=1$ 的正泛函。正性和单位值都是弱星闭条件。由 $-\|f\|_\infty1\le f\le\|f\|_\infty1$，正泛函满足 $|L(f)|\le\|f\|_\infty L(1)$，在 $f=1$ 时取等，故 $\|L\|=L(1)$。因此这些泛函构成实对偶单位球的弱星闭子集，由定理 23.1，$\mathcal P(K)$ 在连续函数读数给出的拓扑下紧。
+反向设 $\pi_p(T)<\infty$。若 $T=0$，取零泛函处的点质量和 $C=0$ 即可；以下设 $T\ne0$，记 $C=\pi_p(T)>0$。$\mathcal P(K)$ 表示 $K$ 上的 Radon 概率测度集。由上述外部输入，它对应于 $C(K;\mathbb R)^*$ 中满足 $L(1)=1$ 的正泛函。正性与归一化均为弱星闭条件。由 $-\|f\|_\infty1\le f\le\|f\|_\infty1$，正泛函满足 $|L(f)|\le\|f\|_\infty L(1)$，在 $f=1$ 时取等，故 $\|L\|=L(1)$。因而这些泛函构成实对偶单位球的弱星闭子集，由定理 23.1，$\mathcal P(K)$ 在连续函数积分诱导的拓扑下紧。
 
 先固定有限个输入 $x_1,\dots,x_m$，令 $f_i(a)=|a(x_i)|^p$，$b_i=C^{-p}\|Tx_i\|^p$。相应的全部积分向量构成紧凸集
 $$
  V=\left\{\left(\int f_1\,d\mu,\dots,\int f_m\,d\mu\right):
                  \mu\in\mathcal P(K)\right\}\subset\mathbb R^m.
 $$
-若没有一种测度能同时使这 $m$ 个积分分别至少等于 $b_i$，则 $V$ 和 $b+[0,\infty)^m$ 不交。一个紧凸集和一个不交的闭凸集可以严格分离；故存在非零向量 $\lambda$，使
+若没有一种测度能同时使这 $m$ 个积分分别至少等于 $b_i$，则 $V$ 和 $b+[0,\infty)^m$ 不交。记后一闭凸集为 $Q$。由于 $V$ 紧、$Q$ 闭且不交，它们在欧氏范数下的距离严格为正，并由某对 $v_0\in V,z_0\in Q$ 取得：先约束在某个有界距离内，再对近极小的点列取收敛子列。令 $\lambda=z_0-v_0$；分别沿 $V,Q$ 内的线段对距离平方在这两个点取右导数，得 $\lambda\cdot(v-v_0)\le0$、$\lambda\cdot(z-z_0)\ge0$。由于 $\lambda\cdot(z_0-v_0)=\|\lambda\|_2^2>0$，故
 $$
  \sup_{v\in V}\lambda\cdot v <
  \inf_{z\in b+[0,\infty)^m}\lambda\cdot z.
@@ -72,7 +72,7 @@ $$
  = \mathbb E_\varepsilon\sum_{i=1}^m|a_\varepsilon(x_i)|^2
  \le w_2((x_i))^2.
 $$
-令 $N\to\infty$，得到 $\pi_2(I)\le1$。对 $e_1$ 作单项估计即得相反方向的下界，所以 $\pi_2(I)=1$。但 $(I e_j)$ 的两两距离为 $\sqrt2$，没有范数收敛子列；这个二求和算子并不紧。上一章通过 Hilbert–Schmidt 表示导出紧性的论证依赖 Hilbert 空间结构，仅有绝对二求和性一般不足以推出紧性。
+令 $N\to\infty$，得到 $\pi_2(I)\le1$。对 $e_1$ 作单项估计即得反向下界，所以 $\pi_2(I)=1$。但 $(I e_j)$ 的两两距离为 $\sqrt2$，没有范数收敛子列；该二求和算子并不紧。因此绝对二求和性本身不蕴含紧性。上一章借助 Hilbert–Schmidt 表示证明紧性的论证使用了输入和输出的 Hilbert 结构；但紧性本身并不要求输出也是 Hilbert 空间，习题 40.3 将证明输入为 Hilbert 空间已足够（对于任意有限 $p$ 的绝对求和算子）。
 
 ## 习题
 

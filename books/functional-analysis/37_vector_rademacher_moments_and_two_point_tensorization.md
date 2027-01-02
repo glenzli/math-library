@@ -28,7 +28,7 @@ $$
 
 ## 37.2 估计能张量化，常数不随符号位数累积
 
-**定理 37.2（有限立方体上的偶阶估计）。** 在任意 $\Xi_N$，若 $m\ge1$、$\rho\le(2m-1)^{-1/2}$，则对实标量函数
+**定理 37.2（有限立方体上的偶阶估计）。** 在任意 $\Xi_N$，若 $m\ge1$ 为整数、$0\le\rho\le(2m-1)^{-1/2}$，则对实标量函数
 $$
  \|T_\rho f\|_{2m}\le\|f\|_2.
  \tag{37.3}
@@ -51,19 +51,19 @@ $$
 $$
  \mathcal M_p(S)=\bigl(\mathbb E\|S(\varepsilon)\|_X^p\bigr)^{1/p}.
 $$
-由三角不等式，Banach 值平均满足 $\|T_\rho S(\varepsilon)\|_X\le T_\rho(\|S\|_X)(\varepsilon)$。又因为 $T_\rho S=\rho S$，所以 (37.3) 给
+由三角不等式，Banach 值平均满足 $\|T_\rho S(\varepsilon)\|_X\le T_\rho(\|S\|_X)(\varepsilon)$。对任意正整数 $m$，取 $\rho=(2m-1)^{-1/2}>0$。由 $T_\rho S=\rho S$ 及 (37.3) 对实标量函数 $\|S\|_X$ 的估计，得 $\rho\mathcal M_{2m}(S)\le\mathcal M_2(S)$，即
 $$
  \mathcal M_{2m}(S)\le\sqrt{2m-1}\,\mathcal M_2(S).
  \tag{37.4}
 $$
-对一般 $p\ge2$ 用相邻的较大偶数阶即可。对 $1\le p<2$，令 $\theta=p/(4-p)$，由标量 Hölder 插值和 $m=2$ 的 (37.4) 有
+对一般 $p\ge2$ 用相邻的较大偶数阶即可。对 $1\le p<2$，令 $\theta=p/(4-p)$，由标量 Hölder 插值和 $m=2$ 的 (37.4)（若 $\mathcal M_2=0$ 则各矩都为零）有
 $$
  \mathcal M_2\le\mathcal M_p^\theta\mathcal M_4^{1-\theta},
  \qquad
  \mathcal M_p\ge3^{-(2-p)/p}\mathcal M_2.
  \tag{37.5}
 $$
-另一方向 $\mathcal M_p\le\mathcal M_2$ 来自概率测度上的范数单调性。于是任意两个固定有限阶的矩在常数倍内相近，这一结论称作向量值 Kahane–Khintchine 不等式；这里不要求给出全部最优常数。与[第三十五章的标量结论](35_rademacher_sums_and_khintchine_geometry.md)不同的是，现在右边的 $\mathcal M_2$ 也是 Banach 范数下的随机矩，不可以直接换成 $\bigl(\sum_j\|x_j\|_X^2\bigr)^{1/2}$。能否换、需要哪个指数，是下一章的主题。
+对 $1\le p<2$，另一方向 $\mathcal M_p\le\mathcal M_2$ 来自概率测度上的范数单调性。结合 (37.4)、(37.5)，对任意固定 $1\le p,q<\infty$，归一化范数矩 $\mathcal M_p(S),\mathcal M_q(S)$ 之间存在仅依赖指数的正有限双侧比较常数。此为向量值 Kahane–Khintchine 不等式的一个版本，本章未讨论小于一的指数或全部最优常数。与[第三十五章的标量结论](35_rademacher_sums_and_khintchine_geometry.md)不同，右端 $\mathcal M_2$ 是 Banach 范数下的随机和二阶范数矩，一般不能直接换成 $\bigl(\sum_j\|x_j\|_X^2\bigr)^{1/2}$。下一章以型与余型刻画这两类量之间的比较关系。
 
 上述正平均算子估计同样适用于仅含同一次数 $k$ 的齐次 Walsh 向量值多项式：由 (37.1)，此时缩放因子为 $\rho^k$，所以 $2m$ 矩至多为 $(2m-1)^{k/2}$ 倍的二阶矩。一般非齐次 Banach 值 Walsh 多项式的各齐次部分具有不同的特征乘子，不能直接应用同一缩放因子。
 
@@ -95,7 +95,7 @@ $$
 
 <div data-mb-exercise="ch37-ex05">
 
-**37.5　和的范数可以是常值。** 在 $\ell^\infty(\Xi_N)$ 中令 $x_j$ 的 $\eta$ 分量等于 $\eta_j$。证明对每个符号向量 $\varepsilon$，$\|\sum_j\varepsilon_jx_j\|_\infty=N$。从而各个有限阶范数矩相等，但系数向量范数的平方和根 $\big(\sum_j\|x_j\|_\infty^2\big)^{1/2}$ 仅为 $\sqrt N$。
+**37.5　和的范数可以是常值。** 在 $\ell^\infty(\Xi_N)$ 中令 $x_j$ 的 $\eta$ 分量等于 $\eta_j$。证明对每个符号向量 $\varepsilon$，$\|\sum_j\varepsilon_jx_j\|_\infty=N$。从而对任意 $1\le p<\infty$，$\mathcal M_p(S)=N$；但个体向量范数的平方和根 $\big(\sum_j\|x_j\|_\infty^2\big)^{1/2}$ 仅为 $\sqrt N$。
 
 </div>
 
