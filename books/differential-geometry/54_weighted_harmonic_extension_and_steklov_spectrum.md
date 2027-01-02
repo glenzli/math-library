@@ -1,12 +1,12 @@
 # 第五十四章　固定边界温度后，向外的通量会有哪些特征值
 
-把一块圆盘的边缘温度设成一圈正弦波，内部达到平衡时，温度会向圆心逐渐变平。边缘越快地冷热交替，维持这种分布通常需要越大的通量。这里要比较的不是内部温度和内部热源，而是边界温度和它造成的法向通量。两者恰成比例时，比例数便成为一种只在边界上归一化的特征值。
+加权 Steklov 特征值问题以边界数据及其调和延拓的外法向导数为研究对象。当外法向导数与边界数据成比例时，比例系数定义相应的特征值，归一化在边界的加权平方可积函数空间中进行。本章建立调和延拓的变分表述、边界谱的极小极大原理及几何下界。
 
 ## 54.1 边界值决定内部的最小能量
 
 沿用第五十三章的约定：$(M^n,g)$ 为紧连通光滑黎曼流形，$n\ge2$，边界 $\Sigma=\partial M$ 非空且光滑，不必连通；$f\in C^\infty(M)$ 光滑至边界。记 $d\mu=e^{-f}dV_g$、$d\sigma_f=e^{-f}dS_g$，$\nu$ 为外法向，$L_f=\Delta-\langle\nabla f,\nabla\cdot\rangle$。使用实值函数，边界 $L^2$ 内积写作 $(\cdot,\cdot)_\Sigma$。
 
-在 Euclidean 半空间的局部模型中，令 $t\ge0$ 向内部，$x$ 为切向坐标。边界模式 $\cos(\xi\cdot x)$（$\xi\ne0$）有有界调和延拓 $e^{-|\xi|t}\cos(\xi\cdot x)$：法向二阶导数乘 $|\xi|^2$，恰好抵消切向 Laplace 算子。因为 $\partial_\nu=-\partial_t$，外法向导数为 $|\xi|\cos(\xi\cdot x)$，符号为正。紧流形上不必有这些坐标模式，但这个正号仍来自能量。
+在 Euclidean 半空间模型中，令 $t\ge0$ 为内法向坐标，$x$ 为切向坐标。边界模式 $\cos(\xi\cdot x)$（$\xi\ne0$）存在有界调和延拓 $e^{-|\xi|t}\cos(\xi\cdot x)$：法向二阶导数贡献 $|\xi|^2$，与切向 Laplace 算子的贡献相消。由于 $\partial_\nu=-\partial_t$，外法向导数为 $|\xi|\cos(\xi\cdot x)$。一般紧流形上的相应算子也可由非负能量型确定。
 
 使用标准 Sobolev 迹定理与椭圆正则性，其版本见[来源说明](SOURCES.md#第五十四与五十五章)。写 $\operatorname{Tr}:H^1(M)\to H^{1/2}(\Sigma)$ 为光滑限制的连续延拓；空间以局部坐标的 Sobolev 范数和分割统一定义，采用光滑正权不改变这些空间。迹满射，有有界右逆，核为 $H^1_0(M)$。此外存在常数 $C$ 使
 $$
@@ -21,12 +21,12 @@ $$
  \int_M\langle\nabla U_z,\nabla\varphi\rangle\,d\mu=0
  \qquad(\varphi\in H^1_0(M)).
 $$
-这是 $L_f U_z=0$ 的弱形式。对任一同迹的 $u$，交叉项为零，故
+这是 $L_f U_z=0$ 的弱形式。对任意具有相同迹的 $u$，梯度能量的交叉项为零，故
 $$
  E(u)=E(U_z)+E(u-U_z).
  \tag{54.2}
 $$
-零迹函数仅在本身为零时能量为零。因此最小者存在且唯一；方程的线性与唯一性也给出 $z\mapsto U_z$ 线性。对光滑 $z$，Dirichlet 正则性给 $U_z$ 光滑至边界。
+零迹函数的能量为零当且仅当函数为零。因此极小元存在且唯一；由方程的线性与解的唯一性，映射 $z\mapsto U_z$ 为线性。对于光滑的 $z$，Dirichlet 正则性保证 $U_z$ 光滑至边界。
 
 ## 54.2 从二次型读出边界谱
 
@@ -37,7 +37,7 @@ $$
 $$
 它在 $H^{1/2}(\Sigma)$ 上有界：由有界迹右逆及最小性，$q(z,z)\le C_1\|z\|_{H^{1/2}}^2$，再用 Cauchy–Schwarz。因而定义 Dirichlet 到 Neumann 算子 $T_f:H^{1/2}(\Sigma)\to H^{-1/2}(\Sigma)$，由对偶配对 $\langle T_fz,w\rangle=q(z,w)$ 给出（用 $d\sigma_f$ 识别光滑函数与对偶元）。对任意 $\psi\in H^1(M)$，由 $\psi-U_{\operatorname{Tr}\psi}$ 为零迹，$\langle T_fz,\operatorname{Tr}\psi\rangle=\int_M\langle\nabla U_z,\nabla\psi\rangle\,d\mu$，这就是弱 Neumann 数据的含义。若 $z$ 光滑，以 Green 公式即得 $T_fz=\partial_\nu U_z$。此处对偶积分使用的测度已经含权重，不再给 $\partial_\nu U_z$ 额外乘 $e^{-f}$。
 
-设 $\Sigma$ 含多个分支。若 $q(z,z)=0$，则 $U_z$ 在连通的 $M$ 上为一个常数，所以所有分支都必须取同一个常值。这和只在各分支内部测量切向变化的算子不同。
+设 $\Sigma$ 含多个连通分支。若 $q(z,z)=0$，则 $U_z$ 在连通的 $M$ 上为常数，故各分支上的迹必须是同一常数。这与分别计算各分支切向能量所对应的算子不同。
 
 **命题。** 存在以边界 $L^2(\Sigma,d\sigma_f)$ 归一的实光滑特征函数系，构成该空间的正交基。相应加权 Steklov 特征值按重数排列为 $0=\sigma_0<\sigma_1\le\sigma_2\le\cdots$，趋于无穷，满足
 $$
@@ -62,7 +62,7 @@ $$
 
 ## 54.3 球面频率与曲率下界
 
-在无权 Euclidean 球 $B_R\subset\mathbb R^n$ 中，取 $Y_\ell$ 为对应于 $\ell$ 次齐次调和多项式的球面函数。在 $r=R$ 令 $z(R\theta)=Y_\ell(\theta)$，则 $U_z(r\theta)=(r/R)^\ell Y_\ell(\theta)$。它是调和多项式的常数倍，原点也光滑；在边缘求径向导数给 $T_0z=(\ell/R)z$。第三十九章球谐分解说明这些 $Y_\ell$ 在边界 $L^2$ 中完备，所以球的 Steklov 谱为 $\ell/R$，$\ell=0,1,\ldots$，重数为相应球谐空间的维数。特别地，$\sigma_1=1/R$。对比边界 Laplace 的特征值 $\ell(\ell+n-2)/R^2$，法向通量按频率而不是频率平方增长。
+在无权 Euclidean 球 $B_R\subset\mathbb R^n$ 中，取 $Y_\ell$ 为对应于 $\ell$ 次齐次调和多项式的球面函数。在 $r=R$ 令 $z(R\theta)=Y_\ell(\theta)$，则 $U_z(r\theta)=(r/R)^\ell Y_\ell(\theta)$。它是调和多项式的常数倍，故在原点也光滑；在边界求径向导数得到 $T_0z=(\ell/R)z$。第三十九章的球谐分解表明，各阶 $Y_\ell$ 在边界 $L^2$ 中构成完备的球谐系，故球的 Steklov 谱为 $\ell/R$，$\ell=0,1,\ldots$，重数为相应球谐空间的维数。特别地，$\sigma_1=1/R$。与边界 Laplace 特征值 $\ell(\ell+n-2)/R^2$ 相比，Steklov 特征值随球谐次数线性增长。
 
 离开球之后，可改用第五十三章的边界恒等式。若内部 $\operatorname{Ric}_f^\infty\ge0$，边界 $\mathrm{II}\ge c g_\Sigma$ 且 $H_f\ge h$，其中 $c,h>0$，则对任一正 Steklov 特征值 $\sigma$，将 $L_f U_z=0$、$v=\sigma z$ 代入 (53.2)，并在边界分部积分，得到
 $$
@@ -88,7 +88,7 @@ $$
 
 <div data-mb-exercise="ch54-ex03">
 
-**练习 54.3。** 令 $M=[0,a]\times Y$（$a>0$），$Y$ 为连通闭黎曼流形且维数至少一，取积度量、$f(t,y)=bt$。只看在每个边界分支都为常数的迹，求这二维子空间上 $T_f$ 的两个特征值，并核对 $b\to0$ 的极限。不要假定其中正值必为全边界的首个正值。
+**练习 54.3。** 令 $M=[0,a]\times Y$（$a>0$），$Y$ 为连通闭黎曼流形且维数至少一，取积度量、$f(t,y)=bt$。考虑在各边界分支上分别为常数的迹，求相应二维不变子空间上 $T_f$ 的两个特征值，并验证 $b\to0$ 时的极限。所得正特征值不一定是整个边界谱中的首个正值。
 
 </div>
 
