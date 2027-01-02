@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="388" viewBox="0 0 720 388" role="img" aria-labelledby="title desc">
+<title id="title">二阶增量界给出的割线误差包络</title>
+<desc id="desc">在区间零到一，端点函数值均为零，二阶界参数 m 为二、M 为六。两条抛物线分别为 x(x−1) 与 3x(x−1)，二者之间的阴影为逐点允许的函数值区间。中点上界为负四分之一，下界为负四分之三。</desc>
+<rect width="720" height="388" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#263548">
+<text x="80" y="28" font-size="18" font-weight="600">割线与二阶界：m = 2，M = 6</text>
+<g stroke="#e2e7ee" stroke-width="1.3">
+<path d="M80 151H640 M80 226H640 M80 301H640 M360 76V324"/>
+</g>
+<path d="M80 76H640 M80 56V324" fill="none" stroke="#263548" stroke-width="1.6"/>
+<path d="M80 76Q360 226 640 76Q360 526 80 76Z" fill="#e0f1ef" stroke="none"/>
+<path d="M80 76Q360 226 640 76" fill="none" stroke="#16766f" stroke-width="3"/>
+<path d="M80 76Q360 526 640 76" fill="none" stroke="#365da6" stroke-width="3"/>
+<path d="M80 76H640" fill="none" stroke="#263548" stroke-width="2.2"/>
+<path d="M360 76V301" stroke="#7c8a99" stroke-dasharray="5 5" stroke-width="1.6"/>
+<g fill="#263548"><circle cx="80" cy="76" r="4"/><circle cx="640" cy="76" r="4"/></g>
+<circle cx="360" cy="151" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="360" cy="301" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<g font-size="14" text-anchor="end"><text x="70" y="81">0</text><text x="70" y="156">−1/4</text><text x="70" y="231">−1/2</text><text x="70" y="306">−3/4</text></g>
+<g font-size="14" text-anchor="middle"><text x="80" y="345">0</text><text x="360" y="345">1/2</text><text x="640" y="345">1</text></g>
+<text x="655" y="82">x</text><text x="86" y="53">y</text>
+<text x="472" y="65" font-size="15">L(x) = 0</text>
+<text x="174" y="113" font-size="15" fill="#16766f">x(x−1)</text>
+<text x="205" y="294" font-size="15" fill="#365da6">3x(x−1)</text>
+<rect x="277" y="195" width="166" height="26" rx="4" fill="#e0f1ef"/>
+<text x="360" y="213" text-anchor="middle" font-size="15" fill="#225d59">逐点允许的函数值</text>
+<text x="378" y="170" font-size="14" fill="#16766f">−1/4</text>
+<text x="373" y="319" font-size="14" fill="#365da6">−3/4</text>
+<text x="360" y="373" text-anchor="middle" font-size="14" fill="#516474">阴影表示逐点界，并不意味着带内任意函数都满足二阶差分条件。</text>
+</g>
+</svg>
