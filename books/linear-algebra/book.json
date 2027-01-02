@@ -626,32 +626,32 @@
     {
       "id": "frame-perturbation-and-stability-bounds",
       "file": "121_frame_perturbation_and_stability_bounds.md",
-      "title": "第一百二十一章　框架的扰动与稳定性"
+      "title": "第一百二十一章　有限框架的扰动界与对偶稳定性"
     },
     {
       "id": "frame-deletion-and-leverage-scores",
       "file": "122_frame_deletion_and_leverage_scores.md",
-      "title": "第一百二十二章　框架删去向量与杠杆值"
+      "title": "第一百二十二章　有限框架的删列判据与杠杆值"
     },
     {
       "id": "power-iteration-and-shift-invert",
       "file": "123_power_iteration_and_shift_invert.md",
-      "title": "第一百二十三章　幂迭代与移位逆迭代"
+      "title": "第一百二十三章　Hermitian 矩阵的幂迭代与移位逆迭代"
     },
     {
       "id": "symmetric-jacobi-eigenvalue-method",
       "file": "124_symmetric_jacobi_eigenvalue_method.md",
-      "title": "第一百二十四章　实对称矩阵的 Jacobi 特征值法"
+      "title": "第一百二十四章　实对称特征值问题的 Jacobi 旋转法"
     },
     {
       "id": "subspace-iteration-and-ritz-values",
       "file": "125_subspace_iteration_and_ritz_values.md",
-      "title": "第一百二十五章　正交子空间迭代与 Ritz 值"
+      "title": "第一百二十五章　正交子空间迭代及 Ritz 值收敛"
     },
     {
       "id": "positive-definite-qr-iteration",
       "file": "126_positive_definite_qr_iteration.md",
-      "title": "第一百二十六章　正定矩阵的 QR 迭代"
+      "title": "第一百二十六章　Hermitian 正定矩阵的 QR 特征值迭代"
     },
     {
       "id": "krylov-spaces-and-arnoldi-process",
