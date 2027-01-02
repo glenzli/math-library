@@ -182,32 +182,32 @@
     {
       "id": "cantor-bendixson-perfect-kernel-and-countable-stabilization",
       "file": "37_cantor_bendixson_perfect_kernel_and_countable_stabilization.md",
-      "title": "第三十七章　反复删去孤立点，什么时候会留下真正的完美核"
+      "title": "第三十七章　Cantor–Bendixson 导集、完美核与可数稳定性"
     },
     {
       "id": "ordinal-compacta-exact-cantor-bendixson-ranks",
       "file": "38_ordinal_compacta_exact_cantor_bendixson_ranks.md",
-      "title": "第三十八章　序数紧空间把导集的每一层变成可计算的位置"
+      "title": "第三十八章　序数紧空间的 Cantor–Bendixson 导集与高度"
     },
     {
       "id": "circle-inverse-limits-and-solenoid-path-components",
       "file": "39_circle_inverse_limits_and_solenoid_path_components.md",
-      "title": "第三十九章　一圈又一圈的逆极限，得到连通却不能任意走过去的空间"
+      "title": "第三十九章　圆周逆极限与螺线紧群的道路分支"
     },
     {
       "id": "solenoid-circle-maps-and-singular-homology-gap",
       "file": "40_solenoid_circle_maps_and_singular_homology_gap.md",
-      "title": "第四十章　一个空间的圆周值函数，为什么与它的奇异同调讲出不同故事"
+      "title": "第四十章　螺线紧群的圆周映射同伦类与奇异同调"
     },
     {
       "id": "hawaiian-earring-local-paths-and-infinite-windings",
       "file": "41_hawaiian_earring_local_paths_and_infinite_windings.md",
-      "title": "第四十一章　无穷多个逐渐缩小的圆，能够绕出任意整数序列"
+      "title": "第四十一章　夏威夷耳环空间的局部道路性质与绕数同态"
     },
     {
       "id": "hawaiian-earring-circle-maps-and-finite-degree-support",
       "file": "42_hawaiian_earring_circle_maps_and_finite_degree_support.md",
-      "title": "第四十二章　闭道路能记住无穷多圈，连续函数为何只能读取有限多圈"
+      "title": "第四十二章　夏威夷耳环空间的圆周映射同伦群与绕数配对"
     },
     {
       "id": "topologists-sine-curve-connected-not-path-connected",
