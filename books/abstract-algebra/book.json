@@ -151,27 +151,27 @@
     {
       "id": "mackey-decomposition-and-permutation-module-rank",
       "file": "31_mackey_decomposition_and_permutation_module_rank.md",
-      "title": "第三十一章　双陪集为什么能拆开限制表示，又能数出不可约的重数"
+      "title": "第三十一章　Mackey 分解、诱导不可约性与置换模的秩"
     },
     {
       "id": "rational-conjugacy-and-cyclic-permutation-characters",
       "file": "32_rational_conjugacy_and_cyclic_permutation_characters.md",
-      "title": "第三十二章　循环子群的陪集特征标为什么足以展开有理类函数"
+      "title": "第三十二章　有理共轭、循环置换特征标与 Artin 诱导"
     },
     {
       "id": "elementary-abelian-permutation-character-lattice-and-brauer-relation",
       "file": "33_elementary_abelian_permutation_character_lattice_and_brauer_relation.md",
-      "title": "第三十三章　置换集合不同而表示相同：二维初等交换群的整数关系"
+      "title": "第三十三章　二维初等阿贝尔群的置换特征标格与 Brauer 关系"
     },
     {
       "id": "burnside-ring-marks-and-integral-stabilizer-inversion",
       "file": "34_burnside_ring_marks_and_integral_stabilizer_inversion.md",
-      "title": "第三十四章　正规化子怎样给出 Burnside 环的整数标记同余"
+      "title": "第三十四章　Burnside 环的完整标记与整数同余判据"
     },
     {
       "id": "burnside-rational-idempotents-and-integral-units",
       "file": "35_burnside_rational_idempotents_and_integral_units.md",
-      "title": "第三十五章　整幂等元为什么只看完美子群，单位怎样变成符号"
+      "title": "第三十五章　Burnside 环的整幂等元与单位群"
     },
     {
       "id": "permutation-blocks-and-affine-primitivity",
