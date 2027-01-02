@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 441" role="img" aria-labelledby="title desc">
+<title id="title">严格面符号与三个内部零点</title>
+<desc id="desc">函数 F(x,y)=(x³−x,y) 在箱[-2,2]×[-1,1] 上：左面第一分量−6，右面第一分量6，下侧面第二分量−1，上侧面第二分量1。零点为(−1,0),(0,0),(1,0)，均在内部。箭头只表示对应分量符号方向，不代表全向量场。</desc>
+<rect x="1" y="1" width="766" height="439" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="30" text-anchor="middle" font-size="19" font-weight="600">严格面符号：存在但未必唯一</text>
+<rect x="184" y="112" width="400" height="200" fill="#f0f5f5" stroke="#7c98a7" stroke-width="2"/>
+<path d="M184 212H584 M384 112V312" stroke="#b9ccd2" stroke-dasharray="4 4"/>
+<path d="M184 112V312 M184 312H584" stroke="#a95343" stroke-width="3"/>
+<path d="M584 112V312 M184 112H584" stroke="#257b76" stroke-width="3"/>
+<path d="M184 212H122 M122 212l11 -6 m-11 6l11 6" fill="none" stroke="#a95343" stroke-width="2.5"/>
+<path d="M584 212H646 M646 212l-11 -6 m11 6l-11 6" fill="none" stroke="#257b76" stroke-width="2.5"/>
+<path d="M384 112V68 M384 68l-6 11 m6 -11l6 11" fill="none" stroke="#257b76" stroke-width="2.5"/>
+<path d="M384 312V356 M384 356l-6 -11 m6 11l6 -11" fill="none" stroke="#a95343" stroke-width="2.5"/>
+<g font-weight="600"><text x="111" y="194" text-anchor="middle" fill="#a95343">F₁ = −6</text>
+<text x="656" y="194" text-anchor="middle" fill="#257b76">F₁ = 6</text>
+<text x="400" y="78" fill="#257b76">F₂ = 1</text><text x="400" y="357" fill="#a95343">F₂ = −1</text></g>
+<g fill="#657d95"><text x="184" y="329" text-anchor="middle">−2</text><text x="584" y="329" text-anchor="middle">2</text><text x="175" y="117" text-anchor="end">1</text><text x="175" y="317" text-anchor="end">−1</text><text x="597" y="232">x</text><text x="395" y="103">y</text></g>
+<g fill="#1b6f68" stroke="#fff" stroke-width="1.5"><circle cx="284" cy="212" r="6"/><circle cx="384" cy="212" r="6"/><circle cx="484" cy="212" r="6"/></g>
+<g text-anchor="middle"><text x="284" y="237">(−1,0)</text><text x="384" y="237">(0,0)</text><text x="484" y="237">(1,0)</text></g>
+<text x="384" y="397" text-anchor="middle" font-weight="600">3 个内部零点；没有边界零点</text>
+<text x="384" y="420" text-anchor="middle" font-size="13" fill="#657d95">面上的箭头仅表示对应函数分量的符号，不代表完整向量场。</text>
+</g></svg>
