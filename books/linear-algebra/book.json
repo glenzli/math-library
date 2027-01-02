@@ -506,32 +506,32 @@
     {
       "id": "graph-algebraic-connectivity-and-rayleigh-bounds",
       "file": "97_graph_algebraic_connectivity_and_rayleigh_bounds.md",
-      "title": "第九十七章　图的代数连通度与 Rayleigh 估计"
+      "title": "第九十七章　图的代数连通度与 Rayleigh 商估计"
     },
     {
       "id": "normalized-laplacian-and-reversible-random-walks",
       "file": "98_normalized_laplacian_and_reversible_random_walks.md",
-      "title": "第九十八章　归一化 Laplacian 与可逆随机游走"
+      "title": "第九十八章　归一化图 Laplacian 与可逆随机游走"
     },
     {
       "id": "graph-coarea-and-sweep-cuts",
       "file": "99_graph_coarea_and_sweep_cuts.md",
-      "title": "第九十九章　图余面积公式与阈值扫割"
+      "title": "第九十九章　有限图的余面积公式与阈值扫割"
     },
     {
       "id": "finite-graph-cheeger-inequality",
       "file": "100_finite_graph_cheeger_inequality.md",
-      "title": "第一百章　有限加权图的 Cheeger 不等式"
+      "title": "第一百章　有限加权图的导通率与 Cheeger 不等式"
     },
     {
       "id": "schur-products-and-positive-diagonal-multipliers",
       "file": "101_schur_products_and_positive_diagonal_multipliers.md",
-      "title": "第一百零一章　Schur 逐项积与正性保持"
+      "title": "第一百零一章　Schur 逐项积与正线性乘子"
     },
     {
       "id": "entrywise-positive-functions-and-gaussian-gram-kernels",
       "file": "102_entrywise_positive_functions_and_gaussian_gram_kernels.md",
-      "title": "第一百零二章　逐项函数的正性与 Gaussian Gram 核"
+      "title": "第一百零二章　逐项函数的半正定性保持与 Gaussian 核"
     },
     {
       "id": "euclidean-distance-matrices-and-centered-gram",
