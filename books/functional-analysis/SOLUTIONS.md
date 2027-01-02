@@ -9092,7 +9092,7 @@ $$
 
 <div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
 
-令 $D(t)=r(t)-C$，设 $u=r-v,v\in C$。对任意 $z\in C$，$r-z\in D$，且 $(r-z)-u=v-z$。于是
+令 $D(t)=r(t)-C$，设 $u=r-v,v\in C$。对任意 $z\in C$，$r-z\in D$，且 $(r-z)-u=v-z$。由此
 
 $$
 \begin{aligned}
@@ -9103,19 +9103,19 @@ w\in N_D(u)
 \end{aligned}
 $$
 
-这给 $N_D(u)=-N_C(v)$。原扫掠过程要求 $u(t)\in D(t),-u'(t)\in N_D(u(t))$，因此等价于
+由此得 $N_D(u)=-N_C(v)$。原扫掠包含式为 $u(t)\in D(t),-u'(t)\in N_D(u(t))$，因此等价于
 
 $$
 v=r-u\in C,\qquad r'-v'=u'\in N_C(v).
 $$
 
-对于绝对连续输入，因任一 $r(t)-z$ 可由同一个 $z$ 在另一个时刻产生对应点，有 $d_H(D(t),D(s))\le\|r(t)-r(s)\|\le\int_s^t\|r'\|$。这正是第157章的绝对连续型 Hausdorff 控制条件，且 $D(t)$ 非空闭凸，初值可行，满足其全部假设。因此存在唯一绝对连续扫掠解 $u$，速度满足 $\|u'\|\le\|r'\|$；再由 $v=r-u$ 得唯一绝对连续 stop 解。
+对于绝对连续输入，由于任一 $r(t)-z$ 在另一时刻有同一 $z$ 所确定的对应点，有 $d_H(D(t),D(s))\le\|r(t)-r(s)\|\le\int_s^t\|r'\|$。故满足第157章的绝对连续型 Hausdorff 控制条件，且 $D(t)$ 非空闭凸，初值可行，其他假设亦均成立。故存在唯一绝对连续扫掠解 $u$，速度估计为 $\|u'\|\le\|r'\|$；再由 $v=r-u$ 得唯一绝对连续 stop 解。
 
 </div>
 
 <div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
 
-若 $u'\in N_C(v)$，则 $\langle u',z-v\rangle\le0$ 对所有 $z\in C$ 成立，故支持函数 $\sigma_C(u')\le\langle u',v\rangle$；又 $v\in C$，所以也有反向不等式，二者相等。由 $0\in C$ 且 $\sup_{z\in C}\|z\|\le M$，有 $0\le\sigma_C(w)\le M\|w\|$。同时 $r'=v'+u'$，故
+若 $u'\in N_C(v)$，则 $\langle u',z-v\rangle\le0$ 对任意 $z\in C$ 成立，故支持函数 $\sigma_C(u')\le\langle u',v\rangle$；又 $v\in C$，由上确界定义得反向不等式，故二者相等。由 $0\in C$ 且 $\sup_{z\in C}\|z\|\le M$，有 $0\le\sigma_C(w)\le M\|w\|$。又 $r'=v'+u'$，故
 
 $$
 \langle v,r'\rangle=\langle v,v'\rangle+\sigma_C(u')
@@ -9129,13 +9129,13 @@ $$
 =\frac12[\|v(T)\|^2-\|v(0)\|^2]+\int_0^T\sigma_C(u')dt.
 $$
 
-积分均有限，因为 $v$ 有界、速度可积且支持函数连续有线性上界。若 $C=a\overline B$，由 Cauchy–Schwarz $\sigma_C(w)\le a\|w\|$，取 $z=aw/\|w\|$ 达到（$w=0$ 时值为零），故耗散项是 $a\int\|u'\|=a\operatorname{Var}u$。闭循环若 $v(T)=v(0)$，则储能变化为零，功等于非负耗散；事实上只需 $\|v(T)\|=\|v(0)\|$ 就可消去该储能项。仅有 $r(T)=r(0)$ 并不保证 $v(T)$ 与 $v(0)$ 范数相等或状态相等，因此不能无条件视为闭合的内状态循环。
+各积分均有限，因 $v$ 有界、速度可积且支持函数连续且有线性增长上界。若 $C=a\overline B$，由 Cauchy–Schwarz 不等式有 $\sigma_C(w)\le a\|w\|$，取 $z=aw/\|w\|$ 达到该上界（$w=0$ 时值为零），故耗散项是 $a\int\|u'\|=a\operatorname{Var}u$。对于闭合输入路径，若 $v(T)=v(0)$，则储能变化为零，功等于非负耗散；实际上，只需 $\|v(T)\|=\|v(0)\|$ 即可消去该储能项。仅有 $r(T)=r(0)$ 并不保证 $v(T)$ 与 $v(0)$ 范数相等或状态相等，因此不能直接省略储能变化项。
 
 </div>
 
 <div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
 
-两条输入在同一屈服集上分别满足 $u'\in N_C(v)$、$\tilde u'\in N_C(\tilde v)$。利用法锥单调性，$\langle v-\tilde v,u'-\tilde u'\rangle\ge0$。因为 $v'-\tilde v'=r'-\tilde r'-(u'-\tilde u')$，得
+同一屈服集上的两轨道分别满足 $u'\in N_C(v)$、$\tilde u'\in N_C(\tilde v)$。由法锥单调性得，$\langle v-\tilde v,u'-\tilde u'\rangle\ge0$。因为 $v'-\tilde v'=r'-\tilde r'-(u'-\tilde u')$，得
 
 $$
 \frac12\frac d{dt}\|v-\tilde v\|^2
@@ -9143,7 +9143,7 @@ $$
 \le\|v-\tilde v\|\,\|r'-\tilde r'\|.
 $$
 
-为合法得到范数而非平方范数的界，令 $d_\varepsilon=\sqrt{\|v-\tilde v\|^2+\varepsilon^2}$。绝对连续链式法则给
+为得到距离的估计并避免除以零，令 $d_\varepsilon=\sqrt{\|v-\tilde v\|^2+\varepsilon^2}$。应用绝对连续函数的链式法则得
 
 $$
 d_\varepsilon'
@@ -9152,14 +9152,14 @@ d_\varepsilon'
 \le\|r'-\tilde r'\|.
 $$
 
-这避免距离为零时除零。积分并令 $\varepsilon\downarrow0$ 得
-$\|v(t)-\tilde v(t)\|\le\|v(0)-\tilde v(0)\|+\int_0^t\|r'-\tilde r'\|$。相同输入时右端仅是初始差，故 stop 距离非增（对任意起点时间应用同理）；相同输入下 play 距离与其相等，因为 $u-\tilde u=-(v-\tilde v)$。
+该正则化避免在距离为零时除以零。积分并令 $\varepsilon\downarrow0$ 得
+$\|v(t)-\tilde v(t)\|\le\|v(0)-\tilde v(0)\|+\int_0^t\|r'-\tilde r'\|$。相同输入时右端为初始距离，故 stop 距离非增（对任意初始时刻应用同一估计）；play 距离与 stop 距离相等，因为 $u-\tilde u=-(v-\tilde v)$。
 
 </div>
 
 <div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
 
-令 $d=u-\tilde u=(r-\tilde r)-(v-\tilde v)$。法锥单调性给 $\langle v-\tilde v,u'-\tilde u'\rangle\ge0$，因此
+令 $d=u-\tilde u=(r-\tilde r)-(v-\tilde v)$。由法锥单调性得 $\langle v-\tilde v,u'-\tilde u'\rangle\ge0$，因此
 
 $$
 \begin{aligned}
@@ -9170,7 +9170,7 @@ $$
 \end{aligned}
 $$
 
-由第1题的速度控制，$\int_0^T\|u'\|\le\operatorname{Var}r$，另一项同理。积分到任意时刻 $t$ 再取上确界得到
+由习题1的速度估计，$\int_0^T\|u'\|\le\operatorname{Var}r$，另一项亦满足相应估计。积分至任意时刻 $t$ 再取上确界得到
 
 $$
 \|u-\tilde u\|_\infty^2\le
@@ -9185,23 +9185,23 @@ $$
 \sqrt{\|u_0-\tilde u_0\|^2+2\|r-\tilde r\|_\infty(\operatorname{Var}r+\operatorname{Var}\tilde r)}.
 $$
 
-若初值相同，且总变差分别有共同上界 $V$，play 的统一扰动界为 $2\sqrt{V\|r-\tilde r\|_\infty}$，stop 再多输入的统一误差。该估计不是对所有连续路径的一 Lipschitz 结论，因为它明确依赖共同变差控制。
+若初值相同，且两输入的总变差均不超过 $V$，play 输出差的一致范数界为 $2\sqrt{V\|r-\tilde r\|_\infty}$，stop 的相应上界为该界与输入差一致范数之和。该估计依赖共同总变差控制，不是任意连续输入空间上的 1-Lipschitz 估计。
 
 </div>
 
 <div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
 
-对连续 BV 输入 $r$ 选择最大网格长度趋零的分段线性 $r_n$，由一致连续性得 $r_n\to r$ 一致；它们的变差是各网格端点增量和，至多 $\operatorname{Var}r$，且首值相同。取相同可行初值，由第4题，
+对连续 BV 输入 $r$ 取最大时间步长趋零的分段线性插值 $r_n$，由一致连续性知 $r_n\to r$ 一致；其变差等于各相邻节点增量范数之和，至多 $\operatorname{Var}r$，且首值相同。固定可行初值，由习题4得，
 
 $$
 \|u_n-u_m\|_\infty^2\le4\operatorname{Var}r\,\|r_n-r_m\|_\infty\to0.
 $$
 
-故 $u_n$ 一致趋向连续函数 $u$。$v=r-u$ 为连续，且 $v(t)\in C$ 由 $v_n(t)\in C$ 和闭性保持。对 $u$ 任取有限分割，每个增量和是对应 $u_n$ 的增量和的极限，而后者不超过 $\operatorname{Var}r_n\le\operatorname{Var}r$，所以取上确界得 $\operatorname{Var}u\le\operatorname{Var}r$。由三角不等式 $\operatorname{Var}v\le2\operatorname{Var}r$。
+故 $u_n$ 一致收敛于连续函数 $u$。$v=r-u$ 为连续，且 $v(t)\in C$ 由 $v_n(t)\in C$ 和集合闭性与一致收敛保证。对 $u$ 任取有限划分，该划分上的增量范数和是对应 $u_n$ 的增量和的极限，而后者不超过 $\operatorname{Var}r_n\le\operatorname{Var}r$，所以取上确界得 $\operatorname{Var}u\le\operatorname{Var}r$。由三角不等式 $\operatorname{Var}v\le2\operatorname{Var}r$。
 
-若用另一列首值相同、变差有共同上界的绝对连续输入近似 $r$，比较两列输入并使用第4题，得到对应解差的统一范数趋零，因此延拓与近似选取无关。对已经绝对连续的输入，比对近似解与唯一原解可确认一致。
+若采用保持首值、变差一致有界的另一绝对连续输入序列一致逼近 $r$，比较两列输入并应用习题4的估计，得到对应解差的一致范数趋于零，因此延拓与近似序列的选取无关。对已经绝对连续的输入，比较近似解与唯一原解即得一致性。
 
-令 $\ell(t)=\operatorname{Var}_{[0,t]}r$。连续 BV 路径的变差函数连续非减；若两个时刻的 $\ell$ 相等，则它们之间变差为零，所以 $r$ 相同。这使得 $\bar r(\ell(t))=r(t)$ 良定义，且 $\|\bar r(s')-\bar r(s)\|\le|s'-s|$，故 $\bar r$ 为一 Lipschitz 路径。零总变差时状态固定；非零时对变差时间上的输入 $\bar r$ 取原 AC 解 $\bar u$，再用保持端点、非减分段线性 $\ell_n$ 一致近似 $\ell$。$r_n^*=\bar r\circ\ell_n$ 为 AC 且总变差至多 $\ell(T)$，一致趋于 $r$；根据第157章速率无关性，其解为 $\bar u\circ\ell_n$。由上述延拓唯一性，极限即 $u=\bar u\circ\ell$，显示状态依赖输入路径的几何顺序，而不是物理时间的速度。此结果不要求在 BV 物理时间变量下逐点定义导数。
+令 $\ell(t)=\operatorname{Var}_{[0,t]}r$。连续 BV 路径的变差函数连续且非减；若两个时刻的 $\ell$ 相等，则它们之间变差为零，所以 $r$ 相同。这使得 $\bar r(\ell(t))=r(t)$ 良定义，且 $\|\bar r(s')-\bar r(s)\|\le|s'-s|$，故 $\bar r$ 为1-Lipschitz 连续路径。总变差为零时状态为常值；非零时对变差时间上的输入 $\bar r$ 求绝对连续解 $\bar u$，再用保持端点、非减的分段线性函数 $\ell_n$ 一致逼近 $\ell$。$r_n^*=\bar r\circ\ell_n$ 绝对连续 且总变差至多 $\ell(T)$，一致趋于 $r$；根据第157章速率无关性，其解为 $\bar u\circ\ell_n$。由上述延拓唯一性，极限即 $u=\bar u\circ\ell$，故相应输出与输入的时间参数化无关。此结果不需假设 BV 路径在原时间参数下具有经典导数。
 
 </div>
 
@@ -9211,78 +9211,78 @@ $$
 
 <div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
 
-若 $\|v\|<a$ 且 $w\in N_C(v)$，球内在任意方向都能作足够小的正负扰动，故 $\langle w,z-v\rangle\le0$ 迫使 $w=0$。若 $\|v\|=a$ 且 $w\ne0$，正常性要求 $\langle w,v\rangle$ 是 $w$ 在线性函数 $\langle w,z\rangle$ 关于球的最大值 $a\|w\|$，由 Cauchy–Schwarz 等号条件，$v=a w/\|w\|$，即 $w=\lambda v,\lambda>0$；反向也成立，加上 $w=0$ 得边界法锥 $\{\lambda v:\lambda\ge0\}$。
+若 $\|v\|<a$ 且 $w\in N_C(v)$，球内点允许沿任意方向作足够小的双向扰动，故 $\langle w,z-v\rangle\le0$ 蕴含 $w=0$。若 $\|v\|=a$ 且 $w\ne0$，法锥定义要求 $\langle w,v\rangle$ 等于 $w$ 在线性函数 $\langle w,z\rangle$ 在球上的最大值 $a\|w\|$，由 Cauchy–Schwarz 等号条件，$v=a w/\|w\|$，即 $w=\lambda v,\lambda>0$；反之亦然，加上 $w=0$ 得边界法锥 $\{\lambda v:\lambda\ge0\}$。
 
-由向量 play–stop 表述 $u'=r'-v'\in N_C(v)$。内部有 $u'=0,v'=r'$，即固定 play。边界若轨道保持 $\|v\|=a$，则 $u'=\lambda v$，$v'=r'-\lambda v$，对平方范数求导得 $0=\langle v,v'\rangle=\langle v,r'\rangle-\lambda a^2$，故 $\lambda=\langle v,r'\rangle/a^2$，而保持法锥合法必须 $\lambda\ge0$。于是这段轨道满足
+由向量 play–stop 表述 $u'=r'-v'\in N_C(v)$。球内有 $u'=0,v'=r'$，即 play 保持不变。若轨道保持在边界 $\|v\|=a$，则 $u'=\lambda v$，$v'=r'-\lambda v$，对平方范数求导得 $0=\langle v,v'\rangle=\langle v,r'\rangle-\lambda a^2$，故 $\lambda=\langle v,r'\rangle/a^2$，法锥条件要求 $\lambda\ge0$。于是这段轨道满足
 
 $$
 v'=r'-a^{-2}\langle v,r'\rangle v .
 $$
 
-若接触点处 $\langle v,r'\rangle<0$，公式会产生负系数，说明不能这样保持边界；需要考虑进入球内的弹性运动。
+若接触点处 $\langle v,r'\rangle<0$，上述公式给出负系数，故不能用保持边界的方程描述相应运动。
 
 </div>
 
 <div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
 
-对单位方向 $e$ 的直线输入 $r=r_0+t e$，令初始 stop 为 $v_0=\zeta_0 e+w_0$ 且 $w_0\perp e$。若 $u$ 暂时不动，则 $v=v_0+t e$，其可行条件为 $(\zeta_0+t)^2+\|w_0\|^2\le a^2$，等价于
+对单位方向 $e$ 的直线输入 $r=r_0+t e$，令初始 stop 为 $v_0=\zeta_0 e+w_0$ 且 $w_0\perp e$。若 $u$ 保持常值，则 $v=v_0+t e$，其可行性条件为 $(\zeta_0+t)^2+\|w_0\|^2\le a^2$，等价于
 
 $$
 -\sqrt{a^2-\|w_0\|^2}\le \zeta_0+t\le \sqrt{a^2-\|w_0\|^2}.
 $$
 
-由于初值可行且 $t$ 非减，从零到 $t_*=-\zeta_0+\sqrt{a^2-\|w_0\|^2}$ 可行，$t_*\ge0$。在整个弹性段 $u'=0\in N_C(v)$，因此为合法解，直到正向边界点 $v_*=\sqrt{a^2-\|w_0\|^2}\,e+w_0$。
+由于初值可行且 $t$ 非减，从零到 $t_*=-\zeta_0+\sqrt{a^2-\|w_0\|^2}$ 可行，$t_*\ge0$。在整个弹性段 $u'=0\in N_C(v)$，故满足微分包含式，直到正向边界点 $v_*=\sqrt{a^2-\|w_0\|^2}\,e+w_0$。
 
-若初值在边界且 $\zeta_0>0$，则 $\sqrt{a^2-\|w_0\|^2}=\zeta_0$，$t_*=0$，朝外加载直接进入边界阶段；若 $\zeta_0=0$（切向加载），同样 $t_*=0$；若 $\zeta_0<0$（朝内加载），则平方根为 $-\zeta_0$，故 $t_*=-2\zeta_0>0$，可先弹性穿过球，再到达另一侧。初值严格在内部时 $t_*>0$。这样完整区分了初始边界的三个运动方向。
+若初值在边界且 $\zeta_0>0$，则 $\sqrt{a^2-\|w_0\|^2}=\zeta_0$，$t_*=0$，向外加载时边界运动从初始时刻开始；若 $\zeta_0=0$（切向加载），同样 $t_*=0$；若 $\zeta_0<0$（向内加载），则平方根为 $-\zeta_0$，故 $t_*=-2\zeta_0>0$，先经弹性阶段进入球内，再至另一侧边界。初值严格在内部时 $t_*>0$。由此区分初始状态在边界时的三类加载方向。
 
 </div>
 
 <div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
 
-令 $\tau=t-t_*$。第2题给 $v_*=az_* e+w_0$，$z_*=\sqrt{a^2-\|w_0\|^2}/a\in[0,1]$。令 $v=a(ze+w)$，$w\perp e$，由第1题的边界方程 $v'=e-(z/a)v$，得到
+令 $\tau=t-t_*$。由习题2得 $v_*=az_* e+w_0$，$z_*=\sqrt{a^2-\|w_0\|^2}/a\in[0,1]$。令 $v=a(ze+w)$，$w\perp e$，由习题1的边界方程 $v'=e-(z/a)v$，得到
 
 $$
 z'=(1-z^2)/a,\qquad w'=-(z/a)w.
 $$
 
-若 $z_*=1$，取 $v=ae$ 常量即可。若 $z_*<1$，取 $c=\operatorname{arctanh}(z_*),\widehat w=w_0/\|w_0\|$。解第一式得到 $z=\tanh(\tau/a+c)$，并观察 $\frac d{dt}\log\operatorname{sech}(\tau/a+c)=-z/a$，得 $w=\operatorname{sech}(\tau/a+c)\widehat w$。初始 $z(0)=z_*,w(0)=w_0/a$，两项符合 $z^2+\|w\|^2=1$，所以轨道保持边界。
+若 $z_*=1$，取 $v=ae$ 常值即可。若 $z_*<1$，取 $c=\operatorname{arctanh}(z_*),\widehat w=w_0/\|w_0\|$。求解第一式得 $z=\tanh(\tau/a+c)$，再由 $\frac d{dt}\log\operatorname{sech}(\tau/a+c)=-z/a$，得 $w=\operatorname{sech}(\tau/a+c)\widehat w$。初始 $z(0)=z_*,w(0)=w_0/a$，两项满足 $z^2+\|w\|^2=1$，所以轨道保持边界。
 
-再令 $u=r-v$，就有 $u'=(z/a)v$，因为 $z\ge0$，满足 $u'\in N_C(v)$，与弹性解在撞击时刻连续拼接。由上一章唯一性，它即为真实球形 play–stop 状态。边界阶段的功是 $\int\langle v,e\rangle=a\int_0^\tau\tanh(s/a+c)ds$，等于
+再令 $u=r-v$，有 $u'=(z/a)v$，因为 $z\ge0$，满足 $u'\in N_C(v)$，与弹性解在到达边界时刻连续拼接。由上一章的唯一性定理，该轨道为唯一的球形 play–stop 状态。边界阶段的功为 $\int\langle v,e\rangle=a\int_0^\tau\tanh(s/a+c)ds$，等于
 
 $$
 a^2\log\frac{\cosh(\tau/a+c)}{\cosh c}.
 $$
 
-而 $\|u'\|=(z/a)\|v\|=z$，故耗散 $a\int\|u'\|$ 与功相同，储能恒定。$z_*=1$ 时 $v=ae,u'=e$，两者均为 $a\tau$。弹性阶段 $u'=0$，所以其耗散为零，功仅为 stop 储能变化。
+又 $\|u'\|=(z/a)\|v\|=z$，故耗散 $a\int\|u'\|$ 与功相同，储能恒定。$z_*=1$ 时 $v=ae,u'=e$，两者均为 $a\tau$。弹性阶段 $u'=0$，故无耗散，功等于 stop 储能变化量。
 
 </div>
 
 <div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
 
-令 $e_1,e_2$ 为二维正交单位向量，$r(t)=t e_1$。取初值 $u_b(0)=-b e_2$、外层状态 $z(0)=-(a+b)e_2$，直接大半径状态初值同为 $-(a+b)e_2$。初始内层 stop 长度 $b$、外层初始差长度 $a$、直接大半径 stop 长度 $a+b$，均合法。由于两个直接输入初始均横向饱和，第3题取 $c=0,t_*=0$ 得
+令 $e_1,e_2$ 为二维正交单位向量，$r(t)=t e_1$。取初值 $u_b(0)=-b e_2$、外层状态 $z(0)=-(a+b)e_2$，直接大半径状态初值同为 $-(a+b)e_2$。内层 stop 初始范数为 $b$、外层初始差范数为 $a$、直接大半径 stop 初始范数为 $a+b$，均满足可行性条件。由于两个直接输入初始均横向饱和，在习题3的公式中取 $c=0,t_*=0$ 得
 
 $$
 v_b(t)=b[\tanh(t/b)e_1+\operatorname{sech}(t/b)e_2],\qquad
 v_{a+b}(t)=(a+b)[\tanh(t/(a+b))e_1+\operatorname{sech}(t/(a+b))e_2].
 $$
 
-对 $t>0$，两个单位方向的 $e_1$ 分量严格不同，故内积严格小于 $b(a+b)$。若外层 play 恰等于直接大半径 play，则其 stop 差应为 $u_b-u_{a+b}=v_{a+b}-v_b$，长度平方却为
+对 $t>0$，两个单位向量的 $e_1$ 分量严格不同，故内积严格小于 $b(a+b)$。若外层 play 等于直接大半径 play，则其 stop 差应为 $u_b-u_{a+b}=v_{a+b}-v_b$，其范数平方为
 
 $$
 (a+b)^2+b^2-2\langle v_{a+b},v_b\rangle>a^2.
 $$
 
-这违反外层半径 $a$ 的可行性，故阈值相加等式不成立，哪怕初值相容。
+上述不等式违反外层半径 $a$ 的可行性，故阈值相加即使初值相容亦不成立。
 
-为从零记忆开始，先输入从零沿 $e_2$ 增大到 $H e_2$，其中 $H>a+b$。在这一直线段，球形包含式与标量沿直线候选一致，由唯一性及标量单调公式，内层 play 终值为 $(H-b)e_2$，外层及直接大半径 play 都为 $(H-a-b)e_2$。随后以相对时间 $t$ 继续输入 $H e_2+t e_1$，此时内层和直接 stop 初值分别为 $b e_2,(a+b)e_2$，所以刚才的轨道与严格距离矛盾原样出现。因此即使全体零初值并经合法预加载，也会破坏标量的阈值相加公式。
+为构造共同零初值的反例，先令输入从零沿 $e_2$ 增大到 $H e_2$，其中 $H>a+b$。在这一直线段，球形包含式与标量沿直线的候选解一致，由唯一性及标量单调公式，内层 play 终值为 $(H-b)e_2$，外层及直接大半径 play 都为 $(H-a-b)e_2$。随后以相对时间 $t$ 继续输入 $H e_2+t e_1$，此时内层和直接 stop 初值分别为 $b e_2,(a+b)e_2$，所以由前述轨道公式同样得到严格的距离矛盾。因此即使全体零初值并经合法预加载，仍不满足标量的阈值相加公式。
 
 </div>
 
 <div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
 
-设输入始终位于仿射直线 $L=x_0+\mathbb R e$（$\|e\|=1$），初始 play 状态也在该直线，写 $r=x_0+\rho e,u_0=x_0+\eta_0e$。$\|r(0)-u_0\|\le a$ 等价于 $|\rho(0)-\eta_0|\le a$。取标量 play 输出 $\eta=P_a[\rho;\eta_0]$ 并令 $u=x_0+\eta e$，则 $v=(\rho-\eta)e$ 属于球。在 $|\rho-\eta|<a$ 时，标量条件给 $\eta'=0$，故 $u'=0$ 满足球内法锥；若 $\eta'>0$，$\rho-\eta=a$，所以 $v=ae$ 且 $u'=\eta'e$ 为 $v$ 的非负倍；若 $\eta'<0$，$v=-ae$，同理 $u'$ 仍为 $v$ 的非负倍。导数为零时亦合法。因此该标量候选满足整个球形向量包含式及正确初值；由唯一性它就是球形 play，方向始终不逸出该直线。
+设输入始终位于仿射直线 $L=x_0+\mathbb R e$（$\|e\|=1$），初始 play 状态也在该直线，写 $r=x_0+\rho e,u_0=x_0+\eta_0e$。$\|r(0)-u_0\|\le a$ 等价于 $|\rho(0)-\eta_0|\le a$。定义标量 play 输出 $\eta=P_a[\rho;\eta_0]$ 并令 $u=x_0+\eta e$，则 $v=(\rho-\eta)e$ 属于球。在 $|\rho-\eta|<a$ 时，由标量方向条件得 $\eta'=0$，故 $u'=0$ 满足球内法锥；若 $\eta'>0$，$\rho-\eta=a$，所以 $v=ae$ 且 $u'=\eta'e$ 为 $v$ 的非负倍；若 $\eta'<0$，$v=-ae$，同理 $u'$ 仍为 $v$ 的非负倍。导数为零时法锥条件亦成立。因此该标量候选满足球形向量微分包含及初值条件；由唯一性该候选即为球形 play 轨道，且始终位于该直线。
 
-若内、外及直接 play 都在该直线上具有相容初值，限制后就是第159章的标量复合，故阈值可相加。但是第4题中的输入在预加载后转向正交方向，不满足固定直线条件。不同半径的 stop 方向不仅长度不同，还出现方向差，使两层差超过小半径。故单直线退化不能推广为多方向路径的阈值相加证明。
+若内、外及直接 play 都在该直线上具有相容初值，限制于直线上即为第159章的标量复合，故可应用阈值相加恒等式。但是习题4中的输入在预加载后转向正交方向，不满足固定直线条件。不同半径的 stop 方向除范数不同之外，方向亦不同，导致两层状态差的范数超过外层半径。故直线退化不足以建立一般多方向输入的阈值相加恒等式。
 
 </div>
 
@@ -9291,20 +9291,20 @@ $$
 
 <div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
 
-对 $v\in a\overline B$，若 $\|v\|<a$，法锥只能含零向量，因为任意方向都可以做小幅可行扰动。若 $\|v\|=a$，$u'\in N_C(v)$ 意味着 $v$ 最大化 $\langle u',z\rangle$ 于球上；当 $u'\ne0$，球上该线性函数的唯一极大点为 $a u'/\|u'\|$，故 $u'=(\|u'\|/a)v$。取 $\lambda=\|u'\|/a\ge0$，包括 $u'=0$ 的情况，即可把状态方程写成 $v'=r'-\lambda v$。设 $r(t)=R Q(t)e_1$，$Q'=QJ$，则 $r'=RQ e_2$。以 $w=Q(-t)v$ 求导，
+对 $v\in a\overline B$，若 $\|v\|<a$，法锥仅含零向量，因为任意方向都可对作足够小的可行扰动。若 $\|v\|=a$，$u'\in N_C(v)$ 蕴含 $v$ 为 $\langle u',z\rangle$ 在球上的极大点；当 $u'\ne0$，球上该线性函数的唯一极大点为 $a u'/\|u'\|$，故 $u'=(\|u'\|/a)v$。取 $\lambda=\|u'\|/a\ge0$，包含 $u'=0$ 的情况，得到状态方程 $v'=r'-\lambda v$。设 $r(t)=R Q(t)e_1$，$Q'=QJ$，则 $r'=RQ e_2$。以 $w=Q(-t)v$ 求导，
 
 $$
 w'= -JQ(-t)v + Q(-t)v'
 = -Jw+R e_2-\lambda w.
 $$
 
-由于正交旋转保持长度，$\|w\|\le a$，若 $\lambda>0$ 则 $w$ 在半径 $a$ 的边界上。反向若上述旋转坐标方程满足这些约束，则取 $v=Qw$、$u=r-v$，有 $u'=\lambda v\in N_C(v)$，所以与真实状态方程等价。
+由于正交旋转保持范数，$\|w\|\le a$，若 $\lambda>0$ 则 $w$ 在半径 $a$ 的边界上。反之，若共转坐标方程满足上述约束，则取 $v=Qw$、$u=r-v$，有 $u'=\lambda v\in N_C(v)$，故与原状态包含式等价。
 
 </div>
 
 <div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
 
-常旋转坐标满足 $(\lambda I+J)w=R e_2$、$\|w\|=a$，因 $J^\mathsf T=-J$、$J^2=-I$，两侧范数平方给 $(1+\lambda^2)a^2=R^2$。超临界 $R>a$ 时唯一合法非负 $\lambda$ 为 $\lambda_p=\sqrt{(R/a)^2-1}>0$。逆矩阵 $(\lambda_p I+J)^{-1}=(\lambda_p I-J)/(1+\lambda_p^2)$，故
+常值共转坐标满足 $(\lambda I+J)w=R e_2$、$\|w\|=a$，由于 $J^\mathsf T=-J$、$J^2=-I$，取方程两端范数平方得 $(1+\lambda^2)a^2=R^2$。超临界 $R>a$ 时唯一可行的非负系数 $\lambda$ 为 $\lambda_p=\sqrt{(R/a)^2-1}>0$。逆矩阵 $(\lambda_p I+J)^{-1}=(\lambda_p I-J)/(1+\lambda_p^2)$，故
 
 $$
 w_p=\frac{R}{1+\lambda_p^2}(\lambda_p e_2+e_1)
@@ -9317,7 +9317,7 @@ $$
 
 <div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
 
-对任意合法解 $(u,v)$，因输入相同，$v'-v_p'=-(u'-u_p')$，且法锥不等式 $\langle u',v_p-v\rangle\le0$。故
+对任意可行解 $(u,v)$，由输入相同，$v'-v_p'=-(u'-u_p')$，且法锥不等式 $\langle u',v_p-v\rangle\le0$。故
 
 $$
 \frac12\frac d{dt}\|v-v_p\|^2
@@ -9325,27 +9325,27 @@ $$
 =-\lambda_p(a^2-\langle v,v_p\rangle).
 $$
 
-再由 $\|v\|\le a=\|v_p\|$，有 $a^2-\langle v,v_p\rangle=(\|v-v_p\|^2+a^2-\|v\|^2)/2\ge\|v-v_p\|^2/2$，所以平方距离满足 $D'\le-\lambda_p D$。乘 $e^{\lambda_p t}$ 并积分，得到
-$\|v(t)-v_p(t)\|\le e^{-\lambda_p t/2}\|v(0)-v_p(0)\|$。play 差的范数相同，因 $u-u_p=-(v-v_p)$。此证未要求任意解在边界，只需它始终在球内。若另有周期解，其在 $2\pi k$ 的初差不变，但右侧随 $k\to\infty$ 趋零，故初差为零；由初值唯一性即同一解。
+再由 $\|v\|\le a=\|v_p\|$，有 $a^2-\langle v,v_p\rangle=(\|v-v_p\|^2+a^2-\|v\|^2)/2\ge\|v-v_p\|^2/2$，故平方距离满足微分不等式 $D'\le-\lambda_p D$。两端乘以 $e^{\lambda_p t}$ 并积分，得到
+$\|v(t)-v_p(t)\|\le e^{-\lambda_p t/2}\|v(0)-v_p(0)\|$。play 状态差的范数与 stop 状态差相同，因 $u-u_p=-(v-v_p)$。上述证明不要求另一轨道始终处于边界，只需它始终在球内。若另有周期解，其在时刻 $2\pi k$ 与参考轨道的距离等于初始距离，但右侧随 $k\to\infty$ 趋零，故初始距离为零；由初值问题唯一性知两解相同。
 
 </div>
 
 <div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
 
-沿周期解 $r'=RQe_2,v_p=Qw_p$，正交变换保持内积，故 $\langle v_p,r'\rangle=R\langle w_p,e_2\rangle=a^2\lambda_p$ 与转角无关。直接积分一圈得
+对周期解 $r'=RQe_2,v_p=Qw_p$，正交变换保持内积，故 $\langle v_p,r'\rangle=R\langle w_p,e_2\rangle=a^2\lambda_p$ 与转角无关。对一周期积分得
 
 $$
 W=2\pi a^2\lambda_p=2\pi a\sqrt{R^2-a^2}.
 $$
 
-另由第2题 play 圆周半径 $\sqrt{R^2-a^2}$，所以一圈变差等于周长 $2\pi\sqrt{R^2-a^2}$。球的支持函数为 $a\|\cdot\|$，第163章精确功等式中 stop 储能一圈差为零，耗散为 $a$ 乘这个变差，亦得同一 $W$。若 $R=a+\delta$、$\delta>0$ 趋零，则
-$\sqrt{R^2-a^2}=\sqrt{2a\delta+\delta^2}\sim\sqrt{2a\delta}$，故 $W\sim2\pi a\sqrt{2a\delta}$。指数系数 $\lambda_p/2=\sqrt{2a\delta+\delta^2}/(2a)\to0$，临界时不能拿固定正超临界指数率作统一保证。
+另由习题2 play 圆周半径 $\sqrt{R^2-a^2}$，故一个周期内总变差等于周长 $2\pi\sqrt{R^2-a^2}$。球的支持函数为 $a\|\cdot\|$，第163章能量恒等式中 stop 的周期储能变化为零，耗散为 $a$ 乘该总变差，亦得同一 $W$。若 $R=a+\delta$、$\delta>0$ 趋零，则
+$\sqrt{R^2-a^2}=\sqrt{2a\delta+\delta^2}\sim\sqrt{2a\delta}$，故 $W\sim2\pi a\sqrt{2a\delta}$。指数衰减率 $\lambda_p/2=\sqrt{2a\delta+\delta^2}/(2a)\to0$，故临界半径不具有上述超临界指数衰减率的统一保证。
 
 </div>
 
 <div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
 
-在平面里 $\sup_t\|r(t)-c\|=R+\|c\|$：三角不等式给上界，取与 $c$ 反向的圆周点达到，若 $c=0$ 或 $R=0$ 同样成立。所以 $u_c=c$、$v_c=r-c$ 合法当且仅当 $\|c\|\le a-R$，因 $u_c'=0$ 必满足法锥包含式，且周期。
+在平面上 $\sup_t\|r(t)-c\|=R+\|c\|$：三角不等式给出上界，取与 $c$ 反向的圆周点达到此界，若 $c=0$ 或 $R=0$ 同样成立。所以 $u_c=c$、$v_c=r-c$ 可行当且仅当 $\|c\|\le a-R$，因 $u_c'=0$ 满足法锥包含式且具有周期性。
 
 若 $R\le a$，选 $c=0$ 作为这样的参考。对任何周期 play $u$，由 $\|r\|\le a$，当 $u'\ne0$ 时 $u'=\|u'\|v/a,\|v\|=a$，故
 $\langle v-r,u'\rangle\ge\|u'\|\|v-r\|^2/(2a)$。当 $u'=0$ 时同样成立。用 $v-r=-u$，得到 $\frac12(\|u\|^2)'\le-\|u'\|\|u\|^2/(2a)$。周期积分左端为零，故右端非负损失积分为零，于是 $u'=0$ 几乎处处于 $u\ne0$ 的集合。在 $u=0$ 集合上的可微非孤立点，各坐标由零点序列得到导数零；孤立点至多可数且绝对连续函数几乎处处可微，故该集合上导数也几乎处处为零。由绝对连续性 $u$ 为常数，之前的可行性给 $\|u\|\le a-R$。因此当 $R<a$ 时周期解一般非唯一，而 $R=a$ 时唯一常零 play；均无塑性耗散，与超临界唯一持续旋转的响应不同。
@@ -9364,7 +9364,7 @@ $$
 \le\|v_0-\widetilde v_0\|.
 $$
 
-所以 $\mathcal P$ 连续，并因状态约束映射球 $C$ 到自身。在有限维球紧凸，使用 Brouwer 定理得固定点 $v_p^0$。令从该点出发的唯一解为 $v_p$，则 $v_p(T)=v_p(0)$。由于 $r(t+T)=r(t)$ 且两条路径 $t\mapsto v_p(t+T)$、$v_p(t)$ 满足同一包含式与同初值，唯一性推出二者相等。于是 $u_p=r-v_p$ 亦周期存在。反之周期解显然给固定点。有限维用于紧球上的 Brouwer 不动点定理，也将在后面的子列抽取证明中用到；这里没有直接主张无限维球具有这些相同的紧性性质。
+所以 $\mathcal P$ 连续，由状态约束知其将球 $C$ 到自身。在有限维空间中该闭球为紧凸集，由 Brouwer 不动点定理得不动点 $v_p^0$。令从该点出发的唯一解为 $v_p$，则 $v_p(T)=v_p(0)$。由于 $r(t+T)=r(t)$ 且两条路径 $t\mapsto v_p(t+T)$、$v_p(t)$ 满足相同的包含式与初值条件，唯一性推出二者相等。于是 $u_p=r-v_p$ 亦为周期解。反之，每个周期解的初值均为不动点。有限维紧性用于紧球上的 Brouwer 不动点定理，以及后续强收敛子列的提取；一般无限维闭球不具备此强紧性。
 
 </div>
 
@@ -9379,8 +9379,8 @@ $$
 \ge\frac{\|u'\|}{2a}\|v-\widetilde v\|^2.
 $$
 
-若 $u'=0$ 则两边为零。同理
-$\langle\widetilde v-v,\widetilde u'\rangle\ge\|\widetilde u'\|\|v-\widetilde v\|^2/(2a)$。相加，由同输入 $v'-\widetilde v'=-(u'-\widetilde u')$，平方距离 $D(t)$ 满足 $D'(t)\le-(\|u'\|+\|\widetilde u'\|)D(t)/a$。因各导数可积、$D$ 绝对连续，乘积分因子 $\exp(a^{-1}\int_0^t(\|u'\|+\|\widetilde u'\|))$ 得非增函数。因此
+若 $u'=0$ 则两端均为零。同理
+$\langle\widetilde v-v,\widetilde u'\rangle\ge\|\widetilde u'\|\|v-\widetilde v\|^2/(2a)$。两不等式相加，并由输入相同 $v'-\widetilde v'=-(u'-\widetilde u')$，得平方距离 $D(t)$ 满足 $D'(t)\le-(\|u'\|+\|\widetilde u'\|)D(t)/a$。由于各导数可积、$D$ 绝对连续，乘积分因子 $\exp(a^{-1}\int_0^t(\|u'\|+\|\widetilde u'\|))$ 所得乘积为非增函数。因此
 
 $$
 \|v(t)-\widetilde v(t)\|
@@ -9388,57 +9388,57 @@ $$
 \exp[-(\operatorname{Var}_{[0,t]}u+\operatorname{Var}_{[0,t]}\widetilde u)/(2a)].
 $$
 
-证明在距离为零时也有效，因为未除以距离。
+由于证明仅涉及平方距离，零距离处也适用，无需除以距离。
 
 </div>
 
 <div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
 
-假设 $D_*=\varnothing$。第1题存在周期解 $v_p,u_p$，且 $L_p=\operatorname{Var}_{[0,T]}u_p>0$，否则绝对连续 $u_p$ 为常数 $c$，状态约束将给 $c\in D_*$。第2题比较任意初始解和它，仅保留周期解的累计变差，得在 $kT$ 时差至多 $e^{-kL_p/(2a)}\|v_0-v_p(0)\|$。若另一周期解存在，其差每圈重复，但界趋零，故初差零，唯一性得同解。对于圈内 $\tau\in[0,T]$，应用同输入非扩张性，得到整个第 $k$ 圈上的最大差同样不超过上述界。play 差也相同。
+假设 $D_*=\varnothing$。由习题1知存在周期解 $v_p,u_p$，且 $L_p=\operatorname{Var}_{[0,T]}u_p>0$，否则绝对连续轨道 $u_p$ 为常数 $c$，由状态约束得 $c\in D_*$。由习题2的估计，比较任意初始解与周期解，仅保留周期解的累计变差，得时刻 $kT$ 的状态差范数不超过 $e^{-kL_p/(2a)}\|v_0-v_p(0)\|$。若另一周期解存在，两周期轨道间的初始距离在每周期重复，但上界趋于零，故初始距离为零，根据初值唯一性知两解相同。对于周期内时刻 $\tau\in[0,T]$，应用同输入非扩张性，得到第 $k$ 周期内的一致误差不超过上述界。play 状态差的范数亦相同。
 
-令 $\rho=\inf_c\sup_t\|r(t)-c\|$。后者关于 $c$ 为连续、且随 $\|c\|$ 趋无穷的函数，在有限维达到极小值，故 $D_*=\varnothing$ 等价于 $\rho>a$。因 $u_p(t)$ 周期，$\|u_p(t)-u_p(0)\|$ 不超过沿本周期从初值至时刻 $t$ 前向及反向两段路径长度的较小者，至多 $L_p/2$。对任意 $t$，
+令 $\rho=\inf_c\sup_t\|r(t)-c\|$。上确界函数关于 $c$ 连续且随 $\|c\|$ 趋于无穷的函数，在有限维空间上达到极小值，故 $D_*=\varnothing$ 等价于 $\rho>a$。由 $u_p(t)$ 的周期性知$\|u_p(t)-u_p(0)\|$ 不超过沿本周期从初值至时刻 $t$ 的前向、反向两段路径长度中较小者，至多 $L_p/2$。对任意 $t$，
 
 $$
 \|r(t)-u_p(0)\|\le\|v_p(t)\|+\|u_p(t)-u_p(0)\|
 \le a+L_p/2.
 $$
 
-因此 $\rho\le a+L_p/2$，即 $L_p\ge2(\rho-a)$。代入指数界即得到仅从轨迹包围球半径可确定的逐圈因子上界 $e^{-k(\rho-a)/a}$。
+因此 $\rho\le a+L_p/2$，即 $L_p\ge2(\rho-a)$。代入指数估计，得到仅依赖轨迹包围球半径的逐周期衰减因子上界 $e^{-k(\rho-a)/a}$。
 
 </div>
 
 <div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
 
-取 $c\in D_*$，$u_c=c,v_c=r-c$ 是合法参考解，且 $\mathcal P$ 固定初值 $z=r(0)-c$。由加强距离控制，
+取 $c\in D_*$，$u_c=c,v_c=r-c$ 是可行的参考解，且 $\mathcal P$ 的不动点为 $z=r(0)-c$。由加强距离控制，
 
 $$
 \frac12(\|u-c\|^2)'\le-\|u'\|\|u-c\|^2/(2a).
 $$
 
-若 $u$ 周期，则一圈积分左端为零，故 $\|u'\|\|u-c\|^2=0$ 几乎处处；在 $u\ne c$ 时 $u'=0$，在 $u=c$ 时由绝对连续函数的零集合导数性质同样为零。所以 $u$ 必为常数，再由约束知该值属于 $D_*$。反向各 $c\in D_*$ 都给弹性周期解。
+若 $u$ 周期，则在一周期内积分，左端为零，故 $\|u'\|\|u-c\|^2=0$ 几乎处处；在 $u\ne c$ 时 $u'=0$，在 $u=c$ 时由绝对连续函数的零集合导数性质同样可知导数为零。故 $u$ 必为常数，再由约束知该值属于 $D_*$。反之，任意 $c\in D_*$ 都给弹性周期解。
 
-对任意初始 $v_0$，写 $v_k=\mathcal P^kv_0$。其到任意固定点的距离非增。选择上述固定点 $z$，因球紧取 $v_{k_j}\to\bar v$；连续性给 $v_{k_j+1}\to\mathcal P(\bar v)$。由于两个子列到 $z$ 的距离都趋于原距离单调序列的同一极限，$\|\bar v-z\|=\|\mathcal P(\bar v)-z\|$。从初值 $\bar v$ 出发，与参考比较并在一圈上积分上述微分不等式，左端正为零，于是与周期情形相同的论证给该轨道在整圈的 play 为常数。因输入周期，stop 圈首圈末相同，即 $\bar v$ 自身为固定点。此后以 $\bar v$ 为参考，$\|v_k-\bar v\|$ 非增，且子列趋零，所以整列趋零。以常数 $\bar c=r(0)-\bar v$ 的周期解比较，圈内非扩张保证
+对任意初始 $v_0$，写 $v_k=\mathcal P^kv_0$。到任意不动点的距离均非增。取上述不动点 $z$，由闭球的紧性取收敛子列 $v_{k_j}\to\bar v$；由连续性得 $v_{k_j+1}\to\mathcal P(\bar v)$。由于两个子列到 $z$ 的距离都趋于同一非增距离序列的极限，$\|\bar v-z\|=\|\mathcal P(\bar v)-z\|$。以 $\bar v$ 为初值，将相应轨道与参考轨道比较并在一圈上积分上述微分不等式，左端为零，于是与周期情形同样得到该轨道在整个周期内的 play 为常值。因输入周期，stop 周期首尾状态相同，即 $\bar v$ 为不动点。再以 $\bar v$ 为比较不动点，$\|v_k-\bar v\|$ 非增，且有趋零子列，故全序列趋零。以常数 $\bar c=r(0)-\bar v$ 的周期解比较，周期内的非扩张性给出
 
 $$
 \sup_{0\le\tau\le T}\|u(kT+\tau)-\bar c\|\le\|v_k-\bar v\|\to0 .
 $$
 
-因此从任意初值逐圈趋于某个弹性周期解；无需也没有证明它必为初始状态到交集的度量投影。
+因此从任意初值逐周期收敛到某个弹性周期解；该结论未主张极限为初始状态到交集的度量投影。
 
 </div>
 
 <div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
 
-每一圈的输入导数是 $r'(\tau)$ 的周期平移。对任一目标周期解 $v_*$，定义 $W_*=\int_0^T\langle v_*,r'\rangle$，由 Cauchy–Schwarz 和积分，
+每个周期的输入导数是 $r'(\tau)$ 的周期平移。对任一参考周期解 $v_*$，定义 $W_*=\int_0^T\langle v_*,r'\rangle$，由 Cauchy–Schwarz 不等式与积分估计，
 
 $$
 |W_k-W_*|\le\operatorname{Var}_{[0,T]}r\,
 \sup_{0\le\tau\le T}\|v(kT+\tau)-v_*(\tau)\|.
 $$
 
-当交集为空，取第3题唯一周期解，右端指数趋零。第163章精确功等式中的储能差在周期上为零，故 $W_*=a\operatorname{Var}u_p=aL_p\ge2a(\rho-a)>0$。因而实际逐圈功趋于该正耗散。若交集非空，第4题的目标为 $v_*(\tau)=r(\tau)-\bar c$，其功为
-$\frac12(\|r(T)-\bar c\|^2-\|r(0)-\bar c\|^2)=0$，上述估计右端也趋零。且圈首状态 $v_k$ 收敛，所以实际每圈储能差 $\frac12(\|v_{k+1}\|^2-\|v_k\|^2)\to0$。利用精确等式
-$W_k=\frac12(\|v_{k+1}\|^2-\|v_k\|^2)+a\operatorname{Var}_{[kT,(k+1)T]}u$，得到每圈 play 的实际变差趋零。这不仅给圈首极限，也给持续运动的耗散消失。
+当弹性交集为空，取习题3的唯一周期解，右端指数趋于零。第163章能量恒等式中的储能差在周期上为零，故 $W_*=a\operatorname{Var}u_p=aL_p\ge2a(\rho-a)>0$。因而实际输入功逐周期收敛至该正耗散。若弹性交集非空，习题4的极限周期轨道为 $v_*(\tau)=r(\tau)-\bar c$，其功为
+$\frac12(\|r(T)-\bar c\|^2-\|r(0)-\bar c\|^2)=0$，上述估计右端亦趋于零。且周期首点状态 $v_k$ 收敛，所以实际每周期储能差 $\frac12(\|v_{k+1}\|^2-\|v_k\|^2)\to0$。利用精确等式
+$W_k=\frac12(\|v_{k+1}\|^2-\|v_k\|^2)+a\operatorname{Var}_{[kT,(k+1)T]}u$，得每周期的 play 总变差趋于零。因此除周期首点收敛外，每周期的塑性运动总变差亦趋于零。
 
 </div>
 
@@ -9446,7 +9446,7 @@ $W_k=\frac12(\|v_{k+1}\|^2-\|v_k\|^2)+a\operatorname{Var}_{[kT,(k+1)T]}u$，得�
 
 <div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
 
-在内部时刻 $t$ 处，法锥元素 $n$ 对所有 $w(t+h)\in C$ 满足 $\langle n,w(t+h)-w(t)\rangle\le0$。正的 $h$ 除法并取极限给 $\langle n,w'\rangle\le0$，负的 $h$ 除法得到 $\langle n,w'\rangle\ge0$，于是为零。对于同输入的两条解，法锥分别给 $\langle u',v-\widetilde v\rangle\ge0$、$\langle\widetilde u',\widetilde v-v\rangle\ge0$，而
+在区间内点 $t$ 处，法向量 $n$ 对所有 $w(t+h)\in C$ 满足 $\langle n,w(t+h)-w(t)\rangle\le0$。对正的 $h$ 作除法并取极限得 $\langle n,w'\rangle\le0$，对负的 $h$ 作除法并取极限得 $\langle n,w'\rangle\ge0$，故该内积为零。对于同输入的两轨道，法锥分别给 $\langle u',v-\widetilde v\rangle\ge0$、$\langle\widetilde u',\widetilde v-v\rangle\ge0$，而
 
 $$
 \frac12(\|v-\widetilde v\|^2)'=
@@ -9454,50 +9454,50 @@ $$
 -\langle\widetilde u',\widetilde v-v\rangle.
 $$
 
-若端点距离相同，则距离全段恒定，导数几乎处处为零，两个非负量都为零。于是对任意 $z\in C$，$\langle u',z-\widetilde v\rangle=\langle u',z-v\rangle\le0$，即 $u'\in N_C(\widetilde v)$；同理 $\widetilde u'\in N_C(v)$。切向正交事实对两个路径和两个法锥元素同时成立，给 $\langle u'-\widetilde u',v'-\widetilde v'\rangle=0$。而 $v'-\widetilde v'=-(u'-\widetilde u')$，所以 $u'=\widetilde u'$ 几乎处处。绝对连续性再给 $v-\widetilde v$ 为常向量。
+若端点距离相同，则距离在整个时间区间恒定，导数几乎处处为零，两非负内积项均为零。于是对任意 $z\in C$，$\langle u',z-\widetilde v\rangle=\langle u',z-v\rangle\le0$，即 $u'\in N_C(\widetilde v)$；同理 $\widetilde u'\in N_C(v)$。切向正交性质对两个路径和两个法锥元素同时成立，给出 $\langle u'-\widetilde u',v'-\widetilde v'\rangle=0$。而 $v'-\widetilde v'=-(u'-\widetilde u')$，所以 $u'=\widetilde u'$ 几乎处处。由绝对连续性得 $v-\widetilde v$ 为常向量。
 
 </div>
 
 <div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
 
-非扩张性使 $\mathcal P$ 连续；由有限维紧凸集上的 Brouwer 定理存在不动点 $z$。对任意 $x$，有 $\|\mathcal P x-z\|\le\|x-z\|$。若相等，则以 $x,z$ 为初值的 stop 轨道在一圈中保持距离不变，解答1给常偏移，因此
+由非扩张性知 $\mathcal P$ 连续；由有限维紧凸集上的 Brouwer 不动点定理存在不动点 $z$。对任意 $x$，有 $\|\mathcal P x-z\|\le\|x-z\|$。若等号成立，则以 $x,z$ 为初值的 stop 轨道在一个周期中保持距离不变，由习题1得常偏移，因此
 
 $$
 \mathcal P x-z=\mathcal P x-\mathcal P z=x-z,
 $$
 
-即 $\mathcal P x=x$。故任何非固定点到任一固定点距离严格下降。该性质只比较固定点距离，并不要求不同初值之间每圈距离都按统一系数 $q<1$ 缩小。Banach 收缩会排除多个不动点，但本问题的矩形反例保留整段不动点，故后者不是所需条件。
+即 $\mathcal P x=x$。故任意非不动点到任一固定点距离严格减小。该性质仅比较关于不动点的距离，并不要求不同初值之间在每周期上的距离都按统一系数 $q<1$ 缩小。Banach 收缩会排除多个不动点，但本问题的矩形反例保留整段不动点，故故无须假设周期映射为 Banach 收缩。
 
 </div>
 
 <div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
 
-取任一 $z\in\operatorname{Fix}\mathcal P$。非扩张性给 $\|x_{k+1}-z\|\le\|x_k-z\|$，故该距离有极限 $\ell$。有限维紧性用于从 $x_k\in C$ 提取强收敛子列 $x_{k_j}\to x_\infty$；连续性给 $x_{k_j+1}\to\mathcal P x_\infty$。取极限得 $\|\mathcal P x_\infty-z\|=\|x_\infty-z\|=\ell$，解答2给 $x_\infty=\mathcal P x_\infty$。现在改用 $x_\infty$ 为参考，则 $\|x_k-x_\infty\|$ 非增，且沿 $k_j$ 趋于零，故全序列趋零。时间平移后同一圈的输入相同，所以
+取任一 $z\in\operatorname{Fix}\mathcal P$。由非扩张性得 $\|x_{k+1}-z\|\le\|x_k-z\|$，故该距离序列具有极限 $\ell$。由有限维紧性，从 $x_k\in C$ 可提取强收敛子列 $x_{k_j}\to x_\infty$；由连续性得 $x_{k_j+1}\to\mathcal P x_\infty$。取极限得 $\|\mathcal P x_\infty-z\|=\|x_\infty-z\|=\ell$，由习题2知 $x_\infty=\mathcal P x_\infty$。再以 $x_\infty$ 为参考不动点，则 $\|x_k-x_\infty\|$ 非增，且沿 $k_j$ 趋于零，故整个距离序列趋零。由于时间平移后的输入相同，所以
 
 $$
 \sup_{t\in[0,T]}\|v(kT+t;x_0)-v(t;x_\infty)\|
 \le\|x_k-x_\infty\|\to0.
 $$
 
-由于 $u=r-v$ 且输入周期，play 轨道也整圈一致收敛。一般无限维有界闭集未必强紧，不能用这一步直接得出同样结论。
+由于 $u=r-v$ 且输入周期，play 轨道亦在每周期内一致收敛。一般无限维有界闭集未必在范数拓扑下紧，故上述紧性论证不能直接推广。
 
 </div>
 
 <div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
 
-任意两周期初值的首尾距离相同，由等距刚性有 $v_q=v_p+c$，$u_q=u_p-c$；可行性给 $c\in C-v_p(t)$ 对所有 $t$，零配对给 $\langle u_p',c\rangle=0$ 几乎处处。反过来，若这两个条件成立，则对任意 $z\in C$，
+两周期轨道在一个周期首尾的距离相同，由等距刚性有 $v_q=v_p+c$，$u_q=u_p-c$；可行性条件给出 $c\in C-v_p(t)$ 对所有 $t$，法锥配对为零给出 $\langle u_p',c\rangle=0$ 几乎处处。反之，若这两个条件成立，则对任意 $z\in C$，
 
 $$
 \langle u_p',z-v_p-c\rangle=\langle u_p',z-v_p\rangle\le0.
 $$
 
-所以移位后的轨道仍满足包含式且周期，故由唯一性就是新的初值解。可行偏移为闭凸集的任意交；第二个条件定义线性子空间，且闭：若 $c_j\to c$，取所有条件成立的共同满测集（可数交），点态内积连续性给极限条件。这个交包含零且受 $C-v_p(0)$ 有界性控制。若弹性交集含 $b$，存在周期解 $u\equiv b$；其他周期解与它速度一致，因而也恒定，反向则由可行性知其常值在交集中。最后所有周期解的共同速度给相同的 $W_p=\int_0^T\sigma_C(u_p')dt$。对任意初值，第3节所得极限周期解为 $v_\infty$，每圈功与其功差不超过 $\sup_{t\in[0,T]}\|v(kT+t)-v_\infty(t)\|\int_0^T\|r'\|dt$，故趋零。这说明长期功不依赖初值。
+所以平移后的轨道仍满足包含式且具有周期性，由唯一性知为新初值对应的解。可行偏移为闭凸集的任意交；零配对条件定义的线性子空间是闭的：若 $c_j\to c$，取所有条件成立的共同满测集（可数交），由内积连续性得极限仍满足零配对条件。两者的交包含零，且由 $C-v_p(0)$ 的有界性知其有界。若弹性交集含 $b$，有周期解 $u\equiv b$；其他周期解与它速度一致，因而亦为常值，反向则由可行性知其常值在交集中。由所有周期解具有共同 play 速度可知它们具有相同的功 $W_p=\int_0^T\sigma_C(u_p')dt$。对任意初值，第3节确定的极限周期解为 $v_\infty$，实际每周期的功与其周期功之差的绝对值不超过 $\sup_{t\in[0,T]}\|v(kT+t)-v_\infty(t)\|\int_0^T\|r'\|dt$，故趋零。故长期周期功与初值无关。
 
 </div>
 
 <div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
 
-矩形法锥解逐坐标独立。第一坐标在上升半圈为 $\min(a,q+w)$，由于 $q+L>a$，末端到 $a$；在下降半圈为 $\max(-a,a+w-L)$，由于 $a-L<-a$，末端到 $-a$。第二输入坐标为零，常值 stop $z$、常值 play $-z$ 满足关系且由唯一性是唯一解。故 $\mathcal P(q,z)=(-a,z)$，固定点恰是 $\{-a\}\times[-b,b]$。在周期初值 $(-a,z)$，上升中的 stop 从 $-a$ 移到 $a$ 后，余下输入变化 $L-2a$ 全进入 play；下降中 play 的净变化为 $-(L-2a)$。每圈总变差为 $2(L-2a)$，而支持函数为 $\sigma_C(n)=a|n_1|+b|n_2|$，所以周期功为 $2a(L-2a)$。弹性交集为空，因为在第一坐标，一个固定常数不能同时使 $0$ 和 $L$ 的输入残差处于 $[-a,a]$。可是周期不动点不唯一。反驳的是把球形“空交集蕴含唯一塑性吸引子”直接推广到所有凸集的说法。
+矩形法锥解按坐标解耦。第一坐标在上升的前半周期为 $\min(a,q+w)$，由于 $q+L>a$，末态为 $a$；在下降的后半周期为 $\max(-a,a+w-L)$，由于 $a-L<-a$，末端到 $-a$。第二输入坐标为零，恒定 stop $z$、常值 play $-z$ 满足关系由唯一性知其为该坐标的解。故 $\mathcal P(q,z)=(-a,z)$，不动点集为 $\{-a\}\times[-b,b]$。在周期初值 $(-a,z)$，上升中的 stop 从 $-a$ 移到 $a$ 后，剩余输入增量 $L-2a$ 转化为 play 的增量；下降阶段 play 的净变化为 $-(L-2a)$。每周期总变差为 $2(L-2a)$，而支持函数为 $\sigma_C(n)=a|n_1|+b|n_2|$，所以周期功为 $2a(L-2a)$。弹性交集为空，因为在第一坐标，一个固定常数不能同时使 $0$ 和 $L$ 的输入残差处于 $[-a,a]$。然而周期不动点不唯一。该例否定了将球形“空交集蕴含唯一塑性吸引子”推广至任意凸集的命题。
 
 </div>
 
@@ -9511,13 +9511,13 @@ $$
 \frac{v+w}{2}+\delta_C(\|v-w\|)n/\|n\|\in C .
 $$
 
-对这个点用 $n\in N_C(v)$，得到 $-\langle n,v-w\rangle/2+\delta_C(\|v-w\|)\|n\|\le0$，即加强法锥不等式。$n=0$ 或 $v=w$ 时不等式也成立。
+对该点应用 $n\in N_C(v)$，得 $-\langle n,v-w\rangle/2+\delta_C(\|v-w\|)\|n\|\le0$，即加强法锥不等式。$n=0$ 或 $v=w$ 时不等式亦成立。
 
 </div>
 
 <div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
 
-分别把加强不等式用于两个配对 $(v,\widetilde v,u')$ 和 $(\widetilde v,v,\widetilde u')$，再与距离平方导数恒等式相加，得
+分别对两个配对 $(v,\widetilde v,u')$ 和 $(\widetilde v,v,\widetilde u')$，应用加强型法锥不等式，代入平方距离导数恒等式得
 
 $$
 (d^2)'=-2\langle u',v-\widetilde v\rangle
@@ -9525,13 +9525,13 @@ $$
 \le-4\delta_C(d)(\|u'\|+\|\widetilde u'\|).
 $$
 
-第167章给周期解存在。若弹性交集为空，任一周期 play 都非恒定，因此其绝对连续路径长度 $L_p>0$。若两周期解不同，则 $d$ 非增又首尾相等，故 $d\equiv d_0>0$；积分一圈得 $0\le-4\delta_C(d_0)L_p<0$，矛盾。于是周期解唯一，第167章的一般收敛结论给所有初值吸引。另一方面如果弹性交集非空，则每个交集元素对应一条合法弹性周期解。例如恒为零的输入和单位闭球给交集为单位闭球，严格凸但有无穷多常 play 周期解。故严格凸性加空交集才保证塑性唯一。
+周期解的存在性由第167章已证。若弹性交集为空，任一周期 play 都非恒定，因此相应绝对连续 play 轨道的长度 $L_p>0$。若两周期解不同，则 $d$ 单调非增且周期首尾相等，故 $d\equiv d_0>0$；在一个周期内积分得 $0\le-4\delta_C(d_0)L_p<0$，矛盾。于是周期解唯一，第167章的一般收敛定理进一步给出任意初值的全局吸引性。另一方面，若弹性交集非空，则每个交集元素对应一条合法弹性周期解。例如恒为零的输入和单位闭球给交集为单位闭球，屈服集严格凸但具有无穷多常值 play 周期解。故严格凸性加空交集是塑性周期解唯一性的充分条件。
 
 </div>
 
 <div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
 
-因为 $D(t)=r(t)-C$，$|\operatorname{dist}(a,D(t))-\operatorname{dist}(b,D(s))|\le\|a-b\|+\|r(t)-r(s)\|$。故最大距离关于 $t$ 取到，关于 $a$ 为连续函数，最小值在紧集 $D(0)$ 内取到。若交集中存在 $a$ 则最大距离为零；若最小值为零，达到最小的 $a$ 到闭集 $D(t)$ 距离对每个 $t$ 为零，所以在交集中，证明等价性。对周期 play 轨道，从起点走到 $t$ 及从 $t$ 走回终点的位移均等于 $\|u_p(t)-u_p(0)\|$，故它不超过两段长度较小者，至多 $L_p/2$。而 $\operatorname{dist}(u_p(0),D(t))$ 不超过该位移，取最大、再利用最小值定义得到 $\Delta\le L_p/2$。若 $a_0\overline B\subset C$，取向量 $a_0 n/\|n\|$（$n=0$ 单独处理）便给 $\sigma_C(n)\ge a_0\|n\|$。周期能量式得到 $W_p\ge a_0L_p\ge2a_0\Delta$。
+因为 $D(t)=r(t)-C$，$|\operatorname{dist}(a,D(t))-\operatorname{dist}(b,D(s))|\le\|a-b\|+\|r(t)-r(s)\|$。故距离函数关于 $t$ 连续且在紧时间区间上达到最大值，关于 $a$ 为连续函数，其最大值函数的最小值在紧集 $D(0)$ 内上达到。若交集中存在 $a$ 则最大距离为零；反之，若最小值为零，相应极小点 $a$ 到闭集 $D(t)$ 距离对每个 $t$ 为零，故属于交集，由此得到等价性。对周期 play 轨道，从起点到达 $t$ 及从 $t$ 返回终点的距离均为 $\|u_p(t)-u_p(0)\|$，故该距离不超过两段长度较小者，至多 $L_p/2$。而 $\operatorname{dist}(u_p(0),D(t))$ 不超过该位移，取最大值并利用最小值定义得到 $\Delta\le L_p/2$。若 $a_0\overline B\subset C$，选取可行向量 $a_0 n/\|n\|$（$n=0$ 时支持函数为零）可得 $\sigma_C(n)\ge a_0\|n\|$。由周期能量恒等式得 $W_p\ge a_0L_p\ge2a_0\Delta$。
 
 </div>
 
@@ -9543,7 +9543,7 @@ $$
 d(kT)\le d(0)e^{-2\beta k L_p}\le d(0)e^{-4\beta k\Delta}.
 $$
 
-若 $p>2$，记 $\alpha=p/2-1$，只在 $h$ 正的闭时段使用链式法则（此时最小值为正），得 $(h^{-\alpha})'\ge4\alpha\beta\|u_p'\|$。积分后
+若 $p>2$，记 $\alpha=p/2-1$，仅在 $h$ 严格为正的闭时间区间内使用链式法则（此时具有正的最小值），得 $(h^{-\alpha})'\ge4\alpha\beta\|u_p'\|$。积分后
 $h(t)^{-\alpha}\ge h(0)^{-\alpha}+4\alpha\beta V_p(t)$，取负幂并开平方即
 
 $$
@@ -9551,28 +9551,28 @@ d(kT)\le[d(0)^{-(p-2)}+2\beta(p-2)kL_p]^{-1/(p-2)}
 \le[d(0)^{-(p-2)}+4\beta(p-2)k\Delta]^{-1/(p-2)} .
 $$
 
-初始距离为零则非增性直接给恒零；有限时刻首次变成零以后亦恒零，因此不需要在零处对负幂求导。非增性同时使 $kT$ 的上界控制随后整圈的最大误差。
+初始距离为零则由非增性知恒为零；在有限时刻首次降至零后亦恒为零，因此不需要在零处对负幂求导。由非增性，$kT$ 的上界可控制随后一个周期内的最大误差。
 
 </div>
 
 <div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
 
-对椭球令 $u=A^{-1}v,z=A^{-1}w$，平行四边形恒等式给 $\|(u+z)/2\|\le\sqrt{1-\|u-z\|^2/4}$。因 $1-\sqrt{1-b}\ge b/2$（$0\le b\le1$），单位球内缩半径至少 $\|u-z\|^2/8$。线性变换把这个球映成包含半径乘 $m$ 的 Euclidean 球，因为 $\|A^{-1}\|=1/m$。而 $\|u-z\|\ge\|v-w\|/M$，故 $\delta_C(s)\ge ms^2/(8M^2)$。当 $\Delta>0$，指数界为 $d(0)\exp[-mk\Delta/(2M^2)]$。
+对椭球令 $u=A^{-1}v,z=A^{-1}w$，平行四边形恒等式给出 $\|(u+z)/2\|\le\sqrt{1-\|u-z\|^2/4}$。因 $1-\sqrt{1-b}\ge b/2$（$0\le b\le1$），单位球内缩半径不小于 $\|u-z\|^2/8$。线性变换将此球映为包含半径至少为原半径乘以 $m$ 的欧氏闭球，因为 $\|A^{-1}\|=1/m$。而 $\|u-z\|\ge\|v-w\|/M$，故 $\delta_C(s)\ge ms^2/(8M^2)$。当 $\Delta>0$，逐周期指数误差界为 $d(0)\exp[-mk\Delta/(2M^2)]$。
 
-对 $\ell^p$ 球，设 $x=|(a+b)/2|,y=|(a-b)/2|$ 并交换使 $x\ge y$，则 $\{|a|,|b|\}=\{x+y,x-y\}$，函数
+对 $\ell^p$ 球，设 $x=|(a+b)/2|,y=|(a-b)/2|$ 交换二者可设 $x\ge y$，则 $\{|a|,|b|\}=\{x+y,x-y\}$，函数
 
 $$
 F(x)=(x+y)^p+(x-y)^p-2x^p-2y^p
 $$
 
-具有 $F'(x)\ge0$（由 $t^{p-1}$ 凸性），且 $F(y)=(2^p-4)y^p\ge0$。于是逐坐标求和给 $\|(v+w)/2\|_p^p+2^{-p}\|v-w\|_p^p\le1$。凹幂不等式 $(1-t)^{1/p}\le1-t/p$ 给中点剩余 $\ell^p$ 半径至少 $2^{-p}\|v-w\|_p^p/p$。任意 Euclidean 半径相同的扰动，其 $\ell^p$ 范数不超过该半径，因此也在可行球内。应用 Hölder 的 $\|v-w\|_p\ge d^{1/p-1/2}\|v-w\|_2$，得 $\beta=2^{-p}d^{1-p/2}/p$ 是合法常数。对 $p>2$、$d(0)>0$ 的超临界周期输入，代入解答4得到
+具有 $F'(x)\ge0$（由 $t^{p-1}$ 凸性），且 $F(y)=(2^p-4)y^p\ge0$。于是逐坐标求和给 $\|(v+w)/2\|_p^p+2^{-p}\|v-w\|_p^p\le1$。凹函数的切线估计 $(1-t)^{1/p}\le1-t/p$ 给出中点处 $\ell^p$ 内缩半径不小于 $2^{-p}\|v-w\|_p^p/p$。该半径内的任意欧氏扰动，其 $\ell^p$ 范数不超过该半径，故相应欧氏闭球亦包含于屈服集。由 Hölder 不等式 $\|v-w\|_p\ge d^{1/p-1/2}\|v-w\|_2$，得 $\beta=2^{-p}d^{1-p/2}/p$ 是可取常数。对 $p>2$、$d(0)>0$ 的空弹性交集的周期输入，代入习题4的估计得
 
 $$
 d(kT)\le
 [d(0)^{-(p-2)}+2^{2-p}(p-2)d^{1-p/2} k\Delta/p]^{-1/(p-2)}.
 $$
 
-它是至少达到的误差衰减上界；不必声称每条周期输入都精确达到这一阶。
+上式是在给定幂型内缩条件下的误差衰减上界，并不主张任意周期输入均达到该收敛阶。
 
 </div>
 
