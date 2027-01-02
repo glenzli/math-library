@@ -4,7 +4,7 @@
 
 ## 36.1 两次系数估计造出一个真正的投影
 
-沿用[第三十五章](35_rademacher_sums_and_khintchine_geometry.md)的 $r_j,X_p,T_p$。本章称有界线性算子 $P:L^p\to L^p$ 为到 $X_p$ 的投影，如果 $\operatorname{ran}P=X_p$ 且 $P$ 在 $X_p$ 上是恒等；这也意味着 $P^2=P$。能找到这样的 $P$ 就说 $X_p$ 在 $L^p$ 中有补。
+沿用[第三十五章](35_rademacher_sums_and_khintchine_geometry.md)的 $r_j,X_p,T_p$，这里各 $L^p$ 均取实值函数。本章称有界线性算子 $P:L^p\to L^p$ 为到 $X_p$ 的投影，如果 $\operatorname{ran}P=X_p$ 且 $P$ 在 $X_p$ 上是恒等；这也意味着 $P^2=P$。能找到这样的 $P$ 就说 $X_p$ 在 $L^p$ 中有补。
 
 **定理 36.1（内部指数下的有界 Rademacher 投影）。** 当 $1<p<\infty$，令 $p'=p/(p-1)$。定义 $b_j(f)=\int_0^1 f(t)r_j(t)\,dt$，则 $b(f)\in\ell^2$，且
 $$
@@ -28,7 +28,7 @@ $$
 
 ## 36.2 有限立方体上，投影最少要花多少
 
-令 $\Xi_N=\{-1,1\}^N$ 带均匀概率测度。在此把 $r_j(x)=x_j$，$Y_N=\operatorname{span}\{x_1,\ldots,x_N\}$。系数投影 $Q_N$ 的矩阵核是
+对正整数 $N$，令 $\Xi_N=\{-1,1\}^N$ 带均匀概率测度。在此把 $r_j(x)=x_j$，$Y_N=\operatorname{span}\{x_1,\ldots,x_N\}$。系数投影 $Q_N$ 的矩阵核是
 $$
  Q_N f(x)=2^{-N}\sum_{y\in\Xi_N}K_N(x,y)f(y),\qquad
  K_N(x,y)=\sum_{j=1}^N x_jy_j.
