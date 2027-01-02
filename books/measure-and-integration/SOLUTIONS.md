@@ -6728,11 +6728,11 @@ $$
 
 <div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
 
-定义 $Q_C(\epsilon g)(x)=\inf_y(\epsilon g(y)+|x-y|^2/(2C))$。它因 $g$ 有界而处于 $[-\epsilon\|g\|_\infty,\epsilon\|g\|_\infty]$（上界采用 $y=x$），且由把候选写成 $y=x+h$ 获得 Lipschitz 常数 $\epsilon L$。逐点 $Q_C(\epsilon g)(x)-\epsilon g(y)\le|x-y|^2/(2C)$。对边际为 $\nu,\mu$ 的耦合积分，取成本下确界和 $T_2(C)$，
+定义 $Q_C(\epsilon g)(x)=\inf_y(\epsilon g(y)+|x-y|^2/(2C))$。它因 $g$ 有界而处于 $[-\epsilon\|g\|_\infty,\epsilon\|g\|_\infty]$（上界采用 $y=x$），且由把候选写成 $y=x+h$ 获得 Lipschitz 常数 $\epsilon L$。逐点 $Q_C(\epsilon g)(x)-\epsilon g(y)\le|x-y|^2/(2C)$。对边际为 $\nu,\mu$ 的耦合积分，对耦合成本取下确界并应用 $T_2(C)$，
 $$
 \nu Q_C(\epsilon g)-\epsilon\mu g\le W_2^2/(2C)\le H(\nu|\mu).
 $$
-令 $q=Q_C(\epsilon g)$、$Z=\mu e^q$，取 $\nu(dx)=e^{q(x)}\mu(dx)/Z$。其密度上下有界，故有有限二阶矩，熵为 $\nu q-\log Z$。将它代入，$\nu q$ 两边抵消，得 $\log Z\le\epsilon\mu g$。这只用了耦合定义和显式指数倾斜，不需要先获得非紧空间完整运输对偶。
+令 $q=Q_C(\epsilon g)$、$Z=\mu e^q$，取 $\nu(dx)=e^{q(x)}\mu(dx)/Z$。其密度上下有界，故有有限二阶矩，熵为 $\nu q-\log Z$。将它代入，$\nu q$ 两边抵消，得 $\log Z\le\epsilon\mu g$。证明仅用了耦合定义和显式指数倾斜，不需要先证明非紧空间中的运输对偶定理。
 
 </div>
 
@@ -6743,7 +6743,7 @@ $$
 \epsilon g(x+h)+|h|^2/(2C)
 =\epsilon g(x)+\epsilon\nabla g(x)\cdot h+|h|^2/(2C)+O(\epsilon^3)
 $$
-一致于 $x$。中间二次部分配方为 $|h+C\epsilon\nabla g(x)|^2/(2C)-C\epsilon^2|\nabla g(x)|^2/2$，故得到下界；代入候选 $h=-C\epsilon\nabla g(x)$ 给反向上界，余项同阶。于是 $Q_C(\epsilon g)=\epsilon g-C\epsilon^2|\nabla g|^2/2+O(\epsilon^3)$ 一致成立。取指数，利用 $g$ 及导数有界积分：
+一致于 $x$。中间二次部分配方为 $|h+C\epsilon\nabla g(x)|^2/(2C)-C\epsilon^2|\nabla g(x)|^2/2$，故得到下界；代入候选 $h=-C\epsilon\nabla g(x)$ 得到反向上界，余项具有相同阶。于是 $Q_C(\epsilon g)=\epsilon g-C\epsilon^2|\nabla g|^2/2+O(\epsilon^3)$ 一致成立。取指数，利用 $g$ 及导数有界积分：
 $$
 \mu e^{Q_C(\epsilon g)}=1+\epsilon\mu g+\epsilon^2(\mu g^2-C\mu|\nabla g|^2)/2+O(\epsilon^3).
 $$
@@ -6751,18 +6751,18 @@ $$
 $$
 \log\mu e^{Q_C(\epsilon g)}=\epsilon\mu g+\epsilon^2(\mu g^2-(\mu g)^2-C\mu|\nabla g|^2)/2+O(\epsilon^3).
 $$
-第一题给它至多 $\epsilon\mu g$，消去线性项、除以 $\epsilon^2/2$、令正 $\epsilon\to0$，得到 $\operatorname{Var}_\mu g\le C\mu|\nabla g|^2$。
+由第一题，其上界为 $\epsilon\mu g$，两侧减去一阶项、除以 $\epsilon^2/2$、令正 $\epsilon\to0$，得到 $\operatorname{Var}_\mu g\le C\mu|\nabla g|^2$。
 
 </div>
 
 <div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
 
-$h=(1+\epsilon g)^2=1+2\epsilon g+\epsilon^2g^2$。有界 $g$ 使 $\epsilon$ 小时 $h$ 统一接近一。用 $(1+z)\log(1+z)=z+z^2/2+O(z^3)$ 得
+$h=(1+\epsilon g)^2=1+2\epsilon g+\epsilon^2g^2$。有界 $g$ 使 $\epsilon$ 小时 $h$ 一致趋近于一。用 $(1+z)\log(1+z)=z+z^2/2+O(z^3)$ 得
 $$
 \mu(h\log h)=2\epsilon\mu g+3\epsilon^2\mu g^2+O(\epsilon^3),\quad
 (\mu h)\log(\mu h)=2\epsilon\mu g+\epsilon^2\mu g^2+2\epsilon^2(\mu g)^2+O(\epsilon^3).
 $$
-相减给熵 $2\epsilon^2\operatorname{Var}_\mu g+O(\epsilon^3)$；对数 Sobolev 右侧为 $2C\epsilon^2\int|\nabla g|^2d\mu$，故蕴涵 Poincaré。同一常数的 $T_1$ 却不够：均匀两点概率的有限熵竞争测度属于两点，$W_1=|p-1/2|$，且 $H(p)\ge2(p-1/2)^2$（因为 $H''(p)=1/(p(1-p))\ge4$），所以 $T_1(1/4)$ 成立。取 $g(x)=\cos(\pi x)$，有 $g(0)=1,g(1)=-1$，方差为一，$g'(0)=g'(1)=0$，故任何环境梯度能量常数都不可能控制方差。这并不排除该离散空间上定义别种梯度和 Poincaré 不等式。
+相减给熵 $2\epsilon^2\operatorname{Var}_\mu g+O(\epsilon^3)$；对数 Sobolev 右侧为 $2C\epsilon^2\int|\nabla g|^2d\mu$，故蕴涵 Poincaré。仅有 $T_1$ 则不足以推出该不等式：均匀两点概率的有限熵概率测度集中于两点，$W_1=|p-1/2|$，且 $H(p)\ge2(p-1/2)^2$（因为 $H''(p)=1/(p(1-p))\ge4$），所以 $T_1(1/4)$ 成立。取 $g(x)=\cos(\pi x)$，有 $g(0)=1,g(1)=-1$，方差为一，$g'(0)=g'(1)=0$，故任何环境梯度能量常数都不可能控制方差。这并不排除该离散空间上定义其他梯度和 Poincaré 不等式。
 
 </div>
 
@@ -6773,13 +6773,13 @@ $$
 \operatorname{Var}_{\mu_1\otimes\mu_2}F
 =\int\operatorname{Var}_{\mu_1}F(\cdot,y)d\mu_2(y)+\operatorname{Var}_{\mu_2}m.
 $$
-第一项至多 $C_1\int|\nabla_xF|^2d(\mu_1\otimes\mu_2)$。第二项至多 $C_2\int|\nabla_y m|^2d\mu_2$，而有界导数让 $\nabla_y m=\int\nabla_yF\,d\mu_1$，Jensen 使其平方范数至多 $\int|\nabla_yF|^2d\mu_1$。于是分块能量界成立。将前 $n-1$ 个坐标当作一个因子、最后一个当作另一因子，并对前因子保留每块 $C_i$ 的能量界，归纳得到 $\operatorname{Var}F\le\sum_i C_i\int|\nabla_i F|^2$，故乘积常数至多 $\max_i C_i$。试验函数若只依赖第 $i$ 块，其方差与总能量等于该块的原方差、原能量，所以乘积任何 admissible 常数都必须不小于每个 $C_i^*$。对上界取各因子最优常数的任意逼近再趋极限，即证积测度最优常数恰为最大。
+第一项至多 $C_1\int|\nabla_xF|^2d(\mu_1\otimes\mu_2)$。第二项至多 $C_2\int|\nabla_y m|^2d\mu_2$，而由有界导数可在积分号下求导，得 $\nabla_y m=\int\nabla_yF\,d\mu_1$，由 Jensen 不等式得其平方范数至多 $\int|\nabla_yF|^2d\mu_1$。于是分块能量界成立。将前 $n-1$ 个坐标当作一个因子、最后一个当作另一因子，并对前因子保留每块 $C_i$ 的能量界，归纳得到 $\operatorname{Var}F\le\sum_i C_i\int|\nabla_i F|^2$，故乘积常数至多 $\max_i C_i$。测试函数若只依赖第 $i$ 块，其方差与总能量等于该块的原方差、原能量，所以积测度的任一 Poincaré 常数都必须不小于每个 $C_i^*$。对上界取各因子最优常数的任意逼近再趋极限，即证积测度最优常数恰为最大。
 
 </div>
 
 <div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
 
-$g\circ\Phi$ 有界，因为 $g$ 有界；其梯度 $D\Phi^T(\nabla g)\circ\Phi$ 有界，Hessian 中两项分别由 $D\Phi$ 两次乘以 $\nabla^2g$ 以及 $\nabla g$ 乘 $\nabla^2\Phi$ 形成，都有界。故是准许的 Poincaré 测试函数。推前公式及链式法则给
+$g\circ\Phi$ 有界，因为 $g$ 有界；其梯度 $D\Phi^T(\nabla g)\circ\Phi$ 有界，Hessian 中两项分别由 $D\Phi$ 两次乘以 $\nabla^2g$ 以及 $\nabla g$ 乘 $\nabla^2\Phi$ 形成，都有界。故属于 Poincaré 不等式的测试函数类。推前公式及链式法则给
 $$
 \operatorname{Var}_{\Phi_\#\mu}g=\operatorname{Var}_\mu(g\circ\Phi)
 \le C\int|D\Phi^T\nabla g(\Phi)|^2d\mu
@@ -6803,29 +6803,29 @@ $$
 $$
 中心化、$Z$ 有界给 $\log M(v)=O(v^2)$，首项趋零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
 
-对无界 Lipschitz $g$，因有限一阶矩 $|g(x)|\le |g(0)|+L|x|$ 可积。截断 $g_R=\max(-R,\min(R,g))$ 仍为 $L$-Lipschitz，磨光得到有界、导数至二阶有界的光滑函数 $g_{R,\eta}$，Lipschitz 常数不增，卷积半径 $\eta\downarrow0$ 时一致收敛至 $g_R$。严格指数界先传到 $g_R$。随 $R\uparrow\infty$，$|g_R|\le |g|$、$\mu g_R\to\mu g$，故 Fatou 给 $\mu e^{t(g-\mu g)}\le e^{CL^2t^2}$ 于同一参数范围。
+对无界 Lipschitz $g$，因有限一阶矩 $|g(x)|\le |g(0)|+L|x|$ 可积。截断 $g_R=\max(-R,\min(R,g))$ 仍为 $L$-Lipschitz，卷积逼近得到有界、导数至二阶有界的光滑函数 $g_{R,\eta}$，Lipschitz 常数不增，卷积半径 $\eta\downarrow0$ 时一致收敛至 $g_R$。指数矩估计先推广至 $g_R$。随 $R\uparrow\infty$，$|g_R|\le |g|$、$\mu g_R\to\mu g$，故由 Fatou 引理得 $\mu e^{t(g-\mu g)}\le e^{CL^2t^2}$ 于同一参数范围。
 
 </div>
 
 <div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
 
-记 $v=CL^2>0$。对 $t\in[0,1/\sqrt v]$，Markov 给 $\mu(g-\mu g\ge r)\le e^{-tr+vt^2}$。最小二次多项式若无约束在 $t=r/(2v)$，因此 $r\le2\sqrt v$ 可取该值，得到 $e^{-r^2/(4v)}$；若 $r>2\sqrt v$，取端点 $t=1/\sqrt v$，指数为 $1-r/\sqrt v\le-r/(2\sqrt v)$。按这两段，较小的惩罚分别是 $r^2/(4v)$ 和 $r/(2\sqrt v)$。负偏差应用 $-g$，相加得双边界。对于有限独立乘积，张量化保证相同常数 $C$；在积 Euclidean 度量下 $L$-Lipschitz 函数对整个梯度的统一界为 $L$（可先磨光再逼近），因此 $v=CL^2$ 不额外乘以维数。有限一阶矩也由各因子的有限一阶矩推出。在 $r=0$ 时右侧等于二，仍为上界。
+记 $v=CL^2>0$。对 $t\in[0,1/\sqrt v]$，由指数 Markov 不等式得 $\mu(g-\mu g\ge r)\le e^{-tr+vt^2}$。该二次多项式的无约束最小点为 $t=r/(2v)$，因此 $r\le2\sqrt v$ 可取该值，得到 $e^{-r^2/(4v)}$；若 $r>2\sqrt v$，取端点 $t=1/\sqrt v$，指数为 $1-r/\sqrt v\le-r/(2\sqrt v)$。按这两段，最小值对应的指数衰减项分别是 $r^2/(4v)$ 和 $r/(2\sqrt v)$。负偏差应用 $-g$，相加得到双侧尾概率上界。对于有限独立乘积，张量化保证相同常数 $C$；在积空间的欧氏度量下 $L$-Lipschitz 函数对整个梯度的统一界为 $L$（可先截断并作光滑卷积逼近），因此 $v=CL^2$ 不额外乘以维数。有限一阶矩也由各因子的有限一阶矩推出。在 $r=0$ 时右侧等于二，仍为上界。
 
 </div>
 
 <div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
 
-按未来坐标积分定义 $G_i$，因为 $F$ 各坐标 Lipschitz，$G_i$ 对第 $i$ 块有同一常数 $L_i$；由有限一阶矩可积。由于独立，固定过去后 $D_i=G_i-\int G_i d\mu_i$ 恰是关于 $\mu_i$ 的中心化变量。因此当 $A=\max_i\sqrt{C_i}L_i>0$、$|t|\le1/A$，第一题给 $\mathbb E(e^{tD_i}\mid X_1,\ldots,X_{i-1})\le e^{C_i L_i^2t^2}$；若 $L_i=0$，$D_i=0$。逐步剥去最后一项，其余项的指数在给定过去时已知，乘上这一界后递推，得到
+按未来坐标积分定义 $G_i$，因为 $F$ 各坐标 Lipschitz，$G_i$ 对第 $i$ 块有同一常数 $L_i$；由有限一阶矩可积。由于独立，固定前序坐标后 $D_i=G_i-\int G_i d\mu_i$ 恰是关于 $\mu_i$ 的中心化变量。因此当 $A=\max_i\sqrt{C_i}L_i>0$、$|t|\le1/A$，第一题给 $\mathbb E(e^{tD_i}\mid X_1,\ldots,X_{i-1})\le e^{C_i L_i^2t^2}$；若 $L_i=0$，$D_i=0$。逐步积分掉最后一项，其余项的指数在给定过去时已知，乘上这一界后递推，得到
 $$
 \mathbb E e^{t\sum_i D_i}\le\prod_i e^{C_iL_i^2t^2}=e^{Vt^2}.
 $$
-望远镜和 $\sum_iD_i=F-\mathbb E F$。当 $r\le2V/A$，取 $t=r/(2V)$ 得指数 $-r^2/(4V)$；否则取 $t=1/A$，指数 $-r/A+V/A^2\le-r/(2A)$。对负偏差取相反符号，得到所需的双边界。这里 $V>0$ 由 $A>0$ 保证；若所有 $L_i=0$ 则 $F$ 常数。条件期望计算涉及非负指数，逐步合成同时证明最终指数矩有限。
+由相邻项相消可得 $\sum_iD_i=F-\mathbb E F$。当 $r\le2V/A$，取 $t=r/(2V)$ 得指数 $-r^2/(4V)$；否则取 $t=1/A$，指数 $-r/A+V/A^2\le-r/(2A)$。对负偏差改变符号，得到所需的双边界。这里 $V>0$ 由 $A>0$ 保证；若所有 $L_i=0$ 则 $F$ 常数。条件期望计算涉及非负指数，逐步合成同时证明最终指数矩有限。
 
 </div>
 
 <div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
 
-令 $h=g-g(0)$，对 $\int_0^\infty h^2e^{-x}dx$ 分部积分，边界在零点为零，在无穷由有界性趋零，得 $2\int_0^\infty hh'e^{-x}dx$。Cauchy–Schwarz 后若积分非零，除以其平方根，平方得 $\int_0^\infty h^2e^{-x}\le4\int_0^\infty h'^2e^{-x}$；零时结论自动。负轴替换 $x=-y$ 同理。两边相加除以二，方差不超过关于常中心 $g(0)$ 的平方偏差，完成常数四的上界。
+令 $h=g-g(0)$，对 $\int_0^\infty h^2e^{-x}dx$ 分部积分，边界在零点为零，在无穷由有界性趋零，得 $2\int_0^\infty hh'e^{-x}dx$。Cauchy–Schwarz 后若积分非零，除以其平方根，平方得 $\int_0^\infty h^2e^{-x}\le4\int_0^\infty h'^2e^{-x}$；零时结论直接成立。负轴替换 $x=-y$ 同理。两边相加除以二，方差不超过关于常中心 $g(0)$ 的平方偏差，完成常数四的上界。
 
 奇函数 $g_R$ 的均值零、除零测的折点外导数为 $\tfrac12 e^{|x|/2}\mathbf1_{|x|<R}$。固定 $R$ 后用光滑卷积逼近使函数一致收敛、导数在非折点收敛且全局有界，$\mu$ 对 Lebesgue 绝对连续，所以可用于常数下界。利用奇性及密度，
 $$
@@ -6838,7 +6838,7 @@ $$
 \mu|g_R'|^2&=\int_0^R\frac14 e^x e^{-x}dx=R/4.
 \end{aligned}
 $$
-二者之比 $4-8(1-e^{-R/2})/R\to4$，故任何小于四的常数都失败，锐常数恰四。
+二者之比 $4-8(1-e^{-R/2})/R\to4$，故任何小于四的常数均不满足不等式，最优常数等于四。
 
 </div>
 
@@ -6866,7 +6866,7 @@ $$
 \int_m^b |F_u'|^2w=\int_m^u w^{-1}=W(u),\qquad
 \int_m^b |F_u|^2v\ge\int_u^b W(u)^2v=W(u)^2V(u).
 $$
-$W(u)$ 严格正且有限，故任一可用 Hardy 常数至少为 $W(u)V(u)$。对 $u$ 取上确界得到 $C_H\ge B$。若 $B=\infty$，则这些试验函数的能量比值可任意大，说明不存在有限统一 Hardy 常数。该测试不要求 $\int_m^b w^{-1}$ 或 $W(b)$ 有限，因为只在固定有界子区间上积分。
+$W(u)$ 严格正且有限，故任一满足 Hardy 不等式的常数至少为 $W(u)V(u)$。对 $u$ 取上确界得到 $C_H\ge B$。若 $B=\infty$，则这些测试函数的平方积分与能量之比可任意大，说明不存在有限统一 Hardy 常数。该测试不要求 $\int_m^b w^{-1}$ 或 $W(b)$ 有限，因为只在固定有界子区间上积分。
 
 </div>
 
@@ -6877,13 +6877,13 @@ $$
 |F(x)|^2\le \int_m^x |F'|^2w\sqrt W\,dt\int_m^x(w\sqrt W)^{-1}dt
 =2\sqrt{W(x)}\int_m^x |F'|^2w\sqrt W\,dt
 $$
-（$W'=1/w$，从 $m$ 处取极限，第二积分正好 $2\sqrt{W(x)}$）。若 $I(t)=\int_t^b\sqrt{W(x)}v(x)dx$，用 $\sqrt{W(x)}=\sqrt{W(t)}+\int_t^x W'/(2\sqrt W)$ 并交换非负积分，
+（$W'=1/w$，从 $m$ 处取极限，第二积分等于 $2\sqrt{W(x)}$）。若 $I(t)=\int_t^b\sqrt{W(x)}v(x)dx$，用 $\sqrt{W(x)}=\sqrt{W(t)}+\int_t^x W'/(2\sqrt W)$ 并交换非负积分，
 $$
 I(t)=\sqrt{W(t)}V(t)+\int_t^b\frac{W'(u)}{2\sqrt{W(u)}}V(u)du
 \le \frac B{\sqrt{W(t)}}+\frac B2\int_t^b\frac{W'}{W^{3/2}}du
 \le\frac{2B}{\sqrt{W(t)}}.
 $$
-最后一项从 $t$ 到任一 $z<b$ 的积分为 $2(W(t)^{-1/2}-W(z)^{-1/2})$，故上界无需假定端点倒权积分是否发散。最后将首式乘 $v(x)$ 积分，用 Tonelli 与尾积分界，
+最后一项从 $t$ 到任一 $z<b$ 的积分为 $2(W(t)^{-1/2}-W(z)^{-1/2})$，故上界无需假定端点的倒权积分是否发散。最后将首式乘 $v(x)$ 积分，用 Tonelli 与尾积分界，
 $$
 \int |F|^2v\le2\int |F'|^2w\sqrt W I(t)dt\le4B\int |F'|^2w .
 $$
@@ -6897,26 +6897,26 @@ $$
 $$
 \operatorname{Var}_\mu f\le4\max(B_+,B_-)\int |f'|^2d\mu .
 $$
-反向，固定右侧 $x>m$，取左半区为零、右半区为 $F_x(t)=\int_m^{\min(t,x)}\rho^{-1}$ 的试验函数。其支撑质量至多 $1/2$，所以 $(\int F_xd\mu)^2\le(1/2)\int F_x^2d\mu$。于是方差至少为 $\tfrac12\int F_x^2d\mu$，又由第一题其平方范数对能量的比值至少为 $V(x)W(x)$，故任何 Poincaré 常数至少为 $V(x)W(x)/2$。同样左半区给 $B_-/2$。所以 $\tfrac12\max(B_+,B_-)\le C_P\le4\max(B_+,B_-)$。必要性中 $1/2$ 来自减去均值平方，而非 Hardy 估计损失。如果左右任一乘积上确界无穷，即不存在有限 $C_P$。
+反向，固定右侧 $x>m$，取左半区为零、右半区为 $F_x(t)=\int_m^{\min(t,x)}\rho^{-1}$ 的测试函数。其支撑质量至多 $1/2$，所以 $(\int F_xd\mu)^2\le(1/2)\int F_x^2d\mu$。于是方差至少为 $\tfrac12\int F_x^2d\mu$，又由第一题其平方范数对能量的比值至少为 $V(x)W(x)$，故任何 Poincaré 常数至少为 $V(x)W(x)/2$。同样左半区给 $B_-/2$。所以 $\tfrac12\max(B_+,B_-)\le C_P\le4\max(B_+,B_-)$。必要性证明中的 $1/2$ 来自减去均值平方，而非 Hardy 不等式的估计误差。如果左右任一乘积上确界无穷，即不存在有限 $C_P$。
 
 </div>
 
 <div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
 
-必要性试验函数只有在 $[m,x]$（或反向紧区间）内变化，在该区间 $\rho$ 连续严格正，故 $1/\rho$ 有界，试验函数可在实线外延为有界 Lipschitz 函数。卷积光滑概率核使函数一致收敛，导数在除了折点 $m,x$ 之外逐点收敛，因为在各个剩余区间原导数连续；卷积导数范数一致有界。因此对 $\mu$ 用支配收敛传递方差及平方导数积分。故只对有界光滑测试假定的 Poincaré 不等式，仍必须给相同的必要条件。
+必要性测试函数只有在 $[m,x]$（或反向紧区间）内变化，在该区间 $\rho$ 连续严格正，故 $1/\rho$ 有界，测试函数可在整个实线上延拓为有界 Lipschitz 函数。卷积光滑概率核使函数一致收敛，导数在除了折点 $m,x$ 之外逐点收敛，因为在各个剩余区间原导数连续；卷积导数范数一致有界。因此对 $\mu$ 由支配收敛定理传递方差及平方导数积分。故只对有界光滑测试假定的 Poincaré 不等式，仍必须给相同的必要条件。
 
 若 $Y=cX+d$（$c>0$），$\widetilde\rho(y)=c^{-1}\rho((y-d)/c)$，$\widetilde m=cm+d$。对应右尾 $\widetilde T(cx+d)=T(x)$，倒权积分
 $$
 \int_{\widetilde m}^{cx+d}\frac{dy}{\widetilde\rho(y)}
 =c^2\int_m^x\frac{du}{\rho(u)} .
 $$
-左右同样，故 $\widetilde B_\pm=c^2B_\pm$。直接将试验函数 $g(Y)$ 写为 $f(X)=g(cX+d)$，方差相同而 $f'(x)=c g'(cx+d)$，得 $\widetilde C_P\le c^2 C_P$；反向以逆仿射变换给相反方向，故 $\widetilde C_P=c^2 C_P$。对于负比例反射，两侧指标交换而最优常数仍乘 $c^2$。
+左右同样，故 $\widetilde B_\pm=c^2B_\pm$。直接将测试函数 $g(Y)$ 写为 $f(X)=g(cX+d)$，方差相同而 $f'(x)=c g'(cx+d)$，得 $\widetilde C_P\le c^2 C_P$；反向以逆仿射变换得到反向不等式，故 $\widetilde C_P=c^2 C_P$。对于负比例的仿射变换，两侧指标交换而最优常数仍乘 $c^2$。
 
 </div>
 
 <div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
 
-均匀 $(0,1)$ 的中位点为 $1/2$，右侧乘积 $(1-x)(x-1/2)$ 是开口向下二次多项式，导数 $3/2-2x$ 在 $x=3/4$ 为零，该处值为 $1/16$。反射给 $B_-=1/16$。所以 $1/32\le C_P\le1/4$；从 Neumann Wirtinger 不等式的 $C_P=1/\pi^2$，确落在该范围内。对于 $\rho(x)=\tfrac12 e^{-|x|}$，中位点为零，右侧 $V(x)=e^{-x}/2$，$W(x)=2(e^x-1)$，其乘积 $1-e^{-x}$ 单调趋一，故 $B_+=1$，左侧同为一。第三题给 $1/2\le C_P\le4$。第116章已严格得到双边指数分布最优常数为四：使用 $g_R(x)=\operatorname{sgn}(x)(e^{\min(|x|,R)/2}-1)$，平方范数与能量之比趋四，配合积分分部的上界。因而 $C_P=4B_*$ 的上界在该例达到；若一般性中把四改成任意更小的常数，将在此例失败。
+均匀 $(0,1)$ 的中位点为 $1/2$，右侧乘积 $(1-x)(x-1/2)$ 是开口向下二次多项式，导数 $3/2-2x$ 在 $x=3/4$ 为零，该处值为 $1/16$。反射给 $B_-=1/16$。所以 $1/32\le C_P\le1/4$；由 Neumann–Wirtinger 不等式得到 $C_P=1/\pi^2$，位于该范围内。对于 $\rho(x)=\tfrac12 e^{-|x|}$，中位点为零，右侧 $V(x)=e^{-x}/2$，$W(x)=2(e^x-1)$，其乘积 $1-e^{-x}$ 单调趋一，故 $B_+=1$，左侧同为一。第三题给 $1/2\le C_P\le4$。第116章已严格得到双边指数分布最优常数为四：使用 $g_R(x)=\operatorname{sgn}(x)(e^{\min(|x|,R)/2}-1)$，平方范数与能量之比趋于四，配合积分分部的上界。因而 $C_P=4B_*$ 的上界在该例达到；若一般性中把四替换为任意更小的常数，则此例不满足所得不等式。
 
 </div>
 
@@ -6924,7 +6924,7 @@ $$
 
 <div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
 
-对正内部密度，$\log\rho$ 凹，所以任意固定 $t>0$ 的等长增量 $\log\rho(x+t)-\log\rho(x)$（两点在区间内）随 $x$ 非增，可从凹函数的局部绝对连续、几乎处处导数非增及沿区间积分得到。在 $x+t$ 超出右端时比值 $\rho(x+t)/\rho(x)=0$，仍保持非增。指数化再积分，
+对严格正的内部密度，$\log\rho$ 凹，所以任意固定 $t>0$ 的等长增量 $\log\rho(x+t)-\log\rho(x)$（两点在区间内）随 $x$ 非增，可从凹函数的局部绝对连续、几乎处处导数非增及沿区间积分得到。在 $x+t$ 超出右端时比值 $\rho(x+t)/\rho(x)=0$，仍保持非增。取指数后积分，
 $$
 T(x)/\rho(x)=\int_0^\infty\frac{\rho(x+t)}{\rho(x)}dt
 $$
@@ -6945,7 +6945,7 @@ $$
 $$
 若 $\|g\|_2>0$，除以其平方根并平方得到 $\int g^2d\mu\le4h_*^{-2}\int|g'|^2d\mu$；零范数时同样成立。方差不超过 $\int g^2$，故 $C_P\le4/h_*^2$。
 
-为核对集合常数，在不改变质量的情况下合并有限并区间间的零长度空隙，并忽略端点单点。选原集合或相对补集的有限区间代表 $A$，使中位点不在其任何分量的内部。右侧分量 $(u,v)$ 质量 $\le T(u)\le \rho(u)/h_*$，左端 $u\ge m$ 为内部边界端点；左侧分量同理质量 $\le F(v)\le\rho(v)/h_*$。选取的端点互不重复，且属于原集合及补集共有的相对边界。故边界量 $\ge h_*\mu(A)\ge h_*\min\{\mu(E),1-\mu(E)\}$。半空间型集合 $(a,m)$ 的边界量为 $\rho(m)$、质量 $1/2$，商为 $2\rho(m)=h_*$，得到在有限并区间类上的最优 Cheeger 常数。
+为确定集合形式的常数，在不改变质量的情况下合并有限并区间间的零长度空隙，并忽略端点单点。选原集合或相对补集的有限区间代表 $A$，使中位点不在其任何分量的内部。右侧分量 $(u,v)$ 质量 $\le T(u)\le \rho(u)/h_*$，左端 $u\ge m$ 为内部边界端点；左侧分量同理质量 $\le F(v)\le\rho(v)/h_*$。选取的端点互不重复，且属于原集合及补集共有的相对边界。故边界量 $\ge h_*\mu(A)\ge h_*\min\{\mu(E),1-\mu(E)\}$。半区间 $(a,m)$ 的边界量为 $\rho(m)$、质量 $1/2$，商为 $2\rho(m)=h_*$，得到在有限并区间类上的最优 Cheeger 常数。
 
 </div>
 
@@ -6955,7 +6955,7 @@ $$
 $$
 \int_m^x\rho^{-1}\le h_*^{-2}(T(x)^{-1}-T(m)^{-1}) .
 $$
-乘 $T(x)$，右尾乘积 $\le h_*^{-2}(1-2T(x))\le h_*^{-2}$。左侧反射同理。因此 $B_*\le h_*^{-2}$，再用上一章 $C_P\le4B_*$ 即 $C_P\le4/h_*^2$。Laplace 密度 $\rho(x)=e^{-|x|}/2$ 在中位点零处取值 $1/2$，所以 $h_*=1$，上一章已计算 $B_*=1$，第116章得到 $C_P=4$，三项上界恰好一致。一般不能将这个特例的等号推广为任意对数凹分布均有 $B_*=h_*^{-2}$。
+乘 $T(x)$，右尾乘积 $\le h_*^{-2}(1-2T(x))\le h_*^{-2}$。左侧反射同理。因此 $B_*\le h_*^{-2}$，再用上一章 $C_P\le4B_*$ 即 $C_P\le4/h_*^2$。Laplace 密度 $\rho(x)=e^{-|x|}/2$ 在中位点零处取值 $1/2$，所以 $h_*=1$，上一章已计算 $B_*=1$，第116章得到 $C_P=4$，三项上界相等。不能由该特例推出任意对数凹分布均有 $B_*=h_*^{-2}$。
 
 </div>
 
@@ -6968,7 +6968,7 @@ $$
 \left(q^{-1} x^{1-q}e^{x^q}\right)'&=e^{x^q}(1+(1-q)x^{-q}/q).
 \end{aligned}
 $$
-原尾积分导数为 $-e^{-x^q}$，原倒密度积分导数为 $e^{x^q}$，故两个比值都可由 L'Hôpital 得到趋一的渐近。相乘 $V(x)W(x)\sim x^{2(1-q)}/q^2$。它随 $x\downarrow0$ 趋零，在有限中间区间连续，所以 $q>1$ 时右端渐近零、$q=1$ 时趋一，均有有限上确界；$q<1$ 时趋无穷。左端对称，上一章判据给有限谱隙当且仅当 $q\ge1$。
+原尾积分导数为 $-e^{-x^q}$，原倒密度积分导数为 $e^{x^q}$，故两个比值均可应用 L'Hôpital 法则得到渐近等价式。相乘 $V(x)W(x)\sim x^{2(1-q)}/q^2$。它随 $x\downarrow0$ 趋零，在有限中间区间连续，所以 $q>1$ 时右端渐近零、$q=1$ 时趋一，均有有限上确界；$q<1$ 时趋无穷。左端对称，上一章判据给正谱隙当且仅当 $q\ge1$。
 对于 $\rho(x)=C(1+|x|)^{-\alpha}$、$\alpha>1$，$V(x)=C(1+x)^{1-\alpha}/(\alpha-1)$，$W(x)=C^{-1}((1+x)^{\alpha+1}-1)/(\alpha+1)$，所以乘积为
 $$
 \frac{(1+x)^2-(1+x)^{1-\alpha}}{(\alpha-1)(\alpha+1)}\longrightarrow+\infty .
@@ -6979,7 +6979,7 @@ $$
 
 <div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
 
-靠近零端，$(1-x)^{\gamma-1}$ 有上下正常数界，故 $\rho(x)\asymp x^{\alpha-1}$，$\int_0^x\rho\asymp x^\alpha$，$\rho^{-1}\asymp x^{1-\alpha}$。固定足够小的 $d>0$，分解倒权积分为 $\int_x^d+\int_d^m$（若需调整 $d<m$），第二项有限，而第一项至多常数乘
+靠近零端，$(1-x)^{\gamma-1}$ 有上下正常数界，故 $\rho(x)\asymp x^{\alpha-1}$，$\int_0^x\rho\asymp x^\alpha$，$\rho^{-1}\asymp x^{1-\alpha}$。固定足够小的 $d>0$，分解倒权积分为 $\int_x^d+\int_d^m$（取 $d<m$），第二项有限，而第一项至多常数乘
 $$
 \int_x^d t^{1-\alpha}dt=
 \begin{cases}
@@ -7031,7 +7031,7 @@ $$
 \frac12\cdot\frac12+\left(\frac12-V\right)+V+\frac14=1.
 $$
 
-而 $F_x=0$ 于左半区，在右半区非尾部分乘到的测试为零，在尾区值为 $W_+(x)$，故测试积分精确为 $V W_+(x)^2\log(1+1/(4V))$。如果只令 $h=c>0$ 于尾区，其余为零，则指数积分为 $1-V+Ve^c>1$，不是允许的变分测试。负值放到试验函数为零的区域，才实现非平凡正尾部测试而不产生负贡献。
+而 $F_x=0$ 于左半区，在右半区非尾部分相乘的测试函数值为零，在尾区值为 $W_+(x)$，故测试积分精确为 $V W_+(x)^2\log(1+1/(4V))$。如果只令 $h=c>0$ 于尾区，其余为零，则指数积分为 $1-V+Ve^c>1$，不是允许的变分测试。负值选在测试函数为零的区域，即可构造在尾部取正值的有效变分测试函数而不产生负贡献。
 
 </div>
 
@@ -7056,7 +7056,7 @@ $$
 B_{\log}=\sup_{0<v<1/2}v(1/2-v)\log(2/v).
 $$
 
-代入 $v=1/4$ 得下界 $\log8/16$。上界使用 $1/2-v\le1/2$，而 $v\log(2/v)$ 的导数为 $\log(2/v)-1>0$ 于 $0<v<1/2$，故该项不超过 $(\log4)/2$。因此 $B_{\log}\le\log4/4<\infty$。判据说明均匀分布有有限对数 Sobolev 常数，且 $\log8/128\le C_{\rm LS}\le25\log4$；并不主张这些数值是锐值。
+代入 $v=1/4$ 得下界 $\log8/16$。上界使用 $1/2-v\le1/2$，而 $v\log(2/v)$ 的导数为 $\log(2/v)-1>0$ 于 $0<v<1/2$，故该项不超过 $(\log4)/2$。因此 $B_{\log}\le\log4/4<\infty$。判据说明均匀分布有有限对数 Sobolev 常数，且 $\log8/128\le C_{\rm LS}\le25\log4$；并不主张这些数值为最优常数。
 
 </div>
 
@@ -7070,7 +7070,7 @@ $$
 V(x)\log(2/V(x))W(x)=(1-e^{-x})(x+\log4)\to+\infty .
 $$
 
-对数 Sobolev 失败。但 $V(x)W(x)=1-e^{-x}$ 的上确界为 $1$，左右对称，第117章 Poincaré 判据仍给有限常数。两者的差正是稀薄尾区中发散的对数因子。
+对数 Sobolev 不等式不成立。但 $V(x)W(x)=1-e^{-x}$ 的上确界为 $1$，左右对称，第117章 Poincaré 判据仍给有限常数。两者的差正是小概率尾区中发散的对数因子。
 
 </div>
 
@@ -7088,25 +7088,25 @@ $$
 
 <div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
 
-这里 $\kappa=3$，因此 $\kappa+1=4$。对幂权 $\gamma<4$ 的判据首项为 $(1+x)^{2-\gamma}\log(1+x)/(4-\gamma)$。$\gamma=2$ 时与 $\log x/2$ 同阶，发散，故失败；$\gamma=5/2$ 时为 $O(x^{-1/2}\log x)$，趋零，故成立。第三种权重恰为临界二次幂的 $\eta=1$ 对数补偿，由正文临界判据，乘积趋向 $1/(\kappa-1)=1/2$，于是上确界有限、对数 Sobolev 成立。中位点附近和有限内区均由正连续权重保证无发散。
+这里 $\kappa=3$，因此 $\kappa+1=4$。对幂权 $\gamma<4$ 的判据首项为 $(1+x)^{2-\gamma}\log(1+x)/(4-\gamma)$。$\gamma=2$ 时与 $\log x/2$ 同阶，发散，故不成立；$\gamma=5/2$ 时为 $O(x^{-1/2}\log x)$，趋零，故成立。第三种权重恰为临界二次幂的 $\eta=1$ 对数补偿，由正文临界判据，乘积趋向 $1/(\kappa-1)=1/2$，于是上确界有限、对数 Sobolev 成立。中位点附近和有限内区均由正连续权重保证无发散。
 
 </div>
 
 <div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
 
-在 $x\downarrow0$，$\rho(x)\asymp x^{-1/2}$，故 $V_-(x)\asymp x^{1/2}$，倒密度近端为 $\rho(x)^{-1}\asymp x^{1/2}$，可积，故 $W_-(x)\asymp1$。左判据与 $x^{1/2}|\log x|$ 同阶，趋零。右端置 $h=1-x\downarrow0$，$\rho(x)\asymp h^2$，故 $V_+(x)\asymp h^3$，而倒密度积分近端与 $\int_h^{h_0} t^{-2}dt\asymp h^{-1}$ 同阶。因此右判据与 $h^2|\log h|$ 同阶，亦趋零。两个中位点半区中其他部分均有界，遂得到普通对数 Sobolev 的有限常数。
+在 $x\downarrow0$，$\rho(x)\asymp x^{-1/2}$，故 $V_-(x)\asymp x^{1/2}$，倒密度近端为 $\rho(x)^{-1}\asymp x^{1/2}$，可积，故 $W_-(x)\asymp1$。左判据与 $x^{1/2}|\log x|$ 同阶，趋零。右端置 $h=1-x\downarrow0$，$\rho(x)\asymp h^2$，故 $V_+(x)\asymp h^3$，而倒密度积分近端与 $\int_h^{h_0} t^{-2}dt\asymp h^{-1}$ 同阶。因此右判据与 $h^2|\log h|$ 同阶，亦趋零。两个中位点半区中其他部分均有界，从而得到具有有限常数的无附加权重对数 Sobolev 不等式。
 
 </div>
 
 <div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
 
-在 $x>0$，内在坐标导数为 $r'(x)=1/[(1+x)\sqrt{\log(e+x)}]$，而 $2\sqrt{\log x}$ 的导数为 $1/(x\sqrt{\log x})$（$x>1$）。导数比趋一、两函数都趋于无穷（用导数渐近等价及比较发散积分），所以 L'Hôpital 给 $r(x)\sim2\sqrt{\log x}$。负半轴由对称性得 $|r(x)|\sim2\sqrt{\log |x|}$。幂尾密度下此坐标可积、均值为零；加权对数 Sobolev 及 Herbst 推出 $\mu(|r(X)|\ge t)\le2e^{-t^2/C}$。因此对任意固定 $0<c<4/C$，充分大的 $R$ 有
+在 $x>0$，内在坐标导数为 $r'(x)=1/[(1+x)\sqrt{\log(e+x)}]$，而 $2\sqrt{\log x}$ 的导数为 $1/(x\sqrt{\log x})$（$x>1$）。导数比趋一、两函数都趋于无穷（用导数渐近等价及比较发散积分），所以 L'Hôpital 给 $r(x)\sim2\sqrt{\log x}$。负半轴由对称性得 $|r(x)|\sim2\sqrt{\log |x|}$。幂尾密度下此坐标可积、均值为零；加权对数 Sobolev 及 Herbst 方法推出 $\mu(|r(X)|\ge t)\le2e^{-t^2/C}$。因此对任意固定 $0<c<4/C$，充分大的 $R$ 有
 
 $$
 \mu(|X|\ge R)\le2\exp(-r(R)^2/C)\le2R^{-c}.
 $$
 
-获得的是幂尾界而非原坐标高斯集中，且这里的常数指数不宣称等于分布的精确幂尾指数。
+所得估计为幂尾界而非原坐标高斯集中，且此衰减指数未必等于分布的精确幂尾指数。
 
 </div>
 
