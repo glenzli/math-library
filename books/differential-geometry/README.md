@@ -61,15 +61,15 @@
 47. [Perelman 的 W 熵、尺度不变性与收缩孤子](47_perelman_w_entropy_shrinker_equality_and_scaling.md)
 
 48. [加权 Bochner 恒等式、曲率维数与 Lichnerowicz 谱估计](48_weighted_bochner_curvature_dimension_and_lichnerowicz.md)
-49. [固定加权曲率下，热流为什么使 Fisher 信息衰减，并推出对数 Sobolev 不等式](49_weighted_heat_fisher_information_and_log_sobolev.md)
+49. [加权热半群、Fisher 信息与对数 Sobolev 不等式](49_weighted_heat_fisher_information_and_log_sobolev.md)
 
-50. [带权空间中的距离球为什么像另一个维数的模型增长](50_weighted_radial_riccati_laplacian_and_bishop_gromov.md)
-51. [有限有效维正曲率如何迫使空间闭合，又为何光滑权重无法达到虚拟维数的最大直径](51_weighted_index_form_finite_dimension_and_strict_myers.md)
+50. [有限有效维径向 Riccati 不等式与加权 Bishop–Gromov 比较](50_weighted_radial_riccati_laplacian_and_bishop_gromov.md)
+51. [有限有效维指标型与严格的加权 Bonnet–Myers 定理](51_weighted_index_form_finite_dimension_and_strict_myers.md)
 
-52. [有限有效维究竟多出来什么：把光滑权重理解为一个收缩或膨胀的纤维](52_weighted_geometry_integer_warped_realization_and_laplacian.md)
-53. [边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积](53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md)
+52. [整数有效维的翘曲积实现与加权 Laplace 算子](52_weighted_geometry_integer_warped_realization_and_laplacian.md)
+53. [加权 Reilly 公式、边界谱估计与 Heintze–Karcher 不等式](53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md)
 
-54. [固定边界温度后，向外的通量会有哪些特征值](54_weighted_harmonic_extension_and_steklov_spectrum.md)
+54. [加权调和延拓与 Steklov 谱](54_weighted_harmonic_extension_and_steklov_spectrum.md)
 55. [热量也能沿边界传开时，通量谱会怎么变](55_wentzel_boundary_diffusion_and_spectral_limits.md)
 
 56. [把边界向外推一点，里面的总温度怎样变化](56_weighted_torsion_and_hadamard_domain_variation.md)

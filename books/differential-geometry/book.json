@@ -256,32 +256,32 @@
     {
       "id": "weighted-heat-fisher-information-and-log-sobolev",
       "file": "49_weighted_heat_fisher_information_and_log_sobolev.md",
-      "title": "第四十九章　固定加权曲率下，热流为什么使 Fisher 信息衰减，并推出对数 Sobolev 不等式"
+      "title": "第四十九章　加权热半群、Fisher 信息与对数 Sobolev 不等式"
     },
     {
       "id": "weighted-radial-riccati-laplacian-and-bishop-gromov",
       "file": "50_weighted_radial_riccati_laplacian_and_bishop_gromov.md",
-      "title": "第五十章　带权空间中的距离球为什么像另一个维数的模型增长"
+      "title": "第五十章　有限有效维径向 Riccati 不等式与加权 Bishop–Gromov 比较"
     },
     {
       "id": "weighted-index-form-finite-dimension-and-strict-myers",
       "file": "51_weighted_index_form_finite_dimension_and_strict_myers.md",
-      "title": "第五十一章　有限有效维正曲率如何迫使空间闭合，又为何光滑权重无法达到虚拟维数的最大直径"
+      "title": "第五十一章　有限有效维指标型与严格的加权 Bonnet–Myers 定理"
     },
     {
       "id": "weighted-geometry-integer-warped-realization-and-laplacian",
       "file": "52_weighted_geometry_integer_warped_realization_and_laplacian.md",
-      "title": "第五十二章　有限有效维究竟多出来什么：把光滑权重理解为一个收缩或膨胀的纤维"
+      "title": "第五十二章　整数有效维的翘曲积实现与加权 Laplace 算子"
     },
     {
       "id": "weighted-reilly-boundary-eigenvalues-and-heintze-karcher",
       "file": "53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md",
-      "title": "第五十三章　边界项怎样控制加权 Laplace 特征值，以及曲率如何约束包围的体积"
+      "title": "第五十三章　加权 Reilly 公式、边界谱估计与 Heintze–Karcher 不等式"
     },
     {
       "id": "weighted-harmonic-extension-and-steklov-spectrum",
       "file": "54_weighted_harmonic_extension_and_steklov_spectrum.md",
-      "title": "第五十四章　固定边界温度后，向外的通量会有哪些特征值"
+      "title": "第五十四章　加权调和延拓与 Steklov 谱"
     },
     {
       "id": "wentzel-boundary-diffusion-and-spectral-limits",
