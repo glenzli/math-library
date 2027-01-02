@@ -4,13 +4,13 @@
 
 ## 63.1 分量比较矩阵
 
-设 $A\in\mathbb K^{n\times n}$ 可逆，$b=Ax$，$\widetilde x$ 满足扰动后的系统
+设 $n\ge1$，$A\in\mathbb K^{n\times n}$ 可逆，$b=Ax$，$\widetilde x$ 满足扰动后的系统
 
 $$
 (A+\Delta A)\widetilde x=b+\Delta b.
 $$
 
-假设 $|\Delta A|\le\eta |A|$、$|\Delta b|\le\eta |b|$，所有绝对值和不等号均逐分量理解。记 $e=\widetilde x-x$。整理扰动方程，
+假设 $\eta\ge0$，$|\Delta A|\le\eta |A|$、$|\Delta b|\le\eta |b|$，所有绝对值和不等号均逐分量理解。记 $e=\widetilde x-x$。整理扰动方程，
 
 $$
 Ae=\Delta b-\Delta A x-\Delta A e.
@@ -86,20 +86,20 @@ $$
 
 取 $A=\operatorname{diag}(1,\varepsilon)$、$0<\varepsilon<1$。则 $\kappa_\infty(A)=1/\varepsilon$，而 $C=I$，$\kappa_S(A)=1$。若每个对角元素以及右端各分量仅受相对 $\eta<1$ 的扰动，则解的各个非零分量的相对误差都至多 $2\eta/(1-\eta)$，与两个原系数的量级差异无关。
 
-若只允许右端扰动 $|\Delta b|\le\eta f$（非负权重 $f$），有如下精确极值公式
+若只允许同数域的右端扰动 $|\Delta b|\le\eta f$（$\eta\ge0$，非负权重向量 $f$），有如下精确极值公式
 
 $$
 \sup_{|\Delta b|\le\eta f}\|A^{-1}\Delta b\|_\infty
 =\eta\||A^{-1}|f\|_\infty.
 $$
 
-上界来自逐分量三角不等式。反向，选达到右端最大行和的行 $i$，对每个 $(A^{-1})_{ij}\ne0$，取
+上界来自逐分量三角不等式。反向，选使 $\sum_j |(A^{-1})_{ij}|f_j$ 最大的行 $i$，对每个 $(A^{-1})_{ij}\ne0$，取
 
 $$
 \Delta b_j=\eta f_j\,\frac{\overline{(A^{-1})_{ij}}}{|(A^{-1})_{ij}|}
 $$
 
-（零元素处取零）。每个乘积的相位相同，所以该行的绝对值达到最大行和。该结论表明，在矩阵固定时，分量输入扰动引起的绝对输出误差有一个精确可计算的最坏值；对同时扰动矩阵的情形，上述有限扰动界一般仅为上界。
+（零元素处取零）。每个非零乘积均为非负实数，故该行的绝对值为 $\eta\sum_j|(A^{-1})_{ij}|f_j$，达到所需上界（所有权重为零时取零扰动即可）。该结论表明，在矩阵固定时，分量输入扰动引起的绝对输出误差有一个精确可计算的最坏值；对同时扰动矩阵的情形，上述有限扰动界一般仅为上界。
 
 ## 63.5 习题
 
@@ -123,7 +123,7 @@ $$
 
 <div data-mb-exercise="ch63-ex04">
 
-对 $A=\operatorname{diag}(1,\varepsilon)$ 且 $x=(1,1)^\top$，若系数和右端允许相对 $\eta\in(0,1)$ 扰动，构造一个达到 $2\eta/(1-\eta)$ 的相对解误差的例子，并比较两种条件数。
+对 $A=\operatorname{diag}(1,\varepsilon)$（$0<\varepsilon<1$）且 $x=(1,1)^\top$，若系数和右端允许相对 $\eta\in(0,1)$ 扰动，构造一个达到 $2\eta/(1-\eta)$ 的相对解误差的例子，并比较两种条件数。
 
 </div>
 
