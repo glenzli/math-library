@@ -236,32 +236,32 @@
     {
       "id": "darboux-derivatives-and-dense-discontinuities",
       "file": "43_darboux_derivatives_and_dense_discontinuities.md",
-      "title": "第四十三章　导数的振荡可以密布，却不能跳过中间值"
+      "title": "第四十三章　Darboux 定理与导数的不连续点集"
     },
     {
       "id": "midpoint-convexity-and-supporting-slopes",
       "file": "44_midpoint_convexity_and_supporting_slopes.md",
-      "title": "第四十四章　只检验中点够不够：凸性与支撑斜率"
+      "title": "第四十四章　中点凸性、单侧导数与支撑直线"
     },
     {
       "id": "centered-second-differences-and-curvature-bounds",
       "file": "45_centered_second_differences_and_curvature_bounds.md",
-      "title": "第四十五章　从中心二阶差分读出曲率上下界"
+      "title": "第四十五章　中心二阶差分与导数增量界"
     },
     {
       "id": "bihari-integral-comparison-and-nonlinear-gronwall",
       "file": "46_bihari_integral_comparison_and_nonlinear_gronwall.md",
-      "title": "第四十六章　非线性积分比较：变化率越小，等到同样误差要多久"
+      "title": "第四十六章　Bihari 不等式与非线性积分比较"
     },
     {
       "id": "osgood-uniqueness-and-delayed-scalar-solutions",
       "file": "47_osgood_uniqueness_and_delayed_scalar_solutions.md",
-      "title": "第四十七章　Osgood 阈值：同一个初值，为什么有时能等一会儿再出发"
+      "title": "第四十七章　Osgood 唯一性判据与等待时间解"
     },
     {
       "id": "regular-variation-dyadic-bounds-and-karamata-integrals",
       "file": "48_regular_variation_dyadic_bounds_and_karamata_integrals.md",
-      "title": "第四十八章　正则变动：比幂函数多一点慢变化，积分还能认出幂次吗"
+      "title": "第四十八章　正则变动的尺度界与 Karamata 积分"
     },
     {
       "id": "laplace-stieltjes-abelian-and-karamata-tauberian",
