@@ -25,7 +25,7 @@ $$
        =\mathcal E(f).
  \tag{34.3}
 $$
-允许等式两侧都为无穷。因而有限的成对边界振荡恰好刻画 $\mathcal D$，积分不依赖在零测集上怎样选迹。
+允许等式两侧都为无穷。对角线 $\zeta=\eta$ 在乘积测度下为零测集，在那里把被积函数取为零。因而有限的成对边界振荡恰好刻画 $\mathcal D$，积分不依赖在零测集上怎样选迹。
 
 **证明。** 写 $\zeta=e^{i(\theta+\tau)}$、$\eta=e^{i\theta}$。对固定 $\tau$ 使用圆周 Parseval，沿 $\theta$ 的差平方积分为 $\sum_{n\ge1}|a_n|^2|e^{in\tau}-1|^2$。除以 $|e^{i\tau}-1|^2$ 后，各项非负，可以用 Tonelli 交换和与 $\tau$ 的积分。另一方面
 $$
@@ -94,6 +94,6 @@ $$
 
 <div data-mb-exercise="ch34-ex05">
 
-**34.5　圆盘自同构下的等距变换。** 验证归一化变换 $f\mapsto f\circ\varphi-f(\varphi(0))$ 的逆由 $\varphi^{-1}$ 给出。若 $\varphi(0)\ne0$，用 $f(z)=z$ 判断未经归一化的复合算子 $C_\varphi$ 是否保持全范数。
+**34.5　圆盘自同构下的等距变换。** 验证归一化变换 $f\mapsto f\circ\varphi-f(\varphi(0))$ 在 $\{f\in\mathcal D:f(0)=0\}$ 上的逆由 $\varphi^{-1}$ 给出。若 $\varphi(0)\ne0$，用 $f(z)=z$ 判断未经归一化的复合算子 $C_\varphi$ 是否保持全范数。
 
 </div>
