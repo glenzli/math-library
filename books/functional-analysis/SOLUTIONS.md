@@ -5785,29 +5785,29 @@ $$
 
 <div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
 
-紧算子是使定义域单位球的像在范数拓扑下相对紧的有界线性算子；弱紧算子只要求该像的弱相对紧；完全连续则指任意弱收敛的输入序列的像在范数下趋于相应的像。因为范数收敛蕴含弱收敛，范数紧集也是弱紧集，故紧算子弱紧。
+紧算子是使定义域单位球的像在范数拓扑下相对紧的有界线性算子；弱紧算子只要求该像相对弱紧；完全连续指任意弱收敛的输入序列的像在范数下收敛至相应的极限向量的像。因为范数收敛蕴含弱收敛，范数紧集也是弱紧集，故紧算子弱紧。
 
-若 $T$ 紧且 $x_n\rightharpoonup x$，一致有界原理给序列有界。假设 $\|Tx_n-Tx\|$ 不趋零，可取整个误差至少 $\epsilon>0$ 的子序列。紧性给该像序列的范数收敛子列 $Tx_{n_j}\to y$，所以它也弱收敛到 $y$。然而 $T$ 连续线性，原弱收敛给 $Tx_{n_j}\rightharpoonup Tx$，弱极限唯一使 $y=Tx$，与选取的距离下界矛盾。因此紧算子完全连续。
+若 $T$ 紧且 $x_n\rightharpoonup x$，由一致有界原理知该序列有界。假设 $\|Tx_n-Tx\|$ 不趋零，可取各项误差至少为 $\epsilon>0$ 的子序列。由紧性可取该像序列的范数收敛子列 $Tx_{n_j}\to y$，所以它也弱收敛到 $y$。然而 $T$ 连续线性，由原序列的弱收敛性得 $Tx_{n_j}\rightharpoonup Tx$，弱极限唯一使 $y=Tx$，与选取的距离下界矛盾。因此紧算子完全连续。
 
-这个证明的关键是取像的范数收敛子列。弱紧只提供弱紧性，不能照搬范数收敛这一环节。是否对某个定义域的全部弱紧算子仍成立，正是定义 DP 性质的内容，而不是弱紧性本身的直接定义。
+上述证明利用紧性选取像序列的范数收敛子列。弱紧只提供弱紧性，并不能直接保证范数收敛子列的存在。是否对某个定义域的全部弱紧算子仍成立，即为 DP 空间性质的要求，而不是弱紧性本身的直接定义。
 
 </div>
 
 <div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
 
-设 $x_n\rightharpoonup0$ 于 $X$，$T:X\to Y$ 弱紧。若 $\|Tx_n\|$ 不趋零，取子序列重新编号，使每项至少 $\epsilon>0$。由 Hahn–Banach，选 $\|y_n^*\|\le1$ 且 $y_n^*(Tx_n)=\|Tx_n\|\ge\epsilon$。第46章伴随弱紧定理使 $(T^*y_n^*)$ 相对弱紧；用 Eberlein–Šmulian 定理取弱收敛子列至 $\varphi\in X^*$。于是 $\psi_j=T^*y_{n_j}^*-\varphi\rightharpoonup0$ 在 $X^*$ 中。双弱配对假设给 $\psi_j(x_{n_j})\to0$，而 $x_{n_j}\rightharpoonup0$ 给 $\varphi(x_{n_j})\to0$，所以
+设 $x_n\rightharpoonup0$ 于 $X$，$T:X\to Y$ 弱紧。若 $\|Tx_n\|$ 不趋零，取子序列重新编号，使每项至少 $\epsilon>0$。由 Hahn–Banach，选 $\|y_n^*\|\le1$ 且 $y_n^*(Tx_n)=\|Tx_n\|\ge\epsilon$。第46章伴随弱紧定理使 $(T^*y_n^*)$ 相对弱紧；用 Eberlein–Šmulian 定理取弱收敛至 $\varphi\in X^*$的子列。于是 $\psi_j=T^*y_{n_j}^*-\varphi\rightharpoonup0$ 在 $X^*$ 中。由双弱配对假设得 $\psi_j(x_{n_j})\to0$，而 $x_{n_j}\rightharpoonup0$ 蕴涵 $\varphi(x_{n_j})\to0$，所以
 
 $$
 y_{n_j}^*(Tx_{n_j})=\psi_j(x_{n_j})+\varphi(x_{n_j})\to0.
 $$
 
-矛盾于统一正下界。这样证明弱零列的像范数趋零；对一般弱收敛序列减去极限即可得到完全连续性。
+与统一正下界矛盾。故弱零序列的像按范数收敛至零；对一般弱收敛序列减去极限即可得到完全连续性。
 
 </div>
 
 <div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
 
-给定 $\varphi_n\rightharpoonup0$ 在 $X^*$，令 $Tx=(\varphi_n(x))_n$。因为固定 $x$ 的评价对应 $X^{**}$ 的一个元素，弱收敛保证序列值趋零，即 $Tx\in c_0$。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以 $T$ 有界线性。
+给定 $\varphi_n\rightharpoonup0$ 在 $X^*$，令 $Tx=(\varphi_n(x))_n$。由于固定 $x$ 的评价对应 $X^{**}$ 的一个元素，由弱收敛知相应评价趋零，即 $Tx\in c_0$。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以 $T$ 有界线性。
 
 $c_0$ 的对偶为 $\ell^1$，其标准坐标向量 $e_n$ 满足 $(T^*e_n)(x)=(Tx)_n=\varphi_n(x)$。故对任意 $x^{**}\in X^{**}$，其双伴随像作为 $\ell^\infty$ 序列的第 $n$ 个坐标为
 
@@ -5815,7 +5815,7 @@ $$
 (T^{**}x^{**})_n=x^{**}(T^*e_n)=x^{**}(\varphi_n).
 $$
 
-$\varphi_n$ 是弱零而非仅弱星零，故对任意 $x^{**}$ 上式皆趋零，即 $T^{**}x^{**}\in c_0$。第46章的 Gantmacher 弱紧判据给 $T$ 弱紧。若 $X$ 有 DP 性质，且 $x_n\rightharpoonup0$，则 $\|Tx_n\|_\infty\to0$。第 $n$ 个坐标绝对值 $|\varphi_n(x_n)|$ 不超过该范数，于是趋零，反方向完成。
+$\varphi_n$ 是弱零而非仅弱星零，故对任意 $x^{**}$ 相应坐标值均趋于零，即 $T^{**}x^{**}\in c_0$。第46章的 Gantmacher 弱紧判据知 $T$ 弱紧。若 $X$ 有 DP 性质，且 $x_n\rightharpoonup0$，则 $\|Tx_n\|_\infty\to0$。第 $n$ 个坐标绝对值 $|\varphi_n(x_n)|$ 不超过该范数，故该值趋零，逆向得证。
 
 </div>
 
@@ -5827,30 +5827,30 @@ $$
 \lambda=\sum_{n\ge1}\frac{2^{-n}}{1+\|\mu_n\|}|\mu_n|.
 $$
 
-每项正测度，且其总质量不超过 $2^{-n}$，所以 $\lambda$ 有限。有限部分和正则，尾部的统一质量趋零，故 $\lambda$ 正则。若 $\lambda(E)=0$，每个非负项都为零，所以 $|\mu_n|(E)=0$，即 $\mu_n\ll\lambda$。由 Radon–Nikodym 定理，$\mu_n=g_n\lambda$、$g_n\in L^1(\lambda)$。
+每项均为正测度，且其总质量不超过 $2^{-n}$，所以 $\lambda$ 有限。有限部分和正则，尾部的统一质量趋零，故 $\lambda$ 正则。若 $\lambda(E)=0$，各非负项均为零，所以 $|\mu_n|(E)=0$，即 $\mu_n\ll\lambda$。由 Radon–Nikodym 定理，$\mu_n=g_n\lambda$、$g_n\in L^1(\lambda)$。
 
-映射 $J:g\mapsto g\lambda$ 将可积实函数映为有限正则符号测度，正则性可由 $g$ 的积分截断和 $\lambda$ 的正则性获得；总变差为 $|g|\lambda$，故 $\|Jg\|_{M(K)}=\|g\|_1$，是线性等距嵌入、像闭。对任意 $\psi\in(L^1(\lambda))^*$，$\psi\circ J^{-1}$ 是像上的有界泛函，Hahn–Banach 可将它延拓为 $\widetilde\psi\in M(K)^*$。因 $\mu_n$ 弱零，
+映射 $J:g\mapsto g\lambda$ 将可积实函数映为有限正则符号测度，正则性可由 $g$ 的积分截断和 $\lambda$ 的正则性获得；全变差测度为 $|g|\lambda$，故 $\|Jg\|_{M(K)}=\|g\|_1$，是线性等距嵌入、像闭。对任意 $\psi\in(L^1(\lambda))^*$，$\psi\circ J^{-1}$ 是像上的有界泛函，Hahn–Banach 将其延拓为 $\widetilde\psi\in M(K)^*$。因 $\mu_n$ 弱零，
 
 $$
 \psi(g_n)=\widetilde\psi(Jg_n)=\widetilde\psi(\mu_n)\to0.
 $$
 
-这对任意 $\psi$ 成立，故 $g_n\rightharpoonup0$ 在 $L^1(\lambda)$。
+由 $\psi$ 的任意性可得 $g_n\rightharpoonup0$ 在 $L^1(\lambda)$。
 
 </div>
 
 <div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
 
-设 $f_n$ 在 $C(K)$ 弱零，$\mu_n$ 在 $M(K)$ 弱零。第四题给共同有限支配测度 $\lambda$ 及弱零密度 $g_n$。弱收敛序列的一致可积性（有限测度的 Dunford–Pettis 紧性定理）使 $\sup_n\int_{|g_n|>R}|g_n|d\lambda\to0$。因 $f_n$ 弱零，点评价得 $f_n(x)\to0$，一致有界定理给 $\sup_n\|f_n\|_\infty=M<\infty$，故 $\int|f_n|d\lambda\to0$。分割积分，
+设 $f_n$ 在 $C(K)$ 弱零，$\mu_n$ 在 $M(K)$ 弱零。由第四题得到共同有限支配测度 $\lambda$ 及弱零密度 $g_n$。弱收敛序列的一致可积性（有限测度的 Dunford–Pettis 紧性定理）使 $\sup_n\int_{|g_n|>R}|g_n|d\lambda\to0$。因 $f_n$ 弱零，由点评价可得 $f_n(x)\to0$，一致有界定理给 $\sup_n\|f_n\|_\infty=M<\infty$，故 $\int|f_n|d\lambda\to0$。分区域估计积分得，
 
 $$
 \left|\int f_n\,d\mu_n\right|\le
 R\int|f_n|d\lambda+M\int_{|g_n|>R}|g_n|d\lambda.
 $$
 
-固定 $R$ 后第一项趋零，随后增大 $R$ 使第二项统一趋零。由定理 109.1，$C(K)$ 具有 DP 性质。
+先固定 $R$，第一项随序列指标趋于无穷而趋零，再取充分大的 $R$ 使第二项一致充分小。由定理 109.1，$C(K)$ 具有 DP 性质。
 
-然而在 $[0,1]$ 中，取 $e_n$ 为支撑在 $[2^{-n-1},2^{-n}]$ 上的连续三角峰函数，在区间中心达到一、端点为零、其余位置零。区间内部两两不交且只可能在零累积，所以对每个点 $t$，$e_n(t)\to0$，且 $\|e_n\|_\infty=1$。任意连续函数空间的对偶泛函由有限正则符号测度表示，对其全变差应用支配收敛，得 $\int e_n\,d\nu\to0$。故此序列弱零但范数不趋零，表明 $C([0,1])$ 没有 Schur 性质，虽然已知其具有 DP 性质。
+然而在 $[0,1]$ 中，取 $e_n$ 为支撑在 $[2^{-n-1},2^{-n}]$ 上的连续三角峰函数，在区间中心达到一、端点为零、其余点取零。各区间内部两两不交且唯一可能的聚点为零，所以对每个点 $t$，$e_n(t)\to0$，且 $\|e_n\|_\infty=1$。任意该连续函数空间上的连续线性泛函由有限正则符号测度表示，对其全变差应用支配收敛，得 $\int e_n\,d\nu\to0$。故此序列弱零但范数不趋零，表明 $C([0,1])$ 没有 Schur 性质，虽然已知其具有 DP 性质。
 
 </div>
 
@@ -5858,34 +5858,34 @@ $$
 
 <div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
 
-有限正测度上的实 $L^\infty$ 具有序单位 $\mathbf1$，序单位范数就是本质上确界范数，并满足 AM 性质。由第102章，有等距格同构 $J:L^\infty(\mu)\to C(K)$、$J\mathbf1=\mathbf1$。积分泛函 $\Lambda(g)=\int g\,d\mu$ 正且有界，故 $\Lambda J^{-1}$ 由有限正则正测度 $\sigma$ 表示，$\sigma(K)=\mu(\Omega)$。保持格模给
+有限正测度上的实 $L^\infty$ 具有序单位 $\mathbf1$，序单位范数就是本质上确界范数，并满足 AM 性质。由第102章，有等距格同构 $J:L^\infty(\mu)\to C(K)$、$J\mathbf1=\mathbf1$。积分泛函 $\Lambda(g)=\int g\,d\mu$ 为正有界线性泛函，故 $\Lambda J^{-1}$ 由有限正则正测度 $\sigma$ 表示，$\sigma(K)=\mu(\Omega)$。保持格模给
 
 $$
 \int|g|d\mu=\int_K J(|g|)d\sigma=\int_K|Jg|d\sigma.
 $$
 
-若 $g_n\rightharpoonup0$ 在 $L^\infty$，连续线性格同构将其送为 $C(K)$ 的弱零序列。因此所有固定点的评价趋零，一致有界性给范数统一界。对有限测度 $\sigma$ 使用支配收敛，得到 $\|g_n\|_1=\int_K|Jg_n|d\sigma\to0$。
+若 $g_n\rightharpoonup0$ 在 $L^\infty$，连续线性格同构将其映为 $C(K)$ 的弱零序列。因此所有固定点的评价趋零，由一致有界原理得范数统一界。对有限测度 $\sigma$ 使用支配收敛，得到 $\|g_n\|_1=\int_K|Jg_n|d\sigma\to0$。
 
-这里 $K$ 的点评价是 $C(K)$ 的连续泛函，其拉回是 $(L^\infty)^*$ 中的泛函，未必来自 $L^1(\mu)$ 的积分测试。若只知道弱星收敛（仅由 $L^1(\mu)$ 测试），上述逐点评价趋零并不跟随；第三题将给反例。
+这里 $K$ 的点评价是 $C(K)$ 的连续泛函，其拉回是 $(L^\infty)^*$ 中的泛函，未必来自 $L^1(\mu)$ 的积分测试。若只知道弱星收敛（仅由 $L^1(\mu)$ 测试），不能直接推出上述逐点评价趋零；第三题将给反例。
 
 </div>
 
 <div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
 
-给定两个弱零序列 $f_n\in L^1(\mu),g_n\in L^\infty(\mu)$。有限测度上的 Dunford–Pettis 定理保证弱零 $f_n$ 一致可积，故 $\sup_n\int_{|f_n|>R}|f_n|d\mu\to0$。$g_n$ 的一致有界性给 $M=\sup_n\|g_n\|_\infty<\infty$，而第一题给 $\int|g_n|d\mu\to0$。所以
+给定两个弱零序列 $f_n\in L^1(\mu),g_n\in L^\infty(\mu)$。有限测度上的 Dunford–Pettis 定理保证弱零 $f_n$ 一致可积，故 $\sup_n\int_{|f_n|>R}|f_n|d\mu\to0$。$g_n$ 由一致有界原理得 $M=\sup_n\|g_n\|_\infty<\infty$，又由第一题得 $\int|g_n|d\mu\to0$。所以
 
 $$
 \left|\int f_ng_n\,d\mu\right|\le
 R\int |g_n|d\mu+M\int_{|f_n|>R}|f_n|d\mu.
 $$
 
-固定 $R$，第一项令 $n\to\infty$ 消失；第二项随后通过 $R\to\infty$ 统一变小，故配对趋零。由第109章的充要判据，这意味着有限测度 $L^1$ 的 DP 性质。若测度总质量为零，结论直接成立。
+固定 $R$，令 $n\to\infty$，第一项趋于零；第二项随后通过 $R\to\infty$ 一致充分小，故配对趋零。由第109章的充要判据，这意味着有限测度 $L^1$ 的 DP 性质。若测度总质量为零，结论直接成立。
 
 </div>
 
 <div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
 
-取 $r_n(t)=(-1)^k$ 于 dyadic 区间 $[k2^{-n},(k+1)2^{-n})$（端点一任意赋值）。每个第 $n-1$ 层区间内，$r_n$ 在两半分别为正一、负一，积分为零。若 $m<n$，$r_m$ 在第 $n-1$ 层区间上恒定，所以 $\int r_nr_m=0$。又 $\int r_n^2=1$，故 $(r_n)$ 是 $L^2$ 标准正交列。
+取 $r_n(t)=(-1)^k$ 于二进区间 $[k2^{-n},(k+1)2^{-n})$（端点一任意赋值）。每个第 $n-1$ 层区间内，$r_n$ 在两个子区间分别取值正一、负一，积分为零。若 $m<n$，$r_m$ 在第 $n-1$ 层区间上恒定，所以 $\int r_nr_m=0$。又 $\int r_n^2=1$，故 $(r_n)$ 是 $L^2$ 标准正交列。
 
 对任意 $g\in L^\infty([0,1])$，它也在 $L^2$ 中，Bessel 不等式使 $\int gr_n\to0$，即 $r_n$ 在 $L^1$ 中弱零。对任意 $h\in L^1$，取其截断 $h_R=\max(-R,\min(h,R))\in L^\infty$，则
 
@@ -5894,15 +5894,15 @@ $$
 \left|\int h_Rr_n\right|+\|h-h_R\|_1
 $$
 
-因为 $\|r_n\|_\infty=1$。先令 $n\to\infty$，再令 $R\to\infty$，得任意 $L^1$ 测试的积分趋零，即 $r_n$ 在 $L^\infty$ 中弱星零。
+因为 $\|r_n\|_\infty=1$。先令 $n\to\infty$，再令 $R\to\infty$，得对任意 $L^1$ 测试函数的配对积分趋零，即 $r_n$ 在 $L^\infty$ 中弱星零。
 
-然而 $\int r_n r_n=1$，不趋零。特别由第二题这组 $L^\infty$ 序列不可能弱零。故弱星零不能替换双弱零配对条件中的对偶弱零假设。
+然而 $\int r_n r_n=1$，不趋零。由第二题知该 $L^\infty$ 序列不可能弱零。故弱星零不能替换双弱零配对条件中的对偶弱零条件。
 
 </div>
 
 <div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
 
-由第104章，$X$ 等距格同构为 $(\bigoplus_{i\in I}L^1(\mu_i))_{\ell^1}$，每个 $\mu_i$ 有限。给定 $x_n\rightharpoonup0$ 在 $X$、$\varphi_n\rightharpoonup0$ 在 $X^*$，每一向量的非零分量指标至多可数，因而整个序列的分量支持并 $J$ 至多可数。把所有分量在 $J$ 外为零的闭子空间记作 $Y$，则 $x_n$ 在 $Y$ 中弱零（Hahn–Banach 延拓 $Y$ 上的泛函）；另一方面限制映射 $X^*\to Y^*$ 有界线性，故 $\psi_n=\varphi_n|_Y\rightharpoonup0$ 在 $Y^*$。
+由第104章，$X$ 等距格同构于 $(\bigoplus_{i\in I}L^1(\mu_i))_{\ell^1}$，每个 $\mu_i$ 有限。给定 $x_n\rightharpoonup0$ 在 $X$、$\varphi_n\rightharpoonup0$ 在 $X^*$，每个向量的非零分量指标至多可数，因而整个序列的分量支持并 $J$ 至多可数。将所有分量在 $J$ 外为零的闭子空间记作 $Y$，则 $x_n$ 在 $Y$ 中弱零（Hahn–Banach 延拓 $Y$ 上的泛函）；另一方面限制映射 $X^*\to Y^*$ 有界线性，故 $\psi_n=\varphi_n|_Y\rightharpoonup0$ 在 $Y^*$。
 
 对可数 $J=\{j_k\}$ 的有限测度部分，不交并上分别设 $\lambda_k=c_k\mu_{j_k}$，其中 $c_k=2^{-k}/(1+\mu_{j_k}(\Omega_{j_k}))>0$。再取不交并的测度 $\lambda$，总质量不超过一。映射 $x\mapsto g$ 在第 $k$ 个部分定义为 $g=x_{j_k}/c_k$，其范数
 
@@ -5911,15 +5911,15 @@ $$
 =\sum_k\|x_{j_k}\|_1.
 $$
 
-线性及格性质显然，逆映射是各部分乘以 $c_k$，因此 $Y$ 等距格同构到有限测度的 $L^1(\lambda)$。第二题给 $Y$ 有 DP 性质，再用第109章的双弱配对判据，得 $\psi_n(x_n)\to0$。这等于 $\varphi_n(x_n)$，所以原空间 $X$ 也满足配对判据、具有 DP 性质。有限个分量可用同样有限求和；若支持为空则所有 $x_n$ 为零，亦成立。
+该映射线性且保持格模，逆映射是各部分乘以 $c_k$，因此 $Y$ 等距格同构于有限测度的 $L^1(\lambda)$。由第二题知 $Y$ 有 DP 性质，再用第109章的双弱配对判据，得 $\psi_n(x_n)\to0$。这等于 $\varphi_n(x_n)$，所以原空间 $X$ 也满足配对判据、具有 DP 性质。有限个分量可用同样有限求和；若支持为空则所有 $x_n$ 为零，结论直接成立。
 
 </div>
 
 <div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
 
-自然嵌入 $Tf=f$ 满足 $\|Tf\|_1\le\|f\|_\infty$，所以有界。单位球像中所有函数绝对值不超过一，因而在有限 Lebesgue 测度上是一致可积族。由有限测度的 Dunford–Pettis 紧性定理，这个像相对弱紧，故 $T$ 弱紧。
+自然嵌入 $Tf=f$ 满足 $\|Tf\|_1\le\|f\|_\infty$，所以有界。单位球的像中所有函数绝对值不超过一，因而在有限 Lebesgue 测度上构成一致可积族。由有限测度的 Dunford–Pettis 紧性定理，这个像相对弱紧，故 $T$ 弱紧。
 
-第109章表明 $C([0,1])$ 有 DP 性质，所以 $T$ 完全连续。也可直接证明：若 $f_n\rightharpoonup f$，则 $f_n-f$ 逐点趋零且一致有界，支配收敛给 $\|Tf_n-Tf\|_1\to0$。
+第109章表明 $C([0,1])$ 有 DP 性质，所以 $T$ 完全连续。亦可直接证明：若 $f_n\rightharpoonup f$，则 $f_n-f$ 逐点趋零且一致有界，支配收敛定理给出 $\|Tf_n-Tf\|_1\to0$。
 
 然而取 $f_n(t)=\sin(2\pi nt)$，$n\ge1$，各函数上确界范数一。对 $m\ne n$，由三角函数正交，
 
@@ -5927,7 +5927,7 @@ $$
 \int_0^1|f_n-f_m|^2dt=\int_0^1f_n^2+\int_0^1f_m^2-2\int_0^1f_nf_m=1.
 $$
 
-又 $|f_n-f_m|\le2$，故 $1\le2\int_0^1|f_n-f_m|dt$，即 $\|Tf_n-Tf_m\|_1\ge1/2$。这组单位球中函数的像无范数 Cauchy 子列，故 $T$ 不紧。由此明确地区分了弱紧、完全连续与紧算子的条件。
+又 $|f_n-f_m|\le2$，故 $1\le2\int_0^1|f_n-f_m|dt$，即 $\|Tf_n-Tf_m\|_1\ge1/2$。该单位球像中的序列不具有范数 Cauchy 子列，故 $T$ 不紧。因此该算子同时弱紧且完全连续，但不紧，说明弱紧、完全连续与紧算子的条件。
 
 </div>
 
@@ -5941,15 +5941,15 @@ $$
 \psi_n(y_n)=(P^*\psi_n)(Jy_n)\to0,
 $$
 
-从而 $Y$ 有 DP。若 $U:Y\to X$ 为 Banach 空间同构，取 $J=U$、$P=U^{-1}$，同样的配对证明可用；对逆同构再使用一次即证明性质双向不变。
+从而 $Y$ 有 DP。若 $U:Y\to X$ 为 Banach 空间同构，取 $J=U$、$P=U^{-1}$，上述配对论证仍适用；再对逆同构应用该论证即证明性质双向不变。
 
 </div>
 
 <div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
 
-对 $E=(\bigoplus X_j)_{\ell^1}$ 的泛函 $\varphi$，限制到坐标得 $\varphi_j\in X_j^*$、$\|\varphi_j\|\le\|\varphi\|$。有限支撑向量在 $E$ 中稠密，故由限制唯一确定 $\varphi(x)=\sum_j\varphi_j(x_j)$。任何 $\sup_j\|\varphi_j\|<\infty$ 的族均使此级数绝对收敛，泛函范数不超过该上确界，单坐标测试给反向，故得到等距对应。
+对 $E=(\bigoplus X_j)_{\ell^1}$ 的泛函 $\varphi$，限制到坐标得 $\varphi_j\in X_j^*$、$\|\varphi_j\|\le\|\varphi\|$。有限支撑向量在 $E$ 中稠密，故由各坐标限制唯一确定 $\varphi(x)=\sum_j\varphi_j(x_j)$。任何 $\sup_j\|\varphi_j\|<\infty$ 的族均使此级数绝对收敛，泛函范数不超过该上确界，在单个坐标单位球上取上确界得反向不等式，故得到等距对应。
 
-设弱零序列 $x^n$ 不具有一致范数尾，存在 $\epsilon>0$，对所有 $N$ 可找 $n$ 使 $\sum_{j>N}\|x_j^n\|>\epsilon$。递归处理：已有前面块上的总泛函 $a^{(k-1)}$，支撑至 $Q_{k-1}$，范数不超过一。由弱零可取 $N_k>n_{k-1}$，对 $n\ge N_k$ 有 $|a^{(k-1)}(x^n)|<\epsilon/8$。有限多个 $n<N_k$ 各自尾趋零，选 $P_k\ge Q_{k-1}$ 令这些尾全小于 $\epsilon$。由反设取得尾大于 $\epsilon$ 的 $x^{n_k}$，故必须 $n_k\ge N_k$。选择 $Q_k>P_k$ 使 $x^{n_k}$ 在 $Q_k$ 后尾小于 $\epsilon/8$，则本块范数和超过 $7\epsilon/8$。在本块各坐标用 Hahn–Banach 选范数至多一的泛函取到对应向量的正实范数；其他未分配空隙置零。拼接所有块得到范数至多一的单个泛函 $\varphi$。它在每个 $x^{n_k}$ 上，前块绝对贡献小于 $\epsilon/8$，本块正贡献超过 $7\epsilon/8$，未来块绝对贡献小于 $\epsilon/8$，故实部超过 $5\epsilon/8$。与弱零矛盾，即证一致尾。
+设弱零序列 $x^n$ 其范数尾和不一致趋零，存在 $\epsilon>0$，对所有 $N$ 可找 $n$ 使 $\sum_{j>N}\|x_j^n\|>\epsilon$。递归构造如下：已有前面块上的总泛函 $a^{(k-1)}$，支撑包含在前 $Q_{k-1}$，范数不超过一。由弱零可取 $N_k>n_{k-1}$，对 $n\ge N_k$ 有 $|a^{(k-1)}(x^n)|<\epsilon/8$。对有限多个 $n<N_k$ 其各自尾和趋零，选 $P_k\ge Q_{k-1}$ 令这些尾全小于 $\epsilon$。由反设取得尾大于 $\epsilon$ 的 $x^{n_k}$，故必须 $n_k\ge N_k$。选择 $Q_k>P_k$ 使 $x^{n_k}$ 在 $Q_k$ 后尾小于 $\epsilon/8$，则当前块范数和超过 $7\epsilon/8$。在本块各坐标用 Hahn–Banach 选范数至多一的泛函取到对应向量的正实范数；其他未分配空隙置零。合并各块得到范数至多一的单个泛函 $\varphi$。它在每个 $x^{n_k}$ 上，此前各块配对值之和的绝对值小于 $\epsilon/8$，本块配对实值超过 $7\epsilon/8$，后续各块配对值之和的绝对值小于 $\epsilon/8$，故实部超过 $5\epsilon/8$。与弱零矛盾，即得一致尾和结论。
 
 </div>
 
@@ -5961,25 +5961,25 @@ $$
 |\varphi^n(x^n)|\le\sum_{j\le N}|\varphi_j^n(x_j^n)|+M\sum_{j>N}\|x_j^n\|.
 $$
 
-第二题引理使尾范数一致小，有限和趋零，故全配对趋零。不可数情形下，每个绝对可和向量的非零支持至多可数（它为阈值 $\|x_i\|\ge1/k$ 的有限集合之并），全序列支持并仍可数。通过坐标投影把向量及对偶泛函限制到这个可数子直和，限制映射有界，各弱零条件保持，且实际配对不变，因此同样成立。反过来，每个坐标空间在全直和中皆有补，由第一题继承 DP 性质。
+第二题引理使范数尾和一致充分小，有限和趋零，故总配对趋零。不可数情形下，每个绝对可和向量的非零支持至多可数（它为阈值 $\|x_i\|\ge1/k$ 的有限集合之并），全序列支持并仍可数。通过坐标投影把向量及对偶泛函限制到这个可数子直和，各限制映射有界线性，保持相应弱收敛性，且实际配对不变，因此同样成立。反过来，每个坐标空间在全直和中皆有补，由第一题继承 DP 性质。
 
 </div>
 
 <div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
 
-设 $D=(\bigoplus X_j)_{c_0}$。对 $\varphi\in D^*$，坐标限制为 $\varphi_j$。给定任意有限指标集合，取每个坐标范数至多一的向量，使配对为任意接近 $\|\varphi_j\|$ 的非负实数，合并成有限支撑向量，范数仍至多一；将误差趋零得 $\sum_{j\in J}\|\varphi_j\|\le\|\varphi\|$。所以坐标泛函绝对可和。从有限支撑向量的稠密性和绝对和估计，整个泛函恰为 $\sum_j\varphi_j(x_j)$，范数等于该绝对范数和。反过来任一 $\ell^1$ 泛函族都定义这种有界泛函。给定原、对偶的弱零列 $x^n,\varphi^n$，固定坐标上由 DP 性质得配对趋零。由于对偶为 $\ell^1$ 直和，引理 111.1 给其弱零列的一致范数尾；原序列的一致范数界 $M$ 于是控制
+设 $D=(\bigoplus X_j)_{c_0}$。对 $\varphi\in D^*$，坐标限制为 $\varphi_j$。给定任意有限指标集合，取每个坐标范数至多一的向量，使配对为任意接近 $\|\varphi_j\|$ 的非负实数，构造为有限支撑向量，范数仍至多一；令误差趋于零得 $\sum_{j\in J}\|\varphi_j\|\le\|\varphi\|$。所以坐标泛函绝对可和。从有限支撑向量的稠密性和绝对和估计，该泛函可表示为 $\sum_j\varphi_j(x_j)$，范数等于该绝对范数和。反过来任一 $\ell^1$ 泛函族都定义这种有界泛函。给定原、对偶的弱零列 $x^n,\varphi^n$，固定坐标上由 DP 性质得配对趋零。由于对偶为 $\ell^1$ 直和，引理 111.1 给其弱零列的一致范数尾；原序列的一致范数界 $M$ 于是控制
 
 $$
 |\varphi^n(x^n)|\le\sum_{j\le N}|\varphi_j^n(x_j^n)|+M\sum_{j>N}\|\varphi_j^n\|\to0
 $$
 
-（先令尾小，再使有限和小）。不可数时 $c_0$ 向量的有限支撑近似及有限集合测试同样成立，对偶的支持并可数，将原序列限制到其上即可。逆向由各坐标的有补性得到。关键尾部是对偶 $\varphi^n$ 的绝对范数尾，而非 $x^n$ 的上确界范数尾。
+（先取充分大的截断指标使尾和一致充分小，再令序列指标趋于无穷使有限和趋零）。不可数时 $c_0$ 向量的有限支撑近似及有限集合测试同样成立，对偶的支持并可数，将原序列限制到其上即可。逆向由各坐标的有补性得到。所控制的尾和为对偶 $\varphi^n$ 的绝对范数尾，而非 $x^n$ 的上确界范数尾。
 
 </div>
 
 <div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
 
-$c_0$ 的对偶是 $\ell^1$，而每个 $\varphi=(\varphi_j)\in\ell^1$ 满足 $\varphi(e_n)=\varphi_n\to0$，故标准单位向量列弱零。但对每个 $N$，取 $n>N$ 就有 $\sup_{j>N}|(e_n)_j|=1$，因此 $\sup_n\sup_{j>N}|(e_n)_j|=1$，没有统一 $c_0$ 尾。在 $\ell^1$ 上，标准单位向量列被常值泛函 $(1,1,\ldots)\in\ell^\infty$ 测得恒为一，所以并不弱零。这和引理并不冲突：引理针对的是 $\ell^1$ 直和中的弱零序列，$c_0$ 直和中的应用对象则是其 $\ell^1$ 对偶的弱零序列，而非原序列。
+$c_0$ 的对偶是 $\ell^1$，而每个 $\varphi=(\varphi_j)\in\ell^1$ 满足 $\varphi(e_n)=\varphi_n\to0$，故标准单位向量列弱零。但对每个 $N$，取 $n>N$ 就有 $\sup_{j>N}|(e_n)_j|=1$，因此 $\sup_n\sup_{j>N}|(e_n)_j|=1$，不具有一致 $c_0$ 尾。在 $\ell^1$ 上，标准单位向量列在常值泛函 $(1,1,\ldots)\in\ell^\infty$ 处取值恒为一，所以并不弱零。这不与引理矛盾：引理适用于 $\ell^1$ 直和中的弱零序列，$c_0$ 直和中的应用对象则是其 $\ell^1$ 对偶的弱零序列，而非原序列。
 
 </div>
 
@@ -5987,43 +5987,43 @@ $c_0$ 的对偶是 $\ell^1$，而每个 $\varphi=(\varphi_j)\in\ell^1$ 满足 $\
 
 <div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
 
-任给有界序列 $x_n$，第一段弱紧性使 $(Ax_n)$ 包含于弱紧集，Eberlein–Šmulian 定理给子列 $Ax_{n_k}\rightharpoonup y$。中间空间 $Y$ 有 DP 性质且第二段 $B$ 弱紧，故 $B$ 完全连续，于是 $\|BAx_{n_k}-By\|\to0$。由紧算子的序列判据，$BA$ 紧。综上，只需要 $A$ 弱紧、$B$ 完全连续即可；DP 性质用于把第二段弱紧升级为完全连续。
+任给有界序列 $x_n$，由第一个算子的弱紧性知 $(Ax_n)$ 包含于弱紧集，Eberlein–Šmulian 定理可取子列 $Ax_{n_k}\rightharpoonup y$。中间空间 $Y$ 有 DP 性质且第二个算子 $B$ 弱紧，故 $B$ 完全连续，于是 $\|BAx_{n_k}-By\|\to0$。由紧算子的序列判据，$BA$ 紧。综上，只需要 $A$ 弱紧、$B$ 完全连续即可；DP 性质用于保证第二个弱紧算子完全连续。
 
 </div>
 
 <div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
 
-若 $y_n\rightharpoonup0$ 于 $Y$，一致有界给 $M=\sup_n\|y_n\|<\infty$。定义 $A(a)=\sum_na_ny_n$，对 $a\in\ell^1$ 绝对范数收敛，$\|A(a)\|\le M\|a\|_1$，且 $Ae_n=y_n$。由对偶定义 $A^*\varphi=(\varphi(y_n))_n\in c_0\subset\ell^\infty$。任意 $\Lambda\in(\ell^\infty)^*$，其到 $c_0$ 的限制为某 $\ell^1$ 系数 $b=(b_n)$。于是
+若 $y_n\rightharpoonup0$ 于 $Y$，由一致有界原理得 $M=\sup_n\|y_n\|<\infty$。定义 $A(a)=\sum_na_ny_n$，对 $a\in\ell^1$ 绝对范数收敛，$\|A(a)\|\le M\|a\|_1$，且 $Ae_n=y_n$。由对偶定义 $A^*\varphi=(\varphi(y_n))_n\in c_0\subset\ell^\infty$。任意 $\Lambda\in(\ell^\infty)^*$，其在 $c_0$ 上的限制由某 $\ell^1$ 系数 $b=(b_n)$。于是
 
 $$
 (A^{**}\Lambda)(\varphi)=\Lambda(A^*\varphi)=\sum_n b_n\varphi(y_n)=\varphi(\sum_nb_ny_n).
 $$
 
-最后的范数收敛级数定义 $y\in Y$，故 $A^{**}\Lambda$ 等于 $Y$ 的规范嵌入在 $y$ 的值。对所有双对偶元素皆成立，故 Gantmacher 判据说明 $A$ 弱紧。
+最后一个范数收敛级数确定 $y\in Y$，故 $A^{**}\Lambda$ 等于 $Y$ 的规范嵌入在 $y$ 的值。该结论对所有双对偶元素均成立，故 Gantmacher 判据说明 $A$ 弱紧。
 
 </div>
 
 <div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
 
-假设对任意弱紧 $A:\ell^1\to Y$ 和弱紧 $B:Y\to Z$（$Z$ 任意），$BA$ 均紧。若 $Y$ 没有 DP，则某弱紧 $B$ 不完全连续，故存在弱收敛序列，其像不范数收敛至相应的像极限。减去该弱极限并取子列，得到 $y_n\rightharpoonup0$、$\|By_n\|\ge\epsilon>0$。第二题构造弱紧 $A$ 使 $Ae_n=y_n$。假设使 $BA$ 紧，故有界列 $e_n$ 的像 $BAe_n=By_n$ 含范数收敛子列。由于 $By_n$ 弱零，范数子列的极限只能为零，但范数下界 $\epsilon$ 排除它。矛盾说明所有弱紧 $B$ 均完全连续，即 $Y$ 有 DP 性质。第一题给从 DP 到任意第一段定义域的复合紧性，而限制为 $\ell^1$ 明显只是该复合条件的特例，故三者等价。
+假设对任意弱紧 $A:\ell^1\to Y$ 和弱紧 $B:Y\to Z$（$Z$ 任意），$BA$ 均紧。若 $Y$ 没有 DP，则某弱紧 $B$ 不完全连续，故存在弱收敛序列，其像不范数收敛至相应的像极限。减去该弱极限并取子列，得到 $y_n\rightharpoonup0$、$\|By_n\|\ge\epsilon>0$。第二题构造弱紧 $A$ 使 $Ae_n=y_n$。由假设，$BA$ 紧，故有界列 $e_n$ 的像 $BAe_n=By_n$ 含范数收敛子列。由于 $By_n$ 弱零，范数子列的极限只能为零，但这与正范数下界 $\epsilon$ 矛盾。矛盾说明所有弱紧 $B$ 均完全连续，即 $Y$ 有 DP 性质。第一题给从 DP 到任意第一段定义域的复合紧性，将定义域限制为 $\ell^1$ 则是该复合条件的特例，故三者等价。
 
 </div>
 
 <div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
 
-令 $Y=C([0,1])\oplus_{\ell^1}L^1([0,1])$。由第109、110章，两分量均 DP；第111章保证 $Y$ 也具有 DP 性质。记自然嵌入为 $J$，取 $T(f,g)=(0,Jf)$，这是由第一分量投影、弱紧 $J$、第二分量包含复合而成的弱紧算子。弱紧性保持于左右复合有界算子的原因是左复合有界线性映射弱连续，右复合有界则只改变输入球的固定倍数。取 $\|(\sin(2\pi nt),0)\|=1$ 的输入，对不同正整数 $n,m$，正交性给差的 $L^2$ 范数平方为一，且其上确界范数不超过二，所以
+令 $Y=C([0,1])\oplus_{\ell^1}L^1([0,1])$。由第109、110章，两个分量空间均具有 DP 性质；第111章保证 $Y$ 也具有 DP 性质。记自然嵌入为 $J$，取 $T(f,g)=(0,Jf)$，这是由第一分量投影、弱紧 $J$、第二分量包含复合而成的弱紧算子。弱紧性在与有界线性算子复合下保持，这是因为左复合有界线性映射弱连续，右复合有界则只改变输入球的固定倍数。取 $\|(\sin(2\pi nt),0)\|=1$ 的输入，对不同正整数 $n,m$，正交性给差的 $L^2$ 范数平方为一，且其上确界范数不超过二，所以
 
 $$
 \|J(\sin(2\pi n\cdot))-J(\sin(2\pi m\cdot))\|_1\ge\frac12.
 $$
 
-故 $T$ 非紧。由于输出的第一分量总为零，再作用一次得到 $T^2=0$，当然紧。这显示复合紧不蕴含单个算子紧。
+故 $T$ 非紧。由于输出的第一分量总为零，再作用一次得到 $T^2=0$，故为紧算子。故复合紧不蕴含单个算子紧。
 
 </div>
 
 <div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
 
-反身 $Y$ 的闭单位球弱紧，故恒等算子弱紧。若它有 DP 性质，恒等算子完全连续，弱收敛遂推出范数收敛；结合 Eberlein–Šmulian，单位球中每个序列有范数收敛子列，故单位球范数紧，只能是有限维（Riesz 引理）。反向有限维的弱、范数拓扑相同，因此有 DP。取实无限维 Hilbert 空间 $H$，令 $K$ 为赋予弱拓扑的闭单位球，反身性给 $K$ 紧而 Hausdorff。$Jh(k)=\langle h,k\rangle$ 在 $K$ 上连续，且 $\|Jh\|_\infty=\|h\|$，因为 Cauchy–Schwarz 给上界，$h\ne0$ 时取 $k=h/\|h\|$ 得等号。故 $J(H)$ 为 $C(K)$ 闭子空间；$C(K)$ 有 DP，而 $J(H)$ 与无限维反身 $H$ 同构没有 DP。因此像不可能有补，否则第111章的传递性给矛盾。另取所有 $X_j=\mathbb R$，各自均有 DP，但当 $1<p<\infty$ 时，$\ell^p$ 直和为无限维反身 $\ell^p$，没有 DP，故中间指数的直和不保 DP。
+自反 $Y$ 的闭单位球弱紧，故恒等算子弱紧。若它有 DP 性质，恒等算子完全连续，因此弱收敛序列均按范数收敛；结合 Eberlein–Šmulian，单位球中每个序列有范数收敛子列，故单位球范数紧，只能是有限维（Riesz 引理）。反之，有限维的弱、范数拓扑相同，因此有 DP。取实无限维 Hilbert 空间 $H$，令 $K$ 为赋予弱拓扑的闭单位球，自反性给 $K$ 紧而 Hausdorff。$Jh(k)=\langle h,k\rangle$ 在 $K$ 上连续，且 $\|Jh\|_\infty=\|h\|$，因为 Cauchy–Schwarz 给上界，$h\ne0$ 时取 $k=h/\|h\|$ 得等号。故 $J(H)$ 为 $C(K)$ 闭子空间；$C(K)$ 有 DP，而 $J(H)$ 与无限维自反 $H$ 同构没有 DP。因此像不可能有补，否则第111章的传递性导致矛盾。另取所有 $X_j=\mathbb R$，各自均有 DP，但当 $1<p<\infty$ 时，$\ell^p$ 直和为无限维自反 $\ell^p$，没有 DP，故中间指数的直和不保 DP。
 
 </div>
 
@@ -6031,34 +6031,34 @@ $$
 
 <div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
 
-若 $A$ 范数相对紧，给定弱星零序列 $\varphi_n$，一致有界原理给 $M=\sup_n\|\varphi_n\|<\infty$。对任意 $\epsilon>0$ 取有限 $\epsilon$ 网 $x_1,\ldots,x_N$，则 $\sup_A|\varphi_n(x)|\le M\epsilon+\max_j|\varphi_n(x_j)|$；第二项趋零，再令 $\epsilon\downarrow0$，得有限制性。弱零对偶序列亦弱星零，故有限制集合当然为 DP 集合。在 $c_0$ 中，$e_n\rightharpoonup0$ 因任何 $\ell^1$ 读数序列的第 $n$ 项趋零。集合 $\{0\}\cup\{e_n\}$ 弱紧，而第111章知 $c_0$ 有 DP 性质，因此定理 113.1 给 $\{e_n\}$ 为 DP 集合。另一方面 $\varphi_n=e_n^*$ 在 $c_0^*=\ell^1$ 中弱星零（$\varphi_n(x)=x_n\to0$ 对任意 $x\in c_0$），却有 $\sup_j|\varphi_n(e_j)|=1$，所以该集合不是有限制集合。
+若 $A$ 范数相对紧，给定弱星零序列 $\varphi_n$，一致有界原理给 $M=\sup_n\|\varphi_n\|<\infty$。对任意 $\epsilon>0$ 取有限 $\epsilon$ 网 $x_1,\ldots,x_N$，则 $\sup_A|\varphi_n(x)|\le M\epsilon+\max_j|\varphi_n(x_j)|$；第二项趋零，再令 $\epsilon\downarrow0$，得有限制性。弱零对偶序列亦弱星收敛于零，故有限制集合必为 DP 集合。在 $c_0$ 中，$e_n\rightharpoonup0$ 因任何 $\ell^1$ 系数数列的第 $n$ 项趋零。集合 $\{0\}\cup\{e_n\}$ 弱紧，而第111章知 $c_0$ 有 DP 性质，因此定理 113.1 给 $\{e_n\}$ 为 DP 集合。另一方面 $\varphi_n=e_n^*$ 在 $c_0^*=\ell^1$ 中弱星零（$\varphi_n(x)=x_n\to0$ 对任意 $x\in c_0$），却有 $\sup_j|\varphi_n(e_j)|=1$，所以该集合不是有限制集合。
 
 </div>
 
 <div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
 
-设 $X$ 有 DP，反设相对弱紧集合 $A$ 不是 DP 集合。可找到弱零对偶序列 $\varphi_n$、$x_n\in A$ 及 $\epsilon>0$，使 $|\varphi_n(x_n)|\ge\epsilon$（先取违反上确界收敛的子列，再选用较小的正阈值）。由相对弱紧性和 Eberlein–Šmulian 定理，抽出 $x_{n_k}\rightharpoonup x$。双弱零配对判据给 $\varphi_{n_k}(x_{n_k}-x)\to0$，而 $\varphi_{n_k}(x)\to0$，矛盾。反过来若每个相对弱紧集合都 DP，取任意弱零原序列 $x_n$、弱零对偶序列 $\varphi_n$，集合 $A=\{0,x_1,x_2,\ldots\}$ 弱紧：开覆盖中的一个零邻域包含所有充分晚的项，剩余有限项有限覆盖。故 $\sup_{x\in A}|\varphi_n(x)|\to0$，特别 $|\varphi_n(x_n)|\to0$，由配对判据 $X$ 有 DP 性质。
+设 $X$ 有 DP，反设相对弱紧集合 $A$ 不是 DP 集合。可选弱零对偶序列 $\varphi_n$、$x_n\in A$ 及 $\epsilon>0$，使 $|\varphi_n(x_n)|\ge\epsilon$（先取违反上确界收敛的子列，再选用较小的正阈值）。由相对弱紧性和 Eberlein–Šmulian 定理，选取子列使 $x_{n_k}\rightharpoonup x$。双弱零配对判据给 $\varphi_{n_k}(x_{n_k}-x)\to0$，而 $\varphi_{n_k}(x)\to0$，矛盾。反过来若每个相对弱紧集合都 DP，取任意弱零原序列 $x_n$、弱零对偶序列 $\varphi_n$，集合 $A=\{0,x_1,x_2,\ldots\}$ 弱紧：开覆盖中的一个零邻域包含所有充分晚的项，剩余有限项可用有限子覆盖覆盖。故 $\sup_{x\in A}|\varphi_n(x)|\to0$，特别 $|\varphi_n(x_n)|\to0$，由配对判据 $X$ 有 DP 性质。
 
 </div>
 
 <div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
 
-假设有界 $A$ 非相对紧。若对每个 $\epsilon>0$ 都有有限维 $E$ 使 $\sup_A\operatorname{dist}(x,E)\le\epsilon$，则取 $2\epsilon$ 误差的近似向量于 $E$；它们范数统一有界，由有限维全有界性存在有限 $\epsilon$ 网。于是 $A$ 有有限 $3\epsilon$ 网，对任意 $\epsilon$ 都如此，因此是全有界集；由完备性相对紧，矛盾。故存在统一 $\epsilon>0$，使每个有限维 $E$ 都有 $x\in A$ 距离超过 $\epsilon$。
+假设有界 $A$ 非相对紧。若对任意 $\epsilon>0$ 都有有限维 $E$ 使 $\sup_A\operatorname{dist}(x,E)\le\epsilon$，则取误差不超过 $2\epsilon$ 的 $E$ 中近似向量；它们范数统一有界，由有限维全有界性存在有限 $\epsilon$ 网。故 $A$ 可取有限 $3\epsilon$ 网，对任意 $\epsilon$ 都如此，因此是全有界集；由完备性相对紧，矛盾。故存在统一 $\epsilon>0$，使每个有限维 $E$ 都有 $x\in A$ 距离超过 $\epsilon$。
 
-递归选 $x_n\in A$，令 $E_{n-1}=\operatorname{span}(x_1,\ldots,x_{n-1})$，且 $\operatorname{dist}(x_n,E_{n-1})>\epsilon$。在商空间上为 $x_n+E_{n-1}$ 选范数一的支撑泛函，与商映射复合得 $\varphi_n\in B_{X^*}$，消去 $E_{n-1}$，在 $x_n$ 上取正实值严格大于 $\epsilon$。若 $B_{X^*}$ 弱星序列紧，取子列 $\varphi_{n_k}\rightharpoonup^*\varphi$；每个固定 $x_j$ 被所有足够晚的泛函消去，所以 $\varphi(x_j)=0$。于是 $\psi_k=\varphi_{n_k}-\varphi$ 弱星零，但 $\sup_{x\in A}|\psi_k(x)|\ge|\psi_k(x_{n_k})|>\epsilon$。若 $A$ 有限制便产生矛盾，所以所有有限制有界集合相对紧，即 $X$ 有 GP 性质。
+递归选 $x_n\in A$，令 $E_{n-1}=\operatorname{span}(x_1,\ldots,x_{n-1})$，且 $\operatorname{dist}(x_n,E_{n-1})>\epsilon$。在商空间上为 $x_n+E_{n-1}$ 选范数一的支撑泛函，与商映射复合得 $\varphi_n\in B_{X^*}$，在 $E_{n-1}$ 上恒为零，在 $x_n$ 上取正实值严格大于 $\epsilon$。若 $B_{X^*}$ 弱星序列紧，取子列 $\varphi_{n_k}\rightharpoonup^*\varphi$；对每个固定 $x_j$，所有充分靠后的泛函在该点取零，所以 $\varphi(x_j)=0$。于是 $\psi_k=\varphi_{n_k}-\varphi$ 弱星零，但 $\sup_{x\in A}|\psi_k(x)|\ge|\psi_k(x_{n_k})|>\epsilon$。若 $A$ 有限制便产生矛盾，所以所有有限制有界集合相对紧，即 $X$ 有 GP 性质。
 
 </div>
 
 <div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
 
-$X$ 可分时，选范数稠密的可数点集 $(v_j)$。对任何单位球中的对偶序列，由标量有界性逐个抽取在 $v_j$ 上收敛的子列，再对角化得到在所有这些点上均收敛的子列 $\varphi_{n_k}$。对任意 $x$ 及逼近它的 $v_j$，
+$X$ 可分时，选范数稠密的可数点集 $(v_j)$。对任何单位球中的对偶序列，由标量有界性依次选取在 $v_j$ 上收敛的子列，再应用对角线法得到在所有这些点上均收敛的子列 $\varphi_{n_k}$。对任意 $x$ 及逼近它的 $v_j$，
 
 $$
 |\varphi_{n_k}(x)-\varphi_{n_\ell}(x)|
 \le 2\|x-v_j\|+|\varphi_{n_k}(v_j)-\varphi_{n_\ell}(v_j)|.
 $$
 
-先使距离小，再使最后差小，故全空间点态 Cauchy，极限为范数至多一的线性泛函。于是单位球弱星序列紧，应用定理 113.2。若 $X$ 反身，则 $X^*$ 反身，其单位球弱紧，Eberlein–Šmulian 给弱序列紧性；在 $X^*$ 上由 $X$ 与 $X^{**}$ 定义的拓扑相同（规范映射满射），所以也弱星序列紧。再次应用定理得 GP。
+先使距离小，再使最后差小，故所得序列在全空间逐点评价为 Cauchy，极限为范数至多一的线性泛函。于是单位球弱星序列紧，应用定理 113.2。若 $X$ 自反，则 $X^*$ 自反，其单位球弱紧，Eberlein–Šmulian 给弱序列紧性；在 $X^*$ 上由 $X$ 与 $X^{**}$ 定义的拓扑相同（规范映射满射），所以也弱星序列紧。再应用定理 113.2 得 GP 性质。
 
 </div>
 
@@ -6070,7 +6070,7 @@ $$
 \|T^*\varphi_n\|=\sup_{\|u\|\le1}|\varphi_n(Tu)|,
 $$
 
-所以对每个弱星零对偶列要求左侧趋零，恰是 $T(B_E)$ 有限制的要求。紧算子的单位球像相对紧，故一定有限制；若 $X$ 有 GP 性质，有限制算子的像必相对紧，故紧。对于闭子空间 $Y\subset X$ 和在 $Y$ 中有限制的 $A\subset Y$，任意 $\varphi_n$ 在 $X^*$ 中弱星零，其限制在 $Y^*$ 中弱星零，故 $\sup_A|\varphi_n(x)|\to0$，证明在 $X$ 中有限制。若 $P:X\to Y$ 为有界投影且 $A$ 在 $X$ 中有限制，对任意弱星零 $\psi_n\in Y^*$，$P^*\psi_n$ 在 $X^*$ 中弱星零（读数为 $\psi_n(Px)$），且在 $A$ 上等于原 $\psi_n$，故 $A$ 在 $Y$ 中有限制。没有有界投影时，后一证明不能靠随意逐个延拓完成。
+所以对每个弱星零对偶列要求左端趋零，恰是 $T(B_E)$ 有限制的要求。紧算子的单位球像相对紧，故一定有限制；若 $X$ 有 GP 性质，有限制算子的像必相对紧，故紧。对于闭子空间 $Y\subset X$ 和在 $Y$ 中有限制的 $A\subset Y$，任意 $\varphi_n$ 在 $X^*$ 中弱星零，其限制在 $Y^*$ 中弱星零，故 $\sup_A|\varphi_n(x)|\to0$，证明在 $X$ 中有限制。若 $P:X\to Y$ 为有界投影且 $A$ 在 $X$ 中有限制，对任意弱星零 $\psi_n\in Y^*$，$P^*\psi_n$ 在 $X^*$ 中弱星零（其评价为 $\psi_n(Px)$），且在 $A$ 上等于原 $\psi_n$，故 $A$ 在 $Y$ 中有限制。没有有界投影时，后一证明一般不能通过逐个延拓来证明。
 
 </div>
 
@@ -6078,13 +6078,13 @@ $$
 
 <div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
 
-给 $\varphi\in(\ell^\infty)^*$，令 $\mu(A)=\varphi(\mathbf1_A)$，因有限个不交集的指标和是并集指标，$\mu$ 有限可加。对 $E$ 的有限分割 $(E_j)$，选择模不超过一的相位 $\alpha_j$ 使 $\alpha_j\mu(E_j)=|\mu(E_j)|$（零项任意），则 $\|\sum_j\alpha_j\mathbf1_{E_j}\|_\infty\le1$，所以 $\sum_j|\mu(E_j)|=|\varphi(\sum_j\alpha_j\mathbf1_{E_j})|\le\|\varphi\|$。取上确界得 $|\mu|(E)\le\|\varphi\|$，显然也有 $|\mu(E)|\le|\mu|(E)$。若 $E\subset F$，把 $E$ 的任意有限分割补上 $F\setminus E$ 便得 $F$ 的分割，绝对值和不减少，故变差非减。若 $E_1,\ldots,E_k$ 不交，对每个 $E_i$ 选接近其变差的分割，合并所有分割，得到统一上界 $\|\varphi\|$；再令逼近误差零便有 $\sum_{i=1}^k|\mu|(E_i)\le\|\varphi\|$。因 $k$ 任意，可知无限个不交集里仅有限个能发生某固定正变差以上的读数。
+给 $\varphi\in(\ell^\infty)^*$，令 $\mu(A)=\varphi(\mathbf1_A)$，因有限个两两不交集的指标函数之和是并集指标，$\mu$ 有限可加。对 $E$ 的有限分割 $(E_j)$，选择模不超过一的相位 $\alpha_j$ 使 $\alpha_j\mu(E_j)=|\mu(E_j)|$（零项可任取模不超过一的相位），则 $\|\sum_j\alpha_j\mathbf1_{E_j}\|_\infty\le1$，所以 $\sum_j|\mu(E_j)|=|\varphi(\sum_j\alpha_j\mathbf1_{E_j})|\le\|\varphi\|$。取上确界得 $|\mu|(E)\le\|\varphi\|$，显然也有 $|\mu(E)|\le|\mu|(E)$。若 $E\subset F$，把 $E$ 的任意有限分割补上 $F\setminus E$ 便得 $F$ 的分割，所得绝对值和不减少，故变差非减。若 $E_1,\ldots,E_k$ 不交，对每个 $E_i$ 选接近其变差的分割，合并所有分割，得到统一上界 $\|\varphi\|$；再令逼近误差零便有 $\sum_{i=1}^k|\mu|(E_i)\le\|\varphi\|$。因 $k$ 任意，可知任意无限不交集族中，变差不小于给定正阈值的集合至多有限个。
 
 </div>
 
 <div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
 
-若结论失败，存在 $\epsilon>0$，无限多个 $n$ 满足单点绝对值和超过 $\epsilon$。对前一坐标终点 $M_{j-1}$，利用 $\mu_n(\{k\})\to0$ 对每个固定 $k$ 成立，取严格增大的相应反例索引 $n_j$，使前 $M_{j-1}$ 个单点绝对值和小于 $\epsilon/4$。剩余绝对尾超过 $3\epsilon/4$；因绝对和有限且由有限部分和逼近，选 $M_j>M_{j-1}$ 使块 $F_j=(M_{j-1},M_j]$ 中的和超过 $\epsilon/2$。这样得到不交有限块。对复数 $z_k=\mu_{n_j}(\{k\})$，因 $|z_k|\le|\operatorname{Re}z_k|+|\operatorname{Im}z_k|$，四个符号分组的投影绝对和的最大者超过 $\epsilon/8$。选择这一组指标构成 $A_j$，由有限可加性，其集合读数的对应方向投影绝对值超过 $\epsilon/8$，故 $|\mu_{n_j}(A_j)|>\epsilon/8$。实数只需正、负符号两组，统一下界仍满足。
+若结论失败，存在 $\epsilon>0$，无限多个 $n$ 满足单点集合函数值的绝对和超过 $\epsilon$。对前一坐标终点 $M_{j-1}$，利用 $\mu_n(\{k\})\to0$ 对每个固定 $k$ 成立，取严格增大的相应满足反设的指标 $n_j$，使前 $M_{j-1}$ 个单点绝对值和小于 $\epsilon/4$。剩余尾项的绝对和超过 $3\epsilon/4$；因绝对和有限且由有限部分和逼近，选 $M_j>M_{j-1}$ 使块 $F_j=(M_{j-1},M_j]$ 中的和超过 $\epsilon/2$。这样得到不交有限块。对复数 $z_k=\mu_{n_j}(\{k\})$，因 $|z_k|\le|\operatorname{Re}z_k|+|\operatorname{Im}z_k|$，四个符号分组的投影绝对和的最大者超过 $\epsilon/8$。选择这一组指标构成 $A_j$，由有限可加性，其集合函数值的对应方向投影绝对值超过 $\epsilon/8$，故 $|\mu_{n_j}(A_j)|>\epsilon/8$。实数只需正、负符号两组，统一下界仍满足。
 
 </div>
 
@@ -6098,19 +6098,19 @@ $$
 |\mu_{n_{j_k}}(A)|>\delta-\delta/4-\delta/4=\delta/2.
 $$
 
-与固定集合 $A$ 的读数趋零矛盾，Phillips 引理得证。整个证明需要的只是有限可加性（选取块和三部分并集）及有限分割变差上界、非减性（控制未来并集）；从未使用可数可加性把最终读数化为无限系列。
+与固定集合 $A$ 的集合函数值趋零矛盾，Phillips 引理得证。整个证明需要的只是有限可加性（有限块估计及三部分并集）及有限分割变差上界、非减性（控制后续集合的并集）；从未使用可数可加性把最终集合函数值化为无限级数。
 
 </div>
 
 <div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
 
-令任意 $\varphi_n\rightharpoonup^*0$ 于 $(\ell^\infty)^*$，定义 $\mu_n(A)=\varphi_n(\mathbf1_A)$，则其对所有集合 $A$ 的读数趋零。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以第一题给它们的总变差一致有界。由 Phillips 引理，$\sum_j|\varphi_n(e_j)|=\sum_j|\mu_n(\{j\})|\to0$。特别 $\sup_j|\varphi_n(e_j)|\to0$；由于弱星零序列任意，集合 $E=\{e_j\}$ 在 $\ell^\infty$ 中有限制。但不同基向量间距离恒为一，故其非全有界、非相对紧。因此 $\ell^\infty$ 没有 GP 性质。
+令任意 $\varphi_n\rightharpoonup^*0$ 于 $(\ell^\infty)^*$，定义 $\mu_n(A)=\varphi_n(\mathbf1_A)$，则其对所有集合 $A$ 的集合函数值趋零。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以第一题给它们的总变差一致有界。由 Phillips 引理，$\sum_j|\varphi_n(e_j)|=\sum_j|\mu_n(\{j\})|\to0$。故 $\sup_j|\varphi_n(e_j)|\to0$；由于弱星零序列任意，集合 $E=\{e_j\}$ 在 $\ell^\infty$ 中有限制。但不同基向量间距离恒为一，故其不全有界，因而不相对紧。因此 $\ell^\infty$ 没有 GP 性质。
 
 </div>
 
 <div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
 
-在 $c_0$ 中，取对偶坐标泛函 $e_n^*\in\ell^1$，对每个固定 $x\in c_0$，$e_n^*(x)=x_n\to0$，故它弱星零。但 $\sup_{e_j\in E}|e_n^*(e_j)|=1$，所以同一个 $E$ 在 $c_0$ 中不是有限制集合。若有有界投影 $P:\ell^\infty\to c_0$，则 $P^*e_n^*$ 在 $(\ell^\infty)^*$ 中弱星零，因为对任意固定 $x\in\ell^\infty$，$e_n^*(Px)\to0$（$Px\in c_0$）。但 $Pe_j=e_j$，特别 $(P^*e_n^*)(e_n)=1$，与第四题的母空间有限制结论矛盾。因此 $c_0$ 在 $\ell^\infty$ 中无补。这里使用的反证不要求投影保序或范数为一，只要求有界且限制到子空间时为恒等。
+在 $c_0$ 中，取对偶坐标泛函 $e_n^*\in\ell^1$，对每个固定 $x\in c_0$，$e_n^*(x)=x_n\to0$，故它弱星零。但 $\sup_{e_j\in E}|e_n^*(e_j)|=1$，所以同一个 $E$ 在 $c_0$ 中不是有限制集合。若有有界投影 $P:\ell^\infty\to c_0$，则 $P^*e_n^*$ 在 $(\ell^\infty)^*$ 中弱星零，因为对任意固定 $x\in\ell^\infty$，$e_n^*(Px)\to0$（$Px\in c_0$）。但 $Pe_j=e_j$，特别 $(P^*e_n^*)(e_n)=1$，与第四题的原空间有限制结论矛盾。因此 $c_0$ 在 $\ell^\infty$ 中无补。这里使用的反证仅要求投影有界且在子空间上为恒等，不要求其保持序或范数为一。
 
 </div>
 
