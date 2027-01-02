@@ -8,7 +8,7 @@
 $$
 G=G_0\ \trianglerighteq\ G_1\ \trianglerighteq\ \cdots\ \trianglerighteq\ G_m=1
 $$
-为一条逐级正规列，其中 $G_{i+1}\triangleleft G_i$；不要求所有中间群都在 $G$ 中正规。允许写重复项，随后可以删掉平凡因子。若严格下降、每个商 $G_i/G_{i+1}$ 都是非平凡单群，就称组成列。单群的定义是不含非平凡真正规子群。
+为一条逐级正规列，其中 $G_{i+1}\triangleleft G_i$；不要求所有中间群都在 $G$ 中正规。允许写重复项，随后可以删掉平凡因子。若严格下降、每个商 $G_i/G_{i+1}$ 都是非平凡单群，就称组成列。单群的定义是非平凡且不含非平凡真正规子群的群。
 
 **引理 28.1（Zassenhaus 蝴蝶引理）。** 设 $A',A,B',B$ 为同一群的子群，$A'\triangleleft A$、$B'\triangleleft B$。则存在同构
 $$
