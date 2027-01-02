@@ -2629,7 +2629,7 @@ $$
 $$
 X=\begin{pmatrix}1&-2&-1\\4/3&5&-6\end{pmatrix}.
 $$
-由于所有差系数均非零，这不仅是一份解，而且是唯一解，符合定理 49.2 的谱分离判据。
+由于所有差系数均非零，这不仅是一个解，而且是唯一解，符合定理 49.2 的谱分离判据。
 
 </div>
 
@@ -2646,7 +2646,7 @@ $$
 
 <div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
 
-**49.3** 相应的逐槽差系数是
+**49.3** 相应的逐元素系数是
 $$
 \begin{pmatrix}0&-2\\1&-1\end{pmatrix}.
 $$
@@ -2654,7 +2654,7 @@ $$
 $$
 X=\begin{pmatrix}t&-1\\4&-6\end{pmatrix}\qquad(t\in\mathbb C).
 $$
-而 $C_2$ 的 $c_{11}=1$，第一个方程为 $0\cdot x_{11}=1$，故无解。共同特征值处的障碍与其他槽位能否求解没有冲突。
+而 $C_2$ 的 $c_{11}=1$，第一个方程为 $0\cdot x_{11}=1$，故无解。共同特征值对应的系数为零，此处的相容性条件独立于其他元素。
 
 </div>
 
@@ -2674,7 +2674,7 @@ $$
 $$
 \operatorname{tr}_2(YC)=y_1c_1,
 $$
-对所有 $y_1$ 均为零当且仅当 $c_1=0$。直接取 $X=(x_1,x_2)$，方程化为 $(0,-3x_2)=(c_1,c_2)$；相容时的全部解为 $X=(t,-c_2/3)$，$t\in\mathbb C$。它与迹判据完全一致。
+对所有 $y_1$ 均为零当且仅当 $c_1=0$。直接取 $X=(x_1,x_2)$，方程化为 $(0,-3x_2)=(c_1,c_2)$；相容时的全部解为 $X=(t,-c_2/3)$，$t\in\mathbb C$。它与迹判据一致。
 
 </div>
 
@@ -2682,7 +2682,7 @@ $$
 
 <div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
 
-**50.1** $A$ 的两个特征值互异，命题 50.4 要求右端两个对角元素都为零。$C_1$ 满足，且两个非对角槽的差系数分别为 $1-2=-1$、$2-1=1$，故
+**50.1** $A$ 的两个特征值互异，命题 50.4 要求右端两个对角元素都为零。$C_1$ 满足，且两个非对角元素的差系数分别为 $1-2=-1$、$2-1=1$，故
 $$
 X=\begin{pmatrix}u&-3\\4&v\end{pmatrix}
 \qquad(u,v\in\mathbb C)
@@ -2707,11 +2707,11 @@ $$
 
 <div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
 
-**50.3** 主对角线和为 $1-2+1=0$，第一条下副对角线和为 $4-4=0$，第二条下副对角线和为 $0$，三条均满足。取第一行为 $(0,0,0)$，由 (50.2) 求第二行为 $(1,2,3)$，第三行为 $(4,-1,7)$，故
+**50.3** 主对角线和为 $1-2+1=0$，第一条下对角线和为 $4-4=0$，第二条下对角线和为 $0$，三条均满足。取第一行为 $(0,0,0)$，由 (50.2) 求第二行为 $(1,2,3)$，第三行为 $(4,-1,7)$，故
 $$
 X=\begin{pmatrix}0&0&0\\1&2&3\\4&-1&7\end{pmatrix}.
 $$
-$NX$ 的三行分别为 $(1,2,3),(4,-1,7),(0,0,0)$，$XN$ 的三行分别为 $(0,0,0),(0,1,2),(0,4,-1)$；相减恰得题给 $C$。最后一行的三个方程也由对应副对角线零和保证。
+$NX$ 的三行分别为 $(1,2,3),(4,-1,7),(0,0,0)$，$XN$ 的三行分别为 $(0,0,0),(0,1,2),(0,4,-1)$；相减恰得题给 $C$。最后一行的三个方程也由相应下对角线元素之和为零所保证。
 
 </div>
 
@@ -2723,7 +2723,7 @@ $NX$ 的三行分别为 $(1,2,3),(4,-1,7),(0,0,0)$，$XN$ 的三行分别为 $(0
 
 <div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
 
-**50.5** 唯一特征值零的两个块长为二和一，所以交换子代数维数是 $2+1+1+1=5$。因此 $\dim\ker\operatorname{ad}_A=5$，整个三阶矩阵空间维数九，秩为 $9-5=4$。右端若通过完整迹条件，就有一份特解，全部解为该特解加上五维核，故仿射维数五。对于交换矩阵基 $Y_1,\ldots,Y_5$，任意其他交换矩阵均是它们的线性组合，$\operatorname{tr}(YC)$ 关于 $Y$ 线性，所以五个基迹条件全为零当且仅当全部交换矩阵的迹条件为零。
+**50.5** 唯一特征值零的两个块长为二和一，所以交换子代数维数是 $2+1+1+1=5$。因此 $\dim\ker\operatorname{ad}_A=5$，整个三阶矩阵空间维数九，秩为 $9-5=4$。若右端满足完整的迹条件，就有一个特解，全部解为该特解加上五维核，故仿射维数五。对于交换矩阵基 $Y_1,\ldots,Y_5$，任意其他交换矩阵均是它们的线性组合，$\operatorname{tr}(YC)$ 关于 $Y$ 线性，所以五个基迹条件全为零当且仅当全部交换矩阵的迹条件为零。
 
 </div>
 
@@ -2735,11 +2735,11 @@ $NX$ 的三行分别为 $(1,2,3),(4,-1,7),(0,0,0)$，$XN$ 的三行分别为 $(0
 $$
 P^2=\begin{pmatrix}1&2\\0&0\end{pmatrix}=P.
 $$
-对任意 $(x,y)^\mathsf T$，输出为 $(x+2y,0)^\mathsf T$。因此像为 $\operatorname{span}(e_1)$，而核方程为 $x+2y=0$，核为 $\operatorname{span}((-2,1)^\mathsf T)$。互补投影为
+任意向量 $(x,y)^\mathsf T$ 的像为 $(x+2y,0)^\mathsf T$。因此像为 $\operatorname{span}(e_1)$，而核方程为 $x+2y=0$，核为 $\operatorname{span}((-2,1)^\mathsf T)$。互补投影为
 $$
 I-P=\begin{pmatrix}0&-2\\0&1\end{pmatrix}.
 $$
-它的输出为 $y(-2,1)^\mathsf T$，像为原投影的核；它等于零当且仅当 $y=0$，故其核恰是原投影的像。由于像方向与核方向的内积为 $-2$，两空间不正交（等价地 $P^\mathsf T\ne P$），故它是斜投影而不是正交投影。
+其值为 $y(-2,1)^\mathsf T$，像为原投影的核；它等于零当且仅当 $y=0$，故其核恰是原投影的像。由于像方向与核方向的内积为 $-2$，两空间不正交（等价地 $P^\mathsf T\ne P$），故它是斜投影而不是正交投影。
 
 </div>
 
@@ -2750,29 +2750,29 @@ $$
 (a,b,c)^\mathsf T
 =(a-c,b-2c,0)^\mathsf T+c(1,2,1)^\mathsf T.
 $$
-第一项在 $U_0$，第二项在 $W_0$。斜投影取第一项，因此
+第一项属于 $U_0$，第二项属于 $W_0$。斜投影将原向量映为第一项，因此
 $$
 P=\begin{pmatrix}
 1&0&-1\\0&1&-2\\0&0&0
 \end{pmatrix}.
 $$
-额外核对：前两列说明 $P$ 在 $U_0$ 上恒等；乘 $(1,2,1)^\mathsf T$ 得零；因此它有指定的像和核，而且由互补分解唯一性可知没有别的投影满足这两个条件。
+验证：前两列说明 $P$ 在 $U_0$ 上恒等；乘 $(1,2,1)^\mathsf T$ 得零；因此它有指定的像和核，而且由互补分解唯一性可知满足这两个条件的投影唯一。
 
 </div>
 
 <div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
 
-**51.3** $V$ 的两个列向量分别为 $(1,0,-1)^\mathsf T$、$(0,1,-2)^\mathsf T$，与 $(1,2,1)^\mathsf T$ 的内积分别为 $1-1=0$ 和 $2-2=0$。它们由前两个坐标即知线性独立，因此张成二维空间 $W_0^\perp$。另一方面，
+**51.3** $V$ 的两个列向量分别为 $(1,0,-1)^\mathsf T$、$(0,1,-2)^\mathsf T$，与 $(1,2,1)^\mathsf T$ 的内积分别为 $1-1=0$ 和 $2-2=0$。它们由前两个坐标分量可知线性独立，因此张成二维空间 $W_0^\perp$。另一方面，
 $$
 U=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix},
 \qquad V^\mathsf TU=I_2.
 $$
-基框公式给
+由基矩阵公式得到
 $$
 P=UV^\mathsf T
 =\begin{pmatrix}1&0&-1\\0&1&-2\\0&0&0\end{pmatrix}.
 $$
-这和上一题从任意向量的互补分解直接得到的矩阵逐项相同。这两个计算没有要求 $V$ 的列正交或单位化，只用到了它们张成核的正交补且构成一组基。
+与上一题通过互补分解所得的矩阵相同。上述计算不要求 $V$ 的列正交或单位化，只用到了它们张成核的正交补且构成一组基。
 
 </div>
 
@@ -2783,12 +2783,12 @@ $$
 \|P\|_2=\sqrt{1+2^2}=\sqrt5,\qquad
 \|I-P\|_2=\sqrt5.
 $$
-第二个等式适用，因为两个互补投影都非零。为了给出取等输入，取
+第二个等式适用，因为两个互补投影都非零。为了给出达到算子范数的单位向量，取
 $$
 u=\frac{1}{\sqrt5}(1,2)^\mathsf T,
 \qquad Pu=(\sqrt5,0)^\mathsf T .
 $$
-于是 $\|u\|_2=1$，且 $\|Pu\|_2=\sqrt5$，达到上面算出的范数。直接从 $P^\mathsf TP=\begin{pmatrix}1&2\\2&4\end{pmatrix}$ 的最大特征值五同样可得到此向量，它是对应的单位特征向量。
+于是 $\|u\|_2=1$，且 $\|Pu\|_2=\sqrt5$，达到上述算子范数。直接从 $P^\mathsf TP=\begin{pmatrix}1&2\\2&4\end{pmatrix}$ 的最大特征值五同样可得到此向量，它是对应的单位特征向量。
 
 </div>
 
@@ -2800,7 +2800,7 @@ s(U,W_\theta)^2
 =\|e_1-\cos\theta\,v_\theta\|_2^2
 =1-\cos^2\theta=\sin^2\theta.
 $$
-题设区间内 $\sin\theta>0$，故 $s=\sin\theta$，距离公式给 $\|P_\theta\|_2=1/\sin\theta$。当 $\theta=\pi/2$，斜投影退化为范数一的正交投影；当 $\theta\to0^+$，分母趋于零而始终为正，故范数无界。注意 $\theta=0$ 时两子空间不再互补，不能直接把这一极限当作新的投影。
+题设区间内 $\sin\theta>0$，故 $s=\sin\theta$，距离公式给 $\|P_\theta\|_2=1/\sin\theta$。当 $\theta=\pi/2$，斜投影为范数一的正交投影；当 $\theta\to0^+$，分母趋于零而始终为正，故范数无界。注意 $\theta=0$ 时两子空间不再互补，此极限不对应互补分解所定义的投影。
 
 </div>
 
@@ -2813,7 +2813,7 @@ $$
 PQ=\operatorname{diag}(0,1,0),\qquad
 P+Q-PQ=I_3.
 $$
-乘积的像为 $\operatorname{span}(e_2)$，核为 $\operatorname{span}(e_1,e_3)$。另一方面，$\operatorname{ran}P=\operatorname{span}(e_1,e_2)$、$\operatorname{ran}Q=\operatorname{span}(e_2,e_3)$，故两个像相交恰为 $\operatorname{span}(e_2)$，其和是整个 $\mathbb R^3$。并空间投影为 $I_3$，像为整个空间，核为零，正是两核 $\operatorname{span}(e_3)$ 和 $\operatorname{span}(e_1)$ 的交。这同时核验了两个交换投影的像与核公式。
+乘积的像为 $\operatorname{span}(e_2)$，核为 $\operatorname{span}(e_1,e_3)$。另一方面，$\operatorname{ran}P=\operatorname{span}(e_1,e_2)$、$\operatorname{ran}Q=\operatorname{span}(e_2,e_3)$，故两个像相交恰为 $\operatorname{span}(e_2)$，其和是整个 $\mathbb R^3$。和空间投影为 $I_3$，像为整个空间，核为零，正是两核 $\operatorname{span}(e_3)$ 和 $\operatorname{span}(e_1)$ 的交。这同时核验了两个交换投影的像与核公式。
 
 </div>
 
@@ -2828,7 +2828,7 @@ E_{01}&=\operatorname{diag}(0,0,1),&
 E_{00}&=0.
 \end{aligned}
 $$
-前三者的像依次为 $\operatorname{span}(e_2)$、$\operatorname{span}(e_1)$、$\operatorname{span}(e_3)$，且第四个共同分量为零。它们相加在每个对角位置恰出现一次一，所以总和为 $I_3$。同时可直接看出不同标记的对角支持互不重叠，故相应乘积为零。这表明空间被分成三个一维联合分量，其中在 $e_1$ 方向只有 $P$ 保留，在 $e_3$ 方向只有 $Q$ 保留，在 $e_2$ 方向两者均保留。
+前三者的像依次为 $\operatorname{span}(e_2)$、$\operatorname{span}(e_1)$、$\operatorname{span}(e_3)$，且第四个共同分量为零。它们相加在每个对角位置恰出现一次一，所以总和为 $I_3$。同时可直接看出不同标记的非零对角元素的位置互不重叠，故相应乘积为零。由此得到空间的直和分解，其分量为三个一维联合分量，其中在 $e_1$ 方向上仅 $P$ 为恒等，在 $e_3$ 方向上仅 $Q$ 为恒等，在 $e_2$ 方向上二者均为恒等。
 
 </div>
 
@@ -2839,7 +2839,7 @@ $$
 P=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
 Q=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}.
 $$
-第二个式子由单位向量 $(1,1)^\mathsf T/\sqrt2$ 与其转置的外积得到。乘法给
+第二个式子由单位向量 $(1,1)^\mathsf T/\sqrt2$ 与其转置的外积得到。计算得
 $$
 PQ=\frac12\begin{pmatrix}1&1\\0&0\end{pmatrix},\qquad
 QP=\frac12\begin{pmatrix}1&0\\1&0\end{pmatrix}.
@@ -2849,7 +2849,7 @@ $$
 (PQ)^2=\frac14\begin{pmatrix}1&1\\0&0\end{pmatrix}
 =\frac12PQ\ne PQ.
 $$
-所以乘积并不幂等。这既是一项直接的计算，也与定理 52.4 的反方向相符；即使两个因子都是正交投影，其任意次序的乘积也未必仍是投影。
+所以乘积并不幂等。这与定理 52.4 的反向蕴涵一致；即使两个因子都是正交投影，其乘积也未必仍是投影。
 
 </div>
 
@@ -2860,23 +2860,23 @@ $$
 PQ=\begin{pmatrix}1&1\\0&0\end{pmatrix}=Q,\qquad
 QP=\begin{pmatrix}1&0\\0&0\end{pmatrix}=P.
 $$
-因此两个乘积都幂等，但彼此不同，不满足交换性。另一方面，$P+Q=\begin{pmatrix}2&1\\0&0\end{pmatrix}$，其平方为 $\begin{pmatrix}4&2\\0&0\end{pmatrix}=2(P+Q)$，所以和不幂等。这里 $Q^\mathsf T\ne Q$：虽然 $Q$ 是沿指定核到像的线性投影，它并不是正交投影。定理 52.4 要求两个因子都是正交投影，这个前提在本题中缺失，所以没有矛盾。
+因此两个乘积都幂等，但彼此不同，不满足交换性。另一方面，$P+Q=\begin{pmatrix}2&1\\0&0\end{pmatrix}$，其平方为 $\begin{pmatrix}4&2\\0&0\end{pmatrix}=2(P+Q)$，所以和不幂等。这里 $Q^\mathsf T\ne Q$：虽然 $Q$ 是沿指定核到像的线性投影，它不是正交投影。定理 52.4 要求两个因子都是正交投影，这个前提在本题中缺失，故不适用该定理。
 
 </div>
 
 <div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
 
-**52.5** 差为 $P-Q=\begin{pmatrix}0&-1/2\\0&0\end{pmatrix}$，把 $(x,y)^\mathsf T$ 送到 $(-y/2,0)^\mathsf T$。所以它的范数为 $1/2$，在单位向量 $e_2$ 上取到。由公式
+**52.5** 差为 $P-Q=\begin{pmatrix}0&-1/2\\0&0\end{pmatrix}$，将 $(x,y)^\mathsf T$ 映至 $(-y/2,0)^\mathsf T$。所以它的范数为 $1/2$，在单位向量 $e_2$ 上取到。由公式
 $$
 T=QP+(I-Q)(I-P)
 =\begin{pmatrix}1&-1/2\\0&1\end{pmatrix}.
 $$
-其行列式为一，故可逆。分别乘法给
+其行列式为一，故可逆。分别计算得
 $$
 TP=\begin{pmatrix}1&0\\0&0\end{pmatrix}
 =QT.
 $$
-所以 $Q=TPT^{-1}$。两矩阵相似，秩相等；也可直接观察到两者的像都是 $\operatorname{span}(e_1)$，故秩均为一。此例中斜投影的核与正交投影的核不同，正说明近邻判据不要求两个投影本身相同。
+所以 $Q=TPT^{-1}$。两矩阵相似，秩相等；也可直接观察到两者的像都是 $\operatorname{span}(e_1)$，故秩均为一。此例中斜投影的核与正交投影的核不同，表明范数差的条件不要求两个投影相同。
 
 </div>
 
@@ -2884,7 +2884,7 @@ $$
 
 <div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
 
-**53.1** $A$ 的两个非零对角元素给出秩二，核为 $\operatorname{span}(e_2)$。把 $B$ 的列记为 $b_1=(1,1,0)^\mathsf T,b_2=(1,0,1)^\mathsf T,b_3=(0,1,-1)^\mathsf T$，则 $b_3=b_1-b_2$，而 $b_1,b_2$ 线性独立（其后两个坐标分别为 $(1,0),(0,1)$），故 $B$ 也秩二。任意像向量形如 $(s+t,s,t)^\mathsf T$。若此向量在 $\ker A$ 中，则 $s+t=0,t=0$，所以 $s=t=0$。交空间为零，按损失公式 $\operatorname{rank}(AB)=2$。直接计算
+**53.1** $A$ 的两个非零对角元素给出秩二，核为 $\operatorname{span}(e_2)$。把 $B$ 的列记为 $b_1=(1,1,0)^\mathsf T,b_2=(1,0,1)^\mathsf T,b_3=(0,1,-1)^\mathsf T$，则 $b_3=b_1-b_2$，而 $b_1,b_2$ 线性独立（其后两个坐标分量分别为 $(1,0),(0,1)$），故 $B$ 的秩也为二。像空间中任一向量形如 $(s+t,s,t)^\mathsf T$。若此向量在 $\ker A$ 中，则 $s+t=0,t=0$，所以 $s=t=0$。交空间为零，由复合秩公式 $\operatorname{rank}(AB)=2$。直接计算
 $$
 AB=\begin{pmatrix}1&1&0\\0&0&0\\0&1&-1\end{pmatrix},
 $$
@@ -2900,7 +2900,7 @@ B_0=\operatorname{diag}(0,0,1,1),\quad
 B_1=\operatorname{diag}(1,0,1,0),\quad
 B_2=\operatorname{diag}(1,1,0,0).
 $$
-用 $A$ 左乘，只保留前两行，因此对应的乘积分别为零矩阵、$\operatorname{diag}(1,0,0,0)$ 和 $A$，其秩依次为零、一、二。此时 $a=b=2,n=4$，Sylvester 界是 $0\le\operatorname{rank}(AB)\le2$，所以这三个构造实现了界内所有整数值。从几何上看，三个 $B$ 的像分别有二、一、零个独立方向落在 $\ker A=\operatorname{span}(e_3,e_4)$，因此损失维数正好依次为二、一、零。
+用 $A$ 左乘使后两行置零，因此对应的乘积分别为零矩阵、$\operatorname{diag}(1,0,0,0)$ 和 $A$，其秩依次为零、一、二。此时 $a=b=2,n=4$，Sylvester 界是 $0\le\operatorname{rank}(AB)\le2$，故这三个例子实现了界内所有整数秩值。三个 $B$ 的像与 $\ker A=\operatorname{span}(e_3,e_4)$ 的交空间维数分别为二、一、零，即相应的秩损失。
 
 </div>
 
@@ -2911,7 +2911,7 @@ $$
 \operatorname{ran}B\cap\ker A=\operatorname{span}(e_2),\qquad
 \operatorname{ran}(BC)\cap\ker A=\{0\}.
 $$
-若换成 $C'=\operatorname{diag}(0,1,0)$，则 $BC'=C'$ 秩一，而 $ABC'=0$，故两侧均为二，取得等号。因为这次 $\operatorname{ran}(BC')=\operatorname{span}(e_2)$，它与 $\ker A$ 的交也等于 $\operatorname{span}(e_2)$，两个交空间完全一致，恰与正文给出的等号判据吻合。
+若换成 $C'=\operatorname{diag}(0,1,0)$，则 $BC'=C'$ 秩一，而 $ABC'=0$，故两侧均为二，等号成立。因为这次 $\operatorname{ran}(BC')=\operatorname{span}(e_2)$，它与 $\ker A$ 的交也等于 $\operatorname{span}(e_2)$，两个交空间一致，符合正文的等号条件。
 
 </div>
 
@@ -2940,7 +2940,7 @@ $$
 (FS)(S^{-1}G)
 =\begin{pmatrix}1&2&0\\0&1&1\\1&3&1\end{pmatrix}=M.
 $$
-亦可由乘法结合律立刻看出 $FSS^{-1}G=FG$。换基把第一组基框的第二列替换为原来两列之和，并相应改变用于表示每个输出的坐标。原映射、其像空间与秩均不改变，中间空间仍为二维；改变的只是这两个独立输出方向的坐标描述。
+亦可由乘法结合律立刻看出 $FSS^{-1}G=FG$。换基把原基矩阵的第二列替换为原来两列之和，并相应改变各列向量在像空间基下的坐标。原映射、其像空间与秩均不改变，中间空间仍为二维；仅改变中间空间的坐标表示。
 
 </div>
 
@@ -2953,12 +2953,12 @@ $$
 S=\begin{pmatrix}1&3\\2&1\end{pmatrix},\qquad
 S^{-1}=\frac15\begin{pmatrix}-1&3\\2&-1\end{pmatrix}.
 $$
-其逆的两行作用到标准坐标向量上，恰读出在 $(v_1,v_2)$ 中的两个坐标，所以对偶基为
+其逆的两行作为线性泛函，给出在 $(v_1,v_2)$ 中的两个坐标分量，所以对偶基为
 $$
 v^1(x,y)=\frac{-x+3y}{5},\qquad
 v^2(x,y)=\frac{2x-y}{5}.
 $$
-直接代入 $v_1,v_2$ 可得 $v^i(v_j)=\delta_{ij}$。对 $\varphi(x,y)=2x+y$，其对偶基系数恰为两次评价 $\varphi(v_1)=4$、$\varphi(v_2)=7$，故 $\varphi=4v^1+7v^2$。展开右侧确为 $(10x+5y)/5=2x+y$，验证唯一的对偶坐标表达。
+直接代入 $v_1,v_2$ 可得 $v^i(v_j)=\delta_{ij}$。对 $\varphi(x,y)=2x+y$，对偶基展开的系数为求值 $\varphi(v_1)=4$、$\varphi(v_2)=7$，故 $\varphi=4v^1+7v^2$。展开右侧确为 $(10x+5y)/5=2x+y$，验证唯一的对偶坐标表达。
 
 </div>
 
@@ -2968,11 +2968,11 @@ $$
 $$
 (U^\circ)_\circ=\{(x,y,z)^\mathsf T:x-y+z=0\}.
 $$
-此方程等价于 $y=x+z$，故任意点写作
+此方程等价于 $y=x+z$，故任意满足条件的向量可写为
 $$
 (x,x+z,z)^\mathsf T=x(1,1,0)^\mathsf T+z(0,1,1)^\mathsf T\in U.
 $$
-反之 $U$ 内的任何这种线性组合均满足方程，因此两空间相等。这也核对了二维子空间与一个独立齐次约束之间的关系。
+反之 $U$ 内的任何这种线性组合均满足方程，因此两空间相等，故该二维子空间由一个非零线性泛函的核刻画。
 
 </div>
 
@@ -2987,7 +2987,7 @@ $$
 (U+W)^\circ=\{0\},\qquad
 (U\cap W)^\circ=\operatorname{span}(e^1,e^3).
 $$
-对偶空间中的 $e^1,e^3$ 线性独立，故 $U^\circ\cap W^\circ=\{0\}$、$U^\circ+W^\circ=\operatorname{span}(e^1,e^3)$，与上面两个湮灭子完全对应。原先的求和操作变成对偶中的相交，原先的相交操作则变成求和，体现了集合包含关系方向的反转。
+对偶空间中的 $e^1,e^3$ 线性独立，故 $U^\circ\cap W^\circ=\{0\}$、$U^\circ+W^\circ=\operatorname{span}(e^1,e^3)$，与上述两个湮灭子一致。取湮灭子交换子空间的和与交，并反转包含关系。
 
 </div>
 
@@ -2997,22 +2997,22 @@ $$
 $$
 \begin{pmatrix}1&2\\2&4\\3&6\end{pmatrix}.
 $$
-把 $\mathbb R^2$ 的对偶坐标记为 $(s,t)$，它被送到 $(s+2t)(1,2,3)^\mathsf T$。故 $\operatorname{ran}A^\vee=\operatorname{span}(e^1+2e^2+3e^3)$，而 $\ker A^\vee=\operatorname{span}(-2f^1+f^2)$，其中 $e^i,f^i$ 分别为两空间的标准对偶基。另一方面，
+把 $\mathbb R^2$ 的对偶坐标记为 $(s,t)$，相应对偶泛函的像为 $(s+2t)(1,2,3)^\mathsf T$。故 $\operatorname{ran}A^\vee=\operatorname{span}(e^1+2e^2+3e^3)$，而 $\ker A^\vee=\operatorname{span}(-2f^1+f^2)$，其中 $e^i,f^i$ 分别为两空间的标准对偶基。另一方面，
 $$
 \ker A=\{(x,y,z):x+2y+3z=0\},\quad
 \operatorname{ran}A=\operatorname{span}((1,2)^\mathsf T).
 $$
-$\ker A$ 为一个二维超平面，定义它的非零泛函 $e^1+2e^2+3e^3$ 张成整个一维湮灭子；$\operatorname{ran}A$ 的湮灭子由 $s+2t=0$ 刻画，恰为 $\operatorname{span}(-2f^1+f^2)$。因此两条像核对偶公式均得到直接核对。
+$\ker A$ 为一个二维超平面，确定此超平面的非零泛函 $e^1+2e^2+3e^3$ 张成整个一维湮灭子；$\operatorname{ran}A$ 的湮灭子由 $s+2t=0$ 刻画，恰为 $\operatorname{span}(-2f^1+f^2)$。因此两条像核对偶公式均得到直接核对。
 
 </div>
 
 <div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
 
-**54.5** 线性泛函 $\varphi(x,y)=ax+by$ 能在商空间上有良好定义当且仅当它在 $U$ 上恒为零，即 $a+b=0$。所以全体可下降的泛函形如 $\varphi(x,y)=a(x-y)$。商空间与 $\mathbb R$ 的同构可取
+**54.5** 线性泛函 $\varphi(x,y)=ax+by$ 可在商空间上良定义当且仅当它在 $U$ 上恒为零，即 $a+b=0$。所以全体可下降的泛函形如 $\varphi(x,y)=a(x-y)$。商空间与 $\mathbb R$ 的同构可取
 $$
 \lambda((x,y)+U)=x-y .
 $$
-添加同一个 $(t,t)$ 到代表元不改变这个值；若值为零则 $(x,y)\in U$，故单射；任意实数 $c$ 是 $(c,0)+U$ 的像，故满射。对 $\rho(t,t)=t$，两个可选延拓是 $\varphi_1(x,y)=x$、$\varphi_2(x,y)=y$。它们在 $U$ 上都给 $t$，而差 $\varphi_1-\varphi_2$ 为 $x-y$，属于 $U^\circ$。所以两种延拓对应同一个 $V^*/U^\circ$ 元素。
+添加任意 $(t,t)$ 到代表元不改变这个值；若值为零则 $(x,y)\in U$，故单射；任意实数 $c$ 是 $(c,0)+U$ 的像，故满射。对 $\rho(t,t)=t$，两个可选延拓是 $\varphi_1(x,y)=x$、$\varphi_2(x,y)=y$。它们在 $U$ 上均取值 $t$，而差 $\varphi_1-\varphi_2$ 为 $x-y$，属于 $U^\circ$。因此两个延拓确定同一个 $V^*/U^\circ$ 元素。
 
 </div>
 
