@@ -2024,11 +2024,11 @@ $$
 
 <div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
 
-**37.2** 取 $A=2,B=1,C=3,D=4$，补为 $S=5/2$，第二块方程化为
+**37.2** 取 $A=2,B=1,C=3,D=4$，补为 $S=5/2$，消元所得方程为
 $$
 \frac52y=10-3\cdot\frac52=\frac52 .
 $$
-所以 $y=1$，由第一块方程恢复 $x=(5-y)/2=2$。代回原两方程分别有 $2x+y=4+1=5$、$3x+4y=6+4=10$，均满足。$S$ 非零也表明这个小系统及原系统的解均唯一。
+所以 $y=1$，由第一块方程求得 $x=(5-y)/2=2$。代入原方程组得到 $2x+y=4+1=5$、$3x+4y=6+4=10$，均满足。$S$ 非零也表明辅助系统与原系统均具有唯一解。
 
 </div>
 
@@ -2038,19 +2038,19 @@ $$
 $$
 S=3-1\cdot(-1/2)\cdot1=7/2>0 .
 $$
-于是 $A$ 的惯性为 $(0,1,0)$，$S$ 的为 $(1,0,0)$；由命题 37.4，$H$ 的惯性为 $(1,1,0)$。固定第二变量 $y$，二次型 $-2x^2+2xy+3y^2$ 在 $|x|\to\infty$ 时趋于负无穷。虽然按消元得到的临界点 $x=y/2$ 确实存在，它对应的是关于 $x$ 的最大值而非最小值。
+于是 $A$ 的惯性为 $(0,1,0)$，$S$ 的为 $(1,0,0)$；由命题 37.4，$H$ 的惯性为 $(1,1,0)$。固定第二变量 $y$，二次型 $-2x^2+2xy+3y^2$ 在 $|x|\to\infty$ 时趋于负无穷。消元所得临界点 $x=y/2$ 存在，但它对应关于 $x$ 的最大值而非最小值。
 
 </div>
 
 <div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
 
-**37.4** $A^\dagger=\operatorname{diag}(1/2,0)$，且 $A^\dagger B=(1,0)^\mathsf T$。$B$ 的值域包含在 $A$ 的值域 $\operatorname{span}(e_1)$ 中，补为 $S_\dagger=3-2=1$，故定理 37.5 给整体半正定、秩为 $1+1=2$。整个矩阵为 $\begin{pmatrix}2&0&2\\0&0&0\\2&0&3\end{pmatrix}$，核恰为 $\operatorname{span}(e_2)$：固定非零的第一、第三坐标组成的子块行列式 $6-4=2$，故不能贡献额外核向量。虽然主块 $A$ 奇异，但合同矩阵是单位块三角矩阵，仍可逆；值域条件保证交叉块被严格消去。
+**37.4** $A^\dagger=\operatorname{diag}(1/2,0)$，且 $A^\dagger B=(1,0)^\mathsf T$。$B$ 的值域包含在 $A$ 的值域 $\operatorname{span}(e_1)$ 中，补为 $S_\dagger=3-2=1$，故定理 37.5 表明全矩阵半正定、秩为 $1+1=2$。整个矩阵为 $\begin{pmatrix}2&0&2\\0&0&0\\2&0&3\end{pmatrix}$，核恰为 $\operatorname{span}(e_2)$：第一、第三坐标对应的主子矩阵的行列式 $6-4=2$，故该主子矩阵非奇异，不产生其他核方向。虽然主块 $A$ 奇异，但合同矩阵是单位块三角矩阵，仍可逆；值域条件保证合同消元后交叉块为零。
 
 </div>
 
 <div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
 
-**37.5** $A^\dagger B=0$，故形式上的补为 $S_\dagger=3$。然而 $\operatorname{ran}B=\operatorname{span}(e_2)$ 不包含于 $\operatorname{ran}A=\operatorname{span}(e_1)$，定理 37.5 的第二项失败。具体固定 $y=1$ 并取第一组变量 $x=(0,t)^\mathsf T$，二次型为 $x^\mathsf T A x+2x^\mathsf T B+D=2t+3$，当 $t\to-\infty$ 时无下界，所以矩阵不是半正定。这说明仅计算伪逆补而不核对值域，会把一个甚至无法作有限最小化的二次型误判为半正定。
+**37.5** $A^\dagger B=0$，故形式上的补为 $S_\dagger=3$。然而 $\operatorname{ran}B=\operatorname{span}(e_2)$ 不包含于 $\operatorname{ran}A=\operatorname{span}(e_1)$，不满足定理 37.5 的值域条件。具体固定 $y=1$ 并取第一组变量 $x=(0,t)^\mathsf T$，二次型为 $x^\mathsf T A x+2x^\mathsf T B+D=2t+3$，当 $t\to-\infty$ 时无下界，所以矩阵不是半正定。这说明仅计算伪逆补而不核对值域，可能错误判断二次型的半正定性，甚至错误认为其最小值有限。
 
 </div>
 
@@ -2062,7 +2062,7 @@ $$
 $$
 I_3+UV=\begin{pmatrix}3&0&1\\4&1&2\\6&0&4\end{pmatrix}.
 $$
-按第二列展开，唯一非零项是中间的 $1$，所以行列式为 $3\cdot4-1\cdot6=6$，与小矩阵的标量行列式完全一致。
+按第二列展开，该列唯一非零元为 $1$，所以行列式为 $3\cdot4-1\cdot6=6$，与相应的一阶矩阵行列式完全一致。
 
 </div>
 
@@ -2075,13 +2075,13 @@ $$
 -\frac6{11}\begin{pmatrix}1/4&1/6\\1/6&1/9\end{pmatrix}
 =\frac1{11}\begin{pmatrix}4&-1\\-1&3\end{pmatrix}.
 $$
-更新矩阵为 $\begin{pmatrix}3&1\\1&4\end{pmatrix}$，与右边乘积为 $\frac1{11}\begin{pmatrix}11&0\\0&11\end{pmatrix}=I_2$，验证正确。
+更新矩阵为 $\begin{pmatrix}3&1\\1&4\end{pmatrix}$，与所求逆矩阵的乘积为 $\frac1{11}\begin{pmatrix}11&0\\0&11\end{pmatrix}=I_2$，验证正确。
 
 </div>
 
 <div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
 
-**38.3** $s=1+v^\mathsf T u=1-1=0$。对 $b=(0,2)^\mathsf T$，$v^\mathsf Tb=0$，所以小系统是 $0\cdot y=0$，任取 $y\in\mathbb R$。恢复得 $x=b-uy=(-y,2)^\mathsf T$，即全部解 $(t,2)^\mathsf T$，$t\in\mathbb R$。对 $b=(1,2)^\mathsf T$，小系统右端 $v^\mathsf Tb=-1$，方程 $0\cdot y=-1$ 无解，因此原系统也无解。直接检查更新矩阵 $\operatorname{diag}(0,1)$ 的方程，结论一致。
+**38.3** $s=1+v^\mathsf T u=1-1=0$。对 $b=(0,2)^\mathsf T$，$v^\mathsf Tb=0$，所以小系统是 $0\cdot y=0$，任取 $y\in\mathbb R$。由逆对应式得 $x=b-uy=(-y,2)^\mathsf T$，即全部解 $(t,2)^\mathsf T$，$t\in\mathbb R$。对 $b=(1,2)^\mathsf T$，小系统右端 $v^\mathsf Tb=-1$，方程 $0\cdot y=-1$ 无解，因此原系统也无解。直接检查更新矩阵 $\operatorname{diag}(0,1)$ 的方程，结论一致。
 
 </div>
 
@@ -2091,17 +2091,17 @@ $$
 $$
 S=I_2+VU=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
 $$
-所以 $\det(A+UV)=0$，$\operatorname{rank}(A+UV)=3-2+1=2$。小矩阵核为 $\operatorname{span}((1,0)^\mathsf T)$，若取 $y=(t,0)^\mathsf T$，原核向量恢复为 $-Uy=(-t,0,0)^\mathsf T$，构成 $\operatorname{span}(e_1)$。对这个 $x$ 再算 $Vx=(t,0)^\mathsf T=y$，验证互逆。直接相加得全矩阵 $\begin{pmatrix}0&0&1\\0&1&2\\0&0&1\end{pmatrix}$，与秩、核及行列式结论相符。
+所以 $\det(A+UV)=0$，$\operatorname{rank}(A+UV)=3-2+1=2$。辅助矩阵的核为 $\operatorname{span}((1,0)^\mathsf T)$，若取 $y=(t,0)^\mathsf T$，相应原矩阵的核向量为 $-Uy=(-t,0,0)^\mathsf T$，构成 $\operatorname{span}(e_1)$。再计算相应的 $x$ 的像 $Vx=(t,0)^\mathsf T=y$，验证两映射互逆。直接计算得更新后的矩阵 $\begin{pmatrix}0&0&1\\0&1&2\\0&0&1\end{pmatrix}$，与秩、核及行列式结论相符。
 
 </div>
 
 <div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
 
-**38.5** 不对 $C$ 取逆，将 $UC=C$ 作为原公式中的左更新因子，右更新因子仍为 $I_2$，故
+**38.5** 无需计算 $C$ 的逆，将 $UC=C$ 作为原公式中的左更新因子，右更新因子仍为 $I_2$，故
 $$
 S=I_2+C=\operatorname{diag}(2,1).
 $$
-它可逆，代入原公式得到 $I_2-C(I_2+C)^{-1}=\operatorname{diag}(1/2,1)$，正是 $(I_2+C)^{-1}$。若改用中间块形式 $A^{-1}-A^{-1}U(C^{-1}+VA^{-1}U)^{-1}VA^{-1}$，其中 $C^{-1}$ 不存在，不能直接应用。中间块奇异只妨碍这个改写，不妨碍原低秩更新及实际方阵的可逆性。
+它可逆，代入原公式得到 $I_2-C(I_2+C)^{-1}=\operatorname{diag}(1/2,1)$，正是 $(I_2+C)^{-1}$。若改用中间块形式 $A^{-1}-A^{-1}U(C^{-1}+VA^{-1}U)^{-1}VA^{-1}$，其中 $C^{-1}$ 不存在，不能直接应用。中间块的奇异性使含其逆的改写无法使用，但不影响此处低秩更新公式的适用性及更新矩阵的可逆性。
 
 </div>
 
@@ -2109,17 +2109,17 @@ $$
 
 <div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
 
-**39.1** 直接乘法给
+**39.1** 直接相乘得
 $$
 AB=BA=\begin{pmatrix}2&2&0\\2&2&0\\0&0&20\end{pmatrix}.
 $$
-在依次为 $(e_1+e_2)/\sqrt2,(e_1-e_2)/\sqrt2,e_3$ 的正交单位基中，$A$ 在前两方向均有特征值 $2$，第三方向特征值 $5$；$B$ 在三个方向依次有特征值 $2,0,4$。因此两个对角表示分别为 $\operatorname{diag}(2,2,5)$、$\operatorname{diag}(2,0,4)$。这也直接核实所给基确为共同特征基。
+在依次为 $(e_1+e_2)/\sqrt2,(e_1-e_2)/\sqrt2,e_3$ 的标准正交基中，$A$ 在前两方向均有特征值 $2$，第三方向特征值 $5$；$B$ 在三个方向依次有特征值 $2,0,4$。因此两个对角表示分别为 $\operatorname{diag}(2,2,5)$、$\operatorname{diag}(2,0,4)$。由此验证该基为共同特征基。
 
 </div>
 
 <div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
 
-**39.2** 在 $A$ 的特征值 $1$ 对应的第一坐标及第二坐标的混合方向上需注意：题设 $A=\operatorname{diag}(1,1,2)$，所以前两个坐标属于同一二维特征空间，$B$ 在其中交换 $e_1,e_2$。它给方向 $e_1+e_2$ 的特征值 $1$ 与 $e_1-e_2$ 的特征值 $-1$；第三个方向 $e_3$ 的特征值为 $3$。因此共同特征值组和空间为
+**39.2** 由于 $A$ 的特征值 $1$ 对应于前两个坐标方向，而 $A=\operatorname{diag}(1,1,2)$，故这两个方向张成同一个二维特征空间，$B$ 在其中交换 $e_1,e_2$。相应特征方向为 $e_1+e_2$ （特征值 $1$）及 $e_1-e_2$ （特征值 $-1$）；第三个方向 $e_3$ 的特征值为 $3$。因此共同特征值组和空间为
 $$
 (1,1):\operatorname{span}(e_1+e_2),\qquad
 (1,-1):\operatorname{span}(e_1-e_2),\qquad
@@ -2140,7 +2140,7 @@ $$
 P_{B,3}=4I-B=\operatorname{diag}(1,1,0),\quad
 P_{B,4}=B-3I=\operatorname{diag}(0,0,1).
 $$
-按相同标记乘积，$P_{(2,3)}=(A-I)(4I-B)=\operatorname{diag}(0,1,0)$，像为 $\operatorname{span}(e_2)$；$P_{(1,4)}=(2I-A)(B-3I)=0$，像为零空间。故组合 $(1,4)$ 虽来自两单算子的谱，却不是实际共同特征值组。
+将相应标记的单算子投影相乘，$P_{(2,3)}=(A-I)(4I-B)=\operatorname{diag}(0,1,0)$，值域为 $\operatorname{span}(e_2)$；$P_{(1,4)}=(2I-A)(B-3I)=0$，值域为零空间。故组合 $(1,4)$ 虽来自两单算子的谱，却不是实际联合特征值组。
 
 </div>
 
@@ -2151,13 +2151,13 @@ $$
 AB=\begin{pmatrix}0&1\\2&0\end{pmatrix},
 \qquad BA=\begin{pmatrix}0&2\\1&0\end{pmatrix},
 $$
-二者不同。若存在共同特征基，两者在该基下均为对角矩阵，因此必交换，与上述计算矛盾。因此不仅没有共同正交单位基，甚至没有任意共同特征基。分别可正交对角化的事实来自实谱定理，并不意味着共同对角化。
+二者不同。若存在共同特征基，两者在该基下均为对角矩阵，因此必交换，与上述计算矛盾。故不存在共同特征基，特别地也不存在共同标准正交特征基。分别可正交对角化的事实来自实谱定理，并不意味着共同对角化。
 
 </div>
 
 <div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
 
-**39.5** 恒等矩阵与所有矩阵交换，且 $N(I+N)=N+N^2=(I+N)N=N$，所以这三者两两交换。它们在标准基分别为恒等、严格上三角和单位上三角矩阵，已共同三角化。$N$ 是非零幂零矩阵，唯一特征值为零，但其核只有一维；若可对角化，就会相似于零对角矩阵，变成零算子，矛盾。故不可能有共同特征基。这个例子满足定理 39.7 的交换条件和结论，但不满足定理 39.3 所要求每个算子可对角化的前提。
+**39.5** 恒等矩阵与所有矩阵交换，且 $N(I+N)=N+N^2=(I+N)N=N$，所以这三者两两交换。它们在标准基分别为恒等、严格上三角和单位上三角矩阵，已共同三角化。$N$ 是非零幂零矩阵，唯一特征值为零，但其核只有一维；若可对角化，就会相似于零对角矩阵，变成零算子，矛盾。故不可能有共同特征基。该例满足定理 39.7 的交换条件和结论，但不满足定理 39.3 所要求每个算子可对角化的前提。
 
 </div>
 
@@ -2169,7 +2169,7 @@ $$
 $$
 H=B^{-1/2}AB^{-1/2}=\operatorname{diag}(2,3).
 $$
-广义特征值为 $2,3$，相应 $B$-正交单位基为 $x_1=e_1,x_2=e_2/\sqrt3$。直接有 $Ax_1=2Bx_1,Ax_2=3Bx_2$，且 $x_i^\mathsf T Bx_j=\delta_{ij}$。普通特征值是 $A$ 的 $2,9$；第二个普通特征值经 $B$ 的第二方向长度权重 $3$ 调整成广义特征值 $3$。
+广义特征值为 $2,3$，相应 $B$-标准正交基为 $x_1=e_1,x_2=e_2/\sqrt3$。直接有 $Ax_1=2Bx_1,Ax_2=3Bx_2$，且 $x_i^\mathsf T Bx_j=\delta_{ij}$。普通特征值是 $A$ 的 $2,9$；第二坐标方向对应于普通特征值，经 $B$ 的度量系数 $3$ 缩放，相应广义特征值为 $3$。
 
 </div>
 
@@ -2180,18 +2180,18 @@ $$
 Ax_1=(1,-2)^\mathsf T/\sqrt2=Bx_1,\qquad
 Ax_2=(3,6)^\mathsf T/\sqrt2=3Bx_2.
 $$
-两个 $B$-范数平方均为 $(1+4/4)/2=1$，交内积为 $(1-4/4)/2=0$。同时
+两向量的 $B$-范数平方均为 $(1+4/4)/2=1$，相互内积为 $(1-4/4)/2=0$。同时
 $$
 AB=\begin{pmatrix}2&8\\2&32\end{pmatrix},\qquad
 BA=\begin{pmatrix}2&2\\8&32\end{pmatrix},
 $$
-故不交换，无法共同相似对角化。但以两个广义特征向量作列的 $S$ 仍使 $S^\mathsf TBS=I$ 与 $S^\mathsf TAS=\operatorname{diag}(1,3)$。前者保持算子的相似意义下乘积结构，后者变换的是二次型。
+故不交换，无法共同相似对角化。但以两个广义特征向量作列的 $S$ 仍使 $S^\mathsf TBS=I$ 与 $S^\mathsf TAS=\operatorname{diag}(1,3)$。相似变换保持算子的乘积结构，而合同变换改变二次型的坐标表示。
 
 </div>
 
 <div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
 
-**40.3** 对 $B_1=I_2$，普通化矩阵为 $\operatorname{diag}(2,9)$，广义谱非降列为 $(2,9)$。对 $B_2$，普通化矩阵为 $\operatorname{diag}(2/2,9/3)=\operatorname{diag}(1,3)$，广义谱为 $(1,3)$。因为 $A\succeq0$ 且 $B_2-B_1=\operatorname{diag}(1,2)\succeq0$，命题后的单调性预言两个同序特征值均不增；这里有 $1\le2,3\le9$，确实满足，且两处均严格减少。
+**40.3** 对 $B_1=I_2$，标准化 Hermitian 矩阵为 $\operatorname{diag}(2,9)$，广义谱非降列为 $(2,9)$。对 $B_2$，标准化 Hermitian 矩阵为 $\operatorname{diag}(2/2,9/3)=\operatorname{diag}(1,3)$，广义谱为 $(1,3)$。因为 $A\succeq0$ 且 $B_2-B_1=\operatorname{diag}(1,2)\succeq0$，命题后的单调性表明两个同序广义特征值均不增；这里有 $1\le2,3\le9$，确实满足，且两处均严格减少。
 
 </div>
 
@@ -2207,7 +2207,7 @@ $$
 Q=\frac1{\sqrt2}\begin{pmatrix}1&1\\-1&1\end{pmatrix},\qquad
 S=B^{-1/2}Q=\frac1{\sqrt2}\begin{pmatrix}1&1\\-1/2&1/2\end{pmatrix}.
 $$
-在 $Q$ 的两列方向上，$H_1$ 的特征值依次为 $1,3$，$H_2$ 的为 $4,2$；于是 $S^\mathsf TBS=I_2$，$S^\mathsf TA_1S=\operatorname{diag}(1,3)$，$S^\mathsf TA_2S=\operatorname{diag}(4,2)$。同一个 $S$ 同时完成三项要求。
+在 $Q$ 的两列方向上，$H_1$ 的特征值依次为 $1,3$，$H_2$ 的为 $4,2$；于是 $S^\mathsf TBS=I_2$，$S^\mathsf TA_1S=\operatorname{diag}(1,3)$，$S^\mathsf TA_2S=\operatorname{diag}(4,2)$。故该 $S$ 满足三个合同等式。
 
 </div>
 
@@ -2218,7 +2218,7 @@ $$
 \det(A-\lambda B)=\det\begin{pmatrix}-\lambda&1\\1&\lambda\end{pmatrix}
 =-\lambda^2-1,
 $$
-零点为 $\lambda=\pm i$。$B$ 不是正定矩阵，无法取正定可逆平方根并形成真正的 $B$-内积，因而定理 40.1 的 Hermitian 普通化步骤缺失。第二个例子中 $Ax=\lambda Bx$ 的坐标式为 $x_1=\lambda x_1,x_2=0$。非零向量必须有 $x_1\ne0$，故唯一有限广义特征值为 $\lambda=1$，对应特征向量空间 $\operatorname{span}(e_1)$，不可能覆盖整个二维空间。
+零点为 $\lambda=\pm i$。$B$ 不是正定矩阵，无法取正定可逆平方根并形成真正的 $B$-内积，因而定理 40.1 中化为标准 Hermitian 特征问题的步骤不适用。第二个例子中 $Ax=\lambda Bx$ 的坐标式为 $x_1=\lambda x_1,x_2=0$。非零向量必须有 $x_1\ne0$，故唯一有限广义特征值为 $\lambda=1$，对应特征向量空间 $\operatorname{span}(e_1)$，不可能覆盖整个二维空间。
 
 </div>
 
@@ -2226,7 +2226,7 @@ $$
 
 <div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
 
-**41.1** $A^\mathsf T=-A$，在实或复数域上由反对称性得 $v^\mathsf TAv=0$，故定义交替型。求核，第一行与第三行均要求 $x_2=0$，第二行要求 $-2x_1+3x_3=0$，所以根空间为 $\operatorname{span}((3,0,2)^\mathsf T)$，维数一，秩为二。取 $e=e_1,f=e_2/2$（标准坐标向量），则 $\omega(e,f)=a_{12}/2=1$，得到所需非退化二维配对方向。
+**41.1** $A^\mathsf T=-A$，在实或复数域上由反对称性得 $v^\mathsf TAv=0$，故定义交替型。计算核空间时，第一行与第三行均要求 $x_2=0$，第二行要求 $-2x_1+3x_3=0$，所以根空间为 $\operatorname{span}((3,0,2)^\mathsf T)$，维数一，秩为二。取 $e=e_1,f=e_2/2$（标准坐标向量），则 $\omega(e,f)=a_{12}/2=1$，由此得到非退化二维配对。
 
 </div>
 
@@ -2236,7 +2236,7 @@ $$
 $$
 \omega(v,f)=3,\qquad \omega(e,v)=e^\mathsf T(4,-3)^\mathsf T=1 .
 $$
-故配对消元公式给 $v_0=v-3e-f=(0,0)^\mathsf T$。本例的 $H=\operatorname{span}(e,f)$ 已是整个二维空间，所以正交补恰为零空间，$v=3e+f$ 就是所求唯一分解。
+故由配对消元公式得 $v_0=v-3e-f=(0,0)^\mathsf T$。本例的 $H=\operatorname{span}(e,f)$ 已是整个二维空间，所以关于交替型的正交补为零空间，$v=3e+f$ 就是所求唯一分解。
 
 </div>
 
@@ -2246,13 +2246,13 @@ $$
 $$
 W^\omega=\operatorname{span}(e_1,e_2,f_2).
 $$
-再对这个空间的三个基方向取型值，要求 $b=d=c=0$，得到 $(W^\omega)^\omega=\operatorname{span}(e_1)=W$。子空间 $L=\operatorname{span}(e_1,e_2)$ 含 $W$，其任意两个方向的型值均为零，维数二恰为全空间的一半，故由定理 41.6 是 Lagrangian 子空间。
+分别取该空间三个基向量与待求向量的型值，要求 $b=d=c=0$，得到 $(W^\omega)^\omega=\operatorname{span}(e_1)=W$。子空间 $L=\operatorname{span}(e_1,e_2)$ 含 $W$，其上交替型恒为零，维数二恰为全空间的一半，故由定理 41.6 是 Lagrangian 子空间。
 
 </div>
 
 <div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
 
-**41.4** $L$ 中两基向量的型值均零，所以 $L$ 各向同性，且维数等于二，是 Lagrangian；也可直接解条件 $\omega(e_1,v)=\omega(e_2,v)=0$，得到 $L^\omega=L$。而 $H$ 中 $\omega(e_1,f_1)=1$，故它不是各向同性；对向量 $v=a e_1+b f_1+c e_2+d f_2$，要求 $\omega(e_1,v)=b=0$、$\omega(f_1,v)=-a=0$，所以 $H^\omega=\operatorname{span}(e_2,f_2)$。两者虽然维数相同，但限制型在 $L$ 上恒零、在 $H$ 上非退化，因此性质不同。
+**41.4** $L$ 中各基向量之间的型值均为零，所以 $L$ 各向同性，且维数等于二，是 Lagrangian；也可直接解条件 $\omega(e_1,v)=\omega(e_2,v)=0$，得到 $L^\omega=L$。而 $H$ 中 $\omega(e_1,f_1)=1$，故它不是各向同性；对向量 $v=a e_1+b f_1+c e_2+d f_2$，要求 $\omega(e_1,v)=b=0$、$\omega(f_1,v)=-a=0$，所以 $H^\omega=\operatorname{span}(e_2,f_2)$。虽然二者维数相同，但交替型的限制在 $L$ 上恒零、在 $H$ 上非退化，因此性质不同。
 
 </div>
 
@@ -2263,7 +2263,7 @@ $$
 g'_1=g_1-\tfrac12e_2=f_1+\tfrac12e_2,\qquad
 g'_2=g_2+\tfrac12e_1=f_2+\tfrac12e_1.
 $$
-它们与原 $e_i$ 的配对仍为 $\delta_{ij}$，因为添加的是 $L$ 中向量；并且 $\omega(g'_1,g'_2)=-1/2+1/2=0$，自身型值由交替性为零。所给正好满足补齐辛基的配对条件。
+它们与原 $e_i$ 的配对仍为 $\delta_{ij}$，因为添加的是 $L$ 中向量；并且 $\omega(g'_1,g'_2)=-1/2+1/2=0$，自身型值由交替性为零。故所得向量满足辛基的全部配对关系。
 
 </div>
 
@@ -2276,13 +2276,13 @@ $$
 \operatorname{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23}
 =2\cdot6-(-1)\cdot5+3\cdot4=29 .
 $$
-因此平方恒等式给 $\det A=29^2=841$。注意中间配对的符号本来为负，但给定的 $a_{13}$ 自身为负，因此该项贡献为正五。
+因此平方恒等式给 $\det A=29^2=841$。注意中间配对的符号本来为负，但给定的 $a_{13}$ 自身为负，因此该项为正五。
 
 </div>
 
 <div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
 
-**42.2** 标准块 $J$ 有 $\operatorname{Pf}(J)=1$、$\det J=1$，故块乘法性给 $\operatorname{Pf}(J\oplus J)=1$，行列式也为一。令 $P$ 为交换第一、第二坐标的置换矩阵，则 $\det P=-1$，同时交换行与列正是合同 $P^\mathsf TAP$。Pfaffian 由 (42.3) 乘以 $-1$，新值为 $-1$；行列式乘以 $\det P^2=1$，仍为一。符号差异来自最高阶外形式的坐标排列方向。
+**42.2** 标准块 $J$ 有 $\operatorname{Pf}(J)=1$、$\det J=1$，故块乘法性给 $\operatorname{Pf}(J\oplus J)=1$，行列式也为一。令 $P$ 为交换第一、第二坐标的置换矩阵，则 $\det P=-1$，同时交换行与列正是合同 $P^\mathsf TAP$。Pfaffian 由 (42.3) 乘以 $-1$，所得值为 $-1$；行列式乘以 $\det P^2=1$，仍为一。符号差异来自最高阶外形式对坐标次序的依赖。
 
 </div>
 
@@ -2293,7 +2293,7 @@ $$
 \omega_A\wedge\omega_A
 =9e^1\wedge e^2\wedge e^1\wedge e^2=0,
 $$
-因为有重复一阶因子 $e^1,e^2$。代入四阶定义即证明 Pfaffian 为零，解释了为何一块非零二维交替型不足以产生四阶最高外积。
+其理由是外积中重复出现了一阶基形式 $e^1,e^2$。代入四阶定义即证明 Pfaffian 为零，这也表明秩二交替型的二阶形式与自身的外积为零。
 
 </div>
 
@@ -2303,17 +2303,17 @@ $$
 $$
 \operatorname{Pf}(M)=\operatorname{Pf}(2J)\operatorname{Pf}((5/2)J)=2\cdot5/2=5.
 $$
-直接读取 $M$ 的上三角六元组为 $(2,1,0,0,1,3)$。四阶展开给 $2\cdot3-1\cdot1+0\cdot0=5$，与块消元完全一致。这里补中的正号来自左下块是 $-B^\mathsf T$。
+直接读取 $M$ 的上三角六元组为 $(2,1,0,0,1,3)$。四阶展开给 $2\cdot3-1\cdot1+0\cdot0=5$，与块消元完全一致。Schur 补中正号来自左下块是 $-B^\mathsf T$。
 
 </div>
 
 <div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
 
-**42.5** 直接乘法给
+**42.5** 直接相乘得
 $$
 S^\mathsf TJS=\begin{pmatrix}0&6\\-6&0\end{pmatrix}=6J .
 $$
-其 Pfaffian 为六，行列式为三十六。原 $\operatorname{Pf}(J)=1$ 且 $\det S=6$，故符合 (42.3)，也满足平方恒等式。若 $S=\operatorname{diag}(1,0)$ 则 $S^\mathsf TJS=0$，两个量均为零；此时 $\det S=0$，所以合同变换公式仍成立。这说明公式对非可逆 $S$ 也有效，而不只是用于改变一组基的可逆矩阵。
+其 Pfaffian 为六，行列式为三十六。原 $\operatorname{Pf}(J)=1$ 且 $\det S=6$，故符合 (42.3)，也满足平方恒等式。若 $S=\operatorname{diag}(1,0)$ 则 $S^\mathsf TJS=0$，两个量均为零；此时 $\det S=0$，所以合同变换公式仍成立。这说明公式对非可逆 $S$ 也有效，并不限于可逆的基变换矩阵。
 
 </div>
 
