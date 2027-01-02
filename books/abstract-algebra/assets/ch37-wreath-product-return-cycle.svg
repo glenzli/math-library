@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 354" width="820" height="354" role="img" aria-labelledby="title desc">
+<title id="title">两块花环积的全局循环</title>
+<desc id="desc">L=K=S2，两个块由置换互换，第一块内交换a与b，第二块内恒等。沿全局四循环两步返回原块时交换a与b，四步返回原点。</desc>
+<rect width="820" height="354" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="35" font-size="22" font-weight="600">块循环长度 × 回返循环长度</text>
+<text x="32" y="63" font-size="15">块置换交换 1、2；第一块内交换 a、b，第二块内保持 a、b。</text>
+<rect x="55" y="92" width="470" height="202" rx="9" fill="#f7fafb" stroke="#b8c7ce"/>
+<text x="290" y="112" text-anchor="middle" font-weight="600">全局四循环</text>
+<rect x="111" y="133" width="84" height="36" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2.1"/>
+<text x="153" y="156" text-anchor="middle" font-size="17" font-weight="600">(1,a)</text>
+<rect x="388" y="133" width="84" height="36" rx="7" fill="#fff" stroke="#b97c4f" stroke-width="2.1"/>
+<text x="430" y="156" text-anchor="middle" font-size="17" font-weight="600">(2,b)</text>
+<rect x="388" y="227" width="84" height="36" rx="7" fill="#fff" stroke="#487e8a" stroke-width="2.1"/>
+<text x="430" y="250" text-anchor="middle" font-size="17" font-weight="600">(1,b)</text>
+<rect x="111" y="227" width="84" height="36" rx="7" fill="#fff" stroke="#b97c4f" stroke-width="2.1"/>
+<text x="153" y="250" text-anchor="middle" font-size="17" font-weight="600">(2,a)</text>
+<path d="M196.000 151.000 L386.000 151.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M286.000 156.000 L298.000 151.000 L286.000 146.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M430.000 171.000 L430.000 225.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M425.000 193.000 L430.000 205.000 L435.000 193.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M386.000 245.000 L196.000 245.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M296.000 240.000 L284.000 245.000 L296.000 250.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M153.000 225.000 L153.000 171.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M158.000 203.000 L153.000 191.000 L148.000 203.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<rect x="545" y="92" width="219" height="202" rx="9" fill="#eef4f7" stroke="#8da8b4"/>
+<text x="655" y="112" text-anchor="middle" font-weight="600">第一块回返置换</text>
+<circle cx="588" cy="182" r="21" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="588" y="188" text-anchor="middle" font-size="17" font-weight="600">a</text>
+<circle cx="721" cy="182" r="21" fill="#fff" stroke="#487e8a" stroke-width="2"/>
+<text x="721" y="188" text-anchor="middle" font-size="17" font-weight="600">b</text>
+<path d="M611.000 174.000 L698.000 174.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M649.500 179.000 L661.500 174.000 L649.500 169.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<path d="M698.000 190.000 L611.000 190.000" stroke="#487e8a" stroke-width="2.2" fill="none"/>
+<path d="M659.500 185.000 L647.500 190.000 L659.500 195.000" fill="none" stroke="#487e8a" stroke-width="2"/>
+<text x="655" y="232" text-anchor="middle" font-size="13">施加全局置换 2 次</text>
+<text x="655" y="256" text-anchor="middle" font-size="15" font-weight="600">u = (a b)，长度 2</text>
+<text x="410" y="326" text-anchor="middle" font-size="17" font-weight="600">块循环长度 h=2，回返循环长度 c=2，所以全局循环长度 hc=4。</text>
+</g></svg>
