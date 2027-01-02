@@ -25,7 +25,7 @@ $$
 
 ## 64.2 负权为何不允许非零模形式
 
-上一章的模基本域为 $\mathcal F=\{\tau\in\mathbb H:|\operatorname{Re}\tau|\le1/2,\ |\tau|\ge1\}$，每个模群轨道都可在其中找到代表。
+第六十二章的模基本域为 $\mathcal F=\{\tau\in\mathbb H:|\operatorname{Re}\tau|\le1/2,\ |\tau|\ge1\}$，每个模群轨道都可在其中找到代表。
 
 **命题 64.1（负权消失与权零常数性）。** 当 $k<0$ 时 $M_k=\{0\}$；$M_0=\mathbb C$（仅为常数）。
 
@@ -59,13 +59,13 @@ $$
 **定理 64.3（基本权空间及维数递推）。** $M_2=\{0\}$。对于偶整数 $k\ge4$，
 $$
  M_k=\mathbb C E_4^aE_6^b\oplus\Delta M_{k-12},
- \qquad 4a+6b=k,\quad a,b\ge0 .
+ \qquad 4a+6b=k,\quad a,b\in\mathbb Z_{\ge0} .
 $$
 特别地，这些空间有限维，维数 $d_k=\dim M_k$ 满足 $d_k=1+d_{k-12}$（$k\ge4$ 偶）。
 
 **证明。** 对给定的偶权 $k\ge4$，任取 $f\in M_k$，以 $h=E_4^aE_6^b$ 为常数项一的模形式。若 $f$ 的尖点常数为 $a_0$，则 $f-a_0h\in S_k=\Delta M_{k-12}$。这证明两个子空间之和为全部 $M_k$；它们交集为零，因为前者的非零倍数始终有非零常数项，后者为尖形式。
 
-特别对 $k=4,6$，由上一命题的负权消失知 $M_4=\mathbb CE_4$、$M_6=\mathbb CE_6$。现在设有非零 $f\in M_2$，则 $f^2\in M_4$ 且 $f^3\in M_6$，两者均非零，故存在非零常数 $a,b$ 使
+特别对 $k=4,6$，由命题 64.1 的负权消失知 $M_4=\mathbb CE_4$、$M_6=\mathbb CE_6$。现在设有非零 $f\in M_2$，则 $f^2\in M_4$ 且 $f^3\in M_6$，两者均非零，故存在非零常数 $a,b$ 使
 $$
  f^2=aE_4,\qquad f^3=bE_6.
 $$
