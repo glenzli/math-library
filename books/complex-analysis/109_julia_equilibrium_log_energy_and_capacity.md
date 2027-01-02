@@ -46,7 +46,7 @@ L_\epsilon(v)=
 \int\log|v-u|(\rho_\epsilon*\check\rho_\epsilon)(u)dA(u).
 $$
 
-其中卷积密度非负、径向、总质量一且支撑于半径 $2\epsilon$ 的圆盘。由圆周对数平均公式
+其中卷积密度非负、径向、总质量一且支撑于半径 $2\epsilon$ 的圆盘。固定 $\epsilon>0$ 时，密度有界；共同紧支撑差集上的 $v$ 满足 $\int\big|\log|v-u|\big| (\rho_\epsilon*\check\rho_\epsilon)(u)dA(u)$ 一致有界（对数奇点局部可积，积分域经平移后仍在某个固定圆盘内）。因此每个有限正测度配对的平滑能量都可用 Fubini 写成 $L_\epsilon$ 的双重积分。由圆周对数平均公式
 
 $$
 \frac1{2\pi}\int_0^{2\pi}\log|v-re^{it}|dt
@@ -98,6 +98,8 @@ $$
 
 （由 Cauchy–Schwarz 不等式）。另一方面，$\sigma_\epsilon$ 作为测度在分布意义下趋于 $\sigma$：对连续紧支撑函数的平滑测度测试积分等于原测度对其近似恒等卷积的积分，而卷积一致趋于原函数。因此对任意光滑紧支撑函数均有 $\int\varphi\,d\sigma=0$，由有限测度的唯一性知 $\sigma=0$。故能量非正，且等号仅在 $\nu=\mu$ 时成立。
 
+上述论证还给出适用于一般紧支撑实符号测度的结论。设 $\alpha,\beta$ 为具有共同紧支撑的有限正测度，满足 $\alpha(\mathbb C)=\beta(\mathbb C)$，且 $\iint|\log|z-w||\,d\alpha(z)d\alpha(w)$、$\iint|\log|z-w||\,d\alpha(z)d\beta(w)$、$\iint|\log|z-w||\,d\beta(z)d\beta(w)$ 均有限。则 $\tau=\alpha-\beta$ 满足 $|\tau|\le\alpha+\beta$，故其符号对数能量绝对可积并可通过同样的三项展开定义。109.2 的平滑核支配、一致紧支撑和三种配对的绝对可积性对 $\alpha,\beta$ 仍成立，109.3 的远场估计仅要求 $\tau$ 总质量为零。因此 $\mathcal E(\tau)\le0$，且等号当且仅当 $\tau=0$。此结论不要求支撑连通，也不要求两正测度各自为概率。
+
 ## 109.4 平衡测度唯一性及容量
 
 上一章的位势等式给出 $\mathcal E(\mu)=0$。若 $\mathcal E(\nu)=-\infty$，其能量严格小于零；若其有限，则由 109.1–109.3 得 $\mathcal E(\nu)=\mathcal E(\nu-\mu)\le0$，且等号仅在 $\nu=\mu$ 时成立。因此
@@ -122,7 +124,7 @@ $$
 
 <div data-mb-exercise="ch109-ex01">
 
-用上一章的位势处处等于 Green 函数证明 $\mathcal E(\mu)=0$ 与任意概率 $\nu$ 的交叉能量为零，说明正负积分为什么都有限。
+用上一章的位势处处等于 Green 函数证明 $\mathcal E(\mu)=0$ 与任意 $\nu\in\mathcal P(K)$ 的交叉能量为零，说明正负积分为什么都有限。
 
 </div>
 
@@ -140,7 +142,7 @@ $$
 
 <div data-mb-exercise="ch109-ex04">
 
-证明若 $\nu$ 与 $\mu$ 的能量差为零，则 $\nu=\mu$（用平滑梯度的 $L^2$ 范数和测试函数）。由此证明平衡测度的唯一性及首一连通填充 Julia 集的容量。
+证明若 $\nu\in\mathcal P(K)$ 与 $\mu$ 的能量差为零，则 $\nu=\mu$（用平滑梯度的 $L^2$ 范数和测试函数）。由此证明平衡测度的唯一性及首一连通填充 Julia 集的容量。
 
 </div>
 

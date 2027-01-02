@@ -6226,7 +6226,7 @@ $p(z)=z^2+3$ 的唯一临界点为零，轨道从 $0$ 到 $3$，再到 $12$。�
 
 <div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
 
-因式分解给 $p(v)-z=a_d\prod_{p(w)=z}(v-w)^{m_w(z)}$，所以计重对数和等于 $\log|p(v)-z|-\log|a_d|$，允许根处出现负无穷。对固定 $v$，先取连续测试 $\log|v-w|\vee(-M)$ 并使用第一题回拉式。共同紧支撑给这些测试统一有限上界，令 $M\uparrow\infty$，减函数的单调收敛给原始对数核的积分和，故
+因式分解给 $p(v)-z=a_d\prod_{p(w)=z}(v-w)^{m_w(z)}$，所以计重对数和等于 $\log|p(v)-z|-\log|a_d|$，允许根处出现负无穷。对固定 $v$，先取连续测试 $\log|v-w|\vee(-M)$ 并使用第一题回拉式。共同紧支撑给这些测试统一有限上界，令 $M\uparrow\infty$，对上界减去截断测试所得非负递增函数应用单调收敛，得到原始对数核的积分和，故
 
 $$
 U_{p^*\lambda/d}(v)=\frac1d(U_\lambda(p(v))-\log|a_d|).
@@ -6244,10 +6244,10 @@ $$
 
 <div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
 
-迭代 $q_n$ 的次数为 $d^n$，首项系数满足 $a_1=a_d$ 及 $a_{n+1}=a_d a_n^d$，所以 $a_n=a_d^{1+d+\cdots+d^{n-1}}$，其归一化对数为
+迭代 $q_n$ 的次数为 $d^n$，首项系数满足 $A_1=a_d$ 及 $A_{n+1}=a_d A_n^d$，所以 $A_n=a_d^{1+d+\cdots+d^{n-1}}$，其归一化对数为
 
 $$
-d^{-n}\log|a_n|=\frac{\log|a_d|}{d-1}(1-d^{-n})=c(1-d^{-n}).
+d^{-n}\log|A_n|=\frac{\log|a_d|}{d-1}(1-d^{-n})=c(1-d^{-n}).
 $$
 
 对固定逃逸点 $z_0$，设 $\nu_n=d^{-n}\sum_{q_n(w)=z_0}m_w^{(n)}(z_0)\delta_w$。由根因子分解立得
@@ -6271,7 +6271,7 @@ $$
 \le\int(\log|v-w|\vee(-M))d\lambda(w).
 $$
 
-令 $M\to\infty$，利用统一上界与减函数的单调收敛，得到 $U_\lambda(v)\ge-c$。此式对每个 $v\in K$ 成立，配合对数核的统一正部分上界，给 $\mathcal E(\lambda)=\int U_\lambda\,d\lambda\ge-c$，且该能量有限。上一章的平衡定理说明在 $K$ 的概率中最大能量正好是 $-c$，唯一取到者为 $\mu$。因此 $\lambda=\mu$。由于任意子列都可抽取有唯一极限 $\mu$ 的进一步子列，原概率序列整体弱收敛至 $\mu$。
+令 $M\to\infty$，截断核具有统一有限上界。由该上界减去截断核，所得非负函数单调递增，故由单调收敛得到 $U_\lambda(v)\ge-c$。此式对每个 $v\in K$ 成立，配合对数核的统一正部分上界，给 $\mathcal E(\lambda)=\int U_\lambda\,d\lambda\ge-c$，且该能量有限。上一章的平衡定理说明在 $K$ 的概率中最大能量正好是 $-c$，唯一取到者为 $\mu$。因此 $\lambda=\mu$。由于任意子列都可抽取有唯一极限 $\mu$ 的进一步子列，原概率序列整体弱收敛至 $\mu$。
 
 若 $z_0\in K$，则第一步使用的严格正下界 $\operatorname{dist}(z_0,K)>0$ 不成立。迭代点 $q_n(v)$ 可能任意接近 $z_0$，甚至恰等于该目标点，故对数项在 $K$ 上不再具有统一有限下界，不能直接应用上述论证。
 
@@ -6299,7 +6299,7 @@ $$
 
 <div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
 
-若 $p(z+\zeta)-p(z)=A\zeta^k+O(\zeta^{k+1})$、$q(p(z)+u)-q(p(z))=Bu^\ell+O(u^{\ell+1})$，$AB\ne0$，则代入得到合成的最低次非零项 $BA^\ell\zeta^{k\ell}$，故 $e_{q\circ p}(z)=e_q(p(z))e_p(z)$。次数 $d$ 的 $p'$ 有总零点重数 $d-1$；若 $e_p(z)=d$，则 $p'$ 在此点已具有重数 $d-1$，因此这种点至多一个。若 $e_{p^{\circ2}}(z)=d^2$，两个局部次数 $e_p(z),e_p(p(z))$ 必同时为 $d$，唯一性迫使 $p(z)=z$。这意味着 $p(w)-z=a_d(w-z)^d$，$z$ 为例外点，与假设矛盾。因此 $p^{\circ2}$ 的两个局部因子中至少一个不超过 $d-1$，乘积最多 $d(d-1)<d^2$。单次 $p$ 局部次数仍可能达到 $d$（只要该全次数临界点不固定），所以换成二次迭代才能在一般无例外情形确保严格指数差。
+若 $p(z+\zeta)-p(z)=A\zeta^k+O(\zeta^{k+1})$、$q(p(z)+u)-q(p(z))=Bu^\ell+O(u^{\ell+1})$，$AB\ne0$，则代入得到合成的最低次非零项 $BA^\ell\zeta^{k\ell}$，故 $e_{q\circ p}(z)=e_q(p(z))e_p(z)$。次数为 $d$ 的多项式 $p$ 的导函数 $p'$ 次数为 $d-1$，其总零点重数为 $d-1$；若 $e_p(z)=d$，则 $p'$ 在此点已具有重数 $d-1$，因此这种点至多一个。若 $e_{p^{\circ2}}(z)=d^2$，两个局部次数 $e_p(z),e_p(p(z))$ 必同时为 $d$，唯一性迫使 $p(z)=z$。这意味着 $p(w)-z=a_d(w-z)^d$，$z$ 为例外点，与假设矛盾。因此 $p^{\circ2}$ 的两个局部因子中至少一个不超过 $d-1$，乘积最多 $d(d-1)<d^2$。单次 $p$ 局部次数仍可能达到 $d$（只要该全次数临界点不固定），所以换成二次迭代才能在一般无例外情形确保严格指数差。
 
 </div>
 
@@ -6324,14 +6324,14 @@ $$
 
 <div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
 
-缩小常数使 $C\le1,r_0\le1$，令 $r_n=C r_{n-1}^m$、$r_0'=r\le r_0$（序列初始值为 $r$）。因为 $r_n\le r_{n-1}$，每次仍在一致半径范围内；又 $q^{\circ n}(z)\in K$，归纳可将引理逐次用于前一步所得内圆盘，故 $q^{\circ n}(B(z,r))\supset B(q^{\circ n}(z),r_n)$。递推取对数，给
+缩小常数使 $C\le1,r_0\le1$，令 $s_0=r\le r_0$、$s_n=Cs_{n-1}^m$（$n\ge1$）。因为 $s_n\le s_{n-1}$，每次仍在一致半径范围内；又 $q^{\circ n}(z)\in K$，归纳可将引理逐次用于前一步所得内圆盘，故 $q^{\circ n}(B(z,r))\supset B(q^{\circ n}(z),s_n)$。递推取对数，给
 
 $$
-\log r_n=m^n\log r+\frac{m^n-1}{m-1}\log C
+\log s_n=m^n\log r+\frac{m^n-1}{m-1}\log C
 \ge-m^n\left(|\log r|+\frac{|\log C|}{m-1}\right)
 $$
 
-（$m\ge2$）。从而 $r_n\ge e^{-Am^n}$。若该像同时落在半径 $e^{-\epsilon D^n}$ 的圆盘中，通过比较直径，$e^{-Am^n}\le e^{-\epsilon D^n}$，即 $A(m/D)^n\ge\epsilon$，当 $m<D$、$n\to\infty$ 时不可能对无限多个 $n$ 成立。
+（$m\ge2$）。从而 $s_n\ge e^{-Am^n}$。若该像同时落在半径 $e^{-\epsilon D^n}$ 的圆盘中，通过比较直径，$e^{-Am^n}\le e^{-\epsilon D^n}$，即 $A(m/D)^n\ge\epsilon$，当 $m<D$、$n\to\infty$ 时不可能对无限多个 $n$ 成立。
 
 </div>
 
@@ -6364,7 +6364,7 @@ $$
 
 <div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
 
-若 $U_\lambda(v_0)+c<0$、$v_0\in K$，由上一题的局部位势性质及上半连续性，可选 $\epsilon>0,r>0$，使 $U_\lambda+c\le-\epsilon$ 在 $B(v_0,2r)$ 上成立，且 $r$ 小于一致圆盘像半径阈值。若 $\nu_{n_j}\Rightarrow\lambda$，第一、二题给 $u_{n_j}\to U_\lambda+c$ 于局部 $L^1$。$u_{n_j}$ 为多项式模对数的正倍数，是次调和函数。对 $v\in B(v_0,r)$，面积平均给
+若 $U_\lambda(v_0)+c<0$、$v_0\in K$，由第一题的局部位势性质及上半连续性，可选 $\epsilon>0,r>0$，使 $U_\lambda+c\le-\epsilon$ 在 $B(v_0,2r)$ 上成立，且 $r$ 小于一致圆盘像半径阈值。若 $\nu_{n_j}\Rightarrow\lambda$，第一、二题给 $u_{n_j}\to U_\lambda+c$ 于局部 $L^1$。$u_{n_j}$ 为多项式模对数的正倍数，是次调和函数。对 $v\in B(v_0,r)$，面积平均给
 
 $$
 u_{n_j}(v)\le
@@ -6390,7 +6390,7 @@ $$
 
 <div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
 
-有有限例外点 $b$ 时，第100章给 $p(z)=b+a_d(z-b)^d$。选 $\alpha^{d-1}=a_d$，令 $w=\alpha(z-b)$，则新坐标中的映射为 $w^d$。目标 $a\ne b$ 对应 $A=\alpha(a-b)\ne0$，因此 $n$ 次前像在新坐标中是次数 $N=d^n$ 的根 $|A|^{1/N}e^{i(\arg A+2\pi k)/N}$（$0\le k<N$），均单根。其共同半径趋于一，相位整体偏移 $\arg A/N\to0$。对共同紧圆盘上的连续测试函数，由一致连续性，替换半径为一、偏移为零的误差趋零；随后等分角的平均趋于圆周积分（均匀 Riemann 和）。因此经验概率趋于单位圆归一化弧长。新坐标中的 Green 函数为 $\log^+|w|$，其分布 Laplace 除以 $2\pi$ 为归一化弧长；换回原坐标，$p^{\circ n}(z)=b+\alpha^{-1}w^{d^n}$ 给 $G_p(z)=\log^+|\alpha(z-b)|$，故推回测度正是原平衡概率。若 $a=b$，所有迭代前像皆为 $b$，重数为 $d^n$，经验概率恒 $\delta_b$，与支撑于非退化 Julia 圆的平衡概率不同，必须排除。
+有有限例外点 $b$ 时，第100章给 $p(z)=b+a_d(z-b)^d$。选 $\alpha^{d-1}=a_d$，令 $w=\alpha(z-b)$，则新坐标中的映射为 $w^d$。目标 $a\ne b$ 对应 $A=\alpha(a-b)\ne0$，因此 $n$ 次前像在新坐标中是次数 $N=d^n$ 的根 $|A|^{1/N}e^{i(\arg A+2\pi k)/N}$（$0\le k<N$），均单根。其共同半径趋于一，相位整体偏移 $\arg A/N\to0$。对共同紧圆盘上的连续测试函数，由一致连续性，替换半径为一、偏移为零的误差趋零；随后等分角的平均趋于圆周积分（均匀 Riemann 和）。因此经验概率趋于单位圆归一化弧长。新坐标中的 Green 函数为 $\log^+|w|$，其分布 Laplace 除以 $2\pi$ 为归一化弧长；换回原坐标，$p^{\circ n}(z)=b+\alpha^{-1}w^{d^n}$ 给 $G_p(z)=\log^+|\alpha(z-b)|$，且仿射共轭将原填充集映为闭单位圆盘。由对数能量中的平移不变性及线性缩放公式，任一概率的变换前后能量相差相同常数 $\log|\alpha|$，因此单位圆归一化弧长之逆像测度恰为原填充集上的唯一平衡概率。若 $a=b$，所有迭代前像皆为 $b$，重数为 $d^n$，经验概率恒 $\delta_b$，与支撑于非退化 Julia 圆的平衡概率不同，必须排除。
 
 </div>
 
