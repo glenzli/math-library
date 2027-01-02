@@ -1,8 +1,8 @@
-# 第三十章　非负 Ricci 曲率怎样限制调和一形式
+# 第三十章　Bochner 恒等式与调和一形式
 
 Hodge Laplace 算子由外微分及其形式伴随构成，粗糙 Laplace 算子由 Levi-Civita 联络构成。在一形式上，两算子之差由 Ricci 曲率给出。本章推导这一 Weitzenböck 公式，并应用于非负 Ricci 曲率下调和一形式和平行一形式的关系，以及一次 de Rham 上同调的维数估计。
 
-## 30.1 先固定 Laplace 算子的正号
+## 30.1　Hodge Laplace 算子与粗糙 Laplace 算子
 
 本章令 $M$ 为光滑、定向、紧而无边界的连通黎曼流形（简称闭流形），维数为 $n$，度量为 $g$。写 $dV$ 为黎曼体积形式，$d$ 为外微分，$\delta$ 为它关于 $L^2(dV)$ 的形式伴随。在一个正交标架 $e_1,\ldots,e_n$ 中，
 $$
@@ -18,7 +18,7 @@ $$
 $$
 在闭流形的 $L^2$ 积分配对下也是非负算子。由度量相容性与分部积分，$\int_M\langle\nabla^*\nabla\alpha,\alpha\rangle\,dV=\int_M|\nabla\alpha|^2\,dV$。两算子在欧氏常标架下重合，其在一般曲率条件下的关系见下一节。
 
-## 30.2 换一个二阶次序会留下 Ricci
+## 30.2　一形式的 Weitzenböck 公式
 
 **定理 30.1（一形式上的 Weitzenböck 公式）。** 取[第十章](10_curvature_and_sectional_curvature.md)的曲率符号，在一形式上有
 $$
@@ -52,7 +52,7 @@ $$
 
 例如在截面曲率为 $+1/r^2$ 的圆二球面上，Ricci 项为 $r^{-2}|\alpha|^2$，因此积分恒等式右侧为两个非负项之和。
 
-## 30.3 从调和到平行，再读出一次上同调
+## 30.3　调和一形式与一次 de Rham 上同调
 
 **推论 30.2（非负 Ricci 的调和一形式）。** 若 $\operatorname{Ric}\ge0$，则每个调和一形式——即 $\Delta_H\alpha=0$ 的一形式——都是平行一形式。若又在某一点 $\operatorname{Ric}$ 正定，则唯一调和一形式是零。无论是否有正定点，调和一形式的空间维数不超过 $n$。
 

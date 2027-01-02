@@ -135,33 +135,33 @@
     },
     {
       "id": "conformal-laplacian-and-yamabe-variation",
-      "title": "第二十五章　怎样把常标量曲率问题改写成一个函数方程",
+      "title": "第二十五章　共形 Laplace 算子与 Yamabe 变分问题",
       "file": "25_conformal_laplacian_and_yamabe_variation.md"
     },
     {
       "id": "flat-conformal-liouville-and-space-form-factors",
       "file": "26_flat_conformal_liouville_and_space_form_factors.md",
-      "title": "第二十六章　欧氏高维保角图为什么只剩相似和反演"
+      "title": "第二十六章　欧氏保角映射的 Liouville 刚性与常曲率度量"
     },
     {
       "id": "radial-yamabe-equation-and-cylindrical-periodic-solutions",
       "file": "27_radial_yamabe_equation_and_cylindrical_periodic_solutions.md",
-      "title": "第二十七章　原点若不在场，常标量曲率就不止圆球一种"
+      "title": "第二十七章　径向 Yamabe 方程与圆柱周期解"
     },
     {
       "id": "projective-geodesic-equivalence-and-affine-parameters",
       "file": "28_projective_geodesic_equivalence_and_affine_parameters.md",
-      "title": "第二十八章　测地线的路线相同，走法却不同"
+      "title": "第二十八章　测地线的射影等价与仿射参数"
     },
     {
       "id": "beltrami-flat-projective-metrics-and-constant-curvature",
       "file": "29_beltrami_flat_projective_metrics_and_constant_curvature.md",
-      "title": "第二十九章　为什么测地线全画成直线会锁定曲率"
+      "title": "第二十九章　Beltrami 定理与常曲率直线坐标"
     },
     {
       "id": "bochner-identity-and-harmonic-one-forms",
       "file": "30_bochner_identity_and_harmonic_one_forms.md",
-      "title": "第三十章　非负 Ricci 曲率怎样限制调和一形式"
+      "title": "第三十章　Bochner 恒等式与调和一形式"
     },
     {
       "id": "killing-fields-ricci-and-local-jet-rigidity",
