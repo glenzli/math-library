@@ -6,7 +6,7 @@
 
 仍令 $p$ 是首一次数 $d\ge2$ 的多项式，填充 Julia 集 $K$ 连通，$J=\partial K$，逃逸域 $A_\infty=\mathbb C\setminus K$。采用第104、105章的归一化全局 Böttcher 坐标 $\Phi$ 及逆函数 $\Psi$，使得 $\Phi(z)\sim z$ 于无穷远。定义全局连续的逃逸 Green 函数 $G=G_p$，在 $K$ 上为零，在外域上等于 $\log|\Phi(z)|$。
 
-对 $r>1$，令 $\mu_r$ 为 $t\mapsto\Psi(re^{it})$ 下归一化圆周 Lebesgue 测度的像。由第105章，$\mu_r\rightharpoonup\mu$ 当 $r\downarrow1$，$\mu$ 支撑于 $J$，且靠近一的等势线支撑有共同紧上界。记任意紧支撑正测度的对数位势为
+对 $r>1$，令 $\mu_r$ 为 $t\mapsto\Psi(re^{it})$ 下归一化圆周 Lebesgue 测度的像。由第105章，$\mu_r\rightharpoonup\mu$ 当 $r\downarrow1$，$\mu$ 支撑于 $J$，且靠近一的等势线支撑有共同紧上界。记任意紧支撑有限正测度的对数位势为
 
 $$
 U_\nu(z)=\int\log|z-w|\,d\nu(w).
@@ -35,7 +35,7 @@ $$
 
 ## 108.2 弱收敛到分布位势
 
-令 $dA$ 为平面 Lebesgue 面积测度。对紧支撑正有限测度 $\nu$，$U_\nu$ 局部可积：在任一有界集合 $B$ 内，对于 $w$ 位于共同紧支撑，
+令 $dA$ 为平面 Lebesgue 面积测度。对紧支撑正有限测度 $\nu$，$U_\nu$ 局部可积：在任一有界的 Lebesgue 可测集合 $B$ 内，限制 $w$ 位于给定的紧支撑时，
 
 $$
 \int_B|\log|z-w||\,dA(z)
@@ -49,7 +49,7 @@ $$
 H_\varphi(w)=\int_{\mathbb C}\log|z-w|\varphi(z)\,dA(z).
 $$
 
-它在共同紧支撑邻域连续。证明：给定小 $\delta>0$，当 $w'$ 接近 $w$ 时，去除 $z$ 到二者任一距离小于 $\delta$ 的区域，其近奇点贡献可由 $\|\varphi\|_\infty\int_{|v|<3\delta}|\log|v||dA(v)$ 控制，随 $\delta\downarrow0$ 趋零；其余区域距离都有正下界，且 $\varphi$ 的支撑紧，故对数核随 $w'\to w$ 一致连续。
+该函数在整个复平面连续。固定 $w$，取 $0<3\delta<1$ 并令 $|w-w'|<\delta$。在区域 $|z-w|<2\delta$ 或 $|z-w'|<2\delta$ 的并集中，到两个中心的距离均小于 $3\delta$，故两个近奇点积分之差的绝对值不超过 $2\|\varphi\|_\infty\int_{|v|<3\delta}|\log|v||\,dA(v)$，随 $\delta\downarrow0$ 趋零。在其余区域两距离至少为 $2\delta$，由实对数函数在这一区间上的 Lipschitz 界，有 $|\log|z-w'|-\log|z-w||\le|w-w'|/(2\delta)$；乘以 $|\varphi|$ 并积分，先令 $w'\to w$ 再令 $\delta\downarrow0$，即得连续性。
 
 由 Fubini 与测度弱收敛，
 
@@ -91,7 +91,7 @@ $$
 =\int M_\epsilon(|z-w|)\,d\mu(w).
 $$
 
-固定 $z$，当 $0<\epsilon\le1$ 时，紧支撑给被积函数统一有限上界；故对减函数可在减去该上界后应用单调收敛，得右侧随 $\epsilon\downarrow0$ 趋至 $U_\mu(z)$（允许 $-\infty$）。而 $U_\mu=G$ 几乎处处，所以左边等于 $G$ 的圆盘平均。连续性使它趋于 $G(z)$。因此最终获得逐点等式
+固定 $z$，当 $0<\epsilon\le1$ 时，紧支撑给被积函数公共有限上界 $C_z$；对非负且随 $\epsilon\downarrow0$ 单调递增的 $C_z-M_\epsilon(|z-w|)$ 应用单调收敛，得右侧趋至 $U_\mu(z)$（允许 $-\infty$）。而 $U_\mu=G$ 几乎处处，所以左边等于 $G$ 的圆盘平均。连续性使它趋于 $G(z)$。因此最终获得逐点等式
 
 $$
 \boxed{U_\mu(z)=G(z)\quad(z\in\mathbb C).}
@@ -116,6 +116,8 @@ $$
 $$
 
 该公式建立了 Böttcher 坐标的径向边界测度与 Green 函数的分布 Laplace 之间的精确关系，其归一化系数由单个对数核的基本解恒等式确定。因此在 $J$ 缺少光滑边界或经典法向导数时，边界测度仍具有严格定义。
+
+此外，$\operatorname{supp}\mu=J$。已知 $\mu$ 支撑于 $J$。若存在 $z\in J$ 不在其支撑内，可取包含 $z$ 的小闭圆盘与支撑保持正距离。对该圆盘内部的点，$U_\mu$ 是调和函数：各对数核在其中调和，且距离支撑为正，使得可在紧子圆盘上交换圆周平均与积分。故 $G=U_\mu$ 在这一邻域调和。由 $G\ge0$、$G(z)=0$ 及最小值原理，它在该邻域恒为零；但任一 Julia 边界点的邻域含有逃逸点，而 $G$ 在逃逸点严格为正，矛盾。因此 $J$ 的每一点均属于测度支撑。
 
 ## 108.5 习题
 
