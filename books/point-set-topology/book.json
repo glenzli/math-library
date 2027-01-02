@@ -92,31 +92,31 @@
     {
       "id": "odometers-and-uniform-cylindrical-frequencies",
       "file": "19_odometers_and_uniform_cylindrical_frequencies.md",
-      "title": "第十九章　有限循环同一拍走：里程表空间与柱集频率"
+      "title": "第十九章　里程表系统与柱集访问频率"
     },
     {
       "id": "equicontinuous-minimal-systems-and-odometer-classification",
       "file": "20_equicontinuous_minimal_systems_and_odometer_classification.md",
-      "title": "第二十章　看不散的轨道怎样变成周期钟：等度连续与里程表分类"
+      "title": "第二十章　极小等度连续系统与里程表分类"
     },
     {
       "id": "vietoris-hyperspaces-and-hausdorff-completeness",
       "file": "21_vietoris_hyperspaces_and_hausdorff_completeness.md",
-      "title": "第二十一章　把一个紧集当作一个点，怎样定义它的邻域"
+      "title": "第二十一章　Vietoris 超空间与 Hausdorff 度量"
     },
     {
       "id": "hutchinson-contractions-and-symbolic-coding",
       "file": "22_hutchinson_contractions_and_symbolic_coding.md",
-      "title": "第二十二章　让几个收缩一起迭代，最后留下怎样的集合"
+      "title": "第二十二章　Hutchinson 收缩算子与符号编码"
     },
     {
       "id": "stone-cech-compactification-by-continuous-functions",
-      "title": "第二十三章　把所有有界连续读数保留下来，得到什么紧空间",
+      "title": "第二十三章　Stone–Čech 紧化与泛延拓",
       "file": "23_stone_cech_compactification_by_continuous_functions.md"
     },
     {
       "id": "ultrafilter-addition-and-hindman-theorem",
-      "title": "第二十四章　怎样用同一个超滤子，持续选出同色的有限和",
+      "title": "第二十四章　超滤子加法与 Hindman 有限和定理",
       "file": "24_ultrafilter_addition_and_hindman_theorem.md"
     },
     {
