@@ -1,6 +1,6 @@
 # 第一百零九章　Julia 集的对数能量、平衡测度与容量
 
-上一章已建立连通填充 Julia 集上径向测度的全局连续对数位势。本章进一步证明它在所有支撑于填充集的概率测度中具有唯一的最优对数能量。核心是零质量实符号测度的对数能量非正：通过径向平滑除去奇点，再将能量化为势函数的 Dirichlet 能量的负值。这同时确定了填充 Julia 集的对数容量，而不必要求边界是光滑曲线。
+上一章建立了连通填充 Julia 集的径向边界测度的全局对数位势公式。本章将通过对数能量的变分刻画，证明该测度为填充集的唯一平衡概率测度。核心论证是零总质量实符号测度的有限对数能量非正：首先采用径向平滑处理对数奇性，再将能量表示为位势的 Dirichlet 能量的相反数。由此确定填充 Julia 集的对数容量，无须对边界施加光滑性条件。
 
 ## 109.1 对数能量的符号与归一化
 
@@ -10,7 +10,7 @@ $$
 \mathcal E(\nu)=\iint\log|z-w|\,d\nu(z)d\nu(w).
 $$
 
-由于距离有上界，正部分积分必有限，但负部分积分可能发散，允许能量为 $-\infty$。注意有些教材采用相反的能量核 $\log(1/|z-w|)$，此时优化应取最小值；这里固定使用对数距离，所以取最大值。定义对数容量
+由于支撑紧，距离具有统一上界，故核的正部分积分有限，而负部分可能发散，从而能量允许取值为 $-\infty$。若采用相反的能量核 $\log(1/|z-w|)$，则相应变分问题为最小化；本章采用对数距离作为核，故相应问题为最大化。定义对数容量
 
 $$
 \operatorname{cap}(K)=\exp\left(\sup_{\nu\in\mathcal P(K)}\mathcal E(\nu)\right)
@@ -26,7 +26,7 @@ $$
 \quad(\nu\in\mathcal P(K)).
 $$
 
-这里交叉项有限，因为正部分统一有界、每个 $z\in K$ 的内层积分为零，Tonelli 便保证负部分的总积分有限。
+由对数核正部分的统一上界，以及每个 $z\in K$ 处内层积分恒为零，可知负部分在内层的积分等于正部分积分。再由 Tonelli 定理，交叉积分绝对收敛。
 
 ## 109.2 零质量能量的平滑
 
@@ -37,9 +37,9 @@ $$
 \iint\log|z-w|\,d\nu(z)d\mu(w)=\mathcal E(\nu).
 $$
 
-为证明 $\mathcal E(\sigma)\le0$，选一个非负径向平滑函数 $\rho$，支撑于单位圆盘，面积积分为一。令 $\rho_\epsilon(z)=\epsilon^{-2}\rho(z/\epsilon)$，并令 $\sigma_\epsilon=\rho_\epsilon*\sigma$（视为面积密度）。
+为证明 $\mathcal E(\sigma)\le0$，选取非负径向光滑函数 $\rho$，其支撑包含于单位圆盘且面积积分为一。定义 $\rho_\epsilon(z)=\epsilon^{-2}\rho(z/\epsilon)$，并令 $\sigma_\epsilon=\rho_\epsilon*\sigma$（视为关于面积测度的密度）。
 
-先证明平滑后的能量趋于原能量。这由三个正测度配对（$\nu,\nu$；$\nu,\mu$；$\mu,\mu$）分别得到。对任意一对，记 $\check\rho_\epsilon(z)=\rho_\epsilon(-z)$，则平滑核是
+首先证明平滑能量收敛于原能量。该结论可分别对三种正测度配对（$\nu,\nu$；$\nu,\mu$；$\mu,\mu$）建立。对任一配对，记 $\check\rho_\epsilon(z)=\rho_\epsilon(-z)$，则相应平滑核为
 
 $$
 L_\epsilon(v)=
@@ -53,13 +53,13 @@ $$
 =\log\max(|v|,r)
 $$
 
-（只需对除单个半径 $r=|v|$ 之外成立，径向面积积分不受该例外影响），可知 $L_\epsilon(v)\ge\log|v|$，且当 $|v|>2\epsilon$ 时恰等于 $\log|v|$。在 $\nu,\mu$ 的共同紧支撑差集上，$0<\epsilon\le1$ 时 $L_\epsilon$ 还有统一有限上界（由三角不等式和支撑上界）。三个原始配对的对数能量有限，故对数核的绝对值在每个配对测度下可积，且对角线没有正配对质量，否则负部分积分会无限。由支配收敛，逐个配对的平滑能量趋于其原始值；最后线性组合得到
+（该式仅需在除单个半径 $r=|v|$ 外成立，因为点状例外不影响径向面积积分），故 $L_\epsilon(v)\ge\log|v|$，且当 $|v|>2\epsilon$ 时恰等于 $\log|v|$。在 $\nu,\mu$ 的共同紧支撑差集上，当 $0<\epsilon\le1$ 时，$L_\epsilon$ 还具有统一有限上界（由三角不等式及支撑的有界性得到）。由于三种原配对的对数能量均有限，对数核的绝对值在每个配对测度下可积，对角线的配对测度也必为零，否则其负部分积分将发散。由支配收敛定理，逐个配对的平滑能量均趋于其原值；再取相应线性组合，得到
 
 $$
 \lim_{\epsilon\downarrow0}\mathcal E(\sigma_\epsilon)=\mathcal E(\sigma).
 $$
 
-特别是这里没有对一般符号测度未经绝对可积性检查地交换两个奇异无穷积分。
+因此，符号测度的能量计算建立于各正测度配对的绝对可积性之上，不涉及未定义的奇异积分相减。
 
 ## 109.3 Dirichlet 能量恒等式与严格性
 
@@ -69,7 +69,7 @@ $$
 U_\epsilon(z)=\int\log|z-w|\sigma_\epsilon(w)dA(w).
 $$
 
-由对数基本解，$\Delta U_\epsilon=2\pi\sigma_\epsilon$；作为对局部可积核与光滑紧支撑函数的卷积，$U_\epsilon$ 光滑。又因为 $\int\sigma_\epsilon=0$，可在积分中减去 $\log|z|$（当 $|z|$ 足够大），利用 $\log|z-w|-\log|z|=O(1/|z|)$ 得 $U_\epsilon(z)=O(1/|z|)$。对导数同样减去 $\nabla\log|z|$，以对数核 Hessian 在远处的 $O(|z|^{-2})$ 估计得到 $\nabla U_\epsilon(z)=O(|z|^{-2})$。
+由对数基本解恒等式，$\Delta U_\epsilon=2\pi\sigma_\epsilon$。作为局部可积核与光滑紧支撑函数的卷积，$U_\epsilon$ 为光滑函数。又因 $\int\sigma_\epsilon=0$，可在积分核中减去 $\log|z|$（$|z|$ 充分大时）；由估计 $\log|z-w|-\log|z|=O(1/|z|)$，得 $U_\epsilon(z)=O(1/|z|)$。对导数同理，减去 $\nabla\log|z|$，再由对数核 Hessian 在远离支撑处的 $O(|z|^{-2})$ 估计，得 $\nabla U_\epsilon(z)=O(|z|^{-2})$。
 
 在半径 $R$ 的大圆盘上使用 Green 公式，
 
@@ -79,7 +79,7 @@ $$
 -\int_{|z|<R}|\nabla U_\epsilon|^2dA.
 $$
 
-当 $R\to\infty$，边界项由 $O(R\cdot R^{-1}\cdot R^{-2})=O(R^{-2})$ 控制并消失。梯度平方在无穷远可积，在紧集光滑，故得到
+令 $R\to\infty$，边界项具有上界 $O(R\cdot R^{-1}\cdot R^{-2})=O(R^{-2})$，因而趋于零。梯度的平方在无穷远处可积，且在紧集上光滑，故
 
 $$
 \mathcal E(\sigma_\epsilon)
@@ -96,11 +96,11 @@ $$
 =-\frac1{2\pi}\int\nabla\varphi\cdot\nabla U_\epsilon\,dA\longrightarrow0
 $$
 
-（Cauchy–Schwarz）。但 $\sigma_\epsilon$ 作为测度弱分布趋于 $\sigma$，因为平滑后对连续紧支撑函数的测试为原测度对相应近似恒等卷积的测试，一致趋近原函数。因此 $\int\varphi\,d\sigma=0$ 对全部平滑紧支撑函数成立，有限测度唯一性给 $\sigma=0$。于是能量非正且等号只可能对应 $\nu=\mu$。
+（由 Cauchy–Schwarz 不等式）。另一方面，$\sigma_\epsilon$ 作为测度在分布意义下趋于 $\sigma$：对连续紧支撑函数的平滑测度测试积分等于原测度对其近似恒等卷积的积分，而卷积一致趋于原函数。因此对任意光滑紧支撑函数均有 $\int\varphi\,d\sigma=0$，由有限测度的唯一性知 $\sigma=0$。故能量非正，且等号仅在 $\nu=\mu$ 时成立。
 
 ## 109.4 平衡测度唯一性及容量
 
-上一章说明 $\mathcal E(\mu)=0$；若 $\mathcal E(\nu)=-\infty$，则显然无法达到零；若其有限，由 109.1–109.3 已得 $\mathcal E(\nu)=\mathcal E(\nu-\mu)\le0$，等号仅在 $\nu=\mu$ 时成立。综上，
+上一章的位势等式给出 $\mathcal E(\mu)=0$。若 $\mathcal E(\nu)=-\infty$，其能量严格小于零；若其有限，则由 109.1–109.3 得 $\mathcal E(\nu)=\mathcal E(\nu-\mu)\le0$，且等号仅在 $\nu=\mu$ 时成立。因此
 
 $$
 \boxed{
@@ -116,7 +116,7 @@ $$
 \operatorname{cap}(K_p)=|a_d|^{-1/(d-1)}.
 $$
 
-该容量公式在这里是基于连通情形的全局位势证明得到的，未声称本章已经证明全部非连通填充集的情况。
+本章的容量公式由连通情形的全局位势公式推出；不连通填充集的情况将在下一章另行证明。
 
 ## 109.5 习题
 
@@ -128,7 +128,7 @@ $$
 
 <div data-mb-exercise="ch109-ex02">
 
-证明径向平滑核 $L_\epsilon(v)\ge\log|v|$ 以及当 $|v|>2\epsilon$ 时的精确等式；由此核查 $\sigma_\epsilon$ 的能量向 $\sigma$ 收敛。
+证明径向平滑核满足 $L_\epsilon(v)\ge\log|v|$，且当 $|v|>2\epsilon$ 时等号成立，并由此验证 $\sigma_\epsilon$ 的能量趋于 $\sigma$ 的能量。
 
 </div>
 
