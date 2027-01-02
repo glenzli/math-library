@@ -16,22 +16,22 @@
     {
       "id": "introduction-to-cobordism-theory",
       "file": "01_introduction_to_cobordism_theory.md",
-      "title": "第一章　有符号的点什么时候能作为一维边界"
+      "title": "第一章　带符号点集与零维定向配边"
     },
     {
       "id": "surfaces-and-boundaries",
       "file": "02_surfaces_and_boundaries.md",
-      "title": "第二章　可定向曲面边界怎样继承方向"
+      "title": "第二章　定向曲面的边界定向与粘合"
     },
     {
       "id": "oriented-surface-cutting-genus",
       "file": "03_oriented_surface_cutting_genus.md",
-      "title": "第三章　沿着一条圈剪开以后，边界和亏格去了哪里"
+      "title": "第三章　沿简单闭曲线切开曲面与亏格"
     },
     {
       "id": "dehn-twist-annulus-homology",
       "file": "04_dehn_twist_annulus_homology.md",
-      "title": "第四章　沿着一圈扭一圈，为什么同调还记得"
+      "title": "第四章　Dehn 扭转及其同调作用"
     },
     {
       "id": "euler-characteristic-gluing-cobordisms",
@@ -41,12 +41,12 @@
     {
       "id": "oriented-bordism-groups-and-handlebodies",
       "file": "06_oriented_bordism_groups_and_handlebodies.md",
-      "title": "第六章　给闭流形做加法与填充"
+      "title": "第六章　定向配边群与低维填充"
     },
     {
       "id": "unoriented-surface-bordism-and-euler-parity",
       "file": "07_unoriented_surface_bordism_and_euler_parity.md",
-      "title": "第七章　实射影平面为什么不能单独填充"
+      "title": "第七章　非定向曲面配边与欧拉示性数奇偶性"
     },
     {
       "id": "normal-framings-and-thom-collapse",
@@ -71,192 +71,192 @@
     {
       "id": "pontryagin-numbers-and-projective-products",
       "file": "12_pontryagin_numbers_and_projective_products.md",
-      "title": "第十二章　闭流形是不是边界，切丛的 Pontryagin 数能作证"
+      "title": "第十二章　Pontryagin 数与定向配边不变量"
     },
     {
       "id": "connected-sums-and-eight-dimensional-bordism-tests",
       "file": "13_connected_sums_and_eight_dimensional_bordism_tests.md",
-      "title": "第十三章　两种八维流形同签名，为什么还不能说它们等价"
+      "title": "第十三章　连通和与八维定向配边的特征数"
     },
     {
       "id": "dold-manifold-cohomology-and-tangent-classes",
       "file": "14_dold_manifold_cohomology_and_tangent_classes.md",
-      "title": "第十四章　把复射影空间绕一圈：Dold 流形的切丛读数"
+      "title": "第十四章　Dold 流形的上同调与切丛特征类"
     },
     {
       "id": "newton-characteristic-numbers-and-indecomposables",
       "file": "15_newton_characteristic_numbers_and_indecomposables.md",
-      "title": "第十五章　从特征数分辨哪些配边类不能乘出来"
+      "title": "第十五章　Newton 特征数与不可分解配边类"
     },
     {
       "id": "unoriented-product-bases-and-triangular-stiefel-whitney-pairings",
       "file": "16_unoriented_product_bases_and_triangular_stiefel_whitney_pairings.md",
-      "title": "第十六章　乘积配边类怎样从一列特征数里拆出来"
+      "title": "第十六章　非定向配边的乘积基与三角特征数配对"
     },
     {
       "id": "complex-bordism-milnor-hypersurfaces-and-chern-newton-gcd",
       "file": "17_complex_bordism_milnor_hypersurfaces_and_chern_newton_gcd.md",
-      "title": "第十七章　复射影超曲面为什么能把 Newton 数的公因子降下来"
+      "title": "第十七章　复配边中的 Milnor 超曲面与 Chern–Newton 数"
     },
     {
       "id": "bordism-over-a-circle-and-cut-and-cap",
       "file": "18_bordism_over_a_circle_and_cut_and_cap.md",
-      "title": "第十八章　让流形映到圆周，切开一次会留下什么"
+      "title": "第十八章　圆周目标的定向配边与切封分裂"
     },
     {
       "id": "torus-valued-surface-bordism-and-minimum-genus",
       "file": "19_torus_valued_surface_bordism_and_minimum_genus.md",
-      "title": "第十九章　曲面映入高维环面，最少需要几个把手"
+      "title": "第十九章　环面目标的曲面配边与最小亏格"
     },
     {
       "id": "bordism-over-spheres-and-normal-disk-surgery",
       "file": "20_bordism_over_spheres_and_normal_disk_surgery.md",
-      "title": "第二十章　目标从圆周变成球面，切片还能够消掉吗"
+      "title": "第二十章　球面目标的定向配边及法盘手术"
     },
     {
       "id": "bordism-over-graphs-and-oriented-surfaces",
       "file": "21_bordism_over_graphs_and_oriented_surfaces.md",
-      "title": "第二十一章　映到多孔曲面时，哪几种切片一起才能把信息读全"
+      "title": "第二十一章　图与闭定向曲面目标的配边分解"
     },
     {
       "id": "surface-cycles-and-bordism-over-two-complexes",
       "file": "22_surface_cycles_and_bordism_over_two_complexes.md",
-      "title": "第二十二章　把二维循环粘成曲面，再问它能不能配边"
+      "title": "第二十二章　二维 CW 复形上的曲面配边与整数同调"
     },
     {
       "id": "three-cell-relations-and-torsion-bordism",
       "file": "23_three_cell_relations_and_torsion_bordism.md",
-      "title": "第二十三章　三维胞腔怎样把一张球面变成零，甚至留下挠元"
+      "title": "第二十三章　三胞腔附着关系与二维定向配边的挠元"
     },
     {
       "id": "unoriented-loop-bordism-and-cutting-graphs",
       "file": "24_unoriented_loop_bordism_and_cutting_graphs.md",
-      "title": "第二十四章　不记方向时，闭路的哪一部分还能配边"
+      "title": "第二十四章　有限图上的无定向低维配边"
     },
     {
       "id": "unoriented-surface-bordism-and-mod-two-cycles",
       "file": "25_unoriented_surface_bordism_and_mod_two_cycles.md",
-      "title": "第二十五章　曲面映入胞腔后，要同时记下哪两项奇偶"
+      "title": "第二十五章　无定向曲面配边的模二同调与欧拉示性数"
     },
     {
       "id": "unoriented-degree-three-and-skeletal-filtration",
       "file": "26_unoriented_degree_three_and_skeletal_filtration.md",
-      "title": "第二十六章　三维源本身可以填，映到空间里为什么仍有两项数据"
+      "title": "第二十六章　三维无定向配边与骨架滤过"
     },
     {
       "id": "unoriented-degree-four-and-characteristic-maps",
       "file": "27_unoriented_degree_four_and_characteristic_maps.md",
-      "title": "第二十七章　四维流形到了低维骨架，哪几类特征数还能留下"
+      "title": "第二十七章　四维无定向配边与特征类推前"
     },
     {
       "id": "spin-surface-tangent-lifts-and-quadratic-refinements",
       "file": "28_spin_surface_tangent_lifts_and_quadratic_refinements.md",
-      "title": "第二十八章　自旋曲面上的闭路，为什么要给交点多记一笔"
+      "title": "第二十八章　自旋曲面的闭路提升与二次细化"
     },
     {
       "id": "arf-invariant-spin-surgery-and-surface-bordism",
       "file": "29_arf_invariant_spin_surgery_and_surface_bordism.md",
-      "title": "第二十九章　哪种自旋曲面没有三维填充"
+      "title": "第二十九章　Arf 不变量与二维自旋配边分类"
     },
     {
       "id": "spin-bordism-over-circle-and-bounding-lifts",
       "file": "30_spin_bordism_over_circle_and_bounding_lifts.md",
-      "title": "第三十章　切下一条圆之后，自旋结构怎样决定能不能封起来"
+      "title": "第三十章　圆周目标的自旋配边与切片分裂"
     },
     {
       "id": "spin-surface-bordism-over-torus-and-quadratic-slope",
       "file": "31_spin_surface_bordism_over_torus_and_quadratic_slope.md",
-      "title": "第三十一章　自旋曲面映到环面，斜着切为什么会多出次数的一位"
+      "title": "第三十一章　环面目标的自旋曲面配边与二次修正"
     },
     {
       "id": "spin-bordism-over-closed-oriented-surfaces",
       "file": "32_spin_bordism_over_closed_oriented_surfaces.md",
-      "title": "第三十二章　目标换成任意亏格的曲面，哪些自旋数据仍然能把配边读全"
+      "title": "第三十二章　闭定向曲面目标的自旋曲面配边"
     },
     {
       "id": "surface-target-maps-and-spin-quadratic-invariants",
       "file": "33_surface_target_maps_and_spin_quadratic_invariants.md",
-      "title": "第三十三章　曲面目标再接一个映射，切片的二次修正怎样传播"
+      "title": "第三十三章　曲面目标映射与自旋配边坐标的自然变换"
     },
     {
       "id": "spin-twists-arf-differences-and-mod-two-target-classes",
       "file": "34_spin_twists_arf_differences_and_mod_two_target_classes.md",
-      "title": "第三十四章　自旋结构改变一份模二闭路数据，如何准确读出 Arf 的改变量"
+      "title": "第三十四章　自旋结构扭换、Arf 差与模二目标类"
     },
     {
       "id": "spin-surface-bordism-over-finite-two-complexes",
       "file": "35_spin_surface_bordism_over_finite_two_complexes.md",
-      "title": "第三十五章　二维胞腔的一条附着路，怎样消掉图上的自旋配边位"
+      "title": "第三十五章　有限二维 CW 复形上的自旋曲面配边"
     },
     {
       "id": "spin-bordism-over-higher-cell-targets",
       "file": "36_spin_bordism_over_higher_cell_targets.md",
-      "title": "第三十六章　给目标再粘一个三维胞腔，自旋曲面的哪些读数会消失"
+      "title": "第三十六章　高维胞腔附着与自旋曲面配边"
     },
     {
       "id": "spin-bordism-of-finite-abelian-classifying-spaces",
       "file": "37_spin_bordism_of_finite_abelian_classifying_spaces.md",
-      "title": "第三十七章　有限阿贝尔群的哪些关系，会在带群背景的自旋曲面上留下读数"
+      "title": "第三十七章　有限阿贝尔群分类空间上的二维自旋配边"
     },
     {
       "id": "spin-bordism-split-cyclic-extensions-and-norm",
       "file": "38_spin_bordism_split_cyclic_extensions_and_norm.md",
-      "title": "第三十八章　两个循环群不再交换时，二维自旋配边还剩下哪些整数读数"
+      "title": "第三十八章　循环群分裂扩张、范数与二维自旋配边"
     },
     {
       "id": "dihedral-spin-bordism-tori-twists-and-quotients",
       "file": "39_dihedral_spin_bordism_tori_twists_and_quotients.md",
-      "title": "第三十九章　二面体群的旋转与反射怎样共同产生一个二阶自旋配边坐标"
+      "title": "第三十九章　二面体群分类空间的自旋配边与杯积"
     },
     {
       "id": "spin-four-manifold-even-intersection-and-circle-surgery",
       "file": "40_spin_four_manifold_even_intersection_and_circle_surgery.md",
-      "title": "第四十章　四维自旋流形上的曲面自交为什么是偶数，基本群又怎样通过配边消去"
+      "title": "第四十章　四维自旋流形的偶交格与圆周手术"
     },
     {
       "id": "spin-dirac-quaternionic-index-and-hypersurface-signature",
       "file": "41_spin_dirac_quaternionic_index_and_hypersurface_signature.md",
-      "title": "第四十一章　自旋四维流形的签名为什么必须按十六跳动，复超曲面怎样给出实例"
+      "title": "第四十一章　四维自旋 Dirac 指数与签名整除性"
     },
     {
       "id": "spin-c-lifts-determinant-lines-and-line-twists",
       "file": "42_spin_c_lifts_determinant_lines_and_line_twists.md",
-      "title": "第四十二章　当自旋提升被模二类挡住时，一条复线丛怎样消去这个障碍"
+      "title": "第四十二章　Spin^c 结构的提升、行列式线丛与扭转"
     },
     {
       "id": "spin-c-four-dimensional-index-and-bordism-numbers",
       "file": "43_spin_c_four_dimensional_index_and_bordism_numbers.md",
-      "title": "第四十三章　Spin^c 四维流形的行列式平方和签名怎样留下两个配边整数"
+      "title": "第四十三章　四维 Spin^c 指数与配边不变量"
     },
     {
       "id": "complex-bordism-degrees-two-four-chern-numbers-and-todd",
       "file": "44_complex_bordism_degrees_two_four_chern_numbers_and_todd.md",
-      "title": "第四十四章　稳定复曲面有两项 Chern 数，为什么它们必须落在一个指数十二的整数格中"
+      "title": "第四十四章　实二维与四维稳定复配边的 Chern 数格"
     },
     {
       "id": "complex-bordism-degree-six-milnor-basis-and-chern-lattice",
       "file": "45_complex_bordism_degree_six_milnor_basis_and_chern_lattice.md",
-      "title": "第四十五章　实六维的射影三维空间为什么还不够，Milnor 超曲面怎样补出全部 Chern 数的整数约束"
+      "title": "第四十五章　实六维稳定复配边的 Milnor 生成元与 Chern 数格"
     },
     {
       "id": "complex-bordism-degree-eight-chern-lattice-and-todd",
       "file": "46_complex_bordism_degree_eight_chern_lattice_and_todd.md",
-      "title": "第四十六章　实八维的五项 Chern 数怎样精确识别复配边，为什么 Todd 数和 Newton 数还不够"
+      "title": "第四十六章　实八维稳定复配边的 Chern 数格与 Todd 数"
     },
     {
       "id": "complex-bordism-degree-ten-milnor-newton-and-chern-lattice",
       "file": "47_complex_bordism_degree_ten_milnor_newton_and_chern_lattice.md",
-      "title": "第四十七章　实十维的最小 Newton 读数为什么是一，怎样用两个 Milnor 超曲面实现完整七维 Chern 格"
+      "title": "第四十七章　实十维稳定复配边的 Milnor 生成元与 Chern 数格"
     },
     {
       "id": "complex-bordism-newton-partition-triangular-lattice-degree-twelve",
       "file": "48_complex_bordism_newton_partition_triangular_lattice_degree_twelve.md",
-      "title": "第四十八章　为什么把 Chern 数换成一整列 Newton 乘积，就能逐层解出实十二维的配边整数坐标"
+      "title": "第四十八章　Newton 特征数的分拆三角公式与实十二维复配边格"
     },
     {
       "id": "complex-bordism-degree-fourteen-milnor-generator-and-lattice-index",
       "file": "49_complex_bordism_degree_fourteen_milnor_generator_and_lattice_index.md",
-      "title": "第四十九章　为什么射影七维空间的八倍 Newton 读数还不够，怎样构造实十四维的十五维整数格"
+      "title": "第四十九章　实十四维稳定复配边的生成元与 Chern 数格指数"
     },
     {
       "id": "solutions",
