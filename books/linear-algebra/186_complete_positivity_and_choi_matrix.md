@@ -9,7 +9,7 @@ $$
 (\operatorname{id}_k\otimes\Phi)\bigl((T_{ij})_{i,j=1}^k\bigr)
 =(\Phi(T_{ij}))_{i,j=1}^k.
 $$
-输出分块矩阵的每块尺寸为 $m\times m$，整体尺寸为 $km\times km$。若此扩张正，则称 $\Phi$ 为 $k$-正；若它对每个正整数 $k$ 都正，则称 $\Phi$ 为完全正。取 $k=1$ 得完全正映射必为正映射，而逆命题一般不成立。
+输出分块矩阵的每块尺寸为 $m\times m$，整体尺寸为 $km\times km$。若此扩张正，则称 $\Phi$ 为 $k$-正；若它对每个正整数 $k$ 都正，则称 $\Phi$ 为完全正。若 $\Phi$ 为 $k$-正且 $1\le j\le k$，可将 $j\times j$ 块半正定矩阵补零为 $k\times k$ 块矩阵，再对其扩张像取前 $j$ 个主块，即得 $j$-正性。特别地，完全正映射必为正映射，而逆命题一般不成立。
 
 例如若存在矩形矩阵 $K_\ell\in\mathbb C^{m\times n}$（$1\le\ell\le r$）使
 $$
@@ -78,7 +78,7 @@ $$
 $$
 C_\tau=\sum_{i,j=1}^n E_{ij}\otimes E_{ji}.
 $$
-对标准张量基 $e_a\otimes e_b$，该矩阵将其映为 $e_b\otimes e_a$。当 $n\ge2$ 时，非零向量 $e_1\otimes e_2-e_2\otimes e_1$ 的像为其相反向量，因而是特征值 $-1$ 的特征向量。所以 $C_\tau$ 不半正定，由定理186.1，$\tau$ 不是完全正映射。因此当输入输出均为该维数时，正线性映射类严格包含完全正映射类。
+对标准张量基 $e_a\otimes e_b$，该矩阵将其映为 $e_b\otimes e_a$。当 $n\ge2$ 时，非零向量 $e_1\otimes e_2-e_2\otimes e_1$ 的像为其相反向量，因而是特征值 $-1$ 的特征向量。所以 $C_\tau$ 不半正定，由定理186.1，$\tau$ 不是完全正映射。因此当输入输出维数同为 $n\ge2$ 时，正线性映射类严格包含完全正映射类。事实上，对该转置映射，取 $\mathbb C^2$ 的标准基 $f_1,f_2$，在 $\mathbb C^2\otimes\mathbb C^n$ 中令 $v=f_1\otimes e_1+f_2\otimes e_2$。半正定矩阵 $vv^*$ 在 $\operatorname{id}_2\otimes\tau$ 下的像将 $f_1\otimes e_2-f_2\otimes e_1$ 映为其负值，因此转置也不是2-正映射。当 $n=1$ 时，转置为恒等映射，当然完全正。
 
 **命题186.3。** 若 $\Phi$ 是保单位且2-正的映射，则对任意 $X\in M_n(\mathbb C)$（不要求 Hermitian），有
 $$

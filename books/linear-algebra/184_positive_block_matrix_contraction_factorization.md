@@ -25,7 +25,7 @@ $$
 反过来，若 (184.2) 对所有 $u,v$ 都成立，则
 $$
 \begin{aligned}
-\binom uv^* H\binom uv
+\begin{pmatrix}u\\v\end{pmatrix}^{*}H\begin{pmatrix}u\\v\end{pmatrix}
 &=u^*Au+v^*Dv+2\operatorname{Re}(u^*Xv)\\
 &\ge u^*Au+v^*Dv-2\sqrt{u^*Au}\sqrt{v^*Dv}\\
 &=(\sqrt{u^*Au}-\sqrt{v^*Dv})^2\ge0.
@@ -55,7 +55,7 @@ K_0=A^{+1/2} X D^{+1/2}
 $$
 也是收缩因子，且为唯一满足 $P_A K_0 P_D=K_0$ 的因子。
 
-**证明。** 若 $H\succeq0$，由上一节的结论，$\operatorname{im}X\subseteq\operatorname{im}A$ 且 $X$ 在 $\ker D$ 上取零值。故 $X=P_A X P_D$，所以 $A^{1/2}K_0D^{1/2}=X$。对于任意 $a\in\mathbb C^n,b\in\mathbb C^m$，在 (184.2) 中代入 $u=A^{+1/2}a,v=D^{+1/2}b$，有
+**证明。** 若 $H\succeq0$，由上一节的结论，$\operatorname{im}X\subseteq\operatorname{im}A$ 且 $X$ 在 $\ker D$ 上取零值。故 $X=P_A X P_D$，所以 $A^{1/2}K_0D^{1/2}=X$。又由伪平方根的谱定义，$P_A A^{+1/2}=A^{+1/2}$ 及 $D^{+1/2}P_D=D^{+1/2}$，直接得到 $P_A K_0P_D=K_0$，即所需支持条件。对于任意 $a\in\mathbb C^n,b\in\mathbb C^m$，在 (184.2) 中代入 $u=A^{+1/2}a,v=D^{+1/2}b$，有
 $$
 |a^*K_0 b|^2\le(a^*P_A a)(b^*P_D b)\le\|a\|_2^2\|b\|_2^2.
 $$
@@ -92,11 +92,11 @@ $$
 $$
 J=\begin{pmatrix}I_r&K_1\\K_1^*&I_s\end{pmatrix}.
 $$
-合同保持秩。由普通 Schur 补的可逆消元，$J$ 与 $\operatorname{diag}(I_r,I_s-K_1^*K_1)$ 合同。故
+合同保持秩。由选取可逆块三角矩阵 $R=\begin{pmatrix}I_r&-K_1\\0&I_s\end{pmatrix}$，直接相乘得 $R^*JR=\operatorname{diag}(I_r,I_s-K_1^*K_1)$。故
 $$
 \operatorname{rank}J=r+s-\dim\ker(I_s-K_1^*K_1).
 $$
-$K_1^*K_1$ 的特征值是奇异值平方（包含必要的零值），因此该核的维数等于奇异值1的重数。而 $K_0$ 在核方向上为零，其奇异值1与 $K_1$ 完全相同，即得 (184.5)。$\square$
+$K_1^*K_1$ 的特征值是奇异值平方（包含必要的零值），因此该核的维数等于奇异值1的重数。而 $K_0$ 在核方向上为零，故其奇异值1的重数与 $K_1$ 相同，即得 (184.5)。还可显式辨认归一化块矩阵的核：$J(u,v)=0$ 等价于 $u=-K_1v$、$(I_s-K_1^*K_1)v=0$。因此每个属于奇异值1的右奇异方向对应一个独立的零方向，其余核方向来自两个原主块的核。$\square$
 
 如果两个主块正定，则 $r=n,s=m$。在这种情况下，块矩阵严格正定当且仅当归一化因子满足 $\|K_0\|_2<1$。每个等于1的奇异值恰对应一个零空间维数；若主块本身奇异，还须计入主块的核维数。
 
