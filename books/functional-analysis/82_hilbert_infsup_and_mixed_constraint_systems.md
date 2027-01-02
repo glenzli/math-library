@@ -14,7 +14,7 @@ $$
 b(x,y)=0\ \text{对所有 }x\ \Longrightarrow y=0.
 $$
 
-第一条等价于 $\|Lx\|\ge\beta\|x\|$，由此知算子单射、值域闭，且其逆在值域上有界。对非零 $X,Y$，归一化到单位球面后可写为 $\inf_{\|x\|=1}\sup_{\|y\|=1}|b(x,y)|\ge\beta$，这就是 inf–sup 条件。采用闭单位球的表述亦涵盖零空间。第二条等价于 $\ker L^*=\{0\}$，由[第八十一章的值域正交关系](81_hilbert_closed_range_and_moore_penrose_inverse.md)知值域稠密。结合两条件知算子为双射，以及 $\|x\|\le\beta^{-1}\|f\|$。右移算子说明第一条不推出第二条：其具有统一下界而其像的正交补非零。相反，以 $1/n$ 为对角元的对角算子具有稠密值域却无严格正的统一下界。
+闭单位球上的上确界恰为 $\|Lx\|$，故第一条等价于 $\|Lx\|\ge\beta\|x\|$，蕴涵单射、闭值域及值域上的有界逆估计。当 $X,Y$ 均非零，亦可写为 $\inf_{\|x\|=1}\sup_{\|y\|=1}|b(x,y)|\ge\beta$。采用闭单位球的原表述可涵盖零空间。第二条等价于 $\ker L^*=\{0\}$，由[第八十一章的值域正交关系](81_hilbert_closed_range_and_moore_penrose_inverse.md)知值域稠密。合并两条得 $L$ 双射，且解满足 $\|x\|\le\beta^{-1}\|f\|=\beta^{-1}\|\ell\|$。反之，若对于每个连续共轭线性右端均存在唯一解，则 $L$ 是有界双射，由有界逆定理得某个 $\beta>0$ 的统一下界；满射也给伴随零核。零空间同时为零时取任意 $\beta>0$ 即可。右移满足第一条却不满足第二条；以 $1/n$ 为对角元的对角算子满足第二条但不具有统一正下界。
 
 ## 82.2 只在约束核里要求强制性
 
@@ -24,7 +24,7 @@ $$
 Ax+B^*\lambda=f,\qquad Bx=g.
 $$
 
-令 $Z=\ker B$。假设约束满足 $\|B^* y\|\ge\beta\|y\|$ 对所有 $y\in Y$ 成立，并且 $A$ 在 $Z$ 上满足 $\operatorname{Re}\langle Az,z\rangle\ge\alpha\|z\|^2$ 对所有 $z\in Z$ 成立，其中 $\alpha,\beta>0$。第一条下界推出 $\ker B^*=\{0\}$ 与 $\operatorname{ran}B^*$ 闭。第八十一章的闭值域定理推出 $B$ 满射。若 $Y\ne\{0\}$，由该章的原算子与伴随算子的约化最小模相等，得 $\|B^\dagger\|\le\beta^{-1}$。因此可取 $x_g=B^\dagger g$，满足 $Bx_g=g$ 和 $\|x_g\|\le\beta^{-1}\|g\|$。若 $Y=\{0\}$，可直接取 $x_g=0$。
+令 $Z=\ker B$。假设存在 $\alpha,\beta>0$，使 $\|B^*y\|\ge\beta\|y\|$ 对所有 $y\in Y$ 成立，且 $\operatorname{Re}\langle Az,z\rangle\ge\alpha\|z\|^2$ 对所有 $z\in Z$ 成立。第一条下界给出 $\ker B^*=\{0\}$ 并保证 $\operatorname{ran}B^*$ 闭；由闭值域定理知 $\operatorname{ran}B$ 闭，再由其正交补为 $\ker B^*=\{0\}$ 知 $B$ 满射。若 $Y\ne\{0\}$，则 $B^*\ne0$ 且约化最小模 $\gamma(B^*)\ge\beta$，又 $\gamma(B)=\gamma(B^*)$，故 $\|B^\dagger\|\le\beta^{-1}$。因此取 $x_g=B^\dagger g$ 可得 $Bx_g=g$ 及 $\|x_g\|\le\beta^{-1}\|g\|$。若 $Y=\{0\}$，取 $x_g=0$，相同结论仍成立。
 
 写 $x=x_g+z$，$z\in Z$。$Z$ 是闭子空间，记 $P_Z:X\to Z$ 为正交投影。将第一式正交投影到 $Z$ 上，乘子项的正交投影为零，因为 $\operatorname{ran}B^*=Z^\perp$。从而先求解
 
@@ -32,7 +32,7 @@ $$
 Cz=P_Z(f-Ax_g),\qquad C=P_ZA|_Z .
 $$
 
-对 $z\in Z$ 有 $\langle Cz,z\rangle=\langle Az,z\rangle$，故 $C$ 具有相同的强制性常数，且 $\|C\|\le\|A\|$。对型 $(z,w)\mapsto\langle Cz,w\rangle$ 及右端 $w\mapsto\langle P_Z(f-Ax_g),w\rangle$（$z,w\in Z$）应用[第六章定理 6.7（Lax–Milgram）](06_riesz_representation_for_hilbert_spaces.md)，得到 $Z$ 中唯一的 $z$。正交投影的范数至多为一，所以 $\|z\|\le\alpha^{-1}(\|f\|+\|A\|\|x_g\|)$。若 $Z=\{0\}$，取 $z=0$。另一方面 $P_Z(f-Ax)=0$，故 $f-Ax\in Z^\perp=\operatorname{ran}B^*$。由于 $B^*$ 单射，存在唯一 $\lambda$ 使 $B^*\lambda=f-Ax$。
+对 $z\in Z$ 有 $\langle Cz,z\rangle=\langle Az,z\rangle$，故 $C$ 具有相同的强制性常数 $\alpha$，且 $\|C\|\le\|A\|$。对型 $(z,w)\mapsto\langle Cz,w\rangle$ 及右端 $w\mapsto\langle P_Z(f-Ax_g),w\rangle$（$z,w\in Z$）应用[第六章定理 6.7（Lax–Milgram）](06_riesz_representation_for_hilbert_spaces.md)，得 $Z$ 中唯一的 $z$，且 $\|z\|\le\alpha^{-1}(\|f\|+\|A\|\|x_g\|)$。若 $Z=\{0\}$，直接取 $z=0$。置 $x=x_g+z$，则 $Bx=g$，并由压缩方程得 $P_Z(f-Ax)=0$，因而 $f-Ax\in Z^\perp=\operatorname{ran}B^*$。由 $B^*$ 单射得唯一的 $\lambda$ 满足 $B^*\lambda=f-Ax$，故原混合方程成立。反向，任一混合方程解均满足 $x-x_g\in Z$ 及上述压缩方程，故其 $x$ 必与所构造者相同，继而由 $B^*$ 单射知 $\lambda$ 也唯一。
 
 ## 82.3 两个常数控制两种不稳定
 
