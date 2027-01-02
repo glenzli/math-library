@@ -9700,7 +9700,7 @@ $$
 
 <div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
 
-上章给 $\sigma^2=\int m^2d\mu$，其中 $m=f+h-Uh$ 连续。若方差为零而某点 $|m|>0$，连续性使其在一个非空开集一致离开零；满支撑使该开集有正测度，矛盾。所以 $m\equiv0$ 点态成立，得到 $f=Uh-h$，且 $h$ Lipschitz 有界。反过来若 $f=Ug-g$ 几乎处处，$g$ 有界，则不变性使每个移位后的等式几乎处处成立，对有限个移位求和得到 $S_nf=U^ng-g$，从而 $\int(S_nf)^2/n\le4\|g\|_\infty^2/n\to0$，即 $\sigma^2=0$。点态余边界沿任意周期轨道求和均为零。若只知道几乎处处等式，不能直接在所有周期点代入；本题由连续 $m$ 给出的点态版本解决该问题。
+上章给 $\sigma^2=\int m^2d\mu$，其中 $m=f+h-Uh$ 连续。若方差为零而某点 $|m|>0$，连续性使其在一个非空开集一致离开零；满支撑使该开集有正测度，矛盾。所以 $m\equiv0$ 点态成立，得到 $f=Uh-h$，且 $h$ Lipschitz 有界。反过来若 $f=Ug-g$ 几乎处处，$g$ 为有界实值 Borel 函数，则不变性使每个移位后的等式几乎处处成立，对有限个移位求和得到 $S_nf=U^ng-g$，从而 $\int(S_nf)^2/n\le4\|g\|_\infty^2/n\to0$，即 $\sigma^2=0$。点态余边界沿任意周期轨道求和均为零。若只知道几乎处处等式，不能直接在所有周期点代入；本题由连续 $m$ 给出的点态版本解决该问题。
 
 </div>
 
@@ -9734,7 +9734,7 @@ d_E(A^jx,A^jp)\le\|A^j(\zeta-\zeta_p)\|
 $$
 
 用周期点和式为零，并由 $F$ 的 Lipschitz 性，
-$|\sum_{j<n}F(A^jx)|\le L_E\epsilon\sum_{j<n}\rho^{n-j}/(1-\rho)\le L_E\epsilon\rho/(1-\rho)^2$。常数与 $n$ 无关，且近返回距离正是 $\epsilon$。
+$|\sum_{j<n}F(A^jx)|\le L_E\epsilon\sum_{j<n}\rho^{n-j}/(1-\rho)\le L_E\epsilon\rho/(1-\rho)^2$。常数与 $n$ 无关，且近返回距离正是 $\epsilon$。若直接使用 $\epsilon |c|^j/(|c|^n-1)$ 并求有限几何和，则进一步得到较小的统一常数 $L_E/(|c|-1)=L_E\rho/(1-\rho)$。
 
 </div>
 
@@ -9826,7 +9826,7 @@ $$
 (\log M_N)'(t)=\frac{\mu(S_Nf e^{tS_N f})}{M_N(t)}=\mathbb E_{N,t}S_N f,
 $$
 
-二阶导数为 $\mathbb E_{N,t}(S_N f)^2-(\mathbb E_{N,t}S_N f)^2$。由解答3的解析导数估计，在任一固定较小实参数区间，均值等于 $N\Lambda'(t)+B'(t)+O(\vartheta^N)$、方差等于 $N\Lambda''(t)+B''(t)+O(\vartheta^N)$。其中参数区间紧，解析函数的导数有界。所以
+二阶导数为 $\mathbb E_{N,t}[(S_N f)^2]-(\mathbb E_{N,t}[S_N f])^2$。由解答3的解析导数估计，在任一固定较小实参数区间，均值等于 $N\Lambda'(t)+B'(t)+O(\vartheta^N)$、方差等于 $N\Lambda''(t)+B''(t)+O(\vartheta^N)$。其中参数区间紧，解析函数的导数有界。所以
 均方误差 $\mathbb E_{N,t}[(S_N f/N-\Lambda'(t))^2]$ 等于方差除以 $N^2$ 与偏差平方之和，分别为 $O(1/N)$ 和 $O(1/N^2)$。因此在小参数区间上一致均方收敛。该倾斜概率随 $N$ 改变，一般不必为正向不变概率。
 
 </div>
@@ -9906,13 +9906,13 @@ $$
 
 <div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
 
-$\mathcal C_K$ 由非负、线性积分等式及一族线性不等式构成，故闭凸且含1。对 $h$ 的点对不等式分别积分另一个变量，得 $e^{-KD_Q}\le h(x)\le e^{KD_Q}$；又 $|h(x)-h(y)|\le e^{KD_Q}(e^{Kd_Q(x,y)}-1)\le Ke^{2KD_Q}d_Q(x,y)$。所以它一致有界且等度连续，Arzelà–Ascoli 加闭性给紧性。按配对逆像，任意点对下 $\mathcal L_t h$ 的比值不超过 $e^{(|t|L_f+K)\rho d_Q(x,y)}=e^{K d_Q(x,y)}$。归一化除以正数 $\mu(\mathcal L_t h)$ 保持这一比值和正性，并将积分调为1；分母至少 $e^{-|t|\|f\|_\infty-KD_Q}$，故归一化在此集合上连续。由 Schauder 不动点定理给 $h_t$，令 $\lambda_t=\mu(\mathcal L_t h_t)>0$，即所需本征式。对数比值不等式直接给 $\operatorname{Lip}(\log h_t)\le K$。若 $K=0$，紧集合只含1，结论也成立。
+$\mathcal C_K$ 由非负、线性积分等式及一族线性不等式构成，故闭凸且含1。对 $h$ 的点对不等式分别积分另一个变量，得 $e^{-KD_Q}\le h(x)\le e^{KD_Q}$；又 $|h(x)-h(y)|\le e^{KD_Q}(e^{Kd_Q(x,y)}-1)\le Ke^{2KD_Q}d_Q(x,y)$。所以它一致有界且等度连续，Arzelà–Ascoli 加闭性给紧性。按配对逆像，任意点对下 $\mathcal L_t h$ 的比值不超过 $e^{(|t|L_f+K)\rho d_Q(x,y)}=e^{K d_Q(x,y)}$。归一化除以正数 $\mu(\mathcal L_t h)$ 保持这一比值和正性，并将积分调为1；分母至少 $e^{-|t|\|f\|_\infty-KD_Q}$，故归一化在此集合上连续。由 Schauder 不动点定理给 $h_t$，令 $\lambda_t=\mu(\mathcal L_t h_t)>0$，即所需本征式。对数比值不等式直接给 $\operatorname{Lip}(\log h_t)\le K$。若 $K=0$，紧集合只含1，结论也成立。注意归一化积分条件使该集合为函数锥中的紧凸截面，非整个锥。
 
 </div>
 
 <div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
 
-对配对 $x_i,y_i$，由 $\log w_i(x)=tf(x_i)+\log h_t(x_i)-\log h_t(x)-\log(m\lambda_t)$，对数差模至多 $(|t|L_f+K)\rho d_Q(x,y)+K d_Q(x,y)=2K d_Q(x,y)$。这样公共索引质量 $\sum_i\min(w_i(x),w_i(y))\ge e^{-2Kd_Q(x,y)}$，将公共质量耦合到同索引，剩余质量归一化乘积补齐（总剩余相等）；若无剩余则全部配对。全匹配前 $j$ 步时，当前距离不超过 $\rho^j d$。有限树中递归条件概率得到
+对配对 $x_i,y_i$，由 $\log w_i(x)=tf(x_i)+\log h_t(x_i)-\log h_t(x)-\log(m\lambda_t)$，对数差模至多 $(|t|L_f+K)\rho d_Q(x,y)+K d_Q(x,y)=2K d_Q(x,y)$。这样公共索引质量 $\sum_i\min(w_i(x),w_i(y))\ge e^{-2Kd_Q(x,y)}$，将公共质量耦合到同索引，若记 $q_i=\min\{w_i(x),w_i(y)\}$，$r=1-\sum_iq_i>0$，则剩余质量取外积 $(w_i(x)-q_i)(w_j(y)-q_j)/r$，其行和及列和恰为相应剩余质量；若 $r=0$ 则仅保留同索引质量。全匹配前 $j$ 步时，当前距离不超过 $\rho^j d$。有限树中递归条件概率得到
 
 $$
 \mathbb P(A_n)\ge\prod_{j=0}^{n-1}e^{-2K\rho^j d}\ge e^{-2Kd/(1-\rho)}=e^{-Bd}.
@@ -9952,7 +9952,7 @@ Lipschitz 半范数不受减常数影响，解答3遂给 $\|M_t^n-\Pi^M\|_{\math
 
 <div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
 
-对任意实 $t$，上一章给 $\lambda_t^{-N}\mathcal L_t^N\to\Pi_t$ 在 Lipschitz 算子范数下几何收敛，$\mu(\Pi_t1)=\nu_t(1/h_t)>0$，故 $N^{-1}\log\mu(\mathcal L_t^N1)\to\log\lambda_t$。固定 $t_0$，因为 $z\mapsto\mathcal L_z$ 整解析且在 $t_0$ 主谱点简单孤立，可照第170章用预解的 Neumann 摄动、两个分离圆周的 Riesz 投影构造解析主值和投影。连续本征向量从正 $h_{t_0}$ 出发在实参数小邻域仍为正；将它除以对应归一化 Markov 核正本征函数，最大最小值比较强制两个正本征值相同，因而各实邻域的对数谱分支拼接为 $\Lambda(t)$。局部谱分解给 $Z_N(z)=\lambda(z)^N[A(z)+O(\vartheta^N)]$、$A(t_0)=\mu(\Pi_{t_0}1)>0$，缩小邻域后取对数得到 $N\log\lambda(z)+\log A(z)+O(\vartheta^N)$；在更小邻域由 Cauchy 估计控制导数。原有限轨道倾斜的均值和方差分别是 $\log Z_N(t)$ 的一、二阶导数，故为 $N\Lambda'(t)+O(1)$、$N\Lambda''(t)+O(1)$。
+对任意实 $t$，上一章给 $\lambda_t^{-N}\mathcal L_t^N\to\Pi_t$ 在 Lipschitz 算子范数下几何收敛，$\mu(\Pi_t1)=\nu_t(1/h_t)>0$，故 $N^{-1}\log\mu(\mathcal L_t^N1)\to\log\lambda_t$。固定 $t_0$，因为 $z\mapsto\mathcal L_z$ 整解析且在 $t_0$ 主谱点简单孤立，可照第170章用预解的 Neumann 摄动、两个分离圆周的 Riesz 投影构造解析主值和投影。对实参数，算子和围绕实谱点的对称 Riesz 投影与复共轭交换。投影 $h_{t_0}$ 并按 $\mu$ 归一化，得到实本征向量，它在一致范数中接近具有正下界的 $h_{t_0}$，故仍严格正；将它除以对应归一化 Markov 核正本征函数，最大最小值比较强制两个正本征值相同，因而各实邻域的对数谱分支拼接为 $\Lambda(t)$。局部谱分解给 $Z_N(z)=\lambda(z)^N[A(z)+O(\vartheta^N)]$、$A(t_0)=\mu(\Pi_{t_0}1)>0$，缩小邻域后取对数得到 $N\log\lambda(z)+\log A(z)+O(\vartheta^N)$；在更小邻域由 Cauchy 估计控制导数。原有限轨道倾斜的均值和方差分别是 $\log Z_N(t)$ 的一、二阶导数，故为 $N\Lambda'(t)+O(1)$、$N\Lambda''(t)+O(1)$。
 
 </div>
 
@@ -9976,7 +9976,7 @@ $$
 
 <div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
 
-$f_t=f-\nu_t(f)$ 为中心化。$M_t$ 的 Lipschitz 谱隙给 $G_t=\sum_{j\ge1}M_t^j f_t$ 绝对收敛。设 $d=f_t+G_t-G_t\circ T$，由 $M_t G_t=G_t-M_tf_t$ 及 $M_t(G_t\circ T)=G_t$，有 $M_td=0$；因此 $\nu_t(d)=0$。不同时间的积利用转移和不变性，$i<j$ 时 $\nu_t[(d\circ T^i)(d\circ T^j)]=\nu_t[(M_t^{j-i}d)d]=0$。故 $\|S_N d\|_{L^2(\nu_t)}^2=N\nu_t(d^2)$。又 $S_N f_t=S_N d-G_t+G_t\circ T^N$，首尾项和的 $L^2$ 范数有界，所以除以 $N$ 的平方范数差由 Cauchy–Schwarz 趋0，得到 $\Lambda''(t)=\nu_t(d^2)$。
+$f_t=f-\nu_t(f)$ 为中心化。$M_t$ 的 Lipschitz 谱隙给 $G_t=\sum_{j\ge1}M_t^j f_t$ 绝对收敛。设 $d=f_t+G_t-G_t\circ T$，由 $M_t G_t=G_t-M_tf_t$ 及 $M_t(G_t\circ T)=G_t$，有 $M_td=0$；因此 $\nu_t(d)=0$。不同时间的积利用转移和不变性，$i<j$ 时 $\nu_t[(d\circ T^i)(d\circ T^j)]=\nu_t[(M_t^{j-i}d)d]=0$。故 $\|S_N d\|_{L^2(\nu_t)}^2=N\nu_t(d^2)$。又 $S_N f_t=S_N d-G_t+G_t\circ T^N$，首尾项和的 $L^2$ 范数至多为 $2\|G_t\|_\infty$，由 Cauchy–Schwarz，平方范数差不超过 $4\|G_t\|_\infty\sqrt{N\nu_t(d^2)}+4\|G_t\|_\infty^2$，除以 $N$ 后趋于零，得到 $\Lambda''(t)=\nu_t(d^2)$。
 
 如果为0，则 $d=0$ 在 $\nu_t$ 几乎处处。$d$ 连续且 $\nu_t$ 完整支持，若某点非零则有非空开邻域上 $|d|$ 有正下界，该邻域测度正，矛盾，因此点态等于0。于是 $f-\nu_t(f)=G_t\circ T-G_t$，在 $\mu$ 下用中心化及不变性得 $\nu_t(f)=0$，原 $f$ 为 Lipschitz 余边界。反之有界余边界使全部 $S_N f$ 统一有界，压力对每个实参数为0。如果去掉完整支持，只能从方差为0知道在 $\nu_t$ 的支持上满足余边界，不足以直接在另外的 $\mu$ 下使用同一关系。
 
@@ -10031,7 +10031,7 @@ $$
 M=|\zeta g(x)|\le\sum_{Ty=x} w(y|x)|g(y)|\le M.
 $$
 
-和按计重逆像理解，每一权项正，故每个逆像都有 $|g(y)|=M$；递归到所有高阶逆像，借其稠密性及连续性得到 $|g|\equiv M$。再令 $\gamma=g/M$，则单位圆值 $e^{iuf(y)}\gamma(y)$ 的正权平均等于单位圆值 $\zeta\gamma(x)$。若有任何项不同，投影到平均方向实部严格小于1，从而平均模不可能为1。因此每个逆像项都等于平均，正是 $e^{iu f(y)}\gamma(y)=\zeta\gamma(Ty)$。逆向将该式在 $Ty=x$ 的所有项加权求和，则 $V_u\gamma(x)=\zeta\gamma(x)$，由解答1谱半径即1。没有必要要求 $\gamma$ 先具有实连续对数。
+和按计重逆像理解，每一权项正，故每个逆像都有 $|g(y)|=M$；递归到所有高阶逆像，借其稠密性及连续性得到 $|g|\equiv M$。再令 $\gamma=g/M$，则单位圆值 $e^{iuf(y)}\gamma(y)$ 的正权平均等于单位圆值 $\zeta\gamma(x)$。若有任何项不同，投影到平均方向实部严格小于1，从而平均模不可能为1。因此每个逆像项都等于平均，正是 $e^{iu f(y)}\gamma(y)=\zeta\gamma(Ty)$。逆向将该式在 $Ty=x$ 的所有项加权求和，则 $V_u\gamma(x)=\zeta\gamma(x)$，由解答1谱半径即1。此等价证明不需预先要求 $\gamma$ 具有实连续对数。不过本章球面单连通，$\gamma=e^{ia}$ 有连续实提升；由一致连续性和近点处的弦长比较（远点由有界性控制），$a$ Lipschitz。若 $u\ne0$，写 $\zeta=e^{ib}$ 后，连续函数 $uf+a-a\circ T-b$ 取值于 $2\pi\mathbb Z$，故在连通球面上恒定；在原不变概率下积分消去常数，得到 $f-\mu(f)=(a/u)\circ T-a/u$。反向实余边界给所有频率的乘法关系。这个实相位强化使用了球面的拓扑性质。
 
 </div>
 
