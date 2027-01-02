@@ -270,32 +270,32 @@
     },
     {
       "id": "stallings-fiber-products-and-malnormal-subgroups",
-      "title": "第五十五章　Stallings 自纤积：共轭交与异常双陪集",
+      "title": "第五十五章　Stallings 自纤积、共轭交与共轭不交子群",
       "file": "55_stallings_fiber_products_and_malnormal_subgroups.md"
     },
     {
       "id": "classical-hanna-neumann-rank-sum-bound",
-      "title": "第五十六章　从纤积顶点度数到经典 Hanna–Neumann 秩和估计",
+      "title": "第五十六章　经典 Hanna–Neumann 约化秩和不等式",
       "file": "56_classical_hanna_neumann_rank_sum_bound.md"
     },
     {
       "id": "cayley-subtrees-and-subgroup-commensurators",
-      "title": "第五十七章　Cayley 树上的最小不变子树与共度化子",
+      "title": "第五十七章　Cayley 树的最小不变子树与共度化子",
       "file": "57_cayley_subtrees_and_subgroup_commensurators.md"
     },
     {
       "id": "abelian-cayley-fourier-spectra-and-expansion-obstruction",
-      "title": "第五十八章　有限阿贝尔群的 Cayley 谱：为什么固定生成元无法保证统一扩张",
+      "title": "第五十八章　有限阿贝尔群的 Cayley 谱与扩张障碍",
       "file": "58_abelian_cayley_fourier_spectra_and_expansion_obstruction.md"
     },
     {
       "id": "quasirandom-groups-convolution-and-product-triples",
-      "title": "第五十九章　拟随机有限群：高维不可约表示怎样迫使乘积三元组混合",
+      "title": "第五十九章　拟随机群的卷积不等式与乘积混合",
       "file": "59_quasirandom_groups_convolution_and_product_triples.md"
     },
     {
       "id": "sl2-unipotent-weights-and-quasirandom-dimension",
-      "title": "第六十章　有限域上的 SL₂：幺幂字符的共轭轨道怎样迫使表示维数增长",
+      "title": "第六十章　有限域上 SL₂ 的幺幂权空间与表示维数下界",
       "file": "60_sl2_unipotent_weights_and_quasirandom_dimension.md"
     },
     {
