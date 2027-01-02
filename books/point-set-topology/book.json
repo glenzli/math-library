@@ -72,7 +72,7 @@
     {
       "id": "uniformities-and-pseudometrics",
       "file": "15_uniformities_and_pseudometrics.md",
-      "title": "第十五章　一致结构：不选一把尺子也能比较远近"
+      "title": "第十五章　一致结构与伪度量"
     },
     {
       "id": "uniform-completion-and-total-boundedness",
@@ -82,12 +82,12 @@
     {
       "id": "paracompactness-and-locally-finite-refinements",
       "file": "17_paracompactness_and_locally_finite_refinements.md",
-      "title": "第十七章　仿紧性：不能只留有限块，就让每点只遇上有限块"
+      "title": "第十七章　仿紧性与局部有限细化"
     },
     {
       "id": "partitions-of-unity-and-dugundji-extension",
       "file": "18_partitions_of_unity_and_dugundji_extension.md",
-      "title": "第十八章　单位分解与向量值延拓：用局部权重拼成一份全局函数"
+      "title": "第十八章　单位分解与向量值延拓"
     },
     {
       "id": "odometers-and-uniform-cylindrical-frequencies",
