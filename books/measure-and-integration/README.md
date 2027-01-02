@@ -12,7 +12,7 @@
 4. [简单函数与非负 Lebesgue 积分](04_nonnegative_lebesgue_integrals.md)
 5. [单调收敛定理与非负积分的运算](05_monotone_convergence_and_additivity.md)
 6. [Fatou 引理与支配收敛](06_fatou_and_dominated_convergence.md)
-7. [积测度与 Tonelli 定理的有限矩形入口](07_product_measures_and_tonelli.md)
+7. [积测度与 Tonelli 定理](07_product_measures_and_tonelli.md)
 8. [可积函数的 Fubini 定理](08_fubini_for_integrable_functions.md)
 9. [乘积空间零集与几乎处处截面](09_product_measure_null_sections.md)
 10. [Radon–Nikodym 导数与 Lebesgue 分解](10_radon_nikodym_and_lebesgue_decomposition.md)

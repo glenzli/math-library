@@ -1,16 +1,16 @@
 # 第九章　乘积空间零集与几乎处处截面
 
-在单位正方形里画出对角线 $y=x$。固定横坐标，沿竖直方向看，对角线只留下一个点，长度是零。再看正方形的左边界：大多数竖直截面是空集，唯独在 $x=0$ 处，截面是整个单位区间。对角线和左边界的面积都是零，可见零面积并不要求每一条竖直截面都没有长度。
+单位正方形中对角线 $y=x$ 的每个竖直截面均为零测单点；左边界只有在 $x=0$ 处的竖直截面为整个单位区间，两者的二维测度均为零。故积空间零测集未必在所有坐标处具有零测截面。
 
-现在从左边界上任取一些点。如果把零面积集合的所有子集都纳入可测范围，这些点仍然构成一个零面积集合。但是，在 $x=0$ 处留下的那批点，作为直线上的集合，未必有 Lebesgue 长度。这里有两个不同的问题：截面能不能测，以及能测的截面有多大。要把两者分清，必须说明在哪个 $\sigma$ 代数里取截面，也必须说明哪些坐标可以例外。
+若对积测度作完备化，左边界的任意子集均成为可测零测集，但其在 $x=0$ 处的竖直截面未必 Lebesgue 可测。以下须区别截面可测性与截面测度，并明确积 $\sigma$ 代数、完备化以及几乎处处的条件。
 
-## 9.1 从截面长度读出乘积测度
+## 9.1 截面可测性与积测度的零集
 
 **约定 9.1（截面）。** 沿用定义 7.3 的记号：$E_x=\{y\in Y:(x,y)\in E\}$，$E^y=\{x\in X:(x,y)\in E\}$。它们分别是 $Y$、$X$ 的子集，可以为空。
 
 **命题 9.2（积可测集的截面）。** 设 $(X,\mathcal A)$ 和 $(Y,\mathcal B)$ 是可测空间，记 $\mathcal P=\mathcal A\otimes\mathcal B$。若 $E\in\mathcal P$，则对所有 $x\in X$ 有 $E_x\in\mathcal B$，对所有 $y\in Y$ 有 $E^y\in\mathcal A$。
 
-**证明。** 命题 7.6 同时给出了可测性与切片公式；其中可测性不需要测度。收集同时满足这两个截面条件的集合 $E$。全集 $X\times Y$ 满足条件。取截面与可数并相容，也与取补相容：在积空间取补后，两个方向的截面分别是在 $Y$ 和 $X$ 中取补。因此收集到的集合构成一个 $\sigma$ 代数。对矩形 $A\times B$，其中 $A\in\mathcal A$、$B\in\mathcal B$，固定 $x$ 得到 $B$ 或空集，固定 $y$ 得到 $A$ 或空集。这个 $\sigma$ 代数包含所有生成矩形，因而包含 $\mathcal P$。
+**证明。** 命题 7.6 同时给出了可测性与截面公式；其中可测性不需要测度。收集同时满足这两个截面条件的集合 $E$。全集 $X\times Y$ 满足条件。取截面与可数并相容，也与取补相容：在积空间取补后，两个方向的截面分别是在 $Y$ 和 $X$ 中取补。因此收集到的集合构成一个 $\sigma$ 代数。对矩形 $A\times B$，其中 $A\in\mathcal A$、$B\in\mathcal B$，固定 $x$ 得到 $B$ 或空集，固定 $y$ 得到 $A$ 或空集。这个 $\sigma$ 代数包含所有生成矩形，因而包含 $\mathcal P$。
 
 **定理 9.3（零测的截面判据）。** 设 $(X,\mathcal A,\mu)$ 和 $(Y,\mathcal B,\nu)$ 都是 $\sigma$ 有限测度空间，$\rho=\mu\otimes\nu$ 是第七章的积测度。若 $E\in\mathcal P=\mathcal A\otimes\mathcal B$，则 $x\mapsto\nu(E_x)$ 和 $y\mapsto\mu(E^y)$ 分别是 $\mathcal A$ 可测和 $\mathcal B$ 可测的非负扩展实值函数，并且
 $$
@@ -22,7 +22,7 @@ $$
 
 若已知 $\rho(E)=0$，也可以用定理 8.4 的 Fubini 公式：两个因子 $\sigma$ 有限，$\mathbf 1_E$ 积可测且绝对可积。但反过来从截面判断 $\rho(E)$ 时，还不知道 $\mathbf 1_E$ 是否可积，不能先用这个版本。
 
-## 9.2 对角线和左边界
+## 9.2 对角线与坐标截面零集
 
 记 $I=[0,1]$，$\mathcal L$ 为[第二章定理 2.12](02_outer_measure_and_measurable_sets.md)的 Lebesgue $\sigma$ 代数在 $I$ 上的限制，$\lambda$ 为相应的长度测度。它完备，单点测度为零。这里用的是定义在 $\mathcal L\otimes\mathcal L$ 上的积测度。整体乘积的完备化在[第五十九章](59_measure_completion_and_products_of_complete_spaces.md)处理。
 
@@ -34,28 +34,28 @@ $$
 $$
 每一层的小区间都覆盖 $I$，所以对角线上的点属于每一层的并。反过来，若 $(x,y)$ 属于右端，则在每一层，$x,y$ 都落在同一个长为 $2^{-n}$ 的区间，故 $|x-y|\le 2^{-n}$ 对所有 $n$ 成立，只能有 $x=y$。右端由可测矩形作可数运算得到，因而 $\Delta$ 积可测。
 
-现在可以用定理 9.3：每个 $\Delta_x=\{x\}$ 的长度都是零，所以对角线的乘积测度为零。方块覆盖也给出直接的面积估计：第 $n$ 层的 $2^n$ 个方块各有面积 $2^{-2n}$，故对角线的测度不超过 $2^{-n}$。方块的边界有重叠不影响这个上界。
+由定理 9.3，每个 $\Delta_x=\{x\}$ 的长度为零，故对角线的乘积测度为零。也可由矩形覆盖直接估计：第 $n$ 层的 $2^n$ 个方块的测度均为 $2^{-2n}$，故对角线的测度不超过 $2^{-n}$。边界重叠不影响次可加性给出的上界。
 
-**例题 9.5（零面积但有一条长截面）。** 求 $L=\{0\}\times I$ 的乘积测度及其两种截面。
+**例题 9.5（存在正测度截面的积零集）。** 求 $L=\{0\}\times I$ 的乘积测度及其两种截面。
 
-**解。** 回看练习 7.3 的左边界例：这里把两个因子都换成完备的 Lebesgue 测度，矩形计算仍相同。由定理 7.2，$(\lambda\otimes\lambda)(L)=\lambda(\{0\})\lambda(I)=0$。竖直截面 $L_0=I$ 的长度为 $1$，其余竖直截面为空；对每个 $y\in I$，水平截面 $L^y=\{0\}$ 的长度为零。定理 9.3 中的“几乎所有”不能换成“所有”。
+**解。** 练习 7.3 的例子采用 Borel Lebesgue 测度；改用其完备化后，矩形测度公式仍适用。由定理 7.2，$(\lambda\otimes\lambda)(L)=\lambda(\{0\})\lambda(I)=0$。竖直截面 $L_0=I$ 的长度为 $1$，其余竖直截面为空；对每个 $y\in I$，水平截面 $L^y=\{0\}$ 的长度为零。定理 9.3 中的“几乎所有”不能换成“所有”。
 
-## 9.3 先完成因子，还是先取乘积
+## 9.3 因子完备化与积测度完备化的比较
 
-**定义 9.6（测度的完成）。** 对测度空间 $(Z,\mathcal F,m)$，把所有能用 $F_-,F_+\in\mathcal F$ 夹住、且满足
+**定义 9.6（测度的完备化）。** 对测度空间 $(Z,\mathcal F,m)$，把所有能用 $F_-,F_+\in\mathcal F$ 夹住、且满足
 $$
 F_-\subseteq E\subseteq F_+,\qquad m(F_+\setminus F_-)=0
 $$
-的 $E\subseteq Z$ 收入 $\overline{\mathcal F}$，并令 $\bar m(E)=m(F_-)$。所得 $(Z,\overline{\mathcal F},\bar m)$ 称为原测度空间的完成。
+的 $E\subseteq Z$ 收入 $\overline{\mathcal F}$，并令 $\bar m(E)=m(F_-)$。所得 $(Z,\overline{\mathcal F},\bar m)$ 称为原测度空间的完备化。
 
-夹逼的两端测度相等。若有两组夹逼，每组的下端都包含于另一组的上端，所以赋给 $E$ 的值与选取无关。取补时交换两端再取补；取可数并时分别并起两端，新差集包含于原差集的并，仍然零测。故 $\overline{\mathcal F}$ 是 $\sigma$ 代数。若被夹的集合两两不交，其下端也两两不交，对下端取并便得到 $\bar m$ 的可数可加性。由定义，完成后的零集恰是原可测零集的子集：一方面可取夹逼的上端作零测覆盖，另一方面可用空集和零测覆盖作夹逼。因此 $\bar m$ 已是完备测度。
+夹逼的两端测度相等。若有两组夹逼，每组的下端都包含于另一组的上端，所以赋给 $E$ 的值与选取无关。取补时交换两端再取补；取可数并时分别并起两端，新差集包含于原差集的并，仍然零测。故 $\overline{\mathcal F}$ 是 $\sigma$ 代数。若被夹的集合两两不交，其下端也两两不交，对下端取并便得到 $\bar m$ 的可数可加性。由定义，完备化后的零集恰是原可测零集的子集：一方面可取夹逼的上端作零测覆盖，另一方面可用空集和零测覆盖作夹逼。因此 $\bar m$ 已是完备测度。
 
 **命题 9.7（两种次序的比较）。** 设 $(X,\mathcal A,\mu)$、$(Y,\mathcal B,\nu)$ 都是 $\sigma$ 有限测度空间。记 $\mathcal P=\mathcal A\otimes\mathcal B$、$\rho=\mu\otimes\nu$，以及 $\mathcal Q=\overline{\mathcal A}\otimes\overline{\mathcal B}$、$q=\bar\mu\otimes\bar\nu$。则
 $$
 \mathcal P\subseteq\mathcal Q\subseteq\overline{\mathcal P},
 \qquad q=\bar\rho|_{\mathcal Q}.
 $$
-若再完成 $(X\times Y,\mathcal Q,q)$，则 $\overline{\mathcal Q}=\overline{\mathcal P}$，且 $\bar q=\bar\rho$。
+若再完备化 $(X\times Y,\mathcal Q,q)$，则 $\overline{\mathcal Q}=\overline{\mathcal P}$，且 $\bar q=\bar\rho$。
 
 **证明。** 原来的生成矩形仍是 $\mathcal Q$ 的生成矩形，所以有第一处包含。对 $A\in\overline{\mathcal A}$、$B\in\overline{\mathcal B}$，按定义 9.6 取夹逼 $A_-\subseteq A\subseteq A_+$、$B_-\subseteq B\subseteq B_+$。矩形 $A\times B$ 夹在 $A_-\times B_-$ 和 $A_+\times B_+$ 之间。这两个原可测矩形的差包含于
 $$
@@ -67,19 +67,19 @@ $$
 $$
 \bar\rho(A\times B)=\rho(A_-\times B_-)=\bar\mu(A)\bar\nu(B).
 $$
-完成后的因子仍由这些有限测度集穷尽。在每个 $X_n\times Y_n$ 上，$q$ 和 $\bar\rho|_{\mathcal Q}$ 的限制都是有限测度，并在生成矩形上相等。由定理 7.2 的有限情形，两者在每个 $X_n\times Y_n$ 的迹 $\sigma$ 代数上相等。由测度的从下连续性，它们在整个 $\mathcal Q$ 上相等。
+完备化后的因子仍由这些有限测度集穷尽。在每个 $X_n\times Y_n$ 上，$q$ 和 $\bar\rho|_{\mathcal Q}$ 的限制都是有限测度，并在生成矩形上相等。由定理 7.2 的有限情形，两者在每个 $X_n\times Y_n$ 的迹 $\sigma$ 代数上相等。由测度的从下连续性，它们在整个 $\mathcal Q$ 上相等。
 
-最后，$\overline{\mathcal P}$ 中集合的原夹逼也是 $\mathcal Q$ 中的夹逼，且差仍为零测，故 $\overline{\mathcal P}\subseteq\overline{\mathcal Q}$。反过来，$\overline{\mathcal Q}$ 中集合的夹逼两端属于 $\overline{\mathcal P}$，差是 $\bar\rho$ 零集。被夹集合是下端与这个零集的某个子集之并，由 $\bar\rho$ 的完备性属于 $\overline{\mathcal P}$。两个完成测度都取夹逼下端的值，故相等。
+最后，$\overline{\mathcal P}$ 中集合的原夹逼也是 $\mathcal Q$ 中的夹逼，且差仍为零测，故 $\overline{\mathcal P}\subseteq\overline{\mathcal Q}$。反过来，$\overline{\mathcal Q}$ 中集合的夹逼两端属于 $\overline{\mathcal P}$，差是 $\bar\rho$ 零集。被夹集合是下端与这个零集的某个子集之并，由 $\bar\rho$ 的完备性属于 $\overline{\mathcal P}$。两个完备化测度都取夹逼下端的值，故相等。
 
-**例题 9.8（完备因子的积仍可能不完备）。** 在例题 9.4 的单位正方形上，找出属于 $\overline{\mathcal L\otimes\mathcal L}$、却不属于 $\mathcal L\otimes\mathcal L$ 的零集。这里的完成相对于 $\lambda\otimes\lambda$。
+**例题 9.8（完备因子的积仍可能不完备）。** 在例题 9.4 的单位正方形上，找出属于 $\overline{\mathcal L\otimes\mathcal L}$、却不属于 $\mathcal L\otimes\mathcal L$ 的零集。这里的完备化相对于 $\lambda\otimes\lambda$。
 
 **解。** 取[第二章反例 2.15](02_outer_measure_and_measurable_sets.md)的集合 $V\subseteq[0,1)$。若它在 $I$ 的迹 $\sigma$ 代数中可测，就可写成实线 Lebesgue 可测集与 $I$ 的交，和反例矛盾。
 
-取 $E=\{0\}\times V$。它是例题 9.5 中零集 $L$ 的子集，故在完成的积空间中可测且零测。逐条读截面，竖直方向上 $E_0=V$ 不可测，其余 $E_x$ 均为空。水平方向上，$E^y$ 在 $y\in V$ 时是零测单点 $\{0\}$，其余为空。若 $E$ 属于 $\mathcal L\otimes\mathcal L$，命题 9.2 会保证每一条截面可测，竖直的 $E_0$ 已排除这一可能。两个因子下的测度都已完备，整体积测度仍需完备化才能纳入 $E$。
+取 $E=\{0\}\times V$。它是例题 9.5 中零集 $L$ 的子集，故在完备化的积空间中可测且为零测集。竖直方向上 $E_0=V$ 不可测，其余 $E_x$ 为空。水平方向上，$E^y$ 在 $y\in V$ 时为零测单点 $\{0\}$，其余为空。若 $E$ 属于 $\mathcal L\otimes\mathcal L$，命题 9.2 保证每个截面均可测，但竖直截面 $E_0$ 不可测，矛盾。因此即使两个因子完备，积测度仍可能不完备；集合 $E$ 仅属于其完备化。
 
-## 9.4 完成以后，哪些截面仍可测
+## 9.4 完备化积测度的几乎处处截面
 
-**命题 9.9（完成积测度下的几乎处处截面）。** 设 $(X,\mathcal A,\mu)$、$(Y,\mathcal B,\nu)$ 都是 $\sigma$ 有限测度空间，$\mathcal P=\mathcal A\otimes\mathcal B$，$\rho=\mu\otimes\nu$。对每个 $E\in\overline{\mathcal P}$，存在 $S\in\mathcal A$、$T\in\mathcal B$，满足 $\mu(S)=\nu(T)=0$，使得
+**命题 9.9（完备化积测度下的几乎处处截面）。** 设 $(X,\mathcal A,\mu)$、$(Y,\mathcal B,\nu)$ 都是 $\sigma$ 有限测度空间，$\mathcal P=\mathcal A\otimes\mathcal B$，$\rho=\mu\otimes\nu$。对每个 $E\in\overline{\mathcal P}$，存在 $S\in\mathcal A$、$T\in\mathcal B$，满足 $\mu(S)=\nu(T)=0$，使得
 - 对每个 $x\notin S$，$E_x\in\overline{\mathcal B}$；
 - 对每个 $y\notin T$，$E^y\in\overline{\mathcal A}$。
 
@@ -87,14 +87,14 @@ $$
 $$
 \bar\rho(E)=\int_X g\,d\mu=\int_Y h\,d\nu.
 $$
-特别地，若 $\bar\rho(E)=0$，则两个方向的截面分别在几乎所有坐标处可测且零测，截面测度取在完成后的因子中。反之，只要其中一个方向有这个性质，就有 $\bar\rho(E)=0$。
+特别地，若 $\bar\rho(E)=0$，则两个方向的截面分别在几乎所有坐标处可测且零测，截面测度取在完备化后的因子中。反之，只要其中一个方向有这个性质，就有 $\bar\rho(E)=0$。
 
 **证明。** 按定义 9.6 取 $E_-,E_+\in\mathcal P$，使 $E_-\subseteq E\subseteq E_+$ 且 $\rho(E_+\setminus E_-)=0$。把定理 9.3 用于差集 $E_+\setminus E_-$，得到两方向的可测零例外集 $S,T$。对 $x\notin S$，有
 $$
 (E_-)_x\subseteq E_x\subseteq (E_+)_x,\qquad
 \nu((E_+)_x\setminus(E_-)_x)=0.
 $$
-两端由命题 9.2 属于 $\mathcal B$。因此 $E_x$ 在完成后可测，且 $\bar\nu(E_x)=\nu((E_-)_x)$。对 $y\notin T$，夹住 $E^y$ 的两端 $(E_-)^y,(E_+)^y$ 属于 $\mathcal A$，差为 $\mu$ 零集，故 $\bar\mu(E^y)=\mu((E_-)^y)$。
+两端由命题 9.2 属于 $\mathcal B$。因此 $E_x$ 在完备化后可测，且 $\bar\nu(E_x)=\nu((E_-)_x)$。对 $y\notin T$，夹住 $E^y$ 的两端 $(E_-)^y,(E_+)^y$ 属于 $\mathcal A$，差为 $\mu$ 零集，故 $\bar\mu(E^y)=\mu((E_-)^y)$。
 
 所以 $g,h$ 分别由定理 9.3 给出的可测函数 $x\mapsto\nu((E_-)_x)$、$y\mapsto\mu((E_-)^y)$ 在可测例外集上填零而得。由引理 6.3.2，这样的改动保持可测性，也不改变非负积分。定理 9.3 给出两个积分都等于 $\rho(E_-)=\bar\rho(E)$。再用该定理证明中的非负积分零测判据，就得到最后的结论；判断截面是否零测时，要把填零的例外集也排除。
 
