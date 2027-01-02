@@ -70,6 +70,10 @@ $$
 
 在无权 Euclidean 球 $B_R\subset\mathbb R^n$ 中，取 $Y_\ell$ 为对应于 $\ell$ 次齐次调和多项式的球面函数。在 $r=R$ 令 $z(R\theta)=Y_\ell(\theta)$，则 $U_z(r\theta)=(r/R)^\ell Y_\ell(\theta)$。它是调和多项式的常数倍，故在原点也光滑；在边界求径向导数得到 $T_0z=(\ell/R)z$。第三十九章的球谐分解表明，各阶 $Y_\ell$ 在边界 $L^2$ 中构成完备的球谐系，故球的 Steklov 谱为 $\ell/R$，$\ell=0,1,\ldots$，重数为相应球谐空间的维数。特别地，$\sigma_1=1/R$。与边界 Laplace 特征值 $\ell(\ell+n-2)/R^2$ 相比，Steklov 特征值随球谐次数线性增长。
 
+![单位圆盘中次数一、二、四的调和模式以及径向衰减](figures/54_disk_harmonic_steklov_modes.svg)
+
+取单位圆盘及边界值 $z(\theta)=\cos(\ell\theta)$。其解析延拓为 $U(r,\theta)=r^\ell\cos(\ell\theta)$，边界上的外法向导数为 $\ell z$，因此 Steklov 特征值为 $\ell$。上图沿 $\theta=0$ 的射线绘制三个相应振幅，下图以各小扇环的中点值着色，展示调和延拓在圆盘内部的正负振荡。图中的色块仅为解析函数的离散绘制，不代表调和函数本身的分段常值近似定义。
+
 离开球之后，可改用第五十三章的边界恒等式。若内部 $\operatorname{Ric}_f^\infty\ge0$，边界 $\mathrm{II}\ge c g_\Sigma$ 且 $H_f\ge h$，其中 $c,h>0$，则对任一正 Steklov 特征值 $\sigma$，将 $L_f U_z=0$、$v=\sigma z$ 代入 (53.2)，并在边界分部积分，得到
 
 代入 (53.2)，左端为 $-\int_M(|\nabla^2U_z|^2+\operatorname{Ric}_f^\infty(\nabla U_z,\nabla U_z))\,d\mu\le0$。右端的混合项 $2\sigma\int_\Sigma z L_f^\Sigma z\,d\sigma_f=-2\sigma\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma_f$，其余两项分别由 $H_f$ 和 $\mathrm{II}$ 的下界控制。
