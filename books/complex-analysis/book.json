@@ -466,32 +466,32 @@
     {
       "id": "simple-parabolic-fatou-coordinates-and-log-corrections",
       "file": "91_simple_parabolic_fatou_coordinates_and_log_corrections.md",
-      "title": "第九十一章　简单抛物点的 Fatou 坐标与对数修正"
+      "title": "第九十一章　简单抛物不动点的 Fatou 坐标与对数修正"
     },
     {
       "id": "indifferent-fixed-points-formal-linearization-and-resonances",
       "file": "92_indifferent_fixed_points_formal_linearization_and_resonances.md",
-      "title": "第九十二章　中性不动点的形式线性化与共振"
+      "title": "第九十二章　中性不动点的 Schröder 方程、形式线性化与共振"
     },
     {
       "id": "small-divisors-and-divergent-linearization-examples",
       "file": "93_small_divisors_and_divergent_linearization_examples.md",
-      "title": "第九十三章　小分母与发散的形式线性化"
+      "title": "第九十三章　小分母现象与形式线性化的发散反例"
     },
     {
       "id": "filled-julia-sets-and-polynomial-escape",
       "file": "94_filled_julia_sets_and_polynomial_escape.md",
-      "title": "第九十四章　多项式逃逸半径与填充 Julia 集"
+      "title": "第九十四章　多项式的逃逸半径、填充 Julia 集与 Julia 集"
     },
     {
       "id": "polynomial-escape-green-functions-and-bottcher-infinity",
       "file": "95_polynomial_escape_green_functions_and_bottcher_infinity.md",
-      "title": "第九十五章　多项式逃逸 Green 函数与无穷远 Böttcher 坐标"
+      "title": "第九十五章　多项式的逃逸 Green 函数与无穷远 Böttcher 坐标"
     },
     {
       "id": "mandelbrot-parameter-sets-and-escape-potential",
       "file": "96_mandelbrot_parameter_sets_and_escape_potential.md",
-      "title": "第九十六章　Mandelbrot 参数集与参数逃逸势"
+      "title": "第九十六章　二次多项式族的 Mandelbrot 集与参数逃逸势"
     },
     {
       "id": "attracting-cycles-critical-orbits-and-quadratic-bulbs",
