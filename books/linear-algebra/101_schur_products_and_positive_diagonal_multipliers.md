@@ -45,7 +45,7 @@ $$
 $$
 \sum_{i=1}^n c_i u_i\otimes v_i=0,
 $$
-任取固定索引 $j$，利用 $u_i$ 线性无关构造线性泛函 $\ell_j$，满足 $\ell_j(u_i)=\delta_{ji}$。对等式作用 $\ell_j\otimes I$，得到 $c_jv_j=0$，由于 $v_j\ne0$，得 $c_j=0$。对每个 $j$ 应用上述论证可知这些简单张量线性无关，故其 Gram 矩阵 $A\odot B$ 正定。$\square$
+任取固定索引 $j$，由于 $u_i$ 线性无关，对其张成的子空间用基坐标定义线性泛函 $\ell_j$，满足 $\ell_j(u_i)=\delta_{ji}$；若该子空间不是整个向量空间，可补全基并在新增基向量上取零以延拓。对等式作用 $\ell_j\otimes I$，得到 $c_jv_j=0$，由于 $v_j\ne0$，得 $c_j=0$。对每个 $j$ 应用上述论证可知这些简单张量线性无关，故其 Gram 矩阵 $A\odot B$ 正定。$\square$
 
 特别地，两个正定矩阵的逐项积正定，但条件不需要两者都正定。例如
 $$
@@ -61,7 +61,7 @@ $$
 \Phi_C:\mathbb C^{n\times n}\to\mathbb C^{n\times n},
 \qquad \Phi_C(X)=C\odot X.
 $$
-由 Schur 乘积定理，该映射保持正半定性。若 $X,Y$ 为 Hermitian 且 $X\succeq Y$，则
+由 Schur 乘积定理，该映射保持正半定性。反之，若一个固定矩阵 $C$ 定义的逐项乘子保持正半定性，取正半定的全一矩阵 $X=\mathbf1\mathbf1^\top$，则 $\Phi_C(X)=C$ 必为 Hermitian 正半定矩阵，因此此条件也是必要条件。若 $X,Y$ 为 Hermitian 且 $X\succeq Y$，则
 $$
 \Phi_C(X)-\Phi_C(Y)=\Phi_C(X-Y)\succeq0.
 $$
