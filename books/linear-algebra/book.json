@@ -836,32 +836,32 @@
     {
       "id": "echelon-grassmann-cells",
       "file": "163_echelon_grassmann_cells.md",
-      "title": "第一百六十三章　Grassmann 空间的阶梯坐标与交维数分层"
+      "title": "第一百六十三章　Grassmann 空间的 Schubert 胞与阶梯坐标"
     },
     {
       "id": "triangular-double-cosets-and-flag-coordinates",
       "file": "164_triangular_double_cosets_and_flag_coordinates.md",
-      "title": "第一百六十四章　完全旗的阶梯坐标与三角双陪集"
+      "title": "第一百六十四章　完全旗的相对位置与 Bruhat 分解"
     },
     {
       "id": "linear-relations-and-quotient-representation",
       "file": "165_linear_relations_and_quotient_representation.md",
-      "title": "第一百六十五章　线性关系与商空间上的单值表示"
+      "title": "第一百六十五章　线性关系的基本子空间与商空间表示"
     },
     {
       "id": "linear-relation-composition-and-duality",
       "file": "166_linear_relation_composition_and_duality.md",
-      "title": "第一百六十六章　线性关系的复合、维数与代数对偶"
+      "title": "第一百六十六章　线性关系复合的维数与代数对偶"
     },
     {
       "id": "von-neumann-trace-inequality",
       "file": "167_von_neumann_trace_inequality.md",
-      "title": "第一百六十七章　von Neumann 迹不等式与奇异方向的匹配"
+      "title": "第一百六十七章　von Neumann 迹不等式及其取等条件"
     },
     {
       "id": "ky-fan-variational-principles",
       "file": "168_ky_fan_variational_principles.md",
-      "title": "第一百六十八章　Ky Fan 变分原理与奇异值部分和"
+      "title": "第一百六十八章　Ky Fan 范数、变分原理与弱优序"
     },
     {
       "id": "singular-value-products-and-log-majorization",
