@@ -41,7 +41,7 @@ $$
  \int_X |fg|\,d\mu
  \le\int_0^\infty f^*(t)g^*(t)\,dt.
 $$
-两边允许为无穷。特别地，若 $E\subset X$ 为可测集且 $\mu(E)<\infty$，
+两边允许为无穷。重排可取无穷值，非负乘积按 $0\cdot\infty=0$ 约定，这也与下文的双层饼积分一致。特别地，若 $E\subset X$ 为可测集且 $\mu(E)<\infty$，
 $$
  \int_E |f|\,d\mu\le\int_0^{\mu(E)} f^*(s)\,ds.
 $$
