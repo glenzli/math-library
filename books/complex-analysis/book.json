@@ -406,32 +406,32 @@
     {
       "id": "stieltjes-inversion-and-atomic-boundary-mass",
       "file": "79_stieltjes_inversion_and_atomic_boundary_mass.md",
-      "title": "第七十九章　Stieltjes 反演：复平面上的读数，怎样还原实轴上的质量"
+      "title": "第七十九章　Stieltjes 变换的反演与原子质量"
     },
     {
       "id": "scalar-line-jump-problems-and-cauchy-factorization",
       "file": "80_scalar_line_jump_problems_and_cauchy_factorization.md",
-      "title": "第八十章　标量跳跃问题：从 Cauchy 积分到乘法因子"
+      "title": "第八十章　标量跳跃问题与 Cauchy 因子分解"
     },
     {
       "id": "circle-jump-factorization-and-winding-index",
       "file": "81_circle_jump_factorization_and_winding_index.md",
-      "title": "第八十一章　圆周的跳跃分解：绕数决定解和障碍"
+      "title": "第八十一章　圆周跳跃的因子分解、绕数与可解性"
     },
     {
       "id": "quadrature-domains-and-schwarz-functions",
       "file": "82_quadrature_domains_and_schwarz_functions.md",
-      "title": "第八十二章　面积求积域与 Schwarz 函数：用几个点读出整块区域"
+      "title": "第八十二章　面积求积域、Schwarz 函数与 Cauchy 变换"
     },
     {
       "id": "polynomial-disk-images-and-exact-area-quadrature",
       "file": "83_polynomial_disk_images_and_exact_area_quadrature.md",
-      "title": "第八十三章　圆盘的多项式像：一个弯边区域为何只需要一个求积点"
+      "title": "第八十三章　圆盘的单叶多项式像与精确面积求积"
     },
     {
       "id": "gaussian-fock-space-and-coherent-kernels",
       "file": "84_gaussian_fock_space_and_coherent_kernels.md",
-      "title": "第八十四章　Gauss 权下的 Fock 空间与相干核"
+      "title": "第八十四章　Gauss 加权 Fock 空间、相干核与酉平移"
     },
     {
       "id": "bargmann-transform-and-time-frequency-translations",
