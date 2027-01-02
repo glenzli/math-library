@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 386" width="800" height="386" role="img" aria-labelledby="title desc">
+<title id="title">Stop 迟滞环与循环耗散</title>
+<desc id="desc">阈值 a=1，幅度 H=3，受力状态由(-3,-1)沿上升分支经(-1,1)至(3,1)，再沿下降分支经(1,-1)回(-3,-1)。循环功为8，等于平行四边形面积。</desc>
+<rect width="800" height="386" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="31" font-size="20" font-weight="600">Stop 迟滞环：循环工作等于面积</text>
+<path d="M121.000 272.000 L121.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="121" y="296" text-anchor="middle" font-size="13">-3</text>
+<path d="M214.000 272.000 L214.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="214" y="296" text-anchor="middle" font-size="13">-2</text>
+<path d="M307.000 272.000 L307.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="307" y="296" text-anchor="middle" font-size="13">-1</text>
+<path d="M400.000 272.000 L400.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="400" y="296" text-anchor="middle" font-size="13">0</text>
+<path d="M493.000 272.000 L493.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="493" y="296" text-anchor="middle" font-size="13">1</text>
+<path d="M586.000 272.000 L586.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="586" y="296" text-anchor="middle" font-size="13">2</text>
+<path d="M679.000 272.000 L679.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="679" y="296" text-anchor="middle" font-size="13">3</text>
+<path d="M121.000 272.000 L679.000 272.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="105" y="276" text-anchor="end" font-size="13">-1</text>
+<path d="M121.000 174.000 L679.000 174.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="105" y="178" text-anchor="end" font-size="13">0</text>
+<path d="M121.000 76.000 L679.000 76.000" stroke="#dee6e8" stroke-width="1"/>
+<text x="105" y="80" text-anchor="end" font-size="13">1</text>
+<path d="M121.000 272.000 L307.000 76.000 L679.000 76.000 L493.000 272.000 L121.000 272.000" fill="#e1efea" stroke="none"/>
+<path d="M102.400 174.000 L697.600 174.000" stroke="#62707a" stroke-width="1.1"/>
+<path d="M400.000 281.800 L400.000 66.200" stroke="#62707a" stroke-width="1.1"/>
+<text x="712" y="178" font-style="italic">r</text>
+<text x="410" y="55" font-style="italic">v</text>
+<path d="M121.000 272.000 L307.000 76.000 L679.000 76.000" fill="none" stroke="#17667a" stroke-width="3.4"/>
+<path d="M679.000 76.000 L493.000 272.000 L121.000 272.000" fill="none" stroke="#b35d22" stroke-width="3.4"/>
+<path d="M214.185 181.069 L218.819 168.922 L206.931 174.185" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M488.000 81.000 L500.000 76.000 L488.000 71.000" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M585.815 166.931 L581.181 179.078 L593.069 173.815" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<path d="M312.000 267.000 L300.000 272.000 L312.000 277.000" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<circle cx="121" cy="272" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="307" cy="76" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="679" cy="76" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<circle cx="493" cy="272" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<text x="121" y="64" font-size="14" fill="#17667a">上升：u 不变</text>
+<text x="450" y="64" font-size="14" fill="#17667a">上升：v = 1</text>
+<text x="430" y="269" font-size="14" fill="#b35d22">下降：u 不变</text>
+<text x="126" y="261" font-size="14" fill="#b35d22">下降：v = −1</text>
+<text x="400" y="195" font-weight="600" font-size="20" text-anchor="middle" fill="#17667a">面积 = 8</text>
+<path d="M110.000 328.000 L145.000 328.000" stroke="#17667a" stroke-width="3"/>
+<text x="154" y="333" >非减输入分支</text>
+<path d="M372.000 328.000 L407.000 328.000" stroke="#b35d22" stroke-width="3"/>
+<text x="416" y="333" >非增输入分支</text>
+<text x="110" y="363" font-size="14">a=1, H=3；水平边长 4，竖直高度 2，循环功 ∫v dr=8。</text>
+</g></svg>
