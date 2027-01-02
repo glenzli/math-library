@@ -70,15 +70,15 @@
 53. [加权 Reilly 公式、边界谱估计与 Heintze–Karcher 不等式](53_weighted_reilly_boundary_eigenvalues_and_heintze_karcher.md)
 
 54. [加权调和延拓与 Steklov 谱](54_weighted_harmonic_extension_and_steklov_spectrum.md)
-55. [热量也能沿边界传开时，通量谱会怎么变](55_wentzel_boundary_diffusion_and_spectral_limits.md)
+55. [Wentzel 边界扩散谱及其渐近极限](55_wentzel_boundary_diffusion_and_spectral_limits.md)
 
-56. [把边界向外推一点，里面的总温度怎样变化](56_weighted_torsion_and_hadamard_domain_variation.md)
-57. [改变边界形状后，哪个通量模式最先变快](57_steklov_hadamard_shape_derivative.md)
+56. [加权扭转刚度及域变分的 Hadamard 公式](56_weighted_torsion_and_hadamard_domain_variation.md)
+57. [单重 Steklov 特征值的 Hadamard 形状导数](57_steklov_hadamard_shape_derivative.md)
 
-58. [几个通量模式原本同速，变形后如何分开](58_multiple_steklov_values_and_first_order_splitting.md)
-59. [同样多的材料，为什么圆球的最低通量谱值最大](59_ball_steklov_optimality_and_quadrupole_response.md)
+58. [重 Steklov 特征值的一阶分裂](58_multiple_steklov_values_and_first_order_splitting.md)
+59. [定体积 Steklov 谱的球形最优性与一阶变分](59_ball_steklov_optimality_and_quadrupole_response.md)
 
-60. [固定周长时，能否把任意平面区域和圆盘比较](60_conformal_boundary_mass_and_weinstock_inequality.md)
+60. [保角边界质量与 Weinstock 不等式](60_conformal_boundary_mass_and_weinstock_inequality.md)
 61. [在圆盘上挖一个孔，为什么周长谱界会失效](61_annulus_steklov_spectrum_and_perimeter_counterexample.md)
 
 62. [把球面捏变形后，第一种温差会消散得更快吗](62_hersch_bound_and_spherical_conformal_balancing.md)
