@@ -40,7 +40,7 @@ $$
 \lim_{r\downarrow0}\frac{\log\eta(B(x,r))}{\log r}=\frac{h}{a}.
 $$
 
-这里假设所涉质量非零，以使对数有意义；下面的 Gibbs 与 Green 概率均满足这一条件。
+这里假设所涉圆柱质量为正且 $h$ 为有限非负数，以使对数及极限比值有意义；下面的 Gibbs 与 Green 概率将在相应指数水平集上满足这些条件；第128章的端点拼接概率也适用。
 
 ## 127.2 Lyapunov 水平集和 Gibbs 精确维数
 
@@ -137,7 +137,7 @@ $$
 \lim_{r\downarrow0}\frac{\log\mu_J(B(x,r))}{\log r}=\frac{\log2}{a}.
 $$
 
-反向，若某点处 Green 测度局部维数存在且等于 $d_0>0$，则利用
+反向，若某点处 Green 测度局部维数存在且等于 $d_0>0$，则闭球具有相同的局部维数极限，因为 $\mu_J(B(x,r))\le\mu_J(\overline B(x,r))\le\mu_J(B(x,2r))$，且 $\log(2r)/\log r\to1$。于是可利用
 
 $$
 \mu_J(\overline B(x,\zeta L_n))\le 2^{-n}
@@ -157,6 +157,15 @@ $$
 $$
 
 公平概率对应于参数 $s=0$，其典型局部维数为 $d_G=\log2/\chi_{\nu_0}$。零压力参数 $s_*$ 则对应于具有最大集合维数的水平集（由 $P(s_*)=0$，维数公式给出 $\dim_H J(a_{s_*})=s_*$）。第125章的严格维数不等式区分了这两种典型尺度结构；由指数关于参数的严格递减性还有 $a_{s_*}<a_0^{\rm typ}:=\chi_{\nu_0}$，因为 $s_*>0$。因此具有整个 Julia 集维数的这个水平集对应于较小的平均膨胀指数。
+
+还可从上述包含关系得到对所有点一致成立的粗局部维数界。由 $r_-^n\le l_{\omega|_n}\le q^n$，并根据 127.1 对半径 $r$ 选取整数 $n$，有 $n\log(1/q)+O(1)\le-\log r\le n\log(1/r_-)+O(1)$。公平圆柱质量为 $2^{-n}$，故同一球圆柱比较给 $n\log 2\le-\log\mu_J(B(x,r))\le(n+j)\log 2$。当 $r\downarrow0$ 时 $n\to\infty$，所以
+$$
+0<\frac{\log2}{\log(1/r_-)}
+\le\liminf_{r\downarrow0}\frac{\log\mu_J(B(x,r))}{\log r}
+\le\limsup_{r\downarrow0}\frac{\log\mu_J(B(x,r))}{\log r}
+\le\frac{\log2}{\log(1/q)}<\infty.
+$$
+特别地，若局部维数存在，则必为有限正值；因此上述局部维数与 Lyapunov 指数的对应没有遗漏零或无穷的情形。
 
 ## 习题
 

@@ -10,7 +10,7 @@ $$
 d_\theta(\omega,\eta)=\theta^{N(\omega,\eta)}
 $$
 
-其中 $N(\omega,\eta)$ 为共同初始符号数，若两词相同则距离为零。该度量诱导紧的乘积拓扑，且对任一符号 $i$，补入相同首符号使距离恰乘 $\theta$。由共同前缀的圆柱长度收缩，编码点距离至多 $2\beta\theta^{N(\omega,\eta)}$。同时 $|p'(x)|=2|x|$ 在该 Cantor Julia 集上有严格正下界，因而 $\phi$ 关于 $d_\theta$ 是 Lipschitz 函数。
+其中 $N(\omega,\eta)$ 为共同初始符号数，若两词相同则距离为零。该度量诱导紧的乘积拓扑，且对任一符号 $i$，补入相同首符号使距离恰乘 $\theta$。由共同前缀的圆柱长度收缩，编码点距离至多 $2\beta\theta^{N(\omega,\eta)}$。同时 $|p'(x)|=2|x|$ 在该 Cantor Julia 集上有严格正下界，具体地，令 $a_0=\sqrt{c-\beta}>0$，则任意两个编码点 $x,y\in J$ 满足 $|x|,|y|\ge a_0$，从而 $|\log(2|x|)-\log(2|y|)|\le a_0^{-1}||x|-|y||\le a_0^{-1}|x-y|$。由编码点的距离界可取 $\operatorname{Lip}_{d_\theta}(\phi)\le2\beta/a_0$。
 
 在复 Banach 空间 $\mathcal B=\operatorname{Lip}(\Sigma,d_\theta)$ 中使用范数 $\|f\|_{\mathcal B}=\|f\|_\infty+\operatorname{Lip}(f)$，其完备性由一致极限及 Lipschitz 差分估计得到。对实参数 $s$，定义有界线性转移算子
 
@@ -42,7 +42,7 @@ $$
 c_s\le h_n(\omega):=\lambda_s^{-n}\mathcal L_s^n1(\omega)\le C_s
 $$
 
-上述估计对所有 $n,\omega$ 成立，正常数可以依赖于 $s$，而与 $n,\omega$ 无关。由上一节的一致变差界还可获得 $h_n$ 的统一 Lipschitz 常数：相同词对应的两个后缀权重之比位于 $e^{-|s|C_0d_\theta}$ 和 $e^{|s|C_0d_\theta}$ 之间，故两权重之差的绝对值至多为 $C'_s d_\theta$ 乘以其中一个权重。对全部词求和，并利用 $h_n$ 的上界，得到 $\operatorname{Lip}(h_n)\le C''_s$。
+具体地，由 $|-\log l_w-\phi_n(w\omega)|\le\log C$，对任意实参数 $s$ 有 $C^{-|s|}l_w^s\le e^{-s\phi_n(w\omega)}\le C^{|s|}l_w^s$。按全部长度 $n$ 的词求和，再利用 126.1 中的 $C^{\pm|s|}e^{nP(s)}$ 配分函数界，故可取 $c_s=C^{-2|s|}$、$C_s=C^{2|s|}$。由上一节的一致变差界还可获得 $h_n$ 的统一 Lipschitz 常数：相同词对应的两个后缀权重之比位于 $e^{-|s|C_0d_\theta}$ 和 $e^{|s|C_0d_\theta}$ 之间，故两权重之差的绝对值至多为 $C'_s d_\theta$ 乘以其中一个权重。对全部词求和，并利用 $h_n$ 的上界，得到 $\operatorname{Lip}(h_n)\le C''_s$。
 
 考虑 Cesàro 平均
 
@@ -77,13 +77,13 @@ p_i(\omega)=\frac{e^{-s\phi(i\omega)}h_s(i\omega)}
 {\lambda_s h_s(\omega)}.
 $$
 
-由特征函数方程，$\sum_i p_i(\omega)=1$。两个概率都为正 Lipschitz 函数，紧性给 $p_i\ge c>0$。因此 $\mathcal P1=1$ 且 $\mathcal P$ 是正 Feller Markov 算子。它可以解释为给定当前后缀 $\omega$，按概率 $p_i(\omega)$ 随机补入首符号，得到下一后缀 $i\omega$。
+由特征函数方程，$\sum_i p_i(\omega)=1$。两个概率都为正 Lipschitz 函数，紧性给 $p_i\ge b_s>0$（此处 $b_s\le1/2$）。因此 $\mathcal P1=1$ 且 $\mathcal P$ 是正 Feller Markov 算子。它可以解释为给定当前后缀 $\omega$，按概率 $p_i(\omega)$ 随机补入首符号，得到下一后缀 $i\omega$。
 
-构造该 Markov 算子的不变概率：从任意点质量 $\delta_{\omega_0}$ 出发，取 $\frac1N\sum_{n=0}^{N-1}(\mathcal P^*)^n\delta_{\omega_0}$ 的弱收敛子列。因为空间紧且 $\mathcal P$ 保持连续函数，首尾相消说明任何极限 $\pi$ 满足 $\mathcal P^*\pi=\pi$。存在性并未要求提前证明路径收缩；唯一性和速率将在下面建立。
+构造该 Markov 算子的不变概率：从任意点质量 $\delta_{\omega_0}$ 出发，取 $\frac1N\sum_{n=0}^{N-1}(\mathcal P^*)^n\delta_{\omega_0}$ 的弱收敛子列。因为空间紧且 $\mathcal P$ 保持连续函数，首尾相消说明任何极限 $\pi$ 满足 $\mathcal P^*\pi=\pi$。存在性并未要求提前证明路径收缩；唯一性和速率将在下面建立。有限分支的 Borel 权重公式也定义了 $\mathcal P$ 对所有有界 Borel 函数的作用。对不变概率 $\pi$，连续测试下的等式 $\int\mathcal P f\,d\pi=\int f\,d\pi$ 由有界函数的单调类定理延拓至有界 Borel 测试，因此后面的可测函数积分恒等式同样有效。
 
 ## 130.4 耦合收缩及谱隙
 
-对两个后缀 $\omega,\eta$，采用二元概率的最大匹配耦合：以概率 $\min(p_i(\omega),p_i(\eta))$ 两边同时选符号 $i$，其余质量分配给不匹配的符号。总匹配概率至少 $2c$，不匹配概率等于 $|p_+(\omega)-p_+(\eta)|\le L_p d_\theta(\omega,\eta)$，其中 $L_p$ 是固定 Lipschitz 常数。
+对两个后缀 $\omega,\eta$，采用二元概率的最大匹配耦合：以概率 $\min(p_i(\omega),p_i(\eta))$ 两边同时选符号 $i$，其余质量分配给不匹配的符号。总匹配概率至少 $2b_s$，不匹配概率等于 $|p_+(\omega)-p_+(\eta)|\le L_p d_\theta(\omega,\eta)$，其中 $L_p$ 是固定 Lipschitz 常数。
 
 为了建立全距离范围上的收缩估计，取 $A\ge1$ 足够大，使 $\theta+L_p/A=:\kappa<1$，定义以下等价有界度量
 
@@ -101,14 +101,14 @@ $$
 
 若初距 $D=1$，下一步距离仍至多1，所以对所有初始对，一步条件期望不增。
 
-选择整数 $K$ 使 $A\theta^K\le1/2$。当初始距 $D=1$，连续 $K$ 步都匹配的条件概率至少 $(2c)^K$（逐步条件概率乘积），在该事件上末距至多1/2，其他事件至多1，所以
+选择整数 $K$ 使 $A\theta^K\le1/2$。当初始距 $D=1$，连续 $K$ 步都匹配的条件概率至少 $(2b_s)^K$（逐步条件概率乘积），在该事件上末距至多1/2，其他事件至多1，所以
 
 $$
 \mathbb E D(\omega_K,\eta_K)
-\le1-\tfrac12(2c)^K.
+\le1-\tfrac12(2b_s)^K.
 $$
 
-当初距 $D<1$，第一步已期望收缩至 $\kappa D$，随后对全距离的非增估计逐步应用，故末距期望仍不超过 $\kappa D$。令 $\kappa_0=\max(\kappa,1-(2c)^K/2)<1$，两情形统一得到 $K$ 步收缩
+当初距 $D<1$，第一步已期望收缩至 $\kappa D$，随后对全距离的非增估计逐步应用，故末距期望仍不超过 $\kappa D$。令 $\kappa_0=\max(\kappa,1-(2b_s)^K/2)<1$，两情形统一得到 $K$ 步收缩
 
 $$
 \mathbb E D(\omega_K,\eta_K)\le\kappa_0D(\omega,\eta).
@@ -136,7 +136,7 @@ $$
 
 例如可取 $\gamma=\kappa_0^{1/K}$，并将取整和等价度量产生的常数计入 $C$。由 Lipschitz 函数在连续函数空间中的一致稠密性（有限圆柱阶梯函数已构成一族稠密的 Lipschitz 函数），任一其他不变概率与 $\pi$ 对全部 Lipschitz 测试函数的积分相同，故不变概率唯一。
 
-谱隙亦可精确定义：令 $\Pi f=\pi(f)1$，$\ker\pi$ 为其闭补空间，则 $\mathcal P=\Pi+N$，其中 $\Pi N=N\Pi=0$，$\|N^n\|\le C\gamma^n$。Neumann 级数说明 $zI-N$ 在 $|z|>\gamma$ 时可逆；因而 $\mathcal P$ 的特征值1为简单孤立特征值，其他谱位于半径 $\gamma$ 的盘内。由乘法共轭，$\mathcal L_s$ 的首特征值 $\lambda_s$ 同样简单孤立，其他谱在半径 $\lambda_s\gamma$ 内。
+谱隙亦可精确定义：令 $\Pi f=\pi(f)1$，$\ker\pi$ 为其闭补空间，则 $\mathcal P=\Pi+N$，其中 $\Pi N=N\Pi=0$，$\|N^n\|\le C\gamma^n$。对 $|z|>\gamma$，Neumann 级数 $\sum_{n\ge0}z^{-n-1}N^n$ 在算子范数中收敛，并由有限部分和乘 $zI-N$ 的恒等式取极限知其为双侧逆。空间分解为常数函数子空间与 $\ker\pi$ 的拓扑直和；在前者上 $\mathcal P$ 为恒等，后者上 $\mathcal P=N$，谱均位于 $|z|\le\gamma$。因此特征值1孤立且代数重数为一，其余谱位于上述圆盘内。由乘法共轭，$\mathcal L_s$ 的首特征值 $\lambda_s$ 同样简单孤立，其他谱在半径 $\lambda_s\gamma$ 内。
 
 ## 130.5 归一化不变概率就是 Gibbs 概率
 
@@ -148,7 +148,9 @@ $$
 \qquad |w|=n.
 $$
 
-由 $h_s$ 的正下界与上界，以及势和与几何长度的统一比较，积分后得到 $\pi([w])\asymp e^{-nP(s)}l_w^s$，常数与词无关。因此 $\pi$ 满足几何 Gibbs 球柱界，取对数积分并除以 $n$ 得 $h(\pi)=P(s)+s\chi_\pi$（过程与第126章的有限层熵论证一致），故其达到压力变分最大值。由该章唯一性，$\pi=\nu_s$。
+由 $h_s$ 的正下界与上界，以及势和与几何长度的统一比较，积分后得到 $\pi([w])\asymp e^{-nP(s)}l_w^s$，常数与词无关。因此 $\pi$ 满足几何 Gibbs 圆柱界，取对数积分并除以 $n$ 得 $h(\pi)=P(s)+s\chi_\pi$（过程与第126章的有限层熵论证一致），故其达到压力变分最大值。由该章唯一性，$\pi=\nu_s$。
+
+对平衡概率识别中的熵率等式，可直接验证如下：$\pi$ 的 Gibbs 界给 $-\log\pi([w])=nP(s)-s\log l_w+O(1)$，该误差与 $w,n$ 无关。又由 125.1 的长度比较及 $\pi$ 的移位不变性，$-\sum_{|w|=n}\pi([w])\log l_w=n\chi_\pi+O(1)$。两式求和后除以 $n$，取极限即得 $h(\pi)=P(s)+s\chi_\pi$，完全满足第126章的变分等式。
 
 由此知该概率在全部圆柱上具有正质量，且存在指数相关衰减。对于 Lipschitz 函数 $f$ 和有界可测函数 $g$，利用 $\mathcal P^n((g\circ\sigma^n)f)=g\mathcal P^nf$ 以及不变性，可得
 

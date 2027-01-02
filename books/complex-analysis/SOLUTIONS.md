@@ -7330,7 +7330,7 @@ $$
 
 <div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
 
-对任一端点 $a_*$ 选择有限参数向对应无穷方向趋近，上一题的极限给 $a_j\to a_*$、$h_j\to H(a_*)$。选择典型块并按受控拼接引理构造紧非空集合 $E$ 和乘积概率 $\vartheta$。完成块总长度为 $n-o(n)$；固定有限阶段在长度 $n$ 中所占比例趋零，故以块长加权的平均目标指数趋于 $a_*$，加权熵趋于 $H(a_*)$。结合统一误差，每个编码点的真实指数为 $a_*$ 且质量负对数除以 $n$ 趋于 $H(a_*)$。因此 $J(a_*)$ 非空，并由球圆柱比较得到该集合上的拼接概率的精确维数 $H(a_*)/a_*$，作为其 Hausdorff 维数下界。
+对任一端点 $a_*$ 选择有限参数向对应无穷方向趋近，第128.1节的端点极限给 $a_j\to a_*$、$h_j\to H(a_*)$。选择典型块并按受控拼接引理构造紧非空集合 $E$ 和乘积概率 $\vartheta$。完成块总长度为 $n-o(n)$；固定有限阶段在长度 $n$ 中所占比例趋零，故以块长加权的平均目标指数趋于 $a_*$，加权熵趋于 $H(a_*)$。结合统一误差，每个编码点的真实指数为 $a_*$ 且质量负对数除以 $n$ 趋于 $H(a_*)$。因此 $J(a_*)$ 非空，并由球圆柱比较得到该集合上的拼接概率的精确维数 $H(a_*)/a_*$，作为其 Hausdorff 维数下界。
 
 反之第127章的通用压力水平集上界给 $\dim_H J(a_*)\le(P(s)+sa_*)/a_*$ 对每个有限 $s$ 成立。按对应无穷方向取极限，得到 $H(a_*)/a_*$ 的上界，匹配下界。内部公式已知，且 $H$ 在内部由 $P(s(a))+s(a)a$ 连续，在端点由熵极限连续，因 $a_->0$，其除以 $a$ 的维数谱在整个闭区间连续。
 
@@ -7386,9 +7386,9 @@ $$
 \ge(d_0-\epsilon)(-\log l_{\omega|_n})+o(n).
 $$
 
-长度对数分母至少年平均正下界乘 $n$（差一个统一常数），故比值下极限至少 $d_0-\epsilon$，令 $\epsilon\downarrow0$ 得 $d_0$。球圆柱比较给 $\vartheta(B(x,r))\le\vartheta([\omega|_n])$，并有 $-\log r=-\log l_{\omega|_n}+O(1)$，故球局部下维数亦至少 $d_0$。
+由 $a_j\ge a_->0$，长度对数分母至少为 $a_-n+o(n)$，故比值下极限至少 $d_0-\epsilon$，令 $\epsilon\downarrow0$ 得 $d_0$。球圆柱比较给 $\vartheta(B(x,r))\le\vartheta([\omega|_n])$，并有 $-\log r=-\log l_{\omega|_n}+O(1)$，故球局部下维数亦至少 $d_0$。
 
-若 $d_0>0$，取 $t\in(0,d_0)$，点态下界说明每个构造集合中的点自某足够小的半径起都有 $\vartheta(B(x,r))\le r^t$。按统一半径阈值分类为可数并（可以先用有理半径的 Borel 条件，利用开球半径从下逼近延拓），因此某一类 $A$ 有正概率。对于 $A$ 的任意充分小覆盖 $\{U_i\}$，选取与 $A$ 相交的每个 $U_i$ 的一点为中心，用半径 $2\operatorname{diam} U_i$ 的球包住该覆盖元；零直径单点由点质量为零处理。球质量上界说明 $\vartheta(A)\le2^t\sum_i(\operatorname{diam} U_i)^t$。取下确界，得 $\mathcal H^t(A)>0$，所以维数至少 $t$；趋向 $d_0$ 即得完整下界。若 $d_0=0$，非空性已保证维数不小于零。
+若 $d_0>0$，取 $t\in(0,d_0)$，点态下界说明每个构造集合中的点自某足够小的半径起都有 $\vartheta(B(x,r))\le r^t$。按统一半径阈值分类为可数并（可以先用有理半径的 Borel 条件，利用开球半径从下逼近延拓），因此某一类 $A$ 有正概率。对于 $A$ 的任意充分小覆盖 $\{U_i\}$，选取与 $A$ 相交的每个 $U_i$ 的一点为中心，用半径 $2\operatorname{diam} U_i$ 的球包住该覆盖元；零直径单点由点质量为零处理。对任意这类可数覆盖，因 $A\cap U_i$ 未必可测，应使用外测度：$\vartheta(A)\le\sum_i\vartheta^*(A\cap U_i)\le2^t\sum_i(\operatorname{diam}U_i)^t$。取下确界，得 $\mathcal H^t(A)>0$，所以维数至少 $t$；趋向 $d_0$ 即得完整下界。若 $d_0=0$，非空性已保证维数不小于零。
 
 </div>
 
@@ -7404,7 +7404,7 @@ $$
 
 <div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
 
-令 $\omega,\eta$ 的公共前缀长度为 $n$。逆分支的共同收缩率 $\theta<1$ 给出编码点距离不超过 $2\beta\theta^n$。在编码点上 $|x|\ge a_0>0$，因此
+令 $\omega,\eta$ 的公共前缀长度为 $n$。逆分支的共同收缩率 $\theta<1$ 给出编码点距离不超过 $2\beta\theta^n$。在编码点上 $|x|\ge a_0=\sqrt{c-\beta}>0$，因此
 $$
 |\log |2x|-\log|2y||\le a_0^{-1}||x|-|y||\le a_0^{-1}|x-y|.
 $$
@@ -7427,7 +7427,7 @@ $$
 </div>
 <div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
 
-分配匹配标签 $i$ 的质量 $\min(p_i(\omega),p_i(\eta))$，剩余的两边质量互补地配对，即得到正确边缘的耦合。匹配率至少 $2c$，不匹配率恰为 $|p_+(\omega)-p_+(\eta)|\le L_p d_\theta$。设 $D=\min(1,A d_\theta)$，选 $A$ 使 $\kappa=\theta+L_p/A<1$。当 $D<1$ 时，匹配后距离为 $\theta D$，不匹配后最多为 $1$，故条件期望不超过 $\theta D+L_p D/A=\kappa D$。当 $D=1$ 时，一步后期望至多 $1$。每一步均不增加期望距离；连续 $K$ 步匹配的概率至少 $(2c)^K$，在此事件上 $D_K\le A\theta^K\le1/2$，其中 $K$ 取足够大。因此若初始 $D=1$，有 $\mathbb E D_K\le1-(2c)^K/2$；若初始 $D<1$，先收缩一步再利用非扩张性得 $\mathbb E D_K\le\kappa D$。统一收缩率为 $\kappa_0=\max(\kappa,1-(2c)^K/2)<1$。
+分配匹配标签 $i$ 的质量 $\min(p_i(\omega),p_i(\eta))$，剩余的两边质量互补地配对，即得到正确边缘的耦合。令 $b_s=\min_{\omega,i}p_i(\omega)>0$，匹配率至少 $2b_s$，不匹配率恰为 $|p_+(\omega)-p_+(\eta)|\le L_p d_\theta$。设 $D=\min(1,A d_\theta)$，选 $A$ 使 $\kappa=\theta+L_p/A<1$。当 $D<1$ 时，匹配后距离为 $\theta D$，不匹配后最多为 $1$，故条件期望不超过 $\theta D+L_p D/A=\kappa D$。当 $D=1$ 时，一步后期望至多 $1$。每一步均不增加期望距离；连续 $K$ 步匹配的概率至少 $(2b_s)^K$，在此事件上 $D_K\le A\theta^K\le1/2$，其中 $K$ 取足够大。因此若初始 $D=1$，有 $\mathbb E D_K\le1-(2b_s)^K/2$；若初始 $D<1$，先收缩一步再利用非扩张性得 $\mathbb E D_K\le\kappa D$。统一收缩率为 $\kappa_0=\max(\kappa,1-(2b_s)^K/2)<1$。
 
 </div>
 <div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
@@ -7441,7 +7441,7 @@ Feller 性和紧致性使任意初始概率的 Cesàro 平均具有不变弱极�
 </div>
 <div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
 
-对于有界可测函数 $f$，$\mathcal P(f\circ\sigma)=f$，不变性给出 $\sigma_*\pi=\pi$。固定长 $n$ 的词 $w$，逐步相乘归一化转移权重得到
+有限分支公式定义了 $\mathcal P$ 在有界 Borel 函数上的作用，而且 $\pi$ 的不变积分等式由单调类定理从连续函数延拓到这类函数。对于有界 Borel 函数 $f$，$\mathcal P(f\circ\sigma)=f$，不变性给出 $\sigma_*\pi=\pi$。固定长 $n$ 的词 $w$，逐步相乘归一化转移权重得到
 $$
 \mathcal P^n 1_{[w]}(\omega)=\lambda^{-n}e^{-s\phi_n(w\omega)}\frac{h(w\omega)}{h(\omega)}.
 $$
@@ -7457,7 +7457,7 @@ $$
 $$
 u=ch_s+(\mathcal L_s-\lambda)^{-1}_{\ker\ell}(v-\ell(v)h_s).
 $$
-逆存在且有界，因为乘以 $h_s$ 将 $\lambda^{-1}\mathcal L_s$ 共轭为有谱隙的 $\mathcal P$，在 $\ker\nu_s$ 上采用 Neumann 级数。因此微分是有界同构，可应用解析隐函数定理。
+记 $M_{h_s}$ 为乘以 $h_s$ 的算子。因 $\lambda^{-1}\mathcal L_s=M_{h_s}\mathcal PM_{h_s}^{-1}$，且在 $\ker\nu_s$ 上 $\sum_{n\ge0}\mathcal P^n$ 按算子范数收敛，故所需逆明确为 $-\lambda^{-1}M_{h_s}(\sum_{n\ge0}\mathcal P^n)M_{h_s}^{-1}$，定义域限制于 $\ker\ell$，并且有界。因此微分是有界同构，可应用解析隐函数定理。
 
 </div>
 <div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
@@ -7471,12 +7471,12 @@ $$
 </div>
 <div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
 
-记 $\overline\phi=\nu(\phi)$、$g=\phi-\overline\phi$，归一方程为 $\mathcal P_t k_t=\zeta(t)k_t$，$\nu(k_t)=1$、$k_0=1$、$\zeta(0)=1$。一次微分给出 $-\mathcal P\phi+\mathcal P k'_0=\zeta'(0)+k'_0$；积分得 $\zeta'=-\overline\phi$。故 $(I-\mathcal P)k'_0=-\mathcal P g$，结合 $\nu(k'_0)=0$ 得 $k'_0=-u$，$u=\sum_{n\ge1}\mathcal P^n g$ 在 Lipschitz 范数收敛。二次微分为
+记 $\overline\phi=\nu(\phi)$、$g=\phi-\overline\phi$，归一方程为 $\mathcal P_t k_t=\zeta(t)k_t$，$\nu(k_t)=1$、$k_0=1$、$\zeta(0)=1$。一次微分给出 $-\mathcal P\phi+\mathcal P k'_0=\zeta'(0)+k'_0$；在 $t=0$ 处积分得 $\zeta'(0)=-\overline\phi$。故 $(I-\mathcal P)k'_0=-\mathcal P g$，结合 $\nu(k'_0)=0$ 得 $k'_0=-u$，$u=\sum_{n\ge1}\mathcal P^n g$ 在 Lipschitz 范数收敛。二次微分为
 $$
 \mathcal P\phi^2-2\mathcal P(\phi k'_0)+\mathcal Pk''_0
 =\zeta''(0)+2\zeta'(0)k'_0+k''_0.
 $$
-积分并消去归一化导数得 $\zeta''=\nu(\phi^2)+2\nu(\phi u)$。因此
+在 $t=0$ 处积分并消去归一化导数得 $\zeta''(0)=\nu(\phi^2)+2\nu(\phi u)$。因此
 $$
 P''(s)=(\log\zeta)''(0)=\nu(g^2)+2\sum_{n\ge1}\nu(g\mathcal P^n g).
 $$
@@ -7485,7 +7485,7 @@ $$
 </div>
 <div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
 
-平稳性使 $\nu((\sum_{j=0}^{n-1}g\circ\sigma^j)^2)/n=\nu(g^2)+2\sum_{k=1}^{n-1}(1-k/n)\nu(g\mathcal P^k g)$，由绝对收敛取极限即为 $P''(s)$。设 $m_0=g+u-u\circ\sigma$，则 $\mathcal Pm_0=\mathcal Pg+\mathcal Pu-u=0$。对 $j<k$，平稳性和 $\mathcal P^{k-j}m_0=0$ 给出 $\nu((m_0\circ\sigma^j)(m_0\circ\sigma^k))=0$，所以其部分和平方期望恰为 $n\nu(m_0^2)$。两种部分和相差 $-u+u\circ\sigma^n$，一致有界；Cauchy–Schwarz 控制交叉项为 $O(\sqrt n)$。除以 $n$ 取极限便得到 $P''(s)=\nu(m_0^2)$。若零，则 $m_0$ 几乎处处零；因其连续且 $\nu$ 全支撑，任一非零点将产生一个有正测度的邻域，矛盾。故余边界等式 $g=u\circ\sigma-u$ 处处成立。
+平稳性使 $\nu((\sum_{j=0}^{n-1}g\circ\sigma^j)^2)/n=\nu(g^2)+2\sum_{k=1}^{n-1}(1-k/n)\nu(g\mathcal P^k g)$，由绝对收敛取极限即为 $P''(s)$。因 $g$ 以及 $u=\sum_{n\ge1}\mathcal P^n g$ 都为实值，设实值函数 $m_0=g+u-u\circ\sigma$，则 $\mathcal Pm_0=\mathcal Pg+\mathcal Pu-u=0$。对 $j<k$，平稳性和 $\mathcal P^{k-j}m_0=0$ 给出 $\nu((m_0\circ\sigma^j)(m_0\circ\sigma^k))=0$，所以其部分和平方期望恰为 $n\nu(m_0^2)$。两种部分和相差 $-u+u\circ\sigma^n$，一致有界；Cauchy–Schwarz 控制交叉项为 $O(\sqrt n)$。除以 $n$ 取极限便得到 $P''(s)=\nu(m_0^2)$。若零，则 $m_0$ 几乎处处零；因其连续且 $\nu$ 全支撑，任一非零点将产生一个有正测度的邻域，矛盾。故余边界等式 $g=u\circ\sigma-u$ 处处成立。
 
 </div>
 <div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">

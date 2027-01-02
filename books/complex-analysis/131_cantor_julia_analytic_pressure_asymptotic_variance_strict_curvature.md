@@ -10,7 +10,7 @@ $$
 \ell(f)=\int f/h\,d\nu.
 $$
 
-因为 $\ell(h)=1$，并且 $\mathcal L_{s_0}f=\lambda h\mathcal P(f/h)$，所以 $\ell(\mathcal L_{s_0}f)=\lambda\ell(f)$。上一章的谱隙保证 $\lambda I-\mathcal L_{s_0}$ 在闭子空间 $\ker\ell$ 上可逆：通过乘 $h$ 共轭至 $\lambda(I-\mathcal P)$ 在 $\nu$ 均值零的子空间上的作用，那里 $\sum_{n\ge0}\mathcal P^n$ 在算子范数收敛，给出其逆。
+因为 $\ell(h)=1$，并且 $\mathcal L_{s_0}f=\lambda h\mathcal P(f/h)$，所以 $\ell(\mathcal L_{s_0}f)=\lambda\ell(f)$。上一章的谱隙保证 $\lambda I-\mathcal L_{s_0}$ 在闭子空间 $\ker\ell$ 上可逆：通过乘 $h$ 共轭至 $\lambda(I-\mathcal P)$ 在 $\nu$ 均值零的子空间上的作用，那里 $\sum_{n\ge0}\mathcal P^n$ 在算子范数收敛。记 $M_h$ 为乘以 $h$ 的算子，则限制于 $\ker\ell$ 的逆为 $\lambda^{-1}M_h(\sum_{n\ge0}\mathcal P^n)M_h^{-1}$，其中级数在 $\ker\nu$ 上作用。
 
 对复参数 $z$，定义
 
@@ -55,7 +55,7 @@ $$
 c_s\xi(s)^n f_s\le\mathcal L_s^n1\le C_s\xi(s)^n f_s.
 $$
 
-另一方面第130章由几何压力给 $\mathcal L_s^n1\asymp e^{nP(s)}$，所以取 $n$ 次对数并令 $n\to\infty$ 即 $\xi(s)=e^{P(s)}$。故 $P(s)=\log\xi(s)$ 在 $s_0$ 附近实解析。由于 $s_0$ 任意，得到
+另一方面第130章由几何压力给 $\mathcal L_s^n1\asymp e^{nP(s)}$，所以取对数、除以 $n$ 并令 $n\to\infty$ 即 $\xi(s)=e^{P(s)}$。故 $P(s)=\log\xi(s)$ 在 $s_0$ 附近实解析。由于 $s_0$ 任意，得到
 
 $$
 \boxed{P\text{ 在 }\mathbb R\text{ 上实解析}.}
@@ -140,7 +140,7 @@ $$
 P''(s_0)=\lim_{n\to\infty}\frac1n\operatorname{Var}_\nu(\phi_n)\ge0.
 $$
 
-为了判断何时严格正，不仅需要此非负性，还需要消去所有可能的时间相关。利用上一节的 $u=\sum_{n\ge1}\mathcal P^n g$，定义
+为了判断何时严格正，不仅需要此非负性，还需要消去所有可能的时间相关。利用上一节的 $u=\sum_{n\ge1}\mathcal P^n g$（$g$ 为实值函数，$\mathcal P$ 保持实值，故 $u$ 也为实值），定义
 
 $$
 m_0=g+u-u\circ\sigma.
@@ -170,7 +170,7 @@ $$
 \phi-\bar\phi=u\circ\sigma-u .
 $$
 
-这样的函数称为连续余边界（coboundary）。代入任意周期词，右侧沿完整周期求和自动抵消：若 $\sigma^n\omega=\omega$，则必有 $\phi_n(\omega)=n\bar\phi$。反之若存在有界连续余边界表示，Birkhoff 中心和始终有界，渐近方差必为零。
+这样的函数称为连续余边界（coboundary）。代入任意周期词，右侧沿完整周期求和自动抵消：若 $\sigma^n\omega=\omega$，则必有 $\phi_n(\omega)=n\bar\phi$。反之，若 $g=v\circ\sigma-v$ 对某个有界连续实函数 $v$ 成立，则 $S_n g=v\circ\sigma^n-v$，其模至多 $2\|v\|_\infty$。因此 $n^{-1}\operatorname{Var}_\nu(\phi_n)=n^{-1}\nu((S_n g)^2)\le4\|v\|_\infty^2/n\to0$，由渐近方差公式得 $P''(s_0)=0$。
 
 ## 131.5 本 Cantor Julia 系统的严格正曲率
 
