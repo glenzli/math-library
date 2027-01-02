@@ -496,32 +496,32 @@
     {
       "id": "attracting-cycles-critical-orbits-and-quadratic-bulbs",
       "file": "97_attracting_cycles_critical_orbits_and_quadratic_bulbs.md",
-      "title": "第九十七章　吸引周期、临界轨道与二次参数主心形"
+      "title": "第九十七章　吸引周期的临界点原理及二次族的主心形与二周期圆盘"
     },
     {
       "id": "polynomial-lemniscates-and-filled-julia-connectivity",
       "file": "98_polynomial_lemniscates_and_filled_julia_connectivity.md",
-      "title": "第九十八章　多项式等模线与填充 Julia 集的连通判据"
+      "title": "第九十八章　多项式等模区域分支计数与填充 Julia 集连通判据"
     },
     {
       "id": "quadratic-inverse-branches-and-cantor-coding",
       "file": "99_quadratic_inverse_branches_and_cantor_coding.md",
-      "title": "第九十九章　大参数二次多项式的逆分支与 Cantor 编码"
+      "title": "第九十九章　二次多项式的一致收缩逆分支与 Cantor 符号动力学"
     },
     {
       "id": "polynomial-exceptional-points-and-julia-backward-orbits",
       "file": "100_polynomial_exceptional_points_and_julia_backward_orbits.md",
-      "title": "第一百章　多项式的例外点与 Julia 集的逆轨道稠密性"
+      "title": "第一百章　多项式例外点的分类与 Julia 集的逆轨道稠密性"
     },
     {
       "id": "chebyshev-quadratic-julia-and-angle-doubling",
       "file": "101_chebyshev_quadratic_julia_and_angle_doubling.md",
-      "title": "第一百零一章　Chebyshev 二次多项式的角度倍增与周期结构"
+      "title": "第一百零一章　Chebyshev 二次多项式的半共轭、周期点与拓扑精确性"
     },
     {
       "id": "chebyshev-arcsine-invariant-measure-and-mixing",
       "file": "102_chebyshev_arcsine_invariant_measure_and_mixing.md",
-      "title": "第一百零二章　Chebyshev Julia 区间上的弧正弦测度与混合性"
+      "title": "第一百零二章　Chebyshev Julia 区间的弧正弦不变测度与混合性"
     },
     {
       "id": "explicit-julia-periodic-point-equidistribution",
