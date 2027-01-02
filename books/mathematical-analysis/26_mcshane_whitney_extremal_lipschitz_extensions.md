@@ -15,13 +15,13 @@ $$
  \tag{26.1}
 $$
 
-**定理 26.1（McShane–Whitney 极值延拓）。** (26.1) 都取有限实值，都是 $f$ 的 $L$-Lipschitz 延拓，并且任意这样的延拓 $F$ 都满足 $F_-\le F\le F_+$。若在某个点 $x$ 处延拓值唯一，则恰有 $F_-(x)=F_+(x)$；反之，区间 $[F_-(x),F_+(x)]$ 内的每个值都由某个全空间延拓达到。
+**定理 26.1（McShane–Whitney 极值延拓）。** (26.1) 都取有限实值，都是 $f$ 的 $L$-Lipschitz 延拓，并且任意这样的延拓 $F$ 都满足 $F_-\le F\le F_+$。在点 $x$ 处延拓值唯一，当且仅当 $F_-(x)=F_+(x)$；反之，区间 $[F_-(x),F_+(x)]$ 内的每个值都由某个全空间延拓达到。
 
-**证明。** 固定 $a_0\in A$。用 $f(a)\le f(a_0)+Ld(a,a_0)$ 和三角不等式，得 $f(a)-Ld(a,x)\le f(a_0)+Ld(a_0,x)$，而取 $a=a_0$ 又给下界函数的一个有限下界。同理 $f(a)+Ld(a,x)\ge f(a_0)-Ld(a_0,x)$，上界函数亦有限。对 $a,b\in A$，
+**证明。** 固定 $a_0\in A$。用 $f(a)\le f(a_0)+Ld(a,a_0)$ 和三角不等式，得 $f(a)-Ld(a,x)\le f(a_0)+Ld(a_0,x)$，而取 $a=a_0$ 又给下界函数的一个有限下界。同理 $f(a)+Ld(a,x)\ge f(a_0)-Ld(a_0,x)$，取 $a=a_0$ 又得到有限上界，故 $F_+$ 亦为有限实值。对 $a,b\in A$，
 $$
           f(a)-Ld(a,x)\le f(b)+Ld(b,x)
 $$
-由 $f(a)-f(b)\le Ld(a,b)\le L(d(a,x)+d(b,x))$ 得到。因此 $F_-\le F_+$。在 $x\in A$ 时，取 $a=x$ 即知两者都等于 $f(x)$。每个单独的锥函数都是 $L$-Lipschitz；例如 $f(a)-Ld(a,x)\le f(a)-Ld(a,y)+Ld(x,y)$，取上确界得 $F_-(x)\le F_-(y)+Ld(x,y)$。交换 $x,y$，即得 Lipschitz 不等式。对 $F_+$ 从同样的逐项不等式取下确界亦然。
+由 $f(a)-f(b)\le Ld(a,b)\le L(d(a,x)+d(b,x))$ 得到。因此 $F_-\le F_+$。当 $x\in A$ 时，取 $a=x$ 得 $F_-(x)\ge f(x)$ 且 $F_+(x)\le f(x)$；再结合 $F_-(x)\le F_+(x)$，两者均等于 $f(x)$。每个单独的锥函数都是 $L$-Lipschitz；例如 $f(a)-Ld(a,x)\le f(a)-Ld(a,y)+Ld(x,y)$，取上确界得 $F_-(x)\le F_-(y)+Ld(x,y)$。交换 $x,y$，即得 Lipschitz 不等式。对 $F_+$ 从同样的逐项不等式取下确界亦然。
 
 任意延拓必须服从前面的锥形约束，故位于两极值延拓之间。在固定 $x$ 处，任何区间值可写成 $(1-t)F_-(x)+tF_+(x)$，$0\le t\le1$。对两个全空间函数取相同系数的凸组合，仍为延拓且 Lipschitz 常数至多 $L$，所以该值可以达到。$\square$
 
@@ -42,7 +42,7 @@ $$
 
 **证明。** 各给定点产生的两个距离约束函数的取值分别相差不超过 $\epsilon$。对逐项比较取上确界或下确界，保留相同误差界。$\square$
 
-**命题 26.3（上确界范数的目标）。** 若 $f:A\to\ell^\infty(I)$ 为 $L$-Lipschitz，其中 $I$ 可为任意指标集，则可把 $f$ 延拓为 $M$ 到同一空间的 $L$-Lipschitz 映射。
+**命题 26.3（上确界范数的目标）。** 在上述非空 $A$ 上，若 $f:A\to\ell^\infty(I)$ 为 $L$-Lipschitz，其中 $I$ 可为任意非空指标集，$\ell^\infty(I)$ 为有界实值坐标族的空间，赋予范数 $\|z\|_\infty=\sup_{i\in I}|z_i|$，则可把 $f$ 延拓为 $M$ 到同一空间的 $L$-Lipschitz 映射。
 
 **证明。** 对每个坐标独立采用 (26.1) 的上包络。固定 $a_0\in A$，所得每个坐标 $F_i(x)$ 与 $f_i(a_0)$ 的差不超过 $Ld(x,a_0)$，因此所得坐标族一致有界，属于 $\ell^\infty(I)$。再对坐标差取上确界，得 $L$-Lipschitz 界并保留原数据。$\square$
 
@@ -66,19 +66,19 @@ $$
 
 <div data-mb-exercise="ch26-ex03">
 
-**26.3** 若 $f:A\to[m,M_0]$ 为 $L$-Lipschitz，证明可以把它延拓到全空间且延拓函数的值仍属于这个闭区间；若 $f$ 已有上下包络，分别说明裁剪后的函数仍是延拓。
+**26.3** 设 $A$ 非空，$m\le M_0$。若 $f:A\to[m,M_0]$ 为 $L$-Lipschitz，证明可以把它延拓到全空间，保持 $L$-Lipschitz 界且延拓函数的值仍属于这个闭区间；若 $f$ 已有上下包络，分别说明裁剪后的函数仍是延拓。
 
 </div>
 
 <div data-mb-exercise="ch26-ex04">
 
-**26.4** 给定 $0<\alpha<1$，证明 $d^\alpha$ 仍是度量。由此构造一个任意度量空间上的实值 $\alpha$-Hölder 延拓，保持原 Hölder 常数。
+**26.4** 给定 $0<\alpha<1$，证明 $d^\alpha$ 仍是度量。设 $A$ 为度量空间 $M$ 的非空子集，$f:A\to\mathbb R$ 为 $\alpha$-Hölder 函数。由此构造其在 $M$ 上的延拓，并保持原 Hölder 常数。
 
 </div>
 
 <div data-mb-exercise="ch26-ex05">
 
-**26.5** 在 $\mathbb R$ 上取数据 $f(0)=0$、$f(1)=(1,0,\dots,0)\in\mathbb R^m$，其欧氏 Lipschitz 常数为一。逐坐标用常数一的上包络，求 $x<0$ 时的值，证明合成后的欧氏 Lipschitz 常数恰为 $\sqrt m$。
+**26.5** 设 $m\ge1$，在 $\mathbb R$ 上取数据 $f(0)=0\in\mathbb R^m$、$f(1)=(1,0,\dots,0)\in\mathbb R^m$，其欧氏 Lipschitz 常数为一。逐坐标用常数一的上包络，求 $x<0$ 时的值，证明合成后的欧氏 Lipschitz 常数恰为 $\sqrt m$。
 
 </div>
 
