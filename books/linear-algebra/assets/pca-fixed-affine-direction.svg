@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="title description">
+<title id="title">固定水平拟合方向时的质心与平方误差</title>
+<desc id="description">数据点是(0,2)、(2,0)、(4,1)，质心是(2,1)。同一水平拟合方向的两条平行直线中，经过质心的y=1的残差依次为1、−1、0，总平方误差2；偏置直线y=0的残差为2、0、1，总平方误差5，多出的3等于三点乘以偏置平方。该图不优化方向。</desc>
+<rect width="900" height="460" rx="12" fill="#fff"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172b3a" font-size="16">
+<text x="26" y="31" font-weight="600" font-size="21">固定方向 U：经过质心的仿射最小二乘</text>
+<text x="26" y="56" font-size="14">只比较平行水平线；不优化拟合方向。</text>
+<circle cx="36" cy="81" r="6" fill="#243a55"/><text x="49" y="86" font-size="14">数据点</text>
+<circle cx="132" cy="81" r="6" fill="#fff" stroke="#1b6e91" stroke-width="2"/><text x="145" y="86" font-size="14">正交投影</text>
+<path d="M 260 73 L 268 81 L 260 89 L 252 81 Z" fill="#f1b752" stroke="#8a5815"/><text x="278" y="86" font-size="14">质心 (2, 1)</text>
+<line x1="389" x2="425" y1="81" y2="81" stroke="#bd5e22" stroke-width="2.5" stroke-dasharray="6 4"/><text x="436" y="86" font-size="14">残差（垂直距离）</text>
+<rect x="20" y="102" width="420" height="334" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="38" y="128" font-size="18" text-anchor="start">y = 1：经过质心</text>
+<line x1="83.6" y1="300" x2="403.7" y2="300" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78.32" y="305" font-size="13" text-anchor="end" fill="#536775">0</text>
+<line x1="83.6" y1="239" x2="403.7" y2="239" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78.32" y="244" font-size="13" text-anchor="end" fill="#536775">1</text>
+<line x1="83.6" y1="178" x2="403.7" y2="178" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78.32" y="183" font-size="13" text-anchor="end" fill="#536775">2</text>
+<line x1="110" y1="321.35" x2="110" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="110" y="336.6" font-size="13" text-anchor="middle" fill="#536775">0</text>
+<line x1="242" y1="321.35" x2="242" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="242" y="336.6" font-size="13" text-anchor="middle" fill="#536775">2</text>
+<line x1="374" y1="321.35" x2="374" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="374" y="336.6" font-size="13" text-anchor="middle" fill="#536775">4</text>
+<line x1="83.6" y1="239" x2="403.7" y2="239" stroke="#1b6e91" stroke-width="3"/>
+<text x="401.71999999999997" y="227" font-size="14" text-anchor="end" fill="#1b6e91">y=1</text>
+<line x1="110" y1="178" x2="110" y2="239" stroke="#bd5e22" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="110" cy="239" r="6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<text x="120" y="212.5" font-size="14" text-anchor="start" fill="#a54e19">1</text>
+<circle cx="110" cy="178" r="6" fill="#243a55"/>
+<text x="118" y="165" font-size="13" text-anchor="start">(0,2)</text>
+<line x1="242" y1="300" x2="242" y2="239" stroke="#bd5e22" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="242" cy="239" r="6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<text x="252" y="273.5" font-size="14" text-anchor="start" fill="#a54e19">1</text>
+<circle cx="242" cy="300" r="6" fill="#243a55"/>
+<text x="232" y="319" font-size="13" text-anchor="end">(2,0)</text>
+<circle cx="374" cy="239" r="6" fill="#243a55"/>
+<text x="366" y="225" font-size="13" text-anchor="end">(4,1)</text>
+<path d="M 242 231 L 250 239 L 242 247 L 234 239 Z" fill="#f1b752" stroke="#8a5815" stroke-width="1.5"/>
+<text x="254" y="230" font-size="13" text-anchor="start" fill="#8a5815">质心</text>
+<text x="230" y="365" font-size="18" text-anchor="middle">总平方误差：1² + 1² + 0² = 2</text>
+<text x="230" y="394" font-size="16" text-anchor="middle" fill="#1b6e91">E(U) = 2</text>
+<rect x="460" y="102" width="420" height="334" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="478" y="128" font-size="18" text-anchor="start">y = 0：偏置一单位</text>
+<line x1="523.6" y1="300" x2="843.7" y2="300" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="518.32" y="305" font-size="13" text-anchor="end" fill="#536775">0</text>
+<line x1="523.6" y1="239" x2="843.7" y2="239" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="518.32" y="244" font-size="13" text-anchor="end" fill="#536775">1</text>
+<line x1="523.6" y1="178" x2="843.7" y2="178" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="518.32" y="183" font-size="13" text-anchor="end" fill="#536775">2</text>
+<line x1="550" y1="321.35" x2="550" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="550" y="336.6" font-size="13" text-anchor="middle" fill="#536775">0</text>
+<line x1="682" y1="321.35" x2="682" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="682" y="336.6" font-size="13" text-anchor="middle" fill="#536775">2</text>
+<line x1="814" y1="321.35" x2="814" y2="159.70000000000002" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="814" y="336.6" font-size="13" text-anchor="middle" fill="#536775">4</text>
+<line x1="523.6" y1="300" x2="843.7" y2="300" stroke="#1b6e91" stroke-width="3"/>
+<text x="841.72" y="288" font-size="14" text-anchor="end" fill="#1b6e91">y=0</text>
+<line x1="550" y1="178" x2="550" y2="300" stroke="#bd5e22" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="550" cy="300" r="6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<text x="560" y="243.0" font-size="14" text-anchor="start" fill="#a54e19">2</text>
+<circle cx="550" cy="178" r="6" fill="#243a55"/>
+<text x="558" y="165" font-size="13" text-anchor="start">(0,2)</text>
+<circle cx="682" cy="300" r="6" fill="#243a55"/>
+<text x="672" y="319" font-size="13" text-anchor="end">(2,0)</text>
+<line x1="814" y1="239" x2="814" y2="300" stroke="#bd5e22" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="814" cy="300" r="6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<text x="824" y="273.5" font-size="14" text-anchor="start" fill="#a54e19">1</text>
+<circle cx="814" cy="239" r="6" fill="#243a55"/>
+<text x="806" y="225" font-size="13" text-anchor="end">(4,1)</text>
+<path d="M 682 231 L 690 239 L 682 247 L 674 239 Z" fill="#f1b752" stroke="#8a5815" stroke-width="1.5"/>
+<text x="694" y="230" font-size="13" text-anchor="start" fill="#8a5815">质心</text>
+<text x="670" y="365" font-size="18" text-anchor="middle">总平方误差：2² + 0² + 1² = 5</text>
+<text x="670" y="394" font-size="16" text-anchor="middle" fill="#1b6e91">E(U) + 3×1² = 5</text>
+</g>
+</svg>
