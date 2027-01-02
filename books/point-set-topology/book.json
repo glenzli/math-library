@@ -121,23 +121,23 @@
     },
     {
       "id": "polish-subspaces-and-complete-metrics",
-      "title": "第二十五章　子空间漏掉了极限点，换一把尺能不能把它补回来",
+      "title": "第二十五章　Polish 空间与完全可度量子空间",
       "file": "25_polish_subspaces_and_complete_metrics.md"
     },
     {
       "id": "baire-property-residual-continuity-and-pettis",
-      "title": "第二十六章　删掉一批拓扑上很薄的点，哪里还能读出连续性",
+      "title": "第二十六章　Baire 范畴与 Baire 可测映射",
       "file": "26_baire_property_residual_continuity_and_pettis.md"
     },
     {
       "id": "left-invariant-metrization-of-topological-groups",
       "file": "27_left_invariant_metrization_of_topological_groups.md",
-      "title": "第二十七章　群里的一小步，怎样拼成对所有平移都一样的距离"
+      "title": "第二十七章　拓扑群的左不变度量化"
     },
     {
       "id": "two-sided-group-completion-and-permutation-limits",
       "file": "28_two_sided_group_completion_and_permutation_limits.md",
-      "title": "第二十八章　给群补极限，为什么不能只要求左边的距离变小"
+      "title": "第二十八章　拓扑群的双边完备化与置换群"
     },
     {
       "id": "sequential-closure-quotients-and-arens-space",
