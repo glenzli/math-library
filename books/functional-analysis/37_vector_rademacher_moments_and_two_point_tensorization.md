@@ -1,8 +1,8 @@
-# 第三十七章　随机和的项变成向量，几种平均还会互相接近吗
+# 第三十七章　向量值 Rademacher 矩与二点超收缩
 
 对于 Banach 空间中的向量值随机符号和，一般不能像实标量情形那样直接展开高次矩，也不具有 Hilbert 空间的内积结构。本章首先证明二点概率空间上的超收缩不等式，再通过混合范数估计将其推广至有限符号立方体，最后利用正平均算子导出不同阶范数矩之间的双侧估计。
 
-## 37.1 给符号加一点随机扰动
+## 37.1 随机符号扰动算子与二点超收缩
 
 在均匀概率空间 $\Xi_N=\{-1,1\}^N$ 中，固定 $0\le\rho\le1$。给定 $x$，独立选 $y_i=x_i$ 的概率为 $(1+\rho)/2$、$y_i=-x_i$ 的概率为 $(1-\rho)/2$。令 $T_\rho f(x)$ 为上述条件分布下 $f(y)$ 的期望。对于 $N=1$，$f(x)=a+bx$ 在该算子下的像为 $a+\rho bx$。在一般的立方体上，令 $w_J(x)=\prod_{j\in J}x_j$，独立性给
 $$
@@ -26,7 +26,7 @@ $$
 $$
 所以左侧逐项不超过 $(a^2+b^2)^m$，即右端范数的 $2m$ 次幂。若取 $f=1+bx$ 并令 $b\to0$，两侧 $2m$ 次方的二次项系数分别是 $m(2m-1)\rho^2$ 与 $m$。当 $\rho$ 超过给定上限时，足够小的非零 $b$ 将违反该不等式。$\square$
 
-## 37.2 估计能张量化，常数不随符号位数累积
+## 37.2 超收缩不等式的张量化
 
 **定理 37.2（有限立方体上的偶阶估计）。** 在任意 $\Xi_N$，若 $m\ge1$ 为整数、$0\le\rho\le(2m-1)^{-1/2}$，则对实标量函数
 $$
@@ -45,7 +45,7 @@ $$
 
 相关证明方法见 [Bonami 关于 Fourier 系数的论文](https://www.numdam.org/articles/10.5802/aif.357/)。本章只使用从 $2$ 到偶数次指数的超收缩不等式，不涉及一般两指数的参数范围。
 
-## 37.3 把估计放到 Banach 值随机和上
+## 37.3 Banach 值 Rademacher 和的矩比较
 
 在实 Banach 空间 $X$ 中任取有限向量列 $x_1,\ldots,x_N$，令 $S(\varepsilon)=\sum_j\varepsilon_jx_j$，记
 $$
@@ -71,31 +71,31 @@ $$
 
 <div data-mb-exercise="ch37-ex01">
 
-**37.1　两位立方体的三个尺度。** 在 $\Xi_2$ 上取 $f(x)=2+x_1-3x_2+5x_1x_2$。给出 $T_\rho f$，再计算其二阶矩，并解释为何两个一次项具有相同的特征乘子。
+**37.1　二元符号立方体的次数乘子。** 在 $\Xi_2$ 上取 $f(x)=2+x_1-3x_2+5x_1x_2$。给出 $T_\rho f$，再计算其二阶矩，并解释为何两个一次项具有相同的特征乘子。
 
 </div>
 
 <div data-mb-exercise="ch37-ex02">
 
-**37.2　不用一般公式核对六阶。** 对 $m=3$，展开 $\mathbb E|a+\rho b\varepsilon|^6$，用 $\rho=1/\sqrt5$ 证明 (37.2) 并指出展开式中系数取等的各项。
+**37.2　二点空间的六阶超收缩估计。** 对 $m=3$，展开 $\mathbb E|a+\rho b\varepsilon|^6$，用 $\rho=1/\sqrt5$ 证明 (37.2) 并指出展开式中系数取等的各项。
 
 </div>
 
 <div data-mb-exercise="ch37-ex03">
 
-**37.3　从四阶拿到一阶。** 对任意 Banach 值一阶 Rademacher 和，利用 $\mathcal M_4\le\sqrt3\,\mathcal M_2$ 与 Hölder 直接得到 $\mathcal M_1\ge\mathcal M_2/3$。说明该论证不依赖内积结构的原因。
+**37.3　向量值随机和的一阶矩下界。** 对任意 Banach 值一阶 Rademacher 和，利用 $\mathcal M_4\le\sqrt3\,\mathcal M_2$ 与 Hölder 直接得到 $\mathcal M_1\ge\mathcal M_2/3$。说明该论证不依赖内积结构的原因。
 
 </div>
 
 <div data-mb-exercise="ch37-ex04">
 
-**37.4　多种阶数的标量对照。** 若实标量 $f=\sum_{|J|\le k}c_Jw_J$，证明 $\|f\|_{2m}\le(2m-1)^{k/2}\|f\|_2$。提示：构造经 $T_\rho$ 映为 $f$ 的 Walsh 多项式，并利用标量 Walsh 字符的正交性。
+**37.4　非齐次标量 Walsh 多项式的矩估计。** 若实标量 $f=\sum_{|J|\le k}c_Jw_J$，证明 $\|f\|_{2m}\le(2m-1)^{k/2}\|f\|_2$。提示：构造经 $T_\rho$ 映为 $f$ 的 Walsh 多项式，并利用标量 Walsh 字符的正交性。
 
 </div>
 
 <div data-mb-exercise="ch37-ex05">
 
-**37.5　和的范数可以是常值。** 在 $\ell^\infty(\Xi_N)$ 中令 $x_j$ 的 $\eta$ 分量等于 $\eta_j$。证明对每个符号向量 $\varepsilon$，$\|\sum_j\varepsilon_jx_j\|_\infty=N$。从而对任意 $1\le p<\infty$，$\mathcal M_p(S)=N$；但个体向量范数的平方和根 $\big(\sum_j\|x_j\|_\infty^2\big)^{1/2}$ 仅为 $\sqrt N$。
+**37.5　随机和恒定范数的实例。** 在 $\ell^\infty(\Xi_N)$ 中令 $x_j$ 的 $\eta$ 分量等于 $\eta_j$。证明对每个符号向量 $\varepsilon$，$\|\sum_j\varepsilon_jx_j\|_\infty=N$。从而对任意 $1\le p<\infty$，$\mathcal M_p(S)=N$；但个体向量范数的平方和根 $\big(\sum_j\|x_j\|_\infty^2\big)^{1/2}$ 仅为 $\sqrt N$。
 
 </div>
 

@@ -196,32 +196,32 @@
     {
       "id": "vector-rademacher-moments-and-two-point-tensorization",
       "file": "37_vector_rademacher_moments_and_two_point_tensorization.md",
-      "title": "第三十七章　随机和的项变成向量，几种平均还会互相接近吗"
+      "title": "第三十七章　向量值 Rademacher 矩与二点超收缩"
     },
     {
       "id": "type-cotype-and-finite-dimensional-distortion",
       "file": "38_type_cotype_and_finite_dimensional_distortion.md",
-      "title": "第三十八章　用随机改符号，量一个空间离欧氏几何有多远"
+      "title": "第三十八章　Rademacher 型、余型与有限维嵌入失真"
     },
     {
       "id": "absolutely-summing-operators-and-hilbert-schmidt",
       "file": "39_absolutely_summing_operators_and_hilbert_schmidt.md",
-      "title": "第三十九章　单个向量不算难，为什么要把一列向量一起送进算子"
+      "title": "第三十九章　绝对求和算子与 Hilbert–Schmidt 算子"
     },
     {
       "id": "pietsch-domination-and-probability-factorization",
       "file": "40_pietsch_domination_and_probability_factorization.md",
-      "title": "第四十章　每列数据可以各选一个探针，怎样换成同一份测量方案"
+      "title": "第四十章　Pietsch 支配定理与概率因子化"
     },
     {
       "id": "unconditional-series-and-compact-c0-synthesis",
       "file": "41_unconditional_series_and_compact_c0_synthesis.md",
-      "title": "第四十一章　级数怎么换顺序都收敛，和尾部的综合算子有什么关系"
+      "title": "第四十一章　无条件级数与 c₀ 上的紧合成算子"
     },
     {
       "id": "dvoretzky-rogers-and-dimension-of-summing",
       "file": "42_dvoretzky_rogers_and_dimension_of_summing.md",
-      "title": "第四十二章　任意无限维空间里，怎样造出不绝对的无条件级数"
+      "title": "第四十二章　Dvoretzky–Rogers 定理与求和算子的维数估计"
     },
     {
       "id": "absolute-projection-constants-and-kadets-snobar",

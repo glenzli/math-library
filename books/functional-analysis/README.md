@@ -44,14 +44,14 @@
 35. [Rademacher 和与 Khintchine 不等式](35_rademacher_sums_and_khintchine_geometry.md)
 36. [Rademacher 投影及端点非补性](36_rademacher_projection_and_endpoint_obstructions.md)
 
-37. [二点张量化和向量 Rademacher 矩比较](37_vector_rademacher_moments_and_two_point_tensorization.md)
-38. [型、余型与有限维嵌入失真](38_type_cotype_and_finite_dimensional_distortion.md)
+37. [向量值 Rademacher 矩与二点超收缩](37_vector_rademacher_moments_and_two_point_tensorization.md)
+38. [Rademacher 型、余型与有限维嵌入失真](38_type_cotype_and_finite_dimensional_distortion.md)
 
-39. [绝对求和算子范数与 Hilbert–Schmidt 等距](39_absolutely_summing_operators_and_hilbert_schmidt.md)
-40. [Pietsch 支配与概率空间因子化](40_pietsch_domination_and_probability_factorization.md)
+39. [绝对求和算子与 Hilbert–Schmidt 算子](39_absolutely_summing_operators_and_hilbert_schmidt.md)
+40. [Pietsch 支配定理与概率因子化](40_pietsch_domination_and_probability_factorization.md)
 
-41. [无条件级数与 c₀ 紧综合](41_unconditional_series_and_compact_c0_synthesis.md)
-42. [John 证书、Dvoretzky–Rogers 与绝对求和维数](42_dvoretzky_rogers_and_dimension_of_summing.md)
+41. [无条件级数与 c₀ 上的紧合成算子](41_unconditional_series_and_compact_c0_synthesis.md)
+42. [Dvoretzky–Rogers 定理与求和算子的维数估计](42_dvoretzky_rogers_and_dimension_of_summing.md)
 
 43. [绝对投影常数与 Kadets–Snobar 上界](43_absolute_projection_constants_and_kadets_snobar.md)
 44. [球面对称平均与欧氏精确投影常数](44_exact_euclidean_projection_by_spherical_averaging.md)
