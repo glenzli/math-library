@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title description">
+<title id="title">Sturm 严格计数与非严格计数的重根跳跃</title>
+<desc id="description">独立四阶可约例，连续对角块为 [0,1;1,0] 及 [2,1;1,2]，原谱按重数为 -1,1,1,3。左图严格计数 N&lt; 在特征值处取左极限，右图非严格计数 N≤ 在特征值处取右极限。实心点表示在该处实际取值，空心点表示不取。特别 t=1 时两计数分别为1和3，序号2及3的特征值均为1。</desc>
+<rect width="920" height="440" rx="12" fill="#fff"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#172b3a" font-size="16">
+<text x="24" y="33" font-weight="600" font-size="20">Sturm 计数：严格与非严格计数在重根处的差别</text>
+<text x="24" y="59" font-size="14">示例 T=diag(T₁,T₂)，T₁=[[0,1],[1,0]]，T₂=[[2,1],[1,2]]；谱按重数为 −1,1,1,3。</text>
+<rect x="20" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="39" y="107" font-size="18" text-anchor="start">严格计数 N&lt;(t)（左连续）</text>
+<line x1="78" y1="324" x2="382" y2="324" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="329" font-size="13" text-anchor="end" fill="#536775">0</text>
+<line x1="78" y1="279" x2="382" y2="279" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="284" font-size="13" text-anchor="end" fill="#536775">1</text>
+<line x1="78" y1="234" x2="382" y2="234" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="239" font-size="13" text-anchor="end" fill="#536775">2</text>
+<line x1="78" y1="189" x2="382" y2="189" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="194" font-size="13" text-anchor="end" fill="#536775">3</text>
+<line x1="78" y1="144" x2="382" y2="144" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="149" font-size="13" text-anchor="end" fill="#536775">4</text>
+<line x1="90" y1="324" x2="90" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="90" y="345" font-size="13" text-anchor="middle" fill="#536775">-2</text>
+<line x1="137" y1="324" x2="137" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="137" y="345" font-size="13" text-anchor="middle" fill="#536775">-1</text>
+<line x1="184" y1="324" x2="184" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="184" y="345" font-size="13" text-anchor="middle" fill="#536775">0</text>
+<line x1="231" y1="324" x2="231" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="231" y="345" font-size="13" text-anchor="middle" fill="#536775">1</text>
+<line x1="278" y1="324" x2="278" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="278" y="345" font-size="13" text-anchor="middle" fill="#536775">2</text>
+<line x1="325" y1="324" x2="325" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="325" y="345" font-size="13" text-anchor="middle" fill="#536775">3</text>
+<line x1="372" y1="324" x2="372" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="372" y="345" font-size="13" text-anchor="middle" fill="#536775">4</text>
+<line x1="78" y1="324" x2="389" y2="324" stroke="#91a5af" stroke-width="1.4"/>
+<line x1="78" y1="324" x2="78" y2="132" stroke="#91a5af" stroke-width="1.4"/>
+<text x="396" y="329" font-size="13" text-anchor="start">t</text>
+<line x1="231" y1="324" x2="231" y2="149" stroke="#b85c26" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="90" y1="324" x2="137" y2="324" stroke="#1b6e91" stroke-width="3"/>
+<line x1="137" y1="279" x2="231" y2="279" stroke="#1b6e91" stroke-width="3"/>
+<line x1="231" y1="189" x2="325" y2="189" stroke="#1b6e91" stroke-width="3"/>
+<line x1="325" y1="144" x2="372" y2="144" stroke="#1b6e91" stroke-width="3"/>
+<circle cx="137" cy="324" r="5.6" fill="#1b6e91" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="137" cy="279" r="5.6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="231" cy="279" r="5.6" fill="#1b6e91" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="231" cy="189" r="5.6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="325" cy="189" r="5.6" fill="#1b6e91" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="325" cy="144" r="5.6" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<circle cx="90" cy="324" r="4" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<circle cx="372" cy="144" r="4" fill="#1b6e91" stroke="none" stroke-width="0"/>
+<text x="241" y="269" font-size="14" text-anchor="start" fill="#a64b21">t=1 → 1</text>
+<circle cx="53" cy="378" r="5.3" fill="#1b6e91" stroke="#1b6e91" stroke-width="2"/>
+<text x="65" y="383" font-size="13" text-anchor="start">实际取值</text>
+<circle cx="170" cy="378" r="5.3" fill="#fff" stroke="#1b6e91" stroke-width="2"/>
+<text x="182" y="383" font-size="13" text-anchor="start">端点不取</text>
+<text x="234" y="405" font-size="13" text-anchor="middle">按特征值重数计数；横轴只示区间 [−2,4]。</text>
+<rect x="472" y="78" width="428" height="340" rx="9" fill="#f7f9fb" stroke="#d4e0e6"/>
+<text x="491" y="107" font-size="18" text-anchor="start">非严格计数 N≤(t)（右连续）</text>
+<line x1="530" y1="324" x2="834" y2="324" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="524" y="329" font-size="13" text-anchor="end" fill="#536775">0</text>
+<line x1="530" y1="279" x2="834" y2="279" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="524" y="284" font-size="13" text-anchor="end" fill="#536775">1</text>
+<line x1="530" y1="234" x2="834" y2="234" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="524" y="239" font-size="13" text-anchor="end" fill="#536775">2</text>
+<line x1="530" y1="189" x2="834" y2="189" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="524" y="194" font-size="13" text-anchor="end" fill="#536775">3</text>
+<line x1="530" y1="144" x2="834" y2="144" stroke="#dce5e9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="524" y="149" font-size="13" text-anchor="end" fill="#536775">4</text>
+<line x1="542" y1="324" x2="542" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="542" y="345" font-size="13" text-anchor="middle" fill="#536775">-2</text>
+<line x1="589" y1="324" x2="589" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="589" y="345" font-size="13" text-anchor="middle" fill="#536775">-1</text>
+<line x1="636" y1="324" x2="636" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="636" y="345" font-size="13" text-anchor="middle" fill="#536775">0</text>
+<line x1="683" y1="324" x2="683" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="683" y="345" font-size="13" text-anchor="middle" fill="#536775">1</text>
+<line x1="730" y1="324" x2="730" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="730" y="345" font-size="13" text-anchor="middle" fill="#536775">2</text>
+<line x1="777" y1="324" x2="777" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="777" y="345" font-size="13" text-anchor="middle" fill="#536775">3</text>
+<line x1="824" y1="324" x2="824" y2="329" stroke="#91a5af" stroke-width="1"/>
+<text x="824" y="345" font-size="13" text-anchor="middle" fill="#536775">4</text>
+<line x1="530" y1="324" x2="841" y2="324" stroke="#91a5af" stroke-width="1.4"/>
+<line x1="530" y1="324" x2="530" y2="132" stroke="#91a5af" stroke-width="1.4"/>
+<text x="848" y="329" font-size="13" text-anchor="start">t</text>
+<line x1="683" y1="324" x2="683" y2="149" stroke="#b85c26" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="542" y1="324" x2="589" y2="324" stroke="#268268" stroke-width="3"/>
+<line x1="589" y1="279" x2="683" y2="279" stroke="#268268" stroke-width="3"/>
+<line x1="683" y1="189" x2="777" y2="189" stroke="#268268" stroke-width="3"/>
+<line x1="777" y1="144" x2="824" y2="144" stroke="#268268" stroke-width="3"/>
+<circle cx="589" cy="324" r="5.6" fill="#fff" stroke="#268268" stroke-width="2"/>
+<circle cx="589" cy="279" r="5.6" fill="#268268" stroke="#268268" stroke-width="2"/>
+<circle cx="683" cy="279" r="5.6" fill="#fff" stroke="#268268" stroke-width="2"/>
+<circle cx="683" cy="189" r="5.6" fill="#268268" stroke="#268268" stroke-width="2"/>
+<circle cx="777" cy="189" r="5.6" fill="#fff" stroke="#268268" stroke-width="2"/>
+<circle cx="777" cy="144" r="5.6" fill="#268268" stroke="#268268" stroke-width="2"/>
+<circle cx="542" cy="324" r="4" fill="#268268" stroke="none" stroke-width="0"/>
+<circle cx="824" cy="144" r="4" fill="#268268" stroke="none" stroke-width="0"/>
+<text x="693" y="208" font-size="14" text-anchor="start" fill="#a64b21">t=1 → 3</text>
+<circle cx="505" cy="378" r="5.3" fill="#268268" stroke="#268268" stroke-width="2"/>
+<text x="517" y="383" font-size="13" text-anchor="start">实际取值</text>
+<circle cx="622" cy="378" r="5.3" fill="#fff" stroke="#268268" stroke-width="2"/>
+<text x="634" y="383" font-size="13" text-anchor="start">端点不取</text>
+<text x="686" y="405" font-size="13" text-anchor="middle">按特征值重数计数；横轴只示区间 [−2,4]。</text>
+</g>
+</svg>
