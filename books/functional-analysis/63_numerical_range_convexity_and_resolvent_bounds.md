@@ -60,7 +60,7 @@ $$
  \|(zI-A)x\|\ge|\langle (zI-A)x,x\rangle|
  =|z-\langle Ax,x\rangle|\ge d_z .
 $$
-由齐次性得对任意向量成立的范数下界，故 $zI-A$ 单射且值域闭。为证明满射，注意 $W(A^*)=\{\overline w:w\in W(A)\}$，所以相同的范数下界对 $(zI-A)^*=\overline z I-A^*$ 成立，于是其核为零。由 Hilbert 空间关系 $\operatorname{ran}(zI-A)^\perp=\ker(zI-A)^*$，原值域稠密；结合值域闭性，值域为整个空间。故有界逆存在，逆范数界由上述下界直接给出。证毕。
+由齐次性知对所有 $x\in H$ 有 $\|(zI-A)x\|\ge d_z\|x\|$，故 $zI-A$ 单射且值域闭。又 $W(A^*)=\{\overline w:w\in W(A)\}$，故 $\overline z I-A^*=(zI-A)^*$ 具有相同的范数下界，其核为零。由 Hilbert 空间伴随关系 $(\operatorname{ran}(zI-A))^\perp=\ker((zI-A)^*)=\{0\}$，原值域稠密；结合其闭性，原值域等于全空间，故 $zI-A$ 有界可逆，且逆范数不超过 $d_z^{-1}$。证毕。
 
 特别地，在无限维空间有范数下界仅保证单射及闭值域，未必推出可逆性；对伴随算子的范数下界则保证原值域的稠密性。
 
@@ -76,7 +76,7 @@ $$
 $$
  \langle Nv,v\rangle=\int_{\sigma(N)}z\,d\mu_v(z).
 $$
-概率测度下的积分属于谱集的闭凸包；复平面是有限维，紧集的凸包仍紧，因此 $W(N)\subset\operatorname{conv}(\sigma(N))$。另一方面，定理 63.4 给 $\sigma(N)\subset\overline{W(N)}$，且由数值域凸性，其闭包仍为凸集，故包含谱的全部凸包。两者合并即得等号。证毕。
+由概率测度下的积分属于谱集的闭凸包，知 $W(N)\subset\overline{\operatorname{conv}(\sigma(N))}$。根据 Carathéodory 定理在实二维的情形，每个凸包元素为至多三个谱点的凸组合。因此紧谱集的凸包为紧集（由三个谱点及三项权重组成的闭单纯形参数的紧积作连续映射得到），故 $W(N)\subset\operatorname{conv}(\sigma(N))$。另一方面，定理 63.4 给 $\sigma(N)\subset\overline{W(N)}$，后者闭且凸，故包含整个凸包。合并两个包含即得结论。证毕。
 
 该等式并不保证数值域自身闭合：例如在无原子的乘法模型中，某些凸包边界极值不能由任何单位向量的概率测度精确达到，但可通过单位向量列逼近这些极值。上述等式一般不适用于非正规算子。取
 $$

@@ -4,7 +4,7 @@
 
 ## 64.1 三个相互关联的定义
 
-令 $A$ 为复 Hilbert 空间上的有界算子，固定 $\varepsilon>0$。采用严格阈值定义
+令 $A$ 为非零复 Hilbert 空间上的有界算子，固定 $\varepsilon>0$。采用严格阈值定义
 $$
  \sigma_\varepsilon(A)=
  \sigma(A)\cup\{z\notin\sigma(A):\|(zI-A)^{-1}\|>\varepsilon^{-1}\}.
@@ -29,7 +29,7 @@ $$
 
 **证明。** 首先假设 $z\notin\sigma(A)$，令 $R=(zI-A)^{-1}$。若 $\|R\|>\varepsilon^{-1}$，由算子范数的定义，存在单位向量 $y$ 满足 $\|Ry\|>\varepsilon^{-1}$。令 $x=Ry/\|Ry\|$，则 $\|x\|=1$，且 $\|(zI-A)x\|=1/\|Ry\|<\varepsilon$。反之，若存在这样的 $x$，由 $x=R(zI-A)x$ 得 $\|R\|\ge1/\|(zI-A)x\|>\varepsilon^{-1}$。
 
-给定上述 $x$，构造秩一（或零）算子 $Eu=\langle u,x\rangle(zI-A)x$，约定内积对第一个变量线性。于是 $Ex=(zI-A)x$，故 $(A+E)x=zx$，且 $\|E\|=\|(zI-A)x\|<\varepsilon$。若有这样的扰动特征向量，反向蕴涵由 $(zI-A)x=Ex$ 直接得到近似特征向量条件。
+给定上述单位向量 $x$，定义 $Eu=\langle u,x\rangle(zI-A)x$（内积对第一变量线性），它是秩至多一的有界线性算子。由 $Ex=(zI-A)x$ 得 $(A+E)x=zx$，且由 Cauchy–Schwarz 及在 $x$ 处取值，$\|E\|=\|(zI-A)x\|<\varepsilon$。反之，若满足扰动条件的 $A+E$ 具有对应于 $z$ 的非零特征向量，先将该向量归一化为单位向量 $x$，再由 $(zI-A)x=Ex$ 得 $\|(zI-A)x\|\le\|E\|<\varepsilon$。
 
 下面证明谱集合等式。若 $z\in\sigma(A)$，取 $E=0$ 即得该点属于右端集合；若该点属于伪谱但不属于原谱，由上述构造知其属于右端集合。反之，假设存在 $\|E\|<\varepsilon$ 使 $z\in\sigma(A+E)$。若 $z$ 已属于原谱，结论直接成立。否则若 $\|R\|\le\varepsilon^{-1}$，有 $\|ER\|<1$，从
 $$
@@ -37,7 +37,7 @@ $$
 $$
 及 Neumann 级数知该算子可逆，矛盾。所以 $\|R\|>\varepsilon^{-1}$，得 (64.2)。证毕。
 
-在无限维 Hilbert 空间，原谱的点未必都为近似特征值（例如属于残余谱）。因此上述三个条件的等价性针对 $z$ 在原谱之外；原谱包含于定义中的伪谱集合，扰动等价式仍成立。在有限维空间每个谱点均有相应特征向量，所以近似特征向量表述可以覆盖整个伪谱。
+在无限维 Hilbert 空间，原谱的点未必都属于近似点谱。例如在 $\ell^2(\mathbb N_0)$ 上的单边移位 $Ve_j=e_{j+1}$，零属于谱（因 $V$ 不满射），但对每个单位向量 $x$ 有 $\|Vx\|=1$，所以零不是近似特征值。故上述三个条件的等价性只针对 $z\notin\sigma(A)$；原谱包含于定义的伪谱集合，扰动等价式仍对全部谱点成立。在有限维情形，每个谱点均有对应的单位特征向量，故近似特征向量描述可推广至整个伪谱。
 
 ## 64.2 正规算子的伪谱没有额外放大
 
@@ -47,7 +47,7 @@ $$
  \{z\in\mathbb C:\operatorname{dist}(z,\sigma(N))<\varepsilon\}.
 $$
 
-**证明。** 对谱外点，上一章的连续演算等距性给
+**证明。** 对谱外点，第六十一章的连续演算等距性给
 $$
  \|(zI-N)^{-1}\|=
  \max_{\lambda\in\sigma(N)}\frac1{|z-\lambda|}
@@ -57,7 +57,7 @@ $$
 
 一般有界算子的伪谱包含其谱的开 $\varepsilon$ 邻域：若 $\lambda\in\sigma(A)$ 且 $|z-\lambda|<\varepsilon$，取 $E=(z-\lambda)I$ 即有 $z\in\sigma(A+E)$。对于非正规算子，该包含关系可能为严格包含。
 
-**推论 64.3（数值域控制所有伪谱的外部范围）。** 对任意有界算子 $A$，
+**推论 64.3（数值域控制伪谱的外部范围）。** 对非零复 Hilbert 空间上的任意有界算子 $A$ 及 $\varepsilon>0$，
 $$
  \sigma_\varepsilon(A)\subset
  \{z:\operatorname{dist}(z,\overline{W(A)})<\varepsilon\}.
@@ -69,7 +69,7 @@ $$
 
 ## 64.3 二阶幂零矩阵的精确公式
 
-**定理 64.4（二阶幂零矩阵的伪谱）。** 取
+**定理 64.4（二阶幂零矩阵的伪谱）。** 在配标准欧氏范数的 $\mathbb C^2$ 上，取
 $$
  A_M=\begin{pmatrix}0&M\\0&0\end{pmatrix},\quad M>0.
 $$
@@ -100,7 +100,7 @@ $$
 $$
  \|(zI-A_M)^{-1}\|^{-1}=\frac{\sqrt{M^2+4|z|^2}-M}{2}.
 $$
-所以逆范数严格小于 $\varepsilon$ 当且仅当 $\sqrt{M^2+4|z|^2}<M+2\varepsilon$，两侧正数平方即为 $|z|^2<\varepsilon(M+\varepsilon)$。原点也符合该不等式，因此 (64.4) 成立。证毕。
+所以预解算子范数的倒数严格小于 $\varepsilon$ 当且仅当 $\sqrt{M^2+4|z|^2}<M+2\varepsilon$，两侧正数平方即为 $|z|^2<\varepsilon(M+\varepsilon)$。原点也符合该不等式，因此 (64.4) 成立。证毕。
 
 算子 $A_M$ 与零算子具有相同的谱，但零算子的伪谱为半径 $\varepsilon$ 的圆盘，$A_M$ 在 $\varepsilon\downarrow0$ 时伪谱半径与 $\sqrt{M\varepsilon}$ 渐近等价。该例说明一般非正规算子的谱不能确定其预解范数，而伪谱可以区分具有相同谱的算子。
 
