@@ -646,32 +646,32 @@
     {
       "id": "spectral-profile-faber-krahn-super-poincare-truncation",
       "file": "127_spectral_profile_faber_krahn_super_poincare_truncation.md",
-      "title": "第一百二十七章 小集合的 Faber–Krahn 谱轮廓、截断与超 Poincaré 判据"
+      "title": "第一百二十七章　Faber–Krahn 谱轮廓与超 Poincaré 不等式"
     },
     {
       "id": "infinite-bernoulli-noise-super-poincare-noncompact-spectrum",
       "file": "128_infinite_bernoulli_noise_super_poincare_noncompact_spectrum.md",
-      "title": "第一百二十八章 无限 Bernoulli 噪声、超 Poincaré 与非紧预解谱"
+      "title": "第一百二十八章　无限 Bernoulli 乘积噪声半群的对数 Sobolev 不等式与非紧谱"
     },
     {
       "id": "weighted-bernoulli-noise-compactness-heat-product",
       "file": "129_weighted_bernoulli_noise_compactness_heat_product.md",
-      "title": "第一百二十九章 加权 Bernoulli 噪声的紧预解、热迹与精确乘积准则"
+      "title": "第一百二十九章　加权 Bernoulli 噪声半群的紧性、热迹与超有界性"
     },
     {
       "id": "weighted-bernoulli-spectral-count-exponential-tilt",
       "file": "130_weighted_bernoulli_spectral_count_exponential_tilt.md",
-      "title": "第一百三十章 幂速率 Bernoulli 噪声的热迹渐近与谱计数"
+      "title": "第一百三十章　幂速率 Bernoulli 噪声半群的热迹与谱计数渐近"
     },
     {
       "id": "weighted-bernoulli-tilt-cumulants-central-limit",
       "file": "131_weighted_bernoulli_tilt_cumulants_central_limit.md",
-      "title": "第一百三十一章 幂速率 Bernoulli 能量的倾斜波动、中心极限定理与大偏差"
+      "title": "第一百三十一章　幂速率 Bernoulli 倾斜能量的中心极限定理与大偏差"
     },
     {
       "id": "distinct-partitions-spectral-local-limit-prefactor",
       "file": "132_distinct_partitions_spectral_local_limit_prefactor.md",
-      "title": "第一百三十二章 不同部件整数分拆的局部极限定理与谱重数前因子"
+      "title": "第一百三十二章　互异正整数分拆数的局部极限定理与精确谱重数渐近"
     },
     {
       "id": "distinct-partitions-joint-energy-count-clt",
