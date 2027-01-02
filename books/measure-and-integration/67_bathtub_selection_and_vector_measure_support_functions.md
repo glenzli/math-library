@@ -67,7 +67,7 @@ $$
 h_{R_\alpha}(v)=S_{v\cdot f}(\alpha).
 $$
 
-一个非空紧凸集可由支撑函数唯一确定，即 $R_\alpha=\{y:v\cdot y\le h_{R_\alpha}(v)\text{ 对每个 }v\}$。为说明反向，对任意 $y_{\mathrm{out}}\notin R_\alpha$，紧性给出 $R_\alpha$ 中到该点距离最小的 $y_0$；沿任意 $y-y_0$ 的可行线段求平方距离的单侧导数，得 $v\cdot(y-y_0)\le0$ 其中 $v=y_{\mathrm{out}}-y_0$，故 $v\cdot y_{\mathrm{out}}>h_{R_\alpha}(v)$。这说明所有方向的标量阈值问题足以恢复这个有限维凸值域。
+一个非空紧凸集可由支撑函数唯一确定，即 $R_\alpha=\{y:v\cdot y\le h_{R_\alpha}(v)\text{ 对每个 }v\}$。为证明反向包含，对任意 $y_{\mathrm{out}}\notin R_\alpha$，紧性给出 $R_\alpha$ 中到该点距离最小的 $y_0$；沿方向 $y-y_0$ 的线段计算平方距离的单侧导数，得 $v\cdot(y-y_0)\le0$ 其中 $v=y_{\mathrm{out}}-y_0$，故 $v\cdot y_{\mathrm{out}}>h_{R_\alpha}(v)$。各个方向上的支撑函数共同确定该有限维凸值域。
 
 ## 67.4 固定测度集合的一阶矩取值范围
 
