@@ -143,19 +143,19 @@ $$
 
 <div data-mb-solution="field-quadratic-inverse-answer" data-mb-for="field-quadratic-inverse">
 
-**解答 7.1.** 乘以共轭有 $(3+2\sqrt2)(3-2\sqrt2)=9-8=1$。一般的乘积为 $a^2-2b^2$。它为零时，若 $b\ne0$ 会推出 $\sqrt2$ 为有理数；若 $b=0$ 则 $a=0$。对非零元，除以这个非零有理数即可。
+**解答 7.1.** 与共轭元素相乘得 $(3+2\sqrt2)(3-2\sqrt2)=9-8=1$。一般元素与其共轭的乘积为 $a^2-2b^2$。它为零时，若 $b\ne0$ 会推出 $\sqrt2$ 为有理数；若 $b=0$ 则 $a=0$。故可用共轭元素除以该非零有理数求逆。
 
 </div>
 
 <div data-mb-solution="field-present-four-answer" data-mb-for="field-present-four">
 
-**解答 7.2.** $t^2+t+1$ 在 $\mathbb F_2$ 中没有根，故不可约。令 $a$ 为其商域中的 $[t]$。四个元素为 $0,1,a,a+1$，且 $a^2=a+1$，$(a+1)^2=a$。因此 Frobenius 固定 $0,1$，交换 $a,a+1$。
+**解答 7.2.** $t^2+t+1$ 在 $\mathbb F_2$ 中无根，故为不可约多项式。令 $a$ 为相应商域中的 $[t]$。四个元素为 $0,1,a,a+1$，且 $a^2=a+1$，$(a+1)^2=a$。因此 Frobenius 固定 $0,1$，交换 $a,a+1$。
 
 </div>
 
 <div data-mb-solution="field-extension-degree-answer" data-mb-for="field-extension-degree">
 
-**解答 7.3.** $t^3-2$ 由第 6 章的 Eisenstein 判据不可约，所以次数为 $3$，基为 $1,\alpha,\alpha^2$。由 $\alpha^3=2$，逆元为 $\alpha^2/2$。
+**解答 7.3.** $t^3-2$ 由第 6 章的 Eisenstein 判据不可约，故扩张次数为 $3$，一组基为 $1,\alpha,\alpha^2$。由 $\alpha^3=2$，逆元为 $\alpha^2/2$。
 
 </div>
 
@@ -163,25 +163,25 @@ $$
 
 <div data-mb-solution="galois-finite-field-answer" data-mb-for="galois-finite-field">
 
-**解答 8.1.** $\mathbb F_{p^r}$ 是 $t^{p^r}-t$ 的可分分裂域，对应群有 $r$ 个元素。Frobenius 阶也为 $r$，故生成这个群。对每个 $d\mid r$，唯一的指数 $d$ 子群由 Frobenius 的 $d$ 次幂生成，固定域对 $\mathbb F_p$ 的次数为 $d$，恰含 $p^d$ 个元素。
+**解答 8.1.** $\mathbb F_{p^r}$ 是 $t^{p^r}-t$ 的可分分裂域，相应的 Galois 群有 $r$ 个元素。Frobenius 阶也为 $r$，故生成该群。对每个 $d\mid r$，唯一的指数 $d$ 子群由 Frobenius 的 $d$ 次幂生成，固定域对 $\mathbb F_p$ 的次数为 $d$，恰含 $p^d$ 个元素。
 
 </div>
 
 <div data-mb-solution="galois-primitive-example-answer" data-mb-for="galois-primitive-example">
 
-**解答 8.2.** 令 $s=\sqrt2+\sqrt3$。有 $s^{-1}=\sqrt3-\sqrt2$，故 $(s-s^{-1})/2=\sqrt2$、$(s+s^{-1})/2=\sqrt3$。于是两域相同且次数为四。$s^2=5+2\sqrt6$，写成 $(s^2-5)^2=24$ 得 $s^4-10s^2+1=0$。该首一多项式次数四，所以就是最小多项式。
+**解答 8.2.** 令 $s=\sqrt2+\sqrt3$。有 $s^{-1}=\sqrt3-\sqrt2$，故 $(s-s^{-1})/2=\sqrt2$、$(s+s^{-1})/2=\sqrt3$。于是两域相同且次数为四。$s^2=5+2\sqrt6$，即 $(s^2-5)^2=24$ 得 $s^4-10s^2+1=0$。该首一多项式的次数为四，所以就是最小多项式。
 
 </div>
 
 <div data-mb-solution="galois-nonnormal-cubic-answer" data-mb-for="galois-nonnormal-cubic">
 
-**解答 8.3.** 该域包含在实数里，而另外两个根为非实数。任意自同构都把 $\alpha$ 送到同一个域中的根，只有 $\alpha$ 可选；该根生成整个域，故只有恒等自同构。
+**解答 8.3.** 该域为实数域的子域，而另外两个根为非实数。任意自同构都将 $\alpha$ 映至同一个域中的根，仅有 $\alpha$ 满足此条件；由该生成元确定自同构，故只有恒等自同构。
 
 </div>
 
 <div data-mb-solution="galois-inseparable-no-primitive-answer" data-mb-for="galois-inseparable-no-primitive">
 
-**解答 8.4.** 因 $s,t$ 各自满足次数 $p$ 的方程，$[L:K]\le p^2$。考察 $s^it^j$，其中 $0\le i,j<p$。若它们在 $K$ 上有线性关系，清除所有分母后，每个系数可写为 $s^p,t^p$ 的多项式。把等式展开，各项中的 $s,t$ 指数模 $p$ 分别为 $i,j$，所以不同的 $(i,j)$ 不会产生同一个单项式。由 $s,t$ 独立，各系数多项式均为零。这给出 $p^2$ 个线性无关元，故次数为 $p^2$。对任意有理函数 $z(s,t)$ 取 $p$ 次幂，将分子分母逐项取幂后只含 $s^p,t^p$，所以 $z^p\in K$。于是 $z$ 在 $K$ 上满足次数 $p$ 的方程，不能单独生成次数 $p^2$ 的扩张。
+**解答 8.4.** 因 $s,t$ 各自满足次数 $p$ 的方程，$[L:K]\le p^2$。考虑 $s^it^j$，其中 $0\le i,j<p$。若它们在 $K$ 上有线性关系，通分并清除非零分母后，每个系数可写为 $s^p,t^p$ 的多项式。展开等式，各项中的 $s,t$ 指数模 $p$ 分别为 $i,j$，所以不同的 $(i,j)$ 对应互不相同的单项式指数类别。由 $s,t$ 代数独立，各系数多项式均为零。这给出 $p^2$ 个线性无关元，故次数为 $p^2$。对任意有理函数 $z(s,t)$ 取 $p$ 次幂，将分子分母逐项取幂后只含 $s^p,t^p$，所以 $z^p\in K$。于是 $z$ 在 $K$ 上满足次数 $p$ 的方程，因而不能生成次数 $p^2$ 的扩张。
 
 </div>
 
@@ -189,19 +189,19 @@ $$
 
 <div data-mb-solution="module-free-cyclic-answer" data-mb-for="module-free-cyclic">
 
-**解答 9.1.** 第二条关系使 $e_2=-e_1$，所以由 $e_1$ 生成且阶整除二。将 $e_1,e_2$ 都送到 $[1]\in\mathbb Z/2$ 给出满同态，故群恰为 $\mathbb Z/2$。
+**解答 9.1.** 第二条关系给出 $e_2=-e_1$，故该群由 $e_1$ 生成且阶整除二。将 $e_1,e_2$ 都送到 $[1]\in\mathbb Z/2$ 给出满同态，故该群同构于 $\mathbb Z/2$。
 
 </div>
 
 <div data-mb-solution="module-infinite-sums-answer" data-mb-for="module-infinite-sums">
 
-**解答 9.2.** 每个直和元素只有有限个非零坐标，所以取总和有定义且可加。积中的常值 $1$ 序列有无限个非零坐标，其有限部分和趋于无穷，公式所需的有限和不存在。
+**解答 9.2.** 每个直和元素只有有限个非零坐标，故坐标有限和良定义且保持加法。积中的常值 $1$ 序列有无限个非零坐标，其有限部分和趋于无穷，因而不满足该有限支撑公式的适用条件。
 
 </div>
 
 <div data-mb-solution="module-split-example-answer" data-mb-for="module-split-example">
 
-**解答 9.3.** 第一包含的像恰为第二投影的核，包含单射、投影满射。第二因子的包含复合第二投影为 $1_N$，故给出截面。
+**解答 9.3.** 第一因子的包含映射的像恰为第二因子的投影的核，包含映射单射、投影满射。第二投影与第二因子包含映射的复合为 $1_N$，故给出截面。
 
 </div>
 
@@ -209,19 +209,19 @@ $$
 
 <div data-mb-solution="smith-integer-matrix-answer" data-mb-for="smith-integer-matrix">
 
-**解答 10.1.** 矩阵的所有元素的最大公因子为 $2$，行列式为 $12$，故两个非零对角项为 $2,6$。余核为 $\mathbb Z/2\oplus\mathbb Z/6$。
+**解答 10.1.** 全部矩阵元素的最大公因子为 $2$，行列式等于 $12$，故两个非零 Smith 因子为 $2,6$。余核为 $\mathbb Z/2\oplus\mathbb Z/6$。
 
 </div>
 
 <div data-mb-solution="smith-cyclic-pair-answer" data-mb-for="smith-cyclic-pair">
 
-**解答 10.2.** 用对角矩阵 $\operatorname{diag}(18,30)$ 呈示。一阶子式生成 $(6)$，二阶子式生成 $(540)$，所以 Smith 因子为 $6,90$，所求同构类型为 $\mathbb Z/6\oplus\mathbb Z/90$。
+**解答 10.2.** 取对角矩阵 $\operatorname{diag}(18,30)$ 作为呈示矩阵。一阶子式生成 $(6)$，二阶子式生成 $(540)$，所以 Smith 因子为 $6,90$，故所求同构类型为 $\mathbb Z/6\oplus\mathbb Z/90$。
 
 </div>
 
 <div data-mb-solution="smith-single-relation-answer" data-mb-for="smith-single-relation">
 
-**解答 10.3.** 呈示矩阵只有一列，所有一阶子式的最大公因子为 $2$，故唯一非零 Smith 因子为 $2$。余核为 $\mathbb Z^2\oplus\mathbb Z/2$。
+**解答 10.3.** 呈示矩阵为单列矩阵，所有一阶子式的最大公因子为 $2$，故唯一非零 Smith 因子为 $2$。余核为 $\mathbb Z^2\oplus\mathbb Z/2$。
 
 </div>
 
@@ -229,19 +229,19 @@ $$
 
 <div data-mb-solution="tensor-quotient-ideal-answer" data-mb-for="tensor-quotient-ideal">
 
-**解答 11.1.** 把 $[r]\otimes n$ 送到 $[rn]$，更换 $r$ 的代表只改一个 $IN$ 的元素，且配对平衡。反向把 $n$ 送到 $[1]\otimes n$，它消去 $in$，因为 $[1]\otimes in=[i]\otimes n=0$。于是反向下降到 $N/IN$。在纯张量及任意模类上检查，复合为恒等。
+**解答 11.1.** 将 $[r]\otimes n$ 映至 $[rn]$，更换 $r$ 的代表元仅改变一个 $IN$ 中的元素，且所得配对为平衡映射。反向将 $n$ 映至 $[1]\otimes n$，它在 $in$ 上为零，因为 $[1]\otimes in=[i]\otimes n=0$。故反向映射经商模 $N/IN$ 分解。在纯张量及任意剩余类上验证两复合均为恒等映射。
 
 </div>
 
 <div data-mb-solution="tensor-integer-computation-answer" data-mb-for="tensor-integer-computation">
 
-**解答 11.2.** 分别由最大公因数公式得到 $\mathbb Z/6$ 和零群。第二项是 $\mathbb Z/1$。
+**解答 11.2.** 分别由最大公因子公式得到 $\mathbb Z/6$ 和零群。第二个张量积同构于 $\mathbb Z/1$。
 
 </div>
 
 <div data-mb-solution="tensor-torsion-rationals-answer" data-mb-for="tensor-torsion-rationals">
 
-**解答 11.3.** 对每个 $a\in A$ 取正整数 $n$ 使 $na=0$。任意有理数 $q$ 可写成 $n(q/n)$，所以 $a\otimes q=(na)\otimes(q/n)=0$。纯张量生成全部张量积。
+**解答 11.3.** 对每个 $a\in A$ 选取正整数 $n$ 使 $na=0$。任意有理数 $q$ 可表示为 $n(q/n)$，所以 $a\otimes q=(na)\otimes(q/n)=0$。纯张量生成全部张量积。
 
 </div>
 
@@ -249,19 +249,19 @@ $$
 
 <div data-mb-solution="projectives-split-surjection-answer" data-mb-for="projectives-split-surjection">
 
-**解答 12.1.** 将 $1_P$ 沿 $p$ 提升成截面 $s$。每个 $b$ 分解为 $(b-s(p(b)))+s(p(b))$，第一项在核中且分解唯一，因为对分解应用 $p$ 先确定第二项。
+**解答 12.1.** 将 $1_P$ 沿 $p$ 提升为截面 $s$。每个 $b$ 分解为 $(b-s(p(b)))+s(p(b))$，第一项属于核，且分解唯一，因为对分解应用 $p$ 可唯一确定第二项。
 
 </div>
 
 <div data-mb-solution="injective-integers-not-answer" data-mb-for="injective-integers-not">
 
-**解答 12.2.** 考虑 $2\mathbb Z\to\mathbb Z$ 把 $2$ 送到 $1$ 的同态。若延伸到 $\mathbb Z$，$1$ 的像 $a$ 必满足 $2a=1$，无整数解。
+**解答 12.2.** 考虑 $2\mathbb Z\to\mathbb Z$ 将 $2$ 映至 $1$ 的同态。若延拓至 $\mathbb Z$，$1$ 的像 $a$ 必满足 $2a=1$，无整数解。
 
 </div>
 
 <div data-mb-solution="flat-direct-sum-answer" data-mb-for="flat-direct-sum">
 
-**解答 12.3.** 张量与直和相容，给定右模单射，张量平坦和模等于取对应的坐标单射的直和。有限支撑向量映为零时每个坐标都必须为零，故该直和映射单射。
+**解答 12.3.** 张量与直和相容，给定右模单射，与平坦模直和的张量映射等于对应坐标单射的直和。有限支撑向量的像为零时每个坐标都必须为零，故该直和映射单射。
 
 </div>
 
