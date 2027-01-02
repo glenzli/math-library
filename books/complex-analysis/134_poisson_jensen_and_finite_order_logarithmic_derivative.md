@@ -27,7 +27,7 @@ $$
 
 ## 134.2 对数导数的精确公式
 
-因为 $h$ 在单连通盘内非零，存在全纯对数 $\log h$。其实际部为 $\log|h|$，而 Schwartz 复积分
+因为 $h$ 在单连通盘内非零，存在全纯对数 $\log h$。其实部为 $\log|h|$，而 Schwarz 复积分
 $$
 \frac1{2\pi}\int_0^{2\pi}\frac{Re^{i\theta}+z}{Re^{i\theta}-z}
 \log|f(Re^{i\theta})|\,d\theta
@@ -94,7 +94,7 @@ $$
 |f'/f(z)|\le \frac{6L_R+M_R}{r}
 +\sum_{a_j,b_j}\frac1{|z-c_j|},
 $$
-最后一和列出所有这些零、极点位置。设 $\delta\in(0,1)$，用非负数的次可加性 $(x+y)^\delta\le x^\delta+y^\delta$（可从 $x^\delta$ 的单调导数或凹性推导），再用 134.3，
+最后一和列出所有这些零、极点位置。设 $\delta\in(0,1)$，用非负数的次可加性 $(x+y)^\delta\le x^\delta+y^\delta$（对 $y>0$，函数 $t\mapsto(1+t)^\delta-1-t^\delta$ 在 $t>0$ 导数为 $\delta((1+t)^{\delta-1}-t^{\delta-1})<0$，且在 $t=0$ 为零；令 $t=x/y$ 即得，$y=0$ 时取等号），再用 134.3，
 $$
 \frac1{2\pi}\int|f'/f(re^{i\theta})|^\delta d\theta
 \le \left(\frac{6L_R+M_R}{r}\right)^\delta+C_\delta M_Rr^{-\delta}.

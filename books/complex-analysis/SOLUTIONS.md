@@ -7554,7 +7554,7 @@ $$
 </div>
 <div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
 
-当 $T(r,f)\le C\log r$（大 $r$）时，对固定 $R\ge1$，有 $n(R,f)\log(r/R)\le N(r,f)\le C\log r$，因为 $r>R$ 时每个 $|b|\le R$ 的极点贡献至少 $\log(r/R)$。除以 $\log r$ 取 $r\to\infty$ 得 $n(R,f)\le C$，因此全部极点有限。作 $Q=\prod_b(z-b)^{m_b}$，整函数 $g=Qf$ 满足 $m(r,g)\le m(r,Q)+m(r,f)=O(\log r)$。连续次调和函数 $\log^+|g|$ 由半径 $2r$ 上的 Poisson 积分支配；$|z|\le r$ 的 Poisson 核至多 $3$，故 $\log^+|g(z)|\le3m(2r,g)=O(\log r)$。所以最大模 $O(r^D)$ 对某 $D$ 成立。对任何整数 $n>D$，其 Taylor 系数由 Cauchy 界为 $O(r^{D-n})\to0$，所以只有有限非零系数，$g$ 是多项式，$f=g/Q$ 有理。
+当 $T(r,f)\le C\log r$（大 $r$）时，对固定 $R\ge1$，有 $n(R,f)\log(r/R)\le N(r,f)\le C\log r$，因为 $r>R$ 时每个非零的 $|b|\le R$ 的极点贡献至少 $\log(r/R)$，原点极点的单个计重贡献为 $\log r\ge\log(r/R)$（$R\ge1$）。除以 $\log r$ 取 $r\to\infty$ 得 $n(R,f)\le C$，因此全部极点有限。作 $Q=\prod_b(z-b)^{m_b}$，整函数 $g=Qf$ 满足 $m(r,g)\le m(r,Q)+m(r,f)=O(\log r)$。连续次调和函数 $\log^+|g|$ 由半径 $2r$ 上的 Poisson 积分支配；$|z|\le r$ 的 Poisson 核至多 $3$，故 $\log^+|g(z)|\le3m(2r,g)=O(\log r)$。所以最大模 $O(r^D)$ 对某 $D$ 成立。对任何整数 $n>D$，其 Taylor 系数由 Cauchy 界为 $O(r^{D-n})\to0$，所以只有有限非零系数，$g$ 是多项式，$f=g/Q$ 有理。
 
 </div>
 <div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
@@ -7622,7 +7622,7 @@ $$
 </div>
 <div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
 
-$f$ 的极点阶 $m$ 对应 Laurent 主项 $cz^{-m}$（局部中心），导数主项 $-mc z^{-m-1}$，阶增加一；全纯点不会产生极点。所以每个极点对导数组积分计数贡献原来的权重加一份，得 $N(r,f')=N(r,f)+\overline N(r,f)$。又 $m(r,f')\le m(r,f)+m(r,f'/f)\le m(r,f)+O(\log r)$，故 $T(r,f')\le T(r,f)+\overline N(r,f)+O(\log r)$。设 $f'$ 原点首非零 Laurent 系数为 $c'$，倒数特征等式给 $m(r,1/f')=T(r,f')-N(r,1/f')-\log|c'|$。代入上一题的联合上界，得 $\sum_jm_j\le T+\bar N(r,f)-N(r,1/f')+O(\log r)$。
+$f$ 在极点 $b$ 的阶数 $m$ 对应局部 Laurent 主项 $c(z-b)^{-m}$，导数主项 $-mc(z-b)^{-m-1}$，阶增加一；全纯点不会产生极点。所以每个极点对导数组积分计数贡献原来的权重加一份，得 $N(r,f')=N(r,f)+\overline N(r,f)$。又 $m(r,f')\le m(r,f)+m(r,f'/f)\le m(r,f)+O(\log r)$，故 $T(r,f')\le T(r,f)+\overline N(r,f)+O(\log r)$。设 $f'$ 原点首非零 Laurent 系数为 $c'$，倒数特征等式给 $m(r,1/f')=T(r,f')-N(r,1/f')-\log|c'|$。代入上一题的联合上界，得 $\sum_jm_j\le T+\bar N(r,f)-N(r,1/f')+O(\log r)$。
 
 </div>
 <div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
@@ -7669,7 +7669,7 @@ $h'/h$ 为整函数，在单连通平面具有整原函数 $G$。选取积分常
 </div>
 <div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
 
-将两个有限原像球面值 $a,b$ 经 Möbius 变换分别送至 $0,\infty$，所得 $F=M\circ f$ 仍有限阶，且零点和极点皆有限。取非零有理函数 $R$ 使其有限零极点的位置和重数恰与 $F$ 一致，则 $h=F/R$ 延拓为无零整函数，并有 $T(r,h)\le T(r,F)+T(r,1/R)=O(r^\rho)$（有理因子提供 $O(\log r)$，可增大 $\rho>0$）。上题给 $h=e^P$；若 $P$ 常数，则 $F$ 及 $f$ 都为有理，矛盾。所以 $P$ 非常数。反之 $Re^P$ 的零和极来自 $R$，均有限；其特征具有本章明确正整数阶的增长，故超越，经逆 Möbius 恢复目标。若两个值都遗漏，则 $F$ 既无零也无极点，直接由上题得 $F=e^P$，$f=M^{-1}(e^P)$，常数因子可并入指数常数。
+将两个有限原像球面值 $a,b$ 经 Möbius 变换分别送至 $0,\infty$，所得 $F=M\circ f$ 仍有限阶，且零点和极点皆有限。取非零有理函数 $R$ 使其有限零极点的位置和重数恰与 $F$ 一致，则 $h=F/R$ 延拓为无零整函数，并有 $T(r,h)\le T(r,F)+T(r,1/R)=O(r^\rho)$（有理因子提供 $O(\log r)$，可增大 $\rho>0$）。上题给 $h=e^P$；若 $P$ 常数，则 $F$ 及 $f$ 都为有理，矛盾。所以 $P$ 非常数。反之 $Re^P$ 的零和极来自 $R$，均有限；其特征具有本章明确正整数阶的增长，故为有限阶超越亚纯函数；经逆 Möbius 变换恢复目标。由136.4中其他目标的计数渐近，其余目标的原像均无限，故这样的有限原像目标恰有两个。若两个值都遗漏，则 $F$ 既无零也无极点，直接由上题得 $F=e^P$，$f=M^{-1}(e^P)$，常数因子可并入指数常数。
 
 </div>
 <div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
