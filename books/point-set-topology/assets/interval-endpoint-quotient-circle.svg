@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">端点识别的商映射及粘合点的邻域</title>
+<desc id="figure-description">上方实区间的0和1端点均标为同一等价类。取ε=1/8，两段相对开邻域[0,1/8)及(7/8,1]以蓝色标出，0、1闭点包含，两个内侧端点用空心点表示不包含。下方以等比例坐标画单位圆；原区间0、1同时映到圆的右端b=(1,0)，两段邻域的像组成以b为中心的蓝色开弧，角度在负π/4与π/4之间，端点为空心点。标出1/4、1/2、3/4的圆周像，箭头仅表示端点识别关系，不表示额外映射。</desc>
+<rect width="800" height="465" rx="12" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="22" y="30" font-size="20" text-anchor="start" fill="#183047" font-weight="600">区间端点识别与商邻域</text>
+<text x="400" y="61" font-size="16" text-anchor="middle" fill="#183047">原空间 [0,1]：端点同属一个等价类</text>
+<line x1="94" y1="103" x2="706" y2="103" stroke="#8b9daa" stroke-width="3"/>
+<line x1="94" y1="103" x2="170.5" y2="103" stroke="#267b96" stroke-width="7"/>
+<line x1="629.5" y1="103" x2="706" y2="103" stroke="#267b96" stroke-width="7"/>
+<circle cx="94.0" cy="103" r="5" fill="#267b96" stroke="#267b96" stroke-width="1.7"/>
+<text x="94.0" y="128" font-size="14" text-anchor="middle" fill="#183047">0</text>
+<circle cx="170.5" cy="103" r="5" fill="#fff" stroke="#267b96" stroke-width="2.1"/>
+<text x="170.5" y="128" font-size="14" text-anchor="middle" fill="#183047">1/8</text>
+<line x1="247.0" y1="97" x2="247.0" y2="109" stroke="#718493" stroke-width="1.6"/>
+<text x="247.0" y="128" font-size="14" text-anchor="middle" fill="#183047">1/4</text>
+<line x1="400.0" y1="97" x2="400.0" y2="109" stroke="#718493" stroke-width="1.6"/>
+<text x="400.0" y="128" font-size="14" text-anchor="middle" fill="#183047">1/2</text>
+<line x1="553.0" y1="97" x2="553.0" y2="109" stroke="#718493" stroke-width="1.6"/>
+<text x="553.0" y="128" font-size="14" text-anchor="middle" fill="#183047">3/4</text>
+<circle cx="629.5" cy="103" r="5" fill="#fff" stroke="#267b96" stroke-width="2.1"/>
+<text x="629.5" y="128" font-size="14" text-anchor="middle" fill="#183047">7/8</text>
+<circle cx="706.0" cy="103" r="5" fill="#267b96" stroke="#267b96" stroke-width="1.7"/>
+<text x="706.0" y="128" font-size="14" text-anchor="middle" fill="#183047">1</text>
+<text x="132.25" y="88" font-size="13" text-anchor="middle" fill="#267b96" font-weight="600">[0,1/8)</text>
+<text x="667.75" y="88" font-size="13" text-anchor="middle" fill="#267b96" font-weight="600">(7/8,1]</text>
+<line x1="94" y1="138" x2="94" y2="172" stroke="#b45e3d" stroke-width="1.6"/>
+<line x1="94" y1="172" x2="378" y2="172" stroke="#b45e3d" stroke-width="1.6"/>
+<line x1="706" y1="138" x2="706" y2="172" stroke="#b45e3d" stroke-width="1.6"/>
+<line x1="706" y1="172" x2="422" y2="172" stroke="#b45e3d" stroke-width="1.6"/>
+<polygon points="378,172 368,168 368,176" fill="#b45e3d"/>
+<polygon points="422,172 432,168 432,176" fill="#b45e3d"/>
+<text x="400" y="177" font-size="18" text-anchor="middle" fill="#b45e3d" font-weight="600">b</text>
+<text x="400" y="201" font-size="15" text-anchor="middle" fill="#b45e3d">商映射 q：q(0)=q(1)=b</text>
+<circle cx="400" cy="317" r="95" fill="#f9fbfc" stroke="#93a6b0" stroke-width="2"/>
+<path d="M 467.1751,249.8249 A 95,95 0 0 1 467.1751,384.1751" fill="none" stroke="#267b96" stroke-width="7"/>
+<circle cx="467.175144212722" cy="249.82485578727798" r="5" fill="#fff" stroke="#267b96" stroke-width="2"/>
+<circle cx="467.175144212722" cy="384.175144212722" r="5" fill="#fff" stroke="#267b96" stroke-width="2"/>
+<circle cx="495" cy="317" r="5" fill="#267b96" stroke="#267b96" stroke-width="1.7"/>
+<circle cx="400" cy="222" r="3.5" fill="#233c4d" stroke="#233c4d" stroke-width="1.7"/>
+<circle cx="305" cy="317" r="3.5" fill="#233c4d" stroke="#233c4d" stroke-width="1.7"/>
+<circle cx="400" cy="412" r="3.5" fill="#233c4d" stroke="#233c4d" stroke-width="1.7"/>
+<text x="400" y="212" font-size="14" text-anchor="middle" fill="#183047">1/4</text>
+<text x="289" y="322" font-size="14" text-anchor="end" fill="#183047">1/2</text>
+<text x="400" y="432" font-size="14" text-anchor="middle" fill="#183047">3/4</text>
+<text x="510" y="322" font-size="14" text-anchor="start" fill="#267b96" font-weight="600">b = (1,0)</text>
+<text x="479.175144212722" y="240.82485578727798" font-size="13" text-anchor="start" fill="#267b96">1/8</text>
+<text x="479.175144212722" y="397.175144212722" font-size="13" text-anchor="start" fill="#267b96">7/8</text>
+<text x="20" y="447" font-size="13" text-anchor="start" fill="#183047">蓝色开弧是两段端点邻域之像；空心点不属于邻域，粘合点 b 属于邻域。</text>
+</g>
+</svg>
