@@ -41,15 +41,15 @@
 28. [度量导数、曲线长度与弧长参数化](28_metric_derivatives_length_and_arclength.md)
 29. [Banach 原像重数公式与带权一维换元](29_banach_crossing_counts_and_weighted_area.md)
 30. [Lipschitz 面积公式与降秩像的零测性](30_lipschitz_area_formula_and_rank_loss.md)
-31. [标量余面积公式与临界切片](31_scalar_coarea_and_critical_slices.md)
+31. [标量 Lipschitz 余面积公式与临界切片](31_scalar_coarea_and_critical_slices.md)
 
-32. [Gevrey 光滑类与平坦截断的准确阶](32_gevrey_classes_and_sharp_flat_cutoffs.md)
-33. [Gevrey 的 Fourier 刻画与拉伸指数逼近](33_gevrey_fourier_decay_and_stretched_exponential_approximation.md)
+32. [Gevrey 类与平坦截断函数的精确阶](32_gevrey_classes_and_sharp_flat_cutoffs.md)
+33. [Gevrey 类的傅里叶刻画与截断误差](33_gevrey_fourier_decay_and_stretched_exponential_approximation.md)
 
-34. [在一条直线的闭集上给出高阶导数，怎样把它们真正接成函数](34_one_dimensional_whitney_jets_and_gap_gluing.md)
-35. [导数变化的最小上界，可以直接从端点数据读出来](35_sharp_c11_jet_extension_and_endpoint_envelopes.md)
+34. [一维紧集上的有限阶 Whitney 延拓](34_one_dimensional_whitney_jets_and_gap_gluing.md)
+35. [一维紧集上的最优 C¹,¹ 延拓](35_sharp_c11_jet_extension_and_endpoint_envelopes.md)
 
-36. [光滑映射的临界值为什么只占一个零测集](36_smooth_sard_rank_strata_and_taylor_cover.md)
+36. [光滑 Sard 定理与临界值零测性](36_smooth_sard_rank_strata_and_taylor_cover.md)
 37. [参数如何消去退化：正则截面和一般距离函数](37_parametric_regular_values_and_generic_distance_critical_points.md)
 
 38. [零集怎样被拉长：单调逆函数的绝对连续性](38_monotone_inverses_absolute_continuity_and_null_images.md)

@@ -176,32 +176,32 @@
     {
       "id": "scalar-coarea-and-critical-slices",
       "file": "31_scalar_coarea_and_critical_slices.md",
-      "title": "第三十一章　一层层量山坡：标量余面积与临界切片"
+      "title": "第三十一章　标量 Lipschitz 余面积公式与临界切片"
     },
     {
       "id": "gevrey-classes-and-sharp-flat-cutoffs",
       "file": "32_gevrey_classes_and_sharp_flat_cutoffs.md",
-      "title": "第三十二章　光滑不等于解析，怎样按全阶导数的增长速度再作区分"
+      "title": "第三十二章　Gevrey 类与平坦截断函数的精确阶"
     },
     {
       "id": "gevrey-fourier-decay-and-stretched-exponential-approximation",
       "file": "33_gevrey_fourier_decay_and_stretched_exponential_approximation.md",
-      "title": "第三十三章　全阶导数的阶乘限制，怎样变成频域上的拉伸指数衰减"
+      "title": "第三十三章　Gevrey 类的傅里叶刻画与截断误差"
     },
     {
       "id": "one-dimensional-whitney-jets-and-gap-gluing",
       "file": "34_one_dimensional_whitney_jets_and_gap_gluing.md",
-      "title": "第三十四章　在一条直线的闭集上给出高阶导数，怎样把它们真正接成函数"
+      "title": "第三十四章　一维紧集上的有限阶 Whitney 延拓"
     },
     {
       "id": "sharp-c11-jet-extension-and-endpoint-envelopes",
       "file": "35_sharp_c11_jet_extension_and_endpoint_envelopes.md",
-      "title": "第三十五章　导数变化的最小上界，可以直接从端点数据读出来"
+      "title": "第三十五章　一维紧集上的最优 C¹,¹ 延拓"
     },
     {
       "id": "smooth-sard-rank-strata-and-taylor-cover",
       "file": "36_smooth_sard_rank_strata_and_taylor_cover.md",
-      "title": "第三十六章　光滑映射的临界值为什么只占一个零测集"
+      "title": "第三十六章　光滑 Sard 定理与临界值零测性"
     },
     {
       "id": "parametric-regular-values-and-generic-distance-critical-points",
