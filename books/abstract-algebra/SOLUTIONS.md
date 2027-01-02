@@ -1300,7 +1300,7 @@ $$
 
 <div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
 
-令 $W$ 是共同不可约分量，$I=I_G(W)$。固定一个 $W$ 到 $I$ 的扩张。由惯性群对应与重数空间引理可知，$V$ 与 $V'$ 分别由该扩张张量 $I/H$ 的某个线性特征标再诱导得到。两个商特征标之比记为 $\xi$。若 $G/H=\langle gH\rangle$ 有阶 $m$，且 $|I/H|=n$，则 $I/H$ 由 $g^{m/n}H$ 生成；将 $\exp(2\pi\mathrm i j/n)$ 作为该生成元处取值的 $\xi$ 可扩张为令 $gH\mapsto\exp(2\pi\mathrm i j/m)$ 的 $\eta$。诱导与拉回线性特征标的张量积相容：在诱导空间上，将 $t\otimes(v\otimes e)$ 映至 $(t\otimes v)\otimes\eta(t)e$，平衡关系与 $G$ 作用均保持。于是 $V'\cong V\otimes\eta$。若 $I\ne G$，任意沿 $G/I$ 拉回的非平凡线性特征标在 $I$ 上平凡，与 $\eta$ 张量仍满足所需同构关系，所以并不唯一。
+令 $W$ 为共同不可约分量，$I=I_G(W)$，固定扩张 $\widetilde W$。惯性群对应和定理39.1表明 $V,V'$ 分别由 $\widetilde W\otimes\eta_1$ 与 $\widetilde W\otimes\eta_2$ 诱导得到，其中 $\eta_1,\eta_2$ 为唯一确定的 $I/H$ 线性特征标。记 $\xi=\eta_2\eta_1^{-1}$。设 $G/H=\langle gH\rangle$ 有阶 $m$ 且 $|I/H|=n$，则 $I/H=\langle g^{m/n}H\rangle$。写 $\xi(g^{m/n}H)=\exp(2\pi\mathrm ij/n)$，令 $\eta(gH)=\exp(2\pi\mathrm ij/m)$ 即扩张 $\xi$。对于 $I$-表示 $L$ 及一维 $G$-表示 $E$（特征标为 $\eta$），映射 $t\otimes(v\otimes e)\mapsto(t\otimes v)\otimes te$ 保持平衡关系及 $G$ 作用，并在各陪集分量上为同构，故诱导与该线性特征标的张量相容。于是 $V'\cong V\otimes\eta$ 当且仅当 $\eta|_{I/H}=\xi$，必要性由惯性群对应及扩张的不同构性得到。循环商的特征标限制同态满射，核恰为 $G/I$ 的线性特征标群（$I\trianglelefteq G$，因 $I/H$ 为循环群的子群），阶为 $[G:I]$。每个纤维为该核的陪集，故恰有 $[G:I]$ 个解，唯一当且仅当 $I=G$。
 
 </div>
 
@@ -1369,7 +1369,7 @@ $\chi$ 与其逆都不是自对偶，所以 $\nu(U)=0+0=0$。取两条特征线�
 $$
 J_0=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
 $$
-它没有实特征值，故没有不变一维实子空间，该二维表示不可约。复化后，两条特征线分别有特征值 $\exp(2\pi\mathrm i/3)$ 及其共轭。实矩阵与 $R$ 交换当且仅当与 $J_0$ 交换；比较一般二阶矩阵的两种乘积，得到所有交换矩阵恰为 $a I+bJ_0$。其乘法满足 $J_0^2=-I$，故端同态环同构于 $\mathbb C$。
+矩阵 $R$ 的特征多项式为 $X^2+X+1$，无实根，故无不变实直线，所得实二维表示不可约。复化后两个不同特征值为 $\exp(2\pi\mathrm i/3)$ 及其共轭，故分解为相应的一维特征线。由于 $R=-I/2+(\sqrt3/2)J_0$，与 $R$ 交换当且仅当与 $J_0$ 交换。设实矩阵为 $\begin{pmatrix}a&b\\c&d\end{pmatrix}$，比较其与 $J_0$ 左右相乘的结果，得 $d=a,c=-b$，故全部交换矩阵恰为 $aI+tJ_0$（$a,t\in\mathbb R$）。由 $J_0^2=-I$，映射 $a+t\mathrm i\mapsto aI+tJ_0$ 为实代数同构，故端同态环同构于 $\mathbb C$。
 
 </div>
 
