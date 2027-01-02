@@ -111,6 +111,10 @@ $$
 
 因此度量球的面积在大半径下呈线性增长，而非平面的二次增长。总 Gauss 曲率亦可直接积分：
 
+![雪茄孤子径向尺度、曲率及面积增长](figures/45_cigar_radial_geometry_growth.svg)
+
+以无量纲径向距离 $x=a\rho$ 为横轴，分别绘制尺度 $af(\rho)=\tanh x$、归一化高斯曲率 $K/(2a^2)=\operatorname{sech}^2x$，及另取常数归一的球面积 $a^2V(\rho)/(8\pi)=\tfrac14\log\cosh x$。尺度趋于一、曲率趋于零，而面积在远端呈线性增长。图中的曲线是几何标量函数而非曲面在欧氏空间中的嵌入轮廓。
+
 $$
 \int_M K\,dV
 =2\pi\int_0^\infty -f''(\rho)\,d\rho
