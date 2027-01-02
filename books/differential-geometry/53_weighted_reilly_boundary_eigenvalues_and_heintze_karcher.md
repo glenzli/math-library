@@ -6,13 +6,15 @@
 
 令 $(M^n,g)$ 是紧连通 Riemann 流形，具有非空光滑边界，$f$ 光滑至边界。记 $d\mu=e^{-f}dV_g$、$d\sigma_f=e^{-f}dS_g$。设 $\nu$ 为外法向，边界第二基本形式和平均曲率采用
 
+假定 $n\ge1$；若 $n=1$，边界为零维流形，切空间、第二基本形式及其迹的相应项均为零。以下无权 Euclidean 球的正平均曲率例只取 $n\ge2$。
+
 $$
  \mathrm{II}(X,Y)=\langle\nabla_X\nu,Y\rangle,\qquad
  H_{\partial M}=\operatorname{tr}_{\partial M}\mathrm{II},
  \qquad H_f=H_{\partial M}-\partial_\nu f .
 $$
 
-特别地，Euclidean 球的 $H_{\partial M}>0$，这里的迹没有除以 $n-1$。令 $u$ 光滑，$z=u|_{\partial M}$，$v=\partial_\nu u$，$\nabla_\partial$ 为边界梯度，$L_f^\partial$ 为使用 $f|_{\partial M}$ 的边界加权 Laplace 算子。沿切向场 $X,Y$，
+特别地，维数 $n\ge2$ 的 Euclidean 球的 $H_{\partial M}>0$，这里的迹没有除以 $n-1$。令 $u$ 光滑，$z=u|_{\partial M}$，$v=\partial_\nu u$，$\nabla_\partial$ 为边界梯度，$L_f^\partial$ 为使用 $f|_{\partial M}$ 的边界加权 Laplace 算子。沿切向场 $X,Y$，
 
 $$
  \nabla^2u(X,Y)=\nabla_\partial^2z(X,Y)
@@ -117,6 +119,8 @@ $$
 
 而当 $N>n$、权重光滑时，等号事实上不可能成立：若 $\lambda=N\kappa$，则 (53.3) 几乎处处且因光滑性处处取等，因而
 
+事实上等号时 $\mathcal B(u)=0$，且 (53.4) 中两项非负损失的积分之和为零：一项来自 (53.3) 的迹不等式，另一项来自曲率下界。连续非负函数在光滑正测度下积分为零，则在内部处处为零，并由连续性延至边界。
+
 $$
  q=-\frac dN L_fu=\frac{d\lambda}N u .
 $$
@@ -143,6 +147,8 @@ $$
 
 标准 Dirichlet 椭圆理论保证唯一光滑解；存在性可由加权 Poincaré、严格凸能量变分及椭圆正则性得到。于是加权散度定理给 $\int_{\partial M}v\,d\sigma_f=\mu(M)$，而 (53.4) 给
 
+例如在零迹 Sobolev 空间上，弱方程为 $\int_M\langle\nabla u,\nabla\varphi\rangle\,d\mu=-\int_M\varphi\,d\mu$。Poincaré 不等式提供强制性，右端是连续线性泛函；Riesz 表示（或等价的严格凸变分）给出唯一弱解，标准椭圆边界正则性再给出光滑解。
+
 $$
  \int_{\partial M}H_f v^2\,d\sigma_f\le\frac{N-1}N\mu(M).
 $$
@@ -163,7 +169,7 @@ $$
  \tag{53.6}
 $$
 
-对本章 $N>n$ 的光滑权重，等号不能成立：等号要求 $q=-d/N$；然而 $u$ 非恒定且边界为零，其非零绝对值极大点在内部，且 $\nabla u=0$，矛盾。在无权 $N=n$ 情形，半径为 $R$ 的 Euclidean 球的平均曲率为 $(n-1)/R$，边界面积为 $n\omega_n R^{n-1}$，故 (53.6) 取等。上述 Poisson 方程方法不要求区域为星形。
+对本章 $N>n$ 的光滑权重，等号不能成立：等号要求 $q=-d/N$；然而 $u$ 非恒定且边界为零，其非零绝对值极大点在内部，且 $\nabla u=0$，矛盾。在无权 $N=n\ge2$ 情形，半径为 $R$ 的 Euclidean 球的平均曲率为 $(n-1)/R$，边界面积为 $n\omega_n R^{n-1}$，故 (53.6) 取等。上述 Poisson 方程方法不要求区域为星形。
 
 ## 习题
 

@@ -13,6 +13,8 @@ $$
 
 $g,h$ 及 $a$ 均按投影拉回到乘积。称来自 $M$ 的向量为水平，来自 $K$ 的向量为垂直。纤维在底点 $x$ 上的体积恰是 $a(x)^k\operatorname{vol}_hK=e^{-f(x)}\operatorname{vol}_hK$，所以对任意非负或可积底函数 $u$，
 
+由块对角度量矩阵 $\operatorname{diag}(g,a^2h)$ 可知 $\det\bar g=a^{2k}\det g\det h$，故 Riemann 体积密度为 $a^k\,d\operatorname{vol}_g\,d\operatorname{vol}_h$。结合 Tonelli 定理或 Fubini 定理即得下式。
+
 $$
  \int_{\bar M}(u\circ\pi)\,d\operatorname{vol}_{\bar g}
  =\operatorname{vol}_hK\int_M u e^{-f}\,d\operatorname{vol}_g .
@@ -36,6 +38,8 @@ $$
 
 约定曲率 $R(A,B)C=\nabla_A\nabla_BC-\nabla_B\nabla_AC-\nabla_{[A,B]}C$，与本书之前章节一致。若 $X,Y$ 为底正交单位向量，$E_i=a^{-1}\tilde E_i$ 为 $\bar g$-标准纤维向量（$\tilde E_i$ 是 $h$-标准），由 (52.2) 得三种截面曲率
 
+第三种截面曲率公式仅在 $k\ge2$ 时涉及不同的纤维单位方向；$k=1$ 时没有纯垂直二维平面。第一式同理只在底空间存在二维平面时使用。后续缩并公式仍适用于一维因子，空和取零。
+
 $$
  \begin{aligned}
  \bar K(X,Y)&=K_g(X,Y),\\
@@ -46,6 +50,8 @@ $$
 $$
 
 对固定提升 $X,U$，$\bar R(U,X)X$ 的水平部分为零，其垂直部分等于 $-(\nabla^2a(X,X)/a)U$；沿 $X$ 求导相应的尺度项得到 $X(X\log a)+(X\log a)^2-(\nabla_XX)\log a$。纯垂直曲率中的附加项来自 (52.2) 的水平分量对纤维方向的导数，在正交平面上的贡献为 $-|\nabla\log a|^2$；纤维自身的曲率在尺度变换下成为 $K_h/a^2$。
+
+例如 $\bar\nabla_U\nabla_X X=(\nabla_X X)(\log a)U$，而 $\bar\nabla_X\bar\nabla_U X=[X(X\log a)+(X\log a)^2]U$。两者相减并利用 $[U,X]=0$ 即得到所述混合分量。由曲率对称性和水平/垂直正交性，该分量给出混合截面曲率。
 
 沿水平单位向量缩并，得到
 
@@ -84,6 +90,8 @@ $$
 
 其中第一项无须假定纤维常曲率。交叉分量 $\bar{\operatorname{Ric}}(X,E)=0$：由 (52.2) 有 $\bar R(X,Y)U=0$（缩放一形式 $d\log a$ 闭）及 $\bar R(U,V)X=0$（$X(\log a)$ 沿纤维不变，纤维提升的联络无挠）。再用曲率张量的对称性，水平迹与垂直迹均为零。
 
+对水平 Ricci 取垂直迹时，混合截面贡献共 $k$ 项；对垂直 Ricci 取水平迹时，混合截面贡献为 $-\Delta a/a$，而纯垂直迹贡献为 $a^{-2}\operatorname{Ric}_h(\tilde E,\tilde E)-(k-1)|\nabla a|^2/a^2$。因此不需纤维的常截面曲率假设。
+
 把最后两项写成 $f$ 的函数，
 
 $$
@@ -96,6 +104,8 @@ $$
 这里 $L_f=\Delta-\langle\nabla f,\nabla\cdot\rangle$，采用与第四十八章相同的符号。因此即使 (52.4) 满足正 Ricci 下界，(52.5) 仍可能不满足同样下界。最简单的反例是 $f$ 常数，底上 Ricci 正而纤维是平坦环面，垂直 Ricci 仍为零。
 
 总标量曲率由水平迹与垂直迹相加，得
+
+水平迹为 $R_g+\Delta f-|\nabla f|^2/k$，而垂直迹由 (52.5)–(52.6) 得 $a^{-2}R_h+\Delta f-|\nabla f|^2$。相加得到下式。
 
 $$
  \bar R=R_g+2\Delta f-(1+1/k)|\nabla f|^2+a^{-2}R_h .

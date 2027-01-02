@@ -2473,6 +2473,8 @@ $$
 
 **49.2 解。** 记 $m_2=\int v^2\,d\mu$，则 $\int u^2=1+\varepsilon^2m_2$，$\log u^2=2\varepsilon v-\varepsilon^2v^2+O(\varepsilon^3)$，乘 $u^2$ 后积分为 $3\varepsilon^2m_2+O(\varepsilon^3)$。再减 $(\int u^2)\log(\int u^2)=\varepsilon^2m_2+O(\varepsilon^4)$，熵为 $2\varepsilon^2m_2+O(\varepsilon^3)$。紧致光滑性保证展开一致，右侧为 $(2/K)\varepsilon^2\int|\nabla v|^2$，除以 $2\varepsilon^2$ 取极限得 Poincaré 常数 $1/K$。
 
+令 $\varepsilon\to0$ 时取非零 $\varepsilon$ 且 $|\varepsilon|$ 足够小；紧致性保证 $1+\varepsilon v>0$，因此得 $\int v^2\,d\mu\le K^{-1}\int|\nabla v|^2\,d\mu$。
+
 </div>
 
 <div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
@@ -2523,6 +2525,8 @@ $$
 
 **50.5 解。** 写 $s(t)=s_\kappa(t)^{N-1}$，体积比为 $Q(r)=\int_0^rHs/\int_0^rs$。由于 $H$ 非增，后续 $t>r$ 上 $H(t)\le H(r-)$，而 $H(r-)\le Q(r)$。故 $\int_r^R Hs\le Q(r)\int_r^Rs$，加到原积分即得 $Q(R)\le Q(r)$。若近基点严格递减，则在 $(0,\min(r,\epsilon))$ 的一段正测度集合上 $H(t)>H(r-)$，所以 $Q(r)>H(r-)$，后一段平均严格低于 $Q(r)$；$s>0$ 给 $Q(R)<Q(r)$。
 
+上述严格性不要求 $H$ 在整个区间严格递减。给定 $r>0$，只需在 $(0,r)$ 中选取一段此前严格下降的正测度区间，该段的 $H$ 严格大于 $H(r-)$，而其余点的 $H$ 至少为 $H(r-)$。若 $r$ 已超过全部切割时刻，后段可为零，前段平均仍严格为正。
+
 </div>
 
 ## 第五十一章
@@ -2559,6 +2563,8 @@ $$
 <div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
 
 **51.5 解。** 模型密度为 $s_\kappa(t)^{N-1}=\sin^3t$，$V_{4,1}(\pi)=\int_0^\pi\sin^3t\,dt=4/3$，由关于 $\pi/2$ 的对称，$V_{4,1}(\pi/2)=2/3$。真实直径严格小于 $\pi$，故 $B(o,\pi)=M$；由相对体积界得 $\mu(M)\le a\,V_{4,1}(\pi)/V_{4,1}(\pi/2)=2a$。
+
+由于实际直径已严格小于 $\pi$，公式可在 $R\uparrow\pi$ 时取连续极限，或者直接使用第五十一章延拓后的模型积分。
 
 </div>
 
@@ -2618,6 +2624,8 @@ $$
 
 **53.4 解。** 恒定正 $H_f=h$ 给 $\int_{\partial M}H_f^{-1}d\sigma_f=\sigma_f(\partial M)/h$。在光滑且 $N>n$ 的前提下，(53.6) 及其严格性推出 $\sigma_f(\partial M)>Nh\,\mu(M)/(N-1)$。无权 $N=n$ 的球有 $h=(n-1)/R$，所以右侧正好为 $n\omega_nR^{n-1}$，与面积相同；在该情形没有虚拟维额外平方带来的严格性。
 
+对无权球的对照取 $N=n\ge2$，使正平均曲率及 $N-1$ 分母均有意义。
+
 </div>
 
 <div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
@@ -2656,6 +2664,8 @@ $$
  U(t)=z_0+C\int_0^t e^{b\tau}\,d\tau,\qquad C=(z_a-z_0)/I
 $$
 满足 $U''-bU'=0$ 及相应边值，故按唯一性就是加权延拓。外法向导数分别为 $-C$ 与 $C e^{ba}$，所以该子空间在 $T_f$ 下不变。$z_0=z_a$ 是零特征空间。输出向量 $(-1,e^{ba})$ 的边界均值为零，因为两端的加权面积之比为 $1:e^{-ba}$；将这个向量代作输入，输出等于自身乘 $(1+e^{ba})/I$，给唯一正特征值。当 $b\ne0$，它等于 $b(e^{ba}+1)/(e^{ba}-1)$；当 $b\to0$，$I\to a$、分子趋于 $2$，极限为 $2/a$，也就是无漂移时的计算结果。
+
+当 $b=0$ 时直接有 $I=a$，故该子空间的正特征值亦为 $2/a$。所得算子关于两个端点的加权面积内积自伴；因此该特征向量与常值向量正交，而不应将两个端点的无权均值误作加权均值。
 
 </div>
 

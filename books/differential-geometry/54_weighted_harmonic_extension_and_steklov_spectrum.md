@@ -6,7 +6,7 @@
 
 沿用第五十三章的约定：$(M^n,g)$ 为紧连通光滑黎曼流形，$n\ge2$，边界 $\Sigma=\partial M$ 非空且光滑，不必连通；$f\in C^\infty(M)$ 光滑至边界。记 $d\mu=e^{-f}dV_g$、$d\sigma_f=e^{-f}dS_g$，$\nu$ 为外法向，$L_f=\Delta-\langle\nabla f,\nabla\cdot\rangle$。使用实值函数，边界 $L^2$ 内积写作 $(\cdot,\cdot)_\Sigma$。
 
-在 Euclidean 半空间模型中，令 $t\ge0$ 为内法向坐标，$x$ 为切向坐标。边界模式 $\cos(\xi\cdot x)$（$\xi\ne0$）存在有界调和延拓 $e^{-|\xi|t}\cos(\xi\cdot x)$：法向二阶导数贡献 $|\xi|^2$，与切向 Laplace 算子的贡献相消。由于 $\partial_\nu=-\partial_t$，外法向导数为 $|\xi|\cos(\xi\cdot x)$。一般紧流形上的相应算子也可由非负能量型确定。
+在无权 Euclidean 半空间模型中，令 $t\ge0$ 为内法向坐标，$x$ 为切向坐标。边界模式 $\cos(\xi\cdot x)$（$\xi\ne0$）存在有界调和延拓 $e^{-|\xi|t}\cos(\xi\cdot x)$：法向二阶导数贡献 $|\xi|^2$，与切向 Laplace 算子的贡献相消。由于 $\partial_\nu=-\partial_t$，外法向导数为 $|\xi|\cos(\xi\cdot x)$。一般紧流形上的相应算子也可由非负能量型确定。
 
 使用标准 Sobolev 迹定理与椭圆正则性，其版本见[来源说明](SOURCES.md#第五十四与五十五章)。写 $\operatorname{Tr}:H^1(M)\to H^{1/2}(\Sigma)$ 为光滑限制的连续延拓；空间以局部坐标的 Sobolev 范数和分割统一定义，采用光滑正权不改变这些空间。迹满射，有有界右逆，核为 $H^1_0(M)$。此外存在常数 $C$ 使
 $$
@@ -17,6 +17,8 @@ $$
 否则可取左边为 $1$、右边括号趋于 $0$ 的函数列。由 Rellich 紧嵌入，某子列在 $L^2(M)$ 强收敛，而梯度趋于零，故极限的弱梯度为零，且子列在 $H^1(M)$ 也强收敛。连通性使极限为常数，迹的连续性使这个常数为零，和其 $L^2$ 范数为 $1$ 矛盾。
 
 对 $z\in H^{1/2}(\Sigma)$，令 $U_z$ 为迹等于 $z$ 且使 $E(u)=\int_M|\nabla u|^2\,d\mu$ 最小的函数。取迹的一个延拓 $u_0$，在 $u_0+H^1_0(M)$ 中求解：由 (54.1)，梯度内积给 $H^1_0(M)$ 一个等价的 Hilbert 范数，Riesz 表示定理唯一给出 $U_z-u_0$，使
+
+具体地，Riesz 表示的右端为 $\varphi\mapsto-\int_M\langle\nabla u_0,\nabla\varphi\rangle\,d\mu$，相对于梯度范数有界。即使边界不连通，(54.1) 仍利用 $M$ 连通及边界非空，故零迹空间上的范数等价成立。
 $$
  \int_M\langle\nabla U_z,\nabla\varphi\rangle\,d\mu=0
  \qquad(\varphi\in H^1_0(M)).
@@ -56,7 +58,11 @@ $$
 
 **证明。** 型 $a(z,w)=q(z,w)+(z,w)_\Sigma$ 的范数等价于 $H^{1/2}$ 范数：一个方向已由迹右逆给出，另一个由 (54.1) 控制调和延拓的 $H^1$ 范数，再应用迹的连续性。对 $h\in L^2(\Sigma,d\sigma_f)$，令 $Rh\in H^{1/2}(\Sigma)$ 由 $a(Rh,w)=(h,w)_\Sigma$ 给出。取 $w=Rh$，可见 $\|Rh\|_a\le\|h\|_\Sigma$，其中 $\|z\|_a^2=a(z,z)$。把 $Rh$ 视为 $L^2$ 元素时，$R$ 是紧算子（用了 $H^{1/2}\hookrightarrow L^2$ 的紧性）；对 $h,k\in L^2$ 有 $(h,Rk)_\Sigma=a(Rh,Rk)$，故自伴且非负。光滑函数在 $L^2$ 稠密，故 $Rh=0$ 必有 $h=0$。
 
+由迹定理，$\|z\|_{H^{1/2}}\le C_2\|U_z\|_{H^1}$；再由 (54.1)，$\|U_z\|_{H^1}^2\le C_3(E(U_z)+\|z\|_\Sigma^2)=C_3 a(z,z)$。上述两向估计说明 $a$ 完备，且其对应的闭二次型在稠密子空间 $H^{1/2}(\Sigma)$ 上定义。
+
 由紧自伴谱定理，取 $L^2$ 正交基 $e_j$，$Re_j=r_je_j$，其中 $r_j>0$ 按降序趋于 $0$。于是 $q(e_j,w)=(r_j^{-1}-1)(e_j,w)_\Sigma$，故 $\sigma_j=r_j^{-1}-1$，零空间由前述能量判别确定。弱等式给出 $U_{e_j}$ 的 Neumann 数据 $\sigma_je_j\in H^{1/2}$，因而 $U_{e_j}\in H^2(M)$；再取迹并迭代 Neumann 正则性，$U_{e_j}$ 属于每个整数阶 Sobolev 空间，因而光滑。最后，$e_j/\sqrt{1+\sigma_j}$ 也是型 $a$ 的正交规范基：若 $a(z,e_j)=0$ 对每个 $j$，则 $(z,e_j)_\Sigma=0$ 对每个 $j$，从而 $z=0$。按这套基展开 $q$，在前 $k+1$ 项张成的空间上商不超过 $\sigma_k$；任意其他 $k+1$ 维子空间有非零向量与前 $k$ 项正交，其商不小于 $\sigma_k$。同样，在常数的正交补上取第一项即得 (54.4)。
+
+因 $n\ge2$，边界具有正维数，故其 $L^2$ 空间无限维；紧自伴单射 $R$ 具有趋零的无限正特征值列。由 $\|Rh\|_a\le\|h\|_\Sigma$ 以及 $\|z\|_\Sigma\le\|z\|_a$，可知 $0<r_j\le1$。对于弱 Neumann 方程，其相容条件由 $w=1$ 时的型恒等式保证；逐阶迭代所用的边界数据来自 $e_j=\operatorname{Tr}U_{e_j}$，每次获得的体 Sobolev 正则性相应提升下一次的边界正则性。
 
 相应的经典边值方程是 $L_f U_z=0$、$\partial_\nu U_z=\sigma z$；$\sigma$ 不出现在内部方程。由 (54.2)，也可在所有平均迹为零且迹非零的 $u\in H^1(M)$ 上用 $E(u)/\|\operatorname{Tr}u\|_\Sigma^2$ 求 (54.4)；此时无需事先解出延拓，任一试探函数就给上界。
 
@@ -65,6 +71,8 @@ $$
 在无权 Euclidean 球 $B_R\subset\mathbb R^n$ 中，取 $Y_\ell$ 为对应于 $\ell$ 次齐次调和多项式的球面函数。在 $r=R$ 令 $z(R\theta)=Y_\ell(\theta)$，则 $U_z(r\theta)=(r/R)^\ell Y_\ell(\theta)$。它是调和多项式的常数倍，故在原点也光滑；在边界求径向导数得到 $T_0z=(\ell/R)z$。第三十九章的球谐分解表明，各阶 $Y_\ell$ 在边界 $L^2$ 中构成完备的球谐系，故球的 Steklov 谱为 $\ell/R$，$\ell=0,1,\ldots$，重数为相应球谐空间的维数。特别地，$\sigma_1=1/R$。与边界 Laplace 特征值 $\ell(\ell+n-2)/R^2$ 相比，Steklov 特征值随球谐次数线性增长。
 
 离开球之后，可改用第五十三章的边界恒等式。若内部 $\operatorname{Ric}_f^\infty\ge0$，边界 $\mathrm{II}\ge c g_\Sigma$ 且 $H_f\ge h$，其中 $c,h>0$，则对任一正 Steklov 特征值 $\sigma$，将 $L_f U_z=0$、$v=\sigma z$ 代入 (53.2)，并在边界分部积分，得到
+
+代入 (53.2)，左端为 $-\int_M(|\nabla^2U_z|^2+\operatorname{Ric}_f^\infty(\nabla U_z,\nabla U_z))\,d\mu\le0$。右端的混合项 $2\sigma\int_\Sigma z L_f^\Sigma z\,d\sigma_f=-2\sigma\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma_f$，其余两项分别由 $H_f$ 和 $\mathrm{II}$ 的下界控制。
 $$
  0\ge h\sigma^2\|z\|_\Sigma^2+
              (c-2\sigma)\int_\Sigma|\nabla_\Sigma z|^2\,d\sigma_f .
