@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="397" viewBox="0 0 760 397" role="img" aria-labelledby="title desc">
+<title id="title">完全 Bernstein 函数的上半平面相位扇区</title>
+<desc id="desc">以一个上半平面单位点 z 的主辐角为三分之二倍圆周率作为示例，浅绿色区域表示完全 Bernstein 函数值的主辐角从零到 arg z 的允许范围。z 位于角度120度的射线上，平方根 F(z)=z^(1/2) 位于角度60度的射线上。图中只约束辐角，不限制一般函数值的模长；示例使用单位模。</desc>
+<rect width="760" height="397" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15" fill="#263548">
+<text x="380" y="30" font-size="18" font-weight="600" text-anchor="middle">指数表示给出相位扇区约束</text>
+<path d="M236 306L406 306A170 170 0 0 0 151 158.776Z" fill="#e5f2ec"/>
+<g stroke="#263548" stroke-width="1.5" fill="none"><path d="M40 306H449l-7 -4m7 4l-7 4 M236 347V73l-4 7m4 -7l4 7"/></g>
+<path d="M66 306H236" fill="none" stroke="#ad591e" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M236 306L151 158.776" fill="none" stroke="#365da6" stroke-width="3"/>
+<path d="M236 306L321 158.776" fill="none" stroke="#16766f" stroke-width="3"/>
+<g fill="none" stroke-width="1.5"><path d="M296 306A60 60 0 0 0 206 254.038" stroke="#365da6"/><path d="M275 306A39 39 0 0 0 255.5 272.225" stroke="#16766f"/></g>
+<circle cx="236" cy="306" r="4" fill="#263548"/>
+<circle cx="151" cy="158.776" r="6" fill="#365da6" stroke="white" stroke-width="1.1"/>
+<circle cx="321" cy="158.776" r="6" fill="#16766f" stroke="white" stroke-width="1.1"/>
+<text x="138" y="145.776" fill="#365da6" text-anchor="end" font-size="15">z</text>
+<text x="334" y="146.776" fill="#16766f" font-size="15">√z</text>
+<text x="198" y="250" fill="#365da6" font-size="14">2π/3</text>
+<text x="274" y="280" fill="#16766f" font-size="14">π/3</text>
+<text x="454" y="311" font-size="13">Re</text><text x="245" y="72" font-size="13">Im</text>
+<text x="224" y="326" font-size="13">0</text>
+<text x="57" y="329" font-size="12" fill="#ad591e">负实轴割线</text>
+<rect x="470" y="103" width="270" height="153" rx="8" fill="#f4f7fa"/>
+<text x="486" y="127" font-weight="600" fill="#263548">一般完全 Bernstein 函数</text>
+<text x="486" y="155" fill="#16766f">0 ≤ arg F(z) ≤ arg z</text>
+<text x="486" y="190" font-weight="600" fill="#263548">例：F(z)=√z，|z|=1</text>
+<text x="486" y="218" fill="#16766f">arg F(z)=½ arg z</text>
+<text x="486" y="239" font-size="13">相位密度恒为 1/2</text>
+<text x="380" y="369" text-anchor="middle" fill="#65748b" font-size="13">浅绿色为允许相位扇区的截面，半径仅作示意，不构成模长约束。</text>
+</g>
+</svg>

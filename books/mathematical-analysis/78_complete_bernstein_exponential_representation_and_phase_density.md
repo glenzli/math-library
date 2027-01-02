@@ -79,6 +79,10 @@ $$
 
 其中 $\arg z\in(0,\pi)$。由 $0\le\operatorname{Im}J(z)\le\arg z<\pi$，可知 $\operatorname{Im}F(z)=e^{\operatorname{Re}J(z)}\sin(\operatorname{Im}J(z))\ge0$，故根据第77章的 Pick 刻画，$F$ 是完全 Bernstein 函数。取 $z=1$ 即得 $F(1)=c$。因此指数表示在上述正性与密度约束下是充要条件。
 
+![上半平面点的主辐角与完全 Bernstein 函数值的允许相位扇区](figures/78_complete_bernstein_phase_sector.svg)
+
+**图 78.1**　由指数表示得到 $0\le\arg F(z)\le\arg z$（$\operatorname{Im}z>0$）。图中取 $z=e^{2\pi i/3}$；例 $F(z)=\sqrt z$ 的相位为 $\pi/3$，对应常数密度 $1/2$（见习题 78.5）。浅色区域只示意辐角范围，不限制一般完全 Bernstein 函数值的模长。
+
 ## 78.4　相位密度的唯一性
 
 由圆盘 Herglotz 定理，具有非负虚部的解析函数的上半平面表示参数 $A,b,\tau$ 唯一（参见第77章变换回圆盘后正测度与虚部常数的唯一性）。我们已经证明其密度 $\xi$ 由 $\tau$ 在几乎处处相等的意义下唯一确定。因此每个非零完全 Bernstein 函数确定一个正值 $F(1)$ 和一个在 Lebesgue 几乎处处相等意义下唯一的 $[0,1]$ 值相位密度。反向所定义的指数函数，其主值对数就是积分中的指数加 $\log c$，因为在上半平面其虚部处于 $[0,\pi)$，在下半平面取相反号且正轴实值；由此确定主值对数分支。具体地，对给定的 $\xi$，令 $\eta(u)=\xi(-u)$（$u<0$）且在 $u\ge0$ 处取零，定义 $\tau$ 的密度为 $\eta(u)/(1+u^2)$；它是有限正测度。将 78.3 的差分核恒等式反向使用，即把 $J$ 写成上半平面 Herglotz 形式，漂移项为零，实常数由 $J(1)=\log c$ 确定。因此任何两个给出同一 $F$ 的密度均给出同一主值对数的 Herglotz 表示，由唯一性在 Lebesgue 几乎处处意义下相等。
