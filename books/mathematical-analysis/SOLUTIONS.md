@@ -5847,14 +5847,14 @@ e^{iw}-1-iw=-w^2/2-iw^3/6+w^4/24+\rho(w),\qquad
 |\rho(w)|\le |w|^5/120.
 $$
 
-这是因为沿实轴的五阶导数绝对值为一，故积分余项直接给界。积分后各项为 $-M_2v^2/2,-i M_3v^3/6,M_4v^4/24$，且余项绝对值不超过 $|v|^5M_5/120$。用 $M_2=\sigma_t^2$ 和定义的 $a_t,b_t$，即得指数展开。
+这是因为关于实相位的五阶导数绝对值为一，故积分余项直接给出该界。积分后各项为 $-M_2v^2/2,-i M_3v^3/6,M_4v^4/24$，且余项绝对值不超过 $|v|^5M_5/120$。用 $M_2=\sigma_t^2$ 和定义的 $a_t,b_t$，即得指数展开。
 
-又由第86章 $M_5=O(\psi(t)/t^5)$，且 $\psi(t)\asymp H^2,\sigma_t=H/t$，所以 $M_5/\sigma_t^5=O(H^2/H^5)=O(H^{-3})$，证明余项的声称数量级。
+又由第86章 $M_5=O(\psi(t)/t^5)$，且 $\psi(t)\asymp H^2,\sigma_t=H/t$，所以 $M_5/\sigma_t^5=O(H^2/H^5)=O(H^{-3})$，证明余项的所需余项阶数。
 
 </div>
 <div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
 
-当 $|u|>H^{1/10}$ 且 $H>1$，$\min(u^2,|u|^{\alpha/2})=|u|^{\alpha/2}$。由第96.2节，全频率界给
+当 $|u|>H^{1/10}$ 且 $H>1$，$\min(u^2,|u|^{\alpha/2})=|u|^{\alpha/2}$。由第96.2节，由全频 Fourier 上界得
 
 $$
 \int_{|u|>H^{1/10}}(1+|u|^k)|\chi_t(u)|du
@@ -5862,7 +5862,7 @@ $$
 \int_\mathbb R(1+|u|^k)e^{-c|u|^{\alpha/2}/2}du.
 $$
 
-右侧积分对固定 $k\ge0$ 有限，可直接以代换 $s=|u|^{\alpha/2}$ 化成 Gamma 积分。对任意固定 $L>0$，$H^Le^{-cH^{\alpha/20}/2}\to0$，因为取对数后 $L\log H-cH^{\alpha/20}/2\to-\infty$。故尾部为 $o(H^{-L})$，特别比 $H^{-3}$ 更小。近似特征函数为 Gaussian 乘固定次数多项式，其系数在 $t$ 大时有界，同样取出一半二次指数给任意负幂衰减。乘固定 $k$ 阶权重只改变剩余可积常数，不影响此推导。
+右侧积分对固定 $k\ge0$ 有限，可直接以代换 $s=|u|^{\alpha/2}$ 化成 Gamma 积分。对任意固定 $L>0$，$H^Le^{-cH^{\alpha/20}/2}\to0$，因为取对数后 $L\log H-cH^{\alpha/20}/2\to-\infty$。故尾部为 $o(H^{-L})$，特别比 $H^{-3}$ 更小。Fourier 近似函数为高斯密度乘以固定次数多项式，其系数在 $t$ 大时有界，同样分出一半指数衰减因子，得到任意负幂衰减。乘固定 $k$ 阶权重只改变剩余可积常数，不影响此推导。
 
 </div>
 <div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
@@ -5874,7 +5874,7 @@ $$
 =\frac{(2-\alpha)(2\alpha-1)}{24}.
 $$
 
-分布函数的修正另有 $3a_t/H-1/H^2$，乘 $H^2$ 的极限为 $(2-\alpha)/2-1=-\alpha/2$，故为 $c_\alpha-\alpha/2$。
+分布函数的修正还包括 $3a_t/H-1/H^2$，乘 $H^2$ 的极限为 $(2-\alpha)/2-1=-\alpha/2$，故为 $c_\alpha-\alpha/2$。
 
 当 $\alpha=1/2$ 且 $\psi(t)=\sqrt t$，$c_\alpha=0$，而 $H^2=\sqrt t/4$。真实鞍点 $t=(2x)^{-2}$，$I(x)=1/(4x)$，$\sigma_t=t^{-3/4}/2$。因此首项为
 
@@ -5882,7 +5882,7 @@ $$
 \frac{e^{-I(x)}}{\sqrt{2\pi}\sigma_t}=\frac{e^{-1/(4x)}}{2\sqrt\pi\,x^{3/2}},
 $$
 
-正是第90章的半稳定精确密度。其密度下一阶修正消失；这里并未宣称分布函数修正也消失（其极限系数为 $-1/4$）。
+正是第90章的指数 $1/2$ 的精确稳定密度。其密度下一阶修正消失；分布函数的修正项并不消失（其极限系数为 $-1/4$）。
 
 </div>
 <div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
@@ -5905,7 +5905,7 @@ $$
 
 $\mu_1^2=1+2B_t-8D_t+O(H^{-3})$，故条件方差 $\mu_2-\mu_1^2=1+2B_t-12D_t+O(H^{-3})=1+6a_t/H-6/H^2+O(H^{-3})$。
 
-在条件密度的分子，常数项修正是 $C_t$；分母积分同样含 $C_t$，除法展开的一阶乘法消去它。剩余变量相关项必须减去其指数分布下的均值，分别表现为 $v-1,v^2-2$；这些中心化项都具有零积分，因此归一化得到保证。
+在条件密度的分子，常数项修正是 $C_t$；分母积分同样含 $C_t$，倒数展开后乘以分子，其相应阶的项相消。剩余变量相关项必须减去其指数分布下的均值，分别表现为 $v-1,v^2-2$；这些中心化项在指数分布密度下均具有零积分，因此归一化得到保证。
 
 </div>
 <div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
@@ -5917,7 +5917,7 @@ a_tH=\frac{A_\alpha(2-\alpha)t^\alpha+A_\beta(2-\beta)t^\beta}
 {6(A_\alpha t^\alpha+A_\beta t^\beta)}.
 $$
 
-这里 $A_\alpha=3/16,A_\beta=2/9$，$\beta-\alpha=-1/12$。减去 $(2-\alpha)/6=5/24$，精确地得到
+此处 $A_\alpha=3/16,A_\beta=2/9$，$\beta-\alpha=-1/12$。减去 $(2-\alpha)/6=5/24$，精确地得到
 
 $$
 a_tH-\frac5{24}
@@ -5932,7 +5932,7 @@ $$
 \sim\frac{64}{243}t^{-5/6}.
 $$
 
-而 $H^{-3}\asymp t^{-9/8}$，两者比值按正幂 $t^{7/24}$ 趋无穷，故该替换误差不是 $O(H^{-3})$。这具体展示了为什么使用正则变化极限系数通常只能保留 $o(H^{-2})$ 的误差结论。
+而 $H^{-3}\asymp t^{-9/8}$，两者比值按正幂 $t^{7/24}$ 趋无穷，故该替换误差不是 $O(H^{-3})$。该例说明使用正则变化极限系数一般只能保证 $o(H^{-2})$ 的误差结论。
 
 </div>
 
@@ -5954,14 +5954,14 @@ $$
 c_jH^{j-2}\to \frac{(2-\alpha)(3-\alpha)\cdots(j-1-\alpha)}{j!}.
 $$
 
-前三个具体极限是 $c_3H\to(2-\alpha)/6$、$c_4 H^2\to(2-\alpha)(3-\alpha)/24$、$c_5H^3\to(2-\alpha)(3-\alpha)(4-\alpha)/120$。它们严格正，且没有从正则变化首项单独得到极限的收敛速度。
+前三个具体极限是 $c_3H\to(2-\alpha)/6$、$c_4 H^2\to(2-\alpha)(3-\alpha)/24$、$c_5H^3\to(2-\alpha)(3-\alpha)(4-\alpha)/120$。它们严格正，且仅由正则变化不能得到极限的收敛速度。
 
 </div>
 <div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
 
-把 $A_t=\sum_{j\ge3}c_j(iu)^j$ 的第 $v$ 次幂除以 $v!$。其中多指标 $\boldsymbol m$ 若满足 $\sum_jm_j=v$，组合数为 $v!/\prod_jm_j!$，每个单项式正好取系数 $C_{\boldsymbol m}(iu)^{d(\boldsymbol m)}$。预测误差阶是各个 $c_j$ 的阶数之和，即 $\sum(j-2)m_j$。
+把 $A_t=\sum_{j\ge3}c_j(iu)^j$ 的第 $v$ 次幂除以 $v!$。其中多指标 $\boldsymbol m$ 若满足 $\sum_jm_j=v$，组合数为 $v!/\prod_jm_j!$，单项式的系数为 $C_{\boldsymbol m}(iu)^{d(\boldsymbol m)}$。渐近权重是各个 $c_j$ 的阶数之和，即 $\sum(j-2)m_j$。
 
-权重3的分拆只有 $3$、$2+1$、$1+1+1$，对应次数5、7、9，系数分别为 $c_5,c_4c_3,c_3^3/6$。权重4的分拆为 $4$、$3+1$、$2+2$、$2+1+1$、$1+1+1+1$，其对应次数依次为6、8、8、10、12，系数为 $c_6,c_5c_3,c_4^2/2,c_4c_3^2/2,c_3^4/24$。第二和第三项有相同 Hermite 次数，故正文合并为一组。这些是权重为3、4的全部整数分拆，不存在其他指标。
+权重3的分拆只有 $3$、$2+1$、$1+1+1$，对应次数5、7、9，系数分别为 $c_5,c_4c_3,c_3^3/6$。权重4的整数分拆为 $4$、$3+1$、$2+2$、$2+1+1$、$1+1+1+1$，其对应次数依次为6、8、8、10、12，系数为 $c_6,c_5c_3,c_4^2/2,c_4c_3^2/2,c_3^4/24$。第二和第三项有相同 Hermite 次数，故正文将二者合并为一项。这些是权重为3、4的全部整数分拆，不存在其他指标。
 
 </div>
 <div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
@@ -5974,20 +5974,20 @@ $$
 \int_{\mathbb R}(1+|u|^k)e^{-(c/2)|u|^{\alpha/2}}du .
 $$
 
-余下积分是有限常数，前因子比 $H$ 的任意负幂衰减得快，特别是 $o(H^{-N-1})$。近似特征函数的系数一致有界，次数有限，具有 Gaussian 尾，乘任意固定幂后也可作同样的半指数分解，得到同一结论。
+余下积分是有限常数，前因子比 $H$ 的任意负幂衰减更快，特别是 $o(H^{-N-1})$。Fourier 近似函数的系数一致有界，次数有限，具有高斯型尾部，乘任意固定幂后也可作分出一半指数衰减因子的估计，得到同一结论。
 
-密度通过逆 Fourier 变换得到，求 $k$ 次导数对应乘 $(-iu)^k$。所以误差的所有点上绝对值不超过
+密度通过逆 Fourier 变换得到，求 $k$ 次导数对应乘 $(-iu)^k$。所以误差的在全实轴上的绝对值不超过
 
 $$
 \frac1{2\pi}\int_{\mathbb R}|u|^k|\chi_t(u)-\chi_{t,N}^{\rm app}(u)|du=O_{N,k}(H^{-N-1}).
 $$
 
-这正解释了为何固定导数阶不损失关于 $H$ 的误差阶数。
+这正解释了为何固定导数阶不会改变关于 $H$ 的误差阶数。
 
 </div>
 <div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
 
-Gaussian 在零附近为 $\varphi(0)\sum_{m\ge0}(-1)^m y^{2m}/(2^m m!)$。由 Hermite 定义 $\mathcal H_j(0)=(-1)^j\varphi^{(j)}(0)/\varphi(0)$，得奇阶为零，偶阶 $\mathcal H_{2m}(0)=(-1)^m(2m)!/(2^m m!)$。特别地
+高斯密度 在零附近为 $\varphi(0)\sum_{m\ge0}(-1)^m y^{2m}/(2^m m!)$。由 Hermite 定义 $\mathcal H_j(0)=(-1)^j\varphi^{(j)}(0)/\varphi(0)$，得奇阶为零，偶阶 $\mathcal H_{2m}(0)=(-1)^m(2m)!/(2^m m!)$。特别地
 
 $$
 \mathcal H_6(0)=-15,\quad \mathcal H_8(0)=105,\quad
@@ -6028,7 +6028,7 @@ $$
 =\varphi(0)\frac{v^q}{q!H^q}\mathcal H_{d+q}(0).
 $$
 
-两个同样的 $(-1)^q$ 因子相消。多指标给 $d-w=2\sum_jm_j$ 为偶数，所以 $d+q$ 与总权重 $w+q$ 同奇偶。若总权重奇，Hermite 值 $\mathcal H_{d+q}(0)=0$，对应项整个消失。由于每个固定阶导数为多项式乘 Gaussian 而全局有界，有限 Taylor 余项可对所有 $v\ge0$ 用固定幂控制，再与指数核相乘积分。
+两个同样的 $(-1)^q$ 因子相消。多指标给 $d-w=2\sum_jm_j$ 为偶数，所以 $d+q$ 与总权重 $w+q$ 同奇偶。若总权重奇，Hermite 值 $\mathcal H_{d+q}(0)=0$，对应项整个消失。由于每个固定阶导数为多项式与高斯密度的乘积，因而全局有界，有限 Taylor 余项可对所有 $v\ge0$ 用固定幂控制，再与指数核相乘积分。
 
 </div>
 <div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
@@ -6084,7 +6084,7 @@ $$
 =1+T_2^{(k)}+T_4^{(k)}+T_6^{(k)}+\cdots
 $$
 
-按权重逐级相等。权重2给 $R_2^{(k)}=T_2^{(k)}-T_2^{(0)}$。权重4给
+按权重逐权重相等。权重2给 $R_2^{(k)}=T_2^{(k)}-T_2^{(0)}$。权重4给
 
 $$
 R_4^{(k)}=T_4^{(k)}-T_4^{(0)}-T_2^{(0)}R_2^{(k)}.
@@ -6096,12 +6096,12 @@ $$
 R_6^{(k)}=T_6^{(k)}-T_6^{(0)}-T_2^{(0)}R_4^{(k)}-T_4^{(0)}R_2^{(k)}.
 $$
 
-代入较低阶递推即可完全写成 $T_2,T_4,T_6$。若 $k=0$，首先 $R_2^{(0)}=0$；再假设所有较低正阶 $R$ 为零，则递推中 $T_{2j}^{(0)}-T_{2j}^{(0)}=0$ 且其他项均含较低正阶 $R$，所以归纳地全部正阶 $R_{2j}^{(0)}=0$。这精确匹配条件密度总质量为一。
+代入较低阶递推即可完全写成 $T_2,T_4,T_6$。若 $k=0$，首先 $R_2^{(0)}=0$；再假设所有较低正阶 $R$ 为零，则递推中 $T_{2j}^{(0)}-T_{2j}^{(0)}=0$ 且其他项均含较低正阶 $R$，所以归纳地全部正阶 $R_{2j}^{(0)}=0$。这与条件密度总质量为一。
 
 </div>
 <div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
 
-半稳定情形 $\alpha=1/2$，$H^2=t^2\sigma_t^2=\sqrt t/4$；$c_3 H=(2-\alpha)/6=1/4$，且第98章证明均值处 $A_2=0$。所以
+指数 $1/2$ 的稳定情形 $\alpha=1/2$，$H^2=t^2\sigma_t^2=\sqrt t/4$；$c_3 H=(2-\alpha)/6=1/4$，且第98章证明均值处 $A_2=0$。所以
 
 $$
 T_2^{(0)}=A_2+3c_3/H-1/H^2=-\frac1{4H^2}=-t^{-1/2}.
@@ -6115,7 +6115,7 @@ F(x)=\frac{e^{-I(x)}}{\sqrt{2\pi}H}
 =\frac{2\sqrt x}{\sqrt\pi}e^{-1/(4x)}(1-2x+O(x^2)).
 $$
 
-第90章的精确分布函数为 $\operatorname{erfc}(1/(2\sqrt x))$。从 $\int_y^\infty e^{-v^2}dv$ 作分部积分两次，得 $\operatorname{erfc}(y)=e^{-y^2}/(\sqrt\pi y)(1-1/(2y^2)+O(y^{-4}))$，代 $y=1/(2\sqrt x)$ 给同样的首项和修正。因此一般 Bernstein 端点积分的方法与此特殊情形的直接积分严格吻合。
+第90章的精确分布函数为 $\operatorname{erfc}(1/(2\sqrt x))$。从 $\int_y^\infty e^{-v^2}dv$ 作分部积分两次，得 $\operatorname{erfc}(y)=e^{-y^2}/(\sqrt\pi y)(1-1/(2y^2)+O(y^{-4}))$，代 $y=1/(2\sqrt x)$ 给同样的首项和修正。因此一般 Bernstein 端点积分的方法与该特殊情形的直接积分一致。
 
 </div>
 
@@ -6123,13 +6123,13 @@ $$
 
 <div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
 
-对于 $\lambda>0$，正测度变换满足 $\int e^{-\lambda x}dU_z(x)=1/(z+\psi(\lambda))$，而当 $x\in[0,R]$ 时指数函数至少 $e^{-\lambda R}$，故
+对于 $\lambda>0$，正测度变换满足 $\int e^{-\lambda x}dU_z(x)=1/(z+\psi(\lambda))$，且当 $x\in[0,R]$ 时指数函数至少 $e^{-\lambda R}$，故
 
 $$
 U_z([0,R])\le e^{\lambda R}/(z+\psi(\lambda)).
 $$
 
-总质量由变换在零点的极限得到 $1/(z+a)$，若分母零则为无穷。固定 $\lambda_0>0$，当 $\lambda\to\infty$ 时被积函数对所有 $\lambda\ge\lambda_0$ 受 $e^{-\lambda_0x}$ 支配且点态趋于 $\mathbf1_{\{0\}}$，故原点质量恰为 $1/(z+\psi(\infty))$，分母无穷时为零。
+由变换在零点的极限得到总质量 $1/(z+a)$，若分母零则为无穷。固定 $\lambda_0>0$，当 $\lambda\to\infty$ 时被积函数对所有 $\lambda\ge\lambda_0$ 受 $e^{-\lambda_0x}$ 支配且点态趋于 $\mathbf1_{\{0\}}$，故原点原子质量为 $1/(z+\psi(\infty))$，分母无穷时为零。
 
 若 $\psi(\lambda)=a+b\lambda$、$b>0$，则 $\mu_t=e^{-at}\delta_{bt}$。对所有非负 Borel 测试函数 $h$，
 
@@ -6193,20 +6193,20 @@ $$
 =(z+\psi(\lambda))^{-k}.
 $$
 
-两正测度都有有限 Laplace 变换，故由唯一性等同。对 $\psi(\lambda)=\lambda^\alpha,z=0$，变换为 $\lambda^{-k\alpha}$，而
+两个正测度的 Laplace 变换在整个正轴均有限，故由唯一性知二者相等。对 $\psi(\lambda)=\lambda^\alpha,z=0$，变换为 $\lambda^{-k\alpha}$，而
 
 $$
 \int_0^\infty e^{-\lambda t}\frac{t^{k\alpha-1}}{\Gamma(k\alpha)}dt
 =\lambda^{-k\alpha}.
 $$
 
-所以 $U_0^{*k}(dt)=t^{k\alpha-1}dt/\Gamma(k\alpha)$。也能由 Beta 积分归纳：把指数 $k\alpha-1$ 的因子和 $\alpha-1$ 的因子卷积，会因 $B(k\alpha,\alpha)$ 恰消去相应 Gamma 常数，得到指数 $(k+1)\alpha-1$ 的密度。
+所以 $U_0^{*k}(dt)=t^{k\alpha-1}dt/\Gamma(k\alpha)$。也可由 Beta 积分归纳证明：把指数 $k\alpha-1$ 的因子和 $\alpha-1$ 的因子卷积，通过 $B(k\alpha,\alpha)$ 恰消去相应 Gamma 常数，得到指数 $(k+1)\alpha-1$ 的密度。
 
 </div>
 
 <div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
 
-因为 $0<\alpha<\beta\le1$，当 $\lambda\to\infty$ 时 $\psi(\lambda)\sim\lambda^\beta$；当 $\lambda\downarrow0$ 时 $\psi(\lambda)\sim\lambda^\alpha$。两端正则变化指数分别是 $\beta$ 与 $\alpha$。由于正幂是完全 Bernstein 函数且正和保持该性质，势密度存在且完全单调。应用第100.4–5节得到
+因为 $0<\alpha<\beta\le1$，当 $\lambda\to\infty$ 时 $\psi(\lambda)\sim\lambda^\beta$；当 $\lambda\downarrow0$ 时 $\psi(\lambda)\sim\lambda^\alpha$。两端正则变化指数分别是 $\beta$ 与 $\alpha$。由于正幂是完全 Bernstein 函数且非负线性组合保持该性质，势密度存在且完全单调。应用第100.4–5节得到
 
 $$
 \begin{aligned}
@@ -6217,7 +6217,7 @@ u(x)&\sim x^{\alpha-1}/\Gamma(\alpha) &&(x\to\infty).
 \end{aligned}
 $$
 
-因为 $\psi(\infty)=\infty$，势测度的原点原子为 $1/\psi(\infty)=0$。$\beta=1$ 时第一条密度渐近仍有效，给出 $u(0+)=1$。
+因为 $\psi(\infty)=\infty$，势测度的原点原子为 $1/\psi(\infty)=0$。$\beta=1$ 时零端的密度渐近式仍成立，给出 $u(0+)=1$。
 
 </div>
 
@@ -6240,13 +6240,13 @@ $$
 
 加上 $a/\lambda$ 及 $b$ 的原子变换，便是 $\psi(\lambda)/\lambda$。
 
-对于 $\psi(\lambda)=\lambda/(1+\lambda)$，$\widehat K=1/(1+\lambda)$，所以 $K=e^{-t}dt$。上章已得 $U=\delta_0+dt$，因此 $K*U$ 的密度是
+对于 $\psi(\lambda)=\lambda/(1+\lambda)$，$\widehat K=1/(1+\lambda)$，所以 $K=e^{-t}dt$。由上章可知 $U=\delta_0+dt$，因此 $K*U$ 的密度是
 
 $$
 e^{-t}+\int_0^t e^{-(t-s)}ds=e^{-t}+1-e^{-t}=1.
 $$
 
-若错误地删除 $U$ 的原子，只剩 $1-e^{-t}$，显然不等于常数1。原子在互逆关系中不可省略。
+若错误地删除 $U$ 的原子，只剩 $1-e^{-t}$，不等于常数1。原子在互逆关系中不可省略。
 
 </div>
 
@@ -6259,13 +6259,13 @@ h(t)=g(0)\int_0^t u(s)ds+
 \int_0^t (U*g')(r)dr.
 $$
 
-因此 $h(0)=0$ 且局部绝对连续，导数是 $g(0)u+U*g'$。现在用 $K*U=\ell$，在有限区间，
+因此 $h(0)=0$ 且局部绝对连续，几乎处处导数为 $g(0)u+U*g'$。现在用 $K*U=\ell$，在有限区间，
 
 $$
 \ell*(K*h')=K*h=K*U*g=\ell*g.
 $$
 
-相应两端是局部绝对连续的累积函数，几乎处处相等意味着处处相等。取导数后得 $K*h'=g$ 几乎处处。所以 $f=f_0+h$ 是解。反过来若 $f$ 是局部绝对连续解，则 $U*(K*f')=(U*K)*f'=\ell*f'=f-f_0$。原方程右侧卷积给 $U*g$，故任意解必与已构造解相同，连续性将几乎处处相同推广为处处相同。
+两端具有局部绝对连续的累积函数，因而由几乎处处相等得到处处相等。取导数后得 $K*h'=g$ 几乎处处。所以 $f=f_0+h$ 是解。反之，若 $f$ 是局部绝对连续解，则 $U*(K*f')=(U*K)*f'=\ell*f'=f-f_0$。原方程右侧卷积得到 $U*g$，故任意解必与已构造解相同，连续性将几乎处处相同推广为处处相同。
 
 </div>
 
@@ -6278,7 +6278,7 @@ r_z(t)=1-\frac{z}{b}\int_0^t e^{-(a+z)s/b}ds
 =\frac{a}{a+z}+\frac{z}{a+z}e^{-(a+z)t/b}.
 $$
 
-记忆导数为 $D_\psi r_z=br_z'+a(r_z-r_z(0))$。齐次方程等价于 $br_z'+(a+z)r_z=a$，上式代入恰成立，初值为1，长时间极限为 $a/(a+z)$。当 $a=0$，便恢复 $e^{-zt/b}$，即通常的齐次衰减；当 $a>0$，非零极限来自记忆的初值项。
+记忆导数为 $D_\psi r_z=br_z'+a(r_z-r_z(0))$。齐次方程等价于 $br_z'+(a+z)r_z=a$，代入上述表达式可直接验证等式，初值为1，长时间极限为 $a/(a+z)$。当 $a=0$，得到 $e^{-zt/b}$，即通常的齐次衰减；当 $a>0$，非零极限来自记忆的初值项。
 
 </div>
 
@@ -6294,15 +6294,15 @@ D_\psi(t^\gamma)
 t^{\gamma-\alpha}.
 $$
 
-由 $B(x,y)=\Gamma(x)\Gamma(y)/\Gamma(x+y)$ 和 $\gamma\Gamma(\gamma)=\Gamma(1+\gamma)$，得到所求系数。常数项的导数为零，不可在 $\gamma=0$ 时直接把上式形式代入。
+由 $B(x,y)=\Gamma(x)\Gamma(y)/\Gamma(x+y)$ 和 $\gamma\Gamma(\gamma)=\Gamma(1+\gamma)$，得到所求系数。常数项的导数为零，不能在 $\gamma=0$ 时直接把上式形式代入。
 
-对 $r(t)=\sum_{j\ge0}(-z)^j t^{j\alpha}/\Gamma(1+j\alpha)$，在任意 $[0,T]$ 绝对一致收敛，且各非恒定项导数的 $L^1[0,T]$ 范数之和有限，因此 $r$ 局部绝对连续。其与 $u$ 的卷积可逐项进行，因 $u$ 局部可积，而卷积中 $u*t^{j\alpha}/\Gamma(1+j\alpha)=t^{(j+1)\alpha}/\Gamma(1+(j+1)\alpha)$。从而 $r=1-zu*r$，通过互逆法得 $D_\psi r=-zr$，初值1，因唯一性确是松弛解。该证明不需要直接对可能在零点奇异的导数级数作逐点交换。
+对 $r(t)=\sum_{j\ge0}(-z)^j t^{j\alpha}/\Gamma(1+j\alpha)$，在任意 $[0,T]$ 绝对一致收敛，且各非恒定项导数的 $L^1[0,T]$ 范数之和有限，因此 $r$ 局部绝对连续。其与 $u$ 的卷积可逐项计算，因 $u$ 局部可积，而卷积中 $u*t^{j\alpha}/\Gamma(1+j\alpha)=t^{(j+1)\alpha}/\Gamma(1+(j+1)\alpha)$。从而 $r=1-zu*r$，通过互逆法得 $D_\psi r=-zr$，初值1，由唯一性知其为松弛解。该证明不需要直接对可能在零附近具有奇性的导数级数作逐点交换。
 
 </div>
 
 <div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
 
-上章得到 $U_z=\delta_0/(1+z)+(1+z)^{-2}e^{-zt/(1+z)}dt$，故对 $t>0$，
+由上章知 $U_z=\delta_0/(1+z)+(1+z)^{-2}e^{-zt/(1+z)}dt$，故对 $t>0$，
 
 $$
 1-zU_z([0,t])
@@ -6311,7 +6311,7 @@ $$
 =\frac{e^{-zt/(1+z)}}{1+z}.
 $$
 
-右极限 $1/(1+z)$ 不等于所要求初值1。假设存在局部绝对连续解 $f$，则由 $K_z*f'=-zf_0=-z$，与 $U_z$ 作卷积、使用互逆关系（包括原子）得到 $f(t)-1=-zU_z([0,t])$ 对几乎处处 $t>0$ 成立。右侧在正轴连续，故此式对所有 $t>0$ 成立。取右极限即与绝对连续函数在零点的初值矛盾。也可直接核验：$K=e^{-t}dt$，于是 $D_\psi f(t)=\int_0^t e^{-(t-s)}f'(s)ds$ 的绝对值至多 $\int_0^t|f'(s)|ds\to0$，但 $zf(t)\to z>0$，方程无法在零点附近几乎处处成立。无界性条件因此确实具有数学内容。
+右极限 $1/(1+z)$ 不等于所要求初值1。若存在局部绝对连续解 $f$，则由 $K_z*f'=-zf_0=-z$，与 $U_z$ 作卷积、使用互逆关系（包括原子）得到 $f(t)-1=-zU_z([0,t])$ 对几乎处处 $t>0$ 成立。右端在正实轴连续，故此式对所有 $t>0$ 成立。令 $t\downarrow0$ 得到的右极限与绝对连续函数在零点的初值矛盾。也可直接核验：$K=e^{-t}dt$，于是 $D_\psi f(t)=\int_0^t e^{-(t-s)}f'(s)ds$ 的绝对值至多 $\int_0^t|f'(s)|ds\to0$，但 $zf(t)\to z>0$，方程无法在零点附近几乎处处成立。这说明无界性假设具有实质作用。
 
 </div>
 
@@ -6319,13 +6319,13 @@ $$
 
 <div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
 
-由半群和非负支撑，$\mu_{s+h}([0,t))=\int\mu_s([0,t-y))\,d\mu_h(y)\le\mu_s([0,t))$，故存活函数非增。右连续性使用弱连续半群及 Portmanteau：$[0,t)$ 为半轴中的相对开集，所以 $\liminf_{h\downarrow0}\mu_{s+h}([0,t))\ge\mu_s([0,t))$，与非增性一起给右连续。初值为1，而对任意 $\lambda>0$，
+由半群和非负支撑，$\mu_{s+h}([0,t))=\int\mu_s([0,t-y))\,d\mu_h(y)\le\mu_s([0,t))$，故生存函数非增。由弱连续半群及 Portmanteau：$[0,t)$ 为半轴中的相对开集，所以 $\liminf_{h\downarrow0}\mu_{s+h}([0,t))\ge\mu_s([0,t))$，结合非增性得到右连续性。初值为1，而对任意 $\lambda>0$，
 
 $$
 \mu_s([0,t))\le e^{\lambda t}\int e^{-\lambda x}d\mu_s(x)=e^{\lambda t-s\psi(\lambda)}\to0.
 $$
 
-因此这确为一个概率存活函数。对确定性漂移 $D_s=bs$，取逆时钟 $E_t=t/b$，生存事件 $\{E_t>s\}=\{bs<t\}$ 恰为 $\mu_s([0,t))$ 所表达的条件。在 $s=t/b$ 时存活概率应为零；若误写为 $[0,t]$ 则此处给1且失去所需右连续性。
+因此这确为一个概率生存函数。对确定性漂移 $D_s=bs$，取逆时钟 $E_t=t/b$，生存事件 $\{E_t>s\}=\{bs<t\}$ 恰为 $\mu_s([0,t))$ 所表达的条件。在 $s=t/b$ 时存活概率应为零；若误写为 $[0,t]$ 则此处给1且失去所需右连续性。
 
 </div>
 
@@ -6347,22 +6347,22 @@ $$
 =\frac{\Gamma(1+r)}{\lambda\psi(\lambda)^r}.
 $$
 
-每个 $t$ 的矩有限也可直接由指数生存上界给出。混合后的密度不是每个被混合测度都有密度的结论：例如 $\psi(\lambda)=b\lambda$ 时 $\eta_t=\delta_{t/b}$ 全为点质量，但该混合公式仍给 $(b\lambda/\lambda)e^{-sb\lambda}ds=b e^{-sb\lambda}ds$，与直接积分点质量一致。
+每个 $t$ 的矩有限也可直接由指数生存上界给出。混合后的密度不是每个被混合测度都有密度的结论：例如 $\psi(\lambda)=b\lambda$ 时 $\eta_t=\delta_{t/b}$ 全为Dirac 测度，但该混合公式仍给 $(b\lambda/\lambda)e^{-sb\lambda}ds=b e^{-sb\lambda}ds$，与直接积分Dirac 测度一致。
 
 </div>
 
 <div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
 
-$\psi(\lambda)=b\lambda$ 给 $\mu_s=\delta_{bs}$，所以 $\eta_t=\delta_{t/b}$、$\mathbb EE_t^r=(t/b)^r$。它的矩变换为 $\Gamma(1+r)/(b^r\lambda^{1+r})$，与一般公式相合。
+$\psi(\lambda)=b\lambda$ 给 $\mu_s=\delta_{bs}$，所以 $\eta_t=\delta_{t/b}$、$\mathbb EE_t^r=(t/b)^r$。该矩的 Laplace 变换为 $\Gamma(1+r)/(b^r\lambda^{1+r})$，与一般公式相合。
 
-对于有界非零 Bernstein 指数，设 $M=\psi(\infty)>0$。对每个固定 $s>0$，$\mu_s$ 有限，故当 $t\downarrow0$ 时 $[0,t)$ 递减至 $\{0\}$，其质量趋于原点质量。又由 Laplace 极限
+对于有界非零 Bernstein 指数，设 $M=\psi(\infty)>0$。对每个固定 $s>0$，$\mu_s$ 有限，故当 $t\downarrow0$ 时 $[0,t)$ 递减至 $\{0\}$，其质量趋于原Dirac 测度。又由 Laplace 极限
 
 $$
 \mu_s(\{0\})=\lim_{\lambda\to\infty}\int e^{-\lambda x}d\mu_s(x)
 =e^{-sM}.
 $$
 
-所以对每个 $s>0$，逆时钟的生存函数趋于 $e^{-sM}$，后者处处连续并是参数 $M$ 指数律的生存函数，故逆时钟分布弱收敛于此指数律。
+所以对每个 $s>0$，逆时钟的生存函数趋于 $e^{-sM}$，极限函数连续，且为参数 $M$ 的指数分布的生存函数，故逆时钟分布弱收敛至该指数分布。
 
 </div>
 
@@ -6375,28 +6375,28 @@ e^{-\lambda}S\le\widehat\kappa_{t,u}(\lambda)
 \le S+e^{-\lambda}
 $$
 
-因为区间内指数权介于 $e^{-\lambda}$ 和1之间，区间外的指数权至多 $e^{-\lambda}$，总质量不超过1。取极限得 $e^{-u}-e^{-\lambda}\le\liminf S\le\limsup S\le e^\lambda e^{-u}$。在下界令 $\lambda\to\infty$，上界令 $\lambda\downarrow0$，得到 $S\to e^{-u}$。这就是 $Y_t=\psi(1/t)E_t$ 的存活函数趋于均值一的指数分布的存活函数。
+因为区间内的指数权介于 $e^{-\lambda}$ 和1之间，区间外的指数权至多 $e^{-\lambda}$，总质量不超过1。取极限得 $e^{-u}-e^{-\lambda}\le\liminf S\le\limsup S\le e^\lambda e^{-u}$。在下界令 $\lambda\to\infty$，上界令 $\lambda\downarrow0$，得到 $S\to e^{-u}$。这就是 $Y_t=\psi(1/t)E_t$ 的生存函数趋于均值一的指数分布的生存函数。
 
-对任意 $u>0$，用 $\lambda=1/t$ 得 $S\le\min(1,e^{1-u})$，乘 $ru^{r-1}$ 的函数在两端可积。因此支配收敛给
+对任意 $u>0$，用 $\lambda=1/t$ 得 $S\le\min(1,e^{1-u})$，乘 $ru^{r-1}$ 的函数在零端与无穷端均可积。因此支配收敛给
 
 $$
 \lim_t\mathbb E Y_t^r=r\int_0^\infty u^{r-1}e^{-u}du=\Gamma(1+r).
 $$
 
-由此得到 $\mathbb EE_t^r\sim\Gamma(1+r)\psi(1/t)^{-r}$。证明并未假定变换极限 $e^{-u}$ 对应概率测度；这种直接夹逼正是处理零指数时的关键。
+由此得到 $\mathbb EE_t^r\sim\Gamma(1+r)\psi(1/t)^{-r}$。该夹逼不要求变换极限 $e^{-u}$ 对应半轴上的概率测度。
 
 </div>
 
 <div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
 
-$\psi$ 在无穷远的正则变化指标为 $\beta$，且 $\psi(1/t)\sim t^{-\beta}$ 当 $t\downarrow0$；在零点的指标为 $\alpha$，且 $\psi(1/t)\sim t^{-\alpha}$ 当 $t\to\infty$。由尺度定理及确定性倍率趋一，
+$\psi$ 在无穷远的正则变化指数为 $\beta$，且 $\psi(1/t)\sim t^{-\beta}$ 当 $t\downarrow0$；在零点的指标为 $\alpha$，且 $\psi(1/t)\sim t^{-\alpha}$ 当 $t\to\infty$。由尺度定理及确定性缩放因子趋于一，
 
 $$
 t^{-\beta}E_t\Rightarrow E_1^\beta\quad(t\downarrow0),\qquad
 t^{-\alpha}E_t\Rightarrow E_1^\alpha\quad(t\to\infty).
 $$
 
-这里 $E_1^1=1$ 当 $\beta=1$，其余对应正稳定逆时钟。矩公式给
+此处 $E_1^1=1$ 当 $\beta=1$，其余对应正稳定逆时钟。矩公式给
 
 $$
 \mathbb EE_t^r\sim
@@ -6408,7 +6408,7 @@ $$
 \quad(t\to\infty).
 $$
 
-这些渐近不仅给概率尺度，还由统一指数尾上界保证矩达到了同样准确的首项。
+这些渐近不仅给概率尺度，还由统一指数尾上界保证得到各阶矩的精确渐近首项。
 
 </div>
 
