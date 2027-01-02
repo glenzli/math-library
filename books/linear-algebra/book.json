@@ -926,32 +926,32 @@
     {
       "id": "lie-trotter-product-formula",
       "file": "181_lie_trotter_product_formula.md",
-      "title": "第一百八十一章　非交换矩阵指数与 Lie–Trotter 乘积公式"
+      "title": "第一百八十一章　Lie–Trotter 乘积公式与一阶分裂误差"
     },
     {
       "id": "symmetric-exponential-splitting",
       "file": "182_symmetric_exponential_splitting.md",
-      "title": "第一百八十二章　对称矩阵指数分裂与二阶乘积逼近"
+      "title": "第一百八十二章　Strang 对称指数分裂及二阶全局误差"
     },
     {
       "id": "range-inclusion-and-douglas-factorization",
       "file": "183_range_inclusion_and_douglas_factorization.md",
-      "title": "第一百八十三章　值域包含、半正定序与 Douglas 因子分解"
+      "title": "第一百八十三章　Douglas 因子分解、值域包含与半正定序"
     },
     {
       "id": "positive-block-matrix-contraction-factorization",
       "file": "184_positive_block_matrix_contraction_factorization.md",
-      "title": "第一百八十四章　半正定块矩阵的收缩分解与秩"
+      "title": "第一百八十四章　半正定块矩阵的收缩因子分解与秩公式"
     },
     {
       "id": "positive-linear-maps-and-spectral-jensen",
       "file": "185_positive_linear_maps_and_spectral_jensen.md",
-      "title": "第一百八十五章　正线性映射与单矩阵谱 Jensen 不等式"
+      "title": "第一百八十五章　正线性映射、谱 Jensen 不等式与几何平均"
     },
     {
       "id": "complete-positivity-and-choi-matrix",
       "file": "186_complete_positivity_and_choi_matrix.md",
-      "title": "第一百八十六章　完全正线性映射与 Choi 矩阵"
+      "title": "第一百八十六章　完全正线性映射、Choi 判据与 Kraus 表示"
     },
     {
       "id": "fixed-rank-matrix-local-coordinates",
