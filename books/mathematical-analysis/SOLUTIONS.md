@@ -6699,32 +6699,32 @@ $$
 
 <div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
 
-对 Schwartz $U$，完整 Fourier 反演在 $y=0$ 给 $U(x,0)=(2\pi)^{-d/2}\int e^{ix\cdot\xi}\widehat U(\xi,\eta)d\xi d\eta$。由于 $\widehat U$ 绝对可积，按 Fubini 先积 $\eta$，并对照 $d-1$ 维的酉反演公式，得 $\widehat g(\xi)=(2\pi)^{-1/2}\int\widehat U(\xi,\eta)d\eta$。设 $A=1+|\xi|^2$，置 $\eta=\sqrt A\,t$ 得 $\int(A+\eta^2)^{-s}d\eta=A^{1/2-s}I_s$。当 $s>1/2$，将 $I_s=2\int_0^\infty(1+t^2)^{-s}dt$ 中取 $r=t^2$ 得 $\int_0^\infty r^{-1/2}(1+r)^{-s}dr=B(1/2,s-1/2)=\sqrt\pi\Gamma(s-1/2)/\Gamma(s)$。当 $s\le1/2$，原积分在无穷端比较于 $t^{-2s}$ 发散。
+对 Schwartz $U$，全空间 Fourier 反演在 $y=0$ 给 $U(x,0)=(2\pi)^{-d/2}\int e^{ix\cdot\xi}\widehat U(\xi,\eta)d\xi d\eta$。由于 $\widehat U$ 绝对可积，由 Fubini 定理先对 $\eta$ 积分，并与 $d-1$ 维的酉反演公式，得 $\widehat g(\xi)=(2\pi)^{-1/2}\int\widehat U(\xi,\eta)d\eta$。设 $A=1+|\xi|^2$，置 $\eta=\sqrt A\,t$ 得 $\int(A+\eta^2)^{-s}d\eta=A^{1/2-s}I_s$。当 $s>1/2$，将 $I_s=2\int_0^\infty(1+t^2)^{-s}dt$ 中取 $r=t^2$ 得 $\int_0^\infty r^{-1/2}(1+r)^{-s}dr=B(1/2,s-1/2)=\sqrt\pi\Gamma(s-1/2)/\Gamma(s)$。当 $s\le1/2$，原积分在无穷远处按同阶幂 $t^{-2s}$ 发散。
 
 </div>
 <div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
 
-在 Schwartz 类，对横向积分用权 $(A+\eta^2)^{s/2}$ 与其逆因子的 Cauchy–Schwarz，
+在 Schwartz 类，对法向积分用权 $(A+\eta^2)^{s/2}$ 与其逆因子的 Cauchy–Schwarz，
 $$
 |\widehat g(\xi)|^2\le(2\pi)^{-1}I_s A^{1/2-s}
 \int (A+\eta^2)^s|\widehat U(\xi,\eta)|^2d\eta.
 $$
-两边乘 $A^{s-1/2}$ 积分得 $\|g\|_{H^{s-1/2}}^2\le I_s\|U\|_{H^s}^2/(2\pi)$。由于源空间 Schwartz 稠密且目标完备，任意逼近序列的迹为 Cauchy 并且极限与序列无关，于是得到连续延拓。另一方面，一般 $U$ 的横向加权平方积分几乎处处有限，所以同一 Cauchy–Schwarz 使 $\widehat U(\xi,\cdot)$ 几乎处处绝对可积；横向积分同样给有界算子，且在 Schwartz 与迹一致，故等于延拓的迹。无需对 $U$ 在零测集上的代表任意选点值。
+两边乘 $A^{s-1/2}$ 积分得 $\|g\|_{H^{s-1/2}}^2\le I_s\|U\|_{H^s}^2/(2\pi)$。由于源空间中 Schwartz 函数稠密且目标空间完备，任意逼近序列的迹为 Cauchy 并且极限与序列无关，于是得到连续延拓。另一方面，一般 $U$ 的法向加权平方积分几乎处处有限，所以同一 Cauchy–Schwarz 不等式保证 $\widehat U(\xi,\cdot)$ 几乎处处绝对可积；法向积分同样给有界算子，且在 Schwartz 与迹一致，故等于连续延拓所得的迹。因此无需任意指定 $U$ 在零测集上的点值。
 
 </div>
 <div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
 
-设 $A=1+|\xi|^2$，$B=I_s A^{1/2-s}=\int(A+\eta^2)^{-s}d\eta$。定义 $\widehat{E_sg}=\sqrt{2\pi}\widehat g(A+\eta^2)^{-s}/B$。对 $\eta$ 积分给 $\sqrt{2\pi}\widehat g$，而加权平方积分为 $2\pi|\widehat g|^2/B=(2\pi/I_s)A^{s-1/2}|\widehat g|^2$。所以 $E_sg\in H^s$ 且迹正是 $g$，其能量等于 $(2\pi/I_s)\|g\|_{H^{s-1/2}}^2$，达到迹不等式等号。任给另一延拓 $U$，令 $V=U-E_sg$，横向积分 $\int\widehat Vd\eta$ 几乎处处为零。加权内积 $\langle E_sg,V\rangle_{H^s}$ 可 Fubini 因 Cauchy–Schwarz 绝对可积，其横向部分正比 $\overline{\int\widehat Vd\eta}=0$。故 $\|U\|^2=\|E_sg\|^2+\|V\|^2$，等号仅当 $V=0$。最小延拓唯一，平方范数的锐迹常数为 $I_s/(2\pi)$，范数常数为其平方根。
+设 $A=1+|\xi|^2$，$B=I_s A^{1/2-s}=\int(A+\eta^2)^{-s}d\eta$。定义 $\widehat{E_sg}=\sqrt{2\pi}\widehat g(A+\eta^2)^{-s}/B$。对 $\eta$ 积分给 $\sqrt{2\pi}\widehat g$，而加权平方积分为 $2\pi|\widehat g|^2/B=(2\pi/I_s)A^{s-1/2}|\widehat g|^2$。所以 $E_sg\in H^s$ 且迹正是 $g$，其能量等于 $(2\pi/I_s)\|g\|_{H^{s-1/2}}^2$，达到迹不等式等号。任给另一延拓 $U$，令 $V=U-E_sg$，法向积分 $\int\widehat Vd\eta$ 几乎处处为零。加权内积 $\langle E_sg,V\rangle_{H^s}$ 由 Cauchy–Schwarz 不等式绝对可积，可应用 Fubini 定理，其法向部分正比于 $\overline{\int\widehat Vd\eta}=0$。故 $\|U\|^2=\|E_sg\|^2+\|V\|^2$，等号仅当 $V=0$。最小延拓唯一，平方范数的最佳迹常数为 $I_s/(2\pi)$，范数常数为其平方根。
 
 </div>
 <div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
 
-$s=1$ 时 $I_1=\int(1+t^2)^{-1}dt=\pi$。对固定 $\xi$，置 $a=\sqrt{1+|\xi|^2}$，最小延拓的完整 Fourier 表达为 $\sqrt{2/\pi}\,a\widehat g(\xi)/(a^2+\eta^2)$。积分 $\int_{\mathbb R}e^{-a|y|}e^{-iy\eta}dy=(a+i\eta)^{-1}+(a-i\eta)^{-1}=2a/(a^2+\eta^2)$；乘酉因子 $(2\pi)^{-1/2}$，从而切向 Fourier 的延拓正是 $e^{-a|y|}\widehat g(\xi)$。按前题公式，其 $H^1$ 能量为 $(2\pi/I_1)\|g\|_{H^{1/2}}^2=2\|g\|_{H^{1/2}}^2$。也可在每个 $\xi$ 直接算 $\int_\mathbb R(a^2|e^{-a|y|}|^2+|\partial_y e^{-a|y|}|^2)dy=2a$，其弱导数在两半轴分别取普通导数（函数在零连续），乘 $|\widehat g|^2$ 再积分核对。
+$s=1$ 时 $I_1=\int(1+t^2)^{-1}dt=\pi$。对固定 $\xi$，置 $a=\sqrt{1+|\xi|^2}$，最小延拓的完整 Fourier 表达为 $\sqrt{2/\pi}\,a\widehat g(\xi)/(a^2+\eta^2)$。积分 $\int_{\mathbb R}e^{-a|y|}e^{-iy\eta}dy=(a+i\eta)^{-1}+(a-i\eta)^{-1}=2a/(a^2+\eta^2)$；乘酉因子 $(2\pi)^{-1/2}$，从而切向 Fourier 的延拓正是 $e^{-a|y|}\widehat g(\xi)$。由前题公式，其 $H^1$ 能量为 $(2\pi/I_1)\|g\|_{H^{1/2}}^2=2\|g\|_{H^{1/2}}^2$。也可在每个 $\xi$ 直接算 $\int_\mathbb R(a^2|e^{-a|y|}|^2+|\partial_y e^{-a|y|}|^2)dy=2a$，其弱导数在两半轴分别取普通导数（函数在零连续），乘 $|\widehat g|^2$ 再积分验证。
 
 </div>
 <div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
 
-固定非零 $\phi\in C_c^\infty$，支撑在 $|\xi|\le1$，并取 $0\le\chi\le1$、$|t|\le1$ 为一、$|t|\ge2$ 为零的光滑截断。令 $k_N=(1+\eta^2)^{-s}\chi(\eta/N)$、$\widehat U_N=\phi k_N$、$K_N=\int k_Nd\eta$。每个 $U_N$ 为 Schwartz。因 $\chi^2\le\chi$ 和 $1+|\xi|^2+\eta^2\le2(1+\eta^2)$（$s\ge0$），有 $\|U_N\|_{H^s}^2\le2^s\|\phi\|_2^2K_N$。迹的 Fourier 变换为 $(2\pi)^{-1/2}K_N\phi$，所以范数平方比至少 $K_N/(2\pi2^s)$。当 $s\le1/2$，$K_N\ge\int_{-N}^N(1+\eta^2)^{-s}d\eta\to\infty$（由 $|\eta|\ge1$ 处比较常数倍 $\eta^{-2s}$）。于是没有有界算子可在所有这些光滑函数上与迹一致。
+固定非零 $\phi\in C_c^\infty$，支撑在 $|\xi|\le1$，并取 $0\le\chi\le1$、$|t|\le1$ 为一、$|t|\ge2$ 为零的光滑截断。令 $k_N=(1+\eta^2)^{-s}\chi(\eta/N)$、$\widehat U_N=\phi k_N$、$K_N=\int k_Nd\eta$。每个 $U_N$ 为 Schwartz。因 $\chi^2\le\chi$ 和 $1+|\xi|^2+\eta^2\le2(1+\eta^2)$（$s\ge0$），有 $\|U_N\|_{H^s}^2\le2^s\|\phi\|_2^2K_N$。迹的 Fourier 变换为 $(2\pi)^{-1/2}K_N\phi$，所以范数平方之比不小于 $K_N/(2\pi2^s)$。当 $s\le1/2$，$K_N\ge\int_{-N}^N(1+\eta^2)^{-s}d\eta\to\infty$（由 $|\eta|\ge1$ 处比较常数倍 $\eta^{-2s}$）。于是没有有界算子可在所有这些光滑函数上与迹一致。
 
 </div>
 
@@ -6732,22 +6732,22 @@ $s=1$ 时 $I_1=\int(1+t^2)^{-1}dt=\pi$。对固定 $\xi$，置 $a=\sqrt{1+|\xi|^
 
 <div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
 
-对 Schwartz 函数，$\Delta_h^2u(x)=2u(x)-u(x+h)-u(x-h)$ 在小 $h$ 时由 Hessian 上界得 $|\Delta_h^2u|\le C|h|^2$；在大 $h$ 时 $\le4\|u\|_\infty$。径向分别是 $\int_0^1 r^{1-2s}dr,\int_1^\infty r^{-1-2s}dr$，均有限。相应 $L^2$ 范数由二阶 Taylor 积分余项与平移等距得到 $O(|h|^2)$，大距离至多 $4\|u\|_2$，故对 $h$ 的加权积分同时以 Bochner 意义收敛。Fourier 变换乘子为 $2(1-\cos(h\cdot\xi))$，可与 Bochner 积分交换。旋转缩放如第108章使 $\int 2(1-\cos(h\cdot\xi))/|h|^{d+2s}dh=C_{d,s}|\xi|^{2s}$，故除以 $C_{d,s}$ 后准确得到 $L_su$。两方连续，$L^2$ 等式即处处等式。
+对 Schwartz 函数，$\Delta_h^2u(x)=2u(x)-u(x+h)-u(x-h)$ 在小 $h$ 时由 Hesse 矩阵范数的上界得 $|\Delta_h^2u|\le C|h|^2$；在大 $h$ 时 $\le4\|u\|_\infty$。相应径向积分分别为 $\int_0^1 r^{1-2s}dr,\int_1^\infty r^{-1-2s}dr$，均有限。相应 $L^2$ 范数由二阶 Taylor 积分余项与平移等距得到 $O(|h|^2)$，远离原点时至多 $4\|u\|_2$，故对 $h$ 的加权积分同时以 Bochner 意义收敛。Fourier 变换乘子为 $2(1-\cos(h\cdot\xi))$，可与 Bochner 积分交换。旋转缩放如第108章使 $\int 2(1-\cos(h\cdot\xi))/|h|^{d+2s}dh=C_{d,s}|\xi|^{2s}$，故除以 $C_{d,s}$ 后得到 $L_su$。两函数连续，$L^2$ 等式即处处等式。
 
 </div>
 <div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
 
-对 $\epsilon>0$ 区域 $|h|>\epsilon$ 对称，一阶积分乘二等于二阶差分积分；令 $\epsilon\downarrow0$ 由后者绝对可积给 $\operatorname{PV}$ 形式，常数 $2/C_{d,s}$。小距离一阶差 $O(|h|)$，径向 $\int_0^1r^{-2s}dr$ 在 $s<1/2$ 时有限，大距离由函数有界和 $s>0$ 控制。若实函数在 $x$ 的梯度非零，取方向锥中 $|\nabla u(x)\cdot h|\ge c|h|$，小 $h$ 时 Taylor 二阶余项不会抵消该一阶项，故在正角度测度的锥上绝对差至少 $c|h|/2$；若 $s\ge1/2$，相应径向积分发散。若 $x_0$ 为全局最大点，二阶差处处非负，故 $L_su(x_0)\ge0$；若函数不恒定，有开集值严格小于最大值，对应差分至少一项严格正，从而积分严格正。
+对 $\epsilon>0$ 区域 $|h|>\epsilon$ 对称，一阶积分乘二等于二阶差分积分；令 $\epsilon\downarrow0$ 由后者的绝对可积性，得到 $\operatorname{PV}$ 形式，常数 $2/C_{d,s}$。原点附近的一阶差分 $O(|h|)$，径向 $\int_0^1r^{-2s}dr$ 在 $s<1/2$ 时有限，远离原点时由函数有界和 $s>0$ 控制。若实函数在 $x$ 的梯度非零，取方向锥中 $|\nabla u(x)\cdot h|\ge c|h|$，小 $h$ 时 Taylor 二阶余项的绝对值小于该一阶项绝对值的一半，故在正角度测度的锥上绝对差至少 $c|h|/2$；若 $s\ge1/2$，对应的径向积分发散。若 $x_0$ 为全局最大点，二阶差处处非负，故 $L_su(x_0)\ge0$；若函数不恒定，有开集值严格小于最大值，对应差分至少一项严格正，从而积分严格正。
 
 </div>
 <div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
 
-截断 $|x-y|>\epsilon$ 的主值表达，左乘 $\bar v(x)$ 后积分。交换 $x,y$ 得另一相同积分，两式取平均，出现因子 $1/2$，分子成为 $(\bar v(x)-\bar v(y))(u(x)-u(y))$。与主值系数 $2/C_{d,s}$ 相乘恰成 $1/C_{d,s}$。该差分乘积的绝对加权积分由两函数 Gagliardo 能量平方根之积界定，故可以令 $\epsilon\downarrow0$，左端也由截断的 $L^2$ 算子值收敛保留。这证明双线性公式，特别取 $v=u$ 得非负能量。对 $u_\lambda(x)=u(\lambda x)$，对称积分代换 $h'=\lambda h$，体积因子 $\lambda^{-d}$、倒幂因子 $\lambda^{d+2s}$，乘起来是 $\lambda^{2s}$，故 $L_su_\lambda(x)=\lambda^{2s}(L_su)(\lambda x)$。
+截断 $|x-y|>\epsilon$ 的主值表达，乘以 $\bar v(x)$ 后积分。交换 $x,y$ 得另一相同积分，两式取平均，出现因子 $1/2$，分子成为 $(\bar v(x)-\bar v(y))(u(x)-u(y))$。与主值系数 $2/C_{d,s}$ 相乘恰为 $1/C_{d,s}$。该差分乘积的绝对加权积分由两函数 Gagliardo 能量平方根之积控制，故可以令 $\epsilon\downarrow0$，左端由截断算子值在 $L^2$ 中的收敛性取极限。这证明能量内积公式，特别取 $v=u$ 得非负能量。对 $u_\lambda(x)=u(\lambda x)$，对称积分代换 $h'=\lambda h$，体积因子 $\lambda^{-d}$、倒幂因子 $\lambda^{d+2s}$，相乘得到 $\lambda^{2s}$，故 $L_su_\lambda(x)=\lambda^{2s}(L_su)(\lambda x)$。
 
 </div>
 <div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
 
-当 $\lambda>0$，$t\lambda=r$ 给 $\int_0^\infty(1-e^{-t\lambda})t^{-1-s}dt=\lambda^s\int_0^\infty(1-e^{-r})r^{-1-s}dr$；分部积分的边界 $r^{-s}(1-e^{-r})$ 两端为零，故余积分为 $\Gamma(1-s)/s$。$\lambda=0$ 亦成立。$\|u-P_tu\|_2\le t\|\Delta u\|_2$ 与 $\le2\|u\|_2$ 分别控制零端、无穷端加权积分，故可与 Fourier 交换，取 $\lambda=|\xi|^2$ 即得热半群表达。因 $G_t$ 偶，可写 $u-P_tu=\frac12\int G_t(h)\Delta_h^2u\,dh$。对 $h\ne0$，
+当 $\lambda>0$，$t\lambda=r$ 给 $\int_0^\infty(1-e^{-t\lambda})t^{-1-s}dt=\lambda^s\int_0^\infty(1-e^{-r})r^{-1-s}dr$；分部积分的边界 $r^{-s}(1-e^{-r})$ 两端为零，故余积分为 $\Gamma(1-s)/s$。$\lambda=0$ 亦成立。$\|u-P_tu\|_2\le t\|\Delta u\|_2$ 与 $\le2\|u\|_2$ 分别控制零点附近、无穷远处加权积分，故可与 Fourier 交换，取 $\lambda=|\xi|^2$ 即得热半群表达。因 $G_t$ 偶，可写 $u-P_tu=\frac12\int G_t(h)\Delta_h^2u\,dh$。对 $h\ne0$，
 $$
 \int_0^\infty (4\pi t)^{-d/2} e^{-|h|^2/(4t)}t^{-1-s}dt
 =4^s\pi^{-d/2}\Gamma(d/2+s)|h|^{-d-2s}
@@ -6768,22 +6768,22 @@ $$
 
 <div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
 
-在原定义中置 $r=y^2/(4t)$，得到 $U=\Gamma(s)^{-1}\int_0^\infty e^{-r}r^{s-1}P_{y^2/(4r)}u\,dr$。权为概率，热半群在平方范数下收缩，所以积分存在且 $\|U\|_2\le\|u\|_2$。用原定义代入 Gaussian 空间卷积，对时间置 $v=(y^2+|z|^2)/(4t)$，
+在原定义中置 $r=y^2/(4t)$，得到 $U=\Gamma(s)^{-1}\int_0^\infty e^{-r}r^{s-1}P_{y^2/(4r)}u\,dr$。权为概率，热半群在 $L^2$ 范数下收缩，所以积分存在且 $\|U\|_2\le\|u\|_2$。用原定义代入 高斯热核 空间卷积，对时间置 $v=(y^2+|z|^2)/(4t)$，
 $$
 P_y^{(s)}(z)=\frac{y^{2s}}{4^s\Gamma(s)}\int_0^\infty(4\pi t)^{-d/2}e^{-(y^2+|z|^2)/(4t)}t^{-1-s}dt
 =\frac{\Gamma(d/2+s)y^{2s}}{\pi^{d/2}\Gamma(s)(y^2+|z|^2)^{d/2+s}}.
 $$
-交换由正 Gaussian 与有界 $u$、归一时间权保证。每个热核质量一，故由 Tonelli 其混合核也质量一。固定 $r>0$，$P_{y^2/(4r)}u\to u$ 于 $L^2$，差范数不超过 $2\|u\|_2$，由概率权支配收敛得边界极限 $U(\cdot,y)\to u$。
+交换积分由高斯热核的正性、有界 $u$、时间权的归一化保证。每个热核质量一，故由 Tonelli 其混合核也质量一。固定 $r>0$，$P_{y^2/(4r)}u\to u$ 于 $L^2$，差范数不超过 $2\|u\|_2$，由概率权支配收敛得边界极限 $U(\cdot,y)\to u$。
 
 </div>
 <div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
 
-Fourier 热乘子为 $e^{-t|\xi|^2}$，所以置 $a=y|\xi|$ 后得到 $\phi_s(a)=\Gamma(s)^{-1}\int r^{s-1}e^{-r-a^2/(4r)}dr$。在 $a>0$ 的紧区间内可逐项求导，于是
+Fourier 热乘子为 $e^{-t|\xi|^2}$，所以置 $a=y|\xi|$ 后得到 $\phi_s(a)=\Gamma(s)^{-1}\int r^{s-1}e^{-r-a^2/(4r)}dr$。在 $a>0$ 的紧区间内可在积分号下求导，于是
 $$
 \Gamma(s)\left(\phi_s''+\frac{1-2s}{a}\phi_s'\right)
 =\int\left((s-1)r^{s-2}+\frac{a^2}{4}r^{s-3}\right)e^{-r-a^2/(4r)}dr.
 $$
-函数 $r^{s-1}e^{-r-a^2/(4r)}$ 两端为零，积分其导数得到右侧恰为 $\int r^{s-1}e^{-r-a^2/(4r)}dr=\Gamma(s)\phi_s$。故 $\phi_s''+(1-2s)\phi_s'/a=\phi_s$。对 $\widehat U=\phi_s(y|\xi|)\widehat u$ 代入得 $\partial_{yy}\widehat U+(1-2s)y^{-1}\partial_y\widehat U-|\xi|^2\widehat U=0$，逆 Fourier 给 $U_{yy}+(1-2s)y^{-1}U_y+\Delta_xU=0$，乘 $y^{1-2s}$ 即所求散度形式。正 $y$ 上导数交换由热积分两端控制合法。
+函数 $r^{s-1}e^{-r-a^2/(4r)}$ 两端为零，积分其导数得到右端等于 $\int r^{s-1}e^{-r-a^2/(4r)}dr=\Gamma(s)\phi_s$。故 $\phi_s''+(1-2s)\phi_s'/a=\phi_s$。对 $\widehat U=\phi_s(y|\xi|)\widehat u$ 代入得 $\partial_{yy}\widehat U+(1-2s)y^{-1}\partial_y\widehat U-|\xi|^2\widehat U=0$，逆 Fourier 给 $U_{yy}+(1-2s)y^{-1}U_y+\Delta_xU=0$，乘 $y^{1-2s}$ 即所求散度形式。当 $y$ 位于正紧区间时，导数交换由热积分两端控制合法。
 
 </div>
 <div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
@@ -6793,12 +6793,12 @@ $$
 -a^{1-2s}\phi_s'=\frac{a^{2-2s}}{2\Gamma(s)}\int r^{s-2}e^{-r-a^2/(4r)}dr
 =\frac{2^{1-2s}}{\Gamma(s)}\int v^{-s}e^{-v-a^2/(4v)}dv,
 $$
-第二式置 $v=a^2/(4r)$ 得到。因为 $v^{-s}e^{-v}$ 可积且正，支配收敛得极限 $d_s=2^{1-2s}\Gamma(1-s)/\Gamma(s)$，表达式对任意 $a>0$ 也不超过 $d_s$。切向 Fourier 的通量为 $|\xi|^{2s}[-a^{1-2s}\phi_s'(a)]\widehat u(\xi)$，其中 $a=y|\xi|$。对 $\xi\ne0$ 在 $y\downarrow0$ 时趋 $d_s|\xi|^{2s}\widehat u(\xi)$ 并有 $d_s|\xi|^{2s}|\widehat u(\xi)|$ 控制，平方可积。支配收敛、Plancherel 给通量的 $L^2$ 极限恰 $d_s L_su$。
+第二式由换元 $v=a^2/(4r)$ 得到。因为 $v^{-s}e^{-v}$ 可积且正，支配收敛得极限 $d_s=2^{1-2s}\Gamma(1-s)/\Gamma(s)$，表达式对任意 $a>0$ 也不超过 $d_s$。切向 Fourier 的通量为 $|\xi|^{2s}[-a^{1-2s}\phi_s'(a)]\widehat u(\xi)$，其中 $a=y|\xi|$。对 $\xi\ne0$ 在 $y\downarrow0$ 时趋 $d_s|\xi|^{2s}\widehat u(\xi)$ 并有 $d_s|\xi|^{2s}|\widehat u(\xi)|$ 控制，该上界平方可积。由支配收敛定理和 Plancherel 定理得通量的 $L^2$ 极限恰 $d_s L_su$。
 
 </div>
 <div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
 
-法向 ODE 乘 $\phi_s$ 给 $(a^{1-2s}\phi_s\phi_s')'=a^{1-2s}((\phi_s')^2+\phi_s^2)$。零端由 $\phi_s(0)=1$、前题通量趋 $d_s$，边界值为 $-d_s$。在无穷端，用 $r+a^2/(4r)\ge a$，把指数分半得到统一 $e^{-a/2}$ 及 $a\ge1$ 时可积核 $e^{-r/2-1/(8r)}$。因此 $\phi_s=O(e^{-a/2})$、$\phi_s'=O(ae^{-a/2})$，边界值零。积分得 $\int a^{1-2s}((\phi_s')^2+\phi_s^2)da=d_s$。在半空间能量中先对 $x$ 用 Plancherel，切向项为 $|\xi|^2\phi_s(y|\xi|)^2|\widehat u|^2$，法向项为 $|\xi|^2(\phi_s'(y|\xi|))^2|\widehat u|^2$。Tonelli 后对法向置 $a=y|\xi|$，得
+法向 ODE 乘 $\phi_s$ 给 $(a^{1-2s}\phi_s\phi_s')'=a^{1-2s}((\phi_s')^2+\phi_s^2)$。零点附近由 $\phi_s(0)=1$、前题通量趋 $d_s$，边界值为 $-d_s$。在无穷远处，用 $r+a^2/(4r)\ge a$，将指数分为两部分，得到一致因子 $e^{-a/2}$ 及 $a\ge1$ 时可积核 $e^{-r/2-1/(8r)}$。因此 $\phi_s=O(e^{-a/2})$、$\phi_s'=O(ae^{-a/2})$，边界值零。积分得 $\int a^{1-2s}((\phi_s')^2+\phi_s^2)da=d_s$。在半空间能量中先对 $x$ 用 Plancherel，切向项为 $|\xi|^2\phi_s(y|\xi|)^2|\widehat u|^2$，法向项为 $|\xi|^2(\phi_s'(y|\xi|))^2|\widehat u|^2$。Tonelli 后对法向置 $a=y|\xi|$，得
 $$
 \int_0^\infty\int_{\mathbb R^d} y^{1-2s}|\nabla U|^2dx\,dy
 =d_s\int_{\mathbb R^d}|\xi|^{2s}|\widehat u|^2d\xi=(d_s/C_{d,s})[u]_{s,2}^2 .
@@ -6807,6 +6807,6 @@ $$
 </div>
 <div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
 
-$s=1/2$ 时 ODE 变为 $\phi''-\phi=0$，一般解 $c_1e^a+c_2e^{-a}$，无穷端衰减给 $c_1=0$，零端值一给 $c_2=1$，因此 $\phi_{1/2}(a)=e^{-a}$。边界通量常数 $d_{1/2}=2^0\Gamma(1/2)/\Gamma(1/2)=1$。若 $d=1$，核的系数为 $\Gamma(1)/(\sqrt\pi\Gamma(1/2))=1/\pi$，所以 $P_y^{(1/2)}(z)=y/(\pi(y^2+z^2))$，是通常 Poisson 核。此时切向 Fourier 延拓乘子 $e^{-y|\xi|}$，负法向导数的边界乘子为 $|\xi|$，即齐次半 Laplace 算子 $(-\Delta)^{1/2}$。
+$s=1/2$ 时 ODE 变为 $\phi''-\phi=0$，一般解 $c_1e^a+c_2e^{-a}$，无穷远处的衰减性给出 $c_1=0$，原点处的值为一给出 $c_2=1$，因此 $\phi_{1/2}(a)=e^{-a}$。边界通量常数 $d_{1/2}=2^0\Gamma(1/2)/\Gamma(1/2)=1$。若 $d=1$，核的系数为 $\Gamma(1)/(\sqrt\pi\Gamma(1/2))=1/\pi$，所以 $P_y^{(1/2)}(z)=y/(\pi(y^2+z^2))$，是通常 Poisson 核。此时切向 Fourier 延拓乘子 $e^{-y|\xi|}$，负法向导数的边界乘子为 $|\xi|$，即齐次分数 Laplace 算子 $(-\Delta)^{1/2}$。
 
 </div>
