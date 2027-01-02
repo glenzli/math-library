@@ -10,7 +10,7 @@ $$
 J(F)=\int_{\mathbb R}\sqrt{F(x)(1-F(x))}\,dx<\infty.
 $$
 
-这个条件也包含一阶绝对矩可积性：在充分远的左尾 $F\le1/2$ 时 $F\le\sqrt{F(1-F)}$，在右尾 $F\ge1/2$ 时 $1-F\le\sqrt{F(1-F)}$；两条尾概率积分因此有限，故由尾积分公式有 $\mathbb E|X_1|<\infty$。沿用 $F_n$ 为经验分布函数。给定原始数据 $\mathcal D_n=(X_1,\ldots,X_n)$，从 $F_n$ 独立有放回抽取 $m=m_n$ 个 Bootstrap 样本，$m_n\to\infty$，但暂不要求 $m_n/n$ 的极限。记经验分布函数为 $F^*_{n,m}$。定义原经验过程与 Bootstrap 过程
+该尾积分条件蕴含一阶绝对矩有限：在充分靠左的尾部区域 $F\le1/2$ 时 $F\le\sqrt{F(1-F)}$，在右尾 $F\ge1/2$ 时 $1-F\le\sqrt{F(1-F)}$；两侧尾概率的积分均有限，故由尾积分公式有 $\mathbb E|X_1|<\infty$。仍记 $F_n$ 为原样本的经验分布函数。给定原始数据 $\mathcal D_n=(X_1,\ldots,X_n)$，从分布函数为 $F_n$ 的经验测度独立有放回地抽取 $m=m_n$ 个自助样本，$m_n\to\infty$，不要求 $m_n/n$ 的极限。记经验分布函数为 $F^*_{n,m}$。定义原经验过程与自助过程
 
 $$
 U_n=\sqrt n(F_n-F),\qquad V_{n,m}=\sqrt m(F_{n,m}^*-F_n).
