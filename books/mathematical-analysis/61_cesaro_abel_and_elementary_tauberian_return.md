@@ -6,7 +6,7 @@ Cesàro 求和通过有限部分和的算术平均定义广义和，Abel 求和�
 
 对级数 $\sum_{k\ge0}a_k$，记 $s_n=\sum_{k=0}^n a_k$，$c_n=(s_0+\cdots+s_n)/(n+1)$。若 $c_n\to s$，称级数 Cesàro 可和到 $s$。若 $\sum_{k\ge0}a_k r^k$ 对所有 $0<r<1$ 收敛且当 $r\uparrow1$ 趋于 $s$，称级数 Abel 可和到 $s$。
 
-设级数 Cesàro 可和。由 $s_n=(n+1)c_n-nc_{n-1}$（约定 $nc_{n-1}=0$ 当 $n=0$），有 $s_n=O(n+1)$，所以所有下列幂级数在 $0<r<1$ 都绝对收敛。两次应用部分求和恒等式，得到
+设级数 Cesàro 可和。由 $s_n=(n+1)c_n-nc_{n-1}$（约定 $nc_{n-1}=0$ 当 $n=0$），有 $s_n=O(n+1)$，且由 $a_n=s_n-s_{n-1}$（约定 $s_{-1}=0$）知 $a_n=O(n+1)$，而 $(c_n)$ 有界。因此所有下列幂级数在 $0<r<1$ 都绝对收敛。对 $a_n=s_n-s_{n-1}$ 与 $s_n=(n+1)c_n-nc_{n-1}$ 分别应用移项求和（由上述绝对收敛保证），得到
 
 $$
 \sum_{k\ge0}a_k r^k
@@ -22,14 +22,14 @@ $$
 
 ## 61.3 Tauber 的小项条件可以还原通常极限
 
-若 $\sum a_k r^k$ 在 $r\uparrow1$ 的极限为 $s$，并有 $a_k=o(1/k)$ 当 $k\to\infty$，则 $s_n\to s$。为比较 $s_n$ 与相应的带参数幂级数，取 $r_n=1-1/n$ 对 $n\ge2$。有
+设级数 $\sum_{k\ge0}a_k$ Abel 可和到有限值 $s$，且 $a_k=o(1/k)$（$k\to\infty$），则 $s_n\to s$。为比较 $s_n$ 与相应的带参数幂级数，取 $r_n=1-1/n$ 对 $n\ge2$。有
 
 $$
 \left|s_n-\sum_{k\ge0}a_k r_n^k\right|
 \le\sum_{k\le n}|a_k|(1-r_n^k)+\sum_{k>n}|a_k|r_n^k.
 $$
 
-任取 $\varepsilon>0$，取 $K$ 使 $k\ge K$ 时 $|a_k|\le\varepsilon/k$。下标 $k<K$ 的有限和趋于零。对其余首段的和，利用 $1-r_n^k\le k(1-r_n)$ 给
+任取 $\varepsilon>0$，取整数 $K\ge1$ 使 $k\ge K$ 时 $|a_k|\le\varepsilon/k$。下标 $k<K$ 的有限和趋于零。当 $n\ge K$ 时，对余下的有限和利用 $1-r_n^k\le k(1-r_n)$ 给
 
 $$
 \sum_{K\le k\le n}|a_k|(1-r_n^k)
@@ -48,14 +48,14 @@ $$
 
 ## 61.4 一个 Cesàro 情形下的较弱振荡条件
 
-若 $c_n\to s$，且存在常数 $C$，有 $|s_{n+1}-s_n|\le C/(n+1)$ 对所有充分大的 $n$ 成立，则 $s_n\to s$。固定 $\delta>0$，取 $m_n=\lfloor(1+\delta)n\rfloor$。由 Cesàro 平均的收敛性得到
+若 $c_n\to s$，且存在常数 $C$，有 $|s_{n+1}-s_n|\le C/(n+1)$ 对所有充分大的 $n$ 成立，则 $s_n\to s$。固定 $\delta>0$，取 $m_n=\lfloor(1+\delta)n\rfloor$，则充分大时 $m_n>n$，且 $(m_n-n)/n\to\delta$。由于 $(m_n+1)/(m_n-n)$ 与 $(n+1)/(m_n-n)$ 有界，二者之差为一，由 Cesàro 平均的收敛性得到
 
 $$
 \frac1{m_n-n}\sum_{k=n+1}^{m_n}s_k
 =\frac{(m_n+1)c_{m_n}-(n+1)c_n}{m_n-n}\longrightarrow s.
 $$
 
-对 $n<k\le m_n$，对相邻增量求和，得到 $|s_k-s_n|\le C\sum_{j=n+1}^k1/j\le C(k-n)/n\le C\delta$。故该区间内各项的平均与 $s_n$ 之差的绝对值至多为 $C\delta$，从而 $\limsup_n|s_n-s|\le C\delta$。令 $\delta\downarrow0$ 即得结论。
+当 $n$ 充分大时，对 $n<k\le m_n$ 的相邻增量求和，得到 $|s_k-s_n|\le C\sum_{j=n+1}^k1/j\le C(k-n)/n\le C\delta$。故该区间内各项的平均与 $s_n$ 之差的绝对值至多为 $C\delta$，从而 $\limsup_n|s_n-s|\le C\delta$。令 $\delta\downarrow0$ 即得结论。
 
 这一论证利用两个 Cesàro 部分和平均的差，提取一段长度与原下标成比例的局部平均。Abel 求和采用几何权重，因而需要不同的误差比较方法。
 
@@ -75,7 +75,7 @@ $$
 
 <div data-mb-exercise="ch61-ex03">
 
-在 61.3 中，若给定 $|a_k|\le\eta/k$ 对所有 $k\ge K$，写出 $n\ge\max(2,K)$ 时 $s_n$ 与 $r_n$ 处 Abel 级数和的显式误差上界，并说明 $K$ 固定时有限首项之和为何趋零。
+在 61.3 中，若给定整数 $K\ge1$、$\eta\ge0$，且 $|a_k|\le\eta/k$ 对所有 $k\ge K$ 成立，写出 $n\ge\max(2,K)$ 时 $s_n$ 与 $r_n$ 处 Abel 级数和的显式误差上界，并说明 $K$ 固定时有限首项之和为何趋零。
 
 </div>
 

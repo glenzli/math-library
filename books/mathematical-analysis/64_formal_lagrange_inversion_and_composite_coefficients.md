@@ -4,9 +4,9 @@ Lagrange 反演公式将形式幂级数的复合逆元及其复合函数的系�
 
 ## 64.1 形式幂级数的反演无需收敛假设
 
-沿用 [第十八章](18_real_power_series_and_interior_calculus.md) 的幂级数记号 $[x^n]F(x)$，以下在实或复系数的形式幂级数环中运算。所有等式理解为每阶系数相等，而不预设收敛半径。
+[第十八章](18_real_power_series_and_interior_calculus.md) 讨论收敛幂级数及其逐项运算。以下在实或复系数的形式幂级数环中运算，记 $[x^n]F(x)$ 为 $F(x)$ 中 $x^n$ 的系数。所有等式理解为每阶系数相等，而不预设收敛半径。复合 $F(G)$ 中内层级数 $G$ 的常数项须为零，此条件保证每阶系数仅依赖有限多项。
 
-设 $f(x)=a_1x+a_2x^2+\cdots$，$a_1\ne0$。存在唯一形式幂级数 $g(t)=b_1t+b_2t^2+\cdots$ 使 $f(g(t))=t$。证明采用系数递推：比较一次项得到 $b_1=1/a_1$；求第 $n$ 次系数时，新未知 $b_n$ 仅在线性项 $a_1g$ 中出现，其他项只涉及 $b_1,\ldots,b_{n-1}$。由于 $a_1\ne0$，可唯一确定 $b_n$。同样构造 $g$ 的复合逆元 $h$；由 $f\circ g=\operatorname{id}$、$g\circ h=\operatorname{id}$ 及复合运算的结合律知 $h=f$，从而 $g(f(x))=x$。
+设 $f(x)=a_1x+a_2x^2+\cdots$，$a_1\ne0$。存在唯一形式幂级数 $g(t)=b_1t+b_2t^2+\cdots$ 使 $f(g(t))=t$。证明采用系数递推：比较一次项得到 $b_1=1/a_1$；求第 $n$ 次系数时，新未知 $b_n$ 仅在线性项 $a_1g$ 中出现，其他项只涉及 $b_1,\ldots,b_{n-1}$。由于 $a_1\ne0$，可唯一确定 $b_n$。同样构造 $g$ 的复合逆元 $h$；由 $f\circ g=\operatorname{id}$、$g\circ h=\operatorname{id}$ 及复合运算的结合律，$h=(f\circ g)\circ h=f\circ(g\circ h)=f$，从而 $g(f(x))=x$。
 
 当 $f(x)=x/\phi(x)$，$\phi(0)\ne0$ 时，该条件等价于
 
@@ -20,7 +20,7 @@ $$
 
 考虑仅含有限个负次幂的形式 Laurent 级数 $A(x)$，记 $\operatorname{Res}_x A=[x^{-1}]A$。此处留数仅指形式系数，不涉及复积分。任何形式 Laurent 级数的形式导数留数为零，因为形式求导所得 $x^{-1}$ 的系数来自原常数项，其导数为零。
 
-若 $f$ 的一次项非零，则有
+若 $f\in x\mathbb K[[x]]$（$\mathbb K=\mathbb R$ 或 $\mathbb C$）的一次项系数非零，则有
 
 $$
 \operatorname{Res}_t A(t)=\operatorname{Res}_x A(f(x))f'(x).
@@ -30,7 +30,7 @@ $$
 
 ## 64.3 Lagrange–Bürmann 公式
 
-设 $g$ 是 $f(x)=x/\phi(x)$ 的形式逆，$H$ 为形式幂级数。对 $n\ge1$，利用换元及 $g\circ f=\operatorname{id}$，
+设 $\phi,H\in\mathbb K[[x]]$，$\phi(0)\ne0$，$g$ 为 $f(x)=x/\phi(x)$ 的形式复合逆。对 $n\ge1$，利用换元及 $g\circ f=\operatorname{id}$，
 
 $$
 [t^n]H(g(t))=\operatorname{Res}_t\frac{H(g(t))}{t^{n+1}}
@@ -83,7 +83,7 @@ $$
 
 <div data-mb-exercise="ch64-ex01">
 
-对 $f(x)=a x+b x^2+c x^3+O(x^4)$、$a\ne0$，用逐项复合求形式逆元的前三个系数。
+对 $f(x)=a x+b x^2+c x^3+O(x^4)$、$a\ne0$（形式记号 $O(x^4)$ 表示属于理想 $x^4\mathbb K[[x]]$），用逐项复合求形式逆元的前三个系数。
 
 </div>
 
@@ -95,7 +95,7 @@ $$
 
 <div data-mb-exercise="ch64-ex03">
 
-从形式留数重新推导 $[t^n]g(t)^k$ 的公式，解释 $n<k$ 和 $n=0$ 的处理。
+在 64.3 的假设下，对整数 $k\ge0$ 从形式留数重新推导 $[t^n]g(t)^k$ 的公式，解释 $n<k$ 和 $n=0$ 的处理。
 
 </div>
 
