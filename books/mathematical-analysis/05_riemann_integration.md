@@ -53,7 +53,7 @@ $$
 $$
 L(f,P)\le\underline I(f)\le\overline I(f)\le U(f,P).
 $$
-若 $\underline I(f)=\overline I(f)$，称 $f$ 在 $[a,b]$ 上 **黎曼（Riemann）可积**，共同值记为 $\int_a^b f(x)\,dx$。特别地，当 $a=b$ 时，任意实值函数在该单点区间上可积，积分为 $0$。
+若 $\underline I(f)=\overline I(f)$，称 $f$ 在 $[a,b]$ 上 **黎曼（Riemann）可积**，共同值记为 $\int_a^b f(x)\,dx$。本章采用上下积分相等来定义黎曼可积性，这一表述称为达布定义。特别地，当 $a=b$ 时，任意实值函数在该单点区间上可积，积分为 $0$。
 
 **定理 5.4（可积判据）。** 设 $a,b\in\mathbb R$，$a\le b$，且 $f:[a,b]\to\mathbb R$ 有界。$f$ 在 $[a,b]$ 上黎曼可积，当且仅当对每个 $\varepsilon>0$，存在 $[a,b]$ 的分割 $P$，使得
 $$
