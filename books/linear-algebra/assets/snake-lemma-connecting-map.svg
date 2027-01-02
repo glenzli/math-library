@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">蛇引理的交换图与连接映射路径</title>
+<desc id="figure-description">两行短正合列 A→B→C 与 A′→B′→C′，竖直 f,g,h。选 c∈ker h，沿 p 反向提升到 b，沿 g 得 g(b)∈ker p′，沿 i′ 反向取得唯一原像 a′，最终取 A′/im f 中的类 δ(c)。虚线为提升或取像中原像的操作，不是全局逆映射。</desc>
+<rect x="0" y="0" width="920" height="430" rx="12" fill="#fff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="24.00" y="30.00" font-size="20" text-anchor="start" fill="#234052" font-weight="600">蛇引理：短正合交换图与连接映射</text>
+<rect x="20" y="47" width="880" height="185" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<rect x="20" y="244" width="880" height="171" rx="8" fill="#f7fafb" stroke="#d5dfe5"/>
+<text x="40.00" y="69.00" font-size="15" text-anchor="start" fill="#234052" font-weight="600">短正合列及其交换关系</text>
+<text x="74.00" y="111.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">0</text>
+<text x="238.00" y="111.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">A</text>
+<text x="460.00" y="111.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">B</text>
+<text x="682.00" y="111.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">C</text>
+<text x="846.00" y="111.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">0</text>
+<line x1="94.00" y1="105.00" x2="218.00" y2="105.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="218.00,105.00 208.00,109.50 208.00,100.50" fill="#577484"/>
+<line x1="258.00" y1="105.00" x2="440.00" y2="105.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="440.00,105.00 430.00,109.50 430.00,100.50" fill="#577484"/>
+<line x1="480.00" y1="105.00" x2="662.00" y2="105.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="662.00,105.00 652.00,109.50 652.00,100.50" fill="#577484"/>
+<line x1="702.00" y1="105.00" x2="826.00" y2="105.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="826.00,105.00 816.00,109.50 816.00,100.50" fill="#577484"/>
+<text x="349.00" y="96.00" font-size="15" text-anchor="middle" fill="#234052">i</text>
+<text x="571.00" y="96.00" font-size="15" text-anchor="middle" fill="#234052">p</text>
+<text x="74.00" y="206.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">0</text>
+<text x="238.00" y="206.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">A′</text>
+<text x="460.00" y="206.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">B′</text>
+<text x="682.00" y="206.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">C′</text>
+<text x="846.00" y="206.00" font-size="19" text-anchor="middle" fill="#234052" font-weight="600">0</text>
+<line x1="94.00" y1="200.00" x2="218.00" y2="200.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="218.00,200.00 208.00,204.50 208.00,195.50" fill="#577484"/>
+<line x1="258.00" y1="200.00" x2="440.00" y2="200.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="440.00,200.00 430.00,204.50 430.00,195.50" fill="#577484"/>
+<line x1="480.00" y1="200.00" x2="662.00" y2="200.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="662.00,200.00 652.00,204.50 652.00,195.50" fill="#577484"/>
+<line x1="702.00" y1="200.00" x2="826.00" y2="200.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="826.00,200.00 816.00,204.50 816.00,195.50" fill="#577484"/>
+<text x="349.00" y="191.00" font-size="15" text-anchor="middle" fill="#234052">i′</text>
+<text x="571.00" y="191.00" font-size="15" text-anchor="middle" fill="#234052">p′</text>
+<line x1="238.00" y1="121.00" x2="238.00" y2="183.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="238.00,183.00 233.50,173.00 242.50,173.00" fill="#577484"/>
+<text x="254.00" y="156.00" font-size="15" text-anchor="start" fill="#234052">f</text>
+<line x1="460.00" y1="121.00" x2="460.00" y2="183.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="460.00,183.00 455.50,173.00 464.50,173.00" fill="#577484"/>
+<text x="476.00" y="156.00" font-size="15" text-anchor="start" fill="#234052">g</text>
+<line x1="682.00" y1="121.00" x2="682.00" y2="183.00" stroke="#577484" stroke-width="1.8" />
+<polygon points="682.00,183.00 677.50,173.00 686.50,173.00" fill="#577484"/>
+<text x="698.00" y="156.00" font-size="15" text-anchor="start" fill="#234052">h</text>
+<text x="872.00" y="225.00" font-size="13" text-anchor="end" fill="#59707e">gi = i′f；p′g = hp</text>
+<text x="40.00" y="266.00" font-size="15" text-anchor="start" fill="#234052" font-weight="600">连接映射的图追踪（虚线表示取原像）</text>
+<rect x="654" y="278" width="208" height="41" rx="7" fill="#e6f1ed" stroke="#93b8a6"/>
+<text x="758.00" y="295.00" font-size="16" text-anchor="middle" fill="#234052" font-weight="600">c ∈ ker h</text>
+<text x="758.00" y="309.00" font-size="11" text-anchor="middle" fill="#48675c">起点：h(c)=0</text>
+<rect x="338" y="278" width="206" height="41" rx="7" fill="#e4eff5" stroke="#9cbfcd"/>
+<text x="441.00" y="295.00" font-size="16" text-anchor="middle" fill="#234052" font-weight="600">b ∈ B</text>
+<text x="441.00" y="309.00" font-size="12" text-anchor="middle" fill="#215b72">p(b)=c</text>
+<rect x="338" y="348" width="206" height="42" rx="7" fill="#e4eff5" stroke="#9cbfcd"/>
+<text x="441.00" y="366.00" font-size="15" text-anchor="middle" fill="#234052" font-weight="600">g(b) ∈ ker p′</text>
+<text x="441.00" y="381.00" font-size="12" text-anchor="middle" fill="#215b72">= im i′</text>
+<rect x="60" y="348" width="191" height="42" rx="7" fill="#e4eff5" stroke="#9cbfcd"/>
+<text x="155.00" y="366.00" font-size="16" text-anchor="middle" fill="#234052" font-weight="600">a′ ∈ A′</text>
+<text x="155.00" y="381.00" font-size="11" text-anchor="middle" fill="#215b72">i′(a′)=g(b)</text>
+<rect x="60" y="278" width="191" height="41" rx="7" fill="#e6f1ed" stroke="#93b8a6"/>
+<text x="155.00" y="295.00" font-size="16" text-anchor="middle" fill="#234052" font-weight="600">δ(c) = [a′]</text>
+<text x="155.00" y="309.00" font-size="12" text-anchor="middle" fill="#48675c">A′ / im f</text>
+<line x1="654.00" y1="299.00" x2="547.00" y2="299.00" stroke="#277a91" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="547.00,299.00 557.00,294.50 557.00,303.50" fill="#277a91"/>
+<text x="600.00" y="287.00" font-size="13" text-anchor="middle" fill="#215b72">① 选提升</text>
+<line x1="441.00" y1="320.00" x2="441.00" y2="346.00" stroke="#277a91" stroke-width="2" />
+<polygon points="441.00,346.00 436.50,336.00 445.50,336.00" fill="#277a91"/>
+<text x="459.00" y="338.00" font-size="13" text-anchor="start" fill="#215b72">② 作用 g</text>
+<line x1="336.00" y1="369.00" x2="254.00" y2="369.00" stroke="#277a91" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="254.00,369.00 264.00,364.50 264.00,373.50" fill="#277a91"/>
+<text x="296.00" y="357.00" font-size="12" text-anchor="middle" fill="#215b72">③ 唯一原像</text>
+<line x1="155.00" y1="346.00" x2="155.00" y2="321.00" stroke="#26795f" stroke-width="2" />
+<polygon points="155.00,321.00 159.50,331.00 150.50,331.00" fill="#26795f"/>
+<text x="174.00" y="338.00" font-size="13" text-anchor="start" fill="#26795f">④ 取商</text>
+<text x="872.00" y="359.00" font-size="13" text-anchor="end" fill="#234052">换提升 b → b+i(a)</text>
+<text x="872.00" y="378.00" font-size="13" text-anchor="end" fill="#234052">代表元 a′ → a′+f(a)</text>
+<text x="872.00" y="397.00" font-size="13" text-anchor="end" fill="#26795f" font-weight="600">故 [a′] 不变</text>
+</g>
+</svg>
