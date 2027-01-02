@@ -146,22 +146,22 @@
     {
       "id": "majorization-and-doubly-stochastic-mixing",
       "file": "25_majorization_and_doubly_stochastic_mixing.md",
-      "title": "第二十五章　把两项向中间挪：优序与双随机混合"
+      "title": "第二十五章　优序、双随机矩阵与凸函数不等式"
     },
     {
       "id": "schur-horn-diagonals-and-projection-equality",
       "file": "26_schur_horn_diagonals_and_projection_equality.md",
-      "title": "第二十六章　知道特征值，哪些对角线仍然可以改"
+      "title": "第二十六章　Schur–Horn 定理与投影迹"
     },
     {
       "id": "principal-angles-and-two-projection-blocks",
       "file": "27_principal_angles_and_two_projection_blocks.md",
-      "title": "第二十七章　两组子空间的夹角，要分几条方向来量"
+      "title": "第二十七章　子空间主角与双投影分解"
     },
     {
       "id": "alternating-projections-and-optimal-relaxation",
       "file": "28_alternating_projections_and_optimal_relaxation.md",
-      "title": "第二十八章　轮流投影为何会靠近交集，以及怎样少投几轮"
+      "title": "第二十八章　交替投影法与最优松弛参数"
     },
     {
       "id": "chordal-graphs-and-positive-semidefinite-completion",
