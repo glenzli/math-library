@@ -266,32 +266,32 @@
     {
       "id": "sylvester-equations-and-spectral-separation",
       "file": "49_sylvester_equations_and_spectral_separation.md",
-      "title": "第四十九章　Sylvester 方程：两个矩阵之间的谱分离如何决定唯一解"
+      "title": "第四十九章　Sylvester 方程与谱分离"
     },
     {
       "id": "commutator-equations-and-trace-criteria",
       "file": "50_commutator_equations_and_trace_criteria.md",
-      "title": "第五十章　交换子方程的可解性：迹条件、循环矩阵与逐对角线恢复"
+      "title": "第五十章　交换子方程与迹相容条件"
     },
     {
       "id": "oblique-projections-and-complementary-subspaces",
       "file": "51_oblique_projections_and_complementary_subspaces.md",
-      "title": "第五十一章　斜投影与互补子空间：同一个像为什么会有不同的投影"
+      "title": "第五十一章　斜投影与互补子空间"
     },
     {
       "id": "commuting-idempotents-and-joint-decompositions",
       "file": "52_commuting_idempotents_and_joint_decompositions.md",
-      "title": "第五十二章　投影的代数运算：交、并与联合分量什么时候可以直接从矩阵读出来"
+      "title": "第五十二章　交换投影的代数运算与联合分解"
     },
     {
       "id": "rank-of-compositions-and-factorizations",
       "file": "53_rank_of_compositions_and_factorizations.md",
-      "title": "第五十三章　复合映射的秩与满秩分解：经过中间空间时会损失多少维"
+      "title": "第五十三章　复合映射的秩与满秩分解"
     },
     {
       "id": "dual-spaces-and-annihilators",
       "file": "54_dual_spaces_and_annihilators.md",
-      "title": "第五十四章　对偶空间与湮灭子：用线性测量描述子空间与商空间"
+      "title": "第五十四章　对偶空间与湮灭子"
     },
     {
       "id": "quotient-spaces-and-isomorphism-theorems",
