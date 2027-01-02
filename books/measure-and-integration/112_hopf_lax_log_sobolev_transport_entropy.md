@@ -21,6 +21,10 @@ $$
 $$
 故在 $t\downarrow0$ 时一致收敛。
 
+![绝对值势的 Hopf–Lax 下包络](assets/figures/ch112-hopf-lax-envelope.svg)
+
+图112.1　取一维势函数 φ(y)=|y−1/2|、t=1/4 的精确例子：下包络在中间区间 [1/4,3/4] 为 2(x−1/2)²，外侧为 |x−1/2|−1/8。灰线仅表示三个固定候选点产生的抛物线，实际下包络取遍全区间的候选点。
+
 对 $s,t>0$，下确界卷积满足 $Q_tQ_s\varphi=Q_{t+s}\varphi$。固定 $x,y$，对中间点 $z$ 最小化 $|x-z|^2/(2t)+|z-y|^2/(2s)$，无约束极小化问题的解 $z=(sx+ty)/(s+t)$ 在凸集 $K$ 中，最小值 $|x-y|^2/(2(s+t))$；进一步对 $y$ 最小化即得。从而得到半群恒等式。
 
 当 $t$ 位于具有正下界的紧时间区间时，$Q_t\varphi$ 对空间与时间均局部 Lipschitz：每个待最小化的函数 $\varphi(y)+|x-y|^2/(2t)$ 的空间 Lipschitz 常数和时间导数绝对值分别可由 $\operatorname{diam}(K)/t$、$\operatorname{diam}(K)^2/(2t^2)$ 一致控制；对这些函数取逐点最小值后仍保持相同的 Lipschitz 界。在 $K$ 的内部对 $(x,t)$ 应用 Rademacher 定理，得到几乎处处存在全微分。

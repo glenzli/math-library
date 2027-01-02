@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">两点乘积的 Hamming 层与集合距离</title>
+<desc id="desc">n=4，S为一的坐标个数，半数集合S≤2。每层质量为二项式系数除以16，层到集合的距离依次为0,0,0,1,√2。右侧示例给出中心极限定理正概率事件的阈值 n^{1/4}/√2 随维数增长。</desc>
+<rect width="960" height="560" rx="14" fill="white"/>
+<style>text{font-family:PingFang SC,Noto Sans CJK SC,Helvetica,Arial,sans-serif;fill:#152c37;font-size:16px} .small{font-size:13px;fill:#566a73}.label{font-size:16px;font-weight:600}.title{font-size:24px;font-weight:700}</style>
+<text x="42" y="40" class="title" text-anchor="start">半数 Hamming 集合：平方和距离的涨落尺度</text>
+<text x="42" y="68" class="small" text-anchor="start">左：均匀四坐标的精确分类；右：中心极限定理中的距离阈值随 n 增大。</text>
+<text x="57" y="108" class="label" text-anchor="start">n = 4，A = {S₄ ≤ 2}</text>
+<text x="560" y="108" class="label" text-anchor="start">阈值 rₙ = n¹⁄⁴/√2</text>
+<rect x="46" y="130" width="265" height="260" fill="#eef7f7" stroke="none" rx="8"/>
+<rect x="311" y="130" width="178" height="260" fill="#fff6e8" stroke="none" rx="8"/>
+<rect x="60" y="340.0" width="63" height="30.0" fill="#006c79" stroke="none" rx="4"/>
+<text x="91.5" y="331.0" class="small" text-anchor="middle">1/16</text>
+<text x="91.5" y="394" class="label" text-anchor="middle">0</text>
+<text x="91.5" y="418" class="small" text-anchor="middle">0</text>
+<rect x="146" y="250.0" width="63" height="120.0" fill="#006c79" stroke="none" rx="4"/>
+<text x="177.5" y="241.0" class="small" text-anchor="middle">1/4</text>
+<text x="177.5" y="394" class="label" text-anchor="middle">1</text>
+<text x="177.5" y="418" class="small" text-anchor="middle">0</text>
+<rect x="232" y="190.0" width="63" height="180.0" fill="#006c79" stroke="none" rx="4"/>
+<text x="263.5" y="181.0" class="small" text-anchor="middle">3/8</text>
+<text x="263.5" y="394" class="label" text-anchor="middle">2</text>
+<text x="263.5" y="418" class="small" text-anchor="middle">0</text>
+<rect x="318" y="250.0" width="63" height="120.0" fill="#b65b15" stroke="none" rx="4"/>
+<text x="349.5" y="241.0" class="small" text-anchor="middle">1/4</text>
+<text x="349.5" y="394" class="label" text-anchor="middle">3</text>
+<text x="349.5" y="418" class="small" text-anchor="middle">1</text>
+<rect x="404" y="340.0" width="63" height="30.0" fill="#b65b15" stroke="none" rx="4"/>
+<text x="435.5" y="331.0" class="small" text-anchor="middle">1/16</text>
+<text x="435.5" y="394" class="label" text-anchor="middle">4</text>
+<text x="435.5" y="418" class="small" text-anchor="middle">√2</text>
+<text x="177" y="145" class="label" text-anchor="middle" style="fill:#006c79">集合 A</text>
+<text x="397" y="145" class="label" text-anchor="middle" style="fill:#b65b15">集合外</text>
+<text x="43" y="394" class="small" text-anchor="start">S</text>
+<text x="43" y="418" class="small" text-anchor="start">d</text>
+<text x="55" y="455" class="label" text-anchor="start">μ⁴(A) = 11/16 ≥ 1/2</text>
+<text x="55" y="486" class="small" text-anchor="start">质量：C(4,S) / 16；d² = max(S−2,0)</text>
+<rect x="590" y="163" width="320" height="212" fill="#f5fafb" stroke="none" rx="0"/>
+<line x1="590.00" y1="163.00" x2="590.00" y2="375.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="590.0" y="399" class="small" text-anchor="middle">16</text>
+<line x1="696.67" y1="163.00" x2="696.67" y2="375.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="696.7" y="399" class="small" text-anchor="middle">256</text>
+<line x1="803.33" y1="163.00" x2="803.33" y2="375.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="803.3" y="399" class="small" text-anchor="middle">4096</text>
+<line x1="910.00" y1="163.00" x2="910.00" y2="375.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="910.0" y="399" class="small" text-anchor="middle">65536</text>
+<line x1="590.00" y1="375.00" x2="910.00" y2="375.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="580" y="380.0" class="small" text-anchor="end">0</text>
+<line x1="590.00" y1="304.33" x2="910.00" y2="304.33" stroke="#d9e5e9" stroke-width="1"/>
+<text x="580" y="309.3" class="small" text-anchor="end">4</text>
+<line x1="590.00" y1="233.67" x2="910.00" y2="233.67" stroke="#d9e5e9" stroke-width="1"/>
+<text x="580" y="238.7" class="small" text-anchor="end">8</text>
+<line x1="590.00" y1="163.00" x2="910.00" y2="163.00" stroke="#d9e5e9" stroke-width="1"/>
+<text x="580" y="168.0" class="small" text-anchor="end">12</text>
+<line x1="590.00" y1="375.00" x2="910.00" y2="375.00" stroke="#152c37" stroke-width="1.4"/>
+<line x1="590.00" y1="163.00" x2="590.00" y2="375.00" stroke="#152c37" stroke-width="1.4"/>
+<text x="750.0" y="426" class="label" text-anchor="middle">n（对数坐标）</text>
+<text x="590" y="147" class="label" text-anchor="start">距离阈值</text>
+<path d="M590.000,350.016 L591.600,349.754 L593.200,349.491 L594.800,349.224 L596.400,348.955 L598.000,348.682 L599.600,348.407 L601.200,348.129 L602.800,347.849 L604.400,347.565 L606.000,347.278 L607.600,346.988 L609.200,346.696 L610.800,346.400 L612.400,346.101 L614.000,345.799 L615.600,345.494 L617.200,345.185 L618.800,344.874 L620.400,344.559 L622.000,344.241 L623.600,343.919 L625.200,343.594 L626.800,343.266 L628.400,342.934 L630.000,342.599 L631.600,342.261 L633.200,341.918 L634.800,341.573 L636.400,341.223 L638.000,340.870 L639.600,340.514 L641.200,340.153 L642.800,339.789 L644.400,339.421 L646.000,339.049 L647.600,338.673 L649.200,338.294 L650.800,337.910 L652.400,337.522 L654.000,337.131 L655.600,336.735 L657.200,336.335 L658.800,335.931 L660.400,335.523 L662.000,335.110 L663.600,334.693 L665.200,334.272 L666.800,333.846 L668.400,333.416 L670.000,332.981 L671.600,332.542 L673.200,332.098 L674.800,331.650 L676.400,331.197 L678.000,330.739 L679.600,330.277 L681.200,329.809 L682.800,329.337 L684.400,328.860 L686.000,328.377 L687.600,327.890 L689.200,327.398 L690.800,326.900 L692.400,326.398 L694.000,325.890 L695.600,325.376 L697.200,324.858 L698.800,324.334 L700.400,323.804 L702.000,323.269 L703.600,322.728 L705.200,322.182 L706.800,321.630 L708.400,321.072 L710.000,320.509 L711.600,319.939 L713.200,319.364 L714.800,318.782 L716.400,318.195 L718.000,317.601 L719.600,317.001 L721.200,316.395 L722.800,315.782 L724.400,315.163 L726.000,314.538 L727.600,313.906 L729.200,313.268 L730.800,312.622 L732.400,311.970 L734.000,311.312 L735.600,310.646 L737.200,309.973 L738.800,309.294 L740.400,308.607 L742.000,307.913 L743.600,307.212 L745.200,306.504 L746.800,305.788 L748.400,305.064 L750.000,304.333 L751.600,303.595 L753.200,302.848 L754.800,302.094 L756.400,301.332 L758.000,300.562 L759.600,299.785 L761.200,298.998 L762.800,298.204 L764.400,297.401 L766.000,296.590 L767.600,295.771 L769.200,294.943 L770.800,294.106 L772.400,293.261 L774.000,292.406 L775.600,291.543 L777.200,290.671 L778.800,289.790 L780.400,288.899 L782.000,287.999 L783.600,287.090 L785.200,286.171 L786.800,285.243 L788.400,284.305 L790.000,283.357 L791.600,282.399 L793.200,281.431 L794.800,280.453 L796.400,279.465 L798.000,278.466 L799.600,277.458 L801.200,276.438 L802.800,275.408 L804.400,274.367 L806.000,273.315 L807.600,272.253 L809.200,271.179 L810.800,270.094 L812.400,268.997 L814.000,267.889 L815.600,266.770 L817.200,265.639 L818.800,264.496 L820.400,263.341 L822.000,262.174 L823.600,260.995 L825.200,259.803 L826.800,258.599 L828.400,257.383 L830.000,256.153 L831.600,254.911 L833.200,253.656 L834.800,252.388 L836.400,251.106 L838.000,249.812 L839.600,248.503 L841.200,247.181 L842.800,245.845 L844.400,244.495 L846.000,243.131 L847.600,241.753 L849.200,240.360 L850.800,238.953 L852.400,237.531 L854.000,236.095 L855.600,234.643 L857.200,233.176 L858.800,231.694 L860.400,230.196 L862.000,228.683 L863.600,227.153 L865.200,225.608 L866.800,224.047 L868.400,222.469 L870.000,220.875 L871.600,219.264 L873.200,217.636 L874.800,215.992 L876.400,214.330 L878.000,212.651 L879.600,210.954 L881.200,209.239 L882.800,207.507 L884.400,205.756 L886.000,203.988 L887.600,202.200 L889.200,200.394 L890.800,198.569 L892.400,196.725 L894.000,194.862 L895.600,192.979 L897.200,191.077 L898.800,189.155 L900.400,187.212 L902.000,185.250 L903.600,183.267 L905.200,181.263 L906.800,179.238 L908.400,177.192 L910.000,175.124" fill="none" stroke="#6559a1" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="590.00" cy="350.02" r="4" fill="#6559a1" stroke="white" stroke-width="1.4"/>
+<circle cx="696.67" cy="325.03" r="4" fill="#6559a1" stroke="white" stroke-width="1.4"/>
+<circle cx="803.33" cy="275.06" r="4" fill="#6559a1" stroke="white" stroke-width="1.4"/>
+<circle cx="910.00" cy="175.12" r="4" fill="#6559a1" stroke="white" stroke-width="1.4"/>
+<text x="553" y="469" class="small" text-anchor="start">对应事件的概率趋于 P(G ≥ 1) &gt; 0，</text>
+<text x="553" y="490" class="small" text-anchor="start">并非声称每个有限 n 的概率恰相等。</text>
+<text x="553" y="522" class="label" text-anchor="start" style="fill:#6559a1">若维数无关高斯尾界成立，其上界却趋零。</text>
+</svg>
