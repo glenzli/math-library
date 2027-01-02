@@ -556,17 +556,17 @@
     {
       "id": "ricci-deturck-energy-uniqueness-and-ricci-flow-uniqueness",
       "file": "109_ricci_deturck_energy_uniqueness_and_ricci_flow_uniqueness.md",
-      "title": "第一百零九章　从严格抛物方程的差能量回到原几何流的唯一性"
+      "title": "第一百零九章　Ricci–DeTurck 方程的差能量估计与 Ricci 流唯一性"
     },
     {
       "id": "perelman-mu-minimizer-direct-method-and-weak-equation",
       "file": "110_perelman_mu_minimizer_direct_method_and_weak_equation.md",
-      "title": "第一百一十章　熵的下确界能否由一个真正的概率密度取得"
+      "title": "第一百一十章　Perelman μ 熵极小者的存在性与弱 Euler–Lagrange 方程"
     },
     {
       "id": "perelman-minimizer-positivity-and-entropy-equality-soliton",
       "file": "111_perelman_minimizer_positivity_and_entropy_equality_soliton.md",
-      "title": "第一百一十一章　对数非线性可以经过零点，熵的极小密度为什么仍必为正"
+      "title": "第一百一十一章　熵极小者的严格正性与梯度收缩孤子刚性"
     },
     {
       "id": "kahler-metrics-parallel-complex-structure-and-connections",

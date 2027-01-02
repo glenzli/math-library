@@ -151,10 +151,10 @@
 107. [带基点光滑 Ricci 流紧性与完备古老极限](107_pointed_smooth_ricci_flow_compactness_and_ancient_limits.md)
 
 108. [调和映射热流规范及逆向 DeTurck 构造](108_harmonic_map_heat_gauge_and_inverse_deturck_construction.md)
-109. [从严格抛物方程的差能量回到原几何流的唯一性](109_ricci_deturck_energy_uniqueness_and_ricci_flow_uniqueness.md)
+109. [Ricci–DeTurck 方程的差能量估计与 Ricci 流唯一性](109_ricci_deturck_energy_uniqueness_and_ricci_flow_uniqueness.md)
 
-110. [熵的下确界能否由一个真正的概率密度取得](110_perelman_mu_minimizer_direct_method_and_weak_equation.md)
-111. [对数非线性可以经过零点，熵的极小密度为什么仍必为正](111_perelman_minimizer_positivity_and_entropy_equality_soliton.md)
+110. [Perelman μ 熵极小者的存在性与弱 Euler–Lagrange 方程](110_perelman_mu_minimizer_direct_method_and_weak_equation.md)
+111. [熵极小者的严格正性与梯度收缩孤子刚性](111_perelman_minimizer_positivity_and_entropy_equality_soliton.md)
 
 112. [度量与复结构何时能够被同一套联络平行搬运](112_kahler_metrics_parallel_complex_structure_and_connections.md)
 113. [为什么 Kähler Ricci 曲率可以从一个行列式的二阶导数读出](113_kahler_curvature_ricci_form_and_fubini_study_model.md)
