@@ -2220,7 +2220,7 @@ $$
 
 <div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
 
-**43.1 解。** $k=1$，取 $C=1$，有 $f''+f=0$ 和 $(f')^2+f^2=1$。由 (43.2) $\lambda=m$，空间维数为 $m+1$，故 $\operatorname{Scal}_g=m(m+1)$。这与全部截面曲率为一也是一致的。
+**43.1 解。** 在 $f(r)>0$ 的任一连通区间内使用该翘曲度量。$k=1$，取 $C=1$，有 $f''+f=0$ 和 $(f')^2+f^2=1$。由 (43.2) $\lambda=m$，空间维数为 $m+1$，故 $\operatorname{Scal}_g=m(m+1)$。这与全部截面曲率为一也是一致的。
 
 </div>
 
@@ -2232,7 +2232,7 @@ $$
 
 <div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
 
-**43.3 解。** 取切片中来自第一球面因子的一条 $g$ 单位方向。它与径向形成的平面曲率为零；与同一球面因子的另一单位方向形成的平面曲率为 $2/r^2$；与另一因子的两个单位方向形成的平面各为 $-1/r^2$。Ricci 和为 $0+2/r^2-1/r^2-1/r^2=0$。其他切片方向的对角 Ricci 相同，径向 Ricci 也是零，混合项由 (43.1) 消失；完整 Ricci 张量为零，而上述非零截面曲率说明不平坦。
+**43.3 解。** 取切片中来自第一球面因子的一条 $g$ 单位方向。它与径向形成的平面曲率为零；与同一球面因子的另一单位方向形成的平面曲率为 $2/r^2$；与另一因子的两个单位方向形成的平面各为 $-1/r^2$。Ricci 和为 $0+2/r^2-1/r^2-1/r^2=0$。对另一球面因子的单位基方向同理，径向 Ricci 亦为零。为核对完整张量的非对角分量，(43.1) 给径切混合项为零；切片项为 $\operatorname{Ric}_h-3h=0$，这里用到两球面 Ricci 张量的直和公式。因此完整 Ricci 张量为零，而上述非零截面曲率说明不平坦。
 
 </div>
 
@@ -2264,7 +2264,7 @@ $$
 
 <div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
 
-**44.2 解。** 由 (44.3) 得 $\Delta u=n\lambda-R$，由 (44.4) 得 $|\nabla u|^2=C-R+2\lambda u$。因此 $\Delta_u u=\Delta u-|\nabla u|^2=n\lambda-C-2\lambda u$。当 $\lambda\ne0$ 时，势函数 $u$ 的常数平移可相应改变 $C$，但上述恒等式保持成立。
+**44.2 解。** 由 (44.3) 得 $\Delta u=n\lambda-R$，由 (44.4) 得 $|\nabla u|^2=C-R+2\lambda u$。因此 $\Delta_u u=\Delta u-|\nabla u|^2=n\lambda-C-2\lambda u$。当 $\lambda\ne0$ 时，若替换 $u$ 为 $u+d$（$d$ 常数），则 $C$ 替换为 $C-2\lambda d$，故右侧组合不变；左侧漂移算子与函数导数也不变。
 
 </div>
 
@@ -2308,13 +2308,18 @@ $$
 
 <div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
 
-**45.3 解。** 写 $g=F(dx^2+dy^2)$，$F=(1+a^2r^2)^{-1}$，二维曲率 $K=-(2F)^{-1}\Delta_0\log F$。对 $\log F=-\log(1+a^2r^2)$ 求径向导数并加上 $r^{-1}\partial_r$，得 $\Delta_0\log F=-4a^2/(1+a^2r^2)^2$，故 $K=2a^2/(1+a^2r^2)$。因为 $1+a^2r^2=\cosh^2(a\rho)$，恰与 (45.7) 相同。
+**45.3 解。** 写 $g=F(dx^2+dy^2)$，$F=(1+a^2r^2)^{-1}$，二维曲率 $K=-(2F)^{-1}\Delta_{\mathrm E}\log F$（采用欧氏 $\operatorname{div}\nabla$ 的符号）。对 $\log F=-\log(1+a^2r^2)$ 求径向导数并加上 $r^{-1}\partial_r$，得 $\Delta_{\mathrm E}\log F=-4a^2/(1+a^2r^2)^2$（在 $r=0$ 处由光滑性取极限），故 $K=2a^2/(1+a^2r^2)$。因为 $1+a^2r^2=\cosh^2(a\rho)$，恰与 (45.7) 相同。
 
 </div>
 
 <div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
 
-**45.4 解。** 当 $L\to\infty$ 时，$\log\cosh(aL)=aL-\log2+o(1)$，故通常球面积 $V(L)\sim(2\pi/a)L$，而加权面积 $\pi\sinh^2(aL)/a^2\sim\pi e^{2aL}/(4a^2)$。闭流形的加权积分可对常值测试函数应用散度定理而不产生边界项。在雪茄孤子的非紧情形，须另行控制无穷远处的积分、边界或截断项，不能直接令 $\int\Delta_u R\,e^{-u}$ 为零。因此该模型不与闭流形的稳态刚性结论矛盾。
+**45.4 解。** 当 $L\to\infty$ 时，$\log\cosh(aL)=aL-\log2+o(1)$，故通常球面积 $V(L)\sim(2\pi/a)L$，而加权面积 $\pi\sinh^2(aL)/a^2\sim\pi e^{2aL}/(4a^2)$。闭流形的加权积分可对常值测试函数应用散度定理而不产生边界项。在雪茄孤子的非紧情形，须另行控制无穷远处的积分、边界或截断项，不能直接令 $\int\Delta_u R\,e^{-u}$ 为零。事实上取 $u_0=0$，在半径 $L$ 的球上由加权散度定理有
+$$
+\int_{\rho<L}\Delta_uR\,e^{-u}dV_g
+=2\pi e^{-u(L)}f(L)R'(L)=-16\pi a^2\tanh^2(aL),
+$$
+其中 $R=4a^2\operatorname{sech}^2(a\rho)$，$R'=-8a^3\operatorname{sech}^2(a\rho)\tanh(a\rho)$。当 $L\to\infty$，该通量趋于非零值 $-16\pi a^2$，明确显示未消失的边界项。因此该模型不与闭流形的稳态刚性结论矛盾。
 
 </div>
 
@@ -2340,7 +2345,7 @@ $$
  \mathcal F'=-\int_M (R+2\Delta f-|\nabla f|^2)\phi\,dm .
 $$
 
-令 $\phi$ 为括号内函数减去其加权均值，该测试满足一阶质量约束（可通过随参数变化的归一化常数实现）。驻值条件迫使该函数的加权方差为零，故其在 $M$ 上为常数。由 $\int\Delta f\,dm=\int|\nabla f|^2dm$ 及总质量为一，积分得到该常数为 $\mathcal F(g,f)$。因此一阶驻值的必要方程为 $R+2\Delta f-|\nabla f|^2=\mathcal F(g,f)$，反之该方程也保证在上述约束变化下的一阶驻值。
+令 $\phi$ 为括号内函数减去其加权均值，该测试满足一阶质量约束，例如取 $f_s=f+s\phi+\log\int_M e^{-(f+s\phi)}dV_g$，则实际质量恒一，且附加常数在 $s=0$ 的导数为 $-\int\phi\,dm=0$。驻值条件迫使该函数的加权方差为零，故其在 $M$ 上为常数。由 $\int\Delta f\,dm=\int|\nabla f|^2dm$ 及总质量为一，积分得到该常数为 $\mathcal F(g,f)$。因此一阶驻值的必要方程为 $R+2\Delta f-|\nabla f|^2=\mathcal F(g,f)$，反之该方程也保证在上述约束变化下的一阶驻值。
 
 </div>
 
@@ -2408,7 +2413,7 @@ $$
              -\frac n2\log(4\pi\tau)-n .
 $$
 
-取测试 $\eta$ 满足 $\int w\eta=0$，这是单位平方范数的一阶约束；由于 $w$ 处处正可用小参数变化并重归一实现。对积分求导并分部积分，除去因子二，得到
+取测试 $\eta$ 满足 $\int w\eta=0$，这是单位平方范数的一阶约束；由于 $M$ 紧且 $w>0$，对充分小的正负参数 $s$，$w+s\eta$ 保持正；令 $w_s=(w+s\eta)/\|w+s\eta\|_{L^2}$ 即得实际归一化变分，且由 $\int w\eta=0$ 知初速度仍为 $\eta$。对积分求导并分部积分，除去因子二，得到
 
 $$
  \int_M \bigl(-4\tau\Delta w+\tau Rw-w\log w^2-w\bigr)\eta\,dV_g=0.
@@ -2428,7 +2433,7 @@ $$
 
 <div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
 
-**48.1 解。** $e^{-f}Lu=\operatorname{div}(e^{-f}\nabla u)$，在无边界紧流形上积分为零，再除以 $Z$。若 $Lu=0$，用 (48.2) 取 $v=u$ 得 $\int|\nabla u|^2\,d\mu=0$，由光滑性与正密度梯度恒为零，连通性给常数。
+**48.1 解。** $e^{-f}Lu=\operatorname{div}(e^{-f}\nabla u)$，在无边界紧流形上按体积密度积分为零，再除以 $Z$。若 $Lu=0$，用 (48.2) 取 $v=u$ 得 $\int|\nabla u|^2\,d\mu=0$，由光滑性与正密度梯度恒为零，连通性给常数。
 
 </div>
 
@@ -2452,7 +2457,7 @@ $$
 
 <div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
 
-**48.5 解。** $\nabla f=Kx,\ \nabla^2 f=Kg$，原 Ricci 张量为零，故 $\operatorname{Ric}_f=Kg$。$Lx_i=\Delta x_i-Kx\cdot e_i=-Kx_i$，且 $\nabla^2 x_i=0,\Gamma(x_i)=1$，由 (48.5) 得 $\Gamma_2(x_i)=K$。Gaussian 加权空间非紧致，相应函数无正最大值，且零 Hessian 与函数非常值并不矛盾，故不违反紧流形中的严格谱界。
+**48.5 解。** $\nabla f=Kx,\ \nabla^2 f=Kg$，原 Ricci 张量为零，故 $\operatorname{Ric}_f=Kg$。$Lx_i=\Delta x_i-Kx\cdot e_i=-Kx_i$，且 $\nabla^2 x_i=0,\Gamma(x_i)=1$，由 (48.5) 得 $\Gamma_2(x_i)=K$。Gaussian 加权空间非紧致；在归一 Gaussian 测度下，坐标函数及其梯度平方可积（尤其坐标函数属于 $L^2$），但相应函数无正最大值，且零 Hessian 与函数非常值并不矛盾，故不违反紧流形中的严格谱界。
 
 </div>
 

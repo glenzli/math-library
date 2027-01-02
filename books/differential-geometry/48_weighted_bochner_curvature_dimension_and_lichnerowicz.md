@@ -18,7 +18,7 @@ $$
  \tag{48.1}
 $$
 
-对任意光滑 $u,v$，普通散度定理应用于 $v e^{-f}\nabla u$，因无边界项，得到
+对任意光滑实函数 $u,v$，普通散度定理（如底流形非定向则使用体积密度版本）应用于 $v e^{-f}\nabla u$，因无边界项，得到
 
 $$
  \boxed{\int_M vL u\,d\mu=-\int_M\langle\nabla v,\nabla u\rangle\,d\mu.}
@@ -27,7 +27,7 @@ $$
 
 因此 $L$ 在测度 $\mu$ 下对称且非正，常数函数属于其核。若 $Lu=0$，取 $v=u$ 得梯度平方的积分为零，由连通性知 $u$ 为常数。此积分结构要求算子与测度相匹配；若将普通 Laplace 算子 $\Delta$ 与 $d\mu$ 配合使用，一般不具有 (48.2) 的性质。
 
-定义双线性形式 $\Gamma(u,v)=\langle\nabla u,\nabla v\rangle$，简记 $\Gamma(u)=\Gamma(u,u)$。由微分乘积式，
+定义双线性形式 $\Gamma(u,v)=\langle\nabla u,\nabla v\rangle$，简记 $\Gamma(u)=\Gamma(u,u)$。由微分乘积式，对于任意在 $u$ 值域的邻域中定义的光滑实函数 $\Phi$，
 
 $$
  L(uv)-uLv-vLu=2\Gamma(u,v),\qquad
@@ -56,7 +56,11 @@ $$
 
 **证明。** 普通 Bochner 恒等式
 $\tfrac12\Delta|\nabla u|^2=|\nabla^2u|^2+\langle\nabla u,\nabla\Delta u\rangle+\operatorname{Ric}(\nabla u,\nabla u)$
-可在一点取正规正交标架，由平方范数二次微分产生 Hessian 平方项，并将三阶协变导数换序收缩得到 Ricci 项（这里沿用第三十章的曲率号）。加权算子的额外左项为
+可由第三十章的曲率符号直接核对：在一点取正规正交标架，由度量相容性得
+$$
+\tfrac12\Delta|du|^2=|\nabla du|^2+\langle du,\operatorname{tr}_g\nabla^2du\rangle .
+$$
+根据第44章已复核的 Hessian 散度公式（由第三十章一形式协变导数交换式推出），$\operatorname{tr}_g\nabla^2du=d\Delta u+\operatorname{Ric}^\sharp du$，而 $\nabla du=\nabla^2u$，代入即得上述普通 Bochner 恒等式。加权算子的额外左项为
 $-\tfrac12\langle\nabla f,\nabla|\nabla u|^2\rangle=-\nabla^2u(\nabla f,\nabla u)$。
 另一方面由 (48.1)，
 
@@ -92,7 +96,7 @@ $$
 
 令 $N=\infty$ 时，约定相应张量为 $\operatorname{Ric}_f$。在 $N=n$ 的情形，本章仅在 $f$ 为常值时采用通常 Ricci 张量，而不直接对分母为零的表达式赋值。
 
-若 $\operatorname{Ric}_f^N\ge K g$（二次型比较），则由 (48.5)，
+若实数 $K$ 满足 $\operatorname{Ric}_f^N\ge K g$（二次型比较，以下先取有限 $N>n$），则由 (48.5)，
 
 $$
  \Gamma_2(u)\ge|\nabla^2u|^2+K\Gamma(u)
@@ -140,15 +144,15 @@ $$
  \tag{48.10}
 $$
 
-取非零特征函数 $-Lu=\lambda_1 u$，由 (48.2) 得 $\int\Gamma(u)=\lambda_1\int u^2$。代入并约去正数 $\lambda_1\int u^2$ 即得 (48.9)。在无穷有效维数情形，去掉 $1/N$ 项后同理。
+取非零特征函数 $-Lu=\lambda_1 u$，由 (48.2) 得 $\int_M\Gamma(u)\,d\mu=\lambda_1\int_M u^2\,d\mu$。代入并约去正数 $\lambda_1\int u^2$ 即得 (48.9)。在无穷有效维数情形，去掉 $1/N$ 项后同理。
 
-若有限 $N>n$ 时取等，(48.7) 的两项缺口均连续非负且积分零，故处处为零。特征函数积分为零（积分特征方程即可），因此有一个正最大值；在该处 $\nabla u=0$，等号条件强制 $\Delta u=0$，但 $Lu=\Delta u=-\lambda_1u<0$，矛盾。无穷维等号则由 (48.5) 必须 $\nabla^2u\equiv0$，取迹有 $\Delta u=0$，在紧连通流形上 $u$ 常值，同样矛盾。证毕。
+若有限 $N>n$ 时取等，曲率比较的缺口以及 (48.7) 的两项缺口均连续非负，它们之和的积分为零，故各项处处为零。特征函数积分为零（积分特征方程即可），因此有一个正最大值；在该处 $\nabla u=0$，等号条件强制 $\Delta u=0$，但 $Lu=\Delta u=-\lambda_1u<0$，矛盾。无穷有效维数的等号情形则由 (48.5) 的非负缺口及积分等号知 $\nabla^2u\equiv0$，取迹有 $\Delta u=0$，在紧连通流形上 $u$ 常值，同样矛盾。证毕。
 
 在 $f$ 常值时使用通常的迹不等式 $|\nabla^2u|^2\ge(\Delta u)^2/n$ 即可给 $N=n$ 的结论。单位圆球 $S^n$ 上 $\operatorname{Ric}=(n-1)g$，环境坐标函数限制到球上满足 $\Delta u=-nu$，例如沿单位速度大圆的二次导数是 $-u$，故 Hessian 为 $-ug$，取迹得到该特征值。结合上述估计，第一特征值为 $n$，正好取等。
 
 ## 48.5 Poincaré 不等式与固定度量的孤子解释
 
-对光滑函数 $u$，写 $\bar u=\int u\,d\mu$，由正交谱展开或 Rayleigh 商变分原理，
+对光滑函数 $u$，写 $\bar u=\int u\,d\mu$。函数 $u-\bar u$ 与常数正交，由第一正特征值的 Rayleigh 商变分原理及 (48.2) 可得，
 
 $$
  \int(u-\bar u)^2\,d\mu
@@ -156,7 +160,7 @@ $$
  \tag{48.11}
 $$
 
-因此当 $\operatorname{Ric}_f\ge Kg$ 时，Poincaré 常数的上界为 $1/K$，有限有效维数 $N$ 条件下可改进为 $(N-1)/(NK)$。第四十四章中的梯度收缩孤子满足 $\operatorname{Ric}+\nabla^2 f=\lambda g$，故其势函数使固定度量的加权 Ricci 张量为度量的正常数倍；由此可在原 Ricci 张量不一定正定时仍得到上述加权估计。非紧模型需要额外的积分、定义域与谱条件，不能直接应用此处的紧流形谱定理。
+因此在 $K>0$ 且 $\operatorname{Ric}_f\ge Kg$ 时，Poincaré 常数的上界为 $1/K$，有限有效维数 $N$ 条件下可改进为 $(N-1)/(NK)$。第四十四章中的梯度收缩孤子满足 $\operatorname{Ric}+\nabla^2 f=\lambda g$，故其势函数使固定度量的加权 Ricci 张量为度量的正常数倍；由此可在原 Ricci 张量不一定正定时仍得到上述加权估计。非紧模型需要额外的积分、定义域与谱条件，不能直接应用此处的紧流形谱定理。
 
 ## 习题
 
