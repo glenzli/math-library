@@ -4,7 +4,7 @@ Beltrami 定理刻画局部测地线可同时表示为直线段的黎曼度量�
 
 ## 29.1 直线坐标使曲率只依赖一个二阶数组
 
-设 $g$ 是 $n\ge2$ 维 Riemann 度量，采用第八章的曲率顺序 $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$。在坐标图中若所有无参数测地线都是直线段，则 $g$ 的联络与该坐标图上的标准平坦联络射影等价。定理 28.2 与式 (28.2) 给
+设 $g$ 是 $n\ge2$ 维 Riemann 度量，采用第八章的曲率顺序 $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$。若在坐标图中任一局部正则无参数测地线均为直线段，则 $g$ 的联络与该坐标图上的标准平坦联络射影等价：测地线初值问题保证过每点任一非零速度均有局部测地线，因此每个给定方向的局部直线也是无参数测地线。定理 28.2 与式 (28.2) 给
 $$
  \Gamma^p_{ij}=\delta^p_i\psi_j+\delta^p_j\psi_i,\qquad
  \psi=\frac1{n+1}d\log\sqrt{\det(g_{ij})}.
@@ -25,13 +25,18 @@ $$
  \delta^p_j\partial_i\psi_k-\delta^p_i\partial_j\psi_k
    +\delta^p_k(\partial_i\psi_j-\partial_j\psi_i),
 $$
-最后一项为零。两次 $\Gamma$ 的乘积按 $i,j$ 反对称相减，得到 $\delta^p_i\psi_j\psi_k-\delta^p_j\psi_i\psi_k$；例如未相减时第一项为 $2\delta^p_i\psi_j\psi_k$，交换后对应项抵消一个。相加即得 (29.2)。
+最后一项为零。两次 $\Gamma$ 的乘积为
+$$
+\Gamma^p_{i\ell}\Gamma^\ell_{jk}
+=2\delta^p_i\psi_j\psi_k+\delta^p_j\psi_i\psi_k+\delta^p_k\psi_i\psi_j
+$$
+（对 $\ell$ 求和）。按 $i,j$ 反对称相减，得到 $\delta^p_i\psi_j\psi_k-\delta^p_j\psi_i\psi_k$。相加即得 (29.2)。
 
 ## 29.2 不用高维 Schur 引理，也能处理曲面
 
 **定理 29.2（Beltrami 定理的必要性）。** 连通直线坐标图中的正定 Riemann 度量若满足上述路线条件，则具有一个常数截面曲率 $K$。维数二也包含在内。
 
-**证明。** 曲率的坐标式可按点写成 $R(X,Y)Z=B(X,Z)Y-B(Y,Z)X$；这里把 $B$ 按该坐标基延为双线性形式。任取一对正交单位向量 $X,Y$，用 Levi-Civita 曲率算子 $R(X,Y)$ 的斜自伴性。由 $\langle R(X,Y)X,X\rangle_g=0$ 得 $B(Y,X)=0$；再由
+**证明。** 曲率的坐标式可按点写成 $R(X,Y)Z=B(X,Z)Y-B(Y,Z)X$；这里把 $B$ 按该坐标基延为双线性形式。任取一对正交单位向量 $X,Y$，用 Levi-Civita 曲率算子 $R(X,Y)$ 的斜自伴性。由 $\langle R(X,Y)X,X\rangle_g=0$ 及正交单位条件得 $B(Y,X)=0$；再由
 $$
  \langle R(X,Y)X,Y\rangle_g=-\langle X,R(X,Y)Y\rangle_g
 $$
@@ -73,7 +78,7 @@ $$
  \frac{d\rho}{ds}=\frac{1}{C_K^2}=1+K\rho^2,\qquad
  S_K^2=\frac{\rho^2}{1+K\rho^2}.
 $$
-这个径向换坐标在原点光滑可逆：$S_K$ 是奇函数、$C_K$ 是偶函数，二者的收敛幂级数使 $\rho/s$ 为光滑的 $s^2$ 函数，且原点取值为一。把 $x=\rho\omega$ 代入，径向和切向长度因子正是 (29.3) 的两条特征值，故得到同一公式。于是常曲率度量也确有局部直线坐标。
+这个径向换坐标在原点光滑可逆：$S_K$ 是奇函数、$C_K$ 是偶函数，二者的收敛幂级数使 $\rho/s$ 为光滑的 $s^2$ 函数，且原点取值为一。把 $x=\rho\omega$ 代入，由 $ds=d\rho/(1+K\rho^2)$ 及上式中的球向系数关系，度量成为 $d\rho^2/(1+K\rho^2)^2+\rho^2 d\omega^2/(1+K\rho^2)$。其相对于欧氏度量 $d\rho^2+\rho^2d\omega^2$ 的径向与横向平方长度倍率（即度量矩阵特征值）正是 (29.3) 的两条特征值。在原点由光滑性延拓，故得到同一公式。于是常曲率度量也确有局部直线坐标。
 
 无参数测地线的坐标表示相同，并不意味着距离或完备性相同。正曲率模型以 $\mathbb R^n$ 为坐标域并参数化一开半球，趋于坐标无穷远的径向距离有限；负曲率模型以开球为坐标域，而趋于有限欧氏边界的曲线具有无穷度量长度。
 

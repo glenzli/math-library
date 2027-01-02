@@ -11,12 +11,12 @@ $$
 $$
 对任意正次数微分形式 $\eta$ 成立。其理由是：在一点选取协变导数为零的正交标架，无挠性给 $d\beta=\sum_i e^i\wedge\nabla_{e_i}\beta$；楔乘 $e^i$ 的点态伴随是插入 $e_i$，再对 $\nabla_{e_i}$ 作分部积分得到负号。具体说，配对与导数交换所多出的是向量场 $\sum_i\langle\beta,\iota_{e_i}\eta\rangle e_i$ 的散度，在闭流形上积分为零。因此 (30.1) 的积分配对满足伴随定义。
 
-定义 Hodge Laplace 算子 $\Delta_H=d\delta+\delta d$；在函数上记为 $\Delta_0=\delta d=-\operatorname{div}\operatorname{grad}$，与[第二十五章](25_conformal_laplacian_and_yamabe_variation.md)的非负号约定一致。另一种算子是粗糙 Laplace 算子
+定义 Hodge Laplace 算子 $\Delta_H=d\delta+\delta d$；在函数上记为 $\Delta_0=\delta d=-\operatorname{div}\operatorname{grad}$，与[第二十五章](25_conformal_laplacian_and_yamabe_variation.md)的 $\Delta_g=\operatorname{div}_g\nabla$ 约定相比，$\Delta_0=-\Delta_g$；第二十五章共形 Laplace 算子中的二阶项 $-a_n\Delta_g$ 正是 $a_n\Delta_0$。另一种算子是粗糙 Laplace 算子
 $$
 \nabla^*\nabla=
 -\sum_i\left(\nabla_{e_i}\nabla_{e_i}-\nabla_{\nabla_{e_i}e_i}\right),
 $$
-该算子亦为非负算子。由度量相容性与分部积分，$\int_M\langle\nabla^*\nabla\alpha,\alpha\rangle\,dV=\int_M|\nabla\alpha|^2\,dV$。两算子在欧氏常标架下重合，其在一般曲率条件下的关系见下一节。
+在闭流形的 $L^2$ 积分配对下也是非负算子。由度量相容性与分部积分，$\int_M\langle\nabla^*\nabla\alpha,\alpha\rangle\,dV=\int_M|\nabla\alpha|^2\,dV$。两算子在欧氏常标架下重合，其在一般曲率条件下的关系见下一节。
 
 ## 30.2 换一个二阶次序会留下 Ricci
 
@@ -32,7 +32,7 @@ $$
 \tag{30.3}
 $$
 
-**证明。** 在所算点取正交的测地标架，令 $\alpha_j=\alpha(e_j)$。写二阶导数时，将 $\nabla_i\nabla_j\alpha$ 理解为先求协变导数再对其整体求导；此点的标架联络为零。由无挠性和 (30.1)，
+**证明。** 在所算点取正交的测地标架，令 $\alpha_j=\alpha(e_j)$。写二阶导数时，将 $\nabla_i\nabla_j\alpha$ 理解为二阶协变导数，亦即 $\nabla_{e_i}(\nabla_{e_j}\alpha)-\nabla_{\nabla_{e_i}e_j}\alpha$；在所取点标架联络为零，由无挠性知 $[e_i,e_j]$ 在该点也为零。由无挠性和 (30.1)，
 $$
 \begin{aligned}
 (d\alpha)_{ij}&=\nabla_i\alpha_j-\nabla_j\alpha_i,\\
@@ -58,7 +58,7 @@ $$
 
 **证明。** 对调和一形式，(30.3) 左侧等于 $\langle\Delta_H\alpha,\alpha\rangle$ 的积分，因而为零。右侧两项均非负，故连续函数 $|\nabla\alpha|^2$ 及 Ricci 项处处为零。平行一形式沿任一路径由起点值唯一确定，且范数保持不变。若 Ricci 在某点正定，则该一形式在此点为零，进而处处为零。一般地，固定一点的取值映射是调和一形式空间至余切空间的线性单射，从而得到维数上界。反之，任意平行一形式（无须曲率符号条件）由 (30.1) 和交替化知为闭且余闭，故为调和一形式。
 
-若要将结论翻译成 de Rham 一次上同调，只需要函数的一个标准解方程结论，不预设高次数 Hodge 分解：在连通闭流形上，任一均值零的光滑 $u$ 有均值零的光滑解 $\Delta_0f=u$。这可由均值零子空间上的 Poincaré 不等式、弱解存在和椭圆正则性得出。对任一闭一形式 $\alpha$，$\delta\alpha$ 的积分为零（与 $d1$ 配对），取 $\Delta_0f=\delta\alpha$，则 $\alpha-df$ 闭且余闭。另一方面，调和一形式必闭且余闭，因为其 Hodge 能量即 (30.3) 左边；若调和代表之差是 $df$，则
+若要将结论翻译成 de Rham 一次上同调，只需要函数的一个标准解方程结论，不预设高次数 Hodge 分解：在连通闭流形上，任一均值零的光滑 $u$ 有均值零的光滑解 $\Delta_0f=u$。这里使用以下标准椭圆理论结果：在均值零的 Sobolev 空间 $H^1(M)$ 中，Poincaré 不等式使双线性型 $(f,h)\mapsto\int_M\langle df,dh\rangle dV$ 连续且强制；泛函 $h\mapsto\int_M uh\,dV$ 连续，故由 Lax–Milgram 定理存在唯一均值零弱解。由于 $u$ 均值为零，测试函数可通过减去均值扩展至任意 $H^1$ 函数，故该解确满足全体测试函数下的方程。由光滑紧流形上的椭圆正则性，解为光滑函数。对任一闭一形式 $\alpha$，$\delta\alpha$ 的积分为零（与 $d1$ 配对），取 $\Delta_0f=\delta\alpha$，则 $\alpha-df$ 闭且余闭。另一方面，调和一形式必闭且余闭，因为其 Hodge 能量即 (30.3) 左边；若调和代表之差是 $df$，则
 $$
 \|df\|_{L^2}^2=\int_M f\,\delta df\,dV=0,
 $$
