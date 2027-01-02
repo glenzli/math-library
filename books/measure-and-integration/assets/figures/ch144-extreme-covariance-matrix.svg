@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="515" viewBox="0 0 960 515" role="img" aria-labelledby="title desc">
+<title id="title">前五个极端顺序统计量的协方差极限</title>
+<desc id="desc">Cov(Y_i,Y_j)=π²/6−∑ℓ=1^{max(i,j)−1}ℓ⁻²，矩阵每格数字为该精确式的小数近似。对角元素为边缘方差，非对角元素由序号较大者的边缘方差确定。</desc>
+<rect width="960" height="515" rx="14" fill="white"/>
+<style>text{font-family:PingFang SC,Noto Sans CJK SC,Helvetica,Arial,sans-serif;fill:#152c37;font-size:16px} .small{font-size:13px;fill:#566a73}.label{font-size:16px;font-weight:600}.title{font-size:24px;font-weight:700}</style>
+<text x="42" y="39" class="title" text-anchor="start">极端顺序统计量的协方差矩阵</text>
+<text x="42" y="67" class="small" text-anchor="start">Cov(Yᵢ,Yⱼ)= π²/6 − Σₗ₌₁^{max(i,j)−1} l⁻²。小数值仅用于读图。</text>
+<text x="165.0" y="107" class="small" text-anchor="middle">j=1</text>
+<text x="118" y="159.0" class="small" text-anchor="end">i=1</text>
+<rect x="133" y="122" width="64" height="64" fill="#006c79" stroke="#ffffff" rx="4"/>
+<text x="165.0" y="160.0" class="label" text-anchor="middle" style="fill:#ffffff">1.645</text>
+<rect x="197" y="122" width="64" height="64" fill="#8cbdc4" stroke="#ffffff" rx="4"/>
+<text x="229.0" y="160.0" class="label" text-anchor="middle" style="fill:#152c37">0.645</text>
+<rect x="261" y="122" width="64" height="64" fill="#afd2d6" stroke="#ffffff" rx="4"/>
+<text x="293.0" y="160.0" class="label" text-anchor="middle" style="fill:#152c37">0.395</text>
+<rect x="325" y="122" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="357.0" y="160.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="389" y="122" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="421.0" y="160.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<text x="229.0" y="107" class="small" text-anchor="middle">j=2</text>
+<text x="118" y="223.0" class="small" text-anchor="end">i=2</text>
+<rect x="133" y="186" width="64" height="64" fill="#8cbdc4" stroke="#ffffff" rx="4"/>
+<text x="165.0" y="224.0" class="label" text-anchor="middle" style="fill:#152c37">0.645</text>
+<rect x="197" y="186" width="64" height="64" fill="#8cbdc4" stroke="#ffffff" rx="4"/>
+<text x="229.0" y="224.0" class="label" text-anchor="middle" style="fill:#152c37">0.645</text>
+<rect x="261" y="186" width="64" height="64" fill="#afd2d6" stroke="#ffffff" rx="4"/>
+<text x="293.0" y="224.0" class="label" text-anchor="middle" style="fill:#152c37">0.395</text>
+<rect x="325" y="186" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="357.0" y="224.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="389" y="186" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="421.0" y="224.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<text x="293.0" y="107" class="small" text-anchor="middle">j=3</text>
+<text x="118" y="287.0" class="small" text-anchor="end">i=3</text>
+<rect x="133" y="250" width="64" height="64" fill="#afd2d6" stroke="#ffffff" rx="4"/>
+<text x="165.0" y="288.0" class="label" text-anchor="middle" style="fill:#152c37">0.395</text>
+<rect x="197" y="250" width="64" height="64" fill="#afd2d6" stroke="#ffffff" rx="4"/>
+<text x="229.0" y="288.0" class="label" text-anchor="middle" style="fill:#152c37">0.395</text>
+<rect x="261" y="250" width="64" height="64" fill="#afd2d6" stroke="#ffffff" rx="4"/>
+<text x="293.0" y="288.0" class="label" text-anchor="middle" style="fill:#152c37">0.395</text>
+<rect x="325" y="250" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="357.0" y="288.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="389" y="250" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="421.0" y="288.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<text x="357.0" y="107" class="small" text-anchor="middle">j=4</text>
+<text x="118" y="351.0" class="small" text-anchor="end">i=4</text>
+<rect x="133" y="314" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="165.0" y="352.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="197" y="314" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="229.0" y="352.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="261" y="314" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="293.0" y="352.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="325" y="314" width="64" height="64" fill="#bedbdf" stroke="#ffffff" rx="4"/>
+<text x="357.0" y="352.0" class="label" text-anchor="middle" style="fill:#152c37">0.284</text>
+<rect x="389" y="314" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="421.0" y="352.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<text x="421.0" y="107" class="small" text-anchor="middle">j=5</text>
+<text x="118" y="415.0" class="small" text-anchor="end">i=5</text>
+<rect x="133" y="378" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="165.0" y="416.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<rect x="197" y="378" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="229.0" y="416.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<rect x="261" y="378" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="293.0" y="416.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<rect x="325" y="378" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="357.0" y="416.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<rect x="389" y="378" width="64" height="64" fill="#c7e0e3" stroke="#ffffff" rx="4"/>
+<text x="421.0" y="416.0" class="label" text-anchor="middle" style="fill:#152c37">0.221</text>
+<text x="525" y="165" class="label" text-anchor="start">对角线：边缘方差</text>
+<text x="525" y="191" class="small" text-anchor="start">Var(Yᵢ)=Σₗ₌ᵢ∞ l⁻²</text>
+<text x="525" y="239" class="label" text-anchor="start">非对角线：较大序号的方差</text>
+<text x="525" y="265" class="small" text-anchor="start">i&lt;j：Cov(Yᵢ,Yⱼ)=Var(Yⱼ)</text>
+<text x="525" y="316" class="label" text-anchor="start">原因：前段间距与末端点独立</text>
+<text x="525" y="342" class="small" text-anchor="start">Yᵢ−Yⱼ 与 Yⱼ 独立</text>
+<text x="525" y="387" class="label" text-anchor="start">并不意味着不同极端点独立。</text>
+<text x="133" y="486" class="small" text-anchor="start">矩阵为解析极限的数值展示，并非有限分拆的估计。</text>
+</svg>
