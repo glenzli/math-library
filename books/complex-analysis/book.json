@@ -436,32 +436,32 @@
     {
       "id": "bargmann-transform-and-time-frequency-translations",
       "file": "85_bargmann_transform_and_time_frequency_translations.md",
-      "title": "第八十五章　Bargmann 变换与时频平移"
+      "title": "第八十五章　Bargmann 变换、升降算子与时频平移"
     },
     {
       "id": "regular-singular-frobenius-series-and-indicial-roots",
       "file": "86_regular_singular_frobenius_series_and_indicial_roots.md",
-      "title": "第八十六章　复常微分方程的正则奇点与 Frobenius 级数"
+      "title": "第八十六章　复常微分方程的正则奇点、指标方程与 Frobenius 级数"
     },
     {
       "id": "resonant-regular-singular-logarithms-and-monodromy",
       "file": "87_resonant_regular_singular_logarithms_and_monodromy.md",
-      "title": "第八十七章　正则奇点共振时的对数与绕行"
+      "title": "第八十七章　正则奇点的共振、对数项与绕行矩阵"
     },
     {
       "id": "koenigs-local-linearization-and-attracting-iterates",
       "file": "88_koenigs_local_linearization_and_attracting_iterates.md",
-      "title": "第八十八章　吸引不动点的 Koenigs 局部坐标"
+      "title": "第八十八章　吸引不动点的 Koenigs 线性化"
     },
     {
       "id": "bottcher-coordinates-and-superattracting-iterates",
       "file": "89_bottcher_coordinates_and_superattracting_iterates.md",
-      "title": "第八十九章　超吸引点的 Böttcher 坐标与幂迭代"
+      "title": "第八十九章　超吸引不动点的 Böttcher 坐标与幂迭代"
     },
     {
       "id": "parabolic-petals-and-polynomial-orbit-decay",
       "file": "90_parabolic_petals_and_polynomial_orbit_decay.md",
-      "title": "第九十章　抛物不动点的吸引花瓣与幂次衰减"
+      "title": "第九十章　抛物不动点的吸引花瓣与轨道渐近"
     },
     {
       "id": "simple-parabolic-fatou-coordinates-and-log-corrections",
