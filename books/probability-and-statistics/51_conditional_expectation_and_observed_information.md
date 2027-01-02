@@ -1,10 +1,10 @@
-# 第五十一章　只看到部分记录，怎样计算条件平均
+# 第五十一章　条件期望、子 σ-代数与条件分布
 
 一盒零件的质检记录有两项：抽中零件的宽度 $X$，以及该盒允许的最大宽度 $Y$。完整记录里，每一对 $(X,Y)$ 都满足 $0<X<Y<1$。若只给我们盒子的上限，怎样估计抽中零件的宽度？在[第四章](04_joint_distributions_and_conditioning.md)的有限概率表里，我们可以把同一组的记录放在一起求平均。现在假设上限服从连续分布，对每个事先指定的 $y$，事件 $\{Y=y\}$ 的概率都是零，靠同一个上限来分组就没有办法求均值。
 
 虽然无法在每个单点上作概率的除法，像「上限落在 $[1/2,3/4]$ 内」这样的分组仍可以汇总宽度。一个合格的条件平均，应该用上限算得出来，并且对每个这类分组都保留原始宽度的总贡献。后一条约束也适用于没有密度的记录。
 
-## 51.1 用可观测事件刻画平均
+## 51.1 子 σ-代数上的条件期望
 
 设 $(\Omega,\mathcal F,\mathbb P)$ 为概率空间。期望是对 $\mathbb P$ 的 Lebesgue 积分。记号 $L^p(\mathcal G)$（$p=1,2$）表示相对于子 $\sigma$-代数 $\mathcal G\subseteq\mathcal F$ 可测、满足 $\mathbb E|X|^p<\infty$ 的实函数，按几乎处处相等识别。记 $\mathbb E[X;A]=\mathbb E[X\mathbf1_A]$。
 
@@ -32,7 +32,7 @@ m(y)=\frac{\mathrm d\widetilde\nu_+}{\mathrm d\mathbb P_Y}(y)
 $$
 对 $\{Y\in B\}$ 检验式（51.1），可得 $m(Y)=\mathbb E[X\mid\sigma(Y)]$ 几乎处处。表述 $\mathbb E[X\mid Y=y]$ 指这样一个函数 $m$ 的值。两个版本在 $\mathbb P_Y$-几乎处处相等，因为 $m_1(Y)=m_2(Y)$ 几乎处处。只有在 $\mathbb P_Y(\{y\})>0$ 时，式（51.1）才强制单点上的值为 $\mathbb E[X;Y=y]/\mathbb P(Y=y)$。
 
-## 51.2 信息变粗时可以再平均一次
+## 51.2 条件期望的性质与塔式法则
 
 **命题 51.3（线性、保序、提出已知因子和塔式法则）。** 令 $T_{\mathcal G}X=\mathbb E[X\mid\mathcal G]$。在 $L^1(\mathcal F)$ 上，$T_{\mathcal G}$ 线性、保序，且对 $X\in L^1(\mathcal G)$ 有 $T_{\mathcal G}X=X$。若 $H$ 有界且 $\mathcal G$-可测，则 $T_{\mathcal G}(HX)=H T_{\mathcal G}X$。若 $\mathcal G\subseteq\mathcal H\subseteq\mathcal F$ 均为 $\sigma$-代数，则
 $$
@@ -47,7 +47,7 @@ $$
 
 当 $\mathcal G$ 只含 $\varnothing,\Omega$ 时，式（51.1）给出普通期望。取 $A=\Omega$ 也得到 $\mathbb E[T_{\mathcal G}X]=\mathbb EX$。由保序对 $-|X|\le X\le |X|$ 应用 $T_{\mathcal G}$，可得 $\mathbb E|T_{\mathcal G}X|\le\mathbb E|X|$。信息分辨率改变时，累计的总贡献仍相同。
 
-## 51.3 哪个预测的均方误差最小
+## 51.3 条件期望与最小均方误差
 
 **命题 51.4（平方损失和条件方差）。** 若 $X\in L^2(\mathcal F)$，则 $M=T_{\mathcal G}X$ 属于 $L^2(\mathcal G)$。对任意 $V\in L^2(\mathcal G)$，
 $$
@@ -70,7 +70,7 @@ $$
 
 为证第一条方差公式，对每个 $A\in\mathcal G$ 取 $H=M\mathbf1_A$，得到 $\mathbb E[MX;A]=\mathbb E[M^2;A]$。在 $A$ 上展开 $(X-M)^2$ 并用式（51.1），知 $T_{\mathcal G}(X^2)-M^2$ 符合条件方差的积分检验式。最后在式（51.3）中取 $V=\mathbb EX$，用 $\mathbb EM=\mathbb EX$ 和 $\mathbb E[T_{\mathcal G}((X-M)^2)]=\mathbb E[(X-M)^2]$，得到第二条方差公式。
 
-## 51.4 给定一个连续读数后怎样积分
+## 51.4 联合密度与条件分布
 
 **命题 51.5（联合密度给出的条件分布）。** 设实值随机变量 $(X,Y)$ 的联合分布对平面 Lebesgue 测度有非负 Borel 密度 $f(x,y)$。令
 $$

@@ -16,27 +16,27 @@
     {
       "id": "introduction-to-birational-geometry",
       "file": "01_introduction_to_birational_geometry.md",
-      "title": "第一章　把平面原点展开成一条射影直线"
+      "title": "第一章　平面点的爆破、例外曲线与严格变换"
     },
     {
       "id": "blow-up-strict-transform",
       "file": "02_blow_up_strict_transform.md",
-      "title": "第二章　平面曲线抬开以后如何分开两支"
+      "title": "第二章　平面曲线的爆破与分支分离"
     },
     {
       "id": "blowup-sequential-embedded-curve",
       "file": "03_blowup_sequential_embedded_curve.md",
-      "title": "第三章　尖点变光滑以后为什么还要再吹起"
+      "title": "第三章　尖点的嵌入解消与简单正规交叉"
     },
     {
       "id": "transverse-branches-blowup",
       "file": "04_transverse_branches_blowup.md",
-      "title": "第四章　为什么本来相切的两条分支吹起后更容易分开"
+      "title": "第四章　相切分支的交会次数与逐次爆破"
     },
     {
       "id": "exceptional-divisor-normal-bundle",
       "file": "05_exceptional_divisor_normal_bundle.md",
-      "title": "第五章　吹起例外曲线的法丛"
+      "title": "第五章　爆破例外曲线的法丛与自交数"
     },
     {
       "id": "ideal-blowups-and-universal-property",
@@ -46,12 +46,12 @@
     {
       "id": "quadratic-cremona-and-its-resolution",
       "file": "07_quadratic_cremona_and_its_resolution.md",
-      "title": "第七章　把二次 Cremona 变换解成两个投影"
+      "title": "第七章　二次 Cremona 变换的解消"
     },
     {
       "id": "canonical-divisors-and-point-blowups",
       "file": "08_canonical_divisors_and_point_blowups.md",
-      "title": "第八章　点爆破怎样改写典范除子"
+      "title": "第八章　点爆破与典范除子"
     },
     {
       "id": "intersection-pairing-on-blowups",
@@ -66,7 +66,7 @@
     {
       "id": "elementary-transformations-of-ruled-surfaces",
       "file": "11_elementary_transformations_of_ruled_surfaces.md",
-      "title": "第十一章　直线族的初等变换"
+      "title": "第十一章　直纹曲面的初等变换"
     },
     {
       "id": "curve-normalization-conductor-and-semigroup-gaps",
@@ -81,212 +81,212 @@
     {
       "id": "pencil-resolution-and-fiber-classes",
       "file": "14_pencil_resolution_and_fiber_classes.md",
-      "title": "第十四章　一个平面曲线束怎样在爆破以后变成纤维"
+      "title": "第十四章　平面曲线束的基点解消与纤维类"
     },
     {
       "id": "four-point-conic-pencils-and-singular-fibers",
       "file": "15_four_point_conic_pencils_and_singular_fibers.md",
-      "title": "第十五章　四个平面点怎样排出恰好三个破碎的二次纤维"
+      "title": "第十五章　四点二次曲线束的奇异纤维与交数"
     },
     {
       "id": "canonical-rings-and-birational-transport",
       "file": "16_canonical_rings_and_birational_transport.md",
-      "title": "第十六章　典范环的乘法与曲面之间的双有理搬运"
+      "title": "第十六章　典范环及其双有理不变性"
     },
     {
       "id": "kodaira-dimension-and-computable-models",
       "file": "17_kodaira_dimension_and_computable_models.md",
-      "title": "第十七章　用截面比值算 Kodaira 维数"
+      "title": "第十七章　截面比值域与 Kodaira 维数"
     },
     {
       "id": "zariski-decomposition-and-maximal-nef-parts",
       "file": "18_zariski_decomposition_and_maximal_nef_parts.md",
-      "title": "第十八章　从交数找出最大的 nef 正部"
+      "title": "第十八章　Zariski 分解与最大 nef 正部"
     },
     {
       "id": "fixed-parts-rounding-and-infinitely-near-linear-series",
       "file": "19_fixed_parts_rounding_and_infinitely_near_linear_series.md",
-      "title": "第十九章　半条固定曲线怎样变成整数消失阶"
+      "title": "第十九章　固定部分的系数取整与无穷近点线性系"
     },
     {
       "id": "jacobian-and-analytic-log-canonical-threshold",
       "file": "20_blowup_jacobian_and_log_canonical_threshold.md",
-      "title": "第二十章　爆破的 Jacobian 怎样决定局部可积阈值"
+      "title": "第二十章　爆破的 Jacobian 与对数典范阈值"
     },
     {
       "id": "cusp-resolution-and-multiplier-ideals",
       "file": "21_cusp_resolution_and_multiplier_ideals.md",
-      "title": "第二十一章　尖点的阈值与乘子理想怎样跳跃"
+      "title": "第二十一章　尖点的对数典范阈值与乘子理想跳跃"
     },
     {
       "id": "monomial-point-blowups-and-newton-thresholds",
       "file": "22_monomial_point_blowups_and_newton_thresholds.md",
-      "title": "第二十二章　怎样沿 Newton 多边形选择该做的爆破"
+      "title": "第二十二章　单项式理想的 Newton 多边形与点爆破解消"
     },
     {
       "id": "newton-interiors-and-monomial-multiplier-ideals",
       "file": "23_newton_interiors_and_monomial_multiplier_ideals.md",
-      "title": "第二十三章　为什么乘子理想要检查平移后指数的内部"
+      "title": "第二十三章　单项式乘子理想与 Newton 多边形内部格点"
     },
     {
       "id": "du-val-type-a-resolution-and-crepant-forms",
       "file": "24_du_val_type_a_resolution_and_crepant_forms.md",
-      "title": "第二十四章　A 型曲面为什么解开成一串自交负二的曲线"
+      "title": "第二十四章　A 型 Du Val 奇点的解消、例外曲线链与典范形式"
     },
     {
       "id": "type-a-intersection-lattice-and-divisor-class-group",
       "file": "25_type_a_intersection_lattice_and_divisor_class_group.md",
-      "title": "第二十五章　曲线穿过奇点时，例外链怎样给出拉回的分母"
+      "title": "第二十五章　A 型奇点的例外交数格、分数拉回与 Weil 除子类群"
     },
     {
       "id": "cyclic-surface-quotients-and-hirzebruch-jung-fans",
       "file": "26_cyclic_surface_quotients_and_hirzebruch_jung_fans.md",
-      "title": "第二十六章　循环商曲面的格怎样长成一串例外曲线"
+      "title": "第二十六章　循环商曲面的 Hirzebruch–Jung 扇图与例外链"
     },
     {
       "id": "cyclic-surface-discrepancies-and-canonical-index",
       "file": "27_cyclic_surface_discrepancies_and_canonical_index.md",
-      "title": "第二十七章　同一条例外链怎样读出典范指数和差数"
+      "title": "第二十七章　循环商曲面的差数与典范指数"
     },
     {
       "id": "canonical-cyclic-cover-as-a-du-val-surface",
       "file": "28_canonical_cyclic_cover_as_a_du_val_surface.md",
-      "title": "第二十八章　把典范除子的指数变成一层循环覆盖"
+      "title": "第二十八章　典范循环覆盖与 Du Val 曲面"
     },
     {
       "id": "quotient-axis-adjunction-and-the-different",
       "file": "29_quotient_axis_adjunction_and_the_different.md",
-      "title": "第二十九章　曲线本身虽光滑，商点为何仍留下分数系数"
+      "title": "第二十九章　循环商曲面的坐标轴伴随与伴随差项"
     },
     {
       "id": "cremona-base-multiplicities-and-noether-inequality",
       "file": "30_cremona_base_multiplicities_and_noether_inequality.md",
-      "title": "第三十章　平面双有理变换的重数账，为什么前三项会超过次数"
+      "title": "第三十章　平面 Cremona 变换的基点重数与 Noether 不等式"
     },
     {
       "id": "birational-degree-growth-and-henon-stability",
       "file": "31_birational_degree_growth_and_henon_stability.md",
-      "title": "第三十一章　只看无穷远的一次收缩，能否预测迭代的次数"
+      "title": "第三十一章　双有理迭代的次数增长与 Hénon 变换的代数稳定性"
     },
     {
       "id": "smooth-toric-surface-intersections-and-star-blowups",
       "file": "32_smooth_toric_surface_intersections_and_star_blowups.md",
-      "title": "第三十二章　扇图的每一条射线怎样记下边界曲线的交数"
+      "title": "第三十二章　光滑环面曲面的扇图、交数与爆破"
     },
     {
       "id": "toric-divisor-polygons-and-lattice-corner-cuts",
       "file": "33_toric_divisor_polygons_and_lattice_corner_cuts.md",
-      "title": "第三十三章　把格多边形削掉一个角，除子的交数怎样变化"
+      "title": "第三十三章　环面除子的格多边形、截角与交数"
     },
     {
       "id": "six-point-blowup-and-twenty-seven-exceptional-curves",
       "file": "34_six_point_blowup_and_twenty_seven_exceptional_curves.md",
-      "title": "第三十四章　把平面爆破六次以后，为什么恰有二十七条负一曲线"
+      "title": "第三十四章　六点爆破曲面的二十七条负一曲线"
     },
     {
       "id": "exceptional-curve-incidence-and-anticanonical-triples",
       "file": "35_exceptional_curve_incidence_and_anticanonical_triples.md",
-      "title": "第三十五章　二十七条曲线哪些相交，为什么恰能组成四十五组三曲线"
+      "title": "第三十五章　负一曲线的相交关系与四十五组反典范三曲线"
     },
     {
       "id": "six-point-conic-fibers-and-twenty-seven-pencils",
       "file": "36_six_point_conic_fibers_and_twenty_seven_pencils.md",
-      "title": "第三十六章　在六点爆破上选一束有理曲线，为什么也恰有二十七种纤维类"
+      "title": "第三十六章　六点爆破曲面的二十七个有理纤维类"
     },
     {
       "id": "conic-bundle-section-codes-and-ruled-contractions",
       "file": "37_conic_bundle_section_codes_and_ruled_contractions.md",
-      "title": "第三十七章　十六条截面如何记录五根分裂纤维，收缩的选择为何只剩两种直纹曲面"
+      "title": "第三十七章　二次曲线束的截面编码与直纹曲面收缩"
     },
     {
       "id": "seventy-two-plane-markings-and-cremona-reduction",
       "file": "38_seventy_two_plane_markings_and_cremona_reduction.md",
-      "title": "第三十八章　同一张六点爆破曲面，为什么能有七十二种平面直线类"
+      "title": "第三十八章　六点爆破曲面的七十二种平面标记与 Cremona 降次"
     },
     {
       "id": "six-skew-exceptional-curves-and-double-sixes",
       "file": "39_six_skew_exceptional_curves_and_double_sixes.md",
-      "title": "第三十九章　二十七条负一曲线中，六条互不相交的选择为何组成三十六对"
+      "title": "第三十九章　三次曲面的六条不交负一曲线与双六构型"
     },
     {
       "id": "seven-point-blowup-and-fifty-six-exceptional-curves",
       "file": "40_seven_point_blowup_and_fifty_six_exceptional_curves.md",
-      "title": "第四十章　七点爆破上，为什么除了直线和二次曲线还出现七条三次曲线"
+      "title": "第四十章　七点爆破曲面的五十六条负一曲线"
     },
     {
       "id": "degree-two-anticanonical-cover-and-geiser-bitangents",
       "file": "41_degree_two_anticanonical_cover_and_geiser_bitangents.md",
-      "title": "第四十一章　五十六条负一曲线配成对以后，为什么正好给出四次曲线的二十八条双切线"
+      "title": "第四十一章　度二 del Pezzo 曲面的反典范覆盖、Geiser 对合与双切线"
     },
     {
       "id": "eight-point-blowup-degree-one-and-240-exceptional-curves",
       "file": "42_eight_point_blowup_degree_one_and_240_exceptional_curves.md",
-      "title": "第四十二章　八点爆破上的负一曲线为什么可以不解曲线方程就数出二百四十条"
+      "title": "第四十二章　度一 del Pezzo 曲面的二百四十条负一曲线"
     },
     {
       "id": "degree-one-root-lattice-reflections-and-exceptional-incidence",
       "file": "43_degree_one_root_lattice_reflections_and_exceptional_incidence.md",
-      "title": "第四十三章　二百四十条负一曲线的交接，怎样转成 E8 根格的反射与夹角"
+      "title": "第四十三章　度一 del Pezzo 曲面的 E8 根格与负一曲线相交关系"
     },
     {
       "id": "degree-one-anticanonical-pencil-and-rational-elliptic-surface",
       "file": "44_degree_one_anticanonical_pencil_and_rational_elliptic_surface.md",
-      "title": "第四十四章　度一反典范线性系为什么只留下一个基点，再爆破一次怎样得到椭圆曲面"
+      "title": "第四十四章　度一反典范曲线束与有理椭圆曲面的构造"
     },
     {
       "id": "rational-elliptic-sections-mordell-weil-e8-lattice",
       "file": "45_rational_elliptic_sections_mordell_weil_e8_lattice.md",
-      "title": "第四十五章　椭圆曲面的截面怎样组成一整个 E8 格，而二百四十条负一曲线只是最短向量"
+      "title": "第四十五章　有理椭圆曲面的 Mordell–Weil 格与 E8 根系"
     },
     {
       "id": "reducible-elliptic-fibers-and-shioda-tate-exact-sequence",
       "file": "46_reducible_elliptic_fibers_and_shioda_tate_exact_sequence.md",
-      "title": "第四十六章　椭圆曲面出现可约纤维时，截面群为何由整个交数格减去纤维分量得到"
+      "title": "第四十六章　可约椭圆纤维与 Shioda–Tate 精确序列"
     },
     {
       "id": "section-height-corrections-and-hesse-pencil-torsion",
       "file": "47_section_height_corrections_and_hesse_pencil_torsion.md",
-      "title": "第四十七章　截面高度怎样扣除可约纤维修正，Hesse 三次铅笔为何只有九条截面"
+      "title": "第四十七章　截面高度配对、可约纤维修正与 Hesse 曲线束的挠截面"
     },
     {
       "id": "semistable-weierstrass-models-and-nodal-fiber-resolution",
       "file": "48_semistable_weierstrass_models_and_nodal_fiber_resolution.md",
-      "title": "第四十八章　椭圆曲线的三次式在一个参数值重根，为什么整张曲面解开后会出现一圈有理曲线"
+      "title": "第四十八章　半稳定 Weierstrass 曲面与结点纤维的解消"
     },
     {
       "id": "elliptic-surface-canonical-bundle-and-semistable-rank-bound",
       "file": "49_elliptic_surface_canonical_bundle_and_semistable_rank_bound.md",
-      "title": "第四十九章　十二份判别式消失预算怎样同时限制椭圆曲面的典范类、拓扑数和截面群秩"
+      "title": "第四十九章　半稳定椭圆曲面的典范线丛、Euler 数与 Mordell–Weil 秩"
     },
     {
       "id": "semistable-j-map-ramification-and-belyi-equality",
       "file": "50_semistable_j_map_ramification_and_belyi_equality.md",
-      "title": "第五十章　半稳定椭圆曲面的 j 映射，为什么也能数出最少需要多少个奇异底点"
+      "title": "第五十章　半稳定椭圆曲面的 j 映射、分歧与奇异纤维数下界"
     },
     {
       "id": "semistable-base-change-hesse-k3-torsion-and-discriminant",
       "file": "51_semistable_base_change_hesse_k3_torsion_and_discriminant.md",
-      "title": "第五十一章　给 Hesse 椭圆铅笔做一次二次底变换，怎样得到六个奇异纤维的 K3 曲面"
+      "title": "第五十一章　Hesse 曲线束的二次底变换：K3 曲面、截面群与交数格"
     },
     {
       "id": "nef-surface-volume-and-zariski-positive-part",
       "file": "52_nef_surface_volume_and_zariski_positive_part.md",
-      "title": "第五十二章　在光滑曲面上，截面数的二次增长为什么只由 Zariski 正部的自交决定"
+      "title": "第五十二章　曲面除子的体积与 Zariski 分解正部"
     },
     {
       "id": "cubic-blowup-nef-big-nonsemiample-section-ring",
       "file": "53_cubic_blowup_nef_big_nonsemiample_section_ring.md",
-      "title": "第五十三章　一条除子已有正体积，为什么它的所有倍数仍可能带着固定曲线"
+      "title": "第五十三章　nef big 非半丰除子、固定分量与截面环"
     },
     {
       "id": "nef-big-finite-generation-and-semiample-contraction",
       "file": "54_nef_big_finite_generation_and_semiample_contraction.md",
-      "title": "第五十四章　为什么 nef big 除子的有限生成性能够排除所有基点"
+      "title": "第五十四章　nef big 除子的截面环有限生成性与半丰收缩"
     },
     {
       "id": "torsion-cubic-blowup-semiample-elliptic-contraction",
       "file": "55_torsion_cubic_blowup_semiample_elliptic_contraction.md",
-      "title": "第五十五章　同一个十二点爆破交数矩阵，为什么挠线丛决定能否收缩那条椭圆曲线"
+      "title": "第五十五章　三次曲线爆破上的挠限制、半丰性与椭圆曲线收缩"
     },
     {
       "id": "solutions",
