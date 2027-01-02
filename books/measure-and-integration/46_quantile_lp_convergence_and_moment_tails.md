@@ -4,7 +4,7 @@
 
 ## 46.1 分位函数的 $L^p$ 收敛判据
 
-设 $p\ge1$，$\mu_n,\mu$ 是实线上的概率测度，并假定它们都有有限 $p$ 阶绝对矩。记
+设 $1\le p<\infty$，$\mu_n,\mu$ 是实线上的概率测度，并假定它们都有有限 $p$ 阶绝对矩。记
 $$
      m_n=\int_{\mathbb R}|x|^p\,d\mu_n(x),\qquad
      m=\int_{\mathbb R}|x|^p\,d\mu(x).
