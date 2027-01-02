@@ -106,32 +106,32 @@
     {
       "id": "spectral-measures-and-bounded-borel-calculus",
       "file": "19_spectral_measures_and_bounded_borel_calculus.md",
-      "title": "第十九章　连续函数代入算子以后，怎样按一段谱切开向量"
+      "title": "第十九章　谱测度与有界 Borel 函数演算"
     },
     {
       "id": "cyclic-spectral-representation-and-unbounded-multipliers",
       "file": "20_cyclic_spectral_representation_and_unbounded_multipliers.md",
-      "title": "第二十章　把算子搬成乘法以后，哪里放得下一个无界函数"
+      "title": "第二十章　循环谱表示与无界乘法算子"
     },
     {
       "id": "stone-unitary-groups-and-selfadjoint-generators",
       "file": "21_stone_unitary_groups_and_selfadjoint_generators.md",
-      "title": "第二十一章　每个向量都连续演化，为什么生成元仍可能无界"
+      "title": "第二十一章　Stone 定理与酉群的自伴生成元"
     },
     {
       "id": "contraction-semigroups-and-hille-yosida-approximation",
       "file": "22_contraction_semigroups_and_hille_yosida_approximation.md",
-      "title": "第二十二章　如果演化只往前走，怎样从预解算子把它造出来"
+      "title": "第二十二章　收缩半群与 Hille–Yosida 定理"
     },
     {
       "id": "banach-alaoglu-goldstine-and-reflexivity",
       "file": "23_banach_alaoglu_goldstine_and_reflexivity.md",
-      "title": "第二十三章　对偶单位球不必挤在一起，也能拥有极限"
+      "title": "第二十三章　Banach–Alaoglu 定理、Goldstine 定理与反身性"
     },
     {
       "id": "krein-milman-and-finite-moment-quadrature",
       "file": "24_krein_milman_and_finite_moment_quadrature.md",
-      "title": "第二十四章　怎样用少数点复现一个连续分布的若干读数"
+      "title": "第二十四章　Krein–Milman 定理与有限矩求积"
     },
     {
       "id": "strong-resolvent-and-heat-semigroup-convergence",
