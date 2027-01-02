@@ -6018,7 +6018,7 @@ $$
 </div>
 <div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
 
-对同一方程的两个解，记差分位 $z=Q-\widetilde Q$，则 $z'=-(G_Q-G_{\widetilde Q})$（此处导数为时间）。强单调性给 $\tfrac12(d/dt)\|z\|_2^2\le-\kappa\|z\|_2^2$，积分因子得 $\|z_t\|_2\le e^{-\kappa t}\|z_0\|_2$。分位距离等于 $W_2$，因此相同初值的两解必须相同。取 $\widetilde\mu=\gamma$ 得平方距离速率 $e^{-2\kappa t}$。EVI 取 $\gamma$ 时，若只利用 $H\ge0$，则 $D'+\kappa D\le0$，平方距离速率仅为 $e^{-\kappa t}$；若 $\kappa>0$ 使用第99章下界 $H\ge\kappa D$，则 $D'+2\kappa D\le0$，恢复更强速率。
+对同一方程的两个解，记差分位 $z=Q-\widetilde Q$，则 $z'=-(G_Q-G_{\widetilde Q})$（此处导数为时间）。强单调性给 $\tfrac12(d/dt)\|z\|_2^2\le-\kappa\|z\|_2^2$，积分因子得 $\|z_t\|_2\le e^{-\kappa t}\|z_0\|_2$。分位距离等于 $W_2$，因此相同初值的两解必须相同。取 $\widetilde\mu=\gamma$ 得平方距离速率 $e^{-2\kappa t}$。EVI 取 $\gamma$ 时，若只利用 $H\ge0$，则 $D'+\kappa D\le0$，平方距离上界的因子为 $e^{-\kappa t}$；若 $\kappa>0$，此界较弱，使用第99章下界 $H\ge\kappa D$，则 $D'+2\kappa D\le0$，恢复更强速率。
 
 </div>
 <div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
