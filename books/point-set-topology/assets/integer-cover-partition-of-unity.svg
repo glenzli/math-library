@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 600" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">整数开区间覆盖上的从属单位分解</title>
+<desc id="figure-description">横轴范围负一到二。蓝色对应中心0、橙色对应中心1、灰色为相邻中心负一和二。上图是窄三角峰ρ，所有闭支撑为[n−3/4,n+3/4]，严格包含于相应开区间U_n=(n−1,n+1)。蓝峰的支撑单独以蓝色闭线段标出，并与上下分离的开覆盖线段U0比较。下图精确画归一化的φ：当离中心不超过1/4时为1，离中心1/4至3/4间线性递减，超过3/4为0。两条虚线标出x=1/4和1/2；前者蓝峰值2/3而橙峰0，归一化蓝值1；后者上方两峰1/3，下方均为1/2。</desc>
+<rect width="840" height="600" rx="12" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="24" y="31" font-size="21" text-anchor="start" fill="#233c4d" font-weight="600">整数开区间覆盖上的从属单位分解</text>
+<text x="25" y="55" font-size="14" text-anchor="start" fill="#267b96">蓝：n=0</text>
+<text x="154" y="55" font-size="14" text-anchor="start" fill="#b45e3d">橙：n=1</text>
+<text x="283" y="55" font-size="14" text-anchor="start" fill="#91a4af">灰：其他相邻中心</text>
+<text x="90" y="78" font-size="16" text-anchor="start" fill="#233c4d" font-weight="600">未归一化的窄三角峰 ρₙ</text>
+<line x1="90" y1="225.0" x2="776" y2="225.0" stroke="#687e8c" stroke-width="1"/>
+<text x="78" y="229.0" font-size="12" text-anchor="end" fill="#233c4d">0</text>
+<line x1="90" y1="179.33333333333334" x2="776" y2="179.33333333333334" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="183.33333333333334" font-size="12" text-anchor="end" fill="#233c4d">1/3</text>
+<line x1="90" y1="156.5" x2="776" y2="156.5" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="160.5" font-size="12" text-anchor="end" fill="#233c4d">1/2</text>
+<line x1="90" y1="133.66666666666669" x2="776" y2="133.66666666666669" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="137.66666666666669" font-size="12" text-anchor="end" fill="#233c4d">2/3</text>
+<line x1="90" y1="88.0" x2="776" y2="88.0" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="92.0" font-size="12" text-anchor="end" fill="#233c4d">1</text>
+<line x1="90.0" y1="225" x2="90.0" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="90.0" y="246" font-size="13" text-anchor="middle" fill="#233c4d">−1</text>
+<line x1="318.66666666666663" y1="225" x2="318.66666666666663" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="318.66666666666663" y="246" font-size="13" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="375.83333333333337" y1="225" x2="375.83333333333337" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="375.83333333333337" y="246" font-size="13" text-anchor="middle" fill="#233c4d">1/4</text>
+<line x1="433.0" y1="225" x2="433.0" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="433.0" y="246" font-size="13" text-anchor="middle" fill="#233c4d">1/2</text>
+<line x1="490.1666666666667" y1="225" x2="490.1666666666667" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="490.1666666666667" y="246" font-size="13" text-anchor="middle" fill="#233c4d">3/4</text>
+<line x1="547.3333333333333" y1="225" x2="547.3333333333333" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="547.3333333333333" y="246" font-size="13" text-anchor="middle" fill="#233c4d">1</text>
+<line x1="776.0" y1="225" x2="776.0" y2="231" stroke="#91a4af" stroke-width="1.4"/>
+<text x="776.0" y="246" font-size="13" text-anchor="middle" fill="#233c4d">2</text>
+<line x1="375.83333333333337" y1="88" x2="375.83333333333337" y2="225" stroke="#7a8995" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="433.0" y1="88" x2="433.0" y2="225" stroke="#7a8995" stroke-width="1.1" stroke-dasharray="4 4"/>
+<polyline points="90.00000,88.00000 147.16667,133.66667 261.50000,225.00000" fill="none" stroke="#91a4af" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="604.50000,225.00000 718.83333,133.66667 776.00000,88.00000" fill="none" stroke="#91a4af" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="147.16667,225.00000 261.50000,133.66667 318.66667,88.00000 375.83333,133.66667 490.16667,225.00000" fill="none" stroke="#267b96" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="375.83333,225.00000 490.16667,133.66667 547.33333,88.00000 604.50000,133.66667 718.83333,225.00000" fill="none" stroke="#b45e3d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="375.83333" cy="133.66667" r="3.5" fill="#267b96" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="375.83333" cy="225.00000" r="3.5" fill="#b45e3d" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="433.00000" cy="179.33333" r="3.5" fill="#267b96" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="433.00000" cy="179.33333" r="3.5" fill="#b45e3d" stroke="#ffffff" stroke-width="0.6"/>
+<text x="25" y="268" font-size="13" text-anchor="start" fill="#233c4d">U₀</text>
+<line x1="90.0" y1="265" x2="547.3333333333333" y2="265" stroke="#267b96" stroke-width="2"/>
+<circle cx="90.0" cy="265" r="4" stroke="#267b96" stroke-width="1.5" fill="#ffffff"/>
+<circle cx="547.3333333333333" cy="265" r="4" stroke="#267b96" stroke-width="1.5" fill="#ffffff"/>
+<text x="25" y="290" font-size="13" text-anchor="start" fill="#233c4d">支撑</text>
+<line x1="147.16666666666666" y1="287" x2="490.1666666666667" y2="287" stroke="#267b96" stroke-width="3"/>
+<circle cx="147.16666666666666" cy="287" r="4" fill="#267b96"/>
+<circle cx="490.1666666666667" cy="287" r="4" fill="#267b96"/>
+<text x="318.66666666666663" y="281" font-size="13" text-anchor="middle" fill="#267b96">[−3/4, 3/4]</text>
+<text x="90" y="323" font-size="16" text-anchor="start" fill="#233c4d" font-weight="600">归一化函数 φₙ</text>
+<line x1="90" y1="470.0" x2="776" y2="470.0" stroke="#687e8c" stroke-width="1"/>
+<text x="78" y="474.0" font-size="12" text-anchor="end" fill="#233c4d">0</text>
+<line x1="90" y1="424.3333333333333" x2="776" y2="424.3333333333333" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="428.3333333333333" font-size="12" text-anchor="end" fill="#233c4d">1/3</text>
+<line x1="90" y1="401.5" x2="776" y2="401.5" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="405.5" font-size="12" text-anchor="end" fill="#233c4d">1/2</text>
+<line x1="90" y1="378.6666666666667" x2="776" y2="378.6666666666667" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="382.6666666666667" font-size="12" text-anchor="end" fill="#233c4d">2/3</text>
+<line x1="90" y1="333.0" x2="776" y2="333.0" stroke="#c8d4d9" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="78" y="337.0" font-size="12" text-anchor="end" fill="#233c4d">1</text>
+<line x1="90.0" y1="470" x2="90.0" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="90.0" y="491" font-size="13" text-anchor="middle" fill="#233c4d">−1</text>
+<line x1="318.66666666666663" y1="470" x2="318.66666666666663" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="318.66666666666663" y="491" font-size="13" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="375.83333333333337" y1="470" x2="375.83333333333337" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="375.83333333333337" y="491" font-size="13" text-anchor="middle" fill="#233c4d">1/4</text>
+<line x1="433.0" y1="470" x2="433.0" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="433.0" y="491" font-size="13" text-anchor="middle" fill="#233c4d">1/2</text>
+<line x1="490.1666666666667" y1="470" x2="490.1666666666667" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="490.1666666666667" y="491" font-size="13" text-anchor="middle" fill="#233c4d">3/4</text>
+<line x1="547.3333333333333" y1="470" x2="547.3333333333333" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="547.3333333333333" y="491" font-size="13" text-anchor="middle" fill="#233c4d">1</text>
+<line x1="776.0" y1="470" x2="776.0" y2="476" stroke="#91a4af" stroke-width="1.4"/>
+<text x="776.0" y="491" font-size="13" text-anchor="middle" fill="#233c4d">2</text>
+<line x1="375.83333333333337" y1="333" x2="375.83333333333337" y2="470" stroke="#7a8995" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="433.0" y1="333" x2="433.0" y2="470" stroke="#7a8995" stroke-width="1.1" stroke-dasharray="4 4"/>
+<polyline points="90.00000,333.00000 147.16667,333.00000 261.50000,470.00000" fill="none" stroke="#91a4af" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="604.50000,470.00000 718.83333,333.00000 776.00000,333.00000" fill="none" stroke="#91a4af" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="147.16667,470.00000 261.50000,333.00000 318.66667,333.00000 375.83333,333.00000 490.16667,470.00000" fill="none" stroke="#267b96" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="375.83333,470.00000 490.16667,333.00000 547.33333,333.00000 604.50000,333.00000 718.83333,470.00000" fill="none" stroke="#b45e3d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="375.83333" cy="333.00000" r="3.5" fill="#267b96" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="375.83333" cy="470.00000" r="3.5" fill="#b45e3d" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="433.00000" cy="401.50000" r="3.5" fill="#267b96" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="433.00000" cy="401.50000" r="3.5" fill="#b45e3d" stroke="#ffffff" stroke-width="0.6"/>
+<text x="25" y="526" font-size="14" text-anchor="start" fill="#233c4d">x = 1/4：ρ₀=2/3，ρ₁=0；φ₀=1，φ₁=0。</text>
+<text x="25" y="550" font-size="14" text-anchor="start" fill="#233c4d">x = 1/2：ρ₀=ρ₁=1/3；φ₀=φ₁=1/2。</text>
+<text x="25" y="574" font-size="14" text-anchor="start" fill="#233c4d">所有 φₙ 的和恒为 1，闭支撑严格包含于各自的开集 Uₙ。</text>
+</g>
+</svg>
