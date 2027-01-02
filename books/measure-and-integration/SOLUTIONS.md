@@ -5440,7 +5440,7 @@ $$
 </div>
 <div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
 
-两个分布函数仅在 $[0,2)$ 上可能取非平凡值，分别取 $p,q$。令 $Z=\sqrt{1-\lambda}B_1(p)-\sqrt\lambda B_2(q)$，为中心正态随机变量，方差 $v=(1-\lambda)p(1-p)+\lambda q(1-q)$。若 $p=q$，总体距离为零，极限是 $2|Z|$，即 $2\sqrt{p(1-p)}$ 倍标准半正态变量。若 $p\ne q$，极限为 $2\operatorname{sgn}(p-q)Z$，中心正态，方差 $4v$。这里两种中心化距离均使用有效尺度 $a_{n,m}$。
+两个分布函数仅在 $[0,2)$ 上可能取非平凡值，分别取 $p,q$。令 $Z=\sqrt{1-\lambda}B_1(p)-\sqrt\lambda B_2(q)$，为中心正态随机变量，方差 $v=(1-\lambda)p(1-p)+\lambda q(1-q)$。若 $p=q$，总体距离为零，极限是 $2|Z|$，即 $2\sqrt{p(1-p)}$ 倍标准半正态变量（若共同概率为零或一，则退化为零）。若 $p\ne q$，极限为 $2\operatorname{sgn}(p-q)Z$，中心正态，方差 $4v$。这里两种中心化距离均使用有效尺度 $a_{n,m}$。
 
 </div>
 <div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
@@ -5464,7 +5464,7 @@ $$
 \le K^{-1}\mathbb E|Z_{n,m}[a,b]|^4\to0
 $$
 
-当截断阈值趋于无穷时，该收敛对样本量一致。故局部统计量的平方构成均匀可积族，结合局部分布收敛得到二阶矩极限。令 $I_R=[-R,R]$，利用
+当 $K\to\infty$ 时，该收敛对样本量一致。故局部统计量的平方构成均匀可积族，结合局部分布收敛得到二阶矩极限。令 $I_R=[-R,R]$，利用
 
 $$
 \big|\|Z_{n,m}\|_2-\|Z_{n,m}[I_R]\|_2\big|
@@ -5530,7 +5530,7 @@ $$
 =\sqrt{1-1/n}\,J(F).
 $$
 
-令 $T_n(R)=\int_{|x|>R}\sqrt{F_n(x)(1-F_n(x))}\,dx$，以 Cauchy–Schwarz 和 Tonelli 得 $\mathbb ET_n(R)\le\int_{|x|>R}\sqrt{F(1-F)}\,dx$。由 Markov 不等式，对任意 $\epsilon>0$，
+令 $T_n(R)=\int_{|x|>R}\sqrt{F_n(x)(1-F_n(x))}\,dx$，由 Cauchy–Schwarz 和 Tonelli 定理得 $\mathbb ET_n(R)\le\int_{|x|>R}\sqrt{F(1-F)}\,dx$。由 Markov 不等式，对任意 $\epsilon>0$，
 
 $$
 \sup_n\mathbb P(T_n(R)>\epsilon)\le\epsilon^{-1}\int_{|x|>R}\sqrt{F(1-F)}\,dx\longrightarrow0
@@ -5607,7 +5607,7 @@ $$
 </div>
 <div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
 
-设 $t=m^{-1/2}$、$w=\sqrt{m/n}U_n$。由 $F_n-F=U_n/\sqrt n$、$F^*_{n,m}-F_n=V_{n,m}/\sqrt m$，
+设 $m\to\infty$、$m/n\to0$，并令 $t=m^{-1/2}$、$w=\sqrt{m/n}U_n$。由 $F_n-F=U_n/\sqrt n$、$F^*_{n,m}-F_n=V_{n,m}/\sqrt m$，
 
 $$
 Z_{n,m}^*=\Psi_t(w+V_{n,m})-\Psi_t(w).
@@ -5619,7 +5619,7 @@ $$
 |Z_{n,m}^*-\Psi_t(V_{n,m})|\le 2\|w\|_1 .
 $$
 
-$U_n$ 紧且 $\sqrt{m/n}\to0$，所以该上界依概率趋零。$V_{n,m}$ 也紧，紧集上的一致方向展开给出 $\Psi_t(V_{n,m})-\Psi(V_{n,m})\to0$。合并得 $e_{n,m}:=Z_{n,m}^*-\Psi(V_{n,m})\to0$ 依概率。
+$U_n$ 紧且 $\sqrt{m/n}\to0$，所以该上界依概率趋零。$V_{n,m}$ 也紧，紧集上的一致方向展开给出 $\Psi_t(V_{n,m})-\Psi(V_{n,m})\to0$ 依概率。合并得 $e_{n,m}:=Z_{n,m}^*-\Psi(V_{n,m})\to0$ 依概率。
 
 对任意绝对值上界和 Lipschitz 常数均至多一的测试函数 $h$，$|\mathbb E_*h(Z_{n,m}^*)-\mathbb E_*h(\Psi(V_{n,m}))|\le\mathbb E_*\min(2,|e_{n,m}|)$。取无条件期望得右侧趋零，再由 Markov 不等式知右侧依概率趋零。由于该误差上界与测试函数的选择无关，条件有界 Lipschitz 距离趋零。又由第93章及 $\Psi$ 的 Lipschitz 性，$d_{\rm BL}(\mathcal L_*(\Psi(V_{n,m})),\mathcal L(\Psi(U)))\to0$，三角不等式证明条件一致性。
 
@@ -5657,7 +5657,7 @@ $$
 
 <div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
 
-由 $\mathbb E E_j^k=k!$，直接展开得 $\mathbb E(E_j-1)^2=1$ 和 $\mathbb E(E_j-1)^4=24-24+12-4+1=9$。独立中心化随机变量的乘积中，只要某个指标出现一次，期望就为零。故加权和的四阶矩为 $9\sum\alpha_j^4+6\sum_{i<j}\alpha_i^2\alpha_j^2$，不超过 $9(\sum\alpha_j^2)^2$。由折线各段所占的长度可得 $0\le\alpha_j\le1$ 及 $\sum\alpha_j=N(t-s)$，除以 $N^2$ 得 $9(t-s)^2$。
+由 $\mathbb E E_j^k=k!$，直接展开得 $\mathbb E(E_j-1)^2=1$ 和 $\mathbb E(E_j-1)^4=24-24+12-4+1=9$。独立中心化随机变量的乘积中，只要某个指标出现一次，期望就为零。故加权和的四阶矩为 $9\sum\alpha_j^4+6\sum_{i<j}\alpha_i^2\alpha_j^2$，不超过 $9(\sum\alpha_j^2)^2$。由折线各段所占的长度可得 $0\le\alpha_j\le1$ 及 $\sum\alpha_j=N(t-s)$；故平方系数和不超过系数和，除以 $N^2$ 得 $9(t-s)^2$。
 
 二进网格第 $l$ 层有 $2^l$ 个增量，各自四阶矩至多 $9\cdot2^{-2l}$。用阈值 $A2^{-\gamma l}$，各相邻网格点增量超过阈值的概率之和至多 $9A^{-4}2^{-(1-4\gamma)l}$。当且仅当 $1-4\gamma>0$ 时这个几何上界的无穷和有限；于是选 $0<\gamma<1/4$ 可在统一的高概率事件上控制所有网格的相邻增量，再经连续性给 Hölder 连续模。这里不能由这个四阶界直接取 $\gamma=1/4$；并不是断言布朗运动没有更高的 Hölder 正则性。
 
@@ -5789,7 +5789,7 @@ $$
 
 <div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
 
-共同分位数函数为 $Q$，两个独立样本的经验分位数误差分别在 $\sqrt n,\sqrt m$ 尺度趋于 $B_1/f(Q),B_2/f(Q)$。乘有效尺度的差趋于 $(\sqrt{1-\lambda}B_1-\sqrt\lambda B_2)/f(Q)$。由独立性，分子仍是中心高斯过程且协方差为 $[(1-\lambda)+\lambda]K=K$，故与标准桥同分布。由分位数距离公式与范数的连续性即可得到极限。
+共同分位数函数为 $Q$，两个独立样本的经验分位数误差分别在 $\sqrt n,\sqrt m$ 尺度趋于 $B_1/f(Q),B_2/f(Q)$。乘有效尺度的差趋于 $(\sqrt{1-\lambda}B_1-\sqrt\lambda B_2)/f(Q)$。由独立性，分子仍是中心高斯过程且协方差为 $[(1-\lambda)+\lambda]K=K$，故与标准桥同分布。由分位数距离公式与范数的连续性即可得到极限。只要两样本量均趋无穷，即使比例不收敛，任意子序列中可取比例收敛的子序列，且相应极限同分布，故全序列收敛于同一桥范数极限。
 
 三角不等式与 $a_{n,m}\le\sqrt n,\sqrt m$ 给
 
