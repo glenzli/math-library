@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="478" viewBox="0 0 780 478" role="img" aria-labelledby="title desc">
+<title id="title">Thomae 函数有限点与连续逼近</title>
+<desc id="desc">上图仅显示分母不超过八的二十三个既约有理点函数值，未画出其余有理点及无理点。下图为对应的连续三角形函数最大值 f8；半宽为八分之一。每个三角形高度为既约分母的倒数。两图使用相同坐标尺度。</desc>
+<rect width="780" height="478" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="14" fill="#263548">
+<text x="390" y="29" text-anchor="middle" font-size="18" font-weight="600">稠密的不连续点与连续逐点逼近</text>
+<text x="74" y="52" font-weight="600" fill="#365da6">（a）仅画出既约分母 q ≤ 8 的函数值（23 个点）</text>
+<g stroke="#e2e7ee" stroke-width="1.2"><path d="M74 70H722 M74 134H722 M398 70V198 M74 282H722 M74 346H722 M398 282V410"/></g>
+<g stroke="#263548" stroke-width="1.5" fill="none"><path d="M74 63V198H734 M74 275V410H734"/></g>
+<g fill="#365da6" stroke="white" stroke-width="0.8"><circle cx="74" cy="70" r="3.6"/><circle cx="155" cy="182" r="3.6"/><circle cx="166.571" cy="179.714" r="3.6"/><circle cx="182" cy="176.667" r="3.6"/><circle cx="203.6" cy="172.4" r="3.6"/><circle cx="236" cy="166" r="3.6"/><circle cx="259.143" cy="179.714" r="3.6"/><circle cx="290" cy="155.333" r="3.6"/><circle cx="317" cy="182" r="3.6"/><circle cx="333.2" cy="172.4" r="3.6"/><circle cx="351.714" cy="179.714" r="3.6"/><circle cx="398" cy="134" r="3.6"/><circle cx="444.286" cy="179.714" r="3.6"/><circle cx="462.8" cy="172.4" r="3.6"/><circle cx="479" cy="182" r="3.6"/><circle cx="506" cy="155.333" r="3.6"/><circle cx="536.857" cy="179.714" r="3.6"/><circle cx="560" cy="166" r="3.6"/><circle cx="592.4" cy="172.4" r="3.6"/><circle cx="614" cy="176.667" r="3.6"/><circle cx="629.429" cy="179.714" r="3.6"/><circle cx="641" cy="182" r="3.6"/><circle cx="722" cy="70" r="3.6"/></g>
+<g text-anchor="end"><text x="65" y="75">1</text><text x="65" y="139">1/2</text><text x="65" y="203">0</text><text x="65" y="287">1</text><text x="65" y="351">1/2</text><text x="65" y="415">0</text></g>
+<g text-anchor="middle"><text x="74" y="217">0</text><text x="398" y="217">1/2</text><text x="722" y="217">1</text><text x="74" y="429">0</text><text x="398" y="429">1/2</text><text x="722" y="429">1</text></g>
+<text x="740" y="203">x</text><text x="740" y="415">x</text>
+<text x="74" y="239" fill="#65748b">其余有理点及无理点未绘出；没有连接这些离散样点。</text>
+<text x="74" y="264" font-weight="600" fill="#16766f">（b）连续函数 f₈：半宽 1/8 的三角形函数的逐点最大值</text>
+<polyline points="74,282 146,395.778 155,394 155.771,394.152 166.571,391.714 168.648,392.183 182,388.667 186.418,389.83 203.6,384.4 212.6,387.244 236,378 255.286,385.619 290,367.333 326.45,386.533 333.2,384.4 344.771,388.057 398,346 451.229,388.057 462.8,384.4 469.55,386.533 506,367.333 540.714,385.619 560,378 583.4,387.244 592.4,384.4 609.582,389.83 614,388.667 627.352,392.183 629.429,391.714 640.229,394.152 641,394 650,395.778 722,282" fill="none" stroke="#16766f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="456" fill="#65748b">固定精度时只有有限个高值点；令 n 增大，各三角形的支撑收缩。</text>
+</g>
+</svg>

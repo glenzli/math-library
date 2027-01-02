@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+<title id="title">分别连续不蕴含联合连续的方向反例</title>
+<desc id="desc">左侧为输入平面坐标轴和两条对角线。沿坐标轴函数值为零，沿非零的正对角线为二分之一，沿非零的负对角线为负二分之一，原点函数值为零。虚线对角线在原点断开，三种方向的极限不相等。右侧解释固定坐标与同时改变两坐标的区别。</desc>
+<rect width="760" height="400" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15" fill="#263548">
+<text x="380" y="31" font-size="18" font-weight="600" text-anchor="middle">沿不同方向趋于原点，函数值不同</text>
+<rect x="75" y="70" width="288" height="288" rx="3" fill="#f8fafc" stroke="#e2e7ee"/>
+<g stroke="#a4afbd" stroke-width="1.2"><path d="M147 70V358 M291 70V358 M75 142H363 M75 286H363"/></g>
+<!-- Exact origin (219,214), symmetric x and y scale 144 px/unit. -->
+<g stroke="#263548" stroke-width="1.7" fill="none"><path d="M75 214H382l-7 -4m7 4l-7 4 M219 358V51l-4 7m4 -7l4 7"/></g>
+<g stroke="#365da6" stroke-width="3" stroke-dasharray="7 5"><path d="M75 358L210 223 M228 205L363 70"/></g>
+<g stroke="#16766f" stroke-width="3" stroke-dasharray="7 5"><path d="M75 70L210 205 M228 223L363 358"/></g>
+<circle cx="219" cy="214" r="5.5" fill="#263548" stroke="white" stroke-width="2"/>
+<text x="386" y="205">x</text><text x="230" y="57">y</text>
+<text x="235" y="239" font-size="13">O</text>
+<text x="369" y="88" font-size="14" fill="#365da6">y=x</text><text x="369" y="350" font-size="14" fill="#16766f">y=−x</text>
+<g font-size="15">
+<path d="M437 101h36" stroke="#263548" stroke-width="2"/><text x="484" y="106">坐标轴：F = 0</text>
+<path d="M437 146h36" stroke="#365da6" stroke-width="3" stroke-dasharray="7 5"/><text x="484" y="151" fill="#365da6">y=x，x≠0：F = 1/2</text>
+<path d="M437 191h36" stroke="#16766f" stroke-width="3" stroke-dasharray="7 5"/><text x="484" y="196" fill="#16766f">y=−x，x≠0：F = −1/2</text>
+<circle cx="455" cy="236" r="5.5" fill="#263548"/><text x="484" y="241">F(0,0) = 0</text>
+</g>
+<rect x="426" y="270" width="311" height="71" rx="8" fill="#f0f4f8"/>
+<text x="440" y="296" font-size="14">每条水平、竖直截面连续；</text>
+<text x="440" y="320" font-size="14">但原点处联合极限不存在。</text>
+<text x="219" y="384" font-size="13" text-anchor="middle" fill="#65748b">输入平面（非函数曲面）</text>
+</g>
+</svg>
