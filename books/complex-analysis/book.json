@@ -736,17 +736,17 @@
     {
       "id": "finite-order-malmquist-riccati-differential-equations",
       "file": "145_finite_order_malmquist_riccati_differential_equations.md",
-      "title": "第一百四十五章 有限阶超越亚纯解的 Malmquist 型 Riccati 分类"
+      "title": "第一百四十五章 有限阶超越亚纯解与 Malmquist 型定理"
     },
     {
       "id": "clunie-finite-order-differential-polynomial-growth",
       "file": "146_clunie_finite_order_differential_polynomial_growth.md",
-      "title": "第一百四十六章 有限阶微分多项式的对数导数与 Clunie 型增长引理"
+      "title": "第一百四十六章 高阶对数导数估计与 Clunie 型引理"
     },
     {
       "id": "mohonko-differential-equations-rational-targets-deficiency",
       "file": "147_mohonko_differential_equations_rational_targets_deficiency.md",
-      "title": "第一百四十七章 有理移动目标、微分方程与 Mohon'ko 型亏值限制"
+      "title": "第一百四十七章 微分方程的有理移动目标与 Mohon'ko 型亏值定理"
     },
     {
       "id": "difference-logarithmic-derivative-finite-order-shift",
@@ -756,12 +756,12 @@
     {
       "id": "difference-malmquist-clunie-mohonko-finite-order",
       "file": "149_difference_malmquist_clunie_mohonko_finite_order.md",
-      "title": "第一百四十九章 有限阶差分方程的次数阻碍、Clunie 与 Mohon'ko 判据"
+      "title": "第一百四十九章 有限阶差分方程的 Malmquist、Clunie 与 Mohon'ko 型定理"
     },
     {
       "id": "periodic-entire-fourier-growth-coefficients",
       "file": "150_periodic_entire_fourier_growth_coefficients.md",
-      "title": "第一百五十章 周期整函数的指数频谱与增长"
+      "title": "第一百五十章 周期整函数的 Fourier 展开与增长理论"
     },
     {
       "id": "periodic-meromorphic-linear-characteristic-rationality",
