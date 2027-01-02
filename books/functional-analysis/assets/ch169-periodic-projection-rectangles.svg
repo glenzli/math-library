@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 376" width="800" height="376" role="img" aria-labelledby="title desc">
+<title id="title">交集为空时周期投影仍可非唯一</title>
+<desc id="desc">两个矩形 C0=C2=[0,1]×[-1,1] 和 C1=[2,3]×[-1,1]。闭合投影轨道从(1,y)到(2,y)再到(1,y)，任意纵坐标y保留，固定点构成一条线段。</desc>
+<rect width="800" height="376" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="31" font-size="20" font-weight="600">周期追赶投影：具有相同位移的不同周期轨道</text>
+<rect x="178" y="83" width="116" height="232" fill="#edf4f5" stroke="#92b8c2" stroke-width="1.5"/>
+<rect x="410" y="83" width="116" height="232" fill="#fff1e6" stroke="#d6ad91" stroke-width="1.5"/>
+<path d="M137.400 199.000 L578.200 199.000" stroke="#758590" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M178.000 334.720 L178.000 63.280" stroke="#758590" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="46" y="204" fill="#758590">y=0</text>
+<text x="169" y="86" text-anchor="end">1</text>
+<text x="169" y="319" text-anchor="end">−1</text>
+<text x="178" y="336" text-anchor="middle">0</text>
+<text x="294" y="336" text-anchor="middle">1</text>
+<text x="410" y="336" text-anchor="middle">2</text>
+<text x="526" y="336" text-anchor="middle">3</text>
+<path d="M294.000 315.000 L294.000 83.000" stroke="#17667a" stroke-width="5"/>
+<path d="M294.000 116.667 L410.000 116.667" stroke="#17667a" stroke-width="2.5"/>
+<path d="M347.000 121.667 L359.000 116.667 L347.000 111.667" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M410.000 126.667 L294.000 126.667" stroke="#b35d22" stroke-width="2.5"/>
+<path d="M357.000 121.667 L345.000 126.667 L357.000 131.667" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<circle cx="294" cy="121.667" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="410" cy="121.667" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<path d="M294.000 232.667 L410.000 232.667" stroke="#17667a" stroke-width="2.5"/>
+<path d="M347.000 237.667 L359.000 232.667 L347.000 227.667" fill="none" stroke="#17667a" stroke-width="2.7"/>
+<path d="M410.000 242.667 L294.000 242.667" stroke="#b35d22" stroke-width="2.5"/>
+<path d="M357.000 237.667 L345.000 242.667 L357.000 247.667" fill="none" stroke="#b35d22" stroke-width="2.7"/>
+<circle cx="294" cy="237.667" r="4.3" fill="#17667a" stroke="#fff" stroke-width="1.1"/>
+<circle cx="410" cy="237.667" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<text x="236" y="69" text-anchor="middle" font-weight="600" fill="#17667a">C₀=C₂</text>
+<text x="468" y="69" text-anchor="middle" font-weight="600" fill="#b35d22">C₁</text>
+<text x="561" y="118" font-weight="600" fill="#17667a">固定点线段</text>
+<text x="561" y="146" fill="#17667a">{1} × [−1,1]</text>
+<text x="561" y="193" font-weight="600">Pₕ(x,y) = (1,y)</text>
+<text x="561" y="228" >每个周期的运动长度 = 2</text>
+<text x="561" y="254" >纵坐标 y 保留。</text>
+<text x="38" y="359" font-size="14">两条示例轨道沿水平方向往返；绿色竖线上的每一点均为周期映射的不动点。</text>
+</g></svg>

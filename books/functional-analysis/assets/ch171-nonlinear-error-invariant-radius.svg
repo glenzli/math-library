@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="title desc">
+<title id="title">带持续扰动的非线性标量递推</title>
+<desc id="desc">p=3, c=1/4, e=1/4, D=2。F(d)=d-d²/4+1/4 与对角线在 d=1 相交，F 将区间[0,1]映入自身；对 d>1，有 F(d)&lt;d。此图展示抽象误差上界函数，不是真实扫掠轨迹。</desc>
+<rect width="800" height="420" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#243447" font-size="15" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="31" font-size="20" font-weight="600">非线性递推的平衡半径与不变区间</text>
+<rect x="108.0" y="205.0" width="132" height="132" fill="#e5f1ea"/>
+<path d="M108.000 337.000 L108.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<path d="M108.000 337.000 L372.000 337.000" stroke="#e1e7ea" stroke-width="1"/>
+<text x="108" y="356" text-anchor="middle" font-size="13">0</text>
+<text x="96" y="341" text-anchor="end" font-size="13">0</text>
+<path d="M174.000 337.000 L174.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<path d="M108.000 271.000 L372.000 271.000" stroke="#e1e7ea" stroke-width="1"/>
+<text x="174" y="356" text-anchor="middle" font-size="13">0.5</text>
+<text x="96" y="275" text-anchor="end" font-size="13">0.5</text>
+<path d="M240.000 337.000 L240.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<path d="M108.000 205.000 L372.000 205.000" stroke="#e1e7ea" stroke-width="1"/>
+<text x="240" y="356" text-anchor="middle" font-size="13">1</text>
+<text x="96" y="209" text-anchor="end" font-size="13">1</text>
+<path d="M306.000 337.000 L306.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<path d="M108.000 139.000 L372.000 139.000" stroke="#e1e7ea" stroke-width="1"/>
+<text x="306" y="356" text-anchor="middle" font-size="13">1.5</text>
+<text x="96" y="143" text-anchor="end" font-size="13">1.5</text>
+<path d="M372.000 337.000 L372.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<path d="M108.000 73.000 L372.000 73.000" stroke="#e1e7ea" stroke-width="1"/>
+<text x="372" y="356" text-anchor="middle" font-size="13">2</text>
+<text x="96" y="77" text-anchor="end" font-size="13">2</text>
+<path d="M108.000 337.000 L385.200 337.000" stroke="#65737e" stroke-width="1.4"/>
+<path d="M108.000 337.000 L108.000 59.800" stroke="#65737e" stroke-width="1.4"/>
+<path d="M108.000 337.000 L372.000 73.000" stroke="#7b8793" stroke-width="1.7" stroke-dasharray="5 5"/>
+<path d="M108.000 304.000 L112.125 299.907 L116.250 295.879 L120.375 291.915 L124.500 288.016 L128.625 284.181 L132.750 280.410 L136.875 276.704 L141.000 273.062 L145.125 269.485 L149.250 265.973 L153.375 262.524 L157.500 259.141 L161.625 255.821 L165.750 252.566 L169.875 249.376 L174.000 246.250 L178.125 243.188 L182.250 240.191 L186.375 237.259 L190.500 234.391 L194.625 231.587 L198.750 228.848 L202.875 226.173 L207.000 223.562 L211.125 221.017 L215.250 218.535 L219.375 216.118 L223.500 213.766 L227.625 211.478 L231.750 209.254 L235.875 207.095 L240.000 205.000 L244.125 202.970 L248.250 201.004 L252.375 199.103 L256.500 197.266 L260.625 195.493 L264.750 193.785 L268.875 192.142 L273.000 190.562 L277.125 189.048 L281.250 187.598 L285.375 186.212 L289.500 184.891 L293.625 183.634 L297.750 182.441 L301.875 181.313 L306.000 180.250 L310.125 179.251 L314.250 178.316 L318.375 177.446 L322.500 176.641 L326.625 175.899 L330.750 175.223 L334.875 174.610 L339.000 174.062 L343.125 173.579 L347.250 173.160 L351.375 172.806 L355.500 172.516 L359.625 172.290 L363.750 172.129 L367.875 172.032 L372.000 172.000" stroke="#17667a" stroke-width="3.3" fill="none"/>
+<circle cx="240" cy="205" r="4.3" fill="#b35d22" stroke="#fff" stroke-width="1.1"/>
+<path d="M240.000 337.000 L240.000 205.000 L108.000 205.000" stroke="#b35d22" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+<text x="389" y="342" >dₖ</text>
+<text x="78" y="57" >dₖ₊₁</text>
+<text x="400" y="75" fill="#758590">恒等线</text>
+<text x="400" y="165" fill="#17667a" font-weight="600">F(d) = d − d²/4 + 1/4</text>
+<text x="400" y="204" fill="#b35d22" font-weight="600">交点 d=1 为平衡半径 R。</text>
+<text x="400" y="244" >d ≤ R：F(d) ≤ R。</text>
+<text x="400" y="271" >d > R：F(d) &lt; d。</text>
+<text x="400" y="306" >取 p=3, c=e=1/4, D=2。</text>
+<text x="39" y="397" font-size="14">绿色区域为保证不变区间；曲线为抽象递推上界，并非实际扫掠轨道的误差测量。</text>
+</g></svg>
