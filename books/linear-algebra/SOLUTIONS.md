@@ -9793,7 +9793,7 @@ $$
 
 <div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
 
-**169.5** 若 $\operatorname{rank}A<k$ 或 $\operatorname{rank}B<k$，由矩阵复合的秩不超过任一因子秩，得到 $\operatorname{rank}(AB)<k$。所以至少第 $k$ 个奇异值为零，从而前 $k$ 项乘积为0。从外幂映射考察，秩小于 $k$ 的矩阵使任意 $k$ 个像向量均位于维数不足 $k$ 的子空间，其楔积必零。因此相应的 $k$ 次外幂映射为零。由 $\bigwedge^k(AB)=(\bigwedge^k A)(\bigwedge^k B)$，复合外幂也为零，其算子范数为0；利用 (169.1)，同样得到前 $k$ 个奇异值乘积为零。
+**169.5** 在题设 $1\le k\le n$ 下，若 $\operatorname{rank}A<k$ 或 $\operatorname{rank}B<k$，由矩阵复合的秩不超过任一因子秩，得到 $\operatorname{rank}(AB)<k$。所以至少第 $k$ 个奇异值为零，从而前 $k$ 项乘积为0。从外幂映射考察，秩小于 $k$ 的矩阵使任意 $k$ 个像向量均位于维数不足 $k$ 的子空间，其楔积必零。因此相应的 $k$ 次外幂映射为零。由 $\bigwedge^k(AB)=(\bigwedge^k A)(\bigwedge^k B)$，复合外幂也为零，其算子范数为0；利用 (169.1)，同样得到前 $k$ 个奇异值乘积为零。
 
 </div>
 
@@ -9903,7 +9903,7 @@ $$
 
 <div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
 
-**172.2** 由 (172.2)，平均绝对误差为
+**172.2** 由 (172.2)，平均绝对误差满足
 $$
 \frac1r\sum_i|a_i-b_i|
 \le\frac1{\sqrt r}\|A-B\|_F
