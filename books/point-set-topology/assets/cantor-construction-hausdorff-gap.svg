@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Cantor 集的有限构造与 Hausdorff 距离</title>
+<desc id="figure-description">上方四行依次为完整区间、删去中间开三分之一区间后的两个闭区间、四个和八个闭区间。这是 A0 至 A3 的有限图，不是极限 Cantor 集本身。下方放大 A2 的最左区间[0,1/9]；A3删除开隙(1/27,2/27)，两端点均在极限集，而内部都不在。中点1/18距两个端点各1/54，该值是第二有限阶段到Cantor集的最大距离。红色强调删除的开隙，中点与最近端点的距离由箭头标出。</desc>
+<rect width="840" height="520" rx="12" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="25" y="30" font-size="21" text-anchor="start" fill="#233c4d" font-weight="600">Cantor 集的有限构造与 Hausdorff 距离</text>
+<text x="25" y="54" font-size="14" text-anchor="start" fill="#91a4af">上图：A₀ 至 A₃ 为有限阶段（蓝色闭区间），并非极限集本身。</text>
+<text x="24" y="98" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A0　1 段</text>
+<line x1="142" y1="93" x2="774" y2="93" stroke="#dbe4e8" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="142.0" y1="93" x2="774.0" y2="93" stroke="#267b96" stroke-width="7"/>
+<circle cx="142.0" cy="93" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774.0" cy="93" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="142.0" y1="99" x2="142.0" y2="103" stroke="#91a4af" stroke-width="1.4"/>
+<text x="142.0" y="117" font-size="12" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="774.0" y1="99" x2="774.0" y2="103" stroke="#91a4af" stroke-width="1.4"/>
+<text x="774.0" y="117" font-size="12" text-anchor="middle" fill="#233c4d">1</text>
+<text x="24" y="150" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A1　2 段</text>
+<line x1="142" y1="145" x2="774" y2="145" stroke="#dbe4e8" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="142.0" y1="145" x2="352.66666666666663" y2="145" stroke="#267b96" stroke-width="7"/>
+<circle cx="142.0" cy="145" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="352.66666666666663" cy="145" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="563.3333333333333" y1="145" x2="774.0" y2="145" stroke="#267b96" stroke-width="7"/>
+<circle cx="563.3333333333333" cy="145" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774.0" cy="145" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="142.0" y1="151" x2="142.0" y2="155" stroke="#91a4af" stroke-width="1.4"/>
+<text x="142.0" y="169" font-size="12" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="774.0" y1="151" x2="774.0" y2="155" stroke="#91a4af" stroke-width="1.4"/>
+<text x="774.0" y="169" font-size="12" text-anchor="middle" fill="#233c4d">1</text>
+<text x="24" y="202" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A2　4 段</text>
+<line x1="142" y1="197" x2="774" y2="197" stroke="#dbe4e8" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="142.0" y1="197" x2="212.22222222222223" y2="197" stroke="#267b96" stroke-width="7"/>
+<circle cx="142.0" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="212.22222222222223" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="282.44444444444446" y1="197" x2="352.66666666666663" y2="197" stroke="#267b96" stroke-width="7"/>
+<circle cx="282.44444444444446" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="352.66666666666663" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="563.3333333333333" y1="197" x2="633.5555555555555" y2="197" stroke="#267b96" stroke-width="7"/>
+<circle cx="563.3333333333333" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="633.5555555555555" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="703.7777777777777" y1="197" x2="774.0" y2="197" stroke="#267b96" stroke-width="7"/>
+<circle cx="703.7777777777777" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774.0" cy="197" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="142.0" y1="203" x2="142.0" y2="207" stroke="#91a4af" stroke-width="1.4"/>
+<text x="142.0" y="221" font-size="12" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="774.0" y1="203" x2="774.0" y2="207" stroke="#91a4af" stroke-width="1.4"/>
+<text x="774.0" y="221" font-size="12" text-anchor="middle" fill="#233c4d">1</text>
+<text x="24" y="254" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A3　8 段</text>
+<line x1="142" y1="249" x2="774" y2="249" stroke="#dbe4e8" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="142.0" y1="249" x2="165.4074074074074" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="142.0" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="165.4074074074074" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="188.8148148148148" y1="249" x2="212.22222222222223" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="188.8148148148148" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="212.22222222222223" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="282.44444444444446" y1="249" x2="305.85185185185185" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="282.44444444444446" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="305.85185185185185" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="329.25925925925924" y1="249" x2="352.66666666666663" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="329.25925925925924" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="352.66666666666663" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="563.3333333333333" y1="249" x2="586.7407407407408" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="563.3333333333333" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="586.7407407407408" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="610.148148148148" y1="249" x2="633.5555555555555" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="610.148148148148" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="633.5555555555555" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="703.7777777777777" y1="249" x2="727.1851851851852" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="703.7777777777777" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="727.1851851851852" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="750.5925925925926" y1="249" x2="774.0" y2="249" stroke="#267b96" stroke-width="7"/>
+<circle cx="750.5925925925926" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774.0" cy="249" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="142.0" y1="255" x2="142.0" y2="259" stroke="#91a4af" stroke-width="1.4"/>
+<text x="142.0" y="273" font-size="12" text-anchor="middle" fill="#233c4d">0</text>
+<line x1="774.0" y1="255" x2="774.0" y2="259" stroke="#91a4af" stroke-width="1.4"/>
+<text x="774.0" y="273" font-size="12" text-anchor="middle" fill="#233c4d">1</text>
+<text x="25" y="288" font-size="16" text-anchor="start" fill="#233c4d" font-weight="600">局部放大：A₂ 的最左闭区间 [0,1/9]</text>
+<text x="25" y="329" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A₂</text>
+<line x1="142" y1="325" x2="774" y2="325" stroke="#267b96" stroke-width="7"/>
+<circle cx="142" cy="325" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774" cy="325" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<text x="25" y="381" font-size="15" text-anchor="start" fill="#233c4d" font-weight="600">A₃</text>
+<line x1="142" y1="377" x2="352.66666666666663" y2="377" stroke="#267b96" stroke-width="7"/>
+<line x1="563.3333333333333" y1="377" x2="774" y2="377" stroke="#267b96" stroke-width="7"/>
+<circle cx="142" cy="377" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="774" cy="377" r="3" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="352.66666666666663" cy="377" r="4" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<circle cx="563.3333333333333" cy="377" r="4" fill="#267b96" stroke="#267b96" stroke-width="1.4"/>
+<line x1="352.66666666666663" y1="377" x2="563.3333333333333" y2="377" stroke="#b45e3d" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="458.0" cy="377" r="4" fill="#ffffff" stroke="#b45e3d" stroke-width="1.4"/>
+<text x="458.0" y="360" font-size="14" text-anchor="middle" fill="#b45e3d">被删除的开区间</text>
+<text x="142" y="400" font-size="13" text-anchor="middle" fill="#233c4d">0</text>
+<text x="348.66666666666663" y="400" font-size="13" text-anchor="middle" fill="#233c4d">1/27</text>
+<text x="567.3333333333333" y="400" font-size="13" text-anchor="middle" fill="#233c4d">2/27</text>
+<text x="774" y="400" font-size="13" text-anchor="middle" fill="#233c4d">1/9</text>
+<line x1="352.66666666666663" y1="413" x2="458.0" y2="413" stroke="#b45e3d" stroke-width="1.8"/>
+<line x1="352.66666666666663" y1="408" x2="352.66666666666663" y2="419" stroke="#b45e3d" stroke-width="1.6"/>
+<line x1="458.0" y1="408" x2="458.0" y2="419" stroke="#b45e3d" stroke-width="1.6"/>
+<text x="405.3333333333333" y="437" font-size="14" text-anchor="middle" fill="#b45e3d" font-weight="600">1/54</text>
+<text x="458.0" y="454" font-size="14" text-anchor="middle" fill="#b45e3d">中点 1/18</text>
+<line x1="458.0" y1="382" x2="458.0" y2="409" stroke="#b45e3d" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="25" y="486" font-size="14" text-anchor="start" fill="#233c4d">两个端点均属于极限集 K；开隙中点到 K 的距离为 1/54。</text>
+<text x="25" y="506" font-size="14" text-anchor="start" fill="#233c4d">此距离等于 h(A₂,K)，由所有后续删除间隙中最大者的长度确定。</text>
+</g>
+</svg>
