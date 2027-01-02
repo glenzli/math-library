@@ -4,7 +4,7 @@
 
 ## 138.1 Krasnoselskii–Mann 迭代与 Fejér 能量
 
-令 $C$ 为 Hilbert 空间中的非空闭凸集，$T:C\to C$ 非扩张，并假设 $F=\operatorname{Fix}(T)\ne\varnothing$。从 $x_0\in C$ 出发，选择 $0\le\lambda_k\le1$，定义
+令 $H$ 为实 Hilbert 空间，复 Hilbert 空间可视为实 Hilbert 空间，以下的内积记号在复情形均指原内积的实部。设 $C\subset H$ 非空、闭、凸，$T:C\to C$ 非扩张且 $F=\operatorname{Fix}(T)\ne\varnothing$。取 $x_0\in C$ 及 $0\le\lambda_k\le1$，定义
 $$
 x_{k+1}=(1-\lambda_k)x_k+\lambda_kTx_k .
 $$
@@ -37,7 +37,7 @@ $$
 \frac{\operatorname{dist}(x_0,F)}
 {\sqrt{\sum_{k=0}^{N-1}\lambda_k(1-\lambda_k)}}.}
 $$
-右端通过对 $p\in F$ 取下确界得到。若步长固定 $\lambda\in(0,1)$，残差为 $O(N^{-1/2})$；若 $\sum_{k=0}^\infty\lambda_k(1-\lambda_k)=\infty$，残差趋于零。此为任意满足分母为正的迭代指标处的残差上界，而非仅关于某一平均或子列的估计。该估计不直接给出到不动点集的距离界，因为非扩张映射不一定具有全局误差界 $\operatorname{dist}(x,F)\le C\|x-Tx\|$。
+右端通过对 $p\in F$ 取下确界得到。若步长固定 $\lambda\in(0,1)$，残差为 $O(N^{-1/2})$；若 $\sum_{k=0}^\infty\lambda_k(1-\lambda_k)=\infty$，则残差趋零。该估计不直接给出到不动点集的距离界：实 $\ell^2$ 上的对角算子 $Te_n=(1-1/n)e_n$ 为非扩张线性自映射，且 $F=\{0\}$（每个坐标的乘数均严格小于一）。对每个 $e_n$，有 $\|e_n-Te_n\|=1/n\to0$，但 $\operatorname{dist}(e_n,F)=1$。因此仅由非扩张性不能推出全局误差界 $\operatorname{dist}(x,F)\le C\|x-Tx\|$，即使限制于单位球也不成立。
 
 ## 138.2 在残差趋零条件下的弱收敛
 
@@ -48,7 +48,7 @@ $$
 $$
 沿弱收敛于 $p$ 的子列，该差趋 $-\|p-q\|^2$；沿弱收敛于 $q$ 的子列则趋 $+\|p-q\|^2$。两个子列极限必须相等，故 $p=q$。Hilbert 有界列有弱收敛子列，故至少存在一个弱子列极限。若整个序列不弱收敛于唯一极限 $p$，存在连续线性泛函及一个子列，其泛函值与在 $p$ 处的值相差至少某个正数；该子列又有弱收敛子列，其弱极限仍为 $p$，矛盾。因此整个序列弱收敛到某 $p\in F$。
 
-上述结论一般仅保证弱收敛。若令 $\lambda_k=1$，则上述加权和为零。即使非扩张映射为 $T(x)=-x$（全实线上的等距映射，不动点为零），直接迭代在 $x_0,-x_0$ 之间交替，不能收敛。平均参数 $\lambda_k=1/2$ 则这个例子使一次迭代后即得零点。
+上述结论一般仅保证弱收敛。若完全取消平均、令 $\lambda_k=1$，则加权和为零。即使 $T(x)=-x$（全实线上的等距映射，不动点为零），对任意非零初值 $x_0$，直接迭代也在 $x_0,-x_0$ 之间交替而不收敛；对于零初值则恒为零。固定平均参数 $\lambda_k=\lambda=1/2$ 时，任意初值经一次迭代即得到零点。
 
 ## 138.3 Halpern 锚定迭代及消失残差
 
@@ -90,7 +90,7 @@ $$
 $$
 \limsup_{k\to\infty}\langle a-p,x_{k+1}-p\rangle\le0 .
 $$
-证明：若上极限为正，取收敛于该上极限的标量子列及相应迭代点并再取弱收敛子列；其极限 $q\in F$，内积泛函沿之收敛到 $\langle a-p,q-p\rangle\le0$，矛盾。
+证明：内积序列由迭代点的范数有界性而有界。若上极限为正，则可选取相应迭代点子列使其内积趋于这个正上极限，并从该有界子列再提取弱收敛子列；其弱极限 $q\in F$，内积沿之收敛于 $\langle a-p,q-p\rangle\le0$，矛盾。
 
 令 $b=(1-\alpha_k)(Tx_k-p)$，$c=\alpha_k(a-p)$，则 $x_{k+1}-p=b+c$。展开 $\|b+c\|^2=\|b\|^2+2\langle c,b+c\rangle-\|c\|^2$，舍去最后的非正项并用非扩张性，有
 $$
@@ -107,7 +107,7 @@ $$
 $$
 A_{k+1}-\epsilon\le(1-\alpha_k)(A_k-\epsilon).
 $$
-递推得 $A_N\le\epsilon+\max(0,A_K-\epsilon)\prod_{k=K}^{N-1}(1-\alpha_k)$。由于 $\sum\alpha_k=\infty$ 且 $1-\alpha_k\le e^{-\alpha_k}$，该乘积趋零。令 $\epsilon\downarrow0$，得到 $A_N\to0$，即
+设 $N>K$，由递推不等式得 $A_N\le\epsilon+\max(0,A_K-\epsilon)\prod_{k=K}^{N-1}(1-\alpha_k)$，其中 $\max$ 保证右端递推余量非负。由于 $\alpha_k=1/(k+2)$，乘积可直接计算为 $(K+1)/(N+1)\to0$。故 $\limsup_{N\to\infty}A_N\le\epsilon$；令 $\epsilon\downarrow0$，由 $A_N\ge0$ 得 $A_N\to0$，即
 $$
 \boxed{x_k\to P_Fa\quad\text{于范数}.}
 $$
@@ -117,7 +117,7 @@ $$
 
 <div data-mb-exercise="ch138-ex01">
 
-证明 Mann 迭代的 Fejér 平方下降式和残差单调性，给出末次残差的 $N^{-1/2}$ 上界。
+证明 Mann 迭代的 Fejér 平方下降式和残差单调性，给出末次残差的加权和上界，并说明固定 $\lambda\in(0,1)$ 时为何是 $O(N^{-1/2})$。
 
 </div>
 <div data-mb-exercise="ch138-ex02">

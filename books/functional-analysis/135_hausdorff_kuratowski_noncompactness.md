@@ -14,7 +14,7 @@ $$
 \alpha(A)=\inf\{\delta>0:A\subset\bigcup_{j=1}^N A_j,\;
 \operatorname{diam}A_j\le\delta,\ N<\infty\}.
 $$
-可将各非空覆盖集替换为 $A$ 的子集。约定空集的两个指标均为零。这两个指标对有界集均为有限值，因为一个足够大球或 $A$ 本身即可覆盖。若球半径小于 $r$，球与 $A$ 的交集直径不超过 $2r$；反之，若每个覆盖集直径不超过 $\delta$，从每个非空覆盖集选取一点作为球心，则它包含在半径 $\delta+\epsilon$ 的开球内。因此
+将各覆盖集与 $A$ 相交并舍去空交集，不增大直径；故可假设覆盖集均为 $A$ 的非空子集。约定空集的两个指标均为零。两个指标对有界集均有限，一个足够大球或 $A$ 本身即可覆盖。若 $A$ 由有限个半径 $r$ 的开球覆盖，各球与 $A$ 的交集直径不超过 $2r$，故 $\alpha(A)\le2r$；对所有可行 $r$ 取下确界得 $\alpha(A)\le2\chi(A)$。反之，若有限非空覆盖集的直径均不超过 $\delta$，从每个覆盖集取一点作中心，该覆盖集包含于半径 $\delta+\epsilon$ 的开球内。故 $\chi(A)\le\delta+\epsilon$；令 $\epsilon\downarrow0$ 再对可行 $\delta$ 取下确界，得到
 $$
 \boxed{\chi(A)\le\alpha(A)\le2\chi(A).}
 $$
@@ -32,9 +32,9 @@ $$
 &\beta(A+C)\le\beta(A)+\beta(C),
 \end{aligned}
 $$
-其中 $a$ 为标量、$b$ 为固定向量，$A+C=\{x+y:x\in A,y\in C\}$。前两式来自覆盖的限制及有限覆盖的合并。闭包性质：对于 $\chi$，有限开球覆盖 $A$ 后，闭包含在有限闭球之并，将半径任意略微增大即得开球覆盖；对于 $\alpha$，有限覆盖集分别取闭包，直径不增加，且有限个闭集的并为闭集，故覆盖 $\overline A$。缩放和平移不改变覆盖的结构，距离按因子 $|a|$ 缩放；$a=0$ 时集合退化为一点（空集另行约定），亦得等式。关于 Minkowski 和，将两个有限覆盖中的集合逐对作 Minkowski 和，球半径之和或直径之和确定新的覆盖尺度，再对可用覆盖尺度取下确界得上式。
+其中 $a$ 为标量、$b$ 为固定向量，$A+C=\{x+y:x\in A,y\in C\}$。前两式来自覆盖的限制与合并。对 $\chi$，有限开球覆盖 $A$ 后，$\overline A$ 包含于相应有限闭球之并，将半径任意略微增大即得开球覆盖；反向由单调性得。对 $\alpha$，各覆盖集取闭包不增大直径，且有限个闭集的并为闭集，故仍覆盖 $\overline A$，反向同样由单调性。若 $a\ne0$，由映射 $x\mapsto ax+b$ 及其逆分别将覆盖半径或直径乘以 $|a|$ 及 $1/|a|$，得缩放等式；若 $a=0$，所得集合为空集或单点集，指标均为零。关于 Minkowski 和，若任一集合为空则不等式成立；否则将两个有限覆盖逐对作 Minkowski 和，球覆盖的和包含于半径为两半径之和、中心为两中心之和的球，直径覆盖的和的直径则不超过直径之和。对可行的覆盖尺度取下确界，得到次可加性。
 
-对于 $\alpha$，若映射 $T:A\to Y$ 是 $K$-Lipschitz，则 $\alpha(TA)\le K\alpha(A)$，因为直径在映射下至多扩大 $K$。对于 $\chi$，当 $T:X\to Y$ 在整个空间上 $K$-Lipschitz 时，同样 $\chi(TA)\le K\chi(A)$，取有限个球心的像作为覆盖中心即可。若 $T$ 只定义在 $A$ 或其包含域上，外部球心的像未定义，上述估计的证明不再适用；由与 $\alpha$ 的比较不等式仍可得到 $\chi(TA)\le2K\chi(A)$。这种区别在使用 Hausdorff 指标处理非线性定义域时不可忽略。
+设 $Y$ 为 Banach 空间。对于 $\alpha$，若映射 $T:A\to Y$ 为 $K$-Lipschitz，则将有限直径覆盖与 $A$ 相交后取像，得到 $\alpha(TA)\le K\alpha(A)$。对于 $\chi$，当 $T:X\to Y$ 在整个空间上为 $K$-Lipschitz 时，以有限覆盖球心的像为中心即可得到 $\chi(TA)\le K\chi(A)$（$K=0$ 时像为空集或单点集；$K>0$ 时直接乘覆盖半径）。若 $T$ 仅定义于 $A$ 或其包含域上，外部球心的像未必有定义；由比较不等式仍可得 $\chi(TA)\le\alpha(TA)\le K\alpha(A)\le2K\chi(A)$。
 
 ## 135.3 闭凸包不改变非紧性
 
@@ -69,7 +69,7 @@ $$
 
 令 $T:X\to H$ 为有界线性算子，$H$ 是 Hilbert 空间，$B_X$ 为单位闭球。定义本质范数
 $$
-\|T\|_{\mathrm{ess}}=\inf_{K\ \text{紧}}\|T-K\|.
+\|T\|_{\mathrm{ess}}=\inf_{K:X\to H\ \text{紧线性}}\|T-K\|.
 $$
 对有限维 $F\subset H$，由正交投影 $P_F$ 的最佳逼近性质， $\sup_{\|x\|\le1}\operatorname{dist}(Tx,F)=\|(I-P_F)T\|$。故以有限秩算子 $P_FT$ 逼近，得 $\|T\|_{\mathrm{ess}}\le\chi(TB_X)$。反向，对任意紧 $K$ 有 $TB_X\subset KB_X+(T-K)B_X$，于是
 $$
@@ -81,7 +81,7 @@ $$
 $$
 该论证使用 Hilbert 值域的正交投影，不能据此推出任意 Banach 值域的等号。
 
-例如 $H=\ell^2$，对角算子 $Te_j=c_je_j$，$\sup_j|c_j|<\infty$。保留前 $N$ 个对角元得到有限秩近似，误差界 $\sup_{j>N}|c_j|$；任意紧 $K$ 有 $\|Ke_j\|\to0$（标准正交列弱收敛于零，紧像的任意收敛子列只能收敛于零），所以 $\|T-K\|\ge\limsup_j\|(T-K)e_j\|\ge\limsup_j|c_j|$。因此 $\chi(TB_H)=\limsup_j|c_j|$。特别地，恒等算子在无限维 $\ell^2$ 上的单位球非紧性半径恰为一。
+例如 $H=\ell^2$，有界对角算子 $Te_j=c_je_j$，其中 $\sup_j|c_j|<\infty$。令 $T_N$ 保留前 $N$ 个对角元，则 $\|(T-T_N)x\|^2=\sum_{j>N}|c_j|^2|x_j|^2\le(\sup_{j>N}|c_j|)^2\|x\|^2$，考察各 $e_j$ 得 $\|T-T_N\|=\sup_{j>N}|c_j|$，故本质范数不超过 $\limsup_j|c_j|$。任取紧线性算子 $K$，由 $e_j\rightharpoonup0$ 得 $Ke_j\rightharpoonup0$；若其范数不趋零，则可选范数有正下界的子列，并由紧性取得范数收敛子列，极限必为零，与正下界矛盾。于是 $\|Ke_j\|\to0$，故 $\|T-K\|\ge\limsup_j\|(T-K)e_j\|\ge\limsup_j|c_j|$。由本质范数公式 $\chi(TB_H)=\|T\|_{\mathrm{ess}}=\limsup_j|c_j|$。特别地，无限维 $\ell^2$ 的闭单位球的 Hausdorff 非紧性指标等于一。
 
 ## 习题
 
