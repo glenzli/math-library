@@ -47,7 +47,7 @@ $$
 
 ## 42.3 有限符号核的 Fourier 乘子与精确范数
 
-若 $\nu$ 为符号测度，设加权的对数核 $\mu$ 是有限复或实符号测度。对 $p=2$，使用 Plancherel 定理，得到精确范数：
+若 $\nu$ 为局部有限的实或复测度，并且 $\int_{(0,\infty)}t^{-\gamma}\,d|\nu|(t)<\infty$，则其加权对数核 $\mu$ 为有限实或复测度。对 $p=2$，在复值空间（实测度时也可限制到实值空间）上，使用 Plancherel 定理得到算子范数：
 $$
  \|A_\nu\|_{2,\beta}=
  \sup_{\xi\in\mathbb R}
@@ -98,7 +98,7 @@ $$
 $$
  A_\eta f=\frac1{\log(1/\eta)}\int_\eta^1 f(t\,\cdot)\,\frac{dt}{t}.
 $$
-证明 $\eta\uparrow1$ 时 $A_\eta f\to f$ 对每个固定的 $f$ 成立。在 $p=2$ 时，证明这不是算子范数收敛。
+证明 $\eta\uparrow1$ 时 $A_\eta f\to f$ 在 $L^p(dx/x)$ 范数下对每个固定的 $f$ 成立。在 $p=2$ 时，证明这不是算子范数收敛。
 
 </div>
 

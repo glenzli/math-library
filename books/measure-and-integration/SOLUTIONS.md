@@ -2422,7 +2422,7 @@ $$
 
 <div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
 
-**38.5** 定义 $I_\alpha^{(\varepsilon)}f(x)=\int_{|x-y|\ge\varepsilon}|x-y|^{\alpha-d}f(y)\,dy$。由非负性有 $0\le I_\alpha^{(\varepsilon)}f\le I_\alpha f$，由 (38.2) 得到与截断半径无关的一致上界；当 $\varepsilon\downarrow0$，由单调收敛定理，对每个 $x$ 给极限 $I_\alpha f(x)$。
+**38.5** 定义 $I_\alpha^{(\varepsilon)}f(x)=\int_{|x-y|\ge\varepsilon}|x-y|^{\alpha-d}f(y)\,dy$。由非负性有 $0\le I_\alpha^{(\varepsilon)}f\le I_\alpha f$，由 (38.2) 得到与截断半径无关的一致上界；当 $\varepsilon\downarrow0$，由单调收敛定理，对每个 $x$ 给极限 $I_\alpha f(x)$，因为截断仅遗漏单点 $y=x$ 的极限值，该点在 Lebesgue 测度下为零测集。
 
 但是不能在 $L^{p,1}$ 单位球上得到截断误差的一致收敛到零。取 $p=d/\alpha$，
 $$
