@@ -186,27 +186,27 @@
     {
       "id": "clifford-isotypic-orbits-and-inertia-subgroups",
       "file": "38_clifford_isotypic_orbits_and_inertia_subgroups.md",
-      "title": "第三十八章　Clifford 理论：限制到正规子群后，哪些表示一起出现"
+      "title": "第三十八章　Clifford 理论与惯性群对应"
     },
     {
       "id": "cyclic-quotients-character-extensions-and-alternating-restriction",
       "file": "39_cyclic_quotients_character_extensions_and_alternating_restriction.md",
-      "title": "第三十九章　循环商为何允许表示扩张，指数二又怎样判定分裂"
+      "title": "第三十九章　循环商的表示扩张与指数二限制判据"
     },
     {
       "id": "frobenius-schur-indicators-and-invariant-forms",
       "file": "40_frobenius_schur_indicators_and_invariant_forms.md",
-      "title": "第四十章　Frobenius–Schur 指标：实特征标背后有哪种双线性型"
+      "title": "第四十章　Frobenius–Schur 指标与不变双线性型"
     },
     {
       "id": "real-irreducible-representations-and-antilinear-structures",
       "file": "41_real_irreducible_representations_and_antilinear_structures.md",
-      "title": "第四十一章　从复表示回到实数：共轭两次为什么可能等于负一"
+      "title": "第四十一章　实形式、反线性算子与实不可约表示"
     },
     {
       "id": "frobenius-groups-and-normal-derangement-kernel",
       "file": "42_frobenius_groups_and_normal_derangement_kernel.md",
-      "title": "第四十二章　Frobenius 群：不固定任何点的元素，为什么闭合"
+      "title": "第四十二章　Frobenius 群与正规核定理"
     },
     {
       "id": "frobenius-induced-characters-with-abelian-kernel",
