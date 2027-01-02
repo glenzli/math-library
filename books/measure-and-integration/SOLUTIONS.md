@@ -5178,7 +5178,7 @@ $$
 
 <div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
 
-令 $F$ 为运输成本样本函数，固定 $X_1,\ldots,X_{i-1}$，记
+若 $D=0$，运输成本恒为零，正阈值的尾概率为零。以下设 $D>0$。令 $F$ 为运输成本样本函数，固定 $X_1,\ldots,X_{i-1}$，记
 
 $$
 g_i(z)=\mathbb E_{X_{i+1},\ldots,X_n}F(X_1,\ldots,X_{i-1},z,X_{i+1},\ldots,X_n).
@@ -5191,7 +5191,7 @@ $$
 \le e^{s^2D^{2p}/(8n^2)}.
 $$
 
-用全期望逐层递归得 $\mathbb Ee^{s(F-\mathbb EF)}\le e^{s^2D^{2p}/(8n)}$。对上尾取 Chernoff，最优 $s=4nt/D^{2p}$，得到 $\mathbb P(F-\mathbb EF\ge t)\le e^{-2nt^2/D^{2p}}$；对负差同理。再加两概率，得 $2e^{-2nt^2/D^{2p}}$ 的双侧界。若 $D=0$，函数恒为零，结论按平凡集中理解。
+用全期望逐层递归得 $\mathbb Ee^{s(F-\mathbb EF)}\le e^{s^2D^{2p}/(8n)}$。对上尾取 Chernoff，最优 $s=4nt/D^{2p}$，得到 $\mathbb P(F-\mathbb EF\ge t)\le e^{-2nt^2/D^{2p}}$；对负差同理。再加两概率，得 $2e^{-2nt^2/D^{2p}}$ 的双侧界。
 
 </div>
 
