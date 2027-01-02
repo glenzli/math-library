@@ -81,37 +81,37 @@
     {
       "id": "lp-duality-via-radon-nikodym",
       "file": "14_lp_duality_via_radon_nikodym.md",
-      "title": "第十四章　Lᵖ 对偶：积分权重能表示哪些泛函"
+      "title": "第十四章　Lᵖ 空间的对偶与等距表示"
     },
     {
       "id": "regular-conditional-distributions-on-real-line",
       "file": "15_regular_conditional_distributions_on_real_line.md",
-      "title": "第十五章　条件事件概率为零时，怎样谈一整份分布"
+      "title": "第十五章　实值随机变量的正则条件分布"
     },
     {
       "id": "conditionally-independent-gluing-and-kernel-composition",
       "file": "16_conditionally_independent_gluing_and_kernel_composition.md",
-      "title": "第十六章　只知道两对联合分布，怎样拼成三元联合分布"
+      "title": "第十六章　条件独立黏合与概率核的复合"
     },
     {
       "id": "stieltjes-measures-and-bounded-variation",
       "file": "17_stieltjes_measures_and_bounded_variation.md",
-      "title": "第十七章　给定一条右连续的累计曲线，怎样找回那份测度"
+      "title": "第十七章　Lebesgue–Stieltjes 测度与有界变差函数"
     },
     {
       "id": "singular-measure-derivatives-and-absolute-continuity",
       "file": "18_singular_measure_derivatives_and_absolute_continuity.md",
-      "title": "第十八章　导数几乎处处可读，为什么还可能少算整段增量"
+      "title": "第十八章　奇异测度的微分与绝对连续函数"
     },
     {
       "id": "lusin-continuous-approximation-and-lp-density",
       "file": "19_lusin_continuous_approximation_and_lp_density.md",
-      "title": "第十九章　不连续处可以到处都是，为什么仍能留下大片连续的地方"
+      "title": "第十九章　Lusin 连续近似与紧支撑连续函数的稠密性"
     },
     {
       "id": "measure-algebra-and-vitali-hahn-saks",
       "file": "20_measure_algebra_and_vitali_hahn_saks.md",
-      "title": "第二十章　每个集合都能等到极限，为什么小集合还得到同一份误差预算"
+      "title": "第二十章　完备测度代数与 Vitali–Hahn–Saks 定理"
     },
     {
       "id": "pettis-measurability-bochner-integral-and-variation",
@@ -126,42 +126,42 @@
     {
       "id": "dunford-pettis-weak-compactness-and-uniform-integrability",
       "file": "23_dunford_pettis_weak_compactness_and_uniform_integrability.md",
-      "title": "第二十三章　积分质量不集中，为什么就能取到弱极限"
+      "title": "第二十三章　Dunford–Pettis 定理：一致可积性与弱紧性"
     },
     {
       "id": "superlinear-gauges-and-strict-convex-strong-convergence",
       "file": "24_superlinear_gauges_and_strict_convex_strong_convergence.md",
-      "title": "第二十四章　一个凸积分怎样发现弱极限遗漏的振荡"
+      "title": "第二十四章　de la Vallée Poussin 判据与严格凸积分下的强收敛"
     },
     {
       "id": "kolmogorov-riesz-and-finite-cell-averages",
       "file": "25_kolmogorov_riesz_and_finite_cell_averages.md",
-      "title": "第二十五章　既不逃到远处也不藏进细节，才能取到强极限"
+      "title": "第二十五章　Kolmogorov–Riesz 紧性判据与网格平均"
     },
     {
       "id": "aubin-lions-and-time-translation-compactness",
       "file": "26_aubin_lions_and_time_translation_compactness.md",
-      "title": "第二十六章　只在较弱空间能测时间变化，怎样取到时空强极限"
+      "title": "第二十六章　Aubin–Lions 紧性定理与时间平移"
     },
     {
       "id": "young-measure-compactness-and-dirac-detection",
       "file": "27_young_measure_compactness_and_dirac_detection.md",
-      "title": "第二十七章　弱极限看不见来回摆动，怎样把摆动记成一份概率"
+      "title": "第二十七章　Young 测度的紧性与 Dirac 判据"
     },
     {
       "id": "subcritical-tests-and-concentration-defect-measures",
       "file": "28_subcritical_tests_and_concentration_defect_measures.md",
-      "title": "第二十八章　尖峰只占越来越小的地方，为什么能量还是不会消失"
+      "title": "第二十八章　Young 测度的次临界增长与集中缺陷测度"
     },
     {
       "id": "orlicz-modular-and-luxemburg-norm",
       "file": "29_orlicz_modular_and_luxemburg_norm.md",
-      "title": "第二十九章　比幂次更灵活的可积性，怎样变成一个完备范数"
+      "title": "第二十九章　Orlicz 模量、Luxemburg 范数与 Orlicz 心空间"
     },
     {
       "id": "orlicz-heart-integral-duals-and-singular-parts",
       "file": "30_orlicz_heart_integral_duals_and_singular_parts.md",
-      "title": "第三十章　积分读不全所有线性泛函时，漏掉的是什么"
+      "title": "第三十章　Orlicz 心空间的积分对偶与奇异泛函"
     },
     {
       "id": "decreasing-rearrangement-and-lorentz-spaces",
