@@ -59,7 +59,7 @@ $$
 
 这是 Mehler 表示。若 $X,Y$ 是独立标准正态变量，$e^{-t}X+\sqrt{1-e^{-2t}}Y$ 仍服从标准正态，故 $\int P_tg\,d\gamma=\int g\,d\gamma$。两次 Mehler 算子的复合中，线性系数相乘且两独立噪声的方差相加为 $1-e^{-2(t+s)}$，所以 $P_tP_s=P_{t+s}$。联合高斯向量 $(X,e^{-t}X+\sqrt{1-e^{-2t}}Y)$ 在两坐标交换下分布不变（两者方差相同、协方差矩阵对称交换），由此可知 $P_t$ 关于 $\gamma$ 自伴。其保非负性及保持常数的性质由概率积分得到，再由 Jensen 不等式得各 $L^q$ 收缩性。
 
-对于光滑有界且导数有界的 $g$，可逐项求导 $\partial_x P_tg=e^{-t}P_tg'$。时间方向可对高斯积分求导与分部积分；写 $\alpha=e^{-t}$、$\sigma=\sqrt{1-\alpha^2}$，$t>0$ 时
+对于光滑有界且一二阶导数有界的 $g$，可逐项求导 $\partial_x P_tg=e^{-t}P_tg'$。时间方向可对高斯积分求导与分部积分；写 $\alpha=e^{-t}$、$\sigma=\sqrt{1-\alpha^2}$，$t>0$ 时
 
 $$
 \partial_t P_tg
@@ -155,7 +155,7 @@ $$
 
 <div data-mb-exercise="ch124-ex03">
 
-对正有界的光滑初值严格推导熵耗散式与 Fisher 信息衰减上界，从而证明标准 Gaussian 的对数 Sobolev 常数上界为二。
+对具有统一正下界、有限上界及有界一二阶导数的光滑初值严格推导熵耗散式与 Fisher 信息衰减上界，从而证明标准 Gaussian 的对数 Sobolev 常数上界为二。
 
 </div>
 

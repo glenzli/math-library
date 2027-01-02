@@ -7136,7 +7136,7 @@ $$
 \right)
 $$
 
-（要求两误差均不超过对应半区质量）。若分布左右尾衰减不相同，可以把更多尾误差分配给较重的一侧，从而降低该最大值。对称分布用等分即可获得上一章的量级；不必预设任意分布皆以等分为最优。
+（此处 $0<\varepsilon_-,\varepsilon_+<1/2$，确保中心两半区非空）。若分布左右尾衰减不相同，可以把更多尾误差分配给较重的一侧，从而降低该最大值。对称分布用等分即可获得上一章的量级；不必预设任意分布皆以等分为最优。
 
 </div>
 
@@ -7175,7 +7175,7 @@ $$
 
 <div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
 
-若 $a\le f\le b$，对预解极小点 $v$ 作截断 $\tilde v=\max(a,\min(v,b))$，每点离 $f$ 的距离不增加，同时 $|\tilde v'|\le|v'|$ 几乎处处，故整个极小目标不增。由严格凸极小问题的唯一性，$v=\tilde v$ 几乎处处，即 $J_\lambda$ 保留区间约束。有限次迭代仍保留，且满足区间约束的函数集合在 $L^2$ 中闭，所以由 $J_{t/n}^n\to P_t$ 强收敛传递约束。取 $a,b$ 为原函数本质上下界即振幅不增。
+若 $a\le f\le b$，对预解极小点 $v$ 作截断 $\tilde v=\max(a,\min(v,b))$，每点离 $f$ 的距离不增加，同时 $|\tilde v'|\le|v'|$ 几乎处处，故整个极小目标不增。由严格凸极小问题的唯一性，$v=\tilde v$ 几乎处处，即 $J_\lambda$ 保留区间约束。有限次迭代仍保留，且满足区间约束的函数集合在 $L^2$ 中闭，所以对 $t>0$ 由 $J_{t/n}^n\to P_t$ 强收敛传递约束；$t=0$ 为恒等算子。取 $a,b$ 为原函数本质上下界即振幅不增。
 
 此外常函数 $1$ 的形式能量为零；由形式表示，$1\in D(A)$、$A1=0$。所以 $P_t1=1$，由自伴性，$\mu(P_tf)=\langle P_tf,1\rangle=\langle f,P_t1\rangle=\mu f$。
 
@@ -7462,7 +7462,7 @@ $$
 
 <div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
 
-若 $B(t)\le Ct^{-d/2}$ 对 $0<t\le1$，在计数界中令 $t=1/\lambda$（$\lambda\ge1$），得 $N_A(\lambda)\le eC\lambda^{d/2}$。若本征值按重数排列，则 $j\le N_A(\lambda_j)$，给大 $j$ 的下界 $\lambda_j\ge c j^{2/d}$。若 $B(t)\le C_0e^{C_1t^{-\delta}}$，则 $\log N_A(\lambda)\le\log C_0+t\lambda+C_1t^{-\delta}$ 对非零计数成立。函数 $g(t)=t\lambda+C_1t^{-\delta}$ 的导数为 $\lambda-\delta C_1t^{-(\delta+1)}$，二阶导数正，故充分大 $\lambda$ 时最小点在 $0<t\le1$ 内的 $t_*=(\delta C_1/\lambda)^{1/(1+\delta)}$。代入得
+若 $B(t)\le Ct^{-d/2}$ 对 $0<t\le1$，在计数界中令 $t=1/\lambda$（$\lambda\ge1$），得 $N_A(\lambda)\le eC\lambda^{d/2}$。若本征值按重数排列，则 $j\le N_A(\lambda_j)$，给大 $j$ 的下界 $\lambda_j\ge c j^{2/d}$。若 $B(t)\le C_0e^{C_1t^{-\delta}}$，其中 $C_0,C_1,\delta>0$，则 $\log N_A(\lambda)\le\log C_0+t\lambda+C_1t^{-\delta}$ 对非零计数成立。函数 $g(t)=t\lambda+C_1t^{-\delta}$ 的导数为 $\lambda-\delta C_1t^{-(\delta+1)}$，二阶导数正，故充分大 $\lambda$ 时最小点在 $0<t\le1$ 内的 $t_*=(\delta C_1/\lambda)^{1/(1+\delta)}$。代入得
 
 $$
 g(t_*)=[(\delta C_1)^{1/(1+\delta)}+C_1(\delta C_1)^{-\delta/(1+\delta)}]\lambda^{\delta/(1+\delta)}.

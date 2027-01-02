@@ -76,7 +76,7 @@ $$
 若有上一章次指数型半群范数估计形式
 
 $$
-B(t)\le C_0 e^{C_1 t^{-\delta}},\quad 0<t\le1,\quad \delta>0,
+B(t)\le C_0 e^{C_1 t^{-\delta}},\quad 0<t\le1,\quad C_0,C_1,\delta>0,
 $$
 
 则
