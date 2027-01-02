@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 485" role="img" aria-labelledby="title desc">
+<title id="title">Floater–Hormann 分母的三个符号组</title>
+<desc id="desc">等距实节点0至8，d=2，求值x=9/2。左组块0、1、2交替且模递增，净和152/315为正；跨越间隙块3、4同为8/3，净和16/3正；右组块5、6交替且模递减，净和16/35正。三个净和同号，总分母1976/315正。</desc>
+<rect x="1" y="1" width="766" height="483" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="28" text-anchor="middle" font-size="19" font-weight="600">Floater–Hormann 分母：三组净符号相同</text>
+<text x="132" y="52" font-size="13">节点 xⱼ = j，d = 2，求值 x = 9/2</text>
+<path d="M132 88H516" stroke="#91a3b1"/><circle cx="132" cy="88" r="3.5" fill="#26394a"/><text x="132" y="77" text-anchor="middle">0</text><circle cx="180" cy="88" r="3.5" fill="#26394a"/><text x="180" y="77" text-anchor="middle">1</text><circle cx="228" cy="88" r="3.5" fill="#26394a"/><text x="228" y="77" text-anchor="middle">2</text><circle cx="276" cy="88" r="3.5" fill="#26394a"/><text x="276" y="77" text-anchor="middle">3</text><circle cx="324" cy="88" r="3.5" fill="#26394a"/><text x="324" y="77" text-anchor="middle">4</text><circle cx="372" cy="88" r="3.5" fill="#26394a"/><text x="372" y="77" text-anchor="middle">5</text><circle cx="420" cy="88" r="3.5" fill="#26394a"/><text x="420" y="77" text-anchor="middle">6</text><circle cx="468" cy="88" r="3.5" fill="#26394a"/><text x="468" y="77" text-anchor="middle">7</text><circle cx="516" cy="88" r="3.5" fill="#26394a"/><text x="516" y="77" text-anchor="middle">8</text>
+<rect x="16" y="103" width="736" height="104" rx="5" fill="#f0f4f7"/>
+<rect x="16" y="214" width="736" height="67" rx="5" fill="#eaf4f3"/>
+<rect x="16" y="288" width="736" height="67" rx="5" fill="#f0f4f7"/>
+<path d="M348 85V361" stroke="#657d95" stroke-dasharray="4 4" stroke-width="1.5"/>
+<text x="348" y="99" text-anchor="middle" fill="#657d95">x</text>
+<text x="32" y="157" font-weight="600">左组</text>
+<text x="32" y="248" font-weight="600">中组</text>
+<text x="32" y="322" font-weight="600">右组</text>
+<text x="566" y="77" font-weight="600">λᵢ(x)</text>
+<text x="101" y="128" text-anchor="end">i = 0</text><path d="M132 123H228" stroke="#267e85" stroke-width="3.3"/><circle cx="132" cy="123" r="4.5" fill="#267e85"/><circle cx="180" cy="123" r="4.5" fill="#267e85"/><circle cx="228" cy="123" r="4.5" fill="#267e85"/><text x="566" y="128" fill="#267e85">8/315</text><text x="101" y="165" text-anchor="end">i = 1</text><path d="M180 160H276" stroke="#9a623e" stroke-width="3.3"/><circle cx="180" cy="160" r="4.5" fill="#9a623e"/><circle cx="228" cy="160" r="4.5" fill="#9a623e"/><circle cx="276" cy="160" r="4.5" fill="#9a623e"/><text x="566" y="165" fill="#9a623e">−8/105</text><text x="101" y="202" text-anchor="end">i = 2</text><path d="M228 197H324" stroke="#267e85" stroke-width="3.3"/><circle cx="228" cy="197" r="4.5" fill="#267e85"/><circle cx="276" cy="197" r="4.5" fill="#267e85"/><circle cx="324" cy="197" r="4.5" fill="#267e85"/><text x="566" y="202" fill="#267e85">8/15</text><text x="101" y="239" text-anchor="end">i = 3</text><path d="M276 234H372" stroke="#267e85" stroke-width="3.3"/><circle cx="276" cy="234" r="4.5" fill="#267e85"/><circle cx="324" cy="234" r="4.5" fill="#267e85"/><circle cx="372" cy="234" r="4.5" fill="#267e85"/><text x="566" y="239" fill="#267e85">8/3</text><text x="101" y="276" text-anchor="end">i = 4</text><path d="M324 271H420" stroke="#267e85" stroke-width="3.3"/><circle cx="324" cy="271" r="4.5" fill="#267e85"/><circle cx="372" cy="271" r="4.5" fill="#267e85"/><circle cx="420" cy="271" r="4.5" fill="#267e85"/><text x="566" y="276" fill="#267e85">8/3</text><text x="101" y="313" text-anchor="end">i = 5</text><path d="M372 308H468" stroke="#267e85" stroke-width="3.3"/><circle cx="372" cy="308" r="4.5" fill="#267e85"/><circle cx="420" cy="308" r="4.5" fill="#267e85"/><circle cx="468" cy="308" r="4.5" fill="#267e85"/><text x="566" y="313" fill="#267e85">8/15</text><text x="101" y="350" text-anchor="end">i = 6</text><path d="M420 345H516" stroke="#9a623e" stroke-width="3.3"/><circle cx="420" cy="345" r="4.5" fill="#9a623e"/><circle cx="468" cy="345" r="4.5" fill="#9a623e"/><circle cx="516" cy="345" r="4.5" fill="#9a623e"/><text x="566" y="350" fill="#9a623e">−8/105</text>
+<g fill="#267e85" text-anchor="end" font-size="13">
+<text x="736" y="167">组和 152/315</text>
+<text x="736" y="252">组和 16/3</text>
+<text x="736" y="326">组和 16/35</text>
+</g>
+<rect x="84" y="378" width="600" height="82" rx="5" fill="#edf5f4"/>
+<text x="384" y="402" text-anchor="middle" font-size="16" font-weight="600" fill="#267e85">D(x) = 152/315 + 16/3 + 16/35 = 1976/315 &gt; 0</text>
+<text x="384" y="427" text-anchor="middle">左侧交替递增，中间同号，右侧交替递减。</text>
+<text x="384" y="447" text-anchor="middle">负项存在，但三个组和的符号相同。</text>
+</g></svg>

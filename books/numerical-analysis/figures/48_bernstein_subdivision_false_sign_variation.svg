@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 455" role="img" aria-labelledby="title desc">
+<title id="title">Bernstein 系数两次变号但细分后证明无实根</title>
+<desc id="desc">p(t)=(t−1/2)²+1/16，初始控制值5/16,−3/16,5/16产生两次变号；实际二次曲线恒正。按中点细分，左控制值5/16,1/16,1/16，右控制值1/16,1/16,5/16，均为正，开子区间无根，分割点1/16非零。</desc>
+<rect x="1" y="1" width="766" height="453" rx="9" fill="#fff" stroke="#dce4eb"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#26394a">
+<text x="384" y="28" text-anchor="middle" font-size="19" font-weight="600">Bernstein 细分：两次变号未必对应两个根</text>
+<text x="215" y="56" text-anchor="middle" font-weight="600">原区间：变号数 2</text>
+<text x="553" y="56" text-anchor="middle" font-weight="600">中点细分：两侧变号数均为 0</text>
+<rect x="60" y="80" width="310" height="278" fill="#f6f8f9" rx="4"/>
+<rect x="398" y="80" width="310" height="278" fill="#f6f8f9" rx="4"/>
+<path d="M60 268H370 M398 268H708" stroke="#657d95" stroke-width="1.1"/>
+<text x="64" y="262" text-anchor="end">0</text>
+<text x="402" y="262" text-anchor="end">0</text>
+<path d="M215 86V349 M553 86V349" stroke="#a0afb9" stroke-dasharray="4 5"/>
+<polyline points="72,128 215,352 358,128" fill="none" stroke="#9a623e" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M72 128Q215 352 358 128" fill="none" stroke="#267e85" stroke-width="3"/>
+<circle cx="72" cy="128" r="4.7" fill="#9a623e" stroke="#fff" stroke-width="1"/><circle cx="215" cy="352" r="4.7" fill="#9a623e" stroke="#fff" stroke-width="1"/><circle cx="358" cy="128" r="4.7" fill="#9a623e" stroke="#fff" stroke-width="1"/>
+<polyline points="410,128 481.5,240 553,240" fill="none" stroke="#657d95" stroke-width="2.2" stroke-dasharray="6 4"/>
+<polyline points="553,240 624.5,240 696,128" fill="none" stroke="#657d95" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M410 128Q481.5 240 553 240 M553 240Q624.5 240 696 128" fill="none" stroke="#267e85" stroke-width="3"/>
+<circle cx="410" cy="128" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/><circle cx="481.5" cy="240" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/><circle cx="553" cy="240" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/><circle cx="553" cy="240" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/><circle cx="624.5" cy="240" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/><circle cx="696" cy="128" r="4.7" fill="#657d95" stroke="#fff" stroke-width="1"/>
+<text x="77" y="119" fill="#9a623e">5/16</text>
+<text x="353" y="119" text-anchor="end" fill="#9a623e">5/16</text>
+<text x="205" y="344" text-anchor="end" fill="#9a623e">−3/16</text>
+<text x="415" y="119" fill="#657d95">5/16</text>
+<text x="691" y="119" text-anchor="end" fill="#657d95">5/16</text>
+<text x="553" y="259" text-anchor="middle" fill="#657d95">1/16</text>
+<text x="963/2" y="231" text-anchor="middle" fill="#657d95">1/16</text>
+<text x="1249/2" y="231" text-anchor="middle" fill="#657d95">1/16</text>
+<g text-anchor="middle">
+<text x="72" y="378">0</text><text x="215" y="378">1/2</text><text x="358" y="378">1</text>
+<text x="410" y="378">0</text><text x="553" y="378">1/2</text><text x="696" y="378">1</text>
+</g>
+<path d="M96 402H130" stroke="#267e85" stroke-width="3"/><text x="138" y="407">真实曲线 p(t)</text>
+<path d="M280 402H314" stroke="#9a623e" stroke-width="2.2" stroke-dasharray="6 4"/><text x="322" y="407">原控制多边形</text>
+<path d="M498 402H532" stroke="#657d95" stroke-width="2.2" stroke-dasharray="6 4"/><text x="540" y="407">细分控制多边形</text>
+<text x="384" y="438" text-anchor="middle">取 ε=1/16；真实曲线不变，控制系数经细分全部为正。</text>
+</g></svg>
