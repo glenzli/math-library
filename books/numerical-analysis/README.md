@@ -41,14 +41,14 @@
 29. [任意节点差分的矩条件与超收敛](29_arbitrary_node_derivative_weights_and_superconvergence.md)
 30. [有界噪声中心差分的极小极大误差与步长](30_noisy_central_differences_and_sharp_minimax_steps.md)
 
-31. [割线法为何超线性，试位法为何会卡在一端](31_secant_convergence_and_false_position_stagnation.md)
-32. [逆插值提出试点，二分预算守住最坏情形](32_inverse_interpolation_and_certified_bisection_budgets.md)
+31. [割线法的超线性收敛与试位法的端点停滞](31_secant_convergence_and_false_position_stagnation.md)
+32. [逆插值与二分求值预算](32_inverse_interpolation_and_certified_bisection_budgets.md)
 
-33. [用三个迭代值消去线性误差：Aitken 加速](33_aitken_differences_and_perturbation_guards.md)
-34. [Steffensen：不求导数的局部二阶校正](34_steffensen_derivative_free_steps_and_inexact_values.md)
+33. [Aitken 加速及读数扰动](33_aitken_differences_and_perturbation_guards.md)
+34. [Steffensen 法及函数值扰动](34_steffensen_derivative_free_steps_and_inexact_values.md)
 
-35. [重根附近：Newton 的误差为何只线性下降](35_multiple_root_newton_corrections_and_perturbation.md)
-36. [Halley 步：三阶局部修正与分母保护](36_halley_cubic_error_and_safeguarded_steps.md)
+35. [重根的 Newton 校正与扰动](35_multiple_root_newton_corrections_and_perturbation.md)
+36. [Halley 法的三阶收敛与分母保护](36_halley_cubic_error_and_safeguarded_steps.md)
 37. [区间 Newton：抓住所有根，再证明其中一定有根](37_interval_newton_and_certified_scalar_roots.md)
 38. [残差小还不够：用收缩证明非线性方程组有解](38_residual_contraction_certificates_for_nonlinear_systems.md)
 39. [当正向递推偏离目标，反着算为什么能找回小解](39_recessive_recurrences_and_miller_backward_normalization.md)

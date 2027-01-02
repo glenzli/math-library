@@ -166,32 +166,32 @@
     {
       "id": "secant-convergence-and-false-position-stagnation",
       "file": "31_secant_convergence_and_false_position_stagnation.md",
-      "title": "第三十一章　割线法为何超线性，试位法为何会卡在一端"
+      "title": "第三十一章　割线法的超线性收敛与试位法的端点停滞"
     },
     {
       "id": "inverse-interpolation-and-certified-bisection-budgets",
       "file": "32_inverse_interpolation_and_certified_bisection_budgets.md",
-      "title": "第三十二章　逆插值提出试点，二分预算守住最坏情形"
+      "title": "第三十二章　逆插值与二分求值预算"
     },
     {
       "id": "aitken-differences-and-perturbation-guards",
       "file": "33_aitken_differences_and_perturbation_guards.md",
-      "title": "第三十三章　用三个迭代值消去线性误差：Aitken 加速"
+      "title": "第三十三章　Aitken 加速及读数扰动"
     },
     {
       "id": "steffensen-derivative-free-steps-and-inexact-values",
       "file": "34_steffensen_derivative_free_steps_and_inexact_values.md",
-      "title": "第三十四章　Steffensen：不求导数的局部二阶校正"
+      "title": "第三十四章　Steffensen 法及函数值扰动"
     },
     {
       "id": "multiple-root-newton-corrections-and-perturbation",
       "file": "35_multiple_root_newton_corrections_and_perturbation.md",
-      "title": "第三十五章　重根附近：Newton 的误差为何只线性下降"
+      "title": "第三十五章　重根的 Newton 校正与扰动"
     },
     {
       "id": "halley-cubic-error-and-safeguarded-steps",
       "file": "36_halley_cubic_error_and_safeguarded_steps.md",
-      "title": "第三十六章　Halley 步：三阶局部修正与分母保护"
+      "title": "第三十六章　Halley 法的三阶收敛与分母保护"
     },
     {
       "id": "interval-newton-and-certified-scalar-roots",
