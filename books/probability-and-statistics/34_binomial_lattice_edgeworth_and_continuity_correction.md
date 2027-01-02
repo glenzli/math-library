@@ -15,7 +15,7 @@ $$
 $$
 常数可依赖 $A,\eta$，不依赖 $n,p,k$。
 
-**证明。** 写 $q=k/n$、$u=q-p=\sigma z_k/\sqrt n$。由带 $O(1/m)$ 对数余项的 Stirling 公式，因 $k$、$n-k$ 均与 $n$ 同阶，二项分布的概率质量为
+**证明。** 写 $q=k/n$、$u=q-p=\sigma z_k/\sqrt n$。由带 $O(1/m)$ 对数余项的 Stirling 公式（正整数处为 $\log(m!)=(m+1/2)\log m-m+\tfrac12\log(2\pi)+O(m^{-1})$，见 NIST DLMF 5.11.1 的正实参数展开），因 $k$、$n-k$ 均与 $n$ 同阶，二项分布的概率质量为
 $$
  \frac{e^{-nD(q\Vert p)}}{\sqrt{2\pi n q(1-q)}}[1+O(n^{-1})],
 $$
@@ -74,7 +74,7 @@ $$
 
 <div data-mb-exercise="ch34-ex03">
 
-**练习 34.3。** 当 $np$ 是整数时，取 $k_+=np+\ell_n$ 与 $k_-=np-\ell_n$，其中正整数 $\ell_n$ 满足 $z=\ell_n\Delta\to c>0$。由（34.1）求 $\sqrt n[\Pr(K_n=k_+)/\Pr(K_n=k_-)-1]$ 的极限。
+**练习 34.3。** 固定有理数 $p\in(0,1)$，沿 $np$ 为整数的正整数样本量子列，取 $k_+=np+\ell_n$ 与 $k_-=np-\ell_n$，其中正整数 $\ell_n$ 满足 $z=\ell_n\Delta\to c>0$。由（34.1）求 $\sqrt n[\Pr(K_n=k_+)/\Pr(K_n=k_-)-1]$ 的极限。
 
 </div>
 
