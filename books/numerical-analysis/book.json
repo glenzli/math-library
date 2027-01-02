@@ -316,32 +316,32 @@
     {
       "id": "componentwise-backward-error-for-linear-systems",
       "file": "61_componentwise_backward_error_for_linear_systems.md",
-      "title": "第六十一章　线性方程组的分量后向误差证书"
+      "title": "第六十一章　线性方程组的分量后向误差"
     },
     {
       "id": "iterative-refinement-contraction-and-residual-accuracy",
       "file": "62_iterative_refinement_contraction_and_residual_accuracy.md",
-      "title": "第六十二章　迭代修正的收缩证书与残差精度"
+      "title": "第六十二章　迭代修正与后验误差界"
     },
     {
       "id": "skeel-componentwise-condition-numbers-and-scaling",
       "file": "63_skeel_componentwise_condition_numbers_and_scaling.md",
-      "title": "第六十三章　Skeel 分量条件数与行尺度不变性"
+      "title": "第六十三章　Skeel 条件数与分量扰动"
     },
     {
       "id": "weighted-max-norm-contraction-and-vector-error-bounds",
       "file": "64_weighted_max_norm_contraction_and_vector_error_bounds.md",
-      "title": "第六十四章　加权最大范数下的收缩与向量误差包围"
+      "title": "第六十四章　加权最大范数与分量误差界"
     },
     {
       "id": "interval-linear-systems-and-residual-inclusions",
       "file": "65_interval_linear_systems_and_residual_inclusions.md",
-      "title": "第六十五章　区间线性系统的残差包围与统一可逆性"
+      "title": "第六十五章　区间线性系统的统一可逆性与误差界"
     },
     {
       "id": "nonlinear-krawczyk-boxes-and-radius-certificates",
       "file": "66_nonlinear_krawczyk_boxes_and_radius_certificates.md",
-      "title": "第六十六章　非线性 Krawczyk 箱与半径多项式证书"
+      "title": "第六十六章　非线性 Krawczyk 箱与半径多项式"
     },
     {
       "id": "poincare-miranda-face-sign-existence-certificates",

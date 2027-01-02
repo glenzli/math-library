@@ -3257,7 +3257,7 @@ $$
 
 <div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
 
-**解答。** 若扰动后的方程成立，则 $\Delta A\widehat x-\Delta b=r$，逐行应用三角不等式可得 $|r_i|\le\eta(E|\widehat x|+f)_i=\eta d_i$。反之，若不等式成立，对 $d_i=0$，$r_i=0$，直接取该行扰动为零。对 $d_i>0$，设 $\gamma_i=r_i/d_i$，令 $\Delta b_i=-\gamma_i f_i$；当 $\widehat x_j\ne0$ 时，取 $\Delta A_{ij}=\gamma_iE_{ij}\overline{\widehat x_j}/|\widehat x_j|$，否则取零。因为 $\overline{\widehat x_j}\widehat x_j/|\widehat x_j|=|\widehat x_j|$，有
+**习题 61.1 解。** 若扰动后的方程成立，则 $\Delta A\widehat x-\Delta b=r$，逐行应用三角不等式可得 $|r_i|\le\eta(E|\widehat x|+f)_i=\eta d_i$。反之，若不等式成立，对 $d_i=0$，$r_i=0$，直接取该行扰动为零。对 $d_i>0$，设 $\gamma_i=r_i/d_i$，令 $\Delta b_i=-\gamma_i f_i$；当 $\widehat x_j\ne0$ 时，取 $\Delta A_{ij}=\gamma_iE_{ij}\overline{\widehat x_j}/|\widehat x_j|$，否则取零。因为 $\overline{\widehat x_j}\widehat x_j/|\widehat x_j|=|\widehat x_j|$，有
 
 $$
 (\Delta A\widehat x-\Delta b)_i=\gamma_i(E|\widehat x|+f)_i=r_i.
@@ -3269,7 +3269,7 @@ $$
 
 <div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
 
-**解答。** 计算矩阵向量乘积可得 $A\widehat x=(1/2,11/2)^\top$，故 $r=(1/2,-1/2)^\top$。分母向量为 $|A||\widehat x|+|b|=(9/2,21/2)^\top$，因此
+**习题 61.2 解。** 计算矩阵向量乘积可得 $A\widehat x=(1/2,11/2)^\top$，故 $r=(1/2,-1/2)^\top$。分母向量为 $|A||\widehat x|+|b|=(9/2,21/2)^\top$，因此
 
 $$
 \eta_*=\max\{1/9,1/21\}=1/9.
@@ -3288,7 +3288,7 @@ $$
 
 <div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
 
-**解答。** 非奇异对角行缩放 $D$ 后，$r'=D r$、$|DA||\widehat x|+|Db|=|D|(|A||\widehat x|+|b|)$。由于所有 $|D_{ii}|>0$，同一行的分子分母同比缩放，零比值约定也不变。再设变量缩放 $x=S y$，候选 $\widehat y=S^{-1}\widehat x$，新方程为 $(AS)y=b$。此时 $r'=b-AS\widehat y=r$，且对每个 $i$，
+**习题 61.3 解。** 非奇异对角行缩放 $D$ 后，$r'=D r$、$|DA||\widehat x|+|Db|=|D|(|A||\widehat x|+|b|)$。由于所有 $|D_{ii}|>0$，同一行的分子分母同比缩放，零比值约定也不变。再设变量缩放 $x=S y$，候选 $\widehat y=S^{-1}\widehat x$，新方程为 $(AS)y=b$。此时 $r'=b-AS\widehat y=r$，且对每个 $i$，
 
 $$
 \sum_j|A_{ij}S_{jj}||\widehat x_j/S_{jj}|=\sum_j |A_{ij}||\widehat x_j|.
@@ -3300,7 +3300,7 @@ $$
 
 <div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
 
-**解答。** 真实解为 $x_*=(1,1)^\top$，残差 $r=(0,\varepsilon)^\top$，因此 $\|r\|_\infty=\varepsilon$。相对分量模型下，分母为 $(2,\varepsilon)^\top$，故 $\eta_*=1$。实际相对前向误差为
+**习题 61.4 解。** 真实解为 $x_*=(1,1)^\top$，残差 $r=(0,\varepsilon)^\top$，因此 $\|r\|_\infty=\varepsilon$。相对分量模型下，分母为 $(2,\varepsilon)^\top$，故 $\eta_*=1$。实际相对前向误差为
 
 $$
 \frac{\|\widehat x-x_*\|_\infty}{\|x_*\|_\infty}=1.
@@ -3312,7 +3312,7 @@ $$
 
 <div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
 
-**解答。** 置 $u=\|\widehat x-x_*\|_\infty$、$v=\|x_*\|_\infty>0$。由后向证书，$\|r\|_\infty\le\eta_*(\|A\|_\infty\|\widehat x\|_\infty+\|b\|_\infty)$，且 $\|\widehat x\|_\infty\le u+v$、$\|b\|_\infty\le\|A\|_\infty v$。所以
+**习题 61.5 解。** 置 $u=\|\widehat x-x_*\|_\infty$、$v=\|x_*\|_\infty>0$。由后向证书，$\|r\|_\infty\le\eta_*(\|A\|_\infty\|\widehat x\|_\infty+\|b\|_\infty)$，且 $\|\widehat x\|_\infty\le u+v$、$\|b\|_\infty\le\|A\|_\infty v$。所以
 
 $$
 u\le\|A^{-1}\|_\infty\|r\|_\infty
@@ -3333,7 +3333,7 @@ $$
 
 <div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
 
-**解答。** 因 $A x_*=b$，有 $r_k=A(x_*-x_k)=Ae_k$。更新 $x_{k+1}=x_k+Br_k$ 给
+**习题 62.1 解。** 因 $A x_*=b$，有 $r_k=A(x_*-x_k)=Ae_k$。更新 $x_{k+1}=x_k+Br_k$ 给
 
 $$
 e_{k+1}=x_*-x_{k+1}=e_k-Br_k=(I-BA)e_k.
@@ -3345,7 +3345,7 @@ $$
 
 <div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
 
-**解答。** 真解为 $x_*=(1,1)^\top$。计算 $BA=\operatorname{diag}(9/10,9/10)$，故 $q=\|I-BA\|_\infty=1/10$。初始残差 $r_0=b$，第一轮校正 $Br_0=(9/10,9/10)^\top$，因 $x_0=0$，它就是 $x_1$。精确误差满足
+**习题 62.2 解。** 真解为 $x_*=(1,1)^\top$。计算 $BA=\operatorname{diag}(9/10,9/10)$，故 $q=\|I-BA\|_\infty=1/10$。初始残差 $r_0=b$，第一轮校正 $Br_0=(9/10,9/10)^\top$，因 $x_0=0$，它就是 $x_1$。精确误差满足
 
 $$
 e_k=(I-BA)^k e_0=10^{-k}(1,1)^\top,\qquad
@@ -3358,7 +3358,7 @@ $$
 
 <div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
 
-**解答。** 设 $T=A^{-1}\Delta A$，则 $\|T\|\le1/5$ 且 $A+\Delta A=A(I+T)$。Neumann 级数使 $I+T$ 可逆，$\|(I+T)^{-1}\|\le1/(1-\|T\|)\le5/4$。由 $BA=(I+T)^{-1}$，
+**习题 62.3 解。** 设 $T=A^{-1}\Delta A$，则 $\|T\|\le1/5$ 且 $A+\Delta A=A(I+T)$。Neumann 级数使 $I+T$ 可逆，$\|(I+T)^{-1}\|\le1/(1-\|T\|)\le5/4$。由 $BA=(I+T)^{-1}$，
 
 $$
 I-BA=(I+T)^{-1}T,\qquad\|I-BA\|\le\frac54\frac15=\frac14.
@@ -3377,7 +3377,7 @@ $$
 
 <div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
 
-**解答。** 将给定误差预算代入 $\epsilon=\|B\|\rho+\tau+\upsilon$，首先得
+**习题 62.4 解。** 将给定误差预算代入 $\epsilon=\|B\|\rho+\tau+\upsilon$，首先得
 
 $$
 \epsilon\le2\cdot10^{-7}+10^{-8}+10^{-8}=2.2\cdot10^{-7}.
@@ -3396,7 +3396,7 @@ $$
 
 <div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
 
-**解答。** 从 $b_i$ 开始，依次减去每个计算的乘积 $A_{ij}x_j$。在相对舍入模型下，展开所有乘法与减法的逐步结果，可以将每个输入项（$b_i$ 或带负号的乘积）写成精确项乘一个误差因子乘积。每项经过至多 $n+1$ 个基本运算因子 $1+\delta$，其中 $|\delta|\le u$；因此乘积与一的差之模不超过
+**习题 62.5 解。** 从 $b_i$ 开始，依次减去每个计算的乘积 $A_{ij}x_j$。在相对舍入模型下，展开所有乘法与减法的逐步结果，可以将每个输入项（$b_i$ 或带负号的乘积）写成精确项乘一个误差因子乘积。每项经过至多 $n+1$ 个基本运算因子 $1+\delta$，其中 $|\delta|\le u$；因此乘积与一的差之模不超过
 
 $$
 \sum_{k=1}^{n+1}\binom{n+1}{k}u^k
@@ -3418,7 +3418,7 @@ $$
 
 <div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
 
-**解答。** 由 $(A+\Delta A)(x+e)=Ax+\Delta b$，消去 $Ax$ 得 $Ae=\Delta b-\Delta A x-\Delta A e$。于是
+**习题 63.1 解。** 由 $(A+\Delta A)(x+e)=Ax+\Delta b$，消去 $Ax$ 得 $Ae=\Delta b-\Delta A x-\Delta A e$。于是
 
 $$
 |e|\le|A^{-1}|\bigl(|\Delta b|+|\Delta A||x|+|\Delta A||e|\bigr)
@@ -3431,7 +3431,7 @@ $$
 
 <div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
 
-**解答。** 因逐项三角不等式 $I=|A^{-1}A|\le |A^{-1}||A|=C$，有 $1=\|I\|_\infty\le\|C\|_\infty$。另一方面诱导矩阵范数的次乘性给
+**习题 63.2 解。** 因逐项三角不等式 $I=|A^{-1}A|\le |A^{-1}||A|=C$，有 $1=\|I\|_\infty\le\|C\|_\infty$。另一方面诱导矩阵范数的次乘性给
 
 $$
 \|C\|_\infty\le\||A^{-1}|\|_\infty\||A|\|_\infty
@@ -3451,7 +3451,7 @@ $$
 
 <div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
 
-**解答。** 矩阵逆为 $A^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$，故
+**习题 63.3 解。** 矩阵逆为 $A^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$，故
 
 $$
 C=|A^{-1}||A|=\frac13\begin{pmatrix}5&4\\4&5\end{pmatrix},\qquad
@@ -3471,7 +3471,7 @@ $$
 
 <div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
 
-**解答。** 取 $\Delta A=-\eta A$、$\Delta b=\eta b$，显然分别满足相对分量预算。扰动系统为 $(1-\eta)A\widetilde x=(1+\eta)b$，且 $b=Ax$，故 $\widetilde x=(1+\eta)x/(1-\eta)$。由此
+**习题 63.4 解。** 取 $\Delta A=-\eta A$、$\Delta b=\eta b$，显然分别满足相对分量预算。扰动系统为 $(1-\eta)A\widetilde x=(1+\eta)b$，且 $b=Ax$，故 $\widetilde x=(1+\eta)x/(1-\eta)$。由此
 
 $$
 \frac{|\widetilde x_i-x_i|}{|x_i|}
@@ -3484,7 +3484,7 @@ $$
 
 <div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
 
-**解答。** 对每个允许扰动，$\|A^{-1}\Delta b\|_\infty\le\eta\||A^{-1}|f\|_\infty$。取使 $\sum_j|(A^{-1})_{ij}|f_j$ 达到最大值的行 $i$，由 $\Delta b_j=\eta f_j\overline{(A^{-1})_{ij}}/|(A^{-1})_{ij}|$（零元素处取零）使该行的各乘积均为非负实数，故绝对行输出恰等于 $\eta\||A^{-1}|f\|_\infty$，证明锐性。对题目数据，
+**习题 63.5 解。** 对每个允许扰动，$\|A^{-1}\Delta b\|_\infty\le\eta\||A^{-1}|f\|_\infty$。取使 $\sum_j|(A^{-1})_{ij}|f_j$ 达到最大值的行 $i$，由 $\Delta b_j=\eta f_j\overline{(A^{-1})_{ij}}/|(A^{-1})_{ij}|$（零元素处取零）使该行的各乘积均为非负实数，故绝对行输出恰等于 $\eta\||A^{-1}|f\|_\infty$，证明锐性。对题目数据，
 
 $$
 |A^{-1}|f=\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix}
@@ -3506,7 +3506,7 @@ $$
 
 <div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
 
-**解答。** 定义 $W=\operatorname{diag}(w)$，有 $\|x\|_w=\|W^{-1}x\|_\infty$。所以换 $y=W^{-1}x$ 后，
+**习题 64.1 解。** 定义 $W=\operatorname{diag}(w)$，有 $\|x\|_w=\|W^{-1}x\|_\infty$。所以换 $y=W^{-1}x$ 后，
 
 $$
 \sup_{\|x\|_w\le1}\|Tx\|_w
@@ -3520,13 +3520,13 @@ $$
 
 <div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
 
-**解答。** 若 $\rho(G)<1$，则 Neumann 级数 $\sum_{k\ge0}G^k$ 收敛于 $(I-G)^{-1}$。因 $G\ge0$ 各项非负，取 $w=\sum_{k\ge0}G^k\mathbf 1$ 可得 $w_i\ge1$。由级数移项，有 $Gw=w-\mathbf1$。定义 $q=\max_i(1-1/w_i)$，因 $w_i$ 有限且不小于一，所以 $0\le q<1$；逐分量有 $(Gw)_i=w_i-1\le q w_i$。反向若存在这样的正权重，则由加权诱导范数公式 $\|G\|_w\le q<1$，而谱半径不超过任一诱导矩阵范数，故 $\rho(G)<1$。因此权重存在性和非负矩阵谱收缩是等价的。
+**习题 64.2 解。** 若 $\rho(G)<1$，则 Neumann 级数 $\sum_{k\ge0}G^k$ 收敛于 $(I-G)^{-1}$。因 $G\ge0$ 各项非负，取 $w=\sum_{k\ge0}G^k\mathbf 1$ 可得 $w_i\ge1$。由级数移项，有 $Gw=w-\mathbf1$。定义 $q=\max_i(1-1/w_i)$，因 $w_i$ 有限且不小于一，所以 $0\le q<1$；逐分量有 $(Gw)_i=w_i-1\le q w_i$。反向若存在这样的正权重，则由加权诱导范数公式 $\|G\|_w\le q<1$，而谱半径不超过任一诱导矩阵范数，故 $\rho(G)<1$。因此权重存在性和非负矩阵谱收缩是等价的。
 
 </div>
 
 <div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
 
-**解答。** 因 $G^2=I/4$，特征值为 $\pm1/2$，$\rho(G)=1/2$。普通无穷范数为二，而 $Gw=(2,1/2)^\top$，逐分量除以 $w$ 均为 $1/2$，故 $\|G\|_w=1/2$。逆矩阵为
+**习题 64.3 解。** 因 $G^2=I/4$，特征值为 $\pm1/2$，$\rho(G)=1/2$。普通无穷范数为二，而 $Gw=(2,1/2)^\top$，逐分量除以 $w$ 均为 $1/2$，故 $\|G\|_w=1/2$。逆矩阵为
 
 $$
 (I-G)^{-1}=\frac43(I+G)
@@ -3547,7 +3547,7 @@ $$
 
 <div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
 
-**解答。** 对 $k=0$，待证界等于 $|e_0|$（空和为零）；递推给 $|e_1|\le G|e_0|+c$。假设第 $k$ 步的上界已得，再代入下一步，由 $G$ 非负可保持分量不等式：
+**习题 64.4 解。** 对 $k=0$，待证界等于 $|e_0|$（空和为零）；递推给 $|e_1|\le G|e_0|+c$。假设第 $k$ 步的上界已得，再代入下一步，由 $G$ 非负可保持分量不等式：
 
 $$
 |e_{k+1}|\le G\left(G^k|e_0|+\sum_{j=0}^{k-1}G^jc\right)+c
@@ -3566,7 +3566,7 @@ $$
 
 <div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
 
-**解答。** 直接相乘 $T^2=0$，所以所有特征值为零。$|T|=\begin{pmatrix}1&1\\1&1\end{pmatrix}$ 的特征值为二、零，故其谱半径二。对任意 $w_1,w_2>0$，
+**习题 64.5 解。** 直接相乘 $T^2=0$，所以所有特征值为零。$|T|=\begin{pmatrix}1&1\\1&1\end{pmatrix}$ 的特征值为二、零，故其谱半径二。对任意 $w_1,w_2>0$，
 
 $$
 \|T\|_w=\max\{1+w_2/w_1,\ 1+w_1/w_2\}\ge2.
@@ -3580,7 +3580,7 @@ $$
 
 <div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
 
-**解答。** 记 $A=A_0+E,b=b_0+h$，则 $|E|\le\Delta, |h|\le\delta$。由于逐项的三角不等式和 $|Mu|\le|M||u|$，
+**习题 65.1 解。** 记 $A=A_0+E,b=b_0+h$，则 $|E|\le\Delta, |h|\le\delta$。由于逐项的三角不等式和 $|Mu|\le|M||u|$，
 
 $$
 \begin{aligned}
@@ -3596,7 +3596,7 @@ $$
 
 <div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
 
-**解答。** 由 $w>0$，$|I-CA|\le G$，$Gw\le qw$，加权最大范数的诱导范数满足
+**习题 65.2 解。** 由 $w>0$，$|I-CA|\le G$，$Gw\le qw$，加权最大范数的诱导范数满足
 
 $$
 \|I-CA\|_w\le\max_i\frac{(Gw)_i}{w_i}\le q<1.
@@ -3608,13 +3608,13 @@ $$
 
 <div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
 
-**解答。** 从 $r+Gv<v$、$r\ge0$ 得 $Gv<v$。因 $v>0$，令 $q=\max_i(Gv)_i/v_i$，则 $q<1$。应用上一题的结论，取权重 $w=v$，证明每个允许的线性系统可逆且误差满足 $|e|\le(I-G)^{-1}r$。不等式 $(I-G)v>r$ 左乘非负矩阵 $(I-G)^{-1}$ 得 $(I-G)^{-1}r\le v$；又由 Neumann 级数知其对角元至少为一，故实际上 $(I-G)^{-1}r<v$，故所有唯一解都落在箱 $\widehat x+[-v,v]$。若仅知非严格包含，取标量 $A=0,C=1,b=0,\widehat x=0$，便有 $G=|1-CA|=1,r=0$，且 $r+Gv=v$ 对任意 $v>0$ 成立。然而 $A=0$ 不可逆且方程 $Ax=b$ 有无穷多解。这说明非严格包含本身不能代替收缩证书。
+**习题 65.3 解。** 从 $r+Gv<v$、$r\ge0$ 得 $Gv<v$。因 $v>0$，令 $q=\max_i(Gv)_i/v_i$，则 $q<1$。应用上一题的结论，取权重 $w=v$，证明每个允许的线性系统可逆且误差满足 $|e|\le(I-G)^{-1}r$。不等式 $(I-G)v>r$ 左乘非负矩阵 $(I-G)^{-1}$ 得 $(I-G)^{-1}r\le v$；又由 Neumann 级数知其对角元至少为一，故实际上 $(I-G)^{-1}r<v$，故所有唯一解都落在箱 $\widehat x+[-v,v]$。若仅知非严格包含，取标量 $A=0,C=1,b=0,\widehat x=0$，便有 $G=|1-CA|=1,r=0$，且 $r+Gv=v$ 对任意 $v>0$ 成立。然而 $A=0$ 不可逆且方程 $Ax=b$ 有无穷多解。这说明非严格包含本身不能代替收缩证书。
 
 </div>
 
 <div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
 
-**解答。** 中心残差仍为零，$CA_0=I$，新的 $\Delta=I/50$ 与 $\delta=(1/20,1/20)^\top$。所以
+**习题 65.4 解。** 中心残差仍为零，$CA_0=I$，新的 $\Delta=I/50$ 与 $\delta=(1/20,1/20)^\top$。所以
 
 $$
 G=\frac1{150}\begin{pmatrix}2&1\\1&2\end{pmatrix},
@@ -3636,7 +3636,7 @@ $$
 
 <div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
 
-**解答。** 取 $A_0=10,b_0=20,\Delta=\delta=1$。中心残差及中心传播均为零，所以 $r=(1/10)(1+2)=3/10$，$G=(1/10)1=1/10$。比较界为 $r/(1-G)=(3/10)/(9/10)=1/3$，故统一误差区间 $[5/3,7/3]$，同时证明全部可行 $A$ 可逆。
+**习题 65.5 解。** 取 $A_0=10,b_0=20,\Delta=\delta=1$。中心残差及中心传播均为零，所以 $r=(1/10)(1+2)=3/10$，$G=(1/10)1=1/10$。比较界为 $r/(1-G)=(3/10)/(9/10)=1/3$，故统一误差区间 $[5/3,7/3]$，同时证明全部可行 $A$ 可逆。
 
 直接求全部解时，$A,b$ 均严格正，$b/A$ 对 $b$ 单调递增，对 $A$ 单调递减。因此全部可能的解恰为 $[19/11,21/9]=[19/11,7/3]$：端点分别由相反的扰动极值取得；由于数据矩形连通且比值连续，所有中间值均可取得。此区间下端 $19/11>5/3$，上端等于比较界上端，说明对称误差包围在一个方向可以略保守，而仍为有效的统一证书。
 
@@ -3646,7 +3646,7 @@ $$
 
 <div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
 
-**解答。** 对 $x=\bar x+e\in X$，闭箱的凸性保证 $\bar x+se\in X$ 对 $s\in[0,1]$ 成立，且 $T'(u)=I-CF'(u)$。由线段积分公式，
+**习题 66.1 解。** 对 $x=\bar x+e\in X$，闭箱的凸性保证 $\bar x+se\in X$ 对 $s\in[0,1]$ 成立，且 $T'(u)=I-CF'(u)$。由线段积分公式，
 
 $$
 T(x)-\bar x=-CF(\bar x)+\int_0^1(I-CF'(\bar x+se))e\,ds.
@@ -3664,7 +3664,7 @@ $$
 
 <div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
 
-**解答。** 若 $r+Gv<v$ 且 $v>0$，由 $r,G\ge0$ 得 $0\le q=\max_i(Gv)_i/v_i<1$。上一题给出箱不变性和 $\|T(x)-T(y)\|_v\le q\|x-y\|_v$。闭箱完备，故 Banach 不动点定理给唯一 $x_*\in X$ 使 $T(x_*)=x_*$。由中心处 $|I-CF'(\bar x)|\le G$，得到 $\|I-CF'(\bar x)\|_v<1$，所以 $CF'(\bar x)$ 可逆，两个方阵因子均可逆。于是 $CF(x_*)=0$ 推出 $F(x_*)=0$。任何箱内零点都是不动点，故唯一。再次利用题一关于 $\bar x$ 到 $x_*$ 的线段公式，得 $|x_*-\bar x|\le r+G|x_*-\bar x|$。由于非负矩阵 $G$ 的加权范数不超过 $q<1$，其 Neumann 逆 $(I-G)^{-1}\ge0$，推出
+**习题 66.2 解。** 若 $r+Gv<v$ 且 $v>0$，由 $r,G\ge0$ 得 $0\le q=\max_i(Gv)_i/v_i<1$。上一题给出箱不变性和 $\|T(x)-T(y)\|_v\le q\|x-y\|_v$。闭箱完备，故 Banach 不动点定理给唯一 $x_*\in X$ 使 $T(x_*)=x_*$。由中心处 $|I-CF'(\bar x)|\le G$，得到 $\|I-CF'(\bar x)\|_v<1$，所以 $CF'(\bar x)$ 可逆，两个方阵因子均可逆。于是 $CF(x_*)=0$ 推出 $F(x_*)=0$。任何箱内零点都是不动点，故唯一。再次利用题一关于 $\bar x$ 到 $x_*$ 的线段公式，得 $|x_*-\bar x|\le r+G|x_*-\bar x|$。由于非负矩阵 $G$ 的加权范数不超过 $q<1$，其 Neumann 逆 $(I-G)^{-1}\ge0$，推出
 
 $$
 |x_*-\bar x|\le(I-G)^{-1}r.
@@ -3676,7 +3676,7 @@ $$
 
 <div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
 
-**解答。** 设 $e=x-\bar x$ 且 $\|e\|_w\le R$。由中心 Jacobian 上界与变化上界，
+**习题 66.3 解。** 设 $e=x-\bar x$ 且 $\|e\|_w\le R$。由中心 Jacobian 上界与变化上界，
 
 $$
 \|I-CF'(\bar x+se)\|_w
@@ -3697,7 +3697,7 @@ $$
 
 <div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
 
-**解答。** $F(7/4)=49/16-3=1/16$，而 $F'(7/4)=7/2$。所以 $C=2/7$ 恰为中心 Jacobian 的逆，$Y=|CF(\bar x)|=1/56$，$Z_0=0$。又
+**习题 66.4 解。** $F(7/4)=49/16-3=1/16$，而 $F'(7/4)=7/2$。所以 $C=2/7$ 恰为中心 Jacobian 的逆，$Y=|CF(\bar x)|=1/56$，$Z_0=0$。又
 
 $$
 |C(F'(x)-F'(\bar x))|=\frac47|x-\bar x|,
@@ -3716,7 +3716,7 @@ $$
 
 <div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
 
-**解答。** $F'(\bar x)=\begin{pmatrix}1&1\\11/5&19/5\end{pmatrix}$，行列式为 $8/5$，逆矩阵为 $C=\frac18\begin{pmatrix}19&-5\\-11&5\end{pmatrix}$。中心残差为 $(0,-9/50)^\top$，所以 $CF(\bar x)=(9/80,-9/80)^\top$，取 $Y=9/80,Z_0=0$。以 $(u,v)=(x-\bar x_1,y-\bar x_2)$ 记位移，则
+**习题 66.5 解。** $F'(\bar x)=\begin{pmatrix}1&1\\11/5&19/5\end{pmatrix}$，行列式为 $8/5$，逆矩阵为 $C=\frac18\begin{pmatrix}19&-5\\-11&5\end{pmatrix}$。中心残差为 $(0,-9/50)^\top$，所以 $CF(\bar x)=(9/80,-9/80)^\top$，取 $Y=9/80,Z_0=0$。以 $(u,v)=(x-\bar x_1,y-\bar x_2)$ 记位移，则
 
 $$
 C(F'(x,y)-F'(\bar x))=\frac18\begin{pmatrix}-10u&-10v\\10u&10v\end{pmatrix}.
