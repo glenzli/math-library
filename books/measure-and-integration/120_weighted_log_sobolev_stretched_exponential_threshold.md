@@ -128,13 +128,13 @@ $$
 \log\int e^{\lambda(H-\mu H)}d\mu\le C\lambda^2/4.
 $$
 
-同理对 $-H$；用指数 Markov 并优化 $\lambda=2t/C$，得到
+同理对 $-H$；取有限正的证书常数 $C$，对偏差阈值 $t>0$ 用指数 Markov 并优化 $\lambda=2t/C$，得到
 
 $$
 \mu(|H-\mu H|\ge t)\le 2e^{-t^2/C}.
 $$
 
-若 $H$ 非有界但可积，且仍有加权导数界，则截断 $H_j=\max(-j,\min(H,j))$ 保持该导数界，$\mu H_j\to\mu H$，用 Fatou 传递指数矩界，再重复 Markov 得同一集中结论。
+若 $H$ 非有界但可积，且仍有加权导数界，则截断 $H_j=\max(-j,\min(H,j))$ 保持该导数界，$\mu H_j\to\mu H$，用 Fatou 传递指数矩界，再重复 Markov 得同一集中结论。阈值为零时右端为二，结论仍成立。
 
 对拉伸指数族选择临界权重 $\omega=(1+|x|)^{2-\alpha}$。于是
 

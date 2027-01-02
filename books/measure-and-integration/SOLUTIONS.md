@@ -6768,7 +6768,7 @@ $$
 
 <div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
 
-记 $m(y)=\int F(x,y)d\mu_1(x)$、$m_0=\int m(y)d\mu_2(y)$。则 $F-m_0=(F-m)+(m-m_0)$；第一项在固定 $y$ 下对 $x$ 积分为零，故混合内积为零。由此
+设 $F$ 及其一二阶导数均有界。记 $m(y)=\int F(x,y)d\mu_1(x)$、$m_0=\int m(y)d\mu_2(y)$。则 $F-m_0=(F-m)+(m-m_0)$；第一项在固定 $y$ 下对 $x$ 积分为零，故混合内积为零。由此
 $$
 \operatorname{Var}_{\mu_1\otimes\mu_2}F
 =\int\operatorname{Var}_{\mu_1}F(\cdot,y)d\mu_2(y)+\operatorname{Var}_{\mu_2}m.
@@ -6793,7 +6793,7 @@ $$
 
 <div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
 
-设 $Z=g-\mu g$、$M(t)=\mu e^{tZ}$。对有界光滑 $g$，$e^{tZ/2}$ 是合格测试，梯度为 $(t/2)e^{tZ/2}\nabla g$，因而
+设 $Z=g-\mu g$、$M(t)=\mu e^{tZ}$。对有界且一二阶导数有界的光滑 $g$，$e^{tZ/2}$ 是合格测试，梯度为 $(t/2)e^{tZ/2}\nabla g$，因而
 $$
 M(t)-M(t/2)^2\le Ct^2L^2M(t)/4=aM(t).
 $$
@@ -6801,7 +6801,7 @@ $a=CL^2t^2/4<1$，故取对数有 $\log M(t)\le2\log M(t/2)-\log(1-a)$。归纳 
 $$
 \log M(t)\le 2^m\log M(t/2^m)+\sum_{j=0}^{m-1}2^j[-\log(1-a/4^j)].
 $$
-中心化、$Z$ 有界给 $\log M(v)=O(v^2)$，首项趋零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
+中心化、$Z$ 有界给 $\log M(v)=O(v^2)$，首项趋零。对于 $z\in[0,a]$，$-\log(1-z)\le z/(1-a)$，求和 $\sum 2^j a/((1-a)4^j)=2a/(1-a)$。当 $L>0$ 且 $|t|\le1/(\sqrt C L)$，$a\le1/4$，该上界 $\le CL^2t^2$。若 $L=0$，中心化函数为零。
 
 对无界 Lipschitz $g$，因有限一阶矩 $|g(x)|\le |g(0)|+L|x|$ 可积。截断 $g_R=\max(-R,\min(R,g))$ 仍为 $L$-Lipschitz，卷积逼近得到有界、导数至二阶有界的光滑函数 $g_{R,\eta}$，Lipschitz 常数不增，卷积半径 $\eta\downarrow0$ 时一致收敛至 $g_R$。指数矩估计先推广至 $g_R$。随 $R\uparrow\infty$，$|g_R|\le |g|$、$\mu g_R\to\mu g$，故由 Fatou 引理得 $\mu e^{t(g-\mu g)}\le e^{CL^2t^2}$ 于同一参数范围。
 
@@ -6943,7 +6943,7 @@ $$
 $$
 \int g^2d\mu\le 2 h_*^{-1}\int |g||g'|d\mu\le 2 h_*^{-1}\|g\|_2\|g'\|_2.
 $$
-若 $\|g\|_2>0$，除以其平方根并平方得到 $\int g^2d\mu\le4h_*^{-2}\int|g'|^2d\mu$；零范数时同样成立。方差不超过 $\int g^2$，故 $C_P\le4/h_*^2$。
+若 $\|g\|_2>0$，除以 $\|g\|_2$ 并平方得到 $\int g^2d\mu\le4h_*^{-2}\int|g'|^2d\mu$；零范数时同样成立。方差不超过 $\int g^2$，故 $C_P\le4/h_*^2$。
 
 为确定集合形式的常数，在不改变质量的情况下合并有限并区间间的零长度空隙，并忽略端点单点。选原集合或相对补集的有限区间代表 $A$，使中位点不在其任何分量的内部。右侧分量 $(u,v)$ 质量 $\le T(u)\le \rho(u)/h_*$，左端 $u\ge m$ 为内部边界端点；左侧分量同理质量 $\le F(v)\le\rho(v)/h_*$。选取的端点互不重复，且属于原集合及补集共有的相对边界。故边界量 $\ge h_*\mu(A)\ge h_*\min\{\mu(E),1-\mu(E)\}$。半区间 $(a,m)$ 的边界量为 $\rho(m)$、质量 $1/2$，商为 $2\rho(m)=h_*$，得到在有限并区间类上的最优 Cheeger 常数。
 
