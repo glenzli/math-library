@@ -12,7 +12,7 @@ $$
 
 由独立性得 $\int w_Sw_Td\mu=0$ 除非 $S=T$，当指标集合相同时内积为一。对只依赖前 $n$ 个坐标的函数，所有 $S\subset\{1,\ldots,n\}$ 的 Walsh 函数构成 $2^n$ 个标准正交向量，因此构成该有限维空间的标准正交基。有限坐标函数在 $L^2(\mu)$ 中稠密（由柱集生成乘积 $\sigma$ 代数及简单函数逼近，或条件期望的 $L^2$ 收敛），故以全部有限子集为指标得到一组可数标准正交基。
 
-写 $\rho=e^{-t}$。对每个坐标独立地取噪声 $\varepsilon_i$，令其满足 $\mathbb P(\varepsilon_i=1)=(1+\rho)/2$、$\mathbb P(\varepsilon_i=-1)=(1-\rho)/2$。定义
+对 $t\ge0$ 写 $\rho=e^{-t}$。对每个坐标独立地取噪声 $\varepsilon_i$，令其满足 $\mathbb P(\varepsilon_i=1)=(1+\rho)/2$、$\mathbb P(\varepsilon_i=-1)=(1-\rho)/2$。定义
 
 $$
 P_tf(x)=\mathbb E_\varepsilon f(x_1\varepsilon_1,x_2\varepsilon_2,\ldots).
@@ -29,14 +29,14 @@ $$
 
 ## 128.2 离散平方差形式、截断及谱隙
 
-记 $x^{(i)}$ 为第 $i$ 个坐标翻转后的点，并令 $D_if(x)=(f(x)-f(x^{(i)}))/2$。在 Walsh 基上，$D_i w_S=w_S$ 若 $i\in S$，否则为零。因此
+记 $x^{(i)}$ 为第 $i$ 个坐标翻转后的点，并令 $D_if(x)=(f(x)-f(x^{(i)}))/2$。因坐标翻转保持积测度，$D_i$ 在 $L^2$ 上有界（范数不超过一）。在 Walsh 基上，$D_i w_S=w_S$ 若 $i\in S$，否则为零。因此
 
 $$
 \sum_{i\ge1}\|D_i f\|_2^2
 =\sum_S|S||\widehat f(S)|^2=\mathcal E(f),
 $$
 
-其中允许无穷，交换非负级数由 Tonelli 定理保证。特别地，若 $f$ 属于形式域，则能量亦为 $\tfrac14\sum_i\int|f(x)-f(x^{(i)})|^2d\mu$。任意正规收缩映射 $T$ 满足逐对 $|T(f(x))-T(f(x^{(i)}))|\le|f(x)-f(x^{(i)})|$，故形式满足上一章要求。
+其中允许无穷，交换非负级数由 Tonelli 定理保证。特别地，若 $f$ 属于形式域，则能量亦为 $\tfrac14\sum_i\int|f(x)-f(x^{(i)})|^2d\mu$。任意满足 $T(0)=0$ 的1-Lipschitz 实函数 $T$ 使 $T(f)\in L^2$，且逐对满足 $|T(f(x))-T(f(x^{(i)}))|\le|f(x)-f(x^{(i)})|$，故形式满足上一章要求。
 
 由 Walsh 谱，
 
@@ -49,7 +49,7 @@ $$
 
 ## 128.3 对数 Sobolev 不等式的张量化
 
-对非负函数 $h$ 记 $\operatorname{Ent}_\mu(h)=\int h\log h\,d\mu-(\int h\,d\mu)\log\int h\,d\mu$，以 $0\log0=0$。在均匀二点概率测度上，若实值函数的两个值为 $u,v$，$m=(u^2+v^2)/2>0$，由 $\log q\le q-1$，
+对非负函数 $h$ 记 $\operatorname{Ent}_\mu(h)=\int h\log h\,d\mu-(\int h\,d\mu)\log\int h\,d\mu$，以 $0\log0=0$。在均匀二点概率测度上，若实值函数的两个值为 $u,v$，$m=(u^2+v^2)/2>0$，若 $u=v$ 则熵与能量均为零；否则由 $\log q\le q-1$（对零值乘以对应平方后按连续极限理解），
 
 $$
 \operatorname{Ent}(f^2)\le \frac{\operatorname{Var}(f^2)}m
