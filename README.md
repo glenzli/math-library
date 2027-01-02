@@ -2,27 +2,75 @@
 
 [English](README.en.md)
 
-Math Library 是一套从本科基础延伸到研究生理论和现代专题的数学教材。学科按先修关系展开，每册用定义、证明、算例和习题解答讲清一条主线；要用到书外的结论时，给出来源与适用范围。
+**既然 AI 在数学推理上已经不亚于大多数人类，而额度又这么丰厚，那何不干一件有点离谱的事：把人类的数学系统地整理成教材，然后逐步全部形式化？**
 
-维护者：[glenzli](https://github.com/glenzli)，负责选题、取舍、判断和最终修订。AI 协助查阅、推导、编写和复核。
+从大学里熟悉的微积分、线性代数，一路写到现代数学的各个分支，再往前追一追正在发生的研究。不只是把定义和定理堆在一起，还要有推导、证明、反例、算例和习题。最后，尽可能把那些数学陈述交给 Lean 检查一遍。
 
-## 从哪里读起
+这显然不是个能轻易宣布完成的项目。数学还在生长，我们也还在写。
 
-**[完整书目 · 16 个卷群](books/CATALOG.md)**。每本书都有独立目录；有英文正文的条目另附英文版入口。
+维护者：[glenzli](https://github.com/glenzli)。人与 AI 一起选题、推导、编写、审阅；最终的编辑判断和修订由维护者负责。
 
-- **分析**：[数学分析](books/mathematical-analysis/README.md) → [测度与积分](books/measure-and-integration/README.md) → [泛函分析](books/functional-analysis/README.md)。
-- **代数与几何**：[线性代数](books/linear-algebra/README.md) → [抽象代数](books/abstract-algebra/README.md) → [交换代数与代数几何](books/commutative-algebra-and-algebraic-geometry/README.md)。
-- **拓扑**：[点集拓扑](books/point-set-topology/README.md) → [代数拓扑与同伦论](books/algebraic-topology/README.md)。
-- **概率**：[概率论与数理统计](books/probability-and-statistics/README.md) → [随机过程](books/stochastic-processes/README.md) → [随机微积分](books/stochastic-calculus/README.md)。
-- **专题主线**：[Langlands 纲领入门](books/langlands-program/README.md)从数论例子进入；[形式化数学与可检查证明](books/formal-mathematics/README.md)从纸笔证明进入 Lean。
+## 阅读路线
 
-可以直接阅读 Markdown，或用各册的 `book.json` 在 Markdown Book 中打开。学科覆盖用 [MSC 2020 一级](books/MSC2020_COVERAGE_MATRIX.md)和[二级覆盖矩阵](books/MSC2020_LEVEL2_COVERAGE.md)查漏；它们不替代各册的先修顺序和完成状态。全书的学科路线与两阶段建设见[现代数学总纲](books/MODERN_MATHEMATICS_MASTER_PLAN.md)。
+[完整书目](books/CATALOG.md) · [现代数学总纲](books/MODERN_MATHEMATICS_MASTER_PLAN.md) · [MSC 2020 一级矩阵](books/MSC2020_COVERAGE_MATRIX.md) · [二级矩阵](books/MSC2020_LEVEL2_COVERAGE.md)
 
-## 编写与验证
+| 如果想学… | 可以从这里出发 |
+| --- | --- |
+| 分析 | [数学分析](books/mathematical-analysis/README.md) → [测度与积分](books/measure-and-integration/README.md) → [泛函分析](books/functional-analysis/README.md) |
+| 代数与几何 | [线性代数](books/linear-algebra/README.md) → [抽象代数](books/abstract-algebra/README.md) → [交换代数与代数几何](books/commutative-algebra-and-algebraic-geometry/README.md) |
+| 拓扑 | [点集拓扑](books/point-set-topology/README.md) → [代数拓扑与同伦论](books/algebraic-topology/README.md) |
+| 概率 | [概率论与数理统计](books/probability-and-statistics/README.md) → [随机过程](books/stochastic-processes/README.md) → [随机微积分](books/stochastic-calculus/README.md) |
+| 现代数论 | [经典数论](books/classical-number-theory/README.md) → [Langlands 纲领入门](books/langlands-program/README.md) |
+| 可检查的数学 | [形式化数学与可检查证明](books/formal-mathematics/README.md) → [Lean 工程](formalization/README.md) |
 
-- **教材正文**：按[写作规范](books/SKILL.md)说明假设、结论和证明责任，区分书内证明、外部输入和未解决问题。
-- **仓库检查**：`make check` 使用 Python 3 和 Git 检查 Markdown、公式标记、本地链接和部分书册结构。通过不等于数学证明已逐条复核。
-- **Lean 形式化**：先写审教材，再分批形式化。只有已与正文陈述对齐并通过相应检查的条目才计入形式化；[形式化登记](books/FORMALIZATION_REGISTER.jsonl)是教材对象清单；已复核的模块级证据见[形式化来源索引与复核说明](formalization/README.md#来源索引)。
+可以按学科或先修关系进入书目。直接读 Markdown 即可；每册也提供 `book.json`，可以在 Markdown Book 中阅读。
+
+## 现在写到哪了？
+
+<!-- progress:begin -->
+数据快照：[9be8e2b3](https://github.com/glenzli/math-library/commit/9be8e2b3c23d6e20d7313469dda5c348d3d86a3a) · 2027-01-02（已提交内容；非实时工作区）
+
+| 书目 | 正文章 | MSC 二级入口 | Lean 源文件 | 已登记完整形式化证据片段 |
+| ---: | ---: | ---: | ---: | ---: |
+| **535** | **11,426** | **530/534** | **4,953** | **7,012** |
+
+- MSC：盘点 63 个一级类；530 个二级类已有至少一处教学材料入口，不表示整个类别已写完。
+- 形式化：7,213 条来源索引记录，按原文路径与片段哈希去重后 7,160 个片段。 完整证据中本库证明 6,579、Mathlib 精确复用 433；部分/待处理 101、待核定修正 5、混合状态 42 未计入完整。
+- 教材对象登记目前 5,413 条；登记与形式化来源索引范围不同且仍在扩充，不以其作为全库形式化百分比的分母。
+
+### 按学科看进度
+
+| 学科（点击进入书目） | 册 | 章 | 完整证据片段 |
+| --- | ---: | ---: | ---: |
+| [导读、历史与教育](books/CATALOG.md#education) | 13 | 52 | 0 |
+| [逻辑与形式化](books/CATALOG.md#logic) | 13 | 471 | 280 |
+| [离散数学](books/CATALOG.md#discrete-mathematics) | 12 | 1,032 | 340 |
+| [基础代数与表示](books/CATALOG.md#algebra-and-representation) | 39 | 491 | 244 |
+| [现代代数与几何](books/CATALOG.md#modern-algebra-and-geometry) | 32 | 622 | 330 |
+| [数论与 Langlands](books/CATALOG.md#number-theory-and-langlands) | 12 | 196 | 346 |
+| [线性代数与数值方法](books/CATALOG.md#linear-and-numerical-mathematics) | 22 | 938 | 881 |
+| [实分析、复分析与逼近](books/CATALOG.md#analysis-foundations) | 33 | 926 | 1,556 |
+| [调和分析、泛函分析与算子](books/CATALOG.md#analysis-and-operators) | 29 | 876 | 234 |
+| [方程与演化](books/CATALOG.md#equations-and-evolution) | 27 | 292 | 71 |
+| [几何与拓扑](books/CATALOG.md#geometry-and-topology) | 69 | 1,490 | 910 |
+| [概率、统计与信息](books/CATALOG.md#probability-statistics-and-information) | 90 | 1,628 | 495 |
+| [数学计算](books/CATALOG.md#mathematical-computing) | 9 | 162 | 249 |
+| [优化与决策](books/CATALOG.md#optimization-and-decisions) | 28 | 691 | 536 |
+| [数理物理](books/CATALOG.md#mathematical-physics) | 74 | 1,077 | 518 |
+| [应用建模](books/CATALOG.md#applied-modeling) | 33 | 482 | 22 |
+
+> 章数：书目对应 book.json 中存在的非零编号正文；含子卷，不重复计算翻译。完整证据：来源索引已登记 proved/mathlib、声明与标准公理元数据齐全且同一片段无其他未完成状态；按文件路径和原文 SHA-256 去重。统计脚本只读 Git 快照，不重新审查数学或执行 Lean，故不代表全部人类数学的完成率。
+<!-- progress:end -->
+
+## 怎么做下去
+
+1. **写成教材。** 把定义、命题、证明、实例和反例放进清晰的学习路线。
+2. **校验。** 检查假设、推导、依赖、例题与题解。区分本书证明、外部结论和未解决问题。
+3. **形式化。** 将原文中的数学对象逐条和 Lean 声明对应；能精确复用 Mathlib 就复用，缺少的证明再补。只有经过相应独立验收的来源证据才登记为完整。
+
+[写作规范](books/SKILL.md) · [教材对象登记](books/FORMALIZATION_REGISTER.jsonl) · [形式化及来源索引](formalization/README.md#来源索引)
+
+`make check` 检查教材结构、公式标记、本地链接与若干写作规则，不等同于数学证明的全面复核。进度看板用 `python3 tools/update_readme_progress.py` 更新，只读已提交的 Git 数据，不启动 Lean 或 Lake。
 
 ## 许可
 

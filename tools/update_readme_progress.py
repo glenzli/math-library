@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Refresh both README dashboards from one committed Git snapshot, never drafts.
+
+Only reads Git objects and source-index metadata; does not invoke Lean/Lake, use
+the network, or run mathematical checks. The recorded evidence is not a new audit.
+"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+import json
+from pathlib import Path, PurePosixPath
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+START = "<!-- progress:begin -->"
+END = "<!-- progress:end -->"
+COMPLETE = {"proved", "mathlib"}
+KNOWN = COMPLETE | {"partial", "pending", "correction"}
+STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+
+
+def git(*args: str) -> str:
+    return subprocess.check_output(["git", "-C", str(ROOT), *args], text=True).strip()
+
+
+class Snapshot:
+    def __init__(self, ref: str):
+        head = git("rev-parse", "--verify", f"{ref}^{{commit}}")
+        # README-only refreshes must not invalidate their own dashboard.
+        self.revision = git("log", "-1", "--format=%H", head, "--", "books", "formalization")
+        if not self.revision:
+            raise ValueError("No committed library data found")
+        self.date = git("show", "-s", "--format=%cI", self.revision)
+        self.paths = set(git("ls-tree", "-r", "--name-only", self.revision).splitlines())
+        self.proc = subprocess.Popen(
+            ["git", "-C", str(ROOT), "cat-file", "--batch"],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+        )
+
+    def read(self, path: str) -> bytes:
+        if path not in self.paths:
+            raise ValueError(f"Missing snapshot file: {path}")
+        assert self.proc.stdin is not None and self.proc.stdout is not None
+        self.proc.stdin.write(f"{self.revision}:{path}\n".encode())
+        self.proc.stdin.flush()
+        header = self.proc.stdout.readline().split()
+        if len(header) != 3 or header[1] != b"blob":
+            raise ValueError(f"Cannot read blob: {path}")
+        size = int(header[2])
+        data = self.proc.stdout.read(size)
+        if len(data) != size or self.proc.stdout.read(1) != b"\n":
+            raise ValueError(f"Truncated blob: {path}")
+        return data
+
+    def rows(self, path: str):
+        for row_number, raw in enumerate(self.read(path).splitlines(), 1):
+            if raw.strip():
+                try:
+                    yield json.loads(raw)
+                except ValueError as error:
+                    raise ValueError(f"Invalid JSON at {path}:{row_number}") from error
+
+    def close(self):
+        assert self.proc.stdin is not None
+        self.proc.stdin.close()
+        if self.proc.wait():
+            raise RuntimeError("git cat-file failed")
+
+
+def catalog(snapshot: Snapshot, path: str):
+    groups = {}
+    slugs = {}
+    group = None
+    # Preserve the published catalog's order, labels and explicit stable anchors.
+    for line in snapshot.read(path).decode().splitlines():
+        anchor = re.fullmatch(r'<a name="([^"]+)"></a>', line)
+        if anchor:
+            group = anchor[1]
+        elif line.startswith("## ") and group:
+            groups[group] = line[3:]
+        else:
+            book = re.match(r"^- \[([^\]\n]+)\]\(([^)]+)\)", line)
+            if book and group:
+                slug = book[2].split("/", 1)[0]
+                if slug in slugs:
+                    raise ValueError(f"Duplicate catalog entry: {slug}")
+                slugs[slug] = group
+    if not groups or not slugs or set(slugs.values()) - set(groups):
+        raise ValueError(f"Invalid catalog grouping: {path}")
+    return groups, slugs
+
+
+def msc(snapshot: Snapshot):
+    covered, missing, primary = set(), set(), set()
+    for line in snapshot.read("books/MSC2020_LEVEL2_COVERAGE.md").decode().splitlines():
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(cells) != 5 or not re.fullmatch(r"\d\d", cells[0]):
+            continue
+        # Only the all-codes inventory table, not subsequent evidence tables.
+        if not all(re.fullmatch(r"(?:\d\d[A-Z](?:,\s*\d\d[A-Z])*)|—", c) for c in cells[1:]):
+            continue
+        primary.add(cells[0])
+        covered.update(re.findall(r"\b\d\d[A-Z]\b", " ".join(cells[1:4])))
+        missing.update(re.findall(r"\b\d\d[A-Z]\b", cells[4]))
+    if not primary or not covered or covered & missing:
+        raise ValueError("MSC inventory missing or inconsistent")
+    return len(primary), len(covered), len(covered | missing)
+
+
+def collect(snapshot: Snapshot):
+    zh, slugs = catalog(snapshot, "books/CATALOG.md")
+    en, en_slugs = catalog(snapshot, "books/CATALOG.en.md")
+    if set(zh) != set(en) or any(slugs.get(s) != group for s, group in en_slugs.items()):
+        raise ValueError("Bilingual catalog group mismatch")
+    book_counts = Counter(slugs.values())
+    chapters = defaultdict(set)
+    for slug, group in slugs.items():
+        manifest = json.loads(snapshot.read(f"books/{slug}/book.json"))
+        for entry in manifest["chapters"]:
+            relative = PurePosixPath(entry["file"])
+            if relative.is_absolute() or ".." in relative.parts:
+                raise ValueError(f"Invalid chapter path: {relative}")
+            match = re.fullmatch(r"(\d+)[_-].+\.md", relative.name)
+            path = f"books/{slug}/{relative}"
+            if match and int(match[1]) > 0 and path in snapshot.paths:
+                chapters[group].add(path)
+
+    indexes = sorted(p for p in snapshot.paths if p.startswith("formalization/") and p.endswith(".jsonl"))
+    records, status_by_source = 0, defaultdict(set)
+    for index in indexes:
+        for record in snapshot.rows(index):
+            source = record["source"]
+            path, digest, status = source["path"], source["sha256"], record["status"]
+            if not re.fullmatch(r"[0-9a-f]{64}", digest) or status not in KNOWN:
+                raise ValueError(f"Invalid source-index metadata: {index}")
+            parts = PurePosixPath(path).parts
+            if len(parts) < 3 or parts[0] != "books" or parts[1] not in slugs:
+                raise ValueError(f"Unclassified source in {index}: {path}")
+            if status in COMPLETE:
+                declarations = record.get("lean")
+                if not declarations or any(
+                    not isinstance(d.get("axioms"), list) or
+                    set(d["axioms"]) - STANDARD_AXIOMS for d in declarations
+                ):
+                    raise ValueError(f"Unqualified complete evidence: {index}")
+            # Same text fingerprint in the same file counts once, even across
+            # revisions. Conflicting states are kept apart from complete evidence.
+            status_by_source[(path, digest)].add(status)
+            records += 1
+
+    categories = Counter()
+    complete_by_group = Counter()
+    for (path, _), states in status_by_source.items():
+        if states <= COMPLETE:
+            categories["proved" if "proved" in states else "mathlib"] += 1
+            complete_by_group[slugs[PurePosixPath(path).parts[1]]] += 1
+        elif len(states) > 1:
+            categories["mixed"] += 1
+        else:
+            categories[next(iter(states))] += 1
+
+    register = sum(1 for _ in snapshot.rows("books/FORMALIZATION_REGISTER.jsonl"))
+    lean_files = sum(p.startswith("formalization/") and p.endswith(".lean") for p in snapshot.paths)
+    primary, covered, codes = msc(snapshot)
+    return {
+        "zh": zh, "en": en, "books": book_counts, "chapters": {k: len(v) for k, v in chapters.items()},
+        "complete": complete_by_group, "categories": categories, "records": records,
+        "spans": len(status_by_source), "indexes": len(indexes), "register": register,
+        "lean_files": lean_files, "primary": primary, "covered": covered, "codes": codes,
+        "revision": snapshot.revision, "date": snapshot.date, "en_catalog_count": len(en_slugs),
+    }
+
+
+def render(data, language: str) -> str:
+    groups = data[language]
+    books = sum(data["books"].values())
+    chapters = sum(data["chapters"].values())
+    complete = sum(data["complete"].values())
+    c = data["categories"]
+    parts = [START]
+    revision = data["revision"]
+    link = f"https://github.com/glenzli/math-library/commit/{revision}"
+    if language == "zh":
+        parts += [
+            f"数据快照：[{revision[:8]}]({link}) · {data['date'][:10]}（已提交内容；非实时工作区）",
+            "",
+            "| 书目 | 正文章 | MSC 二级入口 | Lean 源文件 | 已登记完整形式化证据片段 |",
+            "| ---: | ---: | ---: | ---: | ---: |",
+            f"| **{books:,}** | **{chapters:,}** | **{data['covered']}/{data['codes']}** | **{data['lean_files']:,}** | **{complete:,}** |",
+            "",
+            f"- MSC：盘点 {data['primary']} 个一级类；{data['covered']} 个二级类已有至少一处教学材料入口，不表示整个类别已写完。",
+            f"- 形式化：{data['records']:,} 条来源索引记录，按原文路径与片段哈希去重后 {data['spans']:,} 个片段。"
+            f" 完整证据中本库证明 {c['proved']:,}、Mathlib 精确复用 {c['mathlib']:,}；"
+            f"部分/待处理 {c['partial']+c['pending']:,}、待核定修正 {c['correction']:,}、混合状态 {c['mixed']:,} 未计入完整。",
+            f"- 教材对象登记目前 {data['register']:,} 条；登记与形式化来源索引范围不同且仍在扩充，不以其作为全库形式化百分比的分母。",
+            "",
+            "### 按学科看进度",
+            "",
+            "| 学科（点击进入书目） | 册 | 章 | 完整证据片段 |",
+            "| --- | ---: | ---: | ---: |",
+        ]
+        catalog_name = "CATALOG.md"
+        note = "章数：书目对应 book.json 中存在的非零编号正文；含子卷，不重复计算翻译。完整证据：来源索引已登记 proved/mathlib、声明与标准公理元数据齐全且同一片段无其他未完成状态；按文件路径和原文 SHA-256 去重。统计脚本只读 Git 快照，不重新审查数学或执行 Lean，故不代表全部人类数学的完成率。"
+    else:
+        parts += [
+            f"Data snapshot: [{revision[:8]}]({link}) · {data['date'][:10]} (committed data, not live working files)",
+            "",
+            "| Catalog books | Chapters | MSC secondary entry points | Lean source files | Source fragments with complete recorded evidence |",
+            "| ---: | ---: | ---: | ---: | ---: |",
+            f"| **{books:,}** | **{chapters:,}** | **{data['covered']}/{data['codes']}** | **{data['lean_files']:,}** | **{complete:,}** |",
+            "",
+            f"- MSC: {data['primary']} primary classes inventoried; {data['covered']} secondary classes have at least one teaching entry point, not complete class coverage.",
+            f"- Formalization: {data['records']:,} source-index rows, {data['spans']:,} distinct path/hash fragments. "
+            f"Complete evidence: {c['proved']:,} library proofs and {c['mathlib']:,} exact Mathlib reuses. "
+            f"Partial/pending {c['partial']+c['pending']:,}, corrections {c['correction']:,}, and mixed status {c['mixed']:,} are excluded.",
+            f"- The textbook register contains {data['register']:,} entries. It covers a different, still-growing inventory, not a denominator for total formalization.",
+            "",
+            "### Progress by subject",
+            "",
+            "| Subject (catalog link) | Books | Chapters | Complete evidence fragments |",
+            "| --- | ---: | ---: | ---: |",
+        ]
+        catalog_name = "CATALOG.en.md"
+        note = "Chapters are existing nonzero-numbered Markdown files registered in the canonical Chinese catalog's book.json manifests, including subvolumes but not duplicate translations. Complete evidence means a source-index entry marked proved/mathlib with declaration and standard-axiom metadata, and no competing incomplete status for the same path/SHA-256. This is a committed-metadata count only: the script neither re-audits mathematics nor runs Lean, and cannot measure the fraction of all human mathematics completed."
+    for group, label in groups.items():
+        parts.append(f"| [{label}](books/{catalog_name}#{group}) | {data['books'][group]:,} | {data['chapters'].get(group, 0):,} | {data['complete'][group]:,} |")
+    parts += ["", f"> {note}", END]
+    return "\n".join(parts)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ref", default="HEAD", help="Committed reference (default HEAD)")
+    parser.add_argument("--check", action="store_true", help="Check for stale dashboard without writing")
+    args = parser.parse_args()
+    snapshot = Snapshot(args.ref)
+    try:
+        data = collect(snapshot)
+    finally:
+        snapshot.close()
+    # Validate both marker pairs before any write.
+    updates = []
+    for path, language in [(ROOT / "README.md", "zh"), (ROOT / "README.en.md", "en")]:
+        old = path.read_text(encoding="utf-8")
+        if old.count(START) != 1 or old.count(END) != 1 or old.index(START) >= old.index(END):
+            raise ValueError(f"Missing/invalid progress markers in {path.name}")
+        new = old[:old.index(START)] + render(data, language) + old[old.index(END) + len(END):]
+        if new != old:
+            updates.append((path, new))
+    for path, new in updates:
+        if not args.check:
+            path.write_text(new, encoding="utf-8")
+        print(f"{'STALE' if args.check else 'Updated'}: {path.name}")
+    if not updates:
+        print("Both dashboards are current.")
+    return int(args.check and bool(updates))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -2,27 +2,75 @@
 
 [简体中文](README.md)
 
-Math Library is a collection of mathematics textbooks, from undergraduate foundations to graduate theory and modern research topics. Books follow their prerequisites and develop each subject through definitions, proofs, worked examples, and exercises with solutions. Results used from elsewhere are cited and their scope is stated.
+**If AI can already reason about mathematics at least as well as most humans, and we have plenty of compute to spare, why not try something a little absurd? Organize all of human mathematics into textbooks, then gradually formalize it all.**
 
-Maintained by [glenzli](https://github.com/glenzli), who selects the topics, makes editorial decisions, and is responsible for final revisions. AI assists with research, derivations, drafting, and review.
+Start with familiar undergraduate calculus and linear algebra, follow the branches of modern mathematics, and keep an eye on research as it happens. Not just a pile of definitions and theorems: actual derivations, proofs, counterexamples, worked examples, and exercises. Then let Lean check as many of those mathematical statements as we can.
+
+This is not a project we expect to call finished anytime soon. Mathematics keeps growing, and we keep writing.
+
+Maintained by [glenzli](https://github.com/glenzli). Humans and AI collaborate on topic selection, derivation, writing, and review; the maintainer makes the final editorial decisions.
 
 ## Where to start
 
-**[Full catalog · 16 subject groups](books/CATALOG.en.md)**. Each book has its own contents page. An English edition is linked where one exists.
+[Full catalog](books/CATALOG.en.md) · [Modern mathematics roadmap](books/MODERN_MATHEMATICS_MASTER_PLAN.md) · [MSC 2020 primary matrix](books/MSC2020_COVERAGE_MATRIX.md) · [secondary matrix](books/MSC2020_LEVEL2_COVERAGE.md)
 
-- **Analysis:** [Mathematical Analysis](books/mathematical-analysis/README.md) → [Measure and Integration](books/measure-and-integration/README.md) → [Functional Analysis](books/functional-analysis/README.md).
-- **Algebra and geometry:** [Linear Algebra](books/linear-algebra/README.md) → [Abstract Algebra](books/abstract-algebra/README.md) → [Commutative Algebra and Algebraic Geometry](books/commutative-algebra-and-algebraic-geometry/README.md).
-- **Topology:** [Point-Set Topology](books/point-set-topology/README.md) → [Algebraic Topology and Homotopy Theory](books/algebraic-topology/README.md).
-- **Probability:** [Probability and Mathematical Statistics](books/probability-and-statistics/README.md) → [Stochastic Processes](books/stochastic-processes/README.md) → [Stochastic Calculus](books/stochastic-calculus/README.md).
-- **Specialized paths:** [Introduction to the Langlands Program](books/langlands-program/README.md) starts from concrete number theory; [Formal Mathematics and Checkable Proofs](books/formal-mathematics/README.md) leads from paper proofs to Lean.
+| Interested in… | Start here |
+| --- | --- |
+| Analysis | [Mathematical Analysis](books/mathematical-analysis/README.md) → [Measure and Integration](books/measure-and-integration/README.md) → [Functional Analysis](books/functional-analysis/README.md) |
+| Algebra and geometry | [Linear Algebra](books/linear-algebra/README.md) → [Abstract Algebra](books/abstract-algebra/README.md) → [Commutative Algebra and Algebraic Geometry](books/commutative-algebra-and-algebraic-geometry/README.md) |
+| Topology | [Point-Set Topology](books/point-set-topology/README.md) → [Algebraic Topology and Homotopy Theory](books/algebraic-topology/README.md) |
+| Probability | [Probability and Mathematical Statistics](books/probability-and-statistics/README.md) → [Stochastic Processes](books/stochastic-processes/README.md) → [Stochastic Calculus](books/stochastic-calculus/README.md) |
+| Modern number theory | [Classical Number Theory](books/classical-number-theory/README.md) → [Introduction to the Langlands Program](books/langlands-program/README.md) |
+| Checkable mathematics | [Formal Mathematics and Checkable Proofs](books/formal-mathematics/README.md) → [Lean project](formalization/README.md) |
 
-Read the Markdown directly or open a book's `book.json` in Markdown Book. The MSC 2020 [primary](books/MSC2020_COVERAGE_MATRIX.md) and [secondary](books/MSC2020_LEVEL2_COVERAGE.md) coverage matrices help identify gaps; they do not determine reading order or indicate completion. The [modern mathematics master plan](books/MODERN_MATHEMATICS_MASTER_PLAN.md) describes the subject roadmap and two-stage development.
+Browse by subject or prerequisite. The books are Markdown, with a `book.json` for reading in Markdown Book. Most of the current textbooks are in Chinese, with English editions linked where available.
 
-## Writing and verification
+## How far have we got?
 
-- **Mathematical text:** The [writing standards](books/SKILL.md) require precise assumptions and conclusions, and distinguish proofs given in the book, results taken from outside sources, and open problems.
-- **Repository checks:** `make check` uses Python 3 and Git to check Markdown, formula markup, local links, and selected book structure. A passing check is not a proof-by-proof mathematical review.
-- **Lean formalization:** Writing and review come first, followed by formalization in batches. Only statements matched to the text and checked in Lean count as formalized; the [formalization register](books/FORMALIZATION_REGISTER.jsonl) inventories textbook objects, while [module-level source indexes and verification notes](formalization/README.md#来源索引) record checked evidence.
+<!-- progress:begin -->
+Data snapshot: [9be8e2b3](https://github.com/glenzli/math-library/commit/9be8e2b3c23d6e20d7313469dda5c348d3d86a3a) · 2027-01-02 (committed data, not live working files)
+
+| Catalog books | Chapters | MSC secondary entry points | Lean source files | Source fragments with complete recorded evidence |
+| ---: | ---: | ---: | ---: | ---: |
+| **535** | **11,426** | **530/534** | **4,953** | **7,012** |
+
+- MSC: 63 primary classes inventoried; 530 secondary classes have at least one teaching entry point, not complete class coverage.
+- Formalization: 7,213 source-index rows, 7,160 distinct path/hash fragments. Complete evidence: 6,579 library proofs and 433 exact Mathlib reuses. Partial/pending 101, corrections 5, and mixed status 42 are excluded.
+- The textbook register contains 5,413 entries. It covers a different, still-growing inventory, not a denominator for total formalization.
+
+### Progress by subject
+
+| Subject (catalog link) | Books | Chapters | Complete evidence fragments |
+| --- | ---: | ---: | ---: |
+| [Guides, History, and Education](books/CATALOG.en.md#education) | 13 | 52 | 0 |
+| [Logic and Formalization](books/CATALOG.en.md#logic) | 13 | 471 | 280 |
+| [Discrete Mathematics](books/CATALOG.en.md#discrete-mathematics) | 12 | 1,032 | 340 |
+| [Algebra and Representation Theory](books/CATALOG.en.md#algebra-and-representation) | 39 | 491 | 244 |
+| [Modern Algebra and Geometry](books/CATALOG.en.md#modern-algebra-and-geometry) | 32 | 622 | 330 |
+| [Number Theory and the Langlands Program](books/CATALOG.en.md#number-theory-and-langlands) | 12 | 196 | 346 |
+| [Linear Algebra and Numerical Methods](books/CATALOG.en.md#linear-and-numerical-mathematics) | 22 | 938 | 881 |
+| [Real Analysis, Complex Analysis, and Approximation](books/CATALOG.en.md#analysis-foundations) | 33 | 926 | 1,556 |
+| [Harmonic Analysis, Functional Analysis, and Operators](books/CATALOG.en.md#analysis-and-operators) | 29 | 876 | 234 |
+| [Equations and Evolution](books/CATALOG.en.md#equations-and-evolution) | 27 | 292 | 71 |
+| [Geometry and Topology](books/CATALOG.en.md#geometry-and-topology) | 69 | 1,490 | 910 |
+| [Probability, Statistics, and Information](books/CATALOG.en.md#probability-statistics-and-information) | 90 | 1,628 | 495 |
+| [Mathematical Computing](books/CATALOG.en.md#mathematical-computing) | 9 | 162 | 249 |
+| [Optimization and Decision Theory](books/CATALOG.en.md#optimization-and-decisions) | 28 | 691 | 536 |
+| [Mathematical Physics](books/CATALOG.en.md#mathematical-physics) | 74 | 1,077 | 518 |
+| [Applied Mathematical Modeling](books/CATALOG.en.md#applied-modeling) | 33 | 482 | 22 |
+
+> Chapters are existing nonzero-numbered Markdown files registered in the canonical Chinese catalog's book.json manifests, including subvolumes but not duplicate translations. Complete evidence means a source-index entry marked proved/mathlib with declaration and standard-axiom metadata, and no competing incomplete status for the same path/SHA-256. This is a committed-metadata count only: the script neither re-audits mathematics nor runs Lean, and cannot measure the fraction of all human mathematics completed.
+<!-- progress:end -->
+
+## How we keep going
+
+1. **Write textbooks.** Connect definitions, results, proofs, examples, and counterexamples through clear learning paths.
+2. **Review and verify.** Check assumptions, derivations, dependencies and exercises. Distinguish proofs in the book from external results and open questions.
+3. **Formalize.** Match mathematical objects in the text to Lean declarations. Reuse Mathlib when it fits exactly, and fill gaps with new proofs. Only source evidence that has passed the corresponding independent checks is recorded as complete.
+
+[Writing standards](books/SKILL.md) · [Textbook object register](books/FORMALIZATION_REGISTER.jsonl) · [Formalization and source indexes](formalization/README.md#来源索引)
+
+`make check` checks book structure, formula markup, local links and some writing rules; it is not a full mathematical audit. Refresh the progress dashboard with `python3 tools/update_readme_progress.py`, which only reads committed Git data and does not run Lean or Lake.
 
 ## License
 
