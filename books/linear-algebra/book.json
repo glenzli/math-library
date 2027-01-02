@@ -446,32 +446,32 @@
     {
       "id": "givens-rotations-householder-and-qr",
       "file": "85_givens_rotations_householder_and_qr.md",
-      "title": "第八十五章　Givens 旋转、Householder 反射与 QR 消元"
+      "title": "第八十五章　Givens 旋转、Householder 反射与 QR 分解"
     },
     {
       "id": "orthogonal-group-paths-and-cayley-transform",
       "file": "86_orthogonal_group_paths_and_cayley_transform.md",
-      "title": "第八十六章　正交群的路径与 Cayley 变换"
+      "title": "第八十六章　正交群的路径连通性与 Cayley 变换"
     },
     {
       "id": "takagi-factorization-of-complex-symmetric-matrices",
       "file": "87_takagi_factorization_of_complex_symmetric_matrices.md",
-      "title": "第八十七章　复对称矩阵的 Takagi 分解"
+      "title": "第八十七章　复对称矩阵的酉合同与 Takagi 分解"
     },
     {
       "id": "unitary-congruence-of-complex-skew-matrices",
       "file": "88_unitary_congruence_of_complex_skew_matrices.md",
-      "title": "第八十八章　复反对称矩阵的酉合同与奇异值成对"
+      "title": "第八十八章　复反对称矩阵的酉合同标准形与奇异值配对"
     },
     {
       "id": "regular-matrix-pencils-and-projective-eigenvalues",
       "file": "89_regular_matrix_pencils_and_projective_eigenvalues.md",
-      "title": "第八十九章　正则矩阵束与射影广义特征值"
+      "title": "第八十九章　正则矩阵束的射影广义特征值与重数"
     },
     {
       "id": "fitting-reduction-of-regular-matrix-pencils",
       "file": "90_fitting_reduction_of_regular_matrix_pencils.md",
-      "title": "第九十章　正则矩阵束的 Fitting 化简"
+      "title": "第九十章　正则矩阵束的 Fitting 化简与有限、无穷远块"
     },
     {
       "id": "structural-rank-and-bipartite-matchings",
