@@ -2495,28 +2495,28 @@ $$
 
 <div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
 
-辛变换满足 $\omega(gv,gw)=\omega(v,w)$，所以 $\alpha_g(v,z)=(gv,z)$ 保持 (66.1) 的乘法，并且逆映射为 $\alpha_{g^{-1}}$。它固定每个中心元素 $(0,z)$，故扭转表示 $(\rho\circ\alpha_g)(0,z)=\psi(z)I$，与原表示的中心字符相同。扭转表示仍不可约，因为 $\alpha_g$ 是满射，其全部算子像与原表示相同。由上一章的唯一性，它们等价，意味着存在可逆线性算子 $S_g$ 满足
+辛变换满足 $\omega(gv,gw)=\omega(v,w)$，所以 $\alpha_g(v,z)=(gv,z)$ 保持 (66.1) 的乘法，其逆映射为 $\alpha_{g^{-1}}$。它固定每个中心元素 $(0,z)$，故扭转表示 $(\rho\circ\alpha_g)(0,z)=\psi(z)I$，与原表示的中心字符相同。扭转表示仍不可约，因为 $\alpha_g$ 是满射，其算子像与原表示相同。由上一章的唯一性，两表示等价，故存在可逆线性算子 $S_g$ 满足
 $$
  S_g\rho(h)S_g^{-1}=\rho(\alpha_g(h)).
 $$
-若存在两个这样的算子，其商与 $\rho$ 的全部元素对易，故由 Schur 引理只能相差一个非零标量。
+若存在两个这样的算子，一个算子的逆与另一算子的乘积同 $\rho$ 的所有表示算子对易，故由 Schur 引理两算子仅相差非零标量。
 
 </div>
 
 <div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
 
-由乘子定义 $S_gS_h=c(g,h)S_{gh}$，依次结合三个算子，
+由乘子定义 $S_gS_h=c(g,h)S_{gh}$，按两种结合次序计算三个算子的乘积，
 $$
  (S_gS_h)S_k=c(g,h)c(gh,k)S_{ghk},
  \qquad
  S_g(S_hS_k)=c(h,k)c(g,hk)S_{ghk}.
 $$
-两端相等且 $S_{ghk}$ 可逆，所以 $c(g,h)c(gh,k)=c(h,k)c(g,hk)$，即式 (67.3)。若新算子为 $S'_g=b(g)S_g$，
+由结合律且 $S_{ghk}$ 可逆，所以 $c(g,h)c(gh,k)=c(h,k)c(g,hk)$，即式 (67.3)。若新算子为 $S'_g=b(g)S_g$，
 $$
  S'_gS'_h=b(g)b(h)c(g,h)S_{gh}
  =\frac{b(g)b(h)}{b(gh)}c(g,h)S'_{gh}.
 $$
-于是新乘子 $c'(g,h)=b(g)b(h)b(gh)^{-1}c(g,h)$，相差一个余边界。
+于是新乘子 $c'(g,h)=b(g)b(h)b(gh)^{-1}c(g,h)$，与原乘子相差一个余边界因子。
 
 </div>
 
@@ -2529,7 +2529,7 @@ $$
  (D_aM_yD_a^{-1}f)(t)&=\psi(ya^{-1}t)f(t).
  \end{aligned}
 $$
-这分别是 $T_{ax}$ 与 $M_{a^{-1}y}$。被变换后的点积为 $(ax)(a^{-1}y)=xy$，所以 Weyl 算子 $\rho(x,y,z)$ 中标量 $\psi(z+xy/2)$ 不需要额外改变，得到原群作用的正确实现。
+这分别是 $T_{ax}$ 与 $M_{a^{-1}y}$。变换后的点积为 $(ax)(a^{-1}y)=xy$，所以 Weyl 算子 $\rho(x,y,z)$ 中标量 $\psi(z+xy/2)$ 保持不变，由此得到所求辛变换的实现。
 
 </div>
 
@@ -2540,18 +2540,18 @@ $$
  (\mathcal F^2 f)(t)
  =q^{-m}\sum_{v\in F^m}f(v)\sum_{u\in F^m}\psi(u\cdot(t+v)).
 $$
-若 $t+v=0$，内和为 $q^m$；否则对应的非零线性形式满射到 $F$，各值重数相同，非平凡加法字符求和为零。故只有 $v=-t$ 的项留下，$(\mathcal F^2f)(t)=f(-t)$。对这个反射再作用一次恢复 $f(t)$，所以 $\mathcal F^4=I$，与相应辛旋转 $J^4=I$ 相符。
+若 $t+v=0$，内和为 $q^m$；否则对应的非零线性形式满射到 $F$，各值的纤维大小相同，非平凡加法字符求和为零。故仅 $v=-t$ 的项非零，$(\mathcal F^2f)(t)=f(-t)$。反射的平方作用恢复 $f(t)$，所以 $\mathcal F^4=I$，与相应辛旋转 $J^4=I$ 相符。
 
 </div>
 
 <div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
 
-在 $\mathbb F_3$ 中 $2^{-1}=2$，所以 $-1/2=-2=1$。令 $\zeta=e^{2\pi i/3}$，并注意 $0^2=0,1^2=2^2=1$，高斯相位为
+在 $\mathbb F_3$ 中 $2^{-1}=2$，所以 $-1/2=-2=1$。令 $\zeta=e^{2\pi i/3}$，而 $0^2=0,1^2=2^2=1$，Gauss 相位为
 $$
  \gamma=\frac{1+2\zeta}{\sqrt3}
  =\frac{1+2(-1/2+i\sqrt3/2)}{\sqrt3}=i.
 $$
-故该例中 $(\mathcal FC)^3=i\mathcal F^2$。底层辛矩阵满足 $(Jl_1)^3=J^2$，但这些未额外调整相位的酉算子对应的乘积多出一个非平凡单位模标量 $i$，正好展示为何必须保持射影关系与普通关系的区别。
+故该例中 $(\mathcal FC)^3=i\mathcal F^2$。对应的辛矩阵满足 $(Jl_1)^3=J^2$，但这些未额外调整相位的酉算子对应的乘积附带一个非平凡单位模标量 $i$，表明该射影关系尚不是普通群表示的关系。
 
 </div>
 
@@ -2567,13 +2567,13 @@ $$
 $$
  q=G(1)\overline{G(1)}=\eta(-1)G(1)^2,
 $$
-故 $G(1)^2/q=\eta(-1)$，即 $\gamma^2=\eta(-1)$。由于 $\eta(-1)=\pm1$，$\kappa^2=\gamma^{-2}=\eta(-1)^{-1}=\eta(-1)$。另外 $|\gamma|=1$ 由 $|G(1)|=\sqrt q$ 得到，从而 $\kappa$ 也为单位模相位。
+故 $G(1)^2/q=\eta(-1)$，即 $\gamma^2=\eta(-1)$。由于 $\eta(-1)=\pm1$，$\kappa^2=\gamma^{-2}=\eta(-1)^{-1}=\eta(-1)$。并且 $|\gamma|=1$ 由 $|G(1)|=\sqrt q$ 得到，从而 $\kappa$ 也为单位模相位。
 
 </div>
 
 <div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
 
-对于 $D_aC_bD_a^{-1}$，坐标缩放把 $t$ 换成 $a^{-1}t$，两次缩放的二次字符标量 $\eta(a),\eta(a^{-1})$ 相乘为一，故左侧作用为
+对于 $D_aC_bD_a^{-1}$，坐标缩放将 $t$ 换成 $a^{-1}t$，两个坐标缩放算子的二次字符标量 $\eta(a),\eta(a^{-1})$ 相乘为一，故左侧作用为
 $$
  f(t)\longmapsto \psi(-b(a^{-1}t)^2/2)f(t)
  =\psi(-a^{-2}bt^2/2)f(t),
@@ -2582,23 +2582,23 @@ $$
 $$
  S^2 f(t)=\eta(-1)f(-t)=(D_{-1}f)(t).
 $$
-若缩放算子缺少二次字符标量，或 Fourier 算子未采用合适的 $\kappa$，在 $\eta(-1)=-1$ 的情形该关系便可能附带一个多余负号。
+若缩放算子没有二次字符标量，或 Fourier 算子未采用上述 $\kappa$，在 $\eta(-1)=-1$ 的情形该关系便可能相差一个负号。
 
 </div>
 
 <div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
 
-题给矩阵的行列式为 $3-2=1$。因右上角 $b=2\ne0$，属于第二类正常形 $L(u)H(v)JL(w)$。依第 68.4 节公式，
+给定矩阵的行列式为 $3-2=1$。因右上角 $b=2\ne0$，属于第二类正规形 $L(u)H(v)JL(w)$。依第 68.4 节公式，
 $$
  v=b=2,\qquad u=d/b=3\cdot3=4,\qquad
  w=a/b=1\cdot3=3
 $$
-均按模五计算。代回正常形矩阵，其各条目为
+均按模五运算。代入正规形矩阵，其各元素为
 $$
  vw=2\cdot3=1,\qquad v=2,\qquad
  uvw-v^{-1}=4\cdot2\cdot3-3=1,\qquad uv=4\cdot2=3.
 $$
-恰恢复 $g$，且参数由非零右上角唯一确定，证明了这组表示的唯一性。
+得到 $g$，且参数由非零右上角唯一确定，故正规形参数唯一。
 
 </div>
 
@@ -2608,24 +2608,24 @@ $$
 $$
  JL(b)J=\begin{pmatrix}-1&b\\0&-1\end{pmatrix}.
 $$
-右侧正规式 $L(u)H(v)JL(w)$ 在 $u=w=-1/b,v=b$ 时，上左为 $vw=-1$，上右为 $b$，下右 $uv=-1$，下左 $uvw-v^{-1}=1/b-1/b=0$，所以二者相等。
+右侧正规形 $L(u)H(v)JL(w)$ 在 $u=w=-1/b,v=b$ 时，左上角为 $vw=-1$，右上角为 $b$，右下角 $uv=-1$，左下角 $uvw-v^{-1}=1/b-1/b=0$，所以二者相等。
 
 左侧算子核为 $\kappa^2q^{-1}\sum_u\psi(-bu^2/2+(t+v)u)$。完成平方
 $$
  -bu^2/2+(t+v)u=-\frac b2\left(u-\frac{t+v}{b}\right)^2+
                          \frac{(t+v)^2}{2b}
 $$
-后，求和产生 $G(b)=\eta(b)\sqrt q\,\gamma$；使用 $\kappa^2\gamma=\kappa$，得到 $\kappa\eta(b)q^{-1/2}\psi((t+v)^2/(2b))$。右侧算子核由左剪切、缩放、Fourier 与右剪切依次给出相位 $\psi(t^2/(2b))$、标量 $\eta(b)$、核 $\kappa q^{-1/2}\psi(tv/b)$、相位 $\psi(v^2/(2b))$，相乘恰为同一表达。故相应关系无额外标量。
+后，求和得到 $G(b)=\eta(b)\sqrt q\,\gamma$；使用 $\kappa^2\gamma=\kappa$，得到 $\kappa\eta(b)q^{-1/2}\psi((t+v)^2/(2b))$。右侧算子核由左剪切、缩放、Fourier 与右剪切分别给出相位 $\psi(t^2/(2b))$、标量 $\eta(b)$、核 $\kappa q^{-1/2}\psi(tv/b)$、相位 $\psi(v^2/(2b))$，相乘得同一表达式。故相应关系不含额外标量。
 
 </div>
 
 <div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
 
-$\gamma=i$，所以 $\kappa=\gamma^{-1}=-i$，即 $S=-i\mathcal F$。模三中 $-1$ 为非平方，$\eta(-1)=-1$。故
+$\gamma=i$，所以 $\kappa=\gamma^{-1}=-i$，即 $S=-i\mathcal F$。在模三中 $-1$ 为非平方，$\eta(-1)=-1$。故
 $$
  S^2=(-i)^2\mathcal F^2=-\mathcal F^2=-R=D_{-1},
 $$
-其中 $R f(t)=f(-t)$。未归一的 Fourier 算子仅有 $\mathcal F^2=R$，少了负号 $\eta(-1)=-1$；这就是必须选择归一 Gauss 相位的一个明确例子。
+其中 $R f(t)=f(-t)$。未归一的 Fourier 算子满足 $\mathcal F^2=R$，缺少标量因子 $\eta(-1)=-1$；因此未归一算子不满足所需矩阵关系。
 
 </div>
 
@@ -2633,26 +2633,26 @@ $$
 
 <div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
 
-在 $\mathbb F_7$ 中，非零点对可选代表 $1,2,3$，其负元为 $6,5,4$。一组偶空间基是
+在 $\mathbb F_7$ 中，非零点对可选代表 $1,2,3$，其负元为 $6,5,4$。偶空间的一组基为
 $$
  \delta_0,\ \delta_1+\delta_6,\ \delta_2+\delta_5,\ \delta_3+\delta_4;
 $$
-奇空间基则为
+奇空间的一组基为
 $$
  \delta_1-\delta_6,\ \delta_2-\delta_5,\ \delta_3-\delta_4.
 $$
-所以维数分别为四和三，和为七。模七中 $-1=6$ 非平方，$\eta(-1)=-1$，中心 $-I$ 作用为 $D_{-1}=-R$。因此在偶空间中是标量负一，在奇空间中是标量正一。
+所以维数分别为四和三，维数之和为七。模七中 $-1=6$ 非平方，$\eta(-1)=-1$，中心 $-I$ 的作用为 $D_{-1}=-R$。因此在偶空间中为标量负一，在奇空间中是标量正一。
 
 </div>
 
 <div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
 
-若 $t^2\ne u^2$，则 $\lambda=-(t^2-u^2)/2\ne0$，故映射 $b\mapsto\lambda b$ 是域上的双射。由于 $\psi$ 非平凡，可选 $b$ 使 $\psi(\lambda b)\ne1$。而
+若 $t^2\ne u^2$，则 $\lambda=-(t^2-u^2)/2\ne0$，故映射 $b\mapsto\lambda b$ 是域的双射。由于 $\psi$ 非平凡，可选 $b$ 使 $\psi(\lambda b)\ne1$。而
 $$
  \frac{\psi(-bt^2/2)}{\psi(-bu^2/2)}
  =\psi(-b(t^2-u^2)/2)=\psi(\lambda b)\ne1,
 $$
-所以所给两剪切权重字符不等。奇特征下，$t^2=u^2$ 恰当 $t=\pm u$。两个不同的非零点对的代表不满足这个条件，故对应偶基向量的共同剪切权重各不相同。
+所以所给两个剪切权字符不等。奇特征下，$t^2=u^2$ 当且仅当 $t=\pm u$。两个不同的非零点对的代表不满足这个条件，故对应偶基向量的共同剪切权各不相同。
 
 </div>
 
@@ -2663,13 +2663,13 @@ $$
  (S\delta_0)(x)=\kappa q^{-1/2}\psi(x\cdot0)
               =\kappa q^{-1/2}\ne0
 $$
-对全部 $x$ 成立。因此若不变子空间含 $\delta_0$，经 $S$ 后含一个非零常值函数，利用各独立剪切权重投影，便能提取所有偶基向量，不可能只含零点权重。另一方面对 $e_t^+=\delta_t+\delta_{-t}$，
+对全部 $x$ 成立。因此若不变子空间含 $\delta_0$，经 $S$ 后含一个非零常值函数，利用各独立剪切权投影，便能提取全部偶基向量，不可能只含零点权空间。另一方面对 $e_t^+=\delta_t+\delta_{-t}$，
 $$
  (Se_t^+)(0)=\kappa q^{-1/2}
    \big(\psi(0\cdot t)+\psi(0\cdot(-t))\big)
    =2\kappa q^{-1/2}\ne0 .
 $$
-若子空间含全部非零点对却不含零点权重，便由此得到一个函数在零点非零；再投影提取其平凡剪切权重成分，即得到 $\delta_0$，矛盾。故这两种可能的不变真子空间都被 Fourier 作用排除。
+若子空间含全部非零点对却不含零点权空间，便由此得到一个在零点非零的函数；再投影提取其平凡剪切权空间分量，即得到 $\delta_0$，矛盾。故这两种可能的非零真不变子空间都被 Fourier 作用排除。
 
 </div>
 
@@ -2680,26 +2680,26 @@ $$
  \chi_\psi^+(L(1))=\frac{i\sqrt3+1}{2},\qquad
  \chi_\psi^-(L(1))=\frac{i\sqrt3-1}{2}.
 $$
-由于模三的二非平方，$\eta(2)=-1$，Gauss 缩放得 $\gamma_{\psi_2}=-i$，故另外两个分量的值为
+由于二在模三下非平方，$\eta(2)=-1$，Gauss 缩放得 $\gamma_{\psi_2}=-i$，故另两个分量的值为
 $$
  \chi_{\psi_2}^+(L(1))=\frac{-i\sqrt3+1}{2},\qquad
  \chi_{\psi_2}^-(L(1))=\frac{-i\sqrt3-1}{2}.
 $$
-同一奇偶类型对应的两个字符值不同，所以表示不可能同构。不同奇偶类型之间则由维数（分别为二与一）已经可区分。
+同一奇偶类型对应的两个特征标值不同，所以表示不可能同构。不同奇偶类型之间则由维数（分别为二与一）亦不等价。
 
 </div>
 
 <div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
 
-在 $\delta_0$ 上，$C_b$ 的相位在零点恰为一，因此 $C_b\delta_0=\delta_0$；坐标缩放满足 $D_a\delta_0=\eta(a)\delta_0$。这两个矩阵类型生成下三角 Borel，故 $\mathbb C\delta_0$ 在其作用下恰携带对角乘法字符 $\eta$。于是
+在 $\delta_0$ 上，$C_b$ 的相位在零点恰为一，因此 $C_b\delta_0=\delta_0$；坐标缩放满足 $D_a\delta_0=\eta(a)\delta_0$。这两类算子对应的矩阵生成下三角 Borel，故 $\mathbb C\delta_0$ 在其作用下具有对角乘法字符 $\eta$。于是
 $$
  \operatorname{Hom}_{B_-}(\eta,\mathcal V^+)\ne0
  \quad\Longrightarrow\quad
  \operatorname{Hom}_G(\operatorname{Ind}_{B_-}^G\eta,\mathcal V^+)\ne0
 $$
-由 Frobenius 互反成立。偶分量不可约，并且有限群表示完全可约，所以它是该诱导表示的一个不可约分量。经上下 Borel 共轭，由 $\eta^{-1}=\eta$，该诱导表示就是此前的二次主系列。
+由 Frobenius 互反成立。由于偶分量不可约且有限群表示完全可约，它同构于该诱导表示的一个不可约分量。经上下 Borel 共轭，由 $\eta^{-1}=\eta$，该诱导表示同构于此前的二次主系列。
 
-对于奇分量，全部剪切 $C_b$ 的共同固定空间为零：其唯一可能的平凡剪切权重对应 $t=0$，但奇函数在那里必为零。任何从下三角 Borel 的对角乘法字符 $\chi$ 来的非零同态，会给出非零剪切固定向量，矛盾。因此 Frobenius 互反给 $\operatorname{Hom}_G(\operatorname{Ind}_{B_-}^G\chi,\mathcal V^-)=0$。完全可约性要求任何不可约组成部分都有非零投影同态，故奇分量不可能属于这类诱导；对上三角 Borel 的同类诱导亦由共轭得出。
+对于奇分量，所有剪切 $C_b$ 的共同固定空间为零：平凡剪切权对应 $t=0$，但奇函数在那里必为零。任何从下三角 Borel 的对角乘法字符 $\chi$ 来的非零同态，会给出非零剪切固定向量，矛盾。因此 Frobenius 互反给 $\operatorname{Hom}_G(\operatorname{Ind}_{B_-}^G\chi,\mathcal V^-)=0$。完全可约性要求任何不可约直和分量都有非零投影同态，故奇分量不同构于这类诱导表示的任何不可约分量；对上三角 Borel 的同类诱导亦由共轭得出。
 
 </div>
 
@@ -2712,7 +2712,7 @@ $$
  n_+=\frac{9+1}{2}=5,\qquad
  n_-=\frac{9-1}{2}=4.
 $$
-$R$ 在偶空间上为恒等，在奇空间上为负恒等。故偶行列式为一，奇行列式为 $(-1)^4=1$，所以 $d(R)=1$。由归一公式，
+$R$ 在偶空间上为恒等算子，在奇空间上为负恒等算子。故偶行列式为一，奇行列式为 $(-1)^4=1$，所以 $d(R)=1$。由归一公式，
 $$
  \mathcal U_\psi(-I_W)=d(R)^{-1}R=R,
 $$
@@ -2732,7 +2732,7 @@ $$
 $$
  \frac{aS}{d(aS)}=\frac{aS}{a\,d(S)}=\frac{S}{d(S)} .
 $$
-这里正是维数差一使标量恰以一次幂出现，进而完全抵消，而不需要额外选择根。
+此处维数差一使标量按一次幂进入行列式比，进而完全抵消，而不需要额外选择根。
 
 </div>
 
@@ -2742,18 +2742,18 @@ $$
 $$
  1=\operatorname{tr}(SRS^{-1})=a\operatorname{tr}(R)=a.
 $$
-所以 $a=1$，原式即 $SR=RS$。如果迹为零，则只得到 $0=a\cdot0$，无法确定 $a$。例如
+所以 $a=1$，原式即 $SR=RS$。若迹为零，则仅得 $0=a\cdot0$，无法确定 $a$。例如
 $$
  R=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad
  S=\begin{pmatrix}0&1\\1&0\end{pmatrix}
 $$
-满足 $SRS^{-1}=-R$ 且 $\operatorname{tr}R=0$。这正是本章反射非零迹条件不能省略的原因。
+满足 $SRS^{-1}=-R$ 且 $\operatorname{tr}R=0$。此例表明仅靠迹为零的等式无法排除标量负一。
 
 </div>
 
 <div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
 
-根据 $d$ 的乘法性和标量一次幂关系，
+由 $d$ 的乘法性和标量缩放公式，
 $$
  d(S_g)d(S_h)=d(S_gS_h)=d(c(g,h)S_{gh})
               =c(g,h)d(S_{gh}),
@@ -2762,29 +2762,29 @@ $$
 $$
  c(g,h)=\frac{d(S_g)d(S_h)}{d(S_{gh})}.
 $$
-这正是将一个一阶共链 $g\mapsto d(S_g)$ 取余边界得到的乘子公式。定义 $\mathcal U(g)=S_g/d(S_g)$，则
+即乘子为一阶共链 $g\mapsto d(S_g)$ 的余边界。定义 $\mathcal U(g)=S_g/d(S_g)$，则
 $$
  \mathcal U(g)\mathcal U(h)
  =\frac{c(g,h)S_{gh}}{d(S_g)d(S_h)}
  =\frac{S_{gh}}{d(S_{gh})}=\mathcal U(gh).
 $$
-所以归一不仅使各个射影类的选择确定，而且把余循环彻底消去了。
+所以归一化既唯一确定各射影类的实现，又使乘子成为平凡余循环。
 
 </div>
 
 <div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
 
-由 Heisenberg 表示不可约及 Schur 引理，两个实现只差标量，即 $S'=aS$，$a\ne0$。因此
+由 Heisenberg 表示不可约及 Schur 引理，两个实现仅相差标量，即 $S'=aS$，$a\ne0$。因此
 $$
  1=d(S')=d(aS)=a\,d(S)=a ,
 $$
-得到 $a=1$ 与 $S'=S$。另一方面，根据构造，
+得到 $a=1$ 与 $S'=S$。另一方面，由归一化定义，
 $$
  d(\mathcal U_\psi(g))
  =d(d(S_g)^{-1}S_g)
  =d(S_g)^{-1}d(S_g)=1.
 $$
-故在每个辛变换的射影类内，该归一给出了唯一一个具有行列式比一的实现。
+故在每个辛变换的射影类内，该归一给出了唯一具有行列式比一的实现。
 
 </div>
 
@@ -2796,7 +2796,7 @@ $$
 $$
  1\longmapsto2\longmapsto4\longmapsto3\longmapsto1,
 $$
-其符号为负一。在二维向量集上，$A=\operatorname{diag}(2,1)$ 固定第二坐标，并在每一个第二坐标纤维上产生这一相同的置换；共有五个纤维，所以总符号为 $(-1)^5=-1$。也可用引理直接得 $\det A=2$、$\eta(2)=-1$。归一公式 (71.4) 给
+其符号为负一。在二维向量集上，$A=\operatorname{diag}(2,1)$ 固定第二坐标，并在各个第二坐标纤维上产生这一相同的置换；共有五个纤维，所以总符号为 $(-1)^5=-1$。由引理也可直接得到 $\det A=2$、$\eta(2)=-1$。归一公式 (71.4) 给
 $$
  (\mathcal U_\psi(g_A)f)(t_1,t_2)
  =-f(3t_1,t_2),
@@ -2807,22 +2807,22 @@ $$
 
 <div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
 
-记 $n_\pm=\dim V^\pm$、$m_\pm=\dim W^\pm$，以及 $S_\pm,T_\pm$ 为相应限制。张量积偶空间由正正与负负两部分组成，所以它的行列式为
+记 $n_\pm=\dim V^\pm$、$m_\pm=\dim W^\pm$，以及 $S_\pm,T_\pm$ 为相应限制。张量积偶空间由两个同号张量子空间直和得到，所以它的行列式为
 $$
  \det(S_+)^{m_+}\det(T_+)^{n_+}
  \det(S_-)^{m_-}\det(T_-)^{n_-}.
 $$
-奇空间由正负与负正两部分组成，其行列式为
+奇空间由两个异号张量子空间的直和得到，其行列式为
 $$
  \det(S_+)^{m_-}\det(T_-)^{n_+}
  \det(S_-)^{m_+}\det(T_+)^{n_-}.
 $$
-取两者之比，整理得
+对两式取商并整理指数，得
 $$
  d(S\otimes T)
  =d(S)^{m_+-m_-}d(T)^{n_+-n_-},
 $$
-这就是式 (71.6)。对于一维函数空间 $V=W=\mathbb C^F$，奇偶维数差均为一，且 $d(\mathcal F_1)=\gamma$，所以
+这就是式 (71.6)。对于秩一函数空间 $V=W=\mathbb C^F$，奇偶维数差均为一，且 $d(\mathcal F_1)=\gamma$，所以
 $$
  d(\mathcal F_2)=d(\mathcal F_1\otimes\mathcal F_1)=\gamma^2=\eta(-1).
 $$
@@ -2831,17 +2831,17 @@ $$
 
 <div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
 
-取坐标 $i$ 使 $t_i\ne0$。矩阵对角条目相等给 $u_i^2=t_i^2$，故 $(u_i-t_i)(u_i+t_i)=0$，由域无零因子可得 $u_i=\epsilon t_i$，其中 $\epsilon=1$ 或 $-1$。选定这一个符号后，利用第 $(i,j)$ 条目相等，
+取坐标 $i$ 使 $t_i\ne0$。矩阵对角元素相等给 $u_i^2=t_i^2$，故 $(u_i-t_i)(u_i+t_i)=0$，由域无零因子可得 $u_i=\epsilon t_i$，其中 $\epsilon=1$ 或 $-1$。确定该符号后，利用第 $(i,j)$ 元素相等，
 $$
  t_i t_j=u_i u_j=\epsilon t_i u_j .
 $$
-约去 $t_i\ne0$，得 $u_j=\epsilon t_j$ 对所有 $j$ 均成立（因为 $\epsilon^2=1$）。所以 $u=\epsilon t$，同一个非零坐标已经迫使其他所有坐标符号一致，而不是每个坐标可任意选正负。
+约去 $t_i\ne0$，得 $u_j=\epsilon t_j$ 对所有 $j$ 均成立（因为 $\epsilon^2=1$）。所以 $u=\epsilon t$，由一个非零坐标确定的符号同时适用于全部坐标。
 
 </div>
 
 <div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
 
-$q^m=9$，所以偶、奇空间维数分别为五与四。取秩一剪切 $B=\operatorname{diag}(1,0)$，式 (71.8) 的主迹为
+$q^m=9$，所以偶、奇空间维数分别为五与四。取秩一剪切 $B=\operatorname{diag}(1,0)$，式 (71.8) 的全空间迹为
 $$
  q^{m-1}\sqrt q\,\gamma_\psi=3\sqrt3\,i .
 $$
@@ -2850,22 +2850,22 @@ $$
  \chi_\psi^+(l_B)=\frac{3\sqrt3\,i+1}{2},\qquad
  \chi_\psi^-(l_B)=\frac{3\sqrt3\,i-1}{2}.
 $$
-模三唯一非平方元素为二，$\eta(2)=-1$，故 $\psi$ 换为 $\psi_2$ 时 Gauss 相位变为 $-i$，相应字符值变成 $(-3\sqrt3\,i+1)/2$ 与 $(-3\sqrt3\,i-1)/2$。同一奇偶类型的表示因此具有不同字符，并不等价。
+模三唯一非平方元素为二，$\eta(2)=-1$，故 $\psi$ 替换为 $\psi_2$ 时 Gauss 相位变为 $-i$，相应特征标值为 $(-3\sqrt3\,i+1)/2$ 与 $(-3\sqrt3\,i-1)/2$。同一奇偶类型的表示的特征标因此不同，故不等价。
 
 </div>
 
 <div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
 
-取 $Q_a f(t)=f(at)$，其逆为 $Q_{a^{-1}}$。直接计算
+取 $Q_a f(t)=f(at)$，其逆为 $Q_{a^{-1}}$。由定义计算
 $$
  Q_aT_{ax}Q_a^{-1}=T_x,\qquad
  Q_aM_{ay}^{\psi}Q_a^{-1}f(t)=\psi(a^2 y\cdot t)f(t).
 $$
-同时 $\rho_\psi(ax,ay,a^2z)$ 的标量为
+同时 $\rho_\psi(ax,ay,a^2z)$ 的标量因子为
 $\psi(a^2(z+x\cdot y/2))$，因此
 $$
  Q_a\rho_\psi(ax,ay,a^2z)Q_a^{-1}=\rho_{\psi_c}(x,y,z).
 $$
-映射 $(v,z)\mapsto(av,a^2z)$ 与所有辛自同构对易；所以对于任意辛变换 $g$，$Q_a\mathcal U_\psi(g)Q_a^{-1}$ 恰实现新模型中的 $\alpha_g$。同时 $Q_a$ 与反射对易，故这一算子在奇偶空间上的行列式分别与原算子相同，比值仍为一。第七十章证明这样的归一实现唯一，故它等于 $\mathcal U_{\psi_c}(g)$。这个论证逐个适用于所有辛变换，无需求助生成元的完备性。
+映射 $(v,z)\mapsto(av,a^2z)$ 与所有辛自同构对易；所以对于任意辛变换 $g$，$Q_a\mathcal U_\psi(g)Q_a^{-1}$ 实现新模型中的 $\alpha_g$。又因 $Q_a$ 与反射对易，故它在两个奇偶子空间上的行列式分别与原算子一致，比值仍为一。第七十章证明满足上述归一条件的实现唯一，故它等于 $\mathcal U_{\psi_c}(g)$。该论证适用于任意辛变换，不依赖生成元的完备性。
 
 </div>
